@@ -1819,3 +1819,65 @@ Para o agente 1 (banco e painel) e o agente de revisão.
    - as 24 temporadas com tabelas divergentes (matrizes antigas incompletas);
    - a identidade nas fusões (AEK Larnaca, AEP Paphos, APOP Paphos x APOP Kinyras, que o ogol junta num código).
 8. **Próxima tarefa:** Suíça (rank 16 da UEFA). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
+
+## Recado de fim de coleta — sui-1 — 02/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito.** Campeonato Suíço, de 1898/99 a 2025/26:
+   - 127 edições, 21.965 jogos, 65 clubes (64 novos; o Chiasso já vem do `ita-1`);
+   - 8.232 gols com autor e 12.960 cartões (ESPN, de 2006/07 a setembro de 2025);
+   - títulos (os 127 que a federação reconhece, iguais à lista da RSSSF): Grasshopper 26, Basel 21, Young Boys 17,
+     Servette 17, Zürich 13, Lausanne-Sport 7 e mais 14 clubes.
+
+   Escopo aprovado pelo Guilherme (27/11/2026):
+   - ficam de fora 1897/98 (não oficial), 1922/23 (título não dado) e 2026/27 (em andamento);
+   - de 1987/88 a 2002/03, fica de fora o grupo de acesso e rebaixamento com clubes da 2ª divisão.
+
+   Fontes:
+   - **RSSSF:** a página de cada temporada (base dos jogos até 1932/33, com data), campeões e artilheiros;
+   - **Wikipédia (en):** tabelas (ordem oficial, punições, pontos de partida dos grupos finais) e matriz;
+   - **ogol:** base dos jogos desde 1933/34, com data, hora e rodada;
+   - **football-data e ESPN:** hora, autores dos gols e cartões, onde cobrem.
+
+   Conferência: 261 tabelas fecham com os jogos e 63 divergem (quase todas antes de 1933, em poucos gols).
+2. **Commit:** o deste recado ("Coleta Europa: Campeonato Suíço (sui-1), 1898/99 a 2025/26").
+3. **Teste de carga:** "sui-1: 127 edições, 21965 jogos, 64 clubes novos -> OK".
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `sui-1` e liberar no seletor;
+   - **países:** Suíça (`SUI`) e Liechtenstein (`LIE`, o Vaduz); o país `SUI` no banco está com o nome "SUI": o
+     pacote traz "Suíça";
+   - **mesmo clube do `ita-1`:** Chiasso, com o mesmo nome, de propósito;
+   - **até 1932/33:** fase "Grupos" (grupos regionais Leste, Centro e Oeste), "Grupo final" ou "Final", "Desempate" e
+     "Desempate da final"; 1898/99 em mata-mata ("Fase regional"); 1927/28 com o "Grupo dos segundos" (4º ao 6º);
+   - **grupos finais com metade dos pontos** (1976/77 a 1979/80 e 1987/88 a 2002/03): "Grupo do título" e "Grupo de
+     rebaixamento"; os pontos oficiais ficam com a diferença em `ajuste_pontos`;
+   - **2011/12:** o Xamax, excluído depois de 18 rodadas, aparece por último, sem números na tabela oficial; os jogos
+     dele estão no pacote e contam para os adversários;
+   - **sem rodadas até 1932/33**; desde 2023/24, a liga se divide em dois grupos de 6 depois de 33 rodadas (fase "Liga").
+5. **Decisões tomadas, com o motivo:**
+   - (a) **identidade pelo alvo do link da Wikipédia:** Cantonal Neuchâtel = Neuchâtel Xamax; Montriond = Lausanne-Sport;
+     FC Genf = Urania Genève; SC Zug = Zug 94; o "American Wanderers" de 1903/04 e 1904/05 = Anglo-American (a própria
+     Wikipédia liga assim); Montreux Narcisse (até 1916/17) separado do Montreux-Sports (desde 1917/18), como os links,
+     embora a RSSSF trate como o mesmo clube;
+   - (b) **jogos extras que o ogol não tem**, pela RSSSF e pela Wikipédia: desempates do título (1941/42, 1970/71) e
+     contra o rebaixamento (1956/57, 1957/58, 1966/67, 1970/71); 1967/68, triangular do título;
+   - (c) **W.O. da RSSSF ("awd 3-0")** com a direção que fecha com a tabela do grupo quando a nota é ambígua (1905/06);
+   - (d) **resultados dados fora de campo:** 2001/02, St. Gallen x Sion 3-0 (o Sion escalou 6 estrangeiros); 2022/23,
+     Servette x Luzern 0-3 (nota da Wikipédia); demais pelos jogos sem placar no ogol e a matriz da Wikipédia;
+   - (e) **2008/09:** o ogol repete o Aarau 0-3 Grasshopper com outro código; o jogo da 18ª rodada (11/03/2009, 1-0)
+     entra pela RSSSF.
+6. **O que não deu para coletar:**
+   - autores dos gols e cartões antes de 2006/07, de 2011/12 a 2013/14 (a ESPN tem os jogos, quase sem lances) e depois
+     de setembro de 2025 (a ESPN parou de trazer a liga suíça);
+   - rodadas até 1932/33;
+   - alguns jogos refeitos que a RSSSF não lista (1905/06 Urania x Servette, 1915/16 Bern x Old Boys).
+
+   Fonte possível: a ficha de cada jogo no ogol e o arquivo dos clubes (fcb-archiv.ch, dbfcz.ch).
+7. **Onde a revisão deve olhar primeiro:**
+   - as 63 tabelas divergentes, quase todas antes de 1933 (diferença de gols entre a tabela publicada e a lista da
+     RSSSF; 1911/12 e 1923/24 têm jogos duplicados na própria RSSSF);
+   - a identidade do Montreux-Narcisse / Montreux-Sports;
+   - 1971/72 (Lausanne-Sport) e 1978/79 (Young Boys, St. Gallen, Chênois): as tabelas da Wikipédia e da RSSSF
+     concordam entre si e não com os jogos do ogol.
+8. **Próxima tarefa:** Áustria (rank 17 da UEFA). Pesquisar o escopo e mandar a proposta ao Guilherme antes.

@@ -1,0 +1,113 @@
+{{short description|Swiss football season}}
+{{Infobox football league season
+| season = 1914–15
+| competition = [[Swiss Super League|Swiss Serie A]]
+| prevseason = [[1913–14 Swiss Serie A|1913–14]]
+| nextseason = [[1915–16 Swiss Serie A|1915–16]]
+}}
+Statistics of [[Swiss Super League]] in the 1914–15 season.
+
+==East==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=East
+|res_col_header=Q
+|winpoints=2
+
+|team1=BSG|name_BSG=[[Brühl St. Gallen]]
+|team2=STG|name_STG=[[FC St. Gallen]]
+|team3=WIN|name_WIN=[[FC Winterthur]]
+|team4=GCZ|name_GCZ=[[Grasshopper Club Zürich]]
+|win_BSG=4|draw_BSG=1|loss_BSG=1|gf_BSG=11|ga_BSG=4
+|win_STG=4|draw_STG=1|loss_STG=1|gf_STG=25|ga_STG=2
+|win_WIN=3|draw_WIN=0|loss_WIN=3|gf_WIN=16|ga_WIN=10
+|win_GCZ=0|draw_GCZ=0|loss_GCZ=6|gf_GCZ=7|ga_GCZ=43
+|col_A=green1
+|result1=A
+|update=complete|source=[https://www.rsssf.org/tablesz/zwithist-reg.html rsssf.com]
+}}</onlyinclude>
+
+==Central A==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Central A
+|res_col_header=Q
+|winpoints=2
+
+|team1=AAR|name_AAR=[[FC Aarau]]
+|team2=OBB|name_OBB=[[Old Boys Basel]]
+|team3=BAS|name_BAS=[[FC Basel]]
+|team4=NOR|name_NOR=[[Nordstern Basel]]
+|win_AAR=5|draw_AAR=0|loss_AAR=1|gf_AAR=18|ga_AAR=7
+|win_OBB=4|draw_OBB=0|loss_OBB=2|gf_OBB=15|ga_OBB=16
+|win_BAS=2|draw_BAS=1|loss_BAS=3|gf_BAS=15|ga_BAS=14
+|win_NOR=0|draw_NOR=1|loss_NOR=5|gf_NOR=8|ga_NOR=19
+|col_A=green1
+|result1=A
+|update=complete|source=[https://www.rsssf.org/tablesz/zwithist-reg.html rsssf.com]
+}}</onlyinclude>
+
+==Central B==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Central B
+|res_col_header=Q
+|winpoints=2
+
+|team1=YB |name_YB =[[BSC Young Boys|Young Boys Bern]]
+|team2=ÉCF|name_ÉCF=[[Etoile La Chaux-de-Fonds]]
+|team3=BER|name_BER=[[FC Bern]]
+|team4=BIE|name_BIE=[[FC Biel]]
+|win_YB =5|draw_YB =1|loss_YB =0|gf_YB =20|ga_YB =3
+|win_ÉCF=3|draw_ÉCF=1|loss_ÉCF=2|gf_ÉCF=18|ga_ÉCF=9
+|win_BER=2|draw_BER=2|loss_BER=2|gf_BER=11|ga_BER=10
+|win_BIE=0|draw_BIE=0|loss_BIE=6|gf_BIE=5|ga_BIE=32
+|col_A=green1
+|result1=A
+|update=complete|source=[https://www.rsssf.org/tablesz/zwithist-reg.html rsssf.com]
+}}</onlyinclude>
+
+==West==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=West
+|res_col_header=Q
+|winpoints=2
+
+|team1=SER|name_SER=[[Servette FC|Servette Genf]]
+|team2=LS |name_LS =[[Lausanne Sports]]
+|team3=NEU|name_NEU=[[Cantonal Neuchatel]]
+|team4=YVE|name_YVE=[[Concordia Yverdon]]
+|win_SER=5|draw_SER=0|loss_SER=1|gf_SER=29|ga_SER=10
+|win_LS =4|draw_LS =0|loss_LS =2|gf_LS =23|ga_LS =11
+|win_NEU=2|draw_NEU=0|loss_NEU=4|gf_NEU=16|ga_NEU=23
+|win_YVE=1|draw_YVE=0|loss_YVE=5|gf_YVE=11|ga_YVE=35
+|col_A=green1
+|result1=A
+|update=complete|source=[https://www.rsssf.org/tablesz/zwithist-reg.html rsssf.com]
+}}</onlyinclude>
+
+==Semifinals==
+{{OneLegStart}}
+|colspan="3" style="background-color:#D0D0D0" align=center|'''2 May 1915'''
+{{OneLegResult|'''[[Servette FC|Servette]]'''|| 3–2 |[[BSC Young Boys|Young Boys]]}}
+|-
+|colspan="3" style="background-color:#D0D0D0" align=center|'''30 May 1915'''
+{{OneLegResult|[[FC Aarau|Aarau]]|| 1–8 |'''[[SC Brühl|Brühl]]'''}}
+|}
+
+==Final==
+{{OneLegStart}}
+|colspan="3" style="background-color:#D0D0D0" align=center|'''6 June 1915'''
+{{OneLegResult|'''[[SC Brühl|Brühl]]'''|| 3–0 |[[Servette FC|Servette]]}}
+|}
+
+[[Brühl St. Gallen]] won the championship.
+
+== Sources ==
+* [https://www.rsssf.org/tablesz/zwithist-reg.html Switzerland 1914-15 at RSSSF]
+
+{{Swiss Football League seasons}}
+{{1914–15 in European football (UEFA)}}
+
+{{DEFAULTSORT:1914-15 Swiss Serie A}}
+[[Category:Seasons in Swiss football]]
+[[Category:Swiss Football League seasons]]
+[[Category:1914–15 in Swiss football]]
+[[Category:1914–15 in European association football leagues|Swiss]]

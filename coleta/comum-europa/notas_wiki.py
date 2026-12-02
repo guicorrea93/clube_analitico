@@ -90,6 +90,11 @@ REGRAS: list[tuple[re.Pattern, callable]] = [
 
 # frases sem regra: a tradução (None = descartada). Chave = a nota como vem da Wikipédia (sem o ponto final).
 MANUAL: dict[str, str | None] = {
+    # Suíça (sui-1)
+    'Sion were deducted 36 points for fielding ineligible players.':
+        '36 pontos a menos por escalar jogadores irregulares',
+    'Servette were docked three points for financial irregularities.':
+        '3 pontos a menos por irregularidades financeiras',
     # Chipre (cyp-1)
     'AEL: 4pts; Nea Salamina: 1pts':
         'confronto direto: AEL 4 pontos, Nea Salamina 1',

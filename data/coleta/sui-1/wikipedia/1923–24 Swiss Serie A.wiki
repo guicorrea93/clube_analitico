@@ -1,0 +1,434 @@
+{{short description|Swiss football season}}
+{{Infobox football league season
+| season = 1923–24
+| competition = [[Swiss Super League|Swiss Serie A]]
+| prevseason = [[1922–23 Swiss Serie A|1922–23]]
+| nextseason = [[1924–25 Swiss Serie A|1924–25]]
+}}
+Statistics of [[Swiss Super League]] in the 1923–24 season.
+
+==East==
+=== Table ===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=East
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=ZÜR|name_ZÜR=[[FC Zürich]]
+|team2=YFZ|name_YFZ=[[SC Young Fellows Juventus|Young Fellows Zürich]]
+|team3=GCZ|name_GCZ=[[Grasshopper Club Zürich]]
+|team4=STG|name_STG=[[FC St. Gallen]]
+|team5=BSG|name_BSG=[[Brühl St. Gallen]]
+|team6=WIN|name_WIN=[[FC Winterthur]]
+|team7=VEL|name_VEL=[[Sportclub Veltheim]]
+|team8=LUG|name_LUG=[[AC Lugano|FC Lugano]]
+|team9=BSZ|name_BSZ=[[Blue Stars Zürich]]
+|win_ZÜR=13|draw_ZÜR=0|loss_ZÜR=3|gf_ZÜR=52|ga_ZÜR=12
+|win_YFZ=12|draw_YFZ=2|loss_YFZ=2|gf_YFZ=44|ga_YFZ=23
+|win_GCZ=8|draw_GCZ=3|loss_GCZ=5|gf_GCZ=30|ga_GCZ=34
+|win_STG=8|draw_STG=2|loss_STG=6|gf_STG=37|ga_STG=20
+|win_BSG=6|draw_BSG=2|loss_BSG=8|gf_BSG=24|ga_BSG=31
+|win_WIN=5|draw_WIN=2|loss_WIN=9|gf_WIN=18|ga_WIN=22
+|win_VEL=6|draw_VEL=0|loss_VEL=10|gf_VEL=33|ga_VEL=51
+|win_LUG=4|draw_LUG=2|loss_LUG=10|gf_LUG=21|ga_LUG=35
+|win_BSZ=3|draw_BSZ=1|loss_BSZ=12|gf_BSZ=19|ga_BSZ=50
+|update=complete|source=[https://www.rsssf.org/tablesz/zwithist-reg.html rsssf.com]
+}}</onlyinclude>
+
+===Results===
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=BSZ|team2=BRÜ|team3=GCZ|team4=LUG|team5=STG
+|team6=VEL|team7=WIN|team8=YFZ|team9=ZÜR
+
+|name_BSZ=[[FC Blue Stars Zürich|Blue Stars Zürich]]
+|match_BSZ_BRÜ=3–2
+|match_BSZ_GCZ=3–1
+|match_BSZ_LUG=3–1
+|match_BSZ_STG=1–2
+|match_BSZ_VEL=1–3
+|match_BSZ_WIN=0–2
+|match_BSZ_YFZ=2–3
+|match_BSZ_ZÜR=0–5
+
+|name_BRÜ=[[SC Brühl|Brühl]]
+|match_BRÜ_BSZ=6–0
+|match_BRÜ_GCZ=2–3
+|match_BRÜ_LUG=2–0
+|match_BRÜ_STG=0–0
+|match_BRÜ_VEL=0–3
+|match_BRÜ_WIN=2–0
+|match_BRÜ_YFZ=1–3
+|match_BRÜ_ZÜR=0–1
+
+|name_GCZ=[[Grasshopper Club Zürich|Grasshopper]]
+|match_GCZ_BSZ=2–1
+|match_GCZ_BRÜ=1–2
+|match_GCZ_LUG=2–1
+|match_GCZ_STG=3–1
+|match_GCZ_VEL=4–2
+|match_GCZ_WIN=3–2
+|match_GCZ_YFZ=1–1
+|match_GCZ_ZÜR=2–1
+
+|name_LUG=[[FC Lugano|Lugano]]
+|match_LUG_BSZ=4–1
+|match_LUG_BRÜ=5–1
+|match_LUG_GCZ=0–0
+|match_LUG_STG=1–0
+|match_LUG_VEL=5–2
+|match_LUG_WIN=0–0
+|match_LUG_YFZ=1–3
+|match_LUG_ZÜR=0–3
+
+|name_STG=[[FC St. Gallen|St. Gallen]]
+|match_STG_BSZ=3–0
+|match_STG_BRÜ=1–1
+|match_STG_GCZ=7–0
+|match_STG_LUG=4–0
+|match_STG_VEL=5–1
+|match_STG_WIN=2–1
+|match_STG_YFZ=0–3
+|match_STG_ZÜR=2–3
+
+|name_VEL=[[SC Veltheim|Veltheim]]
+|match_VEL_BSZ=3–1
+|match_VEL_BRÜ=1–3
+|match_VEL_GCZ=5–2
+|match_VEL_LUG=4–2
+|match_VEL_STG=2–7
+|match_VEL_WIN=3–1
+|match_VEL_YFZ=2–3
+|match_VEL_ZÜR=1–7
+
+|name_WIN=[[FC Winterthur|Winterthur]]
+|match_WIN_BSZ=1–1
+|match_WIN_BRÜ=0–1
+|match_WIN_GCZ=0–2
+|match_WIN_LUG=4–0
+|match_WIN_STG=1–0
+|match_WIN_VEL=3–0
+|match_WIN_YFZ=1–0
+|match_WIN_ZÜR=0–2
+
+|name_YFZ=[[SC Young Fellows Juventus|Young Fellows]]
+|match_YFZ_BSZ=5–1
+|match_YFZ_BRÜ=5–1
+|match_YFZ_GCZ=3–3
+|match_YFZ_LUG=3–2
+|match_YFZ_STG=2–1
+|match_YFZ_VEL=4–1
+|match_YFZ_WIN=4–2
+|match_YFZ_ZÜR=1–4
+
+|name_ZÜR=[[FC Zürich|Zürich]]
+|match_ZÜR_BSZ=8–2
+|match_ZÜR_BRÜ=5–0
+|match_ZÜR_GCZ=3–1
+|match_ZÜR_LUG=4–0
+|match_ZÜR_STG=1–2
+|match_ZÜR_VEL=3–0
+|match_ZÜR_WIN=2–0
+|match_ZÜR_YFZ=0–1
+
+|update=complete|source=
+}}
+
+==Central==
+=== Table ===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Central
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=NOR|name_NOR=[[Nordstern Basel]]
+|team2=YB |name_YB =[[BSC Young Boys|Young Boys Bern]]
+|team3=BAS|name_BAS=[[FC Basel]]
+|team4=OBB|name_OBB=[[Old Boys Basel]]
+|team5=BER|name_BER=[[FC Bern]]
+|team6=AAR|name_AAR=[[FC Aarau]]
+|team7=CON|name_CON=[[FC Concordia Basel]]
+|team8=LUC|name_LUC=[[FC Lucerne]]
+|team9=BB |name_BB =[[FC Biel Bienne]]
+|win_NOR=11|draw_NOR=4|loss_NOR=1|gf_NOR=34|ga_NOR=10
+|win_YB =10|draw_YB =5|loss_YB =1|gf_YB =28|ga_YB =9
+|win_BAS=8|draw_BAS=2|loss_BAS=6|gf_BAS=16|ga_BAS=15
+|win_OBB=6|draw_OBB=5|loss_OBB=5|gf_OBB=29|ga_OBB=26
+|win_BER=4|draw_BER=6|loss_BER=6|gf_BER=25|ga_BER=31
+|win_AAR=4|draw_AAR=4|loss_AAR=8|gf_AAR=14|ga_AAR=20
+|win_CON=4|draw_CON=3|loss_CON=9|gf_CON=19|ga_CON=31
+|win_LUC=4|draw_LUC=3|loss_LUC=9|gf_LUC=13|ga_LUC=30
+|win_BB =3|draw_BB =4|loss_BB =9|gf_BB =13|ga_BB =19
+|update=complete|source=[https://www.rsssf.org/tablesz/zwithist-reg.html rsssf.com]
+}}</onlyinclude>
+
+===Results===
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=AAR|team2=BAS|team3=BER|team4=BIE|team5=CON
+|team6=LUZ|team7=NOR|team8=OBB|team9=YB
+
+|name_AAR=[[FC Aarau|Aarau]]
+|match_AAR_BAS=1–0
+|match_AAR_BER=3–0
+|match_AAR_BIE=1–1
+|match_AAR_CON=0–0
+|match_AAR_LUZ=0–2
+|match_AAR_NOR=0–1
+|match_AAR_OBB=0–3
+|match_AAR_YB=1–0
+
+|name_BAS=[[FC Basel|Basel]]
+|match_BAS_AAR=2–0
+|match_BAS_BER=2–1
+|match_BAS_BIE=1–0
+|match_BAS_CON=0–1
+|match_BAS_LUZ=2–2
+|match_BAS_NOR=1–0
+|match_BAS_OBB=2–0
+|match_BAS_YB=0–0
+
+|name_BER=[[FC Bern|Bern]]
+|match_BER_AAR=1–1
+|match_BER_BAS=3–1
+|match_BER_BIE=1–1
+|match_BER_CON=5–3
+|match_BER_LUZ=3–1
+|match_BER_NOR=2–2
+|match_BER_OBB=0–0
+|match_BER_YB=0–4
+
+|name_BIE=[[FC Biel-Bienne|Biel]]
+|match_BIE_AAR=0–0
+|match_BIE_BAS=0–1
+|match_BIE_BER=1–2
+|match_BIE_CON=4–0
+|match_BIE_LUZ=1–0
+|match_BIE_NOR=0–1
+|match_BIE_OBB=1–2
+|match_BIE_YB=1–2
+
+|name_CON=[[FC Concordia Basel|Concordia]]
+|match_CON_AAR=2–1
+|match_CON_BAS=0–1
+|match_CON_BER=4–3
+|match_CON_BIE=3–0
+|match_CON_LUZ=0–1
+|match_CON_NOR=1–6
+|match_CON_OBB=2–2
+|match_CON_YB=0–2
+
+|name_LUZ=[[FC Luzern|Luzern]]
+|match_LUZ_AAR=0–4
+|match_LUZ_BAS=0–1
+|match_LUZ_BER=0–0
+|match_LUZ_BIE=0–0
+|match_LUZ_CON=2–0
+|match_LUZ_NOR=1–6
+|match_LUZ_OBB=3–0
+|match_LUZ_YB=0–2
+
+|name_NOR=[[FC Nordstern Basel|Nordstern]]
+|match_NOR_AAR=2–1
+|match_NOR_BAS=2–1
+|match_NOR_BER=4–1
+|match_NOR_BIE=1–0
+|match_NOR_CON=5–2
+|match_NOR_LUZ=4–0
+|match_NOR_OBB=0–0
+|match_NOR_YB=0–0
+
+|name_OBB=[[BSC Old Boys|Old Boys]]
+|match_OBB_AAR=3–0
+|match_OBB_BAS=4–1
+|match_OBB_BER=2–2
+|match_OBB_BIE=2–3
+|match_OBB_CON=3–1
+|match_OBB_LUZ=5–1
+|match_OBB_NOR=0–4
+|match_OBB_YB=1–4
+
+|name_YB=[[BSC Young Boys|Young Boys]]
+|match_YB_AAR=3–1
+|match_YB_BAS=1–0
+|match_YB_BER=2–1
+|match_YB_BIE=2–0
+|match_YB_CON=1–1
+|match_YB_LUZ=2–0
+|match_YB_NOR=1–1
+|match_YB_OBB=2–2
+
+|update=complete|source=
+}}
+
+==West==
+=== Table ===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=West
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=SER|name_SER=[[Servette FC|Servette Genf]]
+|team2=CDF|name_CDF=[[FC La Chaux-de-Fonds]]
+|team3=ÉCF|name_ÉCF=[[Etoile La Chaux-de-Fonds]]
+|team4=LS |name_LS =[[Lausanne Sports]]
+|team5=UGS|name_UGS=[[Urania Geneve Sports]]
+|team6=NEU|name_NEU=[[Cantonal Neuchatel]]
+|team7=ÉTO|name_ÉTO=[[Etoile Carouge]]
+|team8=FRI|name_FRI=[[FC Fribourg]]
+|team9=MON|name_MON=[[Montreux Sports]]
+|win_SER=14|draw_SER=2|loss_SER=0|gf_SER=42|ga_SER=9
+|win_CDF=11|draw_CDF=0|loss_CDF=5|gf_CDF=42|ga_CDF=18
+|win_ÉCF=9|draw_ÉCF=4|loss_ÉCF=3|gf_ÉCF=34|ga_ÉCF=16
+|win_LS =6|draw_LS =4|loss_LS =6|gf_LS =24|ga_LS =28
+|win_UGS=6|draw_UGS=3|loss_UGS=7|gf_UGS=22|ga_UGS=25
+|win_NEU=7|draw_NEU=0|loss_NEU=9|gf_NEU=22|ga_NEU=26
+|win_ÉTO=6|draw_ÉTO=1|loss_ÉTO=9|gf_ÉTO=16|ga_ÉTO=38
+|win_FRI=2|draw_FRI=2|loss_FRI=12|gf_FRI=14|ga_FRI=36
+|win_MON=1|draw_MON=4|loss_MON=11|gf_MON=17|ga_MON=37
+|update=complete|source=[https://www.rsssf.org/tablesz/zwithist-reg.html rsssf.com]
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=CAN|team2=CDF|team3=ÉTC|team4=ÉTS|team5=FRI
+|team6=LS|team7=MON|team8=SER|team9=UGS
+
+|name_CAN=[[Neuchâtel Xamax|Cantonal Neuchâtel]]
+|match_CAN_ÉTC=0–1
+|match_CAN_ÉTS=2–3
+|match_CAN_FRI=2–1
+|match_CAN_CDF=1–3
+|match_CAN_LS=1–2
+|match_CAN_MON=3–2
+|match_CAN_SER=0–5
+|match_CAN_UGS=1–2
+
+|name_ÉTC=[[Étoile Carouge FC|Étoile Carouge]]
+|match_ÉTC_CAN=1–3
+|match_ÉTC_ÉTS=0–2
+|match_ÉTC_FRI=2–0
+|match_ÉTC_CDF=0–3
+|match_ÉTC_LS=1–2
+|match_ÉTC_MON=3–2
+|match_ÉTC_SER=0–3
+|match_ÉTC_UGS=0–0
+
+|name_ÉTS=[[FC Étoile-Sporting|Étoile-Sporting]]
+|match_ÉTS_CAN=6–0
+|match_ÉTS_ÉTC=6–0
+|match_ÉTS_FRI=2–1
+|match_ÉTS_CDF=1–0
+|match_ÉTS_LS=7–2
+|match_ÉTS_MON=3–3
+|match_ÉTS_SER=0–1
+|match_ÉTS_UGS=1–1
+
+|name_FRI=[[FC Fribourg|Fribourg]]
+|match_FRI_CAN=0–1
+|match_FRI_ÉTC=1–3
+|match_FRI_ÉTS=1–1
+|match_FRI_CDF=0–7
+|match_FRI_LS=3–0
+|match_FRI_MON=3–2
+|match_FRI_SER=1–1
+|match_FRI_UGS=2–3
+
+|name_CDF=[[FC La Chaux-de-Fonds|Chaux-de-Fonds]]
+|match_CDF_CAN=3–1
+|match_CDF_ÉTC=6–1
+|match_CDF_ÉTS=1–0
+|match_CDF_FRI=3–0
+|match_CDF_LS=1–2
+|match_CDF_MON=2–0
+|match_CDF_SER=1–3
+|match_CDF_UGS=4–1
+
+|name_LS=[[FC Lausanne-Sports|Lausanne-Sports]]
+|match_LS_CAN=0–2
+|match_LS_ÉTC=5–0
+|match_LS_ÉTS=1–1
+|match_LS_FRI=2–1
+|match_LS_CDF=3–1
+|match_LS_MON=2–2
+|match_LS_SER=1–1
+|match_LS_UGS=1–1
+
+|name_MON=[[FC Montreux-Sports|Montreux-Sports]]
+|match_MON_CAN=0–4
+|match_MON_ÉTC=0–1
+|match_MON_ÉTS=1–3
+|match_MON_FRI=0–0
+|match_MON_CDF=1–3
+|match_MON_LS=1–0
+|match_MON_SER=1–1
+|match_MON_UGS=0–2
+
+|name_SER=[[Servette FC|Servette]]
+|match_SER_CAN=1–0
+|match_SER_ÉTC=5–2
+|match_SER_ÉTS=2–1
+|match_SER_FRI=5–0
+|match_SER_CDF=3–2
+|match_SER_LS=3–0
+|match_SER_MON=1–0
+|match_SER_UGS=2–1
+
+|name_UGS=[[Urania Genève Sport|Urania]]
+|match_UGS_CAN=0–1
+|match_UGS_ÉTC=0–1
+|match_UGS_ÉTS=1–2
+|match_UGS_FRI=1–0
+|match_UGS_CDF=1–2
+|match_UGS_LS=2–1
+|match_UGS_MON=6–2
+|match_UGS_SER=0–5
+
+|update=complete|source=
+}}
+
+==Final==
+=== Table ===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Final
+|res_col_header=Q
+|winpoints=2
+
+|team1=ZÜR|name_ZÜR=[[FC Zürich]]
+|team2=NOR|name_NOR=[[Nordstern Basel]]
+|team3=SER|name_SER=[[Servette FC|Servette Genf]]
+|win_ZÜR=2|draw_ZÜR=0|loss_ZÜR=0|gf_ZÜR=4|ga_ZÜR=1
+|win_NOR=1|draw_NOR=0|loss_NOR=1|gf_NOR=2|ga_NOR=3
+|win_SER=0|draw_SER=0|loss_SER=2|gf_SER=0|ga_SER=2
+|update=complete|source=[https://www.rsssf.org/tablesz/zwithist-reg.html rsssf.com]
+}}</onlyinclude>
+
+=== Results ===
+{{OneLegStart}}
+|colspan="3" style="background-color:#D0D0D0" align=center|'''13 April 1924'''
+{{OneLegResult|[[FC Nordstern Basel|Nordstern Basel]]|| 1–0 |[[Servette FC|Servette]]}}
+|-
+|colspan="3" style="background-color:#D0D0D0" align=center|'''4 May 1924'''
+{{OneLegResult|[[FC Zürich|Zürich]]|| 1–0 |[[Servette FC|Servette]]}}
+|-
+|colspan="3" style="background-color:#D0D0D0" align=center|'''11 May 1924'''
+{{OneLegResult|[[FC Zürich|Zürich]]|| 3–1 |[[FC Nordstern Basel|Nordstern Basel]]}}
+{{OneLegEnd}}
+
+[[FC Zürich]] won the championship.
+
+== Sources ==
+* [https://www.rsssf.org/tablesz/zwithist-reg.html Switzerland 1923-24 at RSSSF]
+
+{{Swiss Football League seasons}}
+{{1923–24 in European football (UEFA)}}
+
+{{DEFAULTSORT:1923-24 In Swiss football}}
+[[Category:Seasons in Swiss football]]
+[[Category:Swiss Football League seasons]]
+[[Category:1923–24 in Swiss football]]
+[[Category:1923–24 in European association football leagues|Swiss]]

@@ -1,0 +1,120 @@
+{{short description|Swiss football season}}
+{{Infobox football league season
+| season = 1903–04
+| competition = [[Swiss Super League|Swiss Serie A]]
+| prevseason = [[1902–03 Swiss Serie A|1902–03]]
+| nextseason = [[1904–05 Swiss Serie A|1904–05]]
+}}
+Statistics of [[association football]] in [[Switzerland]] during the 1903–04 season.
+
+==East==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=East
+|res_col_header=Q
+|winpoints=2
+
+|team1=STG|name_STG=[[FC St. Gallen]]
+|team2=GCZ|name_GCZ=[[Grasshopper Club Zürich]]
+|team3=ZÜR|name_ZÜR=[[FC Zürich]]
+|team4=BLU|name_BLU=[[Blue Stars St. Gallen]]
+|team5=AME|name_AME=[[Anglo-American Club Zürich|American Wanderers Zürich]]
+|win_STG=7|draw_STG=0|loss_STG=1|gf_STG=28|ga_STG=6
+|win_GCZ=6|draw_GCZ=0|loss_GCZ=2|gf_GCZ=25|ga_GCZ=15
+|win_ZÜR=4|draw_ZÜR=0|loss_ZÜR=4|gf_ZÜR=19|ga_ZÜR=10
+|win_BLU=2|draw_BLU=0|loss_BLU=6|gf_BLU=18|ga_BLU=28
+|win_AME=1|draw_AME=0|loss_AME=7|gf_AME=2|ga_AME=33
+|col_A=green1
+|result1=A
+|update=complete|source=[https://www.rsssf.org/tablesz/zwithist-reg.html rsssf]
+}}</onlyinclude>
+
+==Central==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Central
+|res_col_header=Q
+|winpoints=2
+
+|team1=OBB|name_OBB=[[BSC Old Boys Basel]]
+|team2=YB |name_YB =[[BSC Young Boys|Young Boys Bern]]
+|team3=BAS|name_BAS=[[FC Basel]]
+|team4=BER|name_BER=[[FC Bern]]
+|team5=FBB|name_FBB=[[FC Biel-Bienne|Floria Biel/Bienne]]
+|team6=FOR|name_FOR=[[Fortuna Basel]]
+|win_OBB=8|draw_OBB=1|loss_OBB=1|gf_OBB=41|ga_OBB=11
+|win_YB =8|draw_YB =1|loss_YB =1|gf_YB =37|ga_YB =14
+|win_BAS=5|draw_BAS=2|loss_BAS=3|gf_BAS=28|ga_BAS=25
+|win_BER=3|draw_BER=3|loss_BER=4|gf_BER=19|ga_BER=20
+|win_FBB=2|draw_FBB=1|loss_FBB=7|gf_FBB=11|ga_FBB=38
+|win_FOR=0|draw_FOR=0|loss_FOR=10|gf_FOR=4|ga_FOR=32
+|col_A=green1
+|result1=A
+|update=complete|source=[https://www.rsssf.org/tablesz/zwithist-reg.html rsssf]
+}}</onlyinclude>
+
+;Play-off
+{{OneLegStart}}
+{{OneLegResult|'''[[BSC Old Boys|Old Boys]]'''|| 3–2 |[[BSC Young Boys|Young Boys]]}}
+|}
+
+==West==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=West
+|res_col_header=Q
+|winpoints=2
+
+|team1=SER|name_SER=[[Servette FC|Servette Genf]]
+|team2=LS |name_LS =[[Lausanne Sports]]
+|team3=NX |name_NX =[[Neuchâtel Xamax|FC Neuchâtel]]
+|team4=CDF|name_CDF=[[FC La Chaux-de-Fonds]]
+|win_SER=5|draw_SER=1|loss_SER=0|gf_SER=12|ga_SER=0
+|win_LS =2|draw_LS =2|loss_LS =2|gf_LS =20|ga_LS =9
+|win_NX =2|draw_NX =0|loss_NX =4|gf_NX =6|ga_NX =23
+|win_CDF=1|draw_CDF=1|loss_CDF=4|gf_CDF=9|ga_CDF=15
+|col_A=green1
+|result1=A
+|update=complete|source=[https://www.rsssf.org/tablesz/zwithist-reg.html rsssf]
+}}</onlyinclude>
+
+==Final==
+=== Table ===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Final
+|res_col_header=Q
+|winpoints=2
+
+|team1=STG|name_STG=[[FC St. Gallen]]
+|team2=OBB|name_OBB=[[BSC Old Boys Basel]]
+|team3=SER|name_SER=[[Servette FC|Servette Genf]]
+|win_STG=1|draw_STG=1|loss_STG=0|gf_STG=2|ga_STG=1
+|win_OBB=1|draw_OBB=0|loss_OBB=1|gf_OBB=2|ga_OBB=1
+|win_SER=0|draw_SER=1|loss_SER=1|gf_SER=1|ga_SER=3
+|col_C=green1
+|result1=C
+|update=complete|source=[https://www.rsssf.org/tablesz/zwithist-reg.html rsssf]
+}}</onlyinclude>
+
+=== Results ===
+{{OneLegStart}}
+|colspan="3" style="background-color:#D0D0D0" align=center|'''27 March 1904'''
+{{OneLegResult|[[FC St. Gallen|St. Gallen]]||1–1|[[Servette FC|Servette]]}}
+|-
+|colspan="3" style="background-color:#D0D0D0" align=center|'''10 April 1904'''
+{{OneLegResult|[[FC St. Gallen|St. Gallen]]||1–0|[[BSC Old Boys|Old Boys]]}}
+|-
+|colspan="3" style="background-color:#D0D0D0" align=center|'''17 April 1904'''
+{{OneLegResult|[[BSC Old Boys|Old Boys]]||2–0|[[Servette FC]]}}
+|}
+
+[[FC St. Gallen]] won the championship.
+
+== Sources ==
+* [https://www.rsssf.org/tablesz/zwithist-reg.html Switzerland 1903-04 at RSSSF]
+
+{{Swiss Football League seasons}}
+{{1903–04 in European football (UEFA)}}
+
+{{DEFAULTSORT:1903-04 Swiss Serie A}}
+[[Category:Seasons in Swiss football]] 
+[[Category:Swiss Football League seasons]]
+[[Category:1903–04 in Swiss football]]
+[[Category:1903–04 in European association football leagues|Swiss]]

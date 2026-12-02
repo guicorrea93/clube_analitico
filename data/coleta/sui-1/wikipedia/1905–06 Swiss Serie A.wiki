@@ -1,0 +1,133 @@
+{{short description|Swiss football season}}
+{{Infobox football league season
+| season = 1905–06
+| competition = [[Swiss Super League|Swiss Serie A]]
+| prevseason = [[1904–05 Swiss Serie A|1904–05]]
+| nextseason = [[1906–07 Swiss Serie A|1906–07]]
+}}
+Statistics of [[Swiss Super League]] in the 1905–06 season.
+
+==East==
+
+===Group 1===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=East Group 1
+|res_col_header=Q
+|winpoints=2
+
+|team1=ZÜR|name_ZÜR=[[FC Zürich]]
+|team2=GCZ|name_GCZ=[[Grasshopper Club Zürich]]
+|team3=YFZ|name_YFZ=[[SC Young Fellows Juventus|Young Fellows Zürich]]
+|team4=KIC|name_KIC=[[Kickers Zürich]]
+|win_ZÜR=4|draw_ZÜR=2|loss_ZÜR=0|gf_ZÜR=15|ga_ZÜR=4
+|win_GCZ=2|draw_GCZ=1|loss_GCZ=3|gf_GCZ=10|ga_GCZ=12
+|win_YFZ=2|draw_YFZ=1|loss_YFZ=3|gf_YFZ=10|ga_YFZ=15
+|win_KIC=1|draw_KIC=2|loss_KIC=3|gf_KIC=11|ga_KIC=15
+|col_A=green2
+|result1=A
+|update=complete|source=[https://www.rsssf.org/tablesz/zwithist-reg.html rsssf]
+}}</onlyinclude>
+
+===Group 2===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=East Group 2
+|res_col_header=Q
+|winpoints=2
+
+|team1=WIN|name_WIN=[[FC Winterthur]]
+|team2=STG|name_STG=[[FC St. Gallen]]
+|team3=BLU|name_BLU=[[Blue Stars St. Gallen]]
+|win_WIN=3|draw_WIN=1|loss_WIN=0|gf_WIN=15|ga_WIN=6
+|win_STG=2|draw_STG=1|loss_STG=1|gf_STG=12|ga_STG=9
+|win_BLU=0|draw_BLU=0|loss_BLU=4|gf_BLU=1|ga_BLU=13
+|col_A=green1
+|result1=A
+|update=complete|source=[https://www.rsssf.org/tablesz/zwithist-reg.html rsssf]
+}}</onlyinclude>
+
+===East final===
+{{OneLegStart}}
+{{OneLegResult|[[FC Zürich|Zürich]]|| 0–5 |[[FC Winterthur|Winterthur]]}}
+|}
+
+==Central==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Central
+|res_col_header=Q
+|winpoints=2
+
+|team1=YB |name_YB =[[BSC Young Boys|Young Boys Bern]]
+|team2=BER|name_BER=[[FC Bern]]
+|team3=OBB|name_OBB=[[Old Boys Basel]]
+|team4=BAS|name_BAS=[[FC Basel]]
+|win_YB =3|draw_YB =3|loss_YB =0|gf_YB =20|ga_YB =12
+|win_BER=3|draw_BER=1|loss_BER=2|gf_BER=13|ga_BER=12
+|win_OBB=1|draw_OBB=2|loss_OBB=3|gf_OBB=8|ga_OBB=11
+|win_BAS=2|draw_BAS=0|loss_BAS=4|gf_BAS=11|ga_BAS=17
+|col_A=green1
+|result1=A
+|update=complete|source=[https://www.rsssf.org/tablesz/zwithist-reg.html rsssf]
+}}</onlyinclude>
+
+==West==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=West
+|res_col_header=Q
+|winpoints=2
+
+|team1=SER|name_SER=[[Servette FC|Servette Genf]]
+|team2=LS |name_LS =[[Lausanne Sports]]
+|team3=CDF|name_CDF=[[FC La Chaux-de-Fonds]]
+|team4=GEN|name_GEN=[[FC Genf]]
+|win_SER=4|draw_SER=2|loss_SER=0|gf_SER=17|ga_SER=5
+|win_LS =3|draw_LS =2|loss_LS =1|gf_LS =16|ga_LS =7
+|win_CDF=3|draw_CDF=0|loss_CDF=3|gf_CDF=15|ga_CDF=9
+|win_GEN=0|draw_GEN=0|loss_GEN=6|gf_GEN=5|ga_GEN=32
+|col_A=green1
+|result1=A
+|update=complete|source=[https://www.rsssf.org/tablesz/zwithist-reg.html rsssf]
+}}</onlyinclude>
+
+==Final==
+=== Table ===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Final
+|res_col_header=Q
+|winpoints=2
+
+|team1=WIN|name_WIN=[[FC Winterthur]]
+|team2=SER|name_SER=[[Servette FC|Servette Genf]]
+|team3=YB |name_YB =[[BSC Young Boys|Young Boys Bern]]
+|win_WIN=2|draw_WIN=0|loss_WIN=0|gf_WIN=9|ga_WIN=4
+|win_SER=1|draw_SER=0|loss_SER=1|gf_SER=6|ga_SER=5
+|win_YB =0|draw_YB =0|loss_YB =2|gf_YB =3|ga_YB =9
+|col_C=green1
+|result1=C
+|update=complete|source=[https://www.rsssf.org/tablesz/zwithist-reg.html rsssf]
+}}</onlyinclude>
+
+=== Results ===
+{{OneLegStart}}
+|colspan="3" style="background-color:#D0D0D0" align=center|'''22 April 1906'''
+{{OneLegResult|[[FC Winterthur|Winterthur]]||4–2|[[Servette FC|Servette]]}}
+|-
+|colspan="3" style="background-color:#D0D0D0" align=center|'''7 May 1906'''
+{{OneLegResult|[[Servette FC|Servette]]||4–1 |[[BSC Young Boys|Young Boys]]}}
+|-
+|colspan="3" style="background-color:#D0D0D0" align=center|'''14 May 1906'''
+{{OneLegResult|[[FC Winterthur|Winterthur]]||5–2|[[BSC Young Boys|Young Boys]]}}
+|}
+
+[[FC Winterthur]] won the championship.
+
+== Sources ==
+* [https://www.rsssf.org/tablesz/zwithist-reg.html Switzerland 1905-06 at RSSSF]
+
+{{Swiss Football League seasons}}
+{{1905–06 in European football (UEFA)}}
+
+{{DEFAULTSORT:1905-06 Swiss Serie A}}
+[[Category:Seasons in Swiss football]]
+[[Category:Swiss Football League seasons]]
+[[Category:1905–06 in Swiss football]]
+[[Category:1905–06 in European association football leagues|Swiss]]

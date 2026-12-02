@@ -24,6 +24,7 @@ Regras de trabalho, ordem das pendências e como fazer uma liga nova: `coleta/co
 | Campeonato Norueguês | 80 (1937/38–2025) | 12368 | 14830 | 11950 | 128 | 116 / 4 | 0 | [nor-1](nor-1.md) |
 | Campeonato Dinamarquês | 112 (1912/13–2025/26) | 14016 | 11661 | 12026 | 72 | 166 / 13 | 0 | [den-1](den-1.md) |
 | Campeonato Cipriota | 86 (1934/35–2025/26) | 13465 | 231 | 0 | 46 | 126 / 38 | 0 | [cyp-1](cyp-1.md) |
+| Campeonato Suíço | 127 (1898/99–2025/26) | 21965 | 8232 | 12960 | 65 | 261 / 63 | 0 | [sui-1](sui-1.md) |
 
 ## Pendências de todas as ligas
 
@@ -94,6 +95,9 @@ Nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 - **cyp-1:** Sem autores dos gols e cartões: nenhuma fonte em lote cobre Chipre (sem ESPN e sem football-data). Sem datas e rodadas até 1995/96 (só a matriz da Wikipédia).
 - **cyp-1:** Matrizes antigas incompletas (anos 1930 a 1950 e algumas depois): a classificação fica com os números publicados quando a matriz não fecha (observação na linha).
 - **cyp-1:** Fora do escopo (decisão do Guilherme, 27/11/2026): os campeonatos não oficiais de 1931/32 a 1933/34 e as temporadas sem campeão (1941/42 a 1943/44, 1958/59, 1963/64 e 2019/20).
+- **sui-1:** Até 1932/33, as tabelas publicadas (Wikipédia, quase sempre cópia da RSSSF) divergem da lista de jogos da RSSSF em alguns gols em várias temporadas, e em alguns jogos refeitos que a RSSSF não lista (1905/06, 1915/16): os jogos ficam como na lista, com a divergência no relatório.
+- **sui-1:** Sem rodadas até 1932/33 (só a data); autores dos gols e cartões só onde a ESPN cobre.
+- **sui-1:** Fora do escopo (decisão do Guilherme, 27/11/2026): 1897/98 (não oficial), 1922/23 (título não dado) e o grupo de acesso e rebaixamento com clubes da 2ª divisão (1987/88 a 2002/03).
 
 ## Com o agente de revisão
 
@@ -124,7 +128,11 @@ Decisões da coleta que a revisão confere.
 - **cyp-1:** Pontos 3-2-1 de 1960/61 a 1969/70, como a RSSSF anota (a Wikipédia calcula com 2-1-0).
 - **cyp-1:** Identidade: AEK Larnaca separado do EPA e do Pezoporikos; AEP Paphos separado do Evagoras e do APOP Paphos; APOEL, AEL Limassol, EPA Larnaca e Olympiakos Nicosia com o mesmo nome do gre-1.
 - **cyp-1:** 2008/09: APOEL x Omonia suspenso, como derrota para os dois (a tabela da Wikipédia); 2007/08 e 2008/09: grupos intermediário e de rebaixamento pela matriz da Wikipédia (o ogol não tem).
+- **sui-1:** Identidade pelos links da Wikipédia: Cantonal Neuchâtel = Neuchâtel Xamax, Montriond = Lausanne-Sport, FC Genf = Urania Genève, SC Zug = Zug 94; Montreux Narcisse (até 1916/17) separado do Montreux-Sports (desde 1917/18), como os links (a RSSSF trata como o mesmo clube); American Wanderers = Anglo-American; Chiasso com o mesmo nome do ita-1.
+- **sui-1:** Jogos extras pelo título e contra o rebaixamento que o ogol não tem (1941/42, 1956/57, 1957/58, 1966/67, 1970/71) pela RSSSF e pela Wikipédia; 1967/68: triangular do título.
+- **sui-1:** 2011/12: o Xamax, excluído depois de 18 rodadas, fica sem números na classificação, mas os jogos dele contam para os adversários (como a tabela da Wikipédia).
+- **sui-1:** W.O. da RSSSF ("awd 3-0") com a direção que fecha com a tabela do grupo quando a nota é ambígua (1905/06).
 
 ## Próximas ligas
 
-- Na ordem do ranking de coeficientes da UEFA (foto de 24/11/2026), da mais bem colocada à menos: a tabela está em `COMECE-AQUI.md`, seção 3. Prontas desde a nova ordem: Grécia (`gre-1`), Tchéquia (`cze-1`), Tchecoslováquia (`tch-1`), Polônia (`pol-1`), Noruega (`nor-1`) e Dinamarca (`den-1`) e Chipre (`cyp-1`); a próxima é a Suíça. Uma por vez, com o escopo antes.
+- Na ordem do ranking de coeficientes da UEFA (foto de 24/11/2026), da mais bem colocada à menos: a tabela está em `COMECE-AQUI.md`, seção 3. Prontas desde a nova ordem: Grécia (`gre-1`), Tchéquia (`cze-1`), Tchecoslováquia (`tch-1`), Polônia (`pol-1`), Noruega (`nor-1`) e Dinamarca (`den-1`), Chipre (`cyp-1`) e Suíça (`sui-1`); a próxima é a Áustria. Uma por vez, com o escopo antes.

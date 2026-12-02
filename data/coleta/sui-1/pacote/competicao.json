@@ -1,0 +1,16 @@
+{
+ "slug": "sui-1",
+ "nome": "Campeonato Suíço",
+ "nome_curto": "Suíço",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "SUI",
+ "pais_nome": "Suíça",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Suíço",
+ "menu_painel": "Suíça · 1ª divisão",
+ "do_painel": "do Campeonato Suíço",
+ "o_painel": "o Campeonato Suíço",
+ "observacao": "Os 127 títulos que a federação (ASF/SFV) reconhece, desde 1898/99 (Serie A, Nationalliga, Nationalliga A, Super League). Não inclui 1897/98 (não oficial) nem 1922/23 (título não dado). Até 1932/33, grupos regionais e fase final; de 1987/88 a 2002/03, o grupo de acesso e rebaixamento com clubes da 2ª divisão fica de fora. O Vaduz, de Liechtenstein, joga a liga suíça."
+}

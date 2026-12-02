@@ -1,0 +1,128 @@
+{{short description|Swiss football season}}
+{{Infobox football league season
+| season = 1904–05
+| competition = [[Swiss Super League|Swiss Serie A]]
+| prevseason = [[1903–04 Swiss Serie A|1903–04]]
+| nextseason = [[1905–06 Swiss Serie A|1905–06]]
+}}
+Statistics of [[Swiss Super League]] in the 1904–05 season.
+
+==East==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=East
+|res_col_header=Q
+|winpoints=2
+
+|team1=GCZ|name_GCZ=[[Grasshopper Club Zürich]]
+|team2=STG|name_STG=[[FC St. Gallen]]
+|team3=ZÜR|name_ZÜR=[[FC Zürich]]
+|team4=KIC|name_KIC=[[Kickers Zürich]]
+|team5=BLU|name_BLU=[[Blue Stars St. Gallen]]
+|team6=AME|name_AME=[[American Wanderers Zürich]]
+|win_GCZ=9|draw_GCZ=0|loss_GCZ=1|gf_GCZ=44|ga_GCZ=11
+|win_STG=7|draw_STG=1|loss_STG=2|gf_STG=25|ga_STG=14
+|win_ZÜR=7|draw_ZÜR=0|loss_ZÜR=3|gf_ZÜR=27|ga_ZÜR=11
+|win_KIC=3|draw_KIC=1|loss_KIC=6|gf_KIC=21|ga_KIC=24
+|win_BLU=2|draw_BLU=1|loss_BLU=7|gf_BLU=10|ga_BLU=35
+|win_AME=0|draw_AME=1|loss_AME=9|gf_AME=4|ga_AME=36
+|col_A=green1
+|result1=A
+|update=complete|source=[https://www.rsssf.org/tablesz/zwithist-reg.html rsssf]
+}}</onlyinclude>
+
+==Central==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Central
+|res_col_header=Q
+|winpoints=2
+
+|team1=YB |name_YB =[[BSC Young Boys|Young Boys Bern]]
+|team2=OBB|name_OBB=[[BSC Old Boys Basel]]
+|team3=BER|name_BER=[[FC Bern]]
+|team4=BAS|name_BAS=[[FC Basel]]
+|team5=WEI|name_WEI=[[Weissenbühl Bern]]
+|win_YB =6|draw_YB =1|loss_YB =1|gf_YB =35|ga_YB =10
+|win_OBB=6|draw_OBB=1|loss_OBB=1|gf_OBB=27|ga_OBB=5
+|win_BER=4|draw_BER=2|loss_BER=2|gf_BER=14|ga_BER=12
+|win_BAS=2|draw_BAS=0|loss_BAS=6|gf_BAS=18|ga_BAS=20
+|win_WEI=0|draw_WEI=0|loss_WEI=8|gf_WEI=5|ga_WEI=52
+|col_A=green1
+|result1=A
+|update=complete|source=[https://www.rsssf.org/tablesz/zwithist-reg.html rsssf]
+}}</onlyinclude>
+''NB: the match FC Basel - Young Boys Bern ended with the final score 3-4. Falsely, however, the result was originally reported as a 4-4 draw. Thus Old Boys would have finished in first position and were nominated as participants for the finals. After the mistake was noticed the W-D-L records and points totals in the league table were corrected and the necessary play-off match was arranged. However, the total goals remained without modification and consequently this leads to the fact that most older sources list the goal records for Young Boys and FC Basel as 35-11 and 19-20 respectively. Obviously this is arithmetically incorrect.''
+
+;Play-off
+{{OneLegStart}}
+{{OneLegResult|'''[[BSC Young Boys|Young Boys]]'''|| 2–1 | [[BSC Old Boys Basel|Old Boys]]}}
+|}
+
+==West==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=West
+|res_col_header=Q
+|winpoints=2
+
+|team1=CDF|name_CDF=[[FC La Chaux-de-Fonds]]
+|team2=LS |name_LS =[[Lausanne Sports]]
+|team3=SER|name_SER=[[Servette FC|Servette Genf]]
+|team4=NX |name_NX =[[Neuchâtel Xamax|FC Neuchâtel]]
+|team5=GEN|name_GEN=[[FC Genf]]
+|win_CDF=7|draw_CDF=0|loss_CDF=1|gf_CDF=24|ga_CDF=10
+|win_LS =7|draw_LS =0|loss_LS =1|gf_LS =31|ga_LS =6
+|win_SER=2|draw_SER=2|loss_SER=4|gf_SER=10|ga_SER=17
+|win_NX =2|draw_NX =0|loss_NX =6|gf_NX =12|ga_NX =18
+|win_GEN=0|draw_GEN=2|loss_GEN=6|gf_GEN=4|ga_GEN=30
+|col_A=green1
+|result1=A
+|update=complete|source=[https://www.rsssf.org/tablesz/zwithist-reg.html rsssf]
+}}</onlyinclude>
+
+;Play-off
+{{OneLegStart}}
+{{OneLegResult|'''[[FC La Chaux-de-Fonds|Chaux-de-Fonds]]'''|| 2–1 |[[FC Lausanne-Sports|Lausanne-Sports]]}}
+|}
+
+==Final==
+=== Table ===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Final
+|res_col_header=Q
+|winpoints=2
+
+|team1=GCZ|name_GCZ=[[Grasshopper Club Zürich]]
+|team2=CDF|name_CDF=[[FC La Chaux-de-Fonds]]
+|team3=YB |name_YB =[[BSC Young Boys|Young Boys Bern]]
+|win_GCZ=2|draw_GCZ=0|loss_GCZ=0|gf_GCZ=4|ga_GCZ=1
+|win_CDF=0|draw_CDF=1|loss_CDF=1|gf_CDF=3|ga_CDF=4
+|win_YB =0|draw_YB =1|loss_YB =1|gf_YB =3|ga_YB =4
+|col_C=green1
+|result1=C
+|update=complete|source=[https://www.rsssf.org/tablesz/zwithist-reg.html rsssf]
+}}</onlyinclude>
+
+=== Results ===
+{{OneLegStart}}
+|colspan="3" style="background-color:#D0D0D0" align=center|'''2 April 1905'''
+{{OneLegResult|[[BSC Young Boys|Young Boys]]||2–2|[[FC La Chaux-de-Fonds|Chaux-de-Fonds]]}}
+|-
+|colspan="3" style="background-color:#D0D0D0" align=center|'''9 April 1905'''
+{{OneLegResult|[[Grasshopper Club Zurich|Grasshopper]]||2–1|[[FC La Chaux-de-Fonds|Chaux-de-Fonds]]}}
+|-
+|colspan="3" style="background-color:#D0D0D0" align=center|'''16 April 1905'''
+{{OneLegResult|[[Grasshopper Club Zurich|Grasshopper]]||2–1|[[BSC Young Boys|Young Boys]]}}
+|}
+
+[[Grasshopper Club Zürich]] won the championship.
+
+== Sources ==
+* [https://www.rsssf.org/tablesz/zwithist-reg.html Switzerland 1904-05 at RSSSF]
+
+{{Swiss Football League seasons}}
+{{1904–05 in European football (UEFA)}}
+
+{{DEFAULTSORT:1904-05 Swiss Serie A}}
+[[Category:Seasons in Swiss football]]
+[[Category:Swiss Football League seasons]]
+[[Category:1904–05 in Swiss football]]
+[[Category:1904–05 in European association football leagues|Swiss]]

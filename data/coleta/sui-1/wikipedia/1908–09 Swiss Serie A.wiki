@@ -1,0 +1,84 @@
+{{short description|Swiss football season}}
+{{Infobox football league season
+| season = 1908–09
+| competition = [[Swiss Super League|Swiss Serie A]]
+| prevseason = [[1907–08 Swiss Serie A|1907–08]]
+| nextseason = [[1909–10 Swiss Serie A|1909–10]]
+}}
+Statistics of [[Swiss Super League]] in the 1908–09 season.
+
+==East==
+=== Table ===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=East
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=WIN|name_WIN=[[FC Winterthur]]
+|team2=STG|name_STG=[[FC St. Gallen]]
+|team3=OBB|name_OBB=[[Old Boys Basel]]
+|team4=AAR|name_AAR=[[FC Aarau]]
+|team5=YFZ|name_YFZ=[[SC Young Fellows Juventus|Young Fellows Zürich]]
+|team6=BAS|name_BAS=[[FC Basel]]
+|team7=ZÜR|name_ZÜR=[[FC Zürich]]
+|team8=GCZ|name_GCZ=[[Grasshopper Club Zürich]]
+|win_WIN=11|draw_WIN=3|loss_WIN=0|gf_WIN=59|ga_WIN=17
+|win_STG=8|draw_STG=2|loss_STG=4|gf_STG=53|ga_STG=35
+|win_OBB=8|draw_OBB=2|loss_OBB=4|gf_OBB=51|ga_OBB=44
+|win_AAR=7|draw_AAR=2|loss_AAR=5|gf_AAR=48|ga_AAR=46
+|win_YFZ=5|draw_YFZ=2|loss_YFZ=7|gf_YFZ=46|ga_YFZ=48
+|win_BAS=4|draw_BAS=3|loss_BAS=7|gf_BAS=39|ga_BAS=57
+|win_ZÜR=4|draw_ZÜR=0|loss_ZÜR=10|gf_ZÜR=38|ga_ZÜR=55
+|win_GCZ=2|draw_GCZ=0|loss_GCZ=12|gf_GCZ=23|ga_GCZ=55
+|col_A=green1
+|result1=A
+|update=complete|source=[https://www.rsssf.org/tablesz/zwithist-reg.html rsssf]
+}}</onlyinclude>
+
+==West==
+=== Table ===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=West
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=YB |name_YB =[[BSC Young Boys|Young Boys Bern]]
+|team2=CDF|name_CDF=[[FC La Chaux-de-Fonds]]
+|team3=NEU|name_NEU=[[Cantonal Neuchatel]]
+|team4=SER|name_SER=[[Servette FC|Servette Genf]]
+|team5=VFB|name_VFB=[[FC Biel/Bienne|Vereinigter FC Biel]]
+|team6=LS |name_LS =[[Lausanne Sports]]
+|team7=BER|name_BER=[[FC Bern]]
+|win_YB =12|draw_YB =0|loss_YB =0|gf_YB =51|ga_YB =12
+|win_CDF=8|draw_CDF=0|loss_CDF=4|gf_CDF=35|ga_CDF=16
+|win_NEU=7|draw_NEU=0|loss_NEU=5|gf_NEU=35|ga_NEU=22
+|win_SER=6|draw_SER=1|loss_SER=5|gf_SER=35|ga_SER=36
+|win_VFB=5|draw_VFB=0|loss_VFB=7|gf_VFB=25|ga_VFB=28
+|win_LS =2|draw_LS =0|loss_LS =10|gf_LS =16|ga_LS =45
+|win_BER=1|draw_BER=1|loss_BER=10|gf_BER=13|ga_BER=51
+|col_A=green1
+|result1=A
+|update=complete|source=[https://www.rsssf.org/tablesz/zwithist-reg.html rsssf]
+}}</onlyinclude>
+
+==Final==
+{{OneLegStart}}
+|colspan="3" style="background-color:#D0D0D0" align=center|'''6 June 1909'''
+{{OneLegResult|[[FC Winterthur|Winterthur]]|| 0–1 |'''[[BSC Young Boys|Young Boys]]'''}}
+|}
+
+[[BSC Young Boys|Young Boys Bern]] won the [[championship]].
+
+== Sources ==
+* [https://www.rsssf.org/tablesz/zwithist-reg.html Switzerland 1908-09 at RSSSF]
+
+{{Swiss Football League seasons}}
+{{1908–09 in European football (UEFA)}}
+
+{{DEFAULTSORT:1908-09 Swiss Serie A}}
+[[Category:Seasons in Swiss football]]
+[[Category:Swiss Football League seasons]]
+[[Category:1908–09 in Swiss football]]
+[[Category:1908–09 in European association football leagues|Swiss]]

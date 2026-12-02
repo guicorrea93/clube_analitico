@@ -111,6 +111,7 @@ Todos os pacotes abaixo estão no GitHub, passaram no teste de carga e têm rela
 | `nor-1` Norueguês (Norgesserien, Hovedserien, Eliteserien) | 80 (1937/38–2025) | 12.368 | 14.830 | 11.950 | 128 | (ver git log) |
 | `den-1` Dinamarquês (Landsfodboldturneringen, liga, Superliga) | 112 (1912/13–2025/26) | 14.016 | 11.661 | 12.026 | 72 | (ver git log) |
 | `cyp-1` Cipriota | 86 (1934/35–2025/26) | 13.465 | 0 | 0 | 46 | (ver git log) |
+| `sui-1` Suíço | 127 (1898/99–2025/26) | 21.965 | 8.232 | 12.960 | 65 | (ver git log) |
 
 Todas as ligas vão até 2025/26, a última temporada terminada. O agente 1 já carregou e publicou Inglês, Espanhol, Italiano
 e Alemão até 2024/25 (`docs/coleta/pedidos-europa.md`, respostas dele). Os recados para recarregar Espanhol, Italiano,
@@ -216,7 +217,7 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    | 13 | Noruega | **pronta** `nor-1` (25/11) |
    | 14 | Dinamarca | **pronta** `den-1` (27/11) |
    | 15 | Chipre | **pronta** `cyp-1` (27/11) |
-   | 16 | Suíça |  |
+   | 16 | Suíça | **pronta** `sui-1` (02/12) |
    | 17 | Áustria |  |
    | 18 | Hungria |  |
    | 19 | Croácia |  |
@@ -284,7 +285,11 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    federação reconhece, como a lista da RSSSF. Ficam de fora os não oficiais de 1931/32 a 1933/34 e as temporadas sem
    campeão (1941/42 a 1943/44, 1958/59, 1963/64 e 2019/20). Pronta em 27/11/2026.
 
-   **Próxima: a Suíça** (rank 16). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
+   **Suíça (`sui-1`), escopo aprovado pelo Guilherme em 27/11/2026:** de 1898/99 a 2025/26, os 127 títulos que a
+   federação reconhece, como a lista da RSSSF. Ficam de fora 1897/98 (não oficial), 1922/23 (título não dado) e 2026/27
+   (em andamento); de 1987/88 a 2002/03, o grupo de acesso e rebaixamento com clubes da 2ª divisão. Pronta em 02/12/2026.
+
+   **Próxima: a Áustria** (rank 17). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
 
    **Correções do plano (seção 3 e regras da seção 2.2), feitas em 25/11/2026:**
    - colunas `pontos_empate` e `pontos_derrota` preenchidas no 3-2-1 da Grécia (até 1972/73 e na era antiga) e da Turquia
@@ -587,6 +592,22 @@ em `adjust_points_X` (o leitor comum lê os dois).
 - **Notas "awarded" nas células da matriz** valem para os grupos também: o placar oficial é o da matriz.
 - **Tabela antiga da RSSSF em colunas com GD ou GR:** ler a ordem das colunas pelo cabeçalho.
 - **Clubes que já estão em outra liga** (os cipriotas do gre-1): mesmo nome e mesma grafia de cidade.
+
+**Suíça, o que serve para outras ligas:**
+- **Páginas de temporada antigas da RSSSF com jogos datados** (`coleta/sui-1/rsssf_sui.py`): título de seção, "[data]" e
+  "Mandante<tab>placar Visitante [nota]". Cortar a 1ª divisão pelo título da próxima divisão, inclusive com marca de nota
+  ("(3) Promotion-Relegation ..."). Uma página veio em UTF-16 (1899/00).
+- **Seção com um clube de fora da liga sai inteira** (play-offs com a 2ª divisão); o nome da RSSSF que a Wikipédia liga
+  a outro alvo na mesma temporada se resolve pela tabela da temporada (Montreux-Narcisse x Montreux-Sports).
+- **Notas "awd 3-0" da RSSSF são ambíguas** quanto ao vencedor: escolher a direção que fecha com a tabela do grupo.
+- **Liga de 10 em quatro turnos:** a matriz da Wikipédia vem em dois blocos (rodadas 1-18 e 19-36); juntar os blocos da
+  mesma fase antes de comparar com o ogol, senão ele "corrige" placares certos. Bloco com um clube a menos (clube
+  excluído no meio da temporada) também é da liga.
+- **ogol na Suíça:** fase regular com rodada "R<n>" ou com fase vazia (1992/93, 1993/94); os grupos finais reaproveitam
+  os números de rodada (separar pelo 1º encontro do par); "F" é o jogo extra do título; jogos extras de rebaixamento e
+  vários do título não estão lá (EXTRAS_OGOL); jogo repetido com outro código (2008/09, CORRIGE_OGOL).
+- **Tabelas de outras divisões no mesmo artigo** (Nationalliga B, "1. Liga" dos anos 1940, Challenge National de 1932/33):
+  filtrar pelo caminho de seções; clubes sem link nelas não podem travar a leitura.
 
 ## 7. Decisões do Guilherme já tomadas
 

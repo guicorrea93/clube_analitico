@@ -24,7 +24,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS = ["eng-1", "esp-1", "ita-1", "ger-1", "fra-1", "por-1", "ned-1", "sco-1", "bel-1", "tur-1", "gdr-1", "gre-1", "cze-1", "tch-1", "pol-1", "nor-1", "den-1", "cyp-1"]
+LIGAS = ["eng-1", "esp-1", "ita-1", "ger-1", "fra-1", "por-1", "ned-1", "sco-1", "bel-1", "tur-1", "gdr-1", "gre-1", "cze-1", "tch-1", "pol-1", "nor-1", "den-1", "cyp-1", "sui-1"]
 
 # o que falta em cada liga (manter à mão; a ordem geral está em COMECE-AQUI.md). Rodada de 24/11/2026: nada em aberto na
 # coleta; o que sobrou ou é limite de fonte (LIMITES, fechado) ou está com o agente de revisão (REVISAO)
@@ -187,6 +187,14 @@ LIMITES: dict[str, list[str]] = {
         "Fora do escopo (decisão do Guilherme, 27/11/2026): os campeonatos não oficiais de 1931/32 a 1933/34 e as temporadas "
         "sem campeão (1941/42 a 1943/44, 1958/59, 1963/64 e 2019/20).",
     ],
+    "sui-1": [
+        "Até 1932/33, as tabelas publicadas (Wikipédia, quase sempre cópia da RSSSF) divergem da lista de jogos da RSSSF em "
+        "alguns gols em várias temporadas, e em alguns jogos refeitos que a RSSSF não lista (1905/06, 1915/16): os jogos "
+        "ficam como na lista, com a divergência no relatório.",
+        "Sem rodadas até 1932/33 (só a data); autores dos gols e cartões só onde a ESPN cobre.",
+        "Fora do escopo (decisão do Guilherme, 27/11/2026): 1897/98 (não oficial), 1922/23 (título não dado) e o grupo de "
+        "acesso e rebaixamento com clubes da 2ª divisão (1987/88 a 2002/03).",
+    ],
 }
 
 # decisões que a coleta tomou e entregou ao agente de revisão para conferir (não é pendência da coleta)
@@ -264,6 +272,16 @@ REVISAO: dict[str, list[str]] = {
         "AEL Limassol, EPA Larnaca e Olympiakos Nicosia com o mesmo nome do gre-1.",
         "2008/09: APOEL x Omonia suspenso, como derrota para os dois (a tabela da Wikipédia); 2007/08 e 2008/09: grupos "
         "intermediário e de rebaixamento pela matriz da Wikipédia (o ogol não tem).",
+    ],
+    "sui-1": [
+        "Identidade pelos links da Wikipédia: Cantonal Neuchâtel = Neuchâtel Xamax, Montriond = Lausanne-Sport, FC Genf = "
+        "Urania Genève, SC Zug = Zug 94; Montreux Narcisse (até 1916/17) separado do Montreux-Sports (desde 1917/18), como "
+        "os links (a RSSSF trata como o mesmo clube); American Wanderers = Anglo-American; Chiasso com o mesmo nome do ita-1.",
+        "Jogos extras pelo título e contra o rebaixamento que o ogol não tem (1941/42, 1956/57, 1957/58, 1966/67, 1970/71) "
+        "pela RSSSF e pela Wikipédia; 1967/68: triangular do título.",
+        "2011/12: o Xamax, excluído depois de 18 rodadas, fica sem números na classificação, mas os jogos dele contam para os "
+        "adversários (como a tabela da Wikipédia).",
+        "W.O. da RSSSF (\"awd 3-0\") com a direção que fecha com a tabela do grupo quando a nota é ambígua (1905/06).",
     ],
     "tur-1": [
         "Kayseri: o Kayserispor de 1966 a 2004 está como Kayseri Erciyesspor (troca de nomes de 2004, como na Wikipédia); o "
@@ -590,8 +608,8 @@ def main() -> None:
     idx += ["", "## Próximas ligas", "",
             "- Na ordem do ranking de coeficientes da UEFA (foto de 24/11/2026), da mais bem colocada à menos: a tabela "
             "está em `COMECE-AQUI.md`, seção 3. Prontas desde a nova ordem: Grécia (`gre-1`), Tchéquia (`cze-1`), "
-            "Tchecoslováquia (`tch-1`), Polônia (`pol-1`), Noruega (`nor-1`) e Dinamarca (`den-1`) e Chipre (`cyp-1`); a "
-            "próxima é a Suíça. Uma por vez, com o escopo antes.", ""]
+            "Tchecoslováquia (`tch-1`), Polônia (`pol-1`), Noruega (`nor-1`) e Dinamarca (`den-1`), Chipre (`cyp-1`) e Suíça "
+            "(`sui-1`); a próxima é a Áustria. Uma por vez, com o escopo antes.", ""]
     (SAIDA / "README.md").write_text("\n".join(idx), encoding="utf-8")
 
 

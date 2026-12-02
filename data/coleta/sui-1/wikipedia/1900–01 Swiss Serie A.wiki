@@ -1,0 +1,88 @@
+{{short description|Swiss football season}}
+{{Infobox football league season
+| season = 1900–01
+| competition = [[Swiss Super League|Swiss Serie A]]
+| prevseason = [[1899–1900 Swiss Serie A|1899–1900]]
+| nextseason = [[1901–02 Swiss Serie A|1901–02]]
+}}
+The '''1900–01 Swiss Serie A''' season was the 1900–01 season of the [[Swiss Super League|Swiss national football league championship]].
+
+== Overview ==
+The 1900–01 Swiss Serie A was divided into two groups, an east and a west group. The east group had three teams from Zürich, [[Grasshopper Club Zürich]], [[FC Zürich]], [[Fire Flies Zürich]] and three teams from Basel, [[FC Basel]], [[BSC Old Boys Basel|Old Boys]] and [[Fortuna Basel]]. There were four teams in the west group, [[FC La Chaux-de-Fonds]], [[Servette FC|Servette Genf]], [[Neuchâtel Xamax|FC Neuchâtel]] and [[FC Bern]]. From the east group the Grasshoppers qualified themselves for the finals against FC Bern who were the winners of the east group.
+
+The final was played on 31 March 1901 in Aarau, but a player from the Grasshopper Club was not-qualified and the result was voided and replayed. The replay was on 14 April, again in Aarau, and the Grasshopper Club won 2-0 and became Swiss Champions.
+
+== Qualification groups ==
+=== East ===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=East
+|res_col_header=Q
+|winpoints=2
+
+|team1=GCZ|name_GCZ=[[Grasshopper Club Zürich]]
+|team2=ZÜR|name_ZÜR=[[FC Zürich]]
+|team3=FFZ|name_FFZ=[[Fire Flies Zürich]]
+|team4=OBB|name_OBB=[[BSC Old Boys Basel]]
+|team5=BAS|name_BAS=[[FC Basel]]
+|team6=FOR|name_FOR=[[Fortuna Basel]]
+|win_GCZ=9|draw_GCZ=0|loss_GCZ=1|gf_GCZ=55|ga_GCZ=13
+|win_ZÜR=8|draw_ZÜR=1|loss_ZÜR=1|gf_ZÜR=42|ga_ZÜR=12
+|win_FFZ=4|draw_FFZ=2|loss_FFZ=4|gf_FFZ=16|ga_FFZ=20
+|win_OBB=3|draw_OBB=1|loss_OBB=6|gf_OBB=10|ga_OBB=35
+|win_BAS=2|draw_BAS=2|loss_BAS=6|gf_BAS=21|ga_BAS=35
+|win_FOR=1|draw_FOR=0|loss_FOR=9|gf_FOR=6|ga_FOR=35
+
+|col_QF=#D0F0C0|text_QF=Qualified for final
+|result1=QF
+|update=complete|source=[https://www.rsssf.org/tablesz/zwithist-reg.html rsssf.com]
+}}</onlyinclude>
+
+=== West ===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=West
+|res_col_header=Q
+|winpoints=2
+
+|team1=BER|name_BER=[[FC Bern]]
+|team2=CDF|name_CDF=[[FC La Chaux-de-Fonds]]
+|team3=SER|name_SER=[[Servette FC|Servette Genf]]
+|team4=NX |name_NX =[[Neuchâtel Xamax|FC Neuchâtel]]
+|win_BER=5|draw_BER=0|loss_BER=1|gf_BER=16|ga_BER=2
+|win_CDF=3|draw_CDF=0|loss_CDF=3|gf_CDF=13|ga_CDF=10
+|win_SER=2|draw_SER=0|loss_SER=4|gf_SER=10|ga_SER=11
+|win_NX =2|draw_NX =0|loss_NX =4|gf_NX =7|ga_NX =13
+
+|col_QF=#D0F0C0|text_QF=Qualified for final
+|result1=QF
+|update=complete|source=[https://www.rsssf.org/tablesz/zwithist-reg.html rsssf.com]
+}}</onlyinclude>
+
+== Final ==
+{{OneLegStart}}
+|colspan="3" style="background-color:#D0D0D0" align=center|'''31 March 1901'''
+{{OneLegResult|[[Grasshopper Club Zürich|Grasshopper]]||2–0|[[FC Bern|Bern]]}}
+|}
+The final was voided and repeated because the Grasshopper fielded an unqualified player. 
+
+;Replay
+{{OneLegStart}}
+|colspan="3" style="background-color:#D0D0D0" align=center|'''14 April 1901'''
+{{OneLegResult|'''[[Grasshopper Club Zürich|Grasshopper]]'''||2–0|[[FC Bern|Bern]]}}
+|}
+
+[[Grasshopper Club Zürich]] won the championship.
+
+== See also ==
+* [[1900–01 FC Basel season]]
+
+== Sources ==
+* [https://www.rsssf.org/tablesz/zwithist-reg.html Switzerland 1900-01 at RSSSF]
+
+{{Swiss Football League seasons}}
+{{1900–01 in European football (UEFA)}}
+
+{{DEFAULTSORT:1900-01 Swiss Serie A}}
+[[Category:Seasons in Swiss football]]
+[[Category:Swiss Football League seasons]]
+[[Category:1900–01 in Swiss football]]
+[[Category:1900–01 in European association football leagues|Swiss]]
