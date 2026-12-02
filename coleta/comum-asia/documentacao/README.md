@@ -9,6 +9,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Japonês | 60 (1965–2025) | 0 | 12190 | 27554 | 31272 | 40 | 57 / 3 | sim | 71d50064 | 0 | [jpn-1](jpn-1.md) |
 | Campeonato Sul-Coreano | 43 (1983–2025) | 0 | 7163 | 17984 | 24627 | 25 | 37 / 6 | sim | e04507f1 | 0 | [kor-1](kor-1.md) |
 | Campeonato Saudita | 69 (1957/58–2025/26) | 12 | 5965 | 7296 | 4801 | 43 | 35 / 8 | sim | 204e7d6d | 0 | [ksa-1](ksa-1.md) |
+| Campeonato dos Emirados Árabes Unidos | 53 (1973/74–2025/26) | 21 | 4581 | 3158 | 0 | 23 | 29 / 2 | não | — | 0 | [uae-1](uae-1.md) |
 
 ## Pendências de todas as competições
 
@@ -31,7 +32,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **ksa-1:** Autores dos gols só onde a RSSSF tem (1974/75-2005/06, com falhas: 1997/98 sem nenhum, 2003/04 66%) e a ESPN (2022/23-2025/26, 98-100%); 2006/07-2021/22 sem autores nem cartões. Fonte que resolveria: as súmulas do site da Saudi Pro League ou o FBref/Transfermarkt.
 - **ksa-1:** Placares diferentes entre a RSSSF e o ogol em uns 2 a 8 jogos por ano (listados em cada edição); ficou a fonte dos jogos do ano, conferida com a tabela da RSSSF. 1997/98, 2003/04, 2011/12: diferenças de 1 gol entre os jogos e a tabela da RSSSF.
 - **ksa-1:** Datas: 36 jogos sem data (finais antigas e playoffs da RSSSF sem data).
+- **uae-1:** 21 temporadas sem jogos (1974/75-1992/93, menos 1989/90, e 1994/95-1996/97): a RSSSF só tem a tabela, e em 1975/76-1982/83, 1984/85, 1986/87 e 1990/91 nem a página; o ogol só tem jogos de 2006/07 em diante. Nessas, só campeão e vice ou a tabela. Fonte que resolveria: o arquivo da federação ou da UAE Pro League, ou jornais da época.
+- **uae-1:** 2004/05: a RSSSF tem 160 dos 182 jogos (o ogol não tem o ano); a tabela não é conferida.
+- **uae-1:** Autores dos gols só onde a RSSSF tem (1997/98-2005/06); sem cartões, estádio e público (a ESPN não tem a liga). Fonte que resolveria: o site da UAE Pro League (uaeproleague.ae) ou o FBref.
+- **uae-1:** Diferenças de 1 gol entre os jogos e a tabela da RSSSF em 1998/99 e 2010/11; placares do ogol que não batem com a RSSSF em 2008/09 e 2009/10 (a tabela fecha com o ogol): listados em cada edição.
 
 ## Próximas competições
 
-- Fase 1 do plano único (`docs/coleta/plano-de-coleta.md`): 1ª divisão de todas as federações da AFC, na ordem do ranking de clubes da AFC (foto de 25/11/2026, no `COMECE-AQUI.md`, seção 3). Próxima: Emirados Árabes Unidos (`uae-1`), com o escopo antes. Como fazer: `COMECE-AQUI.md`, seção 4.
+- Fase 1 do plano único (`docs/coleta/plano-de-coleta.md`): 1ª divisão de todas as federações da AFC, na ordem do ranking de clubes da AFC (foto de 25/11/2026, no `COMECE-AQUI.md`, seção 3). Próxima: Irã (`irn-1`), com o escopo antes. Como fazer: `COMECE-AQUI.md`, seção 4.

@@ -5,8 +5,7 @@ primeiro o plano único `docs/coleta/plano-de-coleta.md`** (25/11/2026: ordem da
 deste arquivo). Leia também o guia geral `docs/agentes-internacionais-COMECE-AQUI.md`, com o formato do pacote, as pastas de cada agente e as
 regras de identidade dos clubes. Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 25/11/2026 (plano único de coleta adotado: ranking da AFC na seção 3; jpn-1, kor-1 e ksa-1 no
-banco; próxima uae-1, escopo antes).
+Última atualização: 02/12/2026 (uae-1 pronto, esperando o ok do commit; próxima irn-1, escopo antes).
 
 **Documentação completa:** `coleta/comum-asia/documentacao/`, gerada por `python coleta/comum-asia/documentar.py` a partir
 dos pacotes, do código e dos relatórios (uma ficha por competição e o índice `README.md`). Rode depois de toda
@@ -53,6 +52,7 @@ importação ou correção e mantenha à mão só as listas `LIGAS`, `PAIS` e `P
 | `jpn-1` Japonês | 60 (1965–2025) | 12.190 | 40 | 71d5006 (no GitHub) | sim |
 | `kor-1` Sul-Coreano | 43 (1983–2025) | 7.163 | 25 | e04507f (no GitHub) | sim |
 | `ksa-1` Saudita | 69 (1957/58–2025/26) | 5.965 | 43 | 204e7d6d (no GitHub) | sim |
+| `uae-1` Emiradense | 53 (1973/74–2025/26) | 4.581 | 23 | sem commit (espera o ok) | não |
 
 **Pasta comum (23/11):** cópia de `coleta/comum-sulamerica/` (ver seção 4). O `rsssf_asia.py` foi atualizado em 25/11 com
 a correção do `rsssf_sul.py` (autores em duas linhas, data no título da fase; plano, seção 2.3) e ainda não foi usado:
@@ -70,8 +70,8 @@ Foto de 25/11/2026, fixa (não muda depois). Depois da fase 1, a fase 2 (copas) 
 | 1 | Arábia Saudita | 121,298 | `ksa-1` | pronto (204e7d6d), no banco |
 | 2 | Japão | 111,174 | `jpn-1` | pronto (71d5006), no banco |
 | 3 | Coreia do Sul | 79,237 | `kor-1` | pronto (e04507f), no banco |
-| 4 | Emirados Árabes Unidos | 76,831 | `uae-1` | **em andamento** (escopo aprovado 25/11) |
-| 5 | Irã | 64,050 | `irn-1` | |
+| 4 | Emirados Árabes Unidos | 76,831 | `uae-1` | pronto (02/12), espera o ok do commit |
+| 5 | Irã | 64,050 | `irn-1` | **próximo** (escopo antes) |
 | 6 | Catar | 62,552 | `qat-1` | |
 | 7 | Tailândia | 56,197 | `tha-1` | |
 | 8 | Malásia | 45,642 | `mas-1` | |
@@ -121,9 +121,11 @@ posição publicada). Os slugs dos países novos são propostas (códigos FIFA);
 **Feito antes do plano único:**
 1. **Japão (`jpn-1`)**, **Coreia do Sul (`kor-1`)** e **Arábia Saudita (`ksa-1`)**: prontos, no GitHub e no banco.
    Recados de fim de coleta em `docs/coleta/pedidos-asia.md`; pendências na lista `PENDENCIAS` do `documentar.py`.
-2. **Emirados Árabes Unidos (`uae-1`): escopo aprovado em 25/11** (seção 7); coleta em andamento. Fontes: RSSSF em
-   `tablesu/` (`uaechamp.html` e `uaeNN.html`/`uaeNNNN.html`; páginas dos anos 1970-1990 curtas); a ESPN não tem a liga;
-   o ogol: achar o nome da competição.
+2. **Emirados Árabes Unidos (`uae-1`): pronto em 02/12**, teste de carga OK, esperando o ok do Guilherme (commit e push
+   juntos). Recado no fim de `docs/coleta/pedidos-asia.md`. Fontes: RSSSF em `tablesu/` (`uaechamp.html`, `uaeNN.html`),
+   ogol "liga-emiradense" (código 496; as edições vêm da página "temporada-a-temporada", sem seletor), Wikipédia.
+3. **Próxima: Irã (`irn-1`)**, com a proposta de escopo antes (plano 1.3; questões já anotadas abaixo: Takht Jamshid,
+   Azadegan, IPL, anos sem campeonato).
 
 **Como a Arábia Saudita foi feita (`coleta/ksa-1/`), bom modelo para liga só com RSSSF + ogol + ESPN:**
 
@@ -134,6 +136,12 @@ posição publicada). Os slugs dos países novos são propostas (códigos FIFA);
 | `fontes.py` | jogos e tabelas de cada fonte já com o nome do clube; tira a tabela do meio do campeonato e as repetidas; aplica `OGOL_CORRIGE` |
 | `clubes_ksa.py`, `campeoes_wiki.py`, `edicoes.py`, `explicacoes.py` | clubes; lista oficial de campeões (69 temporadas); eras e fases do playoff; correções com prova |
 | `importar.py`, `relatorio.py` | pacote, conferência (tabela da RSSSF, RSSSF x ogol, ESPN) e relatório |
+
+**Como os Emirados foram feitos (`coleta/uae-1/`):** mesma receita da Arábia Saudita (`baixar_rsssf.py`, `baixar_ogol.py`,
+`baixar_wikipedia.py`, `ler_rsssf.py` com o "bloco" de cada jogo, `fontes.py`, `clubes_uae.py`, `campeoes_wiki.py` com o
+"rowspan" da tabela da Wikipédia, `importar.py`, `relatorio.py`). Casos: 1993/94 pela tabela de confrontos; 1997/98 em
+duas fases com bônus; 2003/04 em grupos e playoffs de classificação; desempates do título; `awd` da RSSSF sobre o ogol;
+placar divergente: fica o que fecha a tabela da RSSSF.
 
 **Coreia do Sul (`kor-1`): escopo decidido pelo agente em 24/11** (o Guilherme pediu que o agente pesquisasse e decidisse):
 - **K League (1ª divisão profissional) de 1983 a 2025.** A liga semiprofissional (1964-2002) fica de fora: torneio de uma

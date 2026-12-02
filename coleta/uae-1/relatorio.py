@@ -1,0 +1,99 @@
+"""Escreve o relatório da coleta (docs/coleta/uae-1.md) a partir do pacote e de data/coleta/uae-1/conferencia_detalhe.json.
+
+Uso: python coleta/uae-1/relatorio.py   (rode depois do importar.py)
+"""
+from __future__ import annotations
+
+import csv
+import json
+import sys
+from collections import Counter
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+RAIZ = AQUI.parent.parent
+PACOTE = RAIZ / "data" / "coleta" / "uae-1" / "pacote"
+ARQ = RAIZ / "docs" / "coleta" / "uae-1.md"
+
+CABECALHO = """# Campeonato dos Emirados Árabes Unidos (1ª divisão) — coleta de dados
+
+Gerado por `python coleta/uae-1/relatorio.py` depois do `importar.py`. Pacote em `data/coleta/uae-1/pacote/`.
+
+**Edições:** {n_ed}, de 1973/74 a 2025/26 (escopo aprovado pelo Guilherme em 25/11/2026): UAE Football League até 2007/08 e
+UAE Pro League depois. O título de 1973/74 (Al-Oroba, hoje Sharjah) era "experimental" e foi declarado oficial pela
+federação em 2001. 1990/91 (Guerra do Golfo) e 2019/20 (covid) sem campeão. Os torneios regionais de antes de 1973
+ficam de fora. Campeão e vice: a lista da Wikipédia em inglês ("UAE Pro League"), igual à da RSSSF (`uaechamp.html`) nas
+53 temporadas. Títulos: Al-Ain 15, Shabab Al-Ahli 9, Al-Wasl 8, Sharjah 6, Al-Wahda 4, Al-Nasr 3, Al-Shabab 3, Al-Jazira 3.
+
+**Fora do pacote:** a Copa do Presidente, a Copa da Liga, a Supercopa, a 2ª divisão, a repescagem e a "Super League" de
+1995/96 (torneio dos 6 primeiros depois da liga, ganho pelo Al-Nasr; o campeão oficial é o Sharjah, 1º da liga).
+
+**Fontes:** RSSSF (`data/coleta/uae-1/rsssf/`, pasta `tablesu/` do site: tabelas de vários anos de 1973/74 a 1996/97,
+a tabela de confrontos de 1993/94 e os jogos de 1997/98 a 2024/25, com autores dos gols até 2005/06); ogol (competição
+"liga-emiradense", jogos de 2006/07 a 2025/26: `data/coleta/uae-1/ogol/` e `data/cache/ogol-uae-1/`, para os escudos);
+Wikipédia em inglês (campeões e vices; identidade dos clubes). A ESPN não tem a liga.
+
+**Clubes:** {n_cl}. Nome árabe com hífen, na grafia do ogol; homônimos com a cidade (Al-Wahda de Abu Dhabi, Al-Nasr de
+Dubai, Al-Shabab de Dubai, Al-Arabi de Umm Al Quwain, Al-Urooba de Fujairah). Identidade (decisão do Guilherme, 25/11):
+o Shabab Al-Ahli continua o Al-Ahli de Dubai (fusão de 2017 com o Al-Shabab e o Dubai CSC, que ficam separados); Sharjah
+= Al-Oroba; Emirates Club = Oman Club (Ras Al Khaimah, 1969); Khor Fakkan = Al-Khaleej (1981); o Al-Shaab fica separado.
+Regras em `coleta/uae-1/clubes_uae.py`.
+
+**Regras:** placar oficial; jogo decidido fora de campo (`awd`) com o placar dado e o de campo na observação. Jogos: da
+RSSSF até 2005/06 e do ogol de 2006/07 em diante; onde os dois discordam, fica o placar que fecha a tabela da RSSSF (e o
+`awd` da RSSSF vale sobre o ogol). Classificação: a tabela da RSSSF, com o campeão e o vice oficiais em cima (1997/98: a
+2ª fase e depois a 1ª; 2003/04: o grupo final e os playoffs de classificação). Pontos por vitória tirados da tabela: 2 até
+1994/95 (a tabela de 1987/88 fecha com 3) e 3 de 1995/96 em diante; bônus e punições em `ajuste_pontos`. Desempate do título
+(fase "Desempate do título", fora da tabela) em 1989/90, 1993/94 e 2005/06. Rebaixado: o marcado na tabela da RSSSF.
+Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+
+**Conferência:** a tabela calculada dos jogos contra a da RSSSF (só nas temporadas com a fase de liga completa); os
+placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
+
+**Edições sem jogos:** {sem_jogos}.
+
+**Resumo:** {n_j} jogos, {n_g} gols com autor; sem cartões (nenhuma fonte acessível os tem).
+"""
+
+
+def ler(nome: str) -> list[dict]:
+    with (PACOTE / f"{nome}.csv").open(encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def main() -> None:
+    sys.stdout.reconfigure(encoding="utf-8")
+    ed, part, gols, clubes, conf, art = (ler(n) for n in ("edicoes", "partidas", "gols", "clubes", "conferencia", "artilheiros"))
+    det = {x["temporada"]: x for x in json.loads((PACOTE.parent / "conferencia_detalhe.json").read_text(encoding="utf-8"))}
+    por = Counter(p["temporada"] for p in part)
+    sem = [e["temporada"] for e in ed if not por[e["temporada"]]]
+    out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols),
+                            sem_jogos=f"{len(sem)} ({', '.join(sem)})").strip(), "",
+           "| Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |", "|---|---|---|---|---|---|---|---|"]
+    cf = {c["temporada"]: c for c in conf}
+    for e in ed:
+        t = e["temporada"]
+        out.append(f"| {t} | {e['num_clubes']} | {cf[t]['jogos']} | {cf[t]['gols']} | {cf[t]['gols_com_autor']} | "
+                   f"{det[t]['fonte_jogos']} | {e['campeao'] or '—'} | {e['vice'] or '—'} |")
+    out += ["", "## Conferência e observações, edição a edição", ""]
+    arts = {}
+    for a in art:
+        arts.setdefault(a["temporada"], []).append(a)
+    for e in ed:
+        t = e["temporada"]
+        d = det[t]
+        linhas = [f"### {t}", "", f"- Formato: {d['formato']}.", f"- Jogos: {d['fonte_jogos']}."]
+        linhas += [f"- {o}." for o in d["obs"]]
+        for fonte, (ok, dif) in d["conf"].items():
+            linhas.append(f"- {fonte}: {ok} placares iguais, {dif} diferentes.")
+        if d["difs"]:
+            linhas.append("- Diferenças: " + "; ".join(d["difs"]) + ".")
+        if t in arts:
+            linhas.append("- Artilheiro: " + "; ".join(f"{a['jogador']} ({a['clube']}), {a['gols']}" for a in arts[t]) + ".")
+        out += linhas + [""]
+    ARQ.write_text("\n".join(out), encoding="utf-8")
+    print("relatório:", ARQ)
+
+
+if __name__ == "__main__":
+    main()

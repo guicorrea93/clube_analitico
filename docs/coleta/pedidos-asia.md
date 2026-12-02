@@ -156,3 +156,31 @@ homônimos com a cidade (Al-Ahli de Jeddah, Al-Wehda de Meca...). Nenhum colide 
 
 **Ao retomar:** a próxima liga é o Irã (`irn-1`), com as decisões de escopo antes. Os achados da revisão para a Ásia entram
 pela `docs/revisao/achados.csv` (`quem_corrige` = `coleta-asia`).
+
+## Recado de fim de coleta — uae-1 — 02/12/2026
+
+1. **Feito:** Campeonato dos Emirados Árabes Unidos (`uae-1`), 53 edições (1973/74 a 2025/26), 4.581 jogos, 23 clubes
+   (todos `UAE`), 3.158 gols com autor, sem cartões. Fontes: RSSSF (tabelas antigas, tabela de confrontos de 1993/94,
+   jogos de 1997/98 a 2024/25, autores até 2005/06), ogol (jogos de 2006/07 a 2025/26), Wikipédia (campeões e vices,
+   identidade dos clubes). Pacote em `data/coleta/uae-1/pacote/`, relatório em `docs/coleta/uae-1.md`, ficha em
+   `coleta/comum-asia/documentacao/uae-1.md`.
+2. **Commit:** o deste recado (`Coleta Ásia: Campeonato dos Emirados Árabes Unidos (uae-1), 1973/74-2025/26`).
+3. **Teste de carga:** `uae-1: 53 edições, 4581 jogos, 23 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `uae-1`; **país novo: Emirados Árabes Unidos (`UAE`, AFC)**: foi à Copa de 1990, deve haver bandeira;
+   - 21 edições sem jogos (só campeão e vice, ou a tabela final); 1990/91 e 2019/20 sem campeão (2019/20 com os 133
+     jogos até a parada);
+   - fases especiais: 1997/98 "Primeira fase" e "Segunda fase" (bônus no `ajuste_pontos`); 2003/04 "Primeira fase"
+     (2 grupos), "Grupo final" e "Disputa do 5º/7º/9º/11º lugar"; "Desempate do título" (fora da tabela) em 1989/90,
+     1993/94 e 2005/06;
+   - 8 `ajuste_pontos` (bônus de 1997/98 e 1999/00, uma punição em 2000/01); 5 jogos `awd`;
+   - escudos: calendários do ogol em `data/cache/ogol-uae-1/` (2006/07-2025/26).
+5. **Decisões:** do Guilherme (25/11): 1973/74 a 2025/26; Shabab Al-Ahli = continuação do Al-Ahli de Dubai (9 títulos);
+   Al-Shabab de Dubai e Dubai CSC separados; Al-Oroba = Sharjah. Do agente: Emirates Club = Oman Club (mesma linhagem em
+   Ras Al Khaimah); Khor Fakkan = Al-Khaleej; a "Super League" de 1995/96 fora (torneio à parte); onde ogol e RSSSF
+   discordam, o placar que fecha a tabela da RSSSF. Nada esperando o Guilherme.
+6. **Não coletado / pendências:** jogos das 21 temporadas antigas; 2004/05 com 160 de 182 jogos; autores só de 1997/98 a
+   2005/06; sem cartões, estádio e público. Fontes que resolveriam: site da UAE Pro League, FBref, arquivo da federação.
+7. **Onde a revisão deve olhar primeiro:** 1997/98 e 2003/04 (classificação montada pelas fases); as 3 edições com
+   desempate do título; `clubes_uae.py` (fusão de 2017, Emirates/Oman Club, os dois Dibba).
+8. **Próxima competição:** Irã (`irn-1`), depois das decisões de escopo do Guilherme.

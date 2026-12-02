@@ -1,0 +1,16 @@
+{
+ "slug": "uae-1",
+ "nome": "Campeonato dos Emirados Árabes Unidos",
+ "nome_curto": "Emiradense",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "UAE",
+ "pais_nome": "Emirados Árabes Unidos",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Emiradense",
+ "menu_painel": "Emirados Árabes Unidos · 1ª divisão",
+ "do_painel": "do Campeonato Emiradense",
+ "o_painel": "o Campeonato Emiradense",
+ "observacao": "UAE Football League (1973/74-2007/08) e UAE Pro League (2008/09 em diante); 1973/74 declarado oficial em 2001"
+}

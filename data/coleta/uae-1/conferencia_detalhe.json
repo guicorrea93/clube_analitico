@@ -1,0 +1,559 @@
+[
+{
+"temporada": "1973/74",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 3 clubes"
+},
+{
+"temporada": "1974/75",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 6 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1975/76",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só campeão e vice"
+},
+{
+"temporada": "1976/77",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só campeão e vice"
+},
+{
+"temporada": "1977/78",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só campeão e vice"
+},
+{
+"temporada": "1978/79",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só campeão e vice"
+},
+{
+"temporada": "1979/80",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só campeão e vice"
+},
+{
+"temporada": "1980/81",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só campeão e vice"
+},
+{
+"temporada": "1981/82",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só campeão e vice"
+},
+{
+"temporada": "1982/83",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 1 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1983/84",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 9 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1984/85",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só campeão e vice"
+},
+{
+"temporada": "1985/86",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 8 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1986/87",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só campeão e vice"
+},
+{
+"temporada": "1987/88",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 12 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1988/89",
+"difs": [],
+"obs": [
+"a RSSSF tem só 2 jogo(s) da liga: ficam de fora"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 12 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1989/90",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 13 clubes (jogos incompletos); desempate do título"
+},
+{
+"temporada": "1990/91",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só campeão e vice"
+},
+{
+"temporada": "1991/92",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 16 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1992/93",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 12 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1993/94",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF (tabela de confrontos)",
+"formato": "pontos corridos, 10 clubes; desempate do título"
+},
+{
+"temporada": "1994/95",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 10 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1995/96",
+"difs": [],
+"obs": [
+"a \"Super League\" dos 6 primeiros, disputada depois da liga e ganha pelo Al-Nasr, é outro torneio: o campeão oficial de 1995/96 é o Sharjah, 1º da liga (lista oficial)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 10 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1996/97",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 10 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1997/98",
+"difs": [],
+"obs": [
+"duas fases: a 1ª com 10 clubes; os 8 primeiros foram à 2ª com bônus de 3, 2 e 1 ponto aos três primeiros da 1ª fase (o bônus está no ajuste_pontos)",
+"Al-Ain: +1 ponto(s) na tabela da RSSSF (bônus da 1ª fase)",
+"Sharjah: +2 ponto(s) na tabela da RSSSF (bônus da 1ª fase)",
+"Al-Wahda de Abu Dhabi: +3 ponto(s) na tabela da RSSSF (bônus da 1ª fase)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "duas fases de pontos corridos (10 clubes e depois 8, com bônus)"
+},
+{
+"temporada": "1998/99",
+"difs": [
+"tabela, Sharjah: RSSSF {'jogos': 33, 'vitorias': 9, 'empates': 10, 'derrotas': 14, 'gols_pro': 43, 'gols_contra': 58, 'pontos': 37}, jogos {'jogos': 33, 'vitorias': 9, 'empates': 10, 'derrotas': 14, 'gols_pro': 43, 'gols_contra': 60, 'pontos': 37}"
+],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "1999/00",
+"difs": [],
+"obs": [
+"Al-Ain: +1 ponto(s) na tabela da RSSSF (punição ou bônus)",
+"Al-Nasr de Dubai: +4 ponto(s) na tabela da RSSSF (punição ou bônus)",
+"Al-Wahda de Abu Dhabi: +3 ponto(s) na tabela da RSSSF (punição ou bônus)",
+"Al-Wasl: +2 ponto(s) na tabela da RSSSF (punição ou bônus)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2000/01",
+"difs": [],
+"obs": [
+"Ittihad Kalba: -1 ponto(s) na tabela da RSSSF (punição ou bônus)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2001/02",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2002/03",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2003/04",
+"difs": [],
+"obs": [
+"fase de grupos (2 grupos de 6), grupo final dos 2 primeiros de cada grupo e playoffs de ida e volta pelo 5º, 7º, 9º e 11º lugares; sem rebaixamento"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "dois grupos de 6, grupo final de 4 e playoffs de classificação"
+},
+{
+"temporada": "2004/05",
+"difs": [],
+"obs": [
+"a RSSSF tem 160 dos 182 jogos da fase de liga"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes (jogos incompletos)"
+},
+{
+"temporada": "2005/06",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes; desempate do título"
+},
+{
+"temporada": "2006/07",
+"difs": [],
+"obs": [],
+"conf": {
+"RSSSF": [
+132,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2007/08",
+"difs": [],
+"obs": [
+"Hatta x Al-Dhafra: placar da RSSSF (o ogol dá 2-1)"
+],
+"conf": {
+"RSSSF": [
+132,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2008/09",
+"difs": [
+"2008-09-19 Al-Jazira 1-1 Al-Wahda de Abu Dhabi (RSSSF 4-0)"
+],
+"obs": [
+"Al-Shabab de Dubai x Al-Wasl: placar da RSSSF (o ogol dá 3-2)"
+],
+"conf": {
+"RSSSF": [
+131,
+1
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2009/10",
+"difs": [
+"2009-09-28 Shabab Al-Ahli 1-3 Al-Wahda de Abu Dhabi (RSSSF 1-2)",
+"2010-01-28 Al-Dhafra 1-4 Ajman (RSSSF 4-2)",
+"2010-01-29 Emirates Club 1-1 Sharjah (RSSSF 3-2)",
+"2010-01-30 Al-Wasl 1-2 Baniyas (RSSSF 3-3)",
+"2010-02-03 Al-Wahda de Abu Dhabi 2-1 Shabab Al-Ahli (RSSSF 3-1)"
+],
+"obs": [
+"Emirates Club x Al-Wasl: placar da RSSSF (o ogol dá 4-0)"
+],
+"conf": {
+"RSSSF": [
+127,
+5
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2010/11",
+"difs": [
+"tabela, Al-Nasr de Dubai: RSSSF {'jogos': 22, 'vitorias': 10, 'empates': 5, 'derrotas': 7, 'gols_pro': 34, 'gols_contra': 30, 'pontos': 35}, jogos {'jogos': 22, 'vitorias': 10, 'empates': 5, 'derrotas': 7, 'gols_pro': 35, 'gols_contra': 30, 'pontos': 35}",
+"tabela, Ittihad Kalba: RSSSF {'jogos': 22, 'vitorias': 6, 'empates': 2, 'derrotas': 14, 'gols_pro': 39, 'gols_contra': 56, 'pontos': 20}, jogos {'jogos': 22, 'vitorias': 6, 'empates': 2, 'derrotas': 14, 'gols_pro': 39, 'gols_contra': 57, 'pontos': 20}"
+],
+"obs": [],
+"conf": {},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2011/12",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2012/13",
+"difs": [],
+"obs": [
+"1 jogo(s) que faltam no ogol entraram pela RSSSF"
+],
+"conf": {
+"RSSSF": [
+181,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2013/14",
+"difs": [],
+"obs": [
+"1 jogo(s) que faltam no ogol entraram pela RSSSF"
+],
+"conf": {
+"RSSSF": [
+181,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2014/15",
+"difs": [],
+"obs": [],
+"conf": {
+"RSSSF": [
+182,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2015/16",
+"difs": [],
+"obs": [],
+"conf": {
+"RSSSF": [
+182,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2016/17",
+"difs": [],
+"obs": [],
+"conf": {
+"RSSSF": [
+182,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2017/18",
+"difs": [],
+"obs": [],
+"conf": {
+"RSSSF": [
+132,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2018/19",
+"difs": [],
+"obs": [],
+"conf": {
+"RSSSF": [
+182,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2019/20",
+"difs": [],
+"obs": [
+"temporada abandonada pela covid (lista oficial: cancelada); jogos e tabela até a parada, sem campeão",
+"0 jogo(s) que faltam no ogol entraram pela RSSSF"
+],
+"conf": {
+"RSSSF": [
+133,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes (jogos incompletos)"
+},
+{
+"temporada": "2020/21",
+"difs": [],
+"obs": [],
+"conf": {
+"RSSSF": [
+182,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2021/22",
+"difs": [],
+"obs": [
+"1 jogo(s) que faltam no ogol entraram pela RSSSF"
+],
+"conf": {
+"RSSSF": [
+181,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2022/23",
+"difs": [],
+"obs": [],
+"conf": {
+"RSSSF": [
+182,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2023/24",
+"difs": [],
+"obs": [],
+"conf": {
+"RSSSF": [
+182,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2024/25",
+"difs": [],
+"obs": [],
+"conf": {
+"RSSSF": [
+182,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2025/26",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+}
+]
