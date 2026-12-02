@@ -42,7 +42,7 @@ NIVEL_FASE = {"": 0, "Apertura": 0, "Clausura": 0, "Grupo do rebaixamento": 0, "
               "Disputa do 3º lugar": 5,
               # o reducido (playoff pelo 2º acesso) e a promoção contra a 1ª divisão não mudam a ordem da classificação
               "Reducido": 0, "Reducido: 1ª fase": 0, "Reducido: 2ª fase": 0, "Reducido: 3ª fase": 0, "Reducido: oitavas de final": 0,
-              "Reducido: quartas de final": 0, "Reducido: semifinal": 0, "Reducido: final": 0, "Promoção (contra a 1ª divisão)": 0}
+              "Reducido: quartas de final": 0, "Reducido: semifinal": 0, "Reducido: final": 0, "Desempate da promoção (contra a 1ª divisão)": 0}
 WIKI: dict[str, str] = {}
 TOPS: dict[str, list] = {}
 TOPS_FONTE: dict[str, str] = {}
@@ -53,7 +53,7 @@ ARTILHEIROS_CORRIGE: dict[str, list[tuple[str, str, int]]] = {}
 MATA = {"Oitavas de final", "Quartas de final", "Semifinal", "Final", "Desempate do título", "Desempate do 2º lugar", "Desempate do rebaixamento",
         "Desempate do 1º turno", "Desempate do grupo", "Disputa do 3º lugar", "Reducido", "Reducido: 1ª fase", "Reducido: 2ª fase",
         "Reducido: 3ª fase", "Reducido: oitavas de final", "Reducido: quartas de final", "Reducido: semifinal", "Reducido: final",
-        "Promoção (contra a 1ª divisão)"}
+        "Desempate da promoção (contra a 1ª divisão)"}
 
 
 def nome_fase(f: str, fases: set[str]) -> str:
@@ -174,7 +174,7 @@ TABELA_OFICIAL: set[str] = set()
 _NOME_LISTA: dict[str, str] = {}
 VICES: dict[str, str] = {}
 VICES_WIKI: dict[str, str] = {}
-PROMOCAO = "Promoção (contra a 1ª divisão)"
+PROMOCAO = "Desempate da promoção (contra a 1ª divisão)"
 SEM_CAMPEAO_WIKI: dict[str, str] = {}
 TERCEIROS: dict[str, str] = {}
 
@@ -635,16 +635,19 @@ def relatorio(eds: list[dict]) -> None:
               "vira \"<clube> (time B)\".", "",
               "**Fora do pacote:** Torneo Preparación de 1937 e 1944, Copa de Honor de 1964, o torneio de 1933 por duas vagas na "
               "1ª divisão (página de 1932), o Torneo Apertura de 1986 e o playoff por uma vaga na Primera A de 1986/87 (transição), "
-              "os torneios de reclassificação da Primera A (1967-1970) e as promoções contra a 3ª divisão.", "",
+              "os torneios de reclassificação da Primera A (1967-1970) e os playoffs contra a 3ª divisão (\"Playoff to confirm "
+              "participation in Nacional B\" de 1987/88 a 1991/92, o torneio de reclassificação de 1995/96 e os \"Promotion/"
+              "Relegation Playoff\" de 2ª x 3ª de 1997/98 a 2007/08 e de 2011/12).", "",
               "**Fontes:** RSSSF (uma página por temporada, `data/coleta/arg-2/rsssf/arg2-*.html`, 1903-2009/10; de 2010/11 em "
               "diante, a seção da 2ª divisão das páginas anuais em `data/coleta/arg-1/rsssf/`): base de jogos, fases, grupos, "
               "rodadas, datas e autores dos gols; as tabelas da página e o índice `arg2hist.html` são a conferência. ESPN (liga "
               "`arg.2`, de 2008 em diante; em 2007 ela só tem os jogos agendados, sem resultado): hora, estádio, público, gols com "
               "minuto e cartões. Wikipédia em inglês (Intermedia 1911-1926, Primera B Metropolitana 1899-1910 e 1927-1985, "
               "Primera Nacional 1986/87 em diante): segunda fonte do campeão e do vice.", "",
-              "**Regras:** o placar é o da RSSSF. O reducido (playoff pelo 2º acesso) e a promoção contra a 1ª divisão são fases "
-              "próprias (\"Reducido: ...\", \"Promoção (contra a 1ª divisão)\"); os desempates de acesso, de vaga e de "
-              "rebaixamento começam por \"Desempate\" e não contam na tabela. Jogo suspenso que não foi repetido fica com o "
+              "**Regras:** o placar é o da RSSSF. O reducido (playoff pelo 2º acesso) é fase própria (\"Reducido: ...\"). "
+              "A promoção contra a 1ª divisão (\"Desempate da promoção (contra a 1ª divisão)\") e os desempates de acesso, de vaga "
+              "e de rebaixamento começam por \"Desempate\" e não contam na tabela; os clubes da 1ª divisão que só jogam a promoção "
+              "ficam fora da classificação. Jogo suspenso que não foi repetido fica com o "
               "placar (as tabelas o contam); clube que abandonou o campeonato tem os jogos anulados (1931). A classificação é a "
               "tabela publicada quando ela fecha com todos os clubes; sem isso, calculada pela fase alcançada e pelos pontos da "
               "temporada regular; o campeão da lista fica em 1º e o vice da Wikipédia em 2º. Pontos por vitória: 2 até 1994/95 e "

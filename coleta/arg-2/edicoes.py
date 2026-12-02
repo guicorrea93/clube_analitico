@@ -38,7 +38,8 @@ RELATORIO = RAIZ / "docs" / "coleta" / f"{SLUG}.md"
 
 # título que encerra o trecho da 2ª divisão numa página (quando a edição não diz a linha final); vale depois do 1º jogo
 FIM_PADRAO = (r"^(\d{4}(/\d{2,4})? \((1st|2nd|3rd|4th|5th)|\d{4}(/\d{2,4})?\.$|list of|all-time|About this document|"
-              r"Copa de Honor|Torneo Preparaci|Primera A\s+Reclassification|Reclassification\s*$|"
+              r"Copa de Honor|Torneo Preparaci|Primera A\s+Reclassification|Reclassification(\s*$|\s+tournament)|"
+              r"Playoff to confirm participation|"
               r"Promotion/Relegation Playoffs? (2nd|second)/(3rd|third)|Promotion/Relegation Playoff 2nd/3rd|Third Level|"
               r"Primera B Metropolitan|Torneo Argentino|Federal A\b|AFA Third|Metropolitan third)")
 
@@ -184,6 +185,7 @@ _FASES_B: dict[int, list] = {
 # grupos curtos que decidem o acesso, com rodadas (o leitor comum volta à fase de liga no "Round 1" depois de um desempate):
 # a fase vem pela faixa de linhas
 _DA = "Desempate do acesso"
+PROMOCAO = "Desempate da promoção (contra a 1ª divisão)"   # não conta na tabela; os clubes da 1ª ficam fora da classificação
 _ZONAS_B: dict[int, list] = {
     1963: [("arg2-63", 578, 625, _DA, "")],    # Tie-break: Ferro, Sarmiento, Unión e San Telmo pela vaga na 1ª divisão
     1964: [("arg2-64", 838, 914, _DA, "")],    # Tie-Break Round: Platense, All Boys, Español, Nueva Chicago e Almagro
@@ -221,9 +223,17 @@ _ZONAS: dict[str, list] = {
     "1997/98": [("arg2-98", 18, 489, None, "Interior"), ("arg2-98", 489, 952, None, "Metropolitana"),
                 ("arg2-98", 955, 1115, _FF, "A"), ("arg2-98", 1115, 1278, _FF, "B"),
                 ("arg2-98", 1340, 1499, None, "Interior"), ("arg2-98", 1499, 1662, None, "Metropolitana")],
+    # "Promotion/Relegation Playoff(s)" contra a 1ª divisão; o "Interior Relegation Playoff" e o "Playoff against 18th/19th
+    # Place" são entre clubes da 2ª
+    "2004/05": [("arg2-05", 1141, 1156, PROMOCAO, ""), ("arg2-05", 1186, 1195, "Desempate do rebaixamento", "")],
+    "2005/06": [("arg2-06", 1187, 1202, PROMOCAO, "")],
+    "2006/07": [("arg2-07", 987, 1003, PROMOCAO, ""), ("arg2-07", 1034, 1038, "Desempate do rebaixamento", "")],
+    "2013/14": [("arg2014", 2151, 2154, _DA, "")],   # Independiente x Huracán, empatados em 3º, pela vaga na 1ª divisão
 }
+# linha onde começa o playoff contra a 3ª divisão (fora do escopo), quando o título não fecha o trecho sozinho
+_FIM_N = {1997: 1750, 1998: 908, 2002: 1185, 2003: 1188, 2004: 1197, 2005: 1221, 2006: 1039, 2007: 745}
 # 2010/11 em diante: (página anual, início e fim da seção da 2ª divisão)
-_ANUAL = {2010: ("arg2011", 784, 1497), 2011: ("arg2012", 1139, 1864), 2012: ("arg2013", 1465, 2160), 2013: ("arg2014", 1444, 2215)}
+_ANUAL = {2010: ("arg2011", 784, 1497), 2011: ("arg2012", 1139, 1844), 2012: ("arg2013", 1465, 2160), 2013: ("arg2014", 1444, 2215)}
 for _a, _c in _CAMP_N.items():
     _t = f"{_a}/{(_a + 1) % 100:02d}"
     if _a in _ANUAL:
@@ -232,7 +242,7 @@ for _a, _c in _CAMP_N.items():
         _tr = [("arg2-87", 527, None)]
     else:
         _fim = _a + 1
-        _tr = [(f"arg2-{_fim % 100:02d}" if _fim < 2010 else f"arg2-{_fim}", 0, None)]
+        _tr = [(f"arg2-{_fim % 100:02d}" if _fim < 2010 else f"arg2-{_fim}", 0, _FIM_N.get(_a))]
     _nome = "Nacional B" if _a < 1996 else "Primera B Nacional"
     EDICOES.append(_e(_t, _a, _a + 1, _tr, f"{_nome} {_t}", _c))
     EDICOES[-1].zonas = _ZONAS.get(_t, [])

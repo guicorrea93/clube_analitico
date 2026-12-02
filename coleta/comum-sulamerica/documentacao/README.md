@@ -15,7 +15,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Equatoriano | 68 (1957–2025) | 0 | 14175 | 9900 | 15883 | 63 | 48 / 20 | sim | c887a7d4 | 18 | [ecu-1](ecu-1.md) |
 | Campeonato Boliviano | 94 (1950–2025) | 22 | 8563 | 21225 | 4996 | 77 | 42 / 10 | sim | c887a7d4 | 0 | [bol-1](bol-1.md) |
 | Campeonato Venezuelano | 106 (1921–2025) | 25 | 13580 | 6816 | 6744 | 108 | 48 / 23 | sim | 331278b9 | 0 | [ven-1](ven-1.md) |
-| Segunda Divisão Argentina | 142 (1899–2025) | 28 | 38579 | 23882 | 41159 | 208 | 41 / 65 | não | — | 0 | [arg-2](arg-2.md) |
+| Segunda Divisão Argentina | 142 (1899–2025) | 28 | 38503 | 23849 | 41134 | 204 | 42 / 64 | sim | c8fef51f | 0 | [arg-2](arg-2.md) |
 
 ## Pendências de todas as competições
 

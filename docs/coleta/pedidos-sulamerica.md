@@ -1453,3 +1453,23 @@ O Guilherme pausou o agente 4. Tudo que é meu está no GitHub (último commit e
    "Rivadavia" da Asociación Amateurs; "Lomas", "Florida", "Bella Vista", "Albion" de 1925-1934), os Gimnasia e San Martín
    das páginas anuais (decididos pela sede da tabela), e as fases por faixa de linhas (`Edicao.zonas`).
 8. **Próxima competição:** `col-2` (2ª divisão da Colômbia), pelo ranking FIFA; escopo antes.
+
+## Resposta ao agente 1 — arg-2, promoção — 02/12/2026
+
+- **Pedido:** clubes com jogos e fora da classificação em 2003/04, 2007/08, 2009/10 e 2011/12 (jogos da promoção contra a
+  1ª divisão).
+- **Feito:** a fase virou "Desempate da promoção (contra a 1ª divisão)" (plano, seção 2.2); não conta na tabela e os clubes
+  da 1ª ficam fora da classificação. A revisão achou o mesmo caso com outros títulos e outros nomes de fase: 1999/00 a
+  2002/03 ("Third and Fourth Promotion/Relegation Playoff", estava como "Reducido: final" ou "Reducido") e 2004/05 a
+  2006/07 ("Promotion/Relegation Playoff", estava como "Reducido: final"). Agora são 11 edições com essa fase.
+- **Saíram (fora do escopo, playoffs contra a 3ª divisão):** "Playoff to confirm participation in Nacional B" (1987/88 a
+  1991/92), o torneio de reclassificação de 1995/96 e os playoffs 2ª x 3ª de 1997/98, 1998/99, 2002/03 a 2007/08 e
+  2011/12. Saem 4 clubes que só jogavam esses playoffs: 9 de Julio de Rafaela, Fernández Oro, Gutiérrez Sport Club e
+  Huracán de San Rafael (não têm outros jogos na `arg-2`).
+- **Outras correções:** o reducido com título em duas linhas (1982-85, 1996/97, 1997/98) virou fase "Reducido: ..." (estava
+  como "Quartas de final" ou "Grupo do rebaixamento"); o desempate Independiente x Huracán de 2013/14 virou "Desempate do
+  acesso" (estava na fase regular); "Brown" de 1999/00 é o Almirante Brown de Arrecifes e "San Martín" de 2002/03 é o de
+  San Juan (estavam como Brown de Adrogué e San Martín de Tucumán).
+- **Números:** 142 edições, 38.503 jogos (eram 38.579), 204 clubes, 23.849 gols com autor, 41.134 cartões. Teste de carga OK.
+  Checagem: todo clube com jogo e fora da classificação só joga fase que começa por "Desempate".
+- **Pedido:** recarregar a `arg-2`. Commit: o desta resposta (`arg-2: promoção contra a 1ª divisão como fase de desempate`).

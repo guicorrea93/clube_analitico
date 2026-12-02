@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 142, de 1899 a 2025; 28 sem jogos.
-- **Jogos:** 38579 (38223 com placar); **gols:** 107863; **gols com autor:** 23882 (22%); **cartões:** 41159.
-- **Clubes:** 208; **artilheiros:** 19 edições com artilheiro (21 linhas, com empates).
+- **Jogos:** 38503 (38147 com placar); **gols:** 107692; **gols com autor:** 23849 (22%); **cartões:** 41134.
+- **Clubes:** 204; **artilheiros:** 19 edições com artilheiro (21 linhas, com empates).
 - **Classificação final:** 114 edições; **tabelas publicadas guardadas para conferência:** 2902 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** sim; **último commit do pacote:** c8fef51f.
 - **Observação da competição:** 2ª divisão argentina de 1899 a 2025, com o nome de cada época: Segunda División (1899-1910), Intermedia (1911-1926), Primera División B (1927-1932), Segunda División (1933-1948), Primera B (1949-1985), Nacional B (1986/87-1995/96), Primera B Nacional (1996/97-2018/19) e Primera Nacional (2019/20 em diante). Uma edição por título (lista de campeões da RSSSF): ligas rivais em 1912-1914, 1919-1926 e 1934; dois campeonatos em 1976; duas zonas em 2014. Times reservas campeões ou participantes entram como clube à parte ("<clube> (reservas)"). A AFA conta a história da Primera Nacional desde 1986/87; a Primera B antiga seguiu como Primera B Metropolitana (hoje a 3ª divisão).
 
 ## 2. Edições, fontes e regras
@@ -47,17 +47,17 @@ houver fonte).
 
 **Fontes:** RSSSF (uma página por temporada, `data/coleta/arg-2/rsssf/arg2-*.html`, 1903-2009/10; de 2010/11 em diante, a seção da 2ª divisão das páginas anuais em `data/coleta/arg-1/rsssf/`): base de jogos, fases, grupos, rodadas, datas e autores dos gols; as tabelas da página e o índice `arg2hist.html` são a conferência. ESPN (liga `arg.2`, de 2008 em diante; em 2007 ela só tem os jogos agendados, sem resultado): hora, estádio, público, gols com minuto e cartões. Wikipédia em inglês (Intermedia 1911-1926, Primera B Metropolitana 1899-1910 e 1927-1985, Primera Nacional 1986/87 em diante): segunda fonte do campeão e do vice.
 
-**Regras:** o placar é o da RSSSF. O reducido (playoff pelo 2º acesso) e a promoção contra a 1ª divisão são fases próprias ("Reducido: ...", "Promoção (contra a 1ª divisão)"); os desempates de acesso, de vaga e de rebaixamento começam por "Desempate" e não contam na tabela. Jogo suspenso que não foi repetido fica com o placar (as tabelas o contam); clube que abandonou o campeonato tem os jogos anulados (1931). A classificação é a tabela publicada quando ela fecha com todos os clubes; sem isso, calculada pela fase alcançada e pelos pontos da temporada regular; o campeão da lista fica em 1º e o vice da Wikipédia em 2º. Pontos por vitória: 2 até 1994/95 e 3 a partir de 1995/96. Divergências entre jogos e tabelas que ficam (quase todas de 1 gol ou de um jogo que falta na página) estão explicadas edição a edição.
+**Regras:** o placar é o da RSSSF. O reducido (playoff pelo 2º acesso) é fase própria ("Reducido: ..."). A promoção contra a 1ª divisão ("Desempate da promoção (contra a 1ª divisão)") e os desempates de acesso, de vaga e de rebaixamento começam por "Desempate" e não contam na tabela; os clubes da 1ª divisão que só jogam a promoção ficam fora da classificação. Jogo suspenso que não foi repetido fica com o placar (as tabelas o contam); clube que abandonou o campeonato tem os jogos anulados (1931). A classificação é a tabela publicada quando ela fecha com todos os clubes; sem isso, calculada pela fase alcançada e pelos pontos da temporada regular; o campeão da lista fica em 1º e o vice da Wikipédia em 2º. Pontos por vitória: 2 até 1994/95 e 3 a partir de 1995/96. Divergências entre jogos e tabelas que ficam (quase todas de 1 gol ou de um jogo que falta na página) estão explicadas edição a edição.
 
 ## 3. Conferência
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 41.
-- **Edições com alguma tabela divergente** (65; motivo no relatório, na edição): 1903, 1904, 1905, 1927, 1928, 1929, 1930, 1931, 1932, 1934 Asociación, 1934 Liga, 1935, 1936, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1947, 1948, 1949, 1952, 1953, 1955, 1956, 1957, 1959, 1960, 1961, 1962, 1964, 1965, 1966, 1970, 1971, 1973, 1975, 1976 1º, 1976 2º, 1977, 1978, 1981, 1982, 1983, 1985, 1991/92, 1993/94, 1996/97, 1998/99, 1999/00, 2000/01, 2001/02, 2002/03, 2003/04, 2004/05, 2006/07, 2009/10, 2011/12, 2012/13, 2013/14, 2015, 2016/17.
+- **Edições em que todas as tabelas fecham com os jogos:** 42.
+- **Edições com alguma tabela divergente** (64; motivo no relatório, na edição): 1903, 1904, 1905, 1927, 1928, 1929, 1930, 1931, 1932, 1934 Asociación, 1934 Liga, 1935, 1936, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1947, 1948, 1949, 1952, 1953, 1955, 1956, 1957, 1959, 1960, 1961, 1962, 1964, 1965, 1966, 1970, 1971, 1973, 1975, 1976 1º, 1976 2º, 1977, 1978, 1981, 1982, 1983, 1985, 1991/92, 1993/94, 1996/97, 1998/99, 1999/00, 2000/01, 2001/02, 2002/03, 2003/04, 2004/05, 2006/07, 2009/10, 2011/12, 2012/13, 2015, 2016/17.
 - **Edições sem tabela para conferir** (36): 1899, 1900, 1901, 1902, 1906, 1907, 1908, 1909, 1910, 1911, 1912 Asociación, 1912 Federación, 1913 Asociación, 1913 Federación, 1914 Asociación, 1914 Federación, 1915, 1916, 1917, 1918, 1919 Asociación, 1919 Amateurs, 1920 Asociación, 1920 Amateurs, 1921 Asociación, 1921 Amateurs, 1922 Asociación, 1922 Amateurs, 1923 Asociación, 1923 Amateurs, 1924 Asociación, 1924 Amateurs, 1925 Asociación, 1925 Amateurs, 1926 Asociación, 1926 Amateurs.
-- **Edições com menos jogos que o esperado:** 2021 (590 de 1167).
-- **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 1928 (342 de 341), 1936 (567 de 561), 1939 (546 de 544), 1943 (308 de 306), 1956 (307 de 306), 2007/08 (389 de 388), 2009/10 (385 de 384), 2013/14 (463 de 462).
+- **Edições com menos jogos que o esperado:** 2003/04 (389 de 390), 2021 (590 de 1167).
+- **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 1928 (342 de 341), 1936 (567 de 561), 1939 (546 de 544), 1943 (308 de 306), 1956 (307 de 306), 2006/07 (395 de 394), 2007/08 (385 de 384), 2009/10 (385 de 384).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -74,10 +74,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1950s | 10 | 2823 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 10 | 3102 | 95% | 0% | 100% | 4% | 0% | 0% | 0% | 0.0 |
 | 1970s | 11 | 3232 | 100% | 0% | 100% | 2% | 0% | 0% | 0% | 0.0 |
-| 1980s | 10 | 4689 | 100% | 0% | 100% | 1% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 5410 | 100% | 0% | 100% | 0% | 0% | 0% | 11% | 0.0 |
-| 2000s | 10 | 4077 | 97% | 19% | 100% | 23% | 21% | 0% | 82% | 1.1 |
-| 2010s | 12 | 4001 | 100% | 93% | 100% | 93% | 92% | 0% | 94% | 5.1 |
+| 1980s | 10 | 4680 | 100% | 0% | 100% | 1% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 5371 | 100% | 0% | 100% | 0% | 0% | 0% | 11% | 0.0 |
+| 2000s | 10 | 4053 | 97% | 19% | 100% | 23% | 22% | 0% | 83% | 1.1 |
+| 2010s | 12 | 3997 | 100% | 93% | 100% | 93% | 92% | 0% | 94% | 5.1 |
 | 2020s | 6 | 3451 | 100% | 91% | 100% | 91% | 91% | 0% | 93% | 4.7 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
@@ -140,21 +140,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1978 a 1979: 18 clubes
 - 1980: 20 clubes
 - 1981 a 1986/87: 22 clubes
-- 1987/88 a 1988/89: 26 clubes
-- 1989/90: 28 clubes
-- 1990/91 a 1991/92: 26 clubes
-- 1992/93 a 1994/95: 23 clubes
-- 1995/96: 38 clubes
-- 1996/97: 32 clubes
-- 1997/98: 34 clubes
-- 1998/99: 35 clubes
-- 1999/00: 37 clubes
-- 2000/01: 32 clubes
-- 2001/02: 27 clubes
-- 2002/03: 25 clubes
-- 2003/04: 22 clubes
-- 2004/05 a 2006/07: 24 clubes
-- 2007/08 a 2012/13: 20 clubes
+- 1987/88 a 1990/91: 25 clubes
+- 1991/92: 24 clubes
+- 1992/93 a 1995/96: 23 clubes
+- 1996/97 a 1997/98: 32 clubes
+- 1998/99: 33 clubes
+- 1999/00: 34 clubes
+- 2000/01: 30 clubes
+- 2001/02: 25 clubes
+- 2002/03 a 2012/13: 20 clubes
 - 2013/14: 22 clubes
 - 2014 Zona A a 2014 Zona B: 11 clubes
 - 2015 a 2016: 22 clubes
@@ -256,20 +250,21 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1990/91: pontos corridos + mata-mata + desempate
 - 1991/92 a 1994/95: pontos corridos + mata-mata
 - 1995/96: pontos corridos + mata-mata + pontos corridos + mata-mata
-- 1996/97: 4 grupos + desempate + 2 grupos + pontos corridos + mata-mata
-- 1997/98: 2 grupos + mata-mata
-- 1998/99 a 2000/01: pontos corridos + mata-mata
-- 2001/02: pontos corridos + mata-mata + 3 grupos
+- 1996/97: 4 grupos + desempate + 2 grupos + mata-mata + pontos corridos
+- 1997/98: 2 grupos + mata-mata + 2 grupos
+- 1998/99: pontos corridos + mata-mata
+- 1999/00 a 2000/01: pontos corridos + mata-mata + desempate + mata-mata
+- 2001/02: pontos corridos + mata-mata + desempate + 3 grupos
 - 2002/03: pontos corridos + mata-mata + desempate + pontos corridos
-- 2003/04: pontos corridos + mata-mata + desempate + pontos corridos + mata-mata
-- 2004/05 a 2005/06: pontos corridos + mata-mata + pontos corridos + mata-mata
-- 2006/07: pontos corridos + mata-mata + pontos corridos
-- 2007/08: pontos corridos + mata-mata
+- 2003/04 a 2005/06: pontos corridos + mata-mata + desempate + pontos corridos + mata-mata
+- 2006/07: pontos corridos + mata-mata + desempate + pontos corridos
+- 2007/08: pontos corridos + desempate
 - 2008/09: pontos corridos
-- 2009/10: pontos corridos + mata-mata
+- 2009/10: pontos corridos + desempate
 - 2010/11: pontos corridos
-- 2011/12: pontos corridos + mata-mata
-- 2012/13 a 2013/14: pontos corridos
+- 2011/12: pontos corridos + desempate
+- 2012/13: pontos corridos
+- 2013/14: pontos corridos + desempate
 - 2014 Zona A a 2014 Zona B: pontos corridos + mata-mata
 - 2015: pontos corridos + mata-mata + desempate
 - 2016 a 2016/17: pontos corridos
@@ -312,10 +307,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1977: Fase única (liga); Desempate do rebaixamento (mata_mata, jogo_unico)
 - 1978: Fase única (liga); Desempate do rebaixamento (mata_mata, jogo_unico)
 - 1981: Fase única (liga); Grupo do rebaixamento (liga)
-- 1982: Primeira fase (liga); Grupo do rebaixamento (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 1983: Primeira fase (liga); Grupo do rebaixamento (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 1984: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 1985: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 1982: Fase única (liga); Grupo do rebaixamento (liga); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
+- 1983: Fase única (liga); Grupo do rebaixamento (liga); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
+- 1984: Fase única (liga); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
+- 1985: Fase única (liga); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
 - 1986/87: Fase única (liga); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Desempate do rebaixamento (mata_mata, jogo_unico)
 - 1987/88: Fase única (liga); Reducido: 1ª fase (mata_mata, ida_volta); Reducido: 2ª fase (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
 - 1988/89: Fase única (liga); Reducido: 1ª fase (mata_mata, ida_volta); Reducido: 2ª fase (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
@@ -326,20 +321,21 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1993/94: Fase única (liga); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
 - 1994/95: Fase única (liga); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
 - 1995/96: Apertura (liga); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Clausura (liga); Final (mata_mata, ida_volta)
-- 1996/97: Primeira fase (grupos, 4 grupos); Desempate do 4º lugar (liga); Grupo do rebaixamento (grupos, 2 grupos); Fase final (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 1997/98: Primeira fase (grupos, 2 grupos); Grupo do rebaixamento (grupos, 2 grupos); Fase final (grupos, 2 grupos); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 1996/97: Primeira fase (grupos, 4 grupos); Desempate do 4º lugar (liga); Grupo do rebaixamento (grupos, 2 grupos); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Fase final (liga)
+- 1997/98: Primeira fase (grupos, 2 grupos); Grupo do rebaixamento (grupos, 2 grupos); Reducido: 1ª fase (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Fase final (grupos, 2 grupos)
 - 1998/99: Primeira fase (liga); Reducido: 1ª fase (mata_mata, ida_volta); Reducido: 2ª fase (mata_mata, ida_volta); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 1999/00: Primeira fase (liga); Reducido: 1ª fase (mata_mata, ida_volta); Reducido: 2ª fase (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2000/01: Primeira fase (liga); Reducido: 1ª fase (mata_mata, ida_volta); Reducido: 2ª fase (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2001/02: Apertura (liga); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Clausura (grupos, 3 grupos)
-- 2002/03: Apertura (liga); Reducido (mata_mata, ida_volta); Desempate do rebaixamento (mata_mata, ida_volta); Clausura (liga)
-- 2003/04: Apertura (liga); Reducido (mata_mata, ida_volta); Promoção (contra a 1ª divisão) (mata_mata, ida_volta); Desempate do rebaixamento (mata_mata, ida_volta); Clausura (liga); Final (mata_mata, ida_volta)
-- 2004/05: Apertura (liga); Reducido (mata_mata, ida_volta); Reducido: 1ª fase (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Clausura (liga); Final (mata_mata, ida_volta)
-- 2005/06: Apertura (liga); Reducido (mata_mata, ida_volta); Reducido: 1ª fase (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Clausura (liga); Final (mata_mata, ida_volta)
-- 2006/07: Apertura (liga); Reducido (mata_mata, ida_volta); Reducido: 1ª fase (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Clausura (liga)
-- 2007/08: Fase única (liga); Promoção (contra a 1ª divisão) (mata_mata, ida_volta)
-- 2009/10: Fase única (liga); Promoção (contra a 1ª divisão) (mata_mata, ida_volta)
-- 2011/12: Fase única (liga); Promoção (contra a 1ª divisão) (mata_mata, ida_volta)
+- 1999/00: Primeira fase (liga); Reducido: 1ª fase (mata_mata, ida_volta); Reducido: 2ª fase (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2000/01: Primeira fase (liga); Reducido: 1ª fase (mata_mata, ida_volta); Reducido: 2ª fase (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2001/02: Apertura (liga); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta); Clausura (grupos, 3 grupos)
+- 2002/03: Apertura (liga); Reducido (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta); Clausura (liga)
+- 2003/04: Apertura (liga); Reducido (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta); Clausura (liga); Final (mata_mata, ida_volta)
+- 2004/05: Apertura (liga); Reducido (mata_mata, ida_volta); Reducido: 1ª fase (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta); Desempate do rebaixamento (mata_mata, jogo_unico); Clausura (liga); Final (mata_mata, ida_volta)
+- 2005/06: Apertura (liga); Reducido (mata_mata, ida_volta); Reducido: 1ª fase (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta); Clausura (liga); Final (mata_mata, ida_volta)
+- 2006/07: Apertura (liga); Reducido (mata_mata, ida_volta); Reducido: 1ª fase (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta); Desempate do rebaixamento (mata_mata, jogo_unico); Clausura (liga)
+- 2007/08: Fase única (liga); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
+- 2009/10: Fase única (liga); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
+- 2011/12: Fase única (liga); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
+- 2013/14: Fase única (liga); Desempate do acesso (liga)
 - 2014 Zona A: Fase única (liga); Reducido (mata_mata, jogo_unico)
 - 2014 Zona B: Fase única (liga); Reducido (mata_mata, jogo_unico)
 - 2015: Fase única (liga); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Desempate do rebaixamento (mata_mata, jogo_unico)
@@ -354,8 +350,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 89 edições
-- RSSSF: 25 edições
+- calculada: 85 edições
+- RSSSF: 29 edições
 
 **Observações das edições:**
 
@@ -700,7 +696,7 @@ Identidades decididas (com o motivo):
 
 ## 8. O que não deu para coletar
 
-- **Fora do pacote:** Torneo Preparación de 1937 e 1944, Copa de Honor de 1964, o torneio de 1933 por duas vagas na 1ª divisão (página de 1932), o Torneo Apertura de 1986 e o playoff por uma vaga na Primera A de 1986/87 (transição), os torneios de reclassificação da Primera A (1967-1970) e as promoções contra a 3ª divisão.
+- **Fora do pacote:** Torneo Preparación de 1937 e 1944, Copa de Honor de 1964, o torneio de 1933 por duas vagas na 1ª divisão (página de 1932), o Torneo Apertura de 1986 e o playoff por uma vaga na Primera A de 1986/87 (transição), os torneios de reclassificação da Primera A (1967-1970) e os playoffs contra a 3ª divisão ("Playoff to confirm participation in Nacional B" de 1987/88 a 1991/92, o torneio de reclassificação de 1995/96 e os "Promotion/Relegation Playoff" de 2ª x 3ª de 1997/98 a 2007/08 e de 2011/12).
 - **Edições sem jogos** (28): 1899, 1900, 1901, 1902, 1906, 1907, 1908, 1909, 1910, 1911, 1912 Asociación, 1912 Federación, 1913 Asociación, 1913 Federación, 1914 Asociación, 1914 Federación, 1915, 1916, 1919 Amateurs, 1920 Amateurs, 1921 Asociación, 1921 Amateurs, 1922 Asociación, 1922 Amateurs, 1923 Asociación, 1924 Asociación, 1925 Asociación, 1926 Asociación.
 - **Décadas com menos da metade dos gols com autor:** 1900s, 1910s, 1920s, 1930s, 1940s, 1950s, 1960s, 1970s, 1980s, 1990s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1900s, 1910s, 1920s, 1930s, 1940s, 1950s, 1960s, 1970s, 1980s, 1990s.

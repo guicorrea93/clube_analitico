@@ -39,7 +39,7 @@ FASES = [
     (r"^Reducido: Semi", "Reducido: semifinal"),
     (r"^Reducido: Final", "Reducido: final"),
     (r"^Reducido:", "Reducido"),
-    (r"^Promoção:", "Promoção (contra a 1ª divisão)"),
+    (r"^Promoção:", "Desempate da promoção (contra a 1ª divisão)"),
     (r"^(\d+(st|nd|rd|th) and \d+(st|nd|rd|th) positions playoff|Promotion Playoff:?$)", "Reducido"),
     # torneios dentro da temporada (Nacional B 1995/96, 2002/03 a 2006/07): fases com tabela própria
     (r"^(Torneo )?Apertura( \d{4}(/\d{2,4})?)?\s*$", "Apertura"),
@@ -62,8 +62,10 @@ FASES = [
 _BLOCOS = [
     (r"(?i)^(playoff\s+for (the )?second promotion|second promotion playoff|tournament for the second promotion|"
      r"playoff tournament for an additional promotion|tournament for an additional promotion|torneo\s*[“\"]?reducido|reducido|"
-     r".*\b2(º|nd|do\.?) (ascenso|promotion))", "Reducido"),
-    (r"(?i)^(promotion/relegation playoffs? 1st/2nd|promotion playoff:?$|promoci[oó]n)", "Promoção"),
+     r".*\b2(º|nd|do\.?) (ascenso|promotion)|for the second promotion place)", "Reducido"),
+    # promoção contra a 1ª divisão ("Third and Fourth Promotion/Relegation Playoff" de 1999/00 a 2002/03); os títulos sem o
+    # nível ("Promotion/Relegation Playoff" de 2004/05 a 2006/07) servem também ao playoff contra a 3ª: vão por Edicao.zonas
+    (r"(?i)^(promotion/relegation playoffs? 1st/2nd|promotion playoff:?$|promoci[oó]n|third and fourth promotion)", "Promoção"),
 ]
 # título que fecha o bloco (volta aos títulos sem prefixo)
 _FECHA_BLOCO = (r"(?i)^(relegation|promotion/relegation playoffs? 2nd|playoff to confirm|reclassification|third and fourth|"

@@ -86,6 +86,7 @@ REGRAS_2: list[tuple[str, str, int, int]] = [
     (r"villa mitre( b blanca| bahia blanca)?", "Villa Mitre", 1990, _T),
     (r"nacional", "Nacional (Asociación Amateurs)", 1919, 1926), (r"nacional", "Nacional de Adrogué", 1927, 1935),
     (r"nacional adrogue", "Nacional de Adrogué", 0, _T),
+    (r"san martin", "San Martín de San Juan", 2002, 2002),   # 2002/03: "San Martín 0-1 Gimnasia (J)" (o de Mendoza joga na rodada)
     (r"san martin", "General San Martín", 1920, 1940), (r"san martin|san maartin t|club atletico san martin sc", "San Martín de Tucumán", 1985, _T),
     (r"ca san martin( mendoza)", "San Martín de Mendoza", 2000, _T),
     (r"ca san martin", "San Martín de Tucumán", 2017, _T),   # sem cidade (2017/18, 2025): jogos em casa em San Miguel de Tucumán
@@ -101,6 +102,7 @@ REGRAS_2: list[tuple[str, str, int, int]] = [
     (r"(indep|independiente) riv(adavia)?( mendoza| mza)?|i rivadavia|independiente rivadavia ?mendoza", "Independiente Rivadavia", 1990, _T),
     (r"rivadavia", "Rivadavia (Asociación Amateurs)", 1919, 1926), (r"rivadavia", "Independiente Rivadavia", 1990, _T),
     (r"independiente", "Independiente Rivadavia", 1999, 1999),   # 1999/00 (Zona Interior): o Independiente de Avellaneda estava na 1ª
+    (r"brown", "Almirante Brown de Arrecifes", 1999, 1999),   # 1999/00 (Zona Interior): "Brown 2-1 Cipolletti"
     (r"gutemberg( la plata)?", "Gutenberg", 0, _T),   # o "Gutenberg" do arg-1 (La Plata)
     (r"ituzaingo", "Ituzaingó", 0, _T),
     (r"f c oeste gral pico|ferro carril oeste (g pico|gral pico)", "Ferro Carril Oeste de General Pico", 0, _T),

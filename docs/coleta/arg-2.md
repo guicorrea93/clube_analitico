@@ -8,11 +8,11 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 **Reservas:** times reservas que jogaram (e às vezes ganharam) a 2ª divisão entram como clube à parte, "<clube> (reservas)" (1902-1906, 1922-1923, 1934 Liga, 1935, 1936, 1939); em 1905, o segundo time de um clube vira "<clube> (time B)".
 
-**Fora do pacote:** Torneo Preparación de 1937 e 1944, Copa de Honor de 1964, o torneio de 1933 por duas vagas na 1ª divisão (página de 1932), o Torneo Apertura de 1986 e o playoff por uma vaga na Primera A de 1986/87 (transição), os torneios de reclassificação da Primera A (1967-1970) e as promoções contra a 3ª divisão.
+**Fora do pacote:** Torneo Preparación de 1937 e 1944, Copa de Honor de 1964, o torneio de 1933 por duas vagas na 1ª divisão (página de 1932), o Torneo Apertura de 1986 e o playoff por uma vaga na Primera A de 1986/87 (transição), os torneios de reclassificação da Primera A (1967-1970) e os playoffs contra a 3ª divisão ("Playoff to confirm participation in Nacional B" de 1987/88 a 1991/92, o torneio de reclassificação de 1995/96 e os "Promotion/Relegation Playoff" de 2ª x 3ª de 1997/98 a 2007/08 e de 2011/12).
 
 **Fontes:** RSSSF (uma página por temporada, `data/coleta/arg-2/rsssf/arg2-*.html`, 1903-2009/10; de 2010/11 em diante, a seção da 2ª divisão das páginas anuais em `data/coleta/arg-1/rsssf/`): base de jogos, fases, grupos, rodadas, datas e autores dos gols; as tabelas da página e o índice `arg2hist.html` são a conferência. ESPN (liga `arg.2`, de 2008 em diante; em 2007 ela só tem os jogos agendados, sem resultado): hora, estádio, público, gols com minuto e cartões. Wikipédia em inglês (Intermedia 1911-1926, Primera B Metropolitana 1899-1910 e 1927-1985, Primera Nacional 1986/87 em diante): segunda fonte do campeão e do vice.
 
-**Regras:** o placar é o da RSSSF. O reducido (playoff pelo 2º acesso) e a promoção contra a 1ª divisão são fases próprias ("Reducido: ...", "Promoção (contra a 1ª divisão)"); os desempates de acesso, de vaga e de rebaixamento começam por "Desempate" e não contam na tabela. Jogo suspenso que não foi repetido fica com o placar (as tabelas o contam); clube que abandonou o campeonato tem os jogos anulados (1931). A classificação é a tabela publicada quando ela fecha com todos os clubes; sem isso, calculada pela fase alcançada e pelos pontos da temporada regular; o campeão da lista fica em 1º e o vice da Wikipédia em 2º. Pontos por vitória: 2 até 1994/95 e 3 a partir de 1995/96. Divergências entre jogos e tabelas que ficam (quase todas de 1 gol ou de um jogo que falta na página) estão explicadas edição a edição.
+**Regras:** o placar é o da RSSSF. O reducido (playoff pelo 2º acesso) é fase própria ("Reducido: ..."). A promoção contra a 1ª divisão ("Desempate da promoção (contra a 1ª divisão)") e os desempates de acesso, de vaga e de rebaixamento começam por "Desempate" e não contam na tabela; os clubes da 1ª divisão que só jogam a promoção ficam fora da classificação. Jogo suspenso que não foi repetido fica com o placar (as tabelas o contam); clube que abandonou o campeonato tem os jogos anulados (1931). A classificação é a tabela publicada quando ela fecha com todos os clubes; sem isso, calculada pela fase alcançada e pelos pontos da temporada regular; o campeão da lista fica em 1º e o vice da Wikipédia em 2º. Pontos por vitória: 2 até 1994/95 e 3 a partir de 1995/96. Divergências entre jogos e tabelas que ficam (quase todas de 1 gol ou de um jogo que falta na página) estão explicadas edição a edição.
 
 | Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|
@@ -117,33 +117,33 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 | 1984 | 22 | 476 (476) | 1166 | 0 | 2 / 0 | Deportivo Español | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1985 | 22 | 476 (476) | 1107 | 0 | 0 / 3 | Rosario Central | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1986/87 | 22 | 479 (479) | 1252 | 0 | 2 / 0 | Deportivo Armenio | RSSSF (arg2-87) |
-| 1987/88 | 26 | 486 (486) | 1123 | 0 | 1 / 0 | Deportivo Mandiyú | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1988/89 | 26 | 485 (485) | 1175 | 0 | 1 / 0 | Chaco For Ever | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1989/90 | 28 | 490 (490) | 1110 | 0 | 1 / 0 | Huracán | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1990/91 | 26 | 486 (486) | 1053 | 0 | 1 / 0 | Quilmes | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1991/92 | 26 | 486 (486) | 1023 | 0 | 0 / 1 | Lanús | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1987/88 | 25 | 484 (484) | 1120 | 0 | 1 / 0 | Deportivo Mandiyú | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1988/89 | 25 | 484 (484) | 1174 | 0 | 1 / 0 | Chaco For Ever | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1989/90 | 25 | 484 (484) | 1097 | 0 | 1 / 0 | Huracán | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1990/91 | 25 | 485 (485) | 1050 | 0 | 1 / 0 | Quilmes | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1991/92 | 24 | 484 (484) | 1019 | 0 | 0 / 1 | Lanús | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1992/93 | 23 | 477 (477) | 1056 | 0 | 1 / 0 | Banfield | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1993/94 | 23 | 476 (476) | 1155 | 0 | 0 / 1 | Gimnasia de Jujuy | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1994/95 | 23 | 476 (476) | 1213 | 0 | 1 / 0 | Estudiantes | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1995/96 | 38 | 508 (508) | 1347 | 0 | 3 / 0 | Huracán de Corrientes | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1995/96 | 23 | 478 (478) | 1281 | 0 | 3 / 0 | Huracán de Corrientes | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1996/97 | 32 | 630 (630) | 1760 | 0 | 6 / 1 | Argentinos Juniors | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1997/98 | 34 | 721 (721) | 2022 | 0 | 6 / 0 | Talleres | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1998/99 | 35 | 573 (573) | 1502 | 4 | 0 / 2 | Instituto | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1999/00 | 37 | 577 (577) | 1484 | 1460 | 1 / 1 | Huracán | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2000/01 | 32 | 459 (459) | 1139 | 1106 | 1 / 2 | Banfield | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2001/02 | 27 | 486 (486) | 1323 | 1293 | 2 / 3 | Olimpo | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2002/03 | 25 | 390 (390) | 971 | 957 | 0 / 3 | Atlético Rafaela | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2003/04 | 22 | 393 (393) | 977 | 936 | 0 / 3 | Instituto | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2004/05 | 24 | 398 (398) | 969 | 486 | 1 / 2 | Tiro Federal | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2005/06 | 24 | 398 (398) | 882 | 877 | 3 / 0 | Godoy Cruz | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2006/07 | 24 | 399 (399) | 909 | 441 | 2 / 1 | Olimpo | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2007/08 | 20 | 389 (388) | 901 | 287 | 1 / 0 | San Martín de Tucumán | RSSSF (arg2-08) |
+| 1997/98 | 32 | 718 (718) | 2002 | 0 | 6 / 0 | Talleres | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1998/99 | 33 | 570 (570) | 1494 | 4 | 0 / 2 | Instituto | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1999/00 | 34 | 577 (577) | 1484 | 1460 | 1 / 1 | Huracán | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 2000/01 | 30 | 459 (459) | 1139 | 1106 | 1 / 2 | Banfield | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 2001/02 | 25 | 486 (486) | 1323 | 1293 | 2 / 3 | Olimpo | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 2002/03 | 20 | 386 (386) | 960 | 948 | 0 / 3 | Atlético Rafaela | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 2003/04 | 20 | 389 (390) | 972 | 935 | 0 / 3 | Instituto | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 2004/05 | 20 | 394 (394) | 959 | 476 | 1 / 2 | Tiro Federal | RSSSF (arg2-05) |
+| 2005/06 | 20 | 394 (394) | 873 | 868 | 3 / 0 | Godoy Cruz | RSSSF (arg2-06) |
+| 2006/07 | 20 | 395 (394) | 903 | 441 | 2 / 1 | Olimpo | RSSSF (arg2-07) |
+| 2007/08 | 20 | 385 (384) | 893 | 287 | 1 / 0 | San Martín de Tucumán | RSSSF (arg2-08) |
 | 2008/09 | 20 | 380 (380) | 898 | 882 | 1 / 0 | Atlético Tucumán | RSSSF (arg2-09) |
 | 2009/10 | 20 | 385 (384) | 889 | 866 | 0 / 1 | Olimpo | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 2010/11 | 20 | 380 (380) | 823 | 817 | 1 / 0 | Atlético Rafaela | RSSSF (arg2011) |
-| 2011/12 | 20 | 388 (388) | 840 | 832 | 1 / 1 | River Plate | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 2011/12 | 20 | 384 (384) | 836 | 828 | 1 / 1 | River Plate | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 2012/13 | 20 | 380 (380) | 776 | 769 | 0 / 1 | Rosario Central | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2013/14 | 22 | 463 (462) | 986 | 737 | 0 / 1 | Banfield | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 2013/14 | 22 | 463 (463) | 986 | 737 | 1 / 0 | Banfield | RSSSF (arg2014) |
 | 2014 Zona A | 11 | 113 (113) | 209 | 205 | 2 / 0 | Colón | RSSSF (arg2015) |
 | 2014 Zona B | 11 | 111 (111) | 238 | 231 | 2 / 0 | Unión | RSSSF (arg2015) |
 | 2015 | 22 | 469 (469) | 994 | 940 | 3 / 1 | Atlético Tucumán | RSSSF (arg2015a) |
@@ -1109,18 +1109,19 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 - tabela publicada x jogos — arg2-82:50: Lanús tabela [42, 12, 17, 13, 43, 43] jogos [42, 12, 17, 13, 42, 43] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-82:50: Deportivo Morón tabela [42, 11, 15, 16, 43, 62] jogos [42, 11, 15, 16, 43, 63] — a diferença vem de Deportivo Morón x San Lorenzo (1982-05-22), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg2-82:50: All Boys tabela [42, 10, 16, 16, 44, 56] jogos [42, 10, 16, 16, 44, 57] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- vice pela lista oficial: Atlanta (a tabela o punha em 4º)
 - W.O./pontos para o mandante — Deportivo Morón 1-1 San Lorenzo (1982-05-22): Suspended in 88'; later Morón won points 1-0
 
 ### 1983
 
 - tabela publicada x jogos — arg2-83:25: Deportivo Armenio tabela [42, 11, 17, 14, 50, 50] jogos [42, 10, 17, 15, 50, 53] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-83:46: Atlanta tabela [42, 18, 17, 7, 60, 40] jogos [42, 19, 17, 6, 63, 40] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- vice pela lista oficial: Chacarita Juniors (a tabela o punha em 3º)
+- vice pela lista oficial: Chacarita Juniors (a tabela o punha em 10º)
 - decidido fora de campo — Villa Dálmine 1-3 Colón (1983-10-22): Suspended in 74'; awarded 0-3
 
 ### 1984
 
-- vice pela lista oficial: Defensores de Belgrano (a tabela o punha em 4º)
+- sem ocorrências
 
 ### 1985
 
@@ -1128,7 +1129,6 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 - tabela publicada x jogos — arg2-85:53: Deportivo Italiano tabela [42, 13, 16, 13, 48, 40] jogos [42, 13, 16, 13, 52, 39] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-85:785: Deportivo Italiano tabela [42, 13, 16, 13, 48, 40] jogos [42, 13, 16, 13, 52, 39] — a diferença vem de Talleres de Remedios de Escalada x Deportivo Italiano (1985-07-13), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg2-85:785: Talleres de Remedios de Escalada tabela [42, 7, 17, 18, 33, 63] jogos [42, 7, 17, 18, 32, 67] — a diferença vem de Talleres de Remedios de Escalada x Deportivo Italiano (1985-07-13), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- vice pela lista oficial: San Miguel (Argentina) (a tabela o punha em 4º)
 - W.O./pontos para o mandante — Talleres de Remedios de Escalada 1-4 Deportivo Italiano (1985-07-13): Later Talleres won points; 2-0
 
 ### 1986/87
@@ -1180,12 +1180,14 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 - tabela publicada x jogos — arg2-97:1257: Instituto tabela [16, 9, 1, 6, 35, 29] jogos [16, 9, 1, 6, 31, 29] — a outra tabela publicada (arg2-97) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — arg2-97:1257: San Martín de Tucumán tabela [16, 6, 4, 6, 26, 26] jogos [16, 6, 4, 6, 26, 22] — a outra tabela publicada (arg2-97) fecha com os jogos: o erro é desta tabela
+- vice pela lista oficial: Talleres (a tabela o punha em 9º)
 
 ### 1997/98
 
 - suspenso e não repetido — Banfield 4-1 Los Andes (1998-08-31): fica o placar (Suspended in 69')
 - suspenso e não repetido — Deportivo Morón 0-2 Atlanta (1998-09-20): fica o placar (Suspended in 80')
 - suspenso e não repetido — San Miguel (Argentina) 0-3 Deportivo Morón (1998-03-04): fica o placar (Suspended in 76')
+- vice pela lista oficial: Belgrano (a tabela o punha em 4º)
 
 ### 1998/99
 
@@ -1215,7 +1217,6 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 - tabela publicada x jogos — arg2-00:1243: Independiente Rivadavia tabela [30, 13, 6, 11, 52, 53] jogos [30, 13, 6, 11, 53, 53] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-00:1243: Godoy Cruz tabela [30, 11, 7, 12, 42, 37] jogos [30, 12, 7, 11, 42, 36] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-00:1243: Gimnasia y Tiro tabela [30, 11, 7, 12, 41, 42] jogos [30, 11, 7, 12, 41, 43] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arg2-00:1243: Almirante Brown de Arrecifes tabela [30, 10, 10, 10, 40, 42] jogos [29, 9, 10, 10, 38, 41] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — arg2-00:1243: San Martín de Tucumán tabela [30, 6, 10, 14, 25, 46] jogos [30, 6, 10, 14, 24, 46] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - decidido fora de campo — Deportivo Español Huracán (1999-08-14): awarded 1-0 because of ineligible player
 - abandonado/suspenso, sem valer — Quilmes Nueva Chicago (1999-11-06): abandoned because of incidents
@@ -1252,13 +1253,11 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 - tabela publicada x jogos — arg2-03:17: Huracán de Tres Arroyos tabela [19, 7, 6, 6, 26, 23] jogos [19, 7, 6, 6, 26, 24] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-03:17: Los Andes tabela [19, 5, 7, 7, 25, 28] jogos [19, 5, 7, 7, 24, 27] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-03:559: Defensa y Justicia tabela [19, 6, 6, 7, 18, 22] jogos [19, 6, 6, 7, 19, 21] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arg2-03:559: San Martín de San Juan tabela [19, 4, 6, 9, 18, 23] jogos [18, 4, 6, 8, 18, 22] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — arg2-03:1095: Instituto tabela [38, 15, 15, 8, 49, 37] jogos [38, 15, 15, 8, 51, 38] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-03:1095: Huracán de Tres Arroyos tabela [38, 16, 7, 15, 56, 46] jogos [38, 16, 7, 15, 56, 47] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-03:1095: Defensa y Justicia tabela [38, 15, 10, 13, 46, 43] jogos [38, 15, 10, 13, 47, 42] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-03:1095: Juventud Antoniana tabela [38, 14, 11, 13, 36, 40] jogos [38, 14, 11, 13, 35, 39] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-03:1095: Los Andes tabela [38, 10, 15, 13, 50, 58] jogos [38, 10, 15, 13, 49, 57] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arg2-03:1095: San Martín de San Juan tabela [38, 8, 12, 18, 35, 48] jogos [37, 8, 12, 17, 35, 47] — faltam 1 jogo(s) do clube na página
 - decidido fora de campo — El Porvenir Comisión de Actividades Infantiles (2002-08-26): Abandoned 0-0 at 78' because of light cut. Awarded 0-0
 
 ### 2003/04
@@ -1295,15 +1294,17 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 - tabela publicada x jogos — arg2-05:1063: San Martín de Mendoza tabela [38, 14, 13, 11, 51, 46] jogos [37, 14, 13, 10, 50, 44] — a outra tabela publicada (arg2-05) fecha com os jogos: o erro é desta tabela
 - linha de nota que repete o jogo San Martín de Mendoza x Comisión de Actividades Infantiles (arg2-05:814): fica de fora
 - linha de nota que repete o jogo San Martín de Mendoza x Comisión de Actividades Infantiles (arg2-05:1115): fica de fora
+- vice pela lista oficial: Gimnasia de Jujuy (a tabela o punha em 4º)
 
 ### 2005/06
 
-- sem ocorrências
+- vice pela lista oficial: Nueva Chicago (a tabela o punha em 17º)
 
 ### 2006/07
 
 - tabela publicada x jogos — arg2-07:927: Almagro tabela [37, 12, 13, 12, 43, 52] jogos [38, 12, 13, 13, 44, 55] — a outra tabela publicada (arg2-07) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — arg2-07:927: Ferro Carril Oeste tabela [37, 8, 12, 17, 24, 40] jogos [38, 9, 12, 17, 27, 41] — a outra tabela publicada (arg2-07) fecha com os jogos: o erro é desta tabela
+- vice pela lista oficial: San Martín de San Juan (a tabela o punha em 4º)
 - abandonado/suspenso, sem valer — Olimpo Ferro Carril Oeste (2006-10-14): abandoned at 0-1 in 52'
 - abandonado/suspenso, sem valer — Tiro Federal Huracán (2007-02-05): at Newell's Old Boys, abandoned
 
@@ -1331,7 +1332,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 ### 2011/12
 
-- ESPN: 384 jogos casados
+- ESPN: 380 jogos casados
 - tabela publicada x jogos — arg2012:1155: Defensa y Justicia tabela [38, 14, 12, 12, 50, 50] jogos [38, 14, 12, 12, 50, 49] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2012:1155: Huracán tabela [38, 12, 10, 16, 43, 50] jogos [38, 12, 10, 16, 42, 50] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - W.O./pontos para o visitante — Chacarita Juniors 1-1 Atlanta (2012-03-11): Later Atlanta won points 0-1
@@ -1345,8 +1346,6 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 ### 2013/14
 
 - ESPN: 461 jogos casados
-- tabela publicada x jogos — arg2014:1451: Huracán tabela [42, 19, 10, 13, 43, 30] jogos [43, 19, 10, 14, 43, 32] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — arg2014:1451: Independiente tabela [42, 17, 16, 9, 49, 37] jogos [43, 18, 16, 9, 51, 37] — sobram 1 jogo(s) do clube na página
 
 ### 2014 Zona A
 
