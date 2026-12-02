@@ -26,9 +26,9 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2", "col-2"]
+LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2", "col-2", "uru-2"]
 PAIS = {"arg-1": "arg", "uru-1": "uru", "chi-1": "chi", "col-1": "col", "par-1": "par", "per-1": "per", "ecu-1": "ecu", "bol-1": "bol",
-        "ven-1": "ven", "arg-2": "arg2", "col-2": "col2"}
+        "ven-1": "ven", "arg-2": "arg2", "col-2": "col2", "uru-2": "uru2"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -166,6 +166,18 @@ PENDENCIAS: dict[str, list[str]] = {
         "em 1995; a Wikipédia os separa (ficaram separados). Pendência da col-copa: lá Depor FC e Atlético FC de Cali são "
         "dois clubes; o artigo é um só (na col-2 estão juntos); corrigir só com o ok do Guilherme.",
         "Em 2000 e 2001 a 1ª fase (cuadrangulares regionais) fica sem grupo: a página não marca os grupos.",
+    ],
+    "uru-2": [
+        "Coletada em 02/12/2026 (fase 3 do plano único, 2ª divisão do Uruguai, 4º no ranking FIFA da CONMEBOL; escopo A: a "
+        "2ª divisão de cada época). Ainda não está no banco.",
+        "Antes de 1942 só o campeão (listas da Wikipédia em espanhol: Segunda División 1903-1914, Divisional Intermedia, Liga "
+        "Amateur 1932-1934). Em 1932-1934 o 2º nível de fato foi a Primera División da Liga Uruguaya de Football Amateur "
+        "(com o profissionalismo, os clubes da Intermedia jogaram a liga amadora); a Intermedia da FUF (1923-1925) não tem lista.",
+        "Sem jogos de 1942 em diante: 1957-1959, 2005 e 2006 (só tabelas), 1961-1964, 1966-1968, 1971-1982, 1999-2004 e "
+        "2006/07-2008/09 (só o campeão). Fonte que resolveria: jornais da época (El País, El Día).",
+        "Identidade: o Huracán de 1993 e de 2010-11 a 2016 é o de Paso de la Arena (a RSSSF e os links da Wikipédia), não o "
+        "Huracán Buceo; o Artigas de 2025 é o de Montevideo (mando no departamento de Artigas).",
+        "A liga uru.2 da ESPN não tem jogos; o ogol só tem a 1ª divisão.",
     ],
 }
 

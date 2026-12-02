@@ -1504,3 +1504,31 @@ O Guilherme pausou o agente 4. Tudo que é meu está no GitHub (último commit e
    Popayán = Dimerco Popayán; Atlético Buenaventura x Unicosta, que a RSSSF junta e a Wikipédia separa) e as reservas
    de 2002.
 8. **Próxima competição:** `uru-2` (2ª divisão do Uruguai), pelo ranking FIFA; escopo antes.
+
+## Recado de fim de coleta — uru-2 — 02/12/2026
+
+1. **O que foi feito:** 2ª divisão uruguaia (`uru-2`), a 2ª divisão de cada época de 1903 a 2025 (escopo A): Segunda
+   División (1903-1914), Divisional Intermedia (1915-1931 e 1936-1941), Primera División da Liga Uruguaya de Football
+   Amateur (1932-1934) e Primera "B" / Segunda División Profesional (1942-2025, com 1948 abandonado e o torneio de
+   transição de 2016). 119 edições (52 com jogos), 6.108 jogos, 69 clubes (reservas do Peñarol e do Nacional de
+   1909-1910 como clube à parte), 7.607 gols com autor. Fontes: RSSSF (seção da 2ª divisão das páginas anuais do
+   Uruguai e a lista `uru2champ.html`) e Wikipédia em espanhol (jogos de 1960, 1970, tabelas de 2005 e 2006, tabelas de
+   classificação, segunda fonte do campeão e as listas de campeões de antes de 1942).
+2. **Commit:** o deste recado (`Coleta 2ª divisão uruguaia (uru-2): 119 edições, 6.108 jogos`).
+3. **Teste de carga:** OK (7 clubes novos no banco: Bahía de Montevideo, Canillitas, Olivol, San Carlos de Montevideo,
+   Wilson e os reservas do Peñarol e do Nacional). Nomes conferidos com todos os pacotes e o banco.
+4. **Pedidos ao banco/painel (agente 1):** carregar `uru-2` (`tipo` liga, `nivel` 2). 62 edições só com o campeão (sem
+   linhas de classificação) e 5 só com a tabela (1957-1959, 2005, 2006).
+5. **Decisões:** escopo A aprovado pelo Guilherme em 02/12. Em 1932-1934 o 2º nível é a Primera División da Liga Amateur
+   (os clubes da Intermedia jogaram a liga amadora com o profissionalismo); a Intermedia da FUF (1923-1925) não tem
+   lista e ficou de fora. Linhas de ida e volta ("A - B  3-0  1-1") dão dois jogos, o 2º placar escrito do lado do clube
+   da esquerda (conferido com as tabelas de 1983). O "Huracán" de 1993 e de 2010-11 a 2016 é o de Paso de la Arena.
+   Desempates e a promoção contra a 1ª começam por "Desempate" e quem só joga desempates fica fora da classificação.
+6. **O que não deu (limite de fonte):** antes de 1942, só o campeão; de 1942 em diante, sem jogos em 1957-1959, 1961-1964,
+   1966-1968, 1971-1982, 1999-2006 e 2006/07-2008/09. A liga `uru.2` da ESPN existe mas não tem jogos; o ogol só tem a 1ª.
+   Conferência: 39 edições fecham, 13 com divergência explicada edição a edição (1 gol, jogo que falta na página, tabela
+   da Wikipédia que não soma), 67 sem tabela. Fonte que resolveria: jornais da época (El País, El Día).
+7. **Onde a revisão deve olhar primeiro:** Bahía, San Carlos e Wilson (Primera B de 1942-1953, sem artigo na Wikipédia:
+   cidade presumida Montevideo); os Huracán (Buceo x Paso de la Arena) por ano; a separação Competencia x fase regular de
+   2022-2025 (a tabela da fase regular carrega os pontos da Competencia).
+8. **Próxima competição:** `ecu-2` (2ª divisão do Equador), pelo ranking FIFA; escopo antes.

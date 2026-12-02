@@ -109,9 +109,9 @@ ranking abaixo, uma competição por vez, com proposta de escopo e ok do Guilher
 |---|---|---|---|---|
 | 1 | Argentina (2º) | pronta `arg-1` | pronta `arg-copa` | pronta `arg-2` (no GitHub, 02/12) |
 | 2 | Brasil (7º) | agente 2 | agente 2 | agente 2 |
-| 3 | Colômbia (10º) | pronta `col-1` | pronta `col-copa` | pronta `col-2` (02/12, espera o ok do commit) |
-| 4 | Uruguai (20º) | pronta `uru-1` | pronta `uru-copa` | **próxima** `uru-2` (escopo antes) |
-| 5 | Equador (24º) | pronta `ecu-1` | pronta `ecu-copa` | falta |
+| 3 | Colômbia (10º) | pronta `col-1` | pronta `col-copa` | pronta `col-2` (no GitHub, 02/12) |
+| 4 | Uruguai (20º) | pronta `uru-1` | pronta `uru-copa` | pronta `uru-2` (02/12, espera o ok do commit) |
+| 5 | Equador (24º) | pronta `ecu-1` | pronta `ecu-copa` | **próxima** `ecu-2` (escopo antes) |
 | 6 | Paraguai (31º) | pronta `par-1` | pronta `par-copa` | falta |
 | 7 | Venezuela (50º) | pronta `ven-1` | pronta `ven-copa` | falta |
 | 8 | Chile (51º) | pronta `chi-1` | pronta `chi-copa` | falta |
@@ -249,7 +249,7 @@ abaixo são o histórico; o que está em aberto é esta lista.
       só ordem final) e Wikipédia em espanhol (uma página por temporada: base onde a RSSSF não tem jogos, conferência
       onde tem). Sem ESPN (não tem a Primera B). Edições com jogos incompletos entram com aviso no formato.
       Amostras já baixadas: `data/coleta/col-2/rsssf/col2champ.html`, `data/coleta/col-2/wikipedia/es_*.txt`.
-    - **PRONTA (02/12/2026), espera o ok do commit.** Código em `coleta/col-2/`: edicoes (37; trechos da RSSSF, wiki,
+    - **PRONTA e no GitHub (e1f4948c, 02/12/2026).** Código em `coleta/col-2/`: edicoes (37; trechos da RSSSF, wiki,
       wiki_fases = fases que vêm só da Wikipédia, tabelas, ranking), ler_rsssf (torneios do ano como prefixo da fase:
       "Copa Concasa I", "Torneo I: Quadrangulares semifinais", "Apertura: Final"; formato "A - B 2-0" da Concasa II;
       'GROUP "A"' com aspas; "Final Ranking" 1991-1998; campeões da col2champ), wikipedia_jogos (cópia da col-1 com pilha de
@@ -264,6 +264,30 @@ abaixo são o histórico; o que está em aberto é esta lista.
       FC e Atlético FC de Cali (mesmo artigo na Wikipédia); corrigir só com o ok do Guilherme.
       Cuidados: `clubes_col2.py` tira as pastas da col-1 e da col-copa do `sys.path` depois do import (nomes de módulo
       iguais); a classificação de quem só joga "Desempate" (promoção contra a 1ª, final extra de 2021) fica de fora.
+    - **Escopo da `uru-2` (ok do Guilherme, 02/12/2026, opção A):** a 2ª divisão de cada época, 1903-2025: Segunda
+      División (1903-1914, reservas da 1ª misturados com primeiros times; 1904 sem torneio), Divisional Intermedia
+      (1915-1941; ligas rivais AUF x FUF em 1922-1925 como edições à parte; 1925, 1926 e 1930 sem campeão; 1932-1936 a
+      Intermedia da Liga Amateur) e Primera "B" / Segunda División Profesional (1942-2025; 1948 abandonado; 2016 com o
+      torneio de transição à parte). Antes de 1942, só o campeão (lista da Wikipédia em espanhol: "Segunda División de
+      Uruguay (1903-1914)" e "Divisional Intermedia de Fútbol de Uruguay"). 2026 fica para quando a uru-1 tiver 2026.
+      Fontes de 1942 em diante: RSSSF `uru2champ.html` (lista) e as páginas anuais da uru-1 (jogos completos 2010-2025;
+      parciais 1996-1998 e 2005/06; só tabelas 1942-1959, 1965, 1969, 1983-1995) e Wikipédia em espanhol
+      ("Campeonato Uruguayo de Primera División "B" <ano>": jogos 1942-1955, 1960, 1970, 1993, 1995; "Campeonato Uruguayo de
+      Segunda División <ano>": 2005, 2006, 2009-10 a 2026). Sem jogos em nenhuma fonte: quase todo 1956-1992, 1994,
+      1999-2004, 2007-2008 (entram com campeão e tabela, quando houver). ESPN `uru.2` existe mas vazia; o ogol só tem a 1ª.
+      Amostras em `data/coleta/uru-2/`.
+    - **PRONTA (02/12/2026), espera o ok do commit.** Código em `coleta/uru-2/` (edicoes, ler_rsssf, wikipedia_jogos,
+      wiki_tabelas, clubes_uru2, campeoes_wiki, conferir, importar, explicacoes, ver, baixar_wikipedia). A RSSSF tem bem mais
+      jogos do que a proposta dizia: 1942-1956, 1965, 1969, 1983-1998 e 2009/10-2025 (o placar com travessão e as linhas
+      "A - B  3-0  1-1" de ida e volta não eram contados). Números: 119 edições (52 com jogos; 62 só campeão; 5 só tabela:
+      1957-1959, 2005, 2006), 6.108 jogos, 69 clubes (7 novos no banco; reservas do Peñarol e do Nacional de 1909-1910),
+      7.607 gols com autor. Conferência: 39 edições fecham, 13 com divergência explicada (1 gol, jogo que falta na página,
+      tabela da Wikipédia que não soma), 67 sem tabela. Campeão: as 36 edições com ficha na Wikipédia batem com a RSSSF.
+      Teste de carga OK. Mecanismos: linhas de ida e volta com W.O. ("w/o", "o/w") e nota; `_desempates` (o leitor comum
+      volta à fase regular no "Round 1" do triangular de desempate); torneio "Competencia" como prefixo (2022-2025);
+      `_vitoria_dada` da col-1 ("awarded 1-1 win to X"); "All Results" volta à fase regular; molde {{AUF|X}} e
+      {{abreviación|Pts.|...}} na Wikipédia; `Edicao.so_tabelas` (2005, 2006). Cuidado: patch com regex sempre pela
+      ferramenta Write ou Edit (o heredoc do Bash vira `\b` em backspace; aconteceu de novo em 02/12).
 - **Ordem sugerida (24/11):** o Guilherme responde C1-C3 e avisa o agente 1 (A1); depois D2 e D3 (conferências de
   autores); depois D1, D4 e D5 conforme ele mandar; por último D6.
 

@@ -16,7 +16,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Boliviano | 94 (1950–2025) | 22 | 8563 | 21225 | 4996 | 77 | 42 / 10 | sim | c887a7d4 | 0 | [bol-1](bol-1.md) |
 | Campeonato Venezuelano | 106 (1921–2025) | 25 | 13580 | 6816 | 6744 | 108 | 48 / 23 | sim | 331278b9 | 0 | [ven-1](ven-1.md) |
 | Segunda Divisão Argentina | 142 (1899–2025) | 28 | 38503 | 23849 | 41134 | 204 | 42 / 64 | sim | b2412889 | 0 | [arg-2](arg-2.md) |
-| Segunda Divisão Colombiana | 37 (1991–2025) | 2 | 8260 | 614 | 0 | 89 | 17 / 17 | não | — | 0 | [col-2](col-2.md) |
+| Segunda Divisão Colombiana | 37 (1991–2025) | 2 | 8260 | 614 | 0 | 89 | 17 / 17 | sim | e1f4948c | 0 | [col-2](col-2.md) |
+| Segunda Divisão Uruguaia | 119 (1903–2025) | 67 | 6108 | 7607 | 0 | 69 | 39 / 13 | não | — | 0 | [uru-2](uru-2.md) |
 
 ## Pendências de todas as competições
 
@@ -65,6 +66,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **col-2:** Sem jogos: 1993 e 1994 (só a ordem final da RSSSF). Jogos parciais: 1991, 1992 e 1995 (Wikipédia, com tabelas que não fecham com os próprios resultados), 1995/96 (a RSSSF tem 10 das 13 datas da Copa Concasa I), 1996/97 (jogos "Unk" sem placar; a Concasa II só com tabelas), 1997-1999 (só as fases finais), 2002 e 2004 (rodadas incompletas). Fonte que resolveria: jornais da época (El Tiempo).
 - **col-2:** Identidade dos clubes pelo artigo da Wikipédia em espanhol. A RSSSF diz que o Atlético Buenaventura virou o Unicosta em 1995; a Wikipédia os separa (ficaram separados). Pendência da col-copa: lá Depor FC e Atlético FC de Cali são dois clubes; o artigo é um só (na col-2 estão juntos); corrigir só com o ok do Guilherme.
 - **col-2:** Em 2000 e 2001 a 1ª fase (cuadrangulares regionais) fica sem grupo: a página não marca os grupos.
+- **uru-2:** Coletada em 02/12/2026 (fase 3 do plano único, 2ª divisão do Uruguai, 4º no ranking FIFA da CONMEBOL; escopo A: a 2ª divisão de cada época). Ainda não está no banco.
+- **uru-2:** Antes de 1942 só o campeão (listas da Wikipédia em espanhol: Segunda División 1903-1914, Divisional Intermedia, Liga Amateur 1932-1934). Em 1932-1934 o 2º nível de fato foi a Primera División da Liga Uruguaya de Football Amateur (com o profissionalismo, os clubes da Intermedia jogaram a liga amadora); a Intermedia da FUF (1923-1925) não tem lista.
+- **uru-2:** Sem jogos de 1942 em diante: 1957-1959, 2005 e 2006 (só tabelas), 1961-1964, 1966-1968, 1971-1982, 1999-2004 e 2006/07-2008/09 (só o campeão). Fonte que resolveria: jornais da época (El País, El Día).
+- **uru-2:** Identidade: o Huracán de 1993 e de 2010-11 a 2016 é o de Paso de la Arena (a RSSSF e os links da Wikipédia), não o Huracán Buceo; o Artigas de 2025 é o de Montevideo (mando no departamento de Artigas).
+- **uru-2:** A liga uru.2 da ESPN não tem jogos; o ogol só tem a 1ª divisão.
 
 ## Próximas competições
 
