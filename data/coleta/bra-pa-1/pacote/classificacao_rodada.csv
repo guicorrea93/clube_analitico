@@ -1,0 +1,1930 @@
+temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,zona
+1974,3º Turno,1,Paysandu,1,2,1,1,0,0,1,0,meio
+1974,3º Turno,1,Remo,2,1,1,0,1,0,0,0,meio
+1974,3º Turno,1,Tuna Luso,3,1,1,0,1,0,0,0,meio
+1974,3º Turno,1,Sporting-PA,4,0,1,0,0,1,0,1,meio
+1974,3º Turno,2,Tuna Luso,1,3,2,1,1,0,4,1,meio
+1974,3º Turno,2,Remo,2,3,2,1,1,0,1,0,meio
+1974,3º Turno,2,Paysandu,3,2,2,1,0,1,2,4,meio
+1974,3º Turno,2,Sporting-PA,4,0,2,0,0,2,0,2,meio
+1974,3º Turno,3,Tuna Luso,1,5,3,2,1,0,7,3,meio
+1974,3º Turno,3,Remo,2,5,3,2,1,0,3,1,meio
+1974,3º Turno,3,Paysandu,3,2,3,1,0,2,3,6,meio
+1974,3º Turno,3,Sporting-PA,4,0,3,0,0,3,2,5,meio
+1979,Fase final,1,Paysandu,1,2,1,1,0,0,2,0,titulo
+1979,Fase final,1,Remo,2,2,1,1,0,0,1,0,meio
+1979,Fase final,1,Tuna Luso,3,0,1,0,0,1,0,1,meio
+1979,Fase final,1,Sport Belém,4,0,1,0,0,1,0,2,meio
+1979,Fase final,2,Paysandu,1,4,2,2,0,0,3,0,titulo
+1979,Fase final,2,Remo,2,4,2,2,0,0,3,0,meio
+1979,Fase final,2,Tuna Luso,3,0,2,0,0,2,0,2,meio
+1979,Fase final,2,Sport Belém,4,0,2,0,0,2,0,4,meio
+1979,Fase final,3,Remo,1,6,3,3,0,0,5,1,titulo
+1979,Fase final,3,Paysandu,2,4,3,2,0,1,4,2,meio
+1979,Fase final,3,Tuna Luso,3,1,3,0,1,2,1,3,meio
+1979,Fase final,3,Sport Belém,4,1,3,0,1,2,1,5,meio
+1980,Fase final,1,Paysandu,1,2,1,1,0,0,2,0,titulo
+1980,Fase final,1,Remo,2,2,1,1,0,0,1,0,meio
+1980,Fase final,1,Tuna Luso,3,0,1,0,0,1,0,1,meio
+1980,Fase final,1,Sport Belém,4,0,1,0,0,1,0,2,meio
+1980,Fase final,2,Paysandu,1,4,2,2,0,0,4,0,titulo
+1980,Fase final,2,Tuna Luso,2,2,2,1,0,1,3,1,meio
+1980,Fase final,2,Remo,3,2,2,1,0,1,1,2,meio
+1980,Fase final,2,Sport Belém,4,0,2,0,0,2,0,5,meio
+1980,Fase final,3,Paysandu,1,6,3,3,0,0,6,0,titulo
+1980,Fase final,3,Remo,2,4,3,2,0,1,4,2,meio
+1980,Fase final,3,Tuna Luso,3,2,3,1,0,2,3,3,meio
+1980,Fase final,3,Sport Belém,4,0,3,0,0,3,0,8,meio
+1985,Fase final,1,Paysandu,1,2,1,1,0,0,2,0,titulo
+1985,Fase final,1,Remo,2,2,1,1,0,0,2,0,meio
+1985,Fase final,1,Tuna Luso,3,2,1,1,0,0,1,0,meio
+1985,Fase final,1,Izabelense,4,0,1,0,0,1,0,1,meio
+1985,Fase final,1,Pinheirense,5,0,1,0,0,1,0,2,meio
+1985,Fase final,1,Sport Belém,6,0,1,0,0,1,0,2,meio
+1985,Fase final,2,Remo,1,4,2,2,0,0,4,1,titulo
+1985,Fase final,2,Paysandu,2,4,2,2,0,0,3,0,meio
+1985,Fase final,2,Tuna Luso,3,2,2,1,0,1,2,2,meio
+1985,Fase final,2,Sport Belém,4,2,2,1,0,1,2,3,meio
+1985,Fase final,2,Izabelense,5,0,2,0,0,2,0,2,meio
+1985,Fase final,2,Pinheirense,6,0,2,0,0,2,1,4,meio
+1985,Fase final,3,Paysandu,1,6,3,3,0,0,6,0,titulo
+1985,Fase final,3,Remo,2,6,3,3,0,0,6,2,meio
+1985,Fase final,3,Sport Belém,3,4,3,2,0,1,10,4,meio
+1985,Fase final,3,Tuna Luso,4,2,3,1,0,2,2,5,meio
+1985,Fase final,3,Izabelense,5,0,3,0,0,3,1,4,meio
+1985,Fase final,3,Pinheirense,6,0,3,0,0,3,2,12,meio
+1985,Fase final,4,Paysandu,1,8,4,4,0,0,8,0,titulo
+1985,Fase final,4,Remo,2,7,4,3,1,0,7,3,meio
+1985,Fase final,4,Sport Belém,3,4,4,2,0,2,10,6,meio
+1985,Fase final,4,Tuna Luso,4,3,4,1,1,2,3,6,meio
+1985,Fase final,4,Izabelense,5,1,4,0,1,3,2,5,meio
+1985,Fase final,4,Pinheirense,6,1,4,0,1,3,3,13,meio
+1985,Fase final,5,Paysandu,1,9,5,4,1,0,8,0,titulo
+1985,Fase final,5,Remo,2,8,5,3,2,0,7,3,meio
+1985,Fase final,5,Sport Belém,3,6,5,3,0,2,12,7,meio
+1985,Fase final,5,Tuna Luso,4,5,5,2,1,2,14,8,meio
+1985,Fase final,5,Izabelense,5,1,5,0,1,4,3,7,meio
+1985,Fase final,5,Pinheirense,6,1,5,0,1,4,5,24,meio
+1986,Fase final,1,Remo,1,2,1,1,0,0,3,1,titulo
+1986,Fase final,1,Paysandu,2,2,1,1,0,0,1,0,meio
+1986,Fase final,1,Sport Belém,3,0,1,0,0,1,0,1,meio
+1986,Fase final,1,Tuna Luso,4,0,1,0,0,1,1,3,meio
+1986,Fase final,2,Remo,1,4,2,2,0,0,4,1,titulo
+1986,Fase final,2,Tuna Luso,2,2,2,1,0,1,4,3,meio
+1986,Fase final,2,Paysandu,3,2,2,1,0,1,1,1,meio
+1986,Fase final,2,Sport Belém,4,0,2,0,0,2,0,4,meio
+1986,Fase final,3,Remo,1,6,3,3,0,0,5,1,titulo
+1986,Fase final,3,Tuna Luso,2,4,3,2,0,1,6,4,meio
+1986,Fase final,3,Paysandu,3,2,3,1,0,2,2,3,meio
+1986,Fase final,3,Sport Belém,4,0,3,0,0,3,0,5,meio
+1987,Primeira fase,1,Izabelense,1,2,1,1,0,0,4,0,meio
+1987,Primeira fase,1,Paysandu,2,2,1,1,0,0,4,0,meio
+1987,Primeira fase,1,Remo,3,2,1,1,0,0,1,0,meio
+1987,Primeira fase,1,Tuna Luso,4,2,1,1,0,0,1,0,meio
+1987,Primeira fase,1,Pinheirense,5,1,1,0,1,0,2,2,meio
+1987,Primeira fase,1,Yamada,6,1,1,0,1,0,2,2,meio
+1987,Primeira fase,1,Santa Rosa,7,0,1,0,0,1,0,1,meio
+1987,Primeira fase,1,Sport Belém,8,0,1,0,0,1,0,1,meio
+1987,Primeira fase,1,Independente Tucuruí,9,0,1,0,0,1,0,4,meio
+1987,Primeira fase,1,Tiradentes-PA,10,0,1,0,0,1,0,4,meio
+1987,Primeira fase,2,Paysandu,1,4,2,2,0,0,8,1,meio
+1987,Primeira fase,2,Remo,2,4,2,2,0,0,5,0,meio
+1987,Primeira fase,2,Tuna Luso,3,4,2,2,0,0,5,0,meio
+1987,Primeira fase,2,Izabelense,4,3,2,1,1,0,4,0,meio
+1987,Primeira fase,2,Yamada,5,3,2,1,1,0,5,4,meio
+1987,Primeira fase,2,Santa Rosa,6,1,2,0,1,1,0,1,meio
+1987,Primeira fase,2,Pinheirense,7,1,2,0,1,1,2,6,meio
+1987,Primeira fase,2,Sport Belém,8,0,2,0,0,2,1,5,meio
+1987,Primeira fase,2,Tiradentes-PA,9,0,2,0,0,2,2,7,meio
+1987,Primeira fase,2,Independente Tucuruí,10,0,2,0,0,2,0,8,meio
+1987,Primeira fase,3,Paysandu,1,6,3,3,0,0,11,1,meio
+1987,Primeira fase,3,Tuna Luso,2,6,3,3,0,0,8,1,meio
+1987,Primeira fase,3,Remo,3,6,3,3,0,0,7,0,meio
+1987,Primeira fase,3,Yamada,4,5,3,2,1,0,7,5,meio
+1987,Primeira fase,3,Izabelense,5,3,3,1,1,1,4,2,meio
+1987,Primeira fase,3,Sport Belém,6,2,3,1,0,2,4,5,meio
+1987,Primeira fase,3,Santa Rosa,7,1,3,0,1,2,1,3,meio
+1987,Primeira fase,3,Pinheirense,8,1,3,0,1,2,2,9,meio
+1987,Primeira fase,3,Tiradentes-PA,9,0,3,0,0,3,3,10,meio
+1987,Primeira fase,3,Independente Tucuruí,10,0,3,0,0,3,0,11,meio
+1987,Primeira fase,4,Paysandu,1,8,4,4,0,0,14,1,meio
+1987,Primeira fase,4,Remo,2,8,4,4,0,0,9,0,meio
+1987,Primeira fase,4,Tuna Luso,3,8,4,4,0,0,9,1,meio
+1987,Primeira fase,4,Yamada,4,5,4,2,1,1,7,7,meio
+1987,Primeira fase,4,Sport Belém,5,4,4,2,0,2,6,5,meio
+1987,Primeira fase,4,Izabelense,6,3,4,1,1,2,4,3,meio
+1987,Primeira fase,4,Santa Rosa,7,1,4,0,1,3,1,6,meio
+1987,Primeira fase,4,Tiradentes-PA,8,1,4,0,1,3,4,11,meio
+1987,Primeira fase,4,Pinheirense,9,1,4,0,1,3,2,11,meio
+1987,Primeira fase,4,Independente Tucuruí,10,1,4,0,1,3,1,12,meio
+1987,Primeira fase,5,Paysandu,1,10,5,5,0,0,17,2,meio
+1987,Primeira fase,5,Remo,2,10,5,5,0,0,11,0,meio
+1987,Primeira fase,5,Tuna Luso,3,10,5,5,0,0,12,2,meio
+1987,Primeira fase,5,Sport Belém,4,6,5,3,0,2,8,6,meio
+1987,Primeira fase,5,Yamada,5,5,5,2,1,2,8,10,meio
+1987,Primeira fase,5,Izabelense,6,3,5,1,1,3,5,6,meio
+1987,Primeira fase,5,Santa Rosa,7,3,5,1,1,3,3,7,meio
+1987,Primeira fase,5,Tiradentes-PA,8,1,5,0,1,4,5,13,meio
+1987,Primeira fase,5,Pinheirense,9,1,5,0,1,4,2,13,meio
+1987,Primeira fase,5,Independente Tucuruí,10,1,5,0,1,4,2,14,meio
+1987,Primeira fase,6,Paysandu,1,12,6,6,0,0,20,2,meio
+1987,Primeira fase,6,Tuna Luso,2,12,6,6,0,0,15,3,meio
+1987,Primeira fase,6,Remo,3,11,6,5,1,0,12,1,meio
+1987,Primeira fase,6,Sport Belém,4,7,6,3,1,2,9,7,meio
+1987,Primeira fase,6,Izabelense,5,5,6,2,1,3,8,8,meio
+1987,Primeira fase,6,Yamada,6,5,6,2,1,3,10,13,meio
+1987,Primeira fase,6,Santa Rosa,7,3,6,1,1,4,4,10,meio
+1987,Primeira fase,6,Pinheirense,8,3,6,1,1,4,4,14,meio
+1987,Primeira fase,6,Tiradentes-PA,9,1,6,0,1,5,5,16,meio
+1987,Primeira fase,6,Independente Tucuruí,10,1,6,0,1,5,3,16,meio
+1987,Primeira fase,7,Paysandu,1,14,7,7,0,0,21,2,meio
+1987,Primeira fase,7,Tuna Luso,2,14,7,7,0,0,16,3,meio
+1987,Primeira fase,7,Remo,3,11,7,5,1,1,12,2,meio
+1987,Primeira fase,7,Sport Belém,4,9,7,4,1,2,11,8,meio
+1987,Primeira fase,7,Izabelense,5,7,7,3,1,3,11,10,meio
+1987,Primeira fase,7,Yamada,6,5,7,2,1,4,11,15,meio
+1987,Primeira fase,7,Santa Rosa,7,5,7,2,1,4,6,10,meio
+1987,Primeira fase,7,Pinheirense,8,3,7,1,1,5,6,17,meio
+1987,Primeira fase,7,Tiradentes-PA,9,1,7,0,1,6,5,18,meio
+1987,Primeira fase,7,Independente Tucuruí,10,1,7,0,1,6,3,17,meio
+1987,Primeira fase,8,Paysandu,1,16,8,8,0,0,23,3,meio
+1987,Primeira fase,8,Tuna Luso,2,14,8,7,0,1,17,5,meio
+1987,Primeira fase,8,Remo,3,13,8,6,1,1,13,2,meio
+1987,Primeira fase,8,Izabelense,4,9,8,4,1,3,13,10,meio
+1987,Primeira fase,8,Sport Belém,5,9,8,4,1,3,11,10,meio
+1987,Primeira fase,8,Yamada,6,7,8,3,1,4,12,15,meio
+1987,Primeira fase,8,Santa Rosa,7,6,8,2,2,4,6,10,meio
+1987,Primeira fase,8,Pinheirense,8,4,8,1,2,5,6,17,meio
+1987,Primeira fase,8,Tiradentes-PA,9,1,8,0,1,7,5,19,meio
+1987,Primeira fase,8,Independente Tucuruí,10,1,8,0,1,7,3,18,meio
+1987,Primeira fase,9,Paysandu,1,17,9,8,1,0,25,5,meio
+1987,Primeira fase,9,Remo,2,15,9,7,1,1,14,2,meio
+1987,Primeira fase,9,Tuna Luso,3,14,9,7,0,2,17,6,meio
+1987,Primeira fase,9,Izabelense,4,11,9,5,1,3,14,10,meio
+1987,Primeira fase,9,Sport Belém,5,9,9,4,1,4,12,12,meio
+1987,Primeira fase,9,Yamada,6,8,9,3,2,4,14,17,meio
+1987,Primeira fase,9,Santa Rosa,7,8,9,3,2,4,8,11,meio
+1987,Primeira fase,9,Pinheirense,8,5,9,1,3,5,7,18,meio
+1987,Primeira fase,9,Tiradentes-PA,9,2,9,0,2,7,6,20,meio
+1987,Primeira fase,9,Independente Tucuruí,10,1,9,0,1,8,3,19,meio
+1987,Segunda fase,1,Remo,1,2,1,1,0,0,7,0,meio
+1987,Segunda fase,1,Sport Belém,2,2,1,1,0,0,6,0,meio
+1987,Segunda fase,1,Izabelense,3,2,1,1,0,0,2,0,meio
+1987,Segunda fase,1,Paysandu,4,2,1,1,0,0,2,0,meio
+1987,Segunda fase,1,Tuna Luso,5,2,1,1,0,0,2,1,meio
+1987,Segunda fase,1,Santa Rosa,6,0,1,0,0,1,1,2,meio
+1987,Segunda fase,1,Tiradentes-PA,7,0,1,0,0,1,0,2,meio
+1987,Segunda fase,1,Yamada,8,0,1,0,0,1,0,2,meio
+1987,Segunda fase,1,Pinheirense,9,0,1,0,0,1,0,6,meio
+1987,Segunda fase,1,Independente Tucuruí,10,0,1,0,0,1,0,7,meio
+1987,Segunda fase,2,Remo,1,4,2,2,0,0,9,1,meio
+1987,Segunda fase,2,Tuna Luso,2,4,2,2,0,0,7,1,meio
+1987,Segunda fase,2,Paysandu,3,4,2,2,0,0,4,0,meio
+1987,Segunda fase,2,Sport Belém,4,2,2,1,0,1,6,2,meio
+1987,Segunda fase,2,Izabelense,5,2,2,1,0,1,3,2,meio
+1987,Segunda fase,2,Tiradentes-PA,6,2,2,1,0,1,2,2,meio
+1987,Segunda fase,2,Yamada,7,1,2,0,1,1,1,3,meio
+1987,Segunda fase,2,Pinheirense,8,1,2,0,1,1,1,7,meio
+1987,Segunda fase,2,Santa Rosa,9,0,2,0,0,2,1,4,meio
+1987,Segunda fase,2,Independente Tucuruí,10,0,2,0,0,2,0,12,meio
+1987,Segunda fase,3,Remo,1,6,3,3,0,0,13,2,meio
+1987,Segunda fase,3,Tuna Luso,2,6,3,3,0,0,9,1,meio
+1987,Segunda fase,3,Paysandu,3,6,3,3,0,0,8,2,meio
+1987,Segunda fase,3,Sport Belém,4,4,3,2,0,1,8,3,meio
+1987,Segunda fase,3,Yamada,5,3,3,1,1,1,4,3,meio
+1987,Segunda fase,3,Izabelense,6,2,3,1,0,2,3,4,meio
+1987,Segunda fase,3,Tiradentes-PA,7,2,3,1,0,2,3,6,meio
+1987,Segunda fase,3,Pinheirense,8,1,3,0,1,2,3,11,meio
+1987,Segunda fase,3,Santa Rosa,9,0,3,0,0,3,2,6,meio
+1987,Segunda fase,3,Independente Tucuruí,10,0,3,0,0,3,0,15,meio
+1987,Segunda fase,4,Remo,1,8,4,4,0,0,18,3,meio
+1987,Segunda fase,4,Paysandu,2,8,4,4,0,0,9,2,meio
+1987,Segunda fase,4,Tuna Luso,3,6,4,3,0,1,11,4,meio
+1987,Segunda fase,4,Sport Belém,4,6,4,3,0,1,11,5,meio
+1987,Segunda fase,4,Yamada,5,4,4,1,2,1,5,4,meio
+1987,Segunda fase,4,Izabelense,6,3,4,1,1,2,4,5,meio
+1987,Segunda fase,4,Tiradentes-PA,7,3,4,1,1,2,4,7,meio
+1987,Segunda fase,4,Santa Rosa,8,1,4,0,1,3,3,7,meio
+1987,Segunda fase,4,Pinheirense,9,1,4,0,1,3,4,16,meio
+1987,Segunda fase,4,Independente Tucuruí,10,0,4,0,0,4,0,16,meio
+1987,Segunda fase,5,Remo,1,10,5,5,0,0,21,3,meio
+1987,Segunda fase,5,Paysandu,2,10,5,5,0,0,11,2,meio
+1987,Segunda fase,5,Tuna Luso,3,8,5,4,0,1,13,4,meio
+1987,Segunda fase,5,Sport Belém,4,6,5,3,0,2,11,8,meio
+1987,Segunda fase,5,Izabelense,5,4,5,1,2,2,5,6,meio
+1987,Segunda fase,5,Yamada,6,4,5,1,2,2,5,6,meio
+1987,Segunda fase,5,Santa Rosa,7,3,5,1,1,3,7,9,meio
+1987,Segunda fase,5,Tiradentes-PA,8,3,5,1,1,3,4,9,meio
+1987,Segunda fase,5,Pinheirense,9,2,5,0,2,3,5,17,meio
+1987,Segunda fase,5,Independente Tucuruí,10,0,5,0,0,5,2,20,meio
+1987,Segunda fase,6,Remo,1,12,6,6,0,0,23,4,meio
+1987,Segunda fase,6,Paysandu,2,12,6,6,0,0,13,2,meio
+1987,Segunda fase,6,Tuna Luso,3,10,6,5,0,1,16,4,meio
+1987,Segunda fase,6,Sport Belém,4,6,6,3,0,3,11,10,meio
+1987,Segunda fase,6,Yamada,5,6,6,2,2,2,10,7,meio
+1987,Segunda fase,6,Izabelense,6,6,6,2,2,2,8,6,meio
+1987,Segunda fase,6,Santa Rosa,7,3,6,1,1,4,8,11,meio
+1987,Segunda fase,6,Tiradentes-PA,8,3,6,1,1,4,5,14,meio
+1987,Segunda fase,6,Pinheirense,9,2,6,0,2,4,5,20,meio
+1987,Segunda fase,6,Independente Tucuruí,10,0,6,0,0,6,2,23,meio
+1987,Segunda fase,7,Paysandu,1,14,7,7,0,0,15,2,meio
+1987,Segunda fase,7,Remo,2,13,7,6,1,0,23,4,meio
+1987,Segunda fase,7,Tuna Luso,3,11,7,5,1,1,16,4,meio
+1987,Segunda fase,7,Yamada,4,8,7,3,2,2,14,7,meio
+1987,Segunda fase,7,Sport Belém,5,6,7,3,0,4,11,14,meio
+1987,Segunda fase,7,Izabelense,6,6,7,2,2,3,8,8,meio
+1987,Segunda fase,7,Santa Rosa,7,5,7,2,1,4,10,12,meio
+1987,Segunda fase,7,Pinheirense,8,4,7,1,2,4,11,21,meio
+1987,Segunda fase,7,Tiradentes-PA,9,3,7,1,1,5,6,16,meio
+1987,Segunda fase,7,Independente Tucuruí,10,0,7,0,0,7,3,29,meio
+1987,Segunda fase,8,Paysandu,1,16,8,8,0,0,18,4,meio
+1987,Segunda fase,8,Remo,2,15,8,7,1,0,25,5,meio
+1987,Segunda fase,8,Tuna Luso,3,11,8,5,1,2,18,7,meio
+1987,Segunda fase,8,Sport Belém,4,8,8,4,0,4,13,14,meio
+1987,Segunda fase,8,Yamada,5,8,8,3,2,3,15,9,meio
+1987,Segunda fase,8,Izabelense,6,6,8,2,2,4,8,10,meio
+1987,Segunda fase,8,Pinheirense,7,6,8,2,2,4,13,22,meio
+1987,Segunda fase,8,Santa Rosa,8,5,8,2,1,5,11,14,meio
+1987,Segunda fase,8,Tiradentes-PA,9,5,8,2,1,5,8,16,meio
+1987,Segunda fase,8,Independente Tucuruí,10,0,8,0,0,8,3,31,meio
+1987,Segunda fase,9,Paysandu,1,18,9,9,0,0,20,5,meio
+1987,Segunda fase,9,Remo,2,15,9,7,1,1,26,7,meio
+1987,Segunda fase,9,Tuna Luso,3,13,9,6,1,2,21,9,meio
+1987,Segunda fase,9,Sport Belém,4,10,9,5,0,4,17,14,meio
+1987,Segunda fase,9,Yamada,5,8,9,3,2,4,17,12,meio
+1987,Segunda fase,9,Izabelense,6,7,9,2,3,4,8,10,meio
+1987,Segunda fase,9,Pinheirense,7,7,9,2,3,4,14,23,meio
+1987,Segunda fase,9,Santa Rosa,8,6,9,2,2,5,11,14,meio
+1987,Segunda fase,9,Tiradentes-PA,9,6,9,2,2,5,9,17,meio
+1987,Segunda fase,9,Independente Tucuruí,10,0,9,0,0,9,3,35,meio
+1991,1º Turno,1,Paysandu,1,2,1,1,0,0,4,0,meio
+1991,1º Turno,1,Remo,2,2,1,1,0,0,3,0,meio
+1991,1º Turno,1,Izabelense,3,2,1,1,0,0,1,0,meio
+1991,1º Turno,1,Sport Belém,4,1,1,0,1,0,0,0,meio
+1991,1º Turno,1,Tuna Luso,5,1,1,0,1,0,0,0,meio
+1991,1º Turno,1,Independente Tucuruí,6,0,0,0,0,0,0,0,meio
+1991,1º Turno,1,Santa Rosa,7,0,1,0,0,1,0,1,meio
+1991,1º Turno,1,Pinheirense,8,0,1,0,0,1,0,3,meio
+1991,1º Turno,1,Tiradentes-PA,9,0,1,0,0,1,0,4,meio
+1991,1º Turno,2,Paysandu,1,4,2,2,0,0,5,0,meio
+1991,1º Turno,2,Remo,2,4,2,2,0,0,4,0,meio
+1991,1º Turno,2,Izabelense,3,4,2,2,0,0,2,0,meio
+1991,1º Turno,2,Tiradentes-PA,4,2,2,1,0,1,5,4,meio
+1991,1º Turno,2,Tuna Luso,5,1,1,0,1,0,0,0,meio
+1991,1º Turno,2,Sport Belém,6,1,2,0,1,1,0,1,meio
+1991,1º Turno,2,Santa Rosa,7,0,2,0,0,2,0,2,meio
+1991,1º Turno,2,Pinheirense,8,0,2,0,0,2,0,4,meio
+1991,1º Turno,2,Independente Tucuruí,9,0,1,0,0,1,0,5,meio
+1991,1º Turno,3,Remo,1,6,3,3,0,0,8,0,meio
+1991,1º Turno,3,Izabelense,2,6,3,3,0,0,4,0,meio
+1991,1º Turno,3,Paysandu,3,5,3,2,1,0,6,1,meio
+1991,1º Turno,3,Tiradentes-PA,4,2,2,1,0,1,5,4,meio
+1991,1º Turno,3,Sport Belém,5,2,3,0,2,1,0,1,meio
+1991,1º Turno,3,Tuna Luso,6,1,2,0,1,1,0,2,meio
+1991,1º Turno,3,Pinheirense,7,1,3,0,1,2,1,5,meio
+1991,1º Turno,3,Independente Tucuruí,8,1,2,0,1,1,0,5,meio
+1991,1º Turno,3,Santa Rosa,9,0,3,0,0,3,0,6,meio
+1991,1º Turno,4,Remo,1,8,4,4,0,0,10,0,meio
+1991,1º Turno,4,Paysandu,2,7,4,3,1,0,9,1,meio
+1991,1º Turno,4,Izabelense,3,6,4,3,0,1,4,3,meio
+1991,1º Turno,4,Tuna Luso,4,3,3,1,1,1,4,2,meio
+1991,1º Turno,4,Pinheirense,5,3,4,1,1,2,2,5,meio
+1991,1º Turno,4,Tiradentes-PA,6,2,3,1,0,2,5,6,meio
+1991,1º Turno,4,Sport Belém,7,2,4,0,2,2,0,2,meio
+1991,1º Turno,4,Independente Tucuruí,8,1,3,0,1,2,0,9,meio
+1991,1º Turno,4,Santa Rosa,9,0,3,0,0,3,0,6,meio
+1991,1º Turno,5,Remo,1,10,5,5,0,0,11,0,meio
+1991,1º Turno,5,Paysandu,2,9,5,4,1,0,12,1,meio
+1991,1º Turno,5,Izabelense,3,6,5,3,0,2,4,4,meio
+1991,1º Turno,5,Tuna Luso,4,5,4,2,1,1,5,2,meio
+1991,1º Turno,5,Sport Belém,5,4,5,1,2,2,3,3,meio
+1991,1º Turno,5,Pinheirense,6,3,4,1,1,2,2,5,meio
+1991,1º Turno,5,Tiradentes-PA,7,2,4,1,0,3,5,7,meio
+1991,1º Turno,5,Independente Tucuruí,8,1,4,0,1,3,0,12,meio
+1991,1º Turno,5,Santa Rosa,9,0,4,0,0,4,1,9,meio
+1991,1º Turno,6,Remo,1,12,6,6,0,0,13,0,meio
+1991,1º Turno,6,Paysandu,2,11,6,5,1,0,14,1,meio
+1991,1º Turno,6,Tuna Luso,3,7,5,3,1,1,14,2,meio
+1991,1º Turno,6,Izabelense,4,6,5,3,0,2,4,4,meio
+1991,1º Turno,6,Sport Belém,5,4,6,1,2,3,3,5,meio
+1991,1º Turno,6,Pinheirense,6,4,5,1,2,2,3,6,meio
+1991,1º Turno,6,Tiradentes-PA,7,3,5,1,1,3,6,8,meio
+1991,1º Turno,6,Independente Tucuruí,8,1,5,0,1,4,0,14,meio
+1991,1º Turno,6,Santa Rosa,9,0,5,0,0,5,1,18,meio
+1991,1º Turno,7,Remo,1,12,6,6,0,0,13,0,meio
+1991,1º Turno,7,Paysandu,2,11,7,5,1,1,14,2,meio
+1991,1º Turno,7,Tuna Luso,3,9,6,4,1,1,15,2,meio
+1991,1º Turno,7,Izabelense,4,7,6,3,1,2,5,5,meio
+1991,1º Turno,7,Pinheirense,5,6,6,2,2,2,4,6,meio
+1991,1º Turno,7,Sport Belém,6,5,7,1,3,3,4,6,meio
+1991,1º Turno,7,Tiradentes-PA,7,3,6,1,1,4,6,9,meio
+1991,1º Turno,7,Santa Rosa,8,2,6,1,0,5,2,18,meio
+1991,1º Turno,7,Independente Tucuruí,9,1,6,0,1,5,0,15,meio
+1991,1º Turno,8,Remo,1,14,7,7,0,0,16,0,meio
+1991,1º Turno,8,Paysandu,2,11,7,5,1,1,14,2,meio
+1991,1º Turno,8,Tuna Luso,3,9,7,4,1,2,15,5,meio
+1991,1º Turno,8,Izabelense,4,9,7,4,1,2,9,6,meio
+1991,1º Turno,8,Pinheirense,5,8,7,3,2,2,5,6,meio
+1991,1º Turno,8,Sport Belém,6,7,8,2,3,3,7,6,meio
+1991,1º Turno,8,Tiradentes-PA,7,3,7,1,1,5,6,12,meio
+1991,1º Turno,8,Santa Rosa,8,2,7,1,0,6,2,19,meio
+1991,1º Turno,8,Independente Tucuruí,9,1,7,0,1,6,1,19,meio
+1991,1º Turno,9,Remo,1,15,8,7,1,0,17,1,meio
+1991,1º Turno,9,Paysandu,2,12,8,5,2,1,15,3,meio
+1991,1º Turno,9,Tuna Luso,3,11,8,5,1,2,18,7,meio
+1991,1º Turno,9,Izabelense,4,11,8,5,1,2,14,7,meio
+1991,1º Turno,9,Pinheirense,5,8,8,3,2,3,7,9,meio
+1991,1º Turno,9,Sport Belém,6,7,8,2,3,3,7,6,meio
+1991,1º Turno,9,Santa Rosa,7,4,8,2,0,6,3,19,meio
+1991,1º Turno,9,Tiradentes-PA,8,3,8,1,1,6,7,17,meio
+1991,1º Turno,9,Independente Tucuruí,9,1,8,0,1,7,1,20,meio
+1991,2º Turno,1,Remo,1,2,1,1,0,0,3,0,meio
+1991,2º Turno,1,Paysandu,2,2,1,1,0,0,2,0,meio
+1991,2º Turno,1,Tuna Luso,3,2,1,1,0,0,2,0,meio
+1991,2º Turno,1,Pinheirense,4,1,1,0,1,0,0,0,meio
+1991,2º Turno,1,Tiradentes-PA,5,1,1,0,1,0,0,0,meio
+1991,2º Turno,1,Izabelense,6,0,0,0,0,0,0,0,meio
+1991,2º Turno,1,Santa Rosa,7,0,1,0,0,1,0,2,meio
+1991,2º Turno,1,Sport Belém,8,0,1,0,0,1,0,2,meio
+1991,2º Turno,1,Independente Tucuruí,9,0,1,0,0,1,0,3,meio
+1991,2º Turno,2,Remo,1,4,2,2,0,0,4,0,meio
+1991,2º Turno,2,Tuna Luso,2,4,2,2,0,0,4,1,meio
+1991,2º Turno,2,Paysandu,3,3,2,1,1,0,2,0,meio
+1991,2º Turno,2,Pinheirense,4,2,2,0,2,0,2,2,meio
+1991,2º Turno,2,Izabelense,5,1,1,0,1,0,0,0,meio
+1991,2º Turno,2,Tiradentes-PA,6,1,2,0,1,1,0,1,meio
+1991,2º Turno,2,Sport Belém,7,1,2,0,1,1,2,4,meio
+1991,2º Turno,2,Santa Rosa,8,0,1,0,0,1,0,2,meio
+1991,2º Turno,2,Independente Tucuruí,9,0,2,0,0,2,1,5,meio
+1991,2º Turno,3,Remo,1,6,3,3,0,0,7,1,meio
+1991,2º Turno,3,Tuna Luso,2,6,3,3,0,0,6,2,meio
+1991,2º Turno,3,Paysandu,3,5,3,2,1,0,5,0,meio
+1991,2º Turno,3,Izabelense,4,3,2,1,1,0,6,1,meio
+1991,2º Turno,3,Pinheirense,5,2,3,0,2,1,3,5,meio
+1991,2º Turno,3,Sport Belém,6,1,3,0,1,2,3,6,meio
+1991,2º Turno,3,Tiradentes-PA,7,1,3,0,1,2,0,4,meio
+1991,2º Turno,3,Independente Tucuruí,8,0,2,0,0,2,1,5,meio
+1991,2º Turno,3,Santa Rosa,9,0,2,0,0,2,1,8,meio
+1991,2º Turno,4,Remo,1,8,4,4,0,0,9,1,meio
+1991,2º Turno,4,Paysandu,2,7,4,3,1,0,6,0,meio
+1991,2º Turno,4,Tuna Luso,3,7,4,3,1,0,6,2,meio
+1991,2º Turno,4,Izabelense,4,4,3,1,2,0,6,1,meio
+1991,2º Turno,4,Sport Belém,5,3,4,1,1,2,5,7,meio
+1991,2º Turno,4,Pinheirense,6,2,4,0,2,2,3,6,meio
+1991,2º Turno,4,Tiradentes-PA,7,1,3,0,1,2,0,4,meio
+1991,2º Turno,4,Independente Tucuruí,8,0,3,0,0,3,2,7,meio
+1991,2º Turno,4,Santa Rosa,9,0,3,0,0,3,1,10,meio
+1991,2º Turno,5,Remo,1,10,5,5,0,0,10,1,meio
+1991,2º Turno,5,Paysandu,2,9,5,4,1,0,9,0,meio
+1991,2º Turno,5,Tuna Luso,3,9,5,4,1,0,10,2,meio
+1991,2º Turno,5,Izabelense,4,4,4,1,2,1,6,2,meio
+1991,2º Turno,5,Sport Belém,5,4,5,1,2,2,7,9,meio
+1991,2º Turno,5,Pinheirense,6,2,4,0,2,2,3,6,meio
+1991,2º Turno,5,Tiradentes-PA,7,1,4,0,1,3,0,8,meio
+1991,2º Turno,5,Santa Rosa,8,1,4,0,1,3,3,12,meio
+1991,2º Turno,5,Independente Tucuruí,9,0,4,0,0,4,2,10,meio
+1991,2º Turno,6,Remo,1,12,6,6,0,0,14,1,meio
+1991,2º Turno,6,Paysandu,2,11,6,5,1,0,13,0,meio
+1991,2º Turno,6,Tuna Luso,3,9,5,4,1,0,10,2,meio
+1991,2º Turno,6,Izabelense,4,5,5,1,3,1,6,2,meio
+1991,2º Turno,6,Sport Belém,5,4,6,1,2,3,7,13,meio
+1991,2º Turno,6,Pinheirense,6,3,5,0,3,2,3,6,meio
+1991,2º Turno,6,Independente Tucuruí,7,2,5,1,0,4,4,10,meio
+1991,2º Turno,6,Tiradentes-PA,8,1,5,0,1,4,0,10,meio
+1991,2º Turno,6,Santa Rosa,9,1,5,0,1,4,3,16,meio
+1991,2º Turno,7,Remo,1,14,7,7,0,0,16,1,meio
+1991,2º Turno,7,Paysandu,2,11,6,5,1,0,13,0,meio
+1991,2º Turno,7,Tuna Luso,3,9,6,4,1,1,10,4,meio
+1991,2º Turno,7,Izabelense,4,7,6,2,3,1,12,2,meio
+1991,2º Turno,7,Sport Belém,5,4,7,1,2,4,8,15,meio
+1991,2º Turno,7,Pinheirense,6,4,6,0,4,2,3,6,meio
+1991,2º Turno,7,Tiradentes-PA,7,3,6,1,1,4,2,11,meio
+1991,2º Turno,7,Independente Tucuruí,8,2,6,1,0,5,4,16,meio
+1991,2º Turno,7,Santa Rosa,9,2,6,0,2,4,3,16,meio
+1991,2º Turno,8,Remo,1,14,7,7,0,0,16,1,meio
+1991,2º Turno,8,Paysandu,2,12,7,5,2,0,14,1,meio
+1991,2º Turno,8,Tuna Luso,3,10,7,4,2,1,11,5,meio
+1991,2º Turno,8,Izabelense,4,9,7,3,3,1,14,2,meio
+1991,2º Turno,8,Pinheirense,5,6,7,1,4,2,6,7,meio
+1991,2º Turno,8,Tiradentes-PA,6,5,7,2,1,4,3,11,meio
+1991,2º Turno,8,Sport Belém,7,4,8,1,2,5,8,17,meio
+1991,2º Turno,8,Independente Tucuruí,8,2,7,1,0,6,5,19,meio
+1991,2º Turno,8,Santa Rosa,9,2,7,0,2,5,3,17,meio
+1991,2º Turno,9,Remo,1,16,8,8,0,0,18,1,meio
+1991,2º Turno,9,Tuna Luso,2,12,8,5,2,1,16,5,meio
+1991,2º Turno,9,Paysandu,3,12,8,5,2,1,14,3,meio
+1991,2º Turno,9,Izabelense,4,11,8,4,3,1,17,3,meio
+1991,2º Turno,9,Pinheirense,5,6,8,1,4,3,6,12,meio
+1991,2º Turno,9,Tiradentes-PA,6,5,8,2,1,5,4,14,meio
+1991,2º Turno,9,Santa Rosa,7,4,8,1,2,5,9,17,meio
+1991,2º Turno,9,Sport Belém,8,4,8,1,2,5,8,17,meio
+1991,2º Turno,9,Independente Tucuruí,9,2,8,1,0,7,5,25,meio
+1995,Primeira fase,1,Remo,1,3,1,1,0,0,4,0,meio
+1995,Primeira fase,1,Paysandu,2,3,1,1,0,0,3,1,meio
+1995,Primeira fase,1,Tiradentes-PA,3,3,1,1,0,0,2,1,meio
+1995,Primeira fase,1,Pinheirense,4,1,1,0,1,0,2,2,meio
+1995,Primeira fase,1,Tuna Luso,5,1,1,0,1,0,2,2,meio
+1995,Primeira fase,1,Bragantino-PA,6,0,1,0,0,1,1,2,meio
+1995,Primeira fase,1,Sport Belém,7,0,1,0,0,1,1,3,meio
+1995,Primeira fase,1,Pedreira-PA,8,0,1,0,0,1,0,4,meio
+1995,Primeira fase,2,Remo,1,6,2,2,0,0,7,0,meio
+1995,Primeira fase,2,Tuna Luso,2,4,2,1,1,0,4,3,meio
+1995,Primeira fase,2,Pinheirense,3,4,2,1,1,0,3,2,meio
+1995,Primeira fase,2,Paysandu,4,3,2,1,0,1,4,3,meio
+1995,Primeira fase,2,Bragantino-PA,5,3,2,1,0,1,3,2,meio
+1995,Primeira fase,2,Tiradentes-PA,6,3,2,1,0,1,2,4,meio
+1995,Primeira fase,2,Sport Belém,7,0,2,0,0,2,1,4,meio
+1995,Primeira fase,2,Pedreira-PA,8,0,2,0,0,2,0,6,meio
+1995,Primeira fase,3,Remo,1,7,3,2,1,0,8,1,meio
+1995,Primeira fase,3,Paysandu,2,6,3,2,0,1,7,5,meio
+1995,Primeira fase,3,Tiradentes-PA,3,6,3,2,0,1,5,5,meio
+1995,Primeira fase,3,Tuna Luso,4,5,3,1,2,0,6,5,meio
+1995,Primeira fase,3,Bragantino-PA,5,4,3,1,1,1,4,3,meio
+1995,Primeira fase,3,Pinheirense,6,4,3,1,1,1,5,5,meio
+1995,Primeira fase,3,Sport Belém,7,1,3,0,1,2,3,6,meio
+1995,Primeira fase,3,Pedreira-PA,8,0,3,0,0,3,1,9,meio
+1995,Primeira fase,4,Remo,1,10,4,3,1,0,9,1,meio
+1995,Primeira fase,4,Tiradentes-PA,2,9,4,3,0,1,6,5,meio
+1995,Primeira fase,4,Tuna Luso,3,8,4,2,2,0,8,5,meio
+1995,Primeira fase,4,Paysandu,4,6,4,2,0,2,7,6,meio
+1995,Primeira fase,4,Bragantino-PA,5,5,4,1,2,1,6,5,meio
+1995,Primeira fase,4,Pinheirense,6,5,4,1,2,1,7,7,meio
+1995,Primeira fase,4,Sport Belém,7,1,4,0,1,3,3,7,meio
+1995,Primeira fase,4,Pedreira-PA,8,0,4,0,0,4,1,11,meio
+1995,Primeira fase,5,Remo,1,13,5,4,1,0,15,1,meio
+1995,Primeira fase,5,Tuna Luso,2,11,5,3,2,0,10,5,meio
+1995,Primeira fase,5,Paysandu,3,9,5,3,0,2,8,6,meio
+1995,Primeira fase,5,Tiradentes-PA,4,9,5,3,0,2,6,6,meio
+1995,Primeira fase,5,Bragantino-PA,5,5,5,1,2,2,6,7,meio
+1995,Primeira fase,5,Pinheirense,6,5,5,1,2,2,7,13,meio
+1995,Primeira fase,5,Pedreira-PA,7,3,5,1,0,4,4,13,meio
+1995,Primeira fase,5,Sport Belém,8,1,5,0,1,4,5,10,meio
+1995,Primeira fase,6,Remo,1,14,6,4,2,0,16,2,meio
+1995,Primeira fase,6,Paysandu,2,12,6,4,0,2,10,6,meio
+1995,Primeira fase,6,Tuna Luso,3,12,6,3,3,0,11,6,meio
+1995,Primeira fase,6,Tiradentes-PA,4,9,6,3,0,3,7,8,meio
+1995,Primeira fase,6,Bragantino-PA,5,8,6,2,2,2,8,7,meio
+1995,Primeira fase,6,Pinheirense,6,8,6,2,2,2,9,14,meio
+1995,Primeira fase,6,Pedreira-PA,7,3,6,1,0,5,4,15,meio
+1995,Primeira fase,6,Sport Belém,8,1,6,0,1,5,5,12,meio
+1995,Primeira fase,7,Remo,1,17,7,5,2,0,21,2,meio
+1995,Primeira fase,7,Paysandu,2,13,7,4,1,2,10,6,meio
+1995,Primeira fase,7,Tuna Luso,3,13,7,3,4,0,15,10,meio
+1995,Primeira fase,7,Pinheirense,4,11,7,3,2,2,11,14,meio
+1995,Primeira fase,7,Tiradentes-PA,5,10,7,3,1,3,11,12,meio
+1995,Primeira fase,7,Bragantino-PA,6,9,7,2,3,2,8,7,meio
+1995,Primeira fase,7,Pedreira-PA,7,3,7,1,0,6,4,17,meio
+1995,Primeira fase,7,Sport Belém,8,1,7,0,1,6,5,17,meio
+1995,Segunda fase,1,Remo,1,3,1,1,0,0,5,0,titulo
+1995,Segunda fase,1,Bragantino-PA,2,3,1,1,0,0,1,0,meio
+1995,Segunda fase,1,Paysandu,3,3,1,1,0,0,1,0,meio
+1995,Segunda fase,1,Pedreira-PA,4,3,1,1,0,0,1,0,meio
+1995,Segunda fase,1,Sport Belém,5,0,1,0,0,1,0,1,meio
+1995,Segunda fase,1,Tiradentes-PA,6,0,1,0,0,1,0,1,meio
+1995,Segunda fase,1,Tuna Luso,7,0,1,0,0,1,0,1,meio
+1995,Segunda fase,1,Pinheirense,8,0,1,0,0,1,0,5,meio
+1995,Segunda fase,2,Remo,1,6,2,2,0,0,7,0,titulo
+1995,Segunda fase,2,Bragantino-PA,2,6,2,2,0,0,4,0,meio
+1995,Segunda fase,2,Paysandu,3,6,2,2,0,0,3,0,meio
+1995,Segunda fase,2,Pedreira-PA,4,3,2,1,0,1,1,3,meio
+1995,Segunda fase,2,Tiradentes-PA,5,1,2,0,1,1,2,3,meio
+1995,Segunda fase,2,Pinheirense,6,1,2,0,1,1,2,7,meio
+1995,Segunda fase,2,Sport Belém,7,0,2,0,0,2,0,3,meio
+1995,Segunda fase,2,Tuna Luso,8,0,2,0,0,2,0,3,meio
+1995,Segunda fase,3,Remo,1,9,3,3,0,0,9,0,titulo
+1995,Segunda fase,3,Bragantino-PA,2,7,3,2,1,0,5,1,meio
+1995,Segunda fase,3,Paysandu,3,7,3,2,1,0,4,1,meio
+1995,Segunda fase,3,Tiradentes-PA,4,4,3,1,1,1,6,3,meio
+1995,Segunda fase,3,Pinheirense,5,4,3,1,1,1,4,7,meio
+1995,Segunda fase,3,Pedreira-PA,6,3,3,1,0,2,1,5,meio
+1995,Segunda fase,3,Sport Belém,7,0,3,0,0,3,0,5,meio
+1995,Segunda fase,3,Tuna Luso,8,0,3,0,0,3,0,7,meio
+1995,Segunda fase,4,Remo,1,12,4,4,0,0,13,0,titulo
+1995,Segunda fase,4,Paysandu,2,10,4,3,1,0,6,2,meio
+1995,Segunda fase,4,Bragantino-PA,3,7,3,2,1,0,5,1,meio
+1995,Segunda fase,4,Pinheirense,4,7,4,2,1,1,6,8,meio
+1995,Segunda fase,4,Tiradentes-PA,5,4,3,1,1,1,6,3,meio
+1995,Segunda fase,4,Pedreira-PA,6,3,4,1,0,3,2,7,meio
+1995,Segunda fase,4,Tuna Luso,7,0,4,0,0,4,1,9,meio
+1995,Segunda fase,4,Sport Belém,8,0,4,0,0,4,0,9,meio
+1995,Segunda fase,5,Remo,1,15,5,5,0,0,14,0,titulo
+1995,Segunda fase,5,Paysandu,2,10,5,3,1,1,7,4,meio
+1995,Segunda fase,5,Tiradentes-PA,3,7,4,2,1,1,7,3,meio
+1995,Segunda fase,5,Bragantino-PA,4,7,4,2,1,1,5,2,meio
+1995,Segunda fase,5,Pinheirense,5,7,5,2,1,2,6,10,meio
+1995,Segunda fase,5,Pedreira-PA,6,6,5,2,0,3,4,8,meio
+1995,Segunda fase,5,Tuna Luso,7,3,5,1,0,4,3,9,meio
+1995,Segunda fase,5,Sport Belém,8,0,5,0,0,5,0,10,meio
+1995,Segunda fase,6,Remo,1,18,6,6,0,0,15,0,titulo
+1995,Segunda fase,6,Paysandu,2,10,6,3,1,2,7,5,meio
+1995,Segunda fase,6,Pinheirense,3,10,6,3,1,2,8,11,meio
+1995,Segunda fase,6,Pedreira-PA,4,9,6,3,0,3,5,8,meio
+1995,Segunda fase,6,Tiradentes-PA,5,7,5,2,1,2,7,4,meio
+1995,Segunda fase,6,Bragantino-PA,6,7,5,2,1,2,6,4,meio
+1995,Segunda fase,6,Tuna Luso,7,6,6,2,0,4,8,12,meio
+1995,Segunda fase,6,Sport Belém,8,0,6,0,0,6,3,15,meio
+1995,Segunda fase,7,Remo,1,21,7,7,0,0,17,1,titulo
+1995,Segunda fase,7,Pedreira-PA,2,12,7,4,0,3,7,8,meio
+1995,Segunda fase,7,Paysandu,3,11,7,3,2,2,7,5,meio
+1995,Segunda fase,7,Pinheirense,4,11,7,3,2,2,8,11,meio
+1995,Segunda fase,7,Bragantino-PA,5,8,6,2,2,2,7,5,meio
+1995,Segunda fase,7,Tiradentes-PA,6,7,6,2,1,3,8,6,meio
+1995,Segunda fase,7,Tuna Luso,7,7,7,2,1,4,9,13,meio
+1995,Segunda fase,7,Sport Belém,8,0,7,0,0,7,3,17,meio
+2001,Segunda fase,1,Remo,1,3,1,1,0,0,3,1,meio
+2001,Segunda fase,1,Tuna Luso,2,3,1,1,0,0,3,1,meio
+2001,Segunda fase,1,Paysandu,3,3,1,1,0,0,2,0,meio
+2001,Segunda fase,1,Águia,4,3,1,1,0,0,2,1,meio
+2001,Segunda fase,1,Pedreira-PA,5,1,1,0,1,0,1,1,meio
+2001,Segunda fase,1,Tiradentes-PA,6,1,1,0,1,0,1,1,meio
+2001,Segunda fase,1,Castanhal,7,0,1,0,0,1,1,2,meio
+2001,Segunda fase,1,Bragantino-PA,8,0,1,0,0,1,1,3,meio
+2001,Segunda fase,1,Carajás,9,0,1,0,0,1,1,3,meio
+2001,Segunda fase,1,São Raimundo-PA,10,0,1,0,0,1,0,2,meio
+2001,Segunda fase,2,Tuna Luso,1,6,2,2,0,0,5,2,meio
+2001,Segunda fase,2,Remo,2,6,2,2,0,0,4,1,meio
+2001,Segunda fase,2,Águia,3,4,2,1,1,0,3,2,meio
+2001,Segunda fase,2,Castanhal,4,3,2,1,0,1,4,2,meio
+2001,Segunda fase,2,Bragantino-PA,5,3,2,1,0,1,5,5,meio
+2001,Segunda fase,2,Paysandu,6,3,2,1,0,1,2,3,meio
+2001,Segunda fase,2,Tiradentes-PA,7,2,2,0,2,0,2,2,meio
+2001,Segunda fase,2,Pedreira-PA,8,1,2,0,1,1,1,2,meio
+2001,Segunda fase,2,Carajás,9,0,2,0,0,2,2,5,meio
+2001,Segunda fase,2,São Raimundo-PA,10,0,2,0,0,2,2,6,meio
+2001,Segunda fase,3,Remo,1,7,3,2,1,0,5,2,meio
+2001,Segunda fase,3,Paysandu,2,6,3,2,0,1,6,3,meio
+2001,Segunda fase,3,Tuna Luso,3,6,3,2,0,1,5,6,meio
+2001,Segunda fase,3,Águia,4,5,3,1,2,0,4,3,meio
+2001,Segunda fase,3,Castanhal,5,4,3,1,1,1,5,3,meio
+2001,Segunda fase,3,Bragantino-PA,6,4,3,1,1,1,6,6,meio
+2001,Segunda fase,3,Tiradentes-PA,7,3,3,0,3,0,3,3,meio
+2001,Segunda fase,3,Pedreira-PA,8,2,3,0,2,1,2,3,meio
+2001,Segunda fase,3,Carajás,9,1,3,0,1,2,3,6,meio
+2001,Segunda fase,3,São Raimundo-PA,10,1,3,0,1,2,3,7,meio
+2001,Segunda fase,4,Remo,1,10,4,3,1,0,8,2,meio
+2001,Segunda fase,4,Tuna Luso,2,7,4,2,1,1,6,7,meio
+2001,Segunda fase,4,Paysandu,3,6,4,2,0,2,6,4,meio
+2001,Segunda fase,4,Tiradentes-PA,4,6,4,1,3,0,4,3,meio
+2001,Segunda fase,4,Castanhal,5,5,4,1,2,1,6,4,meio
+2001,Segunda fase,4,Águia,6,5,4,1,2,1,4,4,meio
+2001,Segunda fase,4,Pedreira-PA,7,5,4,1,2,1,3,3,meio
+2001,Segunda fase,4,Carajás,8,4,4,1,1,2,4,6,meio
+2001,Segunda fase,4,Bragantino-PA,9,4,4,1,1,2,6,9,meio
+2001,Segunda fase,4,São Raimundo-PA,10,1,4,0,1,3,3,8,meio
+2001,Segunda fase,5,Remo,1,13,5,4,1,0,14,3,meio
+2001,Segunda fase,5,Tiradentes-PA,2,9,5,2,3,0,6,4,meio
+2001,Segunda fase,5,Paysandu,3,7,5,2,1,2,7,5,meio
+2001,Segunda fase,5,Carajás,4,7,5,2,1,2,7,6,meio
+2001,Segunda fase,5,Tuna Luso,5,7,5,2,1,2,6,8,meio
+2001,Segunda fase,5,Pedreira-PA,6,6,5,1,3,1,4,4,meio
+2001,Segunda fase,5,Castanhal,7,5,5,1,2,2,7,10,meio
+2001,Segunda fase,5,Águia,8,5,5,1,2,2,4,7,meio
+2001,Segunda fase,5,Bragantino-PA,9,4,5,1,1,3,7,11,meio
+2001,Segunda fase,5,São Raimundo-PA,10,4,5,1,1,3,4,8,meio
+2001,Segunda fase,6,Remo,1,14,6,4,2,0,15,4,meio
+2001,Segunda fase,6,Tiradentes-PA,2,12,6,3,3,0,7,4,meio
+2001,Segunda fase,6,Paysandu,3,10,6,3,1,2,8,5,meio
+2001,Segunda fase,6,Carajás,4,10,6,3,1,2,9,7,meio
+2001,Segunda fase,6,Tuna Luso,5,8,6,2,2,2,7,9,meio
+2001,Segunda fase,6,Pedreira-PA,6,6,6,1,3,2,5,6,meio
+2001,Segunda fase,6,Águia,7,6,6,1,3,2,5,8,meio
+2001,Segunda fase,6,Castanhal,8,5,6,1,2,3,7,11,meio
+2001,Segunda fase,6,São Raimundo-PA,9,5,6,1,2,3,5,9,meio
+2001,Segunda fase,6,Bragantino-PA,10,4,6,1,1,4,7,12,meio
+2001,Segunda fase,7,Remo,1,17,7,5,2,0,18,4,meio
+2001,Segunda fase,7,Tiradentes-PA,2,15,7,4,3,0,12,8,meio
+2001,Segunda fase,7,Paysandu,3,13,7,4,1,2,11,5,meio
+2001,Segunda fase,7,Carajás,4,10,7,3,1,3,11,11,meio
+2001,Segunda fase,7,Pedreira-PA,5,9,7,2,3,2,7,7,meio
+2001,Segunda fase,7,Tuna Luso,6,8,7,2,2,3,11,14,meio
+2001,Segunda fase,7,Bragantino-PA,7,7,7,2,1,4,11,14,meio
+2001,Segunda fase,7,Águia,8,6,7,1,3,3,5,11,meio
+2001,Segunda fase,7,Castanhal,9,5,7,1,2,4,8,13,meio
+2001,Segunda fase,7,São Raimundo-PA,10,5,7,1,2,4,5,12,meio
+2001,Segunda fase,8,Remo,1,20,8,6,2,0,22,5,meio
+2001,Segunda fase,8,Paysandu,2,16,8,5,1,2,16,5,meio
+2001,Segunda fase,8,Tiradentes-PA,3,15,8,4,3,1,13,12,meio
+2001,Segunda fase,8,Bragantino-PA,4,10,8,3,1,4,14,15,meio
+2001,Segunda fase,8,Carajás,5,10,8,3,1,4,11,16,meio
+2001,Segunda fase,8,Pedreira-PA,6,9,8,2,3,3,9,11,meio
+2001,Segunda fase,8,Águia,7,9,8,2,3,3,6,11,meio
+2001,Segunda fase,8,Tuna Luso,8,8,8,2,2,4,11,15,meio
+2001,Segunda fase,8,São Raimundo-PA,9,8,8,2,2,4,9,14,meio
+2001,Segunda fase,8,Castanhal,10,5,8,1,2,5,9,16,meio
+2001,Segunda fase,9,Remo,1,21,9,6,3,0,23,6,meio
+2001,Segunda fase,9,Tiradentes-PA,2,18,9,5,3,1,17,13,meio
+2001,Segunda fase,9,Paysandu,3,17,9,5,2,2,17,6,meio
+2001,Segunda fase,9,Carajás,4,13,9,4,1,4,12,16,meio
+2001,Segunda fase,9,Águia,5,12,9,3,3,3,10,12,meio
+2001,Segunda fase,9,Tuna Luso,6,11,9,3,2,4,12,15,meio
+2001,Segunda fase,9,Bragantino-PA,7,10,9,3,1,5,15,19,meio
+2001,Segunda fase,9,Pedreira-PA,8,9,9,2,3,4,9,12,meio
+2001,Segunda fase,9,São Raimundo-PA,9,8,9,2,2,5,10,18,meio
+2001,Segunda fase,9,Castanhal,10,5,9,1,2,6,9,17,meio
+2002,Primeira fase,1,Sport Belém,1,3,1,1,0,0,2,0,meio
+2002,Primeira fase,1,São Raimundo-PA,2,3,1,1,0,0,2,0,meio
+2002,Primeira fase,1,Pedreira-PA,3,3,1,1,0,0,3,2,meio
+2002,Primeira fase,1,Ananindeua,4,3,1,1,0,0,1,0,meio
+2002,Primeira fase,1,Carajás,5,1,1,0,1,0,0,0,meio
+2002,Primeira fase,1,Vênus-PA,6,1,1,0,1,0,0,0,meio
+2002,Primeira fase,1,Vila Rica,7,0,1,0,0,1,2,3,meio
+2002,Primeira fase,1,Castanhal,8,0,1,0,0,1,0,1,meio
+2002,Primeira fase,1,Bragantino-PA,9,0,1,0,0,1,0,2,meio
+2002,Primeira fase,1,Águia,10,0,1,0,0,1,0,2,meio
+2002,Primeira fase,2,Pedreira-PA,1,6,2,2,0,0,5,3,meio
+2002,Primeira fase,2,Carajás,2,4,2,1,1,0,3,1,meio
+2002,Primeira fase,2,Ananindeua,3,4,2,1,1,0,2,1,meio
+2002,Primeira fase,2,Sport Belém,4,3,2,1,0,1,3,2,meio
+2002,Primeira fase,2,Castanhal,5,3,2,1,0,1,2,1,meio
+2002,Primeira fase,2,São Raimundo-PA,6,3,2,1,0,1,2,2,meio
+2002,Primeira fase,2,Vênus-PA,7,2,2,0,2,0,1,1,meio
+2002,Primeira fase,2,Bragantino-PA,8,1,2,0,1,1,1,3,meio
+2002,Primeira fase,2,Águia,9,1,2,0,1,1,1,3,meio
+2002,Primeira fase,2,Vila Rica,10,0,2,0,0,2,3,6,meio
+2002,Primeira fase,3,Carajás,1,7,3,2,1,0,4,1,meio
+2002,Primeira fase,3,Pedreira-PA,2,7,3,2,1,0,6,4,meio
+2002,Primeira fase,3,Castanhal,3,6,3,2,0,1,3,1,meio
+2002,Primeira fase,3,São Raimundo-PA,4,6,3,2,0,1,4,3,meio
+2002,Primeira fase,3,Ananindeua,5,4,3,1,1,1,2,2,meio
+2002,Primeira fase,3,Bragantino-PA,6,4,3,1,1,1,4,5,meio
+2002,Primeira fase,3,Sport Belém,7,3,3,1,0,2,4,4,meio
+2002,Primeira fase,3,Vênus-PA,8,3,3,0,3,0,2,2,meio
+2002,Primeira fase,3,Águia,9,1,3,0,1,2,1,4,meio
+2002,Primeira fase,3,Vila Rica,10,0,3,0,0,3,5,9,meio
+2002,Primeira fase,4,Pedreira-PA,1,10,4,3,1,0,8,5,meio
+2002,Primeira fase,4,São Raimundo-PA,2,9,4,3,0,1,6,4,meio
+2002,Primeira fase,4,Ananindeua,3,7,4,2,1,1,7,3,meio
+2002,Primeira fase,4,Carajás,4,7,4,2,1,1,5,3,meio
+2002,Primeira fase,4,Bragantino-PA,5,7,4,2,1,1,5,5,meio
+2002,Primeira fase,4,Castanhal,6,6,4,2,0,2,4,3,meio
+2002,Primeira fase,4,Águia,7,4,4,1,1,2,2,4,meio
+2002,Primeira fase,4,Sport Belém,8,3,4,1,0,3,4,5,meio
+2002,Primeira fase,4,Vênus-PA,9,3,4,0,3,1,2,3,meio
+2002,Primeira fase,4,Vila Rica,10,0,4,0,0,4,6,14,meio
+2002,Primeira fase,5,Pedreira-PA,1,11,5,3,2,0,8,5,meio
+2002,Primeira fase,5,Ananindeua,2,10,5,3,1,1,13,4,meio
+2002,Primeira fase,5,São Raimundo-PA,3,10,5,3,1,1,6,4,meio
+2002,Primeira fase,5,Carajás,4,7,5,2,1,2,5,4,meio
+2002,Primeira fase,5,Águia,5,7,5,2,1,2,3,4,meio
+2002,Primeira fase,5,Bragantino-PA,6,7,5,2,1,2,6,11,meio
+2002,Primeira fase,5,Sport Belém,7,6,5,2,0,3,7,6,meio
+2002,Primeira fase,5,Castanhal,8,6,5,2,0,3,6,6,meio
+2002,Primeira fase,5,Vênus-PA,9,6,5,1,3,1,5,5,meio
+2002,Primeira fase,5,Vila Rica,10,0,5,0,0,5,7,17,meio
+2002,Primeira fase,6,São Raimundo-PA,1,13,6,4,1,1,9,6,meio
+2002,Primeira fase,6,Pedreira-PA,2,12,6,3,3,0,9,6,meio
+2002,Primeira fase,6,Ananindeua,3,11,6,3,2,1,16,7,meio
+2002,Primeira fase,6,Carajás,4,10,6,3,1,2,10,4,meio
+2002,Primeira fase,6,Águia,5,8,6,2,2,2,4,5,meio
+2002,Primeira fase,6,Sport Belém,6,7,6,2,1,3,8,7,meio
+2002,Primeira fase,6,Castanhal,7,7,6,2,1,3,7,7,meio
+2002,Primeira fase,6,Bragantino-PA,8,7,6,2,1,3,6,16,meio
+2002,Primeira fase,6,Vênus-PA,9,7,6,1,4,1,8,8,meio
+2002,Primeira fase,6,Vila Rica,10,0,6,0,0,6,9,20,meio
+2002,Primeira fase,7,Pedreira-PA,1,15,7,4,3,0,11,7,meio
+2002,Primeira fase,7,Ananindeua,2,14,7,4,2,1,18,8,meio
+2002,Primeira fase,7,São Raimundo-PA,3,14,7,4,2,1,10,7,meio
+2002,Primeira fase,7,Carajás,4,10,7,3,1,3,11,6,meio
+2002,Primeira fase,7,Castanhal,5,10,7,3,1,3,9,8,meio
+2002,Primeira fase,7,Vênus-PA,6,10,7,2,4,1,11,8,meio
+2002,Primeira fase,7,Águia,7,9,7,2,3,2,5,6,meio
+2002,Primeira fase,7,Sport Belém,8,7,7,2,1,4,9,9,meio
+2002,Primeira fase,7,Bragantino-PA,9,7,7,2,1,4,7,18,meio
+2002,Primeira fase,7,Vila Rica,10,0,7,0,0,7,9,23,meio
+2002,Primeira fase,8,São Raimundo-PA,1,17,8,5,2,1,11,7,meio
+2002,Primeira fase,8,Pedreira-PA,2,16,8,4,4,0,12,8,meio
+2002,Primeira fase,8,Ananindeua,3,14,8,4,2,2,18,9,meio
+2002,Primeira fase,8,Castanhal,4,13,8,4,1,3,11,9,meio
+2002,Primeira fase,8,Carajás,5,11,8,3,2,3,12,7,meio
+2002,Primeira fase,8,Sport Belém,6,10,8,3,1,4,13,11,meio
+2002,Primeira fase,8,Bragantino-PA,7,10,8,3,1,4,11,18,meio
+2002,Primeira fase,8,Vênus-PA,8,10,8,2,4,2,13,12,meio
+2002,Primeira fase,8,Águia,9,9,8,2,3,3,5,10,meio
+2002,Primeira fase,8,Vila Rica,10,0,8,0,0,8,10,25,meio
+2002,Primeira fase,9,Pedreira-PA,1,19,9,5,4,0,13,8,meio
+2002,Primeira fase,9,São Raimundo-PA,2,17,9,5,2,2,11,9,meio
+2002,Primeira fase,9,Castanhal,3,16,9,5,1,3,14,9,meio
+2002,Primeira fase,9,Ananindeua,4,14,9,4,2,3,18,10,meio
+2002,Primeira fase,9,Carajás,5,14,9,4,2,3,15,8,meio
+2002,Primeira fase,9,Vênus-PA,6,13,9,3,4,2,15,12,meio
+2002,Primeira fase,9,Águia,7,12,9,3,3,3,8,11,meio
+2002,Primeira fase,9,Sport Belém,8,10,9,3,1,5,14,14,meio
+2002,Primeira fase,9,Bragantino-PA,9,10,9,3,1,5,11,21,meio
+2002,Primeira fase,9,Vila Rica,10,0,9,0,0,9,11,28,meio
+2002,Segunda fase,1,Pedreira-PA,1,3,1,1,0,0,3,0,meio
+2002,Segunda fase,1,Paysandu,2,3,1,1,0,0,3,1,meio
+2002,Segunda fase,1,São Raimundo-PA,3,3,1,1,0,0,2,1,meio
+2002,Segunda fase,1,Ananindeua,4,1,1,0,1,0,3,3,meio
+2002,Segunda fase,1,Remo,5,1,1,0,1,0,3,3,meio
+2002,Segunda fase,1,Tiradentes-PA,6,0,1,0,0,1,1,2,meio
+2002,Segunda fase,1,Castanhal,7,0,1,0,0,1,1,3,meio
+2002,Segunda fase,1,Tuna Luso,8,0,1,0,0,1,0,3,meio
+2002,Segunda fase,2,Paysandu,1,6,2,2,0,0,5,1,meio
+2002,Segunda fase,2,Pedreira-PA,2,4,2,1,1,0,4,1,meio
+2002,Segunda fase,2,São Raimundo-PA,3,4,2,1,1,0,3,2,meio
+2002,Segunda fase,2,Castanhal,4,3,2,1,0,1,3,3,meio
+2002,Segunda fase,2,Remo,5,2,2,0,2,0,3,3,meio
+2002,Segunda fase,2,Ananindeua,6,1,2,0,1,1,3,5,meio
+2002,Segunda fase,2,Tuna Luso,7,1,2,0,1,1,0,3,meio
+2002,Segunda fase,2,Tiradentes-PA,8,0,2,0,0,2,1,4,meio
+2002,Segunda fase,3,Paysandu,1,9,3,3,0,0,6,1,meio
+2002,Segunda fase,3,Remo,2,5,3,1,2,0,7,3,meio
+2002,Segunda fase,3,São Raimundo-PA,3,5,3,1,2,0,4,3,meio
+2002,Segunda fase,3,Castanhal,4,4,3,1,1,1,4,4,meio
+2002,Segunda fase,3,Pedreira-PA,5,4,3,1,1,1,4,5,meio
+2002,Segunda fase,3,Ananindeua,6,2,3,0,2,1,4,6,meio
+2002,Segunda fase,3,Tuna Luso,7,2,3,0,2,1,1,4,meio
+2002,Segunda fase,3,Tiradentes-PA,8,0,3,0,0,3,1,5,meio
+2002,Segunda fase,4,Paysandu,1,10,4,3,1,0,8,3,meio
+2002,Segunda fase,4,São Raimundo-PA,2,8,4,2,2,0,6,4,meio
+2002,Segunda fase,4,Remo,3,6,4,1,3,0,8,4,meio
+2002,Segunda fase,4,Castanhal,4,5,4,1,2,1,5,5,meio
+2002,Segunda fase,4,Pedreira-PA,5,4,4,1,1,2,4,11,meio
+2002,Segunda fase,4,Tiradentes-PA,6,3,4,1,0,3,7,5,meio
+2002,Segunda fase,4,Tuna Luso,7,3,4,0,3,1,3,6,meio
+2002,Segunda fase,4,Ananindeua,8,2,4,0,2,2,5,8,meio
+2002,Segunda fase,5,Paysandu,1,13,5,4,1,0,13,4,meio
+2002,Segunda fase,5,Remo,2,9,5,2,3,0,10,5,meio
+2002,Segunda fase,5,São Raimundo-PA,3,8,5,2,2,1,7,9,meio
+2002,Segunda fase,5,Castanhal,4,6,5,1,3,1,6,6,meio
+2002,Segunda fase,5,Tuna Luso,5,6,5,1,3,1,5,7,meio
+2002,Segunda fase,5,Pedreira-PA,6,5,5,1,2,2,5,12,meio
+2002,Segunda fase,5,Tiradentes-PA,7,3,5,1,0,4,8,7,meio
+2002,Segunda fase,5,Ananindeua,8,2,5,0,2,3,6,10,meio
+2002,Segunda fase,6,Paysandu,1,16,6,5,1,0,16,4,meio
+2002,Segunda fase,6,Remo,2,12,6,3,3,0,13,7,meio
+2002,Segunda fase,6,São Raimundo-PA,3,8,6,2,2,2,9,12,meio
+2002,Segunda fase,6,Castanhal,4,7,6,1,4,1,7,7,meio
+2002,Segunda fase,6,Tuna Luso,5,7,6,1,4,1,6,8,meio
+2002,Segunda fase,6,Ananindeua,6,5,6,1,2,3,7,10,meio
+2002,Segunda fase,6,Pedreira-PA,7,5,6,1,2,3,5,15,meio
+2002,Segunda fase,6,Tiradentes-PA,8,3,6,1,0,5,8,8,meio
+2002,Segunda fase,7,Paysandu,1,17,7,5,2,0,18,6,meio
+2002,Segunda fase,7,Remo,2,13,7,3,4,0,15,9,meio
+2002,Segunda fase,7,Castanhal,3,10,7,2,4,1,9,8,meio
+2002,Segunda fase,7,Ananindeua,4,8,7,2,2,3,8,10,meio
+2002,Segunda fase,7,São Raimundo-PA,5,8,7,2,2,3,10,14,meio
+2002,Segunda fase,7,Tuna Luso,6,8,7,1,5,1,8,10,meio
+2002,Segunda fase,7,Pedreira-PA,7,5,7,1,2,4,5,16,meio
+2002,Segunda fase,7,Tiradentes-PA,8,4,7,1,1,5,10,10,meio
+2002,Segunda fase,8,Paysandu,1,20,8,6,2,0,20,7,meio
+2002,Segunda fase,8,Remo,2,14,8,3,5,0,16,10,meio
+2002,Segunda fase,8,Castanhal,3,10,8,2,4,2,10,10,meio
+2002,Segunda fase,8,Ananindeua,4,9,8,2,3,3,9,11,meio
+2002,Segunda fase,8,Tuna Luso,5,9,8,1,6,1,8,10,meio
+2002,Segunda fase,8,São Raimundo-PA,6,8,8,2,2,4,10,17,meio
+2002,Segunda fase,8,Tiradentes-PA,7,7,8,2,1,5,13,10,meio
+2002,Segunda fase,8,Pedreira-PA,8,6,8,1,3,4,5,16,meio
+2002,Segunda fase,9,Paysandu,1,23,9,7,2,0,22,8,meio
+2002,Segunda fase,9,Remo,2,14,9,3,5,1,16,11,meio
+2002,Segunda fase,9,Tuna Luso,3,12,9,2,6,1,9,10,meio
+2002,Segunda fase,9,Tiradentes-PA,4,10,9,3,1,5,14,10,meio
+2002,Segunda fase,9,Castanhal,5,10,9,2,4,3,10,11,meio
+2002,Segunda fase,9,Ananindeua,6,9,9,2,3,4,10,13,meio
+2002,Segunda fase,9,Pedreira-PA,7,9,9,2,3,4,8,16,meio
+2002,Segunda fase,9,São Raimundo-PA,8,8,9,2,2,5,10,20,meio
+2002,Segunda fase,10,Paysandu,1,26,10,8,2,0,24,8,meio
+2002,Segunda fase,10,Remo,2,17,10,4,5,1,18,12,meio
+2002,Segunda fase,10,Tuna Luso,3,15,10,3,6,1,13,11,meio
+2002,Segunda fase,10,Ananindeua,4,12,10,3,3,4,11,13,meio
+2002,Segunda fase,10,Tiradentes-PA,5,10,10,3,1,6,14,12,meio
+2002,Segunda fase,10,Castanhal,6,10,10,2,4,4,10,12,meio
+2002,Segunda fase,10,Pedreira-PA,7,9,10,2,3,5,9,18,meio
+2002,Segunda fase,10,São Raimundo-PA,8,8,10,2,2,6,11,24,meio
+2002,Segunda fase,11,Paysandu,1,29,11,9,2,0,26,8,meio
+2002,Segunda fase,11,Remo,2,18,11,4,6,1,19,13,meio
+2002,Segunda fase,11,Tuna Luso,3,15,11,3,6,2,13,13,meio
+2002,Segunda fase,11,Ananindeua,4,12,11,3,3,5,11,15,meio
+2002,Segunda fase,11,Pedreira-PA,5,12,11,3,3,5,10,18,meio
+2002,Segunda fase,11,São Raimundo-PA,6,11,11,3,2,6,13,24,meio
+2002,Segunda fase,11,Castanhal,7,11,11,2,5,4,11,13,meio
+2002,Segunda fase,11,Tiradentes-PA,8,10,11,3,1,7,14,13,meio
+2002,Segunda fase,12,Paysandu,1,30,12,9,3,0,27,9,meio
+2002,Segunda fase,12,Remo,2,21,12,5,6,1,20,13,meio
+2002,Segunda fase,12,Ananindeua,3,15,12,4,3,5,12,15,meio
+2002,Segunda fase,12,Tuna Luso,4,15,12,3,6,3,13,14,meio
+2002,Segunda fase,12,Pedreira-PA,5,13,12,3,4,5,11,19,meio
+2002,Segunda fase,12,São Raimundo-PA,6,12,12,3,3,6,14,25,meio
+2002,Segunda fase,12,Castanhal,7,12,12,2,6,4,12,14,meio
+2002,Segunda fase,12,Tiradentes-PA,8,10,12,3,1,8,14,14,meio
+2002,Segunda fase,13,Paysandu,1,33,13,10,3,0,32,9,meio
+2002,Segunda fase,13,Remo,2,24,13,6,6,1,22,14,meio
+2002,Segunda fase,13,Tuna Luso,3,16,13,3,7,3,14,15,meio
+2002,Segunda fase,13,Ananindeua,4,15,13,4,3,6,12,17,meio
+2002,Segunda fase,13,Tiradentes-PA,5,13,13,4,1,8,16,14,meio
+2002,Segunda fase,13,Pedreira-PA,6,13,13,3,4,6,11,24,meio
+2002,Segunda fase,13,Castanhal,7,13,13,2,7,4,13,15,meio
+2002,Segunda fase,13,São Raimundo-PA,8,12,13,3,3,7,15,27,meio
+2002,Segunda fase,14,Paysandu,1,34,14,10,4,0,32,9,meio
+2002,Segunda fase,14,Remo,2,25,14,6,7,1,22,14,meio
+2002,Segunda fase,14,Tuna Luso,3,19,14,4,7,3,17,15,meio
+2002,Segunda fase,14,Ananindeua,4,16,14,4,4,6,13,18,meio
+2002,Segunda fase,14,São Raimundo-PA,5,15,14,4,3,7,16,27,meio
+2002,Segunda fase,14,Pedreira-PA,6,14,14,3,5,6,12,25,meio
+2002,Segunda fase,14,Tiradentes-PA,7,13,14,4,1,9,16,17,meio
+2002,Segunda fase,14,Castanhal,8,13,14,2,7,5,13,16,meio
+2003,Primeira fase,1,Carajás,1,3,1,1,0,0,5,2,meio
+2003,Primeira fase,1,Vila Rica,2,3,1,1,0,0,3,1,meio
+2003,Primeira fase,1,Águia,3,3,1,1,0,0,1,0,meio
+2003,Primeira fase,1,Bragantino-PA,4,1,1,0,1,0,1,1,meio
+2003,Primeira fase,1,Pedreira-PA,5,1,1,0,1,0,1,1,meio
+2003,Primeira fase,1,Sport Belém,6,1,1,0,1,0,1,1,meio
+2003,Primeira fase,1,Tiradentes-PA,7,1,1,0,1,0,1,1,meio
+2003,Primeira fase,1,Castanhal,8,0,1,0,0,1,0,1,meio
+2003,Primeira fase,1,São Raimundo-PA,9,0,1,0,0,1,1,3,meio
+2003,Primeira fase,1,Vênus-PA,10,0,1,0,0,1,2,5,meio
+2003,Primeira fase,2,Carajás,1,6,2,2,0,0,10,3,meio
+2003,Primeira fase,2,Sport Belém,2,4,2,1,1,0,5,4,meio
+2003,Primeira fase,2,Águia,3,4,2,1,1,0,2,1,meio
+2003,Primeira fase,2,Castanhal,4,3,2,1,0,1,4,2,meio
+2003,Primeira fase,2,Vila Rica,5,3,2,1,0,1,4,6,meio
+2003,Primeira fase,2,Bragantino-PA,6,2,2,0,2,0,1,1,meio
+2003,Primeira fase,2,Pedreira-PA,7,1,2,0,1,1,4,5,meio
+2003,Primeira fase,2,São Raimundo-PA,8,1,2,0,1,1,1,3,meio
+2003,Primeira fase,2,Vênus-PA,9,1,2,0,1,1,3,6,meio
+2003,Primeira fase,2,Tiradentes-PA,10,1,2,0,1,1,2,5,meio
+2003,Primeira fase,3,Carajás,1,9,3,3,0,0,12,3,meio
+2003,Primeira fase,3,Sport Belém,2,7,3,2,1,0,9,4,meio
+2003,Primeira fase,3,Pedreira-PA,3,4,3,1,1,1,5,5,meio
+2003,Primeira fase,3,Vênus-PA,4,4,3,1,1,1,6,7,meio
+2003,Primeira fase,3,Águia,5,4,3,1,1,1,2,3,meio
+2003,Primeira fase,3,Castanhal,6,3,3,1,0,2,5,5,meio
+2003,Primeira fase,3,Vila Rica,7,3,3,1,0,2,4,7,meio
+2003,Primeira fase,3,Bragantino-PA,8,3,3,0,3,0,3,3,meio
+2003,Primeira fase,3,Tiradentes-PA,9,2,3,0,2,1,4,7,meio
+2003,Primeira fase,3,São Raimundo-PA,10,1,3,0,1,2,1,7,meio
+2003,Primeira fase,4,Carajás,1,10,4,3,1,0,12,3,meio
+2003,Primeira fase,4,Águia,2,7,4,2,1,1,7,3,meio
+2003,Primeira fase,4,Sport Belém,3,7,4,2,1,1,9,9,meio
+2003,Primeira fase,4,Tiradentes-PA,4,5,4,1,2,1,11,9,meio
+2003,Primeira fase,4,Pedreira-PA,5,5,4,1,2,1,5,5,meio
+2003,Primeira fase,4,Vênus-PA,6,5,4,1,2,1,8,9,meio
+2003,Primeira fase,4,São Raimundo-PA,7,4,4,1,1,2,3,8,meio
+2003,Primeira fase,4,Bragantino-PA,8,4,4,0,4,0,5,5,meio
+2003,Primeira fase,4,Castanhal,9,3,4,1,0,3,6,7,meio
+2003,Primeira fase,4,Vila Rica,10,3,4,1,0,3,6,14,meio
+2003,Primeira fase,5,Carajás,1,13,5,4,1,0,16,5,meio
+2003,Primeira fase,5,Águia,2,10,5,3,1,1,11,5,meio
+2003,Primeira fase,5,Vênus-PA,3,8,5,2,2,1,13,11,meio
+2003,Primeira fase,5,Pedreira-PA,4,8,5,2,2,1,6,5,meio
+2003,Primeira fase,5,Sport Belém,5,7,5,2,1,2,11,14,meio
+2003,Primeira fase,5,Bragantino-PA,6,7,5,1,4,0,6,5,meio
+2003,Primeira fase,5,Tiradentes-PA,7,5,5,1,2,2,13,13,meio
+2003,Primeira fase,5,São Raimundo-PA,8,4,5,1,1,3,5,12,meio
+2003,Primeira fase,5,Castanhal,9,3,5,1,0,4,6,8,meio
+2003,Primeira fase,5,Vila Rica,10,3,5,1,0,4,6,15,meio
+2003,Primeira fase,6,Carajás,1,14,6,4,2,0,18,7,meio
+2003,Primeira fase,6,Águia,2,10,6,3,1,2,12,8,meio
+2003,Primeira fase,6,Vênus-PA,3,9,6,2,3,1,14,12,meio
+2003,Primeira fase,6,Pedreira-PA,4,9,6,2,3,1,7,6,meio
+2003,Primeira fase,6,Sport Belém,5,8,6,2,2,2,11,14,meio
+2003,Primeira fase,6,Bragantino-PA,6,8,6,1,5,0,6,5,meio
+2003,Primeira fase,6,São Raimundo-PA,7,7,6,2,1,3,8,13,meio
+2003,Primeira fase,6,Tiradentes-PA,8,6,6,1,3,2,14,14,meio
+2003,Primeira fase,6,Castanhal,9,4,6,1,1,4,8,10,meio
+2003,Primeira fase,6,Vila Rica,10,4,6,1,1,4,7,16,meio
+2003,Primeira fase,7,Carajás,1,14,7,4,2,1,18,8,meio
+2003,Primeira fase,7,Águia,2,11,7,3,2,2,12,8,meio
+2003,Primeira fase,7,Sport Belém,3,11,7,3,2,2,12,14,meio
+2003,Primeira fase,7,São Raimundo-PA,4,10,7,3,1,3,12,14,meio
+2003,Primeira fase,7,Tiradentes-PA,5,9,7,2,3,2,17,15,meio
+2003,Primeira fase,7,Vênus-PA,6,9,7,2,3,2,15,15,meio
+2003,Primeira fase,7,Pedreira-PA,7,9,7,2,3,2,8,10,meio
+2003,Primeira fase,7,Bragantino-PA,8,9,7,1,6,0,6,5,meio
+2003,Primeira fase,7,Castanhal,9,7,7,2,1,4,11,12,meio
+2003,Primeira fase,7,Vila Rica,10,4,7,1,1,5,9,19,meio
+2003,Primeira fase,8,Carajás,1,15,8,4,3,1,19,9,meio
+2003,Primeira fase,8,Águia,2,14,8,4,2,2,13,8,meio
+2003,Primeira fase,8,Sport Belém,3,14,8,4,2,2,14,14,meio
+2003,Primeira fase,8,Vênus-PA,4,12,8,3,3,2,16,15,meio
+2003,Primeira fase,8,Bragantino-PA,5,12,8,2,6,0,8,6,meio
+2003,Primeira fase,8,São Raimundo-PA,6,10,8,3,1,4,12,15,meio
+2003,Primeira fase,8,Tiradentes-PA,7,10,8,2,4,2,18,16,meio
+2003,Primeira fase,8,Pedreira-PA,8,9,8,2,3,3,8,11,meio
+2003,Primeira fase,8,Castanhal,9,7,8,2,1,5,12,14,meio
+2003,Primeira fase,8,Vila Rica,10,4,8,1,1,6,9,21,meio
+2003,Primeira fase,9,Carajás,1,18,9,5,3,1,22,10,meio
+2003,Primeira fase,9,Águia,2,17,9,5,2,2,14,8,meio
+2003,Primeira fase,9,Sport Belém,3,15,9,4,3,2,14,14,meio
+2003,Primeira fase,9,São Raimundo-PA,4,13,9,4,1,4,17,16,meio
+2003,Primeira fase,9,Vênus-PA,5,13,9,3,4,2,18,17,meio
+2003,Primeira fase,9,Bragantino-PA,6,12,9,2,6,1,9,9,meio
+2003,Primeira fase,9,Tiradentes-PA,7,10,9,2,4,3,19,21,meio
+2003,Primeira fase,9,Pedreira-PA,8,10,9,2,4,3,10,13,meio
+2003,Primeira fase,9,Castanhal,9,8,9,2,2,5,12,14,meio
+2003,Primeira fase,9,Vila Rica,10,4,9,1,1,7,9,22,meio
+2003,Segunda fase,1,Paysandu,1,3,1,1,0,0,7,3,meio
+2003,Segunda fase,1,Tuna Luso,2,3,1,1,0,0,2,0,meio
+2003,Segunda fase,1,Remo,3,3,1,1,0,0,1,0,meio
+2003,Segunda fase,1,São Raimundo-PA,4,3,1,1,0,0,1,0,meio
+2003,Segunda fase,1,Carajás,5,0,1,0,0,1,0,1,meio
+2003,Segunda fase,1,Águia,6,0,1,0,0,1,0,1,meio
+2003,Segunda fase,1,Ananindeua,7,0,1,0,0,1,0,2,meio
+2003,Segunda fase,1,Sport Belém,8,0,1,0,0,1,3,7,meio
+2003,Segunda fase,2,Paysandu,1,6,2,2,0,0,8,3,meio
+2003,Segunda fase,2,Remo,2,6,2,2,0,0,3,0,meio
+2003,Segunda fase,2,Tuna Luso,3,4,2,1,1,0,3,1,meio
+2003,Segunda fase,2,São Raimundo-PA,4,3,2,1,0,1,1,1,meio
+2003,Segunda fase,2,Águia,5,3,2,1,0,1,1,1,meio
+2003,Segunda fase,2,Sport Belém,6,1,2,0,1,1,4,8,meio
+2003,Segunda fase,2,Carajás,7,0,2,0,0,2,0,2,meio
+2003,Segunda fase,2,Ananindeua,8,0,2,0,0,2,0,4,meio
+2003,Segunda fase,3,Paysandu,1,7,3,2,1,0,9,4,meio
+2003,Segunda fase,3,Tuna Luso,2,7,3,2,1,0,5,2,meio
+2003,Segunda fase,3,Remo,3,7,3,2,1,0,4,1,meio
+2003,Segunda fase,3,São Raimundo-PA,4,6,3,2,0,1,4,3,meio
+2003,Segunda fase,3,Águia,5,4,3,1,1,1,4,4,meio
+2003,Segunda fase,3,Ananindeua,6,1,3,0,1,2,3,7,meio
+2003,Segunda fase,3,Sport Belém,7,1,3,0,1,2,6,11,meio
+2003,Segunda fase,3,Carajás,8,0,3,0,0,3,1,4,meio
+2003,Segunda fase,4,Paysandu,1,10,4,3,1,0,12,5,meio
+2003,Segunda fase,4,Tuna Luso,2,10,4,3,1,0,8,3,meio
+2003,Segunda fase,4,Remo,3,10,4,3,1,0,6,1,meio
+2003,Segunda fase,4,Águia,4,7,4,2,1,1,6,5,meio
+2003,Segunda fase,4,São Raimundo-PA,5,6,4,2,0,2,5,6,meio
+2003,Segunda fase,4,Ananindeua,6,1,4,0,1,3,4,10,meio
+2003,Segunda fase,4,Sport Belém,7,1,4,0,1,3,6,13,meio
+2003,Segunda fase,4,Carajás,8,0,4,0,0,4,2,6,meio
+2003,Segunda fase,5,Paysandu,1,13,5,4,1,0,15,7,meio
+2003,Segunda fase,5,Remo,2,13,5,4,1,0,7,1,meio
+2003,Segunda fase,5,Águia,3,10,5,3,1,1,10,5,meio
+2003,Segunda fase,5,Tuna Luso,4,10,5,3,1,1,10,6,meio
+2003,Segunda fase,5,São Raimundo-PA,5,6,5,2,0,3,5,7,meio
+2003,Segunda fase,5,Carajás,6,3,5,1,0,4,4,7,meio
+2003,Segunda fase,5,Ananindeua,7,1,5,0,1,4,5,12,meio
+2003,Segunda fase,5,Sport Belém,8,1,5,0,1,4,6,17,meio
+2003,Segunda fase,6,Paysandu,1,16,6,5,1,0,21,9,meio
+2003,Segunda fase,6,Remo,2,14,6,4,2,0,9,3,meio
+2003,Segunda fase,6,Tuna Luso,3,13,6,4,1,1,11,6,meio
+2003,Segunda fase,6,Águia,4,10,6,3,1,2,10,6,meio
+2003,Segunda fase,6,São Raimundo-PA,5,6,6,2,0,4,7,13,meio
+2003,Segunda fase,6,Carajás,6,4,6,1,1,4,6,9,meio
+2003,Segunda fase,6,Ananindeua,7,4,6,1,1,4,9,15,meio
+2003,Segunda fase,6,Sport Belém,8,1,6,0,1,5,9,21,meio
+2003,Segunda fase,7,Paysandu,1,19,7,6,1,0,25,10,meio
+2003,Segunda fase,7,Remo,2,15,7,4,3,0,9,3,meio
+2003,Segunda fase,7,Tuna Luso,3,14,7,4,2,1,11,6,meio
+2003,Segunda fase,7,Águia,4,10,7,3,1,3,11,10,meio
+2003,Segunda fase,7,São Raimundo-PA,5,9,7,3,0,4,11,15,meio
+2003,Segunda fase,7,Carajás,6,5,7,1,2,4,7,10,meio
+2003,Segunda fase,7,Ananindeua,7,4,7,1,1,5,11,19,meio
+2003,Segunda fase,7,Sport Belém,8,2,7,0,2,5,10,22,meio
+2003,Terceira fase,1,Remo,1,3,1,1,0,0,1,0,meio
+2003,Terceira fase,1,Águia,2,3,1,1,0,0,1,0,meio
+2003,Terceira fase,1,Paysandu,3,0,1,0,0,1,0,1,meio
+2003,Terceira fase,1,Tuna Luso,4,0,1,0,0,1,0,1,meio
+2003,Terceira fase,2,Remo,1,6,2,2,0,0,4,1,meio
+2003,Terceira fase,2,Águia,2,3,2,1,0,1,2,3,meio
+2003,Terceira fase,2,Paysandu,3,1,2,0,1,1,1,2,meio
+2003,Terceira fase,2,Tuna Luso,4,1,2,0,1,1,1,2,meio
+2003,Terceira fase,3,Remo,1,6,3,2,0,1,4,3,meio
+2003,Terceira fase,3,Tuna Luso,2,4,3,1,1,1,4,2,meio
+2003,Terceira fase,3,Paysandu,3,4,3,1,1,1,3,2,meio
+2003,Terceira fase,3,Águia,4,3,3,1,0,2,2,6,meio
+2008,1º Turno,1,Vila Rica,1,3,1,1,0,0,3,0,meio
+2008,1º Turno,1,Águia,2,3,1,1,0,0,2,0,meio
+2008,1º Turno,1,Vênus-PA,3,3,1,1,0,0,2,1,meio
+2008,1º Turno,1,Pinheirense,4,1,1,0,1,0,1,1,meio
+2008,1º Turno,1,Tiradentes-PA,5,1,1,0,1,0,1,1,meio
+2008,1º Turno,1,São Raimundo-PA,6,0,0,0,0,0,0,0,meio
+2008,1º Turno,1,Pedreira-PA,7,0,1,0,0,1,1,2,meio
+2008,1º Turno,1,Castanhal,8,0,1,0,0,1,0,2,meio
+2008,1º Turno,1,Bragantino-PA,9,0,1,0,0,1,0,3,meio
+2008,1º Turno,2,Vila Rica,1,6,2,2,0,0,4,0,meio
+2008,1º Turno,2,Tiradentes-PA,2,4,2,1,1,0,3,1,meio
+2008,1º Turno,2,Pedreira-PA,3,3,2,1,0,1,5,4,meio
+2008,1º Turno,2,Vênus-PA,4,3,1,1,0,0,2,1,meio
+2008,1º Turno,2,Águia,5,3,2,1,0,1,2,1,meio
+2008,1º Turno,2,Pinheirense,6,2,2,0,2,0,2,2,meio
+2008,1º Turno,2,Bragantino-PA,7,1,2,0,1,1,1,4,meio
+2008,1º Turno,2,São Raimundo-PA,8,0,1,0,0,1,2,4,meio
+2008,1º Turno,2,Castanhal,9,0,2,0,0,2,0,4,meio
+2008,1º Turno,3,Vila Rica,1,7,3,2,1,0,5,1,meio
+2008,1º Turno,3,Águia,2,6,3,2,0,1,5,1,meio
+2008,1º Turno,3,Tiradentes-PA,3,4,3,1,1,1,4,3,meio
+2008,1º Turno,3,Bragantino-PA,4,4,3,1,1,1,3,4,meio
+2008,1º Turno,3,Pedreira-PA,5,3,2,1,0,1,5,4,meio
+2008,1º Turno,3,São Raimundo-PA,6,3,2,1,0,1,4,5,meio
+2008,1º Turno,3,Vênus-PA,7,3,2,1,0,1,2,3,meio
+2008,1º Turno,3,Pinheirense,8,2,3,0,2,1,2,5,meio
+2008,1º Turno,3,Castanhal,9,1,3,0,1,2,1,5,meio
+2008,1º Turno,4,Vila Rica,1,10,4,3,1,0,7,1,meio
+2008,1º Turno,4,Águia,2,7,4,2,1,1,6,2,meio
+2008,1º Turno,4,Pedreira-PA,3,6,3,2,0,1,7,5,meio
+2008,1º Turno,4,São Raimundo-PA,4,6,3,2,0,1,7,6,meio
+2008,1º Turno,4,Bragantino-PA,5,5,4,1,2,1,4,5,meio
+2008,1º Turno,4,Tiradentes-PA,6,4,4,1,1,2,5,5,meio
+2008,1º Turno,4,Vênus-PA,7,3,3,1,0,2,2,5,meio
+2008,1º Turno,4,Pinheirense,8,2,4,0,2,2,3,8,meio
+2008,1º Turno,4,Castanhal,9,1,3,0,1,2,1,5,meio
+2008,1º Turno,5,Vila Rica,1,13,5,4,1,0,10,1,meio
+2008,1º Turno,5,Águia,2,10,5,3,1,1,8,3,meio
+2008,1º Turno,5,Pedreira-PA,3,9,4,3,0,1,9,6,meio
+2008,1º Turno,5,São Raimundo-PA,4,6,4,2,0,2,9,9,meio
+2008,1º Turno,5,Bragantino-PA,5,5,5,1,2,2,5,7,meio
+2008,1º Turno,5,Tiradentes-PA,6,4,4,1,1,2,5,5,meio
+2008,1º Turno,5,Castanhal,7,4,4,1,1,2,4,7,meio
+2008,1º Turno,5,Vênus-PA,8,3,4,1,0,3,3,7,meio
+2008,1º Turno,5,Pinheirense,9,2,5,0,2,3,3,11,meio
+2008,1º Turno,6,Vila Rica,1,16,6,5,1,0,12,2,meio
+2008,1º Turno,6,Águia,2,10,5,3,1,1,8,3,meio
+2008,1º Turno,6,São Raimundo-PA,3,9,5,3,0,2,13,11,meio
+2008,1º Turno,6,Pedreira-PA,4,9,5,3,0,2,10,8,meio
+2008,1º Turno,6,Tiradentes-PA,5,7,5,2,1,2,6,5,meio
+2008,1º Turno,6,Castanhal,6,7,5,2,1,2,6,7,meio
+2008,1º Turno,6,Bragantino-PA,7,5,6,1,2,3,5,8,meio
+2008,1º Turno,6,Vênus-PA,8,3,5,1,0,4,5,11,meio
+2008,1º Turno,6,Pinheirense,9,2,6,0,2,4,3,13,meio
+2008,1º Turno,7,Vila Rica,1,16,6,5,1,0,12,2,meio
+2008,1º Turno,7,São Raimundo-PA,2,12,6,4,0,2,15,12,meio
+2008,1º Turno,7,Águia,3,11,6,3,2,1,9,4,meio
+2008,1º Turno,7,Pedreira-PA,4,10,6,3,1,2,11,9,meio
+2008,1º Turno,7,Castanhal,5,10,6,3,1,2,10,8,meio
+2008,1º Turno,7,Tiradentes-PA,6,8,6,2,2,2,7,6,meio
+2008,1º Turno,7,Bragantino-PA,7,5,7,1,2,4,6,10,meio
+2008,1º Turno,7,Vênus-PA,8,3,6,1,0,5,6,15,meio
+2008,1º Turno,7,Pinheirense,9,3,7,0,3,4,4,14,meio
+2008,1º Turno,8,Vila Rica,1,17,7,5,2,0,13,3,meio
+2008,1º Turno,8,São Raimundo-PA,2,13,7,4,1,2,16,13,meio
+2008,1º Turno,8,Águia,3,12,7,3,3,1,10,5,meio
+2008,1º Turno,8,Pedreira-PA,4,11,7,3,2,2,11,9,meio
+2008,1º Turno,8,Castanhal,5,11,7,3,2,2,10,8,meio
+2008,1º Turno,8,Tiradentes-PA,6,9,7,2,3,2,8,7,meio
+2008,1º Turno,8,Pinheirense,7,6,8,1,3,4,7,16,meio
+2008,1º Turno,8,Bragantino-PA,8,5,7,1,2,4,6,10,meio
+2008,1º Turno,8,Vênus-PA,9,3,7,1,0,6,8,18,meio
+2008,1º Turno,9,Vila Rica,1,20,8,6,2,0,17,6,meio
+2008,1º Turno,9,Águia,2,15,8,4,3,1,13,6,meio
+2008,1º Turno,9,Castanhal,3,14,8,4,2,2,13,9,meio
+2008,1º Turno,9,São Raimundo-PA,4,13,8,4,1,3,19,17,meio
+2008,1º Turno,9,Tiradentes-PA,5,12,8,3,3,2,11,9,meio
+2008,1º Turno,9,Pedreira-PA,6,11,8,3,2,3,12,12,meio
+2008,1º Turno,9,Pinheirense,7,6,8,1,3,4,7,16,meio
+2008,1º Turno,9,Bragantino-PA,8,5,8,1,2,5,7,13,meio
+2008,1º Turno,9,Vênus-PA,9,3,8,1,0,7,10,21,meio
+2009,Primeira fase,1,Pinheirense,1,3,1,1,0,0,2,0,meio
+2009,Primeira fase,1,Castanhal,2,3,1,1,0,0,2,1,meio
+2009,Primeira fase,1,Sport Belém,3,3,1,1,0,0,1,0,meio
+2009,Primeira fase,1,Bragantino-PA,4,1,1,0,1,0,1,1,meio
+2009,Primeira fase,1,Tiradentes-PA,5,1,1,0,1,0,1,1,meio
+2009,Primeira fase,1,Pedreira-PA,6,1,1,0,1,0,0,0,meio
+2009,Primeira fase,1,Tuna Luso,7,1,1,0,1,0,0,0,meio
+2009,Primeira fase,1,Carajás,8,0,1,0,0,1,1,2,meio
+2009,Primeira fase,1,Vila Rica,9,0,1,0,0,1,0,1,meio
+2009,Primeira fase,1,São Raimundo-PA,10,0,1,0,0,1,0,2,meio
+2009,Primeira fase,2,Pedreira-PA,1,4,2,1,1,0,3,1,meio
+2009,Primeira fase,2,Pinheirense,2,4,2,1,1,0,3,1,meio
+2009,Primeira fase,2,Castanhal,3,4,2,1,1,0,3,2,meio
+2009,Primeira fase,2,Sport Belém,4,4,2,1,1,0,2,1,meio
+2009,Primeira fase,2,Carajás,5,3,2,1,0,1,2,2,meio
+2009,Primeira fase,2,Vila Rica,6,3,2,1,0,1,1,1,meio
+2009,Primeira fase,2,Tuna Luso,7,2,2,0,2,0,1,1,meio
+2009,Primeira fase,2,Tiradentes-PA,8,1,2,0,1,1,1,2,meio
+2009,Primeira fase,2,Bragantino-PA,9,1,2,0,1,1,2,4,meio
+2009,Primeira fase,2,São Raimundo-PA,10,0,2,0,0,2,0,3,meio
+2009,Primeira fase,3,Carajás,1,6,3,2,0,1,5,2,meio
+2009,Primeira fase,3,Vila Rica,2,6,3,2,0,1,3,2,meio
+2009,Primeira fase,3,Pedreira-PA,3,5,3,1,2,0,5,3,meio
+2009,Primeira fase,3,Pinheirense,4,5,3,1,2,0,4,2,meio
+2009,Primeira fase,3,Castanhal,5,5,3,1,2,0,4,3,meio
+2009,Primeira fase,3,Sport Belém,6,4,3,1,1,1,3,4,meio
+2009,Primeira fase,3,São Raimundo-PA,7,3,3,1,0,2,3,4,meio
+2009,Primeira fase,3,Tiradentes-PA,8,2,3,0,2,1,3,4,meio
+2009,Primeira fase,3,Tuna Luso,9,2,3,0,2,1,2,3,meio
+2009,Primeira fase,3,Bragantino-PA,10,1,3,0,1,2,2,7,meio
+2009,Primeira fase,4,Castanhal,1,8,4,2,2,0,5,3,meio
+2009,Primeira fase,4,Carajás,2,7,4,2,1,1,6,3,meio
+2009,Primeira fase,4,São Raimundo-PA,3,6,4,2,0,2,5,5,meio
+2009,Primeira fase,4,Vila Rica,4,6,4,2,0,2,3,3,meio
+2009,Primeira fase,4,Pinheirense,5,6,4,1,3,0,6,4,meio
+2009,Primeira fase,4,Pedreira-PA,6,5,4,1,2,1,6,5,meio
+2009,Primeira fase,4,Sport Belém,7,5,4,1,2,1,4,5,meio
+2009,Primeira fase,4,Bragantino-PA,8,4,4,1,1,2,4,7,meio
+2009,Primeira fase,4,Tiradentes-PA,9,3,4,0,3,1,5,6,meio
+2009,Primeira fase,4,Tuna Luso,10,2,4,0,2,2,2,5,meio
+2009,Primeira fase,5,Castanhal,1,11,5,3,2,0,6,3,meio
+2009,Primeira fase,5,Carajás,2,10,5,3,1,1,11,4,meio
+2009,Primeira fase,5,Vila Rica,3,9,5,3,0,2,5,3,meio
+2009,Primeira fase,5,São Raimundo-PA,4,7,5,2,1,2,6,6,meio
+2009,Primeira fase,5,Pedreira-PA,5,6,5,1,3,1,8,7,meio
+2009,Primeira fase,5,Sport Belém,6,6,5,1,3,1,6,7,meio
+2009,Primeira fase,5,Pinheirense,7,6,5,1,3,1,7,9,meio
+2009,Primeira fase,5,Bragantino-PA,8,4,5,1,1,3,4,9,meio
+2009,Primeira fase,5,Tiradentes-PA,9,3,5,0,3,2,5,7,meio
+2009,Primeira fase,5,Tuna Luso,10,3,5,0,3,2,3,6,meio
+2009,Primeira fase,6,Castanhal,1,14,6,4,2,0,11,3,meio
+2009,Primeira fase,6,Carajás,2,11,6,3,2,1,12,5,meio
+2009,Primeira fase,6,Vila Rica,3,10,6,3,1,2,6,4,meio
+2009,Primeira fase,6,São Raimundo-PA,4,8,6,2,2,2,7,7,meio
+2009,Primeira fase,6,Bragantino-PA,5,7,6,2,1,3,7,11,meio
+2009,Primeira fase,6,Pinheirense,6,7,6,1,4,1,8,10,meio
+2009,Primeira fase,6,Tuna Luso,7,6,6,1,3,2,7,6,meio
+2009,Primeira fase,6,Sport Belém,8,6,6,1,3,2,8,10,meio
+2009,Primeira fase,6,Pedreira-PA,9,6,6,1,3,2,8,12,meio
+2009,Primeira fase,6,Tiradentes-PA,10,3,6,0,3,3,5,11,meio
+2009,Primeira fase,7,Castanhal,1,17,7,5,2,0,13,3,meio
+2009,Primeira fase,7,Vila Rica,2,13,7,4,1,2,9,5,meio
+2009,Primeira fase,7,Carajás,3,11,7,3,2,2,12,6,meio
+2009,Primeira fase,7,Bragantino-PA,4,10,7,3,1,3,10,12,meio
+2009,Primeira fase,7,Tuna Luso,5,9,7,2,3,2,8,6,meio
+2009,Primeira fase,7,Sport Belém,6,9,7,2,3,2,9,10,meio
+2009,Primeira fase,7,São Raimundo-PA,7,8,7,2,2,3,7,9,meio
+2009,Primeira fase,7,Pinheirense,8,7,7,1,4,2,9,13,meio
+2009,Primeira fase,7,Pedreira-PA,9,6,7,1,3,3,9,15,meio
+2009,Primeira fase,7,Tiradentes-PA,10,3,7,0,3,4,5,12,meio
+2009,Primeira fase,8,Castanhal,1,20,8,6,2,0,15,4,meio
+2009,Primeira fase,8,Vila Rica,2,14,8,4,2,2,9,5,meio
+2009,Primeira fase,8,Carajás,3,12,8,3,3,2,12,6,meio
+2009,Primeira fase,8,Sport Belém,4,12,8,3,3,2,12,12,meio
+2009,Primeira fase,8,São Raimundo-PA,5,11,8,3,2,3,9,10,meio
+2009,Primeira fase,8,Bragantino-PA,6,10,8,3,1,4,11,14,meio
+2009,Primeira fase,8,Pinheirense,7,10,8,2,4,2,14,15,meio
+2009,Primeira fase,8,Tuna Luso,8,9,8,2,3,3,10,9,meio
+2009,Primeira fase,8,Pedreira-PA,9,6,8,1,3,4,11,20,meio
+2009,Primeira fase,8,Tiradentes-PA,10,3,8,0,3,5,6,14,meio
+2009,Primeira fase,9,Castanhal,1,21,9,6,3,0,15,4,meio
+2009,Primeira fase,9,Vila Rica,2,17,9,5,2,2,11,5,meio
+2009,Primeira fase,9,Carajás,3,15,9,4,3,2,17,7,meio
+2009,Primeira fase,9,São Raimundo-PA,4,14,9,4,2,3,12,12,meio
+2009,Primeira fase,9,Sport Belém,5,13,9,3,4,2,12,12,meio
+2009,Primeira fase,9,Tuna Luso,6,12,9,3,3,3,14,9,meio
+2009,Primeira fase,9,Bragantino-PA,7,10,9,3,1,5,13,17,meio
+2009,Primeira fase,9,Pinheirense,8,10,9,2,4,3,14,19,meio
+2009,Primeira fase,9,Pedreira-PA,9,6,9,1,3,5,12,25,meio
+2009,Primeira fase,9,Tiradentes-PA,10,3,9,0,3,6,6,16,meio
+2012,1º Turno,1,Ananindeua,1,3,1,1,0,0,4,0,meio
+2012,1º Turno,1,Parauapebas,2,3,1,1,0,0,2,1,meio
+2012,1º Turno,1,São Francisco-PA,3,3,1,1,0,0,2,1,meio
+2012,1º Turno,1,Tuna Luso,4,3,1,1,0,0,1,0,meio
+2012,1º Turno,1,Abaeté,5,0,1,0,0,1,1,2,meio
+2012,1º Turno,1,Castanhal,6,0,1,0,0,1,1,2,meio
+2012,1º Turno,1,Bragantino-PA,7,0,1,0,0,1,0,1,meio
+2012,1º Turno,1,Sport Belém,8,0,1,0,0,1,0,4,meio
+2012,1º Turno,2,Tuna Luso,1,6,2,2,0,0,2,0,meio
+2012,1º Turno,2,Ananindeua,2,3,2,1,0,1,4,1,meio
+2012,1º Turno,2,Castanhal,3,3,2,1,0,1,5,4,meio
+2012,1º Turno,2,Parauapebas,4,3,2,1,0,1,3,3,meio
+2012,1º Turno,2,Abaeté,5,3,2,1,0,1,2,2,meio
+2012,1º Turno,2,São Francisco-PA,6,3,2,1,0,1,2,2,meio
+2012,1º Turno,2,Sport Belém,7,3,2,1,0,1,2,5,meio
+2012,1º Turno,2,Bragantino-PA,8,0,2,0,0,2,2,5,meio
+2012,1º Turno,3,Tuna Luso,1,7,3,2,1,0,4,2,meio
+2012,1º Turno,3,Ananindeua,2,6,3,2,0,1,6,2,meio
+2012,1º Turno,3,Abaeté,3,6,3,2,0,1,3,2,meio
+2012,1º Turno,3,Parauapebas,4,4,3,1,1,1,4,4,meio
+2012,1º Turno,3,São Francisco-PA,5,4,3,1,1,1,4,4,meio
+2012,1º Turno,3,Castanhal,6,3,3,1,0,2,6,6,meio
+2012,1º Turno,3,Sport Belém,7,3,3,1,0,2,2,6,meio
+2012,1º Turno,3,Bragantino-PA,8,1,3,0,1,2,3,6,meio
+2012,1º Turno,4,Tuna Luso,1,8,4,2,2,0,5,3,meio
+2012,1º Turno,4,São Francisco-PA,2,7,4,2,1,1,5,4,meio
+2012,1º Turno,4,Abaeté,3,7,4,2,1,1,4,3,meio
+2012,1º Turno,4,Ananindeua,4,6,4,2,0,2,6,3,meio
+2012,1º Turno,4,Parauapebas,5,5,4,1,2,1,5,5,meio
+2012,1º Turno,4,Castanhal,6,4,4,1,1,2,7,7,meio
+2012,1º Turno,4,Bragantino-PA,7,4,4,1,1,2,6,7,meio
+2012,1º Turno,4,Sport Belém,8,3,4,1,0,3,3,9,meio
+2012,1º Turno,5,Tuna Luso,1,11,5,3,2,0,9,4,meio
+2012,1º Turno,5,São Francisco-PA,2,10,5,3,1,1,7,4,meio
+2012,1º Turno,5,Castanhal,3,7,5,2,1,2,10,8,meio
+2012,1º Turno,5,Bragantino-PA,4,7,5,2,1,2,7,7,meio
+2012,1º Turno,5,Abaeté,5,7,5,2,1,2,5,7,meio
+2012,1º Turno,5,Ananindeua,6,6,5,2,0,3,6,4,meio
+2012,1º Turno,5,Parauapebas,7,5,5,1,2,2,5,7,meio
+2012,1º Turno,5,Sport Belém,8,3,5,1,0,4,4,12,meio
+2012,1º Turno,6,Tuna Luso,1,14,6,4,2,0,12,5,meio
+2012,1º Turno,6,São Francisco-PA,2,10,6,3,1,2,9,7,meio
+2012,1º Turno,6,Bragantino-PA,3,10,6,3,1,2,9,8,meio
+2012,1º Turno,6,Parauapebas,4,8,6,2,2,2,8,8,meio
+2012,1º Turno,6,Castanhal,5,7,6,2,1,3,11,11,meio
+2012,1º Turno,6,Abaeté,6,7,6,2,1,3,6,9,meio
+2012,1º Turno,6,Ananindeua,7,6,6,2,0,4,7,7,meio
+2012,1º Turno,6,Sport Belém,8,6,6,2,0,4,7,14,meio
+2012,1º Turno,7,Tuna Luso,1,17,7,5,2,0,13,5,meio
+2012,1º Turno,7,São Francisco-PA,2,13,7,4,1,2,10,7,meio
+2012,1º Turno,7,Castanhal,3,10,7,3,1,3,13,11,meio
+2012,1º Turno,7,Bragantino-PA,4,10,7,3,1,3,9,9,meio
+2012,1º Turno,7,Parauapebas,5,8,7,2,2,3,8,10,meio
+2012,1º Turno,7,Abaeté,6,8,7,2,2,3,6,9,meio
+2012,1º Turno,7,Ananindeua,7,7,7,2,1,4,7,7,meio
+2012,1º Turno,7,Sport Belém,8,6,7,2,0,5,7,15,meio
+2012,2º Turno,1,Cametá,1,3,1,1,0,0,2,1,meio
+2012,2º Turno,1,Tuna Luso,2,3,1,1,0,0,2,1,meio
+2012,2º Turno,1,Remo,3,3,1,1,0,0,1,0,meio
+2012,2º Turno,1,São Francisco-PA,4,1,1,0,1,0,1,1,meio
+2012,2º Turno,1,São Raimundo-PA,5,1,1,0,1,0,1,1,meio
+2012,2º Turno,1,Independente Tucuruí,6,0,1,0,0,1,1,2,meio
+2012,2º Turno,1,Paysandu,7,0,1,0,0,1,1,2,meio
+2012,2º Turno,1,Águia,8,0,1,0,0,1,0,1,meio
+2012,2º Turno,2,Cametá,1,6,2,2,0,0,3,1,meio
+2012,2º Turno,2,Remo,2,6,2,2,0,0,2,0,meio
+2012,2º Turno,2,São Francisco-PA,3,4,2,1,1,0,3,2,meio
+2012,2º Turno,2,Tuna Luso,4,3,2,1,0,1,2,2,meio
+2012,2º Turno,2,Águia,5,3,2,1,0,1,1,1,meio
+2012,2º Turno,2,São Raimundo-PA,6,1,2,0,1,1,1,2,meio
+2012,2º Turno,2,Paysandu,7,0,2,0,0,2,2,4,meio
+2012,2º Turno,2,Independente Tucuruí,8,0,2,0,0,2,1,3,meio
+2012,2º Turno,3,Remo,1,9,3,3,0,0,3,0,meio
+2012,2º Turno,3,Cametá,2,7,3,2,1,0,4,2,meio
+2012,2º Turno,3,Águia,3,6,3,2,0,1,4,2,meio
+2012,2º Turno,3,São Francisco-PA,4,5,3,1,2,0,4,3,meio
+2012,2º Turno,3,Paysandu,5,3,3,1,0,2,4,5,meio
+2012,2º Turno,3,Tuna Luso,6,3,3,1,0,2,3,4,meio
+2012,2º Turno,3,São Raimundo-PA,7,1,3,0,1,2,2,5,meio
+2012,2º Turno,3,Independente Tucuruí,8,0,3,0,0,3,1,4,meio
+2012,2º Turno,4,Remo,1,10,4,3,1,0,5,2,meio
+2012,2º Turno,4,Águia,2,9,4,3,0,1,6,3,meio
+2012,2º Turno,4,Cametá,3,8,4,2,2,0,6,4,meio
+2012,2º Turno,4,São Francisco-PA,4,6,4,1,3,0,5,4,meio
+2012,2º Turno,4,São Raimundo-PA,5,4,4,1,1,2,4,6,meio
+2012,2º Turno,4,Paysandu,6,3,4,1,0,3,5,7,meio
+2012,2º Turno,4,Tuna Luso,7,3,4,1,0,3,4,6,meio
+2012,2º Turno,4,Independente Tucuruí,8,1,4,0,1,3,2,5,meio
+2012,2º Turno,5,Águia,1,10,5,3,1,1,6,3,meio
+2012,2º Turno,5,Remo,2,10,5,3,1,1,5,4,meio
+2012,2º Turno,5,Cametá,3,9,5,2,3,0,6,4,meio
+2012,2º Turno,5,Paysandu,4,6,5,2,0,3,7,7,meio
+2012,2º Turno,5,Tuna Luso,5,6,5,2,0,3,7,7,meio
+2012,2º Turno,5,São Francisco-PA,6,6,5,1,3,1,6,7,meio
+2012,2º Turno,5,São Raimundo-PA,7,5,5,1,2,2,6,8,meio
+2012,2º Turno,5,Independente Tucuruí,8,2,5,0,2,3,4,7,meio
+2012,2º Turno,6,Águia,1,13,6,4,1,1,9,5,meio
+2012,2º Turno,6,Remo,2,10,6,3,1,2,6,6,meio
+2012,2º Turno,6,Cametá,3,10,6,2,4,0,7,5,meio
+2012,2º Turno,6,Paysandu,4,9,6,3,0,3,9,8,meio
+2012,2º Turno,6,Tuna Luso,5,9,6,3,0,3,9,8,meio
+2012,2º Turno,6,São Francisco-PA,6,6,6,1,3,2,8,10,meio
+2012,2º Turno,6,São Raimundo-PA,7,6,6,1,3,2,7,9,meio
+2012,2º Turno,6,Independente Tucuruí,8,2,6,0,2,4,5,9,meio
+2012,2º Turno,7,Águia,1,13,7,4,1,2,10,7,meio
+2012,2º Turno,7,Cametá,2,11,7,2,5,0,8,6,meio
+2012,2º Turno,7,Tuna Luso,3,10,7,3,1,3,10,9,meio
+2012,2º Turno,7,Remo,4,10,7,3,1,3,6,8,meio
+2012,2º Turno,7,Paysandu,5,9,7,3,0,4,9,9,meio
+2012,2º Turno,7,São Francisco-PA,6,9,7,2,3,2,10,10,meio
+2012,2º Turno,7,São Raimundo-PA,7,9,7,2,3,2,8,9,meio
+2012,2º Turno,7,Independente Tucuruí,8,5,7,1,2,4,7,10,meio
+2017,Primeira fase,1,Remo,1,3,1,1,0,0,5,0,meio
+2017,Primeira fase,1,Paysandu,2,3,1,1,0,0,3,0,meio
+2017,Primeira fase,1,Independente Tucuruí,3,3,1,1,0,0,3,2,meio
+2017,Primeira fase,1,Pinheirense,4,3,1,1,0,0,2,1,meio
+2017,Primeira fase,1,São Raimundo-PA,5,3,1,1,0,0,1,0,meio
+2017,Primeira fase,1,Paragominas,6,0,1,0,0,1,2,3,meio
+2017,Primeira fase,1,São Francisco-PA,7,0,1,0,0,1,1,2,meio
+2017,Primeira fase,1,Águia,8,0,1,0,0,1,0,1,meio
+2017,Primeira fase,1,Castanhal,9,0,1,0,0,1,0,3,meio
+2017,Primeira fase,1,Cametá,10,0,1,0,0,1,0,5,meio
+2017,Primeira fase,2,Independente Tucuruí,1,6,2,2,0,0,4,2,meio
+2017,Primeira fase,2,Remo,2,4,2,1,1,0,5,0,meio
+2017,Primeira fase,2,Pinheirense,3,4,2,1,1,0,2,1,meio
+2017,Primeira fase,2,São Raimundo-PA,4,4,2,1,1,0,1,0,meio
+2017,Primeira fase,2,Paysandu,5,3,2,1,0,1,3,1,meio
+2017,Primeira fase,2,Paragominas,6,3,2,1,0,1,4,4,meio
+2017,Primeira fase,2,Águia,7,3,2,1,0,1,1,1,meio
+2017,Primeira fase,2,Castanhal,8,1,2,0,1,1,0,3,meio
+2017,Primeira fase,2,São Francisco-PA,9,0,2,0,0,2,2,4,meio
+2017,Primeira fase,2,Cametá,10,0,2,0,0,2,0,6,meio
+2017,Primeira fase,3,Independente Tucuruí,1,9,3,3,0,0,7,3,meio
+2017,Primeira fase,3,Paysandu,2,6,3,2,0,1,6,1,meio
+2017,Primeira fase,3,Paragominas,3,6,3,2,0,1,5,4,meio
+2017,Primeira fase,3,Remo,4,5,3,1,2,0,6,1,meio
+2017,Primeira fase,3,São Raimundo-PA,5,5,3,1,2,0,2,1,meio
+2017,Primeira fase,3,Pinheirense,6,4,3,1,1,1,3,4,meio
+2017,Primeira fase,3,Águia,7,3,3,1,0,2,1,2,meio
+2017,Primeira fase,3,Castanhal,8,2,3,0,2,1,1,4,meio
+2017,Primeira fase,3,Cametá,9,1,3,0,1,2,1,7,meio
+2017,Primeira fase,3,São Francisco-PA,10,0,3,0,0,3,2,7,meio
+2017,Primeira fase,4,Independente Tucuruí,1,10,4,3,1,0,9,5,meio
+2017,Primeira fase,4,Remo,2,8,4,2,2,0,8,2,meio
+2017,Primeira fase,4,Paysandu,3,6,4,2,0,2,7,3,meio
+2017,Primeira fase,4,Paragominas,4,6,4,2,0,2,5,7,meio
+2017,Primeira fase,4,São Raimundo-PA,5,6,4,1,3,0,4,3,meio
+2017,Primeira fase,4,Castanhal,6,5,4,1,2,1,4,4,meio
+2017,Primeira fase,4,Pinheirense,7,5,4,1,2,1,4,5,meio
+2017,Primeira fase,4,Águia,8,4,4,1,1,2,2,3,meio
+2017,Primeira fase,4,Cametá,9,4,4,1,1,2,2,7,meio
+2017,Primeira fase,4,São Francisco-PA,10,0,4,0,0,4,2,8,meio
+2017,Primeira fase,5,Remo,1,11,5,3,2,0,11,4,meio
+2017,Primeira fase,5,Independente Tucuruí,2,11,5,3,2,0,9,5,meio
+2017,Primeira fase,5,Paysandu,3,9,5,3,0,2,10,3,meio
+2017,Primeira fase,5,São Raimundo-PA,4,9,5,2,3,0,6,3,meio
+2017,Primeira fase,5,Castanhal,5,8,5,2,2,1,7,6,meio
+2017,Primeira fase,5,Paragominas,6,6,5,2,0,3,7,10,meio
+2017,Primeira fase,5,Pinheirense,7,5,5,1,2,2,6,8,meio
+2017,Primeira fase,5,Cametá,8,5,5,1,2,2,2,7,meio
+2017,Primeira fase,5,Águia,9,4,5,1,1,3,2,6,meio
+2017,Primeira fase,5,São Francisco-PA,10,0,5,0,0,5,2,10,meio
+2017,Primeira fase,6,Remo,1,14,6,4,2,0,12,4,meio
+2017,Primeira fase,6,Independente Tucuruí,2,14,6,4,2,0,11,6,meio
+2017,Primeira fase,6,Paysandu,3,12,6,4,0,2,11,3,meio
+2017,Primeira fase,6,São Raimundo-PA,4,10,6,2,4,0,6,3,meio
+2017,Primeira fase,6,Castanhal,5,8,6,2,2,2,7,7,meio
+2017,Primeira fase,6,Paragominas,6,6,6,2,0,4,8,12,meio
+2017,Primeira fase,6,Pinheirense,7,5,6,1,2,3,6,9,meio
+2017,Primeira fase,6,Águia,8,5,6,1,2,3,2,6,meio
+2017,Primeira fase,6,Cametá,9,5,6,1,2,3,2,8,meio
+2017,Primeira fase,6,São Francisco-PA,10,3,6,1,0,5,3,10,meio
+2017,Primeira fase,7,Remo,1,17,7,5,2,0,14,4,meio
+2017,Primeira fase,7,Paysandu,2,15,7,5,0,2,12,3,meio
+2017,Primeira fase,7,Independente Tucuruí,3,14,7,4,2,1,11,7,meio
+2017,Primeira fase,7,São Raimundo-PA,4,13,7,3,4,0,10,5,meio
+2017,Primeira fase,7,Águia,5,8,7,2,2,3,8,7,meio
+2017,Primeira fase,7,Castanhal,6,8,7,2,2,3,9,11,meio
+2017,Primeira fase,7,Paragominas,7,7,7,2,1,4,9,13,meio
+2017,Primeira fase,7,Pinheirense,8,5,7,1,2,4,6,11,meio
+2017,Primeira fase,7,Cametá,9,5,7,1,2,4,3,14,meio
+2017,Primeira fase,7,São Francisco-PA,10,4,7,1,1,5,4,11,meio
+2017,Primeira fase,8,Remo,1,20,8,6,2,0,16,5,meio
+2017,Primeira fase,8,Paysandu,2,18,8,6,0,2,15,3,meio
+2017,Primeira fase,8,Independente Tucuruí,3,17,8,5,2,1,14,7,meio
+2017,Primeira fase,8,São Raimundo-PA,4,13,8,3,4,1,11,7,meio
+2017,Primeira fase,8,Águia,5,11,8,3,2,3,11,9,meio
+2017,Primeira fase,8,Castanhal,6,9,8,2,3,3,9,11,meio
+2017,Primeira fase,8,Paragominas,7,7,8,2,1,5,11,16,meio
+2017,Primeira fase,8,Cametá,8,6,8,1,3,4,3,14,meio
+2017,Primeira fase,8,Pinheirense,9,5,8,1,2,5,6,14,meio
+2017,Primeira fase,8,São Francisco-PA,10,4,8,1,1,6,4,14,meio
+2017,Primeira fase,9,Remo,1,21,9,6,3,0,17,6,meio
+2017,Primeira fase,9,Paysandu,2,19,9,6,1,2,16,4,meio
+2017,Primeira fase,9,Independente Tucuruí,3,18,9,5,3,1,16,9,meio
+2017,Primeira fase,9,Águia,4,14,9,4,2,3,13,9,meio
+2017,Primeira fase,9,São Raimundo-PA,5,14,9,3,5,1,13,9,meio
+2017,Primeira fase,9,Castanhal,6,12,9,3,3,3,10,11,meio
+2017,Primeira fase,9,Paragominas,7,7,9,2,1,6,11,17,meio
+2017,Primeira fase,9,São Francisco-PA,8,7,9,2,1,6,6,15,meio
+2017,Primeira fase,9,Cametá,9,6,9,1,3,5,4,16,meio
+2017,Primeira fase,9,Pinheirense,10,5,9,1,2,6,6,16,meio
+2017,Primeira fase,10,Remo,1,22,10,6,4,0,18,7,meio
+2017,Primeira fase,10,Paysandu,2,20,10,6,2,2,17,5,meio
+2017,Primeira fase,10,Independente Tucuruí,3,18,10,5,3,2,16,11,meio
+2017,Primeira fase,10,São Raimundo-PA,4,17,10,4,5,1,15,9,meio
+2017,Primeira fase,10,Águia,5,15,10,4,3,3,14,10,meio
+2017,Primeira fase,10,Castanhal,6,15,10,4,3,3,12,11,meio
+2017,Primeira fase,10,Cametá,7,9,10,2,3,5,6,16,meio
+2017,Primeira fase,10,Paragominas,8,8,10,2,2,6,12,18,meio
+2017,Primeira fase,10,São Francisco-PA,9,7,10,2,1,7,6,17,meio
+2017,Primeira fase,10,Pinheirense,10,5,10,1,2,7,6,18,meio
+2018,Primeira fase,1,Remo,1,3,1,1,0,0,3,0,meio
+2018,Primeira fase,1,São Raimundo-PA,2,3,1,1,0,0,3,2,meio
+2018,Primeira fase,1,Independente Tucuruí,3,3,1,1,0,0,1,0,meio
+2018,Primeira fase,1,Paysandu,4,3,1,1,0,0,1,0,meio
+2018,Primeira fase,1,Águia,5,3,1,1,0,0,1,0,meio
+2018,Primeira fase,1,Cametá,6,0,1,0,0,1,2,3,meio
+2018,Primeira fase,1,Castanhal,7,0,1,0,0,1,0,1,meio
+2018,Primeira fase,1,Paragominas,8,0,1,0,0,1,0,1,meio
+2018,Primeira fase,1,Parauapebas,9,0,1,0,0,1,0,1,meio
+2018,Primeira fase,1,Bragantino-PA,10,0,1,0,0,1,0,3,meio
+2018,Primeira fase,2,Paysandu,1,6,2,2,0,0,5,2,meio
+2018,Primeira fase,2,Independente Tucuruí,2,6,2,2,0,0,3,0,meio
+2018,Primeira fase,2,Águia,3,4,2,1,1,0,2,1,meio
+2018,Primeira fase,2,Remo,4,3,2,1,0,1,3,2,meio
+2018,Primeira fase,2,São Raimundo-PA,5,3,2,1,0,1,4,4,meio
+2018,Primeira fase,2,Bragantino-PA,6,3,2,1,0,1,2,4,meio
+2018,Primeira fase,2,Cametá,7,1,2,0,1,1,3,4,meio
+2018,Primeira fase,2,Paragominas,8,1,2,0,1,1,1,2,meio
+2018,Primeira fase,2,Parauapebas,9,1,2,0,1,1,1,2,meio
+2018,Primeira fase,2,Castanhal,10,0,2,0,0,2,2,5,meio
+2018,Primeira fase,3,Paysandu,1,9,3,3,0,0,7,2,meio
+2018,Primeira fase,3,Independente Tucuruí,2,7,3,2,1,0,3,0,meio
+2018,Primeira fase,3,Remo,3,6,3,2,0,1,5,2,meio
+2018,Primeira fase,3,Bragantino-PA,4,6,3,2,0,1,5,6,meio
+2018,Primeira fase,3,Águia,5,4,3,1,1,1,2,3,meio
+2018,Primeira fase,3,São Raimundo-PA,6,3,3,1,0,2,4,6,meio
+2018,Primeira fase,3,Cametá,7,2,3,0,2,1,4,5,meio
+2018,Primeira fase,3,Parauapebas,8,2,3,0,2,1,1,2,meio
+2018,Primeira fase,3,Paragominas,9,1,3,0,1,2,3,5,meio
+2018,Primeira fase,3,Castanhal,10,1,3,0,1,2,3,6,meio
+2018,Primeira fase,4,Paysandu,1,9,4,3,0,1,8,4,meio
+2018,Primeira fase,4,Remo,2,9,4,3,0,1,7,3,meio
+2018,Primeira fase,4,Independente Tucuruí,3,8,4,2,2,0,5,2,meio
+2018,Primeira fase,4,Bragantino-PA,4,6,4,2,0,2,5,7,meio
+2018,Primeira fase,4,Parauapebas,5,5,4,1,2,1,2,2,meio
+2018,Primeira fase,4,Paragominas,6,4,4,1,1,2,5,5,meio
+2018,Primeira fase,4,São Raimundo-PA,7,4,4,1,1,2,6,8,meio
+2018,Primeira fase,4,Castanhal,8,4,4,1,1,2,4,6,meio
+2018,Primeira fase,4,Águia,9,4,4,1,1,2,2,4,meio
+2018,Primeira fase,4,Cametá,10,2,4,0,2,2,4,7,meio
+2018,Primeira fase,5,Independente Tucuruí,1,11,5,3,2,0,6,2,meio
+2018,Primeira fase,5,Paysandu,2,10,5,3,1,1,8,4,meio
+2018,Primeira fase,5,Remo,3,10,5,3,1,1,8,4,meio
+2018,Primeira fase,5,Bragantino-PA,4,9,5,3,0,2,9,9,meio
+2018,Primeira fase,5,São Raimundo-PA,5,7,5,2,1,2,10,8,meio
+2018,Primeira fase,5,Paragominas,6,5,5,1,2,2,5,5,meio
+2018,Primeira fase,5,Parauapebas,7,5,5,1,2,2,4,6,meio
+2018,Primeira fase,5,Castanhal,8,4,5,1,1,3,4,7,meio
+2018,Primeira fase,5,Águia,9,4,5,1,1,3,2,8,meio
+2018,Primeira fase,5,Cametá,10,3,5,0,3,2,5,8,meio
+2018,Primeira fase,6,Paysandu,1,13,6,4,1,1,10,5,meio
+2018,Primeira fase,6,Bragantino-PA,2,12,6,4,0,2,12,11,meio
+2018,Primeira fase,6,Independente Tucuruí,3,12,6,3,3,0,8,4,meio
+2018,Primeira fase,6,São Raimundo-PA,4,10,6,3,1,2,11,8,meio
+2018,Primeira fase,6,Remo,5,10,6,3,1,2,10,7,meio
+2018,Primeira fase,6,Castanhal,6,7,6,2,1,3,8,8,meio
+2018,Primeira fase,6,Paragominas,7,6,6,1,3,2,7,7,meio
+2018,Primeira fase,6,Parauapebas,8,5,6,1,2,3,5,8,meio
+2018,Primeira fase,6,Águia,9,4,6,1,1,4,3,12,meio
+2018,Primeira fase,6,Cametá,10,3,6,0,3,3,5,9,meio
+2018,Primeira fase,7,Paysandu,1,16,7,5,1,1,14,5,meio
+2018,Primeira fase,7,Remo,2,13,7,4,1,2,13,8,meio
+2018,Primeira fase,7,São Raimundo-PA,3,13,7,4,1,2,12,8,meio
+2018,Primeira fase,7,Bragantino-PA,4,12,7,4,0,3,12,12,meio
+2018,Primeira fase,7,Independente Tucuruí,5,12,7,3,3,1,9,7,meio
+2018,Primeira fase,7,Castanhal,6,7,7,2,1,4,8,12,meio
+2018,Primeira fase,7,Águia,7,7,7,2,1,4,5,12,meio
+2018,Primeira fase,7,Paragominas,8,6,7,1,3,3,7,9,meio
+2018,Primeira fase,7,Parauapebas,9,6,7,1,3,3,6,9,meio
+2018,Primeira fase,7,Cametá,10,4,7,0,4,3,6,10,meio
+2018,Primeira fase,8,Paysandu,1,19,8,6,1,1,16,6,meio
+2018,Primeira fase,8,Remo,2,16,8,5,1,2,14,8,meio
+2018,Primeira fase,8,São Raimundo-PA,3,13,8,4,1,3,13,10,meio
+2018,Primeira fase,8,Bragantino-PA,4,13,8,4,1,3,14,14,meio
+2018,Primeira fase,8,Independente Tucuruí,5,13,8,3,4,1,10,8,meio
+2018,Primeira fase,8,Castanhal,6,10,8,3,1,4,12,15,meio
+2018,Primeira fase,8,Águia,7,7,8,2,1,5,5,13,meio
+2018,Primeira fase,8,Paragominas,8,7,8,1,4,3,9,11,meio
+2018,Primeira fase,8,Parauapebas,9,7,8,1,4,3,7,10,meio
+2018,Primeira fase,8,Cametá,10,4,8,0,4,4,9,14,meio
+2018,Primeira fase,9,Paysandu,1,19,9,6,1,2,16,7,meio
+2018,Primeira fase,9,Remo,2,19,9,6,1,2,15,8,meio
+2018,Primeira fase,9,São Raimundo-PA,3,16,9,5,1,3,15,11,meio
+2018,Primeira fase,9,Bragantino-PA,4,16,9,5,1,3,15,14,meio
+2018,Primeira fase,9,Independente Tucuruí,5,13,9,3,4,2,11,10,meio
+2018,Primeira fase,9,Castanhal,6,10,9,3,1,5,12,16,meio
+2018,Primeira fase,9,Paragominas,7,10,9,2,4,3,11,11,meio
+2018,Primeira fase,9,Águia,8,8,9,2,2,5,6,14,meio
+2018,Primeira fase,9,Parauapebas,9,8,9,1,5,3,8,11,meio
+2018,Primeira fase,9,Cametá,10,4,9,0,4,5,9,16,meio
+2018,Primeira fase,10,Remo,1,22,10,7,1,2,17,9,meio
+2018,Primeira fase,10,Paysandu,2,20,10,6,2,2,17,8,meio
+2018,Primeira fase,10,Bragantino-PA,3,19,10,6,1,3,17,15,meio
+2018,Primeira fase,10,São Raimundo-PA,4,16,10,5,1,4,15,12,meio
+2018,Primeira fase,10,Castanhal,5,13,10,4,1,5,16,17,meio
+2018,Primeira fase,10,Independente Tucuruí,6,13,10,3,4,3,12,14,meio
+2018,Primeira fase,10,Águia,7,11,10,3,2,5,7,14,meio
+2018,Primeira fase,10,Paragominas,8,11,10,2,5,3,12,12,meio
+2018,Primeira fase,10,Parauapebas,9,8,10,1,5,4,9,13,meio
+2018,Primeira fase,10,Cametá,10,4,10,0,4,6,10,18,meio
+2019,Primeira fase,1,Paysandu,1,3,1,1,0,0,4,1,meio
+2019,Primeira fase,1,Independente Tucuruí,2,3,1,1,0,0,2,1,meio
+2019,Primeira fase,1,Paragominas,3,3,1,1,0,0,2,1,meio
+2019,Primeira fase,1,Remo,4,3,1,1,0,0,1,0,meio
+2019,Primeira fase,1,São Raimundo-PA,5,1,1,0,1,0,1,1,meio
+2019,Primeira fase,1,Águia,6,1,1,0,1,0,1,1,meio
+2019,Primeira fase,1,Bragantino-PA,7,0,1,0,0,1,1,2,meio
+2019,Primeira fase,1,Castanhal,8,0,1,0,0,1,1,2,meio
+2019,Primeira fase,1,Tapajós,9,0,1,0,0,1,0,1,meio
+2019,Primeira fase,1,São Francisco-PA,10,0,1,0,0,1,1,4,meio
+2019,Primeira fase,2,Paysandu,1,6,2,2,0,0,6,2,meio
+2019,Primeira fase,2,Independente Tucuruí,2,6,2,2,0,0,5,2,meio
+2019,Primeira fase,2,Remo,3,6,2,2,0,0,3,0,meio
+2019,Primeira fase,2,Paragominas,4,6,2,2,0,0,3,1,meio
+2019,Primeira fase,2,Tapajós,5,3,2,1,0,1,1,1,meio
+2019,Primeira fase,2,Águia,6,1,2,0,1,1,1,2,meio
+2019,Primeira fase,2,São Raimundo-PA,7,1,2,0,1,1,1,3,meio
+2019,Primeira fase,2,Bragantino-PA,8,0,2,0,0,2,2,4,meio
+2019,Primeira fase,2,Castanhal,9,0,2,0,0,2,1,3,meio
+2019,Primeira fase,2,São Francisco-PA,10,0,2,0,0,2,2,7,meio
+2019,Primeira fase,3,Remo,1,9,3,3,0,0,7,0,meio
+2019,Primeira fase,3,Paysandu,2,7,3,2,1,0,6,2,meio
+2019,Primeira fase,3,Paragominas,3,6,3,2,0,1,4,3,meio
+2019,Primeira fase,3,Independente Tucuruí,4,6,3,2,0,1,5,6,meio
+2019,Primeira fase,3,Tapajós,5,4,3,1,1,1,3,3,meio
+2019,Primeira fase,3,Águia,6,4,3,1,1,1,3,3,meio
+2019,Primeira fase,3,Bragantino-PA,7,3,3,1,0,2,5,5,meio
+2019,Primeira fase,3,Castanhal,8,1,3,0,1,2,1,3,meio
+2019,Primeira fase,3,São Raimundo-PA,9,1,3,0,1,2,2,6,meio
+2019,Primeira fase,3,São Francisco-PA,10,1,3,0,1,2,4,9,meio
+2019,Primeira fase,4,Paysandu,1,10,4,3,1,0,9,2,meio
+2019,Primeira fase,4,Remo,2,9,4,3,0,1,7,3,meio
+2019,Primeira fase,4,Paragominas,3,9,4,3,0,1,9,7,meio
+2019,Primeira fase,4,Independente Tucuruí,4,7,4,2,1,1,5,6,meio
+2019,Primeira fase,4,Bragantino-PA,5,6,4,2,0,2,8,7,meio
+2019,Primeira fase,4,Águia,6,5,4,1,2,1,3,3,meio
+2019,Primeira fase,4,Tapajós,7,4,4,1,1,2,5,6,meio
+2019,Primeira fase,4,Castanhal,8,4,4,1,1,2,2,3,meio
+2019,Primeira fase,4,São Raimundo-PA,9,1,4,0,1,3,2,7,meio
+2019,Primeira fase,4,São Francisco-PA,10,1,4,0,1,3,8,14,meio
+2019,Primeira fase,5,Paysandu,1,13,5,4,1,0,11,2,meio
+2019,Primeira fase,5,Remo,2,10,5,3,1,1,8,4,meio
+2019,Primeira fase,5,Paragominas,3,10,5,3,1,1,10,8,meio
+2019,Primeira fase,5,Independente Tucuruí,4,10,5,3,1,1,6,6,meio
+2019,Primeira fase,5,Bragantino-PA,5,6,5,2,0,3,8,8,meio
+2019,Primeira fase,5,Tapajós,6,5,5,1,2,2,5,6,meio
+2019,Primeira fase,5,Castanhal,7,5,5,1,2,2,2,3,meio
+2019,Primeira fase,5,Águia,8,5,5,1,2,2,3,5,meio
+2019,Primeira fase,5,São Francisco-PA,9,4,5,1,1,3,10,15,meio
+2019,Primeira fase,5,São Raimundo-PA,10,1,5,0,1,4,3,9,meio
+2019,Primeira fase,6,Paysandu,1,14,6,4,2,0,11,2,meio
+2019,Primeira fase,6,Remo,2,13,6,4,1,1,11,4,meio
+2019,Primeira fase,6,Independente Tucuruí,3,13,6,4,1,1,8,6,meio
+2019,Primeira fase,6,Paragominas,4,11,6,3,2,1,10,8,meio
+2019,Primeira fase,6,Águia,5,8,6,2,2,2,6,6,meio
+2019,Primeira fase,6,Bragantino-PA,6,7,6,2,1,3,8,8,meio
+2019,Primeira fase,6,Castanhal,7,6,6,1,3,2,2,3,meio
+2019,Primeira fase,6,Tapajós,8,5,6,1,2,3,6,9,meio
+2019,Primeira fase,6,São Francisco-PA,9,4,6,1,1,4,10,17,meio
+2019,Primeira fase,6,São Raimundo-PA,10,1,6,0,1,5,3,12,meio
+2019,Primeira fase,7,Paysandu,1,17,7,5,2,0,14,2,meio
+2019,Primeira fase,7,Independente Tucuruí,2,16,7,5,1,1,10,6,meio
+2019,Primeira fase,7,Remo,3,14,7,4,2,1,11,4,meio
+2019,Primeira fase,7,Paragominas,4,12,7,3,3,1,12,10,meio
+2019,Primeira fase,7,Águia,5,9,7,2,3,2,8,8,meio
+2019,Primeira fase,7,Bragantino-PA,6,8,7,2,2,3,10,10,meio
+2019,Primeira fase,7,Tapajós,7,6,7,1,3,3,6,9,meio
+2019,Primeira fase,7,Castanhal,8,6,7,1,3,3,2,5,meio
+2019,Primeira fase,7,São Francisco-PA,9,4,7,1,1,5,10,20,meio
+2019,Primeira fase,7,São Raimundo-PA,10,2,7,0,2,5,5,14,meio
+2019,Primeira fase,8,Paysandu,1,18,8,5,3,0,15,3,meio
+2019,Primeira fase,8,Independente Tucuruí,2,17,8,5,2,1,11,7,meio
+2019,Primeira fase,8,Remo,3,15,8,4,3,1,12,5,meio
+2019,Primeira fase,8,Paragominas,4,13,8,3,4,1,13,11,meio
+2019,Primeira fase,8,Águia,5,10,8,2,4,2,9,9,meio
+2019,Primeira fase,8,Bragantino-PA,6,9,8,2,3,3,11,11,meio
+2019,Primeira fase,8,Tapajós,7,7,8,1,4,3,7,10,meio
+2019,Primeira fase,8,Castanhal,8,7,8,1,4,3,3,6,meio
+2019,Primeira fase,8,São Francisco-PA,9,5,8,1,2,5,11,21,meio
+2019,Primeira fase,8,São Raimundo-PA,10,3,8,0,3,5,6,15,meio
+2019,Primeira fase,9,Paysandu,1,19,9,5,4,0,16,4,meio
+2019,Primeira fase,9,Independente Tucuruí,2,17,9,5,2,2,11,9,meio
+2019,Primeira fase,9,Remo,3,16,9,4,4,1,13,6,meio
+2019,Primeira fase,9,Paragominas,4,16,9,4,4,1,14,11,meio
+2019,Primeira fase,9,Águia,5,13,9,3,4,2,11,9,meio
+2019,Primeira fase,9,Bragantino-PA,6,12,9,3,3,3,13,11,meio
+2019,Primeira fase,9,Castanhal,7,10,9,2,4,3,4,6,meio
+2019,Primeira fase,9,Tapajós,8,7,9,1,4,4,7,12,meio
+2019,Primeira fase,9,São Francisco-PA,9,5,9,1,2,6,11,22,meio
+2019,Primeira fase,9,São Raimundo-PA,10,3,9,0,3,6,6,16,meio
+2019,Primeira fase,10,Paysandu,1,22,10,6,4,0,18,4,meio
+2019,Primeira fase,10,Remo,2,19,10,5,4,1,15,6,meio
+2019,Primeira fase,10,Independente Tucuruí,3,17,10,5,2,3,11,10,meio
+2019,Primeira fase,10,Paragominas,4,16,10,4,4,2,14,13,meio
+2019,Primeira fase,10,Bragantino-PA,5,15,10,4,3,3,14,11,meio
+2019,Primeira fase,10,Águia,6,13,10,3,4,3,11,11,meio
+2019,Primeira fase,10,Castanhal,7,11,10,2,5,3,5,7,meio
+2019,Primeira fase,10,Tapajós,8,8,10,1,5,4,8,13,meio
+2019,Primeira fase,10,São Francisco-PA,9,6,10,1,3,6,13,24,meio
+2019,Primeira fase,10,São Raimundo-PA,10,4,10,0,4,6,8,18,meio
+2020,Primeira fase,1,Paragominas,1,3,1,1,0,0,5,0,meio
+2020,Primeira fase,1,Bragantino-PA,2,3,1,1,0,0,3,1,meio
+2020,Primeira fase,1,Paysandu,3,3,1,1,0,0,3,1,meio
+2020,Primeira fase,1,Castanhal,4,3,1,1,0,0,3,2,meio
+2020,Primeira fase,1,Remo,5,3,1,1,0,0,1,0,meio
+2020,Primeira fase,1,Independente Tucuruí,6,0,1,0,0,1,2,3,meio
+2020,Primeira fase,1,Tapajós,7,0,1,0,0,1,0,1,meio
+2020,Primeira fase,1,Itupiranga,8,0,1,0,0,1,1,3,meio
+2020,Primeira fase,1,Águia,9,0,1,0,0,1,1,3,meio
+2020,Primeira fase,1,Carajás,10,0,1,0,0,1,0,5,meio
+2020,Primeira fase,2,Paysandu,1,6,2,2,0,0,4,1,meio
+2020,Primeira fase,2,Remo,2,6,2,2,0,0,2,0,meio
+2020,Primeira fase,2,Paragominas,3,3,2,1,0,1,6,2,meio
+2020,Primeira fase,2,Independente Tucuruí,4,3,2,1,0,1,4,3,meio
+2020,Primeira fase,2,Bragantino-PA,5,3,2,1,0,1,3,2,meio
+2020,Primeira fase,2,Castanhal,6,3,2,1,0,1,4,4,meio
+2020,Primeira fase,2,Tapajós,7,3,2,1,0,1,2,2,meio
+2020,Primeira fase,2,Águia,8,3,2,1,0,1,3,4,meio
+2020,Primeira fase,2,Itupiranga,9,0,2,0,0,2,1,5,meio
+2020,Primeira fase,2,Carajás,10,0,2,0,0,2,0,6,meio
+2020,Primeira fase,3,Remo,1,9,3,3,0,0,4,1,meio
+2020,Primeira fase,3,Paragominas,2,6,3,2,0,1,7,2,meio
+2020,Primeira fase,3,Paysandu,3,6,3,2,0,1,6,4,meio
+2020,Primeira fase,3,Castanhal,4,6,3,2,0,1,7,6,meio
+2020,Primeira fase,3,Bragantino-PA,5,4,3,1,1,1,3,2,meio
+2020,Primeira fase,3,Independente Tucuruí,6,3,3,1,0,2,5,5,meio
+2020,Primeira fase,3,Tapajós,7,3,3,1,0,2,2,3,meio
+2020,Primeira fase,3,Águia,8,3,3,1,0,2,3,5,meio
+2020,Primeira fase,3,Itupiranga,9,3,3,1,0,2,2,5,meio
+2020,Primeira fase,3,Carajás,10,1,3,0,1,2,0,6,meio
+2020,Primeira fase,4,Paragominas,1,9,4,3,0,1,8,2,meio
+2020,Primeira fase,4,Castanhal,2,9,4,3,0,1,10,6,meio
+2020,Primeira fase,4,Paysandu,3,9,4,3,0,1,8,5,meio
+2020,Primeira fase,4,Remo,4,9,4,3,0,1,5,3,meio
+2020,Primeira fase,4,Bragantino-PA,5,7,4,2,1,1,5,2,meio
+2020,Primeira fase,4,Águia,6,4,4,1,1,2,5,7,meio
+2020,Primeira fase,4,Itupiranga,7,4,4,1,1,2,4,7,meio
+2020,Primeira fase,4,Independente Tucuruí,8,3,4,1,0,3,5,6,meio
+2020,Primeira fase,4,Tapajós,9,3,4,1,0,3,2,5,meio
+2020,Primeira fase,4,Carajás,10,1,4,0,1,3,0,9,meio
+2020,Primeira fase,5,Paysandu,1,12,5,4,0,1,13,5,meio
+2020,Primeira fase,5,Castanhal,2,12,5,4,0,1,12,7,meio
+2020,Primeira fase,5,Remo,3,12,5,4,0,1,6,3,meio
+2020,Primeira fase,5,Paragominas,4,9,5,3,0,2,8,7,meio
+2020,Primeira fase,5,Bragantino-PA,5,7,5,2,1,2,5,4,meio
+2020,Primeira fase,5,Itupiranga,6,7,5,2,1,2,6,8,meio
+2020,Primeira fase,5,Independente Tucuruí,7,6,5,2,0,3,7,6,meio
+2020,Primeira fase,5,Águia,8,4,5,1,1,3,5,8,meio
+2020,Primeira fase,5,Tapajós,9,3,5,1,0,4,3,7,meio
+2020,Primeira fase,5,Carajás,10,1,5,0,1,4,1,11,meio
+2020,Primeira fase,6,Paysandu,1,15,6,5,0,1,15,5,meio
+2020,Primeira fase,6,Remo,2,15,6,5,0,1,8,4,meio
+2020,Primeira fase,6,Castanhal,3,13,6,4,1,1,14,9,meio
+2020,Primeira fase,6,Paragominas,4,10,6,3,1,2,10,9,meio
+2020,Primeira fase,6,Independente Tucuruí,5,9,6,3,0,3,8,6,meio
+2020,Primeira fase,6,Bragantino-PA,6,7,6,2,1,3,5,6,meio
+2020,Primeira fase,6,Itupiranga,7,7,6,2,1,3,6,9,meio
+2020,Primeira fase,6,Águia,8,5,6,1,2,3,7,10,meio
+2020,Primeira fase,6,Tapajós,9,4,6,1,1,4,5,9,meio
+2020,Primeira fase,6,Carajás,10,1,6,0,1,5,2,13,meio
+2020,Primeira fase,7,Paysandu,1,16,7,5,1,1,16,6,meio
+2020,Primeira fase,7,Remo,2,16,7,5,1,1,9,5,meio
+2020,Primeira fase,7,Castanhal,3,14,7,4,2,1,17,12,meio
+2020,Primeira fase,7,Paragominas,4,13,7,4,1,2,14,10,meio
+2020,Primeira fase,7,Independente Tucuruí,5,9,7,3,0,4,9,10,meio
+2020,Primeira fase,7,Águia,6,8,7,2,2,3,8,10,meio
+2020,Primeira fase,7,Tapajós,7,7,7,2,1,4,9,9,meio
+2020,Primeira fase,7,Itupiranga,8,7,7,2,1,4,6,10,meio
+2020,Primeira fase,7,Bragantino-PA,9,7,7,2,1,4,5,10,meio
+2020,Primeira fase,7,Carajás,10,2,7,0,2,5,5,16,meio
+2020,Primeira fase,8,Paysandu,1,19,8,6,1,1,17,6,meio
+2020,Primeira fase,8,Remo,2,17,8,5,2,1,9,5,meio
+2020,Primeira fase,8,Castanhal,3,14,8,4,2,2,17,13,meio
+2020,Primeira fase,8,Paragominas,4,13,8,4,1,3,14,11,meio
+2020,Primeira fase,8,Águia,5,11,8,3,2,3,9,10,meio
+2020,Primeira fase,8,Independente Tucuruí,6,10,8,3,1,4,9,10,meio
+2020,Primeira fase,8,Bragantino-PA,7,10,8,3,1,4,6,10,meio
+2020,Primeira fase,8,Tapajós,8,8,8,2,2,4,9,9,meio
+2020,Primeira fase,8,Itupiranga,9,8,8,2,2,4,6,10,meio
+2020,Primeira fase,8,Carajás,10,2,8,0,2,6,5,17,meio
+2020,Primeira fase,9,Paysandu,1,22,9,7,1,1,21,6,meio
+2020,Primeira fase,9,Remo,2,20,9,6,2,1,13,7,meio
+2020,Primeira fase,9,Castanhal,3,17,9,5,2,2,19,14,meio
+2020,Primeira fase,9,Paragominas,4,13,9,4,1,4,14,15,meio
+2020,Primeira fase,9,Bragantino-PA,5,13,9,4,1,4,8,10,meio
+2020,Primeira fase,9,Águia,6,11,9,3,2,4,11,14,meio
+2020,Primeira fase,9,Itupiranga,7,11,9,3,2,4,9,12,meio
+2020,Primeira fase,9,Independente Tucuruí,8,10,9,3,1,5,9,12,meio
+2020,Primeira fase,9,Tapajós,9,8,9,2,2,5,10,11,meio
+2020,Primeira fase,9,Carajás,10,2,9,0,2,7,7,20,meio
+2020,Primeira fase,10,Paysandu,1,25,10,8,1,1,25,7,meio
+2020,Primeira fase,10,Remo,2,23,10,7,2,1,16,8,meio
+2020,Primeira fase,10,Castanhal,3,20,10,6,2,2,21,15,meio
+2020,Primeira fase,10,Paragominas,4,16,10,5,1,4,17,16,meio
+2020,Primeira fase,10,Bragantino-PA,5,16,10,5,1,4,10,10,meio
+2020,Primeira fase,10,Águia,6,11,10,3,2,5,11,16,meio
+2020,Primeira fase,10,Itupiranga,7,11,10,3,2,5,10,16,meio
+2020,Primeira fase,10,Independente Tucuruí,8,10,10,3,1,6,10,14,meio
+2020,Primeira fase,10,Tapajós,9,8,10,2,2,6,11,14,meio
+2020,Primeira fase,10,Carajás,10,2,10,0,2,8,8,23,meio
+2023,Primeira fase,1,Remo,1,3,1,1,0,0,3,1,meio
+2023,Primeira fase,1,Cametá,2,3,1,1,0,0,1,0,meio
+2023,Primeira fase,1,Paysandu,3,3,1,1,0,0,1,0,meio
+2023,Primeira fase,1,São Francisco-PA,4,3,1,1,0,0,1,0,meio
+2023,Primeira fase,1,Castanhal,5,1,1,0,1,0,1,1,meio
+2023,Primeira fase,1,Itupiranga,6,1,1,0,1,0,1,1,meio
+2023,Primeira fase,1,Tuna Luso,7,1,1,0,1,0,1,1,meio
+2023,Primeira fase,1,Águia,8,1,1,0,1,0,1,1,meio
+2023,Primeira fase,1,Bragantino-PA,9,0,1,0,0,1,0,1,meio
+2023,Primeira fase,1,Caeté,10,0,1,0,0,1,0,1,meio
+2023,Primeira fase,1,Tapajós,11,0,1,0,0,1,0,1,meio
+2023,Primeira fase,1,Independente Tucuruí,12,0,1,0,0,1,1,3,meio
+2023,Primeira fase,2,Paysandu,1,6,2,2,0,0,4,1,meio
+2023,Primeira fase,2,Remo,2,6,2,2,0,0,4,1,meio
+2023,Primeira fase,2,Águia,3,4,2,1,1,0,3,2,meio
+2023,Primeira fase,2,Cametá,4,4,2,1,1,0,2,1,meio
+2023,Primeira fase,2,Caeté,5,3,2,1,0,1,3,3,meio
+2023,Primeira fase,2,São Francisco-PA,6,3,2,1,0,1,1,1,meio
+2023,Primeira fase,2,Castanhal,7,2,2,0,2,0,1,1,meio
+2023,Primeira fase,2,Tuna Luso,8,1,2,0,1,1,2,3,meio
+2023,Primeira fase,2,Bragantino-PA,9,1,2,0,1,1,0,1,meio
+2023,Primeira fase,2,Independente Tucuruí,10,1,2,0,1,1,2,4,meio
+2023,Primeira fase,2,Itupiranga,11,1,2,0,1,1,2,4,meio
+2023,Primeira fase,2,Tapajós,12,0,2,0,0,2,2,4,meio
+2023,Primeira fase,3,Paysandu,1,9,3,3,0,0,6,1,meio
+2023,Primeira fase,3,Remo,2,9,3,3,0,0,6,2,meio
+2023,Primeira fase,3,Cametá,3,7,3,2,1,0,3,1,meio
+2023,Primeira fase,3,Castanhal,4,5,3,1,2,0,2,1,meio
+2023,Primeira fase,3,Caeté,5,4,3,1,1,1,4,4,meio
+2023,Primeira fase,3,Águia,6,4,3,1,1,1,4,4,meio
+2023,Primeira fase,3,São Francisco-PA,7,3,3,1,0,2,1,2,meio
+2023,Primeira fase,3,Tuna Luso,8,2,3,0,2,1,5,6,meio
+2023,Primeira fase,3,Bragantino-PA,9,2,3,0,2,1,3,4,meio
+2023,Primeira fase,3,Independente Tucuruí,10,2,3,0,2,1,3,5,meio
+2023,Primeira fase,3,Itupiranga,11,1,3,0,1,2,2,5,meio
+2023,Primeira fase,3,Tapajós,12,0,3,0,0,3,2,6,meio
+2023,Primeira fase,4,Remo,1,12,4,4,0,0,10,4,meio
+2023,Primeira fase,4,Paysandu,2,12,4,4,0,0,8,2,meio
+2023,Primeira fase,4,Águia,3,7,4,2,1,1,6,5,meio
+2023,Primeira fase,4,Cametá,4,7,4,2,1,1,5,5,meio
+2023,Primeira fase,4,Tuna Luso,5,5,4,1,2,1,6,6,meio
+2023,Primeira fase,4,Castanhal,6,5,4,1,2,1,3,3,meio
+2023,Primeira fase,4,Caeté,7,4,4,1,1,2,4,5,meio
+2023,Primeira fase,4,São Francisco-PA,8,3,4,1,0,3,3,5,meio
+2023,Primeira fase,4,Tapajós,9,3,4,1,0,3,5,8,meio
+2023,Primeira fase,4,Bragantino-PA,10,3,4,0,3,1,5,6,meio
+2023,Primeira fase,4,Independente Tucuruí,11,3,4,0,3,1,5,7,meio
+2023,Primeira fase,4,Itupiranga,12,1,4,0,1,3,3,7,meio
+2023,Primeira fase,5,Remo,1,15,5,5,0,0,12,5,meio
+2023,Primeira fase,5,Paysandu,2,12,5,4,0,1,9,4,meio
+2023,Primeira fase,5,Águia,3,10,5,3,1,1,10,6,meio
+2023,Primeira fase,5,Cametá,4,8,5,2,2,1,7,7,meio
+2023,Primeira fase,5,Caeté,5,7,5,2,1,2,6,6,meio
+2023,Primeira fase,5,Bragantino-PA,6,6,5,1,3,1,6,6,meio
+2023,Primeira fase,5,Castanhal,7,6,5,1,3,1,5,5,meio
+2023,Primeira fase,5,Tuna Luso,8,5,5,1,2,2,7,8,meio
+2023,Primeira fase,5,Independente Tucuruí,9,4,5,0,4,1,6,8,meio
+2023,Primeira fase,5,São Francisco-PA,10,3,5,1,0,4,3,6,meio
+2023,Primeira fase,5,Tapajós,11,3,5,1,0,4,6,12,meio
+2023,Primeira fase,5,Itupiranga,12,2,5,0,2,3,4,8,meio
+2023,Primeira fase,6,Remo,1,18,6,6,0,0,14,5,meio
+2023,Primeira fase,6,Águia,2,13,6,4,1,1,12,6,meio
+2023,Primeira fase,6,Paysandu,3,13,6,4,1,1,12,7,meio
+2023,Primeira fase,6,Cametá,4,11,6,3,2,1,9,7,meio
+2023,Primeira fase,6,Caeté,5,7,6,2,1,3,6,8,meio
+2023,Primeira fase,6,São Francisco-PA,6,6,6,2,0,4,5,7,meio
+2023,Primeira fase,6,Castanhal,7,6,6,1,3,2,6,7,meio
+2023,Primeira fase,6,Bragantino-PA,8,6,6,1,3,2,6,8,meio
+2023,Primeira fase,6,Tuna Luso,9,5,6,1,2,3,8,10,meio
+2023,Primeira fase,6,Itupiranga,10,5,6,1,2,3,6,9,meio
+2023,Primeira fase,6,Independente Tucuruí,11,5,6,0,5,1,9,11,meio
+2023,Primeira fase,6,Tapajós,12,3,6,1,0,5,6,14,meio
+2023,Primeira fase,7,Remo,1,21,7,7,0,0,17,7,meio
+2023,Primeira fase,7,Paysandu,2,16,7,5,1,1,14,8,meio
+2023,Primeira fase,7,Águia,3,14,7,4,2,1,13,7,meio
+2023,Primeira fase,7,Cametá,4,14,7,4,2,1,11,7,meio
+2023,Primeira fase,7,São Francisco-PA,5,9,7,3,0,4,6,7,meio
+2023,Primeira fase,7,Caeté,6,7,7,2,1,4,6,10,meio
+2023,Primeira fase,7,Bragantino-PA,7,7,7,1,4,2,7,9,meio
+2023,Primeira fase,7,Castanhal,8,6,7,1,3,3,8,10,meio
+2023,Primeira fase,7,Itupiranga,9,6,7,1,3,3,7,10,meio
+2023,Primeira fase,7,Tuna Luso,10,5,7,1,2,4,9,12,meio
+2023,Primeira fase,7,Independente Tucuruí,11,5,7,0,5,2,9,12,meio
+2023,Primeira fase,7,Tapajós,12,4,7,1,1,5,7,15,meio
+2023,Primeira fase,8,Remo,1,21,8,7,0,1,17,8,meio
+2023,Primeira fase,8,Paysandu,2,19,8,6,1,1,15,8,meio
+2023,Primeira fase,8,Águia,3,15,8,4,3,1,13,7,meio
+2023,Primeira fase,8,Cametá,4,14,8,4,2,2,12,9,meio
+2023,Primeira fase,8,São Francisco-PA,5,12,8,4,0,4,8,8,meio
+2023,Primeira fase,8,Castanhal,6,9,8,2,3,3,10,10,meio
+2023,Primeira fase,8,Tuna Luso,7,8,8,2,2,4,11,13,meio
+2023,Primeira fase,8,Caeté,8,7,8,2,1,5,6,12,meio
+2023,Primeira fase,8,Tapajós,9,7,8,2,1,5,8,15,meio
+2023,Primeira fase,8,Bragantino-PA,10,7,8,1,4,3,7,10,meio
+2023,Primeira fase,8,Itupiranga,11,6,8,1,3,4,8,12,meio
+2023,Primeira fase,8,Independente Tucuruí,12,6,8,0,6,2,9,12,meio
+2024,Primeira fase,1,Remo,1,3,1,1,0,0,5,0,meio
+2024,Primeira fase,1,Caeté,2,3,1,1,0,0,1,0,meio
+2024,Primeira fase,1,Paysandu,3,3,1,1,0,0,1,0,meio
+2024,Primeira fase,1,Cametá,4,1,1,0,1,0,2,2,meio
+2024,Primeira fase,1,Castanhal,5,1,1,0,1,0,2,2,meio
+2024,Primeira fase,1,Bragantino-PA,6,1,1,0,1,0,0,0,meio
+2024,Primeira fase,1,Tapajós,7,1,1,0,1,0,0,0,meio
+2024,Primeira fase,1,Tuna Luso,8,1,1,0,1,0,0,0,meio
+2024,Primeira fase,1,Águia,9,1,1,0,1,0,0,0,meio
+2024,Primeira fase,1,Santa Rosa,10,0,1,0,0,1,0,1,meio
+2024,Primeira fase,1,São Francisco-PA,11,0,1,0,0,1,0,1,meio
+2024,Primeira fase,1,Canaã FC,12,0,1,0,0,1,0,5,meio
+2024,Primeira fase,2,Remo,1,6,2,2,0,0,6,0,meio
+2024,Primeira fase,2,Paysandu,2,6,2,2,0,0,2,0,meio
+2024,Primeira fase,2,Caeté,3,3,2,1,0,1,1,1,meio
+2024,Primeira fase,2,São Francisco-PA,4,3,2,1,0,1,1,1,meio
+2024,Primeira fase,2,Cametá,5,2,2,0,2,0,3,3,meio
+2024,Primeira fase,2,Bragantino-PA,6,2,2,0,2,0,2,2,meio
+2024,Primeira fase,2,Tuna Luso,7,2,2,0,2,0,2,2,meio
+2024,Primeira fase,2,Tapajós,8,2,2,0,2,0,1,1,meio
+2024,Primeira fase,2,Águia,9,2,2,0,2,0,1,1,meio
+2024,Primeira fase,2,Castanhal,10,1,2,0,1,1,2,3,meio
+2024,Primeira fase,2,Canaã FC,11,1,2,0,1,1,1,6,meio
+2024,Primeira fase,2,Santa Rosa,12,0,2,0,0,2,0,2,meio
+2024,Primeira fase,3,Remo,1,9,3,3,0,0,9,1,meio
+2024,Primeira fase,3,Paysandu,2,9,3,3,0,0,5,0,meio
+2024,Primeira fase,3,Tuna Luso,3,5,3,1,2,0,5,2,meio
+2024,Primeira fase,3,Bragantino-PA,4,5,3,1,2,0,4,3,meio
+2024,Primeira fase,3,Caeté,5,4,3,1,1,1,2,2,meio
+2024,Primeira fase,3,São Francisco-PA,6,3,3,1,0,2,2,3,meio
+2024,Primeira fase,3,Santa Rosa,7,3,3,1,0,2,1,2,meio
+2024,Primeira fase,3,Tapajós,8,2,3,0,2,1,2,4,meio
+2024,Primeira fase,3,Cametá,9,2,3,0,2,1,3,6,meio
+2024,Primeira fase,3,Águia,10,2,3,0,2,1,1,4,meio
+2024,Primeira fase,3,Canaã FC,11,2,3,0,2,1,2,7,meio
+2024,Primeira fase,3,Castanhal,12,1,3,0,1,2,2,4,meio
+2024,Primeira fase,4,Paysandu,1,12,4,4,0,0,7,1,meio
+2024,Primeira fase,4,Remo,2,9,4,3,0,1,11,4,meio
+2024,Primeira fase,4,Tuna Luso,3,8,4,2,2,0,8,4,meio
+2024,Primeira fase,4,Caeté,4,7,4,2,1,1,5,4,meio
+2024,Primeira fase,4,Bragantino-PA,5,5,4,1,2,1,5,5,meio
+2024,Primeira fase,4,Cametá,6,5,4,1,2,1,5,6,meio
+2024,Primeira fase,4,Águia,7,5,4,1,2,1,2,4,meio
+2024,Primeira fase,4,Santa Rosa,8,4,4,1,1,2,1,2,meio
+2024,Primeira fase,4,São Francisco-PA,9,3,4,1,0,3,2,4,meio
+2024,Primeira fase,4,Canaã FC,10,3,4,0,3,1,2,7,meio
+2024,Primeira fase,4,Tapajós,11,2,4,0,2,2,2,6,meio
+2024,Primeira fase,4,Castanhal,12,1,4,0,1,3,4,7,meio
+2024,Primeira fase,5,Paysandu,1,13,5,4,1,0,7,1,meio
+2024,Primeira fase,5,Remo,2,10,5,3,1,1,11,4,meio
+2024,Primeira fase,5,Tuna Luso,3,9,5,2,3,0,10,6,meio
+2024,Primeira fase,5,Caeté,4,8,5,2,2,1,6,5,meio
+2024,Primeira fase,5,Bragantino-PA,5,6,5,1,3,1,6,6,meio
+2024,Primeira fase,5,Cametá,6,6,5,1,3,1,6,7,meio
+2024,Primeira fase,5,Águia,7,6,5,1,3,1,3,5,meio
+2024,Primeira fase,5,Santa Rosa,8,5,5,1,2,2,2,3,meio
+2024,Primeira fase,5,Tapajós,9,5,5,1,2,2,4,7,meio
+2024,Primeira fase,5,São Francisco-PA,10,4,5,1,1,3,3,5,meio
+2024,Primeira fase,5,Canaã FC,11,3,5,0,3,2,3,9,meio
+2024,Primeira fase,5,Castanhal,12,2,5,0,2,3,6,9,meio
+2024,Primeira fase,6,Paysandu,1,16,6,5,1,0,8,1,meio
+2024,Primeira fase,6,Tuna Luso,2,12,6,3,3,0,11,6,meio
+2024,Primeira fase,6,Remo,3,11,6,3,2,1,12,5,meio
+2024,Primeira fase,6,Águia,4,9,6,2,3,1,4,5,meio
+2024,Primeira fase,6,Caeté,5,8,6,2,2,2,6,6,meio
+2024,Primeira fase,6,Santa Rosa,6,8,6,2,2,2,3,3,meio
+2024,Primeira fase,6,Bragantino-PA,7,6,6,1,3,2,6,7,meio
+2024,Primeira fase,6,Cametá,8,6,6,1,3,2,6,8,meio
+2024,Primeira fase,6,Castanhal,9,5,6,1,2,3,8,9,meio
+2024,Primeira fase,6,São Francisco-PA,10,5,6,1,2,3,4,6,meio
+2024,Primeira fase,6,Tapajós,11,5,6,1,2,3,4,9,meio
+2024,Primeira fase,6,Canaã FC,12,3,6,0,3,3,3,10,meio
+2024,Primeira fase,7,Paysandu,1,17,7,5,2,0,9,2,meio
+2024,Primeira fase,7,Tuna Luso,2,15,7,4,3,0,15,6,meio
+2024,Primeira fase,7,Remo,3,14,7,4,2,1,14,5,meio
+2024,Primeira fase,7,Caeté,4,11,7,3,2,2,8,7,meio
+2024,Primeira fase,7,Cametá,5,9,7,2,3,2,7,8,meio
+2024,Primeira fase,7,Águia,6,9,7,2,3,2,4,7,meio
+2024,Primeira fase,7,Santa Rosa,7,8,7,2,2,3,3,7,meio
+2024,Primeira fase,7,Castanhal,8,6,7,1,3,3,8,9,meio
+2024,Primeira fase,7,Bragantino-PA,9,6,7,1,3,3,6,8,meio
+2024,Primeira fase,7,São Francisco-PA,10,6,7,1,3,3,4,6,meio
+2024,Primeira fase,7,Tapajós,11,5,7,1,2,4,5,11,meio
+2024,Primeira fase,7,Canaã FC,12,4,7,0,4,3,4,11,meio
+2024,Primeira fase,8,Paysandu,1,20,8,6,2,0,12,2,meio
+2024,Primeira fase,8,Tuna Luso,2,16,8,4,4,0,17,8,meio
+2024,Primeira fase,8,Remo,3,14,8,4,2,2,14,6,meio
+2024,Primeira fase,8,Caeté,4,12,8,3,3,2,10,9,meio
+2024,Primeira fase,8,Águia,5,12,8,3,3,2,5,7,meio
+2024,Primeira fase,8,Santa Rosa,6,11,8,3,2,3,4,7,meio
+2024,Primeira fase,8,São Francisco-PA,7,9,8,2,3,3,6,6,meio
+2024,Primeira fase,8,Bragantino-PA,8,9,8,2,3,3,7,8,meio
+2024,Primeira fase,8,Cametá,9,9,8,2,3,3,7,9,meio
+2024,Primeira fase,8,Castanhal,10,6,8,1,3,4,8,12,meio
+2024,Primeira fase,8,Tapajós,11,5,8,1,2,5,5,12,meio
+2024,Primeira fase,8,Canaã FC,12,4,8,0,4,4,4,13,meio
+2026,Primeira fase,1,São Francisco-PA,1,3,1,1,0,0,3,1,meio
+2026,Primeira fase,1,Paysandu,2,3,1,1,0,0,2,0,meio
+2026,Primeira fase,1,Águia,3,3,1,1,0,0,2,0,meio
+2026,Primeira fase,1,Remo,4,3,1,1,0,0,2,1,meio
+2026,Primeira fase,1,Amazônia Independente,5,3,1,1,0,0,1,0,meio
+2026,Primeira fase,1,Cametá,6,1,1,0,1,0,0,0,meio
+2026,Primeira fase,1,Castanhal,7,1,1,0,1,0,0,0,meio
+2026,Primeira fase,1,Bragantino-PA,8,0,1,0,0,1,1,2,meio
+2026,Primeira fase,1,Tuna Luso,9,0,1,0,0,1,0,1,meio
+2026,Primeira fase,1,Capitão Poço,10,0,1,0,0,1,1,3,meio
+2026,Primeira fase,1,Santa Rosa,11,0,1,0,0,1,0,2,meio
+2026,Primeira fase,1,São Raimundo-PA,12,0,1,0,0,1,0,2,meio
+2026,Primeira fase,2,Águia,1,6,2,2,0,0,4,0,meio
+2026,Primeira fase,2,Paysandu,2,6,2,2,0,0,3,0,meio
+2026,Primeira fase,2,São Francisco-PA,3,4,2,1,1,0,3,1,meio
+2026,Primeira fase,2,Amazônia Independente,4,4,2,1,1,0,3,2,meio
+2026,Primeira fase,2,Remo,5,4,2,1,1,0,2,1,meio
+2026,Primeira fase,2,Castanhal,6,4,2,1,1,0,1,0,meio
+2026,Primeira fase,2,Cametá,7,2,2,0,2,0,1,1,meio
+2026,Primeira fase,2,Bragantino-PA,8,1,2,0,1,1,2,3,meio
+2026,Primeira fase,2,São Raimundo-PA,9,1,2,0,1,1,2,4,meio
+2026,Primeira fase,2,Capitão Poço,10,0,2,0,0,2,1,4,meio
+2026,Primeira fase,2,Santa Rosa,11,0,2,0,0,2,0,3,meio
+2026,Primeira fase,2,Tuna Luso,12,0,2,0,0,2,0,3,meio
+2026,Primeira fase,3,Remo,1,7,3,2,1,0,5,1,meio
+2026,Primeira fase,3,Castanhal,2,7,3,2,1,0,2,0,meio
+2026,Primeira fase,3,Paysandu,3,6,3,2,0,1,3,1,meio
+2026,Primeira fase,3,Águia,4,6,3,2,0,1,4,3,meio
+2026,Primeira fase,3,Cametá,5,5,3,1,2,0,4,2,meio
+2026,Primeira fase,3,São Francisco-PA,6,4,3,1,1,1,3,2,meio
+2026,Primeira fase,3,Amazônia Independente,7,4,3,1,1,1,4,5,meio
+2026,Primeira fase,3,Capitão Poço,8,3,3,1,0,2,3,5,meio
+2026,Primeira fase,3,Santa Rosa,9,3,3,1,0,2,1,3,meio
+2026,Primeira fase,3,Tuna Luso,10,3,3,1,0,2,1,3,meio
+2026,Primeira fase,3,Bragantino-PA,11,1,3,0,1,2,3,5,meio
+2026,Primeira fase,3,São Raimundo-PA,12,1,3,0,1,2,2,5,meio
+2026,Primeira fase,4,Remo,1,8,4,2,2,0,6,2,meio
+2026,Primeira fase,4,Cametá,2,8,4,2,2,0,6,3,meio
+2026,Primeira fase,4,Paysandu,3,7,4,2,1,1,4,2,meio
+2026,Primeira fase,4,Castanhal,4,7,4,2,1,1,2,1,meio
+2026,Primeira fase,4,Capitão Poço,5,6,4,2,0,2,6,5,meio
+2026,Primeira fase,4,Águia,6,6,4,2,0,2,6,6,meio
+2026,Primeira fase,4,Santa Rosa,7,6,4,2,0,2,2,3,meio
+2026,Primeira fase,4,Tuna Luso,8,6,4,2,0,2,2,3,meio
+2026,Primeira fase,4,São Francisco-PA,9,4,4,1,1,2,4,4,meio
+2026,Primeira fase,4,São Raimundo-PA,10,4,4,1,1,2,5,7,meio
+2026,Primeira fase,4,Amazônia Independente,11,4,4,1,1,2,4,8,meio
+2026,Primeira fase,4,Bragantino-PA,12,1,4,0,1,3,3,6,meio
+2026,Primeira fase,5,Cametá,1,11,5,3,2,0,8,3,meio
+2026,Primeira fase,5,Tuna Luso,2,9,5,3,0,2,3,3,meio
+2026,Primeira fase,5,Remo,3,9,5,2,3,0,8,4,meio
+2026,Primeira fase,5,Castanhal,4,8,5,2,2,1,4,3,meio
+2026,Primeira fase,5,Capitão Poço,5,7,5,2,1,2,7,6,meio
+2026,Primeira fase,5,Águia,6,7,5,2,1,2,7,7,meio
+2026,Primeira fase,5,Paysandu,7,7,5,2,1,2,4,4,meio
+2026,Primeira fase,5,Santa Rosa,8,7,5,2,1,2,4,5,meio
+2026,Primeira fase,5,São Raimundo-PA,9,5,5,1,2,2,6,8,meio
+2026,Primeira fase,5,Amazônia Independente,10,5,5,1,2,2,6,10,meio
+2026,Primeira fase,5,São Francisco-PA,11,4,5,1,1,3,4,5,meio
+2026,Primeira fase,5,Bragantino-PA,12,2,5,0,2,3,4,7,meio
+2026,Primeira fase,6,Cametá,1,11,6,3,2,1,8,4,meio
+2026,Primeira fase,6,Capitão Poço,2,10,6,3,1,2,9,6,meio
+2026,Primeira fase,6,Paysandu,3,10,6,3,1,2,6,4,meio
+2026,Primeira fase,6,Águia,4,10,6,3,1,2,8,7,meio
+2026,Primeira fase,6,Remo,5,10,6,2,4,0,9,5,meio
+2026,Primeira fase,6,Tuna Luso,6,9,6,3,0,3,3,5,meio
+2026,Primeira fase,6,Castanhal,7,8,6,2,2,2,4,5,meio
+2026,Primeira fase,6,Santa Rosa,8,7,6,2,1,3,4,7,meio
+2026,Primeira fase,6,São Raimundo-PA,9,6,6,1,3,2,6,8,meio
+2026,Primeira fase,6,Amazônia Independente,10,6,6,1,3,2,7,11,meio
+2026,Primeira fase,6,Bragantino-PA,11,5,6,1,2,3,6,7,meio
+2026,Primeira fase,6,São Francisco-PA,12,5,6,1,2,3,4,5,meio

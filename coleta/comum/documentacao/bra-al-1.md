@@ -9,7 +9,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Clubes:** 52; **artilheiros:** 87 temporadas com artilheiro (97 linhas, com empates).
 - **Classificação final:** 48 temporadas; **rodada a rodada:** 19 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1129 linhas.
-- **No banco (`db/futebol.db`):** não.
+- **No banco (`db/futebol.db`):** sim (105 edições, 4029 jogos).
 - **Observação da competição:** 1ª divisão de Alagoas, de 1918 a 2026 (1918-1926: os campeonatos da Liga, reconhecidos pela CBF em 2026). Não houve campeonato em 1931, 1932, 1934 e 1943. 1953 teve título dividido (ASA e Ferroviário). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
 ## 2. Fontes e regras

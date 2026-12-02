@@ -125,6 +125,14 @@
    "bra-copa-do-brasil"
   ]
  },
+ "114721": {
+  "clube": "Carajás",
+  "uf": "PA",
+  "cidade": "Parapuebas",
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
  "115301": {
   "clube": "Real Brasília",
   "uf": "DF",
@@ -1787,6 +1795,22 @@
    "bra-rs-1"
   ]
  },
+ "244280": {
+  "clube": "Caeté",
+  "uf": "PA",
+  "cidade": "Bragança",
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "244652": {
+  "clube": "Capitão Poço",
+  "uf": "PA",
+  "cidade": "Capitão Poço",
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
  "24466": {
   "clube": "Paulistano-SP",
   "uf": "SP",
@@ -1863,6 +1887,14 @@
   "cidade": "Espigão do Oeste",
   "competicoes": [
    "bra-copa-do-brasil"
+  ]
+ },
+ "246193": {
+  "clube": "Itupiranga",
+  "uf": "PA",
+  "cidade": "Itupiranga",
+  "competicoes": [
+   "bra-pa-1"
   ]
  },
  "24836": {
@@ -1981,6 +2013,14 @@
    "bra-copa-do-brasil",
    "bra-sp-1",
    "bra-sp-2"
+  ]
+ },
+ "254576": {
+  "clube": "Canaã FC",
+  "uf": "PA",
+  "cidade": "Canaã do Carajás",
+  "competicoes": [
+   "bra-pa-1"
   ]
  },
  "255062": {
@@ -2191,6 +2231,14 @@
   "cidade": "Três Rios",
   "competicoes": [
    "bra-rj-1"
+  ]
+ },
+ "265231": {
+  "clube": "Amazônia Independente",
+  "uf": "PA",
+  "cidade": "Santarém",
+  "competicoes": [
+   "bra-pa-1"
   ]
  },
  "26607": {
@@ -2506,7 +2554,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pa-1"
   ]
  },
  "3088": {
@@ -2624,7 +2673,8 @@
   "cidade": "Ananindeua",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pa-1"
   ]
  },
  "310788": {
@@ -2929,7 +2979,8 @@
   "cidade": "Bragança",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pa-1"
   ]
  },
  "3157": {
@@ -3096,7 +3147,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pa-1"
   ]
  },
  "3180": {
@@ -3907,7 +3959,8 @@
   "cidade": "Tucuruí",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pa-1"
   ]
  },
  "3291": {
@@ -4094,7 +4147,8 @@
   "uf": "PA",
   "cidade": "Santa Izabel do Pará",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-pa-1"
   ]
  },
  "3311": {
@@ -4693,6 +4747,14 @@
    "bra-sp-2"
   ]
  },
+ "3389": {
+  "clube": "Pedreira-PA",
+  "uf": "PA",
+  "cidade": "Mosqueiro, Belém",
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
  "3390": {
   "clube": "Pelotas",
   "uf": "RS",
@@ -4742,6 +4804,14 @@
    "bra-serie-c",
    "bra-serie-d",
    "bra-copa-do-brasil"
+  ]
+ },
+ "3396": {
+  "clube": "Pinheirense",
+  "uf": "PA",
+  "cidade": "Icoaraci, Belém",
+  "competicoes": [
+   "bra-pa-1"
   ]
  },
  "3397": {
@@ -4889,7 +4959,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pa-1"
   ]
  },
  "3425": {
@@ -5054,7 +5125,8 @@
   "uf": "PA",
   "cidade": "Icoaraci, Belém",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-pa-1"
   ]
  },
  "3452": {
@@ -5202,7 +5274,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pa-1"
   ]
  },
  "3471": {
@@ -5290,6 +5363,14 @@
    "bra-mg-1"
   ]
  },
+ "3484": {
+  "clube": "Sport Belém",
+  "uf": "PA",
+  "cidade": "Belém",
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
  "3485": {
   "clube": "Sul América",
   "uf": "AM",
@@ -5329,7 +5410,8 @@
   "uf": "PA",
   "cidade": "Belém",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-pa-1"
   ]
  },
  "3492": {
@@ -5422,7 +5504,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pa-1"
   ]
  },
  "3502": {
@@ -5596,7 +5679,8 @@
   "uf": "PA",
   "cidade": "Abaetetuba",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-pa-1"
   ]
  },
  "3527": {
@@ -5643,6 +5727,14 @@
    "bra-serie-c",
    "bra-copa-do-brasil",
    "bra-go-1"
+  ]
+ },
+ "3533": {
+  "clube": "Vila Rica",
+  "uf": "PA",
+  "cidade": "Belém",
+  "competicoes": [
+   "bra-pa-1"
   ]
  },
  "3534": {
@@ -5928,7 +6020,8 @@
   "cidade": "Cametá",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pa-1"
   ]
  },
  "41148": {
@@ -6373,7 +6466,8 @@
   "uf": "PA",
   "cidade": "Parauapebas",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pa-1"
   ]
  },
  "57516": {
@@ -6389,7 +6483,8 @@
   "uf": "PA",
   "cidade": "Abaetetuba",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-pa-1"
   ]
  },
  "58407": {
@@ -6439,7 +6534,16 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pa-1"
+  ]
+ },
+ "59725": {
+  "clube": "Gavião Kyikatejê",
+  "uf": "PA",
+  "cidade": "Marabá",
+  "competicoes": [
+   "bra-pa-1"
   ]
  },
  "59875": {
@@ -6764,6 +6868,14 @@
    "bra-sp-2"
   ]
  },
+ "75625": {
+  "clube": "Santa Cruz-PA",
+  "uf": "PA",
+  "cidade": "Salinópolis",
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
  "76050": {
   "clube": "Dínamo EC-AL",
   "uf": "AL",
@@ -6804,7 +6916,8 @@
   "cidade": "Paragominas",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pa-1"
   ]
  },
  "77582": {
@@ -7272,7 +7385,8 @@
   "cidade": "Belém",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pa-1"
   ]
  },
  "89206": {
@@ -7422,6 +7536,14 @@
   "competicoes": [
    "bra-serie-d",
    "bra-copa-do-brasil"
+  ]
+ },
+ "94759": {
+  "clube": "Tapajós",
+  "uf": "PA",
+  "cidade": "Santarém",
+  "competicoes": [
+   "bra-pa-1"
   ]
  },
  "95089": {
@@ -9416,6 +9538,286 @@
   "cidade": "Ourinhos",
   "competicoes": [
    "bra-sp-2"
+  ]
+ },
+ "rs-pa1-abaetetubense": {
+  "clube": "Abaetetubense",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-alianca": {
+  "clube": "Aliança-PA",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-altamira": {
+  "clube": "Altamira",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-armazenador": {
+  "clube": "Armazenador",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-atletico-maraba": {
+  "clube": "Atlético Marabá",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-auto-club": {
+  "clube": "Auto Club",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-belem-fbc": {
+  "clube": "Belém FBC",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-belem-sport": {
+  "clube": "Belém Sport",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-brasil": {
+  "clube": "Brasil-PA",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-combatentes": {
+  "clube": "Combatentes",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-comercial": {
+  "clube": "Comercial-PA",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-elo": {
+  "clube": "Elo",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-fenix": {
+  "clube": "Fênix-PA",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-guarany": {
+  "clube": "Guarany-PA",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-internacional": {
+  "clube": "Internacional-PA",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-julio-cesar": {
+  "clube": "Júlio César",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-liberato-de-castro": {
+  "clube": "Liberato de Castro",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-luso-brasileiro": {
+  "clube": "Luso Brasileiro",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-marco": {
+  "clube": "Marco",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-marituba": {
+  "clube": "Marituba",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-nacional": {
+  "clube": "Nacional-PA",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-nacional-club": {
+  "clube": "Nacional Club-PA",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-norte-club": {
+  "clube": "Norte Club",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-panther": {
+  "clube": "Panther",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-para-club": {
+  "clube": "Pará Club",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-recreativa": {
+  "clube": "Recreativa",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-sacramenta": {
+  "clube": "Sacramenta",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-santarem": {
+  "clube": "Santarém",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-sport-club-do-para": {
+  "clube": "Sport Club do Pará",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-sporting": {
+  "clube": "Sporting-PA",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-transviario": {
+  "clube": "Transviário",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-uniao-sportiva": {
+  "clube": "União Sportiva",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-vila-nova": {
+  "clube": "Vila Nova-PA",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-yamada": {
+  "clube": "Yamada",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-ypiranga": {
+  "clube": "Ypiranga-PA",
+  "uf": "PA",
+  "cidade": null,
+  "competicoes": [
+   "bra-pa-1"
   ]
  },
  "rs-paduano": {

@@ -1,0 +1,3582 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+1914-0001,Remo,Rubilar,,,normal,RSSSF
+1914-0001,Remo,Bayma/OG,,,normal,RSSSF
+1914-0001,Paysandu,Matthews,,,normal,RSSSF
+1914-0005,Remo,Rubilar,,,normal,RSSSF
+1914-0005,Remo,Rubilar,,,normal,RSSSF
+1914-0005,Remo,Rubilar,,,normal,RSSSF
+1914-0005,Remo,Chermont,,,normal,RSSSF
+1914-0005,Remo,Antonico,,,normal,RSSSF
+1914-0017,Paysandu,Hugo Leão,,,normal,RSSSF
+1914-0017,Paysandu,Hugo Leão,,,normal,RSSSF
+1914-0017,Paysandu,Guimarães,,,normal,RSSSF
+1914-0017,Paysandu,Oliveira,,,normal,RSSSF
+1914-0017,Guarany-PA,??,,,normal,RSSSF
+1914-0024,Paysandu,Hugo Leão,,,normal,RSSSF
+1914-0024,Remo,Antonico,,,normal,RSSSF
+1914-0024,Remo,Antonico,,,normal,RSSSF
+1914-0024,Remo,Antonico,,,normal,RSSSF
+1924-0002,Remo,Convencido,,,normal,RSSSF
+1924-0002,Remo,Pequenino,,,normal,RSSSF
+1924-0002,União Sportiva,Marituba,,,normal,RSSSF
+1924-0005,Remo,Pequenino,,,normal,RSSSF
+1952-0004,Remo,Jaime,,,normal,RSSSF
+1952-0021,Remo,Hermínio,,,normal,RSSSF
+1952-0021,Remo,Marido,,,normal,RSSSF
+1952-0021,Remo,Jambo,,,penalti,RSSSF
+1976-0064,Paysandu,Roberto Bacuri,66,,normal,RSSSF
+1979-0065,Remo,Luís Augusto,65,,normal,RSSSF
+1979-0065,Remo,Bira,75,,normal,RSSSF
+1979-0065,Paysandu,Lupercínio,49,,normal,RSSSF
+1980-0071,Paysandu,Marcos,14,,normal,RSSSF
+1980-0071,Paysandu,Lupercínio,63,,normal,RSSSF
+1983-0066,Remo,unknown date,,,normal,RSSSF
+1988-0084,Remo,Nov,3,,normal,RSSSF
+1988-0086,Remo,Nov,17,,normal,RSSSF
+1993-0061,Remo,unknown date,,,normal,RSSSF
+1999-0001,Remo,Mael,14,,normal,RSSSF
+1999-0001,Remo,Mael,79,,normal,RSSSF
+1999-0001,Remo,Mael,88,,normal,RSSSF
+1999-0001,Remo,William,64,,normal,RSSSF
+1999-0001,Remo,Ednílson,68,,normal,RSSSF
+1999-0001,Remo,Ednílson,90,,normal,RSSSF
+1999-0001,Remo,Marcelo Lemos,82,,normal,RSSSF
+1999-0003,Tuna Luso,Welber,41,,normal,RSSSF
+1999-0003,Tuna Luso,Welber,88,,normal,RSSSF
+1999-0007,Sport Belém,Aílton,33,,normal,RSSSF
+1999-0007,Sport Belém,Clayton,45,,normal,RSSSF
+1999-0007,Sport Belém,Rato,72,,normal,RSSSF
+1999-0007,Sport Belém,Paulo Paiva,84,,normal,RSSSF
+1999-0007,Ananindeua,Edgar,61,,penalti,RSSSF
+1999-0007,Ananindeua,Júlio César,90,,normal,RSSSF
+1999-0008,Tuna Luso,Fernando César,26,,normal,RSSSF
+1999-0008,Tuna Luso,Murilo,34,,normal,RSSSF
+1999-0008,Vênus-PA,Marcelo Moraes,87,,normal,RSSSF
+1999-0009,Bragantino-PA,Jefferson,60,,normal,RSSSF
+1999-0009,Bragantino-PA,Marcelo Caeté,73,,normal,RSSSF
+1999-0010,Castanhal,Luís Carlos Apeú,10,,normal,RSSSF
+1999-0010,Castanhal,Tetê,15,,penalti,RSSSF
+1999-0011,São Raimundo-PA,Emílson,21,,normal,RSSSF
+1999-0011,São Raimundo-PA,Paulo Rangel,,,normal,RSSSF
+1999-0011,Remo,Ânderson,27,,normal,RSSSF
+1999-0011,Remo,Luís Carlos,46,,normal,RSSSF
+1999-0011,Remo,Mael,64,,normal,RSSSF
+1999-0012,São Francisco-PA,Naldinho,36,,normal,RSSSF
+1999-0012,Paysandu,Paulinho Santarém,87,,penalti,RSSSF
+1999-0013,Tuna Luso,Murilo,8,,normal,RSSSF
+1999-0013,Tuna Luso,Murilo,37,,normal,RSSSF
+1999-0013,Tuna Luso,Edicléber,14,,normal,RSSSF
+1999-0013,Santa Rosa,Bilon,19,,normal,RSSSF
+1999-0014,Bragantino-PA,Édson Maués,51,,normal,RSSSF
+1999-0014,Sport Belém,Aílton Paiva,18,,normal,RSSSF
+1999-0014,Sport Belém,Rato,32,,normal,RSSSF
+1999-0014,Sport Belém,Rato,38,,normal,RSSSF
+1999-0014,Sport Belém,Paulo Paiva,82,,normal,RSSSF
+1999-0015,São Raimundo-PA,Emílson,4,,normal,RSSSF
+1999-0016,São Francisco-PA,Clodoaldo,3,,normal,RSSSF
+1999-0016,São Francisco-PA,Ageu Sabiá,58,,normal,RSSSF
+1999-0016,São Francisco-PA,Ageu Sabiá,73,,normal,RSSSF
+1999-0016,Vênus-PA,Marcelo Moraes,63,,normal,RSSSF
+1999-0017,Castanhal,Siqueirinha,10,,normal,RSSSF
+1999-0017,Castanhal,Luis Carlos Apeú,,,normal,RSSSF
+1999-0017,Castanhal,Teté,68,,penalti,RSSSF
+1999-0017,Paysandu,Marcelo Capanema,9,,normal,RSSSF
+1999-0017,Paysandu,Jóbson,20,,normal,RSSSF
+1999-0017,Paysandu,Belterra,,,normal,RSSSF
+1999-0017,Paysandu,Paulinho Santarém,68,,penalti,RSSSF
+1999-0018,Sport Belém,Arley,13,,normal,RSSSF
+1999-0019,Ananindeua,Everaldo,61,,normal,RSSSF
+1999-0019,Santa Rosa,Fredson,52,,normal,RSSSF
+1999-0019,Santa Rosa,Carioca,85,,normal,RSSSF
+1999-0021,Castanhal,Marcelo Soares,55,,contra,RSSSF
+1999-0022,Tuna Luso,Murilo,27,,normal,RSSSF
+1999-0022,Paysandu,Marcelo Capanema,29,,normal,RSSSF
+1999-0022,Paysandu,Guga,73,,normal,RSSSF
+1999-0023,Vênus-PA,Charles,44,,normal,RSSSF
+1999-0023,Remo,Pachequinho,35,,normal,RSSSF
+1999-0024,Remo,Ednílson,40,,normal,RSSSF
+1999-0024,Remo,Pachequinho,57,,normal,RSSSF
+1999-0024,Remo,Willian,69,,normal,RSSSF
+1999-0027,São Francisco-PA,Luís Otávio,90,,normal,RSSSF
+1999-0027,Santa Rosa,Júnior,21,,normal,RSSSF
+1999-0027,Santa Rosa,Fredson,37,,penalti,RSSSF
+1999-0028,São Raimundo-PA,Badu,71,,normal,RSSSF
+1999-0028,Tuna Luso,Joacy,38,,normal,RSSSF
+1999-0029,Paysandu,Abimael,16,,normal,RSSSF
+1999-0029,Paysandu,Guga,69,,penalti,RSSSF
+1999-0029,Paysandu,Marcelo Capanema,,,normal,RSSSF
+1999-0030,Tuna Luso,Jaime,8,,normal,RSSSF
+1999-0030,Tuna Luso,Jaime,60,,normal,RSSSF
+1999-0030,Tuna Luso,Luciano Viana,34,,normal,RSSSF
+1999-0030,Tuna Luso,Luciano Viana,72,,normal,RSSSF
+1999-0032,São Raimundo-PA,Zé Filho,72,,normal,RSSSF
+1999-0032,São Raimundo-PA,Eri,85,,normal,RSSSF
+1999-0033,Águia,Corujito,70,,normal,RSSSF
+1999-0033,São Francisco-PA,Penenca,57,,normal,RSSSF
+1999-0036,Remo,Almir Conceição,10,,normal,RSSSF
+1999-0036,Águia,Erasmo,9,,normal,RSSSF
+1999-0037,Tuna Luso,Patola,81,,normal,RSSSF
+1999-0038,Remo,Leandro,51,,normal,RSSSF
+1999-0038,Remo,Vander,75,,normal,RSSSF
+1999-0039,São Francisco-PA,Edil,,,normal,RSSSF
+1999-0039,Castanhal,Luis Carlos Apeú,,,normal,RSSSF
+1999-0041,Tuna Luso,Jaime,63,,normal,RSSSF
+1999-0042,Remo,Leonardo,14,,normal,RSSSF
+1999-0042,Remo,Leonardo,88,,normal,RSSSF
+1999-0042,Remo,Ednílson,62,,normal,RSSSF
+1999-0042,Remo,Mael,82,,normal,RSSSF
+1999-0042,Remo,Mael,83,,normal,RSSSF
+1999-0043,Castanhal,Luis Carlos Apeú,28,,normal,RSSSF
+1999-0043,Castanhal,Vartúlio,40,,normal,RSSSF
+1999-0043,Castanhal,Cametá,81,,normal,RSSSF
+1999-0043,Castanhal,Jackson,85,,normal,RSSSF
+1999-0043,Bragantino-PA,Edson Maués,64,,normal,RSSSF
+1999-0044,São Francisco-PA,Edil,61,,normal,RSSSF
+1999-0045,Remo,Borges,9,,normal,RSSSF
+1999-0045,Remo,Luis Carlos,49,,normal,RSSSF
+1999-0045,Remo,Mael,63,,penalti,RSSSF
+1999-0045,Tuna Luso,Patola,,,normal,RSSSF
+1999-0046,Bragantino-PA,Zereto,64,,normal,RSSSF
+1999-0046,Bragantino-PA,Édson Maués,77,,normal,RSSSF
+1999-0046,Bragantino-PA,Édson Maués,80,,normal,RSSSF
+1999-0046,Ananindeua,Edgar,11,,normal,RSSSF
+1999-0046,Ananindeua,Luis Carlos,55,,normal,RSSSF
+1999-0047,Castanhal,Vartúlio,55,,normal,RSSSF
+1999-0049,Tuna Luso,Wélber,23,,normal,RSSSF
+1999-0049,Tuna Luso,Wélber,87,,normal,RSSSF
+1999-0049,Ananindeua,Luis Carlos,12,,normal,RSSSF
+1999-0050,São Francisco-PA,Ageú Sabiá,,,normal,RSSSF
+1999-0050,São Francisco-PA,Ageú Sabiá,,,normal,RSSSF
+1999-0050,São Francisco-PA,Clodoaldo,,,normal,RSSSF
+1999-0050,São Francisco-PA,Rogério Monte Alegre,,,normal,RSSSF
+1999-0050,São Francisco-PA,Gatinho,,,normal,RSSSF
+1999-0050,Bragantino-PA,Marcelo Caeté,,,normal,RSSSF
+1999-0051,Castanhal,Siqueirinha,,,normal,RSSSF
+1999-0051,Remo,Mael,31,,normal,RSSSF
+1999-0053,Águia,Souza,,,normal,RSSSF
+1999-0053,Águia,Erasmo,67,,normal,RSSSF
+1999-0053,Santa Rosa,Carioca,37,,normal,RSSSF
+1999-0054,São Raimundo-PA,Arnaldo Chulapa,63,,normal,RSSSF
+1999-0054,Paysandu,Abimael,42,,normal,RSSSF
+1999-0054,Paysandu,Guga,45,,normal,RSSSF
+1999-0056,Paysandu,Abimael,12,,normal,RSSSF
+1999-0056,Paysandu,Alexandre,22,,normal,RSSSF
+1999-0056,Paysandu,Silva,42,,normal,RSSSF
+1999-0056,Paysandu,Silva,44,,normal,RSSSF
+1999-0056,Vênus-PA,Irituia,1,,normal,RSSSF
+1999-0056,Vênus-PA,Charles,65,,normal,RSSSF
+1999-0057,Águia,Mauro,35,,normal,RSSSF
+1999-0057,Águia,Damião,53,,penalti,RSSSF
+1999-0057,São Raimundo-PA,Serginho,17,,normal,RSSSF
+1999-0057,São Raimundo-PA,Eri,19,,normal,RSSSF
+1999-0058,São Raimundo-PA,Juninho,79,,normal,RSSSF
+1999-0059,Águia,Edvan,62,,penalti,RSSSF
+1999-0059,Vênus-PA,Edinho,31,,normal,RSSSF
+1999-0060,Paysandu,Guga,76,,normal,RSSSF
+1999-0060,Sport Belém,Carlos Walber,8,,normal,RSSSF
+1999-0061,Paysandu,Guga,53,,penalti,RSSSF
+1999-0061,Paysandu,Guga,83,,normal,RSSSF
+1999-0061,Paysandu,Guga,88,,normal,RSSSF
+1999-0061,Santa Rosa,Branco,30,,normal,RSSSF
+1999-0061,Santa Rosa,Emerson Bala,32,,normal,RSSSF
+1999-0062,Sport Belém,Aílton,81,,normal,RSSSF
+1999-0062,Águia,Corujito,34,,normal,RSSSF
+1999-0064,Vênus-PA,Bacabal,85,,normal,RSSSF
+1999-0066,São Raimundo-PA,Oziel,35,,normal,RSSSF
+1999-0066,São Raimundo-PA,Eri,90,,normal,RSSSF
+1999-0067,Vênus-PA,Tocantins,10,,normal,RSSSF
+1999-0067,Remo,Fábio,27,,normal,RSSSF
+1999-0068,São Francisco-PA,Gatinho,,,normal,RSSSF
+1999-0068,Paysandu,Silva,,,normal,RSSSF
+1999-0068,Paysandu,Iranílson,88,,normal,RSSSF
+1999-0069,Águia,Damião,80,,penalti,RSSSF
+1999-0069,Águia,Claudio Gavião,85,,normal,RSSSF
+1999-0069,Castanhal,Luís Carlos Apeú,27,,normal,RSSSF
+1999-0070,Tuna Luso,Murilo,65,,penalti,RSSSF
+1999-0071,São Raimundo-PA,Arnaldo Chulapa,74,,normal,RSSSF
+1999-0071,Tuna Luso,Jaime,81,,normal,RSSSF
+1999-0072,Remo,Mael,26,,normal,RSSSF
+1999-0072,Remo,??p,,,normal,RSSSF
+1999-0072,Remo,Vânder,30,,normal,RSSSF
+1999-0072,Remo,Vânder,67,,normal,RSSSF
+1999-0072,Remo,Pachequinho,62,,normal,RSSSF
+1999-0072,Vênus-PA,Charles,4,,normal,RSSSF
+1999-0072,Vênus-PA,Charles,86,,normal,RSSSF
+1999-0073,Paysandu,Alexandre,18,,normal,RSSSF
+1999-0073,Paysandu,Abimael,40,,normal,RSSSF
+1999-0073,Paysandu,Abimael,61,,normal,RSSSF
+1999-0073,Paysandu,Vagner,48,,normal,RSSSF
+1999-0074,Castanhal,??,,,normal,RSSSF
+1999-0074,Águia,??,,,normal,RSSSF
+1999-0074,Águia,Damião,81,,normal,RSSSF
+1999-0075,São Raimundo-PA,Arnaldo Chulapa,6,,normal,RSSSF
+1999-0075,São Raimundo-PA,Badu,85,,normal,RSSSF
+1999-0076,São Francisco-PA,Luís Otávio,5,,normal,RSSSF
+1999-0076,Paysandu,Zé Augusto,24,,normal,RSSSF
+1999-0077,Castanhal,Almir,44,,normal,RSSSF
+1999-0078,Tuna Luso,Murilo,32,,normal,RSSSF
+1999-0079,São Raimundo-PA,Juninho,44,,penalti,RSSSF
+1999-0079,São Raimundo-PA,Rangel,67,,normal,RSSSF
+1999-0079,Remo,Mael,21,,normal,RSSSF
+1999-0079,Remo,Mael,22,,normal,RSSSF
+1999-0079,Remo,Ednílson,50,,penalti,RSSSF
+1999-0081,Paysandu,Guga,5,,normal,RSSSF
+1999-0081,Paysandu,Zé Augusto,44,,normal,RSSSF
+1999-0081,São Francisco-PA,Edil,20,,normal,RSSSF
+1999-0082,Castanhal,Jurinha,,,normal,RSSSF
+1999-0082,Castanhal,Luís Carlos Apeú,,,normal,RSSSF
+1999-0083,Remo,Mael,3,,normal,RSSSF
+1999-0084,Castanhal,Siqueirinha,64,,normal,RSSSF
+1999-0086,Paysandu,Abimael,26,,normal,RSSSF
+1999-0086,Paysandu,Abimael,84,,normal,RSSSF
+1999-0086,Paysandu,Silva,55,,normal,RSSSF
+1999-0086,Castanhal,Zé Augusto,33,,normal,RSSSF
+1999-0086,Castanhal,Luís Carlos Apeú,42,,normal,RSSSF
+1999-0086,Castanhal,Gilberto,89,,normal,RSSSF
+1999-0087,Remo,Ednílson,54,,penalti,RSSSF
+1999-0087,Remo,Willian,61,,normal,RSSSF
+1999-0087,Tuna Luso,Júnior,16,,normal,RSSSF
+1999-0088,Paysandu,Alexandre,25,,normal,RSSSF
+1999-0088,Paysandu,Guga,42,,penalti,RSSSF
+1999-0089,Remo,Ednilson,10,,penalti,RSSSF
+1999-0089,Remo,?,,,normal,RSSSF
+1999-0089,Castanhal,Jádson,24,,normal,RSSSF
+1999-0089,Castanhal,?,,,normal,RSSSF
+1999-0090,Remo,Mael,64,,normal,RSSSF
+1999-0091,Paysandu,Vágner,89,,normal,RSSSF
+1999-0092,Remo,Ney,88,,normal,RSSSF
+1999-0093,Águia,Eracton,45,3,normal,RSSSF
+1999-0093,Águia,Mauro,63,,normal,RSSSF
+1999-0093,São Raimundo-PA,Cristian,5,,normal,RSSSF
+1999-0093,São Raimundo-PA,Eri,23,,normal,RSSSF
+1999-0095,Remo,Balão,14,,normal,RSSSF
+1999-0095,Remo,Augusto,75,,normal,RSSSF
+1999-0096,Paysandu,Abimael,37,,normal,RSSSF
+1999-0096,Paysandu,Alexandre,44,,normal,RSSSF
+1999-0096,Remo,Borges,60,,penalti,RSSSF
+1999-0097,Remo,Leonardo,40,,normal,RSSSF
+1999-0097,Remo,Belterra,61,,contra,RSSSF
+1999-0097,Paysandu,Vágner,2,,normal,RSSSF
+1999-0098,Remo,Ânderson,59,,normal,RSSSF
+1999-0098,Paysandu,Paulinho Santarém,71,,penalti,RSSSF
+1999-0098,Paysandu,Marcelo Capanema,85,,normal,RSSSF
+1999-0099,Remo,Aílton,47,,normal,RSSSF
+2003-0001,Carajás,Nildo,,,normal,RSSSF
+2003-0001,Carajás,Nildo,,,normal,RSSSF
+2003-0001,Carajás,Luizinho,,,normal,RSSSF
+2003-0001,Carajás,Luizinho,,,normal,RSSSF
+2003-0001,Carajás,Luizinho,,,normal,RSSSF
+2003-0001,Vênus-PA,Cezar Augusto,,,normal,RSSSF
+2003-0001,Vênus-PA,Aílton,,,normal,RSSSF
+2003-0002,Pedreira-PA,Biro,,,normal,RSSSF
+2003-0002,Bragantino-PA,Márcio Roberto,,,normal,RSSSF
+2003-0003,Águia,Marquinhos,,,normal,RSSSF
+2003-0004,São Raimundo-PA,Peruca,,,normal,RSSSF
+2003-0004,Vila Rica,Marcelo Lemos,,,normal,RSSSF
+2003-0004,Vila Rica,Marcelo Lemos,,,normal,RSSSF
+2003-0004,Vila Rica,Marcelo Lemos,,,normal,RSSSF
+2003-0005,Tiradentes-PA,Jubão,,,normal,RSSSF
+2003-0005,Sport Belém,Amauri,,,normal,RSSSF
+2003-0006,Águia,Edil,,,normal,RSSSF
+2003-0006,Vênus-PA,Taco,,,normal,RSSSF
+2003-0007,Sport Belém,Júnior,,,normal,RSSSF
+2003-0007,Sport Belém,Amauri,,,normal,RSSSF
+2003-0007,Sport Belém,Marajó,,,normal,RSSSF
+2003-0007,Sport Belém,Marajó,,,normal,RSSSF
+2003-0007,Pedreira-PA,Branco,,,normal,RSSSF
+2003-0007,Pedreira-PA,Babo,,,normal,RSSSF
+2003-0007,Pedreira-PA,Jackson,,,normal,RSSSF
+2003-0008,Vila Rica,Beto,,,normal,RSSSF
+2003-0008,Carajás,Nildo,,,normal,RSSSF
+2003-0008,Carajás,Marcelinho,,,normal,RSSSF
+2003-0008,Carajás,Marcelinho,,,normal,RSSSF
+2003-0008,Carajás,Soares,,,normal,RSSSF
+2003-0008,Carajás,Soares,,,normal,RSSSF
+2003-0009,Castanhal,Luizinho,,,normal,RSSSF
+2003-0009,Castanhal,Tony,,,normal,RSSSF
+2003-0009,Castanhal,Marcelo Brás,,,normal,RSSSF
+2003-0009,Castanhal,Jurinha,,,normal,RSSSF
+2003-0009,Tiradentes-PA,Leandro,,,normal,RSSSF
+2003-0011,Tiradentes-PA,Bal,,,normal,RSSSF
+2003-0011,Tiradentes-PA,Cadú,,,normal,RSSSF
+2003-0011,Bragantino-PA,Caeté,,,normal,RSSSF
+2003-0011,Bragantino-PA,Marquinho,,,normal,RSSSF
+2003-0012,Sport Belém,Marajó,,,normal,RSSSF
+2003-0012,Sport Belém,Marajó,,,normal,RSSSF
+2003-0012,Sport Belém,Marajó,,,normal,RSSSF
+2003-0012,Sport Belém,Marajó,,,normal,RSSSF
+2003-0013,Carajás,Nildo,,,normal,RSSSF
+2003-0013,Carajás,Marcelinho,,,normal,RSSSF
+2003-0014,Pedreira-PA,Biro,,,normal,RSSSF
+2003-0015,Vênus-PA,Fofão,,,normal,RSSSF
+2003-0015,Vênus-PA,Arley,,,normal,RSSSF
+2003-0015,Vênus-PA,Arley,,,normal,RSSSF
+2003-0015,Castanhal,Tony,,,normal,RSSSF
+2003-0016,Águia,Jorginho,,,normal,RSSSF
+2003-0016,Águia,Hélio,,,normal,RSSSF
+2003-0016,Águia,Caçula,,,normal,RSSSF
+2003-0016,Águia,Marquinhos,,,normal,RSSSF
+2003-0016,Águia,Marquinhos,,,normal,RSSSF
+2003-0018,Bragantino-PA,Marquinho,,,normal,RSSSF
+2003-0018,Bragantino-PA,Beto Belém,,,normal,RSSSF
+2003-0018,Vênus-PA,Fofão,,,normal,RSSSF
+2003-0018,Vênus-PA,Catira,,,normal,RSSSF
+2003-0019,Vila Rica,Sinval,,,normal,RSSSF
+2003-0019,Vila Rica,Siqueira,,,normal,RSSSF
+2003-0019,Tiradentes-PA,Cadu,,,normal,RSSSF
+2003-0019,Tiradentes-PA,Fabrício,,,normal,RSSSF
+2003-0019,Tiradentes-PA,Bal,,,normal,RSSSF
+2003-0019,Tiradentes-PA,Leandro,,,normal,RSSSF
+2003-0019,Tiradentes-PA,Leandro,,,normal,RSSSF
+2003-0019,Tiradentes-PA,Léo,,,normal,RSSSF
+2003-0019,Tiradentes-PA,Rosivaldo,,,normal,RSSSF
+2003-0020,Castanhal,Jurinha,,,normal,RSSSF
+2003-0020,São Raimundo-PA,Peruca,,,normal,RSSSF
+2003-0020,São Raimundo-PA,Marcelo Moraes,,,normal,RSSSF
+2003-0021,Pedreira-PA,Vilton,,,normal,RSSSF
+2003-0022,Vênus-PA,Jardel,,,normal,RSSSF
+2003-0022,Vênus-PA,Luiz Carlos,,,normal,RSSSF
+2003-0022,Vênus-PA,Sandro,,,normal,RSSSF
+2003-0022,Vênus-PA,Arley,,,normal,RSSSF
+2003-0022,Vênus-PA,Flaviano,,,normal,RSSSF
+2003-0022,Sport Belém,Marajó,,,normal,RSSSF
+2003-0022,Sport Belém,Amauri,,,normal,RSSSF
+2003-0023,Bragantino-PA,Marquinho,,,normal,RSSSF
+2003-0024,São Raimundo-PA,Luiz Otávio,,,normal,RSSSF
+2003-0024,São Raimundo-PA,João Pedro,,,normal,RSSSF
+2003-0024,Carajás,Balança,,,normal,RSSSF
+2003-0024,Carajás,Vitor,,,normal,RSSSF
+2003-0024,Carajás,Vitor,,,normal,RSSSF
+2003-0024,Carajás,Marcelinho,,,normal,RSSSF
+2003-0025,Tiradentes-PA,Maycon,,,normal,RSSSF
+2003-0025,Tiradentes-PA,Cadu,,,normal,RSSSF
+2003-0025,Águia,Maycon,,,normal,RSSSF
+2003-0025,Águia,Caçula,,,normal,RSSSF
+2003-0025,Águia,Itupiranga,,,normal,RSSSF
+2003-0025,Águia,Marquinhos,,,normal,RSSSF
+2003-0028,Pedreira-PA,Jackson,,,normal,RSSSF
+2003-0028,Tiradentes-PA,Maycon,,,normal,RSSSF
+2003-0029,Castanhal,Djalma Santos,,,normal,RSSSF
+2003-0029,Castanhal,Jurinha,,,normal,RSSSF
+2003-0029,Carajás,Macula,,,normal,RSSSF
+2003-0029,Carajás,Nildo,,,normal,RSSSF
+2003-0030,Vila Rica,Jura,,,normal,RSSSF
+2003-0030,Vênus-PA,Parafuso,,,normal,RSSSF
+2003-0033,Sport Belém,Marajó,,,normal,RSSSF
+2003-0034,São Raimundo-PA,Gil,,,normal,RSSSF
+2003-0034,São Raimundo-PA,Gil,,,normal,RSSSF
+2003-0034,São Raimundo-PA,Gil,,,normal,RSSSF
+2003-0034,São Raimundo-PA,João Pedro,,,normal,RSSSF
+2003-0034,Pedreira-PA,Jorge,,,normal,RSSSF
+2003-0036,Sport Belém,Marajó,,,normal,RSSSF
+2003-0036,Sport Belém,Castor,,,normal,RSSSF
+2003-0037,Bragantino-PA,Marcelo Capanema,,,normal,RSSSF
+2003-0037,Bragantino-PA,Lopes,,,normal,RSSSF
+2003-0037,Castanhal,Japiim,,,normal,RSSSF
+2003-0038,Águia,Jorginho,,,normal,RSSSF
+2003-0043,Águia,Carlos Walber,,,normal,RSSSF
+2003-0046,São Raimundo-PA,Luíz Otávio,,,normal,RSSSF
+2003-0047,Paysandu,Balão,,,normal,RSSSF
+2003-0047,Paysandu,Balão,,,normal,RSSSF
+2003-0047,Paysandu,Jóbson,,,normal,RSSSF
+2003-0047,Paysandu,Vélber,,,normal,RSSSF
+2003-0047,Paysandu,Yarlei,,,normal,RSSSF
+2003-0047,Paysandu,Sérgio,,,normal,RSSSF
+2003-0047,Paysandu,Albertinho,,,normal,RSSSF
+2003-0047,Sport Belém,Castor,,,normal,RSSSF
+2003-0047,Sport Belém,Júnior,,,normal,RSSSF
+2003-0047,Sport Belém,Marajó,,,normal,RSSSF
+2003-0048,Tuna Luso,Guará,,,normal,RSSSF
+2003-0048,Tuna Luso,Toninho,,,normal,RSSSF
+2003-0049,Remo,Irituia,,,normal,RSSSF
+2003-0052,Paysandu,Yarlei,,,normal,RSSSF
+2003-0053,Remo,Valdomiro,,,normal,RSSSF
+2003-0053,Remo,Ivan,,,normal,RSSSF
+2003-0054,Carajás,Soares,,,normal,RSSSF
+2003-0054,Tuna Luso,Ciro,,,normal,RSSSF
+2003-0054,Tuna Luso,Ciro,,,normal,RSSSF
+2003-0057,Paysandu,Balão,,,normal,RSSSF
+2003-0057,Remo,Gian,,,normal,RSSSF
+2003-0059,Ananindeua,Charles,,,normal,RSSSF
+2003-0059,Paysandu,Jóbson,,,normal,RSSSF
+2003-0059,Paysandu,Albertinho,,,normal,RSSSF
+2003-0059,Paysandu,Zé Augusto,,,normal,RSSSF
+2003-0060,Remo,Valdomiro,,,normal,RSSSF
+2003-0061,Águia,Carlos Walber,,,normal,RSSSF
+2003-0061,Águia,Carlos Walber,,,normal,RSSSF
+2003-0061,Águia,Luís Carlos Apeú,,,normal,RSSSF
+2003-0061,Águia,Hélio,,,normal,RSSSF
+2003-0062,Carajás,Soares,,,normal,RSSSF
+2003-0062,Carajás,Soares,,,normal,RSSSF
+2003-0062,Ananindeua,Davi,,,normal,RSSSF
+2003-0063,Tuna Luso,Toninho,,,normal,RSSSF
+2003-0063,Tuna Luso,Tromba,,,normal,RSSSF
+2003-0063,Paysandu,Balão,,,normal,RSSSF
+2003-0063,Paysandu,Róbson,,,normal,RSSSF
+2003-0063,Paysandu,Róbson,,,normal,RSSSF
+2003-0064,Tuna Luso,Jaílson,,,normal,RSSSF
+2003-0064,Tuna Luso,Ciro,,,normal,RSSSF
+2003-0064,Tuna Luso,Toninho,,,normal,RSSSF
+2003-0064,São Raimundo-PA,Luís Otávio,,,normal,RSSSF
+2003-0065,Remo,Iritua,,,normal,RSSSF
+2003-0065,Remo,Gian,,,normal,RSSSF
+2003-0066,Ananindeua,Josias/OG,,,normal,RSSSF
+2003-0066,Ananindeua,Rômulo,,,normal,RSSSF
+2003-0066,Ananindeua,Nuno,,,normal,RSSSF
+2003-0066,Ananindeua,Cléo,,,normal,RSSSF
+2003-0066,Sport Belém,Amaury,,,normal,RSSSF
+2003-0066,Sport Belém,Luizinho,,,normal,RSSSF
+2003-0066,Sport Belém,Tarcísio,,,normal,RSSSF
+2003-0067,Tuna Luso,Ciro,,,normal,RSSSF
+2003-0068,Remo,Helinho,,,normal,RSSSF
+2003-0068,Remo,André Silva,,,normal,RSSSF
+2003-0068,Carajás,Magrão,,,normal,RSSSF
+2003-0068,Carajás,Toty,,,normal,RSSSF
+2003-0069,Paysandu,Yarlei,,,normal,RSSSF
+2003-0069,Paysandu,Yarlei,,,normal,RSSSF
+2003-0069,Paysandu,Yarlei,,,normal,RSSSF
+2003-0069,Paysandu,Róbson,,,normal,RSSSF
+2003-0069,Paysandu,Róbson,,,normal,RSSSF
+2003-0069,Paysandu,Sandro,,,normal,RSSSF
+2003-0069,São Raimundo-PA,Balança,,,normal,RSSSF
+2003-0069,São Raimundo-PA,Peruca,,,normal,RSSSF
+2003-0072,Paysandu,Jorginho,4,,normal,RSSSF
+2003-0072,Paysandu,Yarlei,51,,normal,RSSSF
+2003-0072,Paysandu,Róbson,62,,normal,RSSSF
+2003-0072,Paysandu,Zé Augusto,80,,normal,RSSSF
+2003-0072,Águia,Edil,22,,normal,RSSSF
+2003-0074,Remo,Augusto,,,normal,RSSSF
+2003-0075,Águia,Carlos Wálber,,,normal,RSSSF
+2003-0076,Remo,Zé Afonso,17,,normal,RSSSF
+2003-0076,Remo,Romeu,20,,penalti,RSSSF
+2003-0076,Remo,Romeu,62,,penalti,RSSSF
+2003-0076,Águia,Edil,76,,penalti,RSSSF
+2003-0077,Paysandu,Vandick,,,normal,RSSSF
+2003-0077,Tuna Luso,Jaílson,,,normal,RSSSF
+2003-0078,Tuna Luso,Jailson,,,normal,RSSSF
+2003-0078,Tuna Luso,Ciro,,,normal,RSSSF
+2003-0078,Tuna Luso,Renatinho,,,normal,RSSSF
+2003-0079,Paysandu,Róbson,,,normal,RSSSF
+2003-0079,Paysandu,Róbson,,,normal,RSSSF
+2004-0001,Castanhal,Bal,57,,normal,RSSSF
+2004-0001,Castanhal,Wegno,61,,normal,RSSSF
+2004-0002,Paysandu,Selmir,54,,normal,RSSSF
+2004-0002,Paysandu,Selmir,65,,normal,RSSSF
+2004-0003,Remo,Arthur,81,,normal,RSSSF
+2004-0004,Águia,M rcio Rog rio,56,,normal,RSSSF
+2004-0005,Castanhal,V tor,3,,penalti,RSSSF
+2004-0005,Ananindeua,Luiz Carlos Acreano,43,,normal,RSSSF
+2004-0005,Ananindeua,Demir,,,normal,RSSSF
+2004-0006,Carajás,Soares,4,,normal,RSSSF
+2004-0006,Carajás,Soares,59,,normal,RSSSF
+2004-0006,Carajás,Maracan,32,,normal,RSSSF
+2004-0006,Carajás,Júnior,73,,normal,RSSSF
+2004-0006,Vênus-PA,Wilton,,,normal,RSSSF
+2004-0007,Vila Rica,Beto,49,,normal,RSSSF
+2004-0007,Vila Rica,Beto,50,,normal,RSSSF
+2004-0007,Sport Belém,Marituba,1,,normal,RSSSF
+2004-0007,Sport Belém,Alisson,73,,normal,RSSSF
+2004-0008,Bragantino-PA,Pelado,,,normal,RSSSF
+2004-0008,Bragantino-PA,Pelado,,,normal,RSSSF
+2004-0008,Bragantino-PA,Marquinhos,,,normal,RSSSF
+2004-0008,Tiradentes-PA,Roni,,,normal,RSSSF
+2004-0008,Tiradentes-PA,Ferreira,,,normal,RSSSF
+2004-0009,Pedreira-PA,Alex,62,,normal,RSSSF
+2004-0009,São Raimundo-PA,Torror,7,,normal,RSSSF
+2004-0009,São Raimundo-PA,Jo o Pedro,75,,normal,RSSSF
+2004-0010,Ananindeua,Luis Carlos Acreano,8,,normal,RSSSF
+2004-0010,Pedreira-PA,Juninho,32,,normal,RSSSF
+2004-0010,Pedreira-PA,Tabu,36,,normal,RSSSF
+2004-0011,Tiradentes-PA,Tinho,62,,normal,RSSSF
+2004-0011,Sport Belém,Marituba,47,,normal,RSSSF
+2004-0011,Sport Belém,?,,,penalti,RSSSF
+2004-0011,Sport Belém,Waldir,57,,normal,RSSSF
+2004-0012,Bragantino-PA,M rcio Roberto/PEN,,,normal,RSSSF
+2004-0012,Carajás,Soares,22,,penalti,RSSSF
+2004-0014,Castanhal,Toni,7,,normal,RSSSF
+2004-0015,Castanhal,Toni,88,,penalti,RSSSF
+2004-0015,Bragantino-PA,M rcio Roberto,9,,normal,RSSSF
+2004-0016,Sport Belém,Waldir/PEN,,,normal,RSSSF
+2004-0016,São Raimundo-PA,Torror,,,normal,RSSSF
+2004-0016,São Raimundo-PA,Torror,,,normal,RSSSF
+2004-0016,São Raimundo-PA,Erick,,,normal,RSSSF
+2004-0017,Carajás,Soares,77,,normal,RSSSF
+2004-0017,Ananindeua,Luiz Carlos Acreano,90,1,normal,RSSSF
+2004-0018,Pedreira-PA,Tabu,,,normal,RSSSF
+2004-0018,Pedreira-PA,Tabu,,,normal,RSSSF
+2004-0018,Pedreira-PA,Quequ,,,normal,RSSSF
+2004-0018,Pedreira-PA,Marcelo Moraes,,,normal,RSSSF
+2004-0018,Pedreira-PA,Biro,,,normal,RSSSF
+2004-0018,Tiradentes-PA,Tinho,,,normal,RSSSF
+2004-0019,Vila Rica,Sinval/PEN,,,normal,RSSSF
+2004-0019,Vila Rica,Rico,,,normal,RSSSF
+2004-0019,Vênus-PA,Ednilson Meio-Quilo,,,normal,RSSSF
+2004-0023,São Raimundo-PA,?,,,normal,RSSSF
+2004-0023,Carajás,Soares,,,normal,RSSSF
+2004-0023,Carajás,?,,,normal,RSSSF
+2004-0026,São Raimundo-PA,?,,,normal,RSSSF
+2004-0026,São Raimundo-PA,Labil,,,normal,RSSSF
+2004-0026,Vênus-PA,?,,,normal,RSSSF
+2004-0026,Vênus-PA,?,,,normal,RSSSF
+2004-0029,Ananindeua,Demir,,,normal,RSSSF
+2004-0029,Ananindeua,Demir,,,normal,RSSSF
+2004-0029,Ananindeua,Demir,,,normal,RSSSF
+2004-0029,Ananindeua,Demir,,,normal,RSSSF
+2004-0029,Ananindeua,?,,,normal,RSSSF
+2004-0029,Ananindeua,?,,,normal,RSSSF
+2004-0029,Ananindeua,?,,,normal,RSSSF
+2004-0029,Ananindeua,?,,,normal,RSSSF
+2004-0030,Sport Belém,Waldir,,,normal,RSSSF
+2004-0030,Sport Belém,Charles,,,normal,RSSSF
+2004-0030,Pedreira-PA,Tabu,,,normal,RSSSF
+2004-0030,Pedreira-PA,Juninho,,,penalti,RSSSF
+2004-0030,Pedreira-PA,Alex,,,normal,RSSSF
+2004-0030,Pedreira-PA,Biro,,,normal,RSSSF
+2004-0030,Pedreira-PA,Quequ,,,normal,RSSSF
+2004-0031,Carajás,Giovanni,,,normal,RSSSF
+2004-0031,Carajás,Giovanni,,,normal,RSSSF
+2004-0031,Vila Rica,Aldo,,,normal,RSSSF
+2004-0032,Castanhal,Wegno,,,normal,RSSSF
+2004-0032,Castanhal,Wegno,,,normal,RSSSF
+2004-0032,Castanhal,Wegno,,,normal,RSSSF
+2004-0032,Castanhal,Toninho,,,normal,RSSSF
+2004-0032,Castanhal,Michel,,,normal,RSSSF
+2004-0032,Castanhal,Bal,,,normal,RSSSF
+2004-0033,Ananindeua,Jo o Paulo,9,,normal,RSSSF
+2004-0033,São Raimundo-PA,Marcelo,72,,normal,RSSSF
+2004-0036,Carajás,Mário,15,,normal,RSSSF
+2004-0036,Carajás,Geovanni,57,,normal,RSSSF
+2004-0037,Remo,Gian,15,,normal,RSSSF
+2004-0038,Tuna Luso,Flamel,23,,penalti,RSSSF
+2004-0038,Tuna Luso,Tarub,30,,normal,RSSSF
+2004-0038,Tuna Luso,Landu,48,,normal,RSSSF
+2004-0038,Águia,Mois s,,,normal,RSSSF
+2004-0038,Águia,Juan,73,,normal,RSSSF
+2004-0039,Paysandu,J bson,29,,normal,RSSSF
+2004-0039,Paysandu,J bson,75,,normal,RSSSF
+2004-0039,Bragantino-PA,Marlindo,56,,normal,RSSSF
+2004-0039,Bragantino-PA,der,87,,normal,RSSSF
+2004-0040,Castanhal,Toninho,25,,normal,RSSSF
+2004-0040,Castanhal,Wegno,74,,normal,RSSSF
+2004-0041,Ananindeua,Luiz Carlos Acreano,49,,penalti,RSSSF
+2004-0042,Remo,Gian,8,,normal,RSSSF
+2004-0042,Remo,Gian,21,,normal,RSSSF
+2004-0042,Remo,Djalma Santos,53,,normal,RSSSF
+2004-0043,Tuna Luso,Preto,30,,normal,RSSSF
+2004-0043,Tuna Luso,Mar al,53,,normal,RSSSF
+2004-0043,Tuna Luso,Beto,55,,normal,RSSSF
+2004-0043,Tuna Luso,Landu,67,,normal,RSSSF
+2004-0044,Paysandu,Maur lio,78,,normal,RSSSF
+2004-0044,Ananindeua,Maur lio,35,,contra,RSSSF
+2004-0045,Castanhal,Toni,60,,normal,RSSSF
+2004-0045,Remo,Júnior Amorim,3,,normal,RSSSF
+2004-0045,Remo,Artur,81,,normal,RSSSF
+2004-0046,Bragantino-PA,Amaral,87,,normal,RSSSF
+2004-0047,Ananindeua,Trindade,65,,normal,RSSSF
+2004-0048,Águia,Marab,87,,normal,RSSSF
+2004-0048,Paysandu,J bson,15,,normal,RSSSF
+2004-0048,Paysandu,Maur lio,30,,normal,RSSSF
+2004-0048,Paysandu,Maur lio,85,,normal,RSSSF
+2004-0048,Paysandu,Selmir,38,,normal,RSSSF
+2004-0049,Tuna Luso,Beto,,,normal,RSSSF
+2004-0049,Remo,Gian,,,normal,RSSSF
+2004-0049,Remo,Ciro,,,normal,RSSSF
+2004-0051,Ananindeua,Luiz Carlos Acreano,34,,normal,RSSSF
+2004-0052,Tuna Luso,Preto,62,,normal,RSSSF
+2004-0053,Remo,Gian,24,,normal,RSSSF
+2004-0053,Remo,Gian,56,,normal,RSSSF
+2004-0053,Remo,Júnior Ferrim,45,,normal,RSSSF
+2004-0053,Remo,R mulo,86,,normal,RSSSF
+2004-0053,Águia,Maraj,80,,normal,RSSSF
+2004-0054,Paysandu,Selmir,35,,normal,RSSSF
+2004-0054,Paysandu,J bson,47,,normal,RSSSF
+2004-0054,Castanhal,Toni,,,normal,RSSSF
+2004-0055,Bragantino-PA,Marlindo,90,1,penalti,RSSSF
+2004-0055,Remo,R mulo,6,,normal,RSSSF
+2004-0055,Remo,R mulo,79,,normal,RSSSF
+2004-0056,Ananindeua,Ageu,,,normal,RSSSF
+2004-0056,Tuna Luso,Beto,63,,normal,RSSSF
+2004-0057,Castanhal,Eduardo,62,,normal,RSSSF
+2004-0057,Castanhal,Murilo,79,,normal,RSSSF
+2004-0058,Paysandu,Sandro,33,,normal,RSSSF
+2004-0058,Paysandu,Selmir,37,,normal,RSSSF
+2004-0058,Paysandu,Marcelo Paran,78,,normal,RSSSF
+2004-0058,Paysandu,Zé Augusto,84,,normal,RSSSF
+2004-0059,Castanhal,Wegno,27,,normal,RSSSF
+2004-0059,Castanhal,Wegno,47,,normal,RSSSF
+2004-0059,Castanhal,M rcio Parintins,35,,normal,RSSSF
+2004-0059,Castanhal,Murilo,57,,normal,RSSSF
+2004-0059,Castanhal,Toni,80,,normal,RSSSF
+2004-0060,Vênus-PA,Marab,7,,normal,RSSSF
+2004-0060,Sport Belém,Marituba,77,,penalti,RSSSF
+2004-0061,Vila Rica,Rico,10,,normal,RSSSF
+2004-0061,Pedreira-PA,Babo,71,,normal,RSSSF
+2004-0061,Pedreira-PA,Marcelo Moraes,79,,normal,RSSSF
+2004-0061,Pedreira-PA,Alex,90,1,normal,RSSSF
+2004-0063,Carajás,Soares,6,,penalti,RSSSF
+2004-0063,Carajás,Amaral,20,,normal,RSSSF
+2004-0063,Carajás,Paulinho,90,,normal,RSSSF
+2004-0064,Bragantino-PA,Amaral,84,,normal,RSSSF
+2004-0065,Carajás,Magr o,85,,normal,RSSSF
+2004-0066,São Raimundo-PA,Jo o Pedro,11,,normal,RSSSF
+2004-0066,Bragantino-PA,Erickson,4,,normal,RSSSF
+2004-0066,Bragantino-PA,Erickson,42,,normal,RSSSF
+2004-0066,Bragantino-PA,John,8,,normal,RSSSF
+2004-0066,Bragantino-PA,M rcio Roberto,40,,penalti,RSSSF
+2004-0067,Ananindeua,Jo o Paulo,,,normal,RSSSF
+2004-0067,Ananindeua,Demir,,,normal,RSSSF
+2004-0067,Vênus-PA,Nuno,,,normal,RSSSF
+2004-0068,Vila Rica,Wagner,31,,normal,RSSSF
+2004-0069,Sport Belém,Tiago,,,normal,RSSSF
+2004-0069,Sport Belém,Waldir,,,normal,RSSSF
+2004-0069,Castanhal,Wegno,,,normal,RSSSF
+2004-0069,Castanhal,Wegno,,,normal,RSSSF
+2004-0069,Castanhal,Wegno,,,normal,RSSSF
+2004-0071,Vênus-PA,Amaral,16,,normal,RSSSF
+2004-0071,Vênus-PA,Dirceu,65,,normal,RSSSF
+2004-0071,Pedreira-PA,Babo,69,,normal,RSSSF
+2004-0072,Ananindeua,Jo o Paulo,9,,normal,RSSSF
+2004-0072,Ananindeua,Jo o Paulo,24,,normal,RSSSF
+2004-0072,Ananindeua,Jo o Paulo,31,,normal,RSSSF
+2004-0072,Ananindeua,Luiz Carlos Acreano,36,,normal,RSSSF
+2004-0073,São Raimundo-PA,Jo o Pedro,4,,normal,RSSSF
+2004-0073,São Raimundo-PA,Gatinho,19,,normal,RSSSF
+2004-0073,São Raimundo-PA,Luiz Ot vio,68,,normal,RSSSF
+2004-0073,São Raimundo-PA,Peruca,78,,normal,RSSSF
+2004-0073,Tiradentes-PA,Chico,60,,normal,RSSSF
+2004-0076,Castanhal,M rcio Parintins,6,,normal,RSSSF
+2004-0076,Castanhal,Murilo,40,,normal,RSSSF
+2004-0076,Castanhal,Murilo,70,,normal,RSSSF
+2004-0076,Castanhal,Wegno,48,,normal,RSSSF
+2004-0076,Águia,Itupiranga,10,,normal,RSSSF
+2004-0076,Águia,Mois s,90,1,normal,RSSSF
+2004-0077,Tuna Luso,Erick,41,,penalti,RSSSF
+2004-0077,Ananindeua,Luiz Carlos Trindade,37,,normal,RSSSF
+2004-0077,Ananindeua,Ageu,50,,normal,RSSSF
+2004-0077,Ananindeua,Ageu,52,,normal,RSSSF
+2004-0077,Ananindeua,Carlos Walber,82,,normal,RSSSF
+2004-0078,Paysandu,Maur lio,40,,normal,RSSSF
+2004-0078,Paysandu,Selmir,57,,normal,RSSSF
+2004-0078,Paysandu,Di genes,81,,normal,RSSSF
+2004-0078,Carajás,Sam,83,,normal,RSSSF
+2004-0079,Remo,Júnior Ferrim,13,,normal,RSSSF
+2004-0079,Remo,Júnior Ferrim,77,,normal,RSSSF
+2004-0079,Remo,Júnior Ferrim,85,,normal,RSSSF
+2004-0079,Remo,R mulo,45,,normal,RSSSF
+2004-0079,Remo,Júnior Amorim,72,,normal,RSSSF
+2004-0080,Tuna Luso,Land,90,1,normal,RSSSF
+2004-0080,Carajás,Soares,26,,penalti,RSSSF
+2004-0081,Paysandu,Rog rio Bel m,30,,normal,RSSSF
+2004-0081,Paysandu,Rog rio Bel m,39,,normal,RSSSF
+2004-0081,Paysandu,Selmir,53,,normal,RSSSF
+2004-0083,Remo,Júnior Amorim,6,,normal,RSSSF
+2004-0083,Remo,Júnior Amorim,65,,normal,RSSSF
+2004-0083,Remo,Júnior Ferrim,57,,normal,RSSSF
+2004-0083,Remo,Júnior Ferrim,81,,normal,RSSSF
+2004-0083,Remo,Júnior Ferrim,83,,normal,RSSSF
+2004-0083,Castanhal,Murilo,64,,normal,RSSSF
+2004-0083,Castanhal,Bal,73,,normal,RSSSF
+2004-0084,Carajás,Soares,8,,normal,RSSSF
+2004-0084,Carajás,Soares,90,2,penalti,RSSSF
+2004-0084,Águia,Nenzinho,32,,normal,RSSSF
+2004-0085,Remo,Júnior Ferrim,14,,normal,RSSSF
+2004-0085,Remo,Ja lson,87,,normal,RSSSF
+2004-0086,Bragantino-PA,Pelado,71,,normal,RSSSF
+2004-0086,Castanhal,Wegno,20,,normal,RSSSF
+2004-0086,Castanhal,Ney,,,normal,RSSSF
+2004-0087,Paysandu,J lio Santos,39,,normal,RSSSF
+2004-0087,Paysandu,Selmir,81,,normal,RSSSF
+2004-0088,Castanhal,M rcio Parintins,11,,normal,RSSSF
+2004-0088,Castanhal,Toni,20,,penalti,RSSSF
+2004-0089,Remo,Irituia,56,,normal,RSSSF
+2004-0089,Remo,Gian,85,,penalti,RSSSF
+2004-0089,Carajás,William,48,,normal,RSSSF
+2004-0090,Paysandu,Rog rio Bel m,10,,normal,RSSSF
+2004-0092,Ananindeua,Ivan,87,,normal,RSSSF
+2004-0092,Castanhal,Ney,78,,normal,RSSSF
+2004-0093,Carajás,Soares,2,,normal,RSSSF
+2004-0093,Carajás,Maracan,17,,normal,RSSSF
+2004-0093,Carajás,Maracan,55,,normal,RSSSF
+2004-0093,Carajás,Marcelinho,75,,normal,RSSSF
+2004-0093,Bragantino-PA,Marlindo,22,,normal,RSSSF
+2004-0093,Bragantino-PA,Eder Marapanim,57,,normal,RSSSF
+2004-0093,Bragantino-PA,M rcio Roberto,84,,normal,RSSSF
+2004-0094,Paysandu,Rog rio Souza ??'p,,,normal,RSSSF
+2004-0094,Paysandu,Rog rio Souza ??'p,54,,normal,RSSSF
+2004-0094,Paysandu,Rog rio Bel m,37,,normal,RSSSF
+2004-0094,Paysandu,Sandro,85,,normal,RSSSF
+2004-0095,Remo,Gian,26,,normal,RSSSF
+2004-0095,Remo,Arthur,63,,normal,RSSSF
+2004-0095,Remo,Júnior Ferrim,68,,normal,RSSSF
+2004-0095,Remo,Júnior Ferrim,83,,normal,RSSSF
+2004-0095,Tuna Luso,Beto,42,,normal,RSSSF
+2004-0096,Castanhal,Wegno,9,,normal,RSSSF
+2004-0096,Paysandu,Luis Fernando,11,,normal,RSSSF
+2004-0096,Paysandu,Rog rio Bel m,15,,normal,RSSSF
+2004-0096,Paysandu,Marcelo Paran,,,normal,RSSSF
+2004-0098,Tuna Luso,Erick,58,,normal,RSSSF
+2004-0098,Tuna Luso,Beto,62,,normal,RSSSF
+2004-0099,Águia,Leley,46,,normal,RSSSF
+2004-0099,Remo,Gian,53,,normal,RSSSF
+2004-0099,Remo,Irituia,83,,normal,RSSSF
+2004-0103,Bragantino-PA,Édson Mau s,,,normal,RSSSF
+2004-0103,Bragantino-PA,M rcio Roberto,,,normal,RSSSF
+2004-0103,Ananindeua,Dad,,,normal,RSSSF
+2004-0103,Ananindeua,Dad,,,normal,RSSSF
+2004-0103,Ananindeua,Ageu,,,normal,RSSSF
+2004-0103,Ananindeua,Jo o Paulo,,,normal,RSSSF
+2005-0001,Pedreira-PA,Rico,28,,normal,RSSSF
+2005-0001,Pedreira-PA,Quequ,78,,normal,RSSSF
+2005-0001,Independente Tucuruí,Arinelson,,,normal,RSSSF
+2005-0004,Águia,Zezinho,30,,normal,RSSSF
+2005-0004,Águia,Zezinho,45,,normal,RSSSF
+2005-0004,Carajás,Felipe,6,,normal,RSSSF
+2005-0004,Carajás,Cear,16,,normal,RSSSF
+2005-0008,Sport Belém,Jair,49,,penalti,RSSSF
+2005-0008,Tuna Luso,Eduardo,33,,normal,RSSSF
+2005-0008,Tuna Luso,Murilo,45,1,normal,RSSSF
+2005-0008,Tuna Luso,Em lson,78,,normal,RSSSF
+2005-0008,Tuna Luso,Landu,83,,normal,RSSSF
+2005-0009,Carajás,Waldir,28,,normal,RSSSF
+2005-0009,Carajás,Marcelinho,70,,penalti,RSSSF
+2005-0011,Abaeté,Perola,,,normal,RSSSF
+2005-0011,Abaeté,Ivan,,,normal,RSSSF
+2005-0011,Abaeté,Mar al,,,normal,RSSSF
+2005-0012,Bragantino-PA,Val,13,,normal,RSSSF
+2005-0013,Vênus-PA,Alexandre,27,,normal,RSSSF
+2005-0013,Vênus-PA,Mocajuba,57,,normal,RSSSF
+2005-0013,Águia,Carlos Valber,5,,normal,RSSSF
+2005-0013,Águia,Nenzinho,45,2,normal,RSSSF
+2005-0013,Águia,M rcio Parintins,51,,normal,RSSSF
+2005-0015,Tuna Luso,Joaci,,,normal,RSSSF
+2005-0015,Tuna Luso,Tarub,,,normal,RSSSF
+2005-0015,São Raimundo-PA,Torr,,,normal,RSSSF
+2005-0016,Ananindeua,Cl o,43,,normal,RSSSF
+2005-0017,Águia,Carlos Valber,13,,normal,RSSSF
+2005-0017,Águia,Zezinho,90,2,normal,RSSSF
+2005-0018,Castanhal,Carrapeta,,,normal,RSSSF
+2005-0018,Abaeté,Flamel,15,,normal,RSSSF
+2005-0018,Abaeté,Cl berton,,,normal,RSSSF
+2005-0019,Paysandu,Zé Augusto,58,,normal,RSSSF
+2005-0019,Paysandu,Biro,74,,contra,RSSSF
+2005-0019,Paysandu,Renatinho,77,,normal,RSSSF
+2005-0019,Paysandu,Sandro,90,4,penalti,RSSSF
+2005-0019,Pedreira-PA,William,38,,normal,RSSSF
+2005-0020,Remo,Caibi,28,,normal,RSSSF
+2005-0020,Remo,F bio Reis,30,,normal,RSSSF
+2005-0020,Remo,Chic o,36,,normal,RSSSF
+2005-0022,São Raimundo-PA,Cid,54,,normal,RSSSF
+2005-0022,São Raimundo-PA,Gatinho,61,,normal,RSSSF
+2005-0022,Paysandu,Sandro,73,,penalti,RSSSF
+2005-0023,Pedreira-PA,Rico,29,,penalti,RSSSF
+2005-0023,Pedreira-PA,Rico,40,,penalti,RSSSF
+2005-0023,Pedreira-PA,Rico,55,,normal,RSSSF
+2005-0023,Pedreira-PA,Rico,84,,penalti,RSSSF
+2005-0023,Pedreira-PA,Rico,90,5,penalti,RSSSF
+2005-0023,Ananindeua,Leandrinho,3,,normal,RSSSF
+2005-0023,Ananindeua,Edcleber,22,,normal,RSSSF
+2005-0023,Ananindeua,Soares,85,,penalti,RSSSF
+2005-0024,Remo,Júnior Amorim,14,,normal,RSSSF
+2005-0024,Remo,Geraldo,33,,penalti,RSSSF
+2005-0024,Remo,Geraldo,61,,normal,RSSSF
+2005-0024,Ananindeua,Soares,27,,penalti,RSSSF
+2005-0025,Castanhal,Cleiton Carioca,18,,normal,RSSSF
+2005-0026,Águia,Preto,88,,normal,RSSSF
+2005-0027,Abaeté,Ivan,7,,normal,RSSSF
+2005-0027,Abaeté,Ivan,41,,normal,RSSSF
+2005-0027,Abaeté,En lson,44,,normal,RSSSF
+2005-0027,Pedreira-PA,Rico,2,,penalti,RSSSF
+2005-0027,Pedreira-PA,??,,,normal,RSSSF
+2005-0028,Ananindeua,Cl o,,,penalti,RSSSF
+2005-0028,Castanhal,Bal,35,,normal,RSSSF
+2005-0029,Águia,Sin sio,90,,penalti,RSSSF
+2005-0030,São Raimundo-PA,Toti,2,,normal,RSSSF
+2005-0030,São Raimundo-PA,Toti,1,,penalti,RSSSF
+2005-0030,Abaeté,Marab,,,normal,RSSSF
+2005-0030,Abaeté,Ivan,17,,normal,RSSSF
+2005-0031,Paysandu,Renatinho,13,,normal,RSSSF
+2005-0031,Paysandu,Bal o,69,,normal,RSSSF
+2005-0031,Remo,Chic o,52,,normal,RSSSF
+2005-0034,Ananindeua,Soares,84,,normal,RSSSF
+2005-0034,Abaeté,Landu,55,,normal,RSSSF
+2005-0035,Remo,Geraldo,19,,penalti,RSSSF
+2005-0035,Remo,Chic o,68,,normal,RSSSF
+2005-0035,Pedreira-PA,Rico,,,penalti,RSSSF
+2005-0035,Pedreira-PA,Nuno,,,normal,RSSSF
+2005-0037,Águia,M rcio Parintins,,,normal,RSSSF
+2005-0037,Águia,Luís Carlos,,,normal,RSSSF
+2005-0037,Ananindeua,Augusto,,,normal,RSSSF
+2005-0038,São Raimundo-PA,Marcelo Pittbull,,,normal,RSSSF
+2005-0038,São Raimundo-PA,Sid,,,normal,RSSSF
+2005-0038,São Raimundo-PA,Sid,,,normal,RSSSF
+2005-0038,Remo,Geraldo,,,normal,RSSSF
+2005-0039,Castanhal,Carrapeta,,,normal,RSSSF
+2005-0039,Castanhal,Cristiano,,,normal,RSSSF
+2005-0039,Castanhal,Ivo,,,normal,RSSSF
+2005-0040,Remo,Caibi,,,normal,RSSSF
+2005-0040,Remo,Rogerinho,69,,normal,RSSSF
+2005-0040,Remo,Barata,84,,normal,RSSSF
+2005-0040,Remo,Júnior Amorim,88,,normal,RSSSF
+2005-0040,Castanhal,Cristiano Tiririca,,,normal,RSSSF
+2005-0040,Castanhal,Cristiano Tiririca,,,normal,RSSSF
+2005-0041,Pedreira-PA,Biro,,,normal,RSSSF
+2005-0042,Paysandu,Robson,33,,normal,RSSSF
+2005-0042,Paysandu,Zé Augusto,89,,normal,RSSSF
+2005-0043,Abaeté,Murilo,77,,normal,RSSSF
+2005-0043,Águia,Nenzinho,90,,normal,RSSSF
+2005-0044,Pedreira-PA,Luis Carlos,,,normal,RSSSF
+2005-0044,Abaeté,Mar al,,,penalti,RSSSF
+2005-0044,Abaeté,Marab,,,normal,RSSSF
+2005-0046,Sport Belém,Thiago Bel m,,,normal,RSSSF
+2005-0047,Pedreira-PA,Quequ  ??',,,normal,RSSSF
+2005-0047,Pedreira-PA,Babalo,85,,normal,RSSSF
+2005-0048,Carajás,Waldir,9,,normal,RSSSF
+2005-0048,Carajás,Magr o,90,,normal,RSSSF
+2005-0048,Tuna Luso,Edson,30,,normal,RSSSF
+2005-0048,Tuna Luso,Beto,45,,normal,RSSSF
+2005-0049,São Raimundo-PA,Gatinho,13,,normal,RSSSF
+2005-0049,São Raimundo-PA,Rinc n/OG,,,normal,RSSSF
+2005-0049,São Raimundo-PA,Torr,82,,normal,RSSSF
+2005-0049,São Raimundo-PA,Torr,90,,normal,RSSSF
+2005-0049,Águia,Carlos Walber,63,,penalti,RSSSF
+2005-0050,Tuna Luso,Beto,90,4,penalti,RSSSF
+2005-0050,Pedreira-PA,Luís Carlos Trindade,27,,penalti,RSSSF
+2005-0050,Pedreira-PA,William,32,,normal,RSSSF
+2005-0051,Carajás,Waldir,,,normal,RSSSF
+2005-0051,Carajás,Waldir,,,normal,RSSSF
+2005-0053,Sport Belém,??,,,normal,RSSSF
+2005-0053,São Raimundo-PA,Torr,36,,penalti,RSSSF
+2005-0053,São Raimundo-PA,Cid,50,,normal,RSSSF
+2005-0054,Abaeté,Marab,,,normal,RSSSF
+2005-0054,Abaeté,lcio,,,normal,RSSSF
+2005-0054,Bragantino-PA,Pelado,,,normal,RSSSF
+2005-0055,Bragantino-PA,Jaime,40,,normal,RSSSF
+2005-0055,Bragantino-PA,Marquinho,60,,normal,RSSSF
+2005-0055,Águia,Leilson,62,,normal,RSSSF
+2005-0058,Independente Tucuruí,Augusto,44,,normal,RSSSF
+2005-0058,São Raimundo-PA,Marcelo Parauapebas,15,,normal,RSSSF
+2005-0058,São Raimundo-PA,Torr,25,,normal,RSSSF
+2005-0059,Sport Belém,Garrinchicha,,,normal,RSSSF
+2005-0059,Sport Belém,Garrinchicha,,,normal,RSSSF
+2005-0059,Sport Belém,Alan,,,normal,RSSSF
+2005-0059,Vênus-PA,??,,,normal,RSSSF
+2005-0060,Carajás,Lima,,,normal,RSSSF
+2005-0060,Independente Tucuruí,Edgar,,,normal,RSSSF
+2005-0061,Águia,Carlos Walber,,,normal,RSSSF
+2005-0061,Águia,Nenzinho,,,normal,RSSSF
+2005-0061,Águia,Zezinho,,,normal,RSSSF
+2005-0061,Pedreira-PA,Carrapeta,,,normal,RSSSF
+2005-0061,Pedreira-PA,Rico,,,normal,RSSSF
+2005-0062,Bragantino-PA,Ernandes,17,,normal,RSSSF
+2005-0062,Bragantino-PA,M rcio Roberto,31,,normal,RSSSF
+2005-0062,Tuna Luso,Flamel,50,,normal,RSSSF
+2005-0063,São Raimundo-PA,Torr  ??',,,normal,RSSSF
+2005-0063,São Raimundo-PA,Torr  ??',34,,normal,RSSSF
+2005-0063,São Raimundo-PA,Torr  ??',88,,normal,RSSSF
+2005-0063,Vênus-PA,Davi ??',,,normal,RSSSF
+2005-0063,Vênus-PA,Nuno,70,,normal,RSSSF
+2005-0064,Abaeté,Ivan,14,,normal,RSSSF
+2005-0065,Vênus-PA,Tocantins,,,normal,RSSSF
+2005-0065,Vênus-PA,Eden lson,,,normal,RSSSF
+2005-0065,Independente Tucuruí,Augusto,,,normal,RSSSF
+2005-0066,São Raimundo-PA,Torr,,,penalti,RSSSF
+2005-0066,São Raimundo-PA,Jo o Pedro,,,normal,RSSSF
+2005-0066,Bragantino-PA,Ernandes,,,normal,RSSSF
+2005-0067,Carajás,Lima,,,normal,RSSSF
+2005-0067,Carajás,Magr o,,,normal,RSSSF
+2005-0067,Carajás,Paulinho,,,normal,RSSSF
+2005-0067,Carajás,Valdir,,,normal,RSSSF
+2005-0067,Carajás,William,,,normal,RSSSF
+2005-0067,Carajás,Pintinho,,,normal,RSSSF
+2005-0068,Águia,Ca ula,,,normal,RSSSF
+2005-0068,Tuna Luso,Beto,,,normal,RSSSF
+2005-0069,Tuna Luso,Analdo,16,,normal,RSSSF
+2005-0069,Tuna Luso,Flamel,,,normal,RSSSF
+2005-0069,Tuna Luso,Beto,,,normal,RSSSF
+2005-0069,Independente Tucuruí,Sidnelson,,,normal,RSSSF
+2005-0069,Independente Tucuruí,Augusto,,,normal,RSSSF
+2005-0086,Castanhal,Clayton Oliveira,32,,normal,RSSSF
+2005-0086,Ananindeua,Leandrinho,18,,normal,RSSSF
+2005-0086,Ananindeua,Soares,71,,normal,RSSSF
+2005-0087,Águia,Sin sio,38,,normal,RSSSF
+2005-0087,Águia,Sin sio,56,,penalti,RSSSF
+2005-0087,Pedreira-PA,Itupiranga,,,normal,RSSSF
+2005-0089,Paysandu,Rodriguinho,43,,normal,RSSSF
+2005-0091,São Raimundo-PA,T ti,,,normal,RSSSF
+2005-0091,Castanhal,Marquinhso,19,,normal,RSSSF
+2005-0091,Castanhal,Cristiano,22,,normal,RSSSF
+2005-0094,Ananindeua,Maraj,,,normal,RSSSF
+2005-0094,Ananindeua,Luís Carlos Acreano,,,normal,RSSSF
+2005-0094,Ananindeua,Luís Carlos Acreano,,,normal,RSSSF
+2005-0095,Remo,Gian,,,normal,RSSSF
+2005-0095,Remo,Rogerinho,,,normal,RSSSF
+2005-0095,Remo,Cat,,,normal,RSSSF
+2005-0095,São Raimundo-PA,Gatinho,,,normal,RSSSF
+2005-0097,Pedreira-PA,Biro,,,normal,RSSSF
+2005-0097,Pedreira-PA,Biro,,,normal,RSSSF
+2005-0100,Paysandu,Renatinho,,,normal,RSSSF
+2005-0100,Paysandu,Bal o,,,normal,RSSSF
+2006-0001,Ananindeua,Aquino,5,,normal,RSSSF
+2006-0003,Paysandu,Bal o,7,,normal,RSSSF
+2006-0003,Paysandu,Bal o,10,,normal,RSSSF
+2006-0003,Paysandu,Bal o,53,,normal,RSSSF
+2006-0003,Paysandu,Valter,70,,normal,RSSSF
+2006-0004,Abaeté,Jo o Gomes,15,,normal,RSSSF
+2006-0004,Abaeté,Giovani,68,,normal,RSSSF
+2006-0004,Abaeté,Edilson,70,,normal,RSSSF
+2006-0004,Ananindeua,Rico,10,,normal,RSSSF
+2006-0005,São Raimundo-PA,Sid,3,,normal,RSSSF
+2006-0005,São Raimundo-PA,Silas,31,,normal,RSSSF
+2006-0005,São Raimundo-PA,Gatinho,83,,normal,RSSSF
+2006-0005,Águia,William,65,,normal,RSSSF
+2006-0006,Remo,Andr  Barata,32,,normal,RSSSF
+2006-0006,Remo,Maicon Carioca,47,,normal,RSSSF
+2006-0006,Remo,Daniel,90,,normal,RSSSF
+2006-0006,Castanhal,Jean Macap,81,,normal,RSSSF
+2006-0007,Remo,Maicon Ga cho,9,,normal,RSSSF
+2006-0007,Remo,Maicon Carioca,37,,normal,RSSSF
+2006-0007,Remo,Maicon Carioca,44,,normal,RSSSF
+2006-0007,Remo,Maicon Carioca,61,,normal,RSSSF
+2006-0007,Águia,William,83,,normal,RSSSF
+2006-0008,Vênus-PA,Marcelo Br s,62,,normal,RSSSF
+2006-0009,São Raimundo-PA,Deley,37,,normal,RSSSF
+2006-0009,São Raimundo-PA,Sid,42,,normal,RSSSF
+2006-0009,Paysandu,Bal o,16,,normal,RSSSF
+2006-0009,Paysandu,Fred,90,,normal,RSSSF
+2006-0010,Castanhal,Jean Macap,33,,normal,RSSSF
+2006-0010,Ananindeua,Rico,22,,normal,RSSSF
+2006-0011,Abaeté,Everton,36,,normal,RSSSF
+2006-0011,Remo,Ricardo Henrique,21,,normal,RSSSF
+2006-0012,Ananindeua,Soares,20,,normal,RSSSF
+2006-0012,Paysandu,Bal o,89,,normal,RSSSF
+2006-0013,Águia,Ed lson,21,,normal,RSSSF
+2006-0013,Águia,Geovani,30,,normal,RSSSF
+2006-0013,Águia,Vitor,61,,normal,RSSSF
+2006-0013,Vênus-PA,Tromba,30,,normal,RSSSF
+2006-0013,Vênus-PA,Sorvet o,89,,normal,RSSSF
+2006-0015,Castanhal,Ronaldo Macap,8,,normal,RSSSF
+2006-0015,Castanhal,Marquinhos,10,,normal,RSSSF
+2006-0015,Castanhal,Luis Carlos Trindade,42,,normal,RSSSF
+2006-0015,Vênus-PA,Marcelo Br s,5,,normal,RSSSF
+2006-0015,Vênus-PA,Itupiranga,58,,normal,RSSSF
+2006-0017,Remo,Andr  Barata,51,,normal,RSSSF
+2006-0017,Remo,Maicon Ga cho,70,,normal,RSSSF
+2006-0018,São Raimundo-PA,Jair,29,,normal,RSSSF
+2006-0018,São Raimundo-PA,Cleberson,54,,normal,RSSSF
+2006-0018,São Raimundo-PA,Vagner Carioca,76,,normal,RSSSF
+2006-0018,Abaeté,Ed lson,17,,normal,RSSSF
+2006-0018,Abaeté,Ed lson,36,,normal,RSSSF
+2006-0018,Abaeté,Flamel,52,,normal,RSSSF
+2006-0019,Remo,Landu,36,,normal,RSSSF
+2006-0019,Remo,Landu,80,,normal,RSSSF
+2006-0019,Remo,Maicon Carioca,46,,normal,RSSSF
+2006-0019,Remo,Beto,62,,normal,RSSSF
+2006-0020,Abaeté,Ed lson,35,,normal,RSSSF
+2006-0020,Abaeté,Ed lson,49,,normal,RSSSF
+2006-0020,Castanhal,Ivan,53,,normal,RSSSF
+2006-0021,Ananindeua,Soares,36,,normal,RSSSF
+2006-0021,Ananindeua,Soares,40,,normal,RSSSF
+2006-0021,Ananindeua,Soares,85,,normal,RSSSF
+2006-0021,Ananindeua,Helinho,64,,normal,RSSSF
+2006-0021,São Raimundo-PA,Sid,35,,normal,RSSSF
+2006-0022,Paysandu,Jobson,11,,normal,RSSSF
+2006-0022,Paysandu,Cicero,81,,normal,RSSSF
+2006-0022,Águia,Giovani,13,,normal,RSSSF
+2006-0022,Águia,Marcinho,30,,normal,RSSSF
+2006-0022,Águia,Wilian,71,,normal,RSSSF
+2006-0023,Remo,Beto,2,,normal,RSSSF
+2006-0023,Remo,Ricardo Henrique,22,,normal,RSSSF
+2006-0023,Ananindeua,Helinho,79,,normal,RSSSF
+2006-0024,Abaeté,Ed lson,31,,normal,RSSSF
+2006-0024,Abaeté,Ed lson,45,,normal,RSSSF
+2006-0024,Abaeté,Gabriel,92,,normal,RSSSF
+2006-0025,Castanhal,Fabinho Paulista,19,,normal,RSSSF
+2006-0025,Castanhal,Fabinho Paulista,58,,normal,RSSSF
+2006-0025,Castanhal,Fabinho Paulista,85,,normal,RSSSF
+2006-0025,Paysandu,S lvio,9,,normal,RSSSF
+2006-0025,Paysandu,Bal o,46,,normal,RSSSF
+2006-0025,Paysandu,Wellington,68,,normal,RSSSF
+2006-0025,Paysandu,N lio,92,,normal,RSSSF
+2006-0026,Vênus-PA,Tonh o,70,,normal,RSSSF
+2006-0026,São Raimundo-PA,Jair,92,,normal,RSSSF
+2006-0027,Remo,Bruno Itapagipe,9,,normal,RSSSF
+2006-0027,Remo,Felipe,35,,normal,RSSSF
+2006-0027,São Raimundo-PA,Gatinho,16,,normal,RSSSF
+2006-0028,Vênus-PA,Ferreti,45,,normal,RSSSF
+2006-0028,Ananindeua,Mar al,66,,normal,RSSSF
+2006-0029,Paysandu,Wellington,20,,normal,RSSSF
+2006-0029,Paysandu,Bal o,27,,normal,RSSSF
+2006-0029,Paysandu,Rogerinho,35,,normal,RSSSF
+2006-0029,Paysandu,Zé Augusto,48,,normal,RSSSF
+2006-0029,Abaeté,Edilson,29,,normal,RSSSF
+2006-0029,Abaeté,Analdo,37,,normal,RSSSF
+2006-0030,Águia,Lamartine,47,,normal,RSSSF
+2006-0030,Águia,Geovani,87,,normal,RSSSF
+2006-0030,Castanhal,Jean Macap,5,,normal,RSSSF
+2006-0030,Castanhal,Fabinho Paulista,93,,normal,RSSSF
+2006-0031,Abaeté,Everton,45,,normal,RSSSF
+2006-0033,Águia,William,22,,normal,RSSSF
+2006-0033,São Raimundo-PA,Sid,32,,normal,RSSSF
+2006-0034,Paysandu,Bal o,81,,normal,RSSSF
+2006-0035,Ananindeua,Helinho,6,,normal,RSSSF
+2006-0035,Ananindeua,Helinho,46,,normal,RSSSF
+2006-0035,Ananindeua,Felipe,75,,normal,RSSSF
+2006-0035,Ananindeua,Joãozinho,78,,normal,RSSSF
+2006-0035,Castanhal,Dede,28,,normal,RSSSF
+2006-0035,Castanhal,Fabinho Paulista,38,,normal,RSSSF
+2006-0035,Castanhal,Jean Macap,57,,normal,RSSSF
+2006-0036,Paysandu,Silvio,19,,normal,RSSSF
+2006-0036,Paysandu,Cleberton/OG,40,,normal,RSSSF
+2006-0036,Paysandu,Bal o,62,,normal,RSSSF
+2006-0036,São Raimundo-PA,Cleberton,16,,normal,RSSSF
+2006-0037,Vênus-PA,Maraj  ??,,,normal,RSSSF
+2006-0037,Vênus-PA,Ferreti ??,,,normal,RSSSF
+2006-0038,Águia,Geovane,16,,normal,RSSSF
+2006-0038,Águia,Cleiton Carioca,40,,normal,RSSSF
+2006-0038,Remo,Odair,17,,normal,RSSSF
+2006-0038,Remo,Torr,32,,normal,RSSSF
+2006-0039,Castanhal,Marituba,7,,normal,RSSSF
+2006-0039,Castanhal,Ronaldo Macap,18,,normal,RSSSF
+2006-0039,Castanhal,Fabinho Paulista,92,,normal,RSSSF
+2006-0040,Ananindeua,Helio,38,,normal,RSSSF
+2006-0040,Ananindeua,Agripino,46,,normal,RSSSF
+2006-0040,Ananindeua,Helio,49,,normal,RSSSF
+2006-0040,Águia,Clayton,13,,normal,RSSSF
+2006-0040,Águia,Giovane,90,,normal,RSSSF
+2006-0041,Abaeté,Cleysson Rato,7,,normal,RSSSF
+2006-0041,Abaeté,Cleysson Rato,60,,normal,RSSSF
+2006-0041,Abaeté,Flamel,69,,normal,RSSSF
+2006-0041,São Raimundo-PA,Silas,32,,normal,RSSSF
+2006-0042,Remo,Maicon Ga cho,42,,normal,RSSSF
+2006-0042,Paysandu,Robgol,7,,normal,RSSSF
+2006-0043,Paysandu,Robson,63,,normal,RSSSF
+2006-0043,Ananindeua,Rico,49,,normal,RSSSF
+2006-0043,Ananindeua,Rico,68,,normal,RSSSF
+2006-0043,Ananindeua,Joãozinho,69,,normal,RSSSF
+2006-0044,Castanhal,Fabinho Paulista,32,,normal,RSSSF
+2006-0044,Castanhal,Marituba,44,,normal,RSSSF
+2006-0044,Castanhal,Nenzinho,75,,normal,RSSSF
+2006-0044,Castanhal,Marituba,84,,normal,RSSSF
+2006-0044,São Raimundo-PA,Cleberton,50,,normal,RSSSF
+2006-0045,Vênus-PA,Edenilson,12,,normal,RSSSF
+2006-0045,Vênus-PA,Renatinho,60,,normal,RSSSF
+2006-0045,Vênus-PA,Perola,64,,normal,RSSSF
+2006-0045,Vênus-PA,Perola,85,,normal,RSSSF
+2006-0046,Remo,Ricardo Henrique,19,,normal,RSSSF
+2006-0046,Remo,Daniel,31,,normal,RSSSF
+2006-0046,Remo,Magr o,35,,normal,RSSSF
+2006-0046,Abaeté,Sin sio,46,,normal,RSSSF
+2006-0047,Ananindeua,Edicleber,1,,normal,RSSSF
+2006-0047,Ananindeua,Mar al,81,,normal,RSSSF
+2006-0047,Ananindeua,Soares,88,,normal,RSSSF
+2006-0048,Castanhal,Charles,10,,normal,RSSSF
+2006-0048,Abaeté,Sin sio,82,,normal,RSSSF
+2006-0049,Águia,Giovani,10,,normal,RSSSF
+2006-0049,Paysandu,Robgol,93,,normal,RSSSF
+2006-0050,Remo,Daniel,8,,normal,RSSSF
+2006-0051,Castanhal,Fabinho Paulista,10,,normal,RSSSF
+2006-0052,Águia,Lamartine,8,,normal,RSSSF
+2006-0052,Águia,Lamartine,65,,normal,RSSSF
+2006-0052,Abaeté,Cleyson Rato,22,,normal,RSSSF
+2006-0052,Abaeté,Euller/CTA,30,,normal,RSSSF
+2006-0052,Abaeté,Sin sio,46,,normal,RSSSF
+2006-0058,Ananindeua,Rico,38,,normal,RSSSF
+2006-0058,Ananindeua,Souza,50,,normal,RSSSF
+2006-0058,Ananindeua,Marsal,78,,normal,RSSSF
+2006-0058,Ananindeua,Marsal,89,,normal,RSSSF
+2006-0080,Sport Belém,Maraj,8,,normal,RSSSF
+2006-0081,Bragantino-PA,Amaral,75,,normal,RSSSF
+2006-0082,Águia,Den lson,10,,normal,RSSSF
+2006-0086,Pedreira-PA,Nuno,35,,normal,RSSSF
+2006-0088,Águia,Alan,17,,normal,RSSSF
+2006-0088,Águia,Den lson,41,,normal,RSSSF
+2006-0088,Águia,Ca ula,75,,normal,RSSSF
+2006-0088,Izabelense,Glauber,25,,normal,RSSSF
+2006-0088,Izabelense,Cl udio Galv o,90,1,normal,RSSSF
+2006-0089,Ananindeua,Davi,47,,normal,RSSSF
+2006-0091,Castanhal,??,,,normal,RSSSF
+2006-0091,Castanhal,??,,,normal,RSSSF
+2006-0091,Castanhal,Ded,78,,normal,RSSSF
+2006-0092,Vênus-PA,??,,,normal,RSSSF
+2006-0092,Vênus-PA,??,,,normal,RSSSF
+2006-0092,Vênus-PA,Mar al,87,,normal,RSSSF
+2006-0092,Vênus-PA,Mar al,90,1,normal,RSSSF
+2006-0092,Tiradentes-PA,William,55,,normal,RSSSF
+2006-0092,Tiradentes-PA,Magnum,75,,normal,RSSSF
+2006-0093,Bragantino-PA,Amaral,47,,normal,RSSSF
+2006-0093,Bragantino-PA,Gleidson,76,,normal,RSSSF
+2006-0093,Izabelense,Kello,84,,normal,RSSSF
+2006-0094,Pedreira-PA,Biro,72,,normal,RSSSF
+2006-0094,Pedreira-PA,Trindade,74,,normal,RSSSF
+2006-0094,Sport Belém,Jaj,70,,normal,RSSSF
+2006-0096,Águia,Moacri,32,,normal,RSSSF
+2006-0096,Águia,Ga cho,90,4,normal,RSSSF
+2006-0102,Ananindeua,Davi,60,,normal,RSSSF
+2006-0102,Tuna Luso,Paulo de Tar o,73,,normal,RSSSF
+2006-0102,Tuna Luso,Be,74,,normal,RSSSF
+2006-0105,Ananindeua,Marituba,46,,normal,RSSSF
+2006-0105,Castanhal,Edcl ber,74,,normal,RSSSF
+2006-0106,Paysandu,Rodrigo Felix,45,,normal,RSSSF
+2006-0106,Paysandu,Silvio,15,,normal,RSSSF
+2006-0106,Ananindeua,Soares,6,,normal,RSSSF
+2006-0107,Ananindeua,Rico,27,,normal,RSSSF
+2006-0107,Ananindeua,Jeferson,85,,normal,RSSSF
+2006-0107,Ananindeua,Jeferson,89,,normal,RSSSF
+2006-0107,Paysandu,Bal o,9,,normal,RSSSF
+2006-0107,Paysandu,Guto,77,,normal,RSSSF
+2007-0001,Vênus-PA,Beto,1,,normal,RSSSF
+2007-0001,Bragantino-PA,Cléber,41,,normal,RSSSF
+2007-0001,Bragantino-PA,Filho,44,,normal,RSSSF
+2007-0002,Águia,Silas,10,,normal,RSSSF
+2007-0002,Águia,Bola,90,1,penalti,RSSSF
+2007-0004,Tuna Luso,Hallace,57,,normal,RSSSF
+2007-0004,Tuna Luso,Erick,77,,penalti,RSSSF
+2007-0004,Sport Belém,Johny,90,3,normal,RSSSF
+2007-0005,Vênus-PA,Rico,67,,normal,RSSSF
+2007-0007,Águia,Silas,37,,normal,RSSSF
+2007-0007,Águia,Silas,55,,normal,RSSSF
+2007-0007,Águia,Silas,65,,normal,RSSSF
+2007-0007,Águia,Gustavo,52,,normal,RSSSF
+2007-0007,Águia,Geovane,72,,normal,RSSSF
+2007-0007,Águia,Lamartine,89,,normal,RSSSF
+2007-0007,Tiradentes-PA,Davi,74,,normal,RSSSF
+2007-0008,São Raimundo-PA,Ricardo,19,,normal,RSSSF
+2007-0008,São Raimundo-PA,Ricardo,70,,normal,RSSSF
+2007-0008,Vila Rica,Tiago,2,,normal,RSSSF
+2007-0008,Vila Rica,Marcelo Lemos,65,,penalti,RSSSF
+2007-0009,Tiradentes-PA,Gilson Motor,38,,normal,RSSSF
+2007-0009,Tiradentes-PA,Jônathas,82,,normal,RSSSF
+2007-0009,Vila Rica,Anderson,49,,normal,RSSSF
+2007-0010,Vênus-PA,Emerson Bala,46,,normal,RSSSF
+2007-0010,Vênus-PA,Wellington,77,,normal,RSSSF
+2007-0010,São Raimundo-PA,João Pedro,39,,penalti,RSSSF
+2007-0011,Águia,Gustavo,28,,normal,RSSSF
+2007-0011,Águia,Gustavo,90,1,penalti,RSSSF
+2007-0011,Águia,Silas,78,,normal,RSSSF
+2007-0011,Tuna Luso,Erick,52,,penalti,RSSSF
+2007-0011,Tuna Luso,Hallace,71,,normal,RSSSF
+2007-0012,Bragantino-PA,Lopes,28,,normal,RSSSF
+2007-0012,Bragantino-PA,Mocajuba,84,,normal,RSSSF
+2007-0012,Sport Belém,Zezé,86,,normal,RSSSF
+2007-0013,Abaeté,Marçal,29,,normal,RSSSF
+2007-0013,Abaeté,Ciro,76,,normal,RSSSF
+2007-0014,Ananindeua,Joãozinho,64,,normal,RSSSF
+2007-0014,Ananindeua,Joãozinho,67,,normal,RSSSF
+2007-0014,Ananindeua,Leandrinho,73,,penalti,RSSSF
+2007-0014,Pedreira-PA,Fábio,17,,normal,RSSSF
+2007-0014,Pedreira-PA,Luiz Carlos Trindade,90,3,normal,RSSSF
+2007-0015,Paysandu,Marcelo Maciel,70,,normal,RSSSF
+2007-0016,Remo,Felipe Mamão,9,,normal,RSSSF
+2007-0016,Remo,Jóbson,20,,penalti,RSSSF
+2007-0016,Remo,Jóbson,90,1,normal,RSSSF
+2007-0016,Remo,Hélcio,53,,normal,RSSSF
+2007-0016,Remo,Hélcio,70,,normal,RSSSF
+2007-0017,Castanhal,Pretão,11,,normal,RSSSF
+2007-0017,Abaeté,Torrô,22,,normal,RSSSF
+2007-0018,Bragantino-PA,Amaral,23,,normal,RSSSF
+2007-0019,Bragantino-PA,Cametá,58,,normal,RSSSF
+2007-0019,Bragantino-PA,Max,80,,normal,RSSSF
+2007-0020,Tuna Luso,Márcio Belém,34,,normal,RSSSF
+2007-0021,Paysandu,Nélio,12,,normal,RSSSF
+2007-0021,Paysandu,Zé Augusto,62,,normal,RSSSF
+2007-0022,Ananindeua,Bruno Rangel,,,contra,RSSSF
+2007-0024,Paysandu,Wellington Paulo,21,,penalti,RSSSF
+2007-0024,Paysandu,Zé Augusto,79,,normal,RSSSF
+2007-0024,Vênus-PA,Meiote,9,,normal,RSSSF
+2007-0024,Vênus-PA,Beto,53,,normal,RSSSF
+2007-0025,Tuna Luso,Marcelo Lemos,2,,normal,RSSSF
+2007-0025,Tuna Luso,João Luis,22,,penalti,RSSSF
+2007-0025,Águia,Silas,33,,normal,RSSSF
+2007-0026,Abaeté,Ró,84,,normal,RSSSF
+2007-0026,Ananindeua,Fabinho Fontes,37,,normal,RSSSF
+2007-0026,Ananindeua,Leandrinho,58,,normal,RSSSF
+2007-0026,Ananindeua,Bruno Rangel,88,,normal,RSSSF
+2007-0028,Remo,George Silva,57,,falta,RSSSF
+2007-0028,Remo,Bironga,,,contra,RSSSF
+2007-0029,Paysandu,Marcelo Maciel,24,,normal,RSSSF
+2007-0029,Paysandu,Wellington Paulo,39,,normal,RSSSF
+2007-0029,Abaeté,Torrô,31,,normal,RSSSF
+2007-0029,Abaeté,Torrô,90,3,normal,RSSSF
+2007-0029,Abaeté,João Pedro,90,2,falta,RSSSF
+2007-0030,Bragantino-PA,Igor,16,,normal,RSSSF
+2007-0031,Ananindeua,Fabinho Fontes,34,,normal,RSSSF
+2007-0031,Ananindeua,Leandrinho,36,,penalti,RSSSF
+2007-0031,Ananindeua,Bruno Rangel,43,,normal,RSSSF
+2007-0031,Ananindeua,Bruno Rangel,76,,normal,RSSSF
+2007-0031,Ananindeua,Joãozinho,64,,normal,RSSSF
+2007-0031,Vênus-PA,Edenilson,88,,penalti,RSSSF
+2007-0032,Pedreira-PA,Fábio,82,,normal,RSSSF
+2007-0032,Castanhal,Ricardo Henrique,28,,normal,RSSSF
+2007-0032,Castanhal,Edilson,72,,normal,RSSSF
+2007-0033,Tuna Luso,Halysson,48,,normal,RSSSF
+2007-0035,Pedreira-PA,Cláudio Gavião,52,,normal,RSSSF
+2007-0036,Ananindeua,Joãozinho,69,,normal,RSSSF
+2007-0037,Águia,Caçula,85,,normal,RSSSF
+2007-0038,Paysandu,Paulinho,63,,normal,RSSSF
+2007-0038,Remo,Xavier,76,,normal,RSSSF
+2007-0039,Águia,Djavan,77,,normal,RSSSF
+2007-0039,Águia,Euller,90,2,normal,RSSSF
+2007-0059,Vila Rica,Marcelo Lemos,30,,normal,RSSSF
+2007-0059,Bragantino-PA,Rinaldo Capanema,70,,normal,RSSSF
+2007-0061,Tiradentes-PA,Marajó,18,,normal,RSSSF
+2007-0062,São Raimundo-PA,Tango,57,,normal,RSSSF
+2007-0064,São Raimundo-PA,Petrolina,48,,normal,RSSSF
+2007-0065,Sport Belém,Rogério,47,,normal,RSSSF
+2007-0065,Sport Belém,Rogério,59,,normal,RSSSF
+2007-0065,Sport Belém,Jair,71,,penalti,RSSSF
+2007-0065,Sport Belém,Jair,85,,normal,RSSSF
+2007-0065,Abaeté,Índio,25,,normal,RSSSF
+2007-0066,Bragantino-PA,Cametá,27,,normal,RSSSF
+2007-0066,Bragantino-PA,Macapá,48,,normal,RSSSF
+2007-0066,Pedreira-PA,Nuno,2,,normal,RSSSF
+2007-0069,São Raimundo-PA,João Pedro,51,,normal,RSSSF
+2007-0070,Vila Rica,Mocotó,89,,normal,RSSSF
+2007-0071,Vênus-PA,Rico,90,,normal,RSSSF
+2007-0072,Tuna Luso,Beá,30,,normal,RSSSF
+2007-0072,Tuna Luso,Paulo de Tarso,64,,normal,RSSSF
+2007-0072,Bragantino-PA,Filho,82,,normal,RSSSF
+2007-0073,Abaeté,Marçal,31,,normal,RSSSF
+2007-0073,Abaeté,Sinésio,90,7,penalti,RSSSF
+2007-0073,Tiradentes-PA,Marajó,44,,normal,RSSSF
+2007-0074,Pedreira-PA,Ronaldão,34,,normal,RSSSF
+2007-0074,Pedreira-PA,Itupiranga,55,,normal,RSSSF
+2007-0075,Bragantino-PA,Max,43,,penalti,RSSSF
+2007-0075,Tiradentes-PA,Elvis,,,normal,RSSSF
+2007-0076,Sport Belém,Rogério,1,,normal,RSSSF
+2007-0076,Sport Belém,Rogério,71,,normal,RSSSF
+2007-0076,Águia,Emerson,46,,normal,RSSSF
+2007-0077,Abaeté,Ivan,4,,normal,RSSSF
+2007-0077,Abaeté,Marçal,67,,normal,RSSSF
+2007-0080,Vila Rica,Marcelo Lemos,68,,normal,RSSSF
+2007-0080,Vila Rica,Siqueirinha,88,,normal,RSSSF
+2007-0080,Tuna Luso,Erick,27,,penalti,RSSSF
+2007-0080,Tuna Luso,Élcio,29,,normal,RSSSF
+2007-0080,Tuna Luso,Élcio,38,,normal,RSSSF
+2007-0080,Tuna Luso,Beá,59,,normal,RSSSF
+2007-0080,Tuna Luso,Beá,79,,normal,RSSSF
+2007-0081,Pedreira-PA,Luiz Carlos Trindade,17,,normal,RSSSF
+2007-0081,Pedreira-PA,Cláudio Gavião,65,,penalti,RSSSF
+2007-0082,Tiradentes-PA,Marajó,62,,penalti,RSSSF
+2007-0083,Águia,Everton,7,,normal,RSSSF
+2007-0083,Águia,Silas,52,,normal,RSSSF
+2007-0083,Abaeté,Ivan,16,,normal,RSSSF
+2007-0083,Abaeté,Denílson,22,,normal,RSSSF
+2007-0085,Tiradentes-PA,Valdir Hiroshi,72,,normal,RSSSF
+2007-0085,Vênus-PA,Rico,22,,normal,RSSSF
+2007-0086,Tuna Luso,Élcio,35,,normal,RSSSF
+2007-0087,Pedreira-PA,Luiz Carlos Trindade,22,,normal,RSSSF
+2007-0088,Abaeté,Emilson,11,,normal,RSSSF
+2007-0088,Abaeté,Emilson,54,,normal,RSSSF
+2007-0088,Abaeté,Denílson,13,,normal,RSSSF
+2007-0088,Abaeté,Denílson,24,,normal,RSSSF
+2007-0089,Tuna Luso,Hallace,23,,normal,RSSSF
+2007-0090,Vênus-PA,Wellington,28,,normal,RSSSF
+2007-0090,Águia,Lamartine,11,,normal,RSSSF
+2007-0091,Pedreira-PA,Cláudio Gavião,49,,normal,RSSSF
+2007-0091,Pedreira-PA,Cláudio Gavião,70,,normal,RSSSF
+2007-0091,Tiradentes-PA,Keveson,62,,normal,RSSSF
+2007-0092,Bragantino-PA,Amaral,33,,normal,RSSSF
+2007-0092,Bragantino-PA,Cametá,51,,normal,RSSSF
+2007-0092,Bragantino-PA,Paulinho,77,,normal,RSSSF
+2007-0093,Sport Belém,Eduardo,72,,normal,RSSSF
+2007-0096,Ananindeua,Joãozinho,55,,normal,RSSSF
+2007-0137,Paysandu,Róbson,,,normal,RSSSF
+2007-0137,Paysandu,Róbson,,,normal,RSSSF
+2007-0137,Paysandu,Flamel,,,normal,RSSSF
+2007-0137,Castanhal,Róbson,,,normal,RSSSF
+2007-0137,Castanhal,Edilson,,,normal,RSSSF
+2007-0140,Castanhal,Déo,,,normal,RSSSF
+2007-0140,Castanhal,Déo,,,normal,RSSSF
+2007-0140,Castanhal,Ceará,,,normal,RSSSF
+2007-0143,Remo,André Astorga,,,normal,RSSSF
+2007-0144,Ananindeua,Fabinho Fontes,,,normal,RSSSF
+2007-0144,Paysandu,Róbson,,,normal,RSSSF
+2007-0144,Paysandu,Róbson,,,normal,RSSSF
+2007-0144,Paysandu,Róbson,,,normal,RSSSF
+2007-0144,Paysandu,Paulinho,,,normal,RSSSF
+2007-0144,Paysandu,Arcelino,,,normal,RSSSF
+2007-0144,Paysandu,Alexandre,,,normal,RSSSF
+2009-0001,Tiradentes-PA,Kevson,3,,normal,RSSSF
+2009-0001,Bragantino-PA,Déo Curuçá,89,,normal,RSSSF
+2009-0002,Castanhal,Vadson,20,,normal,RSSSF
+2009-0002,Castanhal,Marlon,90,2,normal,RSSSF
+2009-0002,Carajás,Nélio,39,,normal,RSSSF
+2009-0003,Sport Belém,Hugo de León,34,,normal,RSSSF
+2009-0005,Pinheirense,Juba,60,,normal,RSSSF
+2009-0005,Pinheirense,Juba,89,,normal,RSSSF
+2009-0006,Carajás,Nélio,88,,normal,RSSSF
+2009-0007,Bragantino-PA,Felipe,64,,falta,RSSSF
+2009-0007,Pedreira-PA,Sandro Tracuá,71,,normal,RSSSF
+2009-0007,Pedreira-PA,Neguinho,76,,normal,RSSSF
+2009-0007,Pedreira-PA,Juca,86,,normal,RSSSF
+2009-0008,Vila Rica,Gil,24,,normal,RSSSF
+2009-0009,Pinheirense,Rafael,39,,normal,RSSSF
+2009-0009,Sport Belém,Hugo de León,38,,normal,RSSSF
+2009-0010,Castanhal,Marlon,3,,falta,RSSSF
+2009-0010,Tuna Luso,Nicola,90,,normal,RSSSF
+2009-0011,Carajás,Hallace,49,,normal,RSSSF
+2009-0011,Carajás,Hallace,86,,normal,RSSSF
+2009-0011,Carajás,Hallace,90,,normal,RSSSF
+2009-0012,Pinheirense,Juba,66,,normal,RSSSF
+2009-0012,Castanhal,Edilson,50,,normal,RSSSF
+2009-0013,Pedreira-PA,Tabu,62,,normal,RSSSF
+2009-0013,Pedreira-PA,Edvaldo,78,,normal,RSSSF
+2009-0013,Tiradentes-PA,Maracanã,8,,normal,RSSSF
+2009-0013,Tiradentes-PA,Maracanã,32,,normal,RSSSF
+2009-0014,Sport Belém,Hugo de Leon,54,,normal,RSSSF
+2009-0014,São Raimundo-PA,Helcio,5,,normal,RSSSF
+2009-0014,São Raimundo-PA,Vanderlei,51,,normal,RSSSF
+2009-0014,São Raimundo-PA,Vanderlei,88,,normal,RSSSF
+2009-0015,Tuna Luso,Tonhão,5,,contra,RSSSF
+2009-0015,Vila Rica,Biro-Biro,64,,normal,RSSSF
+2009-0015,Vila Rica,Eduardo,69,,normal,RSSSF
+2009-0016,Castanhal,Marcelo Maciel,18,,normal,RSSSF
+2009-0017,Bragantino-PA,Déo Curuçá,23,,normal,RSSSF
+2009-0017,Bragantino-PA,Déo Curuçá,64,,normal,RSSSF
+2009-0018,Carajás,Paulinho,49,,normal,RSSSF
+2009-0018,Sport Belém,Meiote,45,2,normal,RSSSF
+2009-0019,Pedreira-PA,Tabu,51,,normal,RSSSF
+2009-0019,São Raimundo-PA,Divanor,38,,normal,RSSSF
+2009-0019,São Raimundo-PA,Lamartine,90,,normal,RSSSF
+2009-0020,Tiradentes-PA,Maracanã,75,,normal,RSSSF
+2009-0020,Tiradentes-PA,Flávio,90,,falta,RSSSF
+2009-0020,Pinheirense,Cleberton,26,,normal,RSSSF
+2009-0020,Pinheirense,Alexandre,45,,normal,RSSSF
+2009-0021,Vila Rica,Biro-Biro,22,,normal,RSSSF
+2009-0021,Vila Rica,Levi,70,,normal,RSSSF
+2009-0022,Sport Belém,Ari,35,,normal,RSSSF
+2009-0022,Sport Belém,Meiote,45,,normal,RSSSF
+2009-0022,Pedreira-PA,Tabu,53,,normal,RSSSF
+2009-0022,Pedreira-PA,Róbson,77,,normal,RSSSF
+2009-0023,Carajás,Hallace,5,,penalti,RSSSF
+2009-0023,Carajás,Hallace,33,,penalti,RSSSF
+2009-0023,Carajás,Hallace,81,,normal,RSSSF
+2009-0023,Carajás,Rubran,12,,normal,RSSSF
+2009-0023,Carajás,Nélio,25,,normal,RSSSF
+2009-0023,Pinheirense,Juba,61,,normal,RSSSF
+2009-0024,São Raimundo-PA,Vanderlei,47,,normal,RSSSF
+2009-0024,Tuna Luso,Timico,90,2,normal,RSSSF
+2009-0025,Castanhal,Tiago,74,,normal,RSSSF
+2009-0026,Vila Rica,Mocajuba,42,,normal,RSSSF
+2009-0026,Pinheirense,Adson,3,,falta,RSSSF
+2009-0027,Castanhal,Flamel,6,,penalti,RSSSF
+2009-0027,Castanhal,Flamel,90,1,normal,RSSSF
+2009-0027,Castanhal,Marlon,26,,normal,RSSSF
+2009-0027,Castanhal,Tiago,67,,normal,RSSSF
+2009-0027,Castanhal,Tiago,68,,normal,RSSSF
+2009-0028,Tuna Luso,Paulinho,35,,falta,RSSSF
+2009-0028,Tuna Luso,Paulinho,45,1,normal,RSSSF
+2009-0028,Tuna Luso,Cássio,65,,normal,RSSSF
+2009-0028,Tuna Luso,Júnior Moraes,86,,normal,RSSSF
+2009-0029,Sport Belém,Rico,50,,penalti,RSSSF
+2009-0029,Sport Belém,Rico,83,,penalti,RSSSF
+2009-0029,Bragantino-PA,Déo Curuçá,15,,normal,RSSSF
+2009-0029,Bragantino-PA,Nedo,73,,normal,RSSSF
+2009-0029,Bragantino-PA,Hiago,90,,normal,RSSSF
+2009-0030,São Raimundo-PA,Frizo,14,,normal,RSSSF
+2009-0030,Carajás,Nélio,85,,normal,RSSSF
+2009-0031,Pedreira-PA,Tabu,62,,normal,RSSSF
+2009-0031,Vila Rica,Biro-Brio,39,,normal,RSSSF
+2009-0031,Vila Rica,Biro-Brio,48,,normal,RSSSF
+2009-0031,Vila Rica,Marçal,67,,normal,RSSSF
+2009-0032,Bragantino-PA,Robério,5,,normal,RSSSF
+2009-0032,Bragantino-PA,Diego Silva,82,,normal,RSSSF
+2009-0032,Bragantino-PA,Balaio,84,,normal,RSSSF
+2009-0032,Pinheirense,Danielzinho,14,,normal,RSSSF
+2009-0033,Tuna Luso,Eric,78,,normal,RSSSF
+2009-0034,Castanhal,Edilson,54,,normal,RSSSF
+2009-0034,Castanhal,Flamel,76,,penalti,RSSSF
+2009-0035,Sport Belém,Garrinchinha,89,,normal,RSSSF
+2009-0036,Pinheirense,Hallace,36,,normal,RSSSF
+2009-0036,Pinheirense,Hallace,83,,normal,RSSSF
+2009-0036,Pinheirense,Jailson,43,,normal,RSSSF
+2009-0036,Pinheirense,Adson,65,,falta,RSSSF
+2009-0036,Pinheirense,Juba,67,,penalti,RSSSF
+2009-0036,Pedreira-PA,Tabu,34,,normal,RSSSF
+2009-0036,Pedreira-PA,Edvaldo,48,,normal,RSSSF
+2009-0037,Bragantino-PA,Déo Curuçá,18,,normal,RSSSF
+2009-0037,Castanhal,Edilson,45,,normal,RSSSF
+2009-0037,Castanhal,Flamel,62,,normal,RSSSF
+2009-0040,São Raimundo-PA,Vanderlei,16,,normal,RSSSF
+2009-0040,São Raimundo-PA,Lamartine,50,,normal,RSSSF
+2009-0040,Tiradentes-PA,Henrique,80,,normal,RSSSF
+2009-0041,Vila Rica,Davi,24,,contra,RSSSF
+2009-0041,Vila Rica,Cametazinho,85,,normal,RSSSF
+2009-0042,Carajás,Rafael Oliveira,8,,normal,RSSSF
+2009-0042,Carajás,Rafael Oliveira,17,,normal,RSSSF
+2009-0042,Carajás,Nélio,43,,normal,RSSSF
+2009-0042,Carajás,Preto Barcarena,60,,normal,RSSSF
+2009-0042,Carajás,Moísés,80,,normal,RSSSF
+2009-0042,Pedreira-PA,Edvaldo,39,,normal,RSSSF
+2009-0043,São Raimundo-PA,Sidvan,46,,normal,RSSSF
+2009-0043,São Raimundo-PA,Tarta,73,,normal,RSSSF
+2009-0043,São Raimundo-PA,Adailson,80,,normal,RSSSF
+2009-0043,Bragantino-PA,Diego Silva,16,,normal,RSSSF
+2009-0043,Bragantino-PA,Déo Curuçá,59,,normal,RSSSF
+2009-0045,Tuna Luso,Cássio,7,,normal,RSSSF
+2009-0045,Tuna Luso,Cássio,24,,normal,RSSSF
+2009-0045,Tuna Luso,Fabinho,82,,normal,RSSSF
+2009-0045,Tuna Luso,Michel,88,,normal,RSSSF
+2009-0046,Paysandu,Zé Augusto,81,,normal,RSSSF
+2009-0046,Paysandu,Zeziel,87,,normal,RSSSF
+2009-0048,Águia,Flamel,43,,penalti,RSSSF
+2009-0048,Águia,Léo Rosa,78,,normal,RSSSF
+2009-0048,Paysandu,Reinaldo,8,,normal,RSSSF
+2009-0049,São Raimundo-PA,Tinha,16,,normal,RSSSF
+2009-0049,São Raimundo-PA,Garrinchinha,77,,normal,RSSSF
+2009-0049,Ananindeua,Souza,87,,penalti,RSSSF
+2009-0052,Paysandu,Rossini,4,,penalti,RSSSF
+2009-0052,Paysandu,Rafael Oliveira,56,,normal,RSSSF
+2009-0052,Paysandu,Rafael Oliveira,69,,normal,RSSSF
+2009-0052,Paysandu,Zé Carlos,75,,normal,RSSSF
+2009-0052,Vila Rica,Biro-Biro,60,,normal,RSSSF
+2009-0052,Vila Rica,Pituta,87,,normal,RSSSF
+2009-0052,Vila Rica,Mocajuba,90,1,falta,RSSSF
+2009-0053,Ananindeua,Déo Curuçá,9,,normal,RSSSF
+2009-0053,Ananindeua,Soares,39,,normal,RSSSF
+2009-0053,Ananindeua,Dudu,53,,normal,RSSSF
+2009-0053,Castanhal,Claudinei,36,,normal,RSSSF
+2009-0053,Castanhal,Jean Macapá,63,,normal,RSSSF
+2009-0053,Castanhal,Ceará,73,,normal,RSSSF
+2009-0054,Águia,Marabá,15,,normal,RSSSF
+2009-0054,Águia,Léo,29,,normal,RSSSF
+2009-0054,Águia,Flamel,39,,normal,RSSSF
+2009-0054,Águia,Felipe,42,,normal,RSSSF
+2009-0054,Águia,Felipe,56,,normal,RSSSF
+2009-0054,Carajás,Japonês,4,,normal,RSSSF
+2009-0054,Carajás,Rodinelli,62,,normal,RSSSF
+2009-0055,Remo,Filho,58,,contra,RSSSF
+2009-0055,São Raimundo-PA,Hélcio,4,,normal,RSSSF
+2009-0055,São Raimundo-PA,Hélcio,45,,normal,RSSSF
+2009-0055,São Raimundo-PA,Michel,17,,normal,RSSSF
+2009-0055,São Raimundo-PA,João Pedro,54,,normal,RSSSF
+2009-0055,São Raimundo-PA,João Pedro,73,,normal,RSSSF
+2009-0057,Vila Rica,Daniel,72,,normal,RSSSF
+2009-0058,Remo,Bruno Andrade,45,2,normal,RSSSF
+2009-0058,Remo,Marlon,78,,normal,RSSSF
+2009-0059,Águia,Aleilson,34,,normal,RSSSF
+2009-0059,Águia,Flamel,48,,falta,RSSSF
+2009-0059,São Raimundo-PA,Michel,50,,normal,RSSSF
+2009-0059,São Raimundo-PA,Hugo de Leon,51,,normal,RSSSF
+2009-0060,Remo,Bruno Oliveira,9,,normal,RSSSF
+2009-0060,Remo,Hellington,80,,normal,RSSSF
+2009-0060,Vila Rica,Robinho,21,,normal,RSSSF
+2009-0060,Vila Rica,Ró,59,,normal,RSSSF
+2009-0061,Ananindeua,Joãozinho,45,,normal,RSSSF
+2009-0061,Ananindeua,Joãozinho,62,,normal,RSSSF
+2009-0061,Ananindeua,Joãozinho,82,,normal,RSSSF
+2009-0062,Paysandu,Zé Augusto,49,,normal,RSSSF
+2009-0062,Paysandu,Mael,60,,normal,RSSSF
+2009-0062,Paysandu,Rafael Oliveira,71,,normal,RSSSF
+2009-0062,Paysandu,Rossini,79,,normal,RSSSF
+2009-0062,Carajás,Moisés,13,,normal,RSSSF
+2009-0063,São Raimundo-PA,Hélcio,,,normal,RSSSF
+2009-0108,Vila Rica,Willian,22,,normal,RSSSF
+2009-0108,Vila Rica,Ro,84,,normal,RSSSF
+2009-0108,Carajás,Japonês,36,,penalti,RSSSF
+2009-0116,São Raimundo-PA,Marabá,60,,normal,RSSSF
+2009-0116,Paysandu,Zeziel,26,,normal,RSSSF
+2009-0116,Paysandu,Zeziel,45,,normal,RSSSF
+2009-0116,Paysandu,Reinaldo,34,,normal,RSSSF
+2009-0116,Paysandu,Aldivan,37,,normal,RSSSF
+2009-0116,Paysandu,Hallax,73,,normal,RSSSF
+2009-0116,Paysandu,Paulo de Tarso,90,,normal,RSSSF
+2009-0117,Paysandu,Aldivan,40,,normal,RSSSF
+2009-0117,Paysandu,Zeziel,64,,normal,RSSSF
+2009-0117,Paysandu,Zeziel,75,,normal,RSSSF
+2009-0117,São Raimundo-PA,Trindade,32,,normal,RSSSF
+2009-0117,São Raimundo-PA,Garrinchinha,72,,normal,RSSSF
+2010-0001,Paysandu,Moisés,90,1,normal,RSSSF
+2010-0001,Paysandu,Sandro,90,,penalti,RSSSF
+2010-0001,Independente Tucuruí,Ró,68,,normal,RSSSF
+2010-0002,Cametá,Jales,45,,normal,RSSSF
+2010-0002,Cametá,Dudu,90,2,normal,RSSSF
+2010-0002,Águia,Jailson,7,,normal,RSSSF
+2010-0003,Remo,Fabrício Carvalho,6,,normal,RSSSF
+2010-0003,Remo,Gian,28,,normal,RSSSF
+2010-0003,Remo,Raul,37,,normal,RSSSF
+2010-0003,Remo,Vélber,62,,penalti,RSSSF
+2010-0003,Remo,Samir,78,,normal,RSSSF
+2010-0003,Remo,Samir,88,,normal,RSSSF
+2010-0004,Ananindeua,Marituba,46,,normal,RSSSF
+2010-0004,Ananindeua,Mocajuba,52,,normal,RSSSF
+2010-0004,Ananindeua,Joãozinho,64,,normal,RSSSF
+2010-0004,Ananindeua,Joãozinho,75,,normal,RSSSF
+2010-0004,Águia,Soares,,,normal,RSSSF
+2010-0004,Águia,Aldivan,54,,normal,RSSSF
+2010-0004,Águia,Daniel,85,,normal,RSSSF
+2010-0005,Santa Rosa,Welington,16,,normal,RSSSF
+2010-0006,Cametá,Paulo de Tarso,34,,normal,RSSSF
+2010-0006,Remo,Marciano,66,,normal,RSSSF
+2010-0006,Remo,Marciano,85,,normal,RSSSF
+2010-0007,Santa Rosa,Jefferson,38,,normal,RSSSF
+2010-0007,Paysandu,Sandro,23,,penalti,RSSSF
+2010-0008,Independente Tucuruí,Euller,7,,falta,RSSSF
+2010-0009,Paysandu,Moisés,82,,normal,RSSSF
+2010-0009,Paysandu,Luciano Dias,87,,normal,RSSSF
+2010-0009,Ananindeua,Fabinho,68,,normal,RSSSF
+2010-0010,Águia,Daniel,90,,normal,RSSSF
+2010-0010,São Raimundo-PA,Branco,26,,normal,RSSSF
+2010-0011,Remo,Velber,6,,normal,RSSSF
+2010-0011,Remo,Velber,34,,normal,RSSSF
+2010-0012,Independente Tucuruí,Da Costa,87,,normal,RSSSF
+2010-0012,Cametá,Paulinho Pitbull,32,,normal,RSSSF
+2010-0013,Cametá,Rodrigão,90,3,normal,RSSSF
+2010-0013,São Raimundo-PA,Max Jari,54,,normal,RSSSF
+2010-0014,Águia,Charles,10,,normal,RSSSF
+2010-0014,Águia,Douglas,24,,normal,RSSSF
+2010-0015,Ananindeua,Cleidir,37,,normal,RSSSF
+2010-0015,Independente Tucuruí,Lima,47,,falta,RSSSF
+2010-0015,Independente Tucuruí,Lima,59,,falta,RSSSF
+2010-0015,Independente Tucuruí,Euller,85,,falta,RSSSF
+2010-0016,Paysandu,Moisés,45,,normal,RSSSF
+2010-0016,Remo,Vélber,45,1,normal,RSSSF
+2010-0021,Remo,Marciano,25,,normal,RSSSF
+2010-0021,Remo,Samir,89,,normal,RSSSF
+2010-0021,Remo,Samir,90,2,normal,RSSSF
+2010-0021,São Raimundo-PA,Branco,20,,normal,RSSSF
+2010-0023,Águia,Samuel Lopes,22,,normal,RSSSF
+2010-0023,Águia,Bernardo,45,1,normal,RSSSF
+2010-0023,Águia,Soares,79,,penalti,RSSSF
+2010-0023,Independente Tucuruí,Euller,53,,penalti,RSSSF
+2010-0023,Independente Tucuruí,Ró,60,,normal,RSSSF
+2010-0023,Independente Tucuruí,Diego Silva,61,,normal,RSSSF
+2010-0023,Independente Tucuruí,Jean Carlos,72,,normal,RSSSF
+2010-0024,Santa Rosa,Marclésio,33,,normal,RSSSF
+2010-0024,Santa Rosa,Marclésio,65,,normal,RSSSF
+2010-0024,Santa Rosa,Kevson,46,,normal,RSSSF
+2010-0024,Ananindeua,Júnior Belém,12,,normal,RSSSF
+2010-0024,Ananindeua,Marituba,48,,normal,RSSSF
+2010-0031,Paysandu,Didi,17,,normal,RSSSF
+2010-0031,Paysandu,Didi,40,,normal,RSSSF
+2010-0031,Paysandu,Moisés,34,,normal,RSSSF
+2010-0031,Paysandu,Moisés,89,,normal,RSSSF
+2010-0031,Remo,Marciano,44,,penalti,RSSSF
+2010-0031,Remo,Heliton,53,,normal,RSSSF
+2010-0033,Independente Tucuruí,Marçal,53,,normal,RSSSF
+2010-0033,Independente Tucuruí,Marçal,56,,normal,RSSSF
+2010-0033,Independente Tucuruí,Lima,66,,penalti,RSSSF
+2010-0033,Paysandu,Bruno Rangel,11,,penalti,RSSSF
+2010-0033,Paysandu,Bruno Rangel,78,,normal,RSSSF
+2010-0033,Paysandu,Rogério Corrêa,59,,normal,RSSSF
+2010-0034,Águia,Jales,89,,normal,RSSSF
+2010-0035,Santa Rosa,Erik,21,,normal,RSSSF
+2010-0035,São Raimundo-PA,Ítalo,62,,normal,RSSSF
+2010-0035,São Raimundo-PA,Ítalo,90,,normal,RSSSF
+2010-0036,Ananindeua,Gegê,58,,normal,RSSSF
+2010-0036,Ananindeua,Joãozinho,64,,normal,RSSSF
+2010-0036,Remo,Júnior Belém,4,,contra,RSSSF
+2010-0036,Remo,Marciano,54,,normal,RSSSF
+2010-0036,Remo,Vélber,89,,normal,RSSSF
+2010-0037,Paysandu,Moisés,24,,normal,RSSSF
+2010-0037,Paysandu,Bruno Rangel,77,,normal,RSSSF
+2010-0038,Independente Tucuruí,Marçal,49,,normal,RSSSF
+2010-0038,Independente Tucuruí,Carlo,52,,normal,RSSSF
+2010-0038,São Raimundo-PA,Ítalo,71,,normal,RSSSF
+2010-0038,São Raimundo-PA,Carlão,90,4,normal,RSSSF
+2010-0039,Cametá,Torrô,45,,normal,RSSSF
+2010-0040,Águia,Samuel Lopes,43,,penalti,RSSSF
+2010-0040,Águia,Samuel Lopes,49,,normal,RSSSF
+2010-0040,Ananindeua,Gegê,53,,falta,RSSSF
+2010-0041,Cametá,João Gomes,68,,normal,RSSSF
+2010-0041,Independente Tucuruí,Adelson,28,,normal,RSSSF
+2010-0041,Independente Tucuruí,Albertinho,83,,normal,RSSSF
+2010-0042,Águia,Wando,63,,normal,RSSSF
+2010-0043,Ananindeua,Kanu,83,,normal,RSSSF
+2010-0043,Paysandu,Bruno Rangel,76,,normal,RSSSF
+2010-0043,Paysandu,Zé Augusto,82,,normal,RSSSF
+2010-0044,Santa Rosa,Marcelo Dias,56,,normal,RSSSF
+2010-0044,Santa Rosa,Kevson,61,,normal,RSSSF
+2010-0044,Remo,Pedro Paulo,3,,normal,RSSSF
+2010-0044,Remo,Fabrício Carvalho,30,,normal,RSSSF
+2010-0044,Remo,Marlon,85,,normal,RSSSF
+2010-0045,Independente Tucuruí,Ró,41,,normal,RSSSF
+2010-0045,Independente Tucuruí,Diego Silva,78,,normal,RSSSF
+2010-0045,Ananindeua,Gil Bala,79,,normal,RSSSF
+2010-0045,Ananindeua,Marituba,83,,normal,RSSSF
+2010-0045,Ananindeua,Gegê,86,,penalti,RSSSF
+2010-0046,Águia,Jeferson,22,,normal,RSSSF
+2010-0046,Águia,Thiago Marabá,49,,normal,RSSSF
+2010-0046,Santa Rosa,Jales,23,,normal,RSSSF
+2010-0047,Remo,Marlon,3,,normal,RSSSF
+2010-0047,Remo,Landu,36,,normal,RSSSF
+2010-0047,Paysandu,Bruno Rangel,17,,normal,RSSSF
+2010-0048,São Raimundo-PA,Flamel,49,,penalti,RSSSF
+2010-0048,São Raimundo-PA,Filho,88,,normal,RSSSF
+2010-0048,Cametá,Jailson,17,,normal,RSSSF
+2010-0048,Cametá,Wilson,45,1,normal,RSSSF
+2010-0049,Remo,Patrick,4,,normal,RSSSF
+2010-0049,Remo,Samir,70,,normal,RSSSF
+2010-0049,Remo,Landu,88,,normal,RSSSF
+2010-0049,Independente Tucuruí,Ró,19,,normal,RSSSF
+2010-0049,Independente Tucuruí,Ró,25,,normal,RSSSF
+2010-0049,Independente Tucuruí,Diego Silva,31,,normal,RSSSF
+2010-0050,Paysandu,Bruno Rangel,9,,normal,RSSSF
+2010-0050,Paysandu,Bruno Rangel,16,,normal,RSSSF
+2010-0050,Paysandu,Moisés,29,,normal,RSSSF
+2010-0050,Paysandu,Moisés,88,,normal,RSSSF
+2010-0050,Paysandu,Tiago Potiguar,78,,normal,RSSSF
+2010-0050,Paysandu,Didi,84,,normal,RSSSF
+2010-0050,Águia,Jales,82,,penalti,RSSSF
+2010-0051,Santa Rosa,Marcelo Dias,75,,normal,RSSSF
+2010-0051,Santa Rosa,Everson Messi,79,,normal,RSSSF
+2010-0051,Cametá,Everton,20,,falta,RSSSF
+2010-0051,Cametá,Paulo de Tarso,80,,normal,RSSSF
+2010-0051,Cametá,Dudu,90,5,penalti,RSSSF
+2010-0052,Ananindeua,André Mensalão,69,,normal,RSSSF
+2010-0052,Ananindeua,Kanu,79,,normal,RSSSF
+2010-0052,São Raimundo-PA,Branco,44,,normal,RSSSF
+2010-0052,São Raimundo-PA,Daniel,59,,normal,RSSSF
+2010-0052,São Raimundo-PA,Maurício,82,,normal,RSSSF
+2010-0053,Cametá,Jaílson,24,,normal,RSSSF
+2010-0053,Cametá,Jaílson,71,,normal,RSSSF
+2010-0053,Cametá,Dudu,57,,falta,RSSSF
+2010-0053,Cametá,Torrô,79,,normal,RSSSF
+2010-0053,Paysandu,Sandro,1,,normal,RSSSF
+2010-0053,Paysandu,Sandro,45,1,normal,RSSSF
+2010-0053,Paysandu,William,9,,normal,RSSSF
+2010-0054,Ananindeua,Kanu,5,,normal,RSSSF
+2010-0054,Ananindeua,Mocajuba,87,,normal,RSSSF
+2010-0054,Ananindeua,Rairo,90,1,normal,RSSSF
+2010-0054,Santa Rosa,Everson Messi,7,,normal,RSSSF
+2010-0055,São Raimundo-PA,Filho,52,,normal,RSSSF
+2010-0055,Remo,Marlon,70,,normal,RSSSF
+2010-0055,Remo,Marciano,74,,normal,RSSSF
+2010-0056,Águia,Soares,25,,normal,RSSSF
+2010-0056,Águia,Douglas,73,,normal,RSSSF
+2010-0057,Paysandu,Tiago Potiguar,15,,normal,RSSSF
+2010-0057,Paysandu,Bruno Rangel,32,,normal,RSSSF
+2010-0057,Paysandu,Moisés,72,,penalti,RSSSF
+2010-0058,Cametá,Ferreti,24,,normal,RSSSF
+2010-0058,Cametá,Jailson,43,,normal,RSSSF
+2010-0058,Cametá,Paulo de Tarso,82,,normal,RSSSF
+2010-0058,Cametá,Leandrão,89,,normal,RSSSF
+2010-0059,Santa Rosa,Rafael Pimpão,55,,normal,RSSSF
+2010-0059,Independente Tucuruí,Marçal,13,,normal,RSSSF
+2010-0060,Águia,Wando,27,,normal,RSSSF
+2010-0060,Remo,Landu,64,,normal,RSSSF
+2010-0062,Águia,Diego Biro,15,,normal,RSSSF
+2010-0062,Águia,Jales,45,,penalti,RSSSF
+2010-0063,Remo,Vélber,78,,normal,RSSSF
+2010-0063,Remo,Gian,81,,normal,RSSSF
+2010-0063,Águia,Aldivan,69,,normal,RSSSF
+2010-0064,Águia,Samuel Lopes,5,,normal,RSSSF
+2010-0064,Águia,Vitor Ferraz,51,,normal,RSSSF
+2010-0065,Cametá,Del Curuçá,,,normal,RSSSF
+2010-0066,Carajás,Joca,,,normal,RSSSF
+2010-0066,Independente Tucuruí,Moisés,,,normal,RSSSF
+2010-0066,Independente Tucuruí,Joel,,,normal,RSSSF
+2010-0066,Independente Tucuruí,Cafu,,,normal,RSSSF
+2010-0067,Ananindeua,Ricardo Henrique,,,normal,RSSSF
+2010-0067,Ananindeua,Kanu,,,normal,RSSSF
+2010-0067,Bragantino-PA,Marquinhos Taira,,,normal,RSSSF
+2010-0068,Vila Rica,Leandro Cearense,,,normal,RSSSF
+2010-0068,Santa Rosa,Eric,,,normal,RSSSF
+2010-0068,Santa Rosa,Eric,,,normal,RSSSF
+2010-0068,Santa Rosa,Marcelinho,,,normal,RSSSF
+2010-0069,Sport Belém,Benevides,,,normal,RSSSF
+2010-0069,Tuna Luso,Cássio,,,normal,RSSSF
+2010-0069,Tuna Luso,Preto Barcarena,,,normal,RSSSF
+2010-0069,Tuna Luso,Ari,,,normal,RSSSF
+2010-0069,Tuna Luso,Cristóvão,,,normal,RSSSF
+2010-0070,Castanhal,Geovani,,,normal,RSSSF
+2010-0070,Castanhal,Claudinei,,,normal,RSSSF
+2010-0071,Cametá,Paulinho Pitbull,,,normal,RSSSF
+2010-0071,Cametá,Everton,,,normal,RSSSF
+2010-0071,Sport Belém,Amaral,,,normal,RSSSF
+2010-0071,Sport Belém,Júnior Moraes,,,normal,RSSSF
+2010-0072,Independente Tucuruí,Daniel,,,normal,RSSSF
+2010-0072,Independente Tucuruí,Diego Silva,,,normal,RSSSF
+2010-0072,Independente Tucuruí,Moisés,,,normal,RSSSF
+2010-0072,Vila Rica,Henrique,,,normal,RSSSF
+2010-0073,Ananindeua,Joãozinho,,,normal,RSSSF
+2010-0074,Carajás,Aru,,,normal,RSSSF
+2010-0075,Cametá,Juliano César,,,normal,RSSSF
+2010-0075,Cametá,Juliano César,,,normal,RSSSF
+2010-0075,Cametá,Analdo,,,normal,RSSSF
+2010-0075,Cametá,Flávio,,,normal,RSSSF
+2010-0075,Cametá,Jailson,,,normal,RSSSF
+2010-0076,Sport Belém,Carlos Alberto,,,normal,RSSSF
+2010-0076,Sport Belém,Helder,,,normal,RSSSF
+2010-0077,Tuna Luso,Rodriguinho,,,normal,RSSSF
+2010-0077,Tuna Luso,Rodriguinho,,,normal,RSSSF
+2010-0077,Tuna Luso,Rodriguinho,,,normal,RSSSF
+2010-0077,Tuna Luso,Cássio,,,normal,RSSSF
+2010-0078,Independente Tucuruí,Cristiano Tiririca,,,normal,RSSSF
+2010-0080,Castanhal,Sandro,,,normal,RSSSF
+2010-0080,Castanhal,Smike,,,normal,RSSSF
+2010-0080,Castanhal,Mailson,,,normal,RSSSF
+2010-0081,Carajás,Waitwai,11,,normal,RSSSF
+2010-0083,Tuna Luso,Jóbson,27,,normal,RSSSF
+2010-0084,Ananindeua,Max Melo,,,normal,RSSSF
+2010-0084,Independente Tucuruí,Cristiano Tiririca,,,normal,RSSSF
+2010-0086,Ananindeua,Soares,,,normal,RSSSF
+2010-0086,Ananindeua,Róbson,,,normal,RSSSF
+2010-0086,Santa Rosa,Léo Oliveira,,,normal,RSSSF
+2010-0086,Santa Rosa,Léo Oliveira,,,normal,RSSSF
+2010-0086,Santa Rosa,Ricardo Capanema,,,normal,RSSSF
+2010-0086,Santa Rosa,Itupiranga,,,normal,RSSSF
+2010-0087,Cametá,Everton,35,,penalti,RSSSF
+2010-0088,Bragantino-PA,Nedo,,,normal,RSSSF
+2010-0088,Vila Rica,Elias,,,normal,RSSSF
+2010-0088,Vila Rica,Jajá,,,normal,RSSSF
+2010-0088,Vila Rica,Leandro Cearense,,,normal,RSSSF
+2010-0089,Sport Belém,Júnior Moraes,,,normal,RSSSF
+2010-0089,Independente Tucuruí,Ró,,,normal,RSSSF
+2010-0089,Independente Tucuruí,Ró,,,normal,RSSSF
+2010-0090,Castanhal,Marquinhos,8,,normal,RSSSF
+2010-0090,Sport Belém,Júnior Moraes,38,,normal,RSSSF
+2010-0090,Sport Belém,Júnior Moraes,80,,normal,RSSSF
+2010-0092,Cametá,Juliano César,13,,normal,RSSSF
+2010-0092,Cametá,Tetê,45,,normal,RSSSF
+2010-0092,Cametá,Hallace,84,,normal,RSSSF
+2010-0092,Ananindeua,Ricardo Henrique,14,,normal,RSSSF
+2010-0093,Vila Rica,Eduardo,90,2,normal,RSSSF
+2010-0094,Santa Rosa,Jefferson,32,,falta,RSSSF
+2010-0094,Santa Rosa,Jefferson,44,,falta,RSSSF
+2010-0095,Castanhal,Marquinhos,,,normal,RSSSF
+2010-0095,Ananindeua,Alexandre,,,normal,RSSSF
+2010-0095,Ananindeua,Marquinhos,,,contra,RSSSF
+2010-0096,Bragantino-PA,Nedo,,,normal,RSSSF
+2010-0096,Bragantino-PA,Nedo,,,normal,RSSSF
+2010-0096,Santa Rosa,Kevison,,,normal,RSSSF
+2010-0096,Santa Rosa,Jefferson,,,normal,RSSSF
+2010-0097,Vila Rica,Elias,58,,normal,RSSSF
+2010-0098,Cametá,Juliano César,39,,normal,RSSSF
+2010-0098,Cametá,Juliano César,90,,normal,RSSSF
+2010-0099,Carajás,Aru,90,4,normal,RSSSF
+2010-0100,Cametá,Jailson,,,normal,RSSSF
+2010-0100,Tuna Luso,Preto Barcarena,,,normal,RSSSF
+2010-0101,Castanhal,Vitor,,,normal,RSSSF
+2010-0101,Castanhal,Marquinhos,,,normal,RSSSF
+2010-0101,Castanhal,Vitinho,,,normal,RSSSF
+2010-0102,Ananindeua,Marituba,,,normal,RSSSF
+2010-0102,Ananindeua,Kanu,,,normal,RSSSF
+2010-0102,Ananindeua,Nóia,,,normal,RSSSF
+2010-0103,Sport Belém,Marlindo,,,normal,RSSSF
+2010-0103,Sport Belém,Carlos Alberto,,,normal,RSSSF
+2010-0104,Santa Rosa,Marconi,,,normal,RSSSF
+2010-0104,Santa Rosa,Itupiranga,,,normal,RSSSF
+2010-0104,Independente Tucuruí,Albertinho,,,normal,RSSSF
+2010-0104,Independente Tucuruí,Júlio César,,,normal,RSSSF
+2010-0105,Castanhal,Lindson,,,normal,RSSSF
+2010-0105,Castanhal,Marquinhos,,,normal,RSSSF
+2010-0105,Castanhal,Marquinhos,,,normal,RSSSF
+2010-0105,Carajás,Pedlo,,,normal,RSSSF
+2010-0106,Ananindeua,Ricardo Henrique,,,normal,RSSSF
+2010-0106,Ananindeua,Joãozinho,,,normal,RSSSF
+2010-0106,Ananindeua,Max Melo,,,normal,RSSSF
+2010-0106,Vila Rica,João Paulo,,,normal,RSSSF
+2010-0106,Vila Rica,Wanderlan,,,normal,RSSSF
+2010-0107,Santa Rosa,Marconi,,,normal,RSSSF
+2010-0108,Tuna Luso,Rodriguinho,,,normal,RSSSF
+2010-0109,Bragantino-PA,Marcelo Caeté,,,normal,RSSSF
+2010-0109,Cametá,Marques,,,normal,RSSSF
+2010-0109,Cametá,Tetê,,,normal,RSSSF
+2010-0109,Cametá,Juliano César,,,normal,RSSSF
+2010-0109,Cametá,Juliano César,,,normal,RSSSF
+2010-0109,Cametá,Del Curuçá,,,normal,RSSSF
+2010-0109,Cametá,Del Curuçá,,,normal,RSSSF
+2010-0110,Águia,Jales,89,,normal,RSSSF
+2010-0111,Paysandu,Marquinhos,27,,normal,RSSSF
+2010-0111,Paysandu,Leandro Camilo,60,,normal,RSSSF
+2010-0111,Paysandu,Zé Augusto,70,,normal,RSSSF
+2010-0111,Águia,Ari,45,,falta,RSSSF
+2011-0005,Ananindeua,Rafael Oliveira,,,normal,RSSSF
+2011-0005,Ananindeua,Kevson,,,normal,RSSSF
+2011-0005,Abaeté,Emilson,,,normal,RSSSF
+2011-0006,Santa Rosa,Souza,,,normal,RSSSF
+2011-0006,Parauapebas,Patrick,,,normal,RSSSF
+2011-0006,Parauapebas,Ró,,,normal,RSSSF
+2011-0007,Sport Belém,Kevson,,,normal,RSSSF
+2011-0007,Carajás,Tiago Silva,,,normal,RSSSF
+2011-0008,Castanhal,Helinho,,,normal,RSSSF
+2011-0008,Castanhal,Helinho,,,normal,RSSSF
+2011-0009,Ananindeua,Rafael Oliveira,23,,normal,RSSSF
+2011-0010,Castanhal,Soares,54,,falta,RSSSF
+2011-0010,Castanhal,Branco,76,,normal,RSSSF
+2011-0010,Parauapebas,Diego Silva,75,,normal,RSSSF
+2011-0010,Parauapebas,Ró,81,,normal,RSSSF
+2011-0011,Abaeté,Ivan Schumacher,2,,normal,RSSSF
+2011-0011,Abaeté,Ivan Schumacher,55,,normal,RSSSF
+2011-0011,Abaeté,Tetê,62,,normal,RSSSF
+2011-0011,Santa Rosa,Emerson Bala,81,,normal,RSSSF
+2011-0012,Tuna Luso,Charles,15,,normal,RSSSF
+2011-0012,Tuna Luso,Cléber,90,4,normal,RSSSF
+2011-0013,Sport Belém,Alex,23,,normal,RSSSF
+2011-0013,Sport Belém,Diego Indio,47,,normal,RSSSF
+2011-0013,Tuna Luso,Fininho,29,,normal,RSSSF
+2011-0014,Abaeté,João Gomes,19,,normal,RSSSF
+2011-0014,Abaeté,André Mensalão,75,,normal,RSSSF
+2011-0014,Castanhal,Flamel,33,,normal,RSSSF
+2011-0014,Castanhal,Felipe Bragança,49,,normal,RSSSF
+2011-0014,Castanhal,Branco,61,,normal,RSSSF
+2011-0014,Castanhal,Branco,63,,normal,RSSSF
+2011-0014,Castanhal,Branco,68,,normal,RSSSF
+2011-0014,Castanhal,Branco,90,1,normal,RSSSF
+2011-0014,Castanhal,Bilau,85,,normal,RSSSF
+2011-0015,Santa Rosa,Elias,25,,normal,RSSSF
+2011-0015,Ananindeua,Hallace,39,,normal,RSSSF
+2011-0015,Ananindeua,Wilson,46,,normal,RSSSF
+2011-0015,Ananindeua,Rafael Oliveira,85,,penalti,RSSSF
+2011-0015,Ananindeua,Del Curuçá,87,,normal,RSSSF
+2011-0016,Parauapebas,Patrick,45,,normal,RSSSF
+2011-0016,Carajás,Helinton,81,,normal,RSSSF
+2011-0017,Santa Rosa,Elias,90,,normal,RSSSF
+2011-0018,Abaeté,André Mensalão,15,,normal,RSSSF
+2011-0018,Abaeté,Mocajuba,28,,penalti,RSSSF
+2011-0019,Tuna Luso,Fininho,22,,normal,RSSSF
+2011-0019,Tuna Luso,Fininho,61,,normal,RSSSF
+2011-0019,Ananindeua,Filho,60,,normal,RSSSF
+2011-0020,Parauapebas,Adriano Love,46,,normal,RSSSF
+2011-0020,Parauapebas,Cristiano Tiririca,50,,normal,RSSSF
+2011-0020,Parauapebas,Jairo,71,,penalti,RSSSF
+2011-0020,Sport Belém,Zazá,58,,penalti,RSSSF
+2011-0021,Abaeté,Ivan Schumacher,30,,normal,RSSSF
+2011-0021,Abaeté,Ivan Schumacher,65,,normal,RSSSF
+2011-0021,Abaeté,Ivan Schumacher,79,,normal,RSSSF
+2011-0021,Abaeté,Leandro Cearense,35,,normal,RSSSF
+2011-0021,Abaeté,Robinho,68,,normal,RSSSF
+2011-0021,Abaeté,Robinho,81,,normal,RSSSF
+2011-0021,Sport Belém,Zazá,85,,normal,RSSSF
+2011-0022,Tuna Luso,Jaílson,13,,normal,RSSSF
+2011-0022,Tuna Luso,Fabinho,54,,normal,RSSSF
+2011-0022,Tuna Luso,Fininho,63,,normal,RSSSF
+2011-0022,Parauapebas,Patrick,78,,normal,RSSSF
+2011-0023,Santa Rosa,Ari,57,,normal,RSSSF
+2011-0024,Castanhal,Branco,71,,normal,RSSSF
+2013-0003,Remo,Branco,73,,normal,RSSSF
+2013-0004,Paragominas,Toniel,,,normal,RSSSF
+2013-0005,São Raimundo-PA,Zé Rodrigues,,,normal,RSSSF
+2013-0005,Parauapebas,Bruno,,,normal,RSSSF
+2013-0006,Independente Tucuruí,Joãozinho,,,normal,RSSSF
+2013-0006,Santa Cruz-PA,Rayro,,,normal,RSSSF
+2013-0006,Santa Cruz-PA,Fábio Oliveira,,,normal,RSSSF
+2013-0081,Remo,Val Barreto,10,,normal,RSSSF
+2013-0081,Remo,Jhonnatan,36,,normal,RSSSF
+2013-0081,Paysandu,Pablo,65,,normal,RSSSF
+2013-0083,Paysandu,Djalma,49,,normal,RSSSF
+2013-0083,Remo,Leandro Cearense,5,,normal,RSSSF
+2013-0083,Remo,Clebson,61,,normal,RSSSF
+2013-0084,Paragominas,Aleilson,83,,normal,RSSSF
+2013-0084,Paragominas,Béa,90,2,normal,RSSSF
+2013-0084,Tuna Luso,Fabricio,18,,normal,RSSSF
+2013-0086,Paragominas,Weller,64,,normal,RSSSF
+2013-0086,Paragominas,Aleilson,72,,normal,RSSSF
+2013-0086,Paragominas,Aleilson,90,3,normal,RSSSF
+2013-0086,Remo,Branco,90,,normal,RSSSF
+2013-0087,Paysandu,Rafael Oliveira,23,,normal,RSSSF
+2013-0087,Paysandu,Rafael Oliveira,41,,normal,RSSSF
+2013-0087,Paysandu,Eduardo Ramos,39,,normal,RSSSF
+2013-0087,Paysandu,Iarley,82,,normal,RSSSF
+2013-0088,Paysandu,Raul,10,,normal,RSSSF
+2013-0088,Paysandu,Rafael Oliveira,29,,normal,RSSSF
+2013-0088,Paysandu,João Neto,43,,normal,RSSSF
+2013-0088,Paragominas,Rubran,3,,normal,RSSSF
+2014-0001,São Francisco-PA,Caçula,24,,normal,RSSSF
+2014-0001,Remo,Thiago Potiguar,78,,normal,RSSSF
+2014-0002,São Francisco-PA,Caçula,18,,normal,RSSSF
+2014-0002,São Francisco-PA,Gerson,48,,normal,RSSSF
+2014-0002,São Francisco-PA,Nenê Apeú,89,,normal,RSSSF
+2014-0002,Gavião Kyikatejê,Peri,84,,normal,RSSSF
+2014-0003,Paragominas,Buiu,84,,normal,RSSSF
+2014-0004,Cametá,Preto Barcarena,62,,normal,RSSSF
+2014-0004,Cametá,Tetê,64,,normal,RSSSF
+2014-0004,Cametá,Alan Peterson,81,,normal,RSSSF
+2014-0004,São Francisco-PA,Caçula,36,,normal,RSSSF
+2014-0004,São Francisco-PA,Boquinha,80,,normal,RSSSF
+2014-0005,Independente Tucuruí,Chicão,15,,normal,RSSSF
+2014-0005,Independente Tucuruí,Wegno,58,,normal,RSSSF
+2014-0005,Santa Cruz-PA,Rafael Paty,8,,normal,RSSSF
+2014-0005,Santa Cruz-PA,Wescley,26,,normal,RSSSF
+2014-0005,Santa Cruz-PA,Wescley,54,,normal,RSSSF
+2014-0006,Remo,Leandro Cearense,8,,normal,RSSSF
+2014-0006,Remo,Leandro Cearense,46,,normal,RSSSF
+2014-0006,Remo,Roni,90,,normal,RSSSF
+2014-0007,Remo,Eduardo Ramos,38,,normal,RSSSF
+2014-0007,Remo,Val Barreto,62,,normal,RSSSF
+2014-0007,Paysandu,Augusto Recife,21,,normal,RSSSF
+2014-0007,Paysandu,Yago Pikachu,30,,normal,RSSSF
+2014-0008,Paysandu,Lima,57,,normal,RSSSF
+2014-0008,Paysandu,Augusto Recife,80,,penalti,RSSSF
+2014-0008,Paysandu,Zé Antônio,90,4,normal,RSSSF
+2014-0008,Remo,Leandro Cearense,6,,normal,RSSSF
+2014-0008,Remo,Raphael Andrade,21,,normal,RSSSF
+2014-0008,Remo,Rubran,69,,normal,RSSSF
+2014-0009,Águia,Luiz Fernando,63,,normal,RSSSF
+2014-0009,Gavião Kyikatejê,Edinaldo,85,,normal,RSSSF
+2014-0011,Parauapebas,Sandro Goiano,63,,normal,RSSSF
+2014-0011,Independente Tucuruí,Jaquinha,23,,normal,RSSSF
+2014-0011,Independente Tucuruí,Fabrício,33,,normal,RSSSF
+2014-0011,Independente Tucuruí,Fabrício,43,,normal,RSSSF
+2014-0012,São Raimundo-PA,Elton,80,,normal,RSSSF
+2014-0012,São Raimundo-PA,Romário,85,,normal,RSSSF
+2014-0012,Castanhal,Patrick,12,,normal,RSSSF
+2014-0013,Águia,Keno,2,,penalti,RSSSF
+2014-0013,Águia,Keno,5,,normal,RSSSF
+2014-0013,Águia,Robert,53,,normal,RSSSF
+2014-0014,São Raimundo-PA,João Pedro,70,,normal,RSSSF
+2014-0014,Carajás,Andrey,48,,normal,RSSSF
+2014-0015,Castanhal,Leandrinho,64,,normal,RSSSF
+2014-0015,Independente Tucuruí,Fabrício,5,,normal,RSSSF
+2014-0015,Independente Tucuruí,Cristiano Tiririca,30,,normal,RSSSF
+2014-0016,Gavião Kyikatejê,Aru,27,,normal,RSSSF
+2014-0017,Carajás,Luan,76,,normal,RSSSF
+2014-0017,Castanhal,Ramon,15,,normal,RSSSF
+2014-0019,Parauapebas,Maninho,71,,normal,RSSSF
+2014-0019,Parauapebas,Soares,83,,normal,RSSSF
+2014-0019,Tuna Luso,Adriano Miranda,76,,normal,RSSSF
+2014-0020,Independente Tucuruí,Ibson,43,,normal,RSSSF
+2014-0020,Águia,Robert,34,,normal,RSSSF
+2014-0020,Águia,Ceará,40,,normal,RSSSF
+2014-0021,Águia,Keno,11,,penalti,RSSSF
+2014-0021,Águia,Luiz Fernando,49,,normal,RSSSF
+2014-0021,Águia,Luiz Fernando,90,1,normal,RSSSF
+2014-0021,Águia,Robert,88,,normal,RSSSF
+2014-0021,Parauapebas,Soares,19,,normal,RSSSF
+2014-0023,Carajás,Andrey,84,,normal,RSSSF
+2014-0023,Carajás,Jorge,86,,normal,RSSSF
+2014-0023,Independente Tucuruí,Fabrício,10,,normal,RSSSF
+2014-0023,Independente Tucuruí,Wallace,22,,normal,RSSSF
+2014-0023,Independente Tucuruí,Cristiano Tiririca,25,,normal,RSSSF
+2014-0024,Gavião Kyikatejê,Bené,14,,normal,RSSSF
+2014-0024,Gavião Kyikatejê,Rafael Paty,75,,normal,RSSSF
+2014-0025,Independente Tucuruí,Wegno,46,,penalti,RSSSF
+2014-0025,Independente Tucuruí,Chicão,76,,normal,RSSSF
+2014-0025,São Raimundo-PA,Michel,49,,penalti,RSSSF
+2014-0026,Gavião Kyikatejê,Rafael Paty,39,,normal,RSSSF
+2014-0026,Gavião Kyikatejê,Edinaldo,81,,normal,RSSSF
+2014-0026,Tuna Luso,Adriano Miranda,66,,normal,RSSSF
+2014-0027,Castanhal,Léo,37,,normal,RSSSF
+2014-0027,Castanhal,Elber,54,,normal,RSSSF
+2014-0027,Castanhal,Fabinho,79,,normal,RSSSF
+2014-0027,Castanhal,Ramon,86,,normal,RSSSF
+2014-0027,Águia,Danilo Galvão,34,,normal,RSSSF
+2014-0027,Águia,Keno,40,,normal,RSSSF
+2014-0028,Parauapebas,Agenor,71,,penalti,RSSSF
+2014-0028,Parauapebas,Robinho,73,,normal,RSSSF
+2014-0028,Parauapebas,Robinho,84,,normal,RSSSF
+2014-0028,Parauapebas,Kaká,88,,normal,RSSSF
+2014-0028,Carajás,Andrey,62,,normal,RSSSF
+2014-0029,Carajás,Jorge,84,,normal,RSSSF
+2014-0029,Gavião Kyikatejê,Aru,35,,normal,RSSSF
+2014-0030,Independente Tucuruí,San,24,,normal,RSSSF
+2014-0031,Parauapebas,Maninho,42,,normal,RSSSF
+2014-0032,São Raimundo-PA,Edcleber,12,,normal,RSSSF
+2014-0032,São Raimundo-PA,Bruno,25,,normal,RSSSF
+2014-0032,São Raimundo-PA,Ratinho,33,,normal,RSSSF
+2014-0033,Tuna Luso,Yuri,47,,normal,RSSSF
+2014-0033,Castanhal,Léo,19,,normal,RSSSF
+2014-0034,São Raimundo-PA,Engleson,52,,normal,RSSSF
+2014-0034,São Raimundo-PA,Alan Peterson,79,,normal,RSSSF
+2014-0034,Parauapebas,Robinho,38,,normal,RSSSF
+2014-0035,Águia,Luis Fernando,20,,normal,RSSSF
+2014-0035,Águia,Danilo Galvão,41,,normal,RSSSF
+2014-0035,Águia,Danilo Galvão,47,,normal,RSSSF
+2014-0035,Águia,Danilo Galvão,86,,normal,RSSSF
+2014-0035,Águia,Wando,77,,normal,RSSSF
+2014-0035,Carajás,Andrey,13,,normal,RSSSF
+2014-0035,Carajás,Sandro,90,1,normal,RSSSF
+2014-0036,Gavião Kyikatejê,Rafael Paty,43,,normal,RSSSF
+2014-0036,Gavião Kyikatejê,Rafael Paty,47,,normal,RSSSF
+2014-0038,Paysandu,Lima,25,,normal,RSSSF
+2014-0038,Paysandu,Zé Antônio,90,1,normal,RSSSF
+2014-0038,Gavião Kyikatejê,Aru,76,,normal,RSSSF
+2014-0040,Remo,Eduardo Ramos,26,,normal,RSSSF
+2014-0040,Remo,Alex Ruan,90,1,normal,RSSSF
+2014-0040,Cametá,Gil,75,,normal,RSSSF
+2014-0041,Gavião Kyikatejê,Edinaldo,27,,normal,RSSSF
+2014-0041,São Francisco-PA,Sinésio,90,2,normal,RSSSF
+2014-0042,Paysandu,Lima,20,,normal,RSSSF
+2014-0042,Paysandu,Lima,90,4,normal,RSSSF
+2014-0042,Paysandu,Yago Pikachu,83,,normal,RSSSF
+2014-0042,Santa Cruz-PA,Rafael Paty,56,,normal,RSSSF
+2014-0043,Cametá,Frutuoso,7,,normal,RSSSF
+2014-0044,Remo,Eduardo Ramos,7,,normal,RSSSF
+2014-0044,Remo,Diogo Silva,48,,normal,RSSSF
+2014-0046,Remo,Leandrão,24,,normal,RSSSF
+2014-0046,Remo,Rogélio,61,,normal,RSSSF
+2014-0046,Santa Cruz-PA,Rafael Paty,51,,normal,RSSSF
+2014-0047,Paragominas,Lourinho,45,,normal,RSSSF
+2014-0047,Paragominas,Aleílson,48,,normal,RSSSF
+2014-0047,Paysandu,João Paulo,5,,normal,RSSSF
+2014-0047,Paysandu,Dennis,66,,normal,RSSSF
+2014-0049,Cametá,Gil,5,,normal,RSSSF
+2014-0050,Gavião Kyikatejê,Roberto,36,,normal,RSSSF
+2014-0050,Independente Tucuruí,Chicão,27,,normal,RSSSF
+2014-0051,Santa Cruz-PA,Andrey,45,1,normal,RSSSF
+2014-0051,Paragominas,Sandro,31,,normal,RSSSF
+2014-0051,Paragominas,Adelson,62,,normal,RSSSF
+2014-0053,Santa Cruz-PA,Thiago Floriano,31,,normal,RSSSF
+2014-0053,Independente Tucuruí,Joãozinho,46,,normal,RSSSF
+2014-0054,Gavião Kyikatejê,Edinaldo,52,,normal,RSSSF
+2014-0054,Paragominas,Kaica,80,,normal,RSSSF
+2014-0055,São Francisco-PA,Jeferson,25,,normal,RSSSF
+2014-0056,Remo,Zé Soares,46,,normal,RSSSF
+2014-0056,Paysandu,Rogélio,16,,contra,RSSSF
+2014-0056,Paysandu,Lima,35,,normal,RSSSF
+2014-0057,Remo,André,23,,normal,RSSSF
+2014-0057,Remo,Carlinhos Rech,48,,normal,RSSSF
+2014-0057,Remo,Val Barreto,53,,normal,RSSSF
+2014-0057,Remo,Val Barreto,63,,normal,RSSSF
+2014-0058,Cametá,Leandrinho,26,,normal,RSSSF
+2014-0058,Cametá,Leandrinho,66,,normal,RSSSF
+2014-0058,Cametá,Fábio Paulista,90,1,normal,RSSSF
+2014-0058,Santa Cruz-PA,Rafael Paty,47,,normal,RSSSF
+2014-0059,Paragominas,Fabrício,49,,normal,RSSSF
+2014-0059,Paragominas,George,73,,normal,RSSSF
+2014-0059,Paragominas,George,88,,normal,RSSSF
+2014-0059,São Francisco-PA,Ricardinho,47,,normal,RSSSF
+2014-0059,São Francisco-PA,Ricardinho,66,,normal,RSSSF
+2014-0059,São Francisco-PA,Nenê Apeú,77,,normal,RSSSF
+2014-0060,Independente Tucuruí,Daniel Piauí,21,,normal,RSSSF
+2014-0060,Independente Tucuruí,Wegno,28,,normal,RSSSF
+2014-0060,Paysandu,Aírton,35,,normal,RSSSF
+2014-0061,Paragominas,Aleílson,2,,normal,RSSSF
+2014-0062,Paysandu,Lima,42,,normal,RSSSF
+2014-0062,Paysandu,Lima,56,,normal,RSSSF
+2014-0062,Paysandu,Yago Pikachu,62,,normal,RSSSF
+2014-0062,Paysandu,Yago Pikachu,75,,normal,RSSSF
+2014-0062,Paysandu,Leandro Carvalho,85,,normal,RSSSF
+2014-0062,Paysandu,Bruninho,89,,normal,RSSSF
+2014-0063,Independente Tucuruí,Albertinho,78,,normal,RSSSF
+2014-0063,Cametá,Fábio Paulista,52,,normal,RSSSF
+2014-0064,Santa Cruz-PA,Rafael Paty,18,,normal,RSSSF
+2014-0064,Santa Cruz-PA,Thiago Floriano,77,,normal,RSSSF
+2014-0064,Gavião Kyikatejê,Edinaldo,68,,normal,RSSSF
+2014-0064,Gavião Kyikatejê,Marabá,83,,normal,RSSSF
+2014-0065,Paragominas,Paulo de Tarso,70,,normal,RSSSF
+2014-0065,Paysandu,Lima,90,1,normal,RSSSF
+2014-0066,Remo,Leandrão,7,,normal,RSSSF
+2014-0066,Remo,Ratinho,89,,normal,RSSSF
+2014-0067,Paysandu,Bruninho,10,,normal,RSSSF
+2014-0067,Paysandu,Yago Pikachu,60,,normal,RSSSF
+2014-0067,Paragominas,Lourinho,67,,normal,RSSSF
+2014-0067,Paragominas,Lucas,86,,normal,RSSSF
+2014-0068,Remo,Zé Soares,45,1,normal,RSSSF
+2014-0068,Remo,Rogélio,48,,normal,RSSSF
+2014-0068,Remo,Eduardo Ramos,72,,normal,RSSSF
+2014-0068,Remo,Athos,86,,normal,RSSSF
+2014-0068,Cametá,Jailson,51,,normal,RSSSF
+2014-0070,Remo,Val Barreto,27,,normal,RSSSF
+2014-0070,Paysandu,Zé Antônio,74,,normal,RSSSF
+2014-0071,Gavião Kyikatejê,Aru,76,,normal,RSSSF
+2014-0071,Gavião Kyikatejê,Marabá,90,3,penalti,RSSSF
+2014-0071,Paysandu,Leandro Carvalho,54,,normal,RSSSF
+2014-0071,Paysandu,Marcos Paraná,60,,normal,RSSSF
+2014-0072,São Francisco-PA,Bruno Maranhão,3,,normal,RSSSF
+2014-0072,São Francisco-PA,Caçula,42,,normal,RSSSF
+2014-0073,Independente Tucuruí,Jaquinha,70,,normal,RSSSF
+2014-0073,Independente Tucuruí,Chaveirinho,75,,normal,RSSSF
+2014-0073,Paragominas,Aleílson,42,,normal,RSSSF
+2014-0074,Cametá,Robinho,52,,normal,RSSSF
+2014-0074,Cametá,Robinho,60,,normal,RSSSF
+2014-0074,Remo,Thiago Potiguar,15,,normal,RSSSF
+2014-0074,Remo,Diogo Silva,77,,falta,RSSSF
+2014-0075,Santa Cruz-PA,Rafael Paty,14,,normal,RSSSF
+2014-0075,Santa Cruz-PA,Rafael Paty,38,,normal,RSSSF
+2014-0075,Paysandu,Yago Pikachu,16,,normal,RSSSF
+2014-0075,Paysandu,Jô,76,,normal,RSSSF
+2014-0075,Paysandu,Dennis,82,,normal,RSSSF
+2014-0075,Paysandu,Heliton,90,,normal,RSSSF
+2014-0077,Paragominas,Paulo de Tarso,56,,normal,RSSSF
+2014-0077,Paragominas,Fabrício,67,,normal,RSSSF
+2014-0077,Cametá,Robinho,59,,normal,RSSSF
+2014-0077,Cametá,Robinho,62,,normal,RSSSF
+2014-0077,Cametá,Leandrinho,82,,penalti,RSSSF
+2014-0078,Paysandu,Dennis,45,,penalti,RSSSF
+2014-0078,Paysandu,Jô,71,,normal,RSSSF
+2014-0079,Gavião Kyikatejê,Peri,81,,normal,RSSSF
+2014-0079,Cametá,Gil,9,,normal,RSSSF
+2014-0080,Santa Cruz-PA,Rafael Paty,51,,normal,RSSSF
+2014-0080,Santa Cruz-PA,Rafael Paty,73,,normal,RSSSF
+2014-0080,Santa Cruz-PA,Charles,70,,normal,RSSSF
+2014-0080,Remo,Athos,23,,normal,RSSSF
+2014-0080,Remo,Levy,86,,normal,RSSSF
+2014-0080,Remo,Leandro Cearense,90,,normal,RSSSF
+2014-0081,Independente Tucuruí,Fábio Gaúcho,35,,penalti,RSSSF
+2014-0081,Independente Tucuruí,Wegno,85,,normal,RSSSF
+2014-0082,Independente Tucuruí,Wegno,5,,normal,RSSSF
+2014-0083,Remo,Roni,70,,normal,RSSSF
+2014-0083,São Francisco-PA,Boquinha,56,,normal,RSSSF
+2014-0084,Paragominas,Magno,66,,penalti,RSSSF
+2014-0084,Paragominas,Buiu,84,,normal,RSSSF
+2014-0084,Santa Cruz-PA,Rafael Paty,8,,penalti,RSSSF
+2014-0085,Paysandu,Djalma,34,,normal,RSSSF
+2014-0085,Paysandu,Lima,49,,penalti,RSSSF
+2014-0085,Paysandu,Jô,90,1,normal,RSSSF
+2014-0092,Paysandu,Dennis,5,,normal,RSSSF
+2014-0092,Paysandu,Dennis,80,,normal,RSSSF
+2014-0092,Paysandu,Yago Pikachu,70,,normal,RSSSF
+2014-0092,Independente Tucuruí,Chaveirinho,52,,normal,RSSSF
+2014-0093,Gavião Kyikatejê,Peri,3,,normal,RSSSF
+2014-0093,Remo,Leandro Cearense,16,,normal,RSSSF
+2014-0093,Remo,Leandro Cearense,22,,normal,RSSSF
+2014-0094,São Francisco-PA,Perema,34,,normal,RSSSF
+2014-0094,São Francisco-PA,Boquinha,50,,normal,RSSSF
+2014-0094,Paragominas,Rafael Tanque,74,,normal,RSSSF
+2014-0095,São Francisco-PA,Elielton,51,,normal,RSSSF
+2014-0095,Paysandu,Pablo,86,,normal,RSSSF
+2014-0096,Remo,André,45,,normal,RSSSF
+2014-0096,Remo,Val Barreto,59,,penalti,RSSSF
+2014-0096,Paragominas,Buiu,69,,normal,RSSSF
+2014-0097,Independente Tucuruí,Chaveirinho,36,,normal,RSSSF
+2014-0097,Independente Tucuruí,Cariri,45,2,normal,RSSSF
+2014-0098,Gavião Kyikatejê,Gil Pica-Pau,23,,normal,RSSSF
+2014-0098,Gavião Kyikatejê,Bené,36,,normal,RSSSF
+2014-0098,Gavião Kyikatejê,Aru,64,,normal,RSSSF
+2014-0098,Santa Cruz-PA,Rafael Paty,45,,normal,RSSSF
+2014-0098,Santa Cruz-PA,Rafael Paty,88,,normal,RSSSF
+2014-0098,Santa Cruz-PA,Rafael Paty,90,,normal,RSSSF
+2014-0099,Independente Tucuruí,Léo Rosa,25,,falta,RSSSF
+2014-0099,Independente Tucuruí,Wegno,49,,normal,RSSSF
+2014-0099,Independente Tucuruí,Douglas,71,,normal,RSSSF
+2014-0100,Paysandu,Aldair,59,,contra,RSSSF
+2014-0101,Remo,Roni,46,,normal,RSSSF
+2014-0101,Remo,Ratinho,57,,normal,RSSSF
+2014-0101,Remo,Ratinho,65,,normal,RSSSF
+2014-0101,Remo,Leandro Cearense,87,,penalti,RSSSF
+2014-0102,Paysandu,Lima,25,,normal,RSSSF
+2014-0102,Paysandu,Zé Antônio,63,,normal,RSSSF
+2014-0102,Paysandu,Araújo,75,,normal,RSSSF
+2014-0103,Paysandu,Heliton,72,,normal,RSSSF
+2014-0103,Remo,Charles,12,,contra,RSSSF
+2014-0103,Remo,Jhonnatan,46,,normal,RSSSF
+2014-0103,Remo,Leandro Cearense,76,,normal,RSSSF
+2014-0103,Remo,Ratinho,85,,normal,RSSSF
+2014-0107,Paysandu,Dennis,8,,normal,RSSSF
+2014-0107,Paysandu,Yago Pikachu,25,,normal,RSSSF
+2015-0001,Parauapebas,Magno,41,,falta,RSSSF
+2015-0001,Parauapebas,Magno,51,,falta,RSSSF
+2015-0001,Parauapebas,Juninho,74,,normal,RSSSF
+2015-0002,Cametá,Flamel,17,,normal,RSSSF
+2015-0002,Tapajós,Patrick,15,,normal,RSSSF
+2015-0002,Tapajós,Moisés,87,,normal,RSSSF
+2015-0003,Castanhal,Lineker,24,,normal,RSSSF
+2015-0003,Independente Tucuruí,Wegno,33,,normal,RSSSF
+2015-0003,Independente Tucuruí,Joãozinho,82,,penalti,RSSSF
+2015-0004,Independente Tucuruí,Joãozinho,55,,normal,RSSSF
+2015-0004,Independente Tucuruí,Raigol,82,,normal,RSSSF
+2015-0004,Tapajós,Negueba,34,,normal,RSSSF
+2015-0005,Cametá,Gil,47,,normal,RSSSF
+2015-0005,Cametá,Flamel,61,,penalti,RSSSF
+2015-0005,Cametá,Magno,90,,penalti,RSSSF
+2015-0005,São Francisco-PA,Rodrigo Santarém,18,,normal,RSSSF
+2015-0005,São Francisco-PA,Jefferson Monte Alegre,83,,normal,RSSSF
+2015-0006,Paysandu,Willian Alves,2,,normal,RSSSF
+2015-0006,Parauapebas,Célio Codó,14,,normal,RSSSF
+2015-0006,Parauapebas,Célio Codó,30,,normal,RSSSF
+2015-0006,Parauapebas,Danubio,44,,normal,RSSSF
+2015-0008,São Raimundo-PA,Jéferson,85,,normal,RSSSF
+2015-0008,Castanhal,Ramon,26,,normal,RSSSF
+2015-0009,São Raimundo-PA,Branco,12,,normal,RSSSF
+2015-0010,Tuna Luso,Rafael Vieira,89,,penalti,RSSSF
+2015-0011,São Raimundo-PA,Jéferson,44,,normal,RSSSF
+2015-0011,Gavião Kyikatejê,Perema,48,,contra,RSSSF
+2015-0014,Parauapebas,Thiago Potiguar,47,,normal,RSSSF
+2015-0014,Tapajós,Leandrinho,61,,normal,RSSSF
+2015-0015,Remo,Rafael Paty,55,,normal,RSSSF
+2015-0015,Parauapebas,Magno,1,,normal,RSSSF
+2015-0015,Parauapebas,Juninho,42,,normal,RSSSF
+2015-0016,Cametá,Cassiano,38,,normal,RSSSF
+2015-0017,São Francisco-PA,Adriano Santos,67,,normal,RSSSF
+2015-0017,São Francisco-PA,Cadu,77,,normal,RSSSF
+2015-0017,Castanhal,Magson,34,,normal,RSSSF
+2015-0017,Castanhal,Bill,65,,normal,RSSSF
+2015-0018,Paysandu,Leandro Cearense,46,,normal,RSSSF
+2015-0018,Paysandu,Yago Pikachu,55,,normal,RSSSF
+2015-0018,Paysandu,Yago Pikachu,73,,normal,RSSSF
+2015-0018,Paysandu,Rogerinho,57,,normal,RSSSF
+2015-0019,Independente Tucuruí,Cristian,54,,normal,RSSSF
+2015-0020,Gavião Kyikatejê,Monga,61,,normal,RSSSF
+2015-0020,Cametá,Toni Love,80,,normal,RSSSF
+2015-0021,Tapajós,Patrick,13,,normal,RSSSF
+2015-0021,Tapajós,Júnior,57,,normal,RSSSF
+2015-0021,Paysandu,Dão,54,,normal,RSSSF
+2015-0022,São Francisco-PA,Cadu,22,,normal,RSSSF
+2015-0022,São Francisco-PA,Cadu,66,,normal,RSSSF
+2015-0023,Independente Tucuruí,Chicão,54,,normal,RSSSF
+2015-0023,Independente Tucuruí,Chicão,67,,normal,RSSSF
+2015-0023,Independente Tucuruí,Jaquinha,73,,normal,RSSSF
+2015-0023,São Francisco-PA,Jefferson,21,,normal,RSSSF
+2015-0024,Cametá,Vanderson,58,,normal,RSSSF
+2015-0025,Paragominas,Aleílson,64,,normal,RSSSF
+2015-0025,Tapajós,Douglas,37,,contra,RSSSF
+2015-0026,Gavião Kyikatejê,Monga,49,,normal,RSSSF
+2015-0026,Paragominas,Bruno Maranhão,47,,normal,RSSSF
+2015-0026,Paragominas,Bruno Maranhão,73,,normal,RSSSF
+2015-0026,Paragominas,Luquinha,90,2,normal,RSSSF
+2015-0027,São Francisco-PA,Gerson Cipoal,86,,normal,RSSSF
+2015-0027,Remo,Flávio Caça-Rato,35,,normal,RSSSF
+2015-0028,Paragominas,Bruno Maranhão,14,,normal,RSSSF
+2015-0028,Paysandu,Yago Pikachu,24,,normal,RSSSF
+2015-0028,Paysandu,Johnatan,28,,normal,RSSSF
+2015-0029,Gavião Kyikatejê,Cléo,69,,normal,RSSSF
+2015-0030,Remo,Eduardo Ramos,83,,normal,RSSSF
+2015-0031,Parauapebas,Magno,30,,normal,RSSSF
+2015-0032,Parauapebas,Juninho,55,,penalti,RSSSF
+2015-0033,Tapajós,Whelton,8,,normal,RSSSF
+2015-0033,Independente Tucuruí,Wegno,22,,normal,RSSSF
+2015-0033,Independente Tucuruí,Jaquinha,87,,normal,RSSSF
+2015-0035,Paysandu,Pablo,16,,normal,RSSSF
+2015-0036,Cametá,Soares,42,,falta,RSSSF
+2015-0036,Cametá,Soares,48,,normal,RSSSF
+2015-0036,Cametá,Flamel,71,,normal,RSSSF
+2015-0036,Independente Tucuruí,Douglas,28,,normal,RSSSF
+2015-0037,Remo,Eduardo Ramos,4,,penalti,RSSSF
+2015-0037,Remo,Eduardo Ramos,11,,penalti,RSSSF
+2015-0037,Remo,Rafael Paty,57,,normal,RSSSF
+2015-0037,Remo,Alberto,67,,normal,RSSSF
+2015-0037,Remo,Val Barreto,74,,normal,RSSSF
+2015-0037,Tapajós,Tiago Costa,6,,normal,RSSSF
+2015-0037,Tapajós,Moisés,33,,normal,RSSSF
+2015-0037,Tapajós,Whelton,,,normal,RSSSF
+2015-0037,Tapajós,Whelton,88,,normal,RSSSF
+2015-0037,Tapajós,Helder,53,,normal,RSSSF
+2015-0038,Gavião Kyikatejê,Monga,78,,penalti,RSSSF
+2015-0038,Parauapebas,Danubio,47,,normal,RSSSF
+2015-0039,São Francisco-PA,Jaime,3,,normal,RSSSF
+2015-0039,São Francisco-PA,Guilherme,42,,normal,RSSSF
+2015-0039,Paragominas,Wander,47,,penalti,RSSSF
+2015-0039,Paragominas,Luquinha,77,,normal,RSSSF
+2015-0043,Remo,Alberto,89,,normal,RSSSF
+2015-0044,São Francisco-PA,Jefferson,46,,normal,RSSSF
+2015-0044,São Francisco-PA,Jaime,59,,normal,RSSSF
+2015-0044,São Francisco-PA,Jaime,63,,normal,RSSSF
+2015-0044,São Francisco-PA,Guilherme,87,,normal,RSSSF
+2015-0044,Gavião Kyikatejê,Max Melo,44,,normal,RSSSF
+2015-0044,Gavião Kyikatejê,Monga,90,1,penalti,RSSSF
+2015-0045,Paragominas,Bruno Maranhão,10,,normal,RSSSF
+2015-0045,Paragominas,Aleílson,27,,normal,RSSSF
+2015-0045,Paragominas,Rodolfo Bastos,74,,normal,RSSSF
+2015-0046,São Francisco-PA,Jayme,90,8,normal,RSSSF
+2015-0047,Independente Tucuruí,Dudu,54,,normal,RSSSF
+2015-0047,Independente Tucuruí,Joãozinho,62,,normal,RSSSF
+2015-0048,Castanhal,Analdo,19,,normal,RSSSF
+2015-0048,Cametá,Flamel,71,,normal,RSSSF
+2015-0050,Remo,Bismark,11,,normal,RSSSF
+2015-0050,Remo,Bismark,38,,normal,RSSSF
+2015-0050,Gavião Kyikatejê,Monga,14,,normal,RSSSF
+2015-0051,Paragominas,Rodolfo Bastos,22,,normal,RSSSF
+2015-0051,Paragominas,Aleílson,38,,normal,RSSSF
+2015-0052,Tapajós,Welton,1,,penalti,RSSSF
+2015-0052,Tapajós,Welton,27,,normal,RSSSF
+2015-0052,Tapajós,Tiago Costa,80,,normal,RSSSF
+2015-0052,Parauapebas,Célio Codó,67,,normal,RSSSF
+2015-0053,Gavião Kyikatejê,Edinaldo,12,,normal,RSSSF
+2015-0053,Gavião Kyikatejê,Monga,,,normal,RSSSF
+2015-0053,Castanhal,Cleiton Boca,3,,normal,RSSSF
+2015-0053,Castanhal,Reis,32,,normal,RSSSF
+2015-0054,Remo,Rafael Paty,85,,normal,RSSSF
+2015-0054,Paysandu,Dão,2,,normal,RSSSF
+2015-0054,Paysandu,Yago Pikachu,50,,penalti,RSSSF
+2015-0054,Paysandu,Bruno Veiga,88,,normal,RSSSF
+2015-0058,Remo,Bismark,67,,normal,RSSSF
+2015-0059,Independente Tucuruí,Raí,75,,normal,RSSSF
+2015-0059,Gavião Kyikatejê,Cléo,90,1,normal,RSSSF
+2015-0060,Paysandu,Augusto Recife,15,,normal,RSSSF
+2015-0060,Paysandu,Aylon,44,,normal,RSSSF
+2015-0060,Paysandu,Bruno Veiga,56,,normal,RSSSF
+2015-0060,Paysandu,Bruno Veiga,89,,normal,RSSSF
+2015-0060,Paysandu,Djalma,57,,normal,RSSSF
+2015-0060,Paysandu,Djalma,68,,normal,RSSSF
+2015-0060,Paysandu,Yago Pikachu,62,,falta,RSSSF
+2015-0060,Paysandu,Ricardo Capanema,72,,normal,RSSSF
+2015-0060,Paysandu,Souza,80,,normal,RSSSF
+2015-0061,Parauapebas,Magno,44,,normal,RSSSF
+2015-0061,Parauapebas,Magno,76,,normal,RSSSF
+2015-0061,Parauapebas,Danubio,81,,normal,RSSSF
+2015-0061,Parauapebas,Romeu,86,,normal,RSSSF
+2015-0061,Cametá,Diogo,61,,normal,RSSSF
+2015-0062,Tapajós,Herê,10,,normal,RSSSF
+2015-0062,Tapajós,Felipinho,90,3,normal,RSSSF
+2015-0062,Castanhal,Bernardo,11,,normal,RSSSF
+2015-0062,Castanhal,Giovani,17,,normal,RSSSF
+2015-0062,Castanhal,Cleiton Boca,71,,normal,RSSSF
+2015-0063,Remo,Eduardo Ramos,37,,normal,RSSSF
+2015-0065,Remo,Rafael Paty,20,,normal,RSSSF
+2015-0065,Remo,Rafael Paty,46,,normal,RSSSF
+2015-0065,Paysandu,Aylon,24,,normal,RSSSF
+2015-0066,Parauapebas,Rafael Paty,23,,normal,RSSSF
+2015-0066,Parauapebas,Rafael Paty,47,,normal,RSSSF
+2015-0066,Parauapebas,Lira,67,,normal,RSSSF
+2015-0066,Parauapebas,Cris,68,,normal,RSSSF
+2015-0067,Vênus-PA,Toniel,54,,normal,RSSSF
+2015-0067,Vênus-PA,Toniel,63,,penalti,RSSSF
+2015-0067,Izabelense,Alex,78,,normal,RSSSF
+2015-0068,Izabelense,Fininho,69,,penalti,RSSSF
+2015-0068,Izabelense,Luan,81,,normal,RSSSF
+2015-0068,Parauapebas,Rafael Paty,61,,penalti,RSSSF
+2015-0069,Águia,Aleílson,26,,normal,RSSSF
+2015-0069,Águia,Aleílson,77,,normal,RSSSF
+2015-0069,Águia,Danilo Galvão,52,,normal,RSSSF
+2015-0069,Águia,Valdanes,90,3,penalti,RSSSF
+2015-0069,Vênus-PA,Toniel,57,,normal,RSSSF
+2015-0069,Vênus-PA,Toniel,78,,normal,RSSSF
+2015-0070,Tapajós,Lopes,11,,normal,RSSSF
+2015-0071,Parauapebas,Cleo,25,,normal,RSSSF
+2015-0071,Parauapebas,Thiago Potiguar,57,,normal,RSSSF
+2015-0072,Águia,Bernardo,58,,normal,RSSSF
+2015-0072,Águia,Valdanes,60,,normal,RSSSF
+2015-0072,Tapajós,Bené,11,,normal,RSSSF
+2015-0072,Tapajós,Moisés,30,,normal,RSSSF
+2015-0072,Tapajós,Moisés,75,,normal,RSSSF
+2015-0075,Izabelense,Marquinho,54,,normal,RSSSF
+2015-0075,Izabelense,Fininho,59,,falta,RSSSF
+2015-0075,Izabelense,Sandro,63,,normal,RSSSF
+2015-0076,Gavião Kyikatejê,Michel,28,,normal,RSSSF
+2015-0076,Tuna Luso,Biro,84,,normal,RSSSF
+2015-0077,Castanhal,Vanderson,6,,normal,RSSSF
+2015-0077,Gavião Kyikatejê,Clailson,21,,normal,RSSSF
+2015-0078,Castanhal,Flamel,31,,normal,RSSSF
+2015-0078,Castanhal,George,34,,normal,RSSSF
+2015-0078,Castanhal,Robinho,57,,normal,RSSSF
+2015-0078,Castanhal,Leandro Cearense,80,,penalti,RSSSF
+2015-0078,Bragantino-PA,Patrick,86,,normal,RSSSF
+2015-0079,Bragantino-PA,Paulo Wansler,88,,normal,RSSSF
+2015-0080,Gavião Kyikatejê,Michel,90,1,falta,RSSSF
+2015-0081,Tuna Luso,Pedro Henrique,39,,normal,RSSSF
+2015-0081,Castanhal,Leandro Cearense,17,,normal,RSSSF
+2015-0082,Remo,Rafael Paty,1,,normal,RSSSF
+2015-0082,Remo,Rafael Paty,26,,normal,RSSSF
+2016-0001,Parauapebas,Iury,43,,normal,RSSSF
+2016-0001,Parauapebas,Danúbio,50,,normal,RSSSF
+2016-0001,Cametá,Marcelo,3,,normal,RSSSF
+2016-0002,Remo,Eduardo Ramos,36,,normal,RSSSF
+2016-0002,Remo,Ciro,53,,normal,RSSSF
+2016-0002,Remo,Ciro,65,,normal,RSSSF
+2016-0002,Remo,Ciro,75,,normal,RSSSF
+2016-0002,Remo,Marcos Goiano,56,,normal,RSSSF
+2016-0002,Águia,Valdanes,3,,normal,RSSSF
+2016-0002,Águia,Flamel,63,,normal,RSSSF
+2016-0002,Águia,Flamel,72,,normal,RSSSF
+2016-0003,São Francisco-PA,Buiú,67,,normal,RSSSF
+2016-0004,Águia,Érick,64,,normal,RSSSF
+2016-0005,Águia,Flamel,23,,normal,RSSSF
+2016-0005,Águia,Léo Rosas,74,,normal,RSSSF
+2016-0005,Águia,Joãozinho,76,,normal,RSSSF
+2016-0006,São Francisco-PA,Balotelli,41,,normal,RSSSF
+2016-0006,São Francisco-PA,Balotelli,61,,normal,RSSSF
+2016-0006,São Francisco-PA,Riquelme,88,,normal,RSSSF
+2016-0007,Remo,Ciro,2,,normal,RSSSF
+2016-0007,Remo,Léo Paraíba,19,,normal,RSSSF
+2016-0007,Remo,Levy,82,,normal,RSSSF
+2016-0007,Parauapebas,Magno,57,,normal,RSSSF
+2016-0008,Cametá,Frank,28,,normal,RSSSF
+2016-0008,Cametá,Tony Love,84,,normal,RSSSF
+2016-0009,Águia,Flamel,19,,penalti,RSSSF
+2016-0009,São Francisco-PA,Perema,56,,normal,RSSSF
+2016-0010,Cametá,Jaílson,54,,normal,RSSSF
+2016-0010,Remo,Marco Goiano,10,,normal,RSSSF
+2016-0010,Remo,Ciro,77,,normal,RSSSF
+2016-0012,Tapajós,Mauryan,24,,normal,RSSSF
+2016-0012,Tapajós,Mauryan,79,,normal,RSSSF
+2016-0012,São Raimundo-PA,Wanderlan,65,,normal,RSSSF
+2016-0012,São Raimundo-PA,Jerferson,70,,normal,RSSSF
+2016-0013,Paysandu,Celsinho,18,,normal,RSSSF
+2016-0013,Paysandu,Leandro Cearense,81,,normal,RSSSF
+2016-0013,Paysandu,Betinho,83,,penalti,RSSSF
+2016-0014,Paragominas,João Neto,20,,normal,RSSSF
+2016-0014,Paragominas,Balão Marabá,35,,normal,RSSSF
+2016-0014,São Raimundo-PA,Tiago,37,,normal,RSSSF
+2016-0014,São Raimundo-PA,Vinícius,75,,normal,RSSSF
+2016-0014,São Raimundo-PA,Jerferson,79,,normal,RSSSF
+2016-0015,Paysandu,Cristian,67,,normal,RSSSF
+2016-0016,Tapajós,Rafael Tanque,46,,normal,RSSSF
+2016-0016,Independente Tucuruí,Ezequias,1,,normal,RSSSF
+2016-0016,Independente Tucuruí,Jaquinha,40,,normal,RSSSF
+2016-0017,São Raimundo-PA,Jerferson,67,,normal,RSSSF
+2016-0017,São Raimundo-PA,Jerferson,88,,normal,RSSSF
+2016-0017,Paysandu,Lucas,45,4,normal,RSSSF
+2016-0017,Paysandu,Betinho,60,,normal,RSSSF
+2016-0017,Paysandu,Raphael Luz,70,,normal,RSSSF
+2016-0017,Paysandu,Bruno Veiga,89,,normal,RSSSF
+2016-0017,Paysandu,Celsinho,90,2,normal,RSSSF
+2016-0018,Paragominas,Aleílson,45,,penalti,RSSSF
+2016-0018,Paragominas,Fabinho,80,,normal,RSSSF
+2016-0018,Tapajós,Haif,74,,normal,RSSSF
+2016-0019,São Raimundo-PA,Tiago,67,,normal,RSSSF
+2016-0019,São Raimundo-PA,Cristian,90,3,normal,RSSSF
+2016-0019,Independente Tucuruí,Ezequias,21,,normal,RSSSF
+2016-0019,Independente Tucuruí,Ângelo,66,,normal,RSSSF
+2016-0020,Paysandu,Raphael Luz,8,,normal,RSSSF
+2016-0020,Paysandu,Gilvan,31,,normal,RSSSF
+2016-0020,Paysandu,Fabinho,37,,normal,RSSSF
+2016-0020,Paysandu,Celsinho,45,,normal,RSSSF
+2016-0020,Tapajós,Bené,45,,normal,RSSSF
+2016-0021,Independente Tucuruí,Monga,24,,normal,RSSSF
+2016-0021,Independente Tucuruí,Monga,63,,normal,RSSSF
+2016-0021,Independente Tucuruí,Dudu,41,,normal,RSSSF
+2016-0021,Paragominas,João Neto,15,,normal,RSSSF
+2016-0021,Paragominas,Aleílson,89,,penalti,RSSSF
+2016-0044,Remo,Eduardo Ramos,41,,normal,RSSSF
+2016-0044,Parauapebas,Monga,44,,normal,RSSSF
+2017-0001,Paysandu,Aryton,25,,normal,RSSSF
+2017-0001,Paysandu,Bergson,42,,normal,RSSSF
+2017-0001,Paysandu,Bergson,55,,normal,RSSSF
+2017-0002,Paragominas,Pimenta,11,,normal,RSSSF
+2017-0002,Paragominas,Pimenta,26,,normal,RSSSF
+2017-0002,Independente Tucuruí,Monga,45,,normal,RSSSF
+2017-0002,Independente Tucuruí,Monga,48,,normal,RSSSF
+2017-0002,Independente Tucuruí,Magno,90,1,penalti,RSSSF
+2017-0003,São Raimundo-PA,Bilau,87,,normal,RSSSF
+2017-0004,Remo,Fininho,17,,penalti,RSSSF
+2017-0004,Remo,Edgar,23,,normal,RSSSF
+2017-0004,Remo,Edgar,51,,normal,RSSSF
+2017-0004,Remo,Jayme,29,,normal,RSSSF
+2017-0004,Remo,Flamel,82,,normal,RSSSF
+2017-0005,São Francisco-PA,Fábio Paulista,28,,normal,RSSSF
+2017-0005,Pinheirense,Endy,22,,normal,RSSSF
+2017-0005,Pinheirense,Biolay,43,,normal,RSSSF
+2017-0007,Independente Tucuruí,Magno,80,,penalti,RSSSF
+2017-0008,Águia,Tiago Mandi,18,,normal,RSSSF
+2017-0010,São Francisco-PA,Fábio Paulista,26,,normal,RSSSF
+2017-0010,Paragominas,Fabrício,62,,normal,RSSSF
+2017-0010,Paragominas,Rondinele,90,1,normal,RSSSF
+2017-0011,Paragominas,Paulo de Tárcio,17,,normal,RSSSF
+2017-0012,Pinheirense,Sandro,54,,normal,RSSSF
+2017-0012,Independente Tucuruí,Wellington Cabeça,35,,normal,RSSSF
+2017-0012,Independente Tucuruí,Moisés,38,,normal,RSSSF
+2017-0012,Independente Tucuruí,Magno,90,4,normal,RSSSF
+2017-0013,Castanhal,Luís Felipe,89,,normal,RSSSF
+2017-0013,Cametá,Frank,64,,normal,RSSSF
+2017-0014,São Raimundo-PA,Tiago,79,,penalti,RSSSF
+2017-0014,Remo,Tsunami,89,,normal,RSSSF
+2017-0015,Águia,Bernardo,53,,normal,RSSSF
+2017-0015,Pinheirense,Biolay,64,,normal,RSSSF
+2017-0016,Castanhal,Tony Love,46,,normal,RSSSF
+2017-0016,Castanhal,Bruno Santa Maria,63,,normal,RSSSF
+2017-0016,Castanhal,Abner,90,3,normal,RSSSF
+2017-0017,Cametá,Rafael Paty,75,,penalti,RSSSF
+2017-0018,Remo,Edgar,21,,normal,RSSSF
+2017-0018,Remo,Edgar,90,3,normal,RSSSF
+2017-0018,Paysandu,Rodrigo Andrade,41,,normal,RSSSF
+2017-0019,São Raimundo-PA,Tiago,4,,normal,RSSSF
+2017-0019,São Raimundo-PA,Wanderlan,16,,normal,RSSSF
+2017-0019,Independente Tucuruí,Monga,39,,normal,RSSSF
+2017-0019,Independente Tucuruí,Diego Lira,80,,normal,RSSSF
+2017-0020,Paysandu,Bergson,25,,normal,RSSSF
+2017-0020,Paysandu,Alfredo,46,,normal,RSSSF
+2017-0020,Paysandu,Leandro Carvalho,84,,normal,RSSSF
+2017-0021,Paysandu,Bergson,1,,normal,RSSSF
+2017-0021,Paysandu,Alfredo,5,,normal,RSSSF
+2017-0021,Paysandu,Wesley,27,,normal,RSSSF
+2017-0022,Castanhal,Luciano,75,,normal,RSSSF
+2017-0022,Castanhal,Carlinhos Rocha,82,,normal,RSSSF
+2017-0022,Castanhal,Dedeco,85,,normal,RSSSF
+2017-0022,Pinheirense,Miranda,32,,normal,RSSSF
+2017-0022,Pinheirense,Halisson,80,,normal,RSSSF
+2017-0024,Remo,Léo Rosa,37,,normal,RSSSF
+2017-0024,Remo,Edgar,45,1,normal,RSSSF
+2017-0024,Remo,Gabriel Lima,61,,normal,RSSSF
+2017-0024,Paragominas,Pimenta,9,,normal,RSSSF
+2017-0024,Paragominas,Ratinho,36,,normal,RSSSF
+2017-0025,São Raimundo-PA,Wanderlan,64,,normal,RSSSF
+2017-0025,São Raimundo-PA,Chaveirinho,74,,normal,RSSSF
+2017-0026,Independente Tucuruí,Wegno,35,,normal,RSSSF
+2017-0026,Independente Tucuruí,Martony,90,3,normal,RSSSF
+2017-0026,Paragominas,Yan,60,,normal,RSSSF
+2017-0027,Paysandu,Alfredo,61,,normal,RSSSF
+2017-0029,Remo,Nano Krieger,50,,normal,RSSSF
+2017-0030,São Francisco-PA,Juninho,28,,normal,RSSSF
+2017-0031,Paragominas,Renan,80,,normal,RSSSF
+2017-0031,São Francisco-PA,Helliton,78,,normal,RSSSF
+2017-0032,Remo,Marquinhos,28,,penalti,RSSSF
+2017-0032,Remo,Eduardo Ramos,75,,normal,RSSSF
+2017-0033,São Raimundo-PA,Rubran,30,,normal,RSSSF
+2017-0033,São Raimundo-PA,Eric Foca,40,,normal,RSSSF
+2017-0033,São Raimundo-PA,Alexandre,59,,normal,RSSSF
+2017-0033,São Raimundo-PA,Wanderlan,63,,normal,RSSSF
+2017-0033,Castanhal,Japonês,48,,normal,RSSSF
+2017-0033,Castanhal,Willian,88,,normal,RSSSF
+2017-0034,Paysandu,Diogo Oliveira,53,,normal,RSSSF
+2017-0035,Águia,Guilherme,36,,contra,RSSSF
+2017-0035,Águia,Ednaldo,2,,normal,RSSSF
+2017-0035,Águia,Tiago Mandi,31,,normal,RSSSF
+2017-0035,Águia,Tiago Mandi,52,,normal,RSSSF
+2017-0035,Águia,Tiago Mandi,56,,normal,RSSSF
+2017-0035,Águia,Vinicius,90,2,normal,RSSSF
+2017-0035,Cametá,Rafael Paty,8,,normal,RSSSF
+2017-0037,Independente Tucuruí,Monga,34,,normal,RSSSF
+2017-0037,Independente Tucuruí,Diego Lira,44,,normal,RSSSF
+2017-0037,Independente Tucuruí,Magno,49,,normal,RSSSF
+2017-0038,Remo,Jayme,14,,normal,RSSSF
+2017-0038,Remo,Marquinhos,27,,normal,RSSSF
+2017-0038,São Raimundo-PA,Tiago,71,,normal,RSSSF
+2017-0039,Paysandu,Jhonathan,25,,normal,RSSSF
+2017-0039,Paysandu,Alfredo,34,,normal,RSSSF
+2017-0039,Paysandu,Alfredo,86,,normal,RSSSF
+2017-0040,Águia,Ednaldo,57,,penalti,RSSSF
+2017-0040,Águia,Vinicius,87,,normal,RSSSF
+2017-0040,Águia,Vinicius,90,1,normal,RSSSF
+2017-0040,Paragominas,Fidelis,45,2,normal,RSSSF
+2017-0040,Paragominas,Pimenta,63,,normal,RSSSF
+2017-0041,Independente Tucuruí,Magno,87,,penalti,RSSSF
+2017-0041,Independente Tucuruí,Dudu,90,4,normal,RSSSF
+2017-0041,São Raimundo-PA,Tiago,66,,normal,RSSSF
+2017-0041,São Raimundo-PA,Tubarão,85,,normal,RSSSF
+2017-0042,Águia,Vinicius,63,,normal,RSSSF
+2017-0042,Águia,Kaique,65,,normal,RSSSF
+2017-0043,Castanhal,Willian,20,,normal,RSSSF
+2017-0044,Paysandu,Bergson,11,,normal,RSSSF
+2017-0044,Remo,Eduardo Ramos,90,,normal,RSSSF
+2017-0045,São Francisco-PA,Charles,14,,normal,RSSSF
+2017-0045,São Francisco-PA,Danúbio,86,,normal,RSSSF
+2017-0045,Cametá,Negueba,51,,normal,RSSSF
+2017-0046,São Raimundo-PA,Eric Foca,76,,normal,RSSSF
+2017-0046,São Raimundo-PA,Bilau,85,,normal,RSSSF
+2017-0047,Cametá,Rodrigo,16,,normal,RSSSF
+2017-0047,Cametá,Rafael Paty,18,,normal,RSSSF
+2017-0048,Paragominas,Pimenta,24,,normal,RSSSF
+2017-0048,Remo,Gabriel Lima,27,,normal,RSSSF
+2017-0049,Paysandu,Leandro Cearense,18,,normal,RSSSF
+2017-0049,Águia,Erick,22,,normal,RSSSF
+2017-0050,Castanhal,Augusto Petit,24,,normal,RSSSF
+2017-0050,Castanhal,Willian,68,,normal,RSSSF
+2017-0052,Independente Tucuruí,Chicão,23,,normal,RSSSF
+2017-0052,Independente Tucuruí,Monga,49,,normal,RSSSF
+2017-0053,Paysandu,Bergson,13,,normal,RSSSF
+2017-0053,Paysandu,Bergson,66,,penalti,RSSSF
+2017-0053,Paysandu,Bergson,72,,penalti,RSSSF
+2017-0053,São Raimundo-PA,Alexandre,51,,normal,RSSSF
+2017-0054,Remo,Igor João,47,,normal,RSSSF
+2017-0054,Remo,Tsunami,84,,normal,RSSSF
+2017-0054,Remo,João Vitor,86,,normal,RSSSF
+2017-0054,Independente Tucuruí,Magno,12,,normal,RSSSF
+2017-0055,São Raimundo-PA,Eric Foca,34,,normal,RSSSF
+2017-0055,Independente Tucuruí,Monga,27,,normal,RSSSF
+2017-0056,Independente Tucuruí,Wegno,68,,normal,RSSSF
+2017-0057,Paysandu,Bergson,28,,normal,RSSSF
+2017-0057,Remo,Igor João,50,,normal,RSSSF
+2017-0058,Remo,Rodrigo Miranda,60,,normal,RSSSF
+2017-0058,Paysandu,Bergson,30,,normal,RSSSF
+2017-0058,Paysandu,Bergson,90,,normal,RSSSF
+2018-0001,Independente Tucuruí,Charles,40,,normal,RSSSF
+2018-0002,Águia,Guga,15,,normal,RSSSF
+2018-0003,Remo,Adenilson,62,,falta,RSSSF
+2018-0003,Remo,Levy,69,,normal,RSSSF
+2018-0003,Remo,Isac,77,,normal,RSSSF
+2018-0004,São Raimundo-PA,Jeferson Monte Alegre,28,,normal,RSSSF
+2018-0004,São Raimundo-PA,Léo,32,,normal,RSSSF
+2018-0004,São Raimundo-PA,Luiz Carlos Imperador,43,,normal,RSSSF
+2018-0004,Cametá,Rael,45,1,penalti,RSSSF
+2018-0004,Cametá,João Manoel,85,,normal,RSSSF
+2018-0005,Paysandu,Fabio Matos,34,,normal,RSSSF
+2018-0006,Independente Tucuruí,Fabrício,2,,normal,RSSSF
+2018-0006,Independente Tucuruí,Ezequias,58,,normal,RSSSF
+2018-0007,Paragominas,Cristóvam,71,,normal,RSSSF
+2018-0007,Águia,Guga,79,,normal,RSSSF
+2018-0008,Cametá,Aldair,89,,normal,RSSSF
+2018-0008,Parauapebas,Evandro,7,,normal,RSSSF
+2018-0009,Bragantino-PA,Rodrigo Reis,62,,normal,RSSSF
+2018-0009,Bragantino-PA,Mauro Ajuruteua,90,3,normal,RSSSF
+2018-0009,São Raimundo-PA,Luiz Carlos Imperador,55,,normal,RSSSF
+2018-0010,Castanhal,Dedeco,83,,normal,RSSSF
+2018-0010,Castanhal,Dedeco,88,,normal,RSSSF
+2018-0010,Paysandu,Nando Carandina,43,,normal,RSSSF
+2018-0010,Paysandu,Cassiano,57,,normal,RSSSF
+2018-0010,Paysandu,Magno,76,,normal,RSSSF
+2018-0010,Paysandu,Pedro Carmona,79,,normal,RSSSF
+2018-0011,Remo,Felipe Marques,1,,normal,RSSSF
+2018-0011,Remo,Jayme,83,,normal,RSSSF
+2018-0013,Paragominas,Iago,6,,normal,RSSSF
+2018-0013,Paragominas,Balotelli,47,,normal,RSSSF
+2018-0013,Bragantino-PA,Alan,90,3,contra,RSSSF
+2018-0013,Bragantino-PA,João Leonardo,28,,normal,RSSSF
+2018-0013,Bragantino-PA,Rodrigo,88,,normal,RSSSF
+2018-0015,Paysandu,Cassiano,34,,normal,RSSSF
+2018-0015,Paysandu,Pedro Carmona,39,,normal,RSSSF
+2018-0016,Castanhal,Flamel,88,,normal,RSSSF
+2018-0018,Parauapebas,Monga,20,,normal,RSSSF
+2018-0019,Paragominas,Edinaldo,38,,penalti,RSSSF
+2018-0019,Paragominas,Elson,49,,normal,RSSSF
+2018-0020,Paysandu,Diego Ivo,42,,normal,RSSSF
+2018-0020,Remo,Isac,66,,penalti,RSSSF
+2018-0020,Remo,Elielton,90,3,normal,RSSSF
+2018-0021,Independente Tucuruí,Betinho,30,,normal,RSSSF
+2018-0022,Parauapebas,Monga,36,,normal,RSSSF
+2018-0022,Parauapebas,Maninho,53,,normal,RSSSF
+2018-0022,Bragantino-PA,Ronny,17,,normal,RSSSF
+2018-0022,Bragantino-PA,Romarinho,49,,normal,RSSSF
+2018-0022,Bragantino-PA,Felipe Maracanã,81,,normal,RSSSF
+2018-0022,Bragantino-PA,Paulo de Tarso,84,,normal,RSSSF
+2018-0024,São Raimundo-PA,Leo,52,,normal,RSSSF
+2018-0024,São Raimundo-PA,Jeferson Monte Alegre,57,,normal,RSSSF
+2018-0024,São Raimundo-PA,Wendel,68,,normal,RSSSF
+2018-0024,São Raimundo-PA,Wendel,85,,normal,RSSSF
+2018-0025,Castanhal,Ramon,33,,normal,RSSSF
+2018-0025,Castanhal,Dedeco,45,3,normal,RSSSF
+2018-0025,Castanhal,Dedeco,68,,normal,RSSSF
+2018-0025,Castanhal,Dedeco,81,,normal,RSSSF
+2018-0025,Águia,Léo Pará,69,,normal,RSSSF
+2018-0026,Parauapebas,Gilberto,90,4,normal,RSSSF
+2018-0026,Paysandu,Cassiano,25,,normal,RSSSF
+2018-0026,Paysandu,Fábio,90,,normal,RSSSF
+2018-0027,Paragominas,Fidelis,18,,normal,RSSSF
+2018-0027,Paragominas,Edinaldo,42,,normal,RSSSF
+2018-0027,Independente Tucuruí,Raí,57,,normal,RSSSF
+2018-0027,Independente Tucuruí,Raí,90,2,normal,RSSSF
+2018-0028,São Raimundo-PA,Romário,10,,normal,RSSSF
+2018-0029,Bragantino-PA,Pedro Henrique,3,,normal,RSSSF
+2018-0029,Bragantino-PA,Pecel,30,,normal,RSSSF
+2018-0029,Bragantino-PA,Kleber,66,,normal,RSSSF
+2018-0029,Remo,Adenilson,28,,normal,RSSSF
+2018-0029,Remo,Elielton,83,,normal,RSSSF
+2018-0030,Águia,Élton,13,,normal,RSSSF
+2018-0030,Águia,Felipinho,82,,normal,RSSSF
+2018-0031,Remo,Adenilson,26,,normal,RSSSF
+2018-0031,Cametá,Odair,59,,penalti,RSSSF
+2018-0032,Paysandu,Mike,12,,normal,RSSSF
+2018-0032,Paysandu,Mike,59,,normal,RSSSF
+2018-0032,Paysandu,Mateus Muller,54,,normal,RSSSF
+2018-0032,Paysandu,Mateus Muller,60,,normal,RSSSF
+2018-0033,São Raimundo-PA,Jefferson Monte Alegre,53,,normal,RSSSF
+2018-0034,Parauapebas,Tiago Pedra,68,,normal,RSSSF
+2018-0034,Cametá,Super,59,,normal,RSSSF
+2018-0035,Remo,Elielton,20,,normal,RSSSF
+2018-0035,Remo,Elielton,39,,normal,RSSSF
+2018-0035,Remo,Jefferson Recife,81,,normal,RSSSF
+2018-0035,Independente Tucuruí,Hallyson,43,,normal,RSSSF
+2018-0036,São Raimundo-PA,Felipe,28,,normal,RSSSF
+2018-0036,Paysandu,Renan Gorne,57,,normal,RSSSF
+2018-0036,Paysandu,Victor Lindenberg!,80,,normal,RSSSF
+2018-0037,Bragantino-PA,Romário,20,,normal,RSSSF
+2018-0037,Bragantino-PA,Aslen,84,,normal,RSSSF
+2018-0037,Paragominas,Valter,14,,normal,RSSSF
+2018-0037,Paragominas,Valter,75,,normal,RSSSF
+2018-0038,Cametá,Aldair,47,,normal,RSSSF
+2018-0038,Cametá,Dener,64,,normal,RSSSF
+2018-0038,Cametá,Ronaldo,85,,normal,RSSSF
+2018-0038,Castanhal,Bernardo,37,,normal,RSSSF
+2018-0038,Castanhal,Dedeco,51,,normal,RSSSF
+2018-0038,Castanhal,Dedeco,90,,normal,RSSSF
+2018-0038,Castanhal,Heré,62,,normal,RSSSF
+2018-0039,Independente Tucuruí,Léo Rosa,36,,normal,RSSSF
+2018-0039,Parauapebas,Monga,68,,normal,RSSSF
+2018-0040,Remo,Isac,6,,normal,RSSSF
+2018-0041,Parauapebas,Monga,70,,normal,RSSSF
+2018-0041,Águia,Juninho,60,,normal,RSSSF
+2018-0042,Bragantino-PA,Pecel,41,,normal,RSSSF
+2018-0043,Paragominas,Fidélis,7,,penalti,RSSSF
+2018-0043,Paragominas,Tony Love,90,3,normal,RSSSF
+2018-0044,Remo,Felipe Marques,43,,normal,RSSSF
+2018-0045,Independente Tucuruí,Betinho,22,,penalti,RSSSF
+2018-0045,São Raimundo-PA,Ciro,36,,normal,RSSSF
+2018-0045,São Raimundo-PA,Léo,51,,normal,RSSSF
+2018-0046,Paysandu,Walter,16,,normal,RSSSF
+2018-0046,Paragominas,Luquinha,19,,falta,RSSSF
+2018-0047,Castanhal,Ramonzinho,21,,normal,RSSSF
+2018-0047,Castanhal,Souza,38,,normal,RSSSF
+2018-0047,Castanhal,Bernardo,55,,normal,RSSSF
+2018-0047,Castanhal,Bilau,82,,normal,RSSSF
+2018-0047,Independente Tucuruí,Mocajuba,58,,normal,RSSSF
+2018-0048,Águia,Tayron,79,,normal,RSSSF
+2018-0049,Bragantino-PA,João Leonardo,12,,normal,RSSSF
+2018-0049,Bragantino-PA,João Leonardo,67,,normal,RSSSF
+2018-0049,Parauapebas,Matheus Moreno,22,,normal,RSSSF
+2018-0050,Cametá,Caio,81,,normal,RSSSF
+2018-0050,Remo,Mimica,21,,normal,RSSSF
+2018-0050,Remo,Dudu,29,,normal,RSSSF
+2018-0051,Bragantino-PA,Mauro Ajuruteua,62,,normal,RSSSF
+2018-0051,Bragantino-PA,Gabriel Gonçalves,66,,normal,RSSSF
+2018-0052,São Raimundo-PA,Jefferson,23,,penalti,RSSSF
+2018-0053,Paysandu,Cassiano,44,,normal,RSSSF
+2018-0053,Paysandu,Diego Ivo,45,3,normal,RSSSF
+2018-0054,Remo,Isac,38,,normal,RSSSF
+2018-0054,Remo,Felipe Marques,65,,normal,RSSSF
+2018-0055,São Raimundo-PA,Wendell,73,,penalti,RSSSF
+2018-0055,Bragantino-PA,Keoma,57,,penalti,RSSSF
+2018-0056,Bragantino-PA,Marcelo Maciel,40,,normal,RSSSF
+2018-0057,Paysandu,Cassiano,43,,penalti,RSSSF
+2018-0057,Remo,Isac,29,,penalti,RSSSF
+2018-0057,Remo,Rodriguinho,78,,normal,RSSSF
+2018-0058,Remo,Isac,26,,penalti,RSSSF
+2019-0001,Bragantino-PA,Paulo de Tarso,5,,normal,RSSSF
+2019-0001,Paragominas,Michel,10,,normal,RSSSF
+2019-0001,Paragominas,Bilau,78,,normal,RSSSF
+2019-0002,Castanhal,Abuda,27,,normal,RSSSF
+2019-0002,Independente Tucuruí,Raí,11,,normal,RSSSF
+2019-0002,Independente Tucuruí,Willian Fazendinha,22,,normal,RSSSF
+2019-0003,São Raimundo-PA,Eric,79,,normal,RSSSF
+2019-0003,Águia,Ricardo Maranhão,19,,normal,RSSSF
+2019-0004,Paragominas,Yan,90,3,normal,RSSSF
+2019-0005,Paysandu,Paulo Rangel,14,,normal,RSSSF
+2019-0005,Paysandu,Alan Calbergue,20,,normal,RSSSF
+2019-0005,Paysandu,Alan Calbergue,77,,normal,RSSSF
+2019-0005,Paysandu,Bruno Oliveira,35,,normal,RSSSF
+2019-0005,São Francisco-PA,Tavinho,12,,normal,RSSSF
+2019-0006,Tapajós,Léo,36,,normal,RSSSF
+2019-0007,Independente Tucuruí,Willian Fazendinha,4,,normal,RSSSF
+2019-0007,Independente Tucuruí,Joãozinho,78,,normal,RSSSF
+2019-0007,Independente Tucuruí,Raí,85,,normal,RSSSF
+2019-0007,São Francisco-PA,Alexandre,73,,normal,RSSSF
+2019-0008,Remo,Samuel,37,,normal,RSSSF
+2019-0008,Remo,Rafael Jansen,77,,normal,RSSSF
+2019-0009,Paysandu,Caion,2,,normal,RSSSF
+2019-0009,Paysandu,Marcos Antônio,90,3,normal,RSSSF
+2019-0009,Bragantino-PA,Arian Taperaçu,44,,normal,RSSSF
+2019-0010,Bragantino-PA,Will,46,,normal,RSSSF
+2019-0010,Bragantino-PA,Esquerdinha,47,,normal,RSSSF
+2019-0010,Bragantino-PA,Lukinha,82,,normal,RSSSF
+2019-0010,São Raimundo-PA,Rubran,73,,normal,RSSSF
+2019-0011,Águia,Júnior Rato,63,,normal,RSSSF
+2019-0011,Águia,Júnior Rato,89,,normal,RSSSF
+2019-0011,Paragominas,Bene,40,,normal,RSSSF
+2019-0012,Remo,Geovane,33,,normal,RSSSF
+2019-0013,Castanhal,Abuda,30,,penalti,RSSSF
+2019-0014,Bragantino-PA,Gabriel Gonçalves,45,2,normal,RSSSF
+2019-0014,Bragantino-PA,Gabriel Gonçalves,60,,normal,RSSSF
+2019-0014,Bragantino-PA,Gabriel Gonçalves,77,,normal,RSSSF
+2019-0014,Tapajós,Fabinho,42,,normal,RSSSF
+2019-0014,Tapajós,Mariano,61,,normal,RSSSF
+2019-0015,Remo,Echeverría,13,,normal,RSSSF
+2019-0015,Remo,Gustavo Ramos,72,,normal,RSSSF
+2019-0015,Remo,Gustavo Ramos,75,,normal,RSSSF
+2019-0015,Remo,Djalma,87,,normal,RSSSF
+2019-0016,São Francisco-PA,Daniel Papa-léguas,33,,normal,RSSSF
+2019-0016,São Francisco-PA,Daniel Papa-léguas,64,,normal,RSSSF
+2019-0016,Tapajós,Mariano,4,,normal,RSSSF
+2019-0016,Tapajós,Júnior,54,,normal,RSSSF
+2019-0018,São Francisco-PA,Alexandre,45,2,normal,RSSSF
+2019-0018,São Francisco-PA,Alexandre,90,,falta,RSSSF
+2019-0018,São Francisco-PA,Rafael Paty,82,,penalti,RSSSF
+2019-0018,São Francisco-PA,Liam,90,5,normal,RSSSF
+2019-0018,Paragominas,Michel,8,,penalti,RSSSF
+2019-0018,Paragominas,Michel,90,3,normal,RSSSF
+2019-0018,Paragominas,Marcos Vinícius,43,,normal,RSSSF
+2019-0018,Paragominas,Bene,52,,normal,RSSSF
+2019-0018,Paragominas,Wilker,63,,normal,RSSSF
+2019-0021,Paysandu,Rafael Jansen,12,,contra,RSSSF
+2019-0021,Paysandu,Paulo Rangel,33,,normal,RSSSF
+2019-0021,Paysandu,Paulo Rangel,74,,normal,RSSSF
+2019-0022,São Raimundo-PA,Guilherme Moller,24,,normal,RSSSF
+2019-0022,São Francisco-PA,Rafael Paty,59,,normal,RSSSF
+2019-0022,São Francisco-PA,Jefferson Monte Alegre,65,,normal,RSSSF
+2019-0023,Independente Tucuruí,Willian Fazendinha,43,,normal,RSSSF
+2019-0024,Paysandu,Nicolas,36,,normal,RSSSF
+2019-0024,Paysandu,Marcos Antônio,71,,normal,RSSSF
+2019-0025,Paragominas,Vinícius,41,,contra,RSSSF
+2019-0025,Remo,Kevem,23,,normal,RSSSF
+2019-0027,Águia,Tetê,27,,normal,RSSSF
+2019-0027,Águia,Júnior Rato,48,,normal,RSSSF
+2019-0027,Águia,Andrei,61,,normal,RSSSF
+2019-0027,Tapajós,Mariano,45,2,penalti,RSSSF
+2019-0029,Remo,Echeverría,2,,penalti,RSSSF
+2019-0029,Remo,Mário Sérgio,89,,normal,RSSSF
+2019-0029,Remo,Alex Sandro,90,,normal,RSSSF
+2019-0030,Independente Tucuruí,Willian Fazendinha,15,,normal,RSSSF
+2019-0030,Independente Tucuruí,Joãozinho,46,,normal,RSSSF
+2019-0031,Águia,Tetê,45,3,normal,RSSSF
+2019-0031,Águia,Igor,89,,penalti,RSSSF
+2019-0031,São Raimundo-PA,Rubran,13,,normal,RSSSF
+2019-0031,São Raimundo-PA,Eric,56,,normal,RSSSF
+2019-0033,Paragominas,Michel,50,,falta,RSSSF
+2019-0033,Paragominas,Wilker,69,,normal,RSSSF
+2019-0033,Bragantino-PA,Serafim,45,,normal,RSSSF
+2019-0033,Bragantino-PA,Fidelis,65,,normal,RSSSF
+2019-0034,Independente Tucuruí,Tiago Mandi,84,,normal,RSSSF
+2019-0034,Independente Tucuruí,Tiago Mandi,90,3,normal,RSSSF
+2019-0035,Paysandu,Vinícus Leite,15,,normal,RSSSF
+2019-0035,Paysandu,Victor Oliveira,23,,normal,RSSSF
+2019-0035,Paysandu,Micael,78,,normal,RSSSF
+2019-0036,Remo,Mário Sérgio,42,,normal,RSSSF
+2019-0036,Independente Tucuruí,Joãozinho,83,,penalti,RSSSF
+2019-0037,Tapajós,Daivison,59,,normal,RSSSF
+2019-0037,São Francisco-PA,Alexandre,36,,falta,RSSSF
+2019-0038,Paragominas,Bilau,80,,normal,RSSSF
+2019-0038,Águia,Ângelo,45,1,normal,RSSSF
+2019-0039,Paysandu,Paulo Henrique,56,,normal,RSSSF
+2019-0039,Castanhal,Fabinho,82,,penalti,RSSSF
+2019-0040,São Raimundo-PA,Irlan,59,,falta,RSSSF
+2019-0040,Bragantino-PA,Marco Goiano,83,,falta,RSSSF
+2019-0041,Bragantino-PA,Marco Goiano,21,,normal,RSSSF
+2019-0041,Bragantino-PA,Fidelis,56,,normal,RSSSF
+2019-0042,Águia,Neto,16,,normal,RSSSF
+2019-0042,Águia,Andrey Coutinho,90,3,normal,RSSSF
+2019-0043,Castanhal,Magnum,61,,normal,RSSSF
+2019-0044,Paragominas,Bilau,90,,normal,RSSSF
+2019-0045,Paysandu,Diego Matos,44,,normal,RSSSF
+2019-0045,Remo,Douglas Packer,21,,falta,RSSSF
+2019-0046,São Francisco-PA,Wendell,47,,normal,RSSSF
+2019-0046,São Francisco-PA,Rafael Paty,79,,normal,RSSSF
+2019-0046,São Raimundo-PA,Raí,24,,penalti,RSSSF
+2019-0046,São Raimundo-PA,Raí,42,,normal,RSSSF
+2019-0047,Paysandu,Victor Oliveira,73,,normal,RSSSF
+2019-0047,Paysandu,Nicolas,79,,normal,RSSSF
+2019-0048,Bragantino-PA,Paulo de Tarso,34,,normal,RSSSF
+2019-0049,Castanhal,Alison,60,,normal,RSSSF
+2019-0049,Tapajós,Fabinho,8,,normal,RSSSF
+2019-0050,Remo,Echeverría,30,,penalti,RSSSF
+2019-0050,Remo,Emerson Carioca,52,,normal,RSSSF
+2019-0051,Remo,Emerson Carioca,90,4,normal,RSSSF
+2019-0052,Independente Tucuruí,Joãozinho,45,4,normal,RSSSF
+2019-0052,Independente Tucuruí,Dedé,51,,normal,RSSSF
+2019-0052,Independente Tucuruí,Dedé,84,,normal,RSSSF
+2019-0052,Paysandu,Nicolas,65,,normal,RSSSF
+2019-0054,Paysandu,Cayque,51,,normal,RSSSF
+2019-0055,Bragantino-PA,Fidelis,56,,normal,RSSSF
+2019-0055,Paysandu,Paulo Henrique,63,,normal,RSSSF
+2019-0056,Independente Tucuruí,Marcão,5,,contra,RSSSF
+2019-0057,Remo,Yuri,7,,normal,RSSSF
+2019-0057,Remo,Alex Sandro,85,,normal,RSSSF
+2020-0001,Independente Tucuruí,Leandro Cabecinha,75,,falta,RSSSF
+2020-0001,Independente Tucuruí,Leandro Cabecinha,90,4,penalti,RSSSF
+2020-0001,Castanhal,Dioguinho,5,,normal,RSSSF
+2020-0001,Castanhal,Dioguinho,49,,normal,RSSSF
+2020-0001,Castanhal,Pecel,70,,normal,RSSSF
+2020-0002,Paragominas,Hueller,15,,normal,RSSSF
+2020-0002,Paragominas,Welison,30,,normal,RSSSF
+2020-0002,Paragominas,Tiago Mandi,37,,normal,RSSSF
+2020-0002,Paragominas,Tiago Mandi,61,,normal,RSSSF
+2020-0002,Paragominas,Buiú,85,,normal,RSSSF
+2020-0003,Bragantino-PA,Marco Goiano,53,,normal,RSSSF
+2020-0003,Bragantino-PA,Canga,57,,normal,RSSSF
+2020-0003,Bragantino-PA,Bilau,77,,normal,RSSSF
+2020-0003,Águia,Guilherme,38,,normal,RSSSF
+2020-0004,Remo,Wesley,90,6,normal,RSSSF
+2020-0005,Paysandu,Alex Maranhão,8,,normal,RSSSF
+2020-0005,Paysandu,Caíque Oliveira,13,,normal,RSSSF
+2020-0005,Paysandu,Caíque Oliveira,61,,normal,RSSSF
+2020-0005,Itupiranga,Quadrado,11,,normal,RSSSF
+2020-0006,Independente Tucuruí,Thalison,30,,normal,RSSSF
+2020-0006,Independente Tucuruí,Daelson,89,,normal,RSSSF
+2020-0007,Águia,Welligton,35,,normal,RSSSF
+2020-0007,Águia,Marcos Paulo,66,,penalti,RSSSF
+2020-0007,Castanhal,Pecel,72,,normal,RSSSF
+2020-0008,Remo,Jackson,50,,normal,RSSSF
+2020-0009,Tapajós,Caeté,34,,normal,RSSSF
+2020-0009,Tapajós,Marcelinho,62,,normal,RSSSF
+2020-0009,Paragominas,Welison,90,5,normal,RSSSF
+2020-0010,Paysandu,Nicolas,42,,normal,RSSSF
+2020-0011,Independente Tucuruí,Cabecinha,69,,penalti,RSSSF
+2020-0011,Remo,Jackson,4,,normal,RSSSF
+2020-0011,Remo,Wesley,65,,normal,RSSSF
+2020-0012,Itupiranga,Tácio,78,,normal,RSSSF
+2020-0013,Paragominas,Nenê Apeú,90,3,normal,RSSSF
+2020-0015,Castanhal,Pecel,7,,normal,RSSSF
+2020-0015,Castanhal,João Leonardo,88,,normal,RSSSF
+2020-0015,Castanhal,João Leonardo,90,,normal,RSSSF
+2020-0015,Paysandu,Caíque Oliveira,60,,normal,RSSSF
+2020-0015,Paysandu,Nicolas,73,,normal,RSSSF
+2020-0016,Bragantino-PA,Bilau,16,,normal,RSSSF
+2020-0016,Bragantino-PA,Kanga,62,,normal,RSSSF
+2020-0017,Itupiranga,Guga,85,,normal,RSSSF
+2020-0017,Itupiranga,Raimundo,90,5,penalti,RSSSF
+2020-0017,Águia,Matheus Paixão,53,,normal,RSSSF
+2020-0017,Águia,Maranhão,68,,normal,RSSSF
+2020-0018,Castanhal,Pecel,28,,normal,RSSSF
+2020-0018,Castanhal,Pecel,84,,normal,RSSSF
+2020-0018,Castanhal,William Fazendinha,79,,normal,RSSSF
+2020-0019,Paragominas,Biro,60,,normal,RSSSF
+2020-0020,Remo,Jackson,43,,normal,RSSSF
+2020-0020,Paysandu,Nicolas,31,,normal,RSSSF
+2020-0020,Paysandu,Uilliam,62,,penalti,RSSSF
+2020-0021,Independente Tucuruí,Caça Rato,53,,normal,RSSSF
+2020-0021,Independente Tucuruí,Ilailson,77,,normal,RSSSF
+2020-0022,Remo,Geovane,27,,normal,RSSSF
+2020-0023,Paysandu,Uilliam,7,,normal,RSSSF
+2020-0023,Paysandu,Nicolas,53,,normal,RSSSF
+2020-0023,Paysandu,Nicolas,88,,normal,RSSSF
+2020-0023,Paysandu,Wesley,67,,normal,RSSSF
+2020-0023,Paysandu,Caíque Oliveira,75,,normal,RSSSF
+2020-0024,Carajás,Daniel,2,,normal,RSSSF
+2020-0024,Itupiranga,Kaique,72,,normal,RSSSF
+2020-0024,Itupiranga,Kaique,84,,normal,RSSSF
+2020-0025,Tapajós,Henrique,42,,normal,RSSSF
+2020-0025,Castanhal,Pecel,17,,normal,RSSSF
+2020-0025,Castanhal,Dioguinho,49,,normal,RSSSF
+2020-0026,Paysandu,Micael,19,,normal,RSSSF
+2020-0026,Paysandu,Nicolas,26,,normal,RSSSF
+2020-0027,Independente Tucuruí,Serafim,21,,contra,RSSSF
+2020-0028,Castanhal,Pecel,23,,penalti,RSSSF
+2020-0028,Castanhal,Dioguinho,56,,normal,RSSSF
+2020-0028,Águia,Veraldo,45,2,normal,RSSSF
+2020-0028,Águia,Edcleber,47,,normal,RSSSF
+2020-0029,Remo,Jackson,57,,penalti,RSSSF
+2020-0029,Remo,Jackson,67,,normal,RSSSF
+2020-0029,Carajás,Pedrinho,39,,normal,RSSSF
+2020-0030,Paragominas,Caiquinha,19,,normal,RSSSF
+2020-0030,Paragominas,Alexandre,22,,normal,RSSSF
+2020-0030,Tapajós,Ricardo Maranhão,3,,normal,RSSSF
+2020-0030,Tapajós,Igor Gabriel,90,,normal,RSSSF
+2020-0031,Águia,Ari,36,,normal,RSSSF
+2020-0032,Carajás,Souza,24,,normal,RSSSF
+2020-0032,Carajás,Souza,39,,normal,RSSSF
+2020-0032,Carajás,Mário Augusto,67,,normal,RSSSF
+2020-0032,Castanhal,Dioguinho,54,,normal,RSSSF
+2020-0032,Castanhal,Pecel,68,,normal,RSSSF
+2020-0032,Castanhal,João Leonardo,90,,normal,RSSSF
+2020-0033,Independente Tucuruí,Daelson,34,,normal,RSSSF
+2020-0033,Paragominas,Paulista,35,,normal,RSSSF
+2020-0033,Paragominas,Paulista,84,,normal,RSSSF
+2020-0033,Paragominas,Kaikinha,55,,normal,RSSSF
+2020-0033,Paragominas,Alexandre,80,,normal,RSSSF
+2020-0034,Paysandu,Nicolas,18,,normal,RSSSF
+2020-0034,Remo,Eduardo Ramos,34,,normal,RSSSF
+2020-0035,Tapajós,Ricardo Maranhão,25,,normal,RSSSF
+2020-0035,Tapajós,Ricardo Maranhão,88,,normal,RSSSF
+2020-0035,Tapajós,Luiz Felipe,27,,normal,RSSSF
+2020-0035,Tapajós,Caeté,54,,normal,RSSSF
+2020-0037,Águia,Sandro,68,,normal,RSSSF
+2020-0038,Paysandu,Deivid Souza,10,,normal,RSSSF
+2020-0039,Bragantino-PA,Rael,88,,normal,RSSSF
+2020-0041,Itupiranga,Quadrado,45,4,normal,RSSSF
+2020-0041,Itupiranga,Doki,62,,normal,RSSSF
+2020-0041,Itupiranga,Cauê,90,4,normal,RSSSF
+2020-0041,Carajás,Pulga,15,,normal,RSSSF
+2020-0041,Carajás,Lucas Corrêa,74,,normal,RSSSF
+2020-0042,Castanhal,William Fazendinha,45,2,normal,RSSSF
+2020-0042,Castanhal,William Fazendinha,64,,normal,RSSSF
+2020-0042,Tapajós,Luiz Felipe,87,,normal,RSSSF
+2020-0043,Paysandu,Nicolas,27,,normal,RSSSF
+2020-0043,Paysandu,Uchôa,71,,normal,RSSSF
+2020-0043,Paysandu,Mateus Anderson,85,,normal,RSSSF
+2020-0043,Paysandu,Vinícius Leite,87,,normal,RSSSF
+2020-0044,Bragantino-PA,Túlio,16,,normal,RSSSF
+2020-0044,Bragantino-PA,Paulo de Tarcio,83,,normal,RSSSF
+2020-0045,Remo,Gustavo Ermel,34,,normal,RSSSF
+2020-0045,Remo,Eduardo Ramos,80,,normal,RSSSF
+2020-0045,Remo,Eduardo Ramos,90,1,normal,RSSSF
+2020-0045,Remo,Douglas Packer,90,7,normal,RSSSF
+2020-0045,Águia,Carlos Neto,12,,normal,RSSSF
+2020-0045,Águia,Bruno Oliveira,44,,normal,RSSSF
+2020-0046,Castanhal,PC Tamborana,9,,falta,RSSSF
+2020-0046,Castanhal,João Leonardo,65,,normal,RSSSF
+2020-0046,Independente Tucuruí,Joãozinho,55,,normal,RSSSF
+2020-0047,Itupiranga,Quadrado,37,,normal,RSSSF
+2020-0047,Paysandu,Wesley Matos,51,,normal,RSSSF
+2020-0047,Paysandu,Wesley Matos,90,3,normal,RSSSF
+2020-0047,Paysandu,Mateus Anderson,53,,normal,RSSSF
+2020-0047,Paysandu,Vinícius Leite,90,6,falta,RSSSF
+2020-0048,Carajás,Serra Azul,26,,normal,RSSSF
+2020-0048,Paragominas,Biro,59,,normal,RSSSF
+2020-0048,Paragominas,Buiú,90,1,normal,RSSSF
+2020-0048,Paragominas,Walker,90,2,normal,RSSSF
+2020-0049,Bragantino-PA,Fidélis,11,,normal,RSSSF
+2020-0049,Bragantino-PA,Canga,84,,normal,RSSSF
+2020-0050,Tapajós,Curuca,84,,normal,RSSSF
+2020-0050,Remo,Gustavo,4,,normal,RSSSF
+2020-0050,Remo,Zé Carlos,23,,normal,RSSSF
+2020-0050,Remo,Douglas,54,,normal,RSSSF
+2020-0051,Paragominas,João Neto,10,,normal,RSSSF
+2020-0051,Paragominas,João Neto,26,,normal,RSSSF
+2020-0051,Paragominas,Walker,90,,normal,RSSSF
+2020-0051,Paysandu,Nicolas,45,,normal,RSSSF
+2020-0051,Paysandu,Wesley Matos,69,,normal,RSSSF
+2020-0052,Remo,Lucão,3,,contra,RSSSF
+2020-0053,Paysandu,Nicolas,64,,normal,RSSSF
+2020-0053,Paysandu,Uilliam,86,,normal,RSSSF
+2020-0054,Remo,Eduardo Ramos,50,,penalti,RSSSF
+2020-0054,Remo,Tcharlles,54,,normal,RSSSF
+2020-0055,Paysandu,Uilliam,85,,normal,RSSSF
+2020-0055,Paysandu,Netinho,88,,normal,RSSSF
+2020-0055,Remo,Eduardo Ramos,37,,normal,RSSSF
+2020-0056,Paysandu,Anderson Uchoa,90,5,normal,RSSSF
+2021-0001,Bragantino-PA,Túlio,44,,normal,RSSSF
+2021-0001,Bragantino-PA,Cris Maranhense,60,,penalti,RSSSF
+2021-0002,Paysandu,Nicolas,69,,normal,RSSSF
+2021-0002,Castanhal,Canga,71,,normal,RSSSF
+2021-0003,Independente Tucuruí,Danrlei,21,,normal,RSSSF
+2021-0004,Águia,Da Silva,8,,normal,RSSSF
+2021-0004,Águia,Veraldo,11,,normal,RSSSF
+2021-0004,Águia,Dé,19,,normal,RSSSF
+2021-0004,Tuna Luso,Paulo Rangel,21,,normal,RSSSF
+2021-0004,Tuna Luso,Renan,86,,penalti,RSSSF
+2021-0005,Itupiranga,Ramon,35,,normal,RSSSF
+2021-0005,Paragominas,Michel Santos,3,,normal,RSSSF
+2021-0005,Paragominas,Michel Santos,49,,normal,RSSSF
+2021-0005,Paragominas,Biro,66,,normal,RSSSF
+2021-0006,Remo,Wallace,30,,normal,RSSSF
+2021-0006,Remo,Renan Gorne,32,,normal,RSSSF
+2021-0006,Remo,Renan Gorne,54,,normal,RSSSF
+2021-0006,Remo,Dioguinho,35,,normal,RSSSF
+2021-0006,Gavião Kyikatejê,Thiago Bala,46,,normal,RSSSF
+2021-0007,Paysandu,Ratinho,34,,normal,RSSSF
+2021-0007,Paysandu,Nicolas,78,,normal,RSSSF
+2021-0008,Castanhal,Canga,11,,penalti,RSSSF
+2021-0009,Bragantino-PA,Túlio,3,,normal,RSSSF
+2021-0009,Bragantino-PA,Cris,90,3,normal,RSSSF
+2021-0009,Remo,Renan Gorne,20,,normal,RSSSF
+2021-0009,Remo,Dioguinho,59,,normal,RSSSF
+2021-0009,Remo,Fredson,65,,normal,RSSSF
+2021-0010,Tuna Luso,Pedrinho,34,,normal,RSSSF
+2021-0010,Tuna Luso,Paulo Rangel,65,,normal,RSSSF
+2021-0010,Independente Tucuruí,Danrlei,35,,normal,RSSSF
+2021-0010,Independente Tucuruí,Raílson,59,,normal,RSSSF
+2021-0011,Gavião Kyikatejê,Luan,47,,normal,RSSSF
+2021-0011,Carajás,Balotelli,48,,normal,RSSSF
+2021-0011,Carajás,Mariano,53,,normal,RSSSF
+2021-0011,Carajás,PH,79,,normal,RSSSF
+2021-0012,Tapajós,Paulo Curuá,69,,normal,RSSSF
+2021-0012,Águia,Dé,55,,normal,RSSSF
+2021-0013,Castanhal,Pecel,90,6,normal,RSSSF
+2021-0013,Tuna Luso,Pedrinho,52,,normal,RSSSF
+2021-0014,Remo,Dioguinho,51,,normal,RSSSF
+2021-0017,Carajás,PH,77,,normal,RSSSF
+2021-0017,Paysandu,Nicolas,86,,normal,RSSSF
+2021-0017,Paysandu,Gabriel Barbosa,90,4,normal,RSSSF
+2021-0018,Independente Tucuruí,Raílson,10,,penalti,RSSSF
+2021-0018,Independente Tucuruí,Danrlei,56,,normal,RSSSF
+2021-0019,Independente Tucuruí,Cassiano,29,,normal,RSSSF
+2021-0019,Bragantino-PA,Edicleber,62,,normal,RSSSF
+2021-0020,Tuna Luso,Neto,10,,normal,RSSSF
+2021-0020,Tuna Luso,Pedrinho,22,,normal,RSSSF
+2021-0020,Tuna Luso,Paulo Rangel,78,,normal,RSSSF
+2021-0020,Tuna Luso,Paulo Rangel,84,,normal,RSSSF
+2021-0020,Paragominas,Aleílson,36,,normal,RSSSF
+2021-0021,Paysandu,Nicolas,5,,normal,RSSSF
+2021-0021,Paysandu,Nicolas,76,,normal,RSSSF
+2021-0021,Remo,Dioguinho,4,,normal,RSSSF
+2021-0021,Remo,Lucas Tocantins,11,,normal,RSSSF
+2021-0021,Remo,Lucas Siqueira,17,,normal,RSSSF
+2021-0021,Remo,Rafael Jansen,53,,normal,RSSSF
+2021-0022,Tapajós,Ryan,12,,normal,RSSSF
+2021-0022,Tapajós,Alex,35,,normal,RSSSF
+2021-0022,Castanhal,Guilherme Campana,57,,normal,RSSSF
+2021-0022,Castanhal,Pecel,65,,normal,RSSSF
+2021-0023,Águia,Echeverría,21,,normal,RSSSF
+2021-0023,Gavião Kyikatejê,Luan,53,,normal,RSSSF
+2021-0024,Itupiranga,Alex,38,,normal,RSSSF
+2021-0025,Remo,Dioguinho,32,,normal,RSSSF
+2021-0025,Remo,Felipe Gedoz,70,,penalti,RSSSF
+2021-0025,Independente Tucuruí,Danrlei,23,,normal,RSSSF
+2021-0025,Independente Tucuruí,Yan,73,,normal,RSSSF
+2021-0026,Castanhal,Canga,54,,normal,RSSSF
+2021-0026,Bragantino-PA,Edicleber,18,,normal,RSSSF
+2021-0027,Paragominas,Deylon,59,,normal,RSSSF
+2021-0027,Gavião Kyikatejê,Serra Azul,45,4,normal,RSSSF
+2021-0028,Itupiranga,Alex,60,,normal,RSSSF
+2021-0031,Gavião Kyikatejê,Luan,9,,normal,RSSSF
+2021-0031,Gavião Kyikatejê,Ítalo,88,,normal,RSSSF
+2021-0031,Castanhal,Fidélis,6,,normal,RSSSF
+2021-0031,Castanhal,Canga,90,5,normal,RSSSF
+2021-0032,Independente Tucuruí,Raílson,52,,normal,RSSSF
+2021-0032,Independente Tucuruí,Raílson,85,,normal,RSSSF
+2021-0033,Paysandu,Igor Goularte,19,,normal,RSSSF
+2021-0034,Bragantino-PA,Cris Maranhense,45,,normal,RSSSF
+2021-0034,Bragantino-PA,Cris Maranhense,52,,normal,RSSSF
+2021-0034,Bragantino-PA,Cris Maranhense,75,,normal,RSSSF
+2021-0034,Bragantino-PA,Cris Maranhense,78,,normal,RSSSF
+2021-0034,Paragominas,Paulo Victor,24,,normal,RSSSF
+2021-0034,Paragominas,Kaikinha,59,,normal,RSSSF
+2021-0034,Paragominas,Aleílson,64,,normal,RSSSF
+2021-0034,Paragominas,Buiú,90,6,normal,RSSSF
+2021-0035,Águia,Dé,15,,normal,RSSSF
+2021-0035,Remo,Dioguinho,36,,normal,RSSSF
+2021-0036,Gavião Kyikatejê,Luan,75,,normal,RSSSF
+2021-0036,Tuna Luso,Léo Rosa,20,,normal,RSSSF
+2021-0036,Tuna Luso,Léo Rosa,45,,normal,RSSSF
+2021-0036,Tuna Luso,Paulo Rangel,59,,normal,RSSSF
+2021-0036,Tuna Luso,Paulo Rangel,70,,normal,RSSSF
+2021-0036,Tuna Luso,Paulo Rangel,90,,normal,RSSSF
+2021-0036,Tuna Luso,Lukinha,90,2,normal,RSSSF
+2021-0037,Paysandu,Denílson,68,,normal,RSSSF
+2021-0038,Itupiranga,Roni Caeté,86,,normal,RSSSF
+2021-0039,Remo,Renan Gorne,14,,normal,RSSSF
+2021-0039,Remo,Marlon,20,,normal,RSSSF
+2021-0039,Castanhal,Guilherme Campana,15,,normal,RSSSF
+2021-0040,Carajás,PH,83,,normal,RSSSF
+2021-0040,Paragominas,João Neto,90,7,normal,RSSSF
+2021-0041,Bragantino-PA,Cris Maranhense,57,,normal,RSSSF
+2021-0041,Bragantino-PA,Léo Caeté,72,,normal,RSSSF
+2021-0041,Tapajós,Paulo Curuá,44,,normal,RSSSF
+2021-0041,Tapajós,Paulo Curuá,89,,normal,RSSSF
+2022-0001,Itupiranga,João Victor,16,,normal,RSSSF
+2022-0001,Itupiranga,Rodrigo,30,,normal,RSSSF
+2022-0001,Itupiranga,Moisés,74,,normal,RSSSF
+2022-0001,Itupiranga,Moisés,80,,normal,RSSSF
+2022-0001,Caeté,Joel,3,,normal,RSSSF
+2022-0002,Águia,Guga,63,,normal,RSSSF
+2022-0002,Tuna Luso,Michel,52,,normal,RSSSF
+2022-0003,Paysandu,Bileu,13,,normal,RSSSF
+2022-0003,Paysandu,Christian,68,,normal,RSSSF
+2022-0003,Paysandu,Danrlei,89,,normal,RSSSF
+2022-0003,Bragantino-PA,Thiago Recife,79,,normal,RSSSF
+2022-0004,Castanhal,Samuel Oliveira,27,,normal,RSSSF
+2022-0005,Remo,Brenner,18,,normal,RSSSF
+2022-0006,Caeté,Joel,36,,normal,RSSSF
+2022-0007,Paysandu,Genílson,36,,normal,RSSSF
+2022-0007,Paysandu,Dioguinho,64,,normal,RSSSF
+2022-0007,Paysandu,Dioguinho,90,1,normal,RSSSF
+2022-0009,Bragantino-PA,Weslley Barbosa,55,,normal,RSSSF
+2022-0010,Independente Tucuruí,Wallace Lima,65,,normal,RSSSF
+2022-0010,Independente Tucuruí,Tiago Mandi,90,1,normal,RSSSF
+2022-0012,Tapajós,Índio,61,,normal,RSSSF
+2022-0012,Independente Tucuruí,Raílson,78,,normal,RSSSF
+2022-0013,Tapajós,Tharcio,27,,normal,RSSSF
+2022-0014,Caeté,Carciano,10,,normal,RSSSF
+2022-0014,Caeté,Carciano,45,5,normal,RSSSF
+2022-0014,Caeté,Silvio,55,,normal,RSSSF
+2022-0014,Águia,Wendell,74,,normal,RSSSF
+2022-0015,Amazônia Independente,PH,10,,normal,RSSSF
+2022-0015,Amazônia Independente,Juninho Silva,77,,normal,RSSSF
+2022-0015,Tuna Luso,Léo Rosa,39,,normal,RSSSF
+2022-0015,Tuna Luso,Léo Rosa,45,,normal,RSSSF
+2022-0015,Tuna Luso,Jayme,63,,normal,RSSSF
+2022-0015,Tuna Luso,Jayme,78,,normal,RSSSF
+2022-0016,Remo,Erick Flores,22,,normal,RSSSF
+2022-0016,Remo,Felipe Gedoz,60,,normal,RSSSF
+2022-0016,Remo,Bruno Alves,87,,normal,RSSSF
+2022-0017,Paragominas,Maranhão,2,,normal,RSSSF
+2022-0017,Paragominas,Paulo de Tárcio,18,,normal,RSSSF
+2022-0017,Paragominas,Matheus,67,,normal,RSSSF
+2022-0017,Bragantino-PA,Thiago Recife,59,,normal,RSSSF
+2022-0017,Bragantino-PA,Thiago Recife,86,,normal,RSSSF
+2022-0018,Tuna Luso,Paulo Rangel,6,,normal,RSSSF
+2022-0018,Tuna Luso,Paulo Rangel,25,,normal,RSSSF
+2022-0018,Paragominas,Felipinho,14,,normal,RSSSF
+2022-0019,Castanhal,Pedrinho,55,,normal,RSSSF
+2022-0019,Itupiranga,Luiz Bahia,90,,normal,RSSSF
+2022-0019,Itupiranga,João Victor,90,1,normal,RSSSF
+2022-0020,Bragantino-PA,Tiago Recife,52,,normal,RSSSF
+2022-0021,Paysandu,Marlon,30,,normal,RSSSF
+2022-0021,Paysandu,Ricardinho,89,,normal,RSSSF
+2022-0023,Remo,Brenner,21,,normal,RSSSF
+2022-0023,Remo,Erick Flores,45,,normal,RSSSF
+2022-0023,Tapajós,Thárcio,2,,normal,RSSSF
+2022-0024,Castanhal,Ruan Marcos,24,,normal,RSSSF
+2022-0024,Castanhal,Fabinho,90,5,normal,RSSSF
+2022-0024,Bragantino-PA,Thiago Recife,17,,normal,RSSSF
+2022-0025,Itupiranga,Carlinhos,15,,normal,RSSSF
+2022-0025,Itupiranga,Rodrigo Miranda,45,5,normal,RSSSF
+2022-0025,Águia,Adauto,1,,normal,RSSSF
+2022-0025,Águia,Adauto,25,,normal,RSSSF
+2022-0025,Águia,Ramon,31,,normal,RSSSF
+2022-0025,Águia,Levi,90,11,normal,RSSSF
+2022-0026,Paragominas,Maranhão,77,,normal,RSSSF
+2022-0026,Paragominas,Aleílson,90,1,normal,RSSSF
+2022-0026,Independente Tucuruí,Railson,35,,normal,RSSSF
+2022-0026,Independente Tucuruí,Aleff,50,,normal,RSSSF
+2022-0026,Independente Tucuruí,Anthony,90,3,normal,RSSSF
+2022-0027,Caeté,Joel,83,,normal,RSSSF
+2022-0030,Bragantino-PA,Emerson Bacas,51,,normal,RSSSF
+2022-0030,Remo,Bruno Alves,60,,normal,RSSSF
+2022-0031,Paysandu,Marlon,45,5,normal,RSSSF
+2022-0031,Paysandu,Marlon,48,,normal,RSSSF
+2022-0031,Paysandu,Ricardinho,52,,normal,RSSSF
+2022-0031,Paysandu,Marcão,84,,normal,RSSSF
+2022-0032,Águia,Rodrigo,45,1,normal,RSSSF
+2022-0032,Águia,Danilo,54,,normal,RSSSF
+2022-0032,Tapajós,Debu,4,,normal,RSSSF
+2022-0033,Castanhal,Pecel,18,,normal,RSSSF
+2022-0033,Castanhal,Ruan,45,2,normal,RSSSF
+2022-0035,Amazônia Independente,Talysson,26,,normal,RSSSF
+2022-0036,Caeté,Joel,38,,normal,RSSSF
+2022-0036,Caeté,Joel,51,,normal,RSSSF
+2022-0036,Bragantino-PA,Edson Barbosa,90,7,normal,RSSSF
+2022-0037,Independente Tucuruí,Raílson,75,,normal,RSSSF
+2022-0038,Paysandu,Dioguinho,90,3,normal,RSSSF
+2022-0038,Remo,Brenner,88,,normal,RSSSF
+2022-0039,Águia,Luan Parede,15,,normal,RSSSF
+2022-0040,Tapajós,Lucas Dayan,40,,normal,RSSSF
+2022-0041,Itupiranga,Luiz Bahia,51,,normal,RSSSF
+2022-0041,Paragominas,Paulo de Tárcio,47,,normal,RSSSF
+2022-0042,Paysandu,Robinho,60,,normal,RSSSF
+2022-0049,Caeté,Paulinho,23,,normal,RSSSF
+2022-0049,Remo,Bruno Alves,68,,normal,RSSSF
+2022-0051,Tapajós,Bambelo,4,,normal,RSSSF
+2022-0051,Tapajós,Bambelo,50,,normal,RSSSF
+2022-0051,Tapajós,Otávio,58,,normal,RSSSF
+2022-0051,Paysandu,Genilson,1,,normal,RSSSF
+2022-0051,Paysandu,Danrlei,15,,normal,RSSSF
+2022-0051,Paysandu,Felipe Macena,41,,contra,RSSSF
+2022-0051,Paysandu,Polegar,90,1,normal,RSSSF
+2022-0052,Bragantino-PA,Lucão,36,,contra,RSSSF
+2022-0052,Tuna Luso,Paulo Rangel,13,,normal,RSSSF
+2022-0053,Águia,Luan Parede,75,,normal,RSSSF
+2022-0054,Remo,Brenner,18,,normal,RSSSF
+2022-0054,Remo,Erick Flores,24,,normal,RSSSF
+2022-0054,Remo,Bruno Alves,35,,normal,RSSSF
+2022-0054,Remo,Bruno Alves,57,,normal,RSSSF
+2022-0055,Tuna Luso,Paulo Rangel,4,,normal,RSSSF
+2022-0055,Tuna Luso,Paulo Rangel,69,,normal,RSSSF
+2022-0055,Tuna Luso,Paulo Rangel,75,,normal,RSSSF
+2022-0055,Tuna Luso,Fidélis,19,,normal,RSSSF
+2022-0056,Paysandu,Danrlei,48,,normal,RSSSF
+2022-0057,Tuna Luso,Paulo Rangel,46,,normal,RSSSF
+2022-0057,Remo,Erick Flores,45,3,normal,RSSSF
+2022-0057,Remo,Anderson Uchôa,77,,normal,RSSSF
+2022-0058,Águia,Luan Parede,51,,normal,RSSSF
+2022-0058,Paysandu,Danrlei,25,,normal,RSSSF
+2022-0058,Paysandu,Serginho,45,3,normal,RSSSF
+2022-0058,Paysandu,Polegar,79,,normal,RSSSF
+2022-0059,Tuna Luso,Paulo Rangel,76,,normal,RSSSF
+2022-0060,Paysandu,Danrlei,16,,normal,RSSSF
+2022-0060,Paysandu,Henan,90,1,normal,RSSSF
+2022-0061,Águia,Luan Parede,54,,normal,RSSSF
+2022-0061,Águia,Luan Parede,60,,normal,RSSSF
+2022-0061,Águia,Flamel,58,,normal,RSSSF
+2022-0061,Tuna Luso,Paulo Rangel,69,,normal,RSSSF
+2022-0061,Tuna Luso,Lucão,77,,normal,RSSSF
+2022-0062,Tuna Luso,Kauê,20,,normal,RSSSF
+2022-0062,Tuna Luso,Jayme,70,,normal,RSSSF
+2022-0062,Tuna Luso,Pulga,80,,normal,RSSSF
+2022-0062,Águia,Flamel,23,,normal,RSSSF
+2022-0062,Águia,Elivelton,28,,normal,RSSSF
+2022-0063,Remo,Brenner,11,,normal,RSSSF
+2022-0063,Remo,Brenner,61,,normal,RSSSF
+2022-0063,Remo,Anderson Uchôa,85,,normal,RSSSF
+2022-0064,Paysandu,Ricardinho,9,,normal,RSSSF
+2022-0064,Paysandu,José Aldo,23,,normal,RSSSF
+2022-0064,Paysandu,Marcelo Toscano,38,,normal,RSSSF
+2022-0064,Remo,Leonan,59,,normal,RSSSF
+2023-0001,Itupiranga,Kaique,90,5,normal,RSSSF
+2023-0001,Tuna Luso,Balotelli,41,,normal,RSSSF
+2023-0003,Castanhal,Raylson,5,,normal,RSSSF
+2023-0003,Águia,David Cruz,8,,normal,RSSSF
+2023-0004,São Francisco-PA,Juninho,52,,normal,RSSSF
+2023-0005,Remo,Soares,14,,normal,RSSSF
+2023-0005,Remo,Muriqui,45,4,normal,RSSSF
+2023-0005,Remo,Muriqui,79,,normal,RSSSF
+2023-0005,Independente Tucuruí,Flávio Bahia,65,,normal,RSSSF
+2023-0006,Paysandu,Mário Sérgio,15,,normal,RSSSF
+2023-0006,Paysandu,Mário Sérgio,32,,normal,RSSSF
+2023-0006,Paysandu,Hernández,83,,normal,RSSSF
+2023-0006,Itupiranga,Fabinho,31,,normal,RSSSF
+2023-0007,Tuna Luso,Betão,45,2,contra,RSSSF
+2023-0007,Águia,Parede,9,,normal,RSSSF
+2023-0007,Águia,David Cruz,89,,normal,RSSSF
+2023-0008,Caeté,Fernando Portel,52,,normal,RSSSF
+2023-0008,Caeté,Leandro Cearense,71,,normal,RSSSF
+2023-0008,Caeté,Rivaldo,82,,normal,RSSSF
+2023-0008,Tapajós,Ryan,17,,normal,RSSSF
+2023-0008,Tapajós,Ryan,77,,normal,RSSSF
+2023-0009,Independente Tucuruí,Martony,45,1,normal,RSSSF
+2023-0009,Cametá,Léo Pará,26,,normal,RSSSF
+2023-0011,Remo,Pedro Victor,61,,normal,RSSSF
+2023-0012,Paysandu,Bruno Alves,39,,normal,RSSSF
+2023-0012,Paysandu,Igor Bosel,81,,normal,RSSSF
+2023-0013,Cametá,Thomás,79,,normal,RSSSF
+2023-0014,Castanhal,Jhonata,89,,normal,RSSSF
+2023-0015,Caeté,Thuram,90,6,normal,RSSSF
+2023-0015,Independente Tucuruí,Magno,72,,normal,RSSSF
+2023-0016,Águia,David Cruz,16,,normal,RSSSF
+2023-0016,Remo,Ícaro,45,12,normal,RSSSF
+2023-0016,Remo,Fabinho,83,,normal,RSSSF
+2023-0017,Bragantino-PA,Leilton,25,,normal,RSSSF
+2023-0017,Bragantino-PA,Mariano,26,,normal,RSSSF
+2023-0017,Bragantino-PA,Negueba,90,,normal,RSSSF
+2023-0017,Tuna Luso,Balotelli,42,,normal,RSSSF
+2023-0017,Tuna Luso,Balotelli,85,,normal,RSSSF
+2023-0017,Tuna Luso,Whelton,54,,normal,RSSSF
+2023-0018,Tuna Luso,Whelton,18,,normal,RSSSF
+2023-0019,Independente Tucuruí,Danúbio,17,,normal,RSSSF
+2023-0019,Independente Tucuruí,Magno,90,5,normal,RSSSF
+2023-0019,Bragantino-PA,Matheus Rosas,45,3,normal,RSSSF
+2023-0019,Bragantino-PA,Debu,76,,normal,RSSSF
+2023-0020,Paysandu,Mário Sérgio,10,,normal,RSSSF
+2023-0020,Paysandu,Bruno Alves,30,,normal,RSSSF
+2023-0020,Castanhal,Jefferson,7,,normal,RSSSF
+2023-0021,Itupiranga,Tácio,19,,normal,RSSSF
+2023-0021,Águia,Wander,3,,normal,RSSSF
+2023-0021,Águia,Eliomar,79,,normal,RSSSF
+2023-0022,São Francisco-PA,Jordan Gabriel,3,,normal,RSSSF
+2023-0022,São Francisco-PA,Jordan Gabriel,45,1,normal,RSSSF
+2023-0022,Tapajós,Hudson Dias,8,,normal,RSSSF
+2023-0022,Tapajós,Tiago Mandi,18,,normal,RSSSF
+2023-0022,Tapajós,Tiago Mandi,35,,normal,RSSSF
+2023-0023,Remo,Fabinho,21,,normal,RSSSF
+2023-0023,Remo,Fabinho,38,,normal,RSSSF
+2023-0023,Remo,Fabinho,90,2,normal,RSSSF
+2023-0023,Remo,Richard Franco,24,,normal,RSSSF
+2023-0023,Cametá,Pilar,45,3,normal,RSSSF
+2023-0023,Cametá,Pilar,70,,normal,RSSSF
+2023-0024,Paysandu,Mário Sérgio,86,,normal,RSSSF
+2023-0025,Caeté,Leandro Cearense,39,,normal,RSSSF
+2023-0025,Caeté,PC Timborana,86,,normal,RSSSF
+2023-0025,Paysandu,Henriquez Bocanegra,82,,normal,RSSSF
+2023-0027,Tuna Luso,Whelton,16,,normal,RSSSF
+2023-0027,Remo,Vinícius Kanu,40,,normal,RSSSF
+2023-0027,Remo,Soares,50,,normal,RSSSF
+2023-0028,Cametá,Jorge Pet,1,,normal,RSSSF
+2023-0028,Cametá,Alexandre,58,,normal,RSSSF
+2023-0028,Castanhal,Pedro,11,,normal,RSSSF
+2023-0028,Castanhal,Gabriel Agú,68,,normal,RSSSF
+2023-0029,Bragantino-PA,Debu,54,,normal,RSSSF
+2023-0030,Águia,Balão Marabá,33,,normal,RSSSF
+2023-0030,Águia,Castro,40,,normal,RSSSF
+2023-0030,Águia,Luan Santos,54,,normal,RSSSF
+2023-0030,Águia,Adauto,77,,normal,RSSSF
+2023-0030,Tapajós,Douglas,67,,normal,RSSSF
+2023-0031,Tuna Luso,Whelton,82,,normal,RSSSF
+2023-0031,São Francisco-PA,Diego Borges,10,,normal,RSSSF
+2023-0031,São Francisco-PA,Jordan,16,,normal,RSSSF
+2023-0032,Itupiranga,Lukinhas,15,,normal,RSSSF
+2023-0032,Itupiranga,Cléber Pereira,90,2,normal,RSSSF
+2023-0032,Castanhal,Pedro Gabriel,34,,normal,RSSSF
+2023-0033,Remo,Jean Silva,5,,normal,RSSSF
+2023-0033,Remo,Jean Silva,68,,normal,RSSSF
+2023-0034,Águia,Balão Marabá,3,,normal,RSSSF
+2023-0034,Águia,Luan Santos,30,,normal,RSSSF
+2023-0035,Cametá,Pilar,6,,normal,RSSSF
+2023-0035,Cametá,Ryan,58,,normal,RSSSF
+2023-0036,Independente Tucuruí,Lopeu,14,,normal,RSSSF
+2023-0036,Independente Tucuruí,Bruno,23,,normal,RSSSF
+2023-0036,Independente Tucuruí,Flávio,78,,normal,RSSSF
+2023-0036,Paysandu,Mário Sérgio,32,,normal,RSSSF
+2023-0036,Paysandu,Mário Sérgio,65,,normal,RSSSF
+2023-0036,Paysandu,João Vieira,90,6,normal,RSSSF
+2023-0037,Cametá,Pilar,35,,normal,RSSSF
+2023-0037,Cametá,Jorge Pet,59,,normal,RSSSF
+2023-0038,Paysandu,Eltinho,7,,normal,RSSSF
+2023-0038,Paysandu,Ricardinho,37,,normal,RSSSF
+2023-0038,Tuna Luso,Paulo Rangel,9,,normal,RSSSF
+2023-0039,Castanhal,Raylson,66,,normal,RSSSF
+2023-0039,Castanhal,Jefferson,78,,normal,RSSSF
+2023-0039,Remo,Vinícius Kanu,46,,normal,RSSSF
+2023-0039,Remo,Ronald,71,,normal,RSSSF
+2023-0039,Remo,Jonilson,76,,normal,RSSSF
+2023-0040,São Francisco-PA,Jordan Gabriel,25,,normal,RSSSF
+2023-0041,Bragantino-PA,Maruda,67,,normal,RSSSF
+2023-0041,Águia,Patrick,6,,normal,RSSSF
+2023-0042,Tapajós,Lucas Dayan,90,1,normal,RSSSF
+2023-0042,Itupiranga,Guga,59,,normal,RSSSF
+2023-0043,Cametá,Bruce,24,,normal,RSSSF
+2023-0043,Tuna Luso,Gabriel,70,,normal,RSSSF
+2023-0043,Tuna Luso,Paulo Rangel,80,,normal,RSSSF
+2023-0044,Itupiranga,Alex Silva,88,,normal,RSSSF
+2023-0044,São Francisco-PA,Gabriel Jordan,45,,normal,RSSSF
+2023-0044,São Francisco-PA,Diego,47,,normal,RSSSF
+2023-0045,Tapajós,Douglas Lima,5,,normal,RSSSF
+2023-0046,Castanhal,Pedro Gabriel,53,,normal,RSSSF
+2023-0046,Castanhal,Jefferson Murillo,59,,normal,RSSSF
+2023-0048,Paysandu,Vinícius Leite,50,,normal,RSSSF
+2023-0049,Cametá,Wendel,90,12,normal,RSSSF
+2023-0050,Castanhal,Breno,90,,normal,RSSSF
+2023-0050,Águia,Luan Parede,42,,normal,RSSSF
+2023-0050,Águia,Danilo Cirqueira,83,,normal,RSSSF
+2023-0051,Cametá,Léo Pará,1,,normal,RSSSF
+2023-0051,Cametá,Jorge Pet,21,,normal,RSSSF
+2023-0051,Cametá,Alexandre Santana,43,,normal,RSSSF
+2023-0051,Cametá,Pilar,47,,normal,RSSSF
+2023-0051,Cametá,Guilherme,90,,normal,RSSSF
+2023-0051,São Francisco-PA,Ramón,68,,normal,RSSSF
+2023-0051,São Francisco-PA,Marcão,84,,contra,RSSSF
+2023-0052,Caeté,Thuram,15,,normal,RSSSF
+2023-0052,Caeté,Kauê,55,,normal,RSSSF
+2023-0052,Remo,Fabinho,24,,normal,RSSSF
+2023-0052,Remo,Fabinho,39,,normal,RSSSF
+2023-0052,Remo,Ronald,79,,normal,RSSSF
+2023-0052,Remo,Vinícius Kanu,90,1,normal,RSSSF
+2023-0053,Tuna Luso,Whelton,67,,normal,RSSSF
+2023-0053,Paysandu,Vinícius Leite,1,,normal,RSSSF
+2023-0053,Paysandu,Mário Sérgio,17,,normal,RSSSF
+2023-0053,Paysandu,Eltinho,22,,normal,RSSSF
+2023-0053,Paysandu,João Vieira,43,,normal,RSSSF
+2023-0054,Águia,Castro,15,,normal,RSSSF
+2023-0054,Águia,Luan Santos,64,,normal,RSSSF
+2023-0055,Remo,Fabinho,1,,normal,RSSSF
+2023-0055,Remo,Leonan,50,,normal,RSSSF
+2023-0055,Caeté,Fernando Portel,33,,normal,RSSSF
+2023-0056,Paysandu,Mário Sérgio,45,1,normal,RSSSF
+2023-0056,Tuna Luso,Whelton,18,,normal,RSSSF
+2023-0057,Cametá,Alexandre Santana,56,,normal,RSSSF
+2023-0057,Remo,Raí,84,,normal,RSSSF
+2023-0058,Paysandu,Mário Sérgio,54,,normal,RSSSF
+2023-0059,Paysandu,Mário Sérgio,32,,normal,RSSSF
+2023-0059,Águia,Luan Parede,45,,normal,RSSSF
+2023-0059,Águia,David Cruz,74,,normal,RSSSF
+2023-0060,Remo,Muriqui,5,,normal,RSSSF
+2023-0060,Remo,Jean Silva,18,,normal,RSSSF
+2023-0060,Remo,Richard Franco,51,,normal,RSSSF
+2023-0060,Remo,Pablo Roberto,61,,normal,RSSSF
+2023-0061,Cametá,Wendel,69,,normal,RSSSF
+2023-0061,Paysandu,Naylhor,3,,normal,RSSSF
+2023-0062,Paysandu,Dalberto,45,5,normal,RSSSF
+2023-0062,Paysandu,Bruno Alves,53,,normal,RSSSF
+2023-0063,Águia,Balão Marabá,83,,normal,RSSSF
+2024-0001,Caeté,Raylson,11,,normal,RSSSF
+2024-0004,Cametá,Pedrão,36,,normal,RSSSF
+2024-0004,Cametá,Balotelli,39,,normal,RSSSF
+2024-0004,Castanhal,Felipe Gedoz,57,,normal,RSSSF
+2024-0004,Castanhal,Paulinho,77,,normal,RSSSF
+2024-0005,Paysandu,Nicolas,46,,normal,RSSSF
+2024-0006,Remo,Pietro,8,,contra,RSSSF
+2024-0006,Remo,Echaporã,21,,normal,RSSSF
+2024-0006,Remo,Ytalo,42,,normal,RSSSF
+2024-0006,Remo,Camilo,45,,normal,RSSSF
+2024-0006,Remo,Marco Antônio,90,,normal,RSSSF
+2024-0007,Tapajós,Nilson Gomes,59,,normal,RSSSF
+2024-0007,Águia,Braga,14,,normal,RSSSF
+2024-0008,Tuna Luso,Wesley,44,,normal,RSSSF
+2024-0008,Tuna Luso,Jonathan Chula,53,,normal,RSSSF
+2024-0008,Bragantino-PA,Edicleber,4,,normal,RSSSF
+2024-0008,Bragantino-PA,Gileard,13,,normal,RSSSF
+2024-0009,São Francisco-PA,André Rosa,45,3,normal,RSSSF
+2024-0010,Paysandu,Nicolas,90,,normal,RSSSF
+2024-0011,Canaã FC,Marudá,90,3,normal,RSSSF
+2024-0011,Cametá,Filipe Eduardo,66,,normal,RSSSF
+2024-0012,Remo,Echaporã,45,1,normal,RSSSF
+2024-0013,Caeté,Júnior,90,3,normal,RSSSF
+2024-0013,Canaã FC,Joel Araújo,10,,normal,RSSSF
+2024-0014,Paysandu,Bryan,14,,normal,RSSSF
+2024-0014,Paysandu,Nicolas,23,,normal,RSSSF
+2024-0014,Paysandu,Nicolas,72,,normal,RSSSF
+2024-0015,Santa Rosa,Felipe Vigia,45,2,normal,RSSSF
+2024-0016,Tuna Luso,Dedé,8,,normal,RSSSF
+2024-0016,Tuna Luso,Jonathan Chula,26,,normal,RSSSF
+2024-0016,Tuna Luso,Jonathan Chula,64,,normal,RSSSF
+2024-0017,Bragantino-PA,Gileard,10,,normal,RSSSF
+2024-0017,Bragantino-PA,Gileard,72,,normal,RSSSF
+2024-0017,São Francisco-PA,John Kennedy,82,,normal,RSSSF
+2024-0018,Cametá,Magnum,53,,normal,RSSSF
+2024-0018,Cametá,Filipe Eduardo,70,,normal,RSSSF
+2024-0019,Santa Rosa,Flávio Cabral,37,,normal,RSSSF
+2024-0019,Águia,Kaique,16,,normal,RSSSF
+2024-0020,Caeté,Jorge Pet,33,,normal,RSSSF
+2024-0020,Bragantino-PA,Gileard,64,,normal,RSSSF
+2024-0021,São Francisco-PA,Ruan Café,45,3,normal,RSSSF
+2024-0021,Cametá,Luan Batoré,10,,normal,RSSSF
+2024-0022,Castanhal,João Vitor,10,,normal,RSSSF
+2024-0022,Castanhal,Paulinho,62,,normal,RSSSF
+2024-0022,Tuna Luso,Dedé,40,,normal,RSSSF
+2024-0022,Tuna Luso,Jonathan Chula,90,7,normal,RSSSF
+2024-0025,Paysandu,Nicolas,22,,normal,RSSSF
+2024-0025,Paysandu,Juninho,90,2,normal,RSSSF
+2024-0025,Bragantino-PA,Charles,28,,falta,RSSSF
+2024-0026,Águia,David Cruz,25,,normal,RSSSF
+2024-0027,Castanhal,João Vitor,24,,normal,RSSSF
+2024-0027,Castanhal,Felipe Gedoz,82,,normal,RSSSF
+2024-0027,Caeté,Jorge Pet,10,,normal,RSSSF
+2024-0027,Caeté,Maranhão,61,,normal,RSSSF
+2024-0027,Caeté,Fidelis,78,,normal,RSSSF
+2024-0029,Remo,Marlon,15,,contra,RSSSF
+2024-0029,Remo,Jaderson,34,,normal,RSSSF
+2024-0029,Tuna Luso,Dedé,13,,normal,RSSSF
+2024-0029,Tuna Luso,Jonathan Chula,24,,normal,RSSSF
+2024-0029,Tuna Luso,Gabriel,89,,normal,RSSSF
+2024-0030,Tapajós,Elizeu,20,,normal,RSSSF
+2024-0030,Remo,Ytalo,26,,normal,RSSSF
+2024-0030,Remo,Camilo,38,,normal,RSSSF
+2024-0030,Remo,Marco Antônio,55,,normal,RSSSF
+2024-0031,Águia,Elielton,19,,normal,RSSSF
+2024-0032,Tuna Luso,Gabriel Furtado,88,,normal,RSSSF
+2024-0033,Santa Rosa,Flávio Cabral,6,,normal,RSSSF
+2024-0034,Paysandu,Nicolas,47,,normal,RSSSF
+2024-0035,Castanhal,Magno Ribeiro,32,,normal,RSSSF
+2024-0035,Castanhal,Carlos Maia,52,,normal,RSSSF
+2024-0037,Canaã FC,Zé Paulo,90,3,normal,RSSSF
+2024-0037,Paysandu,Michel Macedo,31,,normal,RSSSF
+2024-0038,Tuna Luso,Jayme,1,,normal,RSSSF
+2024-0038,Tuna Luso,Jonathan Chula,16,,normal,RSSSF
+2024-0038,Tuna Luso,Pedrinho,76,,normal,RSSSF
+2024-0038,Tuna Luso,Pedrinho,90,6,normal,RSSSF
+2024-0039,Cametá,Bruno,80,,normal,RSSSF
+2024-0040,Tapajós,Jackinha,82,,normal,RSSSF
+2024-0040,Caeté,Ronny Taperaçu,20,,normal,RSSSF
+2024-0040,Caeté,Fidélis,57,,normal,RSSSF
+2024-0041,Remo,Camilo,46,,normal,RSSSF
+2024-0041,Remo,Henrique,60,,normal,RSSSF
+2024-0042,Remo,Ícaro,41,,normal,RSSSF
+2024-0042,São Francisco-PA,Edgo,28,,normal,RSSSF
+2024-0043,Bragantino-PA,Edicleber,60,,normal,RSSSF
+2024-0044,São Francisco-PA,Edgo,12,,normal,RSSSF
+2024-0044,São Francisco-PA,Renan,80,,normal,RSSSF
+2024-0045,Paysandu,Jean Dias,14,,normal,RSSSF
+2024-0045,Paysandu,Nicolas,39,,normal,RSSSF
+2024-0045,Paysandu,Nicolas,71,,normal,RSSSF
+2024-0046,Caeté,Solano,45,,normal,RSSSF
+2024-0046,Caeté,Alê,50,,normal,RSSSF
+2024-0046,Tuna Luso,Jayme,8,,normal,RSSSF
+2024-0046,Tuna Luso,Leandro Cearense,17,,normal,RSSSF
+2024-0047,Santa Rosa,Diego Macedo,80,,normal,RSSSF
+2024-0048,Águia,Iury Tanque,12,,normal,RSSSF
+2024-0049,São Francisco-PA,Bruno Costa,61,,normal,RSSSF
+2024-0050,Paysandu,Biel,4,,normal,RSSSF
+2024-0050,Paysandu,Esli Garcia,85,,normal,RSSSF
+2024-0050,Paysandu,Esli Garcia,89,,normal,RSSSF
+2024-0051,Águia,Braga,48,,normal,RSSSF
+2024-0051,Águia,Braga,59,,normal,RSSSF
+2024-0052,Remo,Echaporã,27,,normal,RSSSF
+2024-0052,Remo,Felipinho,33,,normal,RSSSF
+2024-0052,Remo,Ligger,51,,normal,RSSSF
+2024-0053,Remo,Sillas,7,,normal,RSSSF
+2024-0053,Remo,Nathan,69,,normal,RSSSF
+2024-0054,Tuna Luso,Gabriel Furtado,52,,normal,RSSSF
+2024-0054,Tuna Luso,Leandro Cearense,90,6,normal,RSSSF
+2024-0054,São Francisco-PA,Negueba,79,,normal,RSSSF
+2024-0055,Águia,Bruno Limão,90,,normal,RSSSF
+2024-0055,Águia,Braga,90,3,normal,RSSSF
+2024-0056,Paysandu,Nicolas,39,,normal,RSSSF
+2024-0056,Paysandu,Biel,51,,normal,RSSSF
+2024-0056,Paysandu,Biel,70,,normal,RSSSF
+2024-0056,Bragantino-PA,Matheus Ceará,80,,normal,RSSSF
+2024-0057,Águia,Iury Tanque,63,,normal,RSSSF
+2024-0057,Paysandu,Biel,61,,normal,RSSSF
+2024-0058,Tuna Luso,Jayme,16,,normal,RSSSF
+2024-0058,Remo,Ytalo,51,,normal,RSSSF
+2024-0058,Remo,Sillas,77,,normal,RSSSF
+2024-0059,Paysandu,Leandro Vilela,8,,normal,RSSSF
+2024-0059,Paysandu,Lucas Maia,42,,normal,RSSSF
+2024-0059,Paysandu,Nicolas,48,,penalti,RSSSF
+2024-0059,Paysandu,Carlão,67,,normal,RSSSF
+2024-0060,Remo,Ytalo,79,,normal,RSSSF
+2024-0060,Remo,Jaderson,90,3,normal,RSSSF
+2024-0061,Paysandu,Jean Dias,18,,normal,RSSSF
+2024-0061,Paysandu,Esli Garcia,90,2,normal,RSSSF
+2024-0062,Paysandu,Nicolas,56,,normal,RSSSF
+2024-0062,Remo,Ronald,62,,normal,RSSSF
+2026-0001,Remo,Patrick de Paula,50,,normal,RSSSF
+2026-0001,Remo,Yago Pikachu,64,,normal,RSSSF
+2026-0001,Bragantino-PA,Wander,13,,normal,RSSSF
+2026-0003,Paysandu,Ítalo,4,,normal,RSSSF
+2026-0003,Paysandu,Kleiton Pego,42,,normal,RSSSF
+2026-0004,Águia,Kukri,75,,normal,RSSSF
+2026-0004,Águia,Wendell,90,2,normal,RSSSF
+2026-0005,São Francisco-PA,Barbosa,45,4,normal,RSSSF
+2026-0005,São Francisco-PA,Enzzo,48,,normal,RSSSF
+2026-0005,São Francisco-PA,Murilo,84,,normal,RSSSF
+2026-0005,Capitão Poço,Lucas Mendes,80,,normal,RSSSF
+2026-0006,Amazônia Independente,Perema,71,,normal,RSSSF
+2026-0007,Bragantino-PA,Jeferson,52,,normal,RSSSF
+2026-0007,Cametá,Leandro Sampaio,15,,normal,RSSSF
+2026-0009,Castanhal,Jhonatan,70,,normal,RSSSF
+2026-0010,Águia,Willian Daltro,49,,normal,RSSSF
+2026-0010,Águia,Tiago Bagagem,85,,normal,RSSSF
+2026-0011,São Raimundo-PA,Derlan,11,,normal,RSSSF
+2026-0011,São Raimundo-PA,Iago Tipizal,78,,normal,RSSSF
+2026-0011,Amazônia Independente,Alisson Mala,8,,normal,RSSSF
+2026-0011,Amazônia Independente,Perema,82,,normal,RSSSF
+2026-0012,Paysandu,Kleiton Pego,45,2,normal,RSSSF
+2026-0013,Santa Rosa,Jonathan Chula,,,normal,RSSSF
+2026-0014,Tuna Luso,Paulo Rangel,90,4,normal,RSSSF
+2026-0015,Castanhal,Daniel GTA,62,,normal,RSSSF
+2026-0016,Cametá,Dedé,35,,normal,RSSSF
+2026-0016,Cametá,Sampaio,56,,normal,RSSSF
+2026-0016,Cametá,Sampaio,74,,normal,RSSSF
+2026-0016,Amazônia Independente,Maicon Marinho,8,,normal,RSSSF
+2026-0019,Tuna Luso,Paulo Rangel,80,,normal,RSSSF
+2026-0024,Capitão Poço,Debu,59,,normal,RSSSF
+2026-0024,Capitão Poço,Raylson,82,,normal,RSSSF
+2026-0024,Capitão Poço,Inácio,90,,normal,RSSSF
+2026-0025,Tuna Luso,Márcio,45,,normal,RSSSF
+2026-0027,Capitão Poço,Yann Baldez,52,,normal,RSSSF
+2026-0027,Águia,Dedé,23,,normal,RSSSF
+2026-0028,Bragantino-PA,Vinicius Henrique,15,,normal,RSSSF
+2026-0028,São Raimundo-PA,Sandro,33,,normal,RSSSF
+2026-0029,Amazônia Independente,Juninho,14,,normal,RSSSF
+2026-0029,Amazônia Independente,Igor Ryan,81,,normal,RSSSF
+2026-0029,Santa Rosa,Pedro Sena,35,,normal,RSSSF
+2026-0029,Santa Rosa,Pedro Sena,39,,normal,RSSSF
+2026-0030,Castanhal,Daniel GTA,36,,normal,RSSSF
+2026-0030,Castanhal,Ricardinho,69,,normal,RSSSF
+2026-0030,Remo,Eduardo Melo,60,,normal,RSSSF
+2026-0030,Remo,Thalisson,90,3,normal,RSSSF
+2026-0032,Bragantino-PA,Edicleber,26,,normal,RSSSF
+2026-0032,Bragantino-PA,Gileard,65,,normal,RSSSF
+2026-0033,Remo,Giovanni Pavani,89,,normal,RSSSF
+2026-0033,Amazônia Independente,Juninho,18,,penalti,RSSSF
+2026-0037,Águia,Gustavo Vintecinco,11,,normal,RSSSF
+2026-0037,Remo,Yago Pikachu,64,,normal,RSSSF
+2026-0038,Castanhal,Marcos Paulo,24,,normal,RSSSF
+2026-0039,Cametá,Fidel,10,,normal,RSSSF
+2026-0039,Cametá,Elyvelton,70,,normal,RSSSF
+2026-0040,Paysandu,Kleiton Pego,31,,normal,RSSSF
+2026-0040,Paysandu,Ítalo,45,3,normal,RSSSF
+2026-0040,Paysandu,Ítalo,63,,normal,RSSSF
+2026-0040,Paysandu,Iarley,48,,normal,RSSSF
+2026-0040,Paysandu,Pedro Henrique,85,,normal,RSSSF
+2026-0040,Tuna Luso,Paulo Rangel,14,,normal,RSSSF
+2026-0043,Remo,João Pedro,77,,normal,RSSSF
+2026-0043,Paysandu,Caio Mello,7,,normal,RSSSF
+2026-0043,Paysandu,Marcinho,33,,normal,RSSSF

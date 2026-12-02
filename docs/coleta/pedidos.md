@@ -1520,3 +1520,44 @@ relatório ano a ano: `docs/coleta/bra-al-1.md`.
    - o pódio das edições sem jogos (`importar.PODIO_SEM_JOGOS`) e os clubes "rs-al1-...";
    - as 69 tabelas divergentes.
 8. **Próximo campeonato:** Paraense (`bra-pa-1`), 12º do ranking da CBF; escopo antes, só com o ok do Guilherme.
+
+## Recado de fim de coleta — bra-pa-1 — 02/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão. Ficha completa: `coleta/comum/documentacao/bra-pa-1.md`;
+relatório ano a ano: `docs/coleta/bra-pa-1.md`.
+
+1. **O que foi feito:** Campeonato Paraense (1ª divisão), escopo aprovado pelo Guilherme em 02/12.
+   - 114 edições, de 1908 a 2026 (a conta da RSSSF e da Wikipédia). Nenhum título dividido.
+   - Ficam de fora 1906 (torneio não oficial, sem campeão), 1907, 1909, 1911, 1912, 1935 e 1946 (não disputados) e 2027 (começa em janeiro de 2027).
+   - **37 edições sem jogos** (1910-1967, sem página da RSSSF: 404 no site), só com campeão e vice pela lista da RSSSF, que traz os dois.
+   - 4.765 jogos, 66 clubes (47 novos no banco), 3.581 gols com autor (de 13.601), nenhum cartão e 84 artilheiros.
+   - Tabelas publicadas: 239 fecham com os jogos e 149 divergem.
+   - Fontes:
+     - RSSSF Brasil (`tablesfq/pa{ano}.htm`; campeão e vice em `pacamp.htm`). Todas as páginas vieram do próprio site; 2025 e 2026 existem sem link na lista;
+     - ogol ("campeonato-paraense"), com os calendários em `data/cache/ogol-bra-pa-1/`. Tem jogos de 2001 a 2026 (sem 2010);
+     - Wikipédia em português: o artigo "Campeonato Paraense de Futebol Masculino" (campeão, vice, 3º e 4º de cada ano).
+   - O campeão bate com a RSSSF e a Wikipédia em todas as edições. O vice: item 6.
+2. **Commit:** o deste recado (`Coleta Paraense (bra-pa-1): 114 edições, 4.765 jogos`).
+3. **Teste de carga:** `bra-pa-1: 114 edições, 4765 jogos, 47 clubes novos -> OK`. O carregador ignora a tabela por rodada em 6 temporadas com mais de uma fase.
+4. **Pedidos ao banco e ao painel:**
+   - **Carregar `bra-pa-1`.** `competicao.json`: `tipo` estadual, `nivel` 1, `regiao` PA, `rotulo_painel` "Paraense".
+   - **Nomes:** nenhum nome que já existia mudou e nenhum se repete no cadastro comum. Usam a ficha que já estava no cadastro também nos anos sem jogos no ogol: Bragantino-PA (3155), São Raimundo-PA (3470), Tiradentes-PA (3491), São Francisco-PA (59724), Pedreira-PA (3389), Vênus-PA (3526) e Independente Tucuruí (3289). Novo com nome dado à mão: "Sport Club do Pará" (vice de 1908).
+   - **Ficha comum (`registro.FICHA_COMUM`):** nada novo.
+5. **Decisões:**
+   - **Que eu tomei:**
+     - o "Grupo do Remo" (1913) é o Remo; o "Time Negra" (2009-2014) é o Carajás, como o ogol;
+     - vices de 1908, 1924 e 1971 pela lista da RSSSF (a soma das fases dava outro clube); 1916 e 1933 pela Wikipédia (a lista da RSSSF não traz);
+     - a página de 2025 só traz o calendário: os jogos vêm do ogol;
+     - turnos com fases dentro (1974-1993, 2008, 2012): o turno vai na frente das fases ("2º Turno - Fase final", "3º Turno - Final").
+   - **Que esperam o Guilherme:** nenhuma.
+6. **O que não deu e pendências:**
+   - **Vice de 1928:** a RSSSF dá o Remo e a Wikipédia o União Sportiva; fica o da RSSSF.
+   - **Vice de 1916:** a tabela de campeões da Wikipédia dá o Brazil Sport (no pacote, "Brasil-PA") e a tabela de títulos do mesmo artigo, o Paysandu.
+   - **Identidade a revisar:** "Brasil", "Brazil" e "Brasil Sport" (1914-1923) juntos como um clube só.
+   - **Páginas que perderam as letras acentuadas** (2008 e outras): os nomes foram corrigidos à mão (`rsssf_pa1.GRAFIAS`); o placar dos pênaltis de Ananindeua x Águia (2008) se perdeu.
+   - **Autores dos gols:** 26%.
+7. **Onde a revisão deve olhar primeiro:**
+   - as fases dos turnos (`rsssf_pa1.ANOS_TURNOS`) e 2005-2006 e 2015 (taças dentro das fases), onde ficam as tabelas divergentes;
+   - as grafias corrigidas à mão (`rsssf_pa1.GRAFIAS`) e os clubes "rs-pa1-...";
+   - as 149 tabelas divergentes.
+8. **Próximo campeonato:** Mato-Grossense (`bra-mt-1`), 13º do ranking da CBF; escopo antes, só com o ok do Guilherme.

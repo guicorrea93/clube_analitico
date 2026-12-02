@@ -9,7 +9,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Clubes:** 71; **artilheiros:** 89 temporadas com artilheiro (95 linhas, com empates).
 - **Classificação final:** 110 temporadas; **rodada a rodada:** 28 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2328 linhas.
-- **No banco (`db/futebol.db`):** não.
+- **No banco (`db/futebol.db`):** sim (112 edições, 8749 jogos).
 - **Observação da competição:** 1ª divisão de Pernambuco, de 1915 a 2026, disputada sem interrupção. Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
 ## 2. Fontes e regras

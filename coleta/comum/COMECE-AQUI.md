@@ -81,9 +81,10 @@ script. Os relatórios `docs/coleta/<slug>.md` continuam com o detalhe temporada
 | `bra-ce-1` Cearense | 112 (1915–2026; 17 sem jogos, só com campeão e vice) | 8.501 | 2f5317f1 (25/11) | sim (agente 1) | CONFERIR só pelo `co_campeao` de 1992 (três clubes); 34 clubes novos |
 | `bra-go-1` Goiano | 83 (1944–2026; 8 sem jogos, só com campeão e vice) | 8.682 | 70ca4a98 (25/11) | sim (agente 1) | OK (36 clubes novos) |
 | `bra-sc-1` Catarinense | 102 (1924–2026, sem 1946; 7 sem jogos) | 8.721 | 0b2ea5b0 (27/11) | sim (agente 1) | OK (87 clubes novos) |
-| `bra-ba-1` Baiano | 122 (1905–2026; 23 sem jogos, só com campeão e vice) | 7.359 | 68d73a6e (27/11) | não; carregar | OK (49 clubes novos) |
-| `bra-pe-1` Pernambucano | 112 (1915–2026; 1992 e 1993 sem jogos; 1991 só a final) | 8.749 | 2ed5b17f (27/11) | não; carregar | OK (46 clubes novos) |
-| `bra-al-1` Alagoano | 105 (1918–2026; 57 sem jogos; 1953 dividido) | 4.029 | neste commit (27/11) | não; carregar | OK (37 clubes novos) |
+| `bra-ba-1` Baiano | 122 (1905–2026; 23 sem jogos, só com campeão e vice) | 7.359 | 68d73a6e (27/11) | sim (agente 1) | OK (49 clubes novos) |
+| `bra-pe-1` Pernambucano | 112 (1915–2026; 1992 e 1993 sem jogos; 1991 só a final) | 8.749 | 2ed5b17f (27/11) | sim (agente 1) | OK (46 clubes novos) |
+| `bra-al-1` Alagoano | 105 (1918–2026; 57 sem jogos; 1953 dividido) | 4.029 | 74faf9c0 (27/11) | sim (agente 1) | OK (37 clubes novos) |
+| `bra-pa-1` Paraense | 114 (1908–2026; 37 sem jogos) | 4.765 | neste commit (02/12) | não; carregar | OK (47 clubes novos) |
 | `bra-serie-a-artilheiros` | 70 edições da Série A (1937–2025) | — | a65c201 | sim (o agente 1 carregou) | — |
 
 Números por competição, sempre atualizados: `coleta/comum/documentacao/README.md`.
@@ -116,10 +117,10 @@ As 27 posições foram conferidas no PDF.
 | 6 | CE | 24.954 | `bra-ce-1` Cearense | **pronto** (2f5317f1, 25/11; no banco) |
 | 7 | GO | 24.148 | `bra-go-1` Goiano | **pronto** (70ca4a98, 25/11; no banco) |
 | 8 | SC | 23.938 | `bra-sc-1` Catarinense | **pronto** (0b2ea5b0, 27/11; no banco) |
-| 9 | BA | 23.642 | `bra-ba-1` Baiano | **pronto** (68d73a6e, 27/11; falta o agente 1 carregar) |
-| 10 | PE | 14.158 | `bra-pe-1` Pernambucano | **pronto** (2ed5b17f, 27/11; falta o agente 1 carregar) |
-| 11 | AL | 12.240 | `bra-al-1` Alagoano | **pronto** (27/11; falta o agente 1 carregar) |
-| 12 | PA | 10.710 | `bra-pa-1` Paraense | falta |
+| 9 | BA | 23.642 | `bra-ba-1` Baiano | **pronto** (68d73a6e, 27/11; no banco) |
+| 10 | PE | 14.158 | `bra-pe-1` Pernambucano | **pronto** (2ed5b17f, 27/11; no banco) |
+| 11 | AL | 12.240 | `bra-al-1` Alagoano | **pronto** (74faf9c0, 27/11; no banco) |
+| 12 | PA | 10.710 | `bra-pa-1` Paraense | **pronto** (02/12; falta o agente 1 carregar) |
 | 13 | MT | 9.346 | `bra-mt-1` Mato-Grossense | falta |
 | 14 | AM | 6.688 | `bra-am-1` Amazonense | falta |
 | 15 | RN | 6.131 | `bra-rn-1` Potiguar | falta |
@@ -142,8 +143,18 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
 
 1. **Mineiro (`bra-mg-1`), Gaúcho (`bra-rs-1`), Paranaense (`bra-pr-1`) e Cearense (`bra-ce-1`) feitos em 25/11.**
    Gaúcho de 1918 incluído como edição sem jogos (25/11). Goiano (`bra-go-1`) feito em 25/11, Catarinense (`bra-sc-1`)
-   em 27/11, Baiano (`bra-ba-1`), Pernambucano (`bra-pe-1`) e Alagoano (`bra-al-1`) em 27/11. Próximo: o Paraense
-   (`bra-pa-1`), 12º do RNF; pesquisa e escopo antes, com o ok do Guilherme.
+   em 27/11, Baiano (`bra-ba-1`), Pernambucano (`bra-pe-1`) e Alagoano (`bra-al-1`) em 27/11, Paraense (`bra-pa-1`)
+   em 02/12. Próximo: o Mato-Grossense (`bra-mt-1`), 13º do RNF; pesquisa e escopo antes, com o ok do Guilherme.
+   **Escopo do Paraense, aprovado pelo Guilherme em 02/12:**
+   - 1908 a 2026, 114 edições (a conta da RSSSF e da Wikipédia). Nenhum título dividido, anulado ou de liga rival.
+   - Ficam de fora 1906 (torneio não oficial, sem campeão), 1907, 1909, 1911, 1912, 1935 e 1946 (não disputados) e 2027
+     (começa em janeiro de 2027).
+   - Campeão e vice de todos os anos pela lista da RSSSF (`pacamp.htm` traz os dois); vices de 1916 e 1933 pela Wikipédia.
+   - Edições sem jogos, só com campeão e vice: uns 37 anos de 1910 a 1967 sem página da RSSSF (404 no site); o ogol só tem
+     jogos dos anos 2000.
+   - Fontes: RSSSF Brasil (`tablesfq/pa{ano}.htm`; 2025 e 2026 existem sem link na lista), ogol ("campeonato-paraense")
+     e Wikipédia ("Campeonato Paraense de Futebol Masculino").
+   - Ficam para a etapa 4: Taça ACLEP, o "campeão do interior" e as outras competições da FPF.
    **Escopo do Alagoano, aprovado pelo Guilherme em 27/11:**
    - 1918 a 2026, 105 edições (a conta da FAF e da Wikipédia). 1918-1926: os campeonatos da Liga, títulos do CRB
      reconhecidos pela CBF em agosto de 2026 (Resolução da Diretoria nº 01/2026; nota oficial da FAF). A lista da RSSSF
@@ -550,6 +561,16 @@ mais de uma fase" (Paulista 1996 e 1997, A2 1996 e 2013) é do carregador e já 
   a linha sai (`pacote.ARTILHEIRO_FORA`).
 - **Turnos "1st Stage"/"3th Stage"** e o fim dos turnos em "Super Stage", "Championship..." e "HEXAGONAL": de 90 para 69
   tabelas divergentes.
+
+**Paraense (o que valeu aprender)**
+- **A lista de campeões da RSSSF pode trazer o vice** ("1908 - União Esportiva (Belém)  Sport Club do Pará (Belém)"):
+  o pódio das edições sem jogos sai dela; o leitor da lista fica só com o campeão (`_sem_cidade` corta no 1º parêntese).
+- **Páginas que existem sem link na lista** (2025, 2026): testar o endereço antes de dar a edição como sem página.
+- **Página que perdeu as letras acentuadas** (não o caractere de substituição: a letra some ou vira espaço, "guia" =
+  Águia, "S o Raimundo"): `GRAFIAS` por nome.
+- **Nome curto de ficha do cadastro nos anos sem ogol** (Bragantino, São Raimundo, Tiradentes, São Francisco, Vênus):
+  o `confere_nomes.py` acusa o nome repetido; vai em `NOME_CODIGO` com o código da ficha.
+- **Vice da soma das fases diferente da lista** (1908, 1924, 1971): `VICES_MANUAIS` pela lista da RSSSF.
 
 **Identidade**
 - **Nomes curtos ambíguos:** "Corinthians" (Presidente Prudente ou Santo André), "Ferroviária" (Araraquara, Botucatu,

@@ -18,9 +18,10 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Cearense | 112 (1915–2026) | 8501 | 2821 | 0 | 57 | 185 / 95 | sim (112 edições, 8501 jogos) | 5 | [bra-ce-1](bra-ce-1.md) |
 | Campeonato Goiano | 83 (1944–2026) | 8682 | 2965 | 0 | 62 | 180 / 99 | sim (83 edições, 8682 jogos) | 4 | [bra-go-1](bra-go-1.md) |
 | Campeonato Catarinense | 102 (1924–2026) | 8721 | 3434 | 0 | 116 | 114 / 90 | sim (102 edições, 8721 jogos) | 4 | [bra-sc-1](bra-sc-1.md) |
-| Campeonato Baiano | 122 (1905–2026) | 7359 | 2897 | 0 | 74 | 241 / 121 | não | 5 | [bra-ba-1](bra-ba-1.md) |
-| Campeonato Pernambucano | 112 (1915–2026) | 8749 | 2273 | 0 | 71 | 241 / 132 | não | 5 | [bra-pe-1](bra-pe-1.md) |
-| Campeonato Alagoano | 105 (1918–2026) | 4029 | 2924 | 0 | 52 | 113 / 69 | não | 5 | [bra-al-1](bra-al-1.md) |
+| Campeonato Baiano | 122 (1905–2026) | 7359 | 2897 | 0 | 74 | 241 / 121 | sim (122 edições, 7359 jogos) | 5 | [bra-ba-1](bra-ba-1.md) |
+| Campeonato Pernambucano | 112 (1915–2026) | 8749 | 2273 | 0 | 71 | 241 / 132 | sim (112 edições, 8749 jogos) | 5 | [bra-pe-1](bra-pe-1.md) |
+| Campeonato Alagoano | 105 (1918–2026) | 4029 | 2924 | 0 | 52 | 113 / 69 | sim (105 edições, 4029 jogos) | 5 | [bra-al-1](bra-al-1.md) |
+| Campeonato Paraense | 114 (1908–2026) | 4765 | 3581 | 0 | 66 | 239 / 149 | não | 5 | [bra-pa-1](bra-pa-1.md) |
 
 Fora das fichas: `bra-serie-a-artilheiros` (artilheiros oficiais da Série A, 1937-2025, pedido do agente 1; `coleta/bra-serie-a-artilheiros/montar.py`, relatório `docs/coleta/bra-serie-a-artilheiros.md`). A Série A e a Série B são do agente 1 (`serie_b/`).
 
@@ -87,6 +88,11 @@ Fora das fichas: `bra-serie-a-artilheiros` (artilheiros oficiais da Série A, 19
 - **bra-al-1:** 1953: título dividido entre ASA e Ferroviário (lista da FAF); a RSSSF dá só o ASA. Sem vice: 1918, 1920, 1922 e 1953. 1985 só tem a 2ª fase; em 1988 seis empates sem placar ficam fora e as vitórias sem placar entram como "awd".
 - **bra-al-1:** Fora do pacote: o artilheiro de 1954 (Catenga, do EC Alagoas, que não está na final, o único jogo de 1954). Identidade a revisar: Guarani (1972-1973) e Guarany (1977) separados; o Sete de Setembro de 1995-2017 é o "Sporting FC" do banco (ficha 389393, hoje em Teotônio Vilela).
 - **bra-al-1:** Tabelas divergentes a explicar (69, contra 113 que batem). Autores dos gols: 27%. Cartões: só jogo a jogo, pela ficha do ogol.
+- **bra-pa-1:** 37 edições sem jogos (1910-1967, sem página da RSSSF: 404 no site), só com campeão e vice pela lista da RSSSF, que traz os dois (importar.PODIO_SEM_JOGOS). Ficam de fora 1906 (não oficial), 1907, 1909, 1911, 1912, 1935, 1946 e 2027.
+- **bra-pa-1:** Vices: 1916 e 1933 pela Wikipédia (a lista da RSSSF não traz); 1908, 1924 e 1971 dados à mão pela lista da RSSSF (importar.VICES_MANUAIS). 1928: a RSSSF dá o Remo e a Wikipédia o União Sportiva; fica o da RSSSF.
+- **bra-pa-1:** Identidade: o "Grupo do Remo" (1913) é o Remo; o "Time Negra" (2009-2014) é o Carajás, como o ogol; o "Independente" dos anos 1987-2010 é o de Tucuruí. A revisar: Brasil, Brazil e Brasil Sport juntos (Brasil-PA).
+- **bra-pa-1:** Páginas: 2025 só traz o calendário (os jogos vêm do ogol); 2008 e outras perderam as letras acentuadas (rsssf_pa1.GRAFIAS: "guia" = Águia, "S o Raimundo"). O ogol tem jogos de 2001 em diante (sem 2010).
+- **bra-pa-1:** Tabelas divergentes a explicar (149, contra 239 que batem; a maioria nos turnos dos anos 1970-1990). Autores dos gols: 26%. Cartões: só jogo a jogo, pela ficha do ogol.
 
 ## Próximas competições
 

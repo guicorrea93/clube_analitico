@@ -28,7 +28,7 @@ AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
 COMPETICOES = ["bra-serie-c", "bra-serie-d", "bra-copa-do-brasil", "bra-sp-1", "bra-sp-2", "bra-rj-1", "bra-mg-1", "bra-rs-1",
-               "bra-pr-1", "bra-ce-1", "bra-go-1", "bra-sc-1", "bra-ba-1", "bra-pe-1", "bra-al-1"]
+               "bra-pr-1", "bra-ce-1", "bra-go-1", "bra-sc-1", "bra-ba-1", "bra-pe-1", "bra-al-1", "bra-pa-1"]
 
 # o que falta em cada competição (manter à mão; a ordem geral está em COMECE-AQUI.md)
 PENDENCIAS: dict[str, list[str]] = {
@@ -211,6 +211,18 @@ PENDENCIAS: dict[str, list[str]] = {
         "banco (ficha 389393, hoje em Teotônio Vilela).",
         "Tabelas divergentes a explicar (69, contra 113 que batem). Autores dos gols: 27%. Cartões: só jogo a jogo, pela ficha "
         "do ogol.",
+    ],
+    "bra-pa-1": [
+        "37 edições sem jogos (1910-1967, sem página da RSSSF: 404 no site), só com campeão e vice pela lista da RSSSF, que traz "
+        "os dois (importar.PODIO_SEM_JOGOS). Ficam de fora 1906 (não oficial), 1907, 1909, 1911, 1912, 1935, 1946 e 2027.",
+        "Vices: 1916 e 1933 pela Wikipédia (a lista da RSSSF não traz); 1908, 1924 e 1971 dados à mão pela lista da RSSSF "
+        "(importar.VICES_MANUAIS). 1928: a RSSSF dá o Remo e a Wikipédia o União Sportiva; fica o da RSSSF.",
+        "Identidade: o \"Grupo do Remo\" (1913) é o Remo; o \"Time Negra\" (2009-2014) é o Carajás, como o ogol; o "
+        "\"Independente\" dos anos 1987-2010 é o de Tucuruí. A revisar: Brasil, Brazil e Brasil Sport juntos (Brasil-PA).",
+        "Páginas: 2025 só traz o calendário (os jogos vêm do ogol); 2008 e outras perderam as letras acentuadas "
+        "(rsssf_pa1.GRAFIAS: \"guia\" = Águia, \"S o Raimundo\"). O ogol tem jogos de 2001 em diante (sem 2010).",
+        "Tabelas divergentes a explicar (149, contra 239 que batem; a maioria nos turnos dos anos 1970-1990). Autores dos "
+        "gols: 26%. Cartões: só jogo a jogo, pela ficha do ogol.",
     ],
 }
 
