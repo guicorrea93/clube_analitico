@@ -53,7 +53,8 @@ a partir dos pacotes, do código e dos relatórios). Rode depois de toda importa
 | `can-1` Canadense | 15 (CPSL 1983, CSL 1987–1992, CPL 2019–2026) | 922 | 28 | 164164dc (no GitHub) | sim |
 | `jam-1` Jamaicano | 52 (1973/74–2025/26) | 5.460 | 60 | ce2affd5 (no GitHub) | não |
 | `cuw-1` Curaçao | 96 (1921–2025/26) | 2.906 | 50 | ba98149c (no GitHub) | não |
-| `hai-1` Haitiano | 69 (Coupe Vincent 1932/33–1971, Championnat National 1987/88–2025/26) | 4.241 | 53 | sem commit (espera o ok) | não |
+| `hai-1` Haitiano | 69 (Coupe Vincent 1932/33–1971, Championnat National 1987/88–2025/26) | 4.241 | 53 | aa0d5c7c (no GitHub) | não |
+| `tri-1` Trinidad e Tobago | 113 (Port of Spain FL 1908–1973, National League 1974–2025/26) | 2.578 | 54 | sem commit (espera o ok) | não |
 
 Gols, cartões, conferência e cobertura: `documentacao/README.md` e uma ficha por competição.
 
@@ -81,11 +82,11 @@ A ordem não muda depois, mesmo que o ranking mude.
 | 6 | Jamaica (67) | `jam-1` | pronto, no GitHub (falta o agente 1 carregar) |
 | 7 | Honduras (68) | `hon-1` | pronto, no banco |
 | 8 | Curaçao (81) | `cuw-1` | pronto, no GitHub (falta o agente 1 carregar) |
-| 9 | Haiti (86) | `hai-1` | pronto em 02/12 (espera o ok do commit) |
+| 9 | Haiti (86) | `hai-1` | pronto, no GitHub (falta o agente 1 carregar) |
 | 10 | Guatemala (97) | `gua-1` | pronto, no banco |
 | 11 | El Salvador (101) | `slv-1` | pronto, no banco |
-| 12 | Trinidad e Tobago (104) | `tri-1` | **próxima** (escopo antes) |
-| 13 | Suriname (128) | `sur-1` | |
+| 12 | Trinidad e Tobago (104) | `tri-1` | pronto em 02/12 (espera o ok do commit) |
+| 13 | Suriname (128) | `sur-1` | **próxima** (escopo antes) |
 | 14 | Nicarágua (132) | `nca-1` | |
 | 15 | República Dominicana (136) | `dom-1` | |
 | 16 | Guiana (140) | `guy-1` | |
@@ -122,8 +123,9 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
 3. **Canadá (`can-1`):** no GitHub (164164dc) e no banco.
 4. **Jamaica (`jam-1`):** no GitHub (ce2affd5); falta o agente 1 carregar no banco.
    **Curaçao (`cuw-1`):** no GitHub (ba98149c); falta o agente 1 carregar no banco.
-   **Haiti (`hai-1`):** pronto em 02/12 (teste de carga OK); espera o ok do commit e do push.
-   **Próxima: Trinidad e Tobago (`tri-1`)**, com o escopo antes. Depois, pelo ranking: Suriname, Nicarágua, Rep. Dominicana...
+   **Haiti (`hai-1`):** no GitHub (aa0d5c7c); falta o agente 1 carregar no banco.
+   **Trinidad e Tobago (`tri-1`):** pronto em 02/12 (teste de carga OK); espera o ok do commit e do push.
+   **Próxima: Suriname (`sur-1`)**, com o escopo antes. Depois, pelo ranking: Nicarágua, Rep. Dominicana, Guiana...
 5. **MLS 2026:** entra na `usa-1` depois da final (18/12/2026).
 6. Ficar de olho em `docs/coleta/pedidos-concacaf.md`: respostas do agente 1 e pedidos da revisão.
 
@@ -165,6 +167,15 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   "Santos Laguna"; os outros "América" levam a cidade. Conferir sempre o banco e os `data/coleta/*/pacote/clubes.csv`.
 - As armadilhas da RSSSF, da ESPN e do ogol já vistas na América do Sul estão na seção 6 de
   `coleta/comum-sulamerica/COMECE-AQUI.md`.
+
+**Vistas em Trinidad e Tobago (02/12):**
+- **Liga sem título até 2003** (no alto da página) e na seção "Professional League" depois (o último título antes do
+  primeiro jogo); o fim em "Tobago" tem de ser a seção da ilha, não o clube Tobago United ("Tobago U. bye").
+- **Nome de clube com números** ("Vibe CT 105 W. Connection", "1976 FC Phoenix"): o leitor de tabelas corta o nome no
+  número e perde a linha (o campeão de 2005 sumia da classificação); `linhas()` tira o patrocinador e põe o ano no fim.
+- **"Rounds 20-21 missing"** era lido como jogo; `CONSERTA_TEXTO`.
+- **Segunda fase dos seis primeiros** com vários nomes ("Top Six Playoffs", "Big Six", "Super Six Championship Playoff").
+- **Lista de campeões sem vice**: o vice é o 2º da classificação.
 
 **Vistas no Haiti (02/12):**
 - **Lista de campeões com três camadas** (Coupe Vincent, Championnat National, Championnat de Port-au-Prince) e com os
@@ -320,6 +331,11 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   das ligas regionais, não uma liga; a RSSSF a lista à parte da Liga Nacional (`hondchamp.html`); a liga e a FENAFUTH não
   reconhecem esses títulos (há só um pedido do Olimpia, sem decisão); e quase não há dados (vários anos sem vice, nenhuma
   tabela). Se um dia entrar, como competição própria, não dentro do `hon-1`.
+- **Trinidad e Tobago (02/12, ok do Guilherme: "sim"):** a contagem de títulos da RSSSF (112): a Port of Spain Football
+  League (1908-1973, liga da capital que a RSSSF soma, ao contrário do Haiti e da Guatemala, onde ela lista à parte), a National
+  League (1974-1995), a Semi-Professional League (1996-1998) e a Professional League (1999-2025/26); ASL Sports (liga rival)
+  em 1982 e 1983. Ficam fora a Tobago League, a Second League e as ligas locais. North East Stars e AC Port of Spain separados
+  (regra do plano), Regiment = Defence Force.
 - **Haiti (02/12, ok do Guilherme: "sim"):** a Coupe Vincent (1932/33-1971, campeonato nacional entre campeões regionais,
   como El Salvador 1926-1946) e o Championnat National de 1987/88 a 2025/26, com os torneios de cada ano como edições à parte
   (inclusive o terceiro turno de 2005/06, que a RSSSF conta: na proposta eu o tinha descrito errado como Trophée des Champions;

@@ -424,3 +424,28 @@ Para o agente 1 (banco e painel) e para o agente de revisão.
 7. **Onde a revisão deve olhar primeiro:** 2003 Ouverture e Clôture (jogos adiados que a página não completa), 2005/06
    Fermeture (W.O. do Dynamite) e a identidade dos clubes de sigla (ASD, ASC, USR, ASSL).
 8. **Próxima competição:** Trinidad e Tobago (`tri-1`), com o escopo antes.
+
+## Recado de fim de coleta — tri-1 — 02/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato de Trinidad e Tobago (`tri-1`), 113 edições, como a contagem de títulos da RSSSF
+   (`trinchamp.html`, 112): Port of Spain Football League (1908-1973), National League (1974-1995), Semi-Professional League
+   (1996-1998) e Professional League / TT Premier League (1999-2025/26); 1971 (não terminado) sem campeão. 2.578 jogos, 54
+   clubes, 8.306 gols (267 com autor), sem cartões. Fonte: RSSSF (a ESPN não cobre a liga). O campeão bate com a lista em
+   todas as edições; a lista não traz o vice (o vice é o 2º da classificação).
+2. **Commit:** o deste recado (`Coleta CONCACAF: Campeonato de Trinidad e Tobago (tri-1), 113 edições`).
+3. **Teste de carga:** `tri-1: 113 edições, 2578 jogos, 54 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/tri-1/pacote/`;
+   - **país novo: Trinidad e Tobago (`TRI`)**, em `paises.csv`; **baixar a bandeira** (não há `painel/bandeiras/tt.png`);
+   - 90 edições sem jogos (quase toda a era até 1995: só o campeão), 81 sem vice.
+5. **Decisões** (02/12, ok do Guilherme: "sim"): a Port of Spain Football League dentro (a RSSSF a soma nos títulos); ASL
+   Sports (liga rival) em 1982 e 1983, como a lista; Tobago League, Second League e ligas locais fora. Clubes: Regiment =
+   Defence Force; North East Stars e AC Port of Spain separados pela regra do plano (a RSSSF os soma); Everton, Nemesis e
+   Queen's Park "de Port of Spain".
+6. **O que não deu para coletar:** os jogos e as tabelas de quase toda a era até 1995 (fonte: Trinidad Guardian / Express
+   ou a TTFA); o vice; hora, estádio e cartões.
+7. **Onde a revisão deve olhar primeiro:** 1998 (rodadas faltando), 2003 (tabela "based on known and inferred results"),
+   2006 e 2008 (um placar diferente da tabela) e a separação North East Stars / AC Port of Spain.
+8. **Próxima competição:** Suriname (`sur-1`), com o escopo antes.

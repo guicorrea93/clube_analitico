@@ -15,8 +15,9 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Panamenho | 66 (1988–2026 Clausura) | 15 | 4520 | 1668 | 0 | 33 | 44 / 3 | sim | 85c4da52 | 0 | [pan-1](pan-1.md) |
 | Campeonato Canadense | 15 (1983–2026) | 0 | 922 | 3 | 0 | 28 | 7 / 0 | sim | 164164dc | 0 | [can-1](can-1.md) |
 | Campeonato Jamaicano | 52 (1973/74–2025/26) | 18 | 5460 | 2457 | 0 | 60 | 16 / 10 | sim | ce2affd5 | 0 | [jam-1](jam-1.md) |
-| Campeonato de Curaçao | 96 (1921–2025/26) | 60 | 2906 | 974 | 0 | 50 | 22 / 6 | não | ba98149c | 0 | [cuw-1](cuw-1.md) |
-| Campeonato Haitiano | 69 (1932/33–2025/26 Ouverture) | 28 | 4241 | 995 | 0 | 53 | 31 / 3 | não | — | 0 | [hai-1](hai-1.md) |
+| Campeonato de Curaçao | 96 (1921–2025/26) | 60 | 2906 | 974 | 0 | 50 | 22 / 6 | sim | ba98149c | 0 | [cuw-1](cuw-1.md) |
+| Campeonato Haitiano | 69 (1932/33–2025/26 Ouverture) | 28 | 4241 | 995 | 0 | 53 | 31 / 3 | sim | aa0d5c7c | 0 | [hai-1](hai-1.md) |
+| Campeonato de Trinidad e Tobago | 113 (1908–2025/26) | 90 | 2578 | 267 | 0 | 54 | 18 / 4 | não | — | 0 | [tri-1](tri-1.md) |
 
 ## Pendências de todas as competições
 
@@ -69,9 +70,13 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **hai-1:** 1987/88 a 1997 só com o campeão ou com parte dos jogos (1992/93: só os do grupo do FICA); 1999 a 2001, 2011 e 2012 só com as tabelas. Fonte que resolveria: Le Nouvelliste da época ou a FHF.
 - **hai-1:** O Championnat de Port-au-Prince (1912-1989) fora do hai-1: liga da capital (regional), fase 4.
 - **hai-1:** A ESPN não cobre a liga do Haiti.
+- **tri-1:** 90 edições sem jogos: quase toda a Port of Spain Football League (1908-1973) e a National League (1974-1995) só com o campeão (a RSSSF tem a tabela em 1908-1911, 1931 e 1948). Fonte que resolveria: Trinidad Guardian / Express ou a TTFA.
+- **tri-1:** A lista de campeões não traz o vice: o vice é o 2º da classificação (e falta nas edições só com o campeão).
+- **tri-1:** North East Stars e AC Port of Spain separados (regra do plano: mudança de cidade); a RSSSF os soma.
+- **tri-1:** A ESPN não cobre a liga.
 
 ## Próximas competições
 
-- Pelo plano único (`docs/coleta/plano-de-coleta.md`, 25/11/2026): fase 1, a 1ª divisão de todas as federações da CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é Trinidad e Tobago (`tri-1`); depois Suriname, Nicarágua, República Dominicana... Antes de cada uma, o escopo ao Guilherme.
+- Pelo plano único (`docs/coleta/plano-de-coleta.md`, 25/11/2026): fase 1, a 1ª divisão de todas as federações da CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é o Suriname (`sur-1`); depois Nicarágua, República Dominicana, Guiana... Antes de cada uma, o escopo ao Guilherme.
 - Depois, a fase 2 (copas nacionais), a fase 3 (2ªs divisões) e a fase 4 (o resto), pelo mesmo ranking.
 - A MLS 2026 entra na `usa-1` depois da final (18/12/2026).
