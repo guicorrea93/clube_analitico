@@ -24,7 +24,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS = ["eng-1", "esp-1", "ita-1", "ger-1", "fra-1", "por-1", "ned-1", "sco-1", "bel-1", "tur-1", "gdr-1", "gre-1", "cze-1", "tch-1", "pol-1", "nor-1", "den-1", "cyp-1", "sui-1"]
+LIGAS = ["eng-1", "esp-1", "ita-1", "ger-1", "fra-1", "por-1", "ned-1", "sco-1", "bel-1", "tur-1", "gdr-1", "gre-1", "cze-1", "tch-1", "pol-1", "nor-1", "den-1", "cyp-1", "sui-1", "aut-1"]
 
 # o que falta em cada liga (manter à mão; a ordem geral está em COMECE-AQUI.md). Rodada de 24/11/2026: nada em aberto na
 # coleta; o que sobrou ou é limite de fonte (LIMITES, fechado) ou está com o agente de revisão (REVISAO)
@@ -195,6 +195,13 @@ LIMITES: dict[str, list[str]] = {
         "Fora do escopo (decisão do Guilherme, 27/11/2026): 1897/98 (não oficial), 1922/23 (título não dado) e o grupo de "
         "acesso e rebaixamento com clubes da 2ª divisão (1987/88 a 2002/03).",
     ],
+    "aut-1": [
+        "Artilheiros só desde 1920/21 (a lista da RSSSF começa aí); autores dos gols e cartões só onde a ESPN cobre.",
+        "De 1911/12 a 1915/16, de 1938/39 a 1942/43 e de 1957/58 a 1963/64, alguns jogos foram decididos fora de campo com "
+        "o placar de campo valendo para os gols das tabelas: o jogo fica 3-0 para o vencedor (como o ogol registra), com o placar de campo na observação.",
+        "Fora do escopo (decisão do Guilherme, 02/12/2026): 1944/45 (interrompido, sem campeão) e, de 1985/86 a 1992/93, o "
+        "grupo intermediário com clubes da 2ª divisão (fica só o grupo do título e a 1ª fase).",
+    ],
 }
 
 # decisões que a coleta tomou e entregou ao agente de revisão para conferir (não é pendência da coleta)
@@ -272,6 +279,18 @@ REVISAO: dict[str, list[str]] = {
         "AEL Limassol, EPA Larnaca e Olympiakos Nicosia com o mesmo nome do gre-1.",
         "2008/09: APOEL x Omonia suspenso, como derrota para os dois (a tabela da Wikipédia); 2007/08 e 2008/09: grupos "
         "intermediário e de rebaixamento pela matriz da Wikipédia (o ogol não tem).",
+    ],
+    "aut-1": [
+        "Identidade pelos links da Wikipédia, com duas exceções: o artigo do Admira Wacker cobre também o SC Wacker Wien (até "
+        "a fusão de 1971) e o VfB Mödling (até a de 1997), que jogaram contra o Admira, e aí vale o nome visível; e o link "
+        "\"SV Austria Salzburg\" (o clube refundado em 2005) nas temporadas antigas é o Austria Salzburg de antes de 2005, "
+        "que fica com o Red Bull Salzburg. Rapid Viena, First Vienna e Admira Wacker com o mesmo nome do ger-1.",
+        "Clubes que o ogol junta num código e a Wikipédia separa (Innsbruck, Klagenfurt, Linz, Nicholson/FC Wien, "
+        "Reichsbahn/Ostbahn): o importador escolhe o membro que está nas tabelas da temporada (FAMILIAS).",
+        "W.O. de mesa com o placar de campo nas tabelas (1911/12 a 1915/16, 1938/39 a 1942/43, 1957/58 a 1963/64): fica o "
+        "3-0, e o cálculo das tabelas usa os gols de campo quando eles fecham (MESA e a regra automática do 3-0 do ogol).",
+        "1935/36: Austria x Libertas não disputado, derrota por 0-0 para os dois; 1941/42: os jogos do Sturm, que desistiu, "
+        "anulados; 1980/81: a tabela da Wikipédia dá 49 gols sofridos ao Sport-Club (são 69; a soma não fecha).",
     ],
     "sui-1": [
         "Identidade pelos links da Wikipédia: Cantonal Neuchâtel = Neuchâtel Xamax, Montriond = Lausanne-Sport, FC Genf = "
@@ -608,8 +627,8 @@ def main() -> None:
     idx += ["", "## Próximas ligas", "",
             "- Na ordem do ranking de coeficientes da UEFA (foto de 24/11/2026), da mais bem colocada à menos: a tabela "
             "está em `COMECE-AQUI.md`, seção 3. Prontas desde a nova ordem: Grécia (`gre-1`), Tchéquia (`cze-1`), "
-            "Tchecoslováquia (`tch-1`), Polônia (`pol-1`), Noruega (`nor-1`) e Dinamarca (`den-1`), Chipre (`cyp-1`) e Suíça "
-            "(`sui-1`); a próxima é a Áustria. Uma por vez, com o escopo antes.", ""]
+            "Tchecoslováquia (`tch-1`), Polônia (`pol-1`), Noruega (`nor-1`) e Dinamarca (`den-1`), Chipre (`cyp-1`), Suíça "
+            "(`sui-1`) e Áustria (`aut-1`); a próxima é a Hungria. Uma por vez, com o escopo antes.", ""]
     (SAIDA / "README.md").write_text("\n".join(idx), encoding="utf-8")
 
 

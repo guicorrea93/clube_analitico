@@ -1,0 +1,58 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://www.weltfussball.de/spielplan/aut-bundesliga-2016-2017-spieltag/36/ weltfussball.de] {{in lang|de}}, [https://www.soccerway.com/austria/bundesliga-2016-2017/results/ Soccerway]
+
+<!--Update team positions here-->
+|team1=RBS |team2=AWI |team3=STU |team4=ALT |team5=RWI |team6=ADM |team7=MAT |team8=WOL |team9=STP |team10=RIE
+
+<!--Update team qualifications here (defined below)-->
+|result1=CL3Q |result2=EL3Q |result3=EL2Q |result4=EL1Q |result10=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_ADM=13|draw_ADM=7 |loss_ADM=16|gf_ADM=36|ga_ADM=55<!-- Admira Wacker -->
+|win_AWI=20|draw_AWI=3 |loss_AWI=13|gf_AWI=72|ga_AWI=50<!-- Austria Wien -->
+|win_ALT=15|draw_ALT=8 |loss_ALT=13|gf_ALT=46|ga_ALT=49<!-- Rheindorf Altach -->
+|win_MAT=12|draw_MAT=7 |loss_MAT=17|gf_MAT=39|ga_MAT=54<!-- Mattersburg -->
+|win_RWI=12|draw_RWI=10|loss_RWI=14|gf_RWI=52|ga_RWI=42<!-- Rapid Wien -->
+|win_RBS=25|draw_RBS=6 |loss_RBS=5 |gf_RBS=74|ga_RBS=24<!-- Red Bull Salzburg -->
+|win_RIE=10|draw_RIE=5 |loss_RIE=21|gf_RIE=33|ga_RIE=56<!-- Ried -->
+|win_STP=9 |draw_STP=10|loss_STP=17|gf_STP=41|ga_STP=60<!-- St. Pölten -->
+|win_STU=19|draw_STU=3 |loss_STU=14|gf_STU=55|ga_STU=39<!-- Sturm Graz -->
+|win_WOL=11|draw_WOL=9 |loss_WOL=16|gf_WOL=40|ga_WOL=59<!-- Wolfsberger AC -->
+
+<!--Team definitions (wikilinks in table)-->
+|name_ADM=[[FC Admira Wacker Mödling|Admira Wacker Mödling]]
+|name_AWI=[[FK Austria Wien|Austria Wien]]
+|name_ALT=[[SC Rheindorf Altach|Rheindorf Altach]]
+|name_MAT=[[SV Mattersburg|Mattersburg]]
+|name_RWI=[[SK Rapid Wien|Rapid Wien]]
+|name_RBS=[[FC Red Bull Salzburg|Red Bull Salzburg]]
+|name_RIE=[[SV Ried|Ried]]
+|name_STP=[[SKN St. Pölten|St. Pölten]]
+|name_STU=[[SK Sturm Graz|Sturm Graz]]
+|name_WOL=[[Wolfsberger AC]]
+
+<!--Status-->
+|status_RBS=C
+|status_RIE=R
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Points; 2) Goal difference; 3) Goals scored; 4) Matches won; 5) Away matches won; 6) Head-to-head points; 7) Head-to-head goal difference; 8) Head-to-head goals scored.{{cn|date=March 2017}}
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CL3Q=green1 |text_CL3Q=Qualification for the [[2017–18 UEFA Champions League#Second qualifying round|Champions League second qualifying round]]
+|col_EL3Q=blue1  |text_EL3Q=Qualification for the [[2016–17 UEFA Europa League#Third qualifying round|Europa League third qualifying round]]
+|col_EL2Q=blue2  |text_EL2Q=Qualification for the [[2017–18 UEFA Europa League#Second qualifying round|Europa League second qualifying round]]
+|col_EL1Q=blue3  |text_EL1Q=Qualification for the [[2017–18 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+|col_REL=red1    |text_REL=Relegation to  [[2017–18 Austrian Football First League|Austrian Football First League]]
+
+|note_res_CL2Q=Since the winners of the [[2016–17 Austrian Cup]], [[FC Red Bull Salzburg|Red Bull Salzburg]], qualified for European competition based on league position, the spot awarded to the Austrian Cup winners ([[2017–18 UEFA Europa League#Third qualifying round|Europa League third qualifying round]]) was passed to the second-placed team, the spot awarded to the second-placed team was passed to the third-placed team, and the spot awarded to the third-placed team was passed to the fourth-placed team.
+
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:Austria football standings templates]]
+</noinclude>

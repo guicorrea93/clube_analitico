@@ -1,0 +1,37 @@
+{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=QR
+
+|team1=AWI|name_AWI=[[FK Austria Wien|Austria Wien]]
+|team2=RBS|name_RBS=[[FC Red Bull Salzburg|Red Bull Salzburg]]
+|team3=RWI|name_RWI=[[SK Rapid Wien|Rapid Wien]]
+|team4=STU|name_STU=[[SK Sturm Graz|Sturm Graz]]
+|team5=WOL|name_WOL=[[Wolfsberger AC]]
+|team6=RIE|name_RIE=[[SV Ried]]
+|team7=WN|name_WN=[[SC Wiener Neustadt|Wiener Neustadt]]
+|team8=WKR|name_WKR=[[FC Wacker Innsbruck (2002)|Wacker Innsbruck]]
+|team9=ADM|name_ADM=[[FC Admira Wacker Mödling|Admira Wacker Mödling]]
+|team10=MAT|name_MAT=[[SV Mattersburg|Mattersburg]]
+|win_AWI=25|draw_AWI=7|loss_AWI=4|gf_AWI=84|ga_AWI=31|status_AWI=C
+|win_RBS=22|draw_RBS=11|loss_RBS=3|gf_RBS=91|ga_RBS=39
+|win_RWI=16|draw_RWI=9|loss_RWI=11|gf_RWI=57|ga_RWI=39
+|win_STU=13|draw_STU=9|loss_STU=14|gf_STU=49|ga_STU=56
+|win_WOL=12|draw_WOL=11|loss_WOL=13|gf_WOL=53|ga_WOL=56
+|win_RIE=13|draw_RIE=7|loss_RIE=16|gf_RIE=60|ga_RIE=59
+|win_WN=9|draw_WN=9|loss_WN=18|gf_WN=32|ga_WN=60
+|win_WKR=11|draw_WKR=3|loss_WKR=22|gf_WKR=41|ga_WKR=75
+|win_ADM=9|draw_ADM=8|loss_ADM=19|gf_ADM=47|ga_ADM=68
+|win_MAT=9|draw_MAT=8|loss_MAT=19|gf_MAT=36|ga_MAT=67|status_MAT=R
+|col_CL3Q=green1|text_CL3Q=Qualification for the [[2013–14 UEFA Champions League#Third qualifying round|Champions League third qualifying round]]
+|result1=CL3Q|result2=CL3Q
+|col_EL3Q=blue1|text_EL3Q=Qualification for the [[2013–14 UEFA Europa League#Third qualifying round|Europa League third qualifying round]]
+|result3=EL3Q
+|col_EL2Q=blue2|text_EL2Q=Qualification for the [[2013–14 UEFA Europa League#Second qualifying round|Europa League second qualifying round]]
+|result4=EL2Q
+|col_R=red1|text_R=Relegation to [[2013–14 Austrian Football First League|Austrian First Football League]]
+|result10=R|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete
+|source=[https://www.weltfussball.de/spielplan/aut-bundesliga-2012-2013-spieltag/36/ weltfussball.de] {{in lang|de}}
+}}<noinclude>
+[[Category:Austria football standings templates]]
+</noinclude>

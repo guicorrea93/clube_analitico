@@ -1,0 +1,91 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL|matches_style=FBR
+|source=[https://www.bundesliga.at/de/tabelle/]
+
+<!--Update team positions here-->
+|team1=AWI |team2=ALT |team3=STP |team4=MAT |team5=ADM |team6=WAT
+
+<!--Update team qualifications here (defined below)-->
+|result1=EUPO |result2=EUPO |result4=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_ADM=6 |draw_ADM=10|loss_ADM=16|gf_ADM=29|ga_ADM=57<!-- Admira Wacker -->
+|win_AWI=12|draw_AWI=11|loss_AWI=9 |gf_AWI=49|ga_AWI=47<!-- Austria Wien -->
+|win_MAT=8 |draw_MAT=6 |loss_MAT=18|gf_MAT=39|ga_MAT=64<!-- Mattersburg -->
+|win_ALT=10|draw_ALT=8 |loss_ALT=14|gf_ALT=45|ga_ALT=53<!-- Rheindorf Altach -->
+|win_STP=8 |draw_STP=10|loss_STP=14|gf_STP=39|ga_STP=65<!-- St. Pölten -->
+|win_WAT=6 |draw_WAT=8 |loss_WAT=18|gf_WAT=34|ga_WAT=66<!-- WSG Tirol -->
+
+<!--Team status-->
+|status_MAT=R
+|note_MAT=Mattersburg filed for insolvency and withdrew from the Bundesliga on 5 August 2020, sparing WSG Tirol from relegation.<ref>{{cite web |url=https://www.derstandard.at/story/2000119194173/sv-mattersburg-gibt-lizenz-ab-wsg-tirol-bleibt-in-der |title=SV Mattersburg stellt Insolvenzantrag und gibt Bundesliga-Lizenz ab |trans-title=SV Mattersburg files for insolvency and gives up Bundesliga license |website=derstandard.at |publisher=[[Der Standard]] |date=5 August 2020 |access-date=6 August 2020 |language=de}}</ref>
+
+<!--Point adjustments-->
+|adjust_points_ADM=-10
+|adjust_points_AWI=-13
+|adjust_points_MAT=-9
+|adjust_points_ALT=-12
+|adjust_points_STP=-9
+|adjust_points_WAT=-10
+
+<!--Team definitions (wikilinks in table)-->
+|name_ADM=[[FC Admira Wacker Mödling|Admira Wacker Mödling]]
+|name_AWI=[[FK Austria Wien|Austria Wien]]
+|name_ALT=[[SC Rheindorf Altach|Rheindorf Altach]]
+|name_MAT=[[SV Mattersburg|Mattersburg]]
+|name_STP=[[SKN St. Pölten|St. Pölten]]
+|name_WAT=[[WSG Swarovski Tirol|WSG Tirol]]
+
+<!--Matches-->
+|show_matches=true
+
+|match_ADM_AWI= 0–2
+|match_ADM_MAT= 0–2
+|match_ADM_ALT= 1–1
+|match_ADM_STP= 0–3
+|match_ADM_WAT= 0–3
+
+|match_AWI_ADM= 1–0
+|match_AWI_MAT= 1–0
+|match_AWI_ALT= 0–2
+|match_AWI_STP= 2–5
+|match_AWI_WAT= 1–0
+
+|match_MAT_ADM= 1–2
+|match_MAT_AWI= 1–4
+|match_MAT_ALT= 1–1
+|match_MAT_STP= 2–0
+|match_MAT_WAT= 4–1
+
+|match_ALT_ADM= 1–1
+|match_ALT_AWI= 1–2
+|match_ALT_MAT= 1–1
+|match_ALT_STP= 2–0
+|match_ALT_WAT= 1–1
+
+|match_STP_ADM= 0–3
+|match_STP_AWI= 1–1
+|match_STP_MAT= 1–0
+|match_STP_ALT= 2–0
+|match_STP_WAT= 1–1
+
+|match_WAT_ADM= 0–0
+|match_WAT_AWI= 1–2
+|match_WAT_MAT= 0–1
+|match_WAT_ALT= 0–1
+|match_WAT_STP= 0–5
+
+<!--Table settings and rules-->
+|class_rules=1) Points; 2) Points with (possible) half points subtracted due to rounding; 3) Goal difference; 4) Goals scored; 5) Matches won; 6) Away matches won; 7) Head-to-head points; 8) Head-to-head goal difference; 9) Head-to-head goals scored.<ref>{{cite web |url=https://www.bundesliga.at/de/tabelle/ |language=de |title=Bundesliga.at - Tabelle |trans-title=Bundesliga.at - Table |publisher=Austrian Football Bundesliga |access-date=7 April 2020}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_EUPO=yellow2 |text_EUPO=Qualification for the [[2019–20 Austrian Football Bundesliga#Semi-final|Europa League play-off semi-final]]
+|col_REL=red1 |text_REL=Withdrawal
+
+}}<noinclude>
+{{Template reference list}}
+[[Category:Austria football standings templates]]
+[[Category:2019–20 association football standings in Europe templates|Austria]]
+</noinclude>

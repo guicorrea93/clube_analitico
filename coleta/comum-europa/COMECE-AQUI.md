@@ -112,6 +112,7 @@ Todos os pacotes abaixo estão no GitHub, passaram no teste de carga e têm rela
 | `den-1` Dinamarquês (Landsfodboldturneringen, liga, Superliga) | 112 (1912/13–2025/26) | 14.016 | 11.661 | 12.026 | 72 | (ver git log) |
 | `cyp-1` Cipriota | 86 (1934/35–2025/26) | 13.465 | 0 | 0 | 46 | (ver git log) |
 | `sui-1` Suíço | 127 (1898/99–2025/26) | 21.965 | 8.232 | 12.960 | 65 | (ver git log) |
+| `aut-1` Austríaco | 114 (1911/12–2025/26) | 18.777 | 8.349 | 12.751 | 83 | (ver git log) |
 
 Todas as ligas vão até 2025/26, a última temporada terminada. O agente 1 já carregou e publicou Inglês, Espanhol, Italiano
 e Alemão até 2024/25 (`docs/coleta/pedidos-europa.md`, respostas dele). Os recados para recarregar Espanhol, Italiano,
@@ -218,7 +219,7 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    | 14 | Dinamarca | **pronta** `den-1` (27/11) |
    | 15 | Chipre | **pronta** `cyp-1` (27/11) |
    | 16 | Suíça | **pronta** `sui-1` (02/12) |
-   | 17 | Áustria |  |
+   | 17 | Áustria | **pronta** `aut-1` (02/12) |
    | 18 | Hungria |  |
    | 19 | Croácia |  |
    | 20 | Suécia |  |
@@ -289,7 +290,12 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    federação reconhece, como a lista da RSSSF. Ficam de fora 1897/98 (não oficial), 1922/23 (título não dado) e 2026/27
    (em andamento); de 1987/88 a 2002/03, o grupo de acesso e rebaixamento com clubes da 2ª divisão. Pronta em 02/12/2026.
 
-   **Próxima: a Áustria** (rank 17). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
+   **Áustria (`aut-1`), escopo aprovado pelo Guilherme em 02/12/2026:** de 1911/12 a 2025/26, os 114 campeonatos
+   (Erste Klasse, Nationalliga, Gauliga Ostmark e Donau-Alpenland, Staatsliga, Bundesliga). Ficam de fora 1944/45
+   (interrompido) e 2026/27 (em andamento); de 1985/86 a 1992/93, o grupo intermediário com clubes da 2ª divisão. Pronta
+   em 02/12/2026.
+
+   **Próxima: a Hungria** (rank 18). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
 
    **Correções do plano (seção 3 e regras da seção 2.2), feitas em 25/11/2026:**
    - colunas `pontos_empate` e `pontos_derrota` preenchidas no 3-2-1 da Grécia (até 1972/73 e na era antiga) e da Turquia
@@ -608,6 +614,19 @@ em `adjust_points_X` (o leitor comum lê os dois).
   vários do título não estão lá (EXTRAS_OGOL); jogo repetido com outro código (2008/09, CORRIGE_OGOL).
 - **Tabelas de outras divisões no mesmo artigo** (Nationalliga B, "1. Liga" dos anos 1940, Challenge National de 1932/33):
   filtrar pelo caminho de seções; clubes sem link nelas não podem travar a leitura.
+
+**Áustria, o que serve para outras ligas:**
+- **Um artigo da Wikipédia para vários clubes:** o link "SC Wacker" redireciona para o artigo do Admira Wacker, que cobre
+  três clubes que jogaram entre si. Antes de confiar no alvo do link, procurar no ogol dois códigos que caiam na mesma
+  chave na mesma temporada; nesses artigos, decidir pelo nome visível (`link(alvo, nome)` em `clubes_aut.py`).
+- **Artigo de clube refundado usado para o antigo** ("SV Austria Salzburg"): conferir se o clube do link jogou mesmo a
+  divisão naquele ano.
+- **W.O. com placar de campo** (RSSSF: "awarded 1-1/win Hertha", "awarded 0-0 win to ..."): o ogol dá 3-0 (ou "DA",
+  sem placar) e as tabelas contam os gols de campo. O jogo fica 3-0 e o cálculo das tabelas usa os gols de campo
+  (campo "campo" do jogo; MESA em `coleta/aut-1/importar.py`). Às vezes a tabela conta os gols do 3-0 (1924/25): decidir
+  pelo que fecha.
+- **Tabela da Wikipédia que não soma** (gols pró x contra): erro de digitação dela, não dos jogos.
+- **Tabelas da 3ª divisão no mesmo artigo** ("Regional League West"): incluir no filtro de outras divisões.
 
 ## 7. Decisões do Guilherme já tomadas
 

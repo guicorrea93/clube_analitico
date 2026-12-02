@@ -1881,3 +1881,71 @@ Para o agente 1 (banco e painel) e o agente de revisão.
    - 1971/72 (Lausanne-Sport) e 1978/79 (Young Boys, St. Gallen, Chênois): as tabelas da Wikipédia e da RSSSF
      concordam entre si e não com os jogos do ogol.
 8. **Próxima tarefa:** Áustria (rank 17 da UEFA). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
+
+## Recado de fim de coleta — aut-1 — 02/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito.** Campeonato Austríaco, de 1911/12 a 2025/26:
+   - 114 edições, 18.777 jogos, 83 clubes (80 novos; Rapid Viena, First Vienna e Admira Wacker já vêm do `ger-1`);
+   - 8.349 gols com autor e 12.751 cartões (ESPN, de 2006/07 a 2010/11 e de 2014/15 a 2025/26);
+   - títulos (os 114, iguais à lista da RSSSF): Rapid Viena 32, Austria Viena 24, Red Bull Salzburg 17, Admira Wacker 8,
+     First Vienna 6, Wacker Innsbruck 5, Sturm Graz 5, Wiener Sport-Club 3, Tirol Innsbruck 3, LASK 2, Swarovski Tirol 2
+     e mais 7 clubes com 1.
+
+   Escopo aprovado pelo Guilherme (02/12/2026):
+   - ficam de fora 1944/45 (interrompido, sem campeão) e 2026/27 (em andamento);
+   - de 1985/86 a 1992/93, fica de fora o grupo intermediário com clubes da 2ª divisão.
+
+   Fontes:
+   - **ogol:** base dos jogos em todas as temporadas, com data, hora e rodada;
+   - **Wikipédia (en):** tabelas (ordem oficial, punições, pontos de partida dos grupos finais), matriz e o play-off
+     europeu de 2018/19 (o ogol não tem);
+   - **RSSSF:** a página de cada temporada (tabela e notas dos jogos decididos fora de campo), campeões e artilheiros;
+   - **football-data e ESPN:** hora, autores dos gols e cartões, onde cobrem.
+
+   Conferência: 239 tabelas fecham com os jogos e 13 divergem. Em 11 delas, a outra fonte fecha (erro de digitação da
+   RSSSF ou da Wikipédia); em 1980/81, as duas dão 49 gols sofridos ao Sport-Club, e a soma da tabela não fecha (são 69).
+2. **Commit:** o deste recado ("Coleta Europa: Campeonato Austríaco (aut-1), 1911/12 a 2025/26").
+3. **Teste de carga:** "aut-1: 114 edições, 18777 jogos, 80 clubes novos -> OK".
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `aut-1` e liberar no seletor;
+   - **recarregar o `sui-1`:** as notas de punição do Servette (2004/05) e do Sion (2011/12) estavam sem tradução no
+     pacote e agora vêm em português (só a `classificacao_final.csv` mudou);
+   - **país:** Áustria (`AUT`); no banco está com o nome "AUT", e o pacote traz "Áustria";
+   - **mesmos clubes do `ger-1`:** Rapid Viena, First Vienna e Admira Wacker (os da Gauliga Ostmark no Campeonato
+     Alemão), com o mesmo nome e a mesma cidade, de propósito;
+   - **fases:** "Liga" até 2017/18; de 1985/86 a 1992/93, "Fase regular" e "Grupo do título" (com a metade dos pontos);
+     desde 2018/19, "Fase regular", "Grupo do título", "Grupo de rebaixamento" (metade dos pontos) e "Play-off europeu".
+     Os pontos oficiais ficam com a diferença em `ajuste_pontos`;
+   - **jogos decididos fora de campo** ficam 3-0 para o vencedor (`especial = awd`), com o placar de campo na
+     observação. Nos primeiros anos e nos da guerra, as tabelas contam os gols de campo: a classificação do pacote já
+     sai assim (pode diferir em gols da soma dos placares das partidas);
+   - **1935/36:** Austria Viena x Libertas não foi disputado e conta como derrota para os dois (jogo sem placar);
+   - **1941/42:** o Sturm desistiu e os jogos dele foram anulados; a liga fica com 9 clubes.
+5. **Decisões tomadas, com o motivo:**
+   - (a) **identidade pelo alvo do link da Wikipédia, com duas exceções:**
+     - o link "SC Wacker" redireciona para o artigo do Admira Wacker, que cobre três clubes que jogaram entre si: SK
+       Admira, SC Wacker Wien (até a fusão de 1971) e VfB Mödling (até a fusão de 1997). Nesse artigo vale o nome visível:
+       Wacker Viena e VfB Mödling são clubes próprios, e o título de 1946/47 é do Wacker Viena;
+     - o link "SV Austria Salzburg" é do clube refundado em 2005, que nunca jogou a 1ª divisão. Nas temporadas antigas,
+       a Wikipédia o usa para o Austria Salzburg de antes de 2005, então fica no Red Bull Salzburg (o mesmo clube);
+   - (b) **Innsbruck separado como os links:** Wacker Innsbruck (até 1986), Swarovski Tirol (1986–1992), Tirol Innsbruck
+     (1993–2002) e Wacker Innsbruck (2002). Os 10 títulos de Innsbruck ficam 5 + 2 + 3;
+   - (c) **clubes que o ogol junta num código e a Wikipédia separa** (Innsbruck, Klagenfurt, Linz, Nicholson/FC Wien,
+     Reichsbahn/Ostbahn, Radenthein): fica o membro que está nas tabelas da temporada;
+   - (d) **resultados de mesa** pelas notas da RSSSF ("awarded 1-1/win Hertha", "awarded 0-0 win to ..."): 1914/15,
+     1915/16, 1938/39, 1940/41 (5 jogos), 1941/42 e 1942/43 (2). Os 3-0 do ogol de 1911/12 a 1913/14, 1924/25, 1957/58 e
+     1960/61 a 1963/64 ficam como W.O.; os gols de campo valem para as tabelas, quando fecham;
+   - (e) **placar corrigido:** 1986/87, Admira x Grazer AK 5-0 (o ogol dá 4-0; a matriz da Wikipédia e as duas tabelas
+     dão 5-0); 2012/13, Wacker Innsbruck x Sturm 0-3 (interrompido com 0-1; a matriz da Wikipédia dá 0-1).
+6. **O que não deu para coletar:**
+   - autores dos gols e cartões antes de 2006/07 e de 2011/12 a 2013/14 (a ESPN tem os jogos, quase sem lances);
+   - artilheiros de 1911/12 a 1919/20 (a lista da RSSSF começa em 1920/21).
+
+   Fonte possível: a ficha de cada jogo no ogol e o arquivo da Bundesliga (bundesliga.at).
+7. **Onde a revisão deve olhar primeiro:**
+   - a identidade do Admira / Wacker Viena / VfB Mödling e do Austria Salzburg (as exceções à regra do link);
+   - os jogos decididos fora de campo dos primeiros anos e da guerra (placar 3-0 com gols de campo nas tabelas);
+   - 1960/61 a 1963/64: muitos placares do ogol trocados pelos da matriz da Wikipédia (fecham com as tabelas).
+8. **Próxima tarefa:** Hungria (rank 18 da UEFA). Pesquisar o escopo e mandar a proposta ao Guilherme antes.

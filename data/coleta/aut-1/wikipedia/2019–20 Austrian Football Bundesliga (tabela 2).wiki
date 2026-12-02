@@ -1,0 +1,93 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL|matches_style=FBR
+|source=[https://www.bundesliga.at/de/tabelle/]
+
+<!--Update team positions here-->
+|team1=RBS |team2=RWI |team3=WOL |team4=LIN |team5=HAR |team6=STU
+
+<!--Update team qualifications here (defined below)-->
+|result1=CLPO |result2=CL2Q |result3=ELGS |result4=EL3Q |result5=EUPO
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_HAR=12|draw_HAR=6 |loss_HAR=14|gf_HAR=52 |ga_HAR=74|status_HAR=O<!-- Hartberg -->
+|win_LIN=20|draw_LIN=4 |loss_LIN=8 |gf_LIN=67 |ga_LIN=37|status_LIN= <!-- LASK -->
+|win_RWI=17|draw_RWI=7 |loss_RWI=8 |gf_RWI=64 |ga_RWI=43|status_RWI= <!-- Rapid Wien -->
+|win_RBS=22|draw_RBS=8 |loss_RBS=2 |gf_RBS=110|ga_RBS=34|status_RBS=C<!-- Red Bull Salzburg -->
+|win_STU=10|draw_STU=5 |loss_STU=17|gf_STU=46 |ga_STU=60|status_STU= <!-- Sturm Graz -->
+|win_WOL=15|draw_WOL=9 |loss_WOL=8 |gf_WOL=69 |ga_WOL=43|status_WOL= <!-- Wolfsberger AC -->
+
+|note_LIN=[[LASK]] were deducted 12 regular season points for violating regulations with concern to the coronavirus. Because point totals are halved before the championship round, this resulted in a deduction of 6 championship round points.<ref>{{cite web|url=https://www.standard.co.uk/sport/football/lask-linz-lose-austrian-bundesliga-lead-points-deduction-breaking-coronavirus-rules-a4454221.html|title=LASK Linz lose Austrian Bundesliga title lead after points deduction for breaking coronavirus rules
+|publisher=Evening Standard|language=en|date=29 May 2020|access-date=3 June 2020}}</ref> The punishment was later reduced to 4 points.<ref>{{cite web|url=https://www.skysportaustria.at/lask-akzeptiert-4-punkte-abzug/|title=LASK akzeptiert 4-Punkte-Abzug|publisher=Sky Sports Austria|language=de|date=30 June 2020|access-date=3 July 2020}}</ref>
+
+<!--Point adjustments-->
+|adjust_points_HAR=-15
+|adjust_points_LIN=-31
+|adjust_points_RWI=-20
+|adjust_points_RBS=-24
+|adjust_points_STU=-16
+|adjust_points_WOL=-19
+
+<!--Team definitions (wikilinks in table)-->
+|name_HAR=[[TSV Hartberg|Hartberg]]
+|name_LIN=[[LASK]]
+|name_RWI=[[SK Rapid Wien|Rapid Wien]]
+|name_RBS=[[FC Red Bull Salzburg|Red Bull Salzburg]]
+|name_STU=[[SK Sturm Graz|Sturm Graz]]
+|name_WOL=[[Wolfsberger AC]]
+
+<!--Matches-->
+|show_matches=true
+
+|match_HAR_LIN= 1–5
+|match_HAR_RWI= 0–1
+|match_HAR_RBS= 0–6
+|match_HAR_STU= 1–2
+|match_HAR_WOL= 3–3
+
+|match_LIN_HAR= 1–2
+|match_LIN_RWI= 0–1
+|match_LIN_RBS= 0–3
+|match_LIN_STU= 4–0
+|match_LIN_WOL= 0–1
+
+|match_RBS_HAR= 3–0
+|match_RBS_LIN= 3–1
+|match_RBS_RWI= 2–0
+|match_RBS_STU= 5–2
+|match_RBS_WOL= 2–2
+
+|match_RWI_HAR= 0–1
+|match_RWI_LIN= 3–1
+|match_RWI_RBS= 2–7
+|match_RWI_STU= 4–0
+|match_RWI_WOL= 2–1
+
+|match_STU_HAR= 1–4
+|match_STU_LIN= 0–2
+|match_STU_RBS= 1–5
+|match_STU_RWI= 2–3
+|match_STU_WOL= 1–2
+
+|match_WOL_HAR= 2–4
+|match_WOL_LIN= 3–3
+|match_WOL_RBS= 0–0
+|match_WOL_RWI= 3–1
+|match_WOL_STU= 2–0
+
+<!--Table settings and rules-->
+|class_rules=1) Points; 2) Points with (possible) half points subtracted due to rounding; 3) Goal difference; 4) Goals scored; 5) Matches won; 6) Away matches won; 7) Head-to-head points; 8) Head-to-head goal difference; 9) Head-to-head goals scored.<ref>{{cite web |url=https://www.bundesliga.at/de/tabelle/ |language=de |title=Bundesliga.at - Tabelle |trans-title=Bundesliga.at - Table |publisher=Austrian Football Bundesliga |access-date=7 April 2020}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=Q
+|col_CLPO=green1  |text_CLPO=Qualification for the [[2020–21 UEFA Champions League#Play-off Round|Champions League play-off round]]
+|col_CL2Q=green2  |text_CL2Q={{nowrap|Qualification for the [[2020–21 UEFA Champions League#Second qualifying round|Champions League second qualifying round]]}}
+|col_ELGS=blue1   |text_ELGS=Qualification for the [[2020–21 UEFA Europa League#Group stage|Europa League group stage]]
+|col_EL3Q=blue2   |text_EL3Q=Qualification for the [[2020–21 UEFA Europa League#Third qualifying round|Europa League third qualifying round]]
+|col_EUPO=yellow1  |text_EUPO=Qualification for the [[2019–20 Austrian Football Bundesliga#Europa league play-offs|Europa League play-off final]]
+
+}}<noinclude>
+{{Template reference list}}
+[[Category:Austria football standings templates]]
+[[Category:2019–20 association football standings in Europe templates|Austria]]
+</noinclude>

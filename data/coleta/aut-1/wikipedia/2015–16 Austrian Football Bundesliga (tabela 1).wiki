@@ -1,0 +1,60 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://www.weltfussball.de/spielplan/aut-bundesliga-2015-2016-spieltag/36/ weltfussball.de] {{in lang|de}}, [https://www.soccerway.com/austria/bundesliga-2015-2016/results/ Soccerway]
+
+<!--Update team positions here-->
+|team1=RBS |team2=RWI |team3=AWI |team4=ADM |team5=STU |team6=WOL |team7=RIE |team8=ALT |team9=MAT |team10=GRÖ
+
+<!--Update team qualifications here (defined below)-->
+|result1=CL3Q |result2=EL3Q |result3=EL2Q |result4=EL1Q |result10=REL
+
+<!--Update team results here and then (if needed) positions above. Dont forget to update the date (update parameter)-->
+|update=complete
+|win_ADM=13 |draw_ADM=11 |loss_ADM=12 |gf_ADM=45 |ga_ADM=51 <!-- Admira Wacker -->
+|win_AWI=17 |draw_AWI=8  |loss_AWI=11 |gf_AWI=65 |ga_AWI=48 <!-- Austria Wien -->
+|win_ALT=11 |draw_ALT=7  |loss_ALT=18 |gf_ALT=39 |ga_ALT=49 <!-- Rheindorf Altach -->
+|win_GRÖ=9  |draw_GRÖ=8  |loss_GRÖ=19 |gf_GRÖ=42 |ga_GRÖ=56 <!-- Grödig -->
+|win_MAT=10 |draw_MAT=9  |loss_MAT=17 |gf_MAT=40 |ga_MAT=70 <!-- Mattersburg -->
+|win_RWI=20 |draw_RWI=5  |loss_RWI=11 |gf_RWI=66 |ga_RWI=42 <!-- Rapid Wien -->
+|win_RBS=21 |draw_RBS=11 |loss_RBS=4  |gf_RBS=71 |ga_RBS=33 <!-- Red Bull Salzburg -->
+|win_RIE=11 |draw_RIE=9  |loss_RIE=16 |gf_RIE=36 |ga_RIE=52 <!-- Ried -->
+|win_STU=12 |draw_STU=12 |loss_STU=12 |gf_STU=40 |ga_STU=40 <!-- Sturm Graz -->
+|win_WOL=11 |draw_WOL=10 |loss_WOL=15 |gf_WOL=33 |ga_WOL=36 <!-- Wolfsberger AC -->
+
+<!--Status-->
+|status_RBS=C
+|status_GRÖ=R
+
+<!--Team definitions (wikilinks in table)-->
+|name_ADM=[[FC Admira Wacker Mödling|Admira Wacker Mödling]]
+|name_AWI=[[FK Austria Wien|Austria Wien]]
+|name_ALT=[[SC Rheindorf Altach|Rheindorf Altach]]
+|name_GRÖ=[[SV Grödig|Grödig]]
+|name_MAT=[[SV Mattersburg|Mattersburg]]
+|name_RWI=[[SK Rapid Wien|Rapid Wien]]
+|name_RBS=[[FC Red Bull Salzburg|Red Bull Salzburg]]
+|name_RIE=[[SV Ried|Ried]]
+|name_STU=[[SK Sturm Graz|Sturm Graz]]
+|name_WOL=[[Wolfsberger AC]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Points; 2) Less matches awarded against; 3) Goal difference; 4) Goals scored; 5) Matches won; 6) Away matches won; 7) Head-to-head points; 8) Head-to-head goal difference; 9) Head-to-head goals scored.<ref>{{cite web|url=http://www.scoresway.com/?sport=soccer&page=season&id=11720&view=rules |title=Bundesliga 2015/2016 - Season rules |publisher=Scoresway |access-date=27 July 2015}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CL3Q=green1 |text_CL3Q=Qualification for the [[2016–17 UEFA Champions League#Second qualifying round|Champions League second qualifying round]]
+|col_EL3Q=blue1  |text_EL3Q=Qualification for the [[2016–17 UEFA Europa League#Third qualifying round|Europa League third qualifying round]]
+|col_EL2Q=blue2  |text_EL2Q=Qualification for the [[2016–17 UEFA Europa League#Second qualifying round|Europa League second qualifying round]]
+|col_EL1Q=blue3  |text_EL1Q=Qualification for the [[2016–17 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+|col_REL=red1    |text_REL=Withdrawal to [[2016–17 Austrian Regional Leagues|regional leagues]]
+
+|note_res_CL2Q=Since the winners of the [[2015–16 Austrian Cup]], [[FC Red Bull Salzburg|Red Bull Salzburg]], qualified for European competition based on league position, the spot awarded to the Austrian Cup winners ([[2016–17 UEFA Europa League#Third qualifying round|Europa League third qualifying round]]) was passed to the second-placed team, the spot awarded to the second-placed team was passed to the third-placed team, and the spot awarded to the third-placed team was passed to the fourth-placed team.
+
+|note_res_REL=[[SV Grödig|Grödig]] would have been relegated to the [[2016–17 Austrian Football First League|Austrian Football First League]], but withdrew their application for First League licence.<ref>{{cite news|title=Lizenzverzicht – SV Grödig nicht mehr Mitglied der Bundesliga|url=http://www.bundesliga.at/index.php?id=561351&resource=580618|date=17 May 2016|language=de}}</ref>
+
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:Austria football standings templates]]
+</noinclude>

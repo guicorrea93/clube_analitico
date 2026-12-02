@@ -1,0 +1,59 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://www.weltfussball.de/spielplan/aut-bundesliga-2017-2018-spieltag/36/ weltfussball.de] {{in lang|de}}
+
+<!--Update team positions here-->
+|team1=RBS |team2=STU |team3=RWI |team4=LIN |team5=ADM |team6=MAT |team7=AWI |team8=ALT |team9=WOL |team10=STP
+
+<!--Update team qualifications here (defined below)-->
+|result1=CL3Q |result2=CL2Q |result3=EL3Q |result4=EL2Q |result5=EL2Q |result10=RPO
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_RBS=25|draw_RBS=8 |loss_RBS=3 |gf_RBS=81|ga_RBS=29<!-- Red Bull Salzburg -->
+|win_AWI=12|draw_AWI=7 |loss_AWI=17|gf_AWI=51|ga_AWI=55<!-- Austria Wien -->
+|win_STU=22|draw_STU=4 |loss_STU=10|gf_STU=68|ga_STU=45<!-- Sturm Graz -->
+|win_ALT=10|draw_ALT=8 |loss_ALT=18|gf_ALT=35|ga_ALT=51<!-- Rheindorf Altach -->
+|win_RWI=17|draw_RWI=11|loss_RWI=8 |gf_RWI=68|ga_RWI=43<!-- Rapid Wien -->
+|win_ADM=15|draw_ADM=6 |loss_ADM=15|gf_ADM=59|ga_ADM=66<!-- Admira Wacker -->
+|win_MAT=12|draw_MAT=10|loss_MAT=14|gf_MAT=50|ga_MAT=56<!-- Mattersburg -->
+|win_WOL=8 |draw_WOL=9 |loss_WOL=19|gf_WOL=31|ga_WOL=57<!-- Wolfsberger AC -->
+|win_STP=5 |draw_STP=5 |loss_STP=26|gf_STP=28|ga_STP=77<!-- St. Pölten -->
+|win_LIN=17|draw_LIN=6 |loss_LIN=13|gf_LIN=49|ga_LIN=41<!-- LASK -->
+
+<!--Team definitions (wikilinks in table)-->
+|name_ADM=[[FC Admira Wacker Mödling|Admira Wacker Mödling]]
+|name_AWI=[[FK Austria Wien|Austria Wien]]
+|name_ALT=[[SC Rheindorf Altach|Rheindorf Altach]]
+|name_LIN=[[LASK]]
+|name_MAT=[[SV Mattersburg|Mattersburg]]
+|name_RWI=[[SK Rapid Wien|Rapid Wien]]
+|name_RBS=[[FC Red Bull Salzburg|Red Bull Salzburg]]
+|name_STP=[[SKN St. Pölten|St. Pölten]]
+|name_STU=[[SK Sturm Graz|Sturm Graz]]
+|name_WOL=[[Wolfsberger AC]]
+
+<!--Status-->
+|status_RBS=C
+|status_STP=O
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Points; 2) Goal difference; 3) Goals scored; 4) Matches won; 5) Away matches won; 6) Head-to-head points; 7) Head-to-head goal difference; 8) Head-to-head goals scored.{{cn|date=March 2017}}
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CL3Q=green1 |text_CL3Q=Qualification for the [[2018–19 UEFA Champions League#Third qualifying round|Champions League third qualifying round]]
+|col_CL2Q=green2 |text_CL2Q=Qualification for the [[2018–19 UEFA Champions League#Second qualifying round|Champions League second qualifying round]]
+|col_EL3Q=blue1  |text_EL3Q=Qualification for the [[2018–19 UEFA Europa League#Third qualifying round|Europa League third qualifying round]]
+|col_EL2Q=blue2  |text_EL2Q=Qualification for the [[2018–19 UEFA Europa League#Second qualifying round|Europa League second qualifying round]]
+|col_RPO=red1    |text_RPO=Qualification for the [[2017–18 Austrian Football Bundesliga#Relegation play-offs|relegation play-offs]]
+
+|note_res_EL3Q=[[SK Sturm Graz|Sturm Graz]] qualified for the [[2018–19 UEFA Europa League#Third qualifying round|Europa League third qualifying round]] by winning the [[2017–18 Austrian Cup]]. However, since they already qualified for European competition based on their league position, the spot awarded to the cup winners was passed down the league.
+|note_res_EL2Q=EL3Q
+
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:Austria football standings templates]]
+</noinclude>

@@ -1,0 +1,58 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://www.bundesliga.at/de/tabelle/ Austrian Football Bundesliga]
+
+<!--Update team positions here-->
+|team1=RBS |team2=LIN |team3=RWI |team4=WOL |team5=STU |team6=HAR |team7=AWI |team8=ALT |team9=ADM |team10=WAT |team11=MAT |team12=STP
+
+<!--Update team qualifications here (defined below)-->
+|result1=C |result2=C |result3=C |result4=C |result5=C |result6=C
+|result7=R |result8=R |result9=R |result10=R |result11=R |result12=R |result13=R |result14=R
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_ADM=4 |draw_ADM=7 |loss_ADM=11|gf_ADM=22|ga_ADM=43<!-- Admira Wacker -->
+|win_AWI=5 |draw_AWI=10|loss_AWI=7 |gf_AWI=33|ga_AWI=36<!-- Austria Wien -->
+|win_HAR=8 |draw_HAR=5 |loss_HAR=9 |gf_HAR=36|ga_HAR=50<!-- Hartberg -->
+|win_LIN=17|draw_LIN=3 |loss_LIN=2 |gf_LIN=50|ga_LIN=20|adjust_points_LIN=-12<!-- LASK Linz -->
+|win_MAT=5 |draw_MAT=3 |loss_MAT=14|gf_MAT=26|ga_MAT=52<!-- Mattersburg -->
+|win_RWI=11|draw_RWI=7 |loss_RWI=4 |gf_RWI=47|ga_RWI=26<!-- Rapid Wien -->
+|win_RBS=14|draw_RBS=6 |loss_RBS=2 |gf_RBS=74|ga_RBS=26<!-- Red Bull Salzburg -->
+|win_ALT=7 |draw_ALT=3 |loss_ALT=12|gf_ALT=34|ga_ALT=44<!-- Rheindorf Altach -->
+|win_STP=3 |draw_STP=8 |loss_STP=11|gf_STP=21|ga_STP=54<!-- St. Pölten -->
+|win_STU=9 |draw_STU=5 |loss_STU=8 |gf_STU=37|ga_STU=28<!-- Sturm Graz -->
+|win_WAT=5 |draw_WAT=4 |loss_WAT=13|gf_WAT=26|ga_WAT=50<!-- WSG Tirol -->
+|win_WOL=11|draw_WOL=5 |loss_WOL=6 |gf_WOL=50|ga_WOL=27<!-- Wolfsberger AC -->
+
+|note_LIN=[[LASK]] were deducted 12 points due to violation of pandemic restrictions.<ref name="LIN">{{cite web|url=https://www.si.com/soccer/2020/05/28/lask-linz-austria-training-violation-points-deduction-coronavirus|title=LASK Linz deducted points for coronavirus team training violations|publisher=Sports Illustrated|date=28 May 2020}}</ref>
+
+<!--Team definitions (wikilinks in table)-->
+|name_ADM=[[FC Admira Wacker Mödling|Admira Wacker Mödling]]
+|name_AWI=[[FK Austria Wien|Austria Wien]]
+|name_ALT=[[SC Rheindorf Altach|Rheindorf Altach]]
+|name_HAR=[[TSV Hartberg|Hartberg]]
+|name_LIN=[[LASK]]
+|name_MAT=[[SV Mattersburg|Mattersburg]]
+|name_RWI=[[SK Rapid Wien|Rapid Wien]]
+|name_RBS=[[FC Red Bull Salzburg|Red Bull Salzburg]]
+|name_STP=[[SKN St. Pölten|St. Pölten]]
+|name_STU=[[SK Sturm Graz|Sturm Graz]]
+|name_WAT=[[WSG Swarovski Tirol|WSG Tirol]]
+|name_WOL=[[Wolfsberger AC]]
+
+<!--Status-->
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Points; 2) Goal difference; 3) Goals scored; 4) Matches won; 5) Away matches won; 6) Head-to-head points; 7) Head-to-head goal difference; 8) Head-to-head goals scored.{{cn|date=March 2017}}
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=Q
+|col_C=green1 |text_C=Qualification for the [[2019–20 Austrian Football Bundesliga#Championship round|Championship round]]
+|col_R=red1   |text_R=Qualification for the [[2019–20 Austrian Football Bundesliga#Relegation round|Relegation round]]
+
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:2019–20 association football standings in Europe templates|Austria]]
+</noinclude>

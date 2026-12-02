@@ -1134,7 +1134,6 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 ### 2004/05
 
 - 162 jogos para 10 clubes (esperados 180)
-- nota da tabela sem tradução: 'Servette were docked three points for financial irregularities.'
 
 ### 2005/06
 
@@ -1180,7 +1179,6 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - tabela da Wikipédia x jogos — Neuchâtel Xamax tabela [0, 0, 0, 0, 0, 0, 0] jogos [18, 7, 5, 6, 22, 22, 26]
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 3 posições (ex.: ['Grasshopper', 'Sion'])
 - 162 jogos para 10 clubes (esperados 180)
-- nota da tabela sem tradução: 'Sion were deducted 36 points for fielding ineligible players.'
 
 ### 2012/13
 

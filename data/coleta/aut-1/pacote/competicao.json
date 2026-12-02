@@ -1,0 +1,16 @@
+{
+ "slug": "aut-1",
+ "nome": "Campeonato Austríaco",
+ "nome_curto": "Austríaco",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "AUT",
+ "pais_nome": "Áustria",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Austríaco",
+ "menu_painel": "Áustria · 1ª divisão",
+ "do_painel": "do Campeonato Austríaco",
+ "o_painel": "o Campeonato Austríaco",
+ "observacao": "Os 114 títulos que a federação (ÖFB) reconhece, desde 1911/12: o campeonato de Viena até 1937/38, a Gauliga Ostmark de 1938/39 a 1943/44 (período alemão; os campeões também jogaram o Campeonato Alemão, competição ger-1), a liga nacional e a Bundesliga. Não inclui 1944/45 (interrompida, sem campeão)."
+}

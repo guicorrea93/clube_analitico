@@ -1,0 +1,45 @@
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|show_limit=5
+
+|team1=RBS|name_RBS=[[FC Red Bull Salzburg|Red Bull Salzburg]]
+|team2=RWI|name_RWI=[[SK Rapid Wien|Rapid Wien]]
+|team3=GRÖ|name_GRÖ=[[SV Grödig|Grödig]]
+|team4=AWI|name_AWI=[[FK Austria Wien|Austria Wien]]
+|team5=STU|name_STU=[[SK Sturm Graz|Sturm Graz]]
+|team6=RIE|name_RIE=[[SV Ried|Ried]]
+|team7=WOL|name_WOL=[[Wolfsberger AC]]
+|team8=WN|name_WN=[[SC Wiener Neustadt|Wiener Neustadt]]
+|team9=ADM|name_ADM=[[FC Admira Wacker Mödling|Admira Wacker Mödling]]
+|team10=WKR|name_WKR=[[FC Wacker Innsbruck (2002)|Wacker Innsbruck]]
+
+|win_RBS=25|draw_RBS=5|loss_RBS=6|gf_RBS=110|ga_RBS=35|status_RBS=C
+|win_RWI=17|draw_RWI=11|loss_RWI=8|gf_RWI=63|ga_RWI=40
+|win_GRÖ=15|draw_GRÖ=9|loss_GRÖ=12|gf_GRÖ=68|ga_GRÖ=71
+|win_AWI=14|draw_AWI=11|loss_AWI=11|gf_AWI=58|ga_AWI=44
+|win_STU=13|draw_STU=9|loss_STU=14|gf_STU=55|ga_STU=55
+|win_RIE=10|draw_RIE=13|loss_RIE=13|gf_RIE=55|ga_RIE=66
+|win_WOL=11|draw_WOL=8|loss_WOL=17|gf_WOL=50|ga_WOL=63
+|win_WN=10|draw_WN=9|loss_WN=17|gf_WN=43|ga_WN=84
+|win_ADM=11|draw_ADM=9|loss_ADM=16|gf_ADM=51|ga_ADM=67|adjust_points_ADM=-5
+|win_WKR=5|draw_WKR=14|loss_WKR=17|gf_WKR=42|ga_WKR=70|status_WKR=R
+|hth_ADM=Admira were deducted eight points because of violations of licensing regulations and requirements. After an appeal, it was changed to five points.
+
+|col_CL3Q=green1|text_CL3Q=Qualification for the [[2014–15 UEFA Champions League#Third qualifying round|Champions League third qualifying round]]
+|result1=CL3Q
+
+|col_ELPO=blue1|text_ELPO=Qualification for the [[2014–15 UEFA Europa League#Play-off round|Europa League play-off round]]
+|result2=ELPO
+
+|col_EL2Q=blue2|text_EL2Q=Qualification for the [[2014–15 UEFA Europa League#Second qualifying round|Europa League second qualifying round]]
+|result3=EL2Q
+
+|col_R=red1|text_R=Relegation to [[2014–15 Austrian Football First League|Austrian First Football League]]
+|result10=R
+
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete 
+|source=[https://www.weltfussball.de/spielplan/aut-bundesliga-2013-2014-spieltag/36/ weltfussball.de] {{in lang|de}}
+}}<noinclude>
+[[Category:Austria football standings templates]]
+</noinclude>

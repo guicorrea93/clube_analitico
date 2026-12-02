@@ -90,10 +90,30 @@ REGRAS: list[tuple[re.Pattern, callable]] = [
 
 # frases sem regra: a tradução (None = descartada). Chave = a nota como vem da Wikipédia (sem o ponto final).
 MANUAL: dict[str, str | None] = {
+    # Áustria (aut-1)
+    'According to the competition rules of the Austrian FA, Rapid will always be ranked below any club with equal points '
+    'due to the forced suspension of a match by the club':
+        'pelo regulamento, o Rapid fica abaixo de qualquer clube com os mesmos pontos, por ter causado a suspensão de um jogo',
+    'Admira were deducted eight points because of violations of licensing regulations and requirements. After an appeal, '
+    'it was changed to five points':
+        '5 pontos a menos por violar as regras de licenciamento (eram 8; reduzidos no recurso)',
+    'LASK were deducted 12 points due to violation of pandemic restrictions':
+        '12 pontos a menos por violar as restrições da pandemia',
+    'LASK were deducted 12 regular season points for violating regulations with concern to the coronavirus. Because point '
+    'totals are halved before the championship round, this resulted in a deduction of 6 championship round points. The '
+    'punishment was later reduced to 4 points':
+        'punido por violar as regras da pandemia: 12 pontos a menos na fase regular, 6 no grupo do título (com os pontos '
+        'divididos por dois); depois reduzidos a 4',
+    'Mattersburg filed for insolvency and withdrew from the Bundesliga on 5 August 2020, sparing WSG Tirol from relegation':
+        'o Mattersburg pediu falência e saiu da liga em 05/08/2020; o WSG Tirol escapou do rebaixamento',
+    'One fixture was unplayed (FK Austria Wien vs SC Libertas Wien); this game was recorded as a 0-0 LOSS against both '
+    'sides, which explains why there appear to be two more losses than victories':
+        'Austria Viena x Libertas não foi disputado e contou como derrota por 0-0 para os dois (por isso há duas derrotas '
+        'a mais que vitórias)',
     # Suíça (sui-1)
-    'Sion were deducted 36 points for fielding ineligible players.':
+    'Sion were deducted 36 points for fielding ineligible players':
         '36 pontos a menos por escalar jogadores irregulares',
-    'Servette were docked three points for financial irregularities.':
+    'Servette were docked three points for financial irregularities':
         '3 pontos a menos por irregularidades financeiras',
     # Chipre (cyp-1)
     'AEL: 4pts; Nea Salamina: 1pts':

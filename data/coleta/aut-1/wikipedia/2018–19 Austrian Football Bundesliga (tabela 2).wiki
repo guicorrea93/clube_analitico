@@ -1,0 +1,95 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://www.bundesliga.at/de/tabelle/ Austrian Football Bundesliga]
+
+<!--Update team positions here-->
+|team1=RBS |team2=LIN |team3=WOL |team4=AWI |team5=STU |team6=STP
+
+<!--Update team qualifications here (defined below)-->
+|result1=CLGS |result2=CL3Q |result3=ELGS |result4=EL3Q |result5=EUPO
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_AWI=12|draw_AWI=6 |loss_AWI=14|gf_AWI=45|ga_AWI=48<!-- Austria Wien -->
+|win_LIN=18|draw_LIN=9 |loss_LIN=5 |gf_LIN=59|ga_LIN=31<!-- LASK -->
+|win_RBS=25|draw_RBS=5 |loss_RBS=2 |gf_RBS=79|ga_RBS=27<!-- Red Bull Salzburg -->
+|win_STP=9 |draw_STP=9 |loss_STP=14|gf_STP=32|ga_STP=50<!-- St. Pölten -->
+|win_STU=10|draw_STU=10|loss_STU=12|gf_STU=37|ga_STU=40<!-- Sturm Graz -->
+|win_WOL=12|draw_WOL=10|loss_WOL=10|gf_WOL=47|ga_WOL=47<!-- Wolfsberger AC -->
+
+<!--Point adjustments-->
+|adjust_points_AWI=-15
+|adjust_points_LIN=-23
+|adjust_points_RBS=-28
+|adjust_points_STP=-15
+|adjust_points_STU=-16
+|adjust_points_WOL=-15
+
+<!--Team definitions (wikilinks in table)-->
+|name_AWI=[[FK Austria Wien|Austria Wien]]
+|name_LIN=[[LASK]]
+|name_RBS=[[FC Red Bull Salzburg|Red Bull Salzburg]]
+|name_STP=[[SKN St. Pölten|St. Pölten]]
+|name_STU=[[SK Sturm Graz|Sturm Graz]]
+|name_WOL=[[Wolfsberger AC]]
+
+|status_RBS=C
+|status_STU=O
+
+<!--Matches-->
+|show_matches=true
+|teamwidth=110
+
+|match_AWI_LIN= 2–2
+|match_AWI_RBS= 1–2
+|match_AWI_STP= 2–2
+|match_AWI_STU= 0–1
+|match_AWI_WOL= 2–0
+
+|match_LIN_AWI= 5–2
+|match_LIN_RBS= 0–2
+|match_LIN_STP= 0–0
+|match_LIN_STU= 1–2
+|match_LIN_WOL= 3–0
+
+|match_RBS_AWI= 5–1
+|match_RBS_LIN= 2–1
+|match_RBS_STP= 7–0
+|match_RBS_STU= 3–1
+|match_RBS_WOL= 3–1
+
+|match_STP_AWI= 1–2
+|match_STP_LIN= 0–1
+|match_STP_RBS= 1–1
+|match_STP_STU= 0–1
+|match_STP_WOL= 1–3
+
+|match_STU_AWI= 1–3
+|match_STU_LIN= 2–3
+|match_STU_RBS= 1–2
+|match_STU_STP= 0–1
+|match_STU_WOL= 1–2
+
+|match_WOL_AWI= 1–1
+|match_WOL_LIN= 0–3
+|match_WOL_RBS= 2–1
+|match_WOL_STP= 4–0
+|match_WOL_STU= 2–1
+
+<!--Table settings and rules-->
+|class_rules=1) Points; 2) Points with (possible) half points subtracted due to rounding; 3) Goal difference; 4) Goals scored; 5) Matches won; 6) Away matches won; 7) Head-to-head points; 8) Head-to-head goal difference; 9) Head-to-head goals scored.<ref>{{cite web |url=https://www.bundesliga.at/de/tabelle/ |language=de |title=Bundesliga.at - Tabelle |trans-title=Bundesliga.at - Table |publisher=Austrian Football Bundesliga |access-date=8 April 2019}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=Q
+|col_CLGS=green1  |text_CLGS=Qualification for the [[2019–20 UEFA Champions League#Group stage|Champions League group stage]]
+|col_CL3Q=green2  |text_CL3Q={{nowrap|Qualification for the [[2019–20 UEFA Champions League#Third qualifying round|Champions League third qualifying round]]}}
+|col_ELGS=blue1   |text_ELGS=Qualification for the [[2019–20 UEFA Europa League#Group stage|Europa League group stage]]
+|col_EL3Q=blue2   |text_EL3Q=Qualification for the [[2019–20 UEFA Europa League#Third qualifying round|Europa League third qualifying round]]
+|col_EUPO=yellow1  |text_EUPO=Qualification for the [[2018–19 Austrian Football Bundesliga#Final|Europa League play-off final]]
+
+
+}}<noinclude>
+{{Template reference list}}
+[[Category:Austria football standings templates]]
+[[Category:2018–19 association football standings in Europe templates|Austria]]
+</noinclude>

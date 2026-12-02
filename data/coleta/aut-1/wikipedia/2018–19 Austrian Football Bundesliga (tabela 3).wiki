@@ -1,0 +1,90 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://www.bundesliga.at/de/tabelle/ Austrian Football Bundesliga]
+
+<!--Update team positions here-->
+|team1=RWI |team2=MAT |team3=ALT |team4=ADM |team5=HAR |team6=WKR
+
+<!--Update team qualifications here (defined below)-->
+|result1=EUPO |result2=EUPO |result6=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_ADM=8 |draw_ADM=9 |loss_ADM=15|gf_ADM=42|ga_ADM=62<!-- Admira Wacker Mödling -->
+|win_HAR=10|draw_HAR=5 |loss_HAR=17|gf_HAR=48|ga_HAR=66<!-- Hartberg -->
+|win_MAT=12|draw_MAT=7 |loss_MAT=13|gf_MAT=41|ga_MAT=48<!-- Mattersburg -->
+|win_RWI=13|draw_RWI=7 |loss_RWI=12|gf_RWI=48|ga_RWI=44<!-- Rapid Wien -->
+|win_ALT=9 |draw_ALT=10|loss_ALT=13|gf_ALT=48|ga_ALT=44<!-- Rheindorf Altach -->
+|win_WKR=8 |draw_WKR=5 |loss_WKR=19|gf_WKR=32|ga_WKR=51<!-- Wacker Innsbruck -->
+
+|status_WKR=R
+
+<!--Point adjustments-->
+|adjust_points_ADM=-11
+|adjust_points_HAR=-13
+|adjust_points_MAT=-15
+|adjust_points_RWI=-14
+|adjust_points_ALT=-9
+|adjust_points_WKR=-9
+
+<!--Team definitions (wikilinks in table)-->
+|name_ADM=[[FC Admira Wacker Mödling|Admira Wacker Mödling]]
+|name_HAR=[[TSV Hartberg|Hartberg]]
+|name_MAT=[[SV Mattersburg|Mattersburg]]
+|name_RWI=[[SK Rapid Wien|Rapid Wien]]
+|name_ALT=[[SC Rheindorf Altach|Rheindorf Altach]]
+|name_WKR=[[FC Wacker Innsbruck (2002)|Wacker Innsbruck]]
+
+<!--Matches-->
+|show_matches=true
+|teamwidth=110
+
+|match_ADM_HAR= 2–3
+|match_ADM_MAT= 0–2
+|match_ADM_RWI= 3–4
+|match_ADM_ALT= 1–1
+|match_ADM_WKR= 3–2
+
+|match_HAR_MAT= 2–1
+|match_HAR_ADM= 3–1
+|match_HAR_RWI= 2–4
+|match_HAR_ALT= 0–1
+|match_HAR_WKR= 0–2
+
+|match_MAT_HAR= 3–0
+|match_MAT_ADM= 1–1
+|match_MAT_RWI= 1–0
+|match_MAT_ALT= 0–0
+|match_MAT_WKR= 3–1
+
+|match_RWI_ADM= 3–0
+|match_RWI_HAR= 3–4
+|match_RWI_MAT= 2–1
+|match_RWI_ALT= 1–2
+|match_RWI_WKR= 1–0
+
+|match_ALT_ADM= 2–2
+|match_ALT_HAR= 3–1
+|match_ALT_MAT= 2–1
+|match_ALT_RWI= 2–2
+|match_ALT_WKR= 1–4
+
+|match_WKR_ADM= 1–3
+|match_WKR_HAR= 1–0
+|match_WKR_MAT= 4–0
+|match_WKR_RWI= 0–2
+|match_WKR_ALT= 0–4
+
+<!--Table settings and rules-->
+|class_rules=1) Points; 2) Points with (possible) half points subtracted due to rounding; 3) Goal difference; 4) Goals scored; 5) Matches won; 6) Away matches won; 7) Head-to-head points; 8) Head-to-head goal difference; 9) Head-to-head goals scored.<ref>{{cite web |url=https://www.bundesliga.at/de/tabelle/ |language=de |title=Bundesliga.at - Tabelle |trans-title=Bundesliga.at - Table |publisher=Austrian Football Bundesliga |access-date=8 April 2019}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_EUPO=yellow2 |text_EUPO=Qualification for the [[2018–19 Austrian Football Bundesliga#Semi-final|Europa League play-off semi-final]]
+|col_REL=red1     |text_REL=Relegation to [[2019–20 Austrian Football Second League|Austrian Football Second League]]
+
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:Austria football standings templates]]
+</noinclude>

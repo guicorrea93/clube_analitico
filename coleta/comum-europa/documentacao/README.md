@@ -25,6 +25,7 @@ Regras de trabalho, ordem das pendências e como fazer uma liga nova: `coleta/co
 | Campeonato Dinamarquês | 112 (1912/13–2025/26) | 14016 | 11661 | 12026 | 72 | 166 / 13 | 0 | [den-1](den-1.md) |
 | Campeonato Cipriota | 86 (1934/35–2025/26) | 13465 | 231 | 0 | 46 | 126 / 38 | 0 | [cyp-1](cyp-1.md) |
 | Campeonato Suíço | 127 (1898/99–2025/26) | 21965 | 8232 | 12960 | 65 | 261 / 63 | 0 | [sui-1](sui-1.md) |
+| Campeonato Austríaco | 114 (1911/12–2025/26) | 18777 | 8349 | 12751 | 83 | 239 / 13 | 0 | [aut-1](aut-1.md) |
 
 ## Pendências de todas as ligas
 
@@ -98,6 +99,9 @@ Nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 - **sui-1:** Até 1932/33, as tabelas publicadas (Wikipédia, quase sempre cópia da RSSSF) divergem da lista de jogos da RSSSF em alguns gols em várias temporadas, e em alguns jogos refeitos que a RSSSF não lista (1905/06, 1915/16): os jogos ficam como na lista, com a divergência no relatório.
 - **sui-1:** Sem rodadas até 1932/33 (só a data); autores dos gols e cartões só onde a ESPN cobre.
 - **sui-1:** Fora do escopo (decisão do Guilherme, 27/11/2026): 1897/98 (não oficial), 1922/23 (título não dado) e o grupo de acesso e rebaixamento com clubes da 2ª divisão (1987/88 a 2002/03).
+- **aut-1:** Artilheiros só desde 1920/21 (a lista da RSSSF começa aí); autores dos gols e cartões só onde a ESPN cobre.
+- **aut-1:** De 1911/12 a 1915/16, de 1938/39 a 1942/43 e de 1957/58 a 1963/64, alguns jogos foram decididos fora de campo com o placar de campo valendo para os gols das tabelas: o jogo fica 3-0 para o vencedor (como o ogol registra), com o placar de campo na observação.
+- **aut-1:** Fora do escopo (decisão do Guilherme, 02/12/2026): 1944/45 (interrompido, sem campeão) e, de 1985/86 a 1992/93, o grupo intermediário com clubes da 2ª divisão (fica só o grupo do título e a 1ª fase).
 
 ## Com o agente de revisão
 
@@ -132,7 +136,11 @@ Decisões da coleta que a revisão confere.
 - **sui-1:** Jogos extras pelo título e contra o rebaixamento que o ogol não tem (1941/42, 1956/57, 1957/58, 1966/67, 1970/71) pela RSSSF e pela Wikipédia; 1967/68: triangular do título.
 - **sui-1:** 2011/12: o Xamax, excluído depois de 18 rodadas, fica sem números na classificação, mas os jogos dele contam para os adversários (como a tabela da Wikipédia).
 - **sui-1:** W.O. da RSSSF ("awd 3-0") com a direção que fecha com a tabela do grupo quando a nota é ambígua (1905/06).
+- **aut-1:** Identidade pelos links da Wikipédia, com duas exceções: o artigo do Admira Wacker cobre também o SC Wacker Wien (até a fusão de 1971) e o VfB Mödling (até a de 1997), que jogaram contra o Admira, e aí vale o nome visível; e o link "SV Austria Salzburg" (o clube refundado em 2005) nas temporadas antigas é o Austria Salzburg de antes de 2005, que fica com o Red Bull Salzburg. Rapid Viena, First Vienna e Admira Wacker com o mesmo nome do ger-1.
+- **aut-1:** Clubes que o ogol junta num código e a Wikipédia separa (Innsbruck, Klagenfurt, Linz, Nicholson/FC Wien, Reichsbahn/Ostbahn): o importador escolhe o membro que está nas tabelas da temporada (FAMILIAS).
+- **aut-1:** W.O. de mesa com o placar de campo nas tabelas (1911/12 a 1915/16, 1938/39 a 1942/43, 1957/58 a 1963/64): fica o 3-0, e o cálculo das tabelas usa os gols de campo quando eles fecham (MESA e a regra automática do 3-0 do ogol).
+- **aut-1:** 1935/36: Austria x Libertas não disputado, derrota por 0-0 para os dois; 1941/42: os jogos do Sturm, que desistiu, anulados; 1980/81: a tabela da Wikipédia dá 49 gols sofridos ao Sport-Club (são 69; a soma não fecha).
 
 ## Próximas ligas
 
-- Na ordem do ranking de coeficientes da UEFA (foto de 24/11/2026), da mais bem colocada à menos: a tabela está em `COMECE-AQUI.md`, seção 3. Prontas desde a nova ordem: Grécia (`gre-1`), Tchéquia (`cze-1`), Tchecoslováquia (`tch-1`), Polônia (`pol-1`), Noruega (`nor-1`) e Dinamarca (`den-1`), Chipre (`cyp-1`) e Suíça (`sui-1`); a próxima é a Áustria. Uma por vez, com o escopo antes.
+- Na ordem do ranking de coeficientes da UEFA (foto de 24/11/2026), da mais bem colocada à menos: a tabela está em `COMECE-AQUI.md`, seção 3. Prontas desde a nova ordem: Grécia (`gre-1`), Tchéquia (`cze-1`), Tchecoslováquia (`tch-1`), Polônia (`pol-1`), Noruega (`nor-1`) e Dinamarca (`den-1`), Chipre (`cyp-1`), Suíça (`sui-1`) e Áustria (`aut-1`); a próxima é a Hungria. Uma por vez, com o escopo antes.
