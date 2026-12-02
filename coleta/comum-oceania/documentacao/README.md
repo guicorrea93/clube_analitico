@@ -12,7 +12,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Fijiano | 50 (1977–2026) | 22 | 2177 | 194 | 0 | 17 | 20 / 1 | sim | be5a77d6 | 0 | [fij-1](fij-1.md) |
 | Campeonato Papua-Nova-Guineense | 19 (2006–2026) | 0 | 1336 | 541 | 0 | 78 | 15 / 3 | sim | be5a77d6 | 0 | [png-1](png-1.md) |
 | Campeonato Salomonense | 25 (2000–2025) | 4 | 1464 | 104 | 0 | 62 | 16 / 4 | sim | be5a77d6 | 0 | [sol-1](sol-1.md) |
-| Campeonato Vanuatuense | 16 (2010–2026) | 2 | 259 | 57 | 0 | 78 | 12 / 1 | não | — | 0 | [van-1](van-1.md) |
+| Campeonato Vanuatuense | 16 (2010–2026) | 2 | 259 | 57 | 0 | 78 | 12 / 1 | sim | ee9a12f0 | 0 | [van-1](van-1.md) |
+| Campeonato Cookense | 53 (1950–2026) | 25 | 817 | 0 | 0 | 11 | 17 / 1 | não | — | 0 | [cok-1](cok-1.md) |
 
 ## Pendências de todas as competições
 
@@ -49,6 +50,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **van-1:** A liga de Port Vila (1975-2026) fica para a fase 4 (torneio regional); a Bred Cup e a VFF Cup (2004-2009) fora.
 - **van-1:** Cidade desconhecida da maioria dos clubes das províncias (fica só a província).
 - **van-1:** Autores dos gols só em poucas edições; artilheiros, cartões, estádio e público não coletados.
+- **cok-1:** 1950-1997 (menos 1984), 1999 e 2003 só com o campeão; 1951-1970, 1986 e 1988-1990 sem campeão conhecido (não entram); 1998/99 a 2008 com parte dos jogos.
+- **cok-1:** 1950-1991 não oficiais (a federação só reconhece os títulos de 1992 em diante).
+- **cok-1:** 1999: Avatiu pela RSSSF, pelo artigo da temporada na Wikipédia e pelo ogol; a lista da federação e a da Wikipédia dão Tupapa Maraerenga.
+- **cok-1:** Jogos sem placar na página em 2017, 2023 e 2026 (8 em 2026).
+- **cok-1:** Autores dos gols quase nenhum; artilheiros, cartões, estádio e público não coletados.
 
 ## Próximas competições
 

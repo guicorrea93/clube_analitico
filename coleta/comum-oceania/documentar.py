@@ -26,8 +26,8 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["nzl-1", "tah-1", "ncl-1", "fij-1", "png-1", "sol-1", "van-1"]   # as competições da Oceania, na ordem da coleta (nzl-1, tah-1, ...)
-PAIS: dict[str, str] = {"nzl-1": "nzl", "tah-1": "tah", "ncl-1": "ncl", "fij-1": "fij", "png-1": "png", "sol-1": "sol", "van-1": "van"}   # slug -> sufixo do clubes_<pais>.py
+LIGAS: list[str] = ["nzl-1", "tah-1", "ncl-1", "fij-1", "png-1", "sol-1", "van-1", "cok-1"]   # as competições da Oceania, na ordem da coleta (nzl-1, tah-1, ...)
+PAIS: dict[str, str] = {"nzl-1": "nzl", "tah-1": "tah", "ncl-1": "ncl", "fij-1": "fij", "png-1": "png", "sol-1": "sol", "van-1": "van", "cok-1": "cok"}   # slug -> sufixo do clubes_<pais>.py
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -88,6 +88,15 @@ PENDENCIAS: dict[str, list[str]] = {
         "A liga de Port Vila (1975-2026) fica para a fase 4 (torneio regional); a Bred Cup e a VFF Cup (2004-2009) fora.",
         "Cidade desconhecida da maioria dos clubes das províncias (fica só a província).",
         "Autores dos gols só em poucas edições; artilheiros, cartões, estádio e público não coletados.",
+    ],
+    "cok-1": [
+        "1950-1997 (menos 1984), 1999 e 2003 só com o campeão; 1951-1970, 1986 e 1988-1990 sem campeão conhecido (não "
+        "entram); 1998/99 a 2008 com parte dos jogos.",
+        "1950-1991 não oficiais (a federação só reconhece os títulos de 1992 em diante).",
+        "1999: Avatiu pela RSSSF, pelo artigo da temporada na Wikipédia e pelo ogol; a lista da federação e a da Wikipédia "
+        "dão Tupapa Maraerenga.",
+        "Jogos sem placar na página em 2017, 2023 e 2026 (8 em 2026).",
+        "Autores dos gols quase nenhum; artilheiros, cartões, estádio e público não coletados.",
     ],
 }
 

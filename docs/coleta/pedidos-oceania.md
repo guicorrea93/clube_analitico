@@ -268,3 +268,32 @@ Pedido: recarregar `nzl-1`, `tah-1`, `ncl-1`, `fij-1`, `png-1` e `sol-1` no pró
 7. **Onde a revisão deve olhar primeiro:** o campeão de 2016 e 2018 (nacional x título geral); os dois Rainbow e o Siaraga;
    Highlands = Hi-Lands e Mangde = Magde; a classificação das edições com grupos (ordem dos eliminados).
 8. **Próxima competição:** Ilhas Cook (`cok-1`), pela ordem do ranking FIFA, com pesquisa a fundo e escopo antes.
+
+## Recado de fim de coleta — cok-1 — 02/12/2026
+
+1. **O que foi feito:** Campeonato Cookense (`cok-1`), a Round Cup (liga de clubes de Rarotonga): 53 edições (1950 a
+   2026; anos sem campeão conhecido não entram), 1950-1991 não oficiais; 28 com jogos; 817 jogos, 11 clubes, 3679 gols,
+   0 com autor, nenhum cartão. Fontes: RSSSF (lista de campeões e páginas por temporada), Wikipédia em inglês (2ª fonte
+   do campeão: bate em todos os anos, menos 1999, decidido) e ogol (datas e escudos, 2009-2026; 7 dos 11 clubes).
+   Conferência: de 2009 a 2025 as tabelas fecham com a soma dos jogos; 2026 com 8 jogos sem placar na página (explicado).
+2. **Commit:** o deste recado ("Coleta Oceania: Campeonato Cookense (cok-1)").
+3. **Teste de carga:** `cok-1: 53 edições, 817 jogos, 11 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `cok-1`; país novo `COK` (Ilhas Cook, OFC). Nunca foi à Copa: **falta a bandeira**;
+   - competição "Campeonato Cookense" (menu "Ilhas Cook · 1ª divisão"); pontuação 3-1-0 (1984: 2-1-0);
+   - **coluna `oficial` = "não" em 1950-1991** (a federação só reconhece os títulos de 1992 em diante);
+   - 1950-1997 (menos 1984), 1999 e 2003 só com o campeão; 1998/99 a 2008 "jogos incompletos"; 1984 com tabela e mata-mata;
+   - em 2000 a liga teve times B ("Nikao Sokattak B", "Avatiu B", "Puaikura B"), clubes à parte só nesse ano;
+   - vitórias dadas fora de campo (2009, 2010, 2012, 2013, 2014, 2015) e um jogo abandonado e repetido (2013);
+   - região = ilha (Rarotonga), cidade = vila; escudos: calendários do ogol em `data/cache/ogol-cok-1/`.
+5. **Decisões** (Guilherme, 02/12, depois de pesquisa a fundo): `cok-1` = a Round Cup de Rarotonga (a única liga masculina
+   que a federação reconhece); fora as ligas das outras ilhas, o campeonato de distritos e ilhas de 2018, a 2ª divisão, a
+   liga feminina e a pré-temporada; a copa fica para a fase 2; 1999 = Avatiu (RSSSF, artigo da temporada na Wikipédia e
+   ogol; a lista da federação e a da Wikipédia dão Tupapa); 1992, 1993 e 1997 pela versão principal da RSSSF; "Puaikura" =
+   Arorangi, "Matavera" = Matavera-Ngatangiia, "Nikao Sokattak", "Tupapa Maraerenga". Correções com motivo em
+   `coleta/cok-1/explicacoes.py`. Nada esperando o Guilherme.
+6. **O que não deu para coletar:** os jogos de 1950-1997 e de 1999 e 2003; parte dos jogos de 1998/99 a 2008; 1 jogo de
+   2017, 2 de 2023 e 8 de 2026 sem placar; autores dos gols, artilheiros, cartões, estádio e público.
+7. **Onde a revisão deve olhar primeiro:** 1999 (Avatiu x Tupapa); as edições antigas com parte dos jogos (o vice só onde a
+   fonte dá); os times B de 2000; a fusão de nomes Arorangi/Puaikura em 2001 (a página usa os dois).
+8. **Próxima competição:** Samoa (`sam-1`), pela ordem do ranking FIFA, com pesquisa a fundo e escopo antes.

@@ -38,6 +38,7 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 | `png-1` Papua-Nova-Guineense | 19 (2006–2026, sem 2021) | 1.336 | 78 | 60aaa017 | não |
 | `sol-1` Salomonense | 25 (2000–2025, sem 2012/13; 21 com jogos) | 1.464 | 62 | "Campeonato Salomonense (sol-1)", no GitHub | não |
 | `van-1` Vanuatuense | 16 (2010–2026, sem 2017 e 2022; duas em 2023) | 259 | 78 | "Campeonato Vanuatuense (van-1)" | não |
+| `cok-1` Cookense | 53 (1950–2026; 1950-1991 não oficiais; 28 com jogos) | 817 | 11 | "Campeonato Cookense (cok-1)" | não |
 
 Números de gols, conferência e cobertura: `coleta/comum-oceania/documentacao/` (gerada por `documentar.py`). Detalhe edição a
 edição: `docs/coleta/nzl-1.md`.
@@ -60,8 +61,8 @@ mais, como manda o plano).
 | 5 | 158 | Taiti | 1018,70 | `tah-1` | pronto (82549d6) |
 | 6 | 160 | Vanuatu | 1005,90 | `van-1` | pronto (02/12, commit "Campeonato Vanuatuense (van-1)") |
 | 7 | 167 | Papua-Nova Guiné | 969,14 | `png-1` | pronto (60aaa017) |
-| 8 | 188 | Ilhas Cook | 877,87 | `cok-1` | **próximo** (escopo antes) |
-| 9 | 189 | Samoa | 876,41 | `sam-1` | falta |
+| 8 | 188 | Ilhas Cook | 877,87 | `cok-1` | pronto (02/12, commit "Campeonato Cookense (cok-1)") |
+| 9 | 189 | Samoa | 876,41 | `sam-1` | **próximo** (escopo antes) |
 | 10 | 191 | Samoa Americana | 871,61 | `asa-1` | falta |
 | 11 | 198 | Tonga | 835,64 | `tga-1` | falta |
 | — | — | Tuvalu, Kiribati | sem ranking (não são da FIFA) | `tuv-1`, `kir-1` | só no fim da fase 1, se houver fonte |
@@ -89,8 +90,11 @@ Depois da fase 1 inteira: fase 2 (copas nacionais, `<pais>-copa`) na mesma ordem
 8. **Vanuatu (`van-1`): pacote pronto em 02/12** — o campeonato nacional (2010-2026), pela recomendação (o Guilherme
    respondeu "continue"); decisões abaixo, em "Vanuatu: escopo"; teste de carga OK; recado no fim de
    `docs/coleta/pedidos-oceania.md`. **A confirmar com ele:** o campeão de 2016 e 2018 (ver "Vanuatu: escopo").
-   **Próxima: Ilhas Cook (`cok-1`)**, com pesquisa a fundo e escopo antes.
-9. Depois, na ordem do ranking (tabela acima): `sam-1`, `asa-1`, `tga-1`; Tuvalu e Kiribati só no fim.
+   Campeão de 2016 e 2018: o Guilherme respondeu só "ok" (fica a lista do nacional).
+9. **Ilhas Cook (`cok-1`): pacote pronto em 02/12** (escopo aprovado; decisões abaixo, em "Ilhas Cook: escopo"); teste de
+   carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`. **Próxima: Samoa (`sam-1`)**, com pesquisa a fundo e escopo
+   antes.
+10. Depois, na ordem do ranking (tabela acima): `asa-1`, `tga-1`; Tuvalu e Kiribati só no fim.
 
 ### Decisões do Guilherme (23/11)
 
@@ -160,6 +164,25 @@ Depois da fase 1 inteira: fase 2 (copas nacionais, `<pais>-copa`) na mesma ordem
 - Fontes: RSSSF em `tablesv/` (vanuatuchamp; vanuatuNN até 2009, vanuatuAAAA de 2011 a 2026; não existem vanuatu94-97, 99,
   01, 10, 2008-2010); ogol "National Super League do Vanuatu" (2638: jogos em 2013, 2014 só grupos, 2018, 2020-2023) e
   "Liga Vanuatu" de Port Vila (1748: jogos de 2010/11 a 2022/23); site da federação (vff.vu) só pelo Wayback.
+
+### Ilhas Cook: escopo (aprovado pelo Guilherme em 02/12/2026, depois de pesquisa a fundo)
+
+- `cok-1` = a Round Cup, a liga de clubes de Rarotonga (a ilha principal): a única liga masculina que a federação (CIFA)
+  reconhece e a lista de campeões da RSSSF ("Rarotonga club championship"). As outras ilhas têm ligas próprias e ficam de
+  fora, como o campeonato de distritos e ilhas de 2018 (seleções), a 2ª divisão, a liga feminina e a pré-temporada; a copa
+  (Knock-Out) fica para a fase 2.
+- 1950 a 2026; 1950-1991 com `oficial` = "não" (a CIFA e a Wikipédia só reconhecem os títulos de 1992 em diante). Jogos
+  completos de 2009 a 2026; 1998/99 a 2008 com parte dos jogos ("jogos incompletos"); 1984 com tabela e mata-mata; o resto
+  só o campeão. 2026 entra (terminada: Nikao).
+- Campeões: 1992 Tupapa, 1993 Avatiu e 1997 Tupapa (versão principal da RSSSF, igual à CIFA e à Wikipédia; o ogol inverte
+  1993 e 1997); 1999 Avatiu (RSSSF, artigo da temporada na Wikipédia e ogol; a lista da CIFA e a da Wikipédia dão Tupapa,
+  com o pareamento incerto na página da CIFA: vai no relatório).
+- Clubes: "Puaikura" = Arorangi (renomeado em 2013); "Nikao Sokattak" (Sokattack); "Tupapa Maraerenga"; "Matavera" =
+  Matavera-Ngatangiia (2019); Avatiu, Takuvaine, Titikaveka; "PTC Coconuts" separado; times B de 2000 ("Avatiu B" etc.)
+  como clubes à parte, só nesse ano. Pontuação 3-1-0 (1984: a da tabela, 2-1-0).
+- Fontes: RSSSF em `tablesc/` (cookchamp; os arquivos de 1999 a 2006 têm o nome do ano seguinte: cook00 = 1999/00, cook01 =
+  2000 ... cook06 = 2005, cook06a = 2006; cook09 = 2009, de 2010 em diante cookAAAA); ogol "Liga Ilhas Cook" (1691; jogos de 2009 a 2026,
+  sem 2016 e 2023); CIFA (lista de campeões 1992-2023).
 
 ### Como a NZ foi feita (modelo para as próximas)
 
@@ -255,6 +278,13 @@ módulos de cada competição está em `coleta/comum-sulamerica/COMECE-AQUI.md`,
     trecho em `edicoes.py`;
   - "Final Table (Jul 18):" (data ao lado) era tomada por tabela do meio da fase: `CONSERTA_TEXTO`;
   - decisão jogada no ano seguinte ao da edição: data pela `CORRIGE` (o leitor não troca o ano de uma data corrigida).
+- **Ilhas Cook (02/12):**
+  - a página de 2009 é `cook09.html` (não `cook2009`); de 1999 a 2006 o nome do arquivo é o do ano seguinte;
+  - o trecho de 2009 em diante vai de "Round Cup AAAA" (2015: com o patrocínio no meio) até "Knock-Out Tournament";
+  - "[3-0 awarded]" (placar antes da palavra) não era lido como vitória dada: `ler.ler` pega;
+  - coluna `oficial` = "não" em `edicoes.csv` para 1950-1991 (o carregador lê pelo nome);
+  - tabelas do meio da temporada nas edições antigas (2002, 2006, 2008) ficam fora (`TABELAS_FORA`) para não darem vice;
+  - o ogol às vezes devolve outra página (limite de ritmo): rode `baixar_ogol.py <temporada>` de novo.
 - `_junta` (importadores do Taiti, da Nova Caledônia e de Fiji) agora copia a tabela antes de juntar os pedaços (antes
   alterava a original).
 - **Nova Caledônia (24/11):**
