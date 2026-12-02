@@ -1426,3 +1426,30 @@ O Guilherme pausou o agente 4. Tudo que é meu está no GitHub (último commit e
 - **Teste de carga:** OK nas 3 copas.
 - **Pedido ao agente 1:** recarregar `chi-copa`, `col-copa` e `arg-copa` (junto com a recarga já pedida).
 - Commit: o deste recado (`Copas: datas, estádios e mando pela ESPN (D5b); ranking da fase 3`).
+
+## Recado de fim de coleta — arg-2 — 02/12/2026
+
+1. **O que foi feito:** 2ª divisão argentina (`arg-2`), de 1899 a 2025, com o nome de cada época (Segunda División,
+   Intermedia, Primera División B, Primera B, Nacional B, Primera B Nacional, Primera Nacional). 142 edições, uma por título
+   da lista da RSSSF (ligas rivais em 1912-1914, 1919-1926 e 1934; dois campeonatos em 1976; duas zonas em 2014; 1948 e
+   2019/20 sem campeão). 38.579 jogos, 208 clubes (28 de reservas ou "time B", como clube à parte), 23.882 gols com autor,
+   41.159 cartões. Fontes: RSSSF (páginas `arg2-*` e a seção da 2ª divisão das páginas anuais de 2010/11 em diante), ESPN
+   `arg.2` (8.067 jogos com hora, estádio, público, gols com minuto e cartões, de 2008 em diante), Wikipédia em inglês
+   (campeão e vice).
+2. **Commit:** o deste recado (`Coleta 2ª divisão argentina (arg-2): 142 edições, 38.579 jogos`).
+3. **Teste de carga:** OK (67 clubes novos no banco). Nomes conferidos com todos os pacotes; "Boulogne" virou
+   "Boulogne (Argentina)" (havia o da França).
+4. **Pedidos ao banco/painel (agente 1):** carregar `arg-2` (é a primeira 2ª divisão da América do Sul; `tipo` liga,
+   `nivel` 2). Clubes de reservas: "<clube> (reservas)".
+5. **Decisões:** escopo aprovado pelo Guilherme em 25/11 (a 2ª divisão de cada época, reservas como clube à parte).
+   **Espera o Guilherme:** 1970 — a RSSSF dá o título ao Deportivo Morón (1º da fase regular); a Wikipédia em inglês, ao
+   Ferro Carril Oeste (ganhou o grupo final e subiu). Ficou o da RSSSF. Também anotado: 1906, a RSSSF dá o título aos
+   reservas do Estudiantes e a Wikipédia ao Estudiantes.
+6. **O que não deu (limite de fonte):** 28 edições sem jogos (25 só com o campeão: 1899-1902, 1906-1916, Asociación de
+   1921-1926, Amateurs de 1919; 3 só com a tabela: Amateurs de 1920 a 1922); antes de 1927 os jogos são parciais. 65
+   edições com divergência entre jogos e tabela publicada que fica explicada (quase toda de 1 gol ou de um jogo que falta na
+   página); sem 3ª fonte antes de 2008 (a ESPN de 2007 só tem jogos agendados). Fonte que resolveria: jornais da época.
+7. **Onde a revisão deve olhar primeiro:** a identidade dos clubes antigos sem cidade ("Nacional", "Liniers" e
+   "Rivadavia" da Asociación Amateurs; "Lomas", "Florida", "Bella Vista", "Albion" de 1925-1934), os Gimnasia e San Martín
+   das páginas anuais (decididos pela sede da tabela), e as fases por faixa de linhas (`Edicao.zonas`).
+8. **Próxima competição:** `col-2` (2ª divisão da Colômbia), pelo ranking FIFA; escopo antes.

@@ -26,9 +26,9 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1"]
+LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2"]
 PAIS = {"arg-1": "arg", "uru-1": "uru", "chi-1": "chi", "col-1": "col", "par-1": "par", "per-1": "per", "ecu-1": "ecu", "bol-1": "bol",
-        "ven-1": "ven"}
+        "ven-1": "ven", "arg-2": "arg2"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -140,6 +140,17 @@ PENDENCIAS: dict[str, list[str]] = {
         "Carabobo x Aragua (Apertura 2011); a tabela final dá o resultado de cada um (explicado no relatório).",
         "Vice de 1966 e 1975: RSSSF e Wikipédia em inglês divergem; ficou o da RSSSF.",
         "Artilheiros de 1974 e depois de 2007/08 só pela Wikipédia em inglês (a lista da RSSSF não tem).",
+    ],
+    "arg-2": [
+        "Coletada em 25/11 e 02/12/2026 (fase 3 do plano único, 1ª 2ª divisão pelo ranking FIFA). Ainda não está no banco.",
+        "Decisão a confirmar com o Guilherme: 1970 (a RSSSF dá o título ao Deportivo Morón, 1º da fase regular; a Wikipédia "
+        "em inglês, ao Ferro Carril Oeste, que ganhou o grupo final e subiu). Ficou o da RSSSF.",
+        "1906: a RSSSF dá o título aos reservas do Estudiantes (Buenos Aires); a Wikipédia, ao Estudiantes. Ficou o da RSSSF.",
+        "28 edições sem jogos: 25 só com o campeão (sem página da RSSSF: 1899-1902, 1906-1916, Asociación de 1921-1926 e "
+        "Amateurs de 1919) e 3 só com a tabela (Amateurs de 1920 a 1922). Pré-1927 com jogos só parciais (tabelas e finais). "
+        "Fonte que resolveria: jornais da época.",
+        "Divergências que ficam: quase todas de 1 gol ou de um jogo que falta na página (explicadas edição a edição no "
+        "relatório); sem 3ª fonte antes de 2008 (a ESPN de 2007 só tem os jogos agendados).",
     ],
 }
 

@@ -107,9 +107,9 @@ ranking abaixo, uma competição por vez, com proposta de escopo e ok do Guilher
 
 | # | País (posição FIFA) | Fase 1: 1ª divisão | Fase 2: copa | Fase 3: 2ª divisão |
 |---|---|---|---|---|
-| 1 | Argentina (2º) | pronta `arg-1` | pronta `arg-copa` | **próxima** `arg-2` (escopo decidido 25/11, abaixo) |
+| 1 | Argentina (2º) | pronta `arg-1` | pronta `arg-copa` | pronta `arg-2` (02/12, espera o ok do commit) |
 | 2 | Brasil (7º) | agente 2 | agente 2 | agente 2 |
-| 3 | Colômbia (10º) | pronta `col-1` | pronta `col-copa` | falta |
+| 3 | Colômbia (10º) | pronta `col-1` | pronta `col-copa` | **próxima** `col-2` (escopo antes) |
 | 4 | Uruguai (20º) | pronta `uru-1` | pronta `uru-copa` | falta |
 | 5 | Equador (24º) | pronta `ecu-1` | pronta `ecu-copa` | falta |
 | 6 | Paraguai (31º) | pronta `par-1` | pronta `par-copa` | falta |
@@ -217,6 +217,20 @@ abaixo são o histórico; o que está em aberto é esta lista.
       campeão ou tabela, quando não houver jogos. Times reservas campeões entram como clube à parte ("River Plate
       (reservas)"), sem somar títulos ao principal. A AFA conta a Primera Nacional desde 1986/87; a Primera B antiga
       seguiu como Primera B Metropolitana (hoje 3ª divisão): anotar na observação da competição.
+    - **PRONTA (02/12/2026), espera o ok do commit.** Código em `coleta/arg-2/` (edicoes, ler_rsssf, clubes_arg2,
+      explicacoes, conferir, importar, outras_fontes, campeoes_wiki, ver); páginas em `data/coleta/arg-2/rsssf/`; ESPN
+      `arg.2` 2007-2025 em `data/coleta/arg-2/espn/`; listas da Wikipédia em `data/coleta/arg-2/wikipedia/`. Rodar
+      `python coleta/arg-2/importar.py` (pacote e `docs/coleta/arg-2.md`) e `conferir.py [-v temporada]`.
+      Números: 142 edições (28 sem jogos: 25 só campeão, 3 só tabela), 38.579 jogos, 208 clubes (28 de reservas ou time B;
+      67 novos no banco), 23.882 gols com autor, 41.159 cartões (ESPN), 8.067 jogos com a ESPN. Conferência: 41 edições
+      fecham, 65 com divergência explicada (quase toda de 1 gol ou de um jogo que falta na página), 8 com jogos e sem
+      tabela. Campeão: 2 divergências com a Wikipédia em inglês (1906 reservas x time principal; 1970 Morón x Ferro,
+      decisão pedida ao Guilherme); 2014: a Wikipédia não dá campeão (os 10 primeiros subiram). Teste de carga OK.
+      Mecanismos próprios: `Edicao.zonas` (fase e grupo por faixa de linhas, para zonas sem título reconhecível e grupos de
+      desempate com rodadas), `Edicao.reservas_exceto` (1934 Liga), `Edicao.retirados` (1931: jogos anulados), reservas
+      pela marca "[R]" da tabela, tabelas de uma linha só juntadas (1934 Liga), tabelas "não oficiais"/de média descartadas.
+      Cuidados: `clubes_arg2.py` tira as pastas do arg-1 e da arg-copa do `sys.path` depois do import (os nomes de módulo
+      coincidem); patch com regex sempre pela ferramenta Write ou Edit (o heredoc do Bash vira `\b` em backspace).
     - Fontes achadas: RSSSF `arg2champ.html` (campeões), `arg2hist.html` (tabelas finais 1935-2006/07), uma página por
       temporada `arg2-YY.html` com jogos de 1927 a 2010 (antes de 1927 só tabelas); ESPN `arg.2` de 2007 a 2025; ogol e
       Wikipédia em espanhol para datas e conferência. Páginas de teste em `data/coleta/arg-2/rsssf/`.
