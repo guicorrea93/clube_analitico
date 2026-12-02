@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 6488 (6398 com placar); **gols:** 13984; **gols com autor:** 440 (3%); **cartões:** 0.
 - **Clubes:** 93; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 48 edições; **tabelas publicadas guardadas para conferência:** 710 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** sim; **último commit do pacote:** ad9ddacc.
 - **Observação da competição:** 1ª divisão angolana: o Girabola de 1979 a 2025/26, como a federação o numera (2025/26 é o XLVIII Girabola); sem o Campeonato Provincial da era colonial (1941 a 1974). 2019/20 abandonado (Covid-19), sem campeão. Pontos 2-1-0 (vitória, empate, derrota) até 1994 e 3-1-0 desde 1995.
 
 ## 2. Edições, fontes e regras
@@ -35,7 +35,7 @@ Pontos: como as tabelas da RSSSF contam (Edicao.pontos).
 
 **Edições:** 48, de 1979 a 2025/26: o Girabola, como a federação o numera (2025/26 é o "XLVIII Girabola") e os clubes contam os títulos. Ano civil até 2018; duas metades de 2018/19 em diante. 2019/20 foi abandonado pela pandemia de Covid-19 e entra sem campeão. Pesquisa de 25/11/2026, aprovada pelo Guilherme.
 
-**Fontes:** RSSSF (lista de campeões `angochamp.html`; páginas por ano: a tabela de 1981 a 1997, os jogos em 1979, 1980 e de 1998 em diante); ogol (jogos de 1999 em diante: conferência, rodada e data). A Wikipédia ficou para depois (a API recusou o download em 25/11/2026). A ESPN não tem a liga.
+**Fontes:** RSSSF (lista de campeões `angochamp.html`; páginas por ano: a tabela de 1981 a 1997, os jogos em 1979, 1980 e de 1998 em diante); ogol (jogos de 1999 em diante: conferência, rodada e data); Wikipédia em inglês (tabela de 43 temporadas, baixada em 02/12/2026). A ESPN não tem a liga.
 
 **Clubes:** o nome pelo qual o clube é conhecido no Brasil (1º de Agosto, Petro de Luanda, Benfica de Luanda...). Mesmo clube com outro nome na mesma cidade é um só (ASA de Luanda = Atlético Sport Aviação; Atlético do Namibe = Desportivo Sonangol do Namibe). Regras em `coleta/ang-1/clubes_ang.py`.
 
@@ -284,10 +284,9 @@ ano_inicio da temporada.
 ## 9. Pendências e próximos passos
 
 - 1981 a 1997: só a tabela final (a RSSSF não tem os jogos); 1998: parte dos jogos. O ogol só tem jogos de 1999 em diante. Fonte que resolveria: o Jornal de Angola ou o arquivo da FAF.
-- 1980, 2000 e 2007: um placar diferente da tabela em dois clubes, sem terceira fonte (o provável jogo está no relatório).
+- 1980 e 2000: um placar diferente da tabela em dois clubes; a Wikipédia não fecha com nenhum dos dois (o provável jogo está no relatório).
 - 2009: o desempate do rebaixamento com a 2ª divisão ficou fora da edição; os rebaixados (1º de Maio e Académica do Lobito) foram marcados à mão.
 - Autores dos gols só em poucos anos (2001, 2005 e alguns jogos de outros); artilheiros e cartões, nenhum. Fonte que resolveria: o ogol jogo a jogo (1999 em diante).
-- Wikipédia (terceira fonte) não baixada: a API recusou por excesso de pedidos em 25/11/2026. Rodar `coleta/ang-1/baixar_wikipedia.py` de novo e reimportar.
 - Identidade a conferir: Atlético do Namibe = Desportivo Sonangol do Namibe = Atlético Petróleos do Namibe; Santa Rita do Namibe = GD Welwitschia; "Progresso" sozinho como o do Sambizanga; Bravos do Maqui = Onze Bravos.
 
 ## 10. Arquivos e comandos

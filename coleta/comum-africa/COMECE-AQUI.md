@@ -82,8 +82,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 5 | 5 |  | Tanzânia (TAN) | `tan-1` | pronto |
 | 6 | 6 |  | Tunísia (TUN) | `tun-1` | pronto |
 | 7 | 7 |  | Angola (ANG) | `ang-1` | pronto |
-| 8 | 8 |  | RD Congo (COD) | `cod-1` | **próximo** |
-| 9 | 9 |  | Sudão (SDN) | `sdn-1` |  |
+| 8 | 8 |  | RD Congo (COD) | `cod-1` | pronto |
+| 9 | 9 |  | Sudão (SDN) | `sdn-1` | **próximo** |
 | 10 | 10 |  | Mali (MLI) | `mli-1` |  |
 | 11 | 11 |  | Costa do Marfim (CIV) | `civ-1` |  |
 | 12 | 12 |  | Nigéria (NGA) | `nga-1` | pronto |
@@ -141,7 +141,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `gha-1` Ganês | 65 (1958–2025/26) | 6.069 | 137 | cd02564c (no GitHub) | sim |
 | `cmr-1` Camaronês | 66 (1961–2026) | 6.804 | 85 | e7f2bfa8 (no GitHub) | sim |
 | `tan-1` Tanzaniano | 62 (1965–2025/26) | 5.929 | 82 | a22036fc (no GitHub) | sim |
-| `ang-1` Angolano | 48 (1979–2025/26) | 6.488 | 93 | "Coleta Angola (ang-1)..." (25/11; teste de carga OK) | não |
+| `ang-1` Angolano | 48 (1979–2025/26) | 6.488 | 93 | ad9ddacc (no GitHub) | sim |
+| `cod-1` Campeonato da RD Congo | 63 (1964–2025/26) | 4.451 | 126 | "Coleta RD Congo (cod-1)..." (02/12; teste OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -159,10 +160,11 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
    na lista LIBERADAS do painel (`gerar_dashboard_v2.py`).
 7. `cmr-1`: commit e7f2bfa8, no GitHub, no banco e no painel (25/11). As oito ligas estão na LIBERADAS.
 8. `tan-1`: commit a22036fc, no GitHub e no banco (25/11).
-9. `ang-1`: pacote pronto (25/11; teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push
-   com o ok do Guilherme.
-10. Próxima liga: `cod-1` (RD Congo, o primeiro país da lista acima que falta). Antes, mandar ao Guilherme o escopo.
-11. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
+9. `ang-1`: commit ad9ddacc, no GitHub e no banco (25/11); a Wikipédia entrou em 02/12 (vai com o commit do cod-1).
+10. `cod-1`: pacote pronto (02/12; teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push
+    com o ok do Guilherme.
+11. Próxima liga: `sdn-1` (Sudão, o primeiro país da lista acima que falta). Antes, mandar ao Guilherme o escopo.
+12. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
 
@@ -317,6 +319,20 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
   `gha04` e "2005" é a `gha05` ("Ghana 2005/06").
 - ogol: competição `liga-ganesa`, mesmo rótulo de temporada que a RSSSF, jogos só de 2008/09 a 2010/11 e de 2015 em diante.
 
+**RD Congo (`cod-1`):**
+- **Escopo (pesquisa de 02/12; o Guilherme aprovou em 02/12):** o campeonato nacional de 1964 a 2025/26 (63 edições),
+  como a lista da RSSSF: a Coupe du Congo/Zaïre entre os campeões regionais (1964 a 1989 e 1992 a 1997) e a liga nacional
+  LINAFOOT (1990, 1991, 1998 em diante). A RSSSF, o ogol e os clubes contam juntos (o Mazembe soma 1966 e 1967). 1969 e
+  1970 (não terminados) e 2022/23 (abandonado) sem campeão. Fora: ligas coloniais, ARSC (1958), a copa atual, as ligas
+  regionais e provinciais e as divisões de baixo.
+- RSSSF: lista em `tablesz/zairechamp.html` (campeão e, nos anos da copa, vice e final; desde 2006 o ano é o do fim, menos
+  2010 a 2013); páginas `zaire64` ... `zaire74`, `zaire84`, `zaire88`, `zaire90`, `zaire94`, `zaire97` ... `zaire2026`. As
+  páginas trazem também ligas regionais, a copa e as divisões de baixo: cada edição marca o trecho (`edicoes._TRECHO`).
+- Pontos: 2-1-0 até 1994, 3-1-0 desde 1995.
+- ogol: competição `campeonato-da-rep-dem-congo` (os nomes de liga do ogol não acham: "liga-congolesa" redireciona); jogos
+  só em 1964 (a final) e de 2017/18 em diante (sem 2024/25); ligado por id (`edicoes._OGOL`).
+- Wikipédia: "AAAA–AA Linafoot", tabela de 14 temporadas (2011 em diante).
+
 **Angola (`ang-1`):**
 - **Escopo (pesquisa de 25/11; o Guilherme aprovou em 25/11):** o Girabola de 1979 a 2025/26 (48 edições), como a
   federação o numera (2025/26 = "XLVIII Girabola") e os clubes contam os títulos. 2019/20 abandonado (Covid-19), sem
@@ -325,8 +341,8 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
   `ango79` ... `ango99`, `ango00` ... `ango09`, `ango2010` ... `ango2026`. Tabela só de 1981 a 1997.
 - Pontos: 2-1-0 até 1994, 3-1-0 desde 1995 ("introduction of 3-1-0 point system in 1995").
 - ogol: competição `liga-angolana`, mesmo rótulo; jogos só de 1999 em diante.
-- Wikipédia: não baixada (a API recusou por excesso de pedidos em 25/11/2026, com outro agente baixando ao mesmo tempo);
-  pendência: rodar `coleta/ang-1/baixar_wikipedia.py` e reimportar.
+- Wikipédia: "AAAA Girabola" / "AAAA–AA Girabola", tabela de 43 temporadas (baixada em 02/12/2026; em 25/11 a API
+  recusou por excesso de pedidos, com outro agente baixando ao mesmo tempo: se der 429, tentar mais tarde).
 
 **Tanzânia (`tan-1`):**
 - **Escopo (pesquisa de 25/11; o Guilherme aprovou em 25/11):** a liga do continente (Tanganica), hoje Ligi Kuu Tanzania
@@ -501,6 +517,19 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
   tinha todos os clubes; `TABELAS_CLASS` com a final.
 - **O mesmo jogo duas vezes**, uma delas colada na continuação de uma nota (1999): `CORRIGE` descarta.
 - Nomes repetidos em outros países: "ASA" já é o de Arapiraca (vira "ASA de Luanda"); os Benficas levam a cidade.
+
+**RSSSF (RD Congo):**
+- **Ida e volta na mesma linha** ("Union St-Gilloise 2-4 5-0 Union Sud-Kasai"): o leitor juntava a volta ao nome do
+  visitante; `_ida_e_volta()` separa em dois jogos (a volta com o mando trocado). Também tira a data do começo da linha
+  ("23-Feb-68 Englebert 5-1 Sporting") e as linhas com adversário sem nome ("champion of (Butembo)").
+- **A página de cada ano mistura competições** (ligas regionais e provinciais, copa, Ligue 2): trecho por edição.
+- **Fase final com outro nome a cada ano** ("Final Stage", "Second Group Phase", "Playoff Stage", "Super 8"): o
+  `importar` usa a última tabela da fase final para abrir a classificação quando não há tabela com todos os clubes.
+- **Tabelas que não valem** (2019/20: "clearly incorrect"; 2020/21: antes da decisão do CAS e a "erroneous" da LINAFOOT):
+  trecho mais curto ou `TABELAS_FORA`.
+- "awarded 0-3 against both" (derrota para os dois) era lido como vitória de um deles: `CORRIGE` com "awd" sem placar.
+- A lista de campeões tem vice com espaço simples depois da cidade ("(Lubumbashi) 0-1 2-0 Banque..."): `campeoes()`
+  separa.
 
 **ogol (Camarões):** em 2010/11 o Union e o Caïman Douala têm o mesmo nome e o mesmo id (2482): os jogos dos dois ficam de
 fora. Nomes como "Lausanne SA De Yaoundé", "FC Renaissance", "Eagle Royale Casamba".

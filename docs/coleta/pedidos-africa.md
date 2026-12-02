@@ -466,3 +466,49 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 7. **Onde a revisão deve olhar primeiro:** a identidade dos clubes do item 5 (Atlético do Namibe, Santa Rita do Namibe,
    "Progresso" sozinho como o do Sambizanga); 1980, 2000 e 2007 (um placar diferente da tabela em dois clubes).
 8. **Próxima competição:** `cod-1` (RD Congo), depois da decisão do Guilherme sobre o escopo.
+
+## Recado de fim de coleta — cod-1 — 02/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `cod-1` (Campeonato da RD Congo, ex-Zaire), 63 edições de 1964 a 2025/26; 4.451 jogos (todos da
+   RSSSF; 400 decididos fora de campo, 17 W.O., 25 abandonados, 123 não jogados ou anulados); 9.978 gols, 640 com autor;
+   0 cartões; 126 clubes, todos novos. Fontes: RSSSF (lista de campeões, com o vice e a final nos anos da copa, e página
+   de cada ano), ogol (1964 e 2017/18 em diante: conferência, rodada e data), Wikipédia em inglês (tabela de 14
+   temporadas). A ESPN não tem a liga.
+   Junto vai a Wikipédia de Angola (`ang-1`, 43 temporadas, baixada em 02/12): resolveu a divergência de 2007 (erro de
+   digitação da tabela da RSSSF); recarregar o `ang-1`.
+2. **Commit:** o deste recado (`Coleta RD Congo (cod-1): 63 edições, 4.451 jogos`).
+3. **Teste de carga:** `cod-1: 63 edições, 4451 jogos, 126 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `cod-1` (e recarregar o `ang-1`); país novo **COD (RD Congo, CAF)**, criado pelo `competicao.json`
+     (conferir a bandeira);
+   - **dois formatos na mesma competição**: a Coupe du Congo/Zaïre entre os campeões regionais (1964 a 1989 e 1992 a
+     1997: mata-mata ou mini-grupo) e a LINAFOOT (1990, 1991 e 1998 em diante: grupos e fase final, ou liga);
+   - **temporadas**: ano civil até 2005 (com 1967/68 e 1972/73), duas metades de 2005/06 a 2008/09, ano civil de 2010 a
+     2013 e duas metades de 2013/14 em diante;
+   - **pontos**: 2-1-0 (vitória, empate, derrota) até 1994; 3-1-0 desde 1995;
+   - **21 edições "sem jogos"** (19 só com campeão e vice; 1965 e 1990 só com a classificação) e **2 com "jogos
+     incompletos"** (1999 e 2001);
+   - **3 sem campeão**: 1969 e 1970 (não terminados) e 2022/23 (abandonado).
+5. **Decisões tomadas:**
+   - escopo: o campeonato nacional de 1964 a 2025/26, como a lista da RSSSF, nos dois formatos (o Guilherme aprovou em
+     02/12); fora as ligas coloniais, o torneio da ARSC (1958), a copa atual, as ligas regionais e as divisões de baixo;
+   - nomes: TP Mazembe = TP Englebert; DC Motema Pembe = CS Imana (o Imana de Matadi, 2004 a 2006, é outro); AS Dragons
+     = AS Bilima; US Tshinkunku = Union Saint-Gilloise; Tshipepele = FC Renaissance de Kananga; FC Tshisekedi Kasalu =
+     FC Tshikas; o AS V. Club de Mbuji-Mayi separado do de Kinshasa; o FC e o OC Renaissance du Congo separados;
+   - leitura: ida e volta escritas numa linha só viram dois jogos; o trecho do campeonato nacional é marcado em cada
+     página (as páginas trazem ligas regionais e a copa); a última tabela da fase final abre a classificação;
+   - 2019/20 abandonado pela Covid-19, com a tabela de 16/03 como final (TP Mazembe declarado campeão); 2020/21: vale a
+     decisão do CAS que devolveu ao AS Vita Club três jogos (a classificação é a tabela depois dela); 2013: o TC Elima
+     perdeu os 13 jogos no tribunal (um deles derrota para os dois).
+   - Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:**
+   - os jogos de quase toda a era da copa (21 edições só com campeão e vice ou com a classificação) e parte dos da
+     LINAFOOT de 1998 a 2010. Fonte que resolveria: jornais de Kinshasa ou o arquivo da FECOFA/LINAFOOT;
+   - rebaixados em muitos anos (a LINAFOOT mudou de formato quase todo ano);
+   - autores dos gols na maior parte dos jogos, artilheiros e cartões.
+7. **Onde a revisão deve olhar primeiro:** a identidade dos clubes do item 5 (sobretudo as linhagens dos anos 1960 e
+   1970); 2013 (as linhas do OC Muungano e do DC Virunga contra o TC Elima); 2015/16 e 2017/18 (placares e jogos que
+   faltam); a classificação dos anos de grupos e fase final.
+8. **Próxima competição:** `sdn-1` (Sudão), depois da decisão do Guilherme sobre o escopo.

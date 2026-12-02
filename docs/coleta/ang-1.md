@@ -6,7 +6,7 @@ Gerado por `python coleta/ang-1/importar.py`. Pacote em `data/coleta/ang-1/pacot
 
 **Fora do pacote:** o Campeonato Provincial da era colonial (1941 a 1974; 1975 abandonado), que a federação não conta; a Taça e a Supertaça; as divisões de baixo.
 
-**Fontes:** RSSSF (lista de campeões `angochamp.html`; páginas por ano: a tabela de 1981 a 1997, os jogos em 1979, 1980 e de 1998 em diante); ogol (jogos de 1999 em diante: conferência, rodada e data). A Wikipédia ficou para depois (a API recusou o download em 25/11/2026). A ESPN não tem a liga.
+**Fontes:** RSSSF (lista de campeões `angochamp.html`; páginas por ano: a tabela de 1981 a 1997, os jogos em 1979, 1980 e de 1998 em diante); ogol (jogos de 1999 em diante: conferência, rodada e data); Wikipédia em inglês (tabela de 43 temporadas, baixada em 02/12/2026). A ESPN não tem a liga.
 
 **Clubes:** o nome pelo qual o clube é conhecido no Brasil (1º de Agosto, Petro de Luanda, Benfica de Luanda...). Mesmo clube com outro nome na mesma cidade é um só (ASA de Luanda = Atlético Sport Aviação; Atlético do Namibe = Desportivo Sonangol do Namibe). Regras em `coleta/ang-1/clubes_ang.py`.
 
@@ -71,8 +71,8 @@ Gerado por `python coleta/ang-1/importar.py`. Pacote em `data/coleta/ang-1/pacot
 
 ### 1980
 
-- tabela publicada x jogos — ango80:51: Nacional de Benguela tabela [26, 15, 7, 4, 49, 24] jogos [26, 16, 6, 4, 49, 23] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
-- tabela publicada x jogos — ango80:51: Desportivo da Chela tabela [26, 7, 9, 10, 35, 48] jogos [26, 7, 8, 11, 34, 48] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — ango80:51: Nacional de Benguela tabela [26, 15, 7, 4, 49, 24] jogos [26, 16, 6, 4, 49, 23] — a Wikipédia traz [26, 16, 7, 3, 51, 24]
+- tabela publicada x jogos — ango80:51: Desportivo da Chela tabela [26, 7, 9, 10, 35, 48] jogos [26, 7, 8, 11, 34, 48] — a Wikipédia traz [26, 6, 10, 10, 35, 49]
 - provável jogo da diferença: Nacional de Benguela 2-1 Desportivo da Chela (None, ango80:82); com 2-2 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
 
 ### 1981
@@ -199,8 +199,8 @@ Gerado por `python coleta/ang-1/importar.py`. Pacote em `data/coleta/ang-1/pacot
 ### 2000
 
 - ogol: 169 jogos casados (edição 142695 do ogol, 169 jogos)
-- tabela publicada x jogos — ango00:14: Sagrada Esperança tabela [26, 9, 6, 11, 21, 30] jogos [26, 9, 7, 10, 21, 30] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
-- tabela publicada x jogos — ango00:14: Sporting do Bié tabela [26, 5, 3, 18, 20, 50] jogos [26, 5, 4, 17, 20, 50] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — ango00:14: Sagrada Esperança tabela [26, 9, 6, 11, 21, 30] jogos [26, 9, 7, 10, 21, 30] — a Wikipédia traz [25, 9, 6, 10, 21, 30]
+- tabela publicada x jogos — ango00:14: Sporting do Bié tabela [26, 5, 3, 18, 20, 50] jogos [26, 5, 4, 17, 20, 50] — a Wikipédia traz [25, 5, 3, 17, 20, 50]
 - decidido fora de campo — Sporting do Bié Sagrada Esperança (2000-05-28): awarded 0-0 loss against both
 - decidido fora de campo — Petro do Huambo ARA da Gabela (2000-08-27): Sep 13; awarded 3-0, ARA dns
 
@@ -269,10 +269,8 @@ Gerado por `python coleta/ang-1/importar.py`. Pacote em `data/coleta/ang-1/pacot
 ### 2007
 
 - ogol: 182 jogos casados (edição 1441 do ogol, 182 jogos)
-- tabela publicada x jogos — ango07:35: Sagrada Esperança tabela [26, 10, 10, 6, 37, 27] jogos [26, 10, 10, 6, 36, 26] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
-- tabela publicada x jogos — ango07:35: Desportivo da Huíla tabela [26, 10, 8, 8, 26, 25] jogos [26, 10, 8, 8, 25, 24] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
-- provável jogo da diferença: Sagrada Esperança 1-3 Desportivo da Huíla (2007-05-13, ango07:173); com 2-4 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
-- provável jogo da diferença: Desportivo da Huíla 1-1 Sagrada Esperança (2007-09-30, ango07:327); com 2-2 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
+- tabela publicada x jogos — ango07:35: Sagrada Esperança tabela [26, 10, 10, 6, 37, 27] jogos [26, 10, 10, 6, 36, 26] — a tabela da Wikipédia fecha com os jogos: erro de digitação da tabela da RSSSF (a classificação usa os números dos jogos)
+- tabela publicada x jogos — ango07:35: Desportivo da Huíla tabela [26, 10, 8, 8, 26, 25] jogos [26, 10, 8, 8, 25, 24] — a tabela da Wikipédia fecha com os jogos: erro de digitação da tabela da RSSSF (a classificação usa os números dos jogos)
 - data diferente no ogol — Santos de Luanda x Petro de Luanda: RSSSF 2007-03-14, ogol 2007-03-18; fica a da RSSSF
 - data diferente no ogol — Desportivo da Huíla x Interclube: RSSSF 2007-03-14, ogol 2007-03-18; fica a da RSSSF
 - não jogado — ASA de Luanda 1º de Agosto (2007-07-14): not played due to light Jul 15]                                       failure; award of 0-3

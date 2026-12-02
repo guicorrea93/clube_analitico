@@ -26,9 +26,9 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
-                       "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang"}
+                       "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -163,16 +163,26 @@ PENDENCIAS: dict[str, list[str]] = {
     "ang-1": [
         "1981 a 1997: só a tabela final (a RSSSF não tem os jogos); 1998: parte dos jogos. O ogol só tem jogos de 1999 em "
         "diante. Fonte que resolveria: o Jornal de Angola ou o arquivo da FAF.",
-        "1980, 2000 e 2007: um placar diferente da tabela em dois clubes, sem terceira fonte (o provável jogo está no "
-        "relatório).",
+        "1980 e 2000: um placar diferente da tabela em dois clubes; a Wikipédia não fecha com nenhum dos dois (o provável "
+        "jogo está no relatório).",
         "2009: o desempate do rebaixamento com a 2ª divisão ficou fora da edição; os rebaixados (1º de Maio e Académica "
         "do Lobito) foram marcados à mão.",
         "Autores dos gols só em poucos anos (2001, 2005 e alguns jogos de outros); artilheiros e cartões, nenhum. Fonte que "
         "resolveria: o ogol jogo a jogo (1999 em diante).",
-        "Wikipédia (terceira fonte) não baixada: a API recusou por excesso de pedidos em 25/11/2026. Rodar "
-        "`coleta/ang-1/baixar_wikipedia.py` de novo e reimportar.",
         "Identidade a conferir: Atlético do Namibe = Desportivo Sonangol do Namibe = Atlético Petróleos do Namibe; Santa "
         "Rita do Namibe = GD Welwitschia; \"Progresso\" sozinho como o do Sambizanga; Bravos do Maqui = Onze Bravos.",
+    ],
+    "cod-1": [
+        "1964 a 1997 (a era da copa): só o campeão e o vice em 21 edições (a RSSSF não tem página); nas outras, só os jogos "
+        "da fase nacional que a página traz (a final, o mini-grupo, às vezes as rodadas de qualificação). 1990: tabela sem "
+        "gols. Fonte que resolveria: jornais de Kinshasa (Elima, Salongo) ou o arquivo da FECOFA/LINAFOOT.",
+        "1998 a 2010: a fase nacional da LINAFOOT com parte dos jogos (\"known results\"); 1999 e 2001 marcados como "
+        "jogos incompletos; nos outros anos as linhas que não fecham ficam no relatório.",
+        "Rebaixamento só onde a tabela marca; a LINAFOOT mudou de formato e de número de clubes quase todo ano.",
+        "Autores dos gols em poucos jogos; artilheiros e cartões, nenhum. O ogol só tem jogos de 2017/18 em diante.",
+        "Identidade a conferir: TP Mazembe = TP Englebert; DC Motema Pembe = CS Imana; AS Dragons = AS Bilima; US "
+        "Tshinkunku = Union Saint-Gilloise; Tshipepele = FC Renaissance de Kananga; FC Tshisekedi Kasalu = FC Tshikas; "
+        "o FC e o OC Renaissance du Congo separados.",
     ],
 }
 

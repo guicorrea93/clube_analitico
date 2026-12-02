@@ -4,8 +4,7 @@ Fontes, na ordem em que entram:
 - RSSSF (ler_rsssf.py): a tabela final de 1981 a 1997; jogos, rodadas, datas e autores dos gols em 1979, 1980 e de 1998
   em diante. As tabelas publicadas são a conferência.
 - ogol (1979 em diante): rodada e data que faltam, conferência de placar e o nome de cada clube no ogol.
-- Wikipédia em inglês: a tabela final de cada temporada, terceira fonte, quando há artigo (em 25/11/2026 a API
-  recusou o download por excesso de pedidos: rodar `coleta/ang-1/baixar_wikipedia.py` de novo e reimportar).
+- Wikipédia em inglês: a tabela final de cada temporada, terceira fonte, quando há artigo.
 
 Uso: python coleta/ang-1/importar.py
 """
@@ -535,8 +534,8 @@ def relatorio(eds: list[dict]) -> None:
               "**Fora do pacote:** o Campeonato Provincial da era colonial (1941 a 1974; 1975 abandonado), que a "
               "federação não conta; a Taça e a Supertaça; as divisões de baixo.", "",
               "**Fontes:** RSSSF (lista de campeões `angochamp.html`; páginas por ano: a tabela de 1981 a 1997, os jogos "
-              "em 1979, 1980 e de 1998 em diante); ogol (jogos de 1999 em diante: conferência, rodada e data). A "
-              "Wikipédia ficou para depois (a API recusou o download em 25/11/2026). A ESPN não tem a liga.", "",
+              "em 1979, 1980 e de 1998 em diante); ogol (jogos de 1999 em diante: conferência, rodada e data); "
+              "Wikipédia em inglês (tabela de 43 temporadas, baixada em 02/12/2026). A ESPN não tem a liga.", "",
               "**Clubes:** o nome pelo qual o clube é conhecido no Brasil (1º de Agosto, Petro de Luanda, Benfica de "
               "Luanda...). Mesmo clube com outro nome na mesma cidade é um só (ASA de Luanda = Atlético Sport Aviação; Atlético do "
               "Namibe = Desportivo Sonangol do Namibe). Regras em `coleta/ang-1/clubes_ang.py`.", "",
