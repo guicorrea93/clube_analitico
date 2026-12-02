@@ -372,3 +372,28 @@ Para o agente 1 (banco e painel) e para o agente de revisão.
 7. **Onde a revisão deve olhar primeiro:** 1999/00 (a página avisa que faltam jogos), 2003/04 e 2004/05 (pontos que a página
    diz não fecharem), 2010/11 (dois jogos Tivoli x Benfica faltando); a divisão Hazard United / Portmore United.
 8. **Próxima competição:** Curaçao (`cuw-1`), com o escopo antes.
+
+## Recado de fim de coleta — cuw-1 — 02/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato de Curaçao (`cuw-1`), 96 edições: o campeonato da federação da ilha (C.V.B., hoje
+   F.F.K.) de 1921 a 2025/26, como a lista da RSSSF (`curacaochamp.html`, 92 títulos); os torneios não terminados (1923/24,
+   1939, 1946, 2023/24) sem campeão. 2.906 jogos, 50 clubes, 8.246 gols (974 com autor), sem cartões. Fonte: RSSSF (a ESPN
+   não cobre a liga). Campeão e vice batem com a lista em todas as edições.
+2. **Commit:** o deste recado (`Coleta CONCACAF: Campeonato de Curaçao (cuw-1), 96 edições`).
+3. **Teste de carga:** `cuw-1: 96 edições, 2906 jogos, 50 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/cuw-1/pacote/`;
+   - **país novo: Curaçao (`CUW`)**, em `paises.csv`; **baixar a bandeira** (não há `painel/bandeiras/cw.png`);
+   - 60 edições sem jogos (anos sem página ou só com as tabelas); 1980, 1993, 1994, 1997 e 2000 com jogos incompletos.
+5. **Decisões** (02/12, ok do Guilherme: "sim"): desde 1921; semiprofissional (1974 em diante) é a mesma competição;
+   ficam fora a Kopa Antiano (regional, fase 4), a liga católica K.S.C. e a federação dissidente V.C.V.F. Clubes: homônimos
+   do banco com a cidade (Veendam, Progreso, Stormvogels, Ajax, P.S.V., Arsenal, Independiente, Juliana, Volharding e
+   Deportivo Portugués "de Willemstad"; Santa Cruz de Curaçao); Centro Deportivo Mahuma (anos 1960) e Centro Hubenil Mahuma
+   (2009) separados.
+6. **O que não deu para coletar:** os jogos de boa parte dos anos até 1999 (fonte: Amigoe di Curaçao, no Delpher, ou a
+   F.F.K.); as tabelas que só têm jogos e pontos (1980, 1993, 1994); hora, estádio e cartões.
+7. **Onde a revisão deve olhar primeiro:** 2000 (jogos sem placar), 2003/04 a 2006/07 (jogos só com o resultado na página),
+   1937/38 (liga encurtada; Volharding saiu da federação) e as identidades dos clubes antigos.
+8. **Próxima competição:** Haiti (`hai-1`), com o escopo antes.

@@ -51,7 +51,8 @@ a partir dos pacotes, do código e dos relatórios). Rode depois de toda importa
 | `slv-1` Salvadorenho | 111 (1926–2026 Clausura) | 6.026 | 71 | f343c14f (no GitHub) | sim |
 | `pan-1` Panamenho | 66 (1988–2026 Clausura, com 2 da LINFUNA) | 4.520 | 33 | 83c08786 (no GitHub) | sim |
 | `can-1` Canadense | 15 (CPSL 1983, CSL 1987–1992, CPL 2019–2026) | 922 | 28 | 164164dc (no GitHub) | sim |
-| `jam-1` Jamaicano | 52 (1973/74–2025/26) | 5.460 | 60 | sem commit (espera o ok) | não |
+| `jam-1` Jamaicano | 52 (1973/74–2025/26) | 5.460 | 60 | ce2affd5 (no GitHub) | não |
+| `cuw-1` Curaçao | 96 (1921–2025/26) | 2.906 | 50 | sem commit (espera o ok) | não |
 
 Gols, cartões, conferência e cobertura: `documentacao/README.md` e uma ficha por competição.
 
@@ -76,10 +77,10 @@ A ordem não muda depois, mesmo que o ranking mude.
 | 3 | Canadá (25) | `can-1` | pronto, no banco |
 | 4 | Panamá (45) | `pan-1` | pronto, no banco |
 | 5 | Costa Rica (55) | `crc-1` | pronto, no banco |
-| 6 | Jamaica (67) | `jam-1` | pronto em 02/12 (espera o ok do commit) |
+| 6 | Jamaica (67) | `jam-1` | pronto, no GitHub (falta o agente 1 carregar) |
 | 7 | Honduras (68) | `hon-1` | pronto, no banco |
-| 8 | Curaçao (81) | `cuw-1` | **próxima** (escopo antes) |
-| 9 | Haiti (86) | `hai-1` | |
+| 8 | Curaçao (81) | `cuw-1` | pronto em 02/12 (espera o ok do commit) |
+| 9 | Haiti (86) | `hai-1` | **próxima** (escopo antes) |
 | 10 | Guatemala (97) | `gua-1` | pronto, no banco |
 | 11 | El Salvador (101) | `slv-1` | pronto, no banco |
 | 12 | Trinidad e Tobago (104) | `tri-1` | |
@@ -118,8 +119,9 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    linhas (como o `rsssf_sul.py`, a0222fa9); as sete ligas foram reimportadas e os totais comparados (recado em
    `docs/coleta/pedidos-concacaf.md`).
 3. **Canadá (`can-1`):** no GitHub (164164dc) e no banco.
-4. **Jamaica (`jam-1`):** pronto em 02/12 (teste de carga OK); espera o ok do commit e do push.
-   **Próxima: Curaçao (`cuw-1`)**, com o escopo antes. Depois, pelo ranking: Haiti, Trinidad e Tobago, Suriname...
+4. **Jamaica (`jam-1`):** no GitHub (ce2affd5); falta o agente 1 carregar no banco.
+   **Curaçao (`cuw-1`):** pronto em 02/12 (teste de carga OK); espera o ok do commit e do push.
+   **Próxima: Haiti (`hai-1`)**, com o escopo antes. Depois, pelo ranking: Trinidad e Tobago, Suriname, Nicarágua...
 5. **MLS 2026:** entra na `usa-1` depois da final (18/12/2026).
 6. Ficar de olho em `docs/coleta/pedidos-concacaf.md`: respostas do agente 1 e pedidos da revisão.
 
@@ -161,6 +163,19 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   "Santos Laguna"; os outros "América" levam a cidade. Conferir sempre o banco e os `data/coleta/*/pacote/clubes.csv`.
 - As armadilhas da RSSSF, da ESPN e do ogol já vistas na América do Sul estão na seção 6 de
   `coleta/comum-sulamerica/COMECE-AQUI.md`.
+
+**Vistas em Curaçao (02/12):**
+- **De 1960 a 2010 a página é das Antilhas Holandesas** (Curaçao, Aruba, Bonaire, Kopa Antiano): a seção de Curaçao é o
+  primeiro título "Curaçao <temporada>" depois do cabeçalho que não é item do índice nem da 2ª divisão (`edicoes._secao`);
+  os títulos fora do padrão ("Curaçao Championship", "Curaçao 1969/70 (1969-71)") em `edicoes.SECAO`.
+- **2ª divisão na mesma seção** com nomes holandeses ("Tweede Klasse", "Tweede Divisie", "A-Klasse", "B Klasse"): fim do
+  trecho; a **repescagem contra a 2ª** no meio da seção (às vezes antes da fase final) sai do trecho (`_sem_repescagem`).
+- **Fases finais "Kaya 6" e "Kaya 4"** com várias grafias ("Playoff Kaya Seis", "Buelta di 6", "Playoff di Buèlta di Kuater").
+- **Tabela de meia temporada cortada pela linha divisória** ("Halfway Table"): a parte de baixo escapa do reconhecimento de
+  parcial; `TABELAS_FORA`.
+- **Nome com parte entre parênteses** ("Centro (Dominguito)", 1998/99): `clubes_cuw.clube` tenta também com o conteúdo.
+- **Homônimos holandeses** (Ajax, PSV, Feyenoord, Veendam...): conferir cada nome no banco e nos pacotes; só os que existem
+  levam a cidade.
 
 **Vistas na Jamaica (02/12):**
 - **Páginas antigas (até 1996/97) misturam a liga de Kingston (KSAFA)** e trazem da National League no máximo a final:
@@ -295,6 +310,10 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   das ligas regionais, não uma liga; a RSSSF a lista à parte da Liga Nacional (`hondchamp.html`); a liga e a FENAFUTH não
   reconhecem esses títulos (há só um pedido do Olimpia, sem decisão); e quase não há dados (vários anos sem vice, nenhuma
   tabela). Se um dia entrar, como competição própria, não dentro do `hon-1`.
+- **Curaçao (02/12, ok do Guilherme: "sim"):** o campeonato da federação da ilha (C.V.B., hoje F.F.K.) de 1921 a 2025/26,
+  como a lista da RSSSF (92 títulos); semiprofissional desde 1974 (Sekshon Pagá, Promé Divishon), a mesma competição; os
+  torneios não terminados (1923/24, 1939, 1946, 2023/24) sem campeão. Ficam fora a Kopa Antiano (Antilhas Holandesas,
+  1960-2010: regional, fase 4), a liga católica K.S.C. (1939-1948) e a federação dissidente V.C.V.F. (1973).
 - **Jamaica (02/12, ok do Guilherme: "sim"):** a National League / Jamaica Premier League de 1973/74 a 2025/26, como a lista
   da RSSSF (50 títulos); 1978/79 e 2019/20 (abandonadas) sem campeão; 1981/82 e 2020/21 sem edição; o All-Island Championship
   (1933/34, 1951/52) fora. Identidade: pela regra do plano (mudança de cidade = outro clube), o Hazard United de May Pen (até

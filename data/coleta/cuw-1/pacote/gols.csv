@@ -1,0 +1,975 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+1922-23-0023,Jong Holland,dates unknown,,,normal,RSSSF
+1922-23-0023,Sparta,between Apr 8 and May,6,,normal,RSSSF
+2000-0004,Santa Cruz de Curaçao,Jerome Muzo,29,,normal,RSSSF
+2000-0004,Santa Cruz de Curaçao,Sharylon Scharbaai,56,,normal,RSSSF
+2000-0043,Undeba,Sep 13?,,,normal,RSSSF
+2000-0052,Undeba,Oct 7?,,,normal,RSSSF
+2001-02-0033,Jong Colombia,"Dec/Jan] (from round 4, inferred",,,normal,RSSSF
+2001-02-0037,Jong Colombia,Jan 6?,,,normal,RSSSF
+2003-04-0060,Santa Cruz de Curaçao,date?,,,normal,RSSSF
+2003-04-0094,Centro Barber,Segrel Burnett,49,,normal,RSSSF
+2004-05-0088,Centro Barber,Edgar Cassiani,,,normal,RSSSF
+2004-05-0088,Centro Barber,Shairon Bernardus,,,normal,RSSSF
+2004-05-0089,Victory Boys,Ashar Bernardus,32,,normal,RSSSF
+2004-05-0089,Victory Boys,Kenneth Kunst,35,,normal,RSSSF
+2004-05-0089,Vesta,Richangel DeLeça,25,,normal,RSSSF
+2004-05-0089,Vesta,Urville Burnett,39,,normal,RSSSF
+2004-05-0090,Undeba,Euston Ralph,9,,normal,RSSSF
+2004-05-0090,Undeba,Frangelo Hooi 2-1,,,normal,RSSSF
+2004-05-0090,Centro Dominguito,Ivaneck Martis,28,,normal,RSSSF
+2004-05-0091,Vesta,Vernon Mercelina,10,,normal,RSSSF
+2004-05-0091,Vesta,Tyron Maria,43,,normal,RSSSF
+2004-05-0091,Centro Barber,Shairon Bernardus,3,,normal,RSSSF
+2004-05-0091,Centro Barber,Curtley Hooi 2-2; half-time 2-1,,,normal,RSSSF
+2004-05-0093,Undeba,Dayrison Hooi,81,,normal,RSSSF
+2004-05-0094,Centro Dominguito,Ivanick Martis 1-1,,,normal,RSSSF
+2004-05-0094,Jong Colombia,Eugene Martha 0-1,,,normal,RSSSF
+2004-05-0094,Jong Colombia,Germain Schoop 1-2,,,normal,RSSSF
+2004-05-0096,Undeba,Hensley Andrea,23,,normal,RSSSF
+2004-05-0096,Vesta,Tyron Maria,47,,normal,RSSSF
+2004-05-0097,Vesta,Edmond Lodowika,33,,normal,RSSSF
+2004-05-0097,Centro Dominguito,Ivaneck Martis,58,,normal,RSSSF
+2004-05-0097,Centro Dominguito,Lesley Philomena,81,,normal,RSSSF
+2004-05-0098,Victory Boys,Germaine Permit,13,,normal,RSSSF
+2004-05-0099,Centro Barber,Ivendell Meulens,,,normal,RSSSF
+2004-05-0100,Jong Colombia,Michael Martina,28,,normal,RSSSF
+2004-05-0100,Jong Colombia,Eugene Martha,45,,normal,RSSSF
+2004-05-0100,Jong Colombia,Jairzinho Cosntancia,85,,normal,RSSSF
+2004-05-0101,Centro Dominguito,Alexis Landsmark,10,,normal,RSSSF
+2004-05-0101,Centro Barber,Alvaro Iriarte,11,,normal,RSSSF
+2004-05-0101,Centro Barber,Fidel Sepulveda,33,,normal,RSSSF
+2004-05-0103,Centro Barber,Nooi Girigorie,,,normal,RSSSF
+2004-05-0103,Jong Colombia,Otis Clemencia,,,normal,RSSSF
+2004-05-0104,Victory Boys,Germaine Permit,54,,normal,RSSSF
+2004-05-0105,Centro Barber,Shairon Bernardus,86,,normal,RSSSF
+2004-05-0105,Undeba,Dayrison Hooi,46,,normal,RSSSF
+2004-05-0106,Undeba,Dayrison Hooi,78,,normal,RSSSF
+2004-05-0107,Centro Barber,Oscar Molina,,,normal,RSSSF
+2004-05-0107,Centro Barber,Curley Hooi,84,,normal,RSSSF
+2006-07-0038,Jong Holland,Jan 21?,,,normal,RSSSF
+2006-07-0095,Centro Barber,dates?,,,normal,RSSSF
+2007-08-0027,Victory Boys,Germain Permit,20,,penalti,RSSSF
+2007-08-0027,Victory Boys,Farlyson Lake,24,,normal,RSSSF
+2007-08-0027,Victory Boys,Farlyson Lake,34,,normal,RSSSF
+2007-08-0027,Victory Boys,Otmar Clarissa,83,,normal,RSSSF
+2007-08-0030,Centro Barber,Shannon Carmelia 1-1,,,penalti,RSSSF
+2007-08-0030,Vesta,Airicson Maria 0-1,,,normal,RSSSF
+2007-08-0034,Jong Holland,Diego Zuluaga Taborda,,,normal,RSSSF
+2007-08-0034,Jong Holland,Robertico Susana,,,normal,RSSSF
+2007-08-0035,Jong Colombia,Eloy Gray,11,,normal,RSSSF
+2007-08-0035,Sithoc,Stalone Isenia,,,normal,RSSSF
+2007-08-0035,Sithoc,Stalone Isenia,,,normal,RSSSF
+2007-08-0035,Sithoc,Mauricio Moscoso,,,normal,RSSSF
+2007-08-0036,Centro Dominguito,Poppen,23,,normal,RSSSF
+2007-08-0036,Centro Dominguito,Kunst,32,,normal,RSSSF
+2007-08-0036,Centro Dominguito,Kunst,39,,normal,RSSSF
+2007-08-0036,Centro Dominguito,Ashar Bernardus 4-0,,,normal,RSSSF
+2007-08-0036,Centro Dominguito,Clifford Pauletta 5-0,,,normal,RSSSF
+2007-08-0036,Victory Boys,Otmar Clarissa 5-1,,,normal,RSSSF
+2007-08-0037,Hubentut Fortuna,Ivaneck Martis,6,,normal,RSSSF
+2007-08-0037,Hubentut Fortuna,Sorandley Tomsjansen,,,normal,RSSSF
+2007-08-0037,Hubentut Fortuna,Raishel Cicilia,,,normal,RSSSF
+2007-08-0038,Vesta,Edmond Lodowika,16,,normal,RSSSF
+2007-08-0039,Sithoc,Mauricio Moreno,56,,normal,RSSSF
+2007-08-0039,Undeba,Ray Winklaar,21,,normal,RSSSF
+2007-08-0041,Victory Boys,Vilyson Lake 90+,,,normal,RSSSF
+2007-08-0042,Centro Dominguito,Ivendell Meulens,,,normal,RSSSF
+2007-08-0042,Centro Dominguito,Ivendell Meulens,,,normal,RSSSF
+2007-08-0042,Centro Dominguito,Ashar Bernardus,,,normal,RSSSF
+2007-08-0043,Jong Colombia,Elroy Gray,22,,normal,RSSSF
+2007-08-0043,Hubentut Fortuna,Sorandley Tomsjansen,4,,normal,RSSSF
+2007-08-0044,Vesta,Garson Sambo,,,normal,RSSSF
+2007-08-0044,Vesta,Tyronne Maria,,,normal,RSSSF
+2007-08-0045,Undeba,Diamond Lodowika,75,,normal,RSSSF
+2007-08-0045,Centro Barber,Edgard Cassiani,51,,normal,RSSSF
+2007-08-0046,Vesta,Tyron Maria,50,,normal,RSSSF
+2007-08-0047,Hubentut Fortuna,Sorandley Tomsjansen,4,,normal,RSSSF
+2007-08-0047,Jong Colombia,Elroy Gray,22,,normal,RSSSF
+2007-08-0048,Centro Barber,Shannon Carmelia,,,penalti,RSSSF
+2007-08-0048,Centro Barber,Shannon Carmelia,,,normal,RSSSF
+2007-08-0048,Centro Barber,Shannon Carmelia,,,normal,RSSSF
+2007-08-0048,Centro Barber,Oscar Molina,,,normal,RSSSF
+2007-08-0049,Undeba,Diamond Lodowika,67,,normal,RSSSF
+2007-08-0052,Victory Boys,Vaylison Lake,,,normal,RSSSF
+2007-08-0053,Centro Barber,Edgard Cassiani,,,normal,RSSSF
+2007-08-0053,Centro Barber,Edgard Cassiani,,,normal,RSSSF
+2007-08-0054,Jong Colombia,Frenley Servania,5,,normal,RSSSF
+2007-08-0055,Hubentut Fortuna,Pieternella 1-0,,,normal,RSSSF
+2007-08-0055,Hubentut Fortuna,Lisandro Trinidad 2-1,,,normal,RSSSF
+2007-08-0055,S.U.B.T.,Jeamin de Caster,45,,normal,RSSSF
+2007-08-0055,S.U.B.T.,Jeamin de Caster,90,,normal,RSSSF
+2007-08-0057,Sithoc,Mauricio Moreno,29,,normal,RSSSF
+2007-08-0057,S.U.B.T.,Jerelson Rosalia,21,,normal,RSSSF
+2007-08-0057,S.U.B.T.,Jeaneau Troeman 1-2,,,normal,RSSSF
+2007-08-0059,Jong Colombia,Kid Jansen,2,,normal,RSSSF
+2007-08-0059,Jong Colombia,Frensley Servania,15,,normal,RSSSF
+2007-08-0059,Jong Colombia,Elroy Gray,41,,normal,RSSSF
+2007-08-0059,Undeba,Ricardo Vuelva ~5og,,,normal,RSSSF
+2007-08-0059,Undeba,Gilbert Emperador,10,,normal,RSSSF
+2007-08-0059,Undeba,Ray Winklaar,53,,normal,RSSSF
+2007-08-0059,Undeba,Norvianel Naar,63,,normal,RSSSF
+2007-08-0061,Undeba,Shurby Delando,47,,normal,RSSSF
+2007-08-0061,Undeba,Jair Keller,58,,normal,RSSSF
+2007-08-0062,Centro Barber,Edgard Cassiani,10,,normal,RSSSF
+2007-08-0062,Centro Barber,Fidel Sepulveda,16,,normal,RSSSF
+2007-08-0062,Sithoc,Charles Held 2-1,,,normal,RSSSF
+2007-08-0063,S.U.B.T.,Airc Damoen,,,normal,RSSSF
+2007-08-0063,Victory Boys,Vilyson Lake,,,normal,RSSSF
+2007-08-0064,Centro Dominguito,Kenneth Kunst,32,,normal,RSSSF
+2007-08-0064,Jong Colombia,Rashid Konket,71,,normal,RSSSF
+2007-08-0064,Jong Colombia,Dexter Cicilia,82,,normal,RSSSF
+2007-08-0068,Hubentut Fortuna,Everon Eustatia 1-0,,,normal,RSSSF
+2007-08-0068,Hubentut Fortuna,Edward Trinidad 2-1,,,normal,RSSSF
+2007-08-0068,Hubentut Fortuna,Lisandro Trinidad 3-1,,,normal,RSSSF
+2007-08-0068,Sithoc,Mauricio Moreno 1-1,,,normal,RSSSF
+2007-08-0069,Vesta,Tyronne Maria,,,normal,RSSSF
+2007-08-0069,Vesta,Clifton Felies,,,normal,RSSSF
+2007-08-0072,Vesta,Tyronne Maria,,,normal,RSSSF
+2007-08-0072,Vesta,Tyronne Maria,,,normal,RSSSF
+2007-08-0072,Vesta,Orville Barnett,,,normal,RSSSF
+2007-08-0072,Sithoc,Kèkè Poppen,,,normal,RSSSF
+2007-08-0073,Hubentut Fortuna,Riangelo Rodriguez,78,,normal,RSSSF
+2007-08-0074,Undeba,Gilbert Emperador,25,,normal,RSSSF
+2007-08-0074,Undeba,Heinrich Hooi,80,,normal,RSSSF
+2007-08-0075,Jong Holland,Charles Martina 1-0,,,normal,RSSSF
+2007-08-0075,Victory Boys,Bryan Hoyer 1-1,,,normal,RSSSF
+2007-08-0076,Centro Dominguito,Ashar Bernardus,,,normal,RSSSF
+2007-08-0076,Centro Dominguito,Ashar Bernardus,,,normal,RSSSF
+2007-08-0076,Centro Dominguito,Ashar Bernardus,,,normal,RSSSF
+2007-08-0076,Centro Dominguito,Kevin van Velzen,,,normal,RSSSF
+2007-08-0076,Centro Dominguito,Kevin van Velzen,,,normal,RSSSF
+2007-08-0076,Centro Dominguito,Kenneth Kunst,,,normal,RSSSF
+2007-08-0076,Centro Dominguito,Kenneth Kunst,,,normal,RSSSF
+2007-08-0076,Centro Dominguito,Shurnen Schoop,,,normal,RSSSF
+2007-08-0076,Centro Dominguito,Shurnen Schoop,,,normal,RSSSF
+2007-08-0076,Centro Dominguito,Clifford Pauletta,,,normal,RSSSF
+2007-08-0076,Centro Dominguito,Clifford Pauletta,,,normal,RSSSF
+2007-08-0076,Centro Dominguito,Jairzinho Pieter,,,normal,RSSSF
+2007-08-0077,Hubentut Fortuna,Lisandro Trinidad,9,,normal,RSSSF
+2007-08-0077,Victory Boys,Raylison Gijsbertha 1-1,,,normal,RSSSF
+2007-08-0078,Jong Colombia,Dexter Cicilia,,,penalti,RSSSF
+2007-08-0080,Centro Barber,Edgard Cassiani,,,normal,RSSSF
+2007-08-0080,Centro Barber,Edgard Cassiani,,,normal,RSSSF
+2007-08-0080,Centro Barber,Steward Sambo,,,normal,RSSSF
+2007-08-0081,Jong Holland,Robertico Susana,9,,normal,RSSSF
+2007-08-0081,S.U.B.T.,Airic Damoen,67,,normal,RSSSF
+2007-08-0082,Jong Colombia,Jermain Martina 1-0,,,normal,RSSSF
+2007-08-0082,Jong Colombia,Frenley Servania 2-0,,,normal,RSSSF
+2007-08-0082,Vesta,Quasi d'Arnault,88,,normal,RSSSF
+2007-08-0083,Victory Boys,Vilyson Lake,,,normal,RSSSF
+2007-08-0084,Sithoc,Fanzo Harris 1-2,,,normal,RSSSF
+2007-08-0084,Centro Dominguito,Kevin van Velzen 0-1,,,normal,RSSSF
+2007-08-0084,Centro Dominguito,Victor Inecia 0-2,,,normal,RSSSF
+2007-08-0084,Centro Dominguito,Rudmar van Eiter 1-3,,,normal,RSSSF
+2007-08-0087,Centro Dominguito,Kevin van Velzen,21,,normal,RSSSF
+2007-08-0088,Jong Holland,Diego Zuluaga Taborda,,,normal,RSSSF
+2007-08-0089,Vesta,Mirco Colina Jr,25,,normal,RSSSF
+2007-08-0089,Vesta,Tyronne Maria,90,,normal,RSSSF
+2007-08-0089,Undeba,Lendell Johannes,8,,normal,RSSSF
+2007-08-0089,Undeba,Shair Keller 1-2,,,normal,RSSSF
+2007-08-0090,Hubentut Fortuna,Girigorie,,,contra,RSSSF
+2007-08-0091,Centro Dominguito,Rudmar van Eiter,,,normal,RSSSF
+2007-08-0092,Undeba,Shair Keller 1-0,,,normal,RSSSF
+2007-08-0092,Centro Barber,Edgard Cassiano 1-1,,,penalti,RSSSF
+2007-08-0092,Centro Barber,Steward Sambo,88,,normal,RSSSF
+2007-08-0093,Undeba,Heinrich Hooi,,,normal,RSSSF
+2007-08-0093,Undeba,Ray Winklaar,,,normal,RSSSF
+2007-08-0094,Centro Barber,Edgard Cassiani,,,normal,RSSSF
+2007-08-0094,Centro Barber,Shayron Bernardus,,,normal,RSSSF
+2007-08-0095,Centro Dominguito,Kevin van Velzen,43,,normal,RSSSF
+2009-0001,Undeba,Rodien Fundador,10,,normal,RSSSF
+2009-0001,Undeba,Ray Winklaar 2-1,,,normal,RSSSF
+2009-0001,Undeba,Norvianel Naar 3-1,,,normal,RSSSF
+2009-0001,Centro Hubenil Mahuma,Edermar la Cruz 1-1,,,penalti,RSSSF
+2009-0002,Jong Holland,Quinten Amerlaan,12,,normal,RSSSF
+2009-0002,Hubentut Fortuna,Eugene Martha,8,,normal,RSSSF
+2009-0002,Hubentut Fortuna,Lisandro Trinidad 1-2,,,normal,RSSSF
+2009-0003,Centro Dominguito,Heinrich Gerard 0-1,,,normal,RSSSF
+2009-0003,Centro Dominguito,Kenneth Kunst,90,,normal,RSSSF
+2009-0004,Centro Barber,Edgard Cassiani,,,normal,RSSSF
+2009-0004,Centro Barber,Edgard Cassiani,,,normal,RSSSF
+2009-0004,Centro Barber,Edgard Cassiani,,,normal,RSSSF
+2009-0004,Centro Barber,Eugeron Rafaela,,,normal,RSSSF
+2009-0004,Centro Barber,Shayron Bernardus,,,normal,RSSSF
+2009-0005,Vesta,Tyronne Maria,78,,normal,RSSSF
+2009-0005,Vesta,Joel Victoria,83,,normal,RSSSF
+2009-0005,Sithoc,Jurely Kroonstadt,55,,normal,RSSSF
+2009-0006,Victory Boys,Demei Rosario 1-0,,,normal,RSSSF
+2009-0006,Jong Colombia,Kelvin Jansen 1-1,,,normal,RSSSF
+2009-0007,Hubentut Fortuna,Franklin Olaria,,,normal,RSSSF
+2009-0008,Centro Dominguito,Kenneth Kunst,42,,normal,RSSSF
+2009-0008,Jong Holland,Jurick Martina,50,,normal,RSSSF
+2009-0009,S.U.B.T.,Gedion LacCruz,80,,normal,RSSSF
+2009-0010,Centro Barber,Tyronne Maria,,,normal,RSSSF
+2009-0010,Centro Barber,Tyronne Maria,,,normal,RSSSF
+2009-0010,Centro Barber,Tyronne Maria,,,normal,RSSSF
+2009-0014,Jong Holland,Charles Martina,,,normal,RSSSF
+2009-0014,Jong Holland,Charles Martina,,,normal,RSSSF
+2009-0014,Jong Holland,Shairon Anastatia,,,normal,RSSSF
+2009-0014,Jong Holland,Yuyu Brunkard,,,normal,RSSSF
+2009-0014,Real Buena Vista,Ruel Coffie,,,normal,RSSSF
+2009-0014,Real Buena Vista,Denerick Pizas,,,normal,RSSSF
+2009-0015,S.U.B.T.,Roderick Rosaria,90,,normal,RSSSF
+2009-0015,Sithoc,Renier Litecia,8,,normal,RSSSF
+2009-0016,Centro Barber,Djarston Torbed,2,,normal,RSSSF
+2009-0016,Jong Colombia,Roshenne Virginie,6,,contra,RSSSF
+2009-0017,Victory Boys,Jairon Brunken,82,,normal,RSSSF
+2009-0020,Jong Holland,Quinten Ammerlaan,,,normal,RSSSF
+2009-0020,Jong Holland,Charles Martina,,,normal,RSSSF
+2009-0021,S.U.B.T.,Rishendel Steenbaar,,,normal,RSSSF
+2009-0022,Centro Barber,Edgard Cassiani,55,,penalti,RSSSF
+2009-0023,Hubentut Fortuna,Eugene Martha,67,,normal,RSSSF
+2009-0024,Centro Dominguito,Kenneth Kunst,7,,normal,RSSSF
+2009-0024,Centro Dominguito,Heinrich Gerard 2-0,,,normal,RSSSF
+2009-0024,Centro Dominguito,Rutmar van Eiter,71,,normal,RSSSF
+2009-0024,Centro Dominguito,Ashar Bernardus,75,,penalti,RSSSF
+2009-0025,Undeba,Higobert Delando 1-1,,,normal,RSSSF
+2009-0025,Sithoc,Oscar Molina 0-1,,,normal,RSSSF
+2009-0026,Victory Boys,Andres Manuela,81,,normal,RSSSF
+2009-0027,Centro Barber,Richinel Doran,69,,normal,RSSSF
+2009-0027,Centro Dominguito,Kenneth Kunst,45,,normal,RSSSF
+2009-0027,Centro Dominguito,Ashar Bernardus,62,,normal,RSSSF
+2009-0028,Jong Holland,Airic Damoen,3,,normal,RSSSF
+2009-0028,Jong Holland,Charles Martina,9,,normal,RSSSF
+2009-0028,Jong Holland,Ransley Torbed,42,,normal,RSSSF
+2009-0028,Jong Holland,Shairon Anastatia,48,,normal,RSSSF
+2009-0028,Jong Colombia,Yuyu Brunkard 2-1,,,contra,RSSSF
+2009-0029,Vesta,Mirco Colina Jr,32,,normal,RSSSF
+2009-0029,Centro Hubenil Mahuma,Gaylord Helmeijer,49,,normal,RSSSF
+2009-0030,Real Buena Vista,Curly Marceli 1-2,,,penalti,RSSSF
+2009-0030,Hubentut Fortuna,Dario Causil Arias 0-1,,,normal,RSSSF
+2009-0030,Hubentut Fortuna,Gilbert Emperador 0-2,,,normal,RSSSF
+2009-0030,Hubentut Fortuna,Surhandy Benito,90,,normal,RSSSF
+2009-0033,Vesta,Orville Barnett 1-0,,,normal,RSSSF
+2009-0033,Vesta,Tyronne Maria,70,,normal,RSSSF
+2009-0033,Vesta,Tyronne Maria,74,,normal,RSSSF
+2009-0033,Vesta,Clifton Felis 4-0,,,normal,RSSSF
+2009-0033,S.U.B.T.,Cijntje 4-1,,,normal,RSSSF
+2009-0034,Hubentut Fortuna,Dario Arias,49,,penalti,RSSSF
+2009-0035,Centro Dominguito,Ivaneck Martis,16,,normal,RSSSF
+2009-0035,Centro Dominguito,Heinrich Gerard,68,,normal,RSSSF
+2009-0035,Sithoc,Oscar Molina,74,,normal,RSSSF
+2009-0036,Centro Hubenil Mahuma,Xavier Navarro,,,normal,RSSSF
+2009-0036,Centro Hubenil Mahuma,Edermar la Cruz,,,normal,RSSSF
+2009-0037,Jong Holland,Charles Martina,21,,normal,RSSSF
+2009-0037,Jong Holland,Charles Martina,64,,normal,RSSSF
+2009-0037,Jong Holland,Diego Taborda,75,,normal,RSSSF
+2009-0038,S.U.B.T.,Rodienne Seinchi,55,,normal,RSSSF
+2009-0038,Centro Barber,Jerachmiel Cleofa,52,,normal,RSSSF
+2009-0038,Centro Barber,Jerachmiel Cleofa,85,,normal,RSSSF
+2009-0038,Centro Barber,Vilyson Lake,81,,normal,RSSSF
+2009-0039,Undeba,Dayron Lodowika,4,,normal,RSSSF
+2009-0039,Undeba,Norvianel Naar,35,,normal,RSSSF
+2009-0039,Victory Boys,Fanso Harris,88,,normal,RSSSF
+2009-0040,Jong Colombia,Edsel Constancia,18,,normal,RSSSF
+2009-0040,Centro Hubenil Mahuma,Quentin Phelipa,72,,normal,RSSSF
+2009-0041,Hubentut Fortuna,Eugene Martha,2,,normal,RSSSF
+2009-0041,Hubentut Fortuna,Soranley Tomsjansen,30,,normal,RSSSF
+2009-0041,Hubentut Fortuna,Everon Espacia ~90,,,normal,RSSSF
+2009-0042,Centro Dominguito,Ivaneck Martis,,,normal,RSSSF
+2009-0042,Centro Dominguito,Heinrich Gerard,,,normal,RSSSF
+2009-0042,Centro Dominguito,Heinrich Gerard,,,normal,RSSSF
+2009-0042,Centro Dominguito,Kenneth Kunst,,,normal,RSSSF
+2009-0043,Vesta,Dengelo America,10,,normal,RSSSF
+2009-0044,Jong Holland,Diego Zuluaga Taborda,85,,normal,RSSSF
+2009-0045,S.U.B.T.,Franco St. Jacoba,,,normal,RSSSF
+2009-0045,S.U.B.T.,Franco St. Jacoba,,,normal,RSSSF
+2009-0046,Sithoc,Rylison Albertus,52,,normal,RSSSF
+2009-0047,Real Buena Vista,Destry Juliana,13,,normal,RSSSF
+2009-0047,Real Buena Vista,Rodrick Concincion,46,,normal,RSSSF
+2009-0048,Centro Dominguito,Ashar Bernardus,30,,penalti,RSSSF
+2009-0048,Centro Dominguito,Kenneth Kunst,66,,normal,RSSSF
+2009-0048,Centro Dominguito,Kenneth Kunst,87,,normal,RSSSF
+2009-0049,Centro Barber,Djarston Torbed,,,normal,RSSSF
+2009-0049,Centro Barber,Edgard Cassiani,,,normal,RSSSF
+2009-0050,S.U.B.T.,Franco Sint Jacob,,,normal,RSSSF
+2009-0051,Victory Boys,Shulton Felicia,,,normal,RSSSF
+2009-0051,Hubentut Fortuna,Dario Causil Aria,,,normal,RSSSF
+2009-0052,Vesta,Mauricio Moreno Moscoso,,,normal,RSSSF
+2009-0053,Sithoc,Wilson Vasquez-Rangel,16,,normal,RSSSF
+2009-0053,Sithoc,Shurwendel Roosje,36,,normal,RSSSF
+2009-0053,Centro Hubenil Mahuma,Rylison Albertus ~90og,,,normal,RSSSF
+2009-0054,Centro Dominguito,Ashar Bernardus,,,normal,RSSSF
+2009-0054,Centro Dominguito,Kenneth Kunst,,,normal,RSSSF
+2009-0055,Undeba,Norvianel Naar,36,,normal,RSSSF
+2009-0055,Undeba,Norvianel Naar,72,,normal,RSSSF
+2009-0055,Jong Holland,Airic Damoen,45,,normal,RSSSF
+2009-0056,Hubentut Fortuna,Lisandro Trinidad,,,normal,RSSSF
+2009-0056,Hubentut Fortuna,Lisandro Trinidad,,,normal,RSSSF
+2009-0056,Hubentut Fortuna,Lisandro Trinidad,,,normal,RSSSF
+2009-0056,Hubentut Fortuna,Lisandro Trinidad,,,normal,RSSSF
+2009-0056,Hubentut Fortuna,Franklin Olaria,,,normal,RSSSF
+2009-0056,Hubentut Fortuna,Everon Espacia,,,normal,RSSSF
+2009-0056,Hubentut Fortuna,Suhandy Benito,,,normal,RSSSF
+2009-0056,Hubentut Fortuna,Shurandly Tomsjansen,,,normal,RSSSF
+2009-0058,Centro Dominguito,Ashar Berbardus,19,,normal,RSSSF
+2009-0058,Centro Dominguito,Euston Ralf,78,,penalti,RSSSF
+2009-0058,Vesta,Margwingelo Florentina,6,,normal,RSSSF
+2009-0058,Vesta,Tyron Maria ~45,,,normal,RSSSF
+2009-0060,Jong Colombia,Frenly Servania 1-2,,,normal,RSSSF
+2009-0060,Jong Colombia,Kendrick Soliana 2-2,,,normal,RSSSF
+2009-0060,Sithoc,Ginovierre Sambo 0-1,,,normal,RSSSF
+2009-0060,Sithoc,Juan Alvis Renles 0-2,,,normal,RSSSF
+2009-0060,Sithoc,Wilson Vazquez Rangel 2-3,,,normal,RSSSF
+2009-0060,Sithoc,Oscar Molina 2-4,,,normal,RSSSF
+2009-0061,Undeba,Norvianel Naar,1,,normal,RSSSF
+2009-0061,Undeba,Norvianel Naar,69,,normal,RSSSF
+2009-0061,Undeba,Raychenald Raap,8,,normal,RSSSF
+2009-0061,Undeba,Higobert Delando,90,,normal,RSSSF
+2009-0062,Jong Holland,Diego Zuluaga Taborda,,,normal,RSSSF
+2009-0062,Jong Holland,Charles Martina,,,normal,RSSSF
+2009-0062,Jong Holland,Kemoy Reid,,,normal,RSSSF
+2009-0062,Jong Holland,Quinten Ammerlaan,,,normal,RSSSF
+2009-0064,Victory Boys,David Bradley,33,,normal,RSSSF
+2009-0064,Centro Dominguito,Skippy Martis,10,,normal,RSSSF
+2009-0064,Centro Dominguito,Giandro Steba,66,,normal,RSSSF
+2009-0065,Sithoc,Wilson Vasquez Rangel,,,normal,RSSSF
+2009-0065,Sithoc,Juan Alvis,,,normal,RSSSF
+2009-0067,Centro Dominguito,Rolando Martina,,,normal,RSSSF
+2009-0068,Jong Colombia,Frenly Servania,,,normal,RSSSF
+2009-0071,Undeba,Norvianel Naar,41,,normal,RSSSF
+2009-0071,Undeba,Norvianel Naar,77,,normal,RSSSF
+2009-0072,Sithoc,Oscar Molina 1-0,,,normal,RSSSF
+2009-0072,Vesta,Garson Sambo 1-1,,,normal,RSSSF
+2009-0072,Vesta,Tyronne Maria 1-2,,,normal,RSSSF
+2009-0073,Centro Dominguito,Ashar Bernardus,45,,normal,RSSSF
+2009-0073,Centro Dominguito,Ziandro Steba 2-0,,,normal,RSSSF
+2009-0073,Centro Dominguito,Clifford Pauletta 3-0,,,normal,RSSSF
+2009-0074,Hubentut Fortuna,Lisandro Trinidat,,,normal,RSSSF
+2009-0074,Hubentut Fortuna,Lisandro Trinidat,,,normal,RSSSF
+2009-0074,Hubentut Fortuna,Lisandro Trinidat,,,normal,RSSSF
+2009-0074,Hubentut Fortuna,Soranley Tomsjansen,,,normal,RSSSF
+2009-0074,Hubentut Fortuna,Eugene Martha,,,normal,RSSSF
+2009-0074,Hubentut Fortuna,Jimmy Honorat,,,normal,RSSSF
+2009-0074,Centro Hubenil Mahuma,Shurandell William,,,normal,RSSSF
+2009-0075,Jong Holland,Jerome Jemilson,20,,normal,RSSSF
+2009-0075,Jong Holland,Diego Zuluaga Taborda,23,,normal,RSSSF
+2009-0076,Centro Barber,Edgard Cassiani,29,,normal,RSSSF
+2009-0076,Centro Barber,Shayron Bernardus,45,,normal,RSSSF
+2009-0076,Centro Barber,Stalone Isenia 3-0,,,normal,RSSSF
+2009-0077,Sithoc,Juan Alvis Reales,7,,normal,RSSSF
+2009-0077,Undeba,Norvianel Naar,1,,normal,RSSSF
+2009-0079,Centro Barber,Edgard Cassiani,2,,normal,RSSSF
+2009-0079,Centro Barber,Ruwensley Girigori,77,,normal,RSSSF
+2009-0079,Sithoc,Jursley Kroonstadt,59,,normal,RSSSF
+2009-0079,Sithoc,Luis Jimenez Anaya 90+,,,normal,RSSSF
+2009-0080,Hubentut Fortuna,Gilbert Emperador,,,normal,RSSSF
+2009-0080,Hubentut Fortuna,Eugene Martha,,,normal,RSSSF
+2009-0080,Hubentut Fortuna,Eugene Martha,,,normal,RSSSF
+2009-0081,Jong Holland,Carlington Lamont,1,,normal,RSSSF
+2009-0081,Jong Holland,Carlington Lamont,63,,normal,RSSSF
+2009-0081,Jong Holland,Charles Martina 0-3,,,normal,RSSSF
+2009-0082,Centro Hubenil Mahuma,Quenton Phelipa,,,normal,RSSSF
+2009-0082,Centro Hubenil Mahuma,Gershwin Martina,,,normal,RSSSF
+2009-0082,Centro Hubenil Mahuma,Edemar La Cores,,,normal,RSSSF
+2009-0082,Centro Dominguito,Ashar Bernardus,,,normal,RSSSF
+2009-0082,Centro Dominguito,Kenneth Kunst,,,normal,RSSSF
+2009-0082,Centro Dominguito,Kenneth Kunst,,,normal,RSSSF
+2009-0082,Centro Dominguito,Ivaneck Martis 3-4,,,normal,RSSSF
+2009-0083,Vesta,Mauricio Moreno,,,normal,RSSSF
+2009-0083,Vesta,Tyronne Maria,,,normal,RSSSF
+2009-0083,Vesta,Tyronne Maria,,,normal,RSSSF
+2009-0083,Jong Colombia,Frensley Servania,,,normal,RSSSF
+2009-0085,Jong Holland,Airic Damoen ~25,,,normal,RSSSF
+2009-0085,Jong Holland,Yuyu Brunkart,43,,normal,RSSSF
+2009-0085,Jong Holland,Carlington Lamont,70,,normal,RSSSF
+2009-0085,Sithoc,Juan Alves Reales,12,,normal,RSSSF
+2009-0086,Centro Dominguito,Ashar Bernardus,53,,normal,RSSSF
+2009-0086,Centro Dominguito,Ashar Bernardus,71,,normal,RSSSF
+2009-0087,Hubentut Fortuna,Pitu Pieternella,26,,normal,RSSSF
+2009-0088,Centro Hubenil Mahuma,Gaylor Helmyer,76,,normal,RSSSF
+2009-0088,Vesta,Tyronne Maria,19,,normal,RSSSF
+2009-0089,Jong Colombia,Rashid Conquet,43,,penalti,RSSSF
+2009-0089,Undeba,Ray Winklaar 1-1,,,normal,RSSSF
+2009-0090,Real Buena Vista,Adalberto Selín Viloria,61,,contra,RSSSF
+2009-0091,Centro Dominguito,Ivendell Meulens,,,normal,RSSSF
+2009-0095,Jong Colombia,Brayner Hous,90,,normal,RSSSF
+2009-0095,Centro Barber,Edgar Cassiani,63,,normal,RSSSF
+2009-0096,Undeba,Dexter Cicilia,,,normal,RSSSF
+2009-0097,Sithoc,Wilson Vasquez Rangel,3,,normal,RSSSF
+2009-0097,Sithoc,Juan Alves Reales,22,,normal,RSSSF
+2009-0097,Centro Dominguito,Skippy Martis,66,,normal,RSSSF
+2009-0098,Vesta,Mauricio Moreno,,,normal,RSSSF
+2009-0100,Hubentut Fortuna,Riangelo Rodriguez,,,normal,RSSSF
+2009-0100,Hubentut Fortuna,Everon Espasia,,,normal,RSSSF
+2009-0100,Hubentut Fortuna,Everon Espasia,,,normal,RSSSF
+2009-0100,Hubentut Fortuna,Edward Trinidad,,,normal,RSSSF
+2009-0101,Jong Colombia,Rashid Conquet 1-0,,,penalti,RSSSF
+2009-0101,Jong Holland,Yuyu Brunkart 1-1,,,normal,RSSSF
+2009-0103,Sithoc,Reniel Leticia,88,,normal,RSSSF
+2009-0104,Vesta,Tyronne Maria 1-1,,,normal,RSSSF
+2009-0104,Centro Dominguito,Ziandro Steba,17,,normal,RSSSF
+2009-0105,Centro Barber,Curly Hooi,8,,normal,RSSSF
+2009-0105,Centro Barber,Jerachmiel Cleofa,19,,normal,RSSSF
+2009-0105,Centro Barber,Ruwensley Girigorie,90,,normal,RSSSF
+2009-0106,Undeba,Lendel Johannes,21,,normal,RSSSF
+2009-0106,Undeba,Ray Winklaar,79,,normal,RSSSF
+2009-0106,Hubentut Fortuna,Hendriks Jansen,57,,normal,RSSSF
+2009-0106,Hubentut Fortuna,Everon Espacia 1-2,,,penalti,RSSSF
+2009-0107,Centro Hubenil Mahuma,Gerswin Martina,61,,normal,RSSSF
+2009-0107,Jong Colombia,Rachmid Juliana,1,,normal,RSSSF
+2009-0107,Jong Colombia,Elroy Gray 90+,,,normal,RSSSF
+2009-0109,Vesta,Darnout Kwasi,52,,normal,RSSSF
+2009-0109,Jong Holland,Charles Martina,73,,normal,RSSSF
+2009-0114,Undeba,Shurvey Delando,7,,normal,RSSSF
+2009-0115,Hubentut Fortuna,Harriks Janse 90+pen,,,normal,RSSSF
+2009-0115,Jong Holland,Carlington Lamont,39,,normal,RSSSF
+2009-0116,Centro Dominguito,Rolando Martina 1-1,,,normal,RSSSF
+2009-0116,Centro Dominguito,Skippy Martis,47,,normal,RSSSF
+2009-0116,Centro Dominguito,Kenneth Kunst,77,,normal,RSSSF
+2009-0116,Centro Dominguito,Ashar Bernardus,83,,normal,RSSSF
+2009-0116,Centro Dominguito,Ivendell Meulens 90+,,,normal,RSSSF
+2009-0116,Centro Barber,Shairon Bernardus 0-1,,,normal,RSSSF
+2009-0117,Vesta,Denshelo America,81,,normal,RSSSF
+2009-0117,Undeba,Raychenald Raap,89,,normal,RSSSF
+2009-0119,Jong Colombia,Kendrith Soliana,,,normal,RSSSF
+2009-0119,Victory Boys,David Bradley,,,normal,RSSSF
+2009-0120,S.U.B.T.,Jamian De Kaster,,,normal,RSSSF
+2009-0120,S.U.B.T.,Janou Troeman,,,normal,RSSSF
+2009-0123,Sithoc,Vazquez Rangel,43,,normal,RSSSF
+2009-0124,S.U.B.T.,Franco St. Jacoba 1-1,,,normal,RSSSF
+2009-0124,Real Buena Vista,Destry Juliana,12,,normal,RSSSF
+2009-0124,Real Buena Vista,Dannerich Pizas,65,,penalti,RSSSF
+2009-0126,Centro Hubenil Mahuma,Ruensley Leuteria 1-0,,,normal,RSSSF
+2009-0126,Victory Boys,Selmar Clarissa 1-1,,,normal,RSSSF
+2009-0127,Centro Barber,Edgar Cassiani,,,normal,RSSSF
+2009-0127,Centro Barber,Edgar Cassiani,,,normal,RSSSF
+2009-0127,Centro Barber,Vily Lake,,,normal,RSSSF
+2009-0129,S.U.B.T.,Brushel Boutisma,90,,normal,RSSSF
+2009-0130,Undeba,Lendel Johannes,5,,penalti,RSSSF
+2009-0130,Undeba,Dayron Ludovica 90+,,,normal,RSSSF
+2009-0131,Centro Dominguito,Rolando Martina 1-0,,,normal,RSSSF
+2009-0131,Centro Dominguito,Ashar Bernardus 2-0,,,normal,RSSSF
+2009-0131,Hubentut Fortuna,Hairicks Jansen 2-1,,,normal,RSSSF
+2009-0131,Hubentut Fortuna,Lisandro Trinidat 2-2,,,normal,RSSSF
+2009-0133,Centro Barber,Vilyson Lake,6,,normal,RSSSF
+2009-0135,Hubentut Fortuna,Everon Espacia,73,,normal,RSSSF
+2009-0135,Hubentut Fortuna,Everon Espacia,90,,normal,RSSSF
+2009-0135,Hubentut Fortuna,Franklin Olario,75,,normal,RSSSF
+2009-0135,Vesta,Tyronne Maria,19,,normal,RSSSF
+2009-0135,Vesta,Joel Victoria,68,,normal,RSSSF
+2009-0136,Vesta,Mauricio Moreno 1-0,,,normal,RSSSF
+2009-0136,Centro Dominguito,Ashar Bernardus,53,,normal,RSSSF
+2009-0136,Centro Dominguito,Rolando Martina,76,,normal,RSSSF
+2009-0136,Centro Dominguito,Ivendell Meulens,90,,normal,RSSSF
+2009-0137,Centro Barber,Joshua Bicentini,,,normal,RSSSF
+2009-0137,Centro Barber,Djarston Torbed,,,normal,RSSSF
+2009-0137,Centro Barber,Jacir Jimenez Vergana,,,normal,RSSSF
+2009-0138,Hubentut Fortuna,Everon Espacia,85,,penalti,RSSSF
+2009-0139,Centro Dominguito,Clifford Braafhart,90,,normal,RSSSF
+2009-0139,Jong Holland,Criston Brunkaard,51,,normal,RSSSF
+2009-0139,Jong Holland,Eder Constancia,67,,normal,RSSSF
+2009-0139,Jong Holland,Carlington Lamont,80,,normal,RSSSF
+2009-0142,Undeba,Norvianel Naar,,,normal,RSSSF
+2009-0142,Undeba,Norvianel Naar,,,normal,RSSSF
+2009-0142,Undeba,Huyobert Delando,,,normal,RSSSF
+2009-0142,Undeba,Dayron Lodovica,,,normal,RSSSF
+2009-0143,Jong Holland,Charles Martina,11,,normal,RSSSF
+2009-0143,Jong Holland,Carlington Lamont 2-0,,,normal,RSSSF
+2009-0143,Vesta,Mauricio Moreno 2-1,,,normal,RSSSF
+2009-0143,Vesta,Tyronne Maria 2-2,,,normal,RSSSF
+2009-0144,Centro Barber,Edgar Cassiani,52,,normal,RSSSF
+2009-0144,Hubentut Fortuna,Franklin Ilario,24,,normal,RSSSF
+2009-0145,Undeba,Dymond Lodowika,45,,normal,RSSSF
+2009-0145,Undeba,Dyron Lodowika,47,,normal,RSSSF
+2009-0145,Undeba,Dexter Cicilia,55,,normal,RSSSF
+2009-0145,Undeba,Dexter Cicilia,62,,normal,RSSSF
+2009-0146,Centro Dominguito,Chiandro Steba,50,,normal,RSSSF
+2009-0146,Centro Dominguito,Ashar Bernardus,89,,normal,RSSSF
+2009-0146,Hubentut Fortuna,Heinrich Jansen,24,,normal,RSSSF
+2009-0146,Hubentut Fortuna,Everon Espacia,87,,penalti,RSSSF
+2009-0147,Jong Holland,Quinton Ammerlaan,,,normal,RSSSF
+2009-0147,Centro Barber,Jerry Cleofa,,,normal,RSSSF
+2009-0148,Jong Holland,Jeromme Jimilson,,,normal,RSSSF
+2009-0149,Centro Barber,Edgard Cassiani,22,,normal,RSSSF
+2009-0149,Centro Barber,Shairon Bernardus,23,,normal,RSSSF
+2009-0149,Hubentut Fortuna,Everon Espacia,53,,normal,RSSSF
+2009-0149,Hubentut Fortuna,Eugène Martha,87,,normal,RSSSF
+2009-0150,Hubentut Fortuna,Riangelo Rodriguez,63,,normal,RSSSF
+2009-0150,Hubentut Fortuna,Heinrich Jansen 90+,,,normal,RSSSF
+2009-0150,Undeba,Ray Winklaar,51,,normal,RSSSF
+2009-0151,Centro Barber,Edgard Cassiani,10,,normal,RSSSF
+2009-0151,Centro Barber,Edgard Cassiani,51,,normal,RSSSF
+2009-0151,Centro Barber,Edgard Cassiani,67,,normal,RSSSF
+2009-0151,Centro Barber,Edgard Cassiani,85,,normal,RSSSF
+2009-0151,Centro Barber,Jasir Jimenez ~90,,,normal,RSSSF
+2009-0152,Undeba,Rodiene Fundador 1-2,,,normal,RSSSF
+2009-0152,Centro Barber,Fidel Sepúlveda 0-1,,,normal,RSSSF
+2009-0152,Centro Barber,Gersley Gijsbertha 0-2,,,normal,RSSSF
+2009-0153,Hubentut Fortuna,Dario Arias,32,,normal,RSSSF
+2009-0153,Hubentut Fortuna,Dario Arias,51,,normal,RSSSF
+2009-0153,Hubentut Fortuna,Lisandro Trinidad,59,,normal,RSSSF
+2009-0154,Hubentut Fortuna,Lisandro Trenidad,38,,normal,RSSSF
+2009-10-0003,Vesta,Joel Victoria,,,normal,RSSSF
+2009-10-0003,Vesta,Evanon Martis,,,normal,RSSSF
+2009-10-0004,Undeba,Edelmart La Cruz,,,normal,RSSSF
+2009-10-0004,Sithoc,Wilson Rangel,,,normal,RSSSF
+2009-10-0004,Sithoc,Juan Reales,,,normal,RSSSF
+2009-10-0004,Sithoc,Jonathan Geertruida,,,normal,RSSSF
+2009-10-0006,Vesta,Mirco Colina Jr,,,normal,RSSSF
+2009-10-0006,Hubentut Fortuna,Tyronne Maria,,,normal,RSSSF
+2009-10-0006,Hubentut Fortuna,Tyronne Maria,,,normal,RSSSF
+2009-10-0006,Hubentut Fortuna,Tyronne Maria,,,normal,RSSSF
+2009-10-0006,Hubentut Fortuna,Everon Espacia,,,normal,RSSSF
+2009-10-0007,Sithoc,Jonathan Geertruida,,,normal,RSSSF
+2009-10-0007,Sithoc,Jonathan Geertruida,,,normal,RSSSF
+2009-10-0007,Sithoc,Haddocks,,,normal,RSSSF
+2009-10-0007,Victory Boys,Perez Vargas,,,normal,RSSSF
+2009-10-0008,Jong Colombia,Kendrith Paulina,,,normal,RSSSF
+2009-10-0008,Jong Colombia,Kendrith Paulina,,,normal,RSSSF
+2009-10-0008,Jong Colombia,Ivanny Calvenhoven,,,normal,RSSSF
+2009-10-0008,Undeba,Norvianell Nahr,,,normal,RSSSF
+2009-10-0010,Jong Holland,Djuric Martina,,,normal,RSSSF
+2009-10-0011,Jong Colombia,Edsel Constancia 1-0,,,normal,RSSSF
+2009-10-0011,Sithoc,Shurwendell Roosje 1-1,,,normal,RSSSF
+2009-10-0012,Hubentut Fortuna,Lisandro Trinidad,,,normal,RSSSF
+2009-10-0012,Hubentut Fortuna,Lisandro Trinidad,,,normal,RSSSF
+2009-10-0012,Hubentut Fortuna,Lisandro Trinidad,,,normal,RSSSF
+2009-10-0012,Hubentut Fortuna,Tyrone Maria,,,normal,RSSSF
+2009-10-0012,Hubentut Fortuna,Evaron Espacia,,,normal,RSSSF
+2009-10-0013,Vesta,Mirco Colina Jr,23,,normal,RSSSF
+2009-10-0015,Centro Dominguito,Kemoy Reed,,,penalti,RSSSF
+2009-10-0017,Hubentut Fortuna,Tyronne Maria,,,normal,RSSSF
+2009-10-0018,Vesta,Gerson Sambo,,,normal,RSSSF
+2009-10-0018,Vesta,Gerson Sambo,,,normal,RSSSF
+2009-10-0018,Vesta,Joel Victoria,,,normal,RSSSF
+2009-10-0018,Vesta,Mirco Colina Jr,,,normal,RSSSF
+2009-10-0019,S.U.B.T.,David Bradley 1-0,,,penalti,RSSSF
+2009-10-0019,S.U.B.T.,Jamian de Caster 2-1,,,normal,RSSSF
+2009-10-0019,Jong Colombia,Richendly Felicia 1-1,,,normal,RSSSF
+2009-10-0022,S.U.B.T.,David Bradley,,,normal,RSSSF
+2009-10-0022,S.U.B.T.,Shanou Troeman,,,normal,RSSSF
+2009-10-0022,Victory Boys,Demi Rosario,,,normal,RSSSF
+2009-10-0023,Centro Barber,Railyson Lake,,,normal,RSSSF
+2009-10-0023,Centro Barber,Notion Virginie,,,normal,RSSSF
+2009-10-0024,Vesta,Mirco Colina Jr. 90+pen,,,normal,RSSSF
+2009-10-0025,Hubentut Fortuna,Hyrick Jansen 0-1,,,penalti,RSSSF
+2009-10-0025,Hubentut Fortuna,Lisandro Trenidad 0-2,,,normal,RSSSF
+2009-10-0026,Undeba,Ray Winklaar,,,normal,RSSSF
+2009-10-0026,Undeba,Norvianel Nahr,,,normal,RSSSF
+2009-10-0026,Undeba,Norvianel Nahr,,,normal,RSSSF
+2009-10-0027,Real Buena Vista,D. Pisas 1-0,,,normal,RSSSF
+2009-10-0027,Real Buena Vista,R. Concencion 2-0,,,normal,RSSSF
+2009-10-0027,Real Buena Vista,T. Rijnschot 3-0,,,normal,RSSSF
+2009-10-0027,S.U.B.T.,Jamian de Caster 3-1,,,normal,RSSSF
+2009-10-0028,Jong Holland,Irving Doran 1-2,,,normal,RSSSF
+2009-10-0028,Centro Barber,Stallone Isenia 0-1,,,normal,RSSSF
+2009-10-0028,Centro Barber,Edgar Cassiani 0-2,,,normal,RSSSF
+2009-10-0028,Centro Barber,Wilson Lake 1-3,,,normal,RSSSF
+2009-10-0029,Hubentut Fortuna,Lisandro Trinidad,46,,normal,RSSSF
+2009-10-0029,Hubentut Fortuna,Lisandro Trinidad,80,,normal,RSSSF
+2009-10-0031,Sithoc,Juan Alvis Reales,,,normal,RSSSF
+2009-10-0031,Sithoc,Jonathan Geertruida,,,normal,RSSSF
+2009-10-0031,Sithoc,Luis Jimenez Anaya,,,normal,RSSSF
+2009-10-0032,Jong Holland,Mishan Vivas,,,normal,RSSSF
+2009-10-0033,Undeba,Norvianel Naar 1-1,,,normal,RSSSF
+2009-10-0033,Centro Dominguito,Kenneth Kunst,24,,normal,RSSSF
+2009-10-0033,Centro Dominguito,Ashar Bernardus 1-2,,,normal,RSSSF
+2009-10-0034,Vesta,Mauricio Moreno 1-2,,,normal,RSSSF
+2009-10-0034,Jong Colombia,Frenley Servania 0-1,,,normal,RSSSF
+2009-10-0034,Jong Colombia,Evani Kalvenhoven 0-2,,,penalti,RSSSF
+2009-10-0035,S.U.B.T.,Jamain de Caster 1-1,,,normal,RSSSF
+2009-10-0035,Hubentut Fortuna,Tyronne Maria 0-1,,,normal,RSSSF
+2009-10-0036,Hubentut Fortuna,Lisandro Trenidad 90+,,,normal,RSSSF
+2009-10-0036,Victory Boys,Jurensley Martina 0-1,,,normal,RSSSF
+2009-10-0037,Jong Colombia,Frenley Servania,20,,normal,RSSSF
+2009-10-0037,Centro Barber,Ruwensley Girigorie,90,,normal,RSSSF
+2009-10-0037,Centro Barber,Edgard Cassiani 90+,,,normal,RSSSF
+2009-10-0038,Jong Holland,Yuyu Brunkard 1-2,,,normal,RSSSF
+2009-10-0038,Sithoc,Dudley Haddocks 0-1,,,normal,RSSSF
+2009-10-0038,Sithoc,Yuyu Brunkard 0-2,,,contra,RSSSF
+2009-10-0039,S.U.B.T.,Brandon Balentien 1-1,,,normal,RSSSF
+2009-10-0039,S.U.B.T.,Airic Damoen 2-3,,,normal,RSSSF
+2009-10-0039,S.U.B.T.,Rodienne Cijntje 3-3,,,normal,RSSSF
+2009-10-0039,Undeba,Daymon Lodovica 0-1,,,normal,RSSSF
+2009-10-0039,Undeba,Lendell Johannes 1-2,,,normal,RSSSF
+2009-10-0039,Undeba,Norvianel Naar 1-3,,,normal,RSSSF
+2009-10-0040,Centro Dominguito,Kenneth Kunst,,,normal,RSSSF
+2009-10-0040,Centro Dominguito,Ashar Bernardus,,,normal,RSSSF
+2009-10-0040,Centro Dominguito,Ashar Bernardus,,,normal,RSSSF
+2009-10-0040,Centro Dominguito,Ramiro Griffith,,,normal,RSSSF
+2009-10-0040,Vesta,Mauricio Moreno,,,normal,RSSSF
+2009-10-0040,Vesta,Quinston Bartolomeus,,,normal,RSSSF
+2009-10-0041,Sithoc,Juan Anaya,80,,penalti,RSSSF
+2009-10-0042,Jong Holland,Irving Doran,23,,normal,RSSSF
+2009-10-0043,Jong Colombia,Munier Asiedu,,,normal,RSSSF
+2009-10-0044,Centro Barber,Stalone Isenia,,,normal,RSSSF
+2009-10-0045,Vesta,Gedion Sambo,,,normal,RSSSF
+2009-10-0047,Undeba,Norvianel Naar 1-0,,,normal,RSSSF
+2009-10-0047,Vesta,Mirco Colina Jr. 1-1,,,normal,RSSSF
+2009-10-0047,Vesta,Airon Maria 1-2,,,normal,RSSSF
+2009-10-0049,Hubentut Fortuna,Hayrick Jansen,,,normal,RSSSF
+2009-10-0049,Hubentut Fortuna,Tyronne Maria,,,normal,RSSSF
+2009-10-0050,Centro Barber,Edgar Casianni,,,normal,RSSSF
+2009-10-0050,Centro Barber,Vaylison Lake,,,normal,RSSSF
+2009-10-0051,Vesta,Mardwingelo Florentina,,,normal,RSSSF
+2009-10-0051,Vesta,Mauricio Moreno,,,normal,RSSSF
+2009-10-0051,Vesta,Mirco Colina Jr,,,normal,RSSSF
+2009-10-0052,Centro Dominguito,Ramiro Griffith 1-0,,,normal,RSSSF
+2009-10-0052,S.U.B.T.,Franco St. Jacoba 1-1,,,normal,RSSSF
+2009-10-0053,Victory Boys,Andres Manuela,,,normal,RSSSF
+2009-10-0053,Victory Boys,Rylison Lindo,,,normal,RSSSF
+2009-10-0054,Real Buena Vista,Roderick Concencion 1-0,,,normal,RSSSF
+2009-10-0054,Undeba,Ray Winklaar 1-1,,,normal,RSSSF
+2009-10-0054,Undeba,Norvianel Naar 90+,,,normal,RSSSF
+2009-10-0055,Sithoc,Jonathan Geertruida 1-0,,,normal,RSSSF
+2009-10-0055,Centro Barber,Edgar Casianni 1-1,,,normal,RSSSF
+2009-10-0058,Centro Barber,Charles Martina,,,normal,RSSSF
+2009-10-0058,Undeba,Daymon Lodowika,,,normal,RSSSF
+2009-10-0060,Centro Dominguito,Kemoy Reed,,,normal,RSSSF
+2009-10-0060,Centro Dominguito,Kemoy Reed,,,normal,RSSSF
+2009-10-0060,Centro Dominguito,Kenneth Kunst,,,normal,RSSSF
+2009-10-0060,Centro Dominguito,Kenneth Kunst,,,normal,RSSSF
+2009-10-0060,Centro Dominguito,Ramiro Griffith,,,normal,RSSSF
+2009-10-0060,Centro Dominguito,Ashar Bernardus,,,normal,RSSSF
+2009-10-0060,Centro Dominguito,Skippy Martis,,,normal,RSSSF
+2009-10-0060,S.U.B.T.,Airic Damoen,,,normal,RSSSF
+2009-10-0063,Undeba,Daymon Lodowika 1-0,,,normal,RSSSF
+2009-10-0063,Undeba,Christopher Lourens 2-0,,,normal,RSSSF
+2009-10-0063,Undeba,Hujoybert Delando 3-1,,,normal,RSSSF
+2009-10-0063,Jong Holland,Urvin Doran 2-1,,,normal,RSSSF
+2009-10-0065,Centro Barber,Charles Martina,,,normal,RSSSF
+2009-10-0065,Centro Barber,Charles Martina,,,normal,RSSSF
+2009-10-0065,Centro Barber,Charles Martina,,,normal,RSSSF
+2009-10-0065,Centro Barber,Charles Martina,,,normal,RSSSF
+2009-10-0065,Centro Barber,Edgard Cassiani,,,normal,RSSSF
+2009-10-0065,Centro Barber,Edgard Cassiani,,,normal,RSSSF
+2009-10-0065,Centro Barber,Stalone Isenia,,,normal,RSSSF
+2009-10-0065,Centro Barber,Vilyson Lake,,,normal,RSSSF
+2009-10-0065,Centro Barber,Eugeron Rafaela,,,normal,RSSSF
+2009-10-0065,Centro Barber,Estelin Cardona Perez,,,normal,RSSSF
+2009-10-0066,Centro Dominguito,Ashar Bernardus,,,normal,RSSSF
+2009-10-0066,Centro Dominguito,Ziandro Steba,,,normal,RSSSF
+2009-10-0066,Centro Dominguito,Ziandro Steba,,,normal,RSSSF
+2009-10-0066,Centro Dominguito,Ramiro Griffith,,,normal,RSSSF
+2009-10-0067,Centro Barber,Edgar Cassiani,,,normal,RSSSF
+2009-10-0067,Centro Barber,Edgar Cassiani,,,normal,RSSSF
+2009-10-0067,Centro Barber,Edgar Cassiani,,,normal,RSSSF
+2009-10-0067,Centro Barber,Charles Martina,,,normal,RSSSF
+2009-10-0067,Centro Barber,Charles Martina,,,normal,RSSSF
+2009-10-0067,Centro Barber,Charles Martina,,,normal,RSSSF
+2009-10-0067,Centro Barber,Estellin Cardona,,,normal,RSSSF
+2009-10-0067,Centro Barber,Shairon Bernardus,,,normal,RSSSF
+2009-10-0067,Centro Barber,Jerry Cleofa,,,normal,RSSSF
+2009-10-0069,Undeba,Rodney Ogenia 1-0,,,normal,RSSSF
+2009-10-0069,Hubentut Fortuna,Lisandro Trinidad 1-1,,,normal,RSSSF
+2009-10-0069,Hubentut Fortuna,Franklin Olaria 1-2,,,normal,RSSSF
+2009-10-0070,S.U.B.T.,Airic Damoen,,,normal,RSSSF
+2009-10-0071,Hubentut Fortuna,Everon Espacia,9,,normal,RSSSF
+2009-10-0072,Vesta,Jonathan Troeman,82,,normal,RSSSF
+2009-10-0075,Centro Dominguito,Ashar Bernardus,,,normal,RSSSF
+2009-10-0075,Centro Dominguito,Ashar Bernardus,,,normal,RSSSF
+2009-10-0075,Centro Dominguito,Kenroy Reed,,,normal,RSSSF
+2009-10-0075,Undeba,Christopher Lourens,,,normal,RSSSF
+2009-10-0075,Undeba,Ray Winklaar,,,normal,RSSSF
+2009-10-0077,Centro Barber,Charlie Martina 1-0,,,normal,RSSSF
+2009-10-0077,Victory Boys,Andres Manuel 1-1,,,normal,RSSSF
+2009-10-0078,Sithoc,Fidel Sepulveda,,,normal,RSSSF
+2009-10-0132,Hubentut Fortuna,Tyronne Maria,64,,normal,RSSSF
+2010-11-0106,Jong Holland,Mauricio Moreno,3,,normal,RSSSF
+2010-11-0106,Sithoc,Jersley Kroonstadt,11,,penalti,RSSSF
+2010-11-0107,Hubentut Fortuna,Everon Espacia,,,penalti,RSSSF
+2010-11-0107,Centro Barber,Jacir Vergara,,,normal,RSSSF
+2010-11-0107,Centro Barber,Edgar Cassiani,,,normal,RSSSF
+2010-11-0108,Jong Holland,Elverick Juliana,6,,normal,RSSSF
+2010-11-0108,Centro Barber,Charles Martina,3,,normal,RSSSF
+2010-11-0110,Centro Barber,Charles Martina ~10,,,normal,RSSSF
+2010-11-0110,Centro Barber,Oscar Molina,65,,normal,RSSSF
+2010-11-0110,Centro Barber,Edgar Cassiani,80,,normal,RSSSF
+2010-11-0111,Hubentut Fortuna,Benjamin Martha,22,,normal,RSSSF
+2010-11-0112,Centro Barber,Oscar Molina 1-0,,,normal,RSSSF
+2010-11-0112,Centro Barber,Oscar Molina 1-0,55,,normal,RSSSF
+2010-11-0112,Hubentut Fortuna,Benjamin Martha 1-1,,,normal,RSSSF
+2010-11-0112,Hubentut Fortuna,Lisandro Trinidad 2-2,,,normal,RSSSF
+2010-11-0113,Hubentut Fortuna,Lisandro Trinidad,17,,normal,RSSSF
+2013-0031,Jong Holland,May 4] fighting,,,normal,RSSSF
+2013-0031,Centro Dominguito,result stood,,,normal,RSSSF
+2013-0112,Centro Dominguito,Ivanny Calvenhoven,39,,normal,RSSSF
+2013-0112,Centro Dominguito,Luidjino Hoyer,49,,normal,RSSSF
+2013-0112,Centro Barber,Norman Hoyer,42,,normal,RSSSF
+2014-0112,Centro Barber,Ruensley Leuteria,,,normal,RSSSF
+2016-0112,Scherpenheuvel,Benjamin Gil Guedez,35,,normal,RSSSF
+2016-0112,Centro Dominguito,Stallone Isenia,32,,normal,RSSSF
+2016-0112,Centro Dominguito,Randall Winklaar,85,,normal,RSSSF
+2017-18-0112,Jong Holland,Hugo Acosta Perez,8,,penalti,RSSSF
+2019-20-0112,Scherpenheuvel,Maximiliano Ciarniello,93,,normal,RSSSF
+2021-0112,Jong Holland,Mirco Colina 90+5 pen,,,normal,RSSSF
+2022-0002,Centro Barber,Naigel Valorian,53,,normal,RSSSF
+2022-0002,Centro Barber,Randall Winklaar,78,,normal,RSSSF
+2022-0002,Inter Willemstad,Huub Schuit,33,,normal,RSSSF
+2022-0004,Jong Colombia,Sugently Martha,86,,normal,RSSSF
+2022-0004,Victory Boys,Ro-Anne Luciana,16,,normal,RSSSF
+2022-0005,Sithoc,Lwidjino Pinedo,42,,contra,RSSSF
+2022-0005,Centro Dominguito,Christopher Martha,50,,normal,RSSSF
+2022-0006,Inter Willemstad,Mirco Colina Jr,26,,normal,RSSSF
+2022-0006,Inter Willemstad,Mirco Colina Jr,42,,normal,RSSSF
+2022-0006,Inter Willemstad,Mirco Colina Jr,60,,normal,RSSSF
+2022-0006,Jong Holland,Javier Roch,54,,normal,RSSSF
+2022-0006,Jong Holland,Davidson Rosa,66,,normal,RSSSF
+2022-0006,Jong Holland,Jurensly Martina,75,,normal,RSSSF
+2022-0007,Undeba,Lendell Johannes 90+,,,normal,RSSSF
+2022-0007,Sithoc,Jamian de Kaster,9,,normal,RSSSF
+2022-0008,Victory Boys,Jediael Jansen,28,,normal,RSSSF
+2022-0008,Victory Boys,Cedricson Antonio,82,,normal,RSSSF
+2022-0008,Scherpenheuvel,Nicolas Rocha Gómez,40,,normal,RSSSF
+2022-0008,Scherpenheuvel,Maximiliano Ciarniello,42,,normal,RSSSF
+2022-0010,Centro Dominguito,Jervine Mook,52,,contra,RSSSF
+2022-0010,Jong Colombia,Sugently Martha,31,,normal,RSSSF
+2022-0011,Jong Colombia,Mygyrelly Hieronimus,7,,normal,RSSSF
+2022-0011,Jong Colombia,Djarston Torbed,28,,normal,RSSSF
+2022-0011,Jong Colombia,Sugently Martha 45+,,,normal,RSSSF
+2022-0011,Jong Colombia,Lisandro Koeiman,87,,normal,RSSSF
+2022-0013,Centro Dominguito,Oscar Molina Palomino,39,,normal,RSSSF
+2022-0013,Centro Dominguito,Christopher Martha 45+,,,normal,RSSSF
+2022-0013,Victory Boys,Vinsley Cathalina,31,,normal,RSSSF
+2022-0014,Sithoc,Michel Ulloque Florez,41,,normal,RSSSF
+2022-0014,Sithoc,Jamian de Kaster,77,,normal,RSSSF
+2022-0014,Sithoc,Rayngel Boelbaai,90,,normal,RSSSF
+2022-0015,Scherpenheuvel,Na-Jir Peny,37,,normal,RSSSF
+2022-0015,Jong Holland,Shardison Clarissa,81,,normal,RSSSF
+2022-0017,Scherpenheuvel,Stalin López Rodríguez,66,,normal,RSSSF
+2022-0018,S.U.B.T.,Evelio Condumi Ororio,36,,normal,RSSSF
+2022-0018,S.U.B.T.,Evelio Condumi Ororio,74,,normal,RSSSF
+2022-0018,S.U.B.T.,Trumaine Lichtenberg,47,,normal,RSSSF
+2022-0018,Inter Willemstad,Dwaylon Maria,40,,normal,RSSSF
+2022-0018,Inter Willemstad,Mirco Colina Jr,63,,normal,RSSSF
+2022-0019,Jong Holland,Kentz Suly,57,,normal,RSSSF
+2022-0019,Jong Holland,Javier Roch,89,,normal,RSSSF
+2022-0019,Jong Holland,Shardison Clarissa,90,,normal,RSSSF
+2022-0020,Centro Dominguito,Christopher Martha,56,,normal,RSSSF
+2022-0020,Centro Dominguito,Gedison Zink,85,,normal,RSSSF
+2022-0020,Centro Dominguito,Gedison Zink,90,,normal,RSSSF
+2022-0020,Centro Barber,Darlĳson Ellensburg,73,,normal,RSSSF
+2022-0020,Centro Barber,Naigel Valorian,82,,normal,RSSSF
+2022-0020,Centro Barber,Naigel Valorian,85,,normal,RSSSF
+2022-0022,Inter Willemstad,Davin Angel,72,,normal,RSSSF
+2022-0022,Victory Boys,Frédiëngelo Hooi,30,,normal,RSSSF
+2022-0022,Victory Boys,Vinsley Cathalina,58,,normal,RSSSF
+2022-0022,Victory Boys,Vinsley Cathalina,60,,normal,RSSSF
+2022-0022,Victory Boys,Cedricson Antonio,89,,normal,RSSSF
+2022-0023,Scherpenheuvel,Tisean Farrel,29,,normal,RSSSF
+2022-0023,Scherpenheuvel,Maximiliano Ciarnello,68,,normal,RSSSF
+2022-0023,Jong Colombia,Djarston Torbed,4,,normal,RSSSF
+2022-0024,Centro Barber,Naigel Valorian,26,,normal,RSSSF
+2022-0024,Sithoc,Michel Deonicio,21,,normal,RSSSF
+2022-0025,Jong Holland,Jurensley Martina,53,,normal,RSSSF
+2022-0025,Centro Dominguito,Ivanny Calvenhoven,71,,normal,RSSSF
+2022-0026,S.U.B.T.,Evelio Condumi Ororio,32,,normal,RSSSF
+2022-0026,S.U.B.T.,Evelio Condumi Ororio,67,,normal,RSSSF
+2022-0027,Jong Holland,Jurensly Martina,45,,normal,RSSSF
+2022-0028,Jong Colombia,Jervine Mook,9,,normal,RSSSF
+2022-0028,Jong Colombia,Xairo Belioso,17,,normal,RSSSF
+2022-0028,Jong Colombia,Lisandro Koeiman,71,,normal,RSSSF
+2022-0028,Jong Colombia,Sidney Kasteneer,81,,normal,RSSSF
+2022-0028,Centro Barber,Jeandrick Hugo,31,,normal,RSSSF
+2022-0029,Centro Dominguito,Shurendric Fransinet,9,,normal,RSSSF
+2022-0029,Centro Dominguito,Ashar Bernardus,75,,normal,RSSSF
+2022-0030,Undeba,Charles Martina,17,,normal,RSSSF
+2022-0030,Scherpenheuvel,Stalin López Rodríguez,8,,normal,RSSSF
+2022-0030,Scherpenheuvel,Nicolas Rocha Gómez,16,,normal,RSSSF
+2022-0030,Scherpenheuvel,Maximiliano Ciarniello,59,,normal,RSSSF
+2022-0031,Inter Willemstad,Rudrick Pop,6,,normal,RSSSF
+2022-0031,Inter Willemstad,Davin Angel,81,,normal,RSSSF
+2022-0032,Centro Barber,Ruwensley Girigori,75,,normal,RSSSF
+2022-0032,Centro Barber,Ruwensley Girigori,84,,normal,RSSSF
+2022-0032,Scherpenheuvel,Maximiliano Ciarnello 45+,,,normal,RSSSF
+2022-0032,Scherpenheuvel,Maximiliano Ciarnello 45+,57,,normal,RSSSF
+2022-0033,S.U.B.T.,Djurson Pieters,2,,normal,RSSSF
+2022-0033,S.U.B.T.,Evelio Condumi Ororio,19,,normal,RSSSF
+2022-0033,Centro Dominguito,Ashar Bernardus,72,,normal,RSSSF
+2022-0033,Centro Dominguito,Ivanny Calvenhoven,78,,normal,RSSSF
+2022-0034,Victory Boys,Thahir Gerard,90,,normal,RSSSF
+2022-0034,Undeba,Charles Martina,65,,normal,RSSSF
+2022-0035,Jong Holland,Jurensley Martina,44,,normal,RSSSF
+2022-0035,Jong Holland,Shurwendel Roosje,75,,normal,RSSSF
+2022-0035,Jong Holland,Uriel Mook Linares 90+,,,normal,RSSSF
+2022-0036,Jong Holland,Gaspard Jean-Baptiste,1,,normal,RSSSF
+2022-0036,Jong Holland,Gaspard Jean-Baptiste,13,,normal,RSSSF
+2022-0036,Jong Holland,Jurensly Matina,74,,normal,RSSSF
+2022-0036,S.U.B.T.,Trumaine Lichtenberg,86,,normal,RSSSF
+2022-0037,Centro Barber,Oscar Vegas,35,,normal,RSSSF
+2022-0037,Centro Barber,Naigel Valorian,76,,normal,RSSSF
+2022-0037,Centro Barber,Darlĳson Ellensburg 90+,,,normal,RSSSF
+2022-0038,Scherpenheuvel,Nicolas Rocha Gómez,81,,normal,RSSSF
+2022-0038,Centro Dominguito,Ashar Bernardus,56,,normal,RSSSF
+2022-0040,Jong Colombia,Sugently Martha,4,,normal,RSSSF
+2022-0040,Jong Colombia,Lisandro Koeiman,55,,normal,RSSSF
+2022-0040,Sithoc,Ruchendro Kierindongo,57,,normal,RSSSF
+2022-0041,Victory Boys,Jediael Jansen,73,,normal,RSSSF
+2022-0041,Victory Boys,Vinsley Cathalina,87,,normal,RSSSF
+2022-0041,Victory Boys,Luidjino Hojer 90+,,,normal,RSSSF
+2022-0041,Sithoc,Jamian de Kaster,85,,normal,RSSSF
+2022-0042,Undeba,Rayden Winklaar,22,,normal,RSSSF
+2022-0042,Centro Dominguito,Ashar Bernardus,42,,normal,RSSSF
+2022-0042,Centro Dominguito,Ashar Bernardus,53,,normal,RSSSF
+2022-0043,Jong Holland,Shurwendel Roosje,75,,normal,RSSSF
+2022-0044,S.U.B.T.,Djurson Pieters,20,,normal,RSSSF
+2022-0044,S.U.B.T.,Trevor Martier,37,,normal,RSSSF
+2022-0044,Jong Colombia,Sidney Kastaneer,14,,normal,RSSSF
+2022-0044,Jong Colombia,Frenly Servania,57,,normal,RSSSF
+2022-0045,Inter Willemstad,Mirco Colina jr,46,,normal,RSSSF
+2022-0045,Inter Willemstad,Mirco Colina jr,88,,normal,RSSSF
+2022-0045,Inter Willemstad,Rudrick Pop,90,2,normal,RSSSF
+2022-0046,Undeba,Shurvey Delando,36,,normal,RSSSF
+2022-0046,Jong Holland,Jurensley Martina,54,,normal,RSSSF
+2022-0047,Inter Willemstad,Stallone Isenia,52,,normal,RSSSF
+2022-0047,Centro Barber,Randall Winklaar,34,,normal,RSSSF
+2022-0047,Centro Barber,Randall Winklaar,60,,normal,RSSSF
+2022-0049,Victory Boys,Ro-Anne Luciana,23,,normal,RSSSF
+2022-0049,Jong Colombia,Mygyrelly Hieronimus,66,,normal,RSSSF
+2022-0049,Jong Colombia,Sidney Kastaneer,85,,normal,RSSSF
+2022-0050,Centro Dominguito,Christopher Martha,1,,normal,RSSSF
+2022-0050,Centro Dominguito,Christopher Martha,45,,normal,RSSSF
+2022-0050,Centro Dominguito,Kevin Cĳntje,7,,normal,RSSSF
+2022-0050,Centro Dominguito,Shurendric Fransinet,28,,normal,RSSSF
+2022-0050,Sithoc,Ruchendro Kierindongo,2,,normal,RSSSF
+2022-0050,Sithoc,Michel Deonicio,73,,normal,RSSSF
+2022-0051,Jong Colombia,Sidney Kastaneer,17,,normal,RSSSF
+2022-0052,Sithoc,Jamian de Kaster,86,,normal,RSSSF
+2022-0053,Centro Barber,Naigel Valorian,2,,normal,RSSSF
+2022-0053,S.U.B.T.,Evelio Cundumi Ororio,20,,normal,RSSSF
+2022-0054,Jong Holland,Daniel Rosa,5,,normal,RSSSF
+2022-0054,Jong Holland,Ethelbert Daal,9,,normal,RSSSF
+2022-0054,Jong Holland,Jurensley Martina,82,,normal,RSSSF
+2022-0054,Inter Willemstad,Gior Selassa,22,,normal,RSSSF
+2022-0055,Scherpenheuvel,Hezio Carvalho Martins Silva Netto,23,,normal,RSSSF
+2022-0055,Scherpenheuvel,Maximiliano Carniello,25,,normal,RSSSF
+2022-0055,Scherpenheuvel,Maximiliano Carniello,68,,normal,RSSSF
+2022-0055,Scherpenheuvel,Nicolas Rocha Gómez,31,,normal,RSSSF
+2022-0056,Jong Holland,Sidney Kroonstad,81,,normal,RSSSF
+2022-0056,Jong Holland,Uriel Mook Linares,90,1,normal,RSSSF
+2022-0057,Inter Willemstad,Gior Selassa,65,,normal,RSSSF
+2022-0057,Jong Colombia,Xairo Belioso,44,,normal,RSSSF
+2022-0058,Sithoc,Rayngel Boelbaai,20,,normal,RSSSF
+2022-0059,Centro Dominguito,Shurendric Fransinet,53,,normal,RSSSF
+2022-0059,Centro Dominguito,Ivanny Calvenhoven,86,,normal,RSSSF
+2022-0060,Undeba,Rayden Winklaar,76,,normal,RSSSF
+2022-0060,Centro Barber,Keiner Vides Landero,30,,normal,RSSSF
+2022-0060,Centro Barber,Keiner Vides Landero,37,,normal,RSSSF
+2022-0061,Centro Barber,Naigel Valorian,27,,normal,RSSSF
+2022-0062,Jong Holland,Shardison Clarissa,52,,normal,RSSSF
+2022-0062,Victory Boys,Bryan Scheidelaar,7,,normal,RSSSF
+2022-0064,Sithoc,Michel Deonicio,72,,normal,RSSSF
+2022-0065,Inter Willemstad,Stallone Isenia,29,,normal,RSSSF
+2022-0065,Inter Willemstad,Stallone Isenia,80,,normal,RSSSF
+2022-0066,Scherpenheuvel,Nicolas Rocha Gómez,22,,normal,RSSSF
+2022-0067,Undeba,Zjurdiëne Laken,36,,normal,RSSSF
+2022-0068,Victory Boys,Cedricson Antonio,3,,normal,RSSSF
+2022-0068,Victory Boys,Vinsley Cathalina,70,,normal,RSSSF
+2022-0068,Inter Willemstad,Rudrick Pop,72,,normal,RSSSF
+2022-0069,Sithoc,Jamian de Kaster,13,,normal,RSSSF
+2022-0069,Centro Barber,Darlyson Ellensburg,81,,normal,RSSSF
+2022-0069,Centro Barber,José Hernández Acuña,84,,normal,RSSSF
+2022-0069,Centro Barber,Naigel Valorian,87,,normal,RSSSF
+2022-0070,Centro Dominguito,Ivanny Calvenhoven,21,,normal,RSSSF
+2022-0070,Jong Holland,Jurensly Martina,30,,normal,RSSSF
+2022-0070,Jong Holland,Jurensly Martina,43,,normal,RSSSF
+2022-0071,S.U.B.T.,Evelio Condumi Ororio,34,,normal,RSSSF
+2022-0071,S.U.B.T.,Evelio Condumi Ororio,44,,normal,RSSSF
+2022-0071,S.U.B.T.,Christian Pop,90,,normal,RSSSF
+2022-0071,Victory Boys,Emmanuel Gómez Lugo,27,,normal,RSSSF
+2022-0072,Jong Holland,Danel Rosa,66,,normal,RSSSF
+2022-0073,Scherpenheuvel,Maximilliano Ciarniell,4,,normal,RSSSF
+2022-0073,Scherpenheuvel,Maximilliano Ciarniell,59,,normal,RSSSF
+2022-0073,Scherpenheuvel,Maximilliano Ciarniell,80,,normal,RSSSF
+2022-0073,Scherpenheuvel,Na-Jir Peny,39,,normal,RSSSF
+2022-0073,Undeba,Fransjelon Andrea,89,,normal,RSSSF
+2022-0074,Centro Barber,Darlĳson Ellensburg,14,,normal,RSSSF
+2022-0075,Inter Willemstad,Rudrick Pop,78,,normal,RSSSF
+2022-0075,Inter Willemstad,Mirco Colina Jr,83,,normal,RSSSF
+2022-0076,Sithoc,Maikel Pinedo,62,,normal,RSSSF
+2022-0076,Inter Willemstad,Ruensley Leuteria,54,,normal,RSSSF
+2022-0076,Inter Willemstad,Dwaylon Maria,77,,normal,RSSSF
+2022-0077,Centro Dominguito,Shurendric Fransinet,36,,normal,RSSSF
+2022-0077,Centro Dominguito,Ivanny Calvenhoven,60,,normal,RSSSF
+2022-0077,S.U.B.T.,Djurson Pieters,11,,normal,RSSSF
+2022-0077,S.U.B.T.,Dayron Boelĳn,37,,normal,RSSSF
+2022-0079,Undeba,Norvianel Naar,90,,normal,RSSSF
+2022-0079,Victory Boys,Heider Suárez Ospina,34,,normal,RSSSF
+2022-0080,Jong Colombia,Sidney Kastaneer,21,,normal,RSSSF
+2022-0080,Jong Holland,Davidson Rosa,25,,normal,RSSSF
+2022-0080,Jong Holland,Edriel Maria,76,,normal,RSSSF
+2022-0081,Jong Colombia,Sidney Kastaneer,8,,normal,RSSSF
+2022-0081,Jong Colombia,Lisandro Koeiman,14,,normal,RSSSF
+2022-0082,Victory Boys,David Sambo,74,,normal,RSSSF
+2022-0082,Centro Barber,José Hernández Acuña,49,,normal,RSSSF
+2022-0082,Centro Barber,Jeandrick Hugo,68,,normal,RSSSF
+2022-0083,Undeba,Norvianel Naar,85,,normal,RSSSF
+2022-0084,S.U.B.T.,Joshua Lourens,19,,normal,RSSSF
+2022-0084,Jong Holland,Alrick Pantophlet,83,,normal,RSSSF
+2022-0085,Scherpenheuvel,Stalin López Rodríguez,24,,normal,RSSSF
+2022-0086,Centro Barber,Randel Winklaar,9,,normal,RSSSF
+2022-0086,Centro Barber,Randel Winklaar,63,,normal,RSSSF
+2022-0086,Centro Barber,Gedion Kook,60,,normal,RSSSF
+2022-0086,Jong Holland,Bjorn Fidanque,19,,normal,RSSSF
+2022-0086,Jong Holland,Bjorn Fidanque,40,,normal,RSSSF
+2022-0087,Centro Dominguito,Kevin Cĳntje,39,,normal,RSSSF
+2022-0087,Centro Dominguito,Gedison Zink,87,,normal,RSSSF
+2022-0087,Undeba,Norvianel Naar,17,,normal,RSSSF
+2022-0087,Undeba,Norvianel Naar,73,,normal,RSSSF
+2022-0087,Undeba,Roderick Bolĳn,66,,normal,RSSSF
+2022-0087,Undeba,Roderick Bolĳn,71,,normal,RSSSF
+2022-0088,Victory Boys,Edier Olaya Ortiz,63,,normal,RSSSF
+2022-0090,Inter Willemstad,Ruensley Leuteria,18,,normal,RSSSF
+2022-0090,Inter Willemstad,Nicky Merite,32,,normal,RSSSF
+2022-0091,Jong Holland,Kentz Suly,9,,normal,RSSSF
+2022-0091,Jong Holland,Jurensley Martina,24,,normal,RSSSF
+2022-0092,Centro Barber,Darlĳson Ellensburg,32,,normal,RSSSF
+2022-0092,Centro Barber,Randall Winklaar 90+,,,normal,RSSSF
+2022-0092,Inter Willemstad,Micro Colina jr,15,,normal,RSSSF
+2022-0092,Inter Willemstad,Rudrick Pop,87,,normal,RSSSF
+2022-0093,Jong Colombia,Frenly Servania 90+,,,normal,RSSSF
+2022-0094,Jong Holland,Kentz Suly,22,,normal,RSSSF
+2022-0094,Jong Holland,Jurensley Martina,87,,normal,RSSSF
+2022-0095,Jong Colombia,Jervine Mook,30,,normal,RSSSF
+2022-0096,Scherpenheuvel,Remsley Boelĳn,4,,normal,RSSSF
+2022-0096,Centro Barber,Darlĳson Ellensburg,68,,normal,RSSSF
+2022-0097,Centro Dominguito,Douglas Bracho Rivas,23,,normal,RSSSF
+2022-0097,Centro Dominguito,Gedison Zink,90,,normal,RSSSF
+2022-0097,Centro Barber,Randall Winklaar,35,,normal,RSSSF
+2022-0098,Jong Colombia,Djarston Torbed,1,,normal,RSSSF
+2022-0098,Jong Colombia,Xairo Belioso,22,,normal,RSSSF
+2022-0098,Jong Holland,Davidson Rosa,13,,normal,RSSSF
+2022-0098,Jong Holland,Davidson Rosa,67,,normal,RSSSF
+2022-0099,Inter Willemstad,Mirco Colina jr,62,,normal,RSSSF
+2022-0099,Scherpenheuvel,Stalin López Rodríguez,40,,normal,RSSSF
+2022-0100,Scherpenheuvel,Nicolas Rocha Gómez,5,,normal,RSSSF
+2022-0100,Scherpenheuvel,Remsley Boelĳn,10,,normal,RSSSF
+2022-0100,Centro Dominguito,Christopher Martha,62,,normal,RSSSF
+2022-0101,Inter Willemstad,Ruensley Leuteria,3,,normal,RSSSF
+2022-0101,Inter Willemstad,Rudrick Pop,21,,normal,RSSSF
+2022-0101,Inter Willemstad,Rudrick Pop,79,,normal,RSSSF
+2022-0101,Jong Colombia,Lisandro Koeiman,,,normal,RSSSF
+2022-0102,Jong Holland,Ethelbert Daal,10,,normal,RSSSF
+2022-0102,Jong Holland,Jurensley Martina 90+,,,normal,RSSSF
+2022-0103,Centro Dominguito,Rayshenel Justiana,21,,normal,RSSSF
+2022-0103,Inter Willemstad,Ruensley Leuteria,52,,normal,RSSSF
+2022-0104,Jong Holland,Alrick Pantophlet,64,,normal,RSSSF
+2022-0104,Scherpenheuvel,J. Moreno,20,,normal,RSSSF
+2022-0104,Scherpenheuvel,J. Moreno,22,,normal,RSSSF
+2022-0104,Scherpenheuvel,Remsley Boelĳn,57,,normal,RSSSF
+2022-0105,Centro Barber,Darlĳson Ellensburg,23,,normal,RSSSF
+2022-0105,Centro Barber,Jeandrick Hugo,44,,normal,RSSSF
+2022-0105,Jong Colombia,G. Elias,66,,normal,RSSSF
+2022-0106,Jong Holland,Jurensley Martina,22,,normal,RSSSF
+2022-0106,Jong Holland,Jurensley Martina,70,,normal,RSSSF
+2022-0106,Jong Holland,Davidson Rosa 45+,,,normal,RSSSF
+2022-0106,Inter Willemstad,Mirco Colina jr,49,,normal,RSSSF
+2022-0107,Jong Colombia,Lisandro Koeiman,28,,normal,RSSSF
+2022-0108,Inter Willemstad,Huub Schuit 90+,,,normal,RSSSF
+2022-0108,Jong Colombia,Sugently Martha,25,,normal,RSSSF
+2022-0109,Jong Holland,Jurensley Martina 90+,,,normal,RSSSF
+2022-0109,Scherpenheuvel,Nicolas Rocha Gómez,63,,normal,RSSSF
+2022-0110,Inter Willemstad,Rudrick Pop,49,,normal,RSSSF
+2022-0110,Inter Willemstad,Mirco Colina jr,73,,normal,RSSSF
+2022-0110,Scherpenheuvel,Ramsley Boelĳn,1,,normal,RSSSF
+2022-0110,Scherpenheuvel,Nicolas Rocha Gómez,82,,normal,RSSSF
+2022-0111,Jong Colombia,J. Zimmerman,40,,normal,RSSSF
+2022-0111,Jong Holland,Bjorn Fidanque,26,,normal,RSSSF
+2022-0112,Jong Holland,Shurwendel Roosje,11,,normal,RSSSF
+2022-0112,Jong Holland,Shurwendel Roosje,81,,normal,RSSSF
+2022-0112,Jong Holland,Jurensley Martina,31,,normal,RSSSF
+2022-0112,Jong Holland,Davidson Rosa,48,,normal,RSSSF
+2022-0112,Jong Colombia,Djarston Torbed,79,,normal,RSSSF
+2025-26-0112,Inter Willemstad,Michelangelo Beers,12,,normal,RSSSF
