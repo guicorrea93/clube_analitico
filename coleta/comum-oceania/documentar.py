@@ -26,8 +26,8 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["nzl-1", "tah-1", "ncl-1", "fij-1", "png-1", "sol-1", "van-1", "cok-1"]   # as competições da Oceania, na ordem da coleta (nzl-1, tah-1, ...)
-PAIS: dict[str, str] = {"nzl-1": "nzl", "tah-1": "tah", "ncl-1": "ncl", "fij-1": "fij", "png-1": "png", "sol-1": "sol", "van-1": "van", "cok-1": "cok"}   # slug -> sufixo do clubes_<pais>.py
+LIGAS: list[str] = ["nzl-1", "tah-1", "ncl-1", "fij-1", "png-1", "sol-1", "van-1", "cok-1", "sam-1"]   # as competições da Oceania, na ordem da coleta (nzl-1, tah-1, ...)
+PAIS: dict[str, str] = {"nzl-1": "nzl", "tah-1": "tah", "ncl-1": "ncl", "fij-1": "fij", "png-1": "png", "sol-1": "sol", "van-1": "van", "cok-1": "cok", "sam-1": "sam"}   # slug -> sufixo do clubes_<pais>.py
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -97,6 +97,16 @@ PENDENCIAS: dict[str, list[str]] = {
         "dão Tupapa Maraerenga.",
         "Jogos sem placar na página em 2017, 2023 e 2026 (8 em 2026).",
         "Autores dos gols quase nenhum; artilheiros, cartões, estádio e público não coletados.",
+    ],
+    "sam-1": [
+        "1979-1983, 1997, 1998, 2006, 2011/12 e 2013/14 só com o campeão; 1984, 1985 e 2012/13 só a tabela; 1999-2003, "
+        "2005, 2007, 2008 e 2014/15-2017 com parte dos jogos; 1986-1996 sem campeão conhecido (não entram).",
+        "Campeão por critério que muda: playoff entre campeões (1997-1999), líder da liga (2001), ANZ Cup (2003), final do "
+        "playoff (2006, 2007), tabela somada (2024; o Lupe ole Soaga ganhou a final).",
+        "2005: o Tuanaimoto Breeze tratado como o Lepea (decisão do Guilherme; a RSSSF de 2005 tem dúvida e o ogol separa).",
+        "2026: a Wikipédia em espanhol dá o Lupe ole Soaga; vale a RSSSF (Vaipuna).",
+        "Cidade (vila) desconhecida de vários clubes; autores dos gols só em 2004; artilheiros, cartões, estádio e público "
+        "não coletados.",
     ],
 }
 

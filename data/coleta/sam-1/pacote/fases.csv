@@ -1,0 +1,35 @@
+temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
+1984,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
+1999,1,Grupo do título,liga,,pontos_corridos,"os 8 primeiros, turno único; o 1º é o campeão"
+2000,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
+2001,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
+2002,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
+2003,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
+2004,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
+2005,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
+2007,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
+2007,2,Final,mata_mata,,jogo_unico,
+2008,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
+2009/10,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
+2010/11,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
+2012/13,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
+2014/15,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
+2016,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
+2017,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
+2018,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
+2019,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
+2020,1,Fase regular,liga,,pontos_corridos,todos contra todos; os 8 primeiros vão à fase final
+2020,2,Quartas de final,mata_mata,,jogo_unico,
+2020,3,Semifinal,mata_mata,,jogo_unico,
+2020,4,Disputa do 3º lugar,mata_mata,,jogo_unico,
+2020,5,Final,mata_mata,,jogo_unico,
+2021,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
+2022,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
+2023,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
+2024,1,Fase regular,liga,,pontos_corridos,todos contra todos; os 8 primeiros vão à fase final
+2024,2,Fase de grupos,liga,,pontos_corridos,"os 8 primeiros da fase regular em dois grupos (1º, 3º, 5º e 7º; 2º, 4º, 6º e 8º); os 2 primeiros de cada às semifinais"
+2024,3,Semifinal,mata_mata,,jogo_unico,
+2024,4,Final,mata_mata,,jogo_unico,
+2025,1,Fase regular,liga,,pontos_corridos,todos contra todos; os 8 primeiros vão à fase final
+2025,2,Grupo do título,liga,,pontos_corridos,"os 8 primeiros, turno único; o 1º é o campeão"
+2026,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão

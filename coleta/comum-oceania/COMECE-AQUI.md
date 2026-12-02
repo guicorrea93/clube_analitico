@@ -39,6 +39,7 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 | `sol-1` Salomonense | 25 (2000–2025, sem 2012/13; 21 com jogos) | 1.464 | 62 | "Campeonato Salomonense (sol-1)", no GitHub | não |
 | `van-1` Vanuatuense | 16 (2010–2026, sem 2017 e 2022; duas em 2023) | 259 | 78 | "Campeonato Vanuatuense (van-1)" | não |
 | `cok-1` Cookense | 53 (1950–2026; 1950-1991 não oficiais; 28 com jogos) | 817 | 11 | "Campeonato Cookense (cok-1)" | não |
+| `sam-1` Samoano | 36 (1979–2026, sem 1986-96; 23 com jogos) | 1451 | 41 | "Campeonato Samoano (sam-1)" | não |
 
 Números de gols, conferência e cobertura: `coleta/comum-oceania/documentacao/` (gerada por `documentar.py`). Detalhe edição a
 edição: `docs/coleta/nzl-1.md`.
@@ -62,8 +63,8 @@ mais, como manda o plano).
 | 6 | 160 | Vanuatu | 1005,90 | `van-1` | pronto (02/12, commit "Campeonato Vanuatuense (van-1)") |
 | 7 | 167 | Papua-Nova Guiné | 969,14 | `png-1` | pronto (60aaa017) |
 | 8 | 188 | Ilhas Cook | 877,87 | `cok-1` | pronto (02/12, commit "Campeonato Cookense (cok-1)") |
-| 9 | 189 | Samoa | 876,41 | `sam-1` | **próximo** (escopo antes) |
-| 10 | 191 | Samoa Americana | 871,61 | `asa-1` | falta |
+| 9 | 189 | Samoa | 876,41 | `sam-1` | pronto (02/12, commit "Campeonato Samoano (sam-1)") |
+| 10 | 191 | Samoa Americana | 871,61 | `asa-1` | **próximo** (escopo antes) |
 | 11 | 198 | Tonga | 835,64 | `tga-1` | falta |
 | — | — | Tuvalu, Kiribati | sem ranking (não são da FIFA) | `tuv-1`, `kir-1` | só no fim da fase 1, se houver fonte |
 
@@ -92,9 +93,11 @@ Depois da fase 1 inteira: fase 2 (copas nacionais, `<pais>-copa`) na mesma ordem
    `docs/coleta/pedidos-oceania.md`. **A confirmar com ele:** o campeão de 2016 e 2018 (ver "Vanuatu: escopo").
    Campeão de 2016 e 2018: o Guilherme respondeu só "ok" (fica a lista do nacional).
 9. **Ilhas Cook (`cok-1`): pacote pronto em 02/12** (escopo aprovado; decisões abaixo, em "Ilhas Cook: escopo"); teste de
-   carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`. **Próxima: Samoa (`sam-1`)**, com pesquisa a fundo e escopo
+   carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`; no GitHub (edda2b6a).
+10. **Samoa (`sam-1`): pacote pronto em 02/12** (escopo aprovado; decisões abaixo, em "Samoa: escopo"); teste de carga OK;
+   recado no fim de `docs/coleta/pedidos-oceania.md`. **Próxima: Samoa Americana (`asa-1`)**, com pesquisa a fundo e escopo
    antes.
-10. Depois, na ordem do ranking (tabela acima): `asa-1`, `tga-1`; Tuvalu e Kiribati só no fim.
+11. Depois, na ordem do ranking (tabela acima): `tga-1`; Tuvalu e Kiribati só no fim.
 
 ### Decisões do Guilherme (23/11)
 
@@ -183,6 +186,28 @@ Depois da fase 1 inteira: fase 2 (copas nacionais, `<pais>-copa`) na mesma ordem
 - Fontes: RSSSF em `tablesc/` (cookchamp; os arquivos de 1999 a 2006 têm o nome do ano seguinte: cook00 = 1999/00, cook01 =
   2000 ... cook06 = 2005, cook06a = 2006; cook09 = 2009, de 2010 em diante cookAAAA); ogol "Liga Ilhas Cook" (1691; jogos de 2009 a 2026,
   sem 2016 e 2023); CIFA (lista de campeões 1992-2023).
+
+### Samoa: escopo (aprovado pelo Guilherme em 02/12/2026, depois de pesquisa a fundo)
+
+- `sam-1` = a Samoa National League (a liga de Upolu, a ilha da capital), de 1979 a 2026, pela lista de campeões da RSSSF;
+  1986-1996 sem campeão conhecido (não entram); fora a liga de Savai'i, as copas (fase 2), a 2ª divisão, a liga feminina e
+  os torneios entre ilhas.
+- Campeões pela lista da RSSSF (bate com a Wikipédia): 1997-1999 pelo playoff entre campeões; 2000 Titavi (combinado de
+  elite, como clube); 2001 Sogi (líder da liga); 2003 Lepea (ANZ Cup; a Premier League foi do Sogi); 2006 e 2007 pela final;
+  2019 Lupe ole Soaga (temporada interrompida pelo sarampo, campeão declarado); 2024 Vaipuna (tabela somada; o Lupe ganhou o
+  mata-mata, na observação); 2026 Vaipuna (a Wikipédia em espanhol dá o Lupe: conferir).
+- 2005: o Tuanaimoto Breeze é o Lepea com outro nome (Wikipédia e nota da RSSSF de 2004; a RSSSF de 2005 tem dúvida e o
+  ogol separa).
+- Jogos completos em 2003, 2004, 2009/10, 2010/11 e 2018-2026 (RSSSF, mais completa que o ogol); "jogos incompletos" ou só
+  a tabela em 1984, 1985, 1999-2002, 2005, 2008, 2012/13 e 2014/15-2017; o resto só o campeão. Pontuação 2-1-0 em 1984,
+  1985, 1999, 2000 e 2002; 3-1-0 nos demais.
+- Clubes: "Kiwi" (Vailima Kiwi), "Sogi" (Goldstar Sogi), "Lepea" (Strickland Brothers, Tuanaimoto Breeze), "Lupe ole
+  Soaga", "Moaula United", "Vaivase-Tai" (o Vaivase-Uta é outro), "Vaitele-Uta" (BSL Vaitele Uta); "Samoa U-20" (2000);
+  homônimos: "Cruz Azul (Samoa)", "Central United (Samoa)", "Marist (Samoa)".
+- Fontes: RSSSF em `tabless/` (samoachamp; o arquivo nem sempre é o ano da temporada: samoa2010 = 2009/10, samoa2011 =
+  2010/11, samoa2013 = 2012/13, samoa2015 = 2014/15, samoa2023 = 2022, samoa2024 = 2023, samoa2025 = 2024, samoa2025a =
+  2025; sem páginas para 1979-83, 1986-96, 2011/12 e 2013/14); ogol "Liga Samoa" (2875; rótulos deslocados; jogos só em
+  2010/11 e 2018-2023); site da federação invadido (não usar).
 
 ### Como a NZ foi feita (modelo para as próximas)
 
@@ -285,6 +310,12 @@ módulos de cada competição está em `coleta/comum-sulamerica/COMECE-AQUI.md`,
   - coluna `oficial` = "não" em `edicoes.csv` para 1950-1991 (o carregador lê pelo nome);
   - tabelas do meio da temporada nas edições antigas (2002, 2006, 2008) ficam fora (`TABELAS_FORA`) para não darem vice;
   - o ogol às vezes devolve outra página (limite de ritmo): rode `baixar_ogol.py <temporada>` de novo.
+- **Samoa (02/12):**
+  - apóstrofo no meio do nome do mandante ("Moata'a", "Fa'atoia") era lido como minuto e o jogo sumia: `ler.linhas` tira o
+    apóstrofo entre letras (o nome de exibição continua com ele);
+  - W.O. escrito "A w/o B" (vitória do primeiro) e "A o/w B" (do segundo): `ler.linhas` troca por "wp-lp"/"lp-wp";
+  - título dividido (1981): coluna `co_campeao` em `edicoes.csv` (logo depois de `vice`), `ler.CO_CAMPEOES`;
+  - temporadas com parte dos jogos levam "parte dos jogos" no `incompleta` (a conferência pula a tabela).
 - `_junta` (importadores do Taiti, da Nova Caledônia e de Fiji) agora copia a tabela antes de juntar os pedaços (antes
   alterava a original).
 - **Nova Caledônia (24/11):**

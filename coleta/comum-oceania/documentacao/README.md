@@ -13,7 +13,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Papua-Nova-Guineense | 19 (2006–2026) | 0 | 1336 | 541 | 0 | 78 | 15 / 3 | sim | be5a77d6 | 0 | [png-1](png-1.md) |
 | Campeonato Salomonense | 25 (2000–2025) | 4 | 1464 | 104 | 0 | 62 | 16 / 4 | sim | be5a77d6 | 0 | [sol-1](sol-1.md) |
 | Campeonato Vanuatuense | 16 (2010–2026) | 2 | 259 | 57 | 0 | 78 | 12 / 1 | sim | ee9a12f0 | 0 | [van-1](van-1.md) |
-| Campeonato Cookense | 53 (1950–2026) | 25 | 817 | 0 | 0 | 11 | 17 / 1 | não | — | 0 | [cok-1](cok-1.md) |
+| Campeonato Cookense | 53 (1950–2026) | 25 | 817 | 0 | 0 | 11 | 17 / 1 | sim | edda2b6a | 0 | [cok-1](cok-1.md) |
+| Campeonato Samoano | 36 (1979–2026) | 13 | 1451 | 23 | 0 | 41 | 11 / 1 | não | — | 0 | [sam-1](sam-1.md) |
 
 ## Pendências de todas as competições
 
@@ -55,6 +56,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **cok-1:** 1999: Avatiu pela RSSSF, pelo artigo da temporada na Wikipédia e pelo ogol; a lista da federação e a da Wikipédia dão Tupapa Maraerenga.
 - **cok-1:** Jogos sem placar na página em 2017, 2023 e 2026 (8 em 2026).
 - **cok-1:** Autores dos gols quase nenhum; artilheiros, cartões, estádio e público não coletados.
+- **sam-1:** 1979-1983, 1997, 1998, 2006, 2011/12 e 2013/14 só com o campeão; 1984, 1985 e 2012/13 só a tabela; 1999-2003, 2005, 2007, 2008 e 2014/15-2017 com parte dos jogos; 1986-1996 sem campeão conhecido (não entram).
+- **sam-1:** Campeão por critério que muda: playoff entre campeões (1997-1999), líder da liga (2001), ANZ Cup (2003), final do playoff (2006, 2007), tabela somada (2024; o Lupe ole Soaga ganhou a final).
+- **sam-1:** 2005: o Tuanaimoto Breeze tratado como o Lepea (decisão do Guilherme; a RSSSF de 2005 tem dúvida e o ogol separa).
+- **sam-1:** 2026: a Wikipédia em espanhol dá o Lupe ole Soaga; vale a RSSSF (Vaipuna).
+- **sam-1:** Cidade (vila) desconhecida de vários clubes; autores dos gols só em 2004; artilheiros, cartões, estádio e público não coletados.
 
 ## Próximas competições
 

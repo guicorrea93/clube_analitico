@@ -297,3 +297,36 @@ Pedido: recarregar `nzl-1`, `tah-1`, `ncl-1`, `fij-1`, `png-1` e `sol-1` no pró
 7. **Onde a revisão deve olhar primeiro:** 1999 (Avatiu x Tupapa); as edições antigas com parte dos jogos (o vice só onde a
    fonte dá); os times B de 2000; a fusão de nomes Arorangi/Puaikura em 2001 (a página usa os dois).
 8. **Próxima competição:** Samoa (`sam-1`), pela ordem do ranking FIFA, com pesquisa a fundo e escopo antes.
+
+## Recado de fim de coleta — sam-1 — 02/12/2026
+
+1. **O que foi feito:** Campeonato Samoano (`sam-1`), a Samoa National League (a liga de Upolu): 36 edições (1979 a
+   2026; 1986-1996 sem campeão conhecido não entram), 23 com jogos; 1451 jogos, 41 clubes, 7306 gols,
+   23 com autor, nenhum cartão. Fontes: RSSSF (lista de campeões e páginas por temporada), Wikipédia em inglês (2ª fonte
+   do campeão: bate em todos os anos) e ogol (datas e escudos, 2010/11 e 2018-2023; 19 dos 41 clubes).
+   Conferência: as tabelas fecham com a soma dos jogos, salvo 2009/10 (8 jogos sem placar na página, explicado); as
+   temporadas com parte dos jogos não são conferidas.
+2. **Commit:** o deste recado ("Coleta Oceania: Campeonato Samoano (sam-1)").
+3. **Teste de carga:** `sam-1: 36 edições, 1451 jogos, 41 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `sam-1`; país novo `SAM` (Samoa, OFC). Nunca foi à Copa: **falta a bandeira**;
+   - competição "Campeonato Samoano" (menu "Samoa · 1ª divisão"); pontuação 2-1-0 em 1984, 1985, 1999, 2000 e 2002 e 3-1-0
+     nos demais;
+   - **1981: título dividido** (coluna `co_campeao` = "SCOPA", com o Vaivase-Tai campeão);
+   - muitas edições só com o campeão ou com parte dos jogos ("jogos incompletos"); 2020 e 2024 com fase regular e mata-mata
+     dos 8 primeiros, 2025 com fase regular e turno dos 8 primeiros;
+   - 2024: o campeão (Vaipuna) é o da tabela somada de todas as fases; o Lupe ole Soaga ganhou a final e é o vice;
+   - "Samoa U-20" (a seleção sub-20, liga de 2000) e "Titavi" (combinado de elite, campeão de 2000) como clubes;
+   - região = ilha (Upolu), cidade = vila; escudos: calendários do ogol em `data/cache/ogol-sam-1/`.
+5. **Decisões** (Guilherme, 02/12, depois de pesquisa a fundo): `sam-1` = a liga de Upolu, de 1979 a 2026, pela lista de
+   campeões da RSSSF (igual à da Wikipédia), com os critérios de cada época (playoff entre campeões em 1997-1999, líder da
+   liga em 2001, ANZ Cup em 2003, final do playoff em 2006 e 2007, campeão declarado em 2019, tabela somada em 2024); o
+   Tuanaimoto Breeze (2005) é o Lepea; fora Savai'i, copas, 2ª divisão, liga feminina e torneios entre ilhas; homônimos:
+   "Central United (Samoa)" e "Cruz Azul (Samoa)". Correções com motivo em `coleta/sam-1/explicacoes.py`. Nada esperando o
+   Guilherme.
+6. **O que não deu para coletar:** jogos de 1979-1985, 1997, 1998, 2006, 2011/12 e 2013/14; parte dos jogos de 1999-2003,
+   2005, 2007, 2008 e 2014/15-2017; autores dos gols (só 2004), artilheiros, cartões, estádio e público; a vila de vários
+   clubes.
+7. **Onde a revisão deve olhar primeiro:** 2005 (Tuanaimoto Breeze = Lepea); 2024 (campeão pela tabela somada x final);
+   2026 (a Wikipédia em espanhol dá o Lupe ole Soaga); o Titavi e o sub-20 de 2000; a ordem dos eliminados em 2020 e 2024.
+8. **Próxima competição:** Samoa Americana (`asa-1`), pela ordem do ranking FIFA, com pesquisa a fundo e escopo antes.
