@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 38503 (38147 com placar); **gols:** 107692; **gols com autor:** 23849 (22%); **cartões:** 41134.
 - **Clubes:** 204; **artilheiros:** 19 edições com artilheiro (21 linhas, com empates).
 - **Classificação final:** 114 edições; **tabelas publicadas guardadas para conferência:** 2902 linhas.
-- **No banco:** sim; **último commit do pacote:** c8fef51f.
+- **No banco:** sim; **último commit do pacote:** b2412889.
 - **Observação da competição:** 2ª divisão argentina de 1899 a 2025, com o nome de cada época: Segunda División (1899-1910), Intermedia (1911-1926), Primera División B (1927-1932), Segunda División (1933-1948), Primera B (1949-1985), Nacional B (1986/87-1995/96), Primera B Nacional (1996/97-2018/19) e Primera Nacional (2019/20 em diante). Uma edição por título (lista de campeões da RSSSF): ligas rivais em 1912-1914, 1919-1926 e 1934; dois campeonatos em 1976; duas zonas em 2014. Times reservas campeões ou participantes entram como clube à parte ("<clube> (reservas)"). A AFA conta a história da Primera Nacional desde 1986/87; a Primera B antiga seguiu como Primera B Metropolitana (hoje a 3ª divisão).
 
 ## 2. Edições, fontes e regras
@@ -704,7 +704,7 @@ Identidades decididas (com o motivo):
 
 ## 9. Pendências e próximos passos
 
-- Coletada em 25/11 e 02/12/2026 (fase 3 do plano único, 1ª 2ª divisão pelo ranking FIFA). Ainda não está no banco.
+- Coletada em 25/11 e 02/12/2026 (fase 3 do plano único, 1ª 2ª divisão pelo ranking FIFA). No banco desde 02/12 (agente 1); a promoção contra a 1ª divisão virou fase de desempate no mesmo dia (b2412889).
 - Decisão a confirmar com o Guilherme: 1970 (a RSSSF dá o título ao Deportivo Morón, 1º da fase regular; a Wikipédia em inglês, ao Ferro Carril Oeste, que ganhou o grupo final e subiu). Ficou o da RSSSF.
 - 1906: a RSSSF dá o título aos reservas do Estudiantes (Buenos Aires); a Wikipédia, ao Estudiantes. Ficou o da RSSSF.
 - 28 edições sem jogos: 25 só com o campeão (sem página da RSSSF: 1899-1902, 1906-1916, Asociación de 1921-1926 e Amateurs de 1919) e 3 só com a tabela (Amateurs de 1920 a 1922). Pré-1927 com jogos só parciais (tabelas e finais). Fonte que resolveria: jornais da época.

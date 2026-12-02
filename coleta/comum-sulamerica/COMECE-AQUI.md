@@ -109,8 +109,8 @@ ranking abaixo, uma competição por vez, com proposta de escopo e ok do Guilher
 |---|---|---|---|---|
 | 1 | Argentina (2º) | pronta `arg-1` | pronta `arg-copa` | pronta `arg-2` (no GitHub, 02/12) |
 | 2 | Brasil (7º) | agente 2 | agente 2 | agente 2 |
-| 3 | Colômbia (10º) | pronta `col-1` | pronta `col-copa` | **próxima** `col-2` (escopo antes) |
-| 4 | Uruguai (20º) | pronta `uru-1` | pronta `uru-copa` | falta |
+| 3 | Colômbia (10º) | pronta `col-1` | pronta `col-copa` | pronta `col-2` (02/12, espera o ok do commit) |
+| 4 | Uruguai (20º) | pronta `uru-1` | pronta `uru-copa` | **próxima** `uru-2` (escopo antes) |
 | 5 | Equador (24º) | pronta `ecu-1` | pronta `ecu-copa` | falta |
 | 6 | Paraguai (31º) | pronta `par-1` | pronta `par-copa` | falta |
 | 7 | Venezuela (50º) | pronta `ven-1` | pronta `ven-copa` | falta |
@@ -241,6 +241,29 @@ abaixo são o histórico; o que está em aberto é esta lista.
     - Fontes achadas: RSSSF `arg2champ.html` (campeões), `arg2hist.html` (tabelas finais 1935-2006/07), uma página por
       temporada `arg2-YY.html` com jogos de 1927 a 2010 (antes de 1927 só tabelas); ESPN `arg.2` de 2007 a 2025; ogol e
       Wikipédia em espanhol para datas e conferência. Páginas de teste em `data/coleta/arg-2/rsssf/`.
+    - **Escopo da `col-2` (ok do Guilherme, 02/12/2026):** Categoría Primera B, 1991-2025 (antes de 1991 não houve 2ª
+      divisão nacional). Uma edição por título da lista da RSSSF (`col2champ.html`), 37 ao todo: 1995/96 e 1996/97
+      (calendário europeu), 1997 Adecuación à parte, 2021-I e 2021-II. Apertura e Finalización de cada ano são fases da
+      edição anual (como no `col-1`). A final extra de 2021 (Huila, campeão de 2020, x Quindío, campeão de 2021-I) é fase
+      de desempate da 2021-I, sem título à parte. Fontes: RSSSF (completa 2005-2010 e 2018; parcial 1996-2004; 1991-1995
+      só ordem final) e Wikipédia em espanhol (uma página por temporada: base onde a RSSSF não tem jogos, conferência
+      onde tem). Sem ESPN (não tem a Primera B). Edições com jogos incompletos entram com aviso no formato.
+      Amostras já baixadas: `data/coleta/col-2/rsssf/col2champ.html`, `data/coleta/col-2/wikipedia/es_*.txt`.
+    - **PRONTA (02/12/2026), espera o ok do commit.** Código em `coleta/col-2/`: edicoes (37; trechos da RSSSF, wiki,
+      wiki_fases = fases que vêm só da Wikipédia, tabelas, ranking), ler_rsssf (torneios do ano como prefixo da fase:
+      "Copa Concasa I", "Torneo I: Quadrangulares semifinais", "Apertura: Final"; formato "A - B 2-0" da Concasa II;
+      'GROUP "A"' com aspas; "Final Ranking" 1991-1998; campeões da col2champ), wikipedia_jogos (cópia da col-1 com pilha de
+      tabelas, molde "Partidos" fechado no fim da linha e as fases da Primera B), wiki_tabelas (tabelas "Clasificación"
+      das páginas: módulo Football table e tabela wiki; conferência dos anos da Wikipédia), clubes_col2 (regras antes da
+      col-copa e da col-1; reservas de 2002; identidade pelo artigo da Wikipédia es), campeoes_wiki (ficha das páginas),
+      conferir e importar adaptados, ver, baixar_wikipedia. Rodar `python coleta/col-2/importar.py` e `conferir.py [-v t]`.
+      Números: 37 edições (2 sem jogos: 1993 e 1994), 8.260 jogos, 89 clubes (13 reservas de 2002; 42 novos no banco),
+      614 gols com autor. Conferência: 17 edições fecham, 17 com divergência explicada (quase toda de 1 gol ou de tabela da
+      Wikipédia que não soma), 3 sem tabela (1993, 1994, 1998). Teste de carga OK. Vices a confirmar: 2002 (RSSSF Tolima
+      B x Wikipédia Alianza Petrolera) e 2025 (Cúcuta x Patriotas); ficaram os da RSSSF. Pendência: a col-copa separa Depor
+      FC e Atlético FC de Cali (mesmo artigo na Wikipédia); corrigir só com o ok do Guilherme.
+      Cuidados: `clubes_col2.py` tira as pastas da col-1 e da col-copa do `sys.path` depois do import (nomes de módulo
+      iguais); a classificação de quem só joga "Desempate" (promoção contra a 1ª, final extra de 2021) fica de fora.
 - **Ordem sugerida (24/11):** o Guilherme responde C1-C3 e avisa o agente 1 (A1); depois D2 e D3 (conferências de
   autores); depois D1, D4 e D5 conforme ele mandar; por último D6.
 

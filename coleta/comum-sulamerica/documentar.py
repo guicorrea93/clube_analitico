@@ -26,9 +26,9 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2"]
+LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2", "col-2"]
 PAIS = {"arg-1": "arg", "uru-1": "uru", "chi-1": "chi", "col-1": "col", "par-1": "par", "per-1": "per", "ecu-1": "ecu", "bol-1": "bol",
-        "ven-1": "ven", "arg-2": "arg2"}
+        "ven-1": "ven", "arg-2": "arg2", "col-2": "col2"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -142,7 +142,8 @@ PENDENCIAS: dict[str, list[str]] = {
         "Artilheiros de 1974 e depois de 2007/08 só pela Wikipédia em inglês (a lista da RSSSF não tem).",
     ],
     "arg-2": [
-        "Coletada em 25/11 e 02/12/2026 (fase 3 do plano único, 1ª 2ª divisão pelo ranking FIFA). Ainda não está no banco.",
+        "Coletada em 25/11 e 02/12/2026 (fase 3 do plano único, 1ª 2ª divisão pelo ranking FIFA). No banco desde 02/12 "
+        "(agente 1); a promoção contra a 1ª divisão virou fase de desempate no mesmo dia (b2412889).",
         "Decisão a confirmar com o Guilherme: 1970 (a RSSSF dá o título ao Deportivo Morón, 1º da fase regular; a Wikipédia "
         "em inglês, ao Ferro Carril Oeste, que ganhou o grupo final e subiu). Ficou o da RSSSF.",
         "1906: a RSSSF dá o título aos reservas do Estudiantes (Buenos Aires); a Wikipédia, ao Estudiantes. Ficou o da RSSSF.",
@@ -151,6 +152,20 @@ PENDENCIAS: dict[str, list[str]] = {
         "Fonte que resolveria: jornais da época.",
         "Divergências que ficam: quase todas de 1 gol ou de um jogo que falta na página (explicadas edição a edição no "
         "relatório); sem 3ª fonte antes de 2008 (a ESPN de 2007 só tem os jogos agendados).",
+    ],
+    "col-2": [
+        "Coletada em 02/12/2026 (fase 3 do plano único, 2ª divisão da Colômbia, 3ª no ranking FIFA da CONMEBOL). Ainda não "
+        "está no banco.",
+        "Vices a confirmar com o Guilherme: 2002 (RSSSF: Deportes Tolima B, finalista; Wikipédia: Alianza Petrolera, que "
+        "separa o título da Primera B do torneio de reservas) e 2025 (RSSSF: Cúcuta; Wikipédia: Patriotas). Ficaram os da RSSSF.",
+        "Sem jogos: 1993 e 1994 (só a ordem final da RSSSF). Jogos parciais: 1991, 1992 e 1995 (Wikipédia, com tabelas que "
+        "não fecham com os próprios resultados), 1995/96 (a RSSSF tem 10 das 13 datas da Copa Concasa I), 1996/97 (jogos "
+        "\"Unk\" sem placar; a Concasa II só com tabelas), 1997-1999 (só as fases finais), 2002 e 2004 (rodadas "
+        "incompletas). Fonte que resolveria: jornais da época (El Tiempo).",
+        "Identidade dos clubes pelo artigo da Wikipédia em espanhol. A RSSSF diz que o Atlético Buenaventura virou o Unicosta "
+        "em 1995; a Wikipédia os separa (ficaram separados). Pendência da col-copa: lá Depor FC e Atlético FC de Cali são "
+        "dois clubes; o artigo é um só (na col-2 estão juntos); corrigir só com o ok do Guilherme.",
+        "Em 2000 e 2001 a 1ª fase (cuadrangulares regionais) fica sem grupo: a página não marca os grupos.",
     ],
 }
 

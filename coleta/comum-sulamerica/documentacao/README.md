@@ -15,7 +15,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Equatoriano | 68 (1957–2025) | 0 | 14175 | 9900 | 15883 | 63 | 48 / 20 | sim | c887a7d4 | 18 | [ecu-1](ecu-1.md) |
 | Campeonato Boliviano | 94 (1950–2025) | 22 | 8563 | 21225 | 4996 | 77 | 42 / 10 | sim | c887a7d4 | 0 | [bol-1](bol-1.md) |
 | Campeonato Venezuelano | 106 (1921–2025) | 25 | 13580 | 6816 | 6744 | 108 | 48 / 23 | sim | 331278b9 | 0 | [ven-1](ven-1.md) |
-| Segunda Divisão Argentina | 142 (1899–2025) | 28 | 38503 | 23849 | 41134 | 204 | 42 / 64 | sim | c8fef51f | 0 | [arg-2](arg-2.md) |
+| Segunda Divisão Argentina | 142 (1899–2025) | 28 | 38503 | 23849 | 41134 | 204 | 42 / 64 | sim | b2412889 | 0 | [arg-2](arg-2.md) |
+| Segunda Divisão Colombiana | 37 (1991–2025) | 2 | 8260 | 614 | 0 | 89 | 17 / 17 | não | — | 0 | [col-2](col-2.md) |
 
 ## Pendências de todas as competições
 
@@ -54,11 +55,16 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **ven-1:** Jogos que nenhuma fonte tem: Lara x Zamora (1992/93), Caroní x Zulia (Clausura 2011), Mineros x Zamora e Carabobo x Aragua (Apertura 2011); a tabela final dá o resultado de cada um (explicado no relatório).
 - **ven-1:** Vice de 1966 e 1975: RSSSF e Wikipédia em inglês divergem; ficou o da RSSSF.
 - **ven-1:** Artilheiros de 1974 e depois de 2007/08 só pela Wikipédia em inglês (a lista da RSSSF não tem).
-- **arg-2:** Coletada em 25/11 e 02/12/2026 (fase 3 do plano único, 1ª 2ª divisão pelo ranking FIFA). Ainda não está no banco.
+- **arg-2:** Coletada em 25/11 e 02/12/2026 (fase 3 do plano único, 1ª 2ª divisão pelo ranking FIFA). No banco desde 02/12 (agente 1); a promoção contra a 1ª divisão virou fase de desempate no mesmo dia (b2412889).
 - **arg-2:** Decisão a confirmar com o Guilherme: 1970 (a RSSSF dá o título ao Deportivo Morón, 1º da fase regular; a Wikipédia em inglês, ao Ferro Carril Oeste, que ganhou o grupo final e subiu). Ficou o da RSSSF.
 - **arg-2:** 1906: a RSSSF dá o título aos reservas do Estudiantes (Buenos Aires); a Wikipédia, ao Estudiantes. Ficou o da RSSSF.
 - **arg-2:** 28 edições sem jogos: 25 só com o campeão (sem página da RSSSF: 1899-1902, 1906-1916, Asociación de 1921-1926 e Amateurs de 1919) e 3 só com a tabela (Amateurs de 1920 a 1922). Pré-1927 com jogos só parciais (tabelas e finais). Fonte que resolveria: jornais da época.
 - **arg-2:** Divergências que ficam: quase todas de 1 gol ou de um jogo que falta na página (explicadas edição a edição no relatório); sem 3ª fonte antes de 2008 (a ESPN de 2007 só tem os jogos agendados).
+- **col-2:** Coletada em 02/12/2026 (fase 3 do plano único, 2ª divisão da Colômbia, 3ª no ranking FIFA da CONMEBOL). Ainda não está no banco.
+- **col-2:** Vices a confirmar com o Guilherme: 2002 (RSSSF: Deportes Tolima B, finalista; Wikipédia: Alianza Petrolera, que separa o título da Primera B do torneio de reservas) e 2025 (RSSSF: Cúcuta; Wikipédia: Patriotas). Ficaram os da RSSSF.
+- **col-2:** Sem jogos: 1993 e 1994 (só a ordem final da RSSSF). Jogos parciais: 1991, 1992 e 1995 (Wikipédia, com tabelas que não fecham com os próprios resultados), 1995/96 (a RSSSF tem 10 das 13 datas da Copa Concasa I), 1996/97 (jogos "Unk" sem placar; a Concasa II só com tabelas), 1997-1999 (só as fases finais), 2002 e 2004 (rodadas incompletas). Fonte que resolveria: jornais da época (El Tiempo).
+- **col-2:** Identidade dos clubes pelo artigo da Wikipédia em espanhol. A RSSSF diz que o Atlético Buenaventura virou o Unicosta em 1995; a Wikipédia os separa (ficaram separados). Pendência da col-copa: lá Depor FC e Atlético FC de Cali são dois clubes; o artigo é um só (na col-2 estão juntos); corrigir só com o ok do Guilherme.
+- **col-2:** Em 2000 e 2001 a 1ª fase (cuadrangulares regionais) fica sem grupo: a página não marca os grupos.
 
 ## Próximas competições
 

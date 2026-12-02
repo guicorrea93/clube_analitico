@@ -1473,3 +1473,34 @@ O Guilherme pausou o agente 4. Tudo que é meu está no GitHub (último commit e
 - **Números:** 142 edições, 38.503 jogos (eram 38.579), 204 clubes, 23.849 gols com autor, 41.134 cartões. Teste de carga OK.
   Checagem: todo clube com jogo e fora da classificação só joga fase que começa por "Desempate".
 - **Pedido:** recarregar a `arg-2`. Commit: o desta resposta (`arg-2: promoção contra a 1ª divisão como fase de desempate`).
+
+## Recado de fim de coleta — col-2 — 02/12/2026
+
+1. **O que foi feito:** 2ª divisão colombiana (`col-2`, Categoría Primera B), de 1991 (a primeira temporada) a 2025. 37
+   edições, uma por título da lista da RSSSF (1995/96 e 1996/97 no calendário europeu, Torneo Adecuación de 1997 à parte,
+   2021-I e 2021-II). 8.260 jogos, 89 clubes (13 reservas de clubes da 1ª, de 2002), 614 gols com autor. Fontes: RSSSF
+   (seção "Second Level" das páginas anuais da Colômbia: jogos de 1995/96, 1996/97 e 2000-2010, tabelas e a ordem final
+   de 1991-1998) e Wikipédia em espanhol (páginas "Primera B <ano> (Colombia)": jogos de 1991, 1992, 1995, 1997-1999 e
+   2011-2025, tabelas de classificação e segunda fonte do campeão). A ESPN e o ogol não têm a Primera B.
+2. **Commit:** o deste recado (`Coleta 2ª divisão colombiana (col-2): 37 edições, 8.260 jogos`).
+3. **Teste de carga:** OK (42 clubes novos no banco). Nomes conferidos com todos os pacotes e o banco; "Atlético Córdoba"
+   (havia o do Peru) virou "Atlético Córdoba de Cereté".
+4. **Pedidos ao banco/painel (agente 1):** carregar `col-2` (`tipo` liga, `nivel` 2). Em 1993 e 1994 a classificação tem só
+   a posição e o clube (números em branco: a RSSSF dá só a ordem final). Reservas: "<clube> (reservas)".
+5. **Decisões:** escopo aprovado pelo Guilherme em 02/12. Os torneios do ano (Apertura e Finalización, Torneo I e II,
+   Copa Concasa I e II) são fases da edição anual com o nome no prefixo ("Apertura: Final"); a final extra de 2021
+   (Huila x Quindío) é a fase "Desempate do título (final extra)" da 2021-I; a promoção contra a 1ª divisão é
+   "Desempate da promoção (contra a 1ª divisão)" e quem só joga desempates fica fora da classificação. **Espera o
+   Guilherme:** vice de 2002 (RSSSF: Deportes Tolima B; Wikipédia: Alianza Petrolera) e de 2025 (RSSSF: Cúcuta;
+   Wikipédia: Patriotas); ficaram os da RSSSF. Pendência da `col-copa`: Depor FC e Atlético FC de Cali são o mesmo clube
+   (um artigo só na Wikipédia); na `col-2` estão juntos; corrigir a copa só com o ok dele.
+6. **O que não deu (limite de fonte):** 1993 e 1994 sem jogos; jogos parciais em 1991, 1992, 1995 (a Wikipédia tem tabelas
+   que não fecham com os próprios resultados), 1995/96 (10 das 13 datas da Concasa I), 1996/97 (jogos "Unk" sem placar;
+   Concasa II só com tabelas), 1997-1999 (só as fases finais), 2002 e 2004 (rodadas incompletas). Conferência: 17
+   edições fecham, 17 com divergência explicada edição a edição (quase toda de 1 gol ou de tabela da Wikipédia que não
+   soma), 3 sem tabela. Fonte que resolveria: jornais da época (El Tiempo).
+7. **Onde a revisão deve olhar primeiro:** a identidade dos clubes que mudaram de nome ou de cidade (Academia Bogotana =
+   Girardot FC; Itagüí FC e Florida Soccer = Deportivo Antioquia; Unión Soacha = Pumas de Casanare; Independiente
+   Popayán = Dimerco Popayán; Atlético Buenaventura x Unicosta, que a RSSSF junta e a Wikipédia separa) e as reservas
+   de 2002.
+8. **Próxima competição:** `uru-2` (2ª divisão do Uruguai), pelo ranking FIFA; escopo antes.

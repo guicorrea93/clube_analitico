@@ -1,0 +1,615 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2000-0001,Unión Magdalena,Mendoza,,,normal,RSSSF
+2000-0001,Deportivo Soledad,Valenciano,,,normal,RSSSF
+2000-0005,Unión Meta,Muñoz,,,normal,RSSSF
+2000-0005,Unión Meta,Larrahondo,,,normal,RSSSF
+2000-0006,Girardot FC,Garcés,,,normal,RSSSF
+2000-0007,Alianza FC,Sinisterra,,,normal,RSSSF
+2000-0007,Alianza FC,Luna,,,normal,RSSSF
+2000-0007,Alianza FC,Sánchez,,,contra,RSSSF
+2000-0007,Cúcuta Deportivo,Bonilla,,,normal,RSSSF
+2000-0008,Deportivo Antioquia,Alvarez,,,normal,RSSSF
+2000-0008,Pumas de Casanare,Viancha,,,normal,RSSSF
+2000-0008,Pumas de Casanare,Barón,,,normal,RSSSF
+2000-0009,Deportivo Pereira,Cardona,,,normal,RSSSF
+2000-0009,Deportivo Pereira,Cardona,,,normal,RSSSF
+2000-0011,El Cóndor,Andrade,,,normal,RSSSF
+2000-0013,Cooperamos Tolima,Rosas,,,normal,RSSSF
+2000-0014,Alianza FC,Moreno,,,normal,RSSSF
+2000-0015,Cúcuta Deportivo,Bonilla,,,normal,RSSSF
+2000-0015,Cúcuta Deportivo,Martinez,,,contra,RSSSF
+2000-0015,Unión Magdalena,Peña,,,normal,RSSSF
+2000-0017,Deportivo Pereira,Palacios,,,normal,RSSSF
+2000-0018,Girardot FC,Rodríguez,,,normal,RSSSF
+2000-0018,Unión Meta,Ararat,,,normal,RSSSF
+2000-0019,El Cóndor,Andrade,,,normal,RSSSF
+2000-0019,El Cóndor,Andrade,,,normal,RSSSF
+2000-0019,El Cóndor,Andrade,,,normal,RSSSF
+2000-0019,El Cóndor,Carrascal,,,normal,RSSSF
+2000-0019,Lanceros Boyacá,Cancino,,,normal,RSSSF
+2000-0020,Deportivo Antioquia,Alvarez,,,normal,RSSSF
+2000-0020,Atlético Bello,Giraldo,,,normal,RSSSF
+2000-0021,Leones FC,Sandoval,,,normal,RSSSF
+2000-0022,Unión Magdalena,Zuleta,,,normal,RSSSF
+2000-0022,Alianza FC,Chaves,,,normal,RSSSF
+2000-0023,Escuela Carlos Sarmiento Lora,Alvarez,,,normal,RSSSF
+2000-0024,Deportivo Soledad,Rentería,,,normal,RSSSF
+2000-0024,Deportivo Soledad,Castro,,,normal,RSSSF
+2000-0024,Deportivo Soledad,Arzuaga,,,normal,RSSSF
+2000-0024,Deportivo Soledad,De Alba,,,normal,RSSSF
+2000-0024,Cúcuta Deportivo,Gamero,,,normal,RSSSF
+2000-0024,Cúcuta Deportivo,Camargo,,,normal,RSSSF
+2000-0026,Leones FC,Sandoval,,,normal,RSSSF
+2000-0026,Leones FC,Jaramillo,,,normal,RSSSF
+2000-0026,Pumas de Casanare,Arroyo,,,normal,RSSSF
+2000-0027,Atlético Bello,Regino,,,normal,RSSSF
+2000-0027,Deportivo Antioquia,Alvarez,,,normal,RSSSF
+2000-0028,Lanceros Boyacá,García,,,normal,RSSSF
+2000-0028,Lanceros Boyacá,Yrustra,,,normal,RSSSF
+2000-0029,Unión Meta,Bermúdez,,,normal,RSSSF
+2000-0030,Deportivo Pereira,Castillo,,,normal,RSSSF
+2000-0031,Expreso Palmira,Muñoz,,,normal,RSSSF
+2000-0031,Expreso Palmira,Pino,,,normal,RSSSF
+2000-0031,Escuela Carlos Sarmiento Lora,Obregón,,,normal,RSSSF
+2000-0032,Deportivo Soledad,Rentería,,,normal,RSSSF
+2000-0032,Deportivo Soledad,Rentería,,,normal,RSSSF
+2000-0032,Deportivo Soledad,Rentería,,,normal,RSSSF
+2000-0032,Deportivo Soledad,Valenciano,,,normal,RSSSF
+2000-0033,Alianza FC,Sinisterra,,,normal,RSSSF
+2000-0033,Alianza FC,Moreno,,,normal,RSSSF
+2000-0033,Alianza FC,Luna,,,normal,RSSSF
+2000-0033,Deportivo Soledad,Castro,,,normal,RSSSF
+2000-0034,Unión Magdalena,Iturburo,,,normal,RSSSF
+2000-0034,Unión Magdalena,Iturburo,,,normal,RSSSF
+2000-0034,Unión Magdalena,Buelvas,,,normal,RSSSF
+2000-0035,Atlético Bello,Regino,,,normal,RSSSF
+2000-0035,Pumas de Casanare,Viancha,,,normal,RSSSF
+2000-0036,Leones FC,Sandoval,,,normal,RSSSF
+2000-0036,Leones FC,Sandoval,,,normal,RSSSF
+2000-0036,Leones FC,Sandoval,,,normal,RSSSF
+2000-0038,Girardot FC,Ospina,,,normal,RSSSF
+2000-0038,Girardot FC,Ospina,,,normal,RSSSF
+2000-0038,Girardot FC,Lozano,,,normal,RSSSF
+2000-0039,Expreso Palmira,Domínguez,,,normal,RSSSF
+2000-0039,Deportivo Pereira,Otero,,,normal,RSSSF
+2000-0040,Cooperamos Tolima,Carabalí,,,normal,RSSSF
+2000-0041,Unión Magdalena,Iturburo,,,normal,RSSSF
+2000-0043,Leones FC,Marín,,,normal,RSSSF
+2000-0044,El Cóndor,Barreneche,,,normal,RSSSF
+2000-0044,Girardot FC,Ospina,,,normal,RSSSF
+2000-0045,Lanceros Boyacá,Jácome,,,normal,RSSSF
+2000-0045,Lanceros Boyacá,Yrustra,,,normal,RSSSF
+2000-0045,Unión Meta,Trespalacios,,,normal,RSSSF
+2000-0046,Deportivo Pereira,Cardona,,,normal,RSSSF
+2000-0046,Deportivo Pereira,Benalcázar,,,normal,RSSSF
+2000-0046,Escuela Carlos Sarmiento Lora,Mosquera,,,normal,RSSSF
+2000-0047,Expreso Palmira,Domínguez,,,normal,RSSSF
+2000-0048,Cúcuta Deportivo,Rondón,,,normal,RSSSF
+2000-0048,Cúcuta Deportivo,Becerra,,,normal,RSSSF
+2000-0048,Alianza FC,Cassiani,,,normal,RSSSF
+2000-0049,Deportivo Soledad,Herrán,,,normal,RSSSF
+2000-0049,Deportivo Antioquia,Gil,,,normal,RSSSF
+2000-0050,Leones FC,Jaramillo,,,normal,RSSSF
+2000-0050,Leones FC,Otálvaro,,,normal,RSSSF
+2000-0050,Cúcuta Deportivo,Salazar,,,normal,RSSSF
+2000-0050,Cúcuta Deportivo,Camargo,,,normal,RSSSF
+2000-0051,Alianza FC,Jaramillo,,,normal,RSSSF
+2000-0052,El Cóndor,Barreneche,,,normal,RSSSF
+2000-0052,El Cóndor,Torres,,,normal,RSSSF
+2000-0052,Escuela Carlos Sarmiento Lora,Obregón,,,normal,RSSSF
+2000-0053,Girardot FC,Tangarife,,,normal,RSSSF
+2000-0054,Cooperamos Tolima,Rosas,,,normal,RSSSF
+2000-0054,Cooperamos Tolima,Tafur,,,normal,RSSSF
+2000-0054,Lanceros Boyacá,Irusta,,,normal,RSSSF
+2000-0055,Expreso Palmira,Domínguez,,,normal,RSSSF
+2000-0056,Unión Magdalena,Iturburo,,,normal,RSSSF
+2000-0059,Lanceros Boyacá,Rosero,,,normal,RSSSF
+2000-0061,Unión Meta,Sarmiento,,,normal,RSSSF
+2000-0061,Unión Meta,Pinto,,,normal,RSSSF
+2000-0061,Cooperamos Tolima,Ortiz,,,normal,RSSSF
+2000-0063,Expreso Palmira,Domínguez,,,normal,RSSSF
+2000-0063,Expreso Palmira,Gil,,,normal,RSSSF
+2000-0064,Leones FC,Otalvaro,,,normal,RSSSF
+2000-0064,Alianza FC,Chavez,,,normal,RSSSF
+2000-0065,El Cóndor,Andrade,,,normal,RSSSF
+2000-0065,El Cóndor,Andrade,,,normal,RSSSF
+2000-0065,El Cóndor,Solano,,,normal,RSSSF
+2000-0065,Lanceros Boyacá,Ferro,,,normal,RSSSF
+2000-0065,Lanceros Boyacá,Bernal,,,normal,RSSSF
+2000-0066,Deportivo Antioquia,Alvarez,,,normal,RSSSF
+2000-0066,Deportivo Antioquia,Calle,,,normal,RSSSF
+2000-0066,Deportivo Antioquia,Paternostro,,,normal,RSSSF
+2000-0066,Pumas de Casanare,Arroyo,,,normal,RSSSF
+2000-0067,Deportivo Soledad,Rentería,,,normal,RSSSF
+2000-0067,Deportivo Soledad,Rentería,,,normal,RSSSF
+2000-0067,Deportivo Soledad,Montilla,,,normal,RSSSF
+2000-0067,Cúcuta Deportivo,Becerra,,,normal,RSSSF
+2000-0067,Cúcuta Deportivo,Sánchez,,,normal,RSSSF
+2000-0068,Girardot FC,Ospina,,,normal,RSSSF
+2000-0070,Unión Magdalena,Peña,,,normal,RSSSF
+2000-0070,Alianza FC,Serrano,,,normal,RSSSF
+2000-0070,Alianza FC,Sinisterra,,,normal,RSSSF
+2000-0071,Expreso Palmira,Reinolds,,,normal,RSSSF
+2000-0072,Atlético Bello,López,,,normal,RSSSF
+2000-0072,Atlético Bello,López,,,normal,RSSSF
+2000-0072,Leones FC,Moreno,,,normal,RSSSF
+2000-0073,Expreso Palmira,Domínguez,,,normal,RSSSF
+2000-0073,Expreso Palmira,Candelo,,,normal,RSSSF
+2000-0073,Expreso Palmira,Guaza,,,normal,RSSSF
+2000-0073,Expreso Palmira,Medina,,,normal,RSSSF
+2000-0074,Girardot FC,Lozada,,,normal,RSSSF
+2000-0074,Girardot FC,Castro,,,normal,RSSSF
+2000-0074,El Cóndor,García,,,normal,RSSSF
+2000-0074,El Cóndor,Batalla,,,normal,RSSSF
+2000-0075,Cooperamos Tolima,Rivera,,,normal,RSSSF
+2000-0076,Deportivo Pereira,Palacios,,,normal,RSSSF
+2000-0077,Unión Magdalena,Zuleta,,,normal,RSSSF
+2000-0077,Unión Magdalena,Iturburo,,,normal,RSSSF
+2000-0077,Unión Magdalena,Iturburo,,,normal,RSSSF
+2000-0077,Deportivo Soledad,Holguín,,,normal,RSSSF
+2000-0078,Leones FC,Rojas,,,normal,RSSSF
+2000-0078,Leones FC,Sandoval,,,normal,RSSSF
+2000-0078,Leones FC,Sandoval,,,normal,RSSSF
+2000-0078,Deportivo Antioquia,Alvarez,,,normal,RSSSF
+2000-0078,Deportivo Antioquia,Gil,,,normal,RSSSF
+2000-0079,Alianza FC,Serrano,,,normal,RSSSF
+2000-0080,Atlético Bello,Suárez,,,normal,RSSSF
+2000-0080,Cúcuta Deportivo,Rodríguez,,,normal,RSSSF
+2000-0081,Deportivo Soledad,Hernández,,,normal,RSSSF
+2000-0082,Deportivo Antioquia,Calle,,,normal,RSSSF
+2000-0082,Unión Magdalena,Iturburo,,,normal,RSSSF
+2000-0083,Pumas de Casanare,Arroyo,,,normal,RSSSF
+2000-0083,Pumas de Casanare,Viancha,,,normal,RSSSF
+2000-0083,Leones FC,Sandoval,,,normal,RSSSF
+2000-0083,Leones FC,Jaramillo,,,normal,RSSSF
+2000-0083,Leones FC,Marín,,,normal,RSSSF
+2000-0083,Leones FC,Mejía,,,normal,RSSSF
+2000-0084,Cúcuta Deportivo,Sánchez,,,normal,RSSSF
+2000-0085,El Cóndor,Santos,,,normal,RSSSF
+2000-0085,El Cóndor,Andrade,,,normal,RSSSF
+2000-0085,El Cóndor,Andrade,,,normal,RSSSF
+2000-0085,El Cóndor,Barreneche,,,normal,RSSSF
+2000-0085,Expreso Palmira,Vacca,,,normal,RSSSF
+2000-0086,Escuela Carlos Sarmiento Lora,Obregón,,,normal,RSSSF
+2000-0086,Escuela Carlos Sarmiento Lora,Obregón,,,normal,RSSSF
+2000-0086,Girardot FC,Lozada,,,normal,RSSSF
+2000-0087,Deportivo Pereira,Otero,,,normal,RSSSF
+2000-0088,Lanceros Boyacá,Rodríguez,,,normal,RSSSF
+2000-0088,Lanceros Boyacá,Yustra,,,normal,RSSSF
+2000-0088,Unión Meta,Tres Palacios,,,normal,RSSSF
+2000-0089,Pumas de Casanare,Arroyo,,,normal,RSSSF
+2000-0089,Cúcuta Deportivo,Camargo,,,normal,RSSSF
+2000-0089,Cúcuta Deportivo,Becerra,,,normal,RSSSF
+2000-0091,Deportivo Soledad,Rentería,,,normal,RSSSF
+2000-0091,Deportivo Soledad,Rentería,,,normal,RSSSF
+2000-0092,Unión Magdalena,Iturburo,,,normal,RSSSF
+2000-0092,Unión Magdalena,Iturburo,,,normal,RSSSF
+2000-0092,Unión Magdalena,Iturburo,,,normal,RSSSF
+2000-0092,Unión Magdalena,Buelvas,,,normal,RSSSF
+2000-0092,Atlético Bello,Regino,,,normal,RSSSF
+2000-0093,Deportivo Pereira,Escobar,,,normal,RSSSF
+2000-0094,Escuela Carlos Sarmiento Lora,Obregón,,,normal,RSSSF
+2000-0095,El Cóndor,Solano,,,normal,RSSSF
+2000-0095,El Cóndor,García,,,normal,RSSSF
+2000-0096,Girardot FC,Wittinghan,,,normal,RSSSF
+2000-0097,Atlético Bello,López,,,normal,RSSSF
+2000-0097,Atlético Bello,Jaramillo,,,normal,RSSSF
+2000-0097,Atlético Bello,Saraz,,,normal,RSSSF
+2000-0097,Pumas de Casanare,Quijano,,,normal,RSSSF
+2000-0097,Pumas de Casanare,Quijano,,,normal,RSSSF
+2000-0097,Pumas de Casanare,Viancha,,,normal,RSSSF
+2000-0097,Pumas de Casanare,Alvarez,,,normal,RSSSF
+2000-0097,Pumas de Casanare,Herrera,,,normal,RSSSF
+2000-0098,Cúcuta Deportivo,Bonilla,,,normal,RSSSF
+2000-0098,Cúcuta Deportivo,Duque,,,contra,RSSSF
+2000-0099,Alianza FC,Serrano,,,normal,RSSSF
+2000-0099,Deportivo Soledad,Holguín,,,normal,RSSSF
+2000-0100,Leones FC,Jaramillo,,,normal,RSSSF
+2000-0100,Leones FC,Mejía,,,normal,RSSSF
+2000-0100,Unión Magdalena,Iturburo,,,normal,RSSSF
+2000-0100,Unión Magdalena,Iturburo,,,normal,RSSSF
+2000-0100,Unión Magdalena,Otero,,,normal,RSSSF
+2000-0101,Expreso Palmira,Molina,,,normal,RSSSF
+2000-0101,Expreso Palmira,Molina,,,normal,RSSSF
+2000-0101,Expreso Palmira,Molina,,,normal,RSSSF
+2000-0101,Expreso Palmira,Chara,,,normal,RSSSF
+2000-0101,Deportivo Pereira,Cardona,,,normal,RSSSF
+2000-0102,Lanceros Boyacá,Yustra,,,normal,RSSSF
+2000-0103,Unión Meta,Ferreira,,,normal,RSSSF
+2000-0103,Unión Meta,Ferreira,,,normal,RSSSF
+2000-0103,El Cóndor,Vivas,,,normal,RSSSF
+2000-0104,Cooperamos Tolima,Llano,,,normal,RSSSF
+2000-0104,Girardot FC,Wittingham,,,normal,RSSSF
+2000-0104,Girardot FC,Castro,,,normal,RSSSF
+2000-0105,Deportivo Antioquia,D Alvarez,,,normal,RSSSF
+2000-0105,Deportivo Antioquia,Córdoba,,,normal,RSSSF
+2000-0106,Cúcuta Deportivo,Becerra,,,normal,RSSSF
+2000-0107,Alianza FC,Sinisterra,,,normal,RSSSF
+2000-0107,Alianza FC,Moreno,,,normal,RSSSF
+2000-0108,Escuela Carlos Sarmiento Lora,Torres,,,normal,RSSSF
+2000-0108,El Cóndor,Barreneche,,,normal,RSSSF
+2000-0109,Pumas de Casanare,A Alvarez,,,normal,RSSSF
+2000-0109,Pumas de Casanare,A Alvarez,,,normal,RSSSF
+2000-0110,Deportivo Pereira,Berrío,,,normal,RSSSF
+2000-0110,Girardot FC,Castro,,,normal,RSSSF
+2000-0110,Girardot FC,Ospina,,,normal,RSSSF
+2000-0111,Unión Meta,Garcés,,,normal,RSSSF
+2000-0111,Unión Meta,Larrahondo,,,normal,RSSSF
+2000-0112,Lanceros Boyacá,Espíndola,,,normal,RSSSF
+2000-0112,Cooperamos Tolima,Rosas,,,normal,RSSSF
+2000-0113,Atlético Bello,López,,,normal,RSSSF
+2000-0113,Deportivo Antioquia,Alvarez,,,normal,RSSSF
+2000-0114,Deportivo Soledad,Acuña,,,normal,RSSSF
+2000-0114,Deportivo Soledad,Acuña,,,normal,RSSSF
+2000-0114,Deportivo Soledad,Buendía,,,normal,RSSSF
+2000-0114,Pumas de Casanare,Rodríguez,,,normal,RSSSF
+2000-0115,Cúcuta Deportivo,Becerra,,,normal,RSSSF
+2000-0116,Alianza FC,Serrano,,,normal,RSSSF
+2000-0116,Alianza FC,Castillo,,,normal,RSSSF
+2000-0116,Leones FC,Sandoval,,,normal,RSSSF
+2000-0116,Leones FC,Rojas,,,normal,RSSSF
+2000-0117,Expreso Palmira,Molina,,,normal,RSSSF
+2000-0117,Expreso Palmira,Vacca,,,normal,RSSSF
+2000-0118,El Cóndor,Gutiérrez,,,normal,RSSSF
+2000-0118,Deportivo Pereira,Castillo,,,normal,RSSSF
+2000-0118,Deportivo Pereira,Franco,,,normal,RSSSF
+2000-0119,Girardot FC,Ospina,,,normal,RSSSF
+2000-0119,Girardot FC,Ospina,,,normal,RSSSF
+2000-0119,Girardot FC,Wittinghan,,,normal,RSSSF
+2000-0119,Girardot FC,Lozano,,,normal,RSSSF
+2000-0119,Lanceros Boyacá,Ariza,,,normal,RSSSF
+2000-0120,Unión Meta,Zamora,,,normal,RSSSF
+2000-0121,Pumas de Casanare,Andrés Alvarez,,,normal,RSSSF
+2000-0121,Deportivo Antioquia,Diego Alvarez,,,normal,RSSSF
+2000-0121,Deportivo Antioquia,Diego Alvarez,,,normal,RSSSF
+2000-0122,Cúcuta Deportivo,Becerra,,,normal,RSSSF
+2000-0122,Cúcuta Deportivo,Camargo,,,normal,RSSSF
+2000-0123,Alianza FC,Sinisterra,,,normal,RSSSF
+2000-0123,Alianza FC,Luna,,,normal,RSSSF
+2000-0123,Unión Magdalena,Labastidas,,,normal,RSSSF
+2000-0124,Atlético Bello,López,,,normal,RSSSF
+2000-0124,Atlético Bello,López,,,normal,RSSSF
+2000-0124,Atlético Bello,Saraz,,,normal,RSSSF
+2000-0124,Atlético Bello,Saraz,,,normal,RSSSF
+2000-0125,Deportivo Pereira,Franco,,,normal,RSSSF
+2000-0125,Deportivo Pereira,Berrío,,,normal,RSSSF
+2000-0126,Lanceros Boyacá,García,,,normal,RSSSF
+2000-0127,Unión Meta,Zamora,,,normal,RSSSF
+2000-0127,Girardot FC,Wittinghan,,,normal,RSSSF
+2000-0127,Girardot FC,Rosero,,,normal,RSSSF
+2000-0128,Cooperamos Tolima,Rosas,,,normal,RSSSF
+2000-0128,Cooperamos Tolima,Rosero,,,normal,RSSSF
+2000-0128,Expreso Palmira,Vacca,,,normal,RSSSF
+2000-0128,Expreso Palmira,Gil,,,normal,RSSSF
+2000-0129,Unión Magdalena,Iturburo,,,normal,RSSSF
+2000-0129,Unión Magdalena,Iturburo,,,normal,RSSSF
+2000-0129,Unión Magdalena,Buelvas,,,normal,RSSSF
+2000-0130,Deportivo Antioquia,Carpintero,,,normal,RSSSF
+2000-0130,Deportivo Antioquia,Olivares,,,normal,RSSSF
+2000-0130,Leones FC,Cardona,,,normal,RSSSF
+2000-0130,Leones FC,Rúa,,,normal,RSSSF
+2000-0130,Leones FC,Rúa,,,normal,RSSSF
+2000-0131,Alianza FC,Toro,,,normal,RSSSF
+2000-0132,Cúcuta Deportivo,Becerra,,,normal,RSSSF
+2000-0132,Atlético Bello,López,,,normal,RSSSF
+2000-0132,Atlético Bello,Saraz,,,normal,RSSSF
+2000-0133,El Cóndor,Arboleda,,,normal,RSSSF
+2000-0133,Girardot FC,Lozada,,,normal,RSSSF
+2000-0133,Girardot FC,Carabalí,,,normal,RSSSF
+2000-0134,Escuela Carlos Sarmiento Lora,Lenis,,,normal,RSSSF
+2000-0134,Escuela Carlos Sarmiento Lora,Murillo,,,normal,RSSSF
+2000-0135,Deportivo Pereira,Cardona,,,normal,RSSSF
+2000-0135,Deportivo Pereira,Cardona,,,normal,RSSSF
+2000-0135,Deportivo Pereira,Cardona,,,normal,RSSSF
+2000-0135,Deportivo Pereira,Berrío,,,normal,RSSSF
+2000-0135,Deportivo Pereira,Alzate,,,normal,RSSSF
+2000-0136,Lanceros Boyacá,Ramírez,,,normal,RSSSF
+2000-0136,Lanceros Boyacá,Rodríguez,,,normal,RSSSF
+2000-0136,Expreso Palmira,Valdés,,,normal,RSSSF
+2000-0136,Expreso Palmira,Mangut,,,normal,RSSSF
+2000-0137,Expreso Palmira,Gil,,,normal,RSSSF
+2000-0137,Expreso Palmira,Gil,,,normal,RSSSF
+2000-0137,Expreso Palmira,Valdés,,,normal,RSSSF
+2000-0137,Expreso Palmira,Cabezas,,,normal,RSSSF
+2000-0137,El Cóndor,García,,,normal,RSSSF
+2000-0138,Unión Magdalena,Miranda,,,normal,RSSSF
+2000-0140,Girardot FC,Ospina,,,normal,RSSSF
+2000-0141,Cooperamos Tolima,Ortíz,,,normal,RSSSF
+2000-0141,Deportivo Pereira,Berrío,,,normal,RSSSF
+2000-0141,Deportivo Pereira,Castillo,,,normal,RSSSF
+2000-0141,Deportivo Pereira,Alzate,,,normal,RSSSF
+2000-0142,Unión Meta,Muñoz,,,normal,RSSSF
+2000-0142,Unión Meta,Muñoz,,,normal,RSSSF
+2000-0142,Unión Meta,Tres Palacios,,,normal,RSSSF
+2000-0142,Unión Meta,Fernandez,,,normal,RSSSF
+2000-0142,Lanceros Boyacá,Yrustra,,,normal,RSSSF
+2000-0143,Leones FC,Sandoval,,,normal,RSSSF
+2000-0143,Leones FC,Jaramillo,,,normal,RSSSF
+2000-0143,Pumas de Casanare,Díaz,,,normal,RSSSF
+2000-0144,Atlético Bello,López,,,normal,RSSSF
+2000-0144,Atlético Bello,López,,,normal,RSSSF
+2000-0144,Atlético Bello,Saraz,,,normal,RSSSF
+2000-0144,Atlético Bello,Saraz,,,normal,RSSSF
+2000-0144,Atlético Bello,Saraz,,,normal,RSSSF
+2000-0144,Deportivo Soledad,Velandia,,,normal,RSSSF
+2000-0144,Deportivo Soledad,Velandia,,,normal,RSSSF
+2000-0145,Cúcuta Deportivo,Becerra,,,normal,RSSSF
+2000-0145,Cúcuta Deportivo,Contreras,,,normal,RSSSF
+2000-0145,Pumas de Casanare,González,,,normal,RSSSF
+2000-0146,Alianza FC,De La Rosa,,,normal,RSSSF
+2000-0146,Deportivo Antioquia,Córdoba,,,normal,RSSSF
+2000-0146,Deportivo Antioquia,Cerón,,,normal,RSSSF
+2000-0147,Leones FC,Jaramillo,,,normal,RSSSF
+2000-0147,Deportivo Soledad,Velandia,,,normal,RSSSF
+2000-0147,Deportivo Soledad,De Luque,,,normal,RSSSF
+2000-0148,Atlético Bello,López,,,normal,RSSSF
+2000-0148,Unión Magdalena,Peña,,,normal,RSSSF
+2000-0149,Lanceros Boyacá,Yrustra,,,normal,RSSSF
+2000-0149,Lanceros Boyacá,Yrustra,,,normal,RSSSF
+2000-0149,Deportivo Pereira,Sánchez,,,normal,RSSSF
+2000-0149,Deportivo Pereira,Sánchez,,,normal,RSSSF
+2000-0149,Deportivo Pereira,Berrío,,,normal,RSSSF
+2000-0150,Unión Meta,Gómez,,,normal,RSSSF
+2000-0151,Cooperamos Tolima,Tovar,,,normal,RSSSF
+2000-0151,El Cóndor,Barreneche,,,normal,RSSSF
+2000-0151,El Cóndor,García,,,normal,RSSSF
+2000-0152,Expreso Palmira,Molina,,,normal,RSSSF
+2000-0152,Expreso Palmira,Molina,,,normal,RSSSF
+2000-0152,Expreso Palmira,Gil,,,normal,RSSSF
+2000-0152,Expreso Palmira,Gil,,,normal,RSSSF
+2000-0152,Expreso Palmira,Valderrama,,,normal,RSSSF
+2000-0152,Girardot FC,Castro,,,normal,RSSSF
+2000-0152,Girardot FC,Castro,,,normal,RSSSF
+2000-0152,Girardot FC,Barbosa,,,normal,RSSSF
+2000-0153,Pumas de Casanare,Gaviria,,,contra,RSSSF
+2000-0154,Deportivo Antioquia,Alvarez,,,normal,RSSSF
+2000-0154,Deportivo Antioquia,Carpintero,,,normal,RSSSF
+2000-0154,Deportivo Antioquia,Aguirre,,,normal,RSSSF
+2000-0154,Cúcuta Deportivo,Camargo,,,normal,RSSSF
+2000-0154,Cúcuta Deportivo,Cosme,,,normal,RSSSF
+2000-0155,Deportivo Soledad,Acuña,,,normal,RSSSF
+2000-0155,Deportivo Soledad,Deluque,,,normal,RSSSF
+2000-0155,Deportivo Soledad,Deluque,,,normal,RSSSF
+2000-0155,Deportivo Soledad,Moreno,,,contra,RSSSF
+2000-0155,Alianza FC,Valencia,,,normal,RSSSF
+2000-0156,Unión Magdalena,Otero,,,normal,RSSSF
+2000-0157,Deportivo Pereira,Cardona,,,normal,RSSSF
+2000-0157,Expreso Palmira,Balanta,,,normal,RSSSF
+2000-0158,Escuela Carlos Sarmiento Lora,Lenis,,,normal,RSSSF
+2000-0158,Escuela Carlos Sarmiento Lora,Murillo,,,normal,RSSSF
+2000-0158,Escuela Carlos Sarmiento Lora,Grajales,,,normal,RSSSF
+2000-0158,Escuela Carlos Sarmiento Lora,Viáfara,,,normal,RSSSF
+2000-0159,El Cóndor,Barreneche,,,normal,RSSSF
+2000-0159,Unión Meta,Mancilla,,,normal,RSSSF
+2000-0160,Girardot FC,Wittinghan,,,normal,RSSSF
+2000-0162,Cúcuta Deportivo,Becerra,,,normal,RSSSF
+2000-0162,Cúcuta Deportivo,Bonilla,,,normal,RSSSF
+2000-0162,Girardot FC,Wittinghan,,,normal,RSSSF
+2000-0162,Girardot FC,Wittinghan,,,normal,RSSSF
+2000-0162,Girardot FC,Castro,,,normal,RSSSF
+2000-0163,Leones FC,Jaramillo,,,normal,RSSSF
+2000-0163,Leones FC,Sandoval,,,normal,RSSSF
+2000-0163,Deportivo Pereira,Cardona,,,normal,RSSSF
+2000-0163,Deportivo Pereira,Castilo,,,normal,RSSSF
+2000-0164,Unión Magdalena,Labastidas,,,normal,RSSSF
+2000-0165,Deportivo Pereira,Castillo,,,normal,RSSSF
+2000-0165,Cúcuta Deportivo,Pabón,,,normal,RSSSF
+2000-0167,Girardot FC,Ospina,,,normal,RSSSF
+2000-0167,Girardot FC,Ospina,,,normal,RSSSF
+2000-0167,Leones FC,Jaramillo,,,normal,RSSSF
+2000-0167,Leones FC,Jaramillo,,,normal,RSSSF
+2000-0167,Leones FC,Jaramillo,,,normal,RSSSF
+2000-0168,Expreso Palmira,Molina,,,normal,RSSSF
+2000-0169,Girardot FC,Ospina,,,normal,RSSSF
+2000-0169,Deportivo Pereira,Castillo,,,normal,RSSSF
+2000-0169,Deportivo Pereira,Franco,,,normal,RSSSF
+2000-0170,Leones FC,Sandoval,,,normal,RSSSF
+2000-0171,Alianza FC,Sinisterra,,,normal,RSSSF
+2000-0171,Alianza FC,Mosquera,,,normal,RSSSF
+2000-0171,Unión Meta,Tres Palacios,,,normal,RSSSF
+2000-0172,Expreso Palmira,Valdés,,,normal,RSSSF
+2000-0173,Deportivo Pereira,Cardona,,,normal,RSSSF
+2000-0174,Unión Magdalena,Zuleta,,,normal,RSSSF
+2000-0175,Cúcuta Deportivo,Camargo,,,normal,RSSSF
+2000-0176,Unión Meta,Muñoz,,,normal,RSSSF
+2000-0176,Unión Meta,Ferreira,,,normal,RSSSF
+2000-0176,Alianza FC,Luna,,,normal,RSSSF
+2000-0177,Leones FC,Sandoval,,,normal,RSSSF
+2000-0177,Leones FC,Sandoval,,,normal,RSSSF
+2000-0177,Leones FC,Rua,,,normal,RSSSF
+2000-0177,Girardot FC,Wittinghan,,,normal,RSSSF
+2000-0177,Girardot FC,Wittinghan,,,normal,RSSSF
+2000-0179,Unión Magdalena,Iturburo,,,normal,RSSSF
+2000-0179,Unión Magdalena,Labastidas,,,normal,RSSSF
+2000-0180,Expreso Palmira,Valdes,,,normal,RSSSF
+2000-0180,Unión Meta,Muñoz,,,normal,RSSSF
+2000-0181,Cúcuta Deportivo,Pabón,,,normal,RSSSF
+2000-0182,Alianza FC,Valencia,,,normal,RSSSF
+2000-0182,Expreso Palmira,Villamil,,,normal,RSSSF
+2000-0184,Unión Meta,Bermúdez,,,normal,RSSSF
+2000-0184,Unión Magdalena,Iturburo,,,normal,RSSSF
+2000-0184,Unión Magdalena,Iturburo,,,normal,RSSSF
+2000-0184,Unión Magdalena,Iturburo,,,normal,RSSSF
+2000-0184,Unión Magdalena,Caro,,,normal,RSSSF
+2000-0185,Deportivo Pereira,Castillo,,,normal,RSSSF
+2000-0186,Expreso Palmira,Vaca,,,normal,RSSSF
+2000-0187,Unión Magdalena,Zuleta,41,,normal,RSSSF
+2000-0188,Deportivo Pereira,Berrío,43,,normal,RSSSF
+2000-0188,Deportivo Pereira,Sánchez,55,,normal,RSSSF
+2000-0188,Deportivo Pereira,Sánchez,77,,normal,RSSSF
+2000-0189,Unión Magdalena,Iturburo,46,,normal,RSSSF
+2000-0189,Unión Magdalena,Iturburo,79,,normal,RSSSF
+2000-0190,Deportivo Pereira,Castillo,41,,normal,RSSSF
+2000-0190,Deportivo Pereira,Castillo,81,,normal,RSSSF
+2000-0191,Leones FC,Rúa,11,,normal,RSSSF
+2000-0191,Leones FC,Vallejo,15,,normal,RSSSF
+2000-0191,Leones FC,Jaramillo,90,,normal,RSSSF
+2000-0191,Unión Magdalena,Mendoza,28,,normal,RSSSF
+2000-0191,Unión Magdalena,Zuleta,30,,normal,RSSSF
+2000-0192,Expreso Palmira,Casañas,49,,normal,RSSSF
+2000-0192,Deportivo Pereira,Sánchez,31,,penalti,RSSSF
+2000-0192,Deportivo Pereira,Berrío,86,,normal,RSSSF
+2000-0193,Expreso Palmira,Pino,31,,normal,RSSSF
+2000-0193,Expreso Palmira,Balanta,61,,normal,RSSSF
+2000-0193,Unión Magdalena,Iturburo,52,,normal,RSSSF
+2000-0193,Unión Magdalena,Iturburo,70,,normal,RSSSF
+2000-0194,Deportivo Pereira,Cardona,7,,normal,RSSSF
+2000-0194,Deportivo Pereira,Cardona,21,,normal,RSSSF
+2000-0194,Leones FC,Vallejo,37,,normal,RSSSF
+2000-0195,Unión Magdalena,Muñoz,29,,normal,RSSSF
+2000-0195,Unión Magdalena,Buelvas,71,,normal,RSSSF
+2000-0196,Leones FC,Rúa,15,,normal,RSSSF
+2000-0196,Expreso Palmira,Valderrama,45,,normal,RSSSF
+2000-0196,Expreso Palmira,Balanta,70,,normal,RSSSF
+2001-0001,Boyacá Chicó,Cabrera,,,normal,RSSSF
+2001-0002,Expreso Palmira,Domínguez,,,normal,RSSSF
+2001-0002,Deportes Quindío,Escobar,,,normal,RSSSF
+2001-0003,Atlético Barranquilla,Martínez,,,normal,RSSSF
+2001-0003,Atlético Barranquilla,Anzuaga,,,normal,RSSSF
+2001-0003,Alianza FC,Pérez,,,normal,RSSSF
+2001-0004,Cúcuta Deportivo,Vallejo,,,normal,RSSSF
+2001-0006,Deportivo Antioquia,Tamayo,,,normal,RSSSF
+2001-0006,Girardot FC,Vivas,,,normal,RSSSF
+2001-0007,Atlético Bello,López,,,normal,RSSSF
+2001-0007,Atlético Bello,López,,,normal,RSSSF
+2001-0009,El Cóndor,Jaramillo,,,normal,RSSSF
+2001-0010,Alianza FC,Sinisterra,,,normal,RSSSF
+2001-0011,Unión Magdalena,Vuelvas,,,normal,RSSSF
+2001-0011,Unión Magdalena,Vuelvas,,,normal,RSSSF
+2001-0012,Chía FC,Mesa,,,normal,RSSSF
+2001-0012,Chía FC,Alvarez,,,normal,RSSSF
+2001-0012,Pumas de Casanare,Jordan,,,normal,RSSSF
+2001-0013,Girardot FC,Wittinghan,,,normal,RSSSF
+2001-0014,Leones FC,Palacio,,,normal,RSSSF
+2001-0014,Leones FC,Vallejo,,,normal,RSSSF
+2001-0014,Deportivo Antioquia,Romaña,,,normal,RSSSF
+2001-0015,Deportivo El Cerrito,Mendoza,,,normal,RSSSF
+2001-0015,Expreso Palmira,Chavarriaga,,,normal,RSSSF
+2001-0015,Expreso Palmira,Domínguez,,,normal,RSSSF
+2001-0016,Deportes Quindío,Lara,,,normal,RSSSF
+2001-0017,Alianza FC,Díaz,,,normal,RSSSF
+2001-0017,Unión Magdalena,Valenciano,,,normal,RSSSF
+2001-0018,Atlético Barranquilla,Acuña,,,normal,RSSSF
+2001-0018,Cúcuta Deportivo,Larrahondo,,,normal,RSSSF
+2001-0020,Boyacá Chicó,Cabrera,,,normal,RSSSF
+2001-0021,Girardot FC,Vivas,,,normal,RSSSF
+2001-0022,Atlético Bello,Callejas,,,normal,RSSSF
+2001-0023,Deportivo El Cerrito,Mendoza,,,normal,RSSSF
+2001-0023,Deportes Quindío,Luna,,,normal,RSSSF
+2001-0023,Deportes Quindío,Caicedo,,,normal,RSSSF
+2001-0024,Expreso Palmira,Domínguez,,,normal,RSSSF
+2001-0024,Expreso Palmira,Valderrama,,,normal,RSSSF
+2001-0025,Cúcuta Deportivo,Quiñones,,,normal,RSSSF
+2001-0025,Cúcuta Deportivo,Quiñones,,,normal,RSSSF
+2001-0025,Cúcuta Deportivo,J.Romaña,,,normal,RSSSF
+2001-0025,Atlético Barranquilla,Acuña,,,normal,RSSSF
+2001-0025,Atlético Barranquilla,Acuña,,,normal,RSSSF
+2001-0026,El Cóndor,Ramírez,,,normal,RSSSF
+2001-0026,El Cóndor,Jaramillo,,,normal,RSSSF
+2001-0026,Chía FC,Alvarez,,,normal,RSSSF
+2001-0027,Pumas de Casanare,Cerquera,,,normal,RSSSF
+2001-0027,Boyacá Chicó,Rodríguez,,,normal,RSSSF
+2001-0028,Girardot FC,Vásquez,,,normal,RSSSF
+2001-0028,Girardot FC,Vásquez,,,normal,RSSSF
+2001-0028,Girardot FC,Wittingham,,,normal,RSSSF
+2001-0031,Expreso Palmira,Valdés,,,normal,RSSSF
+2001-0031,Expreso Palmira,Echavarría,,,normal,RSSSF
+2001-0031,Escuela Carlos Sarmiento Lora,Lenis,,,normal,RSSSF
+2001-0031,Escuela Carlos Sarmiento Lora,Lenis,,,normal,RSSSF
+2001-0032,Unión Magdalena,Botero,,,normal,RSSSF
+2001-0032,Alianza FC,Mier,,,normal,RSSSF
+2001-0033,Cúcuta Deportivo,Caicedo,,,normal,RSSSF
+2001-0034,Atlético Barranquilla,Acuña,,,normal,RSSSF
+2001-0034,Atlético Barranquilla,Rumié,,,normal,RSSSF
+2001-0035,Pumas de Casanare,Ospina,,,normal,RSSSF
+2001-0035,Pumas de Casanare,Gonzalías,,,normal,RSSSF
+2001-0035,Pumas de Casanare,Pinilla,,,normal,RSSSF
+2001-0035,Chía FC,Jácome,,,normal,RSSSF
+2001-0035,Chía FC,Díaz,,,normal,RSSSF
+2001-0035,Chía FC,Mesa,,,normal,RSSSF
+2001-0036,Boyacá Chicó,Bambielas,,,normal,RSSSF
+2001-0036,Boyacá Chicó,Bambielas,,,normal,RSSSF
+2001-0036,Boyacá Chicó,Castrillón,,,normal,RSSSF
+2001-0037,Atlético Bello,Herazo,,,normal,RSSSF
+2001-0037,Girardot FC,Villamizar,,,normal,RSSSF
+2001-0038,Deportivo Antioquia,Vélez,,,normal,RSSSF
+2001-0038,Deportivo Antioquia,W.Alvarez,,,normal,RSSSF
+2001-0038,Leones FC,C.Alvarez,,,normal,RSSSF
+2001-0038,Leones FC,C.Alvarez,,,normal,RSSSF
+2001-0038,Leones FC,A.Alvarez,,,normal,RSSSF
+2001-0039,Expreso Palmira,Molina,,,normal,RSSSF
+2001-0039,Deportivo El Cerrito,Mendoza,,,normal,RSSSF
+2001-0040,Escuela Carlos Sarmiento Lora,J.Sarmiento,,,normal,RSSSF
+2001-0041,El Cóndor,Quintana,,,normal,RSSSF
+2001-0041,Pumas de Casanare,Mancilla,,,normal,RSSSF
+2001-0042,Alianza FC,Ramírez,,,normal,RSSSF
+2001-0042,Alianza FC,Herrera,,,normal,RSSSF
+2001-0042,Atlético Barranquilla,Martínez,,,normal,RSSSF
+2001-0043,Unión Magdalena,Zárate,,,normal,RSSSF
+2001-0043,Unión Magdalena,Cabas,,,normal,RSSSF
+2001-0044,Boyacá Chicó,Mosquera,,,normal,RSSSF
+2001-0045,Girardot FC,Vásquez,,,normal,RSSSF
+2001-0045,Deportivo Antioquia,Mesa,,,normal,RSSSF
+2001-0046,Leones FC,Castro,,,normal,RSSSF
+2001-0046,Leones FC,Castro,,,normal,RSSSF
+2001-0046,Leones FC,Alvarez,,,normal,RSSSF
+2001-0046,Atlético Bello,Callejas,,,normal,RSSSF
+2001-0046,Atlético Bello,Rambal,,,normal,RSSSF
+2001-0047,Deportivo El Cerrito,Torres,,,normal,RSSSF
+2001-0047,Escuela Carlos Sarmiento Lora,Peñaranda,,,normal,RSSSF
+2001-0047,Escuela Carlos Sarmiento Lora,Peñaranda,,,normal,RSSSF
+2001-0047,Escuela Carlos Sarmiento Lora,Klínger,,,normal,RSSSF
+2001-0048,Deportes Quindío,Lara,,,normal,RSSSF
+2001-0048,Deportes Quindío,García,,,normal,RSSSF
+2001-0048,Deportes Quindío,Gómez,,,normal,RSSSF
+2001-0048,Expreso Palmira,Valdés,,,normal,RSSSF
+2001-0049,Unión Magdalena,Vilarete,,,normal,RSSSF
+2001-0050,Pumas de Casanare,Ospina,,,normal,RSSSF
+2001-0051,Alianza FC,Ramírez,,,normal,RSSSF
+2001-0052,Atlético Barranquilla,Acuña,,,normal,RSSSF
+2001-0053,Girardot FC,Vásquez,,,normal,RSSSF
+2001-0054,Deportivo Antioquia,Alvarez,,,normal,RSSSF
+2001-0054,Deportivo El Cerrito,Torres,,,normal,RSSSF
+2001-0054,Deportivo El Cerrito,Gil,,,normal,RSSSF
+2001-0055,Deportes Quindío,Mafla,,,normal,RSSSF
+2001-0056,Expreso Palmira,Molina,,,normal,RSSSF
+2001-0056,Atlético Bello,Rambal,,,normal,RSSSF
+2001-0056,Atlético Bello,Chamorro,,,normal,RSSSF
+2001-0058,Unión Magdalena,Maturana,,,normal,RSSSF
+2001-0058,Unión Magdalena,Otero,,,normal,RSSSF
+2001-0059,Chía FC,Irusta,,,normal,RSSSF
+2001-0059,Chía FC,Pérez,,,normal,RSSSF
+2001-0060,Cúcuta Deportivo,Caicedo,,,normal,RSSSF
+2001-0060,Cúcuta Deportivo,Valero,,,normal,RSSSF
+2001-0060,El Cóndor,Lucumí,,,normal,RSSSF
+2001-0061,Escuela Carlos Sarmiento Lora,Caicedo,,,normal,RSSSF
+2001-0061,Expreso Palmira,Vacca,,,normal,RSSSF
+2001-0062,Deportivo El Cerrito,Bermúdez,,,normal,RSSSF
+2001-0062,Girardot FC,Vivas,,,normal,RSSSF
+2001-0063,Leones FC,Palacios,,,normal,RSSSF
+2001-0063,Leones FC,Vallejo,,,normal,RSSSF
+2001-0063,Deportivo Antioquia,Córdoba,,,normal,RSSSF
+2001-0063,Deportivo Antioquia,Vélez,,,normal,RSSSF
+2001-0064,Atlético Bello,Callejas,,,normal,RSSSF
+2001-0105,Boyacá Chicó,Ramírez,,,normal,RSSSF
+2001-0105,Boyacá Chicó,Cabrera,,,normal,RSSSF
+2001-0106,Chía FC,Díaz,,,normal,RSSSF
+2001-0106,Chía FC,Yrusta,,,normal,RSSSF
+2001-0108,Escuela Carlos Sarmiento Lora,Obregón,,,normal,RSSSF
+2001-0108,Escuela Carlos Sarmiento Lora,Obregón,,,normal,RSSSF
+2001-0108,Girardot FC,Vivas,,,normal,RSSSF
+2001-0109,Deportivo El Cerrito,Usuriaga,,,normal,RSSSF
+2001-0109,Deportivo El Cerrito,Mendoza,,,normal,RSSSF
+2001-0109,Deportivo El Cerrito,Torres,,,normal,RSSSF
+2001-0109,Deportivo El Cerrito,Torres,,,normal,RSSSF
+2001-0110,Atlético Bello,Callejas,,,normal,RSSSF
+2001-0110,Atlético Bello,Erazo,,,normal,RSSSF
+2001-0111,Cúcuta Deportivo,Lima,,,normal,RSSSF
+2001-0111,Cúcuta Deportivo,Gamero,,,normal,RSSSF
+2001-0111,Pumas de Casanare,Ospina,,,normal,RSSSF
+2001-0112,Leones FC,Castro,,,normal,RSSSF
+2001-0112,Leones FC,Rojas,,,normal,RSSSF
+2002-0125,Centauros Villavicencio,James Angulo,33,,normal,RSSSF
+2002-0125,Centauros Villavicencio,Ramón Moreno,57,,normal,RSSSF
+2002-0125,Centauros Villavicencio,Johnny Burbano,67,,normal,RSSSF
+2002-0125,Deportes Tolima (reservas),Andrés Agudelo,49,,normal,RSSSF
