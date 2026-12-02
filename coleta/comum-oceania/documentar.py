@@ -26,8 +26,8 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["nzl-1", "tah-1", "ncl-1", "fij-1", "png-1", "sol-1"]   # as competições da Oceania, na ordem da coleta (nzl-1, tah-1, ...)
-PAIS: dict[str, str] = {"nzl-1": "nzl", "tah-1": "tah", "ncl-1": "ncl", "fij-1": "fij", "png-1": "png", "sol-1": "sol"}   # slug -> sufixo do clubes_<pais>.py
+LIGAS: list[str] = ["nzl-1", "tah-1", "ncl-1", "fij-1", "png-1", "sol-1", "van-1"]   # as competições da Oceania, na ordem da coleta (nzl-1, tah-1, ...)
+PAIS: dict[str, str] = {"nzl-1": "nzl", "tah-1": "tah", "ncl-1": "ncl", "fij-1": "fij", "png-1": "png", "sol-1": "sol", "van-1": "van"}   # slug -> sufixo do clubes_<pais>.py
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -78,6 +78,16 @@ PENDENCIAS: dict[str, list[str]] = {
         "explicados na conferência.",
         "Cidade desconhecida da maioria dos clubes das províncias (fica só a província); a do Kula FC também.",
         "Autores dos gols só em parte de 2005/06-2009/10; artilheiros, cartões, estádio e público não coletados.",
+    ],
+    "van-1": [
+        "2011 e 2012 só com a tabela final; 2019 só com a fase final; 2014 e 2015 com parte dos grupos e das quartas sem "
+        "placar na RSSSF.",
+        "2016, 2018 e 2019: campeão pela lista da RSSSF e da Wikipédia; a RSSSF chama de \"VFF NSL Grand Final\" a decisão "
+        "de 2018 e 2019 com o campeão de Port Vila (Erakor venceu as de 2016 e 2018): a confirmar com o Guilherme qual "
+        "conta como título nacional.",
+        "A liga de Port Vila (1975-2026) fica para a fase 4 (torneio regional); a Bred Cup e a VFF Cup (2004-2009) fora.",
+        "Cidade desconhecida da maioria dos clubes das províncias (fica só a província).",
+        "Autores dos gols só em poucas edições; artilheiros, cartões, estádio e público não coletados.",
     ],
 }
 

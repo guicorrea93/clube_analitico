@@ -1,0 +1,52 @@
+temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
+2010,1,Fase única,liga,,pontos_corridos,todos contra todos; o 1º é o campeão
+2011,1,Fase única,liga,,pontos_corridos,todos contra todos; o 1º é o campeão
+2012,1,Fase única,liga,,pontos_corridos,todos contra todos; o 1º é o campeão
+2013,1,Fase de grupos,liga,,pontos_corridos,"grupos, turno único; os primeiros vão ao mata-mata ou ao grupo do título"
+2013,2,Semifinal,mata_mata,,jogo_unico,
+2013,3,Final,mata_mata,,jogo_unico,
+2014,1,Fase de grupos,liga,,pontos_corridos,"grupos, turno único; os primeiros vão ao mata-mata ou ao grupo do título"
+2014,2,Quartas de final,mata_mata,,jogo_unico,
+2014,3,Semifinal,mata_mata,,jogo_unico,
+2014,4,Final,mata_mata,,jogo_unico,
+2015,1,Fase de grupos,liga,,pontos_corridos,"grupos, turno único; os primeiros vão ao mata-mata ou ao grupo do título"
+2015,2,Quartas de final,mata_mata,,jogo_unico,
+2015,3,Semifinal,mata_mata,,jogo_unico,
+2015,4,Disputa do 3º lugar,mata_mata,,jogo_unico,
+2015,5,Final,mata_mata,,jogo_unico,
+2016,1,Fase de grupos,liga,,pontos_corridos,"grupos, turno único; os primeiros vão ao mata-mata ou ao grupo do título"
+2016,2,Grupo do título,liga,,pontos_corridos,"os primeiros dos grupos, turno único; o 1º é o campeão"
+2016,3,Desempate do título,mata_mata,,jogo_unico,decisão do título geral entre o campeão nacional e o campeão de Port Vila; fora da tabela
+2018,1,Fase única,liga,,pontos_corridos,todos contra todos; o 1º é o campeão
+2018,2,Desempate do título,mata_mata,,jogo_unico,decisão do título geral entre o campeão nacional e o campeão de Port Vila; fora da tabela
+2019,1,Semifinal,mata_mata,,jogo_unico,
+2019,2,Final,mata_mata,,jogo_unico,
+2019,3,Desempate do título,mata_mata,,jogo_unico,decisão do título geral entre o campeão nacional e o campeão de Port Vila; fora da tabela
+2020,1,Fase de grupos,liga,,pontos_corridos,"grupos, turno único; os primeiros vão ao mata-mata ou ao grupo do título"
+2020,2,Semifinal,mata_mata,,jogo_unico,
+2020,3,Disputa do 3º lugar,mata_mata,,jogo_unico,
+2020,4,Final,mata_mata,,jogo_unico,
+2021,1,Fase de grupos,liga,,pontos_corridos,"grupos, turno único; os primeiros vão ao mata-mata ou ao grupo do título"
+2021,2,Semifinal,mata_mata,,jogo_unico,
+2021,3,Disputa do 3º lugar,mata_mata,,jogo_unico,
+2021,4,Final,mata_mata,,jogo_unico,
+2022/23,1,Fase de grupos,liga,,pontos_corridos,"grupos, turno único; os primeiros vão ao mata-mata ou ao grupo do título"
+2022/23,2,Semifinal,mata_mata,,jogo_unico,
+2022/23,3,Disputa do 3º lugar,mata_mata,,jogo_unico,
+2022/23,4,Final,mata_mata,,jogo_unico,
+2023/24,1,Fase de grupos,liga,,pontos_corridos,"grupos, turno único; os primeiros vão ao mata-mata ou ao grupo do título"
+2023/24,2,Semifinal,mata_mata,,jogo_unico,
+2023/24,3,Disputa do 3º lugar,mata_mata,,jogo_unico,
+2023/24,4,Final,mata_mata,,jogo_unico,
+2024,1,Fase de grupos,liga,,pontos_corridos,"grupos, turno único; os primeiros vão ao mata-mata ou ao grupo do título"
+2024,2,Semifinal,mata_mata,,jogo_unico,
+2024,3,Disputa do 3º lugar,mata_mata,,jogo_unico,
+2024,4,Final,mata_mata,,jogo_unico,
+2025,1,Fase de grupos,liga,,pontos_corridos,"grupos, turno único; os primeiros vão ao mata-mata ou ao grupo do título"
+2025,2,Semifinal,mata_mata,,jogo_unico,
+2025,3,Disputa do 3º lugar,mata_mata,,jogo_unico,
+2025,4,Final,mata_mata,,jogo_unico,
+2026,1,Fase de grupos,liga,,pontos_corridos,"grupos, turno único; os primeiros vão ao mata-mata ou ao grupo do título"
+2026,2,Semifinal,mata_mata,,jogo_unico,
+2026,3,Disputa do 3º lugar,mata_mata,,jogo_unico,
+2026,4,Final,mata_mata,,jogo_unico,

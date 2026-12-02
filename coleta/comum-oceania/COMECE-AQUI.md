@@ -4,7 +4,7 @@ Para o agente de coleta Oceania (países da OFC) que for continuar este trabalho
 `docs/agentes-internacionais-COMECE-AQUI.md` (formato do pacote, pastas de cada agente, identidade dos clubes e as regras
 da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 26/11/2026.
+Última atualização: 02/12/2026.
 
 ## 1. Escopo e regras
 
@@ -37,6 +37,7 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 | `fij-1` Fijiano | 50 (1977–2026; 28 com jogos) | 2.177 | 17 | 8fa059a | não |
 | `png-1` Papua-Nova-Guineense | 19 (2006–2026, sem 2021) | 1.336 | 78 | 60aaa017 | não |
 | `sol-1` Salomonense | 25 (2000–2025, sem 2012/13; 21 com jogos) | 1.464 | 62 | "Campeonato Salomonense (sol-1)", no GitHub | não |
+| `van-1` Vanuatuense | 16 (2010–2026, sem 2017 e 2022; duas em 2023) | 259 | 78 | "Campeonato Vanuatuense (van-1)" | não |
 
 Números de gols, conferência e cobertura: `coleta/comum-oceania/documentacao/` (gerada por `documentar.py`). Detalhe edição a
 edição: `docs/coleta/nzl-1.md`.
@@ -57,9 +58,9 @@ mais, como manda o plano).
 | 3 | 153 | Fiji | 1033,44 | `fij-1` | pronto (8fa059a) |
 | 4 | 156 | Nova Caledônia | 1026,01 | `ncl-1` | pronto (8f154e1) |
 | 5 | 158 | Taiti | 1018,70 | `tah-1` | pronto (82549d6) |
-| 6 | 160 | Vanuatu | 1005,90 | `van-1` | **próximo** (escopo antes) |
+| 6 | 160 | Vanuatu | 1005,90 | `van-1` | pronto (02/12, commit "Campeonato Vanuatuense (van-1)") |
 | 7 | 167 | Papua-Nova Guiné | 969,14 | `png-1` | pronto (60aaa017) |
-| 8 | 188 | Ilhas Cook | 877,87 | `cok-1` | falta |
+| 8 | 188 | Ilhas Cook | 877,87 | `cok-1` | **próximo** (escopo antes) |
 | 9 | 189 | Samoa | 876,41 | `sam-1` | falta |
 | 10 | 191 | Samoa Americana | 871,61 | `asa-1` | falta |
 | 11 | 198 | Tonga | 835,64 | `tga-1` | falta |
@@ -85,9 +86,11 @@ Depois da fase 1 inteira: fase 2 (copas nacionais, `<pais>-copa`) na mesma ordem
    seis ligas reimportadas e comparadas (mesmos jogos; ganharam datas de playoff e o lado do visitante nos autores; png-1
    +38 gols com autor, sol-1 +7); README da documentação sem o "2ªs divisões"; pedido de recarga ao agente 1 no fim de
    `docs/coleta/pedidos-oceania.md`.
-   **Próxima: Vanuatu (`van-1`) — proposta de escopo mandada em 26/11, ESPERANDO A ESCOLHA DO GUILHERME** (pesquisa a fundo
-   feita; resumo abaixo, em "Vanuatu: proposta pendente").
-8. Depois, na ordem do ranking (tabela acima): `cok-1`, `sam-1`, `asa-1`, `tga-1`; Tuvalu e Kiribati só no fim.
+8. **Vanuatu (`van-1`): pacote pronto em 02/12** — o campeonato nacional (2010-2026), pela recomendação (o Guilherme
+   respondeu "continue"); decisões abaixo, em "Vanuatu: escopo"; teste de carga OK; recado no fim de
+   `docs/coleta/pedidos-oceania.md`. **A confirmar com ele:** o campeão de 2016 e 2018 (ver "Vanuatu: escopo").
+   **Próxima: Ilhas Cook (`cok-1`)**, com pesquisa a fundo e escopo antes.
+9. Depois, na ordem do ranking (tabela acima): `sam-1`, `asa-1`, `tga-1`; Tuvalu e Kiribati só no fim.
 
 ### Decisões do Guilherme (23/11)
 
@@ -134,7 +137,7 @@ Depois da fase 1 inteira: fase 2 (copas nacionais, `<pais>-copa`) na mesma ordem
   Wantoks; homônimos de outros países levam a cidade ("Western United Honiara", "Central Coast Honiara", "Southern United
   Honiara"; Kula FC idem se a cidade se confirmar), só quando o nome já existe no banco; pontuação 3-1-0.
 
-### Vanuatu: proposta pendente (26/11, sem resposta ainda)
+### Vanuatu: escopo (proposta de 26/11; o Guilherme respondeu "continue" em 02/12: vale a recomendação)
 
 - Dois candidatos a 1ª divisão: a **liga de Port Vila** (desde 1975; turno e returno; jogo a jogo na RSSSF desde 2007; 1ª
   divisão de fato até 2009; desde 2010 classificatória) e o **campeonato nacional** (National Super League, hoje VFF
@@ -148,6 +151,12 @@ Depois da fase 1 inteira: fase 2 (copas nacionais, `<pais>-copa`) na mesma ordem
   Malampa a de 2019); 2017 tem duas "finais" (fevereiro na RSSSF, agosto pela OFC); final de 2015 = 3-0 (a lista da RSSSF
   diz 1-0, a página da temporada e a Wikipédia 3-0); "ABM Galaxy" (o banco já tem Galaxy, Amicale e Classic); dois Siaraga
   (Port Vila e Luganville) separados; 3-1-0.
+- **Na coleta (02/12):** a RSSSF chama a decisão de 2018 e 2019 de "VFF NSL Grand Final" e tem uma contagem de "título
+  geral" em que o Erakor fica com os títulos de 2016 (decisão de 17/02/2017) e 2018; a lista do nacional (RSSSF e
+  Wikipédia) dá Nalkutan e Malampa Revivors. Vale a lista do nacional, como proposto; a pergunta ficou no recado.
+  Clubes: associação de cada um pela lista de participantes; "ABM Galaxy"; um Siaraga só (Luganville); dois Rainbow
+  ("Rainbow Sanma", "Rainbow Torba"); homônimos: "Santos Luganville", "Rangers (Vanuatu)", "Red Star (Vanuatu)", "AS
+  Concord".
 - Fontes: RSSSF em `tablesv/` (vanuatuchamp; vanuatuNN até 2009, vanuatuAAAA de 2011 a 2026; não existem vanuatu94-97, 99,
   01, 10, 2008-2010); ogol "National Super League do Vanuatu" (2638: jogos em 2013, 2014 só grupos, 2018, 2020-2023) e
   "Liga Vanuatu" de Port Vila (1748: jogos de 2010/11 a 2022/23); site da federação (vff.vu) só pelo Wayback.
@@ -238,6 +247,14 @@ módulos de cada competição está em `coleta/comum-sulamerica/COMECE-AQUI.md`,
     `CONSERTA_TEXTO` numera e transforma a linha solta em nota;
   - notas que continuam ao lado de outros jogos (2009/10, 2010/11, 2025) e escondem data ou "Round N": `CONSERTA_TEXTO`;
   - nada de ogol para 2016, 2018 e 2020/21; os rótulos das edições do ogol estão trocados (mapa em `baixar_ogol.py`).
+- **Vanuatu (02/12):**
+  - cada página da RSSSF traz a liga de Port Vila da temporada e o nacional do ano em que ela termina (o nacional de 2016 está
+    na `vanuatu2017`, o de 2010 na `vanuatu09`); duas edições em 2023 ("2022/23" e "2023/24");
+  - títulos de grupo com colchete ou parêntese depois ("Group A [Oct 15-22, ...]", "Pool A [at ...]", "Group A (Northern
+    Group; ...)") não eram reconhecidos: `ler.linhas` deixa só "Group A"; os grupos "Northern"/"Southern" de 2013 vão pelo
+    trecho em `edicoes.py`;
+  - "Final Table (Jul 18):" (data ao lado) era tomada por tabela do meio da fase: `CONSERTA_TEXTO`;
+  - decisão jogada no ano seguinte ao da edição: data pela `CORRIGE` (o leitor não troca o ano de uma data corrigida).
 - `_junta` (importadores do Taiti, da Nova Caledônia e de Fiji) agora copia a tabela antes de juntar os pedaços (antes
   alterava a original).
 - **Nova Caledônia (24/11):**

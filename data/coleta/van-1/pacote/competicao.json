@@ -1,0 +1,16 @@
+{
+ "slug": "van-1",
+ "nome": "Campeonato Vanuatuense",
+ "nome_curto": "Vanuatuense",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "VAN",
+ "pais_nome": "Vanuatu",
+ "regiao": null,
+ "confederacao": "OFC",
+ "rotulo_painel": "Vanuatuense",
+ "menu_painel": "Vanuatu · 1ª divisão",
+ "do_painel": "do Campeonato Vanuatuense",
+ "o_painel": "o Campeonato Vanuatuense",
+ "observacao": "1ª divisão de Vanuatu desde 2010: o campeonato nacional de clubes (National Soccer League, National Super League, VFF Champions League), uma edição por título, como na lista de campeões da RSSSF. Torneio curto (grupos e mata-mata quase sempre) com os clubes de Port Vila e das províncias; não houve em 2017 nem em 2022 e houve dois em 2023. A liga de Port Vila (desde 1975) não entra aqui."
+}

@@ -6,12 +6,13 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 | Competição | Edições | Sem jogos | Jogos | Gols c/ autor | Cartões | Clubes | Edições ok / div. | No banco | Commit | Achados abertos | Ficha |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Campeonato Neozelandês | 55 (1970–2025) | 0 | 7480 | 2888 | 0 | 101 | 45 / 10 | sim | d7a63799 | 0 | [nzl-1](nzl-1.md) |
-| Campeonato Taitiano | 79 (1948–2025/26) | 48 | 2647 | 113 | 0 | 35 | 23 / 0 | sim | 8f154e12 | 0 | [tah-1](tah-1.md) |
-| Campeonato Neocaledônio | 76 (1950–2026) | 40 | 2472 | 188 | 0 | 63 | 21 / 4 | sim | 8f154e12 | 0 | [ncl-1](ncl-1.md) |
-| Campeonato Fijiano | 50 (1977–2026) | 22 | 2177 | 194 | 0 | 17 | 20 / 1 | sim | 8fa059a3 | 0 | [fij-1](fij-1.md) |
-| Campeonato Papua-Nova-Guineense | 19 (2006–2026) | 0 | 1336 | 541 | 0 | 78 | 15 / 3 | sim | 60aaa017 | 0 | [png-1](png-1.md) |
-| Campeonato Salomonense | 25 (2000–2025) | 4 | 1464 | 104 | 0 | 62 | 16 / 4 | sim | da8a3f51 | 0 | [sol-1](sol-1.md) |
+| Campeonato Neozelandês | 55 (1970–2025) | 0 | 7480 | 2888 | 0 | 101 | 45 / 10 | sim | be5a77d6 | 0 | [nzl-1](nzl-1.md) |
+| Campeonato Taitiano | 79 (1948–2025/26) | 48 | 2647 | 113 | 0 | 35 | 23 / 0 | sim | be5a77d6 | 0 | [tah-1](tah-1.md) |
+| Campeonato Neocaledônio | 76 (1950–2026) | 40 | 2472 | 188 | 0 | 63 | 21 / 4 | sim | be5a77d6 | 0 | [ncl-1](ncl-1.md) |
+| Campeonato Fijiano | 50 (1977–2026) | 22 | 2177 | 194 | 0 | 17 | 20 / 1 | sim | be5a77d6 | 0 | [fij-1](fij-1.md) |
+| Campeonato Papua-Nova-Guineense | 19 (2006–2026) | 0 | 1336 | 541 | 0 | 78 | 15 / 3 | sim | be5a77d6 | 0 | [png-1](png-1.md) |
+| Campeonato Salomonense | 25 (2000–2025) | 4 | 1464 | 104 | 0 | 62 | 16 / 4 | sim | be5a77d6 | 0 | [sol-1](sol-1.md) |
+| Campeonato Vanuatuense | 16 (2010–2026) | 2 | 259 | 57 | 0 | 78 | 12 / 1 | não | — | 0 | [van-1](van-1.md) |
 
 ## Pendências de todas as competições
 
@@ -43,6 +44,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **sol-1:** Jogos sem placar na página ("drw", "bt", "lt", "unk") em 2005/06, 2006/07, 2009/10, 2010/11 e 2015/16, explicados na conferência.
 - **sol-1:** Cidade desconhecida da maioria dos clubes das províncias (fica só a província); a do Kula FC também.
 - **sol-1:** Autores dos gols só em parte de 2005/06-2009/10; artilheiros, cartões, estádio e público não coletados.
+- **van-1:** 2011 e 2012 só com a tabela final; 2019 só com a fase final; 2014 e 2015 com parte dos grupos e das quartas sem placar na RSSSF.
+- **van-1:** 2016, 2018 e 2019: campeão pela lista da RSSSF e da Wikipédia; a RSSSF chama de "VFF NSL Grand Final" a decisão de 2018 e 2019 com o campeão de Port Vila (Erakor venceu as de 2016 e 2018): a confirmar com o Guilherme qual conta como título nacional.
+- **van-1:** A liga de Port Vila (1975-2026) fica para a fase 4 (torneio regional); a Bred Cup e a VFF Cup (2004-2009) fora.
+- **van-1:** Cidade desconhecida da maioria dos clubes das províncias (fica só a província).
+- **van-1:** Autores dos gols só em poucas edições; artilheiros, cartões, estádio e público não coletados.
 
 ## Próximas competições
 

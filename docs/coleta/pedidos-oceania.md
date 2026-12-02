@@ -234,3 +234,37 @@ comparadas com os pacotes anteriores:
 
 Pedido: recarregar `nzl-1`, `tah-1`, `ncl-1`, `fij-1`, `png-1` e `sol-1` no próximo lote. Commit: o deste pedido
 ("Coleta Oceania: correções do plano único").
+
+## Recado de fim de coleta — van-1 — 02/12/2026
+
+1. **O que foi feito:** Campeonato Vanuatuense (`van-1`), o campeonato nacional de clubes de Vanuatu (National Soccer League,
+   National Super League, VFF Champions League): 16 edições (2010 a 2026; não houve em 2017 nem em 2022; duas em 2023), 14
+   com jogos; 259 jogos, 78 clubes, 1.230 gols, 57 com autor, nenhum cartão. Fontes: RSSSF (lista de campeões e páginas por
+   temporada), Wikipédia em inglês (2ª fonte do campeão: bate em todos os anos) e ogol (datas e escudos; 47 dos 78 clubes).
+   Conferência: todas as tabelas fecham com a soma dos jogos, salvo um jogo de 2013 sem placar na página (explicado).
+2. **Commit:** o deste recado ("Coleta Oceania: Campeonato Vanuatuense (van-1)").
+3. **Teste de carga:** `van-1: 16 edições, 259 jogos, 78 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `van-1`; país novo `VAN` (Vanuatu, OFC). Nunca foi à Copa: **falta a bandeira**;
+   - competição "Campeonato Vanuatuense" (menu "Vanuatu · 1ª divisão"); pontuação 3-1-0;
+   - formato quase sempre "Fase de grupos" e mata-mata; 2010-2012 e 2018 "Fase única"; 2016 grupos e "Grupo do título";
+   - fase "Desempate do título" em 2016, 2018 e 2019: a decisão do título geral com o campeão de Port Vila, fora da tabela
+     (o painel a tira da tabela e da Corrida); o campeão da edição é o do nacional;
+   - duas edições em 2023: temporadas "2022/23" (fevereiro) e "2023/24" (novembro); 2011 e 2012 só com a tabela;
+   - região = província (Shefa, Sanma, Malampa, Penama, Tafea, Torba); Port Vila e Luganville como cidade;
+   - escudos: calendários do ogol em `data/cache/ogol-van-1/`.
+5. **Decisões** (recomendação de 26/11, aceita pelo Guilherme com o "continue" de 02/12): `van-1` = o campeonato nacional
+   (o título que a federação reconhece e que leva à Liga dos Campeões da OFC); a liga de Port Vila (1975-2026) fica para a
+   fase 4 (torneio regional); fora a Bred Cup e a VFF Cup (2004-2009) e a National League de seleções (2020-2021); 2016,
+   2018 e 2019: campeão o da lista do nacional (RSSSF e Wikipédia: Nalkutan, Malampa Revivors, Malampa Revivors).
+   Nomes: "ABM Galaxy", um Siaraga só (Luganville), "Rainbow Sanma" e "Rainbow Torba", e para homônimos do banco "Santos
+   Luganville", "Rangers (Vanuatu)", "Red Star (Vanuatu)" e "AS Concord". Correções com motivo em
+   `coleta/van-1/explicacoes.py`. **Esperando o Guilherme:** a RSSSF chama a decisão de 2018 e 2019 de "VFF NSL Grand
+   Final" e conta o Erakor como campeão geral de 2016 e 2018; se ele preferir esse critério, muda o campeão dessas duas
+   edições.
+6. **O que não deu para coletar:** os jogos de 2011 e 2012 (só a tabela) e das fases de grupo de 2019; parte dos grupos e
+   das quartas de 2014 e 2015; autores dos gols (pouco), artilheiros, cartões, estádio e público; a cidade da maioria dos
+   clubes das províncias.
+7. **Onde a revisão deve olhar primeiro:** o campeão de 2016 e 2018 (nacional x título geral); os dois Rainbow e o Siaraga;
+   Highlands = Hi-Lands e Mangde = Magde; a classificação das edições com grupos (ordem dos eliminados).
+8. **Próxima competição:** Ilhas Cook (`cok-1`), pela ordem do ranking FIFA, com pesquisa a fundo e escopo antes.
