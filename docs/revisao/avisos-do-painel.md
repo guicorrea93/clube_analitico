@@ -1,6 +1,6 @@
 # Avisos do painel — ponto de partida para a revisão
 
-Mantido pelo agente 1 (banco e painel). Atualizado a cada lote publicado. Última atualização: 02/12/2026, lote de 98
+Mantido pelo agente 1 (banco e painel). Atualizado a cada lote publicado. Última atualização: 02/12/2026, lote de 100
 competições.
 
 Os recados abaixo **ainda não foram enviados** aos agentes de coleta: o Guilherme vai usá-los primeiro com o agente de
@@ -65,6 +65,15 @@ competição a que pertence.
 - **irn-1 (Irã):** 1970/71 (Esteghlal Ahvaz, Giv Bandar Pahlavi, Javanan Isfahan, Taj Khorramabad) e 1971/72 (oito
   clubes, entre eles Tractor e Machine Sazi): parecem grupos da primeira fase fora da tabela final.
 
+- **uae-1 (Emirados Árabes):** sem aviso de clube fora da tabela, mas a tabela não tem o campeão em cima em duas
+  edições sem jogos, embora a nota do pacote diga "com o campeão e o vice oficiais em cima":
+  - 1982/83: a tabela tem uma linha só, o Sharjah em 1º; o campeão é o Al-Wasl e o Sharjah é o vice;
+  - 1985/86: o Sharjah em 1º; o campeão (Al-Nasr de Dubai) e o vice (Al-Wasl) não estão na tabela, e os pontos
+    (8, 9, 8, 6...) parecem de outra coisa.
+
+  O painel mostra o campeão oficial e a tabela com outro clube em 1º. (1989/90 tem o mesmo efeito, mas é esperado: o
+  título saiu no desempate fora da tabela.)
+
 ### Agente Europa
 
 - **bel-1 (Bélgica):** 2016/17 (Lierse, Roeselare, Union Saint-Gilloise), 2017/18 (Beerschot, Lierse, OH Leuven),
@@ -76,10 +85,10 @@ competição a que pertence.
 - **ecu-2 (Equador, 2ª divisão):** em 1988 o campeão é o Delfín (lista da RSSSF), mas o 1º da tabela é o 9 de Octubre.
   O painel mostra o Delfín campeão e a tabela com outro clube em 1º.
 
-### Sem aviso neste lote
+### Sem aviso
 
-aut-1, bra-am-1 e ecu-2 (fora 1988) não deram aviso; o sui-1 voltou ao banco com duas notas de punição novas e também
-não.
+aut-1, bra-am-1, uru-2 e ecu-2 (fora 1988) não deram aviso; o sui-1 voltou ao banco com duas notas de punição novas e
+também não. A uru-2 tem escudo em 25 dos 69 clubes (o ogol só cobre a 1ª divisão uruguaia).
 
 ## 3. Outras pendências abertas
 
