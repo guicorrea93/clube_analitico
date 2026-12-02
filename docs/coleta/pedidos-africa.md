@@ -512,3 +512,49 @@ Para o agente 1 (banco e painel) e o agente de revisão.
    1970); 2013 (as linhas do OC Muungano e do DC Virunga contra o TC Elima); 2015/16 e 2017/18 (placares e jogos que
    faltam); a classificação dos anos de grupos e fase final.
 8. **Próxima competição:** `sdn-1` (Sudão), depois da decisão do Guilherme sobre o escopo.
+
+## Recado de fim de coleta — sdn-1 — 02/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `sdn-1` (Campeonato Sudanês), 61 edições de 1962 a 2026; 4.497 jogos (todos da RSSSF; 38
+   decididos fora de campo, 5 não jogados, 2 abandonados); 10.162 gols, 21 com autor; 0 cartões; 53 clubes, todos
+   novos. Fontes: RSSSF (lista de campeões, com o vice, e página de cada ano de 1992 em diante), ogol (2008 a 2010, 2017
+   e 2018 em diante: conferência, rodada e data), Wikipédia em inglês (tabela de 15 temporadas e lista de campeões). A
+   ESPN não tem a liga.
+2. **Commit:** o deste recado (`Coleta Sudão (sdn-1): 61 edições, 4.497 jogos`).
+3. **Teste de carga:** `sdn-1: 61 edições, 4497 jogos, 53 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `sdn-1`; país novo **SDN (Sudão, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **dois formatos na mesma competição**: o playoff entre os campeões provinciais (o "Shield", até o início dos anos
+     1990) e a liga nacional depois (pontos corridos; grupos e fase final em 1999, 2018, 2018/19, 2025 e 2026);
+   - **temporadas**: ano civil, menos 2018/19, 2019/20, 2020/21 e 2022/23; **dois campeonatos em 1974** ("1974 (1)" e
+     "1974 (2)");
+   - **pontos**: 3-1-0 em todas as tabelas (a primeira é de 1994); antes só há campeão e vice;
+   - **35 edições "sem jogos"** (30 só com campeão e vice; 1992 a 1994 e 1998 com os primeiros colocados; 2001 com a
+     tabela final) e **2 com "jogos incompletos"** (2002 e 2003);
+   - **1 sem campeão**: 2022/23 (abandonado pela guerra).
+5. **Decisões tomadas:**
+   - escopo: o campeonato nacional de 1962 a 2026, como a lista da RSSSF (o Guilherme aprovou em 02/12); fora a "Super
+     league" de 2024 (3 clubes e 2 jogos em Dar es Salaam, não oficial), a liga de Cartum, o jogo de 1934, a copa e as
+     divisões de baixo;
+   - nomes: árabes com hífen; "Al-Merreikh" é o de Omdurman; o de Omdurman é "Al-Hilal de Omdurman" (o "Al-Hilal" puro
+     é o saudita); os outros Hilal, Merreikh e Ahli levam a cidade; Al-Khartoum = Khartoum-3; Al-Hilal de Port Sudan =
+     Al-Hilal Al-Sahel; os times B de 2026 ("Al-Hilal de Omdurman II", "Al-Merreikh II") são clubes à parte;
+   - **2026: o título vai para o Al-Hilal de Omdurman**, e não para o Al-Merreikh da RSSSF. O clássico de 10/06 (0-1 em
+     campo) foi dado 2-0 ao Al-Merreikh em 13/07 (o Al-Hilal escalou 8 estrangeiros; o limite é 5); em novembro o comitê
+     de recursos da federação anulou essa decisão. O ogol, a Wikipédia e as notícias dão o Al-Hilal; a RSSSF parou em
+     julho. O Al-Merreikh recorreu ao CAS: se o CAS mudar o resultado, sai a correção (`explicacoes.py`) e o pacote volta
+     ao Al-Merreikh;
+   - 2018/19: os jogos anulados antes de 20/06 ficam de fora; o grupo do rebaixamento fecha a classificação em 2018 e
+     2018/19; os rebaixados nos desempates de 2005, 2008 e 2009 vão marcados à mão.
+   - Nada espera o Guilherme nesta liga, além de acompanhar o CAS (2026).
+6. **O que não deu para coletar:**
+   - os jogos de 1962 a 1998 (só campeão e vice, ou os primeiros colocados) e de 2001; parte dos de 2002 e 2003. Fonte
+     que resolveria: jornais de Cartum ou o arquivo da federação;
+   - o vice de 1962 a 2006 e o de 2025 só na RSSSF (a lista da Wikipédia não tem vice);
+   - autores dos gols (só 21, em 2009), artilheiros e cartões.
+7. **Onde a revisão deve olhar primeiro:** 2026 (decisão do CAS); a lista de campeões nos anos 1960 e 1970 e em 1988, em
+   que a Wikipédia diverge da RSSSF; o Hay Al-Arab "(Omdurman)" das tabelas de 2008 a 2011 (tratado como o de Port
+   Sudan); 2025 (três clubes com 14 pontos na fase final; o ogol não tem um jogo dado no tribunal).
+8. **Próxima competição:** `mli-1` (Mali), depois da decisão do Guilherme sobre o escopo.

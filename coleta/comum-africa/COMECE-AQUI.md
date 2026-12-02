@@ -83,8 +83,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 6 | 6 |  | Tunísia (TUN) | `tun-1` | pronto |
 | 7 | 7 |  | Angola (ANG) | `ang-1` | pronto |
 | 8 | 8 |  | RD Congo (COD) | `cod-1` | pronto |
-| 9 | 9 |  | Sudão (SDN) | `sdn-1` | **próximo** |
-| 10 | 10 |  | Mali (MLI) | `mli-1` |  |
+| 9 | 9 |  | Sudão (SDN) | `sdn-1` | pronto |
+| 10 | 10 |  | Mali (MLI) | `mli-1` | **próximo** |
 | 11 | 11 |  | Costa do Marfim (CIV) | `civ-1` |  |
 | 12 | 12 |  | Nigéria (NGA) | `nga-1` | pronto |
 | 13 | 13 |  | Líbia (LBY) | `lby-1` |  |
@@ -142,7 +142,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `cmr-1` Camaronês | 66 (1961–2026) | 6.804 | 85 | e7f2bfa8 (no GitHub) | sim |
 | `tan-1` Tanzaniano | 62 (1965–2025/26) | 5.929 | 82 | a22036fc (no GitHub) | sim |
 | `ang-1` Angolano | 48 (1979–2025/26) | 6.488 | 93 | ad9ddacc (no GitHub) | sim |
-| `cod-1` Campeonato da RD Congo | 63 (1964–2025/26) | 4.451 | 126 | "Coleta RD Congo (cod-1)..." (02/12; teste OK) | não |
+| `cod-1` Campeonato da RD Congo | 63 (1964–2025/26) | 4.451 | 126 | ce3dedc8 (no GitHub) | sim |
+| `sdn-1` Sudanês | 61 (1962–2026) | 4.497 | 53 | "Coleta Sudão (sdn-1)..." (02/12; teste OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -161,10 +162,11 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
 7. `cmr-1`: commit e7f2bfa8, no GitHub, no banco e no painel (25/11). As oito ligas estão na LIBERADAS.
 8. `tan-1`: commit a22036fc, no GitHub e no banco (25/11).
 9. `ang-1`: commit ad9ddacc, no GitHub e no banco (25/11); a Wikipédia entrou em 02/12 (vai com o commit do cod-1).
-10. `cod-1`: pacote pronto (02/12; teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push
-    com o ok do Guilherme.
-11. Próxima liga: `sdn-1` (Sudão, o primeiro país da lista acima que falta). Antes, mandar ao Guilherme o escopo.
-12. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
+10. `cod-1`: commit ce3dedc8, no GitHub, no banco e no painel (02/12).
+11. `sdn-1`: pacote pronto (02/12; teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push
+    com o ok do Guilherme. O título de 2026 depende do CAS (pendência no `documentar.py`).
+12. Próxima liga: `mli-1` (Mali, o primeiro país da lista acima que falta). Antes, mandar ao Guilherme o escopo.
+13. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
 
@@ -318,6 +320,23 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
   até 1987); páginas `gha58` ... `gha99`, `gha00` ... `gha09` (sem `gha06`), `gha2010` ... `gha2026`. "2004/05" é a
   `gha04` e "2005" é a `gha05` ("Ghana 2005/06").
 - ogol: competição `liga-ganesa`, mesmo rótulo de temporada que a RSSSF, jogos só de 2008/09 a 2010/11 e de 2015 em diante.
+
+**Sudão (`sdn-1`):**
+- **Escopo (pesquisa de 02/12; o Guilherme aprovou em 02/12):** o campeonato nacional de 1962 a 2026 (61 edições), como a
+  lista da RSSSF: o playoff entre os campeões provinciais (o "Shield") até o início dos anos 1990 e a liga nacional depois.
+  1963, 1976, 1979 e 1980 sem campeonato; dois campeonatos em 1974 ("1974 (1)" e "1974 (2)"); 2022/23 abandonado, sem
+  campeão. Fora: a "Super league" de 2024 (3 clubes e 2 jogos em Dar es Salaam, não oficial), a liga de Cartum, o jogo de
+  1934, a copa e as divisões de baixo.
+- RSSSF: lista em `tabless/soedchamp.html` (campeão e vice com a cidade; de 2019 a 2021 e em 2023 o ano é o do fim);
+  páginas `soed92` ... `soed94`, `soed98`, `soed99`, `soed00` ... `soed09`, `soed2010` ... `soed2026` (sem `soed2024`, a
+  "Super league"). Até 1998 só o campeão e o vice (mais os primeiros colocados de 1992 a 1994 e de 1998); 2001 só a tabela.
+- Pontos: 3-1-0 em todas as tabelas (desde 1994); antes, 2-1-0.
+- ogol: competição `liga-sudao` (o ano vem do fim do nome; "2019" = 2018/19, "2021" = 2020/21); jogos só de 2008 a 2010,
+  2017 e 2018 em diante (em 2018 e 2018/19 só a fase final); ligado por id (`edicoes._OGOL`).
+- Wikipédia: "AAAA Sudan Premier League" / "AAAA–AA Sudan Premier League", tabela de 15 temporadas (2007 a 2020/21). A
+  lista de campeões do artigo da liga começa em 1965 e diverge da RSSSF nos anos 1960 e 1970 e em 1988 (fica a RSSSF).
+- **2026:** a RSSSF parou na decisão de 13/07 (título do Al-Merreikh no tribunal); o comitê de recursos a anulou em
+  novembro e o pacote dá o Al-Hilal (o 0-1 de campo). O Al-Merreikh recorreu ao CAS: conferir a decisão.
 
 **RD Congo (`cod-1`):**
 - **Escopo (pesquisa de 02/12; o Guilherme aprovou em 02/12):** o campeonato nacional de 1964 a 2025/26 (63 edições),
@@ -530,6 +549,18 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - "awarded 0-3 against both" (derrota para os dois) era lido como vitória de um deles: `CORRIGE` com "awd" sem placar.
 - A lista de campeões tem vice com espaço simples depois da cidade ("(Lubumbashi) 0-1 2-0 Banque..."): `campeoes()`
   separa.
+
+**RSSSF (Sudão):**
+- **A lista de campeões tirava a cidade** ("Al-Merreikh (Obayed)" virava o de Omdurman; o Al-Hilal de Port Sudan,
+  campeão de 1992, virava o de Omdurman): `campeoes()` mantém o parêntese e o `clube()` resolve.
+- **Tabela com a cidade depois dos números** ("3.Al-Merrikh  26 12 9 5 33-23 45  (Port Sudan)", 2001): `linhas()` leva
+  a cidade para junto do nome.
+- **Jogos anulados em bloco** ("[Apr 25 - annulled]", 2018/19): `linhas()` esvazia o bloco até a linha em branco.
+- **Abreviações pela cidade** nos jogos ("Hilal O", "Hilal PS", "Merreikh Ko", "Ahli WM"): cada uma na regra do clube;
+  "Merreikh" tem várias grafias (`m[ei]rr?[ei]+kh`).
+- **Grupo do rebaixamento** (2018 e 2018/19) fecha a classificação (`TABELAS_FIM`); o rebaixado no desempate (2005, 2008,
+  2009) vai no `SITUACAO_FIXA`.
+- Placar de tribunal desfeito numa linha "awd" (sem placar de campo): `CORRIGE` com `gm`/`gv` e `"oficial": None`.
 
 **ogol (Camarões):** em 2010/11 o Union e o Caïman Douala têm o mesmo nome e o mesmo id (2482): os jogos dos dois ficam de
 fora. Nomes como "Lausanne SA De Yaoundé", "FC Renaissance", "Eagle Royale Casamba".

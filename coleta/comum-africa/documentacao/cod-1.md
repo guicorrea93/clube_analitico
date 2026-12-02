@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 4451 (4291 com placar); **gols:** 9978; **gols com autor:** 640 (6%); **cartões:** 0.
 - **Clubes:** 126; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 602 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** sim; **último commit do pacote:** ce3dedc8.
 - **Observação da competição:** Campeonato nacional da RD Congo (ex-Zaire) de 1964 a 2025/26, como a lista de campeões da RSSSF: a Coupe du Congo/Zaïre entre os campeões regionais (1964 a 1989 e 1992 a 1997) e a liga nacional (LINAFOOT: 1990, 1991 e 1998 em diante). 1969, 1970 e 2022/23 sem campeão. Pontos 2-1-0 (vitória, empate, derrota) até 1994 e 3-1-0 desde 1995.
 
 ## 2. Edições, fontes e regras

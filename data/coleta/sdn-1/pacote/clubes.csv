@@ -1,0 +1,54 @@
+clube,regiao,cidade,pais,nomes_fonte
+Al-Ahli de Atbara,Nilo,Atbara,SDN,rsssf:Ahli:2006|rsssf:Ahli (Atbara):2006|rsssf:Ahli A:2013-2016|rsssf:Ahli At:2017-2019|rsssf:Al-Ahli (Atbara):2013-2019
+Al-Ahli de Cartum,Cartum,Cartum,SDN,ogol:Al Ahli Khartoum:2010-2026|rsssf:Ahli (Khartoum):2003-2010|rsssf:Ahli K:1999-2016|rsssf:Ahli Kh:2017-2026|rsssf:Al-Ahli (K):2002|rsssf:Al-Ahli (Khartoum):2001-2026|rsssf:Al-Ahli Khartoum:1999-2000
+Al-Ahli de Merowe,Norte,Merowe,SDN,ogol:Al-Ahli Merowe:2018-2026|rsssf:Ahli M:2018|rsssf:Ahli Mw:2019-2026|rsssf:Al-Ahli (Merowe):2018-2026
+Al-Ahli de Shendi,Nilo,Shendi,SDN,rsssf:Ahli S:2011-2016|rsssf:Ahli Sh:2017-2025|rsssf:Al-Ahli (Shandi):2011-2025
+Al-Ahli de Wad Medani,Gezira,Wad Medani,SDN,ogol:Al-Ahli Wad Medani:2008-2026|rsssf:Ahli (Wad Medani):2003-2007|rsssf:Ahli WM:1999-2026|rsssf:Al-Ahli (W):2002|rsssf:Al-Ahli (Wad Madani):2001-2002|rsssf:Al-Ahli (Wad Medani):2008-2026|rsssf:Al-Ahli Wad Medani:1999-2000
+Al-Amal de Atbara,Nilo,Atbara,SDN,ogol:Al-Amal SC:2008-2026|rsssf:Al-Amal (Atbara):2008-2026|rsssf:Amal:2003-2026|rsssf:Amal (Atbara):2003-2007
+Al-Amir de Cartum,Cartum,Cartum,SDN,rsssf:Al-Amir (Khartoum):2016|rsssf:Amir:2016
+Al-Fajr de El Obeid,Cordofão do Norte,El Obeid,SDN,ogol:Al Fajr:2026|rsssf:Al-Fajr (Obayed):2026|rsssf:Fajr:2026
+Al-Falah de Atbara,Nilo,Atbara,SDN,rsssf:Al-Falah (Atbara):2019-2026|rsssf:Falah:2019-2026
+Al-Hilal de Al-Fasher,Darfur do Norte,Al-Fasher,SDN,rsssf:Al-Hilal (Al-Fasher):2014-2026|rsssf:Hilal F:2014-2016|rsssf:Hilal Fa:2019-2026
+Al-Hilal de Al-Manaqil,Gezira,Al-Manaqil,SDN,rsssf:Al-Hilal (Al-Manaqil):2025-2026|rsssf:Hilal Mq:2025-2026
+Al-Hilal de El Obeid,Cordofão do Norte,El Obeid,SDN,rsssf:Al-Hilal (Obayed):2015-2022|rsssf:Hilal Ob:2015-2022
+Al-Hilal de Hasahisa,Gezira,Hasahisa,SDN,rsssf:Al-Hilal (H):2002|rsssf:Al-Hilal (Hasahisa):2001-2002|rsssf:Al-Hilal Hasahisa:1999|rsssf:Hilal H:1999
+Al-Hilal de Kaduqli,Cordofão do Sul,Kaduqli,SDN,rsssf:Al-Hilal (Kaduqli):2008-2020|rsssf:Hilal K:2008-2016|rsssf:Hilal Kd:2017-2020
+Al-Hilal de Karima,Norte,Karima,SDN,ogol:Al Hilal Karima:2026|rsssf:Al-Hilal (Karima):2026|rsssf:Hilal Ka:2026
+Al-Hilal de Omdurman,Cartum,Omdurman,SDN,ogol:Al-Hilal Omdurman:2008-2026|rsssf:Al-Hilal (O):2002|rsssf:Al-Hilal (Omdurman):2001-2026|rsssf:Al-Hilal Omdurman:1999-2000|rsssf:Hilal:1999|rsssf:Hilal (Omdurman):2003-2007|rsssf:Hilal O:1999-2014|rsssf:Hilal Om:2015-2026
+Al-Hilal de Omdurman II,Cartum,Omdurman,SDN,rsssf:Al-Hilal II (Omdurman):2026|rsssf:Hilal Om II:2026
+Al-Hilal de Port Sudan,Mar Vermelho,Port Sudan,SDN,ogol:Al-Hilal Port Sudan:2008-2026|rsssf:Al-Hilal (P):2002|rsssf:Al-Hilal (Port Sudan):2001-2022|rsssf:Al-Hilal Al-Sahel (Port Sudan):2025-2026|rsssf:Al-Hilal Port Sudan:1999-2000|rsssf:Hilal (Port Sudan):2003-2007|rsssf:Hilal Al-Sahel (Port Sudan):2022|rsssf:Hilal PS:1999-2026
+Al-Ittihad de Wad Medani,Gezira,Wad Medani,SDN,ogol:Al-Ittihad Wad Madani:2008-2010|rsssf:Al-Ittihad:2002|rsssf:Al-Ittihad (Wad Madani):2001-2002|rsssf:Al-Ittihad (Wad Medani):2008-2014|rsssf:Al-Ittihad Wad Medani:2000|rsssf:Ittihad:2000-2006|rsssf:Ittihad (Wad Medani):2003-2007|rsssf:Ittihad WM:2003-2014
+Al-Khartoum,Cartum,Cartum,SDN,rsssf:Karthoum-3:2005|rsssf:Khartoum:2010-2022|rsssf:Khartoum (Khartoum):2010-2022|rsssf:Khartoum 3:2003-2007|rsssf:Khartoum-3:1999-2009|rsssf:Khartoum-3 (Khartoum):2001-2009|rsssf:Khartoum.3:2007
+Al-Mawrada,Cartum,Omdurman,SDN,ogol:Al-Mawrada:2008-2010|rsssf:Al-Mawrada (Omdurman):2008-2018|rsssf:Mawrada:1999-2018|rsssf:Mawrada (Omdurman):2001-2007|rsssf:Mawrada Omdurman:1999-2000
+Al-Merghani,Kassala,Kassala,SDN,ogol:Al-Mirghani Kasala:2009-2026|rsssf:Al-Merghani (Kassala):2025-2026|rsssf:Al-Mirghani:2002|rsssf:Al-Mirghani (Kasala):2001-2002|rsssf:Al-Mirghani Kassala:1999-2000|rsssf:Merghani:2003-2026|rsssf:Merghani (Kassala):2003-2015|rsssf:Mirghani:1999-2000
+Al-Merreikh,Cartum,Omdurman,SDN,ogol:Al-Merreikh:2008-2026|rsssf:Al-Merreikh (Omdurman):2002-2026|rsssf:Al-Merreikh Omdurman:1999-2000|rsssf:Al-Merrikh (Omdurman):2001|rsssf:Al-Mirreekh (O):2002|rsssf:Merreikh:2003-2009|rsssf:Merreikh (Omdurman):2003-2007|rsssf:Merreikh O:1999-2016|rsssf:Merreikh Om:2017-2026
+Al-Merreikh II,Cartum,Omdurman,SDN,rsssf:Al-Merreikh II (Omdurman):2026|rsssf:Merreikh Om II:2026
+Al-Merreikh de Al-Fasher,Darfur do Norte,Al-Fasher,SDN,rsssf:Al-Merreikh (Al-Fasher):2013-2020|rsssf:Merreikh F:2013-2016|rsssf:Merreikh Fa:2017-2020
+Al-Merreikh de El Obeid,Cordofão do Norte,El Obeid,SDN,rsssf:Al-Merreikh (Obayed):2025-2026|rsssf:Al-Merreikh Abyadh:1999-2000|rsssf:Al-Merrikh (Abyadh):2001|rsssf:Merreikh A:1999-2000|rsssf:Merreikh Ob:2025-2026
+Al-Merreikh de Hasahisa,Gezira,Hasahisa,SDN,rsssf:Al-Merreikh Hasahisa:1999-2000|rsssf:Merreikh H:1999-2000|rsssf:Merriekh H:1999
+Al-Merreikh de Kosti,Nilo Branco,Kosti,SDN,ogol:Merreikh Kosti:2026|rsssf:Al-Merreikh (Kosti):2015-2026|rsssf:Merreikh K:2015-2016|rsssf:Merreikh Ko:2017-2026
+Al-Merreikh de Nyala,Darfur do Sul,Nyala,SDN,ogol:Al-Merreikh Nyala:2025|rsssf:Al-Merreikh (Nyala):2016-2025|rsssf:Merreikh N:2016|rsssf:Merreikh Ny:2017-2025
+Al-Merreikh de Port Sudan,Mar Vermelho,Port Sudan,SDN,rsssf:Al-Merreikh (Port Sudan):2002|rsssf:Al-Merreikh Port Sudan:1999-2000|rsssf:Al-Merrikh (Port Sudan):2001|rsssf:Al-Mirreekh (P):2002|rsssf:Merreikh (Port Sudan):2004|rsssf:Merreikh Al-Thagher:2007|rsssf:Merreikh PS:1999-2004|rsssf:Merreikh T:2007
+Al-Nil de Hasahisa,Gezira,Hasahisa,SDN,rsssf:Al-Nil (Hasahisa):2008-2014|rsssf:Nil:2006-2014|rsssf:Nil (Wad Medani):2006
+Al-Nil de Shendi,Nilo,Shendi,SDN,rsssf:Al-Nil (Shandi):2016|rsssf:Nil Shandi:2016
+Al-Nsor,Cartum,Cartum,SDN,rsssf:Al-Nsor (Khartoum):2011-2016|rsssf:Nsor:2011-2016
+Al-Rabta de Kosti,Nilo Branco,Kosti,SDN,ogol:Al Rabta SC:2019-2026|rsssf:Al-Rabta (Kosti):2012-2026|rsssf:Rabta:2012-2026
+Al-Saham,Nilo,Ad-Damir,SDN,rsssf:Al-Saham (Ad-Damir):2026|rsssf:Saham:2026
+Al-Shimali de Atbara,Nilo,Atbara,SDN,ogol:Al Shimali:2009|rsssf:Al-Shimali (Atbara):2009|rsssf:Shimali:2009
+Al-Shorta Al-Qadarif,Al-Qadarif,Al-Qadarif,SDN,ogol:Al-Shorta Al-Qadarif:2018-2026|rsssf:Al-Shorta Al-Qadarif (Kassala):2017-2026|rsssf:Shorta Qadarif:2017-2026
+Al-Taqadom,Mar Vermelho,Port Sudan,SDN,ogol:Al Taqadom:2026|rsssf:Al-Taqadom (Port Sudan):2026|rsssf:Taqadom:2026
+Al-Zamala,Cordofão do Norte,Umm Ruwaba,SDN,rsssf:Al-Zamala (Umm Rawaba):2025-2026|rsssf:Zamala:2025-2026
+Burri,Cartum,Cartum,SDN,rsssf:Burri:2000-2002|rsssf:Burri (Khartoum):2002|rsssf:Burri Khartoum:2000
+Haidub,Cordofão do Oeste,En-Nahud,SDN,rsssf:Haidub:2022-2026|rsssf:Haidub (En-Nahud):2022-2026
+Hay Al-Arab,Mar Vermelho,Port Sudan,SDN,ogol:Hay Al-Arab:2008-2025|rsssf:Hai Al-Arab (Port Sudan):2001|rsssf:Hai al-Arab:1999-2000|rsssf:Hai al-Arab Port Sudan:1999-2000|rsssf:Hay Al-Arab:2017-2025|rsssf:Hay Al-Arab (Port Sudan):2017-2025|rsssf:Hay al Arab:2003-2004|rsssf:Hay al Arab (Port Sudan):2003|rsssf:Hay al-Arab:2004-2011|rsssf:Hay al-Arab (Omdurman):2008-2011|rsssf:Hay al-Arab (Port Sudan):2004-2007
+Hay Al-Wadi,Darfur do Sul,Nyala,SDN,rsssf:Hay Al-Wadi:2017-2026|rsssf:Hay Al-Wadi (Nyala):2017-2026
+Jazeerat Al-Feel,Gezira,Wad Medani,SDN,ogol:Jazeerat Al-Feel:2008-2010|rsssf:Jazeerat:2005-2012|rsssf:Jazeerat (Al-Feel):2006-2012|rsssf:Jazeerat Al-Feel:2005
+Kober,Cartum,Cartum,SDN,ogol:Kober:2022-2026|rsssf:Kober:2018-2026|rsssf:Kober (Khartoum):2018-2026
+Shambat,Cartum,Cartum do Norte,SDN,rsssf:Shambat:1999-2005|rsssf:Shambat (Khartoum Bahri):2001-2005|rsssf:Shambat Khartoum Bahri:1999
+Taka,Kassala,Kassala,SDN,rsssf:Taka:2002-2005|rsssf:Taka (Kasala):2002|rsssf:Taka (Kassala):2003-2005
+Triea Al-Biga,Mar Vermelho,Port Sudan,SDN,rsssf:Triea:2017|rsssf:Triea Al-Biga:2017
+Tuti,Cartum,Cartum,SDN,ogol:Tuti:2020-2022|rsssf:Tuti:2020-2022|rsssf:Tuti (Khartoum):2020-2022
+Umm Mughad,Gezira,Al-Kamlin,SDN,ogol:Umm Mughad:2025-2026|rsssf:Umm Mughad:2025-2026|rsssf:Umm Mughad Al-Kamlin:2025-2026
+Wad Hashim,Sennar,Sennar,SDN,rsssf:Wad Hashim:2018|rsssf:Wad Hashim (Sannar):2018
+Wad Nobawi,Cartum,Omdurman,SDN,ogol:Wad Nobawi:2022|rsssf:Wad Nobawi:2022-2025|rsssf:Wad Nobawi (Nobawi):2022
+Zuma,Cartum,Cartum,SDN,rsssf:Zuma:2022|rsssf:Zuma (Khartoum):2022
