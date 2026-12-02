@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 4497 (4490 com placar); **gols:** 10162; **gols com autor:** 21 (0%); **cartões:** 0.
 - **Clubes:** 53; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 61 edições; **tabelas publicadas guardadas para conferência:** 461 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** sim; **último commit do pacote:** c5fe5c56.
 - **Observação da competição:** Campeonato nacional do Sudão de 1962 a 2026, como a lista de campeões da RSSSF: o playoff entre os campeões provinciais (o "Shield") até o início dos anos 1990 e a liga nacional depois. Dois campeonatos em 1974; 2022/23 abandonado, sem campeão; sem a "Super league" de 2024 (não oficial). Pontos 3-1-0 em todas as tabelas (desde 1994).
 
 ## 2. Edições, fontes e regras

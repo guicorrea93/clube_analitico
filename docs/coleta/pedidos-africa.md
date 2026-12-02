@@ -558,3 +558,45 @@ Para o agente 1 (banco e painel) e o agente de revisão.
    que a Wikipédia diverge da RSSSF; o Hay Al-Arab "(Omdurman)" das tabelas de 2008 a 2011 (tratado como o de Port
    Sudan); 2025 (três clubes com 14 pontos na fase final; o ogol não tem um jogo dado no tribunal).
 8. **Próxima competição:** `mli-1` (Mali), depois da decisão do Guilherme sobre o escopo.
+
+## Recado de fim de coleta — mli-1 — 02/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `mli-1` (Campeonato Maliano), 56 edições de 1966 a 2025/26; 4.554 jogos (todos da RSSSF; 53
+   decididos fora de campo, 43 W.O. ou vitória sem placar, 9 abandonados, 75 não jogados ou anulados); 9.569 gols, 445
+   com autor; 0 cartões; 52 clubes, todos novos. Fontes: RSSSF (lista de campeões, sem o vice, e página de cada ano),
+   ogol (2008/09, 2009/10 e 2019/20 em diante: conferência, rodada e data), Wikipédia em inglês (tabela de 14
+   temporadas e lista de campeões). A ESPN não tem a liga.
+2. **Commit:** o deste recado (`Coleta Mali (mli-1): 56 edições, 4.554 jogos`).
+3. **Teste de carga:** `mli-1: 56 edições, 4554 jogos, 52 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `mli-1`; país novo **MLI (Mali, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **dois períodos na mesma competição**: de 1966 a 1980 o campeonato entre os clubes de Bamako (só o campeão); desde
+     1980/81 o Championnat National (pontos corridos; grupos e fase final, o "Carré d'As", em 2016, 2019/20 e 2021);
+   - **temporadas**: ano civil até 1980; duas metades desde 1980/81, menos 2002, 2004, 2005, 2007, 2016, 2017 e 2021
+     (jogadas num ano só, como a RSSSF as chama);
+   - **pontos**: 3-2-1 (vitória, empate, derrota) em 1980/81; 2-1-0 até 1991/92; 3-1-0 depois;
+   - **31 edições "sem jogos"** (23 só com o campeão; 6 com os primeiros colocados; 2010/11 e 2011/12 com a tabela
+     final) e **3 com "jogos incompletos"** (1998/99 a 2000/01);
+   - **2 sem campeão**: 1990/91 (anulado pelo golpe de Estado) e 2017 (abandonado).
+5. **Decisões tomadas:**
+   - escopo: o campeonato nacional de 1966 a 2025/26, como a lista da RSSSF (o Guilherme aprovou em 02/12); fora a era
+     colonial, 1960 e 1964 (só numa fonte), 2026/27 (em andamento), a copa e a supercopa; a Wikipédia dá o AS Réal em
+     1990/91 e o Stade Malien em 1993/94, e fica a RSSSF (anulado e sem liga);
+   - nomes: o nome curto mais usado, com a sigla ("AS Réal", "Djoliba AC", "CO Bamako"); "Stade Malien" é o de Bamako e
+     o de Sikasso é "Stade Malien de Sikasso"; ASKO = AS Korofina; CSK = Centre Salif Keita; COB = CO Bamako;
+   - leitura: o apóstrofo saía com o jogo ("Jeanne d'Arc" como mandante); "awarded 0-0 win to X" é vitória sem gols;
+     derrota para os dois em 2002 (boicote da rodada 4) e 2009/10 (rodada 14); 2014/15: os jogos do Djoliba, do CO
+     Bamako, do Centre Salif Keita e do AS Avenir anulados (desclassificados); rebaixados por desempate em 1999/00 e
+     pelo grupo do rebaixamento em 2019/20 marcados à mão.
+   - Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:**
+   - os jogos de 1966 a 1997/98 (só o campeão, ou os primeiros colocados) e de 2010/11 e 2011/12; parte dos de 1998/99
+     a 2000/01. Fonte que resolveria: jornais de Bamako (L'Essor) ou o arquivo da FEMAFOOT;
+   - o vice de 1966 a 1997/98, menos os seis anos com os primeiros colocados (a lista não dá o vice);
+   - autores dos gols fora de 2007/08 a 2009/10, artilheiros e cartões.
+7. **Onde a revisão deve olhar primeiro:** a lista de campeões em 1980 (título do AS Réal "não confirmado"), 1990/91 e
+   1993/94; 2009/10 (gols das derrotas para os dois e um jogo sem placar); 2023/24 (um placar que só a tabela indica);
+   o "CESFA" de 2000/01 (clube desconhecido; jogo fora).
+8. **Próxima competição:** `civ-1` (Costa do Marfim), depois da decisão do Guilherme sobre o escopo.

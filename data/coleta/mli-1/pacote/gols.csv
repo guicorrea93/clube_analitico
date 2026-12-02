@@ -1,0 +1,446 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2000-01-0006,AS Nianan,played later,,,normal,RSSSF
+2007-08-0001,Centre Salif Keita,Mahamadou Sow,7,,normal,RSSSF
+2007-08-0001,Centre Salif Keita,Mahamane Abdramane Traoré,10,,normal,RSSSF
+2007-08-0002,CO Bamako,Mahamadou Kébé,39,,normal,RSSSF
+2007-08-0002,CO Bamako,Ousmane Cissé,45,1,normal,RSSSF
+2007-08-0002,AS Réal,Harouna Diarra,14,,penalti,RSSSF
+2007-08-0002,AS Réal,Momo Wandel Soumah,90,2,normal,RSSSF
+2007-08-0003,Djoliba AC,Lassana Fané,79,,normal,RSSSF
+2007-08-0003,Djoliba AC,Moussa Diallo,90,1,normal,RSSSF
+2007-08-0011,Onze Créateurs,Hamidou Sinayoko,49,,normal,RSSSF
+2007-08-0011,Onze Créateurs,Hamidou Sinayoko,72,,normal,RSSSF
+2007-08-0011,AS Bakaridjan,Zakaria Komakan Diakité,17,,normal,RSSSF
+2007-08-0011,AS Bakaridjan,Zakaria Komakan Diakité,74,,normal,RSSSF
+2007-08-0011,AS Bakaridjan,Alou Bagayoko,57,,normal,RSSSF
+2007-08-0013,Stade Malien,Issiaka Éliassou,86,,penalti,RSSSF
+2007-08-0014,CS Duguwolofila,Aboubacar Magassa,8,,contra,RSSSF
+2007-08-0022,AS Korofina,Sidiki Kourouma,32,,normal,RSSSF
+2007-08-0023,AS Bamako,Sékou Camara,48,,normal,RSSSF
+2007-08-0023,AS Bamako,Sékou Camara,75,,normal,RSSSF
+2007-08-0024,Djoliba AC,Lamine Diawara,74,,normal,RSSSF
+2007-08-0029,Djoliba AC,Bréhima Traoré,52,,normal,RSSSF
+2007-08-0029,Centre Salif Keita,Mamadou Simpara,70,,normal,RSSSF
+2007-08-0030,Onze Créateurs,Hamidou Sanogo,37,,penalti,RSSSF
+2007-08-0030,CS Duguwolofila,Abdallah Guindo,19,,normal,RSSSF
+2007-08-0035,Stade Malien,Karim Sogoba,15,,normal,RSSSF
+2007-08-0035,Stade Malien,Moctar Ouédraogo,70,,normal,RSSSF
+2007-08-0035,Stade Malien,Drissa Coulibaly,90,2,normal,RSSSF
+2007-08-0038,Centre Salif Keita,Mamadou Diawara 1-0,,,normal,RSSSF
+2007-08-0038,Centre Salif Keita,Idrissa N. L. Traoré 2-0,,,normal,RSSSF
+2007-08-0038,USFAS,Mohamed Mariko 2-1,,,normal,RSSSF
+2007-08-0039,CO Bamako,Moussa Tigana,5,,normal,RSSSF
+2007-08-0039,AS Bamako,Mamadou Koumaré,30,,normal,RSSSF
+2007-08-0039,AS Bamako,Boubacar Sissoko 90+,,,normal,RSSSF
+2007-08-0042,AS Réal,Yacouba Diarra,43,,normal,RSSSF
+2007-08-0043,USFAS,Lassine Koné,7,,normal,RSSSF
+2007-08-0043,USFAS,Ousmane Goïta,62,,normal,RSSSF
+2007-08-0049,Djoliba AC,Bréhima Traoré,73,,normal,RSSSF
+2007-08-0057,AS Korofina,Seydou Simpara,75,,normal,RSSSF
+2007-08-0059,Djoliba AC,Bouramablen Traoré,,,normal,RSSSF
+2007-08-0064,AS Réal,Adama Diakité,11,,normal,RSSSF
+2007-08-0064,AS Réal,Mory Coulibaly,16,,contra,RSSSF
+2007-08-0064,AS Réal,Mohamed Koumaré,88,,penalti,RSSSF
+2007-08-0064,Stade Malien de Sikasso,Salif Ballo,36,,normal,RSSSF
+2007-08-0065,Onze Créateurs,Djélimory Kané,58,,normal,RSSSF
+2007-08-0067,Djoliba AC,Seydou Traoré,45,3,normal,RSSSF
+2007-08-0067,CO Bamako,Ismaïla Diarra,75,,normal,RSSSF
+2007-08-0068,AS Korofina,Founéké Sy,44,,normal,RSSSF
+2007-08-0071,AS Réal,Harouna Diarra,59,,normal,RSSSF
+2007-08-0071,AS Réal,Momo Wandel Soumah,81,,normal,RSSSF
+2007-08-0072,Stade Malien,Abdoulaye Samaké,22,,normal,RSSSF
+2007-08-0072,Stade Malien,Abdoulaye Samaké,41,,normal,RSSSF
+2007-08-0072,AS Bamako,Issiaka Eliassou,73,,contra,RSSSF
+2007-08-0076,Onze Créateurs,Sékou Bagayoko,90,,contra,RSSSF
+2007-08-0078,Stade Malien,Moctar Ouédraogo,34,,normal,RSSSF
+2007-08-0078,Stade Malien,Moctar Ouédraogo,39,,normal,RSSSF
+2007-08-0079,Centre Salif Keita,Abdoulaye Diakité,55,,penalti,RSSSF
+2007-08-0080,AS Korofina,Kabran Brou,7,,contra,RSSSF
+2007-08-0080,AS Korofina,Seydou Simpara,71,,normal,RSSSF
+2007-08-0080,Débo Club,Oumar Touré,14,,normal,RSSSF
+2007-08-0080,Débo Club,Sékou Dembélé,56,,penalti,RSSSF
+2007-08-0081,AS Bakaridjan,Zakaria Komakan Diakité,12,,normal,RSSSF
+2007-08-0081,AS Bakaridjan,Alou Bagayoko,31,,normal,RSSSF
+2007-08-0082,USFAS,Cheick Sadhibou Touré,39,,normal,RSSSF
+2007-08-0082,USFAS,Lassine Berthé,65,,normal,RSSSF
+2007-08-0082,Djoliba AC,Yahaya Coulibaly,5,,normal,RSSSF
+2007-08-0083,Onze Créateurs,Djélimory Kané,42,,normal,RSSSF
+2007-08-0087,Stade Malien,Issiaka Eliassou,,,penalti,RSSSF
+2007-08-0098,Djoliba AC,Bréhimablen Traoré,49,,normal,RSSSF
+2007-08-0098,Djoliba AC,Bréhimablen Traoré,79,,normal,RSSSF
+2007-08-0107,USFAS,Cheick Sadhibou Touré,43,,penalti,RSSSF
+2007-08-0107,USFAS,Ousmane Ben Goïta,52,,normal,RSSSF
+2007-08-0107,CS Duguwolofila,Abdallah Guindo,70,,normal,RSSSF
+2007-08-0111,Djoliba AC,Souleymane Dembélé,46,,normal,RSSSF
+2007-08-0112,Onze Créateurs,Kpaya Dombasso,10,,normal,RSSSF
+2007-08-0112,Débo Club,Ousmane Diawara,20,,normal,RSSSF
+2007-08-0113,CO Bamako,Amadou Diamouténé,78,,normal,RSSSF
+2007-08-0114,AS Bamako,Sékou Camara,1,,penalti,RSSSF
+2007-08-0114,AS Bamako,Sékou Camara,35,,penalti,RSSSF
+2007-08-0114,USFAS,Ousmane Ben Goïta,81,,normal,RSSSF
+2007-08-0114,USFAS,Cheick Sadhibou Touré,84,,penalti,RSSSF
+2007-08-0119,Djoliba AC,Moussa Diallo,86,,normal,RSSSF
+2007-08-0119,AS Réal,Jacques Koffi,53,,normal,RSSSF
+2007-08-0125,Stade Malien,Lassana Diarra,53,,normal,RSSSF
+2007-08-0125,Stade Malien,Lassana Diallo,87,,normal,RSSSF
+2007-08-0126,Centre Salif Keita,Ousmane Berthé,30,,normal,RSSSF
+2007-08-0127,AS Bamako,Sékou Camara,59,,normal,RSSSF
+2007-08-0127,AS Bamako,Sékou Camara,65,,normal,RSSSF
+2007-08-0127,AS Bamako,Mahamoud Ouologuem,88,,normal,RSSSF
+2007-08-0129,Centre Salif Keita,Cheick Bougounta Cissé,53,,normal,RSSSF
+2007-08-0129,Djoliba AC,Daouda Diakité,26,,normal,RSSSF
+2007-08-0129,Djoliba AC,Bréhima Traoré,82,,normal,RSSSF
+2007-08-0129,Djoliba AC,Lamine Diawara,90,1,normal,RSSSF
+2007-08-0133,AS Korofina,Boukadary Fomba,35,,normal,RSSSF
+2007-08-0133,AS Korofina,Drissa Fané,87,,normal,RSSSF
+2007-08-0133,AS Réal,Koffi Nguessan,45,,normal,RSSSF
+2007-08-0133,AS Réal,Koffi Nguessan,85,,normal,RSSSF
+2007-08-0133,AS Réal,Moussa Mady Sissoko,52,,normal,RSSSF
+2007-08-0133,AS Réal,Mohamed Koumaré,60,,normal,RSSSF
+2007-08-0137,AS Réal,Harouna Diarra,23,,normal,RSSSF
+2007-08-0137,AS Réal,Koffi Nguessan Jacques,90,,penalti,RSSSF
+2007-08-0137,Débo Club,Oumar Touré,61,,normal,RSSSF
+2007-08-0140,Djoliba AC,Nouhoum Kobina,5,,normal,RSSSF
+2007-08-0140,Stade Malien,Boubacar Guèye,10,,normal,RSSSF
+2007-08-0140,Stade Malien,Lassine Diarra,84,,normal,RSSSF
+2007-08-0145,Stade Malien,Lassana Diallo,9,,normal,RSSSF
+2007-08-0145,Stade Malien,Karim Sogoba,27,,normal,RSSSF
+2007-08-0145,Stade Malien,Lassine Diarra,73,,normal,RSSSF
+2007-08-0145,Stade Malien,Bakary Coulibaly,79,,normal,RSSSF
+2007-08-0145,Stade Malien,Bakary Coulibaly,81,,normal,RSSSF
+2007-08-0147,Djoliba AC,Yahaya Coulibaly,63,,normal,RSSSF
+2007-08-0147,Djoliba AC,Lassana Fané,66,,normal,RSSSF
+2007-08-0147,Djoliba AC,Janvier Abouta,80,,normal,RSSSF
+2007-08-0149,AS Réal,Mohamed Koumaré,18,,normal,RSSSF
+2007-08-0149,Onze Créateurs,Souleymane Kanté,49,,normal,RSSSF
+2007-08-0149,Onze Créateurs,Yacouba Emmanuel Sanogo,65,,normal,RSSSF
+2007-08-0150,Centre Salif Keita,Mamadou Sow,43,,normal,RSSSF
+2007-08-0150,Débo Club,Lassina Zana Ouattara,58,,normal,RSSSF
+2007-08-0151,Stade Malien,Karim Sogoba,72,,normal,RSSSF
+2007-08-0151,Stade Malien,Seydou Ballo,76,,normal,RSSSF
+2007-08-0163,USFAS,Abdoulaye Traoré,1,,normal,RSSSF
+2007-08-0163,AS Réal,Faran Coulibaly,35,,normal,RSSSF
+2007-08-0164,Stade Malien de Sikasso,Salif Ballo,78,,normal,RSSSF
+2007-08-0165,AS Bakaridjan,Sékou Berthé,36,,penalti,RSSSF
+2007-08-0167,Stade Malien,Adama Touré,42,,normal,RSSSF
+2007-08-0168,Onze Créateurs,Kpanja Dominique Dombesco,20,,normal,RSSSF
+2007-08-0168,Djoliba AC,Janvier Abouta,8,,normal,RSSSF
+2007-08-0168,Djoliba AC,Amadou Sidibé,17,,normal,RSSSF
+2007-08-0181,Stade Malien de Sikasso,Lassine Ballo,77,,normal,RSSSF
+2008-09-0001,CO Bamako,Boubacar Dembélé,38,,normal,RSSSF
+2008-09-0001,CO Bamako,Boubacar Dembélé,70,,normal,RSSSF
+2008-09-0001,CO Bamako,Mahamadou Traoré,78,,normal,RSSSF
+2008-09-0002,Djoliba AC,Lamine Diawara,42,,normal,RSSSF
+2008-09-0002,Djoliba AC,Kalilou Doumbia,75,,normal,RSSSF
+2008-09-0002,CS Duguwolofila,Adama Coulibaly,60,,normal,RSSSF
+2008-09-0003,Jeanne d'Arc FC,Tidiani Koné,69,,penalti,RSSSF
+2008-09-0003,Centre Salif Keita,Kalifa Traoré,7,,normal,RSSSF
+2008-09-0003,Centre Salif Keita,Mamadou Sow,9,,normal,RSSSF
+2008-09-0003,Centre Salif Keita,Sékou Camara,50,,normal,RSSSF
+2008-09-0004,AS Korofina,Sidiki Kourouma,67,,normal,RSSSF
+2008-09-0005,AS Bamako,Bassoma Sangaré,9,,normal,RSSSF
+2008-09-0005,AS Réal,Moriba Diop,69,,normal,RSSSF
+2008-09-0007,Al-Farouk,Mamadou Touré,14,,normal,RSSSF
+2008-09-0007,Onze Créateurs,Tidiane Bambéra,22,,normal,RSSSF
+2008-09-0007,Onze Créateurs,Tiémoko Sanogo,68,,normal,RSSSF
+2008-09-0008,AS Réal,Faran Coulibaly,82,,normal,RSSSF
+2008-09-0008,AS Korofina,Moustaph Tounkara,51,,normal,RSSSF
+2008-09-0009,Centre Salif Keita,Abdoulaye Konaté,23,,normal,RSSSF
+2008-09-0009,AS Bakaridjan,Sékou Berthé,47,,normal,RSSSF
+2008-09-0011,Stade Malien,Adama Touré,60,,normal,RSSSF
+2008-09-0011,Djoliba AC,Lassine Diarra,20,,normal,RSSSF
+2008-09-0012,USFAS,Mohamed Mariko,35,,normal,RSSSF
+2008-09-0015,AS Réal,Mohamed Koumaré,21,,normal,RSSSF
+2008-09-0016,Centre Salif Keita,Sékou Camara,30,,normal,RSSSF
+2008-09-0016,Centre Salif Keita,Sékou Camara,51,,normal,RSSSF
+2008-09-0016,Centre Salif Keita,Cheick F.M. Diarra,57,,normal,RSSSF
+2008-09-0016,Al-Farouk,Aboubacar Magassa,14,,contra,RSSSF
+2008-09-0022,USFAS,Mohamed Soumaoro,16,,normal,RSSSF
+2008-09-0022,USFAS,Ousmane Ben Goïta,34,,normal,RSSSF
+2008-09-0022,USFAS,Ousmane Ben Goïta,45,2,normal,RSSSF
+2008-09-0025,Djoliba AC,Ibourahima Sidibé,3,,normal,RSSSF
+2008-09-0025,Djoliba AC,Janvier Abouta,9,,normal,RSSSF
+2008-09-0026,Centre Salif Keita,Cheick Fanta Mady Diarra,63,,penalti,RSSSF
+2008-09-0029,Jeanne d'Arc FC,Founéké Sy,36,,normal,RSSSF
+2008-09-0029,AS Bakaridjan,Boubacar Traoré,58,,normal,RSSSF
+2008-09-0030,Centre Salif Keita,Sékou Camara,18,,normal,RSSSF
+2008-09-0030,Centre Salif Keita,Sékou Camara,85,,normal,RSSSF
+2008-09-0030,Centre Salif Keita,Idrissa Diakité,27,,normal,RSSSF
+2008-09-0030,Centre Salif Keita,Cheick Fanta Mady Diarra,65,,normal,RSSSF
+2008-09-0030,Centre Salif Keita,Boubacar Ballo,90,,contra,RSSSF
+2008-09-0031,Djoliba AC,Souleymane Dembélé,51,,normal,RSSSF
+2008-09-0031,Djoliba AC,Ousmana Cissé,55,,normal,RSSSF
+2008-09-0031,Djoliba AC,Yahaya Coulibaly,69,,normal,RSSSF
+2008-09-0032,Stade Malien,Abdoulaye Sidibé,10,,normal,RSSSF
+2008-09-0033,AS Réal,Aboubacar Koné,6,,normal,RSSSF
+2008-09-0033,CS Duguwolofila,Aimé Koffi,86,,normal,RSSSF
+2008-09-0039,Djoliba AC,Yahaya Coulibaly,38,,normal,RSSSF
+2008-09-0040,USFAS,Ben Goïta,1,,normal,RSSSF
+2008-09-0040,USFAS,Ben Goïta,47,,normal,RSSSF
+2008-09-0040,USFAS,Alassane Traoré,67,,normal,RSSSF
+2008-09-0040,AS Korofina,Ibrahim K. Diakité,25,,penalti,RSSSF
+2008-09-0040,AS Korofina,Ibrahim K. Diakité,53,,penalti,RSSSF
+2008-09-0040,AS Korofina,Moussa Koné,44,,normal,RSSSF
+2008-09-0040,AS Korofina,Moussa Koné,59,,normal,RSSSF
+2008-09-0044,AS Bakaridjan,Mohamed Camara,6,,normal,RSSSF
+2008-09-0045,AS Korofina,Moustaph Tounkara,61,,normal,RSSSF
+2008-09-0045,Jeanne d'Arc FC,Cheick F. M. Konaré,7,,contra,RSSSF
+2008-09-0045,Jeanne d'Arc FC,Moussa Diop,63,,normal,RSSSF
+2008-09-0045,Jeanne d'Arc FC,Founéké Sy,69,,normal,RSSSF
+2008-09-0046,AS Réal,Abdoul Karim Traoré,80,,normal,RSSSF
+2008-09-0046,AS Réal,Oumar Sidibé,85,,normal,RSSSF
+2008-09-0047,Stade Malien,Ousmane Bagayoko,51,,normal,RSSSF
+2008-09-0047,Stade Malien,Moussa Diallo,90,,normal,RSSSF
+2008-09-0048,CO Bamako,Amadou Diamouténé,84,,normal,RSSSF
+2008-09-0058,Djoliba AC,Karim Sogoba,15,,normal,RSSSF
+2008-09-0058,Djoliba AC,Karim Sogoba,34,,normal,RSSSF
+2008-09-0058,Djoliba AC,Souleymane Dembélé,50,,normal,RSSSF
+2008-09-0058,Djoliba AC,Yahaya Coulibaly,52,,normal,RSSSF
+2008-09-0058,AS Bakaridjan,Boubacar Moussa Traoré,5,,normal,RSSSF
+2008-09-0058,AS Bakaridjan,Adama Samaké,89,,normal,RSSSF
+2008-09-0059,CO Bamako,Boubacar Dembélé,12,,normal,RSSSF
+2008-09-0061,Stade Malien,Assalé Molo Hilaire,40,,normal,RSSSF
+2008-09-0061,USFAS,Sékou Diawara,44,,normal,RSSSF
+2008-09-0062,AS Réal,Aboubacar Koné,65,,normal,RSSSF
+2008-09-0062,Centre Salif Keita,Sékou Camara,85,,penalti,RSSSF
+2008-09-0063,CS Duguwolofila,Aimé Koffi,1,,normal,RSSSF
+2008-09-0063,CS Duguwolofila,Cheïbane Traoré,2,,normal,RSSSF
+2008-09-0063,CS Duguwolofila,Mamadou Doumbia,6,,normal,RSSSF
+2008-09-0063,CS Duguwolofila,Mamadou Doumbia,88,,normal,RSSSF
+2008-09-0063,Jeanne d'Arc FC,Abdallah Guindo,17,,normal,RSSSF
+2008-09-0064,USFAS,Hamidou Dégoga,50,,normal,RSSSF
+2008-09-0064,AS Réal,Amidou Doumbia,26,,penalti,RSSSF
+2008-09-0068,Jeanne d'Arc FC,Founéké Sy,33,,normal,RSSSF
+2008-09-0068,Jeanne d'Arc FC,Soungalo Diakité,65,,normal,RSSSF
+2008-09-0068,Stade Malien,Cheick Sadhibou Touré,72,,normal,RSSSF
+2008-09-0069,Centre Salif Keita,Mamadou Sow,85,,normal,RSSSF
+2008-09-0069,Centre Salif Keita,Idrissa Diakité,87,,normal,RSSSF
+2008-09-0069,Onze Créateurs,Yacouba T. Emmanuel Sanogo,42,,normal,RSSSF
+2008-09-0069,Onze Créateurs,Yacouba Diarra,79,,normal,RSSSF
+2008-09-0069,Onze Créateurs,Moctar Fall,82,,normal,RSSSF
+2008-09-0071,USFAS,Ousmane Ben Goïta,33,,normal,RSSSF
+2008-09-0071,USFAS,Ousmane Ben Goïta,51,,normal,RSSSF
+2008-09-0071,USFAS,Amadou Diallo,90,,normal,RSSSF
+2008-09-0072,Stade Malien,Emmanuel Umoh,80,,normal,RSSSF
+2008-09-0073,CO Bamako,Stéphane N Gonlèbe,48,,normal,RSSSF
+2008-09-0075,Djoliba AC,Karim Sogoba,65,,normal,RSSSF
+2008-09-0075,Djoliba AC,Bréhima Traoré,80,,normal,RSSSF
+2008-09-0076,Jeanne d'Arc FC,Abdallah Guindo,80,,normal,RSSSF
+2008-09-0082,Djoliba AC,Sory I. Bangoura,85,,normal,RSSSF
+2008-09-0083,Centre Salif Keita,Cheick F. M. Diarra,35,,normal,RSSSF
+2008-09-0083,Centre Salif Keita,Sékou Camara,47,,normal,RSSSF
+2008-09-0083,CO Bamako,Stéphane N Golébé,2,,normal,RSSSF
+2008-09-0083,CO Bamako,Stéphane N Golébé,11,,normal,RSSSF
+2008-09-0083,CO Bamako,Souleymane Diallo,57,,normal,RSSSF
+2008-09-0083,CO Bamako,Moussa Tigana,89,,normal,RSSSF
+2008-09-0085,Stade Malien,Dramane Traoré,46,,normal,RSSSF
+2008-09-0085,AS Bamako,Bassoma Sangaré,62,,normal,RSSSF
+2008-09-0085,AS Bamako,Chaka Traoré,65,,normal,RSSSF
+2008-09-0086,USFAS,Sory I. Dembélé,2,,normal,RSSSF
+2008-09-0086,USFAS,Ousmane Ben Goïta,22,,penalti,RSSSF
+2008-09-0090,Djoliba AC,Yahaya Coulibaly,37,,normal,RSSSF
+2008-09-0099,AS Bamako,Bassoma Sangaré,20,,normal,RSSSF
+2008-09-0099,AS Bamako,Bassoma Sangaré,29,,normal,RSSSF
+2008-09-0099,Onze Créateurs,Yacouba Niaré,16,,normal,RSSSF
+2008-09-0099,Onze Créateurs,Yacouba Niaré,58,,normal,RSSSF
+2008-09-0103,Stade Malien,Bakari Coulibaly,55,,normal,RSSSF
+2008-09-0103,Stade Malien,Dramane Traoré,60,,normal,RSSSF
+2008-09-0104,AS Korofina,Boukadary Fomba,9,,normal,RSSSF
+2008-09-0104,AS Korofina,Boukadary Fomba,14,,normal,RSSSF
+2008-09-0104,AS Korofina,Boukadary Fomba,90,2,penalti,RSSSF
+2008-09-0104,AS Korofina,Cheick Tounkara,79,,normal,RSSSF
+2008-09-0109,AS Réal,Alou Diarra,85,,normal,RSSSF
+2008-09-0109,Djoliba AC,Ousmana Cissé,43,,normal,RSSSF
+2008-09-0111,Jeanne d'Arc FC,Charles Batanga,90,3,normal,RSSSF
+2008-09-0111,CO Bamako,Stéphane N Gonlèbe,57,,normal,RSSSF
+2008-09-0113,Centre Salif Keita,Idrissa Diakité,90,,normal,RSSSF
+2008-09-0114,Onze Créateurs,Seydou Sanogo,89,,normal,RSSSF
+2008-09-0114,Onze Créateurs,Yacouba Niaré,90,,normal,RSSSF
+2008-09-0116,AS Réal,Seydou Traoré,5,,normal,RSSSF
+2008-09-0118,Jeanne d'Arc FC,Amadou Gakou,24,,normal,RSSSF
+2008-09-0118,Jeanne d'Arc FC,Sounkalo Diakité,46,,normal,RSSSF
+2008-09-0125,Djoliba AC,Janvier Abouta,19,,normal,RSSSF
+2008-09-0125,Djoliba AC,Janvier Abouta,62,,normal,RSSSF
+2008-09-0125,Djoliba AC,Oumar S.M. Kanté,35,,normal,RSSSF
+2008-09-0125,Onze Créateurs,Yacouba Diarra,25,,normal,RSSSF
+2008-09-0125,Onze Créateurs,Karim Tounkara,89,,normal,RSSSF
+2008-09-0126,CO Bamako,Amadou Diamouténé,58,,normal,RSSSF
+2008-09-0127,AS Bamako,Bassoma Sangaré,42,,normal,RSSSF
+2008-09-0127,Jeanne d'Arc FC,Soungalo Diakité,46,,penalti,RSSSF
+2008-09-0127,Jeanne d'Arc FC,Soungalo Diakité,57,,normal,RSSSF
+2008-09-0127,Jeanne d'Arc FC,Moussa Diop,78,,normal,RSSSF
+2008-09-0127,Jeanne d'Arc FC,Makan Dembélé,80,,normal,RSSSF
+2008-09-0131,Stade Malien,Aboubacar Tambadou,20,,normal,RSSSF
+2008-09-0131,Stade Malien,Bakari Coulibaly,50,,normal,RSSSF
+2008-09-0131,Stade Malien,Ousmane Bagayoko,84,,normal,RSSSF
+2008-09-0131,Onze Créateurs,Mohamed Traoré,90,1,normal,RSSSF
+2008-09-0132,CO Bamako,Boubacar Dembélé,90,,normal,RSSSF
+2008-09-0132,AS Réal,Moriba Diop,54,,normal,RSSSF
+2008-09-0132,AS Réal,Abdoul K. Traoré,62,,normal,RSSSF
+2008-09-0137,AS Korofina,Boukadary Fomba,76,,normal,RSSSF
+2008-09-0137,AS Korofina,Boukadary Fomba,90,8,normal,RSSSF
+2008-09-0138,Onze Créateurs,Lassine Samaké,31,,normal,RSSSF
+2008-09-0138,Onze Créateurs,Abdoul Karim Sani,66,,penalti,RSSSF
+2008-09-0138,Onze Créateurs,Jean Paul Tetty,78,,contra,RSSSF
+2008-09-0138,AS Réal,Moriba Diop,5,,normal,RSSSF
+2008-09-0138,AS Réal,Moriba Diop,39,,normal,RSSSF
+2008-09-0138,AS Réal,Seydou Traoré,17,,normal,RSSSF
+2008-09-0141,AS Bakaridjan,Boubacar N Diaye,90,3,normal,RSSSF
+2008-09-0142,CO Bamako,Morimakan Koïta,26,,normal,RSSSF
+2008-09-0142,CO Bamako,Mohamed Traoré,78,,normal,RSSSF
+2008-09-0142,Onze Créateurs,Yacouba T. Emmanuel Sanogo,43,,normal,RSSSF
+2008-09-0143,AS Réal,Aboubacar Koné,43,,normal,RSSSF
+2008-09-0144,AS Bamako,Abdoulaye Sangaré,13,,normal,RSSSF
+2008-09-0144,AS Bamako,Amara Mallé,19,,normal,RSSSF
+2008-09-0144,AS Bamako,Amara Mallé,58,,normal,RSSSF
+2008-09-0144,AS Bamako,Amara Mallé,69,,normal,RSSSF
+2008-09-0144,AS Bamako,Bassoma Sangaré,27,,normal,RSSSF
+2008-09-0144,AS Bamako,Bassoma Sangaré,41,,normal,RSSSF
+2008-09-0144,AS Bamako,Boubacar Sissoko,69,,normal,RSSSF
+2008-09-0144,AS Bamako,Boubacar Sissoko,81,,normal,RSSSF
+2008-09-0144,AS Bamako,one scorer not known,,,normal,RSSSF
+2008-09-0148,Jeanne d'Arc FC,Abdallah Guindo,16,,normal,RSSSF
+2008-09-0148,CS Duguwolofila,Cheibane Traoré,10,,normal,RSSSF
+2008-09-0149,AS Korofina,Salif Camara,34,,normal,RSSSF
+2008-09-0149,AS Korofina,Cheick Tounkara,53,,normal,RSSSF
+2008-09-0149,AS Korofina,Cheick Tounkara,81,,normal,RSSSF
+2008-09-0149,AS Korofina,Boukadary Fomba,71,,normal,RSSSF
+2008-09-0157,Stade Malien,Cheick Sadibou Touré,76,,normal,RSSSF
+2008-09-0158,USFAS,Ousmane Ben Goïta,50,,normal,RSSSF
+2008-09-0158,USFAS,Ousmane Ben Goïta,57,,normal,RSSSF
+2008-09-0159,Onze Créateurs,Karim Tounkara,88,,penalti,RSSSF
+2008-09-0159,Centre Salif Keita,Boubacar Keïta,20,,normal,RSSSF
+2008-09-0159,Centre Salif Keita,Mamadou Diawara,51,,normal,RSSSF
+2008-09-0159,Centre Salif Keita,Adama Diarra,71,,normal,RSSSF
+2008-09-0159,Centre Salif Keita,Mamoudou Simpara,85,,normal,RSSSF
+2008-09-0163,AS Korofina,Cheick Tounkara,32,,normal,RSSSF
+2008-09-0163,AS Korofina,Cheick Tounkara,67,,normal,RSSSF
+2008-09-0163,CO Bamako,Stéphane N Gonlèbe,8,,normal,RSSSF
+2008-09-0163,CO Bamako,Morimakan Koïta,72,,normal,RSSSF
+2008-09-0164,Djoliba AC,Nouhoum Kobena,17,,normal,RSSSF
+2008-09-0164,Djoliba AC,Lassine Diarra,53,,normal,RSSSF
+2008-09-0165,Stade Malien de Sikasso,Siaka Coulibaly,90,2,normal,RSSSF
+2008-09-0169,Centre Salif Keita,Aly Thiam,55,,normal,RSSSF
+2008-09-0181,CO Bamako,Boubacar Dembélé,3,,normal,RSSSF
+2008-09-0181,CO Bamako,Ismaïla Diarra 3-2,,,normal,RSSSF
+2008-09-0181,Djoliba AC,Karim Sogoba,10,,normal,RSSSF
+2008-09-0181,Djoliba AC,Janvier Abouta,29,,normal,RSSSF
+2008-09-0181,Djoliba AC,Ousmana Cissé,44,,normal,RSSSF
+2009-10-0001,CO Bamako,Amadou Diamouténé,4,,normal,RSSSF
+2009-10-0001,CO Bamako,Melvin Kicmett,15,,normal,RSSSF
+2009-10-0001,CO Bamako,Abdoulaye Coulibaly,69,,normal,RSSSF
+2009-10-0001,AS Sigui,Salif Sidibé,87,,normal,RSSSF
+2009-10-0002,Centre Salif Keita,Faguimba Dabo,55,,normal,RSSSF
+2009-10-0002,Centre Salif Keita,Kalifa Traoré,68,,normal,RSSSF
+2009-10-0002,Stade Malien de Sikasso,Ibrim Berthé,3,,normal,RSSSF
+2009-10-0004,AS Police,Boubacar Diamouténé,12,,normal,RSSSF
+2009-10-0004,Jeanne d'Arc FC,Nico Dao,31,,normal,RSSSF
+2009-10-0004,Jeanne d'Arc FC,Nico Dao,50,,normal,RSSSF
+2009-10-0005,AS Korofina,Moustaph Tounkara,14,,normal,RSSSF
+2009-10-0005,Onze Créateurs,Boubacar Bamba,4,,normal,RSSSF
+2009-10-0005,Onze Créateurs,Madoufing Kouyaté,80,,penalti,RSSSF
+2009-10-0006,Stade Malien,Mamadou Coulibaly,44,,normal,RSSSF
+2009-10-0008,AS Réal,Moriba Diop,63,,normal,RSSSF
+2009-10-0009,Stade Malien,Mahamadou Mariko,33,,penalti,RSSSF
+2009-10-0009,Stade Malien,Souleymane Diarra,65,,normal,RSSSF
+2009-10-0009,Stade Malien,Seydou Ballo,81,,normal,RSSSF
+2009-10-0010,USFAS,Adama Traoré,29,,normal,RSSSF
+2009-10-0010,AS Korofina,Moustaph Tounkara,44,,normal,RSSSF
+2009-10-0010,AS Korofina,Moussa Koné,56,,normal,RSSSF
+2009-10-0011,Djoliba AC,Dramane Traoré,15,,normal,RSSSF
+2009-10-0012,Onze Créateurs,Boubacar Bamba,66,,normal,RSSSF
+2009-10-0012,Centre Salif Keita,Idrissa Laïco Traoré 90+pen,,,normal,RSSSF
+2009-10-0015,Jeanne d'Arc FC,Adama Gakou,53,,normal,RSSSF
+2009-10-0017,Djoliba AC,Lassine Diarra,31,,normal,RSSSF
+2009-10-0017,Djoliba AC,Lassine Diarra,47,,normal,RSSSF
+2009-10-0017,AS Korofina,Ousmane Diarra,27,,normal,RSSSF
+2009-10-0026,Djoliba AC,Lassine Diarra,66,,normal,RSSSF
+2009-10-0036,AS Bakaridjan,Tidiane Bambèra,3,,normal,RSSSF
+2009-10-0036,AS Bakaridjan,Sékou Berthé,22,,normal,RSSSF
+2009-10-0036,AS Bakaridjan,Amara Karembé,76,,normal,RSSSF
+2009-10-0040,Stade Malien,Ahmed Shérif Haïdara,80,,normal,RSSSF
+2009-10-0041,AS Korofina,Cheick Tounkara,60,,normal,RSSSF
+2009-10-0041,AS Korofina,Moustaph Tounkara,84,,normal,RSSSF
+2009-10-0041,CO Bamako,Bilmett Melvinb,50,,normal,RSSSF
+2009-10-0043,CO Bamako,Morimakan Koïta,25,,normal,RSSSF
+2009-10-0043,Centre Salif Keita,Idrissa N.L. Traoré,90,,penalti,RSSSF
+2009-10-0044,Stade Malien,Bourama Coulibaly,30,,normal,RSSSF
+2009-10-0044,Stade Malien,Bourama Coulibaly,85,,normal,RSSSF
+2009-10-0044,Stade Malien,Cheibane Traoré,56,,normal,RSSSF
+2009-10-0044,Stade Malien,Cheibane Traoré,80,,normal,RSSSF
+2009-10-0044,Stade Malien,Youssouf Doumbia,63,,normal,RSSSF
+2009-10-0044,Stade Malien,Boubacar Dembélé,87,,normal,RSSSF
+2009-10-0044,Stade Malien,Boubacar Dembélé,90,,normal,RSSSF
+2009-10-0044,Stade Malien de Sikasso,Denis Sanou,3,,normal,RSSSF
+2009-10-0045,Djoliba AC,Jacques Koffi,32,,normal,RSSSF
+2009-10-0045,Djoliba AC,Jacques Koffi,60,,normal,RSSSF
+2009-10-0045,Djoliba AC,Issa Traoré,44,,normal,RSSSF
+2009-10-0046,AS Réal,Kalifa Coulibaly,51,,normal,RSSSF
+2009-10-0046,AS Réal,Kalifa Coulibaly,68,,normal,RSSSF
+2009-10-0050,Onze Créateurs,Christophe Diallo,49,,normal,RSSSF
+2009-10-0050,Stade Malien,Youssouf Doumbia,24,,normal,RSSSF
+2009-10-0050,Stade Malien,Yacouba Sanogo,40,,contra,RSSSF
+2009-10-0050,Stade Malien,Bourama Coulibaly,75,,normal,RSSSF
+2009-10-0053,USFAS,oumani Diabaté,80,,normal,RSSSF
+2009-10-0053,Jeanne d'Arc FC,Bougadary Fomba,3,,normal,RSSSF
+2009-10-0053,Jeanne d'Arc FC,Bougadary Fomba,37,,normal,RSSSF
+2009-10-0066,Onze Créateurs,Oulaï Jean Paul,37,,contra,RSSSF
+2009-10-0066,Onze Créateurs,Boubacar Bamba,50,,normal,RSSSF
+2009-10-0066,AS Réal,Kalifa Coulibaly,40,,normal,RSSSF
+2009-10-0066,AS Réal,Moriba Diop,42,,normal,RSSSF
+2009-10-0071,AS Sigui,Mamadou Dembélé,50,,normal,RSSSF
+2009-10-0072,AS Réal,Baba Traoré,5,,normal,RSSSF
+2009-10-0072,USFAS,Sanoussi Keita,27,,normal,RSSSF
+2009-10-0075,AS Police,Claude Traoré,5,,normal,RSSSF
+2009-10-0075,CO Bamako,Moussa Tigana,15,,normal,RSSSF
+2009-10-0075,CO Bamako,Amadou Diamouténé,22,,normal,RSSSF
+2009-10-0076,Djoliba AC,Stéphane N Gonlébé,19,,normal,RSSSF
+2009-10-0076,Djoliba AC,Moussa Diop 70 date?,,,normal,RSSSF
+2009-10-0083,CO Bamako,Moussa Tigana,10,,normal,RSSSF
+2009-10-0084,Onze Créateurs,Adama Traoré,25,,normal,RSSSF
+2009-10-0084,Djoliba AC,Karim Sogoba,81,,normal,RSSSF
+2009-10-0084,Djoliba AC,Stéphane N Gonlébé,87,,normal,RSSSF
+2009-10-0090,Djoliba AC,Aliou Bagayogo,27,,normal,RSSSF
+2009-10-0090,AS Police,Adama Diakité,33,,normal,RSSSF
+2009-10-0100,Stade Malien,Hamidou Sinayoko,52,,normal,RSSSF
+2009-10-0100,Stade Malien,Cheïbane Traoré,81,,normal,RSSSF
+2009-10-0102,AS Korofina,Bah Keïta,37,,penalti,RSSSF
+2009-10-0102,AS Korofina,Bah Keïta,71,,normal,RSSSF
+2009-10-0103,CO Bamako,Morimakan Koïta,15,,normal,RSSSF
+2009-10-0103,CO Bamako,Sidy M. Keita,44,,normal,RSSSF
+2009-10-0103,CO Bamako,Moussa Tigana,69,,normal,RSSSF
+2009-10-0103,AS Réal,Kalifa Coulibaly,28,,normal,RSSSF
+2009-10-0103,AS Réal,Mohamed Koumaré,52,,normal,RSSSF
+2009-10-0103,AS Réal,Lassina Traoré,77,,penalti,RSSSF
+2009-10-0104,Djoliba AC,Lamine Diawara,76,,normal,RSSSF
+2009-10-0105,Centre Salif Keita,Cheick Fanta Mady Diarra,12,,normal,RSSSF
+2009-10-0105,Centre Salif Keita,Adama Diarra,62,,normal,RSSSF
+2009-10-0105,Onze Créateurs,Moussa Sissoko,69,,penalti,RSSSF
+2009-10-0106,AS Réal,Faran Coulibaly,76,,normal,RSSSF
+2009-10-0106,CS Duguwolofila,Seydou Ballo,29,,normal,RSSSF
+2009-10-0107,USFAS,Hamidou Dégoga,10,,normal,RSSSF
+2009-10-0107,USFAS,Amadou Diallo,88,,normal,RSSSF
+2009-10-0107,Centre Salif Keita,Adama Diarra,26,,normal,RSSSF
+2009-10-0123,Onze Créateurs,Yacouba Diarra,17,,normal,RSSSF
+2009-10-0123,CS Duguwolofila,Souleymane Diallo,29,,normal,RSSSF
+2009-10-0123,CS Duguwolofila,Souleymane Diallo,38,,normal,RSSSF
+2009-10-0145,Centre Salif Keita,Jul 9?,,,normal,RSSSF
+2009-10-0170,Djoliba AC,Jul 26?,,,normal,RSSSF
+2009-10-0179,CO Bamako,Moussa Tigana,9,,normal,RSSSF
+2009-10-0179,CO Bamako,Sidy M. Keita,34,,normal,RSSSF
+2009-10-0179,Stade Malien,Boubacar Dembélé,61,,normal,RSSSF
+2009-10-0179,Stade Malien,Boubacar Dembélé,78,,normal,RSSSF
+2009-10-0179,Stade Malien,Hamidou Sinayogo,68,,normal,RSSSF
+2009-10-0180,AS Police,Alain Claude Traoré,15,,normal,RSSSF
+2009-10-0180,Djoliba AC,Lamine Diawara,90,6,normal,RSSSF
+2019-20-0255,Stade Malien,Mamadou Traoré,70,,normal,RSSSF
+2019-20-0256,Yeelen Olympique,Bassékou Diabaté,38,,normal,RSSSF
+2019-20-0256,Yeelen Olympique,Mamadou Yoro Diaby,65,,normal,RSSSF
+2019-20-0256,AS Réal,Mohamed Chérif Sanogo,83,,normal,RSSSF
+2019-20-0257,Stade Malien,Mamadou Doumbia,81,,normal,RSSSF
+2019-20-0258,Stade Malien,Mamadou Traoré,60,,normal,RSSSF
+2019-20-0258,Stade Malien,Saouty Traoré,88,,normal,RSSSF
+2019-20-0258,Stade Malien,Bakary Samaké,90,2,normal,RSSSF
+2019-20-0259,Yeelen Olympique,Arama Konta,89,,normal,RSSSF
+2019-20-0260,Stade Malien,Demba Diallo,25,,normal,RSSSF
+2019-20-0260,AS Réal,Naman Keïta,38,,normal,RSSSF

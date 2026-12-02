@@ -84,8 +84,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 7 | 7 |  | Angola (ANG) | `ang-1` | pronto |
 | 8 | 8 |  | RD Congo (COD) | `cod-1` | pronto |
 | 9 | 9 |  | Sudão (SDN) | `sdn-1` | pronto |
-| 10 | 10 |  | Mali (MLI) | `mli-1` | **próximo** |
-| 11 | 11 |  | Costa do Marfim (CIV) | `civ-1` |  |
+| 10 | 10 |  | Mali (MLI) | `mli-1` | pronto |
+| 11 | 11 |  | Costa do Marfim (CIV) | `civ-1` | **próximo** |
 | 12 | 12 |  | Nigéria (NGA) | `nga-1` | pronto |
 | 13 | 13 |  | Líbia (LBY) | `lby-1` |  |
 | 14 | 14 |  | Congo (CGO) | `cgo-1` |  |
@@ -143,7 +143,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `tan-1` Tanzaniano | 62 (1965–2025/26) | 5.929 | 82 | a22036fc (no GitHub) | sim |
 | `ang-1` Angolano | 48 (1979–2025/26) | 6.488 | 93 | ad9ddacc (no GitHub) | sim |
 | `cod-1` Campeonato da RD Congo | 63 (1964–2025/26) | 4.451 | 126 | ce3dedc8 (no GitHub) | sim |
-| `sdn-1` Sudanês | 61 (1962–2026) | 4.497 | 53 | "Coleta Sudão (sdn-1)..." (02/12; teste OK) | não |
+| `sdn-1` Sudanês | 61 (1962–2026) | 4.497 | 53 | c5fe5c56 (no GitHub) | não |
+| `mli-1` Maliano | 56 (1966–2025/26) | 4.554 | 52 | "Coleta Mali (mli-1)..." (02/12; teste OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -163,10 +164,12 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
 8. `tan-1`: commit a22036fc, no GitHub e no banco (25/11).
 9. `ang-1`: commit ad9ddacc, no GitHub e no banco (25/11); a Wikipédia entrou em 02/12 (vai com o commit do cod-1).
 10. `cod-1`: commit ce3dedc8, no GitHub, no banco e no painel (02/12).
-11. `sdn-1`: pacote pronto (02/12; teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push
-    com o ok do Guilherme. O título de 2026 depende do CAS (pendência no `documentar.py`).
-12. Próxima liga: `mli-1` (Mali, o primeiro país da lista acima que falta). Antes, mandar ao Guilherme o escopo.
-13. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
+11. `sdn-1`: commit c5fe5c56, no GitHub (02/12). O título de 2026 depende do CAS (pendência no `documentar.py`).
+12. `mli-1`: pacote pronto (02/12; teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push
+    com o ok do Guilherme.
+13. Próxima liga: `civ-1` (Costa do Marfim, o primeiro país da lista acima que falta). Antes, mandar ao Guilherme o
+    escopo.
+14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
 
@@ -320,6 +323,21 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
   até 1987); páginas `gha58` ... `gha99`, `gha00` ... `gha09` (sem `gha06`), `gha2010` ... `gha2026`. "2004/05" é a
   `gha04` e "2005" é a `gha05` ("Ghana 2005/06").
 - ogol: competição `liga-ganesa`, mesmo rótulo de temporada que a RSSSF, jogos só de 2008/09 a 2010/11 e de 2015 em diante.
+
+**Mali (`mli-1`):**
+- **Escopo (pesquisa de 02/12; o Guilherme aprovou em 02/12):** o campeonato nacional de 1966 a 2025/26 (56 edições),
+  como a lista da RSSSF: de 1966 a 1980 entre os clubes de Bamako (só o campeão); desde 1980/81 o Championnat National
+  (Ligue 1 desde 2021/22). 1977, 1978, 1993/94 e 2018 sem campeonato; 1990/91 (anulado pelo golpe de Estado) e 2017
+  (abandonado) sem campeão. Fora: a era colonial (o "Soudan"), 1960 e 1964 (só numa fonte), 2026/27 (em andamento), a
+  copa e a supercopa. A Wikipédia dá o AS Réal em 1990/91 e o Stade Malien em 1993/94: fica a RSSSF.
+- RSSSF: lista em `tablesm/malichamp.html` (só o campeão, sem o vice; rótulos de um ano só em 2002, 2004, 2005, 2007,
+  2016, 2017 e 2021); páginas `mali81` ... `mali99`, `mali00` ... `mali09`, `mali2010` ... `mali2026` (sem `mali57`, a
+  era colonial, e `mali2027`, em andamento). Até 1997/98 só o campeão (e a ordem dos primeiros em seis anos); jogos de
+  1998/99 em diante (incompletos até 2000/01); 2010/11 e 2011/12 só a tabela.
+- Pontos: 3-2-1 em 1980/81; 2-1-0 até 1991/92; 3-1-0 depois.
+- ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
+  em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
+- Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
 
 **Sudão (`sdn-1`):**
 - **Escopo (pesquisa de 02/12; o Guilherme aprovou em 02/12):** o campeonato nacional de 1962 a 2026 (61 edições), como a
@@ -549,6 +567,19 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - "awarded 0-3 against both" (derrota para os dois) era lido como vitória de um deles: `CORRIGE` com "awd" sem placar.
 - A lista de campeões tem vice com espaço simples depois da cidade ("(Lubumbashi) 0-1 2-0 Banque..."): `campeoes()`
   separa.
+
+**RSSSF (Mali):**
+- **Índice no topo das páginas** (2009/10 em diante): "Championnat National Première Division", "Cup Tournaments",
+  "Second Level" repetidos antes do campeonato; o trecho começa no último título da 1ª divisão dos primeiros 30.
+- **Apóstrofo no nome do mandante** ("Jeanne d'Arc   2-1 Police"): o leitor comum recusa a linha e o jogo some (2008/09,
+  2009/10, 2012/13 perdiam jogos); `linhas()` tira o apóstrofo entre letras.
+- **"[awarded 0-0 win to X]"** é vitória dada sem gols, não empate: `linhas()` vira "w-l"/"l-w" pelo nome na nota.
+  "[0-0 awarded]" sem o vencedor (2005) vai no `CORRIGE`, pela tabela.
+- **Derrota para os dois** (2002, boicote; 2009/10, rodada 14 "awarded 0-2 against both"): `CORRIGE` com "awd" sem
+  placar; o `conferir.soma` conta um jogo e uma derrota para cada.
+- **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
+- Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw" (empate sem placar) fica de fora.
+- Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
 
 **RSSSF (Sudão):**
 - **A lista de campeões tirava a cidade** ("Al-Merreikh (Obayed)" virava o de Omdurman; o Al-Hilal de Port Sudan,

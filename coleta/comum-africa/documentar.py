@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn"}
+                       "sdn-1": "sdn", "mli-1": "mli"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -198,6 +198,19 @@ PENDENCIAS: dict[str, list[str]] = {
         "2018 em diante.",
         "Identidade a conferir: Hay Al-Arab \"(Omdurman)\" nas tabelas de 2008 a 2011 (tratado como o de Port Sudan); "
         "Al-Nil de Hasahisa = Al-Nil de Wad Medani; Al-Khartoum = Khartoum-3; \"Ahli\" sozinho em 2006 = Al-Ahli de Atbara.",
+    ],
+    "mli-1": [
+        "1966 a 1997/98: só o campeão da RSSSF (a lista não dá o vice); de 1980/81 a 1997/98, em seis anos, a ordem dos "
+        "primeiros colocados. Os poucos jogos soltos dessas páginas ficaram de fora. Fonte que resolveria: jornais de "
+        "Bamako (L'Essor) ou o arquivo da FEMAFOOT.",
+        "1998/99 a 2000/01: jogos incompletos (resultados sem placar, \"bt\"/\"lt\"/\"drw\", e rodadas que faltam); a "
+        "classificação é a tabela da página. 2010/11 e 2011/12: só a tabela final.",
+        "Lista de campeões: a Wikipédia dá o AS Réal em 1990/91 e o Stade Malien em 1993/94 (a RSSSF: anulado e sem liga); "
+        "fica a RSSSF. O título do AS Réal em 1980 é \"não confirmado\" na RSSSF.",
+        "2009/10: a tabela conta 2 gols sofridos por clube nas derrotas dadas aos dois da rodada 14 (o pacote não tem esses "
+        "gols) e um Police x ASKO sem placar. 2023/24: um placar (AFE x Black Stars) que só a tabela indica.",
+        "Autores dos gols só em parte de 2007/08 a 2009/10; artilheiros e cartões, nenhum. O ogol só tem jogos das "
+        "temporadas mais recentes (conferência).",
     ],
 }
 

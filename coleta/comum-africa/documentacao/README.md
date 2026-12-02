@@ -17,7 +17,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Tanzaniano | 62 (1965–2025/26) | 32 | 5929 | 1299 | 0 | 82 | 21 / 1 | sim | a22036fc | 0 | [tan-1](tan-1.md) |
 | Campeonato Angolano | 48 (1979–2025/26) | 17 | 6488 | 440 | 0 | 93 | 27 / 3 | sim | ce3dedc8 | 0 | [ang-1](ang-1.md) |
 | Campeonato da RD Congo | 63 (1964–2025/26) | 21 | 4451 | 640 | 0 | 126 | 19 / 10 | sim | ce3dedc8 | 0 | [cod-1](cod-1.md) |
-| Campeonato Sudanês | 61 (1962–2026) | 35 | 4497 | 21 | 0 | 53 | 24 / 0 | não | — | 0 | [sdn-1](sdn-1.md) |
+| Campeonato Sudanês | 61 (1962–2026) | 35 | 4497 | 21 | 0 | 53 | 24 / 0 | sim | c5fe5c56 | 0 | [sdn-1](sdn-1.md) |
+| Campeonato Maliano | 56 (1966–2025/26) | 32 | 4554 | 445 | 0 | 52 | 19 / 2 | não | — | 0 | [mli-1](mli-1.md) |
 
 ## Pendências de todas as competições
 
@@ -83,6 +84,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **sdn-1:** A lista de campeões da Wikipédia diverge da RSSSF nos anos 1960 e 1970 (um ano deslocada em 1967 a 1969; 1971, 1975 e 1978 cancelados; 1973) e em 1988 (Al-Mawrada); o vice de 1962 a 2006 e o de 2025 só têm a RSSSF.
 - **sdn-1:** Autores dos gols só em 21 gols de 2009; artilheiros e cartões, nenhum. O ogol só tem jogos de 2008 a 2010, 2017 e 2018 em diante.
 - **sdn-1:** Identidade a conferir: Hay Al-Arab "(Omdurman)" nas tabelas de 2008 a 2011 (tratado como o de Port Sudan); Al-Nil de Hasahisa = Al-Nil de Wad Medani; Al-Khartoum = Khartoum-3; "Ahli" sozinho em 2006 = Al-Ahli de Atbara.
+- **mli-1:** 1966 a 1997/98: só o campeão da RSSSF (a lista não dá o vice); de 1980/81 a 1997/98, em seis anos, a ordem dos primeiros colocados. Os poucos jogos soltos dessas páginas ficaram de fora. Fonte que resolveria: jornais de Bamako (L'Essor) ou o arquivo da FEMAFOOT.
+- **mli-1:** 1998/99 a 2000/01: jogos incompletos (resultados sem placar, "bt"/"lt"/"drw", e rodadas que faltam); a classificação é a tabela da página. 2010/11 e 2011/12: só a tabela final.
+- **mli-1:** Lista de campeões: a Wikipédia dá o AS Réal em 1990/91 e o Stade Malien em 1993/94 (a RSSSF: anulado e sem liga); fica a RSSSF. O título do AS Réal em 1980 é "não confirmado" na RSSSF.
+- **mli-1:** 2009/10: a tabela conta 2 gols sofridos por clube nas derrotas dadas aos dois da rodada 14 (o pacote não tem esses gols) e um Police x ASKO sem placar. 2023/24: um placar (AFE x Black Stars) que só a tabela indica.
+- **mli-1:** Autores dos gols só em parte de 2007/08 a 2009/10; artilheiros e cartões, nenhum. O ogol só tem jogos das temporadas mais recentes (conferência).
 
 ## Próximas competições
 
