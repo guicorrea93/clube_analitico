@@ -9,7 +9,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Clubes:** 71; **artilheiros:** 67 temporadas com artilheiro (81 linhas, com empates).
 - **Classificação final:** 62 temporadas; **rodada a rodada:** 16 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1331 linhas.
-- **No banco (`db/futebol.db`):** não.
+- **No banco (`db/futebol.db`):** sim (88 edições, 4024 jogos).
 - **Observação da competição:** 1ª divisão de Mato Grosso, de 1936 a 2026 (não houve campeonato em 1939, 1940 e 1946). De 1936 a 1978 o estado ainda não estava dividido (os clubes de Campo Grande jogam aqui). 1944 não teve campeão. Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
 ## 2. Fontes e regras

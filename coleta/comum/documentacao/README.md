@@ -22,7 +22,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Pernambucano | 112 (1915–2026) | 8749 | 2273 | 0 | 71 | 241 / 132 | sim (112 edições, 8749 jogos) | 5 | [bra-pe-1](bra-pe-1.md) |
 | Campeonato Alagoano | 105 (1918–2026) | 4029 | 2924 | 0 | 52 | 113 / 69 | sim (105 edições, 4029 jogos) | 5 | [bra-al-1](bra-al-1.md) |
 | Campeonato Paraense | 114 (1908–2026) | 4765 | 3581 | 0 | 66 | 239 / 149 | sim (114 edições, 4765 jogos) | 5 | [bra-pa-1](bra-pa-1.md) |
-| Campeonato Mato-Grossense | 88 (1936–2026) | 4024 | 2288 | 0 | 71 | 183 / 78 | não | 5 | [bra-mt-1](bra-mt-1.md) |
+| Campeonato Mato-Grossense | 88 (1936–2026) | 4024 | 2288 | 0 | 71 | 183 / 78 | sim (88 edições, 4024 jogos) | 5 | [bra-mt-1](bra-mt-1.md) |
+| Campeonato Amazonense | 110 (1914–2026) | 3756 | 2787 | 0 | 47 | 175 / 68 | não | 5 | [bra-am-1](bra-am-1.md) |
 
 Fora das fichas: `bra-serie-a-artilheiros` (artilheiros oficiais da Série A, 1937-2025, pedido do agente 1; `coleta/bra-serie-a-artilheiros/montar.py`, relatório `docs/coleta/bra-serie-a-artilheiros.md`). A Série A e a Série B são do agente 1 (`serie_b/`).
 
@@ -99,6 +100,11 @@ Fora das fichas: `bra-serie-a-artilheiros` (artilheiros oficiais da Série A, 19
 - **bra-mt-1:** Identidade: o Operário de Várzea Grande pela lista de participantes de cada página e pela revisão CL-007 (CEOV até 1995 e em 2004; EC Operário 1996-2003; Operário FC Ltda, hoje Várzea Grande, 2005-2013). O Palmeiras de Cuiabá é o Mato Grosso EC (página de 1979). Operário, Comercial e Ubiratan de 1974-1978 com as fichas do MS. A revisar: o EC Operário em 2002-2003 (a CL-007 dizia 1996-2001) e o Atlético de 1984-1987 junto com o de 1949-1953.
 - **bra-mt-1:** Páginas: 1988 com data "03/04" e jogos só com "won"/"drew" (rsssf_mt1._al1988; os empates sem placar saem); 2024 só com o calendário (os jogos vêm do ogol); 2025 sem página. O ogol tem jogos de 2003 em diante.
 - **bra-mt-1:** Tabelas divergentes a explicar (78, contra 183 que batem; 2004 e 2007, com repescagem, e 1994). Autores dos gols: 21%. Cartões: só jogo a jogo, pela ficha do ogol.
+- **bra-am-1:** 43 edições sem jogos (1916-1962, fora 1958: sem página da RSSSF e sem jogos no ogol), só com campeão (lista da RSSSF) e vice (tabela ano a ano da Wikipédia) (importar.PODIO_SEM_JOGOS); 1930 e 1931 sem vice. Ficam de fora 1924-1926 e 2027.
+- **bra-am-1:** Vice: em 1921, 1928, 1929, 1937, 1940 e 1947 a tabela de títulos por clube da Wikipédia dá outro vice que a tabela ano a ano (fica a ano a ano, com nota).
+- **bra-am-1:** Base do ogol: 1914 (a página da RSSSF só tem 2 jogos) e 2018 (a página só tem o começo, em todas as cópias); 2025 sem página. 1999: a Copa Amazonas (pré-temporada) sai; 2020: o 2º turno cancelado (pandemia) sai e o título é do 2º campeonato. 1976 e 1991: 4 jogos que só o ogol tem ficaram de fora.
+- **bra-am-1:** RSSSF: o site ficou fora do ar em 02/12 (a cópia do Internet Archive de 1963 era uma página de verificação de robô); as páginas do pacote vieram do site depois que ele voltou.
+- **bra-am-1:** Tabelas divergentes a explicar (68, contra 175 que batem; a maioria em 1976-1987). Autores dos gols: 26%. Cartões: só jogo a jogo, pela ficha do ogol.
 
 ## Próximas competições
 

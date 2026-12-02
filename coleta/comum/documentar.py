@@ -28,7 +28,7 @@ AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
 COMPETICOES = ["bra-serie-c", "bra-serie-d", "bra-copa-do-brasil", "bra-sp-1", "bra-sp-2", "bra-rj-1", "bra-mg-1", "bra-rs-1",
-               "bra-pr-1", "bra-ce-1", "bra-go-1", "bra-sc-1", "bra-ba-1", "bra-pe-1", "bra-al-1", "bra-pa-1", "bra-mt-1"]
+               "bra-pr-1", "bra-ce-1", "bra-go-1", "bra-sc-1", "bra-ba-1", "bra-pe-1", "bra-al-1", "bra-pa-1", "bra-mt-1", "bra-am-1"]
 
 # o que falta em cada competição (manter à mão; a ordem geral está em COMECE-AQUI.md)
 PENDENCIAS: dict[str, list[str]] = {
@@ -239,6 +239,20 @@ PENDENCIAS: dict[str, list[str]] = {
         "2024 só com o calendário (os jogos vêm do ogol); 2025 sem página. O ogol tem jogos de 2003 em diante.",
         "Tabelas divergentes a explicar (78, contra 183 que batem; 2004 e 2007, com repescagem, e 1994). Autores dos gols: "
         "21%. Cartões: só jogo a jogo, pela ficha do ogol.",
+    ],
+    "bra-am-1": [
+        "43 edições sem jogos (1916-1962, fora 1958: sem página da RSSSF e sem jogos no ogol), só com campeão (lista da RSSSF) "
+        "e vice (tabela ano a ano da Wikipédia) (importar.PODIO_SEM_JOGOS); 1930 e 1931 sem vice. Ficam de fora 1924-1926 e "
+        "2027.",
+        "Vice: em 1921, 1928, 1929, 1937, 1940 e 1947 a tabela de títulos por clube da Wikipédia dá outro vice que a tabela "
+        "ano a ano (fica a ano a ano, com nota).",
+        "Base do ogol: 1914 (a página da RSSSF só tem 2 jogos) e 2018 (a página só tem o começo, em todas as cópias); 2025 sem "
+        "página. 1999: a Copa Amazonas (pré-temporada) sai; 2020: o 2º turno cancelado (pandemia) sai e o título é do 2º "
+        "campeonato. 1976 e 1991: 4 jogos que só o ogol tem ficaram de fora.",
+        "RSSSF: o site ficou fora do ar em 02/12 (a cópia do Internet Archive de 1963 era uma página de verificação de robô); "
+        "as páginas do pacote vieram do site depois que ele voltou.",
+        "Tabelas divergentes a explicar (68, contra 175 que batem; a maioria em 1976-1987). Autores dos gols: 26%. Cartões: "
+        "só jogo a jogo, pela ficha do ogol.",
     ],
 }
 

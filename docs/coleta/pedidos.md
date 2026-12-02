@@ -1627,3 +1627,59 @@ relatório ano a ano: `docs/coleta/bra-mt-1.md`.
    - as 78 tabelas divergentes: 2004 e 2007 (repescagem), 1994, 2006 e as dos anos 1930-1950;
    - as grafias corrigidas à mão (`rsssf_mt1.GRAFIAS`) e os clubes "rs-mt1-...".
 8. **Próximo campeonato:** Amazonense (`bra-am-1`), 14º do ranking da CBF; escopo antes, só com o ok do Guilherme.
+
+## Recado de fim de coleta — bra-am-1 — 02/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão. Ficha completa: `coleta/comum/documentacao/bra-am-1.md`;
+relatório ano a ano: `docs/coleta/bra-am-1.md`.
+
+1. **O que foi feito:** Campeonato Amazonense (1ª divisão), escopo aprovado pelo Guilherme em 02/12.
+   - 110 edições, de 1914 a 2026 (a conta da RSSSF Brasil e da Federação Amazonense, pela Wikipédia). Nenhum título
+     dividido.
+   - Ficam de fora 1924, 1925 e 1926 (não disputados; o torneio que o Rio Negro venceu em 1926 era secundário e não conta
+     como título) e 2027.
+   - **43 edições sem jogos** (1916-1962, fora 1958: sem página da RSSSF e sem jogos no ogol), só com campeão (lista da
+     RSSSF) e vice (Wikipédia). 1930 e 1931 sem vice (nenhuma fonte traz).
+   - 3.756 jogos, 47 clubes (32 novos no banco), 2.787 gols com autor (de 10.597), nenhum cartão e 86 linhas de artilheiro.
+   - Tabelas publicadas: 175 fecham com os jogos e 68 divergem.
+   - Fontes:
+     - RSSSF Brasil (`tablesae/am{ano}.htm`; campeão em `amcamp.htm`). O site ficou fora do ar em 02/12 e voltou no mesmo
+       dia: todas as páginas do pacote são do site. 2026 existe sem link na lista; 2025 não tem página;
+     - ogol ("campeonato-amazonense"), com os calendários em `data/cache/ogol-bra-am-1/`. Tem jogos de 1914, 1915 e de
+       1963 a 2026;
+     - Wikipédia em português: o artigo "Campeonato Amazonense de Futebol" (campeão, vice, 3º e 4º de cada ano).
+   - O campeão bate com a RSSSF e com a Wikipédia em todas as edições.
+2. **Commit:** o deste recado (`Coleta Amazonense (bra-am-1): 110 edições, 3.756 jogos`).
+3. **Teste de carga:** `bra-am-1: 110 edições, 3756 jogos, 32 clubes novos -> OK`. O carregador ignora a tabela por
+   rodada em 9 temporadas com mais de uma fase.
+4. **Pedidos ao banco e ao painel:**
+   - **Carregar `bra-am-1`.** `competicao.json`: `tipo` estadual, `nivel` 1, `regiao` AM, `rotulo_painel` "Amazonense".
+   - **Nomes:** nenhum nome que já existia mudou e nenhum se repete no cadastro comum. Usam a ficha do ogol também nos
+     anos sem calendário no ogol (1915, 1958): Nacional-AM, América-AM, São Raimundo, Auto Esporte-AM e Vasco da Gama-AM.
+     No pódio das edições sem jogos, as fichas do ogol de Manáos Sporting, Luzo (o Luso da Wikipédia), Olímpico e Auto
+     Esporte.
+   - **Ficha comum (`registro.FICHA_COMUM`):** nada novo.
+5. **Decisões:**
+   - **Que eu tomei:**
+     - vice das edições sem jogos pela tabela ano a ano da Wikipédia; em 1921, 1928, 1929, 1937, 1940 e 1947 a tabela de
+       títulos por clube do mesmo artigo dá outro vice (nota em cada edição);
+     - o ogol é a base dos jogos em 1914 (a página da RSSSF só tem 2 jogos) e em 2018 (a página só tem o começo do
+       campeonato, em todas as cópias); 2025 sai só do ogol;
+     - 1999: a Copa Amazonas (pré-temporada), que está na mesma página, sai;
+     - 2020 (pandemia): os jogos do 2º turno, cancelados em 30/09/2020, saem; o título é do "segundo campeonato" (grupos,
+       semifinais, 3º lugar e final);
+     - turnos com semifinal e final dentro (1984, 1990, 2000, 2005-2014, 2019, 2020, 2026): o turno vai na frente das fases;
+     - o "Nacional Fast Club" da lista da RSSSF é o Fast Clube (Fast-AM); "JC" (2021-2022) é o Itacoatiara FC e o "CDC
+       Manicoré" é o CDC da Amazônia, como o ogol.
+   - **Que esperam o Guilherme:** nenhuma.
+6. **O que não deu e pendências:**
+   - **1930 e 1931 sem vice.**
+   - **Jogos só do ogol:** 3 em 1976 e 1 em 1991 ficaram de fora (a página da RSSSF está completa).
+   - **Identidade a revisar:** "JC" x Itacoatiara FC e "CDC Manicoré" x CDC da Amazônia (o ogol junta); o Luso de 1915 é
+     a ficha "Luzo Football Club".
+   - **Autores dos gols:** 26%.
+7. **Onde a revisão deve olhar primeiro:**
+   - os vices das edições sem jogos que a Wikipédia contradiz (1921, 1928, 1929, 1937, 1940, 1947);
+   - as 68 tabelas divergentes, quase todas de 1976 a 1987;
+   - as fases dos turnos (`rsssf_am1.FASE_ANO` e `ANOS_TURNOS`) e as grafias (`rsssf_am1.GRAFIAS`).
+8. **Próximo campeonato:** Potiguar (`bra-rn-1`), 15º do ranking da CBF; escopo antes, só com o ok do Guilherme.

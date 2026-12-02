@@ -85,7 +85,8 @@ script. Os relatórios `docs/coleta/<slug>.md` continuam com o detalhe temporada
 | `bra-pe-1` Pernambucano | 112 (1915–2026; 1992 e 1993 sem jogos; 1991 só a final) | 8.749 | 2ed5b17f (27/11) | sim (agente 1) | OK (46 clubes novos) |
 | `bra-al-1` Alagoano | 105 (1918–2026; 57 sem jogos; 1953 dividido) | 4.029 | 74faf9c0 (27/11) | sim (agente 1) | OK (37 clubes novos) |
 | `bra-pa-1` Paraense | 114 (1908–2026; 37 sem jogos) | 4.765 | 3932b8c0 (02/12) | sim (agente 1) | OK (47 clubes novos) |
-| `bra-mt-1` Mato-Grossense | 88 (1936–2026; 26 sem jogos, 1944 sem campeão) | 4.024 | neste commit (02/12) | não; carregar | OK (47 clubes novos) |
+| `bra-mt-1` Mato-Grossense | 88 (1936–2026; 26 sem jogos, 1944 sem campeão) | 4.024 | 635ba314 (02/12) | sim (agente 1) | OK (47 clubes novos) |
+| `bra-am-1` Amazonense | 110 (1914–2026; 43 sem jogos) | 3.756 | neste commit (02/12) | não; carregar | OK (32 clubes novos) |
 | `bra-serie-a-artilheiros` | 70 edições da Série A (1937–2025) | — | a65c201 | sim (o agente 1 carregou) | — |
 
 Números por competição, sempre atualizados: `coleta/comum/documentacao/README.md`.
@@ -122,8 +123,8 @@ As 27 posições foram conferidas no PDF.
 | 10 | PE | 14.158 | `bra-pe-1` Pernambucano | **pronto** (2ed5b17f, 27/11; no banco) |
 | 11 | AL | 12.240 | `bra-al-1` Alagoano | **pronto** (74faf9c0, 27/11; no banco) |
 | 12 | PA | 10.710 | `bra-pa-1` Paraense | **pronto** (3932b8c0, 02/12; no banco) |
-| 13 | MT | 9.346 | `bra-mt-1` Mato-Grossense | **pronto** (02/12; falta o agente 1 carregar) |
-| 14 | AM | 6.688 | `bra-am-1` Amazonense | falta |
+| 13 | MT | 9.346 | `bra-mt-1` Mato-Grossense | **pronto** (635ba314, 02/12; no banco) |
+| 14 | AM | 6.688 | `bra-am-1` Amazonense | **pronto** (02/12; falta o agente 1 carregar) |
 | 15 | RN | 6.131 | `bra-rn-1` Potiguar | falta |
 | 16 | PB | 5.507 | `bra-pb-1` Paraibano | falta |
 | 17 | MA | 5.451 | `bra-ma-1` Maranhense | falta |
@@ -145,8 +146,19 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
 1. **Mineiro (`bra-mg-1`), Gaúcho (`bra-rs-1`), Paranaense (`bra-pr-1`) e Cearense (`bra-ce-1`) feitos em 25/11.**
    Gaúcho de 1918 incluído como edição sem jogos (25/11). Goiano (`bra-go-1`) feito em 25/11, Catarinense (`bra-sc-1`)
    em 27/11, Baiano (`bra-ba-1`), Pernambucano (`bra-pe-1`) e Alagoano (`bra-al-1`) em 27/11, Paraense (`bra-pa-1`)
-   em 02/12, Mato-Grossense (`bra-mt-1`) em 02/12. Próximo: o Amazonense (`bra-am-1`), 14º do RNF; pesquisa e escopo
-   antes, com o ok do Guilherme.
+   em 02/12, Mato-Grossense (`bra-mt-1`) e Amazonense (`bra-am-1`) em 02/12. Próximo: o Potiguar (`bra-rn-1`), 15º do
+   RNF; pesquisa e escopo antes, com o ok do Guilherme.
+   **Escopo do Amazonense, aprovado pelo Guilherme em 02/12:**
+   - 1914 a 2026, 110 edições (a conta da RSSSF Brasil e da Federação Amazonense, pela Wikipédia). O campeão bate entre a
+     RSSSF e a Wikipédia em todos os anos.
+   - Ficam de fora 1924, 1925 e 1926 (não disputados; o torneio que o Rio Negro venceu em 1926 era secundário e não conta)
+     e 2027.
+   - Vice pela Wikipédia (a lista da RSSSF não traz); 1930 e 1931 sem vice. Edições sem jogos, só com campeão e vice: uns
+     43 anos de 1916 a 1962 (sem página da RSSSF; o ogol tem 1914 e de 1965 em diante).
+   - O "Nacional Fast Club" da lista da RSSSF é o Fast Clube (Fast-AM), não o Nacional.
+   - Fontes: RSSSF Brasil (`tablesae/am{ano}.htm`; o site ficou fora do ar em 02/12 e voltou no mesmo dia: as páginas do
+     pacote são do site), ogol ("campeonato-amazonense") e Wikipédia ("Campeonato Amazonense de Futebol").
+   - Ficam para a etapa 4: a Segunda Divisão, as taças e os outros torneios da FAF.
    **Escopo do Mato-Grossense, aprovado pelo Guilherme em 02/12:**
    - 1936 a 2026, 88 edições (a conta da RSSSF Brasil, que segue o livro "História do Campeonato Matogrossense
      1936-2018"). 1936-1942 entram como oficiais (a Wikipédia em português começa em 1943; os 24 títulos do Mixto que a
@@ -578,6 +590,19 @@ mais de uma fase" (Paulista 1996 e 1997, A2 1996 e 2013) é do carregador e já 
   a linha sai (`pacote.ARTILHEIRO_FORA`).
 - **Turnos "1st Stage"/"3th Stage"** e o fim dos turnos em "Super Stage", "Championship..." e "HEXAGONAL": de 90 para 69
   tabelas divergentes.
+
+**Amazonense (o que valeu aprender)**
+- **A RSSSF Brasil pode sair do ar no meio do download** (02/12): o baixador vai para a cópia do Internet Archive e anota
+  em `origem.json`. Conferir o conteúdo das cópias: a de `am1963.htm` era uma página de "verificação de robô" (o CDX do
+  Archive, `web.archive.org/cdx/search/cdx?url=...`, lista as outras capturas). Quando o site volta, trocar as cópias
+  pelas páginas do site (mover as de `origem.json` para fora e rodar o baixador de novo).
+- **O ogol, com outros agentes no site, devolve 0 jogos em edições que têm jogos** (limite de pedidos): o arquivo vazio é
+  refeito na rodada seguinte do `baixar_ogol.py` (uma frente só).
+- **Página com outro torneio antes do campeonato** (1999, Copa Amazonas) e **turno cancelado** (2020, pandemia): corte do
+  texto por página (`rsssf_am1._POR_PAGINA`). "Group Stage" não serve de título (o leitor acha que é grupo).
+- **Turnos com nomes de fase** ("1st Phase - Semifinal", "First Stage Finals", "First Round - Second Phase"):
+  `rsssf_am1.FASE_ANO` no formato "1. Turno - ...", que `importar.fase_turno` entende.
+- **A Wikipédia pode se contradizer** (tabela ano a ano x tabela de títulos por clube): fica a ano a ano, com nota.
 
 **Mato-Grossense (o que valeu aprender)**
 - **Estado dividido** (1979): de 1936 a 1978 os clubes de Campo Grande e de Dourados jogam aqui, com a ficha do MS

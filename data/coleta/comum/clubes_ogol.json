@@ -91,6 +91,14 @@
    "bra-al-1"
   ]
  },
+ "106362": {
+  "clube": "Olaria-AM",
+  "uf": "AM",
+  "cidade": "Humaitá",
+  "competicoes": [
+   "bra-am-1"
+  ]
+ },
  "108517": {
   "clube": "XV Uber",
   "uf": "MG",
@@ -122,6 +130,14 @@
   "competicoes": [
    "bra-serie-d",
    "bra-pr-1"
+  ]
+ },
+ "111336": {
+  "clube": "Vasco da Gama-AM",
+  "uf": "AM",
+  "cidade": "Manaus",
+  "competicoes": [
+   "bra-am-1"
   ]
  },
  "113174": {
@@ -275,7 +291,8 @@
   "cidade": "Manaus",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-am-1"
   ]
  },
  "13683": {
@@ -482,7 +499,24 @@
   "cidade": "Manacapuru",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-am-1"
+  ]
+ },
+ "15311": {
+  "clube": "CEPE Iranduba",
+  "uf": "AM",
+  "cidade": "Iranduba",
+  "competicoes": [
+   "bra-am-1"
+  ]
+ },
+ "15312": {
+  "clube": "Libermorro",
+  "uf": "AM",
+  "cidade": "Manaus",
+  "competicoes": [
+   "bra-am-1"
   ]
  },
  "15341": {
@@ -1856,6 +1890,14 @@
    "bra-pe-1"
   ]
  },
+ "243643": {
+  "clube": "Itacoatiara FC",
+  "uf": "AM",
+  "cidade": "Itacoatiara",
+  "competicoes": [
+   "bra-am-1"
+  ]
+ },
  "244128": {
   "clube": "Amazonas",
   "uf": "AM",
@@ -1863,7 +1905,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-am-1"
   ]
  },
  "244131": {
@@ -1951,13 +1994,22 @@
    "bra-sp-2"
   ]
  },
+ "24617": {
+  "clube": "CDC da Amazônia",
+  "uf": "AM",
+  "cidade": "Manacapuru",
+  "competicoes": [
+   "bra-am-1"
+  ]
+ },
  "24618": {
   "clube": "Penarol-AM",
   "uf": "AM",
   "cidade": "Itacoatiara",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-am-1"
   ]
  },
  "24619": {
@@ -2283,7 +2335,8 @@
   "cidade": "Manaus",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-am-1"
   ]
  },
  "262496": {
@@ -2360,6 +2413,22 @@
   "competicoes": [
    "bra-serie-d",
    "bra-mt-1"
+  ]
+ },
+ "271280": {
+  "clube": "Alvorada-AM",
+  "uf": "AM",
+  "cidade": "Manaus",
+  "competicoes": [
+   "bra-am-1"
+  ]
+ },
+ "271849": {
+  "clube": "Parintins FC",
+  "uf": "AM",
+  "cidade": "Rio Preto da Eva",
+  "competicoes": [
+   "bra-am-1"
   ]
  },
  "271874": {
@@ -2731,7 +2800,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-am-1"
   ]
  },
  "3101": {
@@ -3397,6 +3467,14 @@
    "bra-pr-1"
   ]
  },
+ "3197": {
+  "clube": "Cliper",
+  "uf": "AM",
+  "cidade": "Manaus",
+  "competicoes": [
+   "bra-am-1"
+  ]
+ },
  "3198": {
   "clube": "Colinas",
   "uf": "TO",
@@ -3590,6 +3668,14 @@
    "bra-serie-d",
    "bra-copa-do-brasil",
    "bra-al-1"
+  ]
+ },
+ "322088": {
+  "clube": "Sete FC-AM",
+  "uf": "AM",
+  "cidade": "Manaus",
+  "competicoes": [
+   "bra-am-1"
   ]
  },
  "3221": {
@@ -4587,7 +4673,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-am-1"
   ]
  },
  "3358": {
@@ -4969,6 +5056,14 @@
    "bra-pr-1"
   ]
  },
+ "340405": {
+  "clube": "Luzo Football Club",
+  "uf": "AM",
+  "cidade": null,
+  "competicoes": [
+   "bra-am-1"
+  ]
+ },
  "3405": {
   "clube": "Porto-PE",
   "uf": "PE",
@@ -5155,7 +5250,8 @@
   "cidade": "Manaus",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-am-1"
   ]
  },
  "3434": {
@@ -5392,7 +5488,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-am-1"
   ]
  },
  "3470": {
@@ -5505,7 +5602,8 @@
   "uf": "AM",
   "cidade": "Manaus",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-am-1"
   ]
  },
  "3486": {
@@ -5623,7 +5721,8 @@
   "cidade": "Coari",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-am-1"
   ]
  },
  "3501": {
@@ -5974,6 +6073,14 @@
    "bra-go-1"
   ]
  },
+ "36424": {
+  "clube": "ASA-AM",
+  "uf": "AM",
+  "cidade": "Manaus",
+  "competicoes": [
+   "bra-am-1"
+  ]
+ },
  "36602": {
   "clube": "Estrela-RS",
   "uf": "RS",
@@ -5991,6 +6098,14 @@
    "bra-serie-d",
    "bra-copa-do-brasil",
    "bra-mt-1"
+  ]
+ },
+ "37660": {
+  "clube": "Olímpico-AM",
+  "uf": "AM",
+  "cidade": "Manaus",
+  "competicoes": [
+   "bra-am-1"
   ]
  },
  "38520": {
@@ -6084,6 +6199,22 @@
   "competicoes": [
    "bra-serie-d",
    "bra-copa-do-brasil"
+  ]
+ },
+ "39069": {
+  "clube": "Operário-AM",
+  "uf": "AM",
+  "cidade": "Manacapuru",
+  "competicoes": [
+   "bra-am-1"
+  ]
+ },
+ "39070": {
+  "clube": "Manaus Compensão",
+  "uf": "AM",
+  "cidade": "Manaus",
+  "competicoes": [
+   "bra-am-1"
   ]
  },
  "39359": {
@@ -6204,6 +6335,14 @@
   "cidade": "Curvelo",
   "competicoes": [
    "bra-mg-1"
+  ]
+ },
+ "42242": {
+  "clube": "Rodoviária",
+  "uf": "AM",
+  "cidade": "Manaus",
+  "competicoes": [
+   "bra-am-1"
   ]
  },
  "42259": {
@@ -6762,6 +6901,22 @@
    "bra-sp-1"
   ]
  },
+ "62254": {
+  "clube": "Iranduba",
+  "uf": "AM",
+  "cidade": "Iranduba",
+  "competicoes": [
+   "bra-am-1"
+  ]
+ },
+ "62318": {
+  "clube": "Tarumã",
+  "uf": "AM",
+  "cidade": "Manaus",
+  "competicoes": [
+   "bra-am-1"
+  ]
+ },
  "62320": {
   "clube": "Real Ariquemes",
   "uf": "RO",
@@ -7207,6 +7362,14 @@
    "bra-sp-1"
   ]
  },
+ "81184": {
+  "clube": "Auto Esporte-AM",
+  "uf": "AM",
+  "cidade": "Manaus",
+  "competicoes": [
+   "bra-am-1"
+  ]
+ },
  "81193": {
   "clube": "Scottish Wanderers",
   "uf": "SP",
@@ -7357,6 +7520,22 @@
    "bra-go-1"
   ]
  },
+ "82853": {
+  "clube": "Manáos Athletic",
+  "uf": "AM",
+  "cidade": "Manaus",
+  "competicoes": [
+   "bra-am-1"
+  ]
+ },
+ "82854": {
+  "clube": "Manáos Sporting",
+  "uf": "AM",
+  "cidade": "Manaus",
+  "competicoes": [
+   "bra-am-1"
+  ]
+ },
  "8329": {
   "clube": "Itaperuna",
   "uf": "RJ",
@@ -7447,7 +7626,16 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-am-1"
+  ]
+ },
+ "85494": {
+  "clube": "Nacional Borbense",
+  "uf": "AM",
+  "cidade": "Borba",
+  "competicoes": [
+   "bra-am-1"
   ]
  },
  "8563": {
@@ -7741,6 +7929,14 @@
    "bra-sp-2"
   ]
  },
+ "97116": {
+  "clube": "Labor",
+  "uf": "AM",
+  "cidade": "Manaus",
+  "competicoes": [
+   "bra-am-1"
+  ]
+ },
  "9780": {
   "clube": "Jaruense",
   "uf": "RO",
@@ -7756,7 +7952,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-am-1"
   ]
  },
  "9782": {
@@ -8457,6 +8654,94 @@
   "cidade": "São Bernardo do Campo",
   "competicoes": [
    "bra-sp-2"
+  ]
+ },
+ "rs-am1-bares": {
+  "clube": "Barés",
+  "uf": "AM",
+  "cidade": null,
+  "competicoes": [
+   "bra-am-1"
+  ]
+ },
+ "rs-am1-cruzeiro-do-sul": {
+  "clube": "Cruzeiro do Sul-AM",
+  "uf": "AM",
+  "cidade": null,
+  "competicoes": [
+   "bra-am-1"
+  ]
+ },
+ "rs-am1-educandos": {
+  "clube": "Educandos",
+  "uf": "AM",
+  "cidade": null,
+  "competicoes": [
+   "bra-am-1"
+  ]
+ },
+ "rs-am1-eldorado": {
+  "clube": "Eldorado-AM",
+  "uf": "AM",
+  "cidade": null,
+  "competicoes": [
+   "bra-am-1"
+  ]
+ },
+ "rs-am1-guanabara": {
+  "clube": "Guanabara-AM",
+  "uf": "AM",
+  "cidade": null,
+  "competicoes": [
+   "bra-am-1"
+  ]
+ },
+ "rs-am1-internacional": {
+  "clube": "Internacional-AM",
+  "uf": "AM",
+  "cidade": null,
+  "competicoes": [
+   "bra-am-1"
+  ]
+ },
+ "rs-am1-libertador": {
+  "clube": "Libertador-AM",
+  "uf": "AM",
+  "cidade": null,
+  "competicoes": [
+   "bra-am-1"
+  ]
+ },
+ "rs-am1-princesa-isabel": {
+  "clube": "Princesa Isabel",
+  "uf": "AM",
+  "cidade": null,
+  "competicoes": [
+   "bra-am-1"
+  ]
+ },
+ "rs-am1-santos": {
+  "clube": "Santos-AM",
+  "uf": "AM",
+  "cidade": null,
+  "competicoes": [
+   "bra-am-1"
+  ]
+ },
+ "rs-am1-tijuca": {
+  "clube": "Tijuca",
+  "uf": "AM",
+  "cidade": null,
+  "competicoes": [
+   "bra-am-1"
+  ]
+ },
+ "rs-am1-uniao-esportiva-portuguesa": {
+  "clube": "União Esportiva Portuguesa",
+  "uf": "AM",
+  "cidade": null,
+  "competicoes": [
+   "bra-am-1"
   ]
  },
  "rs-americana": {
