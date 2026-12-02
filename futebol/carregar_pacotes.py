@@ -94,6 +94,10 @@ def carregar(b: sqlite3.Connection, slug: str) -> None:
             return None
         r = b.execute("SELECT pais_id FROM pais WHERE codigo = ?", (codigo,)).fetchone()
         if r:
+            if codigo in paises:   # país criado antes só com o código (por um clube de outro pacote): o pacote dá o nome
+                nome, conf = paises[codigo]
+                b.execute("UPDATE pais SET nome = ?, confederacao = coalesce(confederacao, ?) WHERE pais_id = ? AND nome = codigo",
+                          (nome, conf, r[0]))
             return r[0]
         nome, conf = paises.get(codigo, (codigo, None))
         return b.execute("INSERT INTO pais (nome, codigo, confederacao) VALUES (?,?,?)", (nome, codigo, conf)).lastrowid
