@@ -1,0 +1,95 @@
+# Avisos do painel — ponto de partida para a revisão
+
+Mantido pelo agente 1 (banco e painel). Atualizado a cada lote publicado. Última atualização: 02/12/2026, lote de 98
+competições.
+
+Os recados abaixo **ainda não foram enviados** aos agentes de coleta: o Guilherme vai usá-los primeiro com o agente de
+revisão, na análise a fundo de cada campeonato. Quando um item for resolvido, risque-o aqui (ou apague, citando o commit).
+
+## 1. O que é o aviso "clubes com jogos e fora da classificação final"
+
+O `gerar_dashboard_v2.py` avisa quando um clube tem jogos numa edição e não aparece na `classificacao_final` dela.
+No painel, esse clube some da tabela da edição, das participações e da corrida, mas os jogos dele contam para os
+adversários. As causas mais comuns:
+
+- **jogo extra fora da tabela** (repescagem, promoção contra a divisão de cima, desempate): a fase precisa começar por
+  "Desempate" (plano de coleta, seção 2.2), ou o jogo sai do pacote. Foi o caso da arg-2 (corrigido em b2412889);
+- **classificação parcial**: a fonte dá só os primeiros colocados, ou a tabela de um grupo só, e há jogos dos outros;
+- **clube excluído ou que abandonou** e não entrou no fim da tabela;
+- **nome diferente** entre o `jogos.csv` e a `classificacao.csv` (dois cadastros para o mesmo clube).
+
+Para ver a lista de novo: `python gerar_dashboard_v2.py` e procurar as linhas "aviso:". O aviso vem antes da linha da
+competição a que pertence.
+
+## 2. Avisos por competição (02/12/2026)
+
+### Agente CONCACAF
+
+- **cuw-1 (Curaçao):** o **S.U.B.T.** tem jogos e fica fora da classificação em 2009/10, 2010/11, 2013 a 2017,
+  2018/19, 2019/20, 2021, 2022 e 2025/26: parece a repescagem contra a 2ª divisão, sem a fase "Desempate".
+  Também 1980 (Jong Holland, Undeba) e 2023/24 (sete clubes: Centro Dominguito, Inter Willemstad, Jong Colombia,
+  Jong Holland, S.U.B.T., Scherpenheuvel, Victory Boys).
+- **sur-1 (Suriname):** 35 edições: 1926, 1928, 1929, 1937, 1947-50, 1953, 1956, 1957/58, 1961, de 1963/64 a
+  1969, de 1973/74 a 1990/91, 1999/00, 2001/02 e 2025/26 (de um a quinze clubes por ano; Voorwaarts, Transvaal,
+  M.V.V., Leo Victor, Tuna, Santos de Nickerie e outros). O recado já dizia que 46 edições têm só parte dos jogos e
+  que a classificação é a da página: parece a tabela de um grupo só ou só os primeiros. Em 2025/26 é só o Transvaal.
+- **tri-1 (Trinidad e Tobago):** 1998 (onze clubes), o **W Connection** em 1999, 2004, 2006 a 2009 e 2010/11, 2023
+  (1976 FC Phoenix, Petit Valley/Diego Martin United) e o **1976 FC Phoenix** em 2023/24, 2024/25 e 2025/26.
+- **jam-1 (Jamaica):** 1983/84 (Harbour View), 1996/97 (Constant Spring, Tivoli Gardens), 1998/99 (Olympic Gardens),
+  2000/01 (Bull Bay, Cooreville Gardens, Real Mona, Shortwood United, Whitfield Town). O recado já dizia que esses
+  anos têm só parte da liga.
+- **hai-1 (Haiti):** 1988/89 (sete clubes), 1990 (Cavaly, Tempête), 1992/93 (doze clubes), 1993/94 (Don Bosco,
+  Tempête), 1997 (Baltimore, Tempête): anos com a tabela parcial.
+- **can-1 (Canadá):** 1987 (Vancouver Whitecaps), 1988 (Toronto Blizzard (CSL)), 2019 e 2020 (Inter Toronto).
+  Pendente desde 27/11.
+- **crc-1 (Costa Rica):** 1998/99 (Ciudad Colón, Tournón), 2000/01 (Limonense, Pérez Zeledón), 2025 Apertura e
+  2026 Clausura (Guadalupe). 1998/99 pendente desde 27/11.
+- **pan-1 (Panamá):** Sporting San Miguelito em 1997/98, 1998/99, 2000/01 e nos Apertura e Clausura de 2005 e 2006.
+- **gua-1 (Guatemala):** 1996/97 (Fundazúcar), 1998/99 (Achuapa, Chimaltenango, Jalapa).
+- **slv-1 (El Salvador):** Independiente de San Vicente em 2006 Apertura e 2007 Clausura.
+- **mex-1 (México):** 1921/22 Liga Nacional (Tigres (1918)).
+
+### Agente Oceania
+
+- **cok-1 (Ilhas Cook):** 2000, 2001, 2002, 2004 a 2008 (de um a nove clubes por ano; em 2000, os times B). São os
+  anos de "jogos incompletos": a classificação parece trazer só parte dos clubes.
+- **van-1 (Vanuatu):** 2014 (Highlands, Nalkutan) e 2015 (oito clubes): grupos e quartas parciais, como diz o recado.
+- **tah-1 (Taiti):** 1998/99, 1999/00, 2000/01 e 2001/02 (de quatro a dez clubes por ano).
+
+- **sam-1 (Samoa):** 1999, 2000, 2001, 2002, 2005, 2007, 2008, 2009/10 (Central United, USP), 2018 (Vaimoso) e 2024
+  (Faleasi'u, Kiwi, Sogi). O recado já dizia que muitas edições têm "jogos incompletos"; em 2024 talvez sejam os
+  jogos do mata-mata.
+
+### Agente Ásia
+
+- **irn-1 (Irã):** 1970/71 (Esteghlal Ahvaz, Giv Bandar Pahlavi, Javanan Isfahan, Taj Khorramabad) e 1971/72 (oito
+  clubes, entre eles Tractor e Machine Sazi): parecem grupos da primeira fase fora da tabela final.
+
+### Agente Europa
+
+- **bel-1 (Bélgica):** 2016/17 (Lierse, Roeselare, Union Saint-Gilloise), 2017/18 (Beerschot, Lierse, OH Leuven),
+  2018/19 (Beerschot, Union Saint-Gilloise, Westerlo): parecem os play-offs da Liga Europa com clubes da 2ª divisão.
+
+### Agente 4 (América do Sul)
+
+- **arg-1 (Argentina):** 1912 Asociación (Estudiantes, Gimnasia de Buenos Aires, Porteño).
+- **ecu-2 (Equador, 2ª divisão):** em 1988 o campeão é o Delfín (lista da RSSSF), mas o 1º da tabela é o 9 de Octubre.
+  O painel mostra o Delfín campeão e a tabela com outro clube em 1º.
+
+### Sem aviso neste lote
+
+aut-1, bra-am-1 e ecu-2 (fora 1988) não deram aviso; o sui-1 voltou ao banco com duas notas de punição novas e também
+não.
+
+## 3. Outras pendências abertas
+
+- **arg-2 1970:** campeão Morón ou Ferro; ficou o Morón (decisão do Guilherme: "deixa como pendência").
+- **bra-rs-1 1918:** títulos honoríficos do Gaúcho; fica como pendência (decisão do Guilherme).
+- **sdn-1 2026:** o título vai para o Al-Hilal de Omdurman; o Al-Merreikh recorreu ao CAS. Se o CAS mudar, o pacote
+  volta ao Al-Merreikh.
+- **irn-1, Paykan:** o de Qazvin (2008-2012) e o de Qods (desde 2013) ficaram um clube só com o de Teerã; a regra do
+  plano pediria clubes separados. Espera o Guilherme.
+- **Jogos sem placar (painel):** o painel deixa de fora todo jogo sem placar (W.O. sem gols, vitórias "bt" do sur-1 e
+  do alg-1, jogos não disputados) e não mostra a observação da partida. As tabelas ficam certas (vêm do pacote), mas
+  esses jogos não aparecem na lista. Pendência do agente 1, se o Guilherme quiser.
+- ~~País AUT sem nome~~: corrigido ao carregar o aut-1 (Áustria, UEFA).
