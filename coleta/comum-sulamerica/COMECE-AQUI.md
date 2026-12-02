@@ -110,9 +110,9 @@ ranking abaixo, uma competição por vez, com proposta de escopo e ok do Guilher
 | 1 | Argentina (2º) | pronta `arg-1` | pronta `arg-copa` | pronta `arg-2` (no GitHub, 02/12) |
 | 2 | Brasil (7º) | agente 2 | agente 2 | agente 2 |
 | 3 | Colômbia (10º) | pronta `col-1` | pronta `col-copa` | pronta `col-2` (no GitHub, 02/12) |
-| 4 | Uruguai (20º) | pronta `uru-1` | pronta `uru-copa` | pronta `uru-2` (02/12, espera o ok do commit) |
-| 5 | Equador (24º) | pronta `ecu-1` | pronta `ecu-copa` | **próxima** `ecu-2` (escopo antes) |
-| 6 | Paraguai (31º) | pronta `par-1` | pronta `par-copa` | falta |
+| 4 | Uruguai (20º) | pronta `uru-1` | pronta `uru-copa` | pronta `uru-2` (no GitHub, 02/12) |
+| 5 | Equador (24º) | pronta `ecu-1` | pronta `ecu-copa` | pronta `ecu-2` (no GitHub, 02/12) |
+| 6 | Paraguai (31º) | pronta `par-1` | pronta `par-copa` | **próxima** `par-2` (escopo antes) |
 | 7 | Venezuela (50º) | pronta `ven-1` | pronta `ven-copa` | falta |
 | 8 | Chile (51º) | pronta `chi-1` | pronta `chi-copa` | falta |
 | 9 | Peru (52º) | pronta `per-1` | sem copa (decisão de 24/11) | falta |
@@ -276,7 +276,7 @@ abaixo são o histórico; o que está em aberto é esta lista.
       Segunda División <ano>": 2005, 2006, 2009-10 a 2026). Sem jogos em nenhuma fonte: quase todo 1956-1992, 1994,
       1999-2004, 2007-2008 (entram com campeão e tabela, quando houver). ESPN `uru.2` existe mas vazia; o ogol só tem a 1ª.
       Amostras em `data/coleta/uru-2/`.
-    - **PRONTA (02/12/2026), espera o ok do commit.** Código em `coleta/uru-2/` (edicoes, ler_rsssf, wikipedia_jogos,
+    - **PRONTA e no GitHub (4df9fced, 02/12/2026).** Código em `coleta/uru-2/` (edicoes, ler_rsssf, wikipedia_jogos,
       wiki_tabelas, clubes_uru2, campeoes_wiki, conferir, importar, explicacoes, ver, baixar_wikipedia). A RSSSF tem bem mais
       jogos do que a proposta dizia: 1942-1956, 1965, 1969, 1983-1998 e 2009/10-2025 (o placar com travessão e as linhas
       "A - B  3-0  1-1" de ida e volta não eram contados). Números: 119 edições (52 com jogos; 62 só campeão; 5 só tabela:
@@ -288,6 +288,25 @@ abaixo são o histórico; o que está em aberto é esta lista.
       `_vitoria_dada` da col-1 ("awarded 1-1 win to X"); "All Results" volta à fase regular; molde {{AUF|X}} e
       {{abreviación|Pts.|...}} na Wikipédia; `Edicao.so_tabelas` (2005, 2006). Cuidado: patch com regex sempre pela
       ferramenta Write ou Edit (o heredoc do Bash vira `\b` em backspace; aconteceu de novo em 02/12).
+    - **Escopo da `ecu-2` (ok do Guilherme, 02/12/2026, opção A):** o 2º nível de cada época, 1967-2025, uma edição por
+      título da lista da RSSSF (`ecua2champ.html`, até 2024; 2025 pela Wikipédia): Segunda División 1967 (Sierra e Costa),
+      1968-1970, 1973 e 1983-1988; Serie B 1971-1982 e 1989-2025 (cada etapa com título é uma edição: 1972, 1974,
+      1976-1982, 1989-1992, 2005 Apertura/Clausura, 2006). Cerca de 75 edições. Fontes: Wikipédia em espanhol
+      ("Campeonato Ecuatoriano de Fútbol Serie B <ano>" 1971-2018, "Serie B de Ecuador <ano>" 2019-2025, "Segunda
+      Categoría de Ecuador <ano>"): jogos 1971, 1972, 1982 (parcial), 2013-2025; tabelas na maioria; RSSSF (páginas
+      anuais da ecu-1): jogos 2000, 2002-2010, tabelas 2011, 2012, 2018. Sem jogos: 1967-1970, 1973-1981, 1983-1999,
+      2001, 2011, 2012. ESPN `ecu.2` existe mas vazia; o ogol não tem a 2ª. Independiente Juniors (filial do
+      Independiente del Valle, vice em 2022) como clube à parte. Amostras em `data/coleta/ecu-2/`.
+    - **PRONTA (02/12/2026), no GitHub.** Código em `coleta/ecu-2/` (edicoes, ler_rsssf, wikipedia_jogos,
+      wiki_tabelas, clubes_ecu2, campeoes_wiki, conferir, importar, explicacoes, ver, baixar_wikipedia), copiado da uru-2.
+      Números: 75 edições (31 com jogos; 36 só campeão e vice; 8 só tabela: Segunda 1983-1988, 2001, 2011), 5.211 jogos,
+      83 clubes (17 novos no banco), sem autores dos gols. Conferência: 13 edições fecham, 14 com divergência explicada
+      (quase toda tabela da Wikipédia que não bate com os próprios resultados), 48 sem tabela. Campeão: as 19 edições com
+      ficha na Wikipédia batem com a RSSSF; 2025 pela ficha (Guayaquil City). Teste de carga OK. Mecanismos: `Edicao.etapa`
+      (edição de uma etapa filtra jogos e tabelas pelo prefixo da fase); torneios da RSSSF ("Torneo Apertura", "Second
+      Stage (Torneo Finalización)", "Primera Etapa (First Stage)") como prefixo; zonas provinciais da Segunda de 1983-1988
+      fora; nome genérico da tabela de 2000 resolvido pela cidade entre colchetes ("Deportivo [Quevedo]"); molde
+      "{{Tabla de posiciones equipo|...}}" (2013 em diante) no wiki_tabelas. Próxima: `par-2` (escopo antes).
 - **Ordem sugerida (24/11):** o Guilherme responde C1-C3 e avisa o agente 1 (A1); depois D2 e D3 (conferências de
   autores); depois D1, D4 e D5 conforme ele mandar; por último D6.
 

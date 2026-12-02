@@ -1,0 +1,35 @@
+"""Correções e explicações da coleta da 2ª divisão equatoriana (ecu-2), edição a edição (entram no relatório).
+
+- EXTRAS: jogos que a página traz em texto corrido (o leitor não pega) e entram à mão, com a fonte.
+- CONSERTA_TEXTO: erros de digitação da página da RSSSF: (página, linha) -> (trecho, troca, motivo).
+- CORRIGE: jogo lido -> correção, com o motivo. Chave: (temporada, "página:linha").
+- TABELAS_FORA: tabelas da página que não são da edição: (temporada, "página:linha") -> motivo.
+- EXPLICACOES: o que o relatório diz de cada edição (divergências que ficam, decisões).
+"""
+from __future__ import annotations
+
+EXTRAS: dict[str, list[dict]] = {}
+CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {}
+CORRIGE: dict[tuple[str, str], dict] = {}
+TABELAS_FORA: dict[tuple[str, str], str] = {}
+_WIKI = "a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol ou um resultado)"
+EXPLICACOES: dict[str, list[str]] = {
+    "1971": [f"4 linhas: {_WIKI}; única fonte com os jogos."],
+    "1982 1ª etapa": [f"3 linhas: {_WIKI}; única fonte com os jogos."],
+    "1982 2ª etapa": ["A Wikipédia traz 20 jogos da Segunda Etapa (parcial); Manta Sport: 1 gol a mais nos jogos que na tabela."],
+    "2000": ["Clausura: a página da RSSSF lista os 90 confrontos, mas 30 sem placar (\"X vs. Y\"): entram os 60 com resultado; "
+             "a tabela do Clausura (ecua00:654) conta os 18 jogos de cada clube. A tabela da página dá a cidade entre "
+             "colchetes (\"Deportivo [Quevedo]\", \"LDU [Portoviejo]\"): os nomes se resolvem por ela."],
+    "2002": ["Universidad Católica e Deportivo Saquisilí: a página tem 37 e 35 jogos (a tabela, 36 e 36): um jogo atribuído ao "
+             "clube errado na página; Técnico Universitario e UD Juvenil: um resultado diferente da tabela."],
+    "2005 Clausura": ["Delfín e Santa Rita: um resultado (vitória x empate) diferente entre os jogos e a tabela da página."],
+    "2009": [f"{_WIKI}; o Atlético Audaz tem \"237\" gols sofridos na tabela da 2ª etapa (erro de digitação de 27). A tabela "
+             "da RSSSF fecha com os jogos."],
+    "2012": [f"Espoli, na tabela da 2ª etapa: {_WIKI}; a outra tabela da página fecha."],
+    "2013": [f"UT Cotopaxi x Espoli (um resultado invertido) e Grecia (1 gol): {_WIKI}."],
+    "2014": [f"Aucas e UT Cotopaxi, na tabela da 2ª etapa: {_WIKI}; a outra tabela da página fecha."],
+    "2015": [f"Tabela da 2ª etapa: {_WIKI} (falta um jogo de Gualaceo e Manta FC); a outra tabela da página fecha."],
+    "2017": [f"América de Quito: {_WIKI}."],
+    "2018": [f"LDU de Portoviejo e Clan Juvenil: {_WIKI}."],
+    "2025": [f"Gualaceo: {_WIKI}."],
+}

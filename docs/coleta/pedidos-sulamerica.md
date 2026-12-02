@@ -1532,3 +1532,31 @@ O Guilherme pausou o agente 4. Tudo que é meu está no GitHub (último commit e
    cidade presumida Montevideo); os Huracán (Buceo x Paso de la Arena) por ano; a separação Competencia x fase regular de
    2022-2025 (a tabela da fase regular carrega os pontos da Competencia).
 8. **Próxima competição:** `ecu-2` (2ª divisão do Equador), pelo ranking FIFA; escopo antes.
+
+## Recado de fim de coleta — ecu-2 — 02/12/2026
+
+1. **O que foi feito:** 2ª divisão equatoriana (`ecu-2`), o 2º nível de cada época de 1967 a 2025 (escopo A): Segunda
+   División (1967 Sierra e Costa, 1968-1970, 1973, 1983-1988) e Serie B (1971-1972, 1974-1982, 1989-2025). 75 edições,
+   uma por título da lista da RSSSF (as etapas com campeão próprio de 1972, 1974, 1976-1982, 1989-1992, 2005 e 2006 são
+   edições à parte; 2025 pela ficha da Wikipédia). 5.211 jogos (31 edições com jogos), 83 clubes. Fontes: RSSSF (seção da
+   Serie B das páginas anuais: jogos de 2000 e 2002-2010; lista de campeões e vices) e Wikipédia em espanhol (jogos de
+   1971, 1972, 1982 parcial e 2012-2025; tabelas; segunda fonte do campeão).
+2. **Commit:** o deste recado (`Coleta 2ª divisão equatoriana (ecu-2): 75 edições, 5.211 jogos`).
+3. **Teste de carga:** OK (17 clubes novos no banco: Atlético Audaz, Colón de Portoviejo, Ferroviarios de Durán, Grecia de
+   Chone, Municipal Cañar, Rocafuerte FC, UT Cotopaxi, UT Equinoccial, Valle del Chota, Tungurahua SC, Liga Deportiva
+   Estudiantil e outros). Nomes conferidos com todos os pacotes e o banco.
+4. **Pedidos ao banco/painel (agente 1):** carregar `ecu-2` (`tipo` liga, `nivel` 2). 36 edições só com o campeão e o vice
+   (sem linhas de classificação) e 8 só com a tabela (Segunda 1983-1988, 2001, 2011).
+5. **Decisões:** escopo A aprovado pelo Guilherme em 02/12. Etapas com título viram edições; de 2007 em diante as etapas
+   são fases da edição anual. Na Segunda de 1983-1988 fica só a fase final (as zonas provinciais têm clubes amadores). A
+   repescagem para a Copa Sul-Americana (2017, 2018) não é do campeonato e saiu. Identidade: River Plate Ecuador =
+   Guayaquil City; Independiente José Terán = Independiente del Valle; Puerto Quito = Atlético Santo Domingo; Centro
+   Juvenil = Juvenil de Esmeraldas; o Independiente Juniors (filial) é clube à parte.
+6. **O que não deu (limite de fonte):** sem jogos em 1967-1970, 1973-1981, 1983-1999 e 2001 (as páginas da Wikipédia de
+   1973-2008 têm os moldes vazios; a RSSSF só tem a Serie B de 2000 em diante); 2000 com 30 dos 90 jogos do Clausura sem
+   placar; 1982 2ª etapa parcial. Sem autores dos gols. A liga `ecu.2` da ESPN não tem jogos. Conferência: 13 edições
+   fecham, 14 com divergência explicada (quase toda tabela da Wikipédia que não bate com os próprios resultados), 48 sem
+   tabela. Fonte que resolveria: jornais da época (El Universo, El Comercio).
+7. **Onde a revisão deve olhar primeiro:** "Brasil" de 1970-1971 (ficou Brasil de Ambato, como na ecu-1), El Globo, Abdón
+   Calderón e Palestino (sem cidade), e os "LDU"/"Deportivo" genéricos de 2000 (resolvidos pela cidade da tabela).
+8. **Próxima competição:** `par-2` (2ª divisão do Paraguai), pelo ranking FIFA; escopo antes.

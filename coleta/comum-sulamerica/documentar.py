@@ -26,9 +26,9 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2", "col-2", "uru-2"]
+LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2", "col-2", "uru-2", "ecu-2"]
 PAIS = {"arg-1": "arg", "uru-1": "uru", "chi-1": "chi", "col-1": "col", "par-1": "par", "per-1": "per", "ecu-1": "ecu", "bol-1": "bol",
-        "ven-1": "ven", "arg-2": "arg2", "col-2": "col2", "uru-2": "uru2"}
+        "ven-1": "ven", "arg-2": "arg2", "col-2": "col2", "uru-2": "uru2", "ecu-2": "ecu2"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -178,6 +178,16 @@ PENDENCIAS: dict[str, list[str]] = {
         "Identidade: o Huracán de 1993 e de 2010-11 a 2016 é o de Paso de la Arena (a RSSSF e os links da Wikipédia), não o "
         "Huracán Buceo; o Artigas de 2025 é o de Montevideo (mando no departamento de Artigas).",
         "A liga uru.2 da ESPN não tem jogos; o ogol só tem a 1ª divisão.",
+    ],
+    "ecu-2": [
+        "Coletada em 02/12/2026 (fase 3 do plano único, 2ª divisão do Equador, 5º no ranking FIFA da CONMEBOL; escopo A: o "
+        "2º nível de cada época). Ainda não está no banco.",
+        "Sem jogos: 1967-1970, 1973-1981, 1983-1999 e 2001 (as páginas da Wikipédia de 1973-2008 têm os moldes de resultados e "
+        "de tabela vazios; a RSSSF só tem a Serie B de 2000 em diante): entram com o campeão e o vice (a Segunda de 1983-1988 "
+        "e 2001 também com a tabela; 2011 só com tabelas). 2000: o Clausura tem 30 dos 90 confrontos sem placar na RSSSF.",
+        "Os promoções contra a 1ª divisão das etapas de 1974-1981 (2 a 3 jogos na Wikipédia) ficaram de fora: a página não diz "
+        "de qual etapa são. Fonte que resolveria: jornais da época (El Universo, El Comercio).",
+        "Sem autores dos gols (a RSSSF não traz na Serie B); a liga ecu.2 da ESPN não tem jogos; o ogol não tem a 2ª divisão.",
     ],
 }
 

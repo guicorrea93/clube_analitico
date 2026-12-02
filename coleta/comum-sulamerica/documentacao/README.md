@@ -17,7 +17,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Venezuelano | 106 (1921–2025) | 25 | 13580 | 6816 | 6744 | 108 | 48 / 23 | sim | 331278b9 | 0 | [ven-1](ven-1.md) |
 | Segunda Divisão Argentina | 142 (1899–2025) | 28 | 38503 | 23849 | 41134 | 204 | 42 / 64 | sim | b2412889 | 0 | [arg-2](arg-2.md) |
 | Segunda Divisão Colombiana | 37 (1991–2025) | 2 | 8260 | 614 | 0 | 89 | 17 / 17 | sim | e1f4948c | 0 | [col-2](col-2.md) |
-| Segunda Divisão Uruguaia | 119 (1903–2025) | 67 | 6108 | 7607 | 0 | 69 | 39 / 13 | não | — | 0 | [uru-2](uru-2.md) |
+| Segunda Divisão Uruguaia | 119 (1903–2025) | 67 | 6108 | 7607 | 0 | 69 | 39 / 13 | não | 4df9fced | 0 | [uru-2](uru-2.md) |
+| Segunda Divisão Equatoriana | 75 (1967 Costa–2025) | 44 | 5211 | 0 | 0 | 83 | 13 / 14 | não | — | 0 | [ecu-2](ecu-2.md) |
 
 ## Pendências de todas as competições
 
@@ -71,6 +72,10 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **uru-2:** Sem jogos de 1942 em diante: 1957-1959, 2005 e 2006 (só tabelas), 1961-1964, 1966-1968, 1971-1982, 1999-2004 e 2006/07-2008/09 (só o campeão). Fonte que resolveria: jornais da época (El País, El Día).
 - **uru-2:** Identidade: o Huracán de 1993 e de 2010-11 a 2016 é o de Paso de la Arena (a RSSSF e os links da Wikipédia), não o Huracán Buceo; o Artigas de 2025 é o de Montevideo (mando no departamento de Artigas).
 - **uru-2:** A liga uru.2 da ESPN não tem jogos; o ogol só tem a 1ª divisão.
+- **ecu-2:** Coletada em 02/12/2026 (fase 3 do plano único, 2ª divisão do Equador, 5º no ranking FIFA da CONMEBOL; escopo A: o 2º nível de cada época). Ainda não está no banco.
+- **ecu-2:** Sem jogos: 1967-1970, 1973-1981, 1983-1999 e 2001 (as páginas da Wikipédia de 1973-2008 têm os moldes de resultados e de tabela vazios; a RSSSF só tem a Serie B de 2000 em diante): entram com o campeão e o vice (a Segunda de 1983-1988 e 2001 também com a tabela; 2011 só com tabelas). 2000: o Clausura tem 30 dos 90 confrontos sem placar na RSSSF.
+- **ecu-2:** Os promoções contra a 1ª divisão das etapas de 1974-1981 (2 a 3 jogos na Wikipédia) ficaram de fora: a página não diz de qual etapa são. Fonte que resolveria: jornais da época (El Universo, El Comercio).
+- **ecu-2:** Sem autores dos gols (a RSSSF não traz na Serie B); a liga ecu.2 da ESPN não tem jogos; o ogol não tem a 2ª divisão.
 
 ## Próximas competições
 
