@@ -1,0 +1,16 @@
+{
+ "slug": "irn-1",
+ "nome": "Campeonato Iraniano",
+ "nome_curto": "Iraniano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "IRN",
+ "pais_nome": "Irã",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Iraniano",
+ "menu_painel": "Irã · 1ª divisão",
+ "do_painel": "do Campeonato Iraniano",
+ "o_painel": "o Campeonato Iraniano",
+ "observacao": "Local League (1970/71-1971/72), Takht Jamshid Cup (1973/74-1978/79), Qods League (1989/90), Azadegan League (1991/92-2000/01) e Iran Pro League (Persian Gulf Pro League; 2001/02 em diante)"
+}

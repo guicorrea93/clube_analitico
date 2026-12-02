@@ -5,7 +5,7 @@ primeiro o plano único `docs/coleta/plano-de-coleta.md`** (25/11/2026: ordem da
 deste arquivo). Leia também o guia geral `docs/agentes-internacionais-COMECE-AQUI.md`, com o formato do pacote, as pastas de cada agente e as
 regras de identidade dos clubes. Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 02/12/2026 (uae-1 pronto, esperando o ok do commit; próxima irn-1, escopo antes).
+Última atualização: 02/12/2026 (irn-1 pronto, esperando o ok do commit e do push; próxima qat-1, escopo antes).
 
 **Documentação completa:** `coleta/comum-asia/documentacao/`, gerada por `python coleta/comum-asia/documentar.py` a partir
 dos pacotes, do código e dos relatórios (uma ficha por competição e o índice `README.md`). Rode depois de toda
@@ -70,8 +70,8 @@ Foto de 25/11/2026, fixa (não muda depois). Depois da fase 1, a fase 2 (copas) 
 | 1 | Arábia Saudita | 121,298 | `ksa-1` | pronto (204e7d6d), no banco |
 | 2 | Japão | 111,174 | `jpn-1` | pronto (71d5006), no banco |
 | 3 | Coreia do Sul | 79,237 | `kor-1` | pronto (e04507f), no banco |
-| 4 | Emirados Árabes Unidos | 76,831 | `uae-1` | pronto (02/12), espera o ok do commit |
-| 5 | Irã | 64,050 | `irn-1` | **próximo** (escopo antes) |
+| 4 | Emirados Árabes Unidos | 76,831 | `uae-1` | pronto (fedf051f), no GitHub |
+| 5 | Irã | 64,050 | `irn-1` | pronto (02/12), espera o ok do commit |
 | 6 | Catar | 62,552 | `qat-1` | |
 | 7 | Tailândia | 56,197 | `tha-1` | |
 | 8 | Malásia | 45,642 | `mas-1` | |
@@ -121,11 +121,25 @@ posição publicada). Os slugs dos países novos são propostas (códigos FIFA);
 **Feito antes do plano único:**
 1. **Japão (`jpn-1`)**, **Coreia do Sul (`kor-1`)** e **Arábia Saudita (`ksa-1`)**: prontos, no GitHub e no banco.
    Recados de fim de coleta em `docs/coleta/pedidos-asia.md`; pendências na lista `PENDENCIAS` do `documentar.py`.
-2. **Emirados Árabes Unidos (`uae-1`): pronto em 02/12**, teste de carga OK, esperando o ok do Guilherme (commit e push
-   juntos). Recado no fim de `docs/coleta/pedidos-asia.md`. Fontes: RSSSF em `tablesu/` (`uaechamp.html`, `uaeNN.html`),
-   ogol "liga-emiradense" (código 496; as edições vêm da página "temporada-a-temporada", sem seletor), Wikipédia.
-3. **Próxima: Irã (`irn-1`)**, com a proposta de escopo antes (plano 1.3; questões já anotadas abaixo: Takht Jamshid,
-   Azadegan, IPL, anos sem campeonato).
+2. **Emirados Árabes Unidos (`uae-1`): pronto**, no GitHub (fedf051f, 02/12). Recado no fim de
+   `docs/coleta/pedidos-asia.md`. Fontes: RSSSF em `tablesu/` (`uaechamp.html`, `uaeNN.html`), ogol "liga-emiradense"
+   (código 496; as edições vêm da página "temporada-a-temporada", sem seletor), Wikipédia.
+3. **Irã (`irn-1`): pronto em 02/12**, teste de carga OK (44 edições, 6.754 jogos, 108 clubes), esperando o ok do
+   Guilherme (commit e push juntos). Recado no fim de `docs/coleta/pedidos-asia.md`. Fontes: RSSSF em `tablesi/`
+   (`iranchamp.html` e uma página por temporada; nos anos 1990 o nome não segue o ano: `iran91` = 1991/92 ... `iran94` =
+   1994/95, ver `ARQUIVO` no `ler_rsssf.py`; 1970/71 em `iran70`), ogol "liga-iraniana" (código 501), Wikipédia (lista de
+   campeões, 1970/71, 1989/90 e os artigos dos clubes em `data/coleta/irn-1/wikipedia/clubes/`). A ESPN não tem a liga.
+   O que a liga tem de diferente:
+   - a página da RSSSF mistura a Copa Hazfi e a 2ª divisão: os jogos da liga saem pelo bloco ("Azadegan League" até
+     2000/01; "Iran Pro League" ou "Halfway Table" depois, porque a Azadegan virou 2ª divisão); título de seção só na
+     coluna 0 (nota recuada virava bloco);
+   - anos de grupos e mata-mata (1970/71, 1971/72, 1989/90, 1992/93, 1994/95): a etapa ("Region A (Kerman)", "Final Group
+     Stage") vem do leitor; fases "Fase regional", "Fase regional - Semifinais"..., "Primeira fase", "Semifinais", "Final";
+   - formatos de tabela novos no leitor: posição sem ponto e coluna de saldo (1995/96), sem V/E/D (1994/95), sem gols
+     (1978/79); travessão do Windows (0x96) vira hífen; "}" no fim da linha de autores vira "]";
+   - o ogol erra o nome do Naft Masjed Soleyman em 2019/20 e 2020/21 (`OGOL_CORRIGE`) e deixa sem placar os jogos dados
+     fora de campo (a RSSSF completa; o Tractor x Malavan de 2025/26 entra pelo `AWD` do `explicacoes.py`);
+   - a troca de placar ogol -> RSSSF é feita em várias passadas (o erro de um clube se compensa entre dois jogos).
 
 **Como a Arábia Saudita foi feita (`coleta/ksa-1/`), bom modelo para liga só com RSSSF + ogol + ESPN:**
 
@@ -304,6 +318,16 @@ Edit e confira com `grep -c $'\x08'`.
 - 24/11, Coreia: o Guilherme pediu que o agente pesquisasse e decidisse o escopo ("faça uma pesquisa mais a fundo para
   julgar o que é necessário"). Decidido: K League 1983-2025 (sem a semiprofissional), clube por código do portal (os
   Sangmu separados), campeão oficial, divisão em grupos numa fase só, 2026 quando acabar (seção 3).
+- 02/12, Irã: **1970/71 a 2025/26** (42 títulos, como a RSSSF e a Wikipédia): Local League (1970/71, 1971/72), Takht
+  Jamshid (1973/74-1977/78), Qods (1989/90), Azadegan (1991/92-2000/01), Pro League (2001/02 em diante); 1978/79
+  (revolução) e 2025/26 (guerra de 2026, jogos até a parada) sem campeão; 1972/73, 1979-89 e 1990/91 sem campeonato
+  (sem edição); fora a Qods League das seleções provinciais (1985-89) e as ligas regionais. Identidade pela regra do
+  plano: Taj = Esteghlal; Persepolis = Piroozi; Pas Tehran ≠ Pas Hamedan (vaga vendida em 2007); Saba Battery ≠ Saba
+  Qom (mudou de cidade); Esteghlal Ahvaz ≠ Esteghlal Khuzestan; Saipa continua (só mandava jogos em Karaj).
+  Do agente (02/12, pelos artigos dos clubes; motivos no `clubes_irn.py`): Paykan (1967) ≠ Paykan (2000); Esteghlal
+  Rasht (= Taj Rasht) ≠ Damash Gilan (= Pegah Gilan); Foolad ≠ Jonoob Ahvaz; Shahr Khodro = Padideh ≠ Mes Sarcheshmeh;
+  Pas Hamedan (anos 1970) ≠ Pas Hamedan (2007). **A confirmar:** o Paykan de Qazvin (2008-2012) e de Qods (2013 em
+  diante) fica um clube só com o de Tehran.
 - 25/11, Emirados Árabes Unidos: **1973/74 a 2025/26** (a federação declarou oficial em 2001 o título do Al-Oroba de
   1973/74, antes "experimental"); 1990/91 (Guerra do Golfo) e 2019/20 (covid) sem campeão; torneios regionais de antes
   fora. Identidade: o Shabab Al-Ahli (fusão de 2017) continua o Al-Ahli de Dubai, como o clube conta (9 títulos = 7 do

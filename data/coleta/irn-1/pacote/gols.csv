@@ -1,0 +1,2279 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+1971-0012,Esteghlal,Gholamhosein Mazlomi,3,,normal,RSSSF
+1971-0012,Esteghlal,Akbar Kargarjam,33,,normal,RSSSF
+1971-0012,Pas Tehran,Asgahr Sharafi,9,,normal,RSSSF
+1995-0005,Saipa,Farshad Falahatzadeh,90,20,normal,RSSSF
+2000-0124,Chooka Talesh,Davud Nazar-Mohammadi,6,,normal,RSSSF
+2000-0124,Chooka Talesh,Rahmat Feyzi-Moghadam,30,,normal,RSSSF
+2000-0124,Chooka Talesh,Reza Mohammadiyani,50,,normal,RSSSF
+2000-0124,Chooka Talesh,Asghar Rasulzadeh,90,,normal,RSSSF
+2000-0124,Aboomoslem,Vahid Khodaverdi,24,,normal,RSSSF
+2000-0124,Aboomoslem,Hamidreza Ebrahimi,82,,normal,RSSSF
+2000-0124,Aboomoslem,Hadi Abdollahzadeh,87,,normal,RSSSF
+2000-0125,Tractor,Abduljalil Golcheshmeh,53,,normal,RSSSF
+2000-0125,Sepahan,Davud Dehghani,23,,normal,RSSSF
+2000-0126,Sanat Naft,Mohannad-Mehdi Al-Naddavi,17,,normal,RSSSF
+2000-0126,Sanat Naft,Hamidreza Khedmatkari,38,,normal,RSSSF
+2000-0126,IrSotter,Bahman Tahmasebi,68,,normal,RSSSF
+2000-0127,Zob Ahan,Reza Sahebi [pen],6,,normal,RSSSF
+2000-0127,Zob Ahan,Saeed Ramezani,33,,normal,RSSSF
+2000-0127,Bahman,Alimirza Ostovari [pen],85,,normal,RSSSF
+2000-0129,Fajr Sepasi,Ali Samereh,11,,normal,RSSSF
+2000-0129,Persepolis,Behnam Seraj,89,,normal,RSSSF
+2000-0130,Pas Tehran,Leys Naseri,45,,normal,RSSSF
+2000-0130,Pas Tehran,Javad Nekoonam,57,,normal,RSSSF
+2000-0130,Sanat Naft,Mohannad-Mehdi Al-Nadavi,17,,normal,RSSSF
+2000-0130,Sanat Naft,Mohannad-Mehdi Al-Nadavi,22,,normal,RSSSF
+2000-0131,Tractor,Davud Rostami,50,,normal,RSSSF
+2000-0131,Tractor,Babak Zolrahmi,51,,normal,RSSSF
+2000-0132,Zob Ahan,Reza Sahebi,14,,normal,RSSSF
+2000-0132,Zob Ahan,Saeed Ramezani,44,,normal,RSSSF
+2000-0134,Persepolis,Mehdi Hashemi-Nasab,8,,normal,RSSSF
+2000-0134,Persepolis,Payan Rafat,81,,normal,RSSSF
+2000-0137,Saipa,Mahdi Amirabadi,60,,normal,RSSSF
+2000-0138,Sepahan,Leon Stepanian,60,,normal,RSSSF
+2000-0138,Sepahan,Hooshang Loveynian,65,,normal,RSSSF
+2000-0138,Pas Tehran,Hosseyn Khatibi,6,,normal,RSSSF
+2000-0138,Pas Tehran,Aref Mohammadvand,73,,normal,RSSSF
+2000-0139,Sanat Naft,Abbas Hashempour,23,,normal,RSSSF
+2000-0139,Zob Ahan,Reza Sahebi,86,,normal,RSSSF
+2000-0140,Persepolis,Mehdi Hashemi-Nasab,,,normal,RSSSF
+2000-0140,Aboomoslem,Hadi Abdollahzadeh,90,,normal,RSSSF
+2000-0141,IrSotter,Omidreza Ramezani,71,,normal,RSSSF
+2000-0141,Esteghlal,Arastoo Mohammadi,74,,normal,RSSSF
+2000-0143,Persepolis,Edmond Bezik,36,,normal,RSSSF
+2000-0143,Persepolis,Edmond Bezik,47,,normal,RSSSF
+2000-0143,Persepolis,Ali Karimi,63,,normal,RSSSF
+2000-0143,Persepolis,Behnam Seraj,77,,normal,RSSSF
+2000-0143,Persepolis,Mehdi Hashemi-Nasab,,,normal,RSSSF
+2000-0143,Tractor,Assadollah Tavakkoli,8,,normal,RSSSF
+2000-0143,Tractor,Davud Rostami,45,,normal,RSSSF
+2000-0144,Aboomoslem,Hadi Abdollahzadeh,67,,normal,RSSSF
+2000-0144,Foolad,Yahya Golmahammadi,12,,normal,RSSSF
+2000-0144,Foolad,Bakhshali Rahimi,,,contra,RSSSF
+2000-0145,Pas Tehran,Edmond Akhtar,23,,normal,RSSSF
+2000-0148,Bahman,Amin Rasti,80,,normal,RSSSF
+2000-0148,Bahman,Tofigh Aameri,90,1,normal,RSSSF
+2000-0148,Aboomoslem,Hadi Abdollahzadeh,21,,normal,RSSSF
+2000-0150,Fajr Sepasi,Amir Vaziri,18,,normal,RSSSF
+2000-0150,Fajr Sepasi,Amir Vaziri,85,,normal,RSSSF
+2000-0150,Fajr Sepasi,Reza Rezayi-Kamal,52,,normal,RSSSF
+2000-0150,Fajr Sepasi,Davud Seyd-Abbasi,77,,normal,RSSSF
+2000-0152,Zob Ahan,Davud Mahabadi,63,,normal,RSSSF
+2000-0152,Esteghlal,Ali Latifi,26,,normal,RSSSF
+2000-0152,Esteghlal,Ali Akbarpoor,56,,normal,RSSSF
+2000-0152,Esteghlal,Dariyoush Yazdani,70,,normal,RSSSF
+2000-0152,Esteghlal,Mohammad Navazi,79,,normal,RSSSF
+2000-0153,Pas Tehran,Vahid Mazaheri [pen.],15,,normal,RSSSF
+2000-0153,Pas Tehran,Leys Naseri,89,,normal,RSSSF
+2000-0153,Chooka Talesh,Saber Taghizadeh,50,,normal,RSSSF
+2000-0154,Persepolis,Behnam Seraj,31,,normal,RSSSF
+2000-0155,Sanat Naft,Mohannad-Mehadi Al-Nadavi,43,,normal,RSSSF
+2000-0156,Foolad,Yahya Golmohammadi,6,,normal,RSSSF
+2000-0156,Saipa,Mehdi Amirabadi,32,,normal,RSSSF
+2000-0158,Tractor,Abduljalil Golcheshmeh,60,,normal,RSSSF
+2000-0159,Persepolis,Behnam Seraj,12,,normal,RSSSF
+2000-0159,Persepolis,Behnam Seraj,41,,normal,RSSSF
+2000-0160,Saipa,Mohammad Momeni,42,,normal,RSSSF
+2000-0160,Bahman,Reza Jabbari,30,,normal,RSSSF
+2000-0161,Esteghlal,Ali Latifi,14,,normal,RSSSF
+2000-0161,Esteghlal,Behzad Dadashzadeh,28,,normal,RSSSF
+2000-0161,Esteghlal,Mahmood Fekri,55,,normal,RSSSF
+2000-0162,Sepahan,Majid Basirat,,,normal,RSSSF
+2000-0162,Sepahan,Mahmood Karimi,44,,normal,RSSSF
+2000-0162,Foolad,Naim Sa'davi,,,normal,RSSSF
+2000-0163,Aboomoslem,Ramin Mohtashami,30,,normal,RSSSF
+2000-0163,Aboomoslem,Ramin Mohtashami,45,,normal,RSSSF
+2000-0163,Aboomoslem,Hamid Ebrahimi,,,normal,RSSSF
+2000-0163,Sanat Naft,Mohannad-Mehdi Al-Nadavi,55,,normal,RSSSF
+2000-0164,Fajr Sepasi,Bahram Esmaili,28,,normal,RSSSF
+2000-0164,Fajr Sepasi,Ali Samereh,54,,normal,RSSSF
+2000-0164,Fajr Sepasi,Amir Vaziri,,,normal,RSSSF
+2000-0164,Zob Ahan,Soheyl Karami,60,,normal,RSSSF
+2000-0164,Zob Ahan,Reza Ostovari,,,normal,RSSSF
+2000-0165,Chooka Talesh,Saber Taghizadeh,74,,normal,RSSSF
+2000-0165,Persepolis,Mehdi Hashemi-Nasab,,,normal,RSSSF
+2000-0165,Persepolis,Esmail Helali,76,,normal,RSSSF
+2000-0168,Sepahan,Leon Stepanian,75,,normal,RSSSF
+2000-0169,Zob Ahan,Soheyl Karami,4,,normal,RSSSF
+2000-0169,Zob Ahan,Reza Ostovari,25,,normal,RSSSF
+2000-0169,Zob Ahan,Reza Ostovari,36,,normal,RSSSF
+2000-0169,Zob Ahan,Reza Ostovari,65,,normal,RSSSF
+2000-0169,Aboomoslem,Hamidreza Ebrahimi,87,,penalti,RSSSF
+2000-0170,Tractor,Assadollah Tavakkoli,74,,normal,RSSSF
+2000-0170,Tractor,Abdullah Riahi,90,,normal,RSSSF
+2000-0171,Foolad,Omid Zahedi,39,,normal,RSSSF
+2000-0171,Foolad,Amir Khalife-Asl,55,,normal,RSSSF
+2000-0171,Foolad,Kazem Jenami,80,,normal,RSSSF
+2000-0171,Foolad,Yahya Golmohammadi,87,,normal,RSSSF
+2000-0171,Chooka Talesh,Rahmat Faizi-Moghaddam,84,,penalti,RSSSF
+2000-0172,Persepolis,Behnam Seraj,46,,normal,RSSSF
+2000-0173,Saipa,Behnam Abolghasempoor,1,,normal,RSSSF
+2000-0173,Saipa,Behnam Abolghasempoor,16,,normal,RSSSF
+2000-0173,Saipa,Behnam Abolghasempoor,50,,normal,RSSSF
+2000-0173,Saipa,Farhad Koochakzadeh,3,,normal,RSSSF
+2000-0173,Saipa,Yadollah Akbari,66,,normal,RSSSF
+2000-0173,Saipa,Mohsen Rasouli,87,,normal,RSSSF
+2000-0173,IrSotter,Amir Mahmoudi,44,,normal,RSSSF
+2000-0174,Sanat Naft,Omid Sharifi-Nasab,34,,normal,RSSSF
+2000-0174,Sanat Naft,Mohannad-Mehdi Al-Nadavi,80,,normal,RSSSF
+2000-0174,Sanat Naft,Mohannad-Mehdi Al-Nadavi,85,,penalti,RSSSF
+2000-0175,Fajr Sepasi,Mahmood Khorramzi,25,,normal,RSSSF
+2000-0175,Fajr Sepasi,Ali Samereh,39,,normal,RSSSF
+2000-0175,Pas Tehran,Hosseyn Khatibi,14,,normal,RSSSF
+2000-0176,Persepolis,Ali Karimi,18,,normal,RSSSF
+2000-0176,Persepolis,Ali Karimi,77,,penalti,RSSSF
+2000-0176,Foolad,Rashid Hoveyzeh,44,,normal,RSSSF
+2000-0176,Foolad,Naim Sa'davi,48,,normal,RSSSF
+2000-0178,Chooka Talesh,Saber Taghizadeh,87,,penalti,RSSSF
+2000-0178,Bahman,Farzad Majidi,30,,normal,RSSSF
+2000-0179,Zob Ahan,Reza Sahebi,83,,penalti,RSSSF
+2000-0180,Sepahan,Amin Mousavi,3,,normal,RSSSF
+2000-0180,Sepahan,Amin Mousavi,36,,normal,RSSSF
+2000-0180,Sepahan,Amin Mousavi,48,,normal,RSSSF
+2000-0180,IrSotter,Bahram Sama'ei,50,,normal,RSSSF
+2000-0181,Sanat Naft,Mohannad-Mehdi Al-Nadavi,6,,normal,RSSSF
+2000-0181,Saipa,Mojtaba Taghavi,70,,normal,RSSSF
+2000-0182,Zob Ahan,Majid Nowroozi,81,,normal,RSSSF
+2000-0182,Zob Ahan,Rahman Rezayi,85,,normal,RSSSF
+2001-0002,Saipa,Mohammad Momeni,45,,normal,RSSSF
+2001-0002,Saipa,Behnam Abolghasempur,55,,normal,RSSSF
+2001-0002,Persepolis,Hamed Kavianpur,53,,normal,RSSSF
+2001-0002,Persepolis,Reza Jabbari,79,,normal,RSSSF
+2001-0003,Pas Tehran,H.R.Ebrahimi,38,,penalti,RSSSF
+2001-0003,Tractor,Kazem Mahmoodi,45,,normal,RSSSF
+2001-0004,Fajr Sepasi,Amir Vaziri,27,,normal,RSSSF
+2001-0004,Bargh Shiraz,Syamak Mohammadbeigi,12,,normal,RSSSF
+2001-0005,Zob Ahan,Reza Sahebi,53,,normal,RSSSF
+2001-0005,Zob Ahan,Reza Sahebi,76,,normal,RSSSF
+2001-0005,Zob Ahan,Reza Sahebi,90,,normal,RSSSF
+2001-0005,Zob Ahan,Saeed Ramezani,55,,normal,RSSSF
+2001-0005,Esteghlal Rasht,A.H.Salamibakhsh,42,,normal,RSSSF
+2001-0005,Esteghlal Rasht,A.H.Salamibakhsh,80,,normal,RSSSF
+2001-0006,Foolad,Kurosh Barmak,72,,normal,RSSSF
+2001-0006,Sepahan,Davood Dehghani,52,,normal,RSSSF
+2001-0006,Sepahan,Amin Musavi,63,,normal,RSSSF
+2001-0007,Tractor,Ahmad.f.Karimloo,75,,normal,RSSSF
+2001-0007,Esteghlal,Farhad Majidi,52,,normal,RSSSF
+2001-0007,Esteghlal,Farhad Majidi,61,,normal,RSSSF
+2001-0007,Esteghlal,Farhad Majidi,90,,normal,RSSSF
+2001-0008,Saipa,Mohammad Momeni,30,,normal,RSSSF
+2001-0008,Foolad,Adel Hardani,65,,normal,RSSSF
+2001-0009,Persepolis,Reza Jabbari,65,,normal,RSSSF
+2001-0009,Persepolis,Esmaeel Halali,79,,normal,RSSSF
+2001-0010,Bargh Shiraz,Mehdi Shiri,80,,normal,RSSSF
+2001-0010,Zob Ahan,Reza Saahebi,71,,normal,RSSSF
+2001-0012,Esteghlal Rasht,M.R.Ashoori,37,,normal,RSSSF
+2001-0013,Esteghlal,Mehdi Hashemi-Nasab,35,,normal,RSSSF
+2001-0013,Esteghlal,Mahmood Fekri,44,,normal,RSSSF
+2001-0013,Esteghlal,Farhad Majidi,48,,normal,RSSSF
+2001-0013,Esteghlal,Ahmad Momenzadeh,61,,normal,RSSSF
+2001-0013,Esteghlal,Ahmad Momenzadeh,84,,normal,RSSSF
+2001-0013,Esteghlal,Ali Samereh,75,,normal,RSSSF
+2001-0013,Esteghlal Rasht,Sa'eed Bayat,30,,normal,RSSSF
+2001-0014,Pas Tehran,Majeed Noroozi,19,,normal,RSSSF
+2001-0014,Bargh Shiraz,Mehdi Shiri,68,,normal,RSSSF
+2001-0015,Persepolis,Behrooz Rahbarifard,30,,penalti,RSSSF
+2001-0016,Zob Ahan,Reza Ostovari,21,,normal,RSSSF
+2001-0016,Sepahan,Hooshang Loveynian,31,,normal,RSSSF
+2001-0016,Sepahan,Abdullah Veysi,40,,normal,RSSSF
+2001-0017,Paykan,Ali Baghmisheh,5,,normal,RSSSF
+2001-0017,Paykan,Mohammad Salek-Jabbari,62,,normal,RSSSF
+2001-0018,Fajr Sepasi,Faraz Fatemi,68,,normal,RSSSF
+2001-0018,Fajr Sepasi,Amir Vaziri,86,,normal,RSSSF
+2001-0018,Saipa,Behnam Abolghasempoor,80,,penalti,RSSSF
+2001-0019,Paykan,Darioush Mikaeli,82,,normal,RSSSF
+2001-0019,Foolad,Yahya Golmohammadi,9,,normal,RSSSF
+2001-0019,Foolad,Rashid Hoveyzeh,27,,normal,RSSSF
+2001-0019,Foolad,Rashid Hoveyzeh,59,,normal,RSSSF
+2001-0019,Foolad,Na'im Sa'davi,34,,penalti,RSSSF
+2001-0019,Foolad,Kazem Jenami,88,,normal,RSSSF
+2001-0021,Esteghlal Rasht,Sa'eed Bayat,13,,normal,RSSSF
+2001-0021,Esteghlal Rasht,Peyman Sahebjam'ei,82,,penalti,RSSSF
+2001-0021,Tractor,Hadi Abdullahzadeh,15,,normal,RSSSF
+2001-0022,Sepahan,Leon Stepanian,49,,normal,RSSSF
+2001-0022,Pas Tehran,Rasul Khatibi,19,,normal,RSSSF
+2001-0024,Pas Tehran,Majid Noroozi,44,,normal,RSSSF
+2001-0024,Saipa,Mohammad Soltani,17,,normal,RSSSF
+2001-0024,Saipa,Hosseyn Kazemi,81,,normal,RSSSF
+2001-0025,Tractor,Assadullah Tavakkoli,71,,normal,RSSSF
+2001-0025,Tractor,Assadullah Tavakkoli,88,,normal,RSSSF
+2001-0026,Esteghlal Rasht,Amir-Hoseyn Salamibakhsh,48,,normal,RSSSF
+2001-0026,Paykan,Aliasghar Modirroosta,61,,normal,RSSSF
+2001-0026,Paykan,Majid Saleh,88,,normal,RSSSF
+2001-0028,Saipa,Farhad Khangoli,6,,normal,RSSSF
+2001-0028,Saipa,Behnam ABolghasempoor,10,,normal,RSSSF
+2001-0028,Esteghlal,Ali Samereh,61,,normal,RSSSF
+2001-0028,Esteghlal,Bahman Tahmasebi,88,,normal,RSSSF
+2001-0030,Paykan,Aliasghar Modirroosta,74,,normal,RSSSF
+2001-0030,Fajr Sepasi,Reza Rezaei-Kamal,18,,penalti,RSSSF
+2001-0030,Fajr Sepasi,Amir Vaziri,82,,normal,RSSSF
+2001-0031,Sepahan,Davud Dehghani,1,,normal,RSSSF
+2001-0031,Sepahan,Omidreza Ramezani,13,,normal,RSSSF
+2001-0031,Sepahan,Leon Stepanian,43,,normal,RSSSF
+2001-0031,Tractor,Taghi Takhtekiani,55,,normal,RSSSF
+2001-0031,Tractor,Mohammad Farshbaf,61,,normal,RSSSF
+2001-0035,Paykan,as punishment for riot round,4,,normal,RSSSF
+2001-0038,Zob Ahan,Reza Ostovari,50,,normal,RSSSF
+2001-0038,Persepolis,Payan Rafat,3,,normal,RSSSF
+2001-0038,Persepolis,Payan Rafat,59,,normal,RSSSF
+2001-0058,Foolad,Behnam Seraj,85,,normal,RSSSF
+2001-0058,Esteghlal,Ali Samereh,10,,normal,RSSSF
+2001-0058,Esteghlal,Ali Samereh,48,,normal,RSSSF
+2001-0058,Esteghlal,Ali Samereh,80,,normal,RSSSF
+2001-0059,Persepolis,Hamid Estili,45,,normal,RSSSF
+2001-0060,Esteghlal,Ali Samereh,28,,normal,RSSSF
+2001-0060,Esteghlal,Mohammad Navazi,38,,normal,RSSSF
+2001-0060,Fajr Sepasi,Faraz Fatemi,1,,normal,RSSSF
+2001-0061,Esteghlal Rasht,Shahin Bani-Ahmad,47,,normal,RSSSF
+2001-0061,Persepolis,Ali Karimi,21,,normal,RSSSF
+2001-0061,Persepolis,Behrooz Rahbarifard,30,,normal,RSSSF
+2001-0061,Persepolis,Behrooz Rahbarifard,35,,penalti,RSSSF
+2001-0061,Persepolis,Hamid Estili,83,,penalti,RSSSF
+2001-0062,Esteghlal,Sirous Dinmohammadi,38,,normal,RSSSF
+2001-0062,Esteghlal,Ahmad Momenzadeh,45,,normal,RSSSF
+2001-0063,Persepolis,Behrooz Rahbarifard,90,,penalti,RSSSF
+2001-0065,Esteghlal,Alireza Nikhbakht-Vahedi,37,,normal,RSSSF
+2001-0065,Pas Tehran,Rasul Khatibi,73,,normal,RSSSF
+2001-0066,Esteghlal,Mohammad Navazi,67,,normal,RSSSF
+2001-0066,Esteghlal,Mehdi Hashemi-Nasab,83,,normal,RSSSF
+2001-0066,Persepolis,Behrooz Rahbarifard,58,,penalti,RSSSF
+2001-0066,Persepolis,Ali Karimi,88,,normal,RSSSF
+2001-0067,Esteghlal,Ahmad Momenzadeh,48,,normal,RSSSF
+2001-0067,Esteghlal,Rafat Gholiev,49,,normal,RSSSF
+2001-0067,Esteghlal,Alireza Akbarpour,52,,normal,RSSSF
+2001-0067,Esteghlal,Mojahed Khaziravi,78,,normal,RSSSF
+2001-0068,Persepolis,Hassan Khanmohammadi,34,,normal,RSSSF
+2001-0068,Persepolis,Ali Karimi,80,,normal,RSSSF
+2001-0068,Saipa,Pejman Jamshidi,17,,normal,RSSSF
+2001-0068,Saipa,Mohammad Soltani,87,,normal,RSSSF
+2001-0069,Pas Tehran,Mohsen Bayatinia,87,,normal,RSSSF
+2001-0070,Bargh Shiraz,Mohammad Mansoori,87,,penalti,RSSSF
+2001-0070,Fajr Sepasi,Faraz Fatemi,76,,normal,RSSSF
+2001-0071,Esteghlal Rasht,Saeed Bayat,63,,normal,RSSSF
+2001-0071,Zob Ahan,Rahman Rezaei,51,,normal,RSSSF
+2001-0072,Sepahan,Majid Basirat,20,,penalti,RSSSF
+2001-0072,Sepahan,Afshin Hajipour,61,,normal,RSSSF
+2001-0073,Pas Tehran,Mohsen Bayatinia,5,,normal,RSSSF
+2001-0073,Esteghlal Rasht,Shahin Bani-Ahmad,22,,normal,RSSSF
+2001-0073,Esteghlal Rasht,Shahin Bani-Ahmad,63,,normal,RSSSF
+2001-0074,Saipa,Hossein Bakhtiarizadeh,30,,contra,RSSSF
+2001-0075,Zob Ahan,Ebrahim Taghipour,40,,normal,RSSSF
+2001-0075,Bargh Shiraz,Iman Amin,30,,normal,RSSSF
+2001-0077,Zob Ahan,Samson Petrossian,21,,normal,RSSSF
+2001-0077,Zob Ahan,Reza Sahebi,73,,normal,RSSSF
+2001-0077,Zob Ahan,Reza Sahebi,90,2,normal,RSSSF
+2001-0077,Zob Ahan,Reza Ostovari,90,,normal,RSSSF
+2001-0078,Paykan,Behrooz Parvareshkhah,44,,penalti,RSSSF
+2001-0079,Saipa,Farhad Khangoli,53,,normal,RSSSF
+2001-0079,Fajr Sepasi,Amir Vaziri,52,,normal,RSSSF
+2001-0080,Persepolis,Amirhosseyn Aslanian,7,,normal,RSSSF
+2001-0080,Persepolis,Hamed Kavianpour,20,,normal,RSSSF
+2001-0080,Foolad,Iman Mob'ali,35,,normal,RSSSF
+2001-0081,Bargh Shiraz,Siamak Mohammadbeygi,23,,normal,RSSSF
+2001-0081,Bargh Shiraz,Mohammad Mansoori,90,4,penalti,RSSSF
+2001-0081,Pas Tehran,Sebo Shahbazian,38,,penalti,RSSSF
+2001-0081,Pas Tehran,Reza Torabian,55,,normal,RSSSF
+2001-0083,Zob Ahan,Reza Sahebi,51,,normal,RSSSF
+2001-0083,Zob Ahan,Reza Sahebi,90,,normal,RSSSF
+2001-0083,Zob Ahan,Reza Ostovari,60,,normal,RSSSF
+2001-0083,Zob Ahan,Ali Mirzaei,90,2,normal,RSSSF
+2001-0083,Saipa,Farhad Khangoli,24,,normal,RSSSF
+2001-0083,Saipa,Shahin Samadian,80,,normal,RSSSF
+2001-0084,Fajr Sepasi,Faraz Fatemi,43,,penalti,RSSSF
+2001-0084,Persepolis,Payan Rafat,18,,normal,RSSSF
+2001-0085,Tractor,Kazem Mahmoodi,9,,normal,RSSSF
+2001-0086,Pas Tehran,Mohsen Bayatinia,40,,normal,RSSSF
+2001-0086,Sepahan,Mahmood Karimi,90,,normal,RSSSF
+2001-0087,Esteghlal,Alireza Nikbakht-Vahedi,18,,normal,RSSSF
+2001-0087,Esteghlal,Sattar Hamedani,28,,normal,RSSSF
+2001-0087,Esteghlal,Bahman Tahmasebi,80,,normal,RSSSF
+2001-0087,Esteghlal,Bahman Tahmasebi,90,,normal,RSSSF
+2001-0087,Bargh Shiraz,Mehdi Shiri,1,,normal,RSSSF
+2001-0087,Bargh Shiraz,Mohammad Motavvari,25,,normal,RSSSF
+2001-0088,Foolad,Mohammad Khorramgah,72,,contra,RSSSF
+2001-0089,Persepolis,Afshin Peyrovani,35,,normal,RSSSF
+2001-0089,Persepolis,Ali Ansarian,90,,penalti,RSSSF
+2001-0090,Saipa,Farhad Khangoli,79,,normal,RSSSF
+2001-0090,Pas Tehran,Javad Nekoonam,55,,normal,RSSSF
+2001-0090,Pas Tehran,Ali Latifi,67,,normal,RSSSF
+2001-0092,Paykan,Ali-Asghar Modir-Roosta,78,,normal,RSSSF
+2001-0093,Esteghlal,Sattar Hamedani,29,,normal,RSSSF
+2001-0093,Esteghlal,Sattar Hamedani,41,,normal,RSSSF
+2001-0094,Esteghlal,Farzad Majidi,19,,normal,RSSSF
+2001-0094,Esteghlal,Ali Samereh,85,,normal,RSSSF
+2001-0095,Esteghlal Rasht,Ali Shokrekhoda,58,,normal,RSSSF
+2001-0095,Esteghlal Rasht,Amir-Hosseyn Salamibakhsh,90,,penalti,RSSSF
+2001-0095,Bargh Shiraz,Mohammad Mansoori,9,,penalti,RSSSF
+2001-0096,Fajr Sepasi,Faraz Fatemi,2,,normal,RSSSF
+2001-0096,Fajr Sepasi,Reza Rezaei-Kamal,90,,penalti,RSSSF
+2001-0096,Paykan,Ali-Asghar Modir-Roosta,39,,penalti,RSSSF
+2001-0097,Tractor,Hosseyn Khatibi,75,,normal,RSSSF
+2001-0097,Tractor,Hosseyn Khatibi,86,,normal,RSSSF
+2001-0100,Esteghlal,Ali Samereh,5,,normal,RSSSF
+2001-0100,Esteghlal,Ali Samereh,90,,normal,RSSSF
+2001-0100,Esteghlal,Farzad Majidi,45,,normal,RSSSF
+2001-0100,Esteghlal,Mojahed Khaziravi,50,,normal,RSSSF
+2001-0100,Esteghlal,Ahmad Momenzadeh,78,,normal,RSSSF
+2001-0100,Tractor,Aranik Marcussian,80,,normal,RSSSF
+2001-0101,Paykan,Mohamad Salek-Jabbari,73,,normal,RSSSF
+2001-0101,Persepolis,Reza Jabbari,10,,normal,RSSSF
+2001-0101,Persepolis,Edmond Bezik,20,,normal,RSSSF
+2001-0101,Persepolis,Mohammad Barzegar,23,,normal,RSSSF
+2001-0103,Foolad,Behnam Seraj,89,,normal,RSSSF
+2001-0103,Pas Tehran,Rasul Khatibi,71,,normal,RSSSF
+2001-0105,Paykan,Saeed Lotfi,28,,normal,RSSSF
+2001-0106,Saipa,Farhad Khangoli,82,,normal,RSSSF
+2001-0106,Saipa,Behnam Abolghasempour,90,4,normal,RSSSF
+2001-0106,Tractor,Assadullah Tavakkoli,20,,normal,RSSSF
+2001-0107,Pas Tehran,Rasul Khatibi,13,,normal,RSSSF
+2001-0107,Pas Tehran,Ali Latifi,41,,normal,RSSSF
+2001-0107,Pas Tehran,Ali Latifi,55,,normal,RSSSF
+2001-0107,Pas Tehran,Amir-Hosseyn Yoosefi,53,,normal,RSSSF
+2001-0107,Fajr Sepasi,Amir Vaziri,88,,normal,RSSSF
+2001-0108,Esteghlal,Alireza Akbarpour,74,,normal,RSSSF
+2001-0109,Saipa,Javad Kazemian,63,,normal,RSSSF
+2001-0109,Saipa,Behnam Abolghasempour,76,,normal,RSSSF
+2001-0110,Zob Ahan,Rahman Rezaei,59,,normal,RSSSF
+2001-0111,Bargh Shiraz,Mohammad Motavvari,10,,penalti,RSSSF
+2001-0112,Persepolis,Ali Karimi,5,,normal,RSSSF
+2001-0112,Persepolis,Payan Rafat,46,,normal,RSSSF
+2001-0112,Persepolis,Ebrahim Assadi,79,,normal,RSSSF
+2001-0114,Saipa,Behnam Abolghasempour,81,,normal,RSSSF
+2001-0114,Saipa,Javad Kazemian,83,,normal,RSSSF
+2001-0114,Bargh Shiraz,Mehdi Shiri,54,,penalti,RSSSF
+2001-0116,Foolad,Kazem Jenami,75,,normal,RSSSF
+2001-0116,Foolad,Yahya Golmohammadi,87,,normal,RSSSF
+2001-0116,Tractor,Saman Musavi,83,,contra,RSSSF
+2001-0117,Esteghlal Rasht,Shahram Parnianfar,28,,normal,RSSSF
+2001-0118,Persepolis,Leys Nobari-Naseri,6,,normal,RSSSF
+2001-0118,Persepolis,Behrooz Rahbarifard,32,,normal,RSSSF
+2001-0118,Persepolis,Behrooz Rahbarifard,43,,penalti,RSSSF
+2001-0118,Persepolis,Amir Aslanian,78,,normal,RSSSF
+2001-0118,Esteghlal Rasht,Shahin Bani-Ahmad,85,,normal,RSSSF
+2001-0119,Esteghlal,Alireza Nikbakht-Vahedi,44,,normal,RSSSF
+2001-0119,Esteghlal,Hossein Bakhtiarizadeh,65,,contra,RSSSF
+2001-0119,Foolad,Behnam Seraj,6,,normal,RSSSF
+2001-0120,Fajr Sepasi,Faraz Fatemi,25,,penalti,RSSSF
+2001-0120,Fajr Sepasi,Mahmood Khoramzi,68,,normal,RSSSF
+2001-0120,Esteghlal,Ali Samereh,31,,normal,RSSSF
+2001-0120,Esteghlal,Rafat Gholiev,66,,normal,RSSSF
+2001-0120,Esteghlal,Rafat Gholiev,78,,normal,RSSSF
+2001-0121,Pas Tehran,Mohsen Bayatinia,66,,normal,RSSSF
+2001-0121,Paykan,Kuroush Barmak,80,,normal,RSSSF
+2001-0121,Paykan,Kuroush Barmak,87,,normal,RSSSF
+2001-0122,Persepolis,Ali Karimi,67,,normal,RSSSF
+2001-0122,Persepolis,Leys Nobari-Naseri,90,1,normal,RSSSF
+2001-0123,Sepahan,Majid Basirat,90,,normal,RSSSF
+2001-0123,Saipa,Ramin Mohtashami,50,,normal,RSSSF
+2001-0124,Tractor,Hosseyn Khatibi,4,,normal,RSSSF
+2001-0124,Tractor,Assadullah Tavakkoli,39,,normal,RSSSF
+2001-0124,Tractor,Alireza Pejman,73,,normal,RSSSF
+2001-0124,Fajr Sepasi,Amir Vaziri,34,,normal,RSSSF
+2001-0124,Fajr Sepasi,Mehdi Rajabzadeh,80,,normal,RSSSF
+2001-0125,Foolad,Behnam Seraj,36,,normal,RSSSF
+2001-0126,Esteghlal,Mahmood Fekri,60,,normal,RSSSF
+2001-0126,Esteghlal,Ali Musavi,77,,normal,RSSSF
+2001-0126,Zob Ahan,Reza Sahebi,61,,penalti,RSSSF
+2001-0127,Sepahan,Seyyed-Amin Musavi,67,,normal,RSSSF
+2001-0127,Sepahan,Seyyed-Amin Musavi,86,,normal,RSSSF
+2001-0128,Pas Tehran,Amir-Hosseyn Yusefi,14,,normal,RSSSF
+2001-0128,Pas Tehran,Rasul Khatibi,65,,normal,RSSSF
+2001-0128,Esteghlal,Mahmood Fekri,43,,normal,RSSSF
+2001-0129,Fajr Sepasi,Amir Vaziri,6,,normal,RSSSF
+2001-0130,Zob Ahan,Samson Petrossian,85,,normal,RSSSF
+2001-0130,Zob Ahan,Reza Sahebi,90,,normal,RSSSF
+2001-0132,Foolad,Iman Mobali,84,,normal,RSSSF
+2002-0002,Paykan,Aliasghar Modirroosta,20,,penalti,RSSSF
+2002-0002,Paykan,Aliasghar Modirroosta,47,,normal,RSSSF
+2002-0002,Paykan,Saeed Lotfi,44,,normal,RSSSF
+2002-0002,Paykan,Mohammadreza Tahmasebi,60,,normal,RSSSF
+2002-0004,Malavan,Hassan Ashjari,6,,normal,RSSSF
+2002-0004,Zob Ahan,Amir Vaziri,7,,normal,RSSSF
+2002-0004,Zob Ahan,Saeed Ramezani,73,,normal,RSSSF
+2002-0004,Zob Ahan,Siamak Mohammadbeygi,90,4,normal,RSSSF
+2002-0005,Aboomoslem,Reza Enayati,18,,normal,RSSSF
+2002-0005,Aboomoslem,Reza Enayati,47,,normal,RSSSF
+2002-0005,Aboomoslem,Darioush Mikaeli,62,,normal,RSSSF
+2002-0007,Bargh Shiraz,Mohmmad Mansoori,62,,penalti,RSSSF
+2002-0007,Esteghlal,Ali Mousavi,78,,normal,RSSSF
+2002-0008,Fajr Sepasi,Amir Khalifeh-Asl,47,,normal,RSSSF
+2002-0008,Fajr Sepasi,Bahman Tahmasebi,90,,normal,RSSSF
+2002-0009,Paykan,Reza Ostovari,53,,normal,RSSSF
+2002-0010,Esteghlal Rasht,Atila Hejazi,45,,penalti,RSSSF
+2002-0010,Malavan,Bijan Hosseyni,35,,penalti,RSSSF
+2002-0010,Malavan,Seyyed-Mehdi Hosseyni,72,,normal,RSSSF
+2002-0012,Foolad,Davud Dehghani,48,,normal,RSSSF
+2002-0012,Sepahan,Mahmood Karimi,64,,normal,RSSSF
+2002-0013,Pas Tehran,Abbas Aghaei,24,,normal,RSSSF
+2002-0013,Pas Tehran,Khodadad Azizi,72,,normal,RSSSF
+2002-0013,Pas Tehran,Rasul Khatibi,78,,normal,RSSSF
+2002-0013,Esteghlal,Ali Mousavi,25,,normal,RSSSF
+2002-0014,Persepolis,Reza Jabbari,85,,normal,RSSSF
+2002-0015,Paykan,Reza Ostovari,35,,normal,RSSSF
+2002-0015,Paykan,Reza Ostovari,73,,normal,RSSSF
+2002-0015,Fajr Sepasi,Bahman Tahmasebi,15,,normal,RSSSF
+2002-0016,Pas Tehran,Hamidreza Hedayati,90,,normal,RSSSF
+2002-0016,Zob Ahan,Reza Sahebi,83,,normal,RSSSF
+2002-0017,Aboomoslem,Hamid Rajabi,65,,normal,RSSSF
+2002-0017,Aboomoslem,Ramezan Shokri,89,,penalti,RSSSF
+2002-0018,Bargh Shiraz,Alireza Abbasfard,70,,normal,RSSSF
+2002-0018,Bargh Shiraz,Mohammad Mansoori,73,,normal,RSSSF
+2002-0019,Malavan,Bijan Hosseyni,5,,normal,RSSSF
+2002-0019,Saipa,Mohammad Mo'meni,83,,normal,RSSSF
+2002-0021,Esteghlal,Mohammad Navazi,55,,penalti,RSSSF
+2002-0021,Esteghlal,Sirous Dinmohammadi,68,,normal,RSSSF
+2002-0021,Esteghlal,Yadollah Akbari,85,,normal,RSSSF
+2002-0021,Esteghlal,Farzad Majidi,86,,normal,RSSSF
+2002-0023,Foolad,Behnam Seraj,62,,normal,RSSSF
+2002-0024,Saipa,Mehdi Amirabadi,48,,normal,RSSSF
+2002-0024,Saipa,Hosseyn Kazemi,86,,normal,RSSSF
+2002-0024,Bargh Shiraz,Mohammad Mansouri,8,,normal,RSSSF
+2002-0024,Bargh Shiraz,Alireza Abbasfard,20,,normal,RSSSF
+2002-0024,Bargh Shiraz,Alireza Abbasfard,55,,normal,RSSSF
+2002-0025,Malavan,Pejman Nouri,20,,normal,RSSSF
+2002-0026,Esteghlal Rasht,Atila Hejazi,23,,penalti,RSSSF
+2002-0026,Pas Tehran,Rasul Khatibi,3,,normal,RSSSF
+2002-0027,Persepolis,Sohrab Entezari,35,,normal,RSSSF
+2002-0027,Persepolis,Sohrab Entezari,65,,normal,RSSSF
+2002-0027,Persepolis,Leys Nobari-Naseri,79,,normal,RSSSF
+2002-0027,Aboomoslem,Davud Rostami,54,,normal,RSSSF
+2002-0027,Aboomoslem,Hosseyn Razaghirad,90,3,normal,RSSSF
+2002-0028,Zob Ahan,Aref Mohammadvand,10,,normal,RSSSF
+2002-0028,Zob Ahan,Mahmood Fekri,68,,contra,RSSSF
+2002-0028,Esteghlal,Sirous Dinmohammadi,63,,normal,RSSSF
+2002-0029,Zob Ahan,Akbar Shokati,26,,normal,RSSSF
+2002-0029,Zob Ahan,Reza Sahebi,75,,normal,RSSSF
+2002-0030,Foolad,Ali Badavi,89,,normal,RSSSF
+2002-0031,Fajr Sepasi,Bahman Tahmasebi,46,,normal,RSSSF
+2002-0032,Sepahan,Majid Basirat,34,,penalti,RSSSF
+2002-0033,Pas Tehran,Khodadad Azizi,16,,normal,RSSSF
+2002-0033,Pas Tehran,Javad Nekoonam,54,,normal,RSSSF
+2002-0033,Pas Tehran,Abbas Aghaei,70,,normal,RSSSF
+2002-0033,Pas Tehran,Abbas Aghaei,77,,normal,RSSSF
+2002-0033,Saipa,Javad Kazemian,20,,normal,RSSSF
+2002-0033,Saipa,Mohammad Mo'meni,75,,normal,RSSSF
+2002-0033,Saipa,Mohammad Mo'meni,85,,normal,RSSSF
+2002-0034,Esteghlal,Farzad Majidi,9,,normal,RSSSF
+2002-0034,Esteghlal,Reza Nadernejad,30,,contra,RSSSF
+2002-0034,Esteghlal,Davud Seyyedabbasi,51,,normal,RSSSF
+2002-0034,Esteghlal Rasht,Atila Hejazi,62,,penalti,RSSSF
+2002-0034,Esteghlal Rasht,Rahmat Feyzimoghaddam,65,,normal,RSSSF
+2002-0035,Paykan,Aliasghar Modirroosta,32,,normal,RSSSF
+2002-0035,Persepolis,Behnam Abolghasempour,36,,normal,RSSSF
+2002-0035,Persepolis,Amirhosseyn Aslanian,82,,normal,RSSSF
+2002-0036,Esteghlal,Farzad Majidi,16,,normal,RSSSF
+2002-0037,Aboomoslem,Hamidreza Enayati,10,,normal,RSSSF
+2002-0037,Aboomoslem,Ali Noori,15,,normal,RSSSF
+2002-0037,Tractor,Ali Azari,44,,normal,RSSSF
+2002-0038,Foolad,Omid Sharifi-Nasab,10,,normal,RSSSF
+2002-0038,Foolad,Behnam Seraj,39,,normal,RSSSF
+2002-0038,Foolad,Yahya Golmohammadi,44,,normal,RSSSF
+2002-0038,Bargh Shiraz,Mohammad Mansoori,54,,normal,RSSSF
+2002-0038,Bargh Shiraz,Mohammad Mansoori,79,,normal,RSSSF
+2002-0039,Fajr Sepasi,Mehdi Rajabzadeh,60,,normal,RSSSF
+2002-0040,Persepolis,Sohrab Entezari,23,,normal,RSSSF
+2002-0040,Persepolis,Sohrab Entezari,60,,normal,RSSSF
+2002-0040,Malavan,Mohammad Gholami,90,,normal,RSSSF
+2002-0041,Sepahan,Mahmood Karimi,24,,normal,RSSSF
+2002-0042,Esteghlal Rasht,Rahmat Feyzimoghaddam,57,,normal,RSSSF
+2002-0042,Zob Ahan,Mostafa Salehinejad,62,,normal,RSSSF
+2002-0044,Pas Tehran,Amirhosseyn Yousefi,38,,normal,RSSSF
+2002-0044,Pas Tehran,Bahram Esmaili,78,,normal,RSSSF
+2002-0044,Pas Tehran,Mojtaba Bayatinia,90,6,normal,RSSSF
+2002-0044,Foolad,Yahya Golmohammadi,6,,normal,RSSSF
+2002-0044,Foolad,Yahya Golmohammadi,43,,normal,RSSSF
+2002-0044,Foolad,Behnam Seraj,50,,normal,RSSSF
+2002-0049,Esteghlal,Faraz Fatemi,84,,normal,RSSSF
+2002-0049,Fajr Sepasi,Mehdi Rajabzadeh,63,,normal,RSSSF
+2002-0050,Saipa,Javad Kazemian,23,,normal,RSSSF
+2002-0050,Saipa,Javad Kazemian,70,,normal,RSSSF
+2002-0052,Persepolis,Esmail Halali,2,,normal,RSSSF
+2002-0052,Pas Tehran,Rasul Khatibi,7,,normal,RSSSF
+2002-0052,Pas Tehran,Rasul Khatibi,33,,normal,RSSSF
+2002-0052,Pas Tehran,Javaad Nekoonam,27,,normal,RSSSF
+2002-0053,Sepahan,Leon Stepanian,49,,normal,RSSSF
+2002-0053,Sepahan,Edmond Bezik,51,,normal,RSSSF
+2002-0053,Sepahan,Ardalan Sartipi,85,,normal,RSSSF
+2002-0054,Zob Ahan,Amir Vaziri,54,,normal,RSSSF
+2002-0054,Zob Ahan,Reza Sahebi,90,,penalti,RSSSF
+2002-0055,Aboomoslem,Hamidreza Enayati,45,,normal,RSSSF
+2002-0057,Zob Ahan,Samson Petrossian,6,,penalti,RSSSF
+2002-0057,Foolad,Aliakbar Mehdipour,77,,normal,RSSSF
+2002-0058,Bargh Shiraz,Mehdi Shiri,66,,normal,RSSSF
+2002-0058,Bargh Shiraz,Mehr Avanesian,89,,normal,RSSSF
+2002-0058,Aboomoslem,Hamidreza Enayati,25,,normal,RSSSF
+2002-0058,Aboomoslem,Hosseyn Badamaki,75,,normal,RSSSF
+2002-0060,Paykan,Aliasghar Modirroosta,80,,normal,RSSSF
+2002-0062,Esteghlal,Mohammad Navazi,38,,penalti,RSSSF
+2002-0062,Persepolis,Reza Jabbari,25,,normal,RSSSF
+2002-0063,Foolad,Aliakbar Mehdipour,15,,normal,RSSSF
+2002-0063,Esteghlal,Mohammad Navazi,32,,penalti,RSSSF
+2002-0063,Esteghlal,Alireza Akbarpour,64,,normal,RSSSF
+2002-0064,Paykan,Aliasghar Modirroosta,43,,normal,RSSSF
+2002-0064,Paykan,Reza Ostovari,75,,normal,RSSSF
+2002-0064,Paykan,Ali Ghafoorihayeasl,84,,normal,RSSSF
+2002-0065,Persepolis,Hamed Kavianpour,3,,normal,RSSSF
+2002-0065,Persepolis,Ebrahim Taghipour,41,,contra,RSSSF
+2002-0065,Persepolis,Leys Nobari-Naseri,88,,normal,RSSSF
+2002-0066,Aboomoslem,Mostafa Senobari,22,,penalti,RSSSF
+2002-0066,Pas Tehran,Khodadad Azizi,80,,normal,RSSSF
+2002-0067,Malavan,Bijan Hosseyni,1,,normal,RSSSF
+2002-0067,Malavan,Reza Safarkhah,73,,normal,RSSSF
+2002-0067,Malavan,Mohammad Gholami,86,,normal,RSSSF
+2002-0068,Fajr Sepasi,Reza Rezaei-Kamal,25,,penalti,RSSSF
+2002-0068,Saipa,Hosseyn Kazemi,67,,normal,RSSSF
+2002-0069,Foolad,Ali Badavi,32,,normal,RSSSF
+2002-0069,Foolad,Behnam Seraj,44,,normal,RSSSF
+2002-0069,Esteghlal Rasht,Shahin Bani-Ahmad,88,,normal,RSSSF
+2002-0070,Esteghlal,Faraz Fatemi,34,,normal,RSSSF
+2002-0071,Esteghlal Rasht,Rahmat Feyzimoghaddam,34,,normal,RSSSF
+2002-0071,Persepolis,Behrooz Rahbarifard,17,,normal,RSSSF
+2002-0071,Persepolis,Reza Jabbari,23,,normal,RSSSF
+2002-0071,Persepolis,Reza Jabbari,32,,normal,RSSSF
+2002-0072,Pas Tehran,Mohammad Nosrati,15,,normal,RSSSF
+2002-0072,Pas Tehran,Khodadad Azizi,42,,normal,RSSSF
+2002-0072,Pas Tehran,Mohsen Garoosi,80,,penalti,RSSSF
+2002-0072,Pas Tehran,Mostafa Haghipour,89,,normal,RSSSF
+2002-0072,Paykan,Mohammadreza Tahmasebi,50,,normal,RSSSF
+2002-0073,Saipa,Javad Kazemian,10,,normal,RSSSF
+2002-0075,Sepahan,Edmond Bezik,38,,normal,RSSSF
+2002-0075,Sepahan,Leon Stepanian,45,,normal,RSSSF
+2002-0076,Bargh Shiraz,Mehr Avanesian,40,,normal,RSSSF
+2002-0076,Bargh Shiraz,Mohammad Motavvari,80,,normal,RSSSF
+2002-0077,Esteghlal,Sohrab Bakhtiarizadeh,44,,normal,RSSSF
+2002-0077,Esteghlal,Rafat Gholiev,59,,normal,RSSSF
+2002-0077,Aboomoslem,Hamidreza Enayati,52,,normal,RSSSF
+2002-0078,Sepahan,Edmond Bezik,90,3,normal,RSSSF
+2002-0080,Foolad,Jalal Kamelifard,90,,normal,RSSSF
+2002-0081,Bargh Shiraz,Arshak Amirian,86,,normal,RSSSF
+2002-0082,Persepolis,Ali Ansarian,75,,penalti,RSSSF
+2002-0082,Saipa,Mohammad Momeni,70,,normal,RSSSF
+2002-0083,Zob Ahan,Hamid Azizzadeh,87,,normal,RSSSF
+2002-0084,Paykan,Mohammad-Hassan Ostovari,23,,normal,RSSSF
+2002-0084,Esteghlal,Sirous Dinmohammadi,8,,normal,RSSSF
+2002-0084,Esteghlal,Faraz Fatemi,15,,normal,RSSSF
+2002-0084,Esteghlal,Mojahed Khaziravi,54,,normal,RSSSF
+2002-0085,Fajr Sepasi,Bahman Tahmasebi,2,,normal,RSSSF
+2002-0086,Saipa,Mehdi Amirabadi,26,,normal,RSSSF
+2002-0086,Saipa,Mehdi Amirabadi,40,,normal,RSSSF
+2002-0086,Sepahan,Edmond Bezik,62,,penalti,RSSSF
+2002-0087,Pas Tehran,Mohsen Garoosi,85,,normal,RSSSF
+2002-0087,Bargh Shiraz,Alireza Abbasfard,5,,normal,RSSSF
+2002-0088,Esteghlal Rasht,Seyeyd-Reza Chavoshi,25,,normal,RSSSF
+2002-0088,Esteghlal Rasht,Shahin Bani-Ahmad,65,,normal,RSSSF
+2002-0089,Paykan,Aliasghar Modirroosta,50,,normal,RSSSF
+2002-0090,Esteghlal,Alireza Nikbakht-Vahedi,40,,normal,RSSSF
+2002-0090,Esteghlal,Ahmad Momenzadeh,72,,normal,RSSSF
+2002-0090,Esteghlal,Ahmad Momenzadeh,80,,normal,RSSSF
+2002-0090,Esteghlal,Faraz Fatemi,88,,normal,RSSSF
+2002-0091,Foolad,Davud Dehghani,28,,normal,RSSSF
+2002-0091,Foolad,Omid Sharifi-Nasab,52,,normal,RSSSF
+2002-0091,Foolad,Yahya Golmohammadi,82,,penalti,RSSSF
+2002-0092,Esteghlal Rasht,Shahin Bani-Ahmad,31,,normal,RSSSF
+2002-0093,Tractor,Kazem Mahmoodi,15,,normal,RSSSF
+2002-0093,Pas Tehran,Bahram Esmaili,76,,normal,RSSSF
+2002-0094,Esteghlal,Sirous Dinmohammadi,9,,normal,RSSSF
+2002-0095,Aboomoslem,Hamidreza Enayati,56,,normal,RSSSF
+2002-0096,Foolad,Ehsan Shirmardi,75,,normal,RSSSF
+2002-0096,Persepolis,Sohrab Entezari,47,,normal,RSSSF
+2002-0096,Persepolis,Sohrab Entezari,90,,normal,RSSSF
+2002-0097,Zob Ahan,Mojtaba Nazeri,2,,normal,RSSSF
+2002-0097,Zob Ahan,Hamid Azizzadeh,54,,normal,RSSSF
+2002-0097,Zob Ahan,Amir Vaziri,70,,normal,RSSSF
+2002-0097,Zob Ahan,Ebrahim Taghipour,82,,normal,RSSSF
+2002-0097,Malavan,Bijan Hosseyni,8,,normal,RSSSF
+2002-0098,Sepahan,Afshin Hajipour,25,,normal,RSSSF
+2002-0099,Esteghlal,Sirous Dinmohammadi,64,,normal,RSSSF
+2002-0099,Pas Tehran,Mohsen Bayatinia,22,,normal,RSSSF
+2002-0099,Pas Tehran,Rasul Khatibi,52,,normal,RSSSF
+2002-0100,Paykan,Reza Ostovari,90,,normal,RSSSF
+2002-0101,Malavan,Pejman Nouri,48,,normal,RSSSF
+2002-0101,Esteghlal Rasht,Rahmat Feyzimoghaddam,14,,normal,RSSSF
+2002-0102,Aboomoslem,Iman Razaghirad,38,,normal,RSSSF
+2002-0103,Bargh Shiraz,Ghassem Gholamzadeh,35,,normal,RSSSF
+2002-0103,Zob Ahan,Jalal Omidian,70,,normal,RSSSF
+2002-0103,Zob Ahan,Amir Vaziri,82,,normal,RSSSF
+2002-0103,Zob Ahan,Mostafa Salehinejad,88,,normal,RSSSF
+2002-0104,Sepahan,Afshin Hajipour,4,,normal,RSSSF
+2002-0104,Sepahan,Mahmood Karimi,24,,normal,RSSSF
+2002-0104,Foolad,Behnam Seraj,42,,normal,RSSSF
+2002-0104,Foolad,Behnam Seraj,82,,normal,RSSSF
+2002-0105,Persepolis,Esmail Halali,10,,normal,RSSSF
+2002-0105,Persepolis,Sohrab Entezari,87,,normal,RSSSF
+2002-0105,Tractor,Farhad Aliari,70,,normal,RSSSF
+2002-0107,Paykan,Aliasghar Modirroosta,1,,normal,RSSSF
+2002-0107,Paykan,Mohammad-Hassan Ostovari,81,,normal,RSSSF
+2002-0108,Esteghlal Rasht,Ali Chini,70,,normal,RSSSF
+2002-0108,Bargh Shiraz,Mehdi Shiri,14,,normal,RSSSF
+2002-0108,Bargh Shiraz,Abdollah Ghosi,40,,normal,RSSSF
+2002-0109,Foolad,Ali Badavi,3,,normal,RSSSF
+2002-0110,Esteghlal,Faraz Fatemi,84,,normal,RSSSF
+2002-0111,Persepolis,Behrooz Rahbarifard,23,,penalti,RSSSF
+2002-0111,Persepolis,Amirhosseyn Aslanian,86,,normal,RSSSF
+2002-0111,Persepolis,Behnam Abolghasempour,90,3,normal,RSSSF
+2002-0111,Sepahan,Leon Stepanian,46,,normal,RSSSF
+2002-0111,Sepahan,Afshin Hajipour,64,,normal,RSSSF
+2002-0112,Saipa,Farhad Khangoli,5,,normal,RSSSF
+2002-0112,Malavan,Pejman Nouri,66,,normal,RSSSF
+2002-0113,Esteghlal,Ahmad Momenzadeh,51,,normal,RSSSF
+2002-0113,Esteghlal,Mohammad Navazi,87,,penalti,RSSSF
+2002-0113,Zob Ahan,Aref Mohammadvand,25,,normal,RSSSF
+2002-0113,Zob Ahan,Samson Petrossian,61,,penalti,RSSSF
+2002-0114,Malavan,Pejman Nouri,48,,normal,RSSSF
+2002-0115,Tractor,Mohammad Farshbaf,30,,normal,RSSSF
+2002-0116,Bargh Shiraz,Mohammad Mansoori,3,,normal,RSSSF
+2002-0116,Bargh Shiraz,Mohammad Motavvari,86,,penalti,RSSSF
+2002-0116,Saipa,Javad Kazemian,65,,penalti,RSSSF
+2002-0117,Pas Tehran,Rasul Khatibi,70,,normal,RSSSF
+2002-0117,Pas Tehran,Javad Nekoonam,82,,normal,RSSSF
+2002-0118,Paykan,Mehdi Salehpour,83,,normal,RSSSF
+2002-0118,Foolad,Behnam Seraj,3,,normal,RSSSF
+2002-0118,Foolad,Iman Mob'ali,36,,normal,RSSSF
+2002-0119,Aboomoslem,Ahmad Feyz-Karamlou,14,,normal,RSSSF
+2002-0119,Persepolis,Afshin Peyrovani,46,,normal,RSSSF
+2002-0120,Aboomoslem,Mahmood Mosallaa,36,,penalti,RSSSF
+2002-0120,Aboomoslem,Hamidreza Enayati,55,,normal,RSSSF
+2002-0120,Aboomoslem,Davud Rostami,58,,penalti,RSSSF
+2002-0120,Aboomoslem,Hamid Rajabi,30,,normal,RSSSF
+2002-0120,Sepahan,Majid Basirat,16,,normal,RSSSF
+2002-0120,Sepahan,Edmond Bezik,49,,normal,RSSSF
+2002-0120,Sepahan,Edmond Bezik,90,2,normal,RSSSF
+2002-0122,Foolad,Yahya Golmohammadi,20,,penalti,RSSSF
+2002-0123,Zob Ahan,Reza Sahebi,45,,normal,RSSSF
+2002-0124,Esteghlal,Ali Mousavi,72,,normal,RSSSF
+2002-0125,Persepolis,Behrooz Rahbarifard,65,,normal,RSSSF
+2002-0126,Pas Tehran,Rasul Khatibi,69,,penalti,RSSSF
+2002-0127,Pas Tehran,Farhad Rabi'ekhah,21,,normal,RSSSF
+2002-0127,Fajr Sepasi,Reza Rezaei-Kamal,10,,normal,RSSSF
+2002-0127,Fajr Sepasi,Babak Zolrahmi,60,,normal,RSSSF
+2002-0128,Bargh Shiraz,Mohammad Motavvari,30,,penalti,RSSSF
+2002-0128,Foolad,Davud Dehghani,47,,normal,RSSSF
+2002-0129,Tractor,Ali Azari,30,,normal,RSSSF
+2002-0129,Tractor,Reza Haddadi,66,,normal,RSSSF
+2002-0129,Tractor,Abolfazl Hajizadeh,84,,normal,RSSSF
+2002-0129,Tractor,Fereydoon Fazli,90,3,normal,RSSSF
+2002-0129,Aboomoslem,Hamid Rajabi,5,,normal,RSSSF
+2002-0130,Zob Ahan,Saeed Ramezani,32,,normal,RSSSF
+2002-0131,Malavan,Pejman Nouri,71,,normal,RSSSF
+2002-0131,Persepolis,Hassan Khanmohammadi,30,,normal,RSSSF
+2002-0132,Esteghlal,Alireza Nikbakht-Vahedi,55,,normal,RSSSF
+2002-0132,Esteghlal,Sirous Dinmohammadi,68,,normal,RSSSF
+2002-0132,Saipa,Javad Kazemian,23,,penalti,RSSSF
+2002-0132,Saipa,Mohsen Khalili,8,,normal,RSSSF
+2002-0134,Aboomoslem,Iman Razaghirad,45,,normal,RSSSF
+2002-0134,Aboomoslem,Ramiz Mohamadov,58,,contra,RSSSF
+2002-0134,Aboomoslem,Hamidreza Enayati,75,,normal,RSSSF
+2002-0134,Paykan,Nasser Shirdel,82,,normal,RSSSF
+2002-0135,Malavan,Reza Safarkhah,73,,normal,RSSSF
+2002-0136,Foolad,Behnam Seraj,78,,normal,RSSSF
+2002-0136,Pas Tehran,Abbas Aghaei,25,,normal,RSSSF
+2002-0136,Pas Tehran,Bahram Esmaili,32,,normal,RSSSF
+2002-0137,Esteghlal Rasht,Reza Hassanzadeh,28,,normal,RSSSF
+2002-0137,Esteghlal Rasht,Rahmat Feyzimoghaddam,90,2,normal,RSSSF
+2002-0139,Bargh Shiraz,Ehtesham Sasani,46,,normal,RSSSF
+2002-0140,Saipa,Mehdi Amirabadi,12,,normal,RSSSF
+2002-0140,Saipa,Mehdi Amirabadi,45,,normal,RSSSF
+2002-0140,Zob Ahan,Reza Sahebi,49,,normal,RSSSF
+2002-0143,Malavan,Seyyed-Mehdi Hosseyni,84,,normal,RSSSF
+2002-0143,Aboomoslem,Reza Hassanzadeh,80,,normal,RSSSF
+2002-0144,Zob Ahan,Mostafa Salehinejad,12,,normal,RSSSF
+2002-0144,Zob Ahan,Reza Sahebi,57,,normal,RSSSF
+2002-0146,Tractor,Ali Azari,12,,penalti,RSSSF
+2002-0146,Paykan,Mohammadreza Tahmasebi,13,,normal,RSSSF
+2002-0146,Paykan,Aliasghar Modirroosta,80,,normal,RSSSF
+2002-0148,Paykan,Aliasghar Modirroosta,35,,penalti,RSSSF
+2002-0148,Paykan,Mohammad-Hassan Ostovari,60,,normal,RSSSF
+2002-0148,Paykan,Nasser Shirdel,76,,normal,RSSSF
+2002-0149,Saipa,Hosseyn Kazemi,45,,normal,RSSSF
+2002-0149,Saipa,Hosseyn Kazemi,65,,normal,RSSSF
+2002-0150,Sepahan,Mahmood Karimi,8,,normal,RSSSF
+2002-0150,Pas Tehran,Rasul Khatibi,15,,normal,RSSSF
+2002-0150,Pas Tehran,Khodadad Azizi,20,,normal,RSSSF
+2002-0150,Pas Tehran,Abbas Aghaei,73,,normal,RSSSF
+2002-0151,Fajr Sepasi,Babak Zolrahmi,68,,normal,RSSSF
+2002-0151,Fajr Sepasi,Vahid Rezaei,71,,normal,RSSSF
+2002-0151,Fajr Sepasi,Mahmood Khorramzi,76,,normal,RSSSF
+2002-0153,Aboomoslem,Iman Razaghirad,55,,normal,RSSSF
+2002-0155,Pas Tehran,Khodadad Azizi,40,,normal,RSSSF
+2002-0155,Aboomoslem,Reza Hassanzadeh,54,,normal,RSSSF
+2002-0156,Esteghlal,Mohammad Navazi,10,,penalti,RSSSF
+2002-0156,Esteghlal,Javad Mohagheghian,46,,contra,RSSSF
+2002-0156,Esteghlal,Sirous Dinmohammadi,86,,normal,RSSSF
+2002-0157,Saipa,Hadi Aghili,88,,normal,RSSSF
+2002-0158,Zob Ahan,Hamid Azizzadeh,30,,normal,RSSSF
+2002-0158,Persepolis,Sohrab Entezari,12,,normal,RSSSF
+2002-0159,Tractor,Hedayat Shahriari,35,,normal,RSSSF
+2002-0159,Tractor,Assadollah Tavakolli,38,,normal,RSSSF
+2002-0159,Malavan,Morteza Beheshti,21,,normal,RSSSF
+2002-0159,Malavan,Reza Safarkhah,70,,penalti,RSSSF
+2002-0160,Foolad,Davud Dehghani,75,,normal,RSSSF
+2002-0162,Foolad,Iman Mob'ali,35,,normal,RSSSF
+2002-0163,Sepahan,Ardalan Sartipi,41,,normal,RSSSF
+2002-0163,Sepahan,Mahmood Karimi,89,,normal,RSSSF
+2002-0164,Malavan,Bijan Hosseyni,12,,normal,RSSSF
+2002-0164,Bargh Shiraz,Mohammad Motavvari,6,,normal,RSSSF
+2002-0165,Fajr Sepasi,Reza Rezaei-Kamal,40,,penalti,RSSSF
+2002-0165,Tractor,Fereydoon Fazli,74,,normal,RSSSF
+2002-0166,Aboomoslem,Iman Razaghirad,21,,normal,RSSSF
+2002-0166,Esteghlal,Faraz Fatemi,78,,normal,RSSSF
+2002-0167,Persepolis,Mohammad Barzegar,50,,normal,RSSSF
+2002-0167,Persepolis,Sohrab Entezari,73,,normal,RSSSF
+2002-0167,Esteghlal Rasht,Saeed Bayat,86,,penalti,RSSSF
+2002-0169,Saipa,Javad Kazemian,39,,normal,RSSSF
+2002-0169,Saipa,Mohammad Soltani,56,,normal,RSSSF
+2002-0169,Persepolis,Ali Ansarian,30,,penalti,RSSSF
+2002-0169,Persepolis,Ali Ansarian,75,,normal,RSSSF
+2002-0169,Persepolis,Amirhosseyn Aslanian,31,,normal,RSSSF
+2002-0169,Persepolis,Amirhosseyn Aslanian,85,,normal,RSSSF
+2002-0170,Zob Ahan,Reza Sahebi,4,,normal,RSSSF
+2002-0170,Aboomoslem,Ali Nouri,9,,normal,RSSSF
+2002-0170,Aboomoslem,Hamidreza Enayati,55,,normal,RSSSF
+2002-0171,Esteghlal Rasht,Ali Aghabozorgnejad,29,,normal,RSSSF
+2002-0171,Sepahan,Masood Khademi,78,,normal,RSSSF
+2002-0172,Fajr Sepasi,Siavash Akbarpour,46,,normal,RSSSF
+2002-0172,Foolad,Ali Badavi,67,,normal,RSSSF
+2002-0173,Bargh Shiraz,Alireza Abbasfard,5,,normal,RSSSF
+2002-0173,Bargh Shiraz,Mohammad Mansoori,29,,normal,RSSSF
+2002-0173,Bargh Shiraz,Mehdi Shiri,34,,normal,RSSSF
+2002-0174,Esteghlal,Faraz Fatemi,17,,normal,RSSSF
+2002-0175,Pas Tehran,Hamid Hedayati,5,,normal,RSSSF
+2002-0175,Pas Tehran,Khodadad Azizi,28,,penalti,RSSSF
+2002-0175,Pas Tehran,Khodadad Azizi,67,,normal,RSSSF
+2002-0175,Pas Tehran,Javad Nekoonam,63,,normal,RSSSF
+2002-0175,Pas Tehran,Ali Janmaleki,78,,normal,RSSSF
+2002-0176,Bargh Shiraz,Mehdi Shiri,26,,normal,RSSSF
+2002-0176,Bargh Shiraz,Mehdi Shiri,70,,normal,RSSSF
+2002-0176,Bargh Shiraz,Mohammad Mansoori,67,,normal,RSSSF
+2002-0177,Foolad,Yahya Golmohammadi,43,,normal,RSSSF
+2002-0177,Foolad,Davud Dehghani,50,,normal,RSSSF
+2002-0179,Malavan,Babak Pourgholami,32,,normal,RSSSF
+2002-0180,Persepolis,Ebrahim Assadi,62,,normal,RSSSF
+2002-0181,Paykan,Mojtaba Hosseyni,36,,contra,RSSSF
+2002-0181,Paykan,Aliasghar Modirroosta,45,,normal,RSSSF
+2002-0181,Paykan,Aliasghar Modirroosta,47,,normal,RSSSF
+2002-0181,Zob Ahan,Amir Vaziri,55,,normal,RSSSF
+2002-0182,Aboomoslem,Ali Nik'khoo,8,,normal,RSSSF
+2002-0182,Aboomoslem,Hamidreza Enayati,20,,normal,RSSSF
+2002-0182,Aboomoslem,Hamidreza Enayati,23,,normal,RSSSF
+2002-0182,Aboomoslem,Hamidreza Enayati,30,,normal,RSSSF
+2002-0182,Aboomoslem,Hamidreza Enayati,32,,normal,RSSSF
+2002-0182,Aboomoslem,Hamidreza Enayati,43,,normal,RSSSF
+2002-0182,Aboomoslem,Hamidreza Enayati,53,,normal,RSSSF
+2002-0182,Aboomoslem,Hamidreza Enayati,83,,normal,RSSSF
+2002-0182,Aboomoslem,Iman Razaghirad,52,,normal,RSSSF
+2002-0182,Esteghlal Rasht,Shahin Bani-Ahmad,15,,normal,RSSSF
+2002-0182,Esteghlal Rasht,Shahin Bani-Ahmad,55,,normal,RSSSF
+2003-0001,Esteghlal,Alireza Nikbakht-Vahedi,70,,normal,RSSSF
+2003-0001,Esteghlal,Ali Samereh,77,,normal,RSSSF
+2003-0001,Esteghlal,Faraz Fatemi,88,,normal,RSSSF
+2003-0001,Pas Tehran,Rasul Khatibi,35,,normal,RSSSF
+2003-0003,Foolad,Reza Ostovari,72,,normal,RSSSF
+2003-0003,Foolad,Reza Ostovari,83,,normal,RSSSF
+2003-0003,Esteghlal Ahvaz,Davud Haghi,40,,normal,RSSSF
+2003-0004,Fajr Sepasi,Seyyed-Mehdi Hosseyni,16,,normal,RSSSF
+2003-0004,Fajr Sepasi,Ali Alizadeh,43,,normal,RSSSF
+2003-0004,Fajr Sepasi,Mehdi Rajabzadeh,73,,normal,RSSSF
+2003-0004,Fajr Sepasi,Kurosh Heydari,79,,normal,RSSSF
+2003-0005,Aboomoslem,Iman Razaghirad,75,,normal,RSSSF
+2003-0006,Bargh Shiraz,Ali Baghmisheh,23,,normal,RSSSF
+2003-0006,Persepolis,Reza Jabari,43,,normal,RSSSF
+2003-0006,Persepolis,Reza Jabari,78,,normal,RSSSF
+2003-0007,Sepahan,Leon Stepanian,3,,normal,RSSSF
+2003-0007,Sepahan,Edmond Bezik,54,,normal,RSSSF
+2003-0007,Sepahan,Edmond Bezik,90,2,normal,RSSSF
+2003-0007,Sepahan,Edmond Bezik,90,3,normal,RSSSF
+2003-0007,Sanat Naft,Esmail Halali,80,,normal,RSSSF
+2003-0008,Pas Tehran,Hamid Hedayati,77,,normal,RSSSF
+2003-0008,Pas Tehran,Rasul Khatibi,84,,normal,RSSSF
+2003-0009,Persepolis,Amirhosseyn Aslanian,90,2,normal,RSSSF
+2003-0010,Esteghlal Ahvaz,Amir Khalifeh-Asl,37,,normal,RSSSF
+2003-0010,Bargh Shiraz,Mohammad Mansouri,35,,normal,RSSSF
+2003-0010,Bargh Shiraz,Mohammad Mansouri,55,,normal,RSSSF
+2003-0011,Fajr Sepasi,Mahmood Khorramzi,20,,normal,RSSSF
+2003-0012,Aboomoslem,Hamidreza Enayati,42,,normal,RSSSF
+2003-0012,Sepahan,Saeed Bayat,75,,normal,RSSSF
+2003-0013,Saipa,Farhad Khangoli,80,,normal,RSSSF
+2003-0014,Sanat Naft,Hamidreza Khedmatkari,44,,normal,RSSSF
+2003-0015,Paykan,Bahman Tahmasebi,45,,normal,RSSSF
+2003-0015,Esteghlal Ahvaz,Alireza Rezaei,12,,normal,RSSSF
+2003-0016,Zob Ahan,Jalal Omidian,38,,normal,RSSSF
+2003-0016,Aboomoslem,Hamidreza Enayati,90,3,penalti,RSSSF
+2003-0017,Foolad,Ehsan Shirmardi,90,2,normal,RSSSF
+2003-0018,Fajr Sepasi,Seyyed-Mehdi Hosseyni,63,,normal,RSSSF
+2003-0019,Saipa,Javad Kazemian,46,,normal,RSSSF
+2003-0019,Persepolis,Sohrab Entezari,47,,normal,RSSSF
+2003-0020,Malavan,Ahmad Jamshidian,26,,normal,RSSSF
+2003-0021,Esteghlal,Alireza Nikbakht-Vahedi,52,,normal,RSSSF
+2003-0021,Esteghlal,Yadollah Akbari,71,,normal,RSSSF
+2003-0021,Sepahan,Afshin Hajipour,10,,normal,RSSSF
+2003-0021,Sepahan,Afshin Hajipour,32,,normal,RSSSF
+2003-0021,Sepahan,Moharram Navidikia,90,,penalti,RSSSF
+2004-0001,Pas Tehran,Bayatinia,6,,normal,RSSSF
+2004-0001,Pas Tehran,Nekonam,68,,normal,RSSSF
+2004-0001,Esteghlal,Nikbakht,71,,normal,RSSSF
+2004-0001,Esteghlal,Akbari,80,,normal,RSSSF
+2004-0002,Persepolis,Salmani,15,,normal,RSSSF
+2004-0002,Persepolis,Daei,38,,normal,RSSSF
+2004-0002,Persepolis,Daei,71,,normal,RSSSF
+2004-0002,Persepolis,Daei,85,,normal,RSSSF
+2004-0002,Persepolis,Daei,90,,normal,RSSSF
+2004-0002,Persepolis,Peirovani,56,,normal,RSSSF
+2004-0002,Persepolis,Kazemian,61,,normal,RSSSF
+2004-0002,Persepolis,Kazemian,78,,normal,RSSSF
+2004-0002,Damash Gilan,Khojoeian,18,,normal,RSSSF
+2004-0002,Damash Gilan,Nori,67,,normal,RSSSF
+2004-0004,Paykan,Kashi,35,,normal,RSSSF
+2004-0005,Shamoushak,Pakniat,4,,normal,RSSSF
+2004-0005,Shamoushak,Eini,75,,normal,RSSSF
+2004-0005,Sepahan,Bayat,33,,normal,RSSSF
+2004-0005,Sepahan,Karimi,46,,normal,RSSSF
+2004-0006,Foolad,Soleimani,10,,normal,RSSSF
+2004-0006,Foolad,Momenzadeh,50,,normal,RSSSF
+2004-0007,Zob Ahan,Vaziri,42,,normal,RSSSF
+2004-0007,Zob Ahan,Taghipor,51,,normal,RSSSF
+2004-0007,Fajr Sepasi,Fallahi,35,,normal,RSSSF
+2004-0008,Persepolis,Jabari,9,,normal,RSSSF
+2004-0009,Esteghlal Ahvaz,Adriano,90,3,normal,RSSSF
+2004-0009,Shamoushak,Meysam bao,36,,normal,RSSSF
+2004-0009,Shamoushak,Mehdizadeh,88,,normal,RSSSF
+2004-0010,Damash Gilan,Dinmohamadi,10,,normal,RSSSF
+2004-0011,Esteghlal,Majidi,20,,normal,RSSSF
+2004-0011,Esteghlal,Aghamohamadi,65,,normal,RSSSF
+2004-0011,Bargh Shiraz,Golamreza Abasfard,80,,normal,RSSSF
+2004-0011,Bargh Shiraz,Alireza Abasfard,88,,normal,RSSSF
+2004-0012,Sepahan,Bezik,11,,normal,RSSSF
+2004-0012,Saipa,Yousefi,61,,normal,RSSSF
+2004-0013,Fajr Sepasi,Zarei,3,,normal,RSSSF
+2004-0013,Foolad,Momenzadeh,50,,normal,RSSSF
+2004-0013,Foolad,Bakhtiarizadeh,66,,normal,RSSSF
+2004-0014,Zob Ahan,Vaziri,25,,normal,RSSSF
+2004-0014,Zob Ahan,Rajabzadeh,70,,normal,RSSSF
+2004-0014,Zob Ahan,Ezokam,90,1,normal,RSSSF
+2004-0015,Zob Ahan,Omidian,3,,normal,RSSSF
+2004-0015,Zob Ahan,Rajabzadeh,51,,normal,RSSSF
+2004-0015,Zob Ahan,Vaziri,70,,normal,RSSSF
+2004-0015,Sepahan,Bayat,31,,normal,RSSSF
+2004-0016,Persepolis,Jabari,31,,normal,RSSSF
+2004-0016,Persepolis,Daei,66,,normal,RSSSF
+2004-0016,Persepolis,Daei,69,,normal,RSSSF
+2004-0016,Persepolis,Kazemian,82,,normal,RSSSF
+2004-0016,Persepolis,Bagheri,90,,normal,RSSSF
+2004-0016,Fajr Sepasi,Madanchi,27,,normal,RSSSF
+2004-0016,Fajr Sepasi,Shirmardi,87,,normal,RSSSF
+2004-0017,Aboomoslem,Fazli,10,,normal,RSSSF
+2004-0017,Aboomoslem,Razaghirad,35,,normal,RSSSF
+2004-0017,Aboomoslem,Latifi,80,,normal,RSSSF
+2004-0018,Shamoushak,Geraili,42,,normal,RSSSF
+2004-0018,Esteghlal,Enayati,65,,normal,RSSSF
+2004-0018,Esteghlal,Navazi,87,,normal,RSSSF
+2004-0019,Foolad,Momenzadeh,81,,normal,RSSSF
+2004-0019,Foolad,Momenzadeh,90,3,normal,RSSSF
+2004-0020,Saipa,Yousefi,41,,normal,RSSSF
+2004-0020,Esteghlal Ahvaz,Abolhil,85,,normal,RSSSF
+2004-0021,Bargh Shiraz,Mansouri,66,,normal,RSSSF
+2004-0021,Pas Tehran,Borhani,16,,normal,RSSSF
+2004-0021,Pas Tehran,Borhani,64,,normal,RSSSF
+2004-0021,Pas Tehran,Bayatinia,40,,normal,RSSSF
+2004-0022,Paykan,Ebrahimian,41,,normal,RSSSF
+2004-0022,Paykan,Tahmasebi,45,,normal,RSSSF
+2004-0022,Persepolis,Bagheri,62,,normal,RSSSF
+2004-0023,Damash Gilan,Nori,34,,normal,RSSSF
+2004-0023,Damash Gilan,Salami Bakhsh,46,,normal,RSSSF
+2004-0023,Damash Gilan,Khojoeian,85,,normal,RSSSF
+2004-0023,Bargh Shiraz,Gh.Abaasfard,45,,normal,RSSSF
+2004-0023,Bargh Shiraz,Amiri,79,,normal,RSSSF
+2004-0024,Sepahan,Bezik,38,,normal,RSSSF
+2004-0024,Sepahan,Bezik,65,,normal,RSSSF
+2004-0024,Foolad,Solani,42,,normal,RSSSF
+2004-0025,Zob Ahan,Azizi,27,,normal,RSSSF
+2004-0027,Fajr Sepasi,Akbarpour,63,,normal,RSSSF
+2004-0028,Esteghlal,Nikbakht,11,,normal,RSSSF
+2004-0028,Esteghlal,Majidi,19,,normal,RSSSF
+2004-0028,Esteghlal,Majidi,90,2,normal,RSSSF
+2004-0028,Saipa,Izadi,18,,normal,RSSSF
+2004-0028,Saipa,Sadeghi,23,,normal,RSSSF
+2004-0030,Zob Ahan,Rajabzadeh,47,,normal,RSSSF
+2004-0030,Zob Ahan,Rajabzadeh,71,,normal,RSSSF
+2004-0030,Esteghlal,Navazi,60,,normal,RSSSF
+2004-0031,Foolad,Mobali,54,,normal,RSSSF
+2004-0031,Foolad,Mobali,87,,normal,RSSSF
+2004-0031,Esteghlal Ahvaz,Khalifeh Asl,45,,normal,RSSSF
+2004-0031,Esteghlal Ahvaz,Khalifeh Asl,74,,normal,RSSSF
+2004-0033,Saipa,Yousefi,49,,normal,RSSSF
+2004-0033,Pas Tehran,bayatinia,4,,normal,RSSSF
+2004-0033,Pas Tehran,bayatinia,80,,normal,RSSSF
+2004-0033,Pas Tehran,Aghaei,45,,normal,RSSSF
+2004-0034,Aboomoslem,Mazaheri,83,,normal,RSSSF
+2004-0035,Persepolis,Jabari,23,,normal,RSSSF
+2004-0035,Persepolis,Salmani,52,,normal,RSSSF
+2004-0035,Persepolis,Traoré,73,,normal,RSSSF
+2004-0035,Sepahan,Talebnasab,37,,normal,RSSSF
+2004-0035,Sepahan,Bezik,40,,normal,RSSSF
+2004-0035,Sepahan,Bezik,48,,normal,RSSSF
+2004-0036,Esteghlal Ahvaz,Haghi,33,,normal,RSSSF
+2004-0036,Persepolis,Kazemian,70,,normal,RSSSF
+2004-0040,Bargh Shiraz,Mansouri,25,,normal,RSSSF
+2004-0040,Bargh Shiraz,Matori,80,,normal,RSSSF
+2004-0040,Saipa,Bostani,90,3,normal,RSSSF
+2004-0042,Esteghlal,Fabricio,5,,normal,RSSSF
+2004-0042,Esteghlal,Majidi,68,,normal,RSSSF
+2004-0042,Esteghlal,Enayati,89,,normal,RSSSF
+2004-0042,Foolad,Hamidi,77,,normal,RSSSF
+2004-0043,Paykan,Ebrahimian,51,,normal,RSSSF
+2004-0043,Paykan,Tahmasebi,72,,normal,RSSSF
+2004-0044,Foolad,Kabi,18,,normal,RSSSF
+2004-0044,Foolad,Soleimani,63,,normal,RSSSF
+2004-0044,Pas Tehran,Azizi,49,,normal,RSSSF
+2004-0045,Aboomoslem,Razaghirad,12,,normal,RSSSF
+2004-0045,Aboomoslem,Razaghirad,50,,normal,RSSSF
+2004-0045,Aboomoslem,Tartar,17,,normal,RSSSF
+2004-0045,Aboomoslem,Fazli,64,,normal,RSSSF
+2004-0045,Esteghlal Ahvaz,Haghi,48,,normal,RSSSF
+2004-0045,Esteghlal Ahvaz,Eidizadeh,80,,normal,RSSSF
+2004-0046,Zob Ahan,Bahadorani,44,,normal,RSSSF
+2004-0046,Zob Ahan,Taghipour,45,,normal,RSSSF
+2004-0046,Zob Ahan,Rajabzadeh,54,,normal,RSSSF
+2004-0046,Bargh Shiraz,Mansouri,4,,normal,RSSSF
+2004-0046,Bargh Shiraz,Mansouri,71,,normal,RSSSF
+2004-0046,Bargh Shiraz,Amiri,34,,normal,RSSSF
+2004-0047,Fajr Sepasi,Alizadeh,7,,normal,RSSSF
+2004-0047,Fajr Sepasi,Alizadeh,48,,normal,RSSSF
+2004-0047,Sepahan,Bezik,90,5,normal,RSSSF
+2004-0049,Persepolis,Traoré,70,,normal,RSSSF
+2004-0049,Esteghlal,Samereh,9,,normal,RSSSF
+2004-0049,Esteghlal,Fekri,56,,normal,RSSSF
+2004-0050,Esteghlal,Samereh,31,,normal,RSSSF
+2004-0050,Esteghlal,Samereh,72,,normal,RSSSF
+2004-0050,Esteghlal,Enayati,90,,normal,RSSSF
+2004-0050,Aboomoslem,Razaghi Rad,10,,normal,RSSSF
+2004-0050,Aboomoslem,Fazli,50,,normal,RSSSF
+2004-0050,Aboomoslem,Fazli,65,,normal,RSSSF
+2004-0052,Esteghlal Ahvaz,Eidizadeh,27,,normal,RSSSF
+2004-0052,Esteghlal Ahvaz,Khalifehasl,34,,normal,RSSSF
+2004-0052,Esteghlal Ahvaz,Adriano,72,,normal,RSSSF
+2004-0053,Shamoushak,Bengar,42,,normal,RSSSF
+2004-0054,Bargh Shiraz,Amiri,54,,normal,RSSSF
+2004-0054,Bargh Shiraz,Amiri,72,,normal,RSSSF
+2004-0055,Sepahan,Farshbaf,28,,normal,RSSSF
+2004-0055,Sepahan,Farshbaf,51,,normal,RSSSF
+2004-0055,Paykan,Mohtashami,26,,normal,RSSSF
+2004-0056,Persepolis,Daei,90,2,normal,RSSSF
+2004-0056,Pas Tehran,Aghaei,80,,normal,RSSSF
+2004-0056,Pas Tehran,Rahbarifard,85,,normal,RSSSF
+2004-0057,Fajr Sepasi,Akbarpor,50,,normal,RSSSF
+2004-0057,Fajr Sepasi,Alizadeh,82,,normal,RSSSF
+2004-0057,Esteghlal,Fatemi,14,,normal,RSSSF
+2004-0057,Esteghlal,Nikbakht,43,,normal,RSSSF
+2004-0058,Zob Ahan,Alizadeh,90,,normal,RSSSF
+2004-0058,Saipa,Amirabadi,50,,normal,RSSSF
+2004-0059,Foolad,Hamidi,30,,normal,RSSSF
+2004-0059,Foolad,Mobali,65,,normal,RSSSF
+2004-0061,Paykan,Ebrahimian,65,,normal,RSSSF
+2004-0061,Esteghlal Ahvaz,Kalifehasl,13,,normal,RSSSF
+2004-0061,Esteghlal Ahvaz,Rezaei,74,,normal,RSSSF
+2004-0063,Persepolis,Daei,61,,normal,RSSSF
+2004-0063,Persepolis,Daei,67,,normal,RSSSF
+2004-0063,Persepolis,Entezari,17,,normal,RSSSF
+2004-0063,Persepolis,Entezari,75,,normal,RSSSF
+2004-0067,Esteghlal Ahvaz,Kemaei,30,,normal,RSSSF
+2004-0067,Esteghlal Ahvaz,Rezaei,90,,normal,RSSSF
+2004-0068,Persepolis,Daei,67,,normal,RSSSF
+2004-0070,Aboomoslem,Tartar,15,,normal,RSSSF
+2004-0070,Bargh Shiraz,Alireza Abasfard,42,,normal,RSSSF
+2004-0071,Damash Gilan,Nori,16,,normal,RSSSF
+2004-0071,Damash Gilan,Salamibakhsh,34,,normal,RSSSF
+2004-0071,Damash Gilan,Hosseini,68,,normal,RSSSF
+2004-0074,Persepolis,Entezari,15,,normal,RSSSF
+2004-0074,Persepolis,Daei,39,,normal,RSSSF
+2004-0075,Paykan,Tahmasebi,60,,normal,RSSSF
+2004-0075,Paykan,Tahmasebi,70,,normal,RSSSF
+2004-0075,Paykan,Tahmasebi,75,,normal,RSSSF
+2004-0075,Pas Tehran,Aghaei,8,,normal,RSSSF
+2004-0078,Foolad,Momentzadeh,18,,normal,RSSSF
+2004-0078,Foolad,Soleimani,34,,normal,RSSSF
+2004-0078,Foolad,Hamidi,81,,normal,RSSSF
+2004-0078,Foolad,Mobali,90,,normal,RSSSF
+2004-0078,Damash Gilan,Ramezanianpour,45,,normal,RSSSF
+2004-0079,Esteghlal,Mansourian,28,,normal,RSSSF
+2004-0079,Esteghlal,Enayati,67,,normal,RSSSF
+2004-0079,Esteghlal Ahvaz,Alvez,49,,normal,RSSSF
+2004-0080,Zob Ahan,Taghipour,29,,normal,RSSSF
+2004-0081,Pas Tehran,Northani,22,,normal,RSSSF
+2004-0081,Pas Tehran,Northani,80,,normal,RSSSF
+2004-0081,Sepahan,Navidkia,44,,normal,RSSSF
+2004-0082,Saipa,Amirabadi,17,,normal,RSSSF
+2004-0082,Aboomoslem,Mikaeili,50,,normal,RSSSF
+2004-0083,Bargh Shiraz,Abedi,15,,normal,RSSSF
+2004-0083,Bargh Shiraz,Abedi,46,,normal,RSSSF
+2004-0083,Paykan,Tahmasebi,77,,normal,RSSSF
+2004-0085,Esteghlal Ahvaz,Kahlifehasl,69,,normal,RSSSF
+2004-0085,Esteghlal Ahvaz,Haghi,76,,normal,RSSSF
+2004-0085,Pas Tehran,Aghaei,1,,normal,RSSSF
+2004-0085,Pas Tehran,Borhani,46,,normal,RSSSF
+2004-0085,Pas Tehran,Azizi,49,,normal,RSSSF
+2004-0086,Paykan,Tajik,2,,normal,RSSSF
+2004-0086,Paykan,Helali,18,,normal,RSSSF
+2004-0087,Esteghlal,Enayati,24,,normal,RSSSF
+2004-0088,Persepolis,Daei,67,,normal,RSSSF
+2004-0089,Aboomoslem,Razaghirad,49,,normal,RSSSF
+2004-0090,Sepahan,Navidkia,2,,normal,RSSSF
+2004-0090,Sepahan,Navidkia,48,,normal,RSSSF
+2004-0091,Fajr Sepasi,Akbarpour,25,,normal,RSSSF
+2004-0091,Saipa,Amirabadi,56,,normal,RSSSF
+2004-0093,Paykan,Mohtashami,60,,normal,RSSSF
+2004-0093,Saipa,Bostani,75,,normal,RSSSF
+2004-0094,Esteghlal Ahvaz,Farzaneh,33,,normal,RSSSF
+2004-0094,Esteghlal Ahvaz,Khalifehasl,78,,normal,RSSSF
+2004-0095,Aboomoslem,Razaghurad,25,,normal,RSSSF
+2004-0095,Aboomoslem,Fazli,60,,normal,RSSSF
+2004-0095,Foolad,Bakhtiarizadeh,37,,normal,RSSSF
+2004-0095,Foolad,Bakhtiarizadeh,71,,normal,RSSSF
+2004-0097,Fajr Sepasi,Madanchi,38,,normal,RSSSF
+2004-0097,Fajr Sepasi,Shirmardi,90,,normal,RSSSF
+2004-0098,Pas Tehran,Azizi,49,,normal,RSSSF
+2004-0099,Saipa,Yousefi,38,,normal,RSSSF
+2004-0099,Sepahan,Khatibi,29,,normal,RSSSF
+2004-0099,Sepahan,Estepanian,90,1,normal,RSSSF
+2004-0100,Esteghlal,Sadeghi,51,,normal,RSSSF
+2004-0100,Esteghlal,Enayati,81,,normal,RSSSF
+2004-0101,Foolad,Kolahkaj,25,,normal,RSSSF
+2004-0101,Foolad,Mobali,61,,normal,RSSSF
+2004-0101,Foolad,Momenzadeh,87,,normal,RSSSF
+2004-0102,Shamoushak,Mehdizadeh,20,,normal,RSSSF
+2004-0102,Shamoushak,Mehdizadeh,33,,normal,RSSSF
+2004-0102,Shamoushak,Normohamadi,70,,normal,RSSSF
+2004-0103,Zob Ahan,Taghipour,68,,normal,RSSSF
+2004-0104,Pas Tehran,Azizi,39,,normal,RSSSF
+2004-0104,Pas Tehran,Bayatinia,58,,normal,RSSSF
+2004-0106,Pas Tehran,Hedayati,70,,normal,RSSSF
+2004-0106,Bargh Shiraz,Mansouri,10,,normal,RSSSF
+2004-0107,Fajr Sepasi,Khodayari,46,,normal,RSSSF
+2004-0107,Persepolis,Salmani,18,,normal,RSSSF
+2004-0108,Damash Gilan,Faraji,89,,normal,RSSSF
+2004-0110,Esteghlal Ahvaz,Abolhil,70,,normal,RSSSF
+2004-0110,Saipa,Farsi,90,,normal,RSSSF
+2004-0111,Sepahan,Navidkia,45,,normal,RSSSF
+2004-0111,Sepahan,Bezik,83,,normal,RSSSF
+2004-0111,Zob Ahan,Rajabzadeh,25,,normal,RSSSF
+2004-0112,Esteghlal,Enayati,14,,normal,RSSSF
+2004-0112,Esteghlal,Samereh,52,,normal,RSSSF
+2004-0112,Shamoushak,Bengar,20,,normal,RSSSF
+2004-0113,Esteghlal,Enayati,32,,normal,RSSSF
+2004-0113,Esteghlal,Enayati,55,,normal,RSSSF
+2004-0113,Esteghlal,Nawazi,87,,normal,RSSSF
+2004-0114,Zob Ahan,Azizzadeh,84,,normal,RSSSF
+2004-0114,Esteghlal Ahvaz,Rezaei,52,,normal,RSSSF
+2004-0115,Foolad,Mehipour,54,,normal,RSSSF
+2004-0116,Bargh Shiraz,Abedi,9,,normal,RSSSF
+2004-0116,Bargh Shiraz,Abedi,29,,normal,RSSSF
+2004-0116,Bargh Shiraz,Amiri,78,,normal,RSSSF
+2004-0116,Damash Gilan,Nori,17,,normal,RSSSF
+2004-0116,Damash Gilan,Baniahmad,65,,normal,RSSSF
+2004-0118,Aboomoslem,Badamaki,85,,normal,RSSSF
+2004-0120,Esteghlal,Akbari,40,,normal,RSSSF
+2004-0121,Sepahan,Karimi,46,,normal,RSSSF
+2004-0121,Persepolis,Peirovani,54,,normal,RSSSF
+2004-0121,Persepolis,Jamshidi,89,,normal,RSSSF
+2004-0122,Fajr Sepasi,Hosseine,8,,normal,RSSSF
+2004-0122,Fajr Sepasi,Akbarpour,62,,normal,RSSSF
+2004-0122,Damash Gilan,Nori,58,,normal,RSSSF
+2004-0123,Esteghlal Ahvaz,Khalifehasl,66,,normal,RSSSF
+2004-0123,Esteghlal Ahvaz,Abdizadeh,82,,normal,RSSSF
+2004-0123,Foolad,Mobali,8,,normal,RSSSF
+2004-0123,Foolad,Sharifinasab,58,,normal,RSSSF
+2004-0125,Pas Tehran,Nekonam,35,,normal,RSSSF
+2004-0126,Paykan,Sharifi,30,,normal,RSSSF
+2004-0128,Damash Gilan,Mohamadof,28,,normal,RSSSF
+2004-0128,Damash Gilan,Khajoeian,82,,normal,RSSSF
+2004-0128,Shamoushak,Geraeili,54,,normal,RSSSF
+2004-0129,Foolad,Mehdipor,43,,normal,RSSSF
+2004-0129,Esteghlal,Akbari,68,,normal,RSSSF
+2004-0130,Zob Ahan,Rajabzadeh,58,,normal,RSSSF
+2004-0130,Pas Tehran,Nekonam,68,,normal,RSSSF
+2004-0134,Paykan,Nori,52,,normal,RSSSF
+2004-0135,Pas Tehran,Azizi,14,,normal,RSSSF
+2004-0135,Pas Tehran,Aghaei,23,,normal,RSSSF
+2004-0135,Foolad,Hamidi,87,,normal,RSSSF
+2004-0136,Esteghlal Ahvaz,Farzaneh,6,,normal,RSSSF
+2004-0136,Esteghlal Ahvaz,Alvez,24,,normal,RSSSF
+2004-0136,Aboomoslem,Hadadifar,53,,normal,RSSSF
+2004-0137,Bargh Shiraz,Abbasfard,72,,normal,RSSSF
+2004-0137,Zob Ahan,Vaziri,13,,normal,RSSSF
+2004-0137,Zob Ahan,Azizi,67,,normal,RSSSF
+2004-0138,Sepahan,Seyedsalehi,37,,normal,RSSSF
+2004-0138,Sepahan,Karimi,77,,normal,RSSSF
+2004-0138,Sepahan,Navidkia,85,,normal,RSSSF
+2004-0138,Fajr Sepasi,Farshbaf,35,,normal,RSSSF
+2004-0139,Shamoushak,Geraeili,71,,normal,RSSSF
+2004-0139,Shamoushak,Mohseni,74,,normal,RSSSF
+2004-0139,Saipa,Shojaei,37,,normal,RSSSF
+2004-0139,Saipa,Shojaei,79,,normal,RSSSF
+2004-0139,Saipa,Yousefi,51,,normal,RSSSF
+2004-0140,Esteghlal,Seyedabasi,3,,normal,RSSSF
+2004-0140,Persepolis,Kavianpor,19,,normal,RSSSF
+2004-0142,Esteghlal,Majidi,49,,normal,RSSSF
+2004-0143,Foolad,Kolahkaj,23,,normal,RSSSF
+2004-0143,Foolad,Hajinajaf,46,,normal,RSSSF
+2004-0143,Foolad,Mobali,60,,normal,RSSSF
+2004-0144,Fajr Sepasi,Madanchi,47,,normal,RSSSF
+2004-0144,Esteghlal Ahvaz,Zare,58,,normal,RSSSF
+2004-0145,Persepolis,Shakori,45,,normal,RSSSF
+2004-0145,Persepolis,Traoré,82,,normal,RSSSF
+2004-0145,Persepolis,Daei,84,,normal,RSSSF
+2004-0145,Pas Tehran,Nekonam,3,,normal,RSSSF
+2004-0145,Pas Tehran,Nekonam,67,,normal,RSSSF
+2004-0145,Pas Tehran,Borhani,59,,normal,RSSSF
+2004-0145,Pas Tehran,Azizi,87,,normal,RSSSF
+2004-0146,Paykan,Ebrahimian,44,,normal,RSSSF
+2004-0146,Sepahan,Khatibi,88,,normal,RSSSF
+2004-0148,Esteghlal,Seyedabasi,42,,normal,RSSSF
+2004-0148,Esteghlal,Akbari,48,,normal,RSSSF
+2004-0148,Esteghlal,Fatemi,78,,normal,RSSSF
+2004-0148,Fajr Sepasi,Akbarpour,1,,normal,RSSSF
+2004-0148,Fajr Sepasi,Alizadeh,15,,normal,RSSSF
+2004-0149,Pas Tehran,Nekonam,84,,normal,RSSSF
+2004-0149,Aboomoslem,Razaghirad,54,,normal,RSSSF
+2004-0150,Sepahan,Talebinasab,13,,normal,RSSSF
+2004-0150,Sepahan,Seyedsalehi,52,,normal,RSSSF
+2004-0150,Sepahan,Estepanian,83,,normal,RSSSF
+2004-0152,Shamoushak,Geraeili,52,,normal,RSSSF
+2004-0152,Foolad,Mobali,45,,normal,RSSSF
+2004-0152,Foolad,Mousavi,60,,normal,RSSSF
+2004-0154,Saipa,Izadi,6,,normal,RSSSF
+2004-0154,Zob Ahan,Rezaei,53,,normal,RSSSF
+2004-0154,Zob Ahan,Vaziri,58,,normal,RSSSF
+2004-0154,Zob Ahan,Sartipi,70,,normal,RSSSF
+2004-0155,Sepahan,Khatibi,17,,normal,RSSSF
+2004-0155,Sepahan,Estapanian,63,,normal,RSSSF
+2004-0155,Sepahan,Ramezani,74,,normal,RSSSF
+2004-0155,Sepahan,Talebnasab,82,,normal,RSSSF
+2004-0155,Esteghlal Ahvaz,Alvez,55,,normal,RSSSF
+2004-0155,Esteghlal Ahvaz,Mirdavoudi,89,,normal,RSSSF
+2004-0157,Persepolis,Daei,27,,normal,RSSSF
+2004-0157,Persepolis,Daei,87,,normal,RSSSF
+2004-0157,Shamoushak,Shokati,29,,normal,RSSSF
+2004-0158,Foolad,Momenzadeh,58,,normal,RSSSF
+2004-0159,Fajr Sepasi,Rezaei,88,,normal,RSSSF
+2004-0159,Pas Tehran,Shakori,79,,normal,RSSSF
+2004-0160,Paykan,Tahmasebi,88,,normal,RSSSF
+2004-0160,Esteghlal,Majidi,71,,normal,RSSSF
+2004-0161,Saipa,Sadeghi,21,,normal,RSSSF
+2004-0161,Saipa,Sadeghi,34,,normal,RSSSF
+2004-0161,Saipa,Karimi,83,,normal,RSSSF
+2004-0161,Persepolis,Daei,36,,normal,RSSSF
+2004-0161,Persepolis,Bagheri,87,,normal,RSSSF
+2004-0162,Esteghlal Ahvaz,Alvez,3,,normal,RSSSF
+2004-0162,Damash Gilan,Salamibakhsh,41,,normal,RSSSF
+2004-0164,Fajr Sepasi,Madanchi,67,,normal,RSSSF
+2004-0164,Fajr Sepasi,Mousavi,87,,normal,RSSSF
+2004-0165,Foolad,Mirzapour,48,,normal,RSSSF
+2004-0166,Pas Tehran,Azizi,74,,normal,RSSSF
+2004-0166,Pas Tehran,Borhani,79,,normal,RSSSF
+2004-0167,Esteghlal,Enayati,3,,normal,RSSSF
+2004-0167,Esteghlal,Samereh,82,,normal,RSSSF
+2004-0167,Sepahan,Ramezani,2,,normal,RSSSF
+2004-0169,Damash Gilan,Ebrahimi,20,,normal,RSSSF
+2004-0169,Foolad,Bakhtiarizadeh,12,,normal,RSSSF
+2004-0170,Aboomoslem,Fazli,38,,normal,RSSSF
+2004-0170,Saipa,Karimi,69,,normal,RSSSF
+2004-0170,Saipa,Kazemi,80,,normal,RSSSF
+2004-0171,Paykan,Kashi,22,,normal,RSSSF
+2004-0171,Paykan,Sharifi,56,,normal,RSSSF
+2004-0171,Paykan,Kordan,74,,normal,RSSSF
+2004-0171,Bargh Shiraz,mansouri,22,,normal,RSSSF
+2004-0173,Persepolis,Khanmohamadi,45,,normal,RSSSF
+2004-0173,Persepolis,Entezari,62,,normal,RSSSF
+2004-0173,Zob Ahan,Rajabzadeh,16,,normal,RSSSF
+2004-0174,Sepahan,Hasanzadeh,41,,normal,RSSSF
+2004-0174,Sepahan,Hasanzadeh,42,,normal,RSSSF
+2004-0174,Sepahan,Talebnasab,84,,normal,RSSSF
+2004-0174,Pas Tehran,Azizi,2,,normal,RSSSF
+2004-0174,Pas Tehran,Nekonam,15,,normal,RSSSF
+2004-0174,Pas Tehran,Bayatinia,56,,normal,RSSSF
+2004-0174,Pas Tehran,Borhani,63,,normal,RSSSF
+2004-0175,Esteghlal Ahvaz,Khalifehasl,37,,normal,RSSSF
+2004-0175,Esteghlal Ahvaz,Khalifehasl,40,,normal,RSSSF
+2004-0175,Esteghlal,Hamedani,90,,normal,RSSSF
+2004-0176,Saipa,Karimi,59,,normal,RSSSF
+2004-0176,Fajr Sepasi,Akbarpour,60,,normal,RSSSF
+2004-0177,Esteghlal,Enayati,15,,normal,RSSSF
+2004-0177,Esteghlal,Mansorain,57,,normal,RSSSF
+2004-0177,Esteghlal,Navazi,90,,normal,RSSSF
+2004-0177,Damash Gilan,Ashorizad,9,,normal,RSSSF
+2004-0177,Damash Gilan,Salamibakhsh,30,,normal,RSSSF
+2004-0178,Pas Tehran,Borhani,8,,normal,RSSSF
+2004-0178,Pas Tehran,Borhani,22,,normal,RSSSF
+2004-0178,Pas Tehran,Borhani,86,,normal,RSSSF
+2004-0178,Pas Tehran,Moniei,51,,normal,RSSSF
+2004-0178,Pas Tehran,Bayatinia,56,,normal,RSSSF
+2004-0179,Foolad,Mousavi,65,,normal,RSSSF
+2004-0180,Shamoushak,Ramezani,57,,normal,RSSSF
+2004-0181,Zob Ahan,Rajabzadeh,25,,normal,RSSSF
+2004-0181,Aboomoslem,Razaghirad,62,,normal,RSSSF
+2004-0182,Bargh Shiraz,Abedi,6,,normal,RSSSF
+2004-0182,Sepahan,Estepanian,14,,normal,RSSSF
+2004-0182,Sepahan,Talebnasab,38,,normal,RSSSF
+2004-0182,Sepahan,Khatibi,60,,normal,RSSSF
+2004-0182,Sepahan,Khatibi,85,,normal,RSSSF
+2004-0182,Sepahan,Karimi,63,,normal,RSSSF
+2005-0001,Shamoushak,Jabarpor,65,,normal,RSSSF
+2005-0001,Shamoushak,Mohseni,82,,normal,RSSSF
+2005-0001,Saba Battery,Hamedani,29,,normal,RSSSF
+2005-0001,Saba Battery,Hamedani,36,,normal,RSSSF
+2005-0003,Bargh Shiraz,Zare,47,,normal,RSSSF
+2005-0003,Bargh Shiraz,Amiri,64,,normal,RSSSF
+2005-0003,Pas Tehran,Nekonam,67,,normal,RSSSF
+2005-0004,Aboomoslem,Teimorian,20,,normal,RSSSF
+2005-0005,Esteghlal,Nikbakht,39,,normal,RSSSF
+2005-0005,Esteghlal Ahvaz,Al-Nameh,46,,normal,RSSSF
+2005-0006,Foolad,Mobali,5,,normal,RSSSF
+2005-0006,Foolad,Momenzadeh,38,,normal,RSSSF
+2005-0006,Foolad,Hamidi,90,3,normal,RSSSF
+2005-0006,Persepolis,Kazemian,65,,normal,RSSSF
+2005-0007,Sepahan,Aghaei,17,,normal,RSSSF
+2005-0007,Saipa,Abasfard,4,,normal,RSSSF
+2005-0007,Saipa,Sadeghi,36,,normal,RSSSF
+2005-0007,Saipa,Sadeghi,76,,normal,RSSSF
+2005-0007,Saipa,Yousefi,65,,normal,RSSSF
+2005-0008,Fajr Sepasi,Rezaei,55,,normal,RSSSF
+2005-0008,Fajr Sepasi,Talebi,90,2,normal,RSSSF
+2005-0008,Shamoushak,Jabarpour,56,,normal,RSSSF
+2005-0010,Damash Gilan,Salamibakhsh,23,,normal,RSSSF
+2005-0010,Damash Gilan,Yorkovich,78,,normal,RSSSF
+2005-0010,Malavan,Ashjari,20,,normal,RSSSF
+2005-0010,Malavan,Hoseini,28,,normal,RSSSF
+2005-0011,Saba Battery,Zolrahmi,55,,normal,RSSSF
+2005-0011,Esteghlal,Enayati,5,,normal,RSSSF
+2005-0012,Saipa,Bostani,44,,normal,RSSSF
+2005-0014,Esteghlal Ahvaz,Eidizadeh,49,,normal,RSSSF
+2005-0014,Sepahan,Karimi,42,,normal,RSSSF
+2005-0015,Persepolis,Bagheri,15,,normal,RSSSF
+2005-0015,Bargh Shiraz,Pakniat,81,,normal,RSSSF
+2005-0018,Esteghlal,Enayati,55,,normal,RSSSF
+2005-0018,Esteghlal,Samereh,77,,normal,RSSSF
+2005-0018,Fajr Sepasi,Madanchi,87,,normal,RSSSF
+2005-0019,Saipa,Yousefi,30,,normal,RSSSF
+2005-0019,Saipa,Abasfard,36,,normal,RSSSF
+2005-0019,Saipa,Khalili,88,,normal,RSSSF
+2005-0019,Esteghlal Ahvaz,Ayobi,64,,normal,RSSSF
+2005-0021,Sepahan,Khatibi,24,,normal,RSSSF
+2005-0022,Zob Ahan,Azizi,89,,normal,RSSSF
+2005-0023,Persepolis,Entezari,28,,normal,RSSSF
+2005-0024,Zob Ahan,Heidari,69,,normal,RSSSF
+2005-0025,Foolad,Hajipour,61,,normal,RSSSF
+2005-0025,Foolad,Mobali,86,,normal,RSSSF
+2005-0025,Saipa,Yousefi,3,,normal,RSSSF
+2005-0026,Damash Gilan,Yazdani,56,,normal,RSSSF
+2005-0026,Esteghlal,Gilaori,25,,normal,RSSSF
+2005-0026,Esteghlal,Enayati,87,,normal,RSSSF
+2005-0028,Aboomoslem,Fazli,3,,normal,RSSSF
+2005-0029,Pas Tehran,Nekonam,9,,normal,RSSSF
+2005-0029,Pas Tehran,Nekonam,83,,normal,RSSSF
+2005-0029,Pas Tehran,Razaghirad,66,,normal,RSSSF
+2005-0029,Pas Tehran,Maniei,70,,normal,RSSSF
+2005-0029,Shamoushak,Mohseni,24,,normal,RSSSF
+2005-0029,Shamoushak,Jabarpour,31,,normal,RSSSF
+2005-0031,Persepolis,Choji,18,,normal,RSSSF
+2005-0031,Malavan,Rahbarifard,51,,normal,RSSSF
+2005-0031,Malavan,Ghrobani,65,,normal,RSSSF
+2005-0032,Malavan,Gholamin,15,,normal,RSSSF
+2005-0032,Malavan,Giahi,33,,normal,RSSSF
+2005-0032,Malavan,Falahati,79,,normal,RSSSF
+2005-0033,Malavan,Nazarpak,75,,normal,RSSSF
+2005-0033,Aboomoslem,Shahhoseini,89,,normal,RSSSF
+2005-0034,Sepahan,Khatibi,45,,normal,RSSSF
+2005-0034,Damash Gilan,Mohamadkhani,16,,normal,RSSSF
+2005-0035,Zob Ahan,Iman Heidari,89,,normal,RSSSF
+2005-0036,Esteghlal Ahvaz,Zadmahmod,14,,normal,RSSSF
+2005-0036,Esteghlal Ahvaz,Zadmahmod,15,,normal,RSSSF
+2005-0036,Esteghlal Ahvaz,Khalifehasl,70,,normal,RSSSF
+2005-0038,Bargh Shiraz,Pakniat,41,,normal,RSSSF
+2005-0038,Foolad,Alavi,65,,normal,RSSSF
+2005-0039,Persepolis,Oladi,87,,normal,RSSSF
+2005-0040,Esteghlal,Samereh,26,,normal,RSSSF
+2005-0040,Esteghlal,Samereh,51,,normal,RSSSF
+2005-0040,Pas Tehran,Borhani,79,,normal,RSSSF
+2005-0041,Aboomoslem,Shahhoseini,40,,normal,RSSSF
+2005-0042,Saipa,Karimi,52,,normal,RSSSF
+2005-0042,Bargh Shiraz,Pakniat,58,,normal,RSSSF
+2005-0043,Zob Ahan,Bahadorani,7,,normal,RSSSF
+2005-0043,Zob Ahan,Rajabzadeh,39,,normal,RSSSF
+2005-0044,Damash Gilan,Salamibakhsh,59,,normal,RSSSF
+2005-0045,Foolad,Mobali,34,,normal,RSSSF
+2005-0047,Fajr Sepasi,Talebi,90,2,normal,RSSSF
+2005-0047,Saipa,Tahmasebi,27,,normal,RSSSF
+2005-0048,Esteghlal Ahvaz,Khalifehasl,16,,normal,RSSSF
+2005-0048,Esteghlal Ahvaz,Zadmahmod,27,,normal,RSSSF
+2005-0048,Pas Tehran,Razaghirad,1,,normal,RSSSF
+2005-0049,Malavan,Shirzad,43,,normal,RSSSF
+2005-0049,Foolad,Hazbaeipor,85,,normal,RSSSF
+2005-0049,Foolad,M.Hamidi,88,,normal,RSSSF
+2005-0052,Shamoushak,Yousefi,60,,normal,RSSSF
+2005-0054,Esteghlal,Majidi,43,,normal,RSSSF
+2005-0054,Esteghlal,S.Akbarpor,55,,normal,RSSSF
+2005-0054,Aboomoslem,Fazli,59,,normal,RSSSF
+2005-0054,Aboomoslem,Gilaori,62,,normal,RSSSF
+2005-0056,Aboomoslem,Fazli,20,,normal,RSSSF
+2005-0056,Aboomoslem,Shahhoseini,45,,normal,RSSSF
+2005-0056,Sepahan,Aghaei,69,,normal,RSSSF
+2005-0057,Foolad,Montazeri,37,,normal,RSSSF
+2005-0057,Foolad,Momenzadeh,56,,normal,RSSSF
+2005-0057,Foolad,Alavi,86,,normal,RSSSF
+2005-0057,Shamoushak,Yousefi,90,2,normal,RSSSF
+2005-0058,Bargh Shiraz,Safarzadeh,20,,normal,RSSSF
+2005-0059,Fajr Sepasi,Hoshyar,69,,normal,RSSSF
+2005-0059,Fajr Sepasi,Madanchi,90,,normal,RSSSF
+2005-0060,Pas Tehran,Borhani,9,,normal,RSSSF
+2005-0060,Pas Tehran,Borhani,64,,normal,RSSSF
+2005-0060,Saba Battery,Daei,14,,normal,RSSSF
+2005-0060,Saba Battery,Zohani,86,,normal,RSSSF
+2005-0060,Saba Battery,Daghighi,87,,normal,RSSSF
+2005-0061,Zob Ahan,Fatemi,6,,normal,RSSSF
+2005-0061,Zob Ahan,Mansouri,62,,normal,RSSSF
+2005-0061,Zob Ahan,S.Heidari,83,,normal,RSSSF
+2005-0061,Esteghlal,Samereh,81,,normal,RSSSF
+2005-0062,Persepolis,Jabari,10,,normal,RSSSF
+2005-0062,Persepolis,Kazemian,54,,normal,RSSSF
+2005-0063,Saipa,Arzani,90,2,normal,RSSSF
+2005-0064,Shamoushak,Tavakoli,35,,normal,RSSSF
+2005-0064,Shamoushak,Geraeili,60,,normal,RSSSF
+2005-0064,Bargh Shiraz,Mohamadi,26,,normal,RSSSF
+2005-0065,Pas Tehran,Maniei,64,,normal,RSSSF
+2005-0067,Esteghlal Ahvaz,JalaliSabet,30,,normal,RSSSF
+2005-0067,Esteghlal Ahvaz,Khalifehasl,33,,normal,RSSSF
+2005-0067,Esteghlal Ahvaz,Akbari,43,,normal,RSSSF
+2005-0067,Aboomoslem,Fazli,70,,normal,RSSSF
+2005-0067,Aboomoslem,Kheiri,75,,normal,RSSSF
+2005-0068,Zob Ahan,Aghili,72,,normal,RSSSF
+2005-0070,Esteghlal,Enayati,61,,normal,RSSSF
+2005-0070,Foolad,Ahmadi,53,,normal,RSSSF
+2005-0070,Foolad,Momenzadeh,84,,normal,RSSSF
+2005-0071,Paykan,Tahmasebi,47,,normal,RSSSF
+2005-0071,Paykan,Vaziri,79,,normal,RSSSF
+2005-0071,Shamoushak,Geraeili,27,,normal,RSSSF
+2005-0071,Shamoushak,Yousefi,35,,normal,RSSSF
+2005-0073,Zob Ahan,Shafiei,30,,normal,RSSSF
+2005-0073,Zob Ahan,Fatemi,58,,normal,RSSSF
+2005-0073,Zob Ahan,Esteratolat,83,,normal,RSSSF
+2005-0073,Esteghlal Ahvaz,Khalifehasl,15,,normal,RSSSF
+2005-0074,Aboomoslem,Shirkhanlo,26,,normal,RSSSF
+2005-0074,Aboomoslem,Badamaki,90,5,normal,RSSSF
+2005-0074,Saba Battery,Bakhtiarizadeh,8,,normal,RSSSF
+2005-0074,Saba Battery,Daghighi,49,,normal,RSSSF
+2005-0074,Saba Battery,Zareh,85,,normal,RSSSF
+2005-0075,Esteghlal,S.Akbarpor,29,,normal,RSSSF
+2005-0075,Esteghlal,Enayati,75,,normal,RSSSF
+2005-0075,Esteghlal,Nikbakht,79,,normal,RSSSF
+2005-0076,Pas Tehran,Razaghirad,27,,normal,RSSSF
+2005-0076,Pas Tehran,Razaghirad,58,,normal,RSSSF
+2005-0076,Pas Tehran,Nekonam,90,3,normal,RSSSF
+2005-0076,Damash Gilan,Hoseini,26,,normal,RSSSF
+2005-0078,Persepolis,Ansarian,56,,normal,RSSSF
+2005-0078,Persepolis,Ansarian,78,,normal,RSSSF
+2005-0078,Persepolis,Kazemian,61,,normal,RSSSF
+2005-0078,Persepolis,Oladi,67,,normal,RSSSF
+2005-0078,Persepolis,Jabari,85,,normal,RSSSF
+2005-0078,Fajr Sepasi,Talebi,75,,normal,RSSSF
+2005-0079,Esteghlal Ahvaz,Daghagheleh,30,,normal,RSSSF
+2005-0079,Esteghlal Ahvaz,Khalifehasl,67,,normal,RSSSF
+2005-0079,Esteghlal Ahvaz,Akbari,71,,normal,RSSSF
+2005-0079,Foolad,Hamidi,78,,normal,RSSSF
+2005-0080,Saba Battery,Daei,80,,normal,RSSSF
+2005-0080,Zob Ahan,Rajabzadeh,9,,normal,RSSSF
+2005-0080,Zob Ahan,Shafiei,30,,normal,RSSSF
+2005-0081,Fajr Sepasi,Talebi,43,,normal,RSSSF
+2005-0081,Fajr Sepasi,Rezaei,56,,normal,RSSSF
+2005-0081,Fajr Sepasi,Mohamadi,58,,normal,RSSSF
+2005-0081,Fajr Sepasi,Faraji,90,2,normal,RSSSF
+2005-0081,Aboomoslem,Salsali,80,,normal,RSSSF
+2005-0082,Shamoushak,Hoseinzadeh,45,,normal,RSSSF
+2005-0082,Malavan,Gholamin,45,,normal,RSSSF
+2005-0082,Malavan,Zare,81,,normal,RSSSF
+2005-0083,Sepahan,Ramezani,28,,normal,RSSSF
+2005-0083,Sepahan,Karimi,90,1,normal,RSSSF
+2005-0084,Pas Tehran,Rajabi,60,,normal,RSSSF
+2005-0084,Pas Tehran,Bayatinia,86,,normal,RSSSF
+2005-0084,Pas Tehran,Azizi,90,2,normal,RSSSF
+2005-0085,Esteghlal,Kazemi,24,,normal,RSSSF
+2005-0085,Esteghlal,Ghorbani,89,,normal,RSSSF
+2005-0085,Paykan,Vaziri,9,,normal,RSSSF
+2005-0086,Shamoushak,Mehdizadeh,7,,normal,RSSSF
+2005-0087,Aboomoslem,Jabari,8,,normal,RSSSF
+2005-0087,Aboomoslem,Fazli,48,,normal,RSSSF
+2005-0087,Aboomoslem,Teimorian,60,,normal,RSSSF
+2005-0088,Paykan,Vaziri,16,,normal,RSSSF
+2005-0088,Sepahan,Ramezani,45,,normal,RSSSF
+2005-0088,Sepahan,Karimi,81,,normal,RSSSF
+2005-0090,Bargh Shiraz,Matori,79,,normal,RSSSF
+2005-0090,Bargh Shiraz,Aghamohamadi,90,,normal,RSSSF
+2005-0092,Foolad,Kolahkaj,24,,normal,RSSSF
+2005-0094,Persepolis,Entezari,27,,normal,RSSSF
+2005-0095,Pas Tehran,Nekonam,5,,normal,RSSSF
+2005-0095,Aboomoslem,Jabari,60,,normal,RSSSF
+2005-0096,Sepahan,Khatibi,32,,normal,RSSSF
+2005-0096,Malavan,Jamshidian,22,,normal,RSSSF
+2005-0097,Esteghlal Ahvaz,Alvez,3,,normal,RSSSF
+2005-0097,Esteghlal Ahvaz,Zadmahmod,11,,normal,RSSSF
+2005-0097,Paykan,Nikkho,52,,normal,RSSSF
+2005-0098,Saba Battery,Daei,5,,normal,RSSSF
+2005-0098,Saba Battery,Daei,32,,normal,RSSSF
+2005-0098,Saba Battery,Alvandi,34,,normal,RSSSF
+2005-0098,Saba Battery,Ghasemian,52,,normal,RSSSF
+2005-0098,Bargh Shiraz,Abedi,8,,normal,RSSSF
+2005-0098,Bargh Shiraz,Abedi,64,,normal,RSSSF
+2005-0098,Bargh Shiraz,Bakhtiarizade,55,,normal,RSSSF
+2005-0098,Bargh Shiraz,Matori,75,,normal,RSSSF
+2005-0099,Esteghlal,Mansorian,35,,normal,RSSSF
+2005-0099,Esteghlal,Akbarpour,77,,normal,RSSSF
+2005-0099,Esteghlal,Samereh,81,,normal,RSSSF
+2005-0100,Persepolis,Emamifar,85,,normal,RSSSF
+2005-0102,Aboomoslem,Fazli,63,,normal,RSSSF
+2005-0103,Paykan,Sarabadani,90,,normal,RSSSF
+2005-0103,Saba Battery,Sarasiabi,90,3,normal,RSSSF
+2005-0104,Zob Ahan,Esteratolat,62,,normal,RSSSF
+2005-0104,Zob Ahan,S.Heidari,90,3,normal,RSSSF
+2005-0105,Foolad,Sharifinasab,39,,normal,RSSSF
+2005-0105,Foolad,Momenzadeh,67,,normal,RSSSF
+2005-0105,Damash Gilan,Mohamadkhani,22,,normal,RSSSF
+2005-0106,Shamoushak,Moslemzadeh,61,,normal,RSSSF
+2005-0106,Shamoushak,Tavakoli,84,,normal,RSSSF
+2005-0106,Sepahan,Khatibi,55,,normal,RSSSF
+2005-0107,Bargh Shiraz,Matori,69,,normal,RSSSF
+2005-0107,Fajr Sepasi,Talebi,24,,normal,RSSSF
+2005-0107,Fajr Sepasi,Talebi,29,,normal,RSSSF
+2005-0108,Malavan,Gholamin,67,,normal,RSSSF
+2005-0110,Persepolis,Entezari,90,,normal,RSSSF
+2005-0111,Sepahan,Bezik,67,,normal,RSSSF
+2005-0111,Sepahan,Khatibi,80,,normal,RSSSF
+2005-0111,Esteghlal,Samereh,28,,normal,RSSSF
+2005-0111,Esteghlal,Enayati,50,,normal,RSSSF
+2005-0113,Esteghlal Ahvaz,Eidizadeh,35,,normal,RSSSF
+2005-0113,Esteghlal Ahvaz,Taghipour,59,,normal,RSSSF
+2005-0113,Esteghlal Ahvaz,Rezaei,65,,normal,RSSSF
+2005-0113,Esteghlal Ahvaz,Zadmahmod,67,,normal,RSSSF
+2005-0113,Esteghlal Ahvaz,Akbari,70,,normal,RSSSF
+2005-0113,Esteghlal Ahvaz,Akbari,85,,normal,RSSSF
+2005-0114,Pas Tehran,Azizi,45,,normal,RSSSF
+2005-0114,Foolad,Momenzadeh,20,,normal,RSSSF
+2005-0116,Damash Gilan,Yazdani,35,,normal,RSSSF
+2005-0116,Damash Gilan,Yazdani,46,,normal,RSSSF
+2005-0116,Bargh Shiraz,Eini,58,,normal,RSSSF
+2005-0117,Fajr Sepasi,Rezaei,8,,normal,RSSSF
+2005-0117,Fajr Sepasi,Madanchi,90,4,normal,RSSSF
+2005-0117,Paykan,Vaziri,38,,normal,RSSSF
+2005-0118,Foolad,Mobali,53,,normal,RSSSF
+2005-0119,Saba Battery,Zohani,9,,normal,RSSSF
+2005-0119,Saba Battery,Hamedani,45,,normal,RSSSF
+2005-0119,Saba Battery,Daei,49,,normal,RSSSF
+2005-0120,Saipa,Sharafi,88,,normal,RSSSF
+2005-0120,Sepahan,Khatibi,70,,normal,RSSSF
+2005-0120,Sepahan,Aghaei,77,,normal,RSSSF
+2005-0121,Aboomoslem,Fazli,6,,normal,RSSSF
+2005-0121,Aboomoslem,Fazli,65,,normal,RSSSF
+2005-0121,Aboomoslem,Badamaki,90,2,normal,RSSSF
+2005-0121,Zob Ahan,Rajabzadeh,12,,normal,RSSSF
+2005-0121,Zob Ahan,Hamrang,75,,normal,RSSSF
+2005-0122,Esteghlal Ahvaz,Al-Nameh,21,,normal,RSSSF
+2005-0122,Esteghlal Ahvaz,JalaliSabet,25,,normal,RSSSF
+2005-0122,Esteghlal,Enayati,7,,normal,RSSSF
+2005-0122,Esteghlal,Enayati,40,,normal,RSSSF
+2005-0123,Damash Gilan,Ashorizad,8,,normal,RSSSF
+2005-0123,Damash Gilan,Salamibakhsh,75,,normal,RSSSF
+2005-0123,Paykan,Vaziri,2,,normal,RSSSF
+2005-0123,Paykan,Farahani,40,,normal,RSSSF
+2005-0123,Paykan,Kashi,79,,normal,RSSSF
+2005-0124,Pas Tehran,Eini,2,,normal,RSSSF
+2005-0124,Pas Tehran,Borhani,15,,normal,RSSSF
+2005-0124,Pas Tehran,Borhani,83,,normal,RSSSF
+2005-0124,Pas Tehran,Traoré,40,,normal,RSSSF
+2005-0124,Pas Tehran,Razaghirad,45,,normal,RSSSF
+2005-0124,Bargh Shiraz,Pakniat,12,,normal,RSSSF
+2005-0125,Malavan,Gholamin,67,,normal,RSSSF
+2005-0126,Foolad,Mobali,45,,normal,RSSSF
+2005-0126,Foolad,Soleimani,46,,normal,RSSSF
+2005-0127,Esteghlal Ahvaz,Zadmahmod,10,,normal,RSSSF
+2005-0128,Esteghlal,Enayati,17,,normal,RSSSF
+2005-0128,Esteghlal,Enayati,59,,normal,RSSSF
+2005-0128,Esteghlal,Enayati,79,,normal,RSSSF
+2005-0128,Saba Battery,Zohani,35,,normal,RSSSF
+2005-0129,Pas Tehran,Nekonam,32,,normal,RSSSF
+2005-0129,Pas Tehran,Nekonam,60,,normal,RSSSF
+2005-0130,Bargh Shiraz,Abedi,24,,normal,RSSSF
+2005-0130,Persepolis,Kazemian,45,,normal,RSSSF
+2005-0130,Persepolis,Mahdavi,47,,normal,RSSSF
+2005-0131,Zob Ahan,Rajabzadeh,62,,normal,RSSSF
+2005-0132,Foolad,Mousavi,5,,normal,RSSSF
+2005-0133,Shamoushak,Geraeili,33,,normal,RSSSF
+2005-0134,Malavan,Ghorbani,44,,normal,RSSSF
+2005-0134,Malavan,Ghorbani,55,,normal,RSSSF
+2005-0134,Malavan,Gholamin,79,,normal,RSSSF
+2005-0135,Persepolis,Oladi,11,,normal,RSSSF
+2005-0135,Persepolis,Kazemian,32,,normal,RSSSF
+2005-0135,Paykan,Tahmasebi,23,,normal,RSSSF
+2005-0136,Pas Tehran,Razaghirad,28,,normal,RSSSF
+2005-0136,Pas Tehran,Razaghirad,40,,normal,RSSSF
+2005-0136,Pas Tehran,Nekonam,76,,normal,RSSSF
+2005-0136,Malavan,Jamshidian,7,,normal,RSSSF
+2005-0136,Malavan,Yahyanejad,29,,normal,RSSSF
+2005-0137,Zob Ahan,Fatemi,24,,normal,RSSSF
+2005-0137,Zob Ahan,Tahmasebi,90,2,normal,RSSSF
+2005-0138,Esteghlal Ahvaz,Alvez,5,,normal,RSSSF
+2005-0139,Aboomoslem,Fazli,16,,normal,RSSSF
+2005-0139,Aboomoslem,Fazli,90,2,normal,RSSSF
+2005-0139,Aboomoslem,Shirkhanlo,83,,normal,RSSSF
+2005-0139,Bargh Shiraz,Motovaselzadeh,28,,normal,RSSSF
+2005-0139,Bargh Shiraz,Matori,57,,normal,RSSSF
+2005-0140,Shamoushak,Rahimi,49,,normal,RSSSF
+2005-0141,Saba Battery,Niknazar,45,,normal,RSSSF
+2005-0141,Saba Battery,Daei,85,,normal,RSSSF
+2005-0141,Sepahan,Talebnasab,20,,normal,RSSSF
+2005-0145,Pas Tehran,Borhani,33,,normal,RSSSF
+2005-0145,Esteghlal,Enayati,62,,normal,RSSSF
+2005-0145,Esteghlal,Majidi,83,,normal,RSSSF
+2005-0146,Zob Ahan,Azizi,88,,normal,RSSSF
+2005-0147,Fajr Sepasi,Talebi,55,,normal,RSSSF
+2005-0147,Esteghlal Ahvaz,Kiani,19,,normal,RSSSF
+2005-0147,Esteghlal Ahvaz,Jajalisabet,63,,normal,RSSSF
+2005-0148,Foolad,Mobali,14,,normal,RSSSF
+2005-0148,Foolad,Ahmadi,64,,normal,RSSSF
+2005-0148,Foolad,Montazeri,83,,normal,RSSSF
+2005-0148,Foolad,Hamidi,90,2,normal,RSSSF
+2005-0149,Persepolis,Oladi,45,,normal,RSSSF
+2005-0149,Persepolis,Jamshidi,58,,normal,RSSSF
+2005-0149,Shamoushak,Jabarpour,83,,normal,RSSSF
+2005-0150,Saipa,Sadeghi,53,,normal,RSSSF
+2005-0150,Saba Battery,Saminia,11,,normal,RSSSF
+2005-0150,Saba Battery,Ebrahimi,60,,normal,RSSSF
+2005-0153,Aboomoslem,Fazli,47,,normal,RSSSF
+2005-0153,Aboomoslem,Mansouri,50,,normal,RSSSF
+2005-0154,Pas Tehran,Borhani,64,,normal,RSSSF
+2005-0156,Esteghlal Ahvaz,Daghagheleh,23,,normal,RSSSF
+2005-0157,Foolad,Momenzadeh,63,,normal,RSSSF
+2005-0158,Fajr Sepasi,Gh.Rezaei,90,1,normal,RSSSF
+2005-0159,Esteghlal,Enayati,69,,normal,RSSSF
+2005-0159,Esteghlal,Fekri,84,,normal,RSSSF
+2005-0159,Esteghlal,Ghorbani,90,1,normal,RSSSF
+2005-0159,Persepolis,Rezaei,74,,normal,RSSSF
+2005-0159,Persepolis,Entezari,77,,normal,RSSSF
+2005-0160,Saipa,Abbasfard,79,,normal,RSSSF
+2005-0160,Foolad,Momenzadeh,20,,normal,RSSSF
+2005-0160,Foolad,Mobali,41,,normal,RSSSF
+2005-0161,Paykan,Ghaforiasl,41,,normal,RSSSF
+2005-0162,Malavan,Ghorbani,78,,normal,RSSSF
+2005-0162,Persepolis,Bagheri,54,,normal,RSSSF
+2005-0162,Persepolis,Oladi,84,,normal,RSSSF
+2005-0165,Esteghlal,Enayati,40,,normal,RSSSF
+2005-0165,Esteghlal,Enayati,90,,normal,RSSSF
+2005-0166,Pas Tehran,Borhani,78,,normal,RSSSF
+2005-0166,Esteghlal Ahvaz,Akbari,77,,normal,RSSSF
+2005-0167,Saipa,Bostani,4,,normal,RSSSF
+2005-0168,Foolad,Hamidi,66,,normal,RSSSF
+2005-0168,Malavan,Shirzad,85,,normal,RSSSF
+2005-0169,Bargh Shiraz,Abedi,45,,normal,RSSSF
+2005-0169,Paykan,Heidari,64,,normal,RSSSF
+2005-0170,Zob Ahan,Mohamadpor,54,,normal,RSSSF
+2005-0170,Zob Ahan,Rajabzadeh,58,,normal,RSSSF
+2005-0171,Aboomoslem,Jabari,36,,normal,RSSSF
+2005-0171,Aboomoslem,Jabari,52,,normal,RSSSF
+2005-0171,Esteghlal,Enayati,85,,normal,RSSSF
+2005-0171,Esteghlal,Bao,86,,normal,RSSSF
+2005-0171,Esteghlal,A.Akbarpor,90,2,normal,RSSSF
+2005-0172,Esteghlal Ahvaz,Zadmahmod,58,,normal,RSSSF
+2005-0172,Persepolis,Rezapor,85,,normal,RSSSF
+2005-0174,Malavan,Hosseini,36,,normal,RSSSF
+2005-0174,Bargh Shiraz,Matori,90,2,normal,RSSSF
+2005-0176,Shamoushak,Geraeili,12,,normal,RSSSF
+2005-0176,Shamoushak,Geraeili,37,,normal,RSSSF
+2005-0176,Foolad,Mobali,55,,normal,RSSSF
+2005-0177,Zob Ahan,Fatemi,4,,normal,RSSSF
+2005-0177,Zob Ahan,Tahmasebi,37,,normal,RSSSF
+2005-0177,Zob Ahan,S.Heidari,71,,normal,RSSSF
+2005-0178,Esteghlal Ahvaz,Akbari,45,,normal,RSSSF
+2005-0180,Zob Ahan,Fatemi,53,,normal,RSSSF
+2005-0180,Sepahan,Khatibi,6,,normal,RSSSF
+2005-0181,Pas Tehran,Shakori,90,1,normal,RSSSF
+2005-0182,Paykan,Barto,3,,normal,RSSSF
+2005-0182,Paykan,Vaziri,48,,normal,RSSSF
+2005-0182,Malavan,Khavandi,71,,normal,RSSSF
+2005-0183,Bargh Shiraz,Sasani,42,,normal,RSSSF
+2005-0183,Bargh Shiraz,Pakniat,56,,normal,RSSSF
+2005-0183,Bargh Shiraz,Amiri,72,,normal,RSSSF
+2005-0183,Shamoushak,Mehdizadeh,45,,normal,RSSSF
+2005-0184,Foolad,Mobali,65,,normal,RSSSF
+2005-0185,Persepolis,Ansarian,33,,normal,RSSSF
+2005-0186,Malavan,Khavandi,33,,normal,RSSSF
+2005-0186,Malavan,Khavandi,75,,normal,RSSSF
+2005-0186,Malavan,Ashjari,32,,normal,RSSSF
+2005-0186,Malavan,Ashjari,59,,normal,RSSSF
+2005-0186,Malavan,Giahi,72,,normal,RSSSF
+2005-0187,Shamoushak,Geraeili,31,,normal,RSSSF
+2005-0188,Sepahan,Khatbi,36,,normal,RSSSF
+2005-0188,Foolad,Badavi,80,,normal,RSSSF
+2005-0190,Esteghlal,Enayati,80,,normal,RSSSF
+2005-0190,Esteghlal,Enayati,85,,normal,RSSSF
+2005-0190,Esteghlal,Akbarpor,90,2,normal,RSSSF
+2005-0190,Bargh Shiraz,Amiri,57,,normal,RSSSF
+2005-0190,Bargh Shiraz,Aghamohamadi,60,,normal,RSSSF
+2005-0191,Zob Ahan,Fatemi,18,,normal,RSSSF
+2005-0191,Zob Ahan,Karimian,90,1,normal,RSSSF
+2005-0191,Saba Battery,Daei,44,,normal,RSSSF
+2005-0191,Saba Battery,Daei,74,,normal,RSSSF
+2005-0191,Saba Battery,Daghighi,74,,normal,RSSSF
+2005-0192,Malavan,Yahyanejad,81,,normal,RSSSF
+2005-0192,Shamoushak,Moslemzadeh,4,,normal,RSSSF
+2005-0193,Esteghlal,S.Akbarpor,75,,normal,RSSSF
+2005-0194,Fajr Sepasi,Khodayari,45,,normal,RSSSF
+2005-0195,Bargh Shiraz,Sasani,44,,normal,RSSSF
+2005-0196,Saipa,Shojaei,7,,normal,RSSSF
+2005-0196,Pas Tehran,Shakori,38,,normal,RSSSF
+2005-0196,Pas Tehran,Bayatinia,40,,normal,RSSSF
+2005-0196,Pas Tehran,Borhani,82,,normal,RSSSF
+2005-0197,Persepolis,Asadi,20,,normal,RSSSF
+2005-0197,Persepolis,Jabari,42,,normal,RSSSF
+2005-0197,Persepolis,Entezari,45,,normal,RSSSF
+2005-0197,Persepolis,Emamifar,57,,normal,RSSSF
+2005-0197,Persepolis,Kazemian,61,,normal,RSSSF
+2005-0197,Persepolis,Oladi,82,,normal,RSSSF
+2005-0198,Esteghlal,Mansorian,8,,normal,RSSSF
+2005-0198,Esteghlal,Akbarpor,16,,normal,RSSSF
+2005-0198,Esteghlal,Hosseini,78,,normal,RSSSF
+2005-0198,Malavan,Khavandi,35,,normal,RSSSF
+2005-0199,Pas Tehran,Bayatinia,3,,normal,RSSSF
+2005-0199,Persepolis,Ansarian,11,,normal,RSSSF
+2005-0200,Saipa,Hasheminasab,57,,normal,RSSSF
+2005-0200,Shamoushak,Jabarpor,73,,normal,RSSSF
+2005-0201,Sepahan,Khatibi,31,,normal,RSSSF
+2005-0201,Paykan,Ebrahimian,9,,normal,RSSSF
+2005-0201,Paykan,Barto,90,,normal,RSSSF
+2005-0203,Esteghlal Ahvaz,Eidizaeh,76,,normal,RSSSF
+2005-0203,Bargh Shiraz,Pakniat,86,,normal,RSSSF
+2005-0206,Shamoushak,Mohseni,27,,normal,RSSSF
+2005-0206,Pas Tehran,Nekonam,90,,normal,RSSSF
+2005-0207,Damash Gilan,Naji,51,,normal,RSSSF
+2005-0207,Sepahan,Seyedsalehi,55,,normal,RSSSF
+2005-0208,Aboomoslem,Fazli,51,,normal,RSSSF
+2005-0208,Aboomoslem,Fazli,68,,normal,RSSSF
+2005-0208,Esteghlal Ahvaz,Taghipor,57,,normal,RSSSF
+2005-0208,Esteghlal Ahvaz,Bijani,63,,normal,RSSSF
+2005-0209,Sepahan,Bezik,27,,normal,RSSSF
+2005-0209,Aboomoslem,Fazli,47,,normal,RSSSF
+2005-0210,Saba Battery,Zohani,4,,normal,RSSSF
+2005-0210,Saba Battery,Zohani,70,,normal,RSSSF
+2005-0210,Saba Battery,Daei,55,,normal,RSSSF
+2005-0210,Saba Battery,Soltani,67,,normal,RSSSF
+2005-0210,Pas Tehran,Ghasempor,20,,normal,RSSSF
+2005-0210,Pas Tehran,Ghasempor,35,,normal,RSSSF
+2005-0210,Pas Tehran,Shakori,40,,normal,RSSSF
+2005-0211,Foolad,Mobali,32,,normal,RSSSF
+2005-0212,Persepolis,Oladi,90,2,normal,RSSSF
+2005-0213,Zob Ahan,Tahmasebi,70,,normal,RSSSF
+2005-0214,Esteghlal,Enayati,75,,normal,RSSSF
+2005-0215,Paykan,Farshbaf,27,,normal,RSSSF
+2005-0215,Paykan,Nori,75,,normal,RSSSF
+2005-0215,Esteghlal Ahvaz,Bijani,26,,normal,RSSSF
+2005-0216,Bargh Shiraz,Matori,75,,normal,RSSSF
+2005-0217,Esteghlal Ahvaz,Bijani,47,,normal,RSSSF
+2005-0217,Zob Ahan,Rajabzadeh,46,,normal,RSSSF
+2005-0217,Zob Ahan,Rajabzadeh,70,,normal,RSSSF
+2005-0218,Persepolis,Kazemian,17,,normal,RSSSF
+2005-0218,Sepahan,Khatibi,75,,normal,RSSSF
+2005-0218,Sepahan,Khatibi,85,,normal,RSSSF
+2005-0221,Damash Gilan,Chavoshi,6,,normal,RSSSF
+2005-0221,Damash Gilan,Chavoshi,51,,normal,RSSSF
+2005-0221,Pas Tehran,Razaghirad,11,,normal,RSSSF
+2005-0221,Pas Tehran,Shakori,90,2,normal,RSSSF
+2005-0222,Foolad,Hamidi,35,,normal,RSSSF
+2005-0222,Foolad,Hamidi,75,,normal,RSSSF
+2005-0223,Pas Tehran,Teraoreh,90,2,normal,RSSSF
+2005-0224,Sepahan,Kabir,52,,normal,RSSSF
+2005-0225,Persepolis,Entezari,33,,normal,RSSSF
+2005-0225,Persepolis,Entezari,38,,normal,RSSSF
+2005-0225,Persepolis,Asadi,62,,normal,RSSSF
+2005-0225,Aboomoslem,Kheiri,19,,normal,RSSSF
+2005-0225,Aboomoslem,Jabari,77,,normal,RSSSF
+2005-0226,Esteghlal,Kazemi,35,,normal,RSSSF
+2005-0226,Esteghlal,Gilaori,54,,normal,RSSSF
+2005-0226,Esteghlal,Kheiri,75,,normal,RSSSF
+2005-0226,Esteghlal,Majidi,77,,normal,RSSSF
+2005-0226,Saipa,Yousefi,70,,normal,RSSSF
+2005-0226,Saipa,Abasfard,84,,normal,RSSSF
+2005-0226,Saipa,Abasfard,89,,normal,RSSSF
+2005-0227,Pas Tehran,Hedayati,49,,normal,RSSSF
+2005-0227,Pas Tehran,Teraoreh,70,,normal,RSSSF
+2005-0227,Zob Ahan,Teraoreh,52,,normal,RSSSF
+2005-0227,Zob Ahan,Karimian,89,,normal,RSSSF
+2005-0228,Saba Battery,Bakhtiarizadeh,68,,normal,RSSSF
+2005-0228,Saba Battery,Daei,88,,normal,RSSSF
+2005-0228,Paykan,Farahani,34,,normal,RSSSF
+2005-0228,Paykan,Ghaforiasl,82,,normal,RSSSF
+2005-0229,Foolad,Mobali,14,,normal,RSSSF
+2005-0229,Foolad,Mobali,42,,normal,RSSSF
+2005-0230,Malavan,Ghorbani,72,,normal,RSSSF
+2005-0231,Sepahan,Aghaei,39,,normal,RSSSF
+2005-0231,Shamoushak,Siamtabar,79,,normal,RSSSF
+2005-0232,Fajr Sepasi,Sasani,90,3,normal,RSSSF
+2005-0232,Bargh Shiraz,Gholamalitabar,39,,normal,RSSSF
+2005-0233,Foolad,Kolahkaj,59,,normal,RSSSF
+2005-0233,Foolad,Hamidi,82,,normal,RSSSF
+2005-0233,Pas Tehran,Rajabi,74,,normal,RSSSF
+2005-0234,Esteghlal,Enayati,13,,normal,RSSSF
+2005-0234,Esteghlal,S.Akbarpor,69,,normal,RSSSF
+2005-0234,Sepahan,Khatibi,62,,normal,RSSSF
+2005-0234,Sepahan,Khatibi,84,,normal,RSSSF
+2005-0235,Paykan,Ghaforiasl,77,,normal,RSSSF
+2005-0235,Fajr Sepasi,Esmaeili,32,,normal,RSSSF
+2005-0235,Fajr Sepasi,Esmaeili,89,,normal,RSSSF
+2005-0236,Zob Ahan,Rajabzadeh,37,,normal,RSSSF
+2005-0236,Zob Ahan,Dasilva,89,,normal,RSSSF
+2005-0236,Zob Ahan,Heidari,90,3,normal,RSSSF
+2005-0236,Persepolis,Entezari,78,,normal,RSSSF
+2005-0236,Persepolis,Kazemian,90,1,normal,RSSSF
+2005-0237,Malavan,Jamshidian,30,,normal,RSSSF
+2005-0237,Malavan,Nazarpak,82,,normal,RSSSF
+2005-0238,Bargh Shiraz,Amiri,63,,normal,RSSSF
+2005-0238,Bargh Shiraz,Sahandrazian,78,,normal,RSSSF
+2005-0238,Bargh Shiraz,Abedi,84,,normal,RSSSF
+2005-0238,Bargh Shiraz,Matori,86,,normal,RSSSF
+2005-0238,Damash Gilan,Chavoshi,18,,normal,RSSSF
+2005-0239,Esteghlal Ahvaz,Rezaei,7,,normal,RSSSF
+2005-0239,Esteghlal Ahvaz,Bijani,27,,normal,RSSSF
+2005-0239,Esteghlal Ahvaz,Zadmahmod,33,,normal,RSSSF
+2005-0240,Saipa,Yousefi,66,,normal,RSSSF
+2006-0001,Shahid Ghandi,Hossein Beigi,83,,penalti,RSSSF
+2006-0002,Esteghlal Ahvaz,Fereidon Fazli,37,,normal,RSSSF
+2006-0002,Esteghlal Ahvaz,Fereidon Fazli,47,,normal,RSSSF
+2006-0002,Esteghlal Ahvaz,Gholamreza Eidizadeh,61,,penalti,RSSSF
+2006-0002,Esteghlal Ahvaz,Adriano Alvez,85,,normal,RSSSF
+2006-0002,Foolad,Iman Mobali,32,,penalti,RSSSF
+2006-0002,Foolad,Hossein Kaebi,35,,normal,RSSSF
+2006-0003,Saipa,Alireza Abbasfard,83,,normal,RSSSF
+2006-0003,Pas Tehran,Arash Borhani,19,,normal,RSSSF
+2006-0003,Pas Tehran,Arash Borhani,47,,normal,RSSSF
+2006-0003,Pas Tehran,Mohsen Bayatinia,84,,normal,RSSSF
+2006-0004,Esteghlal,Alireza Nikbakht Vahedi,7,,normal,RSSSF
+2006-0004,Esteghlal,Reza Enayati,25,,normal,RSSSF
+2006-0004,Esteghlal,Reza Enayati,85,,penalti,RSSSF
+2006-0004,Esteghlal,Siavash Akbarpour,41,,normal,RSSSF
+2006-0004,Saba Battery,Mostafa Mehdizadeh,68,,normal,RSSSF
+2006-0005,Fajr Sepasi,Bahram Esmaeili,9,,normal,RSSSF
+2006-0005,Fajr Sepasi,Hashem Beigzadeh,61,,normal,RSSSF
+2006-0005,Persepolis,Ali Alizadeh,25,,normal,RSSSF
+2006-0005,Persepolis,Ali Ansarian,90,4,normal,RSSSF
+2006-0006,Malavan,Ali Ghorbani,9,,normal,RSSSF
+2006-0007,Sepahan,Jalal Akbari,17,,normal,RSSSF
+2006-0007,Sepahan,Saeed Bayat,29,,normal,RSSSF
+2006-0007,Sepahan,Abbas Aghaei,55,,penalti,RSSSF
+2006-0007,Sepahan,Edmond Bezik,77,,normal,RSSSF
+2006-0008,Aboomoslem,Reza Jabari,51,,penalti,RSSSF
+2006-0008,Zob Ahan,Joelson da Silva,1,,normal,RSSSF
+2006-0008,Zob Ahan,Joelson da Silva,22,,normal,RSSSF
+2006-0008,Zob Ahan,Joelson da Silva,88,,normal,RSSSF
+2006-0009,Pas Tehran,Javad Shirzad,16,,normal,RSSSF
+2006-0010,Saba Battery,Robert Markosi,27,,normal,RSSSF
+2006-0010,Saba Battery,Sohrab Bakhtiarizadeh,40,,normal,RSSSF
+2006-0010,Saba Battery,Saeed Daghighi,61,,normal,RSSSF
+2006-0010,Malavan,Ali YahyaNejhad,14,,normal,RSSSF
+2006-0010,Malavan,Hadi Nazarpak,78,,normal,RSSSF
+2006-0012,Bargh Shiraz,Farid Abedi,58,,normal,RSSSF
+2006-0012,Aboomoslem,Hossein Badamaki,45,,normal,RSSSF
+2006-0013,Sepahan,Mehdi SeyedSalehi,69,,normal,RSSSF
+2006-0014,Zob Ahan,Reza Azizi,6,,normal,RSSSF
+2006-0017,Fajr Sepasi,Hashem Beigzadeh,59,,normal,RSSSF
+2006-0017,Shahid Ghandi,Carlos Santos,30,,normal,RSSSF
+2006-0017,Shahid Ghandi,Denis Santos,63,,normal,RSSSF
+2006-0018,Esteghlal Ahvaz,Adriano Alvez,66,,normal,RSSSF
+2006-0018,Bargh Shiraz,Behrouz Pakniat,77,,normal,RSSSF
+2006-0019,Sepahan,Jalal Akbari,9,,penalti,RSSSF
+2006-0019,Sepahan,Jalal Akbari,81,,normal,RSSSF
+2006-0020,Zob Ahan,Mehdi Rajabzadeh,30,,normal,RSSSF
+2006-0020,Zob Ahan,Hamid Azizzadeh,71,,normal,RSSSF
+2006-0021,Saipa,Alireza Abbasfard,27,,normal,RSSSF
+2006-0021,Saipa,Amir Vaziri,69,,normal,RSSSF
+2006-0021,Shamoushak,Mohamad Jabarpour,90,,penalti,RSSSF
+2006-0022,Malavan,Maziar Zare,28,,normal,RSSSF
+2006-0022,Malavan,Mohamad Gholamin,90,,normal,RSSSF
+2006-0022,Esteghlal,Siavash Akbarpour,34,,normal,RSSSF
+2006-0022,Esteghlal,Siavash Akbarpour,51,,normal,RSSSF
+2006-0022,Esteghlal,Ali YahyaNejhad,36,,contra,RSSSF
+2006-0023,Rah Ahan,Ahmad Taghavi,47,,normal,RSSSF
+2006-0024,Esteghlal Ahvaz,Fereidon Fazli,11,,penalti,RSSSF
+2006-0024,Esteghlal Ahvaz,Adriano Alvez,65,,normal,RSSSF
+2006-0024,Esteghlal Ahvaz,Adriano Alvez,68,,normal,RSSSF
+2006-0024,Esteghlal Ahvaz,Amir KhalifehAsl,85,,normal,RSSSF
+2006-0025,Zob Ahan,Esmaeil Farhadi,16,,normal,RSSSF
+2006-0025,Zob Ahan,Keivan Sajedi,90,4,normal,RSSSF
+2006-0026,Foolad,Hossein Kaebi,26,,normal,RSSSF
+2006-0026,Foolad,Pejhman Montazeri,62,,normal,RSSSF
+2006-0026,Foolad,Lefteh Hamidi,90,3,normal,RSSSF
+2006-0027,Bargh Shiraz,Mehdi Shiri,6,,penalti,RSSSF
+2006-0030,Shamoushak,Esfandiar Mohseni,46,,normal,RSSSF
+2006-0030,Shamoushak,Mohamad Jabarpour,60,,penalti,RSSSF
+2006-0030,Persepolis,Ali Alizadeh,75,,normal,RSSSF
+2006-0031,Pas Tehran,Javad Nekonam,11,,normal,RSSSF
+2006-0031,Pas Tehran,Iman Razaghirad,13,,normal,RSSSF
+2006-0031,Pas Tehran,Eisa Teraoreh,66,,normal,RSSSF
+2006-0032,Esteghlal,Reza Enayati,11,,normal,RSSSF
+2006-0032,Esteghlal,Siavash Akbarpour,85,,normal,RSSSF
+2006-0034,Sepahan,Mehdi SeyedSalehi,56,,normal,RSSSF
+2006-0035,Rah Ahan,Hadi Asqari,48,,normal,RSSSF
+2006-0036,Saipa,Dariush Yazdani,73,,normal,RSSSF
+2006-0036,Foolad,Omid Sharifinasab,90,4,penalti,RSSSF
+2006-0037,Persepolis,Mehrzad Madanchi,69,,normal,RSSSF
+2006-0038,Aboomoslem,Davoud DaneshDoost,88,,normal,RSSSF
+2006-0038,Malavan,Mohsen Giahi,3,,normal,RSSSF
+2006-0038,Malavan,Hadi Nazarpak,50,,normal,RSSSF
+2006-0039,Shamoushak,Mohsen Yousefi,42,,normal,RSSSF
+2006-0040,Saba Battery,Ali Daei,52,,normal,RSSSF
+2006-0040,Saba Battery,Ali Daei,32,,normal,RSSSF
+2006-0040,Saba Battery,Saeed Daghighi,54,,normal,RSSSF
+2006-0040,Sepahan,Mehdi SeyedSalehi,1,,normal,RSSSF
+2006-0042,Saipa,Hamidreza Rajabi,44,,normal,RSSSF
+2006-0043,Pas Tehran,Mohsen Bayatinia,5,,normal,RSSSF
+2006-0043,Pas Tehran,Javad Nekonam,90,3,normal,RSSSF
+2006-0044,Foolad,Nader Ahmadi,47,,normal,RSSSF
+2006-0045,Esteghlal,Siavash Akbarpour,52,,normal,RSSSF
+2006-0045,Esteghlal,Reza Enayati,57,,normal,RSSSF
+2006-0045,Esteghlal,Reza Enayati,65,,normal,RSSSF
+2006-0046,Malavan,Hadi Tamini,72,,normal,RSSSF
+2006-0046,Malavan,Ali YahyaNejhad,89,,normal,RSSSF
+2006-0046,Malavan,Mohamad Gholamin,90,2,normal,RSSSF
+2006-0046,Esteghlal Ahvaz,Fereidon Fazli,4,,normal,RSSSF
+2006-0046,Esteghlal Ahvaz,Adriano Alvez,53,,normal,RSSSF
+2006-0047,Shahid Ghandi,Behshad Yavarzadeh,30,,normal,RSSSF
+2006-0047,Shahid Ghandi,Denis Santos,77,,normal,RSSSF
+2006-0048,Esteghlal Ahvaz,Saeed Ramezani,70,,normal,RSSSF
+2006-0049,Fajr Sepasi,Vahid Rezaei,54,,normal,RSSSF
+2006-0049,Saba Battery,Sohrab Bakhtiarizadeh,39,,normal,RSSSF
+2006-0050,Saipa,Majid Ayobi,36,,normal,RSSSF
+2006-0050,Saipa,Mohsen Khalili,54,,normal,RSSSF
+2006-0050,Saipa,Amir Vaziri,55,,normal,RSSSF
+2006-0050,Saipa,Amir Vaziri,65,,normal,RSSSF
+2006-0050,Saipa,Masoud Shojaei,57,,normal,RSSSF
+2006-0050,Saipa,Hamidreza Rajabi,58,,normal,RSSSF
+2006-0051,Rah Ahan,Hadi Asqari,62,,normal,RSSSF
+2006-0052,Shamoushak,Esfandiar Mohseni,30,,normal,RSSSF
+2006-0052,Foolad,Emad Reza,26,,normal,RSSSF
+2006-0052,Foolad,Nader Ahmadi,83,,normal,RSSSF
+2006-0053,Pas Tehran,Milad Meidavoudi,3,,normal,RSSSF
+2006-0053,Pas Tehran,Arash Borhani,89,,normal,RSSSF
+2006-0054,Sepahan,Mehdi Jafarpour,31,,normal,RSSSF
+2006-0055,Persepolis,Ali Alizadeh,5,,normal,RSSSF
+2006-0055,Zob Ahan,Mehdi Rajabzadeh,56,,normal,RSSSF
+2006-0056,Saba Battery,Yadollah Akbari,15,,normal,RSSSF
+2006-0056,Saipa,Hamidreza Rajabi,59,,normal,RSSSF
+2006-0057,Persepolis,Mehdi Eini,75,,contra,RSSSF
+2006-0058,Pas Tehran,Milad Meidavoudi,38,,normal,RSSSF
+2006-0058,Esteghlal Ahvaz,Fereidon Fazli,41,,normal,RSSSF
+2006-0058,Esteghlal Ahvaz,Fereidon Fazli,45,,normal,RSSSF
+2006-0058,Esteghlal Ahvaz,Fereidon Fazli,82,,normal,RSSSF
+2006-0059,Zob Ahan,Farshad Bahadorani,55,,normal,RSSSF
+2006-0059,Shamoushak,Majid Kavianpour,63,,normal,RSSSF
+2006-0060,Malavan,Mohamad Gholami,85,,normal,RSSSF
+2006-0061,Aboomoslem,Hossein Badamaki,30,,normal,RSSSF
+2006-0061,Aboomoslem,Hossein Badamaki,58,,normal,RSSSF
+2006-0062,Foolad,Asghar Rameshgar,4,,normal,RSSSF
+2006-0062,Foolad,Omid Sharifinasab,63,,penalti,RSSSF
+2006-0064,Persepolis,Ali Ansarian,19,,normal,RSSSF
+2006-0064,Persepolis,Ali Alizadeh,62,,normal,RSSSF
+2006-0064,Saba Battery,Sohrab Bakhtiarizadeh,45,,normal,RSSSF
+2006-0064,Saba Battery,Ali Daei,49,,normal,RSSSF
+2006-0065,Rah Ahan,Amin Torkashvand,41,,normal,RSSSF
+2006-0065,Rah Ahan,Hadi Asqari,62,,normal,RSSSF
+2006-0065,Rah Ahan,Hasan Sorori,90,2,normal,RSSSF
+2006-0065,Esteghlal Ahvaz,Fereidon Fazli,85,,penalti,RSSSF
+2006-0067,Fajr Sepasi,Farshid Talebi,51,,normal,RSSSF
+2006-0068,Shamoushak,Reza Ostovari,55,,normal,RSSSF
+2006-0068,Bargh Shiraz,Behrouz Pakniat,26,,normal,RSSSF
+2006-0069,Sepahan,Ahmad Mohamadpour,70,,normal,RSSSF
+2006-0069,Aboomoslem,Abdollah Shahhosseini,52,,normal,RSSSF
+2006-0070,Shahid Ghandi,Mohsen Hanifi,66,,normal,RSSSF
+2006-0070,Zob Ahan,Mehdi Rajabzadeh,27,,normal,RSSSF
+2006-0070,Zob Ahan,Mehdi Rajabzadeh,54,,normal,RSSSF
+2006-0070,Zob Ahan,Mehdi Rajabzadeh,86,,normal,RSSSF
+2006-0070,Zob Ahan,Mehdi Rajabzadeh,88,,normal,RSSSF
+2006-0070,Zob Ahan,Joelson da Silva,56,,normal,RSSSF
+2006-0072,Pas Tehran,Meisam Maniei,82,,normal,RSSSF
+2006-0072,Pas Tehran,Javad Nekonam,85,,penalti,RSSSF
+2006-0072,Rah Ahan,Amir Azhari,53,,normal,RSSSF
+2006-0072,Rah Ahan,Alireza Mohamad,79,,normal,RSSSF
+2006-0073,Saba Battery,Yahya Golmohamadi,47,,normal,RSSSF
+2006-0073,Saba Battery,Yahya Golmohamadi,55,,normal,RSSSF
+2006-0075,Bargh Shiraz,Farid Abedi,50,,normal,RSSSF
+2006-0076,Esteghlal Ahvaz,Hojat Zadmahmoud,90,1,normal,RSSSF
+2006-0076,Sepahan,Ahmad Mohamadpour,15,,normal,RSSSF
+2006-0076,Sepahan,Jalal Akbari,32,,normal,RSSSF
+2006-0076,Sepahan,Abbas Aghaei,56,,normal,RSSSF
+2006-0077,Zob Ahan,Mehdi Rajabzadeh,46,,penalti,RSSSF
+2006-0077,Zob Ahan,Joelson da Silva,79,,normal,RSSSF
+2006-0077,Zob Ahan,Mohamad Hamrang,89,,normal,RSSSF
+2006-0077,Foolad,Mohsen Hamidi,77,,normal,RSSSF
+2006-0078,Malavan,Ali YahyaNejhad,35,,normal,RSSSF
+2006-0078,Saipa,Hamidreza Rajabi,20,,normal,RSSSF
+2006-0078,Saipa,Hamidreza Rajabi,82,,normal,RSSSF
+2006-0078,Saipa,Ebrahim Sadeghi,64,,penalti,RSSSF
+2006-0078,Saipa,Masoud Shojaei,89,,normal,RSSSF
+2006-0079,Esteghlal,Reza Enayati,56,,normal,RSSSF
+2006-0080,Sepahan,Abbas Aghaei,59,,normal,RSSSF
+2006-0080,Rah Ahan,Mehdi Tartar,16,,penalti,RSSSF
+2006-0080,Rah Ahan,Amin Torkashvand,53,,normal,RSSSF
+2006-0080,Rah Ahan,Ahmad Taghavi,90,1,normal,RSSSF
+2006-0081,Saipa,Ali Ebrahimian,75,,normal,RSSSF
+2006-0081,Aboomoslem,Mohamad Reza Khalatbari,81,,normal,RSSSF
+2006-0082,Shahid Ghandi,Carlos Santos,38,,normal,RSSSF
+2006-0082,Saba Battery,Sohrab Bakhtiarizadeh,9,,normal,RSSSF
+2006-0084,Pas Tehran,Javad Shirzad,25,,normal,RSSSF
+2006-0084,Pas Tehran,Arash Borhani,53,,normal,RSSSF
+2006-0084,Pas Tehran,Iman Razaghirad,84,,normal,RSSSF
+2006-0084,Zob Ahan,Esmaeil Farhadi,75,,normal,RSSSF
+2006-0085,Foolad,Emad Reza,18,,normal,RSSSF
+2006-0085,Foolad,Omid Sharifinasab,45,,normal,RSSSF
+2006-0085,Bargh Shiraz,Mohamad Matori,8,,penalti,RSSSF
+2006-0086,Esteghlal,Mojtaba Jabari,76,,normal,RSSSF
+2006-0087,Persepolis,Mehrdad Oladi,33,,normal,RSSSF
+2006-0087,Persepolis,Javad Kazemian,46,,normal,RSSSF
+2006-0087,Persepolis,Hadi Tamini,49,,contra,RSSSF
+2006-0087,Persepolis,Abolfazl Hajizadeh,53,,normal,RSSSF
+2006-0087,Malavan,Mojtaba Ghorbani,37,,normal,RSSSF
+2006-0089,Saipa,Ali Ebrahimian,47,,normal,RSSSF
+2006-0090,Malavan,Mohamad Gholami,82,,normal,RSSSF
+2006-0091,Sepahan,Abbas Aghaei,17,,normal,RSSSF
+2006-0091,Pas Tehran,Arash Borhani,26,,normal,RSSSF
+2006-0092,Saba Battery,Ali Daei,52,,normal,RSSSF
+2006-0092,Foolad,Meisam Soleimani,37,,normal,RSSSF
+2006-0093,Bargh Shiraz,Farid Abedi,41,,normal,RSSSF
+2006-0093,Bargh Shiraz,Farid Abedi,43,,normal,RSSSF
+2006-0093,Zob Ahan,Mohamad Salsali,15,,normal,RSSSF
+2006-0094,Aboomoslem,Abdollah Shahhosseini,68,,normal,RSSSF
+2006-0094,Persepolis,Ali Ansarian,31,,normal,RSSSF
+2006-0095,Esteghlal,Siavash Akbarpour,89,,normal,RSSSF
+2006-0098,Persepolis,Abolfazl Hajizadeh,76,,normal,RSSSF
+2006-0100,Saba Battery,Sohrab Bakhtiarizadeh,35,,normal,RSSSF
+2006-0101,Saipa,Amir Vaziri,55,,normal,RSSSF
+2006-0102,Malavan,Mohamad Gholamin,85,,normal,RSSSF
+2006-0103,Esteghlal Ahvaz,Amir KhalifehAsl,4,,normal,RSSSF
+2006-0103,Esteghlal Ahvaz,Mehrzad Rezaei,47,,normal,RSSSF
+2006-0103,Shamoushak,Abozar Rahimi,7,,normal,RSSSF
+2006-0103,Shamoushak,Esfandiar Mohseni,18,,penalti,RSSSF
+2006-0103,Shamoushak,Saeed Kozehgar,45,,normal,RSSSF
+2006-0104,Aboomoslem,Hossein Badamaki,12,,normal,RSSSF
+2006-0104,Aboomoslem,Younes Geraeili,28,,normal,RSSSF
+2006-0104,Shahid Ghandi,Behshad Yavarzadeh,83,,normal,RSSSF
+2006-0105,Esteghlal,Mojtaba Jabari,68,,normal,RSSSF
+2006-0105,Esteghlal,Reza Enayati,83,,normal,RSSSF
+2006-0105,Esteghlal,Amir Hossein Sadeghi,86,,normal,RSSSF
+2006-0106,Pas Tehran,Mohsen Bayatinia,53,,normal,RSSSF
+2006-0106,Pas Tehran,Eisa Teraoreh,72,,normal,RSSSF
+2006-0107,Zob Ahan,Sepehr Heidari,65,,normal,RSSSF
+2006-0109,Bargh Shiraz,Mehdi Shiri,30,,normal,RSSSF
+2006-0109,Esteghlal,Reza Enayati,32,,penalti,RSSSF
+2006-0109,Esteghlal,Siavash Akbarpour,85,,normal,RSSSF
+2006-0109,Esteghlal,Mojtaba Jabari,90,2,normal,RSSSF
+2006-0110,Saipa,Jalal Hosseini,85,,normal,RSSSF
+2006-0110,Fajr Sepasi,Morteza Khanzadeh,20,,normal,RSSSF
+2006-0111,Shamoushak,Ali Hadad,48,,normal,RSSSF
+2006-0111,Rah Ahan,Hashem Heidari,84,,normal,RSSSF
+2006-0112,Foolad,Emad Reza,85,,normal,RSSSF
+2006-0112,Aboomoslem,Mohamad Reza Khalatbari,65,,normal,RSSSF
+2006-0113,Shahid Ghandi,Mohsen Hanifi,35,,normal,RSSSF
+2006-0113,Shahid Ghandi,Behshad Yavarzadeh,38,,penalti,RSSSF
+2006-0113,Esteghlal Ahvaz,Adriano Alvez,6,,normal,RSSSF
+2006-0113,Esteghlal Ahvaz,Fereidon Fazli,19,,normal,RSSSF
+2006-0114,Persepolis,Javad Kazemian,35,,normal,RSSSF
+2006-0114,Persepolis,Pejhman Nori,56,,normal,RSSSF
+2006-0114,Sepahan,Rasoul Khatibi,30,,normal,RSSSF
+2006-0114,Sepahan,Rasoul Khatibi,68,,normal,RSSSF
+2006-0114,Sepahan,Hadi Jafari,52,,normal,RSSSF
+2006-0115,Saba Battery,Babak Zolrahmi,81,,normal,RSSSF
+2006-0115,Esteghlal,Amir Hossein Sadeghi,14,,normal,RSSSF
+2006-0116,Bargh Shiraz,Mehdi Shiri,47,,normal,RSSSF
+2006-0116,Bargh Shiraz,Satar Zare,90,3,normal,RSSSF
+2006-0118,Zob Ahan,Mehdi Rajabzadeh,46,,normal,RSSSF
+2006-0118,Aboomoslem,Hossein Badamaki,16,,normal,RSSSF
+2006-0118,Aboomoslem,Hossein Badamaki,75,,normal,RSSSF
+2006-0119,Shahid Ghandi,Mohsen Hanifi,76,,normal,RSSSF
+2006-0119,Rah Ahan,Ahmad Jamshidian,21,,normal,RSSSF
+2006-0120,Foolad,Emad Reza,45,,normal,RSSSF
+2006-0120,Foolad,Nader Ahmadi,47,,normal,RSSSF
+2006-0120,Foolad,Nader Ahmadi,69,,normal,RSSSF
+2006-0120,Esteghlal Ahvaz,Ahmad Aal-Nameh,61,,normal,RSSSF
+2006-0120,Esteghlal Ahvaz,Fereidon Fazli,65,,normal,RSSSF
+2006-0121,Pas Tehran,Kianosh Rahmati,68,,penalti,RSSSF
+2006-0121,Saipa,Alireza Abbasfard,65,,normal,RSSSF
+2006-0122,Persepolis,Javad Kazemian,45,,normal,RSSSF
+2006-0122,Persepolis,Ali Ansarian,74,,normal,RSSSF
+2006-0122,Fajr Sepasi,Hasan Faraji,13,,normal,RSSSF
+2006-0122,Fajr Sepasi,Hasan Faraji,70,,normal,RSSSF
+2006-0122,Fajr Sepasi,Gholamreza Rezaei,24,,normal,RSSSF
+2006-0122,Fajr Sepasi,Gholamreza Rezaei,31,,normal,RSSSF
+2006-0123,Saipa,Mohsen Arzani,62,,normal,RSSSF
+2006-0123,Saipa,Mohamad Javad Ashtiani,80,,normal,RSSSF
+2006-0123,Persepolis,Sohrab Entezari,20,,normal,RSSSF
+2006-0123,Persepolis,Javad Kazemian,27,,normal,RSSSF
+2006-0125,Fajr Sepasi,Hasan Faraji,7,,normal,RSSSF
+2006-0125,Fajr Sepasi,Gholamreza Rezaei,20,,normal,RSSSF
+2006-0125,Fajr Sepasi,Morteza Khanzadeh,74,,normal,RSSSF
+2006-0125,Fajr Sepasi,Vahid Rezaei,90,8,penalti,RSSSF
+2006-0125,Shamoushak,Esfandiar Mohseni,46,,normal,RSSSF
+2006-0126,Aboomoslem,Mehdi Kheiri,41,,normal,RSSSF
+2006-0127,Sepahan,Jalal Akbari,43,,normal,RSSSF
+2006-0128,Esteghlal Ahvaz,Sepehr Heidari,2,,contra,RSSSF
+2006-0128,Zob Ahan,Mehdi Rajabzadeh,46,,normal,RSSSF
+2006-0129,Rah Ahan,Khodadad Azizi,48,,normal,RSSSF
+2006-0129,Foolad,Emad Reza,17,,normal,RSSSF
+2006-0129,Foolad,Emad Reza,66,,normal,RSSSF
+2006-0131,Pas Tehran,Hossein Pashaei,7,,normal,RSSSF
+2006-0131,Pas Tehran,Hossein Pashaei,32,,normal,RSSSF
+2006-0131,Persepolis,Mehrzad Madanchi,27,,normal,RSSSF
+2006-0132,Saba Battery,Saeed Daghighi,46,,normal,RSSSF
+2006-0133,Shahid Ghandi,Hossein Beigi,73,,penalti,RSSSF
+2006-0133,Fajr Sepasi,Hasan Faraji,36,,normal,RSSSF
+2006-0133,Fajr Sepasi,Gholamreza Rezaei,90,4,normal,RSSSF
+2006-0134,Esteghlal Ahvaz,Ahmad Aal-Nameh,30,,normal,RSSSF
+2006-0135,Foolad,Emad Reza,37,,normal,RSSSF
+2006-0136,Zob Ahan,Hamid Shafiei,36,,normal,RSSSF
+2006-0136,Zob Ahan,Mehdi Rajabzadeh,72,,normal,RSSSF
+2006-0137,Shamoushak,Esfandiar Mohseni,67,,penalti,RSSSF
+2006-0137,Saipa,Ali Ebrahimian,44,,normal,RSSSF
+2006-0137,Saipa,Ali Ebrahimian,89,,normal,RSSSF
+2006-0138,Aboomoslem,Majid Normohamadi,45,,normal,RSSSF
+2006-0139,Malavan,Hadi Tamini,90,4,normal,RSSSF
+2006-0139,Pas Tehran,Mohsen Bayatinia,28,,normal,RSSSF
+2006-0140,Esteghlal Ahvaz,Fereidon Fazli,72,,normal,RSSSF
+2006-0141,Fajr Sepasi,Mostafa Sadri,71,,normal,RSSSF
+2006-0141,Fajr Sepasi,Ali Mohamad Dehghan,90,3,normal,RSSSF
+2006-0142,Rah Ahan,Ahmad Jamshidian,27,,normal,RSSSF
+2006-0142,Bargh Shiraz,Reza Aghamohamadi,90,,contra,RSSSF
+2006-0143,Sepahan,Rasoul Khatibi,53,,normal,RSSSF
+2006-0143,Sepahan,Rasoul Navidkia,90,4,normal,RSSSF
+2006-0144,Saipa,Ebrahim Sadeghi,90,,penalti,RSSSF
+2006-0145,Persepolis,Sohrab Entezari,13,,normal,RSSSF
+2006-0145,Persepolis,Ali Ansarian,87,,penalti,RSSSF
+2006-0145,Shamoushak,Mohamad Jabarpour,46,,normal,RSSSF
+2006-0146,Persepolis,Sohrab Entezari,46,,normal,RSSSF
+2006-0146,Persepolis,Javad Kazemian,79,,normal,RSSSF
+2006-0147,Pas Tehran,Mohammad Nosrati,10,,normal,RSSSF
+2006-0148,Saba Battery,Sohrab Bakhtiarizadeh,82,,normal,RSSSF
+2006-0149,Zob Ahan,Joelson da Silva,84,,normal,RSSSF
+2006-0149,Fajr Sepasi,Vahid Rezaei,56,,normal,RSSSF
+2006-0150,Bargh Shiraz,Ghasem Razmi,32,,normal,RSSSF
+2006-0151,Saipa,Amir Vaziri,12,,penalti,RSSSF
+2006-0152,Malavan,Mohamad Gholamin,13,,normal,RSSSF
+2006-0153,Esteghlal,Reza Enayati,34,,normal,RSSSF
+2006-0154,Esteghlal,Reza Enayati,2,,normal,RSSSF
+2006-0154,Esteghlal,Reza Enayati,7,,normal,RSSSF
+2006-0154,Esteghlal,Reza Enayati,43,,normal,RSSSF
+2006-0154,Malavan,Mohamad Gholamin,17,,penalti,RSSSF
+2006-0154,Malavan,Mohamad Gholami,40,,normal,RSSSF
+2006-0154,Malavan,Mohamad Gholami,90,3,normal,RSSSF
+2006-0155,Pas Tehran,Arash Borhani,39,,normal,RSSSF
+2006-0156,Saba Battery,Ali Daei,47,,normal,RSSSF
+2006-0156,Saba Battery,Ali Daei,52,,normal,RSSSF
+2006-0159,Persepolis,Ali Ansarian,38,,penalti,RSSSF
+2006-0159,Persepolis,Javad Kazemian,79,,normal,RSSSF
+2006-0159,Foolad,Emad Reza,45,,normal,RSSSF
+2006-0159,Foolad,Hojatollah Cheharmahali,65,,normal,RSSSF
+2006-0159,Foolad,Omid Sharifinasab,88,,penalti,RSSSF
+2006-0160,Shamoushak,Ali Azari,30,,normal,RSSSF
+2006-0161,Esteghlal Ahvaz,Fereidon Fazli,76,,normal,RSSSF
+2006-0161,Malavan,Mohamad Gholami,86,,normal,RSSSF
+2006-0162,Rah Ahan,Mehdi Tartar,70,,penalti,RSSSF
+2006-0162,Esteghlal,Siavash Akbarpour,32,,normal,RSSSF
+2006-0162,Esteghlal,Mojtaba Jabari,60,,normal,RSSSF
+2006-0163,Pas Tehran,Mohammad Nosrati,44,,normal,RSSSF
+2006-0163,Shahid Ghandi,Hamidreza Ebrahimi,24,,normal,RSSSF
+2006-0164,Fajr Sepasi,Omid Reza Ravankhah,88,,normal,RSSSF
+2006-0166,Rah Ahan,Hadi Asqari,90,1,normal,RSSSF
+2006-0167,Aboomoslem,Abdollah Shahhosseini,45,,normal,RSSSF
+2006-0168,Zob Ahan,Mehdi Rajabzadeh,26,,normal,RSSSF
+2006-0168,Zob Ahan,Mehdi Rajabzadeh,37,,penalti,RSSSF
+2006-0168,Zob Ahan,Esmaeil Farhadi,32,,normal,RSSSF
+2006-0169,Esteghlal,Amir Hossein Sadeghi,55,,normal,RSSSF
+2006-0169,Esteghlal,Mojtaba Jabari,58,,normal,RSSSF
+2006-0169,Sepahan,Rasoul Khatibi,42,,normal,RSSSF
+2006-0170,Esteghlal Ahvaz,Ali Akbar Mehdipour,76,,normal,RSSSF
+2006-0170,Pas Tehran,Javad Shirzad,45,,normal,RSSSF
+2006-0170,Pas Tehran,Arash Borhani,50,,normal,RSSSF
+2006-0171,Saipa,Alireza Abbasfard,27,,normal,RSSSF
+2006-0171,Saba Battery,Sohrab Bakhtiarizadeh,71,,normal,RSSSF
+2006-0171,Saba Battery,Ali Daei,75,,normal,RSSSF
+2006-0174,Aboomoslem,Hossein Badamaki,17,,normal,RSSSF
+2006-0174,Aboomoslem,Saeed Khani,39,,normal,RSSSF
+2006-0176,Esteghlal,Siavash Akbarpour,37,,normal,RSSSF
+2006-0176,Esteghlal,Reza Enayati,51,,normal,RSSSF
+2006-0176,Esteghlal,Reza Enayati,67,,normal,RSSSF
+2006-0177,Persepolis,Javad Kazemian,5,,normal,RSSSF
+2006-0177,Persepolis,Javad Kazemian,47,,normal,RSSSF
+2006-0177,Bargh Shiraz,Anis Meanovic,18,,normal,RSSSF
+2006-0178,Malavan,Hanif Omranzadeh,51,,normal,RSSSF
+2006-0178,Malavan,Mohamad Gholamin,61,,normal,RSSSF
+2006-0180,Sepahan,Jalal Akbari,79,,normal,RSSSF
+2006-0181,Zob Ahan,Esmaeil Farhadi,33,,normal,RSSSF
+2006-0181,Zob Ahan,Mehdi Rajabzadeh,50,,normal,RSSSF
+2006-0181,Zob Ahan,Mostafa Salehinejhad,60,,normal,RSSSF
+2006-0181,Zob Ahan,Mohamad Salsali,66,,normal,RSSSF
+2006-0181,Shahid Ghandi,Hamidreza Ebrahimi,21,,normal,RSSSF
+2006-0181,Shahid Ghandi,Mohamad Sadatzadeh,29,,penalti,RSSSF
+2006-0181,Shahid Ghandi,Carlos Santos,30,,normal,RSSSF
+2006-0182,Esteghlal Ahvaz,Ali Hamoudi,15,,normal,RSSSF
+2006-0182,Esteghlal Ahvaz,Gholamreza Eidizadeh,55,,normal,RSSSF
+2006-0182,Esteghlal Ahvaz,Ali Akbar Mehdipour,75,,normal,RSSSF
+2006-0182,Rah Ahan,Alireza Mohamad,31,,normal,RSSSF
+2006-0182,Rah Ahan,Ahmad Jamshidian,86,,normal,RSSSF
+2006-0183,Pas Tehran,Meisam Maniei,44,,normal,RSSSF
+2006-0183,Pas Tehran,Meisam Maniei,66,,penalti,RSSSF
+2006-0183,Pas Tehran,Mohsen Bayatinia,57,,normal,RSSSF
+2006-0183,Pas Tehran,Kianosh Rahmati,81,,normal,RSSSF
+2006-0183,Pas Tehran,Mohammad Nosrati,82,,normal,RSSSF
+2006-0183,Pas Tehran,Milad Meidavoudi,86,,normal,RSSSF
+2006-0183,Pas Tehran,Hadi Shakori,89,,normal,RSSSF
+2006-0183,Foolad,Hojatollah Cheharmahali,13,,normal,RSSSF
+2006-0185,Rah Ahan,Khodadad Azizi,14,,normal,RSSSF
+2006-0185,Pas Tehran,Kianosh Rahmati,28,,normal,RSSSF
+2006-0185,Pas Tehran,Milad Meidavoudi,32,,normal,RSSSF
+2006-0185,Pas Tehran,Omid Khorj,58,,normal,RSSSF
+2006-0186,Aboomoslem,Morteza Bargizar,22,,normal,RSSSF
+2006-0187,Shahid Ghandi,Mohsen Hanifi,31,,normal,RSSSF
+2006-0187,Bargh Shiraz,Hemat Abedinejhad,9,,normal,RSSSF
+2006-0188,Sepahan,Moharram Navidkia,8,,normal,RSSSF
+2006-0188,Sepahan,Abbas Aghaei,70,,normal,RSSSF
+2006-0188,Esteghlal Ahvaz,Fereidon Fazli,31,,normal,RSSSF
+2006-0188,Esteghlal Ahvaz,Fereidon Fazli,62,,normal,RSSSF
+2006-0190,Shamoushak,Mohamad Jabarpour,43,,normal,RSSSF
+2006-0190,Saba Battery,Yadollah Akbari,87,,normal,RSSSF
+2006-0190,Saba Battery,Ali Daei,90,2,normal,RSSSF
+2006-0192,Saipa,Amir Vaziri,90,2,normal,RSSSF
+2006-0193,Saba Battery,Ali Daei,70,,normal,RSSSF
+2006-0194,Foolad,Asghar Rameshgar,31,,normal,RSSSF
+2006-0195,Aboomoslem,Anderanik Teimorian,17,,normal,RSSSF
+2006-0196,Esteghlal,Reza Enayati,20,,normal,RSSSF
+2006-0196,Shamoushak,Esmaeil Gharavi,2,,normal,RSSSF
+2006-0197,Malavan,Mohamad Gholamin,5,,penalti,RSSSF
+2006-0197,Persepolis,Sheis Rezaei,16,,normal,RSSSF
+2006-0197,Persepolis,Ali Ansarian,17,,normal,RSSSF
+2006-0197,Persepolis,Ali Alizadeh,21,,normal,RSSSF
+2006-0198,Esteghlal Ahvaz,Fereidon Fazli,57,,normal,RSSSF
+2006-0198,Esteghlal Ahvaz,Fereidon Fazli,58,,normal,RSSSF
+2006-0198,Fajr Sepasi,Mojtaba Zare,62,,normal,RSSSF
+2006-0199,Rah Ahan,Afshin Ghonche Araqi,17,,normal,RSSSF
+2006-0199,Rah Ahan,Ahmad Taghavi,85,,normal,RSSSF
+2006-0199,Sepahan,Abbas Aghaei,45,,penalti,RSSSF
+2006-0200,Zob Ahan,Esmaeil Farhadi,47,,normal,RSSSF
+2006-0200,Zob Ahan,Majid Bajolan,77,,normal,RSSSF
+2006-0200,Zob Ahan,Mehdi Rajabzadeh,85,,normal,RSSSF
+2006-0201,Saba Battery,Sohrab Bakhtiarizadeh,56,,normal,RSSSF
+2006-0203,Saba Battery,Mohamad Navazi,31,,normal,RSSSF
+2006-0203,Saba Battery,Robert Markosi,57,,normal,RSSSF
+2006-0203,Persepolis,Sheis Rezaei,49,,normal,RSSSF
+2006-0204,Pas Tehran,Javad Shirzad,31,,normal,RSSSF
+2006-0204,Pas Tehran,Khosrow Heidari,38,,normal,RSSSF
+2006-0204,Pas Tehran,Mohammad Nosrati,53,,normal,RSSSF
+2006-0204,Pas Tehran,Iman Razaghirad,55,,normal,RSSSF
+2006-0204,Sepahan,Arash Ramezani,11,,normal,RSSSF
+2006-0204,Sepahan,Rasoul Khatibi,35,,normal,RSSSF
+2006-0204,Sepahan,Rasoul Khatibi,84,,normal,RSSSF
+2006-0204,Sepahan,Edmond Bezik,83,,normal,RSSSF
+2006-0205,Fajr Sepasi,Mojtaba Zare,5,,normal,RSSSF
+2006-0205,Fajr Sepasi,Hashem Beigzadeh,45,,normal,RSSSF
+2006-0205,Fajr Sepasi,Gholamreza Rezaei,68,,normal,RSSSF
+2006-0206,Zob Ahan,Faraz Fatemi,77,,normal,RSSSF
+2006-0206,Zob Ahan,Esmaeil Farhadi,89,,normal,RSSSF
+2006-0206,Bargh Shiraz,Anis Meanovic,31,,normal,RSSSF
+2006-0207,Esteghlal Ahvaz,Gholamreza Eidizadeh,40,,normal,RSSSF
+2006-0207,Saipa,Amir Vaziri,32,,penalti,RSSSF
+2006-0207,Saipa,Ali Ebrahimian,83,,normal,RSSSF
+2006-0208,Esteghlal,Hossein Kazemi,57,,normal,RSSSF
+2006-0209,Fajr Sepasi,Morteza Khanzadeh,9,,normal,RSSSF
+2006-0210,Saipa,Mohsen Khalili,4,,normal,RSSSF
+2006-0210,Saipa,Mohsen Khalili,14,,normal,RSSSF
+2006-0210,Saipa,Mohsen Khalili,35,,normal,RSSSF
+2006-0210,Saipa,Mohsen Khalili,62,,normal,RSSSF
+2006-0210,Saipa,Mohsen Khalili,75,,normal,RSSSF
+2006-0210,Saipa,Hamidreza Rajabi,30,,normal,RSSSF
+2006-0210,Rah Ahan,Hasan Sorori,27,,normal,RSSSF
+2006-0211,Shahid Ghandi,Behshad Yavarzadeh,68,,normal,RSSSF
+2006-0214,Persepolis,Javad Kazemian,86,,normal,RSSSF
+2006-0215,Persepolis,Ali Ansarian,44,,penalti,RSSSF
+2006-0215,Persepolis,Javad Kazemian,53,,normal,RSSSF
+2006-0215,Aboomoslem,Mohamad Reza Khalatbari,33,,normal,RSSSF
+2006-0215,Aboomoslem,Mehdi Kheiri,40,,normal,RSSSF
+2006-0217,Esteghlal,Reza Enayati,45,,normal,RSSSF
+2006-0217,Esteghlal,Reza Enayati,67,,normal,RSSSF
+2006-0217,Esteghlal,Reza Enayati,90,,normal,RSSSF
+2006-0217,Esteghlal,Hossein Kazemi,57,,normal,RSSSF
+2006-0217,Foolad,Adel Kolahkaj,48,,normal,RSSSF
+2006-0218,Bargh Shiraz,Mehdi Shiri,54,,normal,RSSSF
+2006-0218,Pas Tehran,Iman Razaghirad,6,,normal,RSSSF
+2006-0218,Pas Tehran,Iman Razaghirad,75,,normal,RSSSF
+2006-0218,Pas Tehran,Kianosh Rahmati,90,1,penalti,RSSSF
+2006-0219,Sepahan,Moharram Navidkia,25,,normal,RSSSF
+2006-0219,Sepahan,Moharram Navidkia,33,,normal,RSSSF
+2006-0219,Sepahan,Rasoul Khatibi,79,,penalti,RSSSF
+2006-0220,Saba Battery,Ali Daei,90,3,penalti,RSSSF
+2006-0220,Zob Ahan,Hasan Ashjari,74,,normal,RSSSF
+2006-0221,Esteghlal Ahvaz,Ebrahim Taghipour,40,,normal,RSSSF
+2006-0221,Esteghlal Ahvaz,Amir KhalifehAsl,75,,normal,RSSSF
+2006-0221,Persepolis,Sheis Rezaei,56,,normal,RSSSF
+2006-0221,Persepolis,Rafael Aderfo,62,,normal,RSSSF
+2006-0222,Rah Ahan,Hadi Asqari,79,,normal,RSSSF
+2006-0223,Aboomoslem,Younes Geraeili,70,,normal,RSSSF
+2006-0224,Malavan,Ali YahyaNejhad,19,,normal,RSSSF
+2006-0224,Malavan,Mohamad Gholamin,68,,normal,RSSSF
+2006-0225,Bargh Shiraz,Yahya Golmohamadi,66,,contra,RSSSF
+2006-0225,Bargh Shiraz,Mehrdad Karimian,80,,normal,RSSSF
+2006-0225,Saba Battery,Yahya Golmohamadi,10,,normal,RSSSF
+2006-0225,Saba Battery,Saeed Beigi,38,,normal,RSSSF
+2006-0226,Shamoushak,Mohsen Yousefi,75,,normal,RSSSF
+2006-0226,Esteghlal Ahvaz,Abdolvahab Abolheil,40,,normal,RSSSF
+2006-0227,Shahid Ghandi,Mohamad Sadatzadeh,44,,penalti,RSSSF
+2006-0227,Aboomoslem,Saeed Khani,40,,normal,RSSSF
+2006-0227,Aboomoslem,Hossein Badamaki,64,,penalti,RSSSF
+2006-0227,Aboomoslem,Reza Nasehi,90,,normal,RSSSF
+2006-0228,Persepolis,Ali Ansarian,66,,penalti,RSSSF
+2006-0228,Rah Ahan,Hadi Asqari,42,,normal,RSSSF
+2006-0229,Pas Tehran,Iman Razaghirad,29,,normal,RSSSF
+2006-0229,Pas Tehran,Arash Borhani,74,,normal,RSSSF
+2006-0229,Pas Tehran,Milad Meidavoudi,81,,normal,RSSSF
+2006-0229,Pas Tehran,Kianosh Rahmati,87,,penalti,RSSSF
+2006-0229,Fajr Sepasi,Mojtaba Zare,18,,normal,RSSSF
+2006-0229,Fajr Sepasi,Mohamad Sadegh Karami,64,,normal,RSSSF
+2006-0230,Saipa,Alireza Abbasfard,75,,normal,RSSSF
+2006-0230,Saipa,Ahmad Momenzadeh,89,,normal,RSSSF
+2006-0230,Sepahan,Rasoul Khatibi,10,,penalti,RSSSF
+2006-0230,Sepahan,Rasoul Khatibi,75,,penalti,RSSSF
+2006-0231,Zob Ahan,Joelson da Silva,87,,normal,RSSSF
+2006-0231,Esteghlal,Reza Enayati,20,,normal,RSSSF
+2006-0232,Foolad,Hojatollah Cheharmahali,10,,normal,RSSSF
+2006-0233,Malavan,Mohamad Heidari,54,,normal,RSSSF
+2006-0233,Malavan,Mohamad Gholami,75,,normal,RSSSF
+2006-0233,Malavan,Mohamad Gholami,89,,normal,RSSSF
+2006-0233,Zob Ahan,Esmaeil Farhadi,6,,normal,RSSSF
+2006-0234,Saba Battery,Mohsen Soltani,3,,normal,RSSSF
+2006-0234,Saba Battery,Ali Daei,80,,normal,RSSSF
+2006-0234,Pas Tehran,Meisam Maniei,15,,normal,RSSSF
+2006-0234,Pas Tehran,Meisam Maniei,37,,normal,RSSSF
+2006-0234,Pas Tehran,Meisam Maniei,56,,penalti,RSSSF
+2006-0234,Pas Tehran,Kianosh Rahmati,68,,normal,RSSSF
+2006-0235,Esteghlal,Reza Enayati,9,,normal,RSSSF
+2006-0235,Esteghlal,Reza Enayati,77,,normal,RSSSF
+2006-0235,Esteghlal,Siavash Akbarpour,13,,normal,RSSSF
+2006-0235,Esteghlal,Siavash Akbarpour,74,,normal,RSSSF
+2006-0235,Bargh Shiraz,Behrouz Pakniat,90,3,normal,RSSSF
+2006-0236,Saipa,Mohsen Khalili,63,,normal,RSSSF
+2006-0236,Saipa,Hamid Farzaneh,83,,normal,RSSSF
+2006-0237,Rah Ahan,Hadi Asqari,40,,normal,RSSSF
+2006-0237,Rah Ahan,Hadi Asqari,88,,normal,RSSSF
+2006-0237,Shamoushak,Esmaeil Gharavi,51,,normal,RSSSF
+2006-0238,Aboomoslem,Mohamad Mansouri,11,,normal,RSSSF
+2006-0238,Aboomoslem,Hossein Badamaki,16,,normal,RSSSF
+2006-0238,Aboomoslem,Hossein Badamaki,85,,normal,RSSSF
+2006-0238,Aboomoslem,Saeed Khani,55,,normal,RSSSF
+2006-0238,Aboomoslem,Mehdi Kheiri,89,,normal,RSSSF
+2006-0238,Foolad,Mohsen Hamidi,58,,normal,RSSSF
+2006-0239,Esteghlal Ahvaz,Fereidon Fazli,48,,normal,RSSSF
+2006-0239,Esteghlal Ahvaz,Gholamreza Eidizadeh,63,,normal,RSSSF
+2006-0239,Esteghlal Ahvaz,Mostafa Bijani,71,,normal,RSSSF
+2006-0239,Shahid Ghandi,Saeed Assadollahi,33,,normal,RSSSF
+2006-0239,Shahid Ghandi,Ali Beik Zavieh,86,,normal,RSSSF
+2006-0240,Sepahan,Rasoul Khatibi,69,,normal,RSSSF
+2006-0240,Sepahan,Jaba Mujiri,85,,normal,RSSSF

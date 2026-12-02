@@ -184,3 +184,41 @@ pela `docs/revisao/achados.csv` (`quem_corrige` = `coleta-asia`).
 7. **Onde a revisão deve olhar primeiro:** 1997/98 e 2003/04 (classificação montada pelas fases); as 3 edições com
    desempate do título; `clubes_uae.py` (fusão de 2017, Emirates/Oman Club, os dois Dibba).
 8. **Próxima competição:** Irã (`irn-1`), depois das decisões de escopo do Guilherme.
+
+## Recado de fim de coleta — irn-1 — 02/12/2026
+
+1. **Feito:** Campeonato Iraniano (`irn-1`), 44 edições (1970/71 a 2025/26), 6.754 jogos, 108 clubes (todos `IRN`),
+   2.278 gols com autor, sem cartões, 136 jogos com público. Fontes: RSSSF (tabelas de todos os anos; mata-mata dos anos
+   de grupos; jogos da liga de 1998/99 a 2024/25, menos 2010/11 e 2011/12; autores de 1999/00 a 2005/06), ogol (jogos de
+   2005/06 a 2025/26), Wikipédia (campeões e vices, 1970/71, 1989/90, identidade dos clubes). Pacote em
+   `data/coleta/irn-1/pacote/`, relatório em `docs/coleta/irn-1.md`, ficha em `coleta/comum-asia/documentacao/irn-1.md`.
+2. **Commit:** o deste recado (`Coleta Ásia: Campeonato Iraniano (irn-1), 1970/71-2025/26`).
+3. **Teste de carga:** `irn-1: 44 edições, 6754 jogos, 108 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `irn-1`; **país novo: Irã (`IRN`, AFC)**: foi a várias Copas, deve haver bandeira;
+   - 11 edições sem jogos (1973/74 a 1978/79, 1991/92, 1993/94, 1995/96 a 1997/98: só a tabela; 1978/79 sem gols);
+     1978/79 e 2025/26 sem campeão (2025/26 com os 178 jogos até a parada);
+   - fases novas nos anos de grupos e mata-mata: 1970/71 e 1971/72 "Fase regional" (grupos por região, só tabelas),
+     "Fase regional - Semifinais / - Disputa do 3º lugar / - Final" (grupo = a região), "Fase final" (1970/71: 2 grupos;
+     1971/72: pontos corridos, só a tabela), "Semifinais", "Disputa do 3º lugar", "Final"; 1989/90, 1992/93 e 1994/95
+     "Primeira fase" (2 grupos, só tabelas), "Semifinais" e "Final". Nesses anos a classificação começa pelo campeão e
+     pelo vice, com os números da fase de grupos;
+   - 16 jogos `awd` e 1 `wo` (sem placar: Taj Abadan x Persepolis, 3º lugar de 1970/71); 15 `ajuste_pontos` (os de
+     1973/74, 1975/76 e 1992/93 parecem erro da tabela da RSSSF, não punição);
+   - 35 jogos sem data (o mata-mata dos anos antigos) e 47 sem rodada;
+   - escudos: calendários do ogol em `data/cache/ogol-irn-1/` (2005/06-2025/26).
+5. **Decisões:** do Guilherme (02/12): 1970/71 a 2025/26; Taj = Esteghlal; Persepolis = Piroozi; Pas Tehran ≠ Pas
+   Hamedan; Saba Battery ≠ Saba Qom; Esteghlal Ahvaz ≠ Esteghlal Khuzestan; Saipa continua. Do agente (motivos no
+   `clubes_irn.py`): Paykan (1967) ≠ Paykan (2000); Esteghlal Rasht (= Taj Rasht) ≠ Damash Gilan (= Pegah); Foolad ≠
+   Jonoob Ahvaz; Shahr Khodro = Padideh ≠ Mes Sarcheshmeh; o ogol chama o Naft Masjed Soleyman de "Naft Tehran" em
+   2019/20 e 2020/21 (corrigido com prova); onde ogol e RSSSF discordam, o placar que fecha a tabela da RSSSF.
+   **Esperando o Guilherme:** o Paykan que jogou em Qazvin (2008-2012) e joga em Qods (2013 em diante) ficou um clube só
+   com o de Tehran (mesmo nome e dono, voltou a Tehran); a regra do plano pediria clubes separados.
+6. **Não coletado / pendências:** jogos da fase de liga de 1973/74 a 1997/98 (só a tabela); semifinal Pas Tehran x
+   Tractor de 1992/93 sem placares; autores de 2006/07 em diante; sem cartões e estádio; 2010/11 e 2011/12 com 1 gol de
+   diferença em 4 e 2 clubes (sem os jogos da RSSSF); 2025/26: Esteghlal x Malavan (1-1 no ogol) parece dado por 3-0, sem
+   fonte. Fontes que resolveriam: site da liga (iranleague.ir), Varzesh3, FBref, arquivo da federação.
+7. **Onde a revisão deve olhar primeiro:** 1970/71 e 1971/72 (fases regionais montadas pela etapa da página); a
+   classificação dos anos de mata-mata; `clubes_irn.py` (Paykan, Rasht, Ahvaz, Saba, Pas Hamedan, Aluminium por ano); os
+   placares RSSSF x ogol de 2005/06, 2008/09 e 2018/19; o artilheiro de 2004/05 ("Enayati", só o sobrenome na RSSSF).
+8. **Próxima competição:** Catar (`qat-1`), depois das decisões de escopo do Guilherme.

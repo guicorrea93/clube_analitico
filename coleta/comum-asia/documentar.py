@@ -26,8 +26,8 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["jpn-1", "kor-1", "ksa-1", "uae-1"]                  # slugs prontos, na ordem da coleta (jpn-1, kor-1, ...)
-PAIS: dict[str, str] = {"jpn-1": "jpn", "kor-1": "kor", "ksa-1": "ksa", "uae-1": "uae"}  # slug -> sufixo do clubes_<pais>.py
+LIGAS: list[str] = ["jpn-1", "kor-1", "ksa-1", "uae-1", "irn-1"]                # slugs prontos, na ordem da coleta (jpn-1, kor-1, ...)
+PAIS: dict[str, str] = {"jpn-1": "jpn", "kor-1": "kor", "ksa-1": "ksa", "uae-1": "uae", "irn-1": "irn"}  # slug -> sufixo do clubes_<pais>.py
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -90,6 +90,22 @@ PENDENCIAS: dict[str, list[str]] = {
         "Fonte que resolveria: o site da UAE Pro League (uaeproleague.ae) ou o FBref.",
         "Diferenças de 1 gol entre os jogos e a tabela da RSSSF em 1998/99 e 2010/11; placares do ogol que não batem com a "
         "RSSSF em 2008/09 e 2009/10 (a tabela fecha com o ogol): listados em cada edição.",
+    ],
+    "irn-1": [
+        "1973/74-1997/98 (17 temporadas) sem os jogos da fase de liga: a RSSSF só tem a tabela (1978/79 sem os gols; 1994/95 "
+        "com 2 linhas sem vitórias, empates e derrotas) e o ogol só tem jogos de 2005/06 em diante. Nos anos de grupos e "
+        "mata-mata (1970/71, 1971/72, 1989/90, 1992/93, 1994/95) só os jogos do mata-mata; a semifinal Pas Tehran x Tractor "
+        "de 1992/93 sem placares. Fonte que resolveria: o arquivo da federação iraniana ou os jornais da época (Keyhan "
+        "Varzeshi).",
+        "2010/11 e 2011/12: a RSSSF não tem os jogos, e os do ogol deixam 4 e 2 clubes com 1 gol de diferença na tabela; "
+        "1998/99: a tabela oficial não fecha com os resultados (a própria RSSSF avisa). 2025/26: o Esteghlal x Malavan "
+        "(1-1 no ogol) parece ter sido dado por 3-0 (a tabela na parada só fecha assim), sem fonte.",
+        "Autores dos gols só onde a RSSSF tem (1999/00 a 2005/06, completos em 2001/02, 2004/05 e 2005/06; 2002/03 com "
+        "11%); 2006/07 em diante sem autores nem cartões; público só em 1999/00 e 2000/01. Fonte que resolveria: o site da "
+        "liga (iranleague.ir), o Varzesh3 ou o FBref.",
+        "Identidade a confirmar com o Guilherme: o Paykan de 2008-2012 (Qazvin) e o de Qods (2013 em diante) ficam um clube "
+        "só com o de Tehran (mesmo nome e dono; a regra pede outro clube na mudança de cidade); Foolad ≠ Jonoob Ahvaz e "
+        "Damash Gilan ≠ Esteghlal Rasht pela vaga (os artigos da Wikipédia divergem entre si).",
     ],
 }
 
@@ -432,8 +448,8 @@ def main() -> None:
             idx.append(f"- **{slug}:** {p}")
     idx += ["", "## Próximas competições", "",
             "- Fase 1 do plano único (`docs/coleta/plano-de-coleta.md`): 1ª divisão de todas as federações da AFC, na "
-            "ordem do ranking de clubes da AFC (foto de 25/11/2026, no `COMECE-AQUI.md`, seção 3). Próxima: Irã "
-            "(`irn-1`), com o escopo antes. Como fazer: `COMECE-AQUI.md`, seção 4.", ""]
+            "ordem do ranking de clubes da AFC (foto de 25/11/2026, no `COMECE-AQUI.md`, seção 3). Próxima: Catar "
+            "(`qat-1`), com o escopo antes. Como fazer: `COMECE-AQUI.md`, seção 4.", ""]
     (SAIDA / "README.md").write_text("\n".join(idx), encoding="utf-8")
 
 
