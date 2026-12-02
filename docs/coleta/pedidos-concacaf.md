@@ -397,3 +397,30 @@ Para o agente 1 (banco e painel) e para o agente de revisão.
 7. **Onde a revisão deve olhar primeiro:** 2000 (jogos sem placar), 2003/04 a 2006/07 (jogos só com o resultado na página),
    1937/38 (liga encurtada; Volharding saiu da federação) e as identidades dos clubes antigos.
 8. **Próxima competição:** Haiti (`hai-1`), com o escopo antes.
+
+## Recado de fim de coleta — hai-1 — 02/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Haitiano (`hai-1`), 69 edições, como a seção "Championnat National" da lista da RSSSF
+   (`haitichamp.html`): a Coupe Vincent (1932/33 a 1971, 18 títulos, só o campeão) e o Championnat National de 1987/88 a
+   2025/26, com os torneios de cada ano como edições à parte (Ouverture, Clôture/Fermeture, o terceiro turno de 2005/06, o
+   Championnat Spécial de 2024 e 2025); três torneios abandonados sem campeão. 4.241 jogos, 53 clubes, 7.494 gols (995 com
+   autor), sem cartões. Fonte: RSSSF (a ESPN não cobre a liga). Campeão e vice batem com a lista em todas as edições.
+2. **Commit:** o deste recado (`Coleta CONCACAF: Campeonato Haitiano (hai-1), 69 edições`).
+3. **Teste de carga:** `hai-1: 69 edições, 4241 jogos, 53 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/hai-1/pacote/`;
+   - **país novo: Haiti (`HAI`)**, em `paises.csv`; **baixar a bandeira** (não há `painel/bandeiras/ht.png`);
+   - várias edições no mesmo ano (`2002 Ouverture` e `2002 Clôture`; três em 2005/06): conferir se o painel as mostra
+     separadas;
+   - 28 edições sem jogos (Coupe Vincent e anos sem página).
+5. **Decisões** (02/12, ok do Guilherme: "sim"): Coupe Vincent dentro; Championnat de Port-au-Prince, Trophée des Champions e
+   Super Huit fora; o terceiro turno de 2005/06 dentro (a RSSSF o conta; corrigido depois da proposta). Clubes: Racing Club
+   Haïtien e Racing des Gonaïves separados; AS Capoise e JS Capoise separados; Valencia de Léogâne e Ajax des Cayes com a
+   cidade; "ASD" (1992/93) só pela sigla.
+6. **O que não deu para coletar:** os jogos da Coupe Vincent e de 1987/88 a 1997 (fonte: Le Nouvelliste ou a FHF); 1999 a
+   2001, 2011 e 2012 só com as tabelas; hora, estádio e cartões.
+7. **Onde a revisão deve olhar primeiro:** 2003 Ouverture e Clôture (jogos adiados que a página não completa), 2005/06
+   Fermeture (W.O. do Dynamite) e a identidade dos clubes de sigla (ASD, ASC, USR, ASSL).
+8. **Próxima competição:** Trinidad e Tobago (`tri-1`), com o escopo antes.

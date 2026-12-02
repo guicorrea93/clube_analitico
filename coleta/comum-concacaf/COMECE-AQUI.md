@@ -52,7 +52,8 @@ a partir dos pacotes, do código e dos relatórios). Rode depois de toda importa
 | `pan-1` Panamenho | 66 (1988–2026 Clausura, com 2 da LINFUNA) | 4.520 | 33 | 83c08786 (no GitHub) | sim |
 | `can-1` Canadense | 15 (CPSL 1983, CSL 1987–1992, CPL 2019–2026) | 922 | 28 | 164164dc (no GitHub) | sim |
 | `jam-1` Jamaicano | 52 (1973/74–2025/26) | 5.460 | 60 | ce2affd5 (no GitHub) | não |
-| `cuw-1` Curaçao | 96 (1921–2025/26) | 2.906 | 50 | sem commit (espera o ok) | não |
+| `cuw-1` Curaçao | 96 (1921–2025/26) | 2.906 | 50 | ba98149c (no GitHub) | não |
+| `hai-1` Haitiano | 69 (Coupe Vincent 1932/33–1971, Championnat National 1987/88–2025/26) | 4.241 | 53 | sem commit (espera o ok) | não |
 
 Gols, cartões, conferência e cobertura: `documentacao/README.md` e uma ficha por competição.
 
@@ -79,11 +80,11 @@ A ordem não muda depois, mesmo que o ranking mude.
 | 5 | Costa Rica (55) | `crc-1` | pronto, no banco |
 | 6 | Jamaica (67) | `jam-1` | pronto, no GitHub (falta o agente 1 carregar) |
 | 7 | Honduras (68) | `hon-1` | pronto, no banco |
-| 8 | Curaçao (81) | `cuw-1` | pronto em 02/12 (espera o ok do commit) |
-| 9 | Haiti (86) | `hai-1` | **próxima** (escopo antes) |
+| 8 | Curaçao (81) | `cuw-1` | pronto, no GitHub (falta o agente 1 carregar) |
+| 9 | Haiti (86) | `hai-1` | pronto em 02/12 (espera o ok do commit) |
 | 10 | Guatemala (97) | `gua-1` | pronto, no banco |
 | 11 | El Salvador (101) | `slv-1` | pronto, no banco |
-| 12 | Trinidad e Tobago (104) | `tri-1` | |
+| 12 | Trinidad e Tobago (104) | `tri-1` | **próxima** (escopo antes) |
 | 13 | Suriname (128) | `sur-1` | |
 | 14 | Nicarágua (132) | `nca-1` | |
 | 15 | República Dominicana (136) | `dom-1` | |
@@ -120,8 +121,9 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    `docs/coleta/pedidos-concacaf.md`).
 3. **Canadá (`can-1`):** no GitHub (164164dc) e no banco.
 4. **Jamaica (`jam-1`):** no GitHub (ce2affd5); falta o agente 1 carregar no banco.
-   **Curaçao (`cuw-1`):** pronto em 02/12 (teste de carga OK); espera o ok do commit e do push.
-   **Próxima: Haiti (`hai-1`)**, com o escopo antes. Depois, pelo ranking: Trinidad e Tobago, Suriname, Nicarágua...
+   **Curaçao (`cuw-1`):** no GitHub (ba98149c); falta o agente 1 carregar no banco.
+   **Haiti (`hai-1`):** pronto em 02/12 (teste de carga OK); espera o ok do commit e do push.
+   **Próxima: Trinidad e Tobago (`tri-1`)**, com o escopo antes. Depois, pelo ranking: Suriname, Nicarágua, Rep. Dominicana...
 5. **MLS 2026:** entra na `usa-1` depois da final (18/12/2026).
 6. Ficar de olho em `docs/coleta/pedidos-concacaf.md`: respostas do agente 1 e pedidos da revisão.
 
@@ -163,6 +165,14 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   "Santos Laguna"; os outros "América" levam a cidade. Conferir sempre o banco e os `data/coleta/*/pacote/clubes.csv`.
 - As armadilhas da RSSSF, da ESPN e do ogol já vistas na América do Sul estão na seção 6 de
   `coleta/comum-sulamerica/COMECE-AQUI.md`.
+
+**Vistas no Haiti (02/12):**
+- **Lista de campeões com três camadas** (Coupe Vincent, Championnat National, Championnat de Port-au-Prince) e com os
+  torneios do ano marcados por sigla (Ou, Cl, Fe, Tr, Sp): `edicoes.lista()`; "Tr" de 2005/06 é o terceiro turno de pontos
+  corridos (não uma supercopa).
+- **Cada torneio tem título diferente** a cada ano: o trecho de cada um em `edicoes.TORNEIOS` (página, começo, fim).
+- **"Phase des Groups" repetida dentro da "Championship Playoff"** (2024, 2025): não mapear para a fase regular.
+- **Páginas antigas com os jogos de um clube só** (1992/93: os do FICA): edição incompleta.
 
 **Vistas em Curaçao (02/12):**
 - **De 1960 a 2010 a página é das Antilhas Holandesas** (Curaçao, Aruba, Bonaire, Kopa Antiano): a seção de Curaçao é o
@@ -310,6 +320,11 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   das ligas regionais, não uma liga; a RSSSF a lista à parte da Liga Nacional (`hondchamp.html`); a liga e a FENAFUTH não
   reconhecem esses títulos (há só um pedido do Olimpia, sem decisão); e quase não há dados (vários anos sem vice, nenhuma
   tabela). Se um dia entrar, como competição própria, não dentro do `hon-1`.
+- **Haiti (02/12, ok do Guilherme: "sim"):** a Coupe Vincent (1932/33-1971, campeonato nacional entre campeões regionais,
+  como El Salvador 1926-1946) e o Championnat National de 1987/88 a 2025/26, com os torneios de cada ano como edições à parte
+  (inclusive o terceiro turno de 2005/06, que a RSSSF conta: na proposta eu o tinha descrito errado como Trophée des Champions;
+  corrigido e avisado). Ficam fora o Championnat de Port-au-Prince (1912-1989, regional), o Trophée des Champions e o Super
+  Huit; abandonados (2019 Clôture, 2020 Ouverture, 2020/21 Clôture) sem campeão.
 - **Curaçao (02/12, ok do Guilherme: "sim"):** o campeonato da federação da ilha (C.V.B., hoje F.F.K.) de 1921 a 2025/26,
   como a lista da RSSSF (92 títulos); semiprofissional desde 1974 (Sekshon Pagá, Promé Divishon), a mesma competição; os
   torneios não terminados (1923/24, 1939, 1946, 2023/24) sem campeão. Ficam fora a Kopa Antiano (Antilhas Holandesas,

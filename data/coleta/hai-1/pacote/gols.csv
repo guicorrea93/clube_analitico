@@ -1,0 +1,996 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+1988-89-0017,FICA,Robert Antoine,,,normal,RSSSF
+2002-ouverture-0096,Valencia de Léogâne,later,,,normal,RSSSF
+2002-cloture-0015,Cavaly,played later,,,normal,RSSSF
+2003-ouverture-0077,Carioca,Apr 6] postponement,,,normal,RSSSF
+2003-ouverture-0077,Zénith,Capoise did not know,,,normal,RSSSF
+2005-06-ouverture-0067,Racing des Gonaïves,Jackson Jean,47,,normal,RSSSF
+2005-06-ouverture-0067,Racing des Gonaïves,Antonio Despinasse,68,,normal,RSSSF
+2005-06-ouverture-0067,Racing des Gonaïves,Clercant Clerjuste,74,,normal,RSSSF
+2005-06-ouverture-0067,Victory,Jean Louis Robenson,85,,normal,RSSSF
+2005-06-ouverture-0113,Dynamite,Eder Sauverain,35,,normal,RSSSF
+2005-06-ouverture-0113,Dynamite,Bouston Pierre,70,,normal,RSSSF
+2005-06-ouverture-0113,AS Carrefour,Oldens François,7,,normal,RSSSF
+2005-06-ouverture-0114,Don Bosco,Philbert Dorcéus,35,,normal,RSSSF
+2005-06-ouverture-0114,Don Bosco,Michelet Joinéus,54,,normal,RSSSF
+2005-06-ouverture-0114,Victory,Robenson Gérôme,76,,normal,RSSSF
+2005-06-ouverture-0115,Roulado,Kimberly François,10,,normal,RSSSF
+2005-06-ouverture-0115,Zénith,Winther Augustin,39,,normal,RSSSF
+2005-06-ouverture-0115,Zénith,René Floréus,88,,normal,RSSSF
+2005-06-ouverture-0117,US Frères,Junior Baptiste,75,,normal,RSSSF
+2005-06-ouverture-0117,Racing Club Haïtien,Carl Henry Joseph,87,,normal,RSSSF
+2005-06-ouverture-0119,Aigle Noir,Guilliano Philippe,41,,normal,RSSSF
+2005-06-fermeture-0002,Tempête,Jean Jorel Nelson,9,,normal,RSSSF
+2005-06-fermeture-0003,Aigle Noir,Fritzon Jean Baptiste,17,,normal,RSSSF
+2005-06-fermeture-0003,Aigle Noir,Eliphène Cadet,52,,normal,RSSSF
+2005-06-fermeture-0003,Violette,Jean Junior Innocent,30,,normal,RSSSF
+2005-06-fermeture-0003,Violette,Marcus Dorcé,32,,normal,RSSSF
+2005-06-fermeture-0005,Roulado,Eder Lormaud,30,,normal,RSSSF
+2005-06-fermeture-0005,Racing des Gonaïves,Jackson Jean,45,,normal,RSSSF
+2005-06-fermeture-0006,US Frères,Yvener Normil,64,,normal,RSSSF
+2005-06-fermeture-0006,AS Carrefour,Bernadin Charlin,20,,normal,RSSSF
+2005-06-fermeture-0007,Victory,Wilfrid Brunache,8,,normal,RSSSF
+2005-06-fermeture-0008,Don Bosco,Michelet Joinéus,55,,normal,RSSSF
+2005-06-fermeture-0008,Don Bosco,Yveson Etienne,65,,normal,RSSSF
+2005-06-fermeture-0008,Don Bosco,Philbert Dercéus,69,,normal,RSSSF
+2005-06-fermeture-0017,Don Bosco,Yveson Etienne,35,,normal,RSSSF
+2005-06-fermeture-0017,Don Bosco,Yveson Etienne,64,,normal,RSSSF
+2005-06-fermeture-0017,Racing des Gonaïves,Saul Kendy,13,,normal,RSSSF
+2005-06-fermeture-0019,Tempête,Jacques Steeve Hyacinthe,2,,normal,RSSSF
+2005-06-fermeture-0020,Roulado,Jean Rebert Menelas,12,,normal,RSSSF
+2005-06-fermeture-0021,AS Mirebalais,Marc-André Jean Baptiste,73,,normal,RSSSF
+2005-06-fermeture-0021,AS Mirebalais,Oscaldo Jérémie,78,,normal,RSSSF
+2005-06-fermeture-0022,US Frères,Paulson St-Vil,74,,normal,RSSSF
+2005-06-fermeture-0023,Aigle Noir,Eliphène Cadet,,,normal,RSSSF
+2005-06-fermeture-0024,AS Capoise,Renel Mompremier,40,,normal,RSSSF
+2005-06-fermeture-0024,Zénith,René Floreus,16,,normal,RSSSF
+2005-06-fermeture-0024,Zénith,Berthony Pierre,79,,normal,RSSSF
+2005-06-fermeture-0033,Racing Club Haïtien,Monès Chéry,3,,normal,RSSSF
+2005-06-fermeture-0033,Racing Club Haïtien,Monès Chéry,88,,normal,RSSSF
+2005-06-fermeture-0033,Racing Club Haïtien,Maxime Présendieu,78,,normal,RSSSF
+2005-06-fermeture-0033,Don Bosco,Walson Augustin,2,,normal,RSSSF
+2005-06-fermeture-0034,Tempête,Jean Jorel Nelson,49,,normal,RSSSF
+2005-06-fermeture-0034,Tempête,Charles Hérold Junior,68,,normal,RSSSF
+2005-06-fermeture-0035,Aigle Noir,Eliphène Cadet,5,,normal,RSSSF
+2005-06-fermeture-0035,Aigle Noir,Eliphène Cadet,20,,normal,RSSSF
+2005-06-fermeture-0035,Zénith,Antoine Sardouin,24,,normal,RSSSF
+2005-06-fermeture-0035,Zénith,Bernard Jean,47,,normal,RSSSF
+2005-06-fermeture-0036,AS Capoise,Louis Germain,87,,normal,RSSSF
+2005-06-fermeture-0036,Cavaly,Amy André,9,,normal,RSSSF
+2005-06-fermeture-0036,Cavaly,Chaudelet Cadet,55,,normal,RSSSF
+2005-06-fermeture-0038,Roulado,Kimberly François,21,,normal,RSSSF
+2005-06-fermeture-0038,Roulado,Kimberly François,78,,normal,RSSSF
+2005-06-fermeture-0039,US Frères,Sainvil Paulson,43,,normal,RSSSF
+2005-06-fermeture-0039,US Frères,Hubermann Jean Charles,87,,normal,RSSSF
+2005-06-fermeture-0039,Victory,Mackendy Duverger,17,,normal,RSSSF
+2005-06-fermeture-0039,Victory,Yves Jean Pierre,78,,normal,RSSSF
+2005-06-fermeture-0039,Victory,Ricardo Charles,82,,normal,RSSSF
+2005-06-fermeture-0040,AS Mirebalais,Désiré Frantz,78,,normal,RSSSF
+2005-06-fermeture-0040,Violette,Fabien Vorbe,47,,normal,RSSSF
+2005-06-fermeture-0042,Dynamite,Frantz Clermont,45,,normal,RSSSF
+2005-06-fermeture-0043,Roulado,Jean Rebert Menalas,27,,normal,RSSSF
+2005-06-fermeture-0043,Tempête,Myrthil Allens,90,,normal,RSSSF
+2005-06-fermeture-0046,Don Bosco,Bruny Pierre Richard,13,,normal,RSSSF
+2005-06-fermeture-0046,Don Bosco,Jean Ademar Alliance,47,,normal,RSSSF
+2005-06-fermeture-0046,Don Bosco,Walson Augustin,60,,normal,RSSSF
+2005-06-fermeture-0046,Don Bosco,Joineus Michelet,80,,normal,RSSSF
+2005-06-fermeture-0046,AS Capoise,Cabrince Joseph,90,,normal,RSSSF
+2005-06-fermeture-0047,AS Mirebalais,Saintilus Robers,3,,normal,RSSSF
+2005-06-fermeture-0047,AS Mirebalais,Gilles Dacuis,5,,normal,RSSSF
+2005-06-fermeture-0048,Racing des Gonaïves,Clerçant Clerjuste,47,,normal,RSSSF
+2005-06-fermeture-0050,Racing Club Haïtien,Jean Astrel Aladin,45,,contra,RSSSF
+2005-06-fermeture-0052,AS Carrefour,Junior Claisainvil,5,,normal,RSSSF
+2005-06-fermeture-0053,Cavaly,Cadet Changler,56,,normal,RSSSF
+2005-06-fermeture-0053,Cavaly,Amy André,69,,normal,RSSSF
+2005-06-fermeture-0053,Victory,Robenson Jean Louis,10,,normal,RSSSF
+2005-06-fermeture-0056,Aigle Noir,Eliphène Cadet,46,,normal,RSSSF
+2005-06-fermeture-0056,Aigle Noir,Sony Alcenat,90,,normal,RSSSF
+2005-06-fermeture-0056,Don Bosco,Olrich Saurel,68,,normal,RSSSF
+2005-06-fermeture-0056,Don Bosco,Philbert Derceus,74,,normal,RSSSF
+2005-06-troisieme-phase-0012,Victory,Aug 27?,,,normal,RSSSF
+2007-fermeture-0001,Victory,Ricardo Charles,,,normal,RSSSF
+2007-fermeture-0001,Violette,Lucson Coriolan,,,normal,RSSSF
+2007-fermeture-0002,Racing Club Haïtien,Mickemberg Cadéus,17,,normal,RSSSF
+2007-fermeture-0002,Racing Club Haïtien,Monès Chéri,25,,penalti,RSSSF
+2007-fermeture-0007,AS Carrefour,Junior Clairsainvil,,,penalti,RSSSF
+2007-fermeture-0009,Victory,Ricardo Charles,25,,normal,RSSSF
+2007-fermeture-0010,Cavaly,Amy André,,,normal,RSSSF
+2007-fermeture-0011,Roulado,Jean Rebert Ménélas,,,normal,RSSSF
+2007-fermeture-0012,AS Capoise,Jackson Jean,,,normal,RSSSF
+2007-fermeture-0012,AS Capoise,Dieuphène Telamour,,,normal,RSSSF
+2007-fermeture-0012,AS Capoise,Sony Labranche,,,normal,RSSSF
+2007-fermeture-0013,AS Rive Artibonitienne,Kerns Archélus,,,normal,RSSSF
+2007-fermeture-0013,AS Rive Artibonitienne,Jean Jaurel Nelson,,,normal,RSSSF
+2007-fermeture-0016,AS Carrefour,Simon Frédéric,78,,normal,RSSSF
+2007-fermeture-0017,Victory,Ricardo Charles,27,,normal,RSSSF
+2007-fermeture-0017,Victory,Ricardo Charles,64,,normal,RSSSF
+2007-fermeture-0017,Victory,Ricardo Charles,71,,normal,RSSSF
+2007-fermeture-0017,Victory,Joël Dénose,41,,normal,RSSSF
+2007-fermeture-0017,Victory,Yves Jean-Pierre,51,,normal,RSSSF
+2007-fermeture-0020,AS Mirebalais,Ultéguens Saint-Victor,6,,normal,RSSSF
+2007-fermeture-0020,AS Mirebalais,Oscaldo Jérémie,50,,normal,RSSSF
+2007-fermeture-0021,Cavaly,Chandler Cadet,73,,normal,RSSSF
+2007-fermeture-0022,Racing Club Haïtien,Monès Chéri 45+pen,,,normal,RSSSF
+2007-fermeture-0024,Baltimore,Luxène Elestin,27,,normal,RSSSF
+2007-fermeture-0024,Baltimore,Gabriel Michel,87,,normal,RSSSF
+2007-fermeture-0026,Cavaly,Harold Milord,10,,normal,RSSSF
+2007-fermeture-0026,Cavaly,Chadelson Charlemagne,56,,normal,RSSSF
+2007-fermeture-0026,AS Mirebalais,Ultéguens Saint-Victor 2-1,,,normal,RSSSF
+2007-fermeture-0027,Roulado,Alex Milien,,,normal,RSSSF
+2007-fermeture-0027,Roulado,Eder Lormeau,,,normal,RSSSF
+2007-fermeture-0028,AS Capoise,Jimmy Sara,,,normal,RSSSF
+2007-fermeture-0028,AS Capoise,Daniel Amboise,,,normal,RSSSF
+2007-fermeture-0028,AS Capoise,Jackson Jean,,,normal,RSSSF
+2007-fermeture-0028,AS Capoise,Jackson Jean,,,normal,RSSSF
+2007-fermeture-0028,AS Capoise,Antoine Siméon,,,normal,RSSSF
+2007-fermeture-0029,Racing des Gonaïves,Pascal Soifaite,85,,normal,RSSSF
+2007-fermeture-0033,Victory,Robens Vernet,,,normal,RSSSF
+2007-fermeture-0033,AS Carrefour,Kerby Saint-Jean,,,normal,RSSSF
+2007-fermeture-0034,Roulado,Wilson Couachi,,,normal,RSSSF
+2007-fermeture-0035,Tempête,Eliphène Cadet,,,normal,RSSSF
+2007-fermeture-0036,Cavaly,Chadelson Charlemagne 90+,,,normal,RSSSF
+2007-fermeture-0041,Aigle Noir,Giuliano Philippe,,,normal,RSSSF
+2007-fermeture-0042,AS Capoise,"Dieuphène Telamour ""Bayotan""",,,normal,RSSSF
+2007-fermeture-0042,AS Capoise,"Dieuphène Telamour ""Bayotan""",,,normal,RSSSF
+2007-fermeture-0042,AS Capoise,"Dieuphène Telamour ""Bayotan""",,,normal,RSSSF
+2007-fermeture-0042,AS Capoise,Jackson Jean,,,normal,RSSSF
+2007-fermeture-0042,AS Capoise,Jackson Jean,,,normal,RSSSF
+2007-fermeture-0042,AS Capoise,Renel Monpremier,,,normal,RSSSF
+2007-fermeture-0042,AS Capoise,Renel Monpremier,,,normal,RSSSF
+2007-fermeture-0043,Baltimore,Luxène Elestin,80,,normal,RSSSF
+2007-fermeture-0044,AS Carrefour,Simon Frédéric,90,,normal,RSSSF
+2007-fermeture-0044,Zénith,Lionel Saint-Preux,33,,normal,RSSSF
+2007-fermeture-0045,Cavaly,Chadelson Charlemagne,2,,normal,RSSSF
+2007-fermeture-0049,Violette,Lucson Coriolan,,,normal,RSSSF
+2007-fermeture-0051,Racing des Gonaïves,Clersant Clerjuste,,,normal,RSSSF
+2007-fermeture-0052,AS Rive Artibonitienne,Archélus Kerns,,,normal,RSSSF
+2007-fermeture-0052,Aigle Noir,Fritzson Jean-Baptiste,,,normal,RSSSF
+2007-fermeture-0052,Aigle Noir,Fritzson Jean-Baptiste,,,normal,RSSSF
+2007-fermeture-0053,Don Bosco,Bruny Pierre Richard,,,normal,RSSSF
+2007-fermeture-0053,AS Mirebalais,Philippe Bainet,,,normal,RSSSF
+2007-fermeture-0055,Zénith,Chedelin Francœur,,,normal,RSSSF
+2007-fermeture-0055,Zénith,Frantzy Mésidor,,,normal,RSSSF
+2007-fermeture-0055,Victory,Ricardo Charles,,,normal,RSSSF
+2007-fermeture-0055,Victory,Emmanuel Jean,,,normal,RSSSF
+2007-fermeture-0057,Aigle Noir,Guiliano Philippe,,,penalti,RSSSF
+2007-fermeture-0057,Baltimore,Cinna Papouche,,,normal,RSSSF
+2007-fermeture-0057,Baltimore,Luxène Elestin,,,normal,RSSSF
+2007-fermeture-0060,Zénith,Canès Jean,,,normal,RSSSF
+2007-fermeture-0061,AS Capoise,Jackson Jean,30,,normal,RSSSF
+2007-fermeture-0061,AS Capoise,Wilfrid Joseph,36,,normal,RSSSF
+2007-fermeture-0064,Victory,Ricardo Charles,80,,normal,RSSSF
+2007-fermeture-0065,Don Bosco,Yveson Etienne,,,normal,RSSSF
+2007-fermeture-0065,Don Bosco,Philbert Dercéus,,,normal,RSSSF
+2007-fermeture-0067,AS Carrefour,Stanley Casséus,,,normal,RSSSF
+2007-fermeture-0067,AS Carrefour,Stanley Casséus,,,normal,RSSSF
+2007-fermeture-0067,AS Carrefour,Valdano Paul,,,normal,RSSSF
+2007-fermeture-0068,Violette,Jeandy Georges,,,contra,RSSSF
+2007-fermeture-0068,AS Capoise,Jackson Jean,,,normal,RSSSF
+2007-fermeture-0068,AS Capoise,Dieuphène Telamour,,,normal,RSSSF
+2007-fermeture-0070,Racing des Gonaïves,Jackson Pierre,,,normal,RSSSF
+2007-fermeture-0070,Racing des Gonaïves,Rocson Génélus,,,normal,RSSSF
+2007-fermeture-0071,Aigle Noir,Fritzson Jean-Baptiste,,,normal,RSSSF
+2007-fermeture-0071,Aigle Noir,Fritzson Jean-Baptiste,,,normal,RSSSF
+2007-fermeture-0074,Racing des Gonaïves,Clersant Clerjuste,,,normal,RSSSF
+2007-fermeture-0075,Zénith,Frantzy Mésidor,,,normal,RSSSF
+2007-fermeture-0075,Racing Club Haïtien,Sénat Gillot,,,normal,RSSSF
+2007-fermeture-0075,Racing Club Haïtien,Jimmy St Lot,87,,normal,RSSSF
+2007-fermeture-0079,Cavaly,Henry Gregory,,,normal,RSSSF
+2007-fermeture-0081,Aigle Noir,Brunel Fucien,,,normal,RSSSF
+2007-fermeture-0081,Aigle Noir,Brunel Fucien,,,normal,RSSSF
+2007-fermeture-0082,Racing Club Haïtien,Reginald Herthelou,,,normal,RSSSF
+2007-fermeture-0084,AS Carrefour,Junior Clairsainvil,,,normal,RSSSF
+2007-fermeture-0084,AS Mirebalais,Philippe Bainet,,,normal,RSSSF
+2007-fermeture-0086,AS Rive Artibonitienne,Macado Delva,,,normal,RSSSF
+2007-fermeture-0086,AS Rive Artibonitienne,Frantz Badio,,,normal,RSSSF
+2007-fermeture-0095,Victory,Nov 16?,,,normal,RSSSF
+2007-fermeture-0102,Cavaly,Jackson Jean,73,,normal,RSSSF
+2007-fermeture-0102,AS Carrefour,Peterson Desrivières,25,,normal,RSSSF
+2007-fermeture-0106,Cavaly,Amy André,68,,normal,RSSSF
+2007-fermeture-0112,Aigle Noir,Paulin Jean,3,,normal,RSSSF
+2007-fermeture-0113,Victory,Robenson Jean-Louis,,,normal,RSSSF
+2007-fermeture-0113,Victory,Ricardo Laroche,,,normal,RSSSF
+2007-fermeture-0113,Victory,Panel Guerrier,,,normal,RSSSF
+2007-fermeture-0113,Roulado,Samuel Desroches,,,normal,RSSSF
+2007-fermeture-0113,Roulado,Jean Rebert Ménélas,,,normal,RSSSF
+2007-fermeture-0114,Tempête,Eliphène Cadet,,,normal,RSSSF
+2007-fermeture-0115,Don Bosco,Monuma Constant jr,57,,normal,RSSSF
+2007-fermeture-0115,Don Bosco,Walson Augustin 90+,,,normal,RSSSF
+2007-fermeture-0115,Cavaly,Amy André,45,,normal,RSSSF
+2007-fermeture-0117,Violette,Alexandre Boucicaut,,,normal,RSSSF
+2007-fermeture-0117,Violette,Saul Kendy Junior,,,normal,RSSSF
+2007-fermeture-0117,Violette,Lucson Coriolan,,,normal,RSSSF
+2007-fermeture-0118,Racing Club Haïtien,Monès Chéry,,,penalti,RSSSF
+2007-fermeture-0118,Baltimore,Guemsly Junior Joseph,,,normal,RSSSF
+2007-fermeture-0118,Baltimore,Peter Germain,,,normal,RSSSF
+2007-fermeture-0118,Baltimore,Peter Germain,,,normal,RSSSF
+2007-fermeture-0119,Zénith,Berthony Pierre,,,normal,RSSSF
+2007-fermeture-0119,Zénith,Jaquinto Jean,,,normal,RSSSF
+2007-fermeture-0120,AS Mirebalais,Max André Jean-Baptiste,28,,normal,RSSSF
+2007-fermeture-0120,AS Mirebalais,Roscaldo Jérémie,77,,normal,RSSSF
+2008-ouverture-0002,Racing des Gonaïves,Antonio Despinasse,,,normal,RSSSF
+2008-ouverture-0005,Baltimore,Teddy Saget,25,,normal,RSSSF
+2008-ouverture-0005,Baltimore,Peter Germain,60,,normal,RSSSF
+2008-ouverture-0005,Baltimore,Peter Germain,73,,normal,RSSSF
+2008-ouverture-0005,Baltimore,Peter Germain,90,,normal,RSSSF
+2008-ouverture-0006,Violette,Alexandre Boucicaut 1-0,,,normal,RSSSF
+2008-ouverture-0006,AS Mirebalais,Ansy Lafaite,,,normal,RSSSF
+2008-ouverture-0006,AS Mirebalais,Roscaldo Jérémie,,,normal,RSSSF
+2008-ouverture-0007,Victory,Ricardo Charles ~60,,,normal,RSSSF
+2008-ouverture-0008,Zénith,Berthony Pierre 1-1,,,normal,RSSSF
+2008-ouverture-0008,Zénith,Jean Baptiste 2-1,,,contra,RSSSF
+2008-ouverture-0008,Don Bosco,Monuma Constant Junior,24,,normal,RSSSF
+2008-ouverture-0010,Aigle Noir,Fritzson Jean-Baptiste,,,penalti,RSSSF
+2008-ouverture-0010,Aigle Noir,Fritzson Jean-Baptiste,,,normal,RSSSF
+2008-ouverture-0011,AS Mirebalais,Roscaldo Jérémie,61,,normal,RSSSF
+2008-ouverture-0013,Tempête,Eliphène Cadet,90,,normal,RSSSF
+2008-ouverture-0018,JS Capoise,Berthony Pierre,43,,contra,RSSSF
+2008-ouverture-0020,Don Bosco,Dany Darius,,,normal,RSSSF
+2008-ouverture-0020,AS Capoise,Marc Antoine Simon,,,normal,RSSSF
+2008-ouverture-0021,Aigle Noir,Guilliano Philipe,85,,penalti,RSSSF
+2008-ouverture-0022,AS Capoise,Occima André,,,normal,RSSSF
+2008-ouverture-0022,AS Capoise,Marc Antoine Simon,,,normal,RSSSF
+2008-ouverture-0023,Racing des Gonaïves,ntonio Despinasse,,,normal,RSSSF
+2008-ouverture-0023,Don Bosco,Monuma Constant Junior,,,normal,RSSSF
+2008-ouverture-0023,Don Bosco,Noël Sylvestre,,,normal,RSSSF
+2008-ouverture-0024,Cavaly,André Amy,,,normal,RSSSF
+2008-ouverture-0024,Cavaly,André Amy,,,normal,RSSSF
+2008-ouverture-0025,AS Carrefour,Simon Frédéric,,,normal,RSSSF
+2008-ouverture-0025,Violette,Mésidor Dorcé,,,normal,RSSSF
+2008-ouverture-0025,Violette,Mésidor Dorcé,,,normal,RSSSF
+2008-ouverture-0026,Victory,Ricardo Charles,,,normal,RSSSF
+2008-ouverture-0027,AS Mirebalais,Harold Fédé,,,normal,RSSSF
+2008-ouverture-0027,AS Mirebalais,Harold Fédé,,,normal,RSSSF
+2008-ouverture-0029,Violette,Marcus Dorcé,11,,normal,RSSSF
+2008-ouverture-0029,Violette,Alexandre Boucicaut,31,,normal,RSSSF
+2008-ouverture-0029,Violette,Watson Coriolan,39,,normal,RSSSF
+2008-ouverture-0031,Valencia de Léogâne,Ernst Olius,10,,normal,RSSSF
+2008-ouverture-0032,Don Bosco,Monuma Constant Junior,,,normal,RSSSF
+2008-ouverture-0033,JS Capoise,Angelet Joinvilmar,,,normal,RSSSF
+2008-ouverture-0034,Baltimore,Ednerson Raymond,10,,normal,RSSSF
+2008-ouverture-0034,Baltimore,Pierre Roland Saint-Jean,59,,normal,RSSSF
+2008-ouverture-0034,Baltimore,Pierre Roland Saint-Jean,83,,normal,RSSSF
+2008-ouverture-0034,Baltimore,Luxène Elestin,61,,normal,RSSSF
+2008-ouverture-0035,Aigle Noir,Evens Prophète,55,,normal,RSSSF
+2008-ouverture-0035,Tempête,Thompson Amius,72,,normal,RSSSF
+2008-ouverture-0036,Tempête,Patrick Therméus,,,normal,RSSSF
+2008-ouverture-0037,Baltimore,Jean-Richard Morency,,,normal,RSSSF
+2008-ouverture-0038,Don Bosco,Walson Augustin,11,,normal,RSSSF
+2008-ouverture-0038,Don Bosco,Walson Augustin,45,,normal,RSSSF
+2008-ouverture-0038,Violette,Watson Coriolan,49,,normal,RSSSF
+2008-ouverture-0038,Violette,Alexandre Jean Michel Boursicaut,66,,penalti,RSSSF
+2008-ouverture-0038,Violette,Mésidor Dorcé,78,,normal,RSSSF
+2008-ouverture-0041,Racing des Gonaïves,Clersant Clerjuste,10,,normal,RSSSF
+2008-ouverture-0041,Racing des Gonaïves,Clersant Clerjuste,37,,normal,RSSSF
+2008-ouverture-0042,Zénith,Alain Gustave,,,normal,RSSSF
+2008-ouverture-0042,Aigle Noir,Wedson Anselme,,,normal,RSSSF
+2008-ouverture-0042,Aigle Noir,Wedson Anselme,,,normal,RSSSF
+2008-ouverture-0042,Aigle Noir,Evens Prophète,,,normal,RSSSF
+2008-ouverture-0044,AS Capoise,Wilfrid Joseph,,,normal,RSSSF
+2008-ouverture-0044,AS Capoise,Reynaldo Gustave,,,normal,RSSSF
+2008-ouverture-0044,AS Capoise,Wilfix Christolin,,,normal,RSSSF
+2008-ouverture-0044,Aigle Noir,Fritzson Jean-Baptiste,,,normal,RSSSF
+2008-ouverture-0045,Baltimore,Luxène Elestin,,,normal,RSSSF
+2008-ouverture-0047,Valencia de Léogâne,Emerson Michel,30,,normal,RSSSF
+2008-ouverture-0047,Valencia de Léogâne,Emerson Michel,50,,normal,RSSSF
+2008-ouverture-0049,Don Bosco,Walson Augustin,,,normal,RSSSF
+2008-ouverture-0050,AS Mirebalais,Marc-André Jean-Baptiste,,,normal,RSSSF
+2008-ouverture-0051,Racing des Gonaïves,Clersant Clerjuste,25,,normal,RSSSF
+2008-ouverture-0051,Tempête,Jean Junior Brénus 1-1,,,normal,RSSSF
+2008-ouverture-0052,Violette,Lucson Coriolan,38,,normal,RSSSF
+2008-ouverture-0053,Zénith,Alain Gustave,,,normal,RSSSF
+2008-ouverture-0053,Zénith,Frantzy Mésidor,,,normal,RSSSF
+2008-ouverture-0053,AS Mirebalais,Roscaldo Jérémie 0-1,,,normal,RSSSF
+2008-ouverture-0054,Don Bosco,Walson Augustin,,,normal,RSSSF
+2008-ouverture-0055,Tempête,Eliphène Cadet,,,normal,RSSSF
+2008-ouverture-0055,Tempête,Eliphène Cadet,,,normal,RSSSF
+2008-ouverture-0056,Cavaly,Fritz Gérald Alliance,,,normal,RSSSF
+2008-ouverture-0056,Cavaly,Chadelson Charlemagne,,,normal,RSSSF
+2008-ouverture-0056,Cavaly,Alex Milien,,,normal,RSSSF
+2008-ouverture-0058,Victory,Ricardo Charles 1-0,,,normal,RSSSF
+2008-ouverture-0058,Valencia de Léogâne,Géraldy Joseph 1-1,,,normal,RSSSF
+2008-ouverture-0059,AS Capoise,Jackson Jean,,,normal,RSSSF
+2008-ouverture-0059,Cavaly,Chadelson Charlemagne,,,normal,RSSSF
+2008-ouverture-0061,AS Mirebalais,Roscaldo Jérémie,,,normal,RSSSF
+2008-ouverture-0062,Baltimore,Pierre Roland Saint-Jean,,,penalti,RSSSF
+2008-ouverture-0063,Valencia de Léogâne,Jonel Joseph,,,contra,RSSSF
+2008-ouverture-0064,Racing des Gonaïves,Clerçant Clerjuste,,,normal,RSSSF
+2008-ouverture-0064,Racing des Gonaïves,Carnès Jean-Charles,,,normal,RSSSF
+2008-ouverture-0065,JS Capoise,James Anténor,,,normal,RSSSF
+2008-ouverture-0066,Aigle Noir,Fritzson Jean-Baptiste,,,normal,RSSSF
+2008-ouverture-0066,JS Capoise,Angelet Joinvilmar,,,normal,RSSSF
+2008-ouverture-0067,Valencia de Léogâne,Roody Joseph,,,normal,RSSSF
+2008-ouverture-0068,Tempête,Gregory Grand Pierre,,,normal,RSSSF
+2008-ouverture-0069,AS Mirebalais,Hultéguens Saint-Victor,65,,normal,RSSSF
+2008-ouverture-0071,Zénith,Brisly Renaud 1-0,,,normal,RSSSF
+2008-ouverture-0071,Zénith,Rodney Dupuis 2-1,,,normal,RSSSF
+2008-ouverture-0071,Racing des Gonaïves,Antonio Lespinasse 1-1,,,penalti,RSSSF
+2008-ouverture-0071,Racing des Gonaïves,Markens Sévère 90+,,,normal,RSSSF
+2008-ouverture-0072,Violette,Lucson Coriolan,,,normal,RSSSF
+2008-ouverture-0073,JS Capoise,Charles Florestal 1-0,,,normal,RSSSF
+2008-ouverture-0073,Victory,Ricardo Charles 1-1,,,normal,RSSSF
+2008-ouverture-0074,Violette,Alexandre Boucicaut,,,normal,RSSSF
+2008-ouverture-0074,Violette,Fabien Vorbe,,,normal,RSSSF
+2008-ouverture-0075,Don Bosco,Philbert Mercéus 1-2,,,normal,RSSSF
+2008-ouverture-0075,Baltimore,Miguel Charles,15,,normal,RSSSF
+2008-ouverture-0075,Baltimore,Pierre Roland Saint-Jean 0-2,,,normal,RSSSF
+2008-ouverture-0076,Tempête,Patrick Therméus,,,penalti,RSSSF
+2008-ouverture-0077,Zénith,Pierre Berthony,40,,normal,RSSSF
+2008-ouverture-0078,Racing des Gonaïves,Alcin Colcinus,,,normal,RSSSF
+2008-ouverture-0080,AS Carrefour,Valdano Paul,,,normal,RSSSF
+2008-ouverture-0080,AS Carrefour,Valdano Paul,,,normal,RSSSF
+2008-ouverture-0080,Zénith,Jaquinto Jean,,,normal,RSSSF
+2008-ouverture-0082,Don Bosco,Wadson Augustin,,,normal,RSSSF
+2008-ouverture-0083,AS Mirebalais,Rosacaldo Jérémie,,,normal,RSSSF
+2008-ouverture-0084,Victory,Ricardo Charles,,,normal,RSSSF
+2008-ouverture-0084,Victory,Robenson Jean-Louis,,,normal,RSSSF
+2008-ouverture-0085,Violette,Marcus Dorcé,19,,normal,RSSSF
+2008-ouverture-0085,Tempête,Wilno Saint-Juste 1-1,,,normal,RSSSF
+2008-ouverture-0085,Tempête,Thompson Armius 1-2,,,normal,RSSSF
+2008-ouverture-0087,Cavaly,Fritz Gerald Alliance,,,normal,RSSSF
+2008-ouverture-0090,Tempête,Eliphène Cadet,34,,penalti,RSSSF
+2008-ouverture-0090,Tempête,Eliphène Cadet,48,,normal,RSSSF
+2008-ouverture-0090,Tempête,Eliphène Cadet,90,,normal,RSSSF
+2008-ouverture-0091,Victory,Ricardo Charles 1-0,,,normal,RSSSF
+2008-ouverture-0091,AS Mirebalais,Philippe Bénet 1-1,,,normal,RSSSF
+2008-ouverture-0092,Aigle Noir,Fritzson Jean-Baptiste,5,,normal,RSSSF
+2008-ouverture-0092,Aigle Noir,Fritzson Jean-Baptiste,53,,normal,RSSSF
+2008-ouverture-0092,Baltimore,Fritzner Louis,,,normal,RSSSF
+2008-ouverture-0093,Valencia de Léogâne,Widly Siméon,86,,normal,RSSSF
+2008-fermeture-0001,Tempête,Jean Junior Brennus ~90,,,normal,RSSSF
+2008-fermeture-0001,Don Bosco,Philbert Mercéus,55,,normal,RSSSF
+2008-fermeture-0002,Racing des Gonaïves,Antonio Despinasse,10,,normal,RSSSF
+2008-fermeture-0002,Racing des Gonaïves,Clersant Clerjuste,49,,penalti,RSSSF
+2008-fermeture-0004,Cavaly,Gregory Henry,2,,normal,RSSSF
+2008-fermeture-0004,Cavaly,Amy André 2-0,,,normal,RSSSF
+2008-fermeture-0007,AS Capoise,Occima André 1-0,,,normal,RSSSF
+2008-fermeture-0007,Victory,Ricardo Charles 1-1,,,normal,RSSSF
+2008-fermeture-0008,Don Bosco,Walson Augustin,,,normal,RSSSF
+2008-fermeture-0008,Don Bosco,Noël Sylvestre,,,normal,RSSSF
+2008-fermeture-0011,Valencia de Léogâne,Géraldy Joseph,,,penalti,RSSSF
+2008-fermeture-0011,AS Mirebalais,Jeff Louis,,,normal,RSSSF
+2008-fermeture-0012,Racing des Gonaïves,Clersant Clerjuste,,,normal,RSSSF
+2008-fermeture-0013,JS Capoise,Benji Macajoux 1-1,,,normal,RSSSF
+2008-fermeture-0013,JS Capoise,Eddy Tertulien 2-1,,,normal,RSSSF
+2008-fermeture-0013,Tempête,Kervens Fils Telfort 0-1,,,normal,RSSSF
+2008-fermeture-0013,Tempête,Junior Louis,85,,normal,RSSSF
+2008-fermeture-0014,Baltimore,Luxène Elestin,,,normal,RSSSF
+2008-fermeture-0016,AS Carrefour,Jean Charles Tessy Fabio,89,,normal,RSSSF
+2008-fermeture-0017,Cavaly,Amy André,60,,normal,RSSSF
+2008-fermeture-0017,Cavaly,Harold Milord,65,,normal,RSSSF
+2008-fermeture-0017,Cavaly,Réginald Hertelou 0-3,,,normal,RSSSF
+2008-fermeture-0018,Baltimore,Peter Germain,,,normal,RSSSF
+2008-fermeture-0018,Baltimore,Peter Germain,,,normal,RSSSF
+2008-fermeture-0018,Baltimore,Peter Germain,,,normal,RSSSF
+2008-fermeture-0020,Tempête,Éliphène Cadet,53,,normal,RSSSF
+2008-fermeture-0020,Victory,Ricardo Charles,,,normal,RSSSF
+2008-fermeture-0020,Victory,Ricardo Charles,,,normal,RSSSF
+2008-fermeture-0021,Aigle Noir,Wedson Anselme,53,,normal,RSSSF
+2008-fermeture-0021,Violette,Mésidor Dorcé 1-1,,,normal,RSSSF
+2008-fermeture-0021,Violette,Yvener Guerrier 1-2,,,normal,RSSSF
+2008-fermeture-0022,Racing des Gonaïves,Maxène Sévère,17,,normal,RSSSF
+2008-fermeture-0023,Violette,Yvener Guerrier,,,normal,RSSSF
+2008-fermeture-0023,Violette,Alexandre Boucicaut,,,penalti,RSSSF
+2008-fermeture-0023,AS Carrefour,Santley Ridoré,,,normal,RSSSF
+2008-fermeture-0024,AS Mirebalais,Roscaldo Jérémie,,,normal,RSSSF
+2008-fermeture-0024,Aigle Noir,Wilson Anselme,,,normal,RSSSF
+2008-fermeture-0024,Aigle Noir,Jackson Jean,,,normal,RSSSF
+2008-fermeture-0028,Baltimore,Pierre Roland Saint-Jean,13,,penalti,RSSSF
+2008-fermeture-0028,Baltimore,Ednerson Raymond,70,,normal,RSSSF
+2008-fermeture-0028,Tempête,Kervens Telfort Fils,50,,normal,RSSSF
+2008-fermeture-0030,Racing des Gonaïves,Alcin Colcinus,28,,normal,RSSSF
+2008-fermeture-0030,Violette,Alexandre Boucicaut 1-1,,,penalti,RSSSF
+2008-fermeture-0031,AS Carrefour,Paul Valdano 1-3,,,penalti,RSSSF
+2008-fermeture-0031,Victory,Ricardo Charles,53,,normal,RSSSF
+2008-fermeture-0031,Victory,Ricardo Charles,81,,normal,RSSSF
+2008-fermeture-0031,Victory,Michel Chéry,,,normal,RSSSF
+2008-fermeture-0033,AS Capoise,Occima André,35,,normal,RSSSF
+2008-fermeture-0033,JS Capoise,Jean Eddy Tertullien 0-1,,,normal,RSSSF
+2008-fermeture-0035,Tempête,Kervens Telfort Fils,16,,normal,RSSSF
+2008-fermeture-0036,Violette,Mésidor Dorcé,,,normal,RSSSF
+2008-fermeture-0039,AS Capoise,Occima André,20,,normal,RSSSF
+2008-fermeture-0039,AS Carrefour,Simon Frédéric 1-1,,,normal,RSSSF
+2008-fermeture-0040,Victory,Ricardo Charles,,,normal,RSSSF
+2008-fermeture-0041,Racing des Gonaïves,Pascal Soifaite,,,normal,RSSSF
+2008-fermeture-0042,Zénith,Laguerre Jean,8,,normal,RSSSF
+2008-fermeture-0042,Zénith,Mésidor Frantzy,85,,normal,RSSSF
+2008-fermeture-0042,Zénith,Léonel Saint-Preux,89,,normal,RSSSF
+2008-fermeture-0043,Aigle Noir,Evens Prophète,14,,normal,RSSSF
+2008-fermeture-0044,AS Carrefour,Fabio Testy 1-1,,,normal,RSSSF
+2008-fermeture-0044,Baltimore,Guemsly Joseph Junior,38,,normal,RSSSF
+2008-fermeture-0045,Tempête,Eliphène Cadet,36,,normal,RSSSF
+2008-fermeture-0045,Tempête,Eliphène Cadet,74,,normal,RSSSF
+2008-fermeture-0045,Racing des Gonaïves,Pascal Soifaite,60,,normal,RSSSF
+2008-fermeture-0048,AS Mirebalais,Féder Phédé,74,,normal,RSSSF
+2008-fermeture-0049,Don Bosco,Walson Augustin,,,normal,RSSSF
+2008-fermeture-0049,Don Bosco,Walson Augustin,,,normal,RSSSF
+2008-fermeture-0050,Baltimore,Luxène Elestin,9,,normal,RSSSF
+2008-fermeture-0051,AS Mirebalais,Oscaldo Jérémie,,,normal,RSSSF
+2008-fermeture-0051,AS Mirebalais,Oscaldo Jérémie,,,normal,RSSSF
+2008-fermeture-0051,AS Mirebalais,René Floréus,,,contra,RSSSF
+2008-fermeture-0051,AS Mirebalais,Jeff Louis,,,normal,RSSSF
+2008-fermeture-0052,Aigle Noir,Wedson Anselme,75,,normal,RSSSF
+2008-fermeture-0052,Aigle Noir,Delsa Jean Jourdain,90,,normal,RSSSF
+2008-fermeture-0053,Racing des Gonaïves,Clersant Clerjuste,,,normal,RSSSF
+2008-fermeture-0054,JS Capoise,Jovenel Laguerre,,,normal,RSSSF
+2008-fermeture-0054,JS Capoise,Jovenel Laguerre,,,normal,RSSSF
+2008-fermeture-0054,AS Carrefour,Simon Frédéric,,,normal,RSSSF
+2008-fermeture-0054,AS Carrefour,Fabio Testy,,,normal,RSSSF
+2008-fermeture-0054,AS Carrefour,Alexis Balnet,,,normal,RSSSF
+2008-fermeture-0057,Violette,Marcus Dorcé,,,normal,RSSSF
+2008-fermeture-0057,JS Capoise,Benjy Macajoux,,,normal,RSSSF
+2008-fermeture-0059,AS Carrefour,Junior Clersainvil 1-1,,,normal,RSSSF
+2008-fermeture-0059,AS Carrefour,Simon Frédéric 2-1,,,normal,RSSSF
+2008-fermeture-0059,Valencia de Léogâne,Jackson Pierre 0-1,,,normal,RSSSF
+2008-fermeture-0061,Aigle Noir,Evens Prophète 1-1,,,normal,RSSSF
+2008-fermeture-0061,Racing des Gonaïves,Pascal Soifaite,11,,normal,RSSSF
+2008-fermeture-0062,Tempête,Thompson Amius,53,,normal,RSSSF
+2008-fermeture-0062,Zénith,Jacquinto Jean,12,,normal,RSSSF
+2008-fermeture-0066,Cavaly,Cadet Changler,7,,normal,RSSSF
+2008-fermeture-0066,Tempête,Thompson Amius,44,,normal,RSSSF
+2008-fermeture-0067,AS Capoise,Occima André 1-1,,,normal,RSSSF
+2008-fermeture-0067,AS Capoise,Jackson Jean 2-1,,,normal,RSSSF
+2008-fermeture-0067,AS Mirebalais,Simson Exumé 0-1,,,normal,RSSSF
+2008-fermeture-0068,AS Carrefour,Junior Clersainvil,21,,penalti,RSSSF
+2008-fermeture-0069,Racing des Gonaïves,Alcin Colcinus,87,,normal,RSSSF
+2008-fermeture-0071,AS Mirebalais,Oscaldo Jérémie,1,,normal,RSSSF
+2008-fermeture-0071,AS Mirebalais,Oscaldo Jérémie,54,,normal,RSSSF
+2008-fermeture-0071,AS Mirebalais,Jeff Louis,8,,normal,RSSSF
+2008-fermeture-0073,Violette,Mésidor Dorcé,13,,normal,RSSSF
+2008-fermeture-0074,Victory,Robenson Jean-Louis 1-2,,,normal,RSSSF
+2008-fermeture-0074,JS Capoise,Mohamed Joseph 0-1,,,contra,RSSSF
+2008-fermeture-0074,JS Capoise,Marc Wesly Philippe 0-2,,,normal,RSSSF
+2008-fermeture-0075,Aigle Noir,Evens Prophè,41,,normal,RSSSF
+2008-fermeture-0076,AS Capoise,Sony Labranche,,,normal,RSSSF
+2008-fermeture-0077,Racing des Gonaïves,Antonio Despinasse,17,,normal,RSSSF
+2008-fermeture-0078,AS Carrefour,Paul Valdano,,,normal,RSSSF
+2008-fermeture-0079,Don Bosco,Walson Augustin,,,normal,RSSSF
+2008-fermeture-0079,Don Bosco,Noël Sylvestre,,,normal,RSSSF
+2008-fermeture-0080,Cavaly,Chadelson Charlemagne,90,,normal,RSSSF
+2008-fermeture-0080,Baltimore,Pierre Roland Saint-Jean,15,,normal,RSSSF
+2008-fermeture-0081,JS Capoise,Robenson Dorvil,,,normal,RSSSF
+2008-fermeture-0081,JS Capoise,Eddy Tertullien,,,normal,RSSSF
+2008-fermeture-0082,Aigle Noir,Robenson Eugène,,,normal,RSSSF
+2008-fermeture-0083,Tempête,Eliphène Cadet,3,,normal,RSSSF
+2008-fermeture-0083,Violette,Yvener Guerrier 1-1,,,normal,RSSSF
+2008-fermeture-0084,Racing des Gonaïves,Clersant Clerjuste 1-0,,,normal,RSSSF
+2008-fermeture-0084,Racing des Gonaïves,Edson Milcar 2-1,,,normal,RSSSF
+2008-fermeture-0084,AS Capoise,Occima André 1-1,,,normal,RSSSF
+2008-fermeture-0089,Baltimore,Luxène Elestin,49,,normal,RSSSF
+2008-fermeture-0090,Racing des Gonaïves,Edson Milcar,,,normal,RSSSF
+2008-fermeture-0090,Racing des Gonaïves,Jean Charles Canès,,,normal,RSSSF
+2008-fermeture-0090,Racing des Gonaïves,Florvil Dimanche,,,normal,RSSSF
+2009-ouverture-0003,AS Carrefour,Angelot Dieujuste,5,,normal,RSSSF
+2009-ouverture-0003,Racing des Gonaïves,Abdias Dahout,20,,normal,RSSSF
+2009-ouverture-0004,AS Saint-Louis du Nord,Serge Petit-Frère,,,normal,RSSSF
+2009-ouverture-0005,Racing Club Haïtien,Kesnel Innocent,,,normal,RSSSF
+2009-ouverture-0009,Tempête,Samuel Desroches,,,normal,RSSSF
+2009-ouverture-0009,Tempête,Gregory Grand-Pierre,,,normal,RSSSF
+2009-ouverture-0009,Tempête,Charles Hérold Junior,,,normal,RSSSF
+2009-ouverture-0010,Violette,Watson Coriolan,5,,normal,RSSSF
+2009-ouverture-0010,Violette,Mesidor Dorcé,72,,normal,RSSSF
+2009-ouverture-0011,Cavaly,Cadet Changler,,,normal,RSSSF
+2009-ouverture-0011,AS Saint-Louis du Nord,Antênor Edouard,,,normal,RSSSF
+2009-ouverture-0012,Racing Club Haïtien,James Chaperon,86,,normal,RSSSF
+2009-ouverture-0013,Victory,Junior Etienne,9,,normal,RSSSF
+2009-ouverture-0014,Baltimore,Peter Germain,,,normal,RSSSF
+2009-ouverture-0015,AS Capoise,Jean Emmanuel,,,normal,RSSSF
+2009-ouverture-0017,Victory,Sondy Jules 1-1,,,normal,RSSSF
+2009-ouverture-0017,Victory,Roberto Jean Louis 2-1,,,normal,RSSSF
+2009-ouverture-0017,Racing des Gonaïves,Antonio Lespinasse 0-1,,,penalti,RSSSF
+2009-ouverture-0018,JS Capoise,Jovenel Laguerre 1-1,,,normal,RSSSF
+2009-ouverture-0018,AS Capoise,Wilfrid Joseph 0-1,,,normal,RSSSF
+2009-ouverture-0019,AS Mirebalais,Marc André Jean-Baptiste,,,normal,RSSSF
+2009-ouverture-0019,AS Mirebalais,Marc André Jean-Baptiste,,,normal,RSSSF
+2009-ouverture-0019,Racing Club Haïtien,Dieuphène Thélamour,,,normal,RSSSF
+2009-ouverture-0020,AS Carrefour,Angelot Dieujuste,,,normal,RSSSF
+2009-ouverture-0022,Baltimore,Peter Germain,,,normal,RSSSF
+2009-ouverture-0022,Baltimore,Ednelson,,,normal,RSSSF
+2009-ouverture-0023,Don Bosco,Philbert Mercéus 1-0,,,normal,RSSSF
+2009-ouverture-0023,Tempête,Belfort Kervens Fils 1-1,,,normal,RSSSF
+2009-ouverture-0023,Tempête,Vaniel Sirin 1-2,,,penalti,RSSSF
+2009-ouverture-0025,Cavaly,Cadet Changlet,,,normal,RSSSF
+2009-ouverture-0026,Violette,Exilien Gaspard,,,normal,RSSSF
+2009-ouverture-0026,Violette,Lesly Joseph,,,normal,RSSSF
+2009-ouverture-0026,Violette,Alexandre Boursiquot,,,normal,RSSSF
+2009-ouverture-0026,Aigle Noir,Delsa Jean Judain,,,normal,RSSSF
+2009-ouverture-0028,ASPDIF,Louis Mercidieu,,,normal,RSSSF
+2009-ouverture-0029,Racing des Gonaïves,Clerçant Clerjuste,,,normal,RSSSF
+2009-ouverture-0031,Cavaly,Cadet Changler,,,normal,RSSSF
+2009-ouverture-0033,Dynamite,Arnouald Eliacin,5,,normal,RSSSF
+2009-ouverture-0034,Racing Club Haïtien,Dieuphène Thélamour,,,normal,RSSSF
+2009-ouverture-0035,Aigle Noir,Olès Bélizaire,,,normal,RSSSF
+2009-ouverture-0035,Aigle Noir,Delsa Jean Jourdain,,,normal,RSSSF
+2009-ouverture-0038,AS Carrefour,Fabio Testy,,,normal,RSSSF
+2009-ouverture-0038,AS Carrefour,Fabio Testy,,,normal,RSSSF
+2009-ouverture-0038,AS Carrefour,Fabio Testy,,,normal,RSSSF
+2009-ouverture-0038,AS Carrefour,Angelot Dieujuste,,,normal,RSSSF
+2009-ouverture-0042,Don Bosco,Richardson Ulcénat,75,,normal,RSSSF
+2009-ouverture-0043,AS Carrefour,Angelot Dieujuste,78,,normal,RSSSF
+2009-ouverture-0044,Tempête,Eliphène Cadet,,,normal,RSSSF
+2009-ouverture-0044,Tempête,Eliphène Cadet,,,normal,RSSSF
+2009-ouverture-0044,Tempête,Belfort Kervens Fils,,,normal,RSSSF
+2009-ouverture-0045,AS Saint-Louis du Nord,Madsen Sévère,15,,normal,RSSSF
+2009-ouverture-0045,Baltimore,Teddy Saget ~75,,,normal,RSSSF
+2009-ouverture-0046,AS Capoise,Occima André,35,,normal,RSSSF
+2009-ouverture-0046,AS Capoise,Sandro Doréus,,,normal,RSSSF
+2009-ouverture-0047,Racing des Gonaïves,Alcin Colcinus,10,,normal,RSSSF
+2009-ouverture-0047,Racing des Gonaïves,Clersant Clerjuste,38,,penalti,RSSSF
+2009-ouverture-0047,Dynamite,Johnny Jean,61,,normal,RSSSF
+2009-ouverture-0048,Violette,Lesly Joseph,9,,normal,RSSSF
+2009-ouverture-0048,Cavaly,Jean Alex Milien,4,,normal,RSSSF
+2009-ouverture-0050,Aigle Noir,Oles Bélizaire,,,normal,RSSSF
+2009-ouverture-0050,Aigle Noir,Wedson Anselme,,,normal,RSSSF
+2009-ouverture-0051,AS Mirebalais,Oscaldo Jérémie,,,normal,RSSSF
+2009-ouverture-0052,Racing Club Haïtien,James Chaperon,,,normal,RSSSF
+2009-ouverture-0052,Violette,Marcus Dorcé,,,normal,RSSSF
+2009-ouverture-0053,Cavaly,Géraldy Joseph 1-1,,,penalti,RSSSF
+2009-ouverture-0053,Tempête,Thompson Amius,30,,normal,RSSSF
+2009-ouverture-0054,Don Bosco,Walson Augustin,14,,normal,RSSSF
+2009-ouverture-0054,Don Bosco,Olrich Sorel,19,,penalti,RSSSF
+2009-ouverture-0054,Don Bosco,Noël Sylvestre,64,,normal,RSSSF
+2009-ouverture-0054,Don Bosco,Monuma Constant Junior,82,,normal,RSSSF
+2009-ouverture-0054,Don Bosco,Steven Marcel,90,,normal,RSSSF
+2009-ouverture-0054,Victory,Robenson Jean-Louis,89,,normal,RSSSF
+2009-ouverture-0055,ASPDIF,Wilguens Louis,35,,normal,RSSSF
+2009-ouverture-0057,Dynamite,Arnouald Eliacin,,,normal,RSSSF
+2009-ouverture-0058,Racing Club Haïtien,James Dorcélus 1-0,,,normal,RSSSF
+2009-ouverture-0058,Racing Club Haïtien,Marcel Joinvilmar 2-1,,,normal,RSSSF
+2009-ouverture-0058,Dynamite,Johnny Jean 1-1,,,normal,RSSSF
+2009-ouverture-0059,Aigle Noir,Wedson Anselme,,,normal,RSSSF
+2009-ouverture-0061,ASPDIF,Wilguens Louis,39,,normal,RSSSF
+2009-ouverture-0062,AS Carrefour,Fabio Testy 1-1,,,normal,RSSSF
+2009-ouverture-0062,Baltimore,Tonio Pierre 0-1,,,normal,RSSSF
+2009-ouverture-0063,AS Capoise,Jacqueson Jean 1-0,,,normal,RSSSF
+2009-ouverture-0063,AS Capoise,Occima André 2-1,,,normal,RSSSF
+2009-ouverture-0063,Racing des Gonaïves,Enock Fils-Aimé 1-1,,,normal,RSSSF
+2009-ouverture-0065,Tempête,Eliphène Cadet,,,normal,RSSSF
+2009-ouverture-0065,Tempête,Eliphène Cadet,,,normal,RSSSF
+2009-ouverture-0066,AS Carrefour,Angelot Dieujuste,,,normal,RSSSF
+2009-ouverture-0066,AS Carrefour,Angelot Dieujuste,,,normal,RSSSF
+2009-ouverture-0067,AS Mirebalais,Oscaldo Jérémie,,,normal,RSSSF
+2009-ouverture-0068,AS Saint-Louis du Nord,Cédrick Laurent,,,normal,RSSSF
+2009-ouverture-0070,JS Capoise,Jovenel Laguerre 1-1,,,normal,RSSSF
+2009-ouverture-0070,Baltimore,Gabriel Michel 0-1,,,normal,RSSSF
+2009-ouverture-0071,Tempête,Samuel Desroches,1,,normal,RSSSF
+2009-ouverture-0071,Tempête,Eliphène Cadet,27,,normal,RSSSF
+2009-ouverture-0071,Racing Club Haïtien,Christiano François,19,,normal,RSSSF
+2009-ouverture-0073,Racing des Gonaïves,Antonio Despinasse,,,normal,RSSSF
+2009-ouverture-0074,Dynamite,Ariel Blais 1-1,,,normal,RSSSF
+2009-ouverture-0074,ASPDIF,Louis Mercidieux 0-1,,,normal,RSSSF
+2009-ouverture-0075,Aigle Noir,Jackson Jean,,,normal,RSSSF
+2009-ouverture-0075,Aigle Noir,Évens Prophète,80,,normal,RSSSF
+2009-ouverture-0075,Aigle Noir,Évens Prophète,85,,normal,RSSSF
+2009-ouverture-0078,Cavaly,Alex Millien,42,,normal,RSSSF
+2009-ouverture-0082,Violette,Yvener Guerrier 1-0,,,normal,RSSSF
+2009-ouverture-0082,ASPDIF,Luxon Matéus 1-1,,,normal,RSSSF
+2009-ouverture-0083,Baltimore,Meshack Jérôme,30,,normal,RSSSF
+2009-ouverture-0086,Don Bosco,Simon Frédéric,,,normal,RSSSF
+2009-ouverture-0088,Dynamite,Johnny Jean 1-0,,,normal,RSSSF
+2009-ouverture-0088,Tempête,Vaniel Sirin 1-1,,,normal,RSSSF
+2009-ouverture-0089,Racing Club Haïtien,Dieuphène Telamour,15,,normal,RSSSF
+2009-ouverture-0089,Racing Club Haïtien,Dieuphène Telamour,21,,normal,RSSSF
+2009-ouverture-0089,Racing Club Haïtien,Marcel Joinvilmar 3-1,,,normal,RSSSF
+2009-ouverture-0089,Racing des Gonaïves,Abdias D'Août 2-1,,,normal,RSSSF
+2009-ouverture-0090,Baltimore,Fritznel Louis,,,normal,RSSSF
+2009-ouverture-0091,AS Carrefour,Angélot Dieujuste,,,normal,RSSSF
+2009-ouverture-0091,AS Carrefour,Simon,,,normal,RSSSF
+2009-ouverture-0092,AS Mirebalais,Marc André Jean-Baptiste 1-1,,,normal,RSSSF
+2009-ouverture-0092,Victory,Junior Clairsainvil 0-1,,,normal,RSSSF
+2009-ouverture-0094,Dynamite,Johnny Jean,,,normal,RSSSF
+2009-ouverture-0096,Violette,Jeff Narcisse,89,,normal,RSSSF
+2009-ouverture-0097,Tempête,Mackenzy Duverger 1-0,,,normal,RSSSF
+2009-ouverture-0097,Tempête,Belfort Kervens Fils 2-0,,,penalti,RSSSF
+2009-ouverture-0098,Racing Club Haïtien,Kesnel Innocent,,,normal,RSSSF
+2009-ouverture-0098,Racing Club Haïtien,Kesnel Innocent,,,normal,RSSSF
+2009-ouverture-0098,Racing Club Haïtien,James Chaperon,,,normal,RSSSF
+2009-ouverture-0098,JS Capoise,Wedner Jean,,,normal,RSSSF
+2009-ouverture-0098,JS Capoise,Ricardo Germain,,,normal,RSSSF
+2009-ouverture-0100,ASPDIF,Wilgens Louis,,,penalti,RSSSF
+2009-ouverture-0100,Aigle Noir,Ricardo Valcy,,,normal,RSSSF
+2009-ouverture-0101,Cavaly,Réginald Herthelou,,,normal,RSSSF
+2009-ouverture-0101,Baltimore,Job Jean,,,contra,RSSSF
+2009-ouverture-0103,Don Bosco,Simon Frédéric,,,normal,RSSSF
+2009-ouverture-0105,Tempête,Eliphène Cadet,5,,normal,RSSSF
+2009-ouverture-0105,AS Carrefour,Steven Melisca Jean-Baptiste,44,,normal,RSSSF
+2009-ouverture-0105,AS Carrefour,Angelot Dieujuste,46,,normal,RSSSF
+2009-ouverture-0106,Don Bosco,Forest Sontonax,,,contra,RSSSF
+2009-ouverture-0107,Victory,Wilfrid Brunache,,,normal,RSSSF
+2009-ouverture-0108,Aigle Noir,Evens Prophète,,,normal,RSSSF
+2009-ouverture-0110,AS Mirebalais,Jeff Louis,,,normal,RSSSF
+2009-ouverture-0110,AS Mirebalais,Oscaldo Jérémie,,,normal,RSSSF
+2009-ouverture-0110,AS Mirebalais,Oscaldo Jérémie,,,normal,RSSSF
+2009-ouverture-0110,Racing des Gonaïves,Antonio Despinasse,,,normal,RSSSF
+2009-ouverture-0110,Racing des Gonaïves,Antonio Despinasse,,,normal,RSSSF
+2009-ouverture-0113,Dynamite,Angelet Joinvilmar,,,normal,RSSSF
+2009-ouverture-0114,Dynamite,Johnny Jean,,,normal,RSSSF
+2009-ouverture-0115,AS Capoise,Jackson Jean,,,normal,RSSSF
+2009-ouverture-0115,AS Capoise,Jackson Jean,,,normal,RSSSF
+2009-ouverture-0115,AS Capoise,Occima André,,,normal,RSSSF
+2009-ouverture-0115,AS Capoise,Occima André,,,normal,RSSSF
+2009-ouverture-0115,Baltimore,Pierre Roland Saint-Jean,,,normal,RSSSF
+2009-ouverture-0116,ASPDIF,Dodley Apollon,,,normal,RSSSF
+2009-ouverture-0116,ASPDIF,Roosevelt Joseph,,,normal,RSSSF
+2009-ouverture-0116,JS Capoise,Kesnel Florestal,,,normal,RSSSF
+2009-ouverture-0117,Cavaly,Louisinho Garçon,,,normal,RSSSF
+2009-ouverture-0118,Racing des Gonaïves,Abdias D’Août 1-1,,,normal,RSSSF
+2009-ouverture-0118,Don Bosco,Monuna Constant Junior 0-1,,,normal,RSSSF
+2009-ouverture-0119,Racing Club Haïtien,James Chaperon,,,normal,RSSSF
+2009-ouverture-0119,Racing Club Haïtien,James Chaperon,,,normal,RSSSF
+2009-ouverture-0119,Racing Club Haïtien,Kesnel Innocent,,,normal,RSSSF
+2009-ouverture-0119,Aigle Noir,Wedson Anselme,,,normal,RSSSF
+2009-ouverture-0119,Aigle Noir,Wedson Anselme,,,normal,RSSSF
+2009-ouverture-0120,Violette,lexandre Boucicaut,,,penalti,RSSSF
+2009-cloture-0002,Racing Club Haïtien,Luciano François 1-0,,,normal,RSSSF
+2009-cloture-0002,Baltimore,Walson Augustin 1-1,,,normal,RSSSF
+2009-cloture-0002,Baltimore,Fritznel Louis,75,,normal,RSSSF
+2009-cloture-0003,Victory,Ricardo Charles,,,normal,RSSSF
+2009-cloture-0005,Tempête,Gregory Grand Pierre 1-0,,,normal,RSSSF
+2009-cloture-0005,AS Saint-Louis du Nord,Edouard Anthony 1-1,,,normal,RSSSF
+2009-cloture-0010,Aigle Noir,Évens Prophète,,,normal,RSSSF
+2009-cloture-0010,Aigle Noir,Dorney Salglade,,,normal,RSSSF
+2009-cloture-0011,Baltimore,Fritznel Louis,,,normal,RSSSF
+2009-cloture-0011,Racing des Gonaïves,Clerçant Clerjuste,,,normal,RSSSF
+2009-cloture-0012,Tempête,Paul Valdano,,,normal,RSSSF
+2009-cloture-0012,Tempête,Paul Valdano,,,normal,RSSSF
+2009-cloture-0012,Tempête,Kervens Belfort Fils,,,normal,RSSSF
+2009-cloture-0012,Tempête,Vaniel Sirin,,,normal,RSSSF
+2009-cloture-0012,Tempête,Thompson Armius,,,normal,RSSSF
+2009-cloture-0013,AS Saint-Louis du Nord,Wilguens Alexandre,,,normal,RSSSF
+2009-cloture-0013,AS Saint-Louis du Nord,Wilguens Alexandre,,,normal,RSSSF
+2009-cloture-0013,AS Saint-Louis du Nord,Sylvestre Noël,,,normal,RSSSF
+2009-cloture-0013,Cavaly,Kemberly François,,,normal,RSSSF
+2009-cloture-0015,AS Mirebalais,Roscaldo Jérémie,22,,normal,RSSSF
+2009-cloture-0015,AS Mirebalais,Roscaldo Jérémie,30,,normal,RSSSF
+2009-cloture-0015,AS Mirebalais,Roscaldo Jérémie,46,,normal,RSSSF
+2009-cloture-0016,Victory,Juan Leandro Vocliotti,,,normal,RSSSF
+2009-cloture-0016,Victory,Robenson Jean-Louis,,,normal,RSSSF
+2009-cloture-0016,ASPDIF,Wegins Louis,,,normal,RSSSF
+2009-cloture-0019,Racing des Gonaïves,Clersan Clerjuste,,,penalti,RSSSF
+2009-cloture-0020,AS Capoise,Jackson Jean,,,normal,RSSSF
+2009-cloture-0021,Racing Club Haïtien,Jeff Theodore,,,normal,RSSSF
+2009-cloture-0022,AS Saint-Louis du Nord,Noël Sylvestre,,,normal,RSSSF
+2009-cloture-0022,AS Saint-Louis du Nord,Wiskens Alexandre,,,normal,RSSSF
+2009-cloture-0024,Cavaly,Kimberly François,,,normal,RSSSF
+2009-cloture-0027,Tempête,Eliphène Cadet 90+,,,normal,RSSSF
+2009-cloture-0035,Tempête,Belfort Kervens Fils,14,,normal,RSSSF
+2009-cloture-0035,Tempête,Belfort Kervens Fils,21,,normal,RSSSF
+2009-cloture-0036,Racing des Gonaïves,Reginald Herthelou,,,normal,RSSSF
+2009-cloture-0039,AS Carrefour,Monuma Constant Junior,,,normal,RSSSF
+2009-cloture-0039,AS Carrefour,Marc Arthur Jeudi,,,normal,RSSSF
+2009-cloture-0040,Violette,Chadelson Charlemagne,,,normal,RSSSF
+2009-cloture-0040,Violette,Chadelson Charlemagne,,,normal,RSSSF
+2009-cloture-0041,Cavaly,Cadet Changlet,,,normal,RSSSF
+2009-cloture-0041,Cavaly,Fritz Gerald Alliance,,,normal,RSSSF
+2009-cloture-0042,Aigle Noir,Tilmé Wilson,,,normal,RSSSF
+2009-cloture-0043,ASPDIF,Wigens Louis,4,,normal,RSSSF
+2009-cloture-0043,Tempête,Belfort Kervens Fils,2,,normal,RSSSF
+2009-cloture-0045,AS Mirebalais,Ulterguens Saint-Victor,,,normal,RSSSF
+2009-cloture-0045,AS Mirebalais,Léonel Régis,,,normal,RSSSF
+2009-cloture-0045,AS Mirebalais,Roscaldo Jérémi,,,normal,RSSSF
+2009-cloture-0050,Victory,Robenson Jean-Louis,,,normal,RSSSF
+2009-cloture-0050,Don Bosco,Olrich Saurel,,,normal,RSSSF
+2009-cloture-0050,Don Bosco,Jacquinto Jean,,,normal,RSSSF
+2009-cloture-0053,Racing Club Haïtien,Cristiano François,42,,normal,RSSSF
+2009-cloture-0054,Cavaly,Cadet Changler,,,normal,RSSSF
+2009-cloture-0056,AS Carrefour,Angelot Dieujuste,,,normal,RSSSF
+2009-cloture-0057,AS Capoise,Jacqueson Jean 1-1,,,normal,RSSSF
+2009-cloture-0057,Dynamite,Anouald Eliacin 0-1,,,normal,RSSSF
+2009-cloture-0058,Dynamite,Chadley Germain,,,normal,RSSSF
+2009-cloture-0058,Racing Club Haïtien,Christiano François,,,normal,RSSSF
+2009-cloture-0060,AS Mirebalais,Jeff Louis,,,normal,RSSSF
+2009-cloture-0060,AS Mirebalais,Hulgergens Saint-Victor,,,normal,RSSSF
+2009-cloture-0062,Baltimore,Johnny Jean 1-0,,,normal,RSSSF
+2009-cloture-0062,AS Carrefour,Wilchy Petithomme 1-1,,,normal,RSSSF
+2009-cloture-0063,Violette,Yvener Guerrier,57,,normal,RSSSF
+2009-cloture-0064,Racing des Gonaïves,Florvil Dimanche,37,,normal,RSSSF
+2009-cloture-0065,Victory,Ricardo Charles,14,,normal,RSSSF
+2009-cloture-0067,Aigle Noir,Guiliano Philippe,,,penalti,RSSSF
+2009-cloture-0067,AS Mirebalais,Oscaldo Jérémie,,,normal,RSSSF
+2009-cloture-0067,AS Mirebalais,Oscaldo Jérémie,,,normal,RSSSF
+2009-cloture-0067,AS Mirebalais,Exumé Simpson,,,normal,RSSSF
+2009-cloture-0068,Violette,Noël Pierre André,40,,normal,RSSSF
+2009-cloture-0068,Violette,Yvener Guerrier,70,,normal,RSSSF
+2009-cloture-0069,Baltimore,Peter Germain,21,,penalti,RSSSF
+2009-cloture-0069,Baltimore,Serge Louis,36,,normal,RSSSF
+2009-cloture-0069,Baltimore,Walson Augustin,51,,normal,RSSSF
+2009-cloture-0069,Baltimore,Walson Augustin,77,,normal,RSSSF
+2009-cloture-0069,Baltimore,Walson Augustin,84,,normal,RSSSF
+2009-cloture-0070,AS Carrefour,Fritz Junior,,,normal,RSSSF
+2009-cloture-0070,AS Carrefour,Fabio Testy,,,normal,RSSSF
+2009-cloture-0070,Victory,Kerby Charles,,,normal,RSSSF
+2009-cloture-0071,AS Capoise,Jackson Jean,,,normal,RSSSF
+2009-cloture-0071,AS Capoise,Jackson Jean,,,normal,RSSSF
+2009-cloture-0071,AS Capoise,Jackson Jean,,,normal,RSSSF
+2009-cloture-0071,AS Capoise,Jean Emmanuel,,,normal,RSSSF
+2009-cloture-0071,AS Capoise,Jean Emmanuel,,,normal,RSSSF
+2009-cloture-0071,AS Capoise,Jean Pierre Mésidor,,,normal,RSSSF
+2009-cloture-0071,AS Capoise,Sandro Joseph,,,normal,RSSSF
+2009-cloture-0071,ASPDIF,Roosevelt Joseph,,,normal,RSSSF
+2009-cloture-0072,Racing Club Haïtien,Darlin Thoby,,,normal,RSSSF
+2009-cloture-0073,Cavaly,Fritz Gerald Alliance,2,,normal,RSSSF
+2009-cloture-0073,Cavaly,Alex Millien,10,,normal,RSSSF
+2009-cloture-0075,Violette,Yvener Guerrier,,,normal,RSSSF
+2009-cloture-0075,Violette,Donald Guerrier,,,normal,RSSSF
+2009-cloture-0075,AS Capoise,Jean Pierre Mondesir,,,normal,RSSSF
+2009-cloture-0076,Tempête,Thompson Amius,8,,normal,RSSSF
+2009-cloture-0076,Tempête,Paul Valdano,25,,normal,RSSSF
+2009-cloture-0076,Racing des Gonaïves,Charly Eliazar,88,,normal,RSSSF
+2009-cloture-0077,AS Saint-Louis du Nord,Wiskens Alexandre,,,normal,RSSSF
+2009-cloture-0077,AS Saint-Louis du Nord,Kelly Rivers,,,normal,RSSSF
+2009-cloture-0079,Aigle Noir,Guiliano Philippe,,,normal,RSSSF
+2009-cloture-0081,Racing Club Haïtien,Ronald Eveillard,5,,normal,RSSSF
+2009-cloture-0081,Racing Club Haïtien,Christiano François,25,,normal,RSSSF
+2009-cloture-0081,Cavaly,Adhémar Alliance,48,,normal,RSSSF
+2009-cloture-0084,Cavaly,Kimberly François,,,normal,RSSSF
+2009-cloture-0085,Don Bosco,Teddy Saget,,,normal,RSSSF
+2009-cloture-0085,Don Bosco,Rothniel Rossard,,,normal,RSSSF
+2009-cloture-0087,Tempête,Thompson Armius,,,normal,RSSSF
+2009-cloture-0091,Violette,Alexandre Boucicaut,,,normal,RSSSF
+2009-cloture-0091,Violette,Yvener Guerrier,,,normal,RSSSF
+2009-cloture-0091,Violette,Donald Guerrier,,,normal,RSSSF
+2009-cloture-0092,Dynamite,Robenson Fénélus,51,,normal,RSSSF
+2009-cloture-0094,Baltimore,Meshack Jérôme,,,normal,RSSSF
+2009-cloture-0097,AS Capoise,Jean Pierre Mondésir,,,normal,RSSSF
+2009-cloture-0097,AS Capoise,Antoine Sardouin,,,normal,RSSSF
+2009-cloture-0098,AS Mirebalais,'Oscaldo Jérémie,,,normal,RSSSF
+2009-cloture-0100,JS Capoise,Rubens Dorvil 1-0,,,normal,RSSSF
+2009-cloture-0100,Racing Club Haïtien,Carl-Henry Joseph 1-1,,,normal,RSSSF
+2009-cloture-0100,Racing Club Haïtien,Marcel Joinvilmar 1-2,,,normal,RSSSF
+2009-cloture-0100,Racing Club Haïtien,Darlin Thoby 1-3,,,normal,RSSSF
+2009-cloture-0101,AS Mirebalais,Marc André Jean Baptiste,,,normal,RSSSF
+2009-cloture-0103,Don Bosco,Michel-Ange Paul,,,normal,RSSSF
+2009-cloture-0103,Don Bosco,Canès Jean-Charles,,,normal,RSSSF
+2009-cloture-0105,AS Carrefour,Angélot Dieujuste,,,normal,RSSSF
+2009-cloture-0106,Victory,Ricardo Charles,,,normal,RSSSF
+2009-cloture-0106,Victory,Ricardo Charles,,,normal,RSSSF
+2009-cloture-0107,Victory,Robensson Jean Louis,63,,penalti,RSSSF
+2009-cloture-0110,Tempête,Thompson Amius 1-1,,,normal,RSSSF
+2009-cloture-0110,Aigle Noir,Delsa Jean Jourdain 0-1,,,normal,RSSSF
+2009-cloture-0112,Racing des Gonaïves,Clerçant Clerjuste,,,normal,RSSSF
+2009-cloture-0113,ASPDIF,Wilguens Louis 1-1,,,normal,RSSSF
+2009-cloture-0113,AS Saint-Louis du Nord,Noël Sylvestre 0-1,,,normal,RSSSF
+2009-cloture-0113,AS Saint-Louis du Nord,Kerby Saint-Jean 1-2,,,normal,RSSSF
+2009-cloture-0118,Cavaly,Kimberly François,,,normal,RSSSF
+2010-11-ouverture-0001,Don Bosco,Jackinto Jean,,,normal,RSSSF
+2010-11-ouverture-0001,Victory,Ricardo Charles,,,normal,RSSSF
+2010-11-ouverture-0002,América des Cayes,Jonhson Jeanbon,,,normal,RSSSF
+2010-11-ouverture-0005,AS Saint-Louis du Nord,Kelly Rivière,,,normal,RSSSF
+2010-11-ouverture-0005,Violette,Alexandre Boursicot,,,normal,RSSSF
+2010-11-ouverture-0007,Baltimore,Luxène Elistin,,,normal,RSSSF
+2010-11-ouverture-0007,AS Carrefour,Monuma Constant Jr,,,normal,RSSSF
+2010-11-ouverture-0008,Tempête,Changlet Cadet,,,normal,RSSSF
+2010-11-ouverture-0010,AS Carrefour,Angelot Dieujuste,,,normal,RSSSF
+2010-11-ouverture-0010,AS Carrefour,Angelot Dieujuste,,,normal,RSSSF
+2010-11-ouverture-0010,AS Carrefour,Fritz Junior,,,normal,RSSSF
+2010-11-ouverture-0010,AS Carrefour,Fabio Testi,,,normal,RSSSF
+2010-11-ouverture-0010,América des Cayes,Kens Germain,,,normal,RSSSF
+2010-11-ouverture-0011,Violette,Yvener Guerrier,,,normal,RSSSF
+2010-11-ouverture-0011,Tempête,Charles Hérold Jr,,,normal,RSSSF
+2010-11-ouverture-0011,Tempête,Changler Cadet,,,normal,RSSSF
+2010-11-ouverture-0012,Dynamite,Aviol Eliassaint,,,normal,RSSSF
+2010-11-ouverture-0012,Dynamite,Aviol Eliassaint,,,normal,RSSSF
+2010-11-ouverture-0013,Aigle Noir,Anson Cadet,,,normal,RSSSF
+2010-11-ouverture-0013,Aigle Noir,Wedson Anselme,,,normal,RSSSF
+2010-11-ouverture-0014,Eclair,Albert Elisée,,,normal,RSSSF
+2010-11-ouverture-0014,Eclair,Albert Elisée,,,normal,RSSSF
+2010-11-ouverture-0014,Eclair,Albert Elisée,,,normal,RSSSF
+2010-11-ouverture-0014,Baltimore,Luxène Elistin,,,normal,RSSSF
+2010-11-ouverture-0014,Baltimore,Peter Germain,,,normal,RSSSF
+2010-11-ouverture-0016,Racing Club Haïtien,Crisiano François,,,normal,RSSSF
+2010-11-ouverture-0017,AS Carrefour,Angelot Dieujuste,,,normal,RSSSF
+2010-11-ouverture-0017,Violette,Eve Junior,,,normal,RSSSF
+2010-11-ouverture-0018,Eclair,Bertrand Kensley (Bertrand Demsley?,,,normal,RSSSF
+2010-11-ouverture-0020,AS Capoise,Reynaldo Gustave,,,normal,RSSSF
+2010-11-ouverture-0020,AS Capoise,Wilfrid Joseph,,,normal,RSSSF
+2010-11-ouverture-0024,Don Bosco,Teddy Saget,,,normal,RSSSF
+2010-11-ouverture-0024,Aigle Noir,Wedson Anselme,,,normal,RSSSF
+2010-11-ouverture-0024,Aigle Noir,Peterson Clénord,,,normal,RSSSF
+2010-11-ouverture-0025,Victory,Léonel Saint-Preux,,,normal,RSSSF
+2010-11-ouverture-0026,Victory,Gaspard Jean-Baptiste,2,,normal,RSSSF
+2010-11-ouverture-0026,Victory,Anderson Tcha Beauvais,24,,normal,RSSSF
+2010-11-ouverture-0026,Victory,Ricardo Charles,90,,normal,RSSSF
+2010-11-ouverture-0026,Racing des Gonaïves,Ben Cius,4,,normal,RSSSF
+2010-11-ouverture-0027,Baltimore,Fritznel Louis,82,,normal,RSSSF
+2010-11-ouverture-0027,Racing Club Haïtien,Cristiano François,88,,normal,RSSSF
+2010-11-ouverture-0028,AS Capoise,Jackson Jean,,,normal,RSSSF
+2010-11-ouverture-0032,Cavaly,Kimberly François,,,normal,RSSSF
+2010-11-ouverture-0032,Cavaly,Kimberly François,,,normal,RSSSF
+2010-11-ouverture-0032,Cavaly,Kimberly François,,,normal,RSSSF
+2010-11-ouverture-0033,América des Cayes,Jean Gary Lubin,,,normal,RSSSF
+2010-11-ouverture-0034,Baltimore,Peter Germain,55,,normal,RSSSF
+2010-11-ouverture-0035,Racing des Gonaïves,Jacqueson Jean,24,,normal,RSSSF
+2010-11-ouverture-0036,AS Saint-Louis du Nord,Kervens François,89,,normal,RSSSF
+2010-11-ouverture-0036,AS Carrefour,Monumat Constant Junior,54,,normal,RSSSF
+2010-11-ouverture-0037,Tempête,Jean Ernst Ernest,90,4,normal,RSSSF
+2010-11-ouverture-0037,Dynamite,St-Jean Arnold,78,,normal,RSSSF
+2010-11-ouverture-0038,AS Mirebalais,Jean Baptiste Mc André,2,,normal,RSSSF
+2010-11-ouverture-0039,América des Cayes,Rubin Jn Garry,54,,normal,RSSSF
+2010-11-ouverture-0040,Eclair,Wilson Abellard,7,,normal,RSSSF
+2010-11-ouverture-0040,Eclair,Wilson Abellard,41,,normal,RSSSF
+2010-11-ouverture-0041,Racing Club Haïtien,Darlin Thoby 1-0,,,normal,RSSSF
+2010-11-ouverture-0041,Aigle Noir,Johnny Joseph 1-1,,,normal,RSSSF
+2010-11-ouverture-0050,Don Bosco,Jean Jackinto,74,,penalti,RSSSF
+2010-11-ouverture-0050,Violette,Noël Pierre André,29,,penalti,RSSSF
+2010-11-ouverture-0052,América des Cayes,Mathéus,,,normal,RSSSF
+2010-11-ouverture-0053,Racing des Gonaïves,Jean Julien Fresnel,,,normal,RSSSF
+2010-11-ouverture-0054,Racing Club Haïtien,Darlin Thoby,,,normal,RSSSF
+2010-11-ouverture-0055,Baltimore,Peter Germain,,,penalti,RSSSF
+2010-11-ouverture-0058,AS Capoise,Jacqueson Jean,,,penalti,RSSSF
+2010-11-ouverture-0059,Tempête,Thompson Amius,,,normal,RSSSF
+2010-11-ouverture-0060,América des Cayes,Cassandy Saint-Sauveur,,,normal,RSSSF
+2010-11-ouverture-0062,Victory,Ricardo Charles,,,normal,RSSSF
+2010-11-ouverture-0063,Aigle Noir,Johnny Joseph,,,normal,RSSSF
+2010-11-ouverture-0064,AS Saint-Louis du Nord,Kelly Rivert,,,normal,RSSSF
+2010-11-ouverture-0066,Baltimore,Serge Louis,,,normal,RSSSF
+2010-11-ouverture-0068,Cavaly,Kimberly Francois,,,normal,RSSSF
+2010-11-ouverture-0068,Cavaly,Harold Milor,,,normal,RSSSF
+2010-11-ouverture-0069,Tempête,Kervens Fils Belfort,,,normal,RSSSF
+2010-11-ouverture-0069,Tempête,Thompson Amius,,,normal,RSSSF
+2010-11-ouverture-0069,Tempête,Vaniel Sirin,,,normal,RSSSF
+2010-11-ouverture-0069,Aigle Noir,Delsa Jean Jourdain,,,normal,RSSSF
+2010-11-ouverture-0069,Aigle Noir,Johnny Joseph,,,normal,RSSSF
+2010-11-ouverture-0071,Racing Club Haïtien,Darlin Thoby,,,normal,RSSSF
+2010-11-ouverture-0072,Racing des Gonaïves,Jackson Pierre,,,normal,RSSSF
+2010-11-ouverture-0074,AS Mirebalais,Fébert Fédé,,,normal,RSSSF
+2010-11-ouverture-0074,Tempête,Chedlain Francoeur,,,normal,RSSSF
+2010-11-ouverture-0074,Tempête,Thompson Amius,,,normal,RSSSF
+2010-11-ouverture-0074,Tempête,Thompson Amius,,,normal,RSSSF
+2010-11-ouverture-0077,AS Saint-Louis du Nord,Noël Sylvestre,,,penalti,RSSSF
+2010-11-ouverture-0077,AS Saint-Louis du Nord,Fertyl Mackenson,,,normal,RSSSF
+2010-11-ouverture-0077,Don Bosco,Jean Jackinto,,,normal,RSSSF
+2010-11-ouverture-0079,Baltimore,Junior Alexandre,,,normal,RSSSF
+2010-11-ouverture-0079,Racing des Gonaïves,Olsen,,,normal,RSSSF
+2010-11-ouverture-0092,AS Capoise,Michael Jean,,,normal,RSSSF
+2010-11-ouverture-0092,AS Capoise,Emmanuel Jean,,,normal,RSSSF
+2010-11-ouverture-0092,AS Carrefour,Angelot Dieujuste,,,normal,RSSSF
+2010-11-ouverture-0093,AS Mirebalais,Roberts Sainttilus,75,,penalti,RSSSF
+2010-11-ouverture-0093,Don Bosco,Jean Jackinto,45,,normal,RSSSF
+2010-11-ouverture-0095,Aigle Noir,Wedson Anselme,,,normal,RSSSF
+2010-11-ouverture-0096,Tempête,Mackendy Duvergé,41,,normal,RSSSF
+2010-11-ouverture-0096,Tempête,Mackendy Duvergé,45,,normal,RSSSF
+2010-11-ouverture-0097,América des Cayes,Kens Germain,37,,normal,RSSSF
+2010-11-ouverture-0098,Don Bosco,Jimmy Sara,83,,normal,RSSSF
+2010-11-ouverture-0099,AS Carrefour,Wilky Petit-Homme,21,,normal,RSSSF
+2010-11-ouverture-0100,AS Capoise,Jackson Jean,,,normal,RSSSF
+2010-11-ouverture-0100,AS Saint-Louis du Nord,Réginald David,,,normal,RSSSF
+2010-11-ouverture-0101,Baltimore,Peter Germain,,,normal,RSSSF
+2010-11-ouverture-0101,Baltimore,Peter Germain,,,normal,RSSSF
+2010-11-ouverture-0101,Baltimore,Fritznel Louis,,,normal,RSSSF
+2010-11-ouverture-0102,Aigle Noir,Fritzson Jean-Baptiste,,,normal,RSSSF
+2010-11-ouverture-0103,América des Cayes,Marcelin Dominique,,,normal,RSSSF
+2010-11-ouverture-0105,Tempête,Mackendy Duverger,16,,normal,RSSSF
+2010-11-ouverture-0105,Tempête,Hérold Junior Charles,81,,normal,RSSSF
+2010-11-ouverture-0105,Tempête,Changler Cadet,83,,normal,RSSSF
+2010-11-cloture-0001,Violette,Luxene Elestin,,,penalti,RSSSF
+2010-11-cloture-0001,AS Saint-Louis du Nord,Alexandre Wiskens,,,normal,RSSSF
+2010-11-cloture-0001,AS Saint-Louis du Nord,Alexandre Wiskens,,,normal,RSSSF
+2010-11-cloture-0001,AS Saint-Louis du Nord,Fertyl Markenson,,,normal,RSSSF
+2010-11-cloture-0018,Dynamite,Hervé Bénèche 1-0,,,normal,RSSSF
+2010-11-cloture-0018,AS Capoise,Alain Gustave 1-1,,,normal,RSSSF
+2010-11-cloture-0020,Violette,Luxène Elestin,,,normal,RSSSF
+2010-11-cloture-0020,Violette,Mondésir,,,normal,RSSSF
+2010-11-cloture-0020,AS Carrefour,Wilcky Petit-homme,,,normal,RSSSF
+2010-11-cloture-0020,AS Carrefour,Wilcky Petit-homme,,,normal,RSSSF
+2010-11-cloture-0025,América des Cayes,Marvens Dominique,,,normal,RSSSF
+2010-11-cloture-0025,América des Cayes,Kens Germain,,,normal,RSSSF
+2010-11-cloture-0028,AS Carrefour,Jean-Charles Testi Fabio 1-0,,,normal,RSSSF
+2010-11-cloture-0028,AS Carrefour,Angelo Dieujuste 2-1,,,normal,RSSSF
+2010-11-cloture-0028,Tempête,Grégory J. Grand-Pierre 1-1,,,normal,RSSSF
+2010-11-cloture-0029,AS Mirebalais,Ultherguens Saint-Victor,,,normal,RSSSF
+2010-11-cloture-0030,Racing Club Haïtien,Jeff Théodore,,,normal,RSSSF
+2010-11-cloture-0030,Racing Club Haïtien,Dor Frantzdy,,,normal,RSSSF
+2010-11-cloture-0030,Baltimore,Peter Germain,,,penalti,RSSSF
+2010-11-cloture-0031,AS Capoise,Antoine Sardouin,,,normal,RSSSF
+2010-11-cloture-0031,AS Capoise,Alain Gustave,,,normal,RSSSF
+2010-11-cloture-0031,Aigle Noir,Fritzson Jean-Baptiste,,,normal,RSSSF
+2010-11-cloture-0032,Victory,Bony Pierre,,,normal,RSSSF
+2010-11-cloture-0033,Violette,Yvener Guerrier,,,penalti,RSSSF
+2010-11-cloture-0033,Violette,Yvener Guerrier,,,normal,RSSSF
+2010-11-cloture-0036,Don Bosco,Jimmy Sara,,,normal,RSSSF
+2010-11-cloture-0036,Don Bosco,Ednerson Raymond,,,normal,RSSSF
+2010-11-cloture-0039,AS Capoise,Sandro Doréus,,,normal,RSSSF
+2010-11-cloture-0042,América des Cayes,Wolf Dumé,,,normal,RSSSF
+2010-11-cloture-0044,Victory,Bony Pierre,,,normal,RSSSF
+2010-11-cloture-0048,Racing des Gonaïves,Jackson Pierre,,,normal,RSSSF
+2010-11-cloture-0049,Violette,Luxène Elestin,82,,normal,RSSSF
+2010-11-cloture-0050,Tempête,Thompson Amius,78,,normal,RSSSF
+2010-11-cloture-0055,Dynamite,Germain Densley,,,normal,RSSSF
+2010-11-cloture-0055,Baltimore,Frantz Charles,,,normal,RSSSF
+2010-11-cloture-0055,Baltimore,Fritznel Louis,,,normal,RSSSF
+2010-11-cloture-0058,Racing des Gonaïves,Olsen Chéry,23,,normal,RSSSF
+2010-11-cloture-0059,Don Bosco,Amy André,,,normal,RSSSF
+2010-11-cloture-0059,Don Bosco,Amy André,,,normal,RSSSF
+2010-11-cloture-0059,Tempête,Charles Hérold Junior,,,normal,RSSSF
+2010-11-cloture-0059,Tempête,Charles Hérold Junior,,,normal,RSSSF
+2010-11-cloture-0061,Eclair,Djoulès Valcourt,,,normal,RSSSF
+2010-11-cloture-0061,Eclair,Djoulès Valcourt,,,normal,RSSSF
+2010-11-cloture-0061,Eclair,Wilson Abélard,,,normal,RSSSF
+2010-11-cloture-0061,Eclair,Maxi Bennet,,,normal,RSSSF
+2010-11-cloture-0064,Victory,Ricardo Charles,,,normal,RSSSF
+2010-11-cloture-0066,Cavaly,Fritz Gérald Alliance,,,normal,RSSSF
+2010-11-cloture-0066,Cavaly,Grégory Henry,,,normal,RSSSF
+2010-11-cloture-0066,Dynamite,Chadley Germain,,,normal,RSSSF
+2010-11-cloture-0067,AS Capoise,Léonel Saint-Preux,,,normal,RSSSF
+2010-11-cloture-0067,Eclair,Wilson Abélard,,,normal,RSSSF
+2010-11-cloture-0068,América des Cayes,Wilguens Louis,,,normal,RSSSF
+2010-11-cloture-0069,AS Saint-Louis du Nord,Réginald David,,,penalti,RSSSF
+2010-11-cloture-0069,AS Saint-Louis du Nord,James Telfort,,,normal,RSSSF
+2010-11-cloture-0069,Racing des Gonaïves,Jackson Pierre,,,normal,RSSSF
+2010-11-cloture-0069,Racing des Gonaïves,Jackson Pierre,,,normal,RSSSF
+2010-11-cloture-0070,Violette,Loubens Eugène,,,contra,RSSSF
+2010-11-cloture-0070,Violette,Alexandre Boucicaut,,,normal,RSSSF
+2010-11-cloture-0070,Racing Club Haïtien,Darlin Thoby,,,penalti,RSSSF
+2010-11-cloture-0073,Don Bosco,A.Amy,,,normal,RSSSF
+2010-11-cloture-0073,Don Bosco,E.Yveson,,,normal,RSSSF
+2010-11-cloture-0073,Don Bosco,A.Walson,,,normal,RSSSF
+2010-11-cloture-0073,Don Bosco,N.Sylvestre,,,normal,RSSSF
+2010-11-cloture-0074,Racing Club Haïtien,D.Frantzy 1-0,,,normal,RSSSF
+2010-11-cloture-0074,Racing Club Haïtien,Emma Jean,9,,contra,RSSSF
+2010-11-cloture-0074,Racing Club Haïtien,Darlin Thoby 3-1,,,normal,RSSSF
+2010-11-cloture-0074,Racing Club Haïtien,Robenson Jean Louis 4-1,,,normal,RSSSF
+2010-11-cloture-0074,AS Capoise,Léonel Saint-Preux 2-1,,,normal,RSSSF
+2010-11-cloture-0075,Racing des Gonaïves,Jackson Pierre 1-0,,,normal,RSSSF
+2010-11-cloture-0075,Baltimore,Meshack Jérôme 1-1,,,normal,RSSSF
+2010-11-cloture-0076,Victory,Gaspard Jean-Baptiste,,,normal,RSSSF
+2010-11-cloture-0076,Victory,Bony Pierre,,,normal,RSSSF
+2010-11-cloture-0076,Victory,Ricardo Charles,,,normal,RSSSF
+2010-11-cloture-0080,Violette,Boucicaut,,,penalti,RSSSF
+2010-11-cloture-0080,Violette,Bertrand Séïde,,,normal,RSSSF
+2010-11-cloture-0084,Eclair,Wilson Abellard,,,normal,RSSSF
+2010-11-cloture-0085,AS Mirebalais,Desamours Schneïder,,,normal,RSSSF
+2010-11-cloture-0087,Cavaly,Jean Pascal Milien,,,normal,RSSSF
+2010-11-cloture-0087,Cavaly,Laneus Lems,,,normal,RSSSF
+2010-11-cloture-0088,Tempête,Kervens Fils Belfort,,,normal,RSSSF
+2010-11-cloture-0088,Tempête,Kervens Fils Belfort,,,normal,RSSSF
+2010-11-cloture-0088,América des Cayes,Donald Pierre Charles,,,normal,RSSSF
+2010-11-cloture-0088,América des Cayes,Donald Pierre Charles,,,normal,RSSSF
+2010-11-cloture-0089,Dynamite,Anoual Eliassaint,,,normal,RSSSF
+2010-11-cloture-0089,Violette,Luxène Elestin,6,,normal,RSSSF
+2010-11-cloture-0089,Violette,Luxène Elestin,11,,normal,RSSSF
+2010-11-cloture-0089,Violette,Luxène Elestin,30,,normal,RSSSF
+2010-11-cloture-0094,Victory,Ricardo Charles,37,,normal,RSSSF
+2010-11-cloture-0094,Victory,Ricardo Charles,70,,normal,RSSSF
+2010-11-cloture-0094,Victory,Wilfrid Brunache,84,,normal,RSSSF
+2010-11-cloture-0094,Victory,Jean-Francois Kismy,90,3,normal,RSSSF
+2010-11-cloture-0095,Racing des Gonaïves,Jackson Pierre,,,normal,RSSSF
+2010-11-cloture-0096,Don Bosco,Stanley Guirand,29,,normal,RSSSF
+2010-11-cloture-0096,Don Bosco,Walson Augustin,44,,normal,RSSSF
+2010-11-cloture-0096,Don Bosco,Amy André,71,,normal,RSSSF
+2010-11-cloture-0097,Baltimore,Junior Alexandre,88,,normal,RSSSF
+2010-11-cloture-0098,AS Carrefour,Monuma Constant Junior,,,normal,RSSSF
+2010-11-cloture-0099,AS Mirebalais,Woodrish Gauthier,84,,normal,RSSSF
+2010-11-cloture-0099,Violette,Luxène Elestin,30,,normal,RSSSF
+2010-11-cloture-0103,Aigle Noir,Fritzson Jean-Baptiste,,,normal,RSSSF
+2010-11-cloture-0104,Don Bosco,Amy André 1-1,,,normal,RSSSF
+2010-11-cloture-0104,Racing Club Haïtien,Jeff Théodore 0-1,,,normal,RSSSF
+2010-11-cloture-0105,Racing Club Haïtien,Darlin Thoby,,,normal,RSSSF
+2010-11-cloture-0105,Racing Club Haïtien,Darlin Thoby,,,normal,RSSSF
+2010-11-cloture-0106,Eclair,Wilson Abellard,,,normal,RSSSF
+2010-11-cloture-0106,Eclair,Wilson Abellard,,,normal,RSSSF
+2010-11-cloture-0106,Tempête,Kervens Fils Belfort,,,penalti,RSSSF
+2010-11-cloture-0109,AS Carrefour,Monuma C. Junior,,,normal,RSSSF
+2010-11-cloture-0109,AS Mirebalais,Ultherguens Saint-Victor,,,normal,RSSSF
+2010-11-cloture-0110,Violette,Lucson Coriolan,,,normal,RSSSF
+2010-11-cloture-0110,Baltimore,Meshack Jérôme,,,normal,RSSSF
+2010-11-cloture-0110,Baltimore,Meshack Jérôme,,,normal,RSSSF
+2010-11-cloture-0111,Don Bosco,Guemsly Junior Joseph,23,,normal,RSSSF
+2010-11-cloture-0112,Victory,Bony Pierre,,,normal,RSSSF
+2010-11-cloture-0112,Aigle Noir,Edson Anselme,,,normal,RSSSF
+2010-11-cloture-0112,Aigle Noir,Edson Anselme,,,normal,RSSSF
+2010-11-cloture-0113,Don Bosco,Amy André,,,normal,RSSSF
+2010-11-cloture-0113,AS Carrefour,Angelot Dieujuste,,,normal,RSSSF
+2010-11-cloture-0115,Victory,Bauvais Anderson Cha,,,normal,RSSSF
+2015-ouverture-0197,Don Bosco,Junior Delva,62,,normal,RSSSF
+2015-ouverture-0198,Don Bosco,Kerlins Georges,,,normal,RSSSF
+2015-cloture-0195,FICA,Kedjong Colas,53,,normal,RSSSF
+2015-cloture-0196,FICA,"Vaniel Sirin ""Vava""",77,,normal,RSSSF
+2018-ouverture-0131,AS Capoise,Djoulès Valcourt,49,,normal,RSSSF
+2018-cloture-0135,Arcahaie,Samuel Desroche,54,,normal,RSSSF
+2018-cloture-0135,Don Bosco,Canès Jean Charles,67,,normal,RSSSF
+2018-cloture-0135,Don Bosco,Naël Wellofsky Elysée,88,,normal,RSSSF
+2020-21-cloture-0042,AS Mirebalais,tba,,,normal,RSSSF
+2025-special-0062,AS Capoise,Ralph Charles,18,,normal,RSSSF
+2025-special-0062,AS Capoise,Mylove Dorvilien,52,,normal,RSSSF
+2025-special-0062,Juventus des Cayes,Mikerson Gilot,46,,normal,RSSSF
+2025-special-0062,Juventus des Cayes,Onelson Dorante 90+,,,normal,RSSSF
