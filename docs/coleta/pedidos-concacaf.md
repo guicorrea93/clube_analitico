@@ -449,3 +449,33 @@ Para o agente 1 (banco e painel) e para o agente de revisão.
 7. **Onde a revisão deve olhar primeiro:** 1998 (rodadas faltando), 2003 (tabela "based on known and inferred results"),
    2006 e 2008 (um placar diferente da tabela) e a separação North East Stars / AC Port of Spain.
 8. **Próxima competição:** Suriname (`sur-1`), com o escopo antes.
+
+## Recado de fim de coleta — sur-1 — 02/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Surinamês (`sur-1`), 89 edições, uma por temporada da lista de campeões da RSSSF
+   (`surichamp.html`, 83 títulos): a liga da federação oficial (S.V.B.) de 1923/24 a 2025/26; seis torneios não terminados,
+   anulados ou sem título atribuído sem campeão (1929, 1941/42, 1955, 1958, 1960, 2019/20). 4.876 jogos, 103 clubes, 16.564
+   gols (1.477 com autor), sem cartões. Fonte: RSSSF (a ESPN não cobre a liga). Campeão e vice batem com a lista em todas as
+   edições (a lista não tem o vice em 4 delas).
+2. **Commit:** o deste recado (`Coleta CONCACAF: Campeonato Surinamês (sur-1), 89 edições`).
+3. **Teste de carga:** `sur-1: 89 edições, 4876 jogos, 103 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/sur-1/pacote/`;
+   - **país novo: Suriname (`SUR`)**, em `paises.csv`; **baixar a bandeira** (não há `painel/bandeiras/sr.png`);
+   - 8 edições sem jogos e 46 com parte dos jogos (a classificação é a da página);
+   - vitórias sem placar conhecido ("bt" na página): `resultado_especial` = `wo` sem gols, com a observação "vitória ... sem
+     placar conhecido" (não é W.O.; o mesmo do `alg-1`): conferir se o painel mostra a observação.
+5. **Decisões** (02/12, ok do Guilherme: "sim"): só a liga da S.V.B., de 1923/24 em diante; fora as tentativas de 1914/15 a
+   1921, os títulos da R.K.S.C. (1922 e 1923) e as ligas rivais (K.V.B./N.G.V.B., U.V.V.); nos títulos que outras fontes dão
+   a mais (Robinhood, Transvaal), a RSSSF. Fora também os torneios entre os primeiros (Sterrentoernooi, Vierhoekstoernooi) e
+   a repescagem com a 2ª divisão; os desempates entre clubes da liga ficam como fases. Clubes: D.R.D. = De Roode Duivels;
+   Jai Hind '92 = Jai Hind; Inter, SV e Real Moengotapoe separados; homônimos com a cidade (Transvaal, M.V.V., Velocitas,
+   Xerxes, Atlas e outros "de Paramaribo"; Remo e Santos "de Nickerie").
+6. **O que não deu para coletar:** os jogos de boa parte dos anos até 1999 e as rodadas que faltam de 1999/00 a 2005/06
+   (fonte: De West / De Ware Tijd, no Delpher, ou a S.V.B.); os empates sem placar ("drw"); hora, estádio e cartões.
+7. **Onde a revisão deve olhar primeiro:** 2001/02 a 2005/06 (rodadas faltando e resultados só com o vencedor), 1937
+   (liga parada no meio), 2006/07 e 1932 (gols diferentes da tabela) e as identidades dos clubes de sigla (S.N.L., P.V.V.,
+   M.V.V., HOB, WBC).
+8. **Próxima competição:** Nicarágua (`nca-1`), com o escopo antes.

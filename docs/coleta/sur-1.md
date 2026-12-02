@@ -1,0 +1,561 @@
+# Campeonato Surinamês — coleta de dados
+
+Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacote/`.
+
+**Edições:** 89, uma por temporada da lista de campeões da RSSSF (`surichamp.html`, 83 títulos de 1923/24 a 2025/26). Escopo decidido em 02/12/2026: a liga da federação oficial (S.V.B., filiada à FIFA), do primeiro campeonato completo (1923/24) em diante; sem campeão os torneios não terminados, anulados ou sem título atribuído (1929, 1941/42, 1955, 1958, 1960, 2019/20). Ficam fora as tentativas anteriores (1914/15, 1919, 1921), os títulos da R.K.S.C. (1922 e 1923, não oficiais) e as ligas das federações rivais (K.V.B./N.G.V.B. 1924-1955, U.V.V. 1932/33). Nos títulos que outras fontes dão a mais (Robinhood 28, Transvaal 20), segue a RSSSF, que os conferiu nos jornais da época.
+
+**Edições sem jogos (8) e com jogos incompletos (46):** até os anos 1990 a RSSSF quase sempre só tem os resultados conhecidos ("Known results") e a tabela final, às vezes só com os primeiros; de 1999/00 a 2005/06 faltam rodadas. Os jogos que a página traz ficam; a classificação é a da página. Ficam fora os torneios entre os primeiros depois da liga (Sterrentoernooi, Vierhoekstoernooi), as copas e a repescagem com os clubes da 2ª divisão; os desempates do título, do 2º lugar e do rebaixamento entre clubes da liga ficam, como fases.
+
+**Fontes:** RSSSF (`data/coleta/sur-1/rsssf/`). A ESPN não cobre a liga.
+
+**Clubes:** nomes e identidades no começo de `coleta/sur-1/clubes_sur.py`. Homônimos com a cidade: Transvaal, M.V.V., Velocitas, Xerxes, Atlas, Ajax, Arsenal, Go Ahead, Stormvogels, Hollandia, Hercules, Barcelona, Cruzeiro e Cosmos "de Paramaribo"; Remo e Santos "de Nickerie".
+
+**Pontos:** 2 ou 3 por vitória conforme a tabela publicada de cada temporada.
+
+| Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Classificação |
+|---|---|---|---|---|---|---|---|
+| 1923/24 | 8 | 42 (42) | 62 | 0 | 1 / 0 | Olympia | RSSSF (suri24) |
+| 1925 | 5 | 21 (20) | 35 | 0 | 1 / 0 | Transvaal de Paramaribo | RSSSF (suri25) |
+| 1926 | 6 | 12 (12) | 18 | 0 | 0 / 1 | Ajax de Paramaribo | RSSSF (suri26) |
+| 1928 | 8 | 12 (12) | 27 | 0 | 0 / 0 | Ajax de Paramaribo | lista de campeões da RSSSF (campeão e vice) |
+| 1929 | 7 | 10 (10) | 20 | 0 | 0 / 0 | None | - |
+| 1930/31 | 6 | 15 (12) | 35 | 0 | 1 / 0 | Blauw-Wit-Excelsior | RSSSF (suri31) |
+| 1932 | 7 | 21 (21) | 66 | 0 | 0 / 1 | Cicerone | RSSSF (suri32) |
+| 1933 | 7 | 17 (17) | 46 | 0 | 1 / 0 | Cicerone | RSSSF (suri33) |
+| 1934 | 10 | 46 (45) | 154 | 0 | 1 / 0 | Cicerone | RSSSF (suri34) |
+| 1935 | 10 | 37 (36) | 104 | 0 | 1 / 0 | Cicerone | RSSSF (suri35) |
+| 1936/37 | 9 | 25 (25) | 64 | 0 | 0 / 0 | Voorwaarts | RSSSF (suri36) |
+| 1937 | 9 | 17 (17) | 36 | 0 | 0 / 0 | Transvaal de Paramaribo | RSSSF (suri37) |
+| 1939/40 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Arsenal de Paramaribo | lista de campeões da RSSSF (campeão e vice) |
+| 1940/41 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Voorwaarts | lista de campeões da RSSSF (campeão e vice) |
+| 1941/42 | 0 | 0 (0) | 0 | 0 | 0 / 0 | None | - |
+| 1946 | 0 | 0 (0) | 0 | 0 | 0 / 0 | M.V.V. de Paramaribo | lista de campeões da RSSSF (campeão e vice) |
+| 1947-50 | 17 | 25 (25) | 74 | 1 | 0 / 0 | M.V.V. de Paramaribo | lista de campeões da RSSSF (campeão e vice) |
+| 1950/51 | 7 | 42 (42) | 212 | 2 | 1 / 0 | Transvaal de Paramaribo | RSSSF (suri51) |
+| 1952 | 8 | 23 (23) | 113 | 0 | 0 / 0 | Voorwaarts | RSSSF (suri52) |
+| 1953 | 8 | 22 (22) | 107 | 0 | 0 / 0 | Robinhood | RSSSF (suri53) |
+| 1954/55 | 6 | 28 (28) | 152 | 0 | 0 / 0 | Robinhood | RSSSF (suri54) |
+| 1955 | 0 | 0 (0) | 0 | 0 | 0 / 0 | None | - |
+| 1955/56 | 10 | 44 (44) | 212 | 0 | 0 / 0 | Robinhood | RSSSF (suri55) |
+| 1956 | 6 | 21 (21) | 90 | 0 | 0 / 0 | Robinhood | lista de campeões da RSSSF (campeão e vice) |
+| 1957/58 | 6 | 6 (6) | 30 | 0 | 0 / 0 | Voorwaarts | lista de campeões da RSSSF (campeão e vice) |
+| 1958 | 6 | 17 (17) | 66 | 0 | 1 / 0 | None | RSSSF (suri58) |
+| 1959 | 7 | 24 (24) | 90 | 0 | 0 / 0 | Robinhood | RSSSF (suri59) |
+| 1960 | 7 | 15 (15) | 57 | 0 | 0 / 0 | None | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1961 | 9 | 58 (58) | 223 | 0 | 0 / 0 | Leo Victor | RSSSF (suri61) |
+| 1962 | 8 | 56 (56) | 181 | 0 | 0 / 0 | Transvaal de Paramaribo | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1963/64 | 9 | 73 (73) | 293 | 1 | 1 / 0 | Leo Victor | RSSSF (suri63) |
+| 1964 | 9 | 23 (23) | 101 | 0 | 0 / 0 | Robinhood | RSSSF (suri64) |
+| 1965 | 9 | 16 (16) | 68 | 0 | 0 / 0 | Transvaal de Paramaribo | lista de campeões (RSSSF e Wikipédia) |
+| 1966 | 9 | 17 (17) | 67 | 0 | 0 / 0 | Transvaal de Paramaribo | lista de campeões (RSSSF e Wikipédia) |
+| 1967 | 9 | 20 (20) | 70 | 1 | 0 / 0 | Transvaal de Paramaribo | lista de campeões (RSSSF e Wikipédia) |
+| 1968 | 9 | 20 (20) | 70 | 0 | 0 / 0 | Transvaal de Paramaribo | lista de campeões (RSSSF e Wikipédia) |
+| 1969 | 9 | 39 (39) | 147 | 0 | 0 / 0 | Transvaal de Paramaribo | RSSSF (suri69) |
+| 1970 | 9 | 25 (25) | 91 | 0 | 0 / 0 | Transvaal de Paramaribo | RSSSF (suri70) |
+| 1971 | 9 | 22 (22) | 75 | 0 | 0 / 0 | Robinhood | RSSSF (suri71) |
+| 1973/74 | 12 | 33 (33) | 123 | 0 | 0 / 0 | Transvaal de Paramaribo | RSSSF (suri73) |
+| 1974 | 10 | 87 (87) | 271 | 1 | 0 / 0 | Transvaal de Paramaribo | RSSSF (suri74) |
+| 1975/76 | 10 | 68 (68) | 229 | 0 | 0 / 0 | Robinhood | RSSSF (suri75) |
+| 1976/77 | 10 | 25 (25) | 88 | 0 | 0 / 0 | Robinhood | RSSSF (suri76) |
+| 1977/78 | 10 | 28 (28) | 84 | 1 | 0 / 0 | Voorwaarts | RSSSF (suri77) |
+| 1978 | 10 | 25 (25) | 88 | 0 | 0 / 0 | Leo Victor | RSSSF (suri78) |
+| 1979/80 | 10 | 19 (19) | 77 | 0 | 0 / 0 | Robinhood | RSSSF (suri79) |
+| 1980/81 | 10 | 20 (20) | 54 | 0 | 0 / 0 | Robinhood | RSSSF (suri80) |
+| 1981/82 | 10 | 21 (21) | 59 | 0 | 0 / 0 | Robinhood | RSSSF (suri81) |
+| 1982/83 | 10 | 20 (20) | 46 | 0 | 0 / 0 | Leo Victor | lista de campeões (RSSSF e Wikipédia) |
+| 1983/84 | 10 | 19 (19) | 51 | 0 | 0 / 0 | Robinhood | RSSSF (suri83) |
+| 1984 | 10 | 19 (19) | 56 | 0 | 0 / 0 | Robinhood | RSSSF (suri84) |
+| 1985/86 | 10 | 19 (19) | 62 | 0 | 0 / 0 | Robinhood | RSSSF (suri85) |
+| 1986 | 10 | 20 (20) | 66 | 0 | 0 / 0 | Robinhood | RSSSF (suri86) |
+| 1987/88 | 11 | 21 (21) | 94 | 0 | 0 / 0 | Robinhood | RSSSF (suri87) |
+| 1988 | 10 | 19 (19) | 48 | 0 | 0 / 0 | Robinhood | RSSSF (suri88) |
+| 1989/90 | 10 | 18 (18) | 40 | 0 | 0 / 0 | Robinhood | RSSSF (suri89) |
+| 1990/91 | 6 | 7 (7) | 11 | 0 | 0 / 0 | Transvaal de Paramaribo | lista de campeões da RSSSF (campeão e vice) |
+| 1991/92 | 10 | 2 (2) | 6 | 0 | 0 / 0 | Transvaal de Paramaribo | RSSSF (suri91) |
+| 1992/93 | 10 | 3 (3) | 11 | 0 | 0 / 0 | Leo Victor | RSSSF (suri92) |
+| 1993/94 | 10 | 1 (1) | 7 | 0 | 0 / 0 | Robinhood | RSSSF (suri93) |
+| 1994/95 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Robinhood | RSSSF (suri95) |
+| 1995/96 | 10 | 135 (135) | 360 | 0 | 1 / 0 | Transvaal de Paramaribo | RSSSF (suri96) |
+| 1997 | 10 | 135 (135) | 312 | 0 | 1 / 0 | Transvaal de Paramaribo | RSSSF (suri97) |
+| 1998/99 | 10 | 125 (125) | 376 | 0 | 0 / 0 | S.N.L. | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1999/00 | 14 | 115 (115) | 395 | 0 | 0 / 0 | Transvaal de Paramaribo | RSSSF (suri00) |
+| 2001/02 | 21 | 197 (197) | 653 | 1 | 0 / 0 | Voorwaarts | RSSSF (suri01) |
+| 2002/03 | 14 | 174 (174) | 618 | 1 | 0 / 0 | FCS Nacional | RSSSF (suri03) |
+| 2003/04 | 13 | 156 (156) | 593 | 284 | 1 / 0 | Walking Bout Company | RSSSF (suri04) |
+| 2004/05 | 14 | 182 (182) | 598 | 309 | 1 / 0 | Robinhood | RSSSF (suri05) |
+| 2005/06 | 14 | 181 (181) | 613 | 1 | 0 / 0 | Walking Bout Company | RSSSF (suri06) |
+| 2006/07 | 13 | 157 (157) | 554 | 146 | 0 / 1 | Inter Moengotapoe | RSSSF (suri07) |
+| 2007/08 | 12 | 133 (133) | 407 | 221 | 1 / 0 | Inter Moengotapoe | RSSSF (suri08) |
+| 2008/09 | 11 | 111 (110) | 428 | 26 | 1 / 0 | Walking Bout Company | RSSSF (suri09) |
+| 2009/10 | 10 | 91 (81) | 265 | 43 | 1 / 0 | Inter Moengotapoe | RSSSF (suri2010) |
+| 2010/11 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Inter Moengotapoe | RSSSF (suri2011) |
+| 2011/12 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Robinhood | RSSSF (suri2012) |
+| 2012/13 | 10 | 91 (90) | 308 | 0 | 1 / 0 | Inter Moengotapoe | RSSSF (suri2013) |
+| 2013/14 | 10 | 92 (91) | 323 | 0 | 1 / 0 | Inter Moengotapoe | RSSSF (suri2014) |
+| 2014/15 | 10 | 91 (90) | 321 | 0 | 1 / 0 | Inter Moengotapoe | RSSSF (suri2015) |
+| 2015/16 | 10 | 90 (89) | 305 | 0 | 1 / 0 | Inter Moengotapoe | RSSSF (suri2016) |
+| 2016/17 | 12 | 133 (133) | 446 | 0 | 1 / 0 | Inter Moengotapoe | RSSSF (suri2017) |
+| 2017/18 | 13 | 160 (157) | 559 | 2 | 1 / 0 | Robinhood | RSSSF (suri2018) |
+| 2018/19 | 16 | 242 (239) | 887 | 0 | 1 / 0 | Inter Moengotapoe | RSSSF (suri2019) |
+| 2019/20 | 14 | 78 (78) | 273 | 0 | 0 / 0 | None | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 2022 | 12 | 132 (132) | 550 | 434 | 1 / 0 | Robinhood | RSSSF (suri2022) |
+| 2023 | 13 | 156 (156) | 600 | 0 | 1 / 0 | Robinhood | RSSSF (suri2023) |
+| 2024 | 10 | 95 (95) | 308 | 2 | 1 / 0 | Robinhood | RSSSF (suri2024) |
+| 2025 | 10 | 101 (100) | 307 | 0 | 1 / 0 | Inter Moengotapoe | RSSSF (suri2025) |
+| 2025/26 | 9 | 118 (118) | 378 | 0 | 1 / 0 | Broki | RSSSF (suri2026) |
+
+## Conferência e correções, edição a edição
+
+### 1923/24
+
+- anulado — Olympia 5-0 U.D.I. (1923-08-05): annulled, replayed Dec 30
+- anulado — Excelsior de Paramaribo 0-0 Imperator (1923-08-12): annulled
+- anulado — Olympia 7-0 Imperator (1923-09-09): annulled
+- anulado — Excelsior de Paramaribo 1-0 Imperator (1923-09-23): annulled
+- anulado — U.D.I. 5-1 Imperator (1923-10-07): annulled
+- abandonado/suspenso, sem valer — Blauw-Wit Ajax de Paramaribo (1924-08-17): abandoned after 20 due to bad weather
+
+### 1925
+
+- não jogado — Excelsior de Paramaribo Transvaal de Paramaribo (1925-12-27): postponed due to visit Moengo club Fearless
+- decidido fora de campo — Excelsior de Paramaribo Transvaal de Paramaribo (1926-01-03): awarded 0-5; Excelsior dns
+
+### 1926
+
+- o empate Blauw-Wit x M.V.V. de 7 de novembro não tem placar na página ("drw"): fica fora; a tabela o conta
+- tabela publicada x jogos — suri26:22: M.V.V. de Paramaribo tabela [3, 0, 3, 0, 2, 2] jogos [2, 0, 2, 0, 2, 2] — faltam 1 jogo(s) do clube na página
+- tabela publicada x jogos — suri26:22: Blauw-Wit tabela [3, 0, 2, 1, 1, 5] jogos [2, 0, 1, 1, 1, 5] — faltam 1 jogo(s) do clube na página
+- anulado — Ajax de Paramaribo 2-0 Excelsior de Paramaribo (s/d): annulled
+- anulado — M.V.V. de Paramaribo 1-0 Transvaal de Paramaribo (1926-08-01): annulled
+- anulado — Excelsior de Paramaribo 0-2 M.V.V. de Paramaribo (1926-08-15): annulled
+- anulado — Voorwaarts 3-2 Transvaal de Paramaribo (1926-08-22): annulled
+- não jogado — Excelsior de Paramaribo Blauw-Wit (1926-09-05)
+- decidido fora de campo — Ajax de Paramaribo Transvaal de Paramaribo (1926-09-26): annulled; awarded 5-0, Transvaal dns
+- não jogado — Blauw-Wit Transvaal de Paramaribo (1926-11-28)
+
+### 1928
+
+- sem ocorrências
+
+### 1929
+
+- anulado — M.V.V. de Paramaribo 1-1 Transvaal de Paramaribo (1929-03-17): annulled
+- anulado — Excelsior de Paramaribo 2-1 Voorwaarts (1929-06-23): annulled
+- anulado — Excelsior de Paramaribo 2-2 Go Ahead de Paramaribo (1929-08-04): annulled
+
+### 1930/31
+
+- não jogado — Transvaal de Paramaribo Velocitas de Paramaribo (1931-03-08)
+- não jogado — Velocitas de Paramaribo Blauw-Wit-Excelsior (1931-03-08)
+- não jogado — Voorwaarts Transvaal de Paramaribo (1931-03-08)
+
+### 1932
+
+- Cicerone e Transvaal com dois gols de diferença entre os jogos e a tabela: a página dá Transvaal 1-5 Cicerone e a tabela conta o jogo como 1-3
+- tabela publicada x jogos — suri32:16: Cicerone tabela [6, 4, 1, 1, 15, 6] jogos [6, 4, 1, 1, 17, 6] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — suri32:16: Transvaal de Paramaribo tabela [6, 1, 2, 3, 9, 16] jogos [6, 1, 2, 3, 9, 14] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+
+### 1933
+
+- anulado — Velocitas de Paramaribo 1-9 Cicerone (1933-03-05): annulled
+- anulado — M.V.V. de Paramaribo 8-0 Velocitas de Paramaribo (1933-04-02): annulled
+
+### 1934
+
+- abandonado/suspenso, sem valer — Stormvogels de Paramaribo M.V.V. de Paramaribo (1934-02-25): abandoned in 3 due to injury Den Helden (M.V.V.)
+- decidido fora de campo — Swift De Roode Duivels (1934-04-02): awarded 5-0; D.R.D. walked off at 5-1
+
+### 1935
+
+- a vitória do Cicerone sobre o M.V.V. não tem placar na página ("bt"): entra como vitória sem placar conhecido; a página avisa que faltam os gols de um jogo do Cicerone e de um do M.V.V.
+- vitória do mandante sem placar conhecido — Cicerone M.V.V. de Paramaribo (1935-04-16)
+- não jogado — Paramount Jong Ajax (1935-09-29)
+
+### 1936/37
+
+- anulado — El Deportivo 2-0 Paramount (1937-02-16): later annulled
+- anulado — M.V.V. de Paramaribo 1-1 El Deportivo (1937-03-01): later annulled
+- anulado — Jong Ajax 2-1 Transvaal de Paramaribo (1937-03-22): later annulled
+- anulado — Jong Ajax 0-4 Cicerone (1937-03-29): later annulled
+- anulado — Jong Ajax 1-0 M.V.V. de Paramaribo (1937-05-31): later annulled
+- decidido fora de campo — Cicerone Voorwaarts (1937-12-15): Cicerone dns; presumably awarded 0-5
+- vitória do visitante sem placar conhecido — M.V.V. de Paramaribo Voorwaarts (1937-12-18)
+- vitória do mandante sem placar conhecido — M.V.V. de Paramaribo P.V.V. (1937-12-29)
+
+### 1937
+
+- vitória do mandante sem placar conhecido — Voorwaarts Go Ahead de Paramaribo (1937-07-04)
+- não jogado — Remo de Nickerie Transvaal de Paramaribo (1937-07-09)
+- anulado — M.V.V. de Paramaribo 0-3 Voorwaarts (1937-07-13): annulled; M.V.V. played under protest
+- não jogado — M.V.V. de Paramaribo Voorwaarts (1937-07-27): replay Jul 13
+
+### 1939/40
+
+- sem página da RSSSF: só o campeão e o vice da lista
+
+### 1940/41
+
+- sem página da RSSSF: só o campeão e o vice da lista
+
+### 1941/42
+
+- sem página da RSSSF: só o campeão e o vice da lista
+
+### 1946
+
+- a página da RSSSF só tem o campeão
+
+### 1947-50
+
+- sem ocorrências
+
+### 1950/51
+
+- corrigido — Transvaal de Paramaribo x None (1952-06-15): jogo de homenagem ("Erewedstrijd") do Transvaal contra a seleção da S.V.B. ("S.V.B. XI"): não é da liga
+
+### 1952
+
+- sem ocorrências
+
+### 1953
+
+- sem ocorrências
+
+### 1954/55
+
+- vitória do mandante sem placar conhecido — Voorwaarts Transvaal de Paramaribo (1955-03-07)
+- vitória do mandante sem placar conhecido — M.V.V. de Paramaribo Billiton (1955-04-25)
+
+### 1955
+
+- sem página da RSSSF: só o campeão e o vice da lista
+
+### 1955/56
+
+- anulado — Robinhood 3-2 Voorwaarts (1956-06-05): annulled after protest Voorwaarts, but replay
+- anulado — Voorwaarts 18-0 Bintang Merah (1956-06-26): annulled; Ursie Samsey scored 8 goals
+- anulado — M.V.V. de Paramaribo 9-1 Bintang Merah (1956-07-10): annulled
+- não jogado — Bintang Merah Transvaal de Paramaribo (1956-07-24): Bintang Merah dns
+- não jogado — M.V.V. de Paramaribo N.A.K.S. (1956-07-24)
+- não jogado — Leo Victor Bintang Merah (1956-08-07): Bintang Merah dns
+- não jogado — Bintang Merah Transvaal de Paramaribo (1956-08-21): Bintang Merah dns
+
+### 1956
+
+- sem ocorrências
+
+### 1957/58
+
+- sem ocorrências
+
+### 1958
+
+- corrigido — Voorwaarts x Robinhood (1958-05-04): amistoso: a liga começou com dois amistosos entre os campeões e vices da 1ª e da 2ª divisão de 1957/58 (Voorwaarts x Robinhood)
+- corrigido — Coronie Boys x Rio Boys (1958-05-04): amistoso de abertura entre clubes da 2ª divisão (Coronie Boys x Rio Boys)
+- não jogado — Transvaal de Paramaribo Robinhood (1958-09-24)
+
+### 1959
+
+- abandonado/suspenso, sem valer — Robinhood 1-0 Voorwaarts (1959-05-03): abandoned at 1-0 in 82; Voorwaarts walked off;
+- vitória do mandante sem placar conhecido — Coronie Boys M.V.V. de Paramaribo (1959-05-03)
+- vitória do mandante sem placar conhecido — Coronie Boys Voorwaarts (1959-05-18)
+- vitória do mandante sem placar conhecido — Coronie Boys Sonny Boys (1959-05-18)
+- vitória do mandante sem placar conhecido — Coronie Boys Voorwaarts (1959-08-23)
+
+### 1960
+
+- anulado — Leo Victor 7-1 M.V.V. de Paramaribo (1960-05-01): annulled after M.V.V. withdrew
+- abandonado/suspenso, sem valer — Transvaal de Paramaribo Robinhood (1960-08-07): abandoned at 1-3, Transvaal
+
+### 1961
+
+- sem ocorrências
+
+### 1962
+
+- sem ocorrências
+
+### 1963/64
+
+- abandonado/suspenso, sem valer — Sonny Boys Coronie Boys (1964-08-25): abandoned at 1-1 in 50; finished on Jan 8
+- vitória do mandante sem placar conhecido — Leo Victor N.A.K.S. (1964-12-18)
+- vitória do visitante sem placar conhecido — Coronie Boys N.A.K.S. (1964-12-29)
+
+### 1964
+
+- sem ocorrências
+
+### 1965
+
+- sem ocorrências
+
+### 1966
+
+- sem ocorrências
+
+### 1967
+
+- vitória do mandante sem placar conhecido — M.V.V. de Paramaribo Voorwaarts (1967-11-08)
+
+### 1968
+
+- sem ocorrências
+
+### 1969
+
+- vitória do mandante sem placar conhecido — Sonny Boys Funmakers (1969-09-14)
+
+### 1970
+
+- sem ocorrências
+
+### 1971
+
+- sem ocorrências
+
+### 1973/74
+
+- sem ocorrências
+
+### 1974
+
+- vitória do mandante sem placar conhecido — Transvaal de Paramaribo Leo Victor (1974-04-28)
+- vitória do mandante sem placar conhecido — Voorwaarts M.V.V. de Paramaribo (1974-05-15)
+- vitória do visitante sem placar conhecido — P.V.V. Shanti Del (1974-05-29)
+- vitória do visitante sem placar conhecido — M.V.V. de Paramaribo Leo Victor (1974-07-17)
+- abandonado/suspenso, sem valer — P.V.V. Voorwaarts (1974-07-21): abandoned at 1-0 in 50 due to heavy rain;
+- vitória do visitante sem placar conhecido — P.V.V. Jai Hind (1974-07-31)
+- vitória do mandante sem placar conhecido — Tuna Shanti Del (1974-08-02)
+- vitória do mandante sem placar conhecido — Indramaju P.V.V. (1974-08-11)
+- vitória do mandante sem placar conhecido — Jai Hind M.V.V. de Paramaribo (1974-08-11)
+- vitória do mandante sem placar conhecido — Jai Hind Indramaju (1974-08-28)
+- vitória do mandante sem placar conhecido — Tuna P.V.V. (1974-09-04)
+- vitória do mandante sem placar conhecido — Voorwaarts Indramaju (1974-10-30)
+- vitória do mandante sem placar conhecido — Tuna Jai Hind (1974-10-30)
+- vitória do mandante sem placar conhecido — Transvaal de Paramaribo P.V.V. (1974-10-30)
+
+### 1975/76
+
+- vitória do mandante sem placar conhecido — Jai Hind Santos de Nickerie (1976-03-22)
+- vitória do mandante sem placar conhecido — Voorwaarts Fortuna (1976-05-23)
+- vitória do mandante sem placar conhecido — Jai Hind Tuna (1976-06-15)
+
+### 1976/77
+
+- sem ocorrências
+
+### 1977/78
+
+- vitória do mandante sem placar conhecido — Transvaal de Paramaribo Voorwaarts (1979-02-01)
+
+### 1978
+
+- sem ocorrências
+
+### 1979/80
+
+- sem ocorrências
+
+### 1980/81
+
+- sem ocorrências
+
+### 1981/82
+
+- sem ocorrências
+
+### 1982/83
+
+- sem ocorrências
+
+### 1983/84
+
+- sem ocorrências
+
+### 1984
+
+- sem ocorrências
+
+### 1985/86
+
+- corrigido — Robinhood x None (1986-10-30): a página não sabe quem foi o adversário do Robinhood ("Santos or S.N.L.")
+- corrigido — Robinhood x None (1986-11-13): a página não sabe quem foi o adversário do Robinhood ("S.N.L. or Santos")
+
+### 1986
+
+- sem ocorrências
+
+### 1987/88
+
+- sem ocorrências
+
+### 1988
+
+- sem ocorrências
+
+### 1989/90
+
+- sem ocorrências
+
+### 1990/91
+
+- sem ocorrências
+
+### 1991/92
+
+- sem ocorrências
+
+### 1992/93
+
+- sem ocorrências
+
+### 1993/94
+
+- sem ocorrências
+
+### 1994/95
+
+- só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
+
+### 1995/96
+
+- sem ocorrências
+
+### 1997
+
+- sem ocorrências
+
+### 1998/99
+
+- sem ocorrências
+
+### 1999/00
+
+- sem ocorrências
+
+### 2001/02
+
+- vitória do mandante sem placar conhecido — HOB SV Moengotapoe (s/d)
+- vitória do visitante sem placar conhecido — Ricanaumoffo Leo Victor (s/d)
+- vitória do visitante sem placar conhecido — Transvaal de Paramaribo FCS Nacional (s/d)
+
+### 2002/03
+
+- anulado — Transvaal de Paramaribo 4-1 Inter Moengotapoe (s/d): replay after original 0-0 annulled
+
+### 2003/04
+
+- sem ocorrências
+
+### 2004/05
+
+- corrigido — Young Rhythm x Leo Victor (2005-04-30): Young Rhythm 0-2 Leo Victor aparece duas vezes na rodada 21 (29 e 30 de abril); a tabela conta um jogo só
+
+### 2005/06
+
+- vitória do visitante sem placar conhecido — Boma Star Inter Moengotapoe (2005-10-22)
+- vitória do visitante sem placar conhecido — Boskamp Randjiet Boys (2005-10-22)
+- vitória do mandante sem placar conhecido — FCS Nacional Transvaal de Paramaribo (2005-10-22)
+- vitória do mandante sem placar conhecido — Voorwaarts Takdier Boys (2005-10-23)
+- vitória do mandante sem placar conhecido — Leo Victor Boma Star (2005-11-11)
+- vitória do mandante sem placar conhecido — Inter Moengotapoe FCS Nacional (2005-11-26)
+- vitória do mandante sem placar conhecido — FCS Nacional Takdier Boys (2005-12-03)
+- vitória do mandante sem placar conhecido — Transvaal de Paramaribo Boskamp (2005-12-03)
+- vitória do visitante sem placar conhecido — Randjiet Boys Voorwaarts (2005-12-04)
+
+### 2006/07
+
+- Walking Bout Company e Jai Hanuman com um gol a mais para cada lado na tabela do que nos dois jogos entre eles (1-0 e 3-1 na página)
+- tabela publicada x jogos — suri07:28: Walking Bout Company tabela [24, 14, 4, 6, 55, 32] jogos [24, 14, 4, 6, 54, 31] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — suri07:28: Jai Hanuman tabela [24, 11, 3, 10, 54, 41] jogos [24, 11, 3, 10, 53, 40] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+
+### 2007/08
+
+- sem ocorrências
+
+### 2008/09
+
+- não jogado — FCS Nacional Excelsior de Meerzorg (2009-01-31): Nacional refused to play
+
+### 2009/10
+
+- anulado — Walking Bout Company 3-5 FCS Nacional (2010-02-14): annulled
+- anulado — FCS Nacional 1-3 Transvaal de Paramaribo (2010-02-20): annulled
+- anulado — Voorwaarts 4-2 FCS Nacional (2010-02-27): annulled
+- anulado — FCS Nacional 2-4 Inter Moengotapoe (2010-03-06): annulled
+- anulado — The Brothers 3-1 FCS Nacional (2010-03-13): annulled
+- anulado — FCS Nacional 1-1 Jai Hanuman (2010-03-20): annulled
+- anulado — Boskamp 3-2 FCS Nacional (2010-03-27): annulled
+- abandonado/suspenso, sem valer — Transvaal de Paramaribo Robinhood (2010-03-28): abandoned at 0-2 at half-time
+- anulado — FCS Nacional 3-3 Leo Victor (2010-04-24): annulled
+- não jogado — FCS Nacional Robinhood (2010-05-09)
+
+### 2010/11
+
+- só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
+
+### 2011/12
+
+- só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
+
+### 2012/13
+
+- abandonado/suspenso, sem valer — Walking Bout Company 2-1 S.N.L. (2013-02-08): annulled, WBC fielded suspended player; Feb 9]                                    WBC 3 points deducted
+
+### 2013/14
+
+- não jogado — Takdier Boys Robinhood (2014-05-17): referee strike
+
+### 2014/15
+
+- anulado — Boma Star 1-2 S.N.L. (2015-01-17): annulled, replayed
+
+### 2015/16
+
+- não jogado — Notch Leo Victor (2016-04-02): pitch not prepared by hosts; Notch 3 points deducted;
+
+### 2016/17
+
+- sem ocorrências
+
+### 2017/18
+
+- anulado — Robinhood 0-1 Nishan 42 (2017-10-21): annulled; Nishan used ineligible player, 3 points deducted
+- não jogado — P.V.V. Papatam (2017-12-17): Papatam dns, 3 points deducted
+- anulado — Notch 2-3 Nishan 42 (2018-06-24): annulled after protest Notch against Nishan
+- não jogado — Transvaal de Paramaribo Notch (2018-07-01): cancelled due to protest Notch on match round 26
+
+### 2018/19
+
+- não jogado — Santos de Nickerie ACoconut (2020-08-17): ACoconut dns
+- não jogado — Notch ACoconut (2020-06-22): not played due to colour clash outfits
+- não jogado — Transvaal de Paramaribo Botopasi (2020-08-03): Botopasi dns
+
+### 2019/20
+
+- abandonado/suspenso, sem valer — ACoconut Leo Victor (2019-12-08): abandoned at 1-2 at half-time due to absence
+- abandonado/suspenso, sem valer — Broki ACoconut (2021-03-07): abandoned at 2-0 in 70
+
+### 2022
+
+- W.O./pontos para o mandante — S.N.L. 0-0 Bintang Lahir (2022-08-12): awarded 0-0 win to SNL; Bintang Lahir dns
+- W.O./pontos para o mandante — P.V.V. 0-0 Santos de Nickerie (2022-08-20): awarded 0-0 win to PVV; Santos dns
+
+### 2023
+
+- sem ocorrências
+
+### 2024
+
+- sem ocorrências
+
+### 2025
+
+- não jogado — Inter Wanica Robinhood (2025-04-12): Inter Wanica dns; refixtured for May 27,
+
+### 2025/26
+
+- tabela suri2026:128 fora da conferência: tabela de um período (o campeonato de 2025/26 teve três, de nove rodadas cada); a classificação é a soma, na tabela final
+- tabela suri2026:226 fora da conferência: tabela de um período (o campeonato de 2025/26 teve três, de nove rodadas cada); a classificação é a soma, na tabela final
+- tabela suri2026:332 fora da conferência: tabela de um período (o campeonato de 2025/26 teve três, de nove rodadas cada); a classificação é a soma, na tabela final
+

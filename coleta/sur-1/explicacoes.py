@@ -1,0 +1,77 @@
+"""Correções e explicações da coleta da 1ª divisão do Suriname, edição a edição (entram no relatório).
+
+- EXTRAS: jogos que a página traz em texto corrido (o leitor não pega) e entram à mão, com a fonte.
+- CONSERTA_TEXTO: erros de digitação da página da RSSSF: (página, linha) -> (trecho, troca, motivo).
+- CORRIGE: jogo lido -> correção, com o motivo. Chave: (temporada, "página:linha").
+- TABELAS_FORA: tabelas da página que não são da edição: (temporada, "página:linha") -> motivo.
+- EXPLICACOES: o que o relatório diz de cada edição (divergências que ficam, decisões).
+"""
+from __future__ import annotations
+
+EXTRAS: dict[str, list[dict]] = {}
+_CRUZ61 = ("tabela de confrontos do primeiro turno de 1961, em triângulo e sem o mando de campo (não dá para dizer quem "
+           "jogou em casa): fica fora da leitura; a edição fica incompleta")
+CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
+    ("suri61", 39): ('Cross-Table First Half Season:', "", _CRUZ61),
+    ("suri61", 41): ('Cor DeS Leo MVV NAK Rob Son Tra Voo', "", _CRUZ61),
+    ("suri61", 42): ('Coronie Boys xxx 4-2 2-2 6-1 1-1 3-2 0-0 0-0 3-2', "", _CRUZ61),
+    ("suri61", 43): ('De Ster          xxx 1-1 1-4 3-5 1-3 1-4 1-5 1-3', "", _CRUZ61),
+    ("suri61", 44): ('Leo Victor           xxx 3-2 3-2 3-0 2-3 1-1 3-1', "", _CRUZ61),
+    ("suri61", 45): ('M.V.V.                   xxx 1-1 1-0 2-1 0-1 2-3', "", _CRUZ61),
+    ("suri61", 46): ('N.A.K.S.                     xxx 0-0 1-3 1-3 2-2', "", _CRUZ61),
+    ("suri61", 47): ('Robinhood                        xxx 2-0 0-2 2-2', "", _CRUZ61),
+    ("suri61", 48): ('Sonny Boys                           xxx 0-2 3-4', "", _CRUZ61),
+    ("suri61", 49): ('Transvaal                                xxx 0-2', "", _CRUZ61),
+    ("suri61", 50): ('Voorwaarts                                   xxx', "", _CRUZ61),
+    # 2004/05: na tabela final (repetida no fim da página), o Randjiet Boys com 7 + 4 + 12 = 23 jogos em 26; os 25 pontos
+    # (7 vitórias e 4 empates) e os 26 jogos dão 15 derrotas
+    ("suri05", 26): ("11. Randjiet Boys     26  7  4 12 28-46 25", "11. Randjiet Boys     26  7  4 15 28-46 25",
+                     "erro de digitação na tabela final: 12 derrotas em vez de 15 (26 jogos, 7 vitórias, 4 empates, 25 pontos)"),
+    ("suri05", 508): ("11. Randjiet Boys     26  7  4 12 28-46 25", "11. Randjiet Boys     26  7  4 15 28-46 25",
+                      "o mesmo erro na tabela repetida no fim da página"),
+    # 1963/64: a frase no título da tabela ("includes match Jun 16 as 1-0 and match Aug 25 as 1-1") era lida como jogo
+    ("suri63", 158): ("Reported Table (Dec 16; includes match Jun 16 as 1-0 and match Aug 25 as 1-1):", "Reported Table (Dec 16):",
+                      "a frase do título da tabela («as 1-0», «as 1-1») era lida como jogo; a tabela é parcial (fica fora da conferência)"),
+    # 2001/02: Voorwaarts x Inter Moengotapoe abandonado com 1-0 e completado depois (1-0): um jogo só, com a nota
+    ("suri01", 134): ("Voorwaarts  1-0  Inter Moengotapoe abandoned at", "",
+                      "Voorwaarts x Inter Moengotapoe, abandonado com 1-0 na rodada 11, teve o resto jogado depois (também 1-0): "
+                      "fica um jogo só, o da linha 137"),
+    ("suri01", 137): ("Voorwaarts        - Inter Moengotapoe 1-0 (rest of cancelled match,",
+                      "Voorwaarts  1-0  Inter Moengotapoe  [abandoned at 1-0, rest of the match played later; Inter 3 points deducted]",
+                      "a nota do jogo, em duas linhas, vai para colchetes ao lado do jogo"),
+    ("suri01", 138): ("Inter 3 points deducted)", "", "a segunda linha da nota foi para a linha 137"),
+    # 2009/10: a nota do jogo Inter Moengotapoe x WBC (linhas 174 a 177) continua ao lado dos jogos de baixo; o leitor tomava
+    # Jai Hanuman 0-4 Robinhood por anulado
+    ("suri2010", 176): ("was annulled and WBC 3 points deducted;", "",
+                        "continuação da nota do jogo Inter Moengotapoe x WBC (o resultado deste foi anulado e depois mantido na "
+                        "apelação): o leitor tomava Jai Hanuman 0-4 Robinhood por anulado"),
+    ("suri2010", 177): ("result reinstated after appeal]", "", "continuação da nota do jogo Inter Moengotapoe x WBC"),
+}
+CORRIGE: dict[tuple[str, str], dict] = {
+    ("1958", "suri58:17"): {"descartar": True, "motivo": "amistoso: a liga começou com dois amistosos entre os campeões e vices "
+                                                         "da 1ª e da 2ª divisão de 1957/58 (Voorwaarts x Robinhood)"},
+    ("1958", "suri58:18"): {"descartar": True, "motivo": "amistoso de abertura entre clubes da 2ª divisão (Coronie Boys x Rio Boys)"},
+    ("1946", "suri46:17"): {"descartar": True, "motivo": "jogo de homenagem (\"Erewedstrijd\") do M.V.V. contra a seleção da "
+                                                         "S.V.B. (\"S.V.B. XI\"): não é da liga"},
+    ("1950/51", "suri51:134"): {"descartar": True, "motivo": "jogo de homenagem (\"Erewedstrijd\") do Transvaal contra a seleção "
+                                                             "da S.V.B. (\"S.V.B. XI\"): não é da liga"},
+    ("1985/86", "suri85:54"): {"descartar": True, "motivo": "a página não sabe quem foi o adversário do Robinhood (\"Santos or "
+                                                            "S.N.L.\")"},
+    ("1985/86", "suri85:56"): {"descartar": True, "motivo": "a página não sabe quem foi o adversário do Robinhood (\"S.N.L. or "
+                                                            "Santos\")"},
+    ("2004/05", "suri05:433"): {"descartar": True, "motivo": "Young Rhythm 0-2 Leo Victor aparece duas vezes na rodada 21 (29 e 30 "
+                                                             "de abril); a tabela conta um jogo só"},
+}
+_PERIODO = "tabela de um período (o campeonato de 2025/26 teve três, de nove rodadas cada); a classificação é a soma, na tabela final"
+TABELAS_FORA: dict[tuple[str, str], str] = {
+    ("2025/26", "suri2026:128"): _PERIODO, ("2025/26", "suri2026:226"): _PERIODO, ("2025/26", "suri2026:332"): _PERIODO,
+}
+EXPLICACOES: dict[str, list[str]] = {
+    "1926": ["o empate Blauw-Wit x M.V.V. de 7 de novembro não tem placar na página (\"drw\"): fica fora; a tabela o conta"],
+    "1932": ["Cicerone e Transvaal com dois gols de diferença entre os jogos e a tabela: a página dá Transvaal 1-5 Cicerone e a "
+             "tabela conta o jogo como 1-3"],
+    "1935": ["a vitória do Cicerone sobre o M.V.V. não tem placar na página (\"bt\"): entra como vitória sem placar conhecido; "
+             "a página avisa que faltam os gols de um jogo do Cicerone e de um do M.V.V."],
+    "2006/07": ["Walking Bout Company e Jai Hanuman com um gol a mais para cada lado na tabela do que nos dois jogos entre eles "
+                "(1-0 e 3-1 na página)"],
+}

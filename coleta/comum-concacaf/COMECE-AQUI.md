@@ -54,7 +54,8 @@ a partir dos pacotes, do código e dos relatórios). Rode depois de toda importa
 | `jam-1` Jamaicano | 52 (1973/74–2025/26) | 5.460 | 60 | ce2affd5 (no GitHub) | não |
 | `cuw-1` Curaçao | 96 (1921–2025/26) | 2.906 | 50 | ba98149c (no GitHub) | não |
 | `hai-1` Haitiano | 69 (Coupe Vincent 1932/33–1971, Championnat National 1987/88–2025/26) | 4.241 | 53 | aa0d5c7c (no GitHub) | não |
-| `tri-1` Trinidad e Tobago | 113 (Port of Spain FL 1908–1973, National League 1974–2025/26) | 2.578 | 54 | sem commit (espera o ok) | não |
+| `tri-1` Trinidad e Tobago | 113 (Port of Spain FL 1908–1973, National League 1974–2025/26) | 2.578 | 54 | 7c84c702 (no GitHub) | não |
+| `sur-1` Surinamês | 89 (1923/24–2025/26) | 4.876 | 103 | sem commit (espera o ok) | não |
 
 Gols, cartões, conferência e cobertura: `documentacao/README.md` e uma ficha por competição.
 
@@ -85,9 +86,9 @@ A ordem não muda depois, mesmo que o ranking mude.
 | 9 | Haiti (86) | `hai-1` | pronto, no GitHub (falta o agente 1 carregar) |
 | 10 | Guatemala (97) | `gua-1` | pronto, no banco |
 | 11 | El Salvador (101) | `slv-1` | pronto, no banco |
-| 12 | Trinidad e Tobago (104) | `tri-1` | pronto em 02/12 (espera o ok do commit) |
-| 13 | Suriname (128) | `sur-1` | **próxima** (escopo antes) |
-| 14 | Nicarágua (132) | `nca-1` | |
+| 12 | Trinidad e Tobago (104) | `tri-1` | pronto, no GitHub (falta o agente 1 carregar) |
+| 13 | Suriname (128) | `sur-1` | pronto em 02/12 (espera o ok do commit) |
+| 14 | Nicarágua (132) | `nca-1` | **próxima** (escopo antes) |
 | 15 | República Dominicana (136) | `dom-1` | |
 | 16 | Guiana (140) | `guy-1` | |
 | 17 | São Cristóvão e Névis (154) | `skn-1` | |
@@ -124,8 +125,9 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
 4. **Jamaica (`jam-1`):** no GitHub (ce2affd5); falta o agente 1 carregar no banco.
    **Curaçao (`cuw-1`):** no GitHub (ba98149c); falta o agente 1 carregar no banco.
    **Haiti (`hai-1`):** no GitHub (aa0d5c7c); falta o agente 1 carregar no banco.
-   **Trinidad e Tobago (`tri-1`):** pronto em 02/12 (teste de carga OK); espera o ok do commit e do push.
-   **Próxima: Suriname (`sur-1`)**, com o escopo antes. Depois, pelo ranking: Nicarágua, Rep. Dominicana, Guiana...
+   **Trinidad e Tobago (`tri-1`):** no GitHub (7c84c702); falta o agente 1 carregar no banco.
+   **Suriname (`sur-1`):** pronto em 02/12 (teste de carga OK); espera o ok do commit e do push.
+   **Próxima: Nicarágua (`nca-1`)**, com o escopo antes. Depois, pelo ranking: Rep. Dominicana, Guiana, São Cristóvão...
 5. **MLS 2026:** entra na `usa-1` depois da final (18/12/2026).
 6. Ficar de olho em `docs/coleta/pedidos-concacaf.md`: respostas do agente 1 e pedidos da revisão.
 
@@ -167,6 +169,24 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   "Santos Laguna"; os outros "América" levam a cidade. Conferir sempre o banco e os `data/coleta/*/pacote/clubes.csv`.
 - As armadilhas da RSSSF, da ESPN e do ogol já vistas na América do Sul estão na seção 6 de
   `coleta/comum-sulamerica/COMECE-AQUI.md`.
+
+**Vistas no Suriname (02/12):**
+- **Páginas parciais** ("Known results") até os anos 1990, e rodadas faltando de 1999/00 a 2005/06: os jogos ficam e a
+  edição fica incompleta (a tabela final cortada, só com o 1º e a ordem, marca sozinha; as outras em `_PARCIAIS`, conferidas
+  clube a clube). A regra de "só a tabela" (menos de 90% dos jogos) olha a maior tabela do trecho, não a primeira (tabela de
+  período em 2025/26, parcial em 1969).
+- **Placar no fim com hífen entre os clubes** ("Inter Moengotapoe - Nacional   0-0", 1999/00 a 2003/04): com um só espaço o
+  leitor comum não lê a linha; `linhas()` volta ao formato de sempre (o gerador de edições conta do mesmo jeito).
+- **Só o vencedor** ("A  bt  B", "HOB won"): vitória sem placar conhecido (`w-l` com a nota `[bt]`, como no alg-1/ven-1); o
+  empate sem placar ("drw") fica fora.
+- **Nomes com números** ("Royal95", "Jai Hind92", "Nishan 42"): a linha da tabela sumia (o vice de 2004/05 saía errado);
+  `linhas()` põe o número por extenso.
+- **Siglas de três letras** ("PVV", "SNL") no "awarded 0-0 win to PVV": `_vitoria_dada` aceitava só palavras de quatro letras.
+- **Torneios depois da liga** (Sterrentoernooi, Vierhoekstoernooi), "Nacompetitie" e "Decision matches" (com a 2ª divisão)
+  encerram o trecho; os desempates entre clubes da liga ("Relegation Playoff", "Playoff against Ninth Place", "Playoff
+  [Dec 25]" de 1965) são fases.
+- **Linhas curtas como grupo**: o leitor de tabelas tomava "Final Table", "Known results" ou "[dates?]" por título de grupo;
+  no Suriname só "Group/Groep/Poule X" é grupo.
 
 **Vistas em Trinidad e Tobago (02/12):**
 - **Liga sem título até 2003** (no alto da página) e na seção "Professional League" depois (o último título antes do
@@ -331,6 +351,11 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   das ligas regionais, não uma liga; a RSSSF a lista à parte da Liga Nacional (`hondchamp.html`); a liga e a FENAFUTH não
   reconhecem esses títulos (há só um pedido do Olimpia, sem decisão); e quase não há dados (vários anos sem vice, nenhuma
   tabela). Se um dia entrar, como competição própria, não dentro do `hon-1`.
+- **Suriname (02/12, ok do Guilherme: "sim"):** a liga da federação oficial (S.V.B., filiada à FIFA) de 1923/24 a
+  2025/26, como a lista de campeões da RSSSF (83 títulos), uma edição por temporada da lista; sem campeão os torneios não
+  terminados, anulados ou sem título (1929, 1941/42, 1955, 1958, 1960, 2019/20). Ficam fora as tentativas anteriores
+  (1914/15-1921), os títulos da R.K.S.C. (1922 e 1923) e as ligas das federações rivais (K.V.B./N.G.V.B. 1924-1955, U.V.V.
+  1932/33). Nos títulos que outras fontes dão a mais (Robinhood 28, Transvaal 20), segue a RSSSF (conferiu nos jornais).
 - **Trinidad e Tobago (02/12, ok do Guilherme: "sim"):** a contagem de títulos da RSSSF (112): a Port of Spain Football
   League (1908-1973, liga da capital que a RSSSF soma, ao contrário do Haiti e da Guatemala, onde ela lista à parte), a National
   League (1974-1995), a Semi-Professional League (1996-1998) e a Professional League (1999-2025/26); ASL Sports (liga rival)

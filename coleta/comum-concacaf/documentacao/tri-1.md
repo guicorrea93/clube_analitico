@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 2578 (2565 com placar); **gols:** 8306; **gols com autor:** 267 (3%); **cartões:** 0.
 - **Clubes:** 54; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 112 edições; **tabelas publicadas guardadas para conferência:** 327 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 7c84c702.
 - **Observação da competição:** Port of Spain Football League (1908-1973), National League (1974-1995), Semi-Professional League (1996-1998) e Professional League / TT Premier League (1999-2025/26), como a contagem de títulos da RSSSF (112). Ficam fora a Tobago League, a Second League e as ligas locais.
 
 ## 2. Edições, fontes e regras
