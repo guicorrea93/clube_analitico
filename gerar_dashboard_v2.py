@@ -62,6 +62,7 @@ from __future__ import annotations
 import base64
 import io
 import json
+import os
 import sqlite3
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -332,14 +333,18 @@ def escudos(clubes: set[str]) -> dict[str, str]:
         f = arquivo(c)
         if not f.exists():
             continue
+        destino = pasta / (f.stem + ".webp")
+        saida[c] = "escudos/" + destino.name
+        if destino.exists() and destino.stat().st_mtime >= f.stat().st_mtime:
+            continue   # WebP já feito depois do PNG (refazer os 6 mil levava 20 minutos)
         img = Image.open(f).convert("RGBA")
         img.thumbnail((160, 160), Image.LANCZOS)
         buf = io.BytesIO()
         img.save(buf, "WEBP", quality=88, method=6)
-        destino = pasta / (f.stem + ".webp")
         if not destino.exists() or destino.read_bytes() != buf.getvalue():
             destino.write_bytes(buf.getvalue())
-        saida[c] = "escudos/" + destino.name
+        else:
+            os.utime(destino)   # igual: só marca como feito, o git não vê diferença
     for velho in set(pasta.glob("*.webp")) - {pasta / Path(x).name for x in saida.values()}:   # escudo que saiu (errado ou clube fora)
         velho.unlink()
     return saida

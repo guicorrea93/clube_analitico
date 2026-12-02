@@ -21,7 +21,10 @@ Uso: python baixar_escudos.py [--descobrir] [--ogol] [--pequenos | --todos]
 """
 from __future__ import annotations
 
+import fnmatch
 import json
+import os
+import pickle
 import re
 import sqlite3
 import sys
@@ -36,6 +39,7 @@ ROOT = Path(__file__).parent
 PASTA = ROOT / "data" / "escudos"
 AUTO = PASTA / "paginas_auto.json"
 OGOL_AUTO = PASTA / "ogol_auto.json"   # clube -> escudo no ogol, achado por --ogol
+CACHE = ROOT / "data" / "cache"   # páginas guardadas pelos agentes de coleta (fora do git)
 ESPN_AUTO = PASTA / "espn_auto.json"   # clube -> escudo na ESPN, achado por --ogol quando o ogol não tem o clube
 OGOL_IMG = "https://cdn-img.staticzz.com/img/"
 # escudo achado que não é do clube na época em que jogou (revisão CL-023): o --ogol não volta a pô-lo
@@ -247,6 +251,55 @@ def descobrir() -> None:
         time.sleep(1.5)
 
 
+def varrer(padrao: str, fundo: int, prefixo: str, sufixo: str):
+    """Arquivos de data/cache/<padrao>/(fundo subpastas)/<prefixo>*<sufixo>, por os.scandir (no Windows o tamanho e a
+    data vêm junto com a lista da pasta: varrer 200 mil arquivos leva segundos, o glob + stat levava minutos)."""
+    pastas = [e for e in os.scandir(CACHE) if e.is_dir() and fnmatch.fnmatch(e.name, padrao)]
+    for _ in range(fundo):
+        pastas = [x for d in pastas for x in os.scandir(d.path) if x.is_dir()]
+    for d in pastas:
+        for x in os.scandir(d.path):
+            if x.name.startswith(prefixo) and x.name.endswith(sufixo) and x.is_file():
+                yield x
+
+
+def lidos(nome: str, entradas, ler) -> dict[str, list]:
+    """caminho -> o que ler(caminho) tirou do arquivo, lendo de novo só o arquivo novo ou mudado (tamanho e data).
+    Guarda em data/cache/_escudos_<nome>.pickle: antes, cada rodada relia 2,6 GB de páginas."""
+    f = CACHE / f"_escudos_{nome}.pickle"
+    try:
+        velho = pickle.loads(f.read_bytes()) if f.exists() else {}
+    except Exception:
+        velho = {}
+    novo, lidos_agora = {}, 0
+    for e in entradas:
+        st = e.stat()
+        v = velho.get(e.path)
+        if not v or v[0] != st.st_size or v[1] != st.st_mtime_ns:
+            v = (st.st_size, st.st_mtime_ns, ler(Path(e.path)))
+            lidos_agora += 1
+        novo[e.path] = v
+    if lidos_agora or len(novo) != len(velho):
+        f.write_bytes(pickle.dumps(novo, protocol=pickle.HIGHEST_PROTOCOL))
+    print(f"{nome}: {len(novo)} arquivos no cache, {lidos_agora} lidos agora")
+    return {k: v[2] for k, v in novo.items()}
+
+
+def imgs_ogol(f: Path) -> list[tuple[str, str]]:
+    texto = f.read_text(encoding="utf-8", errors="replace")
+    return [(n.strip(), img) for n, img in
+            re.findall(r'<img alt="([^"]+)" title="[^"]*" src="/img_icon/\d+x\d+/(logos/equipas/[^"]+)"', texto)]
+
+
+def logos_espn(f: Path) -> list[tuple[str, str]]:
+    try:
+        eventos = json.loads(f.read_text(encoding="utf-8")).get("events", [])
+    except (ValueError, AttributeError):
+        return []
+    return [(t.get("team", {}).get("displayName", ""), t["team"]["logo"]) for ev in eventos for comp in ev.get("competitions", [])
+            for t in comp.get("competitors", []) if t.get("team", {}).get("logo")]
+
+
 def descobrir_ogol() -> None:
     """Escudo do ogol para os clubes dos pacotes de coleta que não têm escudo (nem página na lista à mão)."""
     import csv
@@ -261,11 +314,9 @@ def descobrir_ogol() -> None:
                     if ns:
                         ogol.setdefault(nome_o, []).append((int(ns[0]), int(ns[-1]), r["clube"]))
     achados: dict[str, dict] = {}
-    for f in sorted((ROOT / "data" / "cache").glob("ogol*/calendario_*.html")):
-        ano = int(f.name.split("_")[1])
-        texto = f.read_text(encoding="utf-8", errors="replace")
-        for nome_o, img in re.findall(r'<img alt="([^"]+)" title="[^"]*" src="/img_icon/\d+x\d+/(logos/equipas/[^"]+)"', texto):
-            nome_o = nome_o.strip()
+    for f, pares in lidos("ogol", varrer("ogol*", 0, "calendario_", ".html"), imgs_ogol).items():
+        ano = int(Path(f).name.split("_")[1])
+        for nome_o, img in pares:
             donos = {c for a1, a2, c in ogol.get(nome_o, []) if a1 <= ano <= a2}
             if len(donos) == 1:
                 cont = achados.setdefault(donos.pop(), {})
@@ -294,20 +345,14 @@ def descobrir_espn() -> None:
                     if ns:
                         espn.setdefault(nome_e, []).append((int(ns[0]), int(ns[-1]), r["clube"]))
     achados: dict[str, dict] = {}
-    for f in sorted((ROOT / "data" / "cache").glob("espn-*/*/*.json")):
-        ano = int(f.stem[:4]) if f.stem[:4].isdigit() else 0
-        try:
-            eventos = json.loads(f.read_text(encoding="utf-8")).get("events", [])
-        except (ValueError, AttributeError):
-            continue
-        for ev in eventos:
-            for comp in ev.get("competitions", []):
-                for t in comp.get("competitors", []):
-                    time_ = t.get("team", {})
-                    donos = {c for a1, a2, c in espn.get(time_.get("displayName", ""), []) if a1 <= ano <= a2}
-                    if len(donos) == 1 and time_.get("logo"):
-                        cont = achados.setdefault(donos.pop(), {})
-                        cont[time_["logo"]] = cont.get(time_["logo"], 0) + 1
+    for f, pares in lidos("espn", varrer("espn-*", 1, "", ".json"), logos_espn).items():
+        stem = Path(f).stem
+        ano = int(stem[:4]) if stem[:4].isdigit() else 0
+        for nome_e, logo in pares:
+            donos = {c for a1, a2, c in espn.get(nome_e, []) if a1 <= ano <= a2}
+            if len(donos) == 1:
+                cont = achados.setdefault(donos.pop(), {})
+                cont[logo] = cont.get(logo, 0) + 1
     auto = json.loads(ESPN_AUTO.read_text(encoding="utf-8")) if ESPN_AUTO.exists() else {}
     ogol_auto = json.loads(OGOL_AUTO.read_text(encoding="utf-8")) if OGOL_AUTO.exists() else {}
     for c, imgs in sorted(achados.items()):
@@ -372,7 +417,7 @@ def main() -> None:
             pass
         destino.write_bytes(dados)
         print(f"ok: {clube} -> {destino.name} ({url.split('/')[2]})")
-        time.sleep(1)
+        time.sleep(0.3)   # ogol e ESPN aguentam; a Wikipédia (acima) segue com 5 s
 
 
 if __name__ == "__main__":
