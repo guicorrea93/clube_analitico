@@ -1,0 +1,16 @@
+{
+ "slug": "jam-1",
+ "nome": "Campeonato Jamaicano",
+ "nome_curto": "Jamaicano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "JAM",
+ "pais_nome": "Jamaica",
+ "regiao": null,
+ "confederacao": "CONCACAF",
+ "rotulo_painel": "Jamaicano",
+ "menu_painel": "Jamaica · 1ª divisão",
+ "do_painel": "do Campeonato Jamaicano",
+ "o_painel": "o Campeonato Jamaicano",
+ "observacao": "National League (hoje Jamaica Premier League) de 1973/74 a 2025/26, uma edição por temporada, como a lista da RSSSF (50 títulos; 1978/79 e 2019/20 abandonadas, sem campeão). Até 1996/97 só as finais (quando a página tem) ou só o campeão e o vice. O All-Island Championship (1933/34 e 1951/52) fica fora."
+}

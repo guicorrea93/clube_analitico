@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 922 (922 com placar); **gols:** 2525; **gols com autor:** 3 (0%); **cartões:** 0.
 - **Clubes:** 28; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 15 edições; **tabelas publicadas guardadas para conferência:** 104 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** sim; **último commit do pacote:** 164164dc.
 - **Observação da competição:** As três ligas profissionais nacionais do Canadá, como a lista da RSSSF: Canadian Professional Soccer League (1983), Canadian Soccer League (1987-1992) e Canadian Premier League (2019-2026). Ficam fora a National Soccer League e as que a seguiram (regionais, de Toronto) e os clubes canadenses da MLS (no usa-1).
 
 ## 2. Edições, fontes e regras

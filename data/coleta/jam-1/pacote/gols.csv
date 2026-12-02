@@ -1,0 +1,2458 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+1999-00-0046,Tivoli Gardens,Jermaine Johnson,59,,normal,RSSSF
+1999-00-0071,Wadadah,NB: home/away not sure,,,normal,RSSSF
+1999-00-0125,Waterhouse,Damion Williams,6,,normal,RSSSF
+1999-00-0125,Waterhouse,Irvino English,77,,normal,RSSSF
+1999-00-0125,Tivoli Gardens,Steve Green,73,,normal,RSSSF
+1999-00-0127,Tivoli Gardens,Orville Campbell,57,,normal,RSSSF
+1999-00-0127,Waterhouse,Patrick Reid,77,,normal,RSSSF
+1999-00-0128,Wadadah,Garfield Brown,25,,normal,RSSSF
+1999-00-0128,Harbour View,Milton Griffiths,14,,normal,RSSSF
+1999-00-0128,Harbour View,Oneil Smith,85,,normal,RSSSF
+2001-02-0148,Arnett Gardens,Claude Davus,74,,contra,RSSSF
+2001-02-0148,Portmore United,Omar Daley,66,,normal,RSSSF
+2002-03-0194,Arnett Gardens,Everton Bunsie,68,,normal,RSSSF
+2002-03-0194,Portmore United,Claude Davis,48,,normal,RSSSF
+2003-04-0001,Portmore United,Andrew Morrison,11,,normal,RSSSF
+2003-04-0001,Portmore United,Andrew Morrison,60,,normal,RSSSF
+2003-04-0001,Portmore United,Winston Griffiths,91,,normal,RSSSF
+2003-04-0002,Waterhouse,Irvino English,50,,normal,RSSSF
+2003-04-0002,Rivoli United,Marvin Henry,29,,normal,RSSSF
+2003-04-0004,Constant Spring,Sheldon Wedderburn,68,,normal,RSSSF
+2003-04-0005,Reno,Kendrie Quarrie,70,,normal,RSSSF
+2003-04-0005,Montego Bay United,Kemar Mills,54,,normal,RSSSF
+2003-04-0006,Tivoli Gardens,Lenworth Hyde Jnr,31,,normal,RSSSF
+2003-04-0006,Tivoli Gardens,Roland Dean,78,,normal,RSSSF
+2003-04-0007,Tivoli Gardens,Darren Virtue,21,,normal,RSSSF
+2003-04-0007,Portmore United,Roen Nelson,23,,normal,RSSSF
+2003-04-0007,Portmore United,Andrew Morrison,26,,normal,RSSSF
+2003-04-0009,Rivoli United,Patrick Beach,19,,normal,RSSSF
+2003-04-0009,Rivoli United,Marvin Henry,42,,normal,RSSSF
+2003-04-0009,Rivoli United,Garfield Reid,90,,normal,RSSSF
+2003-04-0009,Star Cosmos,Layton McDonald,79,,normal,RSSSF
+2003-04-0011,Invaders United,Gregg Taylor,29,,normal,RSSSF
+2003-04-0011,Harbour View,Fabian Taylor,22,,normal,RSSSF
+2003-04-0011,Harbour View,Fabian Taylor,90,,normal,RSSSF
+2003-04-0012,Waterhouse,Kevin Lamey,,,normal,RSSSF
+2003-04-0012,Reno,Patrick Graham,,,normal,RSSSF
+2003-04-0014,Harbour View,Fabian Taylor,44,,normal,RSSSF
+2003-04-0014,Harbour View,Fabian Taylor,63,,normal,RSSSF
+2003-04-0015,Invaders United,Livingstone Williams,59,,normal,RSSSF
+2003-04-0015,Invaders United,Samora Palmer,63,,contra,RSSSF
+2003-04-0015,Star Cosmos,Kirk Boswell,43,,normal,RSSSF
+2003-04-0015,Star Cosmos,Gary Banton,90,,normal,RSSSF
+2003-04-0017,Rivoli United,Patrick Beach,76,,normal,RSSSF
+2003-04-0017,Rivoli United,Rueben Whittaker,81,,penalti,RSSSF
+2003-04-0017,Arnett Gardens,Kwame Richardson,36,,normal,RSSSF
+2003-04-0017,Arnett Gardens,Garth Bootha,40,,normal,RSSSF
+2003-04-0018,Constant Spring,Fabian Watkins,48,,penalti,RSSSF
+2003-04-0019,Arnett Gardens,Kwame Richardson,69,,normal,RSSSF
+2003-04-0020,Village United,Fabian Dawkins,34,,normal,RSSSF
+2003-04-0021,Harbour View,Robert Scarlett,50,,normal,RSSSF
+2003-04-0021,Harbour View,Luton Shelton,60,,normal,RSSSF
+2003-04-0021,Harbour View,Daniel Shaw,80,,normal,RSSSF
+2003-04-0021,Harbour View,Dino Williams,85,,normal,RSSSF
+2003-04-0021,Montego Bay United,Jermaine Anderson,,,penalti,RSSSF
+2003-04-0022,Constant Spring,Jermaine Richards,,,normal,RSSSF
+2003-04-0023,Rivoli United,Derrick Planter,67,,normal,RSSSF
+2003-04-0023,Portmore United,Anthony Modeste,6,,normal,RSSSF
+2003-04-0024,Invaders United,Livingston Williams,18,,normal,RSSSF
+2003-04-0024,Waterhouse,Kevin Lamey,44,,normal,RSSSF
+2003-04-0024,Waterhouse,Irvino English,90,,normal,RSSSF
+2003-04-0025,Waterhouse,Desmond Breakenridge,27,,normal,RSSSF
+2003-04-0025,Waterhouse,Kevin Lamey,44,,normal,RSSSF
+2003-04-0026,Village United,Shane Crawford,21,,normal,RSSSF
+2003-04-0026,Village United,Teofore Bennett,45,,normal,RSSSF
+2003-04-0027,Tivoli Gardens,Fabian Davis,63,,normal,RSSSF
+2003-04-0028,Reno,Kirk Wright,,,normal,RSSSF
+2003-04-0029,Harbour View,Jomo Gordon,76,,normal,RSSSF
+2003-04-0030,Invaders United,Livingston Williams,20,,normal,RSSSF
+2003-04-0030,Invaders United,Sheldon Bryan,50,,normal,RSSSF
+2003-04-0030,Rivoli United,Sean Coleman,38,,normal,RSSSF
+2003-04-0030,Rivoli United,Patrick Beech,55,,normal,RSSSF
+2003-04-0032,Harbour View,Clifton Waugh,23,,penalti,RSSSF
+2003-04-0032,Arnett Gardens,Kwame Richardson,31,,normal,RSSSF
+2003-04-0033,Invaders United,Greg Taylor,76,,normal,RSSSF
+2003-04-0033,Village United,Ian McAnuff 77; red card: McDonald (I,,,normal,RSSSF
+2003-04-0034,Rivoli United,Patrick Beach,86,,penalti,RSSSF
+2003-04-0034,Tivoli Gardens,Fabian Davis,43,,normal,RSSSF
+2003-04-0034,Tivoli Gardens,Darren Virtue,84,,normal,RSSSF
+2003-04-0037,Waterhouse,Kevin Lamey,24,,normal,RSSSF
+2003-04-0037,Waterhouse,Kevin Lamey,87,,penalti,RSSSF
+2003-04-0037,Waterhouse,Irvino English,81,,normal,RSSSF
+2003-04-0038,Constant Spring,Markeino Gillings,30,,normal,RSSSF
+2003-04-0038,Rivoli United,Garfield Reid,28,,normal,RSSSF
+2003-04-0040,Montego Bay United,Kemar Mills,5,,normal,RSSSF
+2003-04-0040,Montego Bay United,Kemar Mills,45,,normal,RSSSF
+2003-04-0040,Montego Bay United,Kemar Mills,61,,normal,RSSSF
+2003-04-0040,Montego Bay United,Kemar Mills,68,,normal,RSSSF
+2003-04-0040,Montego Bay United,Denzil Watson,25,,normal,RSSSF
+2003-04-0040,Montego Bay United,Denzil Watson,35,,normal,RSSSF
+2003-04-0040,Montego Bay United,Denzil Watson,78,,normal,RSSSF
+2003-04-0040,Star Cosmos,Kirk Boswell,16,,normal,RSSSF
+2003-04-0040,Star Cosmos,Kirk Boswell,69,,normal,RSSSF
+2003-04-0041,Tivoli Gardens,Fabian Malcolm,14,,normal,RSSSF
+2003-04-0041,Tivoli Gardens,Fabian Malcolm,20,,normal,RSSSF
+2003-04-0041,Reno,Kendrie Quarrie,54,,normal,RSSSF
+2003-04-0043,Harbour View,Fabian Taylor,4,,normal,RSSSF
+2003-04-0043,Harbour View,Luton Shelton,38,,normal,RSSSF
+2003-04-0043,Tivoli Gardens,Christopher Nicholas,58,,normal,RSSSF
+2003-04-0044,Invaders United,Delroy Ellis,13,,normal,RSSSF
+2003-04-0044,Invaders United,Delroy Ellis,28,,normal,RSSSF
+2003-04-0044,Invaders United,Comry Hall,76,,normal,RSSSF
+2003-04-0044,Invaders United,Sheldon Bryan,83,,normal,RSSSF
+2003-04-0044,Constant Spring,Greg Gardner,22,,normal,RSSSF
+2003-04-0044,Constant Spring,Greg Gardner,80,,normal,RSSSF
+2003-04-0045,Portmore United,Winston Griffiths,23,,normal,RSSSF
+2003-04-0045,Waterhouse,Roberto Fletcher,81,,normal,RSSSF
+2003-04-0046,Reno,Norman Woolery,,,normal,RSSSF
+2003-04-0046,Reno,Barrion Authers,26,,normal,RSSSF
+2003-04-0046,Arnett Gardens,Garth Bootha,30,,penalti,RSSSF
+2003-04-0047,Rivoli United,Marvin Morgan,20,,normal,RSSSF
+2003-04-0048,Star Cosmos,Layton McDonald,84,,normal,RSSSF
+2003-04-0048,Village United,Warren Utah,5,,normal,RSSSF
+2003-04-0048,Village United,Ian McAnuff,26,,penalti,RSSSF
+2003-04-0049,Arnett Gardens,Ray Graham,40,,normal,RSSSF
+2003-04-0049,Portmore United,Oneil McDonald,86,,normal,RSSSF
+2003-04-0049,Portmore United,Oneil McDonald,92,,normal,RSSSF
+2003-04-0049,Portmore United,Tyrone Sawyers,76,,normal,RSSSF
+2003-04-0052,Tivoli Gardens,Roland Dean,32,,normal,RSSSF
+2003-04-0052,Tivoli Gardens,Christopher Nicholas,58,,penalti,RSSSF
+2003-04-0052,Star Cosmos,Hillelide Dean,6,,normal,RSSSF
+2003-04-0053,Waterhouse,Damion Powell,4,,normal,RSSSF
+2003-04-0053,Waterhouse,Weston Forrest,16,,normal,RSSSF
+2003-04-0053,Waterhouse,Uchechukwu Chinyere,42,,normal,RSSSF
+2003-04-0053,Waterhouse,Kevin Lamey,69,,normal,RSSSF
+2003-04-0053,Waterhouse,Kevin Lamey,74,,normal,RSSSF
+2003-04-0054,Reno,Gregory Teape,,,normal,RSSSF
+2003-04-0055,Arnett Gardens,Alex Stewart,35,,normal,RSSSF
+2003-04-0055,Arnett Gardens,Leon Strickland,52,,normal,RSSSF
+2003-04-0055,Arnett Gardens,Walter Boyd,55,,normal,RSSSF
+2003-04-0055,Constant Spring,Greg Gardner,87,,normal,RSSSF
+2003-04-0056,Portmore United,Roen Nelson,45,,normal,RSSSF
+2003-04-0056,Portmore United,Andrew Morrison,70,,normal,RSSSF
+2003-04-0056,Montego Bay United,Jermaine Anderson,77,,normal,RSSSF
+2003-04-0057,Rivoli United,Miguel Perrin,66,,penalti,RSSSF
+2003-04-0057,Rivoli United,Sean Coleman,78,,normal,RSSSF
+2003-04-0057,Rivoli United,Garfield Reid,88,,normal,RSSSF
+2003-04-0057,Reno,Patrick Graham,14,,normal,RSSSF
+2003-04-0057,Reno,Carl Brown,17,,normal,RSSSF
+2003-04-0057,Reno,Kendri Quarrie,23,,normal,RSSSF
+2003-04-0059,Tivoli Gardens,Christopher Jackson,42,,normal,RSSSF
+2003-04-0059,Tivoli Gardens,Christopher Nicholas,86,,normal,RSSSF
+2003-04-0059,Tivoli Gardens,Christopher Nicholas,90,,penalti,RSSSF
+2003-04-0062,Arnett Gardens,Walter Boyd,43,,normal,RSSSF
+2003-04-0062,Arnett Gardens,Walter Boyd,84,,normal,RSSSF
+2003-04-0063,Constant Spring,Markeino Gillings,52,,normal,RSSSF
+2003-04-0063,Montego Bay United,Rupert Lewin,54,,normal,RSSSF
+2003-04-0064,Harbour View,Jermaine Hue,40,,normal,RSSSF
+2003-04-0064,Harbour View,Jermaine Hue,73,,normal,RSSSF
+2003-04-0064,Harbour View,Robert Scarlett,19,,normal,RSSSF
+2003-04-0064,Harbour View,Fabian Taylor ?,,,normal,RSSSF
+2003-04-0064,Rivoli United,Patrick Beech,2,,normal,RSSSF
+2003-04-0064,Rivoli United,Patrick Beech,62,,normal,RSSSF
+2003-04-0065,Invaders United,Sheldon Bryan,25,,normal,RSSSF
+2003-04-0065,Invaders United,Antholow Dawkins,28,,contra,RSSSF
+2003-04-0066,Village United,Marlon Fletcher,89,,normal,RSSSF
+2003-04-0070,Rivoli United,Yanis Henry,,,normal,RSSSF
+2003-04-0070,Rivoli United,Errol Wilkie,42,,normal,RSSSF
+2003-04-0070,Rivoli United,Sean Coleman,86,,normal,RSSSF
+2003-04-0071,Portmore United,Roen Nelson,44,,normal,RSSSF
+2003-04-0071,Portmore United,Anthony Modeste,71,,normal,RSSSF
+2003-04-0071,Portmore United,Oniel McDonald,88,,normal,RSSSF
+2003-04-0071,Portmore United,Oniel McDonald,90,,normal,RSSSF
+2003-04-0072,Tivoli Gardens,Andrew Chisholm,35,,normal,RSSSF
+2003-04-0072,Tivoli Gardens,Christopher Nicholas,73,,penalti,RSSSF
+2003-04-0072,Village United,Teofore Bennett,12,,normal,RSSSF
+2003-04-0073,Harbour View,Fabian Taylor,75,,normal,RSSSF
+2003-04-0073,Invaders United,Livingston Williams,26,,normal,RSSSF
+2003-04-0075,Village United,Warren Ukah,23,,normal,RSSSF
+2003-04-0075,Village United,Warren Ukah,44,,normal,RSSSF
+2003-04-0075,Village United,Warren Ukah,84,,normal,RSSSF
+2003-04-0076,Waterhouse,Weston Forrest,26,,normal,RSSSF
+2003-04-0076,Waterhouse,Damion Powell,90,,normal,RSSSF
+2003-04-0078,Arnett Gardens,Kelly,11,,normal,RSSSF
+2003-04-0078,Arnett Gardens,Kwame Richardson,88,,normal,RSSSF
+2003-04-0078,Montego Bay United,Denzil Watson,59,,normal,RSSSF
+2003-04-0080,Constant Spring,Fabian Watkins,35,,normal,RSSSF
+2003-04-0080,Constant Spring,Markino Gillings,40,,normal,RSSSF
+2003-04-0080,Constant Spring,Markino Gillings,41,,normal,RSSSF
+2003-04-0080,Tivoli Gardens,Orane Simpson,23,,normal,RSSSF
+2003-04-0080,Tivoli Gardens,Christopher Jackson,92,,normal,RSSSF
+2003-04-0081,Harbour View,Donald Stewart,30,,normal,RSSSF
+2003-04-0081,Harbour View,Jomo Gordon,55,,normal,RSSSF
+2003-04-0082,Montego Bay United,Kemar Mills,31,,normal,RSSSF
+2003-04-0082,Village United,Kirk Hendricks,76,,penalti,RSSSF
+2003-04-0084,Portmore United,Roen Nelson,52,,normal,RSSSF
+2003-04-0085,Arnett Gardens,Leon Strickland,69,,normal,RSSSF
+2003-04-0085,Tivoli Gardens,Roland Dean 17 red card: Roland Dean (T,86,,normal,RSSSF
+2003-04-0087,Portmore United,Roen Nelson,38,,normal,RSSSF
+2003-04-0087,Portmore United,Wolry Wolfe,76,,normal,RSSSF
+2003-04-0087,Rivoli United,Patrick Beech,51,,normal,RSSSF
+2003-04-0089,Village United,Kirk Hendricks,51,,penalti,RSSSF
+2003-04-0089,Village United,Daniel Ricketts,54,,normal,RSSSF
+2003-04-0090,Waterhouse,Demar Phillips,27,,normal,RSSSF
+2003-04-0090,Waterhouse,Demar Phillips,76,,normal,RSSSF
+2003-04-0090,Invaders United,Ricardo Geddes,54,,normal,RSSSF
+2003-04-0091,Constant Spring,Nicholas McMorris,14,,normal,RSSSF
+2003-04-0091,Constant Spring,Markino Gillings,81,,normal,RSSSF
+2003-04-0091,Reno,Pattrick Graham,42,,normal,RSSSF
+2003-04-0093,Rivoli United,Patrick Beech,3,,normal,RSSSF
+2003-04-0095,Tivoli Gardens,Christopher Nicholas,58,,normal,RSSSF
+2003-04-0095,Tivoli Gardens,Christopher Nicholas,80,,normal,RSSSF
+2003-04-0095,Tivoli Gardens,Brenton Lopez,91,,normal,RSSSF
+2003-04-0096,Village United,Warren Ukah,12,,normal,RSSSF
+2003-04-0097,Arnett Gardens,Kwame Richardson,21,,normal,RSSSF
+2003-04-0097,Arnett Gardens,Denton Sheddon,43,,normal,RSSSF
+2003-04-0097,Harbour View,Fabian Taylor,15,,normal,RSSSF
+2003-04-0097,Harbour View,Fabian Taylor,48,,normal,RSSSF
+2003-04-0097,Harbour View,Fabian Taylor,52,,normal,RSSSF
+2003-04-0099,Reno,Donald Hewitt,,,normal,RSSSF
+2003-04-0099,Reno,Martin Williams,,,normal,RSSSF
+2003-04-0099,Reno,Omar Dallas,,,normal,RSSSF
+2003-04-0099,Star Cosmos,Andre Lawson,,,normal,RSSSF
+2003-04-0099,Star Cosmos,Mark Carey,,,normal,RSSSF
+2003-04-0100,Montego Bay United,Denton Vidal,45,,normal,RSSSF
+2003-04-0100,Waterhouse,Roberto Fletcher,6,,normal,RSSSF
+2003-04-0100,Waterhouse,Kevin Lamey,64,,normal,RSSSF
+2003-04-0102,Village United,Henrique Green,,,normal,RSSSF
+2003-04-0102,Invaders United,Garfield Jackson,,,normal,RSSSF
+2003-04-0103,Harbour View,Luton Shelton,37,,normal,RSSSF
+2003-04-0103,Harbour View,Craig Stewart,75,,normal,RSSSF
+2003-04-0103,Village United,Gregory Simpson,81,,normal,RSSSF
+2003-04-0103,Village United,Ian McAnuff,88,,normal,RSSSF
+2003-04-0103,Village United,Ian McAnuff,90,,normal,RSSSF
+2003-04-0104,Invaders United,Thomas Grant,81,,normal,RSSSF
+2003-04-0104,Portmore United,Roen Nelson,36,,normal,RSSSF
+2003-04-0104,Portmore United,Roen Nelson,71,,normal,RSSSF
+2003-04-0105,Tivoli Gardens,Roland Dean,13,,normal,RSSSF
+2003-04-0106,Rivoli United,Patrick Beech,57,,normal,RSSSF
+2003-04-0107,Star Cosmos,Andre Lawson,87,,normal,RSSSF
+2003-04-0107,Montego Bay United,Theodore Whitmore,11,,normal,RSSSF
+2003-04-0107,Montego Bay United,Jermaine Anderson,28,,normal,RSSSF
+2003-04-0109,Star Cosmos,Andre Lawson,,,normal,RSSSF
+2003-04-0109,Star Cosmos,Dewayne Gopaulsingh,,,normal,RSSSF
+2003-04-0109,Village United,Daniel Ricketts,,,normal,RSSSF
+2003-04-0109,Village United,Daniel Ricketts,,,normal,RSSSF
+2003-04-0109,Village United,Fabian Dawkins,,,normal,RSSSF
+2003-04-0109,Village United,Ian McAnuff,,,normal,RSSSF
+2003-04-0110,Arnett Gardens,Jonathan Williams,78,,normal,RSSSF
+2003-04-0111,Invaders United,Ricardo Scott,90,,normal,RSSSF
+2003-04-0112,Rivoli United,Garfield Reid,60,,normal,RSSSF
+2003-04-0113,Tivoli Gardens,Christopher Nicholas,51,,penalti,RSSSF
+2003-04-0113,Tivoli Gardens,Christopher Nicholas,62,,normal,RSSSF
+2003-04-0113,Harbour View,Fabian Taylor,6,,normal,RSSSF
+2003-04-0114,Portmore United,Oneil McDonald,76,,normal,RSSSF
+2003-04-0115,Montego Bay United,Jermaine Anderson,15,,normal,RSSSF
+2003-04-0115,Montego Bay United,Jermaine Anderson,52,,normal,RSSSF
+2003-04-0115,Montego Bay United,Wilfred Smith,64,,normal,RSSSF
+2003-04-0115,Invaders United,Sheldon Bryan,,,penalti,RSSSF
+2003-04-0117,Harbour View,Fabian Taylor,76,,normal,RSSSF
+2003-04-0117,Harbour View,Fabian Taylor,79,,normal,RSSSF
+2003-04-0119,Tivoli Gardens,Andrew Chisholm,22,,normal,RSSSF
+2003-04-0120,Village United,Teofore Bennett,73,,normal,RSSSF
+2003-04-0120,Rivoli United,Patrick Beech,90,,normal,RSSSF
+2003-04-0121,Arnett Gardens,Jarvin Skeet,49,,normal,RSSSF
+2003-04-0122,Harbour View,Jermaine Hue,44,,normal,RSSSF
+2003-04-0122,Harbour View,Fabian Taylor,54,,normal,RSSSF
+2003-04-0122,Harbour View,Fabian Taylor,69,,normal,RSSSF
+2003-04-0123,Tivoli Gardens,Fabian Davis,10,,penalti,RSSSF
+2003-04-0123,Tivoli Gardens,Andrew Chisholm,68,,normal,RSSSF
+2003-04-0124,Reno,Nyron Davis,32,,normal,RSSSF
+2003-04-0124,Rivoli United,Patrick Beech,45,,normal,RSSSF
+2003-04-0124,Rivoli United,Devon Hodges,50,,normal,RSSSF
+2003-04-0125,Montego Bay United,Denton Vidal,89,,normal,RSSSF
+2003-04-0125,Portmore United,Andrew Morrison,25,,normal,RSSSF
+2003-04-0126,Waterhouse,Uche Chinyere,27,,normal,RSSSF
+2003-04-0126,Village United,Warren Ukah,22,,normal,RSSSF
+2003-04-0127,Rivoli United,Devon Hodges,2,,normal,RSSSF
+2003-04-0127,Harbour View,Jermaine Hue,32,,normal,RSSSF
+2003-04-0127,Harbour View,Donald Stewart,36,,normal,RSSSF
+2003-04-0127,Harbour View,Fabian Taylor,65,,normal,RSSSF
+2003-04-0128,Constant Spring,Nicolas McMorris,17,,normal,RSSSF
+2003-04-0128,Constant Spring,Sheldon Wedderburn,48,,normal,RSSSF
+2003-04-0129,Arnett Gardens,Jarvin Streete,,,normal,RSSSF
+2003-04-0129,Arnett Gardens,Kwame Richardson,,,normal,RSSSF
+2003-04-0129,Arnett Gardens,Leon Strickland,,,normal,RSSSF
+2003-04-0129,Arnett Gardens,Walter Boyd,,,normal,RSSSF
+2003-04-0130,Tivoli Gardens,Lenworth Hyde Jnr,56,,normal,RSSSF
+2003-04-0130,Tivoli Gardens,Christopher Nicholas,62,,normal,RSSSF
+2003-04-0131,Village United,Ian McAnuff,45,,normal,RSSSF
+2003-04-0131,Portmore United,Anthony Modest,11,,normal,RSSSF
+2003-04-0131,Portmore United,Roen Nelson,39,,penalti,RSSSF
+2003-04-0132,Reno,Aaron Lawrence,5,,penalti,RSSSF
+2003-04-0132,Reno,Peter Campbell,16,,normal,RSSSF
+2003-04-0132,Reno,Nyron Davis,48,,normal,RSSSF
+2003-04-0132,Invaders United,Winston Anglin,51,,normal,RSSSF
+2003-04-0132,Invaders United,Ricardo Scott,89,,normal,RSSSF
+2003-04-0136,Portmore United,Roen Nelson,31,,normal,RSSSF
+2003-04-0136,Portmore United,Wolry Wolf,52,,normal,RSSSF
+2003-04-0136,Portmore United,Anthony Modeste,70,,normal,RSSSF
+2003-04-0136,Portmore United,Dave Clarke,90,,normal,RSSSF
+2003-04-0138,Reno,Delyano Brown,,,normal,RSSSF
+2003-04-0138,Harbour View,Fabian Taylor,,,normal,RSSSF
+2003-04-0139,Invaders United,Sheldon Bryan,,,normal,RSSSF
+2003-04-0139,Invaders United,Thomas Grant,,,normal,RSSSF
+2003-04-0139,Tivoli Gardens,Chris Jackson,,,normal,RSSSF
+2003-04-0139,Tivoli Gardens,Shane Johnson,,,normal,RSSSF
+2003-04-0139,Tivoli Gardens,Steve Green,,,normal,RSSSF
+2003-04-0141,Waterhouse,Roger Rodney,83,,normal,RSSSF
+2003-04-0141,Waterhouse,Shane Edwards,90,,normal,RSSSF
+2003-04-0141,Reno,Kirk Wright,64,,normal,RSSSF
+2003-04-0142,Star Cosmos,Keion Clunis,48,,normal,RSSSF
+2003-04-0142,Rivoli United,Devon Hodges,90,,normal,RSSSF
+2003-04-0144,Tivoli Gardens,Christopher Nicholas,33,,normal,RSSSF
+2003-04-0146,Arnett Gardens,Walter Boyd,9,,normal,RSSSF
+2003-04-0146,Arnett Gardens,Walter Boyd,92,,normal,RSSSF
+2003-04-0146,Arnett Gardens,Kwame Richardson,46,,normal,RSSSF
+2003-04-0147,Arnett Gardens,Jonathan Williams,,,normal,RSSSF
+2003-04-0147,Arnett Gardens,Kwame Ricahrdson,,,normal,RSSSF
+2003-04-0148,Harbour View,Greg Gardner,25,,normal,RSSSF
+2003-04-0148,Harbour View,Nicholas McCreath,42,,normal,RSSSF
+2003-04-0148,Harbour View,Nicholas McCreath,55,,normal,RSSSF
+2003-04-0148,Harbour View,Daniel Shaw,86,,normal,RSSSF
+2003-04-0149,Invaders United,Thomas Grant,,,normal,RSSSF
+2003-04-0151,Rivoli United,Marvin Henry,,,normal,RSSSF
+2003-04-0151,Rivoli United,Patrick Beech,,,normal,RSSSF
+2003-04-0152,Tivoli Gardens,Steve Green,59,,normal,RSSSF
+2003-04-0153,Waterhouse,Kevin Lamey,21,,normal,RSSSF
+2003-04-0154,Rivoli United,Derrick Planter,9,,normal,RSSSF
+2003-04-0154,Rivoli United,Patrick Beach,73,,normal,RSSSF
+2003-04-0154,Harbour View,Christopher Harvey,30,,normal,RSSSF
+2003-04-0155,Reno,Martin Williams,4,,normal,RSSSF
+2003-04-0156,Tivoli Gardens,Christopher Jackson,58,,normal,RSSSF
+2003-04-0156,Tivoli Gardens,Roland Dean,63,,normal,RSSSF
+2003-04-0157,Montego Bay United,Rupert Lewin,36,,normal,RSSSF
+2003-04-0158,Portmore United,Roen Nelson,19,,normal,RSSSF
+2003-04-0158,Portmore United,Roen Nelson,34,,normal,RSSSF
+2003-04-0158,Portmore United,Roen Nelson,36,,normal,RSSSF
+2003-04-0167,Harbour View,Jermaine Hue,,,normal,RSSSF
+2003-04-0170,Waterhouse,Keiron Clunis,72,,contra,RSSSF
+2003-04-0170,Star Cosmos,Horace James,37,,normal,RSSSF
+2003-04-0174,Tivoli Gardens,Christopher Nicholas,89,,penalti,RSSSF
+2003-04-0174,Tivoli Gardens,Darren Virtue,92,,normal,RSSSF
+2003-04-0174,Portmore United,Roen Nelson,39,,normal,RSSSF
+2003-04-0176,Reno,Delvano Brown,75,,normal,RSSSF
+2003-04-0176,Waterhouse,Kirk Ramsay,82,,normal,RSSSF
+2003-04-0177,Waterhouse,Damion Powell,11,,penalti,RSSSF
+2003-04-0177,Waterhouse,Kevin Lamey,54,,normal,RSSSF
+2003-04-0177,Waterhouse,Weston Forrest,86,,normal,RSSSF
+2003-04-0177,Rivoli United,Reuben Whittaker,44,,penalti,RSSSF
+2003-04-0178,Village United,Daniel Ricketts,46,,normal,RSSSF
+2003-04-0179,Portmore United,Anthony Modeste,37,,normal,RSSSF
+2003-04-0179,Portmore United,Oneil McDonald,41,,normal,RSSSF
+2003-04-0179,Portmore United,Oneil McDonald,77,,normal,RSSSF
+2003-04-0181,Arnett Gardens,Leon Strickland,7,,normal,RSSSF
+2003-04-0181,Arnett Gardens,Leon Strickland,79,,normal,RSSSF
+2003-04-0181,Arnett Gardens,Kwame Richardson,55,,normal,RSSSF
+2003-04-0181,Arnett Gardens,Gerald Neil,61,,normal,RSSSF
+2003-04-0181,Arnett Gardens,Kevin Wilson,90,,normal,RSSSF
+2003-04-0181,Reno,Nyron Davis,71,,normal,RSSSF
+2003-04-0182,Invaders United,Thomas Grant,,,normal,RSSSF
+2003-04-0182,Invaders United,Thomas Grant,,,normal,RSSSF
+2003-04-0183,Waterhouse,Shane Edwards,20,,normal,RSSSF
+2003-04-0183,Arnett Gardens,Kevin Wilson,18,,penalti,RSSSF
+2003-04-0183,Arnett Gardens,Kevin Wilson,53,,normal,RSSSF
+2003-04-0184,Village United,Kirk Hendricks,45,,penalti,RSSSF
+2003-04-0184,Village United,Teofore Bennett,66,,normal,RSSSF
+2003-04-0184,Village United,Daniel Ricketts,86,,normal,RSSSF
+2003-04-0184,Village United,Chris Dawes,88,,normal,RSSSF
+2003-04-0185,Harbour View,Christopher Harvey,45,,normal,RSSSF
+2003-04-0185,Harbour View,Christopher Harvey,80,,normal,RSSSF
+2003-04-0185,Rivoli United,Derrick Planter,73,,normal,RSSSF
+2003-04-0186,Star Cosmos,Horace James,63,,normal,RSSSF
+2003-04-0186,Reno,Nyron Davis,30,,normal,RSSSF
+2003-04-0186,Reno,Nyron Davis,84,,normal,RSSSF
+2003-04-0186,Reno,Ian Palmer,44,,normal,RSSSF
+2003-04-0187,Tivoli Gardens,Marlon Bennett,,,contra,RSSSF
+2003-04-0188,Portmore United,Oneil McDonald,16,,normal,RSSSF
+2003-04-0188,Portmore United,Reon Nelson,60,,normal,RSSSF
+2003-04-0188,Portmore United,Reon Nelson,75,,normal,RSSSF
+2003-04-0195,Tivoli Gardens,Fabian Davis,43,,normal,RSSSF
+2003-04-0197,Harbour View,Christopher Harvey,61,,normal,RSSSF
+2003-04-0197,Harbour View,Luton Shelton,84,,normal,RSSSF
+2003-04-0197,Portmore United,O’Neil McDonald,73,,normal,RSSSF
+2003-04-0198,Tivoli Gardens,Marvin Morgan,14,,normal,RSSSF
+2003-04-0198,Tivoli Gardens,Lenworth Hyde,38,,normal,RSSSF
+2003-04-0198,Tivoli Gardens,Lenworth Hyde,55,,normal,RSSSF
+2003-04-0198,Tivoli Gardens,Lenworth Hyde,66,,normal,RSSSF
+2003-04-0198,Tivoli Gardens,Fabian Davis,58,,normal,RSSSF
+2003-04-0198,Tivoli Gardens,Andrew Chisholm,85,,normal,RSSSF
+2003-04-0198,Village United,Dwayne Cole,72,,normal,RSSSF
+2003-04-0198,Village United,Fabian Dawkins,74,,normal,RSSSF
+2003-04-0199,Harbour View,O’Neil Smith,57,,normal,RSSSF
+2003-04-0199,Tivoli Gardens,Christopher Jackson,36,,normal,RSSSF
+2003-04-0199,Tivoli Gardens,Christopher Jackson,80,,normal,RSSSF
+2003-04-0199,Tivoli Gardens,Roland Dean,53,,normal,RSSSF
+2003-04-0199,Tivoli Gardens,Lenworth Hyde,85,,normal,RSSSF
+2003-04-0200,Tivoli Gardens,Fabian Davis,23,,normal,RSSSF
+2003-04-0200,Harbour View,Luton Shelton,10,,normal,RSSSF
+2003-04-0200,Harbour View,Craig Stewart 90+,,,normal,RSSSF
+2004-05-0001,Tivoli Gardens,Lenworth Hyde Jr,20,,penalti,RSSSF
+2004-05-0001,Tivoli Gardens,Markino Gillings,36,,normal,RSSSF
+2004-05-0001,Tivoli Gardens,Markino Gillings,79,,normal,RSSSF
+2004-05-0001,Tivoli Gardens,Fabian Malcolm,81,,normal,RSSSF
+2004-05-0002,Rivoli United,Dwayne Gowe,45,,normal,RSSSF
+2004-05-0002,Rivoli United,Andre McLean,87,,normal,RSSSF
+2004-05-0002,Arlington United,Reuben Whittaker,20,,normal,RSSSF
+2004-05-0002,Arlington United,Marvin Henry,77,,normal,RSSSF
+2004-05-0003,Waterhouse,Demar Phillips,68,,normal,RSSSF
+2004-05-0005,Invaders United,Delroy Ellis,16,,normal,RSSSF
+2004-05-0005,Harbour View,Lovell Palmer,26,,normal,RSSSF
+2004-05-0005,Harbour View,Sean Fraser,51,,normal,RSSSF
+2004-05-0005,Harbour View,Luton Shelton,86,,normal,RSSSF
+2004-05-0006,Reno,Ian Palmer,40,,normal,RSSSF
+2004-05-0008,Portmore United,Damion Williams,10,,normal,RSSSF
+2004-05-0008,Portmore United,Oneil McDonald,95,,normal,RSSSF
+2004-05-0008,Village United,Devron Clarke,20,,normal,RSSSF
+2004-05-0009,Arnett Gardens,Johnathan Williams,83,,normal,RSSSF
+2004-05-0011,Harbour View,Luton Shelton,14,,normal,RSSSF
+2004-05-0011,Harbour View,Luton Shelton,30,,normal,RSSSF
+2004-05-0011,Harbour View,Thomas Grant,21,,normal,RSSSF
+2004-05-0011,Harbour View,Jomo Gordon,72,,normal,RSSSF
+2004-05-0011,Arlington United,Greg Gardner,9,,normal,RSSSF
+2004-05-0012,Wadadah,Jermaine Anderson,42,,normal,RSSSF
+2004-05-0012,Reno,Martin Williams,11,,normal,RSSSF
+2004-05-0013,Wadadah,Rohan Reid,44,,normal,RSSSF
+2004-05-0013,Invaders United,Delroy Ellis,66,,normal,RSSSF
+2004-05-0013,Invaders United,Ricardo Geddes,67,,normal,RSSSF
+2004-05-0014,Village United,Teofore Bennett 90+,,,normal,RSSSF
+2004-05-0014,Arnett Gardens,Cornel Chin-Sue,67,,penalti,RSSSF
+2004-05-0014,Arnett Gardens,Daniel Shaw,85,,normal,RSSSF
+2004-05-0015,Portmore United,Denzil Watson,77,,normal,RSSSF
+2004-05-0015,Portmore United,Denzil Watson,83,,normal,RSSSF
+2004-05-0016,Harbour View,Craig Stewart,4,,normal,RSSSF
+2004-05-0016,Harbour View,Craig Stewart,69,,normal,RSSSF
+2004-05-0016,Harbour View,Craig White,43,,contra,RSSSF
+2004-05-0016,Waterhouse,Shane Edwards,29,,normal,RSSSF
+2004-05-0016,Waterhouse,Kevin Lamey,45,,normal,RSSSF
+2004-05-0017,Reno,Kirk Wright,30,,normal,RSSSF
+2004-05-0017,Constant Spring,Carl Brown,45,,normal,RSSSF
+2004-05-0017,Constant Spring,Carl Brown,69,,normal,RSSSF
+2004-05-0017,Constant Spring,Garfield Gillespie 90+,,,normal,RSSSF
+2004-05-0018,Tivoli Gardens,Lenny Hyde Jr,1,,normal,RSSSF
+2004-05-0018,Tivoli Gardens,Lenny Hyde Jr,41,,normal,RSSSF
+2004-05-0018,Tivoli Gardens,m Kemar Mills,43,,normal,RSSSF
+2004-05-0018,Tivoli Gardens,Christopher Nicholas,63,,normal,RSSSF
+2004-05-0018,Tivoli Gardens,Steve Green,65,,normal,RSSSF
+2004-05-0020,Arlington United,Andre McLean,67,,normal,RSSSF
+2004-05-0020,Wadadah,Gavin Coward,68,,normal,RSSSF
+2004-05-0021,Waterhouse,Kevin Lamey,13,,normal,RSSSF
+2004-05-0021,Waterhouse,Weston Forrest,93,,normal,RSSSF
+2004-05-0021,Tivoli Gardens,Fabian Davis,8,,normal,RSSSF
+2004-05-0021,Tivoli Gardens,Christopher Nicholas,82,,normal,RSSSF
+2004-05-0022,Arnett Gardens,Andrew Chisholm,29,,normal,RSSSF
+2004-05-0022,Arnett Gardens,Daniel Shaw,37,,normal,RSSSF
+2004-05-0022,Arnett Gardens,Kwame Richardson,57,,normal,RSSSF
+2004-05-0023,Constant Spring,Nashon Allen,56,,normal,RSSSF
+2004-05-0023,Constant Spring,Ian Belford,58,,normal,RSSSF
+2004-05-0023,Constant Spring,Carl Brown,83,,normal,RSSSF
+2004-05-0023,Village United,Fabian Dawkins,22,,normal,RSSSF
+2004-05-0023,Village United,Teofore Bennett,29,,normal,RSSSF
+2004-05-0023,Village United,Teofore Bennett,60,,normal,RSSSF
+2004-05-0024,Portmore United,Denzil Watson,54,,normal,RSSSF
+2004-05-0024,Portmore United,Dave Clarke,88,,normal,RSSSF
+2004-05-0024,Harbour View,Jermaine Hue,43,,normal,RSSSF
+2004-05-0026,Wadadah,Rohand Reid,36,,normal,RSSSF
+2004-05-0026,Waterhouse,Kevin Lamey,11,,normal,RSSSF
+2004-05-0026,Waterhouse,Demar Phillips,77,,normal,RSSSF
+2004-05-0027,Arlington United,Andre McLean,75,,normal,RSSSF
+2004-05-0029,Harbour View,Sean Fraser,64,,normal,RSSSF
+2004-05-0029,Harbour View,Nicholas McCreath,89,,normal,RSSSF
+2004-05-0030,Reno,Martin Williams,27,,normal,RSSSF
+2004-05-0030,Reno,Kirk Wright,93,,normal,RSSSF
+2004-05-0030,Village United,Preston Bernard,15,,normal,RSSSF
+2004-05-0030,Village United,Preston Bernard,39,,normal,RSSSF
+2004-05-0031,Reno,Martin Williams,19,,normal,RSSSF
+2004-05-0032,Waterhouse,Kevin Lamey,46,,normal,RSSSF
+2004-05-0032,Waterhouse,Roberto Fletcher,56,,normal,RSSSF
+2004-05-0032,Waterhouse,Richard West,65,,normal,RSSSF
+2004-05-0033,Portmore United,Anthony Bennett,4,,normal,RSSSF
+2004-05-0033,Portmore United,Anthony Bennett,60,,normal,RSSSF
+2004-05-0033,Portmore United,Jason Morrison,7,,normal,RSSSF
+2004-05-0033,Portmore United,Jason Morrison,55,,normal,RSSSF
+2004-05-0033,Portmore United,Kevin Deerr,43,,normal,RSSSF
+2004-05-0033,Portmore United,Denzil Watson,65,,normal,RSSSF
+2004-05-0033,Portmore United,Oneil McDonald,77,,normal,RSSSF
+2004-05-0033,Wadadah,Jermaine Anderson,17,,normal,RSSSF
+2004-05-0034,Arnett Gardens,Andrew Chisholm,71,,normal,RSSSF
+2004-05-0034,Tivoli Gardens,Steve Green,76,,normal,RSSSF
+2004-05-0035,Constant Spring,Jermaine Richards,64,,normal,RSSSF
+2004-05-0035,Harbour View,Thomas Grant,18,,normal,RSSSF
+2004-05-0035,Harbour View,Sean Fraser,58,,normal,RSSSF
+2004-05-0036,Village United,Preston Bernard,,,normal,RSSSF
+2004-05-0036,Village United,Teofore Bennett,,,normal,RSSSF
+2004-05-0037,Tivoli Gardens,Fabian Davis,4,,normal,RSSSF
+2004-05-0037,Tivoli Gardens,Markino Gillings,44,,normal,RSSSF
+2004-05-0037,Tivoli Gardens,Roland Dean,90,,normal,RSSSF
+2004-05-0038,Arnett Gardens,Kwame Richardson,9,,normal,RSSSF
+2004-05-0038,Arnett Gardens,Kwame Richardson,37,,normal,RSSSF
+2004-05-0038,Arnett Gardens,Kwame Richardson,81,,normal,RSSSF
+2004-05-0038,Arnett Gardens,Daniel Shaw,17,,normal,RSSSF
+2004-05-0038,Arnett Gardens,Daniel Shaw,63,,normal,RSSSF
+2004-05-0038,Arnett Gardens,Kevin Wilson,34,,normal,RSSSF
+2004-05-0038,Arnett Gardens,Jonathan Williams,43,,normal,RSSSF
+2004-05-0039,Invaders United,Delroy Ellis,51,,normal,RSSSF
+2004-05-0039,Invaders United,Sheldon Bryan,85,,penalti,RSSSF
+2004-05-0039,Portmore United,Kevin Deerr,33,,normal,RSSSF
+2004-05-0039,Portmore United,Denzil Watson,71,,normal,RSSSF
+2004-05-0040,Waterhouse,Irvino English,49,,normal,RSSSF
+2004-05-0040,Waterhouse,Kevin Lamey 90+,,,normal,RSSSF
+2004-05-0042,Rivoli United,Devon Hodges,29,,normal,RSSSF
+2004-05-0042,Rivoli United,Derrick Planter,,,normal,RSSSF
+2004-05-0043,Waterhouse,Weston Forrest,64,,normal,RSSSF
+2004-05-0043,Waterhouse,Richard West,79,,normal,RSSSF
+2004-05-0043,Reno,Enroy Mitchell,88,,normal,RSSSF
+2004-05-0044,Portmore United,Denzil Watson,9,,normal,RSSSF
+2004-05-0044,Portmore United,Anthony Bennett,54,,normal,RSSSF
+2004-05-0044,Portmore United,Anthony Bennett,64,,normal,RSSSF
+2004-05-0044,Portmore United,Kevin Deerr,70,,normal,RSSSF
+2004-05-0045,Arnett Gardens,Kevin Wilson,34,,normal,RSSSF
+2004-05-0045,Arnett Gardens,Kevin Wilson,38,,normal,RSSSF
+2004-05-0045,Arnett Gardens,Kevin Wilson,67,,normal,RSSSF
+2004-05-0045,Arnett Gardens,Daniel Shaw,78,,normal,RSSSF
+2004-05-0045,Arnett Gardens,Kwame Richardson,84,,normal,RSSSF
+2004-05-0045,Invaders United,Gary McIntosh,78,,normal,RSSSF
+2004-05-0045,Invaders United,Sheldon Bryan,86,,normal,RSSSF
+2004-05-0046,Constant Spring,Carl Brown,45,,normal,RSSSF
+2004-05-0046,Wadadah,Jermaine Anderson,10,,normal,RSSSF
+2004-05-0046,Wadadah,Jermaine Anderson,14,,normal,RSSSF
+2004-05-0047,Tivoli Gardens,Roland Dean,31,,normal,RSSSF
+2004-05-0048,Harbour View,Nicholas McCreath,34,,normal,RSSSF
+2004-05-0049,Waterhouse,Kevin Lamey,29,,normal,RSSSF
+2004-05-0050,Constant Spring,Carl Brown,40,,normal,RSSSF
+2004-05-0050,Constant Spring,Carlos Williams,79,,normal,RSSSF
+2004-05-0050,Arlington United,Loxley Thomas,65,,normal,RSSSF
+2004-05-0050,Arlington United,Zico Herrera,89,,normal,RSSSF
+2004-05-0051,Village United,Fabian Dawkins,45,,normal,RSSSF
+2004-05-0052,Rivoli United,Omar Paker,56,,normal,RSSSF
+2004-05-0052,Wadadah,Derrick Allen,45,,normal,RSSSF
+2004-05-0053,Harbour View,Nicholas McCreath,53,,normal,RSSSF
+2004-05-0053,Harbour View,Clifton Waugh,62,,normal,RSSSF
+2004-05-0053,Tivoli Gardens,Steve Green,13,,normal,RSSSF
+2004-05-0053,Tivoli Gardens,Lenworth Hyde,69,,normal,RSSSF
+2004-05-0055,Tivoli Gardens,Chris Nicholas,26,,normal,RSSSF
+2004-05-0055,Tivoli Gardens,Markino Gillings,31,,normal,RSSSF
+2004-05-0055,Rivoli United,Sean Coleman,44,,normal,RSSSF
+2004-05-0056,Village United,Warren Ukah,66,,normal,RSSSF
+2004-05-0056,Village United,Lacon Brissett,89,,normal,RSSSF
+2004-05-0057,Invaders United,Sheldon Bryan,41,,normal,RSSSF
+2004-05-0057,Constant Spring,Jermaine Richards,51,,normal,RSSSF
+2004-05-0059,Waterhouse,Damion Powell,58,,normal,RSSSF
+2004-05-0059,Portmore United,Roen Nelson,21,,normal,RSSSF
+2004-05-0060,Harbour View,Sean Fraser,85,,normal,RSSSF
+2004-05-0062,Rivoli United,Omar Parker,31,,normal,RSSSF
+2004-05-0062,Rivoli United,Sean Cole,58,,normal,RSSSF
+2004-05-0062,Rivoli United,Marvin Henry,90,,normal,RSSSF
+2004-05-0062,Rivoli United,Marvin Henry,91,,normal,RSSSF
+2004-05-0063,Village United,Gregory Simpson,32,,normal,RSSSF
+2004-05-0063,Village United,Damian Adamson,43,,normal,RSSSF
+2004-05-0063,Village United,Damian Adamson,67,,normal,RSSSF
+2004-05-0063,Village United,Shane Crawford,80,,normal,RSSSF
+2004-05-0063,Village United,Shane Crawford,90,,normal,RSSSF
+2004-05-0064,Waterhouse,Shane Edwards,21,,normal,RSSSF
+2004-05-0064,Waterhouse,Shane Edwards,60,,normal,RSSSF
+2004-05-0064,Waterhouse,Damion Powell,52,,normal,RSSSF
+2004-05-0064,Waterhouse,Roger Rodney,67,,normal,RSSSF
+2004-05-0064,Constant Spring,Jermaine Richards,48,,normal,RSSSF
+2004-05-0065,Arnett Gardens,Patrick Beach,41,,normal,RSSSF
+2004-05-0065,Arnett Gardens,Kevin Wilson,53,,normal,RSSSF
+2004-05-0066,Wadadah,Jermaine Anderson,7,,normal,RSSSF
+2004-05-0066,Wadadah,Jermaine Anderson,23,,normal,RSSSF
+2004-05-0066,Wadadah,Jermaine Anderson,58,,normal,RSSSF
+2004-05-0066,Wadadah,Jermaine Anderson,61,,normal,RSSSF
+2004-05-0066,Harbour View,Akeem Priestly,20,,normal,RSSSF
+2004-05-0066,Harbour View,Luton Shelton,52,,normal,RSSSF
+2004-05-0066,Harbour View,Sean Fraser,83,,normal,RSSSF
+2004-05-0066,Harbour View,Marcelino Blackburn,85,,normal,RSSSF
+2004-05-0067,Harbour View,Jomo Gordon,85,,normal,RSSSF
+2004-05-0068,Portmore United,Fabian Malcolm,17,,normal,RSSSF
+2004-05-0068,Waterhouse,Demar Phillips,31,,normal,RSSSF
+2004-05-0069,Reno,Martin Williams,49,,normal,RSSSF
+2004-05-0069,Portmore United,Wolry Wolfe,16,,normal,RSSSF
+2004-05-0070,Arnett Gardens,Onandi Lowe,90,,normal,RSSSF
+2004-05-0071,Wadadah,Oliver Trail,16,,normal,RSSSF
+2004-05-0071,Wadadah,Oliver Trail,52,,normal,RSSSF
+2004-05-0071,Wadadah,Jermaine Anderson,40,,normal,RSSSF
+2004-05-0072,Waterhouse,Shane Edwards,3,,normal,RSSSF
+2004-05-0073,Tivoli Gardens,Christopher Nicholas,63,,normal,RSSSF
+2004-05-0073,Tivoli Gardens,Kasai Hinds,75,,normal,RSSSF
+2004-05-0074,Harbour View,Jermaine Hue,45,,normal,RSSSF
+2004-05-0075,Arnett Gardens,Onandi Lowe,69,,normal,RSSSF
+2004-05-0076,Rivoli United,David Lewis,50,,normal,RSSSF
+2004-05-0076,Rivoli United,David Lewis,53,,normal,RSSSF
+2004-05-0077,Tivoli Gardens,Kemar Mills,90,,normal,RSSSF
+2004-05-0077,Portmore United,Rafei Wolfe,27,,normal,RSSSF
+2004-05-0077,Portmore United,Rafei Wolfe,30,,normal,RSSSF
+2004-05-0078,Village United,Oneil Smith,67,,normal,RSSSF
+2004-05-0078,Harbour View,Sean Fraser,39,,normal,RSSSF
+2004-05-0078,Harbour View,Christopher Harvey 88 date?; inferred,,,normal,RSSSF
+2004-05-0081,Portmore United,Jason Morrison,84,,normal,RSSSF
+2004-05-0081,Portmore United,Rafie Wolfe 90+,,,normal,RSSSF
+2004-05-0081,Constant Spring,Walter Boyd,9,,normal,RSSSF
+2004-05-0082,Waterhouse,Kevin Lamey,23,,normal,RSSSF
+2004-05-0082,Waterhouse,Kevin Lamey,63,,normal,RSSSF
+2004-05-0082,Waterhouse,Kevin Lamey,66,,normal,RSSSF
+2004-05-0082,Waterhouse,Kevin Lamey,80,,normal,RSSSF
+2004-05-0083,Village United,Omar Allen,22,,normal,RSSSF
+2004-05-0083,Village United,Charles Hines 90+,,,normal,RSSSF
+2004-05-0083,Invaders United,Paul Hardy,65,,normal,RSSSF
+2004-05-0083,Invaders United,Sheldon Bryan,78,,normal,RSSSF
+2004-05-0084,Harbour View,Luton Shelton,62,,normal,RSSSF
+2004-05-0085,Tivoli Gardens,Ian McAnuff,21,,normal,RSSSF
+2004-05-0085,Tivoli Gardens,Markino Gillings,30,,normal,RSSSF
+2004-05-0085,Tivoli Gardens,Orane Simpson,32,,normal,RSSSF
+2004-05-0085,Tivoli Gardens,Marco McDonald,50,,normal,RSSSF
+2004-05-0085,Rivoli United,Sean Coleman,39,,normal,RSSSF
+2004-05-0086,Wadadah,Kevon Grant,89,,normal,RSSSF
+2004-05-0086,Reno,Jermaine Anderson,68,,normal,RSSSF
+2004-05-0087,Tivoli Gardens,Christopher Nicholas,55,,normal,RSSSF
+2004-05-0087,Tivoli Gardens,Christopher Nicholas,64,,normal,RSSSF
+2004-05-0087,Tivoli Gardens,Christopher Nicholas,86,,normal,RSSSF
+2004-05-0087,Tivoli Gardens,Orane Simpson,72,,normal,RSSSF
+2004-05-0087,Tivoli Gardens,Davian Laing,85,,normal,RSSSF
+2004-05-0088,Waterhouse,Irvino English,17,,normal,RSSSF
+2004-05-0088,Village United,Leon Irving,45,,normal,RSSSF
+2004-05-0090,Arlington United,Derrington Duffus,8,,normal,RSSSF
+2004-05-0090,Harbour View,Robert Scarlett,47,,normal,RSSSF
+2004-05-0090,Harbour View,Marcelino Blackburn,87,,normal,RSSSF
+2004-05-0091,Invaders United,Paul Hardy,12,,normal,RSSSF
+2004-05-0091,Invaders United,Ricardo Geddes,41,,normal,RSSSF
+2004-05-0091,Wadadah,Oliver Sewell,40,,normal,RSSSF
+2004-05-0091,Wadadah,Oliver Sewell,60,,normal,RSSSF
+2004-05-0091,Wadadah,Daniel Ricketts,51,,normal,RSSSF
+2004-05-0092,Reno,Nicholai Findlayson,10,,normal,RSSSF
+2004-05-0092,Constant Spring,Garfield Gillespie,5,,normal,RSSSF
+2004-05-0093,Harbour View,Jermaine Hue,57,,penalti,RSSSF
+2004-05-0094,Village United,Leon Irving,7,,normal,RSSSF
+2004-05-0094,Village United,Gregory Simpson,45,,normal,RSSSF
+2004-05-0094,Rivoli United,Devon Hodges,31,,normal,RSSSF
+2004-05-0095,Tivoli Gardens,Christopher Nicholas,33,,normal,RSSSF
+2004-05-0095,Tivoli Gardens,Christopher Nicholas,40,,normal,RSSSF
+2004-05-0095,Tivoli Gardens,Christopher Nicholas,82,,normal,RSSSF
+2004-05-0095,Tivoli Gardens,Ian McAnuff,50,,normal,RSSSF
+2004-05-0095,Tivoli Gardens,Orane Simpson,58,,normal,RSSSF
+2004-05-0095,Arlington United,Jermaine Oakley,16,,normal,RSSSF
+2004-05-0096,Waterhouse,Uchechukwu Chinyere,18,,normal,RSSSF
+2004-05-0097,Arnett Gardens,Jonathan Williams,5,,normal,RSSSF
+2004-05-0097,Arnett Gardens,Patrick Beach,9,,normal,RSSSF
+2004-05-0097,Arnett Gardens,Patrick Beach,63,,normal,RSSSF
+2004-05-0097,Arnett Gardens,Patrick Beach,65,,normal,RSSSF
+2004-05-0097,Arnett Gardens,Patrick Beach,87,,normal,RSSSF
+2004-05-0098,Wadadah,Daniel Ricketts,14,,normal,RSSSF
+2004-05-0098,Wadadah,Jermaine Anderson,21,,normal,RSSSF
+2004-05-0098,Wadadah,Calvin Coward,45,,normal,RSSSF
+2004-05-0098,Constant Spring,Jermaine Russell,73,,normal,RSSSF
+2004-05-0098,Constant Spring,Carlos Williams,88,,normal,RSSSF
+2004-05-0099,Constant Spring,Walter Boyd,34,,normal,RSSSF
+2004-05-0099,Constant Spring,Denzil Mitchell,75,,normal,RSSSF
+2004-05-0099,Tivoli Gardens,Orane Simpson,53,,normal,RSSSF
+2004-05-0099,Tivoli Gardens,Christopher Nicholas,91,,normal,RSSSF
+2004-05-0100,Invaders United,Marlon Hewitt,12,,normal,RSSSF
+2004-05-0100,Arlington United,Greg Taylor,43,,normal,RSSSF
+2004-05-0100,Arlington United,Dwayne Gowe,61,,normal,RSSSF
+2004-05-0101,Harbour View,Luton Shelton,11,,normal,RSSSF
+2004-05-0101,Harbour View,Marcelino Blackburn,44,,normal,RSSSF
+2004-05-0101,Waterhouse,Richard Edwards,21,,normal,RSSSF
+2004-05-0102,Arnett Gardens,Jonathan Williams,14,,normal,RSSSF
+2004-05-0105,Waterhouse,Uche Chinyere,2,,normal,RSSSF
+2004-05-0105,Waterhouse,Weston Forrest,7,,normal,RSSSF
+2004-05-0105,Waterhouse,Damion Powell,29,,normal,RSSSF
+2004-05-0105,Waterhouse,Richard West,62,,normal,RSSSF
+2004-05-0105,Waterhouse,Kevin Lamey,78,,normal,RSSSF
+2004-05-0106,Portmore United,Oneil McDonald,34,,normal,RSSSF
+2004-05-0106,Portmore United,Kemeel Wolfe,44,,normal,RSSSF
+2004-05-0107,Constant Spring,Nigel Reid,14,,normal,RSSSF
+2004-05-0108,Arlington United,Dwayne Gowe,4,,normal,RSSSF
+2004-05-0108,Arlington United,Dwayne Gowe,66,,normal,RSSSF
+2004-05-0108,Reno,Gary McIntosh,28,,normal,RSSSF
+2004-05-0108,Reno,Gary McIntosh,41,,normal,RSSSF
+2004-05-0108,Reno,Gary McIntosh,57,,normal,RSSSF
+2004-05-0109,Invaders United,Delroy Ellis,60,,normal,RSSSF
+2004-05-0110,Wadadah,Daniel Ricketts,24,,normal,RSSSF
+2004-05-0110,Tivoli Gardens,Orane Simpson,17,,normal,RSSSF
+2004-05-0110,Tivoli Gardens,Christopher Jackson,21,,normal,RSSSF
+2004-05-0110,Tivoli Gardens,Ian McAnuff,45,,normal,RSSSF
+2004-05-0111,Arlington United,Dwayne Gowe,13,,normal,RSSSF
+2004-05-0111,Rivoli United,Devon Hodges,3,,normal,RSSSF
+2004-05-0111,Rivoli United,Sean Coleman,51,,normal,RSSSF
+2004-05-0111,Rivoli United,Sean Coleman,62,,normal,RSSSF
+2004-05-0112,Village United,Gregory Simpson,20,,penalti,RSSSF
+2004-05-0112,Village United,Nigel Ellis,66,,normal,RSSSF
+2004-05-0112,Constant Spring,Emiel Thompson,62,,penalti,RSSSF
+2004-05-0113,Arnett Gardens,Kwame Richardson,21,,normal,RSSSF
+2004-05-0113,Arnett Gardens,Horace Sharpe,76,,normal,RSSSF
+2004-05-0113,Arnett Gardens,Kevin Rose,87,,normal,RSSSF
+2004-05-0114,Harbour View,Marcelino Blackburn,7,,normal,RSSSF
+2004-05-0114,Harbour View,Robert Scarlett,20,,normal,RSSSF
+2004-05-0116,Waterhouse,Adrian Reid,68,,normal,RSSSF
+2004-05-0117,Portmore United,Orane Miller,68,,normal,RSSSF
+2004-05-0117,Arnett Gardens,Kwame Richardson,27,,normal,RSSSF
+2004-05-0117,Arnett Gardens,Kwame Richardson,45,,normal,RSSSF
+2004-05-0118,Constant Spring,Shawn Hunter,33,,normal,RSSSF
+2004-05-0118,Waterhouse,Kirk Ramsey,35,,normal,RSSSF
+2004-05-0119,Arlington United,Valentine Gardener,58,,normal,RSSSF
+2004-05-0119,Arlington United,Dwayne Gowe,83,,normal,RSSSF
+2004-05-0120,Rivoli United,Devon Hodges,7,,normal,RSSSF
+2004-05-0120,Rivoli United,Devon Hodges,19,,normal,RSSSF
+2004-05-0120,Rivoli United,Devon Hodges,30,,normal,RSSSF
+2004-05-0120,Rivoli United,Devon Hodges,32,,normal,RSSSF
+2004-05-0120,Rivoli United,Devon Hodges,40,,normal,RSSSF
+2004-05-0120,Rivoli United,Devon Hodges,63,,normal,RSSSF
+2004-05-0120,Rivoli United,Devon Hodges,71,,penalti,RSSSF
+2004-05-0120,Rivoli United,Devon Hodges,86,,normal,RSSSF
+2004-05-0120,Rivoli United,Devon Hodges,88,,normal,RSSSF
+2004-05-0120,Rivoli United,Devon Hodges,90,,normal,RSSSF
+2004-05-0120,Rivoli United,Sean Coleman,40,,normal,RSSSF
+2004-05-0120,Rivoli United,Sean Coleman,77,,normal,RSSSF
+2004-05-0120,Rivoli United,Rueben Whittaker,28,,normal,RSSSF
+2004-05-0120,Rivoli United,Gregory Tape,42,,normal,RSSSF
+2004-05-0120,Rivoli United,Derrick Planter,57,,normal,RSSSF
+2004-05-0122,Harbour View,Sean Fraser,36,,normal,RSSSF
+2004-05-0122,Harbour View,Sean Fraser,48,,normal,RSSSF
+2004-05-0124,Waterhouse,Kevin Lamey,51,,normal,RSSSF
+2004-05-0124,Waterhouse,Kevin Lamey,74,,normal,RSSSF
+2004-05-0124,Waterhouse,Kevin Lamey,87,,normal,RSSSF
+2004-05-0124,Waterhouse,Roberto Fletcher,77,,normal,RSSSF
+2004-05-0125,Tivoli Gardens,Christopher Nicholas,12,,normal,RSSSF
+2004-05-0125,Tivoli Gardens,Christopher Nicholas,15,,normal,RSSSF
+2004-05-0125,Tivoli Gardens,Christopher Nicholas,67,,normal,RSSSF
+2004-05-0125,Tivoli Gardens,Christopher Nicholas,90,,normal,RSSSF
+2004-05-0126,Harbour View,Lovell Palmer,12,,normal,RSSSF
+2004-05-0128,Arnett Gardens,Jonathan Williams,38,,normal,RSSSF
+2004-05-0128,Arnett Gardens,Jermaine Benjamin,45,,normal,RSSSF
+2004-05-0128,Arnett Gardens,Patrick Graham,59,,normal,RSSSF
+2004-05-0130,Portmore United,Bryan Bliss,,,normal,RSSSF
+2004-05-0130,Portmore United,Roen Nelson,,,normal,RSSSF
+2004-05-0130,Portmore United,Jason Morrison,,,normal,RSSSF
+2004-05-0130,Portmore United,Ryan Powell,,,normal,RSSSF
+2004-05-0130,Portmore United,Orane Miller,,,normal,RSSSF
+2004-05-0130,Portmore United,Steven Morrisey,,,normal,RSSSF
+2004-05-0130,Portmore United,Rafe Wolfe,,,normal,RSSSF
+2004-05-0132,Village United,Leon Irving,57,,normal,RSSSF
+2004-05-0132,Village United,Leon Irving,75,,normal,RSSSF
+2004-05-0132,Village United,Nigel Ellis,45,,normal,RSSSF
+2004-05-0132,Village United,Nigel Ellis,52,,normal,RSSSF
+2004-05-0132,Village United,Nigel Ellis,79,,normal,RSSSF
+2004-05-0132,Wadadah,Jermaine Anderson,60,,normal,RSSSF
+2004-05-0133,Harbour View,Lovell Palmer,3,,normal,RSSSF
+2004-05-0133,Harbour View,Marcelino Blackburn,7,,normal,RSSSF
+2004-05-0133,Harbour View,Jermaine Taylor,54,,normal,RSSSF
+2004-05-0133,Harbour View,Jomo Gordon,83,,normal,RSSSF
+2004-05-0133,Harbour View,Anthony Christie,86,,normal,RSSSF
+2004-05-0133,Rivoli United,Gregory Tape,2,,normal,RSSSF
+2004-05-0135,Tivoli Gardens,Roland Dean,31,,normal,RSSSF
+2004-05-0136,Invaders United,Delroy Ellis,73,,normal,RSSSF
+2004-05-0136,Harbour View,Luton Shelton,47,,normal,RSSSF
+2004-05-0137,Rivoli United,Gregory Tape,58,,normal,RSSSF
+2004-05-0137,Rivoli United,Reuben Whittaker,72,,normal,RSSSF
+2004-05-0138,Waterhouse,Kevin Lamey,13,,normal,RSSSF
+2004-05-0138,Waterhouse,Demar Phillips,38,,normal,RSSSF
+2004-05-0138,Waterhouse,Demar Phillips,68,,normal,RSSSF
+2004-05-0138,Village United,Gregory Simpson,16,,normal,RSSSF
+2004-05-0138,Village United,Warren Ukah,43,,normal,RSSSF
+2004-05-0140,Arnett Gardens,Kwame Richardson,41,,normal,RSSSF
+2004-05-0140,Arnett Gardens,Jonathan Williams,55,,normal,RSSSF
+2004-05-0141,Arnett Gardens,Kevin Wilson,21,,normal,RSSSF
+2004-05-0141,Village United,Warren Ukah,20,,normal,RSSSF
+2004-05-0141,Village United,Gregory Simpson,41,,normal,RSSSF
+2004-05-0142,Invaders United,Ricardo Geddes,48,,normal,RSSSF
+2004-05-0142,Invaders United,Ricardo Geddes,69,,normal,RSSSF
+2004-05-0142,Wadadah,Jermaine Anderson,54,,normal,RSSSF
+2004-05-0142,Wadadah,Oliver Trail,65,,normal,RSSSF
+2004-05-0143,Arlington United,Locksley Thompson,35,,normal,RSSSF
+2004-05-0143,Tivoli Gardens,Kemar Mills,57,,normal,RSSSF
+2004-05-0144,Portmore United,Kevin Deerr,74,,normal,RSSSF
+2004-05-0145,Constant Spring,Oneal Morrison,89,,normal,RSSSF
+2004-05-0147,Reno,Barrion Authors,92,,normal,RSSSF
+2004-05-0147,Invaders United,Ricardo Scott,57,,normal,RSSSF
+2004-05-0148,Arlington United,Loxley Thomas,16,,normal,RSSSF
+2004-05-0148,Arlington United,Dwayne Gowe,20,,normal,RSSSF
+2004-05-0149,Tivoli Gardens,Christopher Jackson,1,,normal,RSSSF
+2004-05-0149,Waterhouse,Irvino English,58,,normal,RSSSF
+2004-05-0150,Arnett Gardens,Daniel Shaw,78,,normal,RSSSF
+2004-05-0151,Village United,Damion Williams,47,,normal,RSSSF
+2004-05-0151,Constant Spring,Garfield Gillespie,9,,normal,RSSSF
+2004-05-0152,Harbour View,Christopher Harvey,40,,normal,RSSSF
+2004-05-0152,Portmore United,Kevin Deerr,50,,normal,RSSSF
+2004-05-0152,Portmore United,Roen Nelson,68,,normal,RSSSF
+2004-05-0152,Portmore United,Anthony Bennett,83,,normal,RSSSF
+2004-05-0153,Arnett Gardens,Kwame Richardson,9,,normal,RSSSF
+2004-05-0153,Arnett Gardens,Kwame Richardson,74,,normal,RSSSF
+2004-05-0153,Harbour View,Clifton Waugh,28,,normal,RSSSF
+2004-05-0154,Village United,Preston Bernard,34,,normal,RSSSF
+2004-05-0154,Reno,Draion McNain,11,,normal,RSSSF
+2004-05-0155,Waterhouse,Roberto Fletcher,35,,normal,RSSSF
+2004-05-0155,Waterhouse,Demar Phillips,37,,normal,RSSSF
+2004-05-0155,Waterhouse,Kevin Lamey,56,,normal,RSSSF
+2004-05-0155,Waterhouse,Irvino English,77,,normal,RSSSF
+2004-05-0155,Wadadah,Jermaine Anderson,60,,penalti,RSSSF
+2004-05-0155,Wadadah,Jermaine Anderson,71,,penalti,RSSSF
+2004-05-0157,Constant Spring,Carl Brown,38,,normal,RSSSF
+2004-05-0157,Constant Spring,Denzil Mitchell,84,,normal,RSSSF
+2004-05-0157,Rivoli United,Gregory Tape,11,,normal,RSSSF
+2004-05-0158,Portmore United,Kevin Deerr,7,,normal,RSSSF
+2004-05-0158,Portmore United,Dave Clarke,58,,normal,RSSSF
+2004-05-0159,Wadadah,Daniel Ricketts,37,,normal,RSSSF
+2004-05-0160,Tivoli Gardens,Christopher Nicholas,10,,normal,RSSSF
+2004-05-0160,Tivoli Gardens,Christopher Nicholas,68,,normal,RSSSF
+2004-05-0160,Invaders United,Ricardo Scott 45+,,,normal,RSSSF
+2004-05-0161,Arlington United,Greg Taylor,42,,normal,RSSSF
+2004-05-0162,Rivoli United,Garfield Reid,41,,normal,RSSSF
+2004-05-0163,Portmore United,Kevin Deerr,16,,normal,RSSSF
+2004-05-0165,Tivoli Gardens,Christopher Nicholas,46,,penalti,RSSSF
+2004-05-0166,Invaders United,Sheldon Bryan,78,,normal,RSSSF
+2004-05-0166,Waterhouse,Richard Edwards,13,,normal,RSSSF
+2004-05-0166,Waterhouse,Kevin Lamey,30,,normal,RSSSF
+2004-05-0167,Portmore United,Kevin Deerr,29,,normal,RSSSF
+2004-05-0167,Portmore United,Rudolph Austin,44,,normal,RSSSF
+2004-05-0169,Harbour View,Clifton Waugh,,,normal,RSSSF
+2004-05-0170,Reno,Tyrone Lampard,5,,normal,RSSSF
+2004-05-0170,Reno,Tyrone Lampard,45,,normal,RSSSF
+2004-05-0171,Tivoli Gardens,Roland Dean,63,,normal,RSSSF
+2004-05-0172,Arnett Gardens,Kwame Richardson,5,,normal,RSSSF
+2004-05-0172,Arnett Gardens,Daniel Shaw,29,,normal,RSSSF
+2004-05-0172,Arnett Gardens,Garth Boota,70,,normal,RSSSF
+2004-05-0172,Wadadah,Oliver Sewell,88,,normal,RSSSF
+2004-05-0173,Portmore United,Anthony Modeste,19,,normal,RSSSF
+2004-05-0173,Portmore United,Kevin Deerr,31,,normal,RSSSF
+2004-05-0173,Portmore United,Kevin Deerr,70,,normal,RSSSF
+2004-05-0173,Portmore United,Roen Nelson,40,,normal,RSSSF
+2004-05-0173,Portmore United,Roen Nelson,44,,normal,RSSSF
+2004-05-0173,Invaders United,Delroy Ellis,51,,normal,RSSSF
+2004-05-0174,Waterhouse,Roberto Fletcher,80,,normal,RSSSF
+2004-05-0174,Waterhouse,Roberto Fletcher,89,,normal,RSSSF
+2004-05-0175,Village United,Omar Allen,3,,normal,RSSSF
+2004-05-0175,Harbour View,Nicholas McCreath,73,,normal,RSSSF
+2004-05-0176,Rivoli United,Omar Gordon,68,,normal,RSSSF
+2004-05-0177,Tivoli Gardens,Christopher Nicholas,71,,normal,RSSSF
+2004-05-0177,Tivoli Gardens,Horace Howell,82,,normal,RSSSF
+2004-05-0177,Village United,Omar Allen,28,,normal,RSSSF
+2004-05-0177,Village United,Omar Allen,70,,normal,RSSSF
+2004-05-0178,Arlington United,Jerome Taylor,23,,normal,RSSSF
+2004-05-0178,Portmore United,Kevin Deerr,6,,normal,RSSSF
+2004-05-0178,Portmore United,Roen Nelson,36,,normal,RSSSF
+2004-05-0179,Reno,Barrion Arthurs,14,,normal,RSSSF
+2004-05-0179,Reno,Barrion Arthurs,40,,normal,RSSSF
+2004-05-0180,Invaders United,Sheldon Bryan,70,,normal,RSSSF
+2004-05-0180,Arnett Gardens,Patrick Beach,54,,normal,RSSSF
+2004-05-0181,Wadadah,Jermaine Anderson,47,,normal,RSSSF
+2004-05-0181,Wadadah,Oliver Sewell,77,,normal,RSSSF
+2004-05-0182,Harbour View,Jomo Gordon,9,,normal,RSSSF
+2004-05-0182,Harbour View,Clifton Waugh,64,,normal,RSSSF
+2004-05-0182,Rivoli United,Garfield Reid,56,,normal,RSSSF
+2004-05-0183,Waterhouse,Baris Johnson,54,,normal,RSSSF
+2004-05-0184,Wadadah,Oliver Trail,30,,normal,RSSSF
+2004-05-0184,Wadadah,Rohan Reid,64,,normal,RSSSF
+2004-05-0185,Constant Spring,Walter Boyd,31,,normal,RSSSF
+2004-05-0185,Constant Spring,Garfield Gillespie,65,,normal,RSSSF
+2004-05-0185,Constant Spring,Nigel Reid,81,,normal,RSSSF
+2004-05-0186,Arnett Gardens,Kevin Wilson,74,,normal,RSSSF
+2004-05-0187,Harbour View,Jomo Gordon,45,,normal,RSSSF
+2004-05-0187,Harbour View,Luton Shelton,59,,normal,RSSSF
+2004-05-0187,Harbour View,Lovel Palmer,61,,normal,RSSSF
+2004-05-0187,Harbour View,Lovel Palmer,90,,normal,RSSSF
+2004-05-0187,Reno,Gary McIntosh,71,,normal,RSSSF
+2004-05-0188,Tivoli Gardens,Christopher Nicholas,48,,normal,RSSSF
+2004-05-0189,Portmore United,Wolry Wolfe,32,,normal,RSSSF
+2004-05-0189,Portmore United,Kevin Deerr,40,,normal,RSSSF
+2004-05-0189,Portmore United,Roen Nelson,44,,normal,RSSSF
+2004-05-0190,Harbour View,Clifton Waugh,74,,normal,RSSSF
+2004-05-0190,Tivoli Gardens,Christopher Nicholas,16,,normal,RSSSF
+2004-05-0190,Tivoli Gardens,Waheem Walker,65,,normal,RSSSF
+2004-05-0190,Tivoli Gardens,Christopher Jackson,90,,normal,RSSSF
+2004-05-0192,Village United,Nigel Ellis,77,,normal,RSSSF
+2004-05-0193,Waterhouse,Irvino English,36,,normal,RSSSF
+2004-05-0193,Waterhouse,Kevin Lamey,75,,normal,RSSSF
+2004-05-0193,Waterhouse,Kirk Ramsay,86,,normal,RSSSF
+2004-05-0193,Arnett Gardens,Jonathan Williams,15,,normal,RSSSF
+2004-05-0193,Arnett Gardens,Patrick Graham,70,,normal,RSSSF
+2004-05-0194,Wadadah,Oliver Trail,72,,normal,RSSSF
+2004-05-0194,Wadadah,Raphael Palmer,87,,normal,RSSSF
+2004-05-0196,Village United,Omar Allen,54,,normal,RSSSF
+2004-05-0197,Harbour View,Luton Shelton,76,,normal,RSSSF
+2004-05-0197,Harbour View,Craig Stewart,62,,normal,RSSSF
+2004-05-0199,Portmore United,Dave Clarke,3,,normal,RSSSF
+2004-05-0199,Portmore United,Fabian Malcolm,17,,normal,RSSSF
+2004-05-0199,Portmore United,Fabian Malcolm,25,,normal,RSSSF
+2004-05-0201,Waterhouse,Kevin Lamey,92,,normal,RSSSF
+2004-05-0202,Harbour View,Lovell Palmer,67,,normal,RSSSF
+2004-05-0202,Tivoli Gardens,Roland Dean,39,,normal,RSSSF
+2004-05-0202,Tivoli Gardens,Christopher Jackson,42,,normal,RSSSF
+2004-05-0202,Tivoli Gardens,Kemar Mills,85,,normal,RSSSF
+2004-05-0203,Waterhouse,Kevin Kamey,88,,normal,RSSSF
+2004-05-0203,Portmore United,Mario Swaby,4,,normal,RSSSF
+2004-05-0203,Portmore United,Mario Swaby,70,,normal,RSSSF
+2004-05-0203,Portmore United,Rudolph Austin,36,,normal,RSSSF
+2004-05-0204,Tivoli Gardens,Christopher Jackson,57,,normal,RSSSF
+2004-05-0204,Tivoli Gardens,Kemar Mills,65,,normal,RSSSF
+2004-05-0204,Harbour View,Sean Fraser,81,,normal,RSSSF
+2004-05-0205,Tivoli Gardens,Denroy Gordon,7,,normal,RSSSF
+2004-05-0205,Portmore United,Kevin Deerr,13,,normal,RSSSF
+2004-05-0206,Portmore United,Omar Daley,57,,normal,RSSSF
+2005-06-0001,Tivoli Gardens,Roland Dean,6,,normal,RSSSF
+2005-06-0001,Tivoli Gardens,Oraine Simpson,37,,normal,RSSSF
+2005-06-0001,Boys' Town,Fitzroy Anglin,66,,penalti,RSSSF
+2005-06-0003,Constant Spring,Denzil Mitchell,48,,normal,RSSSF
+2005-06-0003,Rivoli United,Garfield Reid,15,,normal,RSSSF
+2005-06-0004,Portmore United,Omar Daley,12,,normal,RSSSF
+2005-06-0004,Portmore United,Craig Morrison,35,,normal,RSSSF
+2005-06-0004,Portmore United,Dave Clarke,40,,normal,RSSSF
+2005-06-0004,Portmore United,Ashaine Murray,66,,normal,RSSSF
+2005-06-0004,Montego Bay United,Carlton Aikens,20,,normal,RSSSF
+2005-06-0004,Montego Bay United,Wilfred Smith,62,,normal,RSSSF
+2005-06-0005,Wadadah,Rohan Reid,55,,normal,RSSSF
+2005-06-0005,Harbour View,Lovel Palmer,4,,normal,RSSSF
+2005-06-0005,Harbour View,Lovel Palmer,80,,normal,RSSSF
+2005-06-0005,Harbour View,Marcelino Blackburn,28,,normal,RSSSF
+2005-06-0005,Harbour View,Luton Shelton,33,,normal,RSSSF
+2005-06-0005,Harbour View,Luton Shelton,76,,normal,RSSSF
+2005-06-0006,Arnett Gardens,Kwame Richardson,18,,normal,RSSSF
+2005-06-0006,Arnett Gardens,Everton Bunsie,70,,normal,RSSSF
+2005-06-0007,Waterhouse,Kevin Lamey,61,,normal,RSSSF
+2005-06-0008,Boys' Town,Fitzroy Anglin,64,,normal,RSSSF
+2005-06-0008,Boys' Town,Marvin Morgan,85,,normal,RSSSF
+2005-06-0009,Harbour View,Lovel Palmer,37,,normal,RSSSF
+2005-06-0010,Reno,Nicholy Findlayson,30,,penalti,RSSSF
+2005-06-0010,Reno,Omar Evans,87,,normal,RSSSF
+2005-06-0012,Montego Bay United,Kemar James,23,,normal,RSSSF
+2005-06-0014,Wadadah,Jermaine Anderson,8,,normal,RSSSF
+2005-06-0014,Wadadah,Jermaine Anderson,86,,normal,RSSSF
+2005-06-0014,Wadadah,Daniel Ricketts,12,,normal,RSSSF
+2005-06-0014,Tivoli Gardens,Denroy Gordon,12,,normal,RSSSF
+2005-06-0015,Arnett Gardens,Greg Taylor,69,,normal,RSSSF
+2005-06-0016,Portmore United,Anthony Modeste,20,,penalti,RSSSF
+2005-06-0016,Rivoli United,Garfield Reid,4,,penalti,RSSSF
+2005-06-0017,Reno,Omar Dallas,9,,normal,RSSSF
+2005-06-0017,Harbour View,Lovel Palmer,16,,normal,RSSSF
+2005-06-0017,Harbour View,Loxley Thomas,44,,normal,RSSSF
+2005-06-0018,Waterhouse,Vincent Earle,49,,normal,RSSSF
+2005-06-0019,Waterhouse,Shane Edwards,8,,normal,RSSSF
+2005-06-0019,Waterhouse,Shane Edwards,56,,normal,RSSSF
+2005-06-0019,Waterhouse,Kevin Lamey,90,,normal,RSSSF
+2005-06-0019,Wadadah,Rohan Reid,93,,normal,RSSSF
+2005-06-0020,Tivoli Gardens,Daevian Laing,14,,normal,RSSSF
+2005-06-0020,Tivoli Gardens,Daevian Laing,83,,normal,RSSSF
+2005-06-0021,Portmore United,Sheldon Palmer,75,,normal,RSSSF
+2005-06-0022,Arnett Gardens,Gregg Taylor,,,normal,RSSSF
+2005-06-0026,Tivoli Gardens,Oraine Simpson,42,,normal,RSSSF
+2005-06-0027,Constant Spring,Alberto Fray,72,,normal,RSSSF
+2005-06-0027,Wadadah,Jermaine Anderson,25,,normal,RSSSF
+2005-06-0028,Montego Bay United,Norman Foster,28,,penalti,RSSSF
+2005-06-0028,Rivoli United,Kemar Mills,17,,normal,RSSSF
+2005-06-0028,Rivoli United,Kemar Mills,73,,normal,RSSSF
+2005-06-0031,Waterhouse,Kevin Lamey,8,,normal,RSSSF
+2005-06-0033,Boys' Town,Garfield Gillespie,69,,normal,RSSSF
+2005-06-0033,Arnett Gardens,Conry Hall,59,,normal,RSSSF
+2005-06-0034,Harbour View,Loxley Thomas,16,,normal,RSSSF
+2005-06-0034,Harbour View,Richard West,29,,normal,RSSSF
+2005-06-0034,Montego Bay United,Kemar James,65,,normal,RSSSF
+2005-06-0037,Arnett Gardens,Kevin Wilsom,3,,normal,RSSSF
+2005-06-0037,Arnett Gardens,Kevin Wilsom,62,,penalti,RSSSF
+2005-06-0037,Arnett Gardens,Gregg Taylor,29,,normal,RSSSF
+2005-06-0037,Arnett Gardens,Kwame Richardson,47,,normal,RSSSF
+2005-06-0037,Tivoli Gardens,Christopher Nicholas,79,,penalti,RSSSF
+2005-06-0039,Village United,Fabian Dawkins,74,,normal,RSSSF
+2005-06-0040,Rivoli United,Devon Hodges,43,,normal,RSSSF
+2005-06-0040,Waterhouse,Kevin Lamey,80,,normal,RSSSF
+2005-06-0041,Montego Bay United,Wilfred Smith,63,,normal,RSSSF
+2005-06-0041,Boys' Town,Fitzroy Anglin,44,,penalti,RSSSF
+2005-06-0041,Boys' Town,Marvin Morgan,68,,normal,RSSSF
+2005-06-0044,Constant Spring,Jermaine Richards,29,,normal,RSSSF
+2005-06-0044,Constant Spring,Jermaine Richards,55,,normal,RSSSF
+2005-06-0044,Constant Spring,Collin Brown,87,,normal,RSSSF
+2005-06-0044,Portmore United,Kevin Deerr,25,,normal,RSSSF
+2005-06-0044,Portmore United,Sheldon Palmer,76,,normal,RSSSF
+2005-06-0044,Portmore United,Sheldon Palmer,83,,normal,RSSSF
+2005-06-0045,Tivoli Gardens,Christopher Nicholas,32,,normal,RSSSF
+2005-06-0045,Tivoli Gardens,Christopher Nicholas,61,,normal,RSSSF
+2005-06-0045,Tivoli Gardens,Christopher Nicholas,85,,normal,RSSSF
+2005-06-0045,Tivoli Gardens,Horace Howell,44,,normal,RSSSF
+2005-06-0046,Boys' Town,Michael Campbell,10,,normal,RSSSF
+2005-06-0046,Boys' Town,Oneil Thompson,18,,normal,RSSSF
+2005-06-0046,Village United,Omar Allen,33,,normal,RSSSF
+2005-06-0046,Village United,Henrique Green,88,,normal,RSSSF
+2005-06-0047,Harbour View,Gregory Simpson,,,normal,RSSSF
+2005-06-0047,Harbour View,Lovel Palmer,,,normal,RSSSF
+2005-06-0049,Harbour View,Kevin King,14,,normal,RSSSF
+2005-06-0050,Arnett Gardens,Patrick Graham,86,,normal,RSSSF
+2005-06-0051,Montego Bay United,Kemar James,12,,normal,RSSSF
+2005-06-0051,Montego Bay United,Sean Bucknor,29,,normal,RSSSF
+2005-06-0052,Wadadah,Rohan Reid,4,,normal,RSSSF
+2005-06-0053,Tivoli Gardens,Horace Howell,1,,normal,RSSSF
+2005-06-0053,Tivoli Gardens,Christopher Nicholas,47,,normal,RSSSF
+2005-06-0053,Tivoli Gardens,Christopher Nicholas,78,,normal,RSSSF
+2005-06-0053,Tivoli Gardens,Jermaine Johnson,80,,normal,RSSSF
+2005-06-0053,Tivoli Gardens,Roland Dean,90,,normal,RSSSF
+2005-06-0053,Rivoli United,Kemar Mills,49,,normal,RSSSF
+2005-06-0056,Harbour View,Kemar Petrekin,56,,normal,RSSSF
+2005-06-0057,Rivoli United,Devon Hodges,2,,normal,RSSSF
+2005-06-0057,Rivoli United,Kemar Mills,47,,normal,RSSSF
+2005-06-0057,Wadadah,Oliver Trail,27,,normal,RSSSF
+2005-06-0058,Village United,Fabian Dawkins,11,,normal,RSSSF
+2005-06-0058,Village United,Fabian Dawkins,36,,normal,RSSSF
+2005-06-0058,Constant Spring,Carl Brown,23,,normal,RSSSF
+2005-06-0059,Montego Bay United,Wilfred Smith,86,,normal,RSSSF
+2005-06-0059,Reno,Fabian Blake,19,,normal,RSSSF
+2005-06-0062,Portmore United,Jason Morrison,10,,normal,RSSSF
+2005-06-0064,Harbour View,Marcelino Blackburn,49,,normal,RSSSF
+2005-06-0064,Harbour View,Oneil Smith,80,,normal,RSSSF
+2005-06-0064,Harbour View,Loxley Thomas,90,,normal,RSSSF
+2005-06-0064,Waterhouse,Jomo Gordon,26,,normal,RSSSF
+2005-06-0065,Rivoli United,Ray Graham,87,,normal,RSSSF
+2005-06-0065,Boys' Town,Andre Wheeler 60 date?,,,normal,RSSSF
+2005-06-0067,Portmore United,Ashaine Murray,46,,normal,RSSSF
+2005-06-0068,Harbour View,Luton Shelton,15,,normal,RSSSF
+2005-06-0069,Tivoli Gardens,Oraine Simpson,45,,normal,RSSSF
+2005-06-0069,Tivoli Gardens,Christopher Nicholas,49,,normal,RSSSF
+2005-06-0071,Village United,Sheldon Bryan,89,,normal,RSSSF
+2005-06-0072,Waterhouse,Damion Williams,4,,normal,RSSSF
+2005-06-0072,Waterhouse,Noradon Jenkinson,87,,normal,RSSSF
+2005-06-0074,Boys' Town,Garfield Rennicks,91,,normal,RSSSF
+2005-06-0075,Harbour View,Marcelino Blackburn,7,,normal,RSSSF
+2005-06-0075,Harbour View,Marcelino Blackburn,80,,normal,RSSSF
+2005-06-0075,Harbour View,Oniel Smith,16,,normal,RSSSF
+2005-06-0076,Reno,Fabian Blake,41,,normal,RSSSF
+2005-06-0076,Reno,Ricardo Scott,44,,normal,RSSSF
+2005-06-0076,Reno,Ricardo Scott,77,,normal,RSSSF
+2005-06-0079,Boys' Town,Garfield Rennicks,21,,normal,RSSSF
+2005-06-0079,Constant Spring,Carl Brown,89,,normal,RSSSF
+2005-06-0080,Village United,Teafore Bennett,19,,normal,RSSSF
+2005-06-0080,Village United,Troy Smith,28,,normal,RSSSF
+2005-06-0080,Village United,Ian McAnuff,38,,normal,RSSSF
+2005-06-0081,Harbour View,Kevin King,41,,normal,RSSSF
+2005-06-0082,Waterhouse,Irvino English,35,,normal,RSSSF
+2005-06-0082,Waterhouse,Irvino English,68,,normal,RSSSF
+2005-06-0082,Waterhouse,Kevin Lamey,81,,normal,RSSSF
+2005-06-0082,Waterhouse,Demar Phillips,86,,normal,RSSSF
+2005-06-0084,Portmore United,Anthony Modeste,62,,normal,RSSSF
+2005-06-0084,Portmore United,Omar Daley,73,,normal,RSSSF
+2005-06-0085,Harbour View,Lovel Palmer,79,,normal,RSSSF
+2005-06-0086,Wadadah,Daniel Ricketts,29,,normal,RSSSF
+2005-06-0086,Waterhouse,Vincent Earle,14,,normal,RSSSF
+2005-06-0086,Waterhouse,Jomo Gordon,66,,normal,RSSSF
+2005-06-0086,Waterhouse,Kevin Lamey,71,,normal,RSSSF
+2005-06-0087,Constant Spring,Carl Brown,48,,normal,RSSSF
+2005-06-0087,Tivoli Gardens,Horace Howell,84,,normal,RSSSF
+2005-06-0089,Rivoli United,Omondo McLeod,60,,normal,RSSSF
+2005-06-0089,Arnett Gardens,Kwame Richardson,89,,normal,RSSSF
+2005-06-0090,Montego Bay United,Wilfred Smith,2,,normal,RSSSF
+2005-06-0090,Montego Bay United,Wilfred Smith,24,,normal,RSSSF
+2005-06-0090,Montego Bay United,Kemar James,8,,normal,RSSSF
+2005-06-0090,Montego Bay United,Norman Foster,18,,normal,RSSSF
+2005-06-0090,Village United,Teafore Bennett,14,,normal,RSSSF
+2005-06-0090,Village United,Fabian Dawkins,32,,normal,RSSSF
+2005-06-0090,Village United,Fabian Dawkins,61,,normal,RSSSF
+2005-06-0091,Tivoli Gardens,Roland Dean,73,,normal,RSSSF
+2005-06-0091,Tivoli Gardens,Nicholas McCreath,88,,normal,RSSSF
+2005-06-0092,Wadadah,Jermaine Anderson,27,,normal,RSSSF
+2005-06-0092,Constant Spring,Carl Brown,24,,normal,RSSSF
+2005-06-0094,Harbour View,Luton Shelton,,,normal,RSSSF
+2005-06-0094,Harbour View,Donald Stewart,,,normal,RSSSF
+2005-06-0094,Harbour View,Richard West,,,normal,RSSSF
+2005-06-0095,Waterhouse,Damion Williams,4,,normal,RSSSF
+2005-06-0095,Waterhouse,Kevin Lamey,66,,normal,RSSSF
+2005-06-0095,Waterhouse,Kevin Lamey,78,,normal,RSSSF
+2005-06-0095,Waterhouse,Newton Sterling,73,,normal,RSSSF
+2005-06-0095,Village United,Jomo Gordon 45 date?,,,normal,RSSSF
+2005-06-0097,Constant Spring,Jermaine Richards,57,,normal,RSSSF
+2005-06-0097,Constant Spring,Christopher Currie,71,,normal,RSSSF
+2005-06-0097,Waterhouse,Irvino English,84,,normal,RSSSF
+2005-06-0097,Waterhouse,Kevin Lamey,89,,normal,RSSSF
+2005-06-0098,Reno,Fabian Blake,16,,normal,RSSSF
+2005-06-0099,Portmore United,Kevin Deerr,12,,normal,RSSSF
+2005-06-0099,Portmore United,Steven Morrissey,63,,normal,RSSSF
+2005-06-0099,Tivoli Gardens,Horace Howell,28,,normal,RSSSF
+2005-06-0099,Tivoli Gardens,Craig Stewart,34,,normal,RSSSF
+2005-06-0100,Arnett Gardens,Kwame Richardson,5,,normal,RSSSF
+2005-06-0100,Arnett Gardens,Gregg Taylor,16,,normal,RSSSF
+2005-06-0100,Arnett Gardens,Jonathan Williams,82,,normal,RSSSF
+2005-06-0100,Boys' Town,Michael Campbell,37,,normal,RSSSF
+2005-06-0100,Boys' Town,Michael Campbell,45,,normal,RSSSF
+2005-06-0101,Harbour View,Loxley Thomas,48,,normal,RSSSF
+2005-06-0102,Village United,Newton Sterling,34,,normal,RSSSF
+2005-06-0102,Village United,Newton Sterling,48,,normal,RSSSF
+2005-06-0102,Village United,Fabian Dawkins,55,,normal,RSSSF
+2005-06-0102,Village United,Omar Allen,72,,normal,RSSSF
+2005-06-0103,Boys' Town,George Vernal,41,,normal,RSSSF
+2005-06-0103,Boys' Town,George Vernal,44,,normal,RSSSF
+2005-06-0103,Montego Bay United,Delroy Ellis,67,,normal,RSSSF
+2005-06-0104,Tivoli Gardens,Nicholas McCreath,,,normal,RSSSF
+2005-06-0104,Arnett Gardens,Cornel Chin-Sue,,,normal,RSSSF
+2005-06-0105,Wadadah,Rohan Reid,65,,normal,RSSSF
+2005-06-0105,Wadadah,Rohan Reid,75,,normal,RSSSF
+2005-06-0105,Portmore United,Kevin Deerr,16,,normal,RSSSF
+2005-06-0106,Constant Spring,Jermaine Benjamin 90+,,,normal,RSSSF
+2005-06-0107,Harbour View,Nicholas Dodd,16,,normal,RSSSF
+2005-06-0107,Harbour View,Richard West,78,,normal,RSSSF
+2005-06-0107,Village United,Newton Sterling,4,,normal,RSSSF
+2005-06-0108,Waterhouse,Desmond Breakenridge,,,normal,RSSSF
+2005-06-0109,Reno,Kevon Grant,,,normal,RSSSF
+2005-06-0109,Waterhouse,Demar Phillips,38,,normal,RSSSF
+2005-06-0109,Waterhouse,Jomo Gordon,62,,normal,RSSSF
+2005-06-0110,Portmore United,Kevin Deerr,24,,normal,RSSSF
+2005-06-0110,Portmore United,Kevin Deerr,65,,normal,RSSSF
+2005-06-0110,Portmore United,Anthony Bennett,89,,normal,RSSSF
+2005-06-0112,Montego Bay United,Wilfred Smith,61,,normal,RSSSF
+2005-06-0112,Montego Bay United,Wilfred Smith,73,,normal,RSSSF
+2005-06-0112,Montego Bay United,Delroy Ellis,16,,normal,RSSSF
+2005-06-0113,Village United,Omar Allen,75,,normal,RSSSF
+2005-06-0149,Tivoli Gardens,played later,,,normal,RSSSF
+2005-06-0199,Harbour View,Marcelino Blackburn,28,,normal,RSSSF
+2005-06-0199,Arnett Gardens,Kevin Wilson,48,,penalti,RSSSF
+2005-06-0199,Arnett Gardens,Gregg Taylor,58,,normal,RSSSF
+2006-07-0001,Boys' Town,Michael Campbell,19,,normal,RSSSF
+2006-07-0001,Boys' Town,Oneil Thompson,69,,normal,RSSSF
+2006-07-0001,Tivoli Gardens,Fabian Davis,28,,normal,RSSSF
+2006-07-0001,Tivoli Gardens,Nicholas McCreath,63,,normal,RSSSF
+2006-07-0002,Montego Bay United,Kemar James,28,,normal,RSSSF
+2006-07-0002,Montego Bay United,Delroy Ellis,71,,normal,RSSSF
+2006-07-0003,Waterhouse,Roberto Fletcher,52,,normal,RSSSF
+2006-07-0003,Waterhouse,Kevin Lamey 90+,,,normal,RSSSF
+2006-07-0004,Reno,Nicholy Finlayson,61,,normal,RSSSF
+2006-07-0004,Reno,Kevon Grant,81,,normal,RSSSF
+2006-07-0005,Wadadah,Sean Thorpe,23,,normal,RSSSF
+2006-07-0005,Wadadah,Rohan Reid,62,,normal,RSSSF
+2006-07-0005,Wadadah,Raphael Palmer 90+,,,normal,RSSSF
+2006-07-0005,Arnett Gardens,Marcelino Blackburn,9,,normal,RSSSF
+2006-07-0006,Harbour View,Nicholas Dodd,9,,normal,RSSSF
+2006-07-0006,Harbour View,Kemar Petrekin,46,,normal,RSSSF
+2006-07-0006,Harbour View,Loxley Thomas,49,,penalti,RSSSF
+2006-07-0006,Harbour View,Kavin Bryan,76,,normal,RSSSF
+2006-07-0006,Naggo Head,Fabian Malcolm,2,,normal,RSSSF
+2006-07-0006,Naggo Head,Kirk Ramsey,45,,normal,RSSSF
+2006-07-0006,Naggo Head,Kirk Ramsey,90,,normal,RSSSF
+2006-07-0007,Waterhouse,Roberto Fletcher,48,,normal,RSSSF
+2006-07-0009,Arnett Gardens,Leon Strickland,87,,normal,RSSSF
+2006-07-0009,Harbour View,Loxley Thomas,13,,penalti,RSSSF
+2006-07-0009,Harbour View,Kavin Bryan,77,,normal,RSSSF
+2006-07-0011,Reno,Richardo Scott,61,,normal,RSSSF
+2006-07-0012,Village United,Newton Sterling,16,,penalti,RSSSF
+2006-07-0013,Boys' Town,Peter Keyes,72,,normal,RSSSF
+2006-07-0013,Arnett Gardens,William Richards,55,,normal,RSSSF
+2006-07-0015,August Town,Jermaine Richards,7,,normal,RSSSF
+2006-07-0015,August Town,Aphas Bernard,66,,normal,RSSSF
+2006-07-0016,Harbour View,Rafiek Thomas,73,,penalti,RSSSF
+2006-07-0016,Harbour View,Kavin Bryan,81,,normal,RSSSF
+2006-07-0016,Reno,Kirk Wright,90,,normal,RSSSF
+2006-07-0017,Wadadah,Jermaine Anderson,50,,normal,RSSSF
+2006-07-0019,Waterhouse,Brian Wollaston,7,,normal,RSSSF
+2006-07-0019,Waterhouse,Brian Wollaston,20,,normal,RSSSF
+2006-07-0019,Waterhouse,Irvino English,72,,normal,RSSSF
+2006-07-0020,Arnett Gardens,Marcelino Blackburn,21,,normal,RSSSF
+2006-07-0020,Arnett Gardens,Marcelino Blackburn,56,,normal,RSSSF
+2006-07-0020,Arnett Gardens,Leon Strickland,75,,normal,RSSSF
+2006-07-0020,Tivoli Gardens,Jermaine Taylor,62,,normal,RSSSF
+2006-07-0020,Tivoli Gardens,Horace Howell,79,,normal,RSSSF
+2006-07-0021,Montego Bay United,Wilfred Smith,72,,penalti,RSSSF
+2006-07-0021,Harbour View,Lovel Palmer,24,,normal,RSSSF
+2006-07-0021,Harbour View,Lovel Palmer,50,,normal,RSSSF
+2006-07-0021,Harbour View,Gregg Taylor,74,,normal,RSSSF
+2006-07-0022,August Town,David Stultz,43,,normal,RSSSF
+2006-07-0022,August Town,David Stultz,48,,normal,RSSSF
+2006-07-0022,Wadadah,Jermaine Anderson,57,,normal,RSSSF
+2006-07-0023,Portmore United,Carlington Smith,48,,normal,RSSSF
+2006-07-0023,Village United,Omar Allen,28,,normal,RSSSF
+2006-07-0024,Reno,Garry McIntosh,58,,normal,RSSSF
+2006-07-0024,Reno,Garry McIntosh,80,,normal,RSSSF
+2006-07-0024,Boys' Town,Asrick Samuels,51,,normal,RSSSF
+2006-07-0024,Boys' Town,George Vernal,59,,normal,RSSSF
+2006-07-0025,Village United,Jamie Ramsey,44,,normal,RSSSF
+2006-07-0025,Waterhouse,Weston Forrest 90+,,,normal,RSSSF
+2006-07-0026,Boys' Town,George Vernal,65,,normal,RSSSF
+2006-07-0026,Boys' Town,George Vernal,74,,normal,RSSSF
+2006-07-0026,Boys' Town,Michael Campbell,79,,normal,RSSSF
+2006-07-0026,Montego Bay United,Delroy Ellis,10,,normal,RSSSF
+2006-07-0027,Tivoli Gardens,Christopher Jackson,16,,normal,RSSSF
+2006-07-0027,Tivoli Gardens,Fabian Davis,18,,normal,RSSSF
+2006-07-0027,Tivoli Gardens,Roland Dean,51,,penalti,RSSSF
+2006-07-0027,Reno,Nicholy Finlayson,6,,penalti,RSSSF
+2006-07-0027,Reno,Kirk Wright,60,,normal,RSSSF
+2006-07-0028,Naggo Head,Carlos Barrett,72,,normal,RSSSF
+2006-07-0028,Arnett Gardens,Jonathan Williams,39,,normal,RSSSF
+2006-07-0028,Arnett Gardens,Leon Strickland,65,,normal,RSSSF
+2006-07-0028,Arnett Gardens,Leon Strickland,81,,normal,RSSSF
+2006-07-0028,Arnett Gardens,Kevin Wilson 90+,,,normal,RSSSF
+2006-07-0030,Harbour View,Greg Taylor,22,,normal,RSSSF
+2006-07-0030,Harbour View,Kavin Bryan,71,,normal,RSSSF
+2006-07-0031,Reno,Kendrie Quarrie,35,,normal,RSSSF
+2006-07-0031,Reno,Nicholi Findlayson,70,,normal,RSSSF
+2006-07-0031,Reno,Gary McIntosh,77,,normal,RSSSF
+2006-07-0031,Naggo Head,Kirk Ramsey,24,,normal,RSSSF
+2006-07-0033,Wadadah,Raphael Palmer,41,,normal,RSSSF
+2006-07-0033,Wadadah,Scion Thorpe,85,,normal,RSSSF
+2006-07-0035,Montego Bay United,Scion McNish,41,,normal,RSSSF
+2006-07-0035,Montego Bay United,Theodore Whitmore,86,,normal,RSSSF
+2006-07-0035,Tivoli Gardens,Horace Howell,71,,normal,RSSSF
+2006-07-0036,Waterhouse,Roberto Fletcher,27,,normal,RSSSF
+2006-07-0036,Waterhouse,Brian Wollaston,46,,normal,RSSSF
+2006-07-0036,Waterhouse,Irvino English,51,,normal,RSSSF
+2006-07-0036,Waterhouse,Garfield Reid,66,,normal,RSSSF
+2006-07-0036,Arnett Gardens,Leon Strickland,53,,normal,RSSSF
+2006-07-0036,Arnett Gardens,Leon Strickland,61,,normal,RSSSF
+2006-07-0037,Boys' Town,George Vernal,76,,normal,RSSSF
+2006-07-0037,Portmore United,Carlington Smith,19,,normal,RSSSF
+2006-07-0037,Portmore United,Carlington Smith,60,,normal,RSSSF
+2006-07-0037,Portmore United,Sheldon Palmer,56,,normal,RSSSF
+2006-07-0037,Portmore United,Steven Morrissey,84,,normal,RSSSF
+2006-07-0038,Tivoli Gardens,Fabian Davis,78,,normal,RSSSF
+2006-07-0039,Naggo Head,Carlos Barrett,43,,normal,RSSSF
+2006-07-0039,Naggo Head,Carlos Barrett,92,,normal,RSSSF
+2006-07-0039,Montego Bay United,Wilfred Smith,21,,normal,RSSSF
+2006-07-0039,Montego Bay United,Wilfred Smith,90,,normal,RSSSF
+2006-07-0039,Montego Bay United,Norman Woolery,32,,normal,RSSSF
+2006-07-0040,Arnett Gardens,Jonathan Williams,9,,normal,RSSSF
+2006-07-0040,Arnett Gardens,Cornel Chin-Sue,26,,penalti,RSSSF
+2006-07-0040,Arnett Gardens,Kevin Wilson,70,,normal,RSSSF
+2006-07-0040,Reno,Nicholy Finlayson,45,,penalti,RSSSF
+2006-07-0040,Reno,Ricardo Scott,68,,normal,RSSSF
+2006-07-0041,Harbour View,Lovel Palmer,11,,normal,RSSSF
+2006-07-0041,Village United,Omar Allen,65,,normal,RSSSF
+2006-07-0041,Village United,Luke Tate 90+,,,normal,RSSSF
+2006-07-0042,Waterhouse,Irvino English,34,,normal,RSSSF
+2006-07-0042,Waterhouse,Irvino English,75,,normal,RSSSF
+2006-07-0042,Waterhouse,Demar Phillips 90+,,,normal,RSSSF
+2006-07-0043,Reno,Recardo Scott,65,,normal,RSSSF
+2006-07-0043,Waterhouse,Brian Wollaston,16,,normal,RSSSF
+2006-07-0044,Arnett Gardens,Kevin Wilson,50,,normal,RSSSF
+2006-07-0044,Arnett Gardens,Leon Strickland,77,,normal,RSSSF
+2006-07-0045,August Town,David Stultz,9,,normal,RSSSF
+2006-07-0045,Naggo Head,Carlos Barrett,93,,normal,RSSSF
+2006-07-0046,Portmore United,Jason Morrison,39,,normal,RSSSF
+2006-07-0046,Portmore United,Kevin Deerr,90,,normal,RSSSF
+2006-07-0046,Tivoli Gardens,Jermaine Taylor,59,,normal,RSSSF
+2006-07-0046,Tivoli Gardens,Horace Howell,66,,normal,RSSSF
+2006-07-0047,Boys' Town,Troy Dawes,46,,normal,RSSSF
+2006-07-0048,Harbour View,Gregg Taylor,56,,normal,RSSSF
+2006-07-0048,Harbour View,Gregg Taylor,76,,normal,RSSSF
+2006-07-0048,Harbour View,Loxley Thomas,67,,penalti,RSSSF
+2006-07-0048,Wadadah,Andre Reid,51,,normal,RSSSF
+2006-07-0048,Wadadah,Christopher Currie 90+,,,normal,RSSSF
+2006-07-0049,Portmore United,Dwayne Holness,58,,contra,RSSSF
+2006-07-0050,Boys' Town,Peter Keyes,48,,normal,RSSSF
+2006-07-0051,Tivoli Gardens,Fabian Davis,89,,normal,RSSSF
+2006-07-0051,Village United,Newton Sterling,60,,penalti,RSSSF
+2006-07-0052,Arnett Gardens,Leon Strickland,57,,normal,RSSSF
+2006-07-0053,Montego Bay United,Theodore Whitmore,64,,normal,RSSSF
+2006-07-0053,Montego Bay United,Ricardo Geddes,75,,normal,RSSSF
+2006-07-0053,Reno,Kirk Wright,26,,normal,RSSSF
+2006-07-0053,Reno,Kirk Wright,85,,normal,RSSSF
+2006-07-0053,Reno,Ricardo Scott,83,,normal,RSSSF
+2006-07-0054,Waterhouse,Garfield Reid,42,,normal,RSSSF
+2006-07-0054,Waterhouse,Bryan Wollaston,68,,normal,RSSSF
+2006-07-0054,Harbour View,Gregg Taylor,20,,normal,RSSSF
+2006-07-0054,Harbour View,Fabian Taylor,84,,normal,RSSSF
+2006-07-0055,Reno,Dwayne Williams,41,,normal,RSSSF
+2006-07-0055,Reno,Nyron Davis,44,,normal,RSSSF
+2006-07-0056,Portmore United,Oneil McDonald,78,,normal,RSSSF
+2006-07-0057,Village United,Omar Allen,36,,normal,RSSSF
+2006-07-0058,Wadadah,Jermaine Anderson,45,,penalti,RSSSF
+2006-07-0058,Tivoli Gardens,Roland Dean,10,,normal,RSSSF
+2006-07-0058,Tivoli Gardens,Horace Howell,19,,normal,RSSSF
+2006-07-0059,Harbour View,Kavin Bryan,17,,normal,RSSSF
+2006-07-0059,Boys' Town,George Vernal,44,,normal,RSSSF
+2006-07-0060,Waterhouse,Demar Phillips,54,,normal,RSSSF
+2006-07-0060,Waterhouse,Damion Williams,83,,normal,RSSSF
+2006-07-0060,Waterhouse,Damion Williams,87,,normal,RSSSF
+2006-07-0060,Waterhouse,Kevin Lamey 90+,,,normal,RSSSF
+2006-07-0060,Montego Bay United,Wilfred Smith,76,,normal,RSSSF
+2006-07-0061,Waterhouse,Damion Williams,79,,normal,RSSSF
+2006-07-0063,Tivoli Gardens,Derrick Planter,9,,normal,RSSSF
+2006-07-0063,Tivoli Gardens,Nicholas McCreath,21,,normal,RSSSF
+2006-07-0063,Tivoli Gardens,Nicholas McCreath,89,,normal,RSSSF
+2006-07-0063,Tivoli Gardens,Fabian Davis,86,,normal,RSSSF
+2006-07-0064,Naggo Head,Kirk Ramsey,80,,normal,RSSSF
+2006-07-0064,Naggo Head,Nicardo Williams,83,,normal,RSSSF
+2006-07-0064,Wadadah,Daniuel Ricketts,20,,normal,RSSSF
+2006-07-0064,Wadadah,Jermaine Anderson,23,,normal,RSSSF
+2006-07-0064,Wadadah,Christopher Currie,69,,normal,RSSSF
+2006-07-0065,Village United,Newton Sterling,6,,normal,RSSSF
+2006-07-0066,Montego Bay United,Norman Foster,14,,normal,RSSSF
+2006-07-0066,August Town,Zico Herrerra,41,,normal,RSSSF
+2006-07-0068,Tivoli Gardens,Horace Howell,61,,normal,RSSSF
+2006-07-0068,Tivoli Gardens,Roland Dean,90,,normal,RSSSF
+2006-07-0068,Boys' Town,Peter Keyes,2,,normal,RSSSF
+2006-07-0069,Portmore United,Onandi Lowe,30,,normal,RSSSF
+2006-07-0069,Portmore United,Adrian Reid,38,,normal,RSSSF
+2006-07-0069,Portmore United,Carlington Smith,77,,normal,RSSSF
+2006-07-0070,August Town,Anthony Myers,24,,normal,RSSSF
+2006-07-0070,August Town,Gary Brooks,76,,normal,RSSSF
+2006-07-0070,Waterhouse,Kevin Lamey,19,,normal,RSSSF
+2006-07-0070,Waterhouse,Marco McDonald,38,,normal,RSSSF
+2006-07-0070,Waterhouse,Irvino English,80,,penalti,RSSSF
+2006-07-0071,Arnett Gardens,Shane Edwards,16,,normal,RSSSF
+2006-07-0071,Arnett Gardens,Leon Strickland,33,,normal,RSSSF
+2006-07-0071,Arnett Gardens,Marcelino Blackburn,38,,normal,RSSSF
+2006-07-0071,Arnett Gardens,Marcelino Blackburn,90,,normal,RSSSF
+2006-07-0071,Arnett Gardens,Craig Gordon,62,,normal,RSSSF
+2006-07-0071,Wadadah,Jermaine Anderson,60,,normal,RSSSF
+2006-07-0072,Harbour View,Gregg Taylor,14,,normal,RSSSF
+2006-07-0072,Harbour View,Fabian Taylor,54,,normal,RSSSF
+2006-07-0073,Boys' Town,Peter Keyes,22,,normal,RSSSF
+2006-07-0075,Montego Bay United,Glenroy Miller,45,1,normal,RSSSF
+2006-07-0076,Waterhouse,Irvino English,90,,penalti,RSSSF
+2006-07-0076,Tivoli Gardens,Roland Dean,26,,normal,RSSSF
+2006-07-0079,August Town,David Stultz,4,,normal,RSSSF
+2006-07-0079,Village United,Leon Irvin,41,,normal,RSSSF
+2006-07-0080,Montego Bay United,Ricardo Geddes,7,,normal,RSSSF
+2006-07-0080,Montego Bay United,Glenroy Miller,16,,normal,RSSSF
+2006-07-0080,Wadadah,Rafael Palmer,66,,normal,RSSSF
+2006-07-0080,Wadadah,Arval Campbell,80,,normal,RSSSF
+2006-07-0081,Reno,Mark Williams,3,,normal,RSSSF
+2006-07-0081,Reno,Kirk Wright,10,,normal,RSSSF
+2006-07-0081,Harbour View,Kavin Bryan,9,,normal,RSSSF
+2006-07-0083,Tivoli Gardens,Christopher Nicholas,16,,normal,RSSSF
+2006-07-0083,Tivoli Gardens,Fabian Davis,74,,normal,RSSSF
+2006-07-0083,Tivoli Gardens,Sheldon Palmer,79,,normal,RSSSF
+2006-07-0083,Naggo Head,Denton Shedden,83,,normal,RSSSF
+2006-07-0084,Boys' Town,Marvin Morgan,74,,normal,RSSSF
+2006-07-0086,Harbour View,Lovel Palmer,6,,normal,RSSSF
+2006-07-0086,Harbour View,Kemeel Wolfe,15,,normal,RSSSF
+2006-07-0086,Harbour View,Kavin Bryan,29,,normal,RSSSF
+2006-07-0086,Harbour View,Gregg Taylor,41,,normal,RSSSF
+2006-07-0086,Montego Bay United,Wilfred Smith,81,,normal,RSSSF
+2006-07-0087,Tivoli Gardens,Jermaine Taylor 61] unidentified source,,,normal,RSSSF
+2006-07-0089,Boys' Town,Fabion Watkins,84,,penalti,RSSSF
+2006-07-0089,Reno,Kendrick Quarrie,74,,normal,RSSSF
+2006-07-0090,August Town,Daniel Shaw,29,,normal,RSSSF
+2006-07-0090,August Town,Ross Burton,89,,normal,RSSSF
+2006-07-0091,Montego Bay United,Omar Christie,36,,normal,RSSSF
+2006-07-0091,Boys' Town,George Vernal,17,,normal,RSSSF
+2006-07-0092,Reno,Martin Williams,65,,normal,RSSSF
+2006-07-0093,Arnett Gardens,Loxley Thompson,17,,normal,RSSSF
+2006-07-0093,Arnett Gardens,Leon Strickland,44,,normal,RSSSF
+2006-07-0094,Portmore United,Demar Stewart,36,,normal,RSSSF
+2006-07-0094,Portmore United,Kevin Deerr,42,,normal,RSSSF
+2006-07-0094,Portmore United,Bryan Bayliss,59,,normal,RSSSF
+2006-07-0094,Portmore United,Carlington Smith 90+,,,normal,RSSSF
+2006-07-0094,Wadadah,Jermaine Anderson,76,,normal,RSSSF
+2006-07-0095,August Town,Gary Brooks,69,,normal,RSSSF
+2006-07-0095,August Town,Daniel Shaw,86,,penalti,RSSSF
+2006-07-0095,Harbour View,Gregg Taylor,13,,normal,RSSSF
+2006-07-0095,Harbour View,Lovel Palmer,59,,normal,RSSSF
+2006-07-0095,Harbour View,Lovel Palmer,90,,normal,RSSSF
+2006-07-0096,Village United,Preston Bernard,13,,normal,RSSSF
+2006-07-0097,Reno,Draion McNain,44,,normal,RSSSF
+2006-07-0097,Reno,Ricardo Scott,77,,normal,RSSSF
+2006-07-0098,August Town,Gary Brooks,57,,normal,RSSSF
+2006-07-0098,August Town,Tremaine Stewart,85,,normal,RSSSF
+2006-07-0100,Tivoli Gardens,Nicholas McCreath,85,,normal,RSSSF
+2006-07-0101,Arnett Gardens,Marcelino Blackburn,50,,normal,RSSSF
+2006-07-0101,Waterhouse,Irvino English,56,,normal,RSSSF
+2006-07-0102,Harbour View,Oneil Smith,40,,normal,RSSSF
+2006-07-0103,Portmore United,Kevin Deerr,33,,normal,RSSSF
+2006-07-0103,Portmore United,Anthony Bennett,42,,normal,RSSSF
+2006-07-0104,August Town,Gary Brooks,12,,normal,RSSSF
+2006-07-0104,Tivoli Gardens,Roland Dean,56,,normal,RSSSF
+2006-07-0105,Reno,Nicholi Findlayson,37,,normal,RSSSF
+2006-07-0105,Reno,Kirk Wright,48,,normal,RSSSF
+2006-07-0105,Arnett Gardens,Kwame Richardson,88,,penalti,RSSSF
+2006-07-0106,Village United,Leon Irvin,48,,normal,RSSSF
+2006-07-0106,Harbour View,Kavin Bryan,2,,normal,RSSSF
+2006-07-0106,Harbour View,Fabian Taylor,75,,normal,RSSSF
+2006-07-0107,Waterhouse,Brian Wollaston,58,,normal,RSSSF
+2006-07-0107,Waterhouse,Brian Wollaston,85,,normal,RSSSF
+2006-07-0107,Waterhouse,Demar Phillips,59,,normal,RSSSF
+2006-07-0108,Montego Bay United,Wilfred Smith,47,,penalti,RSSSF
+2006-07-0108,Montego Bay United,Delroy Ellis,79,,normal,RSSSF
+2006-07-0108,Naggo Head,Jacomena Barrett,80,,penalti,RSSSF
+2006-07-0109,Waterhouse,Brian Wollaston,4,,normal,RSSSF
+2006-07-0110,Arnett Gardens,Loxley Thompson,22,,normal,RSSSF
+2006-07-0110,Arnett Gardens,Horace Sharpe,86,,normal,RSSSF
+2006-07-0111,Naggo Head,Andre Darby,86,,normal,RSSSF
+2006-07-0111,August Town,Daniel Shaw,24,,penalti,RSSSF
+2006-07-0111,August Town,Daniel Shaw,61,,normal,RSSSF
+2006-07-0112,Portmore United,Garth Botha,89,,normal,RSSSF
+2006-07-0113,Boys' Town,George Vernal,63,,normal,RSSSF
+2006-07-0113,Village United,Newton Sterling,29,,normal,RSSSF
+2006-07-0113,Village United,Kristopher Stone,61,,normal,RSSSF
+2006-07-0114,Harbour View,Fabian Taylor 90+,,,normal,RSSSF
+2006-07-0115,Village United,Kristopher Stone,24,,normal,RSSSF
+2006-07-0115,Tivoli Gardens,Roland Dean,9,,normal,RSSSF
+2006-07-0116,August Town,Gary Brooks,7,,normal,RSSSF
+2006-07-0116,Arnett Gardens,Wayne Ellis,51,,penalti,RSSSF
+2006-07-0116,Arnett Gardens,Kwame Richardson,54,,normal,RSSSF
+2006-07-0116,Arnett Gardens,Kwame Richardson,62,,normal,RSSSF
+2006-07-0116,Arnett Gardens,Kwame Richardson,68,,normal,RSSSF
+2006-07-0117,Reno,Kirk Wright,3,,normal,RSSSF
+2006-07-0117,Reno,Kirk Wright,56,,penalti,RSSSF
+2006-07-0117,Montego Bay United,Wilfred Smith,68,,normal,RSSSF
+2006-07-0118,Harbour View,Robert Scarlett,18,,penalti,RSSSF
+2006-07-0118,Harbour View,Fabian Taylor,21,,normal,RSSSF
+2006-07-0118,Harbour View,Kemeel Wolfe,85,,normal,RSSSF
+2006-07-0118,Waterhouse,Marco McDonald,41,,normal,RSSSF
+2006-07-0119,Wadadah,Markeino Gillings,8,,normal,RSSSF
+2006-07-0119,Boys' Town,George Vernal,50,,normal,RSSSF
+2006-07-0119,Boys' Town,Denzil Mitchell,89,,normal,RSSSF
+2006-07-0120,Portmore United,Onandi Lowe,66,,normal,RSSSF
+2006-07-0120,Portmore United,Eric Vernon,90,,normal,RSSSF
+2006-07-0121,Reno,Ricardo Scott,45,,normal,RSSSF
+2006-07-0121,Reno,Ricardo Scott,86,,normal,RSSSF
+2006-07-0121,August Town,Daniel Shaw,29,,normal,RSSSF
+2006-07-0122,Portmore United,Eric Vernan,18,,normal,RSSSF
+2006-07-0122,Portmore United,Wollery Wolfe,89,,normal,RSSSF
+2006-07-0123,Naggo Head,Denton Sheddon,49,,normal,RSSSF
+2006-07-0126,Montego Bay United,Wilfred Smith,36,,normal,RSSSF
+2006-07-0126,Montego Bay United,Wilfred Smith,48,,normal,RSSSF
+2006-07-0126,Waterhouse,Brian Wollaston,42,,normal,RSSSF
+2006-07-0127,Naggo Head,Layton Barrett,89,,normal,RSSSF
+2006-07-0128,Reno,Fabian Blake,6,,normal,RSSSF
+2006-07-0129,Montego Bay United,Wilfred Smith,87,,normal,RSSSF
+2006-07-0130,Waterhouse,Irvino English,79,,normal,RSSSF
+2006-07-0130,Boys' Town,Michael Campbell,56,,normal,RSSSF
+2006-07-0132,Village United,Newton Sterling,16,,normal,RSSSF
+2006-07-0132,Village United,Newton Sterling,84,,normal,RSSSF
+2006-07-0132,Arnett Gardens,Shane Edwards,35,,normal,RSSSF
+2006-07-0133,Montego Bay United,Norman Foster,,,normal,RSSSF
+2006-07-0133,Waterhouse,Irvino English,,,normal,RSSSF
+2006-07-0134,Boys' Town,Denzil Watson,73,,normal,RSSSF
+2006-07-0134,August Town,Carlos Barrett,50,,normal,RSSSF
+2006-07-0134,August Town,Russ Burton,84,,normal,RSSSF
+2006-07-0135,Portmore United,Anthony Bennett,27,,normal,RSSSF
+2006-07-0135,Portmore United,Wolry Wolfe,62,,normal,RSSSF
+2006-07-0135,Portmore United,Carlington Smith,73,,normal,RSSSF
+2006-07-0137,Reno,Martin Williams,15,,normal,RSSSF
+2006-07-0137,Wadadah,Rohan Reid,66,,penalti,RSSSF
+2006-07-0138,Harbour View,Lovel Palmer,9,,normal,RSSSF
+2006-07-0138,Harbour View,Fabian Taylor,24,,normal,RSSSF
+2006-07-0138,Harbour View,Kavin Bryan,54,,normal,RSSSF
+2006-07-0138,Harbour View,Mark Wisdom,86,,contra,RSSSF
+2006-07-0139,Wadadah,Dameon Campbell,42,,normal,RSSSF
+2006-07-0139,Wadadah,Markeino Gillings,73,,normal,RSSSF
+2006-07-0139,Boys' Town,Denzil Watson,32,,normal,RSSSF
+2006-07-0139,Boys' Town,Peter Keyes,89,,normal,RSSSF
+2006-07-0140,August Town,Daniel Shaw,76,,normal,RSSSF
+2006-07-0141,Naggo Head,Andrew Bravo,31,,normal,RSSSF
+2006-07-0142,Portmore United,Wolry Wolfe,35,,normal,RSSSF
+2006-07-0142,Portmore United,Mario Swaby,77,,normal,RSSSF
+2006-07-0142,Village United,Everett Mullings,18,,normal,RSSSF
+2006-07-0143,Tivoli Gardens,Jermaine Taylor,49,,normal,RSSSF
+2006-07-0143,Harbour View,Christopher Harvey,10,,normal,RSSSF
+2006-07-0143,Harbour View,Kemeel Wolfe,55,,normal,RSSSF
+2006-07-0143,Harbour View,Fabian Taylor,58,,normal,RSSSF
+2006-07-0144,Arnett Gardens,Leon Strickland,34,,normal,RSSSF
+2006-07-0145,Reno,Fabian Blake,23,,normal,RSSSF
+2006-07-0145,Tivoli Gardens,Roland Dean,40,,normal,RSSSF
+2006-07-0147,Naggo Head,Kenardo Forbes,45,,normal,RSSSF
+2006-07-0147,August Town,Daniel Shaw,77,,normal,RSSSF
+2006-07-0147,August Town,Ziecko Herrera,80,,normal,RSSSF
+2006-07-0148,Boys' Town,George Vernal,,,normal,RSSSF
+2006-07-0148,Boys' Town,Peter Keys,,,normal,RSSSF
+2006-07-0150,Harbour View,Fabian Taylor,84,,normal,RSSSF
+2006-07-0150,Portmore United,Carlington Smith,48,,normal,RSSSF
+2006-07-0151,Portmore United,Carlington Smith,5,,normal,RSSSF
+2006-07-0151,Portmore United,Garth Bootha,19,,normal,RSSSF
+2006-07-0151,Portmore United,Ricardo Cousins,79,,normal,RSSSF
+2006-07-0151,Portmore United,Anthony Bennett,89,,normal,RSSSF
+2006-07-0152,Tivoli Gardens,Dwight Heron,6,,normal,RSSSF
+2006-07-0152,Tivoli Gardens,Lenworth Hyde Jr,87,,normal,RSSSF
+2006-07-0153,August Town,Kevin Blair,22,,normal,RSSSF
+2006-07-0153,August Town,Aphas Bernard,75,,normal,RSSSF
+2006-07-0153,August Town,Daniel Shaw,88,,normal,RSSSF
+2006-07-0153,Village United,Omar Allen,65,,normal,RSSSF
+2006-07-0154,Montego Bay United,Ricardo Geddes,55,,normal,RSSSF
+2006-07-0154,Montego Bay United,Glenroy Miller,79,,normal,RSSSF
+2006-07-0154,Montego Bay United,Theodore Whitmore,90,,normal,RSSSF
+2006-07-0155,Boys' Town,Denzil Watson,65,,normal,RSSSF
+2006-07-0155,Naggo Head,Kenardo Forbes,82,,normal,RSSSF
+2006-07-0157,Harbour View,Christopher Harvey,22,,normal,RSSSF
+2006-07-0157,Harbour View,Fabian Taylor,86,,normal,RSSSF
+2006-07-0160,Portmore United,Oneil McDonald,78,,normal,RSSSF
+2006-07-0161,Reno,Kendrie Quarrie,48,,normal,RSSSF
+2006-07-0161,Reno,Ricardo Scott,90,,normal,RSSSF
+2006-07-0161,Waterhouse,Irvino English,71,,normal,RSSSF
+2006-07-0162,Tivoli Gardens,Damion Gordon,7,,normal,RSSSF
+2006-07-0162,Tivoli Gardens,Richard West,46,,normal,RSSSF
+2006-07-0162,Tivoli Gardens,Sheldon Campbell,68,,normal,RSSSF
+2006-07-0162,Tivoli Gardens,Sheldon Campbell,86,,normal,RSSSF
+2006-07-0162,Wadadah,Rohan Reid,88,,normal,RSSSF
+2006-07-0163,Wadadah,Markino Gillings,1,,normal,RSSSF
+2006-07-0163,Wadadah,Markino Gillings,51,,normal,RSSSF
+2006-07-0163,Wadadah,Markino Gillings,79,,penalti,RSSSF
+2006-07-0163,Naggo Head,Denton Shedden,23,,normal,RSSSF
+2006-07-0163,Naggo Head,Kenardo Forbes,41,,normal,RSSSF
+2006-07-0163,Naggo Head,Kenardo Forbes,53,,normal,RSSSF
+2006-07-0163,Naggo Head,Christopher Harris,69,,normal,RSSSF
+2006-07-0164,Harbour View,Donald Stewart,20,,normal,RSSSF
+2006-07-0164,Harbour View,Fabian Taylor,58,,normal,RSSSF
+2006-07-0165,August Town,Kadian Lecky,56,,normal,RSSSF
+2006-07-0167,Portmore United,Anthony Modeste,34,,penalti,RSSSF
+2006-07-0167,Portmore United,Wolry Wolfe,67,,normal,RSSSF
+2006-07-0167,Tivoli Gardens,Sheldon Palmer,38,,normal,RSSSF
+2006-07-0167,Tivoli Gardens,Navion Boyd,42,,normal,RSSSF
+2006-07-0168,Village United,Leon Irving,82,,normal,RSSSF
+2006-07-0169,Arnett Gardens,Kwame Richardson,21,,normal,RSSSF
+2006-07-0169,August Town,Kadian Lecky,2,,normal,RSSSF
+2006-07-0169,August Town,Zico Herrera,61,,normal,RSSSF
+2006-07-0169,August Town,Tafari O'Connor 90+,,,normal,RSSSF
+2006-07-0170,Harbour View,Kemeel Wolfe,9,,normal,RSSSF
+2006-07-0170,Harbour View,Christopher Harvey,30,,normal,RSSSF
+2006-07-0170,Harbour View,Kavin Bryan,64,,normal,RSSSF
+2006-07-0170,Harbour View,Kavin Bryan,89,,normal,RSSSF
+2006-07-0170,Harbour View,Fabian Taylor,68,,normal,RSSSF
+2006-07-0171,Village United,Lacon Brissett,45,,normal,RSSSF
+2006-07-0171,Village United,Edward Campbell,74,,normal,RSSSF
+2006-07-0172,Tivoli Gardens,Fabian Davis,13,,penalti,RSSSF
+2006-07-0173,Portmore United,Anthony Bennett,11,,normal,RSSSF
+2006-07-0173,Portmore United,Wolry Wolfe,28,,normal,RSSSF
+2006-07-0173,Wadadah,Markeino Gillings,59,,normal,RSSSF
+2006-07-0173,Wadadah,Stephen Irving,73,,normal,RSSSF
+2006-07-0174,Reno,Martin Williams,39,,normal,RSSSF
+2006-07-0174,Reno,Ricardo Scott,42,,normal,RSSSF
+2006-07-0174,Reno,Kirk Wright,81,,normal,RSSSF
+2006-07-0174,Boys' Town,Michael Campbell,62,,normal,RSSSF
+2006-07-0175,Naggo Head,Kenardo Forbes,42,,normal,RSSSF
+2006-07-0175,Harbour View,Lovel Palmer,29,,normal,RSSSF
+2006-07-0176,Montego Bay United,Ricardo Geddes,10,,normal,RSSSF
+2006-07-0176,Reno,Nyron Davis,15,,normal,RSSSF
+2006-07-0177,Boys' Town,Michael Campbell,10,,normal,RSSSF
+2006-07-0177,Boys' Town,Shawn McKoy,21,,normal,RSSSF
+2006-07-0177,Boys' Town,Wayne Ellis,82,,contra,RSSSF
+2006-07-0177,Arnett Gardens,Jermaine Bailey,81,,normal,RSSSF
+2006-07-0179,Waterhouse,Sean Coleman,83,,normal,RSSSF
+2006-07-0179,Portmore United,Oneil McDonald,53,,normal,RSSSF
+2006-07-0180,Wadadah,Oliver Sewell,,,normal,RSSSF
+2006-07-0181,Portmore United,Oneil McDonald,28,,normal,RSSSF
+2006-07-0181,Portmore United,Oneil McDonald,77,,normal,RSSSF
+2006-07-0181,Portmore United,Anthony Bennett,64,,normal,RSSSF
+2006-07-0181,August Town,Aphas Bernard,56,,normal,RSSSF
+2006-07-0182,Tivoli Gardens,Jermaine Taylor,44,,normal,RSSSF
+2006-07-0182,Tivoli Gardens,Fabian Davis,87,,normal,RSSSF
+2006-07-0183,Reno,Fabian Blake,24,,normal,RSSSF
+2006-07-0183,Reno,Kevon Grant,40,,normal,RSSSF
+2006-07-0183,Reno,Kevon Grant,73,,normal,RSSSF
+2006-07-0183,Reno,Kendre Quarrie,75,,normal,RSSSF
+2006-07-0183,Reno,Ricardo Scott,84,,normal,RSSSF
+2006-07-0183,Naggo Head,Christopher Allen,82,,normal,RSSSF
+2006-07-0185,Harbour View,Jermaine Hue,37,,normal,RSSSF
+2006-07-0185,Harbour View,Kavin Bryan,45,,normal,RSSSF
+2006-07-0185,Harbour View,Kavin Bryan,90,,normal,RSSSF
+2006-07-0186,Arnett Gardens,Kwame Richardson,9,,normal,RSSSF
+2006-07-0186,Arnett Gardens,Kwame Richardson,77,,normal,RSSSF
+2006-07-0186,Arnett Gardens,Kwame Richardson,91,,penalti,RSSSF
+2006-07-0186,Montego Bay United,Theodore Whitmore,4,,normal,RSSSF
+2006-07-0186,Montego Bay United,Theodore Whitmore,45,,normal,RSSSF
+2006-07-0187,Village United,Ian McNuff,,,normal,RSSSF
+2006-07-0187,Village United,Leon Irving,,,normal,RSSSF
+2006-07-0187,Village United,Luke Tate,,,normal,RSSSF
+2006-07-0188,Naggo Head,Christopher Allen,9,,normal,RSSSF
+2006-07-0189,Montego Bay United,Ricardo Geddes,18,,normal,RSSSF
+2006-07-0189,Montego Bay United,Omar Reid,85,,normal,RSSSF
+2006-07-0190,Portmore United,Kevin Deerr,40,,normal,RSSSF
+2006-07-0191,August Town,Ross Burton,17,,normal,RSSSF
+2006-07-0191,August Town,Daniel Shaw,40,,normal,RSSSF
+2006-07-0191,August Town,Brian Wollaston,78,,contra,RSSSF
+2006-07-0191,Waterhouse,Irvino English,47,,normal,RSSSF
+2006-07-0191,Waterhouse,Brian Wollaston,65,,normal,RSSSF
+2006-07-0192,Harbour View,Fabian Taylor,12,,normal,RSSSF
+2006-07-0192,Harbour View,Fabian Taylor,48,,normal,RSSSF
+2006-07-0192,Harbour View,Kavin Bryan,21,,normal,RSSSF
+2006-07-0192,Harbour View,Kavin Bryan,46,,normal,RSSSF
+2006-07-0193,Wadadah,Damion Chambers,33,,normal,RSSSF
+2006-07-0193,Wadadah,Rohan Reid,87,,normal,RSSSF
+2006-07-0193,Wadadah,Markino Gillings,89,,normal,RSSSF
+2006-07-0193,August Town,Devon Haughton,27,,normal,RSSSF
+2006-07-0193,August Town,Andrew Davis,52,,normal,RSSSF
+2006-07-0194,Waterhouse,Andre Hickling,24,,normal,RSSSF
+2006-07-0194,Waterhouse,Irvino English,72,,normal,RSSSF
+2006-07-0194,Waterhouse,Sean Coleman,90,,normal,RSSSF
+2006-07-0195,Portmore United,Oneil McDonald,66,,normal,RSSSF
+2006-07-0195,Portmore United,Oneil McDonald,90,,normal,RSSSF
+2006-07-0195,Montego Bay United,Calvert Louden 90+,,,normal,RSSSF
+2006-07-0196,Tivoli Gardens,Navion Boyd,20,,normal,RSSSF
+2006-07-0196,Tivoli Gardens,Navion Boyd,48,,normal,RSSSF
+2006-07-0196,Tivoli Gardens,Navion Boyd,87,,normal,RSSSF
+2006-07-0196,Tivoli Gardens,Sheldon Palmer,67,,normal,RSSSF
+2006-07-0196,Tivoli Gardens,Jameel Thompson,82,,normal,RSSSF
+2006-07-0196,Naggo Head,Chris Allen,53,,normal,RSSSF
+2006-07-0197,Arnett Gardens,Kierald McLeod,67,,normal,RSSSF
+2006-07-0197,Village United,Lacon Brissett,55,,normal,RSSSF
+2006-07-0197,Village United,Lacon Brissett,56,,normal,RSSSF
+2006-07-0198,Reno,Martin Williams,27,,normal,RSSSF
+2006-07-0198,Harbour View,Fabian Taylor,25,,normal,RSSSF
+2006-07-0198,Harbour View,Kavin Bryan,48,,normal,RSSSF
+2006-07-0199,Harbour View,Fabian Taylor,72,,normal,RSSSF
+2006-07-0200,Reno,Draion McNain,120,,normal,RSSSF
+2007-08-0002,Portmore United,Kevin Deerr,78,,normal,RSSSF
+2007-08-0003,Montego Bay United,Delroy Ellis,7,,normal,RSSSF
+2007-08-0003,Montego Bay United,Kemar James,31,,normal,RSSSF
+2007-08-0003,Montego Bay United,Wilfred Smith,41,,normal,RSSSF
+2007-08-0003,Montego Bay United,Wilfred Smith,65,,normal,RSSSF
+2007-08-0003,Waterhouse,Desmond Breakenridge,36,,normal,RSSSF
+2007-08-0003,Waterhouse,Kirk Ramsey,48,,normal,RSSSF
+2007-08-0003,Waterhouse,Jomo Gordon,76,,normal,RSSSF
+2007-08-0004,Village United,Troy Smith,45,,normal,RSSSF
+2007-08-0004,Village United,Leon Irving,59,,normal,RSSSF
+2007-08-0004,Tivoli Gardens,Roland Dean,80,,normal,RSSSF
+2007-08-0004,Tivoli Gardens,Roland Dean,85,,normal,RSSSF
+2007-08-0005,August Town,Kemar Smith,74,,normal,RSSSF
+2007-08-0005,Boys' Town,Michael Campbell,37,,normal,RSSSF
+2007-08-0005,Boys' Town,Mark Newsome,82,,normal,RSSSF
+2007-08-0007,Reno,Kendrie Quarrie,90,7,normal,RSSSF
+2007-08-0007,Harbour View,Gregg Taylor,48,,normal,RSSSF
+2007-08-0009,Waterhouse,Jomo Gordon,9,,penalti,RSSSF
+2007-08-0010,Boys' Town,Shawn McKoy,6,,normal,RSSSF
+2007-08-0010,Montego Bay United,Kemar James,33,,normal,RSSSF
+2007-08-0011,Tivoli Gardens,Christopher Jackson,51,,normal,RSSSF
+2007-08-0011,August Town,Rollin Francis,42,,normal,RSSSF
+2007-08-0012,Saint George's,Omar Brissett,27,,penalti,RSSSF
+2007-08-0012,Saint George's,Ricahdo Taylor,53,,normal,RSSSF
+2007-08-0012,Village United,Fabian Dawkins,47,,normal,RSSSF
+2007-08-0013,Harbour View,Gregg Taylor,24,,normal,RSSSF
+2007-08-0013,Harbour View,Fabian Taylor,44,,normal,RSSSF
+2007-08-0013,Harbour View,Lovel Palmer,80,,normal,RSSSF
+2007-08-0014,Montego Bay United,Daniel Rickettes,85,,normal,RSSSF
+2007-08-0014,Tivoli Gardens,Denroy Gordon,4,,normal,RSSSF
+2007-08-0014,Tivoli Gardens,Delroy Ellis,78,,contra,RSSSF
+2007-08-0015,August Town,Nicholas McCreath,83,,normal,RSSSF
+2007-08-0016,Sporting Central Academy,Oneke Ford,43,,normal,RSSSF
+2007-08-0016,Sporting Central Academy,Oneke Ford,64,,normal,RSSSF
+2007-08-0016,Sporting Central Academy,Oneke Ford,68,,normal,RSSSF
+2007-08-0016,Sporting Central Academy,Oneke Ford,76,,normal,RSSSF
+2007-08-0016,Reno,Kirk Wright,1,,normal,RSSSF
+2007-08-0016,Reno,Kirk Wright,7,,normal,RSSSF
+2007-08-0016,Reno,Recardo Scott,73,,normal,RSSSF
+2007-08-0019,Arnett Gardens,Kevin Wilson,10,,normal,RSSSF
+2007-08-0019,Arnett Gardens,Leon Strickland,83,,normal,RSSSF
+2007-08-0020,August Town,Daniel Shaw,39,,normal,RSSSF
+2007-08-0020,August Town,Nicholas McCreath,,,normal,RSSSF
+2007-08-0021,Harbour View,Christopher Harvey,55,,penalti,RSSSF
+2007-08-0021,Harbour View,Christopher Harvey,90,,penalti,RSSSF
+2007-08-0021,Sporting Central Academy,Karl Wiggan,18,,normal,RSSSF
+2007-08-0021,Sporting Central Academy,Hughan Gray,44,,normal,RSSSF
+2007-08-0022,Portmore United,Onandi Lowe,2,,normal,RSSSF
+2007-08-0022,Portmore United,Kevin Deerr,86,,normal,RSSSF
+2007-08-0022,Portmore United,Adrian Reid,89,,normal,RSSSF
+2007-08-0023,Waterhouse,Shane Edwards,27,,contra,RSSSF
+2007-08-0023,Waterhouse,Jomo Gordon,30,,normal,RSSSF
+2007-08-0023,Reno,Nicholay Findlayson,72,,penalti,RSSSF
+2007-08-0024,Saint George's,Damion Harwood,10,,normal,RSSSF
+2007-08-0024,Montego Bay United,Ricardo Geddes,66,,normal,RSSSF
+2007-08-0024,Montego Bay United,Wilfred Smith,77,,normal,RSSSF
+2007-08-0025,Arnett Gardens,Leon Strickland,18,,penalti,RSSSF
+2007-08-0025,Tivoli Gardens,Jermaine Allen,68,,normal,RSSSF
+2007-08-0026,Sporting Central Academy,Oneke Ford,90,1,normal,RSSSF
+2007-08-0026,Waterhouse,Jomo Gordon,69,,normal,RSSSF
+2007-08-0027,Portmore United,Ricardo Cousins,5,,normal,RSSSF
+2007-08-0027,Saint George's,Omar Brissett,40,,penalti,RSSSF
+2007-08-0028,August Town,Daniel Shaw,67,,normal,RSSSF
+2007-08-0028,Harbour View,Fabian Taylor,36,,normal,RSSSF
+2007-08-0028,Harbour View,Fabian Taylor,47,,normal,RSSSF
+2007-08-0029,Montego Bay United,Norman Foster,8,,normal,RSSSF
+2007-08-0029,Montego Bay United,Delroy Ellis,59,,normal,RSSSF
+2007-08-0029,Montego Bay United,Donovan Peart,79,,normal,RSSSF
+2007-08-0029,Village United,Kemar Mills,65,,normal,RSSSF
+2007-08-0029,Village United,Fabian Dawkins,72,,normal,RSSSF
+2007-08-0031,Harbour View,Donald Stewart,56,,normal,RSSSF
+2007-08-0031,Harbour View,Christopher Harvey,71,,penalti,RSSSF
+2007-08-0031,Harbour View,Kameel Wolfe,76,,normal,RSSSF
+2007-08-0031,Waterhouse,Brian Wollaston,8,,normal,RSSSF
+2007-08-0031,Waterhouse,Brian Wollaston,37,,normal,RSSSF
+2007-08-0032,Boys' Town,Oneil McDonald,22,,normal,RSSSF
+2007-08-0032,Boys' Town,Oneil McDonald,38,,normal,RSSSF
+2007-08-0032,Boys' Town,Oneil McDonald,63,,normal,RSSSF
+2007-08-0032,Boys' Town,Michael Campbell,88,,normal,RSSSF
+2007-08-0032,Sporting Central Academy,Winston Griffiths,73,,normal,RSSSF
+2007-08-0033,Tivoli Gardens,Oraine Simpson,45,,penalti,RSSSF
+2007-08-0033,Tivoli Gardens,Horace Howell,66,,normal,RSSSF
+2007-08-0034,Saint George's,Damion Harwood,25,,normal,RSSSF
+2007-08-0034,Saint George's,Damion Harwood,43,,normal,RSSSF
+2007-08-0035,Village United,Fabian Dawkins,23,,normal,RSSSF
+2007-08-0035,Portmore United,Rudolph Austin,60,,normal,RSSSF
+2007-08-0035,Portmore United,Kevin Deerr,64,,normal,RSSSF
+2007-08-0036,August Town,Daniel Shaw,50,,normal,RSSSF
+2007-08-0036,Montego Bay United,Delroy Ellis,27,,normal,RSSSF
+2007-08-0036,Montego Bay United,Kemar James,68,,normal,RSSSF
+2007-08-0036,Montego Bay United,Oliver Trail,90,2,normal,RSSSF
+2007-08-0037,Arnett Gardens,Leon Strickland,65,,normal,RSSSF
+2007-08-0037,Village United,Ian McAnuff,60,,normal,RSSSF
+2007-08-0038,Reno,Recardo Scott,35,,normal,RSSSF
+2007-08-0038,Reno,Recardo Scott,69,,normal,RSSSF
+2007-08-0038,Saint George's,Richardo Watson,85,,normal,RSSSF
+2007-08-0039,Sporting Central Academy,Owen Gordon,74,,penalti,RSSSF
+2007-08-0039,Sporting Central Academy,Winston Griffiths,90,3,normal,RSSSF
+2007-08-0040,Waterhouse,Weston Forrest,46,,normal,RSSSF
+2007-08-0040,Boys' Town,Fabian Watkins,79,,normal,RSSSF
+2007-08-0041,Portmore United,Ricardo Cousins,16,,normal,RSSSF
+2007-08-0041,Portmore United,Ricardo Cousins,75,,normal,RSSSF
+2007-08-0041,Portmore United,Anthony Modeste,33,,penalti,RSSSF
+2007-08-0041,August Town,Zeicko Herrera,23,,normal,RSSSF
+2007-08-0042,Montego Bay United,Delroy Ellis,21,,normal,RSSSF
+2007-08-0042,Montego Bay United,Wilfred Smith,52,,normal,RSSSF
+2007-08-0043,Tivoli Gardens,Jermaine Gray,86,,normal,RSSSF
+2007-08-0044,Saint George's,Kanute Harrison,24,,normal,RSSSF
+2007-08-0044,Saint George's,Dale Wallace,48,,normal,RSSSF
+2007-08-0044,Saint George's,Denroy Dennis,51,,normal,RSSSF
+2007-08-0044,Sporting Central Academy,Onike Ford,8,,normal,RSSSF
+2007-08-0046,August Town,Daniel Shaw,27,,normal,RSSSF
+2007-08-0046,Arnett Gardens,Kevin Wilson,53,,normal,RSSSF
+2007-08-0047,Boys' Town,Oneil McDonald,14,,penalti,RSSSF
+2007-08-0047,Boys' Town,Michael Campbell,77,,normal,RSSSF
+2007-08-0047,Harbour View,Fabian Taylor,1,,normal,RSSSF
+2007-08-0048,Portmore United,Eric Vernon,5,,normal,RSSSF
+2007-08-0048,Portmore United,Ricardo Cousins,83,,normal,RSSSF
+2007-08-0048,Montego Bay United,Kemar James,73,,normal,RSSSF
+2007-08-0049,Arnett Gardens,Horace Sharpe,69,,normal,RSSSF
+2007-08-0050,Reno,Recardo Scott,71,,normal,RSSSF
+2007-08-0052,Waterhouse,Brian Wollaston,21,,normal,RSSSF
+2007-08-0052,Saint George's,Denroy Dennis,57,,normal,RSSSF
+2007-08-0054,Portmore United,Steven Morrissey,60,,normal,RSSSF
+2007-08-0055,Saint George's,Omar Henderson,14,,normal,RSSSF
+2007-08-0055,Saint George's,Denroy Dennis,49,,normal,RSSSF
+2007-08-0055,Saint George's,Denroy Dennis,84,,normal,RSSSF
+2007-08-0056,Village United,Devron Clarke,61,,normal,RSSSF
+2007-08-0056,Waterhouse,Jonathan Williams,23,,normal,RSSSF
+2007-08-0056,Waterhouse,Kirk Ramsey,66,,normal,RSSSF
+2007-08-0058,Montego Bay United,Norman Foster,86,,penalti,RSSSF
+2007-08-0058,Reno,Nicholi Findlayson,24,,normal,RSSSF
+2007-08-0058,Reno,Nicholi Findlayson,51,,normal,RSSSF
+2007-08-0060,Harbour View,Donald Stewart,7,,normal,RSSSF
+2007-08-0061,Arnett Gardens,Leon Strickland,54,,normal,RSSSF
+2007-08-0061,Harbour View,Fabian Taylor,84,,normal,RSSSF
+2007-08-0062,Reno,Recardo Scott,62,,normal,RSSSF
+2007-08-0062,Portmore United,Wolry Wolfe,63,,normal,RSSSF
+2007-08-0062,Portmore United,Ricardo Cousins,81,,normal,RSSSF
+2007-08-0063,Sporting Central Academy,Hughan Gray,6,,normal,RSSSF
+2007-08-0063,Sporting Central Academy,Greg Gardner,12,,normal,RSSSF
+2007-08-0063,Montego Bay United,Daniel Ricketts,80,,normal,RSSSF
+2007-08-0064,Waterhouse,Damion Williams,9,,normal,RSSSF
+2007-08-0064,Waterhouse,Andre Hickling,35,,normal,RSSSF
+2007-08-0064,Waterhouse,Kevin Lamey,78,,normal,RSSSF
+2007-08-0064,August Town,Daniel Shaw,7,,normal,RSSSF
+2007-08-0065,Boys' Town,Oneil McDonald,17,,normal,RSSSF
+2007-08-0065,Village United,Lacon Brissett,7,,normal,RSSSF
+2007-08-0066,Tivoli Gardens,Jermaine Taylor,49,,normal,RSSSF
+2007-08-0066,Tivoli Gardens,Robert Fletcher,51,,normal,RSSSF
+2007-08-0066,Tivoli Gardens,Christopher Jackson,61,,normal,RSSSF
+2007-08-0066,Saint George's,Damion Harwood,26,,normal,RSSSF
+2007-08-0066,Saint George's,Richardo Watson,88,,normal,RSSSF
+2007-08-0067,Reno,Gary McIntosh,16,,normal,RSSSF
+2007-08-0067,Reno,Gary McIntosh,64,,normal,RSSSF
+2007-08-0067,Reno,Fabian Blake,57,,normal,RSSSF
+2007-08-0067,Arnett Gardens,Leon Strickland,58,,penalti,RSSSF
+2007-08-0068,Portmore United,Carlos Barrett,30,,normal,RSSSF
+2007-08-0068,Portmore United,Eric Vernon,90,,contra,RSSSF
+2007-08-0069,Waterhouse,Kevin Lamey,78,,normal,RSSSF
+2007-08-0069,Montego Bay United,Delroy Ellis,57,,normal,RSSSF
+2007-08-0070,Boys' Town,Oneil McDonald,50,,normal,RSSSF
+2007-08-0070,August Town,Daniel Shaw,44,,normal,RSSSF
+2007-08-0071,Tivoli Gardens,Jermaine Taylor,66,,normal,RSSSF
+2007-08-0072,Saint George's,Denroy Dennis,32,,normal,RSSSF
+2007-08-0072,Saint George's,Damion Harwood,90,,normal,RSSSF
+2007-08-0073,Harbour View,Kavin Bryan,64,,normal,RSSSF
+2007-08-0074,Arnett Gardens,Leon Strickland,51,,penalti,RSSSF
+2007-08-0074,Arnett Gardens,Leon Strickland,73,,penalti,RSSSF
+2007-08-0074,Sporting Central Academy,Oneke Ford,6,,penalti,RSSSF
+2007-08-0074,Sporting Central Academy,Sean Coleman,27,,normal,RSSSF
+2007-08-0075,Waterhouse,Jonathan Williams,53,,normal,RSSSF
+2007-08-0076,August Town,Daniel Shaw,35,,normal,RSSSF
+2007-08-0076,August Town,Daniel Shaw,42,,normal,RSSSF
+2007-08-0076,Tivoli Gardens,Navion Boyd,80,,normal,RSSSF
+2007-08-0077,Village United,Troy Smith,77,,normal,RSSSF
+2007-08-0077,Village United,Omar Allen,90,,normal,RSSSF
+2007-08-0078,Boys' Town,Denzil Watson 90+,,,normal,RSSSF
+2007-08-0079,Waterhouse,Brian Wollaston,51,,normal,RSSSF
+2007-08-0079,Waterhouse,Irvino English,73,,normal,RSSSF
+2007-08-0079,Arnett Gardens,Horace Sharpe,57,,normal,RSSSF
+2007-08-0081,Saint George's,Damion Reid,,,normal,RSSSF
+2007-08-0081,Saint George's,Gregory Ponsingh,,,normal,RSSSF
+2007-08-0081,August Town,Daniel Shaw,,,normal,RSSSF
+2007-08-0082,Tivoli Gardens,Jermaine Allen,66,,normal,RSSSF
+2007-08-0082,Tivoli Gardens,Oraine Simpson,85,,penalti,RSSSF
+2007-08-0084,Village United,Everett Mullings,53,,normal,RSSSF
+2007-08-0084,Harbour View,Kavin Bryan,3,,normal,RSSSF
+2007-08-0085,Harbour View,Richard Edwards,15,,normal,RSSSF
+2007-08-0085,Harbour View,Fabian Taylor,68,,normal,RSSSF
+2007-08-0085,Harbour View,Kavin Bryan,84,,normal,RSSSF
+2007-08-0086,Boys' Town,Oneil McDonald,56,,normal,RSSSF
+2007-08-0087,Tivoli Gardens,Navion Boyd,16,,normal,RSSSF
+2007-08-0088,August Town,David Laylor,25,,normal,RSSSF
+2007-08-0088,August Town,Shawn Henry,58,,normal,RSSSF
+2007-08-0088,August Town,Daniel Shaw,71,,normal,RSSSF
+2007-08-0088,Village United,Troy Dawes,51,,normal,RSSSF
+2007-08-0088,Village United,Fabian Dawkins (Newton Sterling?,67,,normal,RSSSF
+2007-08-0089,Montego Bay United,Stephen Irvin,58,,normal,RSSSF
+2007-08-0089,Montego Bay United,Keniel Moodie,78,,normal,RSSSF
+2007-08-0089,Saint George's,Damion Reid,30,,normal,RSSSF
+2007-08-0089,Saint George's,Richardo Watson,64,,normal,RSSSF
+2007-08-0090,Reno,Obrien Woodbine,28,,normal,RSSSF
+2007-08-0090,Waterhouse,Irvino English,26,,normal,RSSSF
+2007-08-0092,Harbour View,Jermaine Hue,52,,normal,RSSSF
+2007-08-0093,Saint George's,Damion Harwood,28,,normal,RSSSF
+2007-08-0093,Saint George's,Damion Harwood,63,,normal,RSSSF
+2007-08-0093,Saint George's,Richardo Watson,90,,normal,RSSSF
+2007-08-0093,Portmore United,Fabian Davis,45,,normal,RSSSF
+2007-08-0094,Tivoli Gardens,Christopher Jackson 90+,,,normal,RSSSF
+2007-08-0096,Waterhouse,Weston Forrest,84,,normal,RSSSF
+2007-08-0097,Portmore United,Steven Morrisey,2,,normal,RSSSF
+2007-08-0097,Portmore United,Steven Morrisey,90,,normal,RSSSF
+2007-08-0098,Reno,Nicholy Finlayson,68,,penalti,RSSSF
+2007-08-0098,Tivoli Gardens,Navion Boyd,34,,normal,RSSSF
+2007-08-0098,Tivoli Gardens,Roberto Fletcher,54,,normal,RSSSF
+2007-08-0098,Tivoli Gardens,Orane Simpson 90+,,,normal,RSSSF
+2007-08-0099,Sporting Central Academy,Sean Coleman,38,,normal,RSSSF
+2007-08-0099,Sporting Central Academy,Hugan Grey,51,,normal,RSSSF
+2007-08-0099,Sporting Central Academy,Tennyson Smith,77,,normal,RSSSF
+2007-08-0100,Waterhouse,Jonathan Williams,41,,normal,RSSSF
+2007-08-0100,Harbour View,Fabian Taylor,13,,normal,RSSSF
+2007-08-0101,Arnett Gardens,Kevin Wilson,55,,normal,RSSSF
+2007-08-0101,Arnett Gardens,Kwame Richardson,86,,normal,RSSSF
+2007-08-0101,Saint George's,Damion Harwood,39,,normal,RSSSF
+2007-08-0102,Montego Bay United,Delroy Ellis,35,,normal,RSSSF
+2007-08-0102,Montego Bay United,Wilfred Smith,74,,normal,RSSSF
+2007-08-0103,Portmore United,Adrian Reid,37,,normal,RSSSF
+2007-08-0103,Portmore United,Roen Nelson,45,,normal,RSSSF
+2007-08-0103,Portmore United,Roen Nelson,69,,normal,RSSSF
+2007-08-0103,Portmore United,Roen Nelson,82,,normal,RSSSF
+2007-08-0103,Portmore United,Roen Nelson,90,,normal,RSSSF
+2007-08-0104,Boys' Town,Michael Campbell,85,,normal,RSSSF
+2007-08-0104,Waterhouse,Kevin Lamey,88,,penalti,RSSSF
+2007-08-0105,Harbour View,Fabian Taylor,6,,normal,RSSSF
+2007-08-0105,Harbour View,Fabian Taylor,16,,normal,RSSSF
+2007-08-0105,Harbour View,Fabian Taylor,63,,normal,RSSSF
+2007-08-0105,Harbour View,Robert Scarlett,90,,normal,RSSSF
+2007-08-0105,Montego Bay United,Stephen Irving,89,,penalti,RSSSF
+2007-08-0105,Montego Bay United,Kemar James,90,1,normal,RSSSF
+2007-08-0106,Saint George's,Damion Harwood,67,,normal,RSSSF
+2007-08-0106,Reno,Nicholi Finlayson,29,,penalti,RSSSF
+2007-08-0107,Tivoli Gardens,Sheldon Palmer,43,,normal,RSSSF
+2007-08-0107,Tivoli Gardens,Christopher Jackson,70,,normal,RSSSF
+2007-08-0108,Village United,Troy Smith,20,,penalti,RSSSF
+2007-08-0108,Village United,Lacon Brissett,31,,normal,RSSSF
+2007-08-0108,Arnett Gardens,Kevin Wilson,87,,normal,RSSSF
+2007-08-0109,Arnett Gardens,Shane Edwards,47,,normal,RSSSF
+2007-08-0109,Arnett Gardens,Leon Strickland,90,,normal,RSSSF
+2007-08-0111,Reno,Nicholi Finlayson,90,,normal,RSSSF
+2007-08-0113,Sporting Central Academy,Hughan Gray,40,,normal,RSSSF
+2007-08-0114,Waterhouse,Kevin Lamey,59,,normal,RSSSF
+2007-08-0114,Waterhouse,Jomo Gordon,74,,normal,RSSSF
+2007-08-0115,August Town,Jeremy Miller,83,,normal,RSSSF
+2007-08-0115,Reno,Fabian Blake,10,,normal,RSSSF
+2007-08-0118,Montego Bay United,Delroy Ellis,30,,normal,RSSSF
+2007-08-0118,Arnett Gardens,Horace Sharpe,10,,normal,RSSSF
+2007-08-0119,Waterhouse,Kevin Lamey,68,,normal,RSSSF
+2007-08-0120,Sporting Central Academy,Owen Gordon,4,,normal,RSSSF
+2007-08-0120,Sporting Central Academy,Seon Mason,24,,normal,RSSSF
+2007-08-0121,Arnett Gardens,Horace Sharpe,54,,normal,RSSSF
+2007-08-0121,Portmore United,Damion Williams,56,,normal,RSSSF
+2007-08-0122,Boys' Town,Oneil McDonald,48,,normal,RSSSF
+2007-08-0123,Sporting Central Academy,Dwayne Ford,9,,normal,RSSSF
+2007-08-0123,August Town,Daniel Shaw,41,,normal,RSSSF
+2007-08-0123,August Town,Tremaine Stewart,49,,normal,RSSSF
+2007-08-0124,Tivoli Gardens,Oraine Simpson,67,,penalti,RSSSF
+2007-08-0124,Tivoli Gardens,Jermaine Taylor,90,,normal,RSSSF
+2007-08-0124,Harbour View,Clifton Waugh,83,,penalti,RSSSF
+2007-08-0125,Village United,Troy Smith,39,,penalti,RSSSF
+2007-08-0125,Village United,Rohan Reid,88,,normal,RSSSF
+2007-08-0126,Reno,Obrian Woodbine,18,,normal,RSSSF
+2007-08-0126,Montego Bay United,Kemar Mills,28,,normal,RSSSF
+2007-08-0126,Montego Bay United,Delroy Ellis,36,,normal,RSSSF
+2007-08-0126,Montego Bay United,Omar Reid,45,,normal,RSSSF
+2007-08-0126,Montego Bay United,Donovan Peart,81,,normal,RSSSF
+2007-08-0127,August Town,Mitchily Waul,90,,normal,RSSSF
+2007-08-0127,Waterhouse,Irvino English,45,,penalti,RSSSF
+2007-08-0128,Harbour View,Kemar Petrekin,41,,normal,RSSSF
+2007-08-0128,Arnett Gardens,Fabian Davis,36,,penalti,RSSSF
+2007-08-0129,Portmore United,Ashton Bennett,53,,normal,RSSSF
+2007-08-0129,Portmore United,Roen Nelson,59,,normal,RSSSF
+2007-08-0129,Portmore United,Eric Vernon,86,,normal,RSSSF
+2007-08-0129,Reno,Dwayne Plummer,57,,normal,RSSSF
+2007-08-0130,Montego Bay United,Norman Foster,45,,penalti,RSSSF
+2007-08-0130,Montego Bay United,Donovan Peart,52,,normal,RSSSF
+2007-08-0130,Sporting Central Academy,Hughan Gray,85,,normal,RSSSF
+2007-08-0130,Sporting Central Academy,Velentine Gardener,90,,normal,RSSSF
+2007-08-0131,Saint George's,Brian Wollaston,18,,normal,RSSSF
+2007-08-0132,Village United,Troy Smith,44,,penalti,RSSSF
+2007-08-0132,Village United,Omar Allen,59,,normal,RSSSF
+2007-08-0132,Village United,Fabian Dawkins,86,,normal,RSSSF
+2007-08-0133,Portmore United,Roen Nelson,11,,normal,RSSSF
+2007-08-0133,Portmore United,Roen Nelson,80,,normal,RSSSF
+2007-08-0133,Portmore United,Adrian Reid,63,,normal,RSSSF
+2007-08-0133,Sporting Central Academy,Tennyson Smith,43,,normal,RSSSF
+2007-08-0134,Village United,Fabian Dawkins,9,,normal,RSSSF
+2007-08-0134,Village United,Fabian Dawkins,57,,normal,RSSSF
+2007-08-0134,Village United,Ricardo Reid,18,,normal,RSSSF
+2007-08-0135,Saint George's,Brian Wolderston,60,,normal,RSSSF
+2007-08-0135,Saint George's,Brian Wolderston,83,,normal,RSSSF
+2007-08-0136,Montego Bay United,Mario Samuels,46,,normal,RSSSF
+2007-08-0137,Boys' Town,Renae Lloyd,57,,normal,RSSSF
+2007-08-0138,Arnett Gardens,Horace Sharpe,69,,normal,RSSSF
+2007-08-0138,Reno,Ricardo Scott,39,,normal,RSSSF
+2007-08-0139,Reno,Dwayne Plummer,17,,normal,RSSSF
+2007-08-0139,Reno,Nicholy Finlayson,83,,normal,RSSSF
+2007-08-0139,Harbour View,Rafiek Thomas,42,,normal,RSSSF
+2007-08-0139,Harbour View,Andre Fagan,90,2,normal,RSSSF
+2007-08-0140,Arnett Gardens,Onandi Lowe,11,,normal,RSSSF
+2007-08-0140,Arnett Gardens,Oneil Robinson,45,,normal,RSSSF
+2007-08-0140,Arnett Gardens,Fabian Davis,66,,normal,RSSSF
+2007-08-0140,Arnett Gardens,Garfield Rennicks,86,,normal,RSSSF
+2007-08-0141,Waterhouse,Roberto Fletcher,40,,normal,RSSSF
+2007-08-0141,Portmore United,Damion A Williams,2,,normal,RSSSF
+2007-08-0142,Boys' Town,George Vernal,33,,normal,RSSSF
+2007-08-0142,Boys' Town,George Vernal,89,,normal,RSSSF
+2007-08-0143,Tivoli Gardens,Sheldon Palmer,14,,normal,RSSSF
+2007-08-0143,Tivoli Gardens,Jermaine Taylor,90,,normal,RSSSF
+2007-08-0145,Harbour View,Jermaine Taylor,33,,normal,RSSSF
+2007-08-0145,Village United,Troy Smith,14,,penalti,RSSSF
+2007-08-0145,Village United,Fabian Dawkins,70,,normal,RSSSF
+2007-08-0146,Montego Bay United,Delroy Ellis,14,,normal,RSSSF
+2007-08-0146,Tivoli Gardens,Roland Dean,19,,normal,RSSSF
+2007-08-0146,Tivoli Gardens,Greig Morrison,66,,normal,RSSSF
+2007-08-0147,Sporting Central Academy,Shauntel Mundle,14,,normal,RSSSF
+2007-08-0147,Sporting Central Academy,Hughan Grey,33,,normal,RSSSF
+2007-08-0147,Sporting Central Academy,Hughan Grey,82,,normal,RSSSF
+2007-08-0147,Sporting Central Academy,Ian Palmer,40,,normal,RSSSF
+2007-08-0147,Sporting Central Academy,Greg Gardner,85,,normal,RSSSF
+2007-08-0147,Reno,Fabian Blake,24,,normal,RSSSF
+2007-08-0147,Reno,Nicholy Finlayson,84,,normal,RSSSF
+2007-08-0148,Arnett Gardens,Cornel Chin-Sue,13,,normal,RSSSF
+2007-08-0148,Waterhouse,Garfield Ried,27,,penalti,RSSSF
+2007-08-0149,Boys' Town,Denzil Watson,7,,normal,RSSSF
+2007-08-0149,Boys' Town,Renae Lloyd,70,,normal,RSSSF
+2007-08-0150,August Town,Daniel Shaw,4,,normal,RSSSF
+2007-08-0150,Saint George's,Dwayne Holmes,3,,normal,RSSSF
+2007-08-0151,Village United,Ian McAnuff,90,2,normal,RSSSF
+2007-08-0152,Harbour View,Kemeel Wolfe,51,,normal,RSSSF
+2007-08-0152,Harbour View,Rafiek Thomas,54,,normal,RSSSF
+2007-08-0152,Harbour View,Lovel Palmer,89,,normal,RSSSF
+2007-08-0153,Tivoli Gardens,Roland Dean,10,,normal,RSSSF
+2007-08-0153,Tivoli Gardens,Jermaine Grey,90,,normal,RSSSF
+2007-08-0153,Portmore United,Roen Nelson,14,,normal,RSSSF
+2007-08-0153,Portmore United,Roen Nelson,43,,normal,RSSSF
+2007-08-0153,Portmore United,Roen Nelson,65,,normal,RSSSF
+2007-08-0153,Portmore United,Roen Nelson,71,,normal,RSSSF
+2007-08-0155,Montego Bay United,Ricardo Geddes,39,,normal,RSSSF
+2007-08-0157,Tivoli Gardens,Craig Stewart,28,,normal,RSSSF
+2007-08-0158,Sporting Central Academy,Ian Palmer,50,,normal,RSSSF
+2007-08-0158,Sporting Central Academy,Hughan Gray,64,,normal,RSSSF
+2007-08-0158,Sporting Central Academy,Winston Griffiths,85,,normal,RSSSF
+2007-08-0159,Portmore United,Roen Nelson,16,,normal,RSSSF
+2007-08-0159,Portmore United,Steve Morrissey,45,,normal,RSSSF
+2007-08-0160,August Town,Jermaine Simpson,36,,normal,RSSSF
+2007-08-0160,August Town,Mitchily Waul,68,,normal,RSSSF
+2007-08-0160,Harbour View,Rafiek Thomas,13,,normal,RSSSF
+2007-08-0160,Harbour View,Marcelino Blackburn,90,,normal,RSSSF
+2007-08-0161,Village United,Troy Smith,40,,penalti,RSSSF
+2007-08-0161,Village United,Omar Allen,55,,normal,RSSSF
+2007-08-0162,Reno,Nyron Davis,53,,penalti,RSSSF
+2007-08-0162,Boys' Town,Denzil Watson,42,,normal,RSSSF
+2007-08-0162,Boys' Town,Oneil McDonald,81,,normal,RSSSF
+2007-08-0164,Tivoli Gardens,Kevin Blackford,17,,normal,RSSSF
+2007-08-0164,Tivoli Gardens,Craig Stewart,37,,normal,RSSSF
+2007-08-0164,Tivoli Gardens,Sheldon Palmer,68,,normal,RSSSF
+2007-08-0164,Reno,Dwayne Plummer,20,,normal,RSSSF
+2007-08-0165,Saint George's,Barrington James,37,,normal,RSSSF
+2007-08-0165,Saint George's,Hillelide Dean,53,,normal,RSSSF
+2007-08-0165,Arnett Gardens,Fabian Davis,2,,normal,RSSSF
+2007-08-0165,Arnett Gardens,Fabian Davis,12,,normal,RSSSF
+2007-08-0166,August Town,Mitchily Waul,1,,normal,RSSSF
+2007-08-0166,August Town,Mitchily Waul,63,,normal,RSSSF
+2007-08-0166,August Town,Aphas Bernard,33,,normal,RSSSF
+2007-08-0167,Harbour View,Waheem Walker,24,,normal,RSSSF
+2007-08-0169,Reno,Obrien Woodbine,,,normal,RSSSF
+2007-08-0169,Reno,Obrien Woodbine,,,normal,RSSSF
+2007-08-0169,Reno,Nicholi Findlayson,,,normal,RSSSF
+2007-08-0169,Saint George's,Dwayne Holmes,,,normal,RSSSF
+2007-08-0171,Arnett Gardens,Kevin Wilson,18,,penalti,RSSSF
+2007-08-0171,Village United,Lacon Brissett,1,,normal,RSSSF
+2007-08-0171,Village United,Lacon Brissett,49,,normal,RSSSF
+2007-08-0171,Village United,Lacon Brissett,66,,normal,RSSSF
+2007-08-0172,Waterhouse,Jonathan Williams,39,,normal,RSSSF
+2007-08-0174,Portmore United,Roen Nelson,12,,normal,RSSSF
+2007-08-0174,Portmore United,Roen Nelson,71,,normal,RSSSF
+2007-08-0174,Portmore United,Anthony Bennett,41,,normal,RSSSF
+2007-08-0174,August Town,Aphas Bernard,2,,normal,RSSSF
+2007-08-0175,Tivoli Gardens,Sheldon Palmer,46,,normal,RSSSF
+2007-08-0175,Tivoli Gardens,Kevin Blackford,53,,normal,RSSSF
+2007-08-0175,Waterhouse,Newton Sterling,44,,normal,RSSSF
+2007-08-0176,Sporting Central Academy,Romaine Barnes,45,,normal,RSSSF
+2007-08-0178,August Town,Daniel Shaw,,,normal,RSSSF
+2007-08-0179,Boys' Town,Denzil Watson,48,,normal,RSSSF
+2007-08-0179,Harbour View,Kavin Bryan,32,,normal,RSSSF
+2007-08-0180,Portmore United,Anthony Bennett,45,,normal,RSSSF
+2007-08-0181,Arnett Gardens,Onandi Lowe,36,,normal,RSSSF
+2007-08-0181,Montego Bay United,Edward Campbell,90,,normal,RSSSF
+2007-08-0182,Reno,Recardo Scott,65,,normal,RSSSF
+2007-08-0182,Reno,Nicholy Findlayson,90,,penalti,RSSSF
+2007-08-0182,August Town,Mitchly Waul,71,,normal,RSSSF
+2007-08-0182,August Town,Jermaine Simpson,75,,normal,RSSSF
+2007-08-0184,Waterhouse,Jonathan Williams 90+,,,normal,RSSSF
+2007-08-0184,Saint George's,Denroy Dennis,49,,normal,RSSSF
+2007-08-0185,Tivoli Gardens,Kevin Blackford,64,,normal,RSSSF
+2007-08-0185,Boys' Town,George Vernal,51,,normal,RSSSF
+2007-08-0185,Boys' Town,George Vernal,52,,normal,RSSSF
+2007-08-0186,Harbour View,Kavin Bryan,63,,normal,RSSSF
+2007-08-0186,Portmore United,Roen Nelson,90,,normal,RSSSF
+2007-08-0187,Saint George's,Damion Harwood,52,,normal,RSSSF
+2007-08-0189,August Town,Mitchily Waul,67,,normal,RSSSF
+2007-08-0191,Portmore United,Ricardo Cousins,50,,normal,RSSSF
+2007-08-0192,Harbour View,Marcelino Blackburn,66,,normal,RSSSF
+2007-08-0193,Arnett Gardens,Horace Sharpe,17,,penalti,RSSSF
+2007-08-0194,Portmore United,Adrian Reid,47,,normal,RSSSF
+2007-08-0194,Portmore United,Mario Swaby,80,,normal,RSSSF
+2007-08-0195,Sporting Central Academy,Ian Palmer,43,,normal,RSSSF
+2007-08-0195,Sporting Central Academy,Gregory Lewis,90,,normal,RSSSF
+2007-08-0195,Montego Bay United,Kemar James,58,,normal,RSSSF
+2007-08-0195,Montego Bay United,Kemar Mills,53,,normal,RSSSF
+2007-08-0196,Waterhouse,Jonathan Willams,38,,normal,RSSSF
+2007-08-0196,August Town,Nicholas Smith,86,,normal,RSSSF
+2007-08-0197,Boys' Town,George Vernal,19,,normal,RSSSF
+2007-08-0197,Boys' Town,George Vernal,76,,normal,RSSSF
+2007-08-0197,Boys' Town,Garfield Gillespie,88,,normal,RSSSF
+2007-08-0198,Tivoli Gardens,Keon Clunis,24,,contra,RSSSF
+2007-08-0198,Tivoli Gardens,Dwight Heron,70,,normal,RSSSF
+2007-08-0198,Tivoli Gardens,Sheldon Palmer,90,,normal,RSSSF
+2007-08-0198,Saint George's,Denroy Dennis,25,,normal,RSSSF
+2007-08-0199,Portmore United,Ricardo Cousins,70,,normal,RSSSF
+2007-08-0200,Waterhouse,Hugh Howell,68,,normal,RSSSF
+2007-08-0201,Village United,Emille Thomas,35,,normal,RSSSF
+2007-08-0201,Village United,Fabian Dawkins,73,,normal,RSSSF
+2007-08-0202,Montego Bay United,Kemar Mills,36,,normal,RSSSF
+2007-08-0202,Montego Bay United,Ricardo Geddes,41,,normal,RSSSF
+2007-08-0202,Montego Bay United,Kemar James,61,,normal,RSSSF
+2007-08-0202,August Town,Alphas Bernard,32,,normal,RSSSF
+2007-08-0204,Reno,Gary McIntosh,4,,normal,RSSSF
+2007-08-0205,Arnett Gardens,Horace Sharpe,88,,penalti,RSSSF
+2007-08-0206,Village United,Omar Allen,16,,normal,RSSSF
+2007-08-0206,Village United,Troy Smith,80,,normal,RSSSF
+2007-08-0208,Saint George's,Ricardo Watson,90,1,normal,RSSSF
+2007-08-0208,August Town,Jermaine Simpson,21,,normal,RSSSF
+2007-08-0210,Reno,Ricardo Scott,6,,normal,RSSSF
+2007-08-0210,Reno,Ricardo Scott,17,,normal,RSSSF
+2007-08-0210,Reno,Draion McNain,77,,normal,RSSSF
+2007-08-0210,Village United,Devron Clarke,27,,normal,RSSSF
+2007-08-0210,Village United,Ronaldo Scott,75,,normal,RSSSF
+2007-08-0212,Arnett Gardens,Kwame Richardson,67,,normal,RSSSF
+2007-08-0212,Arnett Gardens,Kevin Wilson,80,,normal,RSSSF
+2007-08-0213,August Town,Aphas Bernard,40,,normal,RSSSF
+2007-08-0213,August Town,Andre Madison,65,,normal,RSSSF
+2007-08-0213,August Town,Devon Haughton,88,,normal,RSSSF
+2007-08-0213,August Town,Devon Haughton,89,,normal,RSSSF
+2007-08-0213,Village United,Devron Clarke,20,,normal,RSSSF
+2007-08-0213,Village United,Devron Clarke,35,,normal,RSSSF
+2007-08-0213,Village United,Ricardo Reid,83,,normal,RSSSF
+2007-08-0214,Montego Bay United,Delroy Ellis,22,,penalti,RSSSF
+2007-08-0214,Arnett Gardens,Horace Sharpe,17,,penalti,RSSSF
+2007-08-0214,Arnett Gardens,Andrew Phang 90+,,,normal,RSSSF
+2007-08-0215,Saint George's,Denroy Dennis,33,,normal,RSSSF
+2007-08-0216,Boys' Town,Carlton Young 90+,,,normal,RSSSF
+2007-08-0216,Portmore United,Michael Binns,1,,normal,RSSSF
+2007-08-0216,Portmore United,Ricardo Cousins,21,,normal,RSSSF
+2007-08-0217,Waterhouse,Vincent Earle,81,,penalti,RSSSF
+2007-08-0217,Harbour View,Rafeik Thomas 90+pen,,,normal,RSSSF
+2007-08-0218,Sporting Central Academy,Hughan Gray,35,,normal,RSSSF
+2007-08-0219,Boys' Town,Shawn McKoy,21,,normal,RSSSF
+2007-08-0219,Boys' Town,Xavean Virgo,55,,normal,RSSSF
+2007-08-0219,Tivoli Gardens,Jermaine Allen,89,,normal,RSSSF
+2007-08-0220,Portmore United,Steven Morrissey,33,,normal,RSSSF
+2007-08-0220,Harbour View,Jermaine Hue,13,,normal,RSSSF
+2007-08-0221,Waterhouse,Kirk Ramsey,17,,normal,RSSSF
+2007-08-0221,Waterhouse,Jonathan Williams,31,,normal,RSSSF
+2007-08-0221,Sporting Central Academy,LeVaughn Williams,48,,normal,RSSSF
+2007-08-0221,Sporting Central Academy,LeVaughn Williams,90,,normal,RSSSF
+2007-08-0222,Tivoli Gardens,Jermaine Allen,30,,normal,RSSSF
+2007-08-0222,Tivoli Gardens,Jermaine Taylor,42,,normal,RSSSF
+2007-08-0224,Portmore United,Bryan Bayliss,22,,normal,RSSSF
+2007-08-0224,Portmore United,Ricardo Cousins,61,,normal,RSSSF
+2007-08-0224,Portmore United,Roen Nelson,89,,normal,RSSSF
+2007-08-0226,Sporting Central Academy,LeVaughn Williams,31,,normal,RSSSF
+2007-08-0226,Portmore United,Steven Morrissey,32,,normal,RSSSF
+2007-08-0226,Portmore United,Anthony Modeste,75,,penalti,RSSSF
+2007-08-0227,Waterhouse,Leon Strickland,26,,normal,RSSSF
+2007-08-0227,Waterhouse,Leon Strickland,72,,normal,RSSSF
+2007-08-0227,Waterhouse,Leon Strickland,76,,normal,RSSSF
+2007-08-0227,Tivoli Gardens,Craig Stewart,34,,normal,RSSSF
+2007-08-0227,Tivoli Gardens,Jermaine Taylor,51,,normal,RSSSF
+2007-08-0227,Tivoli Gardens,Jermaine Gray,62,,normal,RSSSF
+2007-08-0227,Tivoli Gardens,Roland Dean,81,,normal,RSSSF
+2007-08-0228,Portmore United,Ricardo Cousins,63,,normal,RSSSF
+2007-08-0228,Tivoli Gardens,Damion Gordon,26,,normal,RSSSF
+2007-08-0229,Sporting Central Academy,Ian Palmer,,,normal,RSSSF
+2007-08-0229,Harbour View,Corey Watson,,,normal,RSSSF
+2007-08-0230,Boys' Town,Denzil Watson,23,,normal,RSSSF
+2007-08-0230,Boys' Town,Garfield Gillespie,65,,normal,RSSSF
+2007-08-0230,Boys' Town,George Vernal,65,,normal,RSSSF
+2007-08-0230,Boys' Town,Renae Lloyd,89,,normal,RSSSF
+2007-08-0230,Waterhouse,Weston Forest,84,,normal,RSSSF
+2007-08-0230,Waterhouse,Newton Sterling,85,,normal,RSSSF
+2009-10-0001,Saint George's,Romeo Parkes,90,,normal,RSSSF
+2009-10-0002,Portmore United,Roen Nelson,90,3,normal,RSSSF
+2009-10-0003,Harbour View,Dicoy Williams,89,,normal,RSSSF
+2009-10-0003,Sporting Central Academy,Francois Swaby,70,,normal,RSSSF
+2009-10-0004,Rivoli United,Kemar Brown,16,,normal,RSSSF
+2009-10-0004,Rivoli United,Kirk Ramsay,43,,penalti,RSSSF
+2009-10-0004,Waterhouse,Andre Clennon,87,,normal,RSSSF
+2009-10-0005,Tivoli Gardens,Navion Boyd,24,,normal,RSSSF
+2009-10-0005,Tivoli Gardens,Roland Dean,26,,normal,RSSSF
+2009-10-0005,Tivoli Gardens,Keammar Daley,76,,normal,RSSSF
+2009-10-0005,Humble Lion,Kevin Mighty,3,,normal,RSSSF
+2009-10-0005,Humble Lion,Errol Wilkie,58,,normal,RSSSF
+2009-10-0007,Boys' Town,Peter Keyes,13,,normal,RSSSF
+2009-10-0007,Boys' Town,Xavean Virgo,26,,normal,RSSSF
+2009-10-0007,Harbour View,Christopher Harvey,47,,normal,RSSSF
+2009-10-0007,Harbour View,Lovel Palmer,73,,normal,RSSSF
+2009-10-0009,Portmore United,Gary McIntosh,54,,normal,RSSSF
+2009-10-0009,Portmore United,Gary McIntosh,89,,normal,RSSSF
+2009-10-0009,Arnett Gardens,Locksley Thomas,36,,penalti,RSSSF
+2009-10-0012,Tivoli Gardens,Jameel Thompson,54,,normal,RSSSF
+2009-10-0012,Tivoli Gardens,Michael Blygen,89,,normal,RSSSF
+2009-10-0013,Sporting Central Academy,Romaine Barnes,60,,penalti,RSSSF
+2009-10-0013,Sporting Central Academy,François Swaby,73,,normal,RSSSF
+2009-10-0014,Harbour View,John Ross-Edwards,35,,normal,RSSSF
+2009-10-0014,Saint George's,Damion Harewood,57,,normal,RSSSF
+2009-10-0015,Humble Lion,Sean Coleman,21,,normal,RSSSF
+2009-10-0015,Humble Lion,Omar Walters,85,,normal,RSSSF
+2009-10-0015,Portmore United,Cornelius Henry,61,,normal,RSSSF
+2009-10-0015,Portmore United,Gary McIntosh,79,,normal,RSSSF
+2009-10-0017,Tivoli Gardens,Jermaine Taylor,16,,normal,RSSSF
+2009-10-0017,Tivoli Gardens,Roland Dean,20,,normal,RSSSF
+2009-10-0017,Tivoli Gardens,Roland Dean,70,,normal,RSSSF
+2009-10-0017,Tivoli Gardens,Keammar Daley,24,,normal,RSSSF
+2009-10-0019,Arnett Gardens,Leon Strickland,46,,normal,RSSSF
+2009-10-0019,Tivoli Gardens,Victor Thompson,51,,normal,RSSSF
+2009-10-0019,Tivoli Gardens,Navion Boyd,81,,normal,RSSSF
+2009-10-0021,Saint George's,Damion Harwood,44,,normal,RSSSF
+2009-10-0021,Saint George's,Damion Harwood,77,,normal,RSSSF
+2009-10-0022,Sporting Central Academy,Francois Swaby,37,,normal,RSSSF
+2009-10-0022,Sporting Central Academy,Jermain Christian,70,,normal,RSSSF
+2009-10-0022,Sporting Central Academy,Jevaughn Sterling,78,,penalti,RSSSF
+2009-10-0023,Village United,Cordell Simpson,90,3,normal,RSSSF
+2009-10-0023,Rivoli United,Devon Hodges,26,,normal,RSSSF
+2009-10-0025,Humble Lion,Kimroy Davis,63,,normal,RSSSF
+2009-10-0026,Harbour View,Kemar Petrekin,14,,normal,RSSSF
+2009-10-0028,Rivoli United,Devon Hodges,13,,normal,RSSSF
+2009-10-0028,Arnett Gardens,Fabian Davis,3,,normal,RSSSF
+2009-10-0028,Arnett Gardens,Dwayne Plummer,16,,normal,RSSSF
+2009-10-0028,Arnett Gardens,Kevin Wilson,89,,normal,RSSSF
+2009-10-0030,Saint George's,Leon Irving,56,,normal,RSSSF
+2009-10-0030,Saint George's,Omar Henderson,90,6,normal,RSSSF
+2009-10-0031,Harbour View,Rafiek Thomas,72,,normal,RSSSF
+2009-10-0032,Saint George's,Dwayne Holmes,53,,penalti,RSSSF
+2009-10-0032,Saint George's,Damion Harwood,60,,normal,RSSSF
+2009-10-0033,Boys' Town,Daemon Benjamin,8,,normal,RSSSF
+2009-10-0033,Boys' Town,Peter Keyes,45,,normal,RSSSF
+2009-10-0034,Village United,Troy Smith,32,,penalti,RSSSF
+2009-10-0034,August Town,Raymond Williamson,18,,normal,RSSSF
+2009-10-0035,Waterhouse,Damion Williams,30,,normal,RSSSF
+2009-10-0035,Waterhouse,Weston Forrest,69,,normal,RSSSF
+2009-10-0036,Humble Lion,Kimroy Davis,9,,normal,RSSSF
+2009-10-0036,Rivoli United,Devon Hodges,45,,normal,RSSSF
+2009-10-0037,Arnett Gardens,Kevin King,30,,normal,RSSSF
+2009-10-0037,Arnett Gardens,Kevin King,50,,normal,RSSSF
+2009-10-0037,Arnett Gardens,Kevin King,88,,normal,RSSSF
+2009-10-0037,Arnett Gardens,Dwayne Plummer,43,,normal,RSSSF
+2009-10-0037,August Town,Akeem Thenstead,27,,normal,RSSSF
+2009-10-0038,Portmore United,Steven Morrissey,5,,normal,RSSSF
+2009-10-0039,Tivoli Gardens,Roland Dean,2,,normal,RSSSF
+2009-10-0039,Tivoli Gardens,Horace Sharpe,68,,normal,RSSSF
+2009-10-0039,Tivoli Gardens,Owen Powell,90,,normal,RSSSF
+2009-10-0039,Tivoli Gardens,Owen Powell,90,2,normal,RSSSF
+2009-10-0040,Waterhouse,Kevin Lamey,22,,normal,RSSSF
+2009-10-0040,Waterhouse,Irvino English,89,,normal,RSSSF
+2009-10-0040,Humble Lion,Zico Herrera,40,,normal,RSSSF
+2009-10-0041,Boys' Town,Dean Thompson,76,,normal,RSSSF
+2009-10-0041,Saint George's,Nigel Reid,18,,normal,RSSSF
+2009-10-0042,Harbour View,Lovel Palmer,46,,normal,RSSSF
+2009-10-0043,Arnett Gardens,Kwame Richardson,78,,normal,RSSSF
+2009-10-0044,Humble Lion,Kimroy Davis,31,,penalti,RSSSF
+2009-10-0044,Village United,Teafore Bennett,13,,normal,RSSSF
+2009-10-0044,Village United,Maricio Gordon,79,,normal,RSSSF
+2009-10-0045,August Town,Mervin Miller,34,,normal,RSSSF
+2009-10-0046,Portmore United,Anthony Modeste,43,,normal,RSSSF
+2009-10-0046,Waterhouse,Jermaine Anderson,33,,normal,RSSSF
+2009-10-0047,Saint George's,Ricardo Scott,84,,normal,RSSSF
+2009-10-0048,Harbour View,Kemar Petrekin,76,,normal,RSSSF
+2009-10-0048,Harbour View,Lovel Palmer,78,,normal,RSSSF
+2009-10-0048,Tivoli Gardens,Keammar Daley,28,,normal,RSSSF
+2009-10-0048,Tivoli Gardens,Jameel Thompson,45,,normal,RSSSF
+2009-10-0048,Tivoli Gardens,Navion Boyd,59,,normal,RSSSF
+2009-10-0050,Boys' Town,Anthony Bennett,14,,normal,RSSSF
+2009-10-0050,Boys' Town,Peter Keyes,35,,normal,RSSSF
+2009-10-0050,August Town,Devon Haughton,59,,penalti,RSSSF
+2009-10-0051,Harbour View,Alanzo Adlam,65,,normal,RSSSF
+2009-10-0051,Humble Lion,Errol Wilkie,88,,normal,RSSSF
+2009-10-0052,Rivoli United,Devon Hodges,35,,normal,RSSSF
+2009-10-0052,Rivoli United,Kirk Ramsey,85,,normal,RSSSF
+2009-10-0053,Tivoli Gardens,Horace Sharpe,13,,normal,RSSSF
+2009-10-0054,Waterhouse,Kevin Lamey,10,,normal,RSSSF
+2009-10-0054,Waterhouse,Kevin Lamey,62,,normal,RSSSF
+2009-10-0054,Sporting Central Academy,Jevaughn Watson,55,,normal,RSSSF
+2009-10-0055,Arnett Gardens,Leon Strickland,90,2,normal,RSSSF
+2009-10-0056,Saint George's,Leon Irving,23,,normal,RSSSF
+2009-10-0057,Sporting Central Academy,Romaine Barnes,20,,normal,RSSSF
+2009-10-0057,Boys' Town,George Vernal,63,,normal,RSSSF
+2009-10-0057,Boys' Town,George Vernal,74,,normal,RSSSF
+2009-10-0058,Tivoli Gardens,Jameel Thompson,9,,normal,RSSSF
+2009-10-0058,Tivoli Gardens,Navion Boyd,34,,normal,RSSSF
+2009-10-0058,Tivoli Gardens,Navion Boyd,43,,normal,RSSSF
+2009-10-0058,Rivoli United,Kirk Ramsey,1,,normal,RSSSF
+2009-10-0058,Rivoli United,Kirk Ramsey,80,,normal,RSSSF
+2009-10-0058,Rivoli United,Devon Hodges,54,,penalti,RSSSF
+2009-10-0059,Harbour View,Marcelino Blackburn,14,,normal,RSSSF
+2009-10-0059,Harbour View,Marcelino Blackburn,84,,normal,RSSSF
+2009-10-0060,Waterhouse,Kevin Lamey,49,,normal,RSSSF
+2009-10-0060,Waterhouse,Kevin Lamey,88,,normal,RSSSF
+2009-10-0060,Waterhouse,Irvino English,62,,penalti,RSSSF
+2009-10-0060,Waterhouse,Irvino English,83,,normal,RSSSF
+2009-10-0060,August Town,Jermaine Simpson,6,,normal,RSSSF
+2009-10-0061,Harbour View,Marcelino Blackburn,66,,normal,RSSSF
+2009-10-0061,Harbour View,Marcelino Blackburn,87,,normal,RSSSF
+2009-10-0062,August Town,Ajuran Brown,58,,normal,RSSSF
+2009-10-0062,August Town,Dwayne Thompson,90,,normal,RSSSF
+2009-10-0062,Humble Lion,Narado Brown,51,,normal,RSSSF
+2009-10-0063,Boys' Town,Michael Campbell,85,,normal,RSSSF
+2009-10-0065,Rivoli United,Devon Hodges,15,,normal,RSSSF
+2009-10-0065,Rivoli United,Devon Hodges,77,,normal,RSSSF
+2009-10-0065,Sporting Central Academy,Francois Swaby,55,,normal,RSSSF
+2009-10-0065,Sporting Central Academy,Jevaughn Watson,72,,normal,RSSSF
+2009-10-0066,Saint George's,Oshane Dobson,34,,normal,RSSSF
+2009-10-0067,Boys' Town,Michael Campbell,87,,normal,RSSSF
+2009-10-0068,Portmore United,Christopher Nicholas,20,,penalti,RSSSF
+2009-10-0069,Saint George's,Daniel Shaw,70,,normal,RSSSF
+2009-10-0069,Arnett Gardens,Cornel Chin-sue,68,,normal,RSSSF
+2009-10-0070,Waterhouse,Roberto Fletcher,21,,normal,RSSSF
+2009-10-0071,Tivoli Gardens,Navion Boyd,26,,normal,RSSSF
+2009-10-0071,Tivoli Gardens,Owen Powell,43,,normal,RSSSF
+2009-10-0073,Arnett Gardens,Garfield Gillespie,22,,normal,RSSSF
+2009-10-0073,Arnett Gardens,Kevin Wilson,90,,normal,RSSSF
+2009-10-0073,Portmore United,Shauntel Mundle,39,,normal,RSSSF
+2009-10-0075,Harbour View,Marcelino Blackburn,85,,normal,RSSSF
+2009-10-0076,Rivoli United,Devon Hodges,65,,penalti,RSSSF
+2009-10-0076,August Town,Asphas Bernard,48,,normal,RSSSF
+2009-10-0077,Tivoli Gardens,Owen Powell,38,,normal,RSSSF
+2009-10-0077,Waterhouse,Jonathan Williams,29,,normal,RSSSF
+2009-10-0078,Village United,Andre Moore,69,,normal,RSSSF
+2009-10-0078,Sporting Central Academy,Hughan Gray,21,,normal,RSSSF
+2009-10-0080,Boys' Town,Daemion Benjamin,90,3,normal,RSSSF
+2009-10-0081,Humble Lion,Errol Wilkie,2,,normal,RSSSF
+2009-10-0082,Sporting Central Academy,Jevaughn Watson,30,,normal,RSSSF
+2009-10-0082,Sporting Central Academy,Oneike Ford,85,,normal,RSSSF
+2009-10-0082,Arnett Gardens,Rohan Reid,40,,normal,RSSSF
+2009-10-0083,Harbour View,Denzil Watson,70,,normal,RSSSF
+2009-10-0083,Harbour View,Denzil Watson,90,3,normal,RSSSF
+2009-10-0084,Waterhouse,Kenardo Forbes,8,,normal,RSSSF
+2009-10-0084,Waterhouse,Garfield Anderson,77,,normal,RSSSF
+2009-10-0086,Waterhouse,Kevin Lamey,7,,normal,RSSSF
+2009-10-0086,Waterhouse,Irvino English,56,,normal,RSSSF
+2009-10-0087,Portmore United,Roen Nelson,81,,normal,RSSSF
+2009-10-0088,Rivoli United,Devon Hodges,28,,normal,RSSSF
+2009-10-0088,Rivoli United,Devon Hodges,32,,normal,RSSSF
+2009-10-0088,Rivoli United,Valentine Gardner,66,,normal,RSSSF
+2009-10-0088,Rivoli United,David Lewis,71,,normal,RSSSF
+2009-10-0088,Village United,Marcico Gordon,20,,normal,RSSSF
+2009-10-0088,Village United,Jeff Pearce,88,,normal,RSSSF
+2009-10-0089,Saint George's,Brian Wollaston,72,,normal,RSSSF
+2009-10-0089,Saint George's,Girvan Brown,89,,normal,RSSSF
+2009-10-0089,August Town,Ajuran Brown,84,,normal,RSSSF
+2009-10-0090,Tivoli Gardens,Owen Powell,60,,normal,RSSSF
+2009-10-0090,Arnett Gardens,Kevin Wilson,35,,normal,RSSSF
+2009-10-0091,Arnett Gardens,Kevin Wilson,55,,normal,RSSSF
+2009-10-0091,Rivoli United,Devon Hodges,57,,normal,RSSSF
+2009-10-0092,Boys' Town,Rupert Lewin,17,,contra,RSSSF
+2009-10-0092,Boys' Town,George Vernal,87,,normal,RSSSF
+2009-10-0092,Humble Lion,Kevin Mighty,64,,normal,RSSSF
+2009-10-0093,Harbour View,Montrose Phinn,90,,normal,RSSSF
+2009-10-0093,August Town,Kemar Mullings,54,,normal,RSSSF
+2009-10-0094,Tivoli Gardens,Horace Sharpe,79,,normal,RSSSF
+2009-10-0094,Sporting Central Academy,Jermaine Christian,80,,normal,RSSSF
+2009-10-0097,Waterhouse,Kevin Lamey,40,,normal,RSSSF
+2009-10-0098,Boys' Town,Daemion Benjamin,69,,normal,RSSSF
+2009-10-0098,Tivoli Gardens,Keammar Daley,43,,normal,RSSSF
+2009-10-0099,August Town,Akeem Thenstead,5,,normal,RSSSF
+2009-10-0099,August Town,Devon Haughton,38,,penalti,RSSSF
+2009-10-0099,Village United,Cordel Simpson,12,,normal,RSSSF
+2009-10-0099,Village United,Troy Smith,90,5,penalti,RSSSF
+2009-10-0100,Harbour View,Dicoy Williams,31,,normal,RSSSF
+2009-10-0101,Rivoli United,Devon Hodges,54,,normal,RSSSF
+2009-10-0101,Humble Lion,Omar Walters,63,,normal,RSSSF
+2009-10-0101,Humble Lion,Zico Herrera,75,,normal,RSSSF
+2009-10-0103,August Town,Asphas Bernard,28,,normal,RSSSF
+2009-10-0103,August Town,Rohan McDonald,65,,normal,RSSSF
+2009-10-0103,August Town,Kemel Mullings,80,,normal,RSSSF
+2009-10-0103,August Town,Jermaine Simpson,90,2,normal,RSSSF
+2009-10-0103,Arnett Gardens,Kevin Wilson,13,,normal,RSSSF
+2009-10-0103,Arnett Gardens,Kevin King,16,,normal,RSSSF
+2009-10-0104,Harbour View,Andre Fagan,15,,normal,RSSSF
+2009-10-0105,Humble Lion,Rohan Williams,88,,normal,RSSSF
+2009-10-0105,Waterhouse,Kevin Lamey,4,,normal,RSSSF
+2009-10-0105,Waterhouse,Kenardo Forbes,49,,normal,RSSSF
+2009-10-0106,Sporting Central Academy,JeVaughn Watson,42,,penalti,RSSSF
+2009-10-0107,Boys' Town,Oneil McDonald,90,,normal,RSSSF
+2009-10-0108,Tivoli Gardens,Keammar Daley,11,,normal,RSSSF
+2009-10-0108,Tivoli Gardens,Keammar Daley,43,,normal,RSSSF
+2009-10-0108,Tivoli Gardens,Navion Boyd,83,,normal,RSSSF
+2009-10-0109,Boys' Town,George Vernal,32,,normal,RSSSF
+2009-10-0109,Boys' Town,Peter Keyes,63,,normal,RSSSF
+2009-10-0110,Rivoli United,Valentine Gardner,49,,normal,RSSSF
+2009-10-0110,Rivoli United,Devon Hodges,75,,normal,RSSSF
+2009-10-0111,Sporting Central Academy,Oneike Ford,34,,normal,RSSSF
+2009-10-0111,Sporting Central Academy,Oneike Ford,80,,normal,RSSSF
+2009-10-0112,Harbour View,Andre Steel,17,,normal,RSSSF
+2009-10-0113,Humble Lion,Kimroy Davis,90,,normal,RSSSF
+2009-10-0114,Waterhouse,Kevin Lamey,37,,normal,RSSSF
+2009-10-0115,August Town,Nicholas Smith,11,,normal,RSSSF
+2009-10-0115,Boys' Town,Peter Keyes,79,,normal,RSSSF
+2009-10-0116,Humble Lion,Omar Walters,58,,normal,RSSSF
+2009-10-0117,Portmore United,Shauntel Mundle,73,,normal,RSSSF
+2009-10-0117,Rivoli United,Valentine Gardner,75,,normal,RSSSF
+2009-10-0119,Village United,Troy Smith,90,,penalti,RSSSF
+2009-10-0119,Arnett Gardens,Rohan Reid,82,,normal,RSSSF
+2009-10-0120,Waterhouse,Kevin Lamey,44,,normal,RSSSF
+2009-10-0120,Waterhouse,Kevin Lamey,80,,normal,RSSSF
+2009-10-0120,Waterhouse,Jonathan Williams,90,2,normal,RSSSF
+2009-10-0120,Sporting Central Academy,Demarley Samuels,38,,normal,RSSSF
+2009-10-0121,Arnett Gardens,Kevin Wilson 90+,,,normal,RSSSF
+2009-10-0121,Humble Lion,Narado Brown,60,,normal,RSSSF
+2009-10-0122,August Town,Kemar Cockburn,45,,normal,RSSSF
+2009-10-0124,Village United,Dino Williams,74,,normal,RSSSF
+2009-10-0125,Rivoli United,Owen Parker,90,2,normal,RSSSF
+2009-10-0125,Tivoli Gardens,Owen Powell,83,,normal,RSSSF
+2009-10-0126,Saint George's,Dwayne Holmes,56,,normal,RSSSF
+2009-10-0126,Saint George's,Dwayne Holmes,83,,normal,RSSSF
+2009-10-0126,Saint George's,Leon Irving,61,,normal,RSSSF
+2009-10-0126,Portmore United,Kemeel Wolfe,4,,normal,RSSSF
+2009-10-0127,Harbour View,Kavin Bryan,44,,normal,RSSSF
+2009-10-0128,August Town,Marvin Stewart,56,,normal,RSSSF
+2009-10-0129,Sporting Central Academy,Alanzo Adlam,83,,normal,RSSSF
+2009-10-0129,Sporting Central Academy,Levaughn Williams,90,,normal,RSSSF
+2009-10-0129,Rivoli United,Devon Hodges,12,,normal,RSSSF
+2009-10-0130,Tivoli Gardens,Christopher Jackson,65,,normal,RSSSF
+2009-10-0130,Tivoli Gardens,Christopher Jackson,88,,normal,RSSSF
+2009-10-0130,Portmore United,Ricardo Cousins,30,,normal,RSSSF
+2009-10-0130,Portmore United,Carlington Smith,63,,normal,RSSSF
+2009-10-0131,Village United,Everett Mullings,24,,normal,RSSSF
+2009-10-0131,Saint George's,Girvan Brown,69,,normal,RSSSF
+2009-10-0132,Waterhouse,Kevin Lamey,80,,normal,RSSSF
+2009-10-0134,August Town,Fabian Dawkins,90,,normal,RSSSF
+2009-10-0135,Harbour View,Kavin Bryan,45,,normal,RSSSF
+2009-10-0137,Tivoli Gardens,Navion Boyd,17,,normal,RSSSF
+2009-10-0137,Tivoli Gardens,Navion Boyd,55,,normal,RSSSF
+2009-10-0138,Village United,Allan Ottey,86,,normal,RSSSF
+2009-10-0138,Boys' Town,Andre Wheeler,17,,normal,RSSSF
+2009-10-0138,Boys' Town,George Vernal,75,,normal,RSSSF
+2009-10-0138,Boys' Town,Shane Edwards,77,,normal,RSSSF
+2009-10-0139,Harbour View,Romario Campbell,51,,normal,RSSSF
+2009-10-0140,Rivoli United,Kirk Ramsey,52,,normal,RSSSF
+2009-10-0141,Village United,Troy Smith,2,,penalti,RSSSF
+2009-10-0142,Humble Lion,Denzil Watson,58,,normal,RSSSF
+2009-10-0144,Arnett Gardens,Newton Sterling,54,,normal,RSSSF
+2009-10-0145,Arnett Gardens,Lennox Creary,78,,normal,RSSSF
+2009-10-0145,Sporting Central Academy,Kaydian Wynter,6,,normal,RSSSF
+2009-10-0147,Rivoli United,Devon Powell,52,,normal,RSSSF
+2009-10-0148,Tivoli Gardens,Jameel Thompson,36,,normal,RSSSF
+2009-10-0149,Village United,Troy Smith,6,,normal,RSSSF
+2009-10-0149,Village United,Troy Smith,14,,penalti,RSSSF
+2009-10-0149,Village United,Omar Allen,31,,normal,RSSSF
+2009-10-0150,Harbour View,Kavin Bryan,34,,normal,RSSSF
+2009-10-0150,Harbour View,Andre Fagan,40,,normal,RSSSF
+2009-10-0150,Harbour View,Marcelino Blackburn,89,,normal,RSSSF
+2009-10-0150,Saint George's,Jermaine Taylor,48,,normal,RSSSF
+2009-10-0151,Tivoli Gardens,Navion Boyd,38,,penalti,RSSSF
+2009-10-0152,Boys' Town,George Vernal,15,,normal,RSSSF
+2009-10-0152,Portmore United,Carlington Smith,17,,normal,RSSSF
+2009-10-0152,Portmore United,Mario Swaby,36,,normal,RSSSF
+2009-10-0153,August Town,Daniel Shaw,12,,penalti,RSSSF
+2009-10-0153,August Town,Fabian Dawkins,85,,normal,RSSSF
+2009-10-0153,Saint George's,Delroy James,74,,normal,RSSSF
+2009-10-0154,Sporting Central Academy,Hughan Gray,3,,normal,RSSSF
+2009-10-0154,Humble Lion,Denzil Watson,34,,normal,RSSSF
+2009-10-0156,Waterhouse,Vincent Earle,75,,normal,RSSSF
+2009-10-0156,Harbour View,Rafiek Thomas,23,,normal,RSSSF
+2009-10-0156,Harbour View,Jermaine Hue,45,1,normal,RSSSF
+2009-10-0156,Harbour View,Andre Fagan,90,4,normal,RSSSF
+2009-10-0158,August Town,Daniel Shaw,66,,normal,RSSSF
+2009-10-0158,August Town,Devon Haughton,90,3,penalti,RSSSF
+2009-10-0158,Harbour View,Kavin Bryan,48,,normal,RSSSF
+2009-10-0159,Village United,Dino Williams,78,,normal,RSSSF
+2009-10-0160,Arnett Gardens,Newton Sterling,25,,normal,RSSSF
+2009-10-0161,Tivoli Gardens,Dane Kelly,50,,normal,RSSSF
+2009-10-0161,Tivoli Gardens,Jameel,67,,normal,RSSSF
+2009-10-0161,Tivoli Gardens,Roland Dean,81,,normal,RSSSF
+2009-10-0161,Tivoli Gardens,Roland Dean,84,,normal,RSSSF
+2009-10-0162,Saint George's,Richard Watson,21,,normal,RSSSF
+2009-10-0162,Saint George's,Dwayne Holmes,50,,penalti,RSSSF
+2009-10-0162,Waterhouse,Nicholy Finlayson,31,,normal,RSSSF
+2009-10-0162,Waterhouse,Kemar Thomas,66,,normal,RSSSF
+2009-10-0163,Humble Lion,Omando McCleod,22,,normal,RSSSF
+2009-10-0163,Humble Lion,Omando McCleod,68,,normal,RSSSF
+2009-10-0163,Humble Lion,Denzil Watson,62,,normal,RSSSF
+2009-10-0163,Humble Lion,Kirk Duckworth,89,,normal,RSSSF
+2009-10-0163,Rivoli United,Kemar Brown,30,,normal,RSSSF
+2009-10-0164,Harbour View,Kavin Bryan,51,,normal,RSSSF
+2009-10-0164,Harbour View,Andre Fagan,83,,normal,RSSSF
+2009-10-0165,Saint George's,Dwayne Holmes,20,,penalti,RSSSF
+2009-10-0166,Tivoli Gardens,Roland Dean,45,,normal,RSSSF
+2009-10-0166,Tivoli Gardens,Roland Dean,70,,normal,RSSSF
+2009-10-0166,Tivoli Gardens,Keammar Daley,54,,normal,RSSSF
+2009-10-0166,Tivoli Gardens,Keammar Daley,74,,normal,RSSSF
+2009-10-0166,Boys' Town,Anthony Bennett,8,,normal,RSSSF
+2009-10-0167,Village United,Dean-Paul Grandison,27,,contra,RSSSF
+2009-10-0168,Waterhouse,Kemar Thomas,52,,normal,RSSSF
+2009-10-0168,Arnett Gardens,Newton Sterling,83,,normal,RSSSF
+2009-10-0169,Arnett Gardens,Dennis McKinley,67,,normal,RSSSF
+2009-10-0171,Rivoli United,Valentine Gardner,1,,normal,RSSSF
+2009-10-0171,Rivoli United,Devon Hodges,10,,penalti,RSSSF
+2009-10-0171,Rivoli United,Kirk Ramsey,78,,normal,RSSSF
+2009-10-0171,Harbour View,Marcelino Blackburn,4,,penalti,RSSSF
+2009-10-0171,Harbour View,Andre Fagan,70,,normal,RSSSF
+2009-10-0172,Portmore United,Tremaine Stewart,27,,normal,RSSSF
+2009-10-0173,Tivoli Gardens,Navion Boyd,45,,normal,RSSSF
+2009-10-0174,Humble Lion,Zico Herrera,74,,normal,RSSSF
+2009-10-0175,Arnett Gardens,William Richards,3,,normal,RSSSF
+2009-10-0175,Boys' Town,Shane Edwards,73,,normal,RSSSF
+2009-10-0176,Humble Lion,Omondo McCleod,89,,normal,RSSSF
+2009-10-0176,Village United,Troy Smith,26,,penalti,RSSSF
+2009-10-0176,Village United,Dino Williams,73,,normal,RSSSF
+2009-10-0177,Harbour View,Rafeik Thomas,51,,normal,RSSSF
+2009-10-0177,Harbour View,John Ross-Edwards,65,,normal,RSSSF
+2009-10-0178,August Town,Nicholas Smith,35,,normal,RSSSF
+2009-10-0179,Portmore United,Roen Nelson,20,,normal,RSSSF
+2009-10-0180,Rivoli United,Calbert Coke,90,4,normal,RSSSF
+2009-10-0181,Village United,Dino Williams,32,,normal,RSSSF
+2009-10-0181,Village United,Troy Smith,69,,penalti,RSSSF
+2009-10-0181,Arnett Gardens,Kevin Wilson,13,,penalti,RSSSF
+2009-10-0181,Arnett Gardens,Newton Sterling 1-2,,,normal,RSSSF
+2009-10-0182,Boys' Town,Dean Thompson,64,,normal,RSSSF
+2009-10-0183,Harbour View,Rafeik Thomas,4,,normal,RSSSF
+2009-10-0183,Humble Lion,Roberto Fletcher,22,,normal,RSSSF
+2009-10-0186,Tivoli Gardens,Jerry Walters,13,,normal,RSSSF
+2009-10-0186,Tivoli Gardens,Navion Boyd,42,,normal,RSSSF
+2009-10-0186,Tivoli Gardens,Jameel Thompson,43,,normal,RSSSF
+2009-10-0189,Portmore United,Ricardo Cousins,10,,normal,RSSSF
+2009-10-0189,Saint George's,Dwayne Holmes,52,,normal,RSSSF
+2009-10-0190,Tivoli Gardens,Keammar Daley,74,,normal,RSSSF
+2009-10-0190,Tivoli Gardens,Jermaine Ricketts,84,,normal,RSSSF
+2009-10-0191,Village United,Dino Williams,18,,normal,RSSSF
+2009-10-0191,Village United,Delroy Ellis,82,,normal,RSSSF
+2009-10-0191,Harbour View,Andre Fagan,84,,normal,RSSSF
+2009-10-0192,Waterhouse,Jonathan Williams,67,,normal,RSSSF
+2009-10-0193,Boys' Town,Rohan Amos,6,,contra,RSSSF
+2009-10-0193,Waterhouse,Kenardo Forbes,3,,normal,RSSSF
+2009-10-0193,Waterhouse,Kenardo Forbes,41,,normal,RSSSF
+2009-10-0193,Waterhouse,Nicholi Finlayson,15,,normal,RSSSF
+2009-10-0194,Harbour View,Dicoy Williams,90,1,normal,RSSSF
+2009-10-0194,Harbour View,Jahmali Spence,90,4,normal,RSSSF
+2009-10-0194,Arnett Gardens,Newton Sterling,33,,normal,RSSSF
+2009-10-0196,Portmore United,Carlington Smith,31,,normal,RSSSF
+2009-10-0197,Sporting Central Academy,Andre Allen 31s,,,normal,RSSSF
+2009-10-0197,Sporting Central Academy,JeVaughn Watson,61,,normal,RSSSF
+2009-10-0197,Sporting Central Academy,François Swaby,73,,normal,RSSSF
+2009-10-0197,Sporting Central Academy,LeVaughn Williams,83,,normal,RSSSF
+2009-10-0198,Saint George's,Jermaine Taylor,44,,normal,RSSSF
+2009-10-0198,Village United,Troy Smith,52,,penalti,RSSSF
+2009-10-0199,Tivoli Gardens,Navion Boyd,23,,normal,RSSSF
+2009-10-0199,Tivoli Gardens,Keammar Daley,88,,normal,RSSSF
+2009-10-0200,Harbour View,Lovel Palmer,13,,normal,RSSSF
+2013-14-0203,Waterhouse,Romario Campbell,43,,normal,RSSSF
+2013-14-0203,Waterhouse,Damarley Samuels,81,,normal,RSSSF
+2013-14-0203,Montego Bay United,Dino Williams,26,,normal,RSSSF
+2013-14-0203,Montego Bay United,Dino Williams,58,,normal,RSSSF
+2013-14-0203,Montego Bay United,Dino Williams,78,,normal,RSSSF
+2013-14-0203,Montego Bay United,Omar Gordon,64,,normal,RSSSF
+2013-14-0203,Montego Bay United,Omar Gordon,69,,normal,RSSSF
+2014-15-0205,Arnett Gardens,Andre Clennon,58,,normal,RSSSF
+2014-15-0205,Arnett Gardens,Leon Strickland,64,,normal,RSSSF
+2016-17-0212,Arnett Gardens,Ranike Anderson,55,,normal,RSSSF
+2016-17-0212,Arnett Gardens,Marvin Morgan,65,,normal,RSSSF
+2016-17-0212,Portmore United,Maalique Foster,2,,normal,RSSSF
+2018-19-0208,Portmore United,Ricardo Morris,57,,normal,RSSSF

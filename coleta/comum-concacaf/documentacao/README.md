@@ -13,7 +13,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Guatemalteco | 101 (1942/43–2026 Clausura) | 48 | 6836 | 2991 | 0 | 73 | 48 / 3 | sim | 85c4da52 | 0 | [gua-1](gua-1.md) |
 | Campeonato Salvadorenho | 111 (1926–2026 Clausura) | 52 | 6026 | 2788 | 0 | 71 | 51 / 1 | sim | 85c4da52 | 0 | [slv-1](slv-1.md) |
 | Campeonato Panamenho | 66 (1988–2026 Clausura) | 15 | 4520 | 1668 | 0 | 33 | 44 / 3 | sim | 85c4da52 | 0 | [pan-1](pan-1.md) |
-| Campeonato Canadense | 15 (1983–2026) | 0 | 922 | 3 | 0 | 28 | 7 / 0 | não | — | 0 | [can-1](can-1.md) |
+| Campeonato Canadense | 15 (1983–2026) | 0 | 922 | 3 | 0 | 28 | 7 / 0 | sim | 164164dc | 0 | [can-1](can-1.md) |
+| Campeonato Jamaicano | 52 (1973/74–2025/26) | 18 | 5460 | 2457 | 0 | 60 | 16 / 10 | não | — | 0 | [jam-1](jam-1.md) |
 
 ## Pendências de todas as competições
 
@@ -54,9 +55,13 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **can-1:** Quase sem autores de gol: as páginas da CPL trazem só a lista de artilheiros da temporada, não os autores por jogo.
 - **can-1:** CPL 2026 só do ogol: conferir com a página da RSSSF quando ela sair.
 - **can-1:** Fora do can-1 (decisão de 25/11): a National Soccer League (1922-1997) e as ligas que a seguiram (1998-2025), regionais (Toronto); podem entrar na fase 4.
+- **jam-1:** 1973/74 a 1996/97: só as finais (6 anos) ou só o campeão e o vice; a RSSSF não tem a fase de liga (e não tem página de 1985/86 a 1995/96). Fonte que resolveria: Gleaner / Jamaica Observer da época ou a JFF.
+- **jam-1:** 1998/99 a 2002/03: jogos só com o resultado (sem placar) na página, fora dos jogos; 2011/12 só com a tabela.
+- **jam-1:** Hazard United de May Pen separado do Portmore United (regra do plano); a RSSSF conta os 8 títulos juntos.
+- **jam-1:** A ESPN não cobre a liga; o ogol tem a liga (`/competicao/liga-jamaicana`) e pode completar hora e data num passo futuro.
 
 ## Próximas competições
 
-- Pelo plano único (`docs/coleta/plano-de-coleta.md`, 25/11/2026): fase 1, a 1ª divisão de todas as federações da CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é a Jamaica (`jam-1`); depois Curaçao, Haiti, Trinidad e Tobago... Antes de cada uma, o escopo ao Guilherme.
+- Pelo plano único (`docs/coleta/plano-de-coleta.md`, 25/11/2026): fase 1, a 1ª divisão de todas as federações da CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é Curaçao (`cuw-1`); depois Haiti, Trinidad e Tobago, Suriname... Antes de cada uma, o escopo ao Guilherme.
 - Depois, a fase 2 (copas nacionais), a fase 3 (2ªs divisões) e a fase 4 (o resto), pelo mesmo ranking.
 - A MLS 2026 entra na `usa-1` depois da final (18/12/2026).

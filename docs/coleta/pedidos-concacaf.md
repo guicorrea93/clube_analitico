@@ -347,3 +347,28 @@ Para o agente 1 (banco e painel) e para o agente de revisão.
 7. **Onde a revisão deve olhar primeiro:** a CPL 2026 (só do ogol, conferir com a RSSSF quando sair); a classificação de 1983
    (temporada abandonada) e de 2019 (primavera e outono somados); a identidade Vancouver 86ers = Vancouver Whitecaps.
 8. **Próxima competição:** Jamaica (`jam-1`), com o escopo antes.
+
+## Recado de fim de coleta — jam-1 — 02/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Jamaicano (`jam-1`), 52 edições: a National League, hoje Jamaica Premier League, de
+   1973/74 a 2025/26, como a lista da RSSSF (`jamchamp.html`, 50 títulos); 1978/79 e 2019/20 (abandonadas) sem campeão.
+   5.460 jogos, 60 clubes, 12.941 gols (2.457 com autor), sem cartões. Fonte: RSSSF (a ESPN não cobre a liga). Campeão e
+   vice batem com a lista em todas as edições.
+2. **Commit:** o deste recado (`Coleta CONCACAF: Campeonato Jamaicano (jam-1), 52 edições`).
+3. **Teste de carga:** `jam-1: 52 edições, 5460 jogos, 60 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/jam-1/pacote/`;
+   - **país novo: Jamaica (`JAM`)**, em `paises.csv`; **baixar a bandeira** (não há `painel/bandeiras/jm.png`);
+   - 18 edições sem jogos (até 1996/97, fora as seis com a final; 1978/79; 2011/12 só com a tabela);
+   - a fase "Final de turno" (finais de meio de temporada, 2001-2011) não conta na tabela.
+5. **Decisões** (02/12, ok do Guilherme: "sim"): só a National League; o All-Island Championship (1933/34, 1951/52) fora;
+   abandonadas sem campeão. Clubes: pela regra do plano, o Hazard United de May Pen (até 2000/01, campeão de 1992/93) é outro
+   clube que o Portmore United (Hazard United em Portmore 2001-2003) — a RSSSF conta 8 títulos juntos, aqui 1 + 7; Seba United
+   = Montego Bay United; homônimos com a cidade (Santos de Kingston, Benfica de Lime Hall, Waterside de Kingston).
+6. **O que não deu para coletar:** a fase de liga até 1996/97 (sem páginas de 1985/86 a 1995/96; fonte: Gleaner / Jamaica
+   Observer ou a JFF); os jogos só com o resultado de 1998/99 a 2002/03; a fase regular de 2011/12; hora, estádio e cartões.
+7. **Onde a revisão deve olhar primeiro:** 1999/00 (a página avisa que faltam jogos), 2003/04 e 2004/05 (pontos que a página
+   diz não fecharem), 2010/11 (dois jogos Tivoli x Benfica faltando); a divisão Hazard United / Portmore United.
+8. **Próxima competição:** Curaçao (`cuw-1`), com o escopo antes.

@@ -50,7 +50,8 @@ a partir dos pacotes, do código e dos relatórios). Rode depois de toda importa
 | `gua-1` Guatemalteco | 101 (1942/43–2026 Clausura) | 6.836 | 73 | 7fd2f61 (no GitHub) | sim |
 | `slv-1` Salvadorenho | 111 (1926–2026 Clausura) | 6.026 | 71 | f343c14f (no GitHub) | sim |
 | `pan-1` Panamenho | 66 (1988–2026 Clausura, com 2 da LINFUNA) | 4.520 | 33 | 83c08786 (no GitHub) | sim |
-| `can-1` Canadense | 15 (CPSL 1983, CSL 1987–1992, CPL 2019–2026) | 922 | 28 | sem commit (espera o ok) | não |
+| `can-1` Canadense | 15 (CPSL 1983, CSL 1987–1992, CPL 2019–2026) | 922 | 28 | 164164dc (no GitHub) | sim |
+| `jam-1` Jamaicano | 52 (1973/74–2025/26) | 5.460 | 60 | sem commit (espera o ok) | não |
 
 Gols, cartões, conferência e cobertura: `documentacao/README.md` e uma ficha por competição.
 
@@ -72,12 +73,12 @@ A ordem não muda depois, mesmo que o ranking mude.
 |---|---|---|---|
 | 1 | México (13) | `mex-1` | pronto, no banco |
 | 2 | EUA (16) | `usa-1` | pronto, no banco (falta a MLS 2026, depois de 18/12) |
-| 3 | Canadá (25) | `can-1` | pronto em 25/11 (espera o ok do commit) |
+| 3 | Canadá (25) | `can-1` | pronto, no banco |
 | 4 | Panamá (45) | `pan-1` | pronto, no banco |
 | 5 | Costa Rica (55) | `crc-1` | pronto, no banco |
-| 6 | Jamaica (67) | `jam-1` | **próxima** (escopo antes) |
+| 6 | Jamaica (67) | `jam-1` | pronto em 02/12 (espera o ok do commit) |
 | 7 | Honduras (68) | `hon-1` | pronto, no banco |
-| 8 | Curaçao (81) | `cuw-1` | |
+| 8 | Curaçao (81) | `cuw-1` | **próxima** (escopo antes) |
 | 9 | Haiti (86) | `hai-1` | |
 | 10 | Guatemala (97) | `gua-1` | pronto, no banco |
 | 11 | El Salvador (101) | `slv-1` | pronto, no banco |
@@ -116,8 +117,9 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
 2. **Correção do plano (seção 2.3), 25/11:** o leitor comum (`rsssf_concacaf.py`) passou a juntar os autores de gol em duas
    linhas (como o `rsssf_sul.py`, a0222fa9); as sete ligas foram reimportadas e os totais comparados (recado em
    `docs/coleta/pedidos-concacaf.md`).
-3. **Canadá (`can-1`):** pronto em 25/11 (teste de carga OK); espera o ok do commit e do push.
-4. **Próxima: Jamaica (`jam-1`)**, com o escopo antes. Depois, pelo ranking: Curaçao, Haiti, Trinidad e Tobago...
+3. **Canadá (`can-1`):** no GitHub (164164dc) e no banco.
+4. **Jamaica (`jam-1`):** pronto em 02/12 (teste de carga OK); espera o ok do commit e do push.
+   **Próxima: Curaçao (`cuw-1`)**, com o escopo antes. Depois, pelo ranking: Haiti, Trinidad e Tobago, Suriname...
 5. **MLS 2026:** entra na `usa-1` depois da final (18/12/2026).
 6. Ficar de olho em `docs/coleta/pedidos-concacaf.md`: respostas do agente 1 e pedidos da revisão.
 
@@ -159,6 +161,19 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   "Santos Laguna"; os outros "América" levam a cidade. Conferir sempre o banco e os `data/coleta/*/pacote/clubes.csv`.
 - As armadilhas da RSSSF, da ESPN e do ogol já vistas na América do Sul estão na seção 6 de
   `coleta/comum-sulamerica/COMECE-AQUI.md`.
+
+**Vistas na Jamaica (02/12):**
+- **Páginas antigas (até 1996/97) misturam a liga de Kingston (KSAFA)** e trazem da National League no máximo a final:
+  `edicoes.FINAIS` diz o trecho de cada final; a página `jam83` é a temporada de 1983/84 (nota da lista de campeões).
+- **Título da liga muda com o patrocinador** ("Craven "A" National Premier League", "Wray & Nephew...", "Jamaica Premier
+  League"); o índice do alto da página repete o título: vale o último antes do primeiro jogo (`edicoes._trecho`). A 2ª
+  divisão vem na mesma página ("Tier Two", "Tier II", "Second Level"): fim do trecho.
+- **"End of Round 1 Final"** (finais de turno que davam pontos de bônus, 2001-2011): fase "Final de turno", só o jogo logo
+  abaixo do título (`ler_rsssf.ler` devolve os de baixo à fase de antes).
+- **Fases da liga** ("First Stage ('Round One')", "Third Round (penultimate stage)", "Championship Playoff",
+  "Championhip Group" [sic]): nomes em `ler_rsssf.FASES`; a conferência testa as somas das fases.
+- **Apóstrofo antes do "s"** ("St George's 1-1 Reno"): o leitor comum não lê a linha; `linhas()` troca por "Georges".
+- **Jogos só com o resultado** ("bt", "lt", "[away win]", "[draw]"): ficam fora, com a explicação no relatório.
 
 **Vistas no Canadá (25/11):**
 - **A ESPN não tem a CPL** (não há `can.1`); o **ogol** tem as edições da CPL completas (códigos em `edicoes._OGOL`): entra
@@ -280,6 +295,10 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   das ligas regionais, não uma liga; a RSSSF a lista à parte da Liga Nacional (`hondchamp.html`); a liga e a FENAFUTH não
   reconhecem esses títulos (há só um pedido do Olimpia, sem decisão); e quase não há dados (vários anos sem vice, nenhuma
   tabela). Se um dia entrar, como competição própria, não dentro do `hon-1`.
+- **Jamaica (02/12, ok do Guilherme: "sim"):** a National League / Jamaica Premier League de 1973/74 a 2025/26, como a lista
+  da RSSSF (50 títulos); 1978/79 e 2019/20 (abandonadas) sem campeão; 1981/82 e 2020/21 sem edição; o All-Island Championship
+  (1933/34, 1951/52) fora. Identidade: pela regra do plano (mudança de cidade = outro clube), o Hazard United de May Pen (até
+  2000/01) é outro clube que o Portmore United (Hazard United em Portmore 2001-2003); a RSSSF conta os 8 títulos juntos.
 - **Canadá (25/11, ok do Guilherme: "sim"):** as três ligas profissionais nacionais que a RSSSF junta como o topo do
   futebol canadense: CPSL 1983, CSL 1987-1992 e CPL 2019-2026 (15 edições). Ficam fora a National Soccer League (1922-1997)
   e as que a seguiram (1998-2025), de clubes quase só de Toronto (regionais; fase 4, se um dia entrarem); o Canadian
