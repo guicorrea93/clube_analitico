@@ -1,0 +1,15 @@
+{
+ "slug": "bra-mt-1",
+ "nome": "Campeonato Mato-Grossense",
+ "nome_curto": "Mato-Grossense",
+ "tipo": "estadual",
+ "nivel": 1,
+ "pais": "BRA",
+ "regiao": "MT",
+ "confederacao": "CONMEBOL",
+ "observacao": "1ª divisão de Mato Grosso, de 1936 a 2026 (não houve campeonato em 1939, 1940 e 1946). De 1936 a 1978 o estado ainda não estava dividido (os clubes de Campo Grande jogam aqui). 1944 não teve campeão. Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.",
+ "rotulo_painel": "Mato-Grossense",
+ "menu_painel": "Mato-Grossense",
+ "do_painel": "do Mato-Grossense",
+ "o_painel": "o Mato-Grossense"
+}

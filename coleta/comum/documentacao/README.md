@@ -21,7 +21,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Baiano | 122 (1905–2026) | 7359 | 2897 | 0 | 74 | 241 / 121 | sim (122 edições, 7359 jogos) | 5 | [bra-ba-1](bra-ba-1.md) |
 | Campeonato Pernambucano | 112 (1915–2026) | 8749 | 2273 | 0 | 71 | 241 / 132 | sim (112 edições, 8749 jogos) | 5 | [bra-pe-1](bra-pe-1.md) |
 | Campeonato Alagoano | 105 (1918–2026) | 4029 | 2924 | 0 | 52 | 113 / 69 | sim (105 edições, 4029 jogos) | 5 | [bra-al-1](bra-al-1.md) |
-| Campeonato Paraense | 114 (1908–2026) | 4765 | 3581 | 0 | 66 | 239 / 149 | não | 5 | [bra-pa-1](bra-pa-1.md) |
+| Campeonato Paraense | 114 (1908–2026) | 4765 | 3581 | 0 | 66 | 239 / 149 | sim (114 edições, 4765 jogos) | 5 | [bra-pa-1](bra-pa-1.md) |
+| Campeonato Mato-Grossense | 88 (1936–2026) | 4024 | 2288 | 0 | 71 | 183 / 78 | não | 5 | [bra-mt-1](bra-mt-1.md) |
 
 Fora das fichas: `bra-serie-a-artilheiros` (artilheiros oficiais da Série A, 1937-2025, pedido do agente 1; `coleta/bra-serie-a-artilheiros/montar.py`, relatório `docs/coleta/bra-serie-a-artilheiros.md`). A Série A e a Série B são do agente 1 (`serie_b/`).
 
@@ -93,6 +94,11 @@ Fora das fichas: `bra-serie-a-artilheiros` (artilheiros oficiais da Série A, 19
 - **bra-pa-1:** Identidade: o "Grupo do Remo" (1913) é o Remo; o "Time Negra" (2009-2014) é o Carajás, como o ogol; o "Independente" dos anos 1987-2010 é o de Tucuruí. A revisar: Brasil, Brazil e Brasil Sport juntos (Brasil-PA).
 - **bra-pa-1:** Páginas: 2025 só traz o calendário (os jogos vêm do ogol); 2008 e outras perderam as letras acentuadas (rsssf_pa1.GRAFIAS: "guia" = Águia, "S o Raimundo"). O ogol tem jogos de 2001 em diante (sem 2010).
 - **bra-pa-1:** Tabelas divergentes a explicar (149, contra 239 que batem; a maioria nos turnos dos anos 1970-1990). Autores dos gols: 26%. Cartões: só jogo a jogo, pela ficha do ogol.
+- **bra-mt-1:** 26 edições sem jogos (16 anos sem página da RSSSF, de 1955 a 1993, e 10 páginas com uns poucos jogos soltos), só com campeão (lista da RSSSF) e vice (Wikipédia) (importar.PODIO_SEM_JOGOS). 1944 sem campeão (importar.SEM_CAMPEAO). 1936-1942 entram como oficiais (a Wikipédia começa em 1943).
+- **bra-mt-1:** Campeão: 1950 e 1960 pela RSSSF Brasil (a Wikipédia põe "ou"); 2002 "Esporte Clube Operário" (RSSSF), a Wikipédia dá o CEOV. Vice: 2001 dado à mão (o Mixto não foi à final); 1945, 1949 e 1979 pelas páginas (a Wikipédia dá outro); 1960 o Dom Bosco, o outro clube da disputa.
+- **bra-mt-1:** Identidade: o Operário de Várzea Grande pela lista de participantes de cada página e pela revisão CL-007 (CEOV até 1995 e em 2004; EC Operário 1996-2003; Operário FC Ltda, hoje Várzea Grande, 2005-2013). O Palmeiras de Cuiabá é o Mato Grosso EC (página de 1979). Operário, Comercial e Ubiratan de 1974-1978 com as fichas do MS. A revisar: o EC Operário em 2002-2003 (a CL-007 dizia 1996-2001) e o Atlético de 1984-1987 junto com o de 1949-1953.
+- **bra-mt-1:** Páginas: 1988 com data "03/04" e jogos só com "won"/"drew" (rsssf_mt1._al1988; os empates sem placar saem); 2024 só com o calendário (os jogos vêm do ogol); 2025 sem página. O ogol tem jogos de 2003 em diante.
+- **bra-mt-1:** Tabelas divergentes a explicar (78, contra 183 que batem; 2004 e 2007, com repescagem, e 1994). Autores dos gols: 21%. Cartões: só jogo a jogo, pela ficha do ogol.
 
 ## Próximas competições
 

@@ -9,7 +9,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Clubes:** 66; **artilheiros:** 74 temporadas com artilheiro (84 linhas, com empates).
 - **Classificação final:** 77 temporadas; **rodada a rodada:** 21 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2278 linhas.
-- **No banco (`db/futebol.db`):** não.
+- **No banco (`db/futebol.db`):** sim (114 edições, 4765 jogos).
 - **Observação da competição:** 1ª divisão do Pará, de 1908 a 2026 (não houve campeonato em 1909, 1911, 1912, 1935 e 1946). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
 ## 2. Fontes e regras

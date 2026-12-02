@@ -84,7 +84,8 @@ script. Os relatórios `docs/coleta/<slug>.md` continuam com o detalhe temporada
 | `bra-ba-1` Baiano | 122 (1905–2026; 23 sem jogos, só com campeão e vice) | 7.359 | 68d73a6e (27/11) | sim (agente 1) | OK (49 clubes novos) |
 | `bra-pe-1` Pernambucano | 112 (1915–2026; 1992 e 1993 sem jogos; 1991 só a final) | 8.749 | 2ed5b17f (27/11) | sim (agente 1) | OK (46 clubes novos) |
 | `bra-al-1` Alagoano | 105 (1918–2026; 57 sem jogos; 1953 dividido) | 4.029 | 74faf9c0 (27/11) | sim (agente 1) | OK (37 clubes novos) |
-| `bra-pa-1` Paraense | 114 (1908–2026; 37 sem jogos) | 4.765 | neste commit (02/12) | não; carregar | OK (47 clubes novos) |
+| `bra-pa-1` Paraense | 114 (1908–2026; 37 sem jogos) | 4.765 | 3932b8c0 (02/12) | sim (agente 1) | OK (47 clubes novos) |
+| `bra-mt-1` Mato-Grossense | 88 (1936–2026; 26 sem jogos, 1944 sem campeão) | 4.024 | neste commit (02/12) | não; carregar | OK (47 clubes novos) |
 | `bra-serie-a-artilheiros` | 70 edições da Série A (1937–2025) | — | a65c201 | sim (o agente 1 carregou) | — |
 
 Números por competição, sempre atualizados: `coleta/comum/documentacao/README.md`.
@@ -120,8 +121,8 @@ As 27 posições foram conferidas no PDF.
 | 9 | BA | 23.642 | `bra-ba-1` Baiano | **pronto** (68d73a6e, 27/11; no banco) |
 | 10 | PE | 14.158 | `bra-pe-1` Pernambucano | **pronto** (2ed5b17f, 27/11; no banco) |
 | 11 | AL | 12.240 | `bra-al-1` Alagoano | **pronto** (74faf9c0, 27/11; no banco) |
-| 12 | PA | 10.710 | `bra-pa-1` Paraense | **pronto** (02/12; falta o agente 1 carregar) |
-| 13 | MT | 9.346 | `bra-mt-1` Mato-Grossense | falta |
+| 12 | PA | 10.710 | `bra-pa-1` Paraense | **pronto** (3932b8c0, 02/12; no banco) |
+| 13 | MT | 9.346 | `bra-mt-1` Mato-Grossense | **pronto** (02/12; falta o agente 1 carregar) |
 | 14 | AM | 6.688 | `bra-am-1` Amazonense | falta |
 | 15 | RN | 6.131 | `bra-rn-1` Potiguar | falta |
 | 16 | PB | 5.507 | `bra-pb-1` Paraibano | falta |
@@ -144,7 +145,23 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
 1. **Mineiro (`bra-mg-1`), Gaúcho (`bra-rs-1`), Paranaense (`bra-pr-1`) e Cearense (`bra-ce-1`) feitos em 25/11.**
    Gaúcho de 1918 incluído como edição sem jogos (25/11). Goiano (`bra-go-1`) feito em 25/11, Catarinense (`bra-sc-1`)
    em 27/11, Baiano (`bra-ba-1`), Pernambucano (`bra-pe-1`) e Alagoano (`bra-al-1`) em 27/11, Paraense (`bra-pa-1`)
-   em 02/12. Próximo: o Mato-Grossense (`bra-mt-1`), 13º do RNF; pesquisa e escopo antes, com o ok do Guilherme.
+   em 02/12, Mato-Grossense (`bra-mt-1`) em 02/12. Próximo: o Amazonense (`bra-am-1`), 14º do RNF; pesquisa e escopo
+   antes, com o ok do Guilherme.
+   **Escopo do Mato-Grossense, aprovado pelo Guilherme em 02/12:**
+   - 1936 a 2026, 88 edições (a conta da RSSSF Brasil, que segue o livro "História do Campeonato Matogrossense
+     1936-2018"). 1936-1942 entram como oficiais (a Wikipédia em português começa em 1943; os 24 títulos do Mixto que a
+     Assembleia de MT citou em 2025 só fecham com o de 1937).
+   - De 1936 a 1978 o estado não estava dividido: Operário e Comercial de Campo Grande jogam aqui. O Sul-Mato-Grossense
+     (`bra-ms-1`) começa em 1979.
+   - Ficam de fora 1929 (não oficial), 1939, 1940 e 1946 (não disputados pela RSSSF Brasil; a Wikipédia e a lista antiga da
+     RSSSF dão o Atlético em 1946) e 2027.
+   - 1944 entra com os jogos e sem campeão (jogo decisivo abandonado; como o Catarinense de 1933).
+   - 1950 (Paulistano) e 1960 (Atlético): campeão da RSSSF Brasil, com nota (a Wikipédia põe "ou").
+   - Vice pela Wikipédia (a lista da RSSSF não traz). Edições sem jogos, só com campeão e vice: 16 anos sem página da
+     RSSSF e 10 páginas com uns poucos jogos soltos (26 edições); o ogol só tem jogos de 2003 em diante (cobre 2024,
+     página só com o calendário, e 2025, sem página).
+   - Fontes: RSSSF Brasil (`tablesfq/mt{ano}.htm`), ogol ("campeonato-mato-grossense") e Wikipédia ("Campeonato
+     Mato-Grossense de Futebol").
    **Escopo do Paraense, aprovado pelo Guilherme em 02/12:**
    - 1908 a 2026, 114 edições (a conta da RSSSF e da Wikipédia). Nenhum título dividido, anulado ou de liga rival.
    - Ficam de fora 1906 (torneio não oficial, sem campeão), 1907, 1909, 1911, 1912, 1935 e 1946 (não disputados) e 2027
@@ -561,6 +578,21 @@ mais de uma fase" (Paulista 1996 e 1997, A2 1996 e 2013) é do carregador e já 
   a linha sai (`pacote.ARTILHEIRO_FORA`).
 - **Turnos "1st Stage"/"3th Stage"** e o fim dos turnos em "Super Stage", "Championship..." e "HEXAGONAL": de 90 para 69
   tabelas divergentes.
+
+**Mato-Grossense (o que valeu aprender)**
+- **Estado dividido** (1979): de 1936 a 1978 os clubes de Campo Grande e de Dourados jogam aqui, com a ficha do MS
+  (`NOME_CODIGO`, `clubes_mt1.DE_OUTRAS_COLETAS`); as páginas marcam a cidade ("Operário/CG", "Operário(VG)",
+  "Operario D"): `GRAFIAS` antes do casamento.
+- **O mesmo nome curto para clubes que se sucedem** (o Operário de Várzea Grande: CEOV, EC Operário, Operário FC Ltda): a
+  lista de participantes de cada página diz qual é; `NOME_ANO` por faixa de anos, de acordo com a revisão (CL-007).
+- **O ogol pode trocar um clube por outro num ano com poucos jogos** (2002: 8 jogos, o "Sorriso EC" no lugar do Arsenal
+  e o casamento mandou o Dom Bosco para o Sorriso EC): conferir o casamento de todos os anos (`mapa_mt.py`, no scratchpad).
+- **Edição com jogos e sem campeão** (1944, jogo abandonado): `importar.SEM_CAMPEAO`; a lista da RSSSF escreve "no
+  champion" (o leitor da lista agora pula "no").
+- **"Stage final(s)"** é a final de uma fase ou da repescagem, não do campeonato: `rsssf_mt1.FASE_ANO` por ano; "1. TURNO"
+  em caixa alta também é turno (`fase_pt` sem caixa).
+- **A lista de artilheiros usa sufixos de cidade** ("Operário-VAZ", "Comercial-CPE") e pode errar o clube: as páginas do
+  ano desempatam (`pacote.ARTILHEIRO_CLUBE`).
 
 **Paraense (o que valeu aprender)**
 - **A lista de campeões da RSSSF pode trazer o vice** ("1908 - União Esportiva (Belém)  Sport Club do Pará (Belém)"):

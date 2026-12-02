@@ -1561,3 +1561,69 @@ relatório ano a ano: `docs/coleta/bra-pa-1.md`.
    - as grafias corrigidas à mão (`rsssf_pa1.GRAFIAS`) e os clubes "rs-pa1-...";
    - as 149 tabelas divergentes.
 8. **Próximo campeonato:** Mato-Grossense (`bra-mt-1`), 13º do ranking da CBF; escopo antes, só com o ok do Guilherme.
+
+## Recado de fim de coleta — bra-mt-1 — 02/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão. Ficha completa: `coleta/comum/documentacao/bra-mt-1.md`;
+relatório ano a ano: `docs/coleta/bra-mt-1.md`.
+
+1. **O que foi feito:** Campeonato Mato-Grossense (1ª divisão), escopo aprovado pelo Guilherme em 02/12.
+   - 88 edições, de 1936 a 2026, a conta da RSSSF Brasil (que segue o livro "História do Campeonato Matogrossense
+     1936-2018"). 1936-1942 entram como oficiais; a Wikipédia em português começa em 1943.
+   - De 1936 a 1978 o estado ainda não estava dividido: os clubes de Campo Grande e de Dourados jogam aqui.
+   - Ficam de fora 1929 (não oficial), 1939, 1940 e 1946 (não disputados pela RSSSF Brasil) e 2027.
+   - **1944 entra com os jogos e sem campeão** (jogo decisivo abandonado; campeão e vice vazios).
+   - **26 edições sem jogos**, só com campeão (lista da RSSSF) e vice (Wikipédia): 16 anos sem página da RSSSF (1955-1993)
+     e 10 páginas com uns poucos jogos soltos.
+   - 4.024 jogos, 71 clubes (47 novos no banco), 2.288 gols com autor (de 11.039), nenhum cartão e 81 linhas de artilheiro.
+   - Tabelas publicadas: 183 fecham com os jogos e 78 divergem.
+   - Fontes:
+     - RSSSF Brasil (`tablesfq/mt{ano}.htm`; campeão em `mtcamp.htm`). 2024 só traz o calendário e 2025 não tem página:
+       os jogos vêm do ogol;
+     - ogol ("campeonato-mato-grossense"), com os calendários em `data/cache/ogol-bra-mt-1/`. Tem jogos de 2003 a 2026
+       (2002 com 8);
+     - Wikipédia em português: o artigo "Campeonato Mato-Grossense de Futebol" (campeão, vice, 3º e 4º de 1943 em diante).
+   - O campeão bate com a RSSSF em todas as edições; com a Wikipédia, fora os casos do item 5.
+2. **Commit:** o deste recado (`Coleta Mato-Grossense (bra-mt-1): 88 edições, 4.024 jogos`).
+3. **Teste de carga:** `bra-mt-1: 88 edições, 4024 jogos, 47 clubes novos -> OK`. O carregador ignora a tabela por rodada
+   em 2004 e 2007 (mais de uma fase).
+4. **Pedidos ao banco e ao painel:**
+   - **Carregar `bra-mt-1`.** `competicao.json`: `tipo` estadual, `nivel` 1, `regiao` MT, `rotulo_painel`
+     "Mato-Grossense".
+   - **Edição sem campeão:** 1944 (como o Catarinense de 1933). O painel já aceita.
+   - **Nomes:** nenhum nome que já existia mudou e nenhum se repete no cadastro comum. Fichas que já estavam no cadastro:
+     - Operário-MS (3374), Comercial-MS (3200) e Ubiratan (20123) de 1974 a 1978;
+     - os três Operários de Várzea Grande (CEOV Operário 36613, EC Operário-MT e Operário-MT 3373, hoje Várzea Grande),
+       pela revisão CL-007.
+   - **Clubes novos de Mato Grosso do Sul** (UF MS): SEI, Industriária, Operário de Dourados e XXI de Abril, de 1976-1978.
+   - **Ficha comum (`registro.FICHA_COMUM`):** nada novo.
+5. **Decisões:**
+   - **Que eu tomei:**
+     - campeão de 1950 (Paulistano) e de 1960 (Atlético) pela RSSSF Brasil; a Wikipédia põe "ou". Vice de 1960: o Dom
+       Bosco, o outro clube da disputa;
+     - vice de 2001: o União (o Mixto não foi à 2ª partida da final; a RSSSF e a Wikipédia dizem o mesmo);
+     - vice de 1945, 1949 e 1979 pela página da RSSSF; a Wikipédia dá outro clube (em 1945 e 1949, um clube que nem está
+       na página);
+     - campeão de 1973 pela lista da RSSSF e pela Wikipédia (CEOV); a página do ano dá o Operário de Campo Grande;
+     - o Operário de Várzea Grande pela lista de participantes de cada página: CEOV até 1995 e em 2004, EC Operário de
+       1996 a 2003, Operário FC Ltda de 2005 a 2013; de 2014 em diante as páginas e o ogol separam o CEOV do Operário FC;
+     - o Palmeiras de Cuiabá é o Mato Grosso EC (página de 1979: "Current name is Mato Grosso Esporte Clube"; ficha 15428);
+       o "Mato Grosso" de 1999 é outro clube (os dois jogam aquele ano);
+     - Arsenal (2002) e Atlético Sorriso (2004) são clubes de Sorriso separados do Sorriso EC (o ogol os junta);
+     - turnos (1984, 1986, 1988, 1999, 2006, 2008): o turno vai na frente das fases. As repescagens de 2004 e 2007 têm a
+       fase "Repescagem".
+   - **Que esperam o Guilherme:** nenhuma.
+6. **O que não deu e pendências:**
+   - **Campeão de 2002:** a RSSSF dá o "Esporte Clube Operário", e a Wikipédia e o ogol, o CEOV. Ficou o EC Operário.
+   - **EC Operário em 2002-2003:** a CL-007 dava 1996-2001; as páginas de 2002 e 2003 dizem "Esporte Clube Operário".
+     O Operário FC Ltda é de agosto de 2002. 1995: a página já diz "EC Operário", mas ficou o CEOV, como na Série C 1995.
+   - **Identidade a revisar:**
+     - o Atlético Matogrossense de 1949-1953 junto com o de 1984-1987;
+     - o Cáceres EC de 1977-2010 na ficha 22553 do ogol, que o ogol diz fundado em 2021.
+   - **1988:** dois empates sem placar ("drew") saíram.
+   - **Autores dos gols:** 21%.
+7. **Onde a revisão deve olhar primeiro:**
+   - o Operário de Várzea Grande ano a ano (`importar.NOME_ANO`);
+   - as 78 tabelas divergentes: 2004 e 2007 (repescagem), 1994, 2006 e as dos anos 1930-1950;
+   - as grafias corrigidas à mão (`rsssf_mt1.GRAFIAS`) e os clubes "rs-mt1-...".
+8. **Próximo campeonato:** Amazonense (`bra-am-1`), 14º do ranking da CBF; escopo antes, só com o ok do Guilherme.

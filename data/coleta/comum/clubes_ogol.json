@@ -65,6 +65,14 @@
    "bra-rs-1"
   ]
  },
+ "102877": {
+  "clube": "Juara",
+  "uf": "MT",
+  "cidade": "Juara",
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
  "104537": {
   "clube": "Altos",
   "uf": "PI",
@@ -249,7 +257,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-mt-1"
   ]
  },
  "13680": {
@@ -502,12 +511,29 @@
    "bra-al-1"
   ]
  },
+ "15424": {
+  "clube": "Nova Ubiratã",
+  "uf": "MT",
+  "cidade": "Nova Ubiratã",
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "15425": {
+  "clube": "Parecis",
+  "uf": "MT",
+  "cidade": "Campo Novo do Parecis",
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
  "15426": {
   "clube": "Ação",
   "uf": "MT",
   "cidade": "Santo Antonio de Leverger",
   "competicoes": [
-   "bra-serie-d"
+   "bra-serie-d",
+   "bra-mt-1"
   ]
  },
  "15427": {
@@ -515,7 +541,24 @@
   "uf": "MT",
   "cidade": "Rondonopólis",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-mt-1"
+  ]
+ },
+ "15428": {
+  "clube": "Mato Grosso EC",
+  "uf": "MT",
+  "cidade": "Cuiabá",
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "15429": {
+  "clube": "CRAC-MT",
+  "uf": "MT",
+  "cidade": "Campo Verde",
+  "competicoes": [
+   "bra-mt-1"
   ]
  },
  "15430": {
@@ -533,7 +576,16 @@
   "cidade": "Alto Araguaia",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-mt-1"
+  ]
+ },
+ "15432": {
+  "clube": "Tangará",
+  "uf": "MT",
+  "cidade": "Tangará da Serra",
+  "competicoes": [
+   "bra-mt-1"
   ]
  },
  "15433": {
@@ -541,7 +593,8 @@
   "uf": "MT",
   "cidade": "Sorriso",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-mt-1"
   ]
  },
  "15589": {
@@ -1045,7 +1098,8 @@
   "cidade": "Dourados",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-mt-1"
   ]
  },
  "20128": {
@@ -1391,6 +1445,14 @@
    "bra-sp-2"
   ]
  },
+ "22553": {
+  "clube": "Cáceres",
+  "uf": "MT",
+  "cidade": "Cáceres",
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
  "2257": {
   "clube": "Sport",
   "uf": "PE",
@@ -1462,6 +1524,14 @@
   "competicoes": [
    "bra-serie-d",
    "bra-copa-do-brasil"
+  ]
+ },
+ "231713": {
+  "clube": "Berga",
+  "uf": "MT",
+  "cidade": "Cuiabá",
+  "competicoes": [
+   "bra-mt-1"
   ]
  },
  "23231": {
@@ -1671,13 +1741,22 @@
    "bra-mg-1"
   ]
  },
+ "240424": {
+  "clube": "Sorriso FC",
+  "uf": "MT",
+  "cidade": "Sorriso",
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
  "240425": {
   "clube": "Nova Mutum",
   "uf": "MT",
   "cidade": "Nova Mutum",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-mt-1"
   ]
  },
  "240756": {
@@ -2122,6 +2201,22 @@
    "bra-copa-do-brasil"
   ]
  },
+ "260816": {
+  "clube": "Academia-MT",
+  "uf": "MT",
+  "cidade": "Rondonópolis",
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "260817": {
+  "clube": "Sport Sinop",
+  "uf": "MT",
+  "cidade": "Sinop",
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
  "2614": {
   "clube": "Anapolina",
   "uf": "GO",
@@ -2263,7 +2358,8 @@
   "uf": "MT",
   "cidade": "Primavera do Leste",
   "competicoes": [
-   "bra-serie-d"
+   "bra-serie-d",
+   "bra-mt-1"
   ]
  },
  "271874": {
@@ -2313,6 +2409,14 @@
   "cidade": "Montes Claros",
   "competicoes": [
    "bra-mg-1"
+  ]
+ },
+ "273437": {
+  "clube": "São José-MT",
+  "uf": "MT",
+  "cidade": "São José do Rio Claro",
+  "competicoes": [
+   "bra-mt-1"
   ]
  },
  "273632": {
@@ -2881,7 +2985,8 @@
   "uf": "MT",
   "cidade": "Barra do Garças",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-mt-1"
   ]
  },
  "3143": {
@@ -3318,7 +3423,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-mt-1"
   ]
  },
  "3201": {
@@ -3532,7 +3638,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-mt-1"
   ]
  },
  "3228": {
@@ -3808,7 +3915,8 @@
   "cidade": "Jaciara",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-mt-1"
   ]
  },
  "3271": {
@@ -4218,7 +4326,8 @@
   "cidade": "Primavera do Leste",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-mt-1"
   ]
  },
  "3320": {
@@ -4436,7 +4545,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-mt-1"
   ]
  },
  "3350": {
@@ -4535,6 +4645,14 @@
    "bra-rj-1"
   ]
  },
+ "3364": {
+  "clube": "Nova Xavantina",
+  "uf": "MT",
+  "cidade": "Nova Xavantina",
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
  "3365": {
   "clube": "Novo Hamburgo",
   "uf": "RS",
@@ -4602,7 +4720,8 @@
   "cidade": "Várzea Grande",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-mt-1"
   ]
  },
  "3374": {
@@ -4612,7 +4731,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-mt-1"
   ]
  },
  "3377": {
@@ -5094,6 +5214,14 @@
    "bra-copa-do-brasil"
   ]
  },
+ "3445": {
+  "clube": "Santa Cruz-MT",
+  "uf": "MT",
+  "cidade": "Barra dos Bugres",
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
  "34451": {
   "clube": "EC São Bernardo",
   "uf": "SP",
@@ -5341,7 +5469,8 @@
   "cidade": "Sinop",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-mt-1"
   ]
  },
  "3481": {
@@ -5558,7 +5687,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-mt-1"
   ]
  },
  "35090": {
@@ -5716,7 +5846,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-mt-1"
   ]
  },
  "3532": {
@@ -5858,7 +5989,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-mt-1"
   ]
  },
  "38520": {
@@ -6144,6 +6276,14 @@
   "cidade": "Rio de Janeiro",
   "competicoes": [
    "bra-rj-1"
+  ]
+ },
+ "43850": {
+  "clube": "EC Primavera-MT",
+  "uf": "MT",
+  "cidade": "Primavera do Leste",
+  "competicoes": [
+   "bra-mt-1"
   ]
  },
  "44011": {
@@ -6901,6 +7041,14 @@
    "bra-al-1"
   ]
  },
+ "77312": {
+  "clube": "Chapada",
+  "uf": "MT",
+  "cidade": "Poconé",
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
  "77441": {
   "clube": "Saad S. Caetano",
   "uf": "SP",
@@ -7510,7 +7658,8 @@
   "uf": "MT",
   "cidade": "Água Boa",
   "competicoes": [
-   "bra-serie-d"
+   "bra-serie-d",
+   "bra-mt-1"
   ]
  },
  "94398": {
@@ -7634,7 +7783,8 @@
   "cidade": "Cáceres",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-mt-1"
   ]
  },
  "9786": {
@@ -8017,7 +8167,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-mt-1"
   ]
  },
  "ec-operario-mt": {
@@ -8026,7 +8177,8 @@
   "cidade": "Várzea Grande",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-mt-1"
   ]
  },
  "flamengo": {
@@ -9498,6 +9650,254 @@
   "cidade": "Barretos",
   "competicoes": [
    "bra-sp-2"
+  ]
+ },
+ "rs-mt1-abc": {
+  "clube": "ABC-MT",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-americano": {
+  "clube": "Americano-MT",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-arsenal": {
+  "clube": "Arsenal-MT",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-atletico": {
+  "clube": "Atlético-MT",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-atletico-sorriso": {
+  "clube": "Atlético Sorriso",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-boa-vista": {
+  "clube": "Boa Vista",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-comercial-de-pocone": {
+  "clube": "Comercial de Poconé",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-comercio": {
+  "clube": "Comércio-MT",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-destemido": {
+  "clube": "Destemido",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-diamantinense": {
+  "clube": "Diamantinense",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-diamantino": {
+  "clube": "Diamantino",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-estado-novo": {
+  "clube": "Estado Novo",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-estrela-d-oeste": {
+  "clube": "Estrela d'Oeste",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-florida": {
+  "clube": "Flórida",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-gabirobense": {
+  "clube": "Gabirobense",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-humaita": {
+  "clube": "Humaitá-MT",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-independente": {
+  "clube": "Independente-MT",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-industriaria": {
+  "clube": "Industriária",
+  "uf": "MS",
+  "cidade": "Campo Grande",
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-litrao": {
+  "clube": "Litrão",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-mato-grosso": {
+  "clube": "Mato Grosso",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-moto-clube": {
+  "clube": "Moto Clube-MT",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-operario-de-dourados": {
+  "clube": "Operário de Dourados",
+  "uf": "MS",
+  "cidade": "Dourados",
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-paulistano": {
+  "clube": "Paulistano-MT",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-real": {
+  "clube": "Real-MT",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-sei": {
+  "clube": "SEI",
+  "uf": "MS",
+  "cidade": "Campo Grande",
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-tipografica": {
+  "clube": "Tipográfica",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-tremendao": {
+  "clube": "Tremendão",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-tubarao": {
+  "clube": "Tubarão-MT",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-uniao-de-vera": {
+  "clube": "União de Vera",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-uniao-garimpeira": {
+  "clube": "União Garimpeira",
+  "uf": "MT",
+  "cidade": null,
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
+ "rs-mt1-xxi-de-abril": {
+  "clube": "XXI de Abril",
+  "uf": "MS",
+  "cidade": "Fátima do Sul",
+  "competicoes": [
+   "bra-mt-1"
   ]
  },
  "rs-nevense-neves-paulista": {
