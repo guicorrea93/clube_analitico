@@ -80,7 +80,7 @@ COMPETICOES = {
 # bandeiras (data/worldcup_wikipedia/flags/<iso>.png, da parte da Copa do Mundo): código FIFA -> arquivo
 BANDEIRA = {"BRA": "br", "ARG": "ar", "URU": "uy", "CHI": "cl", "COL": "co", "PAR": "py", "PER": "pe", "ECU": "ec", "BOL": "bo", "VEN": "ve",
             "ENG": "gb-eng", "SCO": "gb-sct", "WAL": "gb-wls", "NIR": "gb-nir", "ESP": "es", "ITA": "it", "GER": "de", "FRA": "fr",
-            "POR": "pt", "NED": "nl", "BEL": "be", "TUR": "tr", "MEX": "mx", "USA": "us", "EGY": "eg", "NZL": "nz", "JPN": "jp", "GDR": "dd", "MAR": "ma", "TAH": "pf", "CAN": "ca", "ALG": "dz", "HON": "hn", "KOR": "kr", "CRC": "cr", "TUN": "tn", "NCL": "nc", "RSA": "za", "FIJ": "fj", "GUA": "gt", "NGA": "ng", "GRE": "gr", "GHA": "gh", "PNG": "pg", "SLV": "sv", "KSA": "sa", "PAN": "pa", "CZE": "cz", "SOL": "sb", "CMR": "cm", "TCH": "cz", "NOR": "no", "TAN": "tz", "ANG": "ao", "DEN": "dk", "POL": "pl", "CYP": "cy", "SUI": "ch", "VAN": "vu", "JAM": "jm", "COD": "cd"}
+            "POR": "pt", "NED": "nl", "BEL": "be", "TUR": "tr", "MEX": "mx", "USA": "us", "EGY": "eg", "NZL": "nz", "JPN": "jp", "GDR": "dd", "MAR": "ma", "TAH": "pf", "CAN": "ca", "ALG": "dz", "HON": "hn", "KOR": "kr", "CRC": "cr", "TUN": "tn", "NCL": "nc", "RSA": "za", "FIJ": "fj", "GUA": "gt", "NGA": "ng", "GRE": "gr", "GHA": "gh", "PNG": "pg", "SLV": "sv", "KSA": "sa", "PAN": "pa", "CZE": "cz", "SOL": "sb", "CMR": "cm", "TCH": "cz", "NOR": "no", "TAN": "tz", "ANG": "ao", "DEN": "dk", "POL": "pl", "CYP": "cy", "SUI": "ch", "VAN": "vu", "JAM": "jm", "COD": "cd", "CUW": "cw", "SDN": "sd", "HAI": "ht", "COK": "ck"}
 CONTINENTE = {"CONMEBOL": "América do Sul", "UEFA": "Europa", "CONCACAF": "América do Norte e Central", "CAF": "África",
               "AFC": "Ásia", "OFC": "Oceania"}
 GRUPO = {"liga": "Ligas", "copa": "Copas", "estadual": "Estaduais"}
@@ -116,7 +116,7 @@ def catalogo(dados: dict) -> list[dict]:
 
 
 # pacotes que o Guilherme liberou para o painel (pacote em andamento fica no banco, mas não aparece no seletor)
-LIBERADAS = {"bra-serie-c", "bra-serie-d", "bra-copa-do-brasil", "bra-sp-1", "arg-1", "eng-1", "esp-1", "uru-1", "ita-1", "chi-1", "col-1", "ger-1", "par-1", "per-1", "ecu-1", "bra-sp-2", "bol-1", "por-1", "ned-1", "ven-1", "fra-1", "sco-1", "bra-rj-1", "egy-1", "nzl-1", "bel-1", "tur-1", "usa-1", "gdr-1", "uru-copa", "par-copa", "ecu-copa", "col-copa", "arg-copa", "hon-1", "tah-1", "ncl-1", "mex-1", "jpn-1", "mar-1", "alg-1", "crc-1", "tun-1", "chi-copa", "rsa-1", "fij-1", "gua-1", "ven-copa", "kor-1", "nga-1", "gre-1", "gha-1", "png-1", "ksa-1", "slv-1", "pan-1", "cze-1", "bra-mg-1", "cmr-1", "sol-1", "tch-1", "bra-rs-1", "bra-pr-1", "bra-ce-1", "nor-1", "tan-1", "can-1", "ang-1", "bra-go-1", "bra-sc-1", "pol-1", "den-1", "cyp-1", "bra-ba-1", "bra-pe-1", "bra-al-1", "arg-2", "bra-pa-1", "van-1", "jam-1", "sui-1", "cod-1", "bra-mt-1"}
+LIBERADAS = {"bra-serie-c", "bra-serie-d", "bra-copa-do-brasil", "bra-sp-1", "arg-1", "eng-1", "esp-1", "uru-1", "ita-1", "chi-1", "col-1", "ger-1", "par-1", "per-1", "ecu-1", "bra-sp-2", "bol-1", "por-1", "ned-1", "ven-1", "fra-1", "sco-1", "bra-rj-1", "egy-1", "nzl-1", "bel-1", "tur-1", "usa-1", "gdr-1", "uru-copa", "par-copa", "ecu-copa", "col-copa", "arg-copa", "hon-1", "tah-1", "ncl-1", "mex-1", "jpn-1", "mar-1", "alg-1", "crc-1", "tun-1", "chi-copa", "rsa-1", "fij-1", "gua-1", "ven-copa", "kor-1", "nga-1", "gre-1", "gha-1", "png-1", "ksa-1", "slv-1", "pan-1", "cze-1", "bra-mg-1", "cmr-1", "sol-1", "tch-1", "bra-rs-1", "bra-pr-1", "bra-ce-1", "nor-1", "tan-1", "can-1", "ang-1", "bra-go-1", "bra-sc-1", "pol-1", "den-1", "cyp-1", "bra-ba-1", "bra-pe-1", "bra-al-1", "arg-2", "bra-pa-1", "van-1", "jam-1", "sui-1", "cod-1", "bra-mt-1", "col-2", "cuw-1", "sdn-1", "hai-1", "cok-1"}
 
 
 def competicoes_dos_pacotes() -> None:
@@ -353,7 +353,7 @@ def escudos(clubes: set[str]) -> dict[str, str]:
 def participacoes(con: sqlite3.Connection) -> tuple[list[dict], dict[str, list[list[int]]]]:
     """Edições em ordem (ano, competição, nº de clubes, se foi de pontos corridos) e, por clube, [índice da edição, posição final]."""
     eds = con.execute("SELECT edicao_nacional_id, temporada_id, competicao_nome, moderna, temporada, pontos_vitoria, pontos_empate, pontos_derrota "
-                      "FROM dim_edicao_nacional ORDER BY temporada_id, edicao_id").fetchall()
+                      "FROM dim_edicao_nacional ORDER BY temporada_id, edicao_nacional_id").fetchall()
     idx = {eid: i for i, (eid, *_) in enumerate(eds)}
     lista = [{"ano": ano, "comp": rotulo_ed(con, comp), "n": 0, "pc": bool(pc), "t": temporada_texto(t), "pv": pv or 3}
              | ({"pe": pe} if pe != 1 else {}) | ({"pd": pd} if pd else {})
@@ -396,7 +396,7 @@ def campanhas(con: sqlite3.Connection) -> list[list]:
 def corridas_jv(con: sqlite3.Connection) -> dict:
     """Jogos, vitórias, gols feitos e tomados de cada clube em cada edição, na ordem de `participacoes()`
     (a página acumula e calcula a posição)."""
-    eds = [eid for (eid,) in con.execute("SELECT edicao_nacional_id FROM dim_edicao_nacional ORDER BY temporada_id, edicao_id")]
+    eds = [eid for (eid,) in con.execute("SELECT edicao_nacional_id FROM dim_edicao_nacional ORDER BY temporada_id, edicao_nacional_id")]
     idx = {eid: i for i, eid in enumerate(eds)}
     nomes = {cid: nome(nm) for cid, nm in con.execute("SELECT clube_id, nome FROM dim_clube")}
     # nas edições modernas (pontos corridos) as partidas vêm por temporada
@@ -588,7 +588,7 @@ def edicoes_detalhe(con: sqlite3.Connection, edp: list[dict], part: dict, cjv: d
     grupo = rodada desde 2003 ou fase antes) e, desde 2003, a corrida rodada a rodada e os artilheiros."""
     nome_of = {eid: n for eid, n in con.execute("SELECT edicao_nacional_id, nome_oficial FROM dim_edicao_nacional")}
     eds = con.execute("SELECT edicao_nacional_id, edicao_id, competicao_nome, tipo, pontos_vitoria, temporada_id, moderna FROM dim_edicao_nacional "
-                      "ORDER BY temporada_id, edicao_id").fetchall()
+                      "ORDER BY temporada_id, edicao_nacional_id").fetchall()
     idx = {eid: i for i, (eid, *_) in enumerate(eds)}
     nomes = {cid: nome(nm) for cid, nm in con.execute("SELECT clube_id, nome FROM dim_clube")}
     # jogos antigos: por fase (e grupo); desde 2003: por rodada
@@ -891,7 +891,7 @@ def campeoes(con: sqlite3.Connection) -> list[dict]:
         JOIN dim_edicao_nacional e USING (edicao_nacional_id)
         JOIN dim_clube cl USING (clube_id)
         WHERE f.posicao <= 8   -- pódio, mesmo com vários co-campeões em cima
-        ORDER BY e.temporada_id, e.edicao_id, f.posicao
+        ORDER BY e.temporada_id, e.edicao_nacional_id, f.posicao   -- dentro do ano, a ordem do pacote (Clausura antes do Apertura no México)
         """
     ).fetchall()
     edicoes: dict[str, dict] = {}
