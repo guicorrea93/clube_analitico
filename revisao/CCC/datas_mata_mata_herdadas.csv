@@ -1,0 +1,93 @@
+competicao,temporada,fase,data_no_banco,mandante,visitante,fonte_id
+jam-1,1998/99,Semifinal,1999-03-21,Harbour View,Arnett Gardens,rsssf:jam99:259
+jam-1,1998/99,Semifinal,1999-03-21,Waterhouse,Tivoli Gardens,rsssf:jam99:260
+jam-1,1998/99,Semifinal,1999-03-21,Arnett Gardens,Harbour View,rsssf:jam99:263
+jam-1,1998/99,Semifinal,1999-03-21,Tivoli Gardens,Waterhouse,rsssf:jam99:264
+jam-1,1998/99,Final,1999-03-21,Tivoli Gardens,Harbour View,rsssf:jam99:269
+jam-1,1998/99,Final,1999-03-21,Harbour View,Tivoli Gardens,rsssf:jam99:272
+jam-1,2001/02,Semifinal,2002-04-17,Tivoli Gardens,Portmore United,rsssf:jam02:370
+jam-1,2001/02,Semifinal,2002-04-17,Harbour View,Arnett Gardens,rsssf:jam02:371
+jam-1,2001/02,Semifinal,2002-04-17,Portmore United,Tivoli Gardens,rsssf:jam02:374
+jam-1,2001/02,Semifinal,2002-04-17,Arnett Gardens,Harbour View,rsssf:jam02:375
+jam-1,2001/02,Final,2002-04-17,Arnett Gardens,Portmore United,rsssf:jam02:380
+jam-1,2001/02,Final,2002-04-17,Portmore United,Arnett Gardens,rsssf:jam02:384
+jam-1,2002/03,Semifinal,2003-05-04,Arnett Gardens,Harbour View,rsssf:jam03:451
+jam-1,2002/03,Semifinal,2003-05-04,Portmore United,Village United,rsssf:jam03:452
+jam-1,2002/03,Semifinal,2003-05-04,Village United,Portmore United,rsssf:jam03:455
+jam-1,2002/03,Semifinal,2003-05-04,Harbour View,Arnett Gardens,rsssf:jam03:456
+jam-1,2002/03,Final,2003-05-04,Arnett Gardens,Portmore United,rsssf:jam03:462
+jam-1,2002/03,Final,2003-05-04,Portmore United,Arnett Gardens,rsssf:jam03:466
+jam-1,2003/04,Semifinal,2004-04-25,Village United,Tivoli Gardens,rsssf:jam04:593
+jam-1,2003/04,Semifinal,2004-04-25,Portmore United,Harbour View,rsssf:jam04:595
+jam-1,2003/04,Semifinal,2004-04-25,Harbour View,Portmore United,rsssf:jam04:598
+jam-1,2003/04,Semifinal,2004-04-25,Tivoli Gardens,Village United,rsssf:jam04:600
+jam-1,2003/04,Final,2004-04-25,Harbour View,Tivoli Gardens,rsssf:jam04:607
+jam-1,2003/04,Final,2004-04-25,Tivoli Gardens,Harbour View,rsssf:jam04:612
+jam-1,2004/05,Semifinal,2005-06-12,Portmore United,Waterhouse,rsssf:jam05:615
+jam-1,2004/05,Semifinal,2005-06-12,Harbour View,Tivoli Gardens,rsssf:jam05:617
+jam-1,2004/05,Semifinal,2005-06-12,Waterhouse,Portmore United,rsssf:jam05:622
+jam-1,2004/05,Semifinal,2005-06-12,Tivoli Gardens,Harbour View,rsssf:jam05:624
+jam-1,2004/05,Final,2005-06-12,Tivoli Gardens,Portmore United,rsssf:jam05:630
+jam-1,2004/05,Final,2005-06-12,Portmore United,Tivoli Gardens,rsssf:jam05:634
+jam-1,2018/19,Quartas de final,2020-03-20,UWI,Mount Pleasant,rsssf:jam2019:397
+jam-1,2018/19,Quartas de final,2020-03-20,Arnett Gardens,Cavalier,rsssf:jam2019:398
+jam-1,2021,Quartas de final,2021-09-11,Harbour View,Mount Pleasant,rsssf:jam2021:177
+jam-1,2021,Quartas de final,2021-09-11,Vere United,Tivoli Gardens,rsssf:jam2021:178
+jam-1,2021,Quartas de final,2021-09-11,Mount Pleasant,Harbour View,rsssf:jam2021:181
+jam-1,2021,Quartas de final,2021-09-11,Tivoli Gardens,Vere United,rsssf:jam2021:182
+jam-1,2021,Semifinal,2021-09-11,Tivoli Gardens,Cavalier,rsssf:jam2021:187
+jam-1,2021,Semifinal,2021-09-11,Mount Pleasant,Waterhouse,rsssf:jam2021:188
+jam-1,2021,Semifinal,2021-09-11,Cavalier,Tivoli Gardens,rsssf:jam2021:191
+jam-1,2021,Semifinal,2021-09-11,Waterhouse,Mount Pleasant,rsssf:jam2021:192
+jam-1,2021,Disputa do 3º lugar,2021-09-11,Mount Pleasant,Tivoli Gardens,rsssf:jam2021:195
+jam-1,2021,Final,2021-09-11,Waterhouse,Cavalier,rsssf:jam2021:198
+jam-1,2022,Quartas de final,2022-06-12,Harbour View,Arnett Gardens,rsssf:jam2022:309
+jam-1,2022,Quartas de final,2022-06-12,Mount Pleasant,Cavalier,rsssf:jam2022:310
+jam-1,2022,Quartas de final,2022-06-12,Arnett Gardens,Harbour View,rsssf:jam2022:313
+jam-1,2022,Quartas de final,2022-06-12,Cavalier,Mount Pleasant,rsssf:jam2022:314
+jam-1,2022,Semifinal,2022-06-12,Cavalier,Dunbeholden,rsssf:jam2022:319
+jam-1,2022,Semifinal,2022-06-12,Harbour View,Waterhouse,rsssf:jam2022:320
+jam-1,2022,Semifinal,2022-06-12,Dunbeholden,Cavalier,rsssf:jam2022:323
+jam-1,2022,Semifinal,2022-06-12,Waterhouse,Harbour View,rsssf:jam2022:324
+jam-1,2022,Disputa do 3º lugar,2022-06-12,Cavalier,Waterhouse,rsssf:jam2022:327
+jam-1,2022,Final,2022-06-12,Dunbeholden,Harbour View,rsssf:jam2022:330
+jam-1,2022/23,Quartas de final,2023-05-07,Dunbeholden,Mount Pleasant,rsssf:jam2023:382
+jam-1,2022/23,Quartas de final,2023-05-07,Humble Lion,Harbour View,rsssf:jam2023:383
+jam-1,2022/23,Quartas de final,2023-05-07,Mount Pleasant,Dunbeholden,rsssf:jam2023:386
+jam-1,2022/23,Quartas de final,2023-05-07,Harbour View,Humble Lion,rsssf:jam2023:387
+jam-1,2022/23,Semifinal,2023-05-07,Mount Pleasant,Arnett Gardens,rsssf:jam2023:392
+jam-1,2022/23,Semifinal,2023-05-07,Harbour View,Cavalier,rsssf:jam2023:393
+jam-1,2022/23,Semifinal,2023-05-07,Arnett Gardens,Mount Pleasant,rsssf:jam2023:396
+jam-1,2022/23,Semifinal,2023-05-07,Cavalier,Harbour View,rsssf:jam2023:397
+jam-1,2022/23,Disputa do 3º lugar,2023-05-07,Arnett Gardens,Harbour View,rsssf:jam2023:400
+jam-1,2022/23,Final,2023-05-07,Cavalier,Mount Pleasant,rsssf:jam2023:403
+hai-1,1988/89,Semifinal,1989-10-01,FICA,AS Capoise,rsssf:haiti89:50
+hai-1,1988/89,Semifinal,1989-10-01,AS Capoise,FICA,rsssf:haiti89:53
+hai-1,2015 Clôture,Semifinal,2015-12-20,Don Bosco,FICA,rsssf:haiti2015:730
+hai-1,2015 Clôture,Semifinal,2015-12-20,Baltimore,Violette,rsssf:haiti2015:731
+hai-1,2015 Clôture,Semifinal,2015-12-20,FICA,Don Bosco,rsssf:haiti2015:734
+hai-1,2015 Clôture,Semifinal,2015-12-20,Violette,Baltimore,rsssf:haiti2015:735
+hai-1,2015 Clôture,Final,2015-12-20,Baltimore,FICA,rsssf:haiti2015:740
+hai-1,2015 Clôture,Final,2015-12-20,FICA,Baltimore,rsssf:haiti2015:744
+hai-1,2017 Ouverture,Quartas de final,2017-06-04,AS Mirebalais,FICA,rsssf:haiti2017:256
+hai-1,2017 Ouverture,Quartas de final,2017-06-04,Racing Club Haïtien,AS Sud-Est,rsssf:haiti2017:257
+hai-1,2017 Ouverture,Quartas de final,2017-06-04,FICA,AS Mirebalais,rsssf:haiti2017:260
+hai-1,2017 Ouverture,Quartas de final,2017-06-04,AS Sud-Est,Racing Club Haïtien,rsssf:haiti2017:261
+hai-1,2017 Ouverture,Semifinal,2017-06-04,AS Sud-Est,Racing des Gonaïves,rsssf:haiti2017:266
+hai-1,2017 Ouverture,Semifinal,2017-06-04,FICA,Real Hope,rsssf:haiti2017:267
+hai-1,2017 Ouverture,Semifinal,2017-06-04,Racing des Gonaïves,AS Sud-Est,rsssf:haiti2017:270
+hai-1,2017 Ouverture,Semifinal,2017-06-04,Real Hope,FICA,rsssf:haiti2017:271
+hai-1,2017 Ouverture,Final,2017-06-04,Racing des Gonaïves,Real Hope,rsssf:haiti2017:276
+hai-1,2017 Ouverture,Final,2017-06-04,Real Hope,Racing des Gonaïves,rsssf:haiti2017:279
+hai-1,2018 Clôture,Quartas de final,2018-12-11,Real Hope,FICA,rsssf:haiti2018:522
+hai-1,2018 Clôture,Quartas de final,2018-12-11,Baltimore,Don Bosco,rsssf:haiti2018:523
+hai-1,2018 Clôture,Quartas de final,2018-12-11,FICA,Real Hope,rsssf:haiti2018:526
+hai-1,2018 Clôture,Quartas de final,2018-12-11,Don Bosco,Baltimore,rsssf:haiti2018:527
+hai-1,2018 Clôture,Semifinal,2018-12-11,Real Hope,Arcahaie,rsssf:haiti2018:533
+hai-1,2018 Clôture,Semifinal,2018-12-11,Don Bosco,Tempête,rsssf:haiti2018:535
+hai-1,2018 Clôture,Semifinal,2018-12-11,Arcahaie,Real Hope,rsssf:haiti2018:539
+hai-1,2018 Clôture,Semifinal,2018-12-11,Tempête,Don Bosco,rsssf:haiti2018:541
+hai-1,2018 Clôture,Final,2018-12-11,Don Bosco,Arcahaie,rsssf:haiti2018:546
+hai-1,2018 Clôture,Final,2018-12-11,Arcahaie,Don Bosco,rsssf:haiti2018:549
+sur-1,1958,Final,1958-09-24,Transvaal de Paramaribo,Robinhood,rsssf:suri58:81
+sur-1,1958,Final,1958-09-24,Transvaal de Paramaribo,Robinhood,rsssf:suri58:93

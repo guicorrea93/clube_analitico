@@ -1,0 +1,876 @@
+temporada,tipo,data,fn,nosso,fase_fn,nota
+1915,placar,12/09/1915,Athletico WO-0 Hygienicos,1915-09-12 Atlético-MG None-None Hygienicos awd,Fase Única,[A equipe do Higiênicos não compareceu ao jogo e perdeu os pontos]
+1915,só no FN,10/10/1915,Yale - Christovam Colombo,,Fase Única,[Dúvida] [Yale venceu. Resultado desconhecido]
+1915,só no FN,17/10/1915,Yale - Hygienicos,,Fase Única,[Dúvida] [Resultado desconhecido]
+1915,placar,31/10/1915,América 0-WO Yale,1915-10-31 América-MG None-None Yale-MG awd,Fase Única,[América não jogou a partida para disputar um amistoso em 01/11 contra o Morro V
+1915,só no FN,07/11/1915,Christovam Colombo - Hygienicos,,Fase Única,[Dúvida] [Resultado desconhecido]
+1915,só no FN,14/11/1915,Christovam Colombo - América,,Fase Única,[Dúvida] [Resultado desconhecido]
+1916,placar,11/06/1916,Athletico - Sete de Setembro,1916-06-11 Atlético-MG None-None Sete de Setembro-MG awd,Fase Única,[Dúvida] [Atlético venceu a partida]
+1916,só no FN,09/07/1916,Hygienicos - Yale,,Fase Única,[Dúvida]
+1916,só no FN,03/09/1916,Christovam Colombo - Yale,,Fase Única,[Dúvida]
+1916,placar,15/10/1916,Athletico - Sete de Setembro,1916-10-15 Atlético-MG None-None Sete de Setembro-MG awd,Fase Única,[Dúvida] [Atlético venceu]
+1917,data (10 d),08/07/1917,Athletico 4-0 Sete de Setembro,1917-06-28 Atlético-MG 4-0 Sete de Setembro-MG,Fase Única,
+1917,data (14 d),22/07/1917,Yale 2-2 Athletico,1917-07-08 Yale-MG 2-2 Atlético-MG,Fase Única,
+1917,placar,12/08/1917,América WO-0 Sete de Setembro,1917-08-12 América-MG None-None Sete de Setembro-MG awd,Fase Única,
+1917,placar,19/08/1917,Yale - Sete de Setembro,1917-07-22 Yale-MG None-None Sete de Setembro-MG awd,Fase Única,[Dúvida] [Yale venceu]
+1917,placar,23/09/1917,Yale - Christovam Colombo,1917-09-23 Yale-MG None-None Christovam Colombo awd,Fase Única,[Dúvida] [Yale venceu]
+1917,placar,07/10/1917,Sete de Setembro - Christovam Colombo,1917-10-07 Sete de Setembro-MG None-None Christovam Colombo awd,Fase Única,[Dúvida] [Sete de Setembro venceu]
+1917,placar,21/10/1917,Athletico - Christovam Colombo,1917-10-21 Atlético-MG None-None Christovam Colombo awd,Fase Única,[Dúvida] [Atlético venceu]
+1917,placar,21/10/1917,América WO-0 Sete de Setembro,1917-10-21 América-MG None-None Sete de Setembro-MG awd,Fase Única,
+1917,placar,28/10/1917,América WO-0 Yale,1917-10-28 América-MG None-None Yale-MG awd,Fase Única,
+1917,placar,11/11/1917,Yale WO-0 Christovam Colombo,1917-11-11 Yale-MG None-None Christovam Colombo awd,Fase Única,
+1917,placar,25/11/1917,Yale - Sete de Setembro,1917-11-25 Yale-MG None-None Sete de Setembro-MG awd,Fase Única,[Dúvida] [Yale venceu]
+1918,só no FN,21/04/1918,Villa Nova 10-1 Yale,,Fase Única,"[Cancelado] [Zé de Deus (7), Salinas (2), Morethzon | Ricardoni]"
+1918,só no FN,12/05/1918,Lusitano 0-7 Villa Nova,,Fase Única,"[Cancelado] [Salinas, Morethzon, Moraes (3), Attilio (2)] [Villa Nova perdeu os "
+1918,só no FN,02/06/1918,Villa Nova 0-2 América,,Fase Única,[Cancelado] [João Britto (2)] [Villa Nova desistiu da competição após este jogo]
+1918,placar,16/06/1918,Yale WO-0 Lusitano,1918-06-16 Yale-MG None-None Luzitano-MG awd,Fase Única,
+1918,só no FN,23/06/1918,Sete de Setembro WO-0 Villa Nova,,Fase Única,[Cancelado] [Villa Nova desistiu da competição]
+1918,só no FN,30/06/1918,Athletico WO-0 Villa Nova,,Fase Única,[Cancelado] [Atlético venceu pofr WO. Posteriomente o Villa Nova desistiu da com
+1918,só no FN,04/08/1918,Yale - Villa Nova,,Fase Única,[Cancelado] [Villa Nova desistiu da competição]
+1918,placar,25/08/1918,América WO-0 Lusitano,1918-08-25 América-MG None-None Luzitano-MG awd,Fase Única,
+1918,só no FN,25/08/1918,Villa Nova - Lusitano,,Fase Única,[Cancelado] [Villa Nova desistiu da competição]
+1918,data (7 d),15/09/1918,Athletico 1-0 Yale,1918-09-08 Atlético-MG 1-0 Yale-MG,Fase Única,
+1918,só no FN,15/09/1918,América - Villa Nova,,Fase Única,[Cancelado] [Villa Nova desistiu da competição]
+1918,só no FN,22/09/1918,Lusitano - Yale,,Fase Única,[Dúvida] [Resultado desconhecido]
+1918,só no FN,06/10/1918,Villa Nova - Sete de Setembro,,Fase Única,[Cancelado] [Villa Nova desistiu da competição]
+1918,só no FN,06/10/1918,Sete de Setembro - Lusitano,,Fase Única,[Dúvida] [Resultado desconhecido]
+1918,só no FN,13/10/1918,Villa Nova - Athletico,,Fase Única,[Cancelado] [Villa Nova desistiu da competição]
+1918,só no FN,13/10/1918,Sete de Setembro - Yale,,Fase Única,[Dúvida] [Resultado desconhecido]
+1919,só no FN,04/05/1919,Yale 3-0 Sete de Setembro,,Fase Única,[Cancelado] [Ricardoni (3)] [Cancelado após desistência do Yale]
+1919,só no FN,25/05/1919,Yale 0-0 Athletico,,Fase Única,[Cancelado] [Cancelado após desistência do Yale]
+1919,só no FN,08/06/1919,América 2-1 Yale,,Fase Única,[Cancelado] [O Yale desistiu da competição em 05/10/1919]
+1919,só no FN,06/07/1919,Lusitano 1-3 Yale,,Fase Única,[Cancelado] [O Corinthians ainda se chamava Luzitano neste jogo. Cancelado após 
+1919,placar,13/07/1919,Athletico 0-WO Sete de Setembro,1919-07-13 Atlético-MG None-None Sete de Setembro-MG awd,Fase Única,[Atlético não compareceu para jogar um amistoso em São João del Rey contra o Ath
+1919,placar,24/08/1919,Sete de Setembro WO-0 Athletico,1919-08-24 Sete de Setembro-MG None-None Atlético-MG awd,Fase Única,[Atlético não compareceu para jogar um amistoso em São João del Rey contra o Ath
+1919,placar,05/10/1919,Corinthians WO-0 Athletico,1919-10-05 Luzitano-MG None-None Atlético-MG awd,Fase Única,[Atlético não compareceu para jogar um amistoso em São João del Rey contra o Ath
+1919,placar,09/11/1919,Corinthians 0-WO América,1919-11-09 Luzitano-MG None-None América-MG awd,Fase Única,
+1920,só no FN,16/05/1920,Sete de Setembro 2-1 Alves Nogueira,,Fase Única,"[Cancelado] [Oscarlino, Damaso]"
+1920,só no FN,13/06/1920,América WO-0 Alves Nogueira,,Fase Única,[Cancelado]
+1920,só no FN,27/06/1920,Guarany(BH) 2-0 Alves Nogueira,,Fase Única,[Cancelado]
+1920,só no FN,25/07/1920,Yale 6-0 Alves Nogueira,,Fase Única,[Cancelado]
+1920,só no FN,19/09/1920,Lusitano 3-2 Alves Nogueira,,Fase Única,[Cancelado]
+1920,só no FN,17/10/1920,Athletico WO-0 Alves Nogueira,,Fase Única,[Dúvida] [Cancelado] [O Atlético conquistou os pontos por WO pois o Alves Noguei
+1920,data (56 d),14/11/1920,Athletico 3-4 Sete de Setembro,1921-01-09 Atlético-MG 3-4 Sete de Setembro-MG,Fase Única,
+1920,data (31 d),16/02/1921,Yale 5-6 Sete de Setembro,1921-01-16 Yale-MG 5-6 Sete de Setembro-MG,Decisão do 2º Lugar,
+1921,placar,15/05/1921,Sete de Setembro 1-1 Lusitano,1921-05-15 Sete de Setembro-MG 0-0 Luzitano-MG ,Fase Única,[Dúvida] [Porfírio | Alderico] [1x1 ou 0x0?]
+1921,data (4 d),03/07/1921,Palestra Itália 2-0 Guarany(BH),1921-07-07 Cruzeiro 2-0 Guarany B. Horizonte,Fase Única,
+1921,data (30 d),20/12/1921,Athletico 1-1 América,1921-11-20 Atlético-MG 1-1 América-MG,Fase Única,
+1921,só no banco,1921-04-21,,Guarany B. Horizonte 2-1 Hellênico-MG [Fase classificatória] ,,
+1921,só no banco,1921-04-21,,Cruzeiro 4-1 Palmeiras-MG [Fase classificatória] ,,
+1921,só no banco,1921-04-21,,Luzitano-MG 6-0 Christovam Colombo [Fase classificatória] ,,
+1921,só no banco,1921-05-01,,Sete de Setembro-MG 1-0 Progresso-BH [Fase classificatória] ,,
+1921,só no banco,None,,Cruzeiro 3-2 Ipanema [Fase classificatória] ,,
+1921,só no banco,1921-12-25,,Guarany B. Horizonte 0-2 Progresso-BH [Torneio de rebaixamento] ,,
+1922,placar,25/06/1922,Yale - Lusitano,1922-06-25 Yale-MG 0-0 Luzitano-MG ,Fase Única,[Dúvida] [Jogo terminou empatado]
+1922,placar,27/08/1922,Lusitano - Palestra Itália,1922-08-27 Cruzeiro None-None Luzitano-MG awd,Fase Única,[Dúvida] [Palestra Itália venceu a partida]
+1922,placar,27/08/1922,Yale - Atlético,1922-08-27 Yale-MG None-None Atlético-MG awd,Fase Única,[Dúvida] [Yale venceu a partida]
+1922,placar,03/09/1922,Yale - Palestra Itália,1922-09-03 Cruzeiro None-None Yale-MG awd,Fase Única,[Dúvida] [Palestra Itália venceu a partida]
+1922,placar,03/09/1922,Progresso - Lusitano,1922-09-03 Luzitano-MG None-None Progresso-BH awd,Fase Única,[Dúvida] [Lusitano venceu a partida]
+1922,placar,17/09/1922,Atlético 0-WO Palestra Itália,1922-09-17 Atlético-MG None-None Cruzeiro awd,Fase Única,[Atlético não compareceu pois nesta data disputou um amistoso contra o Democrata
+1922,placar,17/09/1922,América WO-0 Progresso,1922-09-17 América-MG None-None Progresso-BH awd,Fase Única,
+1922,placar,08/10/1922,Sete de Setembro - Progresso,1922-10-08 Sete de Setembro-MG None-None Progresso-BH awd,Fase Única,[Dúvida] [Sete de Setembro venceu a partida]
+1923,só no FN,22/04/1923,Sete de Setembro 1-0 Lusitano,,1º Turno,[Cancelado] [O campeonato não poderia ser iniciado antes do Torneio Eliminatório
+1923,só no FN,22/04/1923,Atlético 2-1 Yale,,1º Turno,"[Cancelado] [Said, Furtadinho] [O campeonato não poderia ser iniciado antes do T"
+1923,data (30 d),08/07/1923,América 6-0 Lusitano,1923-06-08 América-MG 6-0 Luzitano-MG,1º Turno,
+1923,só no FN,08/07/1923,Yale - Palmeiras,,1º Turno,[Dúvida] [Resultado desconhecido]
+1923,data (30 d),15/07/1923,Atlético 2-1 Palmeiras,1923-06-15 Atlético-MG 2-1 Palmeiras-MG,1º Turno,
+1923,data (30 d),22/07/1923,Lusitano 2-1 Palmeiras,1923-06-22 Luzitano-MG 2-1 Palmeiras-MG,1º Turno,
+1923,data (30 d),22/07/1923,América 4-2 Sete de Setembro,1923-06-22 América-MG 4-2 Sete de Setembro-MG,1º Turno,
+1923,data (30 d),29/07/1923,Atlético 1-1 Yale,1923-06-29 Atlético-MG 1-1 Yale-MG,1º Turno,
+1923,data (30 d),29/07/1923,Palestra Itália 2-0 Lusitano,1923-06-29 Cruzeiro 2-0 Luzitano-MG,1º Turno,
+1923,só no FN,12/08/1923,Sete de Setembro - Yale,,1º Turno,[Dúvida] [Resultado desconhecido]
+1923,só no FN,26/08/1923,Yale 0-3 Atlético,,2º Turno,"[Cancelado] [Tula (2), Pirata]"
+1923,só no FN,26/08/1923,Sete de Setembro 3-3 Lusitano,,2º Turno,[Cancelado]
+1923,só no FN,16/09/1923,Palestra Itália - Sete de Setembro,,2º Turno,[Dúvida] [Cancelado] [Resultado desconhecido]
+1923,só no FN,16/09/1923,América 10-0 Yale,,2º Turno,"[Cancelado] [Satyro Taboada (6), Bolívar (3), Oswaldinho]"
+1923,só no FN,07/10/1923,Palestra Itália 0-WO Yale,,2º Turno,[Cancelado] [Palestra Itália não compareceu]
+1923,só no FN,07/10/1923,Atlético 1-0 Lusitano,,2º Turno,[Cancelado]
+1923,só no FN,14/10/1923,América 1-0 Palestra Itália,,2º Turno,[Cancelado]
+1923,só no FN,28/10/1923,Palestra Itália - Palmeiras,,2º Turno,[Dúvida] [Cancelado] [Resultado desconhecido]
+1924,data (30 d),06/07/1924,América 1-0 Sete de Setembro,1924-06-06 América-MG 1-0 Sete de Setembro-MG,Fase Única,
+1924,data (92 d),11/09/1924,América 4-2 Yale,1924-06-11 América-MG 4-2 Yale-MG,Fase Única,
+1924,só no FN,28/09/1924,Sete de Setembro 0-3 Palestra Itália,,Fase Única,
+1924,só no FN,07/12/1924,Yale - Palestra Itália,,Fase Única,[Dúvida]
+1924,só no FN,14/12/1924,América - Yale,,Fase Única,[Dúvida] [O América ganhou a partida porém o resultado é desconhecido.]
+1924,placar,21/12/1924,América 0-WO Palestra Itália,1924-12-21 América-MG None-None Cruzeiro awd,Fase Única,[O América entregou os pontos pois já era o campeão antecipado.]
+1925,placar,31/05/1925,Palestra Itália WO-0 Lusitano,1925-05-31 Cruzeiro None-None Luzitano-MG awd,Fase Única,[O Lusitano desistiu da competição]
+1925,só no FN,07/06/1925,América - Calafate,,Fase Única,[Adiado a pedido do América para jogar um amistoso]
+1925,só no FN,07/06/1925,Palestra Itália - Sete de Setembro,,Fase Única,[Adiado a pedido do Palestra para jogar um amistoso]
+1925,só no FN,21/06/1925,Atlético - Calafate,,Fase Única,[Adiado em função do Campeonato Brasileiro de Seleções]
+1925,só no FN,21/06/1925,Palmeiras - Sete de Setembro,,Fase Única,[Adiado em função do Campeonato Brasileiro de Seleções]
+1926,só no FN,09/05/1926,América 1-2 Syrio Horizontino,,Fase Única,"[Cancelado] [Saint Clair | Senna, Zequinha]"
+1926,só no FN,06/06/1926,Calafate 1-3 Syrio Horizontino,,Fase Única,[Cancelado]
+1926,só no FN,27/06/1926,Syrio Horizontino 4-0 Guarany(BH),,Fase Única,[Cancelado]
+1926,só no FN,29/06/1926,Syrio Horizontino 3-1 Palmeiras,,Fase Única,[Cancelado]
+1926,placar,11/07/1926,América - Calafate,1926-07-11 América-MG 0-0 Calafate ,Fase Única,[Jogo não foi disputado por falta de segurança.] [Ambos perderam os pontos da pa
+1926,só no FN,14/07/1926,Athletico 5-2 Syrio Horizontino,,Fase Única,"[Cancelado] [Mário de Castro (4), Gondin | Teixeira, Zezinho]"
+1926,só no FN,18/07/1926,Sete de Setembro 2-2 Syrio Horizontino,,Fase Única,[Cancelado]
+1926,só no FN,29/08/1926,América 1-1 Syrio Horizontino,,Fase Única,[Cancelado] [Satyro] [Syrio abandonou a competição após este jogo e suas partida
+1926,data (10 d),05/09/1926,América 3-4 Athletico,1926-08-26 América-MG 3-4 Atlético-MG,Fase Única,
+1926,placar,15/09/1926,Guarany(BH) 0-WO Palmeiras,1926-09-15 Guarany B. Horizonte None-None Palmeiras-MG awd,Fase Única,
+1926,placar,03/10/1926,Athletico WO-0 Calafate,1926-10-03 Atlético-MG None-None Calafate awd,Fase Única,[O Calafate desistiu]
+1926,data (28 d),17/10/1926,Guarany(BH) 0-2 Calafate,1926-09-19 Calafate 2-0 Guarany B. Horizonte,Fase Única,
+1926,data (28 d),24/10/1926,Guarany(BH) 2-7 América,1926-09-26 Guarany B. Horizonte 2-7 América-MG,Fase Única,
+1926,placar,09/12/1926,América WO-0 Sete de Setembro,1926-12-09 América-MG None-None Sete de Setembro-MG awd,Fase Única,
+1926,só no banco,1926-09-15,,Atlético-MG 7-1 Sete de Setembro-MG [Fase única] ,,
+1927,só no FN,21/08/1927,América - Guarany(BH),,1ª Fase,[Cancelado]
+1927,só no FN,21/08/1927,Retiro - Alves Nogueira,,1ª Fase,[Cancelado]
+1927,só no FN,21/08/1927,Palestra Itália - Syrio Horizontino,,1ª Fase,[Cancelado]
+1927,só no FN,21/08/1927,Sete de Setembro - Palmeiras,,1ª Fase,[Cancelado]
+1927,só no FN,04/09/1927,Villa Nova 4-5 Atlético,,1ª Fase,"[Cancelado] [Lêra (2), Carvalho, Lacerda | Mário de Castro (4), Orlando] [O Vill"
+1927,só no FN,04/12/1927,Villa Nova - América,,1ª Fase,[Cancelado]
+1927,só no FN,11/12/1927,Palestra Itália - Villa Nova,,1ª Fase,[Cancelado]
+1928,só no FN,08/04/1928,Palestra Itália 8-2 Syrio Horizontino,,Fase Única,"[Cancelado] [Ninão (3), Bengala (3), Zezinho (2) | Sócrates, Nery]"
+1928,só no FN,22/04/1928,Sete de Setembro 5-2 Syrio Horizontino,,Fase Única,[Cancelado]
+1928,só no FN,29/04/1928,Alves Nogueira 2-1 Syrio Horizontino,,Fase Única,"[Cancelado] [Gil, Gastão | Santiago]"
+1928,só no FN,13/05/1928,Palmeiras 2-3 Syrio Horizontino,,Fase Única,"[Cancelado] [Cannabrava, Brant | França (2), Waldemiro]"
+1928,só no FN,27/05/1928,Atlético 10-0 Syrio Horizontino,,Fase Única,"[Cancelado] [Mário de Castro (3), Brant (3), Jairo (2), Cardosinho (2)]"
+1928,só no FN,10/06/1928,Villa Nova 3-2 Syrio Horizontino,,Fase Única,"[Cancelado] [Lacerda, Lêra, Carvalho | Brant (2)]"
+1928,só no FN,01/07/1928,Calafate 2-2 Syrio Horizontino,,Fase Única,[Cancelado]
+1928,só no FN,15/07/1928,América 3-1 Syrio Horizontino,,Fase Única,"[Cancelado] [Souza, Satyro Taboada (2) | Chiquinho]"
+1928,só no FN,22/07/1928,Guarany(BH) 1-1 Syrio Horizontino,,Fase Única,[Cancelado] [Chiquinho]
+1928,só no FN,09/09/1928,Palmeiras 0-WO Palestra Itália,,Fase Única,
+1928,placar,02/12/1928,Palmeiras 0-WO Atlético,1928-12-02 Palmeiras-MG None-None Atlético-MG awd,Fase Única,[O Palmeiras desistiu da competição]
+1928,data (21 d),23/12/1928,Atlético 5-2 Villa Nova,1929-01-13 Atlético-MG 5-2 Villa Nova-MG,Fase Única,
+1928,placar,30/12/1928,Guarany(BH) 0-WO Palestra Itália,1928-12-30 Guarany B. Horizonte None-None Cruzeiro awd,Fase Única,
+1928,só no banco,1928-11-09,,Palmeiras-MG None-None Cruzeiro [Fase única] awd,,
+1929,placar,21/04/1929,Palestra Itália WO-0 Villa Nova,1929-04-21 Cruzeiro None-None Villa Nova-MG awd,Fase Única,[Cancelado] [Jogo cancelado em função da desistência do Villa]
+1929,placar,28/04/1929,Santa Cruz(BH) WO-0 Villa Nova,1929-04-28 Santa Cruz B. Horizonte None-None Villa Nova-MG awd,Fase Única,[Cancelado] [Jogo cancelado em função da desistência do Villa e posteriomente pe
+1929,placar,02/06/1929,América 4-5 Palestra Itália,1929-07-07 América-MG 0-3 Cruzeiro ,Fase Única,"[Cancelado] [Canhoto, Satyro Taboada (3) | Bengala, Armandinho, Ninão (2), Piorr"
+1929,só no FN,07/07/1929,América 0-3 Palestra Itália,,Fase Única,"[Ninão (2), Bengala]"
+1929,placar,18/08/1929,Calafate 0-WO América,1929-08-18 Calafate None-None América-MG awd,Fase Única,[Calafate entregou os pontos]
+1929,placar,18/08/1929,Atlético WO-0 Alves Nogueira,1929-08-18 Atlético-MG None-None Alves Nogueira awd,Fase Única,[Alves Nogueira entregou os pontos]
+1929,placar,22/09/1929,Palestra Itália WO-0 Calafate,1929-09-22 Cruzeiro None-None Calafate awd,Fase Única,[Calafate entregou os pontos]
+1929,placar,24/11/1929,Alves Nogueira 0-WO Santa Cruz(BH),1929-11-24 Alves Nogueira None-None Santa Cruz B. Horizonte awd,Fase Única,[Alves Nogueira não compareceu]
+1929,placar,24/11/1929,América WO-0 Atlético,1929-11-24 América-MG None-None Atlético-MG awd,Fase Única,[Atlético entregou os pontos]
+1929,só no banco,1929-04-14,,Palmeiras-MG 1-3 Santa Cruz B. Horizonte [Fase única] ,,
+1929,só no banco,1929-05-19,,Palmeiras-MG 3-0 Santa Cruz B. Horizonte [Fase única] ,,
+1930,só no FN,20/04/1930,Atlético 3-3 Calafate,,Fase Única,"[Cancelado] [Said, Jairo (2)] [Segundo o site Galopedia o Calafate perdeu os pon"
+1930,só no FN,27/04/1930,Atlético 9-0 Guarany(BH),,Fase Única,"[Cancelado] [Jairo (4), Said (3), Orlando Vaz, Brant]"
+1930,só no FN,04/05/1930,Atlético 3-0 Sete de Setembro,,Fase Única,"[Cancelado] [Jairo (2), Said]"
+1930,só no FN,01/06/1930,Atlético 1-2 Palestra Itália,,Fase Única,"[Cancelado] [Mário de Castro | Piorra, Carazzo]"
+1930,só no FN,08/06/1930,Atlético 4-6 América,,Fase Única,"[Cancelado] [Mário de Castro (3) 23, 27, 37, Jairo 30 | Canhoto (3) 10, 41, 61, "
+1930,só no FN,15/06/1930,Atlético 8-0 Palmeiras,,Fase Única,"[Cancelado] [Mário de Castro (3), Brant (2), Ivo Melo (2), Said]"
+1930,só no FN,29/06/1930,Villa Nova 0-2 Atlético,,Fase Única,"[Cancelado] [Dalmy 54, Mário de Castro 63]"
+1930,só no FN,08/07/1930,Atlético 11-0 Calafate,,Fase Única,"[Cancelado] [Mário de Castro (3), Brant (3), Jairo (2), Geraldino, Chaffir, Ivo "
+1930,só no FN,13/07/1930,Atlético 6-1 Guarany(BH),,Fase Única,"[Cancelado] [Geraldino (3), Brant, Jairo, Mário de Castro | Lauro]"
+1930,só no FN,20/07/1930,Atlético 9-1 Sete de Setembro,,Fase Única,"[Cancelado] [Mário de Castro (3), Jairo (3), Said (2), Brant | Lello]"
+1930,placar,24/08/1930,Villa Nova 0-WO Sete de Setembro,1930-08-24 Villa Nova-MG None-None Sete de Setembro-MG awd,Fase Única,
+1930,placar,31/08/1930,Villa Nova 0-WO Calafate,1930-08-31 Villa Nova-MG None-None Calafate awd,Fase Única,
+1931,só no FN,19/04/1931,Villa Nova 4-3 Fluminense(BH),,Fase Única,"[Cancelado] [Lêra (2), Geninho, Moore | Dario (2), Silva]"
+1931,só no FN,19/04/1931,América 4-2 Sete de Setembro,,Fase Única,"[Cancelado] [Plínio (2), Marú, Satyro Taboada | Ovídio (2)]"
+1931,só no FN,26/04/1931,Guarany(BH) 4-5 Villa Nova,,Fase Única,"[Cancelado] [Ari (2), Tula, Souza | Tonho, Prão (2), Atílio, Carvalho]"
+1931,só no FN,26/04/1931,América 6-0 Calafate,,Fase Única,"[Cancelado] [Marcello Linhares (3), Sylvestre, Plínio, Lello]"
+1931,só no FN,17/05/1931,Villa Nova 1-2 América,,Fase Única,"[Cancelado] [Geninho | Marcello Linhares, Lello]"
+1931,só no FN,17/05/1931,Fluminense(BH) 6-2 Sete de Setembro,,Fase Única,"[Cancelado] [Dario, Silva, Paulista, Curiol (3) | Camillo (2)]"
+1931,só no FN,24/05/1931,Atlético 2-2 Villa Nova,,Fase Única,"[Cancelado] [Cunha 08, Orlando Vaz 21 | Lêra 58, Prão 72]"
+1931,só no FN,24/05/1931,América 4-2 Fluminense(BH),,Fase Única,"[Cancelado] [Satyro Taboada, Plínio, Ralpho, Marcello Linhares | Vivico, Paulist"
+1931,só no FN,24/05/1931,Guarany(BH) 6-5 Sete de Setembro,,Fase Única,"[Cancelado] [Pianetti (3), Ari, Raimundo, Renato | Camillo (3), Ovídio (2)]"
+1931,só no FN,31/05/1931,Villa Nova 11-0 Calafate,,Fase Única,"[Cancelado] [Lacerda (2), Lêra (2), Tonho (2), Prão (2), Moore (2), Tonílio]"
+1931,só no FN,31/05/1931,Palestra Itália 4-1 Sete de Setembro,,Fase Única,"[Cancelado] [Bengala, Carazzo, Niginho (2) | Ovídio]"
+1931,só no FN,31/05/1931,Atlético 1-2 América,,Fase Única,"[Cancelado] [Orlando Vaz 61 | Lello (2) 35, 63]"
+1931,só no FN,07/06/1931,Atlético 7-1 Sete de Setembro,,Fase Única,"[Cancelado] [Cunha (4), Lauro, Orlando Vaz, Brant | Chiquito]"
+1931,só no FN,07/06/1931,Palestra Itália 1-3 Villa Nova,,Fase Única,"[Cancelado] [Piorra | Prão, Moore, Lêra]"
+1931,só no FN,14/06/1931,Villa Nova 2-1 Sete de Setembro,,Fase Única,"[Cancelado] [Prão, Moore | Cassemiro]"
+1931,só no FN,14/06/1931,América 4-3 Palestra Itália,,Fase Única,"[Cancelado] [Satyro Taboada (2), Bitola (2) | Niginho (2), Piorra]"
+1931,só no FN,21/06/1931,Calafate 5-7 Sete de Setembro,,Fase Única,[Cancelado]
+1931,só no FN,21/06/1931,América 2-1 Guarany(BH),,Fase Única,"[Cancelado] [Ralpho, Marcello Linhares | Arthur] [Jogo cancelado pela LMDT e jog"
+1931,só no FN,09/08/1931,América 11-1 Guarany(BH),,Fase Única,"[Cancelado] [Satyro Taboada (4), Tonico (4), Marcello Linhares (3) | Pianetti]"
+1931,só no FN,23/08/1931,Fluminense(BH) 0-0 Villa Nova,,Fase Única,[Cancelado]
+1931,só no FN,30/08/1931,Atlético 10-0 Sete de Setembro,,Fase Única,"[Cancelado] [Orlando Vaz (5), Brant (2), Said (2), Dalmy]"
+1931,só no FN,30/08/1931,Villa Nova 4-1 Guarany(BH),,Fase Única,"[Cancelado] [Natalino, Prão (2), Canhoto | Pianetti]"
+1931,só no FN,30/08/1931,Calafate 1-7 América,,Fase Única,"[Cancelado] [Fite | Marcello Linhares (3), Satyro Taboada (3), Humberto]"
+1931,só no FN,06/09/1931,América 1-2 Villa Nova,,Fase Única,[Cancelado] [Marcello Linhares | Canhoto (2)]
+1931,só no FN,06/09/1931,Guarany(BH) 0-0 Sete de Setembro,,Fase Única,[Cancelado]
+1931,só no FN,13/09/1931,Villa Nova 2-1 Palestra Itália,,Fase Única,"[Cancelado] [Geninho, Lêra | Bengala]"
+1931,só no FN,13/09/1931,América 7-1 Sete de Setembro,,Fase Única,"[Cancelado] [Marcello Linhares (4), Luizinho (3) | Oscarlino]"
+1931,só no FN,20/09/1931,Sete de Setembro 0-3 Villa Nova,,Fase Única,"[Cancelado] [Tonho, Canhoto, Fernando]"
+1931,só no FN,20/09/1931,Fluminense(BH) 2-4 América,,Fase Única,"[Cancelado] [Paulista, Dario | Lello (2), Tonico, Bitola]"
+1931,só no FN,27/09/1931,Villa Nova 3-3 Atlético,,Fase Única,"[Cancelado] [Lêla (2) 15, 55, Moore 47 | Mário de Castro (3) 52, 66, 70]"
+1931,só no FN,27/09/1931,Palestra Itália 8-1 América,,Fase Única,"[Cancelado] [Bengala, Niginho (4), Alcides (2), Piorra | Marcello Linhares]"
+1931,só no FN,04/10/1931,Sete de Setembro 0-WO Palestra Itália,,Fase Única,[Cancelado]
+1931,só no FN,04/10/1931,América 0-WO Guarany(BH),,Fase Única,[Cancelado]
+1931,só no FN,04/10/1931,Calafate WO-0 Villa Nova,,Fase Única,[Cancelado]
+1931,placar,11/10/1931,Atlético WO-0 América,1931-10-11 América-MG None-None Atlético-MG n/p,Fase Única,[Cancelado] [América desistiu]
+1931,placar,11/10/1931,Fluminense(BH) WO-0 Sete de Setembro,1931-10-11 Fluminense-BH None-None Sete de Setembro-MG n/p,Fase Única,[Cancelado]
+1931,só no FN,01/11/1931,Calafate WO-0 Sete de Setembro,,Fase Única,[Cancelado]
+1931,placar,06/12/1931,Atlético WO-0 Palestra Itália,1931-12-06 Atlético-MG None-None Cruzeiro awd,Final,[Este jogo nÃ£o foi disputado por falta de definiÃ§Ã£o de um Ã¡rbitro neutro do 
+1932 LMDT,placar,21/08/1932,Atlético WO-0 Calafate,1932-08-21 Atlético-MG None-None Calafate awd,Fase Única,[O Calafate informou que iria entregar os pontos]
+1932 LMDT,data (49 d),09/10/1932,Guarany(BH) 4-1 Santa Cruz(BH),1932-11-27 Guarany B. Horizonte 4-1 Santa Cruz B. Horizonte,Fase Única,
+1932 AMEG,placar,30/10/1932,Vespasiano WO-0 América,1932-10-30 Vespasiano-MG None-None América-MG awd,Fase Única,
+1933,placar,29/10/1933,Tupynambás - Atlético,1933-10-29 Tupynambás None-None Atlético-MG n/p,Fase Única,"[Cancelado] [Jogo foi adiado, mas acabou não sendo disputado posteriomente]"
+1933,placar,05/11/1933,Tupynambás 2-3 Tupi,1933-11-05 Tupynambás 2-2 Tupi ,Fase Única,"[Nino, Claudio | Lage, Neri, Miro] [Jogo anulado pela Liga em 04/01/1934.] [Ambo"
+1933,placar,12/11/1933,Tupi - Retiro,1933-11-12 Tupi None-None Retiro n/p,Fase Única,[Cancelado] [Jogo adiado por conta de irregularidades em Juiz de Fora. Acabou nã
+1933,placar,19/11/1933,Sport - América,1933-11-19 Sport-MG None-None América-MG n/p,Fase Única,"[Cancelado] [Jogo adiado, mas acabou não sendo disputado posteriormente]"
+1933,placar,10/12/1933,Sport - Siderúrgica,1933-12-10 Sport-MG None-None Siderúrgica n/p,Fase Única,"[Cancelado] [Jogo adiado, mas acabou não sendo disputado posteriormente]"
+1934,só no banco,1934-05-06,,Atlético-MG 1-3 Villa Nova-MG [Primeira fase] ,,
+1934,só no banco,1934-05-06,,Retiro 1-2 América-MG [Primeira fase] ,,
+1934,só no banco,1934-05-13,,Villa Nova-MG 3-0 Retiro [Primeira fase] ,,
+1934,só no banco,1934-05-13,,Cruzeiro 5-1 Sete de Setembro-MG [Primeira fase] ,,
+1934,só no banco,1934-05-13,,Siderúrgica 3-2 América-MG [Primeira fase] ,,
+1934,só no banco,1934-05-20,,Retiro 5-1 Sete de Setembro-MG [Primeira fase] ,,
+1934,só no banco,1934-05-20,,América-MG 2-2 Cruzeiro [Primeira fase] ,,
+1934,só no banco,1934-05-20,,Siderúrgica 0-3 Atlético-MG [Primeira fase] ,,
+1934,só no banco,1934-05-27,,Siderúrgica 7-1 Sete de Setembro-MG [Primeira fase] ,,
+1934,só no banco,1934-05-27,,Villa Nova-MG 2-2 Cruzeiro [Primeira fase] ,,
+1934,só no banco,1934-06-03,,Villa Nova-MG 2-1 Siderúrgica [Primeira fase] ,,
+1934,só no banco,1934-06-03,,Cruzeiro 2-2 Atlético-MG [Primeira fase] ,,
+1934,só no banco,1934-06-10,,Villa Nova-MG 2-0 Sete de Setembro-MG [Primeira fase] ,,
+1934,só no banco,1934-06-10,,América-MG 1-2 Atlético-MG [Primeira fase] ,,
+1934,só no banco,1934-06-10,,Siderúrgica 4-0 Cruzeiro [Primeira fase] ,,
+1934,só no banco,1934-06-17,,Atlético-MG 4-1 Sete de Setembro-MG [Primeira fase] ,,
+1934,só no banco,1934-06-17,,Retiro 3-1 Cruzeiro [Primeira fase] ,,
+1934,só no banco,1934-06-24,,Siderúrgica 4-1 Retiro [Primeira fase] ,,
+1934,só no banco,1934-06-24,,América-MG 3-3 Villa Nova-MG [Primeira fase] ,,
+1934,só no banco,1934-06-29,,Atlético-MG 0-0 Retiro [Primeira fase] ,,
+1934,só no banco,1934-07-01,,América-MG 2-2 Sete de Setembro-MG [Primeira fase] ,,
+1934,só no banco,1934-07-01,,Siderúrgica 2-1 Villa Nova-MG [Primeira fase] ,,
+1934,só no banco,1934-07-08,,América-MG 1-3 Retiro [Primeira fase] ,,
+1934,só no banco,1934-07-08,,Sete de Setembro-MG 2-6 Atlético-MG [Primeira fase] ,,
+1934,só no banco,1934-07-22,,Retiro 0-7 Villa Nova-MG [Primeira fase] ,,
+1934,só no banco,1934-07-22,,Sete de Setembro-MG 3-2 Cruzeiro [Primeira fase] ,,
+1934,só no banco,1934-07-29,,Retiro 2-2 Siderúrgica [Primeira fase] ,,
+1934,só no banco,1934-07-29,,Atlético-MG 2-0 América-MG [Primeira fase] ,,
+1934,só no banco,1934-08-05,,Sete de Setembro-MG 1-1 Villa Nova-MG [Primeira fase] ,,
+1934,só no banco,1934-08-05,,Cruzeiro 4-2 América-MG [Primeira fase] ,,
+1934,só no banco,1934-08-12,,Sete de Setembro-MG 2-2 Siderúrgica [Primeira fase] ,,
+1934,só no banco,1934-08-12,,Retiro 1-2 Atlético-MG [Primeira fase] ,,
+1934,só no banco,1934-08-19,,Cruzeiro 3-2 Retiro [Primeira fase] ,,
+1934,só no banco,1934-08-19,,Villa Nova-MG 11-0 América-MG [Primeira fase] ,,
+1934,só no banco,1934-08-26,,Sete de Setembro-MG 0-2 Retiro [Primeira fase] ,,
+1934,só no banco,1934-08-26,,Atlético-MG 2-0 Cruzeiro [Primeira fase] ,,
+1934,só no banco,1934-09-02,,América-MG 1-3 Siderúrgica [Primeira fase] ,,
+1934,só no banco,1934-09-23,,Atlético-MG 1-0 Siderúrgica [Primeira fase] ,,
+1934,só no banco,1934-09-30,,Cruzeiro 1-1 Siderúrgica [Primeira fase] ,,
+1934,só no banco,1934-10-07,,Cruzeiro 0-3 Villa Nova-MG [Primeira fase] ,,
+1934,só no banco,1934-10-07,,Sete de Setembro-MG 2-5 América-MG [Primeira fase] ,,
+1934,só no banco,1934-11-18,,Villa Nova-MG 1-0 Atlético-MG [Primeira fase] ,,
+1935,placar,07/07/1935,Retiro 0-WO Siderúrgica,1935-07-07 Retiro None-None Siderúrgica awd,Fase Única,
+1935,placar,14/07/1935,Retiro 0-WO Palestra Itália,1935-07-14 Retiro None-None Cruzeiro awd,Fase Única,
+1936,só no FN,24/05/1936,América 6-2 Retiro,,Fase Única,"[Cancelado] [Alcides (2), Rebolo (2), Nélson, Celeste | Carioca, Nestor]"
+1936,só no FN,24/05/1936,Villa Nova 3-3 Palestra Itália,,Fase Única,"[Cancelado] [Perácio, Lêra, Alfredo Bernardino | Randazzo, Niginho (2)]"
+1936,só no FN,31/05/1936,Villa Nova 11-1 Retiro,,Fase Única,"[Cancelado] [Perácio (7), Prão, Tonho, Alfredo Bernardino, Paulo | Furtado]"
+1936,só no FN,14/06/1936,Retiro 3-4 Palestra Itália,,Fase Única,"[Cancelado] [Otacílio, Tão, Carioca | Niginho (2), Orlando Fantoni (2)]"
+1936,só no FN,21/06/1936,Palestra Itália 1-6 Atlético,,Fase Única,"[Cancelado] [Niginho | Guará (3), Paulista, Sandro, Elair]"
+1936,só no FN,28/06/1936,América 5-3 Villa Nova,,Fase Única,"[Cancelado] [Rebolo, Nélson (2), Celeste, Alcides | Tonho, Prão, Alfredo Bernard"
+1936,só no FN,12/07/1936,América 2-5 Palestra Itália,,Fase Única,"[Cancelado] [Alcides, Rebolo | Bengala, Niginho (3), Tião]"
+1936,só no FN,02/08/1936,Palestra Itália 3-2 Siderúrgica,,Fase Única,"[Cancelado] [Canário (2), Niginho | Chiquito, Waldemar]"
+1936,só no FN,02/08/1936,Villa Nova 1-0 Atlético,,Fase Única,[Cancelado] [Lêra]
+1936,só no FN,09/08/1936,Villa Nova 2-0 Siderúrgica,,Fase Única,"[Cancelado] [Tico-Tico, Canhoto]"
+1936,só no FN,16/08/1936,Siderúrgica 0-3 América,,Fase Única,"[Cancelado] [Nélson (2), Alcides]"
+1936,só no FN,23/08/1936,Atlético 5-4 América,,Fase Única,"[Cancelado] [Guará (3), Paulista, Bazzoni | Miro (2), Nélson, Lima]"
+1936,só no FN,06/09/1936,Atlético 3-2 Villa Nova,,Fase Única,"[Cancelado] [Rezende, Guará, Paulista | Alfredo Bernardino, Prão] [Dúvida no seg"
+1936,só no FN,06/09/1936,Siderúrgica 3-3 Palestra Itália,,Fase Única,"[Cancelado] [Gutierrez (2), Chiquito | Orlando Fantoni (2), Geraldino]"
+1936,só no FN,06/09/1936,Retiro 1-2 América,,Fase Única,"[Cancelado] [Ary | Lima, Alcides]"
+1936,só no FN,13/09/1936,América 0-0 Atlético,,Fase Única,[Cancelado]
+1936,só no FN,20/09/1936,Palestra Itália 6-0 Retiro,,Fase Única,"[Cancelado] [Caieira, Orlando Fantoni, Bengala (2), Niginho (2)]"
+1936,só no FN,20/09/1936,Villa Nova 4-3 América,,Fase Única,"[Cancelado] [Mestiço (2), Perácio, Alfredo Bernardino | Nelson, Rebolo (2)]"
+1936,só no FN,27/09/1936,Palestra Itália 3-2 Villa Nova,,Fase Única,"[Cancelado] [Bengala, Niginho (2) | Mestiço, Perácio]"
+1936,só no FN,04/10/1936,Palestra Itália 1-3 América,,Fase Única,"[Cancelado] [Bengala | Alcides (2), Rebolo]"
+1936,só no FN,11/10/1936,América 5-1 Siderúrgica,,Fase Única,"[Cancelado] [Alcides, Celeste, Lima, Nélson, Rebolo | Chola]"
+1936,só no FN,18/10/1936,Retiro 1-10 Villa Nova,,Fase Única,"[Cancelado] [Otacílio | Canhoto (2), Perácio (5), Lêra (2), Tonho]"
+1936,só no FN,25/10/1936,Siderúrgica 3-6 Villa Nova,,Fase Única,"[Cancelado] [Geraldo, Marques, Rômulo | Zenzem (2), Lêra, Prão, Mestiço]"
+1936,só no FN,25/10/1936,Atlético 2-0 Palestra Itália,,Fase Única,"[Cancelado] [Sandro, Paulista] [Palestra abandonou a partida aos 50' e a competi"
+1936,só no FN,08/11/1936,Villa Nova 2-1 Siderúrgica,,Fase Única,"[Cancelado] [Prão, Perácio | Ceci]"
+1936,só no FN,20/12/1936,Villa Nova 8-1 Retiro,,Fase Única,"[Cancelado] [Mestiço (2), Tonho, Prão (3), Perácio (2) | Furtado]"
+1936,só no FN,27/12/1936,Villa Nova 2-2 Siderúrgica,,Fase Única,"[Cancelado] [Perácio (2) | Ceci, Oswaldinho]"
+1936,placar,03/01/1937,Retiro 0-WO Siderúrgica,1937-01-03 Retiro None-None Siderúrgica awd,Fase Única,
+1937,placar,02/01/1938,Atlético 1-1 Retiro,1938-01-02 Retiro 1-2 Atlético-MG ,1ª Fase,[Guará | Canhoto]
+1937,só no banco,1938-01-26,,Atlético-MG 1-1 Retiro [Primeira fase] ,,
+1938,data (3 d),05/05/1938,Palestra Itália 1-2 Siderúrgica,1938-05-08 Cruzeiro 1-2 Siderúrgica,Fase Única,
+1938,data (3 d),05/05/1938,Villa Nova 0-2 América,1938-05-08 Villa Nova-MG 0-2 América-MG,Fase Única,
+1938,data (3 d),07/07/1938,Palestra Itália 2-0 América,1938-07-10 Cruzeiro 2-0 América-MG,Fase Única,
+1939,data (1 d),26/06/1939,Siderúrgica 3-2 Palestra Itália,1939-06-25 Siderúrgica 3-2 Cruzeiro,Fase Única,
+1939,data (8 d),20/08/1939,Atlético 1-0 Villa Nova,1939-08-28 Atlético-MG 1-0 Villa Nova-MG,Fase Única,
+1939,placar,15/02/1940,Villa Nova WO-0 Palestra Itália,1940-02-15 Villa Nova-MG None-None Cruzeiro awd,Fase Única,
+1939,só no FN,03/03/1940,Palestra Itália 5-2 Sete de Setembro,,Fase Única,[O Palestra escalou 2 jogadores irregulares] [Sete de Setembro ganhou os pontos 
+1940,só no FN,19/05/1940,Sete de Setembro 1-4 Atlético,,Fase Única,"[Cancelado] [Tiriri | Hamilton (2), Manja, Nicola] [Sete de Setembro desistiu e "
+1940,só no FN,09/06/1940,Palestra Itália 4-1 Sete de Setembro,,Fase Única,"[Cancelado] [Niginho, Geraldino, Geninho, Carlos Alberto | Bigode] [Sete de Sete"
+1940,só no FN,16/06/1940,América 2-3 Sete de Setembro,,Fase Única,"[Cancelado] [Rômulo, Tavinho | Cury, Edgard (2)] [Sete de Setembro desistiu e se"
+1940,só no FN,30/06/1940,Siderúrgica 7-1 Sete de Setembro,,Fase Única,"[Cancelado] [Oswaldo, Tonho, Arlindo, Nino (3), Dimas | Edgard] [Sete de Setembr"
+1940,só no FN,07/07/1940,Sete de Setembro 1-3 Villa Nova,,Fase Única,"[Cancelado] [Edgard | Jair, Canhoto, Fuínha] [Sete de Setembro desistiu e seus j"
+1940,data (30 d),21/07/1940,Siderúrgica 2-2 Villa Nova,1940-06-21 Siderúrgica 2-2 Villa Nova-MG,Fase Única,
+1940,só no FN,20/10/1940,Sete de Setembro 1-4 América,,Fase Única,"[Cancelado] [Tiriri | Martins (3), Graxista] [Sete de Setembro desistiu e seus j"
+1940,só no FN,03/11/1940,Villa Nova 5-1 Sete de Setembro,,Fase Única,"[Cancelado] [Jair (2), Leleco, Canhoto (2) | Paulo] [Sete de Setembro desistiu e"
+1940,só no FN,15/12/1940,Atlético 2-0 Sete de Setembro,,Fase Única,"[Cancelado] [Baiano, Resende] [Sete de Setembro desistiu e seus jogos foram canc"
+1940,só no FN,,Atlético - Palestra Itália,,__/__/____ - Jogo Cancelado,[Cancelado] [A partida entre Atlético e Palestra pela 1ª Fase não foi disputada 
+1940,só no banco,1940-12-29,,Atlético-MG 1-3 Cruzeiro [Final] ,,
+1941,data (1 d),31/05/1941,Atlético 3-1 Villa Nova,1941-06-01 Atlético-MG 3-1 Villa Nova-MG,1ª Fase,
+1942,só no FN,15/05/1942,Atlético 3-1 Aeroporto,,Fase Única,"[Cancelado] [Tião, Nicola, Hamilton | Joãosinho]"
+1942,só no FN,31/05/1942,América 4-1 Aeroporto,,Fase Única,"[Cancelado] [Téo (2), Gabardinho, Pescoço | Chiquinho]"
+1942,só no FN,14/06/1942,Villa Nova 2-2 Aeroporto,,Fase Única,"[Cancelado] [Nelson, Chumbinho | Coquinho, Itália]"
+1942,data (4 d),28/06/1942,Atlético 4-1 Villa Nova,1942-06-24 Atlético-MG 4-1 Villa Nova-MG,Fase Única,
+1942,só no FN,28/06/1942,Siderúrgica 1-1 Aeroporto,,Fase Única,[Cancelado] [Marcelo | Pimpão]
+1942,só no FN,12/07/1942,Palestra Mineiro 6-2 Aeroporto,,Fase Única,"[Cancelado] [Orlando Fantoni (2), Niginho (3), Nogueirinha | Zé D'Aninha, Itália"
+1942,só no FN,26/07/1942,Aeroporto 2-1 Sete de Setembro,,Fase Única,"[Cancelado] [Zé D'Aninha, Chiquinho | Paiva]"
+1944,data (7 d),16/04/1944,Siderúrgica 5-3 América,1944-04-23 Siderúrgica 5-3 América-MG,Fase Única,
+1944,data (1 d),15/05/1944,Villa Nova 4-2 Siderúrgica,1944-05-14 Villa Nova-MG 4-2 Siderúrgica,Fase Única,
+1944,placar,04/06/1944,América 1-1 Siderúrgica,1944-06-04 América-MG 1-2 Siderúrgica ,Fase Única,
+1944,placar,18/06/1944,Sete de Setembro FR 2-2 Siderúrgica,1944-06-18 Sete de Setembro-MG 0-0 Siderúrgica ,Fase Única,
+1944,placar,14/01/1945,Sete de Setembro FR 0-0 Siderúrgica,1945-01-06 Sete de Setembro-MG 2-2 Siderúrgica ,Fase Única,
+1944,placar,27/01/1945,América 1-2 Siderúrgica,1945-01-27 América-MG 1-1 Siderúrgica ,Fase Única,
+1944,placar,04/02/1945,Atlético 0-WO Cruzeiro,1945-02-04 Atlético-MG None-None Cruzeiro awd,Fase Única,
+1945,data (29 d),02/06/1945,Atlético 4-0 Uberaba,1945-07-01 Atlético-MG 4-0 Uberaba,Fase Única,
+1945,placar,25/08/1945,Uberaba 0-0 Sete de Setembro FR,1945-08-25 Uberaba None-None Sete de Setembro-MG awd,Fase Única,[Sete de Setembro FR ganhou os pontos da partida]
+1947,placar,19/10/1947,Villa Nova 2-2 Sete de Setembro FR,1947-10-19 Villa Nova-MG 2-5 Sete de Setembro-MG ,Fase Única,"[Petrônio (2) | Rizzo, Mazinho]"
+1950,data (30 d),23/07/1950,Atlético 6-0 Villa Nova,1950-06-23 Atlético-MG 6-0 Villa Nova-MG,Fase Única,
+1950,data (30 d),23/07/1950,Metalusina 3-4 América,1950-06-23 Metalusina 3-4 América-MG,Fase Única,
+1950,data (30 d),30/07/1950,Siderúrgica 5-0 Sete de Setembro,1950-06-30 Siderúrgica 5-0 Sete de Setembro-MG,Fase Única,
+1951,data (1 d),26/08/1951,Sete de Setembro 1-2 Meridional,1951-08-25 Sete de Setembro-MG 1-2 Meridional,Fase Única,
+1951,só no banco,1951-07-27,,Metalusina 1-0 América-MG [Primeira fase] ,,
+1952,data (1 d),03/08/1952,Atlético 2-1 Asas,1952-08-04 Atlético-MG 2-1 Asas,1º Turno,
+1952,data (1 d),03/08/1952,Metalusina 2-1 Villa Nova,1952-08-04 Metalusina 2-1 Villa Nova-MG,1º Turno,
+1952,data (1 d),03/08/1952,Meridional 1-1 América,1952-08-04 Meridional 1-1 América-MG,1º Turno,
+1953,data (7 d),28/06/1953,Atlético 2-1 América,1953-07-05 Atlético-MG 2-1 América-MG,1º Turno,
+1954,data (999 d),01/05/1955,Atlético 2-0 Cruzeiro,None Atlético-MG 2-0 Cruzeiro,Final,
+1955,placar,04/09/1955,Atlético WO-0 América,1955-09-04 Atlético-MG None-None América-MG awd,1º Turno,[América não jogou em protesto contra a FMF alegando que a mesma deveria banir o
+1956,data (92 d),18/11/1956,Sete de Setembro 2-1 Siderúrgica,1956-08-18 Sete de Setembro-MG 2-1 Siderúrgica,2º Turno,
+1957,data (1 d),14/07/1957,Siderúrgica 5-0 Metalusina,1957-07-13 Siderúrgica 5-0 Metalusina,1º Turno,
+1957,data (31 d),12/11/1957,Sete de Setembro 1-3 Democrata(SL),1957-10-12 Sete de Setembro-MG 1-3 Democrata-SL,2º Turno,
+1958,placar,01/03/1959,Uberaba 2-2 América,1959-03-29 Uberaba 1-2 América-MG ,2º Turno,[Cancelado] [Jogo cancelado a pedido das duas equipes porque o tamanho do gol es
+1958,só no FN,29/03/1959,Uberaba 1-2 América,,2º Turno,"[Paulinho | Ernani, Gunga]"
+1958,data (365 d),05/04/1959,Cruzeiro 1-1 América,1958-04-05 Cruzeiro 1-1 América-MG,2º Turno - Desempate,
+1958,data (365 d),09/04/1959,América 1-1 Cruzeiro,1958-04-09 América-MG 1-1 Cruzeiro,2º Turno - Desempate,
+1958,data (365 d),12/04/1959,América 3-1 Cruzeiro,1958-04-12 América-MG 3-1 Cruzeiro,2º Turno - Desempate,
+1959,data (7 d),12/07/1959,Bela Vista 3-2 Curvelo,1959-07-05 Bela Vista-MG 3-2 Curvelo,Torneio Eliminatório,
+1959,placar,12/07/1959,Pedro Leopoldo 2-2 Asas,1959-07-05 Pedro Leopoldo FC 3-2 Asas ,Torneio Eliminatório,
+1959,data (7 d),12/07/1959,Guarani 2-2 Democrata(SL),1959-07-05 Guarani-MG 2-2 Democrata-SL,Torneio Eliminatório,
+1959,data (14 d),19/07/1959,Asas 1-3 Democrata(SL),1959-07-05 Asas 1-3 Democrata-SL,Torneio Eliminatório,
+1959,data (14 d),19/07/1959,Curvelo 3-2 Pedro Leopoldo,1959-07-05 Curvelo 3-2 Pedro Leopoldo FC,Torneio Eliminatório,
+1959,data (14 d),19/07/1959,Bela Vista 1-0 Guarani,1959-07-05 Bela Vista-MG 1-0 Guarani-MG,Torneio Eliminatório,
+1959,data (21 d),26/07/1959,Pedro Leopoldo 2-1 Bela Vista,1959-07-05 Pedro Leopoldo FC 2-1 Bela Vista-MG,Torneio Eliminatório,
+1959,placar,26/07/1959,Democrata(SL) 2-0 Curvelo,1959-07-05 Democrata-SL 3-0 Curvelo ,Torneio Eliminatório,
+1959,data (21 d),26/07/1959,Asas 3-2 Guarani,1959-07-05 Asas 3-2 Guarani-MG,Torneio Eliminatório,
+1959,data (28 d),02/08/1959,Bela Vista 0-3 Democrata(SL),1959-07-05 Bela Vista-MG 0-3 Democrata-SL,Torneio Eliminatório,
+1959,data (28 d),02/08/1959,Pedro Leopoldo 1-2 Guarani,1959-07-05 Guarani-MG 2-1 Pedro Leopoldo FC,Torneio Eliminatório,
+1959,data (28 d),02/08/1959,Curvelo 2-2 Asas,1959-07-05 Curvelo 2-2 Asas,Torneio Eliminatório,
+1959,data (35 d),09/08/1959,Asas 0-0 Bela Vista,1959-07-05 Asas 0-0 Bela Vista-MG,Torneio Eliminatório,
+1959,data (35 d),09/08/1959,Curvelo 1-1 Guarani,1959-07-05 Curvelo 1-1 Guarani-MG,Torneio Eliminatório,
+1959,data (35 d),09/08/1959,Pedro Leopoldo 1-1 Democrata(SL),1959-07-05 Pedro Leopoldo FC 1-1 Democrata-SL,Torneio Eliminatório,
+1959,data (42 d),16/08/1959,Curvelo 1-3 Bela Vista,1959-07-05 Curvelo 1-3 Bela Vista-MG,Torneio Eliminatório,
+1959,data (42 d),16/08/1959,Democrata(SL) 1-1 Guarani,1959-07-05 Democrata-SL 1-1 Guarani-MG,Torneio Eliminatório,
+1959,data (42 d),16/08/1959,Asas 3-3 Pedro Leopoldo,1959-07-05 Asas 3-3 Pedro Leopoldo FC,Torneio Eliminatório,
+1959,data (49 d),23/08/1959,Pedro Leopoldo 3-1 Curvelo,1959-07-05 Pedro Leopoldo FC 3-1 Curvelo,Torneio Eliminatório,
+1959,data (49 d),23/08/1959,Democrata(SL) 2-0 Asas,1959-07-05 Democrata-SL 2-0 Asas,Torneio Eliminatório,
+1959,data (49 d),23/08/1959,Guarani 3-0 Bela Vista,1959-07-05 Guarani-MG 3-0 Bela Vista-MG,Torneio Eliminatório,
+1959,data (56 d),30/08/1959,Bela Vista 3-1 Pedro Leopoldo,1959-07-05 Bela Vista-MG 3-1 Pedro Leopoldo FC,Torneio Eliminatório,
+1959,só no FN,30/08/1959,Guarani 2-0 Asas,,Torneio Eliminatório,
+1959,data (56 d),30/08/1959,Curvelo 2-2 Democrata(SL),1959-07-05 Curvelo 2-2 Democrata-SL,Torneio Eliminatório,
+1959,data (1 d),06/09/1959,Democrata(SL) 3-0 Bela Vista,1959-09-07 Democrata-SL 3-0 Bela Vista-MG,Torneio Eliminatório,
+1959,data (1 d),06/09/1959,Guarani 1-2 Pedro Leopoldo,1959-09-07 Pedro Leopoldo FC 2-1 Guarani-MG,Torneio Eliminatório,
+1959,só no banco,1959-07-05,,Guarani-MG 2-1 Asas [Fase classificatória] ,,
+1960,placar,29/12/1960,Cruzeiro 2-1 Pedro Leopoldo,1960-12-29 Cruzeiro 3-1 Pedro Leopoldo FC ,Fase Única,"[Raimundinho, Rossi | Caé]"
+1960,placar,15/01/1961,Curvelo WO-0 Metalusina,1961-01-15 Curvelo None-None Metalusina awd,Fase Única,
+1961,data (2 d),22/03/1962,Sete de Setembro 2-1 Siderúrgica,1962-03-24 Sete de Setembro-MG 2-1 Siderúrgica,Fase Única,
+1962,data (10 d),02/09/1962,Atlético 0-3 Pedro Leopoldo,1962-09-12 Atlético-MG 0-3 Pedro Leopoldo FC,1ª Fase,
+1962,placar,15/02/1963,Atlético 1-1 Cruzeiro,1963-02-15 Atlético-MG 2-1 Cruzeiro ,Final - Desempate,"[Pro 1-0] [Dinar 55, Toninho 98 | Rossi 20] [Atlético campeão]"
+1963,placar,08/09/1963,Siderúrgica 1-1 Renascença,1963-09-08 Siderúrgica 1-0 Renascença ,Fase Única,
+1963,data (1 d),25/10/1963,Atlético 2-1 Uberaba,1963-10-26 Atlético-MG 2-1 Uberaba,Fase Única,
+1963,data (1 d),26/10/1963,Democrata(SL) 0-0 Villa Nova,1963-10-27 Democrata-SL 0-0 Villa Nova-MG,Fase Única,
+1963,data (1 d),27/10/1963,Cruzeiro 2-0 América,1963-10-28 Cruzeiro 2-0 América-MG,Fase Única,
+1963,data (1 d),27/10/1963,Valeriodoce 1-0 Renascença,1963-10-28 Valeriodoce 1-0 Renascença,Fase Única,
+1963,data (1 d),27/10/1963,Uberlândia 3-1 Guarani,1963-10-28 Uberlândia 3-1 Guarani-MG,Fase Única,
+1963,data (1 d),27/10/1963,Siderúrgica 3-2 Pedro Leopoldo,1963-10-28 Siderúrgica 3-2 Pedro Leopoldo FC,Fase Única,
+1965,data (1 d),06/11/1965,América 3-0 Guarani,1965-11-05 América-MG 3-0 Guarani-MG,Fase Única,
+1966,data (4 d),07/08/1966,América 3-0 Siderúrgica,1966-08-11 América-MG 3-0 Siderúrgica,Fase Única,
+1966,data (4 d),11/08/1966,Valeriodoce 1-0 Uberaba,1966-08-07 Valeriodoce 1-0 Uberaba,Fase Única,
+1967,data (1 d),07/10/1967,Democrata(SL) 3-1 Valeriodoce,1967-10-08 Democrata-SL 3-1 Valeriodoce,Fase Única,
+1967,data (1 d),07/10/1967,Formiga 2-0 Uberlândia,1967-10-08 Formiga 2-0 Uberlândia,Fase Única,
+1967,data (1 d),07/10/1967,Araxá 3-0 Nacional(U),1967-10-08 Araxá 3-0 Nacional Uberaba,Fase Única,
+1967,data (1 d),07/10/1967,Atlético 2-0 USIPA,1967-10-08 Atlético-MG 2-0 Usipa,Fase Única,
+1967,data (1 d),08/10/1967,América 1-1 Villa Nova,1967-10-07 América-MG 1-1 Villa Nova-MG,Fase Única,
+1967,data (1 d),02/12/1967,Cruzeiro 2-0 Formiga,1967-12-03 Cruzeiro 2-0 Formiga,Fase Única,
+1967,data (1 d),02/12/1967,Uberlândia 0-1 Uberaba,1967-12-03 Uberlândia 0-1 Uberaba,Fase Única,
+1967,data (1 d),02/12/1967,Araxá 1-0 Democrata(SL),1967-12-03 Araxá 1-0 Democrata-SL,Fase Única,
+1967,data (1 d),02/12/1967,Nacional(U) 2-1 USIPA,1967-12-03 Nacional Uberaba 2-1 Usipa,Fase Única,
+1967,data (1 d),03/12/1967,América 3-0 Valeriodoce,1967-12-02 América-MG 3-0 Valeriodoce,Fase Única,
+1968,data (3 d),03/08/1968,América 0-2 Uberaba,1968-07-31 América-MG 0-2 Uberaba,Fase Única,
+1968,data (3 d),03/08/1968,Atlético 1-2 Uberlândia,1968-07-31 Atlético-MG 1-2 Uberlândia,Fase Única,
+1969,data (4 d),06/04/1969,Independente 1-4 América,1969-04-02 Independente-MG 1-4 América-MG,1º Turno,
+1969,data (4 d),06/04/1969,Uberlândia 0-1 Valeriodoce,1969-04-02 Uberlândia 0-1 Valeriodoce,1º Turno,
+1969,data (4 d),06/04/1969,Democrata(GV) 3-1 Formiga,1969-04-02 Democrata-GV 3-1 Formiga,1º Turno,
+1969,data (1 d),15/05/1969,Villa Nova 3-4 Formiga,1969-05-14 Villa Nova-MG 3-4 Formiga,2º Turno,
+1969,data (2 d),21/05/1969,Tupi 2-2 Villa Nova,1969-05-23 Tupi 2-2 Villa Nova-MG,2º Turno,
+1969,placar,03/07/1969,Democrata(GV) 1-1 Tupi,1969-07-03 Democrata-GV 1-2 Tupi ,2º Turno,
+1970,só no FN,04/03/1970,Uberlândia - Independente,,Fase Classificatória,[Cancelado] [Independente desistiu]
+1970,placar,21/03/1970,Tupynambás 0-2 Sport,1970-03-21 Tupynambás 0-0 Sport-MG ,Fase Classificatória,
+1970,data (1 d),15/07/1970,América 2-1 Atlético(TC),1970-07-16 América-MG 2-1 Atl. Três Corações,Fase Final,
+1970,data (1 d),19/07/1970,Cruzeiro 2-2 Villa Nova,1970-07-18 Cruzeiro 2-2 Villa Nova-MG,Fase Final,
+1970,data (1 d),19/07/1970,Atlético 4-0 Fluminense,1970-07-18 Atlético-MG 4-0 Fluminense-MG,Fase Final,
+1970,data (1 d),22/07/1970,Sport 0-0 América,1970-07-23 Sport-MG 0-0 América-MG,Fase Final,
+1970,data (1 d),02/08/1970,América 2-0 Uberaba,1970-08-01 América-MG 2-0 Uberaba,Fase Final,
+1970,placar,13/09/1970,Valeriodoce 2-0 Uberaba,1970-09-13 Valeriodoce 3-0 Uberaba ,Fase Final,
+1970,placar,17/09/1970,Atlético(TC) 1-0 Uberlândia,1970-09-17 Atl. Três Corações 2-2 Uberlândia ,Fase Final,
+1971,só no FN,10/03/1971,Atlético(TC) 2-1 Nacional(M),,Fase Classificatória - Extra,[Atlético(TC) conquista a última vaga]
+1971,placar,17/03/1971,Uberaba 1-1 Atlético(TC),1971-03-17 Uberaba 0-0 Atl. Três Corações ,Fase Final,
+1971,data (1 d),13/05/1971,Fluminense 1-0 Cassimiro de Abreu,1971-05-12 Fluminense-MG 1-0 Cassimiro de Abreu,Fase Final,
+1971,data (1 d),19/06/1971,Cassimiro de Abreu 0-1 Atlético,1971-06-20 Cassimiro de Abreu 0-1 Atlético-MG,Fase Final,
+1971,data (1 d),19/06/1971,Uberlândia 1-0 Villa Nova,1971-06-20 Uberlândia 1-0 Villa Nova-MG,Fase Final,
+1971,data (1 d),19/06/1971,Uberaba 0-1 Valeriodoce,1971-06-20 Uberaba 0-1 Valeriodoce,Fase Final,
+1971,data (1 d),19/06/1971,Atlético(TC) 0-0 Flamengo FC,1971-06-20 Atl. Três Corações 0-0 Flamengo FC-MG,Fase Final,
+1971,só no banco,1971-03-10,,Atlético-MG 2-1 Nacional Atl. Muriaé [Fase classificatória - Desempate] ,,
+1972,data (999 d),02/03/1972,Uberaba 3-0 Nacional(U),None Uberaba 3-0 Nacional Uberaba,Fase Classificatória - Final,
+1972,data (999 d),05/03/1972,Nacional(U) 1-1 Uberaba,None Uberaba 1-1 Nacional Uberaba,Fase Classificatória - Final,
+1972,placar,07/09/1972,Cruzeiro 1-1 Atlético,1972-09-07 Cruzeiro 2-1 Atlético-MG ,Final,"[Pro 1-0] [Palhinha (2) 036, 114 | Dario 62] [Cruzeiro campeão]"
+1973,data (14 d),15/10/1972,Araguari 0-2 União Tijucana,1972-10-29 Araguari 0-2 União Tijucana,Fase Classificatória,
+1973,data (14 d),15/10/1972,Independente 0-2 Uberaba,1972-10-29 Independente-MG 0-2 Uberaba,Fase Classificatória,
+1973,data (7 d),05/11/1972,Araguari 0-3 Independente,1972-10-29 Araguari 0-3 Independente-MG,Fase Classificatória,
+1973,data (7 d),05/11/1972,União Tijucana 2-2 Uberaba,1972-10-29 União Tijucana 2-2 Uberaba,Fase Classificatória,
+1973,data (7 d),19/11/1972,Uberaba 3-1 Independente,1972-11-26 Uberaba 3-1 Independente-MG,Fase Classificatória,
+1973,data (7 d),19/11/1972,União Tijucana 4-0 Araguari,1972-11-26 União Tijucana 4-0 Araguari,Fase Classificatória,
+1973,data (7 d),04/04/1973,América 4-1 Villa Nova,1973-03-28 América-MG 4-1 Villa Nova-MG,1ª Fase,
+1973,data (7 d),04/04/1973,Uberlândia 0-2 Cruzeiro,1973-03-28 Uberlândia 0-2 Cruzeiro,1ª Fase,
+1973,data (7 d),04/04/1973,Nacional(U) 1-0 Atlético(TC),1973-03-28 Nacional Uberaba 1-0 Atl. Três Corações,1ª Fase,
+1973,data (11 d),08/04/1973,Villa Nova 1-1 Nacional(U),1973-03-28 Villa Nova-MG 1-1 Nacional Uberaba,1ª Fase,
+1973,data (11 d),08/04/1973,Atlético(TC) 2-1 Cruzeiro,1973-03-28 Atl. Três Corações 2-1 Cruzeiro,1ª Fase,
+1973,data (11 d),08/04/1973,América 2-1 Uberlândia,1973-03-28 América-MG 2-1 Uberlândia,1ª Fase,
+1973,data (8 d),08/04/1973,Nacional(M) 1-2 Uberaba,1973-03-31 Nacional Atl. Muriaé 1-2 Uberaba,1ª Fase,
+1973,data (8 d),08/04/1973,União Tijucana 1-2 Caldense,1973-03-31 União Tijucana 1-2 Caldense,1ª Fase,
+1973,data (11 d),11/04/1973,União Tijucana 3-1 Nacional(M),1973-03-31 União Tijucana 3-1 Nacional Atl. Muriaé,1ª Fase,
+1973,data (11 d),11/04/1973,Caldense 0-0 Valeriodoce,1973-03-31 Caldense 0-0 Valeriodoce,1ª Fase,
+1973,data (15 d),15/04/1973,Valeriodoce 2-0 Nacional(M),1973-03-31 Valeriodoce 2-0 Nacional Atl. Muriaé,1ª Fase,
+1973,data (15 d),15/04/1973,Uberaba 3-0 União Tijucana,1973-03-31 Uberaba 3-0 União Tijucana,1ª Fase,
+1973,data (4 d),22/04/1973,Villa Nova 2-1 América,1973-04-18 Villa Nova-MG 2-1 América-MG,1ª Fase,
+1973,data (4 d),22/04/1973,Nacional(U) 0-2 Cruzeiro,1973-04-18 Nacional Uberaba 0-2 Cruzeiro,1ª Fase,
+1973,data (4 d),22/04/1973,Atlético(TC) 3-1 Uberlândia,1973-04-18 Atl. Três Corações 3-1 Uberlândia,1ª Fase,
+1973,data (22 d),22/04/1973,Caldense 1-0 União Tijucana,1973-03-31 Caldense 1-0 União Tijucana,1ª Fase,
+1973,data (22 d),22/04/1973,Valeriodoce 1-2 Uberaba,1973-03-31 Valeriodoce 1-2 Uberaba,1ª Fase,
+1973,data (25 d),25/04/1973,Uberaba 3-1 Nacional(M),1973-03-31 Uberaba 3-1 Nacional Atl. Muriaé,1ª Fase,
+1973,data (25 d),25/04/1973,Valeriodoce 2-0 União Tijucana,1973-03-31 Valeriodoce 2-0 União Tijucana,1ª Fase,
+1973,data (29 d),29/04/1973,Nacional(M) 0-2 Valeriodoce,1973-03-31 Nacional Atl. Muriaé 0-2 Valeriodoce,1ª Fase,
+1973,data (29 d),29/04/1973,Uberaba 0-1 Caldense,1973-03-31 Uberaba 0-1 Caldense,1ª Fase,
+1973,data (7 d),10/05/1973,Cruzeiro 1-1 América,1973-05-03 Cruzeiro 1-1 América-MG,1ª Fase,
+1973,data (7 d),10/05/1973,Uberlândia 3-0 Nacional(U),1973-05-03 Uberlândia 3-0 Nacional Uberaba,1ª Fase,
+1973,data (7 d),10/05/1973,Atlético(TC) 0-1 Villa Nova,1973-05-03 Atl. Três Corações 0-1 Villa Nova-MG,1ª Fase,
+1974,data (4 d),25/08/1974,Uberaba 0-3 Cruzeiro,1974-08-21 Uberaba 0-3 Cruzeiro,1ª Fase,
+1974,data (4 d),25/08/1974,Villa Nova 2-1 ESAB,1974-08-21 Villa Nova-MG 2-1 ESAB,1ª Fase,
+1974,data (4 d),25/08/1974,Atlético(TC) 0-0 Valeriodoce,1974-08-21 Atl. Três Corações 0-0 Valeriodoce,1ª Fase,
+1974,data (11 d),01/09/1974,Cruzeiro 4-1 ESAB,1974-08-21 Cruzeiro 4-1 ESAB,1ª Fase,
+1974,data (11 d),01/09/1974,Uberlândia 1-1 Atlético(TC),1974-08-21 Uberlândia 1-1 Atl. Três Corações,1ª Fase,
+1974,data (11 d),01/09/1974,Valeriodoce 1-1 Villa Nova,1974-08-21 Valeriodoce 1-1 Villa Nova-MG,1ª Fase,
+1974,data (24 d),14/09/1974,Cruzeiro 5-0 Atlético(TC),1974-08-21 Cruzeiro 5-0 Atl. Três Corações,1ª Fase,
+1974,data (4 d),22/09/1974,União Tijucana 0-0 Sete de Setembro,1974-09-18 União Tijucana 0-0 Sete de Setembro-MG,1ª Fase,
+1974,data (4 d),22/09/1974,Caldense 1-0 Nacional(M),1974-09-18 Caldense 1-0 Nacional Atl. Muriaé,1ª Fase,
+1974,data (7 d),22/09/1974,Uberlândia 0-1 Cruzeiro,1974-09-15 Uberlândia 0-1 Cruzeiro,1ª Fase,
+1974,data (7 d),22/09/1974,Atlético(TC) 1-4 Villa Nova,1974-09-15 Atl. Três Corações 1-4 Villa Nova-MG,1ª Fase,
+1974,data (7 d),22/09/1974,Valeriodoce 2-0 Uberaba,1974-09-15 Valeriodoce 2-0 Uberaba,1ª Fase,
+1974,data (6 d),16/10/1974,América 5-0 Nacional(M),1974-10-10 América-MG 5-0 Nacional Atl. Muriaé,2ª Fase - Fase Semifinal,
+1974,data (6 d),16/10/1974,Cruzeiro 2-2 Villa Nova,1974-10-10 Cruzeiro 2-2 Villa Nova-MG,2ª Fase - Fase Semifinal,
+1974,data (6 d),16/10/1974,Uberaba 0-1 Atlético,1974-10-10 Uberaba 0-1 Atlético-MG,2ª Fase - Fase Semifinal,
+1974,data (6 d),16/10/1974,Caldense 2-0 Valeriodoce,1974-10-10 Caldense 2-0 Valeriodoce,2ª Fase - Fase Semifinal,
+1974,data (4 d),03/11/1974,Cruzeiro 3-0 América,1974-10-30 Cruzeiro 3-0 América-MG,3ª Fase - Fase Final,
+1974,data (4 d),03/11/1974,Nacional(M) 0-1 Atlético,1974-10-30 Nacional Atl. Muriaé 0-1 Atlético-MG,3ª Fase - Fase Final,
+1974,data (4 d),03/11/1974,Villa Nova 0-1 Uberaba,1974-10-30 Villa Nova-MG 0-1 Uberaba,3ª Fase - Fase Final,
+1974,data (4 d),03/11/1974,Valeriodoce 1-0 Caldense,1974-10-30 Valeriodoce 1-0 Caldense,3ª Fase - Fase Final,
+1974,data (7 d),06/11/1974,Uberaba 1-1 Cruzeiro,1974-10-30 Uberaba 1-1 Cruzeiro,3ª Fase - Fase Final,
+1974,data (7 d),06/11/1974,América 1-1 Valeriodoce,1974-10-30 América-MG 1-1 Valeriodoce,3ª Fase - Fase Final,
+1974,data (7 d),06/11/1974,Atlético 3-1 Villa Nova,1974-10-30 Atlético-MG 3-1 Villa Nova-MG,3ª Fase - Fase Final,
+1974,data (7 d),06/11/1974,Caldense 2-1 Nacional(M),1974-10-30 Caldense 2-1 Nacional Atl. Muriaé,3ª Fase - Fase Final,
+1974,data (11 d),10/11/1974,Uberaba 0-0 América,1974-10-30 Uberaba 0-0 América-MG,3ª Fase - Fase Final,
+1974,data (11 d),10/11/1974,Nacional(M) 3-0 Valeriodoce,1974-10-30 Nacional Atl. Muriaé 3-0 Valeriodoce,3ª Fase - Fase Final,
+1974,data (11 d),10/11/1974,Villa Nova 1-2 Caldense,1974-10-30 Villa Nova-MG 1-2 Caldense,3ª Fase - Fase Final,
+1974,data (18 d),24/11/1974,Cruzeiro 6-0 Caldense,1974-12-12 Cruzeiro 6-0 Caldense,3ª Fase - Fase Final,
+1974,data (18 d),24/11/1974,Nacional(M) 0-1 América,1974-12-12 Nacional Atl. Muriaé 0-1 América-MG,3ª Fase - Fase Final,
+1974,data (18 d),24/11/1974,Valeriodoce 0-0 Villa Nova,1974-12-12 Valeriodoce 0-0 Villa Nova-MG,3ª Fase - Fase Final,
+1975,data (6 d),26/04/1975,Fluminense 1-3 Caldense,1975-04-20 Fluminense-MG 1-3 Caldense,1ª Fase,
+1975,data (6 d),26/04/1975,Uberlândia 0-0 Sete de Setembro,1975-04-20 Uberlândia 0-0 Sete de Setembro-MG,1ª Fase,
+1975,data (4 d),01/05/1975,Nacional(U) 1-2 Cruzeiro,1975-04-27 Nacional Uberaba 1-2 Cruzeiro,1ª Fase,
+1975,data (4 d),01/05/1975,Sete de Setembro 1-3 América,1975-04-27 Sete de Setembro-MG 1-3 América-MG,1ª Fase,
+1975,data (4 d),01/05/1975,ESAB 4-2 União Tijucana,1975-04-27 ESAB 4-2 União Tijucana,1ª Fase,
+1975,data (4 d),01/05/1975,Valeriodoce 1-0 Nacional(M),1975-04-27 Valeriodoce 1-0 Nacional Atl. Muriaé,1ª Fase,
+1975,data (4 d),01/05/1975,Caldense 4-0 Democrata(GV),1975-04-27 Caldense 4-0 Democrata-GV,1ª Fase,
+1975,data (4 d),01/05/1975,Villa Nova 0-0 Uberlândia,1975-04-27 Villa Nova-MG 0-0 Uberlândia,1ª Fase,
+1975,data (4 d),01/05/1975,Guaxupé 1-1 Uberaba,1975-04-27 Esportiva Guaxupé 1-1 Uberaba,1ª Fase,
+1975,data (6 d),14/05/1975,Guaxupé 0-0 Cruzeiro,1975-05-08 Esportiva Guaxupé 0-0 Cruzeiro,1ª Fase,
+1975,data (4 d),19/06/1975,América 0-0 Villa Nova,1975-06-15 América-MG 0-0 Villa Nova-MG,2ª Fase,
+1975,data (4 d),19/06/1975,Uberaba 0-0 Cruzeiro,1975-06-15 Uberaba 0-0 Cruzeiro,2ª Fase,
+1975,data (4 d),19/06/1975,União Tijucana 1-0 ESAB,1975-06-15 União Tijucana 1-0 ESAB,2ª Fase,
+1975,data (4 d),19/06/1975,Caldense 1-2 Atlético,1975-06-15 Caldense 1-2 Atlético-MG,2ª Fase,
+1975,data (6 d),21/06/1975,Cruzeiro 2-0 Villa Nova,1975-06-15 Cruzeiro 2-0 Villa Nova-MG,2ª Fase,
+1975,data (6 d),21/06/1975,Uberaba 0-1 Caldense,1975-06-15 Uberaba 0-1 Caldense,2ª Fase,
+1975,data (6 d),28/06/1975,Atlético 2-2 América,1975-06-22 Atlético-MG 2-2 América-MG,2ª Fase,
+1975,data (6 d),28/06/1975,ESAB 0-2 Cruzeiro,1975-06-22 ESAB 0-2 Cruzeiro,2ª Fase,
+1975,data (6 d),28/06/1975,União Tijucana 0-1 Uberaba,1975-06-22 União Tijucana 0-1 Uberaba,2ª Fase,
+1975,data (6 d),28/06/1975,Caldense 1-0 Villa Nova,1975-06-22 Caldense 1-0 Villa Nova-MG,2ª Fase,
+1975,data (13 d),05/07/1975,Uberaba 2-0 América,1975-06-22 Uberaba 2-0 América-MG,2ª Fase,
+1975,data (13 d),05/07/1975,Caldense 1-0 ESAB,1975-06-22 Caldense 1-0 ESAB,2ª Fase,
+1975,data (13 d),05/07/1975,Villa Nova 2-0 União Tijucana,1975-06-22 Villa Nova-MG 2-0 União Tijucana,2ª Fase,
+1976,data (4 d),11/03/1976,América 2-0 Democrata(GV),1976-03-07 América-MG 2-0 Democrata-GV,Taça Minas Gerais - 1ª Fase,
+1976,data (4 d),11/03/1976,Guarani 0-0 Sete de Setembro,1976-03-07 Guarani-MG 0-0 Sete de Setembro-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (4 d),11/03/1976,Tupi 1-0 Villa Nova,1976-03-07 Tupi 1-0 Villa Nova-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (4 d),11/03/1976,Valeriodoce 0-1 ESAB,1976-03-07 Valeriodoce 0-1 ESAB,Taça Minas Gerais - 1ª Fase,
+1976,data (7 d),14/03/1976,Guarani 0-0 América,1976-03-07 Guarani-MG 0-0 América-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (7 d),14/03/1976,Nacional(M) 0-2 Democrata(GV),1976-03-07 Nacional Atl. Muriaé 0-2 Democrata-GV,Taça Minas Gerais - 1ª Fase,
+1976,data (7 d),14/03/1976,Villa Nova 1-1 ESAB,1976-03-07 Villa Nova-MG 1-1 ESAB,Taça Minas Gerais - 1ª Fase,
+1976,placar,14/03/1976,Sport 1-0 Sete de Setembro,1976-03-07 Sport-MG 1-1 Sete de Setembro-MG ,Taça Minas Gerais - 1ª Fase,[Samarone 71]
+1976,data (4 d),17/03/1976,Atlético 6-1 Sete de Setembro,1976-03-21 Atlético-MG 6-1 Sete de Setembro-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (28 d),17/03/1976,Caldense 2-0 Nacional(U),1976-04-14 Caldense 2-0 Nacional Uberaba,Taça Minas Gerais - 1ª Fase,
+1976,data (28 d),17/03/1976,Uberlândia 4-1 URT,1976-04-14 Uberlândia 4-1 URT,Taça Minas Gerais - 1ª Fase,
+1976,data (28 d),17/03/1976,Arsenal(F) 1-0 Araguari,1976-04-14 Arsenal-MG 1-0 Araguari,Taça Minas Gerais - 1ª Fase,
+1976,data (28 d),17/03/1976,13 de Maio FC 1-0 União Tijucana,1976-04-14 13 De Maio 1-0 União Tijucana,Taça Minas Gerais - 1ª Fase,
+1976,data (28 d),17/03/1976,Fluminense 0-1 Guaxupé,1976-04-14 Fluminense-MG 0-1 Esportiva Guaxupé,Taça Minas Gerais - 1ª Fase,
+1976,data (25 d),20/03/1976,URT 1-1 Arsenal(F),1976-04-14 URT 1-1 Arsenal-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (25 d),20/03/1976,13 de Maio FC 0-0 Caldense,1976-04-14 13 De Maio 0-0 Caldense,Taça Minas Gerais - 1ª Fase,
+1976,data (25 d),20/03/1976,Nacional(U) 5-1 Araguari,1976-04-14 Nacional Uberaba 5-1 Araguari,Taça Minas Gerais - 1ª Fase,
+1976,data (25 d),20/03/1976,Uberlândia 1-1 Fluminense,1976-04-14 Uberlândia 1-1 Fluminense-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (25 d),20/03/1976,União Tijucana 2-3 Uberaba,1976-04-14 União Tijucana 2-3 Uberaba,Taça Minas Gerais - 1ª Fase,
+1976,data (45 d),21/03/1976,Tupi 0-2 América,1976-05-05 Tupi 0-2 América-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (45 d),21/03/1976,Democrata(GV) 1-2 Sete de Setembro,1976-05-05 Democrata-GV 1-2 Sete de Setembro-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (45 d),21/03/1976,Villa Nova 4-0 Sport,1976-05-05 Villa Nova-MG 4-0 Sport-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (45 d),21/03/1976,ESAB 1-1 Nacional(M),1976-05-05 ESAB 1-1 Nacional Atl. Muriaé,Taça Minas Gerais - 1ª Fase,
+1976,data (41 d),25/03/1976,América 6-0 Sete de Setembro,1976-05-05 América-MG 6-0 Sete de Setembro-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (41 d),25/03/1976,Guarani 1-2 ESAB,1976-05-05 Guarani-MG 1-2 ESAB,Taça Minas Gerais - 1ª Fase,
+1976,data (41 d),25/03/1976,Tupi 3-0 Sport,1976-05-05 Tupi 3-0 Sport-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (41 d),25/03/1976,Nacional(M) 1-0 Valeriodoce,1976-05-05 Nacional Atl. Muriaé 1-0 Valeriodoce,Taça Minas Gerais - 1ª Fase,
+1976,data (20 d),25/03/1976,Uberaba 5-2 Uberlândia,1976-04-14 Uberaba 5-2 Uberlândia,Taça Minas Gerais - 1ª Fase,
+1976,data (20 d),25/03/1976,Fluminense 0-2 Caldense,1976-04-14 Fluminense-MG 0-2 Caldense,Taça Minas Gerais - 1ª Fase,
+1976,data (20 d),25/03/1976,URT 1-1 Araguari,1976-04-14 URT 1-1 Araguari,Taça Minas Gerais - 1ª Fase,
+1976,data (20 d),25/03/1976,13 de Maio FC 0-0 Arsenal(F),1976-04-14 13 De Maio 0-0 Arsenal-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (20 d),25/03/1976,Guaxupé 3-0 União Tijucana,1976-04-14 Esportiva Guaxupé 3-0 União Tijucana,Taça Minas Gerais - 1ª Fase,
+1976,data (38 d),28/03/1976,Valeriodoce 6-0 Tupi,1976-05-05 Valeriodoce 6-0 Tupi,Taça Minas Gerais - 1ª Fase,
+1976,data (38 d),28/03/1976,Democrata(GV) 0-1 Villa Nova,1976-05-05 Democrata-GV 0-1 Villa Nova-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (38 d),28/03/1976,Nacional(M) 1-0 Sete de Setembro,1976-05-05 Nacional Atl. Muriaé 1-0 Sete de Setembro-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (38 d),28/03/1976,Sport 1-1 ESAB,1976-05-05 Sport-MG 1-1 ESAB,Taça Minas Gerais - 1ª Fase,
+1976,data (35 d),31/03/1976,América 2-0 Villa Nova,1976-05-05 América-MG 2-0 Villa Nova-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (35 d),31/03/1976,Guarani 1-0 Sport,1976-05-05 Guarani-MG 1-0 Sport-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (35 d),31/03/1976,Tupi 1-1 Democrata(GV),1976-05-05 Tupi 1-1 Democrata-GV,Taça Minas Gerais - 1ª Fase,
+1976,data (35 d),31/03/1976,Valeriodoce 0-0 Sete de Setembro,1976-05-05 Valeriodoce 0-0 Sete de Setembro-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (31 d),04/04/1976,América 2-2 Valeriodoce,1976-05-05 América-MG 2-2 Valeriodoce,Taça Minas Gerais - 1ª Fase,
+1976,data (31 d),04/04/1976,Guarani 1-0 Tupi,1976-05-05 Guarani-MG 1-0 Tupi,Taça Minas Gerais - 1ª Fase,
+1976,data (31 d),04/04/1976,Democrata(GV) 0-0 Sport,1976-05-05 Democrata-GV 0-0 Sport-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (31 d),04/04/1976,Nacional(M) 2-0 Villa Nova,1976-05-05 Nacional Atl. Muriaé 2-0 Villa Nova-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (31 d),04/04/1976,ESAB 1-0 Sete de Setembro,1976-05-05 ESAB 1-0 Sete de Setembro-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (7 d),04/04/1976,União Tijucana 3-1 Arsenal(F),1976-03-28 União Tijucana 3-1 Arsenal-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (7 d),04/04/1976,Fluminense 1-1 URT,1976-03-28 Fluminense-MG 1-1 URT,Taça Minas Gerais - 1ª Fase,
+1976,data (7 d),04/04/1976,Caldense 0-0 Uberlândia,1976-03-28 Caldense 0-0 Uberlândia,Taça Minas Gerais - 1ª Fase,
+1976,data (7 d),04/04/1976,Uberaba 1-0 Nacional(U),1976-03-28 Uberaba 1-0 Nacional Uberaba,Taça Minas Gerais - 1ª Fase,
+1976,data (7 d),04/04/1976,Guaxupé 5-1 Araguari,1976-03-28 Esportiva Guaxupé 5-1 Araguari,Taça Minas Gerais - 1ª Fase,
+1976,data (27 d),08/04/1976,ESAB 0-0 América,1976-05-05 ESAB 0-0 América-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (27 d),08/04/1976,Guarani 1-1 Villa Nova,1976-05-05 Guarani-MG 1-1 Villa Nova-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (27 d),08/04/1976,Tupi 1-1 Nacional(M),1976-05-05 Tupi 1-1 Nacional Atl. Muriaé,Taça Minas Gerais - 1ª Fase,
+1976,data (27 d),08/04/1976,Valeriodoce 1-0 Democrata(GV),1976-05-05 Valeriodoce 1-0 Democrata-GV,Taça Minas Gerais - 1ª Fase,
+1976,data (11 d),08/04/1976,Araguari 1-1 Uberlândia,1976-03-28 Araguari 1-1 Uberlândia,Taça Minas Gerais - 1ª Fase,
+1976,data (11 d),08/04/1976,Nacional(U) 3-1 União Tijucana,1976-03-28 Nacional Uberaba 3-1 União Tijucana,Taça Minas Gerais - 1ª Fase,
+1976,data (11 d),08/04/1976,13 de Maio FC 0-2 Uberaba,1976-03-28 13 De Maio 0-2 Uberaba,Taça Minas Gerais - 1ª Fase,
+1976,data (11 d),08/04/1976,Caldense 5-0 Arsenal(F),1976-03-28 Caldense 5-0 Arsenal-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (11 d),08/04/1976,URT 1-0 Guaxupé,1976-03-28 URT 1-0 Esportiva Guaxupé,Taça Minas Gerais - 1ª Fase,
+1976,data (24 d),11/04/1976,Democrata(GV) 1-1 ESAB,1976-05-05 Democrata-GV 1-1 ESAB,Taça Minas Gerais - 1ª Fase,
+1976,data (24 d),11/04/1976,Sport 0-1 Nacional(M),1976-05-05 Sport-MG 0-1 Nacional Atl. Muriaé,Taça Minas Gerais - 1ª Fase,
+1976,data (24 d),11/04/1976,Valeriodoce 2-1 Guarani,1976-05-05 Valeriodoce 2-1 Guarani-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (24 d),11/04/1976,Villa Nova 4-0 Sete de Setembro,1976-05-05 Villa Nova-MG 4-0 Sete de Setembro-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (14 d),11/04/1976,Araguari 1-0 13 de Maio FC,1976-03-28 Araguari 1-0 13 De Maio,Taça Minas Gerais - 1ª Fase,
+1976,data (14 d),11/04/1976,Arsenal(F) 2-0 Fluminense,1976-03-28 Arsenal-MG 2-0 Fluminense-MG,Taça Minas Gerais - 1ª Fase,
+1976,data (14 d),11/04/1976,URT 0-0 Nacional(U),1976-03-28 URT 0-0 Nacional Uberaba,Taça Minas Gerais - 1ª Fase,
+1976,data (14 d),11/04/1976,Uberaba 1-0 Caldense,1976-03-28 Uberaba 1-0 Caldense,Taça Minas Gerais - 1ª Fase,
+1976,data (14 d),11/04/1976,Guaxupé 1-0 Uberlândia,1976-03-28 Esportiva Guaxupé 1-0 Uberlândia,Taça Minas Gerais - 1ª Fase,
+1976,placar,25/04/1976,Atlético 1-1 Cruzeiro,1976-04-25 Atlético-MG 2-1 Cruzeiro ,Taça Minas Gerais - Final,"[Pro 1-0] [Cafuringa 29, Toninho Cerezo 98p | Palhinha 58]"
+1976,data (7 d),23/05/1976,América 6-2 Nacional(U),1976-05-16 América-MG 6-2 Nacional Uberaba,Taça Governador - 1º Turno,
+1976,data (7 d),23/05/1976,ESAB 3-0 Guaxupé,1976-05-16 ESAB 3-0 Esportiva Guaxupé,Taça Governador - 1º Turno,
+1976,só no FN,09/05/1976,Guarani 1-0 Sport,,Torneio Paralelo - 1ª Fase,[Marquinhos]
+1976,só no FN,09/05/1976,Tupi 1-0 Democrata(GV),,Torneio Paralelo - 1ª Fase,
+1976,só no FN,09/05/1976,União Tijucana 4-1 Araguari,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,09/05/1976,Arsenal(F) 2-1 URT,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,09/05/1976,Fluminense 1-0 13 de Maio FC,,Torneio Paralelo - 1ª Fase,[Ari]
+1976,só no FN,12/05/1976,Guarani 4-0 Democrata(GV),,Torneio Paralelo - 1ª Fase,
+1976,só no FN,12/05/1976,Sport 2-0 Sete de Setembro,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,12/05/1976,13 de Maio FC 1-0 União Tijucana,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,12/05/1976,Fluminense 1-1 Arsenal(F),,Torneio Paralelo - 1ª Fase,
+1976,só no FN,12/05/1976,URT 3-2 Araguari,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,15/05/1976,Sete de Setembro 0-1 Guarani,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,15/05/1976,13 de Maio FC 1-0 URT,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,16/05/1976,Tupi 1-0 Sport,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,16/05/1976,União Tijucana 1-1 Fluminense,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,16/05/1976,Araguari 3-0 Arsenal(F),,Torneio Paralelo - 1ª Fase,
+1976,só no FN,18/05/1976,Tupi 2-0 Sete de Setembro,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,18/05/1976,Sport 2-1 Democrata(GV),,Torneio Paralelo - 1ª Fase,
+1976,só no FN,18/05/1976,Arsenal(F) 0-0 União Tijucana,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,18/05/1976,Araguari 1-0 13 de Maio FC,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,18/05/1976,URT 1-0 Fluminense,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,23/05/1976,Guarani 1-0 Tupi,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,23/05/1976,Sete de Setembro 2-1 Democrata(GV),,Torneio Paralelo - 1ª Fase,
+1976,só no FN,23/05/1976,União Tijucana 1-0 URT,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,23/05/1976,Araguari 1-1 Fluminense,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,23/05/1976,Arsenal(F) 1-0 13 de Maio FC,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,30/05/1976,Guarani 4-1 Sport,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,30/05/1976,Tupi 2-0 Democrata(GV),,Torneio Paralelo - 1ª Fase,
+1976,só no FN,30/05/1976,URT 3-0 Arsenal(F),,Torneio Paralelo - 1ª Fase,
+1976,só no FN,30/05/1976,Araguari 2-1 União Tijucana,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,30/05/1976,13 de Maio FC 1-0 Fluminense,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,06/06/1976,Democrata(GV) 0-2 Guarani,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,06/06/1976,Sete de Setembro 1-0 Sport,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,06/06/1976,União Tijucana 0-0 13 de Maio FC,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,06/06/1976,Arsenal(F) 1-0 Fluminense,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,06/06/1976,Araguari 0-0 URT,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,13/06/1976,Tupi 1-0 Sport,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,13/06/1976,Guarani 3-0 Sete de Setembro,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,13/06/1976,Fluminense 3-0 União Tijucana,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,13/06/1976,Arsenal(F) 1-1 Araguari,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,13/06/1976,URT 1-0 13 de Maio FC,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,20/06/1976,Sete de Setembro 3-2 Tupi,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,20/06/1976,Sport 1-1 Democrata(GV),,Torneio Paralelo - 1ª Fase,
+1976,só no FN,20/06/1976,União Tijucana 2-0 Arsenal(F),,Torneio Paralelo - 1ª Fase,
+1976,só no FN,20/06/1976,13 de Maio FC 2-1 Araguari,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,20/06/1976,Fluminense 1-0 URT,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,26/06/1976,Democrata(GV) 3-0 Sete de Setembro,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,26/06/1976,Tupi 0-2 Guarani,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,26/06/1976,URT 1-0 União Tijucana,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,26/06/1976,Fluminense 1-0 Araguari,,Torneio Paralelo - 1ª Fase,
+1976,só no FN,26/06/1976,13 de Maio FC 0-0 Arsenal(F),,Torneio Paralelo - 1ª Fase,
+1976,só no FN,06/06/1976,Uberlândia 3-0 Nacional(U),,Torneio Paralelo - 2ª Fase - Repescagem,
+1976,só no FN,06/06/1976,Nacional(M) 0-1 Valeriodoce,,Torneio Paralelo - 2ª Fase - Repescagem,
+1976,só no FN,10/06/1976,Valeriodoce 1-1 Uberlândia,,Torneio Paralelo - 2ª Fase - Repescagem,
+1976,só no FN,10/06/1976,Nacional(U) 1-1 Nacional(M),,Torneio Paralelo - 2ª Fase - Repescagem,
+1976,só no FN,13/06/1976,Uberlândia 2-0 Nacional(M),,Torneio Paralelo - 2ª Fase - Repescagem,
+1976,só no FN,13/06/1976,Valeriodoce 1-1 Nacional(U),,Torneio Paralelo - 2ª Fase - Repescagem,
+1976,só no FN,16/06/1976,Valeriodoce 2-0 Nacional(M),,Torneio Paralelo - 2ª Fase - Repescagem,
+1976,só no FN,16/06/1976,Nacional(U) 2-3 Uberlândia,,Torneio Paralelo - 2ª Fase - Repescagem,
+1976,só no FN,20/06/1976,Uberlândia 4-0 Valeriodoce,,Torneio Paralelo - 2ª Fase - Repescagem,
+1976,só no FN,20/06/1976,Nacional(M) 2-1 Nacional(U),,Torneio Paralelo - 2ª Fase - Repescagem,
+1976,só no FN,27/06/1976,Nacional(M) 4-2 Uberlândia,,Torneio Paralelo - 2ª Fase - Repescagem,
+1976,só no FN,27/06/1976,Nacional(U) 2-0 Valeriodoce,,Torneio Paralelo - 2ª Fase - Repescagem,
+1976,placar,30/06/1976,Guarani 0-0 Uberlândia,1976-07-22 Uberlândia 0-2 Guarani-MG ,Torneio Paralelo - 3ª Fase,
+1976,só no FN,02/07/1976,Guarani 5-1 URT,,Torneio Paralelo - 3ª Fase,
+1976,só no FN,04/07/1976,Uberlândia 4-2 URT,,Torneio Paralelo - 3ª Fase,
+1976,só no FN,11/07/1976,Uberlândia 0-2 Guarani,,Fase Final,"[Fabinho, Lucinho]"
+1976,data (11 d),11/07/1976,Cruzeiro 2-0 Caldense,1976-07-22 Cruzeiro 2-0 Caldense,Fase Final,
+1976,data (7 d),15/07/1976,Atlético 4-0 Uberlândia,1976-07-22 Atlético-MG 4-0 Uberlândia,Fase Final,
+1976,data (7 d),15/07/1976,Cruzeiro 1-0 América,1976-07-22 Cruzeiro 1-0 América-MG,Fase Final,
+1976,data (7 d),15/07/1976,Guarani 1-1 Caldense,1976-07-22 Guarani-MG 1-1 Caldense,Fase Final,
+1976,só no FN,,Cruzeiro - Guarani,,__/__/____ - 5ª Rodada,[Cancelado]
+1976,só no FN,,Atlético - Caldense,,__/__/____ - 5ª Rodada,[Cancelado]
+1976,só no FN,,América - Uberlândia,,__/__/____ - 5ª Rodada,[Cancelado]
+1976,só no banco,1976-07-25,,Cruzeiro None-None Guarani-MG [Fase final] n/p,,
+1976,só no banco,1976-07-25,,Atlético-MG None-None Caldense [Fase final] n/p,,
+1976,só no banco,1976-07-25,,América-MG None-None Uberlândia [Fase final] n/p,,
+1977,só no FN,04/06/1977,Villa Nova 1-5 Atlético,,1º Turno,"[Cancelado] [Toninho Braga | Heleno (2), Ângelo, Marinho, Hilton Brunis] [Jogo a"
+1981,data (14 d),05/07/1981,Villa Nova 1-0 Guarani,1981-06-21 Villa Nova-MG 1-0 Guarani-MG,1ª Fase,
+1981,data (14 d),05/07/1981,Tupi 2-1 Guaxupé,1981-06-21 Tupi 2-1 Esportiva Guaxupé,1ª Fase,
+1981,data (14 d),05/07/1981,Uberlândia 0-0 Uberaba,1981-06-21 Uberlândia 0-0 Uberaba,1ª Fase,
+1981,data (14 d),05/07/1981,Democrata(GV) 1-0 Caldense,1981-06-21 Democrata-GV 1-0 Caldense,1ª Fase,
+1981,data (14 d),05/07/1981,Cruzeiro 1-1 Valeriodoce,1981-06-21 Cruzeiro 1-1 Valeriodoce,1ª Fase,
+1981,data (7 d),13/09/1981,Democrata(GV) 1-2 América,1981-09-06 Democrata-GV 1-2 América-MG,1ª Fase,
+1981,data (7 d),13/09/1981,Cruzeiro 2-1 Guarani,1981-09-06 Cruzeiro 2-1 Guarani-MG,1ª Fase,
+1981,data (7 d),13/09/1981,Uberaba 0-0 Guaxupé,1981-09-06 Uberaba 0-0 Esportiva Guaxupé,1ª Fase,
+1981,data (7 d),13/09/1981,Valeriodoce 1-1 Tupi,1981-09-06 Valeriodoce 1-1 Tupi,1ª Fase,
+1981,data (7 d),13/09/1981,Caldense 1-0 Villa Nova,1981-09-06 Caldense 1-0 Villa Nova-MG,1ª Fase,
+1981,data (4 d),24/09/1981,Democrata(GV) 1-1 Cruzeiro,1981-09-20 Democrata-GV 1-1 Cruzeiro,1ª Fase,
+1981,data (4 d),24/09/1981,Uberaba 3-0 América,1981-09-20 Uberaba 3-0 América-MG,1ª Fase,
+1981,data (4 d),24/09/1981,Valeriodoce 3-0 Guarani,1981-09-20 Valeriodoce 3-0 Guarani-MG,1ª Fase,
+1981,data (4 d),24/09/1981,Caldense 0-0 Guaxupé,1981-09-20 Caldense 0-0 Esportiva Guaxupé,1ª Fase,
+1981,data (4 d),24/09/1981,Uberlândia 1-0 Villa Nova,1981-09-20 Uberlândia 1-0 Villa Nova-MG,1ª Fase,
+1981,data (7 d),27/09/1981,Guarani 1-2 Caldense,1981-09-20 Guarani-MG 1-2 Caldense,1ª Fase,
+1981,data (7 d),27/09/1981,Tupi 0-1 Villa Nova,1981-09-20 Tupi 0-1 Villa Nova-MG,1ª Fase,
+1981,data (7 d),27/09/1981,Cruzeiro 1-1 Uberlândia,1981-09-20 Cruzeiro 1-1 Uberlândia,1ª Fase,
+1981,data (7 d),27/09/1981,Uberaba 2-0 Democrata(GV),1981-09-20 Uberaba 2-0 Democrata-GV,1ª Fase,
+1981,data (7 d),27/09/1981,América 2-1 Valeriodoce,1981-09-20 América-MG 2-1 Valeriodoce,1ª Fase,
+1981,data (6 d),07/10/1981,Tupi 1-0 Guarani,1981-10-01 Tupi 1-0 Guarani-MG,1ª Fase,
+1981,data (6 d),07/10/1981,Uberlândia 1-1 Guaxupé,1981-10-01 Uberlândia 1-1 Esportiva Guaxupé,1ª Fase,
+1981,data (6 d),07/10/1981,Cruzeiro 2-0 Caldense,1981-10-01 Cruzeiro 2-0 Caldense,1ª Fase,
+1981,data (6 d),07/10/1981,Uberaba 2-0 Valeriodoce,1981-10-01 Uberaba 2-0 Valeriodoce,1ª Fase,
+1982,data (3 d),27/10/1982,Democrata(SL) 1-0 Tupi,1982-10-30 Democrata-SL 1-0 Tupi,Torneio da Morte,
+1982,data (4 d),27/10/1982,Valeriodoce 2-1 Caldense,1982-10-31 Valeriodoce 2-1 Caldense,Torneio da Morte,
+1982,data (7 d),07/11/1982,Tupi 0-0 Caldense,1982-10-31 Tupi 0-0 Caldense,Torneio da Morte,
+1982,data (7 d),07/11/1982,Valeriodoce 0-0 Democrata(SL),1982-10-31 Valeriodoce 0-0 Democrata-SL,Torneio da Morte,
+1982,data (10 d),10/11/1982,Caldense 0-2 Tupi,1982-10-31 Caldense 0-2 Tupi,Torneio da Morte,
+1982,data (10 d),10/11/1982,Democrata(SL) 1-0 Valeriodoce,1982-10-31 Democrata-SL 1-0 Valeriodoce,Torneio da Morte,
+1982,data (14 d),14/11/1982,Tupi 0-1 Democrata(SL),1982-10-31 Tupi 0-1 Democrata-SL,Torneio da Morte,
+1982,data (14 d),14/11/1982,Caldense 1-2 Valeriodoce,1982-10-31 Caldense 1-2 Valeriodoce,Torneio da Morte,
+1982,data (21 d),21/11/1982,Democrata(SL) 0-1 Caldense,1982-10-31 Democrata-SL 0-1 Caldense,Torneio da Morte,
+1982,data (21 d),21/11/1982,Valeriodoce 2-0 Tupi,1982-10-31 Valeriodoce 2-0 Tupi,Torneio da Morte,
+1982,data (6 d),27/10/1982,Villa Nova 1-0 Cruzeiro,1982-10-21 Villa Nova-MG 1-0 Cruzeiro,Fase Final,
+1982,data (6 d),27/10/1982,Guarani 5-0 Democrata(GV),1982-10-21 Guarani-MG 5-0 Democrata-GV,Fase Final,
+1982,data (6 d),27/10/1982,América 0-0 Uberaba,1982-10-21 América-MG 0-0 Uberaba,Fase Final,
+1982,data (10 d),31/10/1982,Democrata(GV) 1-0 Villa Nova,1982-10-21 Democrata-GV 1-0 Villa Nova-MG,Fase Final,
+1982,data (10 d),31/10/1982,Uberaba 4-0 Guarani,1982-10-21 Uberaba 4-0 Guarani-MG,Fase Final,
+1982,data (10 d),31/10/1982,Uberlândia 0-1 Cruzeiro,1982-10-21 Uberlândia 0-1 Cruzeiro,Fase Final,
+1982,data (6 d),17/11/1982,Villa Nova 2-0 Uberaba,1982-11-11 Villa Nova-MG 2-0 Uberaba,Fase Final,
+1982,data (6 d),17/11/1982,Democrata(GV) 0-0 Cruzeiro,1982-11-11 Democrata-GV 0-0 Cruzeiro,Fase Final,
+1982,data (6 d),17/11/1982,Uberlândia 3-2 América,1982-11-11 Uberlândia 3-2 América-MG,Fase Final,
+1982,data (10 d),21/11/1982,Villa Nova 1-0 Democrata(GV),1982-11-11 Villa Nova-MG 1-0 Democrata-GV,Fase Final,
+1982,data (10 d),21/11/1982,Guarani 1-1 Cruzeiro,1982-11-11 Guarani-MG 1-1 Cruzeiro,Fase Final,
+1982,data (10 d),21/11/1982,Uberaba 1-1 Uberlândia,1982-11-11 Uberaba 1-1 Uberlândia,Fase Final,
+1983,data (10 d),12/06/1983,América 3-0 Democrata(SL),1983-06-02 América-MG 3-0 Democrata-SL,1ª Fase - 1º Turno,
+1983,data (10 d),12/06/1983,Uberlândia 1-3 Atlético,1983-06-02 Uberlândia 1-3 Atlético-MG,1ª Fase - 1º Turno,
+1983,data (10 d),12/06/1983,Uberaba 2-0 Nacional(U),1983-06-02 Uberaba 2-0 Nacional Uberaba,1ª Fase - 1º Turno,
+1983,data (10 d),12/06/1983,Democrata(GV) 1-2 Valeriodoce,1983-06-02 Democrata-GV 1-2 Valeriodoce,1ª Fase - 1º Turno,
+1983,data (10 d),12/06/1983,Guarani 2-2 Villa Nova,1983-06-02 Guarani-MG 2-2 Villa Nova-MG,1ª Fase - 1º Turno,
+1983,placar,03/07/1983,Valeriodoce 0-3 Uberlândia,1983-07-03 Valeriodoce 0-2 Uberlândia ,1ª Fase - 1º Turno,
+1983,placar,13/07/1983,Atlético 3-1 Nacional(U),1983-07-13 Atlético-MG 2-1 Nacional Uberaba ,1ª Fase - 1º Turno,
+1983,placar,30/07/1983,Nacional(U) 3-0 Valeriodoce,1983-07-30 Nacional Uberaba 2-0 Valeriodoce ,1ª Fase - 1º Turno,
+1983,data (2 d),18/08/1983,Uberaba 1-0 Valeriodoce,1983-08-16 Uberaba 1-0 Valeriodoce,1ª Fase - 2º Turno,
+1983,placar,18/08/1983,Guarani 1-0 Uberlândia,1983-08-18 Guarani-MG 0-0 Uberlândia ,1ª Fase - 2º Turno,
+1983,placar,10/09/1983,América 0-2 Villa Nova,1983-09-10 América-MG 1-2 Villa Nova-MG ,1ª Fase - 2º Turno,
+1983,placar,21/09/1983,Valeriodoce 4-1 Democrata(GV),1983-09-21 Valeriodoce 4-0 Democrata-GV ,1ª Fase - 2º Turno,
+1983,só no banco,1983-11-27,,Uberaba 2-0 Nacional Uberaba [1º Turno] ,,
+1984,data (3 d),29/07/1984,Atlético 0-1 Guarani,1984-08-01 Atlético-MG 0-1 Guarani-MG,1º Turno - 1ª Fase,
+1984,data (3 d),29/07/1984,Democrata(GV) 1-1 Uberaba,1984-08-01 Democrata-GV 1-1 Uberaba,1º Turno - 1ª Fase,
+1984,data (3 d),29/07/1984,Nacional(U) 2-0 Villa Nova,1984-08-01 Nacional Uberaba 2-0 Villa Nova-MG,1º Turno - 1ª Fase,
+1984,data (3 d),29/07/1984,Tupi 1-1 Uberlândia,1984-08-01 Tupi 1-1 Uberlândia,1º Turno - 1ª Fase,
+1984,data (3 d),29/07/1984,Cruzeiro 1-0 Valeriodoce,1984-08-01 Cruzeiro 1-0 Valeriodoce,1º Turno - 1ª Fase,
+1984,data (3 d),29/07/1984,Alfenense 1-3 Democrata(SL),1984-08-01 Alfenense 1-3 Democrata-SL,1º Turno - 1ª Fase,
+1984,data (3 d),29/07/1984,Caldense 0-0 América,1984-08-01 Caldense 0-0 América-MG,1º Turno - 1ª Fase,
+1984,data (14 d),29/07/1984,Uberaba 3-0 Tupi,1984-08-12 Uberaba 3-0 Tupi,1º Turno - 1ª Fase,
+1984,data (14 d),29/07/1984,Uberlândia 2-4 Alfenense,1984-08-12 Uberlândia 2-4 Alfenense,1º Turno - 1ª Fase,
+1984,data (14 d),29/07/1984,Guarani 0-0 Democrata(GV),1984-08-12 Guarani-MG 0-0 Democrata-GV,1º Turno - 1ª Fase,
+1984,data (14 d),29/07/1984,América 3-1 Nacional(U),1984-08-12 América-MG 3-1 Nacional Uberaba,1º Turno - 1ª Fase,
+1984,data (14 d),29/07/1984,Democrata(SL) 1-1 Cruzeiro,1984-08-12 Democrata-SL 1-1 Cruzeiro,1º Turno - 1ª Fase,
+1984,data (14 d),29/07/1984,Valeriodoce 0-1 Villa Nova,1984-08-12 Valeriodoce 0-1 Villa Nova-MG,1º Turno - 1ª Fase,
+1985,data (1 d),30/06/1985,Tupi 1-1 Cruzeiro,1985-06-29 Tupi 1-1 Cruzeiro,1º Turno - 1ª Fase,
+1985,data (31 d),01/09/1985,Guarani 0-1 Valeriodoce,1985-08-01 Guarani-MG 0-1 Valeriodoce,1º Turno - 1ª Fase,
+1985,data (31 d),01/09/1985,Nacional(U) 1-0 XV de Novembro,1985-08-01 Nacional Uberaba 1-0 XV Uber,1º Turno - 1ª Fase,
+1985,data (31 d),01/09/1985,Fabril 1-2 Democrata(GV),1985-08-01 Fabril 1-2 Democrata-GV,1º Turno - 1ª Fase,
+1985,data (31 d),01/09/1985,Democrata(SL) 0-0 Villa Nova,1985-08-01 Democrata-SL 0-0 Villa Nova-MG,1º Turno - 1ª Fase,
+1985,data (31 d),01/09/1985,Tupi 0-0 América,1985-08-01 Tupi 0-0 América-MG,1º Turno - 1ª Fase,
+1985,data (31 d),01/09/1985,Uberlândia 1-2 Uberaba,1985-08-01 Uberlândia 1-2 Uberaba,1º Turno - 1ª Fase,
+1985,data (31 d),08/09/1985,América 1-2 Cruzeiro,1985-08-08 América-MG 1-2 Cruzeiro,1º Turno - 2ª Fase,
+1985,data (31 d),11/09/1985,Atlético 1-1 América,1985-08-11 Atlético-MG 1-1 América-MG,1º Turno - 2ª Fase,
+1985,data (31 d),11/09/1985,Tupi 0-0 Cruzeiro,1985-08-11 Tupi 0-0 Cruzeiro,1º Turno - 2ª Fase,
+1985,data (31 d),18/09/1985,Cruzeiro 0-0 América,1985-08-18 Cruzeiro 0-0 América-MG,1º Turno - 2ª Fase,
+1985,data (31 d),22/09/1985,Cruzeiro 2-1 Tupi,1985-08-22 Cruzeiro 2-1 Tupi,1º Turno - 2ª Fase,
+1985,data (31 d),25/09/1985,América 2-0 Tupi,1985-08-25 América-MG 2-0 Tupi,1º Turno - 2ª Fase,
+1985,data (31 d),29/09/1985,Uberaba 1-1 Tupi,1985-08-29 Uberaba 1-1 Tupi,2º Turno - 1ª Fase,
+1985,data (31 d),29/09/1985,Villa Nova 1-0 Nacional(U),1985-08-29 Villa Nova-MG 1-0 Nacional Uberaba,2º Turno - 1ª Fase,
+1985,data (31 d),29/09/1985,Uberlândia 2-0 Guarani,1985-08-29 Uberlândia 2-0 Guarani-MG,2º Turno - 1ª Fase,
+1985,placar,29/09/1985,Democrata(SL) 2-1 Democrata(GV),1985-08-29 Democrata-SL 2-0 Democrata-GV ,2º Turno - 1ª Fase,
+1985,data (31 d),29/09/1985,Fabril 2-2 América,1985-08-29 Fabril 2-2 América-MG,2º Turno - 1ª Fase,
+1985,data (31 d),29/09/1985,Valeriodoce 1-2 Cruzeiro,1985-08-29 Valeriodoce 1-2 Cruzeiro,2º Turno - 1ª Fase,
+1985,placar,09/10/1985,Democrata(GV) 3-0 Fabril,1985-10-09 Democrata-GV 2-0 Fabril ,2º Turno - 1ª Fase,
+1985,placar,17/10/1985,XV de Novembro 0-2 Valeriodoce,1985-10-17 XV Uber 1-2 Valeriodoce ,2º Turno - 1ª Fase,
+1985,placar,20/10/1985,Tupi 2-0 Democrata(SL),1985-10-20 Tupi 1-0 Democrata-SL ,2º Turno - 1ª Fase,
+1985,placar,23/10/1985,Fabril 2-0 XV de Novembro,1985-10-23 Fabril 2-1 XV Uber ,2º Turno - 1ª Fase,
+1985,placar,27/10/1985,XV de Novembro 4-0 Democrata(GV),1985-10-27 XV Uber 2-0 Democrata-GV ,2º Turno - 1ª Fase,
+1985,placar,30/10/1985,Villa Nova 1-2 Valeriodoce,1985-10-30 Villa Nova-MG 0-2 Valeriodoce ,2º Turno - 1ª Fase,
+1985,placar,30/10/1985,Democrata(SL) 2-0 XV de Novembro,1985-10-30 Democrata-SL 2-1 XV Uber ,2º Turno - 1ª Fase,
+1985,data (7 d),01/12/1985,Cruzeiro 1-3 Atlético,1985-12-08 Cruzeiro 1-3 Atlético-MG,2º Turno - 2ª Fase,
+1985,placar,15/12/1985,Atlético 0-0 Cruzeiro,1985-12-15 Atlético-MG 1-0 Cruzeiro ,Final,[Pro 1-0] [Atlético campeão]
+1985,só no banco,1985-08-15,,Tupi 0-0 América-MG [Primeira fase] ,,
+1985,só no banco,1985-10-06,,Cruzeiro 0-0 América-MG [Fase final] ,,
+1986,data (1 d),26/02/1986,Villa Nova 2-0 XV de Novembro,1986-02-27 Villa Nova-MG 2-0 XV Uber,1º Turno,
+1986,placar,02/03/1986,Caldense 2-0 América,1986-03-02 Caldense 2-1 América-MG ,1º Turno,
+1986,data (10 d),19/03/1986,Villa Nova 2-2 Tupi,1986-03-09 Villa Nova-MG 2-2 Tupi,2º Turno,
+1986,data (10 d),19/03/1986,Esportivo 1-0 Fabril,1986-03-09 Esportivo-MG 1-0 Fabril,2º Turno,
+1986,data (10 d),19/03/1986,XV de Novembro 0-1 Nacional(U),1986-03-09 XV Uber 0-1 Nacional Uberaba,2º Turno,
+1986,data (10 d),19/03/1986,Democrata(GV) 1-0 Valeriodoce,1986-03-09 Democrata-GV 1-0 Valeriodoce,2º Turno,
+1986,data (10 d),19/03/1986,Caldense 0-1 Uberlândia,1986-03-09 Caldense 0-1 Uberlândia,2º Turno,
+1987,placar,08/03/1987,Fabril 1-0 Villa Nova,1987-03-08 Fabril 0-0 Villa Nova-MG ,1º Turno,
+1987,data (3 d),08/03/1987,Democrata(SL) 0-1 América,1987-03-11 Democrata-SL 0-1 América-MG,1º Turno,
+1987,data (1 d),08/03/1987,Cruzeiro 4-0 Tupi,1987-03-07 Cruzeiro 4-0 Tupi,1º Turno,
+1987,data (1 d),15/03/1987,Villa Nova 1-0 Esportivo,1987-03-14 Villa Nova-MG 1-0 Esportivo-MG,1º Turno,
+1987,data (1 d),18/03/1987,Cruzeiro 1-0 Caldense,1987-03-19 Cruzeiro 1-0 Caldense,1º Turno,
+1987,data (1 d),22/03/1987,Villa Nova 1-5 Valeriodoce,1987-03-21 Villa Nova-MG 1-5 Valeriodoce,1º Turno,
+1987,data (1 d),25/03/1987,Valeriodoce 4-0 Rio Branco¹,1987-03-26 Valeriodoce 4-0 Rio Branco-MG,1º Turno,
+1987,placar,01/04/1987,Tupi 2-0 Democrata(GV),1987-04-01 Tupi 2-1 Democrata-GV ,1º Turno,
+1987,data (1 d),12/04/1987,Villa Nova 1-1 Democrata(GV),1987-04-11 Villa Nova-MG 1-1 Democrata-GV,1º Turno,
+1987,data (1 d),15/04/1987,América 0-0 Villa Nova,1987-04-16 América-MG 0-0 Villa Nova-MG,1º Turno,
+1987,data (1 d),29/04/1987,Atlético 5-0 Caldense,1987-04-30 Atlético-MG 5-0 Caldense,1º Turno,
+1987,placar,30/04/1987,Democrata(GV) 1-2 Uberaba,1987-04-30 Democrata-GV 0-1 Uberaba ,1º Turno,
+1987,data (1 d),17/05/1987,Villa Nova 0-0 Cruzeiro,1987-05-16 Villa Nova-MG 0-0 Cruzeiro,2º Turno,
+1987,placar,14/06/1987,Atlético(TC) 2-0 Esportivo,1987-06-14 Atl. Três Corações 0-0 Esportivo-MG ,2º Turno,
+1987,placar,14/06/1987,Cruzeiro 1-1 América,1987-06-14 Cruzeiro 1-0 América-MG ,2º Turno,
+1987,data (1 d),17/06/1987,Uberaba 0-0 Caldense,1987-06-18 Uberaba 0-0 Caldense,2º Turno,
+1987,data (1 d),28/06/1987,Atlético 3-1 Democrata(SL),1987-06-27 Atlético-MG 3-1 Democrata-SL,2º Turno,
+1987,data (1 d),12/07/1987,Villa Nova 0-1 Fabril,1987-07-11 Villa Nova-MG 0-1 Fabril,2º Turno,
+1989,data (3 d),08/03/1989,América 1-1 Democrata(SL),1989-03-05 América-MG 1-1 Democrata-SL,1ª Fase,
+1989,só no banco,1989-05-30,,Pouso Alegre 0-1 Flamengo-MG [Primeira fase] ,,
+1989,só no banco,1989-07-02,,Pouso Alegre 1-0 Nacional Uberaba [Primeira fase] ,,
+1989,só no banco,1989-07-16,,Uberlândia 4-0 Pouso Alegre [Primeira fase] ,,
+1989,só no banco,1989-06-15,,Pouso Alegre 2-0 Villa Nova-MG [Primeira fase] ,,
+1991,data (7 d),27/10/1991,Cruzeiro 0-1 América,1991-11-03 Cruzeiro 0-1 América-MG,Fase Final,
+1991,data (7 d),27/10/1991,Democrata(GV) 0-2 Atlético,1991-11-03 Democrata-GV 0-2 Atlético-MG,Fase Final,
+1991,data (7 d),27/10/1991,Rio Branco¹ 1-0 Esportivo,1991-11-03 Rio Branco-MG 1-0 Esportivo-MG,Fase Final,
+1991,data (7 d),24/11/1991,Atlético 0-1 América,1991-11-17 Atlético-MG 0-1 América-MG,Fase Final,
+1991,data (7 d),24/11/1991,Cruzeiro 3-1 Esportivo,1991-11-17 Cruzeiro 3-1 Esportivo-MG,Fase Final,
+1991,data (7 d),24/11/1991,Democrata(GV) 1-0 Rio Branco¹,1991-11-17 Democrata-GV 1-0 Rio Branco-MG,Fase Final,
+1992,placar,01/10/1992,Villa Nova 0-3 Valeriodoce,1992-10-01 Villa Nova-MG 0-2 Valeriodoce ,1ª Fase,
+1992,placar,03/12/1992,América - Democrata(GV),1992-11-14 América-MG 2-1 Democrata-GV ,2ª Fase,[Dúvida] [Confirmar se foi cancelado]
+1992,placar,03/12/1992,Uberaba - Rio Branco¹,1992-11-12 Uberaba 0-0 Rio Branco-MG ,2ª Fase,[Dúvida] [Confirmar se foi cancelado]
+1992,só no FN,06/12/1992,Araxá - Cruzeiro,,2ª Fase,[Dúvida] [Confirmar se foi cancelado]
+1993,placar,30/05/1993,Atlético - Cruzeiro,1993-06-13 Cruzeiro 0-1 Atlético-MG ,2ª Fase,[Cancelado]
+1993,placar,13/06/1993,Cruzeiro 0-1 Atlético,1993-06-27 Atlético-MG 0-1 Cruzeiro ,3ª Fase - Quadrangular,
+1993,só no FN,27/06/1993,Atlético 0-1 Cruzeiro,,3ª Fase - Quadrangular,
+1995,data (1 d),05/02/1995,Valeriodoce 1-0 Democrata(SL),1995-02-04 Valeriodoce 1-0 Democrata-SL,1º Turno,
+1995,data (1 d),12/04/1995,Democrata(GV) 0-0 Tupi-Manchester,1995-04-13 Democrata-GV 0-0 Manchester Tupi,2º Turno,
+1996,data (10 d),06/03/1996,Villa Nova 1-0 América,1996-02-25 Villa Nova-MG 1-0 América-MG,1º Turno,
+1996,data (35 d),17/04/1996,Rio Branco¹ 1-6 Atlético,1996-05-22 Rio Branco-MG 1-6 Atlético-MG,2º Turno,
+1996,placar,21/04/1996,Villa Nova 3-0 Rio Branco¹,1996-04-21 Villa Nova-MG 1-0 Rio Branco-MG ,2º Turno,"[Vítor, Geovane, Valdinei]"
+1997,data (4 d),21/05/1997,Cruzeiro 2-0 Montes Claros,1997-05-25 Cruzeiro 2-0 Montes Claros,2ª Fase - Quartas-de-final,
+1998,data (1 d),10/05/1998,Democrata(GV) 1-1 América,1998-05-09 Democrata-GV 1-1 América-MG,2ª Fase - Quartas-de-Final,
+1999,data (1 d),05/06/1999,URT 2-3 América,1999-06-06 URT 2-3 América-MG,2ª Fase,
+2000,data (1 d),01/03/2000,Rio Branco 2-1 Ipiranga,2000-03-02 Rio Branco-MG 2-1 Ipiranga,1ª Fase,
+2000,data (1 d),08/06/2000,Atlético 1-1 Cruzeiro,2000-06-09 Atlético-MG 1-1 Cruzeiro,3ª Fase - Final,
+2001,data (1 d),15/04/2001,América 3-0 Caldense,2001-04-14 América-MG 3-0 Caldense,2ª Fase,
+2001,data (1 d),22/04/2001,Caldense 3-2 Ipatinga,2001-04-21 Caldense 3-2 Ipatinga,2ª Fase,
+2001,data (1 d),29/04/2001,América 0-1 Ipatinga,2001-04-28 América-MG 0-1 Ipatinga,2ª Fase,
+2001,data (1 d),06/05/2001,Caldense 0-2 América,2001-05-05 Caldense 0-2 América-MG,2ª Fase,
+2003,data (22 d),05/02/2003,Villa Nova 2-1 Rio Branco,2003-02-27 Villa Nova-MG 2-1 Rio Branco-MG,Fase Única,
+2005,data (1 d),26/03/2005,Atlético 0-1 Cruzeiro,2005-03-27 Atlético-MG 0-1 Cruzeiro,2ª Fase - Semifinal,
+2005,data (1 d),26/03/2005,URT 0-4 Ipatinga,2005-03-27 URT 0-4 Ipatinga,2ª Fase - Semifinal,
+2006,data (3 d),29/01/2006,América 3-0 Caldense,2006-02-01 América-MG 3-0 Caldense,1ª Fase,
+2006,data (3 d),29/01/2006,Cruzeiro 5-2 Democrata(SL),2006-02-01 Cruzeiro 5-2 Democrata-SL,1ª Fase,
+2006,data (3 d),29/01/2006,Villa Nova 3-1 Democrata(GV),2006-02-01 Villa Nova-MG 3-1 Democrata-GV,1ª Fase,
+2006,data (3 d),29/01/2006,URT 1-2 Guarani,2006-02-01 URT 1-2 Guarani-MG,1ª Fase,
+2006,data (3 d),29/01/2006,Ipatinga 0-0 Atlético,2006-02-01 Ipatinga 0-0 Atlético-MG,1ª Fase,
+2006,data (3 d),29/01/2006,Ituiutaba 3-0 Uberlândia,2006-02-01 Boa Esporte 3-0 Uberlândia,1ª Fase,
+2006,data (6 d),19/02/2006,Caldense 0-2 Cruzeiro,2006-02-25 Caldense 0-2 Cruzeiro,1ª Fase,
+2006,data (6 d),19/02/2006,Guarani 2-1 Democrata(SL),2006-02-25 Guarani-MG 2-1 Democrata-SL,1ª Fase,
+2006,data (6 d),19/02/2006,América 1-0 Uberlândia,2006-02-25 América-MG 1-0 Uberlândia,1ª Fase,
+2006,data (6 d),19/02/2006,Ipatinga 4-0 URT,2006-02-25 Ipatinga 4-0 URT,1ª Fase,
+2006,data (6 d),19/02/2006,Villa Nova 0-1 Atlético,2006-02-25 Villa Nova-MG 0-1 Atlético-MG,1ª Fase,
+2006,data (6 d),19/02/2006,Ituiutaba 2-1 Democrata(GV),2006-02-25 Boa Esporte 2-1 Democrata-GV,1ª Fase,
+2006,data (4 d),08/03/2006,América 3-1 Democrata(GV),2006-03-12 América-MG 3-1 Democrata-GV,1ª Fase,
+2006,data (4 d),08/03/2006,Democrata(SL) 4-2 Ituiutaba,2006-03-12 Democrata-SL 4-2 Boa Esporte,1ª Fase,
+2006,data (4 d),08/03/2006,Caldense 2-1 Villa Nova,2006-03-12 Caldense 2-1 Villa Nova-MG,1ª Fase,
+2006,data (4 d),08/03/2006,Guarani 3-4 Ipatinga,2006-03-12 Guarani-MG 3-4 Ipatinga,1ª Fase,
+2006,data (4 d),08/03/2006,Cruzeiro 2-0 URT,2006-03-12 Cruzeiro 2-0 URT,1ª Fase,
+2006,data (4 d),08/03/2006,Uberlândia 2-2 Atlético,2006-03-12 Uberlândia 2-2 Atlético-MG,1ª Fase,
+2009,placar,25/03/2009,América 3-0 Uberaba,2009-03-25 América-MG 2-1 Uberaba ,1ª Fase,"[Micão 38, Leandro (2) 74, 88]"
+2010,data (2 d),23/01/2010,Tupi 1-0 Ipatinga,2010-01-21 Tupi 1-0 Ipatinga,1ª Fase - Preliminar,
+2010,data (21 d),03/03/2010,América(TO) 2-2 Atlético,2010-03-24 América T.O. 2-2 Atlético-MG,1ª Fase - Preliminar,
+2013,data (1 d),16/03/2013,Nacional 2-1 Tupi,2013-03-17 Nacional-MG 2-1 Tupi,1ª Fase - Preliminar,
+2014,data (7 d),16/02/2014,Guarani 0-1 URT,2014-02-23 Guarani-MG 0-1 URT,1ª Fase - Preliminar,
+2015,data (1 d),19/04/2015,Cruzeiro 1-2 Atlético,2015-04-18 Cruzeiro 1-2 Atlético-MG,2ª Fase - Semifinal,
+2018,data (1 d),25/03/2018,Cruzeiro 2-1 Tupi,2018-03-24 Cruzeiro 2-1 Tupi,3ª Fase - Semifinal,
+2018,data (1 d),25/03/2018,América 0-2 Atlético,2018-03-24 América-MG 0-2 Atlético-MG,3ª Fase - Semifinal,
+2019,data (1 d),20/04/2019,Atlético 1-1 Cruzeiro,2019-04-21 Atlético-MG 1-1 Cruzeiro,4ª Fase - Final,
+2020,só no FN,01/08/2020,Cruzeiro 3-0 Patrocinense,,Troféu Inconfidência - Semifinal,"[Ramon 56c, Roberson 76c, Maurício 80c]"
+2020,só no FN,02/08/2020,Uberlândia 2-2 Boa Esporte,,Troféu Inconfidência - Semifinal,[Pen 5-4]
+2020,só no FN,05/08/2020,Cruzeiro - Uberlândia,,Troféu Inconfidência - Final,[Uberlândia apresentou 13 casos de COVID no elenco e o jogo foi adiado. Sem data
+2021,só no FN,01/05/2021,URT 1-1 Athletic Club,,Troféu Inconfidência - Semifinal,[Pen 3-2] [Mateus 26 | Ingro 83]
+2021,só no FN,01/05/2021,Pouso Alegre 0-0 Caldense,,Troféu Inconfidência - Semifinal,[Pen 6-5]
+2021,só no FN,05/05/2021,URT 0-0 Pouso Alegre,,Troféu Inconfidência - Final,[Pen 2-4] [Pouso Alegre conquistou o Troféu Inconfidência]
+2022,só no FN,23/03/2022,Tombense 3-1 América,,Troféu Inconfidência - Semifinal,"[Vinícius Mingotti (2) 09, 57, Ciel 88 | Gustavo Marques 77]"
+2022,só no FN,23/03/2022,Democrata(GV) 1-2 Villa Nova,,Troféu Inconfidência - Semifinal,"[Vini Locatelli 15 | Thiago Mosquito 03, Eduardo Thomasel 89]"
+2022,só no FN,26/03/2022,América 1-1 Tombense,,Troféu Inconfidência - Semifinal,[Éder 75 | Ciel 63]
+2022,só no FN,27/03/2022,Villa Nova 1-3 Democrata(GV),,Troféu Inconfidência - Semifinal,"[Renan Mota 50 | Gabriel Ferreira 47, Vini Locatelli 60, Gabriel Marques 74]"
+2022,só no FN,03/04/2022,Democrata(GV) 1-0 Tombense,,Troféu Inconfidência - Final,[Gabriel Ferreira 09]
+2022,data (1 d),30/03/2022,Caldense 1-1 Athletic Club,2022-03-31 Caldense 1-1 Athletic Club,Taça do Interior - Final,
+2023,placar,27/02/2023,Tombense 3-0 Villa Nova,2023-02-27 Tombense 0-3 Villa Nova-MG ,1ª Fase - Classificatória,"[Marcelinho 87, Daniel Amorim (2) 90+5, 90+13]"
+2023,data (1 d),02/04/2023,Caldense 2-0 Democrata(SL),2023-04-01 Caldense 2-0 Democrata-SL,Repescagem,
+2023,só no FN,08/04/2023,Democrata(SL) - Patrocinense,,Repescagem,[Cancelado] [Cancelado | Canceled]
+2023,só no FN,11/03/2023,Pouso Alegre 2-2 Tombense,,Troféu Inconfidência - Semifinal,"[Geovane Meurer 32, Paulo Henrique 66 | Daniel Amorim (2) 01, 26]"
+2023,só no FN,13/03/2023,Democrata(GV) 0-2 Villa Nova,,Troféu Inconfidência - Semifinal,"[Luan 26, Breninho 90+9]"
+2023,só no FN,18/03/2023,Tombense 0-0 Pouso Alegre,,Troféu Inconfidência - Semifinal,
+2023,só no FN,19/03/2023,Villa Nova 2-0 Democrata(GV),,Troféu Inconfidência - Semifinal,"[Luan (2) 59, 71]"
+2023,só no FN,26/03/2023,Villa Nova 1-2 Tombense,,Troféu Inconfidência - Final,"[Léo Reis 37 | Daniel Amorim (2) 05, 22]"
+2023,só no FN,01/04/2023,Tombense 3-2 Villa Nova,,Troféu Inconfidência - Final,"[Daniel Amorim 45+4, Matheus Frizzo (2) 54, 90+5 | Dodô 35, Thomazel 45+1]"
+2024,placar,21/03/2024,Patrocinense 0-WO Ipatinga,2024-03-21 CA Patrocinense 0-3 Ipatinga ,Repescagem,[Patrocinense não pagou as taxas de arbitragem e o jogo foi cancelado]
+2024,placar,25/03/2024,Ipatinga WO-0 Patrocinense,2024-03-25 Ipatinga 3-0 CA Patrocinense ,Repescagem,[Patrocinense desistiu após o WO do dia 21/03]
+2024,placar,31/03/2024,Patrocinense 0-WO Democrata(GV),2024-03-31 CA Patrocinense 0-3 Democrata-GV ,Repescagem,[Patrocinense desistiu após o WO do dia 21/03]
+2024,só no FN,09/03/2024,Uberlândia 2-2 Athletic Club,,Troféu Inconfidência - Semifinal,"[Jefferson Victor 34, David Lucas 89 | Robinho (2) 52, 81]"
+2024,só no FN,10/03/2024,Itabirito 4-1 Pouso Alegre,,Troféu Inconfidência - Semifinal,"[Branquinho (2) 04, 64, Bruno Menezes 37, Rondinelly 80, Johnatan Cardoso 90 | M"
+2024,só no FN,16/03/2024,Pouso Alegre 5-2 Itabirito,,Troféu Inconfidência - Semifinal,"[Magno 22, Felipe Moreira (2) 45+11, 51, Marcos Kayck 79, Igor Goularte 90+5 | B"
+2024,só no FN,16/03/2024,Athletic Club 0-0 Uberlândia,,Troféu Inconfidência - Semifinal,
+2024,só no FN,23/03/2024,Pouso Alegre 1-3 Athletic Club,,Troféu Inconfidência - Final,"[Felipe Moreira 36 | Léo Cruz 16, Alason Carioca 43, Jonathas 53]"
+2024,só no FN,28/03/2024,Athletic Club 3-0 Pouso Alegre,,Troféu Inconfidência - Final,"[David Braga 10, Jonathas 28, Welinton Torrão 80]"
+2025,só no FN,16/02/2025,Democrata(GV) 0-0 Athletic Club,,Troféu Inconfidência - Semifinal,
+2025,só no FN,16/02/2025,Uberlândia 0-0 Betim Futebol,,Troféu Inconfidência - Semifinal,
+2025,só no FN,21/02/2025,Betim Futebol 1-1 Uberlândia,,Troféu Inconfidência - Semifinal,[Pen 3-4] [Diego Jardel 14 | Brendo 82] [Jogo suspenso aos 62 por falta de energ
+2025,só no FN,21/02/2025,Athletic Club 1-0 Democrata(GV),,Troféu Inconfidência - Semifinal,[Welinton Torrão 35]
+2025,só no FN,08/03/2025,Uberlândia 0-2 Athletic Club,,Troféu Inconfidência - Final,"[Mateus Gonçalves 35, Amorim 53]"
+2025,só no FN,15/03/2025,Athletic Club 3-2 Uberlândia,,Troféu Inconfidência - Final,"[Lincoln (2) 37, 77, Breno Cézar 85 (contra) | Fernandinho 35, Magé 60]"
+2026,só no FN,20/02/2026,Tombense 0-1 URT,,Troféu Inconfidência - Semifinal,[Léo Santos 35]
+2026,só no FN,21/02/2026,Uberlândia 1-1 North,,Troféu Inconfidência - Semifinal,[Marcos Calazans 20 | Gabriel Rossetto 57p]
+2026,só no FN,28/02/2026,URT 3-1 Tombense,,Troféu Inconfidência - Semifinal,"[Andrade (2) 13, 45, Moyses Gabriel 75 | Pedro Oliveira 45p]"
+2026,só no FN,01/03/2026,North 0-0 Uberlândia,,Troféu Inconfidência - Semifinal,[Pen 4-3]
+2026,só no FN,04/03/2026,URT 1-2 North,,Troféu Inconfidência - Final,"[Moyses Gabriel 62p | Bruno Lopes 10, Gabriel Rossetto 75]"
+2026,só no FN,07/03/2026,North 1-0 URT,,Troféu Inconfidência - Final,[Gabriel Rossetto 24]

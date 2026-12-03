@@ -101,3 +101,31 @@ Decisão do Guilherme: as coletas agora só coletam campeonatos novos; as corre�
    - SCRATCH/plano_<P>.md: os ids da sua competição em ordem de prioridade (gravidade x tamanho do erro x custo), agrupados por quem corrige e, dentro, por arquivo do código a mexer, com as fontes novas a usar.
 8. Na resposta final, além do formato do briefing, liste os achados de gravidade ALTA que já estão NO AR (visíveis no site), para a seção "ERRADO NO AR".
 9. Aviso de 22/11: footballdatabase.eu limita 50 páginas por dia por IP e o limite já acabou hoje (os revisores dividem o IP). 11v11 não tem a liga francesa; ligue1.com só tem a temporada atual. A ficha de jogo do transfermarkt tem árbitro, público, autores e cartões até em jogos antigos (uma página por jogo).
+
+
+## 4ª rodada (03/12/2026): REVISÃO DE TUDO — vale por cima de tudo acima
+O projeto tem agora 100 competições no banco e no site (https://clubeanalitico.pages.dev). 80 nunca foram revisadas. As coletas corrigiram parte dos achados desde 22/11 (git log desde 22/11). As correções continuam só quando o Guilherme mandar: você NÃO corrige nada.
+
+Leia também (além do que está acima):
+- docs/revisao/COMECE-AQUI.md (estado da revisão, formatos, ferramentas, regras aprendidas);
+- docs/coleta/plano-de-coleta.md (regras comuns das coletas; seção 2.2: fases "Desempate", repescagem e promoção contra outra divisão ficam FORA da tabela final);
+- docs/revisao/avisos-do-painel.md (escrito pelo agente 1 para a revisão: clubes com jogos e fora da tabela, campeões que não são o 1º, pendências);
+- docs/revisao/decisoes-guilherme.md (decisões D-01 a D-25 já respondidas: não reabra sem prova nova);
+- o guia da coleta dona da competição: coleta/comum*/COMECE-AQUI.md (comum = Brasil; comum-europa; comum-sulamerica; comum-concacaf; comum-asia; comum-oceania; comum-africa) e a ficha coleta/comum*/documentacao/<slug>.md quando houver;
+- o RECADO DE FIM DE COLETA da competição (no fim de docs/coleta/pedidos*.md do agente dono e/ou docs/coleta/<slug>.md): o item 7 ("Onde a revisão deve olhar primeiro") é a lista do próprio agente — comece por ali.
+
+Ids: prefixo = slug em MAIÚSCULAS sem hífen (ex.: NED1-001, BRARJ1-001, ARGCOPA-001, USA1-001). Seus arquivos no SCRATCH usam o nome do seu GRUPO (dado na tarefa): achados_<GRUPO>.csv, fontes_<GRUPO>.md, decisoes_<GRUPO>.md, plano_<GRUPO>.md; scripts em revisao/<GRUPO>/; cache em data/cache/revisao/<GRUPO>/. Um relatório docs/revisao/<slug>.md POR COMPETIÇÃO.
+
+quem_corrige (um valor só por linha): coleta-brasil | coleta-europa | coleta-sulamerica | coleta-concacaf | coleta-asia | coleta-oceania | coleta-africa | banco-painel.
+
+O que conferir em cada competição (blocos A a F, com prova e SUGESTÃO, como na 3ª rodada), com atenção a:
+- campeão e vice de TODAS as edições contra listas oficiais (página de campeões da RSSSF, Wikipédia na língua do país e en): títulos divididos, edições sem campeão, edições não oficiais (D-10: entram com aviso, sem título);
+- classificação: fases "Desempate", repescagens e promoção contra outra divisão devem ficar fora da tabela (plano 2.2). Para cada aviso do avisos-do-painel.md da sua competição, diga se é ERRO DO PACOTE, LIMITE DA FONTE ou algo que o PAINEL deve tratar;
+- identidade de clubes: nome único no mundo (o painel junta clubes pelo NOME: homônimos de países diferentes se juntam na tela — já aconteceu com o "Nautico" do Suriname e o Náutico de Recife); o mesmo clube com nomes diferentes em duas competições do banco; clubes diferentes juntados;
+- país novo: nome, confederação e bandeira;
+- datas e jogos: rode a varredura (copie revisao/tela/varredura.py e datas_repetidas.py para revisao/<GRUPO>/ e ponha as suas competições na lista);
+- amostra de placares e datas por década contra fonte independente (pelo menos 20 por década onde houver jogos; em ligas pequenas, o que der, dizendo o tamanho);
+- telas no site (Chrome sem janela, perfil próprio): Resumo, Classificação, Jogos e Pódio de algumas edições de cada competição.
+Ligas pequenas com poucas fontes: diga o que não deu para conferir e por quê (isso também é resultado). Equilibre o tempo entre as competições do seu grupo.
+
+Entregas, além das de antes: na resposta final, por competição, uma linha com conferidos/certos/achados por gravidade; os 3 achados mais importantes do grupo; a lista dos altos já NO AR; as decisões para o Guilherme; e, para cada agente de coleta envolvido, se ele deveria PARAR a coleta para corrigir antes (só se houver erro sistemático que vai se repetir nas próximas competições) ou pode seguir.

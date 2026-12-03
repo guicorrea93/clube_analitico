@@ -1,0 +1,54 @@
+"""Bola n@ Área: baixa as edições de AL, PA, MT e AM (2002 em diante, as que o site tem) e lê os jogos
+(data, mandante, placar, visitante, fase). Grava revisao/BRC/bola_jogos.json no formato do fn_jogos.json.
+Uso: python -I revisao/BRC/bola.py"""
+import html, json, re, sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from baixar import baixar  # noqa: E402
+
+AQUI = Path(__file__).resolve().parent
+UFS = {'bra-al-1': 'al', 'bra-pa-1': 'pa', 'bra-mt-1': 'mt', 'bra-am-1': 'am'}
+CACHE = AQUI.parents[1] / 'data' / 'cache' / 'revisao' / 'BRC'
+
+
+def anos(uf):
+    idx = next(CACHE.glob('www.bolanaarea.com_estaduais_%s.htm_*' % uf))
+    t = idx.read_text(encoding='cp1252', errors='replace')
+    return sorted(set(re.findall(r'estaduais_%s_(\d{4})\.htm' % uf, t)))
+
+
+def ler(t):
+    s = html.unescape(re.sub(r'<[^>]+>', '|', t))
+    tok = [re.sub(r'\s+', ' ', x).strip() for x in s.split('|')]
+    tok = [x for x in tok if x]
+    jogos, data, fase = [], None, ''
+    for i, x in enumerate(tok):
+        m = re.match(r'(\d\d/\d\d/\d{4})', x)
+        if m:
+            data = m[1]; continue
+        if re.fullmatch(r'[A-ZÁÉÍÓÚÂÊÔÃÕÇ0-9ºª ]{6,}', x) and not re.search(r'\d', x):
+            fase = x
+        if re.fullmatch(r'\d+\s*x\s*\d+', x) and i > 0 and i + 1 < len(tok):
+            m_, v_ = tok[i - 1], tok[i + 1]
+            if re.match(r'\d\dh\d\d', m_) or len(m_) > 30:
+                continue
+            jogos.append({'fase': fase, 'data': data, 'mandante': m_, 'placar': x.replace(' ', ''), 'visitante': v_, 'nota': ''})
+    return jogos
+
+
+def main():
+    saida = {}
+    for slug, uf in UFS.items():
+        for ano in anos(uf):
+            url = 'https://www.bolanaarea.com/estaduais_%s_%s.htm' % (uf, ano)
+            a, st = baixar(url)
+            if not a:
+                print('falhou', url, st); continue
+            j = ler(a.read_bytes().decode('cp1252', errors='replace'))
+            saida.setdefault(slug, {})[ano] = {'url': url, 'jogos': j}
+            print(slug, ano, st, len(j), flush=True)
+    (AQUI / 'bola_jogos.json').write_text(json.dumps(saida, ensure_ascii=False, indent=0), encoding='utf-8')
+
+
+if __name__ == '__main__':
+    main()

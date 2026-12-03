@@ -1,0 +1,4361 @@
+{
+"bra-al-1": [
+[
+"1920",
+"CRB",
+"",
+"",
+{
+"en": "CRB"
+},
+{
+"en": "W/O"
+},
+[],
+[
+"en"
+]
+],
+[
+"1922",
+"CRB",
+"",
+"",
+{
+"en": "CRB"
+},
+{
+"en": "not held"
+},
+[],
+[
+"en"
+]
+],
+[
+"1930",
+"CRB",
+"CSA",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Anízio"
+},
+{
+"en": "CSA",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[]
+],
+[
+"1935",
+"CSA",
+"Associação Militar",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Anízio"
+},
+{
+"en": "Associação Militar",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1936",
+"CSA",
+"Nordeste",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Murilo"
+},
+{
+"en": "Nordeste",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1937",
+"CRB",
+"Nordeste",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Anízio"
+},
+{
+"en": "Nordeste",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1938",
+"CRB",
+"CSA",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Arlindo"
+},
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1939",
+"CRB",
+"CSA",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Arlindo"
+},
+{
+"en": "CSA",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1940",
+"CRB",
+"CSA",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Paraibano"
+},
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1941",
+"CSA",
+"CRB",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Pedrinho"
+},
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1942",
+"CSA",
+"CRB",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Arnaldo"
+},
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Santa Cruz"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1944",
+"CSA",
+"Santa Cruz-AL",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Caio Mário"
+},
+{
+"en": "CRB",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[
+"en",
+"bola"
+]
+],
+[
+"1945",
+"Santa Cruz-AL",
+"América-AL",
+"",
+{
+"en": "Santa Cruz",
+"fn": "Santa Cruz(M)",
+"bola": "Zé Maria"
+},
+{
+"en": "América",
+"fn": "América",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1946",
+"Barroso",
+"CRB",
+"",
+{
+"en": "Barroso",
+"fn": "Barroso",
+"bola": "Zé Maria"
+},
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1947",
+"Alexandria",
+"Barroso",
+"",
+{
+"en": "Alexandria",
+"fn": "Alexandria",
+"bola": "Zé Maria"
+},
+{
+"en": "Barroso",
+"fn": "Barroso",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1948",
+"Santa Cruz-AL",
+"CRB",
+"",
+{
+"en": "Santa Cruz",
+"fn": "Santa Cruz(M)",
+"bola": "Zé Cícero"
+},
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[]
+],
+[
+"1949",
+"CSA",
+"CRB",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Zé Cícero"
+},
+{
+"en": "CRB",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[]
+],
+[
+"1950",
+"CRB",
+"CSA",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Zé Maria"
+},
+{
+"en": "Barroso",
+"fn": "CSA",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[
+"en"
+]
+],
+[
+"1951",
+"CRB",
+"Auto Esporte-AL",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Louro"
+},
+{
+"en": "Ferroviário",
+"fn": "Auto Esporte",
+"bola": "Auto Esporte"
+},
+[
+"bola"
+],
+[
+"en"
+]
+],
+[
+"1952",
+"CSA",
+"Ferroviário-AL",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Dida"
+},
+{
+"en": "Ferroviário",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1953",
+"ASA",
+"",
+"Ferroviário-AL",
+{
+"en": "ASA",
+"fn": "ASA¹ Ferroviário (*) Dividido",
+"bola": "King"
+},
+{
+"en": "Ferroviário",
+"bola": "CSA"
+},
+[
+"fn",
+"bola"
+],
+[
+"en",
+"bola"
+]
+],
+[
+"1954",
+"Ferroviário-AL",
+"29 de Setembro",
+"",
+{
+"en": "Ferroviário",
+"fn": "Ferroviário",
+"bola": "Pilho"
+},
+{
+"en": "29 de Setembro",
+"fn": "29 de Setembro",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1955",
+"CSA",
+"Ferroviário-AL",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Ítalo"
+},
+{
+"en": "Ferroviário",
+"fn": "Ferroviário",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1956",
+"CSA",
+"Ferroviário-AL",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Barra"
+},
+{
+"en": "Ferroviário",
+"fn": "Ferroviário",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1957",
+"CSA",
+"ASA",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Moacir"
+},
+{
+"en": "ASA",
+"fn": "CRB",
+"bola": "Ferroviário"
+},
+[
+"bola"
+],
+[
+"fn",
+"bola"
+]
+],
+[
+"1958",
+"CSA",
+"CRB",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Santos"
+},
+{
+"en": "CRB",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1959",
+"Capelense-AL",
+"CRB",
+"",
+{
+"en": "Capelense",
+"fn": "CS Capelense",
+"bola": "Corino"
+},
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Capelense"
+},
+[
+"fn",
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1960",
+"CSA",
+"Capelense-AL",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Corino"
+},
+{
+"en": "Capelense",
+"fn": "CRB",
+"bola": "Capelense"
+},
+[
+"bola"
+],
+[
+"fn"
+]
+],
+[
+"1961",
+"CRB",
+"Capelense-AL",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Geofonso"
+},
+{
+"en": "Capelense",
+"fn": "CS Capelense CSA (*) Dividido",
+"bola": "Capelense"
+},
+[
+"bola"
+],
+[
+"fn"
+]
+],
+[
+"1962",
+"Capelense-AL",
+"Estivadores-AL",
+"",
+{
+"en": "Capelense",
+"fn": "CS Capelense",
+"bola": "Corino"
+},
+{
+"en": "Estivadores",
+"fn": "Estivadores",
+"bola": "Capelense"
+},
+[
+"fn",
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1963",
+"CSA",
+"CRB",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Canhoto"
+},
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[]
+],
+[
+"1964",
+"CRB",
+"CSA",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Canhoto"
+},
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1965",
+"CSA",
+"Capelense-AL",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Arcanjo"
+},
+{
+"en": "Capelense",
+"fn": "CS Capelense",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[
+"fn",
+"bola"
+]
+],
+[
+"1966",
+"CSA",
+"Penedense",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Xavier"
+},
+{
+"en": "Penedense",
+"fn": "Penedense",
+"bola": "Penedense"
+},
+[
+"bola"
+],
+[]
+],
+[
+"1967",
+"CSA",
+"ASA",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Tonho Lima"
+},
+{
+"en": "ASA",
+"fn": "ASA¹",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1968",
+"CSA",
+"CRB",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Silva"
+},
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[]
+],
+[
+"1969",
+"CRB",
+"CSA",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Girardo"
+},
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[]
+],
+[
+"1970",
+"CRB",
+"ASA",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Canavieira"
+},
+{
+"en": "ASA",
+"fn": "ASA¹",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1971",
+"CSA",
+"CRB",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "China"
+},
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "São Domingos"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1972",
+"CRB",
+"CSA",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Silva"
+},
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1973",
+"CRB",
+"CSA",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Girardo"
+},
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[]
+],
+[
+"1974",
+"CSA",
+"CRB",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Misso"
+},
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1975",
+"CSA",
+"CRB",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Hélio"
+},
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1976",
+"CRB",
+"CSA",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Joãozinho Paulista"
+},
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1977",
+"CRB",
+"CSE",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Silva"
+},
+{
+"en": "CSE",
+"fn": "CSE¹",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1978",
+"CRB",
+"CSA",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Jorge da Sorte"
+},
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1979",
+"CRB",
+"ASA",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Gilmar"
+},
+{
+"en": "ASA",
+"fn": "ASA",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1980",
+"CSA",
+"CRB",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Freitas"
+},
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "ASA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1981",
+"CSA",
+"CRB",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Zé Carlos"
+},
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "ASA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1982",
+"CSA",
+"CRB",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Joãozinho Paulista"
+},
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[]
+],
+[
+"1983",
+"CRB",
+"CSA",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Freitas"
+},
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "ASA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1984",
+"CSA",
+"CRB",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Joãozinho Paulista"
+},
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[]
+],
+[
+"1985",
+"CSA",
+"CRB",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Idalmir"
+},
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[]
+],
+[
+"1986",
+"CRB",
+"CSA",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Ilo"
+},
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1987",
+"CRB",
+"CSE",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Berinho"
+},
+{
+"en": "CSE",
+"fn": "CSE¹",
+"bola": "ASA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1988",
+"CSA",
+"São Domingos",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Ivanildo"
+},
+{
+"en": "São Domingos",
+"fn": "São Domingos",
+"bola": "CSE"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1989",
+"Capelense-AL",
+"CSA",
+"",
+{
+"en": "Capelense",
+"fn": "Capelense",
+"bola": "Orlando"
+},
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Capelense"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1990",
+"CSA",
+"Comercial-AL",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Dentinho"
+},
+{
+"en": "Comercial",
+"fn": "Comercial FC",
+"bola": "Comercial"
+},
+[
+"bola"
+],
+[
+"fn"
+]
+],
+[
+"1991",
+"CSA",
+"ASA",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Rinaldo"
+},
+{
+"en": "ASA",
+"fn": "ASA",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1992",
+"CRB",
+"Ipanema-AL",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Jerônimo"
+},
+{
+"en": "Ipanema",
+"fn": "Ipanema",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1993",
+"CRB",
+"CSA",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Cacau"
+},
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Capela"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1994",
+"CSA",
+"CRB",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Catanha"
+},
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1995",
+"CRB",
+"CSA",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Inha"
+},
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1996",
+"CSA",
+"CRB",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Gilson"
+},
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1997",
+"CSA",
+"CRB",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Marcelo Fumaça"
+},
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Zumbi"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1998",
+"CSA",
+"CRB",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Mimi"
+},
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"1999",
+"CSA",
+"Miguelense",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Valmir"
+},
+{
+"en": "Miguelense",
+"fn": "CS Miguelense",
+"bola": "Miguelense"
+},
+[
+"bola"
+],
+[
+"fn"
+]
+],
+[
+"2000",
+"ASA",
+"CSA",
+"",
+{
+"en": "ASA",
+"fn": "ASA",
+"bola": "Serginho"
+},
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "ASA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"2001",
+"ASA",
+"CSA",
+"",
+{
+"en": "ASA",
+"fn": "ASA",
+"bola": "Marcos"
+},
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Penedense"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"2002",
+"CRB",
+"CSA",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Silvio"
+},
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"2003",
+"ASA",
+"CRB",
+"",
+{
+"en": "ASA",
+"fn": "ASA",
+"bola": "Moisés"
+},
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "ASA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"2004",
+"Corinthians-AL",
+"Coruripe",
+"",
+{
+"en": "Corinthians",
+"fn": "Corinthians",
+"bola": "Luciano Rosa"
+},
+{
+"en": "Coruripe",
+"fn": "Coruripe",
+"bola": "Corinthians"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"2005",
+"ASA",
+"Coruripe",
+"",
+{
+"en": "ASA",
+"fn": "ASA",
+"bola": "Da Silva"
+},
+{
+"en": "Coruripe",
+"fn": "Coruripe",
+"bola": "Coruripe"
+},
+[
+"bola"
+],
+[]
+],
+[
+"2006",
+"Coruripe",
+"CSA",
+"",
+{
+"en": "Coruripe",
+"fn": "Coruripe",
+"bola": "Edson Di"
+},
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Coruripe"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"2007",
+"Coruripe",
+"Corinthians-AL",
+"",
+{
+"en": "Coruripe",
+"fn": "Coruripe",
+"bola": "Léo Macaé"
+},
+{
+"en": "Corinthians",
+"fn": "Corinthians",
+"bola": "Corinthians"
+},
+[
+"bola"
+],
+[]
+],
+[
+"2008",
+"CSA",
+"ASA",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Júnior Amorim"
+},
+{
+"en": "ASA",
+"fn": "ASA",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"2009",
+"ASA",
+"Corinthians-AL",
+"",
+{
+"en": "ASA",
+"fn": "ASA",
+"bola": "Calmon"
+},
+{
+"en": "Corinthians",
+"fn": "Corinthians",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"2010",
+"Murici",
+"ASA",
+"",
+{
+"en": "Murici",
+"fn": "Murici",
+"bola": "Wellington"
+},
+{
+"en": "ASA",
+"fn": "ASA",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"2011",
+"ASA",
+"Coruripe",
+"",
+{
+"en": "ASA",
+"fn": "ASA",
+"bola": "Paulinho Marília"
+},
+{
+"en": "Coruripe",
+"fn": "Coruripe",
+"bola": "Coruripe"
+},
+[
+"bola"
+],
+[]
+],
+[
+"2012",
+"CRB",
+"ASA",
+"",
+{
+"fn": "CRB",
+"bola": "Lúcio Maranhão"
+},
+{
+"fn": "ASA",
+"bola": "ASA"
+},
+[
+"bola"
+],
+[]
+],
+[
+"2013",
+"CRB",
+"CSA",
+"",
+{
+"fn": "CRB",
+"bola": "Everaldo"
+},
+{
+"fn": "CSA",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[]
+],
+[
+"2014",
+"Coruripe",
+"CRB",
+"",
+{
+"fn": "Coruripe",
+"bola": "Lima"
+},
+{
+"fn": "CRB",
+"bola": "ASA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"2015",
+"CRB",
+"Coruripe",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Daniel Cruz"
+},
+{
+"en": "CSA",
+"fn": "Coruripe",
+"bola": "Santa Rita"
+},
+[
+"bola"
+],
+[
+"en",
+"bola"
+]
+],
+[
+"2016",
+"CRB",
+"CSA",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Katê"
+},
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Murici"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"2017",
+"CRB",
+"CSA",
+"",
+{
+"fn": "CRB",
+"bola": "Everton Heleno"
+},
+{
+"fn": "CSA",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[]
+],
+[
+"2018",
+"CSA",
+"CRB",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Neto Baiano"
+},
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[]
+],
+[
+"2019",
+"CSA",
+"CRB",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Alexandre"
+},
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Jaciobá"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"2020",
+"CRB",
+"CSA",
+"",
+{
+"fn": "CRB",
+"bola": "Rodrigo Pimpão"
+},
+{
+"fn": "CSA",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[]
+],
+[
+"2021",
+"CSA",
+"CRB",
+"",
+{
+"en": "CSA",
+"fn": "CSA",
+"bola": "Bruno Mota"
+},
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"2022",
+"CRB",
+"ASA",
+"",
+{
+"fn": "CRB",
+"bola": "Rodrigo Rodrigues"
+},
+{
+"fn": "ASA",
+"bola": "CSA"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"2023",
+"CRB",
+"ASA",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Renato"
+},
+{
+"en": "ASA",
+"fn": "ASA",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+],
+[
+"2024",
+"CRB",
+"ASA",
+"",
+{
+"en": "CRB",
+"fn": "CRB",
+"bola": "Anselmo Ramón"
+},
+{
+"en": "ASA",
+"fn": "ASA",
+"bola": "CRB"
+},
+[
+"bola"
+],
+[
+"bola"
+]
+]
+],
+"bra-pa-1": [
+[
+"1908",
+"União Sportiva",
+"Sport Club do Pará",
+"",
+{
+"en": "União Esportiva",
+"fn": "União Esportiva",
+"bola": "UNIÃO ESPORTIVA (Belém)"
+},
+{
+"en": "Sport Pará",
+"fn": "Sport Club do Pará",
+"bola": "SPORT PARÁ (Belém)"
+},
+[],
+[
+"en",
+"bola"
+]
+],
+[
+"1914",
+"Remo",
+"Paysandu",
+"",
+{
+"en": "Remo",
+"fn": "Remo(G)",
+"bola": "REMO (Belém)"
+},
+{
+"en": "Paysandu",
+"fn": "União Esportiva",
+"bola": "PAYSANDU (Belém)"
+},
+[],
+[
+"fn"
+]
+],
+[
+"1916",
+"Remo",
+"Brasil-PA",
+"",
+{
+"en": "Remo",
+"fn": "Remo",
+"bola": "REMO (Belém)"
+},
+{
+"en": "Paysandu"
+},
+[],
+[
+"en"
+]
+],
+[
+"1928",
+"Paysandu",
+"Remo",
+"",
+{
+"en": "Paysandu",
+"fn": "Paysandu",
+"bola": "PAYSANDU (Belém)"
+},
+{
+"en": "União Esportiva",
+"fn": "União Esportiva",
+"bola": "REMO (Belém)"
+},
+[],
+[
+"en",
+"fn"
+]
+],
+[
+"1933",
+"Remo",
+"Paysandu",
+"",
+{
+"en": "Remo",
+"fn": "Remo",
+"bola": "REMO (Belém)"
+},
+{
+"en": "Paysandu",
+"fn": "Tuna Luso Comercial"
+},
+[],
+[
+"fn"
+]
+],
+[
+"1939",
+"Paysandu",
+"Remo",
+"",
+{
+"en": "Paysandu",
+"fn": "Paysandu",
+"bola": "PAYSANDU (Belém)"
+},
+{
+"en": "Remo",
+"fn": "Tuna Luso Comercial",
+"bola": "REMO (Belém)"
+},
+[],
+[
+"fn"
+]
+],
+[
+"1942",
+"Paysandu",
+"Tuna Luso",
+"",
+{
+"en": "Paysandu",
+"fn": "Paysandu",
+"bola": "PAYSANDU (Belém)"
+},
+{
+"en": "Tuna Luso",
+"fn": "Tuna Luso Comercial",
+"bola": "REMO (Belém)"
+},
+[],
+[
+"bola"
+]
+],
+[
+"1948",
+"Tuna Luso",
+"Paysandu",
+"",
+{
+"en": "Tuna Luso",
+"fn": "Tuna Luso Comercial",
+"bola": "TUNA LUSO (Belém)"
+},
+{
+"en": "Paysandu",
+"fn": "Remo",
+"bola": "PAYSANDU (Belém)"
+},
+[],
+[
+"fn"
+]
+],
+[
+"1972",
+"Paysandu",
+"Tuna Luso",
+"",
+{
+"en": "Paysandu",
+"fn": "Paysandu",
+"bola": "PAYSANDU (Belém)"
+},
+{
+"en": "Tuna Luso",
+"fn": "Tuna Luso",
+"bola": "REMO (Belém)"
+},
+[],
+[
+"bola"
+]
+],
+[
+"1973",
+"Remo",
+"Sport Belém",
+"",
+{
+"en": "Remo",
+"fn": "Remo",
+"bola": "REMO (Belém)"
+},
+{
+"en": "Tuna Luso",
+"fn": "Tuna Luso",
+"bola": "PAYSANDU (Belém)"
+},
+[],
+[
+"en",
+"fn",
+"bola"
+]
+],
+[
+"1974",
+"Remo",
+"Paysandu",
+"",
+{
+"en": "Remo",
+"fn": "Remo",
+"bola": "REMO (Belém)"
+},
+{
+"en": "Paysandu",
+"fn": "Tuna Luso",
+"bola": "PAYSANDU (Belém)"
+},
+[],
+[
+"fn"
+]
+],
+[
+"1976",
+"Paysandu",
+"Remo",
+"",
+{
+"en": "Paysandu",
+"fn": "Paysandu",
+"bola": "PAYSANDU (Belém)"
+},
+{
+"en": "Remo",
+"fn": "Remo",
+"bola": "TUNA LUSO (Belém)"
+},
+[],
+[
+"bola"
+]
+],
+[
+"1988",
+"Tuna Luso",
+"Remo",
+"",
+{
+"en": "Tuna Luso",
+"fn": "Tuna Luso",
+"bola": "TUNA LUSO (Belém)"
+},
+{
+"en": "Remo",
+"fn": "Paysandu",
+"bola": "PAYSANDU (Belém)"
+},
+[],
+[
+"fn",
+"bola"
+]
+],
+[
+"2008",
+"Remo",
+"Águia",
+"",
+{
+"en": "Remo",
+"fn": "Remo",
+"bola": "REMO (Belém)"
+},
+{
+"en": "Águia de Marabá",
+"fn": "Águia de Marabá",
+"bola": "ÁGUIA MARABÁ (Marabá)"
+},
+[],
+[
+"en",
+"fn",
+"bola"
+]
+],
+[
+"2010",
+"Paysandu",
+"Águia",
+"",
+{
+"en": "Paysandu",
+"fn": "Paysandu",
+"bola": "PAYSANDU (Belém)"
+},
+{
+"en": "Águia de Marabá",
+"fn": "Águia de Marabá",
+"bola": "ÁGUIA MARABÁ (Marabá)"
+},
+[],
+[
+"en",
+"fn",
+"bola"
+]
+],
+[
+"2011",
+"Independente Tucuruí",
+"Paysandu",
+"",
+{
+"en": "Independente",
+"fn": "Independente",
+"bola": "INDEPENDENTE (Tucuruí)"
+},
+{
+"en": "Paysandu",
+"fn": "Paysandu",
+"bola": "PAYSANDU (Belém)"
+},
+[
+"en",
+"fn",
+"bola"
+],
+[]
+],
+[
+"2015",
+"Remo",
+"Independente Tucuruí",
+"",
+{
+"fn": "Remo",
+"bola": "REMO (Belém)"
+},
+{
+"fn": "Independente",
+"bola": "INDEPENDENTE (Tucuruí)"
+},
+[],
+[
+"fn",
+"bola"
+]
+],
+[
+"2019",
+"Remo",
+"Independente Tucuruí",
+"",
+{
+"fn": "Remo",
+"bola": "REMO (Belém)"
+},
+{
+"fn": "Independente",
+"bola": "INDEPENDENTE (Tucuruí)"
+},
+[],
+[
+"fn",
+"bola"
+]
+],
+[
+"2023",
+"Águia",
+"Remo",
+"",
+{
+"fn": "Águia de Marabá",
+"bola": "ÁGUIA MARABÁ (Marabá)"
+},
+{
+"fn": "Remo",
+"bola": "REMO (Belém)"
+},
+[
+"fn",
+"bola"
+],
+[]
+]
+],
+"bra-mt-1": [
+[
+"1942",
+"Americano-MT",
+"Paulistano-MT",
+"",
+{
+"en": "Americano"
+},
+{
+"en": "Dom Bosco"
+},
+[],
+[
+"en"
+]
+],
+[
+"1943",
+"Paulistano-MT",
+"Dom Bosco-MT",
+"",
+{
+"en": "Paulistano",
+"fn": "Paulistano EC"
+},
+{
+"en": "Mixto",
+"fn": "Mixto"
+},
+[],
+[
+"en",
+"fn"
+]
+],
+[
+"1944",
+"",
+"",
+"",
+{
+"en": "Not finished",
+"fn": "Dom Bosco"
+},
+{
+"fn": "Mixto Paulistano EC (*) Dividido"
+},
+[
+"en",
+"fn"
+],
+[
+"fn"
+]
+],
+[
+"1947",
+"Mixto",
+"Dom Bosco-MT",
+"",
+{
+"en": "Mixto",
+"fn": "Mixto"
+},
+{
+"en": "Americano",
+"fn": "Americano"
+},
+[],
+[
+"en",
+"fn"
+]
+],
+[
+"1950",
+"Paulistano-MT",
+"Dom Bosco-MT",
+"",
+{
+"en": "Paulistano",
+"fn": "Paulistano EC"
+},
+{
+"en": "Mixto",
+"fn": "Mixto"
+},
+[],
+[
+"en",
+"fn"
+]
+],
+[
+"1951",
+"Mixto",
+"Americano-MT",
+"",
+{
+"en": "Mixto",
+"fn": "Mixto"
+},
+{
+"en": "Dom Bosco",
+"fn": "Dom Bosco"
+},
+[],
+[
+"en",
+"fn"
+]
+],
+[
+"1952",
+"Mixto",
+"Dom Bosco-MT",
+"",
+{
+"en": "Mixto",
+"fn": "Mixto"
+},
+{
+"en": "Dom Bosco",
+"fn": "Atlético Dom Bosco Palmeiras (*) Dividido"
+},
+[],
+[
+"fn"
+]
+],
+[
+"1953",
+"Mixto",
+"Americano-MT",
+"",
+{
+"en": "Mixto",
+"fn": "Mixto"
+},
+{
+"en": "Palmeiras",
+"fn": "Palmeiras"
+},
+[],
+[
+"en",
+"fn"
+]
+],
+[
+"1955",
+"Atlético-MT",
+"Dom Bosco-MT",
+"",
+{
+"en": "Atlético Matogrossense",
+"fn": "Atlético"
+},
+{
+"en": "Dom Bosco",
+"fn": "Palmeiras"
+},
+[],
+[
+"fn"
+]
+],
+[
+"1958",
+"Dom Bosco-MT",
+"Atlético-MT",
+"",
+{
+"en": "Dom Bosco",
+"fn": "Dom Bosco"
+},
+{
+"en": "Atlético Matogrossense",
+"fn": "Atlético Mixto (*) Dividido"
+},
+[],
+[
+"fn"
+]
+],
+[
+"1959",
+"Mixto",
+"Americano-MT",
+"",
+{
+"en": "Mixto",
+"fn": "Mixto"
+},
+{
+"en": "Americano",
+"fn": "Atlético"
+},
+[],
+[
+"fn"
+]
+],
+[
+"1960",
+"Atlético-MT",
+"Dom Bosco-MT",
+"",
+{
+"en": "Atlético Matogrossense",
+"fn": "Atlético"
+},
+{
+"en": "Palmeiras"
+},
+[],
+[
+"en"
+]
+],
+[
+"1963",
+"Dom Bosco-MT",
+"Mixto",
+"",
+{
+"en": "Dom Bosco",
+"fn": "Dom Bosco"
+},
+{
+"en": "Mixto",
+"fn": "Operário(VG)"
+},
+[],
+[
+"fn"
+]
+],
+[
+"1964",
+"CEOV Operário",
+"Mixto",
+"",
+{
+"en": "Operário Várzea-Grandense",
+"fn": "Operário(VG)"
+},
+{
+"en": "Mixto"
+},
+[
+"fn"
+],
+[]
+],
+[
+"1966",
+"Dom Bosco-MT",
+"Mixto",
+"",
+{
+"en": "Dom Bosco",
+"fn": "Dom Bosco"
+},
+{
+"en": "Mixto",
+"fn": "Operário(VG)"
+},
+[],
+[
+"fn"
+]
+],
+[
+"1967",
+"CEOV Operário",
+"Mixto",
+"",
+{
+"en": "Operário Várzea-Grandense",
+"fn": "Operário(VG)"
+},
+{
+"en": "Mixto",
+"fn": "Mixto"
+},
+[
+"fn"
+],
+[]
+],
+[
+"1968",
+"CEOV Operário",
+"Boa Vista",
+"",
+{
+"en": "Operário Várzea-Grandense",
+"fn": "Operário(VG)"
+},
+{
+"en": "Boa Vista",
+"fn": "Mixto"
+},
+[
+"fn"
+],
+[
+"fn"
+]
+],
+[
+"1970",
+"Mixto",
+"Comercial-MS",
+"",
+{
+"en": "Mixto",
+"fn": "Mixto"
+},
+{
+"en": "Comercial",
+"fn": "Dom Bosco"
+},
+[],
+[
+"fn"
+]
+],
+[
+"1971",
+"Dom Bosco-MT",
+"Mixto",
+"",
+{
+"en": "Dom Bosco",
+"fn": "Dom Bosco"
+},
+{
+"en": "Mixto",
+"fn": "Operário(VG)"
+},
+[],
+[
+"fn"
+]
+],
+[
+"1972",
+"CEOV Operário",
+"Comercial-MS",
+"",
+{
+"en": "Operário Várzea-Grandense",
+"fn": "Operário(VG)"
+},
+{
+"en": "Comercial"
+},
+[
+"fn"
+],
+[]
+],
+[
+"1973",
+"CEOV Operário",
+"Mixto",
+"",
+{
+"en": "Operário Várzea-Grandense",
+"fn": "Operário(VG)"
+},
+{
+"en": "Mixto",
+"fn": "Dom Bosco"
+},
+[
+"fn"
+],
+[
+"fn"
+]
+],
+[
+"1974",
+"Operário-MS",
+"Dom Bosco-MT",
+"",
+{
+"en": "Operário de Campo Grande",
+"fn": "Operário"
+},
+{
+"en": "Dom Bosco",
+"fn": "Dom Bosco"
+},
+[
+"en"
+],
+[]
+],
+[
+"1975",
+"Comercial-MS",
+"União-MT",
+"",
+{
+"en": "Comercial",
+"fn": "Comercial"
+},
+{
+"en": "União Rondonópolis",
+"fn": "Mixto"
+},
+[],
+[
+"en",
+"fn"
+]
+],
+[
+"1976",
+"Operário-MS",
+"Mixto",
+"",
+{
+"en": "Operário de Campo Grande",
+"fn": "Operário"
+},
+{
+"en": "Mixto",
+"fn": "Mixto"
+},
+[
+"en"
+],
+[]
+],
+[
+"1977",
+"Operário-MS",
+"Comercial-MS",
+"",
+{
+"en": "Operário de Campo Grande",
+"fn": "Operário"
+},
+{
+"en": "Comercial",
+"fn": "Comercial"
+},
+[
+"en"
+],
+[]
+],
+[
+"1978",
+"Operário-MS",
+"Mixto",
+"",
+{
+"en": "Operário de Campo Grande",
+"fn": "Operário"
+},
+{
+"en": "Mixto",
+"fn": "Dom Bosco"
+},
+[
+"en"
+],
+[
+"fn"
+]
+],
+[
+"1979",
+"Mixto",
+"CEOV Operário",
+"",
+{
+"en": "Mixto",
+"fn": "Mixto"
+},
+{
+"en": "Dom Bosco",
+"fn": "Operário(VG)"
+},
+[],
+[
+"en",
+"fn"
+]
+],
+[
+"1980",
+"Mixto",
+"União-MT",
+"",
+{
+"en": "Mixto",
+"fn": "Mixto"
+},
+{
+"en": "União Rondonópolis",
+"fn": "União"
+},
+[],
+[
+"en"
+]
+],
+[
+"1981",
+"Mixto",
+"CEOV Operário",
+"",
+{
+"en": "Mixto",
+"fn": "Mixto"
+},
+{
+"en": "Operário Várzea-Grandense",
+"fn": "Operário(VG)"
+},
+[],
+[
+"fn"
+]
+],
+[
+"1982",
+"Mixto",
+"CEOV Operário",
+"",
+{
+"en": "Mixto",
+"fn": "Mixto"
+},
+{
+"en": "Operário Várzea-Grandense",
+"fn": "Operário(VG)"
+},
+[],
+[
+"fn"
+]
+],
+[
+"1983",
+"CEOV Operário",
+"Mixto",
+"",
+{
+"en": "Operário Várzea-Grandense",
+"fn": "Operário(VG)"
+},
+{
+"en": "Mixto",
+"fn": "Mixto"
+},
+[
+"fn"
+],
+[]
+],
+[
+"1984",
+"Mixto",
+"União-MT",
+"",
+{
+"en": "Mixto",
+"fn": "Mixto"
+},
+{
+"en": "União Rondonópolis",
+"fn": "União"
+},
+[],
+[
+"en"
+]
+],
+[
+"1985",
+"CEOV Operário",
+"Mixto",
+"",
+{
+"en": "Operário Várzea-Grandense",
+"fn": "Operário(VG)"
+},
+{
+"en": "Mixto",
+"fn": "Mixto"
+},
+[
+"fn"
+],
+[]
+],
+[
+"1986",
+"CEOV Operário",
+"Mixto",
+"",
+{
+"en": "Operário Várzea-Grandense",
+"fn": "Operário(VG)"
+},
+{
+"en": "Mixto",
+"fn": "Mixto"
+},
+[
+"fn"
+],
+[]
+],
+[
+"1987",
+"CEOV Operário",
+"Mixto",
+"",
+{
+"en": "Operário Várzea-Grandense",
+"fn": "Operário(VG)"
+},
+{
+"en": "Mixto",
+"fn": "Mixto"
+},
+[
+"fn"
+],
+[]
+],
+[
+"1991",
+"Dom Bosco-MT",
+"União-MT",
+"",
+{
+"en": "Dom Bosco",
+"fn": "Dom Bosco"
+},
+{
+"en": "União Rondonópolis",
+"fn": "União"
+},
+[],
+[
+"en"
+]
+],
+[
+"1992",
+"Sorriso EC",
+"Mixto",
+"",
+{
+"en": "Sorriso",
+"fn": "Sorriso EC"
+},
+{
+"en": "Mixto",
+"fn": "Mixto"
+},
+[
+"en"
+],
+[]
+],
+[
+"1993",
+"Sorriso EC",
+"CEOV Operário",
+"",
+{
+"en": "Sorriso",
+"fn": "Sorriso EC"
+},
+{
+"en": "Operário Várzea-Grandense",
+"fn": "Operário(VG)"
+},
+[
+"en"
+],
+[
+"fn"
+]
+],
+[
+"1994",
+"CEOV Operário",
+"Dom Bosco-MT",
+"",
+{
+"en": "Operário Várzea-Grandense",
+"fn": "EC Operário(VG)"
+},
+{
+"en": "Dom Bosco",
+"fn": "Dom Bosco"
+},
+[
+"fn"
+],
+[]
+],
+[
+"1995",
+"CEOV Operário",
+"União-MT",
+"",
+{
+"en": "Operário Várzea-Grandense",
+"fn": "EC Operário(VG)"
+},
+{
+"en": "União Rondonópolis",
+"fn": "União"
+},
+[
+"fn"
+],
+[
+"en"
+]
+],
+[
+"1997",
+"EC Operário-MT",
+"União-MT",
+"",
+{
+"en": "EC Operário",
+"fn": "EC Operário(VG)"
+},
+{
+"en": "União Rondonópolis",
+"fn": "União"
+},
+[],
+[
+"en"
+]
+],
+[
+"2001",
+"Juventude-MT",
+"União-MT",
+"",
+{
+"en": "Juventude",
+"fn": "Juventude"
+},
+{
+"en": "Mixto",
+"fn": "União"
+},
+[],
+[
+"en"
+]
+],
+[
+"2002",
+"EC Operário-MT",
+"Juventude-MT",
+"",
+{
+"en": "Operário Várzea-Grandense",
+"fn": "EC Operário(VG)"
+},
+{
+"en": "Juventude",
+"fn": "Juventude"
+},
+[
+"en"
+],
+[]
+],
+[
+"2003",
+"Cuiabá",
+"Barra do Garças",
+"",
+{
+"en": "Cuiabá",
+"fn": "Cuiabá"
+},
+{
+"en": "Barra do Garças",
+"fn": "Barra"
+},
+[],
+[
+"fn"
+]
+],
+[
+"2004",
+"Cuiabá",
+"União-MT",
+"",
+{
+"en": "Cuiabá",
+"fn": "Cuiabá"
+},
+{
+"en": "União Rondonópolis",
+"fn": "União"
+},
+[],
+[
+"en"
+]
+],
+[
+"2005",
+"Vila Aurora",
+"Operário-MT",
+"",
+{
+"en": "Vila Aurora",
+"fn": "Vila Aurora"
+},
+{
+"en": "Operário Ltda.",
+"fn": "Operário FC(VG)"
+},
+[],
+[
+"en",
+"fn"
+]
+],
+[
+"2006",
+"Operário-MT",
+"Barra do Garças",
+"",
+{
+"en": "Operário Ltda.",
+"fn": "Operário FC(VG)"
+},
+{
+"en": "Barra do Garças",
+"fn": "Barra"
+},
+[
+"en",
+"fn"
+],
+[
+"fn"
+]
+],
+[
+"2008",
+"Mixto",
+"União-MT",
+"",
+{
+"en": "Mixto",
+"fn": "Mixto"
+},
+{
+"en": "União Rondonópolis",
+"fn": "União"
+},
+[],
+[
+"en"
+]
+],
+[
+"2009",
+"Luverdense",
+"Araguaia",
+"",
+{
+"en": "Luverdense",
+"fn": "Luverdense"
+},
+{
+"en": "Araguaia",
+"fn": "Araguaia AC"
+},
+[],
+[
+"fn"
+]
+],
+[
+"2010",
+"União-MT",
+"Operário-MT",
+"",
+{
+"en": "União Rondonópolis",
+"fn": "União"
+},
+{
+"en": "Operário Ltda.",
+"fn": "Operário FC(VG)"
+},
+[
+"en"
+],
+[
+"en",
+"fn"
+]
+],
+[
+"2015",
+"Cuiabá",
+"CEOV Operário",
+"",
+{
+"fn": "Cuiabá"
+},
+{
+"fn": "Operário(VG)"
+},
+[],
+[
+"fn"
+]
+],
+[
+"2019",
+"Cuiabá",
+"CEOV Operário",
+"",
+{
+"en": "Cuiabá",
+"fn": "Cuiabá"
+},
+{
+"en": "Operário Várzea-Grandense",
+"fn": "Operário(VG)"
+},
+[],
+[
+"fn"
+]
+],
+[
+"2020",
+"Nova Mutum",
+"União-MT",
+"",
+{
+"en": "Nova Mutum",
+"fn": "Nova Mutum"
+},
+{
+"en": "União Rondonópolis",
+"fn": "União"
+},
+[],
+[
+"en"
+]
+],
+[
+"2021",
+"Cuiabá",
+"CEOV Operário",
+"",
+{
+"en": "Cuiabá",
+"fn": "Cuiabá"
+},
+{
+"en": "Operário Várzea-Grandense",
+"fn": "Operário(VG)"
+},
+[],
+[
+"fn"
+]
+],
+[
+"2022",
+"Cuiabá",
+"União-MT",
+"",
+{
+"en": "Cuiabá",
+"fn": "Cuiabá"
+},
+{
+"en": "União Rondonópolis",
+"fn": "União"
+},
+[],
+[
+"en"
+]
+],
+[
+"2024",
+"Cuiabá",
+"União-MT",
+"",
+{
+"en": "Cuiabá",
+"fn": "Cuiabá"
+},
+{
+"en": "União Rondonópolis",
+"fn": "União"
+},
+[],
+[
+"en"
+]
+],
+[
+"2025",
+"Primavera AC",
+"Cuiabá",
+"",
+{
+"en": "Primavera AC",
+"fn": "Primavera"
+},
+{
+"en": "Cuiabá",
+"fn": "Cuiabá"
+},
+[
+"fn"
+],
+[]
+]
+],
+"bra-am-1": [
+[
+"1919",
+"Nacional-AM",
+"Manáos Sporting",
+"",
+{
+"en": "Nacional",
+"fn": "Nacional"
+},
+{
+"en": "Manaos Sporting",
+"fn": "Amazonas SC"
+},
+[],
+[
+"fn"
+]
+],
+[
+"1920",
+"Nacional-AM",
+"Rio Negro-AM",
+"",
+{
+"en": "Nacional",
+"fn": "Nacional"
+},
+{
+"en": "Rio Negro",
+"fn": "Manáos Sporting Rio Negro (*) Dividido"
+},
+[],
+[
+"fn"
+]
+],
+[
+"1921",
+"Rio Negro-AM",
+"Luzo Football Club",
+"",
+{
+"en": "Rio Negro",
+"fn": "Rio Negro"
+},
+{
+"en": "Nacional",
+"fn": "Luso Brasileiro"
+},
+[],
+[
+"en",
+"fn"
+]
+],
+[
+"1928",
+"Cruzeiro do Sul-AM",
+"Nacional-AM",
+"",
+{
+"en": "Cruzeiro do Sul",
+"fn": "Cruzeiro do Sul"
+},
+{
+"en": "Rio Negro"
+},
+[],
+[
+"en"
+]
+],
+[
+"1929",
+"Manáos Sporting",
+"Libertador-AM",
+"",
+{
+"en": "Manaos Sporting",
+"fn": "Manáos Sporting"
+},
+{
+"en": "Cruzeiro do Sul"
+},
+[],
+[
+"en"
+]
+],
+[
+"1933",
+"Nacional-AM",
+"Fast-AM",
+"",
+{
+"en": "Nacional",
+"fn": "Nacional"
+},
+{
+"en": "Fast Clube"
+},
+[],
+[
+"en"
+]
+],
+[
+"1934",
+"União Esportiva Portuguesa",
+"Fast-AM",
+"",
+{
+"en": "Portuguesa",
+"fn": "União Esportiva"
+},
+{
+"en": "Fast Clube"
+},
+[
+"en",
+"fn"
+],
+[
+"en"
+]
+],
+[
+"1935",
+"União Esportiva Portuguesa",
+"Fast-AM",
+"",
+{
+"en": "Portuguesa",
+"fn": "União Esportiva"
+},
+{
+"en": "Fast Clube"
+},
+[
+"en",
+"fn"
+],
+[
+"en"
+]
+],
+[
+"1936",
+"Nacional-AM",
+"Fast-AM",
+"",
+{
+"en": "Nacional",
+"fn": "Nacional"
+},
+{
+"en": "Fast Clube"
+},
+[],
+[
+"en"
+]
+],
+[
+"1937",
+"Nacional-AM",
+"União Esportiva Portuguesa",
+"",
+{
+"en": "Nacional",
+"fn": "Nacional"
+},
+{
+"en": "Fast Clube"
+},
+[],
+[
+"en"
+]
+],
+[
+"1938",
+"Rio Negro-AM",
+"Fast-AM",
+"",
+{
+"en": "Rio Negro",
+"fn": "Rio Negro"
+},
+{
+"en": "Fast Clube"
+},
+[],
+[
+"en"
+]
+],
+[
+"1940",
+"Rio Negro-AM",
+"Fast-AM",
+"",
+{
+"en": "Rio Negro",
+"fn": "Rio Negro"
+},
+{
+"en": "Nacional"
+},
+[],
+[
+"en"
+]
+],
+[
+"1942",
+"Nacional-AM",
+"Fast-AM",
+"",
+{
+"en": "Nacional",
+"fn": "Nacional"
+},
+{
+"en": "Fast Clube"
+},
+[],
+[
+"en"
+]
+],
+[
+"1947",
+"Olímpico-AM",
+"Tijuca",
+"",
+{
+"en": "Olímpico",
+"fn": "Olímpico"
+},
+{
+"en": "Fast Clube"
+},
+[],
+[
+"en"
+]
+],
+[
+"1948",
+"Fast-AM",
+"Barés",
+"",
+{
+"en": "Fast Clube",
+"fn": "Fast"
+},
+{
+"en": "Barés"
+},
+[
+"en"
+],
+[]
+],
+[
+"1949",
+"Fast-AM",
+"Eldorado-AM",
+"",
+{
+"en": "Fast Clube",
+"fn": "Fast"
+},
+{
+"en": "Eldorado",
+"fn": "El-Dorado"
+},
+[
+"en"
+],
+[]
+],
+[
+"1950",
+"Nacional-AM",
+"Fast-AM",
+"",
+{
+"en": "Nacional",
+"fn": "Nacional"
+},
+{
+"en": "Fast Clube"
+},
+[],
+[
+"en"
+]
+],
+[
+"1951",
+"América-AM",
+"Fast-AM",
+"",
+{
+"en": "América",
+"fn": "América"
+},
+{
+"en": "Fast Clube"
+},
+[],
+[
+"en"
+]
+],
+[
+"1952",
+"América-AM",
+"Fast-AM",
+"",
+{
+"en": "América",
+"fn": "América"
+},
+{
+"en": "Fast Clube"
+},
+[],
+[
+"en"
+]
+],
+[
+"1953",
+"América-AM",
+"Fast-AM",
+"",
+{
+"en": "América",
+"fn": "América"
+},
+{
+"en": "Fast Clube"
+},
+[],
+[
+"en"
+]
+],
+[
+"1955",
+"Fast-AM",
+"América-AM",
+"",
+{
+"en": "Fast Clube",
+"fn": "Fast"
+},
+{
+"en": "América"
+},
+[
+"en"
+],
+[]
+],
+[
+"1957",
+"Nacional-AM",
+"Fast-AM",
+"",
+{
+"en": "Nacional",
+"fn": "Nacional"
+},
+{
+"en": "Fast Clube"
+},
+[],
+[
+"en"
+]
+],
+[
+"1960",
+"Fast-AM",
+"Auto Esporte-AM",
+"",
+{
+"en": "Fast Clube",
+"fn": "Fast"
+},
+{
+"en": "América",
+"fn": "América"
+},
+[
+"en"
+],
+[
+"en",
+"fn"
+]
+],
+[
+"1966",
+"São Raimundo",
+"Rio Negro-AM",
+"",
+{
+"en": "São Raimundo",
+"fn": "São Raimundo"
+},
+{
+"en": "Rio Negro",
+"fn": "Nacional Rio Negro (*) Dividido"
+},
+[],
+[
+"fn"
+]
+],
+[
+"1968",
+"Nacional-AM",
+"Fast-AM",
+"",
+{
+"en": "Nacional",
+"fn": "Nacional"
+},
+{
+"en": "Fast Clube",
+"fn": "Fast Rio Negro São Raimundo (*) Dividido"
+},
+[],
+[
+"en",
+"fn"
+]
+],
+[
+"1969",
+"Nacional-AM",
+"Fast-AM",
+"",
+{
+"en": "Nacional",
+"fn": "Nacional"
+},
+{
+"en": "Fast Clube",
+"fn": "Fast"
+},
+[],
+[
+"en"
+]
+],
+[
+"1970",
+"Fast-AM",
+"Nacional-AM",
+"",
+{
+"en": "Fast Clube",
+"fn": "Fast"
+},
+{
+"en": "Nacional",
+"fn": "Nacional"
+},
+[
+"en"
+],
+[]
+],
+[
+"1971",
+"Fast-AM",
+"Rodoviária",
+"",
+{
+"en": "Fast Clube",
+"fn": "Fast"
+},
+{
+"en": "Rodoviária",
+"fn": "Rodoviária"
+},
+[
+"en"
+],
+[]
+],
+[
+"1972",
+"Nacional-AM",
+"Fast-AM",
+"",
+{
+"en": "Nacional",
+"fn": "Nacional"
+},
+{
+"en": "Fast Clube",
+"fn": "Fast"
+},
+[],
+[
+"en"
+]
+],
+[
+"1977",
+"Nacional-AM",
+"Fast-AM",
+"",
+{
+"en": "Nacional",
+"fn": "Nacional"
+},
+{
+"en": "Fast Clube",
+"fn": "Fast"
+},
+[],
+[
+"en"
+]
+],
+[
+"1978",
+"Nacional-AM",
+"Fast-AM",
+"",
+{
+"en": "Nacional",
+"fn": "Nacional"
+},
+{
+"en": "Fast Clube",
+"fn": "Fast"
+},
+[],
+[
+"en"
+]
+],
+[
+"1981",
+"Nacional-AM",
+"Fast-AM",
+"",
+{
+"en": "Nacional",
+"fn": "Nacional"
+},
+{
+"en": "Fast Clube"
+},
+[],
+[
+"en"
+]
+],
+[
+"1991",
+"Nacional-AM",
+"Fast-AM",
+"",
+{
+"en": "Nacional",
+"fn": "Nacional"
+},
+{
+"en": "Fast Clube"
+},
+[],
+[
+"en"
+]
+],
+[
+"1995",
+"Nacional-AM",
+"Princesa",
+"",
+{
+"en": "Nacional",
+"fn": "Nacional"
+},
+{
+"en": "Princesa do Solimões"
+},
+[],
+[
+"en"
+]
+],
+[
+"1996",
+"Nacional-AM",
+"Rio Negro-AM",
+"",
+{
+"en": "Nacional",
+"fn": "Nacional"
+},
+{
+"en": "Cliper",
+"fn": "Clipper"
+},
+[],
+[
+"en",
+"fn"
+]
+],
+[
+"1997",
+"São Raimundo",
+"Princesa",
+"",
+{
+"en": "São Raimundo",
+"fn": "São Raimundo"
+},
+{
+"en": "Princesa do Solimões"
+},
+[],
+[
+"en"
+]
+],
+[
+"2006",
+"São Raimundo",
+"Fast-AM",
+"",
+{
+"en": "São Raimundo",
+"fn": "São Raimundo"
+},
+{
+"en": "Fast Clube"
+},
+[],
+[
+"en"
+]
+],
+[
+"2007",
+"Nacional-AM",
+"Fast-AM",
+"",
+{
+"en": "Nacional",
+"fn": "Nacional"
+},
+{
+"en": "Fast Clube",
+"fn": "Fast"
+},
+[],
+[
+"en"
+]
+],
+[
+"2008",
+"Holanda-AM",
+"Fast-AM",
+"",
+{
+"en": "Holanda",
+"fn": "Holanda"
+},
+{
+"en": "Fast Clube",
+"fn": "Fast"
+},
+[],
+[
+"en"
+]
+],
+[
+"2010",
+"Penarol-AM",
+"Fast-AM",
+"",
+{
+"en": "Penarol",
+"fn": "Penarol"
+},
+{
+"en": "Fast Clube",
+"fn": "Fast"
+},
+[],
+[
+"en"
+]
+],
+[
+"2012",
+"Nacional-AM",
+"Fast-AM",
+"",
+{
+"en": "Nacional",
+"fn": "Nacional"
+},
+{
+"en": "Fast Clube",
+"fn": "Fast"
+},
+[],
+[
+"en"
+]
+],
+[
+"2013",
+"Princesa",
+"Nacional-AM",
+"",
+{
+"en": "Princesa do Solimões",
+"fn": "Princesa do Solimões"
+},
+{
+"en": "Nacional",
+"fn": "Nacional"
+},
+[
+"en",
+"fn"
+],
+[]
+],
+[
+"2014",
+"Nacional-AM",
+"Princesa",
+"",
+{
+"en": "Nacional",
+"fn": "Nacional"
+},
+{
+"en": "Princesa do Solimões",
+"fn": "Princesa do Solimões"
+},
+[],
+[
+"en",
+"fn"
+]
+],
+[
+"2015",
+"Nacional-AM",
+"Princesa",
+"",
+{
+"en": "Nacional",
+"fn": "Nacional"
+},
+{
+"en": "Princesa do Solimões",
+"fn": "Princesa do Solimões"
+},
+[],
+[
+"en",
+"fn"
+]
+],
+[
+"2016",
+"Fast-AM",
+"Princesa",
+"",
+{
+"en": "Fast Clube",
+"fn": "Fast"
+},
+{
+"en": "Princesa do Solimões",
+"fn": "Princesa do Solimões"
+},
+[
+"en"
+],
+[
+"en",
+"fn"
+]
+],
+[
+"2017",
+"Manaus FC",
+"Nacional-AM",
+"",
+{
+"en": "Manaus",
+"fn": "Manaus"
+},
+{
+"en": "Nacional",
+"fn": "Nacional"
+},
+[
+"en",
+"fn"
+],
+[]
+],
+[
+"2018",
+"Manaus FC",
+"Fast-AM",
+"",
+{
+"en": "Manaus",
+"fn": "Manaus"
+},
+{
+"en": "Fast Clube",
+"fn": "Fast"
+},
+[
+"en",
+"fn"
+],
+[
+"en"
+]
+],
+[
+"2019",
+"Manaus FC",
+"Fast-AM",
+"",
+{
+"en": "Manaus",
+"fn": "Manaus"
+},
+{
+"en": "Fast Clube",
+"fn": "Fast"
+},
+[
+"en",
+"fn"
+],
+[
+"en"
+]
+],
+[
+"2020",
+"Penarol-AM",
+"Manaus FC",
+"",
+{
+"en": "Penarol",
+"fn": "Penarol"
+},
+{
+"en": "Manaus",
+"fn": "Manaus"
+},
+[],
+[
+"en",
+"fn"
+]
+],
+[
+"2021",
+"Manaus FC",
+"São Raimundo",
+"",
+{
+"en": "Manaus",
+"fn": "Manaus"
+},
+{
+"en": "São Raimundo",
+"fn": "São Raimundo"
+},
+[
+"en",
+"fn"
+],
+[]
+],
+[
+"2022",
+"Manaus FC",
+"Princesa",
+"",
+{
+"en": "Manaus",
+"fn": "Manaus"
+},
+{
+"en": "Princesa do Solimões",
+"fn": "Princesa do Solimões"
+},
+[
+"en",
+"fn"
+],
+[
+"en",
+"fn"
+]
+],
+[
+"2023",
+"Amazonas",
+"Manauara EC",
+"",
+{
+"fn": "Amazonas"
+},
+{
+"fn": "Manauara"
+},
+[],
+[
+"fn"
+]
+],
+[
+"2024",
+"Manaus FC",
+"Amazonas",
+"",
+{
+"en": "Manaus",
+"fn": "Manaus"
+},
+{
+"en": "Amazonas",
+"fn": "Amazonas"
+},
+[
+"en",
+"fn"
+],
+[]
+]
+]
+}

@@ -1,0 +1,595 @@
+alg-1 {'ed': 80, 'cel': 15235, 'iguais': 14175, 'difs': 511, 'falta_pacote': 549, 'ed_sem_jogos': 0, 'jogos_novos': 0}
+
+1962/63	10 clubes	células 90	iguais 1	diferentes 16	sem jogo no pacote 73	ligação fraca: ['WO Rouiba', 'RS Alger', 'ESM Alger', 'MC Alger', 'JS Bordj Menaïel', 'AS Dellys', 'JS Kabylie', 'USM Maison-Carrée', 'JSI Issers', 'ES Aïn Taya']
+1962/63	10 clubes	células 90	iguais 1	diferentes 24	sem jogo no pacote 65	ligação fraca: ['ASPTT Alger', 'RU Alger', 'NA Hussein Dey', 'JS El Biar', 'WA Rivet', 'US Aumale', 'MC Bouira', 'US Palestro', 'SC Ménerville', 'HC Aïn Bessem']
+1962/63	10 clubes	células 87	iguais 1	diferentes 22	sem jogo no pacote 64	ligação fraca: ['MS Cherchell', 'O. Littoral', 'OM Saint-Eugène', 'GSA Hydra', 'O. Médéa', 'S. Guyotville', 'RAS Alger', 'HR Fouka', 'CR Belcourt', 'OM Ameur El Aïn']
+1962/63	10 clubes	células 86	iguais 0	diferentes 21	sem jogo no pacote 65	ligação fraca: ['RC Kouba', 'CC Alger', 'AST Alger', 'SC Affreville', 'AS Orléansville', 'SC Miliana', 'WA Boufarik', 'JLC Douera', 'OM Ruisseau', 'JS Birtouta']
+1962/63	10 clubes	células 88	iguais 0	diferentes 16	sem jogo no pacote 72	ligação fraca: ['USH Alger', 'USM Marengo', 'ESM Koléa', 'RC Arba', 'USM Blida', "JS Fort-de-l'Eau", 'ES Zéralda', 'JSM Alger', 'USM Alger', 'SO Berrouaghia']
+1962/63	10 clubes	células 2	iguais 0	diferentes 0	sem jogo no pacote 2	ligação fraca: ['AS Khroubs', "AS Aïn M'Lila", 'USEN Constantine', '<small>CC Châtdeaudun de Rhumel</small>', 'US Biskra', 'US Hôpitaux Constantine']
+1962/63	9 clubes	células 2	iguais 0	diferentes 1	sem jogo no pacote 1	ligação fraca: ['CR Mila', 'J Bône AC (Annaba)', 'US Hôpitaux Annaba', 'WJ Phillipeville (Skikda)']
+1962/63	10 clubes	células 0	iguais 0	diferentes 0	sem jogo no pacote 0	ligação fraca: ['ES Souk Ahras', 'EV Kouif', 'FO Guelma', 'RC La Calle', 'OS Ouanza', 'SC Souk Ahras', 'US Tébessa']
+1962/63	9 clubes	células 5	iguais 0	diferentes 1	sem jogo no pacote 4	ligação fraca: ['USM Sétif', 'JS Djijel', 'SA Sétif', 'US Jijel']
+1962/63	9 clubes	células 5	iguais 0	diferentes 2	sem jogo no pacote 3	ligação fraca: ["JS Sid L'Houari", 'SC Lourmel', 'US Arzew']
+1962/63	10 clubes	células 3	iguais 0	diferentes 0	sem jogo no pacote 3	ligação fraca: ['OM Arzew', 'CAL Oran', 'JS Misserghin', 'SO Salado', 'Sidi Chahmi Sportif']
+1962/63	10 clubes	células 4	iguais 0	diferentes 0	sem jogo no pacote 4	ligação fraca: ['EL-Hilal Oran', 'Gdyel', 'Chaabat El Leham']
+1962/63	10 clubes	células 0	iguais 0	diferentes 0	sem jogo no pacote 0	ligação fraca: ['ES La Morciere', 'ES Tlemcen', 'RC Tlemcen', 'Stade Cartésien', 'ZSA Timouchent']
+1962/63	10 clubes	células 4	iguais 0	diferentes 1	sem jogo no pacote 3	ligação fraca: ['FR Mascara', 'MC St-Lucien (Zahana)', 'TR Telagh', 'WAC Mercier-Lacombe']
+1962/63	9 clubes	células 1	iguais 0	diferentes 0	sem jogo no pacote 1	ligação fraca: ['AS Zemmoura', 'FCB Frenda', 'JSM Relizane', 'RC Inkermannais', 'RC Relizane', 'RS Tiaret']
+1962/63	9 clubes	células 5	iguais 1	diferentes 0	sem jogo no pacote 4	ligação fraca: ['ES Mostaganem', 'FS Mostaganem', 'RA Mostaganem', 'WA Mostaganem', 'OC Bosquet', 'US Renault']
+1963/64	16 clubes	células 146	iguais 32	diferentes 17	sem jogo no pacote 97	ligação fraca: ['WA Boufarik', 'USM Blida', 'OM Ruisseau', 'AS Orléansville', 'NA Hussein Dey', 'OM Saint Eugène', 'S. Guyotville', 'ASPTT Alger', 'CR Belcourt']
+1963/64	17 clubes	células 248	iguais 205	diferentes 3	sem jogo no pacote 40	ligação fraca: ['WA Tlemcen']
+1964/65	16 clubes	células 232	iguais 225	diferentes 5	sem jogo no pacote 2
+1965/66	16 clubes	células 239	iguais 236	diferentes 3	sem jogo no pacote 0
+1966/67	12 clubes	células 132	iguais 129	diferentes 1	sem jogo no pacote 2
+1967/68	12 clubes	células 131	iguais 128	diferentes 3	sem jogo no pacote 0
+1968/69	12 clubes	células 130	iguais 129	diferentes 1	sem jogo no pacote 0
+1969/70	12 clubes	células 132	iguais 131	diferentes 1	sem jogo no pacote 0
+1970/71	12 clubes	células 132	iguais 130	diferentes 2	sem jogo no pacote 0
+1971/72	16 clubes	células 240	iguais 237	diferentes 3	sem jogo no pacote 0
+1972/73	16 clubes	células 240	iguais 238	diferentes 2	sem jogo no pacote 0
+1973/74	16 clubes	células 240	iguais 237	diferentes 2	sem jogo no pacote 1
+1974/75	16 clubes	células 240	iguais 225	diferentes 7	sem jogo no pacote 8
+1975/76	16 clubes	células 234	iguais 224	diferentes 2	sem jogo no pacote 8
+1976/77	14 clubes	células 179	iguais 168	diferentes 8	sem jogo no pacote 3
+1977/78	14 clubes	células 182	iguais 180	diferentes 2	sem jogo no pacote 0
+1978/79	14 clubes	células 181	iguais 175	diferentes 6	sem jogo no pacote 0
+1979/80	16 clubes	células 240	iguais 182	diferentes 57	sem jogo no pacote 1
+1980/81	16 clubes	células 210	iguais 201	diferentes 6	sem jogo no pacote 3
+1981/82	16 clubes	células 239	iguais 232	diferentes 6	sem jogo no pacote 1	ligação fraca: ['CM Belcourt']
+1982/83	16 clubes	células 237	iguais 235	diferentes 1	sem jogo no pacote 1
+1983/84	16 clubes	células 240	iguais 172	diferentes 64	sem jogo no pacote 4
+1984/85	20 clubes	células 379	iguais 374	diferentes 4	sem jogo no pacote 1
+1985/86	20 clubes	células 378	iguais 363	diferentes 14	sem jogo no pacote 1
+1986/87	20 clubes	células 379	iguais 361	diferentes 17	sem jogo no pacote 1
+1987/88	18 clubes	células 304	iguais 265	diferentes 39	sem jogo no pacote 0
+1988/89	16 clubes	células 240	iguais 225	diferentes 8	sem jogo no pacote 7
+1989/90	16 clubes	células 239	iguais 233	diferentes 6	sem jogo no pacote 0
+1990/91	16 clubes	células 240	iguais 223	diferentes 16	sem jogo no pacote 1
+1991/92	16 clubes	células 239	iguais 227	diferentes 12	sem jogo no pacote 0
+1992/93	16 clubes	células 240	iguais 235	diferentes 5	sem jogo no pacote 0
+1993/94	16 clubes	células 240	iguais 231	diferentes 9	sem jogo no pacote 0
+1994/95	16 clubes	células 237	iguais 228	diferentes 8	sem jogo no pacote 1
+1995/96	16 clubes	células 240	iguais 234	diferentes 6	sem jogo no pacote 0
+1996/97	16 clubes	células 236	iguais 233	diferentes 2	sem jogo no pacote 1
+1997/98	8 clubes	células 51	iguais 46	diferentes 5	sem jogo no pacote 0
+1997/98	8 clubes	células 55	iguais 53	diferentes 2	sem jogo no pacote 0
+1998/99	14 clubes	células 179	iguais 179	diferentes 0	sem jogo no pacote 0
+1998/99	14 clubes	células 180	iguais 178	diferentes 2	sem jogo no pacote 0
+2000/01	16 clubes	células 235	iguais 232	diferentes 3	sem jogo no pacote 0
+2001/02	16 clubes	células 236	iguais 235	diferentes 0	sem jogo no pacote 1
+2002/03	16 clubes	células 239	iguais 239	diferentes 0	sem jogo no pacote 0
+2003/04	16 clubes	células 239	iguais 235	diferentes 4	sem jogo no pacote 0
+2004/05	16 clubes	células 240	iguais 225	diferentes 15	sem jogo no pacote 0
+2005/06	16 clubes	células 239	iguais 237	diferentes 2	sem jogo no pacote 0
+2006/07	16 clubes	células 240	iguais 240	diferentes 0	sem jogo no pacote 0
+2007/08	16 clubes	células 240	iguais 240	diferentes 0	sem jogo no pacote 0
+2008/09	17 clubes	células 269	iguais 256	diferentes 13	sem jogo no pacote 0
+2009/10	18 clubes	células 306	iguais 305	diferentes 1	sem jogo no pacote 0
+2010/11	16 clubes	células 239	iguais 238	diferentes 1	sem jogo no pacote 0
+2011/12	16 clubes	células 240	iguais 240	diferentes 0	sem jogo no pacote 0
+2012/13	16 clubes	células 240	iguais 240	diferentes 0	sem jogo no pacote 0
+2013/14	16 clubes	células 239	iguais 238	diferentes 1	sem jogo no pacote 0
+2014/15	16 clubes	células 240	iguais 238	diferentes 2	sem jogo no pacote 0
+2015/16	16 clubes	células 240	iguais 240	diferentes 0	sem jogo no pacote 0
+2016/17	16 clubes	células 238	iguais 236	diferentes 2	sem jogo no pacote 0
+2017/18	16 clubes	células 239	iguais 239	diferentes 0	sem jogo no pacote 0
+2018/19	16 clubes	células 239	iguais 238	diferentes 1	sem jogo no pacote 0
+2020/21	20 clubes	células 380	iguais 376	diferentes 4	sem jogo no pacote 0
+2021/22	18 clubes	células 306	iguais 306	diferentes 0	sem jogo no pacote 0
+2022/23	16 clubes	células 240	iguais 240	diferentes 0	sem jogo no pacote 0
+2023/24	16 clubes	células 240	iguais 240	diferentes 0	sem jogo no pacote 0
+2024/25	16 clubes	células 240	iguais 240	diferentes 0	sem jogo no pacote 0
+2025/26	16 clubes	células 240	iguais 239	diferentes 1	sem jogo no pacote 0
+
+PLACARES DIFERENTES (fr x pacote)
+1962/63	RC Cité Petit x MC Saïda	fr 0-1	pacote 2-2 1963-04-21
+1962/63	USM Alger x OM Saint-Eugène	fr 4-1	pacote 4-0 1963-06-02
+1962/63	USM Alger x NA Hussein Dey	fr 1-0	pacote 6-0 1963-05-19
+1962/63	USM Alger x MC Alger	fr 1-2	pacote 2-1 1963-05-26; 3-0
+1962/63	CR Témouchent x RC Cité Petit	fr 5-0	pacote 1-0 1963-05-01
+1962/63	CR Témouchent x MC Oran	fr 1-1	pacote 3-1 1963-05-12
+1962/63	NA Hussein Dey x OM Saint-Eugène	fr 0-3	pacote 6-3 1963-05-26
+1962/63	SCM Oran x RC Cité Petit	fr 0-0	pacote 4-2 1963-05-19
+1962/63	SCM Oran x CR Témouchent	fr 3-1	pacote 2-0 1963-05-05
+1962/63	MC Alger x OM Saint-Eugène	fr 7-0	pacote 4-0 1963-05-26
+1962/63	MC Alger x NA Hussein Dey	fr 7-0	pacote 1-0 1963-05-12
+1962/63	MC Alger x SCM Oran	fr 1-0	pacote 4-0
+1962/63	MC Oran x RC Cité Petit	fr 2-1	pacote 4-0 1963-05-26
+1962/63	MC Saïda x CR Témouchent	fr 1-1	pacote 3-3 1963-04-28
+1962/63	MC Saïda x SCM Oran	fr 1-2	pacote 1-1 1963-05-26
+1962/63	MC Saïda x MC Oran	fr 2-3	pacote 5-1 1963-05-19
+1962/63	MC Saïda x CR Témouchent	fr 0-1	pacote 3-3 1963-04-28
+1962/63	MC Saïda x MC Oran	fr 0-0	pacote 5-1 1963-05-19
+1962/63	MC Saïda x SCM Oran	fr 4-2	pacote 1-1 1963-05-26
+1962/63	SC Perrégaux x MC Saïda	fr 1-1	pacote 2-3 1963-05-01
+1962/63	SC Perrégaux x CR Témouchent	fr 2-4	pacote 0-0 1963-05-26 awd
+1962/63	CR Témouchent x MC Oran	fr 2-0	pacote 3-1 1963-05-12
+1962/63	CR Témouchent x JSM Tiaret	fr 4-0	pacote 1-1 1963-04-21
+1962/63	CR Témouchent x RC Cité Petit	fr 2-0	pacote 1-0 1963-05-01
+1962/63	MC Alger x NA Hussein Dey	fr 2-4	pacote 1-0 1963-05-12
+1962/63	MC Alger x SCM Oran	fr 3-1	pacote 4-0
+1962/63	MC Alger x OM Saint-Eugène	fr 1-4	pacote 4-0 1963-05-26
+1962/63	NA Hussein Dey x OM Saint-Eugène	fr 6-0	pacote 6-3 1963-05-26
+1962/63	MC Oran x SC Perrégaux	fr 3-1	pacote 1-2 1963-04-28
+1962/63	MC Oran x JSM Tiaret	fr 3-1	pacote 2-1 1963-05-05
+1962/63	MC Oran x RC Cité Petit	fr 1-4	pacote 4-0 1963-05-26
+1962/63	JSM Tiaret x MC Saïda	fr 1-6	pacote 2-2 1963-05-12
+1962/63	JSM Tiaret x SC Perrégaux	fr 3-3	pacote 1-0 1963-05-19
+1962/63	JSM Tiaret x SCM Oran	fr 1-1	pacote 0-0 1963-05-01
+1962/63	SCM Oran x CR Témouchent	fr 4-1	pacote 2-0 1963-05-05
+1962/63	SCM Oran x MC Oran	fr 6-0	pacote 2-0 1963-04-21
+1962/63	SCM Oran x RC Cité Petit	fr 1-1	pacote 4-2 1963-05-19
+1962/63	RC Cité Petit x MC Saïda	fr 0-0	pacote 2-2 1963-04-21
+1962/63	RC Cité Petit x SC Perrégaux	fr 4-2	pacote 0-0 1963-05-05
+1962/63	RC Cité Petit x JSM Tiaret	fr 5-0	pacote 0-1 1963-04-28
+1962/63	SC Perrégaux x CR Témouchent	fr 3-1	pacote 0-0 1963-05-26 awd
+1962/63	SC Perrégaux x SCM Oran	fr 2-2	pacote 3-1 1963-05-12
+1962/63	CR Témouchent x MC Oran	fr 1-0	pacote 3-1 1963-05-12
+1962/63	CR Témouchent x RC Cité Petit	fr 1-1	pacote 1-0 1963-05-01
+1962/63	CR Témouchent x JSM Tiaret	fr 7-1	pacote 1-1 1963-04-21
+1962/63	NA Hussein Dey x OM Saint-Eugène	fr 0-0	pacote 6-3 1963-05-26
+1962/63	MC Saïda x CR Témouchent	fr 1-3	pacote 3-3 1963-04-28
+1962/63	MC Saïda x MC Oran	fr 1-1	pacote 5-1 1963-05-19
+1962/63	MC Saïda x SCM Oran	fr 0-0	pacote 1-1 1963-05-26
+1962/63	MC Oran x SC Perrégaux	fr 2-2	pacote 1-2 1963-04-28
+1962/63	MC Oran x RC Cité Petit	fr 1-0	pacote 4-0 1963-05-26
+1962/63	MC Oran x JSM Tiaret	fr 4-1	pacote 2-1 1963-05-05
+1962/63	RC Cité Petit x SC Perrégaux	fr 3-1	pacote 0-0 1963-05-05
+1962/63	RC Cité Petit x MC Saïda	fr 0-1	pacote 2-2 1963-04-21
+1962/63	RC Cité Petit x JSM Tiaret	fr 3-2	pacote 0-1 1963-04-28
+1962/63	JSM Tiaret x SC Perrégaux	fr 1-3	pacote 1-0 1963-05-19
+1962/63	JSM Tiaret x SCM Oran	fr 1-4	pacote 0-0 1963-05-01
+1962/63	USM Alger x NA Hussein Dey	fr 3-3	pacote 6-0 1963-05-19
+1962/63	USM Alger x OM Saint-Eugène	fr 0-2	pacote 4-0 1963-06-02
+1962/63	SCM Oran x CR Témouchent	fr 1-0	pacote 2-0 1963-05-05
+1962/63	SCM Oran x MC Oran	fr 1-0	pacote 2-0 1963-04-21
+1962/63	SCM Oran x RC Cité Petit	fr 0-1	pacote 4-2 1963-05-19
+1962/63	CR Témouchent x MC Oran	fr 3-0	pacote 3-1 1963-05-12
+1962/63	CR Témouchent x JSM Tiaret	fr 5-1	pacote 1-1 1963-04-21
+1962/63	MC Oran x RC Cité Petit	fr 3-0	pacote 4-0 1963-05-26
+1962/63	MC Oran x SC Perrégaux	fr 1-0	pacote 1-2 1963-04-28
+1962/63	MC Oran x JSM Tiaret	fr 1-0	pacote 2-1 1963-05-05
+1962/63	USM Alger x NA Hussein Dey	fr 2-1	pacote 6-0 1963-05-19
+1962/63	USM Alger x OM Saint-Eugène	fr 0-2	pacote 4-0 1963-06-02
+1962/63	NA Hussein Dey x OM Saint-Eugène	fr 0-2	pacote 6-3 1963-05-26
+1962/63	RC Cité Petit x SC Perrégaux	fr 0-18	pacote 0-0 1963-05-05
+1962/63	RC Cité Petit x JSM Tiaret	fr 3-0	pacote 0-1 1963-04-28
+1962/63	SC Perrégaux x CR Témouchent	fr 0-1	pacote 0-0 1963-05-26 awd
+1962/63	SC Perrégaux x MC Saïda	fr 2-0	pacote 2-3 1963-05-01
+1962/63	SC Perrégaux x SCM Oran	fr 2-1	pacote 3-1 1963-05-12
+1962/63	MC Saïda x CR Témouchent	fr 0-3	pacote 3-3 1963-04-28
+1962/63	MC Saïda x SCM Oran	fr 2-3	pacote 1-1 1963-05-26
+1962/63	JSM Tiaret x SC Perrégaux	fr 0-2	pacote 1-0 1963-05-19
+1962/63	JSM Tiaret x MC Saïda	fr 0-2	pacote 2-2 1963-05-12
+1962/63	JSM Tiaret x SCM Oran	fr 1-7	pacote 0-0 1963-05-01
+1962/63	SCM Oran x CR Témouchent	fr 1-1	pacote 2-0 1963-05-05
+1962/63	SCM Oran x MC Oran	fr 1-0	pacote 2-0 1963-04-21
+1962/63	SCM Oran x RC Cité Petit	fr 4-1	pacote 4-2 1963-05-19
+1962/63	MC Oran x RC Cité Petit	fr 2-5	pacote 4-0 1963-05-26
+1962/63	NA Hussein Dey x OM Saint-Eugène	fr 2-1	pacote 6-3 1963-05-26
+1962/63	NA Hussein Dey x ASO Chlef	fr 1-0	pacote 1-2 1963-06-02
+1962/63	CR Témouchent x MC Oran	fr 0-0	pacote 3-1 1963-05-12
+1962/63	CR Témouchent x RC Cité Petit	fr 2-1	pacote 1-0 1963-05-01
+1962/63	RC Cité Petit x MC Saïda	fr 0-0	pacote 2-2 1963-04-21
+1962/63	ASO Chlef x OM Saint-Eugène	fr 2-1	pacote 1-0 1963-05-12
+1962/63	MC Saïda x MC Oran	fr 1-1	pacote 5-1 1963-05-19
+1962/63	MC Saïda x CR Témouchent	fr 0-0	pacote 3-3 1963-04-28
+1962/63	MC Alger x NA Hussein Dey	fr 4-0	pacote 1-0 1963-05-12
+1962/63	MC Alger x OM Saint-Eugène	fr 1-0	pacote 4-0 1963-05-26
+1962/63	MC Alger x ASO Chlef	fr 8-0	pacote 3-0 1963-05-19
+1962/63	USM Alger x NA Hussein Dey	fr 4-0	pacote 6-0 1963-05-19
+1962/63	USM Alger x OM Saint-Eugène	fr 2-1	pacote 4-0 1963-06-02
+1962/63	USM Alger x ASO Chlef	fr 12-0	pacote 3-2 1963-05-26
+1962/63	USM Alger x MC Alger	fr 1-1	pacote 2-1 1963-05-26; 3-0
+1962/63	MSP Batna x MO Constantine	fr 0-1	pacote -  abd; 1-1
+1962/63	USM Sétif x MSP Batna	fr 2-0	pacote 3-2
+1962/63	Hamra Annaba x MSP Batna	fr 7-1	pacote 2-0
+1962/63	MC Alger x SCM Oran	fr 3-1	pacote 4-0
+1962/63	MC Alger x ASO Chlef	fr 2-1	pacote 3-0 1963-05-19
+1963/64	USM Blida x JS Kabylie	fr 1-1	pacote 1-0 1964-04-22
+1963/64	USM Blida x MC Alger	fr 1-0	pacote 0-0 1964-01-26
+1963/64	USM Blida x OM Saint-Eugène	fr 4-0	pacote 3-0 1963-12-08
+1963/64	USM Blida x USM Alger	fr 1-3	pacote 0-4 1963-10-27
+1963/64	JS Kabylie x USM Blida	fr 0-3	pacote 1-1 1963-11-17
+1963/64	JS Kabylie x ASO Chlef	fr 4-0	pacote 3-2 1963-10-20
+1963/64	MC Alger x USM Blida	fr 0-4	pacote 2-2 1964-05-31
+1963/64	MC Alger x ASO Chlef	fr 5-1	pacote 2-1 1964-03-15
+1963/64	OM Saint-Eugène x ASO Chlef	fr 5-1	pacote 4-1 1963-11-31
+1963/64	ASO Chlef x USM Blida	fr 1-6	pacote 0-2 1963-12-29
+1963/64	ASO Chlef x JS Kabylie	fr 0-2	pacote 0-0 1964-04-05
+1963/64	ASO Chlef x MC Alger	fr 0-1	pacote 0-0 1963-10-13
+1963/64	ASO Chlef x NA Hussein Dey	fr 0-9	pacote 0-3 1964-01-26
+1963/64	ASO Chlef x USM Alger	fr 1-5	pacote 0-2 1964-05-03
+1963/64	USM Alger x USM Blida	fr 1-0	pacote 2-0 1964-04-12
+1963/64	USM Alger x ASO Chlef	fr 2-0	pacote 0-0 1963-12-08
+1963/64	USM Marengo x JS Kabylie	fr 1-1	pacote 0-3 1964-03-08 awd
+1963/64	ES Mostaganem x SCM Oran	fr 1-0	pacote 2-1 1964-06-06
+1963/64	MC Oran x OM Arzew	fr 2-1	pacote 1-0 1963-12-01
+1963/64	USM Bel-Abbès x SCM Oran	fr 1-1	pacote 1-0 1964-05-01
+1964/65	MO Constantine x ES Sétif	fr 1-1	pacote 0-0 1964-11-15
+1964/65	MSP Batna x CR Belouizdad	fr 2-0	pacote 2-1 1965-02-28
+1964/65	MSP Batna x MO Constantine	fr 0-0	pacote 3-1 1965-06-27
+1964/65	MSP Batna x USM Alger	fr 3-0	pacote 1-0 1964-11-15
+1964/65	USM Sétif x MC Oran	fr 3-0	pacote 3-1 1965-01-10
+1965/66	ES Guelma x RC Kouba	fr 1-4	pacote 2-1 1966-04-17
+1965/66	MO Constantine x MC Saïda	fr 0-2	pacote 1-0 1966-06-19
+1965/66	USM Sétif x ES Guelma	fr 2-2	pacote 0-2 1966-06-12
+1966/67	ES Sétif x Hamra Annaba	fr 1-1	pacote 3-1 1966-10-23
+1967/68	ES Sétif x JSM Skikda	fr 1-0	pacote 1-1 1967-12-03
+1967/68	JSM Skikda x NA Hussein Dey	fr 1-1	pacote 0-0 1967-11-19
+1967/68	MC Saïda x ES Sétif	fr 2-1	pacote 3-2 1968-03-17
+1968/69	NA Hussein Dey x USM Bel-Abbès	fr 2-2	pacote 2-1 1969-01-05
+1969/70	USM Bel-Abbès x JS Djijel	fr 2-1	pacote 3-1 1970-03-15
+1970/71	RC Kouba x USM Alger	fr 4-2	pacote 2-4 1970-10-18
+1970/71	JS Kabylie x USM Alger	fr 0-0	pacote 2-2 1970-11-08
+1971/72	JS Kabylie x USM Alger	fr 0-0	pacote 1-1 1972-05-01
+1971/72	MC Alger x ES Guelma	fr 1-0	pacote 2-0 1972-06-18
+1971/72	MC Oran x MO Constantine	fr 0-0	pacote 1-1 1972-01-30
+1972/73	ASM Oran x CS Constantine	fr 0-1	pacote 3-2 1973-05-13
+1972/73	USM Blida x CS Constantine	fr 1-0	pacote 3-1 1973-02-11
+1973/74	CR Belouizdad x Hamra Annaba	fr 0-0	pacote 1-2 1974-03-10
+1973/74	MO Constantine x USM Bel-Abbès	fr 1-2	pacote 3-1 1974-01-27
+1974/75	JS Kabylie x USM Blida	fr 2-1	pacote 3-1 1975-04-20
+1974/75	NA Hussein Dey x MO Constantine	fr 2-1	pacote 5-0 1975-01-19
+1974/75	USM Alger x MO Constantine	fr 1-1	pacote 4-1 1975-03-30
+1974/75	USM Bel-Abbès x MC Saïda	fr 2-1	pacote 1-0 1975-04-27
+1974/75	USM Khenchela x USM Bel-Abbès	fr 0-0	pacote 1-0 1975-01-19
+1974/75	USM Sétif x JS Kabylie	fr 1-4	pacote 0-4 1975-04-27
+1974/75	USM Sétif x RC Kouba	fr 1-1	pacote 0-3 1975-03-30
+1975/76	ASM Oran x WA Boufarik	fr 3-1	pacote 2-0 1975-10-26
+1975/76	MO Constantine x CR Belouizdad	fr 2-0	pacote 2-2 1976-03-14
+1976/77	ASO Chlef x RC Kouba	fr 4-0	pacote 0-0 1976-09-24
+1976/77	CR Belouizdad x ES Guelma	fr 3-0	pacote 2-0 1976-11-12
+1976/77	JS Kabylie x ES Guelma	fr 4-1	pacote 5-0 1977-07-01
+1976/77	JS Kabylie x MC Alger	fr 4-1	pacote 3-3 1977-04-22
+1976/77	MC Alger x JS Kabylie	fr 3-3	pacote 1-4 1976-11-05
+1976/77	MO Constantine x RCG Oran	fr 1-4	pacote 3-1 1977-03-04
+1976/77	NA Hussein Dey x MC Alger	fr 6-3	pacote 6-2 1977-05-27
+1976/77	RCG Oran x NA Hussein Dey	fr 1-2	pacote 0-1 1976-09-17
+1977/78	CR Belouizdad x JS Kabylie	fr 2-2	pacote 1-2 1977-10-21
+1977/78	CR Belouizdad x USM El Harrach	fr 1-1	pacote 3-2 1977-10-07
+1978/79	DNC Alger x CA Batna	fr 3-1	pacote 0-0 1979-04-27
+1978/79	ES Sétif x ASM Oran	fr 2-1	pacote 2-0 1979-05-11
+1978/79	ES Sétif x DNC Alger	fr 2-0	pacote 2-2 1978-11-03
+1978/79	JS Kabylie x ASO Chlef	fr 2-0	pacote 2-1 1978-12-15
+1978/79	NA Hussein Dey x CA Batna	fr 3-1	pacote 3-0 1979-01-12
+1978/79	USM El Harrach x ES Sétif	fr 0-2	pacote 2-0 1978-09-08
+1979/80	ASM Oran x RC Kouba	fr 0-0	pacote 1-0 1980-03-28
+1979/80	ASM Oran x GC Mascara	fr 1-0	pacote 0-0 1980-06-06
+1979/80	CR Belouizdad x RC Kouba	fr 4-1	pacote 2-0 1979-12-28
+1979/80	CR Belouizdad x IR Saha	fr 2-1	pacote - 1980-05-30 n/p
+1979/80	CR Belouizdad x GC Mascara	fr 2-0	pacote 4-1 1979-10-05
+1979/80	CA Batna x RC Kouba	fr 0-1	pacote 1-1 1980-01-28
+1979/80	CA Batna x NA Hussein Dey	fr 3-0	pacote - 1980-02-22 n/p
+1979/80	CA Batna x GC Mascara	fr 1-1	pacote 0-1 1979-10-19
+1979/80	DNC Alger x RC Kouba	fr 2-3	pacote 0-1 1979-10-12
+1979/80	DNC Alger x GC Mascara	fr 0-1	pacote 2-3 1980-04-11
+1979/80	ASO Chlef x RC Kouba	fr 1-1	pacote 1-0 1980-05-16
+1979/80	ASO Chlef x GC Mascara	fr 1-0	pacote 1-1 1980-02-22
+1979/80	ES Sétif x RC Kouba	fr 8-0	pacote 1-0 1980-04-25
+1979/80	ES Sétif x GC Mascara	fr 1-0	pacote 8-0 1980-06-20
+1979/80	RC Kouba x ASM Oran	fr 2-1	pacote 2-2 1979-11-30
+1979/80	RC Kouba x CR Belouizdad	fr 1-1	pacote 0-1 1980-05-02
+1979/80	RC Kouba x CA Batna	fr 4-0	pacote - 1980-05-30 n/p
+1979/80	RC Kouba x ASO Chlef	fr 3-1	pacote 0-0 1980-01-11
+1979/80	RC Kouba x ES Sétif	fr 2-1	pacote 1-1 1979-12-21
+1979/80	RC Kouba x IR Saha	fr 0-1	pacote 3-0 1980-02-08
+1979/80	RC Kouba x JS Kabylie	fr 2-2	pacote 1-3 1980-03-21
+1979/80	RC Kouba x NA Hussein Dey	fr 4-1	pacote 3-0 1979-10-19
+1979/80	RC Kouba x MC Oran	fr 1-0	pacote 3-2 1980-02-01
+1979/80	RC Kouba x GC Mascara	fr 0-0	pacote 1-0 1980-03-07
+1979/80	RC Kouba x USM Alger	fr 3-1	pacote 2-1 1979-10-05
+1979/80	RC Kouba x USM El Harrach	fr 2-0	pacote 1-0 1980-01-25
+1979/80	IR Saha x CR Belouizdad	fr 2-1	pacote 1-2 1980-01-28
+1979/80	IR Saha x JS Kabylie	fr 0-1	pacote 1-0 1980-04-11
+1979/80	JS Kabylie x RC Kouba	fr 5-0	pacote 2-1 1979-11-23
+1979/80	JS Kabylie x NA Hussein Dey	fr 2-1	pacote - 1980-05-16 n/p
+1979/80	JS Kabylie x GC Mascara	fr 2-1	pacote 5-0 1980-01-28
+1979/80	JS Kabylie x USM Alger	fr 3-1	pacote 0-0 1980-04-25
+1979/80	NA Hussein Dey x CA Batna	fr 6-0	pacote 1-1 1979-10-12
+1979/80	NA Hussein Dey x RC Kouba	fr 3-0	pacote - 1980-02-28 n/p
+1979/80	NA Hussein Dey x IR Saha	fr 4-0	pacote - 1980-03-14 n/p
+1979/80	NA Hussein Dey x GC Mascara	fr 2-0	pacote 3-0 1979-12-21
+1979/80	MC Alger x RC Kouba	fr 2-0	pacote 1-2 1979-12-08
+1979/80	MC Alger x GC Mascara	fr 1-2	pacote 2-0 1980-02-01
+1979/80	MC Oran x RC Kouba	fr 3-1	pacote 1-0 1980-06-13
+1979/80	MC Oran x GC Mascara	fr 1-0	pacote 3-1 1979-11-09
+1979/80	MC Oran x USM Alger	fr 2-0	pacote 1-0 1980-02-22
+1979/80	GC Mascara x ASM Oran	fr 2-2	pacote 2-1 1980-01-25
+1979/80	GC Mascara x CR Belouizdad	fr 0-1	pacote 1-1 1980-02-15
+1979/80	GC Mascara x CA Batna	fr 4-1	pacote 4-0 1980-02-28
+1979/80	GC Mascara x ASO Chlef	fr 0-0	pacote 3-1 1979-10-12
+1979/80	GC Mascara x ES Sétif	fr 1-1	pacote 2-1 1980-02-08
+1979/80	GC Mascara x RC Kouba	fr 1-0	pacote 0-0 1979-10-26
+1979/80	GC Mascara x IR Saha	fr 1-0	pacote 0-1 1979-11-23
+1979/80	GC Mascara x JS Kabylie	fr 1-3	pacote 2-2 1980-05-30
+1979/80	GC Mascara x NA Hussein Dey	fr 3-0	pacote 4-1 1980-04-25
+1979/80	GC Mascara x MC Oran	fr 3-2	pacote 1-0 1980-03-14
+1979/80	GC Mascara x USM Alger	fr 2-1	pacote 3-1 1980-03-28
+1979/80	GC Mascara x USM El Harrach	fr 1-0	pacote 2-0 1980-05-02
+1979/80	USM Alger x RC Kouba	fr 2-2	pacote 1-3 1980-02-15
+1979/80	USM Alger x GC Mascara	fr 1-3	pacote 2-2 1979-11-30
+1979/80	USM El Harrach x RC Kouba	fr 2-0	pacote 3-0 1980-06-06
+1979/80	USM El Harrach x GC Mascara	fr 3-0	pacote 2-0 1979-12-28
+1980/81	ASM Oran x ES Guelma	fr 2-1	pacote 2-2 1981-02-27
+1980/81	CR Belouizdad x RC Kouba	fr 1-2	pacote 1-1 1981-01-30
+1980/81	USM Bel-Abbès x ASM Oran	fr 1-0	pacote 2-0 1981-05-21
+1980/81	JS Kabylie x USM Bel-Abbès	fr 2-0	pacote 2-1 1981-05-28
+1980/81	RC Kouba x DNC Alger	fr 3-1	pacote 3-0 1980-11-07
+1980/81	USM El Harrach x NA Hussein Dey	fr 2-0	pacote 1-0 1980-11-07
+1981/82	ASM Oran x USM Bel-Abbès	fr 3-1	pacote 1-1 1981-12-25
+1981/82	CR Belouizdad x ASO Chlef	fr 0-0	pacote 3-3 1982-01-22
+1981/82	ES Sétif x WKF Collo	fr 2-0	pacote 1-0 1981-09-11
+1981/82	NA Hussein Dey x CR Belouizdad	fr 0-0	pacote 1-0 1981-09-07
+1981/82	NA Hussein Dey x WKF Collo	fr 0-1	pacote 1-2 1981-10-16
+1981/82	RC Kouba x CR Belouizdad	fr 3-1	pacote 1-3 1982-01-08
+1982/83	GC Mascara x USM El Harrach	fr 0-0	pacote 0-2 1982-11-26
+1983/84	ASM Oran x CR Belouizdad	fr 0-0	pacote 1-0 1983-12-02
+1983/84	ASM Oran x ASO Chlef	fr 0-2	pacote 1-1 1984-03-23
+1983/84	ASM Oran x JS Kabylie	fr 1-3	pacote 2-2 1983-11-18
+1983/84	ASM Oran x JS Bordj Ménaïel	fr 1-1	pacote 1-0 1983-09-09
+1983/84	ASM Oran x NA Hussein Dey	fr 0-0	pacote 3-2 1983-10-07
+1983/84	CR Belouizdad x ASM Oran	fr 0-1	pacote 0-0 1984-06-01
+1983/84	CR Belouizdad x JS Kabylie	fr 1-0	pacote 2-1 1983-11-04
+1983/84	CR Belouizdad x NA Hussein Dey	fr 0-1	pacote 1-3 1983-09-23
+1983/84	CR Belouizdad x USM El Harrach	fr 1-3	pacote 0-2 1984-04-24
+1983/84	CR Belouizdad x WKF Collo	fr 0-0	pacote 1-0 1984-01-13
+1983/84	ASO Chlef x ASM Oran	fr 0-1	pacote 2-0 1983-10-28
+1983/84	ASO Chlef x CR Belouizdad	fr 0-1	pacote 1-0 1983-10-14
+1983/84	ASO Chlef x USM Bel-Abbès	fr 1-1	pacote 0-1 1983-11-25
+1983/84	ASO Chlef x USM El Harrach	fr 1-2	pacote 2-0 1983-09-09
+1983/84	ASO Chlef x WKF Collo	fr 0-1	pacote 3-0 1983-11-11
+1983/84	ES Sétif x ES Guelma	fr 1-0	pacote 0-1 1984-02-10
+1983/84	USM Bel-Abbès x ASM Oran	fr 3-1	pacote 3-0 1983-09-30
+1983/84	USM Bel-Abbès x CR Belouizdad	fr 1-1	pacote 1-0 1983-09-02
+1983/84	USM Bel-Abbès x ASO Chlef	fr 0-1	pacote 1-1 1984-05-18
+1983/84	USM Bel-Abbès x ES Guelma	fr 1-2	pacote 4-1 1984-01-20
+1983/84	USM Bel-Abbès x NA Hussein Dey	fr 0-2	pacote 1-0 1983-11-04
+1983/84	USM Bel-Abbès x RC Kouba	fr 1-0	pacote 0-0 1983-12-02
+1983/84	ES Guelma x USM Bel-Abbès	fr 1-1	pacote 2-1 1983-09-23
+1983/84	ES Guelma x JS Kabylie	fr 0-0	pacote 0-1 1984-04-20
+1983/84	ES Guelma x USM El Harrach	fr 0-1	pacote 1-0 1984-06-01
+1983/84	ES Guelma x WA Boufarik	fr 0-1	pacote 1-1 1983-11-04
+1983/84	GC Mascara x WA Boufarik	fr 3-2	pacote 3-1 1983-12-02
+1983/84	GC Mascara x WKF Collo	fr 3-0	pacote 3-2 1984-02-10
+1983/84	JS Kabylie x ASM Oran	fr 2-2	pacote 3-1 1984-04-24
+1983/84	JS Kabylie x NA Hussein Dey	fr 2-2	pacote 1-0 1983-09-09
+1983/84	JS Bordj Ménaïel x ASM Oran	fr 0-1	pacote 1-1 1984-01-06
+1983/84	JS Bordj Ménaïel x ES Guelma	fr 0-2	pacote 2-2 1983-09-16
+1983/84	JS Bordj Ménaïel x MC Alger	fr 2-5	pacote 1-0 1983-12-02
+1983/84	JS Bordj Ménaïel x WA Boufarik	fr 1-1	pacote 0-0 1983-11-18
+1983/84	NA Hussein Dey x ASM Oran	fr 2-3	pacote 0-0 1984-02-10
+1983/84	NA Hussein Dey x CR Belouizdad	fr 1-3	pacote 1-0 1984-01-20
+1983/84	NA Hussein Dey x USM Bel-Abbès	fr 1-1	pacote 2-0 1984-04-13
+1983/84	NA Hussein Dey x JS Kabylie	fr 0-1	pacote 2-2 1984-01-06
+1983/84	NA Hussein Dey x WA Boufarik	fr 0-1	pacote 1-0 1983-09-16
+1983/84	NA Hussein Dey x WKF Collo	fr 0-2	pacote 1-1 1984-03-09
+1983/84	MC Alger x ES Guelma	fr 1-1	pacote 4-0 1984-04-24
+1983/84	MC Alger x JS Bordj Ménaïel	fr 0-1	pacote 5-2 1984-06-01
+1983/84	MC Alger x NA Hussein Dey	fr 1-1	pacote 0-0 1983-12-16
+1983/84	MC Alger x USM El Harrach	fr 1-2	pacote 1-1 1984-04-13
+1983/84	MC Alger x WA Boufarik	fr 0-0	pacote 1-0 1983-10-21
+1983/84	RC Kouba x ASM Oran	fr 0-4	pacote 1-0 1984-04-13
+1983/84	RC Kouba x USM Bel-Abbès	fr 0-0	pacote 0-1 1984-06-01
+1983/84	RC Kouba x WKF Collo	fr 1-1	pacote 0-0 1984-04-24
+1983/84	USM El Harrach x CR Belouizdad	fr 2-0	pacote 3-1 1983-11-18
+1983/84	USM El Harrach x ASO Chlef	fr 0-2	pacote 2-1 1984-01-06
+1983/84	USM El Harrach x ES Guelma	fr 0-1	pacote 1-0 1983-12-02
+1983/84	USM El Harrach x MC Alger	fr 1-1	pacote 2-1 1983-11-04
+1983/84	USM El Harrach x WA Boufarik	fr 0-2	pacote 2-1 1983-10-07
+1983/84	USM El Harrach x WKF Collo	fr 0-0	pacote 1-0 1984-01-27
+1983/84	WA Boufarik x ES Guelma	fr 1-1	pacote 1-0 1984-04-13
+1983/84	WA Boufarik x JS Bordj Ménaïel	fr 0-0	pacote 1-1 1984-04-24
+1983/84	WA Boufarik x MC Alger	fr 0-1	pacote 0-0 1984-03-09
+1983/84	WA Boufarik x USM El Harrach	fr 1-2	pacote 2-0 1984-02-10
+1983/84	WKF Collo x CR Belouizdad	fr 0-1	pacote 0-0 1983-09-16
+1983/84	WKF Collo x ASO Chlef	fr 0-3	pacote 1-0 1984-04-20
+1983/84	WKF Collo x ES Guelma	fr 1-0	pacote 1-1 1984-01-06
+1983/84	WKF Collo x NA Hussein Dey	fr 0-0	pacote 2-0 1983-10-21
+1983/84	WKF Collo x RC Kouba	fr 0-0	pacote 1-1 1983-11-18
+1983/84	WKF Collo x USM El Harrach	fr 0-1	pacote 0-0 1983-09-30
+1984/85	ES Sétif x WA Tlemcen	fr 1-0	pacote 1-1 1985-01-04
+1984/85	USM Bel-Abbès x JSM Tiaret	fr 1-0	pacote 2-1 1984-12-21
+1984/85	RC Kouba x GC Mascara	fr 1-0	pacote 1-1 1985-02-21
+1984/85	USM Annaba x GC Mascara	fr 0-0	pacote 1-1 1985-04-05
+1985/86	AS Aïn M'lila x ES Guelma	fr 1-0	pacote 0-0 1986-03-14
+1985/86	CR Belouizdad x GC Mascara	fr 4-1	pacote 4-2 1986-02-17
+1985/86	ES Sétif x WA Boufarik	fr 3-2	pacote 2-1 1986-04-04
+1985/86	USM Bel-Abbès x RC Relizane	fr 3-0	pacote 3-1 1986-03-14
+1985/86	USM Bel-Abbès x DNC Alger	fr 1-1	pacote 1-0 1985-12-23
+1985/86	ES Guelma x JS Kabylie	fr 0-1	pacote 0-0 1985-12-06
+1985/86	GC Mascara x ES Guelma	fr 1-1	pacote 0-0 1986-03-03
+1985/86	GC Mascara x WKF Collo	fr 2-0	pacote 2-1 1986-03-21
+1985/86	USM Aïn Beïda x JS Bordj Ménaïel	fr 1-0	pacote 0-0 1985-11-22
+1985/86	JS Kabylie x USM Aïn Beïda	fr 3-0	pacote 3-1 1985-10-04
+1985/86	JS Kabylie x JS Bordj Ménaïel	fr 1-1	pacote 1-0 1985-12-13
+1985/86	DNC Alger x AS Aïn M'lila	fr 0-0	pacote 5-0 1985-11-22
+1985/86	NA Hussein Dey x CR Belouizdad	fr 1-1	pacote 3-1 1986-03-14
+1985/86	MC Oran x ES Guelma	fr 3-0	pacote 2-0 1986-04-04
+1986/87	AS Aïn M'lila x ASO Chlef	fr 2-0	pacote 2-1 1986-10-10
+1986/87	AS Aïn M'lila x RC Relizane	fr 2-0	pacote 3-1 1987-05-08
+1986/87	CS Constantine x MC Saïda	fr 0-0	pacote 2-1 1987-03-06
+1986/87	ASO Chlef x JS Kabylie	fr 2-2	pacote 2-0 1987-02-13
+1986/87	ASO Chlef x MC Saïda	fr 2-1	pacote 1-0 1986-11-07
+1986/87	ES Sétif x ASM Oran	fr 1-1	pacote 2-1 1986-12-04
+1986/87	ES Sétif x CR Belouizdad	fr 2-0	pacote 2-1 1987-03-26
+1986/87	ES Guelma x USM El Harrach	fr 3-0	pacote 2-1 1987-04-10
+1986/87	GC Mascara x CS Constantine	fr 5-0	pacote 3-1 1987-04-17
+1986/87	USM Aïn Beïda x ASO Chlef	fr 1-0	pacote 1-1 1986-11-10
+1986/87	USM Aïn Beïda x WA Tlemcen	fr 2-0	pacote 3-0 1987-06-01
+1986/87	JS Bordj Ménaïel x JS Kabylie	fr 3-0	pacote 2-1 1987-04-17
+1986/87	MC Saïda x USM Annaba	fr 1-1	pacote 0-1 1986-11-28
+1986/87	MC Alger x USM Aïn Beïda	fr 1-0	pacote 2-1 1986-11-21
+1986/87	RC Relizane x ASM Oran	fr 2-1	pacote 2-0 1987-04-24
+1986/87	WA Tlemcen x USM Aïn Beïda	fr 3-0	pacote 2-0 1986-12-30
+1986/87	WA Boufarik x AS Aïn M'lila	fr 2-0	pacote 2-1 1987-02-13
+1987/88	AS Aïn M'lila x JS Kabylie	fr 0-0	pacote 2-1 1988-02-12
+1987/88	AS Aïn M'lila x USM Aïn Beïda	fr 1-0	pacote 2-1 1988-04-15
+1987/88	ASM Oran x ASO Chlef	fr 2-0	pacote 2-1 1988-06-03
+1987/88	ASM Oran x ES Sétif	fr 0-0	pacote 1-0 1988-05-20
+1987/88	ASM Oran x JSM Skikda	fr 0-0	pacote 2-0 1988-07-01
+1987/88	ASM Oran x JS Kabylie	fr 1-0	pacote 0-0 1987-12-25
+1987/88	ASO Chlef x WKF Collo	fr 3-0	pacote 1-1 1988-03-18
+1987/88	ASO Chlef x ES Sétif	fr 1-0	pacote 0-0 1988-02-19
+1987/88	CR Belouizdad x ASO Chlef	fr 0-0	pacote 1-1 1988-02-12
+1987/88	CR Belouizdad x WKF Collo	fr 5-0	pacote 1-0 1988-03-04
+1987/88	WKF Collo x AS Aïn M'lila	fr 3-0	pacote 2-1 1988-07-05
+1987/88	WKF Collo x ES Sétif	fr 2-0	pacote 0-0 1988-02-05
+1987/88	ES Sétif x JS Kabylie	fr 0-1	pacote 0-0 1988-01-22
+1987/88	JS Bordj Ménaïel x CR Belouizdad	fr 1-2	pacote 2-1 1987-09-18
+1987/88	JS Bordj Ménaïel x WKF Collo	fr 1-0	pacote 2-1 1988-07-01
+1987/88	JS Bordj Ménaïel x JS Kabylie	fr 3-1	pacote 0-0 1988-03-18
+1987/88	JS Bordj Ménaïel x USM Aïn Beïda	fr 0-0	pacote 1-0 1987-11-19
+1987/88	JSM Tiaret x JSM Skikda	fr 0-0	pacote 3-1 1987-11-27
+1987/88	JSM Tiaret x JS Kabylie	fr 1-1	pacote 1-0 1988-06-03
+1987/88	JS Kabylie x WKF Collo	fr 2-0	pacote 1-0 1988-04-29
+1987/88	JS Kabylie x JSM Tiaret	fr 3-1	pacote 0-0 1987-12-04
+1987/88	JS Kabylie x MC Alger	fr 3-1	pacote 2-1 1987-10-09
+1987/88	JS Kabylie x USM Aïn Beïda	fr 2-1	pacote 4-0 1988-03-11
+1987/88	JS Kabylie x USM El Harrach	fr 1-1	pacote 2-1 1987-12-21
+1987/88	MC Oran x JS Bordj Ménaïel	fr 3-1	pacote 3-2 1988-07-05
+1987/88	RC Relizane x CR Belouizdad	fr 4-1	pacote 3-2 1988-04-15
+1987/88	RC Relizane x ES Sétif	fr 4-1	pacote 3-0 1987-10-09
+1987/88	RC Relizane x USM Alger	fr 1-0	pacote 0-0 1987-12-21
+1987/88	USM Aïn Beïda x ASM Oran	fr 1-1	pacote 1-0 1988-03-18
+1987/88	USM Aïn Beïda x WKF Collo	fr 1-1	pacote 0-1 1988-01-22
+1987/88	USM Alger x ASM Oran	fr 2-0	pacote 0-0 1987-09-25
+1987/88	USM Alger x MC Alger	fr 1-0	pacote 1-1 1987-10-23
+1987/88	USM Annaba x ASO Chlef	fr 2-1	pacote 5-1 1988-07-01
+1987/88	USM Annaba x USM Aïn Beïda	fr 1-0	pacote 2-1 1988-04-29
+1987/88	USM El Harrach x JSM Tiaret	fr 0-1	pacote 3-1 1988-01-22
+1987/88	USM El Harrach x JS Kabylie	fr 0-0	pacote 2-1 1988-07-01
+1987/88	USM El Harrach x USM Alger	fr 0-1	pacote 0-0 1987-09-18
+1987/88	USM El Harrach x USM Annaba	fr 0-1	pacote 0-0 1988-03-11
+1987/88	WA Tlemcen x JSM Skikda	fr 1-1	pacote 0-0 1988-03-04
+1988/89	ASM Oran x JS Kabylie	fr 0-1	pacote 1-0 1989-03-09
+1988/89	ASM Oran x JSM Tiaret	fr 1-0	pacote 1-1 1988-09-22
+1988/89	ASM Oran x RC Relizane	fr 1-1	pacote 0-1 1988-10-20
+1988/89	ASM Oran x USM Bel-Abbès	fr 2-1	pacote 1-0 1989-05-11
+1988/89	JS Kabylie x JS Bordj Ménaïel	fr 0-1	pacote 1-0 1989-02-20
+1988/89	JS Kabylie x MO Constantine	fr 0-1	pacote 1-0 1989-03-02
+1988/89	USM Alger x WKF Collo	fr 0-2	pacote 2-0 1989-05-05
+1988/89	USM Bel-Abbès x JSM Tiaret	fr 1-0	pacote 1-1 1988-12-23
+1989/90	CR Belouizdad x USM Alger	fr 2-0	pacote 3-0 1989-12-22
+1989/90	ES Sétif x JSM Tiaret	fr 2-1	pacote 1-1 1990-01-22
+1989/90	JS Kabylie x USM El Harrach	fr 2-0	pacote 3-0 1990-06-14
+1989/90	JSM Tiaret x ES Sétif	fr 4-2	pacote 4-1 1990-06-14
+1989/90	RC Kouba x RC Relizane	fr 1-1	pacote 1-0 1990-04-26
+1989/90	USM Annaba x MC Oran	fr 1-0	pacote 1-1 1989-11-24
+1990/91	ASM Oran x CS Constantine	fr 1-0	pacote 2-1 1991-03-15
+1990/91	CS Constantine x JS Kabylie	fr 1-0	pacote 4-1 1991-05-23
+1990/91	ES Sétif x JS Kabylie	fr 2-1	pacote 2-0 1991-05-10
+1990/91	JS Kabylie x MC Oran	fr 2-0	pacote 1-0 1990-10-01
+1990/91	JSM Tiaret x JS Kabylie	fr 2-1	pacote 1-0 1990-09-21
+1990/91	JSM Tiaret x MC Oran	fr 1-1	pacote 0-0 1991-02-04
+1990/91	MC Alger x USM Bel-Abbès	fr 1-1	pacote 1-0 1990-12-06
+1990/91	MC Oran x ASM Oran	fr 2-0	pacote 2-2 1990-09-18
+1990/91	MO Constantine x CS Constantine	fr 1-0	pacote 1-1 1990-08-30
+1990/91	USM Annaba x JS Kabylie	fr 2-0	pacote 1-0 1991-03-15
+1990/91	USM Annaba x MO Constantine	fr 0-1	pacote 0-0 1990-11-15
+1990/91	USM Bel-Abbès x AS Aïn M'lila	fr 1-0	pacote 1-1 1990-09-20
+1990/91	USM El Harrach x MC Alger	fr 1-2	pacote 2-1 1991-02-04
+1990/91	USM El Harrach x WA Tlemcen	fr 0-1	pacote 1-0 1990-09-21
+1990/91	WA Tlemcen x AS Aïn M'lila	fr 2-1	pacote 3-0 1990-11-15
+1990/91	WA Tlemcen x JSM Tiaret	fr 1-0	pacote 2-0 1990-09-18
+1991/92	AS Aïn M'lila x ES Sétif	fr 1-0	pacote 2-1 1992-03-18
+1991/92	ASM Oran x MO Constantine	fr 3-1	pacote 0-0 1992-02-06
+1991/92	ES Sétif x JSM Tiaret	fr 1-0	pacote 3-0 1992-06-18 awd
+1991/92	ES Sétif x MC Oran	fr 2-0	pacote 2-1 1991-10-12
+1991/92	MC Oran x USM Bel-Abbès	fr 3-0	pacote 4-3 1991-09-14
+1991/92	MO Constantine x ASM Oran	fr 0-0	pacote 1-3 1991-09-14
+1991/92	MO Constantine x ES Sétif	fr 1-1	pacote 2-0 1992-03-12
+1991/92	MO Constantine x JS Kabylie	fr 2-0	pacote 3-0 1992-06-18
+1991/92	USM Annaba x AS Aïn M'lila	fr 0-1	pacote 1-2 1992-06-18
+1991/92	USM Annaba x JS Kabylie	fr 2-0	pacote 1-0 1991-09-14
+1991/92	USM Bel-Abbès x ES Sétif	fr 1-1	pacote 1-0 1992-05-28
+1991/92	WA Tlemcen x NA Hussein Dey	fr 1-0	pacote 3-0 1991-11-11 awd
+1992/93	ES Sétif x MC Alger	fr 1-1	pacote 0-0 1992-10-14
+1992/93	MC Alger x CR Belouizdad	fr 0-1	pacote 0-0 1992-11-30
+1992/93	MC Oran x MO Constantine	fr 1-0	pacote 1-1 1992-11-30
+1992/93	NA Hussein Dey x MC Alger	fr 1-0	pacote 1-1 1993-02-04
+1992/93	USM El Harrach x ES Sétif	fr 2-0	pacote 2-2 1993-03-11
+1993/94	ES Sétif x MC Alger	fr 1-1	pacote 0-0 1994-04-14
+1993/94	ES Sétif x USM Blida	fr 3-0	pacote 0-1 1993-12-13
+1993/94	WA Boufarik x CA Batna	fr 1-0	pacote 4-3 1994-03-31
+1993/94	WA Boufarik x CR Belouizdad	fr 4-3	pacote 2-0 1994-05-30
+1993/94	WA Boufarik x JS Bordj Ménaïel	fr 3-1	pacote 0-0 1993-12-23
+1993/94	WA Boufarik x JS Kabylie	fr 0-0	pacote 2-0 1994-02-03
+1993/94	WA Boufarik x MC Oran	fr 2-0	pacote 1-0 1993-11-25
+1993/94	WA Boufarik x NA Hussein Dey	fr 1-0	pacote 2-1 1994-03-24
+1993/94	WA Boufarik x US Chaouia	fr 2-1	pacote 1-0 1994-02-07
+1994/95	AS Aïn M'lila x CA Batna	fr 0-0	pacote 2-0 1994-12-29
+1994/95	AS Aïn M'lila x MC Oran	fr 2-1	pacote 0-1 1995-05-01
+1994/95	AS Aïn M'lila x WA Boufarik	fr 2-2	pacote 0-0 1995-06-15
+1994/95	JS Bordj Ménaïel x US Chaouia	fr 2-0	pacote 0-0 1994-09-12
+1994/95	MC Oran x ASO Chlef	fr 1-0	pacote 0-0 1994-09-22
+1994/95	MC Oran x GC Mascara	fr 4-0	pacote 1-0 1995-03-16
+1994/95	MC Oran x NA Hussein Dey	fr 4-2	pacote 4-1 1995-06-15
+1994/95	USM Blida x MC Oran	fr 1-0	pacote 3-1 1995-05-25
+1995/96	AS Aïn M'lila x USM El Harrach	fr 2-0	pacote 3-0 1996-02-22
+1995/96	ASM Oran x CS Constantine	fr 0-0	pacote 4-0 1996-03-21
+1995/96	CA Batna x WA Boufarik	fr 2-1	pacote 4-1 1996-03-21
+1995/96	JS Bordj Ménaïel x WA Tlemcen	fr 4-1	pacote 1-1 1996-03-21
+1995/96	MC Alger x AS Aïn M'lila	fr 2-0	pacote 1-0 1996-07-29
+1995/96	US Chaouia x USM Blida	fr 1-1	pacote 1-0 1996-04-04
+1996/97	MO Constantine x USM Aïn Beïda	fr 3-0	pacote 1-0 1997-04-03
+1996/97	NA Hussein Dey x MC Alger	fr 1-0	pacote 1-1 1996-12-12
+1997/98	CA Batna x WA Tlemcen	fr 1-1	pacote 0-0 1998-04-23
+1997/98	CR Belouizdad x WA Tlemcen	fr 2-1	pacote 2-0 1998-03-30
+1997/98	CS Constantine x USM El Harrach	fr 1-1	pacote 0-0 1998-03-30
+1997/98	MC Oran x CA Batna	fr 5-2	pacote 2-1 1998-03-30
+1997/98	MC Oran x US Chaouia	fr 2-1	pacote 5-2 1998-04-16
+1997/98	MC Alger x USM Alger	fr 0-0	pacote 0-1 1998-04-16
+1997/98	USM Alger x MC Alger	fr 1-0	pacote 0-0 1998-01-01
+1998/99	MC Alger x IRB Hadjout	fr 2-1	pacote 3-1 1998-09-10
+1998/99	WA Tlemcen x RC Kouba	fr 3-0	pacote 3-1 1999-04-22
+2000/01	MC Alger x AS Aïn M'lila	fr 4-1	pacote 3-1 2001-06-25
+2000/01	MC Alger x ASM Oran	fr 3-1	pacote 4-1 2001-02-15
+2000/01	USM Blida x CS Constantine	fr 2-0	pacote 1-0 2000-10-16
+2003/04	JSM Béjaïa x USM Alger	fr 1-6	pacote 0-6 2003-12-29
+2003/04	JSM Béjaïa x WA Tlemcen	fr 1-2	pacote 0-2 2004-03-12
+2003/04	US Chaouia x USM Annaba	fr 0-0	pacote 1-0 2004-05-24
+2003/04	US Chaouia x USM Blida	fr 1-0	pacote 0-0 2004-02-23
+2004/05	MC Alger x CR Belouizdad	fr 1-4	pacote 1-0 2005-06-09
+2004/05	MC Alger x CS Constantine	fr 1-0	pacote 1-4 2005-04-14
+2004/05	MC Oran x CR Belouizdad	fr 3-0	pacote 1-1 2004-12-16
+2004/05	MC Oran x CS Constantine	fr 1-1	pacote 3-0 2004-09-20
+2004/05	NA Hussein Dey x CR Belouizdad	fr 0-1	pacote 2-1 2005-03-31
+2004/05	NA Hussein Dey x CS Constantine	fr 2-1	pacote 0-1 2004-08-20
+2004/05	OMR El Annasser x CR Belouizdad	fr 3-0	pacote 0-0 2005-02-24
+2004/05	OMR El Annasser x CS Constantine	fr 0-0	pacote 3-0 2004-09-09
+2004/05	US Chaouia x CR Belouizdad	fr 1-1	pacote 1-0 2004-10-28
+2004/05	US Chaouia x CS Constantine	fr 1-0	pacote 1-1 2005-02-10
+2004/05	USM Annaba x CR Belouizdad	fr 2-1	pacote 1-0 2004-12-02
+2004/05	USM Annaba x CS Constantine	fr 1-0	pacote 2-1 2004-09-30
+2004/05	USM Blida x CS Constantine	fr 1-0	pacote 4-1 2005-06-13
+2004/05	WA Tlemcen x CR Belouizdad	fr 0-1	pacote 1-0 2004-08-20
+2004/05	WA Tlemcen x CS Constantine	fr 1-0	pacote 0-1 2005-05-16
+2005/06	CR Belouizdad x WA Tlemcen	fr 1-0	pacote 2-1 2005-12-01
+2005/06	Paradou AC x WA Tlemcen	fr 2-1	pacote 1-0 2005-10-28
+2008/09	MC El Eulma x MSP Batna	fr 3-1	pacote 1-0 2008-11-27
+2008/09	MC El Eulma x NA Hussein Dey	fr 1-0	pacote 2-1 2009-03-12
+2008/09	MC El Eulma x RC Kouba	fr 2-1	pacote 1-0 2008-12-26
+2008/09	MC El Eulma x USM Alger	fr 1-0	pacote 0-0 2008-10-23
+2008/09	USM Alger x ES Sétif	fr 1-1	pacote 1-0 2009-03-06
+2008/09	USM Alger x USM Blida	fr 1-1	pacote 1-0 2008-09-18
+2008/09	USM Alger x USM El Harrach	fr 0-2	pacote 1-1 2008-10-17
+2008/09	USM Annaba x AS Khroub	fr 1-0	pacote 0-2 2009-05-07
+2008/09	USM Annaba x RC Kouba	fr 1-0	pacote 2-1 2008-12-18
+2008/09	USM Annaba x USM Alger	fr 0-1	pacote 1-0 2009-01-30
+2008/09	USM Annaba x USM Blida	fr 3-2	pacote 0-1 2008-08-29
+2008/09	USM Annaba x USM El Harrach	fr 2-1	pacote 3-2 2008-09-18
+2008/09	USM El Harrach x USM Alger	fr 1-0	pacote 3-1 2009-03-30
+2009/10	CA Bordj Bou Arréridj x MC Alger	fr 1-0	pacote - 2009-08-14 awd
+2010/11	WA Tlemcen x USM Alger	fr 0-2	pacote 1-2 2010-10-16
+2013/14	ASO Chlef x JS Saoura	fr 1-0	pacote 1-1 2014-05-10
+2014/15	JS Saoura x ES Sétif	fr 0-1	pacote 1-2 2014-11-14
+2014/15	USM Alger x CR Belouizdad	fr 2-1	pacote 2-0 2014-09-13
+2016/17	CS Constantine x MC Alger	fr 2-1	pacote 2-0 2017-05-20
+2016/17	MC Alger x USM Bel-Abbès	fr 3-2	pacote 3-1 2016-12-22
+2018/19	MO Béjaïa x DRB Tadjenant	fr 0-0	pacote 2-2 2019-03-14
+2020/21	AS Aïn M'lila x JS Kabylie	fr 1-1	pacote 0-3 2021-05-30 awd
+2020/21	JS Kabylie x WA Tlemcen	fr 1-0	pacote 3-2 2021-08-06
+2020/21	Olympique Médéa x ES Sétif	fr 3-1	pacote 3-0 2021-07-04
+2020/21	RC Relizane x ES Sétif	fr 2-2	pacote 0-2 2021-05-16 awd
+2025/26	JS Kabylie x Paradou AC	fr 0-1	pacote 3-2 2026-03-06

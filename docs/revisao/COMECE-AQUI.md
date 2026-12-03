@@ -1,6 +1,6 @@
 # Revisão: comece aqui
 
-Estado da revisão do Clube Analítico para a próxima sessão. Atualizado em 22/11/2026.
+Estado da revisão do Clube Analítico para a próxima sessão. Atualizado em 03/12/2026 (4ª rodada).
 Leia antes: `docs/COMECE-AQUI.md` (projeto) e `docs/agente-revisao-COMECE-AQUI.md` (o que conferir e como registrar).
 
 ## 1. O que já foi revisado
@@ -12,6 +12,13 @@ Leia antes: `docs/COMECE-AQUI.md` (projeto) e `docs/agente-revisao-COMECE-AQUI.m
 | 3ª | 22/11 | Reconferência dos corrigidos | RC |
 | 3ª | 22/11 | Revisão profunda das novas: Italiano, Alemão, Francês, Português, Paulista A2, Chileno, Colombiano, Paraguaio, Peruano, Equatoriano | IT, DE, FR, PT, A2, CH, CO, PY, PE, EC |
 | 3ª | 22/11 | Aprofundamento das já revisadas: Séries A e B; C, D e Copa; Paulista; Argentino e Uruguaio; Inglês e Espanhol | QA, QC, QS, QU, QE |
+| 4ª | 03/12 | Reconferência dos 406 abertos e das decisões D-01 a D-25 | RC4 |
+| 4ª | 03/12 | Transversais: clubes e países; site e painel nas 100 competições | CL4, PN4 |
+| 4ª | 03/12 | As 80 competições novas: 13 estaduais, 14 da Europa, 13 da América do Sul (inclui 2ªs divisões e copas), 13 da CONCACAF, 5 da Ásia, 9 da Oceania, 13 da África | slug em maiúsculas sem hífen (BRARJ1, NED1, ARGCOPA, USA1...; no Pará e no MT: BRPA1, BRMT1, BRAM1, BRAL1) |
+
+A 4ª rodada (03/12) revisou as 100 competições do painel. Os planos agora são 8, um por agente dono, cada um com o
+bloco "Antes da próxima coleta" (consertos de código comum que se repetiriam). Ficaram de fora `qat-1` e `civ-1`, que
+estavam em coleta.
 
 A 3ª rodada deixou a correção pronta: sugestão em cada achado, um plano por agente, as decisões num arquivo só e um
 catálogo de fontes. Decisão do Guilherme (22/11): as coletas só coletam campeonatos novos; as correções começam quando
@@ -22,25 +29,30 @@ ele mandar.
 | Arquivo | Para que serve |
 |---|---|
 | `achados.csv` | Todos os achados (formato no guia da revisão). Os abertos têm "SUGESTÃO:" em `o_que_a_fonte_diz`. |
-| `decisoes-guilherme.md` | "ERRADO NO AR" (altos visíveis no site) e as 25 decisões pendentes (D-01 a D-25). |
+| `decisoes-guilherme.md` | "ERRADO NO AR" (altos visíveis no site, 03/12), D-01 a D-25 (respondidas em 22/11) e D-26 a D-66 (novas, 03/12). |
 | `plano-coleta-brasil.md` | Ids da coleta Brasil, em ordem, por arquivo do código. |
 | `plano-coleta-europa.md` | Ids da coleta Europa. |
 | `plano-coleta-sulamerica.md` | Ids da coleta América do Sul. |
 | `plano-banco-painel.md` | Ids do agente 1 (banco, painel, escudos, Séries A e B). |
-| `fontes.md` | Catálogo das fontes testadas (25), descartadas e bloqueadas. |
+| `plano-coleta-concacaf.md`, `-asia.md`, `-oceania.md`, `-africa.md` | Ids das coletas novas (4ª rodada). |
+| `recado-final-2026-12-03.md` | Recado da 4ª rodada ao Guilherme, uma seção por agente, para colar na conversa de cada um. |
+| `clubes-e-paises.md`, `painel-100-competicoes.md` | Revisões transversais da 4ª rodada (homônimos, cadastros, países, escudos; telas do site). |
+| `avisos-do-painel.md` | Escrito pelo agente 1: clubes fora da tabela e pendências do painel (ponto de partida da 4ª rodada). |
+| `fontes.md` | Catálogo das fontes testadas (44 + "a testar"), descartadas e bloqueadas. |
 | `<slug>.md` | Relatório de cada competição (blocos A a F, amostras, provas). |
 | `clubes-e-escudos.md` | Clubes e escudos das Séries A a D e Copa (1ª rodada). |
-| `reconferencia-2026-11-21.md`, `-22.md` | Reconferências dos achados dados como corrigidos. |
+| `reconferencia-2026-11-21.md`, `-22.md`, `-2026-12-03.md` | Reconferências dos achados dados como corrigidos. |
 | `pedidos-painel.md` | Recados da revisão ao agente 1 (e as decisões de 20/11). |
 
-Fora daqui: `revisao/rodada3/` guarda as entregas brutas da 3ª rodada (achados_, sugestoes_, plano_, fontes_ e
+Fora daqui: `revisao/rodada3/` e `revisao/rodada4/` guardam as entregas brutas das rodadas (achados_, sugestoes_, plano_, fontes_ e
 decisoes_ de cada revisor). Os recados às coletas ficam em `docs/coleta/pedidos.md`, `pedidos-europa.md` e
 `pedidos-sulamerica.md`.
 
 ## 3. Ferramentas
 
-- `revisao/ferramentas/briefing-subagentes.md`: briefing comum dos subagentes. Leia a seção "3ª rodada" (vale por cima
-  do resto).
+- `revisao/ferramentas/briefing-subagentes.md`: briefing comum dos subagentes. Valem as seções "3ª rodada" e "4ª rodada"
+  (por cima do resto). Troque `<scratchpad da sessão>` pelo scratchpad da sua sessão.
+- `revisao/RC4/brief-reconf.md`: roteiro de reconferência por grupo (G1 a G5), bom para reconferir depois das correções.
 - `revisao/ferramentas/tarefa-aprofundar.md`: tarefa para aprofundar uma competição já revisada.
 - `revisao/ferramentas/atualizar_achados.py`: junta as entregas no `achados.csv`. Uso, na raiz do projeto:
   `python revisao/ferramentas/atualizar_achados.py <pasta> achados_XX.csv sugestoes_XX.csv reconferencia_XX.csv`.
@@ -52,15 +64,17 @@ decisoes_ de cada revisor). Os recados às coletas ficam em `docs/coleta/pedidos
   `revisao/<prefixo>/`, troque a lista de competições e rode com `python -I` na raiz.
 
 - Decisões D-01 a D-25 respondidas pelo Guilherme em 22/11 (ver `decisoes-guilherme.md`, "Respostas do Guilherme").
+  D-26 a D-66 esperam resposta (03/12).
+- Na 4ª rodada, subagentes que abrem sub-revisores próprios podem entregar antes de os filhos terminarem: confira com
+  `ListAgents` antes de disparar outra cópia (aconteceu com o RC4).
 
-## 4. Números do `achados.csv` (22/11/2026)
+## 4. Números do `achados.csv` (03/12/2026)
 
-- 630 achados: 406 abertos, 155 corrigidos, 69 `nao-e-erro` (22/11, depois das respostas às decisões). Os planos cobrem os 406.
-- Abertos por gravidade: 87 altos, 171 médios, 148 baixos.
-- Abertos por quem corrige: coleta América do Sul 174, coleta Brasil 87, coleta Europa 79, banco e painel 66.
-- Altos abertos já visíveis no site: 52 + 23 das competições publicadas em 22/11 às 11:18 (A2, Português, Peruano, Equatoriano; ver decisoes-guilherme.md); os 52 são (Paulista 13, Argentino 14, Chileno 9, Colombiano 6, Paraguaio 5,
-  Uruguaio 3, Italiano 1, Espanhol 1).
-- Mais abertos por competição: Paulista e Argentino 43 cada, A2 e Paraguaio 29, Chileno 27.
+- 1.296 achados: 769 abertos, 416 corrigidos, 111 `nao-e-erro`. Os 8 planos cobrem os 769.
+- Abertos por gravidade: 138 altos, 326 médios, 305 baixos. Altos no ar: 114 (lista em `decisoes-guilherme.md`).
+- Abertos por quem corrige: coleta Brasil 158, banco e painel 140, coleta América do Sul 137, coleta CONCACAF 117,
+  coleta Europa 111, coleta África 67, coleta Ásia 25, coleta Oceania 14.
+- Reconferência dos 406 de 22/11: 261 corrigidos, 136 abertos, 9 `nao-e-erro`, mais 25 achados novos (RC4).
 
 ## 5. Regras aprendidas
 
@@ -76,22 +90,20 @@ decisoes_ de cada revisor). Os recados às coletas ficam em `docs/coleta/pedidos
 - **ogol:** grava o dia seguinte em jogo noturno; na Itália repete as datas da base (não serve para conferir data).
 - **Jogos:** identifique por competição + data + clubes, nunca pelo `partida_id` (muda quando a coleta reimporta).
 - **Wikipédia:** a API dá muito 429 quando há vários revisores; use o HTML ou espere 45 s.
+- **Defeitos de código comum se repetem** em toda liga nova da mesma coleta: leitor de datas da RSSSF (ano, mês por
+  extenso, "[May 18?]", data no título da fase), vice/classificação pela fase errada, "rebaixado = ausente no ano
+  seguinte", tabela casada pela posição. Ao revisar uma liga nova, procure esses primeiro.
+- **O site só mostra jogos com placar** (PN4-014): W.O. sem gols, não disputados e abandonados ficam fora da lista.
+- **Futebol Nacional** (futebolnacional.com.br) tem todos os estaduais brasileiros; **transfermarkt** `gesamtspielplan`
+  é a terceira fonte mais útil fora do Brasil (códigos em `fontes.md`).
 - **Não reabrir** decisão do Guilherme sem prova nova (as já tomadas estão no fim de `decisoes-guilherme.md`).
 
 ## 6. Fila
 
-1. **Competições novas para revisar** (estão no banco e em LIBERADAS, ainda sem revisão). Leia antes o "Recado de fim de
-   coleta" de cada uma:
-   - `ned-1` (Holanda): `docs/coleta/pedidos-europa.md`, "Recado de fim de coleta — ned-1 — 22/11/2026";
-   - `sco-1` (Escócia): `docs/coleta/pedidos-europa.md`, "Recado de fim de coleta — sco-1 — 22/11/2026"
-     (conferir se já está no banco);
-   - `bol-1` (Bolívia): `docs/coleta/pedidos-sulamerica.md`, "Recado de fim de coleta — bol-1";
-   - `ven-1` (Venezuela): `docs/coleta/pedidos-sulamerica.md`, "Recado de fim de coleta — ven-1".
-   Fique de olho nos arquivos de pedidos: vêm as eras antigas de `ned-1` e `ger-1`, `bel-1`, `tur-1` e as 2ªs divisões.
-2. **Quando o Guilherme responder** a `decisoes-guilherme.md`: escrever a resposta no plano do agente e no arquivo de
-   pedidos.
-3. **Quando um agente corrigir:** reconferir pelos ids que ele citar (pacote, banco e site) e atualizar o `achados.csv`
-   com `atualizar_achados.py` (arquivo `reconferencia_*`).
-4. **Fechar sem correção** (a revisão mesmo, com `reconferencia_*`): PT-001 (o pacote já tem "AD Sanjoanense" e o
-   `por-1` está no banco), SP-020 e SA-009 (a 3ª fonte confirma o banco), DE-016 (falso alarme dos 504 px) e a parte
-   `nao-e-erro` do SC-016 e do SC-021.
+1. **Quando o Guilherme responder** a D-26 a D-66: registrar em "Respostas do Guilherme" e liberar os ids nos planos.
+2. **Quando um agente corrigir:** reconferir pelos ids que ele citar (pacote, banco e site) com o roteiro
+   `revisao/RC4/brief-reconf.md` e atualizar o `achados.csv` com `atualizar_achados.py` (arquivo `reconferencia_*`).
+   Atenção especial aos consertos de código comum ("Antes da próxima coleta" em cada plano): conferir que as ligas
+   reimportadas não pioraram.
+3. **Competições novas:** `qat-1` e `civ-1` (estavam em coleta em 03/12) e as que vierem; leia o "Recado de fim de
+   coleta" de cada uma nos arquivos de pedidos.

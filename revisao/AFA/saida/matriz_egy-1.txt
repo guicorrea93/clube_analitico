@@ -1,0 +1,62 @@
+egy-1 {'ed': 7, 'cel': 1701, 'iguais': 1633, 'difs': 51, 'falta_pacote': 17, 'ed_sem_jogos': 0, 'jogos_novos': 0}
+
+2009/10	16 clubes	células 240	iguais 239	diferentes 1	sem jogo no pacote 0
+2010/11	16 clubes	células 240	iguais 232	diferentes 6	sem jogo no pacote 2
+2011/12	19 clubes	células 93	iguais 91	diferentes 1	sem jogo no pacote 1	ligação fraca: ['Ittihad Alexandrie', 'Al-Moqaouloun', 'Telephonat Bani Sweif', "Tala'ea El Geish"]
+2015/16	18 clubes	células 306	iguais 290	diferentes 14	sem jogo no pacote 2
+2016/17	18 clubes	células 306	iguais 306	diferentes 0	sem jogo no pacote 0
+2017/18	18 clubes	células 306	iguais 302	diferentes 2	sem jogo no pacote 2
+2025/26	21 clubes	células 210	iguais 173	diferentes 27	sem jogo no pacote 10	ligação fraca: ['Ismaily SC', 'Modern Future FC', 'El Gouna FC', 'Pharco FC', 'Kahrabaa Ismailia SC', 'Al Mokawloon Al Arab', 'Ghazi El Mahella', 'Al Ittihad Alexandria SC', 'Wadi Degla FC', 'Petrojet FC', 'ZED FC', 'National Bank of Egypt SC', 'Haras El-Hedood Club', "Tala'ea El Geish"]
+
+PLACARES DIFERENTES (fr x pacote)
+2009/10	ENPPI x El-Entag El-Harby	fr 1-2	pacote 1-3 2010-02-22
+2010/11	ENPPI x Smouha	fr 1-1	pacote 1-0 2011-05-03
+2010/11	El-Gaish x Al-Mokawloon Al-Arab	fr 2-1	pacote 2-0 2010-11-25
+2010/11	Haras El-Hodoud x Wadi Degla	fr 1-0	pacote 5-0 2011-06-21
+2010/11	Al-Ittihad de Alexandria x Al-Masry	fr 3-1	pacote 2-1 2011-05-03
+2010/11	Al-Ittihad de Alexandria x Wadi Degla	fr 0-2	pacote 1-2 2011-06-15
+2010/11	Wadi Degla x Haras El-Hodoud	fr 0-5	pacote 0-1 2010-11-04
+2011/12	Al-Masry x El-Gaish	fr 1-0	pacote 1-1 2011-10-18
+2015/16	El-Dakhleya x Al-Masry	fr 2-3	pacote 1-1 2017-01-02
+2015/16	ENPPI x Al-Masry	fr 0-4	pacote 2-1 2015-10-31
+2015/16	Al-Ittihad de Alexandria x Al-Masry	fr 0-2	pacote 1-1 2017-01-15
+2015/16	Al-Masry x El-Dakhleya	fr 1-1	pacote 3-2 2017-05-18
+2015/16	Al-Masry x ENPPI	fr 1-2	pacote 4-0 2017-03-01
+2015/16	Al-Masry x Al-Ittihad de Alexandria	fr 1-1	pacote 2-0 2017-06-09
+2015/16	Al-Masry x Petrojet	fr 3-1	pacote 0-0 2017-02-13
+2015/16	Al-Masry x Smouha	fr 1-1	pacote 0-1 2017-04-03
+2015/16	Al-Masry x El-Gaish	fr 3-3	pacote 0-0 2017-06-30
+2015/16	Al-Masry x Wadi Degla	fr 2-0	pacote 0-0 2017-04-23
+2015/16	Petrojet x Al-Masry	fr 0-0	pacote 1-3 2015-10-22
+2015/16	Smouha x Al-Masry	fr 1-0	pacote 1-1 2016-11-28
+2015/16	El-Gaish x Al-Masry	fr 0-0	pacote 3-3 2017-01-31
+2015/16	Wadi Degla x Al-Masry	fr 0-0	pacote 0-2 2017-12-17
+2017/18	ENPPI x Misr Lel Makkasa	fr 2-1	pacote 0-0 2019-03-30
+2017/18	Misr Lel Makkasa x ENPPI	fr 0-0	pacote 1-2 2017-10-19
+2025/26	Ghazl El-Mahalla x El-Gaish	fr 1-0	pacote 0-0 2026-01-29
+2025/26	Ghazl El-Mahalla x Kahraba Ismailia	fr 0-0	pacote 1-0 2025-10-17
+2025/26	Haras El-Hodoud x El-Gaish	fr 1-2	pacote 0-0 2026-05-03
+2025/26	Ismaily x El-Gaish	fr 2-1	pacote 0-0 2026-04-05
+2025/26	Al-Ittihad de Alexandria x El-Gaish	fr 0-1	pacote 1-0 2026-05-13
+2025/26	El-Gaish x Al-Ahly	fr 2-4	pacote 2-1 2026-03-09
+2025/26	El-Gaish x ENPPI	fr 1-2	pacote 1-1 2025-11-22
+2025/26	El-Gaish x Kahraba Ismailia	fr 2-2	pacote 1-2 2026-04-24
+2025/26	El-Gaish x Wadi Degla	fr 1-4	pacote 0-2 2026-05-28
+2025/26	El-Gaish x ZED	fr 1-2	pacote 2-2 2025-10-26
+2025/26	Modern Sport x El-Gaish	fr 1-1	pacote 0-0 2026-04-29
+2025/26	Al-Mokawloon Al-Arab x El-Gaish	fr 0-1	pacote 2-0 2026-04-18
+2025/26	National Bank of Egypt x El-Gaish	fr 1-1	pacote 0-0 2025-08-29
+2025/26	National Bank of Egypt x Kahraba Ismailia	fr 0-0	pacote 1-1 2025-08-19
+2025/26	Petrojet x El-Gaish	fr 2-2	pacote 1-2 2026-03-05
+2025/26	Petrojet x Kahraba Ismailia	fr 1-2	pacote 2-2 2025-08-15
+2025/26	Pharco x El-Gaish	fr 0-2	pacote 0-1 2025-08-19
+2025/26	Pharco x Kahraba Ismailia	fr 0-1	pacote 0-2 2026-03-02
+2025/26	Kahraba Ismailia x Al-Ahly	fr 2-1	pacote 2-4 2025-10-04
+2025/26	Kahraba Ismailia x ENPPI	fr 1-1	pacote 1-2 2026-03-07
+2025/26	Kahraba Ismailia x Haras El-Hodoud	fr 1-0	pacote 0-2 2026-05-18
+2025/26	Kahraba Ismailia x Ismaily	fr 0-1	pacote 1-1 2026-04-14
+2025/26	Kahraba Ismailia x Al-Ittihad de Alexandria	fr 0-1	pacote 1-1 2026-04-09
+2025/26	Kahraba Ismailia x Modern Sport	fr 1-0	pacote 1-1 2026-03-22
+2025/26	Kahraba Ismailia x Al-Mokawloon Al-Arab	fr 0-0	pacote 2-2 2026-05-23
+2025/26	Kahraba Ismailia x ZED	fr 2-2	pacote 1-2 2025-11-23
+2025/26	Wadi Degla x Kahraba Ismailia	fr 1-0	pacote 1-2 2026-05-04

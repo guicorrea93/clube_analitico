@@ -1,0 +1,5457 @@
+{
+ "CE": {
+  "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=summary&lang=pt-br&name=4D43E940BA9BBF36590A1A87999256D09248C6B1D26811774DB5AFD43B0DDCE2&state=CE&country=BR",
+  "linhas": [
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2026",
+    "code": "62E6E48232521A91886D475A504C8792",
+    "campeao": "Fortaleza",
+    "vice": "Ceará",
+    "inicio": "-",
+    "artilheiro": "Vina (Ceará) 6 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2025",
+    "code": "79973C2C307C1D240FA7941101048918",
+    "campeao": "Ceará",
+    "vice": "Fortaleza",
+    "inicio": "-",
+    "artilheiro": "Allanzinho (Ferroviário), Lucero (Fortaleza) 4 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2024",
+    "code": "5DBE00FDAC8DAE919163B0B668B41C96",
+    "campeao": "Ceará",
+    "vice": "Fortaleza",
+    "inicio": "-",
+    "artilheiro": "Erick Pulga (Ceará) 5 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2023",
+    "code": "8BD25DE7CCE2F805B542A1EC108D4BED",
+    "campeao": "Fortaleza",
+    "vice": "Ceará",
+    "inicio": "-",
+    "artilheiro": "Zazá (Caucaia), Ciel (Ferroviário) 5 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2022",
+    "code": "CF745B040D26E48551CBCC38F25C0970",
+    "campeao": "Fortaleza",
+    "vice": "Caucaia",
+    "inicio": "-",
+    "artilheiro": "Édson Cariús (Ferroviário) 9 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2021",
+    "code": "E30818091CCDEF0D610CD1EEE8DD666A",
+    "campeao": "Fortaleza",
+    "vice": "Ceará",
+    "inicio": "-",
+    "artilheiro": "Olavio (Atlético Cearense) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2020",
+    "code": "660BBF429B94595DD50E3F272AB7257D",
+    "campeao": "Fortaleza",
+    "vice": "Ceará",
+    "inicio": "-",
+    "artilheiro": "Wandson (Atlético Cearense) 8 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2019",
+    "code": "D407853E799A1225FDF9F24ACBCB94BB",
+    "campeao": "Fortaleza",
+    "vice": "Ceará",
+    "inicio": "-",
+    "artilheiro": "Edson Cariús (Ferroviário) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2018",
+    "code": "1794C963B2B5FE52E27C3BDA3BB438FC",
+    "campeao": "Ceará",
+    "vice": "Fortaleza",
+    "inicio": "-",
+    "artilheiro": "Gustavo (Fortaleza) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2017",
+    "code": "A113A0EF1C35A813EA20C4CF374F45CE",
+    "campeao": "Ceará",
+    "vice": "Ferroviário",
+    "inicio": "-",
+    "artilheiro": "Leílson (Guarani(J)) 9 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2016",
+    "code": "3FBED0D922F7C2C4F385FB259EB2F5D4",
+    "campeao": "Fortaleza",
+    "vice": "Uniclinic",
+    "inicio": "-",
+    "artilheiro": "Anselmo (Fortaleza) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2015",
+    "code": "B3CCC559F4B300F3D9F0F340149A9F06",
+    "campeao": "Fortaleza",
+    "vice": "Ceará",
+    "inicio": "-",
+    "artilheiro": "Assisinho (Ceará), Núbio Flávio (Icasa) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2014",
+    "code": "D81921F5F57C34513D4616D478A56AFD",
+    "campeao": "Ceará",
+    "vice": "Fortaleza",
+    "inicio": "-",
+    "artilheiro": "Robert (Fortaleza) 21 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2013",
+    "code": "781FE3039B74DE0D72491DA3A2582D7F",
+    "campeao": "Ceará",
+    "vice": "Guarany(S)",
+    "inicio": "-",
+    "artilheiro": "Giancarlo (Ferroviário) 19 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2012",
+    "code": "78D851E42C9BF6128595DCD7CC15C375",
+    "campeao": "Ceará",
+    "vice": "Fortaleza",
+    "inicio": "-",
+    "artilheiro": "Felipe Azevedo (Ceará) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2011",
+    "code": "374E58D13D9ACE7AE30D519200CE8AD9",
+    "campeao": "Ceará",
+    "vice": "Guarani(J)",
+    "inicio": "-",
+    "artilheiro": "Marcelo Nicácio (Ceará) 16(14?) gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2010",
+    "code": "EC97F42575FE12032EDFE46ADFE95844",
+    "campeao": "Fortaleza",
+    "vice": "Ceará",
+    "inicio": "-",
+    "artilheiro": "Júnior Cearense (Horizonte) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2009",
+    "code": "B843D336BF932A3F46D2639CB9CC4A39",
+    "campeao": "Fortaleza",
+    "vice": "Ceará",
+    "inicio": "-",
+    "artilheiro": "Marcelo Nicácio (Fortaleza) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2008",
+    "code": "517A9B7FCAF588CE70D8259445343626",
+    "campeao": "Fortaleza",
+    "vice": "Icasa",
+    "inicio": "-",
+    "artilheiro": "Paulo Isidoro (Fortaleza) e Esquerdinha (Boa Viagen) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2007",
+    "code": "855525958F3882B286F2E9E4C42C3064",
+    "campeao": "Fortaleza",
+    "vice": "Icasa",
+    "inicio": "-",
+    "artilheiro": "Carlos Alberto (Marangape), Rinaldo (Fortaleza) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2006",
+    "code": "5EDF772B415AE54229A6A7EC7D8B47FD",
+    "campeao": "Ceará",
+    "vice": "Fortaleza",
+    "inicio": "-",
+    "artilheiro": "Rinaldo (Fortaleza) 19 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2005",
+    "code": "B824723F0B7D07C2AD961B0C02D2C929",
+    "campeao": "Fortaleza",
+    "vice": "Icasa",
+    "inicio": "-",
+    "artilheiro": "Alcimar (Icasa) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2004",
+    "code": "3260E3EC0E50780219D19EB5C2649C64",
+    "campeao": "Fortaleza",
+    "vice": "Ceará",
+    "inicio": "-",
+    "artilheiro": "Maurício Pantera (Ferroviário) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2003",
+    "code": "46E36C216CA1C3CE2627BCA4199E0A85",
+    "campeao": "Fortaleza",
+    "vice": "Ferroviário",
+    "inicio": "-",
+    "artilheiro": "Clodoaldo (Fortaleza) 19 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2002",
+    "code": "F139E8FD56667DEA15BC480573B1F39F",
+    "campeao": "Ceará",
+    "vice": "Fortaleza",
+    "inicio": "-",
+    "artilheiro": "Sacolé (Uniclinic) 18 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2001",
+    "code": "7BD7D9534E28F017E12A31FCD1162853",
+    "campeao": "Fortaleza",
+    "vice": "Ceará",
+    "inicio": "-",
+    "artilheiro": "Clodoaldo (Fortaleza) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "2000",
+    "code": "B7092D06137F9A05711F15207A94C90C",
+    "campeao": "Fortaleza",
+    "vice": "Ceará",
+    "inicio": "-",
+    "artilheiro": "Laênio (Guarany(S)) 18 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1999",
+    "code": "50998B7007F29350910E18C1048E63D7",
+    "campeao": "Ceará",
+    "vice": "Juazeiro",
+    "inicio": "-",
+    "artilheiro": "Eron (Fortaleza) 24 (23?) gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1998",
+    "code": "68E80260C7F0CE5FA9B314A4FCF06DF3",
+    "campeao": "Ceará",
+    "vice": "Ferroviário",
+    "inicio": "-",
+    "artilheiro": "Rômulo (Ferroviário) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1997",
+    "code": "87497D0AA8035EA51E964FDAFC705564",
+    "campeao": "Ceará",
+    "vice": "Fortaleza",
+    "inicio": "-",
+    "artilheiro": "Sandro (Fortaleza) 39 Gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1996",
+    "code": "8D0F1C52E6722748DF191D469D410A8F",
+    "campeao": "Ceará",
+    "vice": "Ferroviário",
+    "inicio": "-",
+    "artilheiro": "Pintinho (Ceará) 22 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1995",
+    "code": "11F10B1D51ED20DEB25D0A240EB6F946",
+    "campeao": "Ferroviário",
+    "vice": "Icasa EC",
+    "inicio": "-",
+    "artilheiro": "Robério Martins (Ferroviário) 26 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1994",
+    "code": "567996B7F1E8DA77A876E6DF00AAF71A",
+    "campeao": "Ferroviário",
+    "vice": "Ceará",
+    "inicio": "-",
+    "artilheiro": "Batistinha (Ferroviário) 20 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1993",
+    "code": "323097A00855F8FCB95E7972C10A4EEE",
+    "campeao": "Ceará",
+    "vice": "Fortaleza",
+    "inicio": "-",
+    "artilheiro": "Eloi (Fortaleza) 19 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1992",
+    "code": "779E355B47AA4DBDA993F4381E081930",
+    "campeao": "Ceará Fortaleza Icasa EC Tiradentes (*) Dividido",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "Osmar (Fortaleza) 17 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1991",
+    "code": "DF88C7682519E46EFD58BA57C4816B2E",
+    "campeao": "Fortaleza",
+    "vice": "Ceará",
+    "inicio": "-",
+    "artilheiro": "Sálvio (Fortaleza) 18 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1990",
+    "code": "F1DAB757D8E4A2D0EFDA01692A49BB2D",
+    "campeao": "Ceará",
+    "vice": "Fortaleza",
+    "inicio": "-",
+    "artilheiro": "Hélio (Ceará) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1989",
+    "code": "6CE5B5BE04C4519E441E8688CD1F7069",
+    "campeao": "Ceará",
+    "vice": "Ferroviário",
+    "inicio": "-",
+    "artilheiro": "Cacau (Ferroviário) 21 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1988",
+    "code": "B4A77EEE26098CC5DD74116E0435D087",
+    "campeao": "Ferroviário",
+    "vice": "Fortaleza",
+    "inicio": "-",
+    "artilheiro": "Cícero Ramalho (Quixadá) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1987",
+    "code": "457C29677A0FA3A5106A9C451F26DFBE",
+    "campeao": "Fortaleza",
+    "vice": "Ceará",
+    "inicio": "-",
+    "artilheiro": "Da Silva (Fortaleza) 19 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1986",
+    "code": "32617A39C75C2FA64539B4EBB9B3E53A",
+    "campeao": "Ceará",
+    "vice": "Fortaleza",
+    "inicio": "-",
+    "artilheiro": "Rubens Feijão (Ceará) 30 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1985",
+    "code": "A56580BD1CE6437072C09132497E178B",
+    "campeao": "Fortaleza",
+    "vice": "Ceará",
+    "inicio": "-",
+    "artilheiro": "Luizinho das Arábias (Ferroviário) 24 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1984",
+    "code": "988C2C0BD51F027896A20EF0030F6F67",
+    "campeao": "Ceará",
+    "vice": "Fortaleza",
+    "inicio": "-",
+    "artilheiro": "Anselmo (Ceará) 28 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1983",
+    "code": "5E147A589B1D964AF40078B084F923AC",
+    "campeao": "Fortaleza",
+    "vice": "Ferroviário",
+    "inicio": "-",
+    "artilheiro": "Luizinho das Arábias (Fortaleza) 33 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1982",
+    "code": "71B6FD9ACD0A8674E5B9C0BB17BC0342",
+    "campeao": "Fortaleza",
+    "vice": "Ferroviário",
+    "inicio": "-",
+    "artilheiro": "Ademir Patrício (Ceará) 31 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1981",
+    "code": "270A03ECF5E7B9E1F471C945CB36030C",
+    "campeao": "Ceará",
+    "vice": "Ferroviário",
+    "inicio": "-",
+    "artilheiro": "Marciano (Ceará) 27 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1980",
+    "code": "D2AEA746BA8219544C8F95A01BC3F353",
+    "campeao": "Ceará",
+    "vice": "Ferroviário",
+    "inicio": "-",
+    "artilheiro": "Marciano (Fortaleza) 20 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1979",
+    "code": "15F1B7AEB4EB8ECFBBD931C8ADCF026B",
+    "campeao": "Ferroviário",
+    "vice": "Ceará",
+    "inicio": "-",
+    "artilheiro": "Paulo César (Ferroviário) 29 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1978",
+    "code": "2413E51EFC5C672FA8D2294288E692BD",
+    "campeao": "Ceará",
+    "vice": "Fortaleza",
+    "inicio": "Ceará",
+    "artilheiro": "Geraldino (Fortaleza) 26 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1977",
+    "code": "E9B4E689E58EDE3DBC9C97F495E1CF85",
+    "campeao": "Ceará",
+    "vice": "Fortaleza",
+    "inicio": "Fortaleza",
+    "artilheiro": "Amilton Melo (Ceará) 24 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1976",
+    "code": "A107E9656434658B4E342F290EBED918",
+    "campeao": "Ceará",
+    "vice": "Fortaleza",
+    "inicio": "-",
+    "artilheiro": "Marciano (Ceará) 34 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1975",
+    "code": "E6DD8CD1C5225F2723923D3768E593B0",
+    "campeao": "Ceará",
+    "vice": "Fortaleza",
+    "inicio": "-",
+    "artilheiro": "Haroldo (Fortaleza), Lula (Ferroviário) e Ibsen (Tiradentes) 8 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1974",
+    "code": "66C3361057B3704F037477728A3FC5FF",
+    "campeao": "Fortaleza",
+    "vice": "Ceará",
+    "inicio": "-",
+    "artilheiro": "Beijoca (Fortaleza) 26 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1973",
+    "code": "AC0421D81832141221A2DA799B9CE74B",
+    "campeao": "Fortaleza",
+    "vice": "Ceará",
+    "inicio": "-",
+    "artilheiro": "Marciano (Fortaleza) 17 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1972",
+    "code": "3E01D685DD5DA59268A0E57E25A05F1C",
+    "campeao": "Ceará",
+    "vice": "Fortaleza",
+    "inicio": "-",
+    "artilheiro": "Da Costa (Ceará) 18 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1971",
+    "code": "D4892C3B0F7D790A36F98CEE914D6AD8",
+    "campeao": "Ceará",
+    "vice": "Fortaleza",
+    "inicio": "Calouros do Ar",
+    "artilheiro": "Victor (Ceará) 26 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1970",
+    "code": "E208DF808B8F63C1914DCABFFEE8C971",
+    "campeao": "Ferroviário",
+    "vice": "Ceará",
+    "inicio": "América",
+    "artilheiro": "Paraíba (Guarany(S)) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1969",
+    "code": "8C003B2092201EE5BBA1CD67FB5F489F",
+    "campeao": "Fortaleza",
+    "vice": "Ceará",
+    "inicio": "-",
+    "artilheiro": "Erandi (Fortaleza) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1968",
+    "code": "B0A11FB5B907E386748707FF49380F33",
+    "campeao": "Ferroviário",
+    "vice": "Fortaleza",
+    "inicio": "Calouros do Ar",
+    "artilheiro": "Célio (Calouros do Ar) 9 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1967",
+    "code": "C8E5362C705B3C118BDD4186C145B3F0",
+    "campeao": "Fortaleza",
+    "vice": "Ferroviário",
+    "inicio": "Ceará",
+    "artilheiro": "Croinha (Fortaleza) e Wilson (América) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1966",
+    "code": "88AB32251AF3E50734E70D627683D9F4",
+    "campeao": "América",
+    "vice": "Ceará",
+    "inicio": "Ferroviário",
+    "artilheiro": "Croinha (Fortaleza) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1965",
+    "code": "5D6D7DDD0C9AD8F1A0991DC56B1B941D",
+    "campeao": "Fortaleza",
+    "vice": "Ceará",
+    "inicio": "Fortaleza",
+    "artilheiro": "Fernando Carlos (América) 18 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1964",
+    "code": "D65431D84B564F1510C87670655B4D72",
+    "campeao": "Fortaleza",
+    "vice": "Ceará",
+    "inicio": "Fortaleza",
+    "artilheiro": "Mozart (América) 20 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1963",
+    "code": "6263DA2FA81850F9CEA67B1D8D1E4A4D",
+    "campeao": "Ceará",
+    "vice": "Ferroviário",
+    "inicio": "América",
+    "artilheiro": "Gildo (Ceará) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1962",
+    "code": "EBEED2EAA2591DCD40E95E07753A414D",
+    "campeao": "Ceará",
+    "vice": "Usina Ceará",
+    "inicio": "Fortaleza",
+    "artilheiro": "Haroldo Castelo Branco (Fortaleza) 31 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1961",
+    "code": "697F76526C3CA0FF2D8685F861D3B755",
+    "campeao": "Ceará",
+    "vice": "Usina Ceará",
+    "inicio": "Fortaleza",
+    "artilheiro": "Gildo (Ceará) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1960",
+    "code": "7C0B345B3C5A70B057B59D3714F56E19",
+    "campeao": "Fortaleza",
+    "vice": "Ferroviário",
+    "inicio": "Fortaleza",
+    "artilheiro": "Juarez (Calouros do Ar) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1959",
+    "code": "6B42CFA4BFE0BEDF0A3A74D8B688BA87",
+    "campeao": "Fortaleza",
+    "vice": "Ceará",
+    "inicio": "Gentilândia",
+    "artilheiro": "Bececê (Becoce?) (Fortaleza) 21 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1958",
+    "code": "89423850D6DC3952176E47A0FC25DD47",
+    "campeao": "Ceará",
+    "vice": "Fortaleza",
+    "inicio": "Calouros do Ar",
+    "artilheiro": "Zé de Melo (Ferroviário) 21 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1957",
+    "code": "1629EE57255E24DB112A686AAB015AEA",
+    "campeao": "Ceará",
+    "vice": "Usina Ceará",
+    "inicio": "América",
+    "artilheiro": "Pacotí (Ferroviário) 24 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1956",
+    "code": "05F8C57DB2810F7F66890A7099400FEA",
+    "campeao": "Gentilândia",
+    "vice": "Calouros do Ar",
+    "inicio": "América",
+    "artilheiro": "Luis Martins (Usina Ceará) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1955",
+    "code": "B4CB4E61770D2F61A703706E7FBCBF86",
+    "campeao": "Calouros do Ar",
+    "vice": "Ferroviário",
+    "inicio": "Calouros do Ar",
+    "artilheiro": "Mourão (América) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1954",
+    "code": "0DB03E198F9FE35DCA0E20D6AB974ADA",
+    "campeao": "Fortaleza",
+    "vice": "América",
+    "inicio": "Usina Ceará",
+    "artilheiro": "Moésio (Fortaleza) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1953",
+    "code": "8B96DB637BCEABCEBC4C5BA1AA48FA69",
+    "campeao": "Fortaleza",
+    "vice": "Ferroviário",
+    "inicio": "Ceará",
+    "artilheiro": "Moésio (Fortaleza) 18 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1952",
+    "code": "3A5C7002034699BC1213D8C429063DB2",
+    "campeao": "Ferroviário",
+    "vice": "Ceará",
+    "inicio": "Ceará",
+    "artilheiro": "Moésio (Fortaleza) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1951",
+    "code": "6DFF6B02ED97B03EA23DDAD866FC9ADC",
+    "campeao": "Ceará",
+    "vice": "Ferroviário",
+    "inicio": "Nacional",
+    "artilheiro": "Antonino (Ceará) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1950",
+    "code": "E43738BC1F70BB3F1CB9E3F69B1E374A",
+    "campeao": "Ferroviário",
+    "vice": "Fortaleza",
+    "inicio": "América",
+    "artilheiro": "Antonino (Fortaleza) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1949",
+    "code": "43543E6D389FB0422C67E0139CCD234D",
+    "campeao": "Fortaleza",
+    "vice": "Ferroviário",
+    "inicio": "Ferroviário",
+    "artilheiro": "Antonino (Fortaleza) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1948",
+    "code": "FE67C11FF7B164F34ECB70F47EE521D3",
+    "campeao": "Ceará",
+    "vice": "América",
+    "inicio": "Fortaleza",
+    "artilheiro": "Alfredinho (Ceará) 29 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1947",
+    "code": "4B31F743F906C53B76F1882000AE54BD",
+    "campeao": "Fortaleza",
+    "vice": "Ferroviário",
+    "inicio": "Ceará",
+    "artilheiro": "França (Fortaleza) e Manuel de Ferro (Ferroviário) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1946",
+    "code": "E8504E7CA65E7597E2527769362C4E78",
+    "campeao": "Fortaleza",
+    "vice": "Ceará Ferroviário (*) Dividido",
+    "inicio": "Ferroviário",
+    "artilheiro": "França (Fortaleza) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1945",
+    "code": "14CB8B5862B5E0C6F0DA74A9FDFB6B83",
+    "campeao": "Ferroviário",
+    "vice": "SC Maguary",
+    "inicio": "SC Maguary",
+    "artilheiro": "Jombrega (Maguary) 8 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1944",
+    "code": "9735F10D59700863897CC5381EB78B67",
+    "campeao": "SC Maguary",
+    "vice": "Fortaleza",
+    "inicio": "SC Maguary",
+    "artilheiro": "Ubaldo (Maguary) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1943",
+    "code": "7CE09609954FBD55CC489D1F66C97C94",
+    "campeao": "SC Maguary",
+    "vice": "Ceará",
+    "inicio": "Ceará",
+    "artilheiro": "Pirão (Ceará) e Mário Negrin (Ferroviário) 8 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1942",
+    "code": "87C06765E59052588A7252D0A6BF1A6F",
+    "campeao": "Ceará",
+    "vice": "Ferroviário",
+    "inicio": "SC Maguary",
+    "artilheiro": "França (Ceará) 20 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1941",
+    "code": "1FAF2D350FDA4F317FABC64976B4ED0E",
+    "campeao": "Ceará",
+    "vice": "Fortaleza",
+    "inicio": "Ferroviário",
+    "artilheiro": "França (Ceará) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1940",
+    "code": "9FAE240ED078F533F0B962321DEA2A26",
+    "campeao": "Tramways",
+    "vice": "Ferroviário",
+    "inicio": "Ferroviário",
+    "artilheiro": "França (Fortaleza) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1939",
+    "code": "28507D441842154F5B936557132603B2",
+    "campeao": "Ceará",
+    "vice": "Estrela do Mar",
+    "inicio": "Peñarol",
+    "artilheiro": "Luizinho (Maguary) 19 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1938",
+    "code": "D944FDFA7321D9EBAFA2F078E7500D29",
+    "campeao": "Fortaleza",
+    "vice": "SC Maguary",
+    "inicio": "Carioca",
+    "artilheiro": "Mundico (Fortaleza) 28 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1937",
+    "code": "BB3362657B1C81BEAC109030E0F7EA4F",
+    "campeao": "Fortaleza",
+    "vice": "SC Maguary",
+    "inicio": "Ceará",
+    "artilheiro": "Mundico (Fortaleza) 9 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1936",
+    "code": "8AA6623E4160FDF0F88AC27C7C7EC137",
+    "campeao": "SC Maguary",
+    "vice": "Fortaleza",
+    "inicio": "Ceará",
+    "artilheiro": "Mundico (Maguari) 9 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1935",
+    "code": "69AE7D93368AADBB9DE541286A58A4BD",
+    "campeao": "América",
+    "vice": "SC Maguary",
+    "inicio": "Fortaleza",
+    "artilheiro": "Mundico (América) 11 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1934",
+    "code": "653104F6FA6700B285F1A1DFBF3DA535",
+    "campeao": "Fortaleza",
+    "vice": "América",
+    "inicio": "Liceu",
+    "artilheiro": "Bila (Fortaleza) 16 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1933",
+    "code": "B4D7D0CB9C6CFEC42A744A29482C2DA2",
+    "campeao": "Fortaleza",
+    "vice": "Ceará",
+    "inicio": "Fortaleza",
+    "artilheiro": "Bila (Fortaleza) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1932",
+    "code": "F496277BE0C30D81A1CD2B665FB0FC31",
+    "campeao": "Ceará",
+    "vice": "SC Maguary",
+    "inicio": "Ceará",
+    "artilheiro": "Farnum (Ceará) 12 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1931",
+    "code": "832D788ED15B1E5581B3CEB1C5561810",
+    "campeao": "Ceará",
+    "vice": "Orion",
+    "inicio": "Orion",
+    "artilheiro": "Farnum (Ceará) 14 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1930",
+    "code": "78F8F31D8656C135B771F31FE0E44114",
+    "campeao": "Orion",
+    "vice": "SC Maguary",
+    "inicio": "Orion",
+    "artilheiro": "Zezé (Orion) 11 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1929",
+    "code": "35843075C674C3E9B79D36F0D61094EF",
+    "campeao": "SC Maguary",
+    "vice": "Fortaleza",
+    "inicio": "SC Maguary",
+    "artilheiro": "Barroso (Maguari) 10 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1928",
+    "code": "1C643C3394C69A2C6F630F1AC281C989",
+    "campeao": "Fortaleza",
+    "vice": "SC Maguary",
+    "inicio": "Fortaleza",
+    "artilheiro": "Humberto Ribeiro (Fortaleza) 12 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1927",
+    "code": "2859D53066E17DFDCDADDE44CC1032B3",
+    "campeao": "Fortaleza",
+    "vice": "SC Fluminense",
+    "inicio": "Fortaleza",
+    "artilheiro": "Humberto Ribeiro (Fortaleza) 9 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1926",
+    "code": "B9BB32F308448CA57A128DD28A582134",
+    "campeao": "Fortaleza",
+    "vice": "Guarany(F)",
+    "inicio": "Ceará",
+    "artilheiro": "Antônio Oliveira (Fortaleza) 11 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1925",
+    "code": "7087EA658EE9E2CDB934DD269160C81E",
+    "campeao": "Ceará",
+    "vice": "Fortaleza",
+    "inicio": "Fortaleza",
+    "artilheiro": "Pau Amarelo (Ceará) 16 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1924",
+    "code": "479A59B6A17E95B8831A7D0DD1E140F2",
+    "campeao": "Fortaleza",
+    "vice": "Ceará",
+    "inicio": "América",
+    "artilheiro": "Juracy (Fortaleza) 12 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1923",
+    "code": "25569BFA0C2D8104BCF070B47C1774FC",
+    "campeao": "Fortaleza",
+    "vice": "América",
+    "inicio": "Ceará",
+    "artilheiro": "Juracy (Fortaleza) 11 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1922",
+    "code": "2265F887319A4FFD745D8190C2EDFC88",
+    "campeao": "Ceará",
+    "vice": "Fortaleza",
+    "inicio": "Ceará",
+    "artilheiro": "Walter Barroso (Ceará) 14 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1921",
+    "code": "0DCA06F8EF099295703B98683FC24EC5",
+    "campeao": "Fortaleza",
+    "vice": "Guarany(F)",
+    "inicio": "Fortaleza",
+    "artilheiro": "Juracy (Fortaleza) 13 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1920",
+    "code": "4484FD833FA0A12D26F5312A2EB3DBFB",
+    "campeao": "Fortaleza",
+    "vice": "Guarany(F)",
+    "inicio": "Bangu",
+    "artilheiro": "Humberto Ribeiro (Fortaleza) 11 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1919 (Extra)",
+    "code": "9C3B47E99A92D70D2B3E75A3062A26A7",
+    "campeao": "Ceará",
+    "vice": "Fortaleza",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1919",
+    "code": "A3426A4A2EF7176DDB93A29037E6F84F",
+    "campeao": "-",
+    "vice": "Ceará",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1918",
+    "code": "043FFC9F6F902D28095934A6281AF498",
+    "campeao": "Ceará",
+    "vice": "Fortaleza",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1917",
+    "code": "CFC3217875CC2A070B96DA55D7EF16EE",
+    "campeao": "Ceará",
+    "vice": "Stella",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1916",
+    "code": "DBA3E290987405D80E1EEA625BE817A8",
+    "campeao": "Ceará",
+    "vice": "Maranguape FC",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1915",
+    "code": "E4FDA4C325BB9DCB5717AC3BCF8569DA",
+    "campeao": "Ceará",
+    "vice": "Stella",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1914",
+    "code": "D71214637B1DB7B60E697C0F69FE752F",
+    "campeao": "Rio Branco FC",
+    "vice": "Rio Negro",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Cearense",
+    "temporada": "1913",
+    "code": "C9B32B74A82D60572325A2EDF3E3C939",
+    "campeao": "-",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   }
+  ]
+ },
+ "GO": {
+  "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=summary&lang=pt-br&name=2A9BC4B7E80839601733DB4DD3D1EB5FDCCECA2F2B4B24769214BAC7D19EE440&state=GO&country=BR",
+  "linhas": [
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2026",
+    "code": "33D57731C77545B4D12BD432F5FCB925",
+    "campeao": "Goiás",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Anselmo Ramon (Goiás), Dellatorre (Vila Nova)7 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2025",
+    "code": "F707C51BC441EE52C680D01905957368",
+    "campeao": "Vila Nova",
+    "vice": "Anápolis",
+    "inicio": "-",
+    "artilheiro": "Igor Cássio (Anápolis) 6 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2024",
+    "code": "78BF01A579A7B50561ADABE8A3665590",
+    "campeao": "Atlético",
+    "vice": "Vila Nova",
+    "inicio": "-",
+    "artilheiro": "Luiz Fernando (Atlético) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2023",
+    "code": "9B7E0801BF6748DBBF955D788BFE0842",
+    "campeao": "Atlético",
+    "vice": "Goiás",
+    "inicio": "-",
+    "artilheiro": "Luiz Fernando (Atlético) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2022",
+    "code": "EB69099A7864545057F89DC53CF9F065",
+    "campeao": "Atlético",
+    "vice": "Goiás",
+    "inicio": "-",
+    "artilheiro": "Nicolas (Goiás) 8 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2021",
+    "code": "10E54F5F4A4112BF8DA94BA779FF2E5C",
+    "campeao": "Grêmio Anápolis",
+    "vice": "Vila Nova",
+    "inicio": "-",
+    "artilheiro": "Alex Henrique (Aparecidense) 8 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2020",
+    "code": "BE765427F3807B1F1F95A03525131013",
+    "campeao": "Atlético",
+    "vice": "Goianésia",
+    "inicio": "-",
+    "artilheiro": "Alex Henrique (Aparecidense) 8 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2019",
+    "code": "AF5B209C4A8B73BFABEAE211FD9B1D19",
+    "campeao": "Atlético",
+    "vice": "Goiás",
+    "inicio": "-",
+    "artilheiro": "Alan Mineiro (Vila Nova) 9 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2018",
+    "code": "EC139BD537A64C50C4C822AED8AFC16E",
+    "campeao": "Goiás",
+    "vice": "Aparecidense",
+    "inicio": "-",
+    "artilheiro": "Nonato (Aparecidense) 9 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2017",
+    "code": "FD295E4C356D45EF6BBBB732A7E2D7E9",
+    "campeao": "Goiás",
+    "vice": "Vila Nova",
+    "inicio": "-",
+    "artilheiro": "Gilmar (Itumbiara) 8 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2016",
+    "code": "A832B5CE4E8AC391D2CC5FD2A2CE3E67",
+    "campeao": "Goiás",
+    "vice": "Anápolis",
+    "inicio": "-",
+    "artilheiro": "Nonato (Goianésia) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2015",
+    "code": "F3FB759C6AF330A75D78D666E7A7CA4B",
+    "campeao": "Goiás",
+    "vice": "Aparecidense",
+    "inicio": "-",
+    "artilheiro": "Nonato (Goianésia) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2014",
+    "code": "9960D229F6092E6E80150A084AB25059",
+    "campeao": "Atlético",
+    "vice": "Goiás",
+    "inicio": "-",
+    "artilheiro": "Nonato (Goianésia), Araújo (Goiás) e Júnior Viçosa (Atlético) 9 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2013",
+    "code": "7889A6307203E31231611EF9F8B977E8",
+    "campeao": "Goiás",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Ricardo Jesus (Atlético) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2012",
+    "code": "8A1AB8C0648F7F190C0D42B5D9492C57",
+    "campeao": "Goiás",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Patrick (Vila Nova) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2011",
+    "code": "A3568ED090733857BD07C0F599D1F471",
+    "campeao": "Atlético",
+    "vice": "Goiás",
+    "inicio": "-",
+    "artilheiro": "Marcão (Atlético) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2010",
+    "code": "502C158831D81474B9531A154E8B887A",
+    "campeao": "Atlético",
+    "vice": "Santa Helena",
+    "inicio": "-",
+    "artilheiro": "Diogo Galvão (Trindade) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2009",
+    "code": "C4F250238DE59A8A6A4BB5C7478516A6",
+    "campeao": "Goiás",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Felipe (Goiás) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2008",
+    "code": "B72CAFB86AEC358584528FFB5F3D2D62",
+    "campeao": "Itumbiara",
+    "vice": "Goiás",
+    "inicio": "-",
+    "artilheiro": "Túlio (Vila Nova), 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2007",
+    "code": "F1A5EB16C1AB439707C792C17E210D92",
+    "campeao": "Atlético",
+    "vice": "Goiás",
+    "inicio": "-",
+    "artilheiro": "Fábio Oliveira (Atlético) 18 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2006",
+    "code": "CF95125EC731350175F017B7B97F368E",
+    "campeao": "Goiás",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Fábio Luís (Aparecidense) 17 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2005",
+    "code": "1D7EBCB895B3BDEB72A739C38B0E0926",
+    "campeao": "Vila Nova",
+    "vice": "Goiás",
+    "inicio": "-",
+    "artilheiro": "Paulo Baier (Goiás) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2004",
+    "code": "3AD23860D78CA04914E61538F50E591C",
+    "campeao": "CRAC",
+    "vice": "Vila Nova",
+    "inicio": "-",
+    "artilheiro": "Mendes Baiano (Vila Nova) 17 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2003",
+    "code": "C2E4C4DB93EA7639979DF9FBF372A5E4",
+    "campeao": "Goiás",
+    "vice": "Novo Horizonte",
+    "inicio": "-",
+    "artilheiro": "Joel (Vila Nova) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2002",
+    "code": "4A3909359B0B0FF5559DA979CA63A8AA",
+    "campeao": "Goiás",
+    "vice": "Novo Horizonte",
+    "inicio": "-",
+    "artilheiro": "Rubsen (Atlético) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2001",
+    "code": "0A30072385FA2ABF0AC709082BE5639E",
+    "campeao": "Vila Nova",
+    "vice": "Goiás",
+    "inicio": "-",
+    "artilheiro": "Túlio Maravilha (Vila Nova) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "2000",
+    "code": "CF410A48E0A8EEFDFB7B236545E2C0B2",
+    "campeao": "Goiás",
+    "vice": "Vila Nova",
+    "inicio": "-",
+    "artilheiro": "Dill (Goiás) 29 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1999",
+    "code": "AE66CB256876290856AC0FBCB0E26394",
+    "campeao": "Goiás",
+    "vice": "Vila Nova",
+    "inicio": "-",
+    "artilheiro": "Ânderson Barbosa (Vila Nova) 20 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1998",
+    "code": "1BD291D2A021FFE5F96AB37A650524DE",
+    "campeao": "Goiás",
+    "vice": "Vila Nova",
+    "inicio": "-",
+    "artilheiro": "Ânderson Barbosa (Vila Nova), Róbson (CRAC) 20 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1997",
+    "code": "C4B10B821F65B17E29372CE2F8BC9FD6",
+    "campeao": "Goiás",
+    "vice": "CRAC",
+    "inicio": "-",
+    "artilheiro": "Aloísio (Goiás) 27 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1996",
+    "code": "54D0F15913934C245279C0AC9693DA84",
+    "campeao": "Goiás",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Christian (Vila Nova) 21 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1995",
+    "code": "5CB38D2B05958F7E8F0C2078FCF4F296",
+    "campeao": "Vila Nova",
+    "vice": "Anápolis",
+    "inicio": "-",
+    "artilheiro": "Luciano (Vila Nova) 25 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1994",
+    "code": "950533C630218F71EAFE42FB51A508C5",
+    "campeao": "Goiás",
+    "vice": "Vila Nova",
+    "inicio": "-",
+    "artilheiro": "Baltazar (Goiás), Bé (Vila Nova) 25 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1993",
+    "code": "90C0609DA580F574EB2C70F776DD572F",
+    "campeao": "Vila Nova",
+    "vice": "Goiás",
+    "inicio": "-",
+    "artilheiro": "Bé (Vila Nova) 29 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1992",
+    "code": "83D4E21E113569BE628F0EA0FE70B864",
+    "campeao": "Goiatuba",
+    "vice": "Goiás",
+    "inicio": "-",
+    "artilheiro": "Ronaldo (Goiás) 23 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1991",
+    "code": "8E3E32D143164F2897DA5A80EF98F57B",
+    "campeao": "Goiás",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Túlio Maravilha (Goiás) 18 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1990",
+    "code": "4C070804B5DDE3EB40200A51D9A71DC9",
+    "campeao": "Goiás",
+    "vice": "Mineiros",
+    "inicio": "-",
+    "artilheiro": "Agnaldo (Goiás) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1989",
+    "code": "8E9F7B8E133E1DE548BA1EB29026B13E",
+    "campeao": "Goiás",
+    "vice": "Vila Nova",
+    "inicio": "-",
+    "artilheiro": "Valdeir (Atlético) 18 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1988",
+    "code": "22C862C61424BC9F2C6F60168D673F52",
+    "campeao": "Atlético",
+    "vice": "Goiás",
+    "inicio": "-",
+    "artilheiro": "Sabará (Goiás) 18 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1987",
+    "code": "BF07754272B0935A2B1901E335995DD6",
+    "campeao": "Goiás",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Ivo (Anapolina) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1986",
+    "code": "2EEF60995F25F2336FC90A2FF15A1507",
+    "campeao": "Goiás",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Valdir Dias (Itumbiara) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1985",
+    "code": "84FACC26EA7E847C26EF32F79055D19F",
+    "campeao": "Atlético",
+    "vice": "Goiás",
+    "inicio": "-",
+    "artilheiro": "Bill (Atlético) 24 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1984",
+    "code": "28D94856F6924E7AD47347727D875E34",
+    "campeao": "Vila Nova",
+    "vice": "Goiânia",
+    "inicio": "Atlético",
+    "artilheiro": "Zé Henrique (Vila Nova) 09 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1983",
+    "code": "91F6B61576C9D433BDBF38A8B0609270",
+    "campeao": "Goiás",
+    "vice": "Anapolina",
+    "inicio": "-",
+    "artilheiro": "Cacau (Goiás), Valmir Cambalhota (Goiânia) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1982",
+    "code": "AEAA90B60C270CC45B8BEEC288F3AFA0",
+    "campeao": "Vila Nova",
+    "vice": "Goiás",
+    "inicio": "-",
+    "artilheiro": "Tatau (Atlético) 21 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1981",
+    "code": "60382A0C9A4C42A79194B9EB4C822998",
+    "campeao": "Goiás",
+    "vice": "Anapolina",
+    "inicio": "-",
+    "artilheiro": "Zé Amaro (Anápolis) 27 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1980",
+    "code": "DFAE3988D8E6636B671B05139E12DB3E",
+    "campeao": "Vila Nova",
+    "vice": "Goiás",
+    "inicio": "-",
+    "artilheiro": "Zé Henrique (Vila Nova) 18 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1979",
+    "code": "641908DDC63A0C89983938502A837947",
+    "campeao": "Vila Nova",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Divino (Anápolis) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1978",
+    "code": "9114E8C83439419CEBE5C71F91F5F381",
+    "campeao": "Vila Nova",
+    "vice": "Goiás",
+    "inicio": "-",
+    "artilheiro": "Baltazar (Atlético) 31 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1977",
+    "code": "333229600836A7AA927FDBF471EEA1BF",
+    "campeao": "Vila Nova",
+    "vice": "Goiás",
+    "inicio": "-",
+    "artilheiro": "Marco Antônio (Goiás) 17 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1976",
+    "code": "3840053CF3AC4023CA046C5D1803B1B5",
+    "campeao": "Goiás",
+    "vice": "Goiânia",
+    "inicio": "-",
+    "artilheiro": "Lincoln (Goiás) 18 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1975",
+    "code": "4C234F1F6A33D7B422541794DA19C6FB",
+    "campeao": "Goiás",
+    "vice": "Goiânia",
+    "inicio": "-",
+    "artilheiro": "Zé Maria (Vila Nova) 08 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1974",
+    "code": "09E40CA11BA3EF97439A0364F82844CB",
+    "campeao": "Goiânia",
+    "vice": "Goiás",
+    "inicio": "Goiás",
+    "artilheiro": "Lincoln (Goiás) 18 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1973",
+    "code": "95C65B4223358EE368254B214AA7C834",
+    "campeao": "Vila Nova",
+    "vice": "Goiás",
+    "inicio": "-",
+    "artilheiro": "Lincoln (Goiás) 18 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1972",
+    "code": "B0214F8D5E68327EF308562F0FA1AB0C",
+    "campeao": "Goiás",
+    "vice": "Atlético",
+    "inicio": "Vila Nova",
+    "artilheiro": "Dádi (Atlético) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1971",
+    "code": "758468191A9920F08BAE0F5AF7B3C56D",
+    "campeao": "Goiás",
+    "vice": "Vila Nova",
+    "inicio": "-",
+    "artilheiro": "Lindemberg (Campinas) e Carlos Ramos (Goiânia) 9 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1970",
+    "code": "4F9D0219C4B77018E6EE3366A6B0169C",
+    "campeao": "Atlético",
+    "vice": "Goiânia",
+    "inicio": "Atlético",
+    "artilheiro": "Dádi (Atlético) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1969",
+    "code": "05BBEA70EFFADB3331E6EFFE16729BA5",
+    "campeao": "Vila Nova",
+    "vice": "CRAC",
+    "inicio": "-",
+    "artilheiro": "Toninho Índio (CRAC) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1968",
+    "code": "97F759F29F960F3EE9F06CDF5758E630",
+    "campeao": "Goiânia",
+    "vice": "Anápolis",
+    "inicio": "-",
+    "artilheiro": "Waldeir (Goiânia) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1967",
+    "code": "BC16E823882E6ED459FC1B4A5A70C113",
+    "campeao": "CRAC",
+    "vice": "Atlético Vila Nova (*) Dividido",
+    "inicio": "Goiânia",
+    "artilheiro": "Toninho Índio (CRAC) 17 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1966",
+    "code": "F161B8CFA2A6985979E756D45E7EB841",
+    "campeao": "Goiás",
+    "vice": "-",
+    "inicio": "Anápolis",
+    "artilheiro": "Nélson Parrila (Anápolis) 17 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1965",
+    "code": "95002B6DC9A03290269D66B834AD644D",
+    "campeao": "Anápolis",
+    "vice": "-",
+    "inicio": "Vila Nova",
+    "artilheiro": "Nélson Parrila (Anápolis) 16 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1964",
+    "code": "D120D6DA08C14561DC59C014BBEDD84C",
+    "campeao": "Atlético",
+    "vice": "Goiás",
+    "inicio": "Vila Nova",
+    "artilheiro": "Líbano (Inhumas) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1963",
+    "code": "CD78C5A9B3B33386C4E2437166FDBD7F",
+    "campeao": "Vila Nova",
+    "vice": "Inhumas",
+    "inicio": "-",
+    "artilheiro": "Waltercides (Campineira) 19 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1962",
+    "code": "A58F14814CAAE43F9B93686D23C94A55",
+    "campeao": "Vila Nova",
+    "vice": "Santa Rita",
+    "inicio": "Atlético",
+    "artilheiro": "Líbano (Inhumas) 18 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1961",
+    "code": "200E47FA77D5D198C38D56CC0B0D630D",
+    "campeao": "Vila Nova",
+    "vice": "Atlético",
+    "inicio": "Campineira",
+    "artilheiro": "Gibrair (Vila Nova) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1960",
+    "code": "8BE1FDC944CE5E121E5DF8496FC5971F",
+    "campeao": "Goiânia",
+    "vice": "-",
+    "inicio": "Goiás",
+    "artilheiro": "Laílson (Goiânia) 10 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1959",
+    "code": "DF5CEA8432EC90BA4966F430FFF568D2",
+    "campeao": "Goiânia",
+    "vice": "Ipiranga",
+    "inicio": "-",
+    "artilheiro": "Élson (Goiânia) 5 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1958",
+    "code": "5B5B01EE639D13A6580606F7F70A4E70",
+    "campeao": "Goiânia",
+    "vice": "Atlético",
+    "inicio": "Goiás",
+    "artilheiro": "Orestes (Goiânia) 15 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1957",
+    "code": "28D455A8E5623D153EC9E7E3FE9EF52E",
+    "campeao": "América",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1956",
+    "code": "3EF6BCEA7DE4932557B72C66054F7EB4",
+    "campeao": "Goiânia",
+    "vice": "Goiás",
+    "inicio": "Atlético Goiás (*) Dividido",
+    "artilheiro": "Tão Segurado (Goiás) 22 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1955",
+    "code": "3E08A8ED1A81F4716A51ED7B145B1C72",
+    "campeao": "Atlético",
+    "vice": "Goiânia",
+    "inicio": "Goiás",
+    "artilheiro": "Fábio (Atlético) 21 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1954",
+    "code": "CE2F6CAF9E5465C5149E332C0E3E0E7E",
+    "campeao": "Goiânia",
+    "vice": "Atlético",
+    "inicio": "Goiânia",
+    "artilheiro": "Élson (Goiânia), Fábio André (União), Vitalino (Atlético) 05 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1953",
+    "code": "CB10D107D7059A7EE6106EDD1B499C78",
+    "campeao": "Goiânia",
+    "vice": "Goiás",
+    "inicio": "Goiânia",
+    "artilheiro": "Foca (Goiânia) 23 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1952",
+    "code": "B774A0BA2851B77723B91AD0133E46E5",
+    "campeao": "Goiânia",
+    "vice": "Atlético",
+    "inicio": "Atlético Goiânia (*) Dividido",
+    "artilheiro": "Foca (Goiânia) 20 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1951",
+    "code": "34D878ECB4F9B6B524DD22215061D91F",
+    "campeao": "Goiânia",
+    "vice": "-",
+    "inicio": "Goiás",
+    "artilheiro": "Foca (Goiânia) 28 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1950",
+    "code": "057109B23134C8D1AC544EC173FC29E5",
+    "campeao": "Goiânia",
+    "vice": "-",
+    "inicio": "Goiânia",
+    "artilheiro": "Élson (Goiânia) 18 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1949",
+    "code": "649EB1D97FCA1651981CEAF603212534",
+    "campeao": "Atlético",
+    "vice": "Goiânia",
+    "inicio": "-",
+    "artilheiro": "Tarzan (Atlético) 18 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1948",
+    "code": "17D8F01F458D679BB7ADC29CB3D5B090",
+    "campeao": "Goiânia",
+    "vice": "Atlético",
+    "inicio": "Goiás",
+    "artilheiro": "Tarzan (Atlético) 19 (21?) gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1947",
+    "code": "FD2C4E3CD290026389BCC5123342BE2C",
+    "campeao": "União Operária",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1946",
+    "code": "EF7A389E64B8A6A08C4DE1BAA08E89F5",
+    "campeao": "Goiânia",
+    "vice": "-",
+    "inicio": "Goiânia",
+    "artilheiro": "Tarzan (Vila Nova) 12 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1945",
+    "code": "8CB1A033B08C083B4D58025A443D3F06",
+    "campeao": "Goiânia",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "Mateba (Goiânia) 9 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Goiano",
+    "temporada": "1944",
+    "code": "A3B5CB21806E794EDABD5F560F128610",
+    "campeao": "Atlético",
+    "vice": "Goiânia",
+    "inicio": "Atlético",
+    "artilheiro": "Ari (Atlético) 8 gols",
+    "status": "Finalizado e sem pendências"
+   }
+  ]
+ },
+ "SC": {
+  "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=summary&lang=pt-br&name=BEBF5C38107C46CDB959D4FB47F8E97E71C98F249D0BE71B26EC3D9170D37371&state=SC&country=BR",
+  "linhas": [
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2026",
+    "code": "C4680CB4345F81C6C29DDBADC0A5B240",
+    "campeao": "Barra",
+    "vice": "Chapecoense",
+    "inicio": "-",
+    "artilheiro": "Nicolas (Criciúma) 6 gol",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2025",
+    "code": "D63FF44069A17AA5F19C3B7CF03BF21F",
+    "campeao": "Avaí",
+    "vice": "Chapecoense",
+    "inicio": "-",
+    "artilheiro": "Mário Sérgio (Chapecoense) 7 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2024",
+    "code": "3E737BB893946454A5983723C08F2BBE",
+    "campeao": "Criciúma",
+    "vice": "Brusque",
+    "inicio": "-",
+    "artilheiro": "Gabriel Poveda (Avaí) 8 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2023",
+    "code": "0413D3DD84B652B4BCA49F95F4A42AE3",
+    "campeao": "Criciúma",
+    "vice": "Brusque",
+    "inicio": "-",
+    "artilheiro": "Waguininho (Avaí), Fabinho (Criciúma), Adilson Bahia (Barra) 5 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2022",
+    "code": "768101F9918F8128EEE3B9C164FC5000",
+    "campeao": "Brusque",
+    "vice": "Camboriú",
+    "inicio": "-",
+    "artilheiro": "Alex Sandro (Brusque) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2021",
+    "code": "5D43B1EEF53E9969F3E88E132FC40185",
+    "campeao": "Avaí",
+    "vice": "Chapecoense",
+    "inicio": "-",
+    "artilheiro": "Perotti (Chapecoense) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2020",
+    "code": "EB8004EE8B848DC7593BAECFC396531D",
+    "campeao": "Chapecoense",
+    "vice": "Brusque",
+    "inicio": "-",
+    "artilheiro": "Edu (Brusque) 8 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2019",
+    "code": "63FC58342F7A539815A01C41F0752890",
+    "campeao": "Avaí",
+    "vice": "Chapecoense",
+    "inicio": "-",
+    "artilheiro": "Daniel Amorim (Avaí) 9 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2018",
+    "code": "B7116AACED78971E49BDF9E4076E38AF",
+    "campeao": "Figueirense",
+    "vice": "Chapecoense",
+    "inicio": "-",
+    "artilheiro": "Rafael Grampola (Joinville), Lima (Hercílio Luz) 9 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2017",
+    "code": "B0A28CAD4B9A8B1F512CC0B2E6A1864A",
+    "campeao": "Chapecoense",
+    "vice": "Avaí",
+    "inicio": "-",
+    "artilheiro": "Rentería (Atlético Tubarão), Jonatas Belusso (Brusque) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2016",
+    "code": "B30B23887AC0370F141E15A4EE7433ED",
+    "campeao": "Chapecoense",
+    "vice": "Joinville",
+    "inicio": "-",
+    "artilheiro": "Bruno Rangel (Chapecoense) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2015",
+    "code": "3FCF16842251D9FA3D6D1B0A9D3FB678",
+    "campeao": "Figueirense",
+    "vice": "Joinville",
+    "inicio": "-",
+    "artilheiro": "Vitinho (Guarani) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2014",
+    "code": "C08F7D4358267A12D5798E3A683D158E",
+    "campeao": "Figueirense",
+    "vice": "Joinville",
+    "inicio": "-",
+    "artilheiro": "Régis (Chapecoense) 8 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2013",
+    "code": "F095AF7477FF6C2B5B5E4965BFA7FA26",
+    "campeao": "Criciúma",
+    "vice": "Chapecoense",
+    "inicio": "-",
+    "artilheiro": "Rafael Costa (Metropolitano) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2012",
+    "code": "CA76EBBCC80AD6892CC68B7923ED1B83",
+    "campeao": "Avaí",
+    "vice": "Figueirense",
+    "inicio": "-",
+    "artilheiro": "Aloísio (Figueirense) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2011",
+    "code": "0CF4CA5ED68E7BD207039D2AB25E3C10",
+    "campeao": "Chapecoense",
+    "vice": "Criciúma",
+    "inicio": "-",
+    "artilheiro": "João Maria \"Lima\" (Joinville) 17 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2010",
+    "code": "33459012071003811F398E5A1E9D9E4F",
+    "campeao": "Avaí",
+    "vice": "Joinville",
+    "inicio": "-",
+    "artilheiro": "Willian (Figueirense) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2009",
+    "code": "B5E65F2D9899E42836314DCCC706028A",
+    "campeao": "Avaí",
+    "vice": "Chapecoense",
+    "inicio": "-",
+    "artilheiro": "Bruno Cazarine (Chapecoense) 17 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2008",
+    "code": "D2B72EE357116AF7463125B23E20DB08",
+    "campeao": "Figueirense",
+    "vice": "Criciúma",
+    "inicio": "-",
+    "artilheiro": "Vandinho (Avaí) 21 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2007",
+    "code": "CA523E589775E1AC6EB0112260EAAC83",
+    "campeao": "Chapecoense",
+    "vice": "Criciúma",
+    "inicio": "-",
+    "artilheiro": "Maurício Duarte (Hermann Aichinger) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2006",
+    "code": "DD95A571E5A162E42938338D22123465",
+    "campeao": "Figueirense",
+    "vice": "Joinville",
+    "inicio": "-",
+    "artilheiro": "Cícero (Figueirense) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2005",
+    "code": "ECFD4AFD0A01BDE9E0FF18A195D4FE23",
+    "campeao": "Criciúma",
+    "vice": "Hermann Aichinger",
+    "inicio": "-",
+    "artilheiro": "Rafael Paty (Hermann Aichinger) 9 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2004",
+    "code": "5BBF5C02E154A5A025BD8ACED6AC34C3",
+    "campeao": "Figueirense",
+    "vice": "Hermann Aichinger",
+    "inicio": "-",
+    "artilheiro": "Vicente (Caxias), Ricardo (Guarani) 6 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2003",
+    "code": "FA6D6974D1126BCE432CE168BBB2446A",
+    "campeao": "Figueirense",
+    "vice": "Caxias",
+    "inicio": "-",
+    "artilheiro": "Delmer (Criciúma) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2002",
+    "code": "8217E1155917ABBFDC635A19234EAE57",
+    "campeao": "Figueirense",
+    "vice": "Criciúma",
+    "inicio": "-",
+    "artilheiro": "Tiago Freitas (Hermann Aichinger) 10 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2001",
+    "code": "BC4E484A038413230E130A391EEADE4F",
+    "campeao": "Joinville",
+    "vice": "Criciúma",
+    "inicio": "-",
+    "artilheiro": "Mahicon Librelato (Criciúma) 21 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "2000",
+    "code": "9FB335273A265B2D5B498DD6929BE693",
+    "campeao": "Joinville",
+    "vice": "Marcílio Dias",
+    "inicio": "-",
+    "artilheiro": "Ézio (Figueirense) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1999",
+    "code": "7BB9645305037541CE892113C6F98B17",
+    "campeao": "Figueirense",
+    "vice": "Avaí",
+    "inicio": "-",
+    "artilheiro": "Genílson (Figueirense) 26 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1998",
+    "code": "3D8F6178262FEF271EA8160C8AFD0B66",
+    "campeao": "Criciúma",
+    "vice": "Tubarão FC",
+    "inicio": "-",
+    "artilheiro": "Rogério (Tubarão) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1997",
+    "code": "40C5B925D48A7FFFF76E9D7F156CC678",
+    "campeao": "Avaí",
+    "vice": "Tubarão FC",
+    "inicio": "-",
+    "artilheiro": "Luiz Carlos (Joinville), Jacaré (Avaí) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1996",
+    "code": "7C0BA90A8878E5B4442AC9328AB33B75",
+    "campeao": "Chapecoense",
+    "vice": "Joinville",
+    "inicio": "-",
+    "artilheiro": "Marcos Paulo (Joinville) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1995",
+    "code": "14031B9A40E6C86800C37C8E89EF482B",
+    "campeao": "Criciúma",
+    "vice": "Chapecoense",
+    "inicio": "-",
+    "artilheiro": "Paulo Rink (Chapecoense) 23 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1994",
+    "code": "E500004FE384D13C07D060B4198D2505",
+    "campeao": "Figueirense",
+    "vice": "Criciúma",
+    "inicio": "-",
+    "artilheiro": "Alaor (Juventus) 21 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1993",
+    "code": "DC2DE6F12CF3859E95AE7894A91A1106",
+    "campeao": "Criciúma",
+    "vice": "Figueirense",
+    "inicio": "-",
+    "artilheiro": "Severino Barbosa (Concórdia) 23 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1992",
+    "code": "A3F1967FD68A5E9C75692D93C1A35D90",
+    "campeao": "Brusque",
+    "vice": "Avaí",
+    "inicio": "-",
+    "artilheiro": "Zé Mello (Internacional) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1991",
+    "code": "42446B9E23B0A7C0AB777E6C30457FC0",
+    "campeao": "Criciúma",
+    "vice": "Chapecoense",
+    "inicio": "-",
+    "artilheiro": "Toto (Juventus) 19 (23?) gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1990",
+    "code": "57103D8059759FCDC94C0C3169338B8C",
+    "campeao": "Criciúma",
+    "vice": "Joinville",
+    "inicio": "-",
+    "artilheiro": "Soares (Criciúma) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1989",
+    "code": "2675FDF226488CC8372ACFD199D323E9",
+    "campeao": "Criciúma",
+    "vice": "Joinville",
+    "inicio": "-",
+    "artilheiro": "Nardela (Joinville) 19 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1988",
+    "code": "9E2060365C6E26CB7AD3EFD3B74ED6C0",
+    "campeao": "Avaí",
+    "vice": "Criciúma",
+    "inicio": "-",
+    "artilheiro": "Joel (Marcílio Dias) 18 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1987",
+    "code": "3A672A4CE612E87AD5F70A6D39B044CF",
+    "campeao": "Joinville",
+    "vice": "Criciúma",
+    "inicio": "-",
+    "artilheiro": "Ronaldo (Chapecoense) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1986",
+    "code": "DCFD62BCB39EE2D7069F050DBDDF1862",
+    "campeao": "Criciúma",
+    "vice": "Marcílio Dias",
+    "inicio": "-",
+    "artilheiro": "Wagner (Joinville) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1985",
+    "code": "E137FFACDE8C2F6C4C6ED3F8A14A1D85",
+    "campeao": "Joinville",
+    "vice": "Avaí",
+    "inicio": "-",
+    "artilheiro": "Jorge Veras (Criciúma) 21 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1984",
+    "code": "BA00021539BC78EBB5CDEB81556F3838",
+    "campeao": "Joinville",
+    "vice": "Figueirense",
+    "inicio": "-",
+    "artilheiro": "Paulinho Cascavel (Joinville) 27 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1983",
+    "code": "9A50BA59851715BD794F826930C735D0",
+    "campeao": "Joinville",
+    "vice": "Figueirense",
+    "inicio": "-",
+    "artilheiro": "Albeneir (Figueirense) 23 (24?) gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1982",
+    "code": "9B099E08DD85D7178CA79DA978120F39",
+    "campeao": "Joinville",
+    "vice": "Criciúma",
+    "inicio": "-",
+    "artilheiro": "Paulinho Cascavel (Criciúma) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1981",
+    "code": "73026E75E169B0A8EDA2C13CCEAC0BA5",
+    "campeao": "Joinville",
+    "vice": "Criciúma",
+    "inicio": "-",
+    "artilheiro": "Zé Carlos Paulista (Joinville) 18 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1980",
+    "code": "57743E69BA9D489770FDA31402E67AB7",
+    "campeao": "Joinville",
+    "vice": "Criciúma",
+    "inicio": "-",
+    "artilheiro": "Nunes (Rio do Sul) 25 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1979",
+    "code": "59262AA01B2F508A1431B90AF405AE2C",
+    "campeao": "Joinville",
+    "vice": "Figueirense",
+    "inicio": "-",
+    "artilheiro": "Jorge Santos (Chapecoense) 23 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1978",
+    "code": "2C1ADF358C2D1888F28012DFF63551BE",
+    "campeao": "Joinville",
+    "vice": "Chapecoense",
+    "inicio": "-",
+    "artilheiro": "Ademir (Criciúma) 19 gols (incluindo os jogos cancelados)",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1977",
+    "code": "39DE678E9D23CB60AA6F6B74DFC3103A",
+    "campeao": "Chapecoense",
+    "vice": "Avaí",
+    "inicio": "-",
+    "artilheiro": "Ademir (Comerciário) 27 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1976",
+    "code": "1177C10EEDCDF7CC3B2C8E843B5AF107",
+    "campeao": "Joinville",
+    "vice": "Juventus(RS)",
+    "inicio": "-",
+    "artilheiro": "Fontan (Joinville) e Tonho (Joinville) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1975",
+    "code": "89536798CF5C683A76AD814D47FCAFCE",
+    "campeao": "Avaí",
+    "vice": "Figueirense",
+    "inicio": "-",
+    "artilheiro": "Juti (Avaí) 28 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1974",
+    "code": "AD45150E71AF03AD7C537143D8B3165E",
+    "campeao": "Figueirense",
+    "vice": "Internacional",
+    "inicio": "-",
+    "artilheiro": "Marcos Cavalo (Figueirense) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1973",
+    "code": "4B2896B69D9FEBC0BEBE2E03D974A14F",
+    "campeao": "Avaí",
+    "vice": "Juventus(RS)",
+    "inicio": "-",
+    "artilheiro": "Toninho (Avaí) 16 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1972",
+    "code": "9B671B212C939F90FA0F568D1191EB24",
+    "campeao": "Figueirense",
+    "vice": "Avaí",
+    "inicio": "-",
+    "artilheiro": "Marcos (América) 20 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1971",
+    "code": "BA3233AAD8400E27FAD43380C77BAC35",
+    "campeao": "América",
+    "vice": "Caxias",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1970",
+    "code": "FFA88D725479C039529B12723CDB1279",
+    "campeao": "Ferroviário",
+    "vice": "Olímpico",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1969",
+    "code": "EAA2EC1FED9344F3D4214D14EBAA2F0C",
+    "campeao": "Metropol",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1968",
+    "code": "FE37E5A418B3FA534133CC6ED87395B1",
+    "campeao": "Comerciário",
+    "vice": "Caxias",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1967",
+    "code": "184E7E8AF07D7419696AA3F718ED6DDD",
+    "campeao": "Metropol",
+    "vice": "Marcílio Dias",
+    "inicio": "-",
+    "artilheiro": "Valdomiro (Comerciário) 18 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1966",
+    "code": "CFAB53AFD72CE416C13453A9C63D5CD2",
+    "campeao": "Perdigão",
+    "vice": "Comercial Metropol (*) Dividido",
+    "inicio": "-",
+    "artilheiro": "Norberto Hoppe (Caxias) 33 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1965",
+    "code": "E7CD2FF17DE61B7DCE78FE653FAD79BB",
+    "campeao": "Internacional",
+    "vice": "Metropol",
+    "inicio": "-",
+    "artilheiro": "Idézio (Metropol) 24 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1964",
+    "code": "19C0FA7EA38FC8C878ABC88CDA5C9183",
+    "campeao": "Olímpico",
+    "vice": "Hercílio Luz Internacional (*) Dividido",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1963",
+    "code": "F5E8DCECFAC98DE936F9E3E47FB08DE2",
+    "campeao": "Marcílio Dias",
+    "vice": "Almirante Barroso",
+    "inicio": "-",
+    "artilheiro": "Cavalazzi (Avaí) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1962",
+    "code": "794A97EBA3D71221B2D83BDBCE6CDBCF",
+    "campeao": "Metropol",
+    "vice": "Marcílio Dias",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1961",
+    "code": "50290325B80F63814397754804837B37",
+    "campeao": "Metropol",
+    "vice": "Marcílio Dias",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1960",
+    "code": "7EE0FCA863F7CA49768C5647A126CCDE",
+    "campeao": "Metropol",
+    "vice": "Caxias Marcílio Dias (*) Dividido",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1959",
+    "code": "026FA5E1162A1A20137871A1E2455574",
+    "campeao": "Paula Ramos",
+    "vice": "Caxias",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1958",
+    "code": "2907326E0B4CEB1F884758BDBF44E67E",
+    "campeao": "Hercílio Luz",
+    "vice": "Carlos Renaux",
+    "inicio": "-",
+    "artilheiro": "Petrusky (Carlos Renaux) 20 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1957",
+    "code": "EFDA807B0EC1DC2277EF6E32B3EC8CFF",
+    "campeao": "Hercílio Luz",
+    "vice": "Carlos Renaux",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1956 (LEPF)",
+    "code": "634983AC9B02910F9872E80C43DDEB24",
+    "campeao": "Paysandu",
+    "vice": "América",
+    "inicio": "Caxias",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1956 (Final)",
+    "code": "733F20F69492817A491F414FC5462AA7",
+    "campeao": "Operário",
+    "vice": "Paysandu",
+    "inicio": "-",
+    "artilheiro": "Den (Operário) 13 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1956 (FCF)",
+    "code": "6BFE065B2CCF31D2067735394BCA7FFB",
+    "campeao": "Operário",
+    "vice": "Paula Ramos",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1955",
+    "code": "F4BDBA704727530BC88F9A5892C418A7",
+    "campeao": "Caxias",
+    "vice": "Palmeiras",
+    "inicio": "-",
+    "artilheiro": "Didi (Caxias) 6 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1954",
+    "code": "DEA3D210BFCDF6E68888E9C4DB4AFD5B",
+    "campeao": "Caxias",
+    "vice": "Ferroviário",
+    "inicio": "-",
+    "artilheiro": "Juarez (Caxias) 18 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1953",
+    "code": "27AB4ACEAE725A0991B08F70AB7D013E",
+    "campeao": "Carlos Renaux",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "Otávio (Carlos Renaux) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1952",
+    "code": "1D40CD003029AAE0D37196666B8B337A",
+    "campeao": "América",
+    "vice": "Carlos Renaux",
+    "inicio": "-",
+    "artilheiro": "Renê (América) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1951",
+    "code": "20DB3B2DEF947FFC0AE40D1E00956921",
+    "campeao": "América",
+    "vice": "Avaí",
+    "inicio": "-",
+    "artilheiro": "Bastinho (América) 9 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1950",
+    "code": "17C85B5BD14034F5BB3029A1864E16EF",
+    "campeao": "Carlos Renaux",
+    "vice": "Figueirense",
+    "inicio": "-",
+    "artilheiro": "Gil (Figueirense) 6 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1949",
+    "code": "F152A272AE640AF6F0BF4080E213C10F",
+    "campeao": "Olímpico",
+    "vice": "Avaí",
+    "inicio": "-",
+    "artilheiro": "Juarez (Olímpico), Nicolau (Olímpico) 9 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1948",
+    "code": "88F7AF85F98E961B40DC919008B130C2",
+    "campeao": "América",
+    "vice": "Paula Ramos",
+    "inicio": "-",
+    "artilheiro": "Zabot (América) 8 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1947",
+    "code": "58DAEB34AFD527E3A9129AC49BE08A05",
+    "campeao": "América",
+    "vice": "Palmeiras",
+    "inicio": "-",
+    "artilheiro": "Nicácio (América) 5 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1946",
+    "code": "62EA722198523303745C7339D30A28FA",
+    "campeao": "-",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Não realizado"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1945",
+    "code": "86C4224D94187F8C4A0F1837D4511E49",
+    "campeao": "Avaí",
+    "vice": "Caxias",
+    "inicio": "-",
+    "artilheiro": "Saul (Avaí) 6 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1944",
+    "code": "48BB11796B2A242CFA755C39E77D8E11",
+    "campeao": "Avaí",
+    "vice": "Marcílio Dias",
+    "inicio": "-",
+    "artilheiro": "Felipinho (Avaí), Teixeirinha (Palmeiras) 9 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1943",
+    "code": "6AF2CB7C84609518095AA5AFB36F1963",
+    "campeao": "Avaí",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "Saul (Avaí) 6 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1942",
+    "code": "A9354FFE9AC249D26F2D41095D8C1911",
+    "campeao": "Avaí",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "Saul (Avaí), Brálio (Avaí), Dirceu (Sport Brusquense), Foguinho (Hercílio Luz) 3 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1941",
+    "code": "D4E6D82BB4B96115CE38C46E19D29C91",
+    "campeao": "Figueirense",
+    "vice": "Caxias",
+    "inicio": "-",
+    "artilheiro": "Nhonhô (Caxias) 6 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1940",
+    "code": "A67E49C0A3602FFE53BF2DF5DEDD0233",
+    "campeao": "Ypiranga",
+    "vice": "Avaí",
+    "inicio": "-",
+    "artilheiro": "Bujão (Ypiranga), Saul (Avaí) 3 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1939",
+    "code": "355B380AB66F7964F04FBF2A01207BFC",
+    "campeao": "Figueirense",
+    "vice": "Peri Ferroviário",
+    "inicio": "-",
+    "artilheiro": "Neri (Figueirense) 4 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1938",
+    "code": "1DDC88D1DD307F373B8AFA1157926F5B",
+    "campeao": "CIP",
+    "vice": "Atlético(SF)",
+    "inicio": "-",
+    "artilheiro": "Nhonhô (Atlético São Francisco) 5 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1937",
+    "code": "66C675477190B861240818981B70F469",
+    "campeao": "Figueirense",
+    "vice": "Caxias",
+    "inicio": "-",
+    "artilheiro": "Raul Schmindlin (Caxias), Otto (Caxias), Abreu (Pery) 2 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1936 (ACD)",
+    "code": "AB484A33C7EA482964DD806505192472",
+    "campeao": "Ypiranga",
+    "vice": "Pery",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1936",
+    "code": "3CDC08789F293F07AC73CA6DEA5113A9",
+    "campeao": "Figueirense",
+    "vice": "Íris",
+    "inicio": "Avaí",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1935 (ACD)",
+    "code": "E1BFAC69C70D0D555DE886EBA25C0112",
+    "campeao": "Caxias",
+    "vice": "América",
+    "inicio": "Caxias",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1935",
+    "code": "699FA64B96A6F8E0DE2AA60D6853EFEE",
+    "campeao": "Figueirense",
+    "vice": "Íris",
+    "inicio": "Atlético Catarinense",
+    "artilheiro": "Calico (Figueirense) 9 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1934",
+    "code": "36C6A3731DF37BD7FEC1769F08A53039",
+    "campeao": "Atlético Catarinense",
+    "vice": "Avaí Íris (*) Dividido",
+    "inicio": "Atlético Catarinense",
+    "artilheiro": "Leal (Atlético Catarinense) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1933",
+    "code": "FFD0D013BD579B7EFA36A6FA5C2195F3",
+    "campeao": "-",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Não concluído e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1932",
+    "code": "D49BB8DDCE48B58BD5A787CEDBD20DD9",
+    "campeao": "Figueirense",
+    "vice": "Brasil",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1931",
+    "code": "FF746E2D7B000600AFA12534B33DE7F1",
+    "campeao": "Lauro Müller",
+    "vice": "Caxias",
+    "inicio": "-",
+    "artilheiro": "Cylo (Caxias), Rebello (Lauro Müller) 2 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1930",
+    "code": "26C3345507DAB5A23FA7AA28F0B8BA27",
+    "campeao": "Avaí",
+    "vice": "Marcílio Dias",
+    "inicio": "-",
+    "artilheiro": "Periquito (Avaí) 3 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1929",
+    "code": "548CD92C3DF2A343B99175943516A38D",
+    "campeao": "Caxias",
+    "vice": "Adolpho Konder",
+    "inicio": "-",
+    "artilheiro": "Raul Schmidlin (Caxias) 3 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1928",
+    "code": "C2FF577AAC71B1E892355CC98CE85193",
+    "campeao": "Avaí",
+    "vice": "Brasil",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1927",
+    "code": "0E4B400BDCA61E05B7A39B88EC20870C",
+    "campeao": "Avaí",
+    "vice": "Brasil",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1926",
+    "code": "2B3ED4CA6D6FFEBA06C3FC1DE32ADAAD",
+    "campeao": "Avaí",
+    "vice": "Internato",
+    "inicio": "Avaí",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1925",
+    "code": "BD7FA0A5530C52DCADC3D940081F1B9D",
+    "campeao": "Externato",
+    "vice": "Avaí",
+    "inicio": "Avaí",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Catarinense",
+    "temporada": "1924",
+    "code": "D50D5B2C99690BB23FA74332A15F0FC1",
+    "campeao": "Avaí",
+    "vice": "Trabalhista",
+    "inicio": "Figueirense",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   }
+  ]
+ },
+ "BA": {
+  "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=summary&lang=pt-br&name=45E78272971CB8EB20754D7BA63942B6DCCECA2F2B4B24769214BAC7D19EE440&state=BA&country=BR",
+  "linhas": [
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2026",
+    "code": "D185B90F528F9FE42C9F3E48F35E3B56",
+    "campeao": "Bahia",
+    "vice": "Vitória",
+    "inicio": "-",
+    "artilheiro": "Tiago Recife (Jequié) 7 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2025",
+    "code": "D0B25DB95F9A821A0F9B0C478216F0D2",
+    "campeao": "Bahia",
+    "vice": "Vitória",
+    "inicio": "-",
+    "artilheiro": "Felipe Cardoso (Atlético), Flavinho (Jacuipense), Fabri, Janderson (Vitória) 4 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2024",
+    "code": "2F0E52C3559A75F42AEFE8ECCBAF8DEF",
+    "campeao": "Vitória",
+    "vice": "Bahia",
+    "inicio": "-",
+    "artilheiro": "Osvaldo, Alerrandro (Vitória) 5 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2023",
+    "code": "0EDF30A1882978218A70DF2FCA652AF5",
+    "campeao": "Bahia",
+    "vice": "Jacuipense",
+    "inicio": "-",
+    "artilheiro": "Everaldo (Bahia), Cesinha (Itabuna) 6 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2022",
+    "code": "DB257477E2509A096BEA792FE73A94A2",
+    "campeao": "Atlético",
+    "vice": "Jacuipense",
+    "inicio": "-",
+    "artilheiro": "Miller (Atlético) 6 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2021",
+    "code": "91BAE27C34CBF416BC22A399431FCD48",
+    "campeao": "Atlético",
+    "vice": "Bahia de Feira",
+    "inicio": "-",
+    "artilheiro": "Ronan (Atlético) 5 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2020",
+    "code": "1EF8D0214249233954F6047D2138EDB6",
+    "campeao": "Bahia",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Marcelo Nicácio (Fluminense) 8 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2019",
+    "code": "E7F1247796D5B658F8E6714203C15026",
+    "campeao": "Bahia",
+    "vice": "Bahia de Feira",
+    "inicio": "-",
+    "artilheiro": "João Neto (Atlético) 8 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2018",
+    "code": "DC2952ED1D4518D2B3721148E5D93E6B",
+    "campeao": "Bahia",
+    "vice": "Vitória",
+    "inicio": "-",
+    "artilheiro": "Neilton (Vitória) 7 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2017",
+    "code": "BBFFCC5BA10C8AC8A16FB611677266B5",
+    "campeao": "Vitória",
+    "vice": "Bahia",
+    "inicio": "-",
+    "artilheiro": "Marclei (Bahia de Feira), André Lima (Vitória) 7 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2016",
+    "code": "43FA03BA74DE2C3334279BC7C912743F",
+    "campeao": "Vitória",
+    "vice": "Bahia",
+    "inicio": "-",
+    "artilheiro": "Nino Guerreiro (Juazeirense) 6 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2015",
+    "code": "9B6CE3F597170A599980FC2F8DAE2B40",
+    "campeao": "Bahia",
+    "vice": "Vitória da Conquista",
+    "inicio": "-",
+    "artilheiro": "Kieza (Bahia) 8 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2014",
+    "code": "D60C38108A68376612AE5B56AA13A436",
+    "campeao": "Bahia",
+    "vice": "Vitória",
+    "inicio": "-",
+    "artilheiro": "Tiago Alagoano (Jacuipense) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2013",
+    "code": "9B57788352542E8D75874B4916A4495C",
+    "campeao": "Vitória",
+    "vice": "Bahia",
+    "inicio": "-",
+    "artilheiro": "Rômulo (Bahia de Feira) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2012",
+    "code": "CC7D8EF9AD260DEADA8EF8E55FA29273",
+    "campeao": "Bahia",
+    "vice": "Vitória",
+    "inicio": "-",
+    "artilheiro": "Neto Baiano (Vitória) 27 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2011",
+    "code": "ABCEB2BC3C05B4534C072FCEC51C294F",
+    "campeao": "Bahia de Feira",
+    "vice": "Vitória",
+    "inicio": "Bahia de Feira",
+    "artilheiro": "Geovanni (Vitória), Sassá (Ipitanga) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2010",
+    "code": "23A127D70A81C885523E3FD01E4E39D9",
+    "campeao": "Vitória",
+    "vice": "Bahia",
+    "inicio": "-",
+    "artilheiro": "Sassá (Ipitanga) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2009",
+    "code": "5A3ADCAD4A8C561380C3BA74DE6CD3A0",
+    "campeao": "Vitória",
+    "vice": "Bahia",
+    "inicio": "-",
+    "artilheiro": "Neto Baiano (Vitória) 14 (ou 18) gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2008",
+    "code": "85AFE08AF55F1A8A98EAE3A6111043CF",
+    "campeao": "Vitória",
+    "vice": "Bahia",
+    "inicio": "-",
+    "artilheiro": "Souza (Flu), Tatu (Vitória da Conquista) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2007",
+    "code": "3780A93163837D8730E95640466DC8C8",
+    "campeao": "Vitória",
+    "vice": "Bahia",
+    "inicio": "-",
+    "artilheiro": "Índio (Vitória) 26 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2006",
+    "code": "3EEB3B76B980FBDFB49C75C0B26F312E",
+    "campeao": "Colo Colo",
+    "vice": "Vitória",
+    "inicio": "-",
+    "artilheiro": "Ednei (Colo Colo) 23 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2005",
+    "code": "AA481541F3412D1803CA74281ADB041D",
+    "campeao": "Vitória",
+    "vice": "Bahia",
+    "inicio": "-",
+    "artilheiro": "Dill (Bahia) 9 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2004",
+    "code": "3A2831BB5DF91F18C08BA58AA0DB979C",
+    "campeao": "Vitória",
+    "vice": "Bahia",
+    "inicio": "-",
+    "artilheiro": "Gilmar (Vitória), Obina (Vitória) 6 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2003",
+    "code": "203B4552F167CE59C441A969890E8AEF",
+    "campeao": "Vitória",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "Nadson (Vitória), Renna (Catuense) 7 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2002",
+    "code": "946D0169EEFA99C1A76744D3D472BB3C",
+    "campeao": "Vitória",
+    "vice": "Fluminense",
+    "inicio": "-",
+    "artilheiro": "Fafá (Cruzeiro) 20 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2001",
+    "code": "B1871E8E520C296BD71E54105B59CB35",
+    "campeao": "Bahia",
+    "vice": "Juazeiro",
+    "inicio": "-",
+    "artilheiro": "Marcos Chaves (Camaçari) 17 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "2000",
+    "code": "A40F1D08B828C46D37EACE1CD51180E1",
+    "campeao": "Vitória",
+    "vice": "Bahia",
+    "inicio": "-",
+    "artilheiro": "Uéslei (Bahia) 19 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1999",
+    "code": "88F11D63469676671B9390FC610BDC96",
+    "campeao": "Bahia Vitória (*) Dividido",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "Petkovic (Vitória) 18 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1998",
+    "code": "7A7A5C13DF7ACEE8A31052FA03A05533",
+    "campeao": "Bahia",
+    "vice": "Vitória",
+    "inicio": "-",
+    "artilheiro": "Uéslei (Bahia) 17 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1997",
+    "code": "B8FC86C1428E285A681C64DFCD5E4967",
+    "campeao": "Vitória",
+    "vice": "Bahia",
+    "inicio": "-",
+    "artilheiro": "Agnaldo (Vitória) 15 (ou 14) gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1996",
+    "code": "52C9E27FE1961839DBE04AEFC867A1BF",
+    "campeao": "Vitória",
+    "vice": "Bahia",
+    "inicio": "-",
+    "artilheiro": "Adoílson (Vitória) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1995",
+    "code": "FD5879D8C3C6BC9DF7726A046C83F96B",
+    "campeao": "Vitória",
+    "vice": "Galícia",
+    "inicio": "-",
+    "artilheiro": "Ramón Menezes (Vitória) 25 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1994",
+    "code": "FB000F9C61DFE7DC8621EA1CB4982438",
+    "campeao": "Bahia",
+    "vice": "Vitória",
+    "inicio": "-",
+    "artilheiro": "Alex Alves (Vitória) 20 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1993",
+    "code": "FA1EDE64DABBB107178FC62C1A543649",
+    "campeao": "Bahia",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "Marcelo Ramos (Bahia) 22 (ou 23) gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1992",
+    "code": "65B8999008A928EDD70B34AC7D5B729A",
+    "campeao": "Vitória",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "Arturzinho (Vitória) 24 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1991",
+    "code": "F95A0EF726F7F33D56B321DE22B00ED1",
+    "campeao": "Bahia",
+    "vice": "Fluminense",
+    "inicio": "-",
+    "artilheiro": "Vandick (Bahia) 21 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1990",
+    "code": "C54DB3784A5BB95CD1ECAE311DFDE2AB",
+    "campeao": "Vitória",
+    "vice": "Fluminense",
+    "inicio": "-",
+    "artilheiro": "Marquinhos (Bahia) 8 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1989",
+    "code": "50DA40B07497359A26ACCDDD91945E30",
+    "campeao": "Vitória",
+    "vice": "Bahia",
+    "inicio": "-",
+    "artilheiro": "Vandick (Catuense) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1988",
+    "code": "FFE728E98ABB937AA33A97EF7638B04E",
+    "campeao": "Bahia",
+    "vice": "Vitória",
+    "inicio": "-",
+    "artilheiro": "Osmar (Bahia) 19 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1987",
+    "code": "225F0123B3B763DFCD3DFB10B9337CF3",
+    "campeao": "Bahia",
+    "vice": "AE Catuense",
+    "inicio": "-",
+    "artilheiro": "Vandick (Catuense) 18 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1986",
+    "code": "28039427D0A47D74A14BF9023E59FED7",
+    "campeao": "Bahia",
+    "vice": "AE Catuense",
+    "inicio": "-",
+    "artilheiro": "Cláudio Adão (Bahia) 27 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1985",
+    "code": "D8F176549AE6059420E8131C49697443",
+    "campeao": "Vitória",
+    "vice": "Bahia",
+    "inicio": "-",
+    "artilheiro": "Rick (Vitória) 22 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1984",
+    "code": "7AD9C29EEC572C71A61564EA2380C2CB",
+    "campeao": "Bahia",
+    "vice": "Leônico",
+    "inicio": "-",
+    "artilheiro": "Osni (Bahia), Ricky (Vitória) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1983",
+    "code": "9053B450EDFD17D7B11366E538BEC149",
+    "campeao": "Bahia",
+    "vice": "AE Catuense",
+    "inicio": "-",
+    "artilheiro": "Osni (Bahia) 23 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1982",
+    "code": "9401D442AA52976FF75743EDF2B92FF4",
+    "campeao": "Bahia",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "Léo Oliveira (Bahia) 19 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1981",
+    "code": "2043E14AC677E8C7D5C802FD9D43FAE4",
+    "campeao": "Bahia",
+    "vice": "Vitória",
+    "inicio": "-",
+    "artilheiro": "Beijoca (Catuense) 26 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1980",
+    "code": "A3278EE3185B9265C4D5C1D5B54ACA79",
+    "campeao": "Vitória",
+    "vice": "Galícia",
+    "inicio": "Vitória",
+    "artilheiro": "Beca (Itabuna) 20 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1979",
+    "code": "4E71C2ADFE0286C4B63A431B0195B7EC",
+    "campeao": "Bahia",
+    "vice": "Vitória",
+    "inicio": "Bahia",
+    "artilheiro": "Sena (Vitória) 25 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1978",
+    "code": "5C74B6FB399D79F0C6CA89ABDA567138",
+    "campeao": "Bahia",
+    "vice": "Leônico",
+    "inicio": "Leônico",
+    "artilheiro": "Douglas (Bahia) 21 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1977",
+    "code": "C46245D0101DEB07975384FABE477FF9",
+    "campeao": "Bahia",
+    "vice": "Botafogo",
+    "inicio": "-",
+    "artilheiro": "Sena (Vitória) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1976",
+    "code": "EE9EAC208FAB922B93B094461F6A6991",
+    "campeao": "Bahia",
+    "vice": "Vitória",
+    "inicio": "-",
+    "artilheiro": "Mickey (Bahia), Osni (Vitória) 26 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1975",
+    "code": "45701DAF8F9C11A5E0ECC22B18EFB646",
+    "campeao": "Bahia",
+    "vice": "Vitória",
+    "inicio": "Leônico",
+    "artilheiro": "Osni (Vitória) 19 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1974",
+    "code": "7A90770A3B5A9469EDB5F1FAEDE2AED8",
+    "campeao": "Bahia",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "Osni (Vitória) 17 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1973",
+    "code": "FC2ACC831549B58094DA974A96B6D0C4",
+    "campeao": "Bahia",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Douglas (Bahia) 17 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1972",
+    "code": "8EB4C19AB648B16EA6BA927C7C37000D",
+    "campeao": "Vitória",
+    "vice": "Bahia",
+    "inicio": "-",
+    "artilheiro": "João Daniel (Bahia) 13 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1971",
+    "code": "32D1AFE9C38E3318164A6CBA2FB652EF",
+    "campeao": "Bahia",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "Pinheirinho (Fluminense de Feira) 10 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1970",
+    "code": "D003A5CE3F43CDC1F10FB1BE14DBBE6C",
+    "campeao": "Bahia",
+    "vice": "Itabuna",
+    "inicio": "-",
+    "artilheiro": "Tanajura (Jequié) 22 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1969",
+    "code": "3BE62CFCE72D65785D52E529BF8336F3",
+    "campeao": "Fluminense",
+    "vice": "Bahia",
+    "inicio": "-",
+    "artilheiro": "Freitas (Fluminense de Feira) 24 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1968",
+    "code": "6AE4668504823C57AF415436396312C4",
+    "campeao": "Galícia",
+    "vice": "Fluminense",
+    "inicio": "-",
+    "artilheiro": "Carlinhos Gonsálves (Galícia) 16 (ou 17) gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1967",
+    "code": "8E6EE8985967097124DC5401D68EFE78",
+    "campeao": "Bahia",
+    "vice": "Galícia",
+    "inicio": "Bahia",
+    "artilheiro": "Carlinhos Gonsálves (Galícia) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1966",
+    "code": "C64E6DEFFCCFF982C4C47D0FDA523321",
+    "campeao": "Leônico",
+    "vice": "Vitória",
+    "inicio": "São Cristóvão",
+    "artilheiro": "Didico (Vitória) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1965",
+    "code": "8CEA933A836E0F6D19DC5DC33B6D10A1",
+    "campeao": "Vitória",
+    "vice": "Botafogo",
+    "inicio": "Leônico",
+    "artilheiro": "Dedé (Fluminense de Feira) 9 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1964",
+    "code": "835635930B61B8B88DB0EC4855F6F2F2",
+    "campeao": "Vitória",
+    "vice": "Bahia",
+    "inicio": "Bahia",
+    "artilheiro": "Didico (Vitória) e Jorge Bassu (Galícia) 14 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1963",
+    "code": "864F58545228B72506519F9AA789C804",
+    "campeao": "Fluminense",
+    "vice": "Bahia",
+    "inicio": "CF Ypiranga",
+    "artilheiro": "Mascote (Ypiranga) 14 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1962",
+    "code": "4378FB34D9D2A583F74644010C7D0ED5",
+    "campeao": "Bahia",
+    "vice": "-",
+    "inicio": "Bahia Botafogo (*) Dividido",
+    "artilheiro": "Hamilton (Bahia) 15 (ou 14) gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1961",
+    "code": "EEFAAC61344EDBCA0AA0B06C587BB463",
+    "campeao": "Bahia",
+    "vice": "Botafogo",
+    "inicio": "Vitória",
+    "artilheiro": "Alencar (Bahia) 14 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1960",
+    "code": "42804A1127C69989945AD9445FDD4291",
+    "campeao": "Bahia",
+    "vice": "Ypiranga",
+    "inicio": "Galícia",
+    "artilheiro": "Alencar (Bahia) 18 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1959",
+    "code": "DE4C1155EA1975437A1BD510E6E99A0A",
+    "campeao": "Bahia",
+    "vice": "Vitória",
+    "inicio": "Ypiranga",
+    "artilheiro": "Matos (Vitória) 15 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1958",
+    "code": "7CC712F9128FB7D51995F7E3B6FCE47E",
+    "campeao": "Bahia",
+    "vice": "Vitória",
+    "inicio": "Vitória",
+    "artilheiro": "Quarentinha (Fluminense) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1957",
+    "code": "CF0E53101721CC831CDA26CC7FDC1A42",
+    "campeao": "Vitória",
+    "vice": "Bahia",
+    "inicio": "Galícia",
+    "artilheiro": "Teotônio (Vitória) 16 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1956",
+    "code": "4C1376E43D2CADFC930C192F494AA11E",
+    "campeao": "Bahia",
+    "vice": "Fluminense",
+    "inicio": "Ypiranga",
+    "artilheiro": "Zague (Botafogo) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1955",
+    "code": "48073ADF80D7EDDECB6A1F6ACA6FF574",
+    "campeao": "Vitória",
+    "vice": "Bahia",
+    "inicio": "Vitória",
+    "artilheiro": "Zague (Botafogo) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1954",
+    "code": "1FE311A48BA48041ECC103F3ED9BD0A9",
+    "campeao": "Bahia",
+    "vice": "Botafogo",
+    "inicio": "Galícia",
+    "artilheiro": "Zague (Botafogo) 15 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1953",
+    "code": "195657EB3A2109D209E154D769D80EDB",
+    "campeao": "Vitória",
+    "vice": "Botafogo",
+    "inicio": "Vitória",
+    "artilheiro": "Juvenal (Vitória) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1952",
+    "code": "23FA7EB9F5987DF217CBD879D7CC1962",
+    "campeao": "Bahia",
+    "vice": "Ypiranga",
+    "inicio": "Botafogo",
+    "artilheiro": "Carlito (Bahia) 24 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1951",
+    "code": "4E245909233C153EC5BAB318825BED88",
+    "campeao": "Ypiranga",
+    "vice": "Vitória",
+    "inicio": "Bahia",
+    "artilheiro": "Carlito (Bahia), Juvenal (Vitória) 16 (17?) gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1950",
+    "code": "EA885B263EAD4EBEE625628A853019C5",
+    "campeao": "Bahia",
+    "vice": "Vitória",
+    "inicio": "Galícia",
+    "artilheiro": "Juvenal (Vitória), Antônio Mário (Ypiranga) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1949",
+    "code": "0C45B2FE0312980BCDF0C800AD0C5BDC",
+    "campeao": "Bahia",
+    "vice": "Ypiranga",
+    "inicio": "Vitória",
+    "artilheiro": "Isaltino (Bahia) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1948",
+    "code": "2A48E653868818A5D74BD3C6CA82085F",
+    "campeao": "Bahia",
+    "vice": "Galícia",
+    "inicio": "Botafogo",
+    "artilheiro": "Fabrine (Bahia), Airton (Galícia) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1947",
+    "code": "58426DC604FA50D9C7E2B2BB28327961",
+    "campeao": "Bahia",
+    "vice": "Vitória",
+    "inicio": "Ypiranga",
+    "artilheiro": "Pequeno (Ypiranga) 19 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1946",
+    "code": "4D5CE968E1322DA587C30DE933AA9F94",
+    "campeao": "Guarany",
+    "vice": "Ypiranga",
+    "inicio": "Galícia",
+    "artilheiro": "Pequeno (Ypiranga) 18 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1945",
+    "code": "48C541149F0CE7BE9DB0F1AB2D4F6CD5",
+    "campeao": "Bahia",
+    "vice": "Galícia",
+    "inicio": "Galícia",
+    "artilheiro": "Siri (Vitória), Toinho (Botafogo) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1944",
+    "code": "1366C59294127455FD19B0EC8785E2D6",
+    "campeao": "Bahia",
+    "vice": "Galícia",
+    "inicio": "Vitória",
+    "artilheiro": "Camerino (Bahia) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1943",
+    "code": "8BC0486837357B00CFCBABC5C1F9E9D2",
+    "campeao": "Galícia",
+    "vice": "Botafogo",
+    "inicio": "Vitória",
+    "artilheiro": "Siri (Vitória) 17 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1942",
+    "code": "F5C616C2B6CC6B7EDB3443AE724FBBDD",
+    "campeao": "Galícia",
+    "vice": "Vitória",
+    "inicio": "Vitória",
+    "artilheiro": "Palito (Galícia) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1941",
+    "code": "6E5E1A23B25F8B83422F3D4AD0E5789E",
+    "campeao": "Galícia",
+    "vice": "Bahia",
+    "inicio": "Vitória",
+    "artilheiro": "Palito (Bahia) 8 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1940",
+    "code": "E745EDF86271942327647707D7DF386C",
+    "campeao": "Bahia",
+    "vice": "Galícia Vitória (*) Dividido",
+    "inicio": "Botafogo",
+    "artilheiro": "Vareta (Bahia), Vevé (Galícia) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1939",
+    "code": "4FC299F4C3A6DC0F7F6BB7AA7372E7C1",
+    "campeao": "Ypiranga",
+    "vice": "Galícia",
+    "inicio": "Galícia",
+    "artilheiro": "Vareta (Bahia) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1938 (Extra)",
+    "code": "709DB8725C19C40720580DF825C37FF8",
+    "campeao": "Bahia",
+    "vice": "Galícia",
+    "inicio": "-",
+    "artilheiro": "Pedro Amorim (Bahia) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1938",
+    "code": "F0F1AFFBE1F821E338627B9396B9081A",
+    "campeao": "Botafogo",
+    "vice": "Ypiranga",
+    "inicio": "Bahia",
+    "artilheiro": "Vareta (Bahia) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1937",
+    "code": "601A2553D8DD06201F5A388322B2E867",
+    "campeao": "Galícia",
+    "vice": "Ypiranga",
+    "inicio": "Bahia",
+    "artilheiro": "Palito (Galícia) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1936",
+    "code": "A200BAD56513D99E4EE3A66DD1EE87FA",
+    "campeao": "Bahia",
+    "vice": "Galícia",
+    "inicio": "Galícia",
+    "artilheiro": "Henrique (Botafogo) 18 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1935",
+    "code": "379087653CF37608FEAFE5644E7E9E2B",
+    "campeao": "Botafogo",
+    "vice": "Galícia",
+    "inicio": "Galícia",
+    "artilheiro": "Vareta (Galícia) 19 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1934",
+    "code": "B4492AC744B40391E62F1B2A6E7F2D96",
+    "campeao": "Bahia",
+    "vice": "Energia Circular",
+    "inicio": "Bahia",
+    "artilheiro": "Vareta (Galícia) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1933",
+    "code": "A43774964888311016ABFCE86AF5CFA2",
+    "campeao": "Bahia",
+    "vice": "Ypiranga",
+    "inicio": "Ypiranga",
+    "artilheiro": "Pelágio (Bahia) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1932",
+    "code": "AD9238F2CE672D31C5E8D89F805B9CC1",
+    "campeao": "Ypiranga",
+    "vice": "Botafogo",
+    "inicio": "Bahia",
+    "artilheiro": "Nezinho (Democrata) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1931",
+    "code": "FAAEB44CC0389D29777D49AD9D31C9B8",
+    "campeao": "Bahia",
+    "vice": "Botafogo Ypiranga (*) Dividido",
+    "inicio": "Bahia",
+    "artilheiro": "Marinheiro (Fluminense(S)) 8 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1930",
+    "code": "DA691050962F647E44DDD92631D3463F",
+    "campeao": "Botafogo",
+    "vice": "Fluminense(S)",
+    "inicio": "Fluminense(S)",
+    "artilheiro": "Manteiga (Botafogo) 9 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1929",
+    "code": "531FF7F3E942E28FF1BE1E271EF88B45",
+    "campeao": "Ypiranga",
+    "vice": "Botafogo",
+    "inicio": "Ypiranga",
+    "artilheiro": "Manteiga (Botafogo) 19 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1928",
+    "code": "F37315DA6798BCA3C7D68778822F1005",
+    "campeao": "Ypiranga",
+    "vice": "Bahiano de Tênis",
+    "inicio": "Associação",
+    "artilheiro": "Mário Seixas (Bahiano de Tênis) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1927",
+    "code": "2E706473104D52E19497BF1374F0BEE6",
+    "campeao": "Bahiano de Tênis",
+    "vice": "Ypiranga",
+    "inicio": "Bahiano de Tênis",
+    "artilheiro": "Lago (Ypiranga) 17 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1926",
+    "code": "497961F7F56F93DE86A1DD820C95A3CF",
+    "campeao": "Botafogo",
+    "vice": "Ypiranga",
+    "inicio": "Vitória",
+    "artilheiro": "Vivi (Bahiano de Tênis) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1925",
+    "code": "125FE3D6332A2E931FF2CBEE1524913C",
+    "campeao": "Ypiranga",
+    "vice": "Associação",
+    "inicio": "Botafogo",
+    "artilheiro": "Astério (Botafogo) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1924",
+    "code": "C08909C648FDE7AA856721DF4C84B53F",
+    "campeao": "Associação",
+    "vice": "Bahiano de Tênis",
+    "inicio": "Botafogo",
+    "artilheiro": "Astério (Botafogo) 23 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1923",
+    "code": "AEFDAC8E3DD4BA8D3F38CE5E6E6E4403",
+    "campeao": "Botafogo",
+    "vice": "Associação",
+    "inicio": "Bahiano de Tênis",
+    "artilheiro": "Astério (Botafogo) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1922",
+    "code": "5C4BB48D250EC263F299F06865D95438",
+    "campeao": "Botafogo",
+    "vice": "Bahiano de Tênis",
+    "inicio": "Ypiranga",
+    "artilheiro": "Astério (Botafogo) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1921",
+    "code": "900A86FBA3263B5D738A81826E1156A6",
+    "campeao": "Ypiranga",
+    "vice": "Associação",
+    "inicio": "Yankee",
+    "artilheiro": "Todd (Associação Atlética) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1920",
+    "code": "623C1C4B91D3FE3CECF65AB37D52C704",
+    "campeao": "Ypiranga",
+    "vice": "Associação Fluminense(S) (*) Dividido",
+    "inicio": "Bahiano de Tênis",
+    "artilheiro": "Dois Lados (Ypiranga) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1919",
+    "code": "60F47AFC19289AE2BCB28AA0565D0BDB",
+    "campeao": "Botafogo",
+    "vice": "Fluminense(S)",
+    "inicio": "Ypiranga",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1918",
+    "code": "2C5C6C4801E82E0F2AE8D3E0083DEE5F",
+    "campeao": "Ypiranga",
+    "vice": "Botafogo Fluminense(S) (*) Dividido",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1917",
+    "code": "D94BB8BBEB875A24DA23FBE30D560011",
+    "campeao": "Ypiranga",
+    "vice": "Fluminense(S)",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1916 (LBST)",
+    "code": "DE3E10F6B9CD8E16183F0B8DDE365118",
+    "campeao": "República",
+    "vice": "Fluminense(S)",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1915 (LSB) (Extra)",
+    "code": "30ACF7392DCAC91F6E13141E08BE29E9",
+    "campeao": "Palmeiras(S)",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1915 (LSB)",
+    "code": "62DF1AE74BCD90FCC4EBAE1DF460DF7C",
+    "campeao": "Associação",
+    "vice": "Palmeiras(S)",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1915 (LBST)",
+    "code": "21B0FD122663CEEA369A3CF9FCD08B27",
+    "campeao": "Fluminense(S)",
+    "vice": "Ypiranga",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1914",
+    "code": "6760930F7E13D5C35C8633FF9CC5938F",
+    "campeao": "Internacional",
+    "vice": "Fluminense(S)",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1913",
+    "code": "71815C8487EF45ACECEAD92E6CD80D79",
+    "campeao": "Fluminense(S)",
+    "vice": "Internacional",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1912",
+    "code": "8160AA10BFC19C1C6E2D4206A881DCAB",
+    "campeao": "Athletico(S)",
+    "vice": "Vitória",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1911",
+    "code": "8DB203648186BB7ABBD2125BE4A6F1E6",
+    "campeao": "SC Bahia",
+    "vice": "Vitória",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1910",
+    "code": "5CC3638ABF24B90B106AB9D1A077BF3F",
+    "campeao": "Santos Dumont",
+    "vice": "São Paulo",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1909",
+    "code": "2E78F29053F28E8E85E3AF61FC018B11",
+    "campeao": "Vitória",
+    "vice": "Santos Dumont",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1908",
+    "code": "1DFDABE6920142A521EE024255029445",
+    "campeao": "Vitória",
+    "vice": "Santos Dumont",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1907",
+    "code": "34AA69B07E58EF371B5B76FDF9962A76",
+    "campeao": "São Salvador",
+    "vice": "Vitória",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1906",
+    "code": "E78DCC0B71CA7692E792C013E2709A13",
+    "campeao": "São Salvador",
+    "vice": "Vitória",
+    "inicio": "-",
+    "artilheiro": "Juvenal Tarquínio (Vitória) 7 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Baiano",
+    "temporada": "1905",
+    "code": "133A9FE64AAC7E43B3AA184FF2C022EC",
+    "campeao": "Internacional de Cricket",
+    "vice": "São Salvador",
+    "inicio": "-",
+    "artilheiro": "Stewart (Internacional de Cricket) 5 gols",
+    "status": "Finalizado e sem pendências"
+   }
+  ]
+ },
+ "PE": {
+  "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=summary&lang=pt-br&name=1B7344B00159440FC7D9303EF3CA442758A3AEE69963508E72AAC680C51EC74D&state=PE&country=BR",
+  "linhas": [
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2026-2027",
+    "code": "AFD6C7CFBFAAC248548BF501CEFD452E",
+    "campeao": "-",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Em andamento e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2026",
+    "code": "57C1D183BCBB7AB066E8BC5A90DABAD9",
+    "campeao": "Sport",
+    "vice": "Náutico",
+    "inicio": "-",
+    "artilheiro": "Paulo Sérgio (Náutico) 8 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2025",
+    "code": "CD2330FE2239FA3557CC6F3F7F875726",
+    "campeao": "Sport",
+    "vice": "Retrô",
+    "inicio": "-",
+    "artilheiro": "Pedro Maycon (Jaguar) 6 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2024",
+    "code": "CA6D0BCC0A6AB3E867F9853E7C285231",
+    "campeao": "Sport",
+    "vice": "Náutico",
+    "inicio": "-",
+    "artilheiro": "Giva (Retrô) 6 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2023",
+    "code": "6C08E114837C72532F3EB36EAEF33BB1",
+    "campeao": "Sport",
+    "vice": "Retrô",
+    "inicio": "-",
+    "artilheiro": "Luciano Juba (Sport), Emerson Galego (Petrolina) 6 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2022",
+    "code": "2B3A2FC62B42CFC9AE798E62C474A546",
+    "campeao": "Náutico",
+    "vice": "Retrô",
+    "inicio": "-",
+    "artilheiro": "Renato Henrique (Retrô) 7 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2021",
+    "code": "1932051CBA6CA862C845729E59634B11",
+    "campeao": "Náutico",
+    "vice": "Sport",
+    "inicio": "-",
+    "artilheiro": "Kieza (Náutico) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2020",
+    "code": "FD637DC1C4A111382816D27C911F7BE4",
+    "campeao": "Salgueiro",
+    "vice": "Santa Cruz",
+    "inicio": "-",
+    "artilheiro": "Pipico (Santa Cruz) 6 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2019",
+    "code": "FCDE5FC2766228A9B8128A256F5676D7",
+    "campeao": "Sport",
+    "vice": "Náutico",
+    "inicio": "-",
+    "artilheiro": "Hernane (Sport) 9 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2018",
+    "code": "80DEADC548CC606107D5B2917F6F3764",
+    "campeao": "Náutico",
+    "vice": "Central",
+    "inicio": "-",
+    "artilheiro": "Caxito (América) 8 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2017",
+    "code": "0ECD63C1D2539C50A4A42BF745D89190",
+    "campeao": "Sport",
+    "vice": "Salgueiro",
+    "inicio": "-",
+    "artilheiro": "Caxito (Afogados da Ingazeira) 9 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2016",
+    "code": "7B53C3F837DAD21D5AD153863BE036FE",
+    "campeao": "Santa Cruz",
+    "vice": "Sport",
+    "inicio": "-",
+    "artilheiro": "Ronaldo Alves (Náutico) 6 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2015",
+    "code": "85BBC10C1F5A4178BB15FEF33D56D978",
+    "campeao": "Santa Cruz",
+    "vice": "Salgueiro",
+    "inicio": "-",
+    "artilheiro": "Betinho (Santa Cruz), Elber (Sport) 5 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2014",
+    "code": "A04E5BE6B62052452CE19BAF3E002A8E",
+    "campeao": "Sport",
+    "vice": "Náutico",
+    "inicio": "-",
+    "artilheiro": "Léo Gamalho (Santa Cruz) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2013",
+    "code": "B4064552911199B54CD859558EEA9FC7",
+    "campeao": "Santa Cruz",
+    "vice": "Sport",
+    "inicio": "-",
+    "artilheiro": "Elton (Náutico) 17 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2012",
+    "code": "F241AB6CA4ED42410B8BBFC2387B2603",
+    "campeao": "Santa Cruz",
+    "vice": "Sport",
+    "inicio": "-",
+    "artilheiro": "Dênis Marques (Santa Cruz) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2011",
+    "code": "767611BCFF13112193705FE279FE6D9E",
+    "campeao": "Santa Cruz",
+    "vice": "Sport",
+    "inicio": "-",
+    "artilheiro": "Paulista (Porto) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2010",
+    "code": "653C176270E7C3157264CF26242DD1C2",
+    "campeao": "Sport",
+    "vice": "Náutico",
+    "inicio": "-",
+    "artilheiro": "Ciro (Sport) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2009",
+    "code": "BDCC43F94917D961DAA0F0F300574624",
+    "campeao": "Sport",
+    "vice": "Náutico",
+    "inicio": "-",
+    "artilheiro": "Marcelo Ramos (Santa Cruz) 19 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2008",
+    "code": "39802414AC38645F33854CD92DC68666",
+    "campeao": "Sport",
+    "vice": "Náutico",
+    "inicio": "-",
+    "artilheiro": "Geraldo (Náutico) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2007",
+    "code": "5C1DC29BD596875268F9C0D1D702A556",
+    "campeao": "Sport",
+    "vice": "Central",
+    "inicio": "-",
+    "artilheiro": "Marcelo Ramos (Santa Cruz) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2006",
+    "code": "1469DB1AF63739BCFE7562A9AD5082C7",
+    "campeao": "Sport",
+    "vice": "Santa Cruz",
+    "inicio": "-",
+    "artilheiro": "Calinhos Bala (Santa Cruz) 20 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2005",
+    "code": "B2A39300D699FB8A756C4FB40C79BFC4",
+    "campeao": "Santa Cruz",
+    "vice": "Náutico",
+    "inicio": "-",
+    "artilheiro": "Kuki (Náutico) 17 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2004",
+    "code": "C55006C88CA4EA32548296016ACFBB06",
+    "campeao": "Náutico",
+    "vice": "Santa Cruz",
+    "inicio": "-",
+    "artilheiro": "Kélson (Itacuruba) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2003",
+    "code": "2C27DAB9C82F86CBFC66C589291B4E2B",
+    "campeao": "Sport",
+    "vice": "Santa Cruz",
+    "inicio": "-",
+    "artilheiro": "Kuki (Náutico) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2002",
+    "code": "BE339E2128FB9E54EF7DF382B990B509",
+    "campeao": "Náutico",
+    "vice": "Santa Cruz",
+    "inicio": "-",
+    "artilheiro": "Júnior Amorim (Santa Cruz) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2001",
+    "code": "69F13F86C12F5B6BD002DBBA9923629B",
+    "campeao": "Náutico",
+    "vice": "Santa Cruz",
+    "inicio": "-",
+    "artilheiro": "Kuki (Náutico), Rodrigo Gral (Sport) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "2000",
+    "code": "06F0675FAB051D8C322E60026EFEC412",
+    "campeao": "Sport",
+    "vice": "Santa Cruz",
+    "inicio": "-",
+    "artilheiro": "Jaques (Sport) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1999",
+    "code": "6171CD89EF71163A82C3324CF134121A",
+    "campeao": "Sport",
+    "vice": "Santa Cruz",
+    "inicio": "-",
+    "artilheiro": "Leonardo (Sport) 24 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1998",
+    "code": "B65AAC21C81A1326AF662AC9E275E925",
+    "campeao": "Sport",
+    "vice": "Porto",
+    "inicio": "-",
+    "artilheiro": "Lêniton (Porto) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1997",
+    "code": "CD600E0166146B23F42AAD37660FE057",
+    "campeao": "Sport",
+    "vice": "Porto",
+    "inicio": "-",
+    "artilheiro": "Leonardo (Sport) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1996",
+    "code": "29DD60D90AF9ABC544B6E05DDE4C0247",
+    "campeao": "Sport",
+    "vice": "Santa Cruz",
+    "inicio": "-",
+    "artilheiro": "Róbson (Náutico) 19 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1995",
+    "code": "A56A71C7CB6ECAA87FA3B12A76757E8F",
+    "campeao": "Santa Cruz",
+    "vice": "Náutico",
+    "inicio": "-",
+    "artilheiro": "Luís Carlos (Santa Cruz) 27 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1994",
+    "code": "628A31081854E5037A97EB6A284AAD50",
+    "campeao": "Sport",
+    "vice": "Náutico",
+    "inicio": "-",
+    "artilheiro": "Joãozinho Potiguar (Santa Cruz) 20 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1993",
+    "code": "C0A9CCF9C5A733B40C657CC11B4208D6",
+    "campeao": "Santa Cruz",
+    "vice": "Náutico",
+    "inicio": "-",
+    "artilheiro": "Washington (Santa Cruz) 22 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1992",
+    "code": "78040EF9F83F7A4D132C673143C0CA33",
+    "campeao": "Sport",
+    "vice": "Náutico",
+    "inicio": "-",
+    "artilheiro": "Nivaldo (Náutico) 23 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1991",
+    "code": "3B0381C7AADAA9E9D2B9CA87FDD15F78",
+    "campeao": "Sport",
+    "vice": "Náutico",
+    "inicio": "-",
+    "artilheiro": "Moura (Sport) 26 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1990",
+    "code": "758CC887B09AC2F7F9E9560F27DB73B3",
+    "campeao": "Santa Cruz",
+    "vice": "Sport",
+    "inicio": "-",
+    "artilheiro": "Bizu (Náutico) 19 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1989",
+    "code": "A8EEE013FAAA7EC98B2470728D1D80D2",
+    "campeao": "Náutico",
+    "vice": "Santa Cruz",
+    "inicio": "-",
+    "artilheiro": "Bizu (Náutico) 31 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1988",
+    "code": "B646BE81377757837AFA53D99DA874DD",
+    "campeao": "Sport",
+    "vice": "Náutico",
+    "inicio": "-",
+    "artilheiro": "Sérgio China (Santa Cruz), Robertinho (Sport) 17 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1987",
+    "code": "7D59BEA850E863CDDC26A729DF4EB49C",
+    "campeao": "Santa Cruz",
+    "vice": "Sport",
+    "inicio": "-",
+    "artilheiro": "Dadinho (Santa Cruz) 19 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1986",
+    "code": "5932CED0DFD5BDB1399FCBE791D0E8F8",
+    "campeao": "Santa Cruz",
+    "vice": "Sport",
+    "inicio": "-",
+    "artilheiro": "Luís Carlos (Sport) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1985",
+    "code": "1B4B8FF0549A110F41332CB6EF26D170",
+    "campeao": "Náutico",
+    "vice": "Santa Cruz",
+    "inicio": "-",
+    "artilheiro": "Roberto (Santa Cruz) 17 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1984",
+    "code": "2391AC08F51576BB172F14729969EB84",
+    "campeao": "Náutico",
+    "vice": "Santa Cruz",
+    "inicio": "-",
+    "artilheiro": "Luís Carlos (Sport) 40 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1983",
+    "code": "22217B407BD4A261ECD25CF53814650D",
+    "campeao": "Santa Cruz",
+    "vice": "Náutico",
+    "inicio": "-",
+    "artilheiro": "Baiano (Náutico) 40 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1982",
+    "code": "932BD63982B75E14B8FAAAED112CBE20",
+    "campeao": "Sport",
+    "vice": "Náutico",
+    "inicio": "-",
+    "artilheiro": "Baiano (Náutico) 40 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1981",
+    "code": "E4EBB719458F2A3D001DE50E7395E1C1",
+    "campeao": "Sport",
+    "vice": "Náutico",
+    "inicio": "Atlético",
+    "artilheiro": "Baiano (Santa Cruz) 38 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1980",
+    "code": "C9BDD845D208C7B496F5D0CC681332A3",
+    "campeao": "Sport",
+    "vice": "Santa Cruz",
+    "inicio": "Náutico",
+    "artilheiro": "Sena (Santa Cruz) 23 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1979",
+    "code": "35EAB843A01583D0EA11900EE5EF3E2E",
+    "campeao": "Santa Cruz",
+    "vice": "Náutico",
+    "inicio": "Náutico",
+    "artilheiro": "Neinha (Santa Cruz) 24 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1978",
+    "code": "398A955087EA20049C28116C7D27E9CB",
+    "campeao": "Santa Cruz",
+    "vice": "Náutico",
+    "inicio": "Náutico",
+    "artilheiro": "Neinha (Santa Cruz) 24 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1977",
+    "code": "4367CFE812C476043EB7FEFE636D8406",
+    "campeao": "Sport",
+    "vice": "Náutico",
+    "inicio": "Sport",
+    "artilheiro": "Nunes (Santa Cruz) 23 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1976",
+    "code": "278D0E604B12B4BCD75FD9466B2FFB88",
+    "campeao": "Santa Cruz",
+    "vice": "Náutico",
+    "inicio": "Santa Cruz",
+    "artilheiro": "Dario (Sport) 30 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1975",
+    "code": "46E2110AA7ED307F31F165E2D32B59D5",
+    "campeao": "Sport",
+    "vice": "Náutico",
+    "inicio": "Náutico",
+    "artilheiro": "Dário (Sport) 32 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1974",
+    "code": "5DCCE41D5C52FF496F7FA26ADD819ABD",
+    "campeao": "Náutico",
+    "vice": "Santa Cruz",
+    "inicio": "Sport",
+    "artilheiro": "Jorge Mendonça (Náutico) e Zé Carlos (Santa Cruz) 24 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1973",
+    "code": "CC3ED251CE83788F93B23B9979BE7160",
+    "campeao": "Santa Cruz",
+    "vice": "Sport",
+    "inicio": "Central",
+    "artilheiro": "Luciano Veloso (Santa Cruz) 25 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1972",
+    "code": "DDB77E6D9F13AFDC6EAEDA39C33A3A7C",
+    "campeao": "Santa Cruz",
+    "vice": "Sport",
+    "inicio": "Santa Cruz",
+    "artilheiro": "Fernando Santana (Santa Cruz) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1971",
+    "code": "84653804C75CC94051D954D84B4D7330",
+    "campeao": "Santa Cruz",
+    "vice": "Sport",
+    "inicio": "Santa Cruz",
+    "artilheiro": "Duda (Sport) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1970",
+    "code": "F160E4AEC001F453F74D76ED91CDDB1C",
+    "campeao": "Santa Cruz",
+    "vice": "Náutico",
+    "inicio": "América",
+    "artilheiro": "Fernando Santana (Santa Cruz) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1969",
+    "code": "8D1C56758B1AB94C7D06A0BE218F26E5",
+    "campeao": "Santa Cruz",
+    "vice": "Sport",
+    "inicio": "Santa Cruz",
+    "artilheiro": "Fernando Santana (Santa Cruz) 23 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1968",
+    "code": "D2387AC6C38BBBAFC49E57C1BF03E968",
+    "campeao": "Náutico",
+    "vice": "Sport",
+    "inicio": "Sport",
+    "artilheiro": "Zezinho (Sport) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1967",
+    "code": "BD053AD71EB0BD2D4DA8C63EE65849D7",
+    "campeao": "Náutico",
+    "vice": "Sport",
+    "inicio": "América",
+    "artilheiro": "Miruca (Náutico), Terto (Santa Cruz) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1966",
+    "code": "1E3E69A1511395C0331FFF0252EB8A42",
+    "campeao": "Náutico",
+    "vice": "Sport",
+    "inicio": "Sport",
+    "artilheiro": "Bita (Náutico) 22 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1965",
+    "code": "D3D2690F4FC059D90A9D243CDB2B9536",
+    "campeao": "Náutico",
+    "vice": "Sport",
+    "inicio": "Náutico",
+    "artilheiro": "Bita (Náutico) 22 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1964",
+    "code": "BFAB476140A3A84D4B4336FC7674CD35",
+    "campeao": "Náutico",
+    "vice": "Sport",
+    "inicio": "Náutico",
+    "artilheiro": "Bita (Náutico) 24 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1963",
+    "code": "32390A0B93634315D6F0AC4872DA1B0E",
+    "campeao": "Náutico",
+    "vice": "Sport",
+    "inicio": "Náutico",
+    "artilheiro": "Rinaldo (Náutico) e China (Náutico) 18 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1962",
+    "code": "08432F15B68FD3FD6ADC2054BB5A8706",
+    "campeao": "Sport",
+    "vice": "Santa Cruz",
+    "inicio": "Náutico",
+    "artilheiro": "Campinense (Santa Cruz) 19 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1961",
+    "code": "91820FBDC25BC23C64E5BA57B137B54F",
+    "campeao": "Sport",
+    "vice": "Náutico",
+    "inicio": "Ferroviário",
+    "artilheiro": "Oswaldo (Sport) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1960",
+    "code": "DC1965AB6C36F9DB8899D4AF6A9BB66D",
+    "campeao": "Náutico",
+    "vice": "Santa Cruz",
+    "inicio": "Sport",
+    "artilheiro": "Djalma (Sport) 35 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1959",
+    "code": "EDF3B335791473D4E44DDD364A7D1BE7",
+    "campeao": "Santa Cruz",
+    "vice": "Náutico",
+    "inicio": "Sport",
+    "artilheiro": "Geraldo José (Náutico) 17 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1958",
+    "code": "1D9B7A4F90853A1076FBDB61AE865ABC",
+    "campeao": "Sport",
+    "vice": "Náutico",
+    "inicio": "Sport",
+    "artilheiro": "Pacoty (Sport) 36 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1957",
+    "code": "78272E032F8623BC989DB8E796A74A5D",
+    "campeao": "Santa Cruz",
+    "vice": "Náutico",
+    "inicio": "Sport",
+    "artilheiro": "Rudimar (Santa Cruz) 24 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1956",
+    "code": "C8DBC276B5EF782A9772F2F67BE35A77",
+    "campeao": "Sport",
+    "vice": "Náutico",
+    "inicio": "Santa Cruz",
+    "artilheiro": "Naninho (Sport) 25 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1955",
+    "code": "A3FB9C7735F8E975B77D856981D3A8B7",
+    "campeao": "Sport",
+    "vice": "Náutico",
+    "inicio": "América",
+    "artilheiro": "Traçaia (Sport) 22 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1954",
+    "code": "A28D7F66A3F5D66C016EB520511CBEE2",
+    "campeao": "Náutico",
+    "vice": "Sport",
+    "inicio": "Santa Cruz",
+    "artilheiro": "Ivson (Náutico) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1953",
+    "code": "5F243C469401EFD5E32C4E3EA6141F15",
+    "campeao": "Sport",
+    "vice": "Santa Cruz",
+    "inicio": "Náutico",
+    "artilheiro": "Ivson (Náutico) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1952",
+    "code": "ED439E82EAFDB0A42F158B76BBC2DCD0",
+    "campeao": "Náutico",
+    "vice": "América",
+    "inicio": "Náutico",
+    "artilheiro": "Hamílton (América) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1951",
+    "code": "8718B925B320F05E4ED2D995897CDE2B",
+    "campeao": "Náutico",
+    "vice": "Sport",
+    "inicio": "Auto Esporte",
+    "artilheiro": "Fernandinho (Náutico) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1950",
+    "code": "C4B8CC84550FF7FFA9E4D0C84F1D18CA",
+    "campeao": "Náutico",
+    "vice": "América",
+    "inicio": "Íbis",
+    "artilheiro": "Amorim (Náutico) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1949",
+    "code": "57577FC97DDC212BF3A5AB92BF83CE77",
+    "campeao": "Sport",
+    "vice": "Santa Cruz",
+    "inicio": "Náutico",
+    "artilheiro": "Elói de Pauta (Santa Cruz) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1948",
+    "code": "8C061C5290A2EBB5360DF32E6B24A74E",
+    "campeao": "Sport",
+    "vice": "América",
+    "inicio": "Íbis",
+    "artilheiro": "Carlito (Íbis) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1947",
+    "code": "0D4CD3C8BBBF18EBE7DB9BA2825FC4D8",
+    "campeao": "Santa Cruz",
+    "vice": "América",
+    "inicio": "Santa Cruz",
+    "artilheiro": "Amorim (Sport) 24 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1946",
+    "code": "B0EEEF2E0C959E11D016ABE873A7C36B",
+    "campeao": "Santa Cruz",
+    "vice": "Náutico",
+    "inicio": "Santa Cruz",
+    "artilheiro": "Elói de Pauta (Santa Cruz) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1945",
+    "code": "0AA3507769D47F537C0E495451C78A9E",
+    "campeao": "Náutico",
+    "vice": "América",
+    "inicio": "Sport",
+    "artilheiro": "Tará (Santa Cruz) 28 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1944",
+    "code": "B49884C3DAF771BD5E44A855308F7558",
+    "campeao": "América",
+    "vice": "Náutico",
+    "inicio": "Náutico",
+    "artilheiro": "Djalma (América) 21 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1943",
+    "code": "4925F04F3AA50A0DD9E7DEE0F6A8444C",
+    "campeao": "Sport",
+    "vice": "Santa Cruz",
+    "inicio": "América",
+    "artilheiro": "Genival (Sport) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1942",
+    "code": "E4947BF26C575CC84BAF312BA3C336B7",
+    "campeao": "Sport",
+    "vice": "Náutico",
+    "inicio": "Náutico",
+    "artilheiro": "Wilson (Náutico) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1941",
+    "code": "CA3EC3624848FAC6ACE1F4CBC2C5B8ED",
+    "campeao": "Sport",
+    "vice": "América",
+    "inicio": "América",
+    "artilheiro": "Ademir Menezes (Sport) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1940",
+    "code": "70FDABD579B7AF359E7212FACE5C8739",
+    "campeao": "Santa Cruz",
+    "vice": "Sport",
+    "inicio": "Sport",
+    "artilheiro": "Tará (Santa Cruz) 20 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1939",
+    "code": "5E02AAFC7773CDCF1082A7C4EDE3A63B",
+    "campeao": "Náutico",
+    "vice": "Santa Cruz",
+    "inicio": "Santa Cruz",
+    "artilheiro": "Moacyr (América) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1938",
+    "code": "45096403A442397CFBE0286F0B28A587",
+    "campeao": "Sport",
+    "vice": "Santa Cruz",
+    "inicio": "América",
+    "artilheiro": "Tará (Santa Cruz) 25 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1937",
+    "code": "A3DBE3039E9236F1804AC29D6CA10285",
+    "campeao": "Tramways",
+    "vice": "Santa Cruz",
+    "inicio": "Santa Cruz",
+    "artilheiro": "Sopinha (Tramways) 25 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1936",
+    "code": "F762763AB00FE86667F0A8CC4E4428C7",
+    "campeao": "Tramways",
+    "vice": "Náutico Santa Cruz (*) Dividido",
+    "inicio": "América",
+    "artilheiro": "Bermudes (Tramways) ? gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1935",
+    "code": "78C7C5FAD4BA6DD1122E29627278F988",
+    "campeao": "Santa Cruz",
+    "vice": "Tramways",
+    "inicio": "Sport",
+    "artilheiro": "Fernando Carvalheira (Náutico) 31 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1934",
+    "code": "C2F57716D1DB13A7181F8CF3359F9A07",
+    "campeao": "Náutico",
+    "vice": "Santa Cruz",
+    "inicio": "América",
+    "artilheiro": "Fernando Carvalheira (Náutico) 28 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1933",
+    "code": "C0E403D0C079B38A2892C6F90C957E08",
+    "campeao": "Santa Cruz",
+    "vice": "Varzeano",
+    "inicio": "Náutico",
+    "artilheiro": "Marcílio Aguiar (Sport) ? gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1932",
+    "code": "C73168F30F7AF7A44832D77B5CE9022B",
+    "campeao": "Santa Cruz",
+    "vice": "Íris",
+    "inicio": "Sport",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1931",
+    "code": "4A539975C90CC8D0C48E6724111DA6CD",
+    "campeao": "Santa Cruz",
+    "vice": "Náutico",
+    "inicio": "América",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1930",
+    "code": "A0843DAE0A61DF03DE0A2BF486186DFD",
+    "campeao": "Torre",
+    "vice": "América",
+    "inicio": "América",
+    "artilheiro": "Julinho Soares (Sport) ? gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1929",
+    "code": "FA15F06930C1E03F7FE14D432CF5A8D4",
+    "campeao": "Torre",
+    "vice": "Santa Cruz",
+    "inicio": "Torre",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1928",
+    "code": "E0EB592BD23E3EB793639EEFBEA5267E",
+    "campeao": "Sport",
+    "vice": "Torre",
+    "inicio": "Sport",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1927",
+    "code": "92F6A96B00DE1A25E9B11815783AD77E",
+    "campeao": "América",
+    "vice": "Torre",
+    "inicio": "Sport",
+    "artilheiro": "Chiquito (Torre), Piaba (Torre) 9 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1926",
+    "code": "BF3DEAECC899067B3C861A97B29A8FD5",
+    "campeao": "Torre",
+    "vice": "Náutico",
+    "inicio": "Santa Cruz",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1925",
+    "code": "A3A1334D01E2024A073B9F6AC01B4976",
+    "campeao": "Sport",
+    "vice": "Torre",
+    "inicio": "Sport",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1924",
+    "code": "C6349F62562B327FCCC5D2738C3F00FB",
+    "campeao": "Sport",
+    "vice": "América Torre (*) Dividido",
+    "inicio": "Sport",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1923",
+    "code": "D003B5D04974C616F2EE522CBEAA93C5",
+    "campeao": "Sport",
+    "vice": "América",
+    "inicio": "Sport",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1922",
+    "code": "32F1A5D787D3C724623F9E1CCC7DCC13",
+    "campeao": "América",
+    "vice": "Sport",
+    "inicio": "Torre",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1921",
+    "code": "E38708021264FDBEE72322E6E41CA0FD",
+    "campeao": "América",
+    "vice": "Santa Cruz",
+    "inicio": "América",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1920",
+    "code": "8CEA1A09C945410565B604362A2B5F72",
+    "campeao": "Sport",
+    "vice": "Santa Cruz",
+    "inicio": "Sport",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1919",
+    "code": "4C62497FA6F766CB9036550984C11B49",
+    "campeao": "América",
+    "vice": "Sport",
+    "inicio": "Santa Cruz",
+    "artilheiro": "Oswaldo Guimarães (Torre) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1918",
+    "code": "F655E502E22AD849460EE7B511C30C53",
+    "campeao": "América",
+    "vice": "Santa Cruz",
+    "inicio": "-",
+    "artilheiro": "Zé Tasso (América) 17 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1917",
+    "code": "8F7F1437A4B64584D24240882AE24388",
+    "campeao": "Sport",
+    "vice": "Santa Cruz",
+    "inicio": "-",
+    "artilheiro": "Pitota Wanderley (Santa Cruz) ? gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1916",
+    "code": "7BDE028B9205AE7BAFCEA55CBCACA12E",
+    "campeao": "Sport",
+    "vice": "Santa Cruz",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Pernambucano",
+    "temporada": "1915",
+    "code": "E44B85129E296CF9B488A3B6F38BEA2B",
+    "campeao": "SC Flamengo",
+    "vice": "Santa Cruz",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   }
+  ]
+ }
+}

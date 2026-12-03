@@ -1,0 +1,27 @@
+temporada,data_ogol,mandante,visitante,placar_ogol,data_pacote,placar_pacote,diferenca
+2012/13,2013-01-20,AS Roniu,AS Tefana,0-4,2013-03-03,0-3 awd,placar data | fonte pacote RSSSF rsssf:tahiti2013:249
+2012/13,2013-02-21,AS Manu-Ura,AS Tefana,0-1,2013-02-24,0-1,data | fonte pacote RSSSF rsssf:tahiti2013:239|ogol:3248068
+2012/13,2013-03-01,AS Tefana,AS Roniu,3-0,2013-01-22,4-0,placar data | fonte pacote RSSSF rsssf:tahiti2013:216
+2012/13,2013-03-13,AS Manu-Ura,AS Dragon,2-3,2013-03-06,2-3,data | fonte pacote RSSSF rsssf:tahiti2013:253|ogol:3248079
+2012/13,2013-03-15,AS Roniu,AS Manu-Ura,0-3,2013-03-17,0-3,data | fonte pacote RSSSF rsssf:tahiti2013:267|ogol:3248082
+2013/14,2014-02-01,AS Manu-Ura,AS Pirae,0-1,2014-02-28,0-1,data | fonte pacote RSSSF rsssf:tahiti2014:198|ogol:3367414
+2013/14,2014-02-08,AS Manu-Ura,AS Vénus,1-3,2014-03-26,1-3,data | fonte pacote RSSSF rsssf:tahiti2014:206|ogol:3367418
+2013/14,2014-02-09,AS Roniu,AS Dragon,1-5,2014-03-01,1-5,data | fonte pacote RSSSF rsssf:tahiti2014:204|ogol:3367419
+2013/14,2014-03-15,AS Vénus,AS Dragon,3-0,2014-02-01,2-1,placar data | fonte pacote RSSSF rsssf:tahiti2014:195|ogol:3367416
+2021/22,2021-01-08,AS Tamarii Temanava,AS Vénus,0-14,2022-01-08,0-14,data | fonte pacote RSSSF rsssf:tahiti2022:91|ogol:9396067
+2021/22,2021-12-04,AS Pirae,AS Tiare Tahiti,0-0,2021-12-04,- awd,placar  | fonte pacote RSSSF rsssf:tahiti2022:99
+2021/22,2022-07-08,AS Vénus,AS Tefana,1-1,2021-07-08,1-1,data | fonte pacote RSSSF rsssf:tahiti2022:274|ogol:9396170
+2021/22,2022-07-08,AS Excelsior,AS Tamarii Punaruu,0-2,2021-07-08,0-2,data | fonte pacote RSSSF rsssf:tahiti2022:276|ogol:9396172
+2021/22,2022-07-09,AS Tiare Tahiti,AS Dragon,1-7,2021-07-09,1-7,data | fonte pacote RSSSF rsssf:tahiti2022:278|ogol:9396173
+2021/22,2022-07-09,AS Mataiea,AS Tamarii Temanava,1-4,2021-07-09,1-4,data | fonte pacote RSSSF rsssf:tahiti2022:279|ogol:9396174
+2021/22,2022-07-15,AS Tefana,Central Sport,3-0,2021-07-15,3-0,data | fonte pacote RSSSF rsssf:tahiti2022:284|ogol:9396176
+2021/22,2022-07-15,AS Pirae,AS Dragon,2-1,2021-07-15,2-1,data | fonte pacote RSSSF rsssf:tahiti2022:285|ogol:9396177
+2021/22,2022-07-16,AS Vénus,AS Tiare Tahiti,3-0,2021-07-16,3-0 awd,data | fonte pacote RSSSF rsssf:tahiti2022:288
+2021/22,2022-07-16,AS Mataiea,AS Excelsior,2-5,2021-07-16,2-5,data | fonte pacote RSSSF rsssf:tahiti2022:289|ogol:9396180
+2023/24,2023-10-22,AS Tamarii Punaruu,AS Pueu,3-0,,,sem jogo no pacote
+2023/24,2024-03-29,AS Pueu,AS Papenoo,12-1,2024-03-28,1-2,placar  | fonte pacote RSSSF rsssf:tahiti2024:334
+2023/24,2024-04-08,AS Pirae,AS Dragon,2-0,2024-04-08,5-4,placar  | fonte pacote RSSSF rsssf:tahiti2024:208
+2023/24,2024-04-19,AS Pirae,AS Tefana,0-0,2024-04-18,3-0,placar  | fonte pacote RSSSF rsssf:tahiti2024:257
+2023/24,2024-05-05,AS Jeunes Tahitiens,AS Papenoo,6-3,2024-05-04,6-2,placar  | fonte pacote RSSSF rsssf:tahiti2024:357
+2023/24,2024-05-05,AS Pueu,AS Tamarii Temanava,1-7,2024-05-04,- n/p,placar  | fonte pacote RSSSF rsssf:tahiti2024:356
+2023/24,2024-05-05,AS Dragon,AS Tamarii Punaruu,4-2,2024-05-04,4-1,placar  | fonte pacote RSSSF rsssf:tahiti2024:265

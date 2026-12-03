@@ -1,0 +1,221 @@
+temporada,data_ogol,mandante,visitante,placar_ogol,data_pacote,placar_pacote,diferenca
+2008/09,2009-05-25,Fasi Roos,Soloso,1-2,,,sem jogo no pacote
+2008/09,2009-05-27,Koloale,Sunbeam,6-0,,,sem jogo no pacote
+2008/09,2009-05-27,Fasi Roos,Marist,0-4,,,sem jogo no pacote
+2008/09,2009-05-28,Malango,Soloso,3-3,,,sem jogo no pacote
+2008/09,2009-06-01,Banika Bulls,Gossa,5-4,,,sem jogo no pacote
+2008/09,2009-06-01,KOSSA,Solomon Warriors,0-1,,,sem jogo no pacote
+2008/09,2009-06-02,Soloso,Marist,0-4,,,sem jogo no pacote
+2008/09,2009-06-03,Marist,Malango,3-0,,,sem jogo no pacote
+2008/09,2009-06-04,Solomon Warriors,Banika Bulls,6-0,,,sem jogo no pacote
+2008/09,2009-06-05,Fasi Roos,Malango,3-3,,,sem jogo no pacote
+2008/09,2009-06-06,KOSSA,Malu'u United,7-1,,,sem jogo no pacote
+2013/14,2013-10-12,Marist,Hana FC,2-1,2013-10-12,0-3 awd,placar  | fonte pacote RSSSF rsssf:solom2013:40|ogol:3571096
+2013/14,2013-10-13,Western United,Malaita Kingz,2-2,2013-10-13,0-3 awd,placar  | fonte pacote RSSSF rsssf:solom2013:44|ogol:3571099
+2013/14,2013-10-19,Marist,Real Kakamora,0-1,2013-10-19,0-3 awd,placar  | fonte pacote RSSSF rsssf:solom2013:49|ogol:3571100
+2013/14,2013-10-19,Hana FC,Solomon Warriors,0-1,2013-10-19,0-10,placar  | fonte pacote RSSSF rsssf:solom2013:50
+2013/14,2013-10-26,Real Kakamora,Solomon Warriors,0-3,2013-10-26,0-4,placar  | fonte pacote RSSSF rsssf:solom2013:58
+2013/14,2013-10-26,Western United,Marist,0-0,2013-10-26,3-0 awd,placar  | fonte pacote RSSSF rsssf:solom2013:59|ogol:3571105
+2013/14,2013-11-03,Malaita Kingz,Marist,0-0,2013-11-03,3-0 awd,placar  | fonte pacote RSSSF rsssf:solom2013:71|ogol:3571110
+2013/14,2013-12-15,X-Beam,Hana FC,5-1,2013-12-12,5-1,data | fonte pacote RSSSF rsssf:solom2013:63|ogol:3571107
+2013/14,2014-03-06,Marist,KOSSA,0-3,,,sem jogo no pacote
+2013/14,2014-03-06,Marist,Koloale,0-3,,,sem jogo no pacote
+2013/14,2014-03-07,Marist,Malaita Kingz,0-3,,,sem jogo no pacote
+2013/14,2014-03-07,Marist,Hana FC,0-3,2013-10-12,0-3 awd,data | fonte pacote RSSSF rsssf:solom2013:40|ogol:3571096
+2013/14,2014-03-10,Marist,X-Beam,0-3,2013-12-01,0-3 awd,data | fonte pacote RSSSF rsssf:solom2013:111
+2013/14,2014-03-10,Marist,Real Kakamora,0-3,2013-10-19,0-3 awd,data | fonte pacote RSSSF rsssf:solom2013:49|ogol:3571100
+2013/14,2014-03-11,Marist,Western United,0-3,,,sem jogo no pacote
+2013/14,2014-03-11,Marist,Solomon Warriors,0-3,2013-11-24,0-3 awd,data | fonte pacote RSSSF rsssf:solom2013:102
+2014/15,2014-09-04,X-Beam,Real Kakamora,0-2,2014-09-06,0-2,data | fonte pacote RSSSF rsssf:solom2015:36|ogol:4457681
+2014/15,2014-09-04,Koloale,Hana FC,2-3,2014-09-06,2-3,data | fonte pacote RSSSF rsssf:solom2015:37|ogol:4457682
+2014/15,2014-09-04,Solomon Warriors,Malaita Kingz,5-3,2014-09-07,5-3,data | fonte pacote RSSSF rsssf:solom2015:39|ogol:4457683
+2014/15,2014-09-04,KOSSA,Western United,0-2,2014-09-07,0-2,data | fonte pacote RSSSF rsssf:solom2015:40|ogol:4457684
+2014/15,2014-09-11,X-Beam,Koloale,2-2,2014-09-13,2-2,data | fonte pacote RSSSF rsssf:solom2015:45|ogol:4457685
+2014/15,2014-09-11,Real Kakamora,Solomon Warriors,0-2,2014-09-13,0-2,data | fonte pacote RSSSF rsssf:solom2015:46|ogol:4457686
+2014/15,2014-09-11,Hana FC,KOSSA,1-0,2014-09-14,1-0,data | fonte pacote RSSSF rsssf:solom2015:48|ogol:4457687
+2014/15,2014-09-11,Malaita Kingz,Marist,1-1,2014-09-14,1-1,data | fonte pacote RSSSF rsssf:solom2015:49|ogol:4457688
+2014/15,2014-09-18,Koloale,Solomon Warriors,1-3,2014-09-20,1-3,data | fonte pacote RSSSF rsssf:solom2015:54|ogol:4457689
+2014/15,2014-09-18,KOSSA,X-Beam,3-1,2014-09-20,3-1,data | fonte pacote RSSSF rsssf:solom2015:55|ogol:4457690
+2014/15,2014-09-18,Marist,Real Kakamora,0-1,2014-09-21,0-1,data | fonte pacote RSSSF rsssf:solom2015:57|ogol:4457691
+2014/15,2014-09-18,Western United,Hana FC,0-0,2014-09-21,0-0,data | fonte pacote RSSSF rsssf:solom2015:58|ogol:4457692
+2014/15,2014-09-25,Hana FC,Malaita Kingz,1-1,2014-09-27,1-1,data | fonte pacote RSSSF rsssf:solom2015:63|ogol:4457693
+2014/15,2014-09-25,Real Kakamora,Western United,1-4,2014-09-27,1-4,data | fonte pacote RSSSF rsssf:solom2015:64|ogol:4457694
+2014/15,2014-09-25,X-Beam,Marist,0-3,2014-09-28,0-3,data | fonte pacote RSSSF rsssf:solom2015:66|ogol:4457695
+2014/15,2014-09-25,Koloale,KOSSA,2-2,2014-09-28,2-2,data | fonte pacote RSSSF rsssf:solom2015:67|ogol:4457696
+2014/15,2014-10-02,Marist,Western United,0-6,2014-10-04,0-6,data | fonte pacote RSSSF rsssf:solom2015:72|ogol:4457697
+2014/15,2014-10-02,KOSSA,Malaita Kingz,0-2,2014-10-04,0-2,data | fonte pacote RSSSF rsssf:solom2015:73|ogol:4457698
+2014/15,2014-10-02,Koloale,Real Kakamora,1-2,2014-10-05,1-2,data | fonte pacote RSSSF rsssf:solom2015:75|ogol:4457699
+2014/15,2014-10-02,Solomon Warriors,Hana FC,2-1,2014-11-26,2-1,data | fonte pacote RSSSF rsssf:solom2015:77|ogol:4457700
+2014/15,2014-10-09,Marist,KOSSA,1-2,2014-10-11,1-2,data | fonte pacote RSSSF rsssf:solom2015:82|ogol:4457701
+2014/15,2014-10-09,Western United,Solomon Warriors,1-3,2014-10-11,1-3,data | fonte pacote RSSSF rsssf:solom2015:83|ogol:4457702
+2014/15,2014-10-09,Malaita Kingz,Koloale,2-1,2014-10-12,2-1,data | fonte pacote RSSSF rsssf:solom2015:85|ogol:4457703
+2014/15,2014-10-09,Hana FC,X-Beam,3-1,2014-10-12,3-1,data | fonte pacote RSSSF rsssf:solom2015:86|ogol:4457704
+2014/15,2014-10-16,Western United,Malaita Kingz,4-1,2014-10-18,4-1,data | fonte pacote RSSSF rsssf:solom2015:91|ogol:4457705
+2014/15,2014-10-16,Marist,Hana FC,1-2,2014-10-18,1-2,data | fonte pacote RSSSF rsssf:solom2015:92|ogol:4457706
+2014/15,2014-10-16,Real Kakamora,KOSSA,1-1,2014-10-19,1-1,data | fonte pacote RSSSF rsssf:solom2015:94|ogol:4457707
+2014/15,2014-10-16,X-Beam,Solomon Warriors,0-8,2014-10-19,0-8,data | fonte pacote RSSSF rsssf:solom2015:95|ogol:4457708
+2014/15,2014-10-23,Solomon Warriors,KOSSA,1-1,2014-10-25,1-1,data | fonte pacote RSSSF rsssf:solom2015:100|ogol:4457709
+2014/15,2014-10-23,Koloale,Marist,3-2,2014-10-25,3-2,data | fonte pacote RSSSF rsssf:solom2015:101|ogol:4457710
+2014/15,2014-10-23,Western United,X-Beam,8-0,2014-10-26,8-0,data | fonte pacote RSSSF rsssf:solom2015:103|ogol:4457711
+2014/15,2014-10-23,Real Kakamora,Malaita Kingz,2-2,2014-10-26,2-2,data | fonte pacote RSSSF rsssf:solom2015:104|ogol:4457712
+2014/15,2014-10-30,Hana FC,Real Kakamora,2-2,2014-11-01,2-2,data | fonte pacote RSSSF rsssf:solom2015:109|ogol:4457713
+2014/15,2014-10-30,Malaita Kingz,X-Beam,5-2,2014-11-01,5-2,data | fonte pacote RSSSF rsssf:solom2015:110|ogol:4457714
+2014/15,2014-10-30,Western United,Koloale,3-2,2014-11-02,3-2,data | fonte pacote RSSSF rsssf:solom2015:112|ogol:4457715
+2014/15,2014-10-30,Marist,Solomon Warriors,2-2,2014-11-02,2-2,data | fonte pacote RSSSF rsssf:solom2015:113|ogol:4457716
+2014/15,2014-11-06,Marist,Malaita Kingz,2-0,2014-11-08,2-0,data | fonte pacote RSSSF rsssf:solom2015:118|ogol:4457717
+2014/15,2014-11-06,KOSSA,Hana FC,1-0,2014-11-08,1-0,data | fonte pacote RSSSF rsssf:solom2015:119|ogol:4457718
+2014/15,2014-11-06,Solomon Warriors,Real Kakamora,1-1,2014-11-09,1-1,data | fonte pacote RSSSF rsssf:solom2015:121|ogol:4457719
+2014/15,2014-11-06,Koloale,X-Beam,2-0,2014-11-09,2-0,data | fonte pacote RSSSF rsssf:solom2015:122|ogol:4457720
+2014/15,2014-11-13,Hana FC,Western United,0-4,2014-11-15,0-4,data | fonte pacote RSSSF rsssf:solom2015:127|ogol:4457721
+2014/15,2014-11-13,Real Kakamora,Marist,2-1,2014-11-15,2-1,data | fonte pacote RSSSF rsssf:solom2015:128|ogol:4457722
+2014/15,2014-11-13,X-Beam,KOSSA,1-7,2014-11-16,1-7,data | fonte pacote RSSSF rsssf:solom2015:130|ogol:4457723
+2014/15,2014-11-13,Solomon Warriors,Koloale,3-0,2014-11-16,3-0,data | fonte pacote RSSSF rsssf:solom2015:131|ogol:4457724
+2014/15,2014-11-20,KOSSA,Koloale,4-1,2014-11-29,4-1,data | fonte pacote RSSSF rsssf:solom2015:136|ogol:4457725
+2014/15,2014-11-20,Marist,X-Beam,2-2,2014-11-29,2-2,data | fonte pacote RSSSF rsssf:solom2015:137|ogol:4457726
+2014/15,2014-11-20,Western United,Real Kakamora,4-1,2014-11-30,4-1,data | fonte pacote RSSSF rsssf:solom2015:139|ogol:4457727
+2014/15,2014-11-20,Malaita Kingz,Hana FC,1-2,2014-11-30,1-2,data | fonte pacote RSSSF rsssf:solom2015:140|ogol:4457728
+2014/15,2014-11-27,Real Kakamora,Koloale,2-0,2014-12-06,2-0,data | fonte pacote RSSSF rsssf:solom2015:145|ogol:4457729
+2014/15,2014-11-27,Hana FC,Solomon Warriors,0-2,2014-12-06,0-2,data | fonte pacote RSSSF rsssf:solom2015:146|ogol:4457730
+2014/15,2014-11-27,Malaita Kingz,KOSSA,3-3,2014-12-07,3-3,data | fonte pacote RSSSF rsssf:solom2015:148|ogol:4457731
+2014/15,2014-11-27,Marist,Western United,0-3,2014-12-07,0-3,data | fonte pacote RSSSF rsssf:solom2015:149|ogol:4457732
+2014/15,2014-12-04,Solomon Warriors,Western United,0-1,2014-12-13,0-1,data | fonte pacote RSSSF rsssf:solom2015:154|ogol:4457733
+2014/15,2014-12-04,X-Beam,Hana FC,1-2,2014-12-14,1-2,data | fonte pacote RSSSF rsssf:solom2015:156|ogol:4457734
+2014/15,2014-12-04,Koloale,Malaita Kingz,2-2,2014-12-16,2-2,data | fonte pacote RSSSF rsssf:solom2015:158|ogol:4457735
+2014/15,2014-12-04,KOSSA,Marist,1-1,2014-12-16,1-1,data | fonte pacote RSSSF rsssf:solom2015:159|ogol:4457736
+2014/15,2014-12-11,Solomon Warriors,X-Beam,4-1,2015-01-24,4-1,data | fonte pacote RSSSF rsssf:solom2015:164|ogol:4457737
+2014/15,2014-12-11,KOSSA,Real Kakamora,1-2,2015-01-24,1-2,data | fonte pacote RSSSF rsssf:solom2015:165|ogol:4457738
+2014/15,2014-12-11,Hana FC,Marist,1-0,2015-01-25,1-0,data | fonte pacote RSSSF rsssf:solom2015:167|ogol:4457739
+2014/15,2014-12-11,Western United,Malaita Kingz,2-1,2015-01-25,2-1,data | fonte pacote RSSSF rsssf:solom2015:168|ogol:4457740
+2014/15,2014-12-18,Malaita Kingz,Real Kakamora,3-0,2015-01-31,3-0,data | fonte pacote RSSSF rsssf:solom2015:173|ogol:4457741
+2014/15,2014-12-18,X-Beam,Western United,1-2,2015-01-31,1-2,data | fonte pacote RSSSF rsssf:solom2015:174|ogol:4457742
+2014/15,2014-12-18,Marist,Koloale,2-3,2015-02-01,2-3,data | fonte pacote RSSSF rsssf:solom2015:176|ogol:4457743
+2014/15,2014-12-18,KOSSA,Solomon Warriors,0-2,2015-02-01,0-2,data | fonte pacote RSSSF rsssf:solom2015:177|ogol:4457744
+2014/15,2014-12-25,Solomon Warriors,Marist,5-2,2015-02-07,5-2,data | fonte pacote RSSSF rsssf:solom2015:182|ogol:4457745
+2014/15,2014-12-25,Koloale,Western United,0-6,2015-02-07,0-6,data | fonte pacote RSSSF rsssf:solom2015:183|ogol:4457746
+2014/15,2014-12-25,Real Kakamora,Hana FC,0-1,2015-02-08,0-1,data | fonte pacote RSSSF rsssf:solom2015:185|ogol:4457747
+2014/15,2014-12-25,X-Beam,Malaita Kingz,1-1,2015-02-08,1-1,data | fonte pacote RSSSF rsssf:solom2015:186|ogol:4457748
+2014/15,2015-01-01,KOSSA,Western United,3-1,2015-02-14,3-1,data | fonte pacote RSSSF rsssf:solom2015:191|ogol:4457749
+2014/15,2015-01-01,Solomon Warriors,Malaita Kingz,4-0,2015-02-14,4-0,data | fonte pacote RSSSF rsssf:solom2015:192|ogol:4457750
+2014/15,2015-01-01,Koloale,Hana FC,0-1,2015-02-15,0-1,data | fonte pacote RSSSF rsssf:solom2015:194|ogol:4457751
+2014/15,2015-01-01,X-Beam,Real Kakamora,1-5,2015-02-15,1-5,data | fonte pacote RSSSF rsssf:solom2015:195|ogol:4457752
+2015/16,2015-10-21,Solomon Warriors,Koloale,7-0,2015-10-11,8-0,placar data | fonte pacote RSSSF rsssf:solom2016:110
+2015/16,2015-10-25,West Honiara,Koloale,2-5,2015-10-25,1-5,placar  | fonte pacote RSSSF rsssf:solom2016:128
+2015/16,2015-10-31,Marist,West Honiara,4-0,2015-10-31,4-1,placar  | fonte pacote RSSSF rsssf:solom2016:134
+2015/16,2015-11-08,Marist,Solomon Warriors,0-3,2015-11-08,0-2,placar  | fonte pacote RSSSF rsssf:solom2016:146
+2015/16,2016-03-05,Western United,Real Kakamora,2-1,2015-12-12,4-2,placar data | fonte pacote RSSSF rsssf:solom2016:187
+2017/18,2017-11-17,KOSSA,Real Kakamora,4-0,2017-11-18,4-1,placar  | fonte pacote RSSSF rsssf:solom2018:159
+2019/20,2019-09-25,Malaita Kingz,Isabel United,3-1,2019-09-18,3-1,data | fonte pacote RSSSF rsssf:solom2020:55|ogol:7359286
+2019/20,2019-09-25,Marist,Real Kakamora,4-1,2019-10-02,4-1,data | fonte pacote RSSSF rsssf:solom2020:59|ogol:7359288
+2019/20,2019-09-25,KOSSA,Solomon Warriors,2-3,2019-10-09,2-3,data | fonte pacote RSSSF rsssf:solom2020:61|ogol:7359289
+2019/20,2019-10-16,Solomon Warriors,FC Guadalcanal,8-0,2019-11-02,8-0,data | fonte pacote RSSSF rsssf:solom2020:115|ogol:7359311
+2019/20,2019-10-16,Henderson Eels,Laugu United,7-0,2019-11-02,7-0,data | fonte pacote RSSSF rsssf:solom2020:116|ogol:7359312
+2019/20,2019-10-16,Real Kakamora,KOSSA,1-9,2019-12-11,1-9,data | fonte pacote RSSSF rsssf:solom2020:118|ogol:7359313
+2019/20,2019-10-19,Malaita Kingz,KOSSA,1-3,2019-11-06,1-3,data | fonte pacote RSSSF rsssf:solom2020:98|ogol:7359305
+2019/20,2019-10-26,KOSSA,Isabel United,5-2,2019-12-18,5-2,data | fonte pacote RSSSF rsssf:solom2020:108|ogol:7359309
+2019/20,2019-11-20,Isabel United,Malaita Kingz,1-0,2019-11-13,1-0,data | fonte pacote RSSSF rsssf:solom2020:141|ogol:7359322
+2019/20,2019-11-20,Real Kakamora,Marist,1-3,2019-11-27,1-3,data | fonte pacote RSSSF rsssf:solom2020:145|ogol:7359324
+2019/20,2019-11-20,Solomon Warriors,KOSSA,5-0,2019-12-04,5-0,data | fonte pacote RSSSF rsssf:solom2020:147|ogol:7359325
+2019/20,2019-11-23,Malaita Kingz,Henderson Eels,2-9,2019-11-26,2-9,data | fonte pacote RSSSF rsssf:solom2020:155|ogol:7359328
+2019/20,2019-11-23,Isabel United,Solomon Warriors,3-1,2019-11-26,3-1,data | fonte pacote RSSSF rsssf:solom2020:156|ogol:7359329
+2019/20,2019-12-11,Real Kakamora,Henderson Eels,0-19,2020-01-25,0-19,data | fonte pacote RSSSF rsssf:solom2020:201|ogol:7359346
+2019/20,2019-12-11,Isabel United,Laugu United,2-1,2020-01-25,2-1,data | fonte pacote RSSSF rsssf:solom2020:202|ogol:7359347
+2019/20,2019-12-11,Marist,KOSSA,1-4,2020-01-26,1-4,data | fonte pacote RSSSF rsssf:solom2020:204|ogol:7359348
+2019/20,2019-12-11,Malaita Kingz,FC Guadalcanal,3-0,2020-01-26,3-0 awd,data | fonte pacote RSSSF rsssf:solom2020:205
+2019/20,2019-12-14,Marist,Isabel United,0-0,2019-12-11,0-0,data | fonte pacote RSSSF rsssf:solom2020:172|ogol:7359334
+2019/20,2019-12-14,Laugu United,Henderson Eels,2-3,2019-12-18,2-3,data | fonte pacote RSSSF rsssf:solom2020:174|ogol:7359335
+2019/20,2019-12-14,FC Guadalcanal,Solomon Warriors,0-3,2020-01-26,0-3 awd,data | fonte pacote RSSSF rsssf:solom2020:176
+2019/20,2019-12-14,KOSSA,Real Kakamora,3-0,2020-01-29,3-0 awd,data | fonte pacote RSSSF rsssf:solom2020:178
+2019/20,2019-12-21,Henderson Eels,Solomon Warriors,2-2,2019-12-14,2-2,data | fonte pacote RSSSF rsssf:solom2020:183|ogol:7359338
+2019/20,2019-12-21,Laugu United,Real Kakamora,9-0,2019-12-14,9-0,data | fonte pacote RSSSF rsssf:solom2020:184|ogol:7359339
+2019/20,2019-12-21,FC Guadalcanal,Isabel United,0-13,2019-12-15,0-13,data | fonte pacote RSSSF rsssf:solom2020:186|ogol:7359340
+2019/20,2019-12-21,KOSSA,Malaita Kingz,6-2,2019-12-15,6-2,data | fonte pacote RSSSF rsssf:solom2020:187|ogol:7359341
+2019/20,2020-01-25,Malaita Kingz,Marist,6-0,2019-12-21,6-0,data | fonte pacote RSSSF rsssf:solom2020:192|ogol:7359342
+2019/20,2020-01-25,Isabel United,KOSSA,3-0,2019-12-21,3-0,data | fonte pacote RSSSF rsssf:solom2020:193|ogol:7359343
+2019/20,2020-01-25,Solomon Warriors,Laugu United,1-0,2019-12-22,1-0,data | fonte pacote RSSSF rsssf:solom2020:195|ogol:7359344
+2019/20,2020-01-25,Real Kakamora,FC Guadalcanal,0-0,,,sem jogo no pacote
+2022/23,2023-02-05,Kula FC (Ilhas Salomão),Honiara City,0-0,2023-02-21,0-2,placar data | fonte pacote RSSSF rsssf:solom2023:247
+2024,2024-05-01,Henderson Eels,Solomon Warriors,2-3,2024-05-01,1-3,placar  | fonte pacote RSSSF rsssf:solom2024:46
+2024,2024-05-01,Real Kakamora,Marist,5-1,2024-05-01,4-0,placar  | fonte pacote RSSSF rsssf:solom2024:48
+2024,2024-05-01,KOSSA,Southern United Honiara,1-6,2024-05-01,0-5,placar  | fonte pacote RSSSF rsssf:solom2024:50
+2024,2024-05-01,Honiara City,SOSA,2-1,2024-05-01,2-0,placar  | fonte pacote RSSSF rsssf:solom2024:51
+2024,2024-05-04,Juniper Tree,Honiara City,2-6,2024-05-04,1-5,placar  | fonte pacote RSSSF rsssf:solom2024:55
+2024,2024-05-04,Southern United Honiara,SOSA,1-2,2024-05-04,1-1,placar  | fonte pacote RSSSF rsssf:solom2024:56
+2024,2024-05-04,Solomon Warriors,Laugu United,5-1,2024-05-04,4-1,placar  | fonte pacote RSSSF rsssf:solom2024:57
+2024,2024-05-05,Marist,Henderson Eels,4-3,2024-05-05,3-2,placar  | fonte pacote RSSSF rsssf:solom2024:59
+2024,2024-05-05,KOSSA,Real Kakamora,1-2,2024-05-05,0-2,placar  | fonte pacote RSSSF rsssf:solom2024:60
+2024,2024-05-11,SOSA,Juniper Tree,1-0,2024-05-11,5-1,placar  | fonte pacote RSSSF rsssf:solom2024:66
+2024,2024-05-12,Real Kakamora,Southern United Honiara,1-0,2024-05-12,2-0,placar  | fonte pacote RSSSF rsssf:solom2024:68
+2024,2024-05-12,Henderson Eels,KOSSA,7-2,2024-05-12,4-2,placar  | fonte pacote RSSSF rsssf:solom2024:70
+2024,2024-05-18,Southern United Honiara,Juniper Tree,1-0,2024-05-18,1-1,placar  | fonte pacote RSSSF rsssf:solom2024:76
+2024,2024-05-18,Waneagu United,SOSA,0-0,2024-05-18,3-2,placar  | fonte pacote RSSSF rsssf:solom2024:77
+2024,2024-05-19,KOSSA,Laugu United,0-0,2024-05-19,3-3,placar  | fonte pacote RSSSF rsssf:solom2024:79
+2024,2024-05-19,Marist,Central Coast,0-0,2024-05-19,1-1,placar  | fonte pacote RSSSF rsssf:solom2024:80
+2024,2024-05-19,Real Kakamora,Henderson Eels,4-0,2024-05-20,6-0,placar  | fonte pacote RSSSF rsssf:solom2024:82
+2024,2024-05-25,Henderson Eels,Southern United Honiara,0-0,2024-05-25,5-0,placar  | fonte pacote RSSSF rsssf:solom2024:88
+2024,2024-05-25,Central Coast,KOSSA,0-0,2024-05-25,4-0,placar  | fonte pacote RSSSF rsssf:solom2024:90
+2024,2024-05-26,Waneagu United,Juniper Tree,3-4,2024-05-26,1-0,placar  | fonte pacote RSSSF rsssf:solom2024:92
+2024,2024-05-29,SOSA,Solomon Warriors,3-4,2024-05-29,1-3,placar  | fonte pacote RSSSF rsssf:solom2024:95
+2024,2024-06-01,Solomon Warriors,Juniper Tree,0-0,2024-06-01,9-1,placar  | fonte pacote RSSSF rsssf:solom2024:99
+2024,2024-06-01,Marist,SOSA,1-0,2024-06-01,1-1,placar  | fonte pacote RSSSF rsssf:solom2024:100
+2024,2024-06-01,Southern United Honiara,Waneagu United,0-0,2024-06-01,1-2,placar  | fonte pacote RSSSF rsssf:solom2024:101
+2024,2024-06-02,KOSSA,Honiara City,0-0,2024-06-02,1-2,placar  | fonte pacote RSSSF rsssf:solom2024:103
+2024,2024-06-02,Henderson Eels,Laugu United,2-0,2024-06-02,1-2,placar  | fonte pacote RSSSF rsssf:solom2024:105
+2024,2024-06-09,Waneagu United,Solomon Warriors,1-0,2024-06-09,2-2,placar  | fonte pacote RSSSF rsssf:solom2024:110
+2024,2024-06-09,SOSA,KOSSA,2-2,2024-06-09,1-2,placar  | fonte pacote RSSSF rsssf:solom2024:111
+2024,2024-06-10,Honiara City,Real Kakamora,11-0,2024-06-10,1-5,placar  | fonte pacote RSSSF rsssf:solom2024:113
+2024,2024-06-10,Laugu United,Southern United Honiara,0-1,2024-06-10,2-0,placar  | fonte pacote RSSSF rsssf:solom2024:114
+2024,2024-06-15,KOSSA,Juniper Tree,0-0,2024-06-15,5-3,placar  | fonte pacote RSSSF rsssf:solom2024:120
+2024,2024-06-15,Marist,Waneagu United,2-2,2024-06-15,0-1,placar  | fonte pacote RSSSF rsssf:solom2024:121
+2024,2024-06-16,Henderson Eels,Honiara City,2-0,2024-06-16,3-2,placar  | fonte pacote RSSSF rsssf:solom2024:123
+2024,2024-06-16,SOSA,Real Kakamora,0-0,2024-09-21,0-7,placar data | fonte pacote RSSSF rsssf:solom2024:252|ogol:10439438
+2024,2024-06-21,Central Coast,Southern United Honiara,7-0,2024-09-25,7-0,data | fonte pacote RSSSF rsssf:solom2024:234|ogol:10480076
+2024,2024-06-22,Waneagu United,KOSSA,1-1,2024-09-25,1-1,data | fonte pacote RSSSF rsssf:solom2024:233|ogol:10480077
+2024,2024-07-20,SOSA,Laugu United,0-0,2024-07-20,1-4,placar  | fonte pacote RSSSF rsssf:solom2024:137
+2024,2024-07-20,Southern United Honiara,Marist,0-0,2024-07-20,0-2,placar  | fonte pacote RSSSF rsssf:solom2024:138
+2024,2024-07-20,Honiara City,Central Coast,0-0,2024-07-20,3-5,placar  | fonte pacote RSSSF rsssf:solom2024:139
+2024,2024-07-21,Solomon Warriors,KOSSA,0-0,2024-07-21,6-0,placar  | fonte pacote RSSSF rsssf:solom2024:141
+2024,2024-07-21,Juniper Tree,Henderson Eels,0-0,2024-07-21,0-3,placar  | fonte pacote RSSSF rsssf:solom2024:142
+2024,2024-07-27,KOSSA,Marist,0-0,2024-07-27,2-4,placar  | fonte pacote RSSSF rsssf:solom2024:147
+2024,2024-07-27,Henderson Eels,Waneagu United,1-1,2024-07-27,3-0,placar  | fonte pacote RSSSF rsssf:solom2024:148
+2024,2024-07-28,Honiara City,Southern United Honiara,0-0,2024-07-28,2-2,placar  | fonte pacote RSSSF rsssf:solom2024:151
+2024,2024-07-28,Central Coast,SOSA,0-0,2024-07-28,3-0,placar  | fonte pacote RSSSF rsssf:solom2024:152
+2024,2024-07-28,Laugu United,Juniper Tree,0-0,2024-07-28,2-0,placar  | fonte pacote RSSSF rsssf:solom2024:153
+2024,2024-07-31,KOSSA,Solomon Warriors,0-0,2024-07-31,0-5,placar  | fonte pacote RSSSF rsssf:solom2024:158
+2024,2024-07-31,Central Coast,Honiara City,0-0,2024-07-31,6-1,placar  | fonte pacote RSSSF rsssf:solom2024:159
+2024,2024-08-03,Juniper Tree,Central Coast,1-2,2024-08-03,1-3,placar  | fonte pacote RSSSF rsssf:solom2024:168
+2024,2024-08-03,Waneagu United,Laugu United,0-0,2024-08-03,1-5,placar  | fonte pacote RSSSF rsssf:solom2024:169
+2024,2024-08-03,SOSA,Honiara City,0-0,2024-08-03,0-2,placar  | fonte pacote RSSSF rsssf:solom2024:170
+2024,2024-08-04,Marist,Real Kakamora,0-10,2024-08-04,0-4,placar  | fonte pacote RSSSF rsssf:solom2024:172
+2024,2024-08-04,Southern United Honiara,KOSSA,0-0,2024-08-04,2-2,placar  | fonte pacote RSSSF rsssf:solom2024:173
+2024,2024-08-04,Solomon Warriors,Henderson Eels,0-0,2024-08-04,1-1,placar  | fonte pacote RSSSF rsssf:solom2024:174
+2024,2024-08-07,Central Coast,Solomon Warriors,2-1,2024-08-07,0-0,placar  | fonte pacote RSSSF rsssf:solom2024:72
+2024,2024-08-07,Real Kakamora,Waneagu United,11-0,2024-08-07,3-2,placar  | fonte pacote RSSSF rsssf:solom2024:161
+2024,2024-08-07,Marist,Southern United Honiara,1-1,2024-08-07,1-0,placar  | fonte pacote RSSSF rsssf:solom2024:162
+2024,2024-08-07,Central Coast,Solomon Warriors,4-1,2024-08-07,0-0,placar  | fonte pacote RSSSF rsssf:solom2024:72
+2024,2024-08-10,Real Kakamora,KOSSA,1-0,2024-08-10,2-0,placar  | fonte pacote RSSSF rsssf:solom2024:178
+2024,2024-08-10,Laugu United,Solomon Warriors,1-0,2024-08-10,3-0,placar  | fonte pacote RSSSF rsssf:solom2024:180
+2024,2024-08-11,Honiara City,Juniper Tree,1-0,2024-08-11,1-5,placar  | fonte pacote RSSSF rsssf:solom2024:182
+2024,2024-08-11,SOSA,Southern United Honiara,0-0,2024-08-11,3-0,placar  | fonte pacote RSSSF rsssf:solom2024:183
+2024,2024-08-11,Central Coast,Waneagu United,0-0,2024-08-11,3-1,placar  | fonte pacote RSSSF rsssf:solom2024:184
+2024,2024-08-17,Marist,Laugu United,0-0,2024-08-17,0-2,placar  | fonte pacote RSSSF rsssf:solom2024:188
+2024,2024-08-17,Southern United Honiara,Real Kakamora,0-0,2024-08-17,0-5,placar  | fonte pacote RSSSF rsssf:solom2024:189
+2024,2024-08-17,KOSSA,Henderson Eels,0-0,2024-08-17,0-3,placar  | fonte pacote RSSSF rsssf:solom2024:190
+2024,2024-08-18,Waneagu United,Honiara City,0-0,2024-08-18,5-2,placar  | fonte pacote RSSSF rsssf:solom2024:192
+2024,2024-08-18,Juniper Tree,SOSA,0-0,2024-08-18,1-1,placar  | fonte pacote RSSSF rsssf:solom2024:193
+2024,2024-08-18,Solomon Warriors,Central Coast,0-0,2024-08-18,0-2,placar  | fonte pacote RSSSF rsssf:solom2024:194
+2024,2024-08-25,Solomon Warriors,Honiara City,0-0,2024-08-25,4-1,placar  | fonte pacote RSSSF rsssf:solom2024:202
+2024,2024-08-31,Solomon Warriors,SOSA,0-0,2024-08-31,8-0,placar  | fonte pacote RSSSF rsssf:solom2024:209
+2024,2024-08-31,Juniper Tree,Waneagu United,0-0,2024-08-31,0-2,placar  | fonte pacote RSSSF rsssf:solom2024:210
+2024,2024-09-01,KOSSA,Central Coast,0-0,2024-10-04,0-2,placar data | fonte pacote RSSSF rsssf:solom2024:215
+2024,2024-09-11,Henderson Eels,Central Coast,2-1,2024-09-15,2-1,data | fonte pacote RSSSF rsssf:solom2024:248
+2024,2024-09-14,KOSSA,SOSA,1-0,2024-09-14,4-3,placar  | fonte pacote RSSSF rsssf:solom2024:244
+2024,2024-09-22,Waneagu United,Marist,2-1,2024-09-22,0-1,placar  | fonte pacote RSSSF rsssf:solom2024:256
+2024,2024-09-22,Solomon Warriors,Southern United Honiara,0-0,2024-09-22,1-0,placar  | fonte pacote RSSSF rsssf:solom2024:257
+2024,2024-09-22,Juniper Tree,KOSSA,0-0,2024-09-22,3-3,placar  | fonte pacote RSSSF rsssf:solom2024:258
+2024,2024-09-29,Henderson Eels,KOSSA,0-1,2024-05-12,4-2,placar data | fonte pacote RSSSF rsssf:solom2024:70
+2025,2025-09-13,Ghupo,KOSSA,1-3,2025-09-13,1-2,placar  | fonte pacote RSSSF rsssf:solom2025:179
+2025,2025-09-14,SOSA,Southern United Honiara,1-0,2025-09-14,3-0 awd,placar  | fonte pacote RSSSF rsssf:solom2025:185|ogol:11479006
+2025,2025-09-20,Green Shield,Laugu United,4-0,2025-04-27,4-1,placar data | fonte pacote RSSSF rsssf:solom2025:47|ogol:11217026
+2025,2025-09-20,Honiara City,SOSA,0-1,2025-04-27,3-2,placar data | fonte pacote RSSSF rsssf:solom2025:46
+2025,2025-10-11,SOSA,KOSSA,1-2,2025-06-14,1-2,data | fonte pacote RSSSF rsssf:solom2025:114
+2025,2025-10-25,Central Coast,Southern United Honiara,4-1,2025-10-25,3-0 awd,placar  | fonte pacote RSSSF rsssf:solom2025:270|ogol:11924745

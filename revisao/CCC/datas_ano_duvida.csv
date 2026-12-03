@@ -1,0 +1,54 @@
+competicao,temporada,pagina,linha,data_no_banco,data_proposta,mandante,visitante
+cuw-1,1937/38,nedant37,173,1938-02-20,1939-02-20,Scherpenheuvel,Volharding de Willemstad
+cuw-1,1937/38,nedant37,177,1938-02-27,1939-02-27,Jong Holland,Volharding de Willemstad
+cuw-1,1969/70,nedant70,324,1970-05-04,?,Veendam de Willemstad,S.U.B.T.
+cuw-1,1969/70,nedant70,369,1971-05-19,1970-05-19,Sithoc,Jong Holland
+cuw-1,1969/70,nedant70,371,1971-05-24,1970-05-24,Wacker,Country Club Wacao
+cuw-1,1969/70,nedant70,373,1971-06-02,1970-06-02,Sithoc,Wacker
+cuw-1,1969/70,nedant70,375,1971-06-07,1970-06-07,Jong Holland,Country Club Wacao
+cuw-1,1969/70,nedant70,377,1971-06-14,1970-06-14,Sithoc,Country Club Wacao
+cuw-1,1969/70,nedant70,379,1971-06-16,1970-06-16,Jong Holland,Wacker
+cuw-1,1969/70,nedant70,381,1971-06-18,1970-06-18,Country Club Wacao,Sithoc
+cuw-1,1969/70,nedant70,383,1971-06-21,1970-06-21,Wacker,Jong Holland
+cuw-1,1969/70,nedant70,385,1971-06-21,1970-06-21,Country Club Wacao,Jong Holland
+cuw-1,1969/70,nedant70,387,1971-06-28,1970-06-28,Wacker,Sithoc
+cuw-1,1969/70,nedant70,389,1971-07-02,1970-07-02,Country Club Wacao,Wacker
+cuw-1,1969/70,nedant70,391,1971-07-07,1970-07-07,Jong Holland,Sithoc
+sur-1,1929,suri29,17,1929-03-17,1930-03-17,M.V.V. de Paramaribo,Transvaal de Paramaribo
+sur-1,1936/37,suri36,122,1937-01-12,1938-01-12,Transvaal de Paramaribo,M.V.V. de Paramaribo
+sur-1,1947-50,suri49,74,1949-11-13,1948-11-13,M.V.V. de Paramaribo,Robinhood
+sur-1,1947-50,suri49,76,1949-11-20,1948-11-20,Robinhood,Voorwaarts
+sur-1,1947-50,suri49,78,1949-11-27,1948-11-27,Transvaal de Paramaribo,Paranam
+sur-1,1947-50,suri49,79,1949-11-27,1948-11-27,Robinhood,H.V.V.
+sur-1,1947-50,suri49,81,1949-11-30,1948-11-30,Paranam,Spes Patriae
+sur-1,1947-50,suri49,82,1949-11-30,1948-11-30,Voorwaarts,P.V.V.
+sur-1,1947-50,suri49,84,1949-12-04,1948-12-04,Spes Patriae,Voorwaarts
+sur-1,1947-50,suri49,85,1949-12-04,1948-12-04,Transvaal de Paramaribo,Hollandia de Paramaribo
+sur-1,1947-50,suri49,89,1950-01-06,1948-01-06,M.V.V. de Paramaribo,Paranam
+sur-1,1947-50,suri49,91,1950-01-08,1948-01-08,Robinhood,Hollandia de Paramaribo
+sur-1,1947-50,suri49,92,1950-01-08,1948-01-08,Transvaal de Paramaribo,P.V.V.
+sur-1,1963/64,suri63,199,1964-01-05,1965-01-05,M.V.V. de Paramaribo,Nautico
+sur-1,1963/64,suri63,201,1964-01-08,1965-01-08,Coronie Boys,Sonny Boys
+sur-1,1963/64,suri63,202,1964-01-08,1965-01-08,Coronie Boys,M.V.V. de Paramaribo
+sur-1,1963/64,suri63,217,1964-01-08,1965-01-08,Leo Victor,Robinhood
+sur-1,1977/78,suri77,37,1977-07-15,1978-07-15,Robinhood,Tuna
+sur-1,1977/78,suri77,39,1977-07-27,1978-07-27,Robinhood,Indramaju
+sur-1,1977/78,suri77,47,1977-12-16,?,Robinhood,Voorwaarts
+sur-1,1977/78,suri77,49,1978-01-04,1979-01-04,Robinhood,Coronie Boys
+sur-1,1977/78,suri77,51,1978-01-08,1979-01-08,Voorwaarts,Tuna
+sur-1,1977/78,suri77,62,1978-01-22,1979-01-22,Robinhood,Tuna
+sur-1,1977/78,suri77,95,1979-02-01,1978-02-01,Robinhood,M.V.V. de Paramaribo
+sur-1,1977/78,suri77,97,1979-02-01,1978-02-01,Transvaal de Paramaribo,Voorwaarts
+sur-1,1977/78,suri77,99,1979-02-08,1978-02-08,Voorwaarts,M.V.V. de Paramaribo
+sur-1,1977/78,suri77,101,1979-02-12,1978-02-12,M.V.V. de Paramaribo,Transvaal de Paramaribo
+sur-1,1977/78,suri77,103,1979-02-15,1978-02-15,Robinhood,Transvaal de Paramaribo
+sur-1,1977/78,suri77,105,1979-02-19,1978-02-19,Robinhood,Voorwaarts
+sur-1,1977/78,suri77,107,1979-02-22,1978-02-22,Voorwaarts,Transvaal de Paramaribo
+sur-1,1977/78,suri77,109,1979-02-26,1978-02-26,Robinhood,M.V.V. de Paramaribo
+sur-1,1977/78,suri77,111,1979-03-01,1978-03-01,Transvaal de Paramaribo,M.V.V. de Paramaribo
+sur-1,1977/78,suri77,113,1979-03-05,1978-03-05,Robinhood,Transvaal de Paramaribo
+sur-1,1977/78,suri77,115,1979-03-08,1978-03-08,Robinhood,Voorwaarts
+sur-1,1977/78,suri77,117,1979-03-12,1978-03-12,Voorwaarts,M.V.V. de Paramaribo
+sur-1,1977/78,suri77,131,1979-03-12,1978-03-12,Transvaal de Paramaribo,Voorwaarts
+sur-1,1977/78,suri77,135,1979-03-12,1978-03-12,Voorwaarts,Transvaal de Paramaribo
+sur-1,1977/78,suri77,149,1979-05-07,1978-05-07,Robinhood,Voorwaarts

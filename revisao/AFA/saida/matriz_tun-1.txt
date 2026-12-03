@@ -1,0 +1,316 @@
+tun-1 {'ed': 66, 'cel': 8255, 'iguais': 6513, 'difs': 246, 'falta_pacote': 1496, 'ed_sem_jogos': 10, 'jogos_novos': 1306}
+
+1946/47	9 clubes	células 0	iguais 0	diferentes 0	sem jogo no pacote 0	PACOTE SEM JOGOS	ligação fraca: ['Club africain']
+1947/48	10 clubes	células 0	iguais 0	diferentes 0	sem jogo no pacote 0	PACOTE SEM JOGOS	ligação fraca: ['Club africain']
+1955/56	12 clubes	células 132	iguais 0	diferentes 0	sem jogo no pacote 132	PACOTE SEM JOGOS
+1956/57	12 clubes	células 132	iguais 0	diferentes 0	sem jogo no pacote 132	PACOTE SEM JOGOS	ligação fraca: ['Club tunisien', 'Club africain', 'Jeunesse sportive métouienne']
+1962/63	12 clubes	células 132	iguais 0	diferentes 0	sem jogo no pacote 132	PACOTE SEM JOGOS	ligação fraca: ['Étoile sportive du Sahel']
+1970/71	14 clubes	células 154	iguais 152	diferentes 2	sem jogo no pacote 0
+1977/78	14 clubes	células 180	iguais 176	diferentes 4	sem jogo no pacote 0
+1980/81	14 clubes	células 182	iguais 181	diferentes 1	sem jogo no pacote 0
+1981/82	14 clubes	células 182	iguais 0	diferentes 0	sem jogo no pacote 182	PACOTE SEM JOGOS
+1982/83	14 clubes	células 182	iguais 182	diferentes 0	sem jogo no pacote 0
+1983/84	14 clubes	células 182	iguais 0	diferentes 0	sem jogo no pacote 182	PACOTE SEM JOGOS
+1984/85	14 clubes	células 182	iguais 0	diferentes 0	sem jogo no pacote 182	PACOTE SEM JOGOS
+1985/86	14 clubes	células 182	iguais 0	diferentes 0	sem jogo no pacote 182	PACOTE SEM JOGOS
+1986/87	14 clubes	células 182	iguais 0	diferentes 0	sem jogo no pacote 182	PACOTE SEM JOGOS
+1987/88	14 clubes	células 182	iguais 182	diferentes 0	sem jogo no pacote 0
+1988/89	14 clubes	células 182	iguais 181	diferentes 1	sem jogo no pacote 0
+1989/90	14 clubes	células 182	iguais 181	diferentes 0	sem jogo no pacote 1
+1990/91	14 clubes	células 182	iguais 182	diferentes 0	sem jogo no pacote 0
+1991/92	14 clubes	células 182	iguais 182	diferentes 0	sem jogo no pacote 0
+1992/93	14 clubes	células 182	iguais 182	diferentes 0	sem jogo no pacote 0
+1993/94	14 clubes	células 182	iguais 182	diferentes 0	sem jogo no pacote 0
+1994/95	14 clubes	células 182	iguais 182	diferentes 0	sem jogo no pacote 0
+1995/96	14 clubes	células 182	iguais 181	diferentes 1	sem jogo no pacote 0
+1996/97	14 clubes	células 182	iguais 178	diferentes 0	sem jogo no pacote 4
+1997/98	14 clubes	células 182	iguais 172	diferentes 0	sem jogo no pacote 10
+1998/99	8 clubes	células 56	iguais 55	diferentes 1	sem jogo no pacote 0
+1998/99	8 clubes	células 56	iguais 26	diferentes 18	sem jogo no pacote 12
+1998/99	8 clubes	células 56	iguais 56	diferentes 0	sem jogo no pacote 0
+1998/99	8 clubes	células 56	iguais 56	diferentes 0	sem jogo no pacote 0
+1999/00	12 clubes	células 132	iguais 131	diferentes 1	sem jogo no pacote 0
+2000/01	12 clubes	células 132	iguais 131	diferentes 1	sem jogo no pacote 0
+2001/02	12 clubes	células 132	iguais 131	diferentes 1	sem jogo no pacote 0
+2002/03	12 clubes	células 132	iguais 132	diferentes 0	sem jogo no pacote 0
+2003/04	12 clubes	células 132	iguais 132	diferentes 0	sem jogo no pacote 0
+2008/09	14 clubes	células 182	iguais 180	diferentes 2	sem jogo no pacote 0
+2010/11	14 clubes	células 182	iguais 155	diferentes 27	sem jogo no pacote 0
+2011/12	16 clubes	células 239	iguais 236	diferentes 3	sem jogo no pacote 0
+2012/13	8 clubes	células 56	iguais 30	diferentes 4	sem jogo no pacote 22	ligação fraca: ['EST']
+2012/13	8 clubes	células 56	iguais 30	diferentes 4	sem jogo no pacote 22
+2012/13	4 clubes	células 12	iguais 12	diferentes 0	sem jogo no pacote 0
+2013/14	16 clubes	células 240	iguais 239	diferentes 1	sem jogo no pacote 0
+2014/15	16 clubes	células 240	iguais 239	diferentes 1	sem jogo no pacote 0
+2015/16	16 clubes	células 240	iguais 234	diferentes 6	sem jogo no pacote 0
+2016/17	8 clubes	células 56	iguais 20	diferentes 14	sem jogo no pacote 22
+2016/17	8 clubes	células 56	iguais 56	diferentes 0	sem jogo no pacote 0
+2016/17	6 clubes	células 30	iguais 30	diferentes 0	sem jogo no pacote 0
+2016/17	8 clubes	células 56	iguais 55	diferentes 1	sem jogo no pacote 0
+2017/18	14 clubes	células 182	iguais 179	diferentes 3	sem jogo no pacote 0
+2018/19	14 clubes	células 182	iguais 175	diferentes 7	sem jogo no pacote 0
+2019/20	14 clubes	células 182	iguais 181	diferentes 1	sem jogo no pacote 0
+2019/20	4 clubes	células 6	iguais 0	diferentes 6	sem jogo no pacote 0	ligação fraca: ['CSHL', 'EGSG', 'EOSB', 'JSK']
+2020/21	14 clubes	células 182	iguais 164	diferentes 18	sem jogo no pacote 0
+2021/22	8 clubes	células 56	iguais 23	diferentes 9	sem jogo no pacote 24
+2021/22	8 clubes	células 56	iguais 30	diferentes 7	sem jogo no pacote 19
+2021/22	6 clubes	células 30	iguais 30	diferentes 0	sem jogo no pacote 0
+2021/22	4 clubes	células 12	iguais 12	diferentes 0	sem jogo no pacote 0
+2022/23	8 clubes	células 56	iguais 22	diferentes 16	sem jogo no pacote 18
+2022/23	8 clubes	células 56	iguais 16	diferentes 22	sem jogo no pacote 18
+2022/23	8 clubes	células 56	iguais 56	diferentes 0	sem jogo no pacote 0
+2022/23	6 clubes	células 30	iguais 28	diferentes 2	sem jogo no pacote 0
+2023/24	7 clubes	células 42	iguais 8	diferentes 28	sem jogo no pacote 6
+2023/24	7 clubes	células 42	iguais 32	diferentes 6	sem jogo no pacote 4
+2023/24	6 clubes	células 30	iguais 30	diferentes 0	sem jogo no pacote 0
+2023/24	8 clubes	células 40	iguais 21	diferentes 11	sem jogo no pacote 8
+2024/25	16 clubes	células 240	iguais 226	diferentes 14	sem jogo no pacote 0
+2025/26	16 clubes	células 240	iguais 238	diferentes 2	sem jogo no pacote 0
+
+PLACARES DIFERENTES (fr x pacote)
+1970/71	US Monastir x US Tunisienne	fr 2-1	pacote 2-0
+1970/71	US Monastir x FC Djerissa	fr 2-0	pacote 4-1
+1977/78	AS Marsa x CA Bizertin	fr 3-2	pacote 3-0
+1977/78	CS Hammam-Lif x SA Menzel Bourguiba	fr 4-1	pacote 4-3
+1977/78	Stade Tunisien x US Monastir	fr 2-2	pacote 3-1
+1977/78	Stade Tunisien x SA Menzel Bourguiba	fr 3-1	pacote 1-0
+1980/81	CS Sfaxien x US Monastir	fr 2-0	pacote -  wo
+1988/89	AS Marsa x CO Transports	fr 2-1	pacote 1-0
+1995/96	ES Zarzis x CS Sfaxien	fr 4-2	pacote 4-1
+1998/99	CA Bizertin x CO Transports	fr 1-1	pacote 0-0 1998-12-05
+1998/99	Olympique Béja x Étoile du Sahel	fr 2-1	pacote 0-0 1998-10-31
+1998/99	Olympique Béja x CS Hammam-Lif	fr 0-0	pacote 2-1 1999-05-02
+1998/99	Olympique Béja x ES Béni Khalled	fr 4-0	pacote 3-0 1999-01-30
+1998/99	Olympique Béja x Olympique du Kef	fr 2-1	pacote 1-0 1999-03-26
+1998/99	CS Sfaxien x Étoile du Sahel	fr 2-2	pacote 1-0 1999-04-17
+1998/99	AS Marsa x Étoile du Sahel	fr 0-0	pacote 1-2 1999-05-06
+1998/99	AS Marsa x ES Zarzis	fr 1-0	pacote 0-0 1998-10-17; 2-0 1999-03-26
+1998/99	Étoile du Sahel x CS Sfaxien	fr 2-1	pacote 0-1 1999-05-28
+1998/99	Étoile du Sahel x ES Zarzis	fr 2-2	pacote 4-0 1999-01-31
+1998/99	CS Hammam-Lif x Olympique Béja	fr 0-2	pacote 1-2 1999-02-13
+1998/99	CS Hammam-Lif x ES Zarzis	fr 3-0	pacote 1-1 1998-10-24
+1998/99	ES Béni Khalled x Olympique Béja	fr 0-1	pacote 0-2 1999-04-21
+1998/99	ES Zarzis x AS Marsa	fr 1-2	pacote 2-0 1998-12-27; 1-3 1999-05-23
+1998/99	ES Zarzis x Étoile du Sahel	fr 1-0	pacote 2-0 1999-04-21
+1998/99	ES Zarzis x ES Béni Khalled	fr 1-1	pacote 1-0 1998-10-10
+1998/99	ES Zarzis x Olympique du Kef	fr 0-0	pacote 1-0 1998-08-29
+1998/99	Olympique du Kef x Olympique Béja	fr 0-1	pacote 1-0 1999-05-23
+1998/99	Olympique du Kef x ES Zarzis	fr 2-0	pacote 0-0 1998-11-14
+1999/00	JS Kairouan x Stade Tunisien	fr 3-1	pacote 2-0 2000-04-30
+2000/01	Espérance de Tunis x AS Djerba	fr 6-0	pacote 0-2 2001-04-04 awd
+2001/02	CA Bizertin x ES Zarzis	fr 0-0	pacote 2-0 2001-12-01
+2008/09	CS Hammam-Lif x EGS Gafsa	fr 1-1	pacote 1-2 2009-02-15
+2008/09	Espérance de Tunis x Étoile du Sahel	fr 1-1	pacote 4-1 2009-05-13
+2010/11	Espérance de Tunis x EGS Gafsa	fr 1-0	pacote 0-0 2012-04-30
+2010/11	Espérance de Tunis x ES Hammam-Sousse	fr 0-0	pacote 4-0 2010-12-01
+2010/11	Étoile du Sahel x Stade Tunisien	fr 0-1	pacote 2-0 2012-07-06
+2010/11	Étoile du Sahel x CS Sfaxien	fr 2-0	pacote 1-0 2011-12-26
+2010/11	Étoile du Sahel x Olympique Béja	fr 1-0	pacote 1-2 2010-09-18
+2010/11	Étoile du Sahel x JS Kairouan	fr 1-2	pacote 3-2 2010-10-03
+2010/11	Étoile du Sahel x CS Hammam-Lif	fr 3-2	pacote 0-1 2012-04-16
+2010/11	Étoile du Sahel x ES Zarzis	fr 0-1	pacote 1-0 2011-12-12
+2010/11	CA Bizertin x Club Africain	fr 0-1	pacote 2-1 2010-07-23
+2010/11	CA Bizertin x Olympique Béja	fr 2-1	pacote 1-0 2010-11-20
+2010/11	CA Bizertin x JS Kairouan	fr 1-0	pacote 2-1 2012-07-10
+2010/11	CA Bizertin x CS Hammam-Lif	fr 2-1	pacote 0-0 2012-07-03
+2010/11	CA Bizertin x ES Zarzis	fr 0-0	pacote 1-0 2010-10-24
+2010/11	CA Bizertin x ES Hammam-Sousse	fr 1-0	pacote 2-0 2012-05-08
+2010/11	Stade Tunisien x Olympique Béja	fr 1-0	pacote 1-2 2012-07-10
+2010/11	Stade Tunisien x JS Kairouan	fr 1-2	pacote 1-1 2012-04-17
+2010/11	Stade Tunisien x CS Hammam-Lif	fr 1-1	pacote 0-0 2012-06-25
+2010/11	Stade Tunisien x EGS Gafsa	fr 0-0	pacote 1-2 2012-05-14
+2010/11	Stade Tunisien x ES Hammam-Sousse	fr 1-2	pacote 0-0 2010-08-20
+2010/11	Olympique Béja x AS Gabès	fr 1-1	pacote 0-1 2010-10-03
+2010/11	JS Kairouan x CS Sfaxien	fr 2-0	pacote 2-1 2011-12-12
+2010/11	JS Kairouan x Olympique Béja	fr 0-0	pacote 1-1 2010-10-23
+2010/11	JS Kairouan x CS Hammam-Lif	fr 0-1	pacote 2-2 2010-09-26
+2010/11	JS Kairouan x ES Zarzis	fr 0-0	pacote 2-0 2012-07-06
+2010/11	JS Kairouan x EGS Gafsa	fr 1-0	pacote 2-1 2010-11-21
+2010/11	JS Kairouan x ES Hammam-Sousse	fr 0-0	pacote 1-0 2012-01-09
+2010/11	CS Hammam-Lif x EGS Gafsa	fr 2-0	pacote 3-1 2012-01-08
+2011/12	Club Africain x AS Gabès	fr 0-0	pacote 0-2 2013-05-23 awd
+2011/12	Stade Tunisien x EGS Gafsa	fr 1-1	pacote 0-1 2013-02-24
+2011/12	EGS Gafsa x Stade Tunisien	fr 1-0	pacote 1-1 2013-06-24
+2012/13	Stade Tunisien x US Monastir	fr 3-1	pacote 1-1 2013-12-02
+2012/13	Stade Tunisien x JS Kairouan	fr 5-1	pacote 2-1 2014-05-29
+2012/13	US Monastir x Stade Tunisien	fr 2-1	pacote 0-0 2014-03-03
+2012/13	US Monastir x CA Bizertin	fr 0-0	pacote 1-0 2014-05-29
+2012/13	AS Marsa x CA Bizertin	fr 2-0	pacote 0-2 2013-03-21
+2012/13	AS Marsa x CS Hammam-Lif	fr 3-1	pacote 4-0 2014-05-29
+2012/13	CA Bizertin x AS Marsa	fr 1-1	pacote 2-1 2012-11-18
+2012/13	US Monastir x CA Bizertin	fr 0-2	pacote 1-0 2014-05-29
+2013/14	AS Marsa x CS Sfaxien	fr 0-0	pacote 0-2 2014-04-06 awd
+2014/15	CS Sfaxien x EGS Gafsa	fr 0-0	pacote 1-1 2015-04-02
+2015/16	ES Zarzis x JS Kairouan	fr 0-0	pacote 0-2 2016-05-15 awd
+2015/16	Stade Gabésien x AS Kasserine	fr 2-0	pacote 0-1 2015-11-20
+2015/16	AS Kasserine x AS Marsa	fr 3-1	pacote 0-2 2016-05-08 awd
+2015/16	US Ben Guerdane x Espérance de Tunis	fr 0-1	pacote 0-2 2015-09-26
+2015/16	US Ben Guerdane x Stade Tunisien	fr 2-0	pacote 1-0 2016-01-03
+2015/16	EO Sidi Bouzid x EGS Gafsa	fr 1-1	pacote 2-1 2016-05-22
+2016/17	Étoile du Sahel x Espérance de Tunis	fr 1-0	pacote 1-1 2017-04-09
+2016/17	Étoile du Sahel x ES Zarzis	fr 3-0	pacote 0-1 2016-11-26
+2016/17	Étoile du Sahel x JS Kairouan	fr 1-0	pacote 2-0 2016-12-11
+2016/17	Espérance de Tunis x Étoile du Sahel	fr 1-1	pacote 3-0 2017-05-18
+2016/17	Espérance de Tunis x Olympique Béja	fr 3-0	pacote 2-1 2016-12-04
+2016/17	CA Bizertin x JS Kairouan	fr 0-0	pacote 2-1 2016-11-27; 1-1 2017-04-01
+2016/17	EO Sidi Bouzid x JS Kairouan	fr 0-1	pacote 1-0 2016-12-24
+2016/17	Olympique Béja x Espérance de Tunis	fr 1-0	pacote 0-2 2016-09-18
+2016/17	ES Zarzis x Étoile du Sahel	fr 1-0	pacote 0-3 2016-09-10
+2016/17	JS Kairouan x Étoile du Sahel	fr 1-0	pacote 2-3 2016-11-23
+2016/17	JS Kairouan x CA Bizertin	fr 1-0	pacote 0-1 2016-09-09; 0-0 2017-05-21
+2016/17	JS Kairouan x EO Sidi Bouzid	fr 1-0	pacote 0-1 2016-10-23
+2016/17	JS Kairouan x ES Zarzis	fr 3-1	pacote 2-0 2017-02-08; 1-0 2017-03-18
+2016/17	JS Kairouan x US Tataouine	fr 1-0	pacote 2-1 2016-12-04; 1-1 2017-03-02
+2016/17	US Tataouine x CA Bizertin	fr 0-2	pacote 0-0 2016-09-24; 1-1 2017-03-29
+2017/18	US Ben Guerdane x ES Zarzis	fr 1-0	pacote 0-0 2017-08-16
+2017/18	ES Zarzis x CA Bizertin	fr 1-0	pacote 0-2 2017-08-20 awd
+2017/18	US Monastir x Espérance de Tunis	fr 2-0	pacote 0-2 2018-03-02 awd
+2018/19	Club Africain x CS Sfaxien	fr 0-2	pacote 0-1 2020-04-11
+2018/19	Étoile du Sahel x AS Gabès	fr 4-3	pacote 3-0 2020-05-26
+2018/19	US Monastir x Étoile du Sahel	fr 0-1	pacote 3-1 2020-03-13
+2018/19	US Monastir x CA Bizertin	fr 1-0	pacote 2-1 2020-05-26
+2018/19	ES Métlaoui x Espérance de Tunis	fr 1-1	pacote 1-2 2018-11-18
+2018/19	Stade Gabésien x AS Gabès	fr 2-0	pacote 1-1 2020-04-14
+2018/19	Stade Gabésien x US Ben Guerdane	fr 1-0	pacote 0-2 2020-05-18 awd
+2019/20	US Ben Guerdane x ES Métlaoui	fr 1-0	pacote 2-2 2021-02-09
+2019/20	Club Africain x CA Bizertin	fr 1-1	pacote 2-0 2021-11-10
+2019/20	US Tataouine x Club Africain	fr 0-0	pacote 0-2 2020-11-03
+2019/20	US Tataouine x CS Sfaxien	fr 2-1	pacote 1-1 2021-08-02
+2019/20	CS Sfaxien x Club Africain	fr 0-1	pacote 1-0 2021-09-10
+2019/20	CA Bizertin x US Tataouine	fr 1-0	pacote 1-2 2021-12-28
+2019/20	CA Bizertin x CS Sfaxien	fr 0-0	pacote 1-2 2020-10-23
+2020/21	US Monastir x JS Kairouan	fr 2-0	pacote 1-0 2022-01-10
+2020/21	Stade Tunisien x AS Solimane	fr 2-1	pacote 1-1 2022-03-20
+2020/21	US Ben Guerdane x AS Rejiche	fr 1-1	pacote 2-1 2022-03-17
+2020/21	US Tataouine x Espérance de Tunis	fr 0-1	pacote 1-3 2022-04-14
+2020/21	US Tataouine x Étoile du Sahel	fr 0-0	pacote 1-3 2022-03-21
+2020/21	US Tataouine x Stade Tunisien	fr 2-0	pacote 2-1 2022-05-09
+2020/21	US Tataouine x AS Rejiche	fr 0-2	pacote 1-1 2022-02-28
+2020/21	AS Solimane x US Ben Guerdane	fr 0-2	pacote 2-2 2022-03-02
+2020/21	AS Solimane x US Tataouine	fr 2-2	pacote 3-1 2022-04-07
+2020/21	AS Solimane x CA Bizertin	fr 1-2	pacote 2-0 2022-03-10
+2020/21	AS Solimane x Olympique Béja	fr 2-2	pacote 1-0 2022-03-17
+2020/21	ES Métlaoui x Stade Tunisien	fr 0-0	pacote 1-0 2022-03-31
+2020/21	ES Métlaoui x AS Solimane	fr 0-1	pacote 2-1 2022-03-14
+2020/21	CA Bizertin x Stade Tunisien	fr 0-2	pacote 1-0 2022-03-04
+2020/21	CA Bizertin x US Tataouine	fr 0-1	pacote 2-1 2022-03-17
+2020/21	CA Bizertin x ES Métlaoui	fr 0-1	pacote 1-1 2022-03-07
+2020/21	JS Kairouan x CA Bizertin	fr 0-4	pacote 1-4 2022-05-05
+2020/21	JS Kairouan x AS Rejiche	fr 0-2	pacote 0-1 2022-03-14
+2021/22	Espérance de Tunis x Club Africain	fr 0-0	pacote 3-1 2022-06-19
+2021/22	CS Sfaxien x Club Africain	fr 0-1	pacote 3-0 2022-05-14
+2021/22	Club Africain x CS Sfaxien	fr 0-1	pacote 0-0 2022-06-23
+2021/22	Club Africain x AS Rejiche	fr 2-1	pacote 1-1 2021-10-16
+2021/22	US Tataouine x AS Rejiche	fr 2-1	pacote 5-3 2022-06-26
+2021/22	AS Solimane x Club Africain	fr 0-0	pacote 1-0 2022-03-09
+2021/22	CA Bizertin x AS Solimane	fr 1-0	pacote 2-1 2022-06-26
+2021/22	AS Rejiche x Club Africain	fr 1-1	pacote 0-1 2022-02-20
+2021/22	AS Rejiche x AS Solimane	fr 1-1	pacote 2-2 2021-11-22
+2021/22	Étoile du Sahel x CS Sfaxien	fr 0-0	pacote 1-1 2022-05-04
+2021/22	Étoile du Sahel x ES Zarzis	fr 1-0	pacote 1-1 2021-11-04
+2021/22	Club Africain x CS Sfaxien	fr 2-0	pacote 0-0 2022-06-23
+2021/22	Club Africain x CS Chebba	fr 0-2	pacote 1-0 2022-04-13
+2021/22	CS Sfaxien x Club Africain	fr 0-0	pacote 3-0 2022-05-14
+2021/22	CS Sfaxien x US Tataouine	fr 2-1	pacote 1-0 2021-11-03
+2021/22	US Tataouine x AS Rejiche	fr 1-2	pacote 5-3 2022-06-26
+2022/23	Espérance de Tunis x Olympique Béja	fr 3-0	pacote 2-0 2024-06-07
+2022/23	CS Sfaxien x Olympique Béja	fr 0-1	pacote 0-0 2024-04-23
+2022/23	CS Sfaxien x US Ben Guerdane	fr 1-1	pacote 1-0 2024-06-08
+2022/23	Étoile du Sahel x Olympique Béja	fr 2-1	pacote 5-0 2024-06-30
+2022/23	Étoile du Sahel x US Ben Guerdane	fr 2-2	pacote 2-0 2024-05-07
+2022/23	Olympique Béja x Espérance de Tunis	fr 2-2	pacote 2-0 2024-04-16
+2022/23	Olympique Béja x CS Sfaxien	fr 1-1	pacote 2-0 2024-06-11
+2022/23	Olympique Béja x Étoile du Sahel	fr 0-2	pacote 0-0 2024-05-20
+2022/23	Olympique Béja x AS Rejiche	fr 1-1	pacote 1-0 2023-11-03
+2022/23	AS Rejiche x Olympique Béja	fr 1-1	pacote 1-4 2024-02-02
+2022/23	AS Rejiche x US Ben Guerdane	fr 1-2	pacote 1-0 2022-10-23
+2022/23	US Ben Guerdane x Espérance de Tunis	fr 2-1	pacote 1-2 2024-03-02
+2022/23	US Ben Guerdane x CS Sfaxien	fr 0-1	pacote 2-0 2024-04-16 awd
+2022/23	US Ben Guerdane x Étoile du Sahel	fr 0-1	pacote 0-0 2024-06-27
+2022/23	US Ben Guerdane x Olympique Béja	fr 2-1	pacote 1-0 2022-10-30; 2-0 2024-06-04
+2022/23	US Ben Guerdane x AS Rejiche	fr 0-1	pacote 1-0 2024-01-25
+2022/23	Club Africain x Étoile du Sahel	fr 1-3	pacote 0-1 2024-04-30
+2022/23	Club Africain x CS Sfaxien	fr 1-0	pacote 2-0 2024-06-03
+2022/23	Club Africain x US Monastir	fr 1-2	pacote 1-3 2024-01-22; 1-1 2024-06-10
+2022/23	Étoile du Sahel x Club Africain	fr 3-0	pacote 2-0 2024-06-24
+2022/23	Étoile du Sahel x US Ben Guerdane	fr 0-1	pacote 2-0 2024-05-07
+2022/23	Étoile du Sahel x CS Sfaxien	fr 2-0	pacote 1-0 2022-12-21; 1-0 2024-03-01
+2022/23	Étoile du Sahel x US Monastir	fr 0-1	pacote 2-1 2024-04-15
+2022/23	Étoile du Sahel x CS Chebba	fr 1-0	pacote 3-0 2024-11-05
+2022/23	US Ben Guerdane x Étoile du Sahel	fr 1-0	pacote 0-0 2024-06-27
+2022/23	US Ben Guerdane x CS Sfaxien	fr 2-2	pacote 2-0 2024-04-16 awd
+2022/23	AS Rejiche x US Monastir	fr 1-4	pacote 0-2 2024-02-08
+2022/23	CS Sfaxien x Club Africain	fr 0-1	pacote 0-0 2024-03-17
+2022/23	CS Sfaxien x Étoile du Sahel	fr 0-2	pacote 0-1 2024-01-25; 1-1 2024-05-27
+2022/23	CS Sfaxien x US Monastir	fr 1-0	pacote 0-0 2024-05-16
+2022/23	CS Sfaxien x CS Chebba	fr 1-0	pacote 2-0 2024-02-08
+2022/23	US Monastir x Club Africain	fr 2-3	pacote 3-0 2022-12-14; 0-1 2024-04-26
+2022/23	US Monastir x Étoile du Sahel	fr 0-0	pacote 0-1 2024-06-07
+2022/23	US Monastir x US Ben Guerdane	fr 1-1	pacote 0-1 2024-02-05; 3-1 2024-06-23
+2022/23	US Monastir x CS Sfaxien	fr 3-2	pacote 1-1 2024-06-30
+2022/23	US Monastir x ES Métlaoui	fr 3-1	pacote 1-0 2024-01-25
+2022/23	CS Chebba x CS Sfaxien	fr 2-2	pacote 2-0 2024-11-15
+2022/23	ES Métlaoui x US Monastir	fr 1-0	pacote 1-2 2022-10-23
+2022/23	Stade Tunisien x AS Solimane	fr 1-0	pacote 0-1 2024-04-30
+2022/23	ES Métlaoui x CA Bizertin	fr 0-2	pacote 0-0 2024-05-14
+2023/24	CA Bizertin x Espérance de Tunis	fr 1-1	pacote 0-2 2023-11-08
+2023/24	CA Bizertin x US Ben Guerdane	fr 1-0	pacote 2-0 2024-02-17
+2023/24	CA Bizertin x US Tataouine	fr 0-0	pacote 1-0 2023-09-24; 2-0 2024-06-14
+2023/24	CA Bizertin x Olympique Béja	fr 0-0	pacote 1-0 2024-05-04
+2023/24	CA Bizertin x AS Marsa	fr 3-0	pacote 3-1 2023-11-25; 1-0 2024-03-09
+2023/24	CA Bizertin x EGS Gafsa	fr 2-1	pacote 2-2 2024-05-23
+2023/24	Espérance de Tunis x CA Bizertin	fr 0-1	pacote 1-1 2024-01-03
+2023/24	Espérance de Tunis x US Tataouine	fr 3-1	pacote 3-0 2023-12-13
+2023/24	US Ben Guerdane x CA Bizertin	fr 0-0	pacote 1-1 2024-05-12
+2023/24	US Ben Guerdane x US Tataouine	fr 0-1	pacote 0-0 2024-02-25
+2023/24	US Ben Guerdane x Olympique Béja	fr 2-1	pacote 0-1 2023-09-23; 0-1 2024-03-10
+2023/24	US Ben Guerdane x AS Marsa	fr 2-1	pacote 1-2 2024-06-14
+2023/24	US Tataouine x CA Bizertin	fr 2-1	pacote 1-2 2023-12-27; 1-0 2024-04-13
+2023/24	US Tataouine x Espérance de Tunis	fr 0-1	pacote 1-1 2023-08-27
+2023/24	US Tataouine x US Ben Guerdane	fr 1-1	pacote 2-1 2024-05-22
+2023/24	US Tataouine x Olympique Béja	fr 1-2	pacote 0-0 2024-02-17
+2023/24	Olympique Béja x CA Bizertin	fr 0-1	pacote 0-0 2024-02-11
+2023/24	Olympique Béja x AS Marsa	fr 1-0	pacote 3-0 2024-03-03
+2023/24	Olympique Béja x EGS Gafsa	fr 2-2	pacote 1-0 2023-10-08; 0-0 2024-04-14
+2023/24	AS Marsa x CA Bizertin	fr 1-2	pacote 0-0 2023-09-17; 2-2 2024-06-01
+2023/24	AS Marsa x Espérance de Tunis	fr 1-2	pacote 0-1 2023-12-05
+2023/24	AS Marsa x US Ben Guerdane	fr 0-1	pacote 2-1 2024-04-13
+2023/24	AS Marsa x US Tataouine	fr 2-0	pacote 0-1 2023-12-30; 3-1 2024-04-28
+2023/24	AS Marsa x Olympique Béja	fr 1-2	pacote 0-3 2024-05-26
+2023/24	AS Marsa x EGS Gafsa	fr 0-2	pacote 1-0 2024-02-11
+2023/24	EGS Gafsa x CA Bizertin	fr 0-3	pacote 1-0 2024-02-24
+2023/24	EGS Gafsa x US Tataouine	fr 1-0	pacote 3-1 2024-05-26
+2023/24	EGS Gafsa x Olympique Béja	fr 1-3	pacote 1-0 2023-12-30; 1-2 2024-06-14
+2023/24	Olympique Béja x CA Bizertin	fr 1-0	pacote 0-0 2024-02-11
+2023/24	Olympique Béja x ES Métlaoui	fr 3-2	pacote 2-1 2024-02-25
+2023/24	Olympique Béja x AS Marsa	fr 3-1	pacote 3-0 2024-03-03
+2023/24	US Tataouine x Olympique Béja	fr 2-2	pacote 0-0 2024-02-17
+2023/24	CA Bizertin x Olympique Béja	fr 0-2	pacote 1-0 2024-05-04
+2023/24	ES Métlaoui x Olympique Béja	fr 0-3	pacote 2-1 2024-05-23
+2023/24	US Ben Guerdane x ES Métlaoui	fr 1-0	pacote 3-0 2024-05-26
+2023/24	Espérance de Tunis x ES Métlaoui	fr 2-0	pacote 3-2 2023-09-02
+2023/24	Espérance de Tunis x US Tataouine	fr 2-0	pacote 3-0 2023-12-13
+2023/24	Olympique Béja x AS Solimane	fr 3-1	pacote 2-1 2023-09-03; 3-0 2024-04-28
+2023/24	ES Métlaoui x CS Sfaxien	fr 1-1	pacote 1-0 2023-09-17
+2023/24	CS Sfaxien x Espérance de Tunis	fr 1-0	pacote 0-1 2023-09-24; 0-0 2024-06-20
+2023/24	CS Sfaxien x ES Métlaoui	fr 1-0	pacote 2-0 2023-11-25
+2023/24	CS Sfaxien x US Tataouine	fr 3-1	pacote 3-0 2023-09-02
+2023/24	US Tataouine x Espérance de Tunis	fr 1-0	pacote 1-1 2023-08-27
+2023/24	AS Marsa x Espérance de Tunis	fr 2-2	pacote 0-1 2023-12-05
+2023/24	AS Marsa x CS Sfaxien	fr 1-0	pacote 0-1 2023-08-27
+2024/25	CS Sfaxien x CA Bizertin	fr 0-0	pacote 1-0 2024-05-11
+2024/25	CS Sfaxien x ES Métlaoui	fr 2-0	pacote 1-1 2024-04-19
+2024/25	CS Sfaxien x US Ben Guerdane	fr 1-1	pacote 1-0 2024-09-25
+2024/25	CS Sfaxien x AS Solimane	fr 1-0	pacote 4-0 2024-03-12
+2024/25	Stade Tunisien x EGS Gafsa	fr 3-1	pacote 2-1 2024-03-09
+2024/25	Stade Tunisien x AS Solimane	fr 1-0	pacote 0-1 2024-05-15
+2024/25	Club Africain x US Ben Guerdane	fr 2-0	pacote 0-0 2024-01-26
+2024/25	CA Bizertin x ES Zarzis	fr 1-2	pacote 4-1 2024-02-26
+2024/25	EGS Gafsa x CS Sfaxien	fr 0-1	pacote 0-2 2024-02-12 awd
+2024/25	EGS Gafsa x Étoile du Sahel	fr 0-2	pacote - 2024-12-29 n/p; 2-3 2024-04-23
+2024/25	AS Gabès x Espérance de Tunis	fr 0-3	pacote 0-2 2024-03-01
+2024/25	AS Gabès x Club Africain	fr 0-1	pacote 0-0 2024-05-14
+2024/25	AS Gabès x CA Bizertin	fr 0-1	pacote 2-1 2024-11-23
+2024/25	AS Gabès x US Tataouine	fr 2-1	pacote 0-1 2024-02-13
+2025/26	US Monastir x CS Sfaxien	fr 0-1	pacote 0-2 2026-03-07 awd
+2025/26	Stade Tunisien x Olympique Béja	fr 3-2	pacote 0-2 2026-02-13 awd

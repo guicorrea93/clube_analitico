@@ -1,0 +1,16 @@
+bra-ce-1: site == local? True
+== bra-ce-1: pacote 112 edições, 8501 jogos; banco 112 edições, 8501 jogos; painel ED 112, EDS 112
+  1992: situacao vice ['Ceará'] != vice Guarani de Juazeiro
+bra-go-1: site == local? True
+== bra-go-1: pacote 83 edições, 8682 jogos; banco 83 edições, 8682 jogos; painel ED 83, EDS 83
+bra-sc-1: site == local? True
+== bra-sc-1: pacote 102 edições, 8721 jogos; banco 102 edições, 8721 jogos; painel ED 101, EDS 101
+  1933: edição fora do painel ED
+  1967: situacao vice ['Guarani-SC'] != vice Marcílio Dias; painel vice Guarani-SC
+  1969: situacao vice ['Criciúma'] != vice América-SC; painel vice Criciúma
+  2004: situacao vice ['Chapecoense'] != vice Hermann Aichinger; painel vice Chapecoense
+bra-ba-1: site == local? True
+== bra-ba-1: pacote 122 edições, 7359 jogos; banco 122 edições, 7359 jogos; painel ED 122, EDS 122
+  1999: situacao vice ['Vitória'] != vice Conquista-BA
+bra-pe-1: site == local? True
+== bra-pe-1: pacote 112 edições, 8749 jogos; banco 112 edições, 8749 jogos; painel ED 112, EDS 112

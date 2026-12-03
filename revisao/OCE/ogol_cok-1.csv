@@ -1,0 +1,48 @@
+temporada,data_ogol,mandante,visitante,placar_ogol,data_pacote,placar_pacote,diferenca
+2009,2009-11-06,Nikao Sokattak,Titikaveka,7-0,2009-11-04,7-0,data | fonte pacote RSSSF rsssf:cook09:55|ogol:7350216
+2009,2009-11-06,Matavera,Takuvaine,2-1,2009-11-04,2-1,data | fonte pacote RSSSF rsssf:cook09:56|ogol:7350217
+2009,2009-11-06,Tupapa Maraerenga,Avatiu,1-0,2009-11-04,1-0,data | fonte pacote RSSSF rsssf:cook09:57|ogol:7350218
+2010,2010-10-29,Avatiu,Puaikura,1-7,2010-11-05,1-7,data | fonte pacote RSSSF rsssf:cook2010:118|ogol:2820847
+2010,2010-11-05,Nikao Sokattak,Titikaveka,7-0,2010-11-02,7-0,data | fonte pacote RSSSF rsssf:cook2010:116|ogol:2820846
+2012,2012-09-01,Nikao Sokattak,Titikaveka,15-0,2012-09-05,15-0,data | fonte pacote RSSSF rsssf:cook2012:46|ogol:2820865
+2012,2012-09-15,Puaikura,Nikao Sokattak,3-0,2012-09-15,- awd,placar  | fonte pacote RSSSF rsssf:cook2012:62
+2012,2012-10-06,Nikao Sokattak,Avatiu,3-2,2012-10-09,3-2,data | fonte pacote RSSSF rsssf:cook2012:87|ogol:2820880
+2012,2012-10-27,Puaikura,Matavera,5-0,2012-10-25,5-0,data | fonte pacote RSSSF rsssf:cook2012:108|ogol:2820889
+2012,2012-11-03,Titikaveka,Avatiu,2-5,2012-11-06,2-5,data | fonte pacote RSSSF rsssf:cook2012:119|ogol:2820893
+2013,2013-09-05,Nikao Sokattak,Tupapa Maraerenga,0-1,2013-09-07,0-1,data | fonte pacote RSSSF rsssf:cook2013:57|ogol:3106948
+2013,2013-09-20,Titikaveka,Nikao Sokattak,2-4,2013-09-23,2-4,data | fonte pacote RSSSF rsssf:cook2013:74|ogol:3106969
+2013,2013-09-20,Matavera,Takuvaine,5-2,2013-09-24,5-2,data | fonte pacote RSSSF rsssf:cook2013:76|ogol:3106973
+2013,2013-10-31,Titikaveka,Takuvaine,3-0,2013-09-16,11-5,placar data | fonte pacote RSSSF rsssf:cook2013:67|ogol:3106963
+2013,2013-11-14,Takuvaine,Puaikura,0-6,2013-11-15,0-8,placar  | fonte pacote RSSSF rsssf:cook2013:138
+2013,2013-11-18,Tupapa Maraerenga,Takuvaine,0-0,2013-11-19,3-0 awd,placar  | fonte pacote RSSSF rsssf:cook2013:109
+2014,2014-08-23,Nikao Sokattak,Titikaveka,2-0,2014-08-25,2-0,data | fonte pacote RSSSF rsssf:cook2014:38|ogol:4301823
+2014,2014-08-30,Avatiu,Titikaveka,4-0,2014-09-01,4-0,data | fonte pacote RSSSF rsssf:cook2014:47|ogol:4301826
+2014,2014-09-20,Titikaveka,Takuvaine,1-3,,,sem jogo no pacote
+2014,2014-10-04,Puaikura,Titikaveka,10-0,2014-09-29,10-0,data | fonte pacote RSSSF rsssf:cook2014:84|ogol:4301839
+2014,2014-11-01,Takuvaine,Avatiu,2-2,2014-10-28,2-2,data | fonte pacote RSSSF rsssf:cook2014:126|ogol:4301851
+2014,2014-11-22,Nikao Sokattak,Avatiu,0-7,2014-11-24,0-7,data | fonte pacote RSSSF rsssf:cook2014:154|ogol:4301862
+2015,2015-10-24,Matavera,Titikaveka,2-1,2015-08-29,3-0,placar data | fonte pacote RSSSF rsssf:cook2015:37|ogol:4986038
+2015,2015-11-05,Takuvaine,Titikaveka,0-3,2015-11-07,2-4,placar data | fonte pacote RSSSF rsssf:cook2015:126
+2015,2015-11-26,Matavera,Tupapa Maraerenga,4-1,2015-11-28,4-1,data | fonte pacote RSSSF rsssf:cook2015:150|ogol:4986076
+2017,2017-11-25,Avatiu,Tupapa Maraerenga,0-0,,,sem jogo no pacote
+2019,2019-08-09,Avatiu,Puaikura,1-3,2019-09-23,1-3,data | fonte pacote RSSSF rsssf:cook2019:44|ogol:7314920
+2022,2022-09-03,Nikao Sokattak,Avatiu,1-2,2022-09-16,0-0,placar data | fonte pacote RSSSF rsssf:cook2022:47|ogol:9395683
+2022,2022-09-09,Matavera,Nikao Sokattak,4-1,2022-09-03,2-3,placar data | fonte pacote RSSSF rsssf:cook2022:35|ogol:9395678
+2022,2022-09-17,Tupapa Maraerenga,Nikao Sokattak,6-0,2022-10-22,0-2,placar data | fonte pacote RSSSF rsssf:cook2022:64|ogol:9395691
+2022,2022-09-24,Nikao Sokattak,Nikao Sokattak,0-4,,,sem jogo no pacote
+2022,2022-10-21,Titikaveka,Nikao Sokattak,4-2,2022-09-10,0-10,placar data | fonte pacote RSSSF rsssf:cook2022:43|ogol:9395682
+2022,2022-10-29,Avatiu,Nikao Sokattak,6-0,2022-11-12,2-2,placar data | fonte pacote RSSSF rsssf:cook2022:85|ogol:9395700
+2022,2022-11-05,Matavera,Nikao Sokattak,7-1,2022-09-03,2-3,placar data | fonte pacote RSSSF rsssf:cook2022:35|ogol:9395678
+2022,2022-11-11,Nikao Sokattak,Tupapa Maraerenga,2-6,2022-11-26,0-2,placar data | fonte pacote RSSSF rsssf:cook2022:98|ogol:9395705
+2022,2022-11-18,Nikao Sokattak,Nikao Sokattak,6-0,,,sem jogo no pacote
+2022,2022-11-26,Nikao Sokattak,Titikaveka,0-8,2022-11-05,6-0,placar data | fonte pacote RSSSF rsssf:cook2022:78|ogol:9395697
+2024,2024-08-11,Matavera,Avatiu,0-0,2024-08-10,3-0,placar  | fonte pacote RSSSF rsssf:cook2024:52
+2024,2024-08-18,Avatiu,Tupapa Maraerenga,5-0,2024-08-17,0-5,placar  | fonte pacote RSSSF rsssf:cook2024:59|ogol:10621637
+2024,2024-11-16,Avatiu,Tupapa Maraerenga,0-5,2024-08-17,0-5,data | fonte pacote RSSSF rsssf:cook2024:59|ogol:10621637
+2025,2025-09-14,Avatiu,Titikaveka,1-2,2025-08-09,1-2,data | fonte pacote RSSSF rsssf:cook2025:57
+2026,2026-09-26,Matavera,Titikaveka,0-0,2026-07-18,1-3,placar data | fonte pacote RSSSF rsssf:cook2026:38|ogol:12313381
+2026,2026-10-03,Titikaveka,Puaikura,1-0,2026-08-29,4-0,placar data | fonte pacote RSSSF rsssf:cook2026:81|ogol:12679725
+2026,2026-10-10,Nikao Sokattak,Titikaveka,1-0,2026-08-01,5-0,placar data | fonte pacote RSSSF rsssf:cook2026:52|ogol:12679715
+2026,2026-10-11,Tupapa Maraerenga,Matavera,0-0,2026-08-01,2-0,placar data | fonte pacote RSSSF rsssf:cook2026:53|ogol:12679717
+2026,2026-10-18,Matavera,Nikao Sokattak,0-1,2026-08-07,1-9,placar data | fonte pacote RSSSF rsssf:cook2026:57|ogol:12679718
+2026,2026-10-25,Puaikura,Matavera,2-1,2026-09-18,2-3,placar data | fonte pacote RSSSF rsssf:cook2026:100|ogol:12703561

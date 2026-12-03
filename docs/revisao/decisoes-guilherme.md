@@ -1,8 +1,10 @@
 # Decisões do Guilherme
 
-Revisão profunda de 22/11/2026. Tudo o que depende de você, num lugar só.
-Para responder, basta escrever no chat, por exemplo: "D-07: A" ou "D-17: ok" ("ok" = aceito a recomendação).
-Nas decisões com partes (a, b, c), dá para responder parte a parte: "D-19 b: A".
+Revisões de 22/11/2026 (D-01 a D-25, já respondidas) e de 03/12/2026 (D-26 a D-66, novas). Tudo o que depende de
+você, num lugar só.
+Para responder, basta escrever no chat, por exemplo: "D-30: A" ou "D-30: ok" ("ok" = aceito a recomendação).
+Nas decisões com partes (a, b, c), dá para responder parte a parte: "D-29 c: B".
+As novas estão em "Decisões novas (03/12/2026)", logo depois de "ERRADO NO AR".
 
 ## Respostas do Guilherme (22/11/2026)
 
@@ -13,91 +15,795 @@ Nas decisões com partes (a, b, c), dá para responder parte a parte: "D-19 b: A
 
 Os planos já tratam os ids dessas decisões como liberados para corrigir.
 
-## ERRADO NO AR (altos abertos que já aparecem no site)
+## ERRADO NO AR (03/12/2026)
 
-Você pode adiantar estes: são erros com prova, e a correção está pronta nos planos.
-52 ids em 8 competições, mais 23 de 4 competições publicadas depois da revisão (Paulista A2, Português, Peruano e
-Equatoriano; veja o fim desta seção). Os marcados "D-xx" esperam também uma decisão.
+Altos abertos no `achados.csv` que aparecem no site hoje (depois da reconferência e da 4ª rodada).
+São erros com prova; a correção está nos planos (`docs/revisao/plano-*.md` e `revisao/rodada4/plano_<GRUPO>.md`).
+Os marcados "D-xx" esperam também uma decisão sua (ver "Decisões novas" logo abaixo).
 
-**Paulista (`bra-sp-1`) — coleta Brasil (`plano-coleta-brasil.md`)**
-- SP-011: jogo falso "Paulista 127 x 0 LAF" (1928 LAF) aparece como recorde de goleada.
-- SP-002: vices errados em 14 edições (1906 a 2003).
-- SP-007: repescagem e torneio de rebaixamento contam como fase final (1951, 1998, 1999, 2003).
-- SP-008: a fase final não decide a ordem (1957, 1976, 1978, 1997, 2024, 2025).
-- SP-009: 1927 APEA, 13 jogos do Corinthians de Santo André gravados como Corinthians.
-- SP-010: 1927 LAF com 5 clubes de outra disputa; vice errado.
-- SP-012: 1942 sem Corinthians x Palmeiras; vice errado.
-- SP-013: 1930, Palmeiras vice sem a perda de 2 pontos.
-- QS-001: jogos de clube que abandonou contam na tabela (1913 LPF, 1914 LPF, 1927 LAF e outros).
-- QS-005: 1906 sem os pontos das desistências; vice errado.
-- QS-006: 1916 APEA, 2 jogos que não valeram contam; vice errado.
-- QS-015: 12 jogos com pontos dados fora de campo não aplicados (1915 a 1990).
-- SP-001 (D-07): 1973 só com a Portuguesa campeã.
+**Total: 114 no ar**, mais 21 só no banco e 3 que dependem só de decisão.
 
-**Italiano (`ita-1`) — coleta Europa (`plano-coleta-europa.md`)**
-- IT-002: 1947/48, Napoli em 18º; foi declassado para o último lugar.
+| Agente dono | No ar |
+|---|---|
+| coleta América do Sul | 35 |
+| coleta Brasil | 28 |
+| coleta CONCACAF | 27 |
+| coleta Europa | 9 |
+| coleta África | 8 |
+| coleta Ásia | 3 |
+| banco e painel (agente 1) | 3 |
+| coleta Oceania | 1 |
 
-**Espanhol (`esp-1`) — coleta Europa**
-- QE-002 (D-19): 1960/61, Betis 6º e Athletic 7º (pela regra das outras temporadas, o contrário).
+### Coleta América do Sul (35)
 
-**Argentino (`arg-1`) — coleta América do Sul (`plano-coleta-sulamerica.md`)**
-- AR-001: 1913 Federación, campeão errado (Estudiantes de Buenos Aires no lugar do de La Plata).
-- AR-002 a AR-013 (menos o 001): vices errados em 1895, 1896, 1912, 1913 Fed., 1919 (as duas), 1926 (as duas),
-  1976 Nacional, 1987/88, 1989/90 e 2008/09 Apertura. Em 1926 Amateurs só há 43 de 325 jogos.
-- AR-016: 1949, jogo "Gimnasia 1-0 Gimnasia" e desempates somados na tabela.
+**Argentino (`arg-1`)**
+- AR-005: 2008/09 Apertura, ordem dos empatados (vice San Lorenzo) fora da regra da época (D-19).
+- AR-010: 1912 Asociación, jogos de 4 clubes que saíram continuam; vice Racing.
+- AR-012: 1895, a tabela não conta os W.O.; Lomas Academicals acima do Flores.
+- AR-013: 1896, Belgrano x Lomas repetido (22 jogos; eram 20).
 
-**Uruguaio (`uru-1`) — coleta América do Sul**
-- UY-006: 1994-2025, a classificação final é a tabela do Apertura (28 edições).
-- UY-004: vices errados em 14 edições.
-- UY-001 (D-09): títulos de 1923 FUF, 1924 FUF e 1926, que a AUF não reconhece.
+**Argentino 2ª divisão (`arg-2`)**
+- ARG2-001 (D-26): 1970, campeão Morón e vice Almirante Brown, dupla de nenhuma fonte.
+- ARG2-002: 2024 e 2025, jogos do Talleres de Remedios de Escalada gravados no Talleres de Córdoba.
+- ARG2-003: 2015, jogos do Unión de Mar del Plata gravados no Unión de Santa Fe.
+- ARG2-007: 1969, 1970 e 2004/05 a 2006/07 com a tabela de uma fase ou do Clausura.
 
-**Chileno (`chi-1`) — coleta América do Sul**
-- CH-001: 1981 e 1983, a coluna Pts mostra o bônus (Colo Colo campeão com 2 pontos).
-- CH-002 a CH-009: vices errados (1944, 1955, 1968, 1982, 1984, 1985, 2016/17 Ap) e liguillas e desempates como
-  "Semifinal/Final" ou dentro da fase única.
+**Boliviano (`bol-1`)**
+- BOL1-001: 1994, só o Grupo A da 1ª fase e 3 "calculados"; faltam The Strongest, Oriente, Guabirá e Metalsan.
+- BOL1-002 (D-54): 1982, a final e a definição do vice estão em fases trocadas.
+- BOL1-005 (D-55): 1968, vice Guabirá; a FBF decretou o Litoral.
+- BOL1-009: 1990, 1991, 1993, 2002, 2010 Apertura e 2024 com a tabela de uma fase só.
 
-**Colombiano (`col-1`) — coleta América do Sul**
-- CO-001: vice errado em 55 edições.
-- CO-003: 1987 e 1991-1995 com tabela zerada.
-- CO-004 a CO-006: faltam ~1.400 jogos (1955-1966, 1976, 1986, 1988, 1989); 1964 com jogos duplicados.
-- CO-002 (D-02): a classificação final é a da 1ª fase (~60 edições).
+**Chileno (`chi-1`) e Copa Chile (`chi-copa`)**
+- CH-005: 1969, 1970, 1979, 1982 e 1990 sem os bônus; vice de 1982 errado.
+- CH-007: 1985, 2 placares errados (falta 3ª fonte).
+- CH-009: 1997 Apertura com a tabela anual; desempates do título dentro da fase única (1997, 2013/14).
+- CHICOPA-001 (D-52): 1983 é a Copa República (vice Naval); as fontes contam a Polla Gol (vice O'Higgins).
 
-**Paraguaio (`par-1`, o site é o pacote antigo) — coleta América do Sul**
-- PY-001: campeão fora do 1º lugar (1917, 1928, 1936, 1991): títulos do Olimpia, Libertad, Guaraní e Nacional errados.
-- PY-002: vices errados ou vazios (18 edições no site).
-- PY-003: tabelas antigas cortadas (1928 e 1936 com 1 clube).
-- PY-004: 1982-1995 com a tabela de uma fase só; 1989 com colunas trocadas.
-- PY-005: 1962-1966 com 152 jogos de copas de pré-temporada.
-- PY-022 (aviso cumprido tarde): o site já publicou o pacote novo do Paraguaio (commit fed171c, 22/11 às 11:18), e com
-  ele os vices quebrados de 1999 a 2003 e do Clausura 2020 (ex.: 1999 aparece Sportivo Luqueño). Ver PY-002.
+**Colombiano (`col-1` e `col-2`)**
+- CO-001 (D-31): 1989 (sem campeão) com vice e 3º no site.
+- CO-002: ordem dentro dos quadrangulares segue a campanha (D-02 parcial).
+- CO-004: 1966 com 350 de 364 jogos.
+- CO-006: faltam jogos em 1976, 1986, 1988 e 1989.
+- COL2-001 (D-48): 2ª divisão 2025 com um campeão; a Dimayor conta dois.
 
-**Publicados em 22/11 às 11:18 (commit fed171c), depois da revisão, com os erros do pacote**
+**Equatoriano (`ecu-1` e `ecu-2`)**
+- EC-001: classificação fora da oficial; 1988 com a LDU de Quito em 6º.
+- EC-003: 2009 a 2012, 3º e 4º trocados (disputas de 3º lugar).
+- ECU2-001: 10 edições com a tabela de uma etapa (2000, 2014-2018, 2021-2024).
+- ECU2-002: 2018, vice Fuerza Amarilla; é o América de Quito.
+- ECU2-003 (D-29 f): 1988, o 1º da tabela está ligado ao 9 de Octubre de Guayaquil.
 
-O site é igual ao arquivo local nestas quatro (conferido por md5 em 22/11).
+**Paraguaio (`par-1`) e Copa Paraguay (`par-copa`)**
+- PY-003: 1919, 1925 e 1944 com a tabela cortada.
+- PY-004: 1989 sem a tabela final de 12 clubes.
+- PARCOPA-001: 2023 e 2024, 3º e 4º contra o resultado da disputa do 3º lugar.
 
-- **Paulista A2 (`bra-sp-2`), coleta Brasil:**
-  - A2-001: faltam 17 edições (1967 a 1978 e 1980 a 1984);
-  - A2-002 a A2-006: vices errados em 1979, 1986, 1996, 1997 e 2013;
-  - A2-007 a A2-010: rebaixados e acessos errados;
-  - A2-011: a tabela de 2001.
-- **Português (`por-1`), coleta Europa:**
-  - PT-003: em 1944/45, o vice é o Sporting, não o Belenenses;
-  - PT-004 (D-20): Braga x Benfica 1986/87.
-- **Peruano (`per-1`), coleta América do Sul:**
-  - PE-001: vices de 1918 e 1921;
-  - PE-002: anos sem jogos com a tabela da 1ª fase;
-  - PE-004 a PE-006: 2020 antes do TAS (o Alianza aparece rebaixado) e 2021 sem a final nem os descontos;
-  - PE-008: classificação de um torneio só em 7 edições;
-  - PE-003: rebaixados a mais (este só no banco).
-- **Equatoriano (`ecu-1`), coleta América do Sul:**
-  - EC-001 e EC-002: classificação final fora da oficial em 31 edições;
-  - EC-003: disputas de 3º lugar como "Desempate do 2º";
-  - EC-005: rebaixados de 2025 errados;
-  - EC-004: faltam 90 rebaixamentos (este só no banco).
+**Uruguaio (`uru-1` e `uru-2`)**
+- UY-006: 2003 e 2008/09 ainda com a tabela de um torneio só.
+- URU2-001: 2009/10 a 2025, vice = clube do playoff; o 2º da tabela anual desce.
 
-Altos que estão só no banco (a tela não mostra a marca "rebaixado"): SP-015, IT-001, CH-010, CO-007, PY-011.
+**Venezuelano (`ven-1`) e Copa Venezuela (`ven-copa`)**
+- VEN1-001: 2021, o Hexagonal B entrou na "Final"; 3º a 7º errados.
+- VEN1-002: ~25 temporadas com Apertura e Clausura usam a tabela de um torneio só.
+- VEN1-005: 1966, vice Galicia; é o Portugués.
+- VENCOPA-002 (D-57 c): 1971, vice Anzoátegui; a RSSSF dá a UD Canarias.
 
-## Tabela das decisões pendentes
+### Coleta Brasil (28)
+
+**Paulista A2 (`bra-sp-2`)**
+- A2-009: os acessos falsos de 1950, 1979, 2001 e 2002 ainda aparecem (via `bra-sp-1`, RC4-014).
+
+**Carioca (`bra-rj-1`)**
+- BRARJ1-001: vices errados em 15 edições (1915 a 2025).
+- BRARJ1-002: repescagem, torneio de rebaixamento e Série B logo abaixo do campeão (1915, 1921-1923, 1998, 2017).
+- BRARJ1-003: a fase final não decide a ordem (1955, 1972, 1974, 1975, 1983).
+
+**Gaúcho (`bra-rs-1`)**
+- BRARS1-001 e CL4-009: campeão de 1933 "SÃO PAULO-RS", nome quebrado e cadastro separado do São Paulo-RS.
+- BRARS1-002: vices de 1921, 1986, 1993 e 2013.
+- BRARS1-003: 1986 e 1987 com a 2ª divisão misturada (vice de 1986 errado).
+- BRARS1-012 (D-27): 1918 conta título para os três honoríficos.
+
+**Paranaense (`bra-pr-1`)**
+- BRAPR1-001: vices de 1923 e 1940 (é o Operário-PR).
+- BRAPR1-003: 1963 com 71 jogos em dobro (1920 com 9).
+- BRAPR1-008: 2014, disputa de 3º lugar dentro da fase final; semifinalistas em 5º e 6º.
+
+**Catarinense (`bra-sc-1`)**
+- BRASC1-001: vices de 1967, 1969 e 2004 (o `edicoes.csv` está certo; a classificação não).
+- BRASC1-002: 1960, vice Avaí, que nem jogou a fase final.
+- BRASC1-003: 1973, vice Figueirense; é o Juventus de Rio do Sul.
+- BRASC1-004: 1976, a final cancelada no lugar da nova; vice Figueirense.
+
+**Goiano (`bra-go-1`)**
+- BRAGO1-001: 1990, pódio errado (vice Mineiros); faltam os play-offs.
+- BRAGO1-003 (D-56 b): 1958, vice Vila Nova; três fontes dão o Atlético.
+
+**Baiano (`bra-ba-1`)**
+- BRABA1-001: 1991, vice Vitória; é o Fluminense de Feira.
+
+**Alagoano (`bra-al-1`)**
+- BRAL1-001 (D-58): 1984 com os jogos de 1983 copiados.
+- BRAL1-002: 2009 com ~15 jogos em dobro.
+- BRAL1-003: 2008, os jogos anulados do Penedense contam.
+
+**Paraense (`bra-pa-1`)**
+- BRPA1-001: 1971 com os jogos de 1970; vice errado.
+- BRPA1-003: ~27 jogos em dobro (2003 a 2015).
+- BRPA1-004: vices de 1908, 1924 e 1971 no site.
+
+**Mato-Grossense (`bra-mt-1`)**
+- BRMT1-001: vices de 1943, 1947, 1950, 1951 e 1953 (tabela de turno único errada).
+- BRMT1-003: jogos em dobro em 2004, 2006 e 2011.
+
+**Amazonense (`bra-am-1`)**
+- BRAM1-001: 1996, vice Rio Negro; é o Cliper.
+
+### Coleta CONCACAF (27)
+
+**Estados Unidos (`usa-1`)**
+- USA1-001: 1926/27, vice Fall River com punição inventada; é o Boston Wonder Workers.
+- USA1-002: 8 edições (1921/22 a 1930) com clubes fora da tabela.
+
+**México (`mex-1`)**
+- MEX1-001 (D-31): 1930/31 e 2020 Clausura, sem campeão, mostram vice.
+
+**Canadá (`can-1`)**
+- CAN1-001: 1987 a 1992, Vancouver fora da tabela ("—").
+- CAN1-002: 2019 e 2020 sem o York9.
+
+**Costa Rica (`crc-1`)**
+- CRC1-001: 1999/00 a 2003/04 com a tabela de um torneio só.
+- CRC1-002: 2000/01 só com os grupos do Clausura.
+- CRC1-003: 1995/96 com a 2ª divisão (13º a 21º).
+- CRC1-004: 1932, vice La Libertad; é o Orión.
+
+**Guatemala (`gua-1`)**
+- GUA1-001: 23 torneios curtos, vice = 2º da fase regular, não o finalista.
+- GUA1-002: 14 temporadas longas, o mesmo erro.
+
+**El Salvador (`slv-1`)**
+- SLV1-001 (D-43): 2020 Clausura com o campeão que a FESFUT retirou.
+- SLV1-002: 1987/88, vice Firpo; é o FAS.
+
+**Jamaica (`jam-1`)**
+- JAM1-001: 1998/99 sem o Olympic Gardens.
+- JAM1-002: a disputa do 3º lugar não decide o 3º (6 edições).
+- JAM1-003: 1997/98, tabela calculada com parte dos jogos e um clube a mais.
+
+**Curaçao (`cuw-1`)**
+- CUW1-001: 12 edições sem o S.U.B.T. na tabela.
+- CUW1-002 (D-31): 2023/24 abandonado mostra pódio.
+
+**Haiti (`hai-1`)**
+- HAI1-003 (D-30): falta o Clôture 2025/26 (Violette; confirmar numa 2ª fonte).
+
+**Trinidad e Tobago (`tri-1`)**
+- TRI1-001: W Connection fora da tabela em 7 edições; vices de 2004, 2006 e 2008 errados.
+- TRI1-002: 2004 e 2006-2009 com a tabela da fase regular; vice de 2007 errado.
+- TRI1-003: 1999 com a tabela do meio da temporada; vice errado.
+- TRI1-004: 1908, vice com +10 pontos inventados; é o Casuals.
+- TRI1-005: 2023/24 a 2025/26 sem o 1976 FC Phoenix.
+- TRI1-008 (D-41): 1982 e 1983, campeão ASL Sports, da liga rival.
+
+**Suriname (`sur-1`)**
+- SUR1-001: 1966, vice Robinhood (erro de vice).
+- SUR1-002: 1999/00 e 2025/26 com clubes fora da tabela.
+
+### Coleta Europa (9)
+
+- RC4-004 (`ita-1`): vices de 1901, 1902, 1921/22 CCI e 1923/24 (pega o 2º da lista, não o finalista).
+- CL4-023 (`aut-1`): SVS Linz com os jogos do LASK (1960/61 a 1963/64).
+- BEL1-001 (`bel-1`): Lommel 2001/02 e Mouscron 2008/09 "rebaixados" na Corrida (foram excluídos no ano seguinte).
+- GRE1-001 (`gre-1`, D-32 b): vices de 2007/08 a 2016/17 pela fase regular.
+- GRE1-002 (`gre-1`): 1932/33, jogo invertido; vice AEK, é o Aris.
+- NED1-001 (`ned-1`, D-40): 1892/93 e 1896/97 sem campeão.
+- POL1-001 (`pol-1`): 1952, ordem do 3º ao 12º (Wisła em 3º).
+- SCO1-004 (`sco-1`): Rangers "rebaixado" em 2011/12 (faixa no 2º lugar da Corrida).
+- TUR1-001 (`tur-1`): 1946 Millî Küme com a tabela do grupo de Istambul (Fenerbahçe, Vefa e Galatasaray com 0 jogos).
+
+### Coleta África (8)
+
+- ALG1-001 (`alg-1`): 2019/20, vice ES Sétif; é o MC Alger (média de pontos).
+- ALG1-002 (`alg-1`): 1999/00, vice MC Oran; é o MO Constantine.
+- EGY1-002 (`egy-1`): 1977/78, Factory 36 em 14º; é 13º e rebaixado.
+- EGY1-003 (`egy-1`): 1993/94, El-Merreikh de Port Said em 14º; é 13º e rebaixado.
+- GHA1-001 (`gha-1`): 1969 e 1970 com a Lower League (36 e 50 clubes); vice errado.
+- MAR1-001 (`mar-1`): 1972/73, vice FUS Rabat; é o MAS Fès.
+- MAR1-002 (`mar-1`, D-61): 1973/74, vice FUS Rabat; é o Raja.
+- NGA1-001 (`nga-1`): 1985 some do painel; 1995 e 1998 sem o campeão certo.
+
+### Coleta Ásia (3)
+
+- UAE1-001 (`uae-1`): 1985/86 sem o campeão e o vice na tabela; vitórias lidas como pontos.
+- UAE1-002 (`uae-1`): 1982/83, tabela só com o Sharjah.
+- UAE1-003 (`uae-1`): 1989/90 sem o campeão Al-Shabab.
+
+### Banco e painel (3)
+
+- PN4-001 (`sur-1`): medalhas de "Por clube" e "Participações" deslocadas uma edição desde 1930/31.
+- PN4-002 (`uae-1` e `ecu-2`, D-37): ouro para o 1º da tabela, não para o campeão oficial.
+- BRMT1-004 (`bra-mt-1`): 2001, o painel mostra vice o Mixto; é o União.
+
+### Coleta Oceania (1)
+
+- NCL1-001 (`ncl-1`): 1998, a "Final" é a volta da semifinal; falta a final.
+
+### Altos só no banco (21; a tela não mostra)
+
+- Marca "rebaixado" errada ou faltando:
+  - América do Sul: CO-007, EC-004, PE-003, CH-010;
+  - Brasil: BRAGO1-002, BRACE1-002, BRAPE1-003;
+  - Europa: TUR1-002, GRE1-003, CYP1-004, NOR1-002, SUI1-001, AUT1-001, AUT1-002 (este com a D-29 h);
+  - CONCACAF: HON1-003, CRC1-012, GUA1-007, SLV1-006, PAN1-005.
+- Datas com o ano errado ou não lidas (Brasil): BRPA1-002 (Paraense 2003-2015), BRMT1-002 (Mato-Grossense 1976-1997).
+
+### Altos que dependem só de decisão (3; o site segue a regra de hoje)
+
+- SDN1-001 (D-28): Sudão 2026, hoje certo pela decisão em vigor.
+- SDN1-003 (D-44): Sudão anos 1960-1970 e 1988, lista da RSSSF.
+- MLI1-003 (D-45): Mali 1990/91 e 1993/94 sem campeão.
+
+## Decisões novas (03/12/2026)
+
+4ª rodada da revisão: 21 grupos (`revisao/rodada4/decisoes_<GRUPO>.md`). Perguntas iguais de grupos diferentes foram
+juntadas. O "id do revisor" serve para achar o texto original.
+
+**Como responder:** "D-30: A" ou "D-30: ok" ("ok" = aceito a recomendação). Nas que têm partes: "D-29 c: B".
+
+Não reabertas (sem prova nova):
+- **Peru 1912-1921 (D-06):** nenhum revisor trouxe prova nova. Segue decidido; falta só a coluna de pontos (PE-019).
+- **Vanuatu 2018** (Malampa Revivors) e **Ilhas Cook 1993 e 1997** (Avatiu e Tupapa): a Wikipédia fr diz outra coisa, sem
+  fonte própria. Ficam como você decidiu (OCE-D4, OCE-D5).
+
+Reabertas porque o revisor trouxe prova nova: D-41 (Trinidad 1982-1983, decidido em 02/12), D-45 (Mali, escopo de 02/12),
+D-55 a (Bolívia 1968) e D-66 d (Lae FC, decidido em 24/11).
+
+### Tabela
+
+| D | Competição | Pergunta | Recomendação |
+|---|---|---|---|
+| D-26 | Argentino 2ª | 1970: Morón ou Ferro campeão? | A: Ferro, vice Almirante Brown |
+| D-27 | Gaúcho | 1918: os 3 honoríficos contam título? | B: edição não oficial, sem título |
+| D-28 | Sudanês | 2026: Al-Hilal até o CAS decidir? | A: manter o Al-Hilal |
+| D-29 | Várias | Mudança de cidade, compra de vaga, fusão: mesmo clube? | Regra nova + casos (ver partes) |
+| D-30 | Várias | Edições de 2026 já terminadas | A: entram já (D-01) |
+| D-31 | Várias | Edição sem campeão mostra vice? | A: não; só a nota |
+| D-32 | México, Grécia, Samoa | Ordem final x tabela de uma fase | seguir a D-02 |
+| D-33 | MLS | Artilheiro com ou sem playoffs? | A: fase regular |
+| D-34 | Escudos | Clube separado com escudo do sucessor? | sem escudo; buscar o da época dos famosos |
+| D-35 | Todas | Nome único sem acento e caixa? | A: comparar sem acento |
+| D-36 | Painel | Mostrar W.O. e jogos não disputados? | mostrar; totais sem W.O. |
+| D-37 | Painel | Campeão oficial fora da tabela | pódio só com o oficial e nota |
+| D-38 | Painel | Clubes que jogaram e estão fora da tabela | lista embaixo, "parcial" |
+| D-39 | Painel | "Títulos por estado" fora do Brasil | "por região" |
+| D-40 | Holandês | Títulos de 1892/93 e 1896/97 | B: HFC e RAP |
+| D-41 | Trinidad e Tobago | 1982-1983: ASL Sports ou Defence Force? | B: Defence Force |
+| D-42 | Haiti | 1996: Aigle Noir ou Racing Gonaïves? | A: Aigle Noir, com nota |
+| D-43 | El Salvador | Clausura 2020: campeão? | A: sem campeão |
+| D-44 | Sudanês | Anos 1960-1970 e 1988: que lista? | A: RSSSF, com aviso |
+| D-45 | Malinês | 1993/94 e 1990/91: título? | B: 1993/94 Stade Malien (se a FIFA confirmar) |
+| D-46 | Marroquino | 1919/20 e 1942/43 | A: RSSSF |
+| D-47 | Venezuelano | Adecuación 2015 conta título? | B: com aviso, sem título |
+| D-48 | Colombiano 2ª | 2025: um ou dois campeões? | A: 2025-I e 2025-II |
+| D-49 | Argentino 2ª | 2014: Colón e Unión campeões? | B: sem campeão |
+| D-50 | Argentino 2ª | 1899-1900: Banfield Athletic = Banfield? | A: o mesmo |
+| D-51 | Argentino 2ª | 1906: reservas do Estudiantes? | A: como está |
+| D-52 | Copa Chile | 1983: qual torneio? | Polla Gol (vice O'Higgins) |
+| D-53 | Japonês | Torneio especial de 2026 | B: com aviso, sem título |
+| D-54 | Boliviano | 1977-1999: vice = finalista ou "subcampeón"? | A: finalista |
+| D-55 | Boliviano | Vices de 1968 e 1963 | a: Litoral; b: Municipal |
+| D-56 | Estaduais | 5 vices em dúvida (CE, GO, PA, AL) | ver partes |
+| D-57 | Várias | 3 vices em dúvida (COL2, NGA, Copa VEN) | ver partes |
+| D-58 | Alagoano | 1984 com jogos copiados de 1983 | A: tirar os copiados |
+| D-59 | Estaduais | W.O. com placar 3-0 | A: sem gols (D-15) |
+| D-60 | Estaduais | Completar pelo Futebol Nacional? | A: sim, depois das correções |
+| D-61 | Norte da África | Wikipédia fr para buracos? | C Tunísia; B Argélia |
+| D-62 | Escocês | Rebaixados de 1938/39 | B: Queen's Park e Raith |
+| D-63 | Brasil | Identidade de clubes (3 casos) | ver partes |
+| D-64 | Europa | Identidade de clubes (7 casos) | ver partes |
+| D-65 | Américas | Identidade de clubes (4 casos) | ver partes |
+| D-66 | África e Oceania | Identidade de clubes (6 casos) | ver partes |
+
+### As pendências que você já tinha listado
+
+#### D-26 Argentino 2ª divisão 1970: Morón ou Ferro?
+- **Pergunta:** quem é o campeão de 1970?
+- **Formato:** 30 rodadas (Morón 1º, 41 pts); depois o "Torneo Campeonato" dos 8 primeiros (Ferro 1º, Almirante Brown 2º,
+  Morón 8º); Ferro subiu.
+- **Opções:**
+  - A) Ferro campeão, Almirante Brown vice; Morón com a nota "1º da fase regular";
+  - B) Morón campeão, Arsenal vice (1º e 2º da fase regular); Ferro com nota;
+  - C) como hoje (Morón e Almirante Brown): dupla de nenhuma fonte.
+- **Prova:** a favor de A: https://www.rsssf.org/tablesa/arg2-70.html ("Championship Group");
+  https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1970_(Argentina) ; páginas es do Ferro e do Morón.
+  A favor de B: https://www.rsssf.org/tablesa/arg2champ.html ; https://es.wikipedia.org/wiki/Primera_B_(Argentina) .
+- **Recomendação:** A. O grupo final decidiu título e acesso, e os dois clubes contam assim. As listas copiam o 1º da fase
+  regular.
+- **Ids:** ARG2-001 (e a ordem de 1970 no ARG2-007). Id do revisor: D-26 (SAB).
+
+#### D-27 Gaúcho 1918: os três "campeões honoríficos" contam título?
+- **Hoje (no ar):** edição sem jogos com Brasil de Pelotas, Cruzeiro-RS e 14 de Julho; o título conta para os três.
+  O escopo de 25/11 era 1919-2026.
+- **Opções:**
+  - A) como está;
+  - B) edição **não oficial**, com os três e o aviso "honoríficos, reconhecidos pela FGF em dez/2021; não é título
+    oficial", sem contar título (como a D-10);
+  - C) tirar 1918 e citar os honoríficos na observação de 1919.
+- **Prova:** FGF, 12/04/2022 ("não se aplica aos mesmos o título oficial de campeão estadual"):
+  https://fgf.com.br/noticia/fgf-entrega-ao-14-de-julho-trofeu-do-titulo-honorifico-do-gauchao-de-1918 ; UOL, 22/01/2022:
+  https://www.uol.com.br/esporte/futebol/ultimas-noticias/2022/01/22/como-tres-times-viraram-campeoes-gauchos-mais-de-100-anos-apos-o-titulo.htm
+- **Recomendação:** B. A própria FGF diz que não é título oficial; a história fica visível sem mudar a contagem.
+- **Ids:** BRARS1-012. Id do revisor: D-26 (BRA).
+
+#### D-28 Sudão 2026: o título fica com o Al-Hilal enquanto o CAS não decide?
+- **Opções:**
+  - A) manter o Al-Hilal (decisão do comitê de recursos, nov/2026) e trocar só se o CAS mudar;
+  - B) voltar ao Al-Merreikh (decisão de julho, que a RSSSF e a fr ainda mostram);
+  - C) 2026 sem campeão até o CAS.
+- **Prova:** https://africasoccer.com/?p=655441 (11/11/2026: comitê anulou o 2-0 de tribunal; Al-Merreikh vai ao CAS);
+  https://africasoccer.com/?p=655433 ; https://www.rsssf.org/tabless/soed2026.html (parou em julho).
+- **Recomendação:** A. É a decisão oficial em vigor; a correção para voltar já está pronta no pacote. Conferir o CAS de
+  tempos em tempos.
+- **Ids:** SDN1-001. Id do revisor: D-AFC-01.
+
+#### D-29 Mudança de cidade, compra de vaga e fusão: quando é o mesmo clube?
+O plano de coleta (2.2, 25/11) diz: "mudança de cidade, compra de vaga e refundação geram outro clube". Cinco grupos
+acharam casos em que a regra separa clubes que liga, clube e fontes contam como um só (Paykan, RDA, Atlante/Necaxa,
+África do Sul). Primeiro a regra; depois os casos, com a recomendação já pela regra.
+
+- **a) A regra**
+  - Opções:
+    - A) nova regra (rec.):
+      1. mudança de cidade do **mesmo** clube (mesmo dono e registro; liga e clube contam a história junta) = mesmo
+         clube, com a cidade de cada época na observação;
+      2. compra de vaga ou de franquia que cria um time novo, e refundação = outro clube (como hoje);
+      3. troca só de nome ou de sociedade na mesma cidade = mesmo clube (já está no plano);
+      4. fusão = continuação quando o clube resultante assume a história de um dos dois; senão, clube novo.
+    - B) manter o plano como está (toda mudança de cidade gera outro clube).
+  - Prova: https://en.wikipedia.org/wiki/Paykan_F.C. ; https://de.wikipedia.org/wiki/F.C._Hansa_Rostock ;
+    https://es.wikipedia.org/wiki/Club_Necaxa ; precedentes já no banco: Coreia (Yukong, Ilhwa, LG) e Japão (Toshiba =
+    Consadole) ficaram um clube só; Morelia → Mazatlán (compra de franquia) já está separado.
+  - Recomendação: A. Ninguém conta esses clubes como dois; a regra de 25/11 foi pensada para compra de vaga.
+- **b) Paykan (Irã): Teerã, Qazvin (2008-2012) e Qods (2013+)**
+  - Opções: A) um clube só (hoje), com as cidades na observação; B) três cadastros; C) Teerã/Qods juntos e Qazvin à parte.
+  - Prova: https://en.wikipedia.org/wiki/Paykan_F.C. (mesmo dono, a Iran Khodro; o clube conta a história como uma só).
+  - Recomendação: A. Ids: IRN1-008. Id do revisor: D-ASI-01.
+- **c) RDA: Empor Lauter → Hansa Rostock (1954); Vorwärts Leipzig → Berlim → Frankfurt/Oder (1953, 1971)**
+  - Opções: A) um cadastro só (hoje); B) separar pela regra antiga.
+  - Prova: https://de.wikipedia.org/wiki/1._FC_Frankfurt ; https://de.wikipedia.org/wiki/F.C._Hansa_Rostock
+  - Recomendação: A. O Dynamo Berlin segue à parte e o título de 1952/53 fica com o Dresden. Ids: GDR1-006. Id do revisor:
+    D-EUC-01.
+- **d) Atlante (Cancún 2007-2020) e Necaxa (Aguascalientes desde 2003)**
+  - Opções: A) um clube só (hoje), ajustando a cidade de exibição; B) separar.
+  - Prova: https://es.wikipedia.org/wiki/Atlante_F%C3%BAtbol_Club ; https://es.wikipedia.org/wiki/Club_Necaxa
+  - Recomendação: A. Ids: MEX1-011. Id do revisor: D-CCA-2.
+- **e) África do Sul: compras de franquia e fusões**
+  - Hoje: SuperSport United = Pretoria City (um); Jomo Cosmos ≠ Highlands Park (dois); Thanda Royal Zulu = Benoni Premier
+    United (um); Cape Town Spurs = Ajax Cape Town (um); Rivers United (fusão de 2016, Nigéria) clube novo.
+  - Opções: A) compra de franquia = outro clube sempre (separa SuperSport de Pretoria City); B) como está (troca só de
+    nome na mesma cidade = mesmo; troca de cidade no meio da temporada fica no clube daquela temporada, com nota).
+  - Prova: https://en.wikipedia.org/wiki/SuperSport_United_F.C. ; https://en.wikipedia.org/wiki/Highlands_Park_F.C._(1959) ;
+    https://www.rsssf.org/tablesz/zaf08.html ; https://en.wikipedia.org/wiki/Cape_Town_Spurs_F.C.
+  - Recomendação: B, que é a regra A. Ids: sem achado aberto (casos ligados: RSA1-002). Ids do revisor: D-AFB-01, D-AFB-04.
+- **f) Equador 2ª divisão 1988: "9 de Octubre de Manta" (a franquia virou o Delfín em 1989)**
+  - Opções: A) clube novo "9 de Octubre de Manta", campeão e 1º de 1988, com nota (Delfín fica com 2 títulos); B) o 1º da
+    tabela vira Delfín (3 títulos); C) como hoje (o 1º ligado ao 9 de Octubre de Guayaquil).
+  - Prova: https://es.wikipedia.org/wiki/Delf%C3%ADn_Sporting_Club ; https://www.rsssf.org/tablese/ecua2champ.html
+  - Recomendação: A (cessão de franquia = outro clube). B também resolve o painel (PN4-002). Ids: ECU2-003, PN4-002.
+    Id do revisor: D-30 (SAB).
+- **g) El Salvador: o Hércules de 2025 (ficou com a vaga do Once Deportivo) é o campeão de 1927-1930?**
+  - Opções: A) separar; B) juntos (decisão da coleta: "histórico renascido").
+  - Prova: coleta/slv-1/clubes_slv.py; plano 2.2.
+  - Recomendação: A (compra de vaga). O escudo de 1904 sai do clube de 2025. Ids: SLV1-009. Id do revisor: SLV1-009 (CCB).
+- **h) Áustria: Innsbruck e Salzburg**
+  - Innsbruck hoje em 4 cadastros. Opções: A) como está, com "não rebaixado: troca de licença"; B) Wacker, Swarovski Tirol
+    e Tirol Innsbruck num clube (10 títulos), o de 2002 à parte; C) tudo junto. Recomendação: B (troca de nome e de
+    sociedade na mesma cidade; a falência de 2002 gera clube novo).
+  - Red Bull Salzburg com o Austria Salzburg (17 títulos). Opções: A) como está, com o nome da época (D-03); B) separar.
+    Recomendação: A (a liga conta 17).
+  - Prova: https://de.wikipedia.org/wiki/%C3%96sterreichischer_Meister_(Fu%C3%9Fball)
+  - Ids: AUT1-007, AUT1-002. Ids do revisor: AUT1-007a, AUT1-007b.
+- **i) Atlético Tetuán (Espanhol 1951/52) e Moghreb Tétouan (Marrocos)**
+  - Opções: A) separados (hoje), e o Atlético Tetuán sem o escudo do Moghreb; B) um só.
+  - Prova: https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_de_Tetu%C3%A1n (o clube se dividiu em 1956).
+  - Recomendação: A. Ids: sem achado aberto (escudo no D-34). Id do revisor: D-CL4-04.
+
+### Regras gerais
+
+#### D-30 Edições de 2026 (e 2025/26) já terminadas
+- **Pergunta:** a D-01 já diz "o que terminou entra agora". A dúvida é só a fonte: a RSSSF ainda não fechou a página do ano.
+- **Casos:** Copa Argentina 2026 (Boca 3-0 Platense) e Copa Venezuela 2026 (Deportivo Táchira); K League 2026 (FC Seoul);
+  Primera Nacional 2026 (ARG2-013); Primera B Colômbia 2026-I e II (COL2-003); Serie B Equador 2026 (ECU2-007); Haiti
+  Clôture 2025/26 (HAI1-003, alto: só a Wikipédia en dá; confirmar antes). O torneio especial do Japão está na D-53.
+- **Opções:**
+  - A) coletar já com a fonte que tiver o ano inteiro (site da liga, ESPN, transfermarkt, Wikipédia) e conferir com a RSSSF
+    quando ela fechar;
+  - B) esperar a RSSSF (a base da coleta).
+- **Prova:** https://ko.wikipedia.org/wiki/K리그1 ; https://en.wikipedia.org/wiki/Copa_Argentina ;
+  https://en.wikipedia.org/wiki/Ligue_Ha%C3%AFtienne ; https://es.wikipedia.org/wiki/Categor%C3%ADa_Primera_B
+- **Recomendação:** A, que é a D-01. No Haiti, só com uma 2ª fonte. O revisor das copas preferiu B.
+- **Ids:** ARG2-013, COL2-003, ECU2-007, KOR1-002, HAI1-003. Ids do revisor: D-ASI-03; "(sem id)" do SAC.
+
+#### D-31 Edição sem campeão mostra vice?
+- **Hoje:** o painel monta vice e pódio em edições abandonadas ou sem título (México 1930/31 e 2020 Clausura; Curaçao
+  2023/24; Holanda 2019/20; Egito, Tunísia, Angola, RD Congo, Gana, Nigéria; Itália 1926/27; Alemanha 1903/04 e 1921/22;
+  Uruguai 1923, 1924, 1926, 1947, 1948; Colômbia 1989; Mato-Grossense 1944; Argentino 2ª 1948).
+- **a) Regra**
+  - Opções: A) sem campeão = sem vice e sem pódio; só a nota da edição; B) mostrar o 2º da tabela como vice.
+  - Prova: suas D-09 e D-22 c (Uruguai sem campeão e 1947 sem vice);
+    https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Uruguay#T%C3%ADtulos_de_liga_por_a%C3%B1o
+  - Recomendação: A. Já é a lógica das D-09 e D-22; falta virar regra do painel e das coletas.
+- **b) Polônia 1951: campeão (Ruch, pela copa) sem vice definido**
+  - Opções: A) vice vazio, e o painel mostra a nota da edição no Pódio; B) vice Wisła (finalista da copa).
+  - Prova: https://pl.wikipedia.org/wiki/Mistrzostwa_Polski_w_pi%C5%82ce_no%C5%BCnej_m%C4%99%C5%BCczyzn ("o regulamento não
+    definiu o vice").
+  - Recomendação: A.
+- **Ids:** MEX1-001, CUW1-002, NED1-002, EGY1-004, COD1-006, GHA1-002, BRMT1-005, ARG2-010, RC4-018, RC4-019, RC4-025,
+  UY-003, POL1-005. Ids do revisor: MEX1-001 (plano CCA), D-EUC-05.
+
+#### D-32 Classificação final: a D-02 vale também aqui?
+A D-02 (22/11) já manda: soma de todos os jogos; campeão e vice; depois a última fase de liga; depois por fase
+alcançada. Isso já resolve VEN1-002, BOL1-009, CRC1-001, ARG2-007, ECU2-001, TRI1-002, URU2-001 (não precisam de
+resposta). Três casos pedem você:
+- **a) México, torneios curtos (Apertura/Clausura)**
+  - Hoje: até o Clausura 2011 por fase alcançada; depois, a tabela da fase regular com campeão e vice em cima.
+  - Opções: A) fase regular em todos (o revisor recomendou); B) fase alcançada em todos, como a D-02.
+  - Prova: docs/coleta/mex-1.md (coluna Classificação muda em 2011 Apertura).
+  - Recomendação: **B**. A A muda a D-02 sem prova nova (o argumento é "é a tabela que a liga publica"). Se quiser abrir
+    exceção para ligas com liguilla (México, MLS), responda A.
+- **b) Grécia 2007/08 a 2016/17: o play-off europeu dá o 2º ao 5º?**
+  - Opções: A) sim, como a classificação oficial; B) não (hoje: fase regular).
+  - Prova: https://el.wikipedia.org/wiki/Πρωτάθλημα_Ελλάδας_ποδοσφαίρου_ανδρών (nota antes de 2007-08);
+    https://en.wikipedia.org/wiki/List_of_Greek_football_champions
+  - Recomendação: A. É a última fase de liga (D-02), não desempate; o pacote já faz assim desde 2019/20. Muda 6 vices.
+- **c) Samoa 2024: que tabela?**
+  - Opções: A) a da fase regular (hoje); B) a soma de todas as fases, que é o critério do título.
+  - Prova: https://www.rsssf.org/tabless/samoa2025.html ("aggregate table of all stages").
+  - Recomendação: B.
+- **Ids:** MEX1-006, GRE1-001, SAM1-002. Ids do revisor: D-CCA-5, D-EUB-1, OCE-D6.
+
+#### D-33 Artilheiro da MLS: só a fase regular?
+- **Opções:** A) fase regular (a Chuteira de Ouro oficial); B) todos os jogos (hoje: Messi 34 em 2025; a lista diz 29).
+- **Prova:** https://en.wikipedia.org/wiki/MLS_Golden_Boot
+- **Recomendação:** A. É a sua regra da D-17 (vale a contagem oficial da liga). Hoje só 7 de 22 anos batem.
+- **Outros artilheiros em dúvida** (Venezuela, Bolívia, Suíça, Noruega, Paranaense...): pedem 3ª fonte, não decisão.
+- **Ids:** USA1-010. Id do revisor: D-CCA-4.
+
+#### D-34 Escudo de clube separado por refundação ou compra de vaga
+- **Hoje:** o ogol dá o mesmo código ao clube antigo e ao novo; os dois saem com o escudo do novo (37 grupos). Ex.: Green
+  Cross com o do Temuco, Bloemfontein Celtic com o do Royal AM, Bay United com o do Polokwane City, Wa All Stars com o do
+  Legon Cities, Dukla Praga com o do Příbram, Guaratinguetá com o do Americana.
+- **Opções:**
+  - A) clube diferente fica sem escudo até achar o da época;
+  - B) aceitar o escudo do sucessor;
+  - C) A, e buscar já o escudo da época na Wikipédia dos mais vistos (Dukla, Green Cross, Bloemfontein Celtic).
+- **Prova:** revisao/CL4/lista_escudos_iguais.txt; revisao/PN4/escudos_colisao.txt;
+  https://fr.wikipedia.org/wiki/Football_Club_de_Nancy
+- **Recomendação:** C. Escudo de outro clube é informação errada. Onde é o mesmo clube com outro nome (AZ, Groningen,
+  Montpellier, Troyes), o escudo da linhagem fica. A Sanjoanense brasileira com o escudo da portuguesa é erro, não decisão.
+- **Ids:** CL4-032, CL4-033, PN4-008, RC4-024. Ids do revisor: D-CL4-02, PN4-D5.
+
+#### D-35 Nome único: comparar sem acento, caixa e pontuação
+- **Hoje:** a regra compara o nome exato. "Olimpia" x "Olímpia", "Hercules" x "Hércules", "Falcón FC" x "Falcon FC",
+  "Nautico" x "Náutico" passaram e dividem escudo e cor no painel.
+- **Opções:** A) a regra passa a comparar sem acento, caixa e pontuação (o critério do arquivo de escudo), e o agente 1 tira
+  a chave do escudo do nome; B) só o agente 1 muda a chave; C) deixar.
+- **Prova:** revisao/CL4/homonimos.py; https://clubeanalitico.pages.dev/?c=par-1#clube/resumo/olimpia
+- **Recomendação:** A. Custa uma linha em cada conferência e evita o erro nas próximas coletas.
+- **Ids:** CL4-001 (e CL4-002 a CL4-005, com a D-25 e). Id do revisor: D-CL4-03.
+
+### Painel (agente 1)
+
+#### D-36 Jogos sem placar: mostrar no painel?
+- **Hoje:** 2.949 jogos não aparecem em lugar nenhum (931 W.O., 502 de tribunal sem gols, 1.041 não disputados, 467
+  abandonados). As tabelas estão certas.
+- **Opções:** 1) como está; 2) mostrar só W.O. e tribunal na aba Jogos ("W.O." no lugar do placar); 3) mostrar também os
+  não disputados e abandonados (linha cinza), com a observação como dica.
+  E nos totais do clube: a) W.O. não conta (hoje); b) conta como jogo e vitória, sem gols.
+- **Prova:** revisao/PN4/jogos_sem_placar.txt (arg-1 709, arg-2 356, cod-1 160, mli-1 142, sur-1 115).
+- **Recomendação:** 3 com "a". Quem abre os jogos de 1929 na Argentina hoje não entende a tabela; os totais seguem só com
+  placar.
+- **Ids:** PN4-014. Id do revisor: PN4-D1.
+
+#### D-37 Campeão oficial fora da tabela (Emirados 1982/83, 1985/86, 1989/90; Equador 2ª 1988)
+- **Hoje:** o Por campeonato põe em ouro o 1º da tabela; a História mostra o campeão oficial.
+- **Opções:** 1) pódio só com campeão e vice oficiais, tabela sem cores de pódio e nota automática ("tabela parcial; título
+  decidido fora dela"); 2) esconder o pódio e deixar a nota; 3) manter.
+- **Prova:** docs/revisao/avisos-do-painel.md, seção 2.
+- **Recomendação:** 1. A página não pode mostrar dois campeões. Vale enquanto a coleta não completa as tabelas (UAE1-001 a
+  003).
+- **Ids:** PN4-002. Id do revisor: PN4-D2.
+
+#### D-38 Clubes que jogaram e estão fora da classificação (120 edições, 18 competições)
+- **Hoje:** entram no fim com "—" e "N sem posição na fonte" (sai "Lanterna nullº").
+- **Opções:** 1) manter; 2) tirar da tabela e listar embaixo ("Jogaram nesta edição, fora da classificação final"), com a
+  nota "Classificação parcial".
+- **Recomendação:** 2. Lanterna e destaques param de pegar esses clubes. Os erros de pacote (clube perdido pelo leitor)
+  continuam com a coleta.
+- **Ids:** PN4-018. Id do revisor: PN4-D3.
+
+#### D-39 "Títulos por estado" nas ligas estrangeiras
+- **Opções:** 1) manter "estado"; 2) "Títulos por região" fora do Brasil; 3) esconder fora do Brasil.
+- **Recomendação:** 2. As regiões estão preenchidas em 60 das 80 estrangeiras (Buenos Aires x interior, Cairo x resto).
+- **Ids:** PN4-015. Id do revisor: PN4-D4.
+
+### Títulos
+
+#### D-40 Holanda: títulos de 1888/89, 1889/90, 1892/93 e 1896/97
+- **Hoje:** as 4 sem campeão (RSSSF): RAP 4, HFC 1, Concordia 0.
+- **Opções:** A) como está; B) 1892/93 para o HFC e 1896/97 para o RAP (campeão do oeste, como o pacote já conta em
+  1890/91-1895/96); 1888/89 e 1889/90 seguem sem campeão; C) B e mais 1888/89 (Concordia) e 1889/90 (HFC).
+- **Prova:** https://www.rsssf.org/tablesn/nedchamp.html ; https://en.wikipedia.org/wiki/List_of_Dutch_football_champions ;
+  https://www.voetbalarchieven.nl/overzichten/overzicht-kampioenen/
+- **Recomendação:** B. Mesmo critério dos anos vizinhos; antes de 1890 não havia liga. Ajax, PSV e Feyenoord não mudam.
+- **Ids:** NED1-001. Id do revisor: NED-A.
+
+#### D-41 Trinidad e Tobago 1982 e 1983: ASL Sports ou Defence Force? (reabre a decisão de 02/12)
+- **Hoje (no ar):** ASL Sports, campeão da TTPSL (liga profissional rival), como a lista da RSSSF e a sua decisão de 02/12.
+- **Prova nova:** a página da própria RSSSF de 1982 separa a "TTFA National League" (da federação, Defence Force) da "TTPSL
+  / NB: rival league"; nota [*3] da lista: "champions of rival professional league which only lasted two seasons".
+  https://www.rsssf.org/tablest/trin82.html ; https://en.wikipedia.org/wiki/List_of_Trinidad_and_Tobago_football_champions
+- **Opções:** A) manter ASL Sports; B) Defence Force (liga da federação), ASL Sports na observação; C) os dois.
+- **Recomendação:** B. É a regra da coleta para dúvida ("o que a federação reconhece").
+- **Ids:** TRI1-008. Id do revisor: D-CCC-01.
+
+#### D-42 Haiti 1996: Aigle Noir ou Racing Gonaïves?
+- **Opções:** A) Aigle Noir (hoje), com a divergência na observação; B) Racing Gonaïves.
+- **Prova:** https://www.rsssf.org/tablesh/haitichamp.html (nota [*2]: a outra versão "appears incorrect");
+  https://en.wikipedia.org/wiki/Ligue_Ha%C3%AFtienne e a fr dão o Racing, sem fonte.
+- **Recomendação:** A. A RSSSF conhece a outra versão e explica por que a descarta.
+- **Ids:** HAI1-004. Id do revisor: D-CCC-02.
+
+#### D-43 El Salvador, Clausura 2020: campeão?
+- **Opções:** A) sem campeão (como o Clausura 2023), com nota; B) Once Deportivo (RSSSF, hoje).
+- **Prova:** FESFUT retirou o título (El Gráfico, 29/04/2020, citado em
+  https://en.wikipedia.org/wiki/List_of_Salvadoran_football_champions); es: "Torneo cancelado";
+  https://www.rsssf.org/tablese/elsalchamp.html não acompanhou.
+- **Recomendação:** A. Segue a federação (D-09). Junto vai a D-31 (sem vice).
+- **Ids:** SLV1-001. Id do revisor: SLV1-001 (CCB).
+
+#### D-44 Sudão anos 1960-1970 e 1988: que lista de campeões?
+- **Opções:** A) RSSSF (hoje; Al-Hilal 34), com aviso de que a contagem local é outra; B) Wikipédia (en, fr ou ar: divergem
+  entre si e não têm vice); C) só mudar 1988 (as três Wikipédias dão Al-Mourada).
+- **Prova:** https://www.rsssf.org/tabless/soedchamp.html ;
+  https://fr.wikipedia.org/wiki/Championnat_du_Soudan_de_football ; Goal árabe, 07/10/2018 (título de 2018 = "27º").
+- **Recomendação:** A. A prova nova mostra que a contagem local é menor, mas não diz qual ano sai. 1988 com nota.
+- **Ids:** SDN1-003. Id do revisor: D-AFC-02.
+
+#### D-45 Mali 1993/94 e 1990/91 (reabre o escopo de 02/12)
+- **Hoje:** 1990/91 anulado (golpe) e 1993/94 sem campeonato, como a RSSSF.
+- **Prova nova:** a FIFA+ chama o título de 2024/25 de "24º" do Stade Malien (pelo pacote seria o 23º).
+  https://www.plus.fifa.com/en/showcase/b77003a0-2dd0-4000-880d-dcf126217b34 (a página deu 503; só o resultado de busca);
+  https://fr.wikipedia.org/wiki/Championnat_du_Mali_de_football
+- **Opções:** A) manter a RSSSF; B) 1993/94 para o Stade Malien (edição só com o campeão), 1990/91 sem campeão; C) também
+  1990/91 para o AS Réal.
+- **Recomendação:** B, se a página da FIFA confirmar ao abrir. Para 1990/91 só há as Wikipédias.
+- **Ids:** MLI1-003. Id do revisor: D-AFC-04.
+
+#### D-46 Marrocos colonial: 1919/20 e 1942/43
+- **Opções:** A) RSSSF (hoje): 1919/20 US Marocaine; 1942/43 abandonado; B) Wikipédias en e fr: 1919/20 USD Meknès; 1942/43
+  US Marocaine. Nas duas, a US Marocaine soma 15.
+- **Prova:** https://www.rsssf.org/tablesm/marochamp.html ; https://fr.wikipedia.org/wiki/Championnat_du_Maroc_de_football
+- **Recomendação:** A. A RSSSF tem a página de cada ano; a fr é marcada "à sourcer".
+- **Ids:** MAR1-004. Id do revisor: D-AFA-01.
+
+#### D-47 Venezuela: o Torneo de Adecuación 2015 conta título?
+- **Opções:** A) conta (RSSSF; Zamora 5); B) edição com aviso, sem título (como a D-10; Zamora 4).
+- **Prova:** https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela ;
+  https://www.rsssf.org/tablesv/venezchamp.html
+- **Recomendação:** B. Torneio de transição de meio ano que as duas Wikipédias não contam.
+- **Ids:** VEN1-006. Id do revisor: D-SAA-03.
+
+#### D-48 Colômbia 2ª divisão 2025: um campeão ou dois?
+- **Fato:** sem grande final; Jaguares ganhou o Apertura e o Cúcuta o Finalización; os dois subiram.
+- **Opções:** A) duas edições, 2025-I (Jaguares, vice Patriotas) e 2025-II (Cúcuta, vice Real Cundinamarca), como em 2021;
+  B) uma edição com dois campeões; C) como hoje.
+- **Prova:** https://es.wikipedia.org/wiki/Primera_B_2025_(Colombia) ;
+  https://dimayor.com.co/2025/06/22/jaguares-fc-campeon-del-torneo-betplay-dimayor-l-2025/ ;
+  https://es.wikipedia.org/wiki/Categor%C3%ADa_Primera_B
+- **Recomendação:** A. É como a Dimayor conta (D-09) e repete 2021.
+- **Ids:** COL2-001. Id do revisor: D-27 (SAB).
+
+#### D-49 Argentina 2ª divisão 2014 (duas zonas): Colón e Unión campeões?
+- **Opções:** A) como hoje (RSSSF); B) sem campeão nas duas zonas, nota "subiram os 5 primeiros de cada zona"; C) uma edição
+  só, sem campeão.
+- **Prova:** https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_Nacional_2014 ("campeón: No hubo");
+  https://es.wikipedia.org/wiki/Primera_B_Nacional#Campeones
+- **Recomendação:** B. Duas fontes contra uma; o torneio só dava acesso.
+- **Ids:** ARG2-011. Id do revisor: D-28 (SAB).
+
+#### D-50 Argentina 2ª divisão 1899 e 1900: "Banfield Athletic" é o Banfield?
+- **Opções:** A) manter os títulos no Banfield (hoje, 10 na 2ª); B) clube à parte.
+- **Prova:** https://www.rsssf.org/tablesa/arg2champ.html (não conta, sem prova);
+  https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield (o clube conta; fundado em 1896).
+- **Recomendação:** A.
+- **Ids:** ARG2-014. Id do revisor: D-31 (SAB).
+
+#### D-51 Argentina 2ª divisão 1906: os reservas do Estudiantes (Buenos Aires)?
+- **Opções:** A) como hoje ("Estudiantes de Buenos Aires (reservas)", RSSSF "Estudiantes II"); B) o time principal
+  (Wikipédia en).
+- **Prova:** https://www.rsssf.org/tablesa/arg2champ.html
+- **Recomendação:** A, pelo escopo aprovado (reservas são clube à parte) e pela marca "II".
+- **Ids:** sem id (pendência da coleta). Id do revisor: D-32 (SAB).
+
+#### D-52 Copa Chile 1983: qual torneio é a edição?
+- **Opções:** A) Copa Polla Gol 1983 (liguilla; U. Católica campeã, O'Higgins vice); B) manter a Copa República (UC 1-0
+  Naval, jogada em 1984); C) Polla Gol oficial e a Copa República como edição não oficial (D-10).
+- **Prova:** https://www.rsssf.org/tablesc/chilecuphist.html (nota [3]); https://es.wikipedia.org/wiki/Copa_Chile
+- **Recomendação:** A. É o que toda fonte conta; o campeão não muda.
+- **Ids:** CHICOPA-001. Id do revisor: CHICOPA-001 (SAC).
+
+#### D-53 Japão 2026: o torneio especial "J1 百年構想リーグ" (1º semestre) conta título?
+- **Opções:** A) edição oficial "2026" (Vissel Kobe campeão, Kashima vice); B) com aviso, sem contar título (D-10);
+  C) fora.
+- **Prova:** https://ja.wikipedia.org/wiki/J1リーグ (lista "J1特別", sem número de título).
+- **Recomendação:** B, até a J.League dizer se conta. Não inventa título e não perde os jogos.
+- **Ids:** JPN1-003. Id do revisor: D-ASI-02.
+
+### Vices
+
+#### D-54 Bolívia 1977-1999: vice = finalista ou "subcampeón" da FBF?
+- **Opções:** A) o finalista que perdeu (RSSSF, en; como o banco faz em 1981-1984); muda 1991 para Oriente; B) o
+  "subcampeón" da FBF (es; 2º representante na Libertadores): 1981 The Strongest, 1982 e 1983 Blooming, 1984 Oriente,
+  1991 San José.
+- **Prova:** https://www.rsssf.org/tablesb/bolhist.html ;
+  https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Bolivia#Campeonatos_por_temporada ; data/coleta/bol-1/wikipedia/es_1983.txt
+- **Recomendação:** A, com o "subcampeón" na observação. É o critério das outras ligas; o que não pode é misturar.
+- **Ids:** BOL1-002, BOL1-010. Id do revisor: D-SAA-01.
+
+#### D-55 Bolívia: vices de 1968 e 1963
+- **a) 1968 (prova nova):** Guabirá recusou o desempate; em 17/01/1969 a FBF decretou o Litoral de Cochabamba subcampeão.
+  - Opções: A) Litoral, com nota; B) Guabirá (hoje, RSSSF).
+  - Prova: https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Bolivia) (seção "El subcampeonato").
+  - Recomendação: A (segue a federação, D-09).
+- **b) 1963:** A) Jorge Wilstermann (es e en); B) Municipal de La Paz (RSSSF, hoje).
+  - Prova: https://www.rsssf.org/tablesb/bolchamp.html ; tabela "Campeonatos por temporada" da es.
+  - Recomendação: B até uma 3ª fonte, com a divergência na observação.
+- **Ids:** BOL1-005, BOL1-006. Id do revisor: D-SAA-02.
+
+#### D-56 Vices de estaduais
+- **a) Cearense 1979:** A) Ceará; B) Fortaleza (hoje). Prova: https://rsssfbrasil.com/tablesae/ce1979.htm (tabela);
+  Futebol Nacional; https://en.wikipedia.org/wiki/Campeonato_Cearense ; a pt explica o W.O. Rec.: A, com a nota da pt.
+  Ids: BRACE1-001 (D-BRB-01).
+- **b) Goiano 1958:** A) Atlético-GO; B) Vila Nova-GO (hoje). Prova: https://rsssfbrasil.com/tablesfq/go1958.htm (Vila Nova
+  2º na tabela); pt, en e Futebol Nacional dão o Atlético. Rec.: A, com nota. Ids: BRAGO1-003 (D-BRB-02).
+- **c) Goiano 1985:** A) Goiânia, 2º do hexagonal final (hoje, pt); B) Goiás, 2º da tabela geral (RSSSF, en, FN).
+  Prova: https://rsssfbrasil.com/tablesfq/go1985.htm ; https://en.wikipedia.org/wiki/Campeonato_Goiano . Rec.: A, com nota
+  (o vice é de quem ficou atrás do campeão na fase decisiva). Ids: BRAGO1-004 (D-BRB-03).
+- **d) Paraense 1988:** A) Paysandu (campeão dos dois turnos, não jogou o quadrangular em protesto); B) Remo (hoje).
+  Prova: https://www.rsssfbrasil.com/tablesfq/pacamp.htm ; Futebol Nacional;
+  https://www.bolanaarea.com/estaduais_pa_ranking.htm ; pt e en dão o Remo. Rec.: A (escopo: "vice pela lista da RSSSF";
+  três fontes). Ids: BRPA1-007 (D-BRC-01).
+- **e) Alagoano 1957:** A) ASA, com nota "vice em dúvida" (hoje, pt e en); B) CRB (FN); C) Ferroviário (Bola n@ Área).
+  Prova: https://pt.wikipedia.org/wiki/Campeonato_Alagoano_de_Futebol_Masculino ;
+  https://www.bolanaarea.com/estaduais_al_ranking.htm . Rec.: A. Ids: BRAL1-007 (D-BRC-04).
+
+#### D-57 Outros vices
+- **a) Colômbia 2ª 2002:** A) Alianza Petrolera (final da lista homologada pela Dimayor); B) Deportes Tolima reservas
+  (hoje, RSSSF). Prova: https://es.wikipedia.org/wiki/Categor%C3%ADa_Primera_B#Palmar%C3%A9s ;
+  https://www.rsssf.org/tablesc/col2champ.html . Rec.: A, com nota (time reserva não podia subir). Ids: COL2-002 (D-29 SAB).
+- **b) Nigéria 1995:** A) Gombe United (texto da RSSSF); B) BCC Lions (2º da tabela, que é de antes do fim).
+  Prova: https://www.rsssf.org/tablesn/nig95.html . Rec.: A, com a nota "tabela antes do fim". Ids: NGA1-001 (D-AFB-03).
+- **c) Copa Venezuela 1971:** A) UD Canarias (tabela do quadrangular final da RSSSF); B) Anzoátegui FC (hoje, Wikipédias).
+  Prova: https://www.rsssf.org/tablesv/venez71.html ; https://www.rsssf.org/tablesv/venezcuphist.html . Rec.: A, com a
+  divergência na observação (a RSSSF tem os números). Ids: VENCOPA-002 (VENCOPA-002 do SAC).
+
+### Dados e fontes
+
+#### D-58 Alagoano 1984: jogos copiados de 1983
+- **Opções:** A) tirar os jogos que repetem 1983 (2º e 3º turnos, parte da fase final e a final) e deixar 1984 com "jogos
+  incompletos"; B) edição sem jogos, só campeão (CSA) e vice (CRB); C) manter.
+- **Prova:** https://www.rsssfbrasil.com/tablesae/al1984.htm x al1983.htm (72 jogos iguais); o FN não tem 1984.
+- **Recomendação:** A. O 1º turno de 1984 é próprio e bate com a tabela da página.
+- **Ids:** BRAL1-001. Id do revisor: D-BRC-05.
+
+#### D-59 W.O. com placar 3-0 nos estaduais
+- **Opções:** A) sem gols, vitória "awd" (D-15); B) 3-0 quando a tabela publicada conta os gols (hoje).
+- **Prova:** sua D-15 ("conta o jogo, não os gols"). Casos: AL 5, PA 8, MT 13.
+- **Recomendação:** A. Já é a D-15; responda só se quiser exceção.
+- **Ids:** BRAL1-006, BRPA1-009, BRMT1-008. Id do revisor: D-BRC-03.
+
+#### D-60 Completar os estaduais pelo Futebol Nacional?
+- **Opções:** A) sim, por prioridade (PE 1990-1993; BA 1991 e as 20 edições sem jogos; SC 1964-1993; GO 1945 e 1995; CE 1974
+  e 1995); B) só anotar como fonte.
+- **Prova:** revisao/BRB/saida_fn_CE_GO_SC_BA_PE.txt; ~530 páginas, ~25 min.
+- **Recomendação:** A, depois das correções de erro (muda muitos números do painel).
+- **Ids:** BRASC1-010, BRAGO1-010, BRACE1-008, BRABA1-004, BRAPE1-007. Id do revisor: D-BRB-06.
+
+#### D-61 Aceitar a Wikipédia fr para preencher buracos (placar sem data, tabela)?
+- **Opções:** A) não (só RSSSF, ogol e sites oficiais); B) sim, com a fonte escrita e aviso no `formato`; C) só onde a fr
+  cita fonte (Tunísia: kawarji.com e RSSSF).
+- **Onde:** Tunísia 1955/56, 1956/57, 1962/63, 1981/82, 1983/84-1986/87 (1.306 jogos); Argélia, 16 jogos de 1974/75 e
+  1975/76; Marrocos, tabelas de 1970/71, 1973/74 e 1981/82.
+- **Prova:** onde o pacote tem jogos, a fr bate (Tunísia 1.635 de 1.638; Argélia quase 100%).
+- **Recomendação:** C na Tunísia; B nos 16 jogos da Argélia (fecham a tabela da página); Marrocos 1973/74 só para vice e
+  tabela, com aviso.
+- **Ids:** TUN1-002, ALG1-003, MAR1-002. Id do revisor: D-AFA-03.
+
+#### D-62 Escócia 1938/39: quem caiu?
+- **Hoje:** St Johnstone, Ayr, Albion Rovers, Arbroath e Raith (os que ficaram fora da Divisão A em 1946); Queen's Park não.
+- **Opções:** A) como está; B) rebaixamento de campo: Queen's Park e Raith, com nota da reorganização de 1946.
+- **Prova:** https://en.wikipedia.org/wiki/1938%E2%80%9339_Scottish_Division_One (nota sobre 1939-40).
+- **Recomendação:** B. Foi o que aconteceu ao fim da temporada; 1946 foi decisão administrativa sete anos depois.
+- **Ids:** SCO1-005. Id do revisor: SCO-A.
+
+### Identidade de clubes (casos simples)
+Regra já sua: troca de nome na mesma cidade = mesmo clube; refundação = outro (21/11). Os casos de cidade, vaga e fusão
+estão na D-29.
+
+#### D-63 Brasil
+- **a) Baiano: Internacional de Cricket = SC Internacional? Guarany SC = AD Guarany?** A) juntos (hoje); B) separados.
+  Prova: só os nomes (RSSSF e FN). Rec.: A até aparecer fundação diferente. Ids: BRABA1-007 (D-BRB-04).
+- **b) Catarinense: Juventus AC (Rio do Sul) e Atlético Alto Vale (1995)?** A) diferentes; B) um só.
+  Prova: https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Alto_Vale ("fundação 21/10/1995", "sucessor"). Rec.: A
+  (refundação); os vices de 1973 e 1976 vão para o "Juventus de Rio do Sul". Ids: BRASC1-003, BRASC1-004, BRASC1-005
+  (D-BRB-05).
+- **c) Mato-Grossense: qual Operário de Várzea Grande tem 1994, 1995 e 1997?** A) CEOV nos três (lista da RSSSF); B) EC
+  Operário nos três (FN; a página de 1995 já diz EC); C) como está (1994-1995 CEOV, 1997 EC), com nota.
+  Prova: https://www.rsssfbrasil.com/tablesfq/mtcamp.htm ; FN, resumo MT. Rec.: seguir a página de cada ano; até
+  conferir 1994 e 1997, C. Ids: BRMT1-006 (D-BRC-02).
+
+#### D-64 Europa
+- **a) FC Nancy (1935-1965) e AS Nancy-Lorraine (1967):** A) separar (rec.; como o Toulouse da D-24 a); B) um só (hoje).
+  Prova: https://fr.wikipedia.org/wiki/Football_Club_de_Nancy . Ids: CL4-017 (D-CL4-01).
+- **b) Admira (Viena/Mödling):** A) como está (Wacker Viena e VfB Mödling à parte; o título de 1946/47 é do Wacker)
+  (rec.); B) juntar as fusões. Prova: https://de.wikipedia.org/wiki/%C3%96sterreichischer_Meister_(Fu%C3%9Fball)
+  (coluna "ÖFB + NSRL"). Ids: AUT1-007 (AUT1-007c).
+- **c) Dinamarca, clubes de base e "overbygninger" (B 1901/Nykøbing, Horsens fS/AC Horsens, Haderslev/SønderjyskE,
+  Helsingør IF/FC Helsingør):** A) juntos (hoje); B) separar, como já é o FC København (rec.; os clubes de base continuam
+  existindo); C) juntar também KB e B 1903 ao FC København. Prova: https://da.wikipedia.org/wiki/AC_Horsens ;
+  https://da.wikipedia.org/wiki/S%C3%B8nderjyskE . Ids: DEN1-006.
+- **d) Suíça, FC Neuchâtel (1898/99-1904/05):** A) dentro do Neuchâtel Xamax (hoje); B) à parte (rec.; a fusão de 1906 criou
+  o Cantonal com outro nome, como o Elvas da D-24 d). Prova: https://fr.wikipedia.org/wiki/FC_Cantonal_Neuch%C3%A2tel .
+  Ids: SUI1-007.
+- **e) SG Planitz (campeão da zona soviética de 1948):** A) tudo no FSV Zwickau (rec.); B) Planitzer SC e SG Planitz num
+  cadastro e o FSV Zwickau noutro. Em qualquer caso, não pode ficar em dois cadastros. Prova:
+  https://de.wikipedia.org/wiki/Planitzer_SC . Ids: GDR1-004 (D-EUC-02).
+- **f) Clubes de antes de 1945 x sucessores na RDA:** A) juntar só o Motor Dessau ao Dessau 05 e manter a SG Friedrichstadt
+  à parte (rec.); B) juntar os dois; C) separar todos. Prova: https://de.wikipedia.org/wiki/SV_Dessau_05 ;
+  https://de.wikipedia.org/wiki/SG_Dresden-Friedrichstadt . Ids: GDR1-005 (D-EUC-03).
+- **g) Chemie Leipzig e o SC Lokomotive Leipzig de 1954-1963:** A) como está, com nota no clube (rec.; muda só
+  participações, não títulos); B) pela de wiki (o SC Lok de 1954-63 é o Chemie). Prova:
+  https://de.wikipedia.org/wiki/BSG_Chemie_Leipzig_(1950) . Ids: GDR1-009 (D-EUC-04).
+
+#### D-65 Américas
+- **a) Toronto Metros-Croatia (1971-78) e Toronto Blizzard (1979-84), NASL:** A) juntar (rec.; uma franquia, sempre em
+  Toronto; a coleta separou por engano); B) separados. Prova:
+  https://en.wikipedia.org/wiki/Toronto_Blizzard_(1971%E2%80%931984) . Ids: USA1-012 (D-CCA-1).
+- **b) Nomes de época na ASL (Nova York):** A) "New York Giants (1923)" (1923-1930) e "New York Nationals" (1927-1932,
+  campeão de 1931 como Giants) (rec.); B) como está ("New York Soccer Club" e "New York Giants"). Prova: RSSSF asli; lista de
+  clubes da ASL na en. Ids: USA1-013 (D-CCA-3).
+- **c) Honduras: "Progreso" de 1969/70 = Honduras Progreso?** A) juntar (rec.; troca de nome em El Progreso); B) separado.
+  Prova: https://www.rsssf.org/tablesh/hondhist.html (1968/69: "Honduras changed name to Progreso"). Ids: HON1-004.
+- **d) Copa Colombia: Depor FC = Atlético FC de Cali?** A) juntar (rec.; a col-2 já junta); B) separados. Prova:
+  https://es.wikipedia.org/wiki/Atl%C3%A9tico_F%C3%BAtbol_Club . Ids: COLCOPA-003.
+
+#### D-66 África e Oceania
+- **a) Marrocos: Racing Club Marocain (1915-1923) = Racing Casablanca (RAC)?** A) separados (hoje); B) juntar (rec.; "fondé
+  en 1915 sous le nom de Racing Club Marocain"). Prova: https://fr.wikipedia.org/wiki/Racing_AC . Ids: MAR1-005 (D-AFA-02).
+- **b) África do Sul e Camarões, quatro correções:** Highlands Park (1959) separado do Highlands Park (1990) e do Welkom
+  Eagles 1993; Fairway Stars = Free State Stars; PUBS 1990 = Rangers renomeado (não o Pimville de 1971-74); Botafogo de
+  Buéa (2004) e de Douala (2015-2016) são dois. Prova: https://en.wikipedia.org/wiki/Highlands_Park_F.C._(1990) ;
+  https://www.rsssf.org/tablesz/zaf89.html , zaf90, zaf93; kam2014. Rec.: ok nas quatro. Ids: RSA1-002, RSA1-003,
+  RSA1-004, CMR1-001 (D-AFB-02).
+- **c) Angola, quatro linhagens renomeadas depois de 1975:** 1) Desportivo da TAAG = ASA; 2) Diabos Verdes = Leões de Luanda
+  = Sporting de Luanda; 3) Estrela Vermelha = Mambroa = Benfica do Huambo; 4) Desportivo da Chela = Benfica do Lubango.
+  A) juntar; B) separados (hoje). Prova: https://www.rsssf.org/tablesa/ango79.html (notas 4, 6, 7, 8);
+  https://pt.wikipedia.org/wiki/Girabola . Rec.: A em 1, 2 e 3; B em 4 (as notas da RSSSF se contradizem). Ids: ANG1-003 a
+  ANG1-006 (D-AFC-03).
+- **d) Papua-Nova Guiné: o "Lae FC" de 2014 (vice) é o Lae City? (reabre a decisão de 24/11)** A) separados (hoje);
+  B) o mesmo; o vice de 2014 passa ao Lae City. Prova nova: o ogol chama o time de 2014 de "Lae City Dwellers FC"
+  (data/coleta/png-1/ogol/2014.json); https://en.wikipedia.org/wiki/Lae_City_F.C. ("formal successor of Lae F.C.").
+  Rec.: B, com observação. Ids: PNG1-002 (OCE-D1).
+- **e) Nova Zelândia: Tauranga City United = Tauranga City; Takapuna City = Takapuna?** A) juntar (rec.; troca de nome na
+  mesma cidade); B) separados. Prova: https://en.wikipedia.org/wiki/Tauranga_City_AFC ;
+  https://en.wikipedia.org/wiki/Takapuna_AFC . Ids: NZL1-001, NZL1-002 (OCE-D2).
+- **f) Papua-Nova Guiné: Admiralty Palaiau (2014-2016) e Admiralty Island (2024-2026)?** A) separados (rec., até achar
+  fonte; pedir à coleta que pesquise); B) juntar. Prova: só escudo e província iguais. Ids: PNG1-003 (OCE-D3).
+
+## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 
 | D | Competição | Pergunta | Recomendação |
 |---|---|---|---|
@@ -127,7 +833,7 @@ Altos que estão só no banco (a tela não mostra a marca "rebaixado"): SP-015, 
 | D-24 | Francês, Português | Identidade de clubes (Europa) | ok (ver cada parte) |
 | D-25 | Argentino, Uruguaio, Chileno, Paraguaio | Identidade de clubes (América do Sul) | ok (ver cada parte) |
 
-## As decisões, uma a uma
+## As decisões D-01 a D-25, uma a uma
 
 ### D-01 Edições de 2026 já terminadas
 - **Decidido em 22/11/2026:** opção A, tudo o que já terminou entra agora: Paulista 2026 e os Aperturas 2026 da Argentina e do Paraguai (a recomendação era B).

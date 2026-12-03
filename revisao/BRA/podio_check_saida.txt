@@ -1,0 +1,84 @@
+bra-rj-1 1907 CAMPEÃO banco=Fluminense FN=Botafogo FC Fluminense (*) Dividido || ÚLTIMA FASE 'Fase única' 2º=Fluminense (8 pts), na classificação o 2º dela é Botafogo; ordem da fase: ['Botafogo', 'Fluminense', 'Football and Athletic', 'Paysandu-RJ']
+bra-rj-1 1908 ÚLTIMA FASE 'Fase única' 2º=América-RJ (8 pts), na classificação o 2º dela é Botafogo; ordem da fase: ['Fluminense', 'América-RJ', 'Botafogo', 'Rio Cricket', 'Riachuelo-RJ', 'Paysandu-RJ']
+bra-rj-1 1910 ÚLTIMA FASE 'Fase única' 2º=América-RJ (14 pts), na classificação o 2º dela é Fluminense; ordem da fase: ['Botafogo', 'América-RJ', 'Fluminense', 'Riachuelo-RJ', 'Rio Cricket', 'Haddock Lobo']
+bra-rj-1 1912 LMSA ÚLTIMA FASE '2º Turno' 2º=América-RJ (10 pts), na classificação o 2º dela é Flamengo; ordem da fase: ['Paysandu-RJ', 'América-RJ', 'Flamengo', 'Fluminense', 'Rio Cricket', 'Bangu', 'Mangueira', 'São Cristóvão']
+bra-rj-1 1913 ÚLTIMA FASE '2º Turno' 2º=América-RJ (8 pts), na classificação o 2º dela é Flamengo; ordem da fase: ['Flamengo', 'América-RJ', 'Botafogo', 'Paysandu-RJ', 'São Cristóvão', 'Fluminense', 'Rio Cricket']
+bra-rj-1 1914 VICE banco=América-RJ FN=America Botafogo FC || ÚLTIMA FASE 'Fase única' 2º=Botafogo (17 pts), na classificação o 2º dela é América-RJ; ordem da fase: ['Flamengo', 'Botafogo', 'Fluminense', 'América-RJ', 'Rio Cricket', 'São Cristóvão', 'Paysandu-RJ']
+bra-rj-1 1915 VICE banco=Rio Cricket FN=Fluminense || ÚLTIMA FASE 'Primeira fase' 2º=Flamengo (18 pts), na classificação o 2º dela é Rio Cricket; ordem da fase: ['Fluminense', 'Flamengo', 'América-RJ', 'Botafogo', 'São Cristóvão', 'Bangu', 'Rio Cricket']
+bra-rj-1 1921 VICE banco=Americano FC Rio FN=America
+bra-rj-1 1922 VICE banco=Vasco FN=Flamengo
+bra-rj-1 1923 VICE banco=Villa Isabel FN=Flamengo
+bra-rj-1 1928 ÚLTIMA FASE '2º Turno' 2º=Flamengo (16 pts), na classificação o 2º dela é Vasco; ordem da fase: ['Vasco', 'Flamengo', 'Botafogo', 'América-RJ', 'São Cristóvão', 'Bangu', 'Fluminense', 'Syrio e Libanez', 'SC Brasil-RJ', 'Andarahy', 'Villa Isabel']
+bra-rj-1 1929 ÚLTIMA FASE 'Fase única' 2º=Vasco (37 pts), na classificação o 2º dela é América-RJ; ordem da fase: ['América-RJ', 'Vasco', 'São Cristóvão', 'Fluminense', 'Bangu', 'Botafogo', 'Bonsucesso', 'Andarahy', 'Syrio e Libanez', 'Flamengo', 'SC Brasil-RJ']
+bra-rj-1 1931 ÚLTIMA FASE 'Fase única' 2º=América-RJ (28 pts), na classificação o 2º dela é Vasco; ordem da fase: ['Vasco', 'América-RJ', 'Bangu', 'Botafogo', 'Fluminense', 'Flamengo', 'Bonsucesso', 'São Cristóvão', 'SC Brasil-RJ', 'Carioca FC', 'Andarahy']
+bra-rj-1 1933 AMEA VICE banco=Andarahy FN=Olaria
+bra-rj-1 1941 ÚLTIMA FASE '4º Turno' 2º=Fluminense (7 pts), na classificação o 2º dela é Flamengo; ordem da fase: ['Vasco', 'Fluminense', 'Botafogo', 'Flamengo', 'Madureira', 'Bangu']
+bra-rj-1 1952 ÚLTIMA FASE '2º Turno' 2º=Flamengo (15 pts), na classificação o 2º dela é Fluminense; ordem da fase: ['Vasco', 'Flamengo', 'Bangu', 'Fluminense', 'Botafogo', 'América-RJ', 'São Cristóvão', 'Madureira', 'Olaria', 'Canto do Rio', 'Bonsucesso']
+bra-rj-1 1955 VICE banco=Vasco FN=America || ÚLTIMA FASE '3º Turno' 2º=Flamengo (8 pts), na classificação o 2º dela é Vasco; ordem da fase: ['América-RJ', 'Flamengo', 'Fluminense', 'Vasco', 'Bangu', 'Bonsucesso']
+bra-rj-1 1968 ÚLTIMA FASE '2º Turno' 2º=Flamengo (9 pts), na classificação o 2º dela é Vasco; ordem da fase: ['Botafogo', 'Flamengo', 'Vasco', 'Fluminense', 'Bangu', 'América-RJ', 'Bonsucesso', 'Madureira']
+bra-rj-1 1971 ÚLTIMA FASE 'Fase final' 2º=Flamengo (18 pts), na classificação o 2º dela é Botafogo; ordem da fase: ['Fluminense', 'Flamengo', 'Botafogo', 'Olaria', 'América-RJ', 'Bangu', 'Vasco', 'Bonsucesso']
+bra-rj-1 1972 VICE banco=Vasco FN=Fluminense || ÚLTIMA FASE 'Fase final' 2º=Fluminense (2 pts), na classificação o 2º dela é Vasco; ordem da fase: ['Flamengo', 'Fluminense', 'Vasco']
+bra-rj-1 1974 VICE banco=América-RJ FN=Vasco da Gama || ÚLTIMA FASE 'Fase final' 2º=Vasco (2 pts), na classificação o 2º dela é América-RJ; ordem da fase: ['Flamengo', 'Vasco', 'América-RJ']
+bra-rj-1 1975 VICE banco=Vasco FN=Botafogo
+bra-rj-1 1979 ÚLTIMA FASE 'Fase final' 2º=Botafogo (11 pts), na classificação o 2º dela é Vasco; ordem da fase: ['Vasco', 'Botafogo', 'Flamengo', 'Fluminense', 'Americano-RJ', 'Goytacaz', 'Portuguesa-RJ', 'Bangu']
+bra-rj-1 1983 VICE banco=Bangu FN=Flamengo || ÚLTIMA FASE 'Final' 2º=Flamengo (2 pts), na classificação o 2º dela é Bangu; ordem da fase: ['Fluminense', 'Flamengo', 'Bangu']
+bra-rj-1 1990 ÚLTIMA FASE '2º Turno' 2º=Fluminense (16 pts), na classificação o 2º dela é Vasco; ordem da fase: ['Botafogo', 'Fluminense', 'Flamengo', 'América-RJ', 'América de Três Rios', 'Bangu', 'Vasco', 'Americano-RJ', 'Campo Grande-RJ', 'Cabofriense', 'Nova Cidade', 'Itaperuna']
+bra-rj-1 1994 ÚLTIMA FASE 'Fase final' 2º=Vasco (8 pts), na classificação o 2º dela é Flamengo; ordem da fase: ['Flamengo', 'Vasco', 'Fluminense', 'Botafogo']
+bra-rj-1 1998 VICE banco=Friburguense FN=Flamengo || ÚLTIMA FASE 'Segunda fase' 2º=Fluminense (14 pts), na classificação o 2º dela é Friburguense; ordem da fase: ['Vasco', 'Fluminense', 'Flamengo', 'Friburguense', 'Bangu', 'Botafogo', 'Madureira', 'Americano-RJ']
+bra-rj-1 2001 ÚLTIMA FASE '2º Turno' 2º=Americano-RJ (26 pts), na classificação o 2º dela é Vasco; ordem da fase: ['Vasco', 'Americano-RJ', 'Flamengo', 'Olaria', 'Botafogo', 'Fluminense', 'Bangu', 'Friburguense', 'América-RJ', 'Cabofriense', 'Volta Redonda', 'Madureira']
+bra-rj-1 2013 VICE banco=Fluminense FN=Flamengo
+bra-rj-1 2017 VICE banco=Cabofriense FN=Fluminense
+bra-rj-1 2018 VICE banco=Flamengo FN=Vasco da Gama
+bra-rj-1 2020 VICE banco=Boavista-RJ FN=Fluminense
+bra-rj-1 2025 VICE banco=Sampaio Corrêa-RJ FN=Fluminense
+bra-mg-1 1915 ÚLTIMA FASE 'Fase única' 2º=América-MG (7 pts), na classificação o 2º dela é Yale-MG; ordem da fase: ['Atlético-MG', 'América-MG', 'Yale-MG', 'Christovam Colombo', 'Hygienicos']
+bra-mg-1 1917 VICE banco=Atlético-MG FN=Atlético Yale
+bra-mg-1 1918 ÚLTIMA FASE 'Fase única' 2º=América-MG (12 pts), na classificação o 2º dela é Atlético-MG; ordem da fase: ['Atlético-MG', 'América-MG', 'Luzitano-MG', 'Sete de Setembro-MG', 'Yale-MG']
+bra-mg-1 1924 ÚLTIMA FASE 'Fase única' 2º=Sete de Setembro-MG (2 pts), na classificação o 2º dela é Cruzeiro; ordem da fase: ['América-MG', 'Sete de Setembro-MG', 'Cruzeiro', 'Yale-MG', 'Palmeiras-MG']
+bra-mg-1 1925 ÚLTIMA FASE 'Fase única' 2º=América-MG (2 pts), na classificação o 2º dela é Sete de Setembro-MG; ordem da fase: ['Sete de Setembro-MG', 'América-MG', 'Luzitano-MG', 'Calafate', 'Atlético-MG']
+bra-mg-1 1927 ÚLTIMA FASE 'Segunda fase' 2º=Atlético-MG (2 pts), na classificação o 2º dela é América-MG; ordem da fase: ['América-MG', 'Atlético-MG', 'Cruzeiro']
+bra-mg-1 1928 ÚLTIMA FASE 'Fase única' 2º=Cruzeiro (24 pts), na classificação o 2º dela é Atlético-MG; ordem da fase: ['Atlético-MG', 'Cruzeiro', 'América-MG', 'Villa Nova-MG', 'Sete de Setembro-MG', 'Calafate', 'Alves Nogueira', 'Palmeiras-MG', 'Guarany B. Horizonte']
+bra-mg-1 1929 VICE banco=Atlético-MG FN=América Atlético
+bra-mg-1 1949 ÚLTIMA FASE 'Fase única' 2º=Atlético-MG (28 pts), na classificação o 2º dela é América-MG; ordem da fase: ['América-MG', 'Atlético-MG', 'Cruzeiro', 'Villa Nova-MG', 'Metalusina', 'Siderúrgica', 'Sete de Setembro-MG']
+bra-mg-1 1952 ÚLTIMA FASE 'Segunda fase' 2º=América-MG (14 pts), na classificação o 2º dela é Siderúrgica; ordem da fase: ['Atlético-MG', 'América-MG', 'Villa Nova-MG', 'Cruzeiro', 'Siderúrgica', 'Metalusina', 'Meridional', 'Sete de Setembro-MG', 'Asas']
+bra-mg-1 1956 CAMPEÃO banco=Atlético-MG FN=Atlético Cruzeiro (*) Dividido
+bra-mg-1 1982 ÚLTIMA FASE 'Fase final' 2º=Uberaba (16 pts), na classificação o 2º dela é Cruzeiro; ordem da fase: ['Atlético-MG', 'Uberaba', 'América-MG', 'Uberlândia', 'Cruzeiro', 'Villa Nova-MG', 'Guarani-MG', 'Democrata-GV']
+bra-rs-1 1921 VICE banco=FC Riograndense FN=Riograndense(SM)
+bra-rs-1 1950 ÚLTIMA FASE 'Fase única' 2º=Brasil de Pelotas (7 pts), na classificação o 2º dela é Novo Hamburgo; ordem da fase: ['Internacional', 'Brasil de Pelotas', 'Uruguaiana', 'Novo Hamburgo', 'Guarani de Alegrete', 'Fluminense-RS', 'FC Riograndense', 'Santa Cruz-RS']
+bra-rs-1 1953 ÚLTIMA FASE 'Semifinal' 2º=Internacional (4 pts), na classificação o 2º dela é Brasil de Pelotas; ordem da fase: ['Brasil de Pelotas', 'Internacional', 'Uruguaiana']
+bra-rs-1 1956 ÚLTIMA FASE 'Semifinal' 2º=Grêmio (4 pts), na classificação o 2º dela é Pelotas; ordem da fase: ['Pelotas', 'Grêmio', 'Cruzeiro (São Gabriel)']
+bra-rs-1 1957 ÚLTIMA FASE 'Semifinal' 2º=Grêmio (4 pts), na classificação o 2º dela é Bagé; ordem da fase: ['Bagé', 'Grêmio', 'FC Riograndense']
+bra-rs-1 1958 ÚLTIMA FASE 'Semifinal' 2º=Grêmio (4 pts), na classificação o 2º dela é Guarany de Bagé; ordem da fase: ['Guarany de Bagé', 'Grêmio', '14 de Julho']
+bra-rs-1 1965 ÚLTIMA FASE '2º Turno' 2º=Internacional (13 pts), na classificação o 2º dela é Juventude; ordem da fase: ['Grêmio', 'Internacional', 'Juventude', 'Brasil de Pelotas', 'Rio Grande', 'Guarany de Bagé', 'Pelotas', 'Novo Hamburgo', 'Flamengo-RS', 'Farroupilha', 'Aimoré', 'Cruzeiro-RS']
+bra-rs-1 1983 ÚLTIMA FASE 'Fase final' 2º=Grêmio (16 pts), na classificação o 2º dela é Brasil de Pelotas; ordem da fase: ['Internacional', 'Grêmio', 'Brasil de Pelotas', 'Juventude', 'Novo Hamburgo', 'Esportivo-RS', 'SE São Borja', 'São Paulo-RS']
+bra-rs-1 1986 VICE banco=Passo Fundo FN=Internacional || ÚLTIMA FASE 'Fase final' 2º=Lajeadense (20 pts), na classificação o 2º dela é Passo Fundo; ordem da fase: ['Passo Fundo', 'Lajeadense', 'São José-RS', 'Ypiranga-RS', 'Brasil de Pelotas', 'Grêmio', 'Guarany de Bagé', '14 de Julho', 'Rio Grande', 'Internacional', 'Juventude', 'Novo Hamburgo']
+bra-rs-1 1993 VICE banco=Juventude FN=Internacional || ÚLTIMA FASE 'Fase final' 2º=Internacional (18 pts), na classificação o 2º dela é Juventude; ordem da fase: ['Grêmio', 'Internacional', 'Juventude', 'Pelotas', 'Lajeadense', 'Guarany-RS', 'Inter de Santa Maria', 'Grêmio Santanense']
+bra-rs-1 2013 VICE banco=Juventude FN=Lajeadense || ÚLTIMA FASE '2º Turno - Quartas de final' 2º=Internacional (4 pts), na classificação o 2º dela é Juventude; ordem da fase: ['Juventude', 'Internacional', 'Passo Fundo', 'Veranópolis', 'Novo Hamburgo', 'Lajeadense']
+bra-pr-1 1915 ÚLTIMA FASE '2º Turno' 2º=Internacional-PR (6 pts), na classificação o 2º dela é Paraná SC; ordem da fase: ['Paraná SC', 'Internacional-PR', 'Coritiba', 'América-PR', 'Paranaguá', 'Rio Branco-PR']
+bra-pr-1 1917 VICE banco=Internacional-PR FN=Coritiba Internacional FC || ÚLTIMA FASE '2º Turno' 2º=América-Paraná (4 pts), na classificação o 2º dela é Internacional-PR; ordem da fase: ['Britânia', 'América-Paraná', 'Internacional-PR', 'Coritiba']
+bra-pr-1 1918 VICE banco=Internacional-PR FN=Coritiba Internacional FC || ÚLTIMA FASE 'Fase única' 2º=Coritiba (13 pts), na classificação o 2º dela é Internacional-PR; ordem da fase: ['Britânia', 'Coritiba', 'Internacional-PR', 'América-Paraná', 'Água Verde FBC', 'Acadêmica-PR']
+bra-pr-1 1923 VICE banco=Palestra Itália FN=Operário FC
+bra-pr-1 1924 VICE banco=Coritiba FN=Savóia || ÚLTIMA FASE '2º Turno' 2º=Água Verde (4 pts), na classificação o 2º dela é Coritiba; ordem da fase: ['Palestra Itália', 'Água Verde', 'Coritiba', 'Britânia']
+bra-pr-1 1925 ÚLTIMA FASE '2º Turno' 2º=Athletico-PR (6 pts), na classificação o 2º dela é Água Verde; ordem da fase: ['Água Verde', 'Athletico-PR', 'Coritiba', 'Britânia']
+bra-pr-1 1926 VICE banco=Coritiba FN=Athletico || ÚLTIMA FASE 'Segunda fase' 2º=Athletico-PR (5 pts), na classificação o 2º dela é Coritiba; ordem da fase: ['Coritiba', 'Athletico-PR', 'Palestra Itália', 'Britânia', 'Água Verde', 'Paraná SC']
+bra-pr-1 1928 ÚLTIMA FASE '2º Turno' 2º=Coritiba (4 pts), na classificação o 2º dela é Athletico-PR; ordem da fase: ['Britânia', 'Coritiba', 'Athletico-PR', 'Palestra Itália']
+bra-pr-1 1929 VICE banco=Operário-PR FN=Operário SC Paranaguá FC
+bra-pr-1 1932 VICE banco=Operário-PR FN=Elite || ÚLTIMA FASE 'Segunda fase' 2º=Elite-PR (2 pts), na classificação o 2º dela é Operário-PR; ordem da fase: ['Palestra Itália', 'Elite-PR', 'Operário-PR']
+bra-pr-1 1933 ÚLTIMA FASE '2º Turno' 2º=Britânia (5 pts), na classificação o 2º dela é Nova Rússia; ordem da fase: ['Coritiba', 'Britânia', 'Palestra Itália', 'Athletico-PR', 'Ferroviário-PR', 'Nova Rússia']
+bra-pr-1 1934 ÚLTIMA FASE '2º Turno' 2º=Athletico-PR (7 pts), na classificação o 2º dela é Britânia; ordem da fase: ['Palestra Itália', 'Athletico-PR', 'Ferroviário-PR', 'Britânia', 'Coritiba', 'Nacional de Curitiba']
+bra-pr-1 1936 ÚLTIMA FASE 'Fase final' 2º=Athletico-PR (2 pts), na classificação o 2º dela é Operário-PR; ordem da fase: ['Rio Branco-PR', 'Athletico-PR', 'Operário-PR', 'Matarazzo']
+bra-pr-1 1940 VICE banco=Ferroviário-PR FN=Operário || ÚLTIMA FASE 'Segunda fase' 2º=Coritiba (6 pts), na classificação o 2º dela é Ferroviário-PR; ordem da fase: ['Athletico-PR', 'Coritiba', 'Ferroviário-PR', 'Palestra Itália', 'Britânia', 'Juventus-PR', 'Água Verde']
+bra-pr-1 1944 ÚLTIMA FASE 'Segunda fase' 2º=Athletico-PR (8 pts), na classificação o 2º dela é Coritiba; ordem da fase: ['Ferroviário-PR', 'Athletico-PR', 'Coritiba', 'Britânia', 'Água Verde', 'Palestra Itália']
+bra-pr-1 1946 ÚLTIMA FASE 'Terceira fase' 2º=Athletico-PR (7 pts), na classificação o 2º dela é Ferroviário-PR; ordem da fase: ['Coritiba', 'Athletico-PR', 'Ferroviário-PR', 'Juventus-PR', 'Palestra Itália', 'Britânia', 'Água Verde']
+bra-pr-1 1947 VICE banco=Ferroviário-PR FN=Athletico Ferroviário || ÚLTIMA FASE 'Segunda fase' 2º=Athletico-PR (8 pts), na classificação o 2º dela é Ferroviário-PR; ordem da fase: ['Coritiba', 'Athletico-PR', 'Ferroviário-PR', 'Britânia', 'Palestra Itália', 'Juventus-PR', 'Água Verde']
+bra-pr-1 1951 ÚLTIMA FASE '2º Turno' 2º=Coritiba (11 pts), na classificação o 2º dela é Jacarezinho; ordem da fase: ['Palestra Itália', 'Coritiba', 'Jacarezinho', 'Água Verde', 'Athletico-PR', 'Ferroviário-PR', 'Bloco Morgenau', 'Britânia', 'Monte Alegre']
+bra-pr-1 1954 ÚLTIMA FASE '3º Turno' 2º=Água Verde (6 pts), na classificação o 2º dela é Jacarezinho; ordem da fase: ['Coritiba', 'Água Verde', 'Jacarezinho', 'Ferroviário-PR', 'CAMA', 'Athletico-PR']
+bra-pr-1 1958 ÚLTIMA FASE 'Segunda fase' 2º=Coritiba (14 pts), na classificação o 2º dela é Operário-PR; ordem da fase: ['Athletico-PR', 'Coritiba', 'Britânia', 'Água Verde', 'Operário-PR', 'Ferroviário-PR', 'Guarani-PR', 'Rio Branco-PR', 'Palestra Itália', 'Caramuru', 'Bloco Morgenau']
+bra-pr-1 1969 VICE banco=Ferroviário-PR FN=Ferroviário União Bandeirante
+bra-pr-1 1974 VICE banco=Colorado-PR FN=Athletico Colorado || ÚLTIMA FASE 'Terceira fase' 2º=Athletico-PR (9 pts), na classificação o 2º dela é Colorado-PR; ordem da fase: ['Coritiba', 'Athletico-PR', 'Colorado-PR', 'União Bandeirante', 'Iguaçu', 'Pinheiros-PR', 'Londrina']
+bra-pr-1 1976 ÚLTIMA FASE 'Terceira fase' 2º=Athletico-PR (10 pts), na classificação o 2º dela é Colorado-PR; ordem da fase: ['Colorado-PR', 'Athletico-PR', 'Grêmio Maringá', 'Londrina', 'Pinheiros-PR', 'União Bandeirante', 'Coritiba', 'Iguaçu']
+bra-pr-1 1980 CAMPEÃO banco=Colorado-PR FN=Cascavel EC Colorado (*) Dividido || ÚLTIMA FASE 'Fase final' 2º=Colorado-PR (7 pts), na classificação o 2º dela é Londrina; ordem da fase: ['Cascavel', 'Colorado-PR', 'Londrina', 'Pinheiros-PR']
+bra-pr-1 1982 ÚLTIMA FASE 'Primeira fase' 2º=Grêmio Maringá (17 pts), na classificação o 2º dela é Colorado-PR; ordem da fase: ['Athletico-PR', 'Grêmio Maringá', 'Londrina', 'Cascavel', 'Operário-PR', 'Coritiba', 'Colorado-PR', 'Pato Branco', 'Matsubara', 'União Bandeirante', 'Toledo FC', 'Paranavaí']
+bra-pr-1 1987 ÚLTIMA FASE '2º Turno' 2º=Londrina (19 pts), na classificação o 2º dela é Athletico-PR; ordem da fase: ['Athletico-PR', 'Londrina', 'Cascavel', 'Colorado-PR', 'Coritiba', 'Grêmio Maringá', 'Pinheiros-PR', 'Platinense', 'Pato Branco', 'Matsubara', 'Apucarana', 'União Bandeirante']
+bra-pr-1 1993 VICE banco=Londrina FN=Athletico
+bra-pr-1 2009 ÚLTIMA FASE 'Segunda fase' 2º=Athletico-PR (15 pts), na classificação o 2º dela é J.Malucelli; ordem da fase: ['J.Malucelli', 'Athletico-PR', 'Coritiba', 'Nacional-PR', 'Paraná', 'Cianorte', 'Iraty', 'Paranavaí']

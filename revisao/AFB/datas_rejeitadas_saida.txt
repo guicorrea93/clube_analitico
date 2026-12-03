@@ -1,0 +1,49 @@
+linhas recusadas com jogo logo depois: {'rsa-1': 14, 'nga-1': 14, 'gha-1': 7, 'cmr-1': 15} data diferente no pacote: {'rsa-1': 13, 'nga-1': 14, 'gha-1': 7, 'cmr-1': 14}
+rsa-1	2000/01	zaf01:95	'[Oct 1-14?]'	Orlando Pirates 1-2 Tembisa Classic	no pacote: 2000-08-30
+rsa-1	2000/01	zaf01:467	'[Apr 22]                            disaster in which 43 peo'	Jomo Cosmos 1-0 Free State Stars	no pacote: 2001-04-11
+rsa-1	2000/01	zaf01:473	'[Jun 9 - played following Bob Save Superbowl final]'	Kaizer Chiefs 1-0 Orlando Pirates	no pacote: 2001-05-07
+rsa-1	2001/02	zaf02:146	'[Oct 13?, home/away?]'	Moroka Swallows 2-1 Wits University	no pacote: 2001-10-10
+rsa-1	2001/02	zaf02:376	'[Feb 16?]'	Manning Rangers 0-0 SuperSport United	no pacote: 2002-02-13
+rsa-1	2001/02	zaf02:461	'[Mar 26?]'	Manning Rangers 1-3 Golden Arrows	no pacote: 2002-03-24
+rsa-1	2006/07	zaf07:96	'[Sep 17]                                           due to wa'	Thanda Royal Zulu 0-0 Moroka Swallows	no pacote: 2006-09-16
+rsa-1	2006/07	zaf07:179	'[Oct 28, replay of match Sep 16]'	Maritzburg United 1-1 SuperSport United	no pacote: 2006-10-25
+rsa-1	2006/07	zaf07:183	'[Nov 3, replay of match Oct 20]'	Wits University 1-0 Bloemfontein Celtic	no pacote: 2006-10-25
+rsa-1	2007/08	zaf08:238	'[Nov 26, replay]'	Mamelodi Sundowns 2-2 Jomo Cosmos	no pacote: 2007-11-25
+rsa-1	2008/09	zaf09:163	'[Nov 6]                                                  to '	Platinum Stars 4-1 Santos (África do Sul)	no pacote: 2008-11-05
+rsa-1	2008/09	zaf09:393	'[Feb 4]                                                  to '	Thanda Royal Zulu 0-3 AmaZulu	no pacote: 2009-01-31
+rsa-1	2017/18	zaf2018:357	'[Mar 16]                                               field'	Maritzburg United 2-1 Polokwane City	no pacote: 2018-02-28
+nga-1	2001	nig01:494	'[Jun 18, ppd from Jun 17 due to the rain]'	Enyimba 1-0 Julius Berger	no pacote: 2001-06-17
+nga-1	2004	nig04:339	'[Jun 6]                          home fans stormed the pitch'	Niger Tornadoes 1-0 Plateau United	no pacote: 2004-06-05
+nga-1	2007	nig07:313	'[May 13, replay]'	Akwa United - Enyimba	no pacote: 2007-03-25
+nga-1	2007	nig07:315	'[May 14, replay]'	Akwa United 0-0 Enyimba	no pacote: 2007-03-25
+nga-1	2007/08	nig08:185	"[Oct 28]                                          in 78', Lo"	Bayelsa United 2-0 Bendel Insurance	no pacote: 2007-10-27
+nga-1	2007/08	nig08:456	'[May 16]                                          ordered]'	Gombe United 2-2 Jigawa Golden Stars	no pacote: 2008-04-09
+nga-1	2007/08	nig08:566	'[Apr 20]                                          ordered bu'	Gombe United 2-0 Wikki Tourists	no pacote: 2008-04-19
+nga-1	2007/08	nig08:574	'[May 15]                                          off at 1-1'	Kwara United 3-1 Niger Tornadoes	no pacote: 2008-04-19
+nga-1	2008/09	nig09:273	'[Jan 7]                                         1-1 due to c'	Enyimba 2-1 Warri Wolves	no pacote: 2008-12-14
+nga-1	2016	nig2016:231	'[Jun 22]                                             origina'	Enyimba 1-0 Abia Warriors	no pacote: 2016-04-27
+nga-1	2016	nig2016:493	'[Aug 31]                                             result '	Warri Wolves 0-0 Enyimba	no pacote: 2016-08-07
+nga-1	2017	nig2017:48	'[Jan 15]                                             as Ifea'	Rivers United 2-1 El-Kanemi Warriors	no pacote: 2017-01-14
+nga-1	2023/24	nig2024:554	'[Apr 30]                                             to heav'	Bayelsa United 2-1 Rivers United	no pacote: 2024-04-29
+nga-1	2024/25	nig2025:124	'[Oct 7]                                              to floo'	Enyimba 3-0 Katsina United	no pacote: 2024-10-06
+gha-1	2001	gha01:68	'[Aug 19]                         ineligible player; original'	Hearts of Oak 2-1 Real Tamale United	no pacote: 2001-04-22
+gha-1	2001	gha01:241	"[Sep 12]                         abandoned at 0-0 in 75' aft"	Hearts of Oak 3-0 Ashanti Gold	no pacote: 2001-09-09
+gha-1	2003	gha03:377	'[Nov 10, replay]'	Ashanti Gold 1-1 Hearts of Oak	no pacote: 2003-11-09
+gha-1	2006/07	gha07:116	'[Oct 22]                                 decision revoked on'	Real Sportive 2-0 Swedru All Blacks	no pacote: 2006-10-21
+gha-1	2008/09	gha09:284	'[May 18]                               Emmanuel Clottey]'	Saint Mirren (Gana) 0-0 King Faisal Babes	no pacote: 2009-05-17
+gha-1	2009/10	gha2010:319	'[Mar 3]                                to attack on referee]'	Aduana Stars 0-0 Berekum Chelsea	no pacote: 2010-03-07
+gha-1	2023/24	gha2024:353	'[Mar 21]                                             due to '	Medeama 2-0 Aduana Stars	no pacote: 2024-03-20
+cmr-1	2001	kam01:335	'[Aug 29?]'	Mount Cameroon 0-0 Sable Batié	no pacote: sem data
+cmr-1	2002	kam02:209	'[May 7, replay]'	Coton Sport 1-0 Cintra Yaoundé	no pacote: 2002-05-05
+cmr-1	2004	kam04:539	'[Aug 15]                             3 points deducted]'	Fovu Baham 1-1 Bamboutos Mbouda	no pacote: 2004-08-11
+cmr-1	2005	kam05:491	'[Aug 8]                                  invasion by home fa'	Bamboutos Mbouda 0-1 PWD Bamenda	no pacote: 2005-08-07
+cmr-1	2007	kam07:282	'[May 30]                                   to pitch invasion'	Canon Yaoundé 0-1 Les Astres	no pacote: 2007-05-23
+cmr-1	2007/08	kam08:251	'[Mar 23]                              awarded to Unisport as'	Inter Lion Ngoma 2-2 Fovu Baham	no pacote: 2008-03-22
+cmr-1	2013	kam2013:297	'[Oct 25]                                   ineligible player'	New Star Douala 2-1 Coton Sport	no pacote: 2013-10-24
+cmr-1	2015	kam2015:127	'[Mar 25]                             ineligible player (Kohn'	Les Astres 1-2 Bamboutos Mbouda	no pacote: 2015-03-15
+cmr-1	2015	kam2015:413	'[Jul 27?]'	Cosmos Bafia 1-0 Njalla Quan	no pacote: 2015-07-26
+cmr-1	2022	kam2022:656	'[Jul 1, stade omnisports Roumdé Adjia, Garoua]'	Yaoundé II FC 0-1 Panthère du Ndé	no pacote: 2022-06-14
+cmr-1	2022/23	kam2023:585	'[May 19, stade de Bonamoussadi, Douala]'	YOSA Bamenda 2-0 Eding Sport	no pacote: 2023-05-21
+cmr-1	2023/24	kam2024:264	'[Oct 22]                             also had 3 points deduc'	Stade Renard 1-0 YOSA Bamenda	no pacote: 2023-10-21
+cmr-1	2023/24	kam2024:366	'[Feb 23]                             UMS fielded ineligible '	Fauve Azur 1-0 YOSA Bamenda	no pacote: 2024-02-22
+cmr-1	2024/25	kam2025:310	'[Apr 24]                             and Stade Renard had on'	Union Douala 0-0 AS Fortuna	no pacote: 2025-04-23

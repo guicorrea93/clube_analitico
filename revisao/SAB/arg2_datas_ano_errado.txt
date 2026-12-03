@@ -1,0 +1,2002 @@
+arg-2: jogos com data depois do fim possível da temporada (revisao/SAB/datas_ano_errado.py), 03/12/2026
+temporada;data no pacote;mandante;placar;visitante;fonte_id;observacao
+1927;1932-01-08;Boca Alumni;1-3;Del Plata;rsssf:arg2-27:178;
+1927;1932-05-22;General San Martín;1-1;Sportivo Balcarce;rsssf:arg2-27:184;
+1927;1932-05-22;El Porvenir;2-1;Nueva Chicago;rsssf:arg2-27:185;
+1927;1932-05-22;Sportsman;2-2;Palermo;rsssf:arg2-27:186;
+1927;1932-05-22;Temperley;3-3;Alvear;rsssf:arg2-27:187;
+1927;1932-05-22;Honor y Patria;1-1;Sportivo Dock Sud;rsssf:arg2-27:188;
+1927;1932-05-22;Boca Alumni;0-2;Nacional de Adrogué;rsssf:arg2-27:189;
+1927;1932-05-22;All Boys;0-0;Argentino de Lomas;rsssf:arg2-27:190;
+1927;1932-05-22;Colegiales;1-1;Del Plata;rsssf:arg2-27:191;
+1927;1932-05-22;Universal;0-0;Progresista;rsssf:arg2-27:192;
+1927;1932-05-29;El Porvenir;1-0;General San Martín;rsssf:arg2-27:198;
+1927;1932-05-29;Sportivo Balcarce;2-1;Sportsman;rsssf:arg2-27:199;
+1927;1932-05-29;Nueva Chicago;2-0;Temperley;rsssf:arg2-27:200;
+1927;1932-05-29;Palermo;2-1;Honor y Patria;rsssf:arg2-27:201;
+1927;1932-05-29;Alvear;1-0;Boca Alumni;rsssf:arg2-27:202;
+1927;1932-05-29;Sportivo Dock Sud;1-0;All Boys;rsssf:arg2-27:203;
+1927;1932-05-29;Nacional de Adrogué;1-1;Colegiales;rsssf:arg2-27:204;
+1927;1932-05-29;Argentino de Lomas;2-1;Universal;rsssf:arg2-27:205;
+1927;1932-05-29;Del Plata;3-2;Progresista;rsssf:arg2-27:206;
+1927;1932-06-05;General San Martín;1-0;Sportsman;rsssf:arg2-27:212;
+1927;1932-06-05;Temperley;0-2;El Porvenir;rsssf:arg2-27:213;
+1927;1932-06-05;Honor y Patria;0-1;Sportivo Balcarce;rsssf:arg2-27:214;
+1927;1932-06-05;Boca Alumni;-;Nueva Chicago;rsssf:arg2-27:215;W.O.: vitória do Nueva Chicago (a tabela conta a vitória sem gols)
+1927;1932-06-05;All Boys;2-0;Palermo;rsssf:arg2-27:216;
+1927;1932-06-05;Colegiales;1-0;Alvear;rsssf:arg2-27:217;
+1927;1932-06-05;Universal;3-2;Sportivo Dock Sud;rsssf:arg2-27:218;Later Universal lost points
+1927;1932-06-05;Progresista;0-1;Nacional de Adrogué;rsssf:arg2-27:219;
+1927;1932-06-05;Del Plata;1-2;Argentino de Lomas;rsssf:arg2-27:220;
+1927;1932-06-12;Temperley;3-1;General San Martín;rsssf:arg2-27:226;
+1927;1932-06-12;Sportsman;0-0;Honor y Patria;rsssf:arg2-27:227;
+1927;1932-06-12;El Porvenir;4-0;Boca Alumni;rsssf:arg2-27:228;
+1927;1932-06-12;Sportivo Balcarce;1-2;All Boys;rsssf:arg2-27:229;
+1927;1932-06-12;Nueva Chicago;0-1;Colegiales;rsssf:arg2-27:230;
+1927;1932-06-12;Palermo;1-2;Universal;rsssf:arg2-27:231;
+1927;1932-06-12;Alvear;4-0;Progresista;rsssf:arg2-27:232;
+1927;1932-06-12;Sportivo Dock Sud;2-0;Del Plata;rsssf:arg2-27:233;
+1927;1932-06-12;Nacional de Adrogué;0-1;Argentino de Lomas;rsssf:arg2-27:234;
+1927;1932-06-19;General San Martín;4-0;Honor y Patria;rsssf:arg2-27:240;
+1927;1932-06-19;Boca Alumni;1-4;Temperley;rsssf:arg2-27:241;
+1927;1932-06-19;All Boys;3-1;Sportsman;rsssf:arg2-27:242;
+1927;1932-06-19;Colegiales;2-1;El Porvenir;rsssf:arg2-27:243;
+1927;1932-06-19;Universal;2-0;Sportivo Balcarce;rsssf:arg2-27:244;
+1927;1932-06-19;Progresista;0-2;Nueva Chicago;rsssf:arg2-27:245;
+1927;1932-06-19;Del Plata;2-2;Palermo;rsssf:arg2-27:246;
+1927;1932-06-19;Argentino de Lomas;2-1;Alvear;rsssf:arg2-27:247;
+1927;1932-06-19;Nacional de Adrogué;1-0;Sportivo Dock Sud;rsssf:arg2-27:248;
+1927;1932-06-26;Boca Alumni;1-2;General San Martín;rsssf:arg2-27:254;
+1927;1932-06-26;Honor y Patria;2-2;All Boys;rsssf:arg2-27:255;
+1927;1932-06-26;Temperley;0-0;Colegiales;rsssf:arg2-27:256;
+1927;1932-06-26;Sportsman;2-4;Universal;rsssf:arg2-27:257;
+1927;1932-06-26;El Porvenir;3-0;Progresista;rsssf:arg2-27:258;
+1927;1932-06-26;Sportivo Balcarce;2-0;Del Plata;rsssf:arg2-27:259;
+1927;1932-06-26;Nueva Chicago;0-0;Argentino de Lomas;rsssf:arg2-27:260;
+1927;1932-06-26;Palermo;1-1;Nacional de Adrogué;rsssf:arg2-27:261;
+1927;1932-06-26;Alvear;1-0;Sportivo Dock Sud;rsssf:arg2-27:262;
+1927;1932-07-03;General San Martín;-;All Boys;rsssf:arg2-27:268;pontos para o General San Martín (decisão fora de campo); placar em campo 1-1; L
+1927;1932-07-03;Colegiales;2-2;Boca Alumni;rsssf:arg2-27:269;
+1927;1932-07-03;Universal;1-1;Honor y Patria;rsssf:arg2-27:270;
+1927;1932-07-03;Progresista;1-3;Temperley;rsssf:arg2-27:271;
+1927;1932-07-03;Del Plata;2-1;Sportsman;rsssf:arg2-27:272;
+1927;1932-07-03;Argentino de Lomas;4-1;El Porvenir;rsssf:arg2-27:273;
+1927;1932-07-03;Nacional de Adrogué;0-0;Sportivo Balcarce;rsssf:arg2-27:274;
+1927;1932-07-03;Sportivo Dock Sud;1-2;Nueva Chicago;rsssf:arg2-27:275;
+1927;1932-07-03;Alvear;1-0;Palermo;rsssf:arg2-27:276;
+1927;1932-07-17;Colegiales;3-1;General San Martín;rsssf:arg2-27:282;
+1927;1932-07-17;All Boys;2-2;Universal;rsssf:arg2-27:283;
+1927;1932-07-17;Boca Alumni;0-0;Progresista;rsssf:arg2-27:284;
+1927;1932-07-17;Honor y Patria;3-1;Del Plata;rsssf:arg2-27:285;
+1927;1932-07-17;Temperley;2-2;Argentino de Lomas;rsssf:arg2-27:286;
+1927;1932-07-17;Sportsman;1-1;Nacional de Adrogué;rsssf:arg2-27:287;
+1927;1932-07-17;El Porvenir;1-0;Sportivo Dock Sud;rsssf:arg2-27:288;
+1927;1932-07-17;Sportivo Balcarce;1-2;Alvear;rsssf:arg2-27:289;
+1927;1932-07-17;Nueva Chicago;4-0;Palermo;rsssf:arg2-27:290;
+1927;1932-07-24;Universal;1-0;General San Martín;rsssf:arg2-27:296;
+1927;1932-07-24;Progresista;2-1;Colegiales;rsssf:arg2-27:297;
+1927;1932-07-24;Del Plata;4-2;All Boys;rsssf:arg2-27:298;
+1927;1932-07-24;Argentino de Lomas;4-0;Boca Alumni;rsssf:arg2-27:299;
+1927;1932-07-24;Nacional de Adrogué;0-0;Honor y Patria;rsssf:arg2-27:300;
+1927;1932-07-24;Sportivo Dock Sud;0-1;Temperley;rsssf:arg2-27:301;
+1927;1932-07-24;Alvear;3-0;Sportsman;rsssf:arg2-27:302;
+1927;1932-07-24;Palermo;2-0;El Porvenir;rsssf:arg2-27:303;
+1927;1932-07-24;Nueva Chicago;1-0;Sportivo Balcarce;rsssf:arg2-27:304;
+1927;1932-07-31;General San Martín;3-1;Progresista;rsssf:arg2-27:310;
+1927;1932-07-31;Universal;3-2;Del Plata;rsssf:arg2-27:311;
+1927;1932-07-31;Colegiales;1-4;Argentino de Lomas;rsssf:arg2-27:312;
+1927;1932-07-31;All Boys;0-0;Nacional de Adrogué;rsssf:arg2-27:313;
+1927;1932-07-31;Boca Alumni;0-3;Sportivo Dock Sud;rsssf:arg2-27:314;
+1927;1932-07-31;Honor y Patria;2-1;Alvear;rsssf:arg2-27:315;
+1927;1932-07-31;Temperley;4-1;Palermo;rsssf:arg2-27:316;
+1927;1932-07-31;Sportsman;0-4;Nueva Chicago;rsssf:arg2-27:317;
+1927;1932-07-31;El Porvenir;5-1;Sportivo Balcarce;rsssf:arg2-27:318;
+1927;1932-08-07;Del Plata;2-2;General San Martín;rsssf:arg2-27:324;
+1927;1932-08-07;Argentino de Lomas;4-0;Progresista;rsssf:arg2-27:325;
+1927;1932-08-07;Nacional de Adrogué;2-0;Universal;rsssf:arg2-27:326;
+1927;1932-08-07;Sportivo Dock Sud;2-0;Colegiales;rsssf:arg2-27:327;
+1927;1932-08-07;Alvear;0-0;All Boys;rsssf:arg2-27:328;
+1927;1932-08-07;Palermo;4-3;Boca Alumni;rsssf:arg2-27:329;
+1927;1932-08-07;Nueva Chicago;1-1;Honor y Patria;rsssf:arg2-27:330;
+1927;1932-08-07;Sportivo Balcarce;1-2;Temperley;rsssf:arg2-27:331;
+1927;1932-08-07;El Porvenir;3-1;Sportsman;rsssf:arg2-27:332;
+1927;1932-08-14;General San Martín;0-0;Argentino de Lomas;rsssf:arg2-27:338;
+1927;1932-08-14;Del Plata;0-2;Nacional de Adrogué;rsssf:arg2-27:339;
+1927;1932-08-14;Progresista;0-2;Sportivo Dock Sud;rsssf:arg2-27:340;
+1927;1932-08-14;Universal;1-3;Alvear;rsssf:arg2-27:341;
+1927;1932-08-14;Colegiales;3-2;Palermo;rsssf:arg2-27:342;
+1927;1932-08-14;All Boys;2-0;Nueva Chicago;rsssf:arg2-27:343;
+1927;1932-08-14;Boca Alumni;2-2;Sportivo Balcarce;rsssf:arg2-27:344;
+1927;1932-08-14;Honor y Patria;3-3;El Porvenir;rsssf:arg2-27:345;
+1927;1932-08-14;Temperley;2-1;Sportsman;rsssf:arg2-27:346;
+1927;1932-08-21;Nacional de Adrogué;4-3;General San Martín;rsssf:arg2-27:352;
+1927;1932-08-21;Sportivo Dock Sud;2-1;Argentino de Lomas;rsssf:arg2-27:353;
+1927;1932-08-21;Alvear;0-1;Del Plata;rsssf:arg2-27:354;
+1927;1932-08-21;Palermo;1-1;Progresista;rsssf:arg2-27:355;
+1927;1932-08-21;Sportivo Balcarce;0-0;Colegiales;rsssf:arg2-27:356;
+1927;1932-08-21;Sportsman;2-2;Boca Alumni;rsssf:arg2-27:357;
+1927;1932-08-21;Temperley;2-1;Honor y Patria;rsssf:arg2-27:358;
+1927;1932-12-25;Nueva Chicago;-;Universal;rsssf:arg2-27:360;W.O.: vitória do Nueva Chicago (a tabela conta a vitória sem gols)
+1927;1928-09-04;General San Martín;1-2;Sportivo Dock Sud;rsssf:arg2-27:368;
+1927;1928-09-04;Nacional de Adrogué;2-0;Alvear;rsssf:arg2-27:369;
+1927;1928-09-04;Argentino de Lomas;3-0;Palermo;rsssf:arg2-27:370;
+1927;1928-09-04;Del Plata;2-1;Nueva Chicago;rsssf:arg2-27:371;
+1927;1928-09-04;Progresista;2-0;Sportivo Balcarce;rsssf:arg2-27:372;
+1927;1928-09-04;Universal;0-1;El Porvenir;rsssf:arg2-27:373;
+1927;1928-09-04;Colegiales;2-1;Sportsman;rsssf:arg2-27:374;
+1927;1928-09-04;All Boys;0-0;Temperley;rsssf:arg2-27:375;
+1927;1928-09-04;Boca Alumni;0-1;Honor y Patria;rsssf:arg2-27:376;
+1927;1928-09-18;Alvear;3-0;General San Martín;rsssf:arg2-27:382;
+1927;1928-09-18;Palermo;1-1;Sportivo Dock Sud;rsssf:arg2-27:383;
+1927;1928-09-18;Nueva Chicago;2-0;Nacional de Adrogué;rsssf:arg2-27:384;
+1927;1928-09-18;Sportivo Balcarce;1-1;Argentino de Lomas;rsssf:arg2-27:385;
+1927;1928-09-18;El Porvenir;2-1;Del Plata;rsssf:arg2-27:386;
+1927;1928-09-18;Sportsman;0-4;Progresista;rsssf:arg2-27:387;
+1927;1928-09-18;Temperley;2-1;Universal;rsssf:arg2-27:388;
+1927;1928-09-18;Honor y Patria;4-0;Colegiales;rsssf:arg2-27:389;
+1927;1928-09-18;Boca Alumni;1-2;All Boys;rsssf:arg2-27:390;
+1927;1928-12-18;General San Martín;1-2;Palermo;rsssf:arg2-27:396;
+1927;1928-12-18;Alvear;1-1;Nueva Chicago;rsssf:arg2-27:397;
+1927;1928-12-18;Argentino de Lomas;2-1;Sportsman;rsssf:arg2-27:398;
+1927;1928-12-18;Colegiales;2-0;All Boys;rsssf:arg2-27:399;
+1927;1928-12-18;Progresista;0-2;Honor y Patria;rsssf:arg2-27:400;
+1927;1928-12-18;Sportivo Dock Sud;0-0;Sportivo Balcarce;rsssf:arg2-27:401;
+1927;1928-12-18;Universal;2-0;Boca Alumni;rsssf:arg2-27:402;
+1927;1928-12-25;Del Plata;2-1;Temperley;rsssf:arg2-27:404;
+1927;1928-10-16;Nueva Chicago;3-2;General San Martín;rsssf:arg2-27:412;
+1927;1928-10-16;Palermo;0-1;Sportivo Balcarce;rsssf:arg2-27:413;
+1927;1928-10-16;Alvear;1-1;El Porvenir;rsssf:arg2-27:414;
+1927;1928-10-16;Sportivo Dock Sud;1-0;Sportsman;rsssf:arg2-27:415;
+1927;1928-10-16;Nacional de Adrogué;1-0;Temperley;rsssf:arg2-27:416;
+1927;1928-10-16;Argentino de Lomas;2-0;Honor y Patria;rsssf:arg2-27:417;
+1927;1928-10-16;Del Plata;1-0;Boca Alumni;rsssf:arg2-27:418;
+1927;1928-10-16;Progresista;0-0;All Boys;rsssf:arg2-27:419;
+1927;1928-10-16;Universal;2-1;Colegiales;rsssf:arg2-27:420;
+1927;1928-10-23;Sportivo Balcarce;4-3;General San Martín;rsssf:arg2-27:426;
+1927;1928-10-23;Nueva Chicago;0-2;El Porvenir;rsssf:arg2-27:427;
+1927;1928-10-23;Palermo;3-0;Sportsman;rsssf:arg2-27:428;
+1927;1928-10-23;Alvear;1-1;Temperley;rsssf:arg2-27:429;
+1927;1928-10-23;Sportivo Dock Sud;0-0;Honor y Patria;rsssf:arg2-27:430;
+1927;1928-10-23;Nacional de Adrogué;4-2;Boca Alumni;rsssf:arg2-27:431;
+1927;1928-10-23;Argentino de Lomas;1-1;All Boys;rsssf:arg2-27:432;
+1927;1928-10-23;Del Plata;2-3;Colegiales;rsssf:arg2-27:433;
+1927;1928-10-23;Progresista;7-1;Universal;rsssf:arg2-27:434;
+1927;1928-10-30;General San Martín;1-3;El Porvenir;rsssf:arg2-27:440;
+1927;1928-10-30;Sportsman;0-3;Sportivo Balcarce;rsssf:arg2-27:441;
+1927;1928-10-30;Temperley;0-1;Nueva Chicago;rsssf:arg2-27:442;
+1927;1928-10-30;Honor y Patria;0-2;Palermo;rsssf:arg2-27:443;
+1927;1928-10-30;Boca Alumni;1-0;Alvear;rsssf:arg2-27:444;
+1927;1928-10-30;All Boys;1-0;Sportivo Dock Sud;rsssf:arg2-27:445;
+1927;1928-10-30;Colegiales;1-0;Nacional de Adrogué;rsssf:arg2-27:446;
+1927;1928-10-30;Universal;1-4;Argentino de Lomas;rsssf:arg2-27:447;
+1927;1928-10-30;Progresista;1-0;Del Plata;rsssf:arg2-27:448;
+1927;1928-11-06;Sportsman;0-1;General San Martín;rsssf:arg2-27:454;
+1927;1928-11-06;Sportivo Balcarce;2-0;Honor y Patria;rsssf:arg2-27:455;
+1927;1928-11-06;Nueva Chicago;1-1;Boca Alumni;rsssf:arg2-27:456;
+1927;1928-11-06;Palermo;2-2;All Boys;rsssf:arg2-27:457;Suspended in 60'; not continued
+1927;1928-11-06;Sportivo Dock Sud;1-1;Universal;rsssf:arg2-27:459;
+1927;1928-11-06;Nacional de Adrogué;3-1;Progresista;rsssf:arg2-27:460;
+1927;1928-11-06;Argentino de Lomas;-;Del Plata;rsssf:arg2-27:461;W.O.: vitória do Argentino de Lomas (a tabela conta a vitória sem gols)
+1927;1928-12-25;Alvear;3-0;Colegiales;rsssf:arg2-27:463;Suspended in 5'; continued Dec 25
+1927;1928-12-18;El Porvenir;4-0;Temperley;rsssf:arg2-27:465;
+1927;1928-11-13;General San Martín;4-0;Temperley;rsssf:arg2-27:471;
+1927;1928-11-13;Honor y Patria;3-2;Sportsman;rsssf:arg2-27:472;
+1927;1928-11-13;Boca Alumni;1-1;El Porvenir;rsssf:arg2-27:473;
+1927;1928-11-13;All Boys;1-1;Sportivo Balcarce;rsssf:arg2-27:474;
+1927;1928-11-13;Universal;2-2;Palermo;rsssf:arg2-27:475;
+1927;1928-11-13;Progresista;2-0;Alvear;rsssf:arg2-27:476;
+1927;1928-11-13;Del Plata;0-0;Sportivo Dock Sud;rsssf:arg2-27:477;
+1927;1928-11-13;Argentino de Lomas;1-1;Nacional de Adrogué;rsssf:arg2-27:478;
+1927;1928-11-27;Honor y Patria;-;General San Martín;rsssf:arg2-27:486;W.O.: vitória do Honor y Patria (a tabela conta a vitória sem gols)
+1927;1928-11-27;Sportsman;0-1;All Boys;rsssf:arg2-27:487;
+1927;1928-11-27;Sportivo Balcarce;2-2;Universal;rsssf:arg2-27:488;
+1927;1928-11-27;Nueva Chicago;0-1;Progresista;rsssf:arg2-27:489;
+1927;1928-11-27;Palermo;3-1;Del Plata;rsssf:arg2-27:490;
+1927;1928-11-27;Alvear;-;Argentino de Lomas;rsssf:arg2-27:491;W.O.: vitória do Alvear (a tabela conta a vitória sem gols)
+1927;1928-12-18;Sportivo Dock Sud;2-3;Nacional de Adrogué;rsssf:arg2-27:493;
+1927;1928-12-04;General San Martín;1-1;Boca Alumni;rsssf:arg2-27:503;
+1927;1928-12-04;All Boys;2-1;Honor y Patria;rsssf:arg2-27:504;
+1927;1928-12-04;Colegiales;1-1;Temperley;rsssf:arg2-27:505;
+1927;1928-12-04;Universal;3-2;Sportsman;rsssf:arg2-27:506;
+1927;1928-12-04;Progresista;0-3;El Porvenir;rsssf:arg2-27:507;
+1927;1928-12-04;Del Plata;0-1;Sportivo Balcarce;rsssf:arg2-27:508;
+1927;1928-12-04;Argentino de Lomas;4-1;Nueva Chicago;rsssf:arg2-27:509;
+1927;1928-12-04;Nacional de Adrogué;2-2;Palermo;rsssf:arg2-27:510;
+1927;1928-12-04;Sportivo Dock Sud;2-1;Alvear;rsssf:arg2-27:511;
+1927;1928-12-08;All Boys;2-2;General San Martín;rsssf:arg2-27:517;
+1927;1928-12-08;Boca Alumni;4-2;Colegiales;rsssf:arg2-27:518;
+1927;1928-12-08;Honor y Patria;3-1;Universal;rsssf:arg2-27:519;
+1927;1928-12-08;Temperley;3-1;Progresista;rsssf:arg2-27:520;
+1927;1928-12-08;Sportsman;2-1;Del Plata;rsssf:arg2-27:521;
+1927;1928-12-08;El Porvenir;-;Argentino de Lomas;rsssf:arg2-27:522;W.O.: vitória do El Porvenir (a tabela conta a vitória sem gols)
+1927;1928-12-08;Sportivo Balcarce;-;Nacional de Adrogué;rsssf:arg2-27:523;W.O.: vitória do Nacional de Adrogué (a tabela conta a vitória sem gols)
+1927;1928-12-08;Palermo;1-1;Alvear;rsssf:arg2-27:524;
+1927;1928-12-11;General San Martín;1-0;Colegiales;rsssf:arg2-27:532;
+1927;1928-12-11;Universal;1-1;All Boys;rsssf:arg2-27:533;
+1927;1928-12-11;Progresista;5-0;Boca Alumni;rsssf:arg2-27:534;
+1927;1928-12-11;Argentino de Lomas;1-0;Temperley;rsssf:arg2-27:535;
+1927;1928-12-11;Nacional de Adrogué;4-0;Sportsman;rsssf:arg2-27:536;
+1927;1928-12-11;Sportivo Dock Sud;0-3;El Porvenir;rsssf:arg2-27:537;
+1927;1928-12-11;Alvear;0-3;Sportivo Balcarce;rsssf:arg2-27:538;
+1927;1928-12-11;Palermo;1-2;Nueva Chicago;rsssf:arg2-27:539;
+1928;1929-03-03;Sportivo Balcarce;0-0;Unión de Caseros;rsssf:arg2-28:405;
+1928;1929-03-03;Boca Alumni;0-2;Temperley;rsssf:arg2-28:406;
+1928;1929-03-03;Honor y Patria;1-2;All Boys;rsssf:arg2-28:407;
+1928;1929-03-03;General San Martín;2-2;Colegiales;rsssf:arg2-28:408;
+1928;1929-03-03;Del Plata;1-2;Gutenberg;rsssf:arg2-28:409;
+1928;1929-03-03;Nacional de Adrogué;4-1;Sportsman;rsssf:arg2-28:410;
+1928;1929-03-03;Palermo;2-1;Nueva Chicago;rsssf:arg2-28:411;
+1928;1929-03-03;Alvear;1-2;Sportivo Dock Sud;rsssf:arg2-28:412;
+1928;1929-03-03;Progresista;3-0;Universal;rsssf:arg2-28:413;
+1928;1929-03-10;San Telmo;1-0;Progresista;rsssf:arg2-28:420;
+1928;1929-03-10;Universal;4-0;Alvear;rsssf:arg2-28:421;
+1928;1929-03-10;Sportivo Dock Sud;4-2;Palermo;rsssf:arg2-28:422;
+1928;1929-03-10;Nueva Chicago;2-0;Nacional de Adrogué;rsssf:arg2-28:423;
+1928;1929-03-10;Sportsman;4-1;Del Plata;rsssf:arg2-28:424;
+1928;1929-03-10;Gutenberg;1-1;General San Martín;rsssf:arg2-28:425;
+1928;1929-03-10;Colegiales;1-0;Honor y Patria;rsssf:arg2-28:426;
+1928;1929-03-10;All Boys;2-0;Boca Alumni;rsssf:arg2-28:427;
+1928;1929-03-10;Temperley;3-0;Sportivo Balcarce;rsssf:arg2-28:428;
+1928;1929-06-09;Nacional de Adrogué;-;Sportivo Dock Sud;rsssf:arg2-28:435;pontos para o Nacional de Adrogué (decisão fora de campo); placar em campo 0-1; 
+1928;1929-06-23;Unión de Caseros;0-0;Temperley;rsssf:arg2-28:437;
+1928;1929-06-23;Sportivo Balcarce;2-3;All Boys;rsssf:arg2-28:438;
+1928;1929-06-23;Boca Alumni;1-1;Colegiales;rsssf:arg2-28:439;
+1928;1929-06-23;Honor y Patria;2-3;Gutenberg;rsssf:arg2-28:440;
+1928;1929-06-23;General San Martín;2-1;Sportsman;rsssf:arg2-28:441;
+1928;1929-06-23;Del Plata;2-0;Nueva Chicago;rsssf:arg2-28:442;
+1928;1929-06-23;Palermo;1-2;Universal;rsssf:arg2-28:443;
+1928;1929-06-23;Alvear;-;San Telmo;rsssf:arg2-28:444;W.O.: vitória do Alvear (a tabela conta a vitória sem gols)
+1928;1929-05-05;Progresista;3-1;Alvear;rsssf:arg2-28:451;
+1928;1929-05-05;San Telmo;-;Palermo;rsssf:arg2-28:452;W.O.: vitória do Palermo (a tabela conta a vitória sem gols)
+1928;1929-05-05;Universal;2-0;Nacional de Adrogué;rsssf:arg2-28:453;
+1928;1929-05-05;Sportivo Dock Sud;3-1;Del Plata;rsssf:arg2-28:454;
+1928;1929-05-05;Nueva Chicago;2-1;General San Martín;rsssf:arg2-28:455;
+1928;1929-05-05;Sportsman;1-0;Honor y Patria;rsssf:arg2-28:456;
+1928;1929-05-05;Gutenberg;0-1;Boca Alumni;rsssf:arg2-28:457;
+1928;1929-05-05;Colegiales;3-0;Sportivo Balcarce;rsssf:arg2-28:458;
+1928;1929-05-05;All Boys;1-2;Unión de Caseros;rsssf:arg2-28:459;
+1928;1929-07-14;Temperley;4-0;All Boys;rsssf:arg2-28:466;
+1928;1929-07-14;Unión de Caseros;0-5;Colegiales;rsssf:arg2-28:467;
+1928;1929-07-14;Sportivo Balcarce;-;Gutenberg;rsssf:arg2-28:468;W.O.: vitória do Sportivo Balcarce (a tabela conta a vitória sem gols)
+1928;1929-07-14;Boca Alumni;3-0;Sportsman;rsssf:arg2-28:469;
+1928;1929-07-14;Honor y Patria;3-1;Nueva Chicago;rsssf:arg2-28:470;
+1928;1929-07-14;General San Martín;3-1;Sportivo Dock Sud;rsssf:arg2-28:471;
+1928;1929-07-14;Del Plata;1-0;Universal;rsssf:arg2-28:472;
+1928;1929-07-14;Nacional de Adrogué;-;San Telmo;rsssf:arg2-28:473;W.O.: vitória do Nacional de Adrogué (a tabela conta a vitória sem gols)
+1928;1929-07-14;Palermo;2-0;Progresista;rsssf:arg2-28:474;
+1928;1929-04-21;Alvear;0-1;Palermo;rsssf:arg2-28:495;
+1928;1929-04-21;Progresista;3-1;Nacional de Adrogué;rsssf:arg2-28:496;
+1928;1929-04-21;San Telmo;4-1;Del Plata;rsssf:arg2-28:497;
+1928;1929-04-21;Universal;2-1;General San Martín;rsssf:arg2-28:498;
+1928;1929-04-21;Sportivo Dock Sud;0-1;Honor y Patria;rsssf:arg2-28:499;
+1928;1929-04-21;Nueva Chicago;2-0;Boca Alumni;rsssf:arg2-28:500;
+1928;1929-04-21;Sportsman;1-0;Sportivo Balcarce;rsssf:arg2-28:501;
+1928;1929-04-21;Gutenberg;2-0;Unión de Caseros;rsssf:arg2-28:502;
+1928;1929-04-21;Colegiales;0-0;Temperley;rsssf:arg2-28:503;
+1928;1929-03-31;Del Plata;1-3;Progresista;rsssf:arg2-28:511;
+1928;1929-03-31;General San Martín;1-2;San Telmo;rsssf:arg2-28:512;
+1928;1929-03-31;Unión de Caseros;2-1;Sportsman;rsssf:arg2-28:513;
+1928;1929-03-31;Sportivo Balcarce;2-1;Nueva Chicago;rsssf:arg2-28:514;
+1928;1929-06-30;All Boys;0-0;Colegiales;rsssf:arg2-28:516;Suspended in 12'; continued Jun 30
+1928;1929-06-30;Boca Alumni;0-0;Sportivo Dock Sud;rsssf:arg2-28:517;
+1928;1929-06-30;Temperley;-;Gutenberg;rsssf:arg2-28:518;W.O.: vitória do Temperley (a tabela conta a vitória sem gols)
+1928;1929-06-30;Honor y Patria;-;Universal;rsssf:arg2-28:519;W.O.: vitória do Honor y Patria (a tabela conta a vitória sem gols)
+1928;1929-06-30;Nacional de Adrogué;-;Alvear;rsssf:arg2-28:520;W.O.: vitória do Nacional de Adrogué (a tabela conta a vitória sem gols)
+1928;1929-03-24;Palermo;1-0;Nacional de Adrogué;rsssf:arg2-28:527;
+1928;1929-03-24;Alvear;2-1;Del Plata;rsssf:arg2-28:528;
+1928;1929-03-24;Progresista;2-1;General San Martín;rsssf:arg2-28:529;
+1928;1929-03-24;San Telmo;1-1;Honor y Patria;rsssf:arg2-28:530;
+1928;1929-03-24;Universal;0-0;Boca Alumni;rsssf:arg2-28:531;
+1928;1929-03-24;Sportivo Dock Sud;1-0;Sportivo Balcarce;rsssf:arg2-28:532;
+1928;1929-03-24;Nueva Chicago;3-1;Unión de Caseros;rsssf:arg2-28:533;
+1928;1929-03-24;Sportsman;1-0;Temperley;rsssf:arg2-28:534;
+1928;1929-03-24;Gutenberg;0-0;All Boys;rsssf:arg2-28:535;
+1928;1929-04-14;Colegiales;1-1;Gutenberg;rsssf:arg2-28:542;
+1928;1929-04-14;All Boys;3-0;Sportsman;rsssf:arg2-28:543;
+1928;1929-04-14;Temperley;3-1;Nueva Chicago;rsssf:arg2-28:544;
+1928;1929-04-14;Unión de Caseros;0-1;Sportivo Dock Sud;rsssf:arg2-28:545;
+1928;1929-04-14;Sportivo Balcarce;0-0;Universal;rsssf:arg2-28:546;
+1928;1929-04-14;Boca Alumni;1-1;San Telmo;rsssf:arg2-28:547;
+1928;1929-04-14;Honor y Patria;4-0;Progresista;rsssf:arg2-28:548;
+1928;1929-04-14;General San Martín;2-0;Alvear;rsssf:arg2-28:549;
+1928;1929-04-14;Del Plata;0-0;Palermo;rsssf:arg2-28:550;
+1928;1929-07-07;Nacional de Adrogué;1-2;Del Plata;rsssf:arg2-28:557;
+1928;1929-07-07;Palermo;0-0;General San Martín;rsssf:arg2-28:558;
+1928;1929-07-07;Alvear;-;Honor y Patria;rsssf:arg2-28:559;W.O.: vitória do Alvear (a tabela conta a vitória sem gols)
+1928;1929-07-07;Progresista;2-0;Boca Alumni;rsssf:arg2-28:560;
+1928;1929-07-07;San Telmo;-;Sportivo Balcarce;rsssf:arg2-28:561;W.O.: vitória do Sportivo Balcarce (a tabela conta a vitória sem gols)
+1928;1929-07-07;Universal;1-0;Unión de Caseros;rsssf:arg2-28:562;
+1928;1929-07-07;Sportivo Dock Sud;1-1;Temperley;rsssf:arg2-28:563;
+1928;1929-07-07;Nueva Chicago;2-2;All Boys;rsssf:arg2-28:564;
+1928;1929-07-07;Sportsman;1-3;Colegiales;rsssf:arg2-28:565;
+1928;1929-05-12;Gutenberg;0-3;Sportsman;rsssf:arg2-28:572;
+1928;1929-05-12;Colegiales;3-0;Nueva Chicago;rsssf:arg2-28:573;
+1928;1929-05-12;All Boys;4-0;Sportivo Dock Sud;rsssf:arg2-28:574;
+1928;1929-05-12;Temperley;4-1;Universal;rsssf:arg2-28:575;
+1928;1929-05-12;Unión de Caseros;-;San Telmo;rsssf:arg2-28:576;W.O.: vitória do Unión de Caseros (a tabela conta a vitória sem gols)
+1928;1929-05-12;Sportivo Balcarce;1-1;Progresista;rsssf:arg2-28:577;
+1928;1929-05-12;Boca Alumni;0-0;Alvear;rsssf:arg2-28:578;
+1928;1929-05-12;Honor y Patria;4-0;Palermo;rsssf:arg2-28:579;
+1928;1929-05-12;General San Martín;3-3;Nacional de Adrogué;rsssf:arg2-28:580;
+1928;1929-05-19;Del Plata;1-1;General San Martín;rsssf:arg2-28:587;
+1928;1929-05-19;Nacional de Adrogué;4-0;Honor y Patria;rsssf:arg2-28:588;
+1928;1929-05-19;Palermo;1-2;Boca Alumni;rsssf:arg2-28:589;
+1928;1929-05-19;Alvear;1-2;Sportivo Balcarce;rsssf:arg2-28:590;
+1928;1929-05-19;Progresista;1-0;Unión de Caseros;rsssf:arg2-28:591;
+1928;1929-05-19;San Telmo;-;Temperley;rsssf:arg2-28:592;W.O.: vitória do Temperley (a tabela conta a vitória sem gols)
+1928;1929-05-19;Universal;4-2;All Boys;rsssf:arg2-28:593;
+1928;1929-05-19;Sportivo Dock Sud;0-1;Colegiales;rsssf:arg2-28:594;
+1928;1929-05-19;Nueva Chicago;4-0;Gutenberg;rsssf:arg2-28:595;
+1928;1929-04-28;Sportsman;1-0;Nueva Chicago;rsssf:arg2-28:602;
+1928;1929-04-28;Gutenberg;1-0;Sportivo Dock Sud;rsssf:arg2-28:603;
+1928;1929-04-28;Colegiales;4-2;Universal;rsssf:arg2-28:604;
+1928;1929-04-28;All Boys;2-0;San Telmo;rsssf:arg2-28:605;
+1928;1929-04-28;Temperley;1-1;Progresista;rsssf:arg2-28:606;
+1928;1929-04-28;Unión de Caseros;4-1;Alvear;rsssf:arg2-28:607;
+1928;1929-04-28;Sportivo Balcarce;3-0;Palermo;rsssf:arg2-28:608;
+1928;1929-04-28;Boca Alumni;1-0;Nacional de Adrogué;rsssf:arg2-28:609;
+1928;1929-04-28;Honor y Patria;0-1;Del Plata;rsssf:arg2-28:610;
+1928;1929-04-07;General San Martín;3-2;Honor y Patria;rsssf:arg2-28:617;
+1928;1929-04-07;Del Plata;2-1;Boca Alumni;rsssf:arg2-28:618;
+1928;1929-04-07;Nacional de Adrogué;2-1;Sportivo Balcarce;rsssf:arg2-28:619;
+1928;1929-04-07;Alvear;2-1;Temperley;rsssf:arg2-28:620;
+1928;1929-04-07;Progresista;0-0;All Boys;rsssf:arg2-28:621;
+1928;1929-04-07;San Telmo;2-1;Colegiales;rsssf:arg2-28:622;
+1928;1929-04-07;Universal;2-2;Gutenberg;rsssf:arg2-28:623;
+1928;1929-04-07;Sportivo Dock Sud;4-1;Sportsman;rsssf:arg2-28:624;
+1928;1929-06-30;Palermo;1-1;Unión de Caseros;rsssf:arg2-28:626;
+1928;1929-03-17;Nueva Chicago;1-0;Sportivo Dock Sud;rsssf:arg2-28:633;
+1928;1929-03-17;Sportsman;2-1;Universal;rsssf:arg2-28:634;
+1928;1929-03-17;Gutenberg;0-1;San Telmo;rsssf:arg2-28:635;
+1928;1929-03-17;Colegiales;1-0;Progresista;rsssf:arg2-28:636;
+1928;1929-03-17;All Boys;6-0;Alvear;rsssf:arg2-28:637;
+1928;1929-03-17;Temperley;5-1;Palermo;rsssf:arg2-28:638;
+1928;1929-03-17;Unión de Caseros;1-1;Nacional de Adrogué;rsssf:arg2-28:639;
+1928;1929-03-17;Sportivo Balcarce;4-1;Del Plata;rsssf:arg2-28:640;
+1928;1929-03-17;Boca Alumni;3-0;General San Martín;rsssf:arg2-28:641;
+1930;1931-03-30;Porteño;1-0;Gimnasia y Esgrima de Lanús;rsssf:arg2-30:71;
+1930;1931-03-30;Sportsman;2-0;Liberal Argentino;rsssf:arg2-30:72;
+1930;1931-03-30;Alvear;2-0;Del Plata;rsssf:arg2-30:73;
+1930;1931-05-29;Sportivo Balcarce;2-1;Nacional de Adrogué;rsssf:arg2-30:75;
+1930;1931-05-29;Boca Alumni;4-0;General San Martín;rsssf:arg2-30:76;
+1930;1931-05-29;Unión de Caseros;3-1;San Telmo;rsssf:arg2-30:77;
+1930;1931-05-29;Sportivo Dock Sud;2-0;Universal;rsssf:arg2-30:78;
+1930;1931-05-29;Temperley;-;Sportivo Acassuso;rsssf:arg2-30:80;
+1930;1931-05-29;Palermo;-;Progresista;rsssf:arg2-30:81;
+1930;1931-05-29;Gutenberg;-;All Boys;rsssf:arg2-30:82;
+1930;1931-04-06;Progresista;0-1;Nueva Chicago;rsssf:arg2-30:89;
+1930;1931-04-06;Universal;1-3;Palermo;rsssf:arg2-30:90;
+1930;1931-04-06;Nacional de Adrogué;2-3;Sportivo Dock Sud;rsssf:arg2-30:91;
+1930;1931-04-06;San Telmo;1-1;Sportivo Balcarce;rsssf:arg2-30:92;
+1930;1931-04-06;Del Plata;1-2;Unión de Caseros;rsssf:arg2-30:93;
+1930;1931-04-06;General San Martín;7-2;Sportsman;rsssf:arg2-30:94;
+1930;1931-04-06;Sportivo Acassuso;4-1;Boca Alumni;rsssf:arg2-30:95;
+1930;1931-04-06;Gimnasia y Esgrima de Lanús;1-0;Temperley;rsssf:arg2-30:96;
+1930;1931-04-06;All Boys;3-0;Porteño;rsssf:arg2-30:97;
+1930;1931-05-29;Liberal Argentino;2-1;Alvear;rsssf:arg2-30:99;
+1930;1931-04-13;Porteño;2-2;Gutenberg;rsssf:arg2-30:106;
+1930;1931-04-13;Temperley;3-0;All Boys;rsssf:arg2-30:107;
+1930;1931-04-13;Boca Alumni;1-2;Gimnasia y Esgrima de Lanús;rsssf:arg2-30:108;
+1930;1931-04-13;Sportsman;0-3;Sportivo Acassuso;rsssf:arg2-30:109;
+1930;1931-04-13;Alvear;3-0;General San Martín;rsssf:arg2-30:110;
+1930;1931-04-13;Unión de Caseros;0-0;Liberal Argentino;rsssf:arg2-30:111;
+1930;1931-04-13;Sportivo Balcarce;2-1;Del Plata;rsssf:arg2-30:112;
+1930;1931-04-13;Sportivo Dock Sud;2-1;San Telmo;rsssf:arg2-30:113;
+1930;1931-04-13;Palermo;2-1;Nacional de Adrogué;rsssf:arg2-30:114;
+1930;1931-04-13;Nueva Chicago;1-0;Universal;rsssf:arg2-30:115;
+1930;1931-04-20;Nacional de Adrogué;0-1;Nueva Chicago;rsssf:arg2-30:122;
+1930;1931-04-20;San Telmo;2-1;Palermo;rsssf:arg2-30:123;
+1930;1931-04-20;Del Plata;2-1;Sportivo Dock Sud;rsssf:arg2-30:124;Suspended in 87'
+1930;1931-04-20;Liberal Argentino;1-0;Sportivo Balcarce;rsssf:arg2-30:125;
+1930;1931-04-20;General San Martín;2-1;Unión de Caseros;rsssf:arg2-30:126;
+1930;1931-04-20;Sportivo Acassuso;3-4;Alvear;rsssf:arg2-30:127;
+1930;1931-04-20;Gimnasia y Esgrima de Lanús;2-1;Sportsman;rsssf:arg2-30:128;
+1930;1931-04-20;All Boys;2-1;Boca Alumni;rsssf:arg2-30:129;
+1930;1931-04-20;Gutenberg;0-2;Temperley;rsssf:arg2-30:130;
+1930;1931-04-20;Universal;-;Progresista;rsssf:arg2-30:132;
+1930;1931-05-05;Temperley;3-2;Porteño;rsssf:arg2-30:139;
+1930;1931-05-05;Sportsman;0-5;All Boys;rsssf:arg2-30:140;
+1930;1931-05-05;Alvear;2-0;Gimnasia y Esgrima de Lanús;rsssf:arg2-30:141;
+1930;1931-05-05;Unión de Caseros;1-1;Sportivo Acassuso;rsssf:arg2-30:142;
+1930;1931-05-05;Sportivo Balcarce;2-3;General San Martín;rsssf:arg2-30:143;
+1930;1931-05-05;Sportivo Dock Sud;2-1;Liberal Argentino;rsssf:arg2-30:144;
+1930;1931-05-05;Palermo;1-3;Del Plata;rsssf:arg2-30:145;
+1930;1931-05-05;Nueva Chicago;2-0;San Telmo;rsssf:arg2-30:146;
+1930;1931-09-28;Progresista;2-2;Nacional de Adrogué;rsssf:arg2-30:148;
+1930;1931-09-28;Boca Alumni;-;Gutenberg;rsssf:arg2-30:150;
+1930;1931-05-18;Nacional de Adrogué;5-1;Universal;rsssf:arg2-30:157;
+1930;1931-05-18;San Telmo;0-1;Progresista;rsssf:arg2-30:158;
+1930;1931-05-18;General San Martín;2-1;Sportivo Dock Sud;rsssf:arg2-30:159;
+1930;1931-05-18;Sportivo Acassuso;1-0;Sportivo Balcarce;rsssf:arg2-30:160;
+1930;1931-05-18;Gimnasia y Esgrima de Lanús;3-1;Unión de Caseros;rsssf:arg2-30:161;
+1930;1931-05-18;All Boys;1-0;Alvear;rsssf:arg2-30:162;
+1930;1931-05-18;Gutenberg;0-0;Sportsman;rsssf:arg2-30:163;
+1930;1931-05-18;Porteño;1-1;Boca Alumni;rsssf:arg2-30:164;
+1930;1931-05-29;Del Plata;0-1;Nueva Chicago;rsssf:arg2-30:166;
+1930;1931-05-29;Liberal Argentino;-;Palermo;rsssf:arg2-30:168;
+1930;1931-06-01;Sportivo Dock Sud;3-3;Sportivo Acassuso;rsssf:arg2-30:175;
+1930;1931-06-01;Progresista;1-2;Del Plata;rsssf:arg2-30:176;
+1930;1931-07-20;Boca Alumni;0-1;Temperley;rsssf:arg2-30:178;
+1930;1931-07-20;Alvear;5-0;Gutenberg;rsssf:arg2-30:179;
+1930;1931-07-20;Unión de Caseros;1-0;All Boys;rsssf:arg2-30:180;
+1930;1931-07-20;Palermo;0-1;General San Martín;rsssf:arg2-30:181;
+1930;1931-07-20;Nueva Chicago;0-0;Liberal Argentino;rsssf:arg2-30:182;
+1930;1931-07-20;Universal;3-2;San Telmo;rsssf:arg2-30:183;
+1930;1931-07-20;Sportsman;-;Porteño;rsssf:arg2-30:185;
+1930;1931-07-20;Sportivo Balcarce;-;Gimnasia y Esgrima de Lanús;rsssf:arg2-30:186;
+1930;1931-06-08;Liberal Argentino;3-1;Progresista;rsssf:arg2-30:193;
+1930;1931-06-08;General San Martín;2-0;Nueva Chicago;rsssf:arg2-30:194;
+1930;1931-06-08;Sportivo Acassuso;2-0;Palermo;rsssf:arg2-30:195;
+1930;1931-06-08;All Boys;3-2;Sportivo Balcarce;rsssf:arg2-30:196;
+1930;1931-06-08;Gutenberg;0-0;Unión de Caseros;rsssf:arg2-30:197;
+1930;1931-06-08;Porteño;1-2;Alvear;rsssf:arg2-30:198;
+1930;1931-06-08;Temperley;3-0;Sportsman;rsssf:arg2-30:199;
+1930;1931-07-27;Del Plata;3-3;Universal;rsssf:arg2-30:201;
+1930;1931-07-27;Gimnasia y Esgrima de Lanús;1-1;Sportivo Dock Sud;rsssf:arg2-30:202;
+1930;1931-07-27;San Telmo;-;Nacional de Adrogué;rsssf:arg2-30:204;
+1930;1931-06-15;Sportsman;1-1;Boca Alumni;rsssf:arg2-30:211;
+1930;1931-06-15;Alvear;1-1;Temperley;rsssf:arg2-30:212;
+1930;1931-06-15;Unión de Caseros;3-0;Porteño;rsssf:arg2-30:213;
+1930;1931-06-15;Sportivo Balcarce;1-0;Gutenberg;rsssf:arg2-30:214;
+1930;1931-06-15;Sportivo Dock Sud;0-2;All Boys;rsssf:arg2-30:215;
+1930;1931-06-15;Palermo;0-0;Gimnasia y Esgrima de Lanús;rsssf:arg2-30:216;
+1930;1931-06-15;Nueva Chicago;5-1;Sportivo Acassuso;rsssf:arg2-30:217;
+1930;1931-06-15;Progresista;4-3;General San Martín;rsssf:arg2-30:218;
+1930;1931-06-15;Nacional de Adrogué;1-3;Del Plata;rsssf:arg2-30:219;
+1930;1931-08-03;Universal;1-1;Liberal Argentino;rsssf:arg2-30:221;
+1930;1931-06-22;Del Plata;0-1;San Telmo;rsssf:arg2-30:228;Suspended in 67'
+1930;1931-06-22;Liberal Argentino;4-0;Nacional de Adrogué;rsssf:arg2-30:229;
+1930;1931-06-22;General San Martín;3-0;Universal;rsssf:arg2-30:230;
+1930;1931-06-22;Sportivo Acassuso;1-0;Progresista;rsssf:arg2-30:231;
+1930;1931-06-22;Gimnasia y Esgrima de Lanús;1-0;Nueva Chicago;rsssf:arg2-30:232;
+1930;1931-06-22;All Boys;1-1;Palermo;rsssf:arg2-30:233;
+1930;1931-06-22;Gutenberg;2-1;Sportivo Dock Sud;rsssf:arg2-30:234;
+1930;1931-06-22;Porteño;1-4;Sportivo Balcarce;rsssf:arg2-30:235;
+1930;1931-06-22;Temperley;3-0;Unión de Caseros;rsssf:arg2-30:236;
+1930;1931-06-22;Boca Alumni;0-0;Alvear;rsssf:arg2-30:237;
+1930;1931-06-29;Alvear;2-1;Sportsman;rsssf:arg2-30:244;
+1930;1931-06-29;Unión de Caseros;3-0;Boca Alumni;rsssf:arg2-30:245;
+1930;1931-06-29;Sportivo Balcarce;0-2;Temperley;rsssf:arg2-30:246;
+1930;1931-06-29;Sportivo Dock Sud;5-0;Porteño;rsssf:arg2-30:247;
+1930;1931-06-29;Palermo;1-2;Gutenberg;rsssf:arg2-30:248;
+1930;1931-06-29;Nueva Chicago;2-0;All Boys;rsssf:arg2-30:249;
+1930;1931-06-29;Progresista;1-1;Gimnasia y Esgrima de Lanús;rsssf:arg2-30:250;
+1930;1931-06-29;Universal;2-2;Sportivo Acassuso;rsssf:arg2-30:251;
+1930;1931-06-29;Nacional de Adrogué;2-1;General San Martín;rsssf:arg2-30:252;
+1930;1931-07-27;San Telmo;1-1;Liberal Argentino;rsssf:arg2-30:254;
+1930;1931-08-18;Liberal Argentino;4-1;Del Plata;rsssf:arg2-30:261;
+1930;1931-08-18;General San Martín;3-0;San Telmo;rsssf:arg2-30:262;
+1930;1931-08-18;Sportivo Acassuso;4-1;Nacional de Adrogué;rsssf:arg2-30:263;
+1930;1931-08-18;Gimnasia y Esgrima de Lanús;2-1;Universal;rsssf:arg2-30:264;
+1930;1931-08-18;All Boys;4-2;Progresista;rsssf:arg2-30:265;
+1930;1931-08-18;Gutenberg;2-2;Nueva Chicago;rsssf:arg2-30:266;
+1930;1931-08-18;Porteño;2-2;Palermo;rsssf:arg2-30:267;
+1930;1931-08-18;Temperley;1-1;Sportivo Dock Sud;rsssf:arg2-30:268;
+1930;1931-08-18;Boca Alumni;4-2;Sportivo Balcarce;rsssf:arg2-30:269;
+1930;1931-08-18;Sportsman;0-0;Unión de Caseros;rsssf:arg2-30:270;
+1930;1931-08-24;Unión de Caseros;1-0;Alvear;rsssf:arg2-30:277;
+1930;1931-08-24;Sportivo Balcarce;1-1;Sportsman;rsssf:arg2-30:278;
+1930;1931-08-24;Sportivo Dock Sud;2-0;Boca Alumni;rsssf:arg2-30:279;
+1930;1931-08-24;Palermo;2-1;Temperley;rsssf:arg2-30:280;
+1930;1931-08-24;Nueva Chicago;1-0;Porteño;rsssf:arg2-30:281;
+1930;1931-08-24;Progresista;5-3;Gutenberg;rsssf:arg2-30:282;
+1930;1931-08-24;Nacional de Adrogué;1-2;Gimnasia y Esgrima de Lanús;rsssf:arg2-30:283;
+1930;1931-08-24;San Telmo;1-2;Sportivo Acassuso;rsssf:arg2-30:284;
+1930;1931-08-24;Del Plata;1-4;General San Martín;rsssf:arg2-30:285;
+1930;1931-09-28;Universal;0-4;All Boys;rsssf:arg2-30:287;
+1930;1931-08-31;Temperley;3-1;Nueva Chicago;rsssf:arg2-30:294;
+1930;1931-09-14;General San Martín;0-0;Liberal Argentino;rsssf:arg2-30:296;
+1930;1931-09-14;Sportivo Acassuso;3-1;Del Plata;rsssf:arg2-30:297;
+1930;1931-09-14;Gimnasia y Esgrima de Lanús;1-0;San Telmo;rsssf:arg2-30:298;
+1930;1931-09-14;All Boys;3-1;Nacional de Adrogué;rsssf:arg2-30:299;
+1930;1931-09-14;Gutenberg;0-2;Universal;rsssf:arg2-30:300;
+1930;1931-09-14;Boca Alumni;1-2;Palermo;rsssf:arg2-30:301;
+1930;1931-09-14;Sportsman;2-1;Sportivo Dock Sud;rsssf:arg2-30:302;
+1930;1931-09-14;Alvear;2-0;Sportivo Balcarce;rsssf:arg2-30:303;
+1930;1931-09-14;Porteño;-;Progresista;rsssf:arg2-30:305;
+1930;1931-09-21;Sportivo Balcarce;0-4;Unión de Caseros;rsssf:arg2-30:312;
+1930;1931-09-21;Sportivo Dock Sud;1-0;Alvear;rsssf:arg2-30:313;
+1930;1931-09-21;Palermo;7-1;Sportsman;rsssf:arg2-30:314;
+1930;1931-09-21;Nueva Chicago;2-1;Boca Alumni;rsssf:arg2-30:315;
+1930;1931-09-21;Progresista;1-3;Temperley;rsssf:arg2-30:316;
+1930;1931-09-21;Universal;2-1;Porteño;rsssf:arg2-30:317;
+1930;1931-09-21;Nacional de Adrogué;4-1;Gutenberg;rsssf:arg2-30:318;
+1930;1931-09-21;San Telmo;1-2;All Boys;rsssf:arg2-30:319;
+1930;1931-09-21;Del Plata;0-3;Gimnasia y Esgrima de Lanús;rsssf:arg2-30:320;
+1930;1931-09-21;Liberal Argentino;1-0;Sportivo Acassuso;rsssf:arg2-30:321;
+1930;1931-10-05;Sportivo Acassuso;2-1;General San Martín;rsssf:arg2-30:328;
+1930;1931-10-05;Gimnasia y Esgrima de Lanús;1-0;Liberal Argentino;rsssf:arg2-30:329;
+1930;1931-10-05;All Boys;2-1;Del Plata;rsssf:arg2-30:330;
+1930;1931-10-05;Gutenberg;0-1;San Telmo;rsssf:arg2-30:331;
+1930;1931-10-05;Porteño;1-2;Nacional de Adrogué;rsssf:arg2-30:332;
+1930;1931-10-05;Temperley;3-1;Universal;rsssf:arg2-30:333;
+1930;1931-10-05;Boca Alumni;4-3;Progresista;rsssf:arg2-30:334;
+1930;1931-10-05;Sportsman;0-1;Nueva Chicago;rsssf:arg2-30:335;
+1930;1931-10-05;Alvear;1-1;Palermo;rsssf:arg2-30:336;
+1930;1931-10-05;Unión de Caseros;5-1;Sportivo Dock Sud;rsssf:arg2-30:337;
+1930;1931-10-19;Sportivo Dock Sud;4-0;Sportivo Balcarce;rsssf:arg2-30:344;
+1930;1931-10-19;Palermo;1-3;Unión de Caseros;rsssf:arg2-30:345;
+1930;1931-10-19;Nueva Chicago;3-1;Alvear;rsssf:arg2-30:346;
+1930;1931-10-19;Progresista;0-3;Sportsman;rsssf:arg2-30:347;
+1930;1931-10-19;Universal;1-0;Boca Alumni;rsssf:arg2-30:348;
+1930;1931-10-19;Nacional de Adrogué;1-1;Temperley;rsssf:arg2-30:349;
+1930;1931-10-19;San Telmo;1-1;Porteño;rsssf:arg2-30:350;
+1930;1931-10-19;Del Plata;1-1;Gutenberg;rsssf:arg2-30:351;
+1930;1931-10-19;Liberal Argentino;1-1;All Boys;rsssf:arg2-30:352;
+1930;1931-10-19;General San Martín;3-3;Gimnasia y Esgrima de Lanús;rsssf:arg2-30:353;
+1930;1931-10-26;Gimnasia y Esgrima de Lanús;5-1;Sportivo Acassuso;rsssf:arg2-30:360;
+1930;1931-10-26;All Boys;3-1;General San Martín;rsssf:arg2-30:361;
+1930;1931-10-26;Gutenberg;2-3;Liberal Argentino;rsssf:arg2-30:362;
+1930;1931-10-26;Porteño;3-2;Del Plata;rsssf:arg2-30:363;
+1930;1931-10-26;Temperley;3-0;San Telmo;rsssf:arg2-30:364;
+1930;1931-10-26;Boca Alumni;4-2;Nacional de Adrogué;rsssf:arg2-30:365;
+1930;1931-10-26;Sportsman;1-2;Universal;rsssf:arg2-30:366;
+1930;1931-10-26;Alvear;3-1;Progresista;rsssf:arg2-30:367;
+1930;1931-10-26;Unión de Caseros;2-2;Nueva Chicago;rsssf:arg2-30:368;
+1930;1931-10-26;Sportivo Balcarce;5-1;Palermo;rsssf:arg2-30:369;
+1930;1931-11-02;Palermo;2-0;Sportivo Dock Sud;rsssf:arg2-30:376;
+1930;1931-11-02;Nueva Chicago;3-0;Sportivo Balcarce;rsssf:arg2-30:377;
+1930;1931-11-02;Progresista;1-3;Unión de Caseros;rsssf:arg2-30:378;
+1930;1931-11-02;Universal;0-0;Alvear;rsssf:arg2-30:379;
+1930;1931-11-02;Nacional de Adrogué;2-0;Sportsman;rsssf:arg2-30:380;
+1930;1931-11-02;San Telmo;2-2;Boca Alumni;rsssf:arg2-30:381;
+1930;1931-11-02;Del Plata;0-4;Temperley;rsssf:arg2-30:382;
+1930;1931-11-02;Liberal Argentino;2-1;Porteño;rsssf:arg2-30:383;
+1930;1931-11-02;General San Martín;1-3;Gutenberg;rsssf:arg2-30:384;
+1930;1931-11-02;Sportivo Acassuso;1-2;All Boys;rsssf:arg2-30:385;
+1930;1931-11-09;All Boys;2-1;Gimnasia y Esgrima de Lanús;rsssf:arg2-30:392;
+1930;1931-11-09;Gutenberg;3-0;Sportivo Acassuso;rsssf:arg2-30:393;
+1930;1931-11-09;Porteño;3-2;General San Martín;rsssf:arg2-30:394;
+1930;1931-11-09;Temperley;-;Liberal Argentino;rsssf:arg2-30:395;pontos para o Temperley (decisão fora de campo); placar em campo 0-0; Suspended 
+1930;1931-11-09;Sportsman;0-0;San Telmo;rsssf:arg2-30:396;
+1930;1931-11-09;Alvear;-;Nacional de Adrogué;rsssf:arg2-30:397;W.O.: vitória do Alvear (a tabela conta a vitória sem gols)
+1930;1931-11-09;Unión de Caseros;4-0;Universal;rsssf:arg2-30:398;
+1930;1931-11-09;Sportivo Balcarce;2-0;Progresista;rsssf:arg2-30:399;
+1930;1931-11-09;Sportivo Dock Sud;-;Nueva Chicago;rsssf:arg2-30:400;pontos para o Nueva Chicago (decisão fora de campo); placar em campo 0-1; Suspen
+1930;1931-11-09;Boca Alumni;2-0;Del Plata;rsssf:arg2-30:401;
+1930;1931-11-30;Nueva Chicago;3-1;Temperley;rsssf:arg2-30:462;at Boca Juniors
+1930;1931-12-07;All Boys;1-1;Nueva Chicago;rsssf:arg2-30:468;at Sportivo Barracas
+1930;1931-12-14;Temperley;2-1;All Boys;rsssf:arg2-30:474;at Independiente
+1930;1931-12-21;Temperley;0-3;Nueva Chicago;rsssf:arg2-30:480;at Independiente
+1930;1931-12-28;Nueva Chicago;3-1;All Boys;rsssf:arg2-30:486;at River Plate
+1987/88;1988-12-12;Deportivo Mandiyú;1-1;Quilmes;rsssf:arg2-88:378;
+1987/88;1988-12-12;Lanús;2-3;Cipolletti;rsssf:arg2-88:379;
+1987/88;1988-12-12;Guaraní Antonio Franco;1-3;Tigre;rsssf:arg2-88:380;
+1987/88;1988-12-12;Deportivo Italiano;2-0;Atlético Tucumán;rsssf:arg2-88:381;
+1987/88;1988-12-12;Belgrano;4-0;Gimnasia de Jujuy;rsssf:arg2-88:382;
+1987/88;1988-12-12;Temperley;2-1;Los Andes;rsssf:arg2-88:383;
+1987/88;1988-12-12;Deportivo Maipú;0-0;Colón;rsssf:arg2-88:384;
+1987/88;1988-12-12;Central Córdoba de Santiago del Estero;1-1;Almirante Brown;rsssf:arg2-88:385;
+1987/88;1988-12-12;Chacarita Juniors;2-1;Douglas Haig;rsssf:arg2-88:386;
+1987/88;1988-12-12;Ferro Carril Oeste de General Pico;2-1;Huracán;rsssf:arg2-88:387;
+1987/88;1988-12-12;Defensa y Justicia;0-0;Chaco For Ever;rsssf:arg2-88:388;
+1987/88;1988-12-15;Quilmes;0-0;Defensa y Justicia;rsssf:arg2-88:394;
+1987/88;1988-12-15;Chaco For Ever;0-0;Ferro Carril Oeste de General Pico;rsssf:arg2-88:395;
+1987/88;1988-12-15;Huracán;1-1;Chacarita Juniors;rsssf:arg2-88:396;
+1987/88;1988-12-15;Douglas Haig;1-1;Central Córdoba de Santiago del Estero;rsssf:arg2-88:397;
+1987/88;1988-12-15;Almirante Brown;1-1;Deportivo Maipú;rsssf:arg2-88:398;
+1987/88;1988-12-15;Colón;2-1;Temperley;rsssf:arg2-88:399;
+1987/88;1988-12-15;Los Andes;1-3;Belgrano;rsssf:arg2-88:400;
+1987/88;1988-12-15;Gimnasia de Jujuy;1-0;Deportivo Italiano;rsssf:arg2-88:401;
+1987/88;1988-12-15;Atlético Tucumán;1-1;Guaraní Antonio Franco;rsssf:arg2-88:402;
+1987/88;1988-12-15;Tigre;1-1;Lanús;rsssf:arg2-88:403;
+1987/88;1988-12-15;Cipolletti;1-1;Deportivo Mandiyú;rsssf:arg2-88:404;
+1987/88;1988-12-19;Tigre;0-1;Deportivo Mandiyú;rsssf:arg2-88:410;
+1987/88;1988-12-19;Atlético Tucumán;1-0;Lanús;rsssf:arg2-88:411;
+1987/88;1988-12-19;Los Andes;1-1;Deportivo Italiano;rsssf:arg2-88:412;
+1987/88;1988-12-19;Colón;4-1;Belgrano;rsssf:arg2-88:413;
+1987/88;1988-12-19;Almirante Brown;2-3;Temperley;rsssf:arg2-88:414;
+1987/88;1988-12-19;Douglas Haig;1-1;Deportivo Maipú;rsssf:arg2-88:415;
+1987/88;1988-12-19;Huracán;2-1;Central Córdoba de Santiago del Estero;rsssf:arg2-88:416;
+1987/88;1988-12-19;Defensa y Justicia;0-0;Ferro Carril Oeste de General Pico;rsssf:arg2-88:417;
+1987/88;1988-12-20;Cipolletti;1-0;Quilmes;rsssf:arg2-88:419;
+1987/88;1988-12-20;Gimnasia de Jujuy;1-2;Guaraní Antonio Franco;rsssf:arg2-88:420;
+1987/88;1988-12-20;Chaco For Ever;3-2;Chacarita Juniors;rsssf:arg2-88:421;
+1989/90;1990-12-06;Cipolletti;0-0;Defensa y Justicia;rsssf:arg2-90:367;
+1989/90;1990-12-06;Central Córdoba de Santiago del Estero;3-0;Olimpo;rsssf:arg2-90:368;
+1989/90;1990-12-06;Villa Dálmine;2-2;Atlético Tucumán;rsssf:arg2-90:369;
+1989/90;1990-12-06;Los Andes;3-1;Douglas Haig;rsssf:arg2-90:370;
+1989/90;1990-12-06;Tigre;2-1;Huracán;rsssf:arg2-90:371;
+1989/90;1990-12-06;Almirante Brown;0-0;Deportivo Armenio;rsssf:arg2-90:372;
+1989/90;1990-12-06;Deportivo Maipú;1-2;Banfield;rsssf:arg2-90:373;
+1989/90;1990-12-06;Talleres de Remedios de Escalada;2-1;Colón;rsssf:arg2-90:374;
+1989/90;1990-12-06;San Martín de Tucumán;2-1;Deportivo Italiano;rsssf:arg2-90:375;
+1989/90;1990-12-06;Quilmes;3-1;Belgrano;rsssf:arg2-90:376;
+1989/90;1990-12-13;Atlético Rafaela;0-0;Lanús;rsssf:arg2-90:378;
+1989/90;1990-12-09;Quilmes;3-1;Cipolletti;rsssf:arg2-90:384;
+1989/90;1990-12-09;Belgrano;1-1;San Martín de Tucumán;rsssf:arg2-90:385;
+1989/90;1990-12-09;Deportivo Italiano;1-0;Talleres de Remedios de Escalada;rsssf:arg2-90:386;
+1989/90;1990-12-09;Colón;1-1;Deportivo Maipú;rsssf:arg2-90:387;
+1989/90;1990-12-09;Banfield;1-1;Almirante Brown;rsssf:arg2-90:388;
+1989/90;1990-12-09;Deportivo Armenio;0-2;Tigre;rsssf:arg2-90:389;
+1989/90;1990-12-09;Huracán;3-1;Los Andes;rsssf:arg2-90:390;
+1989/90;1990-12-09;Douglas Haig;2-0;Atlético Rafaela;rsssf:arg2-90:391;
+1989/90;1990-12-09;Lanús;4-0;Villa Dálmine;rsssf:arg2-90:392;
+1989/90;1990-12-10;Atlético Tucumán;3-2;Central Córdoba de Santiago del Estero;rsssf:arg2-90:394;
+1989/90;1990-12-10;Olimpo;3-3;Defensa y Justicia;rsssf:arg2-90:395;
+1989/90;1990-12-16;Cipolletti;2-1;Olimpo;rsssf:arg2-90:401;
+1989/90;1990-12-16;Villa Dálmine;1-2;Douglas Haig;rsssf:arg2-90:403;
+1989/90;1990-12-16;Atlético Rafaela;1-0;Huracán;rsssf:arg2-90:404;
+1989/90;1990-12-16;Deportivo Maipú;2-1;Deportivo Italiano;rsssf:arg2-90:405;
+1989/90;1990-12-16;San Martín de Tucumán;3-3;Quilmes;rsssf:arg2-90:406;
+1989/90;1990-12-17;Tigre;1-3;Banfield;rsssf:arg2-90:408;
+1989/90;1990-12-17;Talleres de Remedios de Escalada;1-1;Belgrano;rsssf:arg2-90:409;
+1989/90;1990-12-17;Defensa y Justicia;3-3;Atlético Tucumán;rsssf:arg2-90:410;
+1989/90;1990-12-17;Los Andes;1-0;Deportivo Armenio;rsssf:arg2-90:411;
+1989/90;1990-12-17;Almirante Brown;0-0;Colón;rsssf:arg2-90:412;
+1989/90;1990-12-17;Central Córdoba de Santiago del Estero;2-2;Lanús;rsssf:arg2-90:413;Suspended in 63'; continued Dec 17
+1990/91;1991-12-08;Deportivo Italiano;0-3;Tigre;rsssf:arg2-91:393;
+1990/91;1991-12-08;Quilmes;1-1;Banfield;rsssf:arg2-91:394;
+1990/91;1991-12-08;Colón;2-1;Cipolletti;rsssf:arg2-91:395;
+1990/91;1991-12-08;Instituto;2-2;Racing de Córdoba;rsssf:arg2-91:396;
+1990/91;1991-12-08;Deportivo Laferrere;1-1;Atlético Tucumán;rsssf:arg2-91:397;
+1990/91;1991-12-08;Atlanta;1-1;Defensa y Justicia;rsssf:arg2-91:398;
+1990/91;1991-12-08;Deportivo Morón;2-1;Talleres de Remedios de Escalada;rsssf:arg2-91:399;
+1990/91;1991-12-08;Villa Dálmine;0-0;Douglas Haig;rsssf:arg2-91:400;
+1990/91;1991-12-09;Belgrano;0-0;Central Córdoba de Santiago del Estero;rsssf:arg2-91:402;
+1990/91;1991-12-09;San Martín de Tucumán;0-2;Almirante Brown;rsssf:arg2-91:403;
+1990/91;1991-12-09;Deportivo Maipú;0-1;Atlético Rafaela;rsssf:arg2-91:404;
+1990/91;1991-12-14;Douglas Haig;1-0;Deportivo Morón;rsssf:arg2-91:410;
+1990/91;1991-12-14;Atlético Rafaela;1-1;Instituto;rsssf:arg2-91:411;
+1990/91;1991-12-14;Cipolletti;2-1;San Martín de Tucumán;rsssf:arg2-91:412;
+1990/91;1991-12-14;Central Córdoba de Santiago del Estero;0-2;Deportivo Italiano;rsssf:arg2-91:413;
+1990/91;1991-12-15;Tigre;2-1;Villa Dálmine;rsssf:arg2-91:415;
+1990/91;1991-12-15;Talleres de Remedios de Escalada;0-0;Atlanta;rsssf:arg2-91:416;
+1990/91;1991-12-15;Defensa y Justicia;3-0;Deportivo Laferrere;rsssf:arg2-91:417;
+1990/91;1991-12-15;Racing de Córdoba;2-2;Colón;rsssf:arg2-91:418;
+1990/91;1991-12-15;Almirante Brown;2-3;Quilmes;rsssf:arg2-91:419;
+1990/91;1991-12-15;Banfield;2-1;Belgrano;rsssf:arg2-91:420;
+1990/91;1991-12-16;Atlético Tucumán;3-1;Deportivo Maipú;rsssf:arg2-91:422;
+1994/95;1995-10-15;Godoy Cruz;1-2;Central Córdoba de Rosario;rsssf:arg2-95:203;
+1994/95;1995-10-15;Quilmes;0-1;Estudiantes;rsssf:arg2-95:204;
+1994/95;1995-10-15;Talleres de Remedios de Escalada;0-1;Douglas Haig;rsssf:arg2-95:205;
+1994/95;1995-10-15;Deportivo Laferrere;0-3;Almirante Brown;rsssf:arg2-95:206;
+1994/95;1995-10-15;Chacarita Juniors;1-2;Gimnasia y Tiro;rsssf:arg2-95:207;
+1994/95;1995-10-15;Nueva Chicago;1-2;San Martín de Tucumán;rsssf:arg2-95:208;
+1994/95;1995-10-15;Instituto;2-0;Los Andes;rsssf:arg2-95:209;
+1994/95;1995-10-15;Atlético Rafaela;2-1;Arsenal de Sarandí;rsssf:arg2-95:210;
+1994/95;1995-10-16;Colón;3-0;All Boys;rsssf:arg2-95:212;
+1994/95;1995-10-16;Atlético Tucumán;1-1;Deportivo Morón;rsssf:arg2-95:213;
+1994/95;1995-10-18;Deportivo Italiano;1-0;Unión;rsssf:arg2-95:215;
+1994/95;1995-10-22;Atlético Rafaela;1-1;Godoy Cruz;rsssf:arg2-95:221;
+1994/95;1995-10-22;Arsenal de Sarandí;0-0;Instituto;rsssf:arg2-95:222;
+1994/95;1995-10-22;Los Andes;2-1;Deportivo Italiano;rsssf:arg2-95:223;
+1994/95;1995-10-22;Unión;3-1;Nueva Chicago;rsssf:arg2-95:224;
+1994/95;1995-10-22;Gimnasia y Tiro;2-2;Deportivo Laferrere;rsssf:arg2-95:225;
+1994/95;1995-10-22;Almirante Brown;1-0;Atlético Tucumán;rsssf:arg2-95:226;
+1994/95;1995-10-22;All Boys;3-0;Talleres de Remedios de Escalada;rsssf:arg2-95:227;
+1994/95;1995-10-22;Douglas Haig;3-1;Quilmes;rsssf:arg2-95:228;
+1994/95;1995-10-22;Estudiantes;4-0;Central Córdoba de Rosario;rsssf:arg2-95:229;
+1994/95;1995-10-23;San Martín de Tucumán;2-2;Chacarita Juniors;rsssf:arg2-95:231;
+1994/95;1995-10-23;Deportivo Morón;0-0;Colón;rsssf:arg2-95:232;
+1994/95;1995-10-29;Godoy Cruz;0-1;Estudiantes;rsssf:arg2-95:238;
+1994/95;1995-10-29;Colón;3-0;Almirante Brown;rsssf:arg2-95:239;
+1994/95;1995-10-30;Central Córdoba de Rosario;0-1;Douglas Haig;rsssf:arg2-95:241;
+1994/95;1995-10-30;Quilmes;3-0;All Boys;rsssf:arg2-95:242;
+1994/95;1995-10-30;Talleres de Remedios de Escalada;2-3;Deportivo Morón;rsssf:arg2-95:243;
+1994/95;1995-10-30;Atlético Tucumán;3-1;Gimnasia y Tiro;rsssf:arg2-95:244;
+1994/95;1995-10-30;Deportivo Laferrere;0-2;San Martín de Tucumán;rsssf:arg2-95:245;
+1994/95;1995-10-30;Chacarita Juniors;2-2;Unión;rsssf:arg2-95:246;
+1994/95;1995-10-30;Nueva Chicago;2-1;Los Andes;rsssf:arg2-95:247;
+1994/95;1995-10-30;Deportivo Italiano;0-0;Arsenal de Sarandí;rsssf:arg2-95:248;
+1994/95;1995-10-30;Instituto;1-3;Atlético Rafaela;rsssf:arg2-95:249;
+1994/95;1995-11-04;Instituto;2-1;Godoy Cruz;rsssf:arg2-95:255;
+1994/95;1995-11-04;Atlético Rafaela;2-0;Deportivo Italiano;rsssf:arg2-95:256;
+1994/95;1995-11-04;Unión;5-1;Deportivo Laferrere;rsssf:arg2-95:257;
+1994/95;1995-11-04;Gimnasia y Tiro;0-0;Colón;rsssf:arg2-95:258;
+1994/95;1995-11-05;Los Andes;1-2;Chacarita Juniors;rsssf:arg2-95:260;
+1994/95;1995-11-05;San Martín de Tucumán;0-0;Atlético Tucumán;rsssf:arg2-95:261;
+1994/95;1995-11-05;Almirante Brown;2-1;Talleres de Remedios de Escalada;rsssf:arg2-95:262;
+1994/95;1995-11-05;Deportivo Morón;1-1;Quilmes;rsssf:arg2-95:263;
+1994/95;1995-11-05;All Boys;4-2;Central Córdoba de Rosario;rsssf:arg2-95:264;
+1994/95;1995-11-05;Douglas Haig;1-1;Estudiantes;rsssf:arg2-95:265;
+1994/95;1995-11-06;Arsenal de Sarandí;3-3;Nueva Chicago;rsssf:arg2-95:267;
+1994/95;1995-11-08;Central Córdoba de Rosario;2-0;Deportivo Morón;rsssf:arg2-95:273;
+1994/95;1995-11-08;Quilmes;1-1;Almirante Brown;rsssf:arg2-95:274;
+1994/95;1995-11-08;Talleres de Remedios de Escalada;0-0;Gimnasia y Tiro;rsssf:arg2-95:275;
+1994/95;1995-11-08;Deportivo Laferrere;0-0;Los Andes;rsssf:arg2-95:276;
+1994/95;1995-11-08;Chacarita Juniors;1-1;Arsenal de Sarandí;rsssf:arg2-95:277;
+1994/95;1995-11-08;Nueva Chicago;0-0;Atlético Rafaela;rsssf:arg2-95:278;
+1994/95;1995-11-08;Deportivo Italiano;3-0;Instituto;rsssf:arg2-95:279;
+1994/95;1995-11-09;Godoy Cruz;1-0;Douglas Haig;rsssf:arg2-95:281;
+1994/95;1995-11-09;Estudiantes;4-1;All Boys;rsssf:arg2-95:282;
+1994/95;1995-11-09;Colón;3-0;San Martín de Tucumán;rsssf:arg2-95:283;
+1994/95;1995-11-09;Atlético Tucumán;2-0;Unión;rsssf:arg2-95:284;
+1994/95;1995-11-12;Deportivo Italiano;0-4;Godoy Cruz;rsssf:arg2-95:290;
+1994/95;1995-11-12;Instituto;1-1;Nueva Chicago;rsssf:arg2-95:291;
+1994/95;1995-11-12;Atlético Rafaela;2-0;Chacarita Juniors;rsssf:arg2-95:292;
+1994/95;1995-11-12;Arsenal de Sarandí;1-1;Deportivo Laferrere;rsssf:arg2-95:293;
+1994/95;1995-11-12;Los Andes;2-2;Atlético Tucumán;rsssf:arg2-95:294;
+1994/95;1995-11-12;Unión;1-2;Colón;rsssf:arg2-95:295;
+1994/95;1995-11-12;Gimnasia y Tiro;2-1;Quilmes;rsssf:arg2-95:296;
+1994/95;1995-11-12;Almirante Brown;4-1;Central Córdoba de Rosario;rsssf:arg2-95:297;
+1994/95;1995-11-12;All Boys;0-0;Douglas Haig;rsssf:arg2-95:298;
+1994/95;1995-11-13;San Martín de Tucumán;4-0;Talleres de Remedios de Escalada;rsssf:arg2-95:300;
+1994/95;1995-11-13;Deportivo Morón;1-0;Estudiantes;rsssf:arg2-95:301;
+1994/95;1995-11-18;Estudiantes;1-0;Almirante Brown;rsssf:arg2-95:307;
+1994/95;1995-11-19;Godoy Cruz;1-0;All Boys;rsssf:arg2-95:309;
+1994/95;1995-11-19;Douglas Haig;1-1;Deportivo Morón;rsssf:arg2-95:310;
+1994/95;1995-11-19;Central Córdoba de Rosario;1-1;Gimnasia y Tiro;rsssf:arg2-95:311;
+1994/95;1995-11-19;Quilmes;2-1;San Martín de Tucumán;rsssf:arg2-95:312;
+1994/95;1995-11-19;Talleres de Remedios de Escalada;0-2;Unión;rsssf:arg2-95:313;
+1994/95;1995-11-19;Colón;1-0;Los Andes;rsssf:arg2-95:314;
+1994/95;1995-11-19;Nueva Chicago;1-1;Deportivo Italiano;rsssf:arg2-95:315;
+1994/95;1995-11-20;Atlético Tucumán;1-1;Arsenal de Sarandí;rsssf:arg2-95:317;
+1994/95;1995-11-20;Deportivo Laferrere;0-1;Atlético Rafaela;rsssf:arg2-95:318;
+1994/95;1995-11-20;Chacarita Juniors;5-0;Instituto;rsssf:arg2-95:319;
+1994/95;1995-11-25;Atlético Rafaela;2-1;Atlético Tucumán;rsssf:arg2-95:325;
+1994/95;1995-11-26;Unión;1-1;Quilmes;rsssf:arg2-95:327;
+1994/95;1995-11-26;Gimnasia y Tiro;1-1;Estudiantes;rsssf:arg2-95:328;
+1994/95;1995-11-27;Nueva Chicago;4-0;Godoy Cruz;rsssf:arg2-95:330;
+1994/95;1995-11-27;Deportivo Italiano;0-0;Chacarita Juniors;rsssf:arg2-95:331;
+1994/95;1995-11-27;Instituto;5-0;Deportivo Laferrere;rsssf:arg2-95:332;
+1994/95;1995-11-27;Arsenal de Sarandí;1-0;Colón;rsssf:arg2-95:333;
+1994/95;1995-11-27;Los Andes;1-0;Talleres de Remedios de Escalada;rsssf:arg2-95:334;
+1994/95;1995-11-27;San Martín de Tucumán;1-2;Central Córdoba de Rosario;rsssf:arg2-95:335;
+1994/95;1995-11-27;Almirante Brown;2-0;Douglas Haig;rsssf:arg2-95:336;
+1994/95;1995-11-27;Deportivo Morón;1-1;All Boys;rsssf:arg2-95:337;
+1994/95;1995-12-02;Godoy Cruz;2-0;Deportivo Morón;rsssf:arg2-95:343;
+1994/95;1995-12-02;Atlético Tucumán;1-2;Instituto;rsssf:arg2-95:344;
+1994/95;1995-12-03;Estudiantes;1-0;San Martín de Tucumán;rsssf:arg2-95:346;
+1994/95;1995-12-03;Colón;1-0;Atlético Rafaela;rsssf:arg2-95:347;
+1994/95;1995-12-04;All Boys;1-0;Almirante Brown;rsssf:arg2-95:349;
+1994/95;1995-12-04;Douglas Haig;1-2;Gimnasia y Tiro;rsssf:arg2-95:350;
+1994/95;1995-12-04;Central Córdoba de Rosario;3-3;Unión;rsssf:arg2-95:351;
+1994/95;1995-12-04;Quilmes;0-0;Los Andes;rsssf:arg2-95:352;
+1994/95;1995-12-04;Talleres de Remedios de Escalada;0-2;Arsenal de Sarandí;rsssf:arg2-95:353;
+1994/95;1995-12-04;Deportivo Laferrere;0-0;Deportivo Italiano;rsssf:arg2-95:354;
+1994/95;1995-12-04;Chacarita Juniors;3-1;Nueva Chicago;rsssf:arg2-95:355;
+1994/95;1995-12-09;Chacarita Juniors;1-1;Godoy Cruz;rsssf:arg2-95:361;
+1994/95;1995-12-09;Instituto;3-3;Colón;rsssf:arg2-95:362;
+1994/95;1995-12-09;Gimnasia y Tiro;2-2;All Boys;rsssf:arg2-95:363;
+1994/95;1995-12-10;Nueva Chicago;1-0;Deportivo Laferrere;rsssf:arg2-95:365;
+1994/95;1995-12-10;Deportivo Italiano;2-0;Atlético Tucumán;rsssf:arg2-95:366;
+1994/95;1995-12-10;Arsenal de Sarandí;1-1;Quilmes;rsssf:arg2-95:367;
+1994/95;1995-12-10;Los Andes;2-0;Central Córdoba de Rosario;rsssf:arg2-95:368;
+1994/95;1995-12-10;Unión;0-1;Estudiantes;rsssf:arg2-95:369;
+1994/95;1995-12-11;Atlético Rafaela;3-0;Talleres de Remedios de Escalada;rsssf:arg2-95:371;
+1994/95;1995-12-11;San Martín de Tucumán;2-0;Douglas Haig;rsssf:arg2-95:372;
+1994/95;1995-12-11;Almirante Brown;1-1;Deportivo Morón;rsssf:arg2-95:373;
+1994/95;1995-12-16;Godoy Cruz;2-1;Almirante Brown;rsssf:arg2-95:379;
+1994/95;1995-12-16;Estudiantes;1-0;Los Andes;rsssf:arg2-95:380;
+1994/95;1995-12-16;Atlético Tucumán;1-0;Nueva Chicago;rsssf:arg2-95:381;
+1994/95;1995-12-17;Deportivo Morón;0-0;Gimnasia y Tiro;rsssf:arg2-95:383;
+1994/95;1995-12-17;All Boys;1-1;San Martín de Tucumán;rsssf:arg2-95:384;
+1994/95;1995-12-17;Douglas Haig;3-0;Unión;rsssf:arg2-95:385;
+1994/95;1995-12-17;Central Córdoba de Rosario;1-1;Arsenal de Sarandí;rsssf:arg2-95:386;
+1994/95;1995-12-17;Talleres de Remedios de Escalada;0-0;Instituto;rsssf:arg2-95:387;
+1994/95;1995-12-17;Colón;3-0;Deportivo Italiano;rsssf:arg2-95:388;
+1994/95;1995-12-17;Deportivo Laferrere;1-1;Chacarita Juniors;rsssf:arg2-95:389;
+1994/95;1995-12-18;Quilmes;1-1;Atlético Rafaela;rsssf:arg2-95:391;
+1996/97;1997-12-10;Atlético Rafaela;0-0;Quilmes;rsssf:arg2-97:862;
+1996/97;1997-12-10;Talleres;3-0;All Boys;rsssf:arg2-97:863;
+1996/97;1997-12-10;Central Córdoba de Rosario;5-1;Belgrano;rsssf:arg2-97:864;
+1996/97;1997-12-10;San Martín de San Juan;1-2;Argentinos Juniors;rsssf:arg2-97:865;
+1996/97;1997-12-10;Olimpo;4-1;Gimnasia y Tiro;rsssf:arg2-97:866;
+1996/97;1997-12-11;Deportivo Morón;0-1;Los Andes;rsssf:arg2-97:868;
+1996/97;1997-12-11;Almagro;3-2;Godoy Cruz;rsssf:arg2-97:869;
+1996/97;1997-12-13;Quilmes;1-0;Olimpo;rsssf:arg2-97:875;
+1996/97;1997-12-14;Argentinos Juniors;2-1;Central Córdoba de Rosario;rsssf:arg2-97:877;
+1996/97;1997-12-14;Godoy Cruz;4-0;Deportivo Morón;rsssf:arg2-97:878;
+1996/97;1997-12-14;Los Andes;1-0;Atlético Rafaela;rsssf:arg2-97:879;
+1996/97;1997-12-15;Belgrano;0-1;Talleres;rsssf:arg2-97:881;
+1996/97;1997-12-15;All Boys;3-2;Almagro;rsssf:arg2-97:882;
+1996/97;1997-12-16;Gimnasia y Tiro;1-1;San Martín de San Juan;rsssf:arg2-97:884;
+1996/97;1997-12-19;Los Andes;1-2;Quilmes;rsssf:arg2-97:890;
+1996/97;1997-12-20;Atlético Rafaela;3-3;Godoy Cruz;rsssf:arg2-97:892;
+1996/97;1997-12-20;Central Córdoba de Rosario;1-0;Gimnasia y Tiro;rsssf:arg2-97:893;
+1996/97;1997-12-21;Almagro;1-3;Belgrano;rsssf:arg2-97:895;
+1996/97;1997-12-21;Talleres;2-3;Argentinos Juniors;rsssf:arg2-97:896;
+1996/97;1997-12-22;Deportivo Morón;1-1;All Boys;rsssf:arg2-97:898;
+1996/97;1997-12-22;San Martín de San Juan;1-1;Olimpo;rsssf:arg2-97:899;
+1997/98;1998-09-16;Nueva Chicago;0-1;San Miguel (Argentina);rsssf:arg2-98:528;
+1997/98;1998-09-24;San Miguel (Argentina);0-0;Central Córdoba de Rosario;rsssf:arg2-98:544;
+1997/98;1998-09-06;Deportivo Morón;2-2;All Boys;rsssf:arg2-98:550;
+1997/98;1998-09-06;Chacarita Juniors;3-2;Atlanta;rsssf:arg2-98:551;
+1997/98;1998-09-06;Arsenal de Sarandí;2-1;Defensa y Justicia;rsssf:arg2-98:552;
+1997/98;1998-09-06;Estudiantes de Buenos Aires;0-1;Banfield;rsssf:arg2-98:553;
+1997/98;1998-09-06;Los Andes;0-0;Almagro;rsssf:arg2-98:554;
+1997/98;1998-09-06;Quilmes;2-0;San Miguel (Argentina);rsssf:arg2-98:555;
+1997/98;1998-09-06;Central Córdoba de Rosario;2-0;Almirante Brown;rsssf:arg2-98:556;
+1997/98;1998-09-07;Nueva Chicago;0-0;Deportivo Italiano;rsssf:arg2-98:558;
+1997/98;1998-09-13;Nueva Chicago;2-0;Deportivo Morón;rsssf:arg2-98:564;
+1997/98;1998-09-13;Deportivo Italiano;2-1;Central Córdoba de Rosario;rsssf:arg2-98:565;
+1997/98;1998-09-13;Almirante Brown;0-0;Quilmes;rsssf:arg2-98:566;
+1997/98;1998-09-13;San Miguel (Argentina);1-0;Los Andes;rsssf:arg2-98:567;
+1997/98;1998-09-13;Almagro;1-2;Estudiantes de Buenos Aires;rsssf:arg2-98:568;
+1997/98;1998-09-13;Banfield;3-1;Arsenal de Sarandí;rsssf:arg2-98:569;
+1997/98;1998-09-13;Atlanta;0-2;All Boys;rsssf:arg2-98:570;
+1997/98;1998-09-14;Defensa y Justicia;1-0;Chacarita Juniors;rsssf:arg2-98:572;
+1997/98;1998-09-20;Deportivo Morón;0-2;Atlanta;rsssf:arg2-98:578;Suspended in 80'
+1997/98;1998-09-20;All Boys;2-4;Defensa y Justicia;rsssf:arg2-98:579;
+1997/98;1998-09-20;Chacarita Juniors;3-3;Banfield;rsssf:arg2-98:580;
+1997/98;1998-09-20;Arsenal de Sarandí;1-0;Almagro;rsssf:arg2-98:581;
+1997/98;1998-09-20;Estudiantes de Buenos Aires;1-0;San Miguel (Argentina);rsssf:arg2-98:582;
+1997/98;1998-09-20;Los Andes;3-0;Almirante Brown;rsssf:arg2-98:583;
+1997/98;1998-09-20;Central Córdoba de Rosario;1-0;Nueva Chicago;rsssf:arg2-98:584;
+1997/98;1998-09-21;Quilmes;4-1;Deportivo Italiano;rsssf:arg2-98:586;
+1997/98;1998-09-25;Deportivo Italiano;2-3;Los Andes;rsssf:arg2-98:592;
+1997/98;1998-09-27;Central Córdoba de Rosario;4-0;Deportivo Morón;rsssf:arg2-98:594;
+1997/98;1998-09-27;Nueva Chicago;0-0;Quilmes;rsssf:arg2-98:595;
+1997/98;1998-09-27;Almirante Brown;1-1;Estudiantes de Buenos Aires;rsssf:arg2-98:596;
+1997/98;1998-09-27;San Miguel (Argentina);1-0;Arsenal de Sarandí;rsssf:arg2-98:597;
+1997/98;1998-09-27;Almagro;0-1;Chacarita Juniors;rsssf:arg2-98:598;
+1997/98;1998-09-27;Banfield;0-0;All Boys;rsssf:arg2-98:599;
+1997/98;1998-09-27;Defensa y Justicia;0-1;Atlanta;rsssf:arg2-98:600;
+1997/98;1998-10-04;Atlanta;0-3;Banfield;rsssf:arg2-98:606;
+1997/98;1998-10-05;Quilmes;1-1;Central Córdoba de Rosario;rsssf:arg2-98:608;
+1997/98;1998-10-28;Deportivo Morón;1-0;Defensa y Justicia;rsssf:arg2-98:610;
+1997/98;1998-10-28;All Boys;1-1;Almagro;rsssf:arg2-98:611;
+1997/98;1998-10-28;Chacarita Juniors;0-0;San Miguel (Argentina);rsssf:arg2-98:612;
+1997/98;1998-10-28;Arsenal de Sarandí;1-0;Almirante Brown;rsssf:arg2-98:613;
+1997/98;1998-10-28;Estudiantes de Buenos Aires;1-0;Deportivo Italiano;rsssf:arg2-98:614;
+1997/98;1998-10-28;Los Andes;1-0;Nueva Chicago;rsssf:arg2-98:615;
+1997/98;1998-10-07;Nueva Chicago;0-1;Estudiantes de Buenos Aires;rsssf:arg2-98:621;
+1997/98;1998-10-07;Deportivo Italiano;2-2;Arsenal de Sarandí;rsssf:arg2-98:622;
+1997/98;1998-10-07;Almirante Brown;0-0;Chacarita Juniors;rsssf:arg2-98:623;
+1997/98;1998-10-07;San Miguel (Argentina);0-0;All Boys;rsssf:arg2-98:624;
+1997/98;1998-10-07;Almagro;1-1;Atlanta;rsssf:arg2-98:625;
+1997/98;1998-10-08;Central Córdoba de Rosario;5-1;Los Andes;rsssf:arg2-98:627;
+1997/98;1998-10-08;Banfield;2-2;Defensa y Justicia;rsssf:arg2-98:628;
+1997/98;1998-10-09;Quilmes;4-2;Deportivo Morón;rsssf:arg2-98:630;
+1997/98;1998-10-11;Defensa y Justicia;4-0;Almagro;rsssf:arg2-98:636;
+1997/98;1998-10-11;Atlanta;1-1;San Miguel (Argentina);rsssf:arg2-98:637;
+1997/98;1998-10-11;All Boys;3-0;Almirante Brown;rsssf:arg2-98:638;
+1997/98;1998-10-11;Chacarita Juniors;1-0;Deportivo Italiano;rsssf:arg2-98:639;
+1997/98;1998-10-11;Arsenal de Sarandí;0-0;Nueva Chicago;rsssf:arg2-98:640;
+1997/98;1998-10-11;Estudiantes de Buenos Aires;3-0;Central Córdoba de Rosario;rsssf:arg2-98:641;
+1997/98;1998-10-11;Los Andes;3-2;Quilmes;rsssf:arg2-98:642;
+1997/98;1998-10-12;Deportivo Morón;0-3;Banfield;rsssf:arg2-98:644;
+1997/98;1998-10-18;Los Andes;3-3;Deportivo Morón;rsssf:arg2-98:650;
+1997/98;1998-10-18;Quilmes;2-0;Estudiantes de Buenos Aires;rsssf:arg2-98:651;
+1997/98;1998-10-18;Central Córdoba de Rosario;0-0;Arsenal de Sarandí;rsssf:arg2-98:652;
+1997/98;1998-10-18;Nueva Chicago;0-0;Chacarita Juniors;rsssf:arg2-98:653;
+1997/98;1998-10-18;Deportivo Italiano;0-0;All Boys;rsssf:arg2-98:654;
+1997/98;1998-10-18;Almirante Brown;1-0;Atlanta;rsssf:arg2-98:655;
+1997/98;1998-10-18;San Miguel (Argentina);3-0;Defensa y Justicia;rsssf:arg2-98:656;
+1997/98;1998-10-19;Almagro;1-1;Banfield;rsssf:arg2-98:658;
+1997/98;1998-10-21;Atlanta;3-0;Deportivo Italiano;rsssf:arg2-98:664;
+1997/98;1998-10-21;All Boys;0-3;Nueva Chicago;rsssf:arg2-98:665;
+1997/98;1998-10-22;Deportivo Morón;0-0;Almagro;rsssf:arg2-98:667;
+1997/98;1998-10-22;Banfield;2-2;San Miguel (Argentina);rsssf:arg2-98:668;
+1997/98;1998-10-22;Defensa y Justicia;2-1;Almirante Brown;rsssf:arg2-98:669;
+1997/98;1998-10-22;Chacarita Juniors;2-0;Central Córdoba de Rosario;rsssf:arg2-98:670;
+1997/98;1998-10-22;Arsenal de Sarandí;0-0;Quilmes;rsssf:arg2-98:671;
+1997/98;1998-10-22;Estudiantes de Buenos Aires;1-1;Los Andes;rsssf:arg2-98:672;
+1997/98;1998-11-01;Estudiantes de Buenos Aires;2-2;Deportivo Morón;rsssf:arg2-98:678;
+1997/98;1998-11-01;Quilmes;1-2;Chacarita Juniors;rsssf:arg2-98:679;
+1997/98;1998-11-01;Central Córdoba de Rosario;1-3;All Boys;rsssf:arg2-98:680;
+1997/98;1998-11-01;Nueva Chicago;2-1;Atlanta;rsssf:arg2-98:681;
+1997/98;1998-11-01;Deportivo Italiano;2-0;Defensa y Justicia;rsssf:arg2-98:682;
+1997/98;1998-11-01;Almirante Brown;2-3;Banfield;rsssf:arg2-98:683;
+1997/98;1998-11-01;San Miguel (Argentina);1-0;Almagro;rsssf:arg2-98:684;
+1997/98;1998-11-02;Los Andes;3-2;Arsenal de Sarandí;rsssf:arg2-98:686;
+1997/98;1998-11-08;Deportivo Morón;1-1;San Miguel (Argentina);rsssf:arg2-98:692;
+1997/98;1998-11-08;Almagro;1-0;Almirante Brown;rsssf:arg2-98:693;
+1997/98;1998-11-08;Banfield;4-0;Deportivo Italiano;rsssf:arg2-98:694;
+1997/98;1998-11-08;Defensa y Justicia;1-2;Nueva Chicago;rsssf:arg2-98:695;
+1997/98;1998-11-08;Atlanta;0-3;Central Córdoba de Rosario;rsssf:arg2-98:696;
+1997/98;1998-11-08;All Boys;2-0;Quilmes;rsssf:arg2-98:697;
+1997/98;1998-11-08;Chacarita Juniors;1-1;Los Andes;rsssf:arg2-98:698;
+1997/98;1998-11-08;Arsenal de Sarandí;2-0;Estudiantes de Buenos Aires;rsssf:arg2-98:699;
+1997/98;1998-11-10;Almirante Brown;4-1;San Miguel (Argentina);rsssf:arg2-98:705;
+1997/98;1998-11-11;Estudiantes de Buenos Aires;0-0;Chacarita Juniors;rsssf:arg2-98:707;
+1997/98;1998-11-11;Los Andes;1-2;All Boys;rsssf:arg2-98:708;
+1997/98;1998-11-11;Quilmes;2-1;Atlanta;rsssf:arg2-98:709;
+1997/98;1998-11-11;Central Córdoba de Rosario;1-0;Defensa y Justicia;rsssf:arg2-98:710;
+1997/98;1998-11-11;Nueva Chicago;2-1;Banfield;rsssf:arg2-98:711;
+1997/98;1998-11-11;Deportivo Italiano;3-1;Almagro;rsssf:arg2-98:712;
+1997/98;1998-11-12;Arsenal de Sarandí;0-0;Deportivo Morón;rsssf:arg2-98:714;
+1997/98;1998-11-15;San Miguel (Argentina);2-0;Deportivo Italiano;rsssf:arg2-98:720;
+1997/98;1998-11-15;Almagro;2-2;Nueva Chicago;rsssf:arg2-98:721;
+1997/98;1998-11-15;Defensa y Justicia;2-1;Quilmes;rsssf:arg2-98:722;
+1997/98;1998-11-15;Atlanta;1-1;Los Andes;rsssf:arg2-98:723;
+1997/98;1998-11-15;All Boys;2-2;Estudiantes de Buenos Aires;rsssf:arg2-98:724;
+1997/98;1998-11-15;Chacarita Juniors;1-2;Arsenal de Sarandí;rsssf:arg2-98:725;
+1997/98;1998-11-16;Deportivo Morón;1-2;Almirante Brown;rsssf:arg2-98:727;
+1997/98;1998-11-16;Banfield;4-0;Central Córdoba de Rosario;rsssf:arg2-98:728;
+1997/98;1998-11-22;Chacarita Juniors;5-1;Deportivo Morón;rsssf:arg2-98:734;
+1997/98;1998-11-22;Atlanta;3-3;Estudiantes de Buenos Aires;rsssf:arg2-98:735;
+1997/98;1998-11-22;Defensa y Justicia;1-0;Los Andes;rsssf:arg2-98:736;
+1997/98;1998-11-22;Banfield;0-0;Quilmes;rsssf:arg2-98:737;
+1997/98;1998-11-22;Almagro;0-0;Central Córdoba de Rosario;rsssf:arg2-98:738;
+1997/98;1998-11-22;San Miguel (Argentina);2-0;Nueva Chicago;rsssf:arg2-98:739;
+1997/98;1998-11-22;Almirante Brown;0-0;Deportivo Italiano;rsssf:arg2-98:740;
+1997/98;1998-11-23;All Boys;2-1;Arsenal de Sarandí;rsssf:arg2-98:742;
+1997/98;1998-11-29;Deportivo Morón;3-2;Deportivo Italiano;rsssf:arg2-98:748;
+1997/98;1998-11-29;Nueva Chicago;2-0;Almirante Brown;rsssf:arg2-98:749;
+1997/98;1998-11-29;Central Córdoba de Rosario;0-0;San Miguel (Argentina);rsssf:arg2-98:750;
+1997/98;1998-11-29;Quilmes;1-0;Almagro;rsssf:arg2-98:751;
+1997/98;1998-11-29;Estudiantes de Buenos Aires;3-0;Defensa y Justicia;rsssf:arg2-98:752;
+1997/98;1998-11-29;Arsenal de Sarandí;3-2;Atlanta;rsssf:arg2-98:753;
+1997/98;1998-11-29;Chacarita Juniors;5-3;All Boys;rsssf:arg2-98:754;
+1997/98;1998-11-30;Los Andes;0-3;Banfield;rsssf:arg2-98:756;
+1997/98;1998-12-02;All Boys;0-0;Deportivo Morón;rsssf:arg2-98:762;Suspended in 36'
+1997/98;1998-12-02;Defensa y Justicia;1-1;Arsenal de Sarandí;rsssf:arg2-98:764;
+1997/98;1998-12-02;Deportivo Italiano;3-1;Nueva Chicago;rsssf:arg2-98:765;
+1997/98;1998-12-03;San Miguel (Argentina);3-0;Quilmes;rsssf:arg2-98:767;
+1997/98;1998-12-03;Banfield;1-0;Estudiantes de Buenos Aires;rsssf:arg2-98:768;
+1997/98;1998-12-03;Almagro;1-3;Los Andes;rsssf:arg2-98:769;
+1997/98;1998-12-03;Almirante Brown;0-1;Central Córdoba de Rosario;rsssf:arg2-98:770;
+1997/98;1998-12-06;Central Córdoba de Rosario;3-0;Deportivo Italiano;rsssf:arg2-98:778;
+1997/98;1998-12-06;Quilmes;2-1;Almirante Brown;rsssf:arg2-98:779;
+1997/98;1998-12-06;Los Andes;3-1;San Miguel (Argentina);rsssf:arg2-98:780;
+1997/98;1998-12-06;Estudiantes de Buenos Aires;3-2;Almagro;rsssf:arg2-98:781;
+1997/98;1998-12-06;Arsenal de Sarandí;2-3;Banfield;rsssf:arg2-98:782;
+1997/98;1998-12-06;Chacarita Juniors;2-1;Defensa y Justicia;rsssf:arg2-98:783;
+1997/98;1998-12-06;All Boys;1-1;Atlanta;rsssf:arg2-98:784;
+1997/98;1998-12-07;Deportivo Morón;2-4;Nueva Chicago;rsssf:arg2-98:786;
+1997/98;1998-12-13;Defensa y Justicia;1-1;All Boys;rsssf:arg2-98:792;
+1997/98;1998-12-13;Banfield;2-1;Chacarita Juniors;rsssf:arg2-98:793;
+1997/98;1998-12-13;San Miguel (Argentina);0-2;Estudiantes de Buenos Aires;rsssf:arg2-98:795;
+1997/98;1998-12-13;Almirante Brown;0-5;Los Andes;rsssf:arg2-98:796;
+1997/98;1998-12-13;Deportivo Italiano;2-1;Quilmes;rsssf:arg2-98:797;
+1997/98;1998-12-14;Nueva Chicago;3-0;Central Córdoba de Rosario;rsssf:arg2-98:799;
+1997/98;1998-12-16;Almagro;1-1;Arsenal de Sarandí;rsssf:arg2-98:801;Suspended in 45'; continued Dec 16
+1997/98;1998-12-16;Atlanta;2-0;Deportivo Morón;rsssf:arg2-98:802;
+1997/98;1998-12-19;Chacarita Juniors;0-2;Almagro;rsssf:arg2-98:808;
+1997/98;1998-12-20;Deportivo Morón;2-1;Central Córdoba de Rosario;rsssf:arg2-98:810;
+1997/98;1998-12-20;Quilmes;2-0;Nueva Chicago;rsssf:arg2-98:811;
+1997/98;1998-12-20;Los Andes;5-1;Deportivo Italiano;rsssf:arg2-98:812;
+1997/98;1998-12-20;Estudiantes de Buenos Aires;3-1;Almirante Brown;rsssf:arg2-98:813;
+1997/98;1998-12-20;All Boys;4-3;Banfield;rsssf:arg2-98:814;
+1997/98;1998-12-20;Atlanta;1-3;Defensa y Justicia;rsssf:arg2-98:815;
+1997/98;1998-12-21;Arsenal de Sarandí;2-2;San Miguel (Argentina);rsssf:arg2-98:817;
+1998/99;1999-09-03;Atlético Tucumán;4-1;Olimpo;rsssf:arg2-99:461;
+1998/99;1999-09-03;Huracán de Corrientes;1-1;Instituto;rsssf:arg2-99:462;
+1998/99;1999-09-03;Juventud Antoniana;0-0;Godoy Cruz;rsssf:arg2-99:463;
+1998/99;1999-09-03;Almirante Brown de Arrecifes;0-0;Cipolletti;rsssf:arg2-99:464;
+1998/99;1999-09-03;San Martín de San Juan;2-0;Douglas Haig;rsssf:arg2-99:465;
+1998/99;1999-09-03;San Martín de Mendoza;0-0;Gimnasia y Tiro;rsssf:arg2-99:466;
+1998/99;1999-09-03;Atlético Rafaela;0-0;San Martín de Tucumán;rsssf:arg2-99:467;
+1998/99;1999-09-03;Aldosivi;1-0;Gimnasia de Concepción del Uruguay;rsssf:arg2-99:468;
+1998/99;1999-09-10;Aldosivi;3-1;Atlético Tucumán;rsssf:arg2-99:471;
+1998/99;1999-09-10;Gimnasia de Concepción del Uruguay;0-1;Atlético Rafaela;rsssf:arg2-99:472;
+1998/99;1999-09-10;San Martín de Tucumán;2-1;San Martín de Mendoza;rsssf:arg2-99:473;
+1998/99;1999-09-10;Gimnasia y Tiro;1-1;San Martín de San Juan;rsssf:arg2-99:474;
+1998/99;1999-09-10;Douglas Haig;0-1;Almirante Brown de Arrecifes;rsssf:arg2-99:475;
+1998/99;1999-09-10;Cipolletti;1-1;Juventud Antoniana;rsssf:arg2-99:476;
+1998/99;1999-09-10;Godoy Cruz;1-1;Huracán de Corrientes;rsssf:arg2-99:477;
+1998/99;1999-09-10;Instituto;2-2;Olimpo;rsssf:arg2-99:478;
+1998/99;1999-09-17;Atlético Tucumán;3-1;Instituto;rsssf:arg2-99:481;
+1998/99;1999-09-17;Olimpo;4-0;Godoy Cruz;rsssf:arg2-99:482;
+1998/99;1999-09-17;Huracán de Corrientes;1-2;Cipolletti;rsssf:arg2-99:483;
+1998/99;1999-09-17;Juventud Antoniana;4-1;Douglas Haig;rsssf:arg2-99:484;
+1998/99;1999-09-17;Almirante Brown de Arrecifes;4-2;Gimnasia y Tiro;rsssf:arg2-99:485;
+1998/99;1999-09-17;San Martín de San Juan;2-2;San Martín de Tucumán;rsssf:arg2-99:486;
+1998/99;1999-09-17;San Martín de Mendoza;0-1;Gimnasia de Concepción del Uruguay;rsssf:arg2-99:487;
+1998/99;1999-09-17;Atlético Rafaela;2-0;Aldosivi;rsssf:arg2-99:488;
+1998/99;1999-09-24;Atlético Rafaela;0-1;Atlético Tucumán;rsssf:arg2-99:491;
+1998/99;1999-09-24;Aldosivi;3-1;San Martín de Mendoza;rsssf:arg2-99:492;
+1998/99;1999-09-24;Gimnasia de Concepción del Uruguay;0-0;San Martín de San Juan;rsssf:arg2-99:493;
+1998/99;1999-09-24;San Martín de Tucumán;2-0;Almirante Brown de Arrecifes;rsssf:arg2-99:494;
+1998/99;1999-09-24;Gimnasia y Tiro;2-3;Juventud Antoniana;rsssf:arg2-99:495;
+1998/99;1999-09-24;Douglas Haig;3-3;Huracán de Corrientes;rsssf:arg2-99:496;
+1998/99;1999-09-24;Cipolletti;5-0;Olimpo;rsssf:arg2-99:497;
+1998/99;1999-09-24;Godoy Cruz;0-0;Instituto;rsssf:arg2-99:498;
+1998/99;1999-10-01;Atlético Tucumán;3-0;Godoy Cruz;rsssf:arg2-99:501;
+1998/99;1999-10-01;Instituto;3-1;Cipolletti;rsssf:arg2-99:502;
+1998/99;1999-10-01;Olimpo;1-0;Douglas Haig;rsssf:arg2-99:503;
+1998/99;1999-10-01;Huracán de Corrientes;3-1;Gimnasia y Tiro;rsssf:arg2-99:504;
+1998/99;1999-10-01;Juventud Antoniana;1-1;San Martín de Tucumán;rsssf:arg2-99:505;
+1998/99;1999-10-01;Almirante Brown de Arrecifes;3-2;Gimnasia de Concepción del Uruguay;rsssf:arg2-99:506;
+1998/99;1999-10-01;San Martín de San Juan;1-0;Aldosivi;rsssf:arg2-99:507;
+1998/99;1999-10-01;San Martín de Mendoza;2-1;Atlético Rafaela;rsssf:arg2-99:508;
+1998/99;1999-10-08;San Martín de Mendoza;2-1;Atlético Tucumán;rsssf:arg2-99:511;
+1998/99;1999-10-08;Atlético Rafaela;3-3;San Martín de San Juan;rsssf:arg2-99:512;
+1998/99;1999-10-08;Aldosivi;3-0;Almirante Brown de Arrecifes;rsssf:arg2-99:513;
+1998/99;1999-10-08;Gimnasia de Concepción del Uruguay;1-1;Juventud Antoniana;rsssf:arg2-99:514;
+1998/99;1999-10-08;San Martín de Tucumán;2-1;Huracán de Corrientes;rsssf:arg2-99:515;
+1998/99;1999-10-08;Gimnasia y Tiro;2-2;Olimpo;rsssf:arg2-99:516;
+1998/99;1999-10-08;Douglas Haig;0-1;Instituto;rsssf:arg2-99:517;
+1998/99;1999-10-08;Cipolletti;2-1;Godoy Cruz;rsssf:arg2-99:518;
+1998/99;1999-10-15;Atlético Tucumán;7-0;Cipolletti;rsssf:arg2-99:521;
+1998/99;1999-10-15;Godoy Cruz;2-1;Douglas Haig;rsssf:arg2-99:522;
+1998/99;1999-10-15;Instituto;3-0;Gimnasia y Tiro;rsssf:arg2-99:523;
+1998/99;1999-10-15;Olimpo;2-0;San Martín de Tucumán;rsssf:arg2-99:524;
+1998/99;1999-10-15;Huracán de Corrientes;1-1;Gimnasia de Concepción del Uruguay;rsssf:arg2-99:525;
+1998/99;1999-10-15;Juventud Antoniana;2-0;Aldosivi;rsssf:arg2-99:526;
+1998/99;1999-10-15;Almirante Brown de Arrecifes;3-1;Atlético Rafaela;rsssf:arg2-99:527;
+1998/99;1999-10-15;San Martín de San Juan;1-1;San Martín de Mendoza;rsssf:arg2-99:528;
+1998/99;1999-10-22;San Martín de San Juan;2-0;Atlético Tucumán;rsssf:arg2-99:531;
+1998/99;1999-10-22;San Martín de Mendoza;2-0;Almirante Brown de Arrecifes;rsssf:arg2-99:532;
+1998/99;1999-10-22;Atlético Rafaela;1-0;Juventud Antoniana;rsssf:arg2-99:533;
+1998/99;1999-10-22;Aldosivi;1-1;Huracán de Corrientes;rsssf:arg2-99:534;
+1998/99;1999-10-22;Gimnasia de Concepción del Uruguay;2-2;Olimpo;rsssf:arg2-99:535;
+1998/99;1999-10-22;San Martín de Tucumán;2-1;Instituto;rsssf:arg2-99:536;
+1998/99;1999-10-22;Gimnasia y Tiro;1-1;Godoy Cruz;rsssf:arg2-99:537;
+1998/99;1999-10-22;Douglas Haig;2-2;Cipolletti;rsssf:arg2-99:538;
+1998/99;1999-10-30;Atlético Tucumán;3-1;Douglas Haig;rsssf:arg2-99:541;
+1998/99;1999-10-30;Cipolletti;5-1;Gimnasia y Tiro;rsssf:arg2-99:542;
+1998/99;1999-10-30;Godoy Cruz;5-1;San Martín de Tucumán;rsssf:arg2-99:543;
+1998/99;1999-10-30;Instituto;3-0;Gimnasia de Concepción del Uruguay;rsssf:arg2-99:544;
+1998/99;1999-10-30;Olimpo;2-1;Aldosivi;rsssf:arg2-99:545;
+1998/99;1999-10-30;Huracán de Corrientes;1-1;Atlético Rafaela;rsssf:arg2-99:546;
+1998/99;1999-10-30;Juventud Antoniana;2-0;San Martín de Mendoza;rsssf:arg2-99:547;
+1998/99;1999-10-30;Almirante Brown de Arrecifes;3-1;San Martín de San Juan;rsssf:arg2-99:548;
+1998/99;1999-11-05;Almirante Brown de Arrecifes;3-0;Atlético Tucumán;rsssf:arg2-99:551;
+1998/99;1999-11-05;San Martín de San Juan;1-2;Juventud Antoniana;rsssf:arg2-99:552;
+1998/99;1999-11-05;San Martín de Mendoza;1-0;Huracán de Corrientes;rsssf:arg2-99:553;
+1998/99;1999-11-05;Atlético Rafaela;1-0;Olimpo;rsssf:arg2-99:554;
+1998/99;1999-11-05;Aldosivi;2-3;Instituto;rsssf:arg2-99:555;
+1998/99;1999-11-05;Gimnasia de Concepción del Uruguay;3-1;Godoy Cruz;rsssf:arg2-99:556;
+1998/99;1999-11-05;San Martín de Tucumán;2-4;Cipolletti;rsssf:arg2-99:557;
+1998/99;1999-11-05;Gimnasia y Tiro;0-1;Douglas Haig;rsssf:arg2-99:558;decidido fora de campo; Abandoned 1-1 at 69' because of incidents. Awarded 0-1
+1998/99;1999-11-12;Atlético Tucumán;0-1;Gimnasia y Tiro;rsssf:arg2-99:562;
+1998/99;1999-11-12;Douglas Haig;1-0;San Martín de Tucumán;rsssf:arg2-99:563;
+1998/99;1999-11-12;Cipolletti;2-0;Gimnasia de Concepción del Uruguay;rsssf:arg2-99:564;
+1998/99;1999-11-12;Godoy Cruz;0-0;Aldosivi;rsssf:arg2-99:565;
+1998/99;1999-11-12;Instituto;2-1;Atlético Rafaela;rsssf:arg2-99:566;
+1998/99;1999-11-12;Olimpo;2-0;San Martín de Mendoza;rsssf:arg2-99:567;
+1998/99;1999-11-12;Huracán de Corrientes;0-0;San Martín de San Juan;rsssf:arg2-99:568;
+1998/99;1999-11-12;Juventud Antoniana;3-1;Almirante Brown de Arrecifes;rsssf:arg2-99:569;
+1998/99;1999-11-19;Juventud Antoniana;1-0;Atlético Tucumán;rsssf:arg2-99:572;
+1998/99;1999-11-19;Almirante Brown de Arrecifes;1-0;Huracán de Corrientes;rsssf:arg2-99:573;
+1998/99;1999-11-19;San Martín de San Juan;1-1;Olimpo;rsssf:arg2-99:574;
+1998/99;1999-11-19;San Martín de Mendoza;3-3;Instituto;rsssf:arg2-99:575;
+1998/99;1999-11-19;Atlético Rafaela;3-0;Godoy Cruz;rsssf:arg2-99:576;
+1998/99;1999-11-19;Aldosivi;1-1;Cipolletti;rsssf:arg2-99:577;
+1998/99;1999-11-19;Gimnasia de Concepción del Uruguay;2-1;Douglas Haig;rsssf:arg2-99:578;
+1998/99;1999-11-19;San Martín de Tucumán;3-2;Gimnasia y Tiro;rsssf:arg2-99:579;
+1998/99;1999-11-26;Atlético Tucumán;3-1;San Martín de Tucumán;rsssf:arg2-99:582;
+1998/99;1999-11-26;Gimnasia y Tiro;1-0;Gimnasia de Concepción del Uruguay;rsssf:arg2-99:583;
+1998/99;1999-11-26;Douglas Haig;0-2;Aldosivi;rsssf:arg2-99:584;decidido fora de campo; Abandoned 4-2 at 70' because of incidents Awarded 0-2 to
+1998/99;1999-11-26;Cipolletti;1-1;Atlético Rafaela;rsssf:arg2-99:587;
+1998/99;1999-11-26;Godoy Cruz;0-3;San Martín de Mendoza;rsssf:arg2-99:588;
+1998/99;1999-11-26;Instituto;1-0;San Martín de San Juan;rsssf:arg2-99:589;
+1998/99;1999-11-26;Olimpo;2-1;Almirante Brown de Arrecifes;rsssf:arg2-99:590;
+1998/99;1999-11-26;Huracán de Corrientes;1-0;Juventud Antoniana;rsssf:arg2-99:591;
+1998/99;1999-12-03;Huracán de Corrientes;2-1;Atlético Tucumán;rsssf:arg2-99:594;
+1998/99;1999-12-03;Olimpo;2-1;Juventud Antoniana;rsssf:arg2-99:595;
+1998/99;1999-12-03;Instituto;3-0;Almirante Brown de Arrecifes;rsssf:arg2-99:596;
+1998/99;1999-12-03;Godoy Cruz;0-1;San Martín de San Juan;rsssf:arg2-99:597;
+1998/99;1999-12-03;Cipolletti;2-1;San Martín de Mendoza;rsssf:arg2-99:598;
+1998/99;1999-12-03;Douglas Haig;1-4;Atlético Rafaela;rsssf:arg2-99:599;
+1998/99;1999-12-03;Gimnasia y Tiro;2-1;Aldosivi;rsssf:arg2-99:600;
+1998/99;1999-12-03;San Martín de Tucumán;3-1;Gimnasia de Concepción del Uruguay;rsssf:arg2-99:601;
+1998/99;2000-03-06;Atlético Tucumán;2-0;Gimnasia de Concepción del Uruguay;rsssf:arg2-99:604;
+1998/99;2000-03-06;Aldosivi;0-0;San Martín de Tucumán;rsssf:arg2-99:605;
+1998/99;2000-03-06;Atlético Rafaela;2-1;Gimnasia y Tiro;rsssf:arg2-99:606;
+1998/99;2000-03-06;San Martín de Mendoza;1-0;Douglas Haig;rsssf:arg2-99:607;
+1998/99;2000-03-06;San Martín de San Juan;1-0;Cipolletti;rsssf:arg2-99:608;
+1998/99;2000-03-06;Almirante Brown de Arrecifes;4-1;Godoy Cruz;rsssf:arg2-99:609;
+1998/99;2000-03-06;Juventud Antoniana;2-3;Instituto;rsssf:arg2-99:610;
+1998/99;2000-03-06;Huracán de Corrientes;1-1;Olimpo;rsssf:arg2-99:611;
+1998/99;2000-03-11;Olimpo;1-1;Atlético Tucumán;rsssf:arg2-99:614;
+1998/99;2000-03-11;Instituto;4-0;Huracán de Corrientes;rsssf:arg2-99:615;
+1998/99;2000-03-11;Godoy Cruz;2-0;Juventud Antoniana;rsssf:arg2-99:616;
+1998/99;2000-03-11;Cipolletti;2-1;Almirante Brown de Arrecifes;rsssf:arg2-99:617;
+1998/99;2000-03-11;Douglas Haig;1-2;San Martín de San Juan;rsssf:arg2-99:618;
+1998/99;2000-03-11;Gimnasia y Tiro;2-3;San Martín de Mendoza;rsssf:arg2-99:619;
+1998/99;2000-03-11;San Martín de Tucumán;3-0;Atlético Rafaela;rsssf:arg2-99:620;
+1998/99;2000-03-11;Gimnasia de Concepción del Uruguay;3-0;Aldosivi;rsssf:arg2-99:621;
+1998/99;2000-03-18;Atlético Tucumán;4-1;Aldosivi;rsssf:arg2-99:624;
+1998/99;2000-03-18;Atlético Rafaela;6-3;Gimnasia de Concepción del Uruguay;rsssf:arg2-99:625;
+1998/99;2000-03-18;San Martín de Mendoza;1-1;San Martín de Tucumán;rsssf:arg2-99:626;
+1998/99;2000-03-18;San Martín de San Juan;2-2;Gimnasia y Tiro;rsssf:arg2-99:627;
+1998/99;2000-03-18;Almirante Brown de Arrecifes;3-2;Douglas Haig;rsssf:arg2-99:628;
+1998/99;2000-03-18;Juventud Antoniana;2-0;Cipolletti;rsssf:arg2-99:629;
+1998/99;2000-03-18;Huracán de Corrientes;3-1;Godoy Cruz;rsssf:arg2-99:630;
+1998/99;2000-03-18;Olimpo;4-2;Instituto;rsssf:arg2-99:631;
+1998/99;2000-03-23;Instituto;2-4;Atlético Tucumán;rsssf:arg2-99:634;
+1998/99;2000-03-23;Godoy Cruz;1-0;Olimpo;rsssf:arg2-99:635;
+1998/99;2000-03-23;Cipolletti;3-1;Huracán de Corrientes;rsssf:arg2-99:636;
+1998/99;2000-03-23;Douglas Haig;1-1;Juventud Antoniana;rsssf:arg2-99:637;
+1998/99;2000-03-23;Gimnasia y Tiro;0-1;Almirante Brown de Arrecifes;rsssf:arg2-99:638;
+1998/99;2000-03-23;San Martín de Tucumán;2-1;San Martín de San Juan;rsssf:arg2-99:639;
+1998/99;2000-03-23;Gimnasia de Concepción del Uruguay;3-0;San Martín de Mendoza;rsssf:arg2-99:640;
+1998/99;2000-03-23;Aldosivi;2-1;Atlético Rafaela;rsssf:arg2-99:641;
+1998/99;2000-03-27;Atlético Tucumán;2-1;Atlético Rafaela;rsssf:arg2-99:644;
+1998/99;2000-03-27;San Martín de Mendoza;3-0;Aldosivi;rsssf:arg2-99:645;
+1998/99;2000-03-27;San Martín de San Juan;1-0;Gimnasia de Concepción del Uruguay;rsssf:arg2-99:646;
+1998/99;2000-03-27;Almirante Brown de Arrecifes;0-2;San Martín de Tucumán;rsssf:arg2-99:647;
+1998/99;2000-03-27;Juventud Antoniana;1-2;Gimnasia y Tiro;rsssf:arg2-99:648;
+1998/99;2000-03-27;Huracán de Corrientes;1-0;Douglas Haig;rsssf:arg2-99:649;
+1998/99;2000-03-27;Olimpo;1-1;Cipolletti;rsssf:arg2-99:650;
+1998/99;2000-03-27;Instituto;0-1;Godoy Cruz;rsssf:arg2-99:651;
+1998/99;2000-04-01;Godoy Cruz;1-2;Atlético Tucumán;rsssf:arg2-99:654;
+1998/99;2000-04-01;Cipolletti;1-1;Instituto;rsssf:arg2-99:655;
+1998/99;2000-04-01;Douglas Haig;1-1;Olimpo;rsssf:arg2-99:656;
+1998/99;2000-04-01;Gimnasia y Tiro;1-0;Huracán de Corrientes;rsssf:arg2-99:657;
+1998/99;2000-04-01;San Martín de Tucumán;4-3;Juventud Antoniana;rsssf:arg2-99:658;
+1998/99;2000-04-01;Gimnasia de Concepción del Uruguay;3-0;Almirante Brown de Arrecifes;rsssf:arg2-99:659;
+1998/99;2000-04-01;Aldosivi;5-0;San Martín de San Juan;rsssf:arg2-99:660;
+1998/99;2000-04-01;Atlético Rafaela;2-2;San Martín de Mendoza;rsssf:arg2-99:661;
+1998/99;2000-04-08;Atlético Tucumán;1-1;San Martín de Mendoza;rsssf:arg2-99:664;
+1998/99;2000-04-08;San Martín de San Juan;0-1;Atlético Rafaela;rsssf:arg2-99:665;
+1998/99;2000-04-08;Almirante Brown de Arrecifes;0-0;Aldosivi;rsssf:arg2-99:666;
+1998/99;2000-04-08;Juventud Antoniana;2-1;Gimnasia de Concepción del Uruguay;rsssf:arg2-99:667;
+1998/99;2000-04-08;Huracán de Corrientes;2-2;San Martín de Tucumán;rsssf:arg2-99:668;
+1998/99;2000-04-08;Olimpo;0-0;Gimnasia y Tiro;rsssf:arg2-99:669;
+1998/99;2000-04-08;Instituto;3-0;Douglas Haig;rsssf:arg2-99:670;
+1998/99;2000-04-08;Godoy Cruz;4-2;Cipolletti;rsssf:arg2-99:671;
+1998/99;2000-04-15;Cipolletti;2-2;Atlético Tucumán;rsssf:arg2-99:674;
+1998/99;2000-04-15;Douglas Haig;3-1;Godoy Cruz;rsssf:arg2-99:675;
+1998/99;2000-04-15;Gimnasia y Tiro;1-0;Instituto;rsssf:arg2-99:676;
+1998/99;2000-04-15;San Martín de Tucumán;3-2;Olimpo;rsssf:arg2-99:677;
+1998/99;2000-04-15;Gimnasia de Concepción del Uruguay;4-1;Huracán de Corrientes;rsssf:arg2-99:678;
+1998/99;2000-04-15;Aldosivi;2-1;Juventud Antoniana;rsssf:arg2-99:679;
+1998/99;2000-04-15;Atlético Rafaela;1-1;Almirante Brown de Arrecifes;rsssf:arg2-99:680;
+1998/99;2000-04-15;San Martín de Mendoza;1-1;San Martín de San Juan;rsssf:arg2-99:681;
+1998/99;2000-04-20;Atlético Tucumán;2-0;San Martín de San Juan;rsssf:arg2-99:684;
+1998/99;2000-04-20;Almirante Brown de Arrecifes;4-1;San Martín de Mendoza;rsssf:arg2-99:685;
+1998/99;2000-04-20;Juventud Antoniana;2-0;Atlético Rafaela;rsssf:arg2-99:686;
+1998/99;2000-04-20;Huracán de Corrientes;1-2;Aldosivi;rsssf:arg2-99:687;
+1998/99;2000-04-20;Olimpo;3-2;Gimnasia de Concepción del Uruguay;rsssf:arg2-99:688;
+1998/99;2000-04-20;Instituto;4-0;San Martín de Tucumán;rsssf:arg2-99:689;
+1998/99;2000-04-20;Godoy Cruz;4-3;Gimnasia y Tiro;rsssf:arg2-99:690;
+1998/99;2000-04-20;Cipolletti;4-3;Douglas Haig;rsssf:arg2-99:691;
+1998/99;2000-04-24;Douglas Haig;1-1;Atlético Tucumán;rsssf:arg2-99:694;
+1998/99;2000-04-24;Gimnasia y Tiro;2-0;Cipolletti;rsssf:arg2-99:695;
+1998/99;2000-04-24;San Martín de Tucumán;2-1;Godoy Cruz;rsssf:arg2-99:696;
+1998/99;2000-04-24;Gimnasia de Concepción del Uruguay;1-0;Instituto;rsssf:arg2-99:697;
+1998/99;2000-04-24;Aldosivi;1-0;Olimpo;rsssf:arg2-99:698;
+1998/99;2000-04-24;Atlético Rafaela;4-1;Huracán de Corrientes;rsssf:arg2-99:699;
+1998/99;2000-04-24;San Martín de Mendoza;0-0;Juventud Antoniana;rsssf:arg2-99:700;
+1998/99;2000-04-24;San Martín de San Juan;0-0;Almirante Brown de Arrecifes;rsssf:arg2-99:701;
+1998/99;2000-04-29;Atlético Tucumán;2-1;Almirante Brown de Arrecifes;rsssf:arg2-99:704;
+1998/99;2000-04-29;Juventud Antoniana;1-0;San Martín de San Juan;rsssf:arg2-99:705;
+1998/99;2000-04-29;Huracán de Corrientes;2-1;San Martín de Mendoza;rsssf:arg2-99:706;
+1998/99;2000-04-29;Olimpo;0-3;Atlético Rafaela;rsssf:arg2-99:707;
+1998/99;2000-04-29;Instituto;3-0;Aldosivi;rsssf:arg2-99:708;
+1998/99;2000-04-29;Godoy Cruz;3-2;Gimnasia de Concepción del Uruguay;rsssf:arg2-99:709;
+1998/99;2000-04-29;Cipolletti;4-1;San Martín de Tucumán;rsssf:arg2-99:710;
+1998/99;2000-04-29;Douglas Haig;3-2;Gimnasia y Tiro;rsssf:arg2-99:711;
+1998/99;2000-05-06;Gimnasia y Tiro;0-1;Atlético Tucumán;rsssf:arg2-99:714;
+1998/99;2000-05-06;San Martín de Tucumán;2-1;Douglas Haig;rsssf:arg2-99:715;
+1998/99;2000-05-06;Gimnasia de Concepción del Uruguay;1-0;Cipolletti;rsssf:arg2-99:716;
+1998/99;2000-05-06;Aldosivi;2-1;Godoy Cruz;rsssf:arg2-99:717;
+1998/99;2000-05-06;Atlético Rafaela;1-1;Instituto;rsssf:arg2-99:718;
+1998/99;2000-05-06;San Martín de Mendoza;2-1;Olimpo;rsssf:arg2-99:719;
+1998/99;2000-05-06;San Martín de San Juan;2-0;Huracán de Corrientes;rsssf:arg2-99:720;
+1998/99;2000-05-06;Almirante Brown de Arrecifes;2-2;Juventud Antoniana;rsssf:arg2-99:721;
+1998/99;2000-05-13;Atlético Tucumán;2-0;Juventud Antoniana;rsssf:arg2-99:724;
+1998/99;2000-05-13;Huracán de Corrientes;1-0;Almirante Brown de Arrecifes;rsssf:arg2-99:725;
+1998/99;2000-05-13;Olimpo;2-0;San Martín de San Juan;rsssf:arg2-99:726;
+1998/99;2000-05-13;Instituto;3-0;San Martín de Mendoza;rsssf:arg2-99:727;
+1998/99;2000-05-13;Godoy Cruz;1-2;Atlético Rafaela;rsssf:arg2-99:728;
+1998/99;2000-05-13;Cipolletti;3-1;Aldosivi;rsssf:arg2-99:729;
+1998/99;2000-05-13;Douglas Haig;2-2;Gimnasia de Concepción del Uruguay;rsssf:arg2-99:730;
+1998/99;2000-05-13;Gimnasia y Tiro;3-0;San Martín de Tucumán;rsssf:arg2-99:731;
+1998/99;2000-05-20;San Martín de Tucumán;0-0;Atlético Tucumán;rsssf:arg2-99:734;
+1998/99;2000-05-20;Gimnasia de Concepción del Uruguay;1-1;Gimnasia y Tiro;rsssf:arg2-99:735;
+1998/99;2000-05-20;Aldosivi;4-1;Douglas Haig;rsssf:arg2-99:736;
+1998/99;2000-05-20;Atlético Rafaela;1-2;Cipolletti;rsssf:arg2-99:737;
+1998/99;2000-05-20;San Martín de Mendoza;2-0;Godoy Cruz;rsssf:arg2-99:738;
+1998/99;2000-05-20;San Martín de San Juan;1-1;Instituto;rsssf:arg2-99:739;
+1998/99;2000-05-20;Almirante Brown de Arrecifes;2-2;Olimpo;rsssf:arg2-99:740;
+1998/99;2000-05-20;Juventud Antoniana;2-0;Huracán de Corrientes;rsssf:arg2-99:741;
+1998/99;2000-06-19;Godoy Cruz;1-1;Cipolletti;rsssf:arg2-99:817;
+1998/99;2000-06-19;Gimnasia y Tiro;0-1;Juventud Antoniana;rsssf:arg2-99:818;
+1998/99;2000-06-19;San Martín de San Juan;2-0;San Martín de Tucumán;rsssf:arg2-99:819;
+1998/99;2000-06-19;Gimnasia de Concepción del Uruguay;0-1;Atlético Rafaela;rsssf:arg2-99:820;
+1998/99;2000-06-19;San Martín de Mendoza;0-2;Olimpo;rsssf:arg2-99:821;
+1998/99;2000-06-19;Aldosivi;2-0;Almirante Brown de Arrecifes;rsssf:arg2-99:822;
+1998/99;2000-06-19;Deportivo Morón;0-0;All Boys;rsssf:arg2-99:823;
+1998/99;2000-06-19;Almagro;0-1;Quilmes;rsssf:arg2-99:824;
+1998/99;2000-06-19;Banfield;2-2;El Porvenir;rsssf:arg2-99:825;
+1998/99;2000-06-19;Deportivo Español;1-1;Nueva Chicago;rsssf:arg2-99:826;
+1998/99;2000-06-19;Central Córdoba de Rosario;1-5;Defensa y Justicia;rsssf:arg2-99:827;
+1998/99;2000-06-19;San Miguel (Argentina);0-0;Tigre;rsssf:arg2-99:828;
+1998/99;2000-06-19;Cipolletti;0-0;Godoy Cruz;rsssf:arg2-99:831;
+1998/99;2000-06-19;Juventud Antoniana;1-2;Gimnasia y Tiro;rsssf:arg2-99:833;
+1998/99;2000-06-19;San Martín de Tucumán;4-0;San Martín de San Juan;rsssf:arg2-99:835;
+1998/99;2000-06-19;Atlético Rafaela;0-1;Gimnasia de Concepción del Uruguay;rsssf:arg2-99:836;
+1998/99;2000-06-19;Olimpo;2-1;San Martín de Mendoza;rsssf:arg2-99:838;
+1998/99;2000-06-19;Almirante Brown de Arrecifes;2-0;Aldosivi;rsssf:arg2-99:839;
+1998/99;2000-06-19;All Boys;2-1;Deportivo Morón;rsssf:arg2-99:841;
+1998/99;2000-06-19;Quilmes;1-0;Almagro;rsssf:arg2-99:842;
+1998/99;2000-06-19;El Porvenir;1-0;Banfield;rsssf:arg2-99:843;
+1998/99;2000-06-19;Nueva Chicago;-;Deportivo Español;rsssf:arg2-99:844;
+1998/99;2000-06-19;Defensa y Justicia;1-1;Central Córdoba de Rosario;rsssf:arg2-99:846;
+1998/99;2000-06-19;Tigre;1-1;San Miguel (Argentina);rsssf:arg2-99:847;
+1998/99;2000-06-19;Tigre;3-1;Atlético Tucumán;rsssf:arg2-99:853;
+1998/99;2000-06-19;Defensa y Justicia;1-0;Arsenal de Sarandí;rsssf:arg2-99:854;
+1998/99;2000-06-19;Nueva Chicago;0-0;Cipolletti;rsssf:arg2-99:855;
+1998/99;2000-06-19;Almirante Brown de Arrecifes;2-0;All Boys;rsssf:arg2-99:856;
+1998/99;2000-06-19;El Porvenir;1-1;Juventud Antoniana;rsssf:arg2-99:857;
+1998/99;2000-06-19;Atlético Rafaela;2-1;Quilmes;rsssf:arg2-99:858;
+1998/99;2000-06-19;Olimpo;2-2;San Martín de Tucumán;rsssf:arg2-99:859;
+1998/99;2000-06-19;Atlético Tucumán;2-2;Tigre;rsssf:arg2-99:862;
+1998/99;2000-06-19;Arsenal de Sarandí;1-2;Defensa y Justicia;rsssf:arg2-99:863;
+1998/99;2000-06-19;Cipolletti;1-0;Nueva Chicago;rsssf:arg2-99:864;
+1998/99;2000-06-19;All Boys;2-0;Almirante Brown de Arrecifes;rsssf:arg2-99:865;
+1998/99;2000-06-19;Juventud Antoniana;0-0;El Porvenir;rsssf:arg2-99:867;
+1998/99;2000-06-19;Quilmes;3-3;Atlético Rafaela;rsssf:arg2-99:869;
+1998/99;2000-06-19;San Martín de Tucumán;2-0;Olimpo;rsssf:arg2-99:870;
+1998/99;2000-06-19;Tigre;1-0;Chacarita Juniors;rsssf:arg2-99:875;
+1998/99;2000-06-19;Defensa y Justicia;2-0;Cipolletti;rsssf:arg2-99:876;
+1998/99;2000-06-19;Atlético Rafaela;2-3;All Boys;rsssf:arg2-99:877;
+1998/99;2000-06-19;San Martín de Tucumán;0-0;Juventud Antoniana;rsssf:arg2-99:878;
+1998/99;2000-06-19;Chacarita Juniors;1-0;Tigre;rsssf:arg2-99:881;
+1998/99;2000-06-19;Cipolletti;2-1;Defensa y Justicia;rsssf:arg2-99:883;
+1998/99;2000-06-19;All Boys;2-1;Atlético Rafaela;rsssf:arg2-99:884;
+1998/99;2000-06-19;Juventud Antoniana;1-0;San Martín de Tucumán;rsssf:arg2-99:885;
+1998/99;2000-06-19;Defensa y Justicia;1-1;Chacarita Juniors;rsssf:arg2-99:890;
+1998/99;2000-06-19;Juventud Antoniana;2-1;All Boys;rsssf:arg2-99:891;
+1998/99;2000-06-19;Chacarita Juniors;3-1;Defensa y Justicia;rsssf:arg2-99:894;
+1998/99;2000-06-19;All Boys;3-5;Juventud Antoniana;rsssf:arg2-99:895;
+1998/99;2000-07-17;Juventud Antoniana;1-1;Chacarita Juniors;rsssf:arg2-99:900;
+1998/99;2000-07-24;Chacarita Juniors;1-0;Juventud Antoniana;rsssf:arg2-99:903;
+1998/99;2000-05-20;Atlético Tucumán;1-0;Chacarita Juniors;rsssf:arg2-99:792;
+1998/99;2000-05-20;Arsenal de Sarandí;1-1;Instituto;rsssf:arg2-99:793;
+1998/99;2000-05-20;Chacarita Juniors;2-1;Atlético Tucumán;rsssf:arg2-99:796;
+1998/99;2000-05-20;Instituto;1-1;Arsenal de Sarandí;rsssf:arg2-99:798;
+1998/99;2000-06-12;Instituto;3-0;Chacarita Juniors;rsssf:arg2-99:804;
+1998/99;2000-06-19;Chacarita Juniors;1-0;Instituto;rsssf:arg2-99:807;
+1999/00;2000-09-05;San Martín de Mendoza;1-0;Almirante Brown de Arrecifes;rsssf:arg2-00:753;
+1999/00;2000-09-05;Gimnasia de Concepción del Uruguay;1-0;Juventud Antoniana;rsssf:arg2-00:755;
+1999/00;2000-09-05;Aldosivi;1-0;Olimpo;rsssf:arg2-00:757;
+1999/00;2000-09-05;Independiente Rivadavia;3-1;San Martín de San Juan;rsssf:arg2-00:759;
+1999/00;2000-09-05;Gimnasia y Tiro;0-1;Atlético Rafaela;rsssf:arg2-00:761;
+1999/00;2000-09-05;Atlético Tucumán;2-0;Cipolletti;rsssf:arg2-00:763;
+1999/00;2000-09-05;Racing de Córdoba;0-0;San Martín de Tucumán;rsssf:arg2-00:765;
+1999/00;2000-09-05;Villa Mitre;1-0;Godoy Cruz;rsssf:arg2-00:766;
+1999/00;2000-09-17;Juventud Antoniana;2-4;Racing de Córdoba;rsssf:arg2-00:770;
+1999/00;2000-09-17;Villa Mitre;2-3;Aldosivi;rsssf:arg2-00:772;
+1999/00;2000-09-17;Godoy Cruz;0-0;San Martín de Mendoza;rsssf:arg2-00:774;
+1999/00;2000-09-17;Almirante Brown de Arrecifes;1-1;Gimnasia de Concepción del Uruguay;rsssf:arg2-00:775;
+1999/00;2000-09-17;San Martín de Tucumán;2-3;Atlético Tucumán;rsssf:arg2-00:777;
+1999/00;2000-09-17;Cipolletti;2-2;Gimnasia y Tiro;rsssf:arg2-00:779;
+1999/00;2000-09-17;Atlético Rafaela;3-2;Independiente Rivadavia;rsssf:arg2-00:781;
+1999/00;2000-09-17;San Martín de San Juan;1-2;Olimpo;rsssf:arg2-00:783;
+1999/00;2000-09-22;Aldosivi;0-1;San Martín de San Juan;rsssf:arg2-00:787;
+1999/00;2000-09-22;Olimpo;1-1;Atlético Rafaela;rsssf:arg2-00:789;
+1999/00;2000-09-22;Independiente Rivadavia;2-2;Cipolletti;rsssf:arg2-00:791;
+1999/00;2000-09-22;Gimnasia y Tiro;1-0;San Martín de Tucumán;rsssf:arg2-00:793;
+1999/00;2000-09-22;Atlético Tucumán;3-0;Juventud Antoniana;rsssf:arg2-00:795;
+1999/00;2000-09-22;Racing de Córdoba;1-2;Almirante Brown de Arrecifes;rsssf:arg2-00:797;
+1999/00;2000-09-22;Gimnasia de Concepción del Uruguay;0-1;Godoy Cruz;rsssf:arg2-00:799;
+1999/00;2000-09-22;San Martín de Mendoza;1-2;Villa Mitre;rsssf:arg2-00:801;
+1999/00;2000-10-02;San Martín de Mendoza;2-2;Aldosivi;rsssf:arg2-00:805;
+1999/00;2000-10-02;Villa Mitre;1-1;Gimnasia de Concepción del Uruguay;rsssf:arg2-00:807;
+1999/00;2000-10-02;Godoy Cruz;2-1;Racing de Córdoba;rsssf:arg2-00:809;
+1999/00;2000-10-02;Almirante Brown de Arrecifes;1-1;Atlético Tucumán;rsssf:arg2-00:811;
+1999/00;2000-10-02;Atlético Rafaela;0-1;San Martín de San Juan;rsssf:arg2-00:813;
+1999/00;2000-10-02;Juventud Antoniana;1-1;Gimnasia y Tiro;rsssf:arg2-00:815;
+1999/00;2000-10-02;San Martín de Tucumán;3-1;Independiente Rivadavia;rsssf:arg2-00:817;
+1999/00;2000-10-02;Cipolletti;2-2;Olimpo;rsssf:arg2-00:819;
+1999/00;2000-10-07;Atlético Tucumán;3-1;Godoy Cruz;rsssf:arg2-00:823;
+1999/00;2000-10-07;Aldosivi;3-1;Atlético Rafaela;rsssf:arg2-00:825;
+1999/00;2000-10-07;San Martín de San Juan;1-0;Cipolletti;rsssf:arg2-00:827;
+1999/00;2000-10-07;Olimpo;3-2;San Martín de Tucumán;rsssf:arg2-00:829;
+1999/00;2000-10-07;Independiente Rivadavia;2-3;Juventud Antoniana;rsssf:arg2-00:831;
+1999/00;2000-10-07;Gimnasia y Tiro;1-1;Almirante Brown de Arrecifes;rsssf:arg2-00:833;
+1999/00;2000-10-07;Racing de Córdoba;1-4;Villa Mitre;rsssf:arg2-00:835;
+1999/00;2000-10-07;Gimnasia de Concepción del Uruguay;1-1;San Martín de Mendoza;rsssf:arg2-00:837;
+1999/00;2000-10-16;Gimnasia de Concepción del Uruguay;2-0;Aldosivi;rsssf:arg2-00:841;
+1999/00;2000-10-16;San Martín de Mendoza;3-4;Racing de Córdoba;rsssf:arg2-00:843;
+1999/00;2000-10-16;Villa Mitre;0-0;Atlético Tucumán;rsssf:arg2-00:845;
+1999/00;2000-10-16;Godoy Cruz;1-2;Gimnasia y Tiro;rsssf:arg2-00:846;
+1999/00;2000-10-16;Almirante Brown de Arrecifes;5-2;Independiente Rivadavia;rsssf:arg2-00:848;
+1999/00;2000-10-16;Juventud Antoniana;2-0;Olimpo;rsssf:arg2-00:850;
+1999/00;2000-10-16;San Martín de Tucumán;2-2;San Martín de San Juan;rsssf:arg2-00:852;
+1999/00;2000-10-16;Cipolletti;1-0;Atlético Rafaela;rsssf:arg2-00:854;
+1999/00;2000-10-30;Aldosivi;0-1;Cipolletti;rsssf:arg2-00:858;
+1999/00;2000-10-30;Atlético Rafaela;3-0;San Martín de Tucumán;rsssf:arg2-00:860;
+1999/00;2000-10-30;San Martín de San Juan;1-2;Juventud Antoniana;rsssf:arg2-00:862;
+1999/00;2000-10-30;Olimpo;3-3;Almirante Brown de Arrecifes;rsssf:arg2-00:864;
+1999/00;2000-10-30;Independiente Rivadavia;1-1;Godoy Cruz;rsssf:arg2-00:866;
+1999/00;2000-10-30;Gimnasia y Tiro;1-0;Villa Mitre;rsssf:arg2-00:868;
+1999/00;2000-10-30;Atlético Tucumán;1-0;San Martín de Mendoza;rsssf:arg2-00:870;
+1999/00;2000-10-30;Racing de Córdoba;0-2;Gimnasia de Concepción del Uruguay;rsssf:arg2-00:872;
+1999/00;2000-11-06;Juventud Antoniana;3-1;Atlético Rafaela;rsssf:arg2-00:876;
+1999/00;2000-11-06;San Martín de Mendoza;1-0;Gimnasia y Tiro;rsssf:arg2-00:878;
+1999/00;2000-11-06;Almirante Brown de Arrecifes;1-1;San Martín de San Juan;rsssf:arg2-00:880;
+1999/00;2000-11-06;Racing de Córdoba;3-0;Aldosivi;rsssf:arg2-00:882;
+1999/00;2000-11-06;San Martín de Tucumán;1-0;Cipolletti;rsssf:arg2-00:884;
+1999/00;2000-11-06;Gimnasia de Concepción del Uruguay;1-0;Atlético Tucumán;rsssf:arg2-00:886;
+1999/00;2000-11-06;Godoy Cruz;1-0;Olimpo;rsssf:arg2-00:888;
+1999/00;2000-11-06;Villa Mitre;2-2;Independiente Rivadavia;rsssf:arg2-00:890;
+1999/00;2000-11-13;Aldosivi;1-1;San Martín de Tucumán;rsssf:arg2-00:894;
+1999/00;2000-11-13;Cipolletti;1-1;Juventud Antoniana;rsssf:arg2-00:896;
+1999/00;2000-11-13;Atlético Rafaela;4-0;Almirante Brown de Arrecifes;rsssf:arg2-00:898;
+1999/00;2000-11-13;Gimnasia y Tiro;4-3;Gimnasia de Concepción del Uruguay;rsssf:arg2-00:900;
+1999/00;2000-11-13;Atlético Tucumán;1-1;Racing de Córdoba;rsssf:arg2-00:902;
+1999/00;2000-11-13;San Martín de San Juan;0-0;Godoy Cruz;rsssf:arg2-00:904;
+1999/00;2000-11-13;Villa Mitre;0-1;Olimpo;rsssf:arg2-00:905;
+1999/00;2000-11-13;Independiente Rivadavia;3-5;San Martín de Mendoza;rsssf:arg2-00:907;
+1999/00;2000-11-20;Atlético Tucumán;1-1;Aldosivi;rsssf:arg2-00:911;
+1999/00;2000-11-20;Racing de Córdoba;1-2;Gimnasia y Tiro;rsssf:arg2-00:913;
+1999/00;2000-11-20;Godoy Cruz;1-0;Atlético Rafaela;rsssf:arg2-00:915;
+1999/00;2000-11-20;Almirante Brown de Arrecifes;2-1;Cipolletti;rsssf:arg2-00:917;
+1999/00;2000-11-20;San Martín de Mendoza;3-0;Olimpo;rsssf:arg2-00:919;
+1999/00;2000-11-20;Juventud Antoniana;3-0;San Martín de Tucumán;rsssf:arg2-00:921;
+1999/00;2000-11-20;Villa Mitre;0-0;San Martín de San Juan;rsssf:arg2-00:923;
+1999/00;2000-11-20;Gimnasia de Concepción del Uruguay;1-0;Independiente Rivadavia;rsssf:arg2-00:924;
+1999/00;2000-11-27;Aldosivi;1-1;Juventud Antoniana;rsssf:arg2-00:928;
+1999/00;2000-11-27;San Martín de Tucumán;1-0;Almirante Brown de Arrecifes;rsssf:arg2-00:930;
+1999/00;2000-11-27;Cipolletti;0-1;Godoy Cruz;rsssf:arg2-00:932;awd; abd at 0-0 in 14' because of incidents
+1999/00;2000-11-27;Atlético Rafaela;0-1;Villa Mitre;rsssf:arg2-00:933;(Godoy Cruz player hit by object)]
+1999/00;2000-11-27;San Martín de San Juan;2-1;San Martín de Mendoza;rsssf:arg2-00:935;
+1999/00;2000-11-27;Olimpo;1-3;Gimnasia de Concepción del Uruguay;rsssf:arg2-00:937;
+1999/00;2000-11-27;Independiente Rivadavia;1-1;Racing de Córdoba;rsssf:arg2-00:939;
+1999/00;2000-11-27;Gimnasia y Tiro;0-2;Atlético Tucumán;rsssf:arg2-00:941;
+1999/00;2000-12-04;Almirante Brown de Arrecifes;2-2;Juventud Antoniana;rsssf:arg2-00:945;
+1999/00;2000-12-04;Gimnasia y Tiro;5-3;Aldosivi;rsssf:arg2-00:947;
+1999/00;2000-12-04;Atlético Tucumán;2-1;Independiente Rivadavia;rsssf:arg2-00:949;
+1999/00;2000-12-04;Godoy Cruz;2-1;San Martín de Tucumán;rsssf:arg2-00:951;
+1999/00;2000-12-04;Racing de Córdoba;0-0;Olimpo;rsssf:arg2-00:953;
+1999/00;2000-12-04;Gimnasia de Concepción del Uruguay;0-2;San Martín de San Juan;rsssf:arg2-00:954;
+1999/00;2000-12-04;San Martín de Mendoza;1-0;Atlético Rafaela;rsssf:arg2-00:956;
+1999/00;2000-12-04;Villa Mitre;4-0;Cipolletti;rsssf:arg2-00:958;
+1999/00;2000-12-09;Atlético Rafaela;1-3;Gimnasia de Concepción del Uruguay;rsssf:arg2-00:962;
+1999/00;2000-12-09;Aldosivi;2-1;Almirante Brown de Arrecifes;rsssf:arg2-00:964;
+1999/00;2000-12-09;Cipolletti;0-1;San Martín de Mendoza;rsssf:arg2-00:966;
+1999/00;2000-12-09;San Martín de Tucumán;1-1;Villa Mitre;rsssf:arg2-00:968;
+1999/00;2000-12-09;Olimpo;2-1;Atlético Tucumán;rsssf:arg2-00:970;
+1999/00;2000-12-09;Juventud Antoniana;2-0;Godoy Cruz;rsssf:arg2-00:972;
+1999/00;2000-12-09;Independiente Rivadavia;2-4;Gimnasia y Tiro;rsssf:arg2-00:974;
+1999/00;2000-12-09;San Martín de San Juan;3-2;Racing de Córdoba;rsssf:arg2-00:976;
+1999/00;2000-12-16;Juventud Antoniana;1-0;Villa Mitre;rsssf:arg2-00:980;
+1999/00;2000-12-16;Cipolletti;2-1;Gimnasia de Concepción del Uruguay;rsssf:arg2-00:982;
+1999/00;2000-12-16;Atlético Rafaela;1-0;Racing de Córdoba;rsssf:arg2-00:984;
+1999/00;2000-12-16;Almirante Brown de Arrecifes;4-2;Godoy Cruz;rsssf:arg2-00:986;
+1999/00;2000-12-16;San Martín de Tucumán;0-0;San Martín de Mendoza;rsssf:arg2-00:988;
+1999/00;2000-12-16;Olimpo;1-1;Gimnasia y Tiro;rsssf:arg2-00:989;
+1999/00;2000-12-16;Independiente Rivadavia;3-3;Aldosivi;rsssf:arg2-00:991;
+1999/00;2000-12-16;San Martín de San Juan;2-2;Atlético Tucumán;rsssf:arg2-00:993;
+1999/00;2001-02-17;Atlético Tucumán;0-1;Atlético Rafaela;rsssf:arg2-00:997;
+1999/00;2001-02-17;Racing de Córdoba;2-2;Cipolletti;rsssf:arg2-00:999;
+1999/00;2001-02-17;Gimnasia y Tiro;0-0;San Martín de San Juan;rsssf:arg2-00:1001;
+1999/00;2001-02-17;Aldosivi;1-1;Godoy Cruz;rsssf:arg2-00:1002;
+1999/00;2001-02-17;San Martín de Mendoza;2-1;Juventud Antoniana;rsssf:arg2-00:1004;
+1999/00;2001-02-17;Gimnasia de Concepción del Uruguay;1-1;San Martín de Tucumán;rsssf:arg2-00:1006;
+1999/00;2001-02-17;Independiente Rivadavia;1-1;Olimpo;rsssf:arg2-00:1008;
+1999/00;2001-02-17;Villa Mitre;2-0;Almirante Brown de Arrecifes;rsssf:arg2-00:1010;
+1999/00;2001-02-24;Godoy Cruz;2-0;Villa Mitre;rsssf:arg2-00:1014;
+1999/00;2001-02-24;Almirante Brown de Arrecifes;0-0;San Martín de Mendoza;rsssf:arg2-00:1016;
+1999/00;2001-02-24;Atlético Rafaela;2-1;Gimnasia y Tiro;rsssf:arg2-00:1017;
+1999/00;2001-02-24;Juventud Antoniana;2-1;Gimnasia de Concepción del Uruguay;rsssf:arg2-00:1019;
+1999/00;2001-02-24;Olimpo;2-1;Aldosivi;rsssf:arg2-00:1021;
+1999/00;2001-02-24;San Martín de San Juan;0-1;Independiente Rivadavia;rsssf:arg2-00:1023;
+1999/00;2001-02-24;Cipolletti;1-0;Atlético Tucumán;rsssf:arg2-00:1025;
+1999/00;2001-03-14;San Martín de Tucumán;2-1;Racing de Córdoba;rsssf:arg2-00:1028;
+1999/00;2001-03-02;Racing de Córdoba;3-1;Juventud Antoniana;rsssf:arg2-00:1032;
+1999/00;2001-03-02;Aldosivi;0-2;Villa Mitre;rsssf:arg2-00:1034;
+1999/00;2001-03-02;San Martín de Mendoza;2-2;Godoy Cruz;rsssf:arg2-00:1036;
+1999/00;2001-03-02;Gimnasia de Concepción del Uruguay;0-1;Almirante Brown de Arrecifes;rsssf:arg2-00:1038;
+1999/00;2001-03-02;Atlético Tucumán;0-1;San Martín de Tucumán;rsssf:arg2-00:1040;abd at 89' because of incidents
+1999/00;2001-03-02;Gimnasia y Tiro;2-1;Cipolletti;rsssf:arg2-00:1042;
+1999/00;2001-03-02;Independiente Rivadavia;2-1;Atlético Rafaela;rsssf:arg2-00:1044;
+1999/00;2001-03-02;Olimpo;2-2;San Martín de San Juan;rsssf:arg2-00:1046;
+1999/00;2001-03-09;San Martín de San Juan;1-0;Aldosivi;rsssf:arg2-00:1050;
+1999/00;2001-03-09;Atlético Rafaela;3-2;Olimpo;rsssf:arg2-00:1052;
+1999/00;2001-03-09;Cipolletti;1-0;Independiente Rivadavia;rsssf:arg2-00:1054;
+1999/00;2001-03-09;San Martín de Tucumán;2-1;Gimnasia y Tiro;rsssf:arg2-00:1056;
+1999/00;2001-03-09;Juventud Antoniana;2-1;Atlético Tucumán;rsssf:arg2-00:1058;
+1999/00;2001-03-09;Almirante Brown de Arrecifes;2-2;Racing de Córdoba;rsssf:arg2-00:1060;
+1999/00;2001-03-09;Godoy Cruz;1-3;Gimnasia de Concepción del Uruguay;rsssf:arg2-00:1062;
+1999/00;2001-03-09;Villa Mitre;1-1;San Martín de Mendoza;rsssf:arg2-00:1064;
+1999/00;2001-03-16;Aldosivi;2-3;San Martín de Mendoza;rsssf:arg2-00:1068;
+1999/00;2001-03-16;Gimnasia de Concepción del Uruguay;1-0;Villa Mitre;rsssf:arg2-00:1070;
+1999/00;2001-03-16;Racing de Córdoba;2-1;Godoy Cruz;rsssf:arg2-00:1072;
+1999/00;2001-03-16;Atlético Tucumán;0-1;Almirante Brown de Arrecifes;rsssf:arg2-00:1074;
+1999/00;2001-03-16;San Martín de San Juan;2-1;Atlético Rafaela;rsssf:arg2-00:1076;
+1999/00;2001-03-16;Gimnasia y Tiro;2-0;Juventud Antoniana;rsssf:arg2-00:1078;
+1999/00;2001-03-16;Independiente Rivadavia;3-1;San Martín de Tucumán;rsssf:arg2-00:1080;
+1999/00;2001-03-16;Olimpo;3-3;Cipolletti;rsssf:arg2-00:1082;
+1999/00;2001-03-23;San Martín de Mendoza;3-0;Gimnasia de Concepción del Uruguay;rsssf:arg2-00:1086;
+1999/00;2001-03-23;Atlético Rafaela;1-0;Aldosivi;rsssf:arg2-00:1088;
+1999/00;2001-03-23;Cipolletti;1-1;San Martín de San Juan;rsssf:arg2-00:1090;
+1999/00;2001-03-23;San Martín de Tucumán;0-0;Olimpo;rsssf:arg2-00:1092;
+1999/00;2001-03-23;Juventud Antoniana;1-2;Independiente Rivadavia;rsssf:arg2-00:1093;
+1999/00;2001-03-23;Almirante Brown de Arrecifes;1-1;Gimnasia y Tiro;rsssf:arg2-00:1095;
+1999/00;2001-03-23;Godoy Cruz;0-0;Atlético Tucumán;rsssf:arg2-00:1097;
+1999/00;2001-03-23;Villa Mitre;3-1;Racing de Córdoba;rsssf:arg2-00:1098;
+1999/00;2001-03-30;Aldosivi;2-1;Gimnasia de Concepción del Uruguay;rsssf:arg2-00:1102;
+1999/00;2001-03-30;Atlético Tucumán;3-0;Villa Mitre;rsssf:arg2-00:1104;
+1999/00;2001-03-30;Racing de Córdoba;1-1;San Martín de Mendoza;rsssf:arg2-00:1106;
+1999/00;2001-03-30;Independiente Rivadavia;4-2;Almirante Brown de Arrecifes;rsssf:arg2-00:1108;
+1999/00;2001-03-30;Olimpo;2-0;Juventud Antoniana;rsssf:arg2-00:1110;
+1999/00;2001-03-30;Gimnasia y Tiro;4-3;Godoy Cruz;rsssf:arg2-00:1112;
+1999/00;2001-03-30;San Martín de San Juan;7-0;San Martín de Tucumán;rsssf:arg2-00:1114;
+1999/00;2001-03-30;Atlético Rafaela;3-2;Cipolletti;rsssf:arg2-00:1116;
+1999/00;2001-04-06;Cipolletti;2-2;Aldosivi;rsssf:arg2-00:1120;
+1999/00;2001-04-06;San Martín de Tucumán;1-2;Atlético Rafaela;rsssf:arg2-00:1122;
+1999/00;2001-04-06;Juventud Antoniana;0-1;San Martín de San Juan;rsssf:arg2-00:1124;
+1999/00;2001-04-06;Almirante Brown de Arrecifes;2-3;Olimpo;rsssf:arg2-00:1126;
+1999/00;2001-04-06;Godoy Cruz;0-2;Independiente Rivadavia;rsssf:arg2-00:1128;
+1999/00;2001-04-06;Villa Mitre;2-1;Gimnasia y Tiro;rsssf:arg2-00:1130;
+1999/00;2001-04-06;San Martín de Mendoza;2-1;Atlético Tucumán;rsssf:arg2-00:1132;
+1999/00;2001-04-06;Gimnasia de Concepción del Uruguay;1-0;Racing de Córdoba;rsssf:arg2-00:1134;
+1999/00;2001-04-13;Gimnasia y Tiro;1-2;San Martín de Mendoza;rsssf:arg2-00:1138;
+1999/00;2001-04-13;Atlético Rafaela;3-1;Juventud Antoniana;rsssf:arg2-00:1140;
+1999/00;2001-04-13;Aldosivi;1-1;Racing de Córdoba;rsssf:arg2-00:1142;
+1999/00;2001-04-13;Cipolletti;0-0;San Martín de Tucumán;rsssf:arg2-00:1144;
+1999/00;2001-04-13;Atlético Tucumán;2-2;Gimnasia de Concepción del Uruguay;rsssf:arg2-00:1145;
+1999/00;2001-04-13;Olimpo;2-1;Godoy Cruz;rsssf:arg2-00:1147;
+1999/00;2001-04-13;San Martín de San Juan;1-0;Almirante Brown de Arrecifes;rsssf:arg2-00:1149;
+1999/00;2001-04-13;Independiente Rivadavia;3-1;Villa Mitre;rsssf:arg2-00:1151;
+1999/00;2001-04-20;Racing de Córdoba;4-3;Atlético Tucumán;rsssf:arg2-00:1155;
+1999/00;2001-04-20;Almirante Brown de Arrecifes;2-0;Atlético Rafaela;rsssf:arg2-00:1157;
+1999/00;2001-04-20;Godoy Cruz;6-1;San Martín de San Juan;rsssf:arg2-00:1159;
+1999/00;2001-04-20;San Martín de Tucumán;0-0;Aldosivi;rsssf:arg2-00:1161;
+1999/00;2001-04-20;Juventud Antoniana;2-0;Cipolletti;rsssf:arg2-00:1162;
+1999/00;2001-04-20;Gimnasia de Concepción del Uruguay;2-1;Gimnasia y Tiro;rsssf:arg2-00:1164;
+1999/00;2001-04-20;San Martín de Mendoza;1-2;Independiente Rivadavia;rsssf:arg2-00:1166;
+1999/00;2001-04-20;Villa Mitre;2-2;Olimpo;rsssf:arg2-00:1168;
+1999/00;2001-05-06;San Martín de San Juan;2-1;Villa Mitre;rsssf:arg2-00:1172;
+1999/00;2001-05-06;Olimpo;1-0;San Martín de Mendoza;rsssf:arg2-00:1174;
+1999/00;2001-05-06;Independiente Rivadavia;1-0;Gimnasia de Concepción del Uruguay;rsssf:arg2-00:1176;
+1999/00;2001-05-06;Atlético Rafaela;2-1;Godoy Cruz;rsssf:arg2-00:1178;
+1999/00;2001-05-06;Aldosivi;2-0;Atlético Tucumán;rsssf:arg2-00:1180;
+1999/00;2001-05-06;San Martín de Tucumán;1-4;Juventud Antoniana;rsssf:arg2-00:1182;
+1999/00;2001-05-06;Cipolletti;0-0;Almirante Brown de Arrecifes;rsssf:arg2-00:1184;
+1999/00;2001-05-06;Gimnasia y Tiro;1-3;Racing de Córdoba;rsssf:arg2-00:1185;
+1999/00;2001-05-11;Atlético Tucumán;1-1;Gimnasia y Tiro;rsssf:arg2-00:1189;
+1999/00;2001-05-11;Racing de Córdoba;1-0;Independiente Rivadavia;rsssf:arg2-00:1191;
+1999/00;2001-05-11;Almirante Brown de Arrecifes;1-0;San Martín de Tucumán;rsssf:arg2-00:1193;
+1999/00;2001-05-11;Godoy Cruz;3-0;Cipolletti;rsssf:arg2-00:1195;
+1999/00;2001-05-11;Juventud Antoniana;2-1;Aldosivi;rsssf:arg2-00:1197;
+1999/00;2001-05-11;Gimnasia de Concepción del Uruguay;2-0;Olimpo;rsssf:arg2-00:1199;
+1999/00;2001-05-11;San Martín de Mendoza;1-0;San Martín de San Juan;rsssf:arg2-00:1201;
+1999/00;2001-05-11;Villa Mitre;2-3;Atlético Rafaela;rsssf:arg2-00:1203;
+1999/00;2001-05-18;Atlético Rafaela;1-0;San Martín de Mendoza;rsssf:arg2-00:1207;
+1999/00;2001-05-18;Aldosivi;1-0;Gimnasia y Tiro;rsssf:arg2-00:1209;
+1999/00;2001-05-18;Independiente Rivadavia;2-1;Atlético Tucumán;rsssf:arg2-00:1211;
+1999/00;2001-05-18;Olimpo;1-1;Racing de Córdoba;rsssf:arg2-00:1213;
+1999/00;2001-05-18;San Martín de San Juan;1-1;Gimnasia de Concepción del Uruguay;rsssf:arg2-00:1215;
+1999/00;2001-05-18;Cipolletti;0-0;Villa Mitre;rsssf:arg2-00:1217;
+1999/00;2001-05-18;San Martín de Tucumán;0-2;Godoy Cruz;rsssf:arg2-00:1218;
+1999/00;2001-05-18;Juventud Antoniana;0-2;Almirante Brown de Arrecifes;rsssf:arg2-00:1220;
+1999/00;2001-05-27;Almirante Brown de Arrecifes;2-1;Aldosivi;rsssf:arg2-00:1224;
+1999/00;2001-05-27;Godoy Cruz;2-0;Juventud Antoniana;rsssf:arg2-00:1226;
+1999/00;2001-05-27;Villa Mitre;1-0;San Martín de Tucumán;rsssf:arg2-00:1228;
+1999/00;2001-05-27;San Martín de Mendoza;3-0;Cipolletti;rsssf:arg2-00:1230;
+1999/00;2001-05-27;Gimnasia de Concepción del Uruguay;1-1;Atlético Rafaela;rsssf:arg2-00:1232;
+1999/00;2001-05-27;Racing de Córdoba;1-1;San Martín de San Juan;rsssf:arg2-00:1234;
+1999/00;2001-05-27;Atlético Tucumán;3-1;Olimpo;rsssf:arg2-00:1236;
+1999/00;2001-05-27;Gimnasia y Tiro;0-2;Independiente Rivadavia;rsssf:arg2-00:1238;
+1999/00;2001-06-25;Independiente Rivadavia;0-0;Los Andes;rsssf:arg2-00:1328;
+1999/00;2001-06-25;Juventud Antoniana;4-3;Almagro;rsssf:arg2-00:1329;
+1999/00;2001-06-25;Arsenal de Sarandí;1-1;San Martín de San Juan;rsssf:arg2-00:1331;
+1999/00;2001-06-25;Banfield;1-0;Gimnasia de Concepción del Uruguay;rsssf:arg2-00:1333;
+1999/00;2001-06-25;San Martín de San Juan;1-2;Arsenal de Sarandí;rsssf:arg2-00:1337;
+1999/00;2001-06-25;Los Andes;2-0;Independiente Rivadavia;rsssf:arg2-00:1339;
+1999/00;2001-06-25;Gimnasia de Concepción del Uruguay;1-1;Banfield;rsssf:arg2-00:1341;
+1999/00;2001-06-25;Almagro;4-0;Juventud Antoniana;rsssf:arg2-00:1343;Agg: 7-4 Abandoned at 86'due to incidents - score allowed to stand
+1999/00;2001-06-25;Arsenal de Sarandí;1-1;Atlético Rafaela;rsssf:arg2-00:1350;
+1999/00;2001-06-25;Almagro;0-0;Los Andes;rsssf:arg2-00:1352;
+1999/00;2001-06-25;Banfield;5-2;San Martín de Mendoza;rsssf:arg2-00:1353;
+1999/00;2001-06-25;Atlético Rafaela;2-0;Arsenal de Sarandí;rsssf:arg2-00:1357;
+1999/00;2001-06-25;San Martín de Mendoza;1-1;Banfield;rsssf:arg2-00:1359;
+1999/00;2001-06-25;Los Andes;1-0;Almagro;rsssf:arg2-00:1361;
+1999/00;2001-06-28;Banfield;0-0;Los Andes;rsssf:arg2-00:1367;
+1999/00;2001-06-28;Atlético Rafaela;1-1;Quilmes;rsssf:arg2-00:1368;
+1999/00;2001-06-28;Los Andes;2-0;Banfield;rsssf:arg2-00:1372;Abandoned at 89' due to incidents - score allowed to stand
+1999/00;2001-06-28;Quilmes;0-0;Atlético Rafaela;rsssf:arg2-00:1375;Agg: 1-1 - Quilmes qualified on better record
+1999/00;2001-07-08;Los Andes;2-0;Quilmes;rsssf:arg2-00:1380;
+1999/00;2001-07-16;Quilmes;1-1;Los Andes;rsssf:arg2-00:1384;
+1999/00;2001-07-20;Quilmes;3-1;Belgrano;rsssf:arg2-00:1396;
+1999/00;2001-07-20;Almagro;1-0;Instituto;rsssf:arg2-00:1398;
+1999/00;2001-07-23;Belgrano;3-1;Quilmes;rsssf:arg2-00:1402;Agg: 3-3 - Belgrano qualified on better record
+1999/00;2001-07-23;Instituto;1-1;Almagro;rsssf:arg2-00:1404;
+1999/00;2001-05-27;Quilmes;2-0;Atlético Rafaela;rsssf:arg2-00:1300;
+1999/00;2001-05-27;San Martín de Mendoza;1-2;Huracán;rsssf:arg2-00:1302;
+1999/00;2001-05-27;Huracán;0-1;San Martín de Mendoza;rsssf:arg2-00:1306;Agg: 2-2 - Huracán qualified on better record
+1999/00;2001-05-27;Atlético Rafaela;0-0;Quilmes;rsssf:arg2-00:1308;
+1999/00;2001-06-17;Quilmes;0-1;Huracán;rsssf:arg2-00:1313;
+1999/00;2001-06-25;Huracán;1-1;Quilmes;rsssf:arg2-00:1317;
+2000/01;2001-09-20;Instituto;4-0;Gimnasia de Jujuy;rsssf:arg2-01:497;
+2000/01;2001-09-02;Independiente Rivadavia;1-2;Almirante Brown de Arrecifes;rsssf:arg2-01:547;
+2000/01;2001-09-02;San Martín de San Juan;1-1;Atlético Rafaela;rsssf:arg2-01:549;
+2000/01;2001-09-03;Gimnasia de Jujuy;2-0;San Martín de Mendoza;rsssf:arg2-01:552;
+2000/01;2001-09-03;Atlético Tucumán;2-0;General Paz Juniors;rsssf:arg2-01:554;
+2000/01;2001-09-03;Racing de Córdoba;0-0;San Martín de Tucumán;rsssf:arg2-01:556;
+2000/01;2001-09-03;Gimnasia de Concepción del Uruguay;2-0;Godoy Cruz;rsssf:arg2-01:557;
+2000/01;2001-09-03;Juventud Antoniana;2-0;Olimpo;rsssf:arg2-01:559;
+2000/01;2001-09-07;Almirante Brown de Arrecifes;4-2;Gimnasia de Jujuy;rsssf:arg2-01:565;
+2000/01;2001-09-09;Atlético Rafaela;0-3;Gimnasia de Concepción del Uruguay;rsssf:arg2-01:568;
+2000/01;2001-09-09;Godoy Cruz;2-1;Racing de Córdoba;rsssf:arg2-01:570;
+2000/01;2001-09-10;San Martín de Tucumán;0-0;Atlético Tucumán;rsssf:arg2-01:573;
+2000/01;2001-09-10;General Paz Juniors;1-1;Independiente Rivadavia;rsssf:arg2-01:574;
+2000/01;2001-09-10;San Martín de Mendoza;1-0;Instituto;rsssf:arg2-01:576;
+2000/01;2001-09-10;Cipolletti;2-0;Villa Mitre;rsssf:arg2-01:578;
+2000/01;2001-09-11;Olimpo;3-1;San Martín de San Juan;rsssf:arg2-01:581;
+2000/01;2001-09-14;Independiente Rivadavia;3-0;San Martín de Tucumán;rsssf:arg2-01:587;
+2000/01;2001-09-15;Instituto;3-1;Almirante Brown de Arrecifes;rsssf:arg2-01:590;
+2000/01;2001-09-16;Gimnasia de Jujuy;3-1;General Paz Juniors;rsssf:arg2-01:593;
+2000/01;2001-09-16;Villa Mitre;2-1;San Martín de Mendoza;rsssf:arg2-01:595;
+2000/01;2001-09-16;Atlético Tucumán;1-1;Godoy Cruz;rsssf:arg2-01:597;
+2000/01;2001-09-16;Racing de Córdoba;2-0;Atlético Rafaela;rsssf:arg2-01:599;
+2000/01;2001-09-16;Gimnasia de Concepción del Uruguay;2-1;Olimpo;rsssf:arg2-01:601;
+2000/01;2001-09-16;San Martín de San Juan;1-0;Juventud Antoniana;rsssf:arg2-01:603;
+2000/01;2001-09-21;Juventud Antoniana;2-0;Gimnasia de Concepción del Uruguay;rsssf:arg2-01:609;
+2000/01;2001-09-22;Almirante Brown de Arrecifes;1-1;Villa Mitre;rsssf:arg2-01:612;
+2000/01;2001-09-22;Atlético Rafaela;1-2;Atlético Tucumán;rsssf:arg2-01:614;
+2000/01;2001-09-23;Godoy Cruz;1-0;Independiente Rivadavia;rsssf:arg2-01:617;
+2000/01;2001-09-23;San Martín de Tucumán;3-0;Gimnasia de Jujuy;rsssf:arg2-01:619;
+2000/01;2001-09-23;General Paz Juniors;0-0;Instituto;rsssf:arg2-01:621;
+2000/01;2001-09-24;Olimpo;1-0;Racing de Córdoba;rsssf:arg2-01:623;
+2000/01;2001-09-24;San Martín de Mendoza;4-1;Cipolletti;rsssf:arg2-01:625;
+2000/01;2001-09-27;Cipolletti;2-2;Almirante Brown de Arrecifes;rsssf:arg2-01:631;
+2000/01;2001-09-27;Villa Mitre;0-2;General Paz Juniors;rsssf:arg2-01:633;
+2000/01;2001-09-27;Instituto;2-1;San Martín de Tucumán;rsssf:arg2-01:635;
+2000/01;2001-09-27;Gimnasia de Jujuy;0-1;Godoy Cruz;rsssf:arg2-01:637;
+2000/01;2001-09-27;Independiente Rivadavia;2-0;Atlético Rafaela;rsssf:arg2-01:639;
+2000/01;2001-09-27;Atlético Tucumán;1-1;Olimpo;rsssf:arg2-01:641;
+2000/01;2001-09-27;Racing de Córdoba;2-0;Juventud Antoniana;rsssf:arg2-01:643;
+2000/01;2001-09-27;Gimnasia de Concepción del Uruguay;3-1;San Martín de San Juan;rsssf:arg2-01:645;
+2000/01;2001-10-01;San Martín de San Juan;1-0;Racing de Córdoba;rsssf:arg2-01:651;
+2000/01;2001-10-01;Juventud Antoniana;0-3;Atlético Tucumán;rsssf:arg2-01:653;
+2000/01;2001-10-01;Olimpo;2-0;Independiente Rivadavia;rsssf:arg2-01:655;
+2000/01;2001-10-01;Atlético Rafaela;0-0;Gimnasia de Jujuy;rsssf:arg2-01:657;
+2000/01;2001-10-01;Godoy Cruz;0-0;Instituto;rsssf:arg2-01:658;
+2000/01;2001-10-01;San Martín de Tucumán;1-0;Villa Mitre;rsssf:arg2-01:659;
+2000/01;2001-10-01;General Paz Juniors;1-1;Cipolletti;rsssf:arg2-01:661;
+2000/01;2001-10-01;Almirante Brown de Arrecifes;0-0;San Martín de Mendoza;rsssf:arg2-01:663;
+2000/01;2001-10-05;Racing de Córdoba;1-1;Gimnasia de Concepción del Uruguay;rsssf:arg2-01:668;
+2000/01;2001-10-06;Instituto;2-1;Atlético Rafaela;rsssf:arg2-01:671;
+2000/01;2001-10-06;Atlético Tucumán;2-1;San Martín de San Juan;rsssf:arg2-01:673;
+2000/01;2001-10-08;San Martín de Mendoza;2-1;General Paz Juniors;rsssf:arg2-01:676;
+2000/01;2001-10-08;Cipolletti;1-1;San Martín de Tucumán;rsssf:arg2-01:678;
+2000/01;2001-10-08;Villa Mitre;2-0;Godoy Cruz;rsssf:arg2-01:680;
+2000/01;2001-10-08;Gimnasia de Jujuy;3-0;Olimpo;rsssf:arg2-01:682;
+2000/01;2001-10-08;Independiente Rivadavia;4-0;Juventud Antoniana;rsssf:arg2-01:684;
+2000/01;2001-10-12;Juventud Antoniana;1-0;Gimnasia de Jujuy;rsssf:arg2-01:690;
+2000/01;2001-10-13;Olimpo;1-2;Instituto;rsssf:arg2-01:693;
+2000/01;2001-10-13;Atlético Rafaela;3-1;Villa Mitre;rsssf:arg2-01:695;
+2000/01;2001-10-13;San Martín de Tucumán;1-2;San Martín de Mendoza;rsssf:arg2-01:697;
+2000/01;2001-10-14;San Martín de San Juan;1-0;Independiente Rivadavia;rsssf:arg2-01:700;
+2000/01;2001-10-14;Godoy Cruz;2-1;Cipolletti;rsssf:arg2-01:702;
+2000/01;2001-10-14;General Paz Juniors;1-2;Almirante Brown de Arrecifes;rsssf:arg2-01:704;
+2000/01;2001-10-15;Gimnasia de Concepción del Uruguay;1-0;Atlético Tucumán;rsssf:arg2-01:707;
+2000/01;2001-10-19;Atlético Tucumán;1-1;Racing de Córdoba;rsssf:arg2-01:713;
+2000/01;2001-10-20;Instituto;6-1;Juventud Antoniana;rsssf:arg2-01:716;
+2000/01;2001-10-20;Independiente Rivadavia;1-1;Gimnasia de Concepción del Uruguay;rsssf:arg2-01:718;
+2000/01;2001-10-20;Almirante Brown de Arrecifes;2-0;San Martín de Tucumán;rsssf:arg2-01:720;
+2000/01;2001-10-20;Cipolletti;0-2;Atlético Rafaela;rsssf:arg2-01:722;
+2000/01;2001-10-21;Gimnasia de Jujuy;0-0;San Martín de San Juan;rsssf:arg2-01:725;
+2000/01;2001-10-22;San Martín de Mendoza;4-1;Godoy Cruz;rsssf:arg2-01:727;
+2000/01;2001-10-22;Villa Mitre;1-0;Olimpo;rsssf:arg2-01:729;
+2000/01;2001-10-25;Racing de Córdoba;2-1;Independiente Rivadavia;rsssf:arg2-01:735;
+2000/01;2001-10-25;Gimnasia de Concepción del Uruguay;0-1;Gimnasia de Jujuy;rsssf:arg2-01:737;
+2000/01;2001-10-25;San Martín de San Juan;0-1;Instituto;rsssf:arg2-01:739;
+2000/01;2001-10-25;Juventud Antoniana;1-0;Villa Mitre;rsssf:arg2-01:741;
+2000/01;2001-10-25;Olimpo;2-0;Cipolletti;rsssf:arg2-01:743;
+2000/01;2001-10-25;Atlético Rafaela;1-1;San Martín de Mendoza;rsssf:arg2-01:745;
+2000/01;2001-10-25;Godoy Cruz;3-1;Almirante Brown de Arrecifes;rsssf:arg2-01:747;
+2000/01;2001-10-25;San Martín de Tucumán;3-1;General Paz Juniors;rsssf:arg2-01:749;
+2000/01;2001-10-29;General Paz Juniors;1-0;Godoy Cruz;rsssf:arg2-01:755;
+2000/01;2001-10-29;Almirante Brown de Arrecifes;2-0;Atlético Rafaela;rsssf:arg2-01:757;
+2000/01;2001-10-29;San Martín de Mendoza;1-0;Olimpo;rsssf:arg2-01:759;
+2000/01;2001-10-29;Cipolletti;0-1;Juventud Antoniana;rsssf:arg2-01:761;
+2000/01;2001-10-29;Villa Mitre;2-0;San Martín de San Juan;rsssf:arg2-01:763;
+2000/01;2001-10-29;Instituto;4-0;Gimnasia de Concepción del Uruguay;rsssf:arg2-01:765;
+2000/01;2001-10-29;Gimnasia de Jujuy;1-1;Racing de Córdoba;rsssf:arg2-01:767;
+2000/01;2001-10-29;Independiente Rivadavia;4-0;Atlético Tucumán;rsssf:arg2-01:769;
+2000/01;2001-11-02;Godoy Cruz;0-1;San Martín de Tucumán;rsssf:arg2-01:775;
+2000/01;2001-11-03;Atlético Tucumán;0-2;Gimnasia de Jujuy;rsssf:arg2-01:778;
+2000/01;2001-11-03;San Martín de San Juan;4-1;Cipolletti;rsssf:arg2-01:780;
+2000/01;2001-11-04;Racing de Córdoba;0-2;Instituto;rsssf:arg2-01:783;
+2000/01;2001-11-04;Atlético Rafaela;0-0;General Paz Juniors;rsssf:arg2-01:785;
+2000/01;2001-11-04;Gimnasia de Concepción del Uruguay;0-1;Villa Mitre;rsssf:arg2-01:786;
+2000/01;2001-11-04;Juventud Antoniana;2-2;San Martín de Mendoza;rsssf:arg2-01:788;
+2000/01;2001-11-04;Olimpo;1-2;Almirante Brown de Arrecifes;rsssf:arg2-01:790;
+2000/01;2001-11-09;Almirante Brown de Arrecifes;1-1;Juventud Antoniana;rsssf:arg2-01:796;
+2000/01;2001-11-10;San Martín de Tucumán;0-1;Atlético Rafaela;rsssf:arg2-01:799;
+2000/01;2001-11-10;General Paz Juniors;3-1;Olimpo;rsssf:arg2-01:801;
+2000/01;2001-11-10;San Martín de Mendoza;1-0;San Martín de San Juan;rsssf:arg2-01:803;
+2000/01;2001-11-10;Cipolletti;1-1;Gimnasia de Concepción del Uruguay;rsssf:arg2-01:805;
+2000/01;2001-11-10;Villa Mitre;5-1;Racing de Córdoba;rsssf:arg2-01:807;
+2000/01;2001-11-10;Instituto;2-0;Atlético Tucumán;rsssf:arg2-01:809;
+2000/01;2001-11-10;Gimnasia de Jujuy;1-0;Independiente Rivadavia;rsssf:arg2-01:811;
+2000/01;2001-11-16;Gimnasia de Concepción del Uruguay;1-0;San Martín de Mendoza;rsssf:arg2-01:817;
+2000/01;2001-11-17;Atlético Tucumán;3-1;Villa Mitre;rsssf:arg2-01:820;
+2000/01;2001-11-17;Racing de Córdoba;3-1;Cipolletti;rsssf:arg2-01:822;
+2000/01;2001-11-17;San Martín de San Juan;1-1;Almirante Brown de Arrecifes;rsssf:arg2-01:824;
+2000/01;2001-11-17;Juventud Antoniana;0-0;General Paz Juniors;rsssf:arg2-01:826;
+2000/01;2001-11-19;Olimpo;2-2;San Martín de Tucumán;rsssf:arg2-01:828;
+2000/01;2001-11-19;Independiente Rivadavia;1-3;Instituto;rsssf:arg2-01:830;
+2000/01;2001-11-19;Atlético Rafaela;3-2;Godoy Cruz;rsssf:arg2-01:832;
+2000/01;2001-11-26;Olimpo;3-2;Godoy Cruz;rsssf:arg2-01:838;
+2000/01;2001-11-26;Juventud Antoniana;2-1;San Martín de Tucumán;rsssf:arg2-01:840;
+2000/01;2001-11-26;San Martín de San Juan;2-2;General Paz Juniors;rsssf:arg2-01:842;
+2000/01;2001-11-26;Gimnasia de Concepción del Uruguay;4-1;Almirante Brown de Arrecifes;rsssf:arg2-01:844;
+2000/01;2001-11-26;Racing de Córdoba;4-2;San Martín de Mendoza;rsssf:arg2-01:846;
+2000/01;2001-11-26;Atlético Tucumán;2-0;Cipolletti;rsssf:arg2-01:848;
+2000/01;2001-11-26;Independiente Rivadavia;1-0;Villa Mitre;rsssf:arg2-01:850;
+2000/01;2001-11-26;Gimnasia de Jujuy;0-0;Instituto;rsssf:arg2-01:852;
+2000/01;2001-11-30;Atlético Rafaela;2-1;Olimpo;rsssf:arg2-01:857;
+2000/01;2001-12-01;Godoy Cruz;2-1;Juventud Antoniana;rsssf:arg2-01:860;
+2000/01;2001-12-02;Cipolletti;1-1;Independiente Rivadavia;rsssf:arg2-01:863;
+2000/01;2001-12-03;Villa Mitre;-;Gimnasia de Jujuy;rsssf:arg2-01:866;abandonado ou suspenso; não vale na tabela; Abandoned 1-0 at 77' because of inci
+2000/01;2001-12-03;San Martín de Mendoza;0-1;Atlético Tucumán;rsssf:arg2-01:868;
+2000/01;2001-12-03;Almirante Brown de Arrecifes;0-0;Racing de Córdoba;rsssf:arg2-01:870;
+2000/01;2001-12-03;General Paz Juniors;0-4;Gimnasia de Concepción del Uruguay;rsssf:arg2-01:871;decidido fora de campo; Abandoned 2-4 at 85' because of incidents; Britos, Ríos 
+2000/01;2001-12-03;San Martín de Tucumán;0-1;San Martín de San Juan;rsssf:arg2-01:873;
+2000/01;2002-03-06;Villa Mitre;1-0;Gimnasia de Jujuy;rsssf:arg2-01:876;Remaining 13 minutes; jogo repetido (o primeiro foi suspenso)
+2000/01;2002-12-07;Instituto;7-0;Villa Mitre;rsssf:arg2-01:882;
+2000/01;2002-12-08;Atlético Tucumán;1-3;Almirante Brown de Arrecifes;rsssf:arg2-01:885;
+2000/01;2002-12-08;Independiente Rivadavia;2-2;San Martín de Mendoza;rsssf:arg2-01:887;
+2000/01;2002-12-09;Gimnasia de Concepción del Uruguay;2-0;San Martín de Tucumán;rsssf:arg2-01:890;
+2000/01;2002-12-10;Juventud Antoniana;0-0;Atlético Rafaela;rsssf:arg2-01:893;
+2000/01;2002-12-10;San Martín de San Juan;2-0;Godoy Cruz;rsssf:arg2-01:894;
+2000/01;2002-12-10;Racing de Córdoba;2-0;General Paz Juniors;rsssf:arg2-01:896;
+2000/01;2002-12-10;Gimnasia de Jujuy;4-0;Cipolletti;rsssf:arg2-01:898;
+2000/01;2002-12-14;Godoy Cruz;2-2;Gimnasia de Concepción del Uruguay;rsssf:arg2-01:904;
+2000/01;2002-12-15;Olimpo;3-2;Juventud Antoniana;rsssf:arg2-01:907;
+2000/01;2002-12-15;San Martín de Mendoza;3-2;Gimnasia de Jujuy;rsssf:arg2-01:909;
+2000/01;2002-12-15;General Paz Juniors;1-3;Atlético Tucumán;rsssf:arg2-01:911;
+2000/01;2002-12-15;San Martín de Tucumán;5-0;Racing de Córdoba;rsssf:arg2-01:913;
+2000/01;2002-12-16;Cipolletti;0-4;Instituto;rsssf:arg2-01:916;
+2000/01;2002-12-17;Almirante Brown de Arrecifes;3-1;Independiente Rivadavia;rsssf:arg2-01:919;
+2000/01;2002-12-17;Atlético Rafaela;2-4;San Martín de San Juan;rsssf:arg2-01:921;
+2000/01;2002-02-01;San Martín de San Juan;3-0;Olimpo;rsssf:arg2-01:927;
+2000/01;2002-02-02;Villa Mitre;2-2;Cipolletti;rsssf:arg2-01:930;
+2000/01;2002-02-03;Instituto;3-1;San Martín de Mendoza;rsssf:arg2-01:933;
+2000/01;2002-02-03;Racing de Córdoba;1-0;Godoy Cruz;rsssf:arg2-01:935;
+2000/01;2002-02-04;Gimnasia de Concepción del Uruguay;0-1;Atlético Rafaela;rsssf:arg2-01:938;
+2000/01;2002-02-04;Atlético Tucumán;2-1;San Martín de Tucumán;rsssf:arg2-01:940;
+2000/01;2002-02-04;Independiente Rivadavia;1-2;General Paz Juniors;rsssf:arg2-01:942;
+2000/01;2002-02-04;Gimnasia de Jujuy;0-1;Almirante Brown de Arrecifes;rsssf:arg2-01:944;
+2000/01;2002-02-08;Almirante Brown de Arrecifes;3-2;Instituto;rsssf:arg2-01:950;
+2000/01;2002-02-09;Olimpo;2-2;Gimnasia de Concepción del Uruguay;rsssf:arg2-01:953;
+2000/01;2002-02-10;Atlético Rafaela;3-2;Racing de Córdoba;rsssf:arg2-01:956;
+2000/01;2002-02-10;General Paz Juniors;1-0;Gimnasia de Jujuy;rsssf:arg2-01:958;
+2000/01;2002-02-10;Godoy Cruz;0-0;Atlético Tucumán;rsssf:arg2-01:960;
+2000/01;2002-02-11;San Martín de Tucumán;2-0;Independiente Rivadavia;rsssf:arg2-01:962;
+2000/01;2002-02-11;Juventud Antoniana;1-2;San Martín de San Juan;rsssf:arg2-01:964;
+2000/01;2002-02-11;San Martín de Mendoza;4-2;Villa Mitre;rsssf:arg2-01:966;
+2000/01;2002-02-15;Gimnasia de Concepción del Uruguay;1-0;Juventud Antoniana;rsssf:arg2-01:972;
+2000/01;2002-02-16;Racing de Córdoba;1-0;Olimpo;rsssf:arg2-01:975;
+2000/01;2002-02-16;Gimnasia de Jujuy;2-1;San Martín de Tucumán;rsssf:arg2-01:977;
+2000/01;2002-02-16;Villa Mitre;2-2;Almirante Brown de Arrecifes;rsssf:arg2-01:979;
+2000/01;2002-02-16;Instituto;0-0;General Paz Juniors;rsssf:arg2-01:981;
+2000/01;2002-02-16;Atlético Tucumán;1-2;Atlético Rafaela;rsssf:arg2-01:982;
+2000/01;2002-02-16;Cipolletti;0-1;San Martín de Mendoza;rsssf:arg2-01:984;
+2000/01;2002-02-16;Independiente Rivadavia;2-2;Godoy Cruz;rsssf:arg2-01:986;
+2000/01;2002-02-21;Almirante Brown de Arrecifes;4-1;Cipolletti;rsssf:arg2-01:992;
+2000/01;2002-02-21;General Paz Juniors;3-4;Villa Mitre;rsssf:arg2-01:994;
+2000/01;2002-02-21;Atlético Rafaela;1-2;Independiente Rivadavia;rsssf:arg2-01:996;
+2000/01;2002-02-21;Olimpo;3-1;Atlético Tucumán;rsssf:arg2-01:998;
+2000/01;2002-02-21;San Martín de Tucumán;0-1;Instituto;rsssf:arg2-01:1000;Amato
+2000/01;2002-02-21;Godoy Cruz;1-1;Gimnasia de Jujuy;rsssf:arg2-01:1001;
+2000/01;2002-02-21;Juventud Antoniana;2-3;Racing de Córdoba;rsssf:arg2-01:1003;
+2000/01;2002-02-21;San Martín de San Juan;4-0;Gimnasia de Concepción del Uruguay;rsssf:arg2-01:1005;
+2000/01;2002-02-25;San Martín de Mendoza;0-0;Almirante Brown de Arrecifes;rsssf:arg2-01:1011;
+2000/01;2002-02-25;Racing de Córdoba;2-1;San Martín de San Juan;rsssf:arg2-01:1012;
+2000/01;2002-02-25;Villa Mitre;2-1;San Martín de Tucumán;rsssf:arg2-01:1014;
+2000/01;2002-02-25;Gimnasia de Jujuy;1-0;Atlético Rafaela;rsssf:arg2-01:1016;
+2000/01;2002-02-25;Instituto;2-0;Godoy Cruz;rsssf:arg2-01:1018;
+2000/01;2002-02-25;Atlético Tucumán;4-1;Juventud Antoniana;rsssf:arg2-01:1020;
+2000/01;2002-02-25;Cipolletti;2-1;General Paz Juniors;rsssf:arg2-01:1022;
+2000/01;2002-02-25;Independiente Rivadavia;2-0;Olimpo;rsssf:arg2-01:1024;
+2000/01;2002-03-01;San Martín de San Juan;1-1;Atlético Tucumán;rsssf:arg2-01:1030;
+2000/01;2002-03-02;San Martín de Tucumán;2-3;Cipolletti;rsssf:arg2-01:1033;
+2000/01;2002-03-02;Godoy Cruz;3-2;Villa Mitre;rsssf:arg2-01:1035;
+2000/01;2002-03-03;Juventud Antoniana;1-0;Independiente Rivadavia;rsssf:arg2-01:1038;
+2000/01;2002-03-03;General Paz Juniors;2-2;San Martín de Mendoza;rsssf:arg2-01:1040;
+2000/01;2002-03-03;Gimnasia de Concepción del Uruguay;2-1;Racing de Córdoba;rsssf:arg2-01:1042;
+2000/01;2002-03-04;Atlético Rafaela;3-5;Instituto;rsssf:arg2-01:1045;
+2000/01;2002-03-04;Olimpo;1-2;Gimnasia de Jujuy;rsssf:arg2-01:1047;
+2000/01;2002-03-08;Almirante Brown de Arrecifes;1-0;General Paz Juniors;rsssf:arg2-01:1053;
+2000/01;2002-03-09;San Martín de Mendoza;0-1;San Martín de Tucumán;rsssf:arg2-01:1056;Abandoned at 90' because of incidents
+2000/01;2002-03-09;Cipolletti;2-4;Godoy Cruz;rsssf:arg2-01:1058;
+2000/01;2002-03-10;Villa Mitre;2-1;Atlético Rafaela;rsssf:arg2-01:1061;
+2000/01;2002-03-11;Instituto;2-0;Olimpo;rsssf:arg2-01:1064;
+2000/01;2002-03-11;Gimnasia de Jujuy;2-1;Juventud Antoniana;rsssf:arg2-01:1066;
+2000/01;2002-03-11;Atlético Tucumán;1-1;Gimnasia de Concepción del Uruguay;rsssf:arg2-01:1068;
+2000/01;2002-03-11;Independiente Rivadavia;1-1;San Martín de San Juan;rsssf:arg2-01:1070;
+2000/01;2002-03-15;Atlético Rafaela;7-1;Cipolletti;rsssf:arg2-01:1076;
+2000/01;2002-03-15;Gimnasia de Concepción del Uruguay;1-0;Independiente Rivadavia;rsssf:arg2-01:1078;
+2000/01;2002-03-16;San Martín de Tucumán;0-2;Almirante Brown de Arrecifes;rsssf:arg2-01:1081;
+2000/01;2002-03-16;Juventud Antoniana;0-0;Instituto;rsssf:arg2-01:1083;
+2000/01;2002-03-16;San Martín de San Juan;1-1;Gimnasia de Jujuy;rsssf:arg2-01:1084;
+2000/01;2002-03-16;Racing de Córdoba;2-1;Atlético Tucumán;rsssf:arg2-01:1086;Abandoned at 45' because Atl. Tucumán
+2000/01;2002-03-17;Godoy Cruz;1-1;San Martín de Mendoza;rsssf:arg2-01:1089;
+2000/01;2002-03-17;Olimpo;1-0;Villa Mitre;rsssf:arg2-01:1091;
+2000/01;2002-03-23;Atlético Rafaela;1-0;Almirante Brown de Arrecifes;rsssf:arg2-01:1097;
+2000/01;2002-03-25;Atlético Tucumán;0-0;Independiente Rivadavia;rsssf:arg2-01:1100;
+2000/01;2002-03-25;Olimpo;1-1;San Martín de Mendoza;rsssf:arg2-01:1101;
+2000/01;2002-03-25;Juventud Antoniana;3-2;Cipolletti;rsssf:arg2-01:1103;
+2000/01;2002-03-25;San Martín de San Juan;2-1;Villa Mitre;rsssf:arg2-01:1105;
+2000/01;2002-03-25;Racing de Córdoba;4-0;Gimnasia de Jujuy;rsssf:arg2-01:1107;
+2000/01;2002-03-25;Godoy Cruz;4-2;General Paz Juniors;rsssf:arg2-01:1109;
+2000/01;2002-03-25;Gimnasia de Concepción del Uruguay;1-1;Instituto;rsssf:arg2-01:1111;
+2000/01;2002-03-29;Almirante Brown de Arrecifes;0-2;Olimpo;rsssf:arg2-01:1117;
+2000/01;2002-03-30;Gimnasia de Jujuy;1-1;Atlético Tucumán;rsssf:arg2-01:1120;
+2000/01;2002-03-30;Cipolletti;1-1;San Martín de San Juan;rsssf:arg2-01:1122;
+2000/01;2002-03-30;San Martín de Mendoza;0-1;Juventud Antoniana;rsssf:arg2-01:1124;
+2000/01;2002-03-30;General Paz Juniors;1-2;Atlético Rafaela;rsssf:arg2-01:1126;
+2000/01;2002-03-30;San Martín de Tucumán;2-1;Godoy Cruz;rsssf:arg2-01:1128;
+2000/01;2002-03-31;Villa Mitre;1-3;Gimnasia de Concepción del Uruguay;rsssf:arg2-01:1131;
+2000/01;2002-03-31;Instituto;4-0;Racing de Córdoba;rsssf:arg2-01:1133;
+2000/01;2002-04-03;Gimnasia de Jujuy;1-1;Gimnasia de Concepción del Uruguay;rsssf:arg2-01:1139;
+2000/01;2002-04-03;Instituto;2-1;San Martín de San Juan;rsssf:arg2-01:1141;
+2000/01;2002-04-03;Villa Mitre;0-0;Juventud Antoniana;rsssf:arg2-01:1143;
+2000/01;2002-04-03;Cipolletti;2-1;Olimpo;rsssf:arg2-01:1144;
+2000/01;2002-04-03;San Martín de Mendoza;2-1;Atlético Rafaela;rsssf:arg2-01:1146;
+2000/01;2002-04-03;Almirante Brown de Arrecifes;2-2;Godoy Cruz;rsssf:arg2-01:1148;
+2000/01;2002-04-03;General Paz Juniors;3-2;San Martín de Tucumán;rsssf:arg2-01:1150;
+2000/01;2002-04-04;Independiente Rivadavia;3-0;Racing de Córdoba;rsssf:arg2-01:1153;
+2000/01;2002-04-07;Juventud Antoniana;0-0;Almirante Brown de Arrecifes;rsssf:arg2-01:1159;
+2000/01;2002-04-07;Atlético Rafaela;4-2;San Martín de Tucumán;rsssf:arg2-01:1160;
+2000/01;2002-04-07;Olimpo;2-3;General Paz Juniors;rsssf:arg2-01:1162;
+2000/01;2002-04-08;Atlético Tucumán;1-1;Instituto;rsssf:arg2-01:1165;
+2000/01;2002-04-08;San Martín de San Juan;1-2;San Martín de Mendoza;rsssf:arg2-01:1167;
+2000/01;2002-04-08;Racing de Córdoba;2-0;Villa Mitre;rsssf:arg2-01:1169;
+2000/01;2002-04-08;Gimnasia de Concepción del Uruguay;0-0;Cipolletti;rsssf:arg2-01:1171;
+2000/01;2002-04-08;Independiente Rivadavia;0-2;Gimnasia de Jujuy;rsssf:arg2-01:1172;
+2000/01;2002-04-12;Instituto;4-1;Independiente Rivadavia;rsssf:arg2-01:1178;
+2000/01;2002-04-14;Almirante Brown de Arrecifes;1-2;San Martín de San Juan;rsssf:arg2-01:1181;
+2000/01;2002-04-14;Villa Mitre;2-1;Atlético Tucumán;rsssf:arg2-01:1183;
+2000/01;2002-04-14;Godoy Cruz;4-2;Atlético Rafaela;rsssf:arg2-01:1185;
+2000/01;2002-04-15;San Martín de Tucumán;3-0;Olimpo;rsssf:arg2-01:1188;
+2000/01;2002-04-15;General Paz Juniors;1-2;Juventud Antoniana;rsssf:arg2-01:1190;
+2000/01;2002-04-15;Cipolletti;2-2;Racing de Córdoba;rsssf:arg2-01:1192;
+2000/01;2002-04-15;San Martín de Mendoza;3-0;Gimnasia de Concepción del Uruguay;rsssf:arg2-01:1194;
+2000/01;2002-04-19;Almirante Brown de Arrecifes;1-0;Arsenal de Sarandí;rsssf:arg2-01:1327;
+2000/01;2002-04-21;Central Córdoba de Rosario;4-0;Racing de Córdoba;rsssf:arg2-01:1330;
+2000/01;2002-04-21;Platense;1-0;San Martín de Mendoza;rsssf:arg2-01:1332;
+2000/01;2002-04-22;San Martín de San Juan;2-2;Nueva Chicago;rsssf:arg2-01:1335;
+2000/01;2002-04-26;Racing de Córdoba;2-1;Central Córdoba de Rosario;rsssf:arg2-01:1340;
+2000/01;2002-04-28;Arsenal de Sarandí;0-0;Almirante Brown de Arrecifes;rsssf:arg2-01:1343;
+2000/01;2002-04-28;Nueva Chicago;1-0;San Martín de San Juan;rsssf:arg2-01:1344;
+2000/01;2002-04-29;San Martín de Mendoza;-;Platense;rsssf:arg2-01:1347;abandonado ou suspenso; não vale na tabela; Abandoned 1-0 at 45' - Referee has i
+2000/01;2002-05-12;Nueva Chicago;0-1;Gimnasia de Concepción del Uruguay;rsssf:arg2-01:1356;
+2000/01;2002-05-12;Almirante Brown de Arrecifes;1-1;San Martín de Mendoza;rsssf:arg2-01:1358;
+2000/01;2002-05-13;Central Córdoba de Rosario;1-3;Instituto;rsssf:arg2-01:1361;
+2000/01;2002-05-17;Gimnasia de Concepción del Uruguay;0-2;Nueva Chicago;rsssf:arg2-01:1366;
+2000/01;2002-05-18;Instituto;3-1;Central Córdoba de Rosario;rsssf:arg2-01:1369;
+2000/01;2002-05-19;San Martín de Mendoza;2-2;Almirante Brown de Arrecifes;rsssf:arg2-01:1372;
+2000/01;2002-05-26;Nueva Chicago;1-0;Quilmes;rsssf:arg2-01:1380;
+2000/01;2002-05-27;San Martín de Mendoza;1-0;Instituto;rsssf:arg2-01:1383;
+2000/01;2002-05-30;Quilmes;0-0;Nueva Chicago;rsssf:arg2-01:1388;
+2000/01;2002-05-30;Instituto;3-1;San Martín de Mendoza;rsssf:arg2-01:1389;
+2000/01;2002-06-02;Nueva Chicago;1-0;Instituto;rsssf:arg2-01:1398;
+2000/01;2002-06-09;Instituto;2-3;Nueva Chicago;rsssf:arg2-01:1403;
+2000/01;2002-06-13;Quilmes;1-0;Belgrano;rsssf:arg2-01:1415;
+2000/01;2002-06-13;Instituto;0-0;Argentinos Juniors;rsssf:arg2-01:1417;
+2000/01;2002-06-16;Belgrano;1-0;Quilmes;rsssf:arg2-01:1420;
+2000/01;2002-06-16;Argentinos Juniors;1-1;Instituto;rsssf:arg2-01:1423;
+2000/01;2002-04-22;Gimnasia de Concepción del Uruguay;0-1;Quilmes;rsssf:arg2-01:1293;
+2000/01;2002-04-22;Banfield;2-2;Instituto;rsssf:arg2-01:1295;
+2000/01;2002-04-28;Quilmes;0-1;Gimnasia de Concepción del Uruguay;rsssf:arg2-01:1300;
+2000/01;2002-04-29;Instituto;1-2;Banfield;rsssf:arg2-01:1303;
+2000/01;2002-05-12;Banfield;2-1;Quilmes;rsssf:arg2-01:1310;
+2000/01;2002-05-20;Quilmes;2-4;Banfield;rsssf:arg2-01:1315;
+2016/17;2017-10-08;Nueva Chicago;2-0;All Boys;rsssf:arg2017:1436 espn:494858;República de Mataderos, Mataderos, C
+2016/17;2017-10-16;Juventud Unida de Gualeguaychú;1-1;Independiente Rivadavia;rsssf:arg2017:1466 espn:494841;De los Eucaliptos, Gualeguaychú, E
+2016/17;2017-10-16;Flandria;0-0;Ramón Santamarina;rsssf:arg2017:1467 espn:494835;Carlos V, Jáuregui José María, B
+2016/17;2017-10-28;Instituto;1-0;Almagro;rsssf:arg2017:1500 espn:494822;Monumental de Alta Córdoba Juan Domingo Perón, Córdoba, X
+2016/17;2017-10-30;Nueva Chicago;2-2;Boca Unidos;rsssf:arg2017:1510 espn:494813;República de Mataderos, Mataderos, C
+2016/17;2017-12-03;Brown de Adrogué;1-4;All Boys;rsssf:arg2017:1598 espn:494762;Lorenzo Arandilla, Adrogué, B
+2016/17;2017-12-03;Nueva Chicago;0-1;Gimnasia de Jujuy;rsssf:arg2017:1601 espn:494768;República de Mataderos, Mataderos, C
+2016/17;2017-12-03;Villa Dálmine;0-1;Almagro;rsssf:arg2017:1604 espn:494750;El Coliseo de Mitre y Puccini, Campana, B
+2016/17;2017-12-08;Almagro;0-1;Atlético Paraná;rsssf:arg2017:1615;abandoned at 0-1 in 90m, score stood on Feb 3,Tres de Febrero, José Ingenieros, 
+2016/17;2017-12-09;Independiente Rivadavia;1-0;Sportivo Estudiantes;rsssf:arg2017:1624 espn:494751;Bautista Gargantini, Mendoza, M
+2016/17;2018-04-01;Villa Dálmine;2-0;Los Andes;rsssf:arg2017:1723;El Coliseo de Mitre y Puccini, Campana, B
+2016/17;2018-06-27;Atlético Paraná;0-1;All Boys;rsssf:arg2017:1985;abandoned at 0-0 in 78m, awarded on Jul 14
+2019/20;2020-09-09;Ramón Santamarina;2-1;Brown de Adrogué;rsssf:arg2020:1829;Municipal General San Martín, Tandil, B
+2019/20;2020-09-14;Brown de Adrogué;0-3;Instituto;rsssf:arg2020:1832;Lorenzo Arandilla, Adrogué, B
+2019/20;2020-09-22;San Martín de Tucumán;2-0;Brown de Adrogué;rsssf:arg2020:1851;La Ciudadela, San Miguel de Tucumán, T
+2019/20;2020-09-30;Brown de Adrogué;1-1;Almagro;rsssf:arg2020:1867;Lorenzo Arandilla, Adrogué, B
+2019/20;2020-10-05;Villa Dálmine;1-2;Brown de Adrogué;rsssf:arg2020:1875;El Coliseo de Mitre y Puccini, Campana, B
+2019/20;2020-10-13;Brown de Adrogué;1-1;Sarmiento;rsssf:arg2020:1887;Lorenzo Arandilla, Adrogué, B
+2019/20;2020-10-21;Deportivo Riestra;1-0;Brown de Adrogué;rsssf:arg2020:1906;Guillermo Laza, Villa Soldati, C
+2019/20;2020-11-02;Brown de Adrogué;0-1;Chacarita Juniors;rsssf:arg2020:1912;Lorenzo Arandilla, Adrogué, B
+2019/20;2020-11-10;Brown de Adrogué;1-1;Gimnasia de Mendoza;rsssf:arg2020:1928;Lorenzo Arandilla, Adrogué, B
+2019/20;2020-11-17;Tigre;1-2;Brown de Adrogué;rsssf:arg2020:1943;Monumental de Victoria don José Dellagiovanna, Victoria, B
+2019/20;2020-11-23;Brown de Adrogué;0-0;Defensores de Belgrano;rsssf:arg2020:1950;Lorenzo Arandilla, Adrogué, B
+2019/20;2020-11-23;Deportivo Riestra;1-0;Atlético Rafaela;rsssf:arg2020:1952 espn:588826;Guillermo Laza, Villa Soldati, C
+2019/20;2020-12-01;Instituto;2-1;Almagro;rsssf:arg2020:1967 espn:588807;Juan Domingo Perón, Córdoba, X
+2019/20;2020-12-02;Quilmes;1-1;Brown de Adrogué;rsssf:arg2020:1972;Centenario Ciudad de Quilmes, Quilmes, B
+2019/20;2021-02-07;Atlético Rafaela;2-0;Brown de Adrogué;rsssf:arg2020:1994;Nuevo Monumental, Rafaela, S
+2019/20;2021-02-15;Brown de Adrogué;2-1;All Boys;rsssf:arg2020:2007;Lorenzo Arandilla, Adrogué, B
+2019/20;2021-02-21;Gimnasia de Jujuy;1-1;Brown de Adrogué;rsssf:arg2020:2019;23 de Agosto, San Salvador de Jujuy, Y
+2019/20;2021-02-29;Brown de Adrogué;0-0;Ramón Santamarina;rsssf:arg2020:2034;Lorenzo Arandilla, Adrogué, B
+2019/20;2021-03-08;Instituto;1-1;Brown de Adrogué;rsssf:arg2020:2053;Juan Domingo Perón, Córdoba, X
+2019/20;2021-03-15;Brown de Adrogué;1-0;San Martín de Tucumán;rsssf:arg2020:2061;Lorenzo Arandilla, Adrogué, B
+2020;2022-01-03;Defensores de Belgrano;2-0;Atlético Rafaela;rsssf:arg2020:2208;Juan Pasquale, Núñez, C
+2020;2022-01-03;Deportivo Riestra;0-0;San Martín de Tucumán;rsssf:arg2020:2209;Guillermo Laza, Villa Soldati, C
+2020;2022-11-28;Mitre de Santiago del Estero;0-0;Belgrano;rsssf:arg2020:2239;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2020;2022-12-06;Guillermo Brown;4-2;Mitre de Santiago del Estero;rsssf:arg2020:2247;Raúl Conti, Puerto Madryn, U
+2020;2022-12-14;Mitre de Santiago del Estero;1-1;Nueva Chicago;rsssf:arg2020:2254;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2020;2022-12-20;San Martín de San Juan;1-1;Mitre de Santiago del Estero;rsssf:arg2020:2261;Ingeniero Hilario Sánchez, San Juan, J
+2020;2022-12-27;Mitre de Santiago del Estero;2-2;Alvarado;rsssf:arg2020:2267;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2020;2022-01-02;Mitre de Santiago del Estero;1-1;Barracas Central;rsssf:arg2020:2270;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2020;2022-01-10;Independiente Rivadavia;0-1;Mitre de Santiago del Estero;rsssf:arg2020:2280;Bautista Gargantini, Mendoza, M
+2020;2022-11-28;Brown de Adrogué;0-0;All Boys;rsssf:arg2020:2293;Lorenzo Arandilla, Adrogué, B
+2020;2022-12-03;Chacarita Juniors;0-0;Brown de Adrogué;rsssf:arg2020:2299;Chacarita Juniors, General San Martín, B
+2020;2022-12-12;Brown de Adrogué;1-1;Instituto;rsssf:arg2020:2309;Lorenzo Arandilla, Adrogué, B
+2020;2022-12-19;Brown de Adrogué;0-1;Almagro;rsssf:arg2020:2314;Lorenzo Arandilla, Adrogué, B
+2020;2022-12-28;Ramón Santamarina;1-3;Brown de Adrogué;rsssf:arg2020:2324;Municipal General San Martín, Tandil, B
+2020;2022-01-03;Brown de Adrogué;2-1;Gimnasia de Jujuy;rsssf:arg2020:2330;Lorenzo Arandilla, Adrogué, B
+2020;2022-01-11;Quilmes;1-0;Brown de Adrogué;rsssf:arg2020:2338;Centenario Ciudad de Quilmes, Quilmes, B
+2021;2022-03-14;Brown de Adrogué;1-0;Guillermo Brown;rsssf:arg2021:1408;Lorenzo Arandilla, Adrogué, B
+2021;2022-03-21;Brown de Adrogué;1-1;All Boys;rsssf:arg2021:1422;Lorenzo Arandilla, Adrogué, B
+2021;2022-03-29;San Martín de San Juan;1-2;Brown de Adrogué;rsssf:arg2021:1437;Ingeniero Hilario Sánchez, San Juan, J
+2021;2022-04-04;Brown de Adrogué;2-0;Villa Dálmine;rsssf:arg2021:1444;Lorenzo Arandilla, Adrogué, B
+2021;2022-04-11;San Telmo;2-1;Brown de Adrogué;rsssf:arg2021:1460;Dr. Osvaldo Francisco Baletto, Dock Sud, B
+2021;2022-04-17;Brown de Adrogué;0-3;Defensores de Belgrano;rsssf:arg2021:1467;Lorenzo Arandilla, Adrogué, B
+2021;2022-04-24;Ramón Santamarina;0-0;Brown de Adrogué;rsssf:arg2021:1483;Municipal General San Martín, Tandil, B
+2021;2022-04-30;Brown de Adrogué;2-0;Almagro;rsssf:arg2021:1490;Lorenzo Arandilla, Adrogué, B
+2021;2022-05-09;Güemes;1-1;Brown de Adrogué;rsssf:arg2021:1510;Arturo "Jiya" Miranda, Santiago del Estero, G
+2021;2022-05-16;Brown de Adrogué;0-1;Deportivo Morón;rsssf:arg2021:1521;Lorenzo Arandilla, Adrogué, B
+2021;2022-06-11;Ferro Carril Oeste;1-0;Brown de Adrogué;rsssf:arg2021:1541;Arquitecto Ricardo Etcheverri, Caballito, C
+2021;2022-06-17;Brown de Adrogué;2-1;Tristán Suárez;rsssf:arg2021:1545;Lorenzo Arandilla, Adrogué, B
+2021;2022-06-24;Gimnasia de Jujuy;0-0;Brown de Adrogué;rsssf:arg2021:1565;23 de Agosto, San Salvador de Jujuy, Y
+2021;2022-06-28;Brown de Adrogué;2-0;Instituto;rsssf:arg2021:1575;Lorenzo Arandilla, Adrogué, B
+2021;2022-07-03;Barracas Central;1-1;Brown de Adrogué;rsssf:arg2021:1581;Claudio "Chiqui" Tapia, Barracas, C
+2021;2022-07-10;Brown de Adrogué;1-1;Independiente Rivadavia;rsssf:arg2021:1594;Lorenzo Arandilla, Adrogué, B
+2021;2022-07-17;Gimnasia de Jujuy;3-1;Defensores de Belgrano;rsssf:arg2021:1609;23 de Agosto, San Salvador de Jujuy, Y
+2021;2022-07-18;Atlético Rafaela;2-0;Brown de Adrogué;rsssf:arg2021:1613;Nuevo Monumental, Rafaela, S
+2021;2022-07-24;Guillermo Brown;0-3;Brown de Adrogué;rsssf:arg2021:1627;Raúl Conti, Puerto Madryn, U
+2021;2022-07-31;All Boys;1-1;Brown de Adrogué;rsssf:arg2021:1633;Islas Malvinas, Monte Castro, C
+2021;2022-08-07;Brown de Adrogué;1-0;San Martín de San Juan;rsssf:arg2021:1648;Lorenzo Arandilla, Adrogué, B
+2021;2022-08-15;Villa Dálmine;1-0;Brown de Adrogué;rsssf:arg2021:1668;El Coliseo de Mitre y Puccini, Campana, B
+2021;2022-08-21;Brown de Adrogué;2-2;San Telmo;rsssf:arg2021:1675;Lorenzo Arandilla, Adrogué, B
+2021;2022-08-28;Defensores de Belgrano;0-3;Brown de Adrogué;rsssf:arg2021:1690;Juan Pasquale, Núñez, C
+2021;2022-09-04;Brown de Adrogué;2-0;Ramón Santamarina;rsssf:arg2021:1704;Lorenzo Arandilla, Adrogué, B
+2021;2022-09-10;Almagro;5-0;Brown de Adrogué;rsssf:arg2021:1717;Tres de Febrero, José Ingenieros, B
+2021;2022-09-17;Brown de Adrogué;1-3;Güemes;rsssf:arg2021:1726;Lorenzo Arandilla, Adrogué, B
+2021;2022-09-27;Deportivo Morón;0-2;Brown de Adrogué;rsssf:arg2021:1748;Nuevo Francisco Urbano, Morón, B
+2021;2022-10-03;Brown de Adrogué;1-3;Ferro Carril Oeste;rsssf:arg2021:1761;Lorenzo Arandilla, Adrogué, B
+2021;2022-10-09;Tristán Suárez;2-2;Brown de Adrogué;rsssf:arg2021:1774;20 de Octubre, Tristán Suárez, B
+2021;2022-10-16;Brown de Adrogué;1-1;Gimnasia de Jujuy;rsssf:arg2021:1783;Lorenzo Arandilla, Adrogué, B
+2021;2022-10-25;Instituto;2-2;Brown de Adrogué;rsssf:arg2021:1805;Juan Domingo Perón, Córdoba, X
+2021;2022-10-31;Brown de Adrogué;1-2;Barracas Central;rsssf:arg2021:1816;Lorenzo Arandilla, Adrogué, B
+2021;2022-11-08;Independiente Rivadavia;2-1;Brown de Adrogué;rsssf:arg2021:1835;Bautista Gargantini, Mendoza, M
+2021;2022-11-15;Brown de Adrogué;2-1;Atlético Rafaela;rsssf:arg2021:1840;Lorenzo Arandilla, Adrogué, B
+2023;2024-03-04;Gimnasia de Jujuy;1-1;Brown de Adrogué;rsssf:arg2023:1942;23 de Agosto, San Salvador de Jujuy, Y
+2023;2024-03-04;Mitre de Santiago del Estero;2-0;Chaco For Ever;rsssf:arg2023:1943;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2023;2024-03-11;Brown de Adrogué;1-0;Quilmes;rsssf:arg2023:1954;Lorenzo Arandilla, Adrogué, B
+2023;2024-03-13;Aldosivi;3-1;Mitre de Santiago del Estero;rsssf:arg2023:1962;José María Minella, Mar del Plata, B
+2023;2024-03-18;Brown de Adrogué;2-0;Aldosivi;rsssf:arg2023:1968;Lorenzo Arandilla, Adrogué, B
+2023;2024-03-18;Chacarita Juniors;1-1;Mitre de Santiago del Estero;rsssf:arg2023:1969;Chacarita Juniors, General San Martín, B
+2023;2024-03-25;Estudiantes de Buenos Aires;1-1;Brown de Adrogué;rsssf:arg2023:1979;Ciudad de Caseros, Caseros, B
+2023;2024-03-26;Mitre de Santiago del Estero;0-1;Tristán Suárez;rsssf:arg2023:1986;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2023;2024-04-03;Atlanta;0-1;Mitre de Santiago del Estero;rsssf:arg2023:2001;León Kolbowski, Villa Crespo, C
+2023;2024-04-03;Brown de Adrogué;1-1;Atlético Rafaela;rsssf:arg2023:2002;Lorenzo Arandilla, Adrogué, B
+2023;2024-04-08;Deportivo Madryn;0-0;Brown de Adrogué;rsssf:arg2023:2012;Abel Sastre, Puerto Madryn, U
+2023;2024-04-09;Mitre de Santiago del Estero;1-1;Racing de Córdoba;rsssf:arg2023:2016;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2023;2024-04-15;Brown de Adrogué;2-0;Villa Dálmine;rsssf:arg2023:2022;Lorenzo Arandilla, Adrogué, B
+2023;2024-04-17;Deportivo Riestra;0-0;Mitre de Santiago del Estero;rsssf:arg2023:2030;Guillermo Laza, Villa Soldati, C
+2023;2024-04-23;Mitre de Santiago del Estero;0-2;Ferro Carril Oeste;rsssf:arg2023:2039;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2023;2024-04-23;Deportivo Maipú;1-0;Brown de Adrogué;rsssf:arg2023:2040;Libertador General San Martín, San Martín, M
+2023;2024-04-28;Gimnasia de Jujuy;2-0;Mitre de Santiago del Estero;rsssf:arg2023:2045;23 de Agosto, San Salvador de Jujuy, Y
+2023;2024-04-29;Brown de Adrogué;0-0;Independiente Rivadavia;rsssf:arg2023:2047;Lorenzo Arandilla, Adrogué, B
+2023;2024-05-07;Chaco For Ever;1-1;Brown de Adrogué;rsssf:arg2023:2064;Juan Alberto García, Resistencia, H
+2023;2024-05-07;Mitre de Santiago del Estero;1-0;Quilmes;rsssf:arg2023:2065;Ciudad de La Banda, La Banda, G
+2023;2024-05-14;Brown de Adrogué;0-0;Mitre de Santiago del Estero;rsssf:arg2023:2078;Lorenzo Arandilla, Adrogué, B
+2023;2024-05-21;Chacarita Juniors;0-0;Brown de Adrogué;rsssf:arg2023:2090;Chacarita Juniors, General San Martín, B
+2023;2024-05-21;Mitre de Santiago del Estero;3-0;Estudiantes de Buenos Aires;rsssf:arg2023:2091;Ciudad de La Banda, La Banda, G
+2023;2024-05-28;Atlético Rafaela;0-1;Mitre de Santiago del Estero;rsssf:arg2023:2102;Nuevo Monumental, Rafaela, S
+2023;2024-05-28;Brown de Adrogué;2-1;Tristán Suárez;rsssf:arg2023:2103;Lorenzo Arandilla, Adrogué, B
+2023;2024-06-05;Atlanta;1-2;Brown de Adrogué;rsssf:arg2023:2120;León Kolbowski, Villa Crespo, C
+2023;2024-06-05;Mitre de Santiago del Estero;1-0;Deportivo Madryn;rsssf:arg2023:2121;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2023;2024-06-18;Mitre de Santiago del Estero;3-1;Villa Dálmine;rsssf:arg2023:2129;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2023;2024-06-19;Racing de Córdoba;1-2;Brown de Adrogué;rsssf:arg2023:2134;Miguel Sancho, Córdoba, X
+2023;2024-06-19;Deportivo Riestra;1-1;Quilmes;rsssf:arg2023:2135;Guillermo Laza, Villa Soldati, C
+2023;2024-06-25;Brown de Adrogué;1-1;Deportivo Riestra;rsssf:arg2023:2145;Lorenzo Arandilla, Adrogué, B
+2023;2024-06-25;Deportivo Maipú;2-1;Mitre de Santiago del Estero;rsssf:arg2023:2147;Omar Higinio Sperdutti, Maipú, M
+2023;2024-06-30;Ferro Carril Oeste;1-0;Brown de Adrogué;rsssf:arg2023:2151;Arquitecto Ricardo Etcheverri, Caballito, C
+2023;2024-07-02;Mitre de Santiago del Estero;2-1;Independiente Rivadavia;rsssf:arg2023:2158;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2023;2024-07-08;Brown de Adrogué;1-0;Gimnasia de Jujuy;rsssf:arg2023:2165;Lorenzo Arandilla, Adrogué, B
+2023;2024-07-08;Chaco For Ever;1-0;Mitre de Santiago del Estero;rsssf:arg2023:2166;Juan Alberto García, Resistencia, H
+2023;2024-07-15;Quilmes;1-1;Brown de Adrogué;rsssf:arg2023:2179;Centenario Ciudad de Quilmes, Quilmes, B
+2023;2024-07-17;Mitre de Santiago del Estero;0-2;Aldosivi;rsssf:arg2023:2186;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2023;2024-07-23;Mitre de Santiago del Estero;1-2;Chacarita Juniors;rsssf:arg2023:2195;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2023;2024-07-24;Aldosivi;2-1;Brown de Adrogué;rsssf:arg2023:2199;José María Minella, Mar del Plata, B
+2023;2024-07-30;Brown de Adrogué;1-1;Estudiantes de Buenos Aires;rsssf:arg2023:2206;Lorenzo Arandilla, Adrogué, B
+2023;2024-07-30;Tristán Suárez;3-0;Mitre de Santiago del Estero;rsssf:arg2023:2211;20 de Octubre, Tristán Suárez, B
+2023;2024-08-06;Atlético Rafaela;0-0;Brown de Adrogué;rsssf:arg2023:2218;Nuevo Monumental, Rafaela, S
+2023;2024-08-06;Mitre de Santiago del Estero;2-0;Atlanta;rsssf:arg2023:2219;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2023;2024-08-19;Brown de Adrogué;3-1;Deportivo Madryn;rsssf:arg2023:2230;Lorenzo Arandilla, Adrogué, B
+2023;2024-08-20;Racing de Córdoba;4-2;Mitre de Santiago del Estero;rsssf:arg2023:2237;Miguel Sancho, Córdoba, X
+2023;2024-08-26;Villa Dálmine;0-1;Brown de Adrogué;rsssf:arg2023:2244;El Coliseo de Mitre y Puccini, Campana, B
+2023;2024-08-27;Mitre de Santiago del Estero;1-1;Deportivo Riestra;rsssf:arg2023:2249;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2023;2024-09-02;Brown de Adrogué;1-1;Deportivo Maipú;rsssf:arg2023:2253;Lorenzo Arandilla, Adrogué, B
+2023;2024-09-04;Ferro Carril Oeste;3-0;Mitre de Santiago del Estero;rsssf:arg2023:2261;Arquitecto Ricardo Etcheverri, Caballito, C
+2023;2024-09-10;Mitre de Santiago del Estero;1-1;Gimnasia de Jujuy;rsssf:arg2023:2273;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2023;2024-09-10;Independiente Rivadavia;0-2;Brown de Adrogué;rsssf:arg2023:2276;Bautista Gargantini, Mendoza, M
+2023;2024-09-17;Brown de Adrogué;1-2;Chaco For Ever;rsssf:arg2023:2285;Lorenzo Arandilla, Adrogué, B
+2023;2024-09-17;Quilmes;1-3;Mitre de Santiago del Estero;rsssf:arg2023:2288;Centenario Ciudad de Quilmes, Quilmes, B
+2023;2024-09-24;Mitre de Santiago del Estero;3-0;Brown de Adrogué;rsssf:arg2023:2300;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2023;2024-09-30;Estudiantes de Buenos Aires;0-1;Mitre de Santiago del Estero;rsssf:arg2023:2309;Ciudad de Caseros, Caseros, B
+2023;2024-10-02;Brown de Adrogué;1-2;Chacarita Juniors;rsssf:arg2023:2316;Lorenzo Arandilla, Adrogué, B
+2023;2024-10-07;Tristán Suárez;2-0;Brown de Adrogué;rsssf:arg2023:2323;20 de Octubre, Tristán Suárez, B
+2023;2024-10-08;Mitre de Santiago del Estero;2-1;Atlético Rafaela;rsssf:arg2023:2327;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2023;2024-10-15;Brown de Adrogué;2-1;Atlanta;rsssf:arg2023:2334;Lorenzo Arandilla, Adrogué, B
+2023;2024-10-15;Deportivo Madryn;0-2;Mitre de Santiago del Estero;rsssf:arg2023:2340;Abel Sastre, Puerto Madryn, U
+2023;2024-10-29;Estudiantes de Río Cuarto;1-0;Mitre de Santiago del Estero;rsssf:arg2023:2376;Ciudad de Río Cuarto - Antonio Candini, Río Cuarto, X
+2023;2024-11-07;Deportivo Riestra;1-1;Quilmes;rsssf:arg2023:2388;Guillermo Laza, Villa Soldati, C
+2023;2024-12-02;Deportivo Maipú;0-2;Deportivo Riestra;rsssf:arg2023:2408;Juan Domingo Perón, Córdoba, X
+2025;2026-03-01;Talleres;2-0;Agropecuario;rsssf:arg2025:1808;Pablo Comelli, Remedios de Escalada, B
+2025;2026-03-02;Mitre de Santiago del Estero;0-1;Nueva Chicago;rsssf:arg2025:1814;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2025;2026-03-08;Chaco For Ever;0-1;Mitre de Santiago del Estero;rsssf:arg2025:1818;Juan Alberto García, Resistencia, H
+2025;2026-03-09;Chacarita Juniors;0-2;Estudiantes de Río Cuarto;rsssf:arg2025:1821;Chacarita Juniors, General San Martín, B
+2025;2026-03-09;Agropecuario;1-0;Deportivo Morón;rsssf:arg2025:1823;Ofelia Rosenzuaig, Carlos Casares, B
+2025;2026-03-15;Estudiantes de Buenos Aires;2-1;Agropecuario;rsssf:arg2025:1834;Ciudad de Caseros, Caseros, B
+2025;2026-03-16;Estudiantes de Río Cuarto;1-1;Defensores de Belgrano;rsssf:arg2025:1838;Ciudad de Río Cuarto - Antonio Candini, Río Cuarto, X
+2025;2026-03-16;Mitre de Santiago del Estero;1-0;Almirante Brown;rsssf:arg2025:1840;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2025;2026-03-22;Nueva Chicago;1-2;Estudiantes de Río Cuarto;rsssf:arg2025:1846;Nueva Chicago, Mataderos, C
+2025;2026-03-22;Agropecuario;3-0;Defensores Unidos;rsssf:arg2025:1848;Ofelia Rosenzuaig, Carlos Casares, B
+2025;2026-03-23;Central Norte;0-2;Mitre de Santiago del Estero;rsssf:arg2025:1850;Padre Ernesto Martearena, Salta, A
+2025;2026-03-29;Temperley;1-0;Agropecuario;rsssf:arg2025:1859;Alfredo Martín Beranger, Turdera, B
+2025;2026-03-30;Mitre de Santiago del Estero;1-1;Gimnasia de Mendoza;rsssf:arg2025:1863;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2025;2026-03-30;Talleres;0-2;Estudiantes de Río Cuarto;rsssf:arg2025:1864;Pablo Comelli, Remedios de Escalada, B
+2025;2026-04-06;Estudiantes de Río Cuarto;1-0;Deportivo Morón;rsssf:arg2025:1875;Ciudad de Río Cuarto - Antonio Candini, Río Cuarto, X
+2025;2026-04-06;Gimnasia de Jujuy;0-0;Mitre de Santiago del Estero;rsssf:arg2025:1878;23 de Agosto, San Salvador de Jujuy, Y
+2025;2026-04-07;Agropecuario;2-1;Colón;rsssf:arg2025:1880;Ofelia Rosenzuaig, Carlos Casares, B
+2025;2026-04-12;Estudiantes de Buenos Aires;1-0;Estudiantes de Río Cuarto;rsssf:arg2025:1885;Ciudad de Caseros, Caseros, B
+2025;2026-04-13;Mitre de Santiago del Estero;3-0;Agropecuario;rsssf:arg2025:1888;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2025;2026-04-19;Agropecuario;2-0;Chaco For Ever;rsssf:arg2025:1898;Ofelia Rosenzuaig, Carlos Casares, B
+2025;2026-04-20;Estudiantes de Río Cuarto;0-0;Defensores Unidos;rsssf:arg2025:1900;Ciudad de Río Cuarto - Antonio Candini, Río Cuarto, X
+2025;2026-04-20;San Telmo;0-0;Mitre de Santiago del Estero;rsssf:arg2025:1903;Dr. Osvaldo Francisco Baletto, Dock Sud, B
+2025;2026-04-27;Mitre de Santiago del Estero;0-0;Chacarita Juniors;rsssf:arg2025:1916;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2025;2026-04-27;Temperley;1-0;Estudiantes de Río Cuarto;rsssf:arg2025:1917;Alfredo Martín Beranger, Turdera, B
+2025;2026-04-27;Almirante Brown;0-0;Agropecuario;rsssf:arg2025:1918;Fragata Presidente Sarmiento, San Justo, B
+2025;2026-05-04;Estudiantes de Río Cuarto;2-1;Colón;rsssf:arg2025:1924;Ciudad de Río Cuarto - Antonio Candini, Río Cuarto, X
+2025;2026-05-05;Defensores de Belgrano;1-0;Mitre de Santiago del Estero;rsssf:arg2025:1929;Juan Pasquale, Núñez, C
+2025;2026-05-05;Agropecuario;2-0;Central Norte;rsssf:arg2025:1931;Ofelia Rosenzuaig, Carlos Casares, B
+2025;2026-05-11;Gimnasia de Mendoza;2-1;Agropecuario;rsssf:arg2025:1938;Víctor Antonio Legrotaglie, Mendoza, M
+2025;2026-05-11;Mitre de Santiago del Estero;0-0;Estudiantes de Río Cuarto;rsssf:arg2025:1939;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2025;2026-05-17;Estudiantes de Río Cuarto;0-0;Chaco For Ever;rsssf:arg2025:1947;Ciudad de Río Cuarto - Antonio Candini, Río Cuarto, X
+2025;2026-05-19;Agropecuario;1-1;Gimnasia de Jujuy;rsssf:arg2025:1951;Ofelia Rosenzuaig, Carlos Casares, B
+2025;2026-06-07;Talleres;1-3;Mitre de Santiago del Estero;rsssf:arg2025:1956;Pablo Comelli, Remedios de Escalada, B
+2025;2026-05-23;Almirante Brown;0-2;Estudiantes de Río Cuarto;rsssf:arg2025:1963;Fragata Presidente Sarmiento, San Justo, B
+2025;2026-05-24;Agropecuario;1-0;Nueva Chicago;rsssf:arg2025:1968;Ofelia Rosenzuaig, Carlos Casares, B
+2025;2026-05-25;Mitre de Santiago del Estero;0-0;Deportivo Morón;rsssf:arg2025:1973;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2025;2026-05-31;Estudiantes de Río Cuarto;1-0;Central Norte;rsssf:arg2025:1976;Ciudad de Río Cuarto - Antonio Candini, Río Cuarto, X
+2025;2026-05-31;Estudiantes de Buenos Aires;2-0;Mitre de Santiago del Estero;rsssf:arg2025:1977;Ciudad de Caseros, Caseros, B
+2025;2026-06-01;San Telmo;3-3;Agropecuario;rsssf:arg2025:1983;Dr. Osvaldo Francisco Baletto, Dock Sud, B
+2025;2026-06-14;Estudiantes de Río Cuarto;1-1;Gimnasia de Mendoza;rsssf:arg2025:1989;Ciudad de Río Cuarto - Antonio Candini, Río Cuarto, X
+2025;2026-06-14;Chacarita Juniors;3-0;Agropecuario;rsssf:arg2025:1990;Chacarita Juniors, General San Martín, B
+2025;2026-06-15;Defensores Unidos;0-2;Mitre de Santiago del Estero;rsssf:arg2025:1997;Mario "El León" Losinno, Zárate, B
+2025;2026-06-22;Gimnasia de Jujuy;2-2;Estudiantes de Río Cuarto;rsssf:arg2025:2005;23 de Agosto, San Salvador de Jujuy, Y
+2025;2026-06-22;Mitre de Santiago del Estero;2-2;Temperley;rsssf:arg2025:2006;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2025;2026-06-22;Agropecuario;1-1;Defensores de Belgrano;rsssf:arg2025:2008;Ofelia Rosenzuaig, Carlos Casares, B
+2025;2026-06-29;Estudiantes de Río Cuarto;1-1;Agropecuario;rsssf:arg2025:2019;Ciudad de Río Cuarto - Antonio Candini, Río Cuarto, X
+2025;2026-06-30;Colón;0-1;Mitre de Santiago del Estero;rsssf:arg2025:2022;abandoned at 0-1 in 79m, remaining time on 1 Jul, Brigadier General Estanislao L
+2025;2026-07-05;San Telmo;0-1;Estudiantes de Río Cuarto;rsssf:arg2025:2029;Dr. Osvaldo Francisco Baletto, Dock Sud, B
+2025;2026-07-06;Nueva Chicago;2-0;Mitre de Santiago del Estero;rsssf:arg2025:2036;Nueva Chicago, Mataderos, C
+2025;2026-07-06;Agropecuario;2-1;Talleres;rsssf:arg2025:2037;Ofelia Rosenzuaig, Carlos Casares, B
+2025;2026-07-12;Deportivo Morón;1-1;Agropecuario;rsssf:arg2025:2046;Nuevo Francisco Urbano, Morón, B
+2025;2026-07-13;Estudiantes de Río Cuarto;1-1;Chacarita Juniors;rsssf:arg2025:2048;Ciudad de Río Cuarto - Antonio Candini, Río Cuarto, X
+2025;2026-07-13;Mitre de Santiago del Estero;1-0;Chaco For Ever;rsssf:arg2025:2050;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2025;2026-07-20;Defensores de Belgrano;0-0;Estudiantes de Río Cuarto;rsssf:arg2025:2057;Juan Pasquale, Núñez, C
+2025;2026-07-20;Almirante Brown;2-0;Mitre de Santiago del Estero;rsssf:arg2025:2061;Fragata Presidente Sarmiento, San Justo, B
+2025;2026-07-21;Agropecuario;1-2;Estudiantes de Buenos Aires;rsssf:arg2025:2063;Ofelia Rosenzuaig, Carlos Casares, B
+2025;2026-07-27;Estudiantes de Río Cuarto;0-1;Nueva Chicago;rsssf:arg2025:2070;Ciudad de Río Cuarto - Antonio Candini, Río Cuarto, X
+2025;2026-07-27;Defensores Unidos;3-2;Agropecuario;rsssf:arg2025:2073;Mario "El León" Losinno, Zárate, B
+2025;2026-07-27;Mitre de Santiago del Estero;0-2;Central Norte;rsssf:arg2025:2074;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2025;2026-08-03;Estudiantes de Río Cuarto;2-0;Talleres;rsssf:arg2025:2078;Ciudad de Río Cuarto - Antonio Candini, Río Cuarto, X
+2025;2026-08-03;Gimnasia de Mendoza;1-0;Mitre de Santiago del Estero;rsssf:arg2025:2081;Víctor Antonio Legrotaglie, Mendoza, M
+2025;2026-08-03;Agropecuario;0-0;Temperley;rsssf:arg2025:2085;Ofelia Rosenzuaig, Carlos Casares, B
+2025;2026-08-09;Deportivo Morón;2-1;Estudiantes de Río Cuarto;rsssf:arg2025:2092;Nuevo Francisco Urbano, Morón, B
+2025;2026-08-10;Colón;0-1;Agropecuario;rsssf:arg2025:2095;Brigadier General Estanislao López, Santa Fe, S
+2025;2026-08-10;Mitre de Santiago del Estero;1-1;Gimnasia de Jujuy;rsssf:arg2025:2097;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2025;2026-08-17;Estudiantes de Río Cuarto;1-0;Estudiantes de Buenos Aires;rsssf:arg2025:2107;Ciudad de Río Cuarto - Antonio Candini, Río Cuarto, X
+2025;2026-08-18;Agropecuario;2-1;Mitre de Santiago del Estero;rsssf:arg2025:2112;Ofelia Rosenzuaig, Carlos Casares, B
+2025;2026-08-24;Chaco For Ever;1-1;Agropecuario;rsssf:arg2025:2120;Juan Alberto García, Resistencia, H
+2025;2026-08-24;Defensores Unidos;1-2;Estudiantes de Río Cuarto;rsssf:arg2025:2121;Mario "El León" Losinno, Zárate, B
+2025;2026-08-24;Mitre de Santiago del Estero;3-0;San Telmo;rsssf:arg2025:2122;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2025;2026-08-30;Chacarita Juniors;2-2;Mitre de Santiago del Estero;rsssf:arg2025:2127;Chacarita Juniors, General San Martín, B
+2025;2026-08-31;Estudiantes de Río Cuarto;1-0;Temperley;rsssf:arg2025:2131;Ciudad de Río Cuarto - Antonio Candini, Río Cuarto, X
+2025;2026-09-01;Agropecuario;3-1;Almirante Brown;rsssf:arg2025:2137;Ofelia Rosenzuaig, Carlos Casares, B
+2025;2026-09-07;Central Norte;0-2;Agropecuario;rsssf:arg2025:2144;Padre Ernesto Martearena, Salta, A
+2025;2026-09-07;Mitre de Santiago del Estero;1-2;Defensores de Belgrano;rsssf:arg2025:2147;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2025;2026-09-08;Colón;0-1;Estudiantes de Río Cuarto;rsssf:arg2025:2149;Brigadier General Estanislao López, Santa Fe, S
+2025;2026-09-14;Estudiantes de Río Cuarto;1-0;Mitre de Santiago del Estero;rsssf:arg2025:2157;Ciudad de Río Cuarto - Antonio Candini, Río Cuarto, X
+2025;2026-09-15;Agropecuario;2-0;Gimnasia de Mendoza;rsssf:arg2025:2163;Ofelia Rosenzuaig, Carlos Casares, B
+2025;2026-09-20;Chaco For Ever;2-0;Estudiantes de Río Cuarto;rsssf:arg2025:2166;Juan Alberto García, Resistencia, H
+2025;2026-09-21;Gimnasia de Jujuy;0-2;Agropecuario;rsssf:arg2025:2173;23 de Agosto, San Salvador de Jujuy, Y
+2025;2026-09-21;Mitre de Santiago del Estero;2-0;Talleres;rsssf:arg2025:2174;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2025;2026-09-27;Nueva Chicago;1-0;Agropecuario;rsssf:arg2025:2180;Nueva Chicago, Mataderos, C
+2025;2026-09-27;Deportivo Morón;3-0;Mitre de Santiago del Estero;rsssf:arg2025:2183;Nuevo Francisco Urbano, Morón, B
+2025;2026-09-28;Estudiantes de Río Cuarto;1-1;Almirante Brown;rsssf:arg2025:2185;Ciudad de Río Cuarto - Antonio Candini, Río Cuarto, X
+2025;2026-10-05;Central Norte;1-2;Estudiantes de Río Cuarto;rsssf:arg2025:2190;Padre Ernesto Martearena, Salta, A
+2025;2026-10-05;Mitre de Santiago del Estero;1-1;Estudiantes de Buenos Aires;rsssf:arg2025:2195;Doctores José y Antonio Castiglione, Santiago del Estero, G
+2025;2026-10-05;Agropecuario;2-0;San Telmo;rsssf:arg2025:2197;Ofelia Rosenzuaig, Carlos Casares, B
+2025;2026-10-12;Estudiantes de Río Cuarto;2-1;Patronato;rsssf:arg2025:2292;Ciudad de Río Cuarto - Antonio Candini, Río Cuarto, X
+2025;2026-10-12;Tristán Suárez;2-1;Agropecuario;rsssf:arg2025:2296;20 de Octubre, Tristán Suárez, B
+2025;2026-10-18;Gimnasia y Tiro;0-0;Estudiantes de Río Cuarto;rsssf:arg2025:2302;El Gigante del Norte, Salta, A
+2025;2026-10-19;Gimnasia de Jujuy;0-3;Deportivo Madryn;rsssf:arg2025:2304;abandoned at 1-0 in 45mHT, awarded on 27 Oct, 23 de Agosto, San Salvador de Juju
+2025;2026-10-31;Estudiantes de Río Cuarto;2-0;Gimnasia y Tiro;rsssf:arg2025:2309;Ciudad de Río Cuarto - Antonio Candini, Río Cuarto, X
+2025;2026-11-08;Estudiantes de Buenos Aires;1-0;Estudiantes de Río Cuarto;rsssf:arg2025:2319;Ciudad de Caseros, Caseros, B
+2025;2026-11-15;Estudiantes de Río Cuarto;1-0;Estudiantes de Buenos Aires;rsssf:arg2025:2322;Ciudad de Río Cuarto - Antonio Candini, Río Cuarto, X
+2025;2026-11-22;Estudiantes de Río Cuarto;2-0;Deportivo Madryn;rsssf:arg2025:2328;Ciudad de Río Cuarto - Antonio Candini, Río Cuarto, X
+2025;2026-11-30;Deportivo Madryn;1-1;Estudiantes de Río Cuarto;rsssf:arg2025:2330;abandoned at 1-1 in 90+4, awarded on 11 Dec, Abel Sastre, Puerto Madryn, U

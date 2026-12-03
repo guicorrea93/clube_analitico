@@ -1,0 +1,107 @@
+"""Grava SCRATCH/achados_AFB.csv (grupo AFB, 4ª rodada, 03/12/2026). Uso: python -I revisao/AFB/gera_csv.py <arquivo_saida>"""
+import csv, sys
+CAB = "id,competicao,item,edicao,clube,o_que_esta_no_painel,o_que_a_fonte_diz,fonte,gravidade,quem_corrige,situacao".split(",")
+A = []
+
+
+def a(*x):
+    A.append(dict(zip(CAB, x)))
+
+
+# ---------------- nga-1 ----------------
+a("NGA1-001", "nga-1", "A campeões (títulos que faltam)", "1985; 1995; 1998", "New Nigerian Bank; Shooting Stars",
+  "1985 some do painel (a edição não tem campeão nem clubes: o painel mostra 54 edições, o banco tem 55). 1995: 'Sem campeão: a RSSSF só traz a tabela final', tabela com 15 clubes e BCC Lions em 1º (a linha do campeão não entrou). 1998: Shooting Stars em 1º no pódio, mas 'Sem campeão: título não atribuído'. O Shooting Stars aparece com 3 títulos (são 5) e o New Nigerian Bank com nenhum.",
+  "RSSSF nigchamp: '1985 New Nigeria Bank (Benin City)', '1995 3SC Shooting Stars (Ibadan)', '1998 3SC Shooting Stars (Ibadan)'; Wikipédia en (Nigeria Premier Football League, 'Champions by season'): 1985 New Nigeria Bank (1), 1995 Shooting Stars (4), 1998 Shooting Stars (5). Causa: (1) clubes_nga.REGRAS não reconhece 'New Nigeria Bank' (a regra é r'new nigerian bank|^nnb$') nem '3SC Shooting Stars' (a regra só aceita '^3sc$'): o relatório da coleta registrou 'clube da lista de campeões da RSSSF não reconhecido' e seguiu; (2) nig95 linha 19 '3SC 28 14 6 6 34 19 +15 48': 14+6+6 não dá 28 e o leitor (rsssf_africa.linha_tabela) recusa a linha (os 48 pontos = 14x3+6 dão 26 jogos). | SUGESTÃO: 1985 campeão New Nigerian Bank (edição só com o campeão); 1995 incluir ' 1.Shooting Stars 26 14 6 6 34-19 48' (campeão; vice, ver decisão D-AFB-03) e 16 clubes; 1998 campeão Shooting Stars; fonte: https://www.rsssf.org/tablesn/nigchamp.html ; https://www.rsssf.org/tablesn/nig95.html ; https://en.wikipedia.org/wiki/Nigeria_Premier_Football_League ; mexer em: coleta/nga-1/clubes_nga.py REGRAS (r'new nigerian? bank|^nnb$' e '^(3sc )?shooting stars|^3sc$'), coleta/nga-1/explicacoes.py CONSERTA_TEXTO (('nig95', 19): '28   14' -> '26   14', pelos pontos) e coleta/nga-1/importar.py: parar quando o clube da lista de campeões não for reconhecido",
+  "https://clubeanalitico.pages.dev/?c=nga-1#campeonato/resumo/1998 ; https://clubeanalitico.pages.dev/?c=nga-1#campeonato/classificacao/1995 ; SCRATCH/AFB/nga_1998.png",
+  "alta", "coleta-africa", "aberto")
+a("NGA1-002", "nga-1", "B classificação / C jogos (jogo de outra divisão)", "1998", "Kwara Stars; Wikki Tourists",
+  "Jogo 'Kwara Stars 3-1 Wikki Tourists' (rodada 17, 09/05/1998) dentro da 1ª divisão; os dois clubes entram na classificação em 19º e 20º ('calculada, fora das tabelas publicadas'): 20 clubes em vez de 18 e o Wikki Tourists aparece como 'Lanterna 20º · 0 V 0 E 1 D' no resumo do site.",
+  "RSSSF nig98 linhas 255-257: 'Second Division Playoff Final: Kwara Stars FC (Ilorin) 3-1 Wikki Tourists (Bauchi)'; a tabela final ('reported by African Soccer') tem 18 clubes; os dois foram promovidos para 1999. | SUGESTÃO: tirar o jogo do pacote e os dois clubes da classificação de 1998 (18 clubes, num_clubes 18); fonte: https://www.rsssf.org/tablesn/nig98.html ; mexer em: coleta/nga-1/edicoes.py (FIM_PADRAO: incluir 'Second Division Playoff', ou linha final explícita do trecho de 1998)",
+  "https://clubeanalitico.pages.dev/?c=nga-1#campeonato/resumo/1998", "media", "coleta-africa", "aberto")
+a("NGA1-003", "nga-1", "A método (campeão em duas fontes)", "todas (e tan-1, ang-1, cod-1, sdn-1, mli-1)", "",
+  "A coluna de conferência do campeão diz 'Wikipédia: -' em todas as edições de rsa-1 (55), nga-1 (50), gha-1 (63) e cmr-1 (66); o mesmo em tan-1, ang-1, cod-1, sdn-1 e mli-1. O campeão nunca foi conferido com a 2ª fonte, e um nome não reconhecido na lista da RSSSF vira 'sem campeão' sem parar a importação (foi o que deixou passar o NGA1-001; o sdn-1 tem o mesmo aviso para o Al-Shati).",
+  "data/coleta/<slug>/pacote/conferencia.csv (observação 'campeão X (RSSSF: X; Wikipédia: -)'); coleta/<slug>/wiki_tabelas.py campeoes() devolve {} ('sem lista de campeões da Wikipédia'). Há listas: Wikipédia en 'Nigeria Premier Football League' (Champions by season), fr 'Championnat du Ghana de football' e 'Championnat du Cameroun de football' (Palmarès), en 'South African Premiership' (Previous winners, runners-up, relegated: 1996/97 em diante) e fr 'Championnat d'Afrique du Sud de football' (Palmarès por liga). Plano de coleta 2.1: 'Campeão e vice precisam bater em duas fontes'. | SUGESTÃO: implementar wiki_tabelas.campeoes() com essas listas e fazer o importar parar (erro) quando o clube da lista de campeões não for reconhecido; conferido nesta revisão à mão: rsa 55/55, gha 65/65, cmr 66/66 e nga 52/55 batem com a Wikipédia; fonte: https://en.wikipedia.org/wiki/Nigeria_Premier_Football_League ; mexer em: coleta/<slug>/wiki_tabelas.py campeoes() e coleta/<slug>/importar.py de rsa, nga, gha, cmr, tan, ang, cod, sdn, mli",
+  "data/coleta/nga-1/pacote/conferencia.csv ; docs/coleta/nga-1.md (1985, 1995, 1998) ; docs/coleta/sdn-1.md", "media", "coleta-africa", "aberto")
+a("NGA1-004", "nga-1", "C datas (ano errado, ogol)", "2010/11", "Dolphin; Kwara United; JUTH; Heartland",
+  "Rodada 8: Dolphin 1-0 Kwara United em 22/12/2009 e JUTH 1-0 Heartland em 23/12/2009 (fora da temporada; os outros jogos da rodada são de 22-23/12/2010).",
+  "ogol 1539136 e 1539137 gravados com o ano anterior; a rodada 8 inteira é de 22-23/12/2010 (ogol 1539135, 1539138...). | SUGESTÃO: 2010-12-22 e 2010-12-23; fonte: data/coleta/nga-1/ogol (ids 1539135-1539143) ; mexer em: coleta/nga-1/explicacoes.py CORRIGE (data) ou o leitor do ogol (ano fora de ano_inicio..ano_fim)",
+  "data/coleta/nga-1/pacote/partidas.csv", "baixa", "coleta-africa", "aberto")
+
+# ---------------- gha-1 ----------------
+a("GHA1-001", "gha-1", "A vice / B classificação (Upper League ignorada)", "1969; 1970", "Tano Bofoakwa; Susu Biribi; Asante Kotoko; Great Olympics",
+  "1969: classificação de 36 clubes montada com as tabelas das 6 zonas da 'Lower League' ordenadas por pontos; Asante Kotoko 1º com 10 J 6-3-1 19-6 15 pts (abaixo de clubes com 18) e vice Tano Bofoakwa (10 J 9-0-1 37-2). 1970: 50 clubes, Great Olympics 1º com 14 J 11-2-1 41-12 24 (a linha da zona de Accra), Hearts 2º com 26, Cornerstones 3º.",
+  "RSSSF ghahist, seções 1969 e 1970: 'season was played in 6 [8] zonal regional leagues, called Lower League, from each of which 2 clubs qualified for the Upper League'. Upper League 1969: 1.Asante Kotoko 22 14 2 6 51-29 30, 2.Susu Biribi 22 10 9 3 37-27 29, 3.Mysterious Dwarfs 22 11 6 5 35-18 28 ... 12.Bofoakwa 22 2 7 13 27-50 11 (último). Upper League 1970: 1.Great Olympics 14 9 5 0 31-10 23, 2.Hearts of Oak 14 10 2 2 29-5 22, 3.Brong Ahafo United 13 8 4 1 26-8 20 ... 9.Cornerstones. | SUGESTÃO: 1969 vice Susu Biribi; classificação = Upper League (12 clubes em 1969, 15 em 1970, como 'Fase final') e depois os clubes que ficaram na Lower League; fonte: https://www.rsssf.org/tablesg/ghahist.html (seções 1969 e 1970) ; mexer em: coleta/gha-1/edicoes.py (hist de 1969 e 1970: ler a Upper League como tabela da classificação) e coleta/gha-1/importar.py (classificacao)",
+  "https://clubeanalitico.pages.dev/?c=gha-1#campeonato/classificacao/1969 ; SCRATCH/AFB/gha_1969.png", "alta", "coleta-africa", "aberto")
+a("GHA1-002", "gha-1; nga-1", "F pódio de temporada sem campeão", "gha 2018, 2019/20; nga 1995, 1998, 2018, 2019/20", "",
+  "Nas temporadas abandonadas (e nas sem campeão por erro, NGA1-001) o painel monta pódio com 1º, 2º e 3º em degraus dourado, prata e bronze e grava 'vice' e 'terceiro' (ED): ex.: gha 2018 Medeama 1º, Ashanti Gold 2º, Karela United 3º; os cartões 'Vices' e 'Terceiros' da História contam esses clubes.",
+  "pacote edicoes.csv: campeao e vice vazios (temporada abandonada, 'sem campeão'); a tabela é a do abandono. | SUGESTÃO: em edição sem campeão, não preencher vice/terceiro e mostrar 'Tabela no abandono' em vez de pódio; fonte: data/coleta/gha-1/pacote/edicoes.csv ; mexer em: gerar_dashboard_v2.py (ED: vice/terceiro só quando há campeão) e painel/index.html (pódio do Resumo)",
+  "https://clubeanalitico.pages.dev/?c=gha-1#campeonato/resumo/2018 ; SCRATCH/AFB/gha_2018.png", "baixa", "banco-painel", "aberto")
+
+# ---------------- rsa-1 ----------------
+a("RSA1-001", "rsa-1", "C datas (ano errado na retomada da Covid)", "2019/20", "",
+  "Os ~59 jogos das rodadas 21 a 30 jogados na retomada (ago-set/2020) estão com o ano de 2019 (ex.: Mamelodi Sundowns 0-0 Orlando Pirates em 11/08/2019); 9 clubes aparecem com 2 jogos no mesmo dia (14/08, 24/08, 28/08/2019...).",
+  "Transfermarkt (gesamtspielplan SFA1 2019): 240 de 240 placares iguais, 54 datas um ano depois (Sundowns 0:0 Pirates em 11/08/2020). Causa: a página zaf2020 só dá dia e mês, e o ano sai pela ordem dos meses. | SUGESTÃO: jogos de 2019/20 de julho a setembro depois da parada de março de 2020 passam para 2020; fonte: https://www.transfermarkt.com/x/gesamtspielplan/wettbewerb/SFA1/saison_id/2019 ; mexer em: coleta/rsa-1/ler_rsssf.py (acerto do ano por edição, como o ANO_UNICO de coleta/cmr-1/ler_rsssf.py) ou coleta/rsa-1/explicacoes.py",
+  "revisao/AFB/tm_lote_saida.txt ; https://clubeanalitico.pages.dev/?c=rsa-1#campeonato/jogos/2019/20", "media", "coleta-africa", "aberto")
+a("RSA1-002", "rsa-1", "E identidade (três clubes num cadastro)", "1978-1982; 1991-1993", "Highlands Park (1959)",
+  "'Highlands Park (1959)' tem 1978-1982 (campeão de 1980), 1991, 1992 e 1993 (Welkom Eagles).",
+  "Wikipédia en 'Highlands Park F.C. (1959)': existiu de 1959 a fev/1983 (a franquia foi vendida a Jomo Sono, que formou o Jomo Cosmos). 'Highlands Park F.C. (1990)': clube novo de 1990, na NSL em 1991; comprado pelo PE Blackpool (fusão) depois de 1991; fechou depois de 1992 e a licença foi comprada pelos donos do Welkom Eagles (RSSSF zaf93: 'Highland Park changed owners and were relocated to Welkom'). | SUGESTÃO (decisão D-AFB-02): 'Highlands Park (1959)' só 1978-1982; 'Highlands Park (1990)' 1991-1992; 1993 'Welkom Eagles' (compra e mudança de cidade, plano 2.2); fonte: https://en.wikipedia.org/wiki/Highlands_Park_F.C._(1959) ; https://en.wikipedia.org/wiki/Highlands_Park_F.C._(1990) ; https://www.rsssf.org/tablesz/zaf93.html ; mexer em: coleta/rsa-1/clubes_rsa.py REGRAS (r'highlands park' por ano e r'welkom eagles')",
+  "data/coleta/rsa-1/pacote/clubes.csv", "media", "coleta-africa", "aberto")
+a("RSA1-003", "rsa-1", "E identidade (mesmo clube em dois cadastros)", "1991; 1992", "Fairway Stars; Free State Stars",
+  "'Fairway Stars' (Witsieshoek) é um cadastro próprio em 1991 e 1992; o Free State Stars (Qwa Qwa Stars) tem 1986-1990 e 1993 em diante.",
+  "RSSSF zaf90: 'Qwa Qwa Stars apparently also known as Fairway Stars'; Wikipédia en 'Free State Stars F.C.': 'Formerly known as Makwane Computer Stars, Fairway Stars and Qwa Qwa Stars'. | SUGESTÃO (decisão D-AFB-02): juntar 'Fairway Stars' ao Free State Stars; fonte: https://www.rsssf.org/tablesz/zaf90.html ; https://en.wikipedia.org/wiki/Free_State_Stars_F.C. ; mexer em: coleta/rsa-1/clubes_rsa.py REGRAS (r'fairways? stars' -> 'Free State Stars')",
+  "data/coleta/rsa-1/pacote/clubes.csv", "media", "coleta-africa", "aberto")
+a("RSA1-004", "rsa-1", "E identidade (troca de nome ligada ao clube errado)", "1990", "Pimville United Brothers; Rangers (África do Sul)",
+  "'PUBS' de 1990 (17º, rebaixado) está no cadastro do Pimville United Brothers da NPSL de 1971-1974; o Rangers (África do Sul) termina em 1989.",
+  "RSSSF zaf89, depois da tabela: 'Rangers changed name to PUBS'. | SUGESTÃO (decisão D-AFB-02): PUBS 1990 no cadastro do Rangers (África do Sul) (mesmo clube com outro nome); fonte: https://www.rsssf.org/tablesz/zaf89.html ; mexer em: coleta/rsa-1/clubes_rsa.py REGRAS (r'^pubs$' em 1990 -> 'Rangers (África do Sul)')",
+  "data/coleta/rsa-1/pacote/classificacao_final.csv (1990)", "media", "coleta-africa", "aberto")
+a("RSA1-005", "rsa-1", "C jogos (mando invertido)", "2008/09", "Moroka Swallows; Platinum Stars",
+  "Rodada 24 (15/03/2009): Moroka Swallows 1-2 Platinum Stars; a rodada 9 (23/11/2008) também é Moroka Swallows x Platinum Stars (o mesmo mando duas vezes).",
+  "Transfermarkt SFA1 2008: 'Platinum Stars FC 2:1 Moroka Swallows' (2º turno) e 'Moroka Swallows 0:0 Platinum Stars' (1º); a RSSSF zaf09 linha 524 repete o mando. | SUGESTÃO: Platinum Stars 2-1 Moroka Swallows em 15/03/2009; fonte: https://www.transfermarkt.com/x/gesamtspielplan/wettbewerb/SFA1/saison_id/2008 ; mexer em: coleta/rsa-1/explicacoes.py CORRIGE (zaf09:524, mando invertido)",
+  "data/coleta/rsa-1/pacote/partidas.csv (2008-09-0193)", "baixa", "coleta-africa", "aberto")
+a("RSA1-006", "rsa-1", "B classificação (clube excluído)", "2024/25", "Royal AM",
+  "Royal AM em 16º com 0 J, 0 pts, sem situação nem observação ('calculada, fora das tabelas publicadas'); no site é o último da tabela de 2024/25.",
+  "RSSSF zaf2025: Royal AM excluído e resultados anulados (a coleta aplicou ANULA_CLUBE); a tabela final tem 15 clubes. | SUGESTÃO: tirar o Royal AM da classificação ou marcar situação 'excluído' com a observação 'excluído pela PSL; resultados anulados'; fonte: https://www.rsssf.org/tablesz/zaf2025.html ; mexer em: coleta/rsa-1/importar.py classificacao() (clube de ANULA_CLUBE não entra como linha calculada)",
+  "https://clubeanalitico.pages.dev/?c=rsa-1#campeonato/classificacao/2024/25", "baixa", "coleta-africa", "aberto")
+a("RSA1-007", "rsa-1", "C rodada", "2003/04; 2005/06 (e 2001/02, 2002/03, 2004/05, 2006/07)", "",
+  "2003/04: 145 jogos na mesma rodada; 2005/06: 227 jogos na rodada 3. 2001/02, 2002/03 e 2004/05 sem rodada; 2006/07 com 125 jogos sem rodada.",
+  "As páginas zaf04 e zaf06 numeram as rodadas num formato que o leitor não pega (a rodada fica parada). | SUGESTÃO: rodada pelo ogol (já guardado, 2005/06 em diante) ou pela ordem das linhas de rodada da página; fonte: data/coleta/rsa-1/ogol ; mexer em: coleta/rsa-1/ler_rsssf.py linhas() (formato da linha de rodada) ou coleta/rsa-1/importar.py (rodada do ogol)",
+  "data/coleta/rsa-1/pacote/partidas.csv (contagem de jogos por rodada)", "baixa", "coleta-africa", "aberto")
+a("RSA1-008", "rsa-1; gha-1; cmr-1", "D autores de gol (texto de nota como nome)", "rsa 1992, 1993, 2000/01 e outras; gha 2001, 2008/09...; cmr 2007, 2013", "",
+  "40 nomes de autor com lixo: rsa-1 27 ('later' 4x, '67 pen' 3x, 'Oct 1-14?', 'Thomas Ledingwane 70', 'Sibusiso Dlamini 66; NB: Leopards went'), gha-1 11 ('Prince Antwi 2-1', 'May 18] Emmanuel Clottey'), cmr-1 2 ('Oct 25] ineligible player', 'May 30] to pitch invasion Fédéral fans'). Aparecem na Artilharia e no Por clube.",
+  "Lista completa em revisao/AFB/autores_lixo.txt (consulta ao banco). Causa: minuto colado sem espaço, notas e linhas de data recusadas (ver RSA1-009) lidas como autor. | SUGESTÃO: separar o minuto e descartar autores com ']', ';', '?', 'later', 'NB' ou só números; fonte: revisao/AFB/autores_lixo.txt ; mexer em: coleta/comum-africa/rsssf_africa.py _autores() (e autores.py de cada liga)",
+  "revisao/AFB/autores_lixo.txt", "baixa", "coleta-africa", "aberto")
+a("RSA1-009", "rsa-1; nga-1; gha-1; cmr-1", "C datas (linha de data recusada pelo leitor comum)", "várias (ex.: nga 2007, 2007/08; rsa 2006/07, 2008/09; gha 2003, 2023/24; cmr 2002, 2022)", "",
+  "~48 jogos herdam a data da linha de cima porque a linha de data tem algo a mais: '[May 14, replay]' (nga 2007: Akwa United 0-0 Enyimba fica em 25/03 em vez de 14/05), '[Nov 10, replay]' (gha 2003 Ashanti Gold 1-1 Hearts of Oak em 09/11), '[May 15]   ...nota' (nga 2007/08 Kwara United 3-1 Niger Tornadoes em 19/04), '[Feb 16?]', '[Jul 1, stade ...]'. Os replays ficam com a data do jogo abandonado e aparecem como 'jogo repetido' e '2 jogos no mesmo dia'. Em cmr 2022, 'Intermediate Half-Round 6a [Apr 5]' não é lido: 21 jogos com data e rodada da rodada 5 (02/04); o ogol guardado tem 05/04 e 08/04.",
+  "Lista em revisao/AFB/datas_rejeitadas_saida.txt (página:linha da RSSSF, jogo e data gravada). Causa: rsssf_africa._linha_de_data() só aceita linha que é só data. | SUGESTÃO: aceitar como data a linha que começa por '[<data>' e tem depois 'replay', 'ppd', '?', estádio ou nota (a nota não vira autor), e 'Intermediate Half-Round N [data]' como rodada; reimportar as ligas da África e comparar; fonte: https://www.rsssf.org/tablesn/nig07.html (Round 15) ; mexer em: coleta/comum-africa/rsssf_africa.py _linha_de_data() e _RODADA",
+  "revisao/AFB/datas_rejeitadas_saida.txt ; revisao/AFB/repetidos.py", "media", "coleta-africa", "aberto")
+a("RSA1-010", "rsa-1; nga-1; gha-1; cmr-1", "E escudos (campeões sem escudo)", "—", "",
+  "18 campeões sem escudo: rsa Durban Bush Bucks, Durban City (1959), Highlands Park (1959), Lusitano, Manning Rangers, Rangers (África do Sul); nga BCC Lions, Julius Berger, Leventis United, Mighty Jets, Racca Rovers, Stationery Stores, Udoji United; gha Eleven Wise, Real Republicans; cmr Diamant Yaoundé, Léopard Douala, Oryx Douala. Cobertura: rsa 36/89, nga 48/82, gha 42/137, cmr 46/85.",
+  "Folha de contato dos 172 escudos (SCRATCH/AFB/folha_1.png a folha_3.png): nenhum escudo trocado além dos do CL4-033 (Bloemfontein Celtic, Bay United, Wa All Stars). | SUGESTÃO: buscar os escudos dos campeões (Wikipédia en/fr de cada clube; o do Rangers sul-africano sem usar o do escocês); fonte: https://en.wikipedia.org/wiki/Manning_Rangers_F.C. ; mexer em: baixar_escudos.py (PAGINAS)",
+  "SCRATCH/AFB/folha_1.png", "baixa", "banco-painel", "aberto")
+a("RSA1-011", "rsa-1", "A vice (lista da Wikipédia diverge)", "1997/98", "Kaizer Chiefs; Orlando Pirates",
+  "Vice 1997/98 Kaizer Chiefs (63 pts).",
+  "A lista 'Previous winners, runners-up' do artigo South African Premiership dá Orlando Pirates, mas o artigo da temporada 1997-98 (tabela e texto: 'Kaizer Chiefs finished in the runners-up spot... Pirates in third') confirma o Chiefs, como a RSSSF. | SUGESTÃO: nada a corrigir; fonte: https://en.wikipedia.org/wiki/1997%E2%80%9398_Premier_Soccer_League",
+  "https://en.wikipedia.org/wiki/South_African_Premiership", "baixa", "coleta-africa", "nao-e-erro")
+
+# ---------------- cmr-1 ----------------
+a("CMR1-001", "cmr-1", "E identidade (dois clubes num cadastro)", "2004; 2015; 2016", "Botafogo (Camarões)",
+  "'Botafogo (Camarões)', cidade Douala, junta o 'Botafogo de Buéa' de 2004 e o 'Botafogo FC (Douala)' de 2015 e 2016.",
+  "RSSSF kam04: '5.Botafogo de Buéa'; kam2015/kam2016: 'Botafogo FC (Douala)'; kam2014 traz os dois na mesma página ('Botafogo (Buéa) 1-3 Les Astres' e 'Botafogo FC (Douala) 1-1 Douala Foot Academy'). | SUGESTÃO (decisão D-AFB-02): dois clubes, 'Botafogo de Buéa' (2004) e 'Botafogo de Douala' (2015-2016) (plano 2.2: cidade primeiro); fonte: https://www.rsssf.org/tablesk/kam2014.html ; https://www.rsssf.org/tablesk/kam04.html ; mexer em: coleta/cmr-1/clubes_cmr.py (regra 'botafogo' por ano/cidade)",
+  "data/coleta/cmr-1/pacote/clubes.csv", "media", "coleta-africa", "aberto")
+a("CMR1-002", "cmr-1", "A vices que faltam", "1975/76; 1976/77", "Racing Bafoussam; Caïman Douala",
+  "1975/76 e 1976/77 só com o campeão; vice vazio.",
+  "RSSSF kamchamp: '1975/76 Union Sportive (Douala) [runners-up: Racing Club (Bafoussam)]', '1976/77 Canon (Yaoundé) [runners-up: Caïman (Douala)]'. | SUGESTÃO: vice Racing Bafoussam (1975/76) e Caïman Douala (1976/77); fonte: https://www.rsssf.org/tablesk/kamchamp.html ; mexer em: coleta/cmr-1/ler_rsssf.py campeoes() (ler '[runners-up: ...]')",
+  "data/coleta/cmr-1/rsssf/kamchamp.html", "baixa", "coleta-africa", "aberto")
+a("CMR1-003", "cmr-1", "F fases (disputa do 3º lugar)", "2020/21; 2022", "AS Fortuna; Fovu Baham",
+  "A disputa do 3º lugar aparece como 'Jogos de classificação' ('pontos corridos · turno e returno · 2 clubes · 1 jogo'), em 2º no 'Como foi a disputa', antes do 'Desempate do rebaixamento', da semifinal e da final; a varredura acusa 'fase fora de ordem'.",
+  "RSSSF kam2021/kam2022: 'Third Place Match' depois das semifinais. | SUGESTÃO: fase 'Disputa do 3º lugar', tipo mata_mata, jogo único, ordem entre a semifinal e a final; fonte: https://www.rsssf.org/tablesk/kam2021.html ; mexer em: coleta/cmr-1/edicoes.py (fases de 2020/21 e 2022: (r'^Third Place Match', 'Jogos de classificação')) e a ordem/tipo em fases.csv",
+  "https://clubeanalitico.pages.dev/?c=cmr-1#campeonato/resumo/2020/21 ; SCRATCH/AFB/cmr_2020.png", "baixa", "coleta-africa", "aberto")
+a("CMR1-004", "cmr-1; nga-1", "C datas (RSSSF x ogol sem 3ª fonte)", "cmr 2017, 2018; nga 2008/09", "",
+  "Datas do pacote (RSSSF) diferentes das do ogol guardado em mais de 1 dia: cmr 2017 33 jogos, 2018 12; nga 2008/09 28 (ex.: cmr 2017 Union Douala 3-3 YOSA Bamenda 22/03 x ogol 12/03; nga 2008/09 Gateway 3-2 Niger Tornadoes 24/09 x ogol 27/09). Em nga 2014 o ogol divergia em 127, e o Transfermarkt deu razão à RSSSF (357 de 375 iguais).",
+  "revisao/AFB/datas_ogol_saida.txt. O Transfermarkt não tem a Elite One nem a NPFL de 2008/09. | SUGESTÃO: conferir uma amostra no footballdatabase.eu ou no soccerway antes de mexer; se a RSSSF estiver certa, nada a corrigir; fonte: revisao/AFB/datas_ogol_saida.txt ; mexer em: coleta/cmr-1/explicacoes.py e coleta/nga-1/explicacoes.py (CORRIGE de data), só depois da 3ª fonte",
+  "revisao/AFB/datas_ogol.py", "baixa", "coleta-africa", "aberto")
+
+w = csv.DictWriter(open(sys.argv[1], 'w', encoding='utf-8', newline=''), fieldnames=CAB, quoting=csv.QUOTE_MINIMAL)
+w.writeheader()
+w.writerows(A)
+print(len(A), 'achados')

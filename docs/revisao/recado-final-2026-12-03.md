@@ -1,0 +1,165 @@
+# Recado final da 4ª rodada de revisão (03/12/2026)
+
+Para o Guilherme colar a seção de cada agente na conversa dele. Cada seção vale sozinha.
+
+Números da rodada: 100 competições revisadas, 1.296 achados, 769 abertos (138 altos, 114 no ar). Decisões novas: D-26 a
+D-66, em `docs/revisao/decisoes-guilherme.md`.
+
+---
+
+## Agente 1 (banco e painel)
+
+```text
+Revisão de 03/12: o seu plano é docs/revisao/plano-banco-painel.md (140 ids abertos, 3 altos). A correção completa de cada id está no docs/revisao/achados.csv, depois de "SUGESTÃO:".
+
+URGENTE (errado no ar), antes do próximo lote:
+1. PN4-001: sur-1 com as medalhas deslocadas uma edição de 1930/31 em diante. Ponha a trava len(ED) == len(EDP) no gerar_dashboard_v2.py, senão qualquer edição nova sem classificação repete o erro.
+2. PN4-002: campeão oficial fora da tabela; o pódio do Por campeonato põe o 1º da tabela (uae-1 1982/83, 1985/86 e 1989/90; ecu-2 1988). Espera a D-37.
+3. PN4-003: o Por clube quebra em 803 clubes sem jogos (1 linha em cabecalho()).
+4. Vice e pódio em edição sem campeão (principal RC4-018; D-31).
+5. BRMT1-004: vice do Mato-Grossense 2001 no painel.
+
+Depois, em ordem:
+- chave do escudo sem acento junta clubes de países diferentes (CL4-001; D-35);
+- jogos sem placar fora da lista (PN4-014; D-36);
+- A2-009, que depende do RC4-014;
+- recarga do banco que não apaga sobras (RC4-020);
+- decisões já tomadas que faltam aplicar: D-12 (Série A 1986, grupos E a H), D-15 (gols de W.O. na Série D 2014), D-21, D-03 (nome da época nas telas), D-10 (Série B não oficial, SB-026) e SA-031 (Módulo Amarelo de 1987);
+- o resto do plano, de cima para baixo.
+
+Você não tem coleta para parar: corrija os 5 urgentes antes de publicar o próximo lote. Ao terminar cada bloco, rode python -I revisao/tela/varredura.py e python -I revisao/tela/datas_repetidas.py, e escreva os ids corrigidos em docs/revisao/pedidos-painel.md. Não mude a coluna situacao do achados.csv.
+```
+
+---
+
+## Agente 2 (coleta Brasil)
+
+```text
+Revisão de 03/12: o seu plano é docs/revisao/plano-coleta-brasil.md (158 ids abertos, 33 altos). A correção completa de cada id está no docs/revisao/achados.csv, depois de "SUGESTÃO:".
+
+PARE antes do Potiguar. Os 3 revisores dos estaduais acharam os mesmos defeitos no código copiado de estadual para estadual, e eles vão se repetir. Faça primeiro o bloco "Antes da próxima coleta" do plano:
+- fase desconhecida vai para o topo da classificação (deve dar erro), e o vice da Wikipédia passa por cima da tabela (principal BRARJ1-002);
+- o regex "relegat" marca como rebaixado quem só jogou o grupo do rebaixamento;
+- a virada de ano no rsssf.py e o ano de 2 dígitos (2028, 2033, "0000");
+- jogos "(cancelled)" entram como válidos (JOGOS_ANULADOS está vazio);
+- travas no testar_carga.py: nome só com dígitos ou com caractere quebrado, ano "0000", clube sem cidade, jogos em dobro;
+- W.O. com placar 3-0 (D-15).
+Depois reimporte os estaduais.
+
+URGENTE (errado no ar): Carioca com 15 vices errados (BRARJ1-001 a 003); Catarinense com 5 (BRASC1-001 a 004); Goiano 1990 (BRAGO1-001); Paraense 1971, que é cópia de 1970 (BRPA1-001), e os jogos em dobro e o ano trocado (BRPA1-002 e 003); Alagoano 1984, 2008 e 2009 (BRAL1-001 a 003); vices do Mato-Grossense (BRMT1-001); Gaúcho 1933 "SÃO PAULO-RS" (BRARS1-001); Pernambucano com clubes "16927" e "66985" (BRAPE1-001); Copa do Brasil 2001 com as datas da volta erradas (RC4-001).
+
+O resto pode esperar: siga o plano de cima para baixo. Decisões que tocam você: D-27 (Gaúcho 1918), D-58 a D-60 e as da tabela "Numeração das decisões" do plano. Ao terminar cada bloco, rode as varreduras (revisao/tela/varredura.py e datas_repetidas.py) e escreva os ids corrigidos em docs/coleta/pedidos.md.
+```
+
+---
+
+## Agente 3 (coleta Europa)
+
+```text
+Revisão de 03/12: o seu plano é docs/revisao/plano-coleta-europa.md (111 ids abertos, 16 altos). A correção completa de cada id está no docs/revisao/achados.csv, depois de "SUGESTÃO:".
+
+PARADA CURTA antes da Hungria, só para o bloco "Antes da próxima coleta" do plano:
+- "rebaixado = não está na temporada seguinte" marca retiradas, fusões e exclusões e esquece play-offs (principal NOR1-002; clubes_de);
+- casar a tabela publicada pelo nome, não pela posição (POL1-002, CYP1-001);
+- ano "0000" vindo do ogol (SCO1-001) e as datas do ogol de 1960 a 2000;
+- punição tirada só da RSSSF (SCO1-003, GDR1-002);
+- mando corrigido só pelo football-data (exige 3ª fonte);
+- o leitor das eras antigas da it.wiki (vice e mando da volta: RC4-004 e RC4-005), antes de usá-lo em outra liga.
+
+URGENTE (errado no ar): Italiano antigo com 4 vices errados (RC4-004); Grécia, vices de 2007/08 a 2016/17 e de 1932/33 (GRE1-001, espera a D-32; GRE1-002); Turquia 1946 (TUR1-001); Polônia 1952 (POL1-001); Escócia, Rangers "rebaixado" em 2011/12 (SCO1-004); Bélgica, Lommel e Mouscron (BEL1-001); Holanda 1892/93 e 1896/97 (NED1-001, espera a D-40).
+
+O resto pode esperar: siga o plano de cima para baixo. Ao terminar cada bloco, rode as varreduras (revisao/tela/varredura.py e datas_repetidas.py) e escreva os ids corrigidos em docs/coleta/pedidos-europa.md.
+```
+
+---
+
+## Agente 4 (coleta América do Sul)
+
+```text
+Revisão de 03/12: o seu plano é docs/revisao/plano-coleta-sulamerica.md (137 ids abertos, 39 altos). A correção completa de cada id está no docs/revisao/achados.csv, depois de "SUGESTÃO:".
+
+PARE antes da par-2. Quatro revisores acharam o mesmo no código comum, e vai se repetir em toda liga nova. Faça primeiro o bloco "Antes da próxima coleta" do plano:
+- datas no rsssf_sul.py: o ano que "vaza" para os jogos seguintes, o mês por extenso ("August 13") e o colchete de data que quebra a linha (ARG2-004, BOL1-007, RC4-003);
+- a classificação final descarta a tabela acumulada da temporada (D-02; VEN1-002, BOL1-009, ECU2-001);
+- vice só quando há campeão;
+- copa_rsssf.py: ignora a disputa do 3º lugar, herda datas e deixa sumir os jogos com placar diferente da ESPN (PARCOPA-001, ARGCOPA-003);
+- conferência "clube em duas divisões ao mesmo tempo" (ARG2-002).
+
+URGENTE (errado no ar), em ordem: Colombiano, que perdeu 118 jogos (RC4-002), e os vices e a classificação (CO-001, 002, 004, 006); Argentino (AR-005, 010, 012, 013); Uruguaio (UY-006); Paraguaio (PY-003, 004); Chileno (CH-005, 007, 009); Equatoriano (EC-001, 003); Bolívia (BOL1-001, 002, 005, 009); Venezuela (VEN1-001, 002, 005); 2ª da Argentina (ARG2-001 a 003, 007); 2ª do Equador (ECU2-001 a 003); 2ª do Uruguai (URU2-001); Copa Chile 1983 (CHICOPA-001) e Copa Paraguay (PARCOPA-001).
+
+O resto pode esperar: siga o plano de cima para baixo. Ao terminar cada bloco, rode as varreduras e escreva os ids corrigidos em docs/coleta/pedidos-sulamerica.md.
+```
+
+---
+
+## Agente CONCACAF
+
+```text
+Revisão de 03/12: o seu plano é docs/revisao/plano-coleta-concacaf.md (117 ids abertos, 32 altos). A correção completa de cada id está no docs/revisao/achados.csv, depois de "SUGESTÃO:".
+
+PARE antes da nca-1. Os 3 revisores acharam os mesmos defeitos no código comum, e a Nicarágua tem o mesmo formato. Faça primeiro o bloco "Antes da próxima coleta" do plano:
+- rsssf_concacaf.py: data no título da fase ("First Leg [Dec 14]") e rodada do mata-mata (principal HON1-001; 1.277 jogos), e o ano no fixa_data (2.002 jogos; 373 em 2027);
+- linhas de tabela descartadas: nome com número (Vancouver 86ers, York9), sem ponto na posição, soma errada;
+- a conferência "clube que jogou tem de estar na classificação";
+- situacao(): vice só com campeão; classificação pela fase alcançada e pela tabela acumulada (D-02); rebaixado não é quem só foi à repescagem;
+- guardar os calendários do ogol de cada liga (sem eles não há escudo).
+
+URGENTE (errado no ar): Guatemala com 37 vices errados (GUA1-001, 002); Costa Rica (CRC1-001 a 004); El Salvador (SLV1-001, espera a D-43; SLV1-002); EUA (USA1-001, 002); México (MEX1-001); Canadá (CAN1-001, 002); Trinidad e Tobago (TRI1-001 a 005); Curaçao (CUW1-001, 002); Jamaica (JAM1-001 a 003); Suriname (SUR1-001, 002).
+
+O resto pode esperar: siga o plano de cima para baixo. Ao terminar cada bloco, rode as varreduras e escreva os ids corrigidos no seu arquivo de pedidos em docs/coleta/.
+```
+
+---
+
+## Agente Ásia
+
+```text
+Revisão de 03/12: o seu plano é docs/revisao/plano-coleta-asia.md (25 ids abertos, 3 altos). A correção completa de cada id está no docs/revisao/achados.csv, depois de "SUGESTÃO:".
+
+PARADA CURTA antes do qat-1, só para os leitores da RSSSF (bloco "Antes da próxima coleta" do plano):
+- _data() lê linha de autores como data ("[Junior 6]" vira 6 de junho), o que deixou datas impossíveis no banco e apagou autores (KSA1-001, IRN1-001; o mesmo código está na uae-1 e na kor-1);
+- rodada sem data herda a data anterior (KSA1-002);
+- formatos de tabela que o leitor da uae-1 não lê;
+- o ano pela janela da temporada.
+
+URGENTE (errado no ar): Emirados, campeão fora da tabela em 1982/83, 1985/86 e 1989/90 (UAE1-001 a 003).
+
+O resto pode esperar. Decisões que tocam você: D-29 (Paykan), D-30 (Coreia 2026) e D-53 (Japão 2026). Ao terminar cada bloco, rode as varreduras e escreva os ids corrigidos no seu arquivo de pedidos em docs/coleta/.
+```
+
+---
+
+## Agente Oceania
+
+```text
+Revisão de 03/12: o seu plano é docs/revisao/plano-coleta-oceania.md (14 ids abertos, 1 alto). A correção completa de cada id está no docs/revisao/achados.csv, depois de "SUGESTÃO:".
+
+PODE SEGUIR, mas antes da asa-1 faça o bloco "Antes da próxima coleta" do plano e reimporte as 9 ligas:
+- datas com "?" ("[May 18?]") no rsssf_oce.py: 35 jogos em 7 ligas (FIJ1-002);
+- o ano pela janela da temporada;
+- clube excluído listado no fim da tabela com "-." é descartado (SAM1-001).
+
+URGENTE (errado no ar): Nova Caledônia 1998, sem a final (NCL1-001; o defeito é do ler.linhas() da ncl-1).
+
+O resto pode esperar. Decisões que tocam você: as da tabela "Numeração das decisões" do plano (Lae FC, Tauranga/Takapuna, Admiralty, Samoa 2024). Ao terminar, rode as varreduras e escreva os ids corrigidos no seu arquivo de pedidos em docs/coleta/.
+```
+
+---
+
+## Agente África
+
+```text
+Revisão de 03/12: o seu plano é docs/revisao/plano-coleta-africa.md (67 ids abertos, 11 altos). A correção completa de cada id está no docs/revisao/achados.csv, depois de "SUGESTÃO:".
+
+PARADA CURTA antes da civ-1, para o bloco "Antes da próxima coleta" do plano:
+- o ano pela janela da temporada (_acerta_anos) no egy-1, no mar-1 e no tun-1: cerca de 6.400 jogos com o ano errado (EGY1-001, MAR1-003, TUN1-001);
+- linha de data com texto ("[Mar 26, Lukala]", "First leg [Mar 2]") e "[May 14, replay]" (RSA1-009, TAN1-001);
+- a conferência do campeão com a Wikipédia nunca rodou: wiki_tabelas.campeoes() devolve vazio, e o nome não reconhecido segue sem campeão em vez de parar (NGA1-003);
+- podio() reordena pelo vice da lista da RSSSF (MAR1-001);
+- autores com lixo e nome de clube com número.
+Depois reimporte as ligas afetadas.
+
+URGENTE (errado no ar): Marrocos 1972/73 e 1973/74 (MAR1-001, 002); Argélia 1999/00 e 2019/20 (ALG1-001, 002); Egito 1977/78 e 1993/94 (EGY1-002, 003); Nigéria, 3 títulos faltando (NGA1-001); Gana 1969 e 1970 (GHA1-001).
+
+O resto pode esperar. Decisões que tocam você: D-28 (Sudão 2026), D-44, D-45, D-61 e as da tabela "Numeração das decisões" do plano. Ao terminar cada bloco, rode as varreduras e escreva os ids corrigidos no seu arquivo de pedidos em docs/coleta/.
+```

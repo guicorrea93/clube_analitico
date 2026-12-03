@@ -1,0 +1,24 @@
+rsa-1 2016/17 (TM SFA1 2016): 241 jogos no pacote, 240 no TM; {'placar igual': 240, 'data igual': 238, 'data ±1': 2}
+   casamento duvidoso: {'Cape Town Spurs': 'Ajax Cape Town (- 2020)', 'Wits University': 'Bidvest Wits FC'}
+rsa-1 2021/22 (TM SFA1 2021): 241 jogos no pacote, 240 no TM; {'placar igual': 240, 'data igual': 234, 'data diferente': 4, 'data ±1': 2}
+    2021/22	2021-11-28	Maritzburg United 1-1 AmaZulu	TM: 2022-03-16 Maritzburg United FC 1:1 AmaZulu FC	 DATA
+    2021/22	2021-11-24	Stellenbosch 0-3 Orlando Pirates	TM: 2022-03-16 Stellenbosch FC 0:3 Orlando Pirates	 DATA
+    2021/22	2022-05-23	Royal AM 2-3 Mamelodi Sundowns	TM: 2022-05-21 Royal AM FC 2:3 Mamelodi Sundowns FC	 DATA
+    2021/22	2022-05-24	AmaZulu 1-2 Golden Arrows	TM: 2022-05-21 AmaZulu FC 1:2 Lamontville Golden Arrows	 DATA
+nga-1 2023/24 (TM NPFL 2023): 381 jogos no pacote, 380 no TM; {'placar igual': 379, 'data igual': 375, 'data ±1': 3, 'data diferente': 1}
+   casamento duvidoso: {'Enugu Rangers': 'Rangers International FC'}
+    2023/24	2024-04-03	Akwa United 0-1 Doma United	TM: 2024-03-31 Akwa United 0:1 Doma United	 DATA
+nga-1 2019 (TM NPFL 2018): 280 jogos no pacote, 264 no TM; {'placar igual': 264, 'data igual': 259, 'data diferente': 7, 'data ±1': 4, 'placar diferente': 6, 'sem par no TM': 9}
+   casamento duvidoso: {'Enugu Rangers': 'Rangers International FC'}
+    2019	2019-03-03	Lobi Stars 1-1 Katsina United	TM: 2019-03-01 Lobi Stars FC 1:1 Katsina United FC	 DATA
+    2019	2019-06-04	Kano Pillars 2-2 Akwa United	TM: 2019-01-20 Kano Pillars 1:1 Akwa United	PLACAR DATA
+    2019	2019-06-04	Enyimba 1-0 Enugu Rangers	TM: 2019-05-05 Enyimba Aba 3:1 Rangers International FC	PLACAR DATA
+    2019	2019-06-06	Akwa United 2-1 Ifeanyi Ubah	TM: 2019-02-20 Akwa United 1:0 Ifeanyi Ubah FC	PLACAR DATA
+    2019	2019-06-06	Enugu Rangers 2-1 Lobi Stars	TM: 2019-04-17 Rangers International FC 1:1 Lobi Stars FC	PLACAR DATA
+    2019	2019-06-08	Kano Pillars 2-1 Ifeanyi Ubah	TM: 2019-03-27 Kano Pillars 3:0 Ifeanyi Ubah FC	PLACAR DATA
+    2019	2019-06-08	Lobi Stars 1-3 Enyimba	TM: 2019-04-21 Lobi Stars FC 0:0 Enyimba Aba	PLACAR DATA
+gha-1 2018 (TM GHPL 2017): 120 jogos no pacote, 116 no TM; {'placar igual': 116, 'data igual': 115, 'data ±1': 1}
+   casamento duvidoso: {'WAFA': 'West African Football Academy'}
+gha-1 2022/23 (TM GHPL 2022): 308 jogos no pacote, 306 no TM; {'placar igual': 306, 'data igual': 305, 'data ±1': 1}
+gha-1 2023/24 (TM GHPL 2023): 307 jogos no pacote, 306 no TM; {'placar igual': 304, 'data igual': 305, 'placar diferente': 1}
+    2023/24	2024-06-12	Dreams FC 8-1 Real Tamale United	TM: 2024-06-12 Dreams FC 3:0 Real Tamale United	PLACAR 

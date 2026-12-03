@@ -1,0 +1,385 @@
+== bra-ce-1: 57 clubes
+      9 América-CE                          CE Fortaleza            escudo=NÃO outras=bra-serie-a MESMA CHAVE: América-MG(10,MG,Belo Horizonte); América-PE(11,PE,Recife); América-RJ(12,RJ,Rio de Janeiro); América-RN(13,RN,Natal); América-SC(14,SC,None); América-SE(15,SE,Propriá); América-SP(16,SP,São José do Rio Preto); América-AM(416,AM,Manaus); América-PB(642,PB,Caaporã); América-PR(5362,PR,None); América-GO(5798,GO,None); América-AL(6261,AL,None)
+   5460 América-R                           CE None                 escudo=NÃO outras=
+    425 Atlético Cearense                   CE Fortaleza            escudo=NÃO outras=bra-copa-do-brasil,bra-serie-c,bra-serie-d
+   5461 Bangu-CE                            CE Fortaleza            escudo=NÃO outras= MESMA CHAVE: Bangu(28,RJ,Rio de Janeiro); Bangu-PR(5373,PR,None)
+    436 Barbalha                            CE Barbalha             escudo=NÃO outras=bra-copa-do-brasil
+   5462 Boa Viagem                          CE Boa Viagem           escudo=NÃO outras=
+   5463 Botafogo-CE                         CE None                 escudo=NÃO outras= MESMA CHAVE: Botafogo(35,RJ,Rio de Janeiro); Botafogo-BA(36,BA,Salvador); Botafogo-PB(37,PB,João Pessoa); Botafogo-SP(38,SP,Ribeirão Preto); Botafogo-DF(442,DF,Guará); Botafogo-RS(5269,RS,None); Botafogo-GO(5802,GO,None); Botafogo-SC(5850,SC,None)
+     49 Calouros do Ar                      CE Fortaleza            escudo=NÃO outras=bra-serie-b
+   5464 Cariri FC                           CE Juazeiro do Norte    escudo=NÃO outras=
+    463 Caucaia                             CE Caucaia              escudo=NÃO outras=bra-copa-do-brasil,bra-serie-d
+     57 Ceará                               CE Fortaleza            escudo=NÃO outras=bra-copa-do-brasil,bra-serie-a,bra-serie-b
+   5465 Crateús                             CE Crateús              escudo=NÃO outras=
+    739 Crato                               CE Crato                escudo=NÃO outras=bra-serie-d
+   5466 Cutuba                              CE None                 escudo=NÃO outras=
+   5467 Esporte Limoeiro                    CE None                 escudo=NÃO outras= MESMA CHAVE: EC Limoeiro(663,CE,Limoeiro do Norte); Limoeiro(683,CE,Limoeiro do Norte)
+   5468 Estrela do Mar-CE                   CE None                 escudo=NÃO outras= MESMA CHAVE: Estrela do Mar-PB(85,PB,None)
+     90 Ferroviário-CE                      CE Fortaleza            escudo=NÃO outras=bra-copa-do-brasil,bra-serie-a,bra-serie-b,bra-serie-c,bra-serie-d MESMA CHAVE: Ferroviário-MA(91,MA,None); Ferroviário-PR(92,PR,Curitiba); Ferroviário-SP(2773,SP,Araçatuba); Ferroviário-RS(5293,RS,None); Ferroviário-GO(5810,GO,None); Ferroviário-SC(5867,SC,None); Ferroviário-AL(6277,AL,None)
+   5469 Flamengo-CE                         CE None                 escudo=NÃO outras= MESMA CHAVE: Flamengo(94,RJ,Rio de Janeiro); Flamengo-PI(95,PI,Teresina); Flamengo-PE(667,PE,Arcoverde); Flamengo-SP(883,SP,Guarulhos); Flamengo FC-MG(5012,MG,Varginha); Flamengo-MG(5013,MG,Varginha); Flamengo-RS(5294,RS,Alegrete); Flamengo-SC(5868,SC,None); Flamengo-BA(6182,BA,None); Flamengo-AL(6278,AL,None)
+    488 Floresta-CE                         CE Fortaleza            escudo=NÃO outras=bra-copa-do-brasil,bra-serie-c,bra-serie-d
+   5470 Fluminense-CE                       CE None                 escudo=NÃO outras= MESMA CHAVE: Fluminense(96,RJ,Rio de Janeiro); Fluminense-BA(97,BA,Feira de Santana); Fluminense-PI(489,PI,Teresina); Fluminense-BH(5014,MG,Belo Horizonte); Fluminense-MG(5015,MG,Araguari); Fluminense-RS(5295,RS,None); Fluminense-PE(6240,PE,None)
+     99 Fortaleza                           CE Fortaleza            escudo=NÃO outras=bra-copa-do-brasil,bra-serie-a,bra-serie-b,bra-serie-c MESMA CHAVE: Fortaleza (Barretos)(884,SP,Barretos)
+   5471 Gentilândia                         CE Fortaleza            escudo=NÃO outras=
+    505 Guarani de Juazeiro                 CE Juazeiro do Norte    escudo=NÃO outras=bra-copa-do-brasil,bra-serie-d
+    113 Guarany                             CE Sobral               escudo=NÃO outras=bra-copa-do-brasil,bra-serie-b,bra-serie-c,bra-serie-d MESMA CHAVE: Guarany-RS(671,RS,Cruz Alta); Guarany (Cachoeira do Sul)(5307,RS,Cachoeira do Sul); Guarany (Rosário do Sul)(5308,RS,Rosário do Sul); Guarany-SC(5874,SC,None); Guarany-BA(6184,BA,None); Guarany-AL(6280,AL,None); Guarany-PA(6382,PA,None)
+   5472 Guarany de Fortaleza                CE Fortaleza            escudo=NÃO outras=
+    510 Horizonte                           CE Horizonte            escudo=NÃO outras=bra-copa-do-brasil,bra-serie-c,bra-serie-d
+   5473 Humaytá                             CE None                 escudo=NÃO outras=
+    118 Icasa                               CE Juazeiro do Norte    escudo=NÃO outras=bra-copa-do-brasil,bra-serie-b,bra-serie-c,bra-serie-d
+    513 Iguatu                              CE Iguatu               escudo=NÃO outras=bra-copa-do-brasil,bra-serie-d
+   5474 Iguatu 1996                         CE None                 escudo=NÃO outras=
+   5475 Itapajé                             CE Itapajé              escudo=NÃO outras=
+    675 Itapipoca                           CE Itapipoca            escudo=NÃO outras=bra-serie-c
+   5476 Juazeiro-CE                         CE Juazeiro             escudo=NÃO outras= MESMA CHAVE: Juazeiro(527,BA,Juazeiro)
+    683 Limoeiro                            CE Limoeiro do Norte    escudo=NÃO outras=bra-serie-c MESMA CHAVE: EC Limoeiro(663,CE,Limoeiro do Norte); Esporte Limoeiro(5467,CE,None)
+   5477 Luso                                CE None                 escudo=NÃO outras=
+    140 Maguari                             CE None                 escudo=NÃO outras=bra-serie-b
+    543 Maracanã                            CE Maracanaú            escudo=NÃO outras=bra-copa-do-brasil,bra-serie-d
+   5478 Maranguape                          CE Maranguape           escudo=NÃO outras=
+   5479 Messejana                           CE None                 escudo=NÃO outras=
+   5480 Nacional-CE                         CE Fortaleza            escudo=NÃO outras= MESMA CHAVE: Nacional-AM(150,AM,Manaus); Nacional-GO(151,GO,None); Nacional-PB(152,PB,Patos); Nacional-PR(693,PR,Campo Mourão); Nacional-SP(694,SP,São Paulo); Nacional-MG(757,MG,Nova Serrana); Nacional (São Leopoldo)(5318,RS,São Leopoldo); Nacional-SC(5889,SC,None); Nacional-BA(6192,BA,None); Nacional Club-PA(6390,PA,None); Nacional-PA(6391,PA,None)
+   5481 Orion-CE                            CE None                 escudo=NÃO outras=
+    759 Pacajus                             CE Pacajus              escudo=NÃO outras=bra-serie-d
+   5482 Penarol-CE                          CE Fortaleza            escudo=NÃO outras= MESMA CHAVE: Penarol-AM(566,AM,Itacoatiara)
+   5483 Porangaba                           CE None                 escudo=NÃO outras=
+   5484 Portuguesa-CE                       CE None                 escudo=NÃO outras= MESMA CHAVE: Portuguesa(174,SP,São Paulo); Portuguesa-RJ(574,RJ,Rio de Janeiro)
+    706 Quixadá                             CE Quixadá              escudo=NÃO outras=bra-serie-c
+   5485 Russas                              CE None                 escudo=NÃO outras=
+   5486 Sam Christovam                      CE None                 escudo=NÃO outras=
+   5487 Stela                               CE None                 escudo=NÃO outras=
+   5488 São Benedito                        CE São Benedito         escudo=NÃO outras=
+    209 Tiradentes-CE                       CE Fortaleza            escudo=NÃO outras=bra-serie-b,bra-serie-d MESMA CHAVE: Tiradentes-DF(210,DF,Ceilândia do Sul); Tiradentes-PI(211,PI,Teresina); Tiradentes-PA(722,PA,Belém); Tiradentes-SC(5908,SC,Tijucas); Tiradentes-AL(6289,AL,None)
+    779 Tirol                               CE Fortaleza            escudo=NÃO outras=bra-serie-d
+   5489 Trairiense                          CE Trairí               escudo=NÃO outras=
+   5490 Tramways                            CE None                 escudo=NÃO outras= MESMA CHAVE: Tramways-PE(6254,PE,None)
+   5491 Uruburetama                         CE None                 escudo=NÃO outras=
+   5492 Usina Ceará                         CE Fortaleza            escudo=NÃO outras=
+   5493 Volante                             CE None                 escudo=NÃO outras=
+== bra-go-1: 62 clubes
+   5797 ABG                                 GO None                 escudo=NÃO outras=
+    732 Agro EC                             GO Ouvidor              escudo=NÃO outras=bra-serie-d
+   5798 América-GO                          GO None                 escudo=NÃO outras= MESMA CHAVE: América-CE(9,CE,Fortaleza); América-MG(10,MG,Belo Horizonte); América-PE(11,PE,Recife); América-RJ(12,RJ,Rio de Janeiro); América-RN(13,RN,Natal); América-SC(14,SC,None); América-SE(15,SE,Propriá); América-SP(16,SP,São José do Rio Preto); América-AM(416,AM,Manaus); América-PB(642,PB,Caaporã); América-PR(5362,PR,None); América-AL(6261,AL,None)
+     17 Anapolina                           GO Anápolis             escudo=NÃO outras=bra-copa-do-brasil,bra-serie-a,bra-serie-b,bra-serie-c,bra-serie-d
+     18 Anápolis                            GO Anápolis             escudo=NÃO outras=bra-copa-do-brasil,bra-serie-a,bra-serie-b,bra-serie-c,bra-serie-d
+   5799 Aparecida-GO                        GO None                 escudo=NÃO outras= MESMA CHAVE: Aparecida(849,SP,Aparecida do Norte); Aparecida (Aparecida)(2769,SP,Aparecida)
+    418 Aparecidense                        GO Aparecida de Goiânia escudo=NÃO outras=bra-copa-do-brasil,bra-serie-c,bra-serie-d
+     22 Atlético-GO                         GO Goiânia              escudo=NÃO outras=bra-copa-do-brasil,bra-serie-a,bra-serie-b,bra-serie-c MESMA CHAVE: Atlético-BA(21,BA,Alagoinhas); Atlético-MG(23,MG,Belo Horizonte); Atlético-AC(429,AC,Rio Branco); Atlético-PB(430,PB,Cajazeiras); Atlético-RS(5263,RS,Carazinho); Atlético-SC(5846,SC,None); Atlético-MT(6743,MT,None)
+   5800 Bom Jesus EC                        GO Bom Jesus de Goiás   escudo=NÃO outras= MESMA CHAVE: Bom Jesus-AL(6265,AL,Matriz do Camaragibe - Alagoas)
+   5801 Botafogo de Goiânia                 GO None                 escudo=NÃO outras=
+   5802 Botafogo-GO                         GO None                 escudo=NÃO outras= MESMA CHAVE: Botafogo(35,RJ,Rio de Janeiro); Botafogo-BA(36,BA,Salvador); Botafogo-PB(37,PB,João Pessoa); Botafogo-SP(38,SP,Ribeirão Preto); Botafogo-DF(442,DF,Guará); Botafogo-RS(5269,RS,None); Botafogo-CE(5463,CE,None); Botafogo-SC(5850,SC,None)
+   5803 Botafogo/BA                         GO None                 escudo=NÃO outras=
+    447 CRAC                                GO Catalão              escudo=NÃO outras=bra-copa-do-brasil,bra-serie-c,bra-serie-d MESMA CHAVE: CRAC-MT(6746,MT,Campo Verde)
+    654 Caldas                              GO Caldas Novas         escudo=NÃO outras=bra-serie-c
+   5804 Caldas Novas                        GO Caldas Novas         escudo=NÃO outras=
+   5805 Campinas                            GO None                 escudo=NÃO outras=
+   5806 Campineira                          GO None                 escudo=NÃO outras=
+   5807 Canedense                           GO Senador Canedo       escudo=NÃO outras=
+   5808 Centro Oeste FC                     GO Nerópolis            escudo=NÃO outras=
+   5809 Ceres                               GO None                 escudo=NÃO outras=
+   5810 Ferroviário-GO                      GO None                 escudo=NÃO outras= MESMA CHAVE: Ferroviário-CE(90,CE,Fortaleza); Ferroviário-MA(91,MA,None); Ferroviário-PR(92,PR,Curitiba); Ferroviário-SP(2773,SP,Araçatuba); Ferroviário-RS(5293,RS,None); Ferroviário-SC(5867,SC,None); Ferroviário-AL(6277,AL,None)
+   5811 GOLAS                               GO None                 escudo=NÃO outras=
+   5812 Goianás                             GO None                 escudo=NÃO outras=
+    499 Goianésia                           GO Goianésia            escudo=NÃO outras=bra-copa-do-brasil,bra-serie-d
+    105 Goiatuba EC                         GO Goiatuba             escudo=NÃO outras=bra-copa-do-brasil,bra-serie-b,bra-serie-c,bra-serie-d
+    106 Goiás                               GO Goiânia              escudo=NÃO outras=bra-copa-do-brasil,bra-serie-a,bra-serie-b
+    107 Goiânia                             GO Goiânia              escudo=NÃO outras=bra-copa-do-brasil,bra-serie-a,bra-serie-b,bra-serie-c,bra-serie-d
+   5813 Grêmio Anapolino                    GO None                 escudo=NÃO outras=
+    500 Grêmio Anápolis                     GO Anápolis             escudo=NÃO outras=bra-copa-do-brasil,bra-serie-c,bra-serie-d
+   5814 Independente-GO                     GO None                 escudo=NÃO outras= MESMA CHAVE: Independente-AP(516,AP,Santana); Independente-MG(5022,MG,Uberaba); Independente-RS(5311,RS,None); Independente-PR(5405,PR,None); Independente-SC(5880,SC,None); Independente-MT(6760,MT,None)
+    746 Inhumas                             GO Inhumas              escudo=NÃO outras=bra-serie-d
+   5815 Ipiranga-GO                         GO None                 escudo=NÃO outras= MESMA CHAVE: Ipiranga(5024,MG,Manhuaçu); Ipiranga-SC(5882,SC,None)
+    747 Iporá                               GO Iporá                escudo=NÃO outras=bra-serie-d
+    129 Itumbiara                           GO Itumbiara            escudo=NÃO outras=bra-copa-do-brasil,bra-serie-a,bra-serie-b,bra-serie-c,bra-serie-d
+    523 Jaraguá                             GO Jaraguá              escudo=NÃO outras=bra-copa-do-brasil,bra-serie-d MESMA CHAVE: Jaraguá-SC(5885,SC,None)
+    678 Jataiense                           GO Jataí                escudo=NÃO outras=bra-serie-c
+    539 Luziânia                            GO Luziânia             escudo=NÃO outras=bra-copa-do-brasil,bra-serie-c,bra-serie-d
+   5816 Minaçu                              GO None                 escudo=NÃO outras=
+    546 Mineiros                            GO Mineiros             escudo=NÃO outras=bra-copa-do-brasil,bra-serie-c
+   5817 Monte Cristo                        GO None                 escudo=NÃO outras=
+   5818 Morrinhos                           GO Morrinhos            escudo=NÃO outras=
+    151 Nacional-GO                         GO None                 escudo=NÃO outras=bra-serie-b MESMA CHAVE: Nacional-AM(150,AM,Manaus); Nacional-PB(152,PB,Patos); Nacional-PR(693,PR,Campo Mourão); Nacional-SP(694,SP,São Paulo); Nacional-MG(757,MG,Nova Serrana); Nacional (São Leopoldo)(5318,RS,São Leopoldo); Nacional-CE(5480,CE,Fortaleza); Nacional-SC(5889,SC,None); Nacional-BA(6192,BA,None); Nacional Club-PA(6390,PA,None); Nacional-PA(6391,PA,None)
+   5819 Nova Vila                           GO None                 escudo=NÃO outras=
+    554 Novo Horizonte                      GO Ipamerí              escudo=NÃO outras=bra-copa-do-brasil,bra-serie-c
+   5820 Operário-GO                         GO None                 escudo=NÃO outras= MESMA CHAVE: Operário-MS(160,MS,Campo Grande); Operário-PR(161,PR,Ponta Grossa); EC Operário-MT(481,MT,Várzea Grande); Operário-MT(557,MT,Várzea Grande); Operário-SC(5893,SC,None); Operário-AM(7231,AM,Manacapuru)
+   5821 Piracanjuba                         GO None                 escudo=NÃO outras=
+   5822 Pires do Rio                        GO None                 escudo=NÃO outras=
+   5823 Quirinópolis                        GO None                 escudo=NÃO outras=
+    707 Real-GO                             GO Itumbiara            escudo=NÃO outras=bra-serie-c MESMA CHAVE: Real-RR(582,RR,São Luiz do Anauá); Real-MT(6772,MT,None)
+    711 Rio Verde-GO                        GO Rio Verde            escudo=NÃO outras=bra-serie-c
+    712 Rioverdense                         GO Rio Verde            escudo=NÃO outras=bra-serie-c
+    599 Santa Helena                        GO Santa Helena de Goiás escudo=NÃO outras=bra-copa-do-brasil
+   5824 Santa Rita-GO                       GO None                 escudo=NÃO outras= MESMA CHAVE: Santa Rita(600,AL,Boca da Mata)
+   5825 São Francisco-GO                    GO None                 escudo=NÃO outras= MESMA CHAVE: São Francisco FC-AC(609,AC,Rio Branco); São Francisco-PA(610,PA,Santarém); São Francisco-BA(6206,BA,São Francisco do Conde)
+   5826 São Luís                            GO None                 escudo=NÃO outras=
+   5827 São Luís/G                          GO None                 escudo=NÃO outras=
+   5828 São Luís/SLMB                       GO None                 escudo=NÃO outras=
+   5829 São Paulo-GO                        GO None                 escudo=NÃO outras= MESMA CHAVE: São Paulo(205,SP,São Paulo); São Paulo-RS(206,RS,Rio Grande); São Paulo (Araraquara)(934,SP,Araraquara); São Paulo (Araçatuba)(935,SP,Araçatuba); SÃO PAULO-RS(5339,RS,None); São Paulo-PR(5447,PR,None); São Paulo-SC(5906,SC,None); São Paulo-BA(6207,BA,None)
+   5830 Trindade                            GO Trindade             escudo=NÃO outras=
+   5831 União Inhumas                       GO Inhumas              escudo=NÃO outras=
+   5832 União-GO                            GO None                 escudo=NÃO outras= MESMA CHAVE: União-MT(222,MT,Rondonópolis); União-PR(5454,PR,None); União-SC(5912,SC,None); União-AL(6290,AL,União dos Palmares)
+    225 Vila Nova-GO                        GO Goiânia              escudo=NÃO outras=bra-copa-do-brasil,bra-serie-a,bra-serie-b,bra-serie-c MESMA CHAVE: Vila Nova-PA(6406,PA,None)
+== bra-sc-1: 116 clubes
+   5833 Acaraí                              SC None                 escudo=NÃO outras=
+   5834 Adolpho Konder                      SC None                 escudo=NÃO outras=
+   5835 Aliados                             SC None                 escudo=NÃO outras=
+   5836 Almirante Barroso                   SC Itajaí (sc)          escudo=NÃO outras=
+     14 América-SC                          SC None                 escudo=NÃO outras=bra-serie-b MESMA CHAVE: América-CE(9,CE,Fortaleza); América-MG(10,MG,Belo Horizonte); América-PE(11,PE,Recife); América-RJ(12,RJ,Rio de Janeiro); América-RN(13,RN,Natal); América-SE(15,SE,Propriá); América-SP(16,SP,São José do Rio Preto); América-AM(416,AM,Manaus); América-PB(642,PB,Caaporã); América-PR(5362,PR,None); América-GO(5798,GO,None); América-AL(6261,AL,None)
+   5837 América/MAF                         SC None                 escudo=NÃO outras=
+   5838 Araranguá                           SC None                 escudo=NÃO outras=
+   5839 Atlético Alto Vale                  SC Rio do Sul           escudo=NÃO outras=
+   5840 Atlético Catarinense                SC Criciúma             escudo=NÃO outras=
+   5841 Atlético Catarinense de Florianópolis SC None                 escudo=NÃO outras=
+   5842 Atlético Chapecoense                SC None                 escudo=NÃO outras=
+   5843 Atlético Chapecó                    SC None                 escudo=NÃO outras=
+   5844 Atlético Mineiro de Barro Branco    SC None                 escudo=NÃO outras=
+   5845 Atlético Operário                   SC None                 escudo=NÃO outras=
+    428 Atlético Tubarão                    SC Tubarão              escudo=NÃO outras=bra-copa-do-brasil,bra-serie-d
+   5846 Atlético-SC                         SC None                 escudo=NÃO outras= MESMA CHAVE: Atlético-BA(21,BA,Alagoinhas); Atlético-GO(22,GO,Goiânia); Atlético-MG(23,MG,Belo Horizonte); Atlético-AC(429,AC,Rio Branco); Atlético-PB(430,PB,Cajazeiras); Atlético-RS(5263,RS,Carazinho); Atlético-MT(6743,MT,None)
+     26 Avaí                                SC Florianópolis        escudo=NÃO outras=bra-copa-do-brasil,bra-serie-a,bra-serie-b,bra-serie-c
+   5847 Avaí/Kindermann                     SC Caçador              escudo=NÃO outras=
+   5848 Baependi                            SC None                 escudo=NÃO outras=
+    649 Barra-SC                            SC Balneário Camboriú   escudo=NÃO outras=bra-serie-c,bra-serie-d MESMA CHAVE: Barra FC(647,RJ,Teresópolis); Barra-RJ(2074,RJ,None)
+     32 Blumenau                            SC Blumenau             escudo=NÃO outras=bra-copa-do-brasil,bra-serie-b,bra-serie-c,bra-serie-d
+   5849 Bom Retiro                          SC None                 escudo=NÃO outras=
+   5850 Botafogo-SC                         SC None                 escudo=NÃO outras= MESMA CHAVE: Botafogo(35,RJ,Rio de Janeiro); Botafogo-BA(36,BA,Salvador); Botafogo-PB(37,PB,João Pessoa); Botafogo-SP(38,SP,Ribeirão Preto); Botafogo-DF(442,DF,Guará); Botafogo-RS(5269,RS,None); Botafogo-CE(5463,CE,None); Botafogo-GO(5802,GO,None)
+   5851 Brasil de Tijucas                   SC None                 escudo=NÃO outras=
+     43 Brusque                             SC Brusque              escudo=NÃO outras=bra-copa-do-brasil,bra-serie-b,bra-serie-c,bra-serie-d
+   5852 Brusquense                          SC None                 escudo=NÃO outras=
+   5853 CIP                                 SC None                 escudo=NÃO outras=
+    455 Camboriú                            SC Camboriú             escudo=NÃO outras=bra-copa-do-brasil,bra-serie-d
+   5854 Caravaggio                          SC Nova Veneza          escudo=NÃO outras=
+   5855 Carlos Renaux                       SC Brusque              escudo=NÃO outras=
+    464 Caxias-SC                           SC Joinville            escudo=NÃO outras=bra-copa-do-brasil,bra-serie-c MESMA CHAVE: Caxias(56,RS,Caxias do Sul)
+    656 Caçadorense                         SC Caçador              escudo=NÃO outras=bra-serie-c
+     61 Chapecoense                         SC Chapecó              escudo=NÃO outras=bra-copa-do-brasil,bra-serie-a,bra-serie-b,bra-serie-c,bra-serie-d
+   5856 Combinado de Laguna                 SC None                 escudo=NÃO outras=
+   5857 Comercial-SC                        SC None                 escudo=NÃO outras= MESMA CHAVE: Comercial-MS(64,MS,Campo Grande); Comercial-PR(65,PR,None); Comercial-RP(66,SP,Ribeirão Preto); Comercial-PI(469,PI,Campo Maior); Comercial (Araras)(865,SP,Araras); Comercial (Limeira)(866,SP,Limeira); Comercial (Lins)(867,SP,Lins); Comercial (Mogi das Cruzes)(868,SP,Mogi das Cruzes); Comercial-PE(6231,PE,None); Comercial-AL(6269,AL,Viçosa); Comercial-PA(6378,PA,None)
+   5858 Concordiense                        SC None                 escudo=NÃO outras=
+    470 Concórdia                           SC Concórdia            escudo=NÃO outras=bra-copa-do-brasil,bra-serie-d
+   5859 Concórdia/RSU                       SC None                 escudo=NÃO outras=
+   5860 Continental                         SC None                 escudo=NÃO outras=
+     71 Criciúma                            SC Criciúma             escudo=NÃO outras=bra-copa-do-brasil,bra-serie-a,bra-serie-b,bra-serie-c
+   5861 Cruzeiro-SC                         SC None                 escudo=NÃO outras= MESMA CHAVE: Cruzeiro(72,MG,Belo Horizonte); Cruzeiro-AL(740,AL,Arapiraca); Cruzeiro-RS(741,RS,Cachoeirinha); Cruzeiro-SP(869,SP,Cruzeiro); Cruzeiro (São Gabriel)(5278,RS,São Gabriel); Cruzeiro-BA(6176,BA,Cruz das Almas)
+   5862 Deodoro                             SC None                 escudo=NÃO outras=
+   5863 Duque de Caxias-SC                  SC None                 escudo=NÃO outras= MESMA CHAVE: Duque de Caxias(81,RJ,Duque de Caxias); Duque de Caxias-MA(662,MA,Caxias)
+   5864 Estivadores                         SC None                 escudo=NÃO outras= MESMA CHAVE: Estivadores-AL(6276,AL,None)
+   5865 Estrela-SC                          SC None                 escudo=NÃO outras= MESMA CHAVE: Estrela (Piquete)(877,SP,Piquete); Estrela-RS(5289,RS,Estrela)
+   5866 Externato                           SC None                 escudo=NÃO outras=
+   5867 Ferroviário-SC                      SC None                 escudo=NÃO outras= MESMA CHAVE: Ferroviário-CE(90,CE,Fortaleza); Ferroviário-MA(91,MA,None); Ferroviário-PR(92,PR,Curitiba); Ferroviário-SP(2773,SP,Araçatuba); Ferroviário-RS(5293,RS,None); Ferroviário-GO(5810,GO,None); Ferroviário-AL(6277,AL,None)
+     93 Figueirense                         SC Florianópolis        escudo=NÃO outras=bra-copa-do-brasil,bra-serie-a,bra-serie-b,bra-serie-c
+   5868 Flamengo-SC                         SC None                 escudo=NÃO outras= MESMA CHAVE: Flamengo(94,RJ,Rio de Janeiro); Flamengo-PI(95,PI,Teresina); Flamengo-PE(667,PE,Arcoverde); Flamengo-SP(883,SP,Guarulhos); Flamengo FC-MG(5012,MG,Varginha); Flamengo-MG(5013,MG,Varginha); Flamengo-RS(5294,RS,Alegrete); Flamengo-CE(5469,CE,None); Flamengo-BA(6182,BA,None); Flamengo-AL(6278,AL,None)
+   5869 Florianópolis                       SC None                 escudo=NÃO outras=
+   5870 Fraiburgo                           SC None                 escudo=NÃO outras=
+   5871 Grêmio-SC                           SC None                 escudo=NÃO outras= MESMA CHAVE: Grêmio(109,RS,Porto Alegre)
+    745 Guarani-SC                          SC Palhoça              escudo=NÃO outras=bra-serie-d MESMA CHAVE: Guarani(112,SP,Campinas); Guarani-MG(670,MG,Divinopolis); Guarani (Minas de São Jerônimo)(5305,RS,Minas de São Jerônimo); Guarani-PR(5402,PR,None); Guarani-AL(6279,AL,None)
+   5872 Guarani/BLU                         SC None                 escudo=NÃO outras=
+   5873 Guarani/LAG                         SC None                 escudo=NÃO outras=
+   5874 Guarany-SC                          SC None                 escudo=NÃO outras= MESMA CHAVE: Guarany(113,CE,Sobral); Guarany-RS(671,RS,Cruz Alta); Guarany (Cachoeira do Sul)(5307,RS,Cachoeira do Sul); Guarany (Rosário do Sul)(5308,RS,Rosário do Sul); Guarany-BA(6184,BA,None); Guarany-AL(6280,AL,None); Guarany-PA(6382,PA,None)
+   5875 Guatá                               SC None                 escudo=NÃO outras=
+   5876 Guaycurus                           SC None                 escudo=NÃO outras=
+   5877 Henrique Lage                       SC None                 escudo=NÃO outras=
+    117 Hercílio Luz                        SC Tubarão              escudo=NÃO outras=bra-serie-a,bra-serie-d
+    508 Hermann Aichinger                   SC Ibirama              escudo=NÃO outras=bra-copa-do-brasil,bra-serie-c
+   5878 Hervalense                          SC None                 escudo=NÃO outras=
+   5879 Imbituba                            SC Imbituba             escudo=NÃO outras=
+   5880 Independente-SC                     SC None                 escudo=NÃO outras= MESMA CHAVE: Independente-AP(516,AP,Santana); Independente-MG(5022,MG,Uberaba); Independente-RS(5311,RS,None); Independente-PR(5405,PR,None); Independente-GO(5814,GO,None); Independente-MT(6760,MT,None)
+    123 Internacional-SC                    SC Lages                escudo=NÃO outras=bra-copa-do-brasil,bra-serie-a,bra-serie-d MESMA CHAVE: Internacional(122,RS,Porto Alegre); SC Internacional-SP(827,SP,São Paulo); Internacional-RJ(2093,RJ,Rio de Janeiro); Internacional (São Borja)(5312,RS,São Borja); Internacional-PR(5406,PR,None); Internacional-PA(6383,PA,None); Internacional-AM(7219,AM,None)
+   5881 Internato                           SC None                 escudo=NÃO outras=
+   5882 Ipiranga-SC                         SC None                 escudo=NÃO outras= MESMA CHAVE: Ipiranga(5024,MG,Manhuaçu); Ipiranga-GO(5815,GO,None)
+   5883 Iris                                SC None                 escudo=NÃO outras= MESMA CHAVE: Íris-PE(6258,PE,None)
+   5884 Itaúna                              SC None                 escudo=NÃO outras=
+   5885 Jaraguá-SC                          SC None                 escudo=NÃO outras= MESMA CHAVE: Jaraguá(523,GO,Jaraguá)
+    679 Joaçaba EC                          SC Joaçaba              escudo=NÃO outras=bra-serie-c
+    131 Joinville                           SC Joinville            escudo=NÃO outras=bra-copa-do-brasil,bra-serie-a,bra-serie-b,bra-serie-c,bra-serie-d
+    680 Juventus Jaraguá                    SC Jaraguá do Sul       escudo=NÃO outras=bra-serie-c,bra-serie-d
+   5886 Juventus de Rio do Sul              SC None                 escudo=NÃO outras=
+   5887 Juventus-SC                         SC None                 escudo=NÃO outras= MESMA CHAVE: Juventus-SP(133,SP,São Paulo); Juventus-AC(530,AC,Rio Branco); Juventus-PR(5410,PR,None)
+    681 Lages                               SC Lages                escudo=NÃO outras=bra-serie-c
+   5888 Lauro Müller                        SC None                 escudo=NÃO outras=
+    143 Marcílio Dias                       SC Itajaí               escudo=NÃO outras=bra-copa-do-brasil,bra-serie-b,bra-serie-c,bra-serie-d
+    145 Metropol                            SC None                 escudo=NÃO outras=bra-serie-a
+    691 Metropolitano                       SC Blumenau             escudo=NÃO outras=bra-serie-c,bra-serie-d MESMA CHAVE: Metropolitano-RJ(2099,RJ,Rio de Janeiro)
+   5889 Nacional-SC                         SC None                 escudo=NÃO outras= MESMA CHAVE: Nacional-AM(150,AM,Manaus); Nacional-GO(151,GO,None); Nacional-PB(152,PB,Patos); Nacional-PR(693,PR,Campo Mourão); Nacional-SP(694,SP,São Paulo); Nacional-MG(757,MG,Nova Serrana); Nacional (São Leopoldo)(5318,RS,São Leopoldo); Nacional-CE(5480,CE,Fortaleza); Nacional-BA(6192,BA,None); Nacional Club-PA(6390,PA,None); Nacional-PA(6391,PA,None)
+   5890 Nação                               SC Joinville            escudo=NÃO outras=
+   5891 Nevada                              SC None                 escudo=NÃO outras=
+   5892 Olímpico-SC                         SC None                 escudo=NÃO outras= MESMA CHAVE: Olímpico-AM(159,AM,Manaus)
+   5893 Operário-SC                         SC None                 escudo=NÃO outras= MESMA CHAVE: Operário-MS(160,MS,Campo Grande); Operário-PR(161,PR,Ponta Grossa); EC Operário-MT(481,MT,Várzea Grande); Operário-MT(557,MT,Várzea Grande); Operário-GO(5820,GO,None); Operário-AM(7231,AM,Manacapuru)
+   5894 Palestra                            SC None                 escudo=NÃO outras= MESMA CHAVE: Palestra-BA(6193,BA,None)
+   5895 Palmitos                            SC None                 escudo=NÃO outras=
+    165 Paula Ramos-SC                      SC None                 escudo=NÃO outras=bra-serie-a
+   5896 Paysandu-SC                         SC None                 escudo=NÃO outras= MESMA CHAVE: Paysandu(167,PA,Belém); Paysandu-SP(820,SP,São Paulo); Paysandu-RJ(2107,RJ,Rio de Janeiro)
+    169 Perdigão                            SC None                 escudo=NÃO outras=bra-serie-a
+   5897 Pery Ferroviário                    SC None                 escudo=NÃO outras=
+   5898 Postal Telegráfico                  SC None                 escudo=NÃO outras=
+    766 Próspera                            SC Criciúma             escudo=NÃO outras=bra-serie-d
+   5899 Rio do Sul                          SC None                 escudo=NÃO outras=
+   5900 Sadia                               SC None                 escudo=NÃO outras=
+    770 Santa Catarina                      SC Rio do Sul           escudo=NÃO outras=bra-serie-d
+   5901 Santa Cruz-SC                       SC None                 escudo=NÃO outras= MESMA CHAVE: Santa Cruz(188,PE,Recife); Santa Cruz-RS(189,RS,Santa Cruz do Sul); Santa Cruz-SE(190,SE,None); Santa Cruz-PB(597,PB,Santa Rita); Santa Cruz-RN(598,RN,Santa Cruz); Santa Cruz-BA(6199,BA,None); Santa Cruz-AL(6286,AL,None); Santa Cruz-PA(6399,PA,Salinópolis); Santa Cruz-MT(6774,MT,Barra dos Bugres)
+   5902 Seleto-SC                           SC None                 escudo=NÃO outras= MESMA CHAVE: Seleto(5444,PR,None)
+   5903 Sombrio                             SC None                 escudo=NÃO outras=
+   5904 Sport Catharinense                  SC None                 escudo=NÃO outras=
+   5905 São Luiz-SC                         SC None                 escudo=NÃO outras= MESMA CHAVE: São Luiz(615,RS,Ijuí)
+   5906 São Paulo-SC                        SC None                 escudo=NÃO outras= MESMA CHAVE: São Paulo(205,SP,São Paulo); São Paulo-RS(206,RS,Rio Grande); São Paulo (Araraquara)(934,SP,Araraquara); São Paulo (Araçatuba)(935,SP,Araçatuba); SÃO PAULO-RS(5339,RS,None); São Paulo-PR(5447,PR,None); São Paulo-GO(5829,GO,None); São Paulo-BA(6207,BA,None)
+   5907 Tamandaré                           SC None                 escudo=NÃO outras= MESMA CHAVE: Tamandaré (Cachoeira do Sul)(5344,RS,Cachoeira do Sul)
+   5908 Tiradentes-SC                       SC Tijucas              escudo=NÃO outras= MESMA CHAVE: Tiradentes-CE(209,CE,Fortaleza); Tiradentes-DF(210,DF,Ceilândia do Sul); Tiradentes-PI(211,PI,Teresina); Tiradentes-PA(722,PA,Belém); Tiradentes-AL(6289,AL,None)
+   5909 Trabalhista                         SC None                 escudo=NÃO outras=
+    724 Tubarão FC                          SC Tubarão              escudo=NÃO outras=bra-serie-c MESMA CHAVE: Tubarão-MT(6781,MT,None)
+   5910 Tupy-SC                             SC None                 escudo=NÃO outras= MESMA CHAVE: Tupy(5349,RS,None)
+   5911 União Timbó                         SC Timbó                escudo=NÃO outras=
+   5912 União-SC                            SC None                 escudo=NÃO outras= MESMA CHAVE: União-MT(222,MT,Rondonópolis); União-PR(5454,PR,None); União-GO(5832,GO,None); União-AL(6290,AL,União dos Palmares)
+   5913 Urussanga                           SC None                 escudo=NÃO outras=
+   5914 Vasco da Gama-SC                    SC None                 escudo=NÃO outras= MESMA CHAVE: Vasco da Gama-AC(629,AC,Rio Branco); Vasco da Gama-SP(2782,SP,Americana); Vasco da Gama-AL(6292,AL,None); Vasco da Gama-AM(7239,AM,Manaus)
+   5915 Vasco-SC                            SC None                 escudo=NÃO outras= MESMA CHAVE: Vasco(224,RJ,Rio de Janeiro)
+   5916 Vasto Verde                         SC None                 escudo=NÃO outras=
+   5917 Xanxerense                          SC None                 escudo=NÃO outras=
+   5918 Ypiranga-SC                         SC None                 escudo=NÃO outras= MESMA CHAVE: Ypiranga-AP(637,AP,Macapá); Ypiranga-RS(638,RS,Erechim); Ypiranga-PE(730,PE,Santa Cruz do Capibaribe); Ypiranga-SP(843,SP,São Paulo); Ypiranga-PR(5458,PR,None); Ypiranga-BA(6212,BA,Salvador); Ypiranga-AL(6294,AL,None); Ypiranga-PA(6409,PA,None)
+   5919 Águia do Vale                       SC None                 escudo=NÃO outras=
+== bra-ba-1: 74 clubes
+   6164 AA da Bahia                         BA None                 escudo=NÃO outras= MESMA CHAVE: Bahia(27,BA,Salvador); Sport Club Bahia(6201,BA,None)
+   6165 ABB-BA                              BA None                 escudo=NÃO outras=
+   6166 Atlanta-BA                          BA None                 escudo=NÃO outras=
+   6167 Atlântico-BA                        BA Lauro de Freitas     escudo=NÃO outras= MESMA CHAVE: Atlântico(5262,RS,None)
+     21 Atlético-BA                         BA Alagoinhas           escudo=NÃO outras=bra-copa-do-brasil,bra-serie-b,bra-serie-c,bra-serie-d MESMA CHAVE: Atlético-GO(22,GO,Goiânia); Atlético-MG(23,MG,Belo Horizonte); Atlético-AC(429,AC,Rio Branco); Atlético-PB(430,PB,Cajazeiras); Atlético-RS(5263,RS,Carazinho); Atlético-SC(5846,SC,None); Atlético-MT(6743,MT,None)
+     27 Bahia                               BA Salvador             escudo=NÃO outras=bra-copa-do-brasil,bra-serie-a,bra-serie-b,bra-serie-c MESMA CHAVE: AA da Bahia(6164,BA,None); Sport Club Bahia(6201,BA,None)
+    434 Bahia de Feira                      BA Feira de Santana     escudo=NÃO outras=bra-copa-do-brasil,bra-serie-d
+   6168 Bahiano                             BA None                 escudo=NÃO outras=
+   6169 Bahiano de Tênis                    BA None                 escudo=NÃO outras=
+    437 Barcelona de Ilhéus                 BA Ilhéus               escudo=NÃO outras=bra-copa-do-brasil,bra-serie-d
+   6170 Barreiras                           BA Barreiras            escudo=NÃO outras=
+     36 Botafogo-BA                         BA Salvador             escudo=NÃO outras=bra-serie-b MESMA CHAVE: Botafogo(35,RJ,Rio de Janeiro); Botafogo-PB(37,PB,João Pessoa); Botafogo-SP(38,SP,Ribeirão Preto); Botafogo-DF(442,DF,Guará); Botafogo-RS(5269,RS,None); Botafogo-CE(5463,CE,None); Botafogo-GO(5802,GO,None); Botafogo-SC(5850,SC,None)
+   6171 Brasil-BA                           BA None                 escudo=NÃO outras= MESMA CHAVE: SC Brasil-RJ(2116,RJ,Rio de Janeiro); Brasil-PR(5376,PR,None); Brasil-PA(6372,PA,None)
+   6172 Brasileiro                          BA None                 escudo=NÃO outras=
+    454 Camaçari                            BA Camaçari             escudo=NÃO outras=bra-copa-do-brasil,bra-serie-c,bra-serie-d
+   6173 Camaçariense                        BA Camaçari             escudo=NÃO outras=
+     55 Catuense                            BA Catu                 escudo=NÃO outras=bra-copa-do-brasil,bra-serie-a,bra-serie-b,bra-serie-c
+    468 Colo Colo-BA                        BA Ilhéus               escudo=NÃO outras=bra-copa-do-brasil,bra-serie-c,bra-serie-d
+   6174 Conquista 1967                      BA None                 escudo=NÃO outras=
+   6175 Conquista-BA                        BA Vitória da Conquista escudo=NÃO outras=
+   6176 Cruzeiro-BA                         BA Cruz das Almas       escudo=NÃO outras= MESMA CHAVE: Cruzeiro(72,MG,Belo Horizonte); Cruzeiro-AL(740,AL,Arapiraca); Cruzeiro-RS(741,RS,Cachoeirinha); Cruzeiro-SP(869,SP,Cruzeiro); Cruzeiro (São Gabriel)(5278,RS,São Gabriel); Cruzeiro-SC(5861,SC,None)
+   6177 Doce Mel                            BA Ipiaú                escudo=NÃO outras=
+   6178 Energia Circular                    BA None                 escudo=NÃO outras=
+   6179 Estrela de Março                    BA None                 escudo=NÃO outras=
+   6180 Eunápolis                           BA Eunápolis            escudo=NÃO outras=
+    666 Feirense                            BA Feira de Santana     escudo=NÃO outras=bra-serie-c,bra-serie-d
+   6181 Flamengo de Guanambi                BA Guanambi             escudo=NÃO outras=
+   6182 Flamengo-BA                         BA None                 escudo=NÃO outras= MESMA CHAVE: Flamengo(94,RJ,Rio de Janeiro); Flamengo-PI(95,PI,Teresina); Flamengo-PE(667,PE,Arcoverde); Flamengo-SP(883,SP,Guarulhos); Flamengo FC-MG(5012,MG,Varginha); Flamengo-MG(5013,MG,Varginha); Flamengo-RS(5294,RS,Alegrete); Flamengo-CE(5469,CE,None); Flamengo-SC(5868,SC,None); Flamengo-AL(6278,AL,None)
+   6183 Fluminense de Salvador              BA None                 escudo=NÃO outras=
+     97 Fluminense-BA                       BA Feira de Santana     escudo=NÃO outras=bra-copa-do-brasil,bra-serie-a,bra-serie-b,bra-serie-c,bra-serie-d MESMA CHAVE: Fluminense(96,RJ,Rio de Janeiro); Fluminense-PI(489,PI,Teresina); Fluminense-BH(5014,MG,Belo Horizonte); Fluminense-MG(5015,MG,Araguari); Fluminense-RS(5295,RS,None); Fluminense-CE(5470,CE,None); Fluminense-PE(6240,PE,None)
+    102 Galícia                             BA Salvador             escudo=NÃO outras=bra-serie-a,bra-serie-b,bra-serie-c,bra-serie-d
+   6184 Guarany-BA                          BA None                 escudo=NÃO outras= MESMA CHAVE: Guarany(113,CE,Sobral); Guarany-RS(671,RS,Cruz Alta); Guarany (Cachoeira do Sul)(5307,RS,Cachoeira do Sul); Guarany (Rosário do Sul)(5308,RS,Rosário do Sul); Guarany-SC(5874,SC,None); Guarany-AL(6280,AL,None); Guarany-PA(6382,PA,None)
+   6185 Humaitá-BA                          BA None                 escudo=NÃO outras= MESMA CHAVE: SC Humaitá(593,AC,Porto Acre); Humaitá-MT(6759,MT,None)
+   6186 Ideal                               BA None                 escudo=NÃO outras=
+   6187 Ilhéus                              BA None                 escudo=NÃO outras=
+   6188 Internacional de Cricket            BA Salvador             escudo=NÃO outras=
+    673 Ipitanga                            BA Senhor do Bonfim     escudo=NÃO outras=bra-serie-c
+    126 Itabuna-BA                          BA Itabuna              escudo=NÃO outras=bra-copa-do-brasil,bra-serie-a,bra-serie-b,bra-serie-c,bra-serie-d
+   6189 Itapagipe                           BA None                 escudo=NÃO outras=
+    752 Jacobina                            BA Jacobina             escudo=NÃO outras=bra-serie-d
+   6190 Jacobinense                         BA Jacobina             escudo=NÃO outras=
+    521 Jacuipense                          BA Riachão do Jacuípe   escudo=NÃO outras=bra-copa-do-brasil,bra-serie-c,bra-serie-d
+    524 Jequié                              BA Jequié               escudo=NÃO outras=bra-copa-do-brasil,bra-serie-d
+    526 Juazeirense                         BA Juazeiro             escudo=NÃO outras=bra-copa-do-brasil,bra-serie-c,bra-serie-d
+    527 Juazeiro                            BA Juazeiro             escudo=NÃO outras=bra-copa-do-brasil,bra-serie-c MESMA CHAVE: Juazeiro-CE(5476,CE,Juazeiro)
+    135 Leônico-BA                          BA None                 escudo=NÃO outras=bra-serie-a,bra-serie-b
+   6191 Madre de Deus                       BA Madre de Deus        escudo=NÃO outras=
+   6192 Nacional-BA                         BA None                 escudo=NÃO outras= MESMA CHAVE: Nacional-AM(150,AM,Manaus); Nacional-GO(151,GO,None); Nacional-PB(152,PB,Patos); Nacional-PR(693,PR,Campo Mourão); Nacional-SP(694,SP,São Paulo); Nacional-MG(757,MG,Nova Serrana); Nacional (São Leopoldo)(5318,RS,São Leopoldo); Nacional-CE(5480,CE,Fortaleza); Nacional-SC(5889,SC,None); Nacional Club-PA(6390,PA,None); Nacional-PA(6391,PA,None)
+   6193 Palestra-BA                         BA None                 escudo=NÃO outras= MESMA CHAVE: Palestra(5894,SC,None)
+    695 Palmeiras Nordeste                  BA Feira de Santana     escudo=NÃO outras=bra-serie-c
+    763 Porto-BA                            BA Porto Seguro         escudo=NÃO outras=bra-serie-d MESMA CHAVE: Porto-PE(572,PE,Caruaru)
+    577 Poções                              BA Poções               escudo=NÃO outras=bra-copa-do-brasil,bra-serie-c
+   6194 Redenção                            BA None                 escudo=NÃO outras=
+   6195 República-BA                        BA None                 escudo=NÃO outras= MESMA CHAVE: República(824,SP,São Paulo)
+   6196 Rio Vermelho                        BA None                 escudo=NÃO outras=
+   6197 River Ilheense                      BA Ilhéus               escudo=NÃO outras=
+   6198 SMTC                                BA None                 escudo=NÃO outras=
+   6199 Santa Cruz-BA                       BA None                 escudo=NÃO outras= MESMA CHAVE: Santa Cruz(188,PE,Recife); Santa Cruz-RS(189,RS,Santa Cruz do Sul); Santa Cruz-SE(190,SE,None); Santa Cruz-PB(597,PB,Santa Rita); Santa Cruz-RN(598,RN,Santa Cruz); Santa Cruz-SC(5901,SC,None); Santa Cruz-AL(6286,AL,None); Santa Cruz-PA(6399,PA,Salinópolis); Santa Cruz-MT(6774,MT,Barra dos Bugres)
+   6200 Santos Dumont                       BA Salvador             escudo=NÃO outras=
+    774 Serrano-BA                          BA Teixeira de Freitas  escudo=NÃO outras=bra-serie-c,bra-serie-d MESMA CHAVE: Serrano(196,RJ,Petrópolis); Serrano-PE(716,PE,Serra Talhada); Serrano-PB(775,PB,Campina Grande); Serrano-PR(5445,PR,Prudentópolis)
+   6201 Sport Club Bahia                    BA None                 escudo=NÃO outras= MESMA CHAVE: Bahia(27,BA,Salvador); AA da Bahia(6164,BA,None)
+   6202 Sul América-BA                      BA None                 escudo=NÃO outras= MESMA CHAVE: Sul América(606,AM,Manaus)
+   6203 São Bento-BA                        BA None                 escudo=NÃO outras= MESMA CHAVE: São Bento(201,SP,Sorocaba); AA São Bento(784,SP,São Paulo); São Bento (Marília)(929,SP,Marília)
+   6204 São Cristóvão-BA                    BA None                 escudo=NÃO outras= MESMA CHAVE: São Cristóvão(2120,RJ,Rio de Janeiro)
+   6205 São Francisco 1996                  BA None                 escudo=NÃO outras=
+   6206 São Francisco-BA                    BA São Francisco do Conde escudo=NÃO outras= MESMA CHAVE: São Francisco FC-AC(609,AC,Rio Branco); São Francisco-PA(610,PA,Santarém); São Francisco-GO(5825,GO,None)
+   6207 São Paulo-BA                        BA None                 escudo=NÃO outras= MESMA CHAVE: São Paulo(205,SP,São Paulo); São Paulo-RS(206,RS,Rio Grande); São Paulo (Araraquara)(934,SP,Araraquara); São Paulo (Araçatuba)(935,SP,Araçatuba); SÃO PAULO-RS(5339,RS,None); São Paulo-PR(5447,PR,None); São Paulo-GO(5829,GO,None); São Paulo-SC(5906,SC,None)
+   6208 São Salvador-BA                     BA Salvador             escudo=NÃO outras=
+   6209 UNIRB                               BA Alagoinhas           escudo=NÃO outras=
+    227 Vitória                             BA Salvador             escudo=NÃO outras=bra-copa-do-brasil,bra-serie-a,bra-serie-b,bra-serie-c MESMA CHAVE: Vitória-ES(228,ES,Vitória); Vitória-PE(728,PE,Vitória de Santo Antão)
+    635 Vitória da Conquista                BA Vitória da Conquista escudo=NÃO outras=bra-copa-do-brasil,bra-serie-c,bra-serie-d
+   6210 Vitória de Ilhéus                   BA None                 escudo=NÃO outras=
+   6211 Yankee                              BA None                 escudo=NÃO outras=
+   6212 Ypiranga-BA                         BA Salvador             escudo=NÃO outras= MESMA CHAVE: Ypiranga-AP(637,AP,Macapá); Ypiranga-RS(638,RS,Erechim); Ypiranga-PE(730,PE,Santa Cruz do Capibaribe); Ypiranga-SP(843,SP,São Paulo); Ypiranga-PR(5458,PR,None); Ypiranga-SC(5918,SC,None); Ypiranga-AL(6294,AL,None); Ypiranga-PA(6409,PA,None)
+== bra-pe-1: 71 clubes
+   6213 16927                               None None                 escudo=NÃO outras=
+   6214 1° de Maio                          PE Petrolina            escudo=NÃO outras=
+   6215 66985                               None None                 escudo=NÃO outras=
+   6216 AA Arruda                           PE None                 escudo=NÃO outras=
+   6217 AGA                                 PE Garanhuns            escudo=NÃO outras=
+    409 Afogados da Ingazeira               PE Afogados da Ingazeira escudo=NÃO outras=bra-copa-do-brasil,bra-serie-d
+     11 América-PE                          PE Recife               escudo=NÃO outras=bra-serie-b,bra-serie-c,bra-serie-d MESMA CHAVE: América-CE(9,CE,Fortaleza); América-MG(10,MG,Belo Horizonte); América-RJ(12,RJ,Rio de Janeiro); América-RN(13,RN,Natal); América-SC(14,SC,None); América-SE(15,SE,Propriá); América-SP(16,SP,São José do Rio Preto); América-AM(416,AM,Manaus); América-PB(642,PB,Caaporã); América-PR(5362,PR,None); América-GO(5798,GO,None); América-AL(6261,AL,None)
+   6218 Araripina                           PE Araripina            escudo=NÃO outras=
+   6219 Asas-PE                             PE None                 escudo=NÃO outras= MESMA CHAVE: Asas(5000,MG,Lagoa Santa)
+   6220 Atheniense                          PE None                 escudo=NÃO outras=
+   6221 Atlético Caruaru                    PE None                 escudo=NÃO outras=
+    734 Atlético Pernambucano               PE Vicência             escudo=NÃO outras=bra-serie-d
+   6222 Auto Esporte-PE                     PE None                 escudo=NÃO outras= MESMA CHAVE: Auto Esporte(24,PB,João Pessoa); Auto Esporte-PI(25,PI,None); Auto Esporte-AL(6263,AL,None); Auto Club(6369,PA,None); Auto Esporte-AM(7210,AM,Manaus)
+    736 Belo Jardim                         PE Belo Jardim          escudo=NÃO outras=bra-serie-d
+   6223 CS Pernambucano                     PE None                 escudo=NÃO outras=
+   6224 Cabense                             PE Cabo de Santo Agostinho escudo=NÃO outras=
+   6225 Caruaru                             PE None                 escudo=NÃO outras=
+   6226 Caruaru City                        PE Caruaru              escudo=NÃO outras=
+   6227 Casa Caiada                         PE None                 escudo=NÃO outras=
+   6228 Casa Forte                          PE Recife               escudo=NÃO outras=
+     59 Central                             PE Caruaru              escudo=NÃO outras=bra-copa-do-brasil,bra-serie-a,bra-serie-b,bra-serie-c,bra-serie-d MESMA CHAVE: Central-RJ(60,RJ,None)
+    658 Centro Limoeirense                  PE Limoeiro             escudo=NÃO outras=bra-serie-c
+   6229 Chã Grande                          PE Chã Grande           escudo=NÃO outras=
+   6230 Colligação                          PE Recife               escudo=NÃO outras=
+   6231 Comercial-PE                        PE None                 escudo=NÃO outras= MESMA CHAVE: Comercial-MS(64,MS,Campo Grande); Comercial-PR(65,PR,None); Comercial-RP(66,SP,Ribeirão Preto); Comercial-PI(469,PI,Campo Maior); Comercial (Araras)(865,SP,Araras); Comercial (Limeira)(866,SP,Limeira); Comercial (Lins)(867,SP,Lins); Comercial (Mogi das Cruzes)(868,SP,Mogi das Cruzes); Comercial-SC(5857,SC,None); Comercial-AL(6269,AL,Viçosa); Comercial-PA(6378,PA,None)
+    742 Decisão                             PE Goiana               escudo=NÃO outras=bra-serie-d
+   6232 Desportiva PITU                     PE None                 escudo=NÃO outras=
+   6233 Destilaria                          PE None                 escudo=NÃO outras=
+   6234 Encruzilhada                        PE None                 escudo=NÃO outras=
+   6235 Equador-PE                          PE None                 escudo=NÃO outras=
+     86 Estudantes                          PE Timbaúba             escudo=NÃO outras=bra-serie-b,bra-serie-c
+   6236 Estudantes do Recife                PE None                 escudo=NÃO outras=
+   6237 Ferroviário Recife                  PE Recife               escudo=NÃO outras= MESMA CHAVE: Ferroviário do Recife(89,PE,Recife)
+   6238 Ferroviário Serra Talhada           PE Serra Talhada        escudo=NÃO outras=
+   6239 Flamengo Recife                     PE Recife               escudo=NÃO outras=
+    667 Flamengo-PE                         PE Arcoverde            escudo=NÃO outras=bra-serie-c,bra-serie-d MESMA CHAVE: Flamengo(94,RJ,Rio de Janeiro); Flamengo-PI(95,PI,Teresina); Flamengo-SP(883,SP,Guarulhos); Flamengo FC-MG(5012,MG,Varginha); Flamengo-MG(5013,MG,Varginha); Flamengo-RS(5294,RS,Alegrete); Flamengo-CE(5469,CE,None); Flamengo-SC(5868,SC,None); Flamengo-BA(6182,BA,None); Flamengo-AL(6278,AL,None)
+   6240 Fluminense-PE                       PE None                 escudo=NÃO outras= MESMA CHAVE: Fluminense(96,RJ,Rio de Janeiro); Fluminense-BA(97,BA,Feira de Santana); Fluminense-PI(489,PI,Teresina); Fluminense-BH(5014,MG,Belo Horizonte); Fluminense-MG(5015,MG,Araguari); Fluminense-RS(5295,RS,None); Fluminense-CE(5470,CE,None)
+   6241 Great Western                       PE None                 escudo=NÃO outras=
+   6242 Intercontinental                    PE Recife               escudo=NÃO outras=
+   6243 Israelita                           PE None                 escudo=NÃO outras=
+    674 Itacuruba                           PE Itacuruba            escudo=NÃO outras=bra-serie-c
+   6244 Jaguar                              PE Jaboatão dos Guararapes escudo=NÃO outras=
+    754 Maguary-PE                          PE Bonito               escudo=NÃO outras=bra-serie-d
+   6245 Moinho Recife                       PE None                 escudo=NÃO outras=
+    156 Náutico                             PE Recife               escudo=NÃO outras=bra-copa-do-brasil,bra-serie-a,bra-serie-b,bra-serie-c MESMA CHAVE: Náutico-RR(556,RR,Caracaraí)
+   6246 Paulista-PE                         PE Olinda               escudo=NÃO outras= MESMA CHAVE: Paulista(166,SP,Jundiaí); Paulista (Araraquara)(916,SP,Araraquara)
+   6247 Peres                               PE Recife               escudo=NÃO outras=
+   6248 Pesqueira                           PE Pesqueira            escudo=NÃO outras=
+    567 Petrolina                           PE Petrolina            escudo=NÃO outras=bra-copa-do-brasil,bra-serie-c,bra-serie-d
+   6249 Petrolândia                         PE None                 escudo=NÃO outras=
+   6250 Portela-PE                          PE None                 escudo=NÃO outras=
+    572 Porto-PE                            PE Caruaru              escudo=NÃO outras=bra-copa-do-brasil,bra-serie-c,bra-serie-d MESMA CHAVE: Porto-BA(763,BA,Porto Seguro)
+    585 Retrô FC                            PE Camaragibe           escudo=NÃO outras=bra-copa-do-brasil,bra-serie-c,bra-serie-d
+    186 Salgueiro                           PE Salgueiro            escudo=NÃO outras=bra-copa-do-brasil,bra-serie-b,bra-serie-c,bra-serie-d
+    188 Santa Cruz                          PE Recife               escudo=NÃO outras=bra-copa-do-brasil,bra-serie-a,bra-serie-b,bra-serie-c,bra-serie-d MESMA CHAVE: Santa Cruz-RS(189,RS,Santa Cruz do Sul); Santa Cruz-SE(190,SE,None); Santa Cruz-PB(597,PB,Santa Rita); Santa Cruz-RN(598,RN,Santa Cruz); Santa Cruz-SC(5901,SC,None); Santa Cruz-BA(6199,BA,None); Santa Cruz-AL(6286,AL,None); Santa Cruz-PA(6399,PA,Salinópolis); Santa Cruz-MT(6774,MT,Barra dos Bugres)
+    686 Santo Amaro-PE                      PE Recife               escudo=NÃO outras=bra-serie-c
+    773 Serra Talhada                       PE Serra Talhada        escudo=NÃO outras=bra-serie-d
+    716 Serrano-PE                          PE Serra Talhada        escudo=NÃO outras=bra-serie-c MESMA CHAVE: Serrano(196,RJ,Petrópolis); Serrano-BA(774,BA,Teixeira de Freitas); Serrano-PB(775,PB,Campina Grande); Serrano-PR(5445,PR,Prudentópolis)
+   6251 Sete de Setembro-PE                 PE Garanhuns            escudo=NÃO outras= MESMA CHAVE: Sete de Setembro-MG(5045,MG,Belo Horizonte)
+    199 Sport                               PE Recife               escudo=NÃO outras=bra-copa-do-brasil,bra-serie-a,bra-serie-b MESMA CHAVE: Sport-MG(5046,MG,Juiz de Fora)
+   6252 Surubim                             PE Surubim              escudo=NÃO outras=
+   6253 Torre                               PE Recife               escudo=NÃO outras=
+   6254 Tramways-PE                         PE None                 escudo=NÃO outras= MESMA CHAVE: Tramways(5490,CE,None)
+   6255 Tuyuty                              PE None                 escudo=NÃO outras=
+    725 Unibol Pernambuco                   PE Paulista             escudo=NÃO outras=bra-serie-c
+   6256 Varzeano                            PE None                 escudo=NÃO outras=
+    726 Vera Cruz-PE                        PE Vitória de Santo Antão escudo=NÃO outras=bra-serie-c MESMA CHAVE: Vera Cruz-AL(6293,AL,None)
+    783 Vitória das Tabocas                 PE Vitória de Santo Antão escudo=NÃO outras=bra-serie-d
+    730 Ypiranga-PE                         PE Santa Cruz do Capibaribe escudo=NÃO outras=bra-serie-c,bra-serie-d MESMA CHAVE: Ypiranga-AP(637,AP,Macapá); Ypiranga-RS(638,RS,Erechim); Ypiranga-SP(843,SP,São Paulo); Ypiranga-PR(5458,PR,None); Ypiranga-SC(5918,SC,None); Ypiranga-BA(6212,BA,Salvador); Ypiranga-AL(6294,AL,None); Ypiranga-PA(6409,PA,None)
+   6257 Íbis                                PE Paulista             escudo=NÃO outras=
+   6258 Íris-PE                             PE None                 escudo=NÃO outras= MESMA CHAVE: Iris(5883,SC,None)

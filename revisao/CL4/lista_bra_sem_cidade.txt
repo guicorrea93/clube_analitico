@@ -1,0 +1,44 @@
+# CL4 (03/12/2026): clubes brasileiros SEM cidade com intervalo de 12+ anos entre participações (revisao/CL4/intervalos.py 12)
+# conferidos na RSSSF (páginas guardadas pela coleta em data/coleta/<slug>/rsssfbrasil/): JUNTADOS = cidades diferentes; ? = não deu para conferir
+ 64 anos | 6383 Internacional-PA (BRA, None) | 1913 [bra-pa-1] ['Internacional'] -> 1977 [bra-pa-1] ['Internacional'] | total 2 anos | JUNTADOS: 1913 Internacional FBC (Belém) x 1977 EC Internacional (Alenquer)
+ 62 anos | 6402 Sporting-PA (BRA, None) | 1908 [bra-pa-1] ['Sporting'] -> 1970 [bra-pa-1] ['Sporting'] | total 8 anos | ? 1908 Sporting FBC (Belém); 1970 sem cidade na página
+ 50 anos | 5269 Botafogo-RS (BRA, None) | 1936 [bra-rs-1] ['Botafogo'] -> 1986 [bra-rs-1] ['Botafogo'] | total 2 anos | JUNTADOS: 1936 Botafogo (São Gabriel) x 1986 Botafogo EC (Três de Maio)
+ 48 anos | 5374 Bela Vista-PR (BRA, None) | 1916 [bra-pr-1] ['Bela Vista'] -> 1964 [bra-pr-1] ['Bela Vista'] | total 2 anos | JUNTADOS: 1916 Bela Vista FC (Curitiba) x 1964 Bela Vista FC (Bela Vista do Paraíso)
+ 39 anos | 5822 Pires do Rio (BRA, None) | 1952 [bra-go-1] [] -> 1991 [bra-go-1] ['PIRES DO RIO'] | total 4 anos
+ 33 anos | 5339 SÃO PAULO-RS (BRA, None) | 1935 [bra-rs-1] ['SC Sao Paulo'] -> 1968 [bra-rs-1] ['SÃO PAULO'] | total 12 anos | DUPLICADO do São Paulo-RS (206), ver CL4-009
+ 30 anos | 5910 Tupy-SC (BRA, None) | 1965 [bra-sc-1] ['Tupy'] -> 1995 [bra-sc-1] ['Tupy'] | total 3 anos | ? sem cidade nas páginas de 1965/1966/1995
+ 28 anos | 5907 Tamandaré (BRA, None) | 1937 [bra-sc-1] ['Tamandaré'] -> 1965 [bra-sc-1] ['Tamandaré'] | total 4 anos | ? 1965 Tamandaré (Florianópolis); 1937 sem cidade na página
+ 27 anos | 6184 Guarany-BA (BRA, None) | 1915 [bra-ba-1] ['Guarany'] -> 1942 [bra-ba-1] ['Guarany'] | total 22 anos
+ 27 anos | 140 Maguari (BRA, None) | 1945 [bra-ce-1] ['Maguari', 'Maguary'] -> 1972 [bra-ce-1/bra-serie-b] ['Maguari', 'Maguary-CE'] | total 20 anos
+ 27 anos | 65 Comercial-PR (BRA, None) | 1965 [bra-pr-1] ['Comercial-PR', 'comercial pr'] -> 1992 [bra-pr-1] ['COMERCIAL', 'Comercial-PR', 'comercial pr'] | total 10 anos
+ 26 anos | 5846 Atlético-SC (BRA, None) | 1969 [bra-sc-1] [] -> 1995 [bra-sc-1] [] | total 12 anos
+ 26 anos | 5814 Independente-GO (BRA, None) | 1948 [bra-go-1] ['Independente'] -> 1974 [bra-go-1] ['Independente'] | total 2 anos | JUNTADOS: 1948 CA Independente (Goiânia, ex-ABG) x 1974 Independente EC (Goiás)
+ 25 anos | 5292 Ferro Carril (BRA, None) | 1929 [bra-rs-1] ['Ferro Carril'] -> 1954 [bra-rs-1] ['Ferro Carril'] | total 5 anos | ok: Ferro Carril (Uruguaiana) em 1929 e 1954
+ 24 anos | 6743 Atlético-MT (BRA, None) | 1960 [bra-mt-1] ['Atlético'] -> 1984 [bra-mt-1] ['Atlético'] | total 14 anos | ? 1984 CA Matogrossense (Cuiabá); 1960 sem cidade na página
+ 23 anos | 5435 Platinense (BRA, None) | 1963 [bra-pr-1] [] -> 1986 [bra-pr-1] [] | total 10 anos
+ 23 anos | 5408 Jandaia (BRA, None) | 1972 [bra-pr-1] ['Jandaia'] -> 1995 [bra-pr-1] ['Jandaia'] | total 9 anos | ok: Jandaia EC (Jandaia do Sul) nos dois anos
+ 23 anos | 5295 Fluminense-RS (BRA, None) | 1950 [bra-rs-1] ['Fluminense'] -> 1973 [bra-rs-1] ['Fluminense'] | total 3 anos | ? 1973 Fluminense FC (Santana do Livramento); 1950 sem cidade na página
+ 22 anos | 6385 Júlio César (BRA, None) | 1947 [bra-pa-1] ['Júlio César'] -> 1969 [bra-pa-1] ['Júlio César'] | total 13 anos
+ 22 anos | 5469 Flamengo-CE (BRA, None) | 1923 [bra-ce-1] ['Flamengo'] -> 1945 [bra-ce-1] ['Flamengo', 'Flamengo-CE'] | total 5 anos | ? 1923 Flamengo FBC (Fortaleza); 1945 sem cidade na página
+ 22 anos | 5385 Caramuru (BRA, None) | 1971 [bra-pr-1] [] -> 1993 [bra-pr-1] ['CARAMURU'] | total 13 anos
+ 20 anos | 5805 Campinas (BRA, None) | 1944 [bra-go-1] ['Campinas'] -> 1964 [bra-go-1] ['Campinas'] | total 4 anos | ? 1964 Campinas EC (Goiânia); 1944 sem cidade na página
+ 19 anos | 5360 Americano-PR (BRA, None) | 1916 [bra-pr-1] ['Americano'] -> 1935 [bra-pr-1] ['Americano'] | total 2 anos | ? 1916 Americano SC (Curitiba); 1935 sem cidade na página
+ 19 anos | 5292 Ferro Carril (BRA, None) | 1957 [bra-rs-1] ['Ferro Carril'] -> 1976 [bra-rs-1] ['Ferrocarril'] | total 5 anos | ok: Ferro Carril (Uruguaiana) em 1929 e 1954
+ 17 anos | 6391 Nacional-PA (BRA, None) | 1920 [bra-pa-1] ['Nacional'] -> 1937 [bra-pa-1] ['Nacional'] | total 4 anos
+ 16 anos | 6277 Ferroviário-AL (BRA, None) | 1956 [bra-al-1] ['Ferroviário'] -> 1972 [bra-al-1] ['Ferroviário'] | total 14 anos
+ 16 anos | 5918 Ypiranga-SC (BRA, None) | 1941 [bra-sc-1] ['Ypiranga'] -> 1957 [bra-sc-1] ['Ypiranga'] | total 5 anos | ok: Ypiranga (São Francisco do Sul) nos dois anos
+ 16 anos | 5326 Renner (BRA, None) | 1938 [bra-rs-1] ['Renner'] -> 1954 [bra-rs-1] ['Renner'] | total 2 anos | ? 1938 Renner (Porto Alegre); 1954 sem cidade na página
+ 15 anos | 5470 Fluminense-CE (BRA, None) | 1928 [bra-ce-1] ['Fluminense'] -> 1943 [bra-ce-1] ['Fluminense FC-CE'] | total 3 anos
+ 15 anos | 907 Orlândia (BRA, None) | 1952 [bra-sp-2] ['A.A.Orlândia', 'Orlândia'] -> 1967 [bra-sp-2] ['Orlândia'] | total 15 anos
+ 14 anos | 5896 Paysandu-SC (BRA, None) | 1940 [bra-sc-1] [] -> 1954 [bra-sc-1] [] | total 20 anos
+ 14 anos | 5809 Ceres (BRA, None) | 1970 [bra-go-1] [] -> 1984 [bra-go-1] ['CERES'] | total 12 anos
+ 14 anos | 5798 América-GO (BRA, None) | 1972 [bra-go-1] [] -> 1986 [bra-go-1] ['AMÉRICA'] | total 14 anos
+ 14 anos | 5428 Paranaguá (BRA, None) | 1915 [bra-pr-1] ['Paranaguá'] -> 1929 [bra-pr-1] ['Paranaguá'] | total 2 anos
+ 14 anos | 151 Nacional-GO (BRA, None) | 1968 [bra-go-1] ['Nacional-GO'] -> 1982 [bra-go-1] ['Nacional-GO'] | total 4 anos
+ 13 anos | 5912 União-SC (BRA, None) | 1953 [bra-sc-1] ['União'] -> 1966 [bra-sc-1] ['União'] | total 2 anos | ? 1966 União (Timbó) = União Timbó (5911)?; 1953 sem cidade na página
+ 13 anos | 5887 Juventus-SC (BRA, None) | 1957 [bra-sc-1] [] -> 1970 [bra-sc-1] [] | total 16 anos
+ 13 anos | 91 Ferroviário-MA (BRA, None) | 1959 [bra-serie-a] ['Ferroviário-MA', 'ferroviario ma'] -> 1972 [bra-serie-b] ['Ferroviário-MA', 'ferroviario ma'] | total 2 anos
+ 12 anos | 6377 Combatentes (BRA, None) | 1956 [bra-pa-1] ['Combatentes'] -> 1968 [bra-pa-1] ['Combatentes'] | total 9 anos
+ 12 anos | 6256 Varzeano (BRA, None) | 1921 [bra-pe-1] ['Varzeano FC'] -> 1933 [bra-pe-1] ['Varzeano SC'] | total 4 anos
+ 12 anos | 5325 Pratense (BRA, None) | 1974 [bra-rs-1] ['PRATENSE'] -> 1986 [bra-rs-1] ['PRATENSE'] | total 4 anos
+ 12 anos | 5286 Encantado (BRA, None) | 1975 [bra-rs-1] ['ENCANTADO'] -> 1987 [bra-rs-1] [] | total 3 anos

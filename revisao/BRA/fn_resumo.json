@@ -1,0 +1,4288 @@
+{
+ "bra-rj-1": {
+  "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=summary&lang=pt-br&name=CAF3DECC099DB1D10A15062E5DA29A786A90237F8126E74F62C2B9ACAE780838&state=RJ&country=BR",
+  "edicoes": [
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2026",
+    "code": "C45141107E0FCF90F92B902ECA0724CD",
+    "campeao": "Flamengo",
+    "vice": "Fluminense",
+    "inicio": "-",
+    "artilheiro": "Pedro (Flamengo), Patryck Ferreira (Bangu) 6 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2025",
+    "code": "88BE7BF8EA4C52EF576B716AAD1FBAA4",
+    "campeao": "Flamengo",
+    "vice": "Fluminense",
+    "inicio": "-",
+    "artilheiro": "Cano (Fluminense), Max (Sampaio Corrêa), Vegetti (Vasco da Gama) 6 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2024",
+    "code": "FE8C6E3D5E773A29696AF88AA40599EC",
+    "campeao": "Flamengo",
+    "vice": "Nova Iguaçu",
+    "inicio": "-",
+    "artilheiro": "Pedro (Flamengo) 11 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2023",
+    "code": "1E113C088FC3E14C81147454E0E8B291",
+    "campeao": "Fluminense",
+    "vice": "Flamengo",
+    "inicio": "-",
+    "artilheiro": "Cano (Fluminense) 16 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2022",
+    "code": "B15E50BF83AE21890DECFD8007ED792E",
+    "campeao": "Fluminense",
+    "vice": "Flamengo",
+    "inicio": "-",
+    "artilheiro": "Gabriel Barbosa (Flamengo) 9 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2021",
+    "code": "546743557796763315413D0958CDE7E2",
+    "campeao": "Flamengo",
+    "vice": "Fluminense",
+    "inicio": "-",
+    "artilheiro": "Alef Manga (Volta Redonda) 9 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2020",
+    "code": "8DED9A606780D986833494C3518D8A62",
+    "campeao": "Flamengo",
+    "vice": "Fluminense",
+    "inicio": "-",
+    "artilheiro": "Gabriel Barbosa (Flamengo), João Carlos (Volta Redonda) 8 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2019",
+    "code": "EC572FA6C080E4E920FE8880802C4124",
+    "campeao": "Flamengo",
+    "vice": "Vasco da Gama",
+    "inicio": "-",
+    "artilheiro": "Bruno Henrique (Flamengo) 8 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2018",
+    "code": "5DA6424701D88CA5782EA169D06F197D",
+    "campeao": "Botafogo",
+    "vice": "Vasco da Gama",
+    "inicio": "-",
+    "artilheiro": "Pedro (Fluminense) 7 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2017",
+    "code": "DE1D7D106023ECDBDBDD9030719ECEC0",
+    "campeao": "Flamengo",
+    "vice": "Fluminense",
+    "inicio": "-",
+    "artilheiro": "Paolo Guerrero (Flamengo) 10 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2016",
+    "code": "69C058B19F1903A9CAF9D82FDC3B0022",
+    "campeao": "Vasco da Gama",
+    "vice": "Botafogo",
+    "inicio": "-",
+    "artilheiro": "Tiago Amaral (Volta Redonda) 10 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2015",
+    "code": "BD5197AFF3C0B2C2F866C649BB63A894",
+    "campeao": "Vasco da Gama",
+    "vice": "Botafogo",
+    "inicio": "-",
+    "artilheiro": "Fred (Fluminense) 11 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2014",
+    "code": "21686B8D100B7B20F1E13644CF8870A0",
+    "campeao": "Flamengo",
+    "vice": "Vasco da Gama",
+    "inicio": "-",
+    "artilheiro": "Edmílson (Vasco da Gama) 11 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2013",
+    "code": "883A167BE19473D703C44CF8099AB9D7",
+    "campeao": "Botafogo",
+    "vice": "Flamengo",
+    "inicio": "-",
+    "artilheiro": "Hernane (Flamengo) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2012",
+    "code": "CD569F4E135080A80C254117A9C7AE60",
+    "campeao": "Fluminense",
+    "vice": "Botafogo",
+    "inicio": "-",
+    "artilheiro": "Alecssandro (Vasco), Somália (Boavista) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2011",
+    "code": "15E6B90EA107A7385237C445D4D83A79",
+    "campeao": "Flamengo",
+    "vice": "Fluminense",
+    "inicio": "-",
+    "artilheiro": "Fred (Fluminense), Frontini (Boavista) 10 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2010",
+    "code": "917296B9A068E68BDF94A3E2CAB75DF6",
+    "campeao": "Botafogo",
+    "vice": "Flamengo",
+    "inicio": "-",
+    "artilheiro": "Vágner Love (Flamengo) 15 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2009",
+    "code": "15D1EB6D9FC4505FAD4EDE0150D29171",
+    "campeao": "Flamengo",
+    "vice": "Botafogo",
+    "inicio": "-",
+    "artilheiro": "Maicosuel (Botafogo) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2008",
+    "code": "D40737813D18BCE66375388C6ECED004",
+    "campeao": "Flamengo",
+    "vice": "Botafogo",
+    "inicio": "-",
+    "artilheiro": "Wellington Paulista (Botafogo) 14 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2007",
+    "code": "87B1E77F1B2FEF1BE4396AFA382F355F",
+    "campeao": "Flamengo",
+    "vice": "Botafogo",
+    "inicio": "-",
+    "artilheiro": "Marcelo (Madureira) e Dodô (Botafogo) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2006",
+    "code": "E8E6B5DD845A283172501181E2DC1D4D",
+    "campeao": "Botafogo",
+    "vice": "Madureira",
+    "inicio": "-",
+    "artilheiro": "Dodô (Botafogo) 9 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2005",
+    "code": "FB533EB78D46DD48FCF7C9F2F681E7E9",
+    "campeao": "Fluminense",
+    "vice": "Volta Redonda",
+    "inicio": "-",
+    "artilheiro": "Túlio (Volta Redonda) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2004",
+    "code": "00996CC4D2875068DD1B00F6ED0A18D7",
+    "campeao": "Flamengo",
+    "vice": "Vasco da Gama",
+    "inicio": "-",
+    "artilheiro": "Valdir (Vasco) 14 gols1"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2003",
+    "code": "455889CCB44E48D2119BC45E10BBDB55",
+    "campeao": "Vasco da Gama",
+    "vice": "Fluminense",
+    "inicio": "-",
+    "artilheiro": "Fábio Bala (Fluminense) 10 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2002",
+    "code": "9FF6F9AB6B3221FD7E5D4B9129142228",
+    "campeao": "Fluminense",
+    "vice": "Americano",
+    "inicio": "-",
+    "artilheiro": "Fábio (Volta Redonda) 16 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2001",
+    "code": "2C12B219B00CFB3699C1426E340263BB",
+    "campeao": "Flamengo",
+    "vice": "Vasco da Gama",
+    "inicio": "-",
+    "artilheiro": "Edílson (Flamengo) 16 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "2000",
+    "code": "05F9A12524983DA597A25BD965412CFB",
+    "campeao": "Flamengo",
+    "vice": "Vasco da Gama",
+    "inicio": "-",
+    "artilheiro": "Romário (Vasco da Gama) 19 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1999",
+    "code": "E0018B54A45FD2B867C8FE3CB5588712",
+    "campeao": "Flamengo",
+    "vice": "Vasco da Gama",
+    "inicio": "-",
+    "artilheiro": "Romário (Flamengo) 16 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1998",
+    "code": "73811BD73BFB01284B6578D3AC1869A0",
+    "campeao": "Vasco da Gama",
+    "vice": "Flamengo",
+    "inicio": "-",
+    "artilheiro": "Romário (Flamengo) 10 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1997",
+    "code": "2B9E9FC88D2D509344844150F780F09C",
+    "campeao": "Botafogo",
+    "vice": "Vasco da Gama",
+    "inicio": "-",
+    "artilheiro": "Romário (Flamengo) 18 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1996",
+    "code": "E4966A7079E1E674A02341CD2498B810",
+    "campeao": "Flamengo",
+    "vice": "Vasco da Gama",
+    "inicio": "-",
+    "artilheiro": "Romário (Flamengo) 26 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1995",
+    "code": "EAF81E1EAE77949DA7672D05ED4E6BD9",
+    "campeao": "Fluminense",
+    "vice": "Flamengo",
+    "inicio": "-",
+    "artilheiro": "Túlio Maravilha (Botafogo) 27 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1994",
+    "code": "5C34ECE11A76B4860B8CBBA32FF695B0",
+    "campeao": "Vasco da Gama",
+    "vice": "Flamengo",
+    "inicio": "-",
+    "artilheiro": "Túlio Maravilha (Botafogo) e Charles Baiano (Flamengo) 14 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1993",
+    "code": "3E08E6C0C7624DFCA66000073447DFF8",
+    "campeao": "Vasco da Gama",
+    "vice": "Fluminense",
+    "inicio": "-",
+    "artilheiro": "Valdir (Vasco) 19 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1992",
+    "code": "4165D66ED2908C0DDCF9D1E2FBEF47A7",
+    "campeao": "Vasco da Gama",
+    "vice": "Flamengo",
+    "inicio": "-",
+    "artilheiro": "Ézio (Fluminense) 15 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1991",
+    "code": "97769E001DBE4661F0114D1303819653",
+    "campeao": "Flamengo",
+    "vice": "Fluminense",
+    "inicio": "-",
+    "artilheiro": "Gaúcho (Flamengo) 17 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1990",
+    "code": "FAC364AE5B62C380189279297986EDBF",
+    "campeao": "Botafogo",
+    "vice": "Vasco da Gama",
+    "inicio": "-",
+    "artilheiro": "Gaúcho (Flamengo) 14 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1989",
+    "code": "BE29A54DF4E7D038A6AA8ED1042D6B6A",
+    "campeao": "Botafogo",
+    "vice": "Flamengo",
+    "inicio": "-",
+    "artilheiro": "Bebeto (Flamengo) 18 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1988",
+    "code": "3AE742319FEE69DD30E579BC1498A53C",
+    "campeao": "Vasco da Gama",
+    "vice": "Flamengo",
+    "inicio": "-",
+    "artilheiro": "Bebeto (Flamengo) 17 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1987",
+    "code": "74149723FC90B082A2E5432D18B1A5F9",
+    "campeao": "Vasco da Gama",
+    "vice": "Flamengo",
+    "inicio": "-",
+    "artilheiro": "Romário (Vasco) 16 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1986",
+    "code": "DDDAC8815E0F6A904AA157D4C61063D5",
+    "campeao": "Flamengo",
+    "vice": "Vasco da Gama",
+    "inicio": "-",
+    "artilheiro": "Romário (Vasco) 20 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1985",
+    "code": "E8EF45FE49CA37A6F1656E3CD7931837",
+    "campeao": "Fluminense",
+    "vice": "Bangu",
+    "inicio": "-",
+    "artilheiro": "Roberto Dinamite (Vasco) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1984",
+    "code": "29162B6F8B6D12C48AB7DCC3E8FA3B53",
+    "campeao": "Fluminense",
+    "vice": "Flamengo",
+    "inicio": "-",
+    "artilheiro": "Baltazar (Botafogo) e Cláudio Adão (Bangu) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1983",
+    "code": "ADD7978B6A75DF9D6DD26B2B33D8D16E",
+    "campeao": "Fluminense",
+    "vice": "Flamengo",
+    "inicio": "-",
+    "artilheiro": "Luizinho Lemos 'Tombo' (América) 22 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1982",
+    "code": "0188E0DED31A5919EBBBB094357DB9C1",
+    "campeao": "Vasco da Gama",
+    "vice": "Flamengo",
+    "inicio": "-",
+    "artilheiro": "Zico (Flamengo) 21 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1981",
+    "code": "2A07101B94EFD702348EB818FAE2A1F2",
+    "campeao": "Flamengo",
+    "vice": "Vasco da Gama",
+    "inicio": "-",
+    "artilheiro": "Roberto Dinamite (Vasco) 31 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1980",
+    "code": "F789B47ACC68B8A084FDCDDFED4D80A9",
+    "campeao": "Fluminense",
+    "vice": "Vasco da Gama",
+    "inicio": "-",
+    "artilheiro": "Cláudio Adão (Fluminense) 20 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1979 (Especial)",
+    "code": "3E6F9E01F4013213F1B4996892016B1B",
+    "campeao": "Flamengo",
+    "vice": "Fluminense",
+    "inicio": "-",
+    "artilheiro": "Zico (Flamengo) 34 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1979",
+    "code": "B1A54759DF6CDDDC5EBAF795F0FE60BD",
+    "campeao": "Flamengo",
+    "vice": "Vasco da Gama",
+    "inicio": "-",
+    "artilheiro": "Zico (Flamengo) 26 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1978",
+    "code": "4B5CB2A2A2CDAF9D82CF9ECFA0F631F5",
+    "campeao": "Flamengo",
+    "vice": "Vasco da Gama",
+    "inicio": "-",
+    "artilheiro": "Zico (Flamengo), Cláudio Adão (Flamengo) e Roberto Dinamite (Vasco) 19 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1977",
+    "code": "B49A773AB8DE7D5EEBC4D00438843912",
+    "campeao": "Vasco da Gama",
+    "vice": "Flamengo",
+    "inicio": "Botafogo",
+    "artilheiro": "Zico (Flamengo) 27 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1976",
+    "code": "862E9A5E34885114A9AE1D54440917B8",
+    "campeao": "Fluminense",
+    "vice": "Vasco da Gama",
+    "inicio": "-",
+    "artilheiro": "Doval (Fluminense) 20 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1975",
+    "code": "247D1895AF7F4AE142094077E1DDF7CF",
+    "campeao": "Fluminense",
+    "vice": "Botafogo",
+    "inicio": "-",
+    "artilheiro": "Zico (Flamengo) 30 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1974",
+    "code": "2744370BE1E1DC137107180C316EC074",
+    "campeao": "Flamengo",
+    "vice": "Vasco da Gama",
+    "inicio": "-",
+    "artilheiro": "Luizinho Lemos 'Tombo' (América) 20 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1973",
+    "code": "75208CA31E4C20601562255A1A056EC1",
+    "campeao": "Fluminense",
+    "vice": "Flamengo",
+    "inicio": "-",
+    "artilheiro": "Dario (Flamengo) 15 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1972",
+    "code": "BBE31EF0254B9A7E55C1A4EC67829F10",
+    "campeao": "Flamengo",
+    "vice": "Fluminense",
+    "inicio": "-",
+    "artilheiro": "Doval (Flamengo) 16 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1971",
+    "code": "363C0511A3ACEAD667AD697084C65888",
+    "campeao": "Fluminense",
+    "vice": "Botafogo",
+    "inicio": "-",
+    "artilheiro": "Paulo Cézar Lima \"Caju\" (Botafogo) 11 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1970",
+    "code": "091D080D646B0CE063BCBC3916B9AAA0",
+    "campeao": "Vasco da Gama",
+    "vice": "Fluminense",
+    "inicio": "-",
+    "artilheiro": "Flávio (Fluminense) 18 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1969",
+    "code": "5B0FDA4408C61B54F67B059BA9CB83E7",
+    "campeao": "Fluminense",
+    "vice": "Flamengo",
+    "inicio": "-",
+    "artilheiro": "Flávio (Fluminense) 15 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1968",
+    "code": "2C03CAB18DADE967D45DB7845D794442",
+    "campeao": "Botafogo",
+    "vice": "Vasco da Gama",
+    "inicio": "-",
+    "artilheiro": "Roberto (Botafogo) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1967",
+    "code": "793A3CBE79E372C104148AC3F5697B92",
+    "campeao": "Botafogo",
+    "vice": "Bangu",
+    "inicio": "Botafogo",
+    "artilheiro": "Paulo Borges (Bangu) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1966",
+    "code": "857725A3CFB5C6046B973483D0846365",
+    "campeao": "Bangu",
+    "vice": "Flamengo",
+    "inicio": "-",
+    "artilheiro": "Paulo Borges (Bangu) 16 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1965",
+    "code": "148751EB2B08ED20D9FD3695462999B2",
+    "campeao": "Flamengo",
+    "vice": "Bangu",
+    "inicio": "Fluminense",
+    "artilheiro": "Amoroso (Fluminense) 10 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1964",
+    "code": "FCBFE89E12B95F0E6D8574276E4F7518",
+    "campeao": "Fluminense",
+    "vice": "Bangu",
+    "inicio": "Bangu",
+    "artilheiro": "Amoroso (Fluminense) 19 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1963",
+    "code": "E02EFFA0DF36E726D9A7158ABA9F64C8",
+    "campeao": "Flamengo",
+    "vice": "Fluminense",
+    "inicio": "Botafogo",
+    "artilheiro": "Bianchini (Bangu) 18 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1962",
+    "code": "E438F42C18F1FCE781C3A34D4E746C82",
+    "campeao": "Botafogo",
+    "vice": "Flamengo",
+    "inicio": "Botafogo",
+    "artilheiro": "Saulzinho (Vasco) 18 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1961",
+    "code": "C3F3C8E63D6E5849083F12A79F53F840",
+    "campeao": "Botafogo",
+    "vice": "Flamengo Vasco da Gama (*) Dividido",
+    "inicio": "Botafogo",
+    "artilheiro": "Amarildo (Botafogo) 18 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1960",
+    "code": "B91A2DAD2530E0978BA6CD07DB3445C4",
+    "campeao": "America",
+    "vice": "Fluminense",
+    "inicio": "Olaria",
+    "artilheiro": "Quarentinha (Botafogo) 25 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1959",
+    "code": "549C7583D5401AB33BB3C47C24369577",
+    "campeao": "Fluminense",
+    "vice": "Botafogo",
+    "inicio": "Flamengo",
+    "artilheiro": "Quarentinha (Botafogo) 27 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1958",
+    "code": "2093B045802EDD89A2D28C08FEFEE3B7",
+    "campeao": "Vasco da Gama",
+    "vice": "Flamengo",
+    "inicio": "Vasco da Gama",
+    "artilheiro": "Quarentinha (Botafogo) 20 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1957",
+    "code": "F1A773B6E8BF959949781A74D405B6AC",
+    "campeao": "Botafogo",
+    "vice": "Fluminense",
+    "inicio": "Madureira AC",
+    "artilheiro": "Paulo Valentim (Botafogo) 22 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1956",
+    "code": "E1F6D02CDF60F815B061B6F37BE22087",
+    "campeao": "Vasco da Gama",
+    "vice": "Fluminense",
+    "inicio": "Fluminense",
+    "artilheiro": "Waldo (Fluminense) 22 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1955",
+    "code": "6AEB3B8B9D9B0E8EDC1C8DBC6E236932",
+    "campeao": "Flamengo",
+    "vice": "America",
+    "inicio": "Bangu",
+    "artilheiro": "Paulinho (Flamengo) 23 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1954",
+    "code": "80D2CDC77C4C812C1B9FB19CF47A7934",
+    "campeao": "Flamengo",
+    "vice": "America",
+    "inicio": "Fluminense",
+    "artilheiro": "Dino da Costa (Botafogo) 24 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1953",
+    "code": "7777114B8A16DF97C7B4C3C4A79EF40C",
+    "campeao": "Flamengo",
+    "vice": "Fluminense",
+    "inicio": "Canto do Rio",
+    "artilheiro": "Benitez (Flamengo) 22 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1952",
+    "code": "8E67791EB05372CFD4904EC60A9745CB",
+    "campeao": "Vasco da Gama",
+    "vice": "Flamengo Fluminense (*) Dividido",
+    "inicio": "Flamengo",
+    "artilheiro": "Zizinho (Bangu), Menezes (Bangu) 19 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1951",
+    "code": "FB6A67A1B631D56DD0380EE957E64E2B",
+    "campeao": "Fluminense",
+    "vice": "Bangu",
+    "inicio": "Flamengo",
+    "artilheiro": "Carlyle (Fluminense) 23 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1950",
+    "code": "4FC507B7D9E5803B9008BBCA00A7AD71",
+    "campeao": "Vasco da Gama",
+    "vice": "America",
+    "inicio": "Bangu",
+    "artilheiro": "Ademir Menezes (Vasco da Gama) 25 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1949",
+    "code": "54EBE3D56EFCA593443848278DA5EDDA",
+    "campeao": "Vasco da Gama",
+    "vice": "Fluminense",
+    "inicio": "America",
+    "artilheiro": "Ademir Menezes (Vasco da Gama) 30 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1948",
+    "code": "3EF420DCFC7E7B8B5459F27F182819F0",
+    "campeao": "Botafogo",
+    "vice": "Vasco da Gama",
+    "inicio": "Vasco da Gama",
+    "artilheiro": "Octávio (Botafogo), Orlando (Fluminense) 21 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1947",
+    "code": "1F237A972E5378747D62C2554D5F6B5F",
+    "campeao": "Vasco da Gama",
+    "vice": "Botafogo",
+    "inicio": "Botafogo",
+    "artilheiro": "Dimas (Vasco da Gama) 18 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1946",
+    "code": "743224A41FFC699152F0DE6C8A36225A",
+    "campeao": "Fluminense",
+    "vice": "Botafogo",
+    "inicio": "Flamengo",
+    "artilheiro": "Rodrigues (Fluminense) 28 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1945",
+    "code": "AFECF63A7962E72C12EC97FB6E6A5F06",
+    "campeao": "Vasco da Gama",
+    "vice": "Botafogo",
+    "inicio": "Vasco da Gama",
+    "artilheiro": "Lelé (Vasco da Gama) 15 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1944",
+    "code": "A8ECFE4C20E20AC6B9A6B1ED16C7FF9B",
+    "campeao": "Flamengo",
+    "vice": "Botafogo Vasco da Gama (*) Dividido",
+    "inicio": "Vasco da Gama",
+    "artilheiro": "Geraldino (Canto do Rio) 19 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1943",
+    "code": "61FACB5CA75A0425BD3F5A1F10E7F0E3",
+    "campeao": "Flamengo",
+    "vice": "Fluminense",
+    "inicio": "Fluminense",
+    "artilheiro": "João Pinto (São Cristóvão) 26 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1942",
+    "code": "4680FFB6D40E529A19B2C71551AD1C59",
+    "campeao": "Flamengo",
+    "vice": "Botafogo FC",
+    "inicio": "Vasco da Gama",
+    "artilheiro": "Heleno (Botafogo FC) 28 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1941",
+    "code": "089E46205B1826B52D082FBFAB059D44",
+    "campeao": "Fluminense",
+    "vice": "Flamengo",
+    "inicio": "Fluminense",
+    "artilheiro": "Pirillo (Flamengo) 39 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1940",
+    "code": "830DC9D55CF6AF4ACB9BA7D18A4764BC",
+    "campeao": "Fluminense",
+    "vice": "Flamengo",
+    "inicio": "Fluminense",
+    "artilheiro": "Leônidas da Silva (Flamengo) 30 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1939",
+    "code": "EF164529E1A0B0691EC347827BB9DC40",
+    "campeao": "Flamengo",
+    "vice": "Botafogo FC",
+    "inicio": "Madureira AC",
+    "artilheiro": "Carvalho Leite (Botafogo FC) 22 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1938",
+    "code": "12256A99BA4EDDFA93AD3C433AE80C87",
+    "campeao": "Fluminense",
+    "vice": "Flamengo",
+    "inicio": "Botafogo FC",
+    "artilheiro": "Carvalho Leite (Botafogo FC), Leônidas da Silva (Flamengo) 16 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1937 (LFRJ)",
+    "code": "3D20630DE3C7D005BBAD1817836AA3DF",
+    "campeao": "Fluminense",
+    "vice": "Flamengo",
+    "inicio": "-",
+    "artilheiro": "Niginho (Vasco da Gama) 25 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1937 (FMD)",
+    "code": "BFB378574FA295655B156FA2ABC9B0D4",
+    "campeao": "São Cristóvão AC",
+    "vice": "Madureira AC",
+    "inicio": "São Cristóvão AC",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1936 (LCF)",
+    "code": "E5CC1963A4C950549D1C3CC8FE8F3873",
+    "campeao": "Fluminense",
+    "vice": "Flamengo",
+    "inicio": "-",
+    "artilheiro": "Hércules (Fluminense) 23 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1936 (FMD)",
+    "code": "C881962EAC40F5767923B0E08B8B2EF5",
+    "campeao": "Vasco da Gama",
+    "vice": "Madureira AC",
+    "inicio": "-",
+    "artilheiro": "Carvalho Leite (Botafogo FC) 15 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1935 (LCF)",
+    "code": "8006DCCE09688CEAD5CEB7F5D77341A8",
+    "campeao": "America",
+    "vice": "Fluminense",
+    "inicio": "-",
+    "artilheiro": "China (Bonsucesso) 16 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1935 (FMD)",
+    "code": "9E62DFC22C8C56B48E62B60626EA8251",
+    "campeao": "Botafogo FC",
+    "vice": "Vasco da Gama",
+    "inicio": "-",
+    "artilheiro": "Ladislau (Bangu) 18 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1934 (LMDT)",
+    "code": "CC9D509640FED41967A6A47A6CC9C6F6",
+    "campeao": "São José",
+    "vice": "Sporting Brasil",
+    "inicio": "Sporting Brasil",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1934 (LCF)",
+    "code": "7DAD604C7CB8DDB39C307A68E10A6624",
+    "campeao": "Vasco da Gama",
+    "vice": "São Cristóvão AC",
+    "inicio": "Bangu",
+    "artilheiro": "Nelson (Flamengo) 10 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1934 (AMEA)",
+    "code": "24372D350ECA9A1770C7127739FE1AA5",
+    "campeao": "Botafogo FC",
+    "vice": "Andarahy Mavilis (*) Dividido",
+    "inicio": "Botafogo FC",
+    "artilheiro": "Bianco (Andarahy) 17 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1933 (LMDT)",
+    "code": "BA3F73468A1551E8C650A542B4497050",
+    "campeao": "Viação Excelsior",
+    "vice": "Sudan",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1933 (LCF)",
+    "code": "CB548FE4FE3F439D4AF1C16F99F1AD93",
+    "campeao": "Bangu",
+    "vice": "Fluminense",
+    "inicio": "-",
+    "artilheiro": "Tião (Bangu) 15 (13?) gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1933 (AMEA)",
+    "code": "BADFBE076703B4B21A06405A2FD094C8",
+    "campeao": "Botafogo FC",
+    "vice": "Olaria",
+    "inicio": "São Cristóvão AC",
+    "artilheiro": "Nilo (Botafogo FC) 19 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1932 (LMDT)",
+    "code": "03FB325C756BB11F47D3BB30D495362A",
+    "campeao": "SC Boa Vista",
+    "vice": "-",
+    "inicio": "Deodoro",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1932 (AMEA)",
+    "code": "7765E4C3DE289CC2EF0D9F05AEFA0501",
+    "campeao": "Botafogo FC",
+    "vice": "Flamengo",
+    "inicio": "Vasco da Gama",
+    "artilheiro": "Preguinho (Fluminense) 21 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1931 (LMDT)",
+    "code": "E51EAF2027108BF9E01E6D564708DE13",
+    "campeao": "Oriente",
+    "vice": "Sportivo Santa Cruz",
+    "inicio": "Jornal do Commercio",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1931 (AMEA)",
+    "code": "898C75F5861479CD372B26DBA497F5B3",
+    "campeao": "America",
+    "vice": "Vasco da Gama",
+    "inicio": "Vasco da Gama",
+    "artilheiro": "Russinho (Vasco da Gama) 17 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1930 (LMDT)",
+    "code": "64E01A470F0E5DCBA10B8AB92008C325",
+    "campeao": "Sportivo Santa Cruz",
+    "vice": "SC América",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1930 (AMEA)",
+    "code": "6B75422CE6DE1F2C4DE1555ECC9A0D6F",
+    "campeao": "Botafogo FC",
+    "vice": "Vasco da Gama",
+    "inicio": "Vasco da Gama",
+    "artilheiro": "Ladislau (Bangu) 20 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1929 (LMDT)",
+    "code": "FD7251BEF26BDFF9875ABC2D27E81FEF",
+    "campeao": "SC América",
+    "vice": "Mavilis",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1929 (AMEA)",
+    "code": "5986B4CD24DA2A2C6B3CB45795A49E36",
+    "campeao": "Vasco da Gama",
+    "vice": "America",
+    "inicio": "Vasco da Gama",
+    "artilheiro": "Russinho (Vasco da Gama), Telê (América) 23 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1928 (LMDT)",
+    "code": "26E6501684FA4785318B559E72F5CC66",
+    "campeao": "SC América",
+    "vice": "Campo Grande AC",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1928 (AMEA)",
+    "code": "35BF8654E37CAE4E785C1A852BC4C6B6",
+    "campeao": "America",
+    "vice": "Vasco da Gama",
+    "inicio": "São Cristóvão AC",
+    "artilheiro": "Vicente (São Christóvão AC) 21 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1927 (LMDT)",
+    "code": "7F7A9ABD78769DEFE91F27945AA3B5FE",
+    "campeao": "Modesto",
+    "vice": "-",
+    "inicio": "Modesto",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1927 (AMEA)",
+    "code": "87FCAD67E644E70F564C3FC12F3E8167",
+    "campeao": "Flamengo",
+    "vice": "Fluminense",
+    "inicio": "Fluminense",
+    "artilheiro": "Nilo (Botafogo FC) 30 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1926 (LMDT)",
+    "code": "3E8D2BB8F6AEE4EAA365F64F90624716",
+    "campeao": "Modesto",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1926 (AMEA)",
+    "code": "7CE1BC318E2F98BFE5AA340345E77FDD",
+    "campeao": "São Cristóvão AC",
+    "vice": "Vasco da Gama",
+    "inicio": "Vasco da Gama",
+    "artilheiro": "Vicente (São Christóvão AC) 25 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1925 (LMDT)",
+    "code": "788EDF4113FAF2367D9C55DC3E5D7FE2",
+    "campeao": "Engenho de Dentro",
+    "vice": "Americano FC",
+    "inicio": "São Paulo-Rio",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1925 (AMEA)",
+    "code": "33620D9664A723E5CB89879B1C01E853",
+    "campeao": "Flamengo",
+    "vice": "Fluminense",
+    "inicio": "Fluminense",
+    "artilheiro": "Nonô (Flamengo) 27 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1924 (LMDT)",
+    "code": "D746600F3FD6483687643D70751BC791",
+    "campeao": "Vasco da Gama",
+    "vice": "Bonsucesso",
+    "inicio": "Andarahy",
+    "artilheiro": "Telê (Andarahy) 17 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1924 (AMEA)",
+    "code": "332C4EB611B49FAC55358C79D5400CBD",
+    "campeao": "Fluminense",
+    "vice": "Flamengo",
+    "inicio": "Fluminense",
+    "artilheiro": "Nilo (Fluminense) 28 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1923",
+    "code": "BB4528873A92C4D29FA8DD70A3052F06",
+    "campeao": "Vasco da Gama",
+    "vice": "Flamengo",
+    "inicio": "Mackenzie",
+    "artilheiro": "Nonô (Flamengo) 17 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1922",
+    "code": "6E463CC88780102885C9F325DABCFB86",
+    "campeao": "America",
+    "vice": "Flamengo",
+    "inicio": "Flamengo",
+    "artilheiro": "Braz de Oliveira (Carioca) 15 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1921",
+    "code": "9D60A1BD57D7CE799B0AF03B4FA09C76",
+    "campeao": "Flamengo",
+    "vice": "America",
+    "inicio": "Palmeiras",
+    "artilheiro": "Sylvio Moreira 'Cecy' (Villa Isabel) 15 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1920",
+    "code": "97F5D606F867FC89BFBE6B8F707774E4",
+    "campeao": "Flamengo",
+    "vice": "Fluminense",
+    "inicio": "Flamengo",
+    "artilheiro": "Arlindo (Botafogo) e Claudionor 'Bolão' (Bangu) 18 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1919",
+    "code": "7597086F69F4941483500FD0D85A0D85",
+    "campeao": "Fluminense",
+    "vice": "Flamengo",
+    "inicio": "Carioca",
+    "artilheiro": "Braz de Oliveira (São Christóvão AC) 24 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1918",
+    "code": "47D12884E6CF2D7402C0C49C67C65C39",
+    "campeao": "Fluminense",
+    "vice": "Botafogo FC",
+    "inicio": "São Cristóvão AC",
+    "artilheiro": "Luiz Menezes (Botafogo FC) 21 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1917",
+    "code": "87308E25EB4FC7213D67D57BD9EDA661",
+    "campeao": "Fluminense",
+    "vice": "America",
+    "inicio": "-",
+    "artilheiro": "Luiz Menezes (Botafogo FC) 16 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1916",
+    "code": "580069FEFEBC1BC5700860A17006D757",
+    "campeao": "America",
+    "vice": "Botafogo FC",
+    "inicio": "Fluminense",
+    "artilheiro": "Aluizio (Botafogo FC) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1915",
+    "code": "195CDBC2ED4B0291562CF0D262FA55F3",
+    "campeao": "Flamengo",
+    "vice": "Fluminense",
+    "inicio": "-",
+    "artilheiro": "Welfare (Fluminense) 19 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1914",
+    "code": "474FE68F562DCF46A394D50DE73CDDB6",
+    "campeao": "Flamengo",
+    "vice": "America Botafogo FC (*) Dividido",
+    "inicio": "-",
+    "artilheiro": "Bartholomeu \"Barthô\" (Fluminense) 10 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1913",
+    "code": "E65D0273ECE59CEFC220249424EBC07B",
+    "campeao": "America",
+    "vice": "Botafogo FC Flamengo (*) Dividido",
+    "inicio": "-",
+    "artilheiro": "Mimi Sodré (Botafogo FC) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1912 (LMSA)",
+    "code": "E1EFE2D1DD5800987CBEA16FC3840810",
+    "campeao": "Paysandu",
+    "vice": "Flamengo",
+    "inicio": "-",
+    "artilheiro": "Harry A. Robinson (Paysandu) 26 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1912 (AFRJ)",
+    "code": "9674BE126150242BED8A37E5FC83CBFB",
+    "campeao": "Botafogo FC",
+    "vice": "SC Americano",
+    "inicio": "-",
+    "artilheiro": "Mimi Sodré (Botafogo FC) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1911",
+    "code": "D3F51B8B88EBA65506DBD5E02A3A81BE",
+    "campeao": "Fluminense",
+    "vice": "America",
+    "inicio": "-",
+    "artilheiro": "James Calvert (Fluminense) 7 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1910",
+    "code": "BD0DC835A7BD09EB388451E24038D971",
+    "campeao": "Botafogo FC",
+    "vice": "Fluminense",
+    "inicio": "-",
+    "artilheiro": "Abelardo de Lamare (Botafogo FC) 22 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1909",
+    "code": "534DB91625F1BECCD72ECF6F29911933",
+    "campeao": "Fluminense",
+    "vice": "Botafogo FC",
+    "inicio": "-",
+    "artilheiro": "Flávio Ramos (Botafogo FC) 18 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1908",
+    "code": "DE04D39B8DBBC9FA16AA4535975AA518",
+    "campeao": "Fluminense",
+    "vice": "America Botafogo FC (*) Dividido",
+    "inicio": "-",
+    "artilheiro": "Edwin Cox (Fluminense) 11 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1907",
+    "code": "2D74FC03290AA97FFF91092AAB7F2A5A",
+    "campeao": "Botafogo FC Fluminense (*) Dividido",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "Flávio Ramos (Botafogo FC) 6 gols"
+   },
+   {
+    "competicao": "Campeonato Carioca",
+    "temporada": "1906",
+    "code": "D868920C830AD300DB7282D40DA28A48",
+    "campeao": "Fluminense",
+    "vice": "Paysandu",
+    "inicio": "-",
+    "artilheiro": "Horácio Costa Santos (Fluminense) 18 gols"
+   }
+  ]
+ },
+ "bra-mg-1": {
+  "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=summary&lang=pt-br&name=F816564FADE709942CB9F163E512A0CF95EC6C45C2C376D7E8C4D326DCBC1E6E&state=MG&country=BR",
+  "edicoes": [
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2026",
+    "code": "A967A5FFBF6F4065F567AC2CB4943D72",
+    "campeao": "Cruzeiro",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Kaio Jorge (Cruzeiro) 7 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2025",
+    "code": "1F66E9CB59402FBFBD80F981C49ADF58",
+    "campeao": "Atlético",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "Hulk (Atlético) 7 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2024",
+    "code": "0437E7FFEA45DFA042D2E32E92A39419",
+    "campeao": "Atlético",
+    "vice": "Cruzeiro",
+    "inicio": "-",
+    "artilheiro": "Jonathas (Athletic Club), Hulk (Atlético) 7 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2023",
+    "code": "2580565972F4A2C771ED42F9E6C3F468",
+    "campeao": "Atlético",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "Hulk (Atlético) 11 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2022",
+    "code": "50D8B5935E9DD66121E17093058A1D40",
+    "campeao": "Atlético",
+    "vice": "Cruzeiro",
+    "inicio": "-",
+    "artilheiro": "Hulk (Atlético) 10 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2021",
+    "code": "CEB3E4F8BC823ACADB974A10AAE9B2BF",
+    "campeao": "Atlético",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "Rodolfo (América) 7 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2020",
+    "code": "A787AF05DCE3DE6CA7C47397220AC396",
+    "campeao": "Atlético",
+    "vice": "Tombense",
+    "inicio": "-",
+    "artilheiro": "Rubens (Tombense) 7 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2019",
+    "code": "B1AAD878B2FC5D39190897F516E32BF1",
+    "campeao": "Cruzeiro",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Fred (Cruzeiro) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2018",
+    "code": "B18E5B6985476F1D9ADED81221DC0404",
+    "campeao": "Cruzeiro",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Aylon (América), Ricardo Oliveira (Atlético) 6 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2017",
+    "code": "D6C4BCADF2491A4A9851648F64C5831B",
+    "campeao": "Atlético",
+    "vice": "Cruzeiro",
+    "inicio": "-",
+    "artilheiro": "Fred (Atlético) 10 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2016",
+    "code": "44BEECF54F8A84BB69826D25ABF49135",
+    "campeao": "América",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Robinho (Atlético) 9 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2015",
+    "code": "2E17E1DFE87554951B86E7C465287D47",
+    "campeao": "Atlético",
+    "vice": "Caldense",
+    "inicio": "-",
+    "artilheiro": "Leandro Damião (Cruzeiro) 9 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2014",
+    "code": "EFC4BF0CF1D9D169BAED6931BDF06A66",
+    "campeao": "Cruzeiro",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Mancini (Villa Nova) 7 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2013",
+    "code": "C71D8997EA6CE7BD78C05F798868CE08",
+    "campeao": "Atlético",
+    "vice": "Cruzeiro",
+    "inicio": "-",
+    "artilheiro": "Júnior Negão (Tombense) 8 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2012",
+    "code": "BFAEF73FDBADBAB0E0F5269C186B20A9",
+    "campeao": "Atlético",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "Wellington Paulista (Cruzeiro) 11 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2011",
+    "code": "C4393C9981D6C9139DB472DFA2A759D2",
+    "campeao": "Cruzeiro",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Fábio Júnior (América) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2010",
+    "code": "6EF012A3C8AD2F84BF1EA5C193CD0334",
+    "campeao": "Atlético",
+    "vice": "Ipatinga",
+    "inicio": "-",
+    "artilheiro": "Eraldo (Democrata/GV) 11 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2009",
+    "code": "77F92AB01EFF93136746A73F05EF0933",
+    "campeao": "Cruzeiro",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Diego Tardelli (Atlético) 16 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2008",
+    "code": "6B6972AA7A71355C038AF66C26FA47D6",
+    "campeao": "Cruzeiro",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Jajá (Guarani) 7 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2007",
+    "code": "1557C90B3392804E85E6BA8663011FB1",
+    "campeao": "Atlético",
+    "vice": "Cruzeiro",
+    "inicio": "-",
+    "artilheiro": "Araújo (Cruzeiro) 11 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2006",
+    "code": "3106DDA3E5E33225A85A4A737FD272D1",
+    "campeao": "Cruzeiro",
+    "vice": "Ipatinga",
+    "inicio": "Democrata(SL)",
+    "artilheiro": "Marcelo Pelé (Democrata/SL) 9 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2005",
+    "code": "3D2AB4131B3E59C0A4E7564239633C47",
+    "campeao": "Ipatinga",
+    "vice": "Cruzeiro",
+    "inicio": "-",
+    "artilheiro": "Fred (Cruzeiro) 14 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2004",
+    "code": "EB6448E3691EE697D386188BD4405D97",
+    "campeao": "Cruzeiro",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Alex (Cruzeiro) 14 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2003",
+    "code": "03A791CFEE0BCE47BD52DE4BAD595ACD",
+    "campeao": "Cruzeiro",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Guilherme (Atlético) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2002",
+    "code": "F4D818ADF2669B6D19248569095438D6",
+    "campeao": "Caldense",
+    "vice": "Ipatinga",
+    "inicio": "-",
+    "artilheiro": "Gustavinho (Caldense) 8 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2001",
+    "code": "A3954F9F0244BB329CF191E14D98F0A7",
+    "campeao": "América",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Guilherme (Atlético) 10 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "2000",
+    "code": "55A4E3CEA4FA75058E6CFE72C4F43687",
+    "campeao": "Atlético",
+    "vice": "Cruzeiro",
+    "inicio": "-",
+    "artilheiro": "Ditinho (URT), Joãozinho (Ipatinga) 14 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1999",
+    "code": "87F6AF693278B198E2ED04432C2BB1C7",
+    "campeao": "Atlético",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "Ditinho (URT) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1998",
+    "code": "A655B59DE1D3DB4BB661358FC4FB140A",
+    "campeao": "Cruzeiro",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Marques (Atlético) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1997",
+    "code": "82C35F05D0346686DD7F21EEFBBF3728",
+    "campeao": "Cruzeiro",
+    "vice": "Villa Nova",
+    "inicio": "-",
+    "artilheiro": "Rinaldo (América) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1996",
+    "code": "97F05EFD0E7AC2DDBC7B97E9E741FA0C",
+    "campeao": "Cruzeiro",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Marcelo Ramos (Cruzeiro) 23 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1995",
+    "code": "E6DFAB40A8CB70DD1D0A76FA4EBFC1F6",
+    "campeao": "Atlético",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "Renaldo (Atlético) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1994",
+    "code": "CF555D0AF69EF550B2DC0DDF9F3995EE",
+    "campeao": "Cruzeiro",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Ronaldo (Cruzeiro) 22 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1993",
+    "code": "0958B823BA39E80C66CAF58251301FF4",
+    "campeao": "América",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Hamílton (América) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1992",
+    "code": "EDCDE0CB3B643CA9D289AA21624A5302",
+    "campeao": "Cruzeiro",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "Toto (Cruzeiro) 16 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1991",
+    "code": "8F6E74AC0770A4E196F3BA09AD592CB4",
+    "campeao": "Atlético",
+    "vice": "Democrata(GV)",
+    "inicio": "-",
+    "artilheiro": "Gilmar (Democrata/GV) 14 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1990",
+    "code": "C16FA835B82A89C9D6A8B04FC80968C5",
+    "campeao": "Cruzeiro",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Sílvio (América) 20 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1989",
+    "code": "E29DCD24B1AF20A1BA271788C905425E",
+    "campeao": "Atlético",
+    "vice": "Cruzeiro",
+    "inicio": "-",
+    "artilheiro": "Gérson (Atlético) 19 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1988",
+    "code": "FB545597F42AC93CFC8DD04D83234AB9",
+    "campeao": "Atlético",
+    "vice": "Cruzeiro",
+    "inicio": "-",
+    "artilheiro": "Hamílton (Cruzeiro) 16 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1987",
+    "code": "FC3BE9D356A7DDC9F6844DEA757B01E0",
+    "campeao": "Cruzeiro",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Carlos Henrique (Uberlândia), Luizão (Tupi) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1986",
+    "code": "8CA8C7510030A09806791D8A003D3E16",
+    "campeao": "Atlético",
+    "vice": "Cruzeiro",
+    "inicio": "-",
+    "artilheiro": "Nunes (Atlético) 26 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1985",
+    "code": "F663BE58F9BAC1F573E3D077D61E1576",
+    "campeao": "Atlético",
+    "vice": "Cruzeiro",
+    "inicio": "-",
+    "artilheiro": "Éverton (Atlético) 16 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1984",
+    "code": "BAF8498EEC3F0AF76CFE7D3549C4E32E",
+    "campeao": "Cruzeiro",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Carlos Alberto Seixas (Cruzeiro) 14 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1983",
+    "code": "3ABA14672EF2F7FD8EEF4F36D828C693",
+    "campeao": "Atlético",
+    "vice": "Cruzeiro",
+    "inicio": "Uberlândia",
+    "artilheiro": "Paulinho (Atlético), Carlinhos e Tostão II (Cruzeiro) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1982",
+    "code": "B467E773DA8F27A8108DBDF016367EF4",
+    "campeao": "Atlético",
+    "vice": "Cruzeiro",
+    "inicio": "-",
+    "artilheiro": "Tostão II (Cruzeiro) 17 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1981",
+    "code": "8C2F4F5D83ECAB705D9994AFA3C345EB",
+    "campeao": "Atlético",
+    "vice": "Cruzeiro",
+    "inicio": "-",
+    "artilheiro": "Vágner (América) 16 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1980",
+    "code": "0F46F9124F254574036C67A9D05405E8",
+    "campeao": "Atlético",
+    "vice": "Cruzeiro",
+    "inicio": "-",
+    "artilheiro": "Mauro (Cruzeiro) 18 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1979",
+    "code": "55D05476A4F53FE30FD569EA898038BD",
+    "campeao": "Atlético",
+    "vice": "Cruzeiro",
+    "inicio": "-",
+    "artilheiro": "Fernando Roberto (Guarani) 16 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1978",
+    "code": "C9D04A0676AF6F2FDAC2D3233CF66905",
+    "campeao": "Atlético",
+    "vice": "Cruzeiro",
+    "inicio": "-",
+    "artilheiro": "Luís Alberto (Valeriodoce) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1977",
+    "code": "12F3AD20AD2AB2BD0713DE5CD6FEF3EF",
+    "campeao": "Cruzeiro",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Eli Carlos (Cruzeiro) 17 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1976",
+    "code": "0C036F484C43C45E78EE12E033B8FDBB",
+    "campeao": "Atlético",
+    "vice": "Cruzeiro",
+    "inicio": "-",
+    "artilheiro": "Marcão (América) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1975",
+    "code": "B479D0809260A5D274FF388A4D002589",
+    "campeao": "Cruzeiro",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Palhinha (Cruzeiro) 10 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1974",
+    "code": "408E46BD4E6E0E105D1FE5124A3005EB",
+    "campeao": "Cruzeiro",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Dario (Atlético) 24 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1973",
+    "code": "A94E16E412A9762F4ABC74E365FF1737",
+    "campeao": "Cruzeiro",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "Campos (Atlético) 15 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1972",
+    "code": "7D2682F667D9170ACF6132753813F547",
+    "campeao": "Cruzeiro",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Dario (Atlético) 22 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1971",
+    "code": "D3FCE16407F8DD7F93A447F9703F59FA",
+    "campeao": "América",
+    "vice": "Cruzeiro",
+    "inicio": "-",
+    "artilheiro": "Jair Bala (América) 14 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1970",
+    "code": "4532B1A4EB4556C88539825909AB0982",
+    "campeao": "Atlético",
+    "vice": "Cruzeiro",
+    "inicio": "-",
+    "artilheiro": "Dario (Atlético) 16 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1969",
+    "code": "B13901FE3D0B83087D0088B83F37CF1D",
+    "campeao": "Cruzeiro",
+    "vice": "Atlético",
+    "inicio": "Valeriodoce",
+    "artilheiro": "Dario (Atlético) 29 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1968",
+    "code": "CE6C8762CF0F13931D0E1545B93E875D",
+    "campeao": "Cruzeiro",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Tostão (Cruzeiro) 20 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1967",
+    "code": "EEC839AFFE59D2FB8FD2CB83C54040B8",
+    "campeao": "Cruzeiro",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Tostão (Cruzeiro) 20 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1966",
+    "code": "DE3FB1F5808ECF13D00B60956BC45D61",
+    "campeao": "Cruzeiro",
+    "vice": "Atlético",
+    "inicio": "Cruzeiro",
+    "artilheiro": "Tostão (Cruzeiro) 18 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1965",
+    "code": "09E077C79FE3D0753EF29442803BB90C",
+    "campeao": "Cruzeiro",
+    "vice": "América",
+    "inicio": "Siderúrgica",
+    "artilheiro": "Roberto Mauro (Atlético) 17 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1964",
+    "code": "8E14F4E3481E0A88DFF3E76000BC5E7D",
+    "campeao": "Siderúrgica",
+    "vice": "América",
+    "inicio": "Guarani",
+    "artilheiro": "Jair Bala (América) 19 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1963",
+    "code": "E4E29962BB7194038013C15FF0E6600C",
+    "campeao": "Atlético",
+    "vice": "Democrata(SL)",
+    "inicio": "Renascença",
+    "artilheiro": "Fazendeiro (Uberlândia), Viladônega (Atlético) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1962",
+    "code": "183A703EB1891D5193013DAA256AEE81",
+    "campeao": "Atlético",
+    "vice": "Cruzeiro",
+    "inicio": "Valeriodoce",
+    "artilheiro": "Marco Antônio (América) 21 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1961",
+    "code": "6885E386F575EF7A7E83054A3C8AA3D5",
+    "campeao": "Cruzeiro",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "Amauri Horta (América), Gilberto (Pedro Leopoldo) 14 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1960",
+    "code": "2197208DC6FDABA37610004EC437F6F4",
+    "campeao": "Cruzeiro",
+    "vice": "Siderúrgica",
+    "inicio": "-",
+    "artilheiro": "Miltinho (Sete de Setembro) 29 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1959",
+    "code": "10E671068A87AE80BD2B38FBEC5B033D",
+    "campeao": "Cruzeiro",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "Silvinho (Democrata-SL) 20 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1958",
+    "code": "F9EA190A90DC9008AEC5F708A8CCE5DF",
+    "campeao": "Atlético",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "Dino (Atlético) 18 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1957",
+    "code": "49163ADE9A955FB085373DCB4007856C",
+    "campeao": "América",
+    "vice": "Democrata(SL)",
+    "inicio": "América",
+    "artilheiro": "Bertôlo (Democrata-SL) 16 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1956",
+    "code": "4DA0070E2686C1C90E08836F1C234AA5",
+    "campeao": "Atlético Cruzeiro (*) Dividido",
+    "vice": "-",
+    "inicio": "Siderúrgica",
+    "artilheiro": "Tomazinho (Atlético) 17 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1955",
+    "code": "936BBA19EB14CF7C87C8F7D84AE5E66C",
+    "campeao": "Atlético",
+    "vice": "Democrata(SL)",
+    "inicio": "América",
+    "artilheiro": "Biguá (Democrata(SL)) 16 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1954",
+    "code": "83FA87FD038C2F71E6FDEF0068B52A53",
+    "campeao": "Atlético",
+    "vice": "Cruzeiro",
+    "inicio": "Atlético",
+    "artilheiro": "Raimundinho (Cruzeiro) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1953",
+    "code": "F32BEEE2541EF5DDE92F71D17CA91DE9",
+    "campeao": "Atlético",
+    "vice": "Villa Nova",
+    "inicio": "Villa Nova",
+    "artilheiro": "Escurinho (Villa Nova) 17 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1952",
+    "code": "058AFB9E01C3AE422B2244EDB410AAA6",
+    "campeao": "Atlético",
+    "vice": "América Siderúrgica (*) Dividido",
+    "inicio": "Asas",
+    "artilheiro": "Vavá (Atlético) 15 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1951",
+    "code": "BC3AE8B0D2765D32995C913E13687342",
+    "campeao": "Villa Nova",
+    "vice": "Atlético",
+    "inicio": "Siderúrgica",
+    "artilheiro": "Lucas Miranda (Atlético) 16 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1950",
+    "code": "C10E829223AA3637972F71740067FFC8",
+    "campeao": "Atlético",
+    "vice": "Siderúrgica",
+    "inicio": "Atlético",
+    "artilheiro": "Nívio (Atlético) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1949",
+    "code": "B1CF09E7168681B7A3375FAD4835BD95",
+    "campeao": "Atlético",
+    "vice": "América",
+    "inicio": "Atlético",
+    "artilheiro": "Osório (Villa Nova) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1948",
+    "code": "4A4DBC2C7398D122D4F7794DEAF8C3D4",
+    "campeao": "América",
+    "vice": "Atlético",
+    "inicio": "Cruzeiro",
+    "artilheiro": "Petrônio (América) 19 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1947",
+    "code": "5334F3AEF4F6071FC961C8477333EC3B",
+    "campeao": "Atlético",
+    "vice": "Villa Nova",
+    "inicio": "Atlético",
+    "artilheiro": "Lêro (Atlético) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1946",
+    "code": "66514FAC1E941D449D89C51FA226AC49",
+    "campeao": "Atlético",
+    "vice": "Villa Nova",
+    "inicio": "Villa Nova",
+    "artilheiro": "Lêro (Atlético) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1945",
+    "code": "ADF1FB36948C7443105F10BEFD156CC9",
+    "campeao": "Cruzeiro",
+    "vice": "Villa Nova",
+    "inicio": "América",
+    "artilheiro": "Niginho (Cruzeiro) 14 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1944",
+    "code": "6A20DD292CEC3E737FBA33A3F91154DB",
+    "campeao": "Cruzeiro",
+    "vice": "Atlético",
+    "inicio": "Cruzeiro",
+    "artilheiro": "Ceci (Villa Nova) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1943",
+    "code": "521992FED6C28BB8012227AEA5D8AFC2",
+    "campeao": "Cruzeiro",
+    "vice": "Atlético",
+    "inicio": "Cruzeiro",
+    "artilheiro": "Alcides (Cruzeiro) 9 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1942",
+    "code": "D9C9613CE6F75A26E1E8F01AFAB54110",
+    "campeao": "Atlético",
+    "vice": "Palestra Mineiro",
+    "inicio": "Siderúrgica",
+    "artilheiro": "Tião (Atlético) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1941",
+    "code": "B7BCE496E078538D29D2F42910EB8467",
+    "campeao": "Atlético",
+    "vice": "Siderúrgica",
+    "inicio": "Palestra Itália",
+    "artilheiro": "Cecy (Siderúrgica) 16 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1940",
+    "code": "55CF25A1FCFC91331449C2E2816D9FD2",
+    "campeao": "Palestra Itália",
+    "vice": "Atlético",
+    "inicio": "Palestra Itália",
+    "artilheiro": "Niginho (Palestra) 12 gols (com os jogos cancelados)"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1939",
+    "code": "F5B3F040DDCF49DBDCCC52FE3BCCC77E",
+    "campeao": "Atlético",
+    "vice": "América",
+    "inicio": "Atlético",
+    "artilheiro": "Arlindo (Siderúrgica) 9 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1938",
+    "code": "3132C315ABA891DC0C9B648D8A4F8755",
+    "campeao": "Atlético",
+    "vice": "Siderúrgica",
+    "inicio": "Palestra Itália",
+    "artilheiro": "Guará (Atlético) 18 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1937",
+    "code": "2529DFF6AD2FD6A53778710A59F15D8F",
+    "campeao": "Siderúrgica",
+    "vice": "Villa Nova",
+    "inicio": "-",
+    "artilheiro": "Arlindo (Siderúrgica) 9 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1936",
+    "code": "6701F744D8A899CA29C0B62737FC8CB2",
+    "campeao": "Atlético",
+    "vice": "Siderúrgica",
+    "inicio": "América",
+    "artilheiro": "Guará (Atlético) 22 gols (com os jogos cancelados)"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1935",
+    "code": "A283D44E2E1A31D0C14EBB8EAA2247D6",
+    "campeao": "Villa Nova",
+    "vice": "Atlético",
+    "inicio": "Villa Nova",
+    "artilheiro": "Mergulho (Villa Nova) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1934",
+    "code": "6D04804E3BB14C3B61A9376D55BE348C",
+    "campeao": "Villa Nova",
+    "vice": "Tupynambás",
+    "inicio": "-",
+    "artilheiro": "Perácio, Alfredo Bernardino (Villa Nova) 1 gol"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1933",
+    "code": "1140264AFF6EC8562B0035DA5A75D289",
+    "campeao": "Villa Nova",
+    "vice": "Tupi",
+    "inicio": "América",
+    "artilheiro": "Paulista (América), Lage (Tupi), Canhoto (Villa Nova) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1932 (LMDT)",
+    "code": "86A1AE1C091195C101105C99C76844DF",
+    "campeao": "Atlético",
+    "vice": "Retiro",
+    "inicio": "Atlético",
+    "artilheiro": "Didico (Alves Nogueira) 14 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1932 (AMEG)",
+    "code": "2CE86FB80DC8BADDFB3736CEF925B891",
+    "campeao": "Villa Nova",
+    "vice": "Palestra Itália",
+    "inicio": "Villa Nova",
+    "artilheiro": "Bengala (Palestra Itália) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1931",
+    "code": "9944036300E32C4F93BDB0B739DBC668",
+    "campeao": "Atlético",
+    "vice": "Palestra Itália",
+    "inicio": "Atlético",
+    "artilheiro": "Orlando (Atlético) 18 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1930",
+    "code": "DA366C1D47B2ABB18BB821A0778E5C93",
+    "campeao": "Palestra Itália",
+    "vice": "América",
+    "inicio": "Villa Nova",
+    "artilheiro": "Ninão (Palestra) 18 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1929",
+    "code": "D6F0FE5C0EA1E3C04948B47BE741437A",
+    "campeao": "Palestra Itália",
+    "vice": "América Atlético (*) Dividido",
+    "inicio": "Palestra Itália",
+    "artilheiro": "Ninão (Palestra) 33 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1928",
+    "code": "96146F7DA3BF89F9E89D0CC7DCAD6C8C",
+    "campeao": "Palestra Itália",
+    "vice": "Atlético",
+    "inicio": "Atlético",
+    "artilheiro": "Ninão (Palestra) 43 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1927 (LMDT)",
+    "code": "DE162D942E28016FEF087350188FD18F",
+    "campeao": "Atlético",
+    "vice": "América",
+    "inicio": "América",
+    "artilheiro": "Mário de Castro (Atlético) 27 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1927 (AMET)",
+    "code": "46E418254CA30D89D34996C9A9E4B396",
+    "campeao": "-",
+    "vice": "-",
+    "inicio": "Palestra Itália",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1926 (LMDT)",
+    "code": "4E629454B1A771C7D3AB5AA26D37C4A8",
+    "campeao": "Atlético",
+    "vice": "Palmeiras",
+    "inicio": "Syrio Horizontino",
+    "artilheiro": "Mário de Castro (Atlético) 23 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1926 (AMET)",
+    "code": "A1641B884EF263339513FBA8EC5F99E7",
+    "campeao": "Palestra Itália",
+    "vice": "Olympic(BH)",
+    "inicio": "Palestra Itália",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1925",
+    "code": "FB53D03E1CC6C7CB7ED297482C1114FC",
+    "campeao": "América",
+    "vice": "Atlético Calafate Lusitano Palestra Itália Palmeiras Sete de Setembro (*) Dividido",
+    "inicio": "América",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1924",
+    "code": "A533261691DAACB59B3F09797CDF41E0",
+    "campeao": "América",
+    "vice": "Palestra Itália",
+    "inicio": "América",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1923",
+    "code": "7D4D62C0406ADC032ABE1AC70D59AF36",
+    "campeao": "América",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1922",
+    "code": "AF6B7742BC7B7FBF245882635D7F9DCC",
+    "campeao": "América",
+    "vice": "Palestra Itália",
+    "inicio": "Sete de Setembro",
+    "artilheiro": "Gerson (América) 16 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1921",
+    "code": "15A40F220CC45C7F127BBBB7CB7310C6",
+    "campeao": "América",
+    "vice": "Atlético",
+    "inicio": "América",
+    "artilheiro": "Gerson (América) 16 (15?) gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1920",
+    "code": "AE859CDA9B272D9B94FA22A310B8C64D",
+    "campeao": "América",
+    "vice": "Sete de Setembro",
+    "inicio": "América",
+    "artilheiro": "Britto (América) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1919",
+    "code": "442B0A55EAD264D9C372E69148D837BD",
+    "campeao": "América",
+    "vice": "Sete de Setembro",
+    "inicio": "América",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1918",
+    "code": "BCB06BB00C415B6ED3F1700A3FB3A9A9",
+    "campeao": "América",
+    "vice": "Atlético",
+    "inicio": "América",
+    "artilheiro": "Britto (América) 14 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1917",
+    "code": "62E82C3AD1A1FF116AA5C7C18748D7F4",
+    "campeao": "América",
+    "vice": "Atlético Yale (*) Dividido",
+    "inicio": "América",
+    "artilheiro": "João Britto (América) 6 gols"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1916",
+    "code": "B9B4BF6371CB43E35986B1D1CFBA8E2A",
+    "campeao": "América",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Mineiro",
+    "temporada": "1915",
+    "code": "EB95027DD54349648FE01DE1F7305E0E",
+    "campeao": "Atlético",
+    "vice": "Yale",
+    "inicio": "-",
+    "artilheiro": "Meirelles (Atlético) 7 gols"
+   }
+  ]
+ },
+ "bra-rs-1": {
+  "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=summary&lang=pt-br&name=9E5624EA1B14399FB52320324E3882C9202A667AD0ACEFB8B962B5632FD2B97C&state=RS&country=BR",
+  "edicoes": [
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2026",
+    "code": "EA82DBE0D4E504E9577841AADE97101A",
+    "campeao": "Grêmio",
+    "vice": "Internacional",
+    "inicio": "-",
+    "artilheiro": "Wellisson (Avenida), Fabinho Polhão (Monsoon) 6 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2025",
+    "code": "B9DBF8C0CECAEF2C69DEEF5B5A89D117",
+    "campeao": "Internacional",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Émerson Galego (Ypiranga) 8 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2024",
+    "code": "DB8AFCC2FE01EF2EA6BF4F0F8DF2AAF7",
+    "campeao": "Grêmio",
+    "vice": "Juventude",
+    "inicio": "-",
+    "artilheiro": "Cristaldo, Diego Costa (Grêmio) 6 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2023",
+    "code": "0555471B481F4D04627674190DB0C4BA",
+    "campeao": "Grêmio",
+    "vice": "Caxias",
+    "inicio": "-",
+    "artilheiro": "Pedro Henrique (Internacional) 8 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2022",
+    "code": "6596571D913226FE5CB4B38B25A13B84",
+    "campeao": "Grêmio",
+    "vice": "Ypiranga",
+    "inicio": "-",
+    "artilheiro": "Erick (Ypiranga) 6 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2021",
+    "code": "650C53B0E28CDF9F5ADED0C24D63B0C9",
+    "campeao": "Grêmio",
+    "vice": "Internacional",
+    "inicio": "-",
+    "artilheiro": "Diego Souza (Grêmio) 7 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2020",
+    "code": "E2A5E96C484787C0E7E899B69F3D2DA1",
+    "campeao": "Grêmio",
+    "vice": "Caxias",
+    "inicio": "-",
+    "artilheiro": "Diego Souza (Grêmio) 9 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2019",
+    "code": "59646CFFE5E55F3D5424807666187778",
+    "campeao": "Grêmio",
+    "vice": "Internacional",
+    "inicio": "-",
+    "artilheiro": "Rafael Gava (Caxias), Marcão (São Luiz) 6 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2018",
+    "code": "0C18B910FC7A92763793E820FDA25CCD",
+    "campeao": "Grêmio",
+    "vice": "Brasil",
+    "inicio": "-",
+    "artilheiro": "Michel (São Luiz) 8 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2017",
+    "code": "53D5B07F25B18B7CAE62DE664C5588C3",
+    "campeao": "Novo Hamburgo",
+    "vice": "Internacional",
+    "inicio": "-",
+    "artilheiro": "Brenner (Internacional), Miller Bolaños (Grêmio) 7 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2016",
+    "code": "18EC3A503B0A9D5159F4649B81051944",
+    "campeao": "Internacional",
+    "vice": "Juventude",
+    "inicio": "-",
+    "artilheiro": "Heliardo (São José) 8 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2015",
+    "code": "DF351E48B7E50A50EDF3F2D412AFC248",
+    "campeao": "Internacional",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Michel (Passo Fundo) 11 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2014",
+    "code": "B9BBAE82F195E98B5F874CA9B23D0CE6",
+    "campeao": "Internacional",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Barcos (Grêmio) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2013",
+    "code": "58D9715B36776C99D58A3DFA44FE4E61",
+    "campeao": "Internacional",
+    "vice": "Lajeadense",
+    "inicio": "-",
+    "artilheiro": "Diego Forlán (Internacional) 9 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2012",
+    "code": "5C45C0AEAB9F9BEAC5D6A128BE564B44",
+    "campeao": "Internacional",
+    "vice": "Caxias",
+    "inicio": "-",
+    "artilheiro": "Leandro Damião (Internacional) 11 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2011",
+    "code": "C7F2DB2E5669D56FB9C2FE0CD52EE59E",
+    "campeao": "Internacional",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Leandro Damião (Internacional) 17 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2010",
+    "code": "54FADC7055EC5754AA20004CBA7A81E3",
+    "campeao": "Grêmio",
+    "vice": "Internacional",
+    "inicio": "-",
+    "artilheiro": "Jefferson (São José) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2009",
+    "code": "40B26D3A35A2C4473A8384F04C6B0F34",
+    "campeao": "Internacional",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Taison (Internacional) 15 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2008",
+    "code": "89D0414A99C3EE15BB2525FF33B8D8C0",
+    "campeao": "Internacional",
+    "vice": "Juventude",
+    "inicio": "-",
+    "artilheiro": "Alex (Internacional) e Mendes (Juventude) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2007",
+    "code": "B51D8974EE2DDF75220086B6E1AA5DD7",
+    "campeao": "Grêmio",
+    "vice": "Juventude",
+    "inicio": "-",
+    "artilheiro": "Vitor Hugo (Veranópolis) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2006",
+    "code": "B23163C9A25295D3716FD699DC1F5BCD",
+    "campeao": "Grêmio",
+    "vice": "Internacional",
+    "inicio": "-",
+    "artilheiro": "Giancarlo (Novo Hamburgo) 14 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2005",
+    "code": "EE00142D878A39EA206AE5B84073FE7C",
+    "campeao": "Internacional",
+    "vice": "15 de Novembro",
+    "inicio": "-",
+    "artilheiro": "Felipe (Passo Fundo) 10 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2004",
+    "code": "1D0129D76575D02300B9565E609012D0",
+    "campeao": "Internacional",
+    "vice": "ULBRA",
+    "inicio": "-",
+    "artilheiro": "Sandro Sotilli (Glória) 27 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2003",
+    "code": "1E5A07B97498CE9EA8748E4B25D46239",
+    "campeao": "Internacional",
+    "vice": "15 de Novembro",
+    "inicio": "-",
+    "artilheiro": "Flávio Dias (Pelotas) 18 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2002",
+    "code": "849331384279E797997332B74F957AEA",
+    "campeao": "Internacional",
+    "vice": "15 de Novembro",
+    "inicio": "-",
+    "artilheiro": "Sandro Sotilli (15 de Novembro) 20 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2001",
+    "code": "0F336450495B7523780A4CC5D027CF7B",
+    "campeao": "Grêmio",
+    "vice": "Juventude",
+    "inicio": "-",
+    "artilheiro": "Chiquinho (São José) 15 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "2000",
+    "code": "D110AF88E8AFBB0B1B19CD47BB294703",
+    "campeao": "Caxias",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Felipe (Passo Fundo) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1999",
+    "code": "F4A291FEB0776E169C0780CEA96CCF93",
+    "campeao": "Grêmio",
+    "vice": "Internacional",
+    "inicio": "-",
+    "artilheiro": "Ronaldinho (Grêmio) 15 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1998",
+    "code": "86FE5253195D10961DF7CB76FE963F1C",
+    "campeao": "Juventude",
+    "vice": "Internacional",
+    "inicio": "-",
+    "artilheiro": "Badico (Brasil) 17 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1997",
+    "code": "0DDE4A7CE66ABF77DA49F1FDEEE5A453",
+    "campeao": "Internacional",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Marcus Vinicius (Guarani/VA) 28 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1996",
+    "code": "D74C1CD31BC6BE6798324DEC4A9A9581",
+    "campeao": "Grêmio",
+    "vice": "Juventude",
+    "inicio": "-",
+    "artilheiro": "Sandro Pires (Ypiranga) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1995",
+    "code": "736613C84C83AC20798B285F9CA29BC8",
+    "campeao": "Grêmio",
+    "vice": "Internacional",
+    "inicio": "-",
+    "artilheiro": "Aílton (Ypiranga) 16 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1994",
+    "code": "8DD1036937AB45EEF42C9064506E9766",
+    "campeao": "Internacional",
+    "vice": "Juventude",
+    "inicio": "-",
+    "artilheiro": "Paulo Gaúcho (Ypiranga) 24 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1993",
+    "code": "CD6B0E0CFF1134B50F010134A1F6F90A",
+    "campeao": "Grêmio",
+    "vice": "Internacional",
+    "inicio": "-",
+    "artilheiro": "Mauro (Grêmio Santanense) 19 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1992",
+    "code": "60983E7A6D43AA477F595A43F088B455",
+    "campeao": "Internacional",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Gilson (Brasil) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1991",
+    "code": "03C274BF2B29CB406B50F6508471C8CE",
+    "campeao": "Internacional",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Gélson (Lajeadense) 15 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1990",
+    "code": "D0C7E343854DACAE4C3E5EE904DD9CA8",
+    "campeao": "Grêmio",
+    "vice": "Caxias",
+    "inicio": "-",
+    "artilheiro": "Nilson (Internacional) 22 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1989",
+    "code": "7C0C746403F584A45C175D1C97BF33CD",
+    "campeao": "Grêmio",
+    "vice": "Internacional",
+    "inicio": "-",
+    "artilheiro": "Caio (Juventude) 10 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1988",
+    "code": "E954AED30E974590E1E478EE7D983853",
+    "campeao": "Grêmio",
+    "vice": "Internacional",
+    "inicio": "-",
+    "artilheiro": "Lima (Grêmio) 17 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1987",
+    "code": "933583C0C7F3FA5D5FB0FE5D4E645BA6",
+    "campeao": "Grêmio",
+    "vice": "Internacional",
+    "inicio": "-",
+    "artilheiro": "Amarildo (Internacional) 19 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1986",
+    "code": "AF4D739C672CCEFBF4671294DAAEA838",
+    "campeao": "Grêmio",
+    "vice": "Internacional",
+    "inicio": "-",
+    "artilheiro": "Babalo (Internacional) 14 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1985",
+    "code": "680E3085D65FCC6CD13CF8BC55D2BD15",
+    "campeao": "Grêmio",
+    "vice": "Internacional",
+    "inicio": "-",
+    "artilheiro": "Tita (Internacional), Caio Júnior (Grêmio) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1984",
+    "code": "C6B28DCBE7409E093BE95C3313F803A6",
+    "campeao": "Internacional",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Ademir (Pelotas), Alcântara (Pelotas) 21 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1983",
+    "code": "9E5A349C2604345E3458C4B6908D90CC",
+    "campeao": "Internacional",
+    "vice": "Brasil",
+    "inicio": "-",
+    "artilheiro": "Kita (Juventude) 15 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1982",
+    "code": "A1117948DB3D8B4F9EC8E46157B04516",
+    "campeao": "Internacional",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Geraldão (Internacional) 20 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1981",
+    "code": "2E4259C6DFFAFF55D57AFAFA8CF8804F",
+    "campeao": "Internacional",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Baltazar (Grêmio) 20 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1980",
+    "code": "7EE505A78CADB4DAEDF8E7A2EAB32468",
+    "campeao": "Grêmio",
+    "vice": "Internacional",
+    "inicio": "-",
+    "artilheiro": "Baltazar (Grêmio) 28 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1979",
+    "code": "59D09B13F8644AE180651261764AAB28",
+    "campeao": "Grêmio",
+    "vice": "Esportivo",
+    "inicio": "-",
+    "artilheiro": "Jair (Internacional) 24 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1978",
+    "code": "BDD476A2A726DEA54D0421E0174078FD",
+    "campeao": "Internacional",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Jair (Internacional) e Valdomiro (Internacional) 15 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1977",
+    "code": "63589CC5624E7775373CA16C914275FA",
+    "campeao": "Grêmio",
+    "vice": "Internacional",
+    "inicio": "-",
+    "artilheiro": "Flávio (Pelotas), Luís Freire (Esportivo) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1976",
+    "code": "BE66055B7F950A3079BE4409EEC88173",
+    "campeao": "Internacional",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Alcindo (Grêmio) 17 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1975",
+    "code": "04D62D3599D1174A471137B02C5B79D0",
+    "campeao": "Internacional",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Tarciso (Grêmio), Bebeto (Gaúcho) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1974",
+    "code": "93410F8AE00E2FE5E321B3EEA400BB1D",
+    "campeao": "Internacional",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Escurinho (Internacional) 11 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1973",
+    "code": "2126B193ED393620F54ADB504DBE4A3D",
+    "campeao": "Internacional",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Bebeto (Gaúcho) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1972",
+    "code": "A502B57353BDDF6F4B40958B2EE3D4D3",
+    "campeao": "Internacional",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Claudiomiro (Internacional) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1971",
+    "code": "BEDACFE9AFE80E88FB2DE3AC68AB96CC",
+    "campeao": "Internacional",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Valdomiro (Internacional), Décio (Esportivo) 6 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1970",
+    "code": "181AF3A2B0FC6526B600F85B13013CAB",
+    "campeao": "Internacional",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Claudiomiro (Internacional) 10 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1969",
+    "code": "DDD5FDF9BC1C594EE6F7F482886E00B5",
+    "campeao": "Internacional",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Paraguaio (Cruzeiro) 8 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1968",
+    "code": "9394A2CF998E2D705798E6A1ED533DF5",
+    "campeao": "Grêmio",
+    "vice": "Internacional",
+    "inicio": "-",
+    "artilheiro": "Alcindo (Grêmio) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1967",
+    "code": "F0B64475941A6CED5D614B6D1B5B7C44",
+    "campeao": "Grêmio",
+    "vice": "Internacional",
+    "inicio": "-",
+    "artilheiro": "Nico (Riograndense) 17 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1966",
+    "code": "10AF82FB1A5F77E0AA86D80C376E7A63",
+    "campeao": "Grêmio",
+    "vice": "Internacional",
+    "inicio": "-",
+    "artilheiro": "Sapiranga (Floriano) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1965",
+    "code": "B5E7B3804D46C6DF1484D7366D66314D",
+    "campeao": "Grêmio",
+    "vice": "Juventude",
+    "inicio": "-",
+    "artilheiro": "Alcindo (Grêmio) 21 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1964",
+    "code": "BCCFD5D3F7B6DF427127F2882F7FD21B",
+    "campeao": "Grêmio",
+    "vice": "Internacional",
+    "inicio": "Aimoré",
+    "artilheiro": "Oli (Aimoré) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1963",
+    "code": "226338458196C5D5159DBEC3B944D4C8",
+    "campeao": "Grêmio",
+    "vice": "Internacional",
+    "inicio": "-",
+    "artilheiro": "Marino (Grêmio) 18 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1962",
+    "code": "C0DCF1057C5209FD1ADD84AB90C22368",
+    "campeao": "Grêmio",
+    "vice": "Internacional",
+    "inicio": "-",
+    "artilheiro": "Paulo Lumumba (Aimoré), Geovani (Floriano) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1961",
+    "code": "982CD5635259F194889D0DCBE10A5810",
+    "campeao": "Internacional",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Sapiranga (Internacional) 16 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1960",
+    "code": "F8BA2708183B8C2014EE4ACECF9CBC79",
+    "campeao": "Grêmio",
+    "vice": "Pelotas",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1959",
+    "code": "178469D3E37549641B567656CF116751",
+    "campeao": "Grêmio",
+    "vice": "Farroupilha",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1958",
+    "code": "EBD5543B5C0869C99437FB9CC13DC809",
+    "campeao": "Grêmio",
+    "vice": "Guarany(B)",
+    "inicio": "-",
+    "artilheiro": "Max (Guarany/B), Milton Kuelle, Giovani (Grêmio) 2 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1957",
+    "code": "8551F7CC09855845EE06037BCA9DBB48",
+    "campeao": "Grêmio",
+    "vice": "Bagé",
+    "inicio": "-",
+    "artilheiro": "Cabral (Bagé), Delem, Juarez, Milton, Ercílio, Toquinho (Grêmio) 2 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1956",
+    "code": "1BFCB04518E16643FD57A2617422A067",
+    "campeao": "Grêmio",
+    "vice": "Pelotas",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1955",
+    "code": "E27A787006B75FC19D75D7C5B42A805A",
+    "campeao": "Internacional",
+    "vice": "Brasil",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1954",
+    "code": "BDF4A4ED21E12CF40AADD157616F86E5",
+    "campeao": "Renner",
+    "vice": "Brasil",
+    "inicio": "-",
+    "artilheiro": "Breno Mello (Renner) 3 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1953",
+    "code": "8D774A1F679FA14F017F1D0D26A5DCDF",
+    "campeao": "Internacional",
+    "vice": "Brasil",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1952",
+    "code": "31286C31A175CBC07968A51C10C28D59",
+    "campeao": "Internacional",
+    "vice": "Floriano",
+    "inicio": "-",
+    "artilheiro": "Bodinho (Internacional) 4 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1951",
+    "code": "15D4AD17A790AF9A42C137895880E0F3",
+    "campeao": "Internacional",
+    "vice": "Pelotas",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1950",
+    "code": "9D077A973292A4BE76A368D3EAE4445B",
+    "campeao": "Internacional",
+    "vice": "Floriano",
+    "inicio": "-",
+    "artilheiro": "Ênio Andrade (Internacional) 3 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1949",
+    "code": "DDDA5F8F1698A9D85E2484477970E2BC",
+    "campeao": "Grêmio",
+    "vice": "Floriano",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1948",
+    "code": "A4A3A856610320507FE78824A14A08C9",
+    "campeao": "Internacional",
+    "vice": "Grêmio Santanense",
+    "inicio": "-",
+    "artilheiro": "Ghizzoni (Internacional) 6 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1947",
+    "code": "1EC899C58DC54934D450444767D58816",
+    "campeao": "Internacional",
+    "vice": "Floriano",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1946",
+    "code": "4848DE88C72AB696EA61758253B23051",
+    "campeao": "Grêmio",
+    "vice": "Riograndense",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1945",
+    "code": "7545342E1CC8906F2D1148F17BB9C408",
+    "campeao": "Internacional",
+    "vice": "Pelotas",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1944",
+    "code": "CDB1A67EABBCE3F8F07C6B770F0DAAAF",
+    "campeao": "Internacional",
+    "vice": "Bagé",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1943",
+    "code": "536D4A4552D819C0E9035BAB0E0DACCE",
+    "campeao": "Internacional",
+    "vice": "Guarany(CS)",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1942",
+    "code": "DD2BFDE4F467DE87CA67E42F1C0127E6",
+    "campeao": "Internacional",
+    "vice": "Floriano",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1941",
+    "code": "C360B24F9CBAC3474845BCDB5F37CAC0",
+    "campeao": "Internacional",
+    "vice": "Rio Grande",
+    "inicio": "-",
+    "artilheiro": "Vilalba (Internacional)"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1940",
+    "code": "E23F5F11A8F96FA9C69A277947CA5C8F",
+    "campeao": "Internacional",
+    "vice": "Bagé",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1939",
+    "code": "CEEE58D30E9E4DF11B54862C12EC8876",
+    "campeao": "Riograndense",
+    "vice": "Grêmio Santanense",
+    "inicio": "-",
+    "artilheiro": "Chinês e Carruíra (Rio-Grandense)"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1938",
+    "code": "5DAA53A33BF8B99BE8F03E6FE1224D97",
+    "campeao": "Guarany(B)",
+    "vice": "Riograndense",
+    "inicio": "-",
+    "artilheiro": "Picão (Guarany/Bagé)"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1937",
+    "code": "4D810D56093141461E80FF46772ABD9F",
+    "campeao": "Grêmio Santanense",
+    "vice": "Riograndense",
+    "inicio": "-",
+    "artilheiro": "Hortêncio Souza e Tom Mix (Grêmio Santanense)"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1936",
+    "code": "77F873024F2C103DE7EBF3F6440C27A0",
+    "campeao": "Rio Grande",
+    "vice": "Internacional",
+    "inicio": "-",
+    "artilheiro": "Oscar (Novo Hamburgo) 7 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1935",
+    "code": "0A15520BB6968C9FC2CC2CE47F2943A7",
+    "campeao": "9º Regimento",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Russinho (Grêmio) 7 gols, Cardeal (9° Regimento)"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1934",
+    "code": "66EEF5DE564E94BAB2C95383920A7A4F",
+    "campeao": "Internacional",
+    "vice": "9º Regimento",
+    "inicio": "-",
+    "artilheiro": "Tupã (Internacional) 3 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1933",
+    "code": "5F62E68DFC3EDA52313F4595579FB8CF",
+    "campeao": "São Paulo",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Darci Encarnação (São Paulo), Cardeal (São Paulo)"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1932",
+    "code": "88CBBA798462A033AA476F282754EEED",
+    "campeao": "Grêmio",
+    "vice": "Pelotas",
+    "inicio": "-",
+    "artilheiro": "Artigas (Grêmio)"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1931",
+    "code": "EA492803A7C19FCA2094D205417D5E66",
+    "campeao": "Grêmio",
+    "vice": "Guarani(A)",
+    "inicio": "-",
+    "artilheiro": "Artigas (Grêmio) 3 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1930",
+    "code": "A1E9DB59696868F825833A771A9848E8",
+    "campeao": "Pelotas",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "João Martial (Pelotas) 3 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1929",
+    "code": "09EEC94987D479B9F8CF9AB19872D8B7",
+    "campeao": "Cruzeiro",
+    "vice": "Guarany(B)",
+    "inicio": "-",
+    "artilheiro": "Nestor (Cruzeiro)"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1928",
+    "code": "895F15EABDAA9C6FE4587C9DCDE52C7C",
+    "campeao": "Americano",
+    "vice": "Bagé",
+    "inicio": "-",
+    "artilheiro": "Joãozinho (Americano)"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1927",
+    "code": "43549D87353F78E50329450B42C399FB",
+    "campeao": "Internacional",
+    "vice": "Bagé",
+    "inicio": "-",
+    "artilheiro": "Barros (Internacional)"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1926",
+    "code": "EE1A4DDEB357FC5819899D4C0C190806",
+    "campeao": "Grêmio",
+    "vice": "Guarany(B)",
+    "inicio": "-",
+    "artilheiro": "Coró (Grêmio)"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1925",
+    "code": "589A1CE63037A02E4F5464BE22331BFF",
+    "campeao": "Bagé",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Pasqualito (Bagé) 3 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1924",
+    "code": "337E42159C30B775551109B917B9084F",
+    "campeao": "-",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1923",
+    "code": "8AA91A9D2E45E028F29B3FFB765A187C",
+    "campeao": "-",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1922",
+    "code": "9552011AD7C3C692D8C2DBFB2E326F03",
+    "campeao": "Grêmio",
+    "vice": "Guarani(A)",
+    "inicio": "-",
+    "artilheiro": "Lagarto (Grêmio) 5 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1921",
+    "code": "16516C60C2D40B1C155C2E077D5B81D6",
+    "campeao": "Grêmio",
+    "vice": "Riograndense(SM)",
+    "inicio": "-",
+    "artilheiro": "Fernando Birriel 'Mosquito' (Riograndense(SM)) 3 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1920",
+    "code": "61E60E38EEB59A9F5F7DCD6DA570AC12",
+    "campeao": "Guarany(B)",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Greco (Guarany-Bagé) 2 gols"
+   },
+   {
+    "competicao": "Campeonato Gaúcho",
+    "temporada": "1919",
+    "code": "0C032BA0A69CCCA443C64727A0588A49",
+    "campeao": "Brasil",
+    "vice": "Grêmio",
+    "inicio": "-",
+    "artilheiro": "Pelágio Proença (Brasil) 3 gols"
+   }
+  ]
+ },
+ "bra-pr-1": {
+  "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=summary&lang=pt-br&name=1CA7BEEFD6958E5E9B52EC5435200C74725430B74E60DA227DDFCC7AFB8F35AF&state=PR&country=BR",
+  "edicoes": [
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2026",
+    "code": "CC3DBD02AAAF3FA7F14560FC00678C5B",
+    "campeao": "Operário",
+    "vice": "Londrina",
+    "inicio": "-",
+    "artilheiro": "Felipe Chiqueti (Athletico), Lucão (Foz do Iguaçu), Bruno Santos (Londrina) 5 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2025",
+    "code": "891B4BB5D214CCECBFEA3EA317DF10D1",
+    "campeao": "Operário",
+    "vice": "Maringá",
+    "inicio": "-",
+    "artilheiro": "Iago Teles (Londrina), Matheus Moraes (Maringá) 8 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2024",
+    "code": "61A8AFA144AE23CCC59C7D026BA61325",
+    "campeao": "Athletico",
+    "vice": "Maringá",
+    "inicio": "-",
+    "artilheiro": "Robson (Coritiba) 11 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2023",
+    "code": "62D0DD0FD9A2731718ED7D32FCC4B0DB",
+    "campeao": "Athletico",
+    "vice": "Cascavel",
+    "inicio": "-",
+    "artilheiro": "Pablo (Athletico) 9 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2022",
+    "code": "327C83A5620CEE16D5697C2EBFB06679",
+    "campeao": "Coritiba",
+    "vice": "Maringá",
+    "inicio": "-",
+    "artilheiro": "Léo Gamalho, Igor Paixão (Coritiba) 7 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2021",
+    "code": "3652CDDD78AB96B48BD84EB12C58F806",
+    "campeao": "Londrina",
+    "vice": "Cascavel",
+    "inicio": "-",
+    "artilheiro": "Bassani (Maringá) 7 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2020",
+    "code": "1163118EE3DD9DACB3A9372EB83D4ED4",
+    "campeao": "Athletico",
+    "vice": "Coritiba",
+    "inicio": "-",
+    "artilheiro": "Bissoli, Pedrinho, Nikão (Athletico), Lucas Tocantins (Cascavel) 6 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2019",
+    "code": "A3413AEB0BDEBF26CCFE43149C3EDDA2",
+    "campeao": "Athletico",
+    "vice": "Toledo",
+    "inicio": "-",
+    "artilheiro": "Rodrigão (Coritiba) 7 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2018",
+    "code": "DF657224342BC1FD04D80173B3778259",
+    "campeao": "Athletico",
+    "vice": "Coritiba",
+    "inicio": "-",
+    "artilheiro": "Éderson (Atlético) 9 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2017",
+    "code": "BBC214B73ADCEA5FBA7D4B64557A02D7",
+    "campeao": "Coritiba",
+    "vice": "Athletico",
+    "inicio": "-",
+    "artilheiro": "Kléber Gladiador (Coritiba) 11 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2016",
+    "code": "F107CAA89D606779B4C54B0EBC92F57B",
+    "campeao": "Athletico",
+    "vice": "Coritiba",
+    "inicio": "-",
+    "artilheiro": "Kléber Gladiador (Coritiba) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2015",
+    "code": "8A8A3A5AF6B9BCA246393A8E0E516DA9",
+    "campeao": "Operário",
+    "vice": "Coritiba",
+    "inicio": "-",
+    "artilheiro": "Raphael Lucas (Coritiba) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2014",
+    "code": "A666EE789F5F76B4304561F085258330",
+    "campeao": "Londrina",
+    "vice": "Maringá",
+    "inicio": "-",
+    "artilheiro": "Cristiano (Maringá) 10 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2013",
+    "code": "A1C160BF9A8A8A4457FC35FD4CD5B752",
+    "campeao": "Coritiba",
+    "vice": "Athletico",
+    "inicio": "-",
+    "artilheiro": "Alex (Coritiba) 15 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2012",
+    "code": "D3779B8538665355B3C206462BE447E3",
+    "campeao": "Coritiba",
+    "vice": "Athletico",
+    "inicio": "-",
+    "artilheiro": "Baiano (Operário) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2011",
+    "code": "706C2B3E06D3A8DD0C7624B84BDE2FC7",
+    "campeao": "Coritiba",
+    "vice": "Athletico",
+    "inicio": "-",
+    "artilheiro": "Davi e Bill (Coritiba), Giancarlo (Cianorte) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2010",
+    "code": "0BA9201A93C8E805036AFC6F404DA74B",
+    "campeao": "Coritiba",
+    "vice": "Athletico",
+    "inicio": "-",
+    "artilheiro": "Bruno Mineiro (Atlético) e Ariel (Coritiba) 11 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2009",
+    "code": "43C11628336640ABAACAC26EE2B88F92",
+    "campeao": "Athletico",
+    "vice": "J Malucelli",
+    "inicio": "-",
+    "artilheiro": "Rafael Moura (Atlético) 14 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2008",
+    "code": "B3C5388C08EAB2ED1853110AF143BB4E",
+    "campeao": "Coritiba",
+    "vice": "Athletico",
+    "inicio": "-",
+    "artilheiro": "Keirrison (Coritiba) 18 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2007",
+    "code": "627E05AA70B70963E98DACA11740A500",
+    "campeao": "Paranavaí",
+    "vice": "Paraná",
+    "inicio": "-",
+    "artilheiro": "Alex Mineiro (Atlético) 17 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2006",
+    "code": "F50BE914035742398B04F21ED1598B91",
+    "campeao": "Paraná",
+    "vice": "ADAP",
+    "inicio": "-",
+    "artilheiro": "Leandro (Iraty) 18 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2005",
+    "code": "90A9CB23834C8343BE7289AE9C1AF747",
+    "campeao": "Athletico",
+    "vice": "Coritiba",
+    "inicio": "-",
+    "artilheiro": "Tiago (Iraty) 10 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2004",
+    "code": "E3BA97F369579DC8E6CA4746DEFB14FD",
+    "campeao": "Coritiba",
+    "vice": "Athletico",
+    "inicio": "-",
+    "artilheiro": "Tainha (Roma) 11 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2003",
+    "code": "5C6FAC4780521AE9E98D97A4DC0E0C03",
+    "campeao": "Coritiba",
+    "vice": "Paranavaí",
+    "inicio": "-",
+    "artilheiro": "Marcel (Coritiba) 9 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2002",
+    "code": "0093209EE39F92EA4B924A58546CF795",
+    "campeao": "Iraty",
+    "vice": "GEM Grêmio Maringá",
+    "inicio": "-",
+    "artilheiro": "Jabá (União Bandeirante) 10 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2001",
+    "code": "9EDE0DF6331AC87DAA221C8F32541501",
+    "campeao": "Athletico",
+    "vice": "Paraná",
+    "inicio": "-",
+    "artilheiro": "Kléber (Atlético) 22 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "2000",
+    "code": "4780FF7A7EB00D4A15F511F1EF05182C",
+    "campeao": "Athletico",
+    "vice": "Coritiba",
+    "inicio": "-",
+    "artilheiro": "Marquinhos (Coritiba) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1999",
+    "code": "7BDDB5A82D9CC88C7C9D7475B519BC40",
+    "campeao": "Coritiba",
+    "vice": "Paraná",
+    "inicio": "-",
+    "artilheiro": "Cléber (Coritiba) 11 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1998",
+    "code": "3B922E9F2DED8A536A00284CED9C8262",
+    "campeao": "Athletico",
+    "vice": "Coritiba",
+    "inicio": "-",
+    "artilheiro": "Tuta (Atlético) 19 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1997",
+    "code": "5C3A23563D711E41BECF4CB3284CC9FA",
+    "campeao": "Paraná",
+    "vice": "Athletico",
+    "inicio": "-",
+    "artilheiro": "Paulo Rink (Atlético) 21 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1996",
+    "code": "952515FE9AE3DB6A1ED511ACD2649B5E",
+    "campeao": "Paraná",
+    "vice": "Coritiba",
+    "inicio": "-",
+    "artilheiro": "Magrão (Coritiba) 22 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1995",
+    "code": "20D36DBC53BEFAFD43E0D6DD1A3AB54B",
+    "campeao": "Paraná",
+    "vice": "Coritiba",
+    "inicio": "-",
+    "artilheiro": "Alaor (Londrina), Brandão (Coritiba) 21 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1994",
+    "code": "11162DF5C2AC72668096501239193C0B",
+    "campeao": "Paraná",
+    "vice": "Londrina",
+    "inicio": "-",
+    "artilheiro": "Pachequinho (Coritiba) 15 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1993",
+    "code": "B44AA7EAA7CD86DD7B7B7184AD82E1A3",
+    "campeao": "Paraná",
+    "vice": "Athletico",
+    "inicio": "-",
+    "artilheiro": "Renaldo (Atlético) 23 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1992",
+    "code": "9DDD5B4FA095936687B4A32D8EDFEF1E",
+    "campeao": "Londrina",
+    "vice": "União Bandeirante",
+    "inicio": "-",
+    "artilheiro": "Saulo (Paraná) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1991",
+    "code": "D23C65E8EFC79A53F3A26768DD264D39",
+    "campeao": "Paraná",
+    "vice": "Athletico",
+    "inicio": "-",
+    "artilheiro": "Alcântara (Campo Mourão) 30 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1990",
+    "code": "8FE93406A591A0B6EE738CD61A31A2A3",
+    "campeao": "Athletico",
+    "vice": "Coritiba",
+    "inicio": "-",
+    "artilheiro": "Chicão (Coritiba), Tico (Matsubara) 20 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1989",
+    "code": "85DE48F53C1ACB1EC834E2974B548CD1",
+    "campeao": "Coritiba",
+    "vice": "União Bandeirante",
+    "inicio": "Grêmio Maringá",
+    "artilheiro": "Tico (Matsubara) 24 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1988",
+    "code": "9361925E4099C7E35414C298F2F94C40",
+    "campeao": "Athletico",
+    "vice": "Pinheiros",
+    "inicio": "Athletico",
+    "artilheiro": "Claudinho (Cascavel) 10 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1987",
+    "code": "F4D9642203C2E6CEB04BC8E8DB6A37E6",
+    "campeao": "Pinheiros",
+    "vice": "Athletico",
+    "inicio": "Athletico",
+    "artilheiro": "Adalberto (Londrina) 14 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1986",
+    "code": "B0C283C28441EB3AEBDFB79648A715FC",
+    "campeao": "Coritiba",
+    "vice": "Pinheiros",
+    "inicio": "-",
+    "artilheiro": "Cláudio José (Londrina) 15 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1985",
+    "code": "D1BB0EB9FA67D430D57411299EBD4341",
+    "campeao": "Athletico",
+    "vice": "Pinheiros",
+    "inicio": "-",
+    "artilheiro": "Índio (Coritiba) 10 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1984",
+    "code": "EAF90F8F7AFFB20EFF2E1558DDFD0FA7",
+    "campeao": "Pinheiros",
+    "vice": "Coritiba",
+    "inicio": "-",
+    "artilheiro": "Índio (Coritiba) 16 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1983",
+    "code": "C881F8E651F2479B5AC45012695D9C0A",
+    "campeao": "Athletico",
+    "vice": "Coritiba",
+    "inicio": "-",
+    "artilheiro": "Amarildo (Toledo FC) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1982",
+    "code": "2819C852510BF943206E086DC7A7E3B7",
+    "campeao": "Athletico",
+    "vice": "Colorado",
+    "inicio": "-",
+    "artilheiro": "Washington (Atlético) 23 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1981",
+    "code": "EBE37F5D0E8F9444F7B17A6F08A90132",
+    "campeao": "Londrina",
+    "vice": "Grêmio Maringá",
+    "inicio": "-",
+    "artilheiro": "Carlos Henrique (Londrina), Paulinho (Londrina) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1980",
+    "code": "96A206426510FA78FC809E0C719300E1",
+    "campeao": "Cascavel EC Colorado (*) Dividido",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "Éverton (Londrina) 20 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1979",
+    "code": "E233CF455368A94C603C8B43C285D9B6",
+    "campeao": "Coritiba",
+    "vice": "Colorado",
+    "inicio": "-",
+    "artilheiro": "Luiz Freire (Coritiba) 19 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1978",
+    "code": "DCD0C2731AF2DA6A724B504D578A7B08",
+    "campeao": "Coritiba",
+    "vice": "Athletico",
+    "inicio": "-",
+    "artilheiro": "Edu (Colorado) 8 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1977",
+    "code": "FBFE98BA61C3741DF4439C87284653BA",
+    "campeao": "Grêmio Maringá",
+    "vice": "Coritiba",
+    "inicio": "-",
+    "artilheiro": "Itamar (Grêmio de Esportes Maringá) 15 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1976",
+    "code": "8B3C6CAAEEB8CC05CD53428C9413F3BC",
+    "campeao": "Coritiba",
+    "vice": "Colorado",
+    "inicio": "-",
+    "artilheiro": "Paquito (Grêmio Maringá) 25 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1975",
+    "code": "E5590F0C243306717105263659FDAC7B",
+    "campeao": "Coritiba",
+    "vice": "Colorado",
+    "inicio": "-",
+    "artilheiro": "Néo (Colorado), Vaquinha (Atlético) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1974",
+    "code": "4395D0A13BEDC5BC39E9C0A366C677C7",
+    "campeao": "Coritiba",
+    "vice": "Athletico Colorado (*) Dividido",
+    "inicio": "-",
+    "artilheiro": "Wolnei (Colorado) 14 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1973",
+    "code": "9DF312428A40548A85B047FEAEAB8A82",
+    "campeao": "Coritiba",
+    "vice": "Athletico",
+    "inicio": "-",
+    "artilheiro": "Zé Robeto (Coritiba) 15 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1972",
+    "code": "81EB57BC3AE3CD40484D4DE273385D32",
+    "campeao": "Coritiba",
+    "vice": "Athletico",
+    "inicio": "-",
+    "artilheiro": "Sicupira (Atlético) 29 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1971",
+    "code": "FB179D1E916B3C465A7358F814C7C64E",
+    "campeao": "Coritiba",
+    "vice": "União Bandeirante",
+    "inicio": "-",
+    "artilheiro": "Tião Abatiá (União Bandeirante) 19 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1970",
+    "code": "09CF699EA5CDD1882510A21DFB76B367",
+    "campeao": "Athletico",
+    "vice": "Coritiba",
+    "inicio": "-",
+    "artilheiro": "Sicupira (Atlético) 20 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1969",
+    "code": "424E7717F8766512270928781E7D194B",
+    "campeao": "Coritiba",
+    "vice": "Ferroviário União Bandeirante (*) Dividido",
+    "inicio": "-",
+    "artilheiro": "Paquito (União Bandeirante) 21 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1968",
+    "code": "43F2F0B4DE01228D1850371E30A7B886",
+    "campeao": "Coritiba",
+    "vice": "Athletico",
+    "inicio": "-",
+    "artilheiro": "Zé Roberto (Atlético) 24 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1967",
+    "code": "9A3EA34DE357D517D007588D5BF537A2",
+    "campeao": "Água Verde",
+    "vice": "Grêmio Maringá¹",
+    "inicio": "-",
+    "artilheiro": "Servílio (Jandaia) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1966",
+    "code": "D2EC99D7D2E891DD26FB29CCD9E9A794",
+    "campeao": "Ferroviário",
+    "vice": "União Bandeirante",
+    "inicio": "-",
+    "artilheiro": "Paquito (União Bandeirante) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1965",
+    "code": "2FFE0E09F22D47186A99A03DAB3AAFCB",
+    "campeao": "Ferroviário",
+    "vice": "Grêmio Maringá¹",
+    "inicio": "-",
+    "artilheiro": "Wálter (Atlético) 24 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1964",
+    "code": "596F7A96B9C09D0D9C2CB78594DA2779",
+    "campeao": "Grêmio Maringá¹",
+    "vice": "-",
+    "inicio": "Rio Branco",
+    "artilheiro": "Quarentinha (Seleto) e Grilo (Água Verde) 16 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1963",
+    "code": "FCA164A8768B1276B030658947DCDDCA",
+    "campeao": "Grêmio Maringá¹",
+    "vice": "Ferroviário",
+    "inicio": "Rio Branco",
+    "artilheiro": "Duílio (Água Verde) 23 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1962",
+    "code": "7CC3E56D72C12C8EDD94B6A6ED36E3E3",
+    "campeao": "Londrina FR",
+    "vice": "Coritiba",
+    "inicio": "Nacional Rio Branco (*) Dividido",
+    "artilheiro": "Djalma (Água Verde) 27 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1961",
+    "code": "3CDCD9026528C115C6DCCA4464785AA5",
+    "campeao": "Comercial",
+    "vice": "Operário",
+    "inicio": "Britânia",
+    "artilheiro": "Marinho (Guarani) 22 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1960",
+    "code": "B6C7A879332E9654BD378BD05A92050E",
+    "campeao": "Coritiba",
+    "vice": "Mandaguari",
+    "inicio": "Ferroviário",
+    "artilheiro": "Duílio (Coritiba) 31 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1959",
+    "code": "00925C8115B7375A278DDC8131349170",
+    "campeao": "Coritiba",
+    "vice": "Londrina FC",
+    "inicio": "Britânia",
+    "artilheiro": "Zeca (Operário) 26 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1958",
+    "code": "D59E2EF65355E3A3C7DD51B6A829C7F2",
+    "campeao": "Athletico",
+    "vice": "Operário",
+    "inicio": "Athletico",
+    "artilheiro": "Celso (Rio Branco), Duílio (Coritiba) 14 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1957",
+    "code": "624BC7966E0985DE3E5E195335DEDCA7",
+    "campeao": "Coritiba",
+    "vice": "Ferroviário",
+    "inicio": "Coritiba",
+    "artilheiro": "Duílio (Coritiba) 26 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1956",
+    "code": "AFFCC2C1FDB9AA4EE81484E122563B92",
+    "campeao": "Coritiba",
+    "vice": "Guarani",
+    "inicio": "Operário",
+    "artilheiro": "Agostinho (Guarani) 22 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1955",
+    "code": "43672BF8AC8E9589BC31F10BAD2D9760",
+    "campeao": "CAMA",
+    "vice": "Ferroviário",
+    "inicio": "Athletico",
+    "artilheiro": "Duílio (Coritiba) 26 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1954",
+    "code": "448C2338FAF5C0E80A0DAB8FE00D3A49",
+    "campeao": "Coritiba",
+    "vice": "AE Jacarezinho",
+    "inicio": "Ferroviário",
+    "artilheiro": "Taíco (CAMA) 22 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1953",
+    "code": "F2A3183CECD3D301127E9BC8CE8B7101",
+    "campeao": "Ferroviário",
+    "vice": "Cambaraense",
+    "inicio": "Água Verde",
+    "artilheiro": "Jackson (Atlético) 21 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1952",
+    "code": "A838E3279B1F5D928BF818AF6CC519C5",
+    "campeao": "Coritiba",
+    "vice": "Palestra Itália",
+    "inicio": "Coritiba",
+    "artilheiro": "Afinho (Ferroviário), Taíco (CAMA) 20 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1951",
+    "code": "CF00C90DBE7EAE1388B602C1DF5F70B0",
+    "campeao": "Coritiba",
+    "vice": "AE Jacarezinho",
+    "inicio": "Coritiba",
+    "artilheiro": "Amarelinho (Jacarezinho), César Frizzo (Água Verde) 15 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1950",
+    "code": "F470E10920A2617BA8B9798AB6DF79A9",
+    "campeao": "Ferroviário",
+    "vice": "Coritiba",
+    "inicio": "Ferroviário",
+    "artilheiro": "Isualdo (Ferroviário) 22 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1949",
+    "code": "74B8A40347D5F220B4EA68A33C8821A7",
+    "campeao": "Athletico",
+    "vice": "Ferroviário",
+    "inicio": "Água Verde",
+    "artilheiro": "Neno (Atlético) 18 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1948",
+    "code": "215ECFA45F4337D12738F79FA53FC10C",
+    "campeao": "Ferroviário",
+    "vice": "Athletico",
+    "inicio": "Juventus",
+    "artilheiro": "Babi (Coritiba) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1947",
+    "code": "9BF9C8334E87B4965A7365C7623FA76D",
+    "campeao": "Coritiba",
+    "vice": "Athletico Ferroviário (*) Dividido",
+    "inicio": "Athletico",
+    "artilheiro": "Isualdo (Ferroviário) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1946",
+    "code": "5A52E8C97BE2DE46CE3649EF2153E193",
+    "campeao": "Coritiba",
+    "vice": "Ferroviário",
+    "inicio": "Juventus",
+    "artilheiro": "César Frizzo (Coritiba) 19 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1945",
+    "code": "1FAA847C511391BE61423F50F81E2B8B",
+    "campeao": "Athletico",
+    "vice": "Coritiba",
+    "inicio": "Juventus",
+    "artilheiro": "Mário Rosseto (Água Verde) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1944",
+    "code": "DE9D54BE388CECFAA9A94F1D559DEF7E",
+    "campeao": "Ferroviário",
+    "vice": "Athletico Coritiba (*) Dividido",
+    "inicio": "Água Verde",
+    "artilheiro": "Guará (Comercial) 12 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1943",
+    "code": "7EC90160BD149E672DD8C1389899B62F",
+    "campeao": "Athletico",
+    "vice": "Coritiba",
+    "inicio": "Ferroviário",
+    "artilheiro": "Neno (Coritiba) 19 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1942",
+    "code": "E45DA1CF6BA41779A2390E0BB7F9E491",
+    "campeao": "Coritiba",
+    "vice": "Ferroviário",
+    "inicio": "Coritiba",
+    "artilheiro": "Neno (Coritiba) 24 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1941",
+    "code": "553DAD8428516E533234A045F3A38AE2",
+    "campeao": "Coritiba",
+    "vice": "Antoninense",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1940",
+    "code": "3512695564D1EC589382A32EE5182CD4",
+    "campeao": "Athletico",
+    "vice": "Operário",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1939",
+    "code": "3688683B86D38015D86B7655723BFF7A",
+    "campeao": "Coritiba",
+    "vice": "Pinheiral",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1938",
+    "code": "6173AEA908B39CCAF298849674E021D9",
+    "campeao": "Ferroviário",
+    "vice": "Operário",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1937",
+    "code": "03970E54863B517BE1FAAB047557F6CB",
+    "campeao": "Ferroviário",
+    "vice": "Operário",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1936",
+    "code": "CDEBA44DE07BCF80A1BF2D54F0FEFFA8",
+    "campeao": "Athletico",
+    "vice": "Operário",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1935",
+    "code": "E4A6FD803DA15B094B091CE7B76410BA",
+    "campeao": "Coritiba",
+    "vice": "Olinda",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1934",
+    "code": "5C872E1ADC7E0B0FEC5BCA9580F10299",
+    "campeao": "Athletico",
+    "vice": "Operário",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1933",
+    "code": "956A79883F39090E3F804571EF7F1523",
+    "campeao": "Coritiba",
+    "vice": "Nova Rússia",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1932",
+    "code": "C49B8500D54B324BDFC1B2A98F0E9C9B",
+    "campeao": "Palestra Itália",
+    "vice": "Elite",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1931",
+    "code": "C778BEBA253EAC2F2B427BDC0E7E7777",
+    "campeao": "Coritiba",
+    "vice": "Guarani",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1930",
+    "code": "0E2BF49D38FBF29BC61E6AE022B1FF99",
+    "campeao": "Athletico",
+    "vice": "Operário SC",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1929",
+    "code": "A23C93235965974530CE0D8F5C8437B7",
+    "campeao": "Athletico",
+    "vice": "Operário SC Paranaguá FC (*) Dividido",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1928",
+    "code": "1B53A428E2FF4EC6896F36D34E15F907",
+    "campeao": "Britânia",
+    "vice": "Athletico",
+    "inicio": "Britânia",
+    "artilheiro": "Flávio Marinoni (Britânia) 6 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1927",
+    "code": "70531ED66DC26DD6AEB76F4A2FF66931",
+    "campeao": "Coritiba",
+    "vice": "Athletico",
+    "inicio": "Operário SC",
+    "artilheiro": "Canhoto (Palestra), Emílio (Coritiba), Ernesto (Coritiba), Marreco (Atlético) 8 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1926",
+    "code": "AC2E93DE012333EABCE5B15784E615FA",
+    "campeao": "Palestra Itália",
+    "vice": "Athletico",
+    "inicio": "Britânia",
+    "artilheiro": "Staco (Coritiba) 14 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1925",
+    "code": "AF5DEB285635E7B2599DE9D1374E1790",
+    "campeao": "Athletico",
+    "vice": "Savóia",
+    "inicio": "Palestra Itália",
+    "artilheiro": "Urbino (Atlético) 15 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1924",
+    "code": "C017260C1972B71D66D9625ECD1E029F",
+    "campeao": "Palestra Itália",
+    "vice": "Savóia",
+    "inicio": "Universal SC",
+    "artilheiro": "Canhoto (ou Francalassi?) (Palestra Itália) 13 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1923",
+    "code": "6193A8019539AD07B5AB918B8D74BD8B",
+    "campeao": "Britânia",
+    "vice": "Operário FC",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1922",
+    "code": "27FD7FD6688B6876609C5053E043967A",
+    "campeao": "Britânia",
+    "vice": "Savóia",
+    "inicio": "Savóia",
+    "artilheiro": "Maximino (Britânia) 14 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1921",
+    "code": "FBCC615A1B569718BEE7BCC05BA02882",
+    "campeao": "Britânia",
+    "vice": "Palestra Itália",
+    "inicio": "Coritiba",
+    "artilheiro": "Joaquim Martin (Britânia) 17 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1920",
+    "code": "4F4672A8137DF27D4B50BCF019580FAD",
+    "campeao": "Britânia",
+    "vice": "Coritiba",
+    "inicio": "Coritiba",
+    "artilheiro": "Zito (Britânia) 19 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1919",
+    "code": "3735EE6B78AB572195E73290E6206C43",
+    "campeao": "Britânia",
+    "vice": "Coritiba",
+    "inicio": "Britânia",
+    "artilheiro": "Romualdo (Britânia) 5 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1918",
+    "code": "9A9A27EBAFFC90D3ABC888A2C8F9ABD1",
+    "campeao": "Britannia FC",
+    "vice": "Coritiba Internacional FC (*) Dividido",
+    "inicio": "América-Paraná",
+    "artilheiro": "Joaquim Martin (Britannia FC) 17 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1917",
+    "code": "576213BBB6A9A1E52D1A15DAA07F8071",
+    "campeao": "América-Paraná",
+    "vice": "Coritiba Internacional FC (*) Dividido",
+    "inicio": "Coritiba",
+    "artilheiro": "Gaeta (América-Paraná) 9 gols"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1916",
+    "code": "DFB7D399D53D5DCFA05A46A61E710131",
+    "campeao": "Coritiba",
+    "vice": "Britannia FC",
+    "inicio": "-",
+    "artilheiro": "-"
+   },
+   {
+    "competicao": "Campeonato Paranaense",
+    "temporada": "1915",
+    "code": "E15780E7A3C8A1F793A00B4A0C776297",
+    "campeao": "Internacional FC",
+    "vice": "Paraná SC",
+    "inicio": "-",
+    "artilheiro": "Ivo Leão (Internacional) 14 gols"
+   }
+  ]
+ }
+}

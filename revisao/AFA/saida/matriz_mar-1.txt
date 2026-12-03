@@ -1,0 +1,273 @@
+mar-1 {'ed': 33, 'cel': 6394, 'iguais': 6157, 'difs': 236, 'falta_pacote': 1, 'ed_sem_jogos': 0, 'jogos_novos': 0}
+
+1941/42	10 clubes	células 0	iguais 0	diferentes 0	sem jogo no pacote 0	ligação fraca: ['SC Roches Noires', 'Stade Marocain', 'OC Meknès', 'US Fès', 'Olympique marocain', 'US Marocaine', 'RA Casablanca', 'SA Marrakech', 'AS Casablanca', 'US Athlétique']
+1941/42	4 clubes	células 6	iguais 0	diferentes 6	sem jogo no pacote 0	ligação fraca: ['SC Taza', 'USD Meknès', 'US Petitjean', 'US Oujda']
+1941/42	7 clubes	células 33	iguais 1	diferentes 31	sem jogo no pacote 1	ligação fraca: ['RU Casablanca', 'Wydad AC', 'Fédala SC', 'CA Port-Lyautey', 'USM Rabat-Salé']
+1941/42	3 clubes	células 4	iguais 0	diferentes 4	sem jogo no pacote 0	ligação fraca: ['AS Settat', 'OC Khouribga', 'RC Oued-Zem']
+1941/42	3 clubes	células 4	iguais 0	diferentes 4	sem jogo no pacote 0	ligação fraca: ['AS Mazagan', 'US Safi', 'AS Marrakech']
+1946/47	14 clubes	células 182	iguais 165	diferentes 17	sem jogo no pacote 0
+1956/57	16 clubes	células 240	iguais 239	diferentes 1	sem jogo no pacote 0
+1957/58	15 clubes	células 210	iguais 210	diferentes 0	sem jogo no pacote 0
+1958/59	14 clubes	células 182	iguais 182	diferentes 0	sem jogo no pacote 0
+1959/60	14 clubes	células 170	iguais 156	diferentes 14	sem jogo no pacote 0	ligação fraca: ["Hassania d'Agadir"]
+1960/61	14 clubes	células 182	iguais 182	diferentes 0	sem jogo no pacote 0
+1961/62	14 clubes	células 182	iguais 182	diferentes 0	sem jogo no pacote 0
+1962/63	14 clubes	células 182	iguais 182	diferentes 0	sem jogo no pacote 0
+1963/64	14 clubes	células 182	iguais 182	diferentes 0	sem jogo no pacote 0
+1964/65	14 clubes	células 182	iguais 182	diferentes 0	sem jogo no pacote 0
+1965/66	14 clubes	células 182	iguais 182	diferentes 0	sem jogo no pacote 0
+1966/67	16 clubes	células 240	iguais 240	diferentes 0	sem jogo no pacote 0
+1967/68	18 clubes	células 306	iguais 306	diferentes 0	sem jogo no pacote 0
+1980/81	20 clubes	células 380	iguais 380	diferentes 0	sem jogo no pacote 0
+1989/90	16 clubes	células 240	iguais 240	diferentes 0	sem jogo no pacote 0
+1990/91	16 clubes	células 240	iguais 240	diferentes 0	sem jogo no pacote 0
+1995/96	16 clubes	células 226	iguais 87	diferentes 139	sem jogo no pacote 0	ligação fraca: ['FAR de Rabat']
+2013/14	16 clubes	células 240	iguais 230	diferentes 10	sem jogo no pacote 0
+2014/15	16 clubes	células 240	iguais 237	diferentes 3	sem jogo no pacote 0
+2015/16	16 clubes	células 240	iguais 239	diferentes 1	sem jogo no pacote 0
+2016/17	16 clubes	células 240	iguais 239	diferentes 1	sem jogo no pacote 0
+2017/18	16 clubes	células 240	iguais 240	diferentes 0	sem jogo no pacote 0
+2018/19	16 clubes	células 240	iguais 239	diferentes 1	sem jogo no pacote 0
+2019/20	16 clubes	células 240	iguais 236	diferentes 4	sem jogo no pacote 0
+2020/21	16 clubes	células 240	iguais 240	diferentes 0	sem jogo no pacote 0
+2021/22	16 clubes	células 239	iguais 239	diferentes 0	sem jogo no pacote 0
+2022/23	16 clubes	células 240	iguais 240	diferentes 0	sem jogo no pacote 0
+2025/26	16 clubes	células 240	iguais 240	diferentes 0	sem jogo no pacote 0
+
+PLACARES DIFERENTES (fr x pacote)
+1941/42	Olympique Meknès x Roches Noires	fr 0-0	pacote 1-1 1942-02-15
+1941/42	Roches Noires x Olympique Meknès	fr 1-1	pacote 0-3 1941-10-12
+1941/42	Roches Noires x Olympique Marocain	fr 1-0	pacote 0-0 1941-11-09
+1941/42	US Fès x Olympique Meknès	fr 0-0	pacote 1-0 1942-03-15
+1941/42	Olympique Marocain x Roches Noires	fr 3-2	pacote 2-0 1942-02-22
+1941/42	Olympique Marocain x US Fès	fr 1-0	pacote 3-3 1941-10-05
+1941/42	Olympique Meknès x US Fès	fr 4-0	pacote 3-0 1941-11-30
+1941/42	Olympique Meknès x AS Casablanca	fr 5-1	pacote 5-0 1941-11-09
+1941/42	Olympique Meknès x Roches Noires	fr 6-0	pacote 1-1 1942-02-15
+1941/42	Olympique Meknès x Racing Casablanca	fr 5-1	pacote 1-2 1942-03-22
+1941/42	Stade Marocain x Olympique Meknès	fr 1-4	pacote 2-1 1942-04-12
+1941/42	Stade Marocain x Olympique Marocain	fr 1-4	pacote 0-3 1942-02-15
+1941/42	Stade Marocain x US Fès	fr 5-2	pacote 4-1 1941-11-09; 4-1 1942-05-10
+1941/42	Stade Marocain x AS Casablanca	fr 7-1	pacote - 1942-03-30 n/p
+1941/42	Stade Marocain x Roches Noires	fr 9-1	pacote 1-0 1942-03-08
+1941/42	Olympique Marocain x Stade Marocain	fr 6-1	pacote 1-4 1941-10-12
+1941/42	Olympique Marocain x US Fès	fr 4-1	pacote 3-3 1941-10-05
+1941/42	Olympique Marocain x AS Casablanca	fr 4-0	pacote 1-1 1942-03-22
+1941/42	Olympique Marocain x Roches Noires	fr 4-2	pacote 2-0 1942-02-22
+1941/42	Olympique Marocain x Racing Casablanca	fr 2-0	pacote 2-1 1941-12-21
+1941/42	US Fès x Olympique Meknès	fr 1-1	pacote 1-0 1942-03-15
+1941/42	US Fès x Olympique Marocain	fr 2-0	pacote 0-3 1942-04-12
+1941/42	US Fès x AS Casablanca	fr 2-2	pacote 2-1 1942-03-01
+1941/42	US Fès x Racing Casablanca	fr 2-2	pacote 1-4 1941-11-16
+1941/42	AS Casablanca x Olympique Meknès	fr 0-3	pacote 0-2 1942-02-22
+1941/42	AS Casablanca x Stade Marocain	fr 2-2	pacote 3-5 1941-12-21
+1941/42	AS Casablanca x Olympique Marocain	fr 1-2	pacote 0-0 1941-12-07
+1941/42	AS Casablanca x US Fès	fr 2-4	pacote 4-0 1941-10-12
+1941/42	AS Casablanca x Roches Noires	fr 1-1	pacote 3-1 1942-01-18
+1941/42	AS Casablanca x Racing Casablanca	fr 4-2	pacote 1-3 1941-11-30
+1941/42	Roches Noires x Olympique Meknès	fr 1-3	pacote 0-3 1941-10-12
+1941/42	Roches Noires x Stade Marocain	fr 0-4	pacote 1-3 1941-11-16
+1941/42	Roches Noires x Olympique Marocain	fr 1-2	pacote 0-0 1941-11-09
+1941/42	Racing Casablanca x Olympique Meknès	fr 0-1	pacote 1-0 1941-12-07
+1941/42	Racing Casablanca x Stade Marocain	fr 0-2	pacote 2-1 1942-01-18
+1941/42	Racing Casablanca x AS Casablanca	fr 4-1	pacote 4-2 1942-03-15
+1941/42	Racing Casablanca x Roches Noires	fr 4-0	pacote 2-2 1941-10-05
+1941/42	Roches Noires x Olympique Marocain	fr 2-0	pacote 0-0 1941-11-09
+1941/42	Roches Noires x Olympique Meknès	fr 6-0	pacote 0-3 1941-10-12
+1941/42	Olympique Marocain x Roches Noires	fr 3-0	pacote 2-0 1942-02-22
+1941/42	Olympique Marocain x Olympique Meknès	fr 2-1	pacote 2-4 1942-04-26
+1941/42	Roches Noires x US Fès	fr 3-1	pacote 2-0 1942-04-26
+1941/42	Roches Noires x Olympique Marocain	fr 1-1	pacote 0-0 1941-11-09
+1941/42	US Fès x Roches Noires	fr 1-2	pacote 1-0 1942-01-25
+1941/42	Olympique Marocain x Roches Noires	fr 1-2	pacote 2-0 1942-02-22
+1946/47	USA Casablanca x Wydad Casablanca	fr 3-2	pacote 3-1 1947-01-05
+1946/47	USA Casablanca x Stade Marocain	fr 4-1	pacote 4-0 1947-04-27
+1946/47	ASPTT Casablanca x Wydad Casablanca	fr 1-0	pacote 2-2 1946-10-27
+1946/47	ASPTT Casablanca x Roches Noires	fr 3-0	pacote 1-0 1947-05-11
+1946/47	US Marocaine x US Fès	fr 2-0	pacote - 1947-05-04 wo
+1946/47	Wydad Casablanca x USA Casablanca	fr 2-1	pacote 2-3 1947-05-11
+1946/47	Wydad Casablanca x ASPTT Casablanca	fr 2-2	pacote 0-1
+1946/47	Wydad Casablanca x Racing Casablanca	fr 4-0	pacote 3-1 1946-09-29
+1946/47	Wydad Casablanca x Ideal Casablanca	fr 3-1	pacote 2-2 1947-05-04
+1946/47	Wydad Casablanca x Stade Marocain	fr 3-1	pacote 1-4 1946-12-22
+1946/47	Racing Casablanca x Wydad Casablanca	fr 1-3	pacote 0-4 1947-01-12
+1946/47	Racing Casablanca x Ideal Casablanca	fr 0-2	pacote 1-1 1947-05-11
+1946/47	Ideal Casablanca x Wydad Casablanca	fr 2-2	pacote 1-3 1946-10-13
+1946/47	Ideal Casablanca x Racing Casablanca	fr 1-1	pacote 2-0 1947-01-05
+1946/47	Stade Marocain x USA Casablanca	fr 0-4	pacote 1-4 1946-12-29
+1946/47	Stade Marocain x Wydad Casablanca	fr 4-1	pacote 1-3 1947-04-20
+1946/47	Roches Noires x ASPTT Casablanca	fr 0-1	pacote 0-3 1947-01-05
+1956/57	MC Oujda x Raja Casablanca	fr 2-0	pacote 6-0
+1959/60	KAC Kénitra x Hassania Agadir	fr 1-3	pacote -  n/p
+1959/60	FAR Rabat x Hassania Agadir	fr 2-1	pacote -  n/p
+1959/60	Raja Casablanca x Hassania Agadir	fr 1-3	pacote -  n/p
+1959/60	FUS Rabat x Hassania Agadir	fr 2-0	pacote -  n/p
+1959/60	MAS Fès x Hassania Agadir	fr 1-0	pacote -  n/p
+1959/60	DH El Jadida x Hassania Agadir	fr 2-2	pacote -  n/p
+1959/60	Hassania Agadir x Wydad Casablanca	fr 1-2	pacote -  n/p
+1959/60	Hassania Agadir x FUS Rabat	fr 3-0	pacote -  n/p
+1959/60	Hassania Agadir x MC Oujda	fr 0-4	pacote -  n/p
+1959/60	Hassania Agadir x MAS Fès	fr 4-1	pacote -  n/p
+1959/60	Hassania Agadir x Racing Casablanca	fr 1-1	pacote -  n/p
+1959/60	Hassania Agadir x Kawkab Marrakech	fr 2-0	pacote -  n/p
+1959/60	Hassania Agadir x EJS Casablanca	fr 1-1	pacote -  n/p
+1959/60	Hassania Agadir x Stade Marocain	fr 2-0	pacote -  n/p
+1995/96	CODM Meknès x DH El Jadida	fr 5-2	pacote 0-0
+1995/96	CODM Meknès x IS Casablanca	fr 0-0	pacote 3-0
+1995/96	CODM Meknès x IR Tanger	fr 0-0	pacote 0-2
+1995/96	CODM Meknès x Chabab Mohammédia	fr 1-1	pacote 0-1
+1995/96	CODM Meknès x RS Settat	fr 0-2	pacote 1-1
+1995/96	CODM Meknès x Kawkab Marrakech	fr 3-0	pacote 3-1
+1995/96	CODM Meknès x MC Oujda	fr 0-1	pacote 0-0
+1995/96	CODM Meknès x US Sidi Kacem	fr 3-1	pacote 0-3
+1995/96	CODM Meknès x AS Salé	fr 0-3	pacote 5-2
+1995/96	DH El Jadida x IR Tanger	fr 0-0	pacote 2-0
+1995/96	DH El Jadida x RS Settat	fr 2-0	pacote 1-0
+1995/96	DH El Jadida x Kawkab Marrakech	fr 0-2	pacote 1-1
+1995/96	DH El Jadida x JS Massira	fr 1-0	pacote 0-0
+1995/96	DH El Jadida x US Sidi Kacem	fr 1-1	pacote 4-0
+1995/96	DH El Jadida x AS Salé	fr 4-0	pacote 2-1
+1995/96	IS Casablanca x DH El Jadida	fr 0-3	pacote 4-1
+1995/96	IS Casablanca x IR Tanger	fr 0-0	pacote 1-0
+1995/96	IS Casablanca x Chabab Mohammédia	fr 2-0	pacote 1-0
+1995/96	IS Casablanca x RS Settat	fr 2-0	pacote 4-1
+1995/96	IS Casablanca x Kawkab Marrakech	fr 3-0	pacote 1-1
+1995/96	IS Casablanca x Wydad Casablanca	fr 0-3	pacote 1-3
+1995/96	IS Casablanca x JS Massira	fr 2-1	pacote 1-0
+1995/96	IS Casablanca x MC Oujda	fr 1-1	pacote 2-0
+1995/96	IS Casablanca x Moghreb Tétouan	fr 1-1	pacote 2-2
+1995/96	IS Casablanca x OC Khouribga	fr 1-0	pacote 1-2
+1995/96	IS Casablanca x Raja Casablanca	fr 1-0	pacote 0-0
+1995/96	IS Casablanca x US Sidi Kacem	fr 1-0	pacote 2-2
+1995/96	IS Casablanca x AS Salé	fr 0-1	pacote 0-2
+1995/96	IR Tanger x Chabab Mohammédia	fr 3-2	pacote 1-3
+1995/96	IR Tanger x Kawkab Marrakech	fr 0-1	pacote 0-0
+1995/96	IR Tanger x JS Massira	fr 0-0	pacote 3-2
+1995/96	IR Tanger x MC Oujda	fr 1-3	pacote 1-2
+1995/96	IR Tanger x US Sidi Kacem	fr 0-0	pacote 0-2
+1995/96	IR Tanger x AS Salé	fr 0-2	pacote 0-1
+1995/96	FAR Rabat x CODM Meknès	fr 1-1	pacote 0-0
+1995/96	FAR Rabat x DH El Jadida	fr 2-3	pacote 4-3
+1995/96	FAR Rabat x IS Casablanca	fr 1-2	pacote 3-0
+1995/96	FAR Rabat x IR Tanger	fr 0-0	pacote 2-0
+1995/96	FAR Rabat x Chabab Mohammédia	fr 3-2	pacote 1-1
+1995/96	FAR Rabat x RS Settat	fr 0-0	pacote 2-1
+1995/96	FAR Rabat x MC Oujda	fr 0-1	pacote 0-0
+1995/96	FAR Rabat x Moghreb Tétouan	fr 0-1	pacote 1-1
+1995/96	FAR Rabat x OC Khouribga	fr 3-0	pacote 1-0
+1995/96	FAR Rabat x Raja Casablanca	fr 0-3	pacote 1-0
+1995/96	FAR Rabat x US Sidi Kacem	fr 2-1	pacote 0-1
+1995/96	FAR Rabat x AS Salé	fr 4-2	pacote 0-3
+1995/96	Chabab Mohammédia x DH El Jadida	fr 1-0	pacote 1-1
+1995/96	Chabab Mohammédia x IS Casablanca	fr 1-1	pacote 0-0
+1995/96	Chabab Mohammédia x IR Tanger	fr 2-1	pacote 1-0
+1995/96	Chabab Mohammédia x Kawkab Marrakech	fr 0-0	pacote 1-0
+1995/96	Chabab Mohammédia x JS Massira	fr 1-0	pacote 1-1
+1995/96	RS Settat x CODM Meknès	fr 1-1	pacote 2-1
+1995/96	RS Settat x DH El Jadida	fr 2-0	pacote 1-0
+1995/96	RS Settat x IS Casablanca	fr 2-1	pacote 1-0
+1995/96	RS Settat x IR Tanger	fr 1-0	pacote 2-1
+1995/96	RS Settat x FAR Rabat	fr 0-1	pacote 2-0
+1995/96	RS Settat x Kawkab Marrakech	fr 2-1	pacote 1-0
+1995/96	RS Settat x Wydad Casablanca	fr 1-0	pacote 1-2
+1995/96	RS Settat x MC Oujda	fr 1-0	pacote 0-0
+1995/96	RS Settat x Moghreb Tétouan	fr 2-2	pacote 1-1
+1995/96	RS Settat x Raja Casablanca	fr 0-1	pacote 0-3
+1995/96	RS Settat x AS Salé	fr 2-3	pacote 3-1
+1995/96	Kawkab Marrakech x DH El Jadida	fr 1-0	pacote 2-1
+1995/96	Kawkab Marrakech x IS Casablanca	fr 2-1	pacote 3-1
+1995/96	Kawkab Marrakech x IR Tanger	fr 1-0	pacote 0-0
+1995/96	Kawkab Marrakech x RS Settat	fr 0-0	pacote 0-1
+1995/96	Kawkab Marrakech x MC Oujda	fr 0-1	pacote 1-0
+1995/96	Wydad Casablanca x CODM Meknès	fr 0-0	pacote 1-1
+1995/96	Wydad Casablanca x DH El Jadida	fr 0-2	pacote 1-2
+1995/96	Wydad Casablanca x IS Casablanca	fr 4-1	pacote 1-0
+1995/96	Wydad Casablanca x IR Tanger	fr 2-0	pacote 0-0
+1995/96	Wydad Casablanca x FAR Rabat	fr 0-1	pacote 0-0
+1995/96	Wydad Casablanca x Chabab Mohammédia	fr 1-0	pacote 0-1
+1995/96	Wydad Casablanca x RS Settat	fr 1-0	pacote 2-0
+1995/96	Wydad Casablanca x JS Massira	fr 4-1	pacote 3-2
+1995/96	Wydad Casablanca x MC Oujda	fr 1-0	pacote 0-0
+1995/96	Wydad Casablanca x Moghreb Tétouan	fr 2-2	pacote 0-1
+1995/96	Wydad Casablanca x OC Khouribga	fr 1-2	pacote 3-0
+1995/96	Wydad Casablanca x Raja Casablanca	fr 0-0	pacote 0-3
+1995/96	Wydad Casablanca x US Sidi Kacem	fr 1-1	pacote 4-2
+1995/96	Wydad Casablanca x AS Salé	fr 2-2	pacote 2-3
+1995/96	JS Massira x DH El Jadida	fr 1-0	pacote 2-3
+1995/96	JS Massira x IS Casablanca	fr 2-3	pacote 1-0
+1995/96	JS Massira x IR Tanger	fr 1-1	pacote 1-2
+1995/96	JS Massira x RS Settat	fr 1-2	pacote 1-1
+1995/96	JS Massira x Kawkab Marrakech	fr 1-0	pacote 3-2
+1995/96	JS Massira x MC Oujda	fr 2-1	pacote 1-1
+1995/96	JS Massira x US Sidi Kacem	fr 3-2	pacote 4-3
+1995/96	JS Massira x AS Salé	fr 4-3	pacote 1-0
+1995/96	MC Oujda x DH El Jadida	fr 2-0	pacote 1-0
+1995/96	MC Oujda x IS Casablanca	fr 1-0	pacote 2-2
+1995/96	MC Oujda x Chabab Mohammédia	fr 1-1	pacote 0-0
+1995/96	MC Oujda x Kawkab Marrakech	fr 2-2	pacote 0-0
+1995/96	MC Oujda x JS Massira	fr 1-0	pacote 1-1
+1995/96	MC Oujda x US Sidi Kacem	fr 0-0	pacote 0-5
+1995/96	MC Oujda x AS Salé	fr 0-5	pacote 2-0
+1995/96	Moghreb Tétouan x DH El Jadida	fr 1-1	pacote 1-0
+1995/96	Moghreb Tétouan x IS Casablanca	fr 1-0	pacote 2-0
+1995/96	Moghreb Tétouan x IR Tanger	fr 1-1	pacote 3-1
+1995/96	Moghreb Tétouan x Chabab Mohammédia	fr 0-0	pacote 1-1
+1995/96	Moghreb Tétouan x Kawkab Marrakech	fr 2-0	pacote 0-0
+1995/96	Moghreb Tétouan x JS Massira	fr 3-1	pacote 0-0
+1995/96	Moghreb Tétouan x AS Salé	fr 0-0	pacote 1-1
+1995/96	OC Khouribga x DH El Jadida	fr 1-1	pacote 2-1
+1995/96	OC Khouribga x IS Casablanca	fr 5-1	pacote 2-1
+1995/96	OC Khouribga x FAR Rabat	fr 1-1	pacote 0-1
+1995/96	OC Khouribga x Chabab Mohammédia	fr 1-1	pacote 1-0
+1995/96	OC Khouribga x RS Settat	fr 2-0	pacote 1-0
+1995/96	OC Khouribga x Kawkab Marrakech	fr 1-1	pacote 1-0
+1995/96	OC Khouribga x Wydad Casablanca	fr 0-1	pacote 1-0
+1995/96	OC Khouribga x Moghreb Tétouan	fr 5-1	pacote 2-2
+1995/96	OC Khouribga x US Sidi Kacem	fr 2-0	pacote 2-3
+1995/96	OC Khouribga x AS Salé	fr 1-0	pacote 2-0
+1995/96	Raja Casablanca x CODM Meknès	fr 2-1	pacote 1-1
+1995/96	Raja Casablanca x DH El Jadida	fr 3-1	pacote 5-1
+1995/96	Raja Casablanca x IS Casablanca	fr 1-0	pacote 1-1
+1995/96	Raja Casablanca x IR Tanger	fr 0-0	pacote 2-0
+1995/96	Raja Casablanca x FAR Rabat	fr 2-0	pacote 1-1
+1995/96	Raja Casablanca x Kawkab Marrakech	fr 1-0	pacote 2-0
+1995/96	Raja Casablanca x Wydad Casablanca	fr 1-2	pacote 0-1
+1995/96	Raja Casablanca x MC Oujda	fr 2-1	pacote 1-0
+1995/96	Raja Casablanca x Moghreb Tétouan	fr 1-1	pacote 5-1
+1995/96	Raja Casablanca x OC Khouribga	fr 0-1	pacote 2-3
+1995/96	Raja Casablanca x AS Salé	fr 1-0	pacote 1-1
+1995/96	US Sidi Kacem x DH El Jadida	fr 1-1	pacote 3-2
+1995/96	US Sidi Kacem x IS Casablanca	fr 3-2	pacote 2-0
+1995/96	US Sidi Kacem x IR Tanger	fr 0-0	pacote 1-0
+1995/96	US Sidi Kacem x Chabab Mohammédia	fr 0-0	pacote 1-0
+1995/96	US Sidi Kacem x RS Settat	fr 1-0	pacote 1-1
+1995/96	US Sidi Kacem x Kawkab Marrakech	fr 2-0	pacote 2-3
+1995/96	US Sidi Kacem x JS Massira	fr 1-1	pacote 0-0
+1995/96	US Sidi Kacem x MC Oujda	fr 1-0	pacote 0-0
+1995/96	AS Salé x IS Casablanca	fr 1-1	pacote 2-0
+1995/96	AS Salé x IR Tanger	fr 1-1	pacote 3-1
+1995/96	AS Salé x Chabab Mohammédia	fr 0-0	pacote 1-1
+1995/96	AS Salé x RS Settat	fr 3-1	pacote 0-1
+1995/96	AS Salé x Kawkab Marrakech	fr 2-0	pacote 3-2
+1995/96	AS Salé x JS Massira	fr 0-1	pacote 0-0
+1995/96	AS Salé x US Sidi Kacem	fr 3-2	pacote 2-1
+2013/14	DH El Jadida x Chabab Rif Hoceima	fr 2-1	pacote 3-0 2013-12-02 awd
+2013/14	DH El Jadida x OC Khouribga	fr 1-1	pacote 1-0 2015-05-07
+2013/14	DH El Jadida x Olympic Safi	fr 1-0	pacote 1-1 2013-11-03
+2013/14	FUS Rabat x FAR Rabat	fr 1-1	pacote 2-1 2015-05-26
+2013/14	Hassania Agadir x Moghreb Tétouan	fr 0-1	pacote 1-2 2015-03-23
+2013/14	Hassania Agadir x OC Khouribga	fr 1-2	pacote 0-1 2015-04-05
+2013/14	Kawkab Marrakech x KAC Kénitra	fr 1-1	pacote 1-0 2013-10-27
+2013/14	OC Khouribga x FUS Rabat	fr 1-1	pacote 0-3 2013-12-08 awd
+2013/14	Wydad Casablanca x Olympic Safi	fr 2-2	pacote 1-0 2015-03-22
+2013/14	Wydad Fès x OC Khouribga	fr 0-1	pacote 3-0 2015-03-07 awd
+2014/15	Chabab Rif Hoceima x CA Khénifra	fr 1-0	pacote 1-1 2015-04-19
+2014/15	MAS Fès x CA Khénifra	fr 0-1	pacote 1-1 2015-03-08
+2014/15	Wydad Casablanca x IZ Khémisset	fr 2-0	pacote 3-0 2015-02-08
+2015/16	MC Oujda x FUS Rabat	fr 3-2	pacote 2-1 2016-01-07
+2016/17	Hassania Agadir x Chabab Rif Hoceima	fr 3-0	pacote 3-1 2017-05-26
+2018/19	Kawkab Marrakech x OC Khouribga	fr 1-2	pacote 0-1 2020-04-19
+2019/20	RCA Zemamra x Moghreb Tétouan	fr 2-1	pacote 1-2 2021-03-01
+2019/20	IR Tanger x CAY Berrechid	fr 1-0	pacote 2-0 2019-11-23
+2019/20	IR Tanger x Raja Béni Mellal	fr 0-0	pacote 1-0 2020-12-08
+2019/20	Raja Béni Mellal x RCA Zemamra	fr 1-1	pacote 2-2 2021-02-02

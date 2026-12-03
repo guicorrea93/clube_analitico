@@ -1,0 +1,40 @@
+hon-1 {'tm': 270, 'casados': 270, 'iguais (data ±1)': 266, 'data diferente': 4}
+   | CB/tm_HO1A_2023.html | data +18 | 2023-07-29 | CD Real Sociedad de Tocoa | 3 | 3 | CD Olimpia | 4126332 | pacote 2023 Apertura 2023-08-16 (rsssf:hond2024:49 espn:682399)
+   | CB/tm_HO1A_2023.html | data +3 | 2023-10-14 | CD Génesis de Comayagua | 1 | 0 | Lobos de la UPNFM | 4147897 | pacote 2023 Apertura 2023-10-17 (rsssf:hond2024:160 espn:682459)
+   | CB/tm_HO1A_2023.html | data +2 | 2023-10-21 | Real CD España | 0 | 0 | CD Génesis de Comayagua | 4147820 | pacote 2023 Apertura 2023-10-23 (rsssf:hond2024:176 espn:682464)
+   | CB/tm_HO1A_2023.html | data -2 | 2023-11-14 | Real CD España | 3 | 1 | CDS Vida | 4147900 | pacote 2023 Apertura 2023-11-12 (rsssf:hond2024:204 espn:682475)
+crc-1 {'tm': 451, 'casados': 356, 'iguais (data ±1)': 356, 'sem nome': 95}
+gua-1 {'tm': 535, 'casados': 535, 'iguais (data ±1)': 519, 'placar diferente': 3, 'data diferente': 13}
+   | CB/tm_GU1A_2004.html | placar | 2004-09-30 | Cobán Imperial | 0 | 1 | Deportivo Marquense | 3404761 | pacote 2004 Apertura 2004-10-31 Cobán Imperial 0-4 Marquense (rsssf:guat05:157) also reported 1-4
+   | CB/tm_GU1A_2004.html | data -10 | 2004-10-20 | CSD Xelajú MC | 1 | 1 | Deportivo Marquense | 3404789 | pacote 2004 Apertura 2004-10-10 (rsssf:guat05:129)
+   | CB/tm_GU1A_2004.html | placar | 2004-10-31 | Deportivo Marquense | 4 | 0 | Cobán Imperial | 3404804 | pacote 2004 Apertura 2004-09-30 Marquense 1-0 Cobán Imperial (rsssf:guat05:75) 
+   | CB/tm_GU1C_2014.html | placar | 2015-04-18 | Deportivo Marquense | 0 | 0 | Antigua GFC | 3391569 | pacote 2015 Clausura 2015-04-18 Marquense - Antigua GFC (rsssf:guat2015:526) abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 3' due to fog
+   | CB/tm_GU1A_2023.html | data -2 | 2023-08-08 | Deportivo Guastatoya | 0 | 1 | Deportivo Zacapa (- 2025) | 4099672 | pacote 2023 Apertura 2023-08-06 (rsssf:guat2024:60 espn:670787)
+   | CB/tm_GU1A_2023.html | data +17 | 2023-09-03 | Deportivo Achuapa | 3 | 2 | Antigua GFC | 4099699 | pacote 2023 Apertura 2023-09-20 (rsssf:guat2024:103 espn:670806)
+   | CB/tm_GU1A_2023.html | data +17 | 2023-09-03 | Deportivo Guastatoya | 3 | 1 | CSD Municipal | 4099698 | pacote 2023 Apertura 2023-09-20 (rsssf:guat2024:104 espn:670807)
+   | CB/tm_GU1A_2023.html | data +9 | 2023-09-04 | Deportivo Xinabajul | 2 | 2 | Comunicaciones FC | 4099694 | pacote 2023 Apertura 2023-09-13 (rsssf:guat2024:101 espn:670810)
+   | CB/tm_GU1A_2023.html | data +18 | 2023-09-09 | CSD Municipal | 2 | 2 | Deportivo Achuapa | 4099700 | pacote 2023 Apertura 2023-09-27 (rsssf:guat2024:115 espn:670812)
+   | CB/tm_GU1A_2023.html | data +9 | 2023-09-11 | Comunicaciones FC | 2 | 1 | CSD Xelajú MC | 4099705 | pacote 2023 Apertura 2023-09-20 (rsssf:guat2024:113 espn:670817)
+   | CB/tm_GU1A_2023.html | data +2 | 2023-09-24 | Deportivo Zacapa (- 2025) | 3 | 1 | Antigua GFC | 4099716 | pacote 2023 Apertura 2023-09-26 (rsssf:guat2024:138 espn:670825)
+   | CB/tm_GU1A_2023.html | data -4 | 2023-10-08 | CD Malacateco | 1 | 1 | CSD Municipal | 4099728 | pacote 2023 Apertura 2023-10-04 (rsssf:guat2024:152 espn:670841)
+   | CB/tm_GU1A_2023.html | data +16 | 2023-10-16 | Antigua GFC | 4 | 2 | CD Malacateco | 4099734 | pacote 2023 Apertura 2023-11-01 (rsssf:guat2024:193 espn:670847)
+   | CB/tm_GU1A_2023.html | data +9 | 2023-11-09 | Deportivo Guastatoya | 0 | 0 | Deportivo Xinabajul | 4099736 | pacote 2023 Apertura 2023-11-18 (rsssf:guat2024:198 espn:670843)
+   | CB/tm_GU1A_2023.html | data -17 | 2023-11-19 | Deportivo Xinabajul | 1 | 2 | Deportivo Achuapa | 4099742 | pacote 2023 Apertura 2023-11-02 (rsssf:guat2024:173 espn:670851)
+   | CB/tm_GU1A_2023.html | data +2 | 2023-11-04 | Cobán Imperial | 2 | 2 | Deportivo Mixco | 4099750 | pacote 2023 Apertura 2023-11-06 (rsssf:guat2024:210 espn:670863)
+slv-1 {'tm': 354, 'casados': 354, 'iguais (data ±1)': 343, 'data diferente': 10, 'placar diferente': 1}
+   | CB/tm_SL1A_2012.html | data -33 | 2012-11-21 | CD Universidad de El Salvador | 1 | 0 | CD Atlético Marte | 4773715 | pacote 2012 Apertura 2012-10-19 (rsssf:elsal2013:131 espn:356875)
+   | CB/tm_SL1A_2012.html | data -31 | 2012-11-21 | Juventud Independiente | 0 | 1 | CD FAS | 4773716 | pacote 2012 Apertura 2012-10-21 (rsssf:elsal2013:136 espn:347822)
+   | CB/tm_SL1A_2012.html | data -31 | 2012-11-21 | CD Once Municipal | 0 | 4 | CD Águila | 4773717 | pacote 2012 Apertura 2012-10-21 (rsssf:elsal2013:135 espn:347820)
+   | CB/tm_SL1A_2012.html | data -31 | 2012-11-21 | CD Luis Angel Firpo | 2 | 0 | Santa Tecla FC | 4773718 | pacote 2012 Apertura 2012-10-21 (rsssf:elsal2013:133 espn:347819)
+   | CB/tm_SL1A_2012.html | data -31 | 2012-11-21 | Alianza FC | 0 | 2 | AD Isidro Metapán | 4773719 | pacote 2012 Apertura 2012-10-21 (rsssf:elsal2013:134 espn:347818)
+   | CB/tm_SL1A_2012.html | data -31 | 2012-11-27 | Santa Tecla FC | 4 | 0 | CD Once Municipal | 4773780 | pacote 2012 Apertura 2012-10-27 (rsssf:elsal2013:140 espn:357075)
+   | CB/tm_SL1A_2012.html | data -32 | 2012-11-28 | CD Águila | 2 | 1 | CD Universidad de El Salvador | 4773781 | pacote 2012 Apertura 2012-10-27 (rsssf:elsal2013:142 espn:347826)
+   | CB/tm_SL1A_2012.html | data -32 | 2012-11-28 | AD Isidro Metapán | 1 | 0 | CD Luis Angel Firpo | 4773782 | pacote 2012 Apertura 2012-10-27 (rsssf:elsal2013:141 espn:347824)
+   | CB/tm_SL1A_2012.html | placar | 2012-11-28 | CD FAS | 2 | 1 | Alianza FC | 4773783 | pacote 2012 Apertura 2012-11-25 FAS 1-1 Alianza de El Salvador (rsssf:elsal2013:213 espn:358043) 
+   | CB/tm_SL1A_2012.html | data -31 | 2012-11-28 | CD Atlético Marte | 2 | 3 | Juventud Independiente | 4773784 | pacote 2012 Apertura 2012-10-28 (rsssf:elsal2013:145 espn:347827)
+   | CB/tm_SL1A_2023.html | data +23 | 2023-08-23 | CD Platense Zacatecoluca | 2 | 3 | CD Águila | 4161703 | pacote 2023 Apertura 2023-09-15 (rsssf:elsal2024:71 espn:685583)
+pan-1 {'tm': 366, 'casados': 362, 'iguais (data ±1)': 362, 'não achado': 4}
+   | CB/tm_PN1A_2013.html | não achado | 2014-10-19 | Alianza FC Panama | 0 | 2 | Tauro FC | 4630888 | invertido no pacote
+   | CB/tm_PN1C_2016.html | não achado | 2017-04-30 | Atlético Veragüense | 1 | 1 | Chorrillo FC | 3528364 | invertido no pacote
+   | CB/tm_PN1A_2023.html | não achado | 2024-02-03 | Alianza FC Panama | 0 | 2 | CD Plaza Amador | 4271548 | invertido no pacote
+   | CB/tm_PN1A_2023.html | não achado | 2024-04-14 | CD Plaza Amador | 1 | 1 | Alianza FC Panama | 4271481 | invertido no pacote

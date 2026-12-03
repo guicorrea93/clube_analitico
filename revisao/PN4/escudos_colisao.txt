@@ -1,0 +1,8 @@
+Colisões de nome de arquivo de escudo (clubes diferentes, mesmo arquivo) entre clubes que aparecem no painel:
+  botafogo-ba.png (existe: True): Botafogo-BA [('BRA', 'BA')] em ['bra-ba-1', 'bra-serie-b'] -> escudos/botafogo-ba.webp; Botafogo/BA [('BRA', 'GO')] em ['bra-go-1'] -> escudos/botafogo-ba.webp
+  falcon-fc.png (existe: True): Falcon FC [('BRA', 'SE')] em ['bra-copa-do-brasil', 'bra-serie-d'] -> escudos/falcon-fc.webp; Falcón FC [('VEN', 'Falcón')] em ['ven-1'] -> escudos/falcon-fc.webp
+  hercules.png (existe: True): Hercules [('CUW', 'Curaçao')] em ['cuw-1'] -> escudos/hercules.webp; Hércules [('ESP', None)] em ['esp-1'] -> escudos/hercules.webp
+  independencia.png (existe: True): Independência [('BRA', 'AC')] em ['bra-copa-do-brasil', 'bra-serie-b', 'bra-serie-c', 'bra-serie-d'] -> escudos/independencia.webp; Independencia [('URU', 'Montevideo')] em ['uru-1', 'uru-2'] -> escudos/independencia.webp
+  nautico.png (existe: True): Náutico [('BRA', 'PE')] em ['bra-copa-do-brasil', 'bra-pe-1', 'bra-serie-a', 'bra-serie-b', 'bra-serie-c'] -> escudos/nautico.webp; Nautico [('SUR', 'Paramaribo')] em ['sur-1'] -> None
+  olimpia.png (existe: True): Olímpia [('BRA', 'SP')] em ['bra-serie-c', 'bra-sp-1', 'bra-sp-2'] -> escudos/olimpia.webp; Olimpia [('PAR', 'Asunción')] em ['par-1', 'par-copa'] -> escudos/olimpia.webp
+  sao-paulo-rs.png (existe: True): São Paulo-RS [('BRA', 'RS')] em ['bra-rs-1', 'bra-serie-a', 'bra-serie-b', 'bra-serie-d'] -> escudos/sao-paulo-rs.webp; SÃO PAULO-RS [('BRA', 'RS')] em ['bra-rs-1'] -> escudos/sao-paulo-rs.webp

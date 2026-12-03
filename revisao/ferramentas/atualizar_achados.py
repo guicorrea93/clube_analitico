@@ -26,7 +26,7 @@ for f in sys.argv[2:]:
         for r in csv.DictReader(open(p, encoding="utf-8-sig")):
             assert list(r.keys()) == CAB, (f, list(r.keys()))
             assert r["gravidade"] in ("alta", "media", "baixa") and r["situacao"] in ("aberto", "nao-e-erro"), r["id"]
-            assert r["quem_corrige"].split(";")[0].strip() in ("coleta-brasil", "coleta-europa", "coleta-sulamerica", "banco-painel"), r["id"]
+            assert r["quem_corrige"].split(";")[0].strip() in ("coleta-brasil", "coleta-europa", "coleta-sulamerica", "coleta-concacaf", "coleta-asia", "coleta-oceania", "coleta-africa", "banco-painel"), r["id"]
             if r["id"] in idx: idx[r["id"]].update(r)
             else: rs.append(r); idx[r["id"]] = r; n += 1
         print(f, "novos", n)
