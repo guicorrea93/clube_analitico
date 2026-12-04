@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 5211 (5207 com placar); **gols:** 13131; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 84; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 39 edições; **tabelas publicadas guardadas para conferência:** 533 linhas.
-- **No banco:** sim; **último commit do pacote:** e71b7f4e.
+- **No banco:** sim; **último commit do pacote:** 545ad864.
 - **Observação da competição:** 2ª divisão equatoriana de 1967 a 2025, com o torneio de cada época: Segunda División (1967-1970, 1973 e 1983-1988) e Serie B (1971-1972, 1974-1982 e 1989 em diante). Uma edição por título da lista da RSSSF: as etapas com campeão próprio (1972, 1974, 1976-1982, 1989-1992, 2005, 2006) são edições à parte. Jogos de 1971, 1972, 1982 (parcial), 2000, 2002-2010 e 2012-2025; os outros anos com o campeão e o vice (e a tabela, quando há).
 
 ## 2. Edições, fontes e regras

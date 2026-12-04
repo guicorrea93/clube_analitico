@@ -22,7 +22,7 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 | 1951 | 18 | 306 (306) | 1250 | 0 | 0 / 2 | Millonarios | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1952 | 15 | 209 (210) | 767 | 0 | 0 / 1 | Millonarios | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1953 | 12 | 131 (132) | 534 | 0 | 0 / 1 | Millonarios | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1954 | 10 | 86 (86) | 349 | 0 | 0 / 1 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1954 | 10 | 86 (86) | 350 | 0 | 0 / 1 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1955 | 10 | 135 (135) | 507 | 0 | 1 / 0 | Independiente Medellín | RSSSF (col55) |
 | 1956 | 13 | 156 (156) | 625 | 0 | 0 / 1 | Deportes Quindío | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1957 | 12 | 211 (211) | 695 | 0 | 0 / 1 | Independiente Medellín | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -216,6 +216,8 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 ### 1954
 
 - tabela publicada x jogos — col54:14: Deportes Quindío tabela [18, 11, 3, 4, 57, 27] jogos [18, 11, 3, 4, 56, 27] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — col54:14: Atlético Manizales tabela [18, 8, 4, 6, 31, 34] jogos [18, 8, 4, 6, 32, 34] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — col54:14: Millonarios tabela [17, 7, 4, 6, 31, 28] jogos [17, 7, 4, 6, 31, 29] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — col54:14: Boca Juniors de Cali tabela [16, 6, 3, 7, 32, 33] jogos [16, 6, 3, 7, 32, 32] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 
 ### 1955
@@ -409,13 +411,13 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 
 ### 1971
 
-- tabela publicada x jogos — col71:23: Independiente Santa Fe tabela [26, 12, 10, 4, 42, 27] jogos [27, 13, 10, 4, 44, 26] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col71:23: América de Cali tabela [26, 9, 8, 9, 34, 33] jogos [25, 9, 8, 8, 34, 32] — faltam 1 jogo(s) do clube na página
+- tabela publicada x jogos — col71:23: Independiente Santa Fe tabela [26, 12, 10, 4, 42, 27] jogos [26, 13, 10, 3, 44, 25] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — col71:23: Deportes Quindío tabela [26, 7, 11, 8, 31, 41] jogos [26, 6, 11, 9, 29, 43] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — col71:23: Deportes Tolima tabela [26, 6, 10, 10, 33, 38] jogos [26, 6, 9, 11, 32, 38] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — col71:23: Real Cartagena tabela [26, 4, 12, 10, 18, 32] jogos [26, 5, 11, 10, 18, 31] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — col71:46: Independiente Santa Fe tabela [26, 16, 6, 4, 50, 21] jogos [26, 15, 6, 5, 48, 23] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — col71:46: Deportes Quindío tabela [26, 10, 8, 8, 39, 35] jogos [26, 11, 8, 7, 41, 33] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- corrigido — América de Cali x Independiente Santa Fe (None): a Wikipédia escreve "Santa Fe 0 – 1 Santa Fe" na rodada 23: o mandante é o América de Cali, o único clube fora da rodada e o único jogo do Santa Fe que falta no Apertura (fora de casa contra o América) (CL4-026)
 
 ### 1972
 

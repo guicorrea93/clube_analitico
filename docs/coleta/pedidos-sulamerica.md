@@ -1646,3 +1646,29 @@ mexidas; teste de carga das 20 no fim (resultado abaixo).
 
 **Para o agente 1:** recarregar arg-1, bol-1, chi-1, chi-copa, col-1, col-copa, ecu-2, par-1, uru-1 e ven-copa;
 clube novo: 9 de Octubre de Manta (Manta, Manabí).
+
+## Correções da revisão de 03/12 — Colombiano e Chileno (resto do plano) — 04/12/2026
+
+**Colombiano (`col-1`):**
+- CO-007: 2021 Finalización com o Atlético Huila e o Deportes Quindío rebaixados (o anexo da Wikipédia escreve
+  "2021-I"/"2021-II"); 1996/97 com a observação do Deportivo Pereira (caiu no Torneo Adecuación de 1997, D-18 b).
+- CL4-026: 1971, rodada 23, "Santa Fe 0 – 1 Santa Fe" da Wikipédia é América de Cali 0 x 1 Santa Fe (o único clube fora
+  da rodada e o único jogo do Santa Fe que faltava).
+- CO-012: quadrangulares de 1989 com os grupos A e B e a "Repescagem dos quadrangulares" como fase própria; 1995/96 com
+  os grupos pelos confrontos (quem jogou contra quem).
+- CO-020 (em parte): datas dos títulos das rodadas em 1954 (86 de 86) e 1974 (32); 1968 fica: a lista com datas perde
+  1 jogo que só a matriz tem (Bucaramanga 2-1 Unión Magdalena).
+- Abertos: CO-015 (1974, 1977, 1979 e os 6 jogos x ESPN: falta 3ª fonte), CO-016 (bônus fracionário: espera o agente 1
+  aceitar ajuste com fração), CO-022 (explicação das 268 divergências), CO-004 (sem fonte).
+
+**Chileno (`chi-1`):**
+- CH-015: punições nas classificações calculadas (2003 Cl San Felipe -3; 2004 Cl San Felipe, Puerto Montt e U. de Chile
+  -3; 2008 Ap Deportes Concepción -6), juntando as tabelas de grupo da fase de liga.
+- CH-010: rebaixados de 1955 a 1996 pelas linhas "RELEGATED:" da chilehist (105 marcas, eram 60; o Rangers de 1982
+  saiu) e a U. de Concepción em 2020.
+- CH-012 (quase): as finais de ida e volta ganharam data própria com o leitor novo; sobra 2005 Apertura.
+- PN4-016: o pacote já tem "Metropolitana de Santiago" em todos; sai com a recarga do banco.
+- Abertos: CH-007, CH-013, CH-018 (3ª fonte), CH-014 (data de 1988), CH-028 (datas de 1959 e 1967-1970 pelo ogol
+  baixado), rebaixados de 1997 no Clausura (RC4-021).
+
+**Para o agente 1:** recarregar col-1 e chi-1.

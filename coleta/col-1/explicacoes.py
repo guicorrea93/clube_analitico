@@ -25,6 +25,10 @@ CORRIGE: dict[tuple[str, str], dict] = {
     **{("1957", f"wiki-es_1957:{n}"): {"fase": "Final dos hexagonais", "grupo": "",
                                         "motivo": "final entre os vencedores dos hexagonais (Cúcuta x Tolima) (CO-013)"}
        for n in (1992, 1998, 2004)},
+    ("1971", "wiki-es_1971:585"): {"m": "América de Cali",
+                                    "motivo": "a Wikipédia escreve \"Santa Fe 0 – 1 Santa Fe\" na rodada 23: o mandante é o "
+                                              "América de Cali, o único clube fora da rodada e o único jogo do Santa Fe que "
+                                              "falta no Apertura (fora de casa contra o América) (CL4-026)"},
     ("1974", "wiki-es_1974:935"): {"fase": "Final do Apertura", "motivo": _FINAL_AP},
     ("1974", "wiki-es_1974:941"): {"fase": "Final do Apertura", "motivo": _FINAL_AP},
     ("1976", "wiki-es_1976:409"): {"fase": "Final do Apertura", "motivo": _FINAL_AP},

@@ -34,7 +34,7 @@ from rsssf_sul import chave  # noqa: E402
 
 # ordem das fases (quanto maior, mais longe o clube chegou); os torneios do ano (Apertura, Intermedio, Clausura) e as finais
 # de cada um ficam no nível 0: decidem vaga nas finais do campeonato, não o título
-NIVEL_FASE = {"": 0, "Grupo do rebaixamento": 0, "Desempate do rebaixamento": 0, "Desempate do 2º lugar": 1, "Segunda fase": 1,
+NIVEL_FASE = {"": 0, "Repescagem dos quadrangulares": 4, "Grupo do rebaixamento": 0, "Desempate do rebaixamento": 0, "Desempate do 2º lugar": 1, "Segunda fase": 1,
               "Quadrangulares semifinais": 4, "Pentagonais": 3, "Triangulares": 4, "Hexagonal final": 5, "Octogonal final": 5,
               "Quadrangular final": 6, "Finalísima": 6,
               "Terceira fase": 1, "Nacional": 2, "Oitavas de final": 3, "Quartas de final": 4,
@@ -108,12 +108,37 @@ def virada_do_ano(e: Edicao, jogos: list[dict]) -> None:
             j["j"].data = f"{e.ano_inicio + 1}{j['j'].data[4:]}"
 
 
+def _grupos_pelos_jogos(p: dict) -> None:
+    """CO-012 (1989, 1995/96, 04/12/2026): quadrangular sem grupo nos jogos nem rótulo nas tabelas: quem jogou contra quem
+    forma os grupos (componentes do grafo dos confrontos); A, B... na ordem em que aparecem."""
+    for f in sorted({j["fase"] for j in p["jogos"] if j["fase"].startswith("Quadrangulares")}):
+        js = [j for j in p["jogos"] if j["fase"] == f]
+        if any(j["grupo"] for j in js):
+            continue
+        comp: dict[str, int] = {}
+        for j in js:
+            a, b = comp.get(j["m"]), comp.get(j["v"])
+            if a is None and b is None:
+                comp[j["m"]] = comp[j["v"]] = len(set(comp.values())) + 100 + len(comp)
+            elif a is None or b is None:
+                comp[j["m"]] = comp[j["v"]] = a if a is not None else b
+            elif a != b:
+                for c in comp:
+                    if comp[c] == b:
+                        comp[c] = a
+        ordem = list(dict.fromkeys(comp[j["m"]] for j in js))
+        if len(ordem) > 1:
+            for j in js:
+                j["grupo"] = "ABCDEFGH"[ordem.index(comp[j["m"]])]
+
+
 def acerta_grupos(e: Edicao, p: dict) -> None:
     """CO-012 (1999 em diante, depois da conferência): nos quadrangulares semifinais, o grupo de cada jogo sai das tabelas
     publicadas da fase (cada tabela com clubes que as outras não têm é um grupo; sem rótulo, A, B na ordem); a 1ª fase sem
     tabelas de grupo fica sem grupo (é uma tabela só; os jogos herdavam o grupo dos quadrangulares). As outras fases ficam
     como estão (a Copa Mustang de 1995-1997 tem tabelas parciais que enganariam a regra)."""
     if e.ano_inicio < 1999:
+        _grupos_pelos_jogos(p)
         return
     tabs: dict[str, list[tuple[str, frozenset]]] = defaultdict(list)
     for tb in p["tabelas"]:
@@ -269,6 +294,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
 
 VICES: dict[str, str] = {}
 REBAIXADOS: dict[str, set[str]] = {}
+# observação de um clube na classificação final (CO-007, D-18 b)
+OBS_CLASSIF = {("1996/97", "Deportivo Pereira"): "rebaixado no Torneo Adecuación de 1997 (fora do pacote): marcado no 1996/97 (D-18 b)"}
 
 
 def situacao(r: dict, campeao: str | None, k: int, temporada: str = "") -> str:
@@ -441,7 +468,8 @@ def gravar(eds: list[dict]) -> None:
             L["classificacao_final"].append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
                                              r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"], e.temporada), r["fonte"],
                                              "; ".join(x for x in ("punição/bônus de pontos (tabela publicada)" if r["ajuste"] else "",
-                                                                   BONUS.get(e.temporada, {}).get(r["clube"], "")) if x)])
+                                                                   BONUS.get(e.temporada, {}).get(r["clube"], ""),
+                                                                   OBS_CLASSIF.get((e.temporada, r["clube"]), "")) if x)])
         # tabelas publicadas (as que entraram na conferência)
         vistas = set()
         for tb in p["tabelas"]:

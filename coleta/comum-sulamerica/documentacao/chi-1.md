@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 22586 (22565 com placar); **gols:** 69170; **gols com autor:** 21278 (31%); **cartões:** 26621.
 - **Clubes:** 53; **artilheiros:** 105 edições com artilheiro (128 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 2038 linhas.
-- **No banco:** sim; **último commit do pacote:** e71b7f4e.
+- **No banco:** sim; **último commit do pacote:** 545ad864.
 - **Observação da competição:** 1ª divisão chilena de 1933 a 2025: uma edição por torneio que deu título de campeão (Apertura e Clausura em 1997, 2002-2009, 2011, 2012 e 2013/14-2016/17; Transición em 2013 e 2017; "2020" é a temporada 2020/21). Sem a Copa Chile, as liguillas e os jogos de promoção.
 
 ## 2. Edições, fontes e regras
@@ -386,7 +386,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024 | Colo Colo | Universidad de Chile |
 | 2025 | Coquimbo Unido | Universidad Católica |
 
-**Rebaixados marcados na classificação:** 60 em 36 edições (só onde a tabela publicada marca a queda); quem mais caiu: San Luis de Quillota (5), Deportes La Serena (5), Santiago Morning (4), O'Higgins (4), Everton de Viña del Mar (4).
+**Rebaixados marcados na classificação:** 105 em 53 edições (só onde a tabela publicada marca a queda); quem mais caiu: Deportes La Serena (7), San Luis de Quillota (6), Rangers de Talca (6), Santiago Wanderers (6), O'Higgins (5).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -445,7 +445,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1990: Unión Española +1
 - 1990: O'Higgins +1
 - 1998: Deportes Temuco -15
+- 2003 Clausura: Unión San Felipe -3
+- 2004 Clausura: Universidad de Chile -3
+- 2004 Clausura: Unión San Felipe -3
+- 2004 Clausura: Deportes Puerto Montt -3
 - 2007 Apertura: Santiago Wanderers -3
+- 2008 Apertura: Deportes Concepción -6
 - 2009 Clausura: Rangers de Talca -3
 - 2009 Clausura: Curicó Unido -3
 - 2011 Apertura: Colo Colo -1

@@ -88,7 +88,7 @@ def _celulas(linha: str) -> list[str]:
 
 # CO-004: anos com a 3ª e a 4ª volta em listas sem cabeçalho (4 células: "América | 1 | 0 | Medellín"; 3 células: "Quindío ||
 # 2–1 || América") ou com o cabeçalho "Res." (1963)
-ANOS_LISTAS = {1955, 1958, 1959, 1960, 1961, 1963}
+ANOS_LISTAS = {1954, 1955, 1958, 1959, 1960, 1961, 1963, 1974}   # 1954 e 1974: datas dos títulos das rodadas (CO-020)
 ANOS_TEXTO = {1989}   # CO-006: jogos em texto solto sob os títulos das rodadas
 
 def jogos(chave: str) -> list[Jogo]:
@@ -107,9 +107,11 @@ def jogos(chave: str) -> list[Jogo]:
         fase = _fase(tit.get(2, ""))
         if tit.get(3) and _fase(tit[3]) in ("Oitavas de final", "Quartas de final", "Semifinal", "Final", "Desempate do título"):
             fase = _fase(tit[3])
+        if re.match(r"repechaje", tit.get(3, ""), re.I):   # 1989: quadrangular de repescagem (CO-012)
+            fase = "Repescagem dos quadrangulares"
         grupo = ""
-        for n in (3, 4):
-            if m := re.match(r"(?:Grupo|Group)\s+([A-Z0-9])\b", tit.get(n, ""), re.I):
+        for n in (3, 4):   # "Cuadrangular A" (1989) também é grupo (CO-012, 04/12/2026)
+            if m := re.match(r"(?:Grupo|Group|Cuadrangular)\s+([A-Z0-9])\b", tit.get(n, ""), re.I):
                 grupo = m.group(1).upper()
         return fase, grupo, " / ".join(tit[k] for k in sorted(tit))
 

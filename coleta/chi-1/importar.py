@@ -297,11 +297,37 @@ TABELAS_CLASS = {
 }
 
 
-def situacao(r: dict, campeao: str | None, k: int) -> str:
+def rebaixados_hist() -> dict[str, list[str]]:
+    """CH-010 (04/12/2026): linhas "RELEGATED:" da chilehist (1955-1996), ano -> clubes como na página; a lista pode
+    continuar na linha de baixo (1984, terminada em vírgula)."""
+    from ler_rsssf import linhas
+    ls = linhas("chilehist")
+    saida: dict[str, list[str]] = {}
+    ano = None
+    for i, l in enumerate(ls):
+        if (m := re.match(r"^\s*(19\d\d)\b", l)) and len(l.strip()) < 12:
+            ano = m.group(1)
+        if l.startswith("RELEGATED:") and ano:
+            txt = l.split(":", 1)[1].strip()
+            k = i
+            while txt.endswith(",") and k + 1 < len(ls):
+                k += 1
+                txt += " " + ls[k].strip()
+            saida[ano] = [] if re.match(r"(?i)no(ne| teams)", txt) else [x.strip() for x in txt.split(",") if x.strip()]
+    return saida
+
+
+# rebaixados por temporada (CH-010): a lista da chilehist em 1955-1996; 2020: a U. de Concepción perdeu o desempate
+REBAIXADOS: dict[str, set[str]] = {"2020": {"Universidad de Concepción"}}
+
+
+def situacao(r: dict, campeao: str | None, k: int, temporada: str = "") -> str:
     if r["clube"] == campeao:
         return "campeao"
     if k == 2:
         return "vice"
+    if temporada in REBAIXADOS:   # lista oficial: vale no lugar da nota da tabela (1982: o Rangers não caiu)
+        return "rebaixado" if r["clube"] in REBAIXADOS[temporada] else ""
     if re.search(r"\brelegated\b|descend|rebaix", r.get("obs", ""), re.I):   # CH-010: "Relegation group/playoff" não é queda
         return "rebaixado"
     return ""
@@ -468,7 +494,7 @@ def gravar(eds: list[dict]) -> None:
         # classificação final
         for r in d["final"]:
             L["classificacao_final"].append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
-                                             r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"]), r["fonte"],
+                                             r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"], e.temporada), r["fonte"],
                                              "punição/bônus de pontos (tabela publicada)" if r["ajuste"] else ""])
         # tabelas publicadas (as que entraram na conferência)
         vistas = set()
@@ -668,6 +694,10 @@ if __name__ == "__main__":
     WIKI.update(campeoes_wiki())
     from campeoes_wiki import vices
     VICES.update(vices())
+    for _ano, _ns in rebaixados_hist().items():
+        REBAIXADOS[_ano] = {clube(n, int(_ano)) for n in _ns} - {None}
+        if len(REBAIXADOS[_ano]) != len(_ns):
+            print(f"rebaixado da chilehist não reconhecido em {_ano}: {_ns}")
     TOPS.update(artilheiros_rsssf())
     eds = []
     for e in EDICOES:

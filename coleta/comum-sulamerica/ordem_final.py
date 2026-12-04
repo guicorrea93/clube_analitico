@@ -159,8 +159,11 @@ def ajustes_publicados(p: dict, clubes: list[str], pv: int) -> dict[str, int]:
     """{clube: pontos tirados ou dados} da maior tabela publicada que traz todos os clubes e fecha com os jogos (a da fase de
     liga do ano): na classificação calculada pela D-02 a ordem dela não vale, mas a punição ou o bônus continua (CH-015)."""
     ts = [tb for tb in p["tabelas"] if tb.get("ok") and {r["clube"] for r in tb["linhas"]} >= set(clubes) - {""}]
-    if not ts:
-        return {}
-    tb = max(ts, key=lambda tb: sum(r["j"] or 0 for r in tb["linhas"]))
-    return {r["clube"]: r["pts"] - (pv * r["v"] + r["e"]) for r in tb["linhas"]
+    if ts:
+        linhas = max(ts, key=lambda tb: sum(r["j"] or 0 for r in tb["linhas"]))["linhas"]
+    else:   # fase de liga em grupos (chi-1 2003 e 2004 Clausura): as tabelas dos grupos juntas, uma linha por clube
+        vistos: set[str] = set()
+        linhas = [r for tb in p["tabelas"] if not tb.get("acumulada") and "t" in tb and not tb["t"].fase
+                  for r in tb["linhas"] if r.get("clube") and not (r["clube"] in vistos or vistos.add(r["clube"]))]
+    return {r["clube"]: r["pts"] - (pv * r["v"] + r["e"]) for r in linhas
             if None not in (r["v"], r["e"], r["pts"]) and r["pts"] != pv * r["v"] + r["e"]}
