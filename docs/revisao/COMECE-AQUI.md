@@ -64,7 +64,7 @@ decisoes_ de cada revisor). Os recados às coletas ficam em `docs/coleta/pedidos
   `revisao/<prefixo>/`, troque a lista de competições e rode com `python -I` na raiz.
 
 - Decisões D-01 a D-25 respondidas pelo Guilherme em 22/11 (ver `decisoes-guilherme.md`, "Respostas do Guilherme").
-  D-26 a D-66 esperam resposta (03/12).
+  D-31, D-35, D-36 e D-37 respondidas em 04/12 (recomendações aceitas); as outras de D-26 a D-66 esperam resposta.
 - Na 4ª rodada, subagentes que abrem sub-revisores próprios podem entregar antes de os filhos terminarem: confira com
   `ListAgents` antes de disparar outra cópia (aconteceu com o RC4).
 

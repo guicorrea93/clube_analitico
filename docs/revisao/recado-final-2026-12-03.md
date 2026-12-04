@@ -14,14 +14,14 @@ Revisão de 03/12: o seu plano é docs/revisao/plano-banco-painel.md (140 ids ab
 
 URGENTE (errado no ar), antes do próximo lote:
 1. PN4-001: sur-1 com as medalhas deslocadas uma edição de 1930/31 em diante. Ponha a trava len(ED) == len(EDP) no gerar_dashboard_v2.py, senão qualquer edição nova sem classificação repete o erro.
-2. PN4-002: campeão oficial fora da tabela; o pódio do Por campeonato põe o 1º da tabela (uae-1 1982/83, 1985/86 e 1989/90; ecu-2 1988). Espera a D-37.
+2. PN4-002: campeão oficial fora da tabela; o pódio do Por campeonato põe o 1º da tabela (uae-1 1982/83, 1985/86 e 1989/90; ecu-2 1988). D-37 respondida (opção 1): pódio só com o campeão e o vice oficiais, tabela sem as cores de pódio e nota automática "tabela parcial; título decidido fora dela".
 3. PN4-003: o Por clube quebra em 803 clubes sem jogos (1 linha em cabecalho()).
-4. Vice e pódio em edição sem campeão (principal RC4-018; D-31).
+4. Vice e pódio em edição sem campeão (principal RC4-018; também RC4-019, RC4-025 e os ids da D-31). D-31 respondida (A): sem campeão, sem vice e sem pódio, só a nota da edição; Polônia 1951 com o vice vazio e a nota no Pódio.
 5. BRMT1-004: vice do Mato-Grossense 2001 no painel.
 
 Depois, em ordem:
-- chave do escudo sem acento junta clubes de países diferentes (CL4-001; D-35);
-- jogos sem placar fora da lista (PN4-014; D-36);
+- chave do escudo sem acento junta clubes de países diferentes (CL4-001). D-35 respondida (A): tire a chave do escudo do nome do clube;
+- jogos sem placar fora da lista (PN4-014). D-36 respondida (3 com a): todos aparecem na aba Jogos (W.O. e tribunal com "W.O." no lugar do placar; não disputados e abandonados em linha cinza, com a observação como dica); os totais do clube seguem sem os W.O.;
 - A2-009, que depende do RC4-014;
 - recarga do banco que não apaga sobras (RC4-020);
 - decisões já tomadas que faltam aplicar: D-12 (Série A 1986, grupos E a H), D-15 (gols de W.O. na Série D 2014), D-21, D-03 (nome da época nas telas), D-10 (Série B não oficial, SB-026) e SA-031 (Módulo Amarelo de 1987);

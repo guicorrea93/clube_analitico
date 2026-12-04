@@ -15,6 +15,19 @@ As novas estão em "Decisões novas (03/12/2026)", logo depois de "ERRADO NO AR"
 
 Os planos já tratam os ids dessas decisões como liberados para corrigir.
 
+## Respostas do Guilherme (04/12/2026)
+
+Aceitas as recomendações das quatro decisões que o agente 1 precisa (ids liberados para corrigir):
+- **D-31:** A em todas as partes. Edição sem campeão não tem vice nem pódio, só a nota da edição; Polônia 1951 com o vice
+  vazio e a nota no Pódio.
+- **D-35:** A. Nome único comparado sem acento, caixa e pontuação; o agente 1 tira a chave do escudo do nome.
+- **D-36:** 3 com a. Todos os jogos sem placar aparecem na aba Jogos (W.O. e tribunal com "W.O."; não disputados e
+  abandonados em linha cinza, com a observação como dica). Os totais do clube seguem sem os W.O.
+- **D-37:** 1. Pódio só com o campeão e o vice oficiais, tabela sem as cores de pódio e nota automática ("tabela parcial;
+  título decidido fora dela").
+
+D-26 a D-30, D-32 a D-34 e D-38 a D-66 continuam esperando resposta.
+
 ## ERRADO NO AR (03/12/2026)
 
 Altos abertos no `achados.csv` que aparecem no site hoje (depois da reconferência e da 4ª rodada).
@@ -269,13 +282,13 @@ D-55 a (Bolívia 1968) e D-66 d (Lae FC, decidido em 24/11).
 | D-28 | Sudanês | 2026: Al-Hilal até o CAS decidir? | A: manter o Al-Hilal |
 | D-29 | Várias | Mudança de cidade, compra de vaga, fusão: mesmo clube? | Regra nova + casos (ver partes) |
 | D-30 | Várias | Edições de 2026 já terminadas | A: entram já (D-01) |
-| D-31 | Várias | Edição sem campeão mostra vice? | A: não; só a nota |
+| D-31 | Várias | Edição sem campeão mostra vice? | A: não; só a nota (**respondida 04/12: A**) |
 | D-32 | México, Grécia, Samoa | Ordem final x tabela de uma fase | seguir a D-02 |
 | D-33 | MLS | Artilheiro com ou sem playoffs? | A: fase regular |
 | D-34 | Escudos | Clube separado com escudo do sucessor? | sem escudo; buscar o da época dos famosos |
-| D-35 | Todas | Nome único sem acento e caixa? | A: comparar sem acento |
-| D-36 | Painel | Mostrar W.O. e jogos não disputados? | mostrar; totais sem W.O. |
-| D-37 | Painel | Campeão oficial fora da tabela | pódio só com o oficial e nota |
+| D-35 | Todas | Nome único sem acento e caixa? | A: comparar sem acento (**respondida 04/12: A**) |
+| D-36 | Painel | Mostrar W.O. e jogos não disputados? | mostrar; totais sem W.O. (**respondida 04/12: 3 com a**) |
+| D-37 | Painel | Campeão oficial fora da tabela | pódio só com o oficial e nota (**respondida 04/12: 1**) |
 | D-38 | Painel | Clubes que jogaram e estão fora da tabela | lista embaixo, "parcial" |
 | D-39 | Painel | "Títulos por estado" fora do Brasil | "por região" |
 | D-40 | Holandês | Títulos de 1892/93 e 1896/97 | B: HFC e RAP |
