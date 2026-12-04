@@ -93,6 +93,21 @@ PARE antes da par-2. Quatro revisores acharam o mesmo no código comum, e vai se
 
 URGENTE (errado no ar), em ordem: Colombiano, que perdeu 118 jogos (RC4-002), e os vices e a classificação (CO-001, 002, 004, 006); Argentino (AR-005, 010, 012, 013); Uruguaio (UY-006); Paraguaio (PY-003, 004); Chileno (CH-005, 007, 009); Equatoriano (EC-001, 003); Bolívia (BOL1-001, 002, 005, 009); Venezuela (VEN1-001, 002, 005); 2ª da Argentina (ARG2-001 a 003, 007); 2ª do Equador (ECU2-001 a 003); 2ª do Uruguai (URU2-001); Copa Chile 1983 (CHICOPA-001) e Copa Paraguay (PARCOPA-001).
 
+Decisões respondidas em 04/12 (docs/revisao/decisoes-guilherme.md, "Respostas do Guilherme (04/12/2026)"), ids liberados:
+- D-26: A. Argentino 2ª 1970: Ferro campeão, Almirante Brown vice; Morón com a nota "1º da fase regular" (ARG2-001 e a ordem no ARG2-007).
+- D-29 f: A. Equador 2ª 1988: clube novo "9 de Octubre de Manta", campeão e 1º, com nota; o Delfín fica com 2 títulos (ECU2-003).
+- D-52: A. Copa Chile 1983 = Copa Polla Gol, U. Católica campeã e O'Higgins vice (CHICOPA-001).
+- D-54: A. Bolívia 1977-1999: vice = finalista, com o "subcampeón" da FBF na observação (BOL1-002, BOL1-010).
+- D-55: 1968 vice Litoral, com nota (BOL1-005); 1963 fica Municipal, com a divergência na observação (BOL1-006).
+- D-48: A. Colômbia 2ª 2025 em duas edições: 2025-I (Jaguares, vice Patriotas) e 2025-II (Cúcuta, vice Real Cundinamarca) (COL2-001).
+- D-57 a: Colômbia 2ª 2002 vice Alianza Petrolera, com nota (COL2-002). D-57 c: Copa Venezuela 1971 vice UD Canarias, com a divergência na observação (VENCOPA-002).
+- D-30: A. Edições de 2026 terminadas entram já, com a fonte que tiver o ano inteiro; confira com a RSSSF quando ela fechar (ARG2-013, COL2-003, ECU2-007).
+- D-47: B. Adecuación 2015 com aviso, sem título (VEN1-006).
+- D-49: B. Argentina 2ª 2014 sem campeão nas duas zonas, nota "subiram os 5 primeiros de cada zona" (ARG2-011).
+- D-50: A. Banfield Athletic 1899-1900 é o Banfield, como está (ARG2-014). D-51: A. 1906 com os reservas do Estudiantes, como está.
+- D-65 d: A. Copa Colombia: Depor FC e Atlético FC de Cali juntos (COLCOPA-003).
+Já valiam: D-31 (sem campeão, sem vice e sem pódio) e D-02 (ordem final; resolve VEN1-002, BOL1-009, ARG2-007, ECU2-001, URU2-001). No plano, a tabela "Numeração das decisões" traduz os ids do revisor (SAB D-26, D-SAA-01...) para estes números.
+
 O resto pode esperar: siga o plano de cima para baixo. Ao terminar cada bloco, rode as varreduras e escreva os ids corrigidos em docs/coleta/pedidos-sulamerica.md.
 ```
 

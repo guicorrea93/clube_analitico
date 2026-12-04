@@ -36,7 +36,27 @@ Aceitas também as recomendações das decisões da coleta Brasil:
 - **D-58:** A. Alagoano 1984 sem os jogos que repetem 1983; fica o 1º turno, com "jogos incompletos".
 - **D-59:** A. W.O. dos estaduais sem gols, vitória "awd" (D-15).
 
-D-26, D-28 a D-30, D-32 a D-34, D-38 a D-55, D-57 e D-60 a D-66 continuam esperando resposta.
+Aceitas também as recomendações das decisões da coleta América do Sul:
+- **D-26:** A. Argentino 2ª 1970: Ferro campeão, Almirante Brown vice; Morón com a nota "1º da fase regular".
+- **D-29 f:** A. Equador 2ª 1988: clube novo "9 de Octubre de Manta", campeão e 1º, com nota (o Delfín fica com 2
+  títulos). As outras partes da D-29 continuam abertas.
+- **D-30:** A. Coletar já as edições de 2026 terminadas com a fonte que tiver o ano inteiro e conferir com a RSSSF quando
+  ela fechar; no Haiti, só com uma 2ª fonte.
+- **D-47:** B. Venezuela: Adecuación 2015 com aviso, sem título.
+- **D-48:** A. Colômbia 2ª 2025: duas edições, 2025-I (Jaguares, vice Patriotas) e 2025-II (Cúcuta, vice Real
+  Cundinamarca).
+- **D-49:** B. Argentina 2ª 2014: sem campeão nas duas zonas, nota "subiram os 5 primeiros de cada zona".
+- **D-50:** A. "Banfield Athletic" 1899-1900 é o Banfield (como está).
+- **D-51:** A. 1906: "Estudiantes de Buenos Aires (reservas)" (como está).
+- **D-52:** A. Copa Chile 1983 = Copa Polla Gol (U. Católica campeã, O'Higgins vice).
+- **D-54:** A. Bolívia 1977-1999: vice = finalista, com o "subcampeón" da FBF na observação.
+- **D-55:** a) 1968: Litoral, com nota; b) 1963: Municipal (como está), com a divergência na observação.
+- **D-57 a e c:** Colômbia 2ª 2002: Alianza Petrolera, com nota; Copa Venezuela 1971: UD Canarias, com a divergência na
+  observação. A parte b (Nigéria) continua aberta.
+- **D-65 d:** A. Copa Colombia: Depor FC e Atlético FC de Cali juntos. As outras partes da D-65 continuam abertas.
+
+Continuam esperando resposta: D-28, D-29 (menos a f), D-32 a D-34, D-38 a D-46, D-53, D-57 b, D-60 a D-64, D-65 a a c e
+D-66.
 
 ## ERRADO NO AR (03/12/2026)
 
@@ -287,11 +307,11 @@ D-55 a (Bolívia 1968) e D-66 d (Lae FC, decidido em 24/11).
 
 | D | Competição | Pergunta | Recomendação |
 |---|---|---|---|
-| D-26 | Argentino 2ª | 1970: Morón ou Ferro campeão? | A: Ferro, vice Almirante Brown |
+| D-26 | Argentino 2ª | 1970: Morón ou Ferro campeão? | A: Ferro, vice Almirante Brown (**respondida 04/12: A**) |
 | D-27 | Gaúcho | 1918: os 3 honoríficos contam título? | B: edição não oficial, sem título (**respondida 04/12: B**) |
 | D-28 | Sudanês | 2026: Al-Hilal até o CAS decidir? | A: manter o Al-Hilal |
-| D-29 | Várias | Mudança de cidade, compra de vaga, fusão: mesmo clube? | Regra nova + casos (ver partes) |
-| D-30 | Várias | Edições de 2026 já terminadas | A: entram já (D-01) |
+| D-29 | Várias | Mudança de cidade, compra de vaga, fusão: mesmo clube? | Regra nova + casos (ver partes) (**respondida 04/12: só a f: A**) |
+| D-30 | Várias | Edições de 2026 já terminadas | A: entram já (D-01) (**respondida 04/12: A**) |
 | D-31 | Várias | Edição sem campeão mostra vice? | A: não; só a nota (**respondida 04/12: A**) |
 | D-32 | México, Grécia, Samoa | Ordem final x tabela de uma fase | seguir a D-02 |
 | D-33 | MLS | Artilheiro com ou sem playoffs? | A: fase regular |
@@ -308,17 +328,17 @@ D-55 a (Bolívia 1968) e D-66 d (Lae FC, decidido em 24/11).
 | D-44 | Sudanês | Anos 1960-1970 e 1988: que lista? | A: RSSSF, com aviso |
 | D-45 | Malinês | 1993/94 e 1990/91: título? | B: 1993/94 Stade Malien (se a FIFA confirmar) |
 | D-46 | Marroquino | 1919/20 e 1942/43 | A: RSSSF |
-| D-47 | Venezuelano | Adecuación 2015 conta título? | B: com aviso, sem título |
-| D-48 | Colombiano 2ª | 2025: um ou dois campeões? | A: 2025-I e 2025-II |
-| D-49 | Argentino 2ª | 2014: Colón e Unión campeões? | B: sem campeão |
-| D-50 | Argentino 2ª | 1899-1900: Banfield Athletic = Banfield? | A: o mesmo |
-| D-51 | Argentino 2ª | 1906: reservas do Estudiantes? | A: como está |
-| D-52 | Copa Chile | 1983: qual torneio? | Polla Gol (vice O'Higgins) |
+| D-47 | Venezuelano | Adecuación 2015 conta título? | B: com aviso, sem título (**respondida 04/12: B**) |
+| D-48 | Colombiano 2ª | 2025: um ou dois campeões? | A: 2025-I e 2025-II (**respondida 04/12: A**) |
+| D-49 | Argentino 2ª | 2014: Colón e Unión campeões? | B: sem campeão (**respondida 04/12: B**) |
+| D-50 | Argentino 2ª | 1899-1900: Banfield Athletic = Banfield? | A: o mesmo (**respondida 04/12: A**) |
+| D-51 | Argentino 2ª | 1906: reservas do Estudiantes? | A: como está (**respondida 04/12: A**) |
+| D-52 | Copa Chile | 1983: qual torneio? | Polla Gol (vice O'Higgins) (**respondida 04/12: A**) |
 | D-53 | Japonês | Torneio especial de 2026 | B: com aviso, sem título |
-| D-54 | Boliviano | 1977-1999: vice = finalista ou "subcampeón"? | A: finalista |
-| D-55 | Boliviano | Vices de 1968 e 1963 | a: Litoral; b: Municipal |
+| D-54 | Boliviano | 1977-1999: vice = finalista ou "subcampeón"? | A: finalista (**respondida 04/12: A**) |
+| D-55 | Boliviano | Vices de 1968 e 1963 | a: Litoral; b: Municipal (**respondida 04/12: a A, b B**) |
 | D-56 | Estaduais | 5 vices em dúvida (CE, GO, PA, AL) | ver partes (**respondida 04/12: recomendação em todas**) |
-| D-57 | Várias | 3 vices em dúvida (COL2, NGA, Copa VEN) | ver partes |
+| D-57 | Várias | 3 vices em dúvida (COL2, NGA, Copa VEN) | ver partes (**respondida 04/12: a e c: recomendação**) |
 | D-58 | Alagoano | 1984 com jogos copiados de 1983 | A: tirar os copiados (**respondida 04/12: A**) |
 | D-59 | Estaduais | W.O. com placar 3-0 | A: sem gols (D-15) (**respondida 04/12: A**) |
 | D-60 | Estaduais | Completar pelo Futebol Nacional? | A: sim, depois das correções |
@@ -326,7 +346,7 @@ D-55 a (Bolívia 1968) e D-66 d (Lae FC, decidido em 24/11).
 | D-62 | Escocês | Rebaixados de 1938/39 | B: Queen's Park e Raith |
 | D-63 | Brasil | Identidade de clubes (3 casos) | ver partes |
 | D-64 | Europa | Identidade de clubes (7 casos) | ver partes |
-| D-65 | Américas | Identidade de clubes (4 casos) | ver partes |
+| D-65 | Américas | Identidade de clubes (4 casos) | ver partes (**respondida 04/12: só a d: A**) |
 | D-66 | África e Oceania | Identidade de clubes (6 casos) | ver partes |
 
 ### As pendências que você já tinha listado
