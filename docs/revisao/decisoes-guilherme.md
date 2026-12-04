@@ -18,6 +18,7 @@ Os planos já tratam os ids dessas decisões como liberados para corrigir.
 ## Respostas do Guilherme (04/12/2026)
 
 Aceitas as recomendações das quatro decisões que o agente 1 precisa (ids liberados para corrigir):
+
 - **D-31:** A em todas as partes. Edição sem campeão não tem vice nem pódio, só a nota da edição; Polônia 1951 com o vice
   vazio e a nota no Pódio.
 - **D-35:** A. Nome único comparado sem acento, caixa e pontuação; o agente 1 tira a chave do escudo do nome.
@@ -26,7 +27,16 @@ Aceitas as recomendações das quatro decisões que o agente 1 precisa (ids libe
 - **D-37:** 1. Pódio só com o campeão e o vice oficiais, tabela sem as cores de pódio e nota automática ("tabela parcial;
   título decidido fora dela").
 
-D-26 a D-30, D-32 a D-34 e D-38 a D-66 continuam esperando resposta.
+Aceitas também as recomendações das decisões da coleta Brasil:
+- **D-27:** B. Gaúcho 1918 vira edição não oficial, com os três e o aviso "honoríficos, reconhecidos pela FGF em dez/2021;
+  não é título oficial", sem contar título (como a D-10).
+- **D-56:** a) Cearense 1979: vice Ceará, com a nota da pt; b) Goiano 1958: vice Atlético-GO, com nota; c) Goiano 1985:
+  vice Goiânia (como está), com nota; d) Paraense 1988: vice Paysandu; e) Alagoano 1957: ASA (como está), com a nota
+  "vice em dúvida".
+- **D-58:** A. Alagoano 1984 sem os jogos que repetem 1983; fica o 1º turno, com "jogos incompletos".
+- **D-59:** A. W.O. dos estaduais sem gols, vitória "awd" (D-15).
+
+D-26, D-28 a D-30, D-32 a D-34, D-38 a D-55, D-57 e D-60 a D-66 continuam esperando resposta.
 
 ## ERRADO NO AR (03/12/2026)
 
@@ -278,7 +288,7 @@ D-55 a (Bolívia 1968) e D-66 d (Lae FC, decidido em 24/11).
 | D | Competição | Pergunta | Recomendação |
 |---|---|---|---|
 | D-26 | Argentino 2ª | 1970: Morón ou Ferro campeão? | A: Ferro, vice Almirante Brown |
-| D-27 | Gaúcho | 1918: os 3 honoríficos contam título? | B: edição não oficial, sem título |
+| D-27 | Gaúcho | 1918: os 3 honoríficos contam título? | B: edição não oficial, sem título (**respondida 04/12: B**) |
 | D-28 | Sudanês | 2026: Al-Hilal até o CAS decidir? | A: manter o Al-Hilal |
 | D-29 | Várias | Mudança de cidade, compra de vaga, fusão: mesmo clube? | Regra nova + casos (ver partes) |
 | D-30 | Várias | Edições de 2026 já terminadas | A: entram já (D-01) |
@@ -307,10 +317,10 @@ D-55 a (Bolívia 1968) e D-66 d (Lae FC, decidido em 24/11).
 | D-53 | Japonês | Torneio especial de 2026 | B: com aviso, sem título |
 | D-54 | Boliviano | 1977-1999: vice = finalista ou "subcampeón"? | A: finalista |
 | D-55 | Boliviano | Vices de 1968 e 1963 | a: Litoral; b: Municipal |
-| D-56 | Estaduais | 5 vices em dúvida (CE, GO, PA, AL) | ver partes |
+| D-56 | Estaduais | 5 vices em dúvida (CE, GO, PA, AL) | ver partes (**respondida 04/12: recomendação em todas**) |
 | D-57 | Várias | 3 vices em dúvida (COL2, NGA, Copa VEN) | ver partes |
-| D-58 | Alagoano | 1984 com jogos copiados de 1983 | A: tirar os copiados |
-| D-59 | Estaduais | W.O. com placar 3-0 | A: sem gols (D-15) |
+| D-58 | Alagoano | 1984 com jogos copiados de 1983 | A: tirar os copiados (**respondida 04/12: A**) |
+| D-59 | Estaduais | W.O. com placar 3-0 | A: sem gols (D-15) (**respondida 04/12: A**) |
 | D-60 | Estaduais | Completar pelo Futebol Nacional? | A: sim, depois das correções |
 | D-61 | Norte da África | Wikipédia fr para buracos? | C Tunísia; B Argélia |
 | D-62 | Escocês | Rebaixados de 1938/39 | B: Queen's Park e Raith |

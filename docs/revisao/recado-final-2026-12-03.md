@@ -43,12 +43,18 @@ PARE antes do Potiguar. Os 3 revisores dos estaduais acharam os mesmos defeitos 
 - a virada de ano no rsssf.py e o ano de 2 dígitos (2028, 2033, "0000");
 - jogos "(cancelled)" entram como válidos (JOGOS_ANULADOS está vazio);
 - travas no testar_carga.py: nome só com dígitos ou com caractere quebrado, ano "0000", clube sem cidade, jogos em dobro;
-- W.O. com placar 3-0 (D-15).
+- W.O. com placar 3-0 (D-59 respondida: A; W.O. sem gols, vitória "awd", como a D-15; ids BRAL1-006, BRPA1-009, BRMT1-008).
 Depois reimporte os estaduais.
 
-URGENTE (errado no ar): Carioca com 15 vices errados (BRARJ1-001 a 003); Catarinense com 5 (BRASC1-001 a 004); Goiano 1990 (BRAGO1-001); Paraense 1971, que é cópia de 1970 (BRPA1-001), e os jogos em dobro e o ano trocado (BRPA1-002 e 003); Alagoano 1984, 2008 e 2009 (BRAL1-001 a 003); vices do Mato-Grossense (BRMT1-001); Gaúcho 1933 "SÃO PAULO-RS" (BRARS1-001); Pernambucano com clubes "16927" e "66985" (BRAPE1-001); Copa do Brasil 2001 com as datas da volta erradas (RC4-001).
+URGENTE (errado no ar): Carioca com 15 vices errados (BRARJ1-001 a 003); Catarinense com 5 (BRASC1-001 a 004); Goiano 1990 (BRAGO1-001); Paraense 1971, que é cópia de 1970 (BRPA1-001), e os jogos em dobro e o ano trocado (BRPA1-002 e 003); Alagoano 1984, 2008 e 2009 (BRAL1-001 a 003; 1984 pela D-58 respondida: A, tirar os jogos que repetem 1983 e deixar o 1º turno com "jogos incompletos"); vices do Mato-Grossense (BRMT1-001); Gaúcho 1933 "SÃO PAULO-RS" (BRARS1-001); Pernambucano com clubes "16927" e "66985" (BRAPE1-001); Copa do Brasil 2001 com as datas da volta erradas (RC4-001).
 
-O resto pode esperar: siga o plano de cima para baixo. Decisões que tocam você: D-27 (Gaúcho 1918), D-58 a D-60 e as da tabela "Numeração das decisões" do plano. Ao terminar cada bloco, rode as varreduras (revisao/tela/varredura.py e datas_repetidas.py) e escreva os ids corrigidos em docs/coleta/pedidos.md.
+Decisões respondidas em 04/12 (docs/revisao/decisoes-guilherme.md, "Respostas do Guilherme (04/12/2026)"), ids liberados:
+- D-27: B. Gaúcho 1918 vira edição não oficial, com os três honoríficos e o aviso, sem contar título (BRARS1-012).
+- D-56: Cearense 1979 vice Ceará, com nota (BRACE1-001); Goiano 1958 vice Atlético-GO, com nota (BRAGO1-003); Goiano 1985 fica Goiânia, com nota (BRAGO1-004); Paraense 1988 vice Paysandu (BRPA1-007); Alagoano 1957 fica ASA, com a nota "vice em dúvida" (BRAL1-007).
+- D-58 e D-59: acima.
+Ainda sem resposta (deixe esses ids para o fim): D-60 (completar pelo Futebol Nacional, só depois das correções) e D-63 (identidade de 3 clubes). No plano, a tabela "Numeração das decisões" traduz os ids do revisor (D-BRB-xx, D-BRC-xx) para estes números.
+
+O resto pode esperar: siga o plano de cima para baixo. Ao terminar cada bloco, rode as varreduras (revisao/tela/varredura.py e datas_repetidas.py) e escreva os ids corrigidos em docs/coleta/pedidos.md.
 ```
 
 ---
