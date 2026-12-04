@@ -310,8 +310,11 @@ def escudos(clubes: set[str]) -> dict[str, str]:
     pasta = PAINEL / "escudos"
     pasta.mkdir(parents=True, exist_ok=True)
     saida = {}
+    donos: dict[Path, str] = {}
     for c in sorted(clubes):
         f = arquivo(c)
+        if donos.setdefault(f, c) != c:   # dois clubes com o mesmo escudo (CL4-001: o Olimpia com o do Olímpia-SP)
+            raise SystemExit(f"escudo: {c} e {donos[f]} caem no mesmo arquivo {f.name}")
         if not f.exists():
             continue
         destino = pasta / (f.stem + ".webp")
@@ -597,6 +600,14 @@ def edicoes_detalhe(con: sqlite3.Connection, edp: list[dict], part: dict, cjv: d
         if pm is not None and pv_ is not None:
             pen[(i, x[0])] = f"{pm}-{pv_}"
     ed_do_ano = {ano: idx[eid] for eid, _, _, _, _, ano, moderna in eds if moderna}
+    # jogos sem placar (W.O., tribunal sem gols, não disputados, abandonados): só na aba Jogos, fora de todas as contas (D-36)
+    sem_placar = defaultdict(list)   # edição -> [grupo, mandante, visitante, resultado especial, observação, subgrupo]
+    for eid, fid, rod, grupo, m, v, esp, obs in con.execute(
+            """SELECT p.edicao_id, p.fase_id, p.rodada, p.grupo, p.mandante_id, p.visitante_id, coalesce(p.resultado_especial, ''),
+                      coalesce(p.observacao, '') FROM f.partida p JOIN dim_edicao_nacional d ON d.edicao_nacional_id = p.edicao_id
+               WHERE p.gols_mandante IS NULL ORDER BY p.data, p.partida_id"""):
+        k = ordem_fase[fid][1] if fid in ordem_fase else (rod or 1) - 1   # fase (edição antiga ou desempate) ou rodada
+        sem_placar[idx[eid]].append([k, nomes[m], nomes[v], esp, obs, str(grupo or "")])
     for t, r, m, v, gm, gv, data in con.execute(
             "SELECT temporada_id, rodada, mandante_id, visitante_id, gols_mandante, gols_visitante, data FROM fato_partida WHERE gols_mandante IS NOT NULL"):
         jogos[ed_do_ano[t]].append(((r, data or ""), r - 1, nomes[m], nomes[v], gm, gv, ""))
@@ -733,7 +744,7 @@ def edicoes_detalhe(con: sqlite3.Connection, edp: list[dict], part: dict, cjv: d
                       "grupos": grupos, "disputa": disputa, "jogos": [[g, ci[m], ci[vv], a, b, sg] + ([pen[(i, o)]] if (i, o) in pen else []) for o, g, m, vv, a, b, sg in js],
                       "cor": corrida, "art": sorted(artilheiros[i], key=lambda x: (-x[2], x[0]))[:10], "artof": oficiais[i][:10], "ac": sorted(subiu[i]) if tem_acesso else None,
                       "cob": round(sum(x[2] for x in artilheiros[i]) / max(1, sum(x[4] + x[5] for x in js)), 2)}
-                     | ({"inc": 1} if i in incompletas else {}) | ({"co": co_ed[i]} if i in co_ed else {})
+                     | ({"inc": 1} if i in incompletas else {}) | ({"sp": sem_placar[i]} if i in sem_placar else {}) | ({"co": co_ed[i]} if i in co_ed else {})
                      | ({"pe": pe} if pe != 1 else {}) | ({"pd": pd} if pd else {})
                      | ({"sc": 1} if i in sem_tit and i not in nao_oficial else {})   # sem campeão: sem pódio (D-31)
                      | ({"sv": 1} if len(tab) > 1 and i not in sem_tit and i not in nao_oficial and i not in co_ed and i not in vice_of else {})   # campeão sem vice: só ele no pódio
@@ -1186,6 +1197,7 @@ span.cp-esc{display:inline-block}
 .cp-jogo span{display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:700;color:var(--muted);min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cp-jogo .m{justify-content:flex-end}
 .cp-jogo.vm .m,.cp-jogo.vv .v{color:var(--text);font-weight:900}
+.cp-jogo b.sp{font-size:12px;font-weight:800;color:var(--muted);letter-spacing:.02em}.cp-jogo.cinza{opacity:.55}.cp-jogo[data-dica]{cursor:help}
 .cp-jogo b{font-size:16px;font-weight:900;color:var(--champ);font-variant-numeric:tabular-nums;min-width:56px;text-align:center}
 .dl-escolha{flex-wrap:wrap}.dl-escolha select{min-width:0;max-width:calc(50% - 30px)}
 .dl-placar{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;margin:10px 0 2px;font-size:15px}
@@ -1390,6 +1402,10 @@ document.querySelectorAll('[data-t]').forEach(n => { n.innerHTML = D.TX[n.datase
 JS = """
 const ED = D.ED;
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+// jogo sem placar (D-36): o texto no lugar do placar; não disputado e abandonado em linha cinza; a observação vira dica
+const SEM_PLACAR = { wo: 'W.O.', awd: 'W.O.', wo_m: 'W.O.', wo_v: 'W.O.', 'n/p': 'não disputado', abd: 'abandonado' };
+const jogoSP = (esp, obs, ladoM, ladoV) => '<div class="cp-jogo' + (esp === 'wo_m' ? ' vm' : esp === 'wo_v' ? ' vv' : esp in SEM_PLACAR && esp !== 'n/p' && esp !== 'abd' ? '' : ' cinza') + '"' +
+  (obs ? ' data-dica="' + esc(esc(obs)) + '"' : '') + '>' + ladoM + '<b class="sp">' + (SEM_PLACAR[esp] || 'sem placar') + (obs ? ' ⓘ' : '') + '</b>' + ladoV + '</div>';
 const cor = n => CORES[n] || ['#1ecb74', '#0b2616'];
 // texto legível sobre a cor do clube
 const luz = h => { const n = parseInt(h.slice(1), 16); return ((n >> 16) * 299 + ((n >> 8) & 255) * 587 + (n & 255) * 114) / 1000; };
@@ -2161,9 +2177,12 @@ function corridaPosicoes(id, medalhas) {
     jsel.value = grupoJ; document.getElementById('cpj-ant').disabled = grupoJ === 0; document.getElementById('cpj-prox').disabled = grupoJ === e.grupos.length - 1;
     const t = e.tab, lado = (c, cls) => '<span class="' + cls + '">' + (cls === 'm' ? esc(c) + escP(c, true) : escP(c, true) + esc(c)) + '</span>';
     let sub = null, html = '';
-    const lista = e.jogos.map(([g, mi, vi, ...r]) => [g, t[mi][0], t[vi][0], ...r]).concat(e.xj || []);   // xj: desempates, fora da tabela
-    for (const [g, cm, cv, gm, gv, sg, pen] of lista) { if (g !== grupoJ) continue;
+    // xj: desempates, fora da tabela; sp: jogos sem placar, depois dos outros do mesmo grupo (a ordem estável mantém a da fonte)
+    const lista = e.jogos.map(([g, mi, vi, ...r]) => [g, t[mi][0], t[vi][0], ...r]).concat(e.xj || [], (e.sp || []).map(([g, cm, cv, esp, obs, sg]) => [g, cm, cv, null, null, sg, null, esp, obs]))
+      .map((x, n) => [x, n]).sort((a, b) => a[0][0] - b[0][0] || (a[0][5] < b[0][5] ? -1 : a[0][5] > b[0][5] ? 1 : 0) || a[1] - b[1]).map(a => a[0]);
+    for (const [g, cm, cv, gm, gv, sg, pen, esp, obs] of lista) { if (g !== grupoJ) continue;
       if (sg !== sub) { if (sub !== null) html += '</div>'; html += (sg ? '<h3 class="cp-subgrupo">' + (/^grupo\b/i.test(sg) ? '' : 'Grupo ') + esc(sg) + '</h3>' : '') + '<div class="cp-jogos">'; sub = sg; }
+      if (gm == null) { html += jogoSP(esp, obs, lado(cm, 'm'), lado(cv, 'v')); continue; }
       const [pm, pv] = pen ? pen.split('-').map(Number) : [0, 0], ganha = gm !== gv ? gm > gv : pm > pv;   // empate decidido nos pênaltis
       html += '<div class="cp-jogo' + (gm === gv && !pen ? '' : ganha ? ' vm' : ' vv') + '">' + lado(cm, 'm') + '<b>' + gm + ' × ' + gv +
         (pen ? '<small class="pen">pên. ' + pm + ' × ' + pv + '</small>' : '') + '</b>' + lado(cv, 'v') + '</div>'; }
@@ -2389,10 +2408,12 @@ function corridaPosicoes(id, medalhas) {
     document.getElementById('clj-ant').disabled = edJ === eds[eds.length - 1]; document.getElementById('clj-prox').disabled = edJ === eds[0];
     const e = EDS[edJ], lado = (n, cls) => '<span class="' + cls + '">' + (cls === 'm' ? esc(n) + escP(n, true) : escP(n, true) + esc(n)) + '</span>';
     const meus = js.filter(j => j[0] === edJ);
+    const sp = (e.sp || []).filter(x => x[1] === c || x[2] === c)   // sem placar (D-36): fora das contas, só na lista
+      .map(([g, cm, cv, esp, obs]) => '<div class="cl-jogo"><span class="rot">' + esc(e.grupos[g] ?? '') + '</span>' + jogoSP(esp, obs, lado(cm, 'm'), lado(cv, 'v')) + '<i class="cl-res"></i></div>').join('');
     document.getElementById('clj-lista').innerHTML = '<div class="cp-jogos">' + meus.map(([, g, adv, gp, gc, casa, pen]) => { const r = gp > gc ? 'v' : gp === gc ? 'e' : 'd';
       return '<div class="cl-jogo"><span class="rot">' + esc(e.grupos[g]) + '</span><div class="cp-jogo ' + (casa ? (gp > gc ? 'vm' : gp < gc ? 'vv' : '') : (gp > gc ? 'vv' : gp < gc ? 'vm' : '')) + '">' +
         (casa ? lado(c, 'm') + '<b>' + gp + ' × ' + gc + (pen ? '<small class="pen">pên. ' + pen + '</small>' : '') + '</b>' + lado(adv, 'v')
-              : lado(adv, 'm') + '<b>' + gc + ' × ' + gp + (pen ? '<small class="pen">pên. ' + pen.split(' × ').reverse().join(' × ') + '</small>' : '') + '</b>' + lado(c, 'v')) + '</div><i class="cl-res ' + r + '">' + r.toUpperCase() + '</i></div>'; }).join('') + '</div>';
+              : lado(adv, 'm') + '<b>' + gc + ' × ' + gp + (pen ? '<small class="pen">pên. ' + pen.split(' × ').reverse().join(' × ') + '</small>' : '') + '</b>' + lado(c, 'v')) + '</div><i class="cl-res ' + r + '">' + r.toUpperCase() + '</i></div>'; }).join('') + sp + '</div>';
   }
   const passoJ = d => { const c = POR[atual], eds = PART[c].map(x => x[0]), k = eds.indexOf(edJ) + d; if (k >= 0 && k < eds.length) { edJ = eds[k]; jogos(c, campanhas(c), jogosDe(c)); } };
   jsel.addEventListener('change', () => { edJ = +jsel.value; const c = POR[atual]; jogos(c, campanhas(c), jogosDe(c)); });

@@ -183,10 +183,45 @@ OUTRAS_FONTES = {
 TAMANHO = 250   # um dos tamanhos-padrão de miniatura da Wikipédia
 
 
+def sem_acento(texto: str) -> str:
+    """'São Paulo' -> 'sao-paulo'"""
+    s = unicodedata.normalize("NFKD", texto).encode("ascii", "ignore").decode().lower()
+    return "".join(c if c.isalnum() else "-" for c in s).strip("-")
+
+
+_CHAVES: dict[str, str] | None = None
+
+
+def chaves() -> dict[str, str]:
+    """Clube do banco -> nome do arquivo do escudo, único (CL4-001, D-35). Sem acento, "Olímpia" (SP) e "Olimpia"
+    (Paraguai) dariam o mesmo arquivo: o clube mais antigo do banco fica com ele (é o dono do escudo já baixado) e os
+    outros ganham o país ("olimpia-par") ou, no mesmo país, a região ou o id."""
+    global _CHAVES
+    if _CHAVES is None:
+        grupos: dict[str, list] = {}
+        con = sqlite3.connect(DB)
+        try:
+            for cid, n, pais, reg in con.execute("SELECT c.clube_id, c.nome, coalesce(p.codigo, ''), coalesce(c.regiao, '') "
+                                                 "FROM clube c LEFT JOIN pais p USING (pais_id) ORDER BY c.clube_id"):
+                grupos.setdefault(sem_acento(n), []).append((cid, n, pais, reg))
+        finally:
+            con.close()
+        _CHAVES = {}
+        for s, xs in grupos.items():
+            usados: set[str] = set()
+            for k, (cid, n, pais, reg) in enumerate(xs):
+                suf = sem_acento(pais if pais != xs[0][2] else reg)
+                chave = s if k == 0 else s + "-" + suf
+                if chave in usados or (k and not suf):
+                    chave = f"{s}-{cid}"
+                usados.add(chave)
+                _CHAVES[n] = chave
+    return _CHAVES
+
+
 def arquivo(clube: str) -> Path:
-    """'São Paulo' -> data/escudos/sao-paulo.png"""
-    s = unicodedata.normalize("NFKD", clube).encode("ascii", "ignore").decode().lower()
-    return PASTA / ("".join(c if c.isalnum() else "-" for c in s).strip("-") + ".png")
+    """'São Paulo' -> data/escudos/sao-paulo.png; o nome do arquivo vem de chaves() (único no banco)."""
+    return PASTA / ((chaves().get(clube) or sem_acento(clube)) + ".png")
 
 
 def pegar(url: str) -> bytes:

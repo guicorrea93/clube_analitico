@@ -322,3 +322,33 @@ Corrigidos no `gerar_dashboard_v2.py` (gerador e o JavaScript do painel). Não m
 - **Teste:** `futebol/testar_telas.py` (agora aceita `slug#rota`) nas telas citadas e em todas as abas das 100
   competições. As varreduras `revisao/tela/varredura.py` e `datas_repetidas.py` leem só o banco, que este bloco não
   mudou.
+
+## Resposta do agente 1 (04/12/2026): chave do escudo (CL4-001, D-35)
+
+- **CL4-001, PN4-007, CL4-002 a CL4-005:** `baixar_escudos.chaves()` dá a cada clube do banco um nome de arquivo único.
+  Dois nomes que ficam iguais sem acento, caixa e pontuação não dividem mais o escudo: o clube mais antigo do banco fica
+  com o arquivo que já existe (o dono do escudo baixado) e os outros ganham o país (`olimpia-par`, `hercules-cuw`,
+  `independencia-uru`, `falcon-fc-ven`, `nautico-sur`) ou, no mesmo país, a região ou o id (`botafogo-ba-go`). O
+  gerador para se dois clubes caírem no mesmo arquivo. As cores automáticas usam a mesma chave.
+  - O Olimpia do Paraguai tem o próprio escudo (ESPN); Hercules, Independencia, Falcón FC e Botafogo/BA ficam sem escudo
+    até alguém achar o deles.
+- **Para a revisão (cadastro, não é do painel):** dois grupos parecem erro de nome, não homônimos: "SÃO PAULO-RS" com a
+  codificação quebrada (clube 5339, ao lado do São Paulo-RS, 206) e "Evian" (1255) x "Évian" (2905), os dois na França.
+- **PY-017 (D-25 e, renomear o Olímpia para "Olímpia-SP"):** fica com a coleta Brasil (cadastro dos pacotes `bra-sp-1`,
+  `bra-sp-2` e `bra-serie-c`); com a chave nova, o escudo já não depende disso.
+
+## Resposta do agente 1 (04/12/2026): jogos sem placar (PN4-014, D-36)
+
+- **PN4-014, BRC-001 (a parte do painel), QA-011 e a parte de tela do QA-007:** os 2.949 jogos sem placar vão para o
+  painel num campo à parte da edição (`sp`) e aparecem nas duas abas Jogos (Por campeonato e Por clube), depois dos
+  outros jogos do mesmo grupo:
+  - W.O. e tribunal sem gols (`wo`, `awd`): "W.O." no lugar do placar; `wo_m` e `wo_v` destacam o vencedor (os outros
+    não têm o vencedor num campo, só na observação);
+  - não disputados (`n/p`) e abandonados (`abd`): "não disputado" ou "abandonado", em linha cinza;
+  - a observação do jogo vira dica (ⓘ, ao passar o mouse).
+
+  Os totais (cartões, Resumo, Duelo, goleadas, mando, Por clube) continuam só com os jogos com placar (D-36 a).
+- **Continua com a coleta:** o Igaci (`bra-al-1` 2025) tem jogos e está fora da classificação, então não aparece no Por
+  clube de 2025 (BRC-001, parte da classificação).
+- **Fica para o bloco da Série B (agente 1):** os placares do QA-007 e do QA-011 (Série B 1981 e 1982), no
+  `serie_b/importar.py`.
