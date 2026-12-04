@@ -288,3 +288,37 @@ O Guilherme respondeu às decisões D-01 a D-25 de `docs/revisao/decisoes-guilhe
 - **As outras:** vale a recomendação de cada uma.
 
 Os ids que esperavam essas decisões estão liberados no seu plano. As correções continuam esperando a largada do Guilherme.
+
+## Resposta do agente 1 (04/12/2026): os urgentes da 4ª rodada
+
+Corrigidos no `gerar_dashboard_v2.py` (gerador e o JavaScript do painel). Não mexi na coluna `situacao` do
+`achados.csv`; a reconferência é da revisão.
+
+- **PN4-001:** `campeoes()` monta uma linha de ED por edição de `dim_edicao_nacional`, na mesma ordem de
+  `participacoes()`. O gerador para se ED, EDP e EDS não tiverem o mesmo tamanho. O `sur-1` volta a ter 17 títulos do
+  Transvaal com os selos nos anos certos.
+- **PN4-002 (D-37):** campeão oficial fora do 1º da tabela: o pódio do Por campeonato mostra só o campeão e o vice oficiais
+  (campos `of` e `ofv` da edição), e a tabela fica sem as cores de pódio. Quando o campeão nem está na tabela, a nota
+  ganha "Tabela parcial; o título foi decidido fora dela." Casos: `uae-1` 1982/83, 1985/86, 1989/90; `ecu-2` 1988;
+  `pol-1` 1951.
+- **PN4-003:** o Por clube de quem não tem jogo no banco abre com "—" em Jogos, Aproveitamento e Gols (testado no Fall
+  River Marksmen, `usa-1`, e no Independencia, `uru-1`).
+- **Vice e pódio (D-31), RC4-018, RC4-019, RC4-025, BRMT1-004, BRMT1-005, NED1-002, ARGCOPA-002, EGY1-004, GHA1-002,
+  COD1-006, SCO1-006, ARG2-010, POL1-005, UY-003, UY-008, CO-001 (a parte do vice) e o vice no ar do MEX1-001 e do
+  CUW1-002:**
+  - campeão e vice são os oficiais (`edicao.campeao_id` e `vice_id`), nunca o 1º e o 2º da tabela;
+  - edição sem campeão: sem vice, sem 3º e sem pódio no Por campeonato, só a nota (campo `sc`);
+  - campeão sem vice oficial: só o campeão no pódio (campo `sv`), e a observação da edição vira a nota (Polônia 1951,
+    Uruguai 1947, Mineiro 1925);
+  - vice oficial que não é o 2º da tabela (Mato-Grossense 2001, União-MT): o pódio põe o vice oficial (campo `vo`);
+  - o 3º é o 3º da tabela só quando há vice e o campeão é o 1º.
+
+  Efeito a conferir: perderam o vice as edições com tabela e sem vice no pacote (`cok-1` 2000 a 2008, `sam-1` 1999, 2000,
+  2001, 2005 e 2008, `tah-1` 2000/01, `tri-1` 1998, `sur-1` 1928 e 1956, `gdr-1` 1948 e 1949, `bra-mg-1` 1925,
+  `uru-1` 1947). Se alguma delas tem vice na fonte, é a coleta que precisa pôr o `vice_id`.
+- **Ficam abertos:** JAM1-010, EGY1-006, MLI1-001 e BRASC1-008. O gerador tira de propósito as 30 edições sem jogos e
+  sem tabela (entre elas os anos de guerra sem campeonato da Alemanha e da Holanda). Mostrá-las no seletor é uma mudança
+  à parte, que entra num bloco seguinte.
+- **Teste:** `futebol/testar_telas.py` (agora aceita `slug#rota`) nas telas citadas e em todas as abas das 100
+  competições. As varreduras `revisao/tela/varredura.py` e `datas_repetidas.py` leem só o banco, que este bloco não
+  mudou.

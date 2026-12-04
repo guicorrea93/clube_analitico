@@ -3,6 +3,7 @@
 Uso: python futebol/testar_telas.py slug1 slug2 ... [slug:edicao ...] [--leve] [--n 8]
   slug          todas as abas da competição (as do lote)
   slug:edicao   as abas da edição (resumo, classificação, jogos, duelo)
+  slug#rota     uma tela só (ex.: usa-1#clube/resumo/fall-river-marksmen)
   --leve        mais duas telas de cada uma das OUTRAS competições do painel (pega erro geral no index.html)
   --n N         abas ao mesmo tempo (padrão 8)
 Sem slug nenhum, testa todas as abas de todas as competições."""
@@ -60,9 +61,9 @@ def main() -> None:
     n = int(argv[argv.index("--n") + 1]) if "--n" in argv else 8
     args = [a for i, a in enumerate(argv) if not a.startswith("--") and (i == 0 or argv[i - 1] != "--n")]
     todas = re.findall(r'\{"s": "([^"]+)"', (PAINEL / "index.html").read_text(encoding="utf-8"))   # COMPS: o seletor
-    slugs = [a for a in args if ":" not in a] or ([] if args else todas)
-    eds = [a.split(":", 1) for a in args if ":" in a]
-    casos = [(s, r) for s in slugs for r in ROTAS]
+    slugs = [a for a in args if ":" not in a and "#" not in a] or ([] if args else todas)
+    eds = [a.split(":", 1) for a in args if ":" in a and "#" not in a]
+    casos = [(s, r) for s in slugs for r in ROTAS] + [tuple(a.split("#", 1)) for a in args if "#" in a]
     casos += [(s, f"campeonato/{sub}/{e}") for s, e in eds for sub in ("resumo", "classificacao", "jogos", "duelo")]
     if "--leve" in argv:
         casos += [(s, r) for s in todas if s not in slugs for r in LEVES]
