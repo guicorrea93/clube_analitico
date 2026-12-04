@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 101, de 1948 a 2025 Finalización; 6 sem jogos.
-- **Jogos:** 23418 (23406 com placar); **gols:** 62516; **gols com autor:** 22905 (37%); **cartões:** 40526.
+- **Jogos:** 23418 (23406 com placar); **gols:** 62516; **gols com autor:** 22905 (37%); **cartões:** 40533.
 - **Clubes:** 42; **artilheiros:** 100 edições com artilheiro (123 linhas, com empates).
 - **Classificação final:** 101 edições; **tabelas publicadas guardadas para conferência:** 2334 linhas.
 - **No banco:** sim; **último commit do pacote:** fd64e74e.
@@ -59,7 +59,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1940s | 2 | 274 | 64% | 0% | 64% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 10 | 1915 | 35% | 0% | 40% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 10 | 3182 | 66% | 0% | 77% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 10 | 3646 | 22% | 0% | 41% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 10 | 3646 | 21% | 0% | 41% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 2466 | 21% | 0% | 73% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 1729 | 92% | 0% | 97% | 0% | 0% | 0% | 2% | 0.0 |
 | 2000s | 18 | 3824 | 100% | 44% | 100% | 44% | 44% | 0% | 99% | 1.2 |
@@ -417,7 +417,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 Apertura | Independiente Santa Fe | Independiente Medellín |
 | 2025 Finalización | Junior de Barranquilla | Deportes Tolima |
 
-**Rebaixados marcados na classificação:** 43 em 31 edições (só onde a tabela publicada marca a queda); quem mais caiu: Unión Magdalena (5), Real Cartagena (4), Cúcuta Deportivo (4), Cortuluá (4), Atlético Huila (3).
+**Rebaixados marcados na classificação:** 44 em 32 edições (só onde a tabela publicada marca a queda); quem mais caiu: Unión Magdalena (5), Real Cartagena (4), Cúcuta Deportivo (4), Cortuluá (4), Atlético Huila (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -567,26 +567,18 @@ regra. REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, �
 
 - CO-001 (alta) A vice — 55 edições: 1955, 1957, 1958, 1959, 1961, 1969, 1970, 1976, 1978, 1979, 1981, 1982, 1984, 1989, 1992, 1993, 1994, 1995/96, 1996/97, 2000, 2001, 2002 Ap e Fi, 2004 Ap e Fi, 2006 Ap, 2007 Ap, 2008 Ap e Fi, 2009 Ap e Fi, 2010 Ap, 2011 Ap e Fi, 2012 Ap, 2013 Fi, 2014 Ap, 2015 Ap, 2016 Ap e Fi, 2017 Ap e Fi, 2018 Fi, 2019 Ap e Fi, 2021 Ap e Fi, 2022 Ap e Fi, 2023 Ap e Fi, 2024 Ap e Fi, 2025 Ap e Fi: RSSSF colchamp (coluna Runners Up, que a coleta não leu) e Wikipédia es concordam nas 101 edições: ex. 2002 Ap Atlético Nacional (perdeu a final para o América), 2024 Fi Deportes Tolima, 1957 Deportes Tolima, 1976 Deport
 - CO-002 (alta) B classificação — 2002 Apertura a 2025 Finalización (todas com fase final) e 1967, 1976, 1996/97, 1999, 2000, 2001: o campeão sai da final; vice = perdedor da final; 3º/4º = semifinalistas ou 2º dos quadrangulares (RSSSF colNN, seções Cuadrangulares/Final) | SUGESTÃO: ordenar por fase alcançada (Final > quadrangular/semifinal > quarta
-- CO-003 (alta) B classificação — 1987, 1991, 1992, 1993, 1994, 1995 (sem jogos): RSSSF traz a tabela final de cada ano (col95: 'Final Table Primera A', 16 clubes, Junior 30 18 8 4 66-37 62; Tuluá -2 pts; Cúcuta relegated) | SUGESTÃO: usar a tabela final da RSSSF como classificação (como a ficha diz q
 - CO-004 (alta) C jogos — 1955, 1958, 1959, 1960, 1961, 1963, 1966: RSSSF 'Final Table' de cada ano (1960: 12 clubes x 44 jogos; Wikipédia es 1960 tem 'Tercera vuelta' e 'Cuarta vuelta'; 1963: 52 fechas, 312 jogos) | SUGESTÃO: ler as 4 voltas e as listas 'Fecha N' da Wikipédia es (1963: 
-- CO-005 (alta) C jogos — 1964: RSSSF col64: 13 clubes x 48 jogos = 312; Wikipédia es tem a matriz (156 jogos, só o 1º placar) E a lista 'Fecha 1..52' (311 jogos): o leitor pegou as duas | SUGESTÃO: só a lista 'Fecha N' (com data); descartar a matriz q
 - CO-006 (alta) C jogos — 1986, 1988, 1989, 1976: RSSSF col86 (tabelas do Apertura e Clausura, 14 clubes), col88 (Finalización 28 jogos por clube), col89 ('318 matches'), col76 (Final Hexagonal, Round 1 a 10 com 3 jogos cada); Wikipédia es 1989 tem 'Fecha 1 (Marzo 5)'..
 - CO-007 (alta) B rebaixados — 1992 a 2025 (45 rebaixamentos): Wikipédia es Anexo Ascensos y descensos (46 rebaixamentos 1992-2025) e as seções 'Relegation' das páginas da RSSSF (ex.: col2024: 'decided over points average') | SUGESTÃO: dicionário REBAIXADOS {temporada: [clubes]} na 
-- CO-008 (media) C datas — 48 edições de 1995/96 a 2024 Finalización (finais, semifinais, quartas): RSSSF escreve 'First Leg [Dec 18]' / 'Second Leg [Dec 22]' (col2024 linhas 938-942); ESPN e Wikipédia es confirmam (2024 Fi: 18/12 e 22/12; 2016 Ap: 15/06 e 19/06) | SUGESTÃO: ler a data de 'First/Second Leg(s) [Mon DD]'
-- CO-009 (media) C jogo ligado errado — 2025 Finalización: Wikipédia es Torneo Finalización 2025 (== Final ==): {{fecha|12|12|2025}} Junior 3:0 Tolima e {{fecha|16|12|2025}} Tolima 0:1 Junior; a ESPN casada (736069, 730445) é do Apertura (1-1 e 0-0); os certos são 762528 (públic
-- CO-010 (media) C datas — 1957; 1971: Wikipédia es 1957: desempate 'diciembre 08/1957-febrero 02/1958', final 19 e 23 de março (de 1958); Wikipédia es 1971 'Desempate final': 'El 10 de febrero de 1972' | SUGESTÃO: 1958-03-19, 1958-03-23; 1972-01-30, 1972-02-
-- CO-011 (media) C fases — 1969 a 1999 (Finalización) e todas com quadrangulares/hexagonais/octogonais: RSSSF: Finalización é liga (às vezes em 2 grupos) e os quadrangulares/hexagonais são grupos de pontos corridos (col02 'Cuadrangulares: Tables Group A/B') | SUGESTÃO: Finalización tipo liga/grupos; quadrangulares, hexagon
 - CO-012 (media) C grupos — 2001 a 2024 (menos 2012-2014) e 1989, 1995/96, 1999; 1ª fase de 2002 Ap a 2025 Fi (33 edições): RSSSF col02: 1ª fase é uma tabela única de 18 clubes (22 rodadas); 'Group A: Nacional, Magdalena, Cali, Pasto / Group B: América, Santa Fe, Envigado, Bucaramanga' | SUGESTÃO: grupo do quadrangular pelo clube (tabelas Gro
-- CO-013 (media) C fases — 1957: Wikipédia es 1957: '== Octogonal (Cancelado) ==', '== Grupos hexagonales == Grupo A / Grupo B', 'Desempate Grupo A', Final Medellín x Cúcuta | SUGESTÃO: octogonal como jogos anulados (resultado_especial n/p) ou fora; hex
-- CO-014 (media) C fases — 1974, 1976, 1979, 1980, 1982; 1999: Wikipédia es: 'En el Apertura [1980] disputaron la final, la cual ganaría Junior'; RSSSF col99 'Final Clausura' (linha 669) x 'Championship Final' (linha 699) | SUGESTÃO: fase 'Final do Apertura' / 'Final do Finalización
 - CO-015 (media) C placares — 1948, 1949, 1974, 1977, 1979, 2001 e jogos 2005-2018 com a ESPN: RSSSF Cross-Table col48/col49 (fonte independente da Wikipédia, base da coleta nesses anos), jogos das fases finais col74-col79, Wikipédia es 2001, ESPN | SUGESTÃO: corrigir 1948-1949 pela tabela de confrontos da RSSSF (
 - CO-016 (media) B ajustes de pontos — 1983 a 1999 (fases finais) e 1995: RSSSF 'Bonus Table' em col83-col88, col93, col94; '[BP: 1.5]' em col98; 'Top-4 of Apertura and Finalizacion obtain bonus points' em col90-col92; col95 '11.Deportivo Tulua ... [2 pts deducted]' | SUGESTÃO: bônus em ajuste
-- CO-017 (media) D artilheiros — 1971, 1977, 1978; 2008-2025: RSSSF coltops: '1977 Oswaldo Marcial PALAVECINO (Arg.) Atlético Nacional 33', 1978 idem 36, 1971 Paniagua 30 (Pereira); a coltops acaba em 2007; Wikipédia es (Máximo goleador): 2013 Ap Wilder Medina 12, 2016 Ap Miguel Bo
-- CO-018 (media) D gols com autor — 2007 Apertura; 2008 Finalización; 2010 Apertura: placar da RSSSF x lances da ESPN do mesmo jogo (ESPN 2010: Pereira 1-3 Cali) | SUGESTÃO: só gravar os gols quando a soma por lado bate com o placar; conferir o placar numa 3ª fonte; mexer em: coleta/col-1/importar.py gra
 - CO-019 (baixa) A clubes por edição — 1986, 1989, 1995: RSSSF/Wikipédia es: 14 (1986), 15 (1989), 16 (1995) | SUGESTÃO: sai junto com a correção dos jogos e das tabelas (achados de 1986/1989 e 1995); fonte: https://www.rsssf.org/tablesc/col86.html, col95.html; mexer em: colet
 - CO-020 (baixa) C cobertura de datas — 1952-1963, 1968-1988: Wikipédia es: 'Fecha 1 — 1 de marzo de 1964', 'Fecha 1 septiembre 14' (1957), 'Fecha 1 (Marzo 5)' (1989); contagem por ano em revisao/CO/saida_cobertura_datas.txt | SUGESTÃO: ler a data do título da rodada nos formatos '
-- CO-021 (baixa) C jogos suspensos — 2008 Apertura; 2013 Finalización: RSSSF col08 linha 328 'abandoned at 1-0 ... due to rain' + linha 330 'remaining time' | SUGESTÃO: descartar a 1ª linha em CORRIGE (regra do COMECE-AQUI, seção 6) e datar o complemento; mexer em: coleta/col-1/explicacoes.
 - CO-022 (baixa) Seção 3 documentação — 38 edições com tabela divergente: achados de jogos e placares acima | SUGESTÃO: cada divergência com explicação ou correção em explicacoes.py; esperados() só com tabelas da mesma fase; mexer em: coleta/col-1/importar.py esperados() e diagnostico(), colet
+- RC4-002 (media) C jogos (regressão do CO-005) — 1984; 1988: A Wikipédia es de 1988 e de 1984 tem esses jogos em tabela de confrontos (matriz), e a coleta os tinha até 22/11 (fonte_id wikipedia:es_1988:1038...). A regra nova do CO-005 em wikipedia_jogos.py descarta a matriz quando
+- RC4-003 (media) C datas (regressão do CO-020) — 1975; 1979 (e 1956, 1964): Na Wikipédia es cada 'Fecha N' tem a sua data (ou nenhuma); a data de uma rodada não vale para as seguintes. Lista: python -I revisao/RC4/rodadas_mesma_data.py col-1 | SUGESTÃO: usar a data do título só na própria rodada
+- CL4-026 (media) C clube contra ele mesmo — 1971 (Apertura, rodada 23): data/coleta/col-1/pacote/partidas.csv (1971-0156; fonte wikipedia:es_1971:585) | SUGESTÃO: conferir o adversário na mesma página da Wikipédia es de 1971 que a coleta usou (linha 585) e trocar um dos lados; mexer em: cole
 
 ## 10. Arquivos e comandos
 

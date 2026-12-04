@@ -4,13 +4,13 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/par-c
 
 | Temporada | Jogos | Fases | Campeão | Vice | Wikipédia | Gols com autor |
 |---|---|---|---|---|---|---|
-| 2018 | 52 | Primeira fase, Segunda fase, Terceira fase, Quartas de final, Semifinal, Final | Guaraní de Asunción | Olimpia | Guaraní | 0 de 142 |
-| 2019 | 64 | Primeira fase, Segunda fase, Terceira fase, Quartas de final, Semifinal, Final | Libertad | Guaraní de Asunción | Libertad | 0 de 224 |
-| 2021 | 64 | Primeira fase, Segunda fase, Terceira fase, Quartas de final, Semifinal, Final | Olimpia | Sol de América | Olimpia | 0 de 199 |
-| 2022 | 52 | Primeira fase, Segunda fase, Terceira fase, Oitavas de final, Quartas de final, Semifinal, Final | Sportivo Ameliano | Nacional de Asunción | Sportivo Ameliano | 0 de 167 |
+| 2018 | 52 | Primeira fase, Segunda fase, Terceira fase, Quartas de final, Semifinal, Disputa do 3º lugar, Final | Guaraní de Asunción | Olimpia | Guaraní | 0 de 142 |
+| 2019 | 64 | Primeira fase, Segunda fase, Terceira fase, Quartas de final, Semifinal, Disputa do 3º lugar, Final | Libertad | Guaraní de Asunción | Libertad | 0 de 224 |
+| 2021 | 64 | Primeira fase, Segunda fase, Terceira fase, Quartas de final, Semifinal, Disputa do 3º lugar, Final | Olimpia | Sol de América | Olimpia | 0 de 199 |
+| 2022 | 52 | Primeira fase, Segunda fase, Terceira fase, Oitavas de final, Quartas de final, Semifinal, Disputa do 3º lugar, Final | Sportivo Ameliano | Nacional de Asunción | Sportivo Ameliano | 0 de 167 |
 | 2023 | 32 | Dezesseis-avos de final, Oitavas de final, Quartas de final, Semifinal, Disputa do 3º lugar, Final | Libertad | Sportivo Trinidense | Libertad | 0 de 85 |
-| 2024 | 16 | Oitavas de final, Quartas de final, Semifinal, Final | Libertad | Nacional de Asunción | Libertad | 0 de 28 |
-| 2025 | 16 | Oitavas de final, Quartas de final, Semifinal, Final | General Caballero JLM | 2 de Mayo | General Caballero JLM | 0 de 30 |
+| 2024 | 16 | Oitavas de final, Quartas de final, Semifinal, Disputa do 3º lugar, Final | Libertad | Nacional de Asunción | Libertad | 0 de 28 |
+| 2025 | 16 | Oitavas de final, Quartas de final, Semifinal, Disputa do 3º lugar, Final | General Caballero JLM | 2 de Mayo | General Caballero JLM | 0 de 30 |
 
 **Sobre a competição:** Copa nacional da APF desde 2018 (não houve em 2020), com clubes de todas as divisões e do interior (UFI). Em 2024 e 2025 a fonte só traz das oitavas de final em diante.
 

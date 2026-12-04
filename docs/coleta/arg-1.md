@@ -225,8 +225,8 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 - 3º da lista oficial (Quilmes) não está na classificação
 - anulado — Flores Athletic Lomas Athletic (1893-07-16): 1:2, annulled on August 25
 - não jogado — Quilmes Club Alumni (1893-07-30): Buenos Aires English High School did not show up
-- W.O./pontos para o mandante — Quilmes Club Alumni (1893-07-30)
-- anulado — Quilmes Club Flores Athletic (1893-07-30): Quimes did not show up, annulled on August 25
+- W.O./pontos para o mandante — Quilmes Club Alumni (1893-08-25)
+- anulado — Quilmes Club Flores Athletic (1893-08-20): Quimes did not show up, annulled on August 25
 
 ### 1894
 
@@ -577,59 +577,59 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 - W.O./pontos para o visitante — Lanús Boca Juniors (1920-05-23)
 - W.O./pontos para o visitante — Almagro Huracán (1920-06-27)
 - W.O./pontos para o mandante — Del Plata Almagro (1920-06-27): Sportivo Almagro forfeited
-- W.O./pontos para o mandante — Banfield Estudiantes (1920-07-04): Estudiantes LP forfeited
-- W.O./pontos para o mandante — Huracán Porteño (1920-07-04): Porteño forfeited
-- W.O./pontos para o visitante — Porteño Sportivo Barracas (1920-07-04): Porteño forfeited, it was played friendly (result: 1-2)
-- W.O./pontos para o mandante — Nueva Chicago Banfield (1920-07-04)
-- W.O./pontos para o mandante — Nueva Chicago Sportivo Palermo (1920-07-04)
-- W.O./pontos para o mandante — Porteño Banfield (1920-07-04)
-- W.O./pontos para o mandante — Colegiales Estudiantes (1920-07-04)
-- W.O./pontos para o mandante — Colegiales Sportivo Barracas (1920-07-04)
-- W.O./pontos para o visitante — Sportivo Palermo Sportivo Barracas (1920-07-04): The following matches were decided by point awarding after Lanús, Sportivo Almagro and
-- W.O./pontos para o mandante — Banfield Palermo (1920-07-04)
-- W.O./pontos para o mandante — Banfield Almagro (1920-07-04)
-- W.O./pontos para o mandante — Boca Juniors Lanús (1920-07-04)
-- W.O./pontos para o mandante — Boca Juniors Palermo (1920-07-04)
-- W.O./pontos para o mandante — Boca Juniors Almagro (1920-07-04)
-- W.O./pontos para o mandante — Del Plata Lanús (1920-07-04)
-- W.O./pontos para o mandante — Huracán Almagro (1920-07-04)
-- W.O./pontos para o visitante — Lanús Banfield (1920-07-04)
-- W.O./pontos para o visitante — Lanús Estudiantes (1920-07-04)
-- W.O./pontos para o visitante — Lanús Huracán (1920-07-04)
-- W.O./pontos para o visitante — Lanús Nueva Chicago (1920-07-04)
-- W.O./pontos para o visitante — Lanús Porteño (1920-07-04)
-- W.O./pontos para o visitante — Lanús Sportivo Palermo (1920-07-04)
-- W.O./pontos para o mandante — Nueva Chicago Almagro (1920-07-04)
-- W.O./pontos para o visitante — Palermo Del Plata (1920-07-04)
-- W.O./pontos para o visitante — Palermo Estudiantes (1920-07-04)
-- W.O./pontos para o visitante — Palermo Huracán (1920-07-04)
-- W.O./pontos para o visitante — Palermo Nueva Chicago (1920-07-04)
-- W.O./pontos para o visitante — Palermo Porteño (1920-07-04)
-- W.O./pontos para o visitante — Palermo Colegiales (1920-07-04)
-- W.O./pontos para o mandante — Porteño Almagro (1920-07-04)
-- W.O./pontos para o visitante — Almagro Del Plata (1920-07-04)
-- W.O./pontos para o visitante — Almagro Estudiantes (1920-07-04)
-- W.O./pontos para o visitante — Almagro Sportivo Palermo (1920-07-04)
-- W.O./pontos para o mandante — Sportivo Barracas Lanús (1920-07-04)
-- W.O./pontos para o mandante — Sportivo Barracas Almagro (1920-07-04)
-- W.O./pontos para o mandante — Colegiales Lanús (1920-07-04)
-- W.O./pontos para o mandante — Colegiales Almagro (1920-07-04)
-- W.O./pontos para o mandante — Sportivo Palermo Palermo (1920-07-04)
+- W.O./pontos para o mandante — Banfield Estudiantes (1921-01-02): Estudiantes LP forfeited
+- W.O./pontos para o mandante — Huracán Porteño (1921-01-02): Porteño forfeited
+- W.O./pontos para o visitante — Porteño Sportivo Barracas (1921-01-09): Porteño forfeited, it was played friendly (result: 1-2)
+- W.O./pontos para o mandante — Nueva Chicago Banfield (1921-01-09)
+- W.O./pontos para o mandante — Nueva Chicago Sportivo Palermo (1921-01-09)
+- W.O./pontos para o mandante — Porteño Banfield (1921-01-09)
+- W.O./pontos para o mandante — Colegiales Estudiantes (1921-01-09)
+- W.O./pontos para o mandante — Colegiales Sportivo Barracas (1921-01-09)
+- W.O./pontos para o visitante — Sportivo Palermo Sportivo Barracas (1921-01-09): The following matches were decided by point awarding after Lanús, Sportivo Almagro and
+- W.O./pontos para o mandante — Banfield Palermo (1921-01-09)
+- W.O./pontos para o mandante — Banfield Almagro (1921-01-09)
+- W.O./pontos para o mandante — Boca Juniors Lanús (1921-01-09)
+- W.O./pontos para o mandante — Boca Juniors Palermo (1921-01-09)
+- W.O./pontos para o mandante — Boca Juniors Almagro (1921-01-09)
+- W.O./pontos para o mandante — Del Plata Lanús (1921-01-09)
+- W.O./pontos para o mandante — Huracán Almagro (1921-01-09)
+- W.O./pontos para o visitante — Lanús Banfield (1921-01-09)
+- W.O./pontos para o visitante — Lanús Estudiantes (1921-01-09)
+- W.O./pontos para o visitante — Lanús Huracán (1921-01-09)
+- W.O./pontos para o visitante — Lanús Nueva Chicago (1921-01-09)
+- W.O./pontos para o visitante — Lanús Porteño (1921-01-09)
+- W.O./pontos para o visitante — Lanús Sportivo Palermo (1921-01-09)
+- W.O./pontos para o mandante — Nueva Chicago Almagro (1921-01-09)
+- W.O./pontos para o visitante — Palermo Del Plata (1921-01-09)
+- W.O./pontos para o visitante — Palermo Estudiantes (1921-01-09)
+- W.O./pontos para o visitante — Palermo Huracán (1921-01-09)
+- W.O./pontos para o visitante — Palermo Nueva Chicago (1921-01-09)
+- W.O./pontos para o visitante — Palermo Porteño (1921-01-09)
+- W.O./pontos para o visitante — Palermo Colegiales (1921-01-09)
+- W.O./pontos para o mandante — Porteño Almagro (1921-01-09)
+- W.O./pontos para o visitante — Almagro Del Plata (1921-01-09)
+- W.O./pontos para o visitante — Almagro Estudiantes (1921-01-09)
+- W.O./pontos para o visitante — Almagro Sportivo Palermo (1921-01-09)
+- W.O./pontos para o mandante — Sportivo Barracas Lanús (1921-01-09)
+- W.O./pontos para o mandante — Sportivo Barracas Almagro (1921-01-09)
+- W.O./pontos para o mandante — Colegiales Lanús (1921-01-09)
+- W.O./pontos para o mandante — Colegiales Almagro (1921-01-09)
+- W.O./pontos para o mandante — Sportivo Palermo Palermo (1921-01-09)
 
 ### 1920 Amateurs
 
-- W.O./pontos para o visitante — Tigre Lanús (s/d): Tigre forfeited
-- W.O./pontos para o mandante — Atlanta Almagro (s/d)
-- W.O./pontos para o mandante — Gimnasia La Plata Sportivo Buenos Aires (s/d)
-- W.O./pontos para o mandante — Ferro Carril Oeste Platense (s/d)
-- W.O./pontos para o mandante — Vélez Sarsfield Tigre (s/d): Tigre forfeited
-- W.O./pontos para o visitante — San Isidro Defensores de Belgrano (s/d): San Isidro forfeited
-- W.O./pontos para o visitante — Sportivo Buenos Aires Independiente (s/d): Sportivo Buenos Aires forfeited
-- W.O./pontos para o visitante — Estudiantil Porteño Defensores de Belgrano (s/d)
-- W.O./pontos para o mandante — Lanús Estudiantes de Buenos Aires (s/d)
-- W.O./pontos para o mandante — Quilmes Sportivo Buenos Aires (s/d)
-- W.O./pontos para o mandante — Almagro Platense (s/d)
-- W.O./pontos para o mandante — Almagro Sportivo Buenos Aires (s/d)
+- W.O./pontos para o visitante — Tigre Lanús (1920-11-11): Tigre forfeited
+- W.O./pontos para o mandante — Atlanta Almagro (1920-12-08)
+- W.O./pontos para o mandante — Gimnasia La Plata Sportivo Buenos Aires (1920-12-19)
+- W.O./pontos para o mandante — Ferro Carril Oeste Platense (1920-12-19)
+- W.O./pontos para o mandante — Vélez Sarsfield Tigre (1920-12-26): Tigre forfeited
+- W.O./pontos para o visitante — San Isidro Defensores de Belgrano (1921-01-02): San Isidro forfeited
+- W.O./pontos para o visitante — Sportivo Buenos Aires Independiente (1921-01-02): Sportivo Buenos Aires forfeited
+- W.O./pontos para o visitante — Estudiantil Porteño Defensores de Belgrano (1921-01-09)
+- W.O./pontos para o mandante — Lanús Estudiantes de Buenos Aires (1921-01-09)
+- W.O./pontos para o mandante — Quilmes Sportivo Buenos Aires (1921-01-09)
+- W.O./pontos para o mandante — Almagro Platense (1921-01-09)
+- W.O./pontos para o mandante — Almagro Sportivo Buenos Aires (1921-01-09)
 
 ### 1921 Asociación
 
@@ -721,27 +721,27 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 - corrigido — Huracán x Boca Juniors (1924-04-06): desempate Boca x Huracán de 1924, sem título na página (AR-025)
 - corrigido — Boca Juniors x Huracán (1924-04-27): desempate Boca x Huracán de 1924, sem título na página (AR-025)
 - W.O./pontos para o visitante — Boca Alumni Sportivo Dock Sud (1923-06-03): Boca Alumni forfeited
-- W.O./pontos para o visitante — Estudiantes General San Martín (1923-07-29): Estudiantes LP forfeited
-- W.O./pontos para o mandante — Palermo Boca Alumni (1923-07-29): the match ended 1-1, but Palermo was awarded the points due to life-threatening
-- W.O./pontos para o mandante — Sportivo Barracas Del Plata (1923-07-29): the match was suspended at 24' after Del Plata left the field when a penalty
+- W.O./pontos para o visitante — Estudiantes General San Martín (1923-10-07): Estudiantes LP forfeited
+- W.O./pontos para o mandante — Palermo Boca Alumni (1923-11-18): the match ended 1-1, but Palermo was awarded the points due to life-threatening
+- W.O./pontos para o mandante — Sportivo Barracas Del Plata (1923-12-16): the match was suspended at 24' after Del Plata left the field when a penalty
 
 ### 1923 Amateurs
 
 - tabela publicada x jogos — arghist-ama1920s:297: Tigre tabela [20, 7, 4, 9, 20, 24] jogos [20, 7, 4, 9, 20, 25] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arghist-ama1920s:297: Lanús tabela [20, 2, 4, 14, 16, 34] jogos [20, 2, 4, 14, 17, 34] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- W.O./pontos para o mandante — Banfield Platense (s/d): Platense forfeited
-- W.O./pontos para o mandante — Independiente Defensores de Belgrano (s/d): suspended at 1-1 in only 7f due to unruly behavior of players of away team
-- W.O./pontos para o visitante — Independiente River Plate (s/d): abandoned at 0-0 in the second half as the referee was attacked by home player
-- W.O./pontos para o mandante — Barracas Central Independiente (s/d): Independiente forfeited in protest for the lost points against River Plate
-- W.O./pontos para o mandante — Ferro Carril Oeste Platense (s/d): played friendly (1-0) due to absence of referee, Platense later forfeited
-- W.O./pontos para o mandante — Atlanta Barracas Central (s/d): suspended at 1-1, Atlanta was awarded the points
-- W.O./pontos para o visitante — Gimnasia La Plata San Lorenzo (s/d): suspended at 2-1 in 70' due to crowd trouble, joined by local players
-- W.O./pontos para o mandante — Platense Quilmes (s/d): Quilmes forfeited
-- W.O./pontos para o mandante — Tigre Almagro (s/d): Sp. Almagro forfeited
-- W.O./pontos para o mandante — Argentino del Sud Platense (s/d): Platense forfeited
-- W.O./pontos para o mandante — Gimnasia La Plata Tigre (s/d): Tigre forfeited
-- W.O./pontos para o mandante — Sportivo Buenos Aires Atlanta (s/d): Atlanta forfeited
-- W.O./pontos para o mandante — Ferro Carril Oeste Argentino del Sud (s/d): Argentino del Sud forfeited
+- W.O./pontos para o mandante — Banfield Platense (1923-12-30): Platense forfeited
+- W.O./pontos para o mandante — Independiente Defensores de Belgrano (1923-12-25): suspended at 1-1 in only 7f due to unruly behavior of players of away team
+- W.O./pontos para o visitante — Independiente River Plate (1923-11-11): abandoned at 0-0 in the second half as the referee was attacked by home player
+- W.O./pontos para o mandante — Barracas Central Independiente (1923-11-25): Independiente forfeited in protest for the lost points against River Plate
+- W.O./pontos para o mandante — Ferro Carril Oeste Platense (1923-11-25): played friendly (1-0) due to absence of referee, Platense later forfeited
+- W.O./pontos para o mandante — Atlanta Barracas Central (1924-01-06): suspended at 1-1, Atlanta was awarded the points
+- W.O./pontos para o visitante — Gimnasia La Plata San Lorenzo (1924-01-06): suspended at 2-1 in 70' due to crowd trouble, joined by local players
+- W.O./pontos para o mandante — Platense Quilmes (1924-01-06): Quilmes forfeited
+- W.O./pontos para o mandante — Tigre Almagro (1924-01-06): Sp. Almagro forfeited
+- W.O./pontos para o mandante — Argentino del Sud Platense (1924-01-20): Platense forfeited
+- W.O./pontos para o mandante — Gimnasia La Plata Tigre (1924-01-20): Tigre forfeited
+- W.O./pontos para o mandante — Sportivo Buenos Aires Atlanta (1924-01-20): Atlanta forfeited
+- W.O./pontos para o mandante — Ferro Carril Oeste Argentino del Sud (1924-01-27): Argentino del Sud forfeited
 
 ### 1924 Asociación
 
@@ -804,7 +804,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 - tabela publicada x jogos — arg26:45: Argentinos Juniors tabela [17, 12, 4, 1, 27, 11] jogos [17, 12, 4, 1, 26, 11] — a diferença vem de Argentinos Juniors x Alvear (1927-01-16), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg26:45: Sportsman tabela [17, 6, 4, 7, 17, 22] jogos [18, 7, 4, 7, 17, 22] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — arg26:45: Alvear tabela [17, 5, 5, 7, 13, 21] jogos [17, 5, 5, 7, 13, 20] — a diferença vem de Argentinos Juniors x Alvear (1927-01-16), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — arghist-ama1920s:570: Huracán tabela [17, 11, 2, 4, 37, 8] jogos [17, 11, 2, 4, 39, 8] — a diferença vem de Huracán x General San Martín (1927-12-26), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — arghist-ama1920s:570: Huracán tabela [17, 11, 2, 4, 37, 8] jogos [17, 11, 2, 4, 39, 8] — a diferença vem de Huracán x General San Martín (1926-12-26), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arghist-ama1920s:570: Sportsman tabela [17, 5, 5, 7, 17, 22] jogos [17, 6, 4, 7, 17, 22] — a diferença vem de General San Martín x Sportsman (1926-05-16), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arghist-ama1920s:570: General San Martín tabela [17, 5, 3, 9, 15, 24] jogos [17, 5, 2, 10, 15, 24] — a diferença vem de General San Martín x Sportsman (1926-05-16), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arghist-ama1920s:570: Sportivo Dock Sud tabela [17, 5, 2, 10, 22, 21] jogos [17, 5, 2, 10, 22, 23] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
@@ -865,32 +865,32 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 - anulado — General San Martín 0-2 El Porvenir (1926-07-25): annulled
 - W.O./pontos para o mandante — Sportivo Balcarce Progresista (1926-07-25)
 - W.O./pontos para o mandante — Argentinos Juniors Alvear (1927-01-16): Suspended at 45'; continued on Jan 16, 1927; Alvear withdrew
-- anulado — Universal 2-1 Nueva Chicago (1927-08-01): at Argentinos Juniors][annulled
-- anulado — Chacarita Juniors 3-1 El Porvenir (1927-08-01): annulled
-- anulado — Del Plata 1-3 Temperley (1927-08-01): annulled
-- anulado — Sportivo Barracas 0-3 All Boys (1927-08-01): at Huracán][annulled
-- W.O./pontos para o visitante — Progresista Huracán (1927-08-01)
-- anulado — Boca Juniors 4-0 Sportivo Barracas (1927-08-08): annulled
-- anulado — Colegiales 3-1 Universal (1927-08-08): annulled
-- anulado — Sportivo Balcarce 1-1 Nueva Chicago (1927-08-08): annulled
-- anulado — Temperley 2-1 Argentino de Lomas (1927-08-08): annulled
-- anulado — El Porvenir 4-1 All Boys (1927-08-08): annulled
-- anulado — Temperley 1-3 Boca Juniors (1927-08-22): annulled
-- anulado — Chacarita Juniors 1-0 Colegiales (1927-08-22): annulled
-- anulado — Argentino de Quilmes 2-4 Sportivo Barracas (1927-08-22): annulled
-- anulado — All Boys 0-0 Sportivo Dock Sud (1927-08-22): annulled
-- anulado — Colegiales 7-3 All Boys (1927-04-11): annulled
-- anulado — Temperley 2-1 Universal (1927-09-05): annulled
-- W.O./pontos para o mandante — Universal Del Plata (1927-11-21): Del Plata withdrew
-- W.O./pontos para o mandante — Alvear Progresista (1927-11-28): Progresista withdrew
-- W.O./pontos para o visitante — Sportivo Dock Sud Alvear (1927-12-08): Sportivo Dock Sud withdrew
-- W.O./pontos para o visitante — Chacarita Juniors Argentino de Quilmes (1927-12-08): Chacarita Juniors withdrew
-- W.O./pontos para o visitante — Argentino de Quilmes Alvear (1927-12-12): Argentino de Quilmes withdrew
-- W.O./pontos para o mandante — Argentinos Juniors Progresista (1927-12-19): Progresista withdrew
-- W.O./pontos para o mandante — Palermo General San Martín (1927-12-19): General San Martín withdrew
-- W.O./pontos para o mandante — Argentinos Juniors Boca Alumni (1927-12-26): Boca Alumni withdrew
-- W.O./pontos para o mandante — Palermo Sportivo Dock Sud (1927-12-26): Sportivo Dock Sud withdrew
-- W.O./pontos para o visitante — Huracán General San Martín (1927-12-26): Huracán withdrew
+- anulado — Universal 2-1 Nueva Chicago (1926-08-01): at Argentinos Juniors][annulled
+- anulado — Chacarita Juniors 3-1 El Porvenir (1926-08-01): annulled
+- anulado — Del Plata 1-3 Temperley (1926-08-01): annulled
+- anulado — Sportivo Barracas 0-3 All Boys (1926-08-01): at Huracán][annulled
+- W.O./pontos para o visitante — Progresista Huracán (1926-08-01)
+- anulado — Boca Juniors 4-0 Sportivo Barracas (1926-08-08): annulled
+- anulado — Colegiales 3-1 Universal (1926-08-08): annulled
+- anulado — Sportivo Balcarce 1-1 Nueva Chicago (1926-08-08): annulled
+- anulado — Temperley 2-1 Argentino de Lomas (1926-08-08): annulled
+- anulado — El Porvenir 4-1 All Boys (1926-08-08): annulled
+- anulado — Temperley 1-3 Boca Juniors (1926-08-22): annulled
+- anulado — Chacarita Juniors 1-0 Colegiales (1926-08-22): annulled
+- anulado — Argentino de Quilmes 2-4 Sportivo Barracas (1926-08-22): annulled
+- anulado — All Boys 0-0 Sportivo Dock Sud (1926-08-22): annulled
+- anulado — Colegiales 7-3 All Boys (1926-04-11): annulled
+- anulado — Temperley 2-1 Universal (1926-09-05): annulled
+- W.O./pontos para o mandante — Universal Del Plata (1926-11-21): Del Plata withdrew
+- W.O./pontos para o mandante — Alvear Progresista (1926-11-28): Progresista withdrew
+- W.O./pontos para o visitante — Sportivo Dock Sud Alvear (1926-12-08): Sportivo Dock Sud withdrew
+- W.O./pontos para o visitante — Chacarita Juniors Argentino de Quilmes (1926-12-08): Chacarita Juniors withdrew
+- W.O./pontos para o visitante — Argentino de Quilmes Alvear (1926-12-12): Argentino de Quilmes withdrew
+- W.O./pontos para o mandante — Argentinos Juniors Progresista (1926-12-19): Progresista withdrew
+- W.O./pontos para o mandante — Palermo General San Martín (1926-12-19): General San Martín withdrew
+- W.O./pontos para o mandante — Argentinos Juniors Boca Alumni (1926-12-26): Boca Alumni withdrew
+- W.O./pontos para o mandante — Palermo Sportivo Dock Sud (1926-12-26): Sportivo Dock Sud withdrew
+- W.O./pontos para o visitante — Huracán General San Martín (1926-12-26): Huracán withdrew
 - W.O./pontos para o mandante — Argentinos Juniors Huracán (1927-01-09): Huracán withdrew
 - W.O./pontos para o visitante — Chacarita Juniors Alvear (1927-01-09): Chacarita Juniors withdrew
 - W.O./pontos para o mandante — Palermo Boca Alumni (1927-01-16): Boca Alumni withdrew
@@ -907,21 +907,21 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 - tabela publicada x jogos — arghist-ama1920s:615: Tigre tabela [25, 7, 8, 10, 32, 36] jogos [25, 7, 8, 10, 34, 40] — a outra tabela publicada (arg26) fecha com os jogos: o erro é desta tabela
 - W.O./pontos para o mandante — Lanús Liberal Argentino (1926-12-26): Liberal Argentino withdrew
 - W.O./pontos para o mandante — Estudiantes de Buenos Aires San Isidro (1927-01-23): San Isidro withdrew
-- W.O./pontos para o visitante — Atlanta Excursionistas (1927-07-11): Atlanta withdrew
-- W.O./pontos para o mandante — Gimnasia La Plata River Plate (1927-12-08): River Plate withdrew
-- W.O./pontos para o mandante — Talleres de Remedios de Escalada 1-0 Tigre (1927-07-25): Suspended at 20; not continued, Talleres RE won points
-- W.O./pontos para o visitante — Atlanta 0-0 Banfield (1927-07-25): Suspended at 45; not continued, Banfield won points
+- W.O./pontos para o visitante — Atlanta Excursionistas (1926-07-11): Atlanta withdrew
+- W.O./pontos para o mandante — Gimnasia La Plata River Plate (1926-12-08): River Plate withdrew
+- W.O./pontos para o mandante — Talleres de Remedios de Escalada 1-0 Tigre (1926-07-25): Suspended at 20; not continued, Talleres RE won points
+- W.O./pontos para o visitante — Atlanta 0-0 Banfield (1926-07-25): Suspended at 45; not continued, Banfield won points
 - W.O./pontos para o mandante — Barracas Central Platense (1927-01-02): Suspended at 35; continued on Jan 2, 1927; Platense withdrew
-- W.O./pontos para o mandante — Estudiantil Porteño Estudiantes (1927-09-05): Estudiantes LP withdrew
-- W.O./pontos para o visitante — San Isidro Gimnasia La Plata (1927-12-26): San Isidro withdrew
-- W.O./pontos para o mandante — Banfield Estudiantil Porteño (1927-12-26): Estudiantil Porteño withdrew
-- W.O./pontos para o mandante — Platense Quilmes (1927-10-24): Quilmes withdrew
-- W.O./pontos para o visitante — River Plate Sportivo Buenos Aires (1927-12-08): River Plate withdrew
-- W.O./pontos para o mandante — Sportivo Buenos Aires Tigre (1927-10-31): Tigre withdrew
-- W.O./pontos para o mandante — Almagro Banfield (1927-10-31): Banfield withdrew
-- W.O./pontos para o visitante — San Isidro Ferro Carril Oeste (1927-10-31): San Isidro withdrew
-- W.O./pontos para o mandante — Defensores de Belgrano Estudiantes (1927-11-21): Estudiantes LP withdrew
-- W.O./pontos para o mandante — Lanús Estudiantil Porteño (1927-11-21): Estudiantil Porteño withdrew
+- W.O./pontos para o mandante — Estudiantil Porteño Estudiantes (1926-09-05): Estudiantes LP withdrew
+- W.O./pontos para o visitante — San Isidro Gimnasia La Plata (1926-12-26): San Isidro withdrew
+- W.O./pontos para o mandante — Banfield Estudiantil Porteño (1926-12-26): Estudiantil Porteño withdrew
+- W.O./pontos para o mandante — Platense Quilmes (1926-10-24): Quilmes withdrew
+- W.O./pontos para o visitante — River Plate Sportivo Buenos Aires (1926-12-08): River Plate withdrew
+- W.O./pontos para o mandante — Sportivo Buenos Aires Tigre (1926-10-31): Tigre withdrew
+- W.O./pontos para o mandante — Almagro Banfield (1926-10-31): Banfield withdrew
+- W.O./pontos para o visitante — San Isidro Ferro Carril Oeste (1926-10-31): San Isidro withdrew
+- W.O./pontos para o mandante — Defensores de Belgrano Estudiantes (1926-11-21): Estudiantes LP withdrew
+- W.O./pontos para o mandante — Lanús Estudiantil Porteño (1926-11-21): Estudiantil Porteño withdrew
 
 ### 1927
 
@@ -1179,7 +1179,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 
 - jogo único entre os campeões da Copa de Honor (San Lorenzo) e da Copa Campeonato (River Plate), lido à mão da página arg-oro36 da RSSSF (texto corrido)
 - jogo entre os campeões da Copa de Honor e da Copa Campeonato; título reconhecido pela AFA em 4/7/2013
-- corrigido — River Plate x San Lorenzo (None): a linha do texto corrido vira o jogo escrito à mão (EXTRAS), com data, local e autores dos gols
+- corrigido — River Plate x San Lorenzo (1936-12-20): a linha do texto corrido vira o jogo escrito à mão (EXTRAS), com data, local e autores dos gols
 
 ### 1937
 
@@ -2160,7 +2160,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 
 ### 2009/10 Clausura
 
-- ogol: 187 jogos casados (edição 12955 do ogol, 190 jogos)
+- ogol: 189 jogos casados (edição 12955 do ogol, 190 jogos)
 - ESPN: 190 jogos casados
 - abandonado/suspenso, sem valer — Banfield Argentinos Juniors (2010-02-03): abandoned at 0-0
 - abandonado/suspenso, sem valer — Argentinos Juniors Newell's Old Boys (2010-02-15): abandoned at 0-0 in 66'

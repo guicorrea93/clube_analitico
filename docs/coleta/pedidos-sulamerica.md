@@ -1560,3 +1560,48 @@ O Guilherme pausou o agente 4. Tudo que é meu está no GitHub (último commit e
 7. **Onde a revisão deve olhar primeiro:** "Brasil" de 1970-1971 (ficou Brasil de Ambato, como na ecu-1), El Globo, Abdón
    Calderón e Palestino (sem cidade), e os "LDU"/"Deportivo" genéricos de 2000 (resolvidos pela cidade da tabela).
 8. **Próxima competição:** `par-2` (2ª divisão do Paraguai), pelo ranking FIFA; escopo antes.
+
+## Correções da revisão de 03/12 — bloco "Antes da próxima coleta" — 04/12/2026
+
+Plano: `docs/revisao/plano-coleta-sulamerica.md`. Sem commit até o ok do Guilherme. As 20 competições foram
+reimportadas; nenhum jogo saiu nem entrou e nenhum placar mudou (só a `arg-2` trocou o clube de 115 jogos: ARG2-002 e
+ARG2-003); teste de carga OK nas 20 (1 clube novo: Unión de Mar del Plata).
+
+**Corrigidos:**
+- Datas (`rsssf_sul.py`): ARG2-004 (datas fora da temporada na arg-2: 2.000 -> 135, todas de 1928, que terminou em
+  1929; "[Jan 8, 1932]" de 1927 -> 1928), BOL1-007 (mês por extenso: 393 datas na bol-1, 873 na arg-1), VEN1-003 (ven-1:
+  559 -> 0; fase final de 1999/00 em 2000), URU2-003 ("[Apr 24, Estadio Centenario]"), RC4-003 (col-1: data do título só
+  na própria rodada; 35 jogos de 1979 ficam sem data).
+- Classificação pela D-02 (`ordem_final.py`): VEN1-002, VEN1-001 (2021 Hexagonal A 3º-6º e B 7º-11º), ARG2-007 (1969,
+  1970 e 2004/05 a 2006/07), ECU2-001, ECU2-002 (2018 vice América de Quito), URU2-001 (os 15 vices de 2009/10 a 2025
+  batem com a Wikipédia), RC4-021 e CH-009 (1997 Apertura), RC4-022 (semifinalistas em 3º e 4º), RC4-023 e EC-001 (1988),
+  EC-003 (2009-2012; fases "Disputa do 3º/4º lugar" como mata-mata de ida e volta), CO-002 (quadrangulares na ordem da
+  tabela da fase), BOL1-009 (soma da edição; 1990, 1991 e 1993, que só têm parte dos jogos, ficam com a tabela da RSSSF e
+  os outros clubes em posições seguidas pela campanha).
+- Vice: VEN1-005 (1966 Portugués), ARG2-010 (sem campeão, sem vice).
+- Decisão D-26: ARG2-001 (1970: Ferro campeão, Almirante Brown vice, Morón 8º com a nota "1º da fase regular").
+- Copas (`copa_rsssf.py`): PARCOPA-001 (2023 Nacional 3º, 2024 Sportivo Luqueño 3º), PARCOPA-002 ("Third Place
+  Match"), ARGCOPA-003 (lista de placares diferentes da ESPN no relatório: 11 na arg-copa).
+- ESPN (`outras_fontes.casar`): ARG2-009 (ligação só com o código da ESPN que é o clube do jogo).
+- Clubes: ARG2-002 (Talleres de Remedios de Escalada 2024-2025), ARG2-003 (Unión de Mar del Plata 2015).
+
+**Em parte:**
+- CHICOPA-002 e VENCOPA-001: a fase nova sem data não herda mais a data da anterior (49 datas na chi-copa, 83 na
+  ven-copa ficam vazias); falta pôr as datas da Wikipédia em espanhol onde houver.
+- BOL1-008: o ano da Adecuación 2011 e do Clausura 2017 foi corrigido (264 datas); os nomes das edições ("2011/12
+  Adecuación", "2016/17 Clausura") ficaram como estavam, para não trocar as chaves no banco. Se quiser os nomes "2011
+  Adecuación" e "2017 Clausura", eu faço.
+- Rebaixados: a classificação calculada leva a nota "Relegated" da página (entraram vários que se perdiam). "Relegation
+  Playoff" não é mais queda: nos desempates do rebaixamento (uru-2 1985 e 1991, ven-1 2001/02, 2002/03 e 2015, bol-1
+  2000) os dois clubes saíam rebaixados e agora nenhum sai. Falta marcar só o perdedor. No chi-1 1997 os rebaixados da
+  "Overall Table" (Unión Española e Antofagasta) saíram do Apertura, mas ainda não entraram no Clausura.
+
+**Para o agente 1:** recarregar as 20 competições da América do Sul (arg-1, arg-2, arg-copa, bol-1, chi-1, chi-copa,
+col-1, col-2, col-copa, ecu-1, ecu-2, ecu-copa, par-1, par-copa, per-1, uru-1, uru-2, uru-copa, ven-1, ven-copa).
+
+**Para os outros agentes de coleta:** a função `casar()` do `outras_fontes.py` (copiada em 26 ligas de outros
+agentes: alg-1, ang-1, can-1, cmr-1, cod-1, crc-1, cuw-1, egy-1, gha-1, gua-1, hai-1, hon-1, jam-1, mar-1, mex-1, mli-1,
+nga-1, pan-1, rsa-1, sdn-1, slv-1, sur-1, tan-1, tri-1, tun-1, usa-1) liga o jogo da ESPN sem nenhum clube reconhecido
+pelo placar e pela data (ARG2-009). A correção está no `coleta/arg-2/outras_fontes.py`: sem lado reconhecido, não
+casa; e, depois do 1º passo, a ligação só fica se o código de cada clube da ESPN, pela maioria das ligações, é o clube
+do jogo.

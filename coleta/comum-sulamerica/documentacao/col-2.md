@@ -253,7 +253,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024 | Unión Magdalena | Llaneros FC |
 | 2025 | Jaguares de Córdoba | Cúcuta Deportivo |
 
-**Rebaixados marcados na classificação:** 3 em 3 edições (só onde a tabela publicada marca a queda); quem mais caiu: River Plate de Buga (1), Alianza Llanos (1), Real Floridablanca (1).
+**Rebaixados marcados na classificação:** 4 em 4 edições (só onde a tabela publicada marca a queda); quem mais caiu: River Plate de Buga (1), Alianza Llanos (1), Real Floridablanca (1), Deportivo Antioquia (1).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -324,6 +324,13 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Colômbia)";
 - Sem jogos: 1993 e 1994 (só a ordem final da RSSSF). Jogos parciais: 1991, 1992 e 1995 (Wikipédia, com tabelas que não fecham com os próprios resultados), 1995/96 (a RSSSF tem 10 das 13 datas da Copa Concasa I), 1996/97 (jogos "Unk" sem placar; a Concasa II só com tabelas), 1997-1999 (só as fases finais), 2002 e 2004 (rodadas incompletas). Fonte que resolveria: jornais da época (El Tiempo).
 - Identidade dos clubes pelo artigo da Wikipédia em espanhol. A RSSSF diz que o Atlético Buenaventura virou o Unicosta em 1995; a Wikipédia os separa (ficaram separados). Pendência da col-copa: lá Depor FC e Atlético FC de Cali são dois clubes; o artigo é um só (na col-2 estão juntos); corrigir só com o ok do Guilherme.
 - Em 2000 e 2001 a 1ª fase (cuadrangulares regionais) fica sem grupo: a página não marca os grupos.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/col-2.md`):
+
+- COL2-001 (alta) A campeão — 2025: Dimayor e Wikipédia es: dois campeões em 2025 (Apertura: Jaguares 0-0 e 3-0 Patriotas; Finalización: Cúcuta x Real Cundinamarca 0-1, 2-1, 3-2 nos pênaltis); a grande final não foi jogada porque os dois campeões subiram p
+- COL2-002 (media) A vice — 2002: Wikipédia es (lista 'homologada pela Dimayor'): final Centauros 0-0 e 1-0 Alianza Petrolera; RSSSF: Deportes Tolima B. | SUGESTÃO: decisão D-29 (rec.: Alianza Petrolera, porque o vice de uma 2ª divisão não pode ser um ti
+- COL2-003 (baixa) A edições que faltam — 2026-I; 2026-II: Wikipédia es: 2026-I Envigado (vice Real Cartagena), 2026-II Deportes Quindío (vice Boca Juniors de Cali). | SUGESTÃO: incluir (D-01); fonte: https://es.wikipedia.org/wiki/Categor%C3%ADa_Primera_B ; mexer em: coleta/col-
+- COL2-004 (baixa) E cadastro — 1995; vários: O separador do campo é '|'. | SUGESTÃO: usar o texto do link (depois do '|') ao guardar nomes da Wikipédia; cidade: Real Cundinamarca (Soacha), Expreso Rojo (Zipaquirá/Fusagasugá conforme o ano), Orsomarso (Palmira/Yumbo
 
 ## 10. Arquivos e comandos
 

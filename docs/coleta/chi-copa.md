@@ -28,7 +28,7 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/chi-c
 | 1992 | 189 | Fase de grupos, Oitavas de final, Quartas de final, Semifinal, Final | Unión Española | Colo Colo | Unión Española | 570 de 599 |
 | 1993 | 207 | Fase de grupos, Segunda fase de grupos, Semifinal, Final | Unión Española | Cobreloa | Unión Española | 580 de 606 |
 | 1994 | 189 | Fase de grupos, Oitavas de final, Quartas de final, Semifinal, Final | Colo Colo | O'Higgins | Colo Colo | 495 de 527 |
-| 1995 | 61 | Fase de grupos, Quartas de final, Semifinal, Final | Universidad Católica | Cobreloa | Universidad Católica | 180 de 188 |
+| 1995 | 61 | Fase de grupos, Quartas de final, Semifinal, Final | Universidad Católica | Cobreloa | Universidad Católica | 181 de 188 |
 | 1996 | 62 | Fase de grupos, Quartas de final, Semifinal, Final | Colo Colo | Rangers de Talca | Colo Colo | 177 de 181 |
 | 1998 | 54 | Fase de grupos, Semifinal, Final | Universidad de Chile | Audax Italiano | Universidad de Chile | 0 de 149 |
 | 2000 | 51 | Fase de grupos, Semifinal, Final | Universidad de Chile | Santiago Morning | Universidad de Chile | 119 de 151 |
@@ -81,6 +81,13 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/chi-c
 
 **Regras do pacote:** W.O. com o placar dado e `resultado_especial` "wo"; pênaltis nos campos de pênaltis (o jogo fica empatado); campeão = vencedor da final (agregado, depois pênaltis), conferido com a Wikipédia; classificação calculada (fase alcançada, pontos, vitórias, saldo, gols pró); artilheiros pela contagem dos gols com autor quando ao menos 95% dos gols têm autor. Sem cartões; público e estádio só nos jogos ligados à ESPN (a RSSSF não traz).
 
-**ESPN:** jogos ligados a um jogo da ESPN (mesmos clubes, mando e placar; data até 1 dia), de onde vêm hora, estádio, cidade e público; 225 jogos sem data na RSSSF ou na Wikipédia ganharam a da ESPN; 40 datas e 27 mandos trocados pelos da ESPN (o estádio confirma; nota na observação). Por edição: 2014/15: 120 de 125; 2015: 125 de 125; 2016: 42 de 56; 2017: 58 de 61; 2018: 90 de 94; 2019/20: 73 de 75; 2021: 68 de 73; 2022: 84 de 91; 2023: 87 de 88; 2024: 106 de 119; 2025: 125 de 125.
+**ESPN:** jogos ligados a um jogo da ESPN (mesmos clubes, mando e placar; data até 1 dia), de onde vêm hora, estádio, cidade e público; 252 jogos sem data na RSSSF ou na Wikipédia ganharam a da ESPN; 33 datas e 27 mandos trocados pelos da ESPN (o estádio confirma; nota na observação). Por edição: 2014/15: 124 de 125; 2015: 125 de 125; 2016: 54 de 56; 2017: 58 de 61; 2018: 93 de 94; 2019/20: 73 de 75; 2021: 68 de 73; 2022: 84 de 91; 2023: 87 de 88; 2024: 106 de 119; 2025: 125 de 125.
+
+**Placar diferente da ESPN (4 jogos; mesmos clubes, data até 1 dia; decidir com a Wikipédia em espanhol como 3ª fonte):**
+
+- 2016 2016-07-08 Deportes Copiapó 3-0 Cobresal (chile2017:541); ESPN Deportes Copiapó 0-1 Cobresal (457393)
+- 2019/20 2019-06-05 Palestino 0-3 Santiago Morning (chile2019:508); ESPN Palestino 4-3 Santiago Morning (540001)
+- 2021 2021-06-15 Independiente de Cauquenes 1-3 Fernández Vial (chile2021:606); ESPN Independiente de Cauquenes 1-2 Fernández Vial (604223)
+- 2023 2023-12-13 Colo Colo 3-1 Magallanes (chile2023:559); ESPN Magallanes 2-2 Colo Colo (688945)
 
 **Nomes da ESPN sem clube (esses jogos não casam):** Barcelona Copiapó (1), Condor de Pichidegua (1), Constitución (1), Dante Imperial (1), Ferroviarios Monte Águila (2), Miramar Misiones (2), Municipal Salamanca (6), Tricolor de Paine (1), Unión Iquique (1), Vicente Rosales (3)

@@ -675,8 +675,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-97-0104,1996/97,Copa Concasa I,B,14,1996-12-15,,Alianza Llanos,Atlético Huila,2,1,,,,,,,RSSSF,rsssf:col97:1403,,
 1996-97-0105,1996/97,Copa Concasa I,B,14,1996-12-15,,Cooperamos Tolima,Lanceros Boyacá,0,0,,,,,,,RSSSF,rsssf:col97:1404,,
 1996-97-0106,1996/97,Copa Concasa I,B,14,1996-12-15,,Girardot FC,Deportivo Pasto,2,1,,,,,,,RSSSF,rsssf:col97:1405,,
-1996-97-0107,1996/97,Final,,14,1996-06-01,,Lanceros Boyacá,Unicosta,1,1,,,,,,,RSSSF,rsssf:col97:1506,,
-1996-97-0108,1996/97,Final,,14,1996-06-01,,Deportivo Pasto,Atlético Córdoba de Cereté,1,1,,,,,,,RSSSF,rsssf:col97:1507,,
+1996-97-0107,1996/97,Final,,14,1997-06-01,,Lanceros Boyacá,Unicosta,1,1,,,,,,,RSSSF,rsssf:col97:1506,,
+1996-97-0108,1996/97,Final,,14,1997-06-01,,Deportivo Pasto,Atlético Córdoba de Cereté,1,1,,,,,,,RSSSF,rsssf:col97:1507,,
 1997-0001,1997,Hexagonal final,,1,,,Cúcuta Deportivo,Cooperamos Tolima,2,0,,,,,,,Wikipédia (es),wikipedia:es_1997:361,,
 1997-0002,1997,Hexagonal final,,1,,,Girardot FC,Atlético Huila,0,0,,,,,,,Wikipédia (es),wikipedia:es_1997:365,,
 1997-0003,1997,Hexagonal final,,1,,,Atlético Bello,Real Cartagena,0,0,,,,,,,Wikipédia (es),wikipedia:es_1997:369,,
@@ -1547,10 +1547,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0010,2005,Primeira fase,,2,2005-03-19,,Academia FC,Cortuluá,1,1,,,,,,,RSSSF,rsssf:col05:1206,,
 2005-0011,2005,Primeira fase,,2,2005-03-19,,Girardot FC,Cúcuta Deportivo,0,1,,,,,,,RSSSF,rsssf:col05:1207,,
 2005-0012,2005,Primeira fase,,2,2005-03-19,,Internacional de Bogotá,Patriotas Boyacá,0,0,,,,,,,RSSSF,rsssf:col05:1208,,
-2005-0013,2005,Primeira fase,,2,2005-03-19,,Deportivo Antioquia,Valledupar FC,0,3,,,awd,,,,RSSSF,rsssf:col05:1209,Mar 20]                                       Florida used ineligible player,"decidido fora de campo; awarded 0-3, originally 0-0;"
-2005-0014,2005,Primeira fase,,2,2005-03-19,,Bajo Cauca FC,Bogotá FC,2,1,,,,,,,RSSSF,rsssf:col05:1211,,
-2005-0015,2005,Primeira fase,,2,2005-03-19,,Expreso Rojo,Leones FC,3,0,,,awd,,,,RSSSF,rsssf:col05:1212,Mar 23]                                       Rionegro used ineligible player,"decidido fora de campo; awarded 3-0, originally 0-2;"
-2005-0016,2005,Primeira fase,,2,2005-03-19,,Centauros Villavicencio,Atlético Bello,1,0,,,,,,,RSSSF,rsssf:col05:1214,,
+2005-0013,2005,Primeira fase,,2,2005-03-19,,Deportivo Antioquia,Valledupar FC,0,3,,,awd,,,,RSSSF,rsssf:col05:1209,,"decidido fora de campo; awarded 0-3, originally 0-0;"
+2005-0014,2005,Primeira fase,,2,2005-03-20,,Bajo Cauca FC,Bogotá FC,2,1,,,,,,,RSSSF,rsssf:col05:1211,,
+2005-0015,2005,Primeira fase,,2,2005-03-20,,Expreso Rojo,Leones FC,3,0,,,awd,,,,RSSSF,rsssf:col05:1212,,"decidido fora de campo; awarded 3-0, originally 0-2;"
+2005-0016,2005,Primeira fase,,2,2005-03-23,,Centauros Villavicencio,Atlético Bello,1,0,,,,,,,RSSSF,rsssf:col05:1214,,
 2005-0017,2005,Primeira fase,,2,2005-04-13,,Barranquilla FC,Pumas de Casanare,1,2,,,,,,,RSSSF,rsssf:col05:1216,,
 2005-0018,2005,Primeira fase,,2,2005-05-11,,Atlético FC de Cali,Alianza FC,1,1,,,,,,,RSSSF,rsssf:col05:1218,,
 2005-0019,2005,Primeira fase,,3,2005-03-26,,Bogotá FC,Barranquilla FC,4,0,,,,,,,RSSSF,rsssf:col05:1222,,

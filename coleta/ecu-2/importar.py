@@ -23,6 +23,7 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-sulamerica"))
 sys.path.insert(0, str(AQUI))
 import autores  # noqa: E402
+import ordem_final  # noqa: E402
 from clubes_ecu2 import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
@@ -165,15 +166,16 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         for k, r in enumerate(linhas, 1):
             r["pos"] = k
         return linhas
-    pub = next((tb for tb in p["tabelas"] if not tb.get("acumulada") and tb.get("ok") and
-                {r["clube"] for r in tb["linhas"]} == set(clubes)), None)
+    # D-02 (ECU2-001, 04/12/2026): a tabela publicada só quando tem todos os jogos da edição (a "Tabla acumulada"); a de
+    # uma etapa só não é a classificação
+    pub = ordem_final.tabela_da_edicao(p, clubes, calc)
     if e.sem_jogos:   # sem jogos: a tabela final da RSSSF é a classificação
         pub = next((tb for tb in p["tabelas"] if tb.get("sem_conferencia")), None)
         if pub is None and p["tabelas"]:   # CO-003 (1987, 1991-1995): a maior tabela da página (a da temporada inteira)
             pub = max(p["tabelas"], key=lambda tb: (len(tb["linhas"]), sum(r["j"] or 0 for r in tb["linhas"])))
     elif any(nivel[c] > 0 for c in clubes):
-        # D-02 (A), CO-002: com fase final, a ordem é a da fase alcançada e, dentro dela, os pontos da campanha toda (números =
-        # soma de todos os jogos da edição); campeão e vice da lista em cima. Não a tabela da 1ª fase
+        # D-02 (A), CO-002: com fase final, a ordem é a da fase alcançada e, dentro dela, a da fase final de liga e os pontos
+        # da campanha toda (números = soma de todos os jogos da edição); campeão e vice da lista em cima
         pub = None
     linhas = []
     if pub:
@@ -185,17 +187,20 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                            "fonte": f"Wikipédia (es) ({pub['fonte'][5:]})" if pub["fonte"].startswith("wiki") else f"RSSSF ({pub['fonte']})"})
         # a ordem publicada vale; empates sem número herdam a posição de cima
     else:
+        notas = ordem_final.notas_rebaixamento(p)   # "Relegated" das tabelas da página
         for c in clubes:
             x = calc.get(c, [0] * 6)
             linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": x[1] * pv + x[2],
-                           "ajuste": 0, "obs": "", "fonte": "calculada (fase alcançada, pontos, saldo, gols pró)"})
-        linhas.sort(key=lambda r: (-nivel[r["clube"]], -r["pts"], -(r["gp"] - r["gc"]), -r["gp"], r["clube"]))
+                           "ajuste": 0, "obs": notas.get(c, ""), "fonte": "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
+        fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
+        linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"]))
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):
         c = next(r for r in linhas if r["clube"] == campeao)
         linhas.remove(c)
         linhas.insert(0, c)
     # CO-001: vice da lista da RSSSF (coluna Runners Up) logo abaixo do campeão
-    vice = clube(VICES[e.temporada], e.ano_inicio) if VICES.get(e.temporada) and campeao else None
+    # com a tabela da página que tem todos os jogos, vale a ordem dela (ECU2-002: 2018, América de Quito 2º na RSSSF)
+    vice = clube(VICES[e.temporada], e.ano_inicio) if VICES.get(e.temporada) and campeao and not (pub and not e.sem_jogos)         else None
     if vice and len(linhas) > 2 and linhas[1]["clube"] != vice and any(r["clube"] == vice for r in linhas[2:]):
         v = next(r for r in linhas if r["clube"] == vice)
         linhas.remove(v)

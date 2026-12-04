@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 6108 (6064 com placar); **gols:** 15608; **gols com autor:** 7607 (49%); **cartões:** 0.
 - **Clubes:** 69; **artilheiros:** 17 edições com artilheiro (21 linhas, com empates).
 - **Classificação final:** 57 edições; **tabelas publicadas guardadas para conferência:** 798 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 4df9fced.
+- **No banco:** sim; **último commit do pacote:** 4df9fced.
 - **Observação da competição:** 2ª divisão uruguaia de 1903 a 2025, com o torneio de cada época: Segunda División (1903-1914, com times reservas), Divisional Intermedia (1915-1931 e 1936-1941), Primera División da Liga Uruguaya de Football Amateur (1932-1934) e Primera "B" / Segunda División Profesional (1942 em diante). Antes de 1942 só o campeão; de 1942 em diante, jogos de 1942-1956, 1960, 1965, 1969, 1970, 1983-1998, 2005, 2006 e 2009/10-2025; os outros anos com o campeão (e a tabela, quando há).
 
 ## 2. Edições, fontes e regras
@@ -196,8 +196,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 30 edições
-- RSSSF: 25 edições
+- calculada: 33 edições
+- RSSSF: 22 edições
 - Wikipédia: 2 edições
 
 **Observações das edições:**
@@ -366,7 +366,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1950 | Defensor Sporting | Sud América |
 | 1951 | Sud América | Fénix |
 | 1952 | Montevideo Wanderers | Bella Vista |
-| 1953 | Miramar | Sud América |
+| 1953 | Miramar | Progreso |
 | 1954 | Sud América | Central Español |
 | 1955 | Racing de Montevideo | Fénix |
 | 1956 | Fénix | Central Español |
@@ -423,25 +423,25 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2006/07 | Fénix | — |
 | 2007/08 | Racing de Montevideo | — |
 | 2008/09 | Fénix | — |
-| 2009/10 | El Tanque Sisley | Miramar Misiones |
-| 2010/11 | Rentistas | Boston River |
-| 2011/12 | Central Español | Progreso |
-| 2012/13 | Sud América | Miramar Misiones |
-| 2013/14 | Tacuarembó | Rampla Juniors |
-| 2014/15 | Liverpool de Montevideo | Villa Teresa |
-| 2015/16 | Rampla Juniors | Boston River |
+| 2009/10 | El Tanque Sisley | Bella Vista |
+| 2010/11 | Rentistas | Cerrito |
+| 2011/12 | Central Español | Juventud de Las Piedras |
+| 2012/13 | Sud América | Rentistas |
+| 2013/14 | Tacuarembó | Atenas de San Carlos |
+| 2014/15 | Liverpool de Montevideo | Plaza Colonia |
+| 2015/16 | Rampla Juniors | Villa Española |
 | 2016 | El Tanque Sisley | Atenas de San Carlos |
-| 2017 | Montevideo City Torque | Progreso |
+| 2017 | Montevideo City Torque | Atenas de San Carlos |
 | 2018 | Cerro Largo | Juventud de Las Piedras |
-| 2019 | Montevideo City Torque | Rentistas |
-| 2020 | Cerrito | Sud América |
-| 2021 | Albion de Montevideo | Defensor Sporting |
-| 2022 | Racing de Montevideo | Cerro |
-| 2023 | Miramar Misiones | Juventud de Las Piedras |
-| 2024 | Plaza Colonia | Uruguay Montevideo |
-| 2025 | Albion de Montevideo | Atenas de San Carlos |
+| 2019 | Montevideo City Torque | Deportivo Maldonado |
+| 2020 | Cerrito | Villa Española |
+| 2021 | Albion de Montevideo | Danubio |
+| 2022 | Racing de Montevideo | La Luz |
+| 2023 | Miramar Misiones | Progreso |
+| 2024 | Plaza Colonia | Montevideo City Torque |
+| 2025 | Albion de Montevideo | Central Español |
 
-**Rebaixados marcados na classificação:** 27 em 22 edições (só onde a tabela publicada marca a queda); quem mais caiu: Cerrito (3), Misiones (2), Colón de Montevideo (2), Uruguay Montevideo (2), Mar de Fondo (2).
+**Rebaixados marcados na classificação:** 38 em 33 edições (só onde a tabela publicada marca a queda); quem mais caiu: Uruguay Montevideo (3), Cerrito (3), Misiones (2), Fénix (2), Mar de Fondo (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -496,6 +496,14 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Uruguai)"; c
 - Sem jogos de 1942 em diante: 1957-1959, 2005 e 2006 (só tabelas), 1961-1964, 1966-1968, 1971-1982, 1999-2004 e 2006/07-2008/09 (só o campeão). Fonte que resolveria: jornais da época (El País, El Día).
 - Identidade: o Huracán de 1993 e de 2010-11 a 2016 é o de Paso de la Arena (a RSSSF e os links da Wikipédia), não o Huracán Buceo; o Artigas de 2025 é o de Montevideo (mando no departamento de Artigas).
 - A liga uru.2 da ESPN não tem jogos; o ogol só tem a 1ª divisão.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/uru-2.md`):
+
+- URU2-001 (alta) A vice / B classificação — 2009/10, 2010/11, 2011/12, 2012/13, 2013/14, 2014/15, 2015/16, 2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025: Wikipédia es: ficha de cada temporada ('segundo') e lista 'Títulos de Liga por año' dão o 2º da tabela/2º acesso: 2009/10 Bella Vista, 2010/11 Cerrito, 2011/12 Juventud, 2012/13 Rentistas, 2013/14 Atenas, 2014/15 Plaza C
+- URU2-002 (baixa) A vices que faltam — 1961-1964, 1966-1968, 1971-1982, 1999-2004, 2006/07-2008/09: A lista 'Títulos de Liga por año' da Wikipédia es tem o vice (ex.: 1961 Sud América, 1971 Fénix, 1999 Villa Española). | SUGESTÃO: preencher pela lista es (2ª fonte: RSSSF anual quando houver); fonte: https://es.wikipedi
+- URU2-003 (baixa) C datas — 2022; 2023: RSSSF uru2022 '[Apr 24, Estadio Centenario]' e uru2023 '[Apr 29, Estadio Parque Viera]': a data com o estádio entre colchetes não é lida e fica a anterior. | SUGESTÃO: aceitar '[Mmm d, <texto>]' como data no leitor (e co
+- URU2-004 (baixa) C jogo suspenso — 2018: RSSSF uru2018: suspenso por campo alagado, os 51' restantes em 6/out. | SUGESTÃO: data 2018-10-06 no 2º registro e texto na observação; fonte: https://www.rsssf.org/tablesu/uru2018.html ; mexer em: coleta/uru-2/explicaco
+- URU2-005 (media) C placares e datas (amostra) — 1943, 1947, 1950, 1953, 1955, 1993, 2014/15, 2019, 2022, 2024: Wikipédia es x RSSSF (base). | SUGESTÃO: conferir as 3 numa 3ª fonte (AUF, Ovación) antes de mexer; mexer em: coleta/uru-2/explicacoes.py, só com prova
 
 ## 10. Arquivos e comandos
 

@@ -25,6 +25,7 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-sulamerica"))
 sys.path.insert(0, str(AQUI))
 import autores  # noqa: E402
+import ordem_final  # noqa: E402
 from clubes_col2 import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
@@ -161,8 +162,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         for k, r in enumerate(linhas, 1):
             r["pos"] = k
         return linhas
-    pub = next((tb for tb in p["tabelas"] if not tb.get("acumulada") and tb.get("ok") and
-                {r["clube"] for r in tb["linhas"]} == set(clubes)), None)
+    # D-02 (04/12/2026): a tabela publicada só quando tem todos os jogos da edição; a de uma fase ou de um torneio só não é
+    pub = ordem_final.tabela_da_edicao(p, clubes, calc)
     if e.sem_jogos:   # sem jogos: a tabela final da RSSSF é a classificação
         pub = next((tb for tb in p["tabelas"] if tb.get("sem_conferencia")), None)
         if pub is None and p["tabelas"]:   # CO-003 (1987, 1991-1995): a maior tabela da página (a da temporada inteira)
@@ -180,11 +181,15 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                            "obs": r.get("obs", ""), "fonte": f"RSSSF ({pub['fonte']})"})
         # a ordem publicada vale; empates sem número herdam a posição de cima
     else:
+        notas = ordem_final.notas_rebaixamento(p)   # "Relegated" das tabelas da página
         for c in clubes:
             x = calc.get(c, [0] * 6)
             linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": x[1] * pv + x[2],
-                           "ajuste": 0, "obs": "", "fonte": "calculada (fase alcançada, pontos, saldo, gols pró)"})
-        linhas.sort(key=lambda r: (-nivel[r["clube"]], -r["pts"], -(r["gp"] - r["gc"]), -r["gp"], r["clube"]))
+                           "ajuste": 0, "obs": notas.get(c, ""),
+                           "fonte": "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
+        # D-02: fase alcançada; na fase final de liga (quadrangulares, hexagonal), a ordem dela; depois a campanha (CO-002)
+        fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
+        linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"]))
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):
         c = next(r for r in linhas if r["clube"] == campeao)
         linhas.remove(c)

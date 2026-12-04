@@ -2545,52 +2545,311 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-clausura-0127,Bolívar,Álex Da Rosa,90,,vermelho,ESPN
 2010-clausura-0129,La Paz FC,Raúl Reque,16,,amarelo,ESPN
 2010-clausura-0129,La Paz FC,Raúl Reque,33,,vermelho,ESPN
-2011-12-adecuacion-0013,La Paz FC,Álvaro Ricaldi,17,,amarelo,ESPN
-2011-12-adecuacion-0013,Guabirá,Carlos Tordoya,28,,amarelo,ESPN
-2011-12-adecuacion-0013,La Paz FC,David Torrico,81,,amarelo,ESPN
-2011-12-adecuacion-0013,Guabirá,Jorge Javier Diaz,89,,amarelo,ESPN
-2011-12-adecuacion-0013,La Paz FC,Jorge Florentín,90,,amarelo,ESPN
-2011-12-adecuacion-0014,Blooming,Diego Valdés,11,,amarelo,ESPN
-2011-12-adecuacion-0014,Blooming,Jorge Antonio Ortiz,27,,amarelo,ESPN
-2011-12-adecuacion-0014,Blooming,Lisandro Sacripanti,56,,amarelo,ESPN
-2011-12-adecuacion-0014,Bolívar,Jhasmany Campos,81,,amarelo,ESPN
-2011-12-adecuacion-0014,Bolívar,Walter Flores,90,,amarelo,ESPN
-2011-12-adecuacion-0033,Oriente Petrolero,Alejandro Meleán,76,,amarelo,ESPN
-2011-12-adecuacion-0033,Oriente Petrolero,Alejandro Meleán,77,,vermelho,ESPN
-2011-12-adecuacion-0033,Aurora,Augusto Andaveris,83,,amarelo,ESPN
-2011-12-adecuacion-0033,Aurora,Edward Zenteno,89,,amarelo,ESPN
-2011-12-adecuacion-0052,Bolívar,Jhasmany Campos,10,,amarelo,ESPN
-2011-12-adecuacion-0052,Bolívar,Rudy Cardozo,37,,amarelo,ESPN
-2011-12-adecuacion-0052,Oriente Petrolero,Francisco Arguello,38,,amarelo,ESPN
-2011-12-adecuacion-0052,Bolívar,Diego Orlando Suárez,45,,vermelho,ESPN
-2011-12-adecuacion-0052,Bolívar,Walter Flores,61,,amarelo,ESPN
-2011-12-adecuacion-0064,Bolívar,Lucas Scaglia,16,,amarelo,ESPN
-2011-12-adecuacion-0064,Bolívar,Pablo Frontini,20,,amarelo,ESPN
-2011-12-adecuacion-0064,La Paz FC,Daniel Mansilla,22,,vermelho,ESPN
-2011-12-adecuacion-0064,La Paz FC,Álvaro Ricaldi,33,,amarelo,ESPN
-2011-12-adecuacion-0064,Bolívar,Edhemir Rodríguez,33,,amarelo,ESPN
-2011-12-adecuacion-0064,Bolívar,Diego Orlando Suárez,52,,amarelo,ESPN
-2011-12-adecuacion-0064,La Paz FC,Carlos Luís Arias,63,,amarelo,ESPN
-2011-12-adecuacion-0064,La Paz FC,Fernando Martelli,64,,amarelo,ESPN
-2011-12-adecuacion-0064,La Paz FC,David Torrico,64,,amarelo,ESPN
-2011-12-adecuacion-0064,La Paz FC,Fabían Cuellar,76,,amarelo,ESPN
-2011-12-adecuacion-0064,Bolívar,Lorgio Alvarez,79,,amarelo,ESPN
-2011-12-adecuacion-0072,San José,Franklin Herrera,14,,amarelo,ESPN
-2011-12-adecuacion-0072,San José,Franklin Herrera,25,,vermelho,ESPN
-2011-12-adecuacion-0072,Aurora,Edson Zenteno,33,,amarelo,ESPN
-2011-12-adecuacion-0072,Aurora,José Barba,37,,amarelo,ESPN
-2011-12-adecuacion-0072,Aurora,Jaime Robles,41,,amarelo,ESPN
-2011-12-adecuacion-0101,San José,Franklin Herrera,20,,amarelo,ESPN
-2011-12-adecuacion-0101,Real Mamoré,Franz Oni,59,,amarelo,ESPN
-2011-12-adecuacion-0116,The Strongest,Pablo Escobar,6,,amarelo,ESPN
-2011-12-adecuacion-0116,The Strongest,Leonel Reyes,15,,amarelo,ESPN
-2011-12-adecuacion-0116,San José,Miguel Oswaldo Loayza,17,,amarelo,ESPN
-2011-12-adecuacion-0116,San José,Ronald Puma,54,,amarelo,ESPN
-2011-12-adecuacion-0116,The Strongest,Luis Melgar,54,,amarelo,ESPN
-2011-12-adecuacion-0116,San José,Luis Palacios,56,,amarelo,ESPN
-2011-12-adecuacion-0116,The Strongest,Jair Torrico,56,,vermelho,ESPN
-2011-12-adecuacion-0116,The Strongest,Matías Marchesini,69,,amarelo,ESPN
-2011-12-adecuacion-0116,The Strongest,Daniel Vaca,86,,amarelo,ESPN
+2011-12-adecuacion-0001,Nacional Potosí,Helmut Gutierrez,23,,amarelo,ESPN
+2011-12-adecuacion-0001,Nacional Potosí,Marcelo Escalante,24,,amarelo,ESPN
+2011-12-adecuacion-0001,Nacional Potosí,Gabriel Rios,30,,amarelo,ESPN
+2011-12-adecuacion-0001,The Strongest,Federico García,33,,amarelo,ESPN
+2011-12-adecuacion-0002,Aurora,Jaime Robles,27,,amarelo,ESPN
+2011-12-adecuacion-0002,San José,Luis Vieira,69,,amarelo,ESPN
+2011-12-adecuacion-0004,Bolívar,Zé Carlos,16,,amarelo,ESPN
+2011-12-adecuacion-0004,Real Potosí,Diego Salvatierra,40,,amarelo,ESPN
+2011-12-adecuacion-0004,Bolívar,Rudy Cardozo,42,,amarelo,ESPN
+2011-12-adecuacion-0004,Real Potosí,Ariel Juárez,52,,amarelo,ESPN
+2011-12-adecuacion-0004,Real Potosí,Miguel Oswaldo Loayza,57,,amarelo,ESPN
+2011-12-adecuacion-0004,Bolívar,Lorgio Alvarez,57,,amarelo,ESPN
+2011-12-adecuacion-0004,Real Potosí,Eduardo Ortiz,72,,amarelo,ESPN
+2011-12-adecuacion-0004,Bolívar,Ronald Eguino,85,,amarelo,ESPN
+2011-12-adecuacion-0006,La Paz FC,Richard Oni,21,,amarelo,ESPN
+2011-12-adecuacion-0006,Oriente Petrolero,Gabriel Aguilar,34,,amarelo,ESPN
+2011-12-adecuacion-0006,La Paz FC,Enrique Romaña,73,,vermelho,ESPN
+2011-12-adecuacion-0007,Guabirá,Daniel Flores,19,,amarelo,ESPN
+2011-12-adecuacion-0007,Aurora,Augusto Andaveris,26,,amarelo,ESPN
+2011-12-adecuacion-0007,Aurora,Augusto Andaveris,51,,vermelho,ESPN
+2011-12-adecuacion-0007,Guabirá,Oscar Araúz,52,,amarelo,ESPN
+2011-12-adecuacion-0007,Aurora,Calep Cardozo Herbas,61,,amarelo,ESPN
+2011-12-adecuacion-0007,Aurora,Aquilino Villalba,81,,amarelo,ESPN
+2011-12-adecuacion-0010,The Strongest,Federico García,7,,amarelo,ESPN
+2011-12-adecuacion-0010,Bolívar,Ronald García,8,,amarelo,ESPN
+2011-12-adecuacion-0010,The Strongest,Leonel Reyes,12,,amarelo,ESPN
+2011-12-adecuacion-0010,Bolívar,Edhemir Rodríguez,21,,amarelo,ESPN
+2011-12-adecuacion-0010,Bolívar,Pablo Frontini,29,,amarelo,ESPN
+2011-12-adecuacion-0010,Bolívar,Walter Flores,32,,amarelo,ESPN
+2011-12-adecuacion-0010,Bolívar,Ronald García,38,,vermelho,ESPN
+2011-12-adecuacion-0010,The Strongest,Sacha Lima,45,,amarelo,ESPN
+2011-12-adecuacion-0010,The Strongest,Enrique Parada,55,,amarelo,ESPN
+2011-12-adecuacion-0010,The Strongest,Enrique Parada,61,,vermelho,ESPN
+2011-12-adecuacion-0010,Bolívar,William Ferreira,72,,amarelo,ESPN
+2011-12-adecuacion-0010,The Strongest,Erwin Melgar,75,,amarelo,ESPN
+2011-12-adecuacion-0010,The Strongest,Federico García,88,,vermelho,ESPN
+2011-12-adecuacion-0012,Real Mamoré,Adhemar Arias,19,,amarelo,ESPN
+2011-12-adecuacion-0012,Real Mamoré,Miguel Camacho,31,,amarelo,ESPN
+2011-12-adecuacion-0012,Real Mamoré,Rolando Salsés,72,,amarelo,ESPN
+2011-12-adecuacion-0012,Real Mamoré,Miguel Camacho,74,,vermelho,ESPN
+2011-12-adecuacion-0012,Real Mamoré,Oliver Fernández,76,,amarelo,ESPN
+2011-12-adecuacion-0012,Real Mamoré,Ivan Zerda,77,,amarelo,ESPN
+2011-12-adecuacion-0012,La Paz FC,Emmanuel Cristtori,80,,amarelo,ESPN
+2011-12-adecuacion-0012,La Paz FC,Yuri Villarroel,81,,vermelho,ESPN
+2011-12-adecuacion-0012,La Paz FC,Víctor Machaca,90,,amarelo,ESPN
+2011-12-adecuacion-0013,La Paz FC,Mauricio Zelada,15,,amarelo,ESPN
+2011-12-adecuacion-0013,Guabirá,Antonio Torres,16,,amarelo,ESPN
+2011-12-adecuacion-0013,La Paz FC,José Gary Paz,29,,amarelo,ESPN
+2011-12-adecuacion-0013,Guabirá,Marcos Ovejero,36,,amarelo,ESPN
+2011-12-adecuacion-0013,La Paz FC,Carlos Luís Arias,51,,amarelo,ESPN
+2011-12-adecuacion-0013,Guabirá,Carlos Tordoya,54,,amarelo,ESPN
+2011-12-adecuacion-0013,Guabirá,Andrés Jiménez,61,,amarelo,ESPN
+2011-12-adecuacion-0013,La Paz FC,Jorge Molina,62,,amarelo,ESPN
+2011-12-adecuacion-0014,Bolívar,Walter Flores,33,,amarelo,ESPN
+2011-12-adecuacion-0014,Blooming,Jorge Andía,48,,amarelo,ESPN
+2011-12-adecuacion-0014,Blooming,Dustín Maldonado,54,,amarelo,ESPN
+2011-12-adecuacion-0014,Blooming,Alejandro Gómez,65,,amarelo,ESPN
+2011-12-adecuacion-0016,Oriente Petrolero,Jhasmany Campos,37,,amarelo,ESPN
+2011-12-adecuacion-0016,The Strongest,Nelvin Soliz,42,,amarelo,ESPN
+2011-12-adecuacion-0016,The Strongest,Luís Méndez,43,,amarelo,ESPN
+2011-12-adecuacion-0016,Oriente Petrolero,Alejandro Schiaparelli,65,,amarelo,ESPN
+2011-12-adecuacion-0016,Oriente Petrolero,Fernando Saucedo,67,,amarelo,ESPN
+2011-12-adecuacion-0016,The Strongest,Rodrigo Ramallo,86,,amarelo,ESPN
+2011-12-adecuacion-0018,Aurora,Edward Zenteno,90,,vermelho,ESPN
+2011-12-adecuacion-0021,Aurora,Calep Cardozo Herbas,22,,amarelo,ESPN
+2011-12-adecuacion-0021,Nacional Potosí,Gabriel Rios,32,,amarelo,ESPN
+2011-12-adecuacion-0022,Blooming,Wilder Zabala,2,,amarelo,ESPN
+2011-12-adecuacion-0022,Oriente Petrolero,Miguel Hoyos,5,,amarelo,ESPN
+2011-12-adecuacion-0023,Bolívar,Lorgio Alvarez,31,,amarelo,ESPN
+2011-12-adecuacion-0023,Bolívar,Zé Carlos,38,,amarelo,ESPN
+2011-12-adecuacion-0023,San José,Limbert Pizarro,38,,amarelo,ESPN
+2011-12-adecuacion-0023,Bolívar,Pablo Frontini,47,,amarelo,ESPN
+2011-12-adecuacion-0023,San José,Bruno Juarez,52,,amarelo,ESPN
+2011-12-adecuacion-0023,Bolívar,Ronald Rivero,53,,amarelo,ESPN
+2011-12-adecuacion-0023,Bolívar,Walter Flores,58,,amarelo,ESPN
+2011-12-adecuacion-0023,San José,Nicolás Suárez,77,,amarelo,ESPN
+2011-12-adecuacion-0023,Bolívar,John Carinao,90,,amarelo,ESPN
+2011-12-adecuacion-0024,Real Mamoré,Franz Oni,13,,amarelo,ESPN
+2011-12-adecuacion-0024,Real Mamoré,Ivan Zerda,26,,amarelo,ESPN
+2011-12-adecuacion-0024,The Strongest,De Souza,32,,amarelo,ESPN
+2011-12-adecuacion-0024,The Strongest,De Souza,50,,vermelho,ESPN
+2011-12-adecuacion-0024,Real Mamoré,José Roca,55,,amarelo,ESPN
+2011-12-adecuacion-0024,Real Mamoré,Pablo Javier Lanz,59,,amarelo,ESPN
+2011-12-adecuacion-0024,Real Mamoré,Adhemar Arias,64,,amarelo,ESPN
+2011-12-adecuacion-0024,Real Mamoré,Carlos Conrrac,83,,amarelo,ESPN
+2011-12-adecuacion-0024,Real Mamoré,Alan Loras,89,,amarelo,ESPN
+2011-12-adecuacion-0025,Bolívar,Diego Rivero,10,,amarelo,ESPN
+2011-12-adecuacion-0025,Aurora,Aquilino Villalba,19,,amarelo,ESPN
+2011-12-adecuacion-0025,Aurora,Darwin Peña,21,,amarelo,ESPN
+2011-12-adecuacion-0025,Aurora,Diomedes Peña,25,,amarelo,ESPN
+2011-12-adecuacion-0025,Aurora,Augusto Andaveris,62,,amarelo,ESPN
+2011-12-adecuacion-0025,Aurora,Jaime Robles,66,,amarelo,ESPN
+2011-12-adecuacion-0025,Aurora,Iván Huayhuata,67,,amarelo,ESPN
+2011-12-adecuacion-0027,La Paz FC,Álvaro Ricaldi,13,,amarelo,ESPN
+2011-12-adecuacion-0027,La Paz FC,Mauricio Zelada,18,,amarelo,ESPN
+2011-12-adecuacion-0027,The Strongest,Leonel Reyes,36,,amarelo,ESPN
+2011-12-adecuacion-0027,La Paz FC,José Gary Paz,75,,amarelo,ESPN
+2011-12-adecuacion-0027,La Paz FC,Jorge Molina,78,,amarelo,ESPN
+2011-12-adecuacion-0027,The Strongest,Daniel Vaca,81,,vermelho,ESPN
+2011-12-adecuacion-0029,San José,Sergio Jáuregui,22,,amarelo,ESPN
+2011-12-adecuacion-0029,Oriente Petrolero,Diego Terrazas,27,,amarelo,ESPN
+2011-12-adecuacion-0029,Oriente Petrolero,Jhasmany Campos,28,,amarelo,ESPN
+2011-12-adecuacion-0029,Oriente Petrolero,Miguel Hoyos,45,,amarelo,ESPN
+2011-12-adecuacion-0029,San José,Fabricio,56,,amarelo,ESPN
+2011-12-adecuacion-0030,Blooming,Hernán Boyero,11,,amarelo,ESPN
+2011-12-adecuacion-0030,Blooming,Jorge Antonio Ortiz,16,,amarelo,ESPN
+2011-12-adecuacion-0030,Blooming,Jorge Antonio Ortiz,21,,vermelho,ESPN
+2011-12-adecuacion-0030,Real Mamoré,Carmelo Angulo,26,,amarelo,ESPN
+2011-12-adecuacion-0030,Blooming,Jorge Andía,67,,amarelo,ESPN
+2011-12-adecuacion-0030,Blooming,Enrique Díaz,73,,amarelo,ESPN
+2011-12-adecuacion-0030,Real Mamoré,Ivan Zerda,73,,amarelo,ESPN
+2011-12-adecuacion-0030,Real Mamoré,Juan Pablo Fernández,75,,vermelho,ESPN
+2011-12-adecuacion-0030,Blooming,José Chávez,84,,amarelo,ESPN
+2011-12-adecuacion-0030,Real Mamoré,Pablo Javier Lanz,89,,amarelo,ESPN
+2011-12-adecuacion-0030,Blooming,Álvaro Paniagua,90,,amarelo,ESPN
+2011-12-adecuacion-0032,San José,Andrés Iraola,72,,vermelho,ESPN
+2011-12-adecuacion-0036,Bolívar,Walter Flores,28,,amarelo,ESPN
+2011-12-adecuacion-0036,Universitario de Sucre,Oscar Añez,69,,amarelo,ESPN
+2011-12-adecuacion-0036,Universitario de Sucre,Matías Marchesini,70,,amarelo,ESPN
+2011-12-adecuacion-0036,Bolívar,Walter Bowles,79,,amarelo,ESPN
+2011-12-adecuacion-0036,Universitario de Sucre,Edgar Olivares,82,,vermelho,ESPN
+2011-12-adecuacion-0042,Universitario de Sucre,Luis Liendo,15,,amarelo,ESPN
+2011-12-adecuacion-0042,Universitario de Sucre,Matías Marchesini,27,,amarelo,ESPN
+2011-12-adecuacion-0052,Bolívar,Ronald García,2,,amarelo,ESPN
+2011-12-adecuacion-0052,Bolívar,Ronald García,21,,vermelho,ESPN
+2011-12-adecuacion-0052,Oriente Petrolero,Juan Carlos Arce,28,,amarelo,ESPN
+2011-12-adecuacion-0052,Oriente Petrolero,Marcelo Aguirre,37,,amarelo,ESPN
+2011-12-adecuacion-0052,Bolívar,Walter Flores,37,,amarelo,ESPN
+2011-12-adecuacion-0052,Oriente Petrolero,Gustavo Caamaño,74,,amarelo,ESPN
+2011-12-adecuacion-0052,Bolívar,Pablo Frontini,78,,amarelo,ESPN
+2011-12-adecuacion-0055,Real Mamoré,Carmelo Angulo,17,,amarelo,ESPN
+2011-12-adecuacion-0055,Bolívar,Pablo Frontini,26,,amarelo,ESPN
+2011-12-adecuacion-0055,Bolívar,Ronald Eguino,41,,amarelo,ESPN
+2011-12-adecuacion-0055,Bolívar,Rudy Cardozo,53,,amarelo,ESPN
+2011-12-adecuacion-0055,Bolívar,Walter Flores,72,,amarelo,ESPN
+2011-12-adecuacion-0055,Bolívar,Walter Flores,80,,vermelho,ESPN
+2011-12-adecuacion-0055,Real Mamoré,Carmelo Angulo,86,,vermelho,ESPN
+2011-12-adecuacion-0056,The Strongest,Federico García,67,,amarelo,ESPN
+2011-12-adecuacion-0056,The Strongest,Renan Yoriel Addles Daniels,74,,amarelo,ESPN
+2011-12-adecuacion-0056,Aurora,Ronald Rodriguez,86,,amarelo,ESPN
+2011-12-adecuacion-0056,Aurora,Diego Aroldo Cabrera,89,,amarelo,ESPN
+2011-12-adecuacion-0056,Aurora,Edward Zenteno,90,,vermelho,ESPN
+2011-12-adecuacion-0058,Nacional Potosí,Ronald Puma,13,,amarelo,ESPN
+2011-12-adecuacion-0058,La Paz FC,Henry Alaca Macondo,20,,amarelo,ESPN
+2011-12-adecuacion-0058,La Paz FC,Henry Alaca Macondo,34,,vermelho,ESPN
+2011-12-adecuacion-0058,Nacional Potosí,Bryan Aldave,65,,amarelo,ESPN
+2011-12-adecuacion-0058,La Paz FC,Víctor Machaca,69,,amarelo,ESPN
+2011-12-adecuacion-0058,Nacional Potosí,Vinicius Delazari,78,,amarelo,ESPN
+2011-12-adecuacion-0058,Nacional Potosí,Helmut Gutierrez,88,,amarelo,ESPN
+2011-12-adecuacion-0059,Blooming,Alejandro Gómez,40,,vermelho,ESPN
+2011-12-adecuacion-0061,Universitario de Sucre,Brandán Fernando,19,,amarelo,ESPN
+2011-12-adecuacion-0061,Universitario de Sucre,Martín Aguirre,24,,amarelo,ESPN
+2011-12-adecuacion-0061,The Strongest,Rodrigo Ramallo,29,,amarelo,ESPN
+2011-12-adecuacion-0061,Universitario de Sucre,Edgar Olivares,52,,amarelo,ESPN
+2011-12-adecuacion-0061,The Strongest,Daniel Vaca,58,,amarelo,ESPN
+2011-12-adecuacion-0061,Universitario de Sucre,Matías Marchesini,81,,amarelo,ESPN
+2011-12-adecuacion-0061,Universitario de Sucre,Luis Liendo,83,,amarelo,ESPN
+2011-12-adecuacion-0061,Universitario de Sucre,Martín Michel,90,,amarelo,ESPN
+2011-12-adecuacion-0068,Nacional Potosí,Joe Escobar,15,,amarelo,ESPN
+2011-12-adecuacion-0068,The Strongest,Leonel Reyes,36,,amarelo,ESPN
+2011-12-adecuacion-0068,Nacional Potosí,Helmut Gutierrez,42,,amarelo,ESPN
+2011-12-adecuacion-0068,Nacional Potosí,Marcelo Escalante,42,,amarelo,ESPN
+2011-12-adecuacion-0068,The Strongest,Enrique Parada,44,,amarelo,ESPN
+2011-12-adecuacion-0068,Nacional Potosí,Santos Amador,52,,amarelo,ESPN
+2011-12-adecuacion-0068,Nacional Potosí,Vinicius Delazari,58,,amarelo,ESPN
+2011-12-adecuacion-0068,The Strongest,Federico García,65,,amarelo,ESPN
+2011-12-adecuacion-0068,Nacional Potosí,Roy Gonzales,90,,amarelo,ESPN
+2011-12-adecuacion-0069,Blooming,Sergio Galarza,57,,amarelo,ESPN
+2011-12-adecuacion-0071,Bolívar,Walter Flores,22,,amarelo,ESPN
+2011-12-adecuacion-0071,Real Potosí,Diego Salvatierra,29,,amarelo,ESPN
+2011-12-adecuacion-0071,Bolívar,William Ferreira,41,,amarelo,ESPN
+2011-12-adecuacion-0071,Bolívar,Rudy Cardozo,58,,amarelo,ESPN
+2011-12-adecuacion-0074,The Strongest,Luís Méndez,12,,amarelo,ESPN
+2011-12-adecuacion-0074,The Strongest,Gerson Luis García,12,,amarelo,ESPN
+2011-12-adecuacion-0074,The Strongest,Alejandro Chumacero,29,,amarelo,ESPN
+2011-12-adecuacion-0074,The Strongest,Jair Torrico,33,,vermelho,ESPN
+2011-12-adecuacion-0074,Bolívar,Ronald Eguino,42,,amarelo,ESPN
+2011-12-adecuacion-0074,The Strongest,Delio Ojeda,53,,amarelo,ESPN
+2011-12-adecuacion-0074,Bolívar,Edhemir Rodríguez,60,,amarelo,ESPN
+2011-12-adecuacion-0074,Bolívar,Jorge Cuéllar,79,,vermelho,ESPN
+2011-12-adecuacion-0074,Bolívar,Álex Da Rosa,80,,amarelo,ESPN
+2011-12-adecuacion-0074,Bolívar,Pablo Frontini,87,,amarelo,ESPN
+2011-12-adecuacion-0076,Real Potosí,Diego Salvatierra,13,,amarelo,ESPN
+2011-12-adecuacion-0076,Real Potosí,Miguel Oswaldo Loayza,17,,amarelo,ESPN
+2011-12-adecuacion-0076,Oriente Petrolero,Juan Carlos Arce,29,,amarelo,ESPN
+2011-12-adecuacion-0081,Oriente Petrolero,Alejandro Schiaparelli,41,,amarelo,ESPN
+2011-12-adecuacion-0081,The Strongest,Leonel Reyes,74,,amarelo,ESPN
+2011-12-adecuacion-0082,Blooming,Diego Valdés,22,,amarelo,ESPN
+2011-12-adecuacion-0082,Blooming,Hernán Boyero,53,,amarelo,ESPN
+2011-12-adecuacion-0082,Blooming,Óscar Díaz,64,,amarelo,ESPN
+2011-12-adecuacion-0082,Blooming,José Chávez,70,,amarelo,ESPN
+2011-12-adecuacion-0082,Blooming,Ronald Lorgio Suarez,73,,amarelo,ESPN
+2011-12-adecuacion-0082,Bolívar,Ronald Rivero,90,,amarelo,ESPN
+2011-12-adecuacion-0082,Bolívar,Damir Miranda,90,,vermelho,ESPN
+2011-12-adecuacion-0083,La Paz FC,Juan Sampieri,29,,amarelo,ESPN
+2011-12-adecuacion-0083,Guabirá,Daner Pachi,38,,amarelo,ESPN
+2011-12-adecuacion-0083,Guabirá,Cristian Coimbra,55,,amarelo,ESPN
+2011-12-adecuacion-0085,Nacional Potosí,Cristian Badaracco,18,,amarelo,ESPN
+2011-12-adecuacion-0085,Aurora,Edward Zenteno,27,,amarelo,ESPN
+2011-12-adecuacion-0085,Aurora,Gonzalo Germán Galindo,32,,amarelo,ESPN
+2011-12-adecuacion-0085,Aurora,Edward Zenteno,38,,vermelho,ESPN
+2011-12-adecuacion-0085,Nacional Potosí,Jhosimar Prado,51,,vermelho,ESPN
+2011-12-adecuacion-0085,Aurora,Gonzalo Germán Galindo,89,,vermelho,ESPN
+2011-12-adecuacion-0085,Nacional Potosí,Vinicius Delazari,90,,vermelho,ESPN
+2011-12-adecuacion-0086,San José,Carlos Vargas,15,,amarelo,ESPN
+2011-12-adecuacion-0086,San José,Marco David Paz,18,,amarelo,ESPN
+2011-12-adecuacion-0086,Bolívar,Walter Flores,25,,amarelo,ESPN
+2011-12-adecuacion-0086,San José,Christian Vargas,27,,vermelho,ESPN
+2011-12-adecuacion-0086,Bolívar,Ronald García,67,,amarelo,ESPN
+2011-12-adecuacion-0086,San José,Luis Palacios,76,,amarelo,ESPN
+2011-12-adecuacion-0086,San José,Bruno Juarez,79,,amarelo,ESPN
+2011-12-adecuacion-0086,Bolívar,Damián Lizio,90,,amarelo,ESPN
+2011-12-adecuacion-0087,Guabirá,Andrés Jiménez,48,,amarelo,ESPN
+2011-12-adecuacion-0091,Guabirá,Andrés Jiménez,37,,amarelo,ESPN
+2011-12-adecuacion-0091,Real Potosí,Mario Ovando,41,,amarelo,ESPN
+2011-12-adecuacion-0091,Guabirá,Carlos Oswaldo Camacho,81,,amarelo,ESPN
+2011-12-adecuacion-0092,Bolívar,Walter Flores,13,,amarelo,ESPN
+2011-12-adecuacion-0092,Aurora,Gonzalo Germán Galindo,19,,amarelo,ESPN
+2011-12-adecuacion-0092,Bolívar,William Ferreira,51,,amarelo,ESPN
+2011-12-adecuacion-0092,Bolívar,Ronald García,52,,amarelo,ESPN
+2011-12-adecuacion-0092,Aurora,Edson Zenteno,82,,amarelo,ESPN
+2011-12-adecuacion-0092,Aurora,Ronald Segovia,90,,amarelo,ESPN
+2011-12-adecuacion-0093,Blooming,Limberg Gutiérrez,72,,vermelho,ESPN
+2011-12-adecuacion-0094,Oriente Petrolero,Fernando Saucedo,85,,vermelho,ESPN
+2011-12-adecuacion-0095,La Paz FC,Richard Rojas,42,,vermelho,ESPN
+2011-12-adecuacion-0096,Universitario de Sucre,Martín Aguirre,85,,vermelho,ESPN
+2011-12-adecuacion-0097,Guabirá,Sebastian Paul,34,,amarelo,ESPN
+2011-12-adecuacion-0097,Nacional Potosí,Roy Gonzales,54,,amarelo,ESPN
+2011-12-adecuacion-0097,Guabirá,Arístides Nuñez,66,,amarelo,ESPN
+2011-12-adecuacion-0098,Bolívar,Ronald García,19,,amarelo,ESPN
+2011-12-adecuacion-0098,Universitario de Sucre,Luis Liendo,32,,amarelo,ESPN
+2011-12-adecuacion-0098,Universitario de Sucre,Martín Aguirre,52,,amarelo,ESPN
+2011-12-adecuacion-0098,Bolívar,Damián Lizio,62,,amarelo,ESPN
+2011-12-adecuacion-0098,Universitario de Sucre,Martín Aguirre,78,,vermelho,ESPN
+2011-12-adecuacion-0098,Bolívar,Ronald Rivero,85,,amarelo,ESPN
+2011-12-adecuacion-0099,Blooming,Carlos Ortiz,43,,amarelo,ESPN
+2011-12-adecuacion-0099,La Paz FC,Leonel Justiniano,46,,amarelo,ESPN
+2011-12-adecuacion-0099,Blooming,José Chávez,53,,amarelo,ESPN
+2011-12-adecuacion-0099,Blooming,Juan Carlos Sánchez,57,,amarelo,ESPN
+2011-12-adecuacion-0099,Blooming,José Chávez,64,,vermelho,ESPN
+2011-12-adecuacion-0100,Aurora,Gonzalo Germán Galindo,67,,vermelho,ESPN
+2011-12-adecuacion-0101,Real Mamoré,Carmelo Angulo,74,,vermelho,ESPN
+2011-12-adecuacion-0102,Real Potosí,Rosauro Rivero,19,,amarelo,ESPN
+2011-12-adecuacion-0102,The Strongest,Leonel Reyes,41,,amarelo,ESPN
+2011-12-adecuacion-0102,The Strongest,Alejandro Chumacero,43,,amarelo,ESPN
+2011-12-adecuacion-0103,Real Potosí,Rosauro Rivero,9,,amarelo,ESPN
+2011-12-adecuacion-0104,Bolívar,Walter Flores,22,,amarelo,ESPN
+2011-12-adecuacion-0104,Bolívar,Pablo Frontini,31,,amarelo,ESPN
+2011-12-adecuacion-0104,Bolívar,Pablo Frontini,77,,vermelho,ESPN
+2011-12-adecuacion-0104,Nacional Potosí,Helmut Gutierrez,77,,vermelho,ESPN
+2011-12-adecuacion-0107,Aurora,Diego Aroldo Cabrera,33,,vermelho,ESPN
+2011-12-adecuacion-0108,The Strongest,Federico García,39,,amarelo,ESPN
+2011-12-adecuacion-0108,Guabirá,Ricardo Bejarano,40,,amarelo,ESPN
+2011-12-adecuacion-0108,Guabirá,Daner Pachi,44,,amarelo,ESPN
+2011-12-adecuacion-0108,Guabirá,Marcos Ovejero,46,,amarelo,ESPN
+2011-12-adecuacion-0108,Guabirá,Antonio Torres,58,,amarelo,ESPN
+2011-12-adecuacion-0108,Guabirá,Cristian Coimbra,61,,amarelo,ESPN
+2011-12-adecuacion-0108,The Strongest,Luis Maciel,63,,amarelo,ESPN
+2011-12-adecuacion-0108,The Strongest,Enrique Parada,64,,amarelo,ESPN
+2011-12-adecuacion-0108,Guabirá,Carlos Oswaldo Camacho,71,,amarelo,ESPN
+2011-12-adecuacion-0108,Guabirá,Marcos Ovejero,76,,vermelho,ESPN
+2011-12-adecuacion-0108,The Strongest,Daniel Vaca,86,,vermelho,ESPN
+2011-12-adecuacion-0108,Guabirá,Daniel Flores,86,,vermelho,ESPN
+2011-12-adecuacion-0110,La Paz FC,José Gary Paz,82,,vermelho,ESPN
+2011-12-adecuacion-0113,Real Potosí,Miguel Oswaldo Loayza,81,,vermelho,ESPN
+2011-12-adecuacion-0114,The Strongest,Leonel Reyes,13,,amarelo,ESPN
+2011-12-adecuacion-0114,Blooming,Limberg Gutiérrez,14,,amarelo,ESPN
+2011-12-adecuacion-0114,Blooming,Wilder Zabala,36,,amarelo,ESPN
+2011-12-adecuacion-0114,Blooming,Jorge Antonio Ortiz,64,,amarelo,ESPN
+2011-12-adecuacion-0114,Blooming,Enrique Díaz,73,,amarelo,ESPN
+2011-12-adecuacion-0114,Blooming,Óscar Díaz,84,,vermelho,ESPN
+2011-12-adecuacion-0114,Blooming,Ricardo Verduguez,87,,amarelo,ESPN
+2011-12-adecuacion-0117,Blooming,José Chávez,31,,amarelo,ESPN
+2011-12-adecuacion-0118,Oriente Petrolero,Diego Terrazas,27,,amarelo,ESPN
+2011-12-adecuacion-0118,Oriente Petrolero,Fernando Saucedo,43,,amarelo,ESPN
+2011-12-adecuacion-0118,Oriente Petrolero,Michael Etulain,52,,amarelo,ESPN
+2011-12-adecuacion-0118,Oriente Petrolero,Juan Carlos Arce,71,,vermelho,ESPN
+2011-12-adecuacion-0118,Bolívar,Walter Flores,71,,vermelho,ESPN
+2011-12-adecuacion-0118,Bolívar,Ronald Rivero,74,,amarelo,ESPN
+2011-12-adecuacion-0118,Oriente Petrolero,Alcides Peña,74,,amarelo,ESPN
+2011-12-adecuacion-0122,Nacional Potosí,Roy Gonzales,27,,amarelo,ESPN
+2011-12-adecuacion-0123,Aurora,Augusto Andaveris,7,,amarelo,ESPN
+2011-12-adecuacion-0123,Aurora,José Barba,19,,amarelo,ESPN
+2011-12-adecuacion-0123,The Strongest,Delio Ojeda,27,,amarelo,ESPN
+2011-12-adecuacion-0123,The Strongest,Enrique Parada,30,,amarelo,ESPN
+2011-12-adecuacion-0123,Aurora,Iván Huayhuata,40,,amarelo,ESPN
+2011-12-adecuacion-0123,Aurora,Aquilino Villalba,52,,amarelo,ESPN
+2011-12-adecuacion-0123,The Strongest,Federico García,90,,amarelo,ESPN
+2011-12-adecuacion-0123,Aurora,Ronald Rodriguez,90,,amarelo,ESPN
+2011-12-adecuacion-0123,The Strongest,Luís Méndez,0,,amarelo,ESPN
+2011-12-adecuacion-0124,Real Mamoré,Ernesto Suárez,34,,amarelo,ESPN
+2011-12-adecuacion-0124,Bolívar,Zé Carlos,41,,amarelo,ESPN
+2011-12-adecuacion-0124,Real Mamoré,Juan Maraude,44,,amarelo,ESPN
+2011-12-adecuacion-0124,Real Mamoré,Ernesto Suárez,53,,vermelho,ESPN
+2011-12-adecuacion-0124,Bolívar,Damián Lizio,58,,amarelo,ESPN
+2011-12-adecuacion-0124,Real Mamoré,Franz Oni,61,,amarelo,ESPN
+2011-12-adecuacion-0124,Real Mamoré,Pablo Javier Lanz,65,,amarelo,ESPN
+2011-12-adecuacion-0125,Guabirá,Andrés Jiménez,18,,amarelo,ESPN
+2011-12-adecuacion-0128,La Paz FC,Ronald Arana,17,,amarelo,ESPN
+2011-12-adecuacion-0128,Bolívar,Rudy Cardozo,39,,amarelo,ESPN
+2011-12-adecuacion-0128,La Paz FC,Daniel Mancilla,40,,amarelo,ESPN
+2011-12-adecuacion-0128,La Paz FC,José Gary Paz,49,,amarelo,ESPN
+2011-12-adecuacion-0128,La Paz FC,Álvaro Ricaldi,50,,amarelo,ESPN
+2011-12-adecuacion-0128,La Paz FC,Emmanuel Cristtori,52,,amarelo,ESPN
+2011-12-adecuacion-0128,La Paz FC,Emmanuel Cristtori,53,,vermelho,ESPN
 2011-12-apertura-0001,San José,Tobías Albarracín,28,,amarelo,ESPN
 2011-12-apertura-0001,Real Potosí,Diego Salvatierra,28,,amarelo,ESPN
 2011-12-apertura-0001,San José,Miguel Oswaldo Loayza,54,,amarelo,ESPN

@@ -25,34 +25,34 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 | 1996/97 | 16 | 108 (108) | 233 | 0 | 0 / 3 | Unicosta | RSSSF (col97, Final Ranking) e jogos |
 | 1997 | 16 | 30 (30) | 61 | 0 | 0 / 1 | Atlético Huila | RSSSF (col97, Final Ranking) e jogos |
 | 1998 | 16 | 36 (36) | 81 | 0 | 0 / 0 | Deportivo Pasto | RSSSF (col98, Final Ranking) e jogos |
-| 1999 | 8 | 33 (33) | 78 | 0 | 2 / 1 | Real Cartagena | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2000 | 16 | 196 (196) | 476 | 462 | 3 / 1 | Deportivo Pereira | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2001 | 16 | 196 (196) | 488 | 148 | 4 / 0 | Deportes Quindío | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2002 | 27 | 125 (125) | 293 | 4 | 2 / 1 | Centauros Villavicencio | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2003 | 17 | 199 (199) | 478 | 0 | 3 / 0 | Boyacá Chicó | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2004 | 18 | 43 (43) | 111 | 0 | 2 / 0 | Real Cartagena | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2005 | 18 | 332 (332) | 814 | 0 | 3 / 0 | Cúcuta Deportivo | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2006 | 18 | 352 (352) | 849 | 0 | 6 / 0 | Internacional de Bogotá | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2007 | 18 | 378 (378) | 849 | 0 | 8 / 0 | Envigado | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2008 | 19 | 380 (380) | 858 | 0 | 7 / 1 | Real Cartagena | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2009 | 18 | 380 (380) | 900 | 0 | 8 / 0 | Cortuluá | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2010 | 18 | 352 (352) | 863 | 0 | 3 / 0 | Águilas Doradas | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2011 | 18 | 356 (356) | 861 | 0 | 1 / 1 | Deportivo Pasto | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2012 | 19 | 379 (379) | 976 | 0 | 4 / 2 | Alianza FC | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2013 | 18 | 380 (380) | 980 | 0 | 4 / 2 | Uniautónoma | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2014 | 18 | 368 (368) | 887 | 0 | 4 / 0 | Jaguares de Córdoba | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2015 | 16 | 282 (282) | 718 | 0 | 2 / 1 | Atlético Bucaramanga | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2016 | 16 | 282 (282) | 645 | 0 | 1 / 2 | América de Cali | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2017 | 16 | 286 (286) | 685 | 0 | 2 / 0 | Boyacá Chicó | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2018 | 16 | 266 (266) | 645 | 0 | 2 / 1 | Cúcuta Deportivo | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2019 | 17 | 294 (294) | 703 | 0 | 6 / 0 | Deportivo Pereira | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2020 | 16 | 162 (162) | 368 | 0 | 2 / 1 | Atlético Huila | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2021-I | 16 | 148 (148) | 350 | 0 | 1 / 0 | Deportes Quindío | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2021-II | 15 | 130 (130) | 311 | 0 | 1 / 0 | Unión Magdalena | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2022 | 16 | 289 (289) | 635 | 0 | 1 / 0 | Boyacá Chicó | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2023 | 17 | 310 (310) | 682 | 0 | 6 / 0 | Patriotas Boyacá | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2024 | 16 | 310 (310) | 735 | 0 | 2 / 0 | Unión Magdalena | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2025 | 16 | 308 (308) | 727 | 0 | 2 / 0 | Jaguares de Córdoba | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1999 | 8 | 33 (33) | 78 | 0 | 2 / 1 | Real Cartagena | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2000 | 16 | 196 (196) | 476 | 462 | 3 / 1 | Deportivo Pereira | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2001 | 16 | 196 (196) | 488 | 148 | 4 / 0 | Deportes Quindío | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2002 | 27 | 125 (125) | 293 | 4 | 2 / 1 | Centauros Villavicencio | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2003 | 17 | 199 (199) | 478 | 0 | 3 / 0 | Boyacá Chicó | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2004 | 18 | 43 (43) | 111 | 0 | 2 / 0 | Real Cartagena | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2005 | 18 | 332 (332) | 814 | 0 | 3 / 0 | Cúcuta Deportivo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2006 | 18 | 352 (352) | 849 | 0 | 6 / 0 | Internacional de Bogotá | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2007 | 18 | 378 (378) | 849 | 0 | 8 / 0 | Envigado | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2008 | 19 | 380 (380) | 858 | 0 | 7 / 1 | Real Cartagena | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2009 | 18 | 380 (380) | 900 | 0 | 8 / 0 | Cortuluá | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2010 | 18 | 352 (352) | 863 | 0 | 3 / 0 | Águilas Doradas | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2011 | 18 | 356 (356) | 861 | 0 | 1 / 1 | Deportivo Pasto | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2012 | 19 | 379 (379) | 976 | 0 | 4 / 2 | Alianza FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2013 | 18 | 380 (380) | 980 | 0 | 4 / 2 | Uniautónoma | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2014 | 18 | 368 (368) | 887 | 0 | 4 / 0 | Jaguares de Córdoba | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2015 | 16 | 282 (282) | 718 | 0 | 2 / 1 | Atlético Bucaramanga | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2016 | 16 | 282 (282) | 645 | 0 | 1 / 2 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2017 | 16 | 286 (286) | 685 | 0 | 2 / 0 | Boyacá Chicó | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2018 | 16 | 266 (266) | 645 | 0 | 2 / 1 | Cúcuta Deportivo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2019 | 17 | 294 (294) | 703 | 0 | 6 / 0 | Deportivo Pereira | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2020 | 16 | 162 (162) | 368 | 0 | 2 / 1 | Atlético Huila | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2021-I | 16 | 148 (148) | 350 | 0 | 1 / 0 | Deportes Quindío | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2021-II | 15 | 130 (130) | 311 | 0 | 1 / 0 | Unión Magdalena | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2022 | 16 | 289 (289) | 635 | 0 | 1 / 0 | Boyacá Chicó | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2023 | 17 | 310 (310) | 682 | 0 | 6 / 0 | Patriotas Boyacá | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2024 | 16 | 310 (310) | 735 | 0 | 2 / 0 | Unión Magdalena | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2025 | 16 | 308 (308) | 727 | 0 | 2 / 0 | Jaguares de Córdoba | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 
 ## Conferência e correções, edição a edição
 
@@ -214,7 +214,7 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 ### 2005
 
 - decidido fora de campo — Deportivo Antioquia Valledupar FC (2005-03-19): awarded 0-3, originally 0-0;
-- decidido fora de campo — Expreso Rojo Leones FC (2005-03-19): awarded 3-0, originally 0-2;
+- decidido fora de campo — Expreso Rojo Leones FC (2005-03-20): awarded 3-0, originally 0-2;
 - decidido fora de campo — Internacional de Bogotá Centauros Villavicencio (2005-04-02): awarded 0-3, originally 1-0; La
 - decidido fora de campo — Centauros Villavicencio Expreso Rojo (2005-04-10): awarded 0-3, originally 2-1;
 - decidido fora de campo — Academia FC Leones FC (2005-07-20): awarded 0-3, originally 1-0

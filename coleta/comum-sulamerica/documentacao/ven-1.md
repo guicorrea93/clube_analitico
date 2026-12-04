@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 106, de 1921 a 2025; 25 sem jogos.
-- **Jogos:** 13580 (13528 com placar); **gols:** 34189; **gols com autor:** 6816 (20%); **cartões:** 6744.
+- **Jogos:** 13580 (13528 com placar); **gols:** 34189; **gols com autor:** 6816 (20%); **cartões:** 6748.
 - **Clubes:** 108; **artilheiros:** 69 edições com artilheiro (74 linhas, com empates).
 - **Classificação final:** 106 edições; **tabelas publicadas guardadas para conferência:** 1733 linhas.
 - **No banco:** sim; **último commit do pacote:** 331278b9.
@@ -69,7 +69,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 1397 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 11 | 1869 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 2382 | 72% | 0% | 62% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 2220 | 100% | 57% | 100% | 57% | 52% | 0% | 78% | 1.5 |
+| 2000s | 10 | 2220 | 100% | 58% | 100% | 57% | 52% | 0% | 78% | 1.5 |
 | 2010s | 10 | 3213 | 100% | 99% | 88% | 99% | 92% | 0% | 30% | 1.0 |
 | 2020s | 6 | 1431 | 100% | 99% | 84% | 99% | 99% | 0% | 0% | 0.0 |
 
@@ -256,7 +256,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2018: Apertura (liga); Clausura (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2019: Apertura (liga); Clausura (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2020: Apertura (liga); Primeira fase (grupos, 2 grupos); Final (mata_mata, jogo_unico)
-- 2021: Primeira fase (liga); Fase final (liga); Final (mata_mata, ida_volta)
+- 2021: Primeira fase (liga); Hexagonal B (liga); Fase final (liga); Final (mata_mata, jogo_unico)
 - 2022: Primeira fase (liga); Fase final (liga); Final (mata_mata, jogo_unico)
 - 2023: Primeira fase (liga); Fase final (liga); Final (mata_mata, jogo_unico)
 - 2024: Apertura (liga); Liguillas do Apertura (grupos, 2 grupos); Clausura (liga); Liguillas do Clausura (grupos, 2 grupos); Final (mata_mata, ida_volta)
@@ -264,9 +264,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- RSSSF: 55 edições
+- calculada: 57 edições
 - lista de campeões da Wikipédia em inglês: 33 edições
-- calculada: 18 edições
+- RSSSF: 16 edições
 
 **Observações das edições:**
 
@@ -368,10 +368,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1963 | Deportivo Italia | Deportivo Portugués |
 | 1964 | Deportivo Galicia | Tiquire Flores |
 | 1965 | Lara FC | Deportivo Italia |
-| 1966 | Deportivo Italia | Deportivo Galicia |
+| 1966 | Deportivo Italia | Deportivo Portugués |
 | 1967 | Deportivo Portugués | Deportivo Galicia |
 | 1968 | Unión Deportiva Canarias | Deportivo Italia |
-| 1969 | Deportivo Galicia | Valencia FC |
+| 1969 | Deportivo Galicia | Deportivo Italia |
 | 1970 | Deportivo Galicia | Deportivo Italia |
 | 1971 | Valencia FC | Deportivo Italia |
 | 1972 | Deportivo Italia | Deportivo Galicia |
@@ -430,7 +430,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024 | Deportivo Táchira | Carabobo FC |
 | 2025 | Universidad Central | Carabobo FC |
 
-**Rebaixados marcados na classificação:** 17 em 10 edições (só onde a tabela publicada marca a queda); quem mais caiu: Portuguesa FC (2), Mineros de Guayana (2), Deportivo ItalMaracaibo (2), Deportivo Galicia (1), Nacional Táchira (1).
+**Rebaixados marcados na classificação:** 28 em 17 edições (só onde a tabela publicada marca a queda); quem mais caiu: Portuguesa FC (3), Deportivo Galicia (2), Deportivo ItalMaracaibo (2), Trujillanos (2), Maracaibo FC (1).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -447,14 +447,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1994/95: San Cristóbal FC +2
 - 1994/95: Deportivo Italia +2
 - 1994/95: Anzoátegui FC (1967) +1
-- 2001/02: Mineros de Guayana -1
-- 2014/15: Deportivo Italia -3
-- 2018: Deportivo Anzoátegui -6
-- 2019: Caracas FC -1
-- 2019: Aragua FC -3
-- 2019: Zulia FC -1
-- 2019: Llaneros de Guanare -3
-- 2019: Deportivo Anzoátegui -6
 
 ## 7. Correções e decisões (com o motivo)
 
@@ -531,6 +523,19 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Jogos que nenhuma fonte tem: Lara x Zamora (1992/93), Caroní x Zulia (Clausura 2011), Mineros x Zamora e Carabobo x Aragua (Apertura 2011); a tabela final dá o resultado de cada um (explicado no relatório).
 - Vice de 1966 e 1975: RSSSF e Wikipédia em inglês divergem; ficou o da RSSSF.
 - Artilheiros de 1974 e depois de 2007/08 só pela Wikipédia em inglês (a lista da RSSSF não tem).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ven-1.md`):
+
+- VEN1-001 (alta) B classificação/fases — 2021: RSSSF venez2021: 'Playoff Stage: Hexagonal A | Hexagonal B'; Hexagonal A 1.Caracas 2.Táchira 3.Monagas 4.Lara 5.La Guaira 6.Estudiantes; Hexagonal B numerado de 7 a 11: 7.Metropolitanos 8.H. Colmenárez 9.Portuguesa 10.Ar
+- VEN1-002 (alta) B classificação (D-02) — 1997/98; 1999/00; 2003/04; 2007/08; 2008/09; 2010/11; 2013/14; 2014/15; 2016; 2017; 2019; 2020; 2024; 2025 (e 1972-1982): D-02 (22/11): campeão e vice, depois a ordem da última fase de liga, depois os eliminados por fase alcançada e pontos da campanha toda; números = soma de todos os jogos. A RSSSF publica 'Aggregate Table' (ex.: venez00, l
+- VEN1-003 (media) C datas — 1999/00; 2006/07; 2007/08; 2009/10; 2020; 2021: RSSSF: venez00 'Round 1 (May 14)'... = 2000; venez07 'First Leg [May 6, ...' e 'Second Leg [May 13, ...'; venez08 'Second Leg [May 31, ...'; venez2010 'First Leg [May 23,' e 'Second Leg [May 30,'; venez2020 final 15/12; 
+- VEN1-004 (media) C fases (nomes) — 2009/10; 2016; 2017; 2018; 2019; 2024; 2025: RSSSF venez2016-venez2025: 'Apertura ... Final', 'Clausura ... Final', 'Championship Final'; venez2010: 'Championhip Final'. | SUGESTÃO: fases 'Final do Apertura', 'Final do Clausura' e 'Final' (e quartas/semis com o tor
+- VEN1-005 (alta) A vice / B classificação — 1966: A própria página da RSSSF do ano (venez66, 'Final Table', linhas 14-16 e 141-143) põe 2.Deportivo Portugués 32 (52-31) e 3.Deportivo Galicia 32 (43-22); a Wikipédia es (Anexo:Historial) e a en (Liga FUTVE) dão vice Portu
+- VEN1-012 (media) B pontos — 1966: Na RSSSF venez66 a linha é '8.Litoral FC (La Guaira) 24 5 5 14 22-50 25': com 2 pontos por vitória a conta dá 15, e com 25 o Litoral estaria em 4º, não em 8º; não há nota de bônus. É erro de digitação da página, não ajus
+- VEN1-006 (media) A título — 2015: A RSSSF conta o título; a Wikipédia en (Liga FUTVE) e a es (Anexo: Zamora com 4 títulos: 2012-13, 2013-14, 2016, 2018; a lista pula de 2014-15 para 2016) não contam. Decisão tomada pela coleta, não pelo Guilherme. | SUGE
+- VEN1-007 (baixa) D artilheiro — 1991/92; 1995/96; 2022; 2023: Wikipédia es (Anexo, coluna 'Máximo goleador'): 1991/92 Vogler 25; 1995/96 Dolgetta 24; 2022 Kevin Viveros e Juan Camilo Zapata 18; 2023 Luifer Hernández 17. 15 de 19 anos comparados batem. | SUGESTÃO: 3ª fonte (RSSSF ve
+- VEN1-009 (baixa) C placares a conferir — 1957; 1986: Wikipédia es 1957: Banco Obrero 4-3 Catalonia (14/03); es 1986: 'Marítimo 3-1 Estudiantes de Mérida' na rodada de 13/04. Nas amostras, 24 de 25 (1957) e 5 de 6 (1986) batem; a tabela da RSSSF de 1957 fecha com os jogos d
+- VEN1-010 (baixa) C datas (W.O.) — 1973: RSSSF venez73: '(Forfeit)' sem data própria de cada jogo. | SUGESTÃO: data vazia (ou a da rodada de cada jogo) com a observação do abandono; fonte: https://www.rsssf.org/tablesv/venez73.html ; mexer em: coleta/ven-1/ler_
 
 ## 10. Arquivos e comandos
 

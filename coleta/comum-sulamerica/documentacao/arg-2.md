@@ -5,8 +5,8 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 142, de 1899 a 2025; 28 sem jogos.
-- **Jogos:** 38503 (38147 com placar); **gols:** 107692; **gols com autor:** 23849 (22%); **cartões:** 41134.
-- **Clubes:** 204; **artilheiros:** 19 edições com artilheiro (21 linhas, com empates).
+- **Jogos:** 38503 (38147 com placar); **gols:** 107692; **gols com autor:** 24352 (23%); **cartões:** 42366.
+- **Clubes:** 205; **artilheiros:** 23 edições com artilheiro (25 linhas, com empates).
 - **Classificação final:** 114 edições; **tabelas publicadas guardadas para conferência:** 2902 linhas.
 - **No banco:** sim; **último commit do pacote:** b2412889.
 - **Observação da competição:** 2ª divisão argentina de 1899 a 2025, com o nome de cada época: Segunda División (1899-1910), Intermedia (1911-1926), Primera División B (1927-1932), Segunda División (1933-1948), Primera B (1949-1985), Nacional B (1986/87-1995/96), Primera B Nacional (1996/97-2018/19) e Primera Nacional (2019/20 em diante). Uma edição por título (lista de campeões da RSSSF): ligas rivais em 1912-1914, 1919-1926 e 1934; dois campeonatos em 1976; duas zonas em 2014. Times reservas campeões ou participantes entram como clube à parte ("<clube> (reservas)"). A AFA conta a história da Primera Nacional desde 1986/87; a Primera B antiga seguiu como Primera B Metropolitana (hoje a 3ª divisão).
@@ -53,8 +53,8 @@ houver fonte).
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 42.
-- **Edições com alguma tabela divergente** (64; motivo no relatório, na edição): 1903, 1904, 1905, 1927, 1928, 1929, 1930, 1931, 1932, 1934 Asociación, 1934 Liga, 1935, 1936, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1947, 1948, 1949, 1952, 1953, 1955, 1956, 1957, 1959, 1960, 1961, 1962, 1964, 1965, 1966, 1970, 1971, 1973, 1975, 1976 1º, 1976 2º, 1977, 1978, 1981, 1982, 1983, 1985, 1991/92, 1993/94, 1996/97, 1998/99, 1999/00, 2000/01, 2001/02, 2002/03, 2003/04, 2004/05, 2006/07, 2009/10, 2011/12, 2012/13, 2015, 2016/17.
+- **Edições em que todas as tabelas fecham com os jogos:** 41.
+- **Edições com alguma tabela divergente** (65; motivo no relatório, na edição): 1903, 1904, 1905, 1927, 1928, 1929, 1930, 1931, 1932, 1934 Asociación, 1934 Liga, 1935, 1936, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1947, 1948, 1949, 1952, 1953, 1955, 1956, 1957, 1959, 1960, 1961, 1962, 1964, 1965, 1966, 1970, 1971, 1973, 1975, 1976 1º, 1976 2º, 1977, 1978, 1981, 1982, 1983, 1985, 1991/92, 1993/94, 1996/97, 1998/99, 1999/00, 2000/01, 2001/02, 2002/03, 2003/04, 2004/05, 2006/07, 2009/10, 2011/12, 2012/13, 2015, 2016/17, 2025.
 - **Edições sem tabela para conferir** (36): 1899, 1900, 1901, 1902, 1906, 1907, 1908, 1909, 1910, 1911, 1912 Asociación, 1912 Federación, 1913 Asociación, 1913 Federación, 1914 Asociación, 1914 Federación, 1915, 1916, 1917, 1918, 1919 Asociación, 1919 Amateurs, 1920 Asociación, 1920 Amateurs, 1921 Asociación, 1921 Amateurs, 1922 Asociación, 1922 Amateurs, 1923 Asociación, 1923 Amateurs, 1924 Asociación, 1924 Amateurs, 1925 Asociación, 1925 Amateurs, 1926 Asociación, 1926 Amateurs.
 - **Edições com menos jogos que o esperado:** 2003/04 (389 de 390), 2021 (590 de 1167).
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 1928 (342 de 341), 1936 (567 de 561), 1939 (546 de 544), 1943 (308 de 306), 1956 (307 de 306), 2006/07 (395 de 394), 2007/08 (385 de 384), 2009/10 (385 de 384).
@@ -72,13 +72,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1930s | 11 | 3232 | 100% | 0% | 100% | 1% | 0% | 0% | 0% | 0.0 |
 | 1940s | 10 | 3549 | 100% | 0% | 100% | 2% | 0% | 0% | 0% | 0.0 |
 | 1950s | 10 | 2823 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 1960s | 10 | 3102 | 95% | 0% | 100% | 4% | 0% | 0% | 0% | 0.0 |
+| 1960s | 10 | 3102 | 100% | 0% | 100% | 4% | 0% | 0% | 0% | 0.0 |
 | 1970s | 11 | 3232 | 100% | 0% | 100% | 2% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 4680 | 100% | 0% | 100% | 1% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 5371 | 100% | 0% | 100% | 0% | 0% | 0% | 11% | 0.0 |
 | 2000s | 10 | 4053 | 97% | 19% | 100% | 23% | 22% | 0% | 83% | 1.1 |
-| 2010s | 12 | 3997 | 100% | 93% | 100% | 93% | 92% | 0% | 94% | 5.1 |
-| 2020s | 6 | 3451 | 100% | 91% | 100% | 91% | 91% | 0% | 93% | 4.7 |
+| 2010s | 12 | 3997 | 100% | 93% | 100% | 94% | 92% | 0% | 95% | 5.1 |
+| 2020s | 6 | 3451 | 100% | 97% | 100% | 97% | 97% | 0% | 99% | 5.1 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
 
@@ -350,8 +350,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 85 edições
-- RSSSF: 29 edições
+- calculada: 100 edições
+- RSSSF: 14 edições
 
 **Observações das edições:**
 
@@ -398,7 +398,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Títulos:**
 
 - Banfield: 10
-- Ferro Carril Oeste: 5
+- Ferro Carril Oeste: 6
 - Tigre: 5
 - Lanús: 5
 - Gimnasia La Plata: 4
@@ -456,7 +456,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Vélez Sarsfield: 1
 - Central Córdoba de Rosario: 1
 - Los Andes: 1
-- Deportivo Morón: 1
 - All Boys: 1
 - Temperley: 1
 - Platense: 1
@@ -542,7 +541,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1945 | Tigre | Argentino de Rosario |
 | 1946 | Banfield | Gimnasia La Plata |
 | 1947 | Gimnasia La Plata | Quilmes |
-| 1948 | — | El Porvenir |
+| 1948 | — | Atlanta |
 | 1949 | Quilmes | Colón |
 | 1950 | Lanús | Colón |
 | 1951 | Rosario Central | Colón |
@@ -564,7 +563,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1967 | Defensores de Belgrano | Tigre |
 | 1968 | Almagro | Nueva Chicago |
 | 1969 | Ferro Carril Oeste | San Telmo |
-| 1970 | Deportivo Morón | Almirante Brown |
+| 1970 | Ferro Carril Oeste | Almirante Brown |
 | 1971 | Lanús | Arsenal de Sarandí |
 | 1972 | All Boys | Almirante Brown |
 | 1973 | Banfield | Temperley |
@@ -624,23 +623,22 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024 | Aldosivi | San Martín de Tucumán |
 | 2025 | Gimnasia de Mendoza | Deportivo Madryn |
 
-**Rebaixados marcados na classificação:** 27 em 11 edições (só onde a tabela publicada marca a queda); quem mais caiu: El Porvenir (2), Chacarita Juniors (2), Nueva Chicago (1), Sportivo Alsina (1), Sportivo Barracas (1).
+**Rebaixados marcados na classificação:** 109 em 50 edições (só onde a tabela publicada marca a queda); quem mais caiu: Defensores de Belgrano (5), Talleres de Remedios de Escalada (4), Sarmiento (4), Argentino de Quilmes (3), Barracas Central (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
 - 2007/08: Almagro -3
 - 2007/08: Almirante Brown -18
 - 2007/08: Nueva Chicago -18
-- 2017/18: Deportivo Riestra -10
-- 2022: Deportivo Maipú -3
 
 ## 7. Correções e decisões (com o motivo)
 
 Registradas em `coleta/arg-2/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 13)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 14)
 
 - **arg2-01 · 911:** «Atlético  Tucumán» → «Atlético Tucumán»: espaço duplo no nome (o leitor cortava o visitante)
+- **arg2-27 · 177:** «[Jan 8, 1932]» → «[Jan 8, 1928]»: erro de ano da página: o jogo é do fim da temporada de 1927, em 1928 (ARG2-004)
 - **arg2-04 · 808:** «Huracán  (Buenos Aires)» → «Huracán (Buenos Aires)»: espaço duplo no nome
 - **arg2-04 · 860:** «Huracán  (Buenos Aires)» → «Huracán (Buenos Aires)»: espaço duplo no nome
 - **arg2-76 · 916:** «lp-lp» → «awd»: derrota dada aos dois ("awarded 0-1 to both teams"): resultado especial do tribunal
@@ -709,6 +707,24 @@ Identidades decididas (com o motivo):
 - 1906: a RSSSF dá o título aos reservas do Estudiantes (Buenos Aires); a Wikipédia, ao Estudiantes. Ficou o da RSSSF.
 - 28 edições sem jogos: 25 só com o campeão (sem página da RSSSF: 1899-1902, 1906-1916, Asociación de 1921-1926 e Amateurs de 1919) e 3 só com a tabela (Amateurs de 1920 a 1922). Pré-1927 com jogos só parciais (tabelas e finais). Fonte que resolveria: jornais da época.
 - Divergências que ficam: quase todas de 1 gol ou de um jogo que falta na página (explicadas edição a edição no relatório); sem 3ª fonte antes de 2008 (a ESPN de 2007 só tem os jogos agendados).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/arg-2.md`):
+
+- ARG2-001 (alta) A campeão e vice — 1970: RSSSF arg2-70: Ferro 1º do Championship Group (5V 0E 2D, 10 pts) e promovido no reclassificatório; Morón 8º e último do grupo. Wikipédia es da temporada e do Ferro: campeão Ferro, vice Almirante Brown; es do Morón: 0 tít
+- ARG2-002 (alta) E clube juntado — 2024; 2025: ESPN 'Talleres de Remedios' (2024-2025) e RSSSF 'CA Talleres' estão no nomes_fonte do Talleres (Córdoba); o Talleres (RE) subiu da Primera B Metropolitana 2023. | SUGESTÃO: regra em coleta/arg-2/clubes_arg2.py: 'CA Talle
+- ARG2-003 (alta) E clube juntado — 2015: ESPN 'Unión (MDP)' (2015) no nomes_fonte do Unión; RSSSF 'Club Atlético Unión' 2015. | SUGESTÃO: clube novo 'Unión de Mar del Plata' (Mar del Plata, Buenos Aires; nome livre no banco) para 'Club Atlético Unión' 2015 e ES
+- ARG2-004 (media) C datas (ano errado) — 1927, 1928, 1930, 1987/88, 1989/90, 1990/91, 1994/95, 1996/97 a 2000/01, 2016/17, 2019/20, 2020, 2021, 2023, 2025: Causa no leitor comum: rsssf_sul.ler().fixa_data guarda o ano escrito numa data ('[Jan 8, 1932]', erro da RSSSF em arg2-27, era 1928) para todos os jogos seguintes, e a 'virada de ano' (mês >= 10 seguido de mês <= 3) dis
+- ARG2-005 (media) E clube (reservas) — 1939: RSSSF arg2-39 marca '[R]' na tabela geral, mas o mesmo Talleres (RE) está no 'Promotion Tournament' ('only points between second level teams'); es 'Primera B (Argentina)', Movilidad: Talleres (RdE) desceu em 1938 para a 
+- ARG2-006 (media) C jogos que faltam — 1970: RSSSF arg2-70 traz o 'Relegation Group' (tabela e 7 rodadas) depois do reclassificatório da Primera A; a Wikipédia es da temporada também (296 jogos no total). | SUGESTÃO: incluir o trecho 'Relegation Group' de arg2-70 c
+- ARG2-007 (alta) B classificação — 1969; 1970; 2004/05; 2005/06; 2006/07: Contra a regra D-02 A (campeão e vice; depois a ordem da última fase de liga; números = soma de todos os jogos). | SUGESTÃO: nessas edições, classificação calculada com todos os jogos da temporada; em 1970, o grupo final
+- ARG2-017 (media) C jogos duplicados — 1996/97: A página arg2-97 da RSSSF lista a 'Round 6 [Interzonal]' (e a do returno) dentro de cada grupo; o jogo é um só. | SUGESTÃO: ler a rodada interzonal só uma vez (pular a cópia no 2º grupo) e conferir a tabela de 1996/97 de
+- ARG2-008 (media) C jogos duplicados — 2024: A página arg2024 da RSSSF repete as duas linhas; a fase foi de jogo único (7 jogos). | SUGESTÃO: apagar a 2ª linha de cada par em CONSERTA_TEXTO; fonte: https://www.rsssf.org/tablesa/arg2024.html (Reducido, [Nov 3] e [No
+- ARG2-009 (media) C ligação com a ESPN — 2016/17; 2023; 2025: outras_fontes.casar(), 1º passo: quando nenhum lado do jogo da ESPN é reconhecido, aceita o único jogo da RSSSF de mesmo placar em +-2 dias. | SUGESTÃO: exigir ao menos um lado reconhecido; limpar os nomes ESPN de outros
+- ARG2-010 (baixa) A vice — 1948: RSSSF: abandonado, Argentinos Juniors liderava; es 'Primera B (Argentina)': 1948 'No hubo'. | SUGESTÃO: sem vice em 1948 (vice da Wikipédia só quando há campeão); fonte: https://es.wikipedia.org/wiki/Primera_B_(Argentina
+- ARG2-011 (media) A campeão — 2014 Zona A; 2014 Zona B: Wikipédia es da temporada: 'campeón = No hubo' (torneio de transição, 10 subiram); en idem (relatório da coleta); só a RSSSF lista os dois. | SUGESTÃO: decisão D-28 (rec.: sem campeão, como 1948 e 2019/20, com nota dos 1
+- ARG2-012 (media) C placares e datas (amostra) — 1938, 1945, 1955, 1965, 1970, 1975, 1985, 1990/91, 2005/06, 2015, 2023: Wikipédia es (temporadas) x RSSSF (base do pacote); a es cita a RSSSF em parte, então não decide sozinha. | SUGESTÃO: conferir as 30 linhas numa 3ª fonte (jornais El Gráfico/Clarín, BDFA) antes de mexer; lista em revisao
+- ARG2-013 (baixa) A edição que falta — 2026: Wikipédia es 'Primera B Nacional': 2026 campeão Godoy Cruz, vice Tristán Suárez; a arg-1 já tem 2026. | SUGESTÃO: incluir 2026 (D-01: o que já terminou entra); fonte: https://es.wikipedia.org/wiki/Primera_B_Nacional#Camp
+- ARG2-014 (baixa) E identidade — 1899; 1900: RSSSF arg2champ: 'Banfield Athletic' e, na contagem, 8 títulos para o CA Banfield ('Does not include the Banfield AC titles'); a Wikipédia es do Banfield conta 1899 e 1900. | SUGESTÃO: decisão D-31 (rec.: manter, como a 
 
 ## 10. Arquivos e comandos
 

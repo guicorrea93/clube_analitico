@@ -23,6 +23,7 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-sulamerica"))
 sys.path.insert(0, str(AQUI))
 import autores  # noqa: E402
+import ordem_final  # noqa: E402
 import outras_fontes  # noqa: E402
 from clubes_chi import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
@@ -220,8 +221,9 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     """Classificação final: a tabela publicada que traz todos os clubes e fecha com os jogos (ordem oficial, pontos com
     punições); sem ela, calculada (fase alcançada, pontos, saldo, gols pró). O campeão da lista oficial fica em 1º."""
     pv = e.pontos_vitoria
-    pub = next((tb for tb in p["tabelas"] if not tb.get("acumulada") and tb.get("ok") and
-                {r["clube"] for r in tb["linhas"]} == set(clubes)), None)
+    # D-02: a tabela publicada só quando tem todos os jogos da edição; com mata-mata depois da fase de liga, a classificação
+    # é calculada (3º e 4º = semifinalistas; RC4-022), com a punição ou o bônus da tabela publicada (CH-015)
+    pub = ordem_final.tabela_da_edicao(p, clubes, calc)
     if e.temporada in TABELAS_CLASS:   # a tabela publicada (ou duas emendadas) vale mesmo sem fechar com os jogos
         por_id = {f"{tb['fonte']}:{tb['t'].linha}": tb for tb in p["tabelas"]}
         partes = [por_id[k] for k in TABELAS_CLASS[e.temporada] if k in por_id]
@@ -245,10 +247,13 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
             linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": x[1] * pv + x[2],
                            "ajuste": 0, "obs": "", "fonte": "calculada (fora da tabela publicada usada)"})
     else:
+        aj = ordem_final.ajustes_publicados(p, clubes, pv) if not e.sem_jogos else {}
+        notas = ordem_final.notas_rebaixamento(p)   # "Relegated" das tabelas da página
         for c in clubes:
             x = calc.get(c, [0] * 6)
-            linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": x[1] * pv + x[2],
-                           "ajuste": 0, "obs": "", "fonte": "calculada (fase alcançada, pontos, saldo, gols pró)"})
+            linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5],
+                           "pts": x[1] * pv + x[2] + aj.get(c, 0), "ajuste": aj.get(c, 0), "obs": notas.get(c, ""),
+                           "fonte": "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
         ultima = {} if e.temporada in PONTOS_ACUMULADOS else _pontos_ultima_fase(p, nivel, pv)
         linhas.sort(key=lambda r: (-nivel[r["clube"]], ultima.get(r["clube"], (1, 0, 0, 0)), -r["pts"], -(r["gp"] - r["gc"]), -r["gp"],
                                    r["clube"]))
@@ -277,7 +282,8 @@ TABELAS_CLASS = {
     "1947": ["chile47:40"], "1954": ["chile54:356", "chile54:412"], "1955": ["chile55:356", "chile55:412"],
     "1968": ["chile68:505"], "1971": ["chile71:16"], "1977": ["chile77:16"], "1979": ["chile79:220"], "1981": ["chile81:240"],
     "1982": ["chile82:255"], "1983": ["chile83:515"], "1985": ["chilehist:1348"], "1990": ["chilehist:1476"],
-    "1997 Apertura": ["chile97:20"], "2011 Apertura": ["chile2011:34"],
+    # (1997 Apertura e 2011 Apertura saíram em 04/12/2026: a "Overall Table" de 1997 é Apertura + Clausura, para o
+    # rebaixamento (RC4-021, CH-009); a de 2011 é a fase regular, antes do mata-mata (RC4-022): agora calculadas pela D-02)
 }
 
 

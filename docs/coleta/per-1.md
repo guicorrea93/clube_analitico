@@ -621,7 +621,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 - tabela publicada x jogos — peru86:168: Defensor ANDA tabela [9, 1, 4, 4, 5, 18] jogos [9, 1, 4, 4, 4, 17] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru86:228: Atlético Grau tabela [10, 3, 4, 3, 13, 11] jogos [10, 3, 4, 3, 12, 11] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru86:228: Cienciano tabela [10, 3, 2, 5, 11, 18] jogos [10, 3, 2, 5, 12, 18] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- não jogado — Hungaritos Agustinos Defensor ANDA (1987-12-21)
+- não jogado — Hungaritos Agustinos Defensor ANDA (1986-12-21)
 
 ### 1987
 
@@ -889,7 +889,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 
 ### 2014
 
-- ESPN: 243 jogos casados
+- ESPN: 244 jogos casados
 
 ### 2015
 

@@ -23,6 +23,7 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-sulamerica"))
 sys.path.insert(0, str(AQUI))
 import autores  # noqa: E402
+import ordem_final  # noqa: E402
 import outras_fontes  # noqa: E402
 from clubes_ven import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
@@ -38,7 +39,7 @@ NIVEL_FASE = {"": 0, "Grupo do rebaixamento": 0, "Desempate do rebaixamento": 0,
               "Quadrangular final": 6, "Finalísima": 6,
               "Terceira fase": 1, "Nacional": 2, "Oitavas de final": 3, "Quartas de final": 4,
               "Desempate da tabela anual": 1, "Fase final": 2, "Semifinal": 5, "Final": 6, "Desempate do título": 6,
-              "Liguillas": 1, "Liguillas do Apertura": 0, "Liguillas do Clausura": 0, "Hexagonal 2": 1,
+              "Liguillas": 1, "Liguillas do Apertura": 0, "Liguillas do Clausura": 0, "Hexagonal 2": 1, "Hexagonal B": 1,
               "Triangular do 2º lugar": 1, "Desempate da segunda fase": 1, "Desempate do 6º lugar": 1}
 WIKI: dict[str, str] = {}
 VICES: dict[str, str] = {}
@@ -115,18 +116,13 @@ def artilheiros_rsssf() -> dict[str, list[tuple[str, str, int]]]:
 
 
 def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | None, clubes: list[str]) -> list[dict]:
-    """Classificação final: a tabela publicada que traz todos os clubes e fecha com os jogos (ordem oficial, pontos com
-    punições); sem ela, calculada (fase alcançada, pontos, saldo, gols pró). O campeão da lista oficial fica em 1º."""
+    """Classificação final pela D-02 (ordem_final; VEN1-001, VEN1-002, 04/12/2026): a tabela publicada só quando traz
+    todos os clubes, fecha com os jogos e tem todos os jogos da edição (a "Aggregate Table"); senão, calculada com todos
+    os jogos (campeão e vice; fase alcançada; ordem da fase final de liga; pontos da campanha). O campeão da lista
+    oficial fica em 1º."""
     pv = e.pontos_vitoria
     pontos = lambda v, e_, d: pv * v + e_
-    # entre as tabelas que fecham com os jogos e trazem todos os clubes, a de mais jogos (a acumulada do ano, quando há)
-    ts = [tb for tb in p["tabelas"] if not tb.get("acumulada") and tb.get("ok")]
-    # tabela cortada em duas pela linha de rebaixamento ("- - - -"): as duas partes seguidas da mesma página viram uma
-    ts += [{**a, "linhas": a["linhas"] + b["linhas"]} for a, b in zip(ts, ts[1:])
-           if a["fonte"] == b["fonte"] and not {r["clube"] for r in a["linhas"]} & {r["clube"] for r in b["linhas"]} and
-           b["linhas"][0]["pos"] == len(a["linhas"]) + 1]
-    cands = [tb for tb in ts if {r["clube"] for r in tb["linhas"]} == set(clubes)]
-    pub = max(cands, key=lambda tb: sum(r["j"] or 0 for r in tb["linhas"]), default=None)
+    pub = ordem_final.tabela_da_edicao(p, clubes, calc)
     if e.sem_jogos or e.incompleta:   # sem jogos ou com parte deles: a tabela final da RSSSF é a classificação
         pub = next((tb for tb in p["tabelas"] if tb.get("sem_conferencia")), None)
     linhas = []
@@ -146,11 +142,13 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                 linhas.append({"clube": c, "j": None, "v": None, "e": None, "d": None, "gp": None, "gc": None, "pts": None,
                                "ajuste": None, "obs": "", "fonte": "lista de campeões da Wikipédia em inglês (campeão e vice)"})
     else:
+        notas = ordem_final.notas_rebaixamento(p)   # "Relegated" das tabelas da página
         for c in clubes:
             x = calc.get(c, [0] * 6)
             linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": pontos(x[1], x[2], x[3]),
-                           "ajuste": 0, "obs": "", "fonte": "calculada (fase alcançada, pontos, saldo, gols pró)"})
-        linhas.sort(key=lambda r: (-nivel[r["clube"]], -r["pts"], -(r["gp"] - r["gc"]), -r["gp"], r["clube"]))
+                           "ajuste": 0, "obs": notas.get(c, ""), "fonte": "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
+        fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, lambda f: eh_mata(f) and f != "Repechaje", pv)
+        linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"]))
     # (nos anos sem jogos a classificação é a tabela do ano; campeão e vice da lista podem não estar nela: entram no topo,
     # sem a campanha, com a fonte da lista)
     sem_campanha = lambda c: {"clube": c, "j": None, "v": None, "e": None, "d": None, "gp": None, "gc": None, "pts": None,
@@ -161,8 +159,9 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         c = next(r for r in linhas if r["clube"] == campeao)
         linhas.remove(c)
         linhas.insert(0, c)
-    # vice da lista (da RSSSF; da Wikipédia onde ela não tem) logo abaixo do campeão
-    vice = clube(VICES.get(e.temporada, ""), e.ano_inicio) if VICES.get(e.temporada) and campeao else None
+    # vice da lista (da RSSSF; da Wikipédia onde ela não tem) logo abaixo do campeão; com a tabela da página, vale a
+    # ordem dela (VEN1-005: 1966, a página põe o Portugués em 2º e só a lista diz Galicia)
+    vice = clube(VICES.get(e.temporada, ""), e.ano_inicio) if VICES.get(e.temporada) and campeao and not         (pub and not (e.sem_jogos or e.incompleta)) else None
     if vice and vice != campeao and linhas and not any(r["clube"] == vice for r in linhas) and (e.sem_jogos or e.incompleta):
         linhas.insert(1, sem_campanha(vice))
     if vice and vice != campeao and len(linhas) > 2 and linhas[1]["clube"] != vice and any(r["clube"] == vice for r in linhas):
@@ -176,14 +175,12 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     fora = [c for c in clubes if c in calc and calc[c][0] and all(r["clube"] != c for r in linhas)]
     if linhas and fora:
         fora.sort(key=lambda c: (-nivel[c], -pontos(calc[c][1], calc[c][2], calc[c][3]), -(calc[c][4] - calc[c][5]), -calc[c][4], c))
-        pos, nivel_ant = len(linhas), None
-        for c in fora:
-            if nivel[c] != nivel_ant:
-                pos, nivel_ant = len(linhas) + 1, nivel[c]
+        for c in fora:   # D-02 (BOL1-009, 04/12/2026): cada um na sua posição, pela fase alcançada e pela campanha
+            pos = len(linhas) + 1
             x = calc[c]
             linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5],
                            "pts": pontos(x[1], x[2], x[3]), "ajuste": None, "obs": "", "pos": pos,
-                           "fonte": "calculada (clube com jogos fora da tabela da fonte; mesma posição para a mesma fase)"})
+                           "fonte": "calculada (clube com jogos fora da tabela da fonte; fase alcançada e campanha)"})
     return linhas
 
 

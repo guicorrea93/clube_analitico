@@ -13198,10 +13198,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0006,Ferro Carril Oeste,Guillermo Verenetti,36,,normal,ESPN
 2015-0006,Atlético Paraná,Enzo Noir,47,,normal,ESPN
 2015-0006,Atlético Paraná,Nicolás Ledesma,80,,normal,ESPN
-2015-0007,Unión,William Albarracín,33,,normal,ESPN
+2015-0007,Unión de Mar del Plata,William Albarracín,33,,normal,ESPN
 2015-0007,Ramón Santamarina,Fernando Telechea,48,,normal,ESPN
 2015-0007,Ramón Santamarina,Fernando Telechea,58,,normal,ESPN
-2015-0007,Unión,Lucas Vico,90,1,normal,ESPN
+2015-0007,Unión de Mar del Plata,Lucas Vico,90,1,normal,ESPN
 2015-0008,Boca Unidos,José Vizcarra,55,,normal,ESPN
 2015-0009,Atlético Tucumán,Luis Ángel Rodríguez,30,,normal,ESPN
 2015-0011,Sportivo Estudiantes,Sergio Ariel Viturro,43,,normal,ESPN
@@ -13209,7 +13209,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0012,Chacarita Juniors,Julián Fernández,15,,normal,ESPN
 2015-0012,Chacarita Juniors,Matías Rodríguez,83,,normal,ESPN
 2015-0012,Chacarita Juniors,Rodrigo Aliendro,87,,normal,ESPN
-2015-0012,Unión,Sebastián Ezequiel Álvarez,89,,normal,ESPN
+2015-0012,Unión de Mar del Plata,Sebastián Ezequiel Álvarez,89,,normal,ESPN
 2015-0013,Independiente Rivadavia,Ezequiel Michelli,32,,normal,ESPN
 2015-0013,Sportivo Estudiantes,Cristian Núñez,46,,normal,ESPN
 2015-0013,Independiente Rivadavia,Diego Cardozo,57,,normal,ESPN
@@ -13232,8 +13232,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0025,Gimnasia de Mendoza,Raúl Albornoz,90,5,normal,ESPN
 2015-0026,Villa Dálmine,Matías Nouet,20,,normal,ESPN
 2015-0026,Villa Dálmine,Esteban Pereyra,86,,normal,ESPN
-2015-0027,Unión,Nicolás Castro,8,,normal,ESPN
-2015-0027,Unión,Emmanuel Giménez,50,,normal,ESPN
+2015-0027,Unión de Mar del Plata,Nicolás Castro,8,,normal,ESPN
+2015-0027,Unión de Mar del Plata,Emmanuel Giménez,50,,normal,ESPN
 2015-0028,Atlético Tucumán,Guillermo Acosta,42,,normal,ESPN
 2015-0028,Ferro Carril Oeste,Luis Salmerón,46,,normal,ESPN
 2015-0029,Ramón Santamarina,Martín Michel,45,,normal,ESPN
@@ -13272,7 +13272,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0042,Douglas Haig,Fabricio Lenci,68,,penalti,ESPN
 2015-0043,Juventud Unida de Gualeguaychú,Fernando Zampedri,20,,normal,ESPN
 2015-0043,Juventud Unida de Gualeguaychú,Gonzalo Rodríguez,90,2,penalti,ESPN
-2015-0044,Unión,Nicolás Castro,9,,normal,ESPN
+2015-0044,Unión de Mar del Plata,Nicolás Castro,9,,normal,ESPN
 2015-0044,Independiente Rivadavia,Agustín Sanfilippo,35,,normal,ESPN
 2015-0045,Central Córdoba de Santiago del Estero,Gabriel Zuvinikar,49,,normal,ESPN
 2015-0045,Ramón Santamarina,Arnaldo González,56,,normal,ESPN
@@ -13288,9 +13288,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0049,Atlético Paraná,Martin Galli,73,,normal,ESPN
 2015-0049,Atlético Tucumán,Cristian Menéndez,85,,normal,ESPN
 2015-0050,Juventud Unida de Gualeguaychú,Neri Bandiera,44,,normal,ESPN
-2015-0050,Unión,William Albarracín,52,,normal,ESPN
+2015-0050,Unión de Mar del Plata,William Albarracín,52,,normal,ESPN
 2015-0050,Juventud Unida de Gualeguaychú,Paolo Impini,84,,normal,ESPN
-2015-0050,Unión,Miguel Ángel Fernández,88,,normal,ESPN
+2015-0050,Unión de Mar del Plata,Miguel Ángel Fernández,88,,normal,ESPN
 2015-0051,Ferro Carril Oeste,David Achucarro,47,,normal,ESPN
 2015-0052,Villa Dálmine,Javier Rossi,2,,normal,ESPN
 2015-0052,Guillermo Brown,Flavio Ciampichetti,71,,normal,ESPN
@@ -13339,8 +13339,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0071,Guaraní Antonio Franco,Brian López,72,,normal,ESPN
 2015-0072,Atlético Paraná,Enzo Noir,3,,normal,ESPN
 2015-0072,Atlético Paraná,Jonathan Belforte,90,5,normal,ESPN
-2015-0073,Unión,Emmanuel Giménez,4,,normal,ESPN
-2015-0073,Unión,Leonel Formaggioni,21,,normal,ESPN
+2015-0073,Unión de Mar del Plata,Emmanuel Giménez,4,,normal,ESPN
+2015-0073,Unión de Mar del Plata,Leonel Formaggioni,21,,normal,ESPN
 2015-0073,All Boys,Marcos Pirchio,87,,normal,ESPN
 2015-0074,Douglas Haig,Nahuel Rodríguez,44,,normal,ESPN
 2015-0074,Sportivo Belgrano de San Francisco,Juan Manuel Aróstegui,73,,penalti,ESPN
@@ -13397,8 +13397,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0097,Gimnasia de Jujuy,Sergio Ojeda,3,,normal,ESPN
 2015-0097,Gimnasia de Jujuy,Milton Céliz,41,,normal,ESPN
 2015-0097,Gimnasia de Jujuy,Luis Arturo Peralta,42,,normal,ESPN
-2015-0097,Unión,Ariel Seltzer,45,,normal,ESPN
-2015-0097,Unión,William Albarracín,51,,normal,ESPN
+2015-0097,Unión de Mar del Plata,Ariel Seltzer,45,,normal,ESPN
+2015-0097,Unión de Mar del Plata,William Albarracín,51,,normal,ESPN
 2015-0098,Sportivo Belgrano de San Francisco,Juan Manuel Aróstegui,26,,normal,ESPN
 2015-0098,Sportivo Estudiantes,Roberto Moreira,59,,normal,ESPN
 2015-0099,Ramón Santamarina,Juan Arraya,6,,normal,ESPN
@@ -13424,10 +13424,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0111,Central Córdoba de Santiago del Estero,Carlos Herrera,29,,normal,ESPN
 2015-0111,Central Córdoba de Santiago del Estero,Héctor Desvaux,52,,normal,ESPN
 2015-0112,Ramón Santamarina,Arnaldo González,90,2,normal,ESPN
-2015-0113,Unión,Sebastián Ezequiel Álvarez,8,,normal,ESPN
-2015-0113,Unión,Miguel Ángel Fernández,19,,normal,ESPN
-2015-0113,Unión,Orlando Caruso,54,,normal,ESPN
-2015-0113,Unión,William Albarracín,87,,normal,ESPN
+2015-0113,Unión de Mar del Plata,Sebastián Ezequiel Álvarez,8,,normal,ESPN
+2015-0113,Unión de Mar del Plata,Miguel Ángel Fernández,19,,normal,ESPN
+2015-0113,Unión de Mar del Plata,Orlando Caruso,54,,normal,ESPN
+2015-0113,Unión de Mar del Plata,William Albarracín,87,,normal,ESPN
 2015-0114,Patronato,Leandro Becerra,64,,normal,ESPN
 2015-0115,Villa Dálmine,Matías Nouet,1,,normal,ESPN
 2015-0115,Juventud Unida de Gualeguaychú,Fernando Zampedri,2,,normal,ESPN
@@ -13465,11 +13465,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0134,Ramón Santamarina,Mariano González,14,,normal,ESPN
 2015-0134,Ramón Santamarina,Roberto Tucker,82,,normal,ESPN
 2015-0135,Boca Unidos,Matías Escobar,63,,normal,ESPN
-2015-0138,Unión,Nicolas Ramirez,21,,normal,ESPN
-2015-0138,Unión,William Albarracín,26,,normal,ESPN
+2015-0138,Unión de Mar del Plata,Nicolas Ramirez,21,,normal,ESPN
+2015-0138,Unión de Mar del Plata,William Albarracín,26,,normal,ESPN
 2015-0138,Los Andes,Juan Segovia,35,,normal,ESPN
 2015-0138,Los Andes,Alejandro Noriega,51,,normal,ESPN
-2015-0138,Unión,Brian Visser,84,,normal,ESPN
+2015-0138,Unión de Mar del Plata,Brian Visser,84,,normal,ESPN
 2015-0139,Atlético Paraná,Nicolás Ledesma,20,,normal,ESPN
 2015-0139,Atlético Paraná,Diego Reynoso,32,,normal,ESPN
 2015-0139,Atlético Paraná,Enzo Noir,40,,normal,ESPN
@@ -13535,7 +13535,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0172,Gimnasia de Jujuy,Sergio Ojeda,84,,normal,ESPN
 2015-0173,Villa Dálmine,Dante Zúñiga,31,,normal,ESPN
 2015-0173,Sportivo Estudiantes,Roberto Moreira,90,4,normal,ESPN
-2015-0175,Unión,Sebastián Ezequiel Álvarez,48,,normal,ESPN
+2015-0175,Unión de Mar del Plata,Sebastián Ezequiel Álvarez,48,,normal,ESPN
 2015-0176,Sportivo Belgrano de San Francisco,Juan Manuel Aróstegui,2,,penalti,ESPN
 2015-0176,Sportivo Belgrano de San Francisco,Juan Manuel Aróstegui,14,,normal,ESPN
 2015-0176,Ferro Carril Oeste,Guillermo Verenetti,16,,normal,ESPN
@@ -13576,7 +13576,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0188,All Boys,Franco Olego,79,,normal,ESPN
 2015-0188,All Boys,Franco Olego,81,,normal,ESPN
 2015-0189,Gimnasia de Mendoza,Lucas Daniel Farías,33,,normal,ESPN
-2015-0190,Unión,Leonel Formaggioni,10,,normal,ESPN
+2015-0190,Unión de Mar del Plata,Leonel Formaggioni,10,,normal,ESPN
 2015-0190,Villa Dálmine,Ezequiel Cérica,49,,normal,ESPN
 2015-0190,Villa Dálmine,Renzo Peréz,58,,penalti,ESPN
 2015-0190,Villa Dálmine,Nazareno Solis,84,,normal,ESPN
@@ -13614,7 +13614,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0207,Patronato,Emiliano Fernández,90,2,contra,ESPN
 2015-0208,Guillermo Brown,Joaquín Susvielles,51,,normal,ESPN
 2015-0209,Atlético Tucumán,Leandro Díaz,12,,normal,ESPN
-2015-0209,Unión,Nahuel Santos,40,,normal,ESPN
+2015-0209,Unión de Mar del Plata,Nahuel Santos,40,,normal,ESPN
 2015-0210,Ferro Carril Oeste,Luis Salmerón,43,,penalti,ESPN
 2015-0212,All Boys,Maximiliano Pellegrino,65,,normal,ESPN
 2015-0212,All Boys,Joni López,81,,normal,ESPN
@@ -13622,7 +13622,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0213,Atlético Paraná,Fernando Benítez,23,,normal,ESPN
 2015-0213,Central Córdoba de Santiago del Estero,Héctor Desvaux,34,,normal,ESPN
 2015-0214,Los Andes,Diego Galeano,57,,normal,ESPN
-2015-0215,Unión,William Albarracín,15,,normal,ESPN
+2015-0215,Unión de Mar del Plata,William Albarracín,15,,normal,ESPN
 2015-0215,Guillermo Brown,Flavio Ciampichetti,70,,normal,ESPN
 2015-0216,Juventud Unida de Gualeguaychú,Neri Bandiera,59,,normal,ESPN
 2015-0216,Juventud Unida de Gualeguaychú,Cristian Fornillo,85,,normal,ESPN
@@ -13658,7 +13658,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0228,Los Andes,Alejandro Noriega,66,,normal,ESPN
 2015-0228,Los Andes,Alejandro Noriega,77,,penalti,ESPN
 2015-0229,Instituto,Jonatan Bauman,26,,normal,ESPN
-2015-0229,Unión,Orlando Caruso,51,,normal,ESPN
+2015-0229,Unión de Mar del Plata,Orlando Caruso,51,,normal,ESPN
 2015-0231,Gimnasia de Mendoza,Luciano Peinado,21,,normal,ESPN
 2015-0231,Villa Dálmine,Ezequiel Cérica,58,,normal,ESPN
 2015-0231,Villa Dálmine,Ezequiel Cérica,90,4,normal,ESPN
@@ -13670,7 +13670,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0236,Instituto,Gustavo Gotti,45,,normal,ESPN
 2015-0236,Instituto,Gustavo Gotti,73,,normal,ESPN
 2015-0236,Instituto,Pablo Magnin,87,,normal,ESPN
-2015-0237,Unión,Nicolas Ramirez,32,,normal,ESPN
+2015-0237,Unión de Mar del Plata,Nicolas Ramirez,32,,normal,ESPN
 2015-0240,Central Córdoba de Santiago del Estero,Marco Prieto,54,,normal,ESPN
 2015-0240,Villa Dálmine,Nazareno Solis,59,,normal,ESPN
 2015-0242,Guillermo Brown,Flavio Ciampichetti,17,,normal,ESPN
@@ -13693,11 +13693,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0247,Juventud Unida de Gualeguaychú,Fernando Zampedri,85,,normal,ESPN
 2015-0247,Juventud Unida de Gualeguaychú,Cristian Fornillo,89,,normal,ESPN
 2015-0248,All Boys,Franco Olego,32,,penalti,ESPN
-2015-0249,Unión,William Albarracín,14,,normal,ESPN
-2015-0249,Unión,Nicolás Castro,18,,normal,ESPN
+2015-0249,Unión de Mar del Plata,William Albarracín,14,,normal,ESPN
+2015-0249,Unión de Mar del Plata,Nicolás Castro,18,,normal,ESPN
 2015-0249,Chacarita Juniors,Jorge Achucarro,58,,normal,ESPN
-2015-0249,Unión,Nicolás Castro,65,,normal,ESPN
-2015-0249,Unión,Lucas De Francesco,90,2,normal,ESPN
+2015-0249,Unión de Mar del Plata,Nicolás Castro,65,,normal,ESPN
+2015-0249,Unión de Mar del Plata,Lucas De Francesco,90,2,normal,ESPN
 2015-0250,Villa Dálmine,Matías Nouet,14,,normal,ESPN
 2015-0250,Ferro Carril Oeste,Pablo Frontini,52,,normal,ESPN
 2015-0251,Sportivo Belgrano de San Francisco,Cristian Insaurralde,67,,normal,ESPN
@@ -13762,7 +13762,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0284,Douglas Haig,Juan Manuel Martinez Trejo,90,1,normal,ESPN
 2015-0285,Atlético Tucumán,Leandro González,79,,normal,ESPN
 2015-0285,Atlético Tucumán,Luis Ángel Rodríguez,86,,normal,ESPN
-2015-0286,Unión,William Albarracín,31,,normal,ESPN
+2015-0286,Unión de Mar del Plata,William Albarracín,31,,normal,ESPN
 2015-0286,Juventud Unida de Gualeguaychú,Fernando Zampedri,45,3,penalti,ESPN
 2015-0286,Juventud Unida de Gualeguaychú,Fernando Zampedri,51,,normal,ESPN
 2015-0287,Chacarita Juniors,Jorge Achucarro,52,,penalti,ESPN
@@ -13771,7 +13771,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0288,Los Andes,Alejandro Noriega,48,,penalti,ESPN
 2015-0288,Juventud Unida de Gualeguaychú,Matías Marchesini,78,,normal,ESPN
 2015-0289,Patronato,Walter Andrade,22,,normal,ESPN
-2015-0289,Unión,Emiliano Carrasco,86,,normal,ESPN
+2015-0289,Unión de Mar del Plata,Emiliano Carrasco,86,,normal,ESPN
 2015-0290,Ferro Carril Oeste,José Vizcarra,24,,normal,ESPN
 2015-0290,Ferro Carril Oeste,Israel Coll,90,3,normal,ESPN
 2015-0292,Atlético Paraná,Diego Reynoso,4,,normal,ESPN
@@ -13857,7 +13857,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0334,Ramón Santamarina,Martín Michel,90,1,normal,ESPN
 2015-0335,Guillermo Brown,Gastón Bottino,88,,normal,ESPN
 2015-0337,Sportivo Estudiantes,Mario Alberto Vallejo,44,,normal,ESPN
-2015-0337,Unión,Emmanuel Giménez,83,,normal,ESPN
+2015-0337,Unión de Mar del Plata,Emmanuel Giménez,83,,normal,ESPN
 2015-0338,Atlético Tucumán,Luis Ángel Rodríguez,39,,normal,ESPN
 2015-0338,Atlético Tucumán,Luis Ángel Rodríguez,68,,normal,ESPN
 2015-0338,Atlético Tucumán,Luis Ángel Rodríguez,90,3,normal,ESPN
@@ -13915,7 +13915,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0368,Chacarita Juniors,Facundo Melivillo,47,,normal,ESPN
 2015-0369,Ferro Carril Oeste,Luis Salmerón,52,,normal,ESPN
 2015-0369,Ferro Carril Oeste,Luis Salmerón,82,,normal,ESPN
-2015-0370,Unión,Nicolas Ramirez,46,,normal,ESPN
+2015-0370,Unión de Mar del Plata,Nicolas Ramirez,46,,normal,ESPN
 2015-0370,Los Andes,Alejandro Noriega,83,,penalti,ESPN
 2015-0371,Boca Unidos,Emanuel Dening,12,,normal,ESPN
 2015-0371,Boca Unidos,Nicolás Silva,25,,normal,ESPN
@@ -14040,7 +14040,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0431,Villa Dálmine,Nazareno Solis,90,4,normal,ESPN
 2015-0432,Atlético Tucumán,Leandro González,8,,normal,ESPN
 2015-0432,Atlético Tucumán,Luis Ángel Rodríguez,71,,penalti,ESPN
-2015-0432,Unión,Emmanuel Giménez,78,,normal,ESPN
+2015-0432,Unión de Mar del Plata,Emmanuel Giménez,78,,normal,ESPN
 2015-0433,Patronato,Diego Jara,49,,normal,ESPN
 2015-0435,Douglas Haig,Maximiliano Laso,19,,normal,ESPN
 2015-0435,Chacarita Juniors,Jorge Achucarro,27,,normal,ESPN
@@ -14090,8 +14090,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0456,Douglas Haig,Leandro Gioda,87,,normal,ESPN
 2015-0457,Gimnasia de Mendoza,Sergio Oga,6,,normal,ESPN
 2015-0458,Gimnasia de Jujuy,Milton Céliz,12,,normal,ESPN
-2015-0459,Unión,Emmanuel Giménez,4,,normal,ESPN
-2015-0459,Unión,Nicolas Ramirez,56,,normal,ESPN
+2015-0459,Unión de Mar del Plata,Emmanuel Giménez,4,,normal,ESPN
+2015-0459,Unión de Mar del Plata,Nicolas Ramirez,56,,normal,ESPN
 2015-0459,Instituto,Pablo Soda,72,,normal,ESPN
 2015-0459,Instituto,Sergio Rodriguez,75,,normal,ESPN
 2015-0460,Sportivo Belgrano de San Francisco,Claudio Guerra,44,,normal,ESPN
@@ -14795,8 +14795,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-17-0082,Independiente Rivadavia,Facundo Curuchet,90,6,normal,ESPN
 2016-17-0083,Atlético Paraná,Felipe Cadenazzi,36,,normal,ESPN
 2016-17-0083,Atlético Paraná,Jonathan Belforte,45,,normal,ESPN
-2016-17-0084,Nueva Chicago,Christian Gómez,27,,normal,ESPN
-2016-17-0084,Nueva Chicago,Alejandro Martinuccio,79,,normal,ESPN
+2016-17-0084,Nueva Chicago,Christian Gómez,34,,penalti,ESPN
+2016-17-0084,Nueva Chicago,Eduardo Melo,90,7,normal,ESPN
 2016-17-0085,Villa Dálmine,Ezequiel Cérica,46,,normal,ESPN
 2016-17-0085,San Martín de Tucumán,Diego Bucci,57,,normal,ESPN
 2016-17-0085,Villa Dálmine,Pablo Martín Ruiz,83,,normal,ESPN
@@ -14844,6 +14844,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-17-0102,San Martín de Tucumán,Víctor Soto,18,,contra,ESPN
 2016-17-0102,San Martín de Tucumán,Mauro Quiroga,29,,normal,ESPN
 2016-17-0102,Brown de Adrogué,Luciano Nieto,61,,normal,ESPN
+2016-17-0103,Independiente Rivadavia,Cristian Tarragona,8,,normal,ESPN
+2016-17-0103,Juventud Unida de Gualeguaychú,Gastón Ada,23,,normal,ESPN
 2016-17-0105,Villa Dálmine,Rubén Zamponi,3,,normal,ESPN
 2016-17-0105,Sportivo Estudiantes,Leonel Felice,53,,normal,ESPN
 2016-17-0106,Argentinos Juniors,Esteban Rueda,11,,normal,ESPN
@@ -14889,7 +14891,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-17-0123,Sportivo Estudiantes,Mario Alberto Vallejo,45,2,penalti,ESPN
 2016-17-0123,Sportivo Estudiantes,Marcelo Mosset,49,,normal,ESPN
 2016-17-0123,Brown de Adrogué,Facundo Lemmo,74,,normal,ESPN
-2016-17-0124,Instituto,Ramiro Fergonzi,15,,normal,ESPN
+2016-17-0124,Instituto,Paulo Rosales,4,,penalti,ESPN
 2016-17-0125,Douglas Haig,Sebastián Grazzini,62,,penalti,ESPN
 2016-17-0126,Gimnasia de Jujuy,Luis Vila,19,,normal,ESPN
 2016-17-0126,Independiente Rivadavia,Diego Cardozo,67,,normal,ESPN
@@ -15026,6 +15028,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-17-0186,Instituto,Gustavo Gotti,79,,normal,ESPN
 2016-17-0187,Los Andes,Andrés Vombergar,23,,normal,ESPN
 2016-17-0187,Nueva Chicago,Luciano Nequecaur,87,,normal,ESPN
+2016-17-0188,All Boys,Mauro Milano,24,,normal,ESPN
+2016-17-0188,All Boys,Walter Anibal Acevedo,70,,normal,ESPN
+2016-17-0188,All Boys,Maximiliano Salas,82,,normal,ESPN
+2016-17-0188,Brown de Adrogué,Cristian Chávez,90,,normal,ESPN
+2016-17-0188,All Boys,Maximiliano Salas,90,2,normal,ESPN
 2016-17-0189,Flandria,Ramiro Fergonzi,4,,normal,ESPN
 2016-17-0189,Chacarita Juniors,Elías Alderete,9,,normal,ESPN
 2016-17-0189,Flandria,Facundo Melivillo,10,,normal,ESPN
@@ -15033,8 +15040,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-17-0189,Chacarita Juniors,Jony,80,,normal,ESPN
 2016-17-0190,Douglas Haig,Juan Govea,51,,normal,ESPN
 2016-17-0190,Douglas Haig,Jorge Córdoba,71,,penalti,ESPN
+2016-17-0191,Gimnasia de Jujuy,Franco Peppino,45,3,normal,ESPN
 2016-17-0193,San Martín de Tucumán,Ramón Lentini,84,,normal,ESPN
 2016-17-0193,Ramón Santamarina,Jonathan Chávez,90,1,normal,ESPN
+2016-17-0194,Almagro,Brian Luciatti,79,,normal,ESPN
 2016-17-0195,Boca Unidos,Cristian Núñez,52,,normal,ESPN
 2016-17-0195,Sportivo Estudiantes,Daniel Quiroga,80,,normal,ESPN
 2016-17-0196,Instituto,Pablo De Miranda,2,,normal,ESPN
@@ -15064,7 +15073,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-17-0204,Instituto,Paulo Rosales,65,,penalti,ESPN
 2016-17-0206,San Martín de Tucumán,Ramón Lentini,28,,penalti,ESPN
 2016-17-0206,San Martín de Tucumán,Ramón Lentini,67,,normal,ESPN
-2016-17-0207,Independiente Rivadavia,Joaquín Quinteros,19,,normal,ESPN
+2016-17-0207,Independiente Rivadavia,Ignacio Irañeta,58,,normal,ESPN
 2016-17-0208,Juventud Unida de Gualeguaychú,Emiliano Hernán Capella,3,,normal,ESPN
 2016-17-0208,Chacarita Juniors,Rodrigo Salinas,19,,normal,ESPN
 2016-17-0208,Chacarita Juniors,Diego Rivero,37,,normal,ESPN
@@ -15205,6 +15214,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-17-0270,Ferro Carril Oeste,Gonzalo Castillejos,90,3,penalti,ESPN
 2016-17-0271,Sportivo Estudiantes,Alejo Distaulo,67,,normal,ESPN
 2016-17-0271,Nueva Chicago,Luciano Nequecaur,79,,normal,ESPN
+2016-17-0272,Villa Dálmine,Ezequiel Cérica,70,,normal,ESPN
+2016-17-0272,Villa Dálmine,Lucas Favalli,81,,penalti,ESPN
 2016-17-0273,San Martín de Tucumán,Ramón Lentini,35,,normal,ESPN
 2016-17-0273,Instituto,Gustavo Gotti,58,,penalti,ESPN
 2016-17-0276,Chacarita Juniors,Rodrigo Salinas,31,,penalti,ESPN
@@ -17267,6 +17278,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0166,Deportivo Morón,Mauricio Alonso,86,,normal,ESPN
 2019-20-0168,Agropecuario,Mariano Miño,12,,normal,ESPN
 2019-20-0168,Agropecuario,Martín Nicolás Comachi,50,,normal,ESPN
+2019-20-0170,Atlético Rafaela,Alan Bonansea,45,,normal,ESPN
+2019-20-0170,Brown de Adrogué,Alberto Stegman,82,,normal,ESPN
 2019-20-0172,Villa Dálmine,Catriel Sánchez,21,,normal,ESPN
 2019-20-0172,Villa Dálmine,Marcos Arturia,77,,normal,ESPN
 2019-20-0174,Quilmes,David Drocco,14,,normal,ESPN
@@ -17287,10 +17300,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0179,Gimnasia de Jujuy,Gonzalo Castillejos,24,,normal,ESPN
 2019-20-0179,Chacarita Juniors,Brian Mieres,47,,normal,ESPN
 2019-20-0179,Gimnasia de Jujuy,Rodrigo Córdoba,85,,normal,ESPN
+2019-20-0180,Brown de Adrogué,Tomás Molina,77,,normal,ESPN
+2019-20-0180,Brown de Adrogué,Luciano Nieto,83,,normal,ESPN
+2019-20-0180,Brown de Adrogué,Luciano Nieto,90,4,normal,ESPN
 2019-20-0181,San Martín de Tucumán,Luciano Pons,90,5,normal,ESPN
 2019-20-0182,Gimnasia de Mendoza,Leandro Aguirre,42,,penalti,ESPN
 2019-20-0183,Deportivo Riestra,Esteban Pipino,74,,normal,ESPN
 2019-20-0184,Quilmes,Martín Prost,53,,normal,ESPN
+2019-20-0185,Gimnasia de Jujuy,Rodrigo Córdoba,38,,normal,ESPN
 2019-20-0186,Ramón Santamarina,Fernando Telechea,37,,normal,ESPN
 2019-20-0186,Ramón Santamarina,Valentin Depietri,54,,normal,ESPN
 2019-20-0186,Ramón Santamarina,Martín Michel,73,,normal,ESPN
@@ -17312,6 +17329,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0196,Instituto,Mateo Bajamich,45,3,normal,ESPN
 2019-20-0198,San Martín de Tucumán,Luciano Pons,34,,normal,ESPN
 2019-20-0198,San Martín de Tucumán,Pier Barrios,48,,normal,ESPN
+2019-20-0200,Brown de Adrogué,Tomás Molina,10,,normal,ESPN
+2019-20-0200,Ramón Santamarina,Martín Michel,32,,normal,ESPN
+2019-20-0200,Ramón Santamarina,Osvaldo Barsottini,90,1,normal,ESPN
+2019-20-0201,Instituto,Mateo Bajamich,45,1,normal,ESPN
+2019-20-0201,Instituto,Mateo Bajamich,86,,normal,ESPN
+2019-20-0201,Instituto,Rodrigo Garro,90,1,normal,ESPN
 2019-20-0202,Defensores de Belgrano,Nicolás Benegas,18,,normal,ESPN
 2019-20-0202,Gimnasia de Jujuy,Ignacio Sanabria,26,,normal,ESPN
 2019-20-0202,Gimnasia de Jujuy,Gonzalo Castillejos,44,,normal,ESPN
@@ -17338,6 +17361,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0212,Villa Dálmine,Catriel Sánchez,35,,penalti,ESPN
 2019-20-0212,Villa Dálmine,Fabricio Brener,37,,normal,ESPN
 2019-20-0212,Villa Dálmine,Fabricio Brener,71,,normal,ESPN
+2019-20-0213,San Martín de Tucumán,Luciano Pons,31,,normal,ESPN
+2019-20-0213,San Martín de Tucumán,Luciano Pons,45,3,penalti,ESPN
 2019-20-0214,Gimnasia de Mendoza,Ignacio Morales,36,,normal,ESPN
 2019-20-0214,Sarmiento,Sergio Quiroga,58,,normal,ESPN
 2019-20-0214,Sarmiento,Ariel Cólzera,60,,normal,ESPN
@@ -17358,6 +17383,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0221,Deportivo Riestra,Maximiliano Brito,62,,penalti,ESPN
 2019-20-0221,Sarmiento,Pablo Magnin,87,,penalti,ESPN
 2019-20-0221,Sarmiento,Sergio Quiroga,90,,normal,ESPN
+2019-20-0222,Almagro,Juan Martínez,64,,normal,ESPN
+2019-20-0222,Brown de Adrogué,Matias Linas,90,,normal,ESPN
 2019-20-0224,San Martín de Tucumán,Nicolás Castro,27,,normal,ESPN
 2019-20-0225,Instituto,Mateo Bajamich,36,,normal,ESPN
 2019-20-0225,Quilmes,Leandro González,47,,normal,ESPN
@@ -17367,6 +17394,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0226,Sarmiento,Pablo Magnin,74,,normal,ESPN
 2019-20-0226,Sarmiento,Claudio Pombo,90,,normal,ESPN
 2019-20-0226,Sarmiento,Fabio Vázquez,90,2,normal,ESPN
+2019-20-0227,Villa Dálmine,Catriel Sánchez,20,,penalti,ESPN
+2019-20-0227,Brown de Adrogué,Tomás Molina,26,,normal,ESPN
+2019-20-0227,Brown de Adrogué,Ariel Kippes,52,,normal,ESPN
 2019-20-0230,Ramón Santamarina,Osvaldo Barsottini,71,,normal,ESPN
 2019-20-0230,Atlético Rafaela,Franco Racca,90,5,normal,ESPN
 2019-20-0232,Tigre,Ezequiel Rodríguez,49,,normal,ESPN
@@ -17374,6 +17404,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0232,Tigre,Diego Morales,63,,normal,ESPN
 2019-20-0233,All Boys,Facundo Callejo,27,,normal,ESPN
 2019-20-0233,Ramón Santamarina,Osvaldo Barsottini,43,,normal,ESPN
+2019-20-0234,Brown de Adrogué,Tomás Molina,3,,normal,ESPN
+2019-20-0234,Sarmiento,Pablo Magnin,45,1,penalti,ESPN
 2019-20-0235,Gimnasia de Mendoza,Leandro Aguirre,26,,normal,ESPN
 2019-20-0235,Gimnasia de Mendoza,Gonzalo Berterame,90,4,normal,ESPN
 2019-20-0236,Instituto,Damián Arce,17,,penalti,ESPN
@@ -17402,12 +17434,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0245,All Boys,Facundo Parra,10,,normal,ESPN
 2019-20-0245,Instituto,Damián Arce,41,,normal,ESPN
 2019-20-0246,Chacarita Juniors,Renzo Vera,73,,contra,ESPN
+2019-20-0248,Deportivo Riestra,Gonzalo Bravo,44,,penalti,ESPN
 2019-20-0249,Atlético Rafaela,Ignacio Liporace,14,,normal,ESPN
 2019-20-0249,Atlético Rafaela,Leonardo Acosta,50,,normal,ESPN
 2019-20-0249,Atlético Rafaela,Alan Bonansea,62,,normal,ESPN
 2019-20-0249,Almagro,Agustín Coscia,84,,normal,ESPN
 2019-20-0250,San Martín de Tucumán,Luciano Pons,17,,penalti,ESPN
 2019-20-0250,All Boys,Facundo Cardozo,68,,normal,ESPN
+2019-20-0251,Chacarita Juniors,Lucas Cano,64,,penalti,ESPN
 2019-20-0252,Gimnasia de Mendoza,Gonzalo Berterame,60,,normal,ESPN
 2019-20-0253,Villa Dálmine,Alan Marcel Picazzo,7,,normal,ESPN
 2019-20-0253,Quilmes,Facundo Bruera,17,,normal,ESPN
@@ -17425,6 +17459,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0258,Almagro,Juan Martínez,1,,normal,ESPN
 2019-20-0260,Instituto,Mateo Bajamich,47,,normal,ESPN
 2019-20-0260,Instituto,Mateo Bajamich,64,,normal,ESPN
+2019-20-0261,Gimnasia de Mendoza,Gonzalo Damian Marronkle,40,,normal,ESPN
+2019-20-0261,Brown de Adrogué,Tomás Molina,53,,normal,ESPN
 2019-20-0262,San Martín de Tucumán,Luciano Pons,73,,normal,ESPN
 2019-20-0262,San Martín de Tucumán,Emiliano Amor,80,,normal,ESPN
 2019-20-0263,Tigre,Emanuel Dening,6,,normal,ESPN
@@ -17441,12 +17477,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0270,Gimnasia de Mendoza,Ignacio González,56,,normal,ESPN
 2019-20-0270,Gimnasia de Mendoza,Gastón Yabalé,79,,contra,ESPN
 2019-20-0270,Instituto,Facundo Aguero,89,,normal,ESPN
+2019-20-0271,Tigre,Carlos Luna,18,,penalti,ESPN
+2019-20-0271,Brown de Adrogué,Luciano Nieto,52,,normal,ESPN
+2019-20-0271,Brown de Adrogué,Nahuel Rodríguez,76,,normal,ESPN
 2019-20-0272,San Martín de Tucumán,Emiliano Amor,26,,normal,ESPN
 2019-20-0272,San Martín de Tucumán,Brian Luciatti,43,,normal,ESPN
 2019-20-0272,Ramón Santamarina,Mariano González,55,,normal,ESPN
 2019-20-0272,San Martín de Tucumán,Lucas Diarte,74,,normal,ESPN
 2019-20-0273,Sarmiento,Fernando Núñez,52,,normal,ESPN
 2019-20-0275,Almagro,Nahuel Basualdo,73,,normal,ESPN
+2019-20-0276,Deportivo Riestra,Maximiliano Brito,52,,normal,ESPN
 2019-20-0277,Instituto,Facundo Silva,47,,normal,ESPN
 2019-20-0277,San Martín de Tucumán,Ignacio Arce,90,4,normal,ESPN
 2019-20-0278,Gimnasia de Jujuy,Gonzalo Castillejos,47,,normal,ESPN
@@ -17461,6 +17501,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0283,Defensores de Belgrano,Marcos Giménez,30,,normal,ESPN
 2019-20-0283,Tigre,Emanuel Dening,45,,penalti,ESPN
 2019-20-0283,Defensores de Belgrano,Nicolás Benegas,59,,normal,ESPN
+2019-20-0284,Instituto,Facundo Silva,23,,normal,ESPN
+2019-20-0284,Instituto,Mateo Bajamich,29,,normal,ESPN
+2019-20-0284,Almagro,Romiro Arias,72,,normal,ESPN
 2019-20-0285,Atlético Rafaela,Ijiel Protti,58,,normal,ESPN
 2019-20-0285,Atlético Rafaela,Reinaldo Alderete,59,,normal,ESPN
 2019-20-0286,San Martín de Tucumán,Claudio Mosca,43,,normal,ESPN
@@ -17469,6 +17512,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0287,Ramón Santamarina,Matías Kabalin,35,,normal,ESPN
 2019-20-0287,Villa Dálmine,Brian Orosco,80,,normal,ESPN
 2019-20-0287,Ramón Santamarina,Patricio Boolsen,87,,normal,ESPN
+2019-20-0288,Quilmes,Leandro González,4,,normal,ESPN
+2019-20-0288,Brown de Adrogué,Nahuel Rodríguez,71,,normal,ESPN
+2019-20-0289,Atlético Rafaela,Leonardo Acosta,21,,normal,ESPN
+2019-20-0289,Atlético Rafaela,Ijiel Protti,80,,normal,ESPN
 2019-20-0290,Deportivo Riestra,Gonzalo Bravo,39,,normal,ESPN
 2019-20-0291,Quilmes,Leandro González,1,,normal,ESPN
 2019-20-0291,Quilmes,Justo Giani,65,,normal,ESPN
@@ -17483,6 +17530,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0295,Villa Dálmine,Álvaro Veliez,90,,normal,ESPN
 2019-20-0296,Sarmiento,Pablo Magnin,61,,normal,ESPN
 2019-20-0296,Ramón Santamarina,Thiago Beltran,85,,normal,ESPN
+2019-20-0297,All Boys,Brian Sarmiento,10,,normal,ESPN
+2019-20-0297,Brown de Adrogué,Ignacio Boggino,13,,normal,ESPN
+2019-20-0297,Brown de Adrogué,Felipe Cadenazzi,82,,penalti,ESPN
 2019-20-0299,Defensores de Belgrano,Nicolás Benegas,16,,normal,ESPN
 2019-20-0299,Defensores de Belgrano,Nicolás Benegas,40,,normal,ESPN
 2019-20-0300,Tigre,Emanuel Dening,31,,penalti,ESPN
@@ -17499,6 +17549,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0305,Defensores de Belgrano,Leandro Martínez,45,2,normal,ESPN
 2019-20-0305,Defensores de Belgrano,Juan Manuel Olivares,47,,normal,ESPN
 2019-20-0305,Defensores de Belgrano,Luciano Goux,54,,normal,ESPN
+2019-20-0306,Brown de Adrogué,Ignacio Boggino,41,,normal,ESPN
+2019-20-0306,Gimnasia de Jujuy,Gonzalo Castillejos,54,,normal,ESPN
 2019-20-0307,All Boys,Facundo Parra,32,,normal,ESPN
 2019-20-0307,Tigre,Lucas Rodríguez,45,5,normal,ESPN
 2019-20-0307,All Boys,Facundo Parra,77,,penalti,ESPN
@@ -17538,12 +17590,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0325,Chacarita Juniors,Adrián Torres,90,3,normal,ESPN
 2019-20-0326,Deportivo Riestra,Daniel Silvani,34,,normal,ESPN
 2019-20-0326,Deportivo Riestra,Daniel Silvani,84,,normal,ESPN
+2019-20-0327,Brown de Adrogué,Felipe Cadenazzi,77,,normal,ESPN
+2019-20-0327,Instituto,Facundo Silva,90,2,normal,ESPN
 2019-20-0328,All Boys,Milton Céliz,36,,normal,ESPN
 2019-20-0328,Atlético Rafaela,Ijiel Protti,54,,normal,ESPN
 2019-20-0328,All Boys,Marco Iacobellis,59,,normal,ESPN
 2019-20-0328,Atlético Rafaela,Júnior Mendieta,63,,normal,ESPN
 2019-20-0328,Atlético Rafaela,Stefano Brundo,78,,normal,ESPN
 2019-20-0329,Defensores de Belgrano,Osvaldo Barsottini,6,,contra,ESPN
+2019-20-0330,Brown de Adrogué,Santiago Echeverría,61,,normal,ESPN
 2019-20-0331,Instituto,Facundo Erpen,24,,normal,ESPN
 2019-20-0331,Instituto,Mateo Bajamich,28,,normal,ESPN
 2019-20-0331,Instituto,Martín Pino,52,,normal,ESPN
@@ -17665,6 +17720,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0048,Defensores de Belgrano,Leandro Martínez,47,,normal,ESPN
 2020-0049,Sarmiento,Gabriel Graciani,27,,normal,ESPN
 2020-0049,Tigre,Diego Becker,60,,normal,ESPN
+2020-0050,Defensores de Belgrano,Ezequiel Aguirre,28,,normal,ESPN
+2020-0050,Defensores de Belgrano,Fernando Piñero,49,,contra,ESPN
 2020-0052,Villa Dálmine,Valentín Umeres,14,,normal,ESPN
 2020-0052,Gimnasia de Mendoza,Marcos Gelabert,47,,normal,ESPN
 2020-0054,San Martín de Tucumán,Lucas Diarte,4,,penalti,ESPN
@@ -17691,14 +17748,30 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0062,Alvarado,Marcos Astina,55,,normal,ESPN
 2020-0062,Nueva Chicago,Eduardo Melo,81,,normal,ESPN
 2020-0062,Nueva Chicago,Facundo Castillón,90,,normal,ESPN
+2020-0064,Guillermo Brown,Ezequiel Cérica,16,,contra,ESPN
+2020-0064,Guillermo Brown,Julián Bonetto,33,,penalti,ESPN
+2020-0064,Mitre de Santiago del Estero,Ezequiel Cérica,53,,normal,ESPN
+2020-0064,Guillermo Brown,Khalil Caraballo,74,,penalti,ESPN
+2020-0064,Guillermo Brown,Julián Bonetto,75,,normal,ESPN
+2020-0064,Mitre de Santiago del Estero,Israel Roldán,90,2,normal,ESPN
 2020-0065,San Martín de San Juan,Maximiliano González,45,3,normal,ESPN
 2020-0066,Barracas Central,Nicolas Trecco,90,5,normal,ESPN
+2020-0068,Mitre de Santiago del Estero,Rubén Zamponi,45,1,normal,ESPN
+2020-0068,Nueva Chicago,Sebastián Matos,90,3,normal,ESPN
 2020-0069,Barracas Central,Carlos Arce,35,,normal,ESPN
 2020-0070,Nueva Chicago,Sebastián Matos,2,,normal,ESPN
 2020-0070,Independiente Rivadavia,Matías Viguet,72,,normal,ESPN
 2020-0070,Independiente Rivadavia,Juan Amieva,90,1,normal,ESPN
 2020-0071,Belgrano,Gervasio Núñez,40,,normal,ESPN
+2020-0072,Mitre de Santiago del Estero,Ezequiel Cérica,80,,normal,ESPN
+2020-0072,San Martín de San Juan,Matías Giménez,83,,normal,ESPN
 2020-0075,San Martín de San Juan,Matías Giménez,90,3,normal,ESPN
+2020-0076,Mitre de Santiago del Estero,José Torres,3,,normal,ESPN
+2020-0076,Alvarado,Marcos Astina,34,,normal,ESPN
+2020-0076,Alvarado,Marcos Astina,50,,normal,ESPN
+2020-0076,Mitre de Santiago del Estero,Saul Toloza,64,,normal,ESPN
+2020-0077,Mitre de Santiago del Estero,Rodrigo Sayavedra,40,,normal,ESPN
+2020-0077,Barracas Central,Nicolas Trecco,54,,normal,ESPN
 2020-0079,Guillermo Brown,Elvis Bahamonde,35,,normal,ESPN
 2020-0079,Nueva Chicago,Diego Martínez,59,,normal,ESPN
 2020-0080,Alvarado,Robertino Giacomini,48,,normal,ESPN
@@ -17710,6 +17783,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0081,Belgrano,Pablo Vegetti,90,2,normal,ESPN
 2020-0082,Nueva Chicago,Alexis Vázquez,63,,normal,ESPN
 2020-0083,San Martín de San Juan,Alejandro Molina,85,,normal,ESPN
+2020-0084,Mitre de Santiago del Estero,Rubén Zamponi,44,,normal,ESPN
 2020-0086,Almagro,Brian Nicolas Ferreyra,86,,normal,ESPN
 2020-0087,Ramón Santamarina,Valentin Depietri,6,,normal,ESPN
 2020-0088,Instituto,Mateo Bajamich,4,,normal,ESPN
@@ -17723,18 +17797,25 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0092,Gimnasia de Jujuy,Martín Guedes,73,,normal,ESPN
 2020-0092,Quilmes,Rodrigo Moreira,90,4,normal,ESPN
 2020-0093,Quilmes,Francisco Ilarregui,35,,normal,ESPN
+2020-0094,Instituto,Facundo Erpen,8,,normal,ESPN
+2020-0094,Brown de Adrogué,Nicolás Sánchez,18,,normal,ESPN
 2020-0095,Gimnasia de Jujuy,Ivan Ortigoza,18,,normal,ESPN
 2020-0095,Gimnasia de Jujuy,Martín Guedes,62,,penalti,ESPN
 2020-0096,Ramón Santamarina,Martín Michel,19,,penalti,ESPN
 2020-0096,Ramón Santamarina,Martín Michel,34,,normal,ESPN
 2020-0096,Ramón Santamarina,Matías Donato,60,,normal,ESPN
 2020-0096,Chacarita Juniors,Alexis Vega,70,,normal,ESPN
+2020-0097,Almagro,Walter Rueda,11,,normal,ESPN
 2020-0098,Gimnasia de Jujuy,Gastón Yabalé,67,,normal,ESPN
 2020-0100,Instituto,Damián Arce,6,,normal,ESPN
 2020-0100,Instituto,Damián Arce,52,,normal,ESPN
 2020-0100,Ramón Santamarina,Valentin Depietri,53,,normal,ESPN
 2020-0100,Instituto,Gustavo Villarruel,56,,normal,ESPN
 2020-0100,Ramón Santamarina,Mariano González,57,,normal,ESPN
+2020-0103,Ramón Santamarina,Martín Michel,35,,penalti,ESPN
+2020-0103,Brown de Adrogué,Nicolás Sánchez,77,,penalti,ESPN
+2020-0103,Brown de Adrogué,Mateo Acosta,85,,normal,ESPN
+2020-0103,Brown de Adrogué,Matías Sproat,88,,normal,ESPN
 2020-0104,Quilmes,Mariano Pavone,8,,normal,ESPN
 2020-0104,Quilmes,Jonatan Bauman,16,,normal,ESPN
 2020-0104,Quilmes,Mariano Pavone,50,,normal,ESPN
@@ -17742,6 +17823,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0104,Chacarita Juniors,Juan Ignacio Baiardino,82,,normal,ESPN
 2020-0105,Ramón Santamarina,Mariano González,26,,normal,ESPN
 2020-0105,Ramón Santamarina,Valentin Depietri,88,,normal,ESPN
+2020-0106,Gimnasia de Jujuy,Ivan Ortigoza,3,,normal,ESPN
+2020-0106,Brown de Adrogué,Facundo Bruera,13,,normal,ESPN
+2020-0106,Brown de Adrogué,Mateo Acosta,79,,normal,ESPN
 2020-0108,Quilmes,Jonatan Bauman,32,,normal,ESPN
 2020-0108,Instituto,Gonzalo Castillejos,84,,normal,ESPN
 2020-0108,Instituto,Alexis Cuello,90,1,normal,ESPN
@@ -17751,6 +17835,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0110,All Boys,Milton Céliz,67,,normal,ESPN
 2020-0110,All Boys,Pablo Lucero,83,,normal,ESPN
 2020-0110,Instituto,Martín Pino,85,,normal,ESPN
+2020-0111,Quilmes,Francisco Ilarregui,12,,normal,ESPN
 2020-0112,Gimnasia de Jujuy,Matias Palavecino,3,,normal,ESPN
 2020-0112,Gimnasia de Jujuy,Ivan Ortigoza,59,,normal,ESPN
 2020-0112,Ramón Santamarina,Gonzalo Gómez,90,2,contra,ESPN
@@ -18371,6 +18456,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0278,Ramón Santamarina,Martín Michel,28,,normal,ESPN
 2021-0278,Gimnasia de Jujuy,Diego Lopez,67,,normal,ESPN
 2021-0278,Ramón Santamarina,Valentin Depietri,86,,normal,ESPN
+2021-0279,Brown de Adrogué,Facundo Bruera,48,,normal,ESPN
 2021-0280,Güemes,Claudio Vega,46,,normal,ESPN
 2021-0280,Güemes,Javier Mauricio Bayk,64,,normal,ESPN
 2021-0281,Tristán Suárez,Joaquín Molina,41,,penalti,ESPN
@@ -18387,6 +18473,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0286,Güemes,Javier Mauricio Bayk,3,,normal,ESPN
 2021-0286,Güemes,David Romero,15,,normal,ESPN
 2021-0286,Tristán Suárez,Gabriel Tomassini,90,2,normal,ESPN
+2021-0288,Brown de Adrogué,Patricio Vidal,54,,normal,ESPN
+2021-0288,All Boys,Milton Céliz,78,,normal,ESPN
 2021-0290,San Telmo,Damián Toledo,2,,normal,ESPN
 2021-0290,Independiente Rivadavia,Diego Cardozo,23,,normal,ESPN
 2021-0290,San Telmo,Ramiro Lopez,28,,normal,ESPN
@@ -18408,10 +18496,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0297,Independiente Rivadavia,Luciano Sánchez,15,,normal,ESPN
 2021-0297,Defensores de Belgrano,Luciano Goux,19,,normal,ESPN
 2021-0297,Independiente Rivadavia,Diego Cardozo,21,,normal,ESPN
+2021-0298,Brown de Adrogué,Facundo Bruera,59,,normal,ESPN
+2021-0298,Brown de Adrogué,Facundo Bruera,81,,normal,ESPN
+2021-0298,San Martín de San Juan,Cristian Sánchez,87,,normal,ESPN
 2021-0299,Deportivo Morón,Gaston González,32,,penalti,ESPN
 2021-0301,Barracas Central,Bruno Cabrera,14,,normal,ESPN
 2021-0301,Barracas Central,Lucas Colitto,25,,penalti,ESPN
 2021-0301,Almagro,Nicolás Servetto,27,,normal,ESPN
+2021-0302,Brown de Adrogué,Mateo Acosta,43,,normal,ESPN
+2021-0302,Brown de Adrogué,Mateo Acosta,60,,normal,ESPN
 2021-0303,Gimnasia de Jujuy,Leandro González,2,,normal,ESPN
 2021-0303,Gimnasia de Jujuy,Facundo Suárez,65,,normal,ESPN
 2021-0304,All Boys,Gastón Díaz,28,,normal,ESPN
@@ -18433,6 +18526,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0313,Güemes,Nicolás Juárez,33,,normal,ESPN
 2021-0313,Güemes,Javier Mauricio Bayk,35,,normal,ESPN
 2021-0313,Güemes,Claudio Vega,72,,normal,ESPN
+2021-0314,San Telmo,Damián Toledo,19,,penalti,ESPN
+2021-0314,San Telmo,Ricardo Ramírez,25,,normal,ESPN
+2021-0314,Brown de Adrogué,Mateo Acosta,82,,normal,ESPN
 2021-0315,Deportivo Morón,Alan Salvador,11,,normal,ESPN
 2021-0315,Deportivo Morón,Tobías Zarate,55,,normal,ESPN
 2021-0315,Instituto,Joaquin Mateo,58,,normal,ESPN
@@ -18440,6 +18536,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0316,Independiente Rivadavia,Paolo Impini,15,,normal,ESPN
 2021-0316,Independiente Rivadavia,Facundo Fabello,71,,normal,ESPN
 2021-0318,Barracas Central,Germán Estigarribia,28,,normal,ESPN
+2021-0319,Defensores de Belgrano,Silvio Martínez,46,,normal,ESPN
+2021-0319,Defensores de Belgrano,Luis López,56,,normal,ESPN
+2021-0319,Defensores de Belgrano,Juan Manuel Olivares,79,,normal,ESPN
 2021-0320,Gimnasia de Jujuy,Facundo Suárez,2,,normal,ESPN
 2021-0320,Gimnasia de Jujuy,Francisco Gatti,86,,penalti,ESPN
 2021-0322,Ferro Carril Oeste,David Gallardo,14,,normal,ESPN
@@ -18479,6 +18578,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0335,Deportivo Morón,Cristian Paz,69,,normal,ESPN
 2021-0335,Independiente Rivadavia,Matias Quiroga,78,,normal,ESPN
 2021-0335,Independiente Rivadavia,Daniel Imperiale,90,5,normal,ESPN
+2021-0336,Brown de Adrogué,Mateo Acosta,14,,normal,ESPN
+2021-0336,Brown de Adrogué,Facundo Bruera,84,,normal,ESPN
 2021-0337,Gimnasia de Jujuy,Facundo Suárez,24,,normal,ESPN
 2021-0337,Gimnasia de Jujuy,Álvaro Cazula,29,,normal,ESPN
 2021-0337,Instituto,Álvaro Cazula,38,,contra,ESPN
@@ -18510,6 +18611,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0349,Gimnasia de Jujuy,Leandro González,41,,normal,ESPN
 2021-0349,Gimnasia de Jujuy,Facundo Suárez,55,,normal,ESPN
 2021-0349,Barracas Central,Facundo Stáble,77,,normal,ESPN
+2021-0350,Güemes,David Romero,43,,normal,ESPN
+2021-0350,Brown de Adrogué,Matías Sproat,90,,normal,ESPN
 2021-0351,San Martín de San Juan,Ivo Costantino,87,,normal,ESPN
 2021-0352,Ramón Santamarina,Thiago Beltran,9,,normal,ESPN
 2021-0352,Ramón Santamarina,Matías Kabalin,56,,normal,ESPN
@@ -18519,6 +18622,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0354,Tristán Suárez,Braian Miranda,83,,normal,ESPN
 2021-0355,Instituto,Rodrigo Garro,18,,normal,ESPN
 2021-0355,Barracas Central,Iván Tapia,37,,penalti,ESPN
+2021-0356,Deportivo Morón,Tobías Zarate,34,,normal,ESPN
 2021-0357,Güemes,Claudio Vega,24,,normal,ESPN
 2021-0357,San Martín de San Juan,Matías Giménez,53,,normal,ESPN
 2021-0357,Güemes,Claudio Vega,90,,normal,ESPN
@@ -18539,7 +18643,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0368,Defensores de Belgrano,Silvio Martínez,53,,normal,ESPN
 2021-0368,Defensores de Belgrano,Elías Borrego,64,,normal,ESPN
 2021-0370,Almagro,Nicolás Servetto,24,,normal,ESPN
+2021-0371,Ferro Carril Oeste,Brian Fernandez,63,,normal,ESPN
 2021-0372,Instituto,Rodrigo Mazur,2,,normal,ESPN
+2021-0373,Tristán Suárez,Ezequiel Vicente Melillo,32,,normal,ESPN
+2021-0373,Brown de Adrogué,Nicolás Arrechea,63,,normal,ESPN
+2021-0373,Brown de Adrogué,Matías Noble,90,,normal,ESPN
 2021-0374,Defensores de Belgrano,Luis López,58,,normal,ESPN
 2021-0375,San Martín de San Juan,Francisco Álvarez,39,,normal,ESPN
 2021-0375,Ferro Carril Oeste,Brian Fernandez,69,,normal,ESPN
@@ -18582,12 +18690,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0395,Ramón Santamarina,Joel Juárez,21,,normal,ESPN
 2021-0395,Güemes,Federico Boasso,34,,normal,ESPN
 2021-0395,Güemes,David Romero,37,,normal,ESPN
+2021-0396,Brown de Adrogué,Patricio Vidal,83,,normal,ESPN
+2021-0396,Brown de Adrogué,Patricio Vidal,90,1,normal,ESPN
 2021-0397,Deportivo Morón,Tobías Zarate,54,,normal,ESPN
 2021-0397,Deportivo Morón,Luciano Guaycochea,86,,normal,ESPN
 2021-0398,San Martín de San Juan,Matías Giménez,60,,normal,ESPN
 2021-0398,San Martín de San Juan,Ezequiel Rescaldani,69,,penalti,ESPN
 2021-0398,Gimnasia de Jujuy,Facundo Suárez,90,,normal,ESPN
 2021-0398,Gimnasia de Jujuy,Facundo Suárez,90,5,normal,ESPN
+2021-0399,Brown de Adrogué,Facundo Bruera,5,,normal,ESPN
+2021-0399,Barracas Central,Germán Estigarribia,25,,normal,ESPN
 2021-0400,Tristán Suárez,Alexis Dominguez,73,,normal,ESPN
 2021-0400,San Telmo,Ramiro Lopez,85,,penalti,ESPN
 2021-0401,Atlético Rafaela,Claudio Bieler,21,,normal,ESPN
@@ -18603,6 +18715,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0406,San Martín de San Juan,Matías Giménez,78,,normal,ESPN
 2021-0406,Instituto,Leonardo Ferreyra,90,5,normal,ESPN
 2021-0407,Gimnasia de Jujuy,Ivan Ortigoza,17,,normal,ESPN
+2021-0408,Independiente Rivadavia,Matias Quiroga,57,,normal,ESPN
+2021-0408,Brown de Adrogué,Matías Sproat,81,,penalti,ESPN
 2021-0409,Tristán Suárez,Nicolás Pantaleone,7,,normal,ESPN
 2021-0409,Tristán Suárez,Nicolás Pantaleone,14,,normal,ESPN
 2021-0409,Defensores de Belgrano,Silvio Martínez,19,,normal,ESPN
@@ -18635,6 +18749,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0420,Tristán Suárez,Alexis Dominguez,60,,normal,ESPN
 2021-0421,San Martín de San Juan,Pablo Martín Ruiz,64,,normal,ESPN
 2021-0421,Independiente Rivadavia,Diego Cardozo,87,,normal,ESPN
+2021-0422,Atlético Rafaela,Claudio Bieler,29,,normal,ESPN
+2021-0422,Atlético Rafaela,Juan Cruz Esquivel,71,,normal,ESPN
 2021-0423,Güemes,Federico Boasso,57,,penalti,ESPN
 2021-0423,Güemes,Diego Diellos,63,,normal,ESPN
 2021-0424,Almagro,Nahuel Basualdo,11,,normal,ESPN
@@ -18655,11 +18771,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0430,Güemes,Diego Diellos,61,,normal,ESPN
 2021-0431,Villa Dálmine,Juan Franzoni,4,,normal,ESPN
 2021-0431,Independiente Rivadavia,Félix Banega,33,,normal,ESPN
+2021-0432,Brown de Adrogué,Matías Sproat,38,,penalti,ESPN
+2021-0432,Brown de Adrogué,Nicolás Sánchez,63,,normal,ESPN
+2021-0432,Brown de Adrogué,Mateo Acosta,81,,normal,ESPN
 2021-0433,Deportivo Morón,Tobías Zarate,44,,normal,ESPN
 2021-0433,Deportivo Morón,Gaston González,60,,normal,ESPN
 2021-0433,Deportivo Morón,Franco Verón,66,,normal,ESPN
 2021-0434,Defensores de Belgrano,Juan Manuel Olivares,62,,normal,ESPN
 2021-0434,Defensores de Belgrano,Juan Manuel Olivares,90,2,normal,ESPN
+2021-0435,Brown de Adrogué,Mateo Acosta,67,,normal,ESPN
+2021-0435,All Boys,Miqueas Gonzalez,89,,normal,ESPN
 2021-0438,Villa Dálmine,Lautaro Díaz,68,,normal,ESPN
 2021-0440,San Telmo,Franco Godoy,35,,contra,ESPN
 2021-0441,Deportivo Morón,Alan Schönfeld,9,,normal,ESPN
@@ -18671,6 +18792,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0444,Atlético Rafaela,Claudio Bieler,24,,normal,ESPN
 2021-0444,San Telmo,Agustín Grinovero,29,,contra,ESPN
 2021-0444,San Telmo,Lucas Arce,55,,normal,ESPN
+2021-0445,Brown de Adrogué,Matías Sproat,15,,normal,ESPN
 2021-0446,Gimnasia de Jujuy,Leandro González,1,,normal,ESPN
 2021-0446,Güemes,Agustín Politano,90,9,normal,ESPN
 2021-0447,Tristán Suárez,Braian Miranda,58,,normal,ESPN
@@ -18696,10 +18818,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0457,Barracas Central,Juan Manuel Vazquez,52,,normal,ESPN
 2021-0458,Ferro Carril Oeste,Brian Fernandez,32,,normal,ESPN
 2021-0458,Ferro Carril Oeste,Brian Fernandez,90,2,normal,ESPN
+2021-0459,Villa Dálmine,Francisco Nouet,38,,normal,ESPN
 2021-0460,Independiente Rivadavia,Enzo Martínez,8,,normal,ESPN
 2021-0461,Güemes,Claudio Vega,40,,normal,ESPN
 2021-0461,Instituto,Joaquín Molina,42,,normal,ESPN
 2021-0462,Barracas Central,Leonel Buter,47,,normal,ESPN
+2021-0463,Brown de Adrogué,Facundo Bruera,2,,normal,ESPN
+2021-0463,Brown de Adrogué,Matías Gastón Sánchez,6,,normal,ESPN
+2021-0463,San Telmo,Nicolás Arrechea,62,,contra,ESPN
+2021-0463,San Telmo,Nicolás Arrechea,87,,contra,ESPN
 2021-0465,All Boys,Mauro Maidana,27,,normal,ESPN
 2021-0465,All Boys,Pablo Lucero,68,,normal,ESPN
 2021-0466,Guillermo Brown,Sebastián Benega,10,,normal,ESPN
@@ -18713,6 +18840,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0470,Instituto,Matias Godoy,88,,normal,ESPN
 2021-0471,Independiente Rivadavia,Lucas Ambrogio,27,,normal,ESPN
 2021-0471,Independiente Rivadavia,Enzo Martínez,78,,normal,ESPN
+2021-0473,Brown de Adrogué,Mateo Acosta,1,,normal,ESPN
+2021-0473,Brown de Adrogué,Gonzalo Mottes,11,,contra,ESPN
+2021-0473,Brown de Adrogué,Facundo Bruera,35,,normal,ESPN
 2021-0474,San Martín de San Juan,Mauricio Vera,5,,normal,ESPN
 2021-0474,San Telmo,Thomas Amilivia,45,1,normal,ESPN
 2021-0474,San Telmo,Javier Velazquez,57,,normal,ESPN
@@ -18730,6 +18860,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0480,Güemes,Nelson Romero,85,,normal,ESPN
 2021-0480,Atlético Rafaela,Cristian González,88,,normal,ESPN
 2021-0482,San Martín de San Juan,Ezequiel Rescaldani,49,,normal,ESPN
+2021-0483,Brown de Adrogué,Facundo Bruera,15,,normal,ESPN
+2021-0483,Brown de Adrogué,Patricio Vidal,76,,normal,ESPN
 2021-0484,Gimnasia de Jujuy,Ivan Ortigoza,57,,penalti,ESPN
 2021-0485,San Telmo,Thomas Amilivia,29,,normal,ESPN
 2021-0485,San Telmo,Salina Darío,30,,normal,ESPN
@@ -18750,6 +18882,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0490,Guillermo Brown,Tomás Assennato,66,,normal,ESPN
 2021-0491,Defensores de Belgrano,Iván Sandoval,33,,normal,ESPN
 2021-0491,Defensores de Belgrano,Elías Borrego,42,,normal,ESPN
+2021-0493,Almagro,Ariel Kippes,17,,contra,ESPN
+2021-0493,Almagro,Braian Cuello,29,,normal,ESPN
+2021-0493,Almagro,Braian Cuello,45,3,normal,ESPN
+2021-0493,Almagro,Nicolás Servetto,52,,normal,ESPN
+2021-0493,Almagro,Walter Rueda,89,,normal,ESPN
 2021-0494,Ferro Carril Oeste,Tomás Molina,6,,penalti,ESPN
 2021-0494,Ferro Carril Oeste,Gonzalo Rodríguez,35,,normal,ESPN
 2021-0494,Ferro Carril Oeste,Gonzalo Rodríguez,53,,normal,ESPN
@@ -18765,6 +18902,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0497,All Boys,Axel Rodriguez,42,,normal,ESPN
 2021-0498,Atlético Rafaela,Claudio Bieler,10,,normal,ESPN
 2021-0498,Ferro Carril Oeste,Tomás Molina,74,,normal,ESPN
+2021-0499,Brown de Adrogué,Facundo Bruera,35,,normal,ESPN
+2021-0499,Güemes,David Romero,43,,normal,ESPN
+2021-0499,Güemes,Federico Boasso,82,,normal,ESPN
+2021-0499,Güemes,Milton Zarate,90,,normal,ESPN
 2021-0500,San Martín de San Juan,Pablo Martín Ruiz,37,,normal,ESPN
 2021-0500,Almagro,Nicolás Servetto,90,1,normal,ESPN
 2021-0501,Gimnasia de Jujuy,Leandro González,67,,normal,ESPN
@@ -18789,6 +18930,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0512,Independiente Rivadavia,Mauricio Asenjo,65,,normal,ESPN
 2021-0512,Gimnasia de Jujuy,Gonzalo Lencina,80,,normal,ESPN
 2021-0513,Instituto,Rodrigo Garro,33,,penalti,ESPN
+2021-0514,Brown de Adrogué,Mateo Acosta,77,,normal,ESPN
+2021-0514,Brown de Adrogué,Mateo Acosta,79,,normal,ESPN
 2021-0515,All Boys,Axel Rodriguez,30,,normal,ESPN
 2021-0515,All Boys,Axel Rodriguez,45,4,penalti,ESPN
 2021-0516,Atlético Rafaela,Matías Valdivia,55,,normal,ESPN
@@ -18804,6 +18947,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0519,Barracas Central,Mauro Albertengo,90,6,normal,ESPN
 2021-0520,Deportivo Morón,Gaston González,49,,normal,ESPN
 2021-0520,San Martín de San Juan,Ezequiel Rescaldani,70,,normal,ESPN
+2021-0522,Brown de Adrogué,Nicolás Arrechea,12,,normal,ESPN
+2021-0522,Ferro Carril Oeste,Tomás Molina,59,,penalti,ESPN
+2021-0522,Ferro Carril Oeste,Germán Rivero,85,,normal,ESPN
+2021-0522,Ferro Carril Oeste,Germán Rivero,90,3,normal,ESPN
 2021-0523,Instituto,Joaquín Molina,22,,normal,ESPN
 2021-0523,Independiente Rivadavia,Enzo Martínez,60,,normal,ESPN
 2021-0523,Independiente Rivadavia,Sebastián Navarro,68,,normal,ESPN
@@ -18824,6 +18971,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0529,Villa Dálmine,Laureano Agustín Tello,75,,normal,ESPN
 2021-0530,Almagro,Juan Da Rosa,90,1,normal,ESPN
 2021-0530,Almagro,Gonzalo Giménez,90,7,normal,ESPN
+2021-0531,Tristán Suárez,Juan Pucheta,3,,normal,ESPN
+2021-0531,Brown de Adrogué,Facundo Bruera,28,,normal,ESPN
+2021-0531,Brown de Adrogué,Facundo Bruera,58,,normal,ESPN
+2021-0531,Tristán Suárez,Juan Pucheta,75,,normal,ESPN
 2021-0533,San Martín de San Juan,Matías Giménez,45,4,normal,ESPN
 2021-0533,San Martín de San Juan,Ezequiel Rescaldani,55,,normal,ESPN
 2021-0533,Ferro Carril Oeste,Tomás Molina,58,,normal,ESPN
@@ -18832,6 +18983,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0534,Barracas Central,Mauro Albertengo,20,,normal,ESPN
 2021-0534,Barracas Central,Dylan Glaby,90,3,normal,ESPN
 2021-0535,Defensores de Belgrano,Nahuel Piethe,89,,normal,ESPN
+2021-0536,Brown de Adrogué,Facundo Bruera,43,,normal,ESPN
+2021-0536,Gimnasia de Jujuy,Facundo Suárez,56,,normal,ESPN
 2021-0537,Ramón Santamarina,Mariano González,13,,normal,ESPN
 2021-0537,Almagro,Luis Jerez Silva,45,2,normal,ESPN
 2021-0538,San Martín de San Juan,Ezequiel Rescaldani,29,,normal,ESPN
@@ -18863,6 +19016,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0548,Tristán Suárez,Bruno Duarte,51,,normal,ESPN
 2021-0548,Villa Dálmine,Maximiliano Polacchi,90,3,normal,ESPN
 2021-0549,Gimnasia de Jujuy,Facundo Suárez,48,,normal,ESPN
+2021-0550,Brown de Adrogué,Facundo Bruera,22,,penalti,ESPN
+2021-0550,Brown de Adrogué,Facundo Bruera,27,,normal,ESPN
+2021-0550,Instituto,Rodrigo Garro,45,5,penalti,ESPN
+2021-0550,Instituto,Joaquín Molina,90,3,normal,ESPN
 2021-0551,Ferro Carril Oeste,Emiliano Ellacopulos,10,,normal,ESPN
 2021-0551,Ferro Carril Oeste,Brian Fernandez,16,,normal,ESPN
 2021-0551,Ferro Carril Oeste,Tomás Molina,42,,normal,ESPN
@@ -18876,6 +19033,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0554,San Martín de San Juan,Franco Aguirre,60,,normal,ESPN
 2021-0555,Gimnasia de Jujuy,Facundo Suárez,15,,normal,ESPN
 2021-0555,Villa Dálmine,Fernando Bersano,39,,normal,ESPN
+2021-0556,Barracas Central,Lucas Colitto,3,,normal,ESPN
+2021-0556,Brown de Adrogué,Leonardo Acosta,45,5,normal,ESPN
+2021-0556,Barracas Central,Lucas Colitto,90,1,normal,ESPN
 2021-0557,Ferro Carril Oeste,Tomás Molina,54,,penalti,ESPN
 2021-0557,Ferro Carril Oeste,Emiliano Ellacopulos,57,,normal,ESPN
 2021-0558,Tristán Suárez,Bruno Duarte,40,,normal,ESPN
@@ -18896,7 +19056,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0567,Gimnasia de Jujuy,Facundo Suárez,88,,penalti,ESPN
 2021-0568,Ferro Carril Oeste,Hernán Grana,45,,normal,ESPN
 2021-0568,Ferro Carril Oeste,Nicolás Gómez,81,,penalti,ESPN
+2021-0569,Independiente Rivadavia,Matias Quiroga,2,,normal,ESPN
+2021-0569,Independiente Rivadavia,Diego Cardozo,83,,normal,ESPN
+2021-0569,Brown de Adrogué,Facundo Bruera,89,,normal,ESPN
 2021-0570,Guillermo Brown,Matías Ahumada,88,,normal,ESPN
+2021-0571,Brown de Adrogué,Nahuel Pezzini,42,,contra,ESPN
+2021-0571,Atlético Rafaela,Alex Luna,45,,normal,ESPN
+2021-0571,Brown de Adrogué,Jacobo Mansilla,49,,normal,ESPN
 2021-0572,Gimnasia de Jujuy,Joaquín Quinteros,27,,normal,ESPN
 2021-0573,Deportivo Morón,Brian Orosco,29,,normal,ESPN
 2021-0573,Deportivo Morón,Guillermo Villalba,65,,normal,ESPN
@@ -21036,6 +21202,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0345,Estudiantes de Buenos Aires,Tomás Blanco,77,,normal,ESPN
 2023-0346,Gimnasia de Jujuy,Brandán Fernando,32,,penalti,ESPN
 2023-0346,Ferro Carril Oeste,Pablo Palacio,64,,normal,ESPN
+2023-0347,Racing de Córdoba,Juan Mattia,12,,normal,ESPN
+2023-0347,Brown de Adrogué,Patricio Vidal,36,,penalti,ESPN
+2023-0347,Racing de Córdoba,Pablo López,56,,normal,ESPN
 2023-0350,Deportivo Maipú,Luciano Herrera,5,,normal,ESPN
 2023-0350,Deportivo Maipú,Gonzalo Klusener,65,,normal,ESPN
 2023-0351,Quilmes,Federico Anselmo,35,,normal,ESPN
@@ -21056,14 +21225,20 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0356,Deportivo Madryn,Lucas González,29,,normal,ESPN
 2023-0356,Deportivo Madryn,Leonardo Marinucci,40,,normal,ESPN
 2023-0356,Tristán Suárez,Gabriel Fernández,70,,normal,ESPN
+2023-0357,Deportivo Riestra,Milton Céliz,6,,penalti,ESPN
+2023-0357,Brown de Adrogué,Patricio Vidal,29,,normal,ESPN
+2023-0357,Deportivo Riestra,Lázaro Romero,55,,penalti,ESPN
 2023-0358,Chaco For Ever,Emanuel Díaz,63,,penalti,ESPN
 2023-0358,Chaco For Ever,Lucas Fernández,80,,normal,ESPN
 2023-0358,Independiente Rivadavia,Brian Sánchez,90,,normal,ESPN
+2023-0359,Mitre de Santiago del Estero,Marcos Sánchez,78,,normal,ESPN
 2023-0361,Estudiantes de Buenos Aires,Lautaro Parisi,3,,normal,ESPN
 2023-0362,Villa Dálmine,Luciano Maidana,15,,normal,ESPN
 2023-0362,Villa Dálmine,Francisco Molina,45,,normal,ESPN
 2023-0362,Tristán Suárez,Dátolo,61,,normal,ESPN
 2023-0362,Villa Dálmine,Franco Pulicastro,71,,normal,ESPN
+2023-0363,Ferro Carril Oeste,Ignacio Colombini,3,,normal,ESPN
+2023-0363,Brown de Adrogué,Iván Sandoval,40,,normal,ESPN
 2023-0364,Atlanta,Diego Becker,5,,normal,ESPN
 2023-0365,Quilmes,Federico Anselmo,15,,normal,ESPN
 2023-0365,Gimnasia de Jujuy,Guillermo Cosaro,59,,normal,ESPN
@@ -21075,6 +21250,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0367,Aldosivi,Claudio Riaño,71,,normal,ESPN
 2023-0368,Chacarita Juniors,Matías Rodríguez,42,,normal,ESPN
 2023-0368,Chacarita Juniors,Nicolás Gómez,90,,normal,ESPN
+2023-0369,Independiente Rivadavia,Alex Arce,17,,normal,ESPN
+2023-0369,Independiente Rivadavia,Victorio Ramis,23,,normal,ESPN
+2023-0369,Independiente Rivadavia,Alex Arce,31,,normal,ESPN
+2023-0369,Mitre de Santiago del Estero,Daniel González,45,,normal,ESPN
+2023-0369,Independiente Rivadavia,Brian Sánchez,51,,normal,ESPN
 2023-0370,Deportivo Madryn,Lucas González,20,,penalti,ESPN
 2023-0370,Racing de Córdoba,Walter Berrondo,38,,normal,ESPN
 2023-0370,Racing de Córdoba,Axel Oyola,42,,normal,ESPN
@@ -21084,6 +21264,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0372,Chacarita Juniors,Nicolás Caro,8,,normal,ESPN
 2023-0372,Chacarita Juniors,Gianluca Pugliese,59,,normal,ESPN
 2023-0372,Chacarita Juniors,Marcos Astina,90,1,normal,ESPN
+2023-0373,Gimnasia de Jujuy,Leandro González,4,,normal,ESPN
+2023-0373,Brown de Adrogué,Iván Sandoval,18,,normal,ESPN
+2023-0374,Mitre de Santiago del Estero,David Romero,15,,normal,ESPN
+2023-0374,Mitre de Santiago del Estero,David Romero,26,,normal,ESPN
 2023-0375,Estudiantes de Buenos Aires,Delfor Minervino,74,,normal,ESPN
 2023-0375,Estudiantes de Buenos Aires,Tomás Bolzicco,86,,normal,ESPN
 2023-0376,Deportivo Maipú,Álvaro Veliez,6,,normal,ESPN
@@ -21104,6 +21288,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0380,Deportivo Riestra,Milton Céliz,15,,penalti,ESPN
 2023-0380,Deportivo Riestra,Lázaro Romero,42,,normal,ESPN
 2023-0380,Deportivo Riestra,Milton Céliz,81,,normal,ESPN
+2023-0381,Brown de Adrogué,Emiliano Mayola,12,,normal,ESPN
 2023-0382,Gimnasia de Jujuy,Pablo Argañaraz,65,,penalti,ESPN
 2023-0382,Estudiantes de Buenos Aires,Delfor Minervino,69,,normal,ESPN
 2023-0382,Gimnasia de Jujuy,Pablo Argañaraz,74,,normal,ESPN
@@ -21117,7 +21302,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0386,Tristán Suárez,Maximiliano Brambillo,63,,normal,ESPN
 2023-0386,Tristán Suárez,Braian Miranda,67,,normal,ESPN
 2023-0386,Independiente Rivadavia,Alex Arce,82,,normal,ESPN
+2023-0387,Aldosivi,Claudio Riaño,21,,normal,ESPN
+2023-0387,Aldosivi,Matias Morello,33,,normal,ESPN
+2023-0387,Mitre de Santiago del Estero,Germán Mayenfisch,83,,normal,ESPN
+2023-0387,Aldosivi,Ariel Cervera,90,7,normal,ESPN
 2023-0388,Gimnasia de Jujuy,Brandán Fernando,48,,normal,ESPN
+2023-0390,Brown de Adrogué,Patricio Vidal,1,,normal,ESPN
+2023-0390,Brown de Adrogué,Patricio Vidal,35,,normal,ESPN
+2023-0391,Chacarita Juniors,Andrés Zanini,62,,normal,ESPN
+2023-0391,Mitre de Santiago del Estero,Rodrigo Ayala,90,5,normal,ESPN
 2023-0392,Chaco For Ever,Leandro Allende,45,2,normal,ESPN
 2023-0392,Tristán Suárez,Paolo Impini,85,,normal,ESPN
 2023-0392,Tristán Suárez,Gonzalo Bergessio,90,3,normal,ESPN
@@ -21131,6 +21324,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0396,Deportivo Riestra,Milton Céliz,42,,normal,ESPN
 2023-0396,Deportivo Riestra,Jorge Benítez,84,,normal,ESPN
 2023-0396,Villa Dálmine,Jorge Rossi,90,3,normal,ESPN
+2023-0397,Estudiantes de Buenos Aires,Tomás Bolzicco,14,,penalti,ESPN
+2023-0397,Brown de Adrogué,Pablo Rosales,25,,normal,ESPN
 2023-0398,Villa Dálmine,Lucas Jofré,31,,normal,ESPN
 2023-0398,Villa Dálmine,Francisco Molina,40,,normal,ESPN
 2023-0399,Deportivo Madryn,Lucas González,4,,normal,ESPN
@@ -21141,6 +21336,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0401,Chacarita Juniors,Gianluca Pugliese,61,,normal,ESPN
 2023-0402,Atlanta,Pablo Mouche,55,,normal,ESPN
 2023-0402,Chaco For Ever,Joaquín Molina,71,,penalti,ESPN
+2023-0403,Tristán Suárez,Pablo Martín Ruiz,47,,normal,ESPN
 2023-0404,Deportivo Maipú,Gonzalo Klusener,4,,normal,ESPN
 2023-0404,Deportivo Riestra,Gustavo Fernández,24,,normal,ESPN
 2023-0405,Racing de Córdoba,Franco Coronel,10,,normal,ESPN
@@ -21161,6 +21357,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0411,Independiente Rivadavia,Alejo Distaulo,63,,normal,ESPN
 2023-0411,Deportivo Riestra,Lázaro Romero,71,,penalti,ESPN
 2023-0411,Deportivo Riestra,Milton Céliz,90,3,normal,ESPN
+2023-0412,Mitre de Santiago del Estero,David Romero,7,,normal,ESPN
+2023-0413,Atlético Rafaela,Alex Luna,30,,normal,ESPN
+2023-0413,Brown de Adrogué,Rodrigo Sayavedra,58,,normal,ESPN
 2023-0414,Quilmes,Federico Anselmo,51,,normal,ESPN
 2023-0414,Quilmes,Iván Colman,69,,normal,ESPN
 2023-0415,Gimnasia de Jujuy,Brandán Fernando,64,,normal,ESPN
@@ -21180,6 +21379,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0422,Deportivo Riestra,Lázaro Romero,45,6,penalti,ESPN
 2023-0422,Chaco For Ever,Matías Romero,61,,normal,ESPN
 2023-0422,Chaco For Ever,Nicolás Silva,79,,normal,ESPN
+2023-0423,Mitre de Santiago del Estero,Gastón Díaz,26,,penalti,ESPN
+2023-0423,Racing de Córdoba,Claudio Monti,79,,normal,ESPN
 2023-0424,Atlético Rafaela,Mauro Osores,29,,normal,ESPN
 2023-0424,Aldosivi,Facundo Curuchet,64,,normal,ESPN
 2023-0424,Aldosivi,Ariel Cervera,73,,normal,ESPN
@@ -21188,6 +21389,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0425,Independiente Rivadavia,Álvaro Cazula,40,,contra,ESPN
 2023-0425,Independiente Rivadavia,Alex Arce,73,,normal,ESPN
 2023-0425,Gimnasia de Jujuy,Sebastián Hernández,90,2,normal,ESPN
+2023-0426,Brown de Adrogué,Agustín Lavezzi,3,,normal,ESPN
+2023-0426,Brown de Adrogué,Agustín Lavezzi,36,,normal,ESPN
 2023-0427,Deportivo Madryn,Nicolás Sánchez,25,,normal,ESPN
 2023-0427,Deportivo Madryn,Lucas González,60,,normal,ESPN
 2023-0427,Deportivo Madryn,Lucas González,77,,normal,ESPN
@@ -21212,6 +21415,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0434,Deportivo Riestra,Lázaro Romero,76,,penalti,ESPN
 2023-0435,Villa Dálmine,Marcelo Olivera,72,,normal,ESPN
 2023-0436,Atlético Rafaela,Mauro Osores,8,,normal,ESPN
+2023-0438,Ferro Carril Oeste,Jonathan Herrera,3,,normal,ESPN
+2023-0438,Ferro Carril Oeste,Pablo Palacio,74,,normal,ESPN
+2023-0439,Deportivo Maipú,Gonzalo Klusener,73,,normal,ESPN
 2023-0440,Racing de Córdoba,Joaquin Mateo,31,,normal,ESPN
 2023-0440,Racing de Córdoba,Joaquin Mateo,34,,normal,ESPN
 2023-0440,Tristán Suárez,Gonzalo Bergessio,45,,penalti,ESPN
@@ -21219,6 +21425,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0440,Tristán Suárez,Gonzalo Bergessio,90,,normal,ESPN
 2023-0441,Independiente Rivadavia,Juan Manuel Elordi,41,,normal,ESPN
 2023-0441,Independiente Rivadavia,Alex Arce,82,,penalti,ESPN
+2023-0442,Gimnasia de Jujuy,Lucas Chiozza,1,,normal,ESPN
+2023-0442,Gimnasia de Jujuy,Juan Manuel Tévez,81,,normal,ESPN
 2023-0445,Deportivo Madryn,Lucas González,11,,normal,ESPN
 2023-0445,Aldosivi,Ian Escobar,36,,normal,ESPN
 2023-0445,Deportivo Madryn,Lucas González,57,,normal,ESPN
@@ -21248,6 +21456,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0455,Estudiantes de Buenos Aires,Martín Garnerone,15,,normal,ESPN
 2023-0455,Independiente Rivadavia,Alex Arce,44,,penalti,ESPN
 2023-0455,Independiente Rivadavia,Juan Manuel Elordi,83,,normal,ESPN
+2023-0456,Brown de Adrogué,Lautaro Lovazzano,12,,normal,ESPN
+2023-0456,Chaco For Ever,Leandro Allende,45,2,normal,ESPN
+2023-0457,Mitre de Santiago del Estero,Matías Almirón,20,,normal,ESPN
 2023-0458,Deportivo Maipú,Rubens Sambueza,27,,penalti,ESPN
 2023-0458,Atlético Rafaela,Gino Albertengo,90,3,normal,ESPN
 2023-0459,Atlanta,Alejo Dramisino,2,,normal,ESPN
@@ -21278,6 +21489,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0469,Deportivo Riestra,Lázaro Romero,25,,normal,ESPN
 2023-0470,Atlético Rafaela,Claudio Bieler,66,,normal,ESPN
 2023-0472,Independiente Rivadavia,Alex Arce,35,,normal,ESPN
+2023-0474,Mitre de Santiago del Estero,David Romero,4,,normal,ESPN
+2023-0474,Mitre de Santiago del Estero,Matías Vega,45,,contra,ESPN
+2023-0474,Mitre de Santiago del Estero,David Romero,59,,penalti,ESPN
 2023-0475,Deportivo Maipú,Gonzalo Klusener,54,,normal,ESPN
 2023-0475,Villa Dálmine,Valentín Gargiulo,75,,normal,ESPN
 2023-0475,Deportivo Maipú,Fausto Montero,87,,normal,ESPN
@@ -21293,6 +21507,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0480,Atlanta,Juan Galeano,22,,normal,ESPN
 2023-0480,Quilmes,Federico Anselmo,43,,normal,ESPN
 2023-0480,Atlanta,Nicolás Mazzola,77,,normal,ESPN
+2023-0481,Mitre de Santiago del Estero,Cristian Díaz,86,,normal,ESPN
+2023-0482,Brown de Adrogué,Duilio Herrera,22,,contra,ESPN
+2023-0482,Brown de Adrogué,Juan Mendoza,41,,normal,ESPN
+2023-0482,Tristán Suárez,Braian Miranda,90,5,normal,ESPN
 2023-0483,Estudiantes de Buenos Aires,Tomás Bolzicco,23,,normal,ESPN
 2023-0483,Chacarita Juniors,Andrés Zanini,45,3,normal,ESPN
 2023-0483,Estudiantes de Buenos Aires,Martín Garnerone,51,,normal,ESPN
@@ -21322,10 +21540,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0492,Aldosivi,Rufino Lucero,1,,normal,ESPN
 2023-0492,Ferro Carril Oeste,Cristian Erbes,26,,normal,ESPN
 2023-0492,Ferro Carril Oeste,Martín Campos,45,2,normal,ESPN
+2023-0493,Atlanta,Diego Becker,75,,normal,ESPN
+2023-0493,Brown de Adrogué,Agustín Lavezzi,78,,normal,ESPN
+2023-0493,Brown de Adrogué,Agustín Lavezzi,88,,normal,ESPN
+2023-0494,Mitre de Santiago del Estero,Santiago Rosales,85,,normal,ESPN
 2023-0495,Quilmes,Martin Rio,40,,normal,ESPN
 2023-0498,Aldosivi,Claudio Riaño,20,,normal,ESPN
 2023-0498,Independiente Rivadavia,Alex Arce,23,,normal,ESPN
 2023-0498,Independiente Rivadavia,Alex Arce,54,,normal,ESPN
+2023-0499,Mitre de Santiago del Estero,David Romero,12,,normal,ESPN
+2023-0499,Mitre de Santiago del Estero,David Romero,34,,normal,ESPN
+2023-0499,Villa Dálmine,Mariano Rivadeneira,83,,normal,ESPN
+2023-0499,Mitre de Santiago del Estero,Santiago Rosales,88,,penalti,ESPN
 2023-0500,Ferro Carril Oeste,Gaston Moreyra,31,,normal,ESPN
 2023-0500,Ferro Carril Oeste,Pablo Palacio,71,,normal,ESPN
 2023-0500,Ferro Carril Oeste,Nicolas Retamar,81,,normal,ESPN
@@ -21335,6 +21561,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0501,Estudiantes de Buenos Aires,Martín Garnerone,27,,normal,ESPN
 2023-0501,Atlanta,Juan Galeano,48,,normal,ESPN
 2023-0502,Deportivo Maipú,Álvaro Veliez,82,,normal,ESPN
+2023-0503,Brown de Adrogué,Patricio Vidal,59,,normal,ESPN
+2023-0503,Racing de Córdoba,Gianfranco Ferrero,76,,normal,ESPN
+2023-0503,Brown de Adrogué,Rafael Sangiovani,84,,normal,ESPN
+2023-0504,Quilmes,Iván Colman,47,,normal,ESPN
+2023-0504,Deportivo Riestra,Nicolás Dematei,64,,normal,ESPN
 2023-0505,Chacarita Juniors,Franco Pulicastro,84,,normal,ESPN
 2023-0506,Independiente Rivadavia,Alex Arce,35,,normal,ESPN
 2023-0507,Deportivo Madryn,Lucas González,84,,penalti,ESPN
@@ -21344,9 +21575,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0510,Aldosivi,Ariel Cervera,51,,normal,ESPN
 2023-0510,Aldosivi,Claudio Riaño,61,,normal,ESPN
 2023-0510,Gimnasia de Jujuy,Joaquin Mateo,90,,normal,ESPN
+2023-0511,Brown de Adrogué,Máximo Heredia,11,,normal,ESPN
+2023-0511,Deportivo Riestra,Nicolás Dematei,54,,normal,ESPN
 2023-0512,Racing de Córdoba,Elías Calderón,9,,normal,ESPN
 2023-0512,Estudiantes de Buenos Aires,Delfor Minervino,18,,normal,ESPN
+2023-0513,Deportivo Maipú,Ezequiel Almirón,14,,normal,ESPN
+2023-0513,Mitre de Santiago del Estero,David Romero,16,,normal,ESPN
+2023-0513,Deportivo Maipú,Imanol González,90,5,normal,ESPN
 2023-0514,Quilmes,Tomás Sandoval,90,5,normal,ESPN
+2023-0515,Ferro Carril Oeste,Gaston Moreyra,62,,normal,ESPN
 2023-0516,Atlético Rafaela,Nicolás Laméndola,31,,normal,ESPN
 2023-0516,Racing de Córdoba,Franco Coronel,48,,normal,ESPN
 2023-0516,Racing de Córdoba,Franco Coronel,52,,normal,ESPN
@@ -21361,12 +21598,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0519,Chaco For Ever,Matías Romero,26,,normal,ESPN
 2023-0519,Chaco For Ever,Matías Romero,81,,penalti,ESPN
 2023-0519,Chaco For Ever,Jonathan Dellarossa,90,5,normal,ESPN
+2023-0520,Independiente Rivadavia,Alex Arce,14,,penalti,ESPN
+2023-0520,Mitre de Santiago del Estero,Santiago Rosales,30,,normal,ESPN
+2023-0520,Mitre de Santiago del Estero,Rodrigo Tapia,85,,normal,ESPN
 2023-0521,Atlanta,Diego Becker,6,,normal,ESPN
 2023-0521,Deportivo Madryn,Enzo Arreguín,90,1,normal,ESPN
 2023-0522,Deportivo Riestra,Walter Acuña,5,,normal,ESPN
 2023-0522,Deportivo Riestra,Nahuel Iribarren,45,1,normal,ESPN
 2023-0522,Estudiantes de Buenos Aires,Tomás Blanco,49,,normal,ESPN
 2023-0523,Deportivo Riestra,Jonathan Goitia,61,,normal,ESPN
+2023-0524,Brown de Adrogué,Ariel Kippes,88,,normal,ESPN
+2023-0525,Chaco For Ever,Nicolás Silva,36,,normal,ESPN
 2023-0526,Atlanta,Diego Becker,45,,normal,ESPN
 2023-0526,Atlanta,Pablo Mouche,79,,normal,ESPN
 2023-0527,Deportivo Madryn,Jorge Zules,90,3,normal,ESPN
@@ -21389,11 +21631,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0534,Independiente Rivadavia,Brian Sánchez,9,,normal,ESPN
 2023-0534,Independiente Rivadavia,Juan Manuel Elordi,54,,normal,ESPN
 2023-0534,Independiente Rivadavia,Alex Arce,90,3,normal,ESPN
+2023-0535,Quilmes,Martín Giménez,18,,normal,ESPN
+2023-0535,Brown de Adrogué,Luis Jerez Silva,89,,normal,ESPN
 2023-0537,Atlético Rafaela,Ignacio Lagos,39,,normal,ESPN
 2023-0539,Deportivo Maipú,Santiago González,42,,normal,ESPN
 2023-0539,Deportivo Maipú,Rubens Sambueza,60,,penalti,ESPN
 2023-0539,Deportivo Maipú,Santiago González,65,,normal,ESPN
 2023-0539,Atlanta,Fernando González,70,,normal,ESPN
+2023-0540,Aldosivi,Claudio Riaño,5,,normal,ESPN
+2023-0540,Aldosivi,Emanuel Iñiguez,42,,normal,ESPN
 2023-0541,Quilmes,Mario Sanabria,56,,normal,ESPN
 2023-0541,Estudiantes de Buenos Aires,Delfor Minervino,65,,normal,ESPN
 2023-0542,Independiente Rivadavia,Mauro Maidana,59,,normal,ESPN
@@ -21402,12 +21648,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0544,Atlético Rafaela,Nazareno Funez,26,,normal,ESPN
 2023-0545,Tristán Suárez,Mateo Montenegro,25,,normal,ESPN
 2023-0545,Chaco For Ever,Nicolás Silva,45,8,normal,ESPN
+2023-0546,Chacarita Juniors,Juan Cruz González,8,,normal,ESPN
+2023-0546,Mitre de Santiago del Estero,Facundo Juárez,34,,normal,ESPN
+2023-0546,Chacarita Juniors,Luciano Giménez,73,,normal,ESPN
 2023-0547,Deportivo Maipú,Ezequiel Almirón,18,,normal,ESPN
 2023-0547,Racing de Córdoba,Franco Coronel,48,,normal,ESPN
 2023-0547,Deportivo Maipú,Ezequiel Almirón,76,,normal,ESPN
 2023-0548,Villa Dálmine,Joaquín Molina,18,,normal,ESPN
 2023-0548,Deportivo Riestra,Mauro Ortíz,21,,normal,ESPN
 2023-0548,Deportivo Riestra,Walter Acuña,67,,normal,ESPN
+2023-0549,Brown de Adrogué,Iván Sandoval,37,,normal,ESPN
+2023-0549,Aldosivi,Ariel Cervera,54,,normal,ESPN
+2023-0549,Aldosivi,Ariel Cervera,64,,normal,ESPN
 2023-0550,Deportivo Riestra,Milton Céliz,79,,normal,ESPN
 2023-0551,Atlético Rafaela,Nazareno Funez,13,,normal,ESPN
 2023-0551,Quilmes,Renzo Giampaoli,21,,normal,ESPN
@@ -21416,6 +21668,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0552,Atlanta,Juan Galeano,65,,normal,ESPN
 2023-0552,Atlanta,Juan Galeano,72,,normal,ESPN
 2023-0552,Atlanta,Juan Galeano,76,,normal,ESPN
+2023-0553,Estudiantes de Buenos Aires,Tomás Bolzicco,21,,penalti,ESPN
+2023-0553,Brown de Adrogué,Agustín Lavezzi,26,,normal,ESPN
 2023-0554,Chacarita Juniors,Luciano Giménez,63,,normal,ESPN
 2023-0554,Chacarita Juniors,Gianluca Pugliese,90,4,normal,ESPN
 2023-0555,Gimnasia de Jujuy,Pablo Argañaraz,69,,normal,ESPN
@@ -21424,11 +21678,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0557,Ferro Carril Oeste,Jonathan Herrera,42,,normal,ESPN
 2023-0557,Ferro Carril Oeste,Agustín Pereyra,50,,contra,ESPN
 2023-0557,Ferro Carril Oeste,Ignacio Colombini,86,,normal,ESPN
+2023-0558,Tristán Suárez,Maximiliano Brambillo,48,,normal,ESPN
+2023-0558,Tristán Suárez,Braian Miranda,71,,normal,ESPN
+2023-0558,Tristán Suárez,Nicolás Messiniti,86,,normal,ESPN
 2023-0559,Tristán Suárez,Maximiliano Brambillo,20,,normal,ESPN
 2023-0559,Chacarita Juniors,Luciano Giménez,88,,normal,ESPN
 2023-0560,Villa Dálmine,Joaquin Arzura,48,,normal,ESPN
 2023-0560,Villa Dálmine,Francisco Molina,52,,normal,ESPN
 2023-0560,Gimnasia de Jujuy,Juan Manuel Tévez,71,,normal,ESPN
+2023-0563,Mitre de Santiago del Estero,David Romero,17,,penalti,ESPN
+2023-0563,Mitre de Santiago del Estero,Gastón Díaz,72,,normal,ESPN
 2023-0564,Deportivo Maipú,Gonzalo Klusener,69,,normal,ESPN
 2023-0565,Independiente Rivadavia,Alex Arce,50,,normal,ESPN
 2023-0566,Estudiantes de Buenos Aires,Nicolás Fernández,36,,normal,ESPN
@@ -21437,6 +21696,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0567,Chaco For Ever,Claudio Villagra,75,,normal,ESPN
 2023-0567,Chaco For Ever,Matías Romero,90,2,normal,ESPN
 2023-0569,Chacarita Juniors,Luciano Giménez,89,,normal,ESPN
+2023-0570,Deportivo Madryn,Nicolás Sánchez,5,,penalti,ESPN
+2023-0570,Brown de Adrogué,Juan Mendoza,31,,normal,ESPN
+2023-0570,Brown de Adrogué,Patricio Vidal,85,,normal,ESPN
+2023-0570,Brown de Adrogué,Iván Sandoval,90,3,normal,ESPN
 2023-0571,Atlético Rafaela,Claudio Bieler,52,,penalti,ESPN
 2023-0571,Estudiantes de Buenos Aires,Lautaro Parisi,57,,penalti,ESPN
 2023-0572,Independiente Rivadavia,Nahuel Arena,48,,contra,ESPN
@@ -21444,9 +21707,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0574,Quilmes,Julián Bonetto,35,,normal,ESPN
 2023-0574,Quilmes,Renzo Giampaoli,90,1,normal,ESPN
 2023-0575,Gimnasia de Jujuy,Ivan Ortigoza,4,,penalti,ESPN
+2023-0576,Racing de Córdoba,Bruno Nasta,6,,normal,ESPN
+2023-0576,Racing de Córdoba,Axel Oyola,11,,normal,ESPN
+2023-0576,Racing de Córdoba,Franco Coronel,20,,penalti,ESPN
+2023-0576,Racing de Córdoba,Bruno Nasta,41,,normal,ESPN
+2023-0576,Mitre de Santiago del Estero,Gianfranco Ferrero,56,,contra,ESPN
+2023-0576,Mitre de Santiago del Estero,Elías Calderón,75,,contra,ESPN
 2023-0577,Atlético Rafaela,Federico Torres,90,5,normal,ESPN
 2023-0578,Chacarita Juniors,Ricardo Blanco,18,,normal,ESPN
 2023-0579,Tristán Suárez,Pablo Martín Ruiz,89,,normal,ESPN
+2023-0580,Brown de Adrogué,Iván Sandoval,89,,normal,ESPN
 2023-0581,Independiente Rivadavia,Juan Manuel Elordi,69,,normal,ESPN
 2023-0581,Independiente Rivadavia,Alex Arce,74,,penalti,ESPN
 2023-0581,Gimnasia de Jujuy,Diego Nakache,86,,normal,ESPN
@@ -21458,13 +21728,20 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0583,Chaco For Ever,Jonathan Dellarossa,60,,normal,ESPN
 2023-0583,Chaco For Ever,Brian Nievas,67,,normal,ESPN
 2023-0583,Ferro Carril Oeste,Glory Williams,84,,normal,ESPN
+2023-0584,Mitre de Santiago del Estero,Facundo Juárez,8,,normal,ESPN
+2023-0584,Deportivo Riestra,Pedro Ramirez,18,,normal,ESPN
 2023-0585,Deportivo Maipú,Ezequiel Almirón,27,,normal,ESPN
+2023-0586,Deportivo Maipú,Santiago González,51,,normal,ESPN
+2023-0586,Brown de Adrogué,Iván Sandoval,81,,normal,ESPN
 2023-0587,Estudiantes de Buenos Aires,Nahuel Zárate,78,,normal,ESPN
 2023-0588,Independiente Rivadavia,Mauro Maidana,90,2,normal,ESPN
 2023-0590,Gimnasia de Jujuy,Guillermo Cosaro,9,,normal,ESPN
 2023-0590,Gimnasia de Jujuy,Gonzalo Rodríguez,69,,normal,ESPN
 2023-0591,Racing de Córdoba,Franco Coronel,43,,penalti,ESPN
 2023-0591,Tristán Suárez,Leandro Martínez,51,,normal,ESPN
+2023-0592,Ferro Carril Oeste,Jonathan Herrera,38,,normal,ESPN
+2023-0592,Ferro Carril Oeste,Jonathan Herrera,51,,normal,ESPN
+2023-0592,Ferro Carril Oeste,Alexander Díaz,87,,normal,ESPN
 2023-0594,Chacarita Juniors,Luciano Giménez,73,,normal,ESPN
 2023-0595,Villa Dálmine,Renzo Peréz,26,,normal,ESPN
 2023-0595,Atlético Rafaela,Nicolás Laméndola,41,,normal,ESPN
@@ -21483,8 +21760,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0599,Quilmes,Federico Tévez,65,,normal,ESPN
 2023-0599,Quilmes,Joaquin Postigo,77,,normal,ESPN
 2023-0599,Quilmes,Agustín Bindella,89,,normal,ESPN
+2023-0600,Gimnasia de Jujuy,Brandán Fernando,4,,normal,ESPN
+2023-0600,Mitre de Santiago del Estero,Santiago Rosales,45,,normal,ESPN
 2023-0601,Deportivo Maipú,Ezequiel Almirón,36,,normal,ESPN
 2023-0601,Deportivo Maipú,Ezequiel Almirón,45,1,normal,ESPN
+2023-0603,Brown de Adrogué,Tomás López,43,,normal,ESPN
+2023-0603,Brown de Adrogué,Hernan Da Campo,70,,normal,ESPN
 2023-0604,Deportivo Riestra,Ramón Gonzalez,24,,normal,ESPN
 2023-0606,Deportivo Madryn,Brian Nicolas Ferreyra,51,,normal,ESPN
 2023-0606,Deportivo Madryn,Diego Crego,54,,normal,ESPN
@@ -21492,10 +21773,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0606,Deportivo Madryn,Leonardo Marinucci,67,,normal,ESPN
 2023-0607,Atlético Rafaela,Claudio Bieler,43,,normal,ESPN
 2023-0607,Atlético Rafaela,Nazareno Funez,85,,normal,ESPN
+2023-0608,Chaco For Ever,Alan Sombra,42,,normal,ESPN
+2023-0608,Brown de Adrogué,Agustín Lavezzi,58,,penalti,ESPN
+2023-0608,Chaco For Ever,Alan Sombra,59,,normal,ESPN
 2023-0609,Gimnasia de Jujuy,Lucas Chiozza,62,,penalti,ESPN
 2023-0609,Gimnasia de Jujuy,Lucas Chiozza,87,,normal,ESPN
 2023-0610,Racing de Córdoba,José María Méndez,21,,normal,ESPN
 2023-0610,Racing de Córdoba,Bruno Nasta,82,,normal,ESPN
+2023-0611,Mitre de Santiago del Estero,Facundo Juárez,9,,normal,ESPN
+2023-0611,Mitre de Santiago del Estero,Cristian Díaz,21,,normal,ESPN
+2023-0611,Mitre de Santiago del Estero,David Romero,40,,normal,ESPN
+2023-0611,Quilmes,Federico Anselmo,68,,normal,ESPN
 2023-0612,Ferro Carril Oeste,Claudio Mosca,9,,normal,ESPN
 2023-0612,Ferro Carril Oeste,Jonathan Herrera,13,,penalti,ESPN
 2023-0612,Tristán Suárez,Gonzalo Bergessio,90,2,penalti,ESPN
@@ -21513,6 +21801,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0616,Villa Dálmine,Vicente Barberini,65,,normal,ESPN
 2023-0617,Atlanta,Juan Galeano,16,,normal,ESPN
 2023-0617,Ferro Carril Oeste,Nahuel Arena,62,,normal,ESPN
+2023-0618,Mitre de Santiago del Estero,Marcos Sánchez,20,,normal,ESPN
+2023-0618,Mitre de Santiago del Estero,Santiago Rosales,23,,normal,ESPN
+2023-0618,Mitre de Santiago del Estero,Santiago Rosales,71,,normal,ESPN
 2023-0619,Racing de Córdoba,José María Méndez,74,,normal,ESPN
 2023-0620,Tristán Suárez,Gonzalo Bergessio,56,,normal,ESPN
 2023-0620,Gimnasia de Jujuy,Diego Nakache,79,,normal,ESPN
@@ -21523,6 +21814,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0622,Quilmes,Martín Giménez,53,,penalti,ESPN
 2023-0622,Quilmes,Federico Anselmo,72,,normal,ESPN
 2023-0622,Quilmes,Julián Bonetto,74,,normal,ESPN
+2023-0623,Mitre de Santiago del Estero,Gastón Díaz,54,,normal,ESPN
 2023-0624,Ferro Carril Oeste,Alexander Díaz,10,,normal,ESPN
 2023-0624,Racing de Córdoba,Axel Oyola,19,,normal,ESPN
 2023-0624,Ferro Carril Oeste,Jonathan Herrera,36,,normal,ESPN
@@ -21535,6 +21827,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0626,Gimnasia de Jujuy,Juan Manuel Tévez,54,,normal,ESPN
 2023-0627,Independiente Rivadavia,Alex Arce,59,,penalti,ESPN
 2023-0627,Deportivo Madryn,Cristian Núñez,71,,normal,ESPN
+2023-0628,Chacarita Juniors,Ricardo Blanco,58,,normal,ESPN
+2023-0628,Chacarita Juniors,Luciano Giménez,78,,normal,ESPN
+2023-0628,Brown de Adrogué,Tomás López,88,,normal,ESPN
 2023-0629,Deportivo Maipú,Rubens Sambueza,32,,normal,ESPN
 2023-0629,Villa Dálmine,Francisco Molina,69,,normal,ESPN
 2023-0629,Deportivo Maipú,Luciano Herrera,75,,normal,ESPN
@@ -21544,10 +21839,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0630,Deportivo Riestra,Lázaro Romero,14,,normal,ESPN
 2023-0630,Deportivo Riestra,Milton Céliz,45,,normal,ESPN
 2023-0631,Quilmes,Iván Colman,38,,penalti,ESPN
+2023-0633,Tristán Suárez,Braian Miranda,9,,normal,ESPN
+2023-0633,Tristán Suárez,Gonzalo Bergessio,78,,penalti,ESPN
 2023-0634,Deportivo Maipú,Fausto Montero,34,,normal,ESPN
 2023-0634,Aldosivi,Emanuel Iñiguez,55,,normal,ESPN
 2023-0635,Chacarita Juniors,Ricardo Blanco,79,,normal,ESPN
 2023-0635,Estudiantes de Buenos Aires,Lautaro Parisi,90,1,penalti,ESPN
+2023-0636,Mitre de Santiago del Estero,Facundo Juárez,23,,normal,ESPN
+2023-0636,Mitre de Santiago del Estero,Santiago Rosales,40,,normal,ESPN
+2023-0636,Atlético Rafaela,Matías Valdivia,72,,normal,ESPN
 2023-0637,Racing de Córdoba,Bruno Nasta,30,,normal,ESPN
 2023-0637,Racing de Córdoba,Sebastián Marfort,88,,normal,ESPN
 2023-0638,Independiente Rivadavia,Alex Arce,67,,penalti,ESPN
@@ -21555,11 +21855,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0639,Deportivo Riestra,Lázaro Romero,52,,normal,ESPN
 2023-0640,Chacarita Juniors,Luciano Giménez,20,,normal,ESPN
 2023-0640,Atlético Rafaela,Claudio Bieler,54,,normal,ESPN
+2023-0641,Brown de Adrogué,Patricio Vidal,15,,normal,ESPN
+2023-0641,Brown de Adrogué,Rodrigo Sayavedra,41,,normal,ESPN
+2023-0641,Atlanta,Federico Bisanz,63,,normal,ESPN
 2023-0642,Tristán Suárez,Nicolás Pantaleone,32,,normal,ESPN
 2023-0642,Tristán Suárez,Ángel Almada,90,1,normal,ESPN
 2023-0643,Deportivo Riestra,Milton Céliz,87,,penalti,ESPN
 2023-0644,Independiente Rivadavia,Matías Reali,78,,normal,ESPN
 2023-0646,Chaco For Ever,Yair Marín,51,,normal,ESPN
+2023-0647,Mitre de Santiago del Estero,Santiago Rosales,31,,normal,ESPN
+2023-0647,Mitre de Santiago del Estero,Gonzalo Soto,50,,normal,ESPN
 2023-0648,Racing de Córdoba,Walter Berrondo,14,,normal,ESPN
 2023-0648,Racing de Córdoba,Franco Coronel,51,,normal,ESPN
 2023-0648,Quilmes,Martin Rio,61,,normal,ESPN
@@ -21569,6 +21874,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0650,Temperley,Luciano Nieto,50,,normal,ESPN
 2023-0651,Ferro Carril Oeste,Alexander Díaz,19,,normal,ESPN
 2023-0651,Ferro Carril Oeste,Claudio Mosca,85,,normal,ESPN
+2023-0652,Estudiantes de Río Cuarto,Luis Silba,6,,normal,ESPN
 2023-0653,Deportivo Maipú,Nicolás Agorreca,26,,normal,ESPN
 2023-0654,Atlético Rafaela,Claudio Bieler,67,,normal,ESPN
 2023-0655,Quilmes,Martin Rio,83,,normal,ESPN
@@ -21577,6 +21883,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0656,Deportivo Maipú,Santiago González,69,,normal,ESPN
 2023-0657,Almirante Brown,Nazareno Bazán,46,,normal,ESPN
 2023-0657,Ferro Carril Oeste,Claudio Mosca,80,,normal,ESPN
+2023-0658,Deportivo Riestra,Lázaro Romero,59,,normal,ESPN
+2023-0658,Quilmes,Martin Rio,67,,normal,ESPN
 2023-0661,Deportivo Maipú,Santiago González,39,,normal,ESPN
 2023-0661,Deportivo Maipú,Rubens Sambueza,83,,penalti,ESPN
 2023-0663,Deportivo Riestra,Jonathan Goitia,36,,normal,ESPN
@@ -21652,8 +21960,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0041,Quilmes,Axel Batista,6,,normal,ESPN
 2024-0041,Estudiantes de Buenos Aires,Franco Fagúndez,74,,normal,ESPN
 2024-0041,Quilmes,Santiago Puzzo,90,4,normal,ESPN
-2024-0042,Talleres,Tomás Asprea,10,,normal,ESPN
-2024-0042,Talleres,Fernando Duré,55,,normal,ESPN
+2024-0042,Talleres de Remedios de Escalada,Tomás Asprea,10,,normal,ESPN
+2024-0042,Talleres de Remedios de Escalada,Fernando Duré,55,,normal,ESPN
 2024-0043,Almagro,Juan Mendoza,17,,normal,ESPN
 2024-0043,Temperley,Marcos Arturia,51,,normal,ESPN
 2024-0043,Temperley,Rodrigo Mazur,61,,normal,ESPN
@@ -21735,7 +22043,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0083,Colón,Alexis Sabella,29,,normal,ESPN
 2024-0083,Estudiantes de Río Cuarto,Agustin Da Silveira Muñoa,50,,normal,ESPN
 2024-0084,Arsenal de Sarandí,Thiago Cravero,81,,contra,ESPN
-2024-0086,Talleres,Nicolás Molina,71,,normal,ESPN
+2024-0086,Talleres de Remedios de Escalada,Nicolás Molina,71,,normal,ESPN
 2024-0088,Racing de Córdoba,Bruno Nasta,45,,normal,ESPN
 2024-0088,Patronato,José Valencia,67,,normal,ESPN
 2024-0088,Patronato,Martín Ferreyra,89,,normal,ESPN
@@ -21780,7 +22088,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0109,Tristán Suárez,Agustín Lavezzi,66,,normal,ESPN
 2024-0109,Güemes,Ignacio Carruega,90,7,normal,ESPN
 2024-0110,San Martín de Tucumán,Juan Cuevas,10,,normal,ESPN
-2024-0110,Talleres,Norberto Palmieri,21,,normal,ESPN
+2024-0110,Talleres de Remedios de Escalada,Norberto Palmieri,21,,normal,ESPN
 2024-0110,San Martín de Tucumán,Junior Arias,63,,normal,ESPN
 2024-0110,San Martín de Tucumán,Juan Orellana,85,,normal,ESPN
 2024-0111,Agropecuario,Alejo Montero,32,,normal,ESPN
@@ -21814,7 +22122,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0121,Tristán Suárez,Iván Regules,14,,normal,ESPN
 2024-0121,Gimnasia de Jujuy,Mauro Albertengo,28,,normal,ESPN
 2024-0122,Arsenal de Sarandí,Tomás Ortiz,51,,normal,ESPN
-2024-0122,Talleres,Fernando Enrique,56,,normal,ESPN
+2024-0122,Talleres de Remedios de Escalada,Fernando Enrique,56,,normal,ESPN
 2024-0122,Arsenal de Sarandí,Balthazar Bernardi,90,4,normal,ESPN
 2024-0123,Colón,Federico Jourdan,24,,normal,ESPN
 2024-0123,Colón,Ignacio Lagos,28,,normal,ESPN
@@ -21862,7 +22170,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0152,Ferro Carril Oeste,Mateo Levato,90,3,normal,ESPN
 2024-0153,Quilmes,Tomás González,31,,normal,ESPN
 2024-0153,Agropecuario,Enzo Martínez,90,4,normal,ESPN
-2024-0154,Talleres,Matías Donato,56,,normal,ESPN
+2024-0154,Talleres de Remedios de Escalada,Matías Donato,56,,normal,ESPN
 2024-0154,Guillermo Brown,Renzo Peréz,77,,normal,ESPN
 2024-0155,Chacarita Juniors,Maximiliano Meléndez,18,,normal,ESPN
 2024-0155,Arsenal de Sarandí,Gabriel Lazarte,32,,contra,ESPN
@@ -21923,7 +22231,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0185,San Miguel (Argentina),Facundo Cardozo,79,,normal,ESPN
 2024-0186,Agropecuario,Alejo Montero,1,,normal,ESPN
 2024-0186,Agropecuario,Claudio Bieler,12,,normal,ESPN
-2024-0186,Talleres,Fernando Enrique,22,,penalti,ESPN
+2024-0186,Talleres de Remedios de Escalada,Fernando Enrique,22,,penalti,ESPN
 2024-0186,Agropecuario,Sebastián Navarro,35,,normal,ESPN
 2024-0186,Agropecuario,Julián Marcioni,41,,normal,ESPN
 2024-0186,Agropecuario,Rodrigo Mosqueira,76,,normal,ESPN
@@ -21982,7 +22290,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0213,Defensores Unidos,Matías Nizzo,90,8,normal,ESPN
 2024-0214,All Boys,Agustin Gallo,54,,normal,ESPN
 2024-0214,Estudiantes de Buenos Aires,Nicolás Fernández,83,,normal,ESPN
-2024-0215,Talleres,Alexis Nicolás Monserrat,75,,normal,ESPN
+2024-0215,Talleres de Remedios de Escalada,Alexis Nicolás Monserrat,75,,normal,ESPN
 2024-0216,Estudiantes de Río Cuarto,Francisco Romero,85,,normal,ESPN
 2024-0216,Estudiantes de Río Cuarto,Tomás González,90,2,normal,ESPN
 2024-0217,Atlético Rafaela,Lucas Albertengo,75,,normal,ESPN
@@ -22010,7 +22318,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0229,Defensores de Belgrano,Gustavo Mendoza,46,,normal,ESPN
 2024-0229,Defensores de Belgrano,Gonzalo Aquilino,79,,normal,ESPN
 2024-0230,Nueva Chicago,Maximiliano Amarfil,20,,normal,ESPN
-2024-0231,Talleres,Nicolás Molina,7,,normal,ESPN
+2024-0231,Talleres de Remedios de Escalada,Nicolás Molina,7,,normal,ESPN
 2024-0231,Patronato,Ezequiel Nicolás González,25,,normal,ESPN
 2024-0232,San Martín de Tucumán,Thiago Penalba,4,,normal,ESPN
 2024-0233,Almagro,Matías Molina,38,,normal,ESPN
@@ -22152,7 +22460,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0312,Chaco For Ever,Jonathan Dellarossa,70,,penalti,ESPN
 2024-0313,Gimnasia de Jujuy,Jesús Endrizzi,24,,normal,ESPN
 2024-0313,Gimnasia de Jujuy,Francisco Molina,37,,normal,ESPN
-2024-0313,Talleres,Diogo Guzmán,47,,normal,ESPN
+2024-0313,Talleres de Remedios de Escalada,Diogo Guzmán,47,,normal,ESPN
 2024-0314,Güemes,Franco Torres,58,,normal,ESPN
 2024-0316,San Martín de Tucumán,Junior Arias,60,,normal,ESPN
 2024-0317,Quilmes,Martín Giménez,24,,normal,ESPN
@@ -22174,10 +22482,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0326,Chacarita Juniors,Sebastián Ezequiel Álvarez,2,,normal,ESPN
 2024-0326,Chacarita Juniors,Sebastián Ezequiel Álvarez,7,,normal,ESPN
 2024-0327,Nueva Chicago,Jorge Scolari,9,,contra,ESPN
-2024-0328,Talleres,Fernando Enrique,15,,penalti,ESPN
+2024-0328,Talleres de Remedios de Escalada,Fernando Enrique,15,,penalti,ESPN
 2024-0328,Deportivo Maipú,Matías Viguet,29,,normal,ESPN
 2024-0328,Deportivo Maipú,Juan Arno,45,1,normal,ESPN
-2024-0328,Talleres,Ciro Campuzano,53,,normal,ESPN
+2024-0328,Talleres de Remedios de Escalada,Ciro Campuzano,53,,normal,ESPN
 2024-0328,Deportivo Maipú,Misael Sosa,78,,normal,ESPN
 2024-0329,Deportivo Madryn,Federico Recalde,72,,normal,ESPN
 2024-0330,San Telmo,Gabriel Ramírez,85,,normal,ESPN
@@ -22228,7 +22536,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0351,Chaco For Ever,Jonathan Dellarossa,90,1,normal,ESPN
 2024-0352,Almirante Brown,Brian Fernandez,80,,normal,ESPN
 2024-0356,Deportivo Maipú,Juan Arno,32,,normal,ESPN
-2024-0357,Talleres,Nicolás Malvacio,54,,normal,ESPN
+2024-0357,Talleres de Remedios de Escalada,Nicolás Malvacio,54,,normal,ESPN
 2024-0359,Estudiantes de Río Cuarto,Luis Abraham,25,,normal,ESPN
 2024-0360,Chacarita Juniors,Claudio Pombo,72,,normal,ESPN
 2024-0361,Aldosivi,Agustin Colazo,20,,penalti,ESPN
@@ -22295,7 +22603,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0397,Almirante Brown,Ramón Gonzalez,45,1,normal,ESPN
 2024-0397,Almirante Brown,Santiago Vera,49,,normal,ESPN
 2024-0397,Tristán Suárez,Federico Versaci,85,,normal,ESPN
-2024-0399,Talleres,Nicolás Malvacio,66,,normal,ESPN
+2024-0399,Talleres de Remedios de Escalada,Nicolás Malvacio,66,,normal,ESPN
 2024-0401,Estudiantes de Río Cuarto,Alejandro Sánchez,6,,contra,ESPN
 2024-0401,Atlanta,Nicolas Previtali,90,1,normal,ESPN
 2024-0404,Deportivo Madryn,Nicolás Sánchez,8,,penalti,ESPN
@@ -22329,7 +22637,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0421,Quilmes,Lautaro Parisi,67,,normal,ESPN
 2024-0422,Estudiantes de Buenos Aires,Enzo Acosta,14,,normal,ESPN
 2024-0422,Estudiantes de Buenos Aires,Enzo Luna,56,,normal,ESPN
-2024-0422,Talleres,Nicolás Molina,85,,normal,ESPN
+2024-0422,Talleres de Remedios de Escalada,Nicolás Molina,85,,normal,ESPN
 2024-0423,Gimnasia de Mendoza,Gaston Espósito,81,,normal,ESPN
 2024-0423,Gimnasia de Mendoza,Nazareno Solis,84,,normal,ESPN
 2024-0423,Atlético Rafaela,Rodrigo Colombo,90,1,normal,ESPN
@@ -22380,9 +22688,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0450,Racing de Córdoba,Lautaro Cerato,31,,normal,ESPN
 2024-0451,Deportivo Morón,Gonzalo Berterame,62,,normal,ESPN
 2024-0451,San Telmo,Agustín Lamosa,70,,normal,ESPN
-2024-0452,Talleres,Tomás Asprea,22,,normal,ESPN
+2024-0452,Talleres de Remedios de Escalada,Tomás Asprea,22,,normal,ESPN
 2024-0452,Chacarita Juniors,Rodrigo Salinas,55,,penalti,ESPN
-2024-0452,Talleres,Franco Pulicastro,90,1,normal,ESPN
+2024-0452,Talleres de Remedios de Escalada,Franco Pulicastro,90,1,normal,ESPN
 2024-0453,Deportivo Maipú,Misael Sosa,51,,normal,ESPN
 2024-0454,Gimnasia de Mendoza,Matías Recalde,63,,normal,ESPN
 2024-0454,Gimnasia de Mendoza,Aaron Spetale,74,,normal,ESPN
@@ -22461,7 +22769,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0496,San Martín de San Juan,Nazareno Funez,58,,normal,ESPN
 2024-0496,San Martín de San Juan,Nicolás Franco,80,,normal,ESPN
 2024-0496,San Martín de San Juan,Maximiliano Casa,85,,normal,ESPN
-2024-0496,Talleres,Jeremías Denis,88,,normal,ESPN
+2024-0496,Talleres de Remedios de Escalada,Jeremías Denis,88,,normal,ESPN
 2024-0497,Deportivo Morón,Gaston González,15,,penalti,ESPN
 2024-0497,Defensores Unidos,Martín Giménez,57,,normal,ESPN
 2024-0498,Deportivo Maipú,Ezequiel Almirón,61,,normal,ESPN
@@ -22523,7 +22831,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0528,Deportivo Maipú,Gonzalo Gómez,90,4,normal,ESPN
 2024-0529,Nueva Chicago,Facundo Castro,52,,normal,ESPN
 2024-0530,Atlanta,Agustin Gomez,52,,contra,ESPN
-2024-0531,Talleres,Jeremías Denis,88,,normal,ESPN
+2024-0531,Talleres de Remedios de Escalada,Jeremías Denis,88,,normal,ESPN
 2024-0531,Guillermo Brown,Elías Martínez,90,4,normal,ESPN
 2024-0532,Quilmes,Juan Capano,23,,normal,ESPN
 2024-0533,Arsenal de Sarandí,Diego Mastrángelo,71,,contra,ESPN
@@ -22588,8 +22896,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0569,San Telmo,Alexis Cossio,19,,normal,ESPN
 2024-0569,San Telmo,Diego Diellos,58,,normal,ESPN
 2024-0569,San Telmo,Diego Diellos,68,,normal,ESPN
-2024-0570,Talleres,Alexis Nicolás Monserrat,15,,normal,ESPN
-2024-0570,Talleres,Nicolás Molina,23,,normal,ESPN
+2024-0570,Talleres de Remedios de Escalada,Alexis Nicolás Monserrat,15,,normal,ESPN
+2024-0570,Talleres de Remedios de Escalada,Nicolás Molina,23,,normal,ESPN
 2024-0570,All Boys,Diego Guallama,69,,normal,ESPN
 2024-0570,All Boys,Franco Toloza,79,,normal,ESPN
 2024-0571,Deportivo Madryn,Julián Eseiza,45,,normal,ESPN
@@ -22603,9 +22911,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0575,Temperley,Franco Ayunta,83,,penalti,ESPN
 2024-0576,Agropecuario,Sebastián Navarro,19,,normal,ESPN
 2024-0576,Agropecuario,Alejandro Gagliardi,28,,normal,ESPN
-2024-0578,Talleres,Germán Rivero,12,,normal,ESPN
+2024-0578,Talleres de Remedios de Escalada,Germán Rivero,12,,normal,ESPN
 2024-0578,Tristán Suárez,Ángel Almada,45,2,normal,ESPN
-2024-0578,Talleres,Fernando Duré,65,,normal,ESPN
+2024-0578,Talleres de Remedios de Escalada,Fernando Duré,65,,normal,ESPN
 2024-0578,Tristán Suárez,Agustín Lavezzi,81,,penalti,ESPN
 2024-0580,Ferro Carril Oeste,Ricardo Blanco,10,,normal,ESPN
 2024-0580,Ferro Carril Oeste,Nicolas Retamar,76,,normal,ESPN
@@ -22644,7 +22952,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0595,Tristán Suárez,Agustín Lavezzi,61,,normal,ESPN
 2024-0596,San Miguel (Argentina),Jorge Pucheta,10,,penalti,ESPN
 2024-0596,San Miguel (Argentina),Jorge Ferrero,48,,normal,ESPN
-2024-0597,Talleres,Franco Pulicastro,45,,normal,ESPN
+2024-0597,Talleres de Remedios de Escalada,Franco Pulicastro,45,,normal,ESPN
 2024-0598,Arsenal de Sarandí,Lucas Ríos,20,,normal,ESPN
 2024-0598,Arsenal de Sarandí,Lucas Ríos,65,,normal,ESPN
 2024-0600,All Boys,Franco Toloza,67,,normal,ESPN
@@ -22681,7 +22989,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0624,Defensores de Belgrano,Ezequiel Aguirre,40,,normal,ESPN
 2024-0624,Defensores de Belgrano,Ezequiel Aguirre,77,,normal,ESPN
 2024-0624,Defensores de Belgrano,Ezequiel Aguirre,84,,penalti,ESPN
-2024-0625,Talleres,Alexis Nicolás Monserrat,3,,normal,ESPN
+2024-0625,Talleres de Remedios de Escalada,Alexis Nicolás Monserrat,3,,normal,ESPN
 2024-0625,Racing de Córdoba,Fabrizio Ghiggia,39,,normal,ESPN
 2024-0626,San Telmo,José Barreto,37,,normal,ESPN
 2024-0626,San Telmo,Emiliano Franco,45,2,normal,ESPN
@@ -22721,7 +23029,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0649,All Boys,Maximiliano Coronel,42,,penalti,ESPN
 2024-0649,All Boys,Rodrigo Cáceres,89,,contra,ESPN
 2024-0651,Güemes,Milton Gerez,5,,normal,ESPN
-2024-0651,Talleres,Diego Nakache,58,,normal,ESPN
+2024-0651,Talleres de Remedios de Escalada,Diego Nakache,58,,normal,ESPN
 2024-0651,Güemes,Gonzalo Papa,84,,normal,ESPN
 2024-0652,Almirante Brown,Samuel Portillo,52,,normal,ESPN
 2024-0653,Gimnasia y Tiro,Agustín Araujo,71,,normal,ESPN
@@ -22905,9 +23213,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0745,Atlético Rafaela,Bautista Tomatis,8,,normal,ESPN
 2024-0745,Atlético Rafaela,Jonás Aguirre,27,,normal,ESPN
 2024-0745,Brown de Adrogué,Abel Masuero,77,,normal,ESPN
-2024-0746,Talleres,Fernando Duré,53,,normal,ESPN
+2024-0746,Talleres de Remedios de Escalada,Fernando Duré,53,,normal,ESPN
 2024-0746,Atlético Rafaela,Matias Pardo,78,,normal,ESPN
-2024-0746,Talleres,Franco Pulicastro,93,,normal,ESPN
+2024-0746,Talleres de Remedios de Escalada,Franco Pulicastro,93,,normal,ESPN
 2024-0747,Aldosivi,Nicolás Laméndola,10,,normal,ESPN
 2024-0747,Aldosivi,Elías Torres,44,,normal,ESPN
 2025-0003,Patronato,Agustín Bellone,69,,contra,ESPN
@@ -22945,9 +23253,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0024,San Martín de Tucumán,Juan Cuevas,32,,penalti,ESPN
 2025-0026,Deportivo Madryn,Luis Silba,50,,normal,ESPN
 2025-0026,Quilmes,Camilo Machado,62,,normal,ESPN
-2025-0027,Racing de Córdoba,Alejandro Gagliardi,54,,normal,ESPN
-2025-0027,Racing de Córdoba,Danilo Ruiz Díaz,69,,normal,ESPN
-2025-0027,Alvarado,Javier Ferreira,83,,normal,ESPN
+2025-0027,Racing de Córdoba,Matías Machado,37,,normal,ESPN
+2025-0027,Alvarado,Juan Pablo Gobetto,59,,normal,ESPN
+2025-0027,Racing de Córdoba,Matías Machado,87,,normal,ESPN
 2025-0028,Arsenal de Sarandí,Esteban Fernández,68,,normal,ESPN
 2025-0028,Atlanta,Jonatan Bauman,89,,normal,ESPN
 2025-0029,Los Andes,Guillermo Pereira,56,,normal,ESPN
@@ -23319,9 +23627,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0224,Quilmes,Gabriel Carabajal,24,,normal,ESPN
 2025-0224,Atlanta,Federico Bisanz,70,,normal,ESPN
 2025-0224,Quilmes,Juan Capano,90,4,normal,ESPN
-2025-0225,San Martín de Tucumán,Eduardo Melo,30,,normal,ESPN
-2025-0225,San Martín de Tucumán,Alejandro Gagliardi,55,,penalti,ESPN
-2025-0225,Deportivo Maipú,David Romero,88,,normal,ESPN
+2025-0225,San Martín de Tucumán,Juan Cruz Esquivel,36,,normal,ESPN
+2025-0225,San Martín de Tucumán,Darío Sand,65,,penalti,ESPN
+2025-0225,Deportivo Maipú,Luciano Paredes,82,,normal,ESPN
 2025-0226,Colegiales,Valentín Robaldo,12,,normal,ESPN
 2025-0226,Colegiales,Leandro Martínez,77,,normal,ESPN
 2025-0227,Deportivo Maipú,Marcelo Eggel,79,,normal,ESPN
@@ -23465,9 +23773,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0308,Estudiantes de Buenos Aires,Mateo Acosta,90,,penalti,ESPN
 2025-0309,San Telmo,Iñaki Lartirigoyen,40,,normal,ESPN
 2025-0309,San Telmo,Marcos Astina,85,,normal,ESPN
+2025-0310,Estudiantes de Río Cuarto,Imanol González,26,,contra,ESPN
+2025-0310,Gimnasia de Mendoza,Brian Nicolas Ferreyra,83,,normal,ESPN
 2025-0311,Central Norte,Luciano Ferreyra,67,,normal,ESPN
+2025-0313,Defensores Unidos,Diego Aguirre,12,,normal,ESPN
 2025-0314,Deportivo Morón,Franco Lorenzón,25,,normal,ESPN
 2025-0314,Almirante Brown,Santiago Vera,62,,normal,ESPN
+2025-0315,Chacarita Juniors,Hernán Rivero,40,,normal,ESPN
 2025-0316,Chaco For Ever,Matías Romero,63,,normal,ESPN
 2025-0316,Chaco For Ever,Matías Romero,73,,normal,ESPN
 2025-0317,Almirante Brown,Patricio Pizarro,22,,normal,ESPN
@@ -23478,13 +23790,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0317,Estudiantes de Buenos Aires,Mateo Acosta,75,,penalti,ESPN
 2025-0317,Estudiantes de Buenos Aires,Gonzalo Berterame,81,,penalti,ESPN
 2025-0318,Gimnasia de Mendoza,Brian Nicolas Ferreyra,13,,normal,ESPN
+2025-0319,Estudiantes de Río Cuarto,Alejandro Cabrera,4,,normal,ESPN
+2025-0319,Gimnasia de Jujuy,Alejandro Quintana,90,1,normal,ESPN
 2025-0320,San Telmo,Matías Salerno,10,,normal,ESPN
 2025-0320,Chacarita Juniors,Hernán Rivero,57,,normal,ESPN
+2025-0321,Temperley,Luis López,2,,penalti,ESPN
+2025-0321,Temperley,Claudio Pombo,90,4,normal,ESPN
 2025-0322,Deportivo Morón,Yair González,39,,normal,ESPN
 2025-0322,Deportivo Morón,Emiliano Franco,90,1,normal,ESPN
 2025-0323,Colón,Emanuel Gigliotti,45,2,normal,ESPN
 2025-0323,Colón,Jorge Sanguina,68,,normal,ESPN
 2025-0323,Nueva Chicago,Marcos Díaz,74,,contra,ESPN
+2025-0324,Agropecuario,Alejandro Gagliardi,34,,normal,ESPN
+2025-0324,Defensores de Belgrano,Luciano Correa,82,,normal,ESPN
 2025-0325,Chaco For Ever,Franco Perinciolo,41,,normal,ESPN
 2025-0325,Chaco For Ever,Matías Romero,45,21,normal,ESPN
 2025-0326,Almirante Brown,Gonzalo Flores,37,,normal,ESPN
@@ -23493,22 +23811,34 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0327,Central Norte,Cristian González,82,,normal,ESPN
 2025-0328,Gimnasia de Mendoza,Facundo Lencioni,25,,normal,ESPN
 2025-0329,Gimnasia de Jujuy,Alejandro Quintana,23,,normal,ESPN
+2025-0330,Colón,Brian Negro,72,,normal,ESPN
 2025-0331,Defensores de Belgrano,Facundo Pons,4,,normal,ESPN
 2025-0331,Defensores de Belgrano,Agustín Massaccesi,63,,normal,ESPN
 2025-0331,Defensores de Belgrano,Agustín Benítez,79,,normal,ESPN
+2025-0332,Agropecuario,Alejandro Gagliardi,54,,normal,ESPN
+2025-0332,Agropecuario,Danilo Ruiz Díaz,69,,normal,ESPN
+2025-0332,Estudiantes de Río Cuarto,Javier Ferreira,83,,normal,ESPN
 2025-0333,Nueva Chicago,Iván Molinas,51,,normal,ESPN
 2025-0333,Chacarita Juniors,Maximiliano Meléndez,63,,normal,ESPN
+2025-0334,Estudiantes de Río Cuarto,Mauro Valiente,57,,normal,ESPN
 2025-0335,Central Norte,Luciano Ferreyra,40,,normal,ESPN
 2025-0335,Defensores Unidos,Alejandro Toledo,90,8,normal,ESPN
+2025-0336,Talleres de Remedios de Escalada,Camilo Viganoni,60,,normal,ESPN
+2025-0336,Talleres de Remedios de Escalada,Franco Vedoya,71,,normal,ESPN
 2025-0337,Temperley,Federico Milo,22,,normal,ESPN
 2025-0337,Temperley,Claudio Pombo,77,,normal,ESPN
 2025-0338,Colón,Emanuel Gigliotti,4,,normal,ESPN
 2025-0338,Colón,Federico Jourdan,74,,normal,ESPN
 2025-0338,Chaco For Ever,Facundo Sánchez,79,,contra,ESPN
 2025-0339,Defensores de Belgrano,Ezequiel Aguirre,38,,normal,ESPN
+2025-0341,Nueva Chicago,Iván Maggi,16,,normal,ESPN
+2025-0343,Mitre de Santiago del Estero,Santiago Luján,90,,normal,ESPN
 2025-0344,Central Norte,Luciano Ferreyra,40,,normal,ESPN
 2025-0344,Central Norte,Facundo Romero,71,,normal,ESPN
+2025-0345,Estudiantes de Río Cuarto,Juan Antonini,21,,normal,ESPN
+2025-0345,Estudiantes de Río Cuarto,Javier Ferreira,90,5,normal,ESPN
 2025-0346,Estudiantes de Buenos Aires,Franco Cáceres,45,3,normal,ESPN
+2025-0347,Agropecuario,Brian Blando,49,,penalti,ESPN
 2025-0348,Almirante Brown,Gonzalo Flores,17,,normal,ESPN
 2025-0348,Almirante Brown,Diego Garcia,90,3,penalti,ESPN
 2025-0350,San Telmo,Marcos Astina,90,3,normal,ESPN
@@ -23519,18 +23849,32 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0352,Chaco For Ever,Santiago Úbeda,60,,normal,ESPN
 2025-0353,Colón,Cristian Bernardi,12,,penalti,ESPN
 2025-0353,Colón,Emanuel Gigliotti,34,,normal,ESPN
+2025-0354,Agropecuario,Alejandro Gagliardi,45,1,normal,ESPN
+2025-0354,Estudiantes de Buenos Aires,Mateo Acosta,47,,penalti,ESPN
+2025-0354,Estudiantes de Buenos Aires,Germán Salort,79,,contra,ESPN
 2025-0355,Chacarita Juniors,Rodrigo Salinas,52,,normal,ESPN
 2025-0355,Chacarita Juniors,Agustín Araujo,60,,normal,ESPN
 2025-0356,Deportivo Morón,Gaston González,71,,normal,ESPN
 2025-0356,San Telmo,Iñaki Lartirigoyen,85,,normal,ESPN
+2025-0357,Estudiantes de Río Cuarto,Gonzalo Maffini,2,,normal,ESPN
+2025-0357,Defensores de Belgrano,Enzo González,89,,normal,ESPN
 2025-0358,Gimnasia de Jujuy,Amos Perales,3,,normal,ESPN
 2025-0358,Gimnasia de Jujuy,Francisco Maidana,51,,normal,ESPN
 2025-0358,Gimnasia de Jujuy,Cristian Menéndez,89,,normal,ESPN
+2025-0359,Mitre de Santiago del Estero,Marcos Machado,35,,normal,ESPN
 2025-0360,Gimnasia de Mendoza,Jere Rodríguez,24,,normal,ESPN
 2025-0360,Gimnasia de Mendoza,Brian Nicolas Ferreyra,51,,normal,ESPN
 2025-0361,Gimnasia de Jujuy,Santiago Camacho,49,,penalti,ESPN
 2025-0361,Gimnasia de Jujuy,Matías Noble,72,,normal,ESPN
+2025-0362,Nueva Chicago,Brian Olivera,17,,contra,ESPN
+2025-0362,Estudiantes de Río Cuarto,Juan Antonini,43,,normal,ESPN
+2025-0362,Estudiantes de Río Cuarto,Javier Ferreira,84,,normal,ESPN
 2025-0363,San Telmo,Sebastián Cocimano,21,,normal,ESPN
+2025-0364,Agropecuario,Alejandro Gagliardi,49,,normal,ESPN
+2025-0364,Agropecuario,Brian Blando,61,,normal,ESPN
+2025-0364,Agropecuario,Danilo Ruiz Díaz,65,,normal,ESPN
+2025-0365,Mitre de Santiago del Estero,Santiago Luján,74,,normal,ESPN
+2025-0365,Mitre de Santiago del Estero,Marcos Machado,80,,normal,ESPN
 2025-0366,Deportivo Morón,Gaston González,41,,penalti,ESPN
 2025-0366,Chacarita Juniors,Rodrigo Salinas,58,,normal,ESPN
 2025-0368,Gimnasia de Mendoza,Jere Rodríguez,54,,normal,ESPN
@@ -23538,11 +23882,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0370,Chaco For Ever,David Valdez,24,,normal,ESPN
 2025-0371,Chacarita Juniors,Federico Bravo,21,,normal,ESPN
 2025-0371,Chacarita Juniors,Victor Figueroa,90,2,penalti,ESPN
+2025-0372,Temperley,Luis López,80,,normal,ESPN
 2025-0373,Gimnasia de Jujuy,Cristian Menéndez,51,,normal,ESPN
 2025-0374,Defensores Unidos,Jorge Scolari,24,,normal,ESPN
 2025-0374,San Telmo,Sebastián Cocimano,76,,normal,ESPN
 2025-0374,San Telmo,Sebastián Cocimano,85,,normal,ESPN
 2025-0374,Defensores Unidos,Alejandro Toledo,90,2,penalti,ESPN
+2025-0375,Mitre de Santiago del Estero,Lucas Ríos,33,,normal,ESPN
+2025-0375,Gimnasia de Mendoza,Jere Rodríguez,50,,normal,ESPN
+2025-0376,Estudiantes de Río Cuarto,Federico Álvarez,15,,normal,ESPN
+2025-0376,Estudiantes de Río Cuarto,Lucas González,55,,normal,ESPN
 2025-0377,Deportivo Morón,Yair González,84,,normal,ESPN
 2025-0379,Chacarita Juniors,Leandro Ciccollni,70,,normal,ESPN
 2025-0379,Chacarita Juniors,Victor Figueroa,90,5,normal,ESPN
@@ -23554,19 +23903,27 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0382,Temperley,Valentin Aguiñagalde,5,,normal,ESPN
 2025-0382,Temperley,Luciano Nieto,86,,normal,ESPN
 2025-0382,Temperley,Brandán Fernando,90,1,normal,ESPN
+2025-0383,Estudiantes de Río Cuarto,Martín Garnerone,87,,normal,ESPN
 2025-0384,Central Norte,Agustín Bianciotti,32,,normal,ESPN
 2025-0384,Almirante Brown,Matías Belloso,39,,normal,ESPN
 2025-0384,Central Norte,Emmanuel Giménez,56,,penalti,ESPN
 2025-0385,Gimnasia de Mendoza,Brian Nicolas Ferreyra,11,,normal,ESPN
 2025-0385,Gimnasia de Mendoza,Facundo Lencioni,45,2,normal,ESPN
+2025-0387,Agropecuario,Brian Blando,54,,normal,ESPN
+2025-0387,Colón,Emanuel Gigliotti,68,,normal,ESPN
+2025-0387,Agropecuario,Franco Coronel,90,1,normal,ESPN
 2025-0388,Central Norte,Germán Lessman,67,,normal,ESPN
 2025-0388,Nueva Chicago,Iván Maggi,88,,penalti,ESPN
 2025-0389,Defensores de Belgrano,Facundo Pons,27,,normal,ESPN
 2025-0389,Defensores Unidos,Diego Aguirre,44,,penalti,ESPN
 2025-0389,Defensores de Belgrano,Ezequiel Aguirre,49,,normal,ESPN
+2025-0390,Estudiantes de Buenos Aires,Francisco Ramírez,75,,normal,ESPN
 2025-0391,Chaco For Ever,Matías Romero,20,,normal,ESPN
 2025-0391,Gimnasia de Jujuy,Alejandro Quintana,40,,normal,ESPN
 2025-0391,Chaco For Ever,Matías Romero,47,,penalti,ESPN
+2025-0392,Mitre de Santiago del Estero,Javier Martínez,68,,normal,ESPN
+2025-0392,Mitre de Santiago del Estero,Santiago Rosales,70,,normal,ESPN
+2025-0392,Mitre de Santiago del Estero,Gonzalo Valdivia,89,,normal,ESPN
 2025-0393,Chacarita Juniors,Hernán Rivero,49,,normal,ESPN
 2025-0393,Chacarita Juniors,Victor Figueroa,86,,normal,ESPN
 2025-0393,Chacarita Juniors,Victor Figueroa,90,4,normal,ESPN
@@ -23578,6 +23935,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0396,San Telmo,Elías Britez,90,3,normal,ESPN
 2025-0397,Gimnasia de Mendoza,Brian Andrada,33,,normal,ESPN
 2025-0398,Gimnasia de Jujuy,Cristian Menéndez,68,,normal,ESPN
+2025-0399,Agropecuario,Rodrigo Mosqueira,2,,normal,ESPN
+2025-0399,Agropecuario,Milton Leyendeker,49,,normal,ESPN
 2025-0401,Colón,Emanuel Gigliotti,27,,normal,ESPN
 2025-0401,Chacarita Juniors,Maximiliano Meléndez,37,,normal,ESPN
 2025-0401,Chacarita Juniors,Hernán Rivero,39,,normal,ESPN
@@ -23597,25 +23956,35 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0410,Defensores de Belgrano,Facundo Pons,14,,normal,ESPN
 2025-0411,Gimnasia de Mendoza,Facundo Lencioni,47,,normal,ESPN
 2025-0411,Nueva Chicago,Ignacio Rodríguez,77,,normal,ESPN
+2025-0413,Temperley,Agustín Toledo,51,,normal,ESPN
 2025-0415,Almirante Brown,Santiago Gauna,56,,normal,ESPN
 2025-0416,Deportivo Morón,Fabricio Sanguinetti,6,,normal,ESPN
 2025-0416,Deportivo Morón,Agustín Osinaga,32,,contra,ESPN
 2025-0416,Deportivo Morón,Ivo Costantino,55,,normal,ESPN
 2025-0416,Deportivo Morón,Mariano Bíttolo,59,,normal,ESPN
+2025-0417,Estudiantes de Río Cuarto,Lucas Angelini,36,,normal,ESPN
+2025-0417,Colón,Nicolás Talpone,58,,normal,ESPN
+2025-0417,Estudiantes de Río Cuarto,Lucas González,68,,normal,ESPN
 2025-0418,Chaco For Ever,Federico Andueza,17,,contra,ESPN
 2025-0418,Chaco For Ever,Mathías Silvera,31,,normal,ESPN
 2025-0418,Chaco For Ever,Joaquin Mateo,80,,normal,ESPN
 2025-0419,Gimnasia de Jujuy,Cristian Menéndez,8,,normal,ESPN
 2025-0419,Gimnasia de Jujuy,Francisco Molina,45,2,normal,ESPN
+2025-0421,Defensores de Belgrano,Emiliano Vecchio,56,,normal,ESPN
 2025-0422,Nueva Chicago,Iván Maggi,21,,normal,ESPN
 2025-0422,Nueva Chicago,Juan Motroni,52,,normal,ESPN
 2025-0422,Estudiantes de Buenos Aires,Darío Rostagno,66,,normal,ESPN
+2025-0423,Agropecuario,Alejandro Gagliardi,56,,normal,ESPN
+2025-0423,Agropecuario,Braian Aranda,61,,normal,ESPN
 2025-0424,Gimnasia de Jujuy,Cristian Menéndez,4,,normal,ESPN
 2025-0424,Gimnasia de Jujuy,Cristian Menéndez,45,3,normal,ESPN
 2025-0424,Nueva Chicago,Ignacio Rodríguez,68,,penalti,ESPN
 2025-0425,Colón,Federico Jourdan,90,5,normal,ESPN
 2025-0426,Estudiantes de Buenos Aires,Franco Cáceres,58,,normal,ESPN
 2025-0426,Defensores Unidos,Alejandro Toledo,88,,normal,ESPN
+2025-0427,Gimnasia de Mendoza,Matías Recalde,17,,normal,ESPN
+2025-0427,Gimnasia de Mendoza,Facundo Lencioni,32,,normal,ESPN
+2025-0427,Agropecuario,Braian Aranda,48,,normal,ESPN
 2025-0429,Temperley,Brandán Fernando,40,,normal,ESPN
 2025-0429,Deportivo Morón,Ivo Costantino,73,,normal,ESPN
 2025-0430,Almirante Brown,Matías Pérez Acuña,20,,normal,ESPN
@@ -23630,19 +23999,31 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0434,Chacarita Juniors,Santiago Apa,37,,normal,ESPN
 2025-0434,Chacarita Juniors,Ricardo Blanco,75,,penalti,ESPN
 2025-0434,Chacarita Juniors,Maximiliano Meléndez,77,,normal,ESPN
+2025-0435,Gimnasia de Jujuy,Santiago Camacho,23,,normal,ESPN
+2025-0435,Agropecuario,Danilo Ruiz Díaz,64,,normal,ESPN
 2025-0436,Defensores de Belgrano,Ezequiel Aguirre,16,,penalti,ESPN
 2025-0436,Almirante Brown,Enzo Cardozo,45,,normal,ESPN
+2025-0438,Mitre de Santiago del Estero,Lucas Ríos,38,,normal,ESPN
+2025-0438,Mitre de Santiago del Estero,Rodrigo González,47,,normal,ESPN
+2025-0438,Talleres de Remedios de Escalada,Luciano Sánchez,58,,normal,ESPN
+2025-0438,Mitre de Santiago del Estero,Marcos Machado,81,,normal,ESPN
 2025-0439,Deportivo Morón,Fabricio Sanguinetti,30,,normal,ESPN
 2025-0440,Nueva Chicago,Tomás Rodríguez,45,1,normal,ESPN
+2025-0442,Estudiantes de Río Cuarto,Alejandro Cabrera,13,,normal,ESPN
+2025-0442,Estudiantes de Río Cuarto,Agustin Morales,50,,normal,ESPN
 2025-0443,Chaco For Ever,Maximiliano Romero,35,,normal,ESPN
 2025-0445,Temperley,Luciano Nieto,7,,normal,ESPN
 2025-0445,Temperley,Luis López,34,,penalti,ESPN
 2025-0445,Temperley,Gabriel Hauche,87,,normal,ESPN
+2025-0446,Agropecuario,Alejandro Gagliardi,27,,normal,ESPN
 2025-0447,Central Norte,Luciano Ferreyra,76,,penalti,ESPN
 2025-0447,Central Norte,Luciano Ferreyra,81,,normal,ESPN
 2025-0447,Defensores de Belgrano,Enzo González,86,,normal,ESPN
 2025-0449,Gimnasia de Jujuy,Alejandro Quintana,45,1,normal,ESPN
 2025-0449,San Telmo,Juan Zurbriggen,87,,normal,ESPN
+2025-0451,Estudiantes de Río Cuarto,Agustín Fontana,65,,normal,ESPN
+2025-0452,Estudiantes de Buenos Aires,Mateo Acosta,1,,normal,ESPN
+2025-0452,Estudiantes de Buenos Aires,Francisco Ramírez,21,,normal,ESPN
 2025-0453,Deportivo Morón,Emilio Lazza,24,,normal,ESPN
 2025-0453,Chaco For Ever,Matías Romero,54,,normal,ESPN
 2025-0453,Deportivo Morón,Yair González,66,,normal,ESPN
@@ -23650,10 +24031,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0455,Gimnasia de Mendoza,Facundo Lencioni,67,,normal,ESPN
 2025-0455,Gimnasia de Mendoza,Luciano Cingolani,71,,normal,ESPN
 2025-0456,Colón,Cristian Bernardi,90,2,normal,ESPN
+2025-0457,Agropecuario,Alejandro Gagliardi,45,3,normal,ESPN
+2025-0457,San Telmo,Franco Aguirre,59,,normal,ESPN
+2025-0457,Agropecuario,Alejandro Gagliardi,61,,normal,ESPN
+2025-0457,Agropecuario,Alejandro Gagliardi,76,,normal,ESPN
+2025-0457,San Telmo,Sebastián Cocimano,80,,normal,ESPN
+2025-0457,San Telmo,Sebastián Cocimano,90,,penalti,ESPN
 2025-0458,Almirante Brown,Samuel Portillo,20,,normal,ESPN
-2025-0458,Talleres,Brian Fernandez,43,,normal,ESPN
+2025-0458,Talleres de Remedios de Escalada,Brian Fernandez,43,,normal,ESPN
 2025-0458,Almirante Brown,Diego Garcia,59,,normal,ESPN
 2025-0459,Temperley,Franco Ayunta,77,,normal,ESPN
+2025-0460,Gimnasia de Mendoza,Brian Nicolas Ferreyra,12,,normal,ESPN
+2025-0460,Estudiantes de Río Cuarto,Martín Garnerone,39,,penalti,ESPN
+2025-0461,Chacarita Juniors,Tomás Ortiz,10,,normal,ESPN
+2025-0461,Chacarita Juniors,Antonio Napolitano,20,,normal,ESPN
+2025-0461,Chacarita Juniors,Maximiliano Meléndez,90,1,normal,ESPN
 2025-0462,Gimnasia de Jujuy,Santiago Camacho,90,3,penalti,ESPN
 2025-0463,Estudiantes de Buenos Aires,Jorge Correa,48,,normal,ESPN
 2025-0463,Chaco For Ever,David Valdez,80,,normal,ESPN
@@ -23664,15 +24056,27 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0465,Temperley,Brandán Fernando,43,,normal,ESPN
 2025-0466,Deportivo Morón,Yair González,7,,normal,ESPN
 2025-0466,Deportivo Morón,Gaston González,79,,normal,ESPN
+2025-0467,Mitre de Santiago del Estero,Santiago Rosales,67,,normal,ESPN
+2025-0467,Mitre de Santiago del Estero,Matías Kabalin,78,,normal,ESPN
 2025-0468,Nueva Chicago,Emiliano Méndez,25,,normal,ESPN
 2025-0468,San Telmo,Sebastián Cocimano,45,4,normal,ESPN
 2025-0468,Nueva Chicago,Iván Maggi,78,,normal,ESPN
 2025-0468,San Telmo,Joaquín Ochoa,80,,normal,ESPN
 2025-0469,Chaco For Ever,Imanol Enriquez,61,,penalti,ESPN
 2025-0469,Chaco For Ever,Mateo Díaz Chaves,83,,normal,ESPN
-2025-0471,Talleres,Matías Flores,19,,normal,ESPN
+2025-0471,Talleres de Remedios de Escalada,Matías Flores,19,,normal,ESPN
 2025-0471,Gimnasia de Mendoza,Facundo Lencioni,44,,penalti,ESPN
+2025-0472,Estudiantes de Río Cuarto,Martín Garnerone,5,,normal,ESPN
+2025-0472,Estudiantes de Río Cuarto,Agustín Fontana,62,,normal,ESPN
+2025-0472,Gimnasia de Jujuy,Santiago Camacho,69,,penalti,ESPN
+2025-0472,Gimnasia de Jujuy,Alejandro Quintana,90,1,normal,ESPN
+2025-0473,Mitre de Santiago del Estero,Santiago Rosales,12,,penalti,ESPN
+2025-0473,Mitre de Santiago del Estero,Matías Kabalin,51,,normal,ESPN
+2025-0473,Temperley,Valentin Aguiñagalde,54,,normal,ESPN
+2025-0473,Temperley,Franco Ayunta,60,,penalti,ESPN
 2025-0474,Chacarita Juniors,Juan Cruz González,65,,normal,ESPN
+2025-0475,Agropecuario,Diego Vasquez,35,,normal,ESPN
+2025-0475,Defensores de Belgrano,Agustín Benítez,90,1,normal,ESPN
 2025-0476,Estudiantes de Buenos Aires,Santiago Briñone,21,,normal,ESPN
 2025-0477,Nueva Chicago,Ignacio Rodríguez,3,,normal,ESPN
 2025-0479,Defensores Unidos,Lautaro Ceratto,86,,normal,ESPN
@@ -23682,11 +24086,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0481,Temperley,Nahuel Genez,28,,normal,ESPN
 2025-0481,Chaco For Ever,Matías Romero,49,,normal,ESPN
 2025-0481,Temperley,Luis López,90,1,normal,ESPN
+2025-0482,Agropecuario,Eduardo Melo,37,,normal,ESPN
+2025-0482,Estudiantes de Río Cuarto,Agustín Fontana,48,,normal,ESPN
 2025-0483,Central Norte,Franco Tissera,45,1,normal,ESPN
+2025-0484,Mitre de Santiago del Estero,Cristian Díaz,73,,normal,ESPN
 2025-0485,San Telmo,Marcos Astina,45,1,normal,ESPN
 2025-0485,Defensores de Belgrano,Ezequiel Aguirre,51,,normal,ESPN
 2025-0485,San Telmo,Juan Zurbriggen,74,,normal,ESPN
 2025-0486,Deportivo Morón,Emiliano Franco,36,,normal,ESPN
+2025-0487,Estudiantes de Río Cuarto,Lucas González,90,3,normal,ESPN
 2025-0488,Central Norte,Diego Ledesma,15,,normal,ESPN
 2025-0488,Central Norte,Tomás Ferreyra,24,,contra,ESPN
 2025-0488,Central Norte,Federico Marchesini,86,,contra,ESPN
@@ -23695,12 +24103,22 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0490,Chaco For Ever,Santiago Valenzuela,62,,normal,ESPN
 2025-0490,Chaco For Ever,Santiago Valenzuela,68,,normal,ESPN
 2025-0491,Gimnasia de Mendoza,Imanol González,69,,normal,ESPN
+2025-0493,Nueva Chicago,Iván Maggi,43,,penalti,ESPN
+2025-0493,Nueva Chicago,Emiliano Méndez,54,,normal,ESPN
+2025-0494,Talleres de Remedios de Escalada,Leonel Barrios,4,,normal,ESPN
+2025-0494,Agropecuario,Alejandro Gagliardi,36,,normal,ESPN
+2025-0494,Agropecuario,Abel Masuero,60,,contra,ESPN
 2025-0496,Nueva Chicago,Iván Maggi,31,,normal,ESPN
 2025-0496,Defensores de Belgrano,Facundo Pons,41,,penalti,ESPN
 2025-0496,Nueva Chicago,Emiliano Méndez,83,,normal,ESPN
 2025-0497,Gimnasia de Mendoza,Facundo Lencioni,63,,penalti,ESPN
 2025-0500,Temperley,Lucas Gaona,88,,normal,ESPN
+2025-0501,Agropecuario,Alejandro Gagliardi,84,,normal,ESPN
+2025-0501,Deportivo Morón,Germán Salort,88,,contra,ESPN
+2025-0502,Estudiantes de Río Cuarto,Matías Ruiz Díaz,19,,normal,ESPN
+2025-0502,Chacarita Juniors,Santiago Apa,64,,normal,ESPN
 2025-0503,Colón,Federico Jourdan,30,,normal,ESPN
+2025-0504,Mitre de Santiago del Estero,David Romero,84,,normal,ESPN
 2025-0505,San Telmo,Jeronimo Porto,8,,normal,ESPN
 2025-0505,Deportivo Morón,Ivo Costantino,41,,penalti,ESPN
 2025-0505,Deportivo Morón,Juan Manuel Cabrera,83,,normal,ESPN
@@ -23711,28 +24129,44 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0506,Colón,Emanuel Gigliotti,45,,normal,ESPN
 2025-0506,Central Norte,Rodrigo Acosta,52,,normal,ESPN
 2025-0506,Central Norte,Nicolás Rodas,84,,normal,ESPN
-2025-0507,Talleres,Gabriel Rocha,9,,normal,ESPN
+2025-0507,Talleres de Remedios de Escalada,Gabriel Rocha,9,,normal,ESPN
 2025-0507,Chacarita Juniors,Santiago Apa,45,3,normal,ESPN
 2025-0507,Chacarita Juniors,Misael Jaime,60,,normal,ESPN
 2025-0509,Temperley,Brandán Fernando,66,,normal,ESPN
 2025-0510,Defensores Unidos,Lautaro Ceratto,55,,normal,ESPN
 2025-0510,Gimnasia de Jujuy,Gustavo Fernández,68,,normal,ESPN
+2025-0512,Almirante Brown,Ulises Abreliano,44,,penalti,ESPN
+2025-0512,Almirante Brown,Leandro Iglesias,47,,normal,ESPN
+2025-0513,Agropecuario,Rodrigo Mosqueira,19,,normal,ESPN
+2025-0513,Estudiantes de Buenos Aires,Mateo Acosta,32,,penalti,ESPN
+2025-0513,Estudiantes de Buenos Aires,Tomás Squie,55,,normal,ESPN
 2025-0514,Estudiantes de Buenos Aires,Gonzalo Berterame,20,,normal,ESPN
 2025-0514,Estudiantes de Buenos Aires,Darío Rostagno,66,,normal,ESPN
-2025-0515,Talleres,Camilo Viganoni,9,,normal,ESPN
-2025-0515,Talleres,Camilo Viganoni,70,,normal,ESPN
+2025-0515,Talleres de Remedios de Escalada,Camilo Viganoni,9,,normal,ESPN
+2025-0515,Talleres de Remedios de Escalada,Camilo Viganoni,70,,normal,ESPN
 2025-0516,Chacarita Juniors,Misael Jaime,20,,normal,ESPN
 2025-0516,Chacarita Juniors,Juan Cruz González,24,,normal,ESPN
+2025-0517,Nueva Chicago,Ignacio Rodríguez,7,,normal,ESPN
 2025-0518,Chaco For Ever,Gino Barbieri,51,,normal,ESPN
 2025-0518,Almirante Brown,Tomás Almada,63,,normal,ESPN
 2025-0518,Chaco For Ever,Franco Perinciolo,90,5,normal,ESPN
 2025-0519,Gimnasia de Mendoza,Imanol González,27,,normal,ESPN
 2025-0519,Gimnasia de Mendoza,Nicolás Servetto,45,,normal,ESPN
+2025-0520,Agropecuario,Eduardo Melo,43,,normal,ESPN
+2025-0520,Defensores Unidos,Juan Rocca,47,,normal,ESPN
+2025-0520,Defensores Unidos,Martín Giménez,51,,penalti,ESPN
+2025-0520,Defensores Unidos,Juan Rocca,86,,normal,ESPN
+2025-0520,Agropecuario,Alejandro Gagliardi,90,,normal,ESPN
+2025-0521,Central Norte,Oscar Piris,16,,contra,ESPN
+2025-0521,Central Norte,Pedro Sanz,33,,normal,ESPN
 2025-0522,Temperley,Julian Carrasco,29,,normal,ESPN
+2025-0523,Estudiantes de Río Cuarto,Federico Álvarez,2,,normal,ESPN
+2025-0523,Estudiantes de Río Cuarto,Javier Ferreira,77,,normal,ESPN
 2025-0524,Chaco For Ever,Matías Romero,26,,normal,ESPN
 2025-0525,Estudiantes de Buenos Aires,Franco Cáceres,27,,normal,ESPN
 2025-0525,Estudiantes de Buenos Aires,Santiago Briñone,60,,normal,ESPN
 2025-0525,Estudiantes de Buenos Aires,Jorge Benítez,90,4,normal,ESPN
+2025-0526,Gimnasia de Mendoza,Imanol González,76,,normal,ESPN
 2025-0527,Gimnasia de Jujuy,Cristian Menéndez,27,,normal,ESPN
 2025-0527,Gimnasia de Jujuy,Gustavo Fernández,35,,normal,ESPN
 2025-0527,Gimnasia de Jujuy,Gustavo Fernández,39,,normal,ESPN
@@ -23745,61 +24179,99 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0529,San Telmo,Iñaki Lartirigoyen,53,,normal,ESPN
 2025-0529,Defensores Unidos,Alejandro Toledo,58,,normal,ESPN
 2025-0529,San Telmo,Facundo Rassol,83,,contra,ESPN
-2025-0533,Talleres,Leonel Barrios,31,,penalti,ESPN
+2025-0533,Talleres de Remedios de Escalada,Leonel Barrios,31,,penalti,ESPN
 2025-0533,Nueva Chicago,Ignacio Rodríguez,45,3,normal,ESPN
-2025-0533,Talleres,Abel Masuero,82,,normal,ESPN
+2025-0533,Talleres de Remedios de Escalada,Abel Masuero,82,,normal,ESPN
+2025-0534,Deportivo Morón,Ivo Costantino,7,,normal,ESPN
+2025-0534,Deportivo Morón,Ivo Costantino,76,,penalti,ESPN
+2025-0534,Estudiantes de Río Cuarto,Javier Ferreira,79,,normal,ESPN
 2025-0535,Gimnasia de Mendoza,Matías Muñoz,20,,normal,ESPN
 2025-0535,Gimnasia de Mendoza,Fermín Antonini,39,,normal,ESPN
+2025-0536,Agropecuario,Alejandro Gagliardi,90,1,normal,ESPN
 2025-0537,Estudiantes de Buenos Aires,Mateo Acosta,68,,penalti,ESPN
 2025-0537,Estudiantes de Buenos Aires,Agustín Massaccesi,86,,contra,ESPN
+2025-0538,Mitre de Santiago del Estero,Matías Kabalin,41,,normal,ESPN
+2025-0538,Gimnasia de Jujuy,Alejandro Quintana,83,,normal,ESPN
 2025-0542,Almirante Brown,Santiago Villalba,10,,normal,ESPN
 2025-0542,Gimnasia de Mendoza,Lautaro Carrera,55,,normal,ESPN
 2025-0542,Gimnasia de Mendoza,Brian Nicolas Ferreyra,73,,normal,ESPN
 2025-0543,San Telmo,Sebastián Cocimano,44,,normal,ESPN
 2025-0544,Deportivo Morón,Fabricio Sanguinetti,33,,normal,ESPN
-2025-0544,Talleres,Camilo Viganoni,50,,normal,ESPN
-2025-0544,Talleres,Leonel Barrios,90,2,normal,ESPN
+2025-0544,Talleres de Remedios de Escalada,Camilo Viganoni,50,,normal,ESPN
+2025-0544,Talleres de Remedios de Escalada,Leonel Barrios,90,2,normal,ESPN
+2025-0545,Estudiantes de Río Cuarto,Brian Orosco,47,,normal,ESPN
 2025-0546,Gimnasia de Jujuy,Gustavo Fernández,12,,normal,ESPN
 2025-0546,Gimnasia de Jujuy,Francisco Molina,39,,normal,ESPN
 2025-0547,Defensores de Belgrano,Francisco Tcherkaski,2,,normal,ESPN
 2025-0547,Defensores de Belgrano,Francisco Tcherkaski,46,,normal,ESPN
 2025-0547,Defensores de Belgrano,Juan Segovia,51,,normal,ESPN
 2025-0547,Defensores Unidos,Diego Aguirre,83,,normal,ESPN
+2025-0549,Agropecuario,Eduardo Melo,30,,normal,ESPN
+2025-0549,Agropecuario,Alejandro Gagliardi,55,,penalti,ESPN
+2025-0549,Mitre de Santiago del Estero,David Romero,88,,normal,ESPN
 2025-0550,Central Norte,Walter Berrondo,90,4,normal,ESPN
 2025-0551,Colón,Ignacio Lagos,20,,normal,ESPN
 2025-0551,Chacarita Juniors,Victor Figueroa,71,,normal,ESPN
 2025-0552,Estudiantes de Buenos Aires,Mateo Acosta,33,,normal,ESPN
 2025-0552,Estudiantes de Buenos Aires,Delfor Minervino,48,,normal,ESPN
 2025-0553,Deportivo Morón,Juan Manuel Olivares,65,,normal,ESPN
+2025-0554,Agropecuario,Rodrigo Mosqueira,16,,normal,ESPN
+2025-0554,Chaco For Ever,Joaquin Mateo,90,6,normal,ESPN
+2025-0555,Estudiantes de Río Cuarto,Brian Orosco,12,,normal,ESPN
+2025-0555,Estudiantes de Río Cuarto,Gonzalo Maffini,28,,normal,ESPN
+2025-0555,Defensores Unidos,Martín Giménez,48,,penalti,ESPN
+2025-0556,Mitre de Santiago del Estero,David Romero,6,,penalti,ESPN
+2025-0556,Mitre de Santiago del Estero,Marcos Machado,73,,normal,ESPN
+2025-0556,Mitre de Santiago del Estero,Javier Martínez,81,,penalti,ESPN
 2025-0557,Defensores de Belgrano,Agustín Benítez,58,,normal,ESPN
 2025-0557,Temperley,Lorenzo Monti Azpiazu,78,,normal,ESPN
+2025-0559,Chacarita Juniors,Victor Figueroa,26,,penalti,ESPN
+2025-0559,Mitre de Santiago del Estero,David Romero,53,,normal,ESPN
+2025-0559,Mitre de Santiago del Estero,Javier Martínez,86,,normal,ESPN
+2025-0559,Chacarita Juniors,Hernán Rivero,90,1,normal,ESPN
 2025-0560,Chaco For Ever,Matías Romero,8,,normal,ESPN
 2025-0560,Chaco For Ever,Maximiliano Romero,15,,normal,ESPN
 2025-0561,Defensores Unidos,Luis Olivera,44,,normal,ESPN
+2025-0562,Estudiantes de Río Cuarto,Martín Garnerone,10,,normal,ESPN
 2025-0563,Gimnasia de Jujuy,Santiago Camacho,80,,normal,ESPN
 2025-0564,Deportivo Morón,Yair González,18,,normal,ESPN
 2025-0564,Estudiantes de Buenos Aires,Santiago Briñone,90,1,normal,ESPN
 2025-0565,Defensores de Belgrano,Gonzalo Gamarra,54,,normal,ESPN
 2025-0566,Nueva Chicago,Diego Arroyo,17,,normal,ESPN
 2025-0566,Gimnasia de Mendoza,Facundo Lencioni,45,5,penalti,ESPN
+2025-0567,Agropecuario,Alejandro Gagliardi,4,,normal,ESPN
+2025-0567,Almirante Brown,Santiago Villalba,32,,normal,ESPN
+2025-0567,Agropecuario,Alejandro Gagliardi,77,,penalti,ESPN
+2025-0567,Agropecuario,Enzo Aguirre,85,,normal,ESPN
 2025-0568,Deportivo Morón,Elías Contreras,84,,normal,ESPN
 2025-0569,Estudiantes de Buenos Aires,Mateo Acosta,18,,normal,ESPN
 2025-0569,Estudiantes de Buenos Aires,Tomás Squie,41,,normal,ESPN
 2025-0570,Temperley,Luciano Nieto,90,3,normal,ESPN
+2025-0571,Agropecuario,Alejandro Gagliardi,63,,normal,ESPN
+2025-0571,Agropecuario,Diego Vasquez,77,,normal,ESPN
 2025-0573,Gimnasia de Mendoza,Imanol González,90,2,normal,ESPN
+2025-0574,Mitre de Santiago del Estero,Santiago Rosales,25,,normal,ESPN
+2025-0574,Defensores de Belgrano,Agustín Massaccesi,37,,normal,ESPN
+2025-0574,Defensores de Belgrano,Enzo González,50,,normal,ESPN
+2025-0575,Estudiantes de Río Cuarto,Lucas González,33,,normal,ESPN
 2025-0576,Almirante Brown,Jose Escurra,76,,normal,ESPN
 2025-0578,Estudiantes de Buenos Aires,Mateo Acosta,29,,normal,ESPN
 2025-0578,Estudiantes de Buenos Aires,Gonzalo Berterame,55,,normal,ESPN
 2025-0578,Estudiantes de Buenos Aires,Darío Rostagno,90,2,normal,ESPN
 2025-0579,Temperley,Javier Toledo,82,,normal,ESPN
+2025-0580,Estudiantes de Río Cuarto,Lucas González,34,,normal,ESPN
 2025-0581,Almirante Brown,Santiago Villalba,76,,normal,ESPN
 2025-0582,Nueva Chicago,Leonel Ortiz,90,5,normal,ESPN
 2025-0583,San Telmo,Sebastián Cocimano,27,,normal,ESPN
 2025-0583,San Telmo,Leandro Ojeda,54,,normal,ESPN
 2025-0583,Central Norte,Luciano Ferreyra,64,,normal,ESPN
 2025-0583,San Telmo,Leandro Ojeda,85,,normal,ESPN
-2025-0584,Talleres,Martín Batallini,58,,normal,ESPN
-2025-0584,Talleres,Martín Batallini,61,,normal,ESPN
+2025-0584,Talleres de Remedios de Escalada,Martín Batallini,58,,normal,ESPN
+2025-0584,Talleres de Remedios de Escalada,Martín Batallini,61,,normal,ESPN
+2025-0585,Agropecuario,Rodrigo Mosqueira,23,,normal,ESPN
+2025-0585,Agropecuario,Brian Blando,53,,normal,ESPN
+2025-0586,Chaco For Ever,Maximiliano Romero,41,,normal,ESPN
+2025-0586,Chaco For Ever,Matías Romero,56,,normal,ESPN
 2025-0587,Gimnasia de Mendoza,Brian Nicolas Ferreyra,16,,normal,ESPN
 2025-0587,Gimnasia de Mendoza,Facundo Lencioni,55,,normal,ESPN
 2025-0588,Estudiantes de Buenos Aires,Jorge Correa,5,,normal,ESPN
@@ -23809,42 +24281,73 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0589,Chacarita Juniors,Victor Figueroa,61,,penalti,ESPN
 2025-0589,Central Norte,Agustín Bianciotti,64,,normal,ESPN
 2025-0589,Central Norte,Maximiliano Alvez,87,,normal,ESPN
+2025-0592,Agropecuario,Enzo Aguirre,61,,normal,ESPN
+2025-0592,Agropecuario,Rodrigo Mosqueira,87,,normal,ESPN
+2025-0593,Mitre de Santiago del Estero,Santiago Rosales,57,,normal,ESPN
+2025-0593,Mitre de Santiago del Estero,Agustín Ramírez,90,2,normal,ESPN
 2025-0594,Defensores de Belgrano,Ezequiel Aguirre,62,,normal,ESPN
 2025-0594,Defensores de Belgrano,Enzo González,65,,normal,ESPN
 2025-0594,Almirante Brown,Gonzalo Flores,87,,normal,ESPN
 2025-0595,Defensores de Belgrano,Agustín Benítez,45,1,normal,ESPN
 2025-0595,Defensores de Belgrano,Enzo González,89,,normal,ESPN
 2025-0596,Estudiantes de Buenos Aires,Mateo Acosta,25,,penalti,ESPN
+2025-0597,Nueva Chicago,Brandon Cortés,79,,normal,ESPN
 2025-0598,San Telmo,Nicolás Morro,24,,normal,ESPN
 2025-0598,San Telmo,Joaquín Enrico,28,,normal,ESPN
 2025-0598,San Telmo,Sebastián Cocimano,52,,normal,ESPN
 2025-0598,Gimnasia de Jujuy,Diego Lopez,66,,normal,ESPN
 2025-0598,Gimnasia de Jujuy,Alejandro Quintana,67,,normal,ESPN
-2025-0599,Talleres,Matías Flores,9,,normal,ESPN
+2025-0599,Talleres de Remedios de Escalada,Matías Flores,9,,normal,ESPN
+2025-0600,Deportivo Morón,Elías Contreras,18,,normal,ESPN
+2025-0600,Deportivo Morón,Yair González,42,,normal,ESPN
+2025-0600,Deportivo Morón,Ivo Costantino,78,,penalti,ESPN
+2025-0601,Estudiantes de Río Cuarto,Lucas González,10,,normal,ESPN
+2025-0601,Almirante Brown,Ramón Gonzalez,73,,normal,ESPN
 2025-0602,Gimnasia de Mendoza,Brian Nicolas Ferreyra,10,,normal,ESPN
 2025-0602,Chacarita Juniors,Ramiro Costa,70,,normal,ESPN
+2025-0604,Estudiantes de Río Cuarto,Gonzalo Maffini,15,,normal,ESPN
+2025-0604,Central Norte,Diego Magno,57,,penalti,ESPN
+2025-0604,Estudiantes de Río Cuarto,Francisco Galván,79,,normal,ESPN
 2025-0605,Deportivo Morón,Yair González,49,,normal,ESPN
 2025-0605,Chaco For Ever,Imanol Enriquez,76,,normal,ESPN
 2025-0606,Colón,Cristian Bernardi,54,,normal,ESPN
 2025-0607,Gimnasia de Mendoza,Fermín Antonini,75,,normal,ESPN
 2025-0608,Gimnasia de Jujuy,Joaquín Trasante,2,,normal,ESPN
 2025-0608,Gimnasia de Jujuy,Nicolás Chaves,58,,contra,ESPN
+2025-0609,Mitre de Santiago del Estero,Javier Martínez,45,,normal,ESPN
+2025-0609,Estudiantes de Buenos Aires,Mateo Acosta,84,,normal,ESPN
 2025-0610,Temperley,Javier Toledo,16,,normal,ESPN
 2025-0610,Temperley,Brandán Fernando,45,3,normal,ESPN
 2025-0610,Temperley,Franco Ayunta,57,,penalti,ESPN
+2025-0611,Agropecuario,Alejandro Gagliardi,50,,normal,ESPN
+2025-0611,Agropecuario,Rodrigo Mosqueira,61,,normal,ESPN
 2025-0612,Almirante Brown,William Machado,6,,normal,ESPN
 2025-0612,Almirante Brown,Ulises Abreliano,48,,normal,ESPN
-2025-0612,Talleres,Camilo Viganoni,67,,normal,ESPN
+2025-0612,Talleres de Remedios de Escalada,Camilo Viganoni,67,,normal,ESPN
 2025-0613,Atlanta,Jorge Valdez,5,,penalti,ESPN
 2025-0613,Atlanta,Marcos Echeverría,65,,normal,ESPN
 2025-0613,Atlanta,Nicolás Medina,77,,normal,ESPN
 2025-0614,Gimnasia y Tiro,Fabricio Rojas,82,,normal,ESPN
 2025-0614,Gimnasia y Tiro,Rubén Villarreal,90,5,normal,ESPN
+2025-0615,Estudiantes de Río Cuarto,Martín Garnerone,15,,penalti,ESPN
+2025-0615,Estudiantes de Río Cuarto,Tomás González,20,,normal,ESPN
+2025-0615,Patronato,Facundo Díaz,49,,normal,ESPN
 2025-0616,Estudiantes de Buenos Aires,Gonzalo Berterame,8,,normal,ESPN
+2025-0619,Tristán Suárez,Alexis Dominguez,3,,normal,ESPN
+2025-0619,Tristán Suárez,Alexis Dominguez,13,,penalti,ESPN
+2025-0619,Agropecuario,Diego Vasquez,57,,normal,ESPN
 2025-0622,Deportivo Morón,Ivo Costantino,90,2,normal,ESPN
+2025-0624,Estudiantes de Río Cuarto,Javier Ferreira,32,,normal,ESPN
+2025-0624,Estudiantes de Río Cuarto,Lucas González,68,,normal,ESPN
 2025-0626,Estudiantes de Buenos Aires,Francisco Ramírez,90,2,normal,ESPN
 2025-0627,Deportivo Madryn,Luis Silba,36,,normal,ESPN
+2025-0628,Estudiantes de Buenos Aires,Mateo Acosta,52,,normal,ESPN
 2025-0629,Deportivo Morón,Franco Vázquez,49,,normal,ESPN
+2025-0630,Estudiantes de Río Cuarto,Lucas González,45,2,normal,ESPN
 2025-0631,Deportivo Madryn,Santiago Postel,14,,normal,ESPN
+2025-0632,Estudiantes de Río Cuarto,Tomás González,62,,normal,ESPN
+2025-0632,Estudiantes de Río Cuarto,Juan Antonini,86,,normal,ESPN
+2025-0633,Deportivo Madryn,Luis Silba,64,,normal,ESPN
+2025-0633,Estudiantes de Río Cuarto,Agustin Morales,85,,normal,ESPN
 2025-0634,Deportivo Madryn,Luis Silba,77,,normal,ESPN
 2025-0634,Gimnasia de Mendoza,Facundo Lencioni,90,4,penalti,ESPN

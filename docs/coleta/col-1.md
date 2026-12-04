@@ -16,107 +16,107 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 
 | Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|
-| 1948 | 10 | 90 (90) | 409 | 0 | 0 / 1 | Independiente Santa Fe | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1949 | 14 | 184 (184) | 820 | 0 | 1 / 1 | Millonarios | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1950 | 16 | 240 (240) | 991 | 0 | 0 / 1 | Once Caldas | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1951 | 18 | 306 (306) | 1250 | 0 | 0 / 2 | Millonarios | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1952 | 15 | 209 (210) | 767 | 0 | 0 / 1 | Millonarios | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1953 | 12 | 131 (132) | 534 | 0 | 0 / 1 | Millonarios | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1954 | 10 | 86 (86) | 349 | 0 | 0 / 1 | Atlético Nacional | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1948 | 10 | 90 (90) | 409 | 0 | 0 / 1 | Independiente Santa Fe | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1949 | 14 | 184 (184) | 820 | 0 | 1 / 1 | Millonarios | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1950 | 16 | 240 (240) | 991 | 0 | 0 / 1 | Once Caldas | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1951 | 18 | 306 (306) | 1250 | 0 | 0 / 2 | Millonarios | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1952 | 15 | 209 (210) | 767 | 0 | 0 / 1 | Millonarios | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1953 | 12 | 131 (132) | 534 | 0 | 0 / 1 | Millonarios | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1954 | 10 | 86 (86) | 349 | 0 | 0 / 1 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1955 | 10 | 135 (135) | 507 | 0 | 1 / 0 | Independiente Medellín | RSSSF (col55) |
-| 1956 | 13 | 156 (156) | 625 | 0 | 0 / 1 | Deportes Quindío | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1957 | 12 | 211 (211) | 695 | 0 | 0 / 1 | Independiente Medellín | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1958 | 10 | 180 (180) | 644 | 0 | 0 / 1 | Independiente Santa Fe | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1959 | 12 | 261 (261) | 916 | 0 | 1 / 1 | Millonarios | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1960 | 12 | 264 (264) | 815 | 0 | 0 / 1 | Independiente Santa Fe | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1956 | 13 | 156 (156) | 625 | 0 | 0 / 1 | Deportes Quindío | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1957 | 12 | 211 (211) | 695 | 0 | 0 / 1 | Independiente Medellín | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1958 | 10 | 180 (180) | 644 | 0 | 0 / 1 | Independiente Santa Fe | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1959 | 12 | 261 (261) | 916 | 0 | 1 / 1 | Millonarios | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1960 | 12 | 264 (264) | 815 | 0 | 0 / 1 | Independiente Santa Fe | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1961 | 12 | 264 (264) | 846 | 0 | 1 / 0 | Millonarios | RSSSF (col61) |
-| 1962 | 12 | 264 (264) | 893 | 0 | 0 / 1 | Millonarios | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1963 | 13 | 312 (312) | 1062 | 0 | 0 / 1 | Millonarios | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1964 | 13 | 311 (312) | 996 | 0 | 0 / 1 | Millonarios | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1965 | 13 | 312 (312) | 992 | 0 | 0 / 1 | Deportivo Cali | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1966 | 14 | 350 (350) | 1147 | 0 | 0 / 0 | Independiente Santa Fe | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1962 | 12 | 264 (264) | 893 | 0 | 0 / 1 | Millonarios | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1963 | 13 | 312 (312) | 1062 | 0 | 0 / 1 | Millonarios | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1964 | 13 | 311 (312) | 996 | 0 | 0 / 1 | Millonarios | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1965 | 13 | 312 (312) | 992 | 0 | 0 / 1 | Deportivo Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1966 | 14 | 350 (350) | 1147 | 0 | 0 / 0 | Independiente Santa Fe | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1967 | 14 | 364 (364) | 1105 | 0 | 1 / 0 | Deportivo Cali | RSSSF (col67) |
-| 1968 | 14 | 368 (368) | 1121 | 0 | 0 / 2 | Unión Magdalena | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1969 | 14 | 373 (373) | 1060 | 0 | 1 / 2 | Deportivo Cali | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1970 | 14 | 376 (376) | 995 | 0 | 1 / 2 | Deportivo Cali | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1971 | 14 | 379 (379) | 1025 | 0 | 1 / 2 | Independiente Santa Fe | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1972 | 14 | 376 (376) | 845 | 0 | 1 / 2 | Millonarios | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1973 | 14 | 344 (344) | 840 | 0 | 0 / 3 | Atlético Nacional | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1974 | 14 | 361 (361) | 832 | 0 | 1 / 3 | Deportivo Cali | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1975 | 14 | 358 (358) | 873 | 0 | 1 / 0 | Independiente Santa Fe | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1976 | 14 | 361 (361) | 933 | 0 | 4 / 0 | Atlético Nacional | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1977 | 14 | 359 (359) | 897 | 0 | 0 / 4 | Junior de Barranquilla | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1978 | 14 | 365 (365) | 974 | 0 | 4 / 3 | Millonarios | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1979 | 14 | 367 (367) | 914 | 0 | 2 / 4 | América de Cali | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1980 | 14 | 333 (333) | 833 | 0 | 0 / 7 | Junior de Barranquilla | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1981 | 14 | 329 (329) | 836 | 0 | 2 / 4 | Atlético Nacional | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1982 | 14 | 387 (387) | 1078 | 0 | 0 / 4 | América de Cali | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1983 | 14 | 336 (336) | 833 | 0 | 0 / 5 | América de Cali | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1984 | 14 | 336 (336) | 783 | 0 | 2 / 4 | América de Cali | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1985 | 14 | 336 (336) | 873 | 0 | 0 / 5 | América de Cali | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1986 | 8 | 21 (21) | 56 | 0 | 0 / 1 | América de Cali | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1968 | 14 | 368 (368) | 1121 | 0 | 0 / 2 | Unión Magdalena | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1969 | 14 | 373 (373) | 1060 | 0 | 1 / 2 | Deportivo Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1970 | 14 | 376 (376) | 995 | 0 | 1 / 2 | Deportivo Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1971 | 14 | 379 (379) | 1025 | 0 | 1 / 2 | Independiente Santa Fe | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1972 | 14 | 376 (376) | 845 | 0 | 1 / 2 | Millonarios | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1973 | 14 | 344 (344) | 840 | 0 | 0 / 3 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1974 | 14 | 361 (361) | 832 | 0 | 1 / 3 | Deportivo Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1975 | 14 | 358 (358) | 873 | 0 | 1 / 0 | Independiente Santa Fe | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1976 | 14 | 361 (361) | 933 | 0 | 4 / 0 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1977 | 14 | 359 (359) | 897 | 0 | 0 / 4 | Junior de Barranquilla | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1978 | 14 | 365 (365) | 974 | 0 | 4 / 3 | Millonarios | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1979 | 14 | 367 (367) | 914 | 0 | 2 / 4 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1980 | 14 | 333 (333) | 833 | 0 | 0 / 7 | Junior de Barranquilla | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1981 | 14 | 329 (329) | 836 | 0 | 2 / 4 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1982 | 14 | 387 (387) | 1078 | 0 | 0 / 4 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1983 | 14 | 336 (336) | 833 | 0 | 0 / 5 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1984 | 14 | 336 (336) | 783 | 0 | 2 / 4 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1985 | 14 | 336 (336) | 873 | 0 | 0 / 5 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1986 | 8 | 21 (21) | 56 | 0 | 0 / 1 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1987 | 14 | 0 (0) | 0 | 0 | 0 / 0 | Millonarios | RSSSF (col87) |
-| 1988 | 15 | 146 (146) | 336 | 0 | 5 / 4 | Millonarios | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1989 | 15 | 242 (242) | 544 | 0 | 0 / 0 | None | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1990 | 15 | 335 (335) | 752 | 0 | 1 / 5 | América de Cali | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1988 | 15 | 146 (146) | 336 | 0 | 5 / 4 | Millonarios | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1989 | 15 | 242 (242) | 544 | 0 | 0 / 0 | None | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1990 | 15 | 335 (335) | 752 | 0 | 1 / 5 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1991 | 15 | 0 (0) | 0 | 0 | 0 / 0 | Atlético Nacional | RSSSF (col91) |
 | 1992 | 16 | 0 (0) | 0 | 0 | 0 / 0 | América de Cali | RSSSF (col92) |
 | 1993 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Junior de Barranquilla | RSSSF (col93) |
 | 1994 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Atlético Nacional | RSSSF (col94) |
 | 1995 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Junior de Barranquilla | RSSSF (col95) |
-| 1995/96 | 16 | 208 (208) | 541 | 0 | 5 / 4 | Deportivo Cali | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1996/97 | 16 | 380 (380) | 948 | 0 | 4 / 0 | América de Cali | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1998 | 16 | 426 (426) | 1159 | 80 | 0 / 0 | Deportivo Cali | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1999 | 16 | 380 (380) | 997 | 1 | 5 / 2 | Atlético Nacional | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2000 | 16 | 364 (364) | 972 | 972 | 4 / 0 | América de Cali | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2001 | 16 | 378 (378) | 927 | 927 | 5 / 0 | América de Cali | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2002 Apertura | 18 | 224 (224) | 504 | 502 | 3 / 0 | América de Cali | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2002 Finalización | 18 | 224 (224) | 525 | 521 | 3 / 0 | Independiente Medellín | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2003 Apertura | 18 | 188 (188) | 449 | 449 | 2 / 1 | Once Caldas | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2003 Finalización | 18 | 188 (188) | 447 | 425 | 3 / 0 | Deportes Tolima | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2004 Apertura | 18 | 188 (188) | 465 | 465 | 3 / 0 | Independiente Medellín | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2004 Finalización | 18 | 188 (188) | 447 | 442 | 3 / 0 | Junior de Barranquilla | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2005 Apertura | 18 | 188 (188) | 456 | 454 | 3 / 0 | Atlético Nacional | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2005 Finalización | 18 | 187 (188) | 464 | 464 | 2 / 1 | Deportivo Cali | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2006 Apertura | 18 | 188 (188) | 475 | 471 | 3 / 0 | Deportivo Pasto | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2006 Finalización | 18 | 188 (179) | 479 | 479 | 3 / 1 | Cúcuta Deportivo | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2007 Apertura | 18 | 188 (188) | 482 | 482 | 3 / 0 | Atlético Nacional | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2007 Finalización | 18 | 189 (188) | 446 | 404 | 3 / 0 | Atlético Nacional | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2008 Apertura | 18 | 188 (188) | 469 | 452 | 3 / 0 | Boyacá Chicó | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2008 Finalización | 18 | 188 (188) | 427 | 427 | 3 / 0 | América de Cali | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2009 Apertura | 18 | 189 (188) | 439 | 411 | 3 / 0 | Once Caldas | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2009 Finalización | 18 | 189 (188) | 530 | 524 | 3 / 0 | Independiente Medellín | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2010 Apertura | 18 | 168 (168) | 457 | 443 | 1 / 0 | Junior de Barranquilla | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2010 Finalización | 18 | 189 (188) | 498 | 496 | 3 / 0 | Once Caldas | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2011 Apertura | 18 | 176 (176) | 475 | 456 | 1 / 0 | Atlético Nacional | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2011 Finalización | 18 | 176 (176) | 429 | 417 | 1 / 0 | Junior de Barranquilla | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2012 Apertura | 18 | 188 (188) | 453 | 453 | 3 / 0 | Independiente Santa Fe | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2012 Finalización | 18 | 188 (188) | 423 | 419 | 2 / 1 | Millonarios | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2013 Apertura | 18 | 188 (188) | 469 | 0 | 3 / 0 | Atlético Nacional | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2013 Finalización | 18 | 188 (188) | 463 | 85 | 3 / 0 | Atlético Nacional | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2014 Apertura | 18 | 176 (176) | 444 | 440 | 1 / 0 | Atlético Nacional | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2014 Finalización | 18 | 188 (188) | 453 | 421 | 3 / 0 | Independiente Santa Fe | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2015 Apertura | 20 | 214 (214) | 523 | 482 | 1 / 0 | Deportivo Cali | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2015 Finalización | 20 | 214 (214) | 459 | 426 | 1 / 0 | Atlético Nacional | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2016 Apertura | 20 | 214 (214) | 534 | 487 | 1 / 0 | Independiente Medellín | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2016 Finalización | 20 | 214 (214) | 498 | 483 | 1 / 0 | Independiente Santa Fe | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2017 Apertura | 20 | 214 (214) | 468 | 453 | 1 / 0 | Atlético Nacional | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2017 Finalización | 20 | 214 (214) | 455 | 421 | 1 / 0 | Millonarios | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2018 Apertura | 20 | 204 (204) | 427 | 359 | 1 / 0 | Deportes Tolima | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2018 Finalización | 20 | 204 (204) | 468 | 415 | 1 / 0 | Junior de Barranquilla | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2019 Apertura | 20 | 226 (226) | 502 | 489 | 3 / 0 | Junior de Barranquilla | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2019 Finalización | 20 | 226 (226) | 508 | 500 | 3 / 0 | América de Cali | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2020 Apertura | 20 | 214 (214) | 517 | 501 | 1 / 0 | América de Cali | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2021 Apertura | 19 | 185 (185) | 408 | 405 | 1 / 0 | Deportes Tolima | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2021 Finalización | 20 | 226 (226) | 521 | 521 | 3 / 0 | Deportivo Cali | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2022 Apertura | 20 | 226 (226) | 491 | 480 | 3 / 0 | Atlético Nacional | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2022 Finalización | 20 | 226 (226) | 529 | 529 | 3 / 0 | Deportivo Pereira | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2023 Apertura | 20 | 226 (226) | 506 | 501 | 3 / 0 | Millonarios | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2023 Finalización | 20 | 226 (226) | 518 | 515 | 3 / 0 | Junior de Barranquilla | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2024 Apertura | 20 | 216 (216) | 467 | 459 | 3 / 0 | Atlético Bucaramanga | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2024 Finalización | 20 | 216 (216) | 473 | 467 | 3 / 0 | Atlético Nacional | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2025 Apertura | 20 | 226 (226) | 489 | 486 | 3 / 0 | Independiente Santa Fe | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2025 Finalización | 20 | 226 (226) | 547 | 544 | 3 / 0 | Junior de Barranquilla | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1995/96 | 16 | 208 (208) | 541 | 0 | 5 / 4 | Deportivo Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1996/97 | 16 | 380 (380) | 948 | 0 | 4 / 0 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1998 | 16 | 426 (426) | 1159 | 80 | 0 / 0 | Deportivo Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1999 | 16 | 380 (380) | 997 | 1 | 5 / 2 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2000 | 16 | 364 (364) | 972 | 972 | 4 / 0 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2001 | 16 | 378 (378) | 927 | 927 | 5 / 0 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2002 Apertura | 18 | 224 (224) | 504 | 502 | 3 / 0 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2002 Finalización | 18 | 224 (224) | 525 | 521 | 3 / 0 | Independiente Medellín | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2003 Apertura | 18 | 188 (188) | 449 | 449 | 2 / 1 | Once Caldas | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2003 Finalización | 18 | 188 (188) | 447 | 425 | 3 / 0 | Deportes Tolima | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2004 Apertura | 18 | 188 (188) | 465 | 465 | 3 / 0 | Independiente Medellín | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2004 Finalización | 18 | 188 (188) | 447 | 442 | 3 / 0 | Junior de Barranquilla | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2005 Apertura | 18 | 188 (188) | 456 | 454 | 3 / 0 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2005 Finalización | 18 | 187 (188) | 464 | 464 | 2 / 1 | Deportivo Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2006 Apertura | 18 | 188 (188) | 475 | 471 | 3 / 0 | Deportivo Pasto | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2006 Finalización | 18 | 188 (179) | 479 | 479 | 3 / 1 | Cúcuta Deportivo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2007 Apertura | 18 | 188 (188) | 482 | 482 | 3 / 0 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2007 Finalización | 18 | 189 (188) | 446 | 404 | 3 / 0 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2008 Apertura | 18 | 188 (188) | 469 | 452 | 3 / 0 | Boyacá Chicó | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2008 Finalización | 18 | 188 (188) | 427 | 427 | 3 / 0 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2009 Apertura | 18 | 189 (188) | 439 | 411 | 3 / 0 | Once Caldas | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2009 Finalización | 18 | 189 (188) | 530 | 524 | 3 / 0 | Independiente Medellín | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2010 Apertura | 18 | 168 (168) | 457 | 443 | 1 / 0 | Junior de Barranquilla | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2010 Finalización | 18 | 189 (188) | 498 | 496 | 3 / 0 | Once Caldas | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2011 Apertura | 18 | 176 (176) | 475 | 456 | 1 / 0 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2011 Finalización | 18 | 176 (176) | 429 | 417 | 1 / 0 | Junior de Barranquilla | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2012 Apertura | 18 | 188 (188) | 453 | 453 | 3 / 0 | Independiente Santa Fe | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2012 Finalización | 18 | 188 (188) | 423 | 419 | 2 / 1 | Millonarios | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2013 Apertura | 18 | 188 (188) | 469 | 0 | 3 / 0 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2013 Finalización | 18 | 188 (188) | 463 | 85 | 3 / 0 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2014 Apertura | 18 | 176 (176) | 444 | 440 | 1 / 0 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2014 Finalización | 18 | 188 (188) | 453 | 421 | 3 / 0 | Independiente Santa Fe | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2015 Apertura | 20 | 214 (214) | 523 | 482 | 1 / 0 | Deportivo Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2015 Finalización | 20 | 214 (214) | 459 | 426 | 1 / 0 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2016 Apertura | 20 | 214 (214) | 534 | 487 | 1 / 0 | Independiente Medellín | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2016 Finalización | 20 | 214 (214) | 498 | 483 | 1 / 0 | Independiente Santa Fe | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2017 Apertura | 20 | 214 (214) | 468 | 453 | 1 / 0 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2017 Finalización | 20 | 214 (214) | 455 | 421 | 1 / 0 | Millonarios | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2018 Apertura | 20 | 204 (204) | 427 | 359 | 1 / 0 | Deportes Tolima | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2018 Finalización | 20 | 204 (204) | 468 | 415 | 1 / 0 | Junior de Barranquilla | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2019 Apertura | 20 | 226 (226) | 502 | 489 | 3 / 0 | Junior de Barranquilla | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2019 Finalización | 20 | 226 (226) | 508 | 500 | 3 / 0 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2020 Apertura | 20 | 214 (214) | 517 | 501 | 1 / 0 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2021 Apertura | 19 | 185 (185) | 408 | 405 | 1 / 0 | Deportes Tolima | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2021 Finalización | 20 | 226 (226) | 521 | 521 | 3 / 0 | Deportivo Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2022 Apertura | 20 | 226 (226) | 491 | 480 | 3 / 0 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2022 Finalización | 20 | 226 (226) | 529 | 529 | 3 / 0 | Deportivo Pereira | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2023 Apertura | 20 | 226 (226) | 506 | 501 | 3 / 0 | Millonarios | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2023 Finalización | 20 | 226 (226) | 518 | 515 | 3 / 0 | Junior de Barranquilla | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2024 Apertura | 20 | 216 (216) | 467 | 459 | 3 / 0 | Atlético Bucaramanga | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2024 Finalización | 20 | 216 (216) | 473 | 467 | 3 / 0 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2025 Apertura | 20 | 226 (226) | 489 | 486 | 3 / 0 | Independiente Santa Fe | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2025 Finalización | 20 | 226 (226) | 547 | 544 | 3 / 0 | Junior de Barranquilla | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 
 ## Conferência e correções, edição a edição
 
@@ -924,8 +924,8 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 
 ### 2015 Finalización
 
-- ESPN: 213 jogos casados
-- decidido fora de campo — Deportivo Cali Jaguares de Córdoba (2015-07-12): awarded 0-3, originally 0-1; Cali fielded Oct 11]                                   suspended player
+- ESPN: 214 jogos casados
+- decidido fora de campo — Deportivo Cali Jaguares de Córdoba (2015-07-12): awarded 0-3, originally 0-1; Cali fielded
 
 ### 2016 Apertura
 

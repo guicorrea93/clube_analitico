@@ -4,7 +4,7 @@ Para o agente de coleta América do Sul (agente 4) que for continuar este trabal
 `docs/agentes-internacionais-COMECE-AQUI.md`, com o formato do pacote, as pastas de cada agente e as regras de identidade
 dos clubes. Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 22/11/2026.
+Última atualização: 04/12/2026 (correções da revisão de 03/12, bloco "Antes da próxima coleta").
 
 **Documentação completa:** `coleta/comum-sulamerica/documentacao/`. Tem o índice (`README.md`) e uma ficha por competição,
 com:
@@ -94,6 +94,33 @@ Os números de gols, cartões, conferência e cobertura estão no `README.md` da
 da América do Sul estão todas coletadas (a do Brasil é de outros agentes).
 
 ## 3. De onde continuar (pendências, em ordem)
+
+**Revisão de 03/12/2026: PARE a `par-2` até fechar o plano `docs/revisao/plano-coleta-sulamerica.md`** (137 ids; a
+correção de cada um está no `docs/revisao/achados.csv`, depois de "SUGESTÃO:"). Ordem: "Antes da próxima coleta", depois
+"Errado no ar", depois cada competição de cima para baixo. Depois de cada bloco: reimportar, `testar_carga.py`,
+`documentar.py` e escrever os ids corrigidos no fim de `docs/coleta/pedidos-sulamerica.md`.
+- **04/12: bloco "Antes da próxima coleta" feito (sem commit; espera o ok do Guilherme).** O que mudou:
+  - `rsssf_sul.py`, datas: mês por extenso ("August 13", `_mes` só aceita começo de nome de mês: "Junior" não é junho);
+    colchete que fecha na linha de baixo e "[Apr 24, Estádio]" (`_colchete_de_data`; "[Julio 60; Marzán 40]" é linha de
+    autores); ano escrito fora da temporada vale só para a linha; temporada aaaa/bb: julho a dezembro em `ano_ini`, o resto
+    em `ano_fim` (`por_mes`; as copas usam `por_mes=False`, a ordem da página); temporada de um ano: vira o ano só com até 3
+    meses de distância ("[Nov 1]" -> "[Mar 12]" é a 2ª zona); copas: fase nova sem data não herda a data
+    (`data_por_fase`). Resultado: nenhum jogo nem placar mudou; datas fora da temporada (revisao/SAB/datas_ano_errado.py)
+    arg-2 2.000 -> 135 (1928, que terminou em 1929), ven-1 559 -> 0, arg-1 926 -> 612 (1922-1930, temporadas que terminaram
+    no ano seguinte, com acerto próprio no importar).
+  - `ordem_final.py` (novo), classificação pela D-02: tabela publicada só com todos os jogos da edição
+    (`tabela_da_edicao`); senão calculada: campeão, vice, fase alcançada, ordem da fase final de liga com grupos
+    (`ordem_fases`; quadrangular é fase de liga mesmo onde o `eh_mata` o põe fora da conferência), pontos da campanha;
+    `notas_rebaixamento` ("Relegated" da página; "to Relegation Group" e "Relegation Playoff" não são queda);
+    `ajustes_publicados` (punição da tabela, chi-1); `vencedor` e `aplica_desempates` (gols, pênaltis, gol fora). Usado em
+    arg-2, bol-1, chi-1, col-1, col-2, ecu-1, ecu-2, uru-2 e ven-1 (ainda não em arg-1, par-1, per-1, uru-1).
+  - copas (`copa_rsssf.py`): vencedor da disputa do 3º lugar em 3º; relatório lista os placares diferentes da ESPN.
+  - `outras_fontes.casar()` das 10 ligas: sem lado reconhecido não casa; a ligação só fica se o código da ESPN, pela
+    maioria das ligações, é o clube do jogo (a mesma função está copiada em ligas de outros agentes: avisado no recado).
+  - Pendências que ficaram do bloco: rebaixado do desempate do rebaixamento (antes os dois saíam rebaixados; agora
+    nenhum); 1997 Clausura do chi-1 sem os rebaixados da "Overall Table" (ela está só no trecho do Apertura); nomes "2011
+    Adecuación" e "2017 Clausura" da bol-1 (só o ano foi corrigido); datas da Wikipédia nas copas (CHICOPA-002,
+    VENCOPA-001: hoje ficam vazias).
 
 **Vale acima de tudo: `docs/coleta/plano-de-coleta.md` (Guilherme, 25/11).** Fases: 1) 1ªs divisões; 2) copas
 nacionais; 3) 2ªs divisões; 4) o resto (3ª divisão e abaixo, supercopa e copa da liga, regionais). Sempre na ordem do

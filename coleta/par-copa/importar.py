@@ -40,7 +40,7 @@ FASES = [
     (r"^1/8 Finals", "Oitavas de final"),
     (r"^Quarterfinals", "Quartas de final"),
     (r"^Semifinals", "Semifinal"),
-    (r"^Third Place Playoff", "Disputa do 3º lugar"),
+    (r"^Third Place (Playoff|Match)", "Disputa do 3º lugar"),   # "Match" em 2019, 2021, 2022, 2024 e 2025 (PARCOPA-002)
     (r"^Final\b(?! Table)", "Final"),
 ]
 

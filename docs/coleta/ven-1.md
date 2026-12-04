@@ -57,73 +57,73 @@ Gerado por `python coleta/ven-1/importar.py`. Pacote em `data/coleta/ven-1/pacot
 | 1957 | 6 | 45 (45) | 191 | 0 | 1 / 0 | Universidad Central | RSSSF (venez57) |
 | 1958 | 5 | 20 (20) | 52 | 0 | 1 / 0 | Deportivo Portugués | RSSSF (venez58) |
 | 1959 | 5 | 30 (30) | 115 | 0 | 1 / 0 | Deportivo Español de Caracas | RSSSF (venez59) |
-| 1960 | 4 | 15 (15) | 50 | 0 | 1 / 1 | Deportivo Portugués | RSSSF (venez60) |
+| 1960 | 4 | 15 (15) | 50 | 0 | 1 / 1 | Deportivo Portugués | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1961 | 5 | 40 (39) | 139 | 0 | 1 / 0 | Deportivo Italia | RSSSF (venez61) |
-| 1962 | 6 | 62 (55) | 181 | 0 | 1 / 0 | Deportivo Portugués | RSSSF (venez62) |
-| 1963 | 6 | 37 (37) | 136 | 0 | 2 / 0 | Deportivo Italia | RSSSF (venez63) |
-| 1964 | 6 | 62 (62) | 188 | 0 | 0 / 2 | Deportivo Galicia | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1962 | 6 | 62 (55) | 181 | 0 | 1 / 0 | Deportivo Portugués | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1963 | 6 | 37 (37) | 136 | 0 | 2 / 0 | Deportivo Italia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1964 | 6 | 62 (62) | 188 | 0 | 0 / 2 | Deportivo Galicia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1965 | 8 | 112 (112) | 337 | 0 | 1 / 0 | Lara FC | RSSSF (venez65) |
 | 1966 | 9 | 108 (108) | 314 | 0 | 1 / 0 | Deportivo Italia | RSSSF (venez66) |
 | 1967 | 9 | 128 (128) | 383 | 0 | 1 / 0 | Deportivo Portugués | RSSSF (venez67) |
-| 1968 | 10 | 120 (120) | 400 | 0 | 2 / 0 | Unión Deportiva Canarias | RSSSF (venez68) |
+| 1968 | 10 | 120 (120) | 400 | 0 | 2 / 0 | Unión Deportiva Canarias | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1969 | 9 | 144 (144) | 413 | 0 | 1 / 0 | Deportivo Galicia | RSSSF (venez69) |
-| 1970 | 8 | 114 (114) | 286 | 0 | 3 / 0 | Deportivo Galicia | RSSSF (venez70) |
+| 1970 | 8 | 114 (114) | 286 | 0 | 3 / 0 | Deportivo Galicia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1971 | 8 | 112 (112) | 293 | 0 | 1 / 0 | Valencia FC | RSSSF (venez71) |
-| 1972 | 9 | 159 (159) | 335 | 0 | 3 / 0 | Deportivo Italia | RSSSF (venez72) |
-| 1973 | 9 | 145 (144) | 322 | 0 | 0 / 1 | Portuguesa FC | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1974 | 8 | 126 (126) | 333 | 0 | 2 / 0 | Deportivo Galicia | RSSSF (venez74) |
-| 1975 | 8 | 124 (123) | 289 | 0 | 2 / 0 | Portuguesa FC | RSSSF (venez75) |
-| 1976 | 8 | 124 (124) | 301 | 0 | 2 / 0 | Portuguesa FC | RSSSF (venez76) |
-| 1977 | 12 | 169 (169) | 428 | 0 | 2 / 1 | Portuguesa FC | RSSSF (venez77) |
-| 1978 | 12 | 162 (162) | 396 | 0 | 2 / 0 | Portuguesa FC | RSSSF (venez78) |
-| 1979 | 12 | 162 (162) | 350 | 0 | 2 / 0 | Deportivo Táchira | RSSSF (venez79) |
-| 1980 | 11 | 140 (140) | 266 | 0 | 1 / 1 | Estudiantes de Mérida | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1981 | 12 | 168 (168) | 332 | 0 | 4 / 0 | Deportivo Táchira | RSSSF (venez81) |
-| 1982 | 12 | 162 (162) | 329 | 0 | 1 / 1 | Atlético San Cristóbal | RSSSF (venez82) |
+| 1972 | 9 | 159 (159) | 335 | 0 | 3 / 0 | Deportivo Italia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1973 | 9 | 145 (144) | 322 | 0 | 0 / 1 | Portuguesa FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1974 | 8 | 126 (126) | 333 | 0 | 2 / 0 | Deportivo Galicia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1975 | 8 | 124 (123) | 289 | 0 | 2 / 0 | Portuguesa FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1976 | 8 | 124 (124) | 301 | 0 | 2 / 0 | Portuguesa FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1977 | 12 | 169 (169) | 428 | 0 | 2 / 1 | Portuguesa FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1978 | 12 | 162 (162) | 396 | 0 | 2 / 0 | Portuguesa FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1979 | 12 | 162 (162) | 350 | 0 | 2 / 0 | Deportivo Táchira | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1980 | 11 | 140 (140) | 266 | 0 | 1 / 1 | Estudiantes de Mérida | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1981 | 12 | 168 (168) | 332 | 0 | 4 / 0 | Deportivo Táchira | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1982 | 12 | 162 (162) | 329 | 0 | 1 / 1 | Atlético San Cristóbal | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1983 | 10 | 90 (89) | 199 | 0 | 1 / 0 | Universidad de Los Andes | RSSSF (venez83) |
-| 1984 | 11 | 166 (166) | 334 | 0 | 1 / 1 | Deportivo Táchira | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1985 | 10 | 120 (120) | 257 | 0 | 0 / 2 | Estudiantes de Mérida | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1986 | 11 | 80 (80) | 154 | 0 | 2 / 1 | Deportivo Táchira | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1986/87 | 14 | 224 (224) | 430 | 0 | 3 / 0 | CS Marítimo | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1987/88 | 14 | 238 (238) | 596 | 0 | 1 / 1 | CS Marítimo | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1988/89 | 16 | 240 (240) | 641 | 0 | 0 / 1 | Mineros de Guayana | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1989/90 | 16 | 241 (241) | 560 | 0 | 1 / 0 | CS Marítimo | RSSSF (venez90) |
-| 1990/91 | 16 | 240 (240) | 536 | 0 | 0 / 1 | Universidad de Los Andes | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1991/92 | 16 | 240 (240) | 602 | 0 | 0 / 1 | Caracas FC | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1992/93 | 16 | 241 (242) | 664 | 0 | 0 / 1 | CS Marítimo | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1984 | 11 | 166 (166) | 334 | 0 | 1 / 1 | Deportivo Táchira | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1985 | 10 | 120 (120) | 257 | 0 | 0 / 2 | Estudiantes de Mérida | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1986 | 11 | 80 (80) | 154 | 0 | 2 / 1 | Deportivo Táchira | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1986/87 | 14 | 224 (224) | 430 | 0 | 3 / 0 | CS Marítimo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1987/88 | 14 | 238 (238) | 596 | 0 | 1 / 1 | CS Marítimo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1988/89 | 16 | 240 (240) | 641 | 0 | 0 / 1 | Mineros de Guayana | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1989/90 | 16 | 241 (241) | 560 | 0 | 1 / 0 | CS Marítimo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1990/91 | 16 | 240 (240) | 536 | 0 | 0 / 1 | Universidad de Los Andes | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1991/92 | 16 | 240 (240) | 602 | 0 | 0 / 1 | Caracas FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1992/93 | 16 | 241 (242) | 664 | 0 | 0 / 1 | CS Marítimo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1993/94 | 16 | 231 (231) | 608 | 0 | 0 / 0 | Caracas FC | RSSSF (venez94) |
 | 1994/95 | 23 | 203 (203) | 548 | 0 | 0 / 0 | Caracas FC | RSSSF (venez95) |
-| 1995/96 | 18 | 236 (236) | 683 | 0 | 3 / 2 | Minervén | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1996/97 | 12 | 226 (226) | 548 | 9 | 1 / 1 | Caracas FC | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1997/98 | 12 | 266 (266) | 745 | 1 | 1 / 1 | Atlético Zulia | RSSSF (venez98) |
-| 1998/99 | 13 | 224 (224) | 608 | 9 | 2 / 0 | Deportivo Italia | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1999/00 | 12 | 275 (275) | 746 | 0 | 2 / 2 | Deportivo Táchira | RSSSF (venez00) |
-| 2000/01 | 17 | 204 (204) | 528 | 7 | 3 / 0 | Caracas FC | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2001/02 | 10 | 182 (182) | 532 | 0 | 3 / 0 | Nacional Táchira | RSSSF (venez02) |
-| 2002/03 | 10 | 182 (182) | 403 | 396 | 3 / 0 | Caracas FC | RSSSF (venez03) |
-| 2003/04 | 10 | 180 (180) | 427 | 366 | 2 / 1 | Caracas FC | RSSSF (venez04) |
+| 1995/96 | 18 | 236 (236) | 683 | 0 | 3 / 2 | Minervén | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1996/97 | 12 | 226 (226) | 548 | 9 | 1 / 1 | Caracas FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1997/98 | 12 | 266 (266) | 745 | 1 | 1 / 1 | Atlético Zulia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1998/99 | 13 | 224 (224) | 608 | 9 | 2 / 0 | Deportivo Italia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1999/00 | 12 | 275 (275) | 746 | 0 | 2 / 2 | Deportivo Táchira | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2000/01 | 17 | 204 (204) | 528 | 7 | 3 / 0 | Caracas FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2001/02 | 10 | 182 (182) | 532 | 0 | 3 / 0 | Nacional Táchira | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2002/03 | 10 | 182 (182) | 403 | 396 | 3 / 0 | Caracas FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2003/04 | 10 | 180 (180) | 427 | 366 | 2 / 1 | Caracas FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2004/05 | 10 | 180 (180) | 460 | 460 | 3 / 0 | Unión Atlético Maracaibo | RSSSF (venez05) |
-| 2005/06 | 10 | 183 (182) | 465 | 465 | 3 / 0 | Caracas FC | RSSSF (venez06) |
-| 2006/07 | 10 | 182 (182) | 438 | 438 | 3 / 0 | Caracas FC | RSSSF (venez07) |
-| 2007/08 | 18 | 308 (308) | 826 | 823 | 3 / 1 | Deportivo Táchira | RSSSF (venez08) |
-| 2008/09 | 18 | 310 (308) | 776 | 776 | 1 / 2 | Caracas FC | RSSSF (venez09) |
-| 2009/10 | 18 | 309 (308) | 823 | 721 | 3 / 0 | Caracas FC | RSSSF (venez2010) |
-| 2010/11 | 18 | 307 (307) | 775 | 736 | 1 / 1 | Deportivo Táchira | RSSSF (venez2011) |
-| 2011/12 | 18 | 304 (306) | 699 | 627 | 0 / 2 | Deportivo Lara | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2012/13 | 18 | 308 (308) | 738 | 654 | 3 / 0 | Zamora FC | RSSSF (venez2013) |
-| 2013/14 | 18 | 308 (308) | 790 | 327 | 2 / 0 | Zamora FC | RSSSF (venez2014) |
-| 2014/15 | 18 | 308 (308) | 737 | 0 | 2 / 0 | Deportivo Táchira | RSSSF (venez2015) |
-| 2015 | 20 | 204 (204) | 503 | 0 | 1 / 0 | Zamora FC | RSSSF (venez2016) |
-| 2016 | 20 | 410 (410) | 1027 | 0 | 2 / 0 | Zamora FC | RSSSF (venez2016) |
-| 2017 | 18 | 336 (336) | 825 | 0 | 2 / 0 | Monagas SC | RSSSF (venez2017) |
-| 2018 | 18 | 337 (337) | 776 | 0 | 3 / 0 | Zamora FC | RSSSF (venez2018) |
-| 2019 | 20 | 391 (391) | 999 | 0 | 4 / 0 | Caracas FC | RSSSF (venez2019) |
-| 2020 | 19 | 185 (185) | 438 | 0 | 3 / 0 | Deportivo La Guaira | RSSSF (venez2020) |
-| 2021 | 21 | 303 (303) | 808 | 0 | 5 / 0 | Deportivo Táchira | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2022 | 16 | 253 (253) | 610 | 0 | 2 / 0 | Metropolitanos | RSSSF (venez2022) |
-| 2023 | 15 | 223 (223) | 546 | 0 | 2 / 0 | Deportivo Táchira | RSSSF (venez2023) |
-| 2024 | 14 | 234 (234) | 565 | 0 | 7 / 0 | Deportivo Táchira | RSSSF (venez2024) |
-| 2025 | 14 | 233 (233) | 556 | 0 | 6 / 0 | Universidad Central | RSSSF (venez2025) |
+| 2005/06 | 10 | 183 (182) | 465 | 465 | 3 / 0 | Caracas FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2006/07 | 10 | 182 (182) | 438 | 438 | 3 / 0 | Caracas FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2007/08 | 18 | 308 (308) | 826 | 823 | 3 / 1 | Deportivo Táchira | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2008/09 | 18 | 310 (308) | 776 | 776 | 1 / 2 | Caracas FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2009/10 | 18 | 309 (308) | 823 | 721 | 3 / 0 | Caracas FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2010/11 | 18 | 307 (307) | 775 | 736 | 1 / 1 | Deportivo Táchira | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2011/12 | 18 | 304 (306) | 699 | 627 | 0 / 2 | Deportivo Lara | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2012/13 | 18 | 308 (308) | 738 | 654 | 3 / 0 | Zamora FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2013/14 | 18 | 308 (308) | 790 | 327 | 2 / 0 | Zamora FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2014/15 | 18 | 308 (308) | 737 | 0 | 2 / 0 | Deportivo Táchira | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2015 | 20 | 204 (204) | 503 | 0 | 1 / 0 | Zamora FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2016 | 20 | 410 (410) | 1027 | 0 | 2 / 0 | Zamora FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2017 | 18 | 336 (336) | 825 | 0 | 2 / 0 | Monagas SC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2018 | 18 | 337 (337) | 776 | 0 | 3 / 0 | Zamora FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2019 | 20 | 391 (391) | 999 | 0 | 4 / 0 | Caracas FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2020 | 19 | 185 (185) | 438 | 0 | 3 / 0 | Deportivo La Guaira | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2021 | 21 | 303 (303) | 808 | 0 | 5 / 0 | Deportivo Táchira | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2022 | 16 | 253 (253) | 610 | 0 | 2 / 0 | Metropolitanos | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2023 | 15 | 223 (223) | 546 | 0 | 2 / 0 | Deportivo Táchira | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2024 | 14 | 234 (234) | 565 | 0 | 7 / 0 | Deportivo Táchira | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2025 | 14 | 233 (233) | 556 | 0 | 6 / 0 | Universidad Central | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 
 ## Conferência e correções, edição a edição
 
@@ -515,9 +515,9 @@ Gerado por `python coleta/ven-1/importar.py`. Pacote em `data/coleta/ven-1/pacot
 
 - tabela publicada x jogos — venez00:18: Nacional Táchira tabela [22, 5, 7, 10, 19, 36] jogos [22, 4, 8, 10, 19, 36] — a outra tabela publicada (venez00) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — venez00:478: Nacional Táchira tabela [44, 9, 15, 20, 36, 67] jogos [44, 8, 16, 20, 36, 67] — a outra tabela publicada (venez00) fecha com os jogos: o erro é desta tabela
-- decidido fora de campo — Deportivo Italia Nacional Táchira (2000-12-22): awarded 2-0
-- decidido fora de campo — Deportivo Táchira El Vigía FC (2001-03-08): awarded 3-0
-- decidido fora de campo — Deportivo Italia Trujillanos (2001-04-30): awarded 1-0
+- decidido fora de campo — Deportivo Italia Nacional Táchira (1999-12-22): awarded 2-0
+- decidido fora de campo — Deportivo Táchira El Vigía FC (2000-03-08): awarded 3-0
+- decidido fora de campo — Deportivo Italia Trujillanos (2000-04-30): awarded 1-0
 
 ### 2000/01
 
@@ -565,7 +565,7 @@ Gerado por `python coleta/ven-1/importar.py`. Pacote em `data/coleta/ven-1/pacot
 
 ### 2006/07
 
-- ESPN: 181 jogos casados
+- ESPN: 182 jogos casados
 
 ### 2007/08
 
@@ -584,7 +584,7 @@ Gerado por `python coleta/ven-1/importar.py`. Pacote em `data/coleta/ven-1/pacot
 
 ### 2009/10
 
-- ESPN: 307 jogos casados
+- ESPN: 308 jogos casados
 - abandonado/suspenso, sem valer — Deportivo Táchira Caracas FC (2009-11-04): abandoned at 0-0 at half-time
 
 ### 2010/11

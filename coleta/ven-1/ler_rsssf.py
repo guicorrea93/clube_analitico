@@ -32,6 +32,7 @@ FASES = [
     (r"^(Liguillas|Liguilla Pre Libertadores|Cuadrangular (Libertadores|Pre-Conmebol)|Hexagonal para Copa Libertadores( de America)?|"
      r"Liguilla [ABC] \(.*\))" + _FIM, "Liguillas"),
     (r"^Hexagonal 2" + _FIM, "Hexagonal 2"),
+    (r"^Hexagonal B" + _FIM, "Hexagonal B"),   # 2021: 7º a 11º, depois da "Championship Final" (VEN1-001)
     (r"^(Championship (Group|Round|Liguilla)|Liguilla Final|Final Liguilla|Final (Group|Round|Stage|Phase)|Hexagonal Final|"
      r"Hexagonal Clausura|Hexagonal 1|Cuadrangular [Ff]inal|Octogonal Final|Liguilla|Playoff Stage)" + _FIM,
      "Fase final"),   # Playoff Stage (1963): grupo antes da final

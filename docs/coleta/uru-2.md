@@ -51,9 +51,9 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 | 1940 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Cerro | - |
 | 1941 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Cerro | - |
 | 1942 | 8 | 56 (56) | 153 | 0 | 1 / 0 | Miramar | RSSSF (uru42) |
-| 1943 | 8 | 62 (62) | 198 | 0 | 2 / 1 | River Plate de Montevideo | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1943 | 8 | 62 (62) | 198 | 0 | 2 / 1 | River Plate de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1944 | 8 | 56 (56) | 226 | 0 | 1 / 0 | Rampla Juniors | RSSSF (uru44) |
-| 1945 | 8 | 55 (56) | 186 | 0 | 0 / 1 | Progreso | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1945 | 8 | 55 (56) | 186 | 0 | 0 / 1 | Progreso | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1946 | 8 | 56 (56) | 192 | 0 | 1 / 0 | Cerro | RSSSF (uru46) |
 | 1947 | 8 | 56 (56) | 190 | 0 | 1 / 0 | Danubio | RSSSF (uru47) |
 | 1948 | 8 | 28 (28) | 115 | 0 | 1 / 0 | None | RSSSF (uru48) |
@@ -61,14 +61,14 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 | 1950 | 8 | 56 (56) | 223 | 0 | 1 / 0 | Defensor Sporting | RSSSF (uru50) |
 | 1951 | 8 | 56 (56) | 172 | 0 | 1 / 0 | Sud América | RSSSF (uru51) |
 | 1952 | 8 | 56 (56) | 167 | 0 | 1 / 0 | Montevideo Wanderers | RSSSF (uru52) |
-| 1953 | 8 | 59 (59) | 163 | 0 | 2 / 0 | Miramar | RSSSF (uru53) |
+| 1953 | 8 | 59 (59) | 163 | 0 | 2 / 0 | Miramar | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1954 | 8 | 84 (84) | 305 | 0 | 1 / 0 | Sud América | RSSSF (uru54) |
 | 1955 | 8 | 84 (84) | 335 | 0 | 1 / 0 | Racing de Montevideo | RSSSF (uru55) |
 | 1956 | 8 | 84 (84) | 239 | 0 | 1 / 0 | Fénix | RSSSF (uru56) |
 | 1957 | 8 | 0 (0) | 0 | 0 | 0 / 0 | Sud América | RSSSF (uru57) |
 | 1958 | 8 | 0 (0) | 0 | 0 | 0 / 0 | Racing de Montevideo | RSSSF (uru58) |
 | 1959 | 8 | 0 (0) | 0 | 0 | 0 / 0 | Fénix | RSSSF (uru59) |
-| 1960 | 8 | 84 (84) | 277 | 0 | 0 / 1 | Danubio | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1960 | 8 | 84 (84) | 277 | 0 | 0 / 1 | Danubio | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1961 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Central Español | - |
 | 1962 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Montevideo Wanderers | - |
 | 1963 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Sud América | - |
@@ -78,7 +78,7 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 | 1967 | 0 | 0 (0) | 0 | 0 | 0 / 0 | River Plate de Montevideo | - |
 | 1968 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Bella Vista | - |
 | 1969 | 9 | 72 (72) | 178 | 0 | 1 / 0 | Huracán Buceo | RSSSF (uru69) |
-| 1970 | 9 | 78 (78) | 200 | 0 | 1 / 1 | Danubio | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1970 | 9 | 78 (78) | 200 | 0 | 1 / 1 | Danubio | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1971 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Rentistas | - |
 | 1972 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Montevideo Wanderers | - |
 | 1973 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Fénix | - |
@@ -92,21 +92,21 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 | 1981 | 0 | 0 (0) | 0 | 0 | 0 / 0 | El Tanque Sisley | - |
 | 1982 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Colón de Montevideo | - |
 | 1983 | 10 | 90 (90) | 212 | 0 | 1 / 0 | Central Español | RSSSF (uru83) |
-| 1984 | 10 | 90 (90) | 211 | 0 | 0 / 1 | River Plate de Montevideo | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1985 | 10 | 91 (91) | 199 | 0 | 1 / 0 | Fénix | RSSSF (uru85) |
-| 1986 | 10 | 97 (97) | 193 | 0 | 1 / 1 | Miramar Misiones | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1987 | 10 | 99 (99) | 240 | 0 | 2 / 0 | Liverpool de Montevideo | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1988 | 10 | 96 (96) | 203 | 0 | 2 / 0 | Rentistas | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1989 | 10 | 93 (93) | 220 | 0 | 2 / 0 | Racing de Montevideo | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1990 | 10 | 92 (92) | 192 | 0 | 2 / 0 | El Tanque Sisley | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1991 | 10 | 91 (91) | 212 | 0 | 1 / 0 | River Plate de Montevideo | RSSSF (uru91) |
-| 1992 | 12 | 153 (153) | 341 | 0 | 2 / 1 | Rampla Juniors | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1984 | 10 | 90 (90) | 211 | 0 | 0 / 1 | River Plate de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1985 | 10 | 91 (91) | 199 | 0 | 1 / 0 | Fénix | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1986 | 10 | 97 (97) | 193 | 0 | 1 / 1 | Miramar Misiones | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1987 | 10 | 99 (99) | 240 | 0 | 2 / 0 | Liverpool de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1988 | 10 | 96 (96) | 203 | 0 | 2 / 0 | Rentistas | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1989 | 10 | 93 (93) | 220 | 0 | 2 / 0 | Racing de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1990 | 10 | 92 (92) | 192 | 0 | 2 / 0 | El Tanque Sisley | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1991 | 10 | 91 (91) | 212 | 0 | 1 / 0 | River Plate de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1992 | 12 | 153 (153) | 341 | 0 | 2 / 1 | Rampla Juniors | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1993 | 12 | 132 (132) | 292 | 0 | 1 / 0 | Basáñez | RSSSF (uru93) |
-| 1994 | 12 | 133 (133) | 331 | 0 | 1 / 0 | Sud América | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1995 | 13 | 156 (156) | 404 | 0 | 0 / 2 | Huracán Buceo | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1994 | 12 | 133 (133) | 331 | 0 | 1 / 0 | Sud América | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1995 | 13 | 156 (156) | 404 | 0 | 0 / 2 | Huracán Buceo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1996 | 12 | 134 (134) | 299 | 0 | 1 / 0 | Rentistas | RSSSF (uru96) |
-| 1997 | 13 | 158 (158) | 411 | 0 | 2 / 0 | Bella Vista | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1998 | 14 | 191 (191) | 488 | 482 | 4 / 0 | Cerro | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1997 | 13 | 158 (158) | 411 | 0 | 2 / 0 | Bella Vista | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1998 | 14 | 191 (191) | 488 | 482 | 4 / 0 | Cerro | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1999 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Juventud de Las Piedras | - |
 | 2000 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Montevideo Wanderers | - |
 | 2001 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Villa Española | - |
@@ -118,23 +118,23 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 | 2006/07 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Fénix | - |
 | 2007/08 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Racing de Montevideo | - |
 | 2008/09 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Fénix | - |
-| 2009/10 | 12 | 140 (140) | 394 | 366 | 3 / 0 | El Tanque Sisley | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2010/11 | 12 | 138 (138) | 356 | 345 | 1 / 0 | Rentistas | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2011/12 | 13 | 170 (170) | 423 | 403 | 0 / 1 | Central Español | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2012/13 | 14 | 200 (200) | 493 | 493 | 1 / 1 | Sud América | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2013/14 | 14 | 196 (196) | 485 | 485 | 1 / 0 | Tacuarembó | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2014/15 | 15 | 216 (216) | 615 | 615 | 1 / 0 | Liverpool de Montevideo | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2015/16 | 15 | 157 (157) | 430 | 427 | 2 / 2 | Rampla Juniors | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 2009/10 | 12 | 140 (140) | 394 | 366 | 3 / 0 | El Tanque Sisley | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2010/11 | 12 | 138 (138) | 356 | 345 | 1 / 0 | Rentistas | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2011/12 | 13 | 170 (170) | 423 | 403 | 0 / 1 | Central Español | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2012/13 | 14 | 200 (200) | 493 | 493 | 1 / 1 | Sud América | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2013/14 | 14 | 196 (196) | 485 | 485 | 1 / 0 | Tacuarembó | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2014/15 | 15 | 216 (216) | 615 | 615 | 1 / 0 | Liverpool de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2015/16 | 15 | 157 (157) | 430 | 427 | 2 / 2 | Rampla Juniors | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2016 | 13 | 78 (78) | 184 | 182 | 1 / 0 | El Tanque Sisley | RSSSF (uru2016a) |
-| 2017 | 15 | 224 (224) | 537 | 537 | 1 / 1 | Montevideo City Torque | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 2017 | 15 | 224 (224) | 537 | 537 | 1 / 1 | Montevideo City Torque | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2018 | 14 | 184 (182) | 449 | 449 | 1 / 1 | Cerro Largo | RSSSF (uru2018) |
-| 2019 | 12 | 139 (138) | 304 | 299 | 1 / 0 | Montevideo City Torque | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2020 | 12 | 138 (138) | 322 | 322 | 1 / 0 | Cerrito | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2021 | 12 | 138 (138) | 298 | 298 | 1 / 0 | Albion de Montevideo | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2022 | 12 | 170 (170) | 360 | 360 | 3 / 0 | Racing de Montevideo | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2023 | 14 | 232 (232) | 557 | 557 | 3 / 0 | Miramar Misiones | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2024 | 14 | 233 (233) | 495 | 489 | 3 / 0 | Plaza Colonia | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2025 | 14 | 231 (231) | 498 | 498 | 3 / 0 | Albion de Montevideo | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 2019 | 12 | 139 (138) | 304 | 299 | 1 / 0 | Montevideo City Torque | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2020 | 12 | 138 (138) | 322 | 322 | 1 / 0 | Cerrito | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2021 | 12 | 138 (138) | 298 | 298 | 1 / 0 | Albion de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2022 | 12 | 170 (170) | 360 | 360 | 3 / 0 | Racing de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2023 | 14 | 232 (232) | 557 | 557 | 3 / 0 | Miramar Misiones | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2024 | 14 | 233 (233) | 495 | 489 | 3 / 0 | Plaza Colonia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2025 | 14 | 231 (231) | 498 | 498 | 3 / 0 | Albion de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 
 ## Conferência e correções, edição a edição
 

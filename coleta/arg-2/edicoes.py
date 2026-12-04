@@ -169,7 +169,8 @@ _CAMP_B = {1949: "Quilmes", 1950: "Lanús", 1951: "Rosario Central", 1952: "Gimn
            1954: "Estudiantes de La Plata", 1955: "Argentinos Juniors", 1956: "Atlanta", 1957: "Central Córdoba (Rosario)",
            1958: "Ferro Carril Oeste (Buenos Aires)", 1959: "Chacarita Juniors", 1960: "Los Andes (Lomas de Zamora)", 1961: "Quilmes",
            1962: "Banfield", 1963: "Ferro Carril Oeste (Buenos Aires)", 1964: "Lanús", 1965: "Colón", 1966: "CA Unión",
-           1967: "Defensores de Belgrano", 1968: "Almagro", 1969: "Ferro Carril Oeste (Buenos Aires)", 1970: "Club Deportivo Morón",
+           1967: "Defensores de Belgrano", 1968: "Almagro", 1969: "Ferro Carril Oeste (Buenos Aires)",
+           1970: "Ferro Carril Oeste (Buenos Aires)",   # D-26 (04/12/2026): o grupo final decidiu título e acesso; a lista dá o Morón, 1º da fase regular
            1971: "Lanús", 1972: "All Boys (Buenos Aires)", 1973: "Banfield", 1974: "Temperley", 1975: "Quilmes",
            1977: "Atlético Estudiantes", 1978: "Ferro Carril Oeste (Buenos Aires)", 1979: "Tigre", 1980: "Sarmiento (Junín)",
            1981: "Nueva Chicago", 1982: "San Lorenzo de Almagro", 1983: "Atlanta", 1984: "Deportivo Español", 1985: "Rosario Central"}

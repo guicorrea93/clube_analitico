@@ -216,7 +216,11 @@ for _a in range(1950, 2026):
             tor = ["Apertura", "Adecuación", "Clausura"]
         base = f"{_a}/{(_a + 1) % 100:02d}"
         for t in tor:
-            EDICOES.append(_e(f"{base} {t}", _a, _a + 1, _TRECHOS[f"{base} {t}"], f"{_nome(_a)}/{(_a + 1) % 100:02d} – {t}"))
+            # BOL1-008 (04/12/2026): torneios de um ano só dentro da temporada europeia: Adecuación 2011 (jan-mai/2011),
+            # Adecuación 2017 (jan-jun/2017) e Clausura 2017 (jul-dez/2017); o ano certo vale para as datas e a ESPN
+            anos = {(2011, "Adecuación"): (2011, 2011), (2016, "Adecuación"): (2017, 2017),
+                    (2016, "Clausura"): (2017, 2017)}.get((_a, t), (_a, _a + 1))
+            EDICOES.append(_e(f"{base} {t}", *anos, _TRECHOS[f"{base} {t}"], f"{_nome(_a)}/{(_a + 1) % 100:02d} – {t}"))
         continue
     if _a == 2017:
         continue   # 2016/17

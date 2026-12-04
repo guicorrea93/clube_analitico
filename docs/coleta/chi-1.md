@@ -14,7 +14,7 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 
 | Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|
-| 1933 | 8 | 29 (29) | 131 | 0 | 1 / 0 | Magallanes | RSSSF (chile33) |
+| 1933 | 8 | 29 (29) | 131 | 0 | 1 / 0 | Magallanes | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1934 | 12 | 66 (66) | 402 | 0 | 2 / 0 | Magallanes | RSSSF (chile34) |
 | 1935 | 6 | 30 (30) | 165 | 0 | 1 / 0 | Magallanes | RSSSF (chile35) |
 | 1936 | 6 | 30 (30) | 157 | 0 | 1 / 0 | Audax Italiano | RSSSF (chile36) |
@@ -27,37 +27,37 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 | 1943 | 10 | 90 (90) | 387 | 0 | 1 / 0 | Unión Española | RSSSF (chile43) |
 | 1944 | 12 | 132 (132) | 572 | 0 | 1 / 0 | Colo Colo | RSSSF (chile44) |
 | 1945 | 12 | 132 (132) | 534 | 0 | 1 / 0 | Green Cross de Santiago | RSSSF (chile45) |
-| 1946 | 13 | 192 (192) | 778 | 0 | 3 / 3 | Audax Italiano | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1946 | 13 | 192 (192) | 778 | 0 | 3 / 3 | Audax Italiano | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1947 | 13 | 156 (156) | 588 | 0 | 0 / 1 | Colo Colo | RSSSF (chile47:40) |
-| 1948 | 13 | 156 (156) | 638 | 0 | 0 / 1 | Audax Italiano | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1948 | 13 | 156 (156) | 638 | 0 | 0 / 1 | Audax Italiano | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1949 | 12 | 132 (132) | 510 | 0 | 1 / 0 | Universidad Católica | RSSSF (chile49) |
-| 1950 | 12 | 133 (133) | 551 | 0 | 1 / 0 | Everton de Viña del Mar | RSSSF (chile50) |
-| 1951 | 12 | 163 (163) | 633 | 0 | 2 / 4 | Unión Española | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1950 | 12 | 133 (133) | 551 | 0 | 1 / 0 | Everton de Viña del Mar | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1951 | 12 | 163 (163) | 633 | 0 | 2 / 4 | Unión Española | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1952 | 12 | 198 (198) | 763 | 0 | 1 / 0 | Everton de Viña del Mar | RSSSF (chile52) |
-| 1953 | 14 | 182 (182) | 697 | 0 | 0 / 1 | Colo Colo | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1953 | 14 | 182 (182) | 697 | 0 | 0 / 1 | Colo Colo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1954 | 14 | 225 (225) | 849 | 0 | 5 / 0 | Universidad Católica | RSSSF (chile54:356+chile54:412) |
 | 1955 | 14 | 225 (225) | 815 | 0 | 5 / 0 | Palestino | RSSSF (chile55:356+chile55:412) |
 | 1956 | 14 | 182 (182) | 586 | 0 | 1 / 0 | Colo Colo | RSSSF (chile56) |
-| 1957 | 14 | 185 (185) | 671 | 0 | 2 / 0 | Audax Italiano | RSSSF (chile57) |
+| 1957 | 14 | 185 (185) | 671 | 0 | 2 / 0 | Audax Italiano | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1958 | 14 | 182 (182) | 646 | 0 | 1 / 0 | Santiago Wanderers | RSSSF (chile58) |
-| 1959 | 14 | 183 (183) | 620 | 0 | 1 / 0 | Universidad de Chile | RSSSF (chile59) |
+| 1959 | 14 | 183 (183) | 620 | 0 | 1 / 0 | Universidad de Chile | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1960 | 14 | 182 (182) | 577 | 0 | 1 / 0 | Colo Colo | RSSSF (chile60) |
-| 1961 | 14 | 184 (184) | 685 | 0 | 0 / 1 | Universidad Católica | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1962 | 18 | 306 (306) | 1052 | 0 | 0 / 1 | Universidad de Chile | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1963 | 18 | 306 (306) | 1037 | 0 | 0 / 1 | Colo Colo | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1964 | 18 | 306 (306) | 966 | 0 | 0 / 1 | Universidad de Chile | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1965 | 18 | 306 (306) | 1027 | 0 | 0 / 1 | Universidad de Chile | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1961 | 14 | 184 (184) | 685 | 0 | 0 / 1 | Universidad Católica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1962 | 18 | 306 (306) | 1052 | 0 | 0 / 1 | Universidad de Chile | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1963 | 18 | 306 (306) | 1037 | 0 | 0 / 1 | Colo Colo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1964 | 18 | 306 (306) | 966 | 0 | 0 / 1 | Universidad de Chile | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1965 | 18 | 306 (306) | 1027 | 0 | 0 / 1 | Universidad de Chile | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1966 | 18 | 306 (306) | 933 | 0 | 1 / 0 | Universidad Católica | RSSSF (chile66) |
 | 1967 | 18 | 306 (306) | 943 | 0 | 1 / 0 | Universidad de Chile | RSSSF (chile67) |
 | 1968 | 18 | 324 (324) | 1015 | 0 | 8 / 1 | Santiago Wanderers | RSSSF (chile68:505) |
-| 1969 | 18 | 325 (325) | 990 | 0 | 5 / 1 | Universidad de Chile | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1970 | 18 | 339 (339) | 965 | 0 | 5 / 3 | Colo Colo | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1969 | 18 | 325 (325) | 990 | 0 | 5 / 1 | Universidad de Chile | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1970 | 18 | 339 (339) | 965 | 0 | 5 / 3 | Colo Colo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1971 | 18 | 307 (307) | 853 | 0 | 1 / 0 | Unión San Felipe | RSSSF (chile71:16) |
 | 1972 | 18 | 306 (306) | 874 | 0 | 1 / 0 | Colo Colo | RSSSF (chile72) |
-| 1973 | 18 | 306 (306) | 853 | 0 | 0 / 1 | Unión Española | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1973 | 18 | 306 (306) | 853 | 0 | 0 / 1 | Unión Española | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1974 | 18 | 306 (306) | 962 | 0 | 1 / 0 | Huachipato | RSSSF (chile74) |
-| 1975 | 18 | 307 (307) | 933 | 0 | 1 / 0 | Unión Española | RSSSF (chile75) |
-| 1976 | 18 | 308 (308) | 965 | 0 | 0 / 1 | Everton de Viña del Mar | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1975 | 18 | 307 (307) | 933 | 0 | 1 / 0 | Unión Española | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1976 | 18 | 308 (308) | 965 | 0 | 0 / 1 | Everton de Viña del Mar | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1977 | 18 | 307 (307) | 857 | 0 | 0 / 1 | Unión Española | RSSSF (chile77:16) |
 | 1978 | 18 | 306 (306) | 857 | 0 | 1 / 0 | Palestino | RSSSF (chile78) |
 | 1979 | 18 | 306 (306) | 835 | 0 | 0 / 1 | Colo Colo | RSSSF (chile79:220) |
@@ -65,48 +65,48 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 | 1981 | 16 | 240 (240) | 663 | 0 | 1 / 0 | Colo Colo | RSSSF (chile81:240) |
 | 1982 | 16 | 240 (240) | 688 | 0 | 0 / 1 | Cobreloa | RSSSF (chile82:255) |
 | 1983 | 22 | 462 (462) | 1294 | 0 | 1 / 0 | Colo Colo | RSSSF (chile83:515) |
-| 1984 | 26 | 319 (319) | 785 | 0 | 0 / 0 | Universidad Católica | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1984 | 26 | 319 (319) | 785 | 0 | 0 / 0 | Universidad Católica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1985 | 20 | 380 (380) | 955 | 0 | 0 / 1 | Cobreloa | RSSSF (chilehist:1348) |
-| 1986 | 18 | 307 (307) | 768 | 0 | 0 / 1 | Colo Colo | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1987 | 16 | 240 (240) | 579 | 0 | 0 / 1 | Universidad Católica | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1988 | 16 | 240 (240) | 599 | 0 | 0 / 1 | Cobreloa | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1989 | 16 | 240 (240) | 604 | 0 | 0 / 1 | Colo Colo | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1986 | 18 | 307 (307) | 768 | 0 | 0 / 1 | Colo Colo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1987 | 16 | 240 (240) | 579 | 0 | 0 / 1 | Universidad Católica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1988 | 16 | 240 (240) | 599 | 0 | 0 / 1 | Cobreloa | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1989 | 16 | 240 (240) | 604 | 0 | 0 / 1 | Colo Colo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1990 | 16 | 240 (240) | 686 | 0 | 0 / 1 | Colo Colo | RSSSF (chilehist:1476) |
-| 1991 | 16 | 240 (240) | 658 | 0 | 0 / 1 | Colo Colo | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1991 | 16 | 240 (240) | 658 | 0 | 0 / 1 | Colo Colo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1992 | 16 | 240 (240) | 684 | 0 | 1 / 0 | Cobreloa | RSSSF (chilehist) |
-| 1993 | 16 | 240 (240) | 588 | 0 | 0 / 1 | Colo Colo | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1993 | 16 | 240 (240) | 588 | 0 | 0 / 1 | Colo Colo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1994 | 16 | 240 (240) | 727 | 0 | 1 / 0 | Universidad de Chile | RSSSF (chilehist) |
 | 1995 | 16 | 240 (240) | 718 | 0 | 1 / 0 | Universidad de Chile | RSSSF (chilehist) |
 | 1996 | 16 | 240 (240) | 769 | 0 | 1 / 0 | Colo Colo | RSSSF (chile96) |
-| 1997 Apertura | 16 | 122 (122) | 362 | 0 | 1 / 0 | Universidad Católica | RSSSF (chile97:20) |
+| 1997 Apertura | 16 | 122 (122) | 362 | 0 | 1 / 0 | Universidad Católica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1997 Clausura | 16 | 120 (120) | 338 | 0 | 1 / 0 | Colo Colo | RSSSF (chile97) |
 | 1998 | 16 | 240 (240) | 695 | 0 | 1 / 0 | Colo Colo | RSSSF (chile98) |
-| 1999 | 16 | 352 (352) | 1127 | 0 | 1 / 2 | Universidad de Chile | RSSSF (chile99) |
+| 1999 | 16 | 352 (352) | 1127 | 0 | 1 / 2 | Universidad de Chile | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2000 | 16 | 240 (240) | 715 | 617 | 1 / 0 | Universidad de Chile | RSSSF (chile00) |
-| 2001 | 16 | 240 (240) | 719 | 710 | 0 / 1 | Santiago Wanderers | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2002 Apertura | 16 | 147 (147) | 480 | 474 | 4 / 0 | Universidad Católica | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2002 Clausura | 16 | 146 (146) | 407 | 398 | 4 / 0 | Colo Colo | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2003 Apertura | 16 | 147 (147) | 489 | 485 | 4 / 0 | Cobreloa | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2003 Clausura | 16 | 147 (147) | 509 | 493 | 4 / 0 | Cobreloa | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2004 Apertura | 18 | 182 (182) | 606 | 592 | 4 / 0 | Universidad de Chile | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2004 Clausura | 18 | 180 (180) | 563 | 553 | 3 / 1 | Cobreloa | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2005 Apertura | 20 | 207 (207) | 591 | 575 | 4 / 0 | Unión Española | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2005 Clausura | 20 | 205 (205) | 558 | 555 | 4 / 0 | Universidad Católica | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2006 Apertura | 19 | 188 (188) | 571 | 570 | 4 / 0 | Colo Colo | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2006 Clausura | 19 | 186 (186) | 548 | 548 | 4 / 0 | Colo Colo | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 2001 | 16 | 240 (240) | 719 | 710 | 0 / 1 | Santiago Wanderers | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2002 Apertura | 16 | 147 (147) | 480 | 474 | 4 / 0 | Universidad Católica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2002 Clausura | 16 | 146 (146) | 407 | 398 | 4 / 0 | Colo Colo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2003 Apertura | 16 | 147 (147) | 489 | 485 | 4 / 0 | Cobreloa | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2003 Clausura | 16 | 147 (147) | 509 | 493 | 4 / 0 | Cobreloa | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2004 Apertura | 18 | 182 (182) | 606 | 596 | 4 / 0 | Universidad de Chile | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2004 Clausura | 18 | 180 (180) | 563 | 553 | 3 / 1 | Cobreloa | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2005 Apertura | 20 | 207 (207) | 591 | 580 | 4 / 0 | Unión Española | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2005 Clausura | 20 | 205 (205) | 558 | 555 | 4 / 0 | Universidad Católica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2006 Apertura | 19 | 188 (188) | 571 | 570 | 4 / 0 | Colo Colo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2006 Clausura | 19 | 186 (186) | 548 | 548 | 4 / 0 | Colo Colo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2007 Apertura | 21 | 210 (210) | 617 | 617 | 1 / 0 | Colo Colo | RSSSF (chile07) |
-| 2007 Clausura | 21 | 225 (225) | 656 | 656 | 4 / 0 | Colo Colo | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2008 Apertura | 20 | 205 (205) | 613 | 610 | 4 / 0 | Everton de Viña del Mar | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2008 Clausura | 20 | 188 (188) | 605 | 605 | 4 / 0 | Colo Colo | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2009 Apertura | 18 | 155 (155) | 466 | 466 | 1 / 0 | Universidad de Chile | RSSSF (chile09) |
-| 2009 Clausura | 18 | 168 (167) | 467 | 461 | 1 / 0 | Colo Colo | RSSSF (chile09) |
+| 2007 Clausura | 21 | 225 (225) | 656 | 656 | 4 / 0 | Colo Colo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2008 Apertura | 20 | 205 (205) | 613 | 610 | 4 / 0 | Everton de Viña del Mar | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2008 Clausura | 20 | 188 (188) | 605 | 605 | 4 / 0 | Colo Colo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2009 Apertura | 18 | 155 (155) | 466 | 466 | 1 / 0 | Universidad de Chile | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2009 Clausura | 18 | 168 (167) | 467 | 461 | 1 / 0 | Colo Colo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2010 | 18 | 307 (306) | 901 | 901 | 1 / 0 | Universidad Católica | RSSSF (chile2010) |
-| 2011 Apertura | 18 | 167 (167) | 492 | 489 | 1 / 0 | Universidad de Chile | RSSSF (chile2011:34) |
-| 2011 Clausura | 18 | 167 (167) | 499 | 499 | 1 / 0 | Universidad de Chile | RSSSF (chile2011) |
-| 2012 Apertura | 18 | 167 (167) | 475 | 464 | 1 / 0 | Universidad de Chile | RSSSF (chile2012) |
-| 2012 Clausura | 18 | 167 (167) | 467 | 463 | 0 / 1 | Huachipato | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 2011 Apertura | 18 | 167 (167) | 492 | 489 | 1 / 0 | Universidad de Chile | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2011 Clausura | 18 | 167 (167) | 499 | 499 | 1 / 0 | Universidad de Chile | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2012 Apertura | 18 | 167 (167) | 475 | 464 | 1 / 0 | Universidad de Chile | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2012 Clausura | 18 | 167 (167) | 467 | 463 | 0 / 1 | Huachipato | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2013 Transición | 18 | 153 (153) | 463 | 456 | 1 / 0 | Unión Española | RSSSF (chile2013) |
-| 2013/14 Apertura | 18 | 154 (154) | 395 | 388 | 1 / 0 | O'Higgins | RSSSF (chile2014) |
+| 2013/14 Apertura | 18 | 154 (154) | 395 | 388 | 1 / 0 | O'Higgins | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2013/14 Clausura | 18 | 153 (153) | 428 | 184 | 1 / 0 | Colo Colo | RSSSF (chile2014) |
 | 2014/15 Apertura | 18 | 153 (153) | 425 | 316 | 1 / 0 | Universidad de Chile | RSSSF (chile2015) |
 | 2014/15 Clausura | 18 | 153 (153) | 469 | 434 | 1 / 0 | Cobresal | RSSSF (chile2015) |
@@ -117,10 +117,10 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 | 2017 Transición | 16 | 120 (120) | 276 | 272 | 1 / 0 | Colo Colo | RSSSF (chile2017a) |
 | 2018 | 16 | 240 (240) | 621 | 621 | 1 / 0 | Universidad Católica | RSSSF (chile2018) |
 | 2019 | 16 | 195 (194) | 514 | 512 | 1 / 0 | Universidad Católica | RSSSF (chile2019) |
-| 2020 | 18 | 308 (307) | 791 | 687 | 1 / 0 | Universidad Católica | RSSSF (chile2020) |
+| 2020 | 18 | 308 (307) | 791 | 687 | 1 / 0 | Universidad Católica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2021 | 17 | 272 (272) | 683 | 679 | 1 / 0 | Universidad Católica | RSSSF (chile2021) |
 | 2022 | 16 | 240 (240) | 616 | 613 | 1 / 0 | Colo Colo | RSSSF (chile2022) |
-| 2023 | 16 | 241 (240) | 654 | 640 | 1 / 0 | Huachipato | RSSSF (chile2023) |
+| 2023 | 16 | 241 (240) | 654 | 645 | 1 / 0 | Huachipato | RSSSF (chile2023) |
 | 2024 | 16 | 240 (239) | 661 | 661 | 1 / 0 | Colo Colo | RSSSF (chile2024) |
 | 2025 | 16 | 240 (240) | 635 | 631 | 1 / 0 | Coquimbo Unido | RSSSF (chile2025) |
 
@@ -843,11 +843,11 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 ### 2008 Apertura
 
 - ESPN: 205 jogos casados
-- decidido fora de campo — Deportes Concepción Santiago Morning (2008-02-02): awarded 0-3; originally 2-1, Feb 3]                                      deducted
+- decidido fora de campo — Deportes Concepción Santiago Morning (2008-02-02): awarded 0-3; originally 2-1,
 
 ### 2008 Clausura
 
-- ESPN: 185 jogos casados
+- ESPN: 186 jogos casados
 - não jogado — Deportes Concepción Universidad de Chile (2008-07-16)
 - abandonado/suspenso, sem valer — Colo Colo Unión Española (2008-08-15): abandoned at 0-0 in 18'
 
@@ -969,8 +969,8 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 
 ### 2023
 
-- ogol: 239 jogos casados (edição 170869 do ogol, 240 jogos)
-- ESPN: 239 jogos casados
+- ogol: 240 jogos casados (edição 170869 do ogol, 240 jogos)
+- ESPN: 240 jogos casados
 - decidido fora de campo — Coquimbo Unido Cobresal (2023-03-13): awarded 0-3, originally 2-1;
 - abandonado/suspenso, sem valer — Universidad de Chile Universidad Católica (2023-04-30): abandoned at 0-0 in 31' due to crowd
 

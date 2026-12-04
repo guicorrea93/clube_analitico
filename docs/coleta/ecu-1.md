@@ -24,7 +24,7 @@ Gerado por `python coleta/ecu-1/importar.py`. Pacote em `data/coleta/ecu-1/pacot
 | 1964 | 8 | 31 (31) | 87 | 0 | 2 / 0 | Deportivo Quito | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1965 | 8 | 33 (33) | 75 | 0 | 0 / 1 | Emelec | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1966 | 16 | 104 (104) | 323 | 0 | 5 / 0 | Barcelona de Guayaquil | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1967 | 10 | 91 (91) | 224 | 0 | 1 / 0 | El Nacional | RSSSF (ecua67) |
+| 1967 | 10 | 91 (91) | 224 | 0 | 1 / 0 | El Nacional | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1968 | 12 | 182 (182) | 490 | 0 | 1 / 2 | Deportivo Quito | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1969 | 14 | 182 (182) | 543 | 0 | 1 / 0 | LDU de Quito | RSSSF (ecua69) |
 | 1970 | 13 | 228 (228) | 569 | 0 | 2 / 1 | Barcelona de Guayaquil | calculada (fase alcançada, pontos, saldo, gols pró) |
@@ -401,7 +401,7 @@ Gerado por `python coleta/ecu-1/importar.py`. Pacote em `data/coleta/ecu-1/pacot
 ### 2019
 
 - ESPN: 254 jogos casados
-- decidido fora de campo — Emelec América de Quito (2019-04-28): awarded 3-0; originally 0-0, América fielded Apr 29]                                         suspended player
+- decidido fora de campo — Emelec América de Quito (2019-04-28): awarded 3-0; originally 0-0, América fielded
 - decidido fora de campo — América de Quito Deportivo Cuenca (2019-07-29): awarded 3-0; Cuenca were suspended
 - decidido fora de campo — América de Quito Fuerza Amarilla (2019-10-20): awarded 3-0
 

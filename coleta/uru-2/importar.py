@@ -25,6 +25,7 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-sulamerica"))
 sys.path.insert(0, str(AQUI))
 import autores  # noqa: E402
+import ordem_final  # noqa: E402
 from clubes_uru2 import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
@@ -165,8 +166,18 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         for k, r in enumerate(linhas, 1):
             r["pos"] = k
         return linhas
-    pub = next((tb for tb in p["tabelas"] if not tb.get("acumulada") and tb.get("ok") and
-                {r["clube"] for r in tb["linhas"]} == set(clubes)), None)
+    # D-02: a tabela publicada só quando tem todos os jogos da edição (a anual); a de um torneio só não é a classificação
+    pub = ordem_final.tabela_da_edicao(p, clubes, calc)
+    # URU2-001 (04/12/2026): de 2009/10 em diante as semifinais e a final valem só o 3º acesso; não mudam a ordem da tabela
+    # anual (o vice é o 2º dela, como na D-22 d da uru-1)
+    playoff_acesso = e.ano_inicio >= 2009
+    nf = NIVEL_FASE
+    if playoff_acesso:
+        nf = {**NIVEL_FASE, **{f: 0 for f in ("Quartas de final", "Semifinal", "Final")}}
+        nivel = defaultdict(int)
+        for j in p["jogos"]:
+            for x in (j["m"], j["v"]):
+                nivel[x] = max(nivel[x], nf.get(j["fase"], 0) if j["fase"] in nf else nivel_fase(j["fase"]))
     if e.sem_jogos:   # sem jogos: a tabela final da RSSSF é a classificação
         pub = next((tb for tb in p["tabelas"] if tb.get("sem_conferencia")), None)
         if pub is None and p["tabelas"]:   # CO-003 (1987, 1991-1995): a maior tabela da página (a da temporada inteira)
@@ -185,17 +196,26 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                            "fonte": f"Wikipédia (es) ({pub['fonte'][5:]})" if pub["fonte"].startswith("wiki") else f"RSSSF ({pub['fonte']})"})
         # a ordem publicada vale; empates sem número herdam a posição de cima
     else:
+        notas = ordem_final.notas_rebaixamento(p)   # "Relegated" das tabelas da página
         for c in clubes:
             x = calc.get(c, [0] * 6)
             linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": x[1] * pv + x[2],
-                           "ajuste": 0, "obs": "", "fonte": "calculada (fase alcançada, pontos, saldo, gols pró)"})
-        linhas.sort(key=lambda r: (-nivel[r["clube"]], -r["pts"], -(r["gp"] - r["gc"]), -r["gp"], r["clube"]))
+                           "ajuste": 0, "obs": notas.get(c, ""), "fonte": "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
+        fases = ordem_final.ordem_fases(p, p["jogos"], nf, eh_mata, pv)
+        if playoff_acesso:   # a ordem é a da tabela anual: os pontos sem os jogos do playoff e dos desempates
+            reg = soma([j for j in p["jogos"] if not eh_mata(j["fase"])], set(clubes))
+            o = {c: (x[1] * pv + x[2], x[4] - x[5], x[4]) for c, x in reg.items()}
+            linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, *o.get(r["clube"], (0, 0, 0))))
+            # o vencedor do desempate do 2º lugar / do acesso fica acima do perdedor (2009/10, 2012/13, 2024)
+            ordem_final.aplica_desempates(linhas, p["jogos"], lambda f: f.startswith("Desempate") and "rebaixamento" not in f)
+        else:
+            linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"]))
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):
         c = next(r for r in linhas if r["clube"] == campeao)
         linhas.remove(c)
         linhas.insert(0, c)
     # CO-001: vice da lista da RSSSF (coluna Runners Up) logo abaixo do campeão
-    vice = clube(VICES[e.temporada], e.ano_inicio) if VICES.get(e.temporada) and campeao else None
+    vice = clube(VICES[e.temporada], e.ano_inicio) if VICES.get(e.temporada) and campeao and not playoff_acesso and         not (pub and not e.sem_jogos) else None
     if vice and len(linhas) > 2 and linhas[1]["clube"] != vice and any(r["clube"] == vice for r in linhas[2:]):
         v = next(r for r in linhas if r["clube"] == vice)
         linhas.remove(v)

@@ -15820,8 +15820,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-apertura-0143,2003 Apertura,Semifinal,,15,2003-06-26,,Colo Colo,Universidad de Concepción,3,0,,,,,,,RSSSF,rsssf:chile03:499,,
 2003-apertura-0144,2003 Apertura,Semifinal,,15,2003-06-28,,Cobreloa,Huachipato,2,0,,,,,,,RSSSF,rsssf:chile03:504,,asdet
 2003-apertura-0145,2003 Apertura,Semifinal,,15,2003-06-29,,Universidad de Concepción,Colo Colo,2,3,,,,,,,RSSSF,rsssf:chile03:507,,
-2003-apertura-0146,2003 Apertura,Final,,15,2003-06-29,,Colo Colo,Cobreloa,0,0,,,,,,,RSSSF,rsssf:chile03:517,"Colo Colo: Johnny Walker; Marco Millape, Cristián Gómez, Luis Mena, Raúl",
-2003-apertura-0147,2003 Apertura,Final,,15,2003-06-29,,Cobreloa,Colo Colo,4,0,,,,,,,RSSSF,rsssf:chile03:531,"Luis Fuentes 28, José Luis Díaz 67, Patricio Galaz 72, 87 Cobreloa: Nelson Tapia; Boris González, Luis Fuentes, Darío Verón,",
+2003-apertura-0146,2003 Apertura,Final,,15,2003-07-03,,Colo Colo,Cobreloa,0,0,,,,,,,RSSSF,rsssf:chile03:517,"Colo Colo: Johnny Walker; Marco Millape, Cristián Gómez, Luis Mena, Raúl",
+2003-apertura-0147,2003 Apertura,Final,,15,2003-07-06,,Cobreloa,Colo Colo,4,0,,,,,,,RSSSF,rsssf:chile03:531,"Luis Fuentes 28, José Luis Díaz 67, Patricio Galaz 72, 87 Cobreloa: Nelson Tapia; Boris González, Luis Fuentes, Darío Verón,",
 2003-clausura-0001,2003 Clausura,Primeira fase,,1,2003-07-25,,Universidad de Concepción,Santiago Wanderers,1,1,,,,,,,RSSSF,rsssf:chile03:678,,
 2003-clausura-0002,2003 Clausura,Primeira fase,,1,2003-07-26,,Palestino,Deportes Puerto Montt,2,1,,,,,,,RSSSF,rsssf:chile03:681,,
 2003-clausura-0003,2003 Clausura,Primeira fase,,1,2003-07-26,,Unión Española,Huachipato,4,2,,,,,,,RSSSF,rsssf:chile03:683,,
@@ -15895,9 +15895,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-clausura-0071,2003 Clausura,Primeira fase,,9,2003-09-28,,Coquimbo Unido,Cobresal,0,0,,,,,,,RSSSF,rsssf:chile03:883,,
 2003-clausura-0072,2003 Clausura,Primeira fase,,9,2003-09-28,,Deportes Puerto Montt,Deportes Temuco,5,1,,,,,,,RSSSF,rsssf:chile03:884,,
 2003-clausura-0073,2003 Clausura,Primeira fase,,10,2003-10-03,,Unión Española,Rangers de Talca,2,1,,,,,,,RSSSF,rsssf:chile03:890,,
-2003-clausura-0074,2003 Clausura,Primeira fase,,10,,,Colo Colo,Santiago Wanderers,3,0,,,,,,,RSSSF,rsssf:chile03:893,,
-2003-clausura-0075,2003 Clausura,Primeira fase,,10,,,Palestino,Universidad de Concepción,2,2,,,,,,,RSSSF,rsssf:chile03:895,,
-2003-clausura-0076,2003 Clausura,Primeira fase,,10,,,Unión San Felipe,Deportes Temuco,3,1,,,,,,,RSSSF,rsssf:chile03:897,,
+2003-clausura-0074,2003 Clausura,Primeira fase,,10,2003-10-03,,Colo Colo,Santiago Wanderers,3,0,,,,,,,RSSSF,rsssf:chile03:893,,
+2003-clausura-0075,2003 Clausura,Primeira fase,,10,2003-10-03,,Palestino,Universidad de Concepción,2,2,,,,,,,RSSSF,rsssf:chile03:895,,
+2003-clausura-0076,2003 Clausura,Primeira fase,,10,2003-10-03,,Unión San Felipe,Deportes Temuco,3,1,,,,,,,RSSSF,rsssf:chile03:897,,
 2003-clausura-0077,2003 Clausura,Primeira fase,,10,2003-10-05,,Universidad Católica,Universidad de Chile,2,1,,,,,,,RSSSF,rsssf:chile03:901,,
 2003-clausura-0078,2003 Clausura,Primeira fase,,10,2003-10-05,,Audax Italiano,Coquimbo Unido,2,1,,,,,,,RSSSF,rsssf:chile03:903,,
 2003-clausura-0079,2003 Clausura,Primeira fase,,10,2003-10-05,,Huachipato,Deportes Puerto Montt,2,1,,,,,,,RSSSF,rsssf:chile03:905,,
@@ -15967,8 +15967,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-clausura-0143,2003 Clausura,Semifinal,,15,2003-12-11,,Cobreloa,Santiago Wanderers,2,0,,,,,,,RSSSF,rsssf:chile03:1145,,
 2003-clausura-0144,2003 Clausura,Semifinal,,15,2003-12-13,,Colo Colo,Cobresal,2,0,,,,,,,RSSSF,rsssf:chile03:1150,,
 2003-clausura-0145,2003 Clausura,Semifinal,,15,2003-12-14,,Santiago Wanderers,Cobreloa,0,0,,,,,,,RSSSF,rsssf:chile03:1153,,in Viña del Mar
-2003-clausura-0146,2003 Clausura,Final,,15,2003-12-14,,Cobreloa,Colo Colo,2,2,,,,,,,RSSSF,rsssf:chile03:1161,"Jaime González 52, Fernando Cornejo 80pen; Marcelo Espina 75, David Henríquez 90 Cobreloa: Nelson Tapia; Boris González, Luis Fuentes, Adán Vergara,",
-2003-clausura-0147,2003 Clausura,Final,,15,2003-12-14,,Colo Colo,Cobreloa,1,2,,,,,,,RSSSF,rsssf:chile03:1175,"Silvio Fernández 81; Luis Fuentes 41, Jaime González 70 Colo Colo: Claudio Bravo; David Henríquez, Luis Mena, Miguel Aceval;",
+2003-clausura-0146,2003 Clausura,Final,,15,2003-12-17,,Cobreloa,Colo Colo,2,2,,,,,,,RSSSF,rsssf:chile03:1161,"Jaime González 52, Fernando Cornejo 80pen; Marcelo Espina 75, David Henríquez 90 Cobreloa: Nelson Tapia; Boris González, Luis Fuentes, Adán Vergara,",
+2003-clausura-0147,2003 Clausura,Final,,15,2003-12-21,,Colo Colo,Cobreloa,1,2,,,,,,,RSSSF,rsssf:chile03:1175,"Silvio Fernández 81; Luis Fuentes 41, Jaime González 70 Colo Colo: Claudio Bravo; David Henríquez, Luis Mena, Miguel Aceval;",
 2004-apertura-0001,2004 Apertura,Primeira fase,,1,2004-02-06,,Santiago Wanderers,Cobreloa,1,0,,,,,,,RSSSF,rsssf:chile04:46,,
 2004-apertura-0002,2004 Apertura,Primeira fase,,1,2004-02-07,,Deportes Temuco,Universidad de Concepción,0,5,,,,,,,RSSSF,rsssf:chile04:49,,
 2004-apertura-0003,2004 Apertura,Primeira fase,,1,2004-02-07,,Unión Española,Palestino,3,5,,,,,,,RSSSF,rsssf:chile04:52,,
@@ -16122,8 +16122,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-apertura-0151,2004 Apertura,Primeira fase,,17,2004-05-09,,Palestino,Rangers de Talca,0,0,,,,,,,RSSSF,rsssf:chile04:476,,
 2004-apertura-0152,2004 Apertura,Primeira fase,,17,2004-05-09,,Unión San Felipe,Deportes Puerto Montt,1,2,,,,,,,RSSSF,rsssf:chile04:477,,
 2004-apertura-0153,2004 Apertura,Primeira fase,,17,2004-05-10,,Audax Italiano,Santiago Wanderers,1,1,,,,,,,RSSSF,rsssf:chile04:480,,
-2004-apertura-0154,2004 Apertura,Repechaje,,17,2004-05-10,,Rangers de Talca,Deportes Puerto Montt,3,1,,,,,,,RSSSF,rsssf:chile04:513,"Sergio Vásquez 12, Carlos Cáceres 73og, Mario Núñez 80; David Reyes 14 May 12, in San Felipe",
-2004-apertura-0155,2004 Apertura,Repechaje,,17,2004-05-10,,Unión San Felipe,Everton de Viña del Mar,2,1,,,,,,,RSSSF,rsssf:chile04:516,,
+2004-apertura-0154,2004 Apertura,Repechaje,,17,2004-05-12,,Rangers de Talca,Deportes Puerto Montt,3,1,,,,,,,RSSSF,rsssf:chile04:513,,
+2004-apertura-0155,2004 Apertura,Repechaje,,17,2004-05-12,,Unión San Felipe,Everton de Viña del Mar,2,1,,,,,,,RSSSF,rsssf:chile04:516,,
 2004-apertura-0156,2004 Apertura,Oitavas de final,,17,2004-05-15,,Unión San Felipe,Cobreloa,0,2,,,,,,,RSSSF,rsssf:chile04:525,,
 2004-apertura-0157,2004 Apertura,Oitavas de final,,17,2004-05-15,,Rangers de Talca,Santiago Wanderers,1,1,,,,,,,RSSSF,rsssf:chile04:527,,
 2004-apertura-0158,2004 Apertura,Oitavas de final,,17,2004-05-16,,Unión Española,Universidad de Chile,3,1,,,,,,,RSSSF,rsssf:chile04:530,,
@@ -16149,8 +16149,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-apertura-0178,2004 Apertura,Semifinal,,17,2004-06-17,,Universidad de Chile,Santiago Wanderers,1,1,,,,,,,RSSSF,rsssf:chile04:600,,
 2004-apertura-0179,2004 Apertura,Semifinal,,17,2004-06-19,,Cobreloa,Huachipato,3,2,,,,,,,RSSSF,rsssf:chile04:605,,asdet
 2004-apertura-0180,2004 Apertura,Semifinal,,17,2004-06-20,,Santiago Wanderers,Universidad de Chile,0,2,,,,,,,RSSSF,rsssf:chile04:609,,
-2004-apertura-0181,2004 Apertura,Final,,17,2004-06-20,,Universidad de Chile,Cobreloa,0,0,,,,,,,RSSSF,rsssf:chile04:618,"Universidad de Chile: Miguel Pinto; Manuel Iturra (71 Marco Olea), Arnaldo",
-2004-apertura-0182,2004 Apertura,Final,,17,2004-06-20,,Cobreloa,Universidad de Chile,1,1,2,4,,,,,RSSSF,rsssf:chile04:631,"Luis Fuentes 35; Esteban González 52og Cobreloa: Carlos Ortega; Esteban González (64 Fernando Cornejo), Luis","asdet, 2-4 pen"
+2004-apertura-0181,2004 Apertura,Final,,17,2004-06-23,,Universidad de Chile,Cobreloa,0,0,,,,,,,RSSSF,rsssf:chile04:618,"Universidad de Chile: Miguel Pinto; Manuel Iturra (71 Marco Olea), Arnaldo",
+2004-apertura-0182,2004 Apertura,Final,,17,2004-06-27,,Cobreloa,Universidad de Chile,1,1,2,4,,,,,RSSSF,rsssf:chile04:631,"Luis Fuentes 35; Esteban González 52og Cobreloa: Carlos Ortega; Esteban González (64 Fernando Cornejo), Luis","asdet, 2-4 pen"
 2004-clausura-0001,2004 Clausura,Primeira fase,,1,2004-07-31,,Cobreloa,Santiago Wanderers,1,1,,,,,,,RSSSF,rsssf:chile04:807,,
 2004-clausura-0002,2004 Clausura,Primeira fase,,1,2004-07-31,,Palestino,Unión Española,2,1,,,,,,,RSSSF,rsssf:chile04:809,,
 2004-clausura-0003,2004 Clausura,Primeira fase,,1,2004-07-31,,Audax Italiano,Universidad Católica,2,3,,,,,,,RSSSF,rsssf:chile04:811,,
@@ -16329,7 +16329,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-clausura-0176,2004 Clausura,Semifinal,,17,2004-12-09,,Unión Española,Universidad Católica,3,1,,,,,,,RSSSF,rsssf:chile04:1333,,
 2004-clausura-0177,2004 Clausura,Semifinal,,17,2004-12-11,,Colo Colo,Cobreloa,1,1,,,,,,,RSSSF,rsssf:chile04:1339,,
 2004-clausura-0178,2004 Clausura,Semifinal,,17,2004-12-12,,Universidad Católica,Unión Española,3,1,3,4,,,,,RSSSF,rsssf:chile04:1342,,3-4 pen
-2004-clausura-0179,2004 Clausura,Final,,17,2004-12-12,,Unión Española,Cobreloa,1,3,,,,,,,RSSSF,rsssf:chile04:1348,"José Luis Jerez 68; Daniel Pérez 28, Rodrigo Pérez 52, Sebastián Miranda 80og Unión Española: José María Buljubasich; Raúl Arenas, Dante Poli, Jaime",
+2004-clausura-0179,2004 Clausura,Final,,17,2004-12-16,,Unión Española,Cobreloa,1,3,,,,,,,RSSSF,rsssf:chile04:1348,"José Luis Jerez 68; Daniel Pérez 28, Rodrigo Pérez 52, Sebastián Miranda 80og Unión Española: José María Buljubasich; Raúl Arenas, Dante Poli, Jaime",
 2004-clausura-0180,2004 Clausura,Final,,17,2004-12-19,,Cobreloa,Unión Española,0,0,,,,,,,RSSSF,rsssf:chile04:1363,"Cobreloa: Carlos Ortega; Eduardo Arancibia, Luis Fuentes, Diego Guidi,",
 2005-apertura-0001,2005 Apertura,Primeira fase,,1,2005-01-21,,Huachipato,Deportes La Serena,4,1,,,,,,,RSSSF,rsssf:chile05:51,,
 2005-apertura-0002,2005 Apertura,Primeira fase,,1,2005-01-21,,Palestino,Rangers de Talca,3,1,,,,,,,RSSSF,rsssf:chile05:53,,
@@ -16510,8 +16510,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-apertura-0177,2005 Apertura,Primeira fase,,18,2005-05-22,,Santiago Wanderers,Cobreloa,1,2,,,,,,,RSSSF,rsssf:chile05:518,,
 2005-apertura-0178,2005 Apertura,Primeira fase,,18,2005-05-22,,Deportes Concepción,Universidad de Concepción,1,2,,,,,,,RSSSF,rsssf:chile05:520,,
 2005-apertura-0179,2005 Apertura,Primeira fase,,18,2005-05-22,,Deportes Puerto Montt,Deportes Temuco,1,1,,,,,,,RSSSF,rsssf:chile05:522,,
-2005-apertura-0180,2005 Apertura,Primeira fase,,18,2005-05-23,,Unión San Felipe,Colo Colo,2,3,,,,,,,RSSSF,rsssf:chile05:525,"Juan Robledo 9, José Omar Fuentes 80; Héctor Tapia 55pen, 90+5, Jorge Valdivia 90+1 Jun 1, at Unión Española",
-2005-apertura-0181,2005 Apertura,Primeira fase,,18,2005-05-23,,Universidad de Chile,Rangers de Talca,1,2,,,,,,,RSSSF,rsssf:chile05:529,,remaining 84'; jogo repetido (o primeiro foi suspenso)
+2005-apertura-0180,2005 Apertura,Primeira fase,,18,2005-05-23,,Unión San Felipe,Colo Colo,2,3,,,,,,,RSSSF,rsssf:chile05:525,,
+2005-apertura-0181,2005 Apertura,Primeira fase,,18,2005-06-01,,Universidad de Chile,Rangers de Talca,1,2,,,,,,,RSSSF,rsssf:chile05:529,,remaining 84'; jogo repetido (o primeiro foi suspenso)
 2005-apertura-0182,2005 Apertura,Primeira fase,,19,2005-05-28,,Cobresal,Universidad de Chile,2,4,,,,,,,RSSSF,rsssf:chile05:534,,
 2005-apertura-0183,2005 Apertura,Primeira fase,,19,2005-05-28,,Colo Colo,Deportes Melipilla,2,2,,,,,,,RSSSF,rsssf:chile05:537,,
 2005-apertura-0184,2005 Apertura,Primeira fase,,19,2005-05-28,,Coquimbo Unido,Santiago Wanderers,3,1,,,,,,,RSSSF,rsssf:chile05:539,,
@@ -16536,8 +16536,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-apertura-0203,2005 Apertura,Semifinal,,19,2005-06-23,,Unión Española,Universidad Católica,0,0,,,,,,,RSSSF,rsssf:chile05:629,,
 2005-apertura-0204,2005 Apertura,Semifinal,,19,2005-06-25,,Huachipato,Coquimbo Unido,1,1,,,,,,,RSSSF,rsssf:chile05:633,,
 2005-apertura-0205,2005 Apertura,Semifinal,,19,2005-06-26,,Universidad Católica,Unión Española,1,1,9,10,,,,,RSSSF,rsssf:chile05:636,,9-10 pen
-2005-apertura-0206,2005 Apertura,Final,,19,2005-06-26,,Unión Española,Coquimbo Unido,1,0,,,,,,,RSSSF,rsssf:chile05:642,"Manuel Neira 76 Unión Española: Jaime Bravo; Alexis Norambuena (71 Raúl Arenas),",
-2005-apertura-0207,2005 Apertura,Final,,19,2005-06-26,,Coquimbo Unido,Unión Española,2,3,,,,,,,RSSSF,rsssf:chile05:657,"Héctor Robles 13, 62; Manuel Neira 43, Juan José Ribera 52, José Luis Sierra 88pen Coquimbo Unido: Luis Corvalán; Víctor Osorio (86 Ali Manoucheri), Juan",
+2005-apertura-0206,2005 Apertura,Final,,19,2005-07-03,,Unión Española,Coquimbo Unido,1,0,,,,,,,RSSSF,rsssf:chile05:642,"Manuel Neira 76 Unión Española: Jaime Bravo; Alexis Norambuena (71 Raúl Arenas),",
+2005-apertura-0207,2005 Apertura,Final,,19,2005-07-03,,Coquimbo Unido,Unión Española,2,3,,,,,,,RSSSF,rsssf:chile05:657,"Héctor Robles 13, 62; Manuel Neira 43, Juan José Ribera 52, José Luis Sierra 88pen Coquimbo Unido: Luis Corvalán; Víctor Osorio (86 Ali Manoucheri), Juan",
 2005-clausura-0001,2005 Clausura,Primeira fase,,1,2005-07-15,03:00,Palestino,Santiago Wanderers,4,0,,,,Estadio La Cisterna,Santiago,,RSSSF,rsssf:chile05:729 espn:189180,,at Univ. de Católica
 2005-clausura-0002,2005 Clausura,Primeira fase,,1,2005-07-16,03:00,Universidad de Chile,Universidad de Concepción,1,0,,,,Nacional,,,RSSSF,rsssf:chile05:733 espn:189181,,
 2005-clausura-0003,2005 Clausura,Primeira fase,,1,2005-07-16,03:00,Audax Italiano,Universidad Católica,0,4,,,,Municipal de la Florida,Santiago,,RSSSF,rsssf:chile05:735 espn:189182,,
@@ -16930,7 +16930,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-apertura-0185,2006 Apertura,Semifinal,,19,2006-06-25,18:15,Colo Colo,Universidad de Concepción,2,0,,,,Municipal de Concepción,Concepción,,RSSSF,rsssf:chile06:616 espn:198250,,
 2006-apertura-0186,2006 Apertura,Semifinal,,19,2006-06-25,15:30,Huachipato,Universidad de Chile,2,2,,,,Estadio Huachipato-CAP Acero,Talcahuano,,RSSSF,rsssf:chile06:618 espn:198249,,
 2006-apertura-0187,2006 Apertura,Final,,19,2006-06-28,16:00,Universidad de Chile,Colo Colo,1,2,,,,Nacional,,,RSSSF,rsssf:chile06:625 espn:198261,,
-2006-apertura-0188,2006 Apertura,Final,,19,2006-06-28,16:00,Colo Colo,Universidad de Chile,0,1,4,2,,Nacional,,,RSSSF,rsssf:chile06:639 espn:198262,Luis Pedro Figueroa 69]                  [no extra time played penalties:,4-2 pen
+2006-apertura-0188,2006 Apertura,Final,,19,2006-07-02,16:00,Colo Colo,Universidad de Chile,0,1,4,2,,Nacional,,,RSSSF,rsssf:chile06:639 espn:198262,Luis Pedro Figueroa 69]                  [no extra time played penalties:,4-2 pen
 2006-clausura-0001,2006 Clausura,Primeira fase,,1,2006-07-15,18:30,Unión Española,Coquimbo Unido,1,1,,,,Estadio Santa Laura SEK,Santiago,,RSSSF,rsssf:chile06:708 espn:203501,,
 2006-clausura-0002,2006 Clausura,Primeira fase,,1,2006-07-16,16:00,Cobresal,Deportes Antofagasta,1,0,,,,El Cobre,El Salvador,,RSSSF,rsssf:chile06:711 espn:203504,,
 2006-clausura-0003,2006 Clausura,Primeira fase,,1,2006-07-16,16:00,Santiago Morning,Santiago Wanderers,1,1,,,,La Pintana,Santiago,,RSSSF,rsssf:chile06:713 espn:203502,,at Audax Italiano
@@ -17116,7 +17116,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-clausura-0183,2006 Clausura,Semifinal,,19,2006-12-16,19:00,O'Higgins,Audax Italiano,4,2,,,,El Teniente de Rancagua,Rancagua,,RSSSF,rsssf:chile06:1257 espn:211841,,
 2006-clausura-0184,2006 Clausura,Semifinal,,19,2006-12-17,16:00,Cobreloa,Colo Colo,3,3,,,,Municipal de Calama,Calama,,RSSSF,rsssf:chile06:1261 espn:211843,,
 2006-clausura-0185,2006 Clausura,Final,,19,2006-12-20,20:00,Colo Colo,Audax Italiano,3,0,,,,Monumental David Arellano,Santiago,,RSSSF,rsssf:chile06:1268 espn:211999,,
-2006-clausura-0186,2006 Clausura,Final,,19,2006-12-20,20:00,Audax Italiano,Colo Colo,2,3,,,,Nacional,,,RSSSF,rsssf:chile06:1281 espn:212000,,
+2006-clausura-0186,2006 Clausura,Final,,19,2006-12-23,20:00,Audax Italiano,Colo Colo,2,3,,,,Nacional,,,RSSSF,rsssf:chile06:1281 espn:212000,,
 2007-apertura-0001,2007 Apertura,Fase única,,1,2007-01-27,,Coquimbo Unido,Huachipato,1,3,,,,Francisco S. Rumoroso,Coquimbo,,RSSSF,rsssf:chile07:50 espn:213300,,
 2007-apertura-0002,2007 Apertura,Fase única,,1,2007-01-27,17:00,Cobreloa,Deportes Antofagasta,7,1,,,,Municipal de Calama,Calama,,RSSSF,rsssf:chile07:52 espn:213297,,
 2007-apertura-0003,2007 Apertura,Fase única,,1,2007-01-27,17:00,Deportes Melipilla,Colo Colo,1,2,,,,Roberto Bravo Santibáñez,Melipilla,,RSSSF,rsssf:chile07:55 espn:213296,,
@@ -17550,8 +17550,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-clausura-0221,2007 Clausura,Semifinal,,21,2007-12-13,19:00,Colo Colo,Universidad de Chile,2,0,,,,Estadio Monumental,Santiago,,RSSSF,rsssf:chile07:1358 espn:233165,,
 2007-clausura-0222,2007 Clausura,Semifinal,,21,2007-12-15,20:00,Audax Italiano,Universidad de Concepción,1,3,,,,Estadio Monumental,Santiago,,RSSSF,rsssf:chile07:1363 espn:233168,,at Colo Colo
 2007-clausura-0223,2007 Clausura,Semifinal,,21,2007-12-16,19:00,Universidad de Chile,Colo Colo,0,1,,,,Estadio Nacional Julio Martínez,Santiago,,RSSSF,rsssf:chile07:1366 espn:233166,,abandoned at 0-1 in
-2007-clausura-0224,2007 Clausura,Final,,21,2007-12-16,,Universidad de Concepción,Colo Colo,0,1,,,,Municipal de Concepción,Concepción,,RSSSF,rsssf:chile07:1372 espn:233425,,
-2007-clausura-0225,2007 Clausura,Final,,21,2007-12-16,18:30,Colo Colo,Universidad de Concepción,3,0,,,,Estadio Monumental,Santiago,,RSSSF,rsssf:chile07:1385 espn:233448,,
+2007-clausura-0224,2007 Clausura,Final,,21,2007-12-20,,Universidad de Concepción,Colo Colo,0,1,,,,Municipal de Concepción,Concepción,,RSSSF,rsssf:chile07:1372 espn:233425,,
+2007-clausura-0225,2007 Clausura,Final,,21,2007-12-23,18:30,Colo Colo,Universidad de Concepción,3,0,,,,Estadio Monumental,Santiago,,RSSSF,rsssf:chile07:1385 espn:233448,,
 2008-apertura-0001,2008 Apertura,Primeira fase,,1,2008-01-25,20:00,Provincial Osorno,Colo Colo,0,3,,,,Municipal Rubén Marcos Peralta,Osorno,,RSSSF,rsssf:chile08:53 espn:235638,,
 2008-apertura-0002,2008 Apertura,Primeira fase,,1,2008-01-26,19:00,Palestino,Deportes Antofagasta,1,1,,,,La Cisterna,Santiago,,RSSSF,rsssf:chile08:56 espn:235639,,
 2008-apertura-0003,2008 Apertura,Primeira fase,,1,2008-01-26,20:00,Audax Italiano,Deportes La Serena,0,0,,,,Bicentenario La Florida,Santiago,,RSSSF,rsssf:chile08:58 espn:235640,,at Colo Colo
@@ -17567,11 +17567,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-apertura-0013,2008 Apertura,Primeira fase,,2,2008-02-02,17:00,Everton de Viña del Mar,Universidad Católica,0,2,,,,Sausalito,Viña del Mar,,RSSSF,rsssf:chile08:81 espn:235649,,
 2008-apertura-0014,2008 Apertura,Primeira fase,,2,2008-02-02,20:00,Colo Colo,Deportes Melipilla,4,3,,,,Estadio Monumental,Santiago,,RSSSF,rsssf:chile08:83 espn:235651,,
 2008-apertura-0015,2008 Apertura,Primeira fase,,2,2008-02-02,20:00,O'Higgins,Palestino,0,2,,,,El Teniente de Rancagua,Rancagua,,RSSSF,rsssf:chile08:86 espn:235653,,
-2008-apertura-0016,2008 Apertura,Primeira fase,,2,2008-02-02,20:00,Deportes Concepción,Santiago Morning,0,3,,,awd,Collao Municipal de Concepción,Concepción,,RSSSF,rsssf:chile08:88 espn:235654,"Daud Gazale 48, 55;                       Concepción used ineligible Washington Torres 25","decidido fora de campo; awarded 0-3; originally 2-1, Feb 3]                                      deducted"
-2008-apertura-0017,2008 Apertura,Primeira fase,,2,2008-02-02,19:00,Ñublense,Universidad de Chile,0,0,,,,Bicentenario Nelson Oyarzún,Chillán,,RSSSF,rsssf:chile08:92 espn:235648,,in Concepción
-2008-apertura-0018,2008 Apertura,Primeira fase,,2,2008-02-02,17:00,Cobresal,Cobreloa,1,0,,,,El Cobre,El Salvador,,RSSSF,rsssf:chile08:93 espn:235650,,
-2008-apertura-0019,2008 Apertura,Primeira fase,,2,2008-02-02,18:00,Deportes Antofagasta,Universidad de Concepción,3,3,,,,Bicentenario Calvo y Bascuñan,Antofagasta,,RSSSF,rsssf:chile08:95 espn:235656,,
-2008-apertura-0020,2008 Apertura,Primeira fase,,2,2008-02-02,19:00,Huachipato,Provincial Osorno,0,2,,,,Estadio Huachipato-CAP Acero,Talcahuano,,RSSSF,rsssf:chile08:98 espn:235657,,
+2008-apertura-0016,2008 Apertura,Primeira fase,,2,2008-02-02,20:00,Deportes Concepción,Santiago Morning,0,3,,,awd,Collao Municipal de Concepción,Concepción,,RSSSF,rsssf:chile08:88 espn:235654,"Daud Gazale 48, 55;                       Concepción used ineligible Washington Torres 25","decidido fora de campo; awarded 0-3; originally 2-1,"
+2008-apertura-0017,2008 Apertura,Primeira fase,,2,2008-02-03,19:00,Ñublense,Universidad de Chile,0,0,,,,Bicentenario Nelson Oyarzún,Chillán,,RSSSF,rsssf:chile08:92 espn:235648,,in Concepción
+2008-apertura-0018,2008 Apertura,Primeira fase,,2,2008-02-03,17:00,Cobresal,Cobreloa,1,0,,,,El Cobre,El Salvador,,RSSSF,rsssf:chile08:93 espn:235650,,
+2008-apertura-0019,2008 Apertura,Primeira fase,,2,2008-02-03,18:00,Deportes Antofagasta,Universidad de Concepción,3,3,,,,Bicentenario Calvo y Bascuñan,Antofagasta,,RSSSF,rsssf:chile08:95 espn:235656,,
+2008-apertura-0020,2008 Apertura,Primeira fase,,2,2008-02-03,19:00,Huachipato,Provincial Osorno,0,2,,,,Estadio Huachipato-CAP Acero,Talcahuano,,RSSSF,rsssf:chile08:98 espn:235657,,
 2008-apertura-0021,2008 Apertura,Primeira fase,,3,2008-02-08,22:00,Rangers de Talca,Deportes Antofagasta,1,0,,,,Bicentenario Fiscal de Talca,Talca,,RSSSF,rsssf:chile08:103 espn:235659,,
 2008-apertura-0022,2008 Apertura,Primeira fase,,3,2008-02-08,,Universidad Católica,Unión Española,1,2,,,,San Carlos de Apoquindo,Santiago,,RSSSF,rsssf:chile08:105 espn:235663,,
 2008-apertura-0023,2008 Apertura,Primeira fase,,3,2008-02-09,19:30,Palestino,Colo Colo,1,0,,,,La Portada,La Serena,,RSSSF,rsssf:chile08:108 espn:235658,,in La Serena
@@ -17755,8 +17755,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-apertura-0201,2008 Apertura,Semifinal,,19,2008-05-18,18:30,Universidad de Chile,Everton de Viña del Mar,1,3,,,,Estadio Nacional Julio Martínez,Santiago,,RSSSF,rsssf:chile08:637 espn:241430,,
 2008-apertura-0202,2008 Apertura,Semifinal,,19,2008-05-21,15:30,Ñublense,Colo Colo,1,2,,,,Bicentenario Nelson Oyarzún,Chillán,,RSSSF,rsssf:chile08:642 espn:241471,,in Concepción
 2008-apertura-0203,2008 Apertura,Semifinal,,19,2008-05-24,16:00,Everton de Viña del Mar,Universidad de Chile,1,1,,,,Sausalito,Viña del Mar,,RSSSF,rsssf:chile08:645 espn:241472,,
-2008-apertura-0204,2008 Apertura,Final,,19,2008-05-24,19:30,Colo Colo,Everton de Viña del Mar,2,0,,,,Estadio Monumental,Santiago,,RSSSF,rsssf:chile08:651 espn:241490,,
-2008-apertura-0205,2008 Apertura,Final,,19,2008-05-24,19:30,Everton de Viña del Mar,Colo Colo,3,0,,,,Sausalito,Viña del Mar,,RSSSF,rsssf:chile08:665 espn:241491,,
+2008-apertura-0204,2008 Apertura,Final,,19,2008-05-28,19:30,Colo Colo,Everton de Viña del Mar,2,0,,,,Estadio Monumental,Santiago,,RSSSF,rsssf:chile08:651 espn:241490,,
+2008-apertura-0205,2008 Apertura,Final,,19,2008-06-03,19:30,Everton de Viña del Mar,Colo Colo,3,0,,,,Sausalito,Viña del Mar,,RSSSF,rsssf:chile08:665 espn:241491,,
 2008-clausura-0001,2008 Clausura,Primeira fase,,1,2008-06-21,18:00,Deportes La Serena,Audax Italiano,1,1,,,,La Portada,La Serena,,RSSSF,rsssf:chile08:726 espn:241582,,
 2008-clausura-0002,2008 Clausura,Primeira fase,,1,2008-06-21,16:00,Unión Española,Deportes Melipilla,1,0,,,,Estadio Santa Laura SEK,Santiago,,RSSSF,rsssf:chile08:728 espn:241580,,
 2008-clausura-0003,2008 Clausura,Primeira fase,,1,2008-06-22,16:00,Deportes Antofagasta,Palestino,0,3,,,,Bicentenario Calvo y Bascuñan,Antofagasta,,RSSSF,rsssf:chile08:731 espn:241587,,
@@ -17943,8 +17943,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-clausura-0184,2008 Clausura,Semifinal,,19,2008-11-30,12:00,Rangers de Talca,Palestino,2,2,,,,Bicentenario Fiscal de Talca,Talca,,RSSSF,rsssf:chile08:1305 espn:258870,,
 2008-clausura-0185,2008 Clausura,Semifinal,,19,2008-12-06,20:10,Colo Colo,Cobreloa,2,2,,,,Estadio Monumental,Santiago,,RSSSF,rsssf:chile08:1310 espn:258871,,
 2008-clausura-0186,2008 Clausura,Semifinal,,19,2008-12-06,16:30,Palestino,Rangers de Talca,0,0,,,,La Cisterna,Santiago,,RSSSF,rsssf:chile08:1312 espn:258872,,at Santiago Morning
-2008-clausura-0187,2008 Clausura,Final,,19,2008-12-06,18:30,Palestino,Colo Colo,1,1,,,,Estadio Nacional Julio Martínez,Santiago,,RSSSF,rsssf:chile08:1317 espn:259115,,
-2008-clausura-0188,2008 Clausura,Final,,19,2008-12-06,,Colo Colo,Palestino,3,1,,,,,,,RSSSF,rsssf:chile08:1331,,
+2008-clausura-0187,2008 Clausura,Final,,19,2008-12-14,18:30,Palestino,Colo Colo,1,1,,,,Estadio Nacional Julio Martínez,Santiago,,RSSSF,rsssf:chile08:1317 espn:259115,,
+2008-clausura-0188,2008 Clausura,Final,,19,2008-12-20,18:30,Colo Colo,Palestino,3,1,,,,Estadio Nacional Julio Martínez,Santiago,,RSSSF,rsssf:chile08:1331 espn:259116,,
 2009-apertura-0001,2009 Apertura,Primeira fase,,1,2009-01-31,17:00,Curicó Unido,Colo Colo,2,2,,,,Bicentenario La Granja,Curicó,,RSSSF,rsssf:chile09:61 espn:261574,,in Talca
 2009-apertura-0002,2009 Apertura,Primeira fase,,1,2009-01-31,19:00,Huachipato,Universidad de Concepción,0,1,,,,Estadio Huachipato-CAP Acero,Talcahuano,,RSSSF,rsssf:chile09:64 espn:261579,,in Concepción
 2009-apertura-0003,2009 Apertura,Primeira fase,,1,2009-01-31,20:00,Ñublense,Audax Italiano,2,1,,,,Bicentenario Nelson Oyarzún,Chillán,,RSSSF,rsssf:chile09:66 espn:261578,,
@@ -18266,8 +18266,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-clausura-0164,2009 Clausura,Semifinal,,17,2009-11-29,19:30,Colo Colo,Deportes La Serena,1,0,,,,Estadio Monumental,Santiago,,RSSSF,rsssf:chile09:1127 espn:285151,,
 2009-clausura-0165,2009 Clausura,Semifinal,,17,2009-12-02,19:30,Universidad Católica,Santiago Morning,5,3,,,,San Carlos de Apoquindo,Santiago,,RSSSF,rsssf:chile09:1131 espn:275557,,
 2009-clausura-0166,2009 Clausura,Semifinal,,17,2009-12-02,21:45,Deportes La Serena,Colo Colo,0,3,,,,La Portada,La Serena,,RSSSF,rsssf:chile09:1134 espn:285155,,
-2009-clausura-0167,2009 Clausura,Final,,17,2009-12-02,19:00,Colo Colo,Universidad Católica,2,2,,,,Estadio Monumental,Santiago,,RSSSF,rsssf:chile09:1140 espn:275558,,
-2009-clausura-0168,2009 Clausura,Final,,17,2009-12-02,18:00,Universidad Católica,Colo Colo,2,4,,,,Estadio Santa Laura SEK,Santiago,,RSSSF,rsssf:chile09:1155 espn:275559,,
+2009-clausura-0167,2009 Clausura,Final,,17,2009-12-05,19:00,Colo Colo,Universidad Católica,2,2,,,,Estadio Monumental,Santiago,,RSSSF,rsssf:chile09:1140 espn:275558,,
+2009-clausura-0168,2009 Clausura,Final,,17,2009-12-09,18:00,Universidad Católica,Colo Colo,2,4,,,,Estadio Santa Laura SEK,Santiago,,RSSSF,rsssf:chile09:1155 espn:275559,,
 2010-0001,2010,Fase única,,1,2010-01-23,18:00,Unión San Felipe,Colo Colo,3,2,,,,Municipal de San Felipe,San Felipe,,RSSSF,rsssf:chile2010:57 ogol:1139176 espn:286157,,
 2010-0002,2010,Fase única,,1,2010-01-23,20:30,Everton de Viña del Mar,Unión Española,0,1,,,,Sausalito,Viña del Mar,,RSSSF,rsssf:chile2010:60 ogol:1139182 espn:286163,,
 2010-0003,2010,Fase única,,1,2010-01-24,19:00,Universidad de Chile,Cobresal,5,1,,,,Estadio Nacional Julio Martínez,Santiago,,RSSSF,rsssf:chile2010:63 ogol:1139178 espn:286159,,in Coquimbo
@@ -18740,8 +18740,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-apertura-0163,2011 Apertura,Semifinal,,17,2011-06-02,16:00,Unión La Calera,Universidad Católica,2,1,,,,Municipal Nicolás Chahuán Nazar,La Calera,,RSSSF,rsssf:chile2011:536 espn:317508,,
 2011-apertura-0164,2011 Apertura,Semifinal,,17,2011-06-04,17:00,Universidad de Chile,O'Higgins,7,1,,,,Estadio Nacional Julio Martínez,Santiago,,RSSSF,rsssf:chile2011:541 espn:317507,,
 2011-apertura-0165,2011 Apertura,Semifinal,,17,2011-06-05,17:00,Universidad Católica,Unión La Calera,1,0,,,,San Carlos de Apoquindo,Santiago,,RSSSF,rsssf:chile2011:545 espn:317509,,
-2011-apertura-0166,2011 Apertura,Final,,17,2011-06-05,20:00,Universidad de Chile,Universidad Católica,0,2,,,,Estadio Nacional Julio Martínez,Santiago,,RSSSF,rsssf:chile2011:553 espn:317496,,
-2011-apertura-0167,2011 Apertura,Final,,17,2011-06-05,17:00,Universidad Católica,Universidad de Chile,1,4,,,,Estadio Nacional Julio Martínez,Santiago,,RSSSF,rsssf:chile2011:568 espn:317497,,
+2011-apertura-0166,2011 Apertura,Final,,17,2011-06-09,20:00,Universidad de Chile,Universidad Católica,0,2,,,,Estadio Nacional Julio Martínez,Santiago,,RSSSF,rsssf:chile2011:553 espn:317496,,
+2011-apertura-0167,2011 Apertura,Final,,17,2011-06-12,17:00,Universidad Católica,Universidad de Chile,1,4,,,,Estadio Nacional Julio Martínez,Santiago,,RSSSF,rsssf:chile2011:568 espn:317497,,
 2011-clausura-0001,2011 Clausura,Primeira fase,,,2011-07-29,20:00,O'Higgins,Unión San Felipe,3,0,,,,El Teniente de Rancagua,Rancagua,,ESPN,espn:322142 espn:322142,,
 2011-clausura-0002,2011 Clausura,Primeira fase,,,2011-07-30,15:00,Palestino,Audax Italiano,0,0,,,,La Cisterna,Santiago,,ESPN,espn:322143 espn:322143,,
 2011-clausura-0003,2011 Clausura,Primeira fase,,,2011-07-30,17:30,Universidad Católica,Deportes Iquique,4,1,,,,San Carlos de Apoquindo,Santiago,,ESPN,espn:322144 espn:322144,,
@@ -19435,12 +19435,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-apertura-0037,2013/14 Apertura,Primeira fase,,5,2013-08-23,20:00,Ñublense,Unión Española,0,2,,,,Bicentenario Nelson Oyarzún,Chillán,,RSSSF,rsssf:chile2014:106 espn:380442,,
 2013-14-apertura-0038,2013/14 Apertura,Primeira fase,,5,2013-08-24,18:00,Palestino,Universidad Católica,3,6,,,,Estadio Nacional Julio Martínez,Santiago,,RSSSF,rsssf:chile2014:108 espn:380444,,
 2013-14-apertura-0039,2013/14 Apertura,Primeira fase,,5,2013-08-24,20:30,Audax Italiano,Cobreloa,1,1,,,,Bicentenario La Florida,Santiago,,RSSSF,rsssf:chile2014:109 espn:380445,,
-2013-14-apertura-0040,2013/14 Apertura,Primeira fase,,5,2013-08-24,15:30,Santiago Wanderers,O'Higgins,0,3,,,awd,Municipal Nicolás Chahuán Nazar,La Calera,,RSSSF,rsssf:chile2014:110 espn:380443,Aug 25]                                       fielded six foreigners,"decidido fora de campo; awarded 0-3, originally 2-2; Wanderers"
-2013-14-apertura-0041,2013/14 Apertura,Primeira fase,,5,2013-08-24,15:00,Huachipato,Colo Colo,0,0,,,,Estadio Huachipato-CAP Acero,Talcahuano,,RSSSF,rsssf:chile2014:112 espn:380447,,
-2013-14-apertura-0042,2013/14 Apertura,Primeira fase,,5,2013-08-24,17:30,Universidad de Chile,Deportes Antofagasta,5,0,,,,Estadio Santa Laura SEK,Santiago,,RSSSF,rsssf:chile2014:113 espn:380450,,
-2013-14-apertura-0043,2013/14 Apertura,Primeira fase,,5,2013-08-24,16:00,Rangers de Talca,Cobresal,1,2,,,,Bicentenario Fiscal de Talca,Talca,,RSSSF,rsssf:chile2014:114 espn:380448,,
-2013-14-apertura-0044,2013/14 Apertura,Primeira fase,,5,2013-08-24,16:00,Deportes Iquique,Unión La Calera,2,1,,,,Tierra de Campeones,Iquique,,RSSSF,rsssf:chile2014:115 espn:380449,,
-2013-14-apertura-0045,2013/14 Apertura,Primeira fase,,5,2013-08-24,12:00,Everton de Viña del Mar,Universidad de Concepción,2,3,,,,Bicentenario Lucio Fariña,Quillota,,RSSSF,rsssf:chile2014:116 espn:380446,,
+2013-14-apertura-0040,2013/14 Apertura,Primeira fase,,5,2013-08-24,15:30,Santiago Wanderers,O'Higgins,0,3,,,awd,Municipal Nicolás Chahuán Nazar,La Calera,,RSSSF,rsssf:chile2014:110 espn:380443,,"decidido fora de campo; awarded 0-3, originally 2-2; Wanderers"
+2013-14-apertura-0041,2013/14 Apertura,Primeira fase,,5,2013-08-25,15:00,Huachipato,Colo Colo,0,0,,,,Estadio Huachipato-CAP Acero,Talcahuano,,RSSSF,rsssf:chile2014:112 espn:380447,,
+2013-14-apertura-0042,2013/14 Apertura,Primeira fase,,5,2013-08-25,17:30,Universidad de Chile,Deportes Antofagasta,5,0,,,,Estadio Santa Laura SEK,Santiago,,RSSSF,rsssf:chile2014:113 espn:380450,,
+2013-14-apertura-0043,2013/14 Apertura,Primeira fase,,5,2013-08-25,16:00,Rangers de Talca,Cobresal,1,2,,,,Bicentenario Fiscal de Talca,Talca,,RSSSF,rsssf:chile2014:114 espn:380448,,
+2013-14-apertura-0044,2013/14 Apertura,Primeira fase,,5,2013-08-25,16:00,Deportes Iquique,Unión La Calera,2,1,,,,Tierra de Campeones,Iquique,,RSSSF,rsssf:chile2014:115 espn:380449,,
+2013-14-apertura-0045,2013/14 Apertura,Primeira fase,,5,2013-08-25,12:00,Everton de Viña del Mar,Universidad de Concepción,2,3,,,,Bicentenario Lucio Fariña,Quillota,,RSSSF,rsssf:chile2014:116 espn:380446,,
 2013-14-apertura-0046,2013/14 Apertura,Primeira fase,,6,2013-08-30,20:00,Deportes Antofagasta,Everton de Viña del Mar,2,0,,,,Bicentenario Calvo y Bascuñan,Antofagasta,,RSSSF,rsssf:chile2014:120 espn:380452,,
 2013-14-apertura-0047,2013/14 Apertura,Primeira fase,,6,2013-08-31,21:30,O'Higgins,Palestino,0,1,,,,Estadio Monumental,Santiago,,RSSSF,rsssf:chile2014:122 espn:380456,,
 2013-14-apertura-0048,2013/14 Apertura,Primeira fase,,6,2013-08-31,15:30,Unión La Calera,Audax Italiano,1,1,,,,Municipal Nicolás Chahuán Nazar,La Calera,,RSSSF,rsssf:chile2014:123 espn:380454,,
@@ -21351,7 +21351,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0305,2020,Primeira fase,,34,2021-02-14,18:00,O'Higgins,Colo Colo,1,1,,,,Estadio El Teniente,Rancagua,,RSSSF,rsssf:chile2020:583 ogol:7789338 espn:587905,,
 2020-0306,2020,Primeira fase,,34,2021-02-14,18:00,Palestino,Coquimbo Unido,2,2,,,,Estadio Municipal de La Cisterna,Santiago,,RSSSF,rsssf:chile2020:584 ogol:7789337 espn:587906,,
 2020-0307,2020,Primeira fase,,34,2021-02-15,10:30,Cobresal,Unión Española,4,1,,,,Estadio El Cobre,El Salvador,,RSSSF,rsssf:chile2020:586 ogol:7789339 espn:587910,,
-2020-0308,2020,Desempate do rebaixamento,,34,2021-02-15,18:00,Colo Colo,Universidad de Concepción,1,0,,,,Estadio Fiscal,Talca,,RSSSF,rsssf:chile2020:645 ogol:7931704 espn:595035,,
+2020-0308,2020,Desempate do rebaixamento,,34,2021-02-17,18:00,Colo Colo,Universidad de Concepción,1,0,,,,Estadio Fiscal,Talca,,RSSSF,rsssf:chile2020:645 ogol:7931704 espn:595035,,
 2021-0001,2021,Fase única,,1,2021-03-27,11:00,Curicó Unido,Deportes Melipilla,2,0,,,,La Granja,Curicó,,RSSSF,rsssf:chile2021:50 ogol:7969055 espn:597181,,
 2021-0002,2021,Fase única,,1,2021-03-27,16:00,Everton de Viña del Mar,O'Higgins,1,1,,,,Estadio Sausalito,Vina del Mar,,RSSSF,rsssf:chile2021:51 ogol:7969056 espn:597182,,
 2021-0003,2021,Fase única,,1,2021-03-27,18:30,Colo Colo,Unión La Calera,0,0,,,,Estadio Monumental David Arellano,Santiago,,RSSSF,rsssf:chile2021:52 ogol:7969057 espn:597184,,
@@ -21926,8 +21926,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0060,2023,Fase única,,8,2023-03-12,12:00,Universidad Católica,Unión Española,2,2,,,,Estadio La Portada,La Serena,3448,RSSSF,rsssf:chile2023:152 ogol:9167482 espn:660369,,
 2023-0061,2023,Fase única,,8,2023-03-12,18:00,Colo Colo,Universidad de Chile,0,0,,,,Estadio Monumental David Arellano,Santiago,37599,RSSSF,rsssf:chile2023:153 ogol:9167479 espn:660363,,
 2023-0062,2023,Fase única,,8,2023-03-13,20:30,Audax Italiano,O'Higgins,2,2,,,,Estadio Municipal de La Florida,Santiago,2618,RSSSF,rsssf:chile2023:155 ogol:9167484 espn:660362,,
-2023-0063,2023,Fase única,,8,2023-03-13,20:30,Coquimbo Unido,Cobresal,0,3,,,awd,Francisco Sánchez Rumoroso,Coquimbo,6427,RSSSF,rsssf:chile2023:156 ogol:9167480 espn:660364,Apr 1]                                        Coquimbo fielded ineligible player,"decidido fora de campo; awarded 0-3, originally 2-1;"
-2023-0064,2023,Fase única,,8,2023-03-13,,Palestino,Magallanes,3,2,,,,,,,RSSSF,rsssf:chile2023:158,,
+2023-0063,2023,Fase única,,8,2023-03-13,20:30,Coquimbo Unido,Cobresal,0,3,,,awd,Francisco Sánchez Rumoroso,Coquimbo,6427,RSSSF,rsssf:chile2023:156 ogol:9167480 espn:660364,,"decidido fora de campo; awarded 0-3, originally 2-1;"
+2023-0064,2023,Fase única,,8,2023-04-01,16:30,Palestino,Magallanes,3,2,,,,Estadio Municipal de La Cisterna,Santiago,1312,RSSSF,rsssf:chile2023:158 ogol:9167483 espn:660368,,
 2023-0065,2023,Fase única,,9,2023-03-17,19:00,Ñublense,Curicó Unido,1,2,,,,Estadio Municipal Alcaldesa Ester Roa Rebolledo,Concepción,2404,RSSSF,rsssf:chile2023:162 ogol:9167494 espn:660377,,
 2023-0066,2023,Fase única,,9,2023-03-18,12:00,Huachipato,Everton de Viña del Mar,3,0,,,,Estadio Huachipato-CAP Acero,Talcahuano,3200,RSSSF,rsssf:chile2023:164 ogol:9167491 espn:660371,,
 2023-0067,2023,Fase única,,9,2023-03-18,18:00,Cobresal,Colo Colo,3,1,,,,Estadio El Cobre,El Salvador,2200,RSSSF,rsssf:chile2023:165 ogol:9167487 espn:660370,,
@@ -22167,8 +22167,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0060,2024,Fase única,,8,2024-04-14,12:30,Universidad de Chile,Coquimbo Unido,1,1,,,,Estadio Nacional Julio Martínez Prádanos,Santiago,44892,RSSSF,rsssf:chile2024:148 ogol:9905672 espn:696776,,
 2024-0061,2024,Fase única,,8,2024-04-14,15:00,Ñublense,Palestino,0,2,,,,Estadio Municipal Oyarzún Arenas,Chillán,4563,RSSSF,rsssf:chile2024:149 ogol:9905670 espn:696778,,
 2024-0062,2024,Fase única,,8,2024-04-14,20:00,Audax Italiano,Unión La Calera,2,2,,,,Estadio Municipal de La Florida,Santiago,2017,RSSSF,rsssf:chile2024:150 ogol:9905668 espn:696779,,La Calera were deducted the point gained in
-2024-0063,2024,Fase única,,8,2024-04-14,18:00,Cobresal,Deportes Copiapó,3,0,,,,Estadio El Cobre,El Salvador,573,RSSSF,rsssf:chile2024:152 ogol:9905667 espn:696780,,
-2024-0064,2024,Fase única,,8,2024-04-14,20:30,Colo Colo,Cobreloa,0,2,,,,Estadio Monumental David Arellano,Santiago,27378,RSSSF,rsssf:chile2024:153 ogol:9905666 espn:696773,,
+2024-0063,2024,Fase única,,8,2024-04-15,18:00,Cobresal,Deportes Copiapó,3,0,,,,Estadio El Cobre,El Salvador,573,RSSSF,rsssf:chile2024:152 ogol:9905667 espn:696780,,
+2024-0064,2024,Fase única,,8,2024-04-15,20:30,Colo Colo,Cobreloa,0,2,,,,Estadio Monumental David Arellano,Santiago,27378,RSSSF,rsssf:chile2024:153 ogol:9905666 espn:696773,,
 2024-0065,2024,Fase única,,9,2024-04-19,20:30,Unión La Calera,Everton de Viña del Mar,0,1,,,,Estadio Municipal Nicolás Chahuán,La Calera,1986,RSSSF,rsssf:chile2024:157 ogol:9905675 espn:696785,,
 2024-0066,2024,Fase única,,9,2024-04-20,15:00,Cobresal,Ñublense,2,2,,,,Estadio El Cobre,El Salvador,429,RSSSF,rsssf:chile2024:159 ogol:9905678 espn:696787,,
 2024-0067,2024,Fase única,,9,2024-04-20,17:30,Universidad Católica,Colo Colo,0,1,,,,Estadio Santa Laura-Universidad SEK,Santiago,12008,RSSSF,rsssf:chile2024:160 ogol:9905679 espn:696783,,

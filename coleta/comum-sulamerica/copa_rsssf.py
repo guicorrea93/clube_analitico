@@ -107,7 +107,8 @@ def espn_arquivos(slug: str, liga: str):
     return jogos
 
 
-def _casar_espn(copa: Copa, ed: EdicaoCopa, jogos: list[dict], sem_nome_espn: Counter, pontos: set[str]) -> int:
+def _casar_espn(copa: Copa, ed: EdicaoCopa, jogos: list[dict], sem_nome_espn: Counter, pontos: set[str],
+                placar_dif: list[str] | None = None) -> int:
     """Liga cada jogo a um jogo da ESPN (j["espn"] = (data local, hora, estádio, cidade, público, id)); cada jogo da ESPN
     serve a um só e só casa com um único candidato. 1ª passada: mesmos clubes, mando e placar (com data na fonte, até 1
     dia de diferença). 2ª passada, só com data na fonte: mando invertido (campo neutro) ou um só clube reconhecido pela
@@ -173,6 +174,18 @@ def _casar_espn(copa: Copa, ed: EdicaoCopa, jogos: list[dict], sem_nome_espn: Co
                 j["espn_invertido"] = cs[0]["m"] is not None and cs[0]["m"] != j["m"] or cs[0]["v"] is not None and cs[0]["v"] != j["v"]
                 usados.add(cs[0]["info"][5])
                 n += 1
+    # ARGCOPA-003 (04/12/2026): jogo que não casou e tem, na ESPN, o mesmo par de clubes a até 1 dia com outro placar: vai
+    # para o relatório (a 3ª fonte decide; parte é ruído da ESPN, pênaltis somados ao placar)
+    if placar_dif is not None:
+        for j in jogos:
+            if j.get("espn") or j["gm"] is None or j["esp"] or not j["x"].data:
+                continue
+            d = date.fromisoformat(j["x"].data)
+            for g in es:
+                if g["info"][5] in usados or {g["m"], g["v"]} != {j["m"], j["v"]} or abs((g["dia"] - d).days) > 1:
+                    continue
+                placar_dif.append(f"{ed.temporada} {j['x'].data} {j['m']} {j['gm']}-{j['gv']} {j['v']} ({j['x'].texto}); "
+                                  f"ESPN {g['m']} {g['gm']}-{g['gv']} {g['v']} ({g['info'][5]})")
     return n
 
 
@@ -242,7 +255,8 @@ def ler_edicao(copa: Copa, ed: EdicaoCopa) -> tuple[list[rsssf_sul.Jogo], list[r
         for rx, troca in copa.trocas + ed.trocas:
             trecho = [re.sub(rx, troca, l) for l in trecho]
         a0, a1 = ed.anos_leitura or (ed.ano_inicio, ed.ano_fim)
-        j, t = rsssf_sul.ler([""] * ini + trecho, a0, a1, fases=fases, ignorar=copa.ignorar)
+        j, t = rsssf_sul.ler([""] * ini + trecho, a0, a1, fases=fases, ignorar=copa.ignorar, por_mes=False,
+                              data_por_fase=True)
         regiao, por_linha = "", {}
         for i in range(ini, fim):
             s = ls[i].strip()
@@ -302,6 +316,7 @@ def importar(copa: Copa, relatorio: Path) -> None:
     sem_nome: list[str] = []
     sem_nome_espn: Counter = Counter()   # nomes da ESPN sem clube (o jogo não casa)
     casados_espn: list[str] = []
+    placar_dif: list[str] = []   # mesmos clubes e data na ESPN, outro placar (ARGCOPA-003)
     datas_espn = datas_corrigidas = mandos_corrigidos = 0
     rel = [f"# {copa.competicao['nome']} ({copa.slug})", "",
            "Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/" + copa.slug + "/importar.py).", "",
@@ -330,7 +345,7 @@ def importar(copa: Copa, relatorio: Path) -> None:
         if copa.espn:
             # fases de pontos (as mesmas da classificação abaixo): nelas o mando da fonte não é trocado
             pontos_ed = {j["fase"] for j in jogos} if ed.pontos else {t.fase or padrao for t in tabs} | set(copa.fases_pontos)
-            n_espn = _casar_espn(copa, ed, jogos, sem_nome_espn, pontos_ed)
+            n_espn = _casar_espn(copa, ed, jogos, sem_nome_espn, pontos_ed, placar_dif)
             if n_espn:
                 casados_espn.append(f"{ed.temporada}: {n_espn} de {len(jogos)}")
             for j in jogos:
@@ -429,6 +444,12 @@ def importar(copa: Copa, relatorio: Path) -> None:
             linhas.insert(0, c)   # campeão e vice da lista (Wikipédia) entram mesmo sem jogo na fonte
             if c not in nomes_fonte or not any(ed.ano_inicio in a for a in nomes_fonte[c].values()):
                 nomes_fonte[c][f"wikipedia:{nome or c}"].append(ed.ano_inicio)
+        # PARCOPA-001 (04/12/2026): o vencedor da disputa do 3º lugar em 3º, o perdedor em 4º
+        terc, quarto = _vencedor([j for j in jogos if j["fase"] == "Disputa do 3º lugar" and j["gm"] is not None])
+        if terc and quarto and campeao and vice and {terc, quarto} <= set(linhas):
+            for pos, c in ((2, terc), (3, quarto)):
+                linhas.remove(c)
+                linhas.insert(pos, c)
         for k, c in enumerate(linhas, 1):
             r = camp[c]
             L["classificacao_final"].append([ed.temporada, k, c, r[0], r[1], r[2], r[3], r[4], r[5], r[6], 0,
@@ -501,6 +522,9 @@ def importar(copa: Copa, relatorio: Path) -> None:
                 + (f"; {datas_corrigidas} datas e {mandos_corrigidos} mandos trocados pelos da ESPN (o estádio confirma; "
                    "nota na observação)" if copa.espn_corrige else "") + ". "
                 "Por edição: " + "; ".join(casados_espn) + "."]
+    if placar_dif:
+        rel += ["", f"**Placar diferente da ESPN ({len(placar_dif)} jogos; mesmos clubes, data até 1 dia; decidir com a "
+                "Wikipédia em espanhol como 3ª fonte):**", ""] + [f"- {x}" for x in placar_dif]
     if sem_nome_espn:
         rel += ["", "**Nomes da ESPN sem clube (esses jogos não casam):** " +
                 ", ".join(f"{n} ({k})" for n, k in sorted(sem_nome_espn.items()))]

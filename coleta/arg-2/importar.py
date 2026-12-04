@@ -30,6 +30,7 @@ _spec.loader.exec_module(autores)
 import outras_fontes  # noqa: E402
 from clubes_arg2 import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, preparar, soma  # noqa: E402
+import ordem_final  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
 from ler_rsssf import campeoes  # noqa: E402
@@ -255,12 +256,17 @@ def artilheiros_rsssf() -> dict[str, list[tuple[str, str, int]]]:
     return saida
 
 
+# observação de um clube na classificação final (decisões do Guilherme)
+OBS_CLASSIF = {("1970", "Deportivo Morón"): "1º da fase regular (30 rodadas); o título foi decidido no grupo final (D-26)"}
+
+
 def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | None, clubes: list[str]) -> list[dict]:
     """Classificação final: a tabela publicada que traz todos os clubes e fecha com os jogos (ordem oficial, pontos com
     punições); sem ela, calculada (fase alcançada, pontos, saldo, gols pró). O campeão da lista oficial fica em 1º."""
     pv = e.pontos_vitoria
-    pub = next((tb for tb in p["tabelas"] if not tb.get("acumulada") and tb.get("ok") and
-                {r["clube"] for r in tb["linhas"]} == set(clubes)), None)
+    # D-02 (ARG2-007, 04/12/2026): a tabela publicada só quando tem todos os jogos da edição; a de uma fase ou de um torneio
+    # só (grupo final de 1969, Clausura de 2004/05 a 2006/07) não é a classificação
+    pub = ordem_final.tabela_da_edicao(p, clubes, calc)
     if e.temporada in TABELA_OFICIAL:   # jogos incompletos ou que não fecham: vale a tabela publicada (AR-006, AR-010, AR-020)
         cands = p["tabelas"]   # (com só parte dos jogos, a tabela completa parece "acumulada" para a conferência)
         pub = max(cands, key=lambda tb: (len(tb["linhas"]), sum(r["j"] or 0 for r in tb["linhas"])), default=pub)
@@ -286,20 +292,23 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                         if r["clube"] and (r["clube"] not in da_tabela or (r["j"] or 0) > (da_tabela[r["clube"]]["j"] or 0)):
                             da_tabela[r["clube"]] = r
             outros = soma([j for j in p["jogos"] if j["fase"] != fase_tb], set(clubes))
+        notas = ordem_final.notas_rebaixamento(p)
         for c in clubes:
             x = calc.get(c, [0] * 6)
-            pts, fonte = x[1] * pv + x[2], "calculada (fase alcançada, pontos, saldo, gols pró)"
+            pts, fonte = x[1] * pv + x[2], "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"
             if fase_tb is not None and c in da_tabela:
                 r, o = da_tabela[c], outros.get(c, [0] * 6)
                 x = [r["j"] + o[0], r["v"] + o[1], r["e"] + o[2], r["d"] + o[3], r["gp"] + o[4], r["gc"] + o[5]]
                 pts = r["pts"] + o[1] * pv + o[2]
                 fonte = "calculada: tabelas publicadas da 1ª fase (com os W.O.) mais os jogos das outras fases"
             linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": pts,
-                           "ajuste": 0, "obs": "", "fonte": fonte})
-        # ordem: fase alcançada e os pontos da temporada regular (sem reducido, desempates e promoção)
+                           "ajuste": 0, "obs": OBS_CLASSIF.get((e.temporada, c), notas.get(c, "")), "fonte": fonte})
+        # ordem: fase alcançada; na fase final de liga (grupo final de 1969 e 1970), a ordem dela; depois os pontos da
+        # temporada regular (sem reducido, desempates e promoção)
         reg = soma([j for j in p["jogos"] if j["fase"] in ("", "Apertura", "Clausura")], set(clubes))
         pts_reg = {c: x[1] * pv + x[2] for c, x in reg.items()}
-        linhas.sort(key=lambda r: (-nivel[r["clube"]], -pts_reg.get(r["clube"], 0), -(r["gp"] - r["gc"]), -r["gp"], r["clube"]))
+        fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, lambda f: f in MATA, pv)
+        linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, pts_reg.get(r["clube"], 0), r["gp"] - r["gc"], r["gp"]))
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):
         c = next(r for r in linhas if r["clube"] == campeao)
         linhas.remove(c)
@@ -318,7 +327,7 @@ _NOME_ES: dict[str, str] = {}   # grafias da es que as REGRAS não pegam (até a
 def situacao(r: dict, campeao: str | None, k: int, temporada: str = "") -> str:
     if r["clube"] == campeao:
         return "campeao"
-    if k == 2:
+    if k == 2 and campeao:   # sem campeão, sem vice (ARG2-010, 1948; D-31)
         return "vice"
     if r["clube"] in REBAIXADOS.get(temporada, ()):
         return "rebaixado"
@@ -458,7 +467,8 @@ def gravar(eds: list[dict]) -> None:
                 loc = outras_fontes._local(ge)
                 hora = loc.strftime("%H:%M") if loc.strftime("%H:%M") != "21:00" or ge["data_hora"][11:16] != "00:00" else None
                 if k in es.get("adiado", ()) and data != loc.date().isoformat():   # QU-003: jogo adiado, vale a data da ESPN
-                    obs.append(f"jogo adiado: data da ESPN (a página da RSSSF o põe na rodada original{f', {data}' if data else ''})")
+                    if (data or "")[5:] != loc.date().isoformat()[5:]:   # só o ano diferente não é adiamento (ARG2-004)
+                        obs.append(f"jogo adiado: data da ESPN (a página da RSSSF o põe na rodada original{f', {data}' if data else ''})")
                     data = loc.date().isoformat()
                 data = data or loc.date().isoformat()
                 estadio = ge.get("estadio") or estadio

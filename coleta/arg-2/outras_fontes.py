@@ -68,8 +68,8 @@ def casar(e: Edicao, jogos: list[dict], fonte: list[dict], nome_m: str, nome_v: 
         cands = [k for dd in range(d - 2, d + 3) for k in por_dia.get(dd, []) if k not in usado
                  and (jogos[k]["j"].gm, jogos[k]["j"].gv) == (gm, gv)
                  and (m is None or jogos[k]["m"] == m) and (v is None or jogos[k]["v"] == v)]
-        if m is None or v is None:
-            cands = [k for k in cands if m == jogos[k]["m"] or v == jogos[k]["v"]] or (cands if len(cands) == 1 else [])
+        if m is None and v is None:   # ARG2-009 (04/12/2026): sem nenhum lado reconhecido, não casa (só placar e data)
+            cands = []
         if len(cands) == 1:
             k = cands[0]
             ligado[k] = g
@@ -77,6 +77,12 @@ def casar(e: Edicao, jogos: list[dict], fonte: list[dict], nome_m: str, nome_v: 
             votos[str(g[id_m])][jogos[k]["m"]] += 1
             votos[str(g[id_v])][jogos[k]["v"]] += 1
     codigo = {i: c.most_common(1)[0][0] for i, c in votos.items()}
+    # ARG2-009 (04/12/2026): a ligação só fica se o código de cada clube da fonte, pela maioria das ligações, é o clube do
+    # jogo (o lado sem nome reconhecido, "Mitre (Santiago del Estero)", casava com o Instituto de mesmo placar e dia)
+    for k, g in list(ligado.items()):
+        if any(codigo.get(str(g[i])) not in (None, jogos[k][lado]) for i, lado in ((id_m, "m"), (id_v, "v"))):
+            del ligado[k]
+            usado.discard(k)
     # 2º passo: mesmo par de clubes, até 10 dias
     for g in fonte:
         if any(x is g for x in ligado.values()):

@@ -21,9 +21,9 @@ Gerado por `python coleta/ecu-2/importar.py`. Pacote em `data/coleta/ecu-2/pacot
 | 1968 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Inecel | - |
 | 1969 | 0 | 0 (0) | 0 | 0 | 0 / 0 | 9 de Octubre | - |
 | 1970 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Brasil de Ambato | - |
-| 1971 | 8 | 66 (66) | 206 | 0 | 0 / 1 | Macará | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1972 1ª etapa | 8 | 56 (56) | 193 | 0 | 0 / 0 | LDU de Portoviejo | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1972 2ª etapa | 8 | 56 (56) | 193 | 0 | 0 / 0 | Deportivo Cuenca | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1971 | 8 | 66 (66) | 206 | 0 | 0 / 1 | Macará | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1972 1ª etapa | 8 | 56 (56) | 193 | 0 | 0 / 0 | LDU de Portoviejo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1972 2ª etapa | 8 | 56 (56) | 193 | 0 | 0 / 0 | Deportivo Cuenca | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1973 | 0 | 0 (0) | 0 | 0 | 0 / 0 | LDU de Quito | - |
 | 1974 1ª etapa | 0 | 0 (0) | 0 | 0 | 0 / 0 | LDU de Quito | - |
 | 1974 2ª etapa | 0 | 0 (0) | 0 | 0 | 0 / 0 | Aucas | - |
@@ -40,8 +40,8 @@ Gerado por `python coleta/ecu-2/importar.py`. Pacote em `data/coleta/ecu-2/pacot
 | 1980 2ª etapa | 0 | 0 (0) | 0 | 0 | 0 / 0 | LDU de Portoviejo | - |
 | 1981 1ª etapa | 0 | 0 (0) | 0 | 0 | 0 / 0 | Emelec | - |
 | 1981 2ª etapa | 0 | 0 (0) | 0 | 0 | 0 / 0 | Técnico Universitario | - |
-| 1982 1ª etapa | 8 | 56 (56) | 150 | 0 | 0 / 1 | Deportivo Quevedo | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1982 2ª etapa | 5 | 20 (20) | 59 | 0 | 0 / 1 | Manta Sport | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1982 1ª etapa | 8 | 56 (56) | 150 | 0 | 0 / 1 | Deportivo Quevedo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1982 2ª etapa | 5 | 20 (20) | 59 | 0 | 0 / 1 | Manta Sport | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1983 | 5 | 0 (0) | 0 | 0 | 0 / 0 | Filanbanco | Wikipédia (es) (es_1983-seg) |
 | 1984 | 5 | 0 (0) | 0 | 0 | 0 / 0 | Esmeraldas Petrolero | Wikipédia (es) (es_1984-seg) |
 | 1985 | 5 | 0 (0) | 0 | 0 | 0 / 0 | Macará | Wikipédia (es) (es_1985-seg) |
@@ -63,34 +63,34 @@ Gerado por `python coleta/ecu-2/importar.py`. Pacote em `data/coleta/ecu-2/pacot
 | 1997 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Panamá | - |
 | 1998 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Macará | - |
 | 1999 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Técnico Universitario | - |
-| 2000 | 10 | 150 (150) | 383 | 0 | 1 / 1 | LDU de Portoviejo | RSSSF (ecua00) |
+| 2000 | 10 | 150 (150) | 383 | 0 | 1 / 1 | LDU de Portoviejo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2001 | 10 | 0 (0) | 0 | 0 | 0 / 0 | LDU de Quito | Wikipédia (es) (es_2001) |
-| 2002 | 10 | 180 (180) | 450 | 0 | 0 / 1 | Técnico Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 2002 | 10 | 180 (180) | 450 | 0 | 0 / 1 | Técnico Universitario | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2003 | 10 | 180 (177) | 558 | 0 | 1 / 0 | Olmedo | RSSSF (ecua03) |
-| 2004 | 10 | 204 (204) | 570 | 0 | 4 / 0 | Deportivo Quevedo | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2005 Apertura | 10 | 102 (102) | 310 | 0 | 2 / 0 | Espoli | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2005 Clausura | 10 | 102 (102) | 316 | 0 | 1 / 1 | Macará | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 2004 | 10 | 204 (204) | 570 | 0 | 4 / 0 | Deportivo Quevedo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2005 Apertura | 10 | 102 (102) | 310 | 0 | 2 / 0 | Espoli | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2005 Clausura | 10 | 102 (102) | 316 | 0 | 1 / 1 | Macará | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2006 1ª etapa | 10 | 90 (90) | 259 | 0 | 1 / 0 | Deportivo Azogues | RSSSF (ecua06) |
 | 2006 2ª etapa | 10 | 90 (90) | 237 | 0 | 1 / 0 | Imbabura | RSSSF (ecua06) |
-| 2007 | 10 | 210 (210) | 557 | 0 | 4 / 0 | Universidad Católica de Quito | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2008 | 10 | 192 (192) | 470 | 0 | 4 / 0 | Manta FC | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 2007 | 10 | 210 (210) | 557 | 0 | 4 / 0 | Universidad Católica de Quito | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2008 | 10 | 192 (192) | 470 | 0 | 4 / 0 | Manta FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2009 | 10 | 180 (180) | 473 | 0 | 1 / 2 | Independiente del Valle | RSSSF (ecua09) |
 | 2010 | 12 | 265 (264) | 708 | 0 | 1 / 0 | LDU de Loja | RSSSF (ecua2010) |
 | 2011 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Técnico Universitario | RSSSF (ecua2011) |
-| 2012 | 12 | 252 (252) | 603 | 0 | 3 / 1 | Universidad Católica de Quito | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2013 | 12 | 264 (264) | 657 | 0 | 0 / 2 | Olmedo | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2014 | 12 | 264 (264) | 641 | 0 | 1 / 1 | Aucas | Wikipédia (es) (es_2014) |
-| 2015 | 12 | 263 (263) | 658 | 0 | 1 / 1 | Delfín | Wikipédia (es) (es_2015) |
-| 2016 | 12 | 264 (264) | 645 | 0 | 2 / 0 | Macará | Wikipédia (es) (es_2016) |
-| 2017 | 12 | 264 (264) | 594 | 0 | 1 / 1 | Técnico Universitario | Wikipédia (es) (es_2017) |
-| 2018 | 12 | 264 (264) | 602 | 0 | 2 / 1 | Mushuc Runa | Wikipédia (es) (es_2018) |
-| 2019 | 10 | 179 (179) | 384 | 0 | 0 / 0 | Orense | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2020 | 10 | 86 (86) | 185 | 0 | 0 / 0 | 9 de Octubre | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2021 | 10 | 180 (180) | 429 | 0 | 2 / 0 | Cumbayá | Wikipédia (es) (es_2021) |
-| 2022 | 10 | 180 (180) | 384 | 0 | 2 / 0 | El Nacional | Wikipédia (es) (es_2022) |
-| 2023 | 10 | 180 (180) | 433 | 0 | 2 / 0 | Macará | Wikipédia (es) (es_2023) |
-| 2024 | 10 | 180 (180) | 385 | 0 | 2 / 0 | Vinotinto | Wikipédia (es) (es_2024) |
-| 2025 | 12 | 192 (192) | 439 | 0 | 1 / 1 | Guayaquil City | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 2012 | 12 | 252 (252) | 603 | 0 | 3 / 1 | Universidad Católica de Quito | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2013 | 12 | 264 (264) | 657 | 0 | 0 / 2 | Olmedo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2014 | 12 | 264 (264) | 641 | 0 | 1 / 1 | Aucas | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2015 | 12 | 263 (263) | 658 | 0 | 1 / 1 | Delfín | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2016 | 12 | 264 (264) | 645 | 0 | 2 / 0 | Macará | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2017 | 12 | 264 (264) | 594 | 0 | 1 / 1 | Técnico Universitario | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2018 | 12 | 264 (264) | 602 | 0 | 2 / 1 | Mushuc Runa | RSSSF (ecua2018) |
+| 2019 | 10 | 179 (179) | 384 | 0 | 0 / 0 | Orense | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2020 | 10 | 86 (86) | 185 | 0 | 0 / 0 | 9 de Octubre | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2021 | 10 | 180 (180) | 429 | 0 | 2 / 0 | Cumbayá | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2022 | 10 | 180 (180) | 384 | 0 | 2 / 0 | El Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2023 | 10 | 180 (180) | 433 | 0 | 2 / 0 | Macará | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2024 | 10 | 180 (180) | 385 | 0 | 2 / 0 | Vinotinto | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2025 | 12 | 192 (192) | 439 | 0 | 1 / 1 | Guayaquil City | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 
 ## Conferência e correções, edição a edição
 

@@ -6128,7 +6128,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-0192,1992,Segunda fase,2,10,1992-09-20,,LDU de Quito,El Nacional,1,2,,,,,,,RSSSF,rsssf:ecua92:411,,
 1992-0193,1992,Grupo do rebaixamento,,1,1992-09-27,,Técnico Universitario,LDU de Portoviejo,3,2,,,,,,,RSSSF,rsssf:ecua92:447,,
 1992-0194,1992,Grupo do rebaixamento,,2,1992-10-03,,LDU de Portoviejo,Técnico Universitario,4,0,,,,,,,RSSSF,rsssf:ecua92:451,,
-1992-0195,1992,Grupo do rebaixamento,,3,,,Técnico Universitario,LDU de Portoviejo,2,2,4,2,,,,,RSSSF,rsssf:ecua92:455,,4-2 pen
+1992-0195,1992,Grupo do rebaixamento,,3,1992-10-10,,Técnico Universitario,LDU de Portoviejo,2,2,4,2,,,,,RSSSF,rsssf:ecua92:455,,4-2 pen
 1992-0196,1992,Fase final,,1,1992-09-27,,LDU de Quito,Emelec,2,1,,,,,,,RSSSF,rsssf:ecua92:476,,
 1992-0197,1992,Fase final,,1,1992-09-27,,Barcelona de Guayaquil,Deportivo Quito,2,0,,,,,,,RSSSF,rsssf:ecua92:477,,
 1992-0198,1992,Fase final,,1,1992-09-27,,Green Cross,El Nacional,0,2,,,,,,,RSSSF,rsssf:ecua92:478,,
@@ -9202,7 +9202,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0072,2006,Apertura,,15,2006-04-30,11:30,Macará,El Nacional,0,2,,,,Bellavista de Ambato,Ambato,,RSSSF,rsssf:ecua06:254 espn:194209,,
 2006-0073,2006,Apertura,,15,2006-04-30,12:00,Aucas,Espoli,2,2,,,,La Caldera del Sur,Quito,,RSSSF,rsssf:ecua06:256 espn:194207,,
 2006-0074,2006,Apertura,,15,2006-04-30,12:00,Olmedo,Deportivo Quito,1,0,,,,Olímpico Riobamba,,,RSSSF,rsssf:ecua06:258 espn:194205,,
-2006-0075,2006,Apertura,,15,2006-04-30,11:00,Emelec,Barcelona de Guayaquil,3,2,,,,George Capwell,Guayaquil,,RSSSF,rsssf:ecua06:263 espn:194206,,remaining 39'; jogo repetido (o primeiro foi suspenso)
+2006-0075,2006,Apertura,,15,2006-05-01,11:00,Emelec,Barcelona de Guayaquil,3,2,,,,George Capwell,Guayaquil,,RSSSF,rsssf:ecua06:263 espn:194206,,remaining 39'; jogo repetido (o primeiro foi suspenso)
 2006-0076,2006,Apertura,,16,2006-05-05,19:00,Deportivo Cuenca,Aucas,3,2,,,,Alejandro Serrano Aguilar,,,RSSSF,rsssf:ecua06:269 espn:194210,,
 2006-0077,2006,Apertura,,16,2006-05-06,12:00,Deportivo Quito,Macará,0,2,,,,Atahualpa,Quito,,RSSSF,rsssf:ecua06:272 espn:194212,,
 2006-0078,2006,Apertura,,16,2006-05-06,16:00,Barcelona de Guayaquil,Olmedo,1,0,,,,Monumental Isidro Romero Carbo,Guayaquil,,RSSSF,rsssf:ecua06:274 espn:194211,,
@@ -11459,9 +11459,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0121,2015,Primeira fase,,21,2015-07-03,19:30,Guayaquil City,Barcelona de Guayaquil,2,1,,,,Modelo Alberto Spencer Herrera,,,RSSSF,rsssf:ecua2015:261 espn:413753,,
 2015-0122,2015,Primeira fase,,21,2015-07-04,12:00,Universidad Católica de Quito,Deportivo Cuenca,1,1,,,,Estadio Olímpico Atahualpa,Quito,,RSSSF,rsssf:ecua2015:263 espn:413754,,
 2015-0123,2015,Primeira fase,,21,2015-07-04,18:30,LDU de Quito,Aucas,1,0,,,,Rodrigo Paz Delgado,Quito,,RSSSF,rsssf:ecua2015:264 espn:413752,,
-2015-0124,2015,Primeira fase,,21,2015-07-04,13:00,LDU de Loja,El Nacional,0,3,,,awd,Estadio Reina del Cisne,Loja,,RSSSF,rsssf:ecua2015:265 espn:413755,Jul 5]                                          LDU failed to pay fees,decidido fora de campo; awarded 0-3; match not played as
-2015-0125,2015,Primeira fase,,21,2015-07-04,11:30,Deportivo Quito,Independiente del Valle,3,2,,,,Estadio Olímpico Atahualpa,Quito,,RSSSF,rsssf:ecua2015:267 espn:413757,,
-2015-0126,2015,Primeira fase,,21,2015-07-04,11:30,Mushuc Runa,Emelec,1,3,,,,Estadio Universidad Indoamérica Bellavista,Ambato,,RSSSF,rsssf:ecua2015:268 espn:413756,,
+2015-0124,2015,Primeira fase,,21,2015-07-04,13:00,LDU de Loja,El Nacional,0,3,,,awd,Estadio Reina del Cisne,Loja,,RSSSF,rsssf:ecua2015:265 espn:413755,,decidido fora de campo; awarded 0-3; match not played as
+2015-0125,2015,Primeira fase,,21,2015-07-05,11:30,Deportivo Quito,Independiente del Valle,3,2,,,,Estadio Olímpico Atahualpa,Quito,,RSSSF,rsssf:ecua2015:267 espn:413757,,
+2015-0126,2015,Primeira fase,,21,2015-07-05,11:30,Mushuc Runa,Emelec,1,3,,,,Estadio Universidad Indoamérica Bellavista,Ambato,,RSSSF,rsssf:ecua2015:268 espn:413756,,
 2015-0127,2015,Primeira fase,,22,2015-07-10,20:00,Deportivo Cuenca,Mushuc Runa,0,2,,,,Banco del Austro Alejandro Serrano Aguil,Cuenca,,RSSSF,rsssf:ecua2015:272 espn:413749,,
 2015-0128,2015,Primeira fase,,22,2015-07-12,12:00,Independiente del Valle,Universidad Católica de Quito,1,1,,,,Estadio Rumiñahui,Sangolqui,,RSSSF,rsssf:ecua2015:274 espn:413751,,
 2015-0129,2015,Primeira fase,,22,2015-07-12,12:00,El Nacional,LDU de Quito,0,1,,,,Estadio Olímpico Atahualpa,Quito,,RSSSF,rsssf:ecua2015:275 espn:413747,,
@@ -12484,8 +12484,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0084,2019,Primeira fase,,11,2019-04-27,18:30,Aucas,Barcelona de Guayaquil,3,4,,,,Estadio Cooprogreso Gonzalo Pozo Ripalda,Quito,,RSSSF,rsssf:ecua2019:194 espn:532495,,
 2019-0085,2019,Primeira fase,,11,2019-04-28,14:00,Mushuc Runa,LDU de Quito,0,4,,,,Estadio Universidad Indoamérica Bellavista,Ambato,,RSSSF,rsssf:ecua2019:196 espn:532497,,
 2019-0086,2019,Primeira fase,,11,2019-04-28,16:15,Guayaquil City,Técnico Universitario,3,1,,,,Estadio Christian Benítez Betancourt,Quito,,RSSSF,rsssf:ecua2019:197 espn:532500,,
-2019-0087,2019,Primeira fase,,11,2019-04-28,18:30,Emelec,América de Quito,3,0,,,awd,Estadio George Capwell Banco del Austro,Quito,,RSSSF,rsssf:ecua2019:198 espn:532494,,"decidido fora de campo; awarded 3-0; originally 0-0, América fielded Apr 29]                                         suspended player"
-2019-0088,2019,Primeira fase,,11,2019-04-28,19:15,Delfín,Macará,1,1,,,,Estadio Jocay,Manta,,RSSSF,rsssf:ecua2019:200 espn:532498,,
+2019-0087,2019,Primeira fase,,11,2019-04-28,18:30,Emelec,América de Quito,3,0,,,awd,Estadio George Capwell Banco del Austro,Quito,,RSSSF,rsssf:ecua2019:198 espn:532494,,"decidido fora de campo; awarded 3-0; originally 0-0, América fielded"
+2019-0088,2019,Primeira fase,,11,2019-04-29,19:15,Delfín,Macará,1,1,,,,Estadio Jocay,Manta,,RSSSF,rsssf:ecua2019:200 espn:532498,,
 2019-0089,2019,Primeira fase,,12,2019-05-03,19:15,Macará,Aucas,3,0,,,,Estadio Universidad Indoamérica Bellavista,Ambato,,RSSSF,rsssf:ecua2019:204 espn:532486,,
 2019-0090,2019,Primeira fase,,12,2019-05-04,15:00,Olmedo,Emelec,3,1,,,,Estadio Fernando Guerrero Guerrero,Riobamba,,RSSSF,rsssf:ecua2019:206 espn:532490,,
 2019-0091,2019,Primeira fase,,12,2019-05-04,17:15,LDU de Quito,Independiente del Valle,1,1,,,,Rodrigo Paz Delgado,Quito,,RSSSF,rsssf:ecua2019:207 espn:532492,,
@@ -13143,7 +13143,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0005,2022,Primeira fase,,1,2022-02-20,14:00,Orense,Aucas,1,1,,,,9 de Mayo,Machala,,RSSSF,rsssf:ecua2022:52 espn:629145,,
 2022-0006,2022,Primeira fase,,1,2022-02-20,16:30,Guayaquil City,Deportivo Cuenca,3,0,,,awd,Estadio Christian Benítez Betancourt,Quito,,RSSSF,rsssf:ecua2022:53 espn:629147,,decidido fora de campo; awarded 3-0; abandoned at 2-0
 2022-0007,2022,Primeira fase,,1,2022-02-20,19:00,Cumbayá,Independiente del Valle,0,1,,,,Estadio Olímpico Atahualpa,Quito,,RSSSF,rsssf:ecua2022:54 espn:629149,,in 25' when Cuenca had only 6
-2022-0008,2022,Primeira fase,,1,2022-02-20,19:00,Técnico Universitario,9 de Octubre,2,1,,,,Estadio Universidad Indoamérica Bellavista,Ambato,,RSSSF,rsssf:ecua2022:56 espn:629151,,the match with 7)]
+2022-0008,2022,Primeira fase,,1,2022-02-21,19:00,Técnico Universitario,9 de Octubre,2,1,,,,Estadio Universidad Indoamérica Bellavista,Ambato,,RSSSF,rsssf:ecua2022:56 espn:629151,,the match with 7)]
 2022-0009,2022,Primeira fase,,2,2022-02-25,19:00,Deportivo Cuenca,LDU de Quito,2,0,,,,Banco del Austro Alejandro Serrano Aguil,Cuenca,,RSSSF,rsssf:ecua2022:60 espn:629141,,
 2022-0010,2022,Primeira fase,,2,2022-02-26,15:00,Aucas,Delfín,3,0,,,,Estadio Cooprogreso Gonzalo Pozo Ripalda,Quito,,RSSSF,rsssf:ecua2022:62 espn:629138,,
 2022-0011,2022,Primeira fase,,2,2022-02-26,17:30,Universidad Católica de Quito,Guayaquil City,1,1,,,,Estadio Olímpico Atahualpa,Quito,,RSSSF,rsssf:ecua2022:63 espn:629140,,
@@ -13523,9 +13523,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0143,2023,Segunda fase,,3,2023-08-18,17:30,LDU de Quito,El Nacional,0,0,,,,Rodrigo Paz Delgado,Quito,,RSSSF,rsssf:ecua2023:329 espn:664037,,
 2023-0144,2023,Segunda fase,,3,2023-08-18,20:00,Barcelona de Guayaquil,Independiente del Valle,1,1,,,,Estadio Banco Pichincha,Quito,,RSSSF,rsssf:ecua2023:330 espn:664035,,
 2023-0145,2023,Segunda fase,,4,2023-08-25,19:00,El Nacional,Cumbayá,2,2,,,,Estadio Olímpico Atahualpa,Quito,,RSSSF,rsssf:ecua2023:334 espn:664041,,
-2023-0146,2023,Segunda fase,,4,2023-08-26,13:00,Independiente del Valle,Universidad Católica de Quito,0,1,,,,Estadio Banco Guayaquil,Quito,,RSSSF,rsssf:ecua2023:336 espn:664042,,
-2023-0147,2023,Segunda fase,,4,2023-08-26,15:30,Guayaquil City,Orense,1,0,,,,Estadio Christian Benítez Betancourt,Quito,,RSSSF,rsssf:ecua2023:337 espn:664043,,
-2023-0148,2023,Segunda fase,,4,2023-08-26,18:00,Mushuc Runa,Barcelona de Guayaquil,2,2,,,,Cooperativa de Ahorro y Crédito Mushuc Runa,Ambato,,RSSSF,rsssf:ecua2023:338 espn:664039,,
+2023-0146,2023,Segunda fase,,4,2023-08-25,13:00,Independiente del Valle,Universidad Católica de Quito,0,1,,,,Estadio Banco Guayaquil,Quito,,RSSSF,rsssf:ecua2023:336 espn:664042,,
+2023-0147,2023,Segunda fase,,4,2023-08-25,15:30,Guayaquil City,Orense,1,0,,,,Estadio Christian Benítez Betancourt,Quito,,RSSSF,rsssf:ecua2023:337 espn:664043,,
+2023-0148,2023,Segunda fase,,4,2023-08-25,18:00,Mushuc Runa,Barcelona de Guayaquil,2,2,,,,Cooperativa de Ahorro y Crédito Mushuc Runa,Ambato,,RSSSF,rsssf:ecua2023:338 espn:664039,,
 2023-0149,2023,Segunda fase,,4,2023-08-27,13:00,Aucas,Libertad de Loja,1,2,,,,Estadio Cooprogreso Gonzalo Pozo Ripalda,Quito,,RSSSF,rsssf:ecua2023:340 espn:664038,,
 2023-0150,2023,Segunda fase,,4,2023-08-27,15:30,Emelec,Delfín,0,1,,,,Estadio George Capwell Banco del Austro,Quito,,RSSSF,rsssf:ecua2023:341 espn:664044,,
 2023-0151,2023,Segunda fase,,4,2023-08-27,18:00,Gualaceo,LDU de Quito,1,3,,,,Estadio Jorge Andrade Cantos,Azogues,,RSSSF,rsssf:ecua2023:342 espn:664045,,
@@ -13547,9 +13547,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0167,2023,Segunda fase,,6,2023-09-17,18:00,Barcelona de Guayaquil,LDU de Quito,1,0,,,,Estadio Banco Pichincha,Quito,,RSSSF,rsssf:ecua2023:370 espn:664060,,
 2023-0168,2023,Segunda fase,,6,2023-09-18,19:00,Gualaceo,Cumbayá,0,3,,,,Estadio Jorge Andrade Cantos,Azogues,,RSSSF,rsssf:ecua2023:372 espn:664058,,
 2023-0169,2023,Segunda fase,,7,2023-09-22,19:00,LDU de Quito,Orense,1,0,,,,Rodrigo Paz Delgado,Quito,,RSSSF,rsssf:ecua2023:376 espn:664062,,
-2023-0170,2023,Segunda fase,,7,2023-09-23,13:00,Universidad Católica de Quito,Gualaceo,0,0,,,,Estadio Olímpico Atahualpa,Quito,,RSSSF,rsssf:ecua2023:378 espn:664068,,
-2023-0171,2023,Segunda fase,,7,2023-09-23,15:30,Emelec,Mushuc Runa,3,1,,,,Estadio George Capwell Banco del Austro,Quito,,RSSSF,rsssf:ecua2023:379 espn:664067,,
-2023-0172,2023,Segunda fase,,7,2023-09-23,18:00,Técnico Universitario,Independiente del Valle,2,2,,,,Estadio Universidad Indoamérica Bellavista,Ambato,,RSSSF,rsssf:ecua2023:380 espn:664063,,
+2023-0170,2023,Segunda fase,,7,2023-09-22,13:00,Universidad Católica de Quito,Gualaceo,0,0,,,,Estadio Olímpico Atahualpa,Quito,,RSSSF,rsssf:ecua2023:378 espn:664068,,
+2023-0171,2023,Segunda fase,,7,2023-09-22,15:30,Emelec,Mushuc Runa,3,1,,,,Estadio George Capwell Banco del Austro,Quito,,RSSSF,rsssf:ecua2023:379 espn:664067,,
+2023-0172,2023,Segunda fase,,7,2023-09-22,18:00,Técnico Universitario,Independiente del Valle,2,2,,,,Estadio Universidad Indoamérica Bellavista,Ambato,,RSSSF,rsssf:ecua2023:380 espn:664063,,
 2023-0173,2023,Segunda fase,,7,2023-09-24,14:00,Cumbayá,Aucas,1,1,,,,Estadio Olímpico Atahualpa,Quito,,RSSSF,rsssf:ecua2023:382 espn:664066,,
 2023-0174,2023,Segunda fase,,7,2023-09-24,16:30,Delfín,Guayaquil City,1,0,,,,Estadio Jocay,Manta,,RSSSF,rsssf:ecua2023:383 espn:664065,,
 2023-0175,2023,Segunda fase,,7,2023-09-24,19:00,Deportivo Cuenca,Barcelona de Guayaquil,1,2,,,,Banco del Austro Alejandro Serrano Aguil,Cuenca,,RSSSF,rsssf:ecua2023:384 espn:664064,,
@@ -13653,9 +13653,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0031,2024,Primeira fase,,4,2024-04-30,19:00,Libertad de Loja,LDU de Quito,2,3,,,,Estadio Reina del Cisne,Loja,,RSSSF,rsssf:ecua2024:99 espn:697532,,
 2024-0032,2024,Primeira fase,,4,2024-05-01,19:00,Universidad Católica de Quito,Barcelona de Guayaquil,0,1,,,,Estadio Olímpico Atahualpa,Quito,,RSSSF,rsssf:ecua2024:101 espn:697537,,
 2024-0033,2024,Primeira fase,,5,2024-03-23,15:30,Imbabura,Cumbayá,0,0,,,,Estadio Olímpico de Ibarra,Ibarra,,RSSSF,rsssf:ecua2024:105 espn:697544,,
-2024-0034,2024,Primeira fase,,5,2024-03-23,12:00,El Nacional,Deportivo Cuenca,2,1,,,,Estadio La Cocha,Latacunga,,RSSSF,rsssf:ecua2024:108 espn:697545,,second half; jogo repetido (o primeiro foi suspenso)
-2024-0035,2024,Primeira fase,,5,2024-03-23,15:30,Técnico Universitario,Macará,1,1,,,,Estadio Universidad Indoamérica Bellavista,Ambato,,RSSSF,rsssf:ecua2024:109 espn:697540,,
-2024-0036,2024,Primeira fase,,5,2024-03-23,18:00,Independiente del Valle,Aucas,1,1,,,,Estadio Banco Guayaquil,Quito,,RSSSF,rsssf:ecua2024:110 espn:697543,,
+2024-0034,2024,Primeira fase,,5,2024-03-24,12:00,El Nacional,Deportivo Cuenca,2,1,,,,Estadio La Cocha,Latacunga,,RSSSF,rsssf:ecua2024:108 espn:697545,,second half; jogo repetido (o primeiro foi suspenso)
+2024-0035,2024,Primeira fase,,5,2024-03-24,15:30,Técnico Universitario,Macará,1,1,,,,Estadio Universidad Indoamérica Bellavista,Ambato,,RSSSF,rsssf:ecua2024:109 espn:697540,,
+2024-0036,2024,Primeira fase,,5,2024-03-24,18:00,Independiente del Valle,Aucas,1,1,,,,Estadio Banco Guayaquil,Quito,,RSSSF,rsssf:ecua2024:110 espn:697543,,
 2024-0037,2024,Primeira fase,,5,2024-03-25,16:30,Delfín,Libertad de Loja,1,1,,,,Estadio Jocay,Manta,,RSSSF,rsssf:ecua2024:112 espn:697539,,
 2024-0038,2024,Primeira fase,,5,2024-03-25,19:00,Orense,Emelec,1,1,,,,9 de Mayo,Machala,,RSSSF,rsssf:ecua2024:113 espn:697541,,
 2024-0039,2024,Primeira fase,,5,2024-05-22,15:30,Mushuc Runa,Universidad Católica de Quito,2,1,,,,Cooperativa de Ahorro y Crédito Mushuc Runa,Ambato,,RSSSF,rsssf:ecua2024:115 espn:697542,,

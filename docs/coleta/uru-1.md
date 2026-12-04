@@ -807,8 +807,7 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 
 - artilheiro pela AUF: Maureen Franco 25; a es dá Cristian Palacios 29 (QU-008)
 - ogol: 297 jogos casados (edição 103310 do ogol, 298 jogos)
-- ESPN: 300 jogos casados
-- data diferente no ogol — Peñarol x Defensor Sporting: RSSSF 2017-12-17, ogol 2017-12-10; fica a da RSSSF
+- ESPN: 301 jogos casados
 - W.O./pontos para o visitante — Sud América 1-1 Danubio (2017-05-28): awarded 1-1 win to Danubio as suspended coach of
 - abandonado/suspenso, sem valer — El Tanque Sisley Liverpool de Montevideo (2017-09-10): abandoned at 0-3 in 65' due to bad weather
 - abandonado/suspenso, sem valer — Racing de Montevideo Boston River (2017-09-12): abandoned at 1-1 in 87' due to stone throwing
@@ -817,9 +816,8 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 
 - ogol: 276 jogos casados (edição 122004 do ogol, 291 jogos)
 - ESPN: 276 jogos casados
-- corrigido — Peñarol x Nacional (2018-11-04): Supercopa 2019 (03/02/2019) entre o campeão e o vencedor da tabela anual: outra competição, não a final do campeonato (UY-013)
+- corrigido — Peñarol x Nacional (2019-02-03): Supercopa 2019 (03/02/2019) entre o campeão e o vencedor da tabela anual: outra competição, não a final do campeonato (UY-013)
 - data diferente no ogol — Montevideo City Torque x El Tanque Sisley: RSSSF 2018-03-25, ogol 2018-03-21; fica a da RSSSF
-- data diferente no ogol — Nacional x Peñarol: RSSSF 2018-11-04, ogol 2018-11-11; fica a da RSSSF
 - W.O./pontos para o mandante — Montevideo Wanderers 0-0 El Tanque Sisley (2018-02-04): awarded 0-0 win to Wanderers
 - W.O./pontos para o mandante — Liverpool de Montevideo 0-0 El Tanque Sisley (2018-02-11): awarded 0-0 win to Liverpool
 - W.O./pontos para o mandante — Liverpool de Montevideo 2-2 Boston River (2018-02-17): awarded 2-2 win to Liverpool
@@ -855,9 +853,9 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 
 ### 2019
 
-- ogol: 296 jogos casados (edição 131573 do ogol, 298 jogos)
-- ESPN: 296 jogos casados
-- corrigido — Nacional x Liverpool de Montevideo (2019-12-05): Supercopa 2020 (01/02/2020) entre o campeão e o vencedor da tabela anual: outra competição, não a final do campeonato (UY-013)
+- ogol: 297 jogos casados (edição 131573 do ogol, 298 jogos)
+- ESPN: 297 jogos casados
+- corrigido — Nacional x Liverpool de Montevideo (2020-02-01): Supercopa 2020 (01/02/2020) entre o campeão e o vencedor da tabela anual: outra competição, não a final do campeonato (UY-013)
 - W.O./pontos para o mandante — Progreso 1-1 Cerro (2019-11-03): awarded 1-1 win to Progreso because Cerro
 
 ### 2020
@@ -865,8 +863,7 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 - temporada esticada até abril de 2021 pela pandemia (a RSSSF chama de 2020/21)
 - ogol: 299 jogos casados (edição 142292 do ogol, 301 jogos)
 - ESPN: 300 jogos casados
-- corrigido — Nacional x Montevideo Wanderers (2021-04-07): Supercopa 2021 (02/05/2021) entre o campeão e o vencedor da tabela anual: outra competição, não a final do campeonato (UY-013)
-- data diferente no ogol — Nacional x Rentistas: RSSSF 2020-10-11, ogol 2020-10-15; fica a da RSSSF
+- corrigido — Nacional x Montevideo Wanderers (2021-05-02): Supercopa 2021 (02/05/2021) entre o campeão e o vencedor da tabela anual: outra competição, não a final do campeonato (UY-013)
 - abandonado/suspenso, sem valer — Rentistas River Plate de Montevideo (2020-08-26): abandoned at 0-0 in 20' due to bad weather
 - W.O./pontos para o visitante — Fénix 1-1 River Plate de Montevideo (2021-01-17): awarded 1-1 win to River Plate; Fénix fielded
 - W.O./pontos para o mandante — Montevideo Wanderers 1-3 Progreso (2021-03-21): awarded 1-3 win to Wanderers; Progreso fielded
@@ -875,15 +872,14 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 
 - ogol: 241 jogos casados (edição 155076 do ogol, 241 jogos)
 - ESPN: 241 jogos casados
-- corrigido — Peñarol x Plaza Colonia (2021-12-05): Supercopa 2022 (30/01/2022) entre o campeão e o vencedor da tabela anual: outra competição, não a final do campeonato (UY-013)
+- corrigido — Peñarol x Plaza Colonia (2022-01-30): Supercopa 2022 (30/01/2022) entre o campeão e o vencedor da tabela anual: outra competição, não a final do campeonato (UY-013)
 - W.O./pontos para o visitante — Cerro Largo 1-1 Nacional (2021-09-11): originally 1-1, but awarded a win to Nacional
 
 ### 2022
 
 - ogol: 298 jogos casados (edição 161992 do ogol, 298 jogos)
 - ESPN: 298 jogos casados
-- corrigido — Nacional x Liverpool de Montevideo (2022-10-24): Supercopa 2023 (29/01/2023) entre o campeão e o vencedor da tabela anual: outra competição, não a final do campeonato (UY-013)
-- data diferente no ogol — Liverpool de Montevideo x Nacional: RSSSF 2022-10-24, ogol 2022-10-30; fica a da RSSSF
+- corrigido — Nacional x Liverpool de Montevideo (2023-01-29): Supercopa 2023 (29/01/2023) entre o campeão e o vencedor da tabela anual: outra competição, não a final do campeonato (UY-013)
 - abandonado/suspenso, sem valer — Nacional Liverpool de Montevideo (2022-02-20): abandoned at 0-0 in 32' due to unplayable pitch
 - W.O./pontos para o visitante — Cerrito 2-1 Rentistas (2022-03-11): win awarded to Rentistas; goal records unchanged
 - abandonado/suspenso, sem valer — Peñarol Rentistas (2022-07-20): abandoned at 0-0 at half-time due
@@ -894,7 +890,7 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 - artilheiro pela AUF: Juan Ignacio Ramírez 18; a es dá 19 (QU-008)
 - ogol: 299 jogos casados (edição 171854 do ogol, 300 jogos)
 - ESPN: 299 jogos casados
-- corrigido — Liverpool de Montevideo x Defensor Sporting (2023-12-16): Supercopa 2024 (31/01/2024) entre o campeão e o vencedor da tabela anual: outra competição, não a final do campeonato (UY-013)
+- corrigido — Liverpool de Montevideo x Defensor Sporting (2024-01-31): Supercopa 2024 (31/01/2024) entre o campeão e o vencedor da tabela anual: outra competição, não a final do campeonato (UY-013)
 - W.O./pontos para o visitante — La Luz 1-1 Montevideo City Torque (2023-02-27): awarded win to Torque as La Luz fielded
 - abandonado/suspenso, sem valer — Racing de Montevideo Plaza Colonia (2023-04-30): abandoned at 1-0 in 31'
 
@@ -902,11 +898,11 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 
 - ogol: 296 jogos casados (edição 183556 do ogol, 297 jogos)
 - ESPN: 296 jogos casados
-- corrigido — Peñarol x Nacional (2024-12-02): Supercopa 2025 (26/01/2025) entre o campeão e o vencedor da tabela anual: outra competição, não a final do campeonato (UY-013)
+- corrigido — Peñarol x Nacional (2025-01-26): Supercopa 2025 (26/01/2025) entre o campeão e o vencedor da tabela anual: outra competição, não a final do campeonato (UY-013)
 
 ### 2025
 
 - ogol: 298 jogos casados (edição 194917 do ogol, 300 jogos)
 - ESPN: 300 jogos casados
-- corrigido — Nacional x Peñarol (2025-11-30): Supercopa 2026 entre o campeão e o vencedor da tabela anual: outra competição, não a final do campeonato (UY-013)
+- corrigido — Nacional x Peñarol (2026-02-01): Supercopa 2026 entre o campeão e o vencedor da tabela anual: outra competição, não a final do campeonato (UY-013)
 

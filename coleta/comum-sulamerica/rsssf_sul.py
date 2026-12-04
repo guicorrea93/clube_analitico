@@ -121,20 +121,34 @@ def linha_tabela(l: str) -> dict | None:
 
 
 _RODADA = re.compile(r"^\s*(?:(?:Round|Fecha|Matchday|Jornada|Rodada|Date)\s*(?P<n1>\d{1,2})\b|(?P<n2>\d{1,2})\s*(?:st|nd|rd|th|º|°|ª)?\.?\s*(?:Round|Fecha|Jornada)\b)(?P<resto>.*)$", re.I)
-_DATA = re.compile(r"(?P<d1>\d{1,2})\s*(?:de\s+)?(?P<m1>[A-Za-z]{3,5})\.?(?:\s+(?P<a1>\d{4}))?|(?P<m2>[A-Za-z]{3,5})\.?\s*(?P<d2>\d{1,2})(?:\s*,\s*(?P<a2>\d{4}))?|(?P<d3>\d{1,2})[/.](?P<m3>\d{1,2})(?:[/.](?P<a3>\d{2,4}))?")
+# mês com 3 a 10 letras e palavra inteira ("Aug", "Sept.", "August", "septiembre"), conferido com _mes (BOL1-007, 04/12/2026)
+_DATA = re.compile(r"(?P<d1>\d{1,2})\s*(?:de\s+)?(?P<m1>[A-Za-z]{3,10})(?![A-Za-z])\.?(?:\s+(?:de\s+)?(?P<a1>\d{4}))?|(?P<m2>[A-Za-z]{3,10})(?![A-Za-z])\.?\s*(?P<d2>\d{1,2})(?:\s*,\s*(?P<a2>\d{4}))?|(?P<d3>\d{1,2})[/.](?P<m3>\d{1,2})(?:[/.](?P<a3>\d{2,4}))?")
+
+
+_NOMES_MES = {n: i % 12 + 1 for i, n in enumerate(
+    "january february march april may june july august september october november december "
+    "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre "
+    "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split())}
+_NOMES_MES["setiembre"] = 9
 
 
 def _mes(s: str) -> int | None:
+    """Mês de uma abreviatura ou nome por extenso: "Aug", "Sept", "August", "setiembre". Só o começo de um nome de mês
+    vale ("Junior" e "Margin" não são mês)."""
     s = s.lower().rstrip(".")
-    return MESES.get(s) or MESES.get(s[:3]) if s[:3] in MESES or s in MESES else None
+    if s in MESES:
+        return MESES[s]
+    if len(s) < 3:
+        return None
+    return next((n for nome, n in _NOMES_MES.items() if nome.startswith(s)), None)
 
 
 def achar_data(s: str) -> tuple[int, int, int | None] | None:
     """(mês, dia, ano ou None) do primeiro trecho de data em s: "Apr 5", "5 Apr", "[May 3. Sun]", "5/4"."""
     for m in _DATA.finditer(s):
-        if m.group("m1") and _mes(m.group("m1")):
+        if m.group("m1") and _mes(m.group("m1")) and 1 <= int(m.group("d1")) <= 31:
             return _mes(m.group("m1")), int(m.group("d1")), int(m.group("a1")) if m.group("a1") else None
-        if m.group("m2") and _mes(m.group("m2")):
+        if m.group("m2") and _mes(m.group("m2")) and 1 <= int(m.group("d2")) <= 31:
             return _mes(m.group("m2")), int(m.group("d2")), int(m.group("a2")) if m.group("a2") else None
         if m.group("m3") and 1 <= int(m.group("m3")) <= 12 and 1 <= int(m.group("d3")) <= 31:
             a = m.group("a3")
@@ -142,8 +156,20 @@ def achar_data(s: str) -> tuple[int, int, int | None] | None:
     return None
 
 
-# "[Dec 23]", "[Dec 23, 1997]", "[23 Dec]", "[Jul 29, Estadio Centenario]" num título (só mês e dia no começo do colchete)
-_DATA_TITULO = re.compile(r"\[\s*((?:[A-Za-z]{3,9}\.?\s+\d{1,2}|\d{1,2}\s+[A-Za-z]{3,9}\.?)(?:,?\s*\d{4})?)\s*(?:[,;][^\]]*)?\]")
+# "[Dec 23]", "[Dec 23, 1997]", "[23 Dec]", "[Jul 29, Estadio Centenario]" num título (só mês e dia no começo do colchete);
+# o colchete pode fechar na linha de baixo ("First Leg [May 6, Estadio ...;" + "   ref: ...]"; VEN1-003, 04/12/2026)
+_DATA_TITULO = re.compile(r"\[\s*((?:[A-Za-z]{3,10}\.?\s+\d{1,2}|\d{1,2}\s+[A-Za-z]{3,10}\.?)(?:,?\s*\d{4})?)\s*(?:(?:[,;][^\]]*)?\]|[,;][^\]]*$)")
+
+
+def _colchete_de_data(s: str) -> bool:
+    """Linha que é só a data entre colchetes, com o estádio ou outra nota: "[Apr 24, Estadio Centenario]" (URU2-003).
+    Não é data a linha de autores que começa por um nome de mês ("[Julio 60; Marzán 40]"): fora a data, o ano e o dia
+    da semana, não pode sobrar número de minuto."""
+    m = _DATA_TITULO.match(s.strip())
+    if not m or not achar_data(s) or _jogo(s):
+        return False
+    resto = s.strip()[len(re.match(r"\[\s*[A-Za-z]+\.?\s+\d{1,2}|\[\s*\d{1,2}\s+[A-Za-z]+\.?", s.strip()).group(0)):]
+    return not re.search(r"(?<![\d.])\d{1,3}(?![\d.])", resto)
 
 
 def _linha_de_data(l: str) -> bool:
@@ -271,7 +297,7 @@ def _jogo_base(s: str) -> dict | None:
 def _autores(l: str) -> str | None:
     """Linha de autores logo abaixo do jogo: "  [Stagnaro, Soria; Gaslini]" ou "  Stagnaro 10, Soria 30; Gaslini 50"."""
     s = l.strip()
-    if s.startswith("[") and re.search(r"[A-Za-zÀ-ÿ]{2}", s) and not _linha_de_data(s):
+    if s.startswith("[") and re.search(r"[A-Za-zÀ-ÿ]{2}", s) and not _linha_de_data(s) and not _colchete_de_data(s):
         return s.strip("[] ")
     return None
 
@@ -291,9 +317,12 @@ def _continuacao(linhas: list[str], i: int) -> list[str]:
 
 
 def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list[tuple[str, str]] | None = None,
-        ignorar: list[str] | None = None) -> tuple[list[Jogo], list[Tabela]]:
+        ignorar: list[str] | None = None, por_mes: bool = True, data_por_fase: bool = False) -> tuple[list[Jogo], list[Tabela]]:
     """Jogos e tabelas de um trecho de página. fases: [(regex do título, nome da fase)]: um título que casa muda a
-    fase dos jogos seguintes. ignorar: regex de linhas que não são jogo (ex.: amistosos citados no texto)."""
+    fase dos jogos seguintes. ignorar: regex de linhas que não são jogo (ex.: amistosos citados no texto). por_mes: na
+    temporada de dois anos, o ano sai do mês (liga de agosto a junho); as copas (copa_rsssf) usam False: a edição
+    "2017/18" da Copa Argentina foi toda em 2018, e o ano segue a ordem da página. data_por_fase (copas): a fase nova sem
+    data no título não herda a data da fase anterior (CHICOPA-002, VENCOPA-001, 04/12/2026)."""
     ano_fim = ano_fim or ano_ini
     jogos: list[Jogo] = []
     tabelas: list[Tabela] = []
@@ -307,17 +336,41 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
     ult_l = -10
 
     def fixa_data(md: tuple[int, int, int | None]) -> str | None:
+        """Ano de uma data sem ano (ARG2-004, 04/12/2026):
+        - ano escrito: vale para os jogos seguintes só se estiver na temporada (de ano_ini a ano_fim + 1); fora dela
+          (erro da página, "[Jan 8, 1932]" em 1927) vale só para a própria linha;
+        - temporada de dois anos (aaaa/bb): julho a dezembro em ano_ini, janeiro a junho em ano_fim; o mês que continua
+          o anterior (até 2 meses depois: "Jun" -> "Jul") fica no mesmo ano. Assim um jogo adiado fora de ordem ou uma
+          zona nova que recomeça em agosto não leva o ano dos jogos seguintes;
+        - copa de dois anos (por_mes=False): a 1ª data de janeiro a junho já é de ano_fim; depois o ano só vira para a
+          frente (outubro a dezembro seguido de janeiro a março), até ano_fim + 1;
+        - temporada de um ano: vira para o ano seguinte quando outubro a dezembro é seguido de janeiro a março com até
+          3 meses de distância (fim da temporada no verão; "[Nov 1]" -> "[Mar 12]" é a 2ª zona que começa, não vira); um mês de abril em diante que não continua o anterior volta a ano_ini (a página
+          recomeçou outra zona)."""
         nonlocal ano, ultimo_mes
         mes, dia, a = md
-        if a:
-            ano = a
-        elif ultimo_mes is not None and ultimo_mes >= 10 and mes <= 3 and ano < ano_fim + 1:
-            ano += 1   # virada de ano (dezembro -> janeiro)
-        elif ultimo_mes is None and ano_fim > ano_ini and mes <= 6 and not a:
-            ano = ano_fim   # temporada que cruza o ano e começa a página já no ano seguinte
-        ultimo_mes = mes
+        if a and not ano_ini <= a <= ano_fim + 1:
+            ano_linha = a
+        else:
+            if a:
+                ano = a
+            elif ano_fim > ano_ini and not por_mes:
+                if ultimo_mes is None and mes <= 6:
+                    ano = ano_fim
+                elif ultimo_mes is not None and ultimo_mes >= 10 and mes <= 3 and ano < ano_fim + 1:
+                    ano += 1
+            elif ano_fim > ano_ini:
+                continua = ultimo_mes is not None and 0 <= mes - ultimo_mes <= 2
+                if not (continua and ano in (ano_ini, ano_fim)):
+                    ano = ano_ini if mes >= 7 else ano_fim
+            elif ultimo_mes is not None and ultimo_mes >= 10 and mes <= 3 and mes + 12 - ultimo_mes <= 3:
+                ano = ano_ini + 1   # virada de ano (dezembro -> janeiro)
+            elif ano > ano_ini and mes >= 4 and not (ultimo_mes is not None and 0 <= mes - ultimo_mes <= 2):
+                ano = ano_ini
+            ultimo_mes = mes
+            ano_linha = ano
         try:
-            return f"{ano:04d}-{mes:02d}-{dia:02d}" if 1 <= dia <= 31 else None
+            return f"{ano_linha:04d}-{mes:02d}-{dia:02d}" if 1 <= dia <= 31 else None
         except ValueError:
             return None
 
@@ -341,7 +394,7 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         if tab is not None and re.match(r"^[-=_\s]+$", s):
             continue   # traço dentro da tabela
         tab = None
-        if ult_jogo is not None and s.startswith("[") and (i - ult_l) <= 2:
+        if ult_jogo is not None and s.startswith("[") and (i - ult_l) <= 2 and not _colchete_de_data(s):
             if _NOTA_KW.search(s):
                 ult_jogo.nota = (ult_jogo.nota + " " + s.strip("[] ")).strip()
                 ult_l = i
@@ -362,13 +415,18 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                         break   # "Playoff [Dec 10]" dentro dos desempates do 2º lugar: segue a mesma fase
                     if nome_fase != fase:
                         grupo = ""
+                        if data_por_fase:
+                            data = None
                     fase = nome_fase
                     break
         # data entre colchetes no título da fase ou do jogo de ida e volta ("Final [Dec 23]:", "First Leg [Jul 29]",
         # "Semifinals [Jun 28]"): vale para os jogos de baixo (antes eles herdavam a data do último jogo da liga; AR-023,
         # UY-014, CH-012, CO-008, PY-009, PE-009, EC-009, 23/11/2026)
-        if len(s) < 70 and not s.startswith(("[", "NB", "(")) and not _jogo(l) and \
-                (mt := _DATA_TITULO.search(s)) and (md := achar_data(mt.group(1))):
+        if _colchete_de_data(s):   # "[Apr 24, Estadio Centenario]": data dos jogos de baixo (URU2-003)
+            data = fixa_data(achar_data(s))   # a linha toda: o ano pode vir depois ("[Jan 16, 1927 Sun]")
+            continue
+        if len(s) < 100 and not s.startswith(("[", "NB", "(")) and not _jogo(l) and \
+                (mt := _DATA_TITULO.search(s)) and (md := achar_data(mt.group(0))):
             data = fixa_data(md)
         mg = _GRUPO.match(s)
         if mg:

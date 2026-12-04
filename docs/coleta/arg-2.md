@@ -20,9 +20,9 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 | 1900 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Banfield | - |
 | 1901 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Barracas Athletic | - |
 | 1902 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Belgrano Athletic (reservas) | - |
-| 1903 | 10 | 42 (42) | 153 | 7 | 4 / 1 | Barracas Athletic (reservas) | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1904 | 10 | 45 (45) | 128 | 2 | 4 / 2 | Barracas Athletic (reservas) | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1905 | 12 | 50 (50) | 154 | 6 | 5 / 1 | América (Argentina) | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1903 | 10 | 42 (42) | 153 | 7 | 4 / 1 | Barracas Athletic (reservas) | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1904 | 10 | 45 (45) | 128 | 2 | 4 / 2 | Barracas Athletic (reservas) | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1905 | 12 | 50 (50) | 154 | 6 | 5 / 1 | América (Argentina) | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1906 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Estudiantes de Buenos Aires (reservas) | - |
 | 1907 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Nacional de Buenos Aires | - |
 | 1908 | 0 | 0 (0) | 0 | 0 | 0 / 0 | River Plate | - |
@@ -37,127 +37,127 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 | 1914 Federación | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defensores de Belgrano | - |
 | 1915 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Gimnasia La Plata | - |
 | 1916 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Sportivo Barracas | - |
-| 1917 | 3 | 2 (2) | 8 | 0 | 0 / 0 | Defensores de Belgrano | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1918 | 2 | 2 (2) | 5 | 0 | 0 / 0 | Eureka | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1919 Asociación | 3 | 2 (2) | 4 | 0 | 0 / 0 | Banfield | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1917 | 3 | 2 (2) | 8 | 0 | 0 / 0 | Defensores de Belgrano | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1918 | 2 | 2 (2) | 5 | 0 | 0 / 0 | Eureka | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1919 Asociación | 3 | 2 (2) | 4 | 0 | 0 / 0 | Banfield | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1919 Amateurs | 0 | 0 (0) | 0 | 0 | 0 / 0 | Barracas Central | - |
-| 1920 Asociación | 3 | 3 (3) | 4 | 0 | 0 / 0 | El Porvenir | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1920 Asociación | 3 | 3 (3) | 4 | 0 | 0 / 0 | El Porvenir | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1920 Amateurs | 0 | 0 (0) | 0 | 0 | 0 / 0 | General Mitre | - |
 | 1921 Asociación | 0 | 0 (0) | 0 | 0 | 0 / 0 | Sportivo Dock Sud | - |
 | 1921 Amateurs | 0 | 0 (0) | 0 | 0 | 0 / 0 | Palermo | - |
 | 1922 Asociación | 0 | 0 (0) | 0 | 0 | 0 / 0 | Boca Juniors (reservas) | - |
 | 1922 Amateurs | 0 | 0 (0) | 0 | 0 | 0 / 0 | Argentino del Sud | - |
 | 1923 Asociación | 0 | 0 (0) | 0 | 0 | 0 / 0 | Boca Juniors (reservas) | - |
-| 1923 Amateurs | 3 | 3 (3) | 10 | 0 | 0 / 0 | Liberal Argentino | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1923 Amateurs | 3 | 3 (3) | 10 | 0 | 0 / 0 | Liberal Argentino | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1924 Asociación | 0 | 0 (0) | 0 | 0 | 0 / 0 | Chacarita Juniors | - |
-| 1924 Amateurs | 2 | 1 (1) | 3 | 0 | 0 / 0 | Excursionistas | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1924 Amateurs | 2 | 1 (1) | 3 | 0 | 0 / 0 | Excursionistas | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1925 Asociación | 0 | 0 (0) | 0 | 0 | 0 / 0 | Sportivo Balcarce | - |
-| 1925 Amateurs | 2 | 1 (1) | 1 | 1 | 0 / 0 | Talleres de Remedios de Escalada | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1925 Amateurs | 2 | 1 (1) | 1 | 1 | 0 / 0 | Talleres de Remedios de Escalada | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1926 Asociación | 0 | 0 (0) | 0 | 0 | 0 / 0 | Nacional de Adrogué | - |
-| 1926 Amateurs | 3 | 4 (4) | 7 | 3 | 0 / 0 | Honor y Patria | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1927 | 18 | 306 (306) | 784 | 0 | 0 / 1 | El Porvenir | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1928 | 19 | 342 (341) | 847 | 0 | 0 / 1 | Colegiales | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1929 | 21 | 210 (210) | 490 | 0 | 0 / 1 | Honor y Patria | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1930 | 21 | 216 (216) | 621 | 1 | 1 / 1 | Nueva Chicago | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1931 | 21 | 180 (180) | 485 | 0 | 1 / 1 | Liberal Argentino | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1932 | 16 | 240 (240) | 485 | 0 | 0 / 1 | Sportivo Dock Sud | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1933 | 21 | 132 (132) | 311 | 0 | 5 / 0 | Ramsar | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1934 Asociación | 20 | 172 (172) | 367 | 0 | 1 / 1 | Bella Vista (Argentina) | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1934 Liga | 17 | 240 (240) | 1005 | 0 | 0 / 1 | River Plate (reservas) | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1935 | 34 | 561 (561) | 2238 | 0 | 0 / 1 | Estudiantes (reservas) | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1936 | 34 | 567 (561) | 2425 | 0 | 0 / 1 | Boca Juniors (reservas) | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1926 Amateurs | 3 | 4 (4) | 7 | 3 | 0 / 0 | Honor y Patria | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1927 | 18 | 306 (306) | 784 | 0 | 0 / 1 | El Porvenir | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1928 | 19 | 342 (341) | 847 | 0 | 0 / 1 | Colegiales | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1929 | 21 | 210 (210) | 490 | 0 | 0 / 1 | Honor y Patria | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1930 | 21 | 216 (216) | 621 | 1 | 1 / 1 | Nueva Chicago | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1931 | 21 | 180 (180) | 485 | 0 | 1 / 1 | Liberal Argentino | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1932 | 16 | 240 (240) | 485 | 0 | 0 / 1 | Sportivo Dock Sud | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1933 | 21 | 132 (132) | 311 | 0 | 5 / 0 | Ramsar | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1934 Asociación | 20 | 172 (172) | 367 | 0 | 1 / 1 | Bella Vista (Argentina) | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1934 Liga | 17 | 240 (240) | 1005 | 0 | 0 / 1 | River Plate (reservas) | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1935 | 34 | 561 (561) | 2238 | 0 | 0 / 1 | Estudiantes (reservas) | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1936 | 34 | 567 (561) | 2425 | 0 | 0 / 1 | Boca Juniors (reservas) | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1937 | 17 | 136 (136) | 512 | 0 | 1 / 0 | Almagro | RSSSF (arg2-37) |
-| 1938 | 16 | 242 (242) | 1051 | 0 | 0 / 1 | Argentino de Quilmes | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1939 | 33 | 546 (544) | 2570 | 0 | 0 / 3 | Banfield | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1940 | 18 | 306 (306) | 1302 | 0 | 0 / 1 | Argentinos Juniors | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1941 | 18 | 306 (306) | 1194 | 0 | 0 / 1 | Chacarita Juniors | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1942 | 17 | 272 (272) | 1017 | 3 | 0 / 1 | Rosario Central | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1943 | 18 | 308 (306) | 1150 | 0 | 0 / 1 | Vélez Sarsfield | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1944 | 21 | 420 (420) | 1761 | 0 | 0 / 1 | Gimnasia La Plata | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1945 | 21 | 420 (420) | 1759 | 0 | 0 / 2 | Tigre | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1938 | 16 | 242 (242) | 1051 | 0 | 0 / 1 | Argentino de Quilmes | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1939 | 33 | 546 (544) | 2570 | 0 | 0 / 3 | Banfield | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1940 | 18 | 306 (306) | 1302 | 0 | 0 / 1 | Argentinos Juniors | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1941 | 18 | 306 (306) | 1194 | 0 | 0 / 1 | Chacarita Juniors | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1942 | 17 | 272 (272) | 1017 | 3 | 0 / 1 | Rosario Central | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1943 | 18 | 308 (306) | 1150 | 0 | 0 / 1 | Vélez Sarsfield | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1944 | 21 | 420 (420) | 1761 | 0 | 0 / 1 | Gimnasia La Plata | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1945 | 21 | 420 (420) | 1759 | 0 | 0 / 2 | Tigre | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1946 | 21 | 420 (420) | 1811 | 0 | 1 / 0 | Banfield | RSSSF (arg2-46) |
-| 1947 | 20 | 380 (380) | 1481 | 0 | 0 / 1 | Gimnasia La Plata | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1948 | 22 | 297 (297) | 1112 | 0 | 2 / 2 | None | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1949 | 21 | 420 (420) | 1724 | 0 | 0 / 1 | Quilmes | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1947 | 20 | 380 (380) | 1481 | 0 | 0 / 1 | Gimnasia La Plata | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1948 | 22 | 297 (297) | 1112 | 0 | 2 / 2 | None | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1949 | 21 | 420 (420) | 1724 | 0 | 0 / 1 | Quilmes | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1950 | 12 | 132 (132) | 558 | 0 | 1 / 0 | Lanús | RSSSF (arg2-50) |
 | 1951 | 16 | 240 (240) | 949 | 0 | 1 / 0 | Rosario Central | RSSSF (arg2-51) |
-| 1952 | 18 | 306 (306) | 1213 | 5 | 0 / 1 | Gimnasia La Plata | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1953 | 18 | 306 (306) | 1188 | 0 | 0 / 1 | Tigre | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1952 | 18 | 306 (306) | 1213 | 5 | 0 / 1 | Gimnasia La Plata | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1953 | 18 | 306 (306) | 1188 | 0 | 0 / 1 | Tigre | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1954 | 18 | 306 (306) | 1177 | 5 | 1 / 0 | Estudiantes | RSSSF (arg2-54) |
-| 1955 | 18 | 306 (306) | 1112 | 0 | 0 / 1 | Argentinos Juniors | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1956 | 18 | 307 (306) | 1132 | 0 | 0 / 1 | Atlanta | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1957 | 18 | 308 (308) | 1120 | 0 | 0 / 2 | Central Córdoba de Rosario | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1955 | 18 | 306 (306) | 1112 | 0 | 0 / 1 | Argentinos Juniors | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1956 | 18 | 307 (306) | 1132 | 0 | 0 / 1 | Atlanta | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1957 | 18 | 308 (308) | 1120 | 0 | 0 / 2 | Central Córdoba de Rosario | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1958 | 18 | 306 (306) | 1175 | 0 | 1 / 0 | Ferro Carril Oeste | RSSSF (arg2-58) |
-| 1959 | 18 | 306 (306) | 1095 | 0 | 0 / 1 | Chacarita Juniors | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1960 | 18 | 306 (306) | 1080 | 0 | 0 / 1 | Los Andes | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1961 | 18 | 306 (306) | 928 | 0 | 0 / 1 | Quilmes | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1962 | 18 | 306 (306) | 1014 | 0 | 0 / 1 | Banfield | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1963 | 17 | 278 (278) | 924 | 0 | 2 / 0 | Ferro Carril Oeste | RSSSF (arg2-63) |
-| 1964 | 24 | 340 (340) | 978 | 0 | 3 / 1 | Lanús | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1965 | 23 | 506 (506) | 1422 | 0 | 0 / 1 | Colón | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1966 | 22 | 480 (480) | 1238 | 0 | 0 / 1 | Unión | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1967 | 21 | 201 (201) | 548 | 0 | 2 / 0 | Defensores de Belgrano | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1959 | 18 | 306 (306) | 1095 | 0 | 0 / 1 | Chacarita Juniors | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1960 | 18 | 306 (306) | 1080 | 0 | 0 / 1 | Los Andes | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1961 | 18 | 306 (306) | 928 | 0 | 0 / 1 | Quilmes | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1962 | 18 | 306 (306) | 1014 | 0 | 0 / 1 | Banfield | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1963 | 17 | 278 (278) | 924 | 0 | 2 / 0 | Ferro Carril Oeste | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1964 | 24 | 340 (340) | 978 | 0 | 3 / 1 | Lanús | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1965 | 23 | 506 (506) | 1422 | 0 | 0 / 1 | Colón | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1966 | 22 | 480 (480) | 1238 | 0 | 0 / 1 | Unión | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1967 | 21 | 201 (201) | 548 | 0 | 2 / 0 | Defensores de Belgrano | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1968 | 19 | 171 (171) | 455 | 0 | 1 / 0 | Almagro | RSSSF (arg2-68) |
-| 1969 | 17 | 208 (208) | 604 | 0 | 2 / 0 | Ferro Carril Oeste | RSSSF (arg2-69) |
-| 1970 | 16 | 268 (268) | 754 | 0 | 1 / 1 | Deportivo Morón | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1971 | 15 | 210 (210) | 600 | 0 | 0 / 1 | Lanús | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1969 | 17 | 208 (208) | 604 | 0 | 2 / 0 | Ferro Carril Oeste | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1970 | 16 | 268 (268) | 754 | 0 | 1 / 1 | Ferro Carril Oeste | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1971 | 15 | 210 (210) | 600 | 0 | 0 / 1 | Lanús | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1972 | 17 | 272 (272) | 718 | 0 | 1 / 0 | All Boys | RSSSF (arg2-72) |
-| 1973 | 19 | 342 (342) | 936 | 0 | 0 / 1 | Banfield | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1974 | 20 | 379 (379) | 980 | 0 | 7 / 0 | Temperley | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1975 | 20 | 395 (395) | 1178 | 0 | 1 / 1 | Quilmes | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1976 1º | 20 | 208 (208) | 568 | 0 | 2 / 1 | Platense | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1976 2º | 19 | 202 (202) | 612 | 0 | 1 / 1 | Lanús | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1977 | 19 | 343 (343) | 937 | 0 | 0 / 1 | Estudiantes de Buenos Aires | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1978 | 18 | 307 (307) | 858 | 0 | 0 / 1 | Ferro Carril Oeste | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1973 | 19 | 342 (342) | 936 | 0 | 0 / 1 | Banfield | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1974 | 20 | 379 (379) | 980 | 0 | 7 / 0 | Temperley | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1975 | 20 | 395 (395) | 1178 | 0 | 1 / 1 | Quilmes | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1976 1º | 20 | 208 (208) | 568 | 0 | 2 / 1 | Platense | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1976 2º | 19 | 202 (202) | 612 | 0 | 1 / 1 | Lanús | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1977 | 19 | 343 (343) | 937 | 0 | 0 / 1 | Estudiantes de Buenos Aires | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1978 | 18 | 307 (307) | 858 | 0 | 0 / 1 | Ferro Carril Oeste | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1979 | 18 | 306 (306) | 807 | 0 | 1 / 0 | Tigre | RSSSF (arg2-79) |
 | 1980 | 20 | 380 (380) | 912 | 0 | 1 / 0 | Sarmiento | RSSSF (arg2-80) |
-| 1981 | 22 | 463 (463) | 1159 | 0 | 0 / 1 | Nueva Chicago | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1982 | 22 | 477 (477) | 1174 | 0 | 0 / 2 | San Lorenzo | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1983 | 22 | 477 (477) | 1133 | 0 | 0 / 2 | Atlanta | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1984 | 22 | 476 (476) | 1166 | 0 | 2 / 0 | Deportivo Español | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1985 | 22 | 476 (476) | 1107 | 0 | 0 / 3 | Rosario Central | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1986/87 | 22 | 479 (479) | 1252 | 0 | 2 / 0 | Deportivo Armenio | RSSSF (arg2-87) |
-| 1987/88 | 25 | 484 (484) | 1120 | 0 | 1 / 0 | Deportivo Mandiyú | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1988/89 | 25 | 484 (484) | 1174 | 0 | 1 / 0 | Chaco For Ever | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1989/90 | 25 | 484 (484) | 1097 | 0 | 1 / 0 | Huracán | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1990/91 | 25 | 485 (485) | 1050 | 0 | 1 / 0 | Quilmes | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1991/92 | 24 | 484 (484) | 1019 | 0 | 0 / 1 | Lanús | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1992/93 | 23 | 477 (477) | 1056 | 0 | 1 / 0 | Banfield | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1993/94 | 23 | 476 (476) | 1155 | 0 | 0 / 1 | Gimnasia de Jujuy | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1994/95 | 23 | 476 (476) | 1213 | 0 | 1 / 0 | Estudiantes | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1995/96 | 23 | 478 (478) | 1281 | 0 | 3 / 0 | Huracán de Corrientes | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1996/97 | 32 | 630 (630) | 1760 | 0 | 6 / 1 | Argentinos Juniors | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1997/98 | 32 | 718 (718) | 2002 | 0 | 6 / 0 | Talleres | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1998/99 | 33 | 570 (570) | 1494 | 4 | 0 / 2 | Instituto | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1999/00 | 34 | 577 (577) | 1484 | 1460 | 1 / 1 | Huracán | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2000/01 | 30 | 459 (459) | 1139 | 1106 | 1 / 2 | Banfield | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2001/02 | 25 | 486 (486) | 1323 | 1293 | 2 / 3 | Olimpo | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2002/03 | 20 | 386 (386) | 960 | 948 | 0 / 3 | Atlético Rafaela | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2003/04 | 20 | 389 (390) | 972 | 935 | 0 / 3 | Instituto | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2004/05 | 20 | 394 (394) | 959 | 476 | 1 / 2 | Tiro Federal | RSSSF (arg2-05) |
-| 2005/06 | 20 | 394 (394) | 873 | 868 | 3 / 0 | Godoy Cruz | RSSSF (arg2-06) |
-| 2006/07 | 20 | 395 (394) | 903 | 441 | 2 / 1 | Olimpo | RSSSF (arg2-07) |
+| 1981 | 22 | 463 (463) | 1159 | 0 | 0 / 1 | Nueva Chicago | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1982 | 22 | 477 (477) | 1174 | 0 | 0 / 2 | San Lorenzo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1983 | 22 | 477 (477) | 1133 | 0 | 0 / 2 | Atlanta | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1984 | 22 | 476 (476) | 1166 | 0 | 2 / 0 | Deportivo Español | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1985 | 22 | 476 (476) | 1107 | 0 | 0 / 3 | Rosario Central | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1986/87 | 22 | 479 (479) | 1252 | 0 | 2 / 0 | Deportivo Armenio | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1987/88 | 25 | 484 (484) | 1120 | 0 | 1 / 0 | Deportivo Mandiyú | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1988/89 | 25 | 484 (484) | 1174 | 0 | 1 / 0 | Chaco For Ever | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1989/90 | 25 | 484 (484) | 1097 | 0 | 1 / 0 | Huracán | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1990/91 | 25 | 485 (485) | 1050 | 0 | 1 / 0 | Quilmes | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1991/92 | 24 | 484 (484) | 1019 | 0 | 0 / 1 | Lanús | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1992/93 | 23 | 477 (477) | 1056 | 0 | 1 / 0 | Banfield | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1993/94 | 23 | 476 (476) | 1155 | 0 | 0 / 1 | Gimnasia de Jujuy | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1994/95 | 23 | 476 (476) | 1213 | 0 | 1 / 0 | Estudiantes | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1995/96 | 23 | 478 (478) | 1281 | 0 | 3 / 0 | Huracán de Corrientes | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1996/97 | 32 | 630 (630) | 1760 | 0 | 6 / 1 | Argentinos Juniors | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1997/98 | 32 | 718 (718) | 2002 | 0 | 6 / 0 | Talleres | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1998/99 | 33 | 570 (570) | 1494 | 4 | 0 / 2 | Instituto | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1999/00 | 34 | 577 (577) | 1484 | 1460 | 1 / 1 | Huracán | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2000/01 | 30 | 459 (459) | 1139 | 1106 | 1 / 2 | Banfield | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2001/02 | 25 | 486 (486) | 1323 | 1293 | 2 / 3 | Olimpo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2002/03 | 20 | 386 (386) | 960 | 948 | 0 / 3 | Atlético Rafaela | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2003/04 | 20 | 389 (390) | 972 | 935 | 0 / 3 | Instituto | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2004/05 | 20 | 394 (394) | 959 | 476 | 1 / 2 | Tiro Federal | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2005/06 | 20 | 394 (394) | 873 | 868 | 3 / 0 | Godoy Cruz | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2006/07 | 20 | 395 (394) | 903 | 441 | 2 / 1 | Olimpo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2007/08 | 20 | 385 (384) | 893 | 287 | 1 / 0 | San Martín de Tucumán | RSSSF (arg2-08) |
 | 2008/09 | 20 | 380 (380) | 898 | 882 | 1 / 0 | Atlético Tucumán | RSSSF (arg2-09) |
-| 2009/10 | 20 | 385 (384) | 889 | 866 | 0 / 1 | Olimpo | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 2009/10 | 20 | 385 (384) | 889 | 866 | 0 / 1 | Olimpo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2010/11 | 20 | 380 (380) | 823 | 817 | 1 / 0 | Atlético Rafaela | RSSSF (arg2011) |
-| 2011/12 | 20 | 384 (384) | 836 | 828 | 1 / 1 | River Plate | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2012/13 | 20 | 380 (380) | 776 | 769 | 0 / 1 | Rosario Central | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2013/14 | 22 | 463 (463) | 986 | 737 | 1 / 0 | Banfield | RSSSF (arg2014) |
-| 2014 Zona A | 11 | 113 (113) | 209 | 205 | 2 / 0 | Colón | RSSSF (arg2015) |
-| 2014 Zona B | 11 | 111 (111) | 238 | 231 | 2 / 0 | Unión | RSSSF (arg2015) |
-| 2015 | 22 | 469 (469) | 994 | 940 | 3 / 1 | Atlético Tucumán | RSSSF (arg2015a) |
+| 2011/12 | 20 | 384 (384) | 836 | 828 | 1 / 1 | River Plate | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2012/13 | 20 | 380 (380) | 776 | 769 | 0 / 1 | Rosario Central | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2013/14 | 22 | 463 (463) | 986 | 737 | 1 / 0 | Banfield | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2014 Zona A | 11 | 113 (113) | 209 | 205 | 2 / 0 | Colón | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2014 Zona B | 11 | 111 (111) | 238 | 231 | 2 / 0 | Unión | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2015 | 22 | 469 (469) | 994 | 940 | 3 / 1 | Atlético Tucumán | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2016 | 22 | 231 (231) | 530 | 521 | 1 / 0 | Talleres | RSSSF (arg2016) |
-| 2016/17 | 23 | 506 (506) | 1085 | 1013 | 0 / 1 | Argentinos Juniors | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2017/18 | 25 | 311 (311) | 633 | 605 | 1 / 0 | Aldosivi | RSSSF (arg2018) |
-| 2018/19 | 25 | 315 (315) | 648 | 642 | 2 / 0 | Arsenal de Sarandí | RSSSF (arg2019) |
-| 2019/20 | 32 | 334 (334) | 692 | 647 | 2 / 0 | None | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2020 | 32 | 131 (131) | 291 | 245 | 4 / 0 | Sarmiento | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2021 | 35 | 590 (1167) | 1226 | 1137 | 3 / 0 | Tigre | RSSSF (arg2021) |
-| 2022 | 37 | 680 (680) | 1390 | 1388 | 1 / 0 | Belgrano | RSSSF (arg2022) |
-| 2023 | 37 | 669 (669) | 1413 | 1265 | 2 / 0 | Independiente Rivadavia | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2024 | 38 | 747 (747) | 1332 | 1322 | 2 / 0 | Aldosivi | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2025 | 36 | 634 (634) | 1136 | 938 | 5 / 0 | Gimnasia de Mendoza | RSSSF (arg2025) |
+| 2016/17 | 23 | 506 (506) | 1085 | 1024 | 0 / 1 | Argentinos Juniors | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2017/18 | 25 | 311 (311) | 633 | 605 | 1 / 0 | Aldosivi | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2018/19 | 25 | 315 (315) | 648 | 642 | 2 / 0 | Arsenal de Sarandí | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2019/20 | 32 | 334 (334) | 692 | 691 | 2 / 0 | None | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2020 | 32 | 131 (131) | 291 | 275 | 4 / 0 | Sarmiento | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2021 | 35 | 590 (1167) | 1226 | 1218 | 3 / 0 | Tigre | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2022 | 37 | 680 (680) | 1390 | 1388 | 1 / 0 | Belgrano | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2023 | 37 | 669 (669) | 1413 | 1407 | 2 / 0 | Independiente Rivadavia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2024 | 38 | 747 (747) | 1332 | 1322 | 2 / 0 | Aldosivi | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2025 | 36 | 634 (634) | 1136 | 1133 | 4 / 1 | Gimnasia de Mendoza | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 
 ## Conferência e correções, edição a edição
 
@@ -359,21 +359,21 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 ### 1927
 
-- tabela publicada x jogos — arg2-27:32: All Boys tabela [34, 12, 16, 6, 42, 25] jogos [34, 12, 16, 6, 43, 26] — a diferença vem de General San Martín x All Boys (1932-07-03), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — arg2-27:32: All Boys tabela [34, 12, 16, 6, 42, 25] jogos [34, 12, 16, 6, 43, 26] — a diferença vem de General San Martín x All Boys (1927-07-03), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg2-27:32: Sportivo Dock Sud tabela [34, 14, 9, 11, 36, 28] jogos [34, 13, 9, 12, 39, 31] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arg2-27:32: General San Martín tabela [34, 12, 9, 13, 50, 44] jogos [34, 12, 9, 13, 51, 45] — a diferença vem de General San Martín x All Boys (1932-07-03), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — arg2-27:32: General San Martín tabela [34, 12, 9, 13, 50, 44] jogos [34, 12, 9, 13, 51, 45] — a diferença vem de General San Martín x All Boys (1927-07-03), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg2-27:32: Universal tabela [34, 10, 10, 14, 44, 57] jogos [34, 11, 10, 13, 47, 59] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-27:32: Boca Alumni tabela [34, 2, 9, 23, 28, 70] jogos [34, 2, 9, 23, 28, 71] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- W.O./pontos para o visitante — Boca Alumni Nueva Chicago (1932-06-05)
-- W.O./pontos para o mandante — General San Martín 1-1 All Boys (1932-07-03): Later General San Martín won points
-- W.O./pontos para o mandante — Nueva Chicago Universal (1932-12-25)
+- W.O./pontos para o visitante — Boca Alumni Nueva Chicago (1927-06-05)
+- W.O./pontos para o mandante — General San Martín 1-1 All Boys (1927-07-03): Later General San Martín won points
+- W.O./pontos para o mandante — Nueva Chicago Universal (1927-12-25)
 - W.O./pontos para o mandante — El Porvenir All Boys (1928-01-01)
-- W.O./pontos para o mandante — Argentino de Lomas Del Plata (1928-11-06)
-- W.O./pontos para o mandante — Honor y Patria General San Martín (1928-11-27)
-- W.O./pontos para o mandante — Alvear Argentino de Lomas (1928-11-27)
+- W.O./pontos para o mandante — Argentino de Lomas Del Plata (1927-11-06)
+- W.O./pontos para o mandante — Honor y Patria General San Martín (1927-11-27)
+- W.O./pontos para o mandante — Alvear Argentino de Lomas (1927-11-27)
 - W.O./pontos para o mandante — El Porvenir Colegiales (1928-01-15)
-- W.O./pontos para o mandante — El Porvenir Argentino de Lomas (1928-12-08)
-- W.O./pontos para o visitante — Sportivo Balcarce Nacional de Adrogué (1928-12-08)
+- W.O./pontos para o mandante — El Porvenir Argentino de Lomas (1927-12-08)
+- W.O./pontos para o visitante — Sportivo Balcarce Nacional de Adrogué (1927-12-08)
 - W.O./pontos para o mandante — Nueva Chicago Sportivo Dock Sud (1928-01-08)
 - W.O./pontos para o mandante — Del Plata Honor y Patria (1928-01-01)
 
@@ -459,15 +459,15 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 - tabela publicada x jogos — arg2-30:26: All Boys tabela [20, 14, 3, 3, 43, 22] jogos [19, 14, 2, 3, 40, 19] — a outra tabela publicada (arg2-30) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — arg2-30:26: Nueva Chicago tabela [20, 14, 3, 3, 29, 12] jogos [20, 14, 3, 3, 30, 13] — a outra tabela publicada (arg2-30) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — arg2-30:26: Gimnasia y Esgrima de Lanús tabela [20, 12, 5, 3, 33, 19] jogos [19, 12, 4, 3, 32, 18] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — arg2-30:26: Liberal Argentino tabela [20, 10, 6, 4, 32, 14] jogos [19, 9, 6, 4, 28, 14] — a diferença vem de Temperley x Liberal Argentino (1931-11-09), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — arg2-30:26: Alvear tabela [20, 10, 5, 5, 30, 17] jogos [20, 10, 5, 5, 31, 18] — a diferença vem de Alvear x Nacional de Adrogué (1931-11-09), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — arg2-30:26: Liberal Argentino tabela [20, 10, 6, 4, 32, 14] jogos [19, 9, 6, 4, 28, 14] — a diferença vem de Temperley x Liberal Argentino (1930-11-09), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — arg2-30:26: Alvear tabela [20, 10, 5, 5, 30, 17] jogos [20, 10, 5, 5, 31, 18] — a diferença vem de Alvear x Nacional de Adrogué (1930-11-09), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg2-30:26: Sportivo Acassuso tabela [20, 10, 3, 7, 39, 33] jogos [19, 10, 3, 6, 39, 32] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — arg2-30:26: General San Martín tabela [20, 10, 2, 8, 42, 36] jogos [20, 10, 2, 8, 43, 35] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arg2-30:26: Sportivo Dock Sud tabela [20, 8, 3, 9, 31, 28] jogos [20, 8, 3, 9, 31, 29] — a diferença vem de Sportivo Dock Sud x Nueva Chicago (1931-11-09), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — arg2-30:26: Sportivo Dock Sud tabela [20, 8, 3, 9, 31, 28] jogos [20, 8, 3, 9, 31, 29] — a diferença vem de Sportivo Dock Sud x Nueva Chicago (1930-11-09), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg2-30:26: Palermo tabela [20, 6, 5, 9, 29, 33] jogos [18, 6, 4, 8, 27, 28] — faltam 2 jogo(s) do clube na página
 - tabela publicada x jogos — arg2-30:26: Sportivo Balcarce tabela [20, 7, 3, 10, 28, 34] jogos [19, 7, 2, 10, 27, 33] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — arg2-30:26: Boca Alumni tabela [20, 6, 4, 10, 30, 33] jogos [19, 5, 4, 10, 27, 34] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — arg2-30:26: Nacional de Adrogué tabela [20, 6, 2, 12, 29, 39] jogos [19, 6, 2, 11, 30, 36] — a diferença vem de Alvear x Nacional de Adrogué (1931-11-09), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — arg2-30:26: Nacional de Adrogué tabela [20, 6, 2, 12, 29, 39] jogos [19, 6, 2, 11, 30, 36] — a diferença vem de Alvear x Nacional de Adrogué (1930-11-09), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg2-30:26: San Telmo tabela [20, 4, 6, 10, 21, 32] jogos [19, 3, 6, 10, 17, 30] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — arg2-30:26: Gutenberg tabela [20, 4, 6, 10, 27, 39] jogos [18, 4, 5, 9, 23, 34] — faltam 2 jogo(s) do clube na página
 - tabela publicada x jogos — arg2-30:26: Universal tabela [20, 5, 4, 11, 22, 43] jogos [19, 5, 4, 10, 20, 40] — faltam 1 jogo(s) do clube na página
@@ -475,19 +475,19 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 - tabela publicada x jogos — arg2-30:26: Progresista tabela [20, 5, 3, 12, 32, 46] jogos [17, 4, 2, 11, 25, 38] — faltam 3 jogo(s) do clube na página
 - tabela publicada x jogos — arg2-30:26: Porteño tabela [20, 4, 5, 11, 27, 42] jogos [18, 3, 4, 11, 21, 42] — faltam 2 jogo(s) do clube na página
 - tabela publicada x jogos — arg2-30:26: Del Plata tabela [20, 4, 2, 14, 22, 44] jogos [20, 4, 2, 14, 22, 42] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- não jogado — Temperley Sportivo Acassuso (1931-05-29)
-- não jogado — Palermo Progresista (1931-05-29)
-- não jogado — Gutenberg All Boys (1931-05-29)
-- não jogado — Universal Progresista (1931-04-20)
-- não jogado — Boca Alumni Gutenberg (1931-09-28)
-- não jogado — Liberal Argentino Palermo (1931-05-29)
-- não jogado — Sportsman Porteño (1931-07-20)
-- não jogado — Sportivo Balcarce Gimnasia y Esgrima de Lanús (1931-07-20)
-- não jogado — San Telmo Nacional de Adrogué (1931-07-27)
-- não jogado — Porteño Progresista (1931-09-14)
-- W.O./pontos para o mandante — Temperley 0-0 Liberal Argentino (1931-11-09): Suspended in 45'; Temperley won points
-- W.O./pontos para o mandante — Alvear Nacional de Adrogué (1931-11-09)
-- W.O./pontos para o visitante — Sportivo Dock Sud 0-1 Nueva Chicago (1931-11-09): Suspended in 80'; Nueva Chicago won points
+- não jogado — Temperley Sportivo Acassuso (1930-05-29)
+- não jogado — Palermo Progresista (1930-05-29)
+- não jogado — Gutenberg All Boys (1930-05-29)
+- não jogado — Universal Progresista (1930-04-20)
+- não jogado — Boca Alumni Gutenberg (1930-09-28)
+- não jogado — Liberal Argentino Palermo (1930-05-29)
+- não jogado — Sportsman Porteño (1930-07-20)
+- não jogado — Sportivo Balcarce Gimnasia y Esgrima de Lanús (1930-07-20)
+- não jogado — San Telmo Nacional de Adrogué (1930-07-27)
+- não jogado — Porteño Progresista (1930-09-14)
+- W.O./pontos para o mandante — Temperley 0-0 Liberal Argentino (1930-11-09): Suspended in 45'; Temperley won points
+- W.O./pontos para o mandante — Alvear Nacional de Adrogué (1930-11-09)
+- W.O./pontos para o visitante — Sportivo Dock Sud 0-1 Nueva Chicago (1930-11-09): Suspended in 80'; Nueva Chicago won points
 
 ### 1931
 
@@ -989,13 +989,13 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 ### 1963
 
-- vice pela lista oficial: Sarmiento (a tabela o punha em 3º)
+- vice pela lista oficial: Sarmiento (a tabela o punha em 4º)
 
 ### 1964
 
 - tabela publicada x jogos — arg2-64:24: Temperley tabela [22, 15, 4, 3, 39, 18] jogos [22, 15, 4, 3, 38, 18] — a outra tabela publicada (arg2-64) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — arg2-64:24: El Porvenir tabela [22, 6, 3, 13, 30, 44] jogos [22, 6, 3, 13, 30, 43] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- vice pela lista oficial: Platense (a tabela o punha em 7º)
+- vice pela lista oficial: Platense (a tabela o punha em 6º)
 
 ### 1965
 
@@ -1022,8 +1022,6 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 ### 1970
 
 - tabela publicada x jogos — arg2-70:22: Defensores de Belgrano tabela [30, 11, 6, 13, 49, 52] jogos [30, 11, 6, 13, 48, 52] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- vice pela lista oficial: Almirante Brown (a tabela o punha em 3º)
-- campeão na Wikipédia em inglês: Ferro Carril Oeste; fica o da lista da RSSSF (Club Deportivo Morón)
 
 ### 1971
 
@@ -1040,7 +1038,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 ### 1974
 
-- vice pela lista oficial: Unión (a tabela o punha em 3º)
+- sem ocorrências
 
 ### 1975
 
@@ -1058,7 +1056,6 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 - primeiro dos dois campeonatos de 1976, cada um com seu campeão e acesso
 - tabela publicada x jogos — arg2-76:28: Platense tabela [19, 10, 6, 3, 32, 21] jogos [19, 10, 6, 3, 32, 20] — a outra tabela publicada (arg2-76) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — arg2-76:28: Central Córdoba de Rosario tabela [19, 8, 6, 5, 25, 15] jogos [19, 8, 6, 5, 25, 16] — a outra tabela publicada (arg2-76) fecha com os jogos: o erro é desta tabela
-- vice pela lista oficial: Lanús (a tabela o punha em 3º)
 - W.O./pontos para o visitante — Los Andes Talleres de Remedios de Escalada (1976-04-03): awarded 0-1
 - não jogado — Central Córdoba de Rosario Almagro (1976-06-25): not played
 - não jogado — Los Andes Tigre (1976-07-13): not played
@@ -1180,21 +1177,19 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 - tabela publicada x jogos — arg2-97:1257: Instituto tabela [16, 9, 1, 6, 35, 29] jogos [16, 9, 1, 6, 31, 29] — a outra tabela publicada (arg2-97) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — arg2-97:1257: San Martín de Tucumán tabela [16, 6, 4, 6, 26, 26] jogos [16, 6, 4, 6, 26, 22] — a outra tabela publicada (arg2-97) fecha com os jogos: o erro é desta tabela
-- vice pela lista oficial: Talleres (a tabela o punha em 9º)
 
 ### 1997/98
 
-- suspenso e não repetido — Banfield 4-1 Los Andes (1998-08-31): fica o placar (Suspended in 69')
-- suspenso e não repetido — Deportivo Morón 0-2 Atlanta (1998-09-20): fica o placar (Suspended in 80')
+- suspenso e não repetido — Banfield 4-1 Los Andes (1997-08-31): fica o placar (Suspended in 69')
+- suspenso e não repetido — Deportivo Morón 0-2 Atlanta (1997-09-20): fica o placar (Suspended in 80')
 - suspenso e não repetido — San Miguel (Argentina) 0-3 Deportivo Morón (1998-03-04): fica o placar (Suspended in 76')
-- vice pela lista oficial: Belgrano (a tabela o punha em 4º)
 
 ### 1998/99
 
 - tabela publicada x jogos — arg2-99:392: All Boys tabela [32, 14, 9, 9, 46, 40] jogos [31, 13, 9, 9, 43, 39] — a diferença vem de All Boys x Nueva Chicago (1999-03-20), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg2-99:392: Nueva Chicago tabela [32, 11, 11, 10, 45, 39] jogos [31, 11, 11, 9, 45, 36] — a diferença vem de All Boys x Nueva Chicago (1999-03-20), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg2-99:392: Central Córdoba de Rosario tabela [32, 10, 13, 9, 43, 41] jogos [32, 10, 13, 9, 44, 42] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arg2-99:392: Deportivo Español tabela [32, 11, 10, 11, 47, 46] jogos [32, 11, 10, 11, 46, 46] — a diferença vem de Nueva Chicago x Deportivo Español (2000-06-19), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — arg2-99:392: Deportivo Español tabela [32, 11, 10, 11, 47, 46] jogos [32, 11, 10, 11, 46, 46] — a diferença vem de Nueva Chicago x Deportivo Español (1999-06-19), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg2-99:392: Almagro tabela [32, 8, 12, 12, 35, 50] jogos [32, 8, 12, 12, 36, 50] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-99:392: Deportivo Morón tabela [32, 7, 12, 13, 32, 38] jogos [32, 8, 12, 12, 34, 38] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-99:392: Los Andes tabela [32, 4, 16, 12, 29, 42] jogos [32, 4, 16, 12, 29, 43] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
@@ -1203,14 +1198,14 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 - tabela publicada x jogos — arg2-99:745: Aldosivi tabela [30, 12, 6, 12, 39, 41] jogos [30, 13, 6, 11, 39, 37] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-99:745: San Martín de Mendoza tabela [30, 10, 8, 12, 36, 42] jogos [30, 10, 8, 12, 36, 41] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-99:745: Gimnasia de Concepción del Uruguay tabela [30, 10, 7, 13, 41, 41] jogos [30, 10, 7, 13, 40, 41] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arg2-99:745: Gimnasia y Tiro tabela [30, 8, 10, 12, 37, 45] jogos [30, 8, 9, 13, 36, 45] — a diferença vem de Gimnasia y Tiro x Douglas Haig (1999-11-05), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — arg2-99:745: Gimnasia y Tiro tabela [30, 8, 10, 12, 37, 45] jogos [30, 8, 9, 13, 36, 45] — a diferença vem de Gimnasia y Tiro x Douglas Haig (1998-11-05), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg2-99:745: Huracán de Corrientes tabela [30, 7, 8, 15, 29, 47] jogos [30, 7, 10, 13, 32, 47] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arg2-99:745: Douglas Haig tabela [30, 6, 7, 17, 37, 56] jogos [30, 6, 6, 18, 33, 55] — a diferença vem de Gimnasia y Tiro x Douglas Haig (1999-11-05), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- suspenso e não repetido — Douglas Haig 0-2 Aldosivi (1999-11-26): fica o placar (Abandoned 4-2 at 70' because of incidents Awarded 0-2 to Douglas Haig and 2-4 to Aldosivi)
+- tabela publicada x jogos — arg2-99:745: Douglas Haig tabela [30, 6, 7, 17, 37, 56] jogos [30, 6, 6, 18, 33, 55] — a diferença vem de Gimnasia y Tiro x Douglas Haig (1998-11-05), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- suspenso e não repetido — Douglas Haig 0-2 Aldosivi (1998-11-26): fica o placar (Abandoned 4-2 at 70' because of incidents Awarded 0-2 to Douglas Haig and 2-4 to Aldosivi)
 - decidido fora de campo — Chacarita Juniors 0-0 Deportivo Morón (1998-11-07): Dec 8 Abandoned 0-0 at 37' because of incidents. Awarded 0-1 to both teams
 - abandonado/suspenso, sem valer — All Boys Nueva Chicago (1999-03-20): Abandoned 3-0 at 87' because of incidents. Score allowed to stand
-- decidido fora de campo — Gimnasia y Tiro Douglas Haig (1999-11-05): Abandoned 1-1 at 69' because of incidents. Awarded 0-1
-- decidido fora de campo — Nueva Chicago Deportivo Español (2000-06-19)
+- decidido fora de campo — Gimnasia y Tiro Douglas Haig (1998-11-05): Abandoned 1-1 at 69' because of incidents. Awarded 0-1
+- decidido fora de campo — Nueva Chicago Deportivo Español (1999-06-19)
 
 ### 1999/00
 
@@ -1228,9 +1223,9 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 - tabela publicada x jogos — arg2-01:437: Defensa y Justicia tabela [24, 8, 5, 11, 29, 31] jogos [23, 8, 5, 10, 29, 27] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — arg2-01:1208: San Martín de Tucumán tabela [32, 9, 5, 18, 35, 42] jogos [32, 9, 5, 18, 36, 42] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - abandonado/suspenso, sem valer — Platense All Boys (2001-03-11): Abandoned before beginning because of incidents
-- abandonado/suspenso, sem valer — Villa Mitre Gimnasia de Jujuy (2001-12-03): Abandoned 1-0 at 77' because of incidents
-- decidido fora de campo — General Paz Juniors Gimnasia de Concepción del Uruguay (2001-12-03): Abandoned 2-4 at 85' because of incidents; Britos, Ríos - Britos (o.g), Leguizamón, Grelak (pen), Vendakis]    Awarded 0-4
-- abandonado/suspenso, sem valer — San Martín de Mendoza Platense (2002-04-29): Abandoned 1-0 at 45' - Referee has injured and Platense left the playground
+- abandonado/suspenso, sem valer — Villa Mitre Gimnasia de Jujuy (2000-12-03): Abandoned 1-0 at 77' because of incidents
+- decidido fora de campo — General Paz Juniors Gimnasia de Concepción del Uruguay (2000-12-03): Abandoned 2-4 at 85' because of incidents; Britos, Ríos - Britos (o.g), Leguizamón, Grelak (pen), Vendakis]    Awarded 0-4
+- abandonado/suspenso, sem valer — San Martín de Mendoza Platense (2001-04-29): Abandoned 1-0 at 45' - Referee has injured and Platense left the playground
 
 ### 2001/02
 
@@ -1294,17 +1289,15 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 - tabela publicada x jogos — arg2-05:1063: San Martín de Mendoza tabela [38, 14, 13, 11, 51, 46] jogos [37, 14, 13, 10, 50, 44] — a outra tabela publicada (arg2-05) fecha com os jogos: o erro é desta tabela
 - linha de nota que repete o jogo San Martín de Mendoza x Comisión de Actividades Infantiles (arg2-05:814): fica de fora
 - linha de nota que repete o jogo San Martín de Mendoza x Comisión de Actividades Infantiles (arg2-05:1115): fica de fora
-- vice pela lista oficial: Gimnasia de Jujuy (a tabela o punha em 4º)
 
 ### 2005/06
 
-- vice pela lista oficial: Nueva Chicago (a tabela o punha em 17º)
+- sem ocorrências
 
 ### 2006/07
 
 - tabela publicada x jogos — arg2-07:927: Almagro tabela [37, 12, 13, 12, 43, 52] jogos [38, 12, 13, 13, 44, 55] — a outra tabela publicada (arg2-07) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — arg2-07:927: Ferro Carril Oeste tabela [37, 8, 12, 17, 24, 40] jogos [38, 9, 12, 17, 27, 41] — a outra tabela publicada (arg2-07) fecha com os jogos: o erro é desta tabela
-- vice pela lista oficial: San Martín de San Juan (a tabela o punha em 4º)
 - abandonado/suspenso, sem valer — Olimpo Ferro Carril Oeste (2006-10-14): abandoned at 0-1 in 52'
 - abandonado/suspenso, sem valer — Tiro Federal Huracán (2007-02-05): at Newell's Old Boys, abandoned
 
@@ -1370,10 +1363,10 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 ### 2016/17
 
 - Paraná x All Boys (27/06/2017): abandonado aos 78' com 0-0; o tribunal deu derrota de 0-1 ao Paraná e empate de 0-0 ao All Boys. O pacote guarda o jogo como 0-1 (awd); a tabela publicada dá ao All Boys um empate, e não uma vitória, desse jogo (1 linha de diferença que fica).
-- ESPN: 503 jogos casados
+- ESPN: 504 jogos casados
 - tabela publicada x jogos — arg2017:1281: All Boys tabela [44, 16, 12, 16, 42, 45] jogos [44, 17, 11, 16, 43, 45] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- corrigido — Atlético Paraná x All Boys (2018-06-27): abandonado aos 78' com 0-0; o tribunal deu 0-1 contra o Paraná e 0-0 para o All Boys (nota da página): a tabela conta derrota para um e empate para o outro
-- decidido fora de campo — Atlético Paraná 0-1 All Boys (2018-06-27): abandoned at 0-0 in 78m, awarded on Jul 14
+- corrigido — Atlético Paraná x All Boys (2017-06-27): abandonado aos 78' com 0-0; o tribunal deu 0-1 contra o Paraná e 0-0 para o All Boys (nota da página): a tabela conta derrota para um e empate para o outro
+- decidido fora de campo — Atlético Paraná 0-1 All Boys (2017-06-27): abandoned at 0-0 in 78m, awarded on Jul 14
 
 ### 2017/18
 
@@ -1387,16 +1380,15 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 ### 2019/20
 
 - abandonado pela pandemia, sem campeão (Atlanta e San Martín de Tucumán lideravam as zonas)
-- ESPN: 312 jogos casados
+- ESPN: 333 jogos casados
 
 ### 2020
 
-- ESPN: 115 jogos casados
+- ESPN: 131 jogos casados
 
 ### 2021
 
-- ESPN: 555 jogos casados
-- vice pela lista oficial: Barracas Central (a tabela o punha em 5º)
+- ESPN: 590 jogos casados
 
 ### 2022
 
@@ -1404,7 +1396,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 ### 2023
 
-- ESPN: 598 jogos casados
+- ESPN: 668 jogos casados
 
 ### 2024
 
@@ -1413,5 +1405,6 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 ### 2025
 
 - campeão pela final do 1º acesso (Gimnasia de Mendoza 1-1 Deportivo Madryn, 3-0 nos pênaltis); o 2º acesso, pelo reducido, foi do Estudiantes de Río Cuarto (a lista de campeões da RSSSF vai até 2024; campeão pela página da temporada)
-- ESPN: 529 jogos casados
+- ESPN: 633 jogos casados
+- tabela publicada x jogos — arg2025:1276: Talleres tabela [34, 6, 5, 23, 17, 40] jogos [0, 0, 0, 0, 0, 0] — faltam 34 jogo(s) do clube na página
 

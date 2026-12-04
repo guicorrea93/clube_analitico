@@ -64,10 +64,17 @@ CLUBES_2: dict[str, tuple[str, str]] = {
     "9 de Julio de Rafaela": ("Rafaela", "Santa Fe"), "Unión de Caseros": ("Caseros", BA), "Nacional de Adrogué": ("Adrogué", BA),
     "Nacional (Asociación Amateurs)": SEM, "Liniers (Asociación Amateurs)": SEM, "Rivadavia (Asociación Amateurs)": SEM,
     "Gimnasia y Esgrima de Lanús": ("Lanús", BA), "Honor y Patria de Floresta": CABA, "Huracán de Lanús": ("Lanús", BA),
+    "Unión de Mar del Plata": ("Mar del Plata", BA),   # ARG2-003
 }
 _T = 2100
 # (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano); casa o nome inteiro
 REGRAS_2: list[tuple[str, str, int, int]] = [
+    # ARG2-002 (04/12/2026): de 2024 em diante o Talleres da 2ª divisão é o de Remedios de Escalada (subiu da Primera B
+    # Metropolitana 2023; o de Córdoba está na 1ª): "CA Talleres" na RSSSF, "Talleres de Remedios" na ESPN
+    (r"(ca )?talleres( de remedios( de escalada)?)?", "Talleres de Remedios de Escalada", 2024, _T),
+    # ARG2-003: o "Club Atlético Unión" da B Nacional 2015 é o de Mar del Plata (o de Santa Fe estava na 1ª); "Unión (MDP)"
+    (r"club atletico union|union (mdp|mar del plata)", "Unión de Mar del Plata", 2015, 2015),
+    (r"union (mdp|mar del plata)|union de mar del plata", "Unión de Mar del Plata", 0, _T),
     # o local do jogo grudado no nome ("Defensa y Justicia (at Argentinos Jrs.)") sai antes, em clube()
     (r"sarmiento( junin)?", "Sarmiento", 1950, _T),
     (r"union (santa fe|sta fe|sf)|union sf", "Unión", 0, _T), (r"union caseros", "Unión de Caseros", 0, _T),

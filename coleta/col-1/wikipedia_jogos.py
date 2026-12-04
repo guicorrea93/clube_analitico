@@ -161,7 +161,7 @@ def jogos(chave: str) -> list[Jogo]:
             if m := re.search(r"fecha\s+(\d+)", junto):
                 if len([t for t in txt if t]) <= 2:
                     rodada = int(m.group(1))
-                    data = _data(junto, ano) or data
+                    data = _data(junto, ano)   # data do título só nesta rodada (RC4-003, 04/12/2026)
                     continue
             if "local" in junto and "visitante" in junto:
                 cab = [("local" if "local" in t.lower() else "visitante" if "visitante" in t.lower() else

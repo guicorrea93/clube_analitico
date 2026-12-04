@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 94, de 1950 a 2025; 22 sem jogos.
-- **Jogos:** 8563 (8556 com placar); **gols:** 26434; **gols com autor:** 21225 (80%); **cartões:** 4996.
+- **Jogos:** 8563 (8556 com placar); **gols:** 26434; **gols com autor:** 21225 (80%); **cartões:** 5255.
 - **Clubes:** 77; **artilheiros:** 82 edições com artilheiro (92 linhas, com empates).
 - **Classificação final:** 94 edições; **tabelas publicadas guardadas para conferência:** 1626 linhas.
 - **No banco:** sim; **último commit do pacote:** c887a7d4.
@@ -66,11 +66,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1950s | 11 | 132 | 98% | 0% | 97% | 1% | 0% | 0% | 0% | 0.0 |
 | 1960s | 9 | 66 | 64% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 10 | 237 | 95% | 0% | 93% | 2% | 0% | 0% | 4% | 0.0 |
+| 1970s | 10 | 237 | 100% | 0% | 93% | 2% | 0% | 0% | 4% | 0.0 |
 | 1980s | 10 | 27 | 100% | 0% | 0% | 100% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 1396 | 86% | 0% | 22% | 1% | 0% | 0% | 21% | 0.0 |
+| 1990s | 10 | 1396 | 91% | 0% | 22% | 1% | 0% | 0% | 21% | 0.0 |
 | 2000s | 17 | 2389 | 100% | 41% | 100% | 41% | 39% | 0% | 99% | 0.7 |
-| 2010s | 20 | 2730 | 100% | 83% | 100% | 83% | 77% | 0% | 98% | 1.0 |
+| 2010s | 20 | 2730 | 100% | 92% | 100% | 92% | 84% | 0% | 98% | 1.1 |
 | 2020s | 7 | 1586 | 100% | 100% | 100% | 90% | 90% | 0% | 99% | 0.2 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
@@ -266,8 +266,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- RSSSF: 67 edições
-- calculada: 19 edições
+- RSSSF: 62 edições
+- calculada: 24 edições
 - lista de campeões da Wikipédia em inglês: 6 edições
 - lista de campeões: 2 edições
 
@@ -419,7 +419,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024 | Bolívar | San Antonio Bulo Bulo |
 | 2025 | Always Ready | Bolívar |
 
-**Rebaixados marcados na classificação:** 18 em 10 edições (só onde a tabela publicada marca a queda); quem mais caiu: Always Ready (1), Independiente Unificada (1), Independiente Petrolero (1), Guabirá (1), Primero de Mayo de Potosí (1).
+**Rebaixados marcados na classificação:** 21 em 14 edições (só onde a tabela publicada marca a queda); quem mais caiu: Always Ready (1), Independiente Unificada (1), Independiente Petrolero (1), Guabirá (1), Primero de Mayo de Potosí (1).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -507,6 +507,21 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Jogos incompletos em 1951, 1960, 1966, 1968, 1971, 1976, 1978, 1979, 1982, 1983, 1985-1994: só as fases finais (ou jogos sem a divisão em fases, em 1990-1991). A tabela de confrontos parcial de 1992 ('Partial results', com células vazias) não foi lida: precisaria de leitura por coluna.
 - Vice de 1961, 1963, 1964 e 1968: RSSSF e Wikipédia em inglês divergem; ficou o da RSSSF (decisão do agente, explicada no relatório). Conferir numa terceira fonte.
 - Nomes que dependem do ano, a conferir: 'Universitario' sozinho de 1971 a 1994 = Universitario de Potosí; 'Litoral' de 1992 (a tabela da RSSSF diz [Oruro]) = Litoral de La Paz.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/bol-1.md`):
+
+- BOL1-001 (alta) B classificação/fases — 1994: RSSSF bol94: 1ª fase em 2 grupos (12 clubes), Apertura Semifinals/Final/Playoff (Wilstermann campeão do Apertura), Second Stage em 2 grupos e 'Championship Playoff' 1.Bolívar 15, 2.Wilstermann 11, 3.The Strongest 10, 4.I
+- BOL1-002 (alta) C fases/A vice — 1982: Wikipédia es 'Liga de Fútbol Profesional Boliviano 1982' (base dos jogos da coleta): 'Final' 12 e 16/12 e 'Definición del Subcampeonato' Wilstermann x Blooming 19 e 23/12, subcampeão Blooming (Libertadores 1983 com Bolív
+- BOL1-003 (media) C fases — 1983: Wikipédia es 1983 (base): 'Partido de desempate por el Segundo Lugar' (1ª fase, Bolívar x The Strongest) e 'Sistema de Descenso - Partido de desempate' (Primero de Mayo x Independiente Petrolero; Independiente rebaixado)
+- BOL1-004 (media) C fases (nomes) — 1987; 1989; 1991; 1992; 1995: Wikipédia es 1987, 1989, 1991 (base) e RSSSF bol92/bol95 dão os nomes ('Final', 'Definición del Subcampeonato', 'Octogonal - Final', 'Second Round Final', 'Apertura Final'). | SUGESTÃO: renomear: 1987 'Final'; 1989 'Fina
+- BOL1-005 (alta) A vice — 1968: Wikipédia es 'Campeonato Nacional 1968 (Bolivia)', seção 'El subcampeonato' (cita El Diario out/1968-jan/1969): Guabirá e Litoral empataram em pontos; Guabirá se recusou a jogar o desempate e em 17/01/1969 o Comitê Profi
+- BOL1-006 (media) A vice — 1963: Wikipédia es (tabela 'Campeonatos por temporada') e en (lista de campeões) dão Jorge Wilstermann; não há página da temporada nem tabela. Agora 2 fontes contra 1. | SUGESTÃO: decidir (D-SAA-02); até uma 3ª fonte (historia
+- BOL1-007 (media) C datas — 1995; 1996; 1997; 1998 (e 1994): As páginas bol95-bol98 da RSSSF escrevem o mês por extenso ('August 13', 'September 3', 'February 15'); rsssf_sul._DATA só aceita mês com 3 a 5 letras ([A-Za-z]{3,5}), então January, February, August, September, October,
+- BOL1-008 (media) C datas (ano)/casamento ESPN — 2011/12 Adecuación; 2016/17 Clausura: RSSSF bol2012: 'Torneo Adecuación 2011' (Round 1 [Jan 15]...; título do Bolívar em mai/2011); RSSSF bol2017: 'Torneo Apertura 2016 | Torneo Apertura (Adecuación) 2017 | Torneo Clausura 2017'; o Clausura 2017 foi jogado e
+- BOL1-009 (alta) B classificação (D-02) — 1990; 1991; 1993; 2002; 2010 Apertura; 2024 (e 1977-1989): Decisão D-02 (22/11, 'vale também para Peru e Bolívia'): campeão e vice; depois a ordem da última fase de liga; depois os eliminados por fase alcançada e, na mesma fase, pelos pontos da campanha toda; números = soma de t
+- BOL1-010 (media) A vice (critério) — 1981; 1982; 1983; 1984; 1991: Wikipédia es (lista e páginas das temporadas) usa o 'subcampeón' da FBF (2º representante na Libertadores, às vezes por jogo de definição ou pela 1ª fase): 1981 The Strongest, 1982 Blooming, 1983 Blooming ('al ganar la p
+- BOL1-012 (baixa) D artilheiro — 2010 Apertura; 2025: Wikipédia es 'Campeonato de Primera División 2010 (Bolivia)': 'Apertura: Cristian Omar Díaz (18 goles) (San José)'. 'Adbiel' é erro de digitação da fonte. | SUGESTÃO: conferir 2010 Apertura numa 3ª fonte (soma dos gols c
+- BOL1-013 (baixa) C placares (ESPN) — 2006-2012 (63 jogos): ESPN (arquivos da coleta, data/coleta/bol-1/espn/) x banco: 4.747 de 4.824 placares iguais (98,4%). Exemplo em que a ESPN e o banco batem e a es erra: La Paz FC 4-2 San José (27/03/2010; es 1-3). | SUGESTÃO: conferir os 
 
 ## 10. Arquivos e comandos
 

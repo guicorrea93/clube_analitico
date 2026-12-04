@@ -1111,7 +1111,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1939-0108,1939,Primeira fase,,22,,,Nacional,Montevideo Wanderers,1,0,,,,,,,RSSSF,rsssf:uru39:202,,
 1939-0109,1939,Primeira fase,,22,,,Rampla Juniors,Defensor Sporting,2,2,,,,,,,RSSSF,rsssf:uru39:203,,
 1939-0110,1939,Primeira fase,,22,,,Bella Vista,Racing de Montevideo,2,2,,,,,,,RSSSF,rsssf:uru39:204,,
-1939-0111,1939,Desempate do título,,22,,,Nacional,Peñarol,3,2,,,,,,,RSSSF,rsssf:uru39:224,"Francisco Arispe 39, Luis Volpi 98, Atilio García 103; Adelaido Camaití 85, 110 Nacional: Aníbal Paz; Luis Fazio, Juan Ramón Cabrera; Luis Alberto Pérez Luz, Rodolfo Pini,",after extra time
+1939-0111,1939,Desempate do título,,22,1940-04-28,,Nacional,Peñarol,3,2,,,,,,,RSSSF,rsssf:uru39:224,"Francisco Arispe 39, Luis Volpi 98, Atilio García 103; Adelaido Camaití 85, 110 Nacional: Aníbal Paz; Luis Fazio, Juan Ramón Cabrera; Luis Alberto Pérez Luz, Rodolfo Pini,",after extra time
 1940-0001,1940,Fase única,,1,,,Sud América,Nacional,2,2,,,,,,,RSSSF,rsssf:uru40:30,,
 1940-0002,1940,Fase única,,1,,,Montevideo Wanderers,Peñarol,3,3,,,,,,,RSSSF,rsssf:uru40:31,,
 1940-0003,1940,Fase única,,1,,,Rampla Juniors,Liverpool de Montevideo,5,2,,,,,,,RSSSF,rsssf:uru40:32,,
@@ -6580,7 +6580,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0304,2003,Clausura,,17,2003-11-30,,Liverpool de Montevideo,Cerro,1,0,,,,,,,RSSSF,rsssf:uru03:918,,
 2003-0305,2003,Clausura,,17,2003-11-30,,Miramar Misiones,Peñarol,1,3,,,,,,,RSSSF,rsssf:uru03:920,,
 2003-0306,2003,Clausura,,17,2003-11-30,,Defensor Sporting,Deportivo Maldonado,1,0,,,,,,,RSSSF,rsssf:uru03:923,,
-2003-0307,2003,Semifinal,,17,2003-11-30,,Peñarol,Nacional,1,0,,,,,,,RSSSF,rsssf:uru03:997,"Joe Emerson Bizera 45+3 Peñarol: José Luis Chilavert; Marcelo De Souza, Joe Bizera, Alejandro",
+2003-0307,2003,Semifinal,,17,2003-12-04,,Peñarol,Nacional,1,0,,,,,,,RSSSF,rsssf:uru03:997,"Joe Emerson Bizera 45+3 Peñarol: José Luis Chilavert; Marcelo De Souza, Joe Bizera, Alejandro",
 2004-0001,2004,Clasificatorio,,1,2004-03-19,,Cerrito,Rentistas,1,1,,,,,,,RSSSF,rsssf:uru04:60,,
 2004-0002,2004,Clasificatorio,,1,2004-03-20,,Peñarol,Defensor Sporting,1,1,,,,,,,RSSSF,rsssf:uru04:63,,
 2004-0003,2004,Clasificatorio,,1,2004-03-21,,Nacional,Tacuarembó,3,0,,,,,,,RSSSF,rsssf:uru04:66,,
@@ -9995,7 +9995,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0174,2017,Intermedio,A,7,2017-07-09,15:00,Danubio,Juventud de Las Piedras,0,0,,,,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2017:553 ogol:5377344 espn:479175,,
 2017-0175,2017,Intermedio,A,7,2017-07-09,15:00,Racing de Montevideo,River Plate de Montevideo,1,1,,,,Parque Osvaldo Roberto,Montevideo,,RSSSF,rsssf:uru2017:554 ogol:5377345 espn:479172,,
 2017-0176,2017,Intermedio,A,7,2017-07-09,15:00,Montevideo Wanderers,Sud América,2,0,,,,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2017:556 ogol:5377346 espn:479179,,
-2017-0177,2017,Final do Intermedio,,7,2017-07-09,,Nacional,Defensor Sporting,1,0,,,,,,,RSSSF,rsssf:uru2017:588,"Rodrigo Aguirre 68 Nacional: 1- Esteban Néstor Conde [GK]; 4- Jorge Fucile [87' 14- Gonzalo Fabián Porras],",
+2017-0177,2017,Final do Intermedio,,7,2017-07-16,,Nacional,Defensor Sporting,1,0,,,,,,,RSSSF,rsssf:uru2017:588,"Rodrigo Aguirre 68 Nacional: 1- Esteban Néstor Conde [GK]; 4- Jorge Fucile [87' 14- Gonzalo Fabián Porras],",
 2017-0178,2017,Clausura,,1,2017-08-19,15:30,Fénix,Sud América,2,3,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2017:633 ogol:5582944 espn:493647,,
 2017-0179,2017,Clausura,,1,2017-08-19,15:30,Racing de Montevideo,Cerro,0,1,,,,Parque Osvaldo Roberto,Montevideo,,RSSSF,rsssf:uru2017:636 ogol:5582938 espn:493644,,
 2017-0180,2017,Clausura,,1,2017-08-19,15:30,Boston River,Plaza Colonia,3,0,,,,Estadio José Nasazzi,,,RSSSF,rsssf:uru2017:638 ogol:5582941 espn:493646,,
@@ -10121,8 +10121,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0300,2017,Desempate do rebaixamento,,15,2017-12-09,18:00,El Tanque Sisley,Sud América,3,2,,,,,,,RSSSF,rsssf:uru2017:1005 espn:499355,,
 2017-0301,2017,Desempate do rebaixamento,,15,2017-12-13,17:00,Sud América,El Tanque Sisley,1,0,,,,,,,RSSSF,rsssf:uru2017:1010 espn:499353,,
 2017-0302,2017,Desempate do rebaixamento,,15,2017-12-17,20:00,Sud América,El Tanque Sisley,1,1,2,4,,,,,RSSSF,rsssf:uru2017:1017 espn:500466,"Leonardo Melazzi 66; Juan Pablo Fagúndez 77 penalties: S: Daniel Franco (+), Fabián Yantorno (- out), Rodrigo Pollero (- saved), Gastón Colman (+); T: Ademar Martínez (+), Martín Arguiñarena (+), Diego De Souza (+), Yoel Burgueño (+)","aet, 2-4 pen"
-2017-0303,2017,Desempate da tabela anual,,15,2017-12-17,,Defensor Sporting,Peñarol,0,1,,,,,,,RSSSF,rsssf:uru2017:1027,"Cristian Rodríguez Barotti 90+4 Defensor: 44- Guillermo Reyes [GK], 24- Gonzalo Maulella, 18- Santiago Carrera,",
-2017-0304,2017,Semifinal,,15,2017-12-17,19:00,Peñarol,Defensor Sporting,0,0,4,2,,,,,RSSSF,rsssf:uru2017:1053 ogol:5884978 espn:499354,,"aet, 4-2 pen"
+2017-0303,2017,Desempate da tabela anual,,15,2017-12-06,20:00,Defensor Sporting,Peñarol,0,1,,,,,,,RSSSF,rsssf:uru2017:1027 espn:499356,"Cristian Rodríguez Barotti 90+4 Defensor: 44- Guillermo Reyes [GK], 24- Gonzalo Maulella, 18- Santiago Carrera,",
+2017-0304,2017,Semifinal,,15,2017-12-10,19:00,Peñarol,Defensor Sporting,0,0,4,2,,,,,RSSSF,rsssf:uru2017:1053 ogol:5884978 espn:499354,,"aet, 4-2 pen"
 2018-0001,2018,Apertura,,1,2018-02-03,17:00,River Plate de Montevideo,Boston River,2,2,,,,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2018:50 ogol:5950956 espn:506693,,
 2018-0002,2018,Apertura,,1,2018-02-03,17:00,Fénix,Rampla Juniors,3,1,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2018:53 ogol:5950955 espn:506699,,
 2018-0003,2018,Apertura,,1,2018-02-03,19:30,Montevideo City Torque,Nacional,2,4,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2018:56 ogol:5950958 espn:506697,,
@@ -10414,7 +10414,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0289,2018,Clausura,,15,2018-11-04,16:30,Rampla Juniors,Cerro,2,2,,,,Estadio Olímpico (Montevideo),Montevideo,,RSSSF,rsssf:uru2018:918 ogol:6033562 espn:506702,,
 2018-0290,2018,Clausura,,15,2018-11-04,16:30,Montevideo Wanderers,Liverpool de Montevideo,3,2,,,,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2018:920 ogol:6033569 espn:506705,,
 2018-0291,2018,Clausura,,15,2018-11-04,17:00,River Plate de Montevideo,El Tanque Sisley,,,,,awd,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2018:923 ogol:6033568 espn:527192,,pontos para o River Plate de Montevideo (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to River Plate
-2018-0292,2018,Semifinal,,15,2018-11-04,16:30,Nacional,Peñarol,1,2,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2018:979 ogol:6352119 espn:528250,"Matías Zunino 48; Fabricio Formiliano 72, Cristian Rodríguez Barotti 96pen Nacional: 1-Esteban Conde (cap); 2-Marcos Angeleri, 5-Rafael García, 6-Alexis Rolín [3-Rodrigo Erramuspe 81",aet
+2018-0292,2018,Semifinal,,15,2018-11-11,16:30,Nacional,Peñarol,1,2,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2018:979 ogol:6352119 espn:528250,"Matías Zunino 48; Fabricio Formiliano 72, Cristian Rodríguez Barotti 96pen Nacional: 1-Esteban Conde (cap); 2-Marcos Angeleri, 5-Rafael García, 6-Alexis Rolín [3-Rodrigo Erramuspe 81",aet
 2019-0001,2019,Apertura,,1,2019-02-16,17:00,Juventud de Las Piedras,Fénix,1,2,,,,Estadio Municipal Parque Artigas,Las Piedras,,RSSSF,rsssf:uru2019:47 ogol:6470959 espn:537047,,
 2019-0002,2019,Apertura,,1,2019-02-16,17:00,Rampla Juniors,Progreso,3,4,,,,Estadio Olímpico (Montevideo),Montevideo,,RSSSF,rsssf:uru2019:49 ogol:6470960 espn:537051,,
 2019-0003,2019,Apertura,,1,2019-02-16,17:00,Liverpool de Montevideo,Nacional,1,1,,,,Estadio Belvedere,Montevideo,,RSSSF,rsssf:uru2019:52 ogol:6470958 espn:537048,,
@@ -10712,8 +10712,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0295,2019,Clausura,,15,2019-12-05,17:00,Racing de Montevideo,Plaza Colonia,3,2,,,,Parque Osvaldo Roberto,Montevideo,,RSSSF,rsssf:uru2019:936 ogol:7075115 espn:557526,,
 2019-0296,2019,Clausura,,15,2019-12-05,17:00,Rampla Juniors,Fénix,2,1,,,,Estadio Olímpico (Montevideo),Montevideo,,RSSSF,rsssf:uru2019:939 ogol:7075116 espn:557524,,
 2019-0297,2019,Clausura,,15,2019-12-05,17:00,Montevideo Wanderers,Cerro,0,2,,,,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2019:941 ogol:7075117 espn:557521,,
-2019-0298,2019,Final do Clausura,,15,2019-12-05,,Peñarol,Nacional,0,2,,,,,,,RSSSF,rsssf:uru2019:966,"Gonzalo Castro 61, Guzmán Corujo 66 Peñarol: 1-Thiago Cardozo; 20-Giovanni González, 2-Fabricio Formiliano,",
-2019-0299,2019,Semifinal,,15,2019-12-05,,Peñarol,Nacional,0,1,,,,,,,RSSSF,rsssf:uru2019:1013,"Matías Zunino 81 Peñarol: 12-Kevin Dawson (red card 89); 15-Ezequiel Busquets, 2-Fabricio Formiliano,",
+2019-0298,2019,Final do Clausura,,15,2019-12-11,20:30,Peñarol,Nacional,0,2,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2019:966 ogol:7258802 espn:560552,"Gonzalo Castro 61, Guzmán Corujo 66 Peñarol: 1-Thiago Cardozo; 20-Giovanni González, 2-Fabricio Formiliano,",
+2019-0299,2019,Semifinal,,15,2019-12-15,,Peñarol,Nacional,0,1,,,,,,,RSSSF,rsssf:uru2019:1013,"Matías Zunino 81 Peñarol: 12-Kevin Dawson (red card 89); 15-Ezequiel Busquets, 2-Fabricio Formiliano,",
 2020-0001,2020,Apertura,,1,2020-02-15,17:00,Deportivo Maldonado,Boston River,1,2,,,,Campus de Maldonado (Domingo Burgueño Miguel),Maldonado,,RSSSF,rsssf:uru2020:47 ogol:7334962 espn:568379,,
 2020-0002,2020,Apertura,,1,2020-02-15,17:00,Montevideo City Torque,Progreso,1,3,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2020:49 ogol:7334961 espn:568364,,
 2020-0003,2020,Apertura,,1,2020-02-15,18:00,Peñarol,Cerro,2,1,,,,Estadio Campeón del Siglo,Montevideo,,RSSSF,rsssf:uru2020:51 ogol:7334963 espn:568359,,
@@ -10835,7 +10835,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0119,2020,Apertura,,15,2020-10-11,15:30,Defensor Sporting,Cerro Largo,2,0,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2020:354 ogol:7335076 espn:577567,,
 2020-0120,2020,Apertura,,15,2020-10-11,15:30,Nacional,Deportivo Maldonado,1,1,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2020:356 ogol:7335074 espn:577570,,
 2020-0121,2020,Apertura,,15,2020-10-11,15:30,Plaza Colonia,Montevideo City Torque,1,1,,,,Parque Prandi,Colonia,,RSSSF,rsssf:uru2020:358 ogol:7335080 espn:577571,,
-2020-0122,2020,Final do Apertura,,15,2020-10-11,20:00,Nacional,Rentistas,0,1,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2020:383 ogol:7722509 espn:586718,"Diego Gonzalo Vega Martínez 91 Nacional: 1-Sergio Rochet; 22-Mathías Suárez Suárez [sent off 75], 21-Guzmán Corujo,",aet
+2020-0122,2020,Final do Apertura,,15,2020-10-14,20:00,Nacional,Rentistas,0,1,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2020:383 ogol:7722509 espn:586718,"Diego Gonzalo Vega Martínez 91 Nacional: 1-Sergio Rochet; 22-Mathías Suárez Suárez [sent off 75], 21-Guzmán Corujo,",aet
 2020-0123,2020,Intermedio,B,1,2020-10-17,15:00,Plaza Colonia,Cerro Largo,0,3,,,,Parque Prandi,Colonia,,RSSSF,rsssf:uru2020:435 ogol:7728552 espn:586992,,
 2020-0124,2020,Intermedio,B,1,2020-10-17,18:00,Peñarol,River Plate de Montevideo,1,2,,,,Estadio Campeón del Siglo,Montevideo,,RSSSF,rsssf:uru2020:437 ogol:7728580 espn:586991,,
 2020-0125,2020,Intermedio,B,1,2020-10-17,20:15,Boston River,Deportivo Maldonado,5,1,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2020:439 ogol:7728581 espn:586990,,
@@ -11013,7 +11013,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0297,2020,Clausura,,15,2021-03-29,16:00,River Plate de Montevideo,Progreso,3,2,,,,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2020:1019 ogol:7878741 espn:592662,,
 2020-0298,2020,Clausura,,15,2021-03-29,18:15,Montevideo City Torque,Plaza Colonia,2,0,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2020:1023 ogol:7878742 espn:592658,,
 2020-0299,2020,Clausura,,15,2021-03-29,21:15,Peñarol,Fénix,3,1,,,,Estadio Campeón del Siglo,Montevideo,,RSSSF,rsssf:uru2020:1025 ogol:7878740 espn:592660,,
-2020-0300,2020,Semifinal,,15,2021-03-29,20:00,Rentistas,Liverpool de Montevideo,1,1,3,2,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2020:1076 ogol:7972471 espn:599189,Franco Pérez Portillo 85; Ramiro Cristóbal Calderón 78og Rentistas: 1-Jonathan Nicolás Rossi Acuña; 8-Carlos Andrés Rodales Ramírez (cap),"aet, 3-2 pen"
+2020-0300,2020,Semifinal,,15,2021-03-31,20:00,Rentistas,Liverpool de Montevideo,1,1,3,2,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2020:1076 ogol:7972471 espn:599189,Franco Pérez Portillo 85; Ramiro Cristóbal Calderón 78og Rentistas: 1-Jonathan Nicolás Rossi Acuña; 8-Carlos Andrés Rodales Ramírez (cap),"aet, 3-2 pen"
 2020-0301,2020,Final,,15,2021-04-04,20:00,Nacional,Rentistas,3,0,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2020:1102 ogol:7974325 espn:599715,"Gonzalo Ruben Bergessio 7, 28, Mathías Laborda Malseñido 65 Nacional: 1-Sergio Rochet Álvarez; 2-Mathías Laborda Malseñido, 21-Guzmán Corujo Bríccola,",
 2020-0302,2020,Final,,15,2021-04-07,15:00,Rentistas,Nacional,0,1,,,,Estadio Complejo Rentistas,Montevideo,,RSSSF,rsssf:uru2020:1124 ogol:7974324 espn:599716,"Gonzalo Ruben Bergessio 41 Rentistas: 12-Yonatan Irrazábal Condines; 8-Carlos Andrés Rodales Ramírez (cap),",
 2021-0001,2021,Apertura,,1,2021-05-15,15:00,Villa Española,Progreso,0,0,,,,Obdulio Varela,Montevideo,,RSSSF,rsssf:uru2021:51 ogol:7994649 espn:602248,,
@@ -11256,7 +11256,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0238,2021,Clausura,,15,2021-12-04,17:00,Montevideo Wanderers,Fénix,1,1,,,,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2021:758 ogol:8318977 espn:620704,,
 2021-0239,2021,Clausura,,15,2021-12-05,09:45,Villa Española,Cerro Largo,1,1,,,,Obdulio Varela,Montevideo,,RSSSF,rsssf:uru2021:761 ogol:8318981 espn:620708,,
 2021-0240,2021,Clausura,,15,2021-12-05,21:15,Cerrito,Liverpool de Montevideo,2,1,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2021:763 ogol:8318983 espn:620702,,
-2021-0241,2021,Semifinal,,15,2021-12-05,20:30,Plaza Colonia,Peñarol,1,1,7,8,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2021:814 ogol:8427898 espn:622710,,"aet, 7-8 pen"
+2021-0241,2021,Semifinal,,15,2021-12-07,20:30,Plaza Colonia,Peñarol,1,1,7,8,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2021:814 ogol:8427898 espn:622710,,"aet, 7-8 pen"
 2022-0001,2022,Apertura,,1,2022-02-05,09:30,Montevideo City Torque,Cerro Largo,1,1,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2022:51 ogol:8518976 espn:630441,,
 2022-0002,2022,Apertura,,1,2022-02-05,17:00,Fénix,Peñarol,1,0,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2022:53 ogol:8518975 espn:630443,,
 2022-0003,2022,Apertura,,1,2022-02-05,19:30,Defensor Sporting,Liverpool de Montevideo,0,3,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2022:55 ogol:8518974 espn:630440,,
@@ -11556,7 +11556,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0297,2022,Clausura,,15,2022-10-23,19:30,Nacional,Danubio,2,0,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2022:978 ogol:8836039 espn:651097,,
 2022-0298,2022,Clausura,,15,2022-10-24,16:15,Boston River,Montevideo Wanderers,2,2,,,,Juan Antonio Lavalleja,Flores,,RSSSF,rsssf:uru2022:981 ogol:8836033 espn:651093,,
 2022-0299,2022,Clausura,,15,2022-10-24,16:15,Albion de Montevideo,Deportivo Maldonado,1,3,,,,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2022:984 ogol:8836038 espn:651092,,
-2022-0300,2022,Semifinal,,15,2022-10-24,16:00,Liverpool de Montevideo,Nacional,1,4,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2022:1037 ogol:9074623 espn:655823,"Thiago Vecino Berriel 68pen; Luis Alberto Suárez Díaz 50, 96, Emmanuel Gigliotti 107, 112 Liverpool: 1-Sebastián Britos Rodríguez; 15-Gastón Martirena Torres,",aet
+2022-0300,2022,Semifinal,,15,2022-10-30,16:00,Liverpool de Montevideo,Nacional,1,4,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2022:1037 ogol:9074623 espn:655823,"Thiago Vecino Berriel 68pen; Luis Alberto Suárez Díaz 50, 96, Emmanuel Gigliotti 107, 112 Liverpool: 1-Sebastián Britos Rodríguez; 15-Gastón Martirena Torres,",aet
 2023-0001,2023,Apertura,,1,2023-02-04,09:45,Racing de Montevideo,Boston River,0,2,,,,Parque Palermo,Montevideo,,RSSSF,rsssf:uru2023:51 ogol:9230559 espn:664141,,
 2023-0002,2023,Apertura,,1,2023-02-04,17:00,Peñarol,Cerro,2,0,,,,Estadio Campeón del Siglo,Montevideo,,RSSSF,rsssf:uru2023:53 ogol:9230558 espn:664143,,
 2023-0003,2023,Apertura,,1,2023-02-04,19:30,Cerro Largo,River Plate de Montevideo,2,1,,,,Estadio Antonio Ubilla,Melo,,RSSSF,rsssf:uru2023:55 ogol:9230561 espn:664139,,
@@ -11855,7 +11855,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0296,2023,Clausura,,15,2023-12-07,17:00,Nacional,Montevideo City Torque,1,1,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2023:970 ogol:9484644 espn:684523,,
 2023-0297,2023,Clausura,,15,2023-12-07,17:00,Defensor Sporting,Danubio,0,2,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2023:972 ogol:9484639 espn:684527,,
 2023-0298,2023,Clausura,,15,2023-12-08,17:00,Plaza Colonia,Boston River,3,2,,,,Parque Prandi,Colonia,,RSSSF,rsssf:uru2023:975 ogol:9484642 espn:684522,,
-2023-0299,2023,Semifinal,,15,2023-12-08,,Peñarol,Liverpool de Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2023:1026,"Abel Hernández Platero 120 Peñarol: 12-Guillermo De Amores Ravelo; 3-Jorge Hernán Menosse Acosta,",aet
+2023-0299,2023,Semifinal,,15,2023-12-09,,Peñarol,Liverpool de Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2023:1026,"Abel Hernández Platero 120 Peñarol: 12-Guillermo De Amores Ravelo; 3-Jorge Hernán Menosse Acosta,",aet
 2023-0300,2023,Final,,15,2023-12-13,17:00,Liverpool de Montevideo,Peñarol,2,0,,,,,,,RSSSF,rsssf:uru2023:1053 ogol:9837781 espn:690846,"Thiago Vecino Berriel 70, Ruben Bentancourt Morales 81 Liverpool: 1-Sebastián Britos Rodríguez; 6-Andrés Federico Pereira Castelnoble,",
 2023-0301,2023,Final,,15,2023-12-16,19:00,Peñarol,Liverpool de Montevideo,0,1,,,,Estadio Campeón del Siglo,Montevideo,,RSSSF,rsssf:uru2023:1075 ogol:9837782 espn:690847,"Ruben Bentancourt Morales 26 Peñarol: 12-Guillermo De Amores Ravelo; 3-Jorge Hernán Menosse Acosta, 2-Leonardo Henriques Coelho,",
 2024-0001,2024,Apertura,,1,2024-02-16,20:30,Nacional,River Plate de Montevideo,2,1,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2024:51 ogol:9954682 espn:698297,,
@@ -12331,7 +12331,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-0174,2025,Intermedio,B,7,2025-06-29,15:00,Racing de Montevideo,Montevideo City Torque,1,1,,,,Parque Osvaldo Roberto,Montevideo,,RSSSF,rsssf:uru2025:577 ogol:11005513 espn:735895,,
 2025-0175,2025,Intermedio,B,7,2025-06-29,18:00,Nacional,Danubio,3,2,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2025:579 ogol:11005520 espn:735893,,
 2025-0176,2025,Intermedio,B,7,2025-06-30,19:00,Cerro Largo,River Plate de Montevideo,2,2,,,,Estadio Antonio Ubilla,Melo,,RSSSF,rsssf:uru2025:583 ogol:11005515 espn:735889,,
-2025-0177,2025,Final do Intermedio,,7,2025-06-30,15:00,Peñarol,Nacional,0,0,5,3,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2025:614 espn:747768,,"aet, 5-3 pen"
+2025-0177,2025,Final do Intermedio,,7,2025-07-06,15:00,Peñarol,Nacional,0,0,5,3,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2025:614 espn:747768,,"aet, 5-3 pen"
 2025-0178,2025,Clausura,,1,2025-08-01,20:00,Peñarol,Progreso,2,1,,,,Estadio Campeón del Siglo,Montevideo,,RSSSF,rsssf:uru2025:645 ogol:11127547 espn:755191,,
 2025-0179,2025,Clausura,,1,2025-08-02,11:00,Juventud de Las Piedras,Cerro Largo,0,2,,,,Estadio Municipal Parque Artigas,Las Piedras,,RSSSF,rsssf:uru2025:648 ogol:11127548 espn:755192,,
 2025-0180,2025,Clausura,,1,2025-08-02,15:00,River Plate de Montevideo,Cerro,0,0,,,,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2025:650 ogol:11127549 espn:755193,,

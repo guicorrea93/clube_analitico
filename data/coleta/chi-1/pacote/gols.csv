@@ -2937,7 +2937,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-clausura-0072,Deportes Temuco,Patricio Monsálvez,6,,normal,RSSSF
 2003-clausura-0073,Unión Española,Gustavo Bizcayzacú,19,,normal,RSSSF
 2003-clausura-0073,Unión Española,José Luis Jerez,78,,normal,RSSSF
-2003-clausura-0073,Rangers de Talca,Mario Núñez,71,,penalti,RSSSF
+2003-clausura-0073,Rangers de Talca,Mario Núñez 71pen Oct,49,,normal,RSSSF
 2003-clausura-0074,Colo Colo,Marcelo Espina,74,,penalti,RSSSF
 2003-clausura-0074,Colo Colo,Juan Pablo Ubeda,77,,normal,RSSSF
 2003-clausura-0074,Colo Colo,Manuel Neira,84,,normal,RSSSF
@@ -3709,6 +3709,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-apertura-0152,Deportes Puerto Montt,Nicolás Núñez,68,,normal,RSSSF
 2004-apertura-0153,Audax Italiano,Felipe González,20,,normal,RSSSF
 2004-apertura-0153,Santiago Wanderers,Jaime Riveros,67,,normal,RSSSF
+2004-apertura-0154,Rangers de Talca,Sergio Vásquez,12,,normal,RSSSF
+2004-apertura-0154,Rangers de Talca,Carlos Cáceres,73,,contra,RSSSF
+2004-apertura-0154,Rangers de Talca,Mario Núñez,80,,normal,RSSSF
+2004-apertura-0154,Deportes Puerto Montt,David Reyes,14,,normal,RSSSF
 2004-apertura-0155,Unión San Felipe,Claudio Gómez,20,,normal,RSSSF
 2004-apertura-0155,Unión San Felipe,Rodrigo Soto,53,,normal,RSSSF
 2004-apertura-0155,Everton de Viña del Mar,Alvaro Villalón,80,,normal,RSSSF
@@ -4818,6 +4822,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-apertura-0178,Universidad de Concepción,Ricardo Viveros,85,,normal,RSSSF
 2005-apertura-0179,Deportes Puerto Montt,Leandro Delgado,28,,normal,RSSSF
 2005-apertura-0179,Deportes Temuco,Walter Fonseca,35,,normal,RSSSF
+2005-apertura-0180,Unión San Felipe,Juan Robledo,9,,normal,RSSSF
+2005-apertura-0180,Unión San Felipe,José Omar Fuentes,80,,normal,RSSSF
+2005-apertura-0180,Colo Colo,Héctor Tapia,55,,penalti,RSSSF
+2005-apertura-0180,Colo Colo,Héctor Tapia,90,5,normal,RSSSF
+2005-apertura-0180,Colo Colo,Jorge Valdivia,90,1,normal,RSSSF
 2005-apertura-0181,Universidad de Chile,Marco Olea,35,,normal,RSSSF
 2005-apertura-0181,Rangers de Talca,Eduardo Arancibia,4,,normal,RSSSF
 2005-apertura-0181,Rangers de Talca,Rodrigo Núñez,30,,normal,RSSSF
@@ -9053,10 +9062,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-clausura-0185,Cobreloa,Daniel González,72,,penalti,ESPN
 2008-clausura-0187,Colo Colo,Lucas Barrios,27,,penalti,ESPN
 2008-clausura-0187,Palestino,Francisco Ibañez Campos,79,,normal,ESPN
-2008-clausura-0188,Colo Colo,Lucas Barrios,28,,normal,RSSSF
-2008-clausura-0188,Colo Colo,Daud Gazale,51,,normal,RSSSF
-2008-clausura-0188,Colo Colo,Rodrigo Millar,62,,normal,RSSSF
-2008-clausura-0188,Palestino,Luis Pavez,38,,normal,RSSSF
+2008-clausura-0188,Colo Colo,Lucas Barrios,27,,normal,ESPN
+2008-clausura-0188,Palestino,Luis Pavez,37,,normal,ESPN
+2008-clausura-0188,Colo Colo,Daud Gazale,51,,normal,ESPN
+2008-clausura-0188,Colo Colo,Rodrigo Millar,61,,normal,ESPN
 2009-apertura-0001,Colo Colo,Lucas Barrios,23,,normal,ESPN
 2009-apertura-0001,Curicó Unido,Sergio Moreno,51,,normal,ESPN
 2009-apertura-0001,Colo Colo,Macnelly Torres,57,,normal,ESPN
@@ -19512,6 +19521,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0062,Audax Italiano,Gonzalo Rios,24,,normal,ESPN
 2023-0062,Audax Italiano,Osvaldo Bosso,35,,normal,ESPN
 2023-0062,O'Higgins,Diego González,90,1,normal,ESPN
+2023-0064,Palestino,Jonathan Benítez,13,,normal,ESPN
+2023-0064,Palestino,Bruno Barticciotto,27,,normal,ESPN
+2023-0064,Magallanes,Carlos Villanueva,42,,penalti,ESPN
+2023-0064,Magallanes,Nicolas Berardo,67,,normal,ESPN
+2023-0064,Palestino,Misael Dávila,90,2,normal,ESPN
 2023-0065,Curicó Unido,Omar Merlo,35,,normal,ESPN
 2023-0065,Ñublense,Patricio Rubio,43,,penalti,ESPN
 2023-0065,Curicó Unido,Jason Flores,73,,normal,ESPN

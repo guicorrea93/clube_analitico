@@ -22,6 +22,7 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-sulamerica"))
 sys.path.insert(0, str(AQUI))
 import autores  # noqa: E402
+import ordem_final  # noqa: E402
 import outras_fontes  # noqa: E402
 from clubes_ecu import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
@@ -147,14 +148,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     punições); sem ela, calculada (fase alcançada, pontos, saldo, gols pró). O campeão da lista oficial fica em 1º."""
     pv = e.pontos_vitoria
     pontos = lambda v, e_, d: pv * v + e_
-    # entre as tabelas que fecham com os jogos e trazem todos os clubes, a de mais jogos (a acumulada do ano, quando há)
-    ts = [tb for tb in p["tabelas"] if not tb.get("acumulada") and tb.get("ok")]
-    # tabela cortada em duas pela linha de rebaixamento ("- - - -"): as duas partes seguidas da mesma página viram uma
-    ts += [{**a, "linhas": a["linhas"] + b["linhas"]} for a, b in zip(ts, ts[1:])
-           if a["fonte"] == b["fonte"] and not {r["clube"] for r in a["linhas"]} & {r["clube"] for r in b["linhas"]} and
-           b["linhas"][0]["pos"] == len(a["linhas"]) + 1]
-    cands = [tb for tb in ts if {r["clube"] for r in tb["linhas"]} == set(clubes)]
-    pub = max(cands, key=lambda tb: sum(r["j"] or 0 for r in tb["linhas"]), default=None)
+    # D-02: a tabela publicada só quando tem todos os jogos da edição (EC-001)
+    pub = ordem_final.tabela_da_edicao(p, clubes, calc)
     if e.sem_jogos:   # sem jogos: a tabela final da RSSSF é a classificação
         pub = next((tb for tb in p["tabelas"] if tb.get("sem_conferencia")), None)
     elif any(nivel[c] > 0 for c in clubes):
@@ -184,9 +179,9 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
             linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5],
                            "pts": pontos(x[1], x[2], x[3]) + aj, "ajuste": aj, "obs": "",
                            "fonte": "calculada (fase alcançada, pontos, saldo, gols pró)"})
-        ultima = _ordem_ultima_fase(p, nivel)
-        linhas.sort(key=lambda r: (-nivel[r["clube"]], ultima.get(r["clube"], 99), -r["pts"], -(r["gp"] - r["gc"]), -r["gp"], r["clube"]))
-        _disputa_de_lugar(p, linhas)
+        # ordem da fase final de liga com todos os grupos (RC4-023: 1988, os dois grupos da 2ª fase por posição e pontos)
+        fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
+        linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"]))
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):
         c = next(r for r in linhas if r["clube"] == campeao)
         linhas.remove(c)
@@ -197,6 +192,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         v = next(r for r in linhas if r["clube"] == vice)
         linhas.remove(v)
         linhas.insert(1, v)
+    if not pub and not e.sem_jogos:   # depois do campeão e do vice: o perdedor do desempate do 2º lugar e as disputas
+        _disputa_de_lugar(p, linhas)
     for k, r in enumerate(linhas, 1):
         r["pos"] = k
     return linhas
@@ -215,18 +212,14 @@ def _ordem_ultima_fase(p: dict, nivel: dict) -> dict[str, int]:
 
 
 def _disputa_de_lugar(p: dict, linhas: list[dict]) -> None:
-    """EC-003: o vencedor da disputa de 3º (ou 4º) lugar fica nessa posição; o perdedor, logo abaixo."""
-    for fase, pos in (("Disputa do 3º lugar", 2), ("Disputa do 4º lugar", 3)):
+    """EC-003: o vencedor da disputa de 3º (ou 4º) lugar fica nessa posição; o perdedor, logo abaixo. O desempate do 2º
+    lugar com o vice (2012: Emelec x LDU de Quito) põe o perdedor em 3º, antes da disputa do 4º."""
+    for fase, pos in (("Desempate do 2º lugar", 1), ("Disputa do 3º lugar", 2), ("Disputa do 4º lugar", 3)):
         js = [j for j in p["jogos"] if j["fase"] == fase and j["gm"] is not None]
-        if not js:
+        vp = ordem_final.vencedor(js) if js else None   # soma dos gols; empate, pênaltis (2012: LDU de Loja)
+        if not vp or (pos == 1 and not set(vp) & {r["clube"] for r in linhas[:2]}):
             continue
-        saldo: dict[str, int] = defaultdict(int)
-        for j in js:
-            saldo[j["m"]] += j["gm"] - j["gv"]
-            saldo[j["v"]] += j["gv"] - j["gm"]
-        if len(saldo) != 2:
-            continue
-        ganha, perde = sorted(saldo, key=lambda c: -saldo[c])
+        ganha, perde = vp
         for k, c in ((pos, ganha), (pos + 1, perde)):
             r = next((r for r in linhas if r["clube"] == c), None)
             if r and len(linhas) > k:

@@ -12,8 +12,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1960-0011,1960,Fase única,,3,1960-04-17,,Nacional de Asunción,Cerro Porteño,5,1,,,,,,,RSSSF,rsssf:para60:66,,
 1960-0012,1960,Fase única,,3,1960-04-17,,General Caballero,Sportivo Luqueño,0,2,,,,LPF,,,RSSSF,rsssf:para60:67,,at LPF
 1960-0013,1960,Fase única,,3,1960-04-17,,Guaraní de Asunción,Olimpia,0,5,,,,,,,RSSSF,rsssf:para60:68,,
-1960-0014,1960,Fase única,,3,1960-04-17,,Atlético Tembetary,Libertad,,,,,awd,,,,RSSSF,rsssf:para60:69,Jun 4]                                        used ineligible player (Aguayo),pontos para o Libertad (decisão fora de campo); placar em campo 2-2; awarded as a win to Libertad as Tembetary
-1960-0015,1960,Fase única,,3,1960-04-17,,River Plate de Asunción,Sol de América,2,2,,,,LPF,,,RSSSF,rsssf:para60:71,,at LPF
+1960-0014,1960,Fase única,,3,1960-04-17,,Atlético Tembetary,Libertad,,,,,awd,,,,RSSSF,rsssf:para60:69,,pontos para o Libertad (decisão fora de campo); placar em campo 2-2; awarded as a win to Libertad as Tembetary
+1960-0015,1960,Fase única,,3,1960-06-04,,River Plate de Asunción,Sol de América,2,2,,,,LPF,,,RSSSF,rsssf:para60:71,,at LPF
 1960-0016,1960,Fase única,,4,1960-04-23,,Sol de América,Nacional de Asunción,2,1,,,,,,,RSSSF,rsssf:para60:75,,
 1960-0017,1960,Fase única,,4,1960-04-23,,Guaraní de Asunción,Atlético Tembetary,1,4,,,,,,,RSSSF,rsssf:para60:76,,
 1960-0018,1960,Fase única,,4,1960-04-24,,Sportivo Luqueño,River Plate de Asunción,2,3,,,,,,,RSSSF,rsssf:para60:78,,
@@ -5189,7 +5189,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-clausura-0130,2015 Clausura,Primeira fase,,22,2015-12-05,18:00,Sol de América,Cerro Porteño,2,3,,,,Estadio Feliciano Cáceres,Luque,,RSSSF,rsssf:para2015:862 espn:438322,,
 2015-clausura-0131,2015 Clausura,Primeira fase,,22,2015-12-05,18:00,Guaraní de Asunción,Rubio Ñu,0,1,,,,Estadio Rogelio Livieres,Asunción,,RSSSF,rsssf:para2015:865 espn:438326,,
 2015-clausura-0132,2015 Clausura,Primeira fase,,22,2015-12-05,18:00,Libertad,Sportivo San Lorenzo,1,1,,,,Estadio La Huerta,Asunción,,RSSSF,rsssf:para2015:867 espn:438327,,
-2015-clausura-0133,2015 Clausura,Desempate do título,,22,2015-12-05,,Olimpia,Cerro Porteño,2,1,,,,,,,RSSSF,rsssf:para2015:888,,
+2015-clausura-0133,2015 Clausura,Desempate do título,,22,2015-12-09,,Olimpia,Cerro Porteño,2,1,,,,,,,RSSSF,rsssf:para2015:888,,
 2016-apertura-0001,2016 Apertura,Fase única,,1,2016-01-22,19:00,Deportivo Capiatá,General Caballero,3,2,,,,Estadio Erico Galeano Segovia (Capiatá),Capiata,,RSSSF,rsssf:para2016:41 espn:439522,,
 2016-apertura-0002,2016 Apertura,Fase única,,1,2016-01-23,18:00,Sol de América,Olimpia,2,1,,,,Estadio Defensores del Chaco,Asunción,,RSSSF,rsssf:para2016:45 espn:439524,,
 2016-apertura-0003,2016 Apertura,Fase única,,1,2016-01-23,20:00,Nacional de Asunción,Guaraní de Asunción,2,1,,,,Estadio Arsenio Erico,Asunción,,RSSSF,rsssf:para2016:47 espn:439523,,
@@ -7789,8 +7789,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2026-apertura-0097,2026 Apertura,Fase única,,17,2026-04-17,,Sportivo Trinidense,Sportivo San Lorenzo,2,1,,,,,,,RSSSF,rsssf:para2026:323,,
 2026-apertura-0098,2026 Apertura,Fase única,,17,2026-04-18,,Guaraní de Asunción,Sportivo Luqueño,2,1,,,,,,,RSSSF,rsssf:para2026:326,,
 2026-apertura-0099,2026 Apertura,Fase única,,17,2026-04-18,,Deportivo Recoleta,2 de Mayo,5,0,,,,,,,RSSSF,rsssf:para2026:328,,
-2026-apertura-0100,2026 Apertura,Fase única,,17,2026-04-19,,Olimpia,Cerro Porteño,3,0,,,awd,,,,RSSSF,rsssf:para2026:332,Apr 20]                                       to crowd trouble,decidido fora de campo; awarded 3-0; abandoned at 0-0 in 30' due
-2026-apertura-0101,2026 Apertura,Fase única,,17,2026-04-19,,Sportivo Ameliano,Nacional de Asunción,1,1,,,,,,,RSSSF,rsssf:para2026:334,,
+2026-apertura-0100,2026 Apertura,Fase única,,17,2026-04-19,,Olimpia,Cerro Porteño,3,0,,,awd,,,,RSSSF,rsssf:para2026:332,,decidido fora de campo; awarded 3-0; abandoned at 0-0 in 30' due
+2026-apertura-0101,2026 Apertura,Fase única,,17,2026-04-20,,Sportivo Ameliano,Nacional de Asunción,1,1,,,,,,,RSSSF,rsssf:para2026:334,,
 2026-apertura-0102,2026 Apertura,Fase única,,17,2026-04-21,,Rubio Ñu,Libertad,3,0,,,,,,,RSSSF,rsssf:para2026:337,,
 2026-apertura-0103,2026 Apertura,Fase única,,18,2026-04-24,,Nacional de Asunción,Deportivo Recoleta,2,1,,,,,,,RSSSF,rsssf:para2026:342,,
 2026-apertura-0104,2026 Apertura,Fase única,,18,2026-04-24,,Cerro Porteño,Sportivo Ameliano,1,1,,,,,,,RSSSF,rsssf:para2026:344,,

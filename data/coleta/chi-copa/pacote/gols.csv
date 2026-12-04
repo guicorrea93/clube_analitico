@@ -2496,136 +2496,137 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1995-0001,Universidad Católica,Galaz,40,,normal,RSSSF
 1995-0001,Universidad Católica,Hormazábal,51,,normal,RSSSF
 1995-0001,Universidad Católica,Hormazábal,63,,normal,RSSSF
-1995-0003,Cobreloa,Latorre,7,,normal,RSSSF
-1995-0003,Cobreloa,Cornejo,38,,normal,RSSSF
-1995-0004,Coquimbo Unido,Barraza,55,,penalti,RSSSF
-1995-0005,O'Higgins,Avila,76,,normal,RSSSF
-1995-0005,Palestino,Machín,14,,normal,RSSSF
-1995-0006,Huachipato,Moyano,59,,normal,RSSSF
-1995-0007,Deportes Antofagasta,Ozzán,73,,normal,RSSSF
-1995-0007,Universidad Católica,López,61,,normal,RSSSF
-1995-0010,Regional Atacama,Vener,37,,normal,RSSSF
-1995-0010,Cobreloa,Glaría,64,,normal,RSSSF
-1995-0011,Unión Española,Morales,80,,normal,RSSSF
-1995-0012,Colo Colo,Rubio,57,,normal,RSSSF
-1995-0013,Huachipato,Viveros,26,,normal,RSSSF
-1995-0013,Huachipato,Castillo,37,,normal,RSSSF
-1995-0013,Huachipato,Zambrano,69,,normal,RSSSF
-1995-0013,Huachipato,O. Gómez,88,,normal,RSSSF
-1995-0013,Deportes Temuco,Muñoz,87,,normal,RSSSF
-1995-0013,Deportes Temuco,Arancibia,72,,normal,RSSSF
-1995-0014,Deportes Concepción,Lugo,2,,normal,RSSSF
-1995-0014,Deportes Concepción,Contreras,88,,normal,RSSSF
-1995-0015,Universidad de Chile,Goldberg,38,,normal,RSSSF
-1995-0016,Deportes Concepción,Mangiantini,35,,normal,RSSSF
-1995-0016,Deportes Concepción,Lugo,77,,normal,RSSSF
-1995-0016,Huachipato,Zambrano,15,,normal,RSSSF
-1995-0017,Everton de Viña del Mar,R. Castillo,26,,normal,RSSSF
-1995-0018,Deportes Antofagasta,Caballero,53,,normal,RSSSF
-1995-0018,Regional Atacama,Viera,42,,normal,RSSSF
-1995-0018,Regional Atacama,Fuentes,71,,normal,RSSSF
-1995-0019,O'Higgins,Ortega,54,,normal,RSSSF
-1995-0019,Colo Colo,Vergara,20,,normal,RSSSF
-1995-0020,Universidad Católica,Olmos,25,,normal,RSSSF
-1995-0020,Universidad Católica,Mac Niven,54,,normal,RSSSF
-1995-0020,Cobreloa,Glaría,78,,normal,RSSSF
-1995-0021,Coquimbo Unido,Lopresti,48,,normal,RSSSF
-1995-0022,Deportes Temuco,Muñoz,62,,normal,RSSSF
-1995-0022,Deportes Temuco,De Luca,69,,normal,RSSSF
-1995-0022,Provincial Osorno,Ugarte,15,,normal,RSSSF
-1995-0023,Deportes La Serena,Osorio,72,,normal,RSSSF
-1995-0023,Unión Española,Rodrigo Valenzuela,22,,normal,RSSSF
-1995-0024,Palestino,Vallejos,13,,normal,RSSSF
-1995-0024,Palestino,Díaz,39,,normal,RSSSF
-1995-0024,O'Higgins,Ortega,18,,normal,RSSSF
-1995-0024,O'Higgins,J. L. Díaz,42,,normal,RSSSF
-1995-0024,O'Higgins,J. L. Díaz,86,,normal,RSSSF
-1995-0025,Universidad de Chile,Jara,12,,normal,RSSSF
-1995-0025,Universidad de Chile,Jara,61,,normal,RSSSF
-1995-0025,Universidad de Chile,Ibáñez,24,,normal,RSSSF
-1995-0025,Universidad de Chile,Ibáñez,89,,normal,RSSSF
-1995-0025,Universidad de Chile,Quiroga,67,,normal,RSSSF
-1995-0026,Regional Atacama,Vener,57,,penalti,RSSSF
-1995-0026,Regional Atacama,Lobos,86,,normal,RSSSF
-1995-0026,Universidad Católica,López,14,,normal,RSSSF
-1995-0026,Universidad Católica,López,20,,normal,RSSSF
-1995-0026,Universidad Católica,Mac Niven,25,,normal,RSSSF
-1995-0027,Huachipato,Moyano,11,,normal,RSSSF
-1995-0027,Huachipato,Castillo,71,,normal,RSSSF
-1995-0027,Provincial Osorno,Ugarte,45,,normal,RSSSF
-1995-0028,Deportes Antofagasta,Caballero,69,,penalti,RSSSF
-1995-0028,Deportes Antofagasta,Valz,73,,normal,RSSSF
-1995-0028,Deportes Antofagasta,Caballero,77,,normal,RSSSF
-1995-0028,Cobreloa,Latorre,79,,normal,RSSSF
-1995-0029,Colo Colo,Vega,11,,penalti,RSSSF
-1995-0029,Colo Colo,Reyes,43,,normal,RSSSF
-1995-0029,Colo Colo,F. Rojas,62,,normal,RSSSF
-1995-0029,Colo Colo,Herrera,76,,normal,RSSSF
-1995-0029,Colo Colo,Herrera,78,,normal,RSSSF
-1995-0029,Colo Colo,Herrera,82,,normal,RSSSF
-1995-0029,Colo Colo,Herrera,86,,normal,RSSSF
-1995-0029,Everton de Viña del Mar,Rodríguez,45,,normal,RSSSF
-1995-0030,Deportes Concepción,Aravena,55,,normal,RSSSF
-1995-0030,Deportes Concepción,Aravena,78,,normal,RSSSF
-1995-0031,Universidad Católica,Acosta,10,,penalti,RSSSF
-1995-0031,Universidad Católica,Acosta,58,,normal,RSSSF
-1995-0031,Universidad Católica,Gorosito,72,,normal,RSSSF
-1995-0032,Palestino,Lee Chong,33,,normal,RSSSF
-1995-0032,Palestino,González,49,,normal,RSSSF
-1995-0032,Colo Colo,Herrera,14,,normal,RSSSF
-1995-0032,Colo Colo,Herrera,80,,normal,RSSSF
-1995-0032,Colo Colo,Vega,87,,normal,RSSSF
-1995-0033,Deportes Concepción,Contreras,60,,normal,RSSSF
-1995-0033,Provincial Osorno,Azás,11,,normal,RSSSF
-1995-0034,O'Higgins,Molina,37,,normal,RSSSF
-1995-0034,O'Higgins,Brizuela,50,,normal,RSSSF
-1995-0034,Everton de Viña del Mar,Rojas,31,,normal,RSSSF
-1995-0034,Everton de Viña del Mar,Covarrubias,47,,normal,RSSSF
-1995-0035,Coquimbo Unido,Cerino,43,,normal,RSSSF
-1995-0035,Unión Española,Morales,1,,normal,RSSSF
-1995-0036,Cobreloa,Riveros,13,,normal,RSSSF
-1995-0036,Cobreloa,González,44,,normal,RSSSF
-1995-0036,Cobreloa,Alvarez,45,,normal,RSSSF
-1995-0036,Cobreloa,Alvarez,88,,normal,RSSSF
-1995-0037,Universidad de Chile,Jara,68,,normal,RSSSF
-1995-0037,Universidad de Chile,Goldberg,73,,normal,RSSSF
-1995-0038,Deportes Temuco,De Luca,45,,normal,RSSSF
-1995-0038,Huachipato,Contreras,26,,normal,RSSSF
-1995-0039,Cobreloa,Yánez,5,,normal,RSSSF
-1995-0039,Universidad Católica,Ceballos,10,,penalti,RSSSF
-1995-0039,Universidad Católica,Corrales,69,,normal,RSSSF
-1995-0039,Universidad Católica,Corrales,72,,normal,RSSSF
-1995-0040,Unión Española,Monardes,28,,normal,RSSSF
-1995-0040,Universidad de Chile,O.R. Acosta,47,,normal,RSSSF
-1995-0040,Universidad de Chile,C. Castañeda,90,,normal,RSSSF
-1995-0041,Colo Colo,Illesca,53,,normal,RSSSF
-1995-0041,Colo Colo,Espina,60,,normal,RSSSF
-1995-0041,Colo Colo,Espina,62,,normal,RSSSF
-1995-0041,O'Higgins,Ortega,64,,normal,RSSSF
-1995-0042,Everton de Viña del Mar,Covarrubias,56,,normal,RSSSF
-1995-0042,Everton de Viña del Mar,Salinas,65,,normal,RSSSF
-1995-0042,Everton de Viña del Mar,Salinas,90,,normal,RSSSF
-1995-0042,Palestino,Robles,45,,penalti,RSSSF
-1995-0042,Palestino,Riadi,82,,normal,RSSSF
-1995-0043,Huachipato,Torres,79,,normal,RSSSF
-1995-0043,Deportes Concepción,Lugo,36,,normal,RSSSF
-1995-0044,Regional Atacama,Candia,27,,normal,RSSSF
-1995-0044,Regional Atacama,Vener,75,,normal,RSSSF
-1995-0044,Regional Atacama,Vener,81,,normal,RSSSF
-1995-0044,Deportes Antofagasta,Muñoz,23,,normal,RSSSF
-1995-0044,Deportes Antofagasta,Caballero,78,,normal,RSSSF
-1995-0045,Deportes La Serena,Cerino,34,,normal,RSSSF
-1995-0045,Deportes La Serena,Torres,68,,normal,RSSSF
-1995-0045,Coquimbo Unido,Osorio,88,,normal,RSSSF
-1995-0046,Deportes Temuco,Enríquez,13,,normal,RSSSF
-1995-0046,Deportes Temuco,De Luca,66,,normal,RSSSF
-1995-0047,Everton de Viña del Mar,Contreras,54,,normal,RSSSF
-1995-0047,Colo Colo,Vergara,17,,normal,RSSSF
-1995-0047,Colo Colo,Espina,65,,normal,RSSSF
-1995-0048,Deportes Concepción,Ovalle,60,,normal,RSSSF
-1995-0048,Deportes Temuco,De Luca,50,,normal,RSSSF
-1995-0048,Deportes Temuco,De Luca,54,,penalti,RSSSF
-1995-0048,Deportes Temuco,De Luca,90,,normal,RSSSF
+1995-0002,Deportes La Serena,Julio,82,,normal,RSSSF
+1995-0003,Everton de Viña del Mar,Contreras,54,,normal,RSSSF
+1995-0003,Colo Colo,Vergara,17,,normal,RSSSF
+1995-0003,Colo Colo,Espina,65,,normal,RSSSF
+1995-0004,Deportes Concepción,Ovalle,60,,normal,RSSSF
+1995-0004,Deportes Temuco,De Luca,50,,normal,RSSSF
+1995-0004,Deportes Temuco,De Luca,54,,penalti,RSSSF
+1995-0004,Deportes Temuco,De Luca,90,,normal,RSSSF
+1995-0005,Cobreloa,Latorre,7,,normal,RSSSF
+1995-0005,Cobreloa,Cornejo,38,,normal,RSSSF
+1995-0006,Coquimbo Unido,Barraza,55,,penalti,RSSSF
+1995-0007,O'Higgins,Avila,76,,normal,RSSSF
+1995-0007,Palestino,Machín,14,,normal,RSSSF
+1995-0008,Huachipato,Moyano,59,,normal,RSSSF
+1995-0009,Deportes Antofagasta,Ozzán,73,,normal,RSSSF
+1995-0009,Universidad Católica,López,61,,normal,RSSSF
+1995-0012,Regional Atacama,Vener,37,,normal,RSSSF
+1995-0012,Cobreloa,Glaría,64,,normal,RSSSF
+1995-0013,Unión Española,Morales,80,,normal,RSSSF
+1995-0014,Colo Colo,Rubio,57,,normal,RSSSF
+1995-0015,Huachipato,Viveros,26,,normal,RSSSF
+1995-0015,Huachipato,Castillo,37,,normal,RSSSF
+1995-0015,Huachipato,Zambrano,69,,normal,RSSSF
+1995-0015,Huachipato,O. Gómez,88,,normal,RSSSF
+1995-0015,Deportes Temuco,Muñoz,87,,normal,RSSSF
+1995-0015,Deportes Temuco,Arancibia,72,,normal,RSSSF
+1995-0016,Deportes Concepción,Lugo,2,,normal,RSSSF
+1995-0016,Deportes Concepción,Contreras,88,,normal,RSSSF
+1995-0017,Universidad de Chile,Goldberg,38,,normal,RSSSF
+1995-0018,Deportes Concepción,Mangiantini,35,,normal,RSSSF
+1995-0018,Deportes Concepción,Lugo,77,,normal,RSSSF
+1995-0018,Huachipato,Zambrano,15,,normal,RSSSF
+1995-0019,Everton de Viña del Mar,R. Castillo,26,,normal,RSSSF
+1995-0020,Deportes Antofagasta,Caballero,53,,normal,RSSSF
+1995-0020,Regional Atacama,Viera,42,,normal,RSSSF
+1995-0020,Regional Atacama,Fuentes,71,,normal,RSSSF
+1995-0021,O'Higgins,Ortega,54,,normal,RSSSF
+1995-0021,Colo Colo,Vergara,20,,normal,RSSSF
+1995-0022,Universidad Católica,Olmos,25,,normal,RSSSF
+1995-0022,Universidad Católica,Mac Niven,54,,normal,RSSSF
+1995-0022,Cobreloa,Glaría,78,,normal,RSSSF
+1995-0023,Coquimbo Unido,Lopresti,48,,normal,RSSSF
+1995-0024,Deportes Temuco,Muñoz,62,,normal,RSSSF
+1995-0024,Deportes Temuco,De Luca,69,,normal,RSSSF
+1995-0024,Provincial Osorno,Ugarte,15,,normal,RSSSF
+1995-0025,Deportes La Serena,Osorio,72,,normal,RSSSF
+1995-0025,Unión Española,Rodrigo Valenzuela,22,,normal,RSSSF
+1995-0026,Palestino,Vallejos,13,,normal,RSSSF
+1995-0026,Palestino,Díaz,39,,normal,RSSSF
+1995-0026,O'Higgins,Ortega,18,,normal,RSSSF
+1995-0026,O'Higgins,J. L. Díaz,42,,normal,RSSSF
+1995-0026,O'Higgins,J. L. Díaz,86,,normal,RSSSF
+1995-0027,Universidad de Chile,Jara,12,,normal,RSSSF
+1995-0027,Universidad de Chile,Jara,61,,normal,RSSSF
+1995-0027,Universidad de Chile,Ibáñez,24,,normal,RSSSF
+1995-0027,Universidad de Chile,Ibáñez,89,,normal,RSSSF
+1995-0027,Universidad de Chile,Quiroga,67,,normal,RSSSF
+1995-0028,Regional Atacama,Vener,57,,penalti,RSSSF
+1995-0028,Regional Atacama,Lobos,86,,normal,RSSSF
+1995-0028,Universidad Católica,López,14,,normal,RSSSF
+1995-0028,Universidad Católica,López,20,,normal,RSSSF
+1995-0028,Universidad Católica,Mac Niven,25,,normal,RSSSF
+1995-0029,Huachipato,Moyano,11,,normal,RSSSF
+1995-0029,Huachipato,Castillo,71,,normal,RSSSF
+1995-0029,Provincial Osorno,Ugarte,45,,normal,RSSSF
+1995-0030,Deportes Antofagasta,Caballero,69,,penalti,RSSSF
+1995-0030,Deportes Antofagasta,Valz,73,,normal,RSSSF
+1995-0030,Deportes Antofagasta,Caballero,77,,normal,RSSSF
+1995-0030,Cobreloa,Latorre,79,,normal,RSSSF
+1995-0031,Colo Colo,Vega,11,,penalti,RSSSF
+1995-0031,Colo Colo,Reyes,43,,normal,RSSSF
+1995-0031,Colo Colo,F. Rojas,62,,normal,RSSSF
+1995-0031,Colo Colo,Herrera,76,,normal,RSSSF
+1995-0031,Colo Colo,Herrera,78,,normal,RSSSF
+1995-0031,Colo Colo,Herrera,82,,normal,RSSSF
+1995-0031,Colo Colo,Herrera,86,,normal,RSSSF
+1995-0031,Everton de Viña del Mar,Rodríguez,45,,normal,RSSSF
+1995-0032,Deportes Concepción,Aravena,55,,normal,RSSSF
+1995-0032,Deportes Concepción,Aravena,78,,normal,RSSSF
+1995-0033,Universidad Católica,Acosta,10,,penalti,RSSSF
+1995-0033,Universidad Católica,Acosta,58,,normal,RSSSF
+1995-0033,Universidad Católica,Gorosito,72,,normal,RSSSF
+1995-0034,Palestino,Lee Chong,33,,normal,RSSSF
+1995-0034,Palestino,González,49,,normal,RSSSF
+1995-0034,Colo Colo,Herrera,14,,normal,RSSSF
+1995-0034,Colo Colo,Herrera,80,,normal,RSSSF
+1995-0034,Colo Colo,Vega,87,,normal,RSSSF
+1995-0035,Deportes Concepción,Contreras,60,,normal,RSSSF
+1995-0035,Provincial Osorno,Azás,11,,normal,RSSSF
+1995-0036,O'Higgins,Molina,37,,normal,RSSSF
+1995-0036,O'Higgins,Brizuela,50,,normal,RSSSF
+1995-0036,Everton de Viña del Mar,Rojas,31,,normal,RSSSF
+1995-0036,Everton de Viña del Mar,Covarrubias,47,,normal,RSSSF
+1995-0037,Coquimbo Unido,Cerino,43,,normal,RSSSF
+1995-0037,Unión Española,Morales,1,,normal,RSSSF
+1995-0038,Cobreloa,Riveros,13,,normal,RSSSF
+1995-0038,Cobreloa,González,44,,normal,RSSSF
+1995-0038,Cobreloa,Alvarez,45,,normal,RSSSF
+1995-0038,Cobreloa,Alvarez,88,,normal,RSSSF
+1995-0039,Universidad de Chile,Jara,68,,normal,RSSSF
+1995-0039,Universidad de Chile,Goldberg,73,,normal,RSSSF
+1995-0040,Deportes Temuco,De Luca,45,,normal,RSSSF
+1995-0040,Huachipato,Contreras,26,,normal,RSSSF
+1995-0041,Cobreloa,Yánez,5,,normal,RSSSF
+1995-0041,Universidad Católica,Ceballos,10,,penalti,RSSSF
+1995-0041,Universidad Católica,Corrales,69,,normal,RSSSF
+1995-0041,Universidad Católica,Corrales,72,,normal,RSSSF
+1995-0042,Unión Española,Monardes,28,,normal,RSSSF
+1995-0042,Universidad de Chile,O.R. Acosta,47,,normal,RSSSF
+1995-0042,Universidad de Chile,C. Castañeda,90,,normal,RSSSF
+1995-0043,Colo Colo,Illesca,53,,normal,RSSSF
+1995-0043,Colo Colo,Espina,60,,normal,RSSSF
+1995-0043,Colo Colo,Espina,62,,normal,RSSSF
+1995-0043,O'Higgins,Ortega,64,,normal,RSSSF
+1995-0044,Everton de Viña del Mar,Covarrubias,56,,normal,RSSSF
+1995-0044,Everton de Viña del Mar,Salinas,65,,normal,RSSSF
+1995-0044,Everton de Viña del Mar,Salinas,90,,normal,RSSSF
+1995-0044,Palestino,Robles,45,,penalti,RSSSF
+1995-0044,Palestino,Riadi,82,,normal,RSSSF
+1995-0045,Huachipato,Torres,79,,normal,RSSSF
+1995-0045,Deportes Concepción,Lugo,36,,normal,RSSSF
+1995-0046,Regional Atacama,Candia,27,,normal,RSSSF
+1995-0046,Regional Atacama,Vener,75,,normal,RSSSF
+1995-0046,Regional Atacama,Vener,81,,normal,RSSSF
+1995-0046,Deportes Antofagasta,Muñoz,23,,normal,RSSSF
+1995-0046,Deportes Antofagasta,Caballero,78,,normal,RSSSF
+1995-0047,Deportes La Serena,Cerino,34,,normal,RSSSF
+1995-0047,Deportes La Serena,Torres,68,,normal,RSSSF
+1995-0047,Coquimbo Unido,Osorio,88,,normal,RSSSF
+1995-0048,Deportes Temuco,Enríquez,13,,normal,RSSSF
+1995-0048,Deportes Temuco,De Luca,66,,normal,RSSSF
 1995-0049,Deportes La Serena,Osorio,70,,normal,RSSSF
 1995-0049,Universidad Católica,Mac Niven,27,,normal,RSSSF
 1995-0049,Universidad Católica,López,37,,normal,RSSSF
@@ -2833,19 +2834,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1996-0055,Universidad de Chile,Salas,76,,normal,RSSSF
 1996-0055,Universidad de Chile,Silvani,82,,normal,RSSSF
 1996-0056,Colo Colo,Lobos,63,,normal,RSSSF
-1996-0057,Rangers de Talca,Eladio Rojas,32,,normal,RSSSF
-1996-0058,Deportes Antofagasta,Vásquez,34,,normal,RSSSF
-1996-0058,Deportes Antofagasta,Vásquez,56,,normal,RSSSF
-1996-0058,Deportes Antofagasta,Acosta,78,,normal,RSSSF
-1996-0058,Rangers de Talca,Eladio Rojas,45,,normal,RSSSF
-1996-0058,Rangers de Talca,Andrade,70,,normal,RSSSF
-1996-0059,Colo Colo,Reyes,11,,normal,RSSSF
-1996-0059,Colo Colo,Tapia,79,,normal,RSSSF
-1996-0059,Universidad de Chile,Sanchez,9,,normal,RSSSF
-1996-0059,Universidad de Chile,Rodríguez,28,,normal,RSSSF
-1996-0059,Universidad de Chile,Traverso,100,,normal,RSSSF
-1996-0060,Colo Colo,Basay,5,,penalti,RSSSF
-1996-0060,Colo Colo,Espina,71,,normal,RSSSF
+1996-0057,Colo Colo,Reyes,11,,normal,RSSSF
+1996-0057,Colo Colo,Tapia,79,,normal,RSSSF
+1996-0057,Universidad de Chile,Sanchez,9,,normal,RSSSF
+1996-0057,Universidad de Chile,Rodríguez,28,,normal,RSSSF
+1996-0057,Universidad de Chile,Traverso,100,,normal,RSSSF
+1996-0058,Colo Colo,Basay,5,,penalti,RSSSF
+1996-0058,Colo Colo,Espina,71,,normal,RSSSF
+1996-0059,Rangers de Talca,Eladio Rojas,32,,normal,RSSSF
+1996-0060,Deportes Antofagasta,Vásquez,34,,normal,RSSSF
+1996-0060,Deportes Antofagasta,Vásquez,56,,normal,RSSSF
+1996-0060,Deportes Antofagasta,Acosta,78,,normal,RSSSF
+1996-0060,Rangers de Talca,Eladio Rojas,45,,normal,RSSSF
+1996-0060,Rangers de Talca,Andrade,70,,normal,RSSSF
 1996-0061,Rangers de Talca,Andrade,15,,normal,RSSSF
 1996-0061,Colo Colo,Tapia,74,,normal,RSSSF
 1996-0062,Colo Colo,Tapia,37,,normal,RSSSF

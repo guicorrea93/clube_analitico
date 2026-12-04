@@ -9,6 +9,7 @@ from __future__ import annotations
 
 CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     ("arg2-01", 911): ("Atlético  Tucumán", "Atlético Tucumán", "espaço duplo no nome (o leitor cortava o visitante)"),
+    ("arg2-27", 177): ("[Jan 8, 1932]", "[Jan 8, 1928]", "erro de ano da página: o jogo é do fim da temporada de 1927, em 1928 (ARG2-004)"),
     ("arg2-04", 808): ("Huracán  (Buenos Aires)", "Huracán (Buenos Aires)", "espaço duplo no nome"),
     ("arg2-04", 860): ("Huracán  (Buenos Aires)", "Huracán (Buenos Aires)", "espaço duplo no nome"),
     ("arg2-76", 916): ("lp-lp", "awd  ", "derrota dada aos dois (\"awarded 0-1 to both teams\"): resultado especial do tribunal"),
