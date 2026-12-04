@@ -33,6 +33,7 @@ sys.path.insert(0, str(AQUI))
 sys.path.append(str(AQUI.parent / "gre-1"))   # fichas e seções da Wikipédia, no fim da busca
 sys.path.append(str(AQUI.parent / "cze-1"))   # leitor das páginas de temporada da RSSSF (mesmo formato)
 import clubes_cyp as clubes  # noqa: E402
+import casar_tabela  # noqa: E402
 import notas_wiki  # noqa: E402
 import rsssf_cze as rsssf  # noqa: E402
 import wiki_gre  # noqa: E402
@@ -56,7 +57,27 @@ ORDEM_FASES = {"Liga": 0, "Fase regular": 0, "Grupo do título": 4, "Grupo inter
 CORRIGE_OGOL: dict[str, tuple] = {}
 COMPLETA_FD: set = set()
 DECIDIDOS: dict[tuple, tuple] = {}
-NAO_REBAIXADOS: dict[tuple, str] = {}
+# ordem da RSSSF quando ela e a Wikipédia têm os mesmos números e a ordem difere: temporada -> motivo
+ORDEM_RSSSF = {
+    "1938/39": "ordem da RSSSF: Pezoporikos 4º e Çetinkaya 5º, com os mesmos 5 pontos; a média de gols, regra da época, "
+               "também põe o Pezoporikos na frente (0,75 a 0,67); a Wikipédia os inverte (CYP1-002)",
+}
+# saiu da liga sem cair (D-18; CYP1-004): retiradas (RSSSF: "No relegation" e "<clube> withdrew"), a saída dos
+# clubes turco-cipriotas em 1955 e fusões
+NAO_REBAIXADOS: dict[tuple, str] = {
+    ("1935/36", "EPA Larnaca"): "retirou-se da liga em 1936/37; não houve rebaixamento (RSSSF, cyp36)",
+    ("1936/37", "Anorthosis"): "retirou-se da liga em 1937/38; não houve rebaixamento (RSSSF, cyp37)",
+    ("1936/37", "Olympiakos Nicosia"): "retirou-se da liga em 1937/38; não houve rebaixamento (RSSSF, cyp37)",
+    ("1937/38", "Enosis Neon Trust"): "retirou-se da liga em 1938/39; não houve rebaixamento (RSSSF, cyp38)",
+    ("1938/39", "Aris Limassol"): "retirou-se da liga em 1939/40; não houve rebaixamento (RSSSF, cyp39)",
+    ("1939/40", "Pezoporikos Larnaca"): "retirou-se da liga em 1940/41; não houve rebaixamento (RSSSF, cyp40)",
+    ("1946/47", "Anorthosis"): "retirou-se da liga em 1947/48; não houve rebaixamento (RSSSF, cyp47)",
+    ("1946/47", "EPA Larnaca"): "retirou-se da liga em 1947/48; não houve rebaixamento (RSSSF, cyp47)",
+    ("1946/47", "Pezoporikos Larnaca"): "retirou-se da liga em 1947/48; não houve rebaixamento (RSSSF, cyp47)",
+    ("1954/55", "Çetinkaya"): "retirou-se em 1955/56 com os outros clubes turco-cipriotas; só o Aris caiu (RSSSF, cyp55)",
+    ("1993/94", "Pezoporikos Larnaca"): "fundiu-se com o EPA Larnaca e formou o AEK Larnaca em 1994",
+    ("1999/00", "APOP Paphos"): "fundiu-se com o Evagoras Paphos e formou o AEP Paphos em 2000",
+}
 EXPLICACOES: dict[str, list[str]] = {}
 # derrota para os dois: temporada -> [(mandante, visitante, fase, motivo)]
 DERROTA_DOIS = {"2008/09": [("APOEL", "Omonia", "Grupo do título",
@@ -500,16 +521,20 @@ def main() -> None:
         etapas, jogos = est["etapas"], est["jogos"]
         era_ogol = est["ogol"]
         unica = len(etapas) == 1
-        # tabela da RSSSF (a página da temporada) para conferir a da Wikipédia, casada pelos números
+        # tabela da RSSSF (a página da temporada) para conferir a da Wikipédia, casada pelo nome e, no que sobrar, pelos
+        # números; nunca pela posição (CYP1-001 a 003: em 1938/39 e 1959/60 a posição trocava os clubes)
         trs = tabela_rsssf(t)
         e0_ = max(etapas, key=lambda e: len(e["tb"]["ativos"]))
-        if trs and not e0_["rs"] and len(trs[0]) == len(e0_["tb"]["ativos"]):
-            iguais = sum(pub_rs(x)[1:6] == pub_wiki(y, pts)[1:6] for x, y in zip(trs[0], e0_["tb"]["ativos"]))
-            if iguais * 2 >= len(trs[0]):
-                e0_["rs"] = [dict(x, clube=y["clube"]) for x, y in zip(trs[0], e0_["tb"]["ativos"])]
-                e0_["fonte_rs"] = trs[1]
-            else:
-                ocorr[t].append(f"tabela da RSSSF sem casar pelos números com a da Wikipédia ({iguais} linhas iguais)")
+        if trs and not e0_["rs"]:
+            faltam = []
+            ok = casar_tabela.casar(trs[0], e0_["tb"]["ativos"],
+                                    lambda n: {clubes.esd(n)} if clubes.esd(n) else set(),
+                                    lambda x: pub_rs(x)[1:6], lambda y: pub_wiki(y, pts)[1:6], faltam)
+            if ok:
+                e0_["rs"], e0_["fonte_rs"] = ok, trs[1]
+            elif faltam:
+                ocorr[t].append(f"tabela da RSSSF sem casar com a da Wikipédia pelo nome nem pelos números (não conferida): "
+                                f"{', '.join(faltam)}")
         mz_w = defaultdict(list)
         pen_w = {}
         for b in W["blocos"]:
@@ -770,7 +795,8 @@ def main() -> None:
                 if x["ajuste"]:
                     ajuste[x["clube"]] = x["ajuste"]
             for x in e["rs"] or []:
-                nomes[x["clube"]][f"rsssf:{x['nome']}"].add(t)
+                if x.get("casado_por", "nome") in casar_tabela.APELIDO_OK:   # nome sem casar de fato não vira apelido
+                    nomes[x["clube"]][f"rsssf:{x['nome']}"].add(t)
             rot = f" ({e['grupo']})" if e["grupo"] else ""
             if e["sem_jogos"] or est["numeros"] == "publicados":
                 for x in tb["ativos"]:
@@ -822,6 +848,16 @@ def main() -> None:
                     fecha = outra and c not in {x[0] for x in erros[outra[0]]}
                     ocorr[t].append(f"tabela{rot} da {fonte} x jogos — {c} tabela {pub} jogos {meu}"
                                     + (f" (a tabela da {outra[0]} fecha com os jogos)" if fecha else ""))
+            # a tabela da RSSSF fecha com os jogos em mais clubes que a da Wikipédia: vale a ordem da RSSSF (CYP1-001: 1959/60,
+            # linhas trocadas na Wikipédia); ORDEM_RSSSF: empate nos erros, decidido pela regra da época (CYP1-002)
+            if (len(etapas) == 1 and "RSSSF" in erros and e["rs"]
+                    and (len(erros["RSSSF"]) < len(erros.get("Wikipédia", [])) or t in ORDEM_RSSSF)
+                    and [x["clube"] for x in e["rs"]] != [x["clube"] for x in tb["ativos"]]):
+                est["ordem"] = [x["clube"] for x in e["rs"]]
+                est["fonte_ordem"] = ("RSSSF (mesmos números; a regra da época confirma a ordem dela)" if t in ORDEM_RSSSF
+                                      else "RSSSF (fecha com os jogos melhor que a tabela da Wikipédia)")
+                ocorr[t].append(ORDEM_RSSSF.get(t) or "ordem da RSSSF: a tabela dela fecha com os jogos em mais clubes que a "
+                                                       "da Wikipédia")
             if not era_ogol and len(etapas) == 1:
                 for x in tb["ativos"]:
                     y = next((y for y in e["rs"] or [] if y["clube"] == x["clube"]), None)
@@ -900,6 +936,8 @@ def main() -> None:
                 obs.append("números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata")
             if notas_tb.get(c):
                 obs.append(notas_tb[c])
+            if (t, c) in NAO_REBAIXADOS:   # saiu da liga sem cair (D-18)
+                obs.append(f"não caiu: {NAO_REBAIXADOS[(t, c)]}")
             aj = (oficial[c] - p) if c in oficial else ajuste.get(c, 0) + b
             tab["classificacao_final"].append({
                 "temporada": t, "posicao": pos, "clube": clubes.exibicao(c), "jogos": j_, "vitorias": v_, "empates": e_,

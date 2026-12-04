@@ -24,11 +24,11 @@ Gerado por `python coleta/ned-1/importar.py`. Pacote em `data/coleta/ned-1/pacot
 | 1889/90 | RSSSF | 0 | 0 (0) | 0 | 0 | 0 / 0 | — | — |
 | 1890/91 | RSSSF | 5 | 0 (0) | 0 | 0 | 0 / 0 | HVV Den Haag | — |
 | 1891/92 | RSSSF | 5 | 0 (0) | 0 | 0 | 0 / 0 | RAP Amsterdam | — |
-| 1892/93 | RSSSF | 4 | 0 (0) | 0 | 0 | 0 / 0 | — | — |
+| 1892/93 | RSSSF | 4 | 0 (0) | 0 | 0 | 0 / 0 | Koninklijke HFC | — |
 | 1893/94 | RSSSF | 6 | 0 (0) | 0 | 0 | 0 / 0 | RAP Amsterdam | — |
 | 1894/95 | RSSSF | 6 | 0 (0) | 0 | 0 | 0 / 0 | Koninklijke HFC | — |
 | 1895/96 | RSSSF | 7 | 0 (0) | 0 | 0 | 0 / 0 | HVV Den Haag | — |
-| 1896/97 | RSSSF | 7 | 0 (0) | 0 | 0 | 0 / 0 | — | — |
+| 1896/97 | RSSSF | 7 | 0 (0) | 0 | 0 | 0 / 0 | RAP Amsterdam | — |
 | 1897/98 | RSSSF | 7 | 0 (0) | 0 | 0 | 0 / 0 | RAP Amsterdam | — |
 | 1898/99 | RSSSF | 7 | 0 (0) | 0 | 0 | 0 / 0 | RAP Amsterdam | — |
 | 1899/00 | RSSSF | 7 | 0 (0) | 0 | 0 | 0 / 0 | HVV Den Haag | — |

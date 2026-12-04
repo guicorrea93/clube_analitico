@@ -186,6 +186,31 @@ def tabellone(corpo: str) -> list[dict]:
     return res
 
 
+def partidas(corpo: str, ano_ini: int, ano_fim: int) -> list[dict]:
+    """Tabela simples de jogos das seções de final ("| Fortitudo || 2-0 || Puteolana || Roma, 4 giugno 1922"):
+    [{mandante, visitante, placar, data}]. Em 1921/22 (CCI) e 1923/24 as finais só estão assim (RC4-004)."""
+    i = corpo.find("{|")
+    if i < 0:
+        return []
+    res = []
+    for l in corpo[i:].split("\n"):
+        if not l.startswith("|") or l.startswith(("|-", "|}", "|colspan", "|+")):
+            continue
+        cels = _celulas(l)
+        if len(cels) < 3:
+            continue
+        p = _placar(cels[1])
+        m, v = limpar(cels[0]), limpar(cels[2])
+        if p and m and v:
+            txt = limpar(cels[3]) if len(cels) > 3 else ""
+            d = data_iso(txt, ano_ini, ano_fim)
+            ano = re.search(r"\b(19\d\d|18\d\d)\b", txt)
+            if d and ano:   # o ano escrito na célula vale (finais de julho e agosto, depois do fim da temporada)
+                d = f"{ano.group(1)}{d[4:]}"
+            res.append({"mandante": m, "visitante": v, "placar": p, "data": d})
+    return res
+
+
 def incontros(texto: str) -> list[dict]:
     """Fichas {{Incontro di club}}: data, fase, clubes, placar, estádio, cidade, público, árbitro, gols."""
     res = []

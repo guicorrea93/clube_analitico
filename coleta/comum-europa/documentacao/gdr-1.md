@@ -107,15 +107,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1953/54: Chemie Leipzig -1
 - 1953/54: Stahl Thale 1
 - 1961/62: Erzgebirge Aue -2
-- 1966/67: Wismut Gera -2
 - 1967/68: Vorwärts Frankfurt/Oder -2
-- 1967/68: Erzgebirge Aue -11
 - 1973/74: Stahl Riesa -2
-- 1990/91: BFC Dynamo 4
 
 ## 7. Correções e decisões (com o motivo)
 
 Registradas em `coleta/gdr-1/importar.py`; cada uma também aparece no relatório, na temporada.
+
+### Punições que nenhuma tabela usada traz (`PUNICOES`)
+
+- **1967/68 · Vorwärts Frankfurt/Oder:** Wikipédia alemã, DDR-Fußball-Oberliga 1967/68: "Abzug 2"
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 

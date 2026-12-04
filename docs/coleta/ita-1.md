@@ -4,7 +4,7 @@ Gerado por `python coleta/ita-1/importar.py`. Pacote em `data/coleta/ita-1/pacot
 
 **Edições:** 124: as 29 de antes da Serie A (1898 a 1928/29, com grupos regionais e finais; em 1921/22 dois campeonatos, FIGC e CCI) e a Serie A de 1929/30 a 2025/26 (1945/46 foi a Divisione Nazionale). Sem 1915/16 a 1918/19 (Primeira Guerra) e 1943/44 e 1944/45 (Segunda Guerra).
 
-**Total:** 34732 jogos, 94266 gols, 24598 gols com autor (ESPN; na era antiga, as fichas da Wikipédia it), 43962 cartões, 191 clubes.
+**Total:** 34780 jogos, 94426 gols, 24598 gols com autor (ESPN; na era antiga, as fichas da Wikipédia it), 43962 cartões, 191 clubes.
 
 **Era antiga (1898 a 1928/29):** Wikipédia em italiano, artigo de cada edição — classificação de cada grupo, Calendario (jogos com data e rodada) ou Tabellone (sem data) e fichas das finais (estádio, público, árbitro, gols). Campeão pelo albo d'oro oficial (1915 dado ao Genoa depois da guerra; 1927 revogado do Torino). Ver `coleta/ita-1/antigo.py`.
 
@@ -41,13 +41,13 @@ Gerado por `python coleta/ita-1/importar.py`. Pacote em `data/coleta/ita-1/pacot
 | 1913/14 | Wikipédia it | 45 | 376 (0) | 1580 | 1 | 6 / 0 | Casale | — |
 | 1914/15 | Wikipédia it | 50 | 321 (0) | 1363 | 0 | 12 / 2 | Genoa | — |
 | 1919/20 | Wikipédia it | 75 | 448 (0) | 1639 | 3 | 12 / 4 | Inter de Milão | — |
-| 1920/21 | Wikipédia it | 88 | 522 (0) | 1869 | 1 | 16 / 10 | Pro Vercelli | — |
-| 1921/22 (FIGC) | Wikipédia it | 46 | 214 (0) | 623 | 0 | 12 / 2 | Novese | — |
-| 1921/22 (CCI) | Wikipédia it | 58 | 438 (0) | 1458 | 0 | 5 / 4 | Pro Vercelli | — |
+| 1920/21 | Wikipédia it | 88 | 525 (0) | 1873 | 1 | 16 / 10 | Pro Vercelli | — |
+| 1921/22 (FIGC) | Wikipédia it | 46 | 220 (0) | 651 | 0 | 12 / 2 | Novese | — |
+| 1921/22 (CCI) | Wikipédia it | 58 | 446 (0) | 1482 | 0 | 5 / 4 | Pro Vercelli | — |
 | 1922/23 | Wikipédia it | 56 | 503 (0) | 1495 | 0 | 4 / 6 | Genoa | — |
-| 1923/24 | Wikipédia it | 47 | 383 (0) | 1124 | 0 | 6 / 2 | Genoa | — |
-| 1924/25 | Wikipédia it | 43 | 372 (0) | 1129 | 0 | 6 / 1 | Bologna | — |
-| 1925/26 | Wikipédia it | 44 | 373 (0) | 1459 | 0 | 5 / 2 | Juventus | — |
+| 1923/24 | Wikipédia it | 48 | 392 (0) | 1145 | 0 | 6 / 2 | Genoa | — |
+| 1924/25 | Wikipédia it | 45 | 383 (0) | 1160 | 0 | 6 / 1 | Bologna | — |
+| 1925/26 | Wikipédia it | 44 | 384 (0) | 1511 | 0 | 5 / 2 | Juventus | — |
 | 1926/27 | Wikipédia it | 20 | 210 (0) | 695 | 0 | 3 / 0 | — (revogado) | — |
 | 1927/28 | Wikipédia it | 22 | 276 (0) | 963 | 0 | 3 / 0 | Torino | — |
 | 1928/29 | Wikipédia it | 32 | 483 (0) | 1787 | 0 | 2 / 0 | Bologna | — |
@@ -163,11 +163,11 @@ Gerado por `python coleta/ita-1/importar.py`. Pacote em `data/coleta/ita-1/pacot
 
 ### 1901
 
-- sem ocorrências
+- vice: Genoa, o finalista derrotado (a ordem pelas fases dava Juventus)
 
 ### 1902
 
-- sem ocorrências
+- vice: Milan, o finalista derrotado (a ordem pelas fases dava FC Torinese)
 
 ### 1903
 
@@ -246,6 +246,7 @@ Gerado por `python coleta/ita-1/importar.py`. Pacote em `data/coleta/ita-1/pacot
 
 ### 1920/21
 
+- 5 jogos do artigo sem clube reconhecido (ficam de fora): Varese-N; Chiasso-N; Treviso-N; N-Modena; Viareggio-N
 - classificação do Torneio do Norte · Campeonatos regionais de qualificação · Seção lígure x jogos — Andrea Doria tabela [14, 9, 4, 1, 33, 9, 22] jogos [14, 9, 4, 1, 32, 9, 22]
 - classificação do Torneio do Norte · Campeonatos regionais de qualificação · Seção lígure x jogos — Spezia tabela [14, 6, 5, 3, 17, 9, 17] jogos [14, 6, 5, 3, 18, 9, 17]
 - classificação do Torneio do Norte · Campeonatos regionais de qualificação · Seção lígure x jogos — Spes Genova tabela [14, 5, 2, 7, 16, 27, 12] jogos [14, 5, 2, 7, 16, 26, 12]
@@ -281,10 +282,12 @@ Gerado por `python coleta/ita-1/importar.py`. Pacote em `data/coleta/ita-1/pacot
 - classificação do Grupos regionais de qualificação · Seção toscana x jogos — Pro Livorno tabela [10, 7, 1, 2, 20, 8, 15] jogos [10, 7, 1, 2, 22, 8, 15]
 - classificação do Grupos regionais de qualificação · Seção toscana x jogos — Libertas Firenze tabela [10, 5, 2, 3, 11, 15, 12] jogos [10, 5, 2, 3, 11, 16, 12]
 - classificação do Grupos regionais de qualificação · Seção toscana x jogos — Prato tabela [10, 1, 3, 6, 11, 18, 5] jogos [10, 1, 3, 6, 10, 18, 5]
+- vice: Sampierdarenese, o finalista derrotado (a ordem pelas fases dava SPAL)
 
 ### 1921/22 (CCI)
 
 - 9 jogos do calendário sem placar (não disputados): Libertas-Vigor; Messinese-Vigor; Libertas-Palermo; Messinese-Libertas; Messina-Vigor; Umberto I-Vigor; Libertas-Messina; Vigor-Palermo
+- 3 jogos do artigo sem clube reconhecido (ficam de fora): Nocerina-Cavese; Cavese-Nocerina; Roman-Audace
 - temporada com dois campeonatos, depois da cisão dos grandes clubes: o da CCI (Prima Divisione, Pro Vercelli) e o da FIGC (Prima Categoria, Novese); os dois títulos são oficiais
 - classificação do Liga Norte · Grupo B x jogos — Savona tabela [22, 9, 2, 11, 28, 33, 20] jogos [22, 8, 2, 12, 28, 36, 18]
 - classificação do Liga Norte · Grupo B x jogos — Brescia tabela [22, 6, 3, 13, 19, 33, 15] jogos [22, 7, 3, 12, 22, 33, 17]

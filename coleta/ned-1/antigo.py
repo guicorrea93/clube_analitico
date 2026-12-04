@@ -7,7 +7,7 @@ para as temporadas profissionais de 1954/55 e 1955/56) e a lista de campeões (n
   (sem data) ou, nas temporadas profissionais, os jogos datados; a tabela da RSSSF é conferida com os jogos.
 - 1888/89 a 1896/97 (só a liga do oeste) e as temporadas em que a página não tem a fase final em formato legível: o campeão
   oficial e a tabela publicada da Eerste Klasse, sem os jogos (pendência registrada).
-- 1944/45: sem campeonato (guerra). 1892/93: sem campeão declarado.
+- 1944/45: sem campeonato (guerra). 1892/93 e 1896/97: campeão pela decisão D-40 (CAMPEAO_DECISAO).
 
 Uso: montar(tab, nomes, ocorr) acrescenta edições, fases, partidas, classificação, tabelas publicadas e conferência ao `tab`
 do importador (importar.py chama no fim).
@@ -32,6 +32,15 @@ TABELA_PRO = re.compile(r"^\s*(\d+)\s+(\S.*?)\s+(\d+)\s+(\d+)-\s*(\d+)-\s*(\d+)\
 
 def temporada(a: int) -> str:
     return f"{a}/{str(a + 1)[-2:]}"
+
+
+# título que a RSSSF não dá e a decisão do Guilherme atribui (D-40, 04/12/2026; NED1-001): voetbalarchieven.nl e a lista de
+# campeões da Wikipédia (en); 1888/89 e 1889/90 seguem sem campeão
+CAMPEAO_DECISAO = {
+    1892: ("Koninklijke HFC", "título dado ao 1º da liga (D-40), como o voetbalarchieven.nl; a RSSSF não dá campeão"),
+    1896: ("RAP Amsterdam", "título dado ao RAP (D-40), como o voetbalarchieven.nl; a RSSSF não dá campeão (campeões de "
+                            "seção RAP e Vitesse)"),
+}
 
 
 def campeoes() -> dict[int, str | None]:
@@ -124,6 +133,7 @@ def tabela_eerste_klasse(arq: Path) -> list[dict]:
 def montar(tab: dict, nomes: dict, ocorr: dict) -> list[tuple]:
     """Acrescenta as temporadas antigas ao `tab`. Devolve as linhas do resumo do relatório."""
     camp = campeoes()
+    camp.update({a: c for a, (c, _) in CAMPEAO_DECISAO.items()})
     linhas = []
     for a in TEMPORADAS_ANTIGAS:
         T = temporada(a)
@@ -224,7 +234,8 @@ def montar(tab: dict, nomes: dict, ocorr: dict) -> list[tuple]:
         obs = "; ".join(x for x in (
             NAO_OFICIAIS.get(a, ""),
             ("campeões regionais: " + "; ".join(regionais)) if regionais else "",
-            "sem campeão declarado" if a in camp and camp[a] is None else "") if x) or None
+            "sem campeão declarado" if a in camp and camp[a] is None else "",
+            CAMPEAO_DECISAO[a][1] if a in CAMPEAO_DECISAO else "") if x) or None
         n = len(ordem)
         tab["edicoes"].append({"temporada": T, "ano_inicio": a, "ano_fim": a + 1, "nome_oficial": "Campeonato Holandês",
                                "num_clubes": n, "pontos_vitoria": 2,

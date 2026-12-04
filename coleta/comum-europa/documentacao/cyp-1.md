@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 13465; **gols:** 40239; **gols com autor:** 231 (1%); **cartões:** 0; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
 - **Clubes:** 46; **artilheiros:** 70 temporadas com artilheiro (83 linhas, com empates).
 - **Classificação final:** 86 temporadas; **rodada a rodada:** 25 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 1653 linhas, de 122 tabelas.
+- **Tabelas publicadas guardadas para conferência:** 1658 linhas, de 123 tabelas.
 - **Observação da competição:** Os 86 títulos que a federação (CFA) reconhece, desde 1934/35 (A' Katigoria). Não inclui os campeonatos não oficiais de 1931/32 a 1933/34 nem as temporadas sem campeão (1941/42 a 1943/44, 1958/59, 1963/64 e 2019/20). De 1967/68 a 1973/74, o campeão também jogou o Campeonato Grego (competição gre-1).
 
 ## 2. Fontes e regras
@@ -25,7 +25,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF, Wikipédia): 126 tabelas fecham com os jogos e 38 divergem (divergência sempre explicada no relatório).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF, Wikipédia): 126 tabelas fecham com os jogos e 39 divergem (divergência sempre explicada no relatório).
 - Temporadas em que nenhuma tabela publicada fecha: 1935/36, 1936/37, 1937/38, 1938/39, 1940/41, 1944/45, 1947/48, 1948/49, 1952/53, 1954/55, 1955/56, 1956/57, 1957/58, 1959/60, 1965/66, 1966/67, 1977/78, 1978/79, 1979/80, 1980/81, 1982/83, 1983/84, 1985/86, 1986/87.
 - Temporadas com alguma tabela divergente: 1935/36, 1936/37, 1937/38, 1938/39, 1940/41, 1944/45, 1947/48, 1948/49, 1952/53, 1954/55, 1955/56, 1956/57, 1957/58, 1959/60, 1965/66, 1966/67, 1977/78, 1978/79, 1979/80, 1980/81, 1982/83, 1983/84, 1985/86, 1986/87.
 - Temporadas com número de jogos diferente do turno e returno completo: nenhuma.
@@ -167,7 +167,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Aris Limassol: 1
 - Pafos FC: 1
 
-**Rebaixamentos:** 146 no total; quem mais caiu: Aris Limassol (15), APOP Paphos (9), Evagoras Paphos (8), Alki Larnaca (8), Olympiakos Nicosia (7).
+**Rebaixamentos:** 134 no total; quem mais caiu: Aris Limassol (14), APOP Paphos (8), Evagoras Paphos (8), Alki Larnaca (8), Nea Salamina (7).
 
 **Punições em pontos:**
 
@@ -196,7 +196,24 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/cyp-1/importar.py`; cada uma também aparece no relatório, na temporada.
 
-- nenhuma
+### Fora da temporada seguinte sem ter sido rebaixado (`NAO_REBAIXADOS`)
+
+- **1935/36 · EPA Larnaca:** retirou-se da liga em 1936/37; não houve rebaixamento (RSSSF, cyp36)
+- **1936/37 · Anorthosis:** retirou-se da liga em 1937/38; não houve rebaixamento (RSSSF, cyp37)
+- **1936/37 · Olympiakos Nicosia:** retirou-se da liga em 1937/38; não houve rebaixamento (RSSSF, cyp37)
+- **1937/38 · Enosis Neon Trust:** retirou-se da liga em 1938/39; não houve rebaixamento (RSSSF, cyp38)
+- **1938/39 · Aris Limassol:** retirou-se da liga em 1939/40; não houve rebaixamento (RSSSF, cyp39)
+- **1939/40 · Pezoporikos Larnaca:** retirou-se da liga em 1940/41; não houve rebaixamento (RSSSF, cyp40)
+- **1946/47 · Anorthosis:** retirou-se da liga em 1947/48; não houve rebaixamento (RSSSF, cyp47)
+- **1946/47 · EPA Larnaca:** retirou-se da liga em 1947/48; não houve rebaixamento (RSSSF, cyp47)
+- **1946/47 · Pezoporikos Larnaca:** retirou-se da liga em 1947/48; não houve rebaixamento (RSSSF, cyp47)
+- **1954/55 · Çetinkaya:** retirou-se em 1955/56 com os outros clubes turco-cipriotas; só o Aris caiu (RSSSF, cyp55)
+- **1993/94 · Pezoporikos Larnaca:** fundiu-se com o EPA Larnaca e formou o AEK Larnaca em 1994
+- **1999/00 · APOP Paphos:** fundiu-se com o Evagoras Paphos e formou o AEP Paphos em 2000
+
+### Temporadas com a ordem oficial da RSSSF (`ORDEM_RSSSF`)
+
+- **1938/39:** ordem da RSSSF: Pezoporikos 4º e Çetinkaya 5º, com os mesmos 5 pontos; a média de gols, regra da época, também põe o Pezoporikos na frente (0,75 a 0,67); a Wikipédia os inverte (CYP1-002)
 
 ## 8. O que não deu para coletar
 

@@ -209,7 +209,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Luzern: 1
 - Thun: 1
 
-**Rebaixamentos:** 79 no total; quem mais caiu: Luzern (4), Neuchâtel Xamax (4), St. Gallen (4), Aarau (4), Zürich (3).
+**Rebaixamentos:** 187 no total; quem mais caiu: Luzern (11), La Chaux-de-Fonds (8), Winterthur (8), St. Gallen (8), Neuchâtel Xamax (7).
 
 **Punições em pontos:**
 

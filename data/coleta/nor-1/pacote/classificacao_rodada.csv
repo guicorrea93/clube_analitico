@@ -4220,7 +4220,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1980,1,Moss,7,1,1,0,1,0,1,1,meio
 1980,1,Rosenborg,8,1,1,0,1,0,1,1,meio
 1980,1,Skeid,9,1,1,0,1,0,1,1,meio
-1980,1,Viking,10,1,1,0,1,0,1,1,meio
+1980,1,Viking,10,1,1,0,1,0,1,1,rebaixamento
 1980,1,Lyn,11,0,1,0,0,1,4,6,rebaixamento
 1980,1,Bodø/Glimt,12,0,1,0,0,1,0,6,rebaixamento
 1980,2,Start,1,4,2,2,0,0,8,0,titulo
@@ -4232,7 +4232,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1980,2,Lillestrøm,7,2,2,1,0,1,6,7,meio
 1980,2,Molde,8,1,2,0,1,1,2,4,meio
 1980,2,Viking,9,1,2,0,1,1,1,4,meio
-1980,2,Fredrikstad,10,1,2,0,1,1,4,8,meio
+1980,2,Fredrikstad,10,1,2,0,1,1,4,8,rebaixamento
 1980,2,Lyn,11,0,2,0,0,2,4,8,rebaixamento
 1980,2,Bodø/Glimt,12,0,2,0,0,2,0,8,rebaixamento
 1980,3,Start,1,5,3,2,1,0,9,1,titulo
@@ -4244,7 +4244,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1980,3,Lillestrøm,7,3,3,1,1,1,7,8,meio
 1980,3,Molde,8,2,3,0,2,1,3,5,meio
 1980,3,Viking,9,2,3,0,2,1,2,5,meio
-1980,3,Fredrikstad,10,2,3,0,2,1,5,9,meio
+1980,3,Fredrikstad,10,2,3,0,2,1,5,9,rebaixamento
 1980,3,Lyn,11,1,3,0,1,2,4,8,rebaixamento
 1980,3,Bodø/Glimt,12,1,3,0,1,2,1,9,rebaixamento
 1980,4,Start,1,7,4,3,1,0,11,2,titulo
@@ -4256,7 +4256,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1980,4,Lillestrøm,7,4,4,1,2,1,8,9,meio
 1980,4,Viking,8,4,4,1,2,1,3,5,meio
 1980,4,Lyn,9,3,4,1,1,2,6,9,meio
-1980,4,Molde,10,2,4,0,2,2,4,7,meio
+1980,4,Molde,10,2,4,0,2,2,4,7,rebaixamento
 1980,4,Fredrikstad,11,2,4,0,2,2,6,11,rebaixamento
 1980,4,Bodø/Glimt,12,1,4,0,1,3,1,10,rebaixamento
 1980,5,Bryne,1,8,5,3,2,0,11,3,titulo
@@ -4268,7 +4268,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1980,5,Skeid,7,5,5,1,3,1,3,2,meio
 1980,5,Viking,8,5,5,1,3,1,3,5,meio
 1980,5,Lyn,9,4,5,1,2,2,6,9,meio
-1980,5,Molde,10,3,5,0,3,2,4,7,meio
+1980,5,Molde,10,3,5,0,3,2,4,7,rebaixamento
 1980,5,Fredrikstad,11,2,5,0,2,3,6,15,rebaixamento
 1980,5,Bodø/Glimt,12,2,5,0,2,3,1,10,rebaixamento
 1980,6,Bryne,1,10,6,4,2,0,12,3,titulo
@@ -4280,7 +4280,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1980,6,Vålerenga,7,5,6,1,3,2,6,6,meio
 1980,6,Skeid,8,5,6,1,3,2,3,4,meio
 1980,6,Viking,9,5,6,1,3,2,3,6,meio
-1980,6,Molde,10,4,6,0,4,2,5,8,meio
+1980,6,Molde,10,4,6,0,4,2,5,8,rebaixamento
 1980,6,Fredrikstad,11,3,6,0,3,3,7,16,rebaixamento
 1980,6,Bodø/Glimt,12,2,6,0,2,4,2,13,rebaixamento
 1980,7,Start,1,11,7,5,1,1,17,5,titulo
@@ -4292,7 +4292,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1980,7,Vålerenga,7,7,7,2,3,2,7,6,meio
 1980,7,Lyn,8,6,7,2,2,3,7,13,meio
 1980,7,Skeid,9,5,7,1,3,3,4,7,meio
-1980,7,Fredrikstad,10,5,7,1,3,3,8,16,meio
+1980,7,Fredrikstad,10,5,7,1,3,3,8,16,rebaixamento
 1980,7,Molde,11,4,7,0,4,3,5,12,rebaixamento
 1980,7,Bodø/Glimt,12,4,7,1,2,4,3,13,rebaixamento
 1980,8,Bryne,1,12,8,5,2,1,15,5,titulo
@@ -4304,7 +4304,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1980,8,Viking,7,7,8,2,3,3,7,10,meio
 1980,8,Fredrikstad,8,7,8,2,3,3,12,19,meio
 1980,8,Skeid,9,6,8,1,4,3,6,9,meio
-1980,8,Molde,10,6,8,1,4,3,8,13,meio
+1980,8,Molde,10,6,8,1,4,3,8,13,rebaixamento
 1980,8,Lyn,11,6,8,2,2,4,8,15,rebaixamento
 1980,8,Bodø/Glimt,12,6,8,2,2,4,5,14,rebaixamento
 1980,9,Bryne,1,14,9,6,2,1,17,6,titulo
@@ -4316,7 +4316,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1980,9,Vålerenga,7,8,9,2,4,3,10,11,meio
 1980,9,Skeid,8,8,9,2,4,3,8,9,meio
 1980,9,Molde,9,8,9,2,4,3,13,15,meio
-1980,9,Fredrikstad,10,7,9,2,3,4,12,21,meio
+1980,9,Fredrikstad,10,7,9,2,3,4,12,21,rebaixamento
 1980,9,Lyn,11,6,9,2,2,5,9,18,rebaixamento
 1980,9,Bodø/Glimt,12,6,9,2,2,5,6,16,rebaixamento
 1980,10,Bryne,1,16,10,7,2,1,20,7,titulo
@@ -4328,7 +4328,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1980,10,Molde,7,8,10,2,4,4,16,19,meio
 1980,10,Vålerenga,8,8,10,2,4,4,11,14,meio
 1980,10,Skeid,9,8,10,2,4,4,9,12,meio
-1980,10,Fredrikstad,10,8,10,2,4,4,15,24,meio
+1980,10,Fredrikstad,10,8,10,2,4,4,15,24,rebaixamento
 1980,10,Bodø/Glimt,11,8,10,3,2,5,10,19,rebaixamento
 1980,10,Lyn,12,6,10,2,2,6,10,21,rebaixamento
 1980,11,Bryne,1,16,11,7,2,2,21,10,titulo
@@ -4340,7 +4340,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1980,11,Vålerenga,7,10,11,3,4,4,15,15,meio
 1980,11,Fredrikstad,8,10,11,3,4,4,16,24,meio
 1980,11,Molde,9,8,11,2,4,5,17,21,meio
-1980,11,Skeid,10,8,11,2,4,5,10,16,meio
+1980,11,Skeid,10,8,11,2,4,5,10,16,rebaixamento
 1980,11,Lyn,11,8,11,3,2,6,12,22,rebaixamento
 1980,11,Bodø/Glimt,12,8,11,3,2,6,10,20,rebaixamento
 1980,12,Bryne,1,18,12,8,2,2,23,11,titulo
@@ -4352,7 +4352,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1980,12,Vålerenga,7,11,12,3,5,4,17,17,meio
 1980,12,Fredrikstad,8,11,12,3,5,4,18,26,meio
 1980,12,Lyn,9,10,12,4,2,6,14,23,meio
-1980,12,Molde,10,8,12,2,4,6,18,23,meio
+1980,12,Molde,10,8,12,2,4,6,18,23,rebaixamento
 1980,12,Skeid,11,8,12,2,4,6,11,20,rebaixamento
 1980,12,Bodø/Glimt,12,8,12,3,2,7,10,21,rebaixamento
 1980,13,Start,1,18,13,8,2,3,29,11,titulo
@@ -4364,7 +4364,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1980,13,Viking,7,13,13,5,3,5,15,16,meio
 1980,13,Fredrikstad,8,11,13,3,5,5,20,29,meio
 1980,13,Skeid,9,10,13,3,4,6,12,20,meio
-1980,13,Lyn,10,10,13,4,2,7,14,28,meio
+1980,13,Lyn,10,10,13,4,2,7,14,28,rebaixamento
 1980,13,Molde,11,9,13,2,5,6,19,24,rebaixamento
 1980,13,Bodø/Glimt,12,8,13,3,2,8,10,22,rebaixamento
 1980,14,Start,1,19,14,8,3,3,31,13,titulo
@@ -4376,7 +4376,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1980,14,Vålerenga,7,13,14,4,5,5,19,19,meio
 1980,14,Fredrikstad,8,13,14,4,5,5,23,30,meio
 1980,14,Molde,9,11,14,3,5,6,22,25,meio
-1980,14,Skeid,10,11,14,3,5,6,13,21,meio
+1980,14,Skeid,10,11,14,3,5,6,13,21,rebaixamento
 1980,14,Lyn,11,11,14,4,3,7,15,29,rebaixamento
 1980,14,Bodø/Glimt,12,8,14,3,2,9,11,25,rebaixamento
 1980,15,Start,1,19,15,8,3,4,31,14,titulo
@@ -4388,7 +4388,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1980,15,Vålerenga,7,15,15,5,5,5,22,19,meio
 1980,15,Molde,8,13,15,4,5,6,23,25,meio
 1980,15,Skeid,9,13,15,4,5,6,16,23,meio
-1980,15,Fredrikstad,10,13,15,4,5,6,23,32,meio
+1980,15,Fredrikstad,10,13,15,4,5,6,23,32,rebaixamento
 1980,15,Lyn,11,13,15,5,3,7,17,29,rebaixamento
 1980,15,Bodø/Glimt,12,8,15,3,2,10,11,28,rebaixamento
 1980,16,Bryne,1,21,16,9,3,4,28,17,titulo
@@ -4400,7 +4400,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1980,16,Vålerenga,7,15,16,5,5,6,22,20,meio
 1980,16,Molde,8,15,16,5,5,6,25,26,meio
 1980,16,Skeid,9,13,16,4,5,7,17,25,meio
-1980,16,Fredrikstad,10,13,16,4,5,7,23,33,meio
+1980,16,Fredrikstad,10,13,16,4,5,7,23,33,rebaixamento
 1980,16,Lyn,11,13,16,5,3,8,18,35,rebaixamento
 1980,16,Bodø/Glimt,12,10,16,4,2,10,12,28,rebaixamento
 1980,17,Start,1,21,17,9,3,5,34,19,titulo
@@ -4412,7 +4412,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1980,17,Vålerenga,7,15,17,5,5,7,22,22,meio
 1980,17,Molde,8,15,17,5,5,7,27,31,meio
 1980,17,Fredrikstad,9,15,17,5,5,7,28,35,meio
-1980,17,Lyn,10,15,17,6,3,8,20,35,meio
+1980,17,Lyn,10,15,17,6,3,8,20,35,rebaixamento
 1980,17,Skeid,11,14,17,4,6,7,18,26,rebaixamento
 1980,17,Bodø/Glimt,12,10,17,4,2,11,12,30,rebaixamento
 1980,18,Start,1,23,18,10,3,5,38,19,titulo
@@ -4424,7 +4424,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1980,18,Fredrikstad,7,17,18,6,5,7,30,36,meio
 1980,18,Vålerenga,8,16,18,5,6,7,22,22,meio
 1980,18,Molde,9,15,18,5,5,8,27,35,meio
-1980,18,Lyn,10,15,18,6,3,9,23,39,meio
+1980,18,Lyn,10,15,18,6,3,9,23,39,rebaixamento
 1980,18,Skeid,11,14,18,4,6,8,18,30,rebaixamento
 1980,18,Bodø/Glimt,12,10,18,4,2,12,12,31,rebaixamento
 1980,19,Start,1,25,19,11,3,5,41,20,titulo
@@ -4436,7 +4436,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1980,19,Vålerenga,7,17,19,5,7,7,23,23,meio
 1980,19,Fredrikstad,8,17,19,6,5,8,31,39,meio
 1980,19,Molde,9,16,19,5,6,8,28,36,meio
-1980,19,Lyn,10,15,19,6,3,10,23,40,meio
+1980,19,Lyn,10,15,19,6,3,10,23,40,rebaixamento
 1980,19,Skeid,11,14,19,4,6,9,18,34,rebaixamento
 1980,19,Bodø/Glimt,12,12,19,5,2,12,13,31,rebaixamento
 1980,20,Start,1,27,20,12,3,5,47,21,titulo
@@ -4448,7 +4448,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1980,20,Fredrikstad,7,19,20,7,5,8,33,39,meio
 1980,20,Vålerenga,8,17,20,5,7,8,23,24,meio
 1980,20,Lyn,9,17,20,7,3,10,25,41,meio
-1980,20,Molde,10,16,20,5,6,9,28,38,meio
+1980,20,Molde,10,16,20,5,6,9,28,38,rebaixamento
 1980,20,Skeid,11,14,20,4,6,10,18,36,rebaixamento
 1980,20,Bodø/Glimt,12,12,20,5,2,13,13,38,rebaixamento
 1980,21,Start,1,27,21,12,3,6,48,23,titulo
@@ -4460,7 +4460,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1980,21,Fredrikstad,7,21,21,8,5,8,34,39,meio
 1980,21,Vålerenga,8,19,21,6,7,8,25,25,meio
 1980,21,Molde,9,18,21,6,6,9,30,38,meio
-1980,21,Lyn,10,17,21,7,3,11,25,43,meio
+1980,21,Lyn,10,17,21,7,3,11,25,43,rebaixamento
 1980,21,Skeid,11,15,21,4,7,10,20,38,rebaixamento
 1980,21,Bodø/Glimt,12,12,21,5,2,14,13,40,rebaixamento
 1980,22,Start,1,29,22,13,3,6,52,26,titulo
@@ -4472,7 +4472,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1980,22,Fredrikstad,7,23,22,9,5,8,35,39,meio
 1980,22,Vålerenga,8,20,22,6,8,8,26,26,meio
 1980,22,Lyn,9,19,22,8,3,11,26,43,meio
-1980,22,Molde,10,18,22,6,6,10,30,39,meio
+1980,22,Molde,10,18,22,6,6,10,30,39,rebaixamento
 1980,22,Skeid,11,16,22,4,8,10,21,39,rebaixamento
 1980,22,Bodø/Glimt,12,12,22,5,2,15,13,43,rebaixamento
 1981,1,Vålerenga,1,2,1,1,0,0,3,0,titulo
@@ -5014,7 +5014,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1983,1,Brann,9,0,1,0,0,1,0,2,meio
 1983,1,Viking,10,0,1,0,0,1,0,2,rebaixamento
 1983,1,Rosenborg,11,0,1,0,0,1,0,3,rebaixamento
-1983,1,Mjøndalen,12,0,1,0,0,1,1,5,meio
+1983,1,Mjøndalen,12,0,1,0,0,1,1,5,rebaixamento
 1983,2,Bryne,1,4,2,2,0,0,7,1,titulo
 1983,2,Vålerenga,2,3,2,1,1,0,3,0,meio
 1983,2,Lillestrøm,3,3,2,1,1,0,5,3,meio
@@ -5026,7 +5026,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1983,2,HamKam,9,1,2,0,1,1,0,2,meio
 1983,2,Viking,10,1,2,0,1,1,0,2,rebaixamento
 1983,2,Rosenborg,11,1,2,0,1,1,3,6,rebaixamento
-1983,2,Brann,12,0,2,0,0,2,0,5,meio
+1983,2,Brann,12,0,2,0,0,2,0,5,rebaixamento
 1983,3,Moss,1,5,3,2,1,0,5,2,titulo
 1983,3,Bryne,2,4,3,2,0,1,7,2,meio
 1983,3,Vålerenga,3,4,3,1,2,0,3,0,meio
@@ -5038,7 +5038,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1983,3,Kongsvinger,9,2,3,0,2,1,6,7,meio
 1983,3,Mjøndalen,10,2,3,1,0,2,4,6,rebaixamento
 1983,3,Brann,11,2,3,1,0,2,2,6,rebaixamento
-1983,3,HamKam,12,1,3,0,1,2,1,4,meio
+1983,3,HamKam,12,1,3,0,1,2,1,4,rebaixamento
 1983,4,Moss,1,7,4,3,1,0,6,2,titulo
 1983,4,Vålerenga,2,6,4,2,2,0,5,0,meio
 1983,4,Rosenborg,3,5,4,2,1,1,8,7,meio
@@ -5050,7 +5050,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1983,4,Viking,9,3,4,1,1,2,3,5,meio
 1983,4,Brann,10,3,4,1,1,2,4,8,rebaixamento
 1983,4,Mjøndalen,11,2,4,1,0,3,4,8,rebaixamento
-1983,4,HamKam,12,1,4,0,1,3,1,5,meio
+1983,4,HamKam,12,1,4,0,1,3,1,5,rebaixamento
 1983,5,Vålerenga,1,8,5,3,2,0,10,0,titulo
 1983,5,Moss,2,8,5,3,2,0,7,3,meio
 1983,5,Lillestrøm,3,6,5,2,2,1,9,8,meio
@@ -5062,7 +5062,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1983,5,Mjøndalen,9,4,5,2,0,3,6,8,meio
 1983,5,Viking,10,4,5,1,2,2,5,7,rebaixamento
 1983,5,Brann,11,4,5,1,2,2,4,8,rebaixamento
-1983,5,HamKam,12,1,5,0,1,4,1,10,meio
+1983,5,HamKam,12,1,5,0,1,4,1,10,rebaixamento
 1983,6,Vålerenga,1,8,6,3,2,1,10,2,titulo
 1983,6,Lillestrøm,2,8,6,3,2,1,12,9,meio
 1983,6,Moss,3,8,6,3,2,1,9,6,meio
@@ -5074,7 +5074,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1983,6,Mjøndalen,9,5,6,2,1,3,6,8,meio
 1983,6,Kongsvinger,10,4,6,1,2,3,13,13,rebaixamento
 1983,6,Brann,11,4,6,1,2,3,5,11,rebaixamento
-1983,6,HamKam,12,3,6,1,1,4,3,11,meio
+1983,6,HamKam,12,3,6,1,1,4,3,11,rebaixamento
 1983,7,Vålerenga,1,10,7,4,2,1,11,2,titulo
 1983,7,Lillestrøm,2,9,7,3,3,1,13,10,meio
 1983,7,Moss,3,9,7,3,3,1,10,7,meio
@@ -5086,7 +5086,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1983,7,Kongsvinger,9,6,7,2,2,3,15,14,meio
 1983,7,Viking,10,6,7,2,2,3,8,10,rebaixamento
 1983,7,Brann,11,5,7,1,3,3,6,12,rebaixamento
-1983,7,HamKam,12,3,7,1,1,5,3,15,meio
+1983,7,HamKam,12,3,7,1,1,5,3,15,rebaixamento
 1983,8,Vålerenga,1,11,8,4,3,1,12,3,titulo
 1983,8,Lillestrøm,2,11,8,4,3,1,17,10,meio
 1983,8,Bryne,3,9,8,4,1,3,13,9,meio
@@ -5098,7 +5098,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1983,8,Mjøndalen,9,7,8,3,1,4,8,14,meio
 1983,8,Kongsvinger,10,6,8,2,2,4,17,17,rebaixamento
 1983,8,Brann,11,6,8,1,4,3,7,13,rebaixamento
-1983,8,HamKam,12,3,8,1,1,6,5,18,meio
+1983,8,HamKam,12,3,8,1,1,6,5,18,rebaixamento
 1983,9,Vålerenga,1,13,9,5,3,1,16,5,titulo
 1983,9,Lillestrøm,2,12,9,4,4,1,19,12,meio
 1983,9,Start,3,11,9,4,3,2,22,13,meio
@@ -5110,7 +5110,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1983,9,Kongsvinger,9,8,9,3,2,4,22,18,meio
 1983,9,Mjøndalen,10,8,9,3,2,4,10,16,rebaixamento
 1983,9,Brann,11,6,9,1,4,4,8,18,rebaixamento
-1983,9,HamKam,12,3,9,1,1,7,5,24,meio
+1983,9,HamKam,12,3,9,1,1,7,5,24,rebaixamento
 1983,10,Vålerenga,1,15,10,6,3,1,19,6,titulo
 1983,10,Start,2,13,10,5,3,2,24,14,meio
 1983,10,Lillestrøm,3,12,10,4,4,2,20,15,meio
@@ -5122,7 +5122,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1983,10,Mjøndalen,9,9,10,3,3,4,11,17,meio
 1983,10,Kongsvinger,10,8,10,3,2,5,24,21,rebaixamento
 1983,10,Brann,11,7,10,1,5,4,8,18,rebaixamento
-1983,10,HamKam,12,4,10,1,2,7,6,25,meio
+1983,10,HamKam,12,4,10,1,2,7,6,25,rebaixamento
 1983,11,Vålerenga,1,17,11,7,3,1,22,6,titulo
 1983,11,Bryne,2,14,11,6,2,3,19,12,meio
 1983,11,Lillestrøm,3,14,11,5,4,2,21,15,meio
@@ -5134,7 +5134,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1983,11,Mjøndalen,9,10,11,3,4,4,11,17,meio
 1983,11,Kongsvinger,10,8,11,3,2,6,24,24,rebaixamento
 1983,11,Brann,11,7,11,1,5,5,8,20,rebaixamento
-1983,11,HamKam,12,4,11,1,2,8,6,26,meio
+1983,11,HamKam,12,4,11,1,2,8,6,26,rebaixamento
 1983,12,Vålerenga,1,19,12,8,3,1,25,8,titulo
 1983,12,Bryne,2,16,12,7,2,3,22,12,meio
 1983,12,Start,3,15,12,6,3,3,25,16,meio
@@ -5146,7 +5146,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1983,12,Mjøndalen,9,10,12,3,4,5,11,20,meio
 1983,12,Kongsvinger,10,9,12,3,3,6,25,25,rebaixamento
 1983,12,Brann,11,7,12,1,5,6,8,21,rebaixamento
-1983,12,HamKam,12,4,12,1,2,9,6,31,meio
+1983,12,HamKam,12,4,12,1,2,9,6,31,rebaixamento
 1983,13,Vålerenga,1,21,13,9,3,1,26,8,titulo
 1983,13,Bryne,2,17,13,7,3,3,23,13,meio
 1983,13,Lillestrøm,3,17,13,6,5,2,25,16,meio
@@ -5158,7 +5158,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1983,13,Rosenborg,9,11,13,3,5,5,23,24,meio
 1983,13,Mjøndalen,10,10,13,3,4,6,11,21,rebaixamento
 1983,13,Brann,11,9,13,2,5,6,9,21,rebaixamento
-1983,13,HamKam,12,5,13,1,3,9,7,32,meio
+1983,13,HamKam,12,5,13,1,3,9,7,32,rebaixamento
 1983,14,Vålerenga,1,22,14,9,4,1,28,10,titulo
 1983,14,Lillestrøm,2,19,14,7,5,2,28,17,meio
 1983,14,Bryne,3,17,14,7,3,4,23,16,meio
@@ -5170,7 +5170,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1983,14,Rosenborg,9,11,14,3,5,6,24,27,meio
 1983,14,Mjøndalen,10,11,14,3,5,6,11,21,rebaixamento
 1983,14,Brann,11,9,14,2,5,7,9,23,rebaixamento
-1983,14,HamKam,12,7,14,2,3,9,9,32,meio
+1983,14,HamKam,12,7,14,2,3,9,9,32,rebaixamento
 1983,15,Vålerenga,1,24,15,10,4,1,29,10,titulo
 1983,15,Lillestrøm,2,21,15,8,5,2,30,18,meio
 1983,15,Bryne,3,17,15,7,3,5,24,18,meio
@@ -5182,7 +5182,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1983,15,Rosenborg,9,12,15,3,6,6,25,28,meio
 1983,15,Mjøndalen,10,11,15,3,5,7,11,22,rebaixamento
 1983,15,Brann,11,10,15,2,6,7,9,23,rebaixamento
-1983,15,HamKam,12,8,15,2,4,9,9,32,meio
+1983,15,HamKam,12,8,15,2,4,9,9,32,rebaixamento
 1983,16,Vålerenga,1,26,16,11,4,1,32,11,titulo
 1983,16,Lillestrøm,2,22,16,8,6,2,31,19,meio
 1983,16,Moss,3,18,16,6,6,4,23,22,meio
@@ -5194,7 +5194,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1983,16,Rosenborg,9,13,16,3,7,6,26,29,meio
 1983,16,Mjøndalen,10,12,16,3,6,7,11,22,rebaixamento
 1983,16,Brann,11,12,16,3,6,7,11,23,rebaixamento
-1983,16,HamKam,12,8,16,2,4,10,10,35,meio
+1983,16,HamKam,12,8,16,2,4,10,10,35,rebaixamento
 1983,17,Vålerenga,1,28,17,12,4,1,35,11,titulo
 1983,17,Lillestrøm,2,22,17,8,6,3,31,23,meio
 1983,17,Moss,3,19,17,6,7,4,25,24,meio
@@ -5206,7 +5206,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1983,17,Brann,9,14,17,4,6,7,15,23,meio
 1983,17,Mjøndalen,10,14,17,4,6,7,13,23,rebaixamento
 1983,17,Rosenborg,11,13,17,3,7,7,27,31,rebaixamento
-1983,17,HamKam,12,10,17,3,4,10,13,35,meio
+1983,17,HamKam,12,10,17,3,4,10,13,35,rebaixamento
 1983,18,Vålerenga,1,29,18,12,5,1,35,11,titulo
 1983,18,Lillestrøm,2,22,18,8,6,4,32,27,meio
 1983,18,Moss,3,21,18,7,7,4,27,24,meio
@@ -5218,7 +5218,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1983,18,Rosenborg,9,15,18,4,7,7,29,31,meio
 1983,18,Mjøndalen,10,15,18,4,7,7,13,23,rebaixamento
 1983,18,Brann,11,14,18,4,6,8,15,25,rebaixamento
-1983,18,HamKam,12,10,18,3,4,11,13,37,meio
+1983,18,HamKam,12,10,18,3,4,11,13,37,rebaixamento
 1983,19,Vålerenga,1,29,19,12,5,2,37,15,titulo
 1983,19,Lillestrøm,2,23,19,8,7,4,33,28,meio
 1983,19,Start,3,22,19,8,6,5,39,25,meio
@@ -5230,7 +5230,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1983,19,Brann,9,16,19,5,6,8,19,27,meio
 1983,19,Rosenborg,10,15,19,4,7,8,31,36,rebaixamento
 1983,19,Mjøndalen,11,15,19,4,7,8,13,27,rebaixamento
-1983,19,HamKam,12,10,19,3,4,12,14,41,meio
+1983,19,HamKam,12,10,19,3,4,12,14,41,rebaixamento
 1983,20,Vålerenga,1,29,20,12,5,3,38,17,titulo
 1983,20,Lillestrøm,2,25,20,9,7,4,36,28,meio
 1983,20,Start,3,24,20,9,6,5,41,25,meio
@@ -5242,7 +5242,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1983,20,Rosenborg,9,17,20,5,7,8,36,37,meio
 1983,20,Kongsvinger,10,17,20,6,5,9,38,41,rebaixamento
 1983,20,Mjøndalen,11,15,20,4,7,9,13,30,rebaixamento
-1983,20,HamKam,12,10,20,3,4,13,14,43,meio
+1983,20,HamKam,12,10,20,3,4,13,14,43,rebaixamento
 1983,21,Vålerenga,1,30,21,12,6,3,38,17,titulo
 1983,21,Start,2,26,21,10,6,5,45,25,meio
 1983,21,Lillestrøm,3,26,21,9,8,4,36,28,meio
@@ -5254,7 +5254,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1983,21,Rosenborg,9,19,21,6,7,8,39,38,meio
 1983,21,Brann,10,18,21,6,6,9,22,30,rebaixamento
 1983,21,Mjøndalen,11,17,21,5,7,9,16,31,rebaixamento
-1983,21,HamKam,12,10,21,3,4,14,15,46,meio
+1983,21,HamKam,12,10,21,3,4,14,15,46,rebaixamento
 1983,22,Vålerenga,1,31,22,12,7,3,38,17,titulo
 1983,22,Lillestrøm,2,28,22,10,8,4,40,28,meio
 1983,22,Start,3,27,22,10,7,5,47,27,meio
@@ -5266,7 +5266,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1983,22,Kongsvinger,9,20,22,7,6,9,44,42,meio
 1983,22,Brann,10,20,22,7,6,9,31,32,rebaixamento
 1983,22,Mjøndalen,11,17,22,5,7,10,17,34,rebaixamento
-1983,22,HamKam,12,10,22,3,4,15,15,50,meio
+1983,22,HamKam,12,10,22,3,4,15,15,50,rebaixamento
 1984,1,Start,1,2,1,1,0,0,3,0,titulo
 1984,1,Rosenborg,2,2,1,1,0,0,2,0,meio
 1984,1,Viking,3,2,1,1,0,0,1,0,meio
@@ -6068,9 +6068,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1987,1,Tromsø,7,1,1,0,1,0,0,0,meio
 1987,1,Kongsvinger,8,0,1,0,0,1,1,2,meio
 1987,1,Lillestrøm,9,0,1,0,0,1,1,2,meio
-1987,1,Molde,10,0,1,0,0,1,1,2,meio
+1987,1,Molde,10,0,1,0,0,1,1,2,rebaixamento
 1987,1,Bryne,11,0,1,0,0,1,0,1,rebaixamento
-1987,1,Mjøndalen,12,0,1,0,0,1,0,3,meio
+1987,1,Mjøndalen,12,0,1,0,0,1,0,3,rebaixamento
 1987,2,Moss,1,5,2,1,1,0,4,3,titulo
 1987,2,Brann,2,5,2,1,1,0,2,1,meio
 1987,2,Rosenborg,3,4,2,1,1,0,4,1,meio
@@ -6080,9 +6080,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1987,2,Tromsø,7,3,2,0,2,0,1,1,meio
 1987,2,Mjøndalen,8,3,2,1,0,1,2,3,meio
 1987,2,HamKam,9,3,2,1,0,1,1,2,meio
-1987,2,Kongsvinger,10,2,2,0,1,1,3,4,meio
+1987,2,Kongsvinger,10,2,2,0,1,1,3,4,rebaixamento
 1987,2,Lillestrøm,11,1,2,0,1,1,1,2,rebaixamento
-1987,2,Molde,12,0,2,0,0,2,2,4,meio
+1987,2,Molde,12,0,2,0,0,2,2,4,rebaixamento
 1987,3,Brann,1,8,3,2,1,0,3,1,titulo
 1987,3,Bryne,2,6,3,2,0,1,4,2,meio
 1987,3,Rosenborg,3,5,3,1,2,0,4,1,meio
@@ -6092,9 +6092,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1987,3,Kongsvinger,7,4,3,0,2,1,3,4,meio
 1987,3,HamKam,8,4,3,1,1,1,2,3,meio
 1987,3,Start,9,4,3,1,1,1,5,8,meio
-1987,3,Molde,10,3,3,1,0,2,3,4,meio
+1987,3,Molde,10,3,3,1,0,2,3,4,rebaixamento
 1987,3,Vålerenga,11,3,3,0,2,1,2,3,rebaixamento
-1987,3,Mjøndalen,12,3,3,1,0,2,2,4,meio
+1987,3,Mjøndalen,12,3,3,1,0,2,2,4,rebaixamento
 1987,4,Bryne,1,9,4,3,0,1,5,2,titulo
 1987,4,Rosenborg,2,8,4,2,2,0,6,2,meio
 1987,4,Brann,3,8,4,2,1,1,4,4,meio
@@ -6104,9 +6104,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1987,4,Tromsø,7,6,4,0,4,0,2,2,meio
 1987,4,Molde,8,5,4,1,1,2,3,4,meio
 1987,4,Moss,9,5,4,1,1,2,4,8,meio
-1987,4,Lillestrøm,10,4,4,1,1,2,6,4,meio
+1987,4,Lillestrøm,10,4,4,1,1,2,6,4,rebaixamento
 1987,4,Kongsvinger,11,4,4,0,2,2,3,5,rebaixamento
-1987,4,Vålerenga,12,3,4,0,2,2,3,5,meio
+1987,4,Vålerenga,12,3,4,0,2,2,3,5,rebaixamento
 1987,5,Bryne,1,12,5,4,0,1,6,2,titulo
 1987,5,Rosenborg,2,10,5,2,3,0,7,3,meio
 1987,5,Brann,3,9,5,2,2,1,5,5,meio
@@ -6116,9 +6116,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1987,5,HamKam,7,7,5,2,1,2,4,6,meio
 1987,5,Vålerenga,8,6,5,1,2,2,6,6,meio
 1987,5,Mjøndalen,9,6,5,2,0,3,5,5,meio
-1987,5,Molde,10,6,5,1,2,2,4,5,meio
+1987,5,Molde,10,6,5,1,2,2,4,5,rebaixamento
 1987,5,Kongsvinger,11,6,5,0,3,2,4,6,rebaixamento
-1987,5,Tromsø,12,6,5,0,4,1,4,6,meio
+1987,5,Tromsø,12,6,5,0,4,1,4,6,rebaixamento
 1987,6,Bryne,1,12,6,4,0,2,7,4,titulo
 1987,6,Brann,2,12,6,3,2,1,7,6,meio
 1987,6,Rosenborg,3,11,6,2,4,0,8,4,meio
@@ -6128,9 +6128,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1987,6,Tromsø,7,9,6,1,4,1,5,6,meio
 1987,6,HamKam,8,9,6,2,2,2,5,7,meio
 1987,6,Lillestrøm,9,7,6,2,1,3,7,5,meio
-1987,6,Start,10,7,6,2,1,3,9,12,meio
+1987,6,Start,10,7,6,2,1,3,9,12,rebaixamento
 1987,6,Vålerenga,11,6,6,1,2,3,7,8,rebaixamento
-1987,6,Kongsvinger,12,6,6,0,3,3,4,7,meio
+1987,6,Kongsvinger,12,6,6,0,3,3,4,7,rebaixamento
 1987,7,Bryne,1,15,7,5,0,2,10,4,titulo
 1987,7,Brann,2,14,7,3,3,1,7,6,meio
 1987,7,Moss,3,14,7,4,1,2,10,10,meio
@@ -6140,9 +6140,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1987,7,HamKam,7,10,7,2,3,2,5,7,meio
 1987,7,Kongsvinger,8,9,7,1,3,3,6,7,meio
 1987,7,Mjøndalen,9,9,7,3,0,4,7,9,meio
-1987,7,Start,10,8,7,2,2,3,11,14,meio
+1987,7,Start,10,8,7,2,2,3,11,14,rebaixamento
 1987,7,Lillestrøm,11,7,7,2,1,4,7,7,rebaixamento
-1987,7,Vålerenga,12,6,7,1,2,4,7,9,meio
+1987,7,Vålerenga,12,6,7,1,2,4,7,9,rebaixamento
 1987,8,Moss,1,17,8,5,1,2,14,11,titulo
 1987,8,Bryne,2,15,8,5,0,3,11,7,meio
 1987,8,Molde,3,14,8,3,3,2,9,7,meio
@@ -6152,9 +6152,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1987,8,Mjøndalen,7,12,8,4,0,4,9,9,meio
 1987,8,Start,8,11,8,3,2,3,15,17,meio
 1987,8,HamKam,9,10,8,2,3,3,5,9,meio
-1987,8,Vålerenga,10,9,8,2,2,4,9,9,meio
+1987,8,Vålerenga,10,9,8,2,2,4,9,9,rebaixamento
 1987,8,Kongsvinger,11,9,8,1,3,4,9,11,rebaixamento
-1987,8,Lillestrøm,12,7,8,2,1,5,7,9,meio
+1987,8,Lillestrøm,12,7,8,2,1,5,7,9,rebaixamento
 1987,9,Moss,1,20,9,6,1,2,18,12,titulo
 1987,9,Bryne,2,18,9,6,0,3,15,8,meio
 1987,9,Molde,3,17,9,4,3,2,11,7,meio
@@ -6164,9 +6164,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1987,9,Rosenborg,7,13,9,2,6,1,11,10,meio
 1987,9,Vålerenga,8,12,9,3,2,4,12,10,meio
 1987,9,Start,9,11,9,3,2,4,16,20,meio
-1987,9,HamKam,10,10,9,2,3,4,6,13,meio
+1987,9,HamKam,10,10,9,2,3,4,6,13,rebaixamento
 1987,9,Lillestrøm,11,9,9,2,2,5,8,10,rebaixamento
-1987,9,Kongsvinger,12,9,9,1,3,5,10,15,meio
+1987,9,Kongsvinger,12,9,9,1,3,5,10,15,rebaixamento
 1987,10,Moss,1,20,10,6,1,3,19,15,titulo
 1987,10,Bryne,2,19,10,6,1,3,17,10,meio
 1987,10,Molde,3,18,10,4,4,2,11,7,meio
@@ -6176,9 +6176,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1987,10,Rosenborg,7,15,10,2,7,1,13,12,meio
 1987,10,Vålerenga,8,13,10,3,3,4,14,12,meio
 1987,10,HamKam,9,13,10,3,3,4,9,13,meio
-1987,10,Lillestrøm,10,11,10,2,3,5,8,10,meio
+1987,10,Lillestrøm,10,11,10,2,3,5,8,10,rebaixamento
 1987,10,Start,11,11,10,3,2,5,16,23,rebaixamento
-1987,10,Kongsvinger,12,10,10,1,4,5,10,15,meio
+1987,10,Kongsvinger,12,10,10,1,4,5,10,15,rebaixamento
 1987,11,Moss,1,23,11,7,1,3,24,15,titulo
 1987,11,Bryne,2,22,11,7,1,3,19,11,meio
 1987,11,Rosenborg,3,18,11,3,7,1,16,13,meio
@@ -6188,9 +6188,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1987,11,Tromsø,7,18,11,2,7,2,11,13,meio
 1987,11,Lillestrøm,8,14,11,3,3,5,9,10,meio
 1987,11,Vålerenga,9,13,11,3,3,5,15,14,meio
-1987,11,HamKam,10,13,11,3,3,5,9,14,meio
+1987,11,HamKam,10,13,11,3,3,5,9,14,rebaixamento
 1987,11,Kongsvinger,11,12,11,1,5,5,11,16,rebaixamento
-1987,11,Start,12,11,11,3,2,6,17,26,meio
+1987,11,Start,12,11,11,3,2,6,17,26,rebaixamento
 1987,12,Moss,1,26,12,8,1,3,26,16,titulo
 1987,12,Bryne,2,25,12,8,1,3,23,13,meio
 1987,12,Rosenborg,3,21,12,4,7,1,19,14,meio
@@ -6200,9 +6200,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1987,12,Tromsø,7,18,12,2,7,3,11,14,meio
 1987,12,Vålerenga,8,16,12,4,3,5,16,14,meio
 1987,12,Kongsvinger,9,15,12,2,5,5,13,16,meio
-1987,12,Lillestrøm,10,14,12,3,3,6,10,12,meio
+1987,12,Lillestrøm,10,14,12,3,3,6,10,12,rebaixamento
 1987,12,HamKam,11,13,12,3,3,6,11,18,rebaixamento
-1987,12,Start,12,11,12,3,2,7,17,28,meio
+1987,12,Start,12,11,12,3,2,7,17,28,rebaixamento
 1987,13,Moss,1,29,13,9,1,3,31,17,titulo
 1987,13,Bryne,2,25,13,8,1,4,23,14,meio
 1987,13,Rosenborg,3,24,13,5,7,1,21,14,meio
@@ -6212,9 +6212,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1987,13,Brann,7,18,13,4,4,5,11,15,meio
 1987,13,Tromsø,8,18,13,2,7,4,11,16,meio
 1987,13,Lillestrøm,9,17,13,4,3,6,11,12,meio
-1987,13,Vålerenga,10,16,13,4,3,6,17,17,meio
+1987,13,Vålerenga,10,16,13,4,3,6,17,17,rebaixamento
 1987,13,HamKam,11,15,13,3,4,6,12,19,rebaixamento
-1987,13,Start,12,11,13,3,2,8,18,33,meio
+1987,13,Start,12,11,13,3,2,8,18,33,rebaixamento
 1987,14,Moss,1,32,14,10,1,3,33,18,titulo
 1987,14,Rosenborg,2,26,14,5,8,1,22,15,meio
 1987,14,Molde,3,26,14,6,5,3,14,12,meio
@@ -6224,9 +6224,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1987,14,Mjøndalen,7,20,14,5,4,5,17,16,meio
 1987,14,Kongsvinger,8,19,14,3,6,5,17,18,meio
 1987,14,Lillestrøm,9,18,14,4,4,6,11,12,meio
-1987,14,Vålerenga,10,16,14,4,3,7,17,19,meio
+1987,14,Vålerenga,10,16,14,4,3,7,17,19,rebaixamento
 1987,14,HamKam,11,15,14,3,4,7,12,21,rebaixamento
-1987,14,Start,12,13,14,3,3,8,18,33,meio
+1987,14,Start,12,13,14,3,3,8,18,33,rebaixamento
 1987,15,Moss,1,35,15,11,1,3,37,20,titulo
 1987,15,Molde,2,29,15,7,5,3,16,13,meio
 1987,15,Bryne,3,28,15,9,1,5,25,16,meio
@@ -6236,9 +6236,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1987,15,Kongsvinger,7,20,15,3,7,5,19,20,meio
 1987,15,Mjøndalen,8,20,15,5,4,6,19,20,meio
 1987,15,Lillestrøm,9,18,15,4,4,7,11,13,meio
-1987,15,Vålerenga,10,17,15,4,4,7,18,20,meio
+1987,15,Vålerenga,10,17,15,4,4,7,18,20,rebaixamento
 1987,15,HamKam,11,17,15,3,5,7,14,23,rebaixamento
-1987,15,Start,12,13,15,3,3,9,18,34,meio
+1987,15,Start,12,13,15,3,3,9,18,34,rebaixamento
 1987,16,Moss,1,36,16,11,2,3,37,20,titulo
 1987,16,Rosenborg,2,29,16,5,10,1,23,16,meio
 1987,16,Molde,3,29,16,7,5,4,16,14,meio
@@ -6248,9 +6248,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1987,16,Tromsø,7,23,16,3,8,5,14,18,meio
 1987,16,Lillestrøm,8,21,16,5,4,7,14,14,meio
 1987,16,Vålerenga,9,20,16,5,4,7,19,20,meio
-1987,16,Mjøndalen,10,20,16,5,4,7,20,23,meio
+1987,16,Mjøndalen,10,20,16,5,4,7,20,23,rebaixamento
 1987,16,HamKam,11,17,16,3,5,8,14,24,rebaixamento
-1987,16,Start,12,16,16,4,3,9,19,34,meio
+1987,16,Start,12,16,16,4,3,9,19,34,rebaixamento
 1987,17,Moss,1,36,17,11,2,4,38,23,titulo
 1987,17,Molde,2,32,17,8,5,4,20,14,meio
 1987,17,Bryne,3,31,17,10,1,6,28,18,meio
@@ -6260,9 +6260,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1987,17,Lillestrøm,7,24,17,6,4,7,17,14,meio
 1987,17,Tromsø,8,23,17,3,8,6,14,21,meio
 1987,17,Vålerenga,9,20,17,5,4,8,19,24,meio
-1987,17,Mjøndalen,10,20,17,5,4,8,20,26,meio
+1987,17,Mjøndalen,10,20,17,5,4,8,20,26,rebaixamento
 1987,17,HamKam,11,20,17,4,5,8,17,24,rebaixamento
-1987,17,Start,12,19,17,5,3,9,22,34,meio
+1987,17,Start,12,19,17,5,3,9,22,34,rebaixamento
 1987,18,Moss,1,36,18,11,2,5,38,25,titulo
 1987,18,Molde,2,35,18,9,5,4,22,14,meio
 1987,18,Bryne,3,34,18,11,1,6,32,19,meio
@@ -6272,9 +6272,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1987,18,Tromsø,7,25,18,3,9,6,15,22,meio
 1987,18,Lillestrøm,8,24,18,6,4,8,17,15,meio
 1987,18,Vålerenga,9,23,18,6,4,8,21,24,meio
-1987,18,HamKam,10,23,18,5,5,8,21,25,meio
+1987,18,HamKam,10,23,18,5,5,8,21,25,rebaixamento
 1987,18,Mjøndalen,11,20,18,5,4,9,21,30,rebaixamento
-1987,18,Start,12,20,18,5,4,9,23,35,meio
+1987,18,Start,12,20,18,5,4,9,23,35,rebaixamento
 1987,19,Moss,1,38,19,11,3,5,39,26,titulo
 1987,19,Molde,2,38,19,10,5,4,24,15,meio
 1987,19,Bryne,3,34,19,11,1,7,32,20,meio
@@ -6284,9 +6284,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1987,19,Brann,7,27,19,6,6,7,17,23,meio
 1987,19,Lillestrøm,8,26,19,6,5,8,17,15,meio
 1987,19,Vålerenga,9,24,19,6,5,8,21,24,meio
-1987,19,HamKam,10,23,19,5,5,9,22,27,meio
+1987,19,HamKam,10,23,19,5,5,9,22,27,rebaixamento
 1987,19,Mjøndalen,11,22,19,5,5,9,22,31,rebaixamento
-1987,19,Start,12,22,19,5,5,9,23,35,meio
+1987,19,Start,12,22,19,5,5,9,23,35,rebaixamento
 1987,20,Molde,1,41,20,11,5,4,26,16,titulo
 1987,20,Moss,2,38,20,11,3,6,39,28,meio
 1987,20,Bryne,3,34,20,11,1,8,32,24,meio
@@ -6296,9 +6296,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1987,20,Vålerenga,7,27,20,7,5,8,25,24,meio
 1987,20,Brann,8,27,20,6,6,8,18,25,meio
 1987,20,Lillestrøm,9,26,20,6,5,9,19,18,meio
-1987,20,HamKam,10,26,20,6,5,9,24,27,meio
+1987,20,HamKam,10,26,20,6,5,9,24,27,rebaixamento
 1987,20,Mjøndalen,11,22,20,5,5,10,23,33,rebaixamento
-1987,20,Start,12,22,20,5,5,10,23,39,meio
+1987,20,Start,12,22,20,5,5,10,23,39,rebaixamento
 1987,21,Moss,1,41,21,12,3,6,42,30,titulo
 1987,21,Molde,2,41,21,11,5,5,27,18,meio
 1987,21,Kongsvinger,3,36,21,8,8,5,31,22,meio
@@ -6308,9 +6308,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1987,21,Lillestrøm,7,29,21,7,5,9,21,19,meio
 1987,21,Vålerenga,8,27,21,7,5,9,25,27,meio
 1987,21,Brann,9,27,21,6,6,9,20,28,meio
-1987,21,HamKam,10,26,21,6,5,10,25,33,meio
+1987,21,HamKam,10,26,21,6,5,10,25,33,rebaixamento
 1987,21,Mjøndalen,11,25,21,6,5,10,26,33,rebaixamento
-1987,21,Start,12,25,21,6,5,10,29,40,meio
+1987,21,Start,12,25,21,6,5,10,29,40,rebaixamento
 1987,22,Moss,1,44,22,13,3,6,44,30,titulo
 1987,22,Molde,2,41,22,11,5,6,27,20,meio
 1987,22,Kongsvinger,3,39,22,9,8,5,32,22,meio
@@ -6320,9 +6320,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1987,22,Vålerenga,7,30,22,8,5,9,26,27,meio
 1987,22,Brann,8,30,22,7,6,9,25,28,meio
 1987,22,Lillestrøm,9,29,22,7,5,10,22,21,meio
-1987,22,HamKam,10,29,22,7,5,10,27,34,meio
+1987,22,HamKam,10,29,22,7,5,10,27,34,rebaixamento
 1987,22,Mjøndalen,11,25,22,6,5,11,26,34,rebaixamento
-1987,22,Start,12,25,22,6,5,11,30,44,meio
+1987,22,Start,12,25,22,6,5,11,30,44,rebaixamento
 1988,1,Rosenborg,1,3,1,1,0,0,2,1,titulo
 1988,1,Vålerenga,2,3,1,1,0,0,2,1,meio
 1988,1,Lillestrøm,3,3,1,1,0,0,1,0,meio
@@ -6334,7 +6334,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1988,1,Brann,9,0,1,0,0,1,1,2,meio
 1988,1,Moss,10,0,1,0,0,1,1,2,rebaixamento
 1988,1,Kongsvinger,11,0,1,0,0,1,0,1,rebaixamento
-1988,1,Strømmen,12,0,1,0,0,1,0,1,meio
+1988,1,Strømmen,12,0,1,0,0,1,0,1,rebaixamento
 1988,2,Rosenborg,1,6,2,2,0,0,5,1,titulo
 1988,2,Tromsø,2,4,2,1,1,0,4,1,meio
 1988,2,Djerv 1919,3,4,2,1,1,0,2,1,meio
@@ -6346,7 +6346,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1988,2,Bryne,9,1,2,0,1,1,0,3,meio
 1988,2,Brann,10,0,2,0,0,2,1,3,rebaixamento
 1988,2,Moss,11,0,2,0,0,2,1,3,rebaixamento
-1988,2,Strømmen,12,0,2,0,0,2,0,4,meio
+1988,2,Strømmen,12,0,2,0,0,2,0,4,rebaixamento
 1988,3,Rosenborg,1,7,3,2,1,0,6,2,titulo
 1988,3,Sogndal,2,7,3,2,1,0,4,1,meio
 1988,3,Vålerenga,3,7,3,2,1,0,4,2,meio
@@ -6358,7 +6358,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1988,3,Bryne,9,2,3,0,2,1,1,4,meio
 1988,3,Moss,10,1,3,0,1,2,2,4,rebaixamento
 1988,3,Strømmen,11,1,3,0,1,2,1,5,rebaixamento
-1988,3,Brann,12,0,3,0,0,3,1,5,meio
+1988,3,Brann,12,0,3,0,0,3,1,5,rebaixamento
 1988,4,Rosenborg,1,10,4,3,1,0,9,2,titulo
 1988,4,Sogndal,2,8,4,2,2,0,5,2,meio
 1988,4,Lillestrøm,3,8,4,2,2,0,3,1,meio
@@ -6370,7 +6370,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1988,4,Moss,9,4,4,1,1,2,3,4,meio
 1988,4,Bryne,10,3,4,0,3,1,2,5,rebaixamento
 1988,4,Strømmen,11,2,4,0,2,2,2,6,rebaixamento
-1988,4,Brann,12,0,4,0,0,4,2,9,meio
+1988,4,Brann,12,0,4,0,0,4,2,9,rebaixamento
 1988,5,Rosenborg,1,13,5,4,1,0,13,4,titulo
 1988,5,Lillestrøm,2,11,5,3,2,0,7,2,meio
 1988,5,Sogndal,3,8,5,2,2,1,6,6,meio
@@ -6382,7 +6382,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1988,5,Djerv 1919,9,5,5,1,2,2,4,6,meio
 1988,5,Brann,10,3,5,1,0,4,4,9,rebaixamento
 1988,5,Bryne,11,3,5,0,3,2,2,7,rebaixamento
-1988,5,Strømmen,12,2,5,0,2,3,2,8,meio
+1988,5,Strømmen,12,2,5,0,2,3,2,8,rebaixamento
 1988,6,Rosenborg,1,14,6,4,2,0,13,4,titulo
 1988,6,Lillestrøm,2,11,6,3,2,1,7,3,meio
 1988,6,Moss,3,10,6,3,1,2,7,4,meio
@@ -6394,7 +6394,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1988,6,Bryne,9,6,6,1,3,2,5,7,meio
 1988,6,Brann,10,6,6,2,0,4,5,9,rebaixamento
 1988,6,Djerv 1919,11,5,6,1,2,3,4,7,rebaixamento
-1988,6,Strømmen,12,2,6,0,2,4,2,11,meio
+1988,6,Strømmen,12,2,6,0,2,4,2,11,rebaixamento
 1988,7,Rosenborg,1,15,7,4,3,0,14,5,titulo
 1988,7,Lillestrøm,2,14,7,4,2,1,10,5,meio
 1988,7,Moss,3,13,7,4,1,2,13,4,meio
@@ -6406,7 +6406,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1988,7,Kongsvinger,9,7,7,2,1,4,6,12,meio
 1988,7,Bryne,10,6,7,1,3,3,7,10,rebaixamento
 1988,7,Djerv 1919,11,5,7,1,2,4,5,9,rebaixamento
-1988,7,Strømmen,12,2,7,0,2,5,4,16,meio
+1988,7,Strømmen,12,2,7,0,2,5,4,16,rebaixamento
 1988,8,Lillestrøm,1,17,8,5,2,1,14,6,titulo
 1988,8,Rosenborg,2,15,8,4,3,1,15,9,meio
 1988,8,Sogndal,3,15,8,4,3,1,10,8,meio
@@ -6418,7 +6418,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1988,8,Kongsvinger,9,8,8,2,2,4,7,13,meio
 1988,8,Bryne,10,6,8,1,3,4,7,11,rebaixamento
 1988,8,Djerv 1919,11,6,8,1,3,4,6,10,rebaixamento
-1988,8,Strømmen,12,3,8,0,3,5,5,17,meio
+1988,8,Strømmen,12,3,8,0,3,5,5,17,rebaixamento
 1988,9,Lillestrøm,1,20,9,6,2,1,16,7,titulo
 1988,9,Rosenborg,2,18,9,5,3,1,18,10,meio
 1988,9,Moss,3,17,9,5,2,2,15,5,meio
@@ -6430,7 +6430,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1988,9,Kongsvinger,9,8,9,2,2,5,7,15,meio
 1988,9,Djerv 1919,10,6,9,1,3,5,7,12,rebaixamento
 1988,9,Bryne,11,6,9,1,3,5,8,14,rebaixamento
-1988,9,Strømmen,12,4,9,0,4,5,5,17,meio
+1988,9,Strømmen,12,4,9,0,4,5,5,17,rebaixamento
 1988,10,Lillestrøm,1,23,10,7,2,1,18,7,titulo
 1988,10,Rosenborg,2,21,10,6,3,1,26,10,meio
 1988,10,Moss,3,18,10,5,3,2,15,5,meio
@@ -6442,7 +6442,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1988,10,Kongsvinger,9,9,10,2,3,5,7,15,meio
 1988,10,Bryne,10,7,10,1,4,5,8,14,rebaixamento
 1988,10,Djerv 1919,11,6,10,1,3,6,7,20,rebaixamento
-1988,10,Strømmen,12,4,10,0,4,6,5,18,meio
+1988,10,Strømmen,12,4,10,0,4,6,5,18,rebaixamento
 1988,11,Rosenborg,1,24,11,7,3,1,28,11,titulo
 1988,11,Lillestrøm,2,24,11,7,3,1,19,8,meio
 1988,11,Moss,3,19,11,5,4,2,16,6,meio
@@ -6454,7 +6454,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1988,11,Kongsvinger,9,10,11,2,4,5,7,15,meio
 1988,11,Brann,10,9,11,2,3,6,7,15,rebaixamento
 1988,11,Strømmen,11,7,11,1,4,6,7,18,rebaixamento
-1988,11,Djerv 1919,12,6,11,1,3,7,9,25,meio
+1988,11,Djerv 1919,12,6,11,1,3,7,9,25,rebaixamento
 1988,12,Lillestrøm,1,25,12,7,4,1,19,8,titulo
 1988,12,Rosenborg,2,24,12,7,3,2,29,13,meio
 1988,12,Moss,3,22,12,6,4,2,18,7,meio
@@ -6466,7 +6466,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1988,12,Bryne,9,10,12,2,4,6,15,22,meio
 1988,12,Brann,10,10,12,2,4,6,8,16,rebaixamento
 1988,12,Strømmen,11,8,12,1,5,6,7,18,rebaixamento
-1988,12,Djerv 1919,12,6,12,1,3,8,10,27,meio
+1988,12,Djerv 1919,12,6,12,1,3,8,10,27,rebaixamento
 1988,13,Rosenborg,1,27,13,8,3,2,32,14,titulo
 1988,13,Lillestrøm,2,25,13,7,4,2,19,9,meio
 1988,13,Vålerenga,3,23,13,6,5,2,19,15,meio
@@ -6478,7 +6478,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1988,13,Bryne,9,13,13,3,4,6,17,22,meio
 1988,13,Brann,10,10,13,2,4,7,9,18,rebaixamento
 1988,13,Djerv 1919,11,9,13,2,3,8,11,27,rebaixamento
-1988,13,Strømmen,12,8,13,1,5,7,8,21,meio
+1988,13,Strømmen,12,8,13,1,5,7,8,21,rebaixamento
 1988,14,Rosenborg,1,28,14,8,4,2,32,14,titulo
 1988,14,Lillestrøm,2,26,14,7,5,2,19,9,meio
 1988,14,Vålerenga,3,24,14,6,6,2,19,15,meio
@@ -6490,7 +6490,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1988,14,Bryne,9,13,14,3,4,7,19,25,meio
 1988,14,Strømmen,10,11,14,2,5,7,13,21,rebaixamento
 1988,14,Brann,11,10,14,2,4,8,9,20,rebaixamento
-1988,14,Djerv 1919,12,9,14,2,3,9,11,32,meio
+1988,14,Djerv 1919,12,9,14,2,3,9,11,32,rebaixamento
 1988,15,Rosenborg,1,31,15,9,4,2,33,14,titulo
 1988,15,Lillestrøm,2,26,15,7,5,3,19,10,meio
 1988,15,Moss,3,25,15,7,4,4,20,10,meio
@@ -6502,7 +6502,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1988,15,Bryne,9,13,15,3,4,8,19,26,meio
 1988,15,Brann,10,13,15,3,4,8,10,20,rebaixamento
 1988,15,Djerv 1919,11,12,15,3,3,9,13,32,rebaixamento
-1988,15,Strømmen,12,11,15,2,5,8,13,23,meio
+1988,15,Strømmen,12,11,15,2,5,8,13,23,rebaixamento
 1988,16,Rosenborg,1,34,16,10,4,2,37,16,titulo
 1988,16,Moss,2,28,16,8,4,4,21,10,meio
 1988,16,Tromsø,3,27,16,8,3,5,23,17,meio
@@ -6514,7 +6514,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1988,16,Brann,9,16,16,4,4,8,11,20,meio
 1988,16,Bryne,10,13,16,3,4,9,19,27,rebaixamento
 1988,16,Djerv 1919,11,12,16,3,3,10,13,38,rebaixamento
-1988,16,Strømmen,12,11,16,2,5,9,13,24,meio
+1988,16,Strømmen,12,11,16,2,5,9,13,24,rebaixamento
 1988,17,Rosenborg,1,37,17,11,4,2,40,18,titulo
 1988,17,Moss,2,31,17,9,4,4,23,10,meio
 1988,17,Lillestrøm,3,29,17,8,5,4,24,14,meio
@@ -6526,7 +6526,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1988,17,Bryne,9,16,17,4,4,9,20,27,meio
 1988,17,Brann,10,16,17,4,4,9,12,24,rebaixamento
 1988,17,Djerv 1919,11,12,17,3,3,11,13,39,rebaixamento
-1988,17,Strømmen,12,11,17,2,5,10,13,25,meio
+1988,17,Strømmen,12,11,17,2,5,10,13,25,rebaixamento
 1988,18,Rosenborg,1,40,18,12,4,2,44,18,titulo
 1988,18,Moss,2,31,18,9,4,5,23,13,meio
 1988,18,Lillestrøm,3,30,18,8,6,4,25,15,meio
@@ -6538,7 +6538,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1988,18,Bryne,9,17,18,4,5,9,21,28,meio
 1988,18,Brann,10,16,18,4,4,10,12,28,rebaixamento
 1988,18,Djerv 1919,11,12,18,3,3,12,14,43,rebaixamento
-1988,18,Strømmen,12,11,18,2,5,11,13,29,meio
+1988,18,Strømmen,12,11,18,2,5,11,13,29,rebaixamento
 1988,19,Rosenborg,1,41,19,12,5,2,45,19,titulo
 1988,19,Lillestrøm,2,31,19,8,7,4,26,16,meio
 1988,19,Moss,3,31,19,9,4,6,23,15,meio
@@ -6550,7 +6550,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1988,19,Bryne,9,20,19,5,5,9,27,29,meio
 1988,19,Brann,10,19,19,5,4,10,13,28,rebaixamento
 1988,19,Strømmen,11,14,19,3,5,11,14,29,rebaixamento
-1988,19,Djerv 1919,12,12,19,3,3,13,14,44,meio
+1988,19,Djerv 1919,12,12,19,3,3,13,14,44,rebaixamento
 1988,20,Rosenborg,1,44,20,13,5,2,47,20,titulo
 1988,20,Lillestrøm,2,34,20,9,7,4,34,17,meio
 1988,20,Moss,3,34,20,10,4,6,27,15,meio
@@ -6562,7 +6562,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1988,20,Brann,9,22,20,6,4,10,14,28,meio
 1988,20,Bryne,10,20,20,5,5,10,28,31,rebaixamento
 1988,20,Strømmen,11,14,20,3,5,12,14,32,rebaixamento
-1988,20,Djerv 1919,12,12,20,3,3,14,15,52,meio
+1988,20,Djerv 1919,12,12,20,3,3,14,15,52,rebaixamento
 1988,21,Rosenborg,1,47,21,14,5,2,53,21,titulo
 1988,21,Lillestrøm,2,37,21,10,7,4,35,17,meio
 1988,21,Moss,3,37,21,11,4,6,29,16,meio
@@ -6574,7 +6574,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1988,21,Brann,9,22,21,6,4,11,15,30,meio
 1988,21,Bryne,10,20,21,5,5,11,28,32,rebaixamento
 1988,21,Strømmen,11,17,21,4,5,12,16,33,rebaixamento
-1988,21,Djerv 1919,12,12,21,3,3,15,16,58,meio
+1988,21,Djerv 1919,12,12,21,3,3,15,16,58,rebaixamento
 1988,22,Rosenborg,1,47,22,14,5,3,54,23,titulo
 1988,22,Lillestrøm,2,40,22,11,7,4,38,18,meio
 1988,22,Molde,3,39,22,10,9,3,35,18,meio
@@ -6586,7 +6586,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1988,22,Brann,9,25,22,7,4,11,16,30,meio
 1988,22,Bryne,10,21,22,5,6,11,29,33,rebaixamento
 1988,22,Strømmen,11,17,22,4,5,13,16,34,rebaixamento
-1988,22,Djerv 1919,12,13,22,3,4,15,17,59,meio
+1988,22,Djerv 1919,12,13,22,3,4,15,17,59,rebaixamento
 1989,1,Viking,1,3,1,1,0,0,4,2,titulo
 1989,1,Tromsø,2,3,1,1,0,0,2,0,meio
 1989,1,Rosenborg,3,3,1,1,0,0,3,2,meio

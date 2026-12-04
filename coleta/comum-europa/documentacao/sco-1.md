@@ -39,7 +39,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Jogos | data | hora | rodada | estádio | público | árbitro | estatísticas | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1890s | 942 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1890s | 942 | 91% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1900s | 2160 | 100% | 0% | 57% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1910s | 3511 | 100% | 0% | 52% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1920s | 3964 | 100% | 0% | 77% | 0% | 0% | 0% | 0% | 0% | 0.0 |
@@ -137,8 +137,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1917/18: sem rebaixamento: os últimos pediam reeleição à liga
 - 1918/19: sem rebaixamento: os últimos pediam reeleição à liga
 - 1919/20: sem rebaixamento: os últimos pediam reeleição à liga
-- 1920/21: sem rebaixamento: os últimos pediam reeleição à liga; punições: Celtic -6 pontos
-- 1997/98: punições: Dunfermline -1 pontos
+- 1920/21: sem rebaixamento: os últimos pediam reeleição à liga
 - 2007/08: punições: Gretna -10 pontos
 - 2011/12: punições: Rangers -10 pontos
 - 2013/14: punições: Hearts -15 pontos
@@ -161,15 +160,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Kilmarnock: 1
 - Dundee United: 1
 
-**Rebaixamentos:** 172 no total; quem mais caiu: Greenock Morton (10), Dunfermline (10), Falkirk (9), Dundee (9), St Johnstone (8).
+**Rebaixamentos:** 171 no total; quem mais caiu: Greenock Morton (10), Dunfermline (10), Falkirk (9), Dundee (9), St Johnstone (8).
 
 **Punições em pontos:**
 
 - 1890/91: Celtic -4
 - 1890/91: Third Lanark -4
 - 1890/91: Cowlairs -4
-- 1920/21: Celtic -6
-- 1997/98: Dunfermline -1
 - 2007/08: Gretna -10
 - 2011/12: Rangers -10
 - 2013/14: Hearts -15
@@ -190,6 +187,10 @@ Registradas em `coleta/sco-1/importar.py`; cada uma também aparece no relatóri
 ### Jogos que faltavam na base e foram acrescentados (`ACRESCIMOS`)
 
 - **2015/16 · St Johnstone · Hamilton Academical:** [2016-01-16, 0, 0] falta no calendário do ogol; o football-data, o engsoccerdata e a ESPN trazem 0-0 em 16/01/2016
+
+### Fora da temporada seguinte sem ter sido rebaixado (`NAO_REBAIXADOS`)
+
+- **2011/12 · Rangers:** não caiu: a empresa do clube foi liquidada em 2012 e o Rangers recomeçou na Third Division em 2012/13 (rebaixado em campo só o Dunfermline; SCO1-004)
 
 ### Temporadas interrompidas (`INTERROMPIDAS`)
 

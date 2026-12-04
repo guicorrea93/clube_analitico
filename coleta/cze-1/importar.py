@@ -440,6 +440,7 @@ def main() -> None:
             validos = [(x, m_, v_) for x, m_, v_ in res_rj if m_ in liga and v_ in liga]
             if len(validos) >= 0.9 * esperados:   # página legível (as mais antigas misturam a Copa e outras divisões)
                 usados, dif_rs, rs_ok = set(), [], set()
+                datas_rs = 0
                 for x, m_, v_ in validos:
                     cand = [j for j in jogos if (j["m"], j["v"]) == (m_, v_) and id(j) not in usados]
                     j = next((j for j in cand if (j["gm"], j["gv"]) == (x["gm"], x["gv"])), None)
@@ -452,10 +453,19 @@ def main() -> None:
                     usados.add(id(j))
                     if (j["gm"], j["gv"]) == (x["gm"], x["gv"]):
                         rs_ok.add((m_, v_))
+                        # CZE1-002: até 2008/09 o ogol põe muitos jogos no domingo da rodada; a RSSSF dá a data de cada
+                        # jogo e concorda com o transfermarkt (amostra da revisão): fica a da RSSSF
+                        if a <= 2008 and x["data"] and j["data"] and x["data"] != j["data"]:
+                            j["obs"] = (j.get("obs") + "; " if j.get("obs") else "") + f"data da RSSSF; o ogol dá {j['data']}"
+                            j["data"] = x["data"]
+                            datas_rs += 1
                     if x.get("gols_txt") and (j["gm"], j["gv"]) == (x["gm"], x["gv"]) and not j.get("especial"):
                         au = rsssf.autores(x["gols_txt"], x["gm"], x["gv"])
                         if au:
                             j["autores"] = au
+                if datas_rs:
+                    ocorr[a].append(f"{datas_rs} datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo "
+                                    f"da rodada)")
                 for d in dif_rs[:10]:
                     ocorr[a].append(f"placar diferente na RSSSF — {d}")
                 # diferença com a matriz da Wikipédia em que a RSSSF concorda com o ogol: erro da matriz

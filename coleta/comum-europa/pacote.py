@@ -41,6 +41,12 @@ CAMPOS = {
 
 
 def gravar(pasta: Path, competicao: dict, tabelas: dict[str, list[dict]]) -> None:
+    # trava contra a data com o ano "0000" do ogol (SCO1-001): o importador tem de tirar o ano da temporada
+    zeros = [p for p in tabelas.get("partidas") or [] if str(p.get("data") or "").startswith("0000")]
+    if zeros:
+        raise SystemExit(f"{len(zeros)} partidas com o ano 0000 na data (ex.: {zeros[0].get('temporada')} "
+                         f"{zeros[0].get('mandante')} x {zeros[0].get('visitante')}, {zeros[0].get('data')}): use "
+                         f"ogol.data_ogol no importador")
     pasta.mkdir(parents=True, exist_ok=True)
     (pasta / "competicao.json").write_text(json.dumps(competicao, ensure_ascii=False, indent=1), encoding="utf-8")
     for nome, campos in CAMPOS.items():

@@ -24,6 +24,7 @@ sys.path.insert(0, str(AQUI))
 sys.path.append(str(AQUI.parent / "gre-1"))   # leitor da Wikipédia do grego, no fim da busca
 sys.path.append(str(AQUI.parent / "cze-1"))   # texto da RSSSF do tcheco
 import clubes_tch as clubes  # noqa: E402
+import casar_tabela  # noqa: E402
 import notas_wiki  # noqa: E402
 import wiki_gre  # noqa: E402
 from edicoes import (DADOS, NAO_OFICIAL, PROTETORADO, RAIZ, TEMPORADAS, nome_oficial, temporada,  # noqa: E402
@@ -38,7 +39,12 @@ URL_HIST = "https://www.rsssf.org/tablest/tsjslhist.html"
 
 # jogos que a matriz da Wikipédia não tem: ano -> [(fase, mandante, visitante, gols, gols, observação)]
 EXTRAS = {1945: [("Final", "Sparta Praga", "Slavia Praga", 4, 2, "final entre os primeiros dos grupos, 1º jogo (RSSSF)"),
-                 ("Final", "Slavia Praga", "Sparta Praga", 0, 5, "final entre os primeiros dos grupos, 2º jogo (RSSSF)")]}
+                 ("Final", "Slavia Praga", "Sparta Praga", 0, 5, "final entre os primeiros dos grupos, 2º jogo (RSSSF)")],
+          # TCH1-001: Sparta e Žilina empataram em 25 pontos no 11º lugar; o rebaixamento foi decidido num jogo em campo
+          # neutro (fora da tabela)
+          1961: [("Desempate do rebaixamento", "Sparta Praga", "Žilina", 2, 0,
+                  "jogo extra contra o rebaixamento, em campo neutro: o Žilina caiu (Wikipédia tcheca)",
+                  "Wikipédia (cs): 1. československá fotbalová liga 1961/1962")]}
 # campeões da RSSSF (tsjslchamp.html e, no Protetorado, tsjechamp.html), pelo nome da lista -> chave
 CAMPEOES_RSSSF = {
     "SK Slavia Praha": "Slavia Praga", "AC Sparta Praha": "Sparta Praga", "SK Viktoria Žižkov": "Viktoria Žižkov",
@@ -210,10 +216,12 @@ def main() -> None:
         grupos = a == 1945
         rs_lista = rs_tabs.get(T, [])
         pts = pontos(rs_lista[0] if rs_lista else None)
-        extras = [{"m": m, "v": v, "nm": m, "nv": v, "gm": gm, "gv": gv, "fase": f, "grupo": None, "fonte": "RSSSF", "obs": o}
-                  for f, m, v, gm, gv, o in EXTRAS.get(a, [])]
+        extras = [{"m": m, "v": v, "nm": m, "nv": v, "gm": gm, "gv": gv, "fase": f, "grupo": None,
+                   "fonte": (resto[0] if resto else "RSSSF"), "obs": o}
+                  for f, m, v, gm, gv, o, *resto in EXTRAS.get(a, [])]
 
-        # ---- tabelas: as da Wikipédia (uma por grupo em 1945/46) e as da RSSSF, casadas pela posição
+        # ---- tabelas: as da Wikipédia (uma por grupo em 1945/46) e as da RSSSF, casadas pelo nome e, no que sobrar, pelos
+        # números; nunca pela posição (TCH1-001: em 1961/62 a posição trocava Sparta e Žilina)
         conferidas = divergentes = 0
         ajuste: dict[str, int] = {}
         conjuntos = [(tb, [j for j in jogos if {j["m"], j["v"]} <= {x["clube"] for x in tb["times"]}]) for tb in tbs
@@ -230,10 +238,19 @@ def main() -> None:
                 if x["ajuste"]:
                     ajuste[x["clube"]] = x["ajuste"]
             rs = rs_lista[k] if k < len(rs_lista) else None
-            if rs and len(rs) == len(tb["times"]):
-                for x, y in zip(rs, tb["times"]):   # o mesmo clube na mesma posição
+            ok = casar_tabela.casar(rs, tb["times"], lambda nm: set(),   # o cadastro só lê links: pelos números
+                                    lambda x: [x[c] for c in ("vitorias", "empates", "derrotas", "gols_pro", "gols_contra")],
+                                    lambda y: [y[c] for c in ("vitorias", "empates", "derrotas", "gols_pro", "gols_contra")]
+                                    ) if rs else None
+            if ok:
+                for x, y in zip(rs, ok):
                     x["clube"] = y["clube"]
-                    nomes[y["clube"]][f"rsssf:{x['nome']}"].add(a)
+                    if y["casado_por"] in casar_tabela.APELIDO_OK:
+                        nomes[y["clube"]][f"rsssf:{x['nome']}"].add(a)
+            elif rs and len(rs) == len(tb["times"]):
+                ocorr[a].append("tabela da RSSSF sem casar com a da Wikipédia pelo nome nem pelos números: sem conferência "
+                                "pela RSSSF")
+                rs = None
             elif rs_lista:
                 ocorr[a].append(f"tabela da RSSSF com {len(rs) if rs else 0} clubes e a da Wikipédia com {len(tb['times'])}: "
                                 f"sem conferência pela RSSSF")
@@ -396,6 +413,9 @@ def main() -> None:
         else:
             tab["fases"].append({"temporada": T, "ordem": 1, "fase": "Liga", "tipo": "liga", "num_grupos": None,
                                  "formato_serie": "pontos_corridos", "criterio": crit_txt})
+            if any(j["fase"] == "Desempate do rebaixamento" for j in extras):
+                tab["fases"].append({"temporada": T, "ordem": 2, "fase": "Desempate do rebaixamento", "tipo": "mata_mata",
+                                     "num_grupos": None, "formato_serie": "jogo_unico", "criterio": "jogo único"})
         tab["conferencia"].append({"temporada": T, "jogos": len(todos), "jogos_esperados": None, "tabelas_conferidas": conferidas,
                                    "tabelas_divergentes": divergentes, "gols": gols_ano, "gols_com_autor": 0,
                                    "observacao": f"campeão {clubes.exibicao(campeao)}; lista da RSSSF: {nome_rs or '—'}"})

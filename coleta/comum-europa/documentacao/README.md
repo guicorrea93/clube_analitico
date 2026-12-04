@@ -8,24 +8,24 @@ Regras de trabalho, ordem das pendências e como fazer uma liga nova: `coleta/co
 |---|---|---|---|---|---|---|---|---|
 | Campeonato Inglês | 127 (1888/89–2025/26) | 51330 | 25878 | 33166 | 65 | 226 / 1 | 0 | [eng-1](eng-1.md) |
 | Campeonato Espanhol | 95 (1928/29–2025/26) | 27716 | 25072 | 51662 | 63 | 180 / 11 | 0 | [esp-1](esp-1.md) |
-| Campeonato Italiano | 124 (1898–2025/26) | 34732 | 24598 | 43962 | 191 | 268 / 42 | 0 | [ita-1](ita-1.md) |
+| Campeonato Italiano | 124 (1898–2025/26) | 34780 | 24598 | 43962 | 191 | 268 / 42 | 0 | [ita-1](ita-1.md) |
 | Campeonato Alemão | 124 (1902/03–2025/26) | 20303 | 56842 | 30251 | 194 | 181 / 7 | 0 | [ger-1](ger-1.md) |
 | Campeonato Francês | 88 (1932/33–2025/26) | 30466 | 22613 | 35434 | 77 | 153 / 21 | 0 | [fra-1](fra-1.md) |
 | Campeonato Português | 92 (1934/35–2025/26) | 20978 | 18958 | 30915 | 73 | 171 / 13 | 0 | [por-1](por-1.md) |
 | Campeonato Holandês | 138 (1888/89–2025/26) | 21878 | 23019 | 24431 | 93 | 191 / 3 | 0 | [ned-1](ned-1.md) |
 | Campeonato Escocês | 129 (1890/91–2025/26) | 33076 | 14565 | 19812 | 46 | 197 / 60 | 0 | [sco-1](sco-1.md) |
 | Campeonato Belga | 123 (1895/96–2025/26) | 28712 | 12031 | 18167 | 81 | 185 / 83 | 0 | [bel-1](bel-1.md) |
-| Campeonato Turco | 97 (1924 (Şampiyonası)–2025/26) | 20971 | 13891 | 23395 | 168 | 128 / 30 | 0 | [tur-1](tur-1.md) |
+| Campeonato Turco | 97 (1924 (Şampiyonası)–2025/26) | 20971 | 13891 | 23395 | 168 | 128 / 29 | 0 | [tur-1](tur-1.md) |
 | Campeonato da Alemanha Oriental | 44 (1948–1990/91) | 8062 | 0 | 0 | 52 | 65 / 19 | 0 | [gdr-1](gdr-1.md) |
-| Campeonato Grego | 90 (1927/28–2025/26) | 18689 | 8900 | 20025 | 69 | 163 / 32 | 0 | [gre-1](gre-1.md) |
+| Campeonato Grego | 90 (1927/28–2025/26) | 18689 | 8900 | 20025 | 69 | 164 / 31 | 0 | [gre-1](gre-1.md) |
 | Campeonato Tcheco | 33 (1993/94–2025/26) | 8234 | 7121 | 0 | 35 | 75 / 1 | 0 | [cze-1](cze-1.md) |
-| Campeonato Tchecoslovaco | 68 (1925–1992/93) | 11791 | 0 | 0 | 66 | 120 / 18 | 0 | [tch-1](tch-1.md) |
-| Campeonato Polonês | 98 (1921–2025/26) | 19667 | 0 | 0 | 103 | 139 / 74 | 0 | [pol-1](pol-1.md) |
+| Campeonato Tchecoslovaco | 68 (1925–1992/93) | 11792 | 0 | 0 | 66 | 121 / 17 | 0 | [tch-1](tch-1.md) |
+| Campeonato Polonês | 98 (1921–2025/26) | 19667 | 0 | 0 | 103 | 139 / 73 | 0 | [pol-1](pol-1.md) |
 | Campeonato Norueguês | 80 (1937/38–2025) | 12368 | 14830 | 11950 | 128 | 116 / 4 | 0 | [nor-1](nor-1.md) |
 | Campeonato Dinamarquês | 112 (1912/13–2025/26) | 14016 | 11661 | 12026 | 72 | 166 / 13 | 0 | [den-1](den-1.md) |
-| Campeonato Cipriota | 86 (1934/35–2025/26) | 13465 | 231 | 0 | 46 | 126 / 38 | 0 | [cyp-1](cyp-1.md) |
+| Campeonato Cipriota | 86 (1934/35–2025/26) | 13465 | 231 | 0 | 46 | 126 / 39 | 0 | [cyp-1](cyp-1.md) |
 | Campeonato Suíço | 127 (1898/99–2025/26) | 21965 | 8232 | 12960 | 65 | 261 / 63 | 0 | [sui-1](sui-1.md) |
-| Campeonato Austríaco | 114 (1911/12–2025/26) | 18777 | 8349 | 12751 | 83 | 239 / 13 | 0 | [aut-1](aut-1.md) |
+| Campeonato Austríaco | 114 (1911/12–2025/26) | 18673 | 8349 | 12751 | 81 | 239 / 13 | 0 | [aut-1](aut-1.md) |
 
 ## Pendências de todas as ligas
 
@@ -99,8 +99,9 @@ Nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 - **sui-1:** Até 1932/33, as tabelas publicadas (Wikipédia, quase sempre cópia da RSSSF) divergem da lista de jogos da RSSSF em alguns gols em várias temporadas, e em alguns jogos refeitos que a RSSSF não lista (1905/06, 1915/16): os jogos ficam como na lista, com a divergência no relatório.
 - **sui-1:** Sem rodadas até 1932/33 (só a data); autores dos gols e cartões só onde a ESPN cobre.
 - **sui-1:** Fora do escopo (decisão do Guilherme, 27/11/2026): 1897/98 (não oficial), 1922/23 (título não dado) e o grupo de acesso e rebaixamento com clubes da 2ª divisão (1987/88 a 2002/03).
-- **aut-1:** Artilheiros só desde 1920/21 (a lista da RSSSF começa aí); autores dos gols e cartões só onde a ESPN cobre.
-- **aut-1:** De 1911/12 a 1915/16, de 1938/39 a 1942/43 e de 1957/58 a 1963/64, alguns jogos foram decididos fora de campo com o placar de campo valendo para os gols das tabelas: o jogo fica 3-0 para o vencedor (como o ogol registra), com o placar de campo na observação.
+- **aut-1:** Autores dos gols e cartões só onde a ESPN cobre.
+- **aut-1:** De 1911/12 a 1915/16 e de 1938/39 a 1942/43, alguns jogos foram decididos fora de campo com o placar de campo valendo para os gols das tabelas: o jogo fica 3-0 para o vencedor (como o ogol registra), com o placar de campo na observação.
+- **aut-1:** Datas: o ogol erra o ano em alguns jogos antigos (corrigidos pela RSSSF); cerca de 280 datas do ogol diferem da RSSSF em dias (a RSSSF às vezes dá a data da rodada) e ficam as do ogol, à espera de uma 3ª fonte.
 - **aut-1:** Fora do escopo (decisão do Guilherme, 02/12/2026): 1944/45 (interrompido, sem campeão) e, de 1985/86 a 1992/93, o grupo intermediário com clubes da 2ª divisão (fica só o grupo do título e a 1ª fase).
 
 ## Com o agente de revisão
@@ -108,7 +109,9 @@ Nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 Decisões da coleta que a revisão confere.
 
 - **ita-1:** Era antiga: as 37 classificações de grupo que diferem dos jogos e a identidade dos clubes antigos (clubes_ita.py, _ANTIGOS).
+- **ita-1:** Era antiga (revisão de 03/12/2026): vice = o finalista derrotado quando a última fase do campeão é uma final (1901 Genoa, 1902 Milan, 1921/22 CCI Fortitudo, 1923/24 Savoia; RC4-004); mando invertido no jogo de volta do calendário da it.wiki (RC4-005); finais em tabela simples lidas (1921/22, 1923/24 a 1925/26).
 - **ned-1:** Identidade de clubes em fusões (GVAV x FC Groningen, SC Enschede x FC Twente, Rapid JC x Roda JC, Alkmaar '54 x AZ, BVV x FC Den Bosch): separados como clubes diferentes, contra o ogol, que junta alguns na ficha do sucessor.
+- **ned-1:** Decisão D-40 (04/12/2026; NED1-001): 1892/93 para o Koninklijke HFC e 1896/97 para o RAP, como o voetbalarchieven.nl; 1888/89 e 1889/90 seguem sem campeão.
 - **sco-1:** Temporadas em que as duas tabelas publicadas erram em clubes diferentes: o ogol fecha com uma delas em cada clube; conferir com uma terceira fonte (jornais da época, fitbastats.com, statto.com).
 - **tur-1:** Kayseri: o Kayserispor de 1966 a 2004 está como Kayseri Erciyesspor (troca de nomes de 2004, como na Wikipédia); o ogol e boa parte da imprensa contam a história no Kayserispor de hoje.
 - **gdr-1:** Identidade dos clubes (coleta/comum-europa/clubes_gdr.py), sobretudo Chemie Leipzig, e o título de 1952/53 (Dynamo Dresden, como a RSSSF); as 19 tabelas que diferem dos jogos.
@@ -116,6 +119,7 @@ Decisões da coleta que a revisão confere.
 - **gre-1:** Era antiga: o mesmo critério na fase nacional (1930/31, 1931/32, 1953/54, 1956/57, 1957/58, 1958/59 com trocas).
 - **gre-1:** Identidade: Chalkidona em 2004/05 (o ogol põe no Atromitos, que absorveu o clube em 2005); Rodos x AE Rodos e AO Kerkyra x PAE Kerkyra separados como na Wikipédia; Megas Alexandros (1959/60) como Pierikos.
 - **gre-1:** Desempates de posição que só estão nas notas da Wikipédia (1959/60 a 1966/67, 1973/74, 1982/83, 1983/84), sem data.
+- **gre-1:** Decisão D-32 b (04/12/2026; GRE1-001): de 2007/08 a 2016/17, do 2º ao 5º pela tabela do play-off europeu, com os números da fase regular. 1932/33: AEK 1-2 Aris e Aris x AEK não disputado (as Wikipédias e as listas de campeões contra a RSSSF; GRE1-002). 2019/20: a punição de Xanthi e Panionios contada uma vez (GRE1-004).
 - **cze-1:** Identidade: o Dukla Praha histórico (1993/94) separado do 1. FK Příbram (o ogol usa o mesmo código) e do FK Dukla Praha de hoje; Bohemians 1905 x Bohemians de Střížkov (2008/09 e 2009/10).
 - **cze-1:** Classificação com grupos (2018/19, 2019/20, desde 2021/22): do 7º ao 10º pela fase regular (o play-off europeu não muda a posição).
 - **tch-1:** Identidade pelos links da Wikipédia através das trocas de nome da era comunista; o Dukla Praha histórico é o mesmo do `cze-1` em 1993/94, mas a RSSSF diz que ele é hoje o Marila Příbram (no `cze-1`, Příbram ficou à parte, pela Wikipédia).
@@ -137,8 +141,9 @@ Decisões da coleta que a revisão confere.
 - **sui-1:** 2011/12: o Xamax, excluído depois de 18 rodadas, fica sem números na classificação, mas os jogos dele contam para os adversários (como a tabela da Wikipédia).
 - **sui-1:** W.O. da RSSSF ("awd 3-0") com a direção que fecha com a tabela do grupo quando a nota é ambígua (1905/06).
 - **aut-1:** Identidade pelos links da Wikipédia, com duas exceções: o artigo do Admira Wacker cobre também o SC Wacker Wien (até a fusão de 1971) e o VfB Mödling (até a de 1997), que jogaram contra o Admira, e aí vale o nome visível; e o link "SV Austria Salzburg" (o clube refundado em 2005) nas temporadas antigas é o Austria Salzburg de antes de 2005, que fica com o Red Bull Salzburg. Rapid Viena, First Vienna e Admira Wacker com o mesmo nome do ger-1.
+- **aut-1:** Decisão D-29 h (04/12/2026): Wacker Innsbruck, Swarovski Tirol e Tirol Innsbruck num clube; o de 2002 à parte. 1. Wiener Neustädter SC (1908) e SC Wiener Neustadt (2008) separados (AUT1-003).
 - **aut-1:** Clubes que o ogol junta num código e a Wikipédia separa (Innsbruck, Klagenfurt, Linz, Nicholson/FC Wien, Reichsbahn/Ostbahn): o importador escolhe o membro que está nas tabelas da temporada (FAMILIAS).
-- **aut-1:** W.O. de mesa com o placar de campo nas tabelas (1911/12 a 1915/16, 1938/39 a 1942/43, 1957/58 a 1963/64): fica o 3-0, e o cálculo das tabelas usa os gols de campo quando eles fecham (MESA e a regra automática do 3-0 do ogol).
+- **aut-1:** W.O. de mesa com o placar de campo nas tabelas (1911/12 a 1915/16, 1938/39 a 1942/43): fica o 3-0, e o cálculo das tabelas usa os gols de campo (MESA e a regra do 3-0 do ogol). Os demais W.O. pelas notas "awd" da RSSSF, com a nota na observação. O 3-0 do ogol que fecha com as tabelas e difere da matriz da Wikipédia é placar de campo (a matriz troca o mando nesses jogos).
 - **aut-1:** 1935/36: Austria x Libertas não disputado, derrota por 0-0 para os dois; 1941/42: os jogos do Sturm, que desistiu, anulados; 1980/81: a tabela da Wikipédia dá 49 gols sofridos ao Sport-Club (são 69; a soma não fecha).
 
 ## Próximas ligas

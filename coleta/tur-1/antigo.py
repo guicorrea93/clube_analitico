@@ -156,6 +156,9 @@ def montar(tab: dict, nomes: dict, ocorr: dict) -> list[tuple]:
         conferidas = divergentes = 0
         tabelas_ed = []
         for tb in r["tabelas"]:
+            if re.search(r"(?i)qualif", tb.get("secao") or ""):   # TUR1-001: 1946, o grupo de Istambul não é a liga
+                ocorr[T].append(f"tabela da Wikipédia de outra fase, fora da classificação: {tb['secao']}")
+                continue
             linhas_tb = []
             for x in tb["times"]:
                 c = chave(x["nome"], None, a1)

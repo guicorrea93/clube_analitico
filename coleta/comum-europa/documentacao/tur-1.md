@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 20971; **gols:** 54296; **gols com autor:** 13891 (26%); **cartões:** 23395; **jogos com estatísticas** (chutes, faltas, escanteios): 3057.
 - **Clubes:** 168; **artilheiros:** 68 temporadas com artilheiro (72 linhas, com empates).
 - **Classificação final:** 97 temporadas; **rodada a rodada:** 66 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 2185 linhas, de 148 tabelas.
+- **Tabelas publicadas guardadas para conferência:** 2181 linhas, de 148 tabelas.
 - **Observação da competição:** 1ª divisão turca desde a criação da liga nacional (1959): Millî Lig, 1. Lig (1963/64) e Süper Lig (2001/02). Em 1959, dois grupos e final; em 1962/63, dois grupos, grupo final e grupo de classificação; em 2011/12, fase regular e play-offs. Os campeonatos anteriores (Türkiye Futbol Şampiyonası, 1924-1951, e Millî Küme, 1937-1950) não são contados pela federação e ficam de fora.
 
 ## 2. Fontes e regras
@@ -27,7 +27,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF, Wikipédia): 128 tabelas fecham com os jogos e 30 divergem (divergência sempre explicada no relatório).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF, Wikipédia): 128 tabelas fecham com os jogos e 29 divergem (divergência sempre explicada no relatório).
 - Temporadas em que nenhuma tabela publicada fecha: 1959/60, 1960/61, 1965/66, 1977/78, 2002/03, 2016/17, 1924 (Şampiyonası), 1927 (Şampiyonası), 1932 (Şampiyonası), 1933 (Şampiyonası), 1934 (Şampiyonası), 1935 (Şampiyonası), 1938 (Millî Küme), 1939 (Millî Küme), 1940 (Şampiyonası), 1941 (Şampiyonası), 1946 (Şampiyonası), 1956/57 (Federasyon Kupası).
 - Temporadas com alguma tabela divergente: 1959, 1959/60, 1960/61, 1962/63, 1965/66, 1977/78, 1988/89, 2002/03, 2011/12, 2016/17, 1938 (Millî Küme), 1939 (Millî Küme), 1940 (Millî Küme), 1945 (Millî Küme), 1946 (Millî Küme), 1946 (Şampiyonası), 1947 (Millî Küme), 1956/57 (Federasyon Kupası).
 - Temporadas com número de jogos diferente do turno e returno completo: 2011/12 (330 de 306).
@@ -90,7 +90,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1944 (Şampiyonası): 4 clubes
 - 1945 (Millî Küme): 8 clubes
 - 1945 (Şampiyonası): 7 clubes
-- 1946 (Millî Küme): 8 clubes
+- 1946 (Millî Küme): 6 clubes
 - 1946 (Şampiyonası): 4 clubes
 - 1947 (Millî Küme): 8 clubes
 - 1947 (Şampiyonası): 3 clubes
@@ -238,7 +238,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Ankaragücü: 1
 - Göztepe: 1
 
-**Rebaixamentos:** 181 no total; quem mais caiu: Samsunspor (7), Kayseri Erciyesspor (7), Adana Demirspor (6), Karşıyaka (6), Ankaragücü (6).
+**Rebaixamentos:** 185 no total; quem mais caiu: Samsunspor (7), Kayseri Erciyesspor (7), Adana Demirspor (6), Karşıyaka (6), Ankaragücü (6).
 
 **Punições em pontos:**
 
@@ -257,8 +257,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1938 (Millî Küme): Altay -1
 - 1938 (Millî Küme): Fenerbahçe -10
 - 1939 (Millî Küme): Galatasaray -1
-- 1946 (Millî Küme): Vefa 11
-- 1946 (Millî Küme): Galatasaray 8
 
 ## 7. Correções e decisões (com o motivo)
 
@@ -266,9 +264,8 @@ Registradas em `coleta/tur-1/importar.py`; cada uma também aparece no relatóri
 
 ### Placares corrigidos (`CORRECOES`)
 
-- **1199753:** [Samsunspor, Gençlerbirliği, 2, 2] o ogol dá 0-2; football-data e engsoccerdata; com os três jogos corrigidos, as linhas de Samsunspor, Gençlerbirliği e Kocaelispor na tabela da Wikipédia fecham
+- **1199753:** [Gençlerbirliği, Samsunspor, 2, 2] o ogol dá 0-2; 2-2 em Ancara pelo transfermarkt e pela matriz da Wikipédia turca; football-data e engsoccerdata; com os três jogos corrigidos, as linhas de Samsunspor, Gençlerbirliği e Kocaelispor na tabela da Wikipédia fecham
 - **1199833:** [Kocaelispor, Samsunspor, 0, 1] o ogol dá Samsunspor 0-0 Kocaelispor; football-data e engsoccerdata; com os três jogos corrigidos, as linhas de Samsunspor, Gençlerbirliği e Kocaelispor na tabela da Wikipédia fecham
-- **1199908:** [Gençlerbirliği, Samsunspor, 2, 0] o ogol dá Samsunspor 0-2 Gençlerbirliği (mando invertido); football-data e engsoccerdata; com os três jogos corrigidos, as linhas de Samsunspor, Gençlerbirliği e Kocaelispor na tabela da Wikipédia fecham
 - **196346:** [Trabzonspor, Diyarbakırspor, 3, 0] o ogol dá 2-1; matriz da Wikipédia, football-data e engsoccerdata dão 3-0, e a tabela da Wikipédia fecha
 - **196378:** [Gaziantepspor, Malatyaspor, 1, 0] o ogol dá 0-1; matriz da Wikipédia, football-data e engsoccerdata dão 1-0, e a tabela da Wikipédia fecha
 - **196380:** [Samsunspor, Diyarbakırspor, 1, 0] o ogol dá 0-1; matriz da Wikipédia, football-data e engsoccerdata dão 1-0, e a tabela da Wikipédia fecha

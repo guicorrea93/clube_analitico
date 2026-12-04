@@ -35,6 +35,7 @@ sys.path.append(str(AQUI.parent / "gre-1"))   # fichas e seções da Wikipédia,
 sys.path.append(str(AQUI.parent / "cze-1"))   # leitor das páginas de temporada da RSSSF (mesmo formato)
 import clubes_sui as clubes  # noqa: E402
 import notas_wiki  # noqa: E402
+import rebaixados as rebaixados_m  # noqa: E402
 import rsssf_cze as rsssf  # noqa: E402
 import rsssf_sui  # noqa: E402
 import wiki_gre  # noqa: E402
@@ -93,6 +94,12 @@ DECIDIDOS: dict[tuple, tuple] = {
                                                            "para o St. Gallen (RSSSF; em campo, 0-1)"),
 }
 NAO_REBAIXADOS: dict[tuple, str] = {}
+# rebaixado fora de campo (D-18: marca e explica): (temporada, clube) -> motivo
+REBAIXADO_OBS: dict[tuple, str] = {
+    ("2001/02", "Lugano"): "rebaixado sem licença para 2002/03 (falência)",
+    ("2001/02", "Lausanne-Sport"): "rebaixado sem licença para 2002/03 (falência)",
+    ("2001/02", "Sion"): "rebaixado sem licença para 2002/03",
+}
 EXPLICACOES: dict[str, list[str]] = {}
 # derrota para os dois: temporada -> [(mandante, visitante, fase, motivo)]
 DERROTA_DOIS: dict[str, list[tuple]] = {}
@@ -788,9 +795,12 @@ def main() -> None:
     linhas_rel, criterios = [], {}
 
     wikis = {t: ler_wiki(t) for t in TEMPORADAS}
-    clubes_de = {t: {x["clube"] for tb in w["tbs"] for x in tb["times"]} for t, w in wikis.items()}
     ogol = {t: carregar_ogol(t) for t in TEMPORADAS + ["2026/27"] if t >= OGOL_DESDE}
-    clubes_de["2026/27"] = {c for j in ogol["2026/27"] for c in (j["m"], j["v"])}
+    # quem estava na liga: pelos jogos do ogol (sem os clubes que só jogaram o play-off ou o grupo de acesso) ou,
+    # antes dele, pelas tabelas da 1ª divisão do artigo (SUI1-001, NOR1-002: as outras faziam quem caiu parecer que ficou)
+    clubes_de = {t: (rebaixados_m.clubes_pelos_jogos(ogol[t]) if ogol.get(t) else
+                     rebaixados_m.clubes_pelas_tabelas(w["tbs"])) for t, w in wikis.items()}
+    clubes_de["2026/27"] = rebaixados_m.clubes_pelos_jogos(ogol["2026/27"])
     for t, lista in EXTRAS_OGOL.items():
         for d, m, v, gm, gv, fase, obs, fonte in lista:
             ogol[t].append({"data": d, "hora": None, "m": m, "v": v, "nm": m, "nv": v, "gm": gm, "gv": gv, "rodada": None,
@@ -1262,6 +1272,10 @@ def main() -> None:
                 obs.append(notas_tb[c])
             if t in EXCLUI_CLUBE and EXCLUI_CLUBE[t][0] == c:
                 obs.append(EXCLUI_CLUBE[t][1])
+            if (t, c) in NAO_REBAIXADOS:   # saiu da liga sem cair (D-18)
+                obs.append(f"não caiu: {NAO_REBAIXADOS[(t, c)]}")
+            if (t, c) in REBAIXADO_OBS and c in rebaixados:
+                obs.append(REBAIXADO_OBS[(t, c)])
             aj = (oficial[c] - p) if c in oficial else ajuste.get(c, 0) + b
             tab["classificacao_final"].append({
                 "temporada": t, "posicao": pos, "clube": clubes.exibicao(c), "jogos": j_, "vitorias": v_, "empates": e_,

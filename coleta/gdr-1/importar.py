@@ -41,6 +41,8 @@ MESES["sept"] = 9
 FASES_EN = [(r"(?i)qualif", "Eliminatória"), (r"(?i)quarter", "Quartas de final"), (r"(?i)semi", "Semifinal"),
             (r"(?i)^final", "Final")]
 # explicação das divergências que sobram (vai para o relatório)
+# punição que só a tabela da RSSSF traz (a inglesa não), confirmada por outra fonte: (temporada, clube) -> fonte
+PUNICOES = {("1967/68", "Vorwärts Frankfurt/Oder"): "Wikipédia alemã, DDR-Fußball-Oberliga 1967/68: \"Abzug 2\""}
 EXPLICACOES: dict[int, list[str]] = {
     1951: ["a tabela final da RSSSF de 1951/52 não traz o 3º, o 4º e o 5º colocados: a ordem e a conferência ficam com a "
            "tabela da Wikipédia"],
@@ -322,6 +324,18 @@ def main() -> None:
         elif campeao != ordem[0]:
             ocorr[a].append(f"campeão da lista da RSSSF ({clubes.exibicao(campeao)}) diferente do 1º da tabela ({clubes.exibicao(ordem[0])})")
         pts_of = {x["clube"]: x["pontos"] for x in (base or [])}
+        # punição (pontos da tabela diferentes dos jogos) só com as duas fontes de acordo (GDR1-002: Aue 1967/68, FC Berlin
+        # 1990/91 e Wismut Gera 1966/67 eram erro de digitação da RSSSF); senão, ficam os pontos dos jogos
+        pts_w = {x["clube"]: x["pontos"] for x in (linhas_w if tb_w else [])}
+        for c in list(pts_of):
+            p_jogos = calc[c][6] if c in calc else None
+            if p_jogos is None or pts_of[c] == p_jogos:
+                continue
+            if pts_w.get(c) != pts_of[c] and (T, c) not in PUNICOES:
+                ocorr[a].append(f"pontos da tabela {'da RSSSF' if base is tb_rs else 'da Wikipédia'} diferentes dos jogos "
+                                f"sem a outra fonte confirmar: {clubes.exibicao(c)} {pts_of[c]} (jogos {p_jogos}); fica "
+                                f"{p_jogos}, sem punição")
+                pts_of[c] = p_jogos
         for pos, c in enumerate(ordem, 1):
             j_, v_, e_, d_, gp, gc, p = calc[c]
             pts = pts_of.get(c, p)

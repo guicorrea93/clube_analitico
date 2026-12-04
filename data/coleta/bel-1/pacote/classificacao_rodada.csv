@@ -23512,7 +23512,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,1,Charleroi,10,1,1,0,1,0,0,0,rebaixamento
 2001/02,1,Standard Liège,11,1,1,0,1,0,0,0,meio
 2001/02,1,RWD Molenbeek,12,0,1,0,0,1,0,1,meio
-2001/02,1,Sint-Truiden,13,0,1,0,0,1,2,4,rebaixamento
+2001/02,1,Sint-Truiden,13,0,1,0,0,1,2,4,meio
 2001/02,1,Westerlo,14,0,1,0,0,1,2,4,meio
 2001/02,1,Antwerp,15,0,1,0,0,1,0,3,meio
 2001/02,1,KSK Beveren,16,0,1,0,0,1,1,5,meio
@@ -23530,7 +23530,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,2,Antwerp,10,3,2,1,0,1,3,3,rebaixamento
 2001/02,2,Sint-Truiden,11,3,2,1,0,1,6,7,meio
 2001/02,2,Eendracht Aalst,12,3,2,1,0,1,1,5,meio
-2001/02,2,Lierse,13,2,2,0,2,0,2,2,rebaixamento
+2001/02,2,Lierse,13,2,2,0,2,0,2,2,meio
 2001/02,2,Lokeren,14,1,2,0,1,1,1,2,meio
 2001/02,2,KSK Beveren,15,1,2,0,1,1,2,6,meio
 2001/02,2,RWD Molenbeek,16,0,2,0,0,2,0,2,meio
@@ -23548,7 +23548,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,3,Germinal Beerschot,10,4,3,1,1,1,9,6,rebaixamento
 2001/02,3,Charleroi,11,4,3,1,1,1,1,3,meio
 2001/02,3,Excelsior Mouscron,12,3,3,1,0,2,7,4,meio
-2001/02,3,Antwerp,13,3,3,1,0,2,4,5,rebaixamento
+2001/02,3,Antwerp,13,3,3,1,0,2,4,5,meio
 2001/02,3,Lokeren,14,1,3,0,1,2,2,4,meio
 2001/02,3,KSK Beveren,15,1,3,0,1,2,3,12,meio
 2001/02,3,RWD Molenbeek,16,0,3,0,0,3,1,4,meio
@@ -23566,7 +23566,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,4,Lierse,10,6,4,1,3,0,4,3,rebaixamento
 2001/02,4,Germinal Beerschot,11,5,4,1,2,1,11,8,meio
 2001/02,4,Excelsior Mouscron,12,3,4,1,0,3,7,5,meio
-2001/02,4,Westerlo,13,3,4,1,0,3,9,9,rebaixamento
+2001/02,4,Westerlo,13,3,4,1,0,3,9,9,meio
 2001/02,4,Antwerp,14,3,4,1,0,3,5,7,meio
 2001/02,4,RWD Molenbeek,15,1,4,0,1,3,3,6,meio
 2001/02,4,Lokeren,16,1,4,0,1,3,2,5,meio
@@ -23584,7 +23584,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,5,KFC Lommel SK,10,6,5,2,0,3,10,16,rebaixamento
 2001/02,5,Germinal Beerschot,11,6,5,1,3,1,12,9,meio
 2001/02,5,Lokeren,12,4,5,1,1,3,6,8,meio
-2001/02,5,Antwerp,13,4,5,1,1,3,5,7,rebaixamento
+2001/02,5,Antwerp,13,4,5,1,1,3,5,7,meio
 2001/02,5,Excelsior Mouscron,14,3,5,1,0,4,8,7,meio
 2001/02,5,Westerlo,15,3,5,1,0,4,11,13,meio
 2001/02,5,RWD Molenbeek,16,1,5,0,1,4,4,8,meio
@@ -23602,7 +23602,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,6,Lierse,10,9,6,2,3,1,8,7,rebaixamento
 2001/02,6,Lokeren,11,7,6,2,1,3,7,8,meio
 2001/02,6,Germinal Beerschot,12,7,6,1,4,1,14,11,meio
-2001/02,6,Excelsior Mouscron,13,6,6,2,0,4,12,8,rebaixamento
+2001/02,6,Excelsior Mouscron,13,6,6,2,0,4,12,8,meio
 2001/02,6,Antwerp,14,4,6,1,1,4,7,10,meio
 2001/02,6,Westerlo,15,3,6,1,0,5,12,15,meio
 2001/02,6,RWD Molenbeek,16,1,6,0,1,5,5,12,meio
@@ -23620,7 +23620,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,7,KFC Lommel SK,10,10,7,3,1,3,14,18,rebaixamento
 2001/02,7,Germinal Beerschot,11,10,7,2,4,1,16,11,meio
 2001/02,7,Excelsior Mouscron,12,9,7,3,0,4,14,9,meio
-2001/02,7,Lierse,13,9,7,2,3,2,8,9,rebaixamento
+2001/02,7,Lierse,13,9,7,2,3,2,8,9,meio
 2001/02,7,Westerlo,14,6,7,2,0,5,13,15,meio
 2001/02,7,Antwerp,15,5,7,1,2,4,9,12,meio
 2001/02,7,KSK Beveren,16,2,7,0,2,5,5,21,meio
@@ -23638,7 +23638,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,8,Charleroi,10,11,8,3,2,3,7,9,rebaixamento
 2001/02,8,KFC Lommel SK,11,11,8,3,2,3,14,18,meio
 2001/02,8,Germinal Beerschot,12,10,8,2,4,2,17,14,meio
-2001/02,8,Lierse,13,9,8,2,3,3,8,11,rebaixamento
+2001/02,8,Lierse,13,9,8,2,3,3,8,11,meio
 2001/02,8,Antwerp,14,8,8,2,2,4,11,12,meio
 2001/02,8,Westerlo,15,7,8,2,1,5,13,15,meio
 2001/02,8,KSK Beveren,16,3,8,0,3,5,6,22,meio
@@ -23656,7 +23656,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,9,Excelsior Mouscron,10,12,9,4,0,5,18,12,rebaixamento
 2001/02,9,Lierse,11,12,9,3,3,3,10,11,meio
 2001/02,9,KFC Lommel SK,12,12,9,3,3,3,16,20,meio
-2001/02,9,Westerlo,13,10,9,3,1,5,15,16,rebaixamento
+2001/02,9,Westerlo,13,10,9,3,1,5,15,16,meio
 2001/02,9,Germinal Beerschot,14,10,9,2,4,3,18,16,meio
 2001/02,9,Antwerp,15,8,9,2,2,5,13,16,meio
 2001/02,9,RWD Molenbeek,16,4,9,1,1,7,8,17,meio
@@ -23674,7 +23674,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,10,Germinal Beerschot,10,13,10,3,4,3,20,17,rebaixamento
 2001/02,10,Excelsior Mouscron,11,12,10,4,0,6,19,14,meio
 2001/02,10,Lierse,12,12,10,3,3,4,11,13,meio
-2001/02,10,KFC Lommel SK,13,12,10,3,3,4,18,24,rebaixamento
+2001/02,10,KFC Lommel SK,13,12,10,3,3,4,18,24,meio
 2001/02,10,Westerlo,14,10,10,3,1,6,16,18,meio
 2001/02,10,Antwerp,15,8,10,2,2,6,14,18,meio
 2001/02,10,RWD Molenbeek,16,7,10,2,1,7,10,18,meio
@@ -23692,7 +23692,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,11,Charleroi,10,14,11,4,2,5,10,15,rebaixamento
 2001/02,11,Eendracht Aalst,11,13,11,4,1,6,11,26,meio
 2001/02,11,Lierse,12,13,11,3,4,4,13,15,meio
-2001/02,11,KFC Lommel SK,13,13,11,3,4,4,20,26,rebaixamento
+2001/02,11,KFC Lommel SK,13,13,11,3,4,4,20,26,meio
 2001/02,11,Westerlo,14,10,11,3,1,7,16,19,meio
 2001/02,11,RWD Molenbeek,15,10,11,3,1,7,11,18,meio
 2001/02,11,Antwerp,16,8,11,2,2,7,15,21,meio
@@ -23710,7 +23710,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,12,Excelsior Mouscron,10,15,12,5,0,7,23,16,rebaixamento
 2001/02,12,Eendracht Aalst,11,13,12,4,1,7,12,29,meio
 2001/02,12,Lierse,12,13,12,3,4,5,14,17,meio
-2001/02,12,KFC Lommel SK,13,13,12,3,4,5,21,29,rebaixamento
+2001/02,12,KFC Lommel SK,13,13,12,3,4,5,21,29,meio
 2001/02,12,Westerlo,14,11,12,3,2,7,17,20,meio
 2001/02,12,Antwerp,15,11,12,3,2,7,17,22,meio
 2001/02,12,RWD Molenbeek,16,11,12,3,2,7,13,20,meio
@@ -23728,7 +23728,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,13,Charleroi,10,17,13,5,2,6,12,20,rebaixamento
 2001/02,13,Westerlo,11,14,13,4,2,7,19,21,meio
 2001/02,13,Eendracht Aalst,12,14,13,4,2,7,13,30,meio
-2001/02,13,KFC Lommel SK,13,14,13,3,5,5,22,30,rebaixamento
+2001/02,13,KFC Lommel SK,13,14,13,3,5,5,22,30,meio
 2001/02,13,Lierse,14,13,13,3,4,6,15,19,meio
 2001/02,13,Antwerp,15,11,13,3,2,8,18,24,meio
 2001/02,13,RWD Molenbeek,16,11,13,3,2,8,15,25,meio
@@ -23746,7 +23746,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,14,Charleroi,10,17,14,5,2,7,13,25,rebaixamento
 2001/02,14,KFC Lommel SK,11,17,14,4,5,5,27,31,meio
 2001/02,14,Westerlo,12,14,14,4,2,8,19,23,meio
-2001/02,14,RWD Molenbeek,13,14,14,4,2,8,19,27,rebaixamento
+2001/02,14,RWD Molenbeek,13,14,14,4,2,8,19,27,meio
 2001/02,14,Eendracht Aalst,14,14,14,4,2,8,15,34,meio
 2001/02,14,Lierse,15,14,14,3,5,6,18,22,meio
 2001/02,14,Antwerp,16,11,14,3,2,9,18,26,meio
@@ -23764,7 +23764,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,15,Charleroi,10,18,15,5,3,7,14,26,rebaixamento
 2001/02,15,KFC Lommel SK,11,18,15,4,6,5,27,31,meio
 2001/02,15,RWD Molenbeek,12,17,15,5,2,8,21,28,meio
-2001/02,15,Westerlo,13,15,15,4,3,8,22,26,rebaixamento
+2001/02,15,Westerlo,13,15,15,4,3,8,22,26,meio
 2001/02,15,Eendracht Aalst,14,15,15,4,3,8,16,35,meio
 2001/02,15,Lierse,15,14,15,3,5,7,19,24,meio
 2001/02,15,Antwerp,16,12,15,3,3,9,19,27,meio
@@ -23782,7 +23782,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,16,Charleroi,10,18,16,5,3,8,14,29,rebaixamento
 2001/02,16,KFC Lommel SK,11,18,16,4,6,6,27,34,meio
 2001/02,16,RWD Molenbeek,12,17,16,5,2,9,23,31,meio
-2001/02,16,Lierse,13,17,16,4,5,7,21,24,rebaixamento
+2001/02,16,Lierse,13,17,16,4,5,7,21,24,meio
 2001/02,16,Westerlo,14,15,16,4,3,9,23,28,meio
 2001/02,16,Antwerp,15,15,16,4,3,9,22,29,meio
 2001/02,16,Eendracht Aalst,16,15,16,4,3,9,16,37,meio
@@ -23800,7 +23800,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,17,Charleroi,10,21,17,6,3,8,15,29,rebaixamento
 2001/02,17,Westerlo,11,18,17,5,3,9,28,32,meio
 2001/02,17,KFC Lommel SK,12,18,17,4,6,7,28,36,meio
-2001/02,17,RWD Molenbeek,13,17,17,5,2,10,23,32,rebaixamento
+2001/02,17,RWD Molenbeek,13,17,17,5,2,10,23,32,meio
 2001/02,17,Lierse,14,17,17,4,5,8,25,29,meio
 2001/02,17,Antwerp,15,16,17,4,4,9,22,29,meio
 2001/02,17,Eendracht Aalst,16,15,17,4,3,10,17,40,meio
@@ -23818,7 +23818,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,18,Charleroi,10,21,18,6,3,9,15,35,rebaixamento
 2001/02,18,KFC Lommel SK,11,21,18,5,6,7,29,36,meio
 2001/02,18,Westerlo,12,18,18,5,3,10,29,36,meio
-2001/02,18,RWD Molenbeek,13,17,18,5,2,11,23,33,rebaixamento
+2001/02,18,RWD Molenbeek,13,17,18,5,2,11,23,33,meio
 2001/02,18,Lierse,14,17,18,4,5,9,26,31,meio
 2001/02,18,Antwerp,15,17,18,4,5,9,24,31,meio
 2001/02,18,Eendracht Aalst,16,15,18,4,3,11,18,46,meio
@@ -23836,7 +23836,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,19,Charleroi,10,24,19,7,3,9,18,36,rebaixamento
 2001/02,19,Westerlo,11,21,19,6,3,10,30,36,meio
 2001/02,19,KFC Lommel SK,12,21,19,5,6,8,29,37,meio
-2001/02,19,Lierse,13,18,19,4,6,9,29,34,rebaixamento
+2001/02,19,Lierse,13,18,19,4,6,9,29,34,meio
 2001/02,19,RWD Molenbeek,14,17,19,5,2,12,24,36,meio
 2001/02,19,Antwerp,15,17,19,4,5,10,25,33,meio
 2001/02,19,Eendracht Aalst,16,15,19,4,3,12,18,47,meio
@@ -23854,7 +23854,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,20,Westerlo,10,24,20,7,3,10,33,37,rebaixamento
 2001/02,20,Charleroi,11,24,20,7,3,10,19,38,meio
 2001/02,20,Lierse,12,21,20,5,6,9,33,35,meio
-2001/02,20,KFC Lommel SK,13,21,20,5,6,9,29,38,rebaixamento
+2001/02,20,KFC Lommel SK,13,21,20,5,6,9,29,38,meio
 2001/02,20,RWD Molenbeek,14,20,20,6,2,12,26,37,meio
 2001/02,20,Antwerp,15,17,20,4,5,11,26,37,meio
 2001/02,20,RAA Louviéroise,16,16,20,3,7,10,23,42,meio
@@ -23872,7 +23872,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,21,Westerlo,10,24,21,7,3,11,33,40,rebaixamento
 2001/02,21,Charleroi,11,24,21,7,3,11,19,40,meio
 2001/02,21,KFC Lommel SK,12,24,21,6,6,9,32,38,meio
-2001/02,21,RWD Molenbeek,13,21,21,6,3,12,28,39,rebaixamento
+2001/02,21,RWD Molenbeek,13,21,21,6,3,12,28,39,meio
 2001/02,21,Lierse,14,21,21,5,6,10,33,36,meio
 2001/02,21,RAA Louviéroise,15,19,21,4,7,10,24,42,meio
 2001/02,21,Antwerp,16,17,21,4,5,12,27,41,meio
@@ -23890,7 +23890,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,22,Westerlo,10,25,22,7,4,11,36,43,rebaixamento
 2001/02,22,Charleroi,11,25,22,7,4,11,22,43,meio
 2001/02,22,RWD Molenbeek,12,24,22,7,3,12,30,40,meio
-2001/02,22,KFC Lommel SK,13,24,22,6,6,10,32,39,rebaixamento
+2001/02,22,KFC Lommel SK,13,24,22,6,6,10,32,39,meio
 2001/02,22,Lierse,14,21,22,5,6,11,34,43,meio
 2001/02,22,Antwerp,15,20,22,5,5,12,29,41,meio
 2001/02,22,RAA Louviéroise,16,19,22,4,7,11,25,44,meio
@@ -23908,7 +23908,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,23,Charleroi,10,28,23,8,4,11,23,43,rebaixamento
 2001/02,23,KFC Lommel SK,11,27,23,7,6,10,35,40,meio
 2001/02,23,Westerlo,12,26,23,7,5,11,38,45,meio
-2001/02,23,RWD Molenbeek,13,25,23,7,4,12,31,41,rebaixamento
+2001/02,23,RWD Molenbeek,13,25,23,7,4,12,31,41,meio
 2001/02,23,Lierse,14,21,23,5,6,12,35,45,meio
 2001/02,23,Antwerp,15,21,23,5,6,12,32,44,meio
 2001/02,23,RAA Louviéroise,16,20,23,4,8,11,25,44,meio
@@ -23926,7 +23926,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,24,Westerlo,10,29,24,8,5,11,42,45,rebaixamento
 2001/02,24,Charleroi,11,29,24,8,5,11,24,44,meio
 2001/02,24,KFC Lommel SK,12,28,24,7,7,10,38,43,meio
-2001/02,24,RWD Molenbeek,13,25,24,7,4,13,31,45,rebaixamento
+2001/02,24,RWD Molenbeek,13,25,24,7,4,13,31,45,meio
 2001/02,24,RAA Louviéroise,14,23,24,5,8,11,28,45,meio
 2001/02,24,Lierse,15,22,24,5,7,12,36,46,meio
 2001/02,24,Antwerp,16,22,24,5,7,12,35,47,meio
@@ -23944,7 +23944,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,25,Charleroi,10,32,25,9,5,11,29,44,rebaixamento
 2001/02,25,KFC Lommel SK,11,31,25,8,7,10,41,43,meio
 2001/02,25,Westerlo,12,29,25,8,5,12,42,47,meio
-2001/02,25,RWD Molenbeek,13,28,25,8,4,13,32,45,rebaixamento
+2001/02,25,RWD Molenbeek,13,28,25,8,4,13,32,45,meio
 2001/02,25,RAA Louviéroise,14,23,25,5,8,12,28,48,meio
 2001/02,25,Lierse,15,22,25,5,7,13,37,49,meio
 2001/02,25,Antwerp,16,22,25,5,7,13,35,52,meio
@@ -23962,7 +23962,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,26,Charleroi,10,32,26,9,5,12,30,46,rebaixamento
 2001/02,26,RWD Molenbeek,11,31,26,9,4,13,35,46,meio
 2001/02,26,KFC Lommel SK,12,31,26,8,7,11,41,45,meio
-2001/02,26,Westerlo,13,29,26,8,5,13,42,49,rebaixamento
+2001/02,26,Westerlo,13,29,26,8,5,13,42,49,meio
 2001/02,26,RAA Louviéroise,14,26,26,6,8,12,30,49,meio
 2001/02,26,Lierse,15,25,26,6,7,13,40,50,meio
 2001/02,26,Antwerp,16,23,26,5,8,13,35,52,meio
@@ -23980,7 +23980,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,27,RWD Molenbeek,10,34,27,10,4,13,37,46,rebaixamento
 2001/02,27,Charleroi,11,33,27,9,6,12,31,47,meio
 2001/02,27,KFC Lommel SK,12,31,27,8,7,12,42,50,meio
-2001/02,27,Westerlo,13,30,27,8,6,13,43,50,rebaixamento
+2001/02,27,Westerlo,13,30,27,8,6,13,43,50,meio
 2001/02,27,RAA Louviéroise,14,29,27,7,8,12,32,50,meio
 2001/02,27,Lierse,15,28,27,7,7,13,43,52,meio
 2001/02,27,Antwerp,16,23,27,5,8,14,35,54,meio
@@ -23998,7 +23998,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,28,RWD Molenbeek,10,34,28,10,4,14,37,47,rebaixamento
 2001/02,28,Charleroi,11,33,28,9,6,13,33,50,meio
 2001/02,28,RAA Louviéroise,12,32,28,8,8,12,33,50,meio
-2001/02,28,Lierse,13,31,28,8,7,13,49,55,rebaixamento
+2001/02,28,Lierse,13,31,28,8,7,13,49,55,meio
 2001/02,28,KFC Lommel SK,14,31,28,8,7,13,45,56,meio
 2001/02,28,Westerlo,15,30,28,8,6,14,43,52,meio
 2001/02,28,Antwerp,16,26,28,6,8,14,39,55,meio
@@ -24016,7 +24016,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,29,Charleroi,10,36,29,10,6,13,36,51,rebaixamento
 2001/02,29,RWD Molenbeek,11,34,29,10,4,15,39,50,meio
 2001/02,29,Westerlo,12,33,29,9,6,14,44,52,meio
-2001/02,29,RAA Louviéroise,13,32,29,8,8,13,33,51,rebaixamento
+2001/02,29,RAA Louviéroise,13,32,29,8,8,13,33,51,meio
 2001/02,29,Lierse,14,31,29,8,7,14,50,58,meio
 2001/02,29,KFC Lommel SK,15,31,29,8,7,14,45,58,meio
 2001/02,29,Antwerp,16,26,29,6,8,15,40,60,meio
@@ -24034,7 +24034,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,30,Charleroi,10,36,30,10,6,14,36,52,rebaixamento
 2001/02,30,RAA Louviéroise,11,35,30,9,8,13,34,51,meio
 2001/02,30,RWD Molenbeek,12,34,30,10,4,16,39,52,meio
-2001/02,30,Westerlo,13,34,30,9,7,14,45,53,rebaixamento
+2001/02,30,Westerlo,13,34,30,9,7,14,45,53,meio
 2001/02,30,KFC Lommel SK,14,34,30,9,7,14,46,58,meio
 2001/02,30,Lierse,15,32,30,8,8,14,51,59,meio
 2001/02,30,Antwerp,16,27,30,6,9,15,41,61,meio
@@ -24052,7 +24052,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,31,Charleroi,10,39,31,11,6,14,38,53,rebaixamento
 2001/02,31,RAA Louviéroise,11,38,31,10,8,13,35,51,meio
 2001/02,31,RWD Molenbeek,12,37,31,11,4,16,40,52,meio
-2001/02,31,Westerlo,13,34,31,9,7,15,45,54,rebaixamento
+2001/02,31,Westerlo,13,34,31,9,7,15,45,54,meio
 2001/02,31,KFC Lommel SK,14,34,31,9,7,15,48,62,meio
 2001/02,31,Lierse,15,32,31,8,8,15,51,60,meio
 2001/02,31,Antwerp,16,28,31,6,10,15,41,61,meio
@@ -24070,7 +24070,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,32,Charleroi,10,39,32,11,6,15,38,56,rebaixamento
 2001/02,32,RWD Molenbeek,11,38,32,11,5,16,41,53,meio
 2001/02,32,RAA Louviéroise,12,38,32,10,8,14,35,52,meio
-2001/02,32,Westerlo,13,35,32,9,8,15,48,57,rebaixamento
+2001/02,32,Westerlo,13,35,32,9,8,15,48,57,meio
 2001/02,32,KFC Lommel SK,14,35,32,9,8,15,50,64,meio
 2001/02,32,Lierse,15,32,32,8,8,16,51,62,meio
 2001/02,32,Antwerp,16,31,32,7,10,15,45,61,meio
@@ -24088,7 +24088,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,33,RWD Molenbeek,10,41,33,12,5,16,45,56,rebaixamento
 2001/02,33,RAA Louviéroise,11,41,33,11,8,14,38,52,meio
 2001/02,33,Charleroi,12,39,33,11,6,16,39,59,meio
-2001/02,33,KFC Lommel SK,13,38,33,10,8,15,53,65,rebaixamento
+2001/02,33,KFC Lommel SK,13,38,33,10,8,15,53,65,meio
 2001/02,33,Westerlo,14,36,33,9,9,15,48,57,meio
 2001/02,33,Lierse,15,32,33,8,8,17,51,64,meio
 2001/02,33,Antwerp,16,31,33,7,10,16,47,64,meio
@@ -24106,7 +24106,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2001/02,34,RWD Molenbeek,10,44,34,13,5,16,50,59,rebaixamento
 2001/02,34,RAA Louviéroise,11,44,34,12,8,14,41,52,meio
 2001/02,34,Charleroi,12,39,34,11,6,17,40,63,meio
-2001/02,34,KFC Lommel SK,13,39,34,10,9,15,54,66,rebaixamento
+2001/02,34,KFC Lommel SK,13,39,34,10,9,15,54,66,meio
 2001/02,34,Westerlo,14,36,34,9,9,16,49,61,meio
 2001/02,34,Lierse,15,35,34,9,8,17,55,65,meio
 2001/02,34,Antwerp,16,31,34,7,10,17,47,67,meio
@@ -27759,7 +27759,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,1,Genk,8,1,1,0,1,0,1,1,meio
 2008/09,1,Germinal Beerschot,9,1,1,0,1,0,1,1,meio
 2008/09,1,KV Mechelen,10,1,1,0,1,0,1,1,meio
-2008/09,1,Club Brugge,11,1,1,0,1,0,1,1,rebaixamento
+2008/09,1,Club Brugge,11,1,1,0,1,0,1,1,meio
 2008/09,1,Zulte Waregem,12,1,1,0,1,0,0,0,meio
 2008/09,1,Lokeren,13,1,1,0,1,0,0,0,meio
 2008/09,1,Tubize,14,0,1,0,0,1,1,2,meio
@@ -27777,7 +27777,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,2,Charleroi,8,3,2,1,0,1,1,1,meio
 2008/09,2,Westerlo,9,3,2,1,0,1,1,3,meio
 2008/09,2,Mons,10,3,2,1,0,1,3,6,meio
-2008/09,2,Germinal Beerschot,11,2,2,0,2,0,2,2,rebaixamento
+2008/09,2,Germinal Beerschot,11,2,2,0,2,0,2,2,meio
 2008/09,2,Roeselare,12,1,2,0,1,1,2,3,meio
 2008/09,2,Dender,13,1,2,0,1,1,2,4,meio
 2008/09,2,Genk,14,1,2,0,1,1,2,4,meio
@@ -27795,7 +27795,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,3,Zulte Waregem,8,4,3,1,1,1,2,2,meio
 2008/09,3,Genk,9,4,3,1,1,1,3,4,meio
 2008/09,3,Kortrijk,10,4,3,1,1,1,4,7,meio
-2008/09,3,Charleroi,11,3,3,1,0,2,1,3,rebaixamento
+2008/09,3,Charleroi,11,3,3,1,0,2,1,3,meio
 2008/09,3,Cercle Brugge,12,3,3,1,0,2,3,6,meio
 2008/09,3,Mons,13,3,3,1,0,2,4,8,meio
 2008/09,3,Roeselare,14,2,3,0,2,1,3,4,meio
@@ -27813,7 +27813,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,4,Charleroi,8,6,4,2,0,2,4,5,meio
 2008/09,4,Lokeren,9,5,4,1,2,1,5,3,meio
 2008/09,4,Germinal Beerschot,10,5,4,1,2,1,5,3,meio
-2008/09,4,Zulte Waregem,11,4,4,1,1,2,3,5,rebaixamento
+2008/09,4,Zulte Waregem,11,4,4,1,1,2,3,5,meio
 2008/09,4,Kortrijk,12,4,4,1,1,2,4,9,meio
 2008/09,4,Cercle Brugge,13,3,4,1,0,3,5,9,meio
 2008/09,4,Mons,14,3,4,1,0,3,5,10,meio
@@ -27831,7 +27831,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,5,Genk,8,7,5,2,1,2,6,6,meio
 2008/09,5,Kortrijk,9,7,5,2,1,2,5,9,meio
 2008/09,5,Cercle Brugge,10,6,5,2,0,3,6,9,meio
-2008/09,5,Charleroi,11,6,5,2,0,3,4,7,rebaixamento
+2008/09,5,Charleroi,11,6,5,2,0,3,4,7,meio
 2008/09,5,Germinal Beerschot,12,5,5,1,2,2,5,4,meio
 2008/09,5,Dender,13,5,5,1,2,2,6,7,meio
 2008/09,5,KV Mechelen,14,5,5,1,2,2,4,7,meio
@@ -27849,7 +27849,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,6,Gent,8,8,6,2,2,2,14,10,meio
 2008/09,6,KV Mechelen,9,8,6,2,2,2,8,8,meio
 2008/09,6,Westerlo,10,8,6,2,2,2,3,6,meio
-2008/09,6,Cercle Brugge,11,7,6,2,1,3,7,10,rebaixamento
+2008/09,6,Cercle Brugge,11,7,6,2,1,3,7,10,meio
 2008/09,6,Zulte Waregem,12,7,6,2,1,3,4,7,meio
 2008/09,6,Mons,13,6,6,2,0,4,7,11,meio
 2008/09,6,Charleroi,14,6,6,2,0,4,5,9,meio
@@ -27867,7 +27867,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,7,Cercle Brugge,8,10,7,3,1,3,11,11,meio
 2008/09,7,Lokeren,9,10,7,2,4,1,8,5,meio
 2008/09,7,Gent,10,9,7,2,3,2,15,11,meio
-2008/09,7,KV Mechelen,11,8,7,2,2,3,9,10,rebaixamento
+2008/09,7,KV Mechelen,11,8,7,2,2,3,9,10,meio
 2008/09,7,Mons,12,7,7,2,1,4,8,12,meio
 2008/09,7,Charleroi,13,7,7,2,1,4,6,10,meio
 2008/09,7,Zulte Waregem,14,7,7,2,1,4,6,10,meio
@@ -27885,7 +27885,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,8,Gent,8,12,8,3,3,2,16,11,meio
 2008/09,8,Kortrijk,9,11,8,3,2,3,7,12,meio
 2008/09,8,Zulte Waregem,10,10,8,3,1,4,10,10,meio
-2008/09,8,Cercle Brugge,11,10,8,3,1,4,12,14,rebaixamento
+2008/09,8,Cercle Brugge,11,10,8,3,1,4,12,14,meio
 2008/09,8,Charleroi,12,10,8,3,1,4,8,11,meio
 2008/09,8,KV Mechelen,13,8,8,2,2,4,10,13,meio
 2008/09,8,Mons,14,7,8,2,1,5,9,14,meio
@@ -27903,7 +27903,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,9,Lokeren,8,14,9,3,5,1,11,6,meio
 2008/09,9,Zulte Waregem,9,13,9,4,1,4,13,10,meio
 2008/09,9,Kortrijk,10,12,9,3,3,3,9,14,meio
-2008/09,9,Charleroi,11,11,9,3,2,4,9,12,rebaixamento
+2008/09,9,Charleroi,11,11,9,3,2,4,9,12,meio
 2008/09,9,Cercle Brugge,12,10,9,3,1,5,13,16,meio
 2008/09,9,Mons,13,8,9,2,2,5,9,14,meio
 2008/09,9,Dender,14,8,9,2,2,5,12,18,meio
@@ -27921,7 +27921,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,10,Lokeren,8,15,10,3,6,1,11,6,meio
 2008/09,10,Charleroi,9,14,10,4,2,4,11,13,meio
 2008/09,10,Zulte Waregem,10,13,10,4,1,5,13,12,meio
-2008/09,10,Cercle Brugge,11,13,10,4,1,5,14,16,rebaixamento
+2008/09,10,Cercle Brugge,11,13,10,4,1,5,14,16,meio
 2008/09,10,Kortrijk,12,12,10,3,3,4,10,18,meio
 2008/09,10,Mons,13,9,10,2,3,5,9,14,meio
 2008/09,10,Dender,14,9,10,2,3,5,14,20,meio
@@ -27939,7 +27939,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,11,Lokeren,8,18,11,4,6,1,14,8,meio
 2008/09,11,Cercle Brugge,9,16,11,5,1,5,16,16,meio
 2008/09,11,Charleroi,10,15,11,4,3,4,13,15,meio
-2008/09,11,Zulte Waregem,11,13,11,4,1,6,13,14,rebaixamento
+2008/09,11,Zulte Waregem,11,13,11,4,1,6,13,14,meio
 2008/09,11,Kortrijk,12,13,11,3,4,4,10,18,meio
 2008/09,11,Mons,13,10,11,2,4,5,9,14,meio
 2008/09,11,Dender,14,10,11,2,4,5,15,21,meio
@@ -27957,7 +27957,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,12,Lokeren,8,19,12,4,7,1,15,9,meio
 2008/09,12,Cercle Brugge,9,16,12,5,1,6,16,19,meio
 2008/09,12,Charleroi,10,15,12,4,3,5,14,17,meio
-2008/09,12,Zulte Waregem,11,14,12,4,2,6,15,16,rebaixamento
+2008/09,12,Zulte Waregem,11,14,12,4,2,6,15,16,meio
 2008/09,12,Dender,12,13,12,3,4,5,16,21,meio
 2008/09,12,Kortrijk,13,13,12,3,4,5,10,19,meio
 2008/09,12,Mons,14,11,12,2,5,5,9,14,meio
@@ -27975,7 +27975,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,13,Cercle Brugge,8,19,13,6,1,6,18,20,meio
 2008/09,13,Gent,9,19,13,5,4,4,26,18,meio
 2008/09,13,Charleroi,10,18,13,5,3,5,17,19,meio
-2008/09,13,Kortrijk,11,16,13,4,4,5,11,19,rebaixamento
+2008/09,13,Kortrijk,11,16,13,4,4,5,11,19,meio
 2008/09,13,Zulte Waregem,12,14,13,4,2,7,15,17,meio
 2008/09,13,Dender,13,14,13,3,5,5,18,23,meio
 2008/09,13,Mons,14,11,13,2,5,6,10,16,meio
@@ -27993,7 +27993,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,14,Lokeren,8,22,14,5,7,2,17,11,meio
 2008/09,14,Cercle Brugge,9,19,14,6,1,7,20,23,meio
 2008/09,14,Charleroi,10,18,14,5,3,6,19,23,meio
-2008/09,14,Zulte Waregem,11,17,14,5,2,7,19,19,rebaixamento
+2008/09,14,Zulte Waregem,11,17,14,5,2,7,19,19,meio
 2008/09,14,Kortrijk,12,17,14,4,5,5,14,22,meio
 2008/09,14,Dender,13,14,14,3,5,6,18,25,meio
 2008/09,14,Tubize,14,11,14,3,2,9,17,28,meio
@@ -28011,7 +28011,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,15,Cercle Brugge,8,22,15,7,1,7,23,24,meio
 2008/09,15,Gent,9,22,15,6,4,5,31,21,meio
 2008/09,15,Zulte Waregem,10,20,15,6,2,7,21,20,meio
-2008/09,15,Kortrijk,11,20,15,5,5,5,17,23,rebaixamento
+2008/09,15,Kortrijk,11,20,15,5,5,5,17,23,meio
 2008/09,15,Charleroi,12,18,15,5,3,7,20,25,meio
 2008/09,15,Mons,13,14,15,3,5,7,16,20,meio
 2008/09,15,Dender,14,14,15,3,5,7,20,30,meio
@@ -28029,7 +28029,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,16,Excelsior Mouscron,8,24,16,7,3,6,23,21,meio
 2008/09,16,Zulte Waregem,9,23,16,7,2,7,23,21,meio
 2008/09,16,Gent,10,23,16,6,5,5,32,22,meio
-2008/09,16,Kortrijk,11,21,16,5,6,5,18,24,rebaixamento
+2008/09,16,Kortrijk,11,21,16,5,6,5,18,24,meio
 2008/09,16,Charleroi,12,18,16,5,3,8,20,26,meio
 2008/09,16,KV Mechelen,13,17,16,4,5,7,17,26,meio
 2008/09,16,Dender,14,15,16,3,6,7,21,31,meio
@@ -28047,7 +28047,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,17,Lokeren,8,27,17,6,9,2,22,14,meio
 2008/09,17,Zulte Waregem,9,24,17,7,3,7,25,23,meio
 2008/09,17,Gent,10,23,17,6,5,6,33,24,meio
-2008/09,17,Kortrijk,11,22,17,5,7,5,18,24,rebaixamento
+2008/09,17,Kortrijk,11,22,17,5,7,5,18,24,meio
 2008/09,17,Charleroi,12,21,17,6,3,8,22,26,meio
 2008/09,17,KV Mechelen,13,18,17,4,6,7,19,28,meio
 2008/09,17,Mons,14,15,17,3,6,8,19,24,meio
@@ -28065,7 +28065,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,18,Excelsior Mouscron,8,28,18,8,4,6,29,23,meio
 2008/09,18,Gent,9,26,18,7,5,6,35,25,meio
 2008/09,18,Kortrijk,10,25,18,6,7,5,20,25,meio
-2008/09,18,Zulte Waregem,11,24,18,7,3,8,26,25,rebaixamento
+2008/09,18,Zulte Waregem,11,24,18,7,3,8,26,25,meio
 2008/09,18,Charleroi,12,21,18,6,3,9,23,28,meio
 2008/09,18,Germinal Beerschot,13,18,18,4,6,8,22,24,meio
 2008/09,18,KV Mechelen,14,18,18,4,6,8,19,31,meio
@@ -28083,7 +28083,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,19,Excelsior Mouscron,8,29,19,8,5,6,31,25,meio
 2008/09,19,Kortrijk,9,28,19,7,7,5,21,25,meio
 2008/09,19,Zulte Waregem,10,27,19,8,3,8,29,26,meio
-2008/09,19,Gent,11,26,19,7,5,7,36,27,rebaixamento
+2008/09,19,Gent,11,26,19,7,5,7,36,27,meio
 2008/09,19,Charleroi,12,21,19,6,3,10,24,31,meio
 2008/09,19,Germinal Beerschot,13,21,19,5,6,8,23,24,meio
 2008/09,19,KV Mechelen,14,19,19,4,7,8,21,33,meio
@@ -28101,7 +28101,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,20,Gent,8,29,20,8,5,7,41,29,meio
 2008/09,20,Excelsior Mouscron,9,29,20,8,5,7,31,27,meio
 2008/09,20,Zulte Waregem,10,28,20,8,4,8,30,27,meio
-2008/09,20,Kortrijk,11,28,20,7,7,6,22,28,rebaixamento
+2008/09,20,Kortrijk,11,28,20,7,7,6,22,28,meio
 2008/09,20,Germinal Beerschot,12,24,20,6,6,8,25,25,meio
 2008/09,20,Charleroi,13,21,20,6,3,11,26,36,meio
 2008/09,20,KV Mechelen,14,20,20,4,8,8,22,34,meio
@@ -28119,7 +28119,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,21,Zulte Waregem,8,31,21,9,4,8,32,28,meio
 2008/09,21,Lokeren,9,30,21,7,9,5,26,20,meio
 2008/09,21,Excelsior Mouscron,10,29,21,8,5,8,31,29,meio
-2008/09,21,Kortrijk,11,28,21,7,7,7,22,30,rebaixamento
+2008/09,21,Kortrijk,11,28,21,7,7,7,22,30,meio
 2008/09,21,Germinal Beerschot,12,25,21,6,7,8,27,27,meio
 2008/09,21,KV Mechelen,13,23,21,5,8,8,27,35,meio
 2008/09,21,Charleroi,14,22,21,6,4,11,28,38,meio
@@ -28137,7 +28137,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,22,Gent,8,33,22,9,6,7,46,32,meio
 2008/09,22,Lokeren,9,33,22,8,9,5,28,21,meio
 2008/09,22,Excelsior Mouscron,10,30,22,8,6,8,31,29,meio
-2008/09,22,Kortrijk,11,29,22,7,8,7,23,31,rebaixamento
+2008/09,22,Kortrijk,11,29,22,7,8,7,23,31,meio
 2008/09,22,Germinal Beerschot,12,26,22,6,8,8,28,28,meio
 2008/09,22,KV Mechelen,13,24,22,5,9,8,30,38,meio
 2008/09,22,Charleroi,14,22,22,6,4,12,28,39,meio
@@ -28155,7 +28155,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,23,Lokeren,8,34,23,8,10,5,28,21,meio
 2008/09,23,Gent,9,33,23,9,6,8,47,35,meio
 2008/09,23,Excelsior Mouscron,10,31,23,8,7,8,32,30,meio
-2008/09,23,Kortrijk,11,30,23,7,9,7,24,32,rebaixamento
+2008/09,23,Kortrijk,11,30,23,7,9,7,24,32,meio
 2008/09,23,Germinal Beerschot,12,29,23,7,8,8,31,29,meio
 2008/09,23,KV Mechelen,13,27,23,6,9,8,32,39,meio
 2008/09,23,Charleroi,14,23,23,6,5,12,29,40,meio
@@ -28173,7 +28173,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,24,Cercle Brugge,8,35,24,10,5,9,35,38,meio
 2008/09,24,Lokeren,9,34,24,8,10,6,28,22,meio
 2008/09,24,Germinal Beerschot,10,32,24,8,8,8,34,29,meio
-2008/09,24,Excelsior Mouscron,11,32,24,8,8,8,33,31,rebaixamento
+2008/09,24,Excelsior Mouscron,11,32,24,8,8,8,33,31,meio
 2008/09,24,KV Mechelen,12,30,24,7,9,8,34,40,meio
 2008/09,24,Kortrijk,13,30,24,7,9,8,24,35,meio
 2008/09,24,Charleroi,14,26,24,7,5,12,32,40,meio
@@ -28191,7 +28191,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,25,Lokeren,8,37,25,9,10,6,31,24,meio
 2008/09,25,Cercle Brugge,9,35,25,10,5,10,36,41,meio
 2008/09,25,Germinal Beerschot,10,33,25,8,9,8,34,29,meio
-2008/09,25,KV Mechelen,11,33,25,8,9,8,35,40,rebaixamento
+2008/09,25,KV Mechelen,11,33,25,8,9,8,35,40,meio
 2008/09,25,Excelsior Mouscron,12,32,25,8,8,9,33,33,meio
 2008/09,25,Kortrijk,13,30,25,7,9,9,26,38,meio
 2008/09,25,Charleroi,14,27,25,7,6,12,32,40,meio
@@ -28209,7 +28209,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,26,Lokeren,8,38,26,9,11,6,31,24,meio
 2008/09,26,Germinal Beerschot,9,36,26,9,9,8,36,29,meio
 2008/09,26,KV Mechelen,10,36,26,9,9,8,37,41,meio
-2008/09,26,Cercle Brugge,11,35,26,10,5,11,36,42,rebaixamento
+2008/09,26,Cercle Brugge,11,35,26,10,5,11,36,42,meio
 2008/09,26,Excelsior Mouscron,12,35,26,9,8,9,34,33,meio
 2008/09,26,Kortrijk,13,30,26,7,9,10,26,39,meio
 2008/09,26,Charleroi,14,28,26,7,7,12,32,40,meio
@@ -28227,7 +28227,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,27,Zulte Waregem,8,39,27,11,6,10,40,32,meio
 2008/09,27,Excelsior Mouscron,9,38,27,10,8,9,35,33,meio
 2008/09,27,Germinal Beerschot,10,36,27,9,9,9,36,31,meio
-2008/09,27,KV Mechelen,11,36,27,9,9,9,37,42,rebaixamento
+2008/09,27,KV Mechelen,11,36,27,9,9,9,37,42,meio
 2008/09,27,Cercle Brugge,12,35,27,10,5,12,36,43,meio
 2008/09,27,Charleroi,13,31,27,8,7,12,33,40,meio
 2008/09,27,Kortrijk,14,30,27,7,9,11,28,42,meio
@@ -28245,7 +28245,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,28,Lokeren,8,42,28,10,12,6,33,24,meio
 2008/09,28,Excelsior Mouscron,9,41,28,11,8,9,38,35,meio
 2008/09,28,KV Mechelen,10,37,28,9,10,9,38,43,meio
-2008/09,28,Germinal Beerschot,11,36,28,9,9,10,37,34,rebaixamento
+2008/09,28,Germinal Beerschot,11,36,28,9,9,10,37,34,meio
 2008/09,28,Cercle Brugge,12,35,28,10,5,13,37,46,meio
 2008/09,28,Charleroi,13,31,28,8,7,13,34,42,meio
 2008/09,28,Kortrijk,14,31,28,7,10,11,29,43,meio
@@ -28263,7 +28263,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,29,Lokeren,8,42,29,10,12,7,33,25,meio
 2008/09,29,Excelsior Mouscron,9,41,29,11,8,10,38,36,meio
 2008/09,29,KV Mechelen,10,40,29,10,10,9,39,43,meio
-2008/09,29,Cercle Brugge,11,38,29,11,5,13,41,47,rebaixamento
+2008/09,29,Cercle Brugge,11,38,29,11,5,13,41,47,meio
 2008/09,29,Germinal Beerschot,12,36,29,9,9,11,38,36,meio
 2008/09,29,Charleroi,13,34,29,9,7,13,35,42,meio
 2008/09,29,Kortrijk,14,31,29,7,10,12,30,45,meio
@@ -28281,7 +28281,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,30,Lokeren,8,45,30,11,12,7,34,25,meio
 2008/09,30,Cercle Brugge,9,41,30,12,5,13,42,47,meio
 2008/09,30,Excelsior Mouscron,10,41,30,11,8,11,38,39,meio
-2008/09,30,KV Mechelen,11,40,30,10,10,10,39,44,rebaixamento
+2008/09,30,KV Mechelen,11,40,30,10,10,10,39,44,meio
 2008/09,30,Germinal Beerschot,12,36,30,9,9,12,38,37,meio
 2008/09,30,Charleroi,13,34,30,9,7,14,36,45,meio
 2008/09,30,Dender,14,31,30,8,7,15,41,52,meio
@@ -28299,7 +28299,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,31,Lokeren,8,48,31,12,12,7,37,25,meio
 2008/09,31,Cercle Brugge,9,41,31,12,5,14,43,49,meio
 2008/09,31,Excelsior Mouscron,10,41,31,11,8,12,38,42,meio
-2008/09,31,KV Mechelen,11,40,31,10,10,11,40,48,rebaixamento
+2008/09,31,KV Mechelen,11,40,31,10,10,11,40,48,meio
 2008/09,31,Germinal Beerschot,12,39,31,10,9,12,40,37,meio
 2008/09,31,Charleroi,13,37,31,10,7,14,37,45,meio
 2008/09,31,Kortrijk,14,32,31,7,11,13,33,52,meio
@@ -28317,7 +28317,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,32,Zulte Waregem,8,49,32,14,7,11,50,36,meio
 2008/09,32,Excelsior Mouscron,9,44,32,12,8,12,41,43,meio
 2008/09,32,KV Mechelen,10,43,32,11,10,11,42,49,meio
-2008/09,32,Cercle Brugge,11,41,32,12,5,15,44,51,rebaixamento
+2008/09,32,Cercle Brugge,11,41,32,12,5,15,44,51,meio
 2008/09,32,Germinal Beerschot,12,39,32,10,9,13,41,40,meio
 2008/09,32,Charleroi,13,37,32,10,7,15,38,47,meio
 2008/09,32,Kortrijk,14,35,32,8,11,13,34,52,meio
@@ -28335,7 +28335,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,33,Genk,8,50,33,15,5,13,48,49,meio
 2008/09,33,Cercle Brugge,9,44,33,13,5,15,46,52,meio
 2008/09,33,Excelsior Mouscron,10,44,33,12,8,13,41,45,meio
-2008/09,33,KV Mechelen,11,43,33,11,10,12,43,52,rebaixamento
+2008/09,33,KV Mechelen,11,43,33,11,10,12,43,52,meio
 2008/09,33,Germinal Beerschot,12,42,33,11,9,13,44,41,meio
 2008/09,33,Charleroi,13,40,33,11,7,15,41,47,meio
 2008/09,33,Dender,14,35,33,9,8,16,43,56,meio
@@ -28353,7 +28353,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2008/09,34,Genk,8,50,34,15,5,14,48,51,meio
 2008/09,34,Cercle Brugge,9,47,34,14,5,15,48,53,meio
 2008/09,34,KV Mechelen,10,46,34,12,10,12,46,52,meio
-2008/09,34,Excelsior Mouscron,11,44,34,12,8,14,42,49,rebaixamento
+2008/09,34,Excelsior Mouscron,11,44,34,12,8,14,42,49,meio
 2008/09,34,Charleroi,12,43,34,12,7,15,43,48,meio
 2008/09,34,Germinal Beerschot,13,42,34,11,9,14,44,42,meio
 2008/09,34,Kortrijk,14,38,34,9,11,14,37,55,meio

@@ -8,8 +8,10 @@ ger-1 (os campeões da Gauliga Ostmark jogaram o Campeonato Alemão), com o mesm
 Identidade (02/12/2026): pelo alvo do link da Wikipédia em cada temporada (LINKS), seguindo os redirecionamentos. Pelos
 links, são o mesmo clube: SK Admira e Admira Wacker; Austria Salzburg (até 2005) e Red Bull Salzburg; SV Amateure e
 Austria Viena; VÖEST Linz e FC Linz; Donawitz e DSV Leoben; SC Bregenz e Schwarz-Weiß Bregenz.
-Ficam separados: Wacker Innsbruck (até 1986), Swarovski Tirol (1986-1992), Tirol Innsbruck (1993-2002) e o Wacker
-Innsbruck de 2002; FC Kärnten, Austria Kärnten e Austria Klagenfurt. Exceções à regra do link: "SV Austria Salzburg" é o
+Decisão do Guilherme (D-29 h, 04/12/2026): Wacker Innsbruck, Swarovski Tirol (1986-1992) e Tirol Innsbruck (1993-2002)
+num clube só, "Wacker Innsbruck" (a mesma vaga, trocando de nome e de sociedade); o Wacker Innsbruck de 2002 à parte.
+Ficam separados: FC Kärnten, Austria Kärnten e Austria Klagenfurt; o 1. Wiener Neustädter SC (1908) e o SC Wiener
+Neustadt (2008), cujo link do primeiro redireciona para o segundo. Exceções à regra do link: "SV Austria Salzburg" é o
 artigo do clube refundado em 2005 (que nunca jogou a 1ª divisão), mas a Wikipédia o usa nas temporadas antigas para o
 Austria Salzburg de antes de 2005: fica o Red Bull Salzburg; o artigo do Admira Wacker cobre também o SC Wacker Wien (até a fusão de 1971) e o VfB Mödling (até a de 1997), que
 jogaram contra o Admira; nele vale o nome visível (link e ARTIGO_COMUM). Correções à mão: o
@@ -33,18 +35,18 @@ CLUBES = {
     'Austria Graz': ['Graz', 'AUT'], 'Grazer AK': ['Graz', 'AUT'], 'Grazer SC': ['Graz', 'AUT'],
     'LUV Graz': ['Graz', 'AUT'], 'Sturm Graz': ['Graz', 'AUT'], 'Grödig': ['Grödig', 'AUT'], 'Hard': ['Hard', 'AUT'],
     'Hartberg': ['Hartberg', 'AUT'], 'Himberg': ['Himberg', 'AUT'], 'Hochstädt': ['Hochstädt', 'AUT'],
-    'SV Horn': ['Horn', 'AUT'], 'Swarovski Tirol': ['Innsbruck', 'AUT'], 'Tirol Innsbruck': ['Innsbruck', 'AUT'],
-    'Wacker Innsbruck': ['Innsbruck', 'AUT'], 'Wacker Innsbruck (2002)': ['Innsbruck', 'AUT'],
-    'Kapfenberger SV': ['Kapfenberg', 'AUT'], 'Austria Klagenfurt': ['Klagenfurt', 'AUT'],
-    'Austria Kärnten': ['Klagenfurt', 'AUT'], 'FC Kärnten': ['Klagenfurt', 'AUT'],
-    'SAK Klagenfurt': ['Klagenfurt', 'AUT'], 'Klingenbach': ['Klingenbach', 'AUT'],
-    'Kremser SC': ['Krems an der Donau', 'AUT'], 'Kufstein': ['Kufstein', 'AUT'], 'Kundl': ['Kundl', 'AUT'],
-    'DSV Leoben': ['Leoben', 'AUT'], 'Blau-Weiß Linz': ['Linz', 'AUT'], 'Donau Linz': ['Linz', 'AUT'],
-    'LASK': ['Linz', 'AUT'], 'SVS Linz': ['Linz', 'AUT'], 'VÖEST Linz': ['Linz', 'AUT'],
-    'Austria Lustenau': ['Lustenau', 'AUT'], 'Marchtrenk': ['Marchtrenk', 'AUT'],
-    'Markersdorf': ['Markersdorf an der Pielach', 'AUT'], 'Mattersburg': ['Mattersburg', 'AUT'],
-    'VfB Mödling': ['Mödling', 'AUT'], 'Neusiedl am See': ['Neusiedl am See', 'AUT'], 'Oberwart': ['Oberwart', 'AUT'],
-    'Pasching': ['Pasching', 'AUT'], 'Puch': ['Puch bei Hallein', 'AUT'], 'Radenthein': ['Radenthein', 'AUT'],
+    'SV Horn': ['Horn', 'AUT'], 'Wacker Innsbruck': ['Innsbruck', 'AUT'],
+    'Wacker Innsbruck (2002)': ['Innsbruck', 'AUT'], 'Kapfenberger SV': ['Kapfenberg', 'AUT'],
+    'Austria Klagenfurt': ['Klagenfurt', 'AUT'], 'Austria Kärnten': ['Klagenfurt', 'AUT'],
+    'FC Kärnten': ['Klagenfurt', 'AUT'], 'SAK Klagenfurt': ['Klagenfurt', 'AUT'],
+    'Klingenbach': ['Klingenbach', 'AUT'], 'Kremser SC': ['Krems an der Donau', 'AUT'],
+    'Kufstein': ['Kufstein', 'AUT'], 'Kundl': ['Kundl', 'AUT'], 'DSV Leoben': ['Leoben', 'AUT'],
+    'Blau-Weiß Linz': ['Linz', 'AUT'], 'Donau Linz': ['Linz', 'AUT'], 'LASK': ['Linz', 'AUT'],
+    'SVS Linz': ['Linz', 'AUT'], 'VÖEST Linz': ['Linz', 'AUT'], 'Austria Lustenau': ['Lustenau', 'AUT'],
+    'Marchtrenk': ['Marchtrenk', 'AUT'], 'Markersdorf': ['Markersdorf an der Pielach', 'AUT'],
+    'Mattersburg': ['Mattersburg', 'AUT'], 'VfB Mödling': ['Mödling', 'AUT'],
+    'Neusiedl am See': ['Neusiedl am See', 'AUT'], 'Oberwart': ['Oberwart', 'AUT'], 'Pasching': ['Pasching', 'AUT'],
+    'Puch': ['Puch bei Hallein', 'AUT'], 'Radenthein': ['Radenthein', 'AUT'],
     'Radenthein/Villacher SV': ['Radenthein', 'AUT'], 'Rankweil': ['Rankweil', 'AUT'],
     'SV Ried': ['Ried im Innkreis', 'AUT'], 'Red Bull Salzburg': ['Salzburgo', 'AUT'],
     'Salzburger AK': ['Salzburgo', 'AUT'], 'St. Veit': ['Sankt Veit an der Glan', 'AUT'],
@@ -66,13 +68,13 @@ CLUBES = {
     'Voitsberg': ['Voitsberg', 'AUT'], 'Flavia Solva': ['Wagna', 'AUT'],
     'Waidhofen/Ybbs': ['Waidhofen an der Ybbs', 'AUT'], 'Wals-Grünau': ['Wals-Siezenheim', 'AUT'],
     'WSG Tirol': ['Wattens', 'AUT'], 'Hertha Wels': ['Wels', 'AUT'], 'Union Wels': ['Wels', 'AUT'],
-    'Admira Wiener Neustadt': ['Wiener Neustadt', 'AUT'], 'Wacker Wiener Neustadt': ['Wiener Neustadt', 'AUT'],
-    'Wiener Neustadt': ['Wiener Neustadt', 'AUT'], 'Wiener Neustädter SC (1908)': ['Wiener Neustadt', 'AUT'],
+    '1. Wiener Neustädter SC': ['Wiener Neustadt', 'AUT'], 'Admira Wiener Neustadt': ['Wiener Neustadt', 'AUT'],
+    'SC Wiener Neustadt': ['Wiener Neustadt', 'AUT'], 'Wacker Wiener Neustadt': ['Wiener Neustadt', 'AUT'],
     'Wolfsberger AC': ['Wolfsberg', 'AUT'], 'Wörgl': ['Wörgl', 'AUT'], 'Zwettl': ['Zwettl', 'AUT'],
 }
 LINKS = {
     '1. Schwechater SC': 'SV Schwechat', '1. Simmeringer SC': 'Simmeringer SC',
-    '1. Wiener Neustädter SC': 'Wiener Neustadt', '1. Wiener Neustädter SC (1908)': 'Wiener Neustädter SC (1908)',
+    '1. Wiener Neustädter SC': '1. Wiener Neustädter SC', '1. Wiener Neustädter SC (1908)': '1. Wiener Neustädter SC',
     ':de:SpC Rudolfshügel': 'Rudolfshügel', 'ASK Bruck/Leitha': 'Bruck/Leitha', 'ASK Voitsberg': 'Voitsberg',
     'ASKÖ Donau Linz': 'Donau Linz', 'ASKÖ Klingenbach': 'Klingenbach', 'ASKÖ Pasching': 'Pasching',
     'ASV Hertha': 'Hertha Viena', 'Admira Wacker': 'Admira Wacker', 'Brigittenauer AC': 'Brigittenauer AC',
@@ -84,7 +86,7 @@ LINKS = {
     'FC Kärnten': 'FC Kärnten', 'FC Linz': 'VÖEST Linz', 'FC Ostmark': 'FC Ostmark', 'FC Puch': 'Puch',
     'FC Red Bull Salzburg': 'Red Bull Salzburg', 'FC Rot-Weiß Rankweil': 'Rankweil', 'FC Rudolfshügel': 'Rudolfshügel',
     'FC St. Veit': 'St. Veit', 'FC Stadlau': 'Stadlau', 'FC Stahl Linz (2013)': 'VÖEST Linz',
-    'FC Swarovski Tirol': 'Swarovski Tirol', 'FC Tirol Innsbruck': 'Tirol Innsbruck', 'FC Union Wels': 'Hertha Wels',
+    'FC Swarovski Tirol': 'Wacker Innsbruck', 'FC Tirol Innsbruck': 'Wacker Innsbruck', 'FC Union Wels': 'Hertha Wels',
     'FC Vorarlberg': 'Schwarz-Weiß Bregenz', 'FC Wacker Innsbruck': 'Wacker Innsbruck',
     'FC Wacker Innsbruck (2002)': 'Wacker Innsbruck (2002)', 'FC Waidhofen/Ybbs': 'Waidhofen/Ybbs',
     'FC Wien': 'FC Wien', 'FK Austria Wien': 'Austria Viena', 'FS Elektra': 'Elektra Viena',
@@ -100,7 +102,7 @@ LINKS = {
     'SC Marchtrenk': 'Marchtrenk', 'SC Neusiedl': 'Neusiedl am See', 'SC Neusiedl am See 1919': 'Neusiedl am See',
     'SC Nicholson': 'Nicholson Viena', 'SC Olympia 33': 'Olympia 33', 'SC Ostbahn XI': 'Ostbahn XI',
     'SC Rapid Oberlaa': 'Rapid Oberlaa', 'SC Rheindorf Altach': 'Rheindorf Altach', 'SC Rudolfshügel': 'Rudolfshügel',
-    'SC Wacker': 'Wacker Viena', 'SC Wacker Wien': 'Wacker Viena', 'SC Wiener Neustadt': 'Wiener Neustadt',
+    'SC Wacker': 'Wacker Viena', 'SC Wacker Wien': 'Wacker Viena', 'SC Wiener Neustadt': 'SC Wiener Neustadt',
     'SC Zwettl': 'Zwettl', 'SCR Hochstädt': 'Hochstädt', 'SK Admira Wien': 'Admira Wacker',
     'SK Amateure Steyr': 'Amateure Steyr', 'SK Austria Klagenfurt (2007)': 'Austria Klagenfurt',
     'SK Austria Kärnten': 'Austria Kärnten', 'SK Bischofshofen': 'Bischofshofen', 'SK Rapid Wien': 'Rapid Viena',
@@ -135,11 +137,10 @@ ARTIGO_COMUM = {"FC Admira Wacker Mödling", "VfB Admira Wacker Mödling", "Admi
                 "FC Admira Wacker Mödling#SK Admira Vienna"}
 FAMILIAS = [
     ["Radenthein", "Radenthein/Villacher SV"], ["FC Wien", "Nicholson Viena"],
-    ["Wacker Innsbruck", "Swarovski Tirol", "Tirol Innsbruck", "Wacker Innsbruck (2002)"],
+    ["Wacker Innsbruck", "Wacker Innsbruck (2002)"],
     ["FC Kärnten", "Austria Kärnten", "Austria Klagenfurt", "SAK Klagenfurt"],
-    ["Wiener Neustadt", "Wiener Neustädter SC (1908)"],
     ["VÖEST Linz", "SVS Linz", "Blau-Weiß Linz"], ["Ostbahn XI", "Reichsbahn Viena"],
-    ["WSG Tirol", "Swarovski Tirol", "Tirol Innsbruck"],
+    ["WSG Tirol", "Wacker Innsbruck"],
 ]
 # nome normalizado (minúsculas, sem acento) -> chave; os mais específicos primeiro
 PADROES = [
@@ -155,12 +156,11 @@ PADROES = [
     (r"wiener af|^waf$", "Wiener AF"), (r"floridsdorf|^fac", "Floridsdorfer AC"), (r"hakoah", "Hakoah Viena"),
     (r"simmering", "Simmeringer SC"), (r"wolfsberg", "Wolfsberger AC"), (r"sturm", "Sturm Graz"),
     (r"grazer ak|^gak", "Grazer AK"), (r"grazer sc", "Grazer SC"), (r"blau.?wei.+linz|bw linz", "Blau-Weiß Linz"),
-    (r"voest|stahl linz|^fc linz", "VÖEST Linz"), (r"lask|linzer ask", "LASK"), (r"swarovski tirol", "Swarovski Tirol"),
-    (r"tirol innsbruck|^fc tirol", "Tirol Innsbruck"), (r"wacker innsbruck|innsbruck", "Wacker Innsbruck"),
+    (r"voest|stahl linz|^fc linz", "VÖEST Linz"), (r"lask|linzer ask", "LASK"), (r"swarovski tirol|tirol innsbruck|^fc tirol|wacker innsbruck|innsbruck", "Wacker Innsbruck"),
     (r"wsg|wattens|^tirol$", "WSG Tirol"), (r"karnten", "FC Kärnten"), (r"altach", "Rheindorf Altach"), (r"ried", "SV Ried"),
     (r"mattersburg", "Mattersburg"), (r"kapfenberg", "Kapfenberger SV"), (r"hartberg", "Hartberg"),
     (r"st\.? ?polten|sankt polten", "St. Pölten"), (r"grodig", "Grödig"), (r"pasching", "Pasching"),
-    (r"wiener neustadt|wr\.? neustadt|^neustadt$", "Wiener Neustadt"), (r"leoben|donawitz", "DSV Leoben"), (r"vorwarts steyr|steyr", "Vorwärts Steyr"),
+    (r"wiener neustadter|wr\.? neustadter", "1. Wiener Neustädter SC"), (r"wiener neustadt|wr\.? neustadt|^neustadt$", "SC Wiener Neustadt"), (r"leoben|donawitz", "DSV Leoben"), (r"vorwarts steyr|steyr", "Vorwärts Steyr"),
     (r"bregenz", "Schwarz-Weiß Bregenz"), (r"dornbirn", "Dornbirn"), (r"eisenstadt", "SC Eisenstadt"), (r"krems", "Kremser SC"),
     (r"schwechat", "SV Schwechat"), (r"hertha wels|wels", "Hertha Wels"), (r"slovan|hac", "Slovan HAC"),
     (r"brigittenau", "Brigittenauer AC"), (r"favoritner ac|favac", "Favoritner AC"), (r"rudolfshugel", "Rudolfshügel"),

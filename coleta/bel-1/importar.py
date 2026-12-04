@@ -36,6 +36,7 @@ import clubes_bel as clubes  # noqa: E402
 from edicoes import DADOS, RAIZ, TEMPORADAS, nome_oficial, temporada, wiki_titulo  # noqa: E402
 from pacote import gravar  # noqa: E402
 import notas_wiki  # noqa: E402
+import rebaixados as rebaixados_m  # noqa: E402
 from rsssf_bel import ler as ler_hist  # noqa: E402
 from wiki_tabela import _fecha, limpar, resultados as wiki_resultados, tabelas as wiki_tabelas  # noqa: E402
 
@@ -82,6 +83,16 @@ EXPLICACOES: dict[int, list[str]] = {
            "2-1)"],
     2019: ["a tabela da Wikipédia dá 36-53 gols ao Sint-Truiden; os jogos (com o 3-3 do jogo suspenso contra o Genk, que vale) "
            "dão 33-50, e a mesma tabela fecha para o Genk"],
+}
+# data do ogol corrigida quando o football-data e o transfermarkt concordam contra ele (BEL1-004): id do jogo no ogol ->
+# (data, motivo)
+_FD_TM = "football-data e transfermarkt"
+DATAS_OGOL = {
+    "462880": ("2009-02-18", f"o ogol dá 23/01/2009, a data original do jogo adiado; {_FD_TM}"),
+    "4488437": ("2002-12-07", f"o ogol dá 04/12/2002; {_FD_TM}"),
+    "4488438": ("2002-12-07", f"o ogol dá 04/12/2002; {_FD_TM}"),
+    "4488439": ("2002-12-07", f"o ogol dá 04/12/2002; {_FD_TM}"),
+    "4488348": ("2002-08-31", f"o ogol dá 30/08/2002; {_FD_TM}"),
 }
 # placar do ogol corrigido: (ano, mandante, visitante) -> (gols, gols, motivo)
 CORRECOES = {
@@ -176,7 +187,7 @@ def sem_notas(texto: str) -> str:
     """Tira as notas de rodapé ({{efn|...}}, {{refn|...}}, {{#tag:ref|...}}): dentro de uma célula da matriz, o placar citado
     na nota ("Standard vencia por 3–1") viraria outro jogo."""
     while True:
-        m = re.search(r"\{\{\s*(?:efn|refn|#tag:ref)", texto, re.I)
+        m = re.search(r"\{\{\s*(?:efn|refn|#tag:ref)\b", texto, re.I)
         if not m:
             return texto
         texto = texto[:m.start()] + texto[_fecha(texto, m.start()):]
@@ -234,6 +245,8 @@ def carregar_ogol(a: int) -> list[dict]:
         res.append({"data": o["data"], "m": m, "v": v, "nm": o["mandante"], "nv": o["visitante"], "gm": o["gols_mandante"],
                     "gv": o["gols_visitante"], "rodada": int(r.group(1)) if r else None, "fonte": "ogol", "ogol": o,
                     "fase": "Liga", "grupo": None})
+        if str(o["id"]) in DATAS_OGOL:   # BEL1-004
+            res[-1]["data"], res[-1]["obs_data"] = DATAS_OGOL[str(o["id"])][0], f"data corrigida: {DATAS_OGOL[str(o['id'])][1]}"
     return res
 
 
@@ -853,7 +866,7 @@ def main() -> None:
         total = calcular(jogos, pv)
         prox = next((b for b in TEMPORADAS if b > a), None)
         if prox is not None:
-            prox_clubes = ({j[k] for j in ogol[prox] for k in ("m", "v")} if prox >= OGOL_DESDE else None)
+            prox_clubes = (rebaixados_m.clubes_pelos_jogos(ogol[prox]) if prox >= OGOL_DESDE else None)
             if prox_clubes is None:   # antes do ogol: os clubes da matriz (ou das tabelas) da temporada seguinte
                 tbs_p = tabelas_wiki(prox)
                 mz_p = matriz_wiki(prox, tbs_p) if prox not in GRUPOS else {}
@@ -862,6 +875,8 @@ def main() -> None:
                     prox_clubes = {clubes.esd(x["nome"], prox) for tb in rs_hist.get(prox, [])[:3] for x in tb["linhas"]}
         else:
             prox_clubes = prox_2026
+        # quem foi excluído no meio da temporada seguinte (jogos anulados, fora do ogol) jogou nela: não caiu (BEL1-001)
+        prox_clubes = set(prox_clubes) | set(EXCLUIDOS.get(prox, {}))
         rebaixados = {c for c in clubes_ano if c not in prox_clubes and (a, c) not in NAO_REBAIXADOS} | set(excl)
         ordem_final = ordem_final + list(excl)
         for (b_, c), motivo in NAO_REBAIXADOS.items():

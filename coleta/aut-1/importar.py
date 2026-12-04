@@ -35,6 +35,7 @@ sys.path.insert(0, str(AQUI))
 sys.path.append(str(AQUI.parent / "gre-1"))   # fichas e seções da Wikipédia, no fim da busca
 sys.path.append(str(AQUI.parent / "cze-1"))   # leitor das páginas de temporada da RSSSF (mesmo formato)
 import clubes_aut as clubes  # noqa: E402
+import casar_tabela  # noqa: E402
 import notas_wiki  # noqa: E402
 import rsssf_cze as rsssf  # noqa: E402
 import wiki_gre  # noqa: E402
@@ -57,6 +58,15 @@ ORDEM_FASES = {"Fase regional": 0, "Grupos": 0, "Liga": 0, "Fase regular": 0, "G
                "Play-off europeu": 11, "Play-off de rebaixamento": 12}
 # jogo do ogol com data ou placar errados, pelo código: id -> (data, gols, gols, motivo)
 CORRIGE_OGOL: dict[str, tuple] = {
+    # 1943/44 (AUT1-004): o ogol dá 30/01/1943, antes do início da temporada; a RSSSF (oost44) dá 30/01, 1-3
+    "9704665": ("1944-01-30", 1, 3, "o ogol dá 30/01/1943 (ano errado); 30/01/1944 pela RSSSF"),
+    # 1995/96 (AUT1-004): datas do transfermarkt (gesamtspielplan A1 1995), iguais às da RSSSF (oost96)
+    "1107194": ("1995-09-02", 3, 0, "o ogol dá 02/08/1995; 02/09/1995 pelo transfermarkt e pela RSSSF"),
+    "1107339": ("1996-04-30", 3, 0, "o ogol dá 02/05/1996 (a data da decisão); jogado em 30/04/1996, pelo transfermarkt "
+                "e pela RSSSF"),
+    "1107340": ("1996-05-04", 0, 1, "o ogol dá 02/05/1996; 04/05/1996 pelo transfermarkt e pela RSSSF"),
+    "1107341": ("1996-05-04", 2, 0, "o ogol dá 02/05/1996; 04/05/1996 pelo transfermarkt e pela RSSSF"),
+    "1107342": ("1996-05-04", 0, 3, "o ogol dá 02/05/1996; 04/05/1996 pelo transfermarkt e pela RSSSF"),
     "1115365": ("1986-08-29", 5, 0, "o ogol dá 4-0; 5-0 pela matriz da Wikipédia, com que fecham as tabelas da Wikipédia e "
                 "da RSSSF"),
 }
@@ -80,10 +90,19 @@ FASES_OGOL = {"1R", "2R", "QF", "SF", "F"}
 ARTILHEIROS_NOME: dict[str, str] = {}
 # (temporada, mandante, visitante, data) -> (gols, gols, motivo): placar oficial de jogo decidido fora de campo
 DECIDIDOS: dict[tuple, tuple] = {
+    ("1960/61", "Rapid Viena", "Wacker Viena", "1961-04-15"): (
+        0, 3, "interrompido aos 65' com 1-1, quando um torcedor agrediu um jogador do Wacker; a federação deu 0-3 (RSSSF, "
+        "oost61)"),
+    ("1968/69", "FC Kärnten", "Admira Wacker", "1968-10-20"): (
+        3, 0, "3-1 em campo; o Admira fez 3 substituições, só 2 eram permitidas, e a federação deu 3-0 (RSSSF, oost69)"),
+    ("1971/72", "Simmeringer SC", "LASK", "1971-12-14"): (
+        0, 3, "interrompido aos 70' com 0-2; a federação deu 0-3 (RSSSF, oost72)"),
     ("2012/13", "Wacker Innsbruck (2002)", "Sturm Graz", "2012-11-24"): (
         0, 3, "interrompido aos 90+1' com 0-1; a federação deu 0-3 ao Sturm (RSSSF, oost2013; a matriz da Wikipédia dá 0-1)"),
 }
-NAO_REBAIXADOS: dict[tuple, str] = {}
+NAO_REBAIXADOS: dict[tuple, str] = {
+    ("2006/07", "Pasching"): "vendeu a licença, e o Austria Kärnten jogou 2007/08 no lugar dele (RSSSF, oost07)",
+}
 EXPLICACOES: dict[str, list[str]] = {
     "1980/81": ["a tabela da Wikipédia e a da RSSSF dão 46-49 ao Wiener Sport-Club, mas a soma da tabela da Wikipédia não "
                 "fecha (509 gols pró, 489 contra): pelos jogos são 69 gols sofridos (erro de digitação das fontes)"],
@@ -219,9 +238,12 @@ def ler_wiki(t: str) -> dict:
                  for a, b, v in re.findall(r"\|\s*match_([^_|=\s]+)_([^_|=\s]+)_note\s*=([^\n]*)", bloco)}
         jogos = []
         for (a, b), pl in g["jogos"].items():
-            # o código da tabela vale para a matriz do mesmo artigo (1976: a matriz liga o Randers Freja ao Randers FC)
-            ma = tbl_cod.get(a) or ident(alvos.get(a) or cod.get(a), g["nomes"].get(a, a))
-            mb = tbl_cod.get(b) or ident(alvos.get(b) or cod.get(b), g["nomes"].get(b, b))
+            # o link da própria matriz primeiro: o mesmo código pode ser outro clube noutra tabela do artigo (1960/61: "LIN"
+            # é o SVS Linz numa tabela e o LASK noutra; CL4-023); sem link na matriz, o código da tabela
+            ma = (ident(alvos[a], g["nomes"].get(a, a)) if a in alvos else
+                  tbl_cod.get(a) or ident(cod.get(a), g["nomes"].get(a, a)))
+            mb = (ident(alvos[b], g["nomes"].get(b, b)) if b in alvos else
+                  tbl_cod.get(b) or ident(cod.get(b), g["nomes"].get(b, b)))
             for gm, gv in pl:
                 n = notas.get((a, b), "")
                 k = tuple(n.split("_"))
@@ -255,6 +277,32 @@ def carregar_ogol(t: str) -> list[dict]:
                     "regular": bool(r) or not (o["fase"] or ""),
                     "fase_fixa": (("Play-off europeu" if t >= "2018/19" else "Desempate")
                                   if (o["fase"] or "") in FASES_OGOL else None)})
+    # datas do ogol x RSSSF (mesmo par e mesmo placar): com o mesmo dia e mês e outro ano, o ano do ogol está errado
+    # (1926/27, 1943/44); as outras diferenças (muitas são a data da rodada na RSSSF) ficam, contadas no relatório
+    rs = datas_rsssf(t)
+    for j in res:
+        if not j["data"] or j["gm"] is None or str(j["ogol"]["id"]) in CORRIGE_OGOL:
+            continue
+        cand = [x for x in rs if j["m"] in x[0] and j["v"] in x[1] and (x[2], x[3]) == (j["gm"], j["gv"])]
+        if len(cand) != 1:
+            continue
+        # data do ogol fora da temporada, com o mesmo dia e mês da RSSSF: o ano do ogol está errado
+        fora = not (f"{ano_inicio(t)}-06-15" <= j["data"] <= f"{ano_inicio(t) + 1}-07-31")
+        if fora and cand[0][4][5:] == j["data"][5:]:
+            j["obs"] = (j["obs"] + "; " if j["obs"] else "") + f"data da RSSSF; o ogol dá {j['data']} (ano errado)"
+            j["data_ogol"], j["data"] = j["data"], cand[0][4]
+            continue
+        # senão, o ano da data da RSSSF é o mais perto da data do ogol (2019/20 foi até julho de 2020)
+        validas = []
+        for a in (ano_inicio(t), ano_inicio(t) + 1):
+            try:
+                validas.append((abs((date.fromisoformat(f"{a}{cand[0][4][4:]}") - date.fromisoformat(j["data"])).days),
+                                f"{a}{cand[0][4][4:]}"))
+            except ValueError:   # 29/02 fora de ano bissexto
+                pass
+        d_rs = min(validas)[1] if validas else j["data"]
+        if d_rs != j["data"]:
+            j["data_rs"] = d_rs
     return res
 
 
@@ -326,6 +374,77 @@ def pagina_rsssf(t: str) -> tuple[str, str] | None:
         if arq.exists():
             return rsssf.texto(arq), url
     return None
+
+
+# nomes curtos das páginas de temporada da RSSSF que o cadastro não reconhece sozinho
+RSSSF_APELIDOS = {
+    "sportclub": "Wiener Sport-Club", "sport-club": "Wiener Sport-Club", "wr. neustadt": "1. Wiener Neustädter SC",
+    "austria": "Austria Viena", "austria w": "Austria Viena", "austria salzburg": "Red Bull Salzburg",
+    "vienna": "First Vienna", "wacker": "Wacker Viena", "admira": "Admira Wacker", "admira/wacker": "Admira Wacker",
+    "wac": "Wiener AC", "waf": "Wiener AF", "gak": "Grazer AK", "fac": "Floridsdorfer AC", "bac": "Brigittenauer AC",
+    "kapfenberg": "Kapfenberger SV", "simmering": "Simmeringer SC", "svs linz": "SVS Linz", "voest": "VÖEST Linz",
+    "linz": "VÖEST Linz", "klagenfurt": "FC Kärnten", "innsbruck": "Wacker Innsbruck", "tirol": "Wacker Innsbruck",
+    "graz": "Grazer SC", "oberlaa": "Rapid Oberlaa", "ostmark": "FC Ostmark", "olympia": "Olympia 33",
+}
+FIM_1A_DIVISAO = re.compile(r"^\s*(2\.\s*Division|2\.\s*Liga|Second|Erste Liga|Regional|Landesliga|Tauernliga|Relegation|"
+                            r"Promotion|Mittleres|Middle|Nationalliga B|Staatsliga B|Liga B|Topscorers|Cup)", re.I)
+
+
+MESES = {m: i for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), 1)}
+
+
+def datas_rsssf(t: str) -> list[tuple[set, set, int, int, str]]:
+    """Jogos da 1ª divisão com data na página da temporada da RSSSF: "[Aug 22]" (às vezes a data da rodada) e
+    "Mandante  2-5 Visitante". O ano sai da temporada (de julho em diante, o ano de início)."""
+    pg = pagina_rsssf(t)
+    if not pg:
+        return []
+    res, data, vistos = [], None, 0
+    for l in pg[0].split("\n"):
+        if FIM_1A_DIVISAO.match(l) and vistos:
+            break
+        if re.match(r"^\s*\d+\.\s*\S", l):
+            vistos += 1
+        m = re.search(r"\[([A-Z][a-z]{2}) (\d+)", l) if re.match(r"^\s*(\[|Round)", l) else None
+        if m and m.group(1) in MESES:
+            mes = MESES[m.group(1)]
+            data = f"{ano_inicio(t) if mes >= 7 else ano_inicio(t) + 1}-{mes:02d}-{int(m.group(2)):02d}"
+            continue
+        m = re.match(r"^\s*(\S.*?)\s+(\d+)\s*[-:]\s*(\d+)\s+(\S.*?)(?:\s{2,}|\t|\[|$)", l)
+        if m and data:
+            res.append((nome_rs(m.group(1)), nome_rs(m.group(4)), int(m.group(2)), int(m.group(3)), data))
+    return res
+
+
+def nome_rs_1(s: str) -> str | None:
+    return RSSSF_APELIDOS.get(s.strip().lower()) or clubes.esd(s)
+
+
+def nome_rs(s: str) -> set:
+    c = RSSSF_APELIDOS.get(s.strip().lower()) or clubes.esd(s)
+    return set(clubes.familia(c)) if c else set()
+
+
+def awd_rsssf(t: str) -> list[tuple[set, set, str]]:
+    """Notas "X awd Y [nota]" da 1ª divisão na página da temporada da RSSSF: jogos decididos fora de campo."""
+    pg = pagina_rsssf(t)
+    if not pg:
+        return []
+    linhas, res, vistos = pg[0].split("\n"), [], 0
+    for i, l in enumerate(linhas):
+        if FIM_1A_DIVISAO.match(l) and vistos:
+            break
+        if re.match(r"^\s*\d+\.\s*\S", l):
+            vistos += 1
+        m = re.match(r"^\s*(\S.*?)\s+awd\s+(\S.*?)(?:\s{2,}|\t|\[|$)(.*)", l)
+        if not m:
+            continue
+        nota, k = m.group(3).strip(), i + 1
+        while "]" not in nota and k < len(linhas) and k < i + 4:   # a nota continua nas linhas de baixo
+            nota += " " + linhas[k].strip()
+            k += 1
+        res.append((nome_rs(m.group(1)), nome_rs(m.group(2)), re.sub(r"\s+", " ", nota).strip()))
+    return res
 
 
 # ------------------------------------------------------------------ tabela
@@ -531,10 +650,11 @@ def liga_ogol(t: str, W: dict, jogos: list[dict], ocorr: list[str]) -> dict:
     elif len(grupos_tb) == 2:
         formato = ("fase regular em turno e returno; grupos do título e de rebaixamento em turno e returno, com a metade "
                    "dos pontos da fase regular")
-    else:
+    else:   # a divisão dos pontos ao meio começa em 1988/89; até 1987/88 eles se somam (RSSSF oost86; AUT1-006)
         formato = (f"fase regular em turno e returno; grupo do título ({len(grupos_tb[0]['ativos'])} clubes) em turno e "
-                   "returno, com a metade dos pontos da fase regular; os outros vão ao grupo intermediário com a 2ª divisão "
-                   "(fora do pacote)")
+                   "returno, " + ("com a metade dos pontos da fase regular" if ano_inicio(t) >= 1988 else
+                                  "somando os pontos da fase regular")
+                   + "; os outros vão ao grupo intermediário com a 2ª divisão (fora do pacote)")
     if fixos:
         formato += "; play-off europeu" if any(j["fase"] == "Play-off europeu" for j in fixos) else "; desempate em jogo extra"
     return {"etapas": etapas, "jogos": jogos, "ordem": ordem, "formato": formato,
@@ -564,6 +684,46 @@ def artilheiros(ocorr) -> list[dict]:
             for nome in (x.strip() for x in nomes.split(",")):
                 res.append({"temporada": t, "jogador": nome, "clube": clubes.exibicao(c) if c else None,
                             "gols": int(m.group(3)), "fonte": "RSSSF (tableso/oosttops.html)"})
+    for x in res:
+        if (x["temporada"], x["jogador"]) in ARTILHEIRO_CLUBE:
+            c, motivo = ARTILHEIRO_CLUBE[(x["temporada"], x["jogador"])]
+            ocorr[x["temporada"]].append(f"artilheiro {x['jogador']}: {c} em vez de {x['clube']} ({motivo})")
+            x["clube"] = c
+    return artilheiros_de(ocorr, {x["temporada"] for x in res}) + res
+
+
+# artilheiro com o clube diferente na lista da RSSSF: (temporada, jogador) -> (clube, motivo)
+ARTILHEIRO_CLUBE = {
+    ("1969/70", "Kaltenbrunner"): ("Wiener Sport-Club", "a lista da Wikipédia alemã e o artigo dele dão o Sport-Club em "
+                                                         "1969/70; a RSSSF dá o Rapid, onde ele jogou até 1969 (AUT1-005)"),
+}
+
+
+def artilheiros_de(ocorr, ja: set) -> list[dict]:
+    """Wikipédia alemã ("Liste der Fußball-Torschützenkönige (Österreich)") para as temporadas que a lista da RSSSF não
+    tem (1911/12 a 1919/20): linhas "|[[...|1911/12]]", gols, média, "{{AUT|Artigo|Nome}}", idade, clube(s)."""
+    arq = DADOS / "wikipedia-de" / "Torschuetzenkoenige_Oesterreich.wiki"
+    if not arq.exists():
+        return []
+    res = []
+    for linha in arq.read_text(encoding="utf-8").split("\n|-"):
+        cel = [c.split("|", 1)[1].strip() if c.lstrip().startswith("align") else c.strip()
+               for c in re.split(r"\n\|", linha) if c.strip()]
+        if len(cel) < 6:
+            continue
+        m = re.search(r"\|(\d{4}/\d{2})\]\]", cel[0])
+        if not m or m.group(1) in ja or m.group(1) not in TEMPORADAS:
+            continue
+        t = m.group(1)
+        jog = re.search(r"\{\{[A-Z]{3}\|[^|}]*\|([^}]*)\}\}", cel[3])
+        alvos = re.findall(r"\[\[([^\]|]+)(?:\|([^\]]*))?\]\]", cel[5])
+        c = clubes.esd(alvos[0][1] or alvos[0][0]) if len(alvos) == 1 else None
+        if len(alvos) != 1:
+            ocorr[t].append(f"artilheiro sem um clube só na lista da Wikipédia alemã: {jog.group(1) if jog else cel[3]} "
+                            f"({', '.join(a[1] or a[0] for a in alvos)})")
+        res.append({"temporada": t, "jogador": jog.group(1) if jog else limpar(cel[3]), "clube": clubes.exibicao(c) if c else None,
+                    "gols": int(re.sub(r"\D", "", cel[1])),
+                    "fonte": "Wikipédia (de): Liste der Fußball-Torschützenkönige (Österreich)"})
     return res
 
 
@@ -579,7 +739,10 @@ def main() -> None:
     linhas_rel, criterios = [], {}
 
     wikis = {t: ler_wiki(t) for t in TEMPORADAS}
-    clubes_de = {t: {x["clube"] for tb in w["tbs"] for x in tb["times"]} for t, w in wikis.items()}
+    # clubes da 1ª divisão de cada temporada: só as tabelas dela (não as da 2ª divisão, do grupo intermediário ou dos
+    # play-offs do mesmo artigo); "rebaixado" é quem não está na seguinte (AUT1-001)
+    clubes_de = {t: {x["clube"] for tb in w["tbs"] if not fora_do_campeonato(tb) for x in tb["times"]}
+                 for t, w in wikis.items()}
     ogol = {t: carregar_ogol(t) for t in TEMPORADAS + ["2026/27"] if t >= OGOL_DESDE}
     # clube que o ogol junta num código e a Wikipédia separa (Innsbruck, Klagenfurt): o membro da família que está nas
     # tabelas da temporada
@@ -593,7 +756,7 @@ def main() -> None:
                         j[k] = alt[0]
     clubes_de["2026/27"] = {c for j in ogol["2026/27"] for c in (j["m"], j["v"])}
     for t, lista in EXTRAS_OGOL.items():
-        for d, m, v, gm, gv, fase, obs, fonte in lista:
+        for d, m, v, gm, gv, fase, obs, fonte in (lista if t in ogol else []):
             ogol[t].append({"data": d, "hora": None, "m": m, "v": v, "nm": m, "nv": v, "gm": gm, "gv": gv, "rodada": None,
                             "fonte": fonte, "fonte_id": None, "ogol": {"fase": "", "resultado": "", "id": None},
                             "fase": fase, "grupo": None, "especial": None, "obs": obs, "pen": None, "regular": False,
@@ -629,16 +792,20 @@ def main() -> None:
         etapas, jogos = est["etapas"], est["jogos"]
         era_ogol = est["ogol"]
         unica = len(etapas) == 1
-        # tabela da RSSSF (a página da temporada) para conferir a da Wikipédia, casada pelos números
+        # tabela da RSSSF (a página da temporada) para conferir a da Wikipédia, casada pelo nome e, no que sobrar, pelos
+        # números; nunca pela posição (CL4-037: em 2019/20 a posição trocava LASK e Red Bull Salzburg)
         trs = tabela_rsssf(t) if t >= OGOL_DESDE else None
         e0_ = max(etapas, key=lambda e: len(e["tb"]["ativos"]), default=None)
-        if trs and e0_ and not e0_["rs"] and len(trs[0]) == len(e0_["tb"]["ativos"]):
-            iguais = sum(pub_rs(x)[1:6] == pub_wiki(y, pts)[1:6] for x, y in zip(trs[0], e0_["tb"]["ativos"]))
-            if iguais * 2 >= len(trs[0]):
-                e0_["rs"] = [dict(x, clube=y["clube"]) for x, y in zip(trs[0], e0_["tb"]["ativos"])]
-                e0_["fonte_rs"] = trs[1]
-            else:
-                ocorr[t].append(f"tabela da RSSSF sem casar pelos números com a da Wikipédia ({iguais} linhas iguais)")
+        if trs and e0_ and not e0_["rs"]:
+            faltam = []
+            ok = casar_tabela.casar(trs[0], e0_["tb"]["ativos"],
+                                    lambda n: set(clubes.familia(nome_rs_1(n))) if nome_rs_1(n) else set(),
+                                    lambda x: pub_rs(x)[1:6], lambda y: pub_wiki(y, pts)[1:6], faltam)
+            if ok:
+                e0_["rs"], e0_["fonte_rs"] = ok, trs[1]
+            elif faltam:
+                ocorr[t].append(f"tabela da RSSSF sem casar com a da Wikipédia pelo nome nem pelos números (não conferida): "
+                                f"{', '.join(faltam)}")
         mz_w = defaultdict(list)
         pen_w = {}
         for b in W["blocos"]:
@@ -800,19 +967,27 @@ def main() -> None:
                         campos = [(j["gm"], j["gv"]) for j in grupo_js]
                         for j, vp, campo in zip(grupo_js, velhos, campos):
                             j["gm"], j["gv"], j["especial"], j["trocado"], j["campo"] = vp[0], vp[1], "awd", True, campo
-                        # os gols das tabelas: os de campo (os primeiros anos) ou os do 3-0 (1924/25)
+                        # os gols das tabelas: os de campo (W.O. dos primeiros anos) ou os do 3-0 (placar de campo)
                         com_campo = distancia(tuple(par), (4, 5))
                         for j in grupo_js:
                             j["campo"] = None
                         usa_campo = com_campo < distancia(tuple(par), (4, 5))
+                        if not usa_campo:
+                            # as tabelas contam os gols do 3-0: é o placar de campo, e a matriz está errada (1960/61
+                            # Schwechat 3-0 LASK, 1924/25 Hakoah 3-0 Amateure, pela RSSSF); W.O. assim vai em DECIDIDOS
+                            for j, vp, campo in zip(grupo_js, velhos, campos):
+                                j["especial"] = None
+                                j["obs"] = f"placar do ogol, que fecha com as tabelas; a matriz da Wikipédia dá {campo[0]}-{campo[1]}"
+                                ocorr[t].append(f"{j['m']} x {j['v']} ({j['data']}): fica {vp[0]}-{vp[1]} (ogol), que fecha com "
+                                                f"as tabelas; a matriz da Wikipédia dá {campo[0]}-{campo[1]}")
+                            continue
                         for j, vp, campo in zip(grupo_js, velhos, campos):
-                            j["campo"] = campo if usa_campo else None
+                            j["campo"] = campo
                             j["obs"] = (f"resultado decidido fora de campo ({vp[0]}-{vp[1]} no ogol); placar de campo "
-                                        f"{campo[0]}-{campo[1]} pela matriz da Wikipédia"
-                                        + (", cujos gols as tabelas contam" if usa_campo else ""))
+                                        f"{campo[0]}-{campo[1]} pela matriz da Wikipédia, cujos gols as tabelas contam")
                             ocorr[t].append(f"{j['m']} x {j['v']} ({j['data']}): fica {vp[0]}-{vp[1]} (W.O., ogol), que fecha "
-                                            f"os resultados com as tabelas; placar de campo {campo[0]}-{campo[1]} pela matriz"
-                                            + ("; as tabelas contam os gols de campo" if usa_campo else ""))
+                                            f"os resultados com as tabelas; placar de campo {campo[0]}-{campo[1]} pela matriz; "
+                                            f"as tabelas contam os gols de campo")
                         continue
                     vts = [[f for f, ok in (("football-data", (j["gm"], j["gv"]) in fd_idx.get((j["m"], j["v"]), [])),
                                             ("RSSSF", (j["gm"], j["gv"]) in rs_idx.get((j["m"], j["v"]), []))) if ok]
@@ -828,6 +1003,28 @@ def main() -> None:
                     else:
                         for j, vp in zip(grupo_js, velhos):
                             j["gm"], j["gv"] = vp
+            # W.O. pelas notas da RSSSF: o ogol já traz o placar dado pela federação; aqui o jogo ganha a marca e a nota
+            for a, b, nota in awd_rsssf(t):
+                cand = [j for j in jogos if j["m"] in a and j["v"] in b and j["fonte"] == "ogol"]
+                aw = re.search(r"awarded (\d+)[-:](\d+)", nota)
+                if len(cand) > 1 and aw:
+                    cand = [j for j in cand if (j["gm"], j["gv"]) == (int(aw.group(1)), int(aw.group(2)))]
+                if len(cand) != 1:
+                    ocorr[t].append(f"nota de W.O. da RSSSF sem um jogo do ogol: {sorted(a)} x {sorted(b)} [{nota}]")
+                    continue
+                j = cand[0]
+                if not j["especial"]:
+                    j["especial"] = "awd"
+                    j["obs"] = (j["obs"] + "; " if j["obs"] else "") + f"resultado decidido fora de campo (RSSSF: \"{nota}\")"
+            ano_rs = [j for j in jogos if j.get("data_ogol")]
+            if ano_rs:
+                ocorr[t].append(f"{len(ano_rs)} datas do ogol com o ano errado, corrigidas pela RSSSF (mesmo dia e mês; ex.: "
+                                f"{ano_rs[0]['m']} x {ano_rs[0]['v']}, {ano_rs[0]['data_ogol']} -> {ano_rs[0]['data']})")
+            outra = [j for j in jogos if j.get("data_rs")]
+            if outra:
+                ocorr[t].append(f"{len(outra)} datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data "
+                                f"da rodada; ex.: {outra[0]['m']} x {outra[0]['v']}, ogol {outra[0]['data']}, RSSSF "
+                                f"{outra[0]['data_rs']})")
             for x in fd.get(t, []):
                 cand = [j for j in jogos if (j["m"], j["v"]) == (x["m"], x["v"]) and j["data"] == x["data"]
                         and j["fonte"] == "ogol" and not j["especial"] and (j["gm"], j["gv"]) != (x["gm"], x["gv"])]
@@ -939,6 +1136,7 @@ def main() -> None:
         # ---- tabelas publicadas x jogos, fase a fase
         conferidas = divergentes = 0
         ajuste: dict[str, int] = {}
+        punicao: dict[str, int] = {}   # só a da fase regular; nos grupos finais o ajuste é a divisão dos pontos ao meio
         publicados: dict[str, list[int]] = {}
         publicados_liga: dict[str, list[int]] = {}
         for e in etapas:
@@ -947,8 +1145,11 @@ def main() -> None:
                 nomes[x["clube"]][f"wikipedia:{x['nome']}"].add(t)
                 if x["ajuste"]:
                     ajuste[x["clube"]] = x["ajuste"]
+                    if not e["fase"].startswith("Grupo"):
+                        punicao[x["clube"]] = x["ajuste"]
             for x in e["rs"] or []:
-                nomes[x["clube"]][f"rsssf:{x['nome']}"].add(t)
+                if x.get("casado_por", "nome") in casar_tabela.APELIDO_OK:   # nome sem casar de fato não vira apelido
+                    nomes[x["clube"]][f"rsssf:{x['nome']}"].add(t)
             rot = f" ({e['grupo']})" if e["grupo"] else ""
             if e["sem_jogos"] or est["numeros"] == "publicados":
                 for x in tb["ativos"]:
@@ -1063,6 +1264,13 @@ def main() -> None:
                         ocorr[t].append(f"{c} não está na temporada seguinte, mas não caiu: {NAO_REBAIXADOS[(t, c)]}")
                     else:
                         rebaixados.add(c)
+            # na 1ª fase dos anos com grupos, "R" é a vaga no grupo de rebaixamento: aí só os grupos contam
+            com_grupo = [e for e in etapas if e["fase"].startswith("Grupo")] or etapas
+            marca_w = {x["clube"] for e in com_grupo for x in e["tb"]["ativos"]
+                       if x["status"] in ("R", "REL") or x["resultado"] in ("R", "REL")}
+            if marca_w and marca_w != rebaixados:
+                ocorr[t].append(f"rebaixados ({', '.join(sorted(rebaixados)) or '—'}) diferentes da marca da Wikipédia "
+                                f"({', '.join(sorted(marca_w))})")
         campeao = ordem[0]
         nome_rs = camp_rs.get(t)
         if nome_rs and clubes.esd(nome_rs) != campeao:
@@ -1089,6 +1297,8 @@ def main() -> None:
                 obs.append(notas_tb[c])
             if t in EXCLUI_CLUBE and EXCLUI_CLUBE[t][0] == c:
                 obs.append(EXCLUI_CLUBE[t][1])
+            if (t, c) in NAO_REBAIXADOS:   # saiu da liga sem cair (D-18)
+                obs.append(f"não caiu: {NAO_REBAIXADOS[(t, c)]}")
             aj = (oficial[c] - p) if c in oficial else ajuste.get(c, 0) + b
             tab["classificacao_final"].append({
                 "temporada": t, "posicao": pos, "clube": clubes.exibicao(c), "jogos": j_, "vitorias": v_, "empates": e_,
@@ -1179,9 +1389,12 @@ def main() -> None:
             jogos = jogos_r
 
         # ---- edição, fases, conferência
-        pun = "; ".join(f"{c} {v:+d} pontos" for c, v in ajuste.items() if not oficial or ano_inicio(t) >= 1995)
+        pun = "; ".join(f"{c} {v:+d} pontos" for c, v in punicao.items())
+        metade = any(e["fase"].startswith("Grupo") for e in etapas) and ano_inicio(t) >= 1988
         obs_ed = [x for x in (
             f"punições: {pun}" if pun else "",
+            "pontos da fase regular divididos ao meio no início dos grupos finais (a diferença fica em ajuste_pontos)"
+            if metade else "",
             "empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao perdedor (o ponto a mais em ajuste_pontos)"
             if t in PENALTIS else "",
         ) if x]
@@ -1289,15 +1502,17 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "VfB Mödling (até a de 1997), que jogaram contra o Admira: nele vale o nome visível (Wacker Viena e VfB Mödling "
         "separados; o título de 1946/47 é do Wacker Viena); e o link \"SV Austria Salzburg\" (o clube refundado em 2005, "
         "que nunca jogou a 1ª divisão) nas temporadas antigas é o Austria Salzburg de antes de 2005, o mesmo clube do Red "
-        "Bull Salzburg. Wacker Innsbruck, Swarovski Tirol, Tirol Innsbruck e o Wacker Innsbruck de 2002 ficam separados, "
-        "como os links. Rapid Viena, First Vienna e Admira Wacker têm o mesmo nome do ger-1.",
+        "Bull Salzburg. Pela decisão D-29 h do Guilherme (04/12/2026), Wacker Innsbruck, Swarovski Tirol e Tirol Innsbruck "
+        "são um clube só (a mesma vaga), e o Wacker Innsbruck de 2002 fica à parte; o 1. Wiener Neustädter SC (1908) e o "
+        "SC Wiener Neustadt (2008) ficam separados. Rapid Viena, First Vienna e Admira Wacker têm o mesmo nome do ger-1.",
         "- Clubes que o ogol junta num código e a Wikipédia separa (Innsbruck, Klagenfurt, Linz, Nicholson/FC Wien, "
         "Reichsbahn/Ostbahn, Radenthein): fica o membro da família que está nas tabelas da temporada.",
         "- Os nomes de cada fonte, com as temporadas, estão em `nomes_fonte` do `clubes.csv`.", "",
         "## O que não deu para coletar", "",
         "- **Autores dos gols e cartões** antes da cobertura da ESPN.",
         "- **O grupo intermediário de 1985/86 a 1992/93** (com clubes da 2ª divisão; fora do escopo).",
-        "- **Artilheiros de 1911/12 a 1919/20** (a lista da RSSSF começa em 1920/21).",
+        "- **Datas conferidas:** cerca de 280 datas do ogol diferem da RSSSF em dias (a RSSSF às vezes dá a data da "
+        "rodada); ficam as do ogol, à espera de uma 3ª fonte (contadas temporada a temporada acima).",
     ]
     RELATORIO.parent.mkdir(parents=True, exist_ok=True)
     RELATORIO.write_text("\n".join(out) + "\n", encoding="utf-8")

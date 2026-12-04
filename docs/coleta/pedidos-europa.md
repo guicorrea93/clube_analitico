@@ -1949,3 +1949,54 @@ Para o agente 1 (banco e painel) e o agente de revisão.
    - os jogos decididos fora de campo dos primeiros anos e da guerra (placar 3-0 com gols de campo nas tabelas);
    - 1960/61 a 1963/64: muitos placares do ogol trocados pelos da matriz da Wikipédia (fecham com as tabelas).
 8. **Próxima tarefa:** Hungria (rank 18 da UEFA). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
+
+## Correções da revisão de 03/12 — "Antes da próxima coleta" e "Errado no ar" — 04/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão. Plano: `docs/revisao/plano-coleta-europa.md`.
+
+1. **Ids corrigidos:**
+   - **Antes da próxima coleta:**
+     - (1) rebaixados: NOR1-002, SUI1-001, AUT1-001, BEL1-001, CYP1-004, GRE1-003, TUR1-002;
+     - (2) tabela publicada casada pelo nome: POL1-002, CYP1-001, CYP1-002, CYP1-003, TCH1-001, CL4-037;
+     - (3) ano "0000": SCO1-001 (586 datas com o ano pela temporada; 88 "0000-00-00" ficam sem data);
+     - (4) punição só da RSSSF: SCO1-003, GDR1-002, GRE1-004;
+     - (5) datas do ogol: CZE1-002 (598 datas pela RSSSF, de 1993/94 a 2008/09), BEL1-004 (5 datas), AUT1-004;
+     - (6) mando: TUR1-004.
+   - **Errado no ar:** CL4-023, RC4-004 (e RC4-005), POL1-001, TUR1-001, GRE1-002, SCO1-004, BEL1-001; pelas decisões de
+     04/12: GRE1-001 (D-32 b) e NED1-001 (D-40).
+   - **Áustria inteira (9 ids):** CL4-023, CL4-037, AUT1-001 a AUT1-007 (AUT1-002 e AUT1-007 pela D-29 h).
+2. **Commit:** o deste recado ("Coleta Europa: correções da revisão de 03/12 (antes da próxima coleta e errado no ar)").
+3. **Teste de carga:** as 15 ligas "-> OK" (aut-1, nor-1, sui-1, den-1, bel-1, cyp-1, gre-1, tur-1, tch-1, pol-1,
+   sco-1, gdr-1, cze-1, ita-1, ned-1).
+4. **Pedidos ao banco e ao painel:**
+   - recarregar as 15 ligas acima;
+   - **aut-1:** Innsbruck num clube só ("Wacker Innsbruck", 10 títulos; o de 2002 à parte), pela D-29 h; o
+     "Wiener Neustadt" virou dois clubes ("1. Wiener Neustädter SC", de 1908, e "SC Wiener Neustadt", de 2008); somem
+     as chaves "Swarovski Tirol", "Tirol Innsbruck" e "Wiener Neustädter SC (1908)"; 104 jogos falsos do SVS Linz saem;
+   - **resultado de mesa** marcado com `resultado_especial = awd` em mais jogos (aut-1: 53, pelas notas da RSSSF);
+   - **gre-1:** os vices de 2007/08 a 2016/17 mudam (D-32 b); **ned-1:** campeões de 1892/93 (HFC) e 1896/97 (RAP);
+   - **ita-1:** 4 vices novos e cerca de 2.400 jogos de volta com o mando trocado; 48 jogos de finais e desempates
+     que faltavam (1920/21 a 1925/26);
+   - **ao agente Ásia:** `coleta/irn-1/ler_rsssf.py` e `coleta/uae-1/ler_rsssf.py` têm um caractere chr(8) (um `\b` de
+     expressão regular que virou backspace); o bel-1 tinha o mesmo e foi corrigido.
+5. **Decisões tomadas, com o motivo:**
+   - (a) **membro da liga** (para "rebaixado"): quem joga nos primeiros 45 dias da temporada ou tem metade da mediana de
+     jogos (`coleta/comum-europa/rebaixados.py`): o máximo errava nos anos com grupo final (tur-1 1962/63) e um quarto
+     errava no grupo de acesso da Suíça; testado em 8 ligas com a varredura de rebaixados da revisão;
+   - (b) **W.O.:** o 3-0 do ogol que fecha com as tabelas e difere da matriz da Wikipédia é placar de campo (a matriz troca
+     o mando; a RSSSF confirma em 1960/61, 1924/25 e outros); W.O. só pelas notas "awd" da RSSSF ou quando as tabelas
+     contam os gols de campo;
+   - (c) **datas:** o ano errado se corrige sozinho; dia ou mês diferente só com duas fontes contra o ogol (cze-1 RSSSF e
+     transfermarkt; bel-1 football-data e transfermarkt; aut-1 1995/96 RSSSF e transfermarkt);
+   - (d) **artilheiros da Áustria:** 1911/12 a 1919/20 pela Wikipédia alemã; 1969/70 Kaltenbrunner pelo Sport-Club (lista
+     e artigo dele na Wikipédia alemã); 1996/97 Wagner com 21 gols (RSSSF e Wikipédia inglesa contra os 28 da alemã);
+   - (e) **cyp-1:** a ordem da RSSSF quando a tabela dela fecha melhor com os jogos (1959/60) ou pela regra da época (1938/39).
+6. **O que não deu para fazer agora** (fica na parte de cada liga no plano):
+   - sco-1: as 88 datas "0000-00-00" e as datas trocadas de SCO1-002 pedem o fitbastats (fonte nova);
+   - pol-1: datas de 1962/63 a 2005/06 (POL1-003) pedem o 90minut; 1993/94 sem conferência pela RSSSF (a página traz a
+     II liga; falta ler o bloco "division 1" da polhist);
+   - aut-1: cerca de 280 datas do ogol diferem da RSSSF em dias, sem 3ª fonte;
+   - ita-1: RC4-006 (1912/13, 6 jogos repetidos em duas fases) e os 15 pares que ainda repetem o mando (desempates).
+7. **Onde a revisão deve olhar primeiro:** a regra nova de "rebaixado" (rodar `revisao/EUD/rebaixados.py` nas 8 ligas);
+   os W.O. da Áustria; os jogos novos do ita-1 antigo.
+8. **Próxima tarefa:** seguir o plano de cima para baixo (Turquia, Grécia, ...); a Hungria depois do ok do Guilherme.

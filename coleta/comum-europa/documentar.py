@@ -196,9 +196,12 @@ LIMITES: dict[str, list[str]] = {
         "acesso e rebaixamento com clubes da 2ª divisão (1987/88 a 2002/03).",
     ],
     "aut-1": [
-        "Artilheiros só desde 1920/21 (a lista da RSSSF começa aí); autores dos gols e cartões só onde a ESPN cobre.",
-        "De 1911/12 a 1915/16, de 1938/39 a 1942/43 e de 1957/58 a 1963/64, alguns jogos foram decididos fora de campo com "
-        "o placar de campo valendo para os gols das tabelas: o jogo fica 3-0 para o vencedor (como o ogol registra), com o placar de campo na observação.",
+        "Autores dos gols e cartões só onde a ESPN cobre.",
+        "De 1911/12 a 1915/16 e de 1938/39 a 1942/43, alguns jogos foram decididos fora de campo com o placar de campo "
+        "valendo para os gols das tabelas: o jogo fica 3-0 para o vencedor (como o ogol registra), com o placar de campo na "
+        "observação.",
+        "Datas: o ogol erra o ano em alguns jogos antigos (corrigidos pela RSSSF); cerca de 280 datas do ogol diferem da "
+        "RSSSF em dias (a RSSSF às vezes dá a data da rodada) e ficam as do ogol, à espera de uma 3ª fonte.",
         "Fora do escopo (decisão do Guilherme, 02/12/2026): 1944/45 (interrompido, sem campeão) e, de 1985/86 a 1992/93, o "
         "grupo intermediário com clubes da 2ª divisão (fica só o grupo do título e a 1ª fase).",
     ],
@@ -209,6 +212,9 @@ REVISAO: dict[str, list[str]] = {
     "ita-1": [
         "Era antiga: as 37 classificações de grupo que diferem dos jogos e a identidade dos clubes antigos (clubes_ita.py, "
         "_ANTIGOS).",
+        "Era antiga (revisão de 03/12/2026): vice = o finalista derrotado quando a última fase do campeão é uma final (1901 "
+        "Genoa, 1902 Milan, 1921/22 CCI Fortitudo, 1923/24 Savoia; RC4-004); mando invertido no jogo de volta do calendário "
+        "da it.wiki (RC4-005); finais em tabela simples lidas (1921/22, 1923/24 a 1925/26).",
     ],
     "sco-1": [
         "Temporadas em que as duas tabelas publicadas erram em clubes diferentes: o ogol fecha com uma delas em cada clube; "
@@ -217,6 +223,8 @@ REVISAO: dict[str, list[str]] = {
     "ned-1": [
         "Identidade de clubes em fusões (GVAV x FC Groningen, SC Enschede x FC Twente, Rapid JC x Roda JC, Alkmaar '54 x AZ, "
         "BVV x FC Den Bosch): separados como clubes diferentes, contra o ogol, que junta alguns na ficha do sucessor.",
+        "Decisão D-40 (04/12/2026; NED1-001): 1892/93 para o Koninklijke HFC e 1896/97 para o RAP, como o voetbalarchieven.nl; "
+        "1888/89 e 1889/90 seguem sem campeão.",
     ],
     "gdr-1": [
         "Identidade dos clubes (coleta/comum-europa/clubes_gdr.py), sobretudo Chemie Leipzig, e o título de 1952/53 (Dynamo "
@@ -229,6 +237,9 @@ REVISAO: dict[str, list[str]] = {
         "Identidade: Chalkidona em 2004/05 (o ogol põe no Atromitos, que absorveu o clube em 2005); Rodos x AE Rodos e AO "
         "Kerkyra x PAE Kerkyra separados como na Wikipédia; Megas Alexandros (1959/60) como Pierikos.",
         "Desempates de posição que só estão nas notas da Wikipédia (1959/60 a 1966/67, 1973/74, 1982/83, 1983/84), sem data.",
+        "Decisão D-32 b (04/12/2026; GRE1-001): de 2007/08 a 2016/17, do 2º ao 5º pela tabela do play-off europeu, com os "
+        "números da fase regular. 1932/33: AEK 1-2 Aris e Aris x AEK não disputado (as Wikipédias e as listas de campeões "
+        "contra a RSSSF; GRE1-002). 2019/20: a punição de Xanthi e Panionios contada uma vez (GRE1-004).",
     ],
     "cze-1": [
         "Identidade: o Dukla Praha histórico (1993/94) separado do 1. FK Příbram (o ogol usa o mesmo código) e do FK Dukla "
@@ -285,10 +296,14 @@ REVISAO: dict[str, list[str]] = {
         "a fusão de 1971) e o VfB Mödling (até a de 1997), que jogaram contra o Admira, e aí vale o nome visível; e o link "
         "\"SV Austria Salzburg\" (o clube refundado em 2005) nas temporadas antigas é o Austria Salzburg de antes de 2005, "
         "que fica com o Red Bull Salzburg. Rapid Viena, First Vienna e Admira Wacker com o mesmo nome do ger-1.",
+        "Decisão D-29 h (04/12/2026): Wacker Innsbruck, Swarovski Tirol e Tirol Innsbruck num clube; o de 2002 à parte. "
+        "1. Wiener Neustädter SC (1908) e SC Wiener Neustadt (2008) separados (AUT1-003).",
         "Clubes que o ogol junta num código e a Wikipédia separa (Innsbruck, Klagenfurt, Linz, Nicholson/FC Wien, "
         "Reichsbahn/Ostbahn): o importador escolhe o membro que está nas tabelas da temporada (FAMILIAS).",
-        "W.O. de mesa com o placar de campo nas tabelas (1911/12 a 1915/16, 1938/39 a 1942/43, 1957/58 a 1963/64): fica o "
-        "3-0, e o cálculo das tabelas usa os gols de campo quando eles fecham (MESA e a regra automática do 3-0 do ogol).",
+        "W.O. de mesa com o placar de campo nas tabelas (1911/12 a 1915/16, 1938/39 a 1942/43): fica o 3-0, e o cálculo das "
+        "tabelas usa os gols de campo (MESA e a regra do 3-0 do ogol). Os demais W.O. pelas notas \"awd\" da RSSSF, com a "
+        "nota na observação. O 3-0 do ogol que fecha com as tabelas e difere da matriz da Wikipédia é placar de campo (a "
+        "matriz troca o mando nesses jogos).",
         "1935/36: Austria x Libertas não disputado, derrota por 0-0 para os dois; 1941/42: os jogos do Sturm, que desistiu, "
         "anulados; 1980/81: a tabela da Wikipédia dá 49 gols sofridos ao Sport-Club (são 69; a soma não fecha).",
     ],

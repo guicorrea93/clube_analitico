@@ -1297,9 +1297,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0179,Rheindorf Altach,Stephan Kling,71,,normal,ESPN
 2008-09-0179,Rheindorf Altach,Matthias Koch,82,,normal,ESPN
 2009-10-0001,Austria Kärnten,Thomas Hinum,16,,normal,ESPN
-2009-10-0001,Wiener Neustadt,Sanel Kuljic,65,,normal,ESPN
-2009-10-0001,Wiener Neustadt,Petr Johana,89,,normal,ESPN
-2009-10-0001,Wiener Neustadt,Patrick Wolf,90,,normal,ESPN
+2009-10-0001,SC Wiener Neustadt,Sanel Kuljic,65,,normal,ESPN
+2009-10-0001,SC Wiener Neustadt,Petr Johana,89,,normal,ESPN
+2009-10-0001,SC Wiener Neustadt,Patrick Wolf,90,,normal,ESPN
 2009-10-0002,SV Ried,Oliver Glasner,23,,normal,ESPN
 2009-10-0003,LASK,Christoph Saurer,2,,normal,ESPN
 2009-10-0003,LASK,Roman Wallner,30,,normal,ESPN
@@ -1330,8 +1330,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0009,Sturm Graz,Andreas Holzl,23,,normal,ESPN
 2009-10-0009,Sturm Graz,Daniel Beichler,28,,normal,ESPN
 2009-10-0010,SV Ried,Stefan Lexa,51,,normal,ESPN
-2009-10-0010,Wiener Neustadt,Diego Sehnem,62,,normal,ESPN
-2009-10-0010,Wiener Neustadt,Tomas Simkovic,72,,normal,ESPN
+2009-10-0010,SC Wiener Neustadt,Diego Sehnem,62,,normal,ESPN
+2009-10-0010,SC Wiener Neustadt,Tomas Simkovic,72,,normal,ESPN
 2009-10-0011,Red Bull Salzburg,Somen Tchoyi,40,,normal,ESPN
 2009-10-0011,LASK,Thomas Prager,45,,normal,ESPN
 2009-10-0011,LASK,Christian Mayrleb,46,,normal,ESPN
@@ -1363,7 +1363,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0017,Sturm Graz,Jakob Jantscher,87,,normal,ESPN
 2009-10-0019,Rapid Viena,Stefan Hoffmann,51,,normal,ESPN
 2009-10-0019,SV Ried,Hamdi Salihi,58,,normal,ESPN
-2009-10-0021,Wiener Neustadt,Hannes Aigner,9,,normal,ESPN
+2009-10-0021,SC Wiener Neustadt,Hannes Aigner,9,,normal,ESPN
 2009-10-0021,Red Bull Salzburg,Marc Janko,40,,normal,ESPN
 2009-10-0022,Mattersburg,Cem Atan,49,,normal,ESPN
 2009-10-0023,Rapid Viena,Vidas Alunderis,9,,contra,ESPN
@@ -1384,10 +1384,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0027,Austria Viena,Tomas Jun,46,,normal,ESPN
 2009-10-0027,Rapid Viena,Stefan Maierhofer,60,,normal,ESPN
 2009-10-0028,LASK,Christian Mayrleb,16,,normal,ESPN
-2009-10-0028,Wiener Neustadt,Mario Reiter,24,,normal,ESPN
+2009-10-0028,SC Wiener Neustadt,Mario Reiter,24,,normal,ESPN
 2009-10-0028,LASK,Justice Majabvi,51,,normal,ESPN
 2009-10-0028,LASK,Roman Wallner,66,,normal,ESPN
-2009-10-0028,Wiener Neustadt,Petr Johana,71,,normal,ESPN
+2009-10-0028,SC Wiener Neustadt,Petr Johana,71,,normal,ESPN
 2009-10-0028,LASK,Roman Wallner,72,,normal,ESPN
 2009-10-0029,Sturm Graz,Samir Muratovic,34,,normal,ESPN
 2009-10-0029,SV Ried,Herwig Drechsel,52,,normal,ESPN
@@ -1398,24 +1398,24 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0031,Mattersburg,Thomas Burgstaller,12,,contra,ESPN
 2009-10-0031,Mattersburg,Robert Waltner,59,,normal,ESPN
 2009-10-0031,Mattersburg,Ronald Spuller,87,,normal,ESPN
-2009-10-0032,Sturm Graz,Peter Hlinka,40,,normal,ESPN
-2009-10-0032,Sturm Graz,Manuel Weber,45,,normal,ESPN
-2009-10-0032,Sturm Graz,Daniel Beichler,62,,normal,ESPN
-2009-10-0032,LASK,Thomas Prager,80,,normal,ESPN
-2009-10-0032,LASK,Christoph Saurer,89,,normal,ESPN
-2009-10-0032,LASK,Georg Margreitter,90,,normal,ESPN
-2009-10-0033,Wiener Neustadt,Sanel Kuljic,13,,normal,ESPN
-2009-10-0033,Kapfenberger SV,Markus Scharrer,19,,normal,ESPN
-2009-10-0033,Kapfenberger SV,David Sencar,33,,normal,ESPN
-2009-10-0033,Kapfenberger SV,Milan Fukal,47,,normal,ESPN
-2009-10-0033,Wiener Neustadt,Sanel Kuljic,67,,normal,ESPN
+2009-10-0032,SC Wiener Neustadt,Sanel Kuljic,13,,normal,ESPN
+2009-10-0032,Kapfenberger SV,Markus Scharrer,19,,normal,ESPN
+2009-10-0032,Kapfenberger SV,David Sencar,33,,normal,ESPN
+2009-10-0032,Kapfenberger SV,Milan Fukal,47,,normal,ESPN
+2009-10-0032,SC Wiener Neustadt,Sanel Kuljic,67,,normal,ESPN
+2009-10-0033,Sturm Graz,Peter Hlinka,40,,normal,ESPN
+2009-10-0033,Sturm Graz,Manuel Weber,45,,normal,ESPN
+2009-10-0033,Sturm Graz,Daniel Beichler,62,,normal,ESPN
+2009-10-0033,LASK,Thomas Prager,80,,normal,ESPN
+2009-10-0033,LASK,Christoph Saurer,89,,normal,ESPN
+2009-10-0033,LASK,Georg Margreitter,90,,normal,ESPN
 2009-10-0034,Red Bull Salzburg,Somen Tchoyi,38,,normal,ESPN
 2009-10-0034,Red Bull Salzburg,Dusan Svento,39,,normal,ESPN
 2009-10-0034,Rapid Viena,Stefan Hoffmann,58,,normal,ESPN
 2009-10-0034,Rapid Viena,Hamdi Salihi,84,,normal,ESPN
-2009-10-0035,Wiener Neustadt,Mensur Kurtisi,48,,normal,ESPN
-2009-10-0035,Wiener Neustadt,Mensur Kurtisi,71,,normal,ESPN
-2009-10-0035,Wiener Neustadt,Pavel Kostal,84,,normal,ESPN
+2009-10-0035,SC Wiener Neustadt,Mensur Kurtisi,48,,normal,ESPN
+2009-10-0035,SC Wiener Neustadt,Mensur Kurtisi,71,,normal,ESPN
+2009-10-0035,SC Wiener Neustadt,Pavel Kostal,84,,normal,ESPN
 2009-10-0036,Austria Viena,Mamadou Diabang,68,,normal,ESPN
 2009-10-0036,SV Ried,Atdhe Nuhiu,71,,normal,ESPN
 2009-10-0037,Rapid Viena,Andreas Dober,77,,normal,ESPN
@@ -1437,7 +1437,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0042,Mattersburg,Ilco Naumoski,53,,normal,ESPN
 2009-10-0042,Austria Viena,Joachim Standfest,62,,normal,ESPN
 2009-10-0042,Austria Viena,Tomas Jun,66,,normal,ESPN
-2009-10-0043,Wiener Neustadt,Mensur Kurtisi,26,,normal,ESPN
+2009-10-0043,SC Wiener Neustadt,Mensur Kurtisi,26,,normal,ESPN
 2009-10-0043,Rapid Viena,Hamdi Salihi,27,,normal,ESPN
 2009-10-0043,Rapid Viena,Ragnvald Soma,80,,normal,ESPN
 2009-10-0043,Rapid Viena,Hamdi Salihi,88,,normal,ESPN
@@ -1461,10 +1461,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0047,Red Bull Salzburg,Marc Janko,50,,normal,ESPN
 2009-10-0047,Red Bull Salzburg,Admir Vladavic,67,,penalti,ESPN
 2009-10-0047,Red Bull Salzburg,Marc Janko,79,,normal,ESPN
-2009-10-0049,Rapid Viena,Nikica Jelavic,10,,normal,ESPN
-2009-10-0049,Rapid Viena,Veli Kavlak,57,,normal,ESPN
-2009-10-0049,Rapid Viena,Nikica Jelavic,69,,normal,ESPN
-2009-10-0049,Rapid Viena,Hamdi Salihi,70,,normal,ESPN
+2009-10-0048,Rapid Viena,Nikica Jelavic,10,,normal,ESPN
+2009-10-0048,Rapid Viena,Veli Kavlak,57,,normal,ESPN
+2009-10-0048,Rapid Viena,Nikica Jelavic,69,,normal,ESPN
+2009-10-0048,Rapid Viena,Hamdi Salihi,70,,normal,ESPN
 2009-10-0051,Austria Viena,Zlatko Junuzovic,20,,normal,ESPN
 2009-10-0052,Mattersburg,Ilco Naumoski,23,,penalti,ESPN
 2009-10-0052,LASK,Roman Wallner,38,,normal,ESPN
@@ -1499,17 +1499,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0065,Rapid Viena,Markus Katzer,12,,normal,ESPN
 2009-10-0066,Red Bull Salzburg,Marc Janko,42,,normal,ESPN
 2009-10-0066,Red Bull Salzburg,Franz Schiemer,62,,normal,ESPN
-2009-10-0067,Sturm Graz,Jakob Jantscher,23,,normal,ESPN
-2009-10-0067,Sturm Graz,Andreas Holzl,36,,normal,ESPN
-2009-10-0067,Sturm Graz,Daniel Beichler,65,,normal,ESPN
-2009-10-0067,Sturm Graz,Jakob Jantscher,77,,normal,ESPN
-2009-10-0068,Austria Viena,Thiago Schumacher,25,,normal,ESPN
-2009-10-0068,Wiener Neustadt,Sanel Kuljic,28,,normal,ESPN
-2009-10-0068,Wiener Neustadt,Hannes Aigner,36,,penalti,ESPN
-2009-10-0068,Wiener Neustadt,Taner Ari,56,,normal,ESPN
-2009-10-0068,Austria Viena,Milenko Acimovic,63,,normal,ESPN
-2009-10-0068,Wiener Neustadt,Patrick Wolf,76,,normal,ESPN
-2009-10-0068,Austria Viena,Mamadou Diabang,90,,normal,ESPN
+2009-10-0067,Austria Viena,Thiago Schumacher,25,,normal,ESPN
+2009-10-0067,SC Wiener Neustadt,Sanel Kuljic,28,,normal,ESPN
+2009-10-0067,SC Wiener Neustadt,Hannes Aigner,36,,penalti,ESPN
+2009-10-0067,SC Wiener Neustadt,Taner Ari,56,,normal,ESPN
+2009-10-0067,Austria Viena,Milenko Acimovic,63,,normal,ESPN
+2009-10-0067,SC Wiener Neustadt,Patrick Wolf,76,,normal,ESPN
+2009-10-0067,Austria Viena,Mamadou Diabang,90,,normal,ESPN
+2009-10-0068,Sturm Graz,Jakob Jantscher,23,,normal,ESPN
+2009-10-0068,Sturm Graz,Andreas Holzl,36,,normal,ESPN
+2009-10-0068,Sturm Graz,Daniel Beichler,65,,normal,ESPN
+2009-10-0068,Sturm Graz,Jakob Jantscher,77,,normal,ESPN
 2009-10-0069,LASK,Roman Wallner,7,,penalti,ESPN
 2009-10-0069,Kapfenberger SV,Manuel Schmid,15,,normal,ESPN
 2009-10-0069,Kapfenberger SV,Deni Alar,20,,normal,ESPN
@@ -1547,24 +1547,24 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0079,Rapid Viena,Nikica Jelavic,16,,normal,ESPN
 2009-10-0079,Sturm Graz,Klemen Lavric,60,,normal,ESPN
 2009-10-0079,Rapid Viena,Hamdi Salihi,89,,normal,ESPN
-2009-10-0080,Wiener Neustadt,Sanel Kuljic,9,,normal,ESPN
-2009-10-0080,Wiener Neustadt,Sanel Kuljic,15,,normal,ESPN
-2009-10-0080,Wiener Neustadt,Sanel Kuljic,38,,normal,ESPN
-2009-10-0080,Wiener Neustadt,Sanel Kuljic,52,,normal,ESPN
+2009-10-0080,SC Wiener Neustadt,Sanel Kuljic,9,,normal,ESPN
+2009-10-0080,SC Wiener Neustadt,Sanel Kuljic,15,,normal,ESPN
+2009-10-0080,SC Wiener Neustadt,Sanel Kuljic,38,,normal,ESPN
+2009-10-0080,SC Wiener Neustadt,Sanel Kuljic,52,,normal,ESPN
 2009-10-0080,LASK,Christoph Kobleder,90,,normal,ESPN
 2009-10-0082,Austria Viena,Emin Sulimani,36,,normal,ESPN
 2009-10-0083,Kapfenberger SV,Milan Fukal,27,,normal,ESPN
-2009-10-0083,Wiener Neustadt,Mario Reiter,37,,normal,ESPN
+2009-10-0083,SC Wiener Neustadt,Mario Reiter,37,,normal,ESPN
 2009-10-0083,Kapfenberger SV,Srdjan Pavlov,85,,normal,ESPN
 2009-10-0083,Kapfenberger SV,Robert Schellander,90,,normal,ESPN
 2009-10-0084,Sturm Graz,Jakob Jantscher,4,,normal,ESPN
 2009-10-0084,Sturm Graz,Daniel Beichler,56,,normal,ESPN
 2009-10-0084,LASK,Christian Mayrleb,70,,normal,ESPN
 2009-10-0084,LASK,Roman Wallner,81,,normal,ESPN
-2009-10-0086,Wiener Neustadt,Diego Viana,8,,normal,ESPN
+2009-10-0086,SC Wiener Neustadt,Diego Viana,8,,normal,ESPN
 2009-10-0086,Mattersburg,Nedejko Malic,24,,normal,ESPN
-2009-10-0086,Wiener Neustadt,Mensur Kurtisi,73,,normal,ESPN
-2009-10-0086,Wiener Neustadt,Nedejko Malic,77,,contra,ESPN
+2009-10-0086,SC Wiener Neustadt,Mensur Kurtisi,73,,normal,ESPN
+2009-10-0086,SC Wiener Neustadt,Nedejko Malic,77,,contra,ESPN
 2009-10-0087,Rapid Viena,Stefan Hoffmann,18,,penalti,ESPN
 2009-10-0087,Rapid Viena,Nikica Jelavic,34,,normal,ESPN
 2009-10-0087,Kapfenberger SV,Marek Heinz,78,,normal,ESPN
@@ -1581,10 +1581,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0093,Rapid Viena,Markus Katzer,2,,normal,ESPN
 2009-10-0093,SV Ried,Thomas Burgstaller,47,,normal,ESPN
 2009-10-0093,Rapid Viena,Hamdi Salihi,53,,normal,ESPN
-2009-10-0094,Wiener Neustadt,Mensur Kurtisi,23,,normal,ESPN
-2009-10-0094,Wiener Neustadt,Mensur Kurtisi,28,,normal,ESPN
-2009-10-0094,Wiener Neustadt,Diego Viana,75,,normal,ESPN
-2009-10-0094,Wiener Neustadt,Patrick Niklas,90,,normal,ESPN
+2009-10-0094,SC Wiener Neustadt,Mensur Kurtisi,23,,normal,ESPN
+2009-10-0094,SC Wiener Neustadt,Mensur Kurtisi,28,,normal,ESPN
+2009-10-0094,SC Wiener Neustadt,Diego Viana,75,,normal,ESPN
+2009-10-0094,SC Wiener Neustadt,Patrick Niklas,90,,normal,ESPN
 2009-10-0095,Austria Viena,Milenko Acimovic,15,,normal,ESPN
 2009-10-0095,Sturm Graz,Andreas Holzl,42,,normal,ESPN
 2009-10-0095,Sturm Graz,Jakob Jantscher,45,,normal,ESPN
@@ -1610,9 +1610,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0100,Sturm Graz,Klemen Lavric,62,,normal,ESPN
 2009-10-0100,Sturm Graz,Daniel Beichler,82,,normal,ESPN
 2009-10-0101,Rapid Viena,Rene Gartler,15,,normal,ESPN
-2009-10-0101,Wiener Neustadt,Mario Reiter,18,,normal,ESPN
+2009-10-0101,SC Wiener Neustadt,Mario Reiter,18,,normal,ESPN
 2009-10-0101,Rapid Viena,Christoper Trimmel,46,,normal,ESPN
-2009-10-0101,Wiener Neustadt,Hannes Aigner,73,,normal,ESPN
+2009-10-0101,SC Wiener Neustadt,Hannes Aigner,73,,normal,ESPN
 2009-10-0102,Austria Viena,Thiago Schumacher,5,,normal,ESPN
 2009-10-0102,Austria Kärnten,Fernando Troyanski,27,,normal,ESPN
 2009-10-0102,Austria Viena,Thiago Schumacher,60,,normal,ESPN
@@ -1633,7 +1633,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0108,Sturm Graz,Klemen Lavric,15,,normal,ESPN
 2009-10-0108,LASK,Petar Skuletic,21,,normal,ESPN
 2009-10-0108,Sturm Graz,Manuel Weber,55,,normal,ESPN
-2009-10-0109,Wiener Neustadt,Hannes Aigner,8,,normal,ESPN
+2009-10-0109,SC Wiener Neustadt,Hannes Aigner,8,,normal,ESPN
 2009-10-0110,Red Bull Salzburg,Rabiu Afolabi,67,,normal,ESPN
 2009-10-0111,Austria Kärnten,da Silva Sandro,26,,normal,ESPN
 2009-10-0111,Mattersburg,Robert Waltner,46,,normal,ESPN
@@ -1643,23 +1643,23 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0111,Austria Kärnten,da Silva Sandro,89,,penalti,ESPN
 2009-10-0112,LASK,Rene Aufhauser,59,,normal,ESPN
 2009-10-0113,Red Bull Salzburg,Roman Wallner,39,,normal,ESPN
-2009-10-0113,Wiener Neustadt,Hannes Aigner,83,,normal,ESPN
+2009-10-0113,SC Wiener Neustadt,Hannes Aigner,83,,normal,ESPN
 2009-10-0114,Sturm Graz,Klemen Lavric,28,,normal,ESPN
 2009-10-0115,Kapfenberger SV,Marek Heinz,57,,normal,ESPN
 2009-10-0115,Rapid Viena,Markus Katzer,66,,normal,ESPN
 2009-10-0115,Rapid Viena,Mario Konrad,87,,normal,ESPN
 2009-10-0115,Kapfenberger SV,Markus Felfernig,90,,normal,ESPN
 2009-10-0117,Red Bull Salzburg,Marc Janko,15,,normal,ESPN
-2009-10-0118,SV Ried,J Carril Requeiro,16,,normal,ESPN
-2009-10-0118,SV Ried,Markus Hammerer,79,,normal,ESPN
-2009-10-0118,SV Ried,Florian Sturm,81,,normal,ESPN
+2009-10-0119,SV Ried,J Carril Requeiro,16,,normal,ESPN
+2009-10-0119,SV Ried,Markus Hammerer,79,,normal,ESPN
+2009-10-0119,SV Ried,Florian Sturm,81,,normal,ESPN
 2009-10-0120,Rapid Viena,Stefan Hoffmann,67,,normal,ESPN
 2009-10-0120,Rapid Viena,Nikica Jelavic,76,,normal,ESPN
 2009-10-0121,Kapfenberger SV,Patrik Siegl,35,,normal,ESPN
-2009-10-0121,Wiener Neustadt,Hannes Aigner,43,,penalti,ESPN
-2009-10-0121,Wiener Neustadt,Tomas Simkovic,57,,normal,ESPN
+2009-10-0121,SC Wiener Neustadt,Hannes Aigner,43,,penalti,ESPN
+2009-10-0121,SC Wiener Neustadt,Tomas Simkovic,57,,normal,ESPN
 2009-10-0121,Kapfenberger SV,Patrik Siegl,68,,normal,ESPN
-2009-10-0121,Wiener Neustadt,Alexander Grünwald,71,,normal,ESPN
+2009-10-0121,SC Wiener Neustadt,Alexander Grünwald,71,,normal,ESPN
 2009-10-0122,Austria Kärnten,Stefan Hierlander,31,,normal,ESPN
 2009-10-0123,Mattersburg,Ronald Spuller,25,,normal,ESPN
 2009-10-0123,Mattersburg,Robert Waltner,51,,normal,ESPN
@@ -1676,10 +1676,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0128,Red Bull Salzburg,Dusan Svento,25,,normal,ESPN
 2009-10-0128,Red Bull Salzburg,Roman Wallner,28,,normal,ESPN
 2009-10-0128,Red Bull Salzburg,Christoph Leitgeb,49,,normal,ESPN
-2009-10-0129,Austria Viena,Emin Sulimani,74,,normal,ESPN
-2009-10-0130,Wiener Neustadt,Tomas Simkovic,8,,normal,ESPN
-2009-10-0130,Austria Kärnten,Leonhard Kaufmann,69,,normal,ESPN
-2009-10-0130,Wiener Neustadt,Hannes Aigner,72,,normal,ESPN
+2009-10-0129,SC Wiener Neustadt,Tomas Simkovic,8,,normal,ESPN
+2009-10-0129,Austria Kärnten,Leonhard Kaufmann,69,,normal,ESPN
+2009-10-0129,SC Wiener Neustadt,Hannes Aigner,72,,normal,ESPN
+2009-10-0130,Austria Viena,Emin Sulimani,74,,normal,ESPN
 2009-10-0131,Austria Kärnten,Leonhard Kaufmann,12,,normal,ESPN
 2009-10-0131,Rapid Viena,Veli Kavlak,15,,normal,ESPN
 2009-10-0131,Rapid Viena,Stefan Hoffmann,28,,normal,ESPN
@@ -1716,7 +1716,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0141,Rapid Viena,Stefan Hoffmann,56,,normal,ESPN
 2009-10-0142,Red Bull Salzburg,Simon Cziommer,45,,normal,ESPN
 2009-10-0142,Red Bull Salzburg,Somen Tchoyi,88,,normal,ESPN
-2009-10-0143,Wiener Neustadt,Diego Viana,7,,normal,ESPN
+2009-10-0143,SC Wiener Neustadt,Diego Viana,7,,normal,ESPN
 2009-10-0143,LASK,L Kragl,84,,normal,ESPN
 2009-10-0144,Mattersburg,Dominik Doleschal,14,,normal,ESPN
 2009-10-0144,Kapfenberger SV,David Sencar,45,,normal,ESPN
@@ -1727,14 +1727,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0147,Austria Viena,Michael Liendl,90,,normal,ESPN
 2009-10-0148,Red Bull Salzburg,Simon Cziommer,13,,normal,ESPN
 2009-10-0148,Red Bull Salzburg,Anel Hadzic,49,,contra,ESPN
-2009-10-0149,Sturm Graz,Klaus Salmutter,90,,normal,ESPN
-2009-10-0149,Austria Kärnten,Thomas Hinum,27,,normal,ESPN
-2009-10-0149,Austria Kärnten,Stefan Hierlander,59,,normal,ESPN
-2009-10-0149,Sturm Graz,Roman Kienast,67,,normal,ESPN
-2009-10-0149,Sturm Graz,Peter Hlinka,87,,normal,ESPN
-2009-10-0150,Wiener Neustadt,Mirnel Sadovic,17,,normal,ESPN
-2009-10-0150,Wiener Neustadt,Petr Johana,47,,normal,ESPN
-2009-10-0150,Mattersburg,Robert Waltner,53,,normal,ESPN
+2009-10-0149,SC Wiener Neustadt,Mirnel Sadovic,17,,normal,ESPN
+2009-10-0149,SC Wiener Neustadt,Petr Johana,47,,normal,ESPN
+2009-10-0149,Mattersburg,Robert Waltner,53,,normal,ESPN
+2009-10-0150,Sturm Graz,Klaus Salmutter,90,,normal,ESPN
+2009-10-0150,Austria Kärnten,Thomas Hinum,27,,normal,ESPN
+2009-10-0150,Austria Kärnten,Stefan Hierlander,59,,normal,ESPN
+2009-10-0150,Sturm Graz,Roman Kienast,67,,normal,ESPN
+2009-10-0150,Sturm Graz,Peter Hlinka,87,,normal,ESPN
 2009-10-0151,Austria Viena,Michael Liendl,27,,normal,ESPN
 2009-10-0151,Austria Viena,Petr Vorisek,90,,normal,ESPN
 2009-10-0153,Rapid Viena,Nikica Jelavic,21,,normal,ESPN
@@ -1745,9 +1745,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0154,SV Ried,Herwig Drechsel,54,,normal,ESPN
 2009-10-0156,Rapid Viena,Stefan Hoffmann,56,,normal,ESPN
 2009-10-0156,Red Bull Salzburg,Rabiu Afolabi,84,,normal,ESPN
-2009-10-0158,LASK,Thomas Prager,83,,normal,ESPN
-2009-10-0159,Wiener Neustadt,Hannes Aigner,20,,normal,ESPN
-2009-10-0159,Wiener Neustadt,Mirnel Sadovic,32,,normal,ESPN
+2009-10-0158,SC Wiener Neustadt,Hannes Aigner,20,,normal,ESPN
+2009-10-0158,SC Wiener Neustadt,Mirnel Sadovic,32,,normal,ESPN
+2009-10-0159,LASK,Thomas Prager,83,,normal,ESPN
 2009-10-0160,Austria Viena,Tomas Jun,5,,normal,ESPN
 2009-10-0160,Mattersburg,Robert Waltner,39,,normal,ESPN
 2009-10-0160,Austria Viena,Manuel Ortlechner,45,,normal,ESPN
@@ -1764,12 +1764,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0161,Rapid Viena,Stefan Hoffmann,90,,normal,ESPN
 2009-10-0162,Mattersburg,Matthias Lindner,58,,normal,ESPN
 2009-10-0162,Austria Kärnten,Markus Pink,76,,normal,ESPN
-2009-10-0163,Wiener Neustadt,Alexander Grünwald,2,,normal,ESPN
+2009-10-0163,SC Wiener Neustadt,Alexander Grünwald,2,,normal,ESPN
 2009-10-0163,Red Bull Salzburg,Marc Janko,11,,penalti,ESPN
 2009-10-0163,Red Bull Salzburg,Milan Dudic,20,,normal,ESPN
 2009-10-0163,Red Bull Salzburg,Marc Janko,23,,normal,ESPN
 2009-10-0163,Red Bull Salzburg,Rabiu Afolabi,27,,normal,ESPN
-2009-10-0163,Wiener Neustadt,Mensur Kurtisi,90,,normal,ESPN
+2009-10-0163,SC Wiener Neustadt,Mensur Kurtisi,90,,normal,ESPN
 2009-10-0164,SV Ried,Stefan Lexa,38,,normal,ESPN
 2009-10-0164,Sturm Graz,Mario Haas,74,,normal,ESPN
 2009-10-0164,Sturm Graz,Mario Kienzl,75,,normal,ESPN
@@ -1794,18 +1794,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0172,Rapid Viena,Stefan Hoffmann,66,,normal,ESPN
 2009-10-0172,Rapid Viena,Stefan Hoffmann,76,,normal,ESPN
 2009-10-0173,Austria Viena,Zlatko Junuzovic,90,,normal,ESPN
-2009-10-0174,Austria Kärnten,Matthias Dollinger,40,,penalti,ESPN
-2009-10-0174,SV Ried,Martin Stocklasa,48,,normal,ESPN
-2009-10-0174,SV Ried,Florian Sturm,50,,normal,ESPN
-2009-10-0174,SV Ried,Florian Sturm,74,,normal,ESPN
-2009-10-0175,Wiener Neustadt,Tomas Simkovic,17,,normal,ESPN
-2009-10-0175,Kapfenberger SV,Srdjan Pavlov,33,,penalti,ESPN
-2009-10-0175,Wiener Neustadt,Diego Viana,77,,normal,ESPN
-2009-10-0175,Wiener Neustadt,Diego Viana,87,,normal,ESPN
-2009-10-0176,Wiener Neustadt,Patrick Niklas,3,,normal,ESPN
+2009-10-0174,SC Wiener Neustadt,Tomas Simkovic,17,,normal,ESPN
+2009-10-0174,Kapfenberger SV,Srdjan Pavlov,33,,penalti,ESPN
+2009-10-0174,SC Wiener Neustadt,Diego Viana,77,,normal,ESPN
+2009-10-0174,SC Wiener Neustadt,Diego Viana,87,,normal,ESPN
+2009-10-0175,Austria Kärnten,Matthias Dollinger,40,,penalti,ESPN
+2009-10-0175,SV Ried,Martin Stocklasa,48,,normal,ESPN
+2009-10-0175,SV Ried,Florian Sturm,50,,normal,ESPN
+2009-10-0175,SV Ried,Florian Sturm,74,,normal,ESPN
+2009-10-0176,SC Wiener Neustadt,Patrick Niklas,3,,normal,ESPN
 2009-10-0176,Austria Kärnten,Stefan Hierlander,77,,normal,ESPN
 2009-10-0176,Austria Kärnten,Oliver Pusztai,83,,normal,ESPN
-2009-10-0176,Wiener Neustadt,Christian Ramsebner,89,,normal,ESPN
+2009-10-0176,SC Wiener Neustadt,Christian Ramsebner,89,,normal,ESPN
 2009-10-0177,Austria Viena,Tomas Jun,55,,normal,ESPN
 2009-10-0177,Austria Viena,Tomas Jun,82,,normal,ESPN
 2009-10-0178,Kapfenberger SV,Srdjan Pavlov,48,,normal,ESPN
@@ -1816,14 +1816,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0179,Rapid Viena,Hamdi Salihi,81,,normal,ESPN
 2009-10-0180,Red Bull Salzburg,Simon Cziommer,14,,normal,ESPN
 2009-10-0180,Red Bull Salzburg,Roman Wallner,16,,normal,ESPN
-2010-11-0002,Sturm Graz,Imre Szabics,6,,normal,ESPN
-2010-11-0002,Sturm Graz,Joachim Standfest,32,,normal,ESPN
-2010-11-0002,Sturm Graz,Imre Szabics,90,,normal,ESPN
-2010-11-0003,Wiener Neustadt,Tomas Simkovic,10,,normal,ESPN
-2010-11-0003,Wiener Neustadt,Mirnel Sadovic,26,,normal,ESPN
-2010-11-0003,Wiener Neustadt,Hannes Aigner,30,,penalti,ESPN
-2010-11-0003,Wiener Neustadt,Alexander Grünwald,36,,penalti,ESPN
-2010-11-0003,Wiener Neustadt,Hannes Aigner,41,,penalti,ESPN
+2010-11-0002,SC Wiener Neustadt,Tomas Simkovic,10,,normal,ESPN
+2010-11-0002,SC Wiener Neustadt,Mirnel Sadovic,26,,normal,ESPN
+2010-11-0002,SC Wiener Neustadt,Hannes Aigner,30,,penalti,ESPN
+2010-11-0002,SC Wiener Neustadt,Alexander Grünwald,36,,penalti,ESPN
+2010-11-0002,SC Wiener Neustadt,Hannes Aigner,41,,penalti,ESPN
+2010-11-0003,Sturm Graz,Imre Szabics,6,,normal,ESPN
+2010-11-0003,Sturm Graz,Joachim Standfest,32,,normal,ESPN
+2010-11-0003,Sturm Graz,Imre Szabics,90,,normal,ESPN
 2010-11-0004,Austria Viena,Michael Liendl,11,,normal,ESPN
 2010-11-0004,Austria Viena,Roland Linz,55,,normal,ESPN
 2010-11-0005,Wacker Innsbruck (2002),Marcel Schreter,9,,normal,ESPN
@@ -1844,8 +1844,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0008,LASK,Rene Aufhauser,74,,normal,ESPN
 2010-11-0008,Austria Viena,Manuel Ortlechner,77,,normal,ESPN
 2010-11-0008,LASK,Christian Mayrleb,84,,normal,ESPN
-2010-11-0009,Wiener Neustadt,Hannes Aigner,11,,normal,ESPN
-2010-11-0009,Wiener Neustadt,Guido Burgstaller,25,,normal,ESPN
+2010-11-0009,SC Wiener Neustadt,Hannes Aigner,11,,normal,ESPN
+2010-11-0009,SC Wiener Neustadt,Guido Burgstaller,25,,normal,ESPN
 2010-11-0009,Rapid Viena,Nikica Jelavic,73,,normal,ESPN
 2010-11-0010,Mattersburg,Patrick Burger,24,,normal,ESPN
 2010-11-0010,Kapfenberger SV,Deni Alar,43,,normal,ESPN
@@ -1855,17 +1855,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0012,Rapid Viena,Christoph Saurer,49,,normal,ESPN
 2010-11-0012,Red Bull Salzburg,Jakob Jantscher,62,,normal,ESPN
 2010-11-0012,Rapid Viena,Stefan Hoffmann,90,,normal,ESPN
-2010-11-0013,Wacker Innsbruck (2002),Marcel Schreter,21,,normal,ESPN
-2010-11-0013,Sturm Graz,Haris Bukwa,38,,normal,ESPN
-2010-11-0013,Sturm Graz,Haris Bukwa,41,,normal,ESPN
-2010-11-0013,Wacker Innsbruck (2002),Marcel Schreter,78,,normal,ESPN
+2010-11-0014,Wacker Innsbruck (2002),Marcel Schreter,21,,normal,ESPN
+2010-11-0014,Sturm Graz,Haris Bukwa,38,,normal,ESPN
+2010-11-0014,Sturm Graz,Haris Bukwa,41,,normal,ESPN
+2010-11-0014,Wacker Innsbruck (2002),Marcel Schreter,78,,normal,ESPN
 2010-11-0015,Kapfenberger SV,Deni Alar,78,,normal,ESPN
 2010-11-0016,Wacker Innsbruck (2002),Andreas Bammer,82,,normal,ESPN
 2010-11-0016,Wacker Innsbruck (2002),Julius Perstaller,84,,normal,ESPN
 2010-11-0017,Red Bull Salzburg,Jakob Jantscher,32,,normal,ESPN
-2010-11-0017,Wiener Neustadt,Guido Burgstaller,36,,normal,ESPN
+2010-11-0017,SC Wiener Neustadt,Guido Burgstaller,36,,normal,ESPN
 2010-11-0017,Red Bull Salzburg,Eulogio Zarate,41,,normal,ESPN
-2010-11-0017,Wiener Neustadt,Hannes Aigner,50,,normal,ESPN
+2010-11-0017,SC Wiener Neustadt,Hannes Aigner,50,,normal,ESPN
 2010-11-0017,Red Bull Salzburg,Jakob Jantscher,56,,normal,ESPN
 2010-11-0017,Red Bull Salzburg,Joaquin Antonio Boghossian,73,,normal,ESPN
 2010-11-0018,SV Ried,Peter Hackmair,73,,normal,ESPN
@@ -1873,8 +1873,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0019,Rapid Viena,Nikica Jelavic,81,,normal,ESPN
 2010-11-0020,Kapfenberger SV,Deni Alar,4,,normal,ESPN
 2010-11-0020,Austria Viena,Roland Linz,19,,normal,ESPN
-2010-11-0021,Wacker Innsbruck (2002),Miran Burgic,56,,normal,ESPN
-2010-11-0021,Wacker Innsbruck (2002),Boris Prokopic,86,,normal,ESPN
+2010-11-0022,Wacker Innsbruck (2002),Miran Burgic,56,,normal,ESPN
+2010-11-0022,Wacker Innsbruck (2002),Boris Prokopic,86,,normal,ESPN
 2010-11-0023,Rapid Viena,Mario Sonnleitner,13,,normal,ESPN
 2010-11-0023,Rapid Viena,Hamdi Salihi,90,,normal,ESPN
 2010-11-0024,Mattersburg,Manuel Seidl,8,,normal,ESPN
@@ -1883,18 +1883,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0026,Wacker Innsbruck (2002),Miran Burgic,76,,normal,ESPN
 2010-11-0026,Wacker Innsbruck (2002),Boris Prokopic,80,,normal,ESPN
 2010-11-0027,LASK,Rene Aufhauser,60,,normal,ESPN
-2010-11-0028,Wiener Neustadt,Guido Burgstaller,20,,normal,ESPN
+2010-11-0028,SC Wiener Neustadt,Guido Burgstaller,20,,normal,ESPN
 2010-11-0028,Sturm Graz,Ferdinand Feldhofer,35,,normal,ESPN
-2010-11-0028,Wiener Neustadt,Hannes Aigner,54,,normal,ESPN
+2010-11-0028,SC Wiener Neustadt,Hannes Aigner,54,,normal,ESPN
 2010-11-0028,Sturm Graz,Roman Kienast,58,,normal,ESPN
 2010-11-0028,Sturm Graz,Gordon Schildenfeld,60,,normal,ESPN
 2010-11-0028,Sturm Graz,Roman Kienast,82,,normal,ESPN
-2010-11-0030,Sturm Graz,Mario Haas,79,,normal,ESPN
-2010-11-0030,Sturm Graz,Haris Bukwa,84,,normal,ESPN
-2010-11-0031,Wacker Innsbruck (2002),Boris Prokopic,11,,normal,ESPN
-2010-11-0032,Wiener Neustadt,Tomas Simkovic,18,,normal,ESPN
-2010-11-0032,Wiener Neustadt,Patrick Wolf,49,,normal,ESPN
-2010-11-0032,Wiener Neustadt,Alexander Grünwald,80,,normal,ESPN
+2010-11-0030,SC Wiener Neustadt,Tomas Simkovic,18,,normal,ESPN
+2010-11-0030,SC Wiener Neustadt,Patrick Wolf,49,,normal,ESPN
+2010-11-0030,SC Wiener Neustadt,Alexander Grünwald,80,,normal,ESPN
+2010-11-0031,Sturm Graz,Mario Haas,79,,normal,ESPN
+2010-11-0031,Sturm Graz,Haris Bukwa,84,,normal,ESPN
+2010-11-0032,Wacker Innsbruck (2002),Boris Prokopic,11,,normal,ESPN
 2010-11-0033,Austria Viena,Roland Linz,63,,normal,ESPN
 2010-11-0034,Sturm Graz,Roman Kienast,26,,normal,ESPN
 2010-11-0034,Sturm Graz,Imre Szabics,48,,normal,ESPN
@@ -1906,9 +1906,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0036,Kapfenberger SV,Dominique Taboga,52,,normal,ESPN
 2010-11-0036,Wacker Innsbruck (2002),Tomas Abraham,76,,normal,ESPN
 2010-11-0036,Kapfenberger SV,Christoph Kropfl,90,,normal,ESPN
-2010-11-0037,Wiener Neustadt,Hannes Aigner,15,,normal,ESPN
-2010-11-0037,Wiener Neustadt,Patrick Wolf,34,,normal,ESPN
-2010-11-0037,Wiener Neustadt,Tomas Simkovic,85,,normal,ESPN
+2010-11-0037,SC Wiener Neustadt,Hannes Aigner,15,,normal,ESPN
+2010-11-0037,SC Wiener Neustadt,Patrick Wolf,34,,normal,ESPN
+2010-11-0037,SC Wiener Neustadt,Tomas Simkovic,85,,normal,ESPN
 2010-11-0038,SV Ried,Regueiro Ivan Carril,9,,normal,ESPN
 2010-11-0038,Rapid Viena,Jan Vennegoor of Hesselink,13,,normal,ESPN
 2010-11-0038,SV Ried,Ignacio Nacho,25,,normal,ESPN
@@ -1933,11 +1933,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0044,Sturm Graz,Imre Szabics,74,,normal,ESPN
 2010-11-0044,Sturm Graz,Roman Kienast,80,,normal,ESPN
 2010-11-0045,Mattersburg,Patrick Burger,34,,normal,ESPN
-2010-11-0046,Wiener Neustadt,Hannes Aigner,29,,normal,ESPN
+2010-11-0046,SC Wiener Neustadt,Hannes Aigner,29,,normal,ESPN
 2010-11-0048,Red Bull Salzburg,David Mendes Da Silva,58,,normal,ESPN
 2010-11-0048,SV Ried,Anel Hadzic,85,,normal,ESPN
 2010-11-0048,Red Bull Salzburg,Stefan Hierlander,87,,normal,ESPN
-2010-11-0049,Wiener Neustadt,Mirnel Sadovic,7,,normal,ESPN
+2010-11-0049,SC Wiener Neustadt,Mirnel Sadovic,7,,normal,ESPN
 2010-11-0049,LASK,Daniel Sobkova,55,,normal,ESPN
 2010-11-0049,LASK,Christian Ramsebner,82,,contra,ESPN
 2010-11-0050,Wacker Innsbruck (2002),Ernst Obster,34,,normal,ESPN
@@ -1961,15 +1961,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0056,SV Ried,Anel Hadzic,28,,normal,ESPN
 2010-11-0056,Mattersburg,Ronald Spuller,39,,normal,ESPN
 2010-11-0056,Mattersburg,Patrick Burger,60,,normal,ESPN
-2010-11-0057,Red Bull Salzburg,Eulogio Zarate,48,,normal,ESPN
-2010-11-0058,Rapid Viena,Markus Katzer,21,,normal,ESPN
-2010-11-0058,Wiener Neustadt,Hannes Aigner,26,,penalti,ESPN
+2010-11-0057,Rapid Viena,Markus Katzer,21,,normal,ESPN
+2010-11-0057,SC Wiener Neustadt,Hannes Aigner,26,,penalti,ESPN
+2010-11-0058,Red Bull Salzburg,Eulogio Zarate,48,,normal,ESPN
 2010-11-0059,Red Bull Salzburg,Eulogio Zarate,9,,normal,ESPN
 2010-11-0059,Red Bull Salzburg,Roman Wallner,18,,normal,ESPN
 2010-11-0059,Red Bull Salzburg,Roman Wallner,80,,normal,ESPN
 2010-11-0059,Red Bull Salzburg,Jakob Jantscher,90,,normal,ESPN
 2010-11-0060,Austria Viena,Roland Linz,16,,normal,ESPN
-2010-11-0060,Wiener Neustadt,Pavel Kostal,38,,normal,ESPN
+2010-11-0060,SC Wiener Neustadt,Pavel Kostal,38,,normal,ESPN
 2010-11-0061,SV Ried,Guillem Misut,11,,normal,ESPN
 2010-11-0061,SV Ried,Martin Stocklasa,22,,normal,ESPN
 2010-11-0061,SV Ried,Daniel Royer,87,,normal,ESPN
@@ -1993,7 +1993,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0068,Sturm Graz,Gordon Schildenfeld,5,,normal,ESPN
 2010-11-0068,Rapid Viena,Rene Gartler,60,,normal,ESPN
 2010-11-0068,Rapid Viena,Rene Gartler,83,,normal,ESPN
-2010-11-0069,Wiener Neustadt,Patrick Wolf,27,,normal,ESPN
+2010-11-0069,SC Wiener Neustadt,Patrick Wolf,27,,normal,ESPN
 2010-11-0070,Austria Viena,Milan Fukal,29,,contra,ESPN
 2010-11-0070,Austria Viena,Roland Linz,80,,normal,ESPN
 2010-11-0070,Austria Viena,Zlatko Junuzovic,82,,normal,ESPN
@@ -2025,8 +2025,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0080,Red Bull Salzburg,Roman Wallner,13,,normal,ESPN
 2010-11-0080,Red Bull Salzburg,Roman Wallner,84,,normal,ESPN
 2010-11-0081,Kapfenberger SV,Deni Alar,18,,normal,ESPN
-2010-11-0081,Wiener Neustadt,Patrick Wolf,19,,normal,ESPN
-2010-11-0081,Wiener Neustadt,Tomas Simkovic,45,,normal,ESPN
+2010-11-0081,SC Wiener Neustadt,Patrick Wolf,19,,normal,ESPN
+2010-11-0081,SC Wiener Neustadt,Tomas Simkovic,45,,normal,ESPN
 2010-11-0082,Red Bull Salzburg,Roman Wallner,25,,normal,ESPN
 2010-11-0082,LASK,Rene Aufhauser,48,,normal,ESPN
 2010-11-0082,Red Bull Salzburg,David Mendes Da Silva,58,,normal,ESPN
@@ -2036,16 +2036,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0085,Rapid Viena,Hamdi Salihi,51,,normal,ESPN
 2010-11-0086,Red Bull Salzburg,David Mendes Da Silva,28,,normal,ESPN
 2010-11-0086,Austria Viena,Aleksandar Dragovic,86,,normal,ESPN
-2010-11-0087,Sturm Graz,Manuel Weber,26,,normal,ESPN
-2010-11-0087,Sturm Graz,Roman Kienast,30,,normal,ESPN
-2010-11-0087,Sturm Graz,Klaus Salmutter,48,,penalti,ESPN
-2010-11-0087,Sturm Graz,Roman Kienast,51,,penalti,ESPN
-2010-11-0087,Sturm Graz,Pablo Vega Chinchilla,75,,contra,ESPN
-2010-11-0088,Kapfenberger SV,Dieter Elsneg,31,,normal,ESPN
-2010-11-0088,Kapfenberger SV,Deni Alar,43,,normal,ESPN
-2010-11-0088,Kapfenberger SV,Stefan Erkinger,50,,normal,ESPN
-2010-11-0088,Wacker Innsbruck (2002),Andreas Bammer,90,,normal,ESPN
-2010-11-0089,Wiener Neustadt,Christian Thonhofer,81,,normal,ESPN
+2010-11-0087,SC Wiener Neustadt,Christian Thonhofer,81,,normal,ESPN
+2010-11-0088,Sturm Graz,Manuel Weber,26,,normal,ESPN
+2010-11-0088,Sturm Graz,Roman Kienast,30,,normal,ESPN
+2010-11-0088,Sturm Graz,Klaus Salmutter,48,,penalti,ESPN
+2010-11-0088,Sturm Graz,Roman Kienast,51,,penalti,ESPN
+2010-11-0088,Sturm Graz,Pablo Vega Chinchilla,75,,contra,ESPN
+2010-11-0089,Kapfenberger SV,Dieter Elsneg,31,,normal,ESPN
+2010-11-0089,Kapfenberger SV,Deni Alar,43,,normal,ESPN
+2010-11-0089,Kapfenberger SV,Stefan Erkinger,50,,normal,ESPN
+2010-11-0089,Wacker Innsbruck (2002),Andreas Bammer,90,,normal,ESPN
 2010-11-0090,Rapid Viena,Jurgen Patocka,38,,normal,ESPN
 2010-11-0090,Rapid Viena,Mario Sonnleitner,53,,normal,ESPN
 2010-11-0090,Rapid Viena,Atdhe Nuhiu,59,,normal,ESPN
@@ -2068,10 +2068,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0095,Red Bull Salzburg,Alan,54,,normal,ESPN
 2010-11-0096,Austria Viena,Georg Margreitter,61,,normal,ESPN
 2010-11-0097,Mattersburg,Robert Waltner,65,,normal,ESPN
-2010-11-0098,Sturm Graz,Roman Kienast,23,,normal,ESPN
-2010-11-0098,Sturm Graz,M Weinberger,60,,normal,ESPN
-2010-11-0099,Wiener Neustadt,Guido Burgstaller,6,,normal,ESPN
-2010-11-0099,Wiener Neustadt,Guido Burgstaller,33,,normal,ESPN
+2010-11-0098,SC Wiener Neustadt,Guido Burgstaller,6,,normal,ESPN
+2010-11-0098,SC Wiener Neustadt,Guido Burgstaller,33,,normal,ESPN
+2010-11-0099,Sturm Graz,Roman Kienast,23,,normal,ESPN
+2010-11-0099,Sturm Graz,M Weinberger,60,,normal,ESPN
 2010-11-0100,Red Bull Salzburg,Simon Cziommer,13,,normal,ESPN
 2010-11-0100,Wacker Innsbruck (2002),Marcel Schreter,57,,normal,ESPN
 2010-11-0101,Austria Viena,Roland Linz,13,,normal,ESPN
@@ -2090,9 +2090,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0105,Austria Viena,Roland Linz,90,,normal,ESPN
 2010-11-0106,Rapid Viena,Atdhe Nuhiu,53,,normal,ESPN
 2010-11-0106,Rapid Viena,Christoper Trimmel,69,,normal,ESPN
-2010-11-0107,Wacker Innsbruck (2002),Ernst Obster,61,,normal,ESPN
-2010-11-0107,Wacker Innsbruck (2002),Miran Burgic,87,,normal,ESPN
-2010-11-0108,Wiener Neustadt,Pavel Kostal,47,,normal,ESPN
+2010-11-0107,SC Wiener Neustadt,Pavel Kostal,47,,normal,ESPN
+2010-11-0108,Wacker Innsbruck (2002),Ernst Obster,61,,normal,ESPN
+2010-11-0108,Wacker Innsbruck (2002),Miran Burgic,87,,normal,ESPN
 2010-11-0109,Sturm Graz,Mario Haas,67,,normal,ESPN
 2010-11-0110,Mattersburg,Alexander Pollhuber,63,,normal,ESPN
 2010-11-0111,Sturm Graz,Samir Muratovic,32,,normal,ESPN
@@ -2100,24 +2100,24 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0111,Austria Viena,Florian Klein,73,,penalti,ESPN
 2010-11-0111,Austria Viena,Manuel Ortlechner,79,,normal,ESPN
 2010-11-0112,Red Bull Salzburg,Roman Wallner,45,,penalti,ESPN
-2010-11-0113,Wiener Neustadt,Mirnel Sadovic,26,,normal,ESPN
-2010-11-0113,Wiener Neustadt,Alexander Grünwald,33,,normal,ESPN
+2010-11-0113,SC Wiener Neustadt,Mirnel Sadovic,26,,normal,ESPN
+2010-11-0113,SC Wiener Neustadt,Alexander Grünwald,33,,normal,ESPN
 2010-11-0113,LASK,Rene Aufhauser,35,,normal,ESPN
 2010-11-0113,LASK,Rene Aufhauser,67,,penalti,ESPN
-2010-11-0113,Wiener Neustadt,Mirnel Sadovic,82,,normal,ESPN
+2010-11-0113,SC Wiener Neustadt,Mirnel Sadovic,82,,normal,ESPN
 2010-11-0114,Wacker Innsbruck (2002),Marcel Schreter,13,,penalti,ESPN
 2010-11-0114,SV Ried,Guillem Misut,58,,normal,ESPN
 2010-11-0114,Wacker Innsbruck (2002),Carlos González,74,,normal,ESPN
 2010-11-0114,SV Ried,Oliver Glasner,90,,normal,ESPN
 2010-11-0115,Red Bull Salzburg,Simon Cziommer,49,,normal,ESPN
 2010-11-0115,Red Bull Salzburg,Dusan Svento,57,,normal,ESPN
-2010-11-0116,LASK,Adriane Tenesor,50,,normal,ESPN
-2010-11-0116,Sturm Graz,Mario Haas,67,,penalti,ESPN
-2010-11-0117,Austria Viena,Tomas Jun,45,,normal,ESPN
-2010-11-0117,Austria Viena,Roland Linz,60,,normal,ESPN
-2010-11-0117,Austria Viena,Zlatko Junuzovic,79,,normal,ESPN
-2010-11-0118,Wiener Neustadt,Mirnel Sadovic,32,,normal,ESPN
-2010-11-0118,Kapfenberger SV,Dieter Elsneg,71,,normal,ESPN
+2010-11-0116,SC Wiener Neustadt,Mirnel Sadovic,32,,normal,ESPN
+2010-11-0116,Kapfenberger SV,Dieter Elsneg,71,,normal,ESPN
+2010-11-0117,LASK,Adriane Tenesor,50,,normal,ESPN
+2010-11-0117,Sturm Graz,Mario Haas,67,,penalti,ESPN
+2010-11-0118,Austria Viena,Tomas Jun,45,,normal,ESPN
+2010-11-0118,Austria Viena,Roland Linz,60,,normal,ESPN
+2010-11-0118,Austria Viena,Zlatko Junuzovic,79,,normal,ESPN
 2010-11-0119,Rapid Viena,Hamdi Salihi,15,,normal,ESPN
 2010-11-0119,Rapid Viena,Hamdi Salihi,46,,normal,ESPN
 2010-11-0121,Wacker Innsbruck (2002),Miran Burgic,89,,normal,ESPN
@@ -2132,26 +2132,26 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0126,Kapfenberger SV,Deni Alar,23,,normal,ESPN
 2010-11-0126,Kapfenberger SV,Deni Alar,53,,normal,ESPN
 2010-11-0126,SV Ried,Daniel Royer,56,,normal,ESPN
-2010-11-0128,Wacker Innsbruck (2002),Gordon Schildenfeld,87,,contra,ESPN
-2010-11-0129,Wiener Neustadt,Pavel Kostal,5,,normal,ESPN
-2010-11-0129,Mattersburg,Christian Gartner,27,,normal,ESPN
-2010-11-0129,Wiener Neustadt,Alexander Grünwald,90,,normal,ESPN
+2010-11-0128,SC Wiener Neustadt,Pavel Kostal,5,,normal,ESPN
+2010-11-0128,Mattersburg,Christian Gartner,27,,normal,ESPN
+2010-11-0128,SC Wiener Neustadt,Alexander Grünwald,90,,normal,ESPN
+2010-11-0129,Wacker Innsbruck (2002),Gordon Schildenfeld,87,,contra,ESPN
 2010-11-0130,Red Bull Salzburg,Milan Dudic,9,,normal,ESPN
 2010-11-0130,Austria Viena,Zlatko Junuzovic,51,,normal,ESPN
 2010-11-0131,Austria Viena,Tomas Jun,74,,normal,ESPN
 2010-11-0131,Austria Viena,Tomas Jun,90,,normal,ESPN
-2010-11-0132,Mattersburg,Alois Holler,40,,normal,ESPN
-2010-11-0132,SV Ried,Ewald Brenner,58,,normal,ESPN
-2010-11-0133,Sturm Graz,Patrick Wolf,10,,normal,ESPN
-2010-11-0133,Rapid Viena,Boris Prokopic,12,,normal,ESPN
-2010-11-0133,Rapid Viena,Hamdi Salihi,34,,penalti,ESPN
-2010-11-0133,Rapid Viena,Stefan Hoffmann,55,,normal,ESPN
-2010-11-0133,Sturm Graz,Imre Szabics,58,,normal,ESPN
-2010-11-0133,Sturm Graz,Roman Kienast,60,,normal,ESPN
-2010-11-0134,Wiener Neustadt,Guido Burgstaller,6,,normal,ESPN
-2010-11-0134,Wacker Innsbruck (2002),Julius Perstaller,12,,normal,ESPN
-2010-11-0134,Wiener Neustadt,Mirnel Sadovic,62,,normal,ESPN
-2010-11-0134,Wacker Innsbruck (2002),Julius Perstaller,90,,normal,ESPN
+2010-11-0132,SC Wiener Neustadt,Guido Burgstaller,6,,normal,ESPN
+2010-11-0132,Wacker Innsbruck (2002),Julius Perstaller,12,,normal,ESPN
+2010-11-0132,SC Wiener Neustadt,Mirnel Sadovic,62,,normal,ESPN
+2010-11-0132,Wacker Innsbruck (2002),Julius Perstaller,90,,normal,ESPN
+2010-11-0133,Mattersburg,Alois Holler,40,,normal,ESPN
+2010-11-0133,SV Ried,Ewald Brenner,58,,normal,ESPN
+2010-11-0134,Sturm Graz,Patrick Wolf,10,,normal,ESPN
+2010-11-0134,Rapid Viena,Boris Prokopic,12,,normal,ESPN
+2010-11-0134,Rapid Viena,Hamdi Salihi,34,,penalti,ESPN
+2010-11-0134,Rapid Viena,Stefan Hoffmann,55,,normal,ESPN
+2010-11-0134,Sturm Graz,Imre Szabics,58,,normal,ESPN
+2010-11-0134,Sturm Graz,Roman Kienast,60,,normal,ESPN
 2010-11-0135,LASK,Leonhard Kaufmann,49,,normal,ESPN
 2010-11-0135,Red Bull Salzburg,Roman Wallner,68,,normal,ESPN
 2010-11-0136,Mattersburg,Patrick Burger,6,,normal,ESPN
@@ -2190,7 +2190,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0148,Rapid Viena,Hamdi Salihi,31,,normal,ESPN
 2010-11-0148,Rapid Viena,Hamdi Salihi,68,,penalti,ESPN
 2010-11-0148,Rapid Viena,Stefan Hoffmann,82,,normal,ESPN
-2010-11-0148,Wiener Neustadt,Johannes Aigner,84,,normal,ESPN
+2010-11-0148,SC Wiener Neustadt,Johannes Aigner,84,,normal,ESPN
 2010-11-0148,Rapid Viena,Christoph Saurer,90,,normal,ESPN
 2010-11-0149,Wacker Innsbruck (2002),Julius Perstaller,9,,normal,ESPN
 2010-11-0149,Red Bull Salzburg,Milan Dudic,19,,normal,ESPN
@@ -2201,18 +2201,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0150,Austria Viena,Roland Linz,90,,normal,ESPN
 2010-11-0151,LASK,Thomas Piermayr,14,,normal,ESPN
 2010-11-0151,SV Ried,Martin Stocklasa,32,,normal,ESPN
-2010-11-0152,Sturm Graz,Roman Kienast,28,,penalti,ESPN
-2010-11-0152,Sturm Graz,Manuel Weber,54,,normal,ESPN
-2010-11-0152,Sturm Graz,Imre Szabics,71,,normal,ESPN
-2010-11-0152,Sturm Graz,Klaus Salmutter,86,,normal,ESPN
-2010-11-0153,Wacker Innsbruck (2002),Julius Perstaller,45,,normal,ESPN
-2010-11-0153,Kapfenberger SV,David Sencar,90,,normal,ESPN
-2010-11-0154,Austria Viena,Marko Stankovic,17,,normal,ESPN
-2010-11-0154,Wiener Neustadt,Hannes Aigner,20,,normal,ESPN
-2010-11-0154,Wiener Neustadt,Hannes Aigner,46,,normal,ESPN
-2010-11-0154,Wiener Neustadt,Tomas Simkovic,54,,normal,ESPN
-2010-11-0154,Wiener Neustadt,Alexander Grünwald,66,,normal,ESPN
-2010-11-0154,Austria Viena,Dario Tadic,73,,normal,ESPN
+2010-11-0152,Austria Viena,Marko Stankovic,17,,normal,ESPN
+2010-11-0152,SC Wiener Neustadt,Hannes Aigner,20,,normal,ESPN
+2010-11-0152,SC Wiener Neustadt,Hannes Aigner,46,,normal,ESPN
+2010-11-0152,SC Wiener Neustadt,Tomas Simkovic,54,,normal,ESPN
+2010-11-0152,SC Wiener Neustadt,Alexander Grünwald,66,,normal,ESPN
+2010-11-0152,Austria Viena,Dario Tadic,73,,normal,ESPN
+2010-11-0153,Sturm Graz,Roman Kienast,28,,penalti,ESPN
+2010-11-0153,Sturm Graz,Manuel Weber,54,,normal,ESPN
+2010-11-0153,Sturm Graz,Imre Szabics,71,,normal,ESPN
+2010-11-0153,Sturm Graz,Klaus Salmutter,86,,normal,ESPN
+2010-11-0154,Wacker Innsbruck (2002),Julius Perstaller,45,,normal,ESPN
+2010-11-0154,Kapfenberger SV,David Sencar,90,,normal,ESPN
 2010-11-0155,Red Bull Salzburg,Eulogio Zarate,66,,normal,ESPN
 2010-11-0155,Red Bull Salzburg,Alan,73,,normal,ESPN
 2010-11-0155,Rapid Viena,Atdhe Nuhiu,84,,normal,ESPN
@@ -2236,12 +2236,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0161,Kapfenberger SV,Matej Mavrič,47,,penalti,ESPN
 2010-11-0161,Kapfenberger SV,Dieter Elsneg,64,,normal,ESPN
 2010-11-0161,Red Bull Salzburg,Roman Wallner,90,,normal,ESPN
-2010-11-0163,Sturm Graz,Roman Kienast,36,,normal,ESPN
-2010-11-0163,Austria Viena,Roland Linz,41,,normal,ESPN
-2010-11-0164,SV Ried,Jan Marc Riegler,32,,normal,ESPN
-2010-11-0164,Wacker Innsbruck (2002),Marco Kofler,90,,normal,ESPN
+2010-11-0164,Sturm Graz,Roman Kienast,36,,normal,ESPN
+2010-11-0164,Austria Viena,Roland Linz,41,,normal,ESPN
+2010-11-0165,SV Ried,Jan Marc Riegler,32,,normal,ESPN
+2010-11-0165,Wacker Innsbruck (2002),Marco Kofler,90,,normal,ESPN
 2010-11-0166,Austria Viena,Tomas Jun,53,,normal,ESPN
-2010-11-0167,Wiener Neustadt,Thomas Helly,74,,normal,ESPN
+2010-11-0167,SC Wiener Neustadt,Thomas Helly,74,,normal,ESPN
 2010-11-0168,Sturm Graz,Samir Muratovic,11,,normal,ESPN
 2010-11-0168,Sturm Graz,Roman Kienast,76,,normal,ESPN
 2010-11-0169,SV Ried,Regueiro Ivan Carril,6,,normal,ESPN
@@ -2255,10 +2255,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0173,SV Ried,Thomas Reifeltshammer,48,,normal,ESPN
 2010-11-0173,Red Bull Salzburg,Alan,59,,normal,ESPN
 2010-11-0173,SV Ried,Rabiu Afolabi,84,,contra,ESPN
-2010-11-0174,Wacker Innsbruck (2002),Ernst Obster,48,,normal,ESPN
-2010-11-0175,Sturm Graz,Florian Kainz,52,,normal,ESPN
-2010-11-0175,Wiener Neustadt,Alexander Grünwald,75,,normal,ESPN
-2010-11-0175,Sturm Graz,Samir Muratovic,85,,normal,ESPN
+2010-11-0174,Sturm Graz,Florian Kainz,52,,normal,ESPN
+2010-11-0174,SC Wiener Neustadt,Alexander Grünwald,75,,normal,ESPN
+2010-11-0174,Sturm Graz,Samir Muratovic,85,,normal,ESPN
+2010-11-0175,Wacker Innsbruck (2002),Ernst Obster,48,,normal,ESPN
 2010-11-0176,Austria Viena,Roland Linz,32,,normal,ESPN
 2010-11-0176,Red Bull Salzburg,Jakob Jantscher,33,,normal,ESPN
 2010-11-0176,Austria Viena,Nacer Barazite,73,,normal,ESPN
@@ -2268,7 +2268,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0177,LASK,Leonhard Kaufmann,4,,normal,ESPN
 2010-11-0177,Rapid Viena,Markus Heikkinen,35,,normal,ESPN
 2010-11-0177,Rapid Viena,Hamdi Salihi,48,,normal,ESPN
-2010-11-0178,Wiener Neustadt,Tomas Simkovic,20,,normal,ESPN
+2010-11-0178,SC Wiener Neustadt,Tomas Simkovic,20,,normal,ESPN
 2010-11-0178,Mattersburg,Patrick Burger,82,,normal,ESPN
 2010-11-0179,SV Ried,Stefan Lexa,68,,normal,ESPN
 2010-11-0179,SV Ried,Thomas Reifeltshammer,83,,normal,ESPN
@@ -2296,12 +2296,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-15-0147,Red Bull Salzburg,Naby Keïta,15,,normal,ESPN
 2014-15-0147,Red Bull Salzburg,Jonatan Soriano,40,,normal,ESPN
 2014-15-0147,SV Ried,Julius Perstaller,72,,normal,ESPN
-2014-15-0148,Wiener Neustadt,Reinhold Ranftl,19,,normal,ESPN
-2014-15-0148,Wiener Neustadt,Philip Hellquist,31,,normal,ESPN
+2014-15-0148,SC Wiener Neustadt,Reinhold Ranftl,19,,normal,ESPN
+2014-15-0148,SC Wiener Neustadt,Philip Hellquist,31,,normal,ESPN
 2014-15-0148,Sturm Graz,Donis Avdijaj,51,,normal,ESPN
 2014-15-0148,Sturm Graz,Simon Piesinger,52,,normal,ESPN
-2014-15-0148,Wiener Neustadt,Reinhold Ranftl,65,,normal,ESPN
-2014-15-0148,Wiener Neustadt,Tobias Kainz,73,,normal,ESPN
+2014-15-0148,SC Wiener Neustadt,Reinhold Ranftl,65,,normal,ESPN
+2014-15-0148,SC Wiener Neustadt,Tobias Kainz,73,,normal,ESPN
 2014-15-0148,Sturm Graz,Donis Avdijaj,88,,normal,ESPN
 2014-15-0148,Sturm Graz,Roman Kienast,90,1,normal,ESPN
 2014-15-0149,Wolfsberger AC,Carlos Silvio,15,,normal,ESPN
@@ -2312,7 +2312,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-15-0151,Admira Wacker,Benjamin Sulimani,28,,normal,ESPN
 2014-15-0152,Austria Viena,David Gallardo De Paula,27,,normal,ESPN
 2014-15-0152,Austria Viena,Alexander Grünwald,37,,normal,ESPN
-2014-15-0152,Wiener Neustadt,Dominik Hofbauer,73,,normal,ESPN
+2014-15-0152,SC Wiener Neustadt,Dominik Hofbauer,73,,normal,ESPN
 2014-15-0153,Red Bull Salzburg,Jonatan Soriano,24,,normal,ESPN
 2014-15-0153,Red Bull Salzburg,Jonatan Soriano,59,,penalti,ESPN
 2014-15-0153,Red Bull Salzburg,Takumi Minamino,90,1,normal,ESPN
@@ -2326,16 +2326,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-15-0157,Red Bull Salzburg,Andreas Ulmer,33,,normal,ESPN
 2014-15-0157,Red Bull Salzburg,Marcel Sabitzer,67,,normal,ESPN
 2014-15-0157,Red Bull Salzburg,Marcel Sabitzer,68,,normal,ESPN
-2014-15-0158,SV Ried,Clement Walch,20,,normal,ESPN
-2014-15-0158,SV Ried,Petar Filipovic,40,,normal,ESPN
-2014-15-0158,SV Ried,Denis Thomalla,57,,normal,ESPN
-2014-15-0158,SV Ried,Thomas Froschl,88,,normal,ESPN
-2014-15-0159,Grödig,Tomi Correa,28,,normal,ESPN
-2014-15-0159,Grödig,P Huspek,37,,normal,ESPN
-2014-15-0159,Wiener Neustadt,Reinhold Ranftl,39,,normal,ESPN
-2014-15-0159,Grödig,Stefan Nutz,76,,normal,ESPN
-2014-15-0159,Wiener Neustadt,Reinhold Ranftl,79,,normal,ESPN
-2014-15-0159,Grödig,P Huspek,88,,normal,ESPN
+2014-15-0158,Grödig,Tomi Correa,28,,normal,ESPN
+2014-15-0158,Grödig,P Huspek,37,,normal,ESPN
+2014-15-0158,SC Wiener Neustadt,Reinhold Ranftl,39,,normal,ESPN
+2014-15-0158,Grödig,Stefan Nutz,76,,normal,ESPN
+2014-15-0158,SC Wiener Neustadt,Reinhold Ranftl,79,,normal,ESPN
+2014-15-0158,Grödig,P Huspek,88,,normal,ESPN
+2014-15-0159,SV Ried,Clement Walch,20,,normal,ESPN
+2014-15-0159,SV Ried,Petar Filipovic,40,,normal,ESPN
+2014-15-0159,SV Ried,Denis Thomalla,57,,normal,ESPN
+2014-15-0159,SV Ried,Thomas Froschl,88,,normal,ESPN
 2014-15-0160,Rheindorf Altach,Felix Roth,25,,normal,ESPN
 2014-15-0160,Rapid Viena,Robert Beric,79,,normal,ESPN
 2014-15-0160,Rapid Viena,Robert Beric,86,,normal,ESPN
@@ -2361,8 +2361,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-15-0166,Rheindorf Altach,Boris Prokopic,68,,normal,ESPN
 2014-15-0166,SV Ried,Thomas Murg,70,,normal,ESPN
 2014-15-0167,Admira Wacker,Christoph Schosswendtner,83,,normal,ESPN
-2014-15-0169,Wiener Neustadt,Dominik Hofbauer,45,1,normal,ESPN
-2014-15-0169,Wiener Neustadt,Reinhold Ranftl,70,,normal,ESPN
+2014-15-0168,SC Wiener Neustadt,Dominik Hofbauer,45,1,normal,ESPN
+2014-15-0168,SC Wiener Neustadt,Reinhold Ranftl,70,,normal,ESPN
 2014-15-0170,Admira Wacker,Richard Windbichler,16,,penalti,ESPN
 2014-15-0170,Sturm Graz,Donis Avdijaj,51,,normal,ESPN
 2014-15-0170,Sturm Graz,Anel Hadzic,70,,normal,ESPN
@@ -2378,7 +2378,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-15-0176,Austria Viena,Philipp Zulechner,69,,normal,ESPN
 2014-15-0176,Red Bull Salzburg,Marco Djuric,76,,normal,ESPN
 2014-15-0177,Admira Wacker,Toni Vastic,77,,normal,ESPN
-2014-15-0179,Rheindorf Altach,Boris Prokopic,57,,normal,ESPN
+2014-15-0178,Rheindorf Altach,Boris Prokopic,57,,normal,ESPN
 2014-15-0180,Rapid Viena,Louis Schaub,50,,normal,ESPN
 2014-15-0180,Rapid Viena,Robert Beric,63,,normal,ESPN
 2014-15-0180,Rapid Viena,Robert Beric,83,,normal,ESPN

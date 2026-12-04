@@ -38,7 +38,7 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 | 1944 (Şampiyonası) | Wikipédia (en) + RSSSF | 4 | 6 | 35 | 6 | 2 / 0 | — (Fenerbahçe, não reconhecido) | — |
 | 1945 (Millî Küme) | Wikipédia (en) + RSSSF | 8 | 56 | 205 | 0 | 1 / 1 | — (Fenerbahçe, não reconhecido) | — |
 | 1945 (Şampiyonası) | Wikipédia (en) + RSSSF | 7 | 9 | 43 | 0 | 2 / 0 | — (Harp Okulu, não reconhecido) | — |
-| 1946 (Millî Küme) | Wikipédia (en) + RSSSF | 8 | 30 | 139 | 0 | 1 / 2 | — (Fenerbahçe, não reconhecido) | — |
+| 1946 (Millî Küme) | Wikipédia (en) + RSSSF | 6 | 30 | 139 | 0 | 1 / 1 | — (Fenerbahçe, não reconhecido) | — |
 | 1946 (Şampiyonası) | Wikipédia (en) + RSSSF | 4 | 6 | 36 | 15 | 0 / 2 | — (Gençlerbirliği, não reconhecido) | — |
 | 1947 (Millî Küme) | Wikipédia (en) + RSSSF | 8 | 56 | 223 | 0 | 1 / 1 | — (Beşiktaş, não reconhecido) | — |
 | 1947 (Şampiyonası) | Wikipédia (en) + RSSSF | 3 | 3 | 15 | 9 | 2 / 0 | — (Ankara Demirspor, não reconhecido) | — |
@@ -213,8 +213,7 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 
 - duas fases (liga e grupo final de 4); a tabela do grupo final na Wikipédia não traz os gols
 - Millî Küme: vencedor Fenerbahçe, vice Beşiktaş — título não reconhecido pela federação turca (a federação só conta o campeonato desde 1959 e as Federasyon Kupası)
-- tabela (Wikipédia) x jogos — Beşiktaş tabela [6, 4, 1, 1, None, None] jogos [2, 1, 0, 1, 3, 4]
-- tabela (Wikipédia) x jogos — Fenerbahçe tabela [6, 3, 2, 1, None, None] jogos [2, 1, 0, 1, 4, 3]
+- tabela da Wikipédia de outra fase, fora da classificação: Qualifying round
 - tabela (Wikipédia) x jogos — Beşiktaş tabela [10, 7, 2, 1, 32, 15] jogos [10, 7, 1, 2, 32, 15]
 - tabela (Wikipédia) x jogos — Kayagücü tabela [10, 3, 2, 5, 19, 28] jogos [10, 4, 1, 5, 19, 28]
 - tabela (Wikipédia) x jogos — Muhafızgücü tabela [10, 3, 0, 7, 24, 31] jogos [10, 3, 0, 7, 25, 31]
@@ -628,11 +627,12 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 
 ### 2001/02
 
-- Samsunspor x Gençlerbirliği (2001-08-18): placar corrigido para 2-2 (o ogol dá 0-2; football-data e engsoccerdata; com os três jogos corrigidos, as linhas de Samsunspor, Gençlerbirliği e Kocaelispor na tabela da Wikipédia fecham)
+- Gençlerbirliği x Samsunspor (2001-08-18): placar corrigido para 2-2 (o ogol dá 0-2; 2-2 em Ancara pelo transfermarkt e pela matriz da Wikipédia turca; football-data e engsoccerdata; com os três jogos corrigidos, as linhas de Samsunspor, Gençlerbirliği e Kocaelispor na tabela da Wikipédia fecham)
 - Kocaelispor x Samsunspor (2001-11-03): placar corrigido para 0-1 (o ogol dá Samsunspor 0-0 Kocaelispor; football-data e engsoccerdata; com os três jogos corrigidos, as linhas de Samsunspor, Gençlerbirliği e Kocaelispor na tabela da Wikipédia fecham)
-- Gençlerbirliği x Samsunspor (2002-01-23): placar corrigido para 2-0 (o ogol dá Samsunspor 0-2 Gençlerbirliği (mando invertido); football-data e engsoccerdata; com os três jogos corrigidos, as linhas de Samsunspor, Gençlerbirliği e Kocaelispor na tabela da Wikipédia fecham)
-- placar diferente na matriz da Wikipédia — Gençlerbirliği x Samsunspor: ogol 2-0; Wikipédia 2-2; engsoccerdata 2-0; football-data 2-0
-- placar diferente na matriz da Wikipédia — Samsunspor x Gençlerbirliği: ogol 2-2; Wikipédia 0-2; engsoccerdata 2-2; football-data 2-2
+- placar diferente no engsoccerdata — Samsunspor x Gençlerbirliği (2002-01-23): ogol 0-2, engsoccerdata 2-2
+- placar diferente no engsoccerdata — Gençlerbirliği x Samsunspor (2001-08-18): ogol 2-2, engsoccerdata 2-0
+- placar diferente no football-data — Samsunspor x Gençlerbirliği (2002-01-23): ogol 0-2, football-data 2-2
+- placar diferente no football-data — Gençlerbirliği x Samsunspor (2001-08-18): ogol 2-2, football-data 2-0
 
 ### 2002/03
 

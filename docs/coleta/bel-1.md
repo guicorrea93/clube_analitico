@@ -898,7 +898,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - Lokeren x Roeselare (2009-02-14): placar corrigido para 2-1 (o ogol dá 1-1; football-data, engsoccerdata, ESPN, matriz e tabela da Wikipédia dão 2-1)
 - placar diferente no engsoccerdata — Cercle Brugge x Genk (2009-04-26): ogol 1-2, engsoccerdata 1-3
 - placar diferente no football-data — Cercle Brugge x Genk (2009-04-26): ogol 1-2, football-data 1-3
-- placar diferente na ESPN — Gent x Anderlecht (2009-01-23): ogol 1-2, ESPN 0-1
+- placar diferente na ESPN — Gent x Anderlecht (2009-02-18): ogol 1-2, ESPN 0-1
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (vitorias) difere em 2 posições (ex.: ['Standard Liège', 'Anderlecht'])
 - desempate pelo título fora da tabela: Standard e Anderlecht terminaram empatados em pontos e vitórias; o título foi decidido em dois jogos (Anderlecht 1-1 Standard e Standard 1-0 Anderlecht)
 
@@ -948,7 +948,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 
 ### 2016/17
 
-- placar diferente na matriz da Wikipédia — Charleroi x Standard Liège: ogol 1-3; Wikipédia 1-3, 3-1, 3-1; engsoccerdata 1-3; football-data 1-3
+- sem ocorrências
 
 ### 2017/18
 

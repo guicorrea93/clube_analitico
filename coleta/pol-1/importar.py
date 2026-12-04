@@ -34,6 +34,7 @@ sys.path.insert(0, str(AQUI.parent / "comum-europa"))
 sys.path.insert(0, str(AQUI))
 sys.path.append(str(AQUI.parent / "gre-1"))   # leitor das fichas da Wikipédia, no fim da busca
 import clubes_pol as clubes  # noqa: E402
+import casar_tabela  # noqa: E402
 import notas_wiki  # noqa: E402
 import rsssf_pol as rsssf  # noqa: E402
 import wiki_gre  # noqa: E402
@@ -339,31 +340,11 @@ def pub_rs(x: dict) -> list[int]:
 
 
 def casar_rs(rs: list[dict], tb: dict, pts) -> list[dict] | None:
-    """Linhas da RSSSF com o clube da linha da Wikipédia: pelos números iguais (V, E, D, GP, GC) quando só uma linha os
-    tem, depois pelo nome, depois pela posição; None se o número de linhas não bate."""
-    ativos = tb["ativos"]
-    if len(rs) != len(ativos):
-        return None
-    par: dict[int, dict] = {}
-    livres = list(ativos)
-    for i, x in enumerate(rs):
-        cand = [y for y in livres if pub_wiki(y, pts)[1:6] == pub_rs(x)[1:6]]
-        if len(cand) == 1 and sum(pub_rs(z)[1:6] == pub_rs(x)[1:6] for z in rs) == 1:
-            par[i] = cand[0]
-            livres.remove(cand[0])
-    for i, x in enumerate(rs):
-        if i in par:
-            continue
-        y = next((y for y in livres if y["clube"] == clubes.esd(x["nome"])), None)
-        if y is None and ativos[i] in livres:
-            y = ativos[i]
-        if y is None and len(livres) == 1:
-            y = livres[0]
-        if y is None:
-            return None
-        par[i] = y
-        livres.remove(y)
-    return [dict(x, clube=par[i]["clube"]) for i, x in enumerate(rs)]
+    """Linhas da RSSSF com o clube da linha da Wikipédia: pelo nome, depois pelos números iguais (V, E, D, GP, GC) quando
+    só uma linha os tem; nunca pela posição (POL1-002: em 1993/94 a posição casava a tabela da II liga). None se alguma
+    linha fica sem par."""
+    return casar_tabela.casar(rs, tb["ativos"], lambda n: {clubes.esd(n)} if clubes.esd(n) else set(),
+                              lambda x: pub_rs(x)[1:6], lambda y: pub_wiki(y, pts)[1:6])
 
 
 def melhor_rs(secs: list[dict], tb: dict, pts, usadas: set) -> list[dict] | None:
@@ -374,7 +355,8 @@ def melhor_rs(secs: list[dict], tb: dict, pts, usadas: set) -> list[dict] | None
         r = casar_rs(s["tabela"], tb, pts)
         if r is None:
             continue
-        n = sum(pub_rs(x)[1:6] == pub_wiki(y, pts)[1:6] for x, y in zip(s["tabela"], tb["ativos"]))
+        por_clube = {y["clube"]: y for y in tb["ativos"]}
+        n = sum(pub_rs(x)[1:6] == pub_wiki(por_clube[x["clube"]], pts)[1:6] for x in r)
         if n > nota:
             melhor, nota = (k, r), n
     if melhor is None:
@@ -594,10 +576,13 @@ def liga_antiga(t: str, W: dict, secs: list[dict], pts, ocorr: list[str]) -> dic
         resto = []
         for e in etapas:
             calc = calcular(e["jogos"], pts)
+            do_campeao = venc in {x["clube"] for x in e["tb"]["ativos"]}
             for x in e["tb"]["ativos"]:
                 if x["clube"] not in ordem:
                     p = calc[x["clube"]]
-                    resto.append((x["posicao"], -p[6], -(p[4] - p[5]), -p[4], x["clube"]))
+                    # na mesma posição de grupo, primeiro o clube do grupo do campeão (POL1-001: a Wikipédia polonesa,
+                    # "miejsca 1, 3, 5, 7, 9, 11 zajęły kluby z grupy zwycięzcy finału"; Cracovia 3ª)
+                    resto.append((x["posicao"], 0 if do_campeao else 1, -p[6], -(p[4] - p[5]), -p[4], x["clube"]))
         ordem += [c for *_, c in sorted(resto)]
         fonte_ordem = "RSSSF e Wikipédia (final entre os primeiros dos grupos; depois a posição no grupo)"
         formato = "dois grupos de 6 (turno e returno) e final de ida e volta entre os primeiros"
@@ -920,7 +905,8 @@ def main() -> None:
                 if x["ajuste"]:
                     ajuste[x["clube"]] = x["ajuste"]
             for x in e["rs"] or []:
-                nomes[x["clube"]][f"rsssf:{x['nome']}"].add(t)
+                if x.get("casado_por", "nome") in casar_tabela.APELIDO_OK:   # nome sem casar de fato não vira apelido
+                    nomes[x["clube"]][f"rsssf:{x['nome']}"].add(t)
             if e["sem_jogos"]:   # grupo final de 1926: só a tabela
                 for x in tb["ativos"]:
                     publicados[x["clube"]] = pub_wiki(x, pts)[:6]

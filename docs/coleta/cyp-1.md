@@ -20,7 +20,7 @@ Gerado por `python coleta/cyp-1/importar.py`. Pacote em `data/coleta/cyp-1/pacot
 | 1934/35 | 8 | 53 | 223 | 0 | 2 / 0 | Enosis Neon Trust | — |
 | 1935/36 | 8 | 48 | 223 | 0 | 0 / 2 | APOEL | — |
 | 1936/37 | 7 | 42 | 195 | 0 | 0 / 2 | APOEL | — |
-| 1937/38 | 5 | 12 | 62 | 0 | 0 / 1 | APOEL | — |
+| 1937/38 | 5 | 12 | 62 | 0 | 0 / 2 | APOEL | — |
 | 1938/39 | 7 | 33 | 167 | 0 | 0 / 2 | APOEL | — |
 | 1939/40 | 6 | 29 | 134 | 0 | 2 / 0 | APOEL | — |
 | 1940/41 | 5 | 16 | 118 | 0 | 0 / 2 | AEL Limassol | — |
@@ -131,6 +131,7 @@ Gerado por `python coleta/cyp-1/importar.py`. Pacote em `data/coleta/cyp-1/pacot
 - os jogos da matriz não fecham com as tabelas publicadas em 8 clubes: a classificação final fica com os números publicados (observação na linha)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (media) difere em 4 posições (ex.: ['Enosis Neon Trust', 'Çetinkaya'])
 - 48 jogos para 8 clubes (esperados 56)
+- EPA Larnaca não está na temporada seguinte, mas não caiu: retirou-se da liga em 1936/37; não houve rebaixamento (RSSSF, cyp36)
 
 ### 1936/37
 
@@ -140,32 +141,39 @@ Gerado por `python coleta/cyp-1/importar.py`. Pacote em `data/coleta/cyp-1/pacot
 - tabela da RSSSF x jogos — Anorthosis tabela [12, 2, 1, 9, 10, 51, 5] jogos [12, 3, 1, 8, 13, 48, 7]
 - os jogos da matriz não fecham com as tabelas publicadas em 2 clubes: a classificação final fica com os números publicados (observação na linha)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (media) difere em 2 posições (ex.: ['Olympiakos Nicosia', 'Anorthosis'])
+- Olympiakos Nicosia não está na temporada seguinte, mas não caiu: retirou-se da liga em 1937/38; não houve rebaixamento (RSSSF, cyp37)
+- Anorthosis não está na temporada seguinte, mas não caiu: retirou-se da liga em 1937/38; não houve rebaixamento (RSSSF, cyp37)
 
 ### 1937/38
 
-- tabela da RSSSF sem casar pelos números com a da Wikipédia (1 linhas iguais)
 - tabela da Wikipédia x jogos — APOEL tabela [6, 5, 1, 0, 29, 11, 11] jogos [6, 5, 1, 0, 27, 11, 11]
 - tabela da Wikipédia x jogos — Enosis Neon Trust tabela [4, 1, 3, 0, 7, 5, 5] jogos [3, 1, 2, 0, 6, 4, 4]
 - tabela da Wikipédia x jogos — Çetinkaya tabela [4, 2, 1, 1, 8, 10, 5] jogos [5, 2, 2, 1, 9, 9, 6]
-- os jogos da matriz não fecham com as tabelas publicadas em 3 clubes: a classificação final fica com os números publicados (observação na linha)
+- tabela da RSSSF x jogos — APOEL tabela [5, 4, 1, 0, 25, 29, 9] jogos [6, 5, 1, 0, 27, 11, 11]
+- tabela da RSSSF x jogos — Çetinkaya tabela [4, 2, 1, 1, 8, 10, 5] jogos [5, 2, 2, 1, 9, 9, 6]
+- tabela da RSSSF x jogos — Enosis Neon Trust tabela [4, 1, 3, 0, 7, 5, 4] jogos [3, 1, 2, 0, 6, 4, 4]
+- tabela da RSSSF x jogos — Aris Limassol tabela [4, 0, 0, 4, 3, 20, 0] jogos [5, 0, 0, 5, 5, 24, 0] (a tabela da Wikipédia fecha com os jogos)
+- os jogos da matriz não fecham com as tabelas publicadas em 2 clubes: a classificação final fica com os números publicados (observação na linha)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (media) difere em 2 posições (ex.: ['Enosis Neon Trust', 'Çetinkaya'])
 - 12 jogos para 5 clubes (esperados 20)
+- Enosis Neon Trust não está na temporada seguinte, mas não caiu: retirou-se da liga em 1938/39; não houve rebaixamento (RSSSF, cyp38)
 
 ### 1938/39
 
 - tabela da Wikipédia x jogos — APOEL tabela [11, 9, 2, 0, 36, 11, 20] jogos [11, 9, 2, 0, 36, 12, 20]
 - tabela da Wikipédia x jogos — Olympiakos Nicosia tabela [9, 2, 0, 7, 13, 42, 4] jogos [9, 2, 0, 7, 14, 42, 4]
 - tabela da RSSSF x jogos — APOEL tabela [11, 9, 2, 0, 36, 11, 20] jogos [11, 9, 2, 0, 36, 12, 20]
-- tabela da RSSSF x jogos — Çetinkaya tabela [8, 2, 1, 5, 12, 16, 5] jogos [9, 2, 1, 6, 12, 18, 5] (a tabela da Wikipédia fecha com os jogos)
-- tabela da RSSSF x jogos — Pezoporikos Larnaca tabela [9, 2, 1, 6, 12, 18, 5] jogos [8, 2, 1, 5, 12, 16, 5] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — Olympiakos Nicosia tabela [9, 2, 0, 7, 13, 42, 4] jogos [9, 2, 0, 7, 14, 42, 4]
+- ordem da RSSSF: Pezoporikos 4º e Çetinkaya 5º, com os mesmos 5 pontos; a média de gols, regra da época, também põe o Pezoporikos na frente (0,75 a 0,67); a Wikipédia os inverte (CYP1-002)
 - os jogos da matriz não fecham com as tabelas publicadas em 2 clubes: a classificação final fica com os números publicados (observação na linha)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (media) difere em 2 posições (ex.: ['Çetinkaya', 'Pezoporikos Larnaca'])
 - 33 jogos para 7 clubes (esperados 42)
+- Aris Limassol não está na temporada seguinte, mas não caiu: retirou-se da liga em 1939/40; não houve rebaixamento (RSSSF, cyp39)
 
 ### 1939/40
 
 - 29 jogos para 6 clubes (esperados 30)
+- Pezoporikos Larnaca não está na temporada seguinte, mas não caiu: retirou-se da liga em 1940/41; não houve rebaixamento (RSSSF, cyp40)
 
 ### 1940/41
 
@@ -193,7 +201,9 @@ Gerado por `python coleta/cyp-1/importar.py`. Pacote em `data/coleta/cyp-1/pacot
 
 ### 1946/47
 
-- sem ocorrências
+- EPA Larnaca não está na temporada seguinte, mas não caiu: retirou-se da liga em 1947/48; não houve rebaixamento (RSSSF, cyp47)
+- Pezoporikos Larnaca não está na temporada seguinte, mas não caiu: retirou-se da liga em 1947/48; não houve rebaixamento (RSSSF, cyp47)
+- Anorthosis não está na temporada seguinte, mas não caiu: retirou-se da liga em 1947/48; não houve rebaixamento (RSSSF, cyp47)
 
 ### 1947/48
 
@@ -258,6 +268,7 @@ Gerado por `python coleta/cyp-1/importar.py`. Pacote em `data/coleta/cyp-1/pacot
 - tabela da Wikipédia x jogos — Olympiakos Nicosia tabela [18, 5, 1, 12, 24, 55, 11] jogos [18, 5, 0, 13, 22, 61, 10]
 - tabela da Wikipédia x jogos — Aris Limassol tabela [18, 1, 4, 13, 15, 51, 6] jogos [18, 1, 4, 13, 15, 52, 6]
 - os jogos da matriz não fecham com as tabelas publicadas em 6 clubes: a classificação final fica com os números publicados (observação na linha)
+- Çetinkaya não está na temporada seguinte, mas não caiu: retirou-se em 1955/56 com os outros clubes turco-cipriotas; só o Aris caiu (RSSSF, cyp55)
 
 ### 1955/56
 
@@ -289,17 +300,15 @@ Gerado por `python coleta/cyp-1/importar.py`. Pacote em `data/coleta/cyp-1/pacot
 ### 1959/60
 
 - tabela da Wikipédia x jogos — Omonia tabela [20, 13, 3, 4, 40, 20, 29] jogos [20, 14, 3, 3, 41, 19, 31]
-- tabela da Wikipédia x jogos — AEL Limassol tabela [20, 6, 10, 4, 36, 36, 22] jogos [20, 7, 9, 4, 39, 37, 23]
+- tabela da Wikipédia x jogos — AEL Limassol tabela [20, 6, 10, 4, 36, 36, 22] jogos [20, 7, 9, 4, 39, 37, 23] (a tabela da RSSSF fecha com os jogos)
 - tabela da Wikipédia x jogos — Apollon Limassol tabela [20, 5, 8, 7, 39, 42, 18] jogos [20, 5, 7, 8, 45, 42, 17]
 - tabela da Wikipédia x jogos — EPA Larnaca tabela [20, 5, 4, 11, 31, 50, 14] jogos [20, 6, 1, 13, 34, 60, 13]
 - tabela da Wikipédia x jogos — Aris Limassol tabela [20, 4, 4, 12, 27, 51, 12] jogos [20, 4, 3, 13, 27, 54, 11]
 - tabela da RSSSF x jogos — Omonia tabela [20, 13, 3, 4, 40, 20, 29] jogos [20, 14, 3, 3, 41, 19, 31]
-- tabela da RSSSF x jogos — Pezoporikos Larnaca tabela [20, 7, 9, 4, 39, 37, 23] jogos [20, 9, 4, 7, 40, 35, 22] (a tabela da Wikipédia fecha com os jogos)
-- tabela da RSSSF x jogos — AEL Limassol tabela [20, 9, 4, 7, 40, 35, 22] jogos [20, 7, 9, 4, 39, 37, 23]
 - tabela da RSSSF x jogos — Apollon Limassol tabela [20, 5, 8, 7, 39, 42, 18] jogos [20, 5, 7, 8, 45, 42, 17]
-- tabela da RSSSF x jogos — EPA Larnaca tabela [20, 5, 4, 11, 17, 32, 14] jogos [20, 6, 1, 13, 34, 60, 13]
-- tabela da RSSSF x jogos — Orfeas Nicosia tabela [20, 5, 3, 12, 32, 53, 13] jogos [20, 5, 4, 11, 17, 32, 14] (a tabela da Wikipédia fecha com os jogos)
+- tabela da RSSSF x jogos — EPA Larnaca tabela [20, 5, 3, 12, 32, 53, 13] jogos [20, 6, 1, 13, 34, 60, 13]
 - tabela da RSSSF x jogos — Aris Limassol tabela [20, 4, 4, 12, 27, 51, 12] jogos [20, 4, 3, 13, 27, 54, 11]
+- ordem da RSSSF: a tabela dela fecha com os jogos em mais clubes que a da Wikipédia
 - os jogos da matriz não fecham com as tabelas publicadas em 3 clubes: a classificação final fica com os números publicados (observação na linha)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (media) difere em 6 posições (ex.: ['Anorthosis', 'Omonia'])
 
@@ -480,7 +489,7 @@ Gerado por `python coleta/cyp-1/importar.py`. Pacote em `data/coleta/cyp-1/pacot
 
 ### 1993/94
 
-- sem ocorrências
+- Pezoporikos Larnaca não está na temporada seguinte, mas não caiu: fundiu-se com o EPA Larnaca e formou o AEK Larnaca em 1994
 
 ### 1994/95
 
@@ -504,7 +513,7 @@ Gerado por `python coleta/cyp-1/importar.py`. Pacote em `data/coleta/cyp-1/pacot
 
 ### 1999/00
 
-- sem ocorrências
+- APOP Paphos não está na temporada seguinte, mas não caiu: fundiu-se com o Evagoras Paphos e formou o AEP Paphos em 2000
 
 ### 2000/01
 

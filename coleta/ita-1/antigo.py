@@ -241,6 +241,10 @@ def edicao(artigo: str, T: str, a1: int, a2: int, tab, nomes, ocorr) -> tuple:
             for x in w.tabellone(corpo):
                 m_, v_ = achar(x["mandante"], cands, todos, a1), achar(x["visitante"], cands, todos, a1)
                 lst.append((dict(x, data=None, rodada=None, nota="", lado="tab"), (m_, v_) if m_ and v_ else None))
+        if not lst and re.search(r"^(finale|finali|finalissima|semifinale|semifinali|primo turno|spareggio|spareggi)\b", ult):
+            for x in w.partidas(corpo, a1, a2):   # finais em tabela simples (1921/22 CCI, 1923/24: RC4-004)
+                m_, v_ = achar(x["mandante"], [], todos, a1), achar(x["visitante"], [], todos, a1)
+                lst.append((dict(x, rodada=None, nota="", lado="tab"), (m_, v_) if m_ and v_ else None))
         for x, par in lst:
             if x["placar"] is None:   # jogo sem placar no calendário (não disputado)
                 nao_jogados.append(x.get("casa_fora") or "?")
@@ -249,6 +253,8 @@ def edicao(artigo: str, T: str, a1: int, a2: int, tab, nomes, ocorr) -> tuple:
                 sem_par.append(x.get("casa_fora") or f"{x.get('mandante')}-{x.get('visitante')}")
                 continue
             gm, gv, extra = x["placar"]
+            if x["lado"] == "volta":   # RC4-005: o rótulo é o do jogo de ida; na volta o mando se inverte, e o placar vem
+                par, gm, gv = (par[1], par[0]), gv, gm   # na ordem do rótulo ("Acqui-Genoa 0-12" = Genoa 12-0 Acqui)
             jogos.append({"fase": fase, "grupo": grupo, "m": par[0], "v": par[1], "gm": gm, "gv": gv, "data": x["data"],
                           "rodada": x["rodada"], "fonte": "tab" if x["lado"] == "tab" else "cal", "nota": extra or x.get("nota"),
                           "detalhe": None})
@@ -341,6 +347,19 @@ def montar(tab: dict, nomes: dict, ocorr: dict) -> list[tuple]:
             return (0 if c == campeao else 1, -len({f for f, _ in fs}), -ordem_f.get(ultima, -1),
                     pos_fase.get(ultima, {}).get(c, 99), -total[c][6], -(total[c][4] - total[c][5]))
         clubes_ed = sorted(sorted(set(fases_clube) | set(total)), key=chave_ord)  # empate total: ordem alfabética
+        # vice = o finalista derrotado quando a última fase do campeão é uma final entre dois clubes (RC4-004: 1901 Genoa,
+        # 1902 Milan, 1921/22 CCI Fortitudo, 1923/24 Savoia, como o albo d'oro; a ordem acima punha à frente quem jogou
+        # mais fases)
+        if campeao and fases_clube.get(campeao):
+            ult_c = max(fases_clube[campeao], key=lambda fg: ordem_f.get(fg, -1))
+            na_final = {c for j in jogos if (j["fase"], j["grupo"]) == ult_c for c in (j["m"], j["v"])}
+            if len(na_final) == 2 and campeao in na_final:
+                fin = next(c for c in na_final if c != campeao)
+                if clubes_ed.index(fin) != 1:
+                    ocorr[T].append(f"vice: {clubes.exibicao(fin)}, o finalista derrotado (a ordem pelas fases dava "
+                                    f"{clubes.exibicao(clubes_ed[1])})")
+                    clubes_ed.remove(fin)
+                    clubes_ed.insert(1, fin)
         if campeao and campeao not in clubes_ed:
             ocorr[T].append(f"o campeão ({clubes.exibicao(campeao)}) não aparece nos jogos nem nas classificações")
         for pos, c in enumerate(clubes_ed, 1):

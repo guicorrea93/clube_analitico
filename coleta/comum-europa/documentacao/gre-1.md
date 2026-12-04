@@ -27,9 +27,9 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF, Wikipédia): 163 tabelas fecham com os jogos e 32 divergem (divergência sempre explicada no relatório).
-- Temporadas em que nenhuma tabela publicada fecha: 1989/90, 1932/33, 1933/34, 1938/39, 1939/40, 1946/47, 1954/55, 1955/56.
-- Temporadas com alguma tabela divergente: 1966/67, 1973/74, 1976/77, 1977/78, 1978/79, 1980/81, 1981/82, 1982/83, 1983/84, 1985/86, 1989/90, 1994/95, 1998/99, 1999/00, 2000/01, 2007/08, 2015/16, 2017/18, 2019/20, 1932/33, 1935/36, 1946/47, 1952/53, 1953/54, 1954/55, 1955/56, 1957/58.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF, Wikipédia): 164 tabelas fecham com os jogos e 31 divergem (divergência sempre explicada no relatório).
+- Temporadas em que nenhuma tabela publicada fecha: 1989/90, 1933/34, 1938/39, 1939/40, 1946/47, 1954/55, 1955/56.
+- Temporadas com alguma tabela divergente: 1966/67, 1973/74, 1976/77, 1977/78, 1978/79, 1980/81, 1981/82, 1982/83, 1983/84, 1985/86, 1989/90, 1994/95, 1998/99, 1999/00, 2000/01, 2007/08, 2015/16, 2017/18, 2019/20, 1935/36, 1946/47, 1952/53, 1953/54, 1954/55, 1955/56, 1957/58.
 - Temporadas com número de jogos diferente do turno e returno completo: 1959/60 (244 de 240), 1960/61 (242 de 240), 1961/62 (245 de 240), 1962/63 (248 de 240), 1963/64 (241 de 240), 1964/65 (243 de 240), 1965/66 (243 de 240), 1966/67 (241 de 240), 1973/74 (309 de 306), 1979/80 (308 de 306), 1981/82 (307 de 306), 1982/83 (307 de 306), 1983/84 (241 de 240), 1985/86 (241 de 240), 1988/89 (241 de 240), 2007/08 (252 de 240), 2008/09 (252 de 240), 2009/10 (252 de 240), 2010/11 (252 de 240), 2011/12 (252 de 240), 2012/13 (253 de 240), 2013/14 (318 de 306), 2014/15 (318 de 306), 2015/16 (252 de 240), 2016/17 (252 de 240), 2019/20 (240 de 182), 2020/21 (240 de 182), 2021/22 (240 de 182), 2022/23 (240 de 182), 2023/24 (240 de 182), 2024/25 (236 de 182), 2025/26 (236 de 182).
 
 ## 4. Cobertura de cada campo, por década
@@ -223,7 +223,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Aris Salônica: 3
 - Larissa: 1
 
-**Rebaixamentos:** 173 no total; quem mais caiu: Panserraikos (9), Apollon Smyrnis (8), Panachaiki (8), PAS Giannina (8), Veria (7).
+**Rebaixamentos:** 172 no total; quem mais caiu: Panserraikos (9), Apollon Smyrnis (8), Panachaiki (8), PAS Giannina (8), Veria (7).
 
 **Punições em pontos:**
 
@@ -277,9 +277,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2014/15: Panathinaikos -3
 - 2014/15: OFI Creta -29
 - 2014/15: Niki Volos -13
+- 2015/16: PAOK -3
 - 2015/16: Panathinaikos -3
 - 2015/16: AEK Atenas -3
-- 2015/16: PAOK -3
 - 2015/16: Atromitos -3
 - 2016/17: PAOK -3
 - 2017/18: PAOK -3
@@ -288,8 +288,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2018/19: PAOK -2
 - 2018/19: AEK Atenas -3
 - 2018/19: Panathinaikos -11
-- 2019/20: Xanthi -24
-- 2019/20: Panionios -12
+- 2019/20: Xanthi -12
+- 2019/20: Panionios -6
 - 2024/25: Aris Salônica -21
 - 2024/25: Asteras Tripolis -17
 - 2024/25: Atromitos -17
@@ -322,6 +322,10 @@ Registradas em `coleta/gre-1/importar.py`; cada uma também aparece no relatóri
 ### Mando de campo corrigido (`INVERTIDOS`)
 
 - **2001/02 · 2001-10-14 · Ethnikos Asteras · Panachaiki:** [Panachaiki, Ethnikos Asteras, 0, 0] o ogol traz Ethnikos Asteras 1-1 Panachaiki nesta data e de novo em 17/02/2002; o engsoccerdata, a matriz da Wikipédia e as tabelas da RSSSF e da Wikipédia dão Panachaiki 0-0 Ethnikos Asteras na 3ª rodada
+
+### Fora da temporada seguinte sem ter sido rebaixado (`NAO_REBAIXADOS`)
+
+- **2004/05 · Chalkidona:** fundiu-se com o Atromitos em 2005 (a caixa da Wikipédia lista como rebaixados só Aris, Ergotelis e Kerkyra)
 
 ### Células da matriz da RSSSF com nota (placar dado na nota) (`NOTAS_MATRIZ`)
 
@@ -377,6 +381,7 @@ Registradas em `coleta/gre-1/importar.py`; cada uma também aparece no relatóri
 - Era antiga: o mesmo critério na fase nacional (1930/31, 1931/32, 1953/54, 1956/57, 1957/58, 1958/59 com trocas).
 - Identidade: Chalkidona em 2004/05 (o ogol põe no Atromitos, que absorveu o clube em 2005); Rodos x AE Rodos e AO Kerkyra x PAE Kerkyra separados como na Wikipédia; Megas Alexandros (1959/60) como Pierikos.
 - Desempates de posição que só estão nas notas da Wikipédia (1959/60 a 1966/67, 1973/74, 1982/83, 1983/84), sem data.
+- Decisão D-32 b (04/12/2026; GRE1-001): de 2007/08 a 2016/17, do 2º ao 5º pela tabela do play-off europeu, com os números da fase regular. 1932/33: AEK 1-2 Aris e Aris x AEK não disputado (as Wikipédias e as listas de campeões contra a RSSSF; GRE1-002). 2019/20: a punição de Xanthi e Panionios contada uma vez (GRE1-004).
 
 ## 10. Arquivos
 

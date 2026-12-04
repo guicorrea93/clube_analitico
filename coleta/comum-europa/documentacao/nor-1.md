@@ -133,7 +133,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Moss: 1
 - Stabæk: 1
 
-**Rebaixamentos:** 289 no total; quem mais caiu: Start (11), Brann (11), Mjøndalen (8), Vålerenga (8), Lyn (8).
+**Rebaixamentos:** 294 no total; quem mais caiu: Start (12), Brann (11), HamKam (9), Mjøndalen (8), Vålerenga (8).
 
 **Punições em pontos:**
 

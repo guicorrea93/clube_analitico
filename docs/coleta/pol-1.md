@@ -83,7 +83,7 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 | 1990/91 | 16 | 240 | 578 | 0 / 2 | Zagłębie Lubin | — |
 | 1991/92 | 18 | 306 | 678 | 0 / 2 | Lech Poznań | — |
 | 1992/93 | 18 | 304 | 792 | 0 / 2 | Lech Poznań | — |
-| 1993/94 | 18 | 306 | 716 | 0 / 2 | Legia Varsóvia | Legia Varsóvia -3 pontos; ŁKS Łódź -3 pontos; Wisła Cracóvia -3 pontos |
+| 1993/94 | 18 | 306 | 716 | 0 / 1 | Legia Varsóvia | Legia Varsóvia -3 pontos; ŁKS Łódź -3 pontos; Wisła Cracóvia -3 pontos |
 | 1994/95 | 18 | 306 | 735 | 0 / 2 | Legia Varsóvia | — |
 | 1995/96 | 18 | 306 | 775 | 1 / 1 | Widzew Łódź | — |
 | 1996/97 | 18 | 306 | 764 | 2 / 0 | Widzew Łódź | — |
@@ -509,14 +509,6 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - tabela da Wikipédia x jogos — Zagłębie Lubin tabela [34, 9, 12, 13, 25, 37, 30] jogos [34, 9, 12, 13, 40, 47, 30]
 - tabela da Wikipédia x jogos — Siarka Tarnobrzeg tabela [34, 5, 9, 20, 28, 61, 19] jogos [34, 5, 9, 20, 25, 57, 19]
 - tabela da Wikipédia x jogos — Polonia Varsóvia tabela [34, 4, 11, 19, 25, 57, 19] jogos [34, 4, 11, 19, 28, 61, 19]
-- tabela da RSSSF x jogos — Legia Varsóvia tabela [34, 18, 13, 3, 52, 20, 49] jogos [34, 19, 13, 2, 72, 24, 48] (a tabela da Wikipédia fecha com os jogos)
-- tabela da RSSSF x jogos — GKS Katowice tabela [34, 18, 11, 5, 65, 22, 47] jogos [34, 17, 13, 4, 52, 28, 47] (a tabela da Wikipédia fecha com os jogos)
-- tabela da RSSSF x jogos — Górnik Zabrze tabela [34, 14, 14, 6, 35, 19, 42] jogos [34, 17, 12, 5, 56, 32, 46] (a tabela da Wikipédia fecha com os jogos)
-- tabela da RSSSF x jogos — ŁKS Łódź tabela [34, 16, 9, 9, 47, 32, 41] jogos [34, 17, 11, 6, 49, 24, 42] (a tabela da Wikipédia fecha com os jogos)
-- tabela da RSSSF x jogos — Pogoń Szczecin tabela [34, 14, 12, 8, 41, 32, 40] jogos [34, 11, 19, 4, 39, 24, 41] (a tabela da Wikipédia fecha com os jogos)
-- tabela da RSSSF x jogos — Widzew Łódź tabela [34, 13, 12, 9, 29, 25, 38] jogos [34, 12, 15, 7, 45, 33, 39]
-- tabela da RSSSF x jogos — Ruch Chorzów tabela [34, 10, 14, 10, 30, 27, 34] jogos [34, 14, 9, 11, 48, 41, 37] (a tabela da Wikipédia fecha com os jogos)
-- tabela da RSSSF x jogos — Hutnik Cracóvia tabela [34, 12, 10, 12, 38, 43, 34] jogos [34, 12, 13, 9, 33, 30, 37]
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 2 posições (ex.: ['Siarka Tarnobrzeg', 'Polonia Varsóvia'])
 
 ### 1994/95

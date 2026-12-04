@@ -56,16 +56,19 @@ Gerado por `python coleta/cze-1/importar.py`. Pacote em `data/coleta/cze-1/pacot
 ### 1993/94
 
 - placar diferente na matriz da Wikipédia — Slavia Praga x Baník Ostrava: ogol 1-0; Wikipédia 1-1 (RSSSF = ogol)
+- 46 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
 
 ### 1994/95
 
 - placar diferente na matriz da Wikipédia — Viktoria Žižkov x Slavia Praga: ogol 0-1; Wikipédia 0-0 (RSSSF = ogol)
+- 40 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
 
 ### 1995/96
 
 - a matriz da Wikipédia dá Baník Ostrava 0-1 Viktoria Žižkov e 3-1 Dynamo České Budějovice; o ogol dá 2-2 e 0-1, e as tabelas da RSSSF e da Wikipédia fecham com o ogol: erro da matriz
-- placar diferente na matriz da Wikipédia — Baník Ostrava x Viktoria Žižkov: ogol 2-2; Wikipédia 0-1
-- placar diferente na matriz da Wikipédia — Baník Ostrava x Dynamo České Budějovice: ogol 0-1; Wikipédia 3-1
+- placar diferente na matriz da Wikipédia — Baník Ostrava x Viktoria Žižkov: ogol 2-2; Wikipédia 0-1 (RSSSF = ogol)
+- placar diferente na matriz da Wikipédia — Baník Ostrava x Dynamo České Budějovice: ogol 0-1; Wikipédia 3-1 (RSSSF = ogol)
+- 96 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
 
 ### 1996/97
 
@@ -77,36 +80,40 @@ Gerado por `python coleta/cze-1/importar.py`. Pacote em `data/coleta/cze-1/pacot
 
 ### 1998/99
 
-- sem ocorrências
+- 44 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
 
 ### 1999/00
 
-- sem ocorrências
+- 64 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
 
 ### 2000/01
 
 - tabela da RSSSF da fase regular não encontrada na página da temporada
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 2 posições (ex.: ['Teplice', 'Bohemians 1905'])
+- 79 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
 
 ### 2001/02
 
 - placar diferente na matriz da Wikipédia — Příbram x Opava: ogol 2-0; Wikipédia 0-0 (RSSSF = ogol)
+- 69 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
 
 ### 2002/03
 
-- sem ocorrências
+- 66 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
 
 ### 2003/04
 
 - placar diferente na matriz da Wikipédia — Viktoria Žižkov x Chmel Blšany: ogol 2-0; Wikipédia 2-2 (RSSSF = ogol)
+- 79 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
 
 ### 2004/05
 
 - tabela da RSSSF da fase regular não encontrada na página da temporada
+- 9 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
 
 ### 2005/06
 
-- sem ocorrências
+- 3 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
 
 ### 2006/07
 
@@ -114,7 +121,7 @@ Gerado por `python coleta/cze-1/importar.py`. Pacote em `data/coleta/cze-1/pacot
 
 ### 2007/08
 
-- sem ocorrências
+- 3 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
 
 ### 2008/09
 

@@ -42,9 +42,16 @@ NOTAS: dict[tuple, tuple | None] = {
                                "perdeu também 1 ponto (RSSSF)"),
 }
 # célula da matriz da RSSSF com erro de digitação: ano -> (texto, troca); a troca aponta para uma nota de NOTAS
-CELULAS = {1957: ("0-2~2:2", "(9) 2:2")}
+CELULAS = {1957: [("0-2~2:2", "(9) 2:2")],
+           # GRE1-002: a RSSSF tem o jogo de Salônica como Aris 1-2 AEK e o de Atenas como não disputado; as Wikipédias
+           # grega e inglesa e as listas de campeões dão AEK 1-2 Aris em Atenas (Aris vice) e Aris x AEK não disputado
+           1932: [("(1) XXX", "1:2 XXX"), ("XXX 1:2", "XXX (1)")]}
 # jogo não disputado (nota None): (ano, nota) -> motivo
-NAO_JOGADOS = {(1932, "1"): "AEK x Aris foi suspenso por tumulto e não foi repetido, porque não mudava o campeão (RSSSF)"}
+NAO_JOGADOS = {(1932, "1"): "Aris x AEK, em Salônica, não foi disputado (não mudava o campeão); AEK 1-2 Aris foi em Atenas "
+                               "(Wikipédias grega e inglesa; a RSSSF inverte os dois jogos)"}
+# resultado dado fora de campo que a matriz não marca: (ano, mandante, visitante) -> (gols, gols, observação)
+FORA_DE_CAMPO = {(1932, "Olympiacos", "AEK Atenas"): (2, 0, "interrompido com 3-2; a federação deu 2-0 ao Olympiacos "
+                                                            "(Wikipédias grega e inglesa; a RSSSF dá o 3-2)")}
 # jogos-desempate fora da matriz: ano -> [(data, cidade, mandante, visitante, gols, gols, especial, observação)]
 EXTRAS: dict[int, list[tuple]] = {
     1955: [(None, None, "Ethnikos Piraeus", "Panathinaikos", 2, 0, "awd",
@@ -61,8 +68,8 @@ FINAIS = {1933, 1938, 1939}
 # punição que a tabela da RSSSF não deixa tirar sozinha (linha com erro de digitação): (ano, clube) -> pontos
 AJUSTES = {(1946, "Makedonikos"): -2}
 EXPLICACOES: dict[int, list[str]] = {
-    1932: ["a tabela da Wikipédia conta AEK 1-2 Aris (o placar na hora da suspensão); a RSSSF diz que o jogo não foi "
-           "repetido nem contado, porque não mudava o campeão. Fica a RSSSF"],
+    1932: ["AEK 1-2 Aris em Atenas e Aris x AEK não disputado, pelas Wikipédias grega e inglesa e pelas listas de "
+           "campeões (Aris vice); a RSSSF inverte os dois jogos (GRE1-002)"],
     1935: ["a tabela da RSSSF não fecha nem com a matriz da própria RSSSF; com os placares da matriz da Wikipédia onde as duas "
            "discordam, os jogos fecham com a tabela da Wikipédia"],
     1946: ["a tabela da RSSSF dá ao Makedonikos 0-0-8 em 10 jogos (erro de digitação: são 10 derrotas) e 8 pontos (10 menos os "
@@ -123,7 +130,8 @@ def bloco_nacional(a: int) -> str:
 def matriz(t: str, a: int) -> tuple[list[str], list[dict]]:
     """Matriz tolerante: a linha pode trazer a tabela depois das células (1927/28) e o nome grudado no primeiro placar."""
     if a in CELULAS:
-        t = t.replace(*CELULAS[a])
+        for velho, novo in CELULAS[a]:
+            t = t.replace(velho, novo, 1)
     linhas = [l for l in t.split("\n") if re.search(r"\bXXX\b", l)]
     nomes, celulas = [], []
     for l in linhas:
@@ -307,6 +315,11 @@ def montar(tab: dict, nomes: dict, ocorr: dict) -> list[tuple]:
                 j["obs"] = f"placar da matriz da Wikipédia; a da RSSSF dá {velho[0]}-{velho[1]}, que não fecha com as tabelas"
                 ocorr[a].append(f"{j['m']} x {j['v']}: fica {j['gm']}-{j['gv']} (matriz da Wikipédia), que fecha com as "
                                 f"tabelas; a matriz da RSSSF dá {velho[0]}-{velho[1]}")
+        for j in principais:
+            fc = FORA_DE_CAMPO.get((a, j["m"], j["v"]))
+            if fc:
+                j["gm"], j["gv"], j["especial"], j["obs"] = fc[0], fc[1], "awd", fc[2]
+                ocorr[a].append(f"{j['m']} x {j['v']}: {fc[0]}-{fc[1]}, {fc[2]}")
         if trocas:   # a tabela muda com as trocas: confere de novo
             calc = calcular(principais, pts)
             tab["tabelas_publicadas"] = [x for x in tab["tabelas_publicadas"] if x["temporada"] != T]

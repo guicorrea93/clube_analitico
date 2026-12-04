@@ -23,7 +23,7 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 | 1929/30 | RSSSF + Wikipédia | 3 | 6 | 30 | 0 | 2 / 0 | Panathinaikos | — |
 | 1930/31 | RSSSF + Wikipédia | 8 | 56 | 202 | 0 | 2 / 0 | Olympiacos | — |
 | 1931/32 | RSSSF + Wikipédia | 8 | 56 | 180 | 0 | 2 / 0 | Aris Salônica | — |
-| 1932/33 | RSSSF + Wikipédia | 3 | 5 | 19 | 0 | 0 / 1 | Olympiacos | — |
+| 1932/33 | RSSSF + Wikipédia | 3 | 5 | 19 | 0 | 1 / 0 | Olympiacos | — |
 | 1933/34 | RSSSF + Wikipédia | 2 | 2 | 8 | 0 | 0 / 0 | Olympiacos | — |
 | 1935/36 | RSSSF + Wikipédia | 8 | 56 | 196 | 0 | 1 / 1 | Olympiacos | — |
 | 1936/37 | RSSSF + Wikipédia | 3 | 6 | 15 | 0 | 2 / 0 | Olympiacos | — |
@@ -137,12 +137,10 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 
 ### 1932/33
 
-- a tabela da Wikipédia conta AEK 1-2 Aris (o placar na hora da suspensão); a RSSSF diz que o jogo não foi repetido nem contado, porque não mudava o campeão. Fica a RSSSF
-- AEK x Aris foi suspenso por tumulto e não foi repetido, porque não mudava o campeão (RSSSF)
+- AEK 1-2 Aris em Atenas e Aris x AEK não disputado, pelas Wikipédias grega e inglesa e pelas listas de campeões (Aris vice); a RSSSF inverte os dois jogos (GRE1-002)
+- Aris x AEK, em Salônica, não foi disputado (não mudava o campeão); AEK 1-2 Aris foi em Atenas (Wikipédias grega e inglesa; a RSSSF inverte os dois jogos)
 - Olympiacos x AEK Atenas: fica 2-0 (matriz da Wikipédia), que fecha com as tabelas; a matriz da RSSSF dá 3-2
-- tabela da Wikipédia x jogos — Aris Salônica tabela [3, 1, 0, 2, 4, 9] jogos [3, 0, 0, 3, 3, 10]
-- tabela da Wikipédia x jogos — AEK Atenas tabela [3, 0, 0, 3, 2, 7] jogos [3, 1, 0, 2, 3, 6]
-- placar diferente na matriz da Wikipédia — AEK Atenas x Aris Salônica: RSSSF —; Wikipédia 1-2
+- Olympiacos x AEK Atenas: 2-0, interrompido com 3-2; a federação deu 2-0 ao Olympiacos (Wikipédias grega e inglesa; a RSSSF dá o 3-2)
 
 ### 1933/34
 
@@ -605,6 +603,7 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 
 - o clube da liga era o Chalkidona (Wikipédia, engsoccerdata); ele se fundiu com o Atromitos em 2005 e o ogol põe a temporada no código do Atromitos
 - placar diferente no engsoccerdata — Aris Salônica x Iraklis (2005-05-15): ogol 0-2, engsoccerdata 1-2
+- Chalkidona não está na temporada seguinte, mas não caiu: fundiu-se com o Atromitos em 2005 (a caixa da Wikipédia lista como rebaixados só Aris, Ergotelis e Kerkyra)
 
 ### 2005/06
 

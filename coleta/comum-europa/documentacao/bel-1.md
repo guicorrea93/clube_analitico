@@ -164,7 +164,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - RWD Molenbeek: 1
 - Gent: 1
 
-**Rebaixamentos:** 219 no total; quem mais caiu: KV Mechelen (12), Berchem Sport (7), Beringen (7), Club Brugge (6), Racing Mechelen (6).
+**Rebaixamentos:** 217 no total; quem mais caiu: KV Mechelen (12), Berchem Sport (7), Beringen (7), Club Brugge (6), Racing Mechelen (6).
 
 **Punições em pontos:**
 

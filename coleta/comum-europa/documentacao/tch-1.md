@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 68, de 1925 a 1992/93.
-- **Jogos:** 11791; **gols:** 39181; **gols com autor:** 0 (0%); **cartões:** 0; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
+- **Jogos:** 11792; **gols:** 39183; **gols com autor:** 0 (0%); **cartões:** 0; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
 - **Clubes:** 66; **artilheiros:** 0 temporadas com artilheiro (0 linhas, com empates).
 - **Classificação final:** 68 temporadas; **rodada a rodada:** 0 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1854 linhas, de 136 tabelas.
@@ -24,9 +24,9 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF, Wikipédia): 120 tabelas fecham com os jogos e 18 divergem (divergência sempre explicada no relatório).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF, Wikipédia): 121 tabelas fecham com os jogos e 17 divergem (divergência sempre explicada no relatório).
 - Temporadas em que nenhuma tabela publicada fecha: 1927, 1941/42, 1943/44, 1957/58, 1960/61, 1963/64, 1969/70, 1984/85.
-- Temporadas com alguma tabela divergente: 1927, 1939/40, 1941/42, 1943/44, 1957/58, 1960/61, 1961/62, 1963/64, 1969/70, 1984/85.
+- Temporadas com alguma tabela divergente: 1927, 1939/40, 1941/42, 1943/44, 1957/58, 1960/61, 1963/64, 1969/70, 1984/85.
 - Temporadas com número de jogos diferente do turno e returno completo: nenhuma.
 
 ## 4. Cobertura de cada campo, por década
@@ -39,7 +39,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1930s | 1128 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 1325 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 1595 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1960s | 1878 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 1879 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 2400 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 2400 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 720 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
@@ -83,6 +83,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Temporadas com mais de uma fase ou fora dos pontos corridos:**
 
 - 1945/46: Grupos (grupos, pontos_corridos); Final (mata_mata, ida_volta)
+- 1961/62: Liga (liga, pontos_corridos); Desempate do rebaixamento (mata_mata, jogo_unico)
 
 **Critério de desempate** (o que reproduz a ordem oficial em cada temporada):
 
@@ -90,6 +91,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - pontos, confronto direto, saldo de gols: 20 temporadas
 - pontos, média de gols (goal average): 7 temporadas
 - soma dos placares: 1 temporadas
+- jogo único: 1 temporadas
 
 **Observações das edições** (formato, punições, casos especiais):
 

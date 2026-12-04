@@ -112,7 +112,7 @@ Todos os pacotes abaixo estão no GitHub, passaram no teste de carga e têm rela
 | `den-1` Dinamarquês (Landsfodboldturneringen, liga, Superliga) | 112 (1912/13–2025/26) | 14.016 | 11.661 | 12.026 | 72 | (ver git log) |
 | `cyp-1` Cipriota | 86 (1934/35–2025/26) | 13.465 | 0 | 0 | 46 | (ver git log) |
 | `sui-1` Suíço | 127 (1898/99–2025/26) | 21.965 | 8.232 | 12.960 | 65 | (ver git log) |
-| `aut-1` Austríaco | 114 (1911/12–2025/26) | 18.777 | 8.349 | 12.751 | 83 | (ver git log) |
+| `aut-1` Austríaco | 114 (1911/12–2025/26) | 18.673 | 8.349 | 12.751 | 81 | (ver git log) |
 
 Todas as ligas vão até 2025/26, a última temporada terminada. O agente 1 já carregou e publicou Inglês, Espanhol, Italiano
 e Alemão até 2024/25 (`docs/coleta/pedidos-europa.md`, respostas dele). Os recados para recarregar Espanhol, Italiano,
@@ -627,6 +627,20 @@ em `adjust_points_X` (o leitor comum lê os dois).
   pelo que fecha.
 - **Tabela da Wikipédia que não soma** (gols pró x contra): erro de digitação dela, não dos jogos.
 - **Tabelas da 3ª divisão no mesmo artigo** ("Regional League West"): incluir no filtro de outras divisões.
+
+**Regras novas da revisão de 03/12/2026 (valem para toda liga nova, a começar pela Hungria):**
+- **Rebaixado = não está na 1ª divisão seguinte**, com quem estava na liga por `rebaixados.py`: pelos jogos do ogol (quem
+  joga nos primeiros 45 dias da temporada ou tem metade da mediana de jogos; play-off e grupo de acesso ficam de fora)
+  ou pelas tabelas da 1ª divisão do artigo (sem as seções de acesso e rebaixamento). Excluídos no meio da temporada
+  seguinte contam como presentes; fusão e retirada vão para NAO_REBAIXADOS, com a observação "não caiu: ..." (D-18).
+  Conferir com a marca "R" da Wikipédia e as notas da RSSSF.
+- **Tabela publicada casada pelo nome** (`casar_tabela.py`), depois pelos números únicos e por eliminação; nunca pela
+  posição. Nome casado só pelos números, quando o cadastro o lê como outro clube, não vira apelido.
+- **Datas do ogol:** ano "0000" -> `datas.data_ogol` (o `pacote.gravar` barra o 0000); conferir as datas com a RSSSF ou
+  outra fonte: só o ano errado se corrige sozinho; data diferente pede 3ª fonte (ou duas concordando contra o ogol).
+- **Punição** só com duas fontes (ou numa lista PUNICOES com a fonte); diferença só na RSSSF é erro de digitação.
+- **Mando corrigido** pede 3ª fonte (o football-data troca o mando às vezes).
+- **W.O.:** as notas "awd" da RSSSF marcam o jogo (`especial = awd`), com a nota na observação.
 
 ## 7. Decisões do Guilherme já tomadas
 

@@ -33,6 +33,7 @@ import clubes_tur as clubes  # noqa: E402
 from edicoes import DADOS, RAIZ, TEMPORADAS, nome_oficial, temporada, wiki_titulo  # noqa: E402
 from pacote import gravar  # noqa: E402
 import notas_wiki  # noqa: E402
+import rebaixados as rebaixados_m  # noqa: E402
 from rsssf_tur import ler as ler_hist, texto as texto_rsssf  # noqa: E402
 from wiki_tabela import _fecha, _partes, resultados as wiki_resultados, tabelas as wiki_tabelas  # noqa: E402
 
@@ -76,9 +77,11 @@ EXPLICACOES: dict[int, list[str]] = {
 # motivo)
 F2001 = "football-data e engsoccerdata; com os três jogos corrigidos, as linhas de Samsunspor, Gençlerbirliği e Kocaelispor "         "na tabela da Wikipédia fecham"
 CORRECOES: dict[str, tuple] = {
-    "1199753": ("Samsunspor", "Gençlerbirliği", 2, 2, f"o ogol dá 0-2; {F2001}"),
+    # TUR1-004: o mando vem do transfermarkt e da matriz da Wikipédia turca (o football-data tem o mando trocado nesses
+    # dois jogos; o 23/01/2002, Samsunspor 0-2 Gençlerbirliği, o ogol já dá certo)
+    "1199753": ("Gençlerbirliği", "Samsunspor", 2, 2, "o ogol dá 0-2; 2-2 em Ancara pelo transfermarkt e pela matriz da "
+                                                      f"Wikipédia turca; {F2001}"),
     "1199833": ("Kocaelispor", "Samsunspor", 0, 1, f"o ogol dá Samsunspor 0-0 Kocaelispor; {F2001}"),
-    "1199908": ("Gençlerbirliği", "Samsunspor", 2, 0, f"o ogol dá Samsunspor 0-2 Gençlerbirliği (mando invertido); {F2001}"),
     "196346": ("Trabzonspor", "Diyarbakırspor", 3, 0, "o ogol dá 2-1; matriz da Wikipédia, football-data e engsoccerdata dão "
                                                       "3-0, e a tabela da Wikipédia fecha"),
     "196378": ("Gaziantepspor", "Malatyaspor", 1, 0, "o ogol dá 0-1; matriz da Wikipédia, football-data e engsoccerdata dão "
@@ -388,7 +391,8 @@ def linhas_rsssf(tb: dict, a: int) -> list[dict]:
 
 
 # ------------------------------------------------------------------ temporadas de grupos (1959 e 1962/63)
-def temporada_grupos(a: int, jogos: list[dict], tbs: list[dict], rs: list[dict], camp: dict, tab, nomes, ocorr) -> tuple:
+def temporada_grupos(a: int, jogos: list[dict], tbs: list[dict], rs: list[dict], camp: dict, tab, nomes, ocorr,
+                     prox_clubes: set | None = None) -> tuple:
     """1959: grupos Vermelho e Branco, final de ida e volta. 1962/63: grupos Vermelho e Branco, grupo final (6 primeiros
     de cada) e grupo de classificação (7º a 9º, só a tabela). Classificação final: o campeão, depois o grupo final (ou o
     vice da final), o grupo de classificação, e os outros pela posição no grupo; números somados de todas as fases."""
@@ -457,7 +461,8 @@ def temporada_grupos(a: int, jogos: list[dict], tbs: list[dict], rs: list[dict],
         tab["classificacao_final"].append({
             "temporada": T, "posicao": pos, "clube": clubes.exibicao(c), "jogos": j_, "vitorias": v_, "empates": e_,
             "derrotas": d_, "gols_pro": gp, "gols_contra": gc, "pontos": p, "ajuste_pontos": 0,
-            "situacao": "campeao" if c == campeao else None,
+            # rebaixado: quem não está na temporada seguinte (TUR1-002: 1962/63 ficava sem marca)
+            "situacao": "campeao" if c == campeao else "rebaixado" if prox_clubes and c not in prox_clubes else None,
             "fonte": "RSSSF (campeão; " + ("vice pela final" if a == 1958 else "grupo final e grupo de classificação") +
                      "; depois a posição no grupo)",
             "observacao": "soma de todas as fases" + ("" if a == 1958 else " (grupo de classificação pela tabela, sem os jogos)")
@@ -574,7 +579,9 @@ def main() -> None:
                 ocorr[a].append(f"... e mais {len(dif) - 15} pares com placar diferente na matriz da Wikipédia")
 
         if a in GRUPOS:
-            T_, n, gols, ok, dv, campeao_g, _ = temporada_grupos(a, jogos, tbs, rs_hist.get(a, []), camp, tab, nomes, ocorr)
+            prox_g = rebaixados_m.clubes_pelos_jogos(ogol[a + 1]) if a + 1 in ogol else None
+            T_, n, gols, ok, dv, campeao_g, _ = temporada_grupos(a, jogos, tbs, rs_hist.get(a, []), camp, tab, nomes, ocorr,
+                                                                 prox_g)
             gravar_partidas(a, jogos, tab, 0)
             linhas_rel.append((T, "ogol + RSSSF + Wikipédia", n, len(jogos), gols, 0, ok, dv, campeao_g, ""))
             print(f"{T}: {len(jogos)} jogos (grupos), tabelas {ok} ok / {dv} div, campeão {campeao_g}", flush=True)
@@ -725,7 +732,7 @@ def main() -> None:
             ordem_final, fonte_final = ordem, fonte_ordem
         total = calcular(jogos, pv)
         prox = a + 1
-        prox_clubes = {j[k] for j in ogol[prox] for k in ("m", "v")} if prox in ogol else prox_2026
+        prox_clubes = rebaixados_m.clubes_pelos_jogos(ogol[prox]) if prox in ogol else prox_2026
         rebaixados = {c for c in clubes_ano if c not in prox_clubes and (a, c) not in NAO_REBAIXADOS}
         for (b_, c), motivo in NAO_REBAIXADOS.items():
             if b_ == a:

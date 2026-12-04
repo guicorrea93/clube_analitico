@@ -50,7 +50,7 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 | 1917/18 | ogol + RSSSF + Wikipédia | 18 | 306 | 928 | 0 | 2 / 0 | Rangers | — |
 | 1918/19 | ogol + RSSSF + Wikipédia | 18 | 306 | 990 | 0 | 2 / 0 | Celtic | — |
 | 1919/20 | ogol + RSSSF + Wikipédia | 22 | 462 | 1411 | 0 | 0 / 2 | Rangers | — |
-| 1920/21 | ogol + RSSSF + Wikipédia | 22 | 462 | 1327 | 0 | 0 / 2 | Rangers | Celtic -6 pontos |
+| 1920/21 | ogol + RSSSF + Wikipédia | 22 | 462 | 1327 | 0 | 0 / 2 | Rangers | — |
 | 1921/22 | ogol + RSSSF + Wikipédia | 22 | 462 | 1238 | 0 | 2 / 0 | Celtic | — |
 | 1922/23 | ogol + RSSSF + Wikipédia | 20 | 380 | 937 | 0 | 1 / 1 | Rangers | — |
 | 1923/24 | ogol + RSSSF + Wikipédia | 20 | 380 | 1070 | 0 | 2 / 0 | Rangers | — |
@@ -120,7 +120,7 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 | 1994/95 | ogol + engsoccerdata + football-data + RSSSF + Wikipédia | 10 | 180 | 453 | 0 | 2 / 0 | Rangers | — |
 | 1995/96 | ogol + engsoccerdata + football-data + RSSSF + Wikipédia | 10 | 180 | 477 | 0 | 2 / 0 | Rangers | — |
 | 1996/97 | ogol + engsoccerdata + football-data + RSSSF + Wikipédia | 10 | 180 | 504 | 0 | 2 / 0 | Rangers | — |
-| 1997/98 | ogol + engsoccerdata + football-data + RSSSF + Wikipédia | 10 | 180 | 497 | 0 | 1 / 1 | Celtic | Dunfermline -1 pontos |
+| 1997/98 | ogol + engsoccerdata + football-data + RSSSF + Wikipédia | 10 | 180 | 497 | 0 | 1 / 1 | Celtic | — |
 | 1998/99 | ogol + engsoccerdata + football-data + RSSSF + Wikipédia | 10 | 180 | 471 | 0 | 2 / 0 | Rangers | — |
 | 1999/00 | ogol + engsoccerdata + football-data + RSSSF + Wikipédia | 10 | 180 | 528 | 0 | 2 / 0 | Rangers | — |
 | 2000/01 | ogol + engsoccerdata + football-data + RSSSF + Wikipédia | 12 | 228 | 605 | 0 | 2 / 0 | Celtic | — |
@@ -159,7 +159,7 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 - a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: fica a ordem da RSSSF
 - Cowlairs não está na temporada seguinte (não foi reeleito; ainda não havia rebaixamento)
 - título dividido entre Dumbarton e Rangers: empataram em pontos e no jogo de desempate (2-2); os dois ficam como campeões, na 1ª posição
-- 90 jogos sem rodada no ogol (ex.: Abercorn x Cowlairs)
+- 90 jogos sem rodada no ogol (ex.: Cambuslang x Vale of Leven)
 
 ### 1891/92
 
@@ -173,7 +173,7 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 - a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: fica a ordem da RSSSF
 - Cambuslang não está na temporada seguinte (não foi reeleito; ainda não havia rebaixamento)
 - Vale of Leven não está na temporada seguinte (não foi reeleito; ainda não havia rebaixamento)
-- 132 jogos sem rodada no ogol (ex.: Clyde x Third Lanark)
+- 132 jogos sem rodada no ogol (ex.: Cambuslang x Dumbarton)
 
 ### 1892/93
 
@@ -182,7 +182,7 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 - até 1920/21 não havia critério de desempate: clubes empatados em pontos dividiam a posição (o título ia para jogo extra); a ordem entre eles é a da tabela publicada
 - Abercorn não está na temporada seguinte (não foi reeleito; ainda não havia rebaixamento)
 - Clyde não está na temporada seguinte (não foi reeleito; ainda não havia rebaixamento)
-- 90 jogos sem rodada no ogol (ex.: Leith Athletic x Celtic)
+- 90 jogos sem rodada no ogol (ex.: Abercorn x Rangers)
 
 ### 1893/94
 
@@ -193,7 +193,7 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 
 - ordem diferente entre RSSSF e Wikipédia em 2 posições (ex.: RSSSF Leith Athletic, Wikipédia Dumbarton); fica a da Wikipédia
 - Leith Athletic não está na temporada seguinte (não foi reeleito; ainda não havia rebaixamento)
-- 90 jogos sem rodada no ogol (ex.: Celtic x St Bernard's)
+- 90 jogos sem rodada no ogol (ex.: Celtic x Leith Athletic)
 
 ### 1895/96
 
@@ -211,7 +211,7 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 
 - ordem diferente entre RSSSF e Wikipédia em 2 posições (ex.: RSSSF Third Lanark, Wikipédia St Mirren); fica a da Wikipédia
 - até 1920/21 não havia critério de desempate: clubes empatados em pontos dividiam a posição (o título ia para jogo extra); a ordem entre eles é a da tabela publicada
-- 90 jogos sem rodada no ogol (ex.: Partick Thistle x Third Lanark)
+- 90 jogos sem rodada no ogol (ex.: Celtic x Hibernian)
 
 ### 1898/99
 
@@ -219,7 +219,7 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 - ordem diferente entre RSSSF e Wikipédia em 2 posições (ex.: RSSSF St Bernard's, Wikipédia Clyde); fica a da Wikipédia
 - até 1920/21 não havia critério de desempate: clubes empatados em pontos dividiam a posição (o título ia para jogo extra); a ordem entre eles é a da tabela publicada
 - Partick Thistle não está na temporada seguinte (não foi reeleito; ainda não havia rebaixamento)
-- 90 jogos sem rodada no ogol (ex.: Rangers x Celtic)
+- 90 jogos sem rodada no ogol (ex.: Celtic x Third Lanark)
 
 ### 1899/00
 
@@ -227,12 +227,12 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 - a tabela da RSSSF tem erro de digitação em alguma linha (gols ou V-E-D); a da Wikipédia fecha com os jogos
 - Clyde não está na temporada seguinte (não foi reeleito; ainda não havia rebaixamento)
 - St Bernard's não está na temporada seguinte (não foi reeleito; ainda não havia rebaixamento)
-- 90 jogos sem rodada no ogol (ex.: Celtic x Rangers)
+- 90 jogos sem rodada no ogol (ex.: Celtic x Clyde)
 
 ### 1900/01
 
 - Partick Thistle não está na temporada seguinte (não foi reeleito; ainda não havia rebaixamento)
-- 110 jogos sem rodada no ogol (ex.: Kilmarnock x Third Lanark)
+- 110 jogos sem rodada no ogol (ex.: Celtic x Partick Thistle)
 
 ### 1901/02
 
@@ -242,14 +242,14 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 - tabela publicada x jogos (Wikipédia) — Greenock Morton tabela [18, 1, 5, 12, 18, 40, 7] jogos [18, 1, 5, 12, 20, 41, 7]
 - a tabela da Wikipédia tem erro de digitação em alguma linha (gols ou V-E-D); a da RSSSF fecha com os jogos
 - a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: fica a ordem da RSSSF
-- 90 jogos sem rodada no ogol (ex.: Celtic x Rangers)
+- 90 jogos sem rodada no ogol (ex.: Celtic x Dundee)
 
 ### 1902/03
 
 - tabela publicada x jogos (Wikipédia) — Rangers tabela [22, 12, 5, 5, 56, 24, 29] jogos [22, 12, 5, 5, 56, 30, 29]
 - a tabela da Wikipédia tem erro de digitação em alguma linha (gols ou V-E-D); a da RSSSF fecha com os jogos
 - a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: fica a ordem da RSSSF
-- 132 jogos sem rodada no ogol (ex.: Rangers x Celtic)
+- 132 jogos sem rodada no ogol (ex.: Dundee x Queen's Park)
 
 ### 1903/04
 
@@ -267,7 +267,7 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 - tabela publicada x jogos (Wikipédia) — Greenock Morton tabela [26, 7, 4, 15, 32, 53, 18] jogos [26, 7, 4, 15, 31, 51, 18]
 - tabela publicada x jogos (Wikipédia) — Kilmarnock tabela [26, 4, 5, 17, 24, 63, 13] jogos [26, 4, 5, 17, 27, 66, 13]
 - as duas tabelas têm erros de digitação, em clubes diferentes (RSSSF: St Mirren; Wikipédia: Celtic, Dundee, Greenock Morton, Hibernian, Kilmarnock, Partick Thistle, Port Glasgow Athletic): em cada clube, a outra tabela fecha com os jogos
-- 182 jogos sem rodada no ogol (ex.: Port Glasgow Athletic x Third Lanark)
+- 182 jogos sem rodada no ogol (ex.: Celtic x Partick Thistle)
 
 ### 1904/05
 
@@ -278,7 +278,7 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 - as duas tabelas têm erros de digitação, em clubes diferentes (RSSSF: Greenock Morton; Wikipédia: Hearts, Port Glasgow Athletic): em cada clube, a outra tabela fecha com os jogos
 - ordem diferente entre RSSSF e Wikipédia em 2 posições (ex.: RSSSF Dundee, Wikipédia Hearts); fica a da Wikipédia
 - a ordem da Wikipédia não sai de nenhum critério de desempate e a da RSSSF sai: fica a da RSSSF
-- 182 jogos sem rodada no ogol (ex.: Rangers x Celtic)
+- 182 jogos sem rodada no ogol (ex.: Airdrieonians x Motherwell)
 
 ### 1905/06
 
@@ -287,7 +287,7 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 - tabela publicada x jogos (RSSSF) — Falkirk tabela [30, 9, 5, 16, 52, 68, 23] jogos [30, 9, 5, 16, 53, 69, 23]
 - a tabela da RSSSF tem erro de digitação em alguma linha (gols ou V-E-D); a da Wikipédia fecha com os jogos
 - até 1920/21 não havia critério de desempate: clubes empatados em pontos dividiam a posição (o título ia para jogo extra); a ordem entre eles é a da tabela publicada
-- 240 jogos sem rodada no ogol (ex.: Celtic x Rangers)
+- 240 jogos sem rodada no ogol (ex.: Aberdeen x Partick Thistle)
 
 ### 1906/07
 
@@ -330,7 +330,7 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 - a tabela da RSSSF tem erro de digitação em alguma linha (gols ou V-E-D); a da Wikipédia fecha com os jogos
 - ordem diferente entre RSSSF e Wikipédia em 2 posições (ex.: RSSSF Clyde, Wikipédia Third Lanark); fica a da Wikipédia
 - até 1920/21 não havia critério de desempate: clubes empatados em pontos dividiam a posição (o título ia para jogo extra); a ordem entre eles é a da tabela publicada
-- 306 jogos sem rodada no ogol (ex.: Dundee x Motherwell)
+- 306 jogos sem rodada no ogol (ex.: Clyde x Kilmarnock)
 
 ### 1911/12
 
@@ -339,7 +339,7 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 - tabela publicada x jogos (Wikipédia) — Falkirk tabela [34, 15, 6, 13, 46, 33, 36] jogos [34, 15, 6, 13, 46, 43, 36]
 - a tabela da Wikipédia tem erro de digitação em alguma linha (gols ou V-E-D); a da RSSSF fecha com os jogos
 - a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: fica a ordem da RSSSF
-- 306 jogos sem rodada no ogol (ex.: Motherwell x Aberdeen)
+- 306 jogos sem rodada no ogol (ex.: Celtic x Airdrieonians)
 
 ### 1912/13
 
@@ -359,7 +359,7 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 - a tabela da RSSSF tem erro de digitação em alguma linha (gols ou V-E-D); a da Wikipédia fecha com os jogos
 - ordem diferente entre RSSSF e Wikipédia em 2 posições (ex.: RSSSF Hamilton Academical, Wikipédia Motherwell); fica a da Wikipédia
 - até 1920/21 não havia critério de desempate: clubes empatados em pontos dividiam a posição (o título ia para jogo extra); a ordem entre eles é a da tabela publicada
-- 380 jogos sem rodada no ogol (ex.: Airdrieonians x Clyde)
+- 380 jogos sem rodada no ogol (ex.: Aberdeen x Clyde)
 
 ### 1914/15
 
@@ -368,7 +368,7 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 - a tabela da RSSSF tem erro de digitação em alguma linha (gols ou V-E-D); a da Wikipédia fecha com os jogos
 - ordem diferente entre RSSSF e Wikipédia em 8 posições (ex.: RSSSF Hamilton Academical, Wikipédia Partick Thistle); fica a da Wikipédia
 - até 1920/21 não havia critério de desempate: clubes empatados em pontos dividiam a posição (o título ia para jogo extra); a ordem entre eles é a da tabela publicada
-- 380 jogos sem rodada no ogol (ex.: Greenock Morton x Hearts)
+- 380 jogos sem rodada no ogol (ex.: Airdrieonians x Third Lanark)
 
 ### 1915/16
 
@@ -414,11 +414,11 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 
 ### 1920/21
 
-- punição tirada da tabela da RSSSF: Celtic -6 pontos
+- a tabela da RSSSF dá -6 pontos ao Celtic, sem punição na Wikipédia: erro de digitação, fica a pontuação dos jogos
+- tabela publicada x jogos (RSSSF) — Celtic tabela [42, 30, 6, 6, 86, 35, 60] jogos [42, 30, 6, 6, 86, 35, 66]
 - tabela publicada x jogos (RSSSF) — Hearts tabela [42, 20, 10, 4, 74, 49, 50] jogos [42, 20, 10, 12, 74, 49, 50]
 - tabela publicada x jogos (RSSSF) — Motherwell tabela [42, 19, 10, 13, 75, 48, 48] jogos [42, 19, 10, 13, 75, 51, 48]
-- tabela publicada x jogos (Wikipédia) — Celtic tabela [42, 30, 6, 6, 89, 31, 66] jogos [42, 30, 6, 6, 86, 35, 60]
-- as duas tabelas têm erros de digitação, em clubes diferentes (RSSSF: Hearts, Motherwell; Wikipédia: Celtic): em cada clube, a outra tabela fecha com os jogos
+- tabela publicada x jogos (Wikipédia) — Celtic tabela [42, 30, 6, 6, 89, 31, 66] jogos [42, 30, 6, 6, 86, 35, 66]
 - ordem diferente entre RSSSF e Wikipédia em 6 posições (ex.: RSSSF Aberdeen, Wikipédia Kilmarnock); fica a da Wikipédia
 - a ordem da Wikipédia não sai de nenhum critério de desempate e a da RSSSF sai: fica a da RSSSF
 - 462 jogos sem rodada no ogol (ex.: Albion Rovers x Raith Rovers)
@@ -812,10 +812,9 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 
 - placar diferente na matriz da Wikipédia — Dundee United x Celtic: ogol 1-2, 1-2; Wikipédia 0-1, 1-2
 - placar diferente na matriz da Wikipédia — Rangers x Hibernian: ogol 1-0, 3-0; Wikipédia 1-0, 1-0
-- punição tirada da tabela da RSSSF: Dunfermline -1 pontos
-- tabela publicada x jogos (Wikipédia) — Dunfermline tabela [36, 8, 13, 15, 43, 68, 37] jogos [36, 8, 13, 15, 43, 68, 36]
-- a tabela da Wikipédia tem erro de digitação em alguma linha (gols ou V-E-D); a da RSSSF fecha com os jogos
-- a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: fica a ordem da RSSSF
+- a tabela da RSSSF dá -1 pontos ao Dunfermline, sem punição na Wikipédia: erro de digitação, fica a pontuação dos jogos
+- tabela publicada x jogos (RSSSF) — Dunfermline tabela [36, 8, 13, 15, 43, 68, 36] jogos [36, 8, 13, 15, 43, 68, 37]
+- a tabela da RSSSF tem erro de digitação em alguma linha (gols ou V-E-D); a da Wikipédia fecha com os jogos
 
 ### 1998/99
 
@@ -897,6 +896,8 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 
 ### 2011/12
 
+- Rangers não está na temporada seguinte, mas não foi rebaixado: não caiu: a empresa do clube foi liquidada em 2012 e o Rangers recomeçou na Third Division em 2012/13 (rebaixado em campo só o Dunfermline; SCO1-004)
+- rebaixados: pela temporada seguinte ['Dunfermline']; caixa da Wikipédia ['Dunfermline', 'Rangers']
 - gols da ESPN não batem com o placar — Rangers 5-0 Dundee United: ESPN 4-0 (descartados)
 
 ### 2012/13

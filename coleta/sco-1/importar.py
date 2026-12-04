@@ -35,6 +35,7 @@ import clubes_sco as clubes  # noqa: E402
 from edicoes import DADOS, RAIZ, TEMPORADAS, nome_oficial, rsssf_url, temporada, wiki_titulo  # noqa: E402
 from pacote import gravar  # noqa: E402
 import notas_wiki  # noqa: E402
+from datas import data_ogol  # noqa: E402
 from rsssf_sco import ler as ler_hist  # noqa: E402
 from wiki_tabela import limpar, resultados as wiki_resultados, tabelas as wiki_tabelas  # noqa: E402
 
@@ -67,7 +68,11 @@ ACRESCIMOS: dict[tuple, tuple] = {
 # até 1920/21 não havia rebaixamento: os últimos pediam reeleição à liga (desde 1921/22, acesso e rebaixamento automáticos)
 SEM_REBAIXAMENTO = set(range(1890, 1921))
 # clube que não está na temporada seguinte sem ter sido rebaixado: (ano, clube) -> motivo
-NAO_REBAIXADOS: dict[tuple, str] = {}
+# saiu da liga sem cair (D-18): (ano, clube) -> motivo
+NAO_REBAIXADOS: dict[tuple, str] = {
+    (2011, "Rangers"): "não caiu: a empresa do clube foi liquidada em 2012 e o Rangers recomeçou na Third Division em "
+                       "2012/13 (rebaixado em campo só o Dunfermline; SCO1-004)",
+}
 
 # temporada interrompida: aceita menos jogos
 INTERROMPIDAS = {2019: "interrompida em março de 2020 pela pandemia de covid-19, depois de 30 rodadas; a classificação final é "
@@ -76,6 +81,8 @@ INTERROMPIDAS = {2019: "interrompida em março de 2020 pela pandemia de covid-19
 TITULO_DIVIDIDO = {1890: ("Dumbarton", "Rangers")}
 
 # explicação de cada divergência que sobra entre fontes (vai para o relatório, antes das ocorrências da temporada)
+# punição que só a tabela da RSSSF traz, aceita com outra fonte: (ano, clube) -> fonte
+PUNICOES: dict[tuple, str] = {}
 EXPLICACOES: dict[int, list[str]] = {
     1915: ["um jogo da temporada não foi disputado (379 de 380); as tabelas da RSSSF e da Wikipédia fecham com os 379"],
     1988: ["a caixa de resumo da Wikipédia não lista rebaixados; o Hamilton Academical, último, não está em 1989/90"],
@@ -139,7 +146,9 @@ def carregar_ogol(a: int) -> list[dict]:
         if m is None or v is None:
             raise SystemExit(f"{temporada(a)}: clube do ogol sem cadastro: {o['mandante']} ({o['mandante_id']}) x "
                              f"{o['visitante']} ({o['visitante_id']})")
-        res.append({"data": o["data"], "m": m, "v": v, "nm": o["mandante"], "nv": o["visitante"], "gm": o["gols_mandante"],
+        # SCO1-001: o ogol grava o ano "0000" nos jogos antigos; o ano sai da temporada ("0000-00-00" fica sem data)
+        res.append({"data": data_ogol(o["data"], a), "m": m, "v": v, "nm": o["mandante"], "nv": o["visitante"],
+                    "gm": o["gols_mandante"],
                     "gv": o["gols_visitante"], "rodada": o["rodada"], "fase": "Liga", "grupo": None, "fonte": "ogol", "ogol": o})
     sem = sorted((j for j in res if not j["rodada"] and j["ogol"]["fase"] in ("POff", "POut", "")), key=lambda j: j["data"])
     if sem:   # rodada dos jogos dos grupos: a próxima rodada de cada clube
@@ -598,12 +607,18 @@ def main() -> None:
         else:
             rs = tabela_rsssf(a, set(clubes_tab), Counter(c for j in jogos for c in (j["m"], j["v"])).most_common(1)[0][1])
         if rs:
-            for x in rs:   # punição que só a RSSSF traz (ponto a mais é erro de digitação: fica só anotado)
+            # ponto a menos só na tabela da RSSSF não é punição sem prova (SCO1-003: Celtic 1920/21 e Dunfermline 1997/98 são
+            # erro de digitação; a Wikipédia e o fitbastats dão os pontos cheios): fica só anotado, salvo em PUNICOES
+            for x in rs:
                 c = ref.get(x["clube"])
                 if c and [x["jogos"], x["vitorias"], x["empates"], x["derrotas"], x["gols_pro"], x["gols_contra"]] == c[:6] \
                         and x["pontos"] < c[6] and x["clube"] not in ajuste:
-                    ajuste[x["clube"]] = x["pontos"] - c[6]
-                    ocorr[a].append(f"punição tirada da tabela da RSSSF: {x['clube']} {x['pontos'] - c[6]:+d} pontos")
+                    if (a, x["clube"]) in PUNICOES:
+                        ajuste[x["clube"]] = x["pontos"] - c[6]
+                        ocorr[a].append(f"punição: {x['clube']} {x['pontos'] - c[6]:+d} pontos ({PUNICOES[(a, x['clube'])]})")
+                    else:
+                        ocorr[a].append(f"a tabela da RSSSF dá {x['pontos'] - c[6]:+d} pontos ao {x['clube']}, sem punição na "
+                                        f"Wikipédia: erro de digitação, fica a pontuação dos jogos")
         def erros(jogos_):
             """Linhas das tabelas publicadas (RSSSF e Wikipédia) que não fecham com os jogos."""
             calc = calcular(jogos_, pv)
@@ -782,6 +797,7 @@ def main() -> None:
                 "fonte": fonte_ordem,
                 "observacao": ("título dividido (jogo de desempate 2-2)" if dividido and campeao_c else
                                "não foi reeleito para a temporada seguinte" if a in SEM_REBAIXAMENTO and c in saem else
+                               NAO_REBAIXADOS[(a, c)] if (a, c) in NAO_REBAIXADOS else
                                (w and next((notas_wiki.traduzir(x["hth"] or x["nota"]) for x in w["times"] if x["clube"] == c), None)) or None)})
 
         # ---- partidas, gols, cartões, estatísticas

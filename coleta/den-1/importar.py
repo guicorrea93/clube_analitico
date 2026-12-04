@@ -41,6 +41,7 @@ sys.path.append(str(AQUI.parent / "gre-1"))   # fichas e seções da Wikipédia,
 sys.path.append(str(AQUI.parent / "cze-1"))   # leitor das páginas de temporada da RSSSF (mesmo formato)
 import clubes_den as clubes  # noqa: E402
 import notas_wiki  # noqa: E402
+import rebaixados as rebaixados_m  # noqa: E402
 import rsssf_cze as rsssf  # noqa: E402
 import wiki_gre  # noqa: E402
 from edicoes import DADOS, GUERRA, LANDS, LIGA_ANTIGA, RAIZ, TEMPORADAS, ano_fim, ano_inicio, nome_oficial, wiki_titulo  # noqa: E402
@@ -633,9 +634,12 @@ def main() -> None:
     linhas_rel, criterios = [], {}
 
     wikis = {t: ler_wiki(t) for t in TEMPORADAS}
-    clubes_de = {t: {x["clube"] for tb in w["tbs"] for x in tb["times"]} for t, w in wikis.items()}
     ogol = {t: carregar_ogol(t) for t in TEMPORADAS + ["2026/27"] if t == "1991" or ("/" in t and ano_inicio(t) >= 1991)}
-    clubes_de["2026/27"] = {c for j in ogol["2026/27"] for c in (j["m"], j["v"])}
+    # quem estava na liga: pelos jogos do ogol (sem os clubes que só jogaram o play-off ou o grupo de acesso) ou,
+    # antes dele, pelas tabelas da 1ª divisão do artigo (SUI1-001, NOR1-002: as outras faziam quem caiu parecer que ficou)
+    clubes_de = {t: (rebaixados_m.clubes_pelos_jogos(ogol[t]) if ogol.get(t) else
+                     rebaixados_m.clubes_pelas_tabelas(w["tbs"])) for t, w in wikis.items()}
+    clubes_de["2026/27"] = rebaixados_m.clubes_pelos_jogos(ogol["2026/27"])
     hist = tabelas_hist()
     mapa_espn = votar_espn(ogol, espn)
 
@@ -1016,6 +1020,8 @@ def main() -> None:
                 obs.append("números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata")
             if notas_tb.get(c):
                 obs.append(notas_tb[c])
+            if (t, c) in NAO_REBAIXADOS:   # saiu da liga sem cair (D-18)
+                obs.append(f"não caiu: {NAO_REBAIXADOS[(t, c)]}")
             aj = (oficial[c] - p) if c in oficial else ajuste.get(c, 0) + b
             tab["classificacao_final"].append({
                 "temporada": t, "posicao": pos, "clube": clubes.exibicao(c), "jogos": j_, "vitorias": v_, "empates": e_,

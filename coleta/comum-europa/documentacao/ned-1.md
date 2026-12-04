@@ -108,8 +108,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2015/16: punições: Twente -3 pontos
 - 2019/20: título não atribuído; temporada cancelada em abril de 2020 pela pandemia de covid-19, depois de 25 ou 26 rodadas (232 de 306 jogos): sem campeão, sem rebaixamento e sem acesso; a classificação é a do momento da parada
 - 2023/24: punições: Vitesse -18 pontos
-- 1892/93: sem campeão declarado
-- 1896/97: sem campeão declarado
+- 1892/93: título dado ao 1º da liga (D-40), como o voetbalarchieven.nl; a RSSSF não dá campeão
+- 1896/97: título dado ao RAP (D-40), como o voetbalarchieven.nl; a RSSSF não dá campeão (campeões de seção RAP e Vitesse)
 - 1900/01: campeões regionais: HVV; Victoria (Wageningen)
 - 1901/02: campeões regionais: HVV; Victoria (Wageningen)
 - 1902/03: campeões regionais: HVV and Volharding (Amsterdam); Vitesse
@@ -174,18 +174,18 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Feyenoord: 16
 - HVV Den Haag: 10
 - Sparta Rotterdam: 6
-- RAP Amsterdam: 4
+- RAP Amsterdam: 5
 - Go Ahead Eagles: 4
 - HBS Den Haag: 3
 - Willem II: 3
 - AZ Alkmaar: 2
+- Koninklijke HFC: 2
 - RCH Heemstede: 2
 - Heracles Almelo: 2
 - ADO Den Haag: 2
 - DOS Utrecht: 1
 - DWS Amsterdam: 1
 - Twente: 1
-- Koninklijke HFC: 1
 - Quick Den Haag: 1
 - Be Quick Groningen: 1
 - NAC Breda: 1
@@ -197,7 +197,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Limburgia: 1
 - SC Eindhoven: 1
 - Rapid JC Heerlen: 1
-- Sem campeão: 2019/20, 1888/89, 1889/90, 1892/93, 1896/97, 1944/45
+- Sem campeão: 2019/20, 1888/89, 1889/90, 1944/45
 
 **Rebaixamentos:** 154 no total; quem mais caiu: Volendam (11), Excelsior Rotterdam (9), De Graafschap (9), Willem II (8), VVV-Venlo (8).
 
@@ -263,6 +263,7 @@ Registradas em `coleta/ned-1/importar.py`; cada uma também aparece no relatóri
 **Com o agente de revisão:** decisões da coleta que ele confere.
 
 - Identidade de clubes em fusões (GVAV x FC Groningen, SC Enschede x FC Twente, Rapid JC x Roda JC, Alkmaar '54 x AZ, BVV x FC Den Bosch): separados como clubes diferentes, contra o ogol, que junta alguns na ficha do sucessor.
+- Decisão D-40 (04/12/2026; NED1-001): 1892/93 para o Koninklijke HFC e 1896/97 para o RAP, como o voetbalarchieven.nl; 1888/89 e 1889/90 seguem sem campeão.
 
 ## 10. Arquivos
 

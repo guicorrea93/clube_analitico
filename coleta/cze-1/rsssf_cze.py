@@ -28,6 +28,8 @@ from rsssf_gre import tabela  # noqa: E402
 
 MESES = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
 JOGO = re.compile(r"^(\S.*?)\s+(\d+)-(\d+)\s+(\S.*?)\s*(\[.*\]|\(.*\))?\s*$")
+# o formato de algumas temporadas (1995/96): "OLOMOUC - SLAVIA            2:1 (1:0)"
+JOGO2 = re.compile(r"^(\S.*?)\s+-\s+(\S.*?)\s{2,}(\d+):(\d+)\s*(\(.*\))?\s*$")
 FIM_LIGA = re.compile(r"(?i)^\s*(cup|pohár|národní liga|2\. liga|druhá liga|čfl|msfl|second level|topscorers?|top scorers)\b")
 
 
@@ -67,6 +69,11 @@ def jogos(t: str, ano: int) -> list[dict]:
         if m and not re.match(r"^\s*\d+\.", l):
             res.append({"rodada": rodada, "data": data, "m": m.group(1).strip(), "v": m.group(4).strip(),
                         "gm": int(m.group(2)), "gv": int(m.group(3)), "resto": (m.group(5) or "").strip()})
+            continue
+        m = JOGO2.match(l)
+        if m and not re.match(r"^\s*\d+\.", l):
+            res.append({"rodada": rodada, "data": data, "m": m.group(1).strip(), "v": m.group(2).strip(),
+                        "gm": int(m.group(3)), "gv": int(m.group(4)), "resto": (m.group(5) or "").strip()})
     return res
 
 

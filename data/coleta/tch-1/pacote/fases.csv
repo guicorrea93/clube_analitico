@@ -37,6 +37,7 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 1959/60,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols"
 1960/61,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols"
 1961/62,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols"
+1961/62,2,Desempate do rebaixamento,mata_mata,,jogo_unico,jogo único
 1962/63,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols"
 1963/64,1,Liga,liga,,pontos_corridos,"pontos, confronto direto, saldo de gols"
 1964/65,1,Liga,liga,,pontos_corridos,"pontos, confronto direto, saldo de gols"

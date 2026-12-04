@@ -37,6 +37,7 @@ sys.path.insert(0, str(AQUI))
 import clubes_gre as clubes  # noqa: E402
 import antigo  # noqa: E402
 import notas_wiki  # noqa: E402
+import rebaixados as rebaixados_m  # noqa: E402
 import rsssf_gre as rsssf  # noqa: E402
 import wiki_gre  # noqa: E402
 from edicoes import DADOS, LIGA, OGOL_DESDE, RAIZ, TEMPORADAS, nome_oficial, temporada, wiki_titulo  # noqa: E402
@@ -82,7 +83,11 @@ DERROTA_DOIS_OGOL = {
                                        "fecha com derrota para os dois",
 }
 # clube que não está na temporada seguinte sem ter caído: (ano, clube) -> motivo (os cipriotas entram sozinhos)
-NAO_REBAIXADOS: dict[tuple, str] = {}
+# saiu da liga sem cair (D-18; GRE1-003)
+NAO_REBAIXADOS: dict[tuple, str] = {
+    (2004, "Chalkidona"): "fundiu-se com o Atromitos em 2005 (a caixa da Wikipédia lista como rebaixados só Aris, "
+                          "Ergotelis e Kerkyra)",
+}
 # explicação de cada divergência que sobra entre fontes (vai para o relatório, antes das ocorrências da temporada)
 EXPLICACOES: dict[int, list[str]] = {
     2004: ["o clube da liga era o Chalkidona (Wikipédia, engsoccerdata); ele se fundiu com o Atromitos em 2005 e o ogol põe "
@@ -893,18 +898,34 @@ def main() -> None:
             grupos_cl = sorted([(f, comp, tb) for f, g, comp, tb in fases_po if tb is not None], key=lambda x: ordem_tit[x[0]])
             ordem_final = [x["clube"] for f, comp, tb in grupos_cl for x in tb["times"]]
             fonte_final = "Wikipédia (ordem dos grupos do play-off)"
-            ajuste_final = {x["clube"]: (x["ajuste"] or 0) + ajuste.get(x["clube"], 0) for f, comp, tb in grupos_cl for x in tb["times"]}
             numeros_cl = calcular([j for j in jogos if j["fase"] != "Desempate"], pts)
+            # o ponto de partida do grupo igual à punição da fase regular (2019/20: Xanthi -12, Panionios -6) é a mesma
+            # punição: não somar de novo (GRE1-004); nos outros anos, o ponto de partida é a metade dos pontos
+            acumula = {x["clube"] for f, comp, tb in grupos_cl for x in tb["times"]
+                       if x["ajuste"] and x["ajuste"] == ajuste.get(x["clube"])}
+            ajuste_final = {x["clube"]: (x["ajuste"] or 0) + (0 if x["clube"] in acumula else ajuste.get(x["clube"], 0))
+                            for f, comp, tb in grupos_cl for x in tb["times"]}
             fase_de = {x["clube"]: f for f, comp, tb in grupos_cl for x in tb["times"]}
+            pos_po = set()
         else:
             ordem_final, fonte_final = ordem, fonte_ordem
             ajuste_final = ajuste
             numeros_cl = ref
             fase_de = {}
+            acumula = set()
+            pos_po = set()
+            # D-32 b (Guilherme, 04/12/2026; GRE1-001): de 2007/08 a 2016/17, do 2º ao 5º pela tabela do play-off europeu,
+            # como a classificação oficial (Wikipédias grega e inglesa); os números continuam os da fase regular
+            tb_eu = next((tb for f, g, comp, tb in fases_po if f == "Play-off europeu" and tb is not None), None)
+            if a in EUROPEU and tb_eu:
+                po = [x["clube"] for x in tb_eu["times"] if x["clube"] != ordem[0]]
+                ordem_final = [ordem[0]] + po + [c for c in ordem if c not in po and c != ordem[0]]
+                fonte_final = "Wikipédia (fase regular; do 2º ao 5º, a tabela do play-off europeu, D-32 b)"
+                pos_po = set(po)
         if set(ordem_final) != set(clubes_ano):
             raise SystemExit(f"{T}: classificação final com outros clubes: {sorted(set(ordem_final) ^ set(clubes_ano))}")
         prox = next((b for b in LIGA if b > a), None)
-        prox_clubes = ({c for j in base_ano[prox] for c in (j["m"], j["v"])} if prox is not None else prox_2026)
+        prox_clubes = (rebaixados_m.clubes_pelos_jogos(base_ano[prox]) if prox is not None else prox_2026)
         rebaixados = set()
         for c in clubes_ano:
             if c in prox_clubes:
@@ -926,13 +947,17 @@ def main() -> None:
             if c in fase_de:
                 aj = ajuste_final.get(c, 0)
                 obs = f"{fase_de[c].lower()}: pontos da fase regular e do play-off somados" + \
-                    (f" ({aj:+d} pontos: metade dos pontos da fase regular no play-off europeu, ou punição)" if aj else "")
+                    ((f" ({aj:+d} pontos: punição)" if c in acumula else
+                      f" ({aj:+d} pontos: metade dos pontos da fase regular no play-off europeu, ou punição)") if aj else "")
             nota = (w_reg and next((notas_wiki.traduzir(x["nota"] or x["hth"]) for x in w_reg["times"] if x["clube"] == c), None))
+            if c in pos_po:
+                obs = "posição pelo play-off europeu (D-32 b); números da fase regular"
             tab["classificacao_final"].append({
                 "temporada": T, "posicao": pos, "clube": clubes.exibicao(c), "jogos": j_, "vitorias": v_, "empates": e_,
                 "derrotas": d_, "gols_pro": gp, "gols_contra": gc, "pontos": pts_c, "ajuste_pontos": pts_c - p,
                 "situacao": "campeao" if pos == 1 else "rebaixado" if c in rebaixados else None, "fonte": fonte_final,
-                "observacao": "; ".join(x for x in (obs, nota) if x) or None})
+                "observacao": "; ".join(x for x in (obs, nota, f"não caiu: {NAO_REBAIXADOS[(a, c)]}"
+                                                    if (a, c) in NAO_REBAIXADOS else None) if x) or None})
 
         # ---- partidas, gols, cartões, estatísticas
         jogos.sort(key=lambda j: (j["data"] or "9999", j["rodada"] or 0, j["fase"] == "Desempate", j["m"]))

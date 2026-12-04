@@ -4,7 +4,7 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 **Edições:** 114, de 1911/12 a 2025/26: os 114 títulos que a federação reconhece.
 
-**Total:** 18777 jogos, 62979 gols, 83 clubes. Autores dos gols e cartões pela ESPN, nas temporadas que ela cobre.
+**Total:** 18673 jogos, 62589 gols, 81 clubes. Autores dos gols e cartões pela ESPN, nas temporadas que ela cobre.
 
 **Fontes:**
 - ogol (zerozero): base dos jogos em todas as temporadas, com data, hora e rodada; calendários em `data/cache/ogol-aut-1/`;
@@ -66,10 +66,10 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 | 1957/58 | 14 | 182 | 775 | 0 | 1 / 1 | Wiener Sport-Club | — |
 | 1958/59 | 14 | 182 | 824 | 0 | 2 / 0 | Wiener Sport-Club | — |
 | 1959/60 | 14 | 182 | 782 | 0 | 2 / 0 | Rapid Viena | — |
-| 1960/61 | 14 | 208 | 842 | 0 | 2 / 0 | Austria Viena | — |
-| 1961/62 | 14 | 208 | 757 | 0 | 2 / 0 | Austria Viena | — |
-| 1962/63 | 14 | 208 | 664 | 0 | 2 / 0 | Austria Viena | — |
-| 1963/64 | 14 | 208 | 735 | 0 | 2 / 0 | Rapid Viena | — |
+| 1960/61 | 14 | 182 | 731 | 0 | 2 / 0 | Austria Viena | — |
+| 1961/62 | 14 | 182 | 660 | 0 | 2 / 0 | Austria Viena | — |
+| 1962/63 | 14 | 182 | 580 | 0 | 2 / 0 | Austria Viena | — |
+| 1963/64 | 14 | 182 | 637 | 0 | 2 / 0 | Rapid Viena | — |
 | 1964/65 | 14 | 182 | 504 | 0 | 2 / 0 | LASK | — |
 | 1965/66 | 14 | 182 | 582 | 0 | 2 / 0 | Admira Wacker | — |
 | 1966/67 | 14 | 182 | 522 | 0 | 2 / 0 | Rapid Viena | — |
@@ -94,8 +94,8 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 | 1985/86 | 12 | 188 | 597 | 0 | 3 / 0 | Austria Viena | — |
 | 1986/87 | 12 | 188 | 641 | 0 | 3 / 0 | Rapid Viena | — |
 | 1987/88 | 12 | 188 | 624 | 0 | 3 / 0 | Rapid Viena | — |
-| 1988/89 | 12 | 188 | 591 | 0 | 3 / 0 | Swarovski Tirol | — |
-| 1989/90 | 12 | 188 | 564 | 0 | 3 / 0 | Swarovski Tirol | — |
+| 1988/89 | 12 | 188 | 591 | 0 | 3 / 0 | Wacker Innsbruck | — |
+| 1989/90 | 12 | 188 | 564 | 0 | 3 / 0 | Wacker Innsbruck | — |
 | 1990/91 | 12 | 188 | 540 | 0 | 3 / 0 | Austria Viena | — |
 | 1991/92 | 12 | 188 | 526 | 0 | 3 / 0 | Austria Viena | — |
 | 1992/93 | 12 | 188 | 576 | 0 | 3 / 0 | Austria Viena | — |
@@ -105,9 +105,9 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 | 1996/97 | 10 | 180 | 449 | 0 | 2 / 0 | Red Bull Salzburg | — |
 | 1997/98 | 10 | 180 | 492 | 0 | 2 / 0 | Sturm Graz | — |
 | 1998/99 | 10 | 180 | 444 | 0 | 1 / 1 | Sturm Graz | Vorwärts Steyr -3 pontos |
-| 1999/00 | 10 | 180 | 477 | 0 | 2 / 0 | Tirol Innsbruck | — |
-| 2000/01 | 10 | 180 | 491 | 0 | 1 / 1 | Tirol Innsbruck | — |
-| 2001/02 | 10 | 180 | 485 | 0 | 2 / 0 | Tirol Innsbruck | — |
+| 1999/00 | 10 | 180 | 477 | 0 | 2 / 0 | Wacker Innsbruck | — |
+| 2000/01 | 10 | 180 | 491 | 0 | 1 / 1 | Wacker Innsbruck | — |
+| 2001/02 | 10 | 180 | 485 | 0 | 2 / 0 | Wacker Innsbruck | — |
 | 2002/03 | 10 | 180 | 467 | 0 | 2 / 0 | Austria Viena | — |
 | 2003/04 | 10 | 180 | 481 | 0 | 2 / 0 | Grazer AK | — |
 | 2004/05 | 10 | 180 | 478 | 0 | 2 / 0 | Rapid Viena | — |
@@ -124,20 +124,21 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 | 2015/16 | 10 | 180 | 477 | 464 | 2 / 0 | Red Bull Salzburg | — |
 | 2016/17 | 10 | 180 | 488 | 486 | 2 / 0 | Red Bull Salzburg | — |
 | 2017/18 | 10 | 180 | 520 | 517 | 2 / 0 | Red Bull Salzburg | — |
-| 2018/19 | 12 | 195 | 564 | 558 | 4 / 0 | Red Bull Salzburg | Red Bull Salzburg -28 pontos; LASK -23 pontos; Wolfsberger AC -15 pontos; Austria Viena -15 pontos; Sturm Graz -16 pontos; St. Pölten -15 pontos; Rapid Viena -14 pontos; Mattersburg -15 pontos; Rheindorf Altach -9 pontos; Admira Wacker -11 pontos; Hartberg -13 pontos; Wacker Innsbruck (2002) -9 pontos |
-| 2019/20 | 12 | 195 | 649 | 649 | 3 / 1 | Red Bull Salzburg | LASK -31 pontos; Red Bull Salzburg -24 pontos; Rapid Viena -20 pontos; Wolfsberger AC -19 pontos; Hartberg -15 pontos; Sturm Graz -16 pontos; Austria Viena -13 pontos; Rheindorf Altach -12 pontos; St. Pölten -9 pontos; Mattersburg -9 pontos; Admira Wacker -10 pontos; WSG Tirol -10 pontos |
-| 2020/21 | 12 | 195 | 597 | 593 | 4 / 0 | Red Bull Salzburg | Red Bull Salzburg -26 pontos; Rapid Viena -23 pontos; Sturm Graz -20 pontos; LASK -21 pontos; Wolfsberger AC -17 pontos; WSG Tirol -15 pontos; Hartberg -15 pontos; Austria Viena -13 pontos; SV Ried -8 pontos; Rheindorf Altach -11 pontos; Admira Wacker -7 pontos; St. Pölten -11 pontos |
-| 2021/22 | 12 | 195 | 563 | 561 | 4 / 0 | Red Bull Salzburg | Red Bull Salzburg -28 pontos; Sturm Graz -19 pontos; Austria Viena -17 pontos; Wolfsberger AC -19 pontos; Rapid Viena -16 pontos; Austria Klagenfurt -15 pontos; WSG Tirol -12 pontos; LASK -13 pontos; Rheindorf Altach -7 pontos; SV Ried -15 pontos; Hartberg -11 pontos; Admira Wacker -10 pontos |
-| 2022/23 | 12 | 195 | 578 | 575 | 4 / 0 | Red Bull Salzburg | Austria Viena -19 pontos; Red Bull Salzburg -28 pontos; Sturm Graz -24 pontos; LASK -19 pontos; Rapid Viena -17 pontos; Austria Klagenfurt -15 pontos; Wolfsberger AC -11 pontos; Austria Lustenau -14 pontos; WSG Tirol -14 pontos; Hartberg -9 pontos; Rheindorf Altach -9 pontos; SV Ried -9 pontos |
-| 2023/24 | 12 | 195 | 503 | 503 | 4 / 0 | Sturm Graz | Sturm Graz -23 pontos; Red Bull Salzburg -25 pontos; LASK -18 pontos; Rapid Viena -17 pontos; Hartberg -17 pontos; Austria Klagenfurt -17 pontos; Wolfsberger AC -15 pontos; Austria Viena -17 pontos; Blau-Weiß Linz -10 pontos; Rheindorf Altach -10 pontos; WSG Tirol -7 pontos; Austria Lustenau -5 pontos |
-| 2024/25 | 12 | 195 | 537 | 533 | 4 / 0 | Sturm Graz | Sturm Graz -23 pontos; Red Bull Salzburg -19 pontos; Austria Viena -23 pontos; Wolfsberger AC -18 pontos; Rapid Viena -17 pontos; Blau-Weiß Linz -17 pontos; LASK -16 pontos; Hartberg -13 pontos; WSG Tirol -10 pontos; Grazer AK -8 pontos; Rheindorf Altach -8 pontos; Austria Klagenfurt -11 pontos |
-| 2025/26 | 12 | 195 | 527 | 525 | 4 / 0 | LASK | LASK -19 pontos; Sturm Graz -19 pontos; Red Bull Salzburg -19 pontos; Austria Viena -18 pontos; Rapid Viena -17 pontos; Hartberg -17 pontos; SV Ried -14 pontos; Wolfsberger AC -13 pontos; Rheindorf Altach -15 pontos; Grazer AK -10 pontos; WSG Tirol -16 pontos; Blau-Weiß Linz -8 pontos |
+| 2018/19 | 12 | 195 | 564 | 558 | 4 / 0 | Red Bull Salzburg | — |
+| 2019/20 | 12 | 195 | 649 | 649 | 3 / 1 | Red Bull Salzburg | LASK -12 pontos |
+| 2020/21 | 12 | 195 | 597 | 593 | 4 / 0 | Red Bull Salzburg | — |
+| 2021/22 | 12 | 195 | 563 | 561 | 4 / 0 | Red Bull Salzburg | — |
+| 2022/23 | 12 | 195 | 578 | 575 | 4 / 0 | Red Bull Salzburg | Austria Viena -3 pontos |
+| 2023/24 | 12 | 195 | 503 | 503 | 4 / 0 | Sturm Graz | — |
+| 2024/25 | 12 | 195 | 537 | 533 | 4 / 0 | Sturm Graz | — |
+| 2025/26 | 12 | 195 | 527 | 525 | 4 / 0 | LASK | — |
 
 ## Conferência e ocorrências, temporada a temporada
 
 ### 1911/12
 
 - Hertha Viena x First Vienna (1912-06-09): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 3-4 pela matriz; as tabelas contam os gols de campo
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Austria Viena x Wiener AC, ogol 1912-06-29, RSSSF 1912-06-06)
 - placar diferente na matriz da Wikipédia — Floridsdorfer AC x Wiener AF: ogol 1-1; Wikipédia 1-3
 - placar diferente na matriz da Wikipédia — Hertha Viena x First Vienna: ogol 3-0; Wikipédia 3-4
 - placar diferente na matriz da Wikipédia — Wiener AF x Floridsdorfer AC: ogol 3-1; Wikipédia 1-1
@@ -151,6 +152,7 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 - Hertha Viena x Rudolfshügel (1913-03-09): fica 0-3 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-0 pela matriz; as tabelas contam os gols de campo
 - Hertha Viena x Austria Viena (1913-04-13): fica 0-3 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-1 pela matriz; as tabelas contam os gols de campo
 - Floridsdorfer AC x Hertha Viena (1913-06-01): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 2-3 pela matriz; as tabelas contam os gols de campo
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Wiener AF x First Vienna, ogol 1912-12-08, RSSSF 1912-12-09)
 - placar diferente na matriz da Wikipédia — Austria Viena x Wiener AC: ogol 2-1; Wikipédia 3-1
 - placar diferente na matriz da Wikipédia — Floridsdorfer AC x Hertha Viena: ogol 3-0; Wikipédia 2-3
 - placar diferente na matriz da Wikipédia — Hertha Viena x Austria Viena: ogol 0-3; Wikipédia 1-1
@@ -164,6 +166,7 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 ### 1913/14
 
 - Wiener Sport-Club x Wiener AF (1914-06-07): fica 0-3 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 3-2 pela matriz; as tabelas contam os gols de campo
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Floridsdorfer AC x Wiener Sport-Club, ogol 1913-11-01, RSSSF 1913-11-09)
 - placar diferente na matriz da Wikipédia — First Vienna x Floridsdorfer AC: ogol 1-2; Wikipédia 2-4
 - placar diferente na matriz da Wikipédia — First Vienna x Wiener AF: ogol 2-4; Wikipédia 1-2
 - placar diferente na matriz da Wikipédia — Rudolfshügel x Wiener AF: ogol 3-4; Wikipédia 2-4
@@ -173,14 +176,17 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 ### 1914/15
 
 - Hertha Viena x Wiener Sport-Club (1915-03-21): fica 3-0 (empate de 1-1 em campo; vitória dada ao Hertha (RSSSF, oost15))
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Rapid Viena x Rudolfshügel, ogol 1915-04-11, RSSSF 1915-04-18)
 - placar diferente na matriz da Wikipédia — Hertha Viena x Wiener Sport-Club: ogol 3-0; Wikipédia 1-1
 - placar diferente na matriz da Wikipédia — Wacker Viena x Wiener Sport-Club: ogol 0-1; Wikipédia 4-2
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (media) difere em 2 posições (ex.: ['Hertha Viena', 'Floridsdorfer AC'])
 - 45 jogos para 10 clubes (esperados 90)
+- artilheiro sem um clube só na lista da Wikipédia alemã: Leopold Deutsch (FAC, WAC)
 
 ### 1915/16
 
 - Wiener Sport-Club x Simmeringer SC (1915-08-29): fica 0-3 (4-0 em campo; o Sport-Club usou jogador irregular e a vitória foi dada ao Simmering (RSSSF, oost16))
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Rudolfshügel x Hertha Viena, ogol 1916-06-11, RSSSF 1916-06-06)
 - placar diferente na matriz da Wikipédia — Hertha Viena x Rapid Viena: ogol 3-10; Wikipédia 1-8
 - placar diferente na matriz da Wikipédia — Hertha Viena x Wacker Viena: ogol 0-0; Wikipédia 1-3
 - placar diferente na matriz da Wikipédia — Hertha Viena x Wiener AF: ogol 0-6; Wikipédia 0-5
@@ -230,20 +236,23 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1919/20
 
-- sem ocorrências
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Floridsdorfer AC x Wiener Sport-Club, ogol 1919-11-15, RSSSF 1919-11-16)
 
 ### 1920/21
 
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Austria Viena x Wiener AF, ogol 1920-09-08, RSSSF 1920-09-05)
 - placar diferente na matriz da Wikipédia — Wacker Viena x First Vienna: ogol 1-2; Wikipédia 0-1
 - placar diferente na matriz da Wikipédia — Wiener AF x Wiener AC: ogol 4-1; Wikipédia 3-1
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (media) difere em 2 posições (ex.: ['Simmeringer SC', 'First Vienna'])
 
 ### 1921/22
 
+- 3 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Wacker Viena x Hertha Viena, ogol 1922-01-22, RSSSF 1921-10-09)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Admira Wacker', 'Rudolfshügel'])
 
 ### 1922/23
 
+- 10 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Hertha Viena x Wacker Viena, ogol 1922-10-14, RSSSF 1922-10-15)
 - placar diferente na matriz da Wikipédia — First Vienna x Hertha Viena: ogol 2-2; Wikipédia 1-1
 - placar diferente na matriz da Wikipédia — First Vienna x Wacker Viena: ogol 1-1; Wikipédia 2-2
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (media) difere em 3 posições (ex.: ['First Vienna', 'Wiener Sport-Club'])
@@ -251,10 +260,11 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 ### 1923/24
 
 - Wiener AF x Wiener Sport-Club (1923-10-20): fica 1-4 pela matriz da Wikipédia; o ogol dá 1-6, que fecha pior com as tabelas
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Hertha Viena x First Vienna, ogol 1923-11-24, RSSSF 1923-11-25)
 
 ### 1924/25
 
-- Hakoah Viena x Austria Viena (1925-05-17): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 0-1 pela matriz
+- Hakoah Viena x Austria Viena (1925-05-17): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 0-1
 - placar diferente na matriz da Wikipédia — Hakoah Viena x Austria Viena: ogol 3-0; Wikipédia 0-1
 - placar diferente na matriz da Wikipédia — Austria Viena x Hakoah Viena: ogol 1-0; Wikipédia 0-3
 - placar diferente na matriz da Wikipédia — Austria Viena x Wiener AC: ogol 1-2; Wikipédia 0-2
@@ -266,6 +276,7 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1925/26
 
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Admira Wacker x Slovan HAC, ogol 1925-09-05, RSSSF 1925-08-30)
 - placar diferente na matriz da Wikipédia — Simmeringer SC x Hakoah Viena: ogol 3-6; Wikipédia 2-2
 - placar diferente na matriz da Wikipédia — First Vienna x Simmeringer SC: ogol 3-3; Wikipédia 3-5
 - placar diferente na matriz da Wikipédia — Hakoah Viena x Simmeringer SC: ogol 2-2; Wikipédia 6-3
@@ -273,6 +284,8 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1926/27
 
+- 6 datas do ogol com o ano errado, corrigidas pela RSSSF (mesmo dia e mês; ex.: Rapid Viena x Austria Viena, 1927-08-22 -> 1926-08-22)
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Wacker Viena x Rudolfshügel, ogol 1927-04-26, RSSSF 1927-05-26)
 - placar diferente na matriz da Wikipédia — Simmeringer SC x Rapid Viena: ogol 2-2; Wikipédia 1-2
 - placar diferente na matriz da Wikipédia — Brigittenauer AC x Rapid Viena: ogol 2-1; Wikipédia 0-1
 - placar diferente na matriz da Wikipédia — Floridsdorfer AC x Rapid Viena: ogol 3-5; Wikipédia 1-10
@@ -293,13 +306,14 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1928/29
 
+- 2 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Hertha Viena x Wiener Sport-Club, ogol 1929-04-20, RSSSF 1929-06-09)
 - placar diferente na matriz da Wikipédia — Wiener AC x Wiener Sport-Club: ogol 2-3; Wikipédia 1-3
 - tabela da RSSSF x jogos — Slovan HAC tabela [22, 3, 4, 5, 37, 71, 10] jogos [22, 3, 4, 15, 37, 71, 10] (a tabela da Wikipédia fecha com os jogos)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (media) difere em 2 posições (ex.: ['Wiener Sport-Club', 'Floridsdorfer AC'])
 
 ### 1929/30
 
-- sem ocorrências
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Wiener Sport-Club x First Vienna, ogol 1929-10-12, RSSSF 1929-09-29)
 
 ### 1930/31
 
@@ -307,12 +321,14 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1931/32
 
+- 3 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Hakoah Viena x Wiener Sport-Club, ogol 1931-10-04, RSSSF 1931-11-22)
 - placar diferente na matriz da Wikipédia — Wacker Viena x Hakoah Viena: ogol 2-0; Wikipédia 0-0
 - tabela da Wikipédia x jogos — Wiener AC tabela [22, 9, 6, 7, 45, 40, 24] jogos [22, 9, 6, 7, 44, 40, 24] (a tabela da RSSSF fecha com os jogos)
 - tabela da Wikipédia x jogos — Slovan HAC tabela [22, 3, 5, 14, 20, 48, 11] jogos [22, 3, 5, 14, 20, 47, 11] (a tabela da RSSSF fecha com os jogos)
 
 ### 1932/33
 
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Wiener Sport-Club x Brigittenauer AC, ogol 1932-10-11, RSSSF 1932-10-22)
 - placar diferente na matriz da Wikipédia — First Vienna x Libertas Viena: ogol 1-1; Wikipédia 1-3
 - placar diferente na matriz da Wikipédia — First Vienna x FC Wien: ogol 1-3; Wikipédia 1-1
 - placar diferente na matriz da Wikipédia — Wiener Sport-Club x FC Wien: ogol 3-1; Wikipédia 2-2
@@ -320,7 +336,7 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1933/34
 
-- sem ocorrências
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Austria Viena x FC Wien, ogol 1933-10-04, RSSSF 1933-09-03)
 
 ### 1934/35
 
@@ -331,6 +347,7 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 ### 1935/36
 
 - Austria Viena x Libertas Viena: derrota para os dois (o jogo não foi disputado e a federação deu derrota por 0-0 aos dois (nota da tabela da Wikipédia))
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Wacker Viena x Wiener AC, ogol 1935-10-06, RSSSF 1935-10-20)
 - placar diferente na matriz da Wikipédia — Austria Viena x Libertas Viena: ogol None-None; Wikipédia 0-0
 - placar diferente na matriz da Wikipédia — Wacker Viena x Austria Viena: ogol 3-1; Wikipédia 1-0
 
@@ -345,6 +362,7 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 ### 1938/39
 
 - Amateure Fiat x Wacker Wiener Neustadt (1938-12-31): fica 3-0 (não disputado; vitória dada ao Amateure Fiat, sem gols nas tabelas ("DA" no ogol))
+- nota de W.O. da RSSSF sem um jogo do ogol: [] x ['SC Wiener Neustadt'] [[awd 0:0 +/-; Neustadt didn't show]]
 - placar diferente na matriz da Wikipédia — Amateure Fiat x Wacker Wiener Neustadt: ogol 3-0; Wikipédia 0-0
 - placar diferente na matriz da Wikipédia — Wiener Sport-Club x Admira Wacker: ogol 1-1; Wikipédia 3-1
 
@@ -372,8 +390,11 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 - Wacker Viena x Sturm Graz (1942-08-30): fica 3-0 (0-0 em campo; o Sturm usou jogador irregular e a vitória foi dada ao Wacker (RSSSF, oost43))
 - Reichsbahn Viena x Wiener AC (1943-04-25): fica 3-0 (0-1 em campo; o Wiener AC usou jogador irregular e a vitória foi dada ao Ostbahn XI, sem gols nas tabelas (RSSSF, oost43))
+- nota de W.O. da RSSSF sem um jogo do ogol: ['Wacker Viena'] x ['Sturm Graz'] [[original result 0-0; awarded 0-0 win to Rapid 2-4 FAC Wacker (ineligible player Sturm)]]
+- nota de W.O. da RSSSF sem um jogo do ogol: [] x ['Wiener AC'] [[original result 0-1; awarded 0-0 win to Admira 1-2 Wacker Reichsbahn (ineligible player WAC)]]
 - placar diferente na matriz da Wikipédia — Reichsbahn Viena x Wiener AC: ogol 3-0; Wikipédia 0-1
 - placar diferente na matriz da Wikipédia — Wacker Viena x Sturm Graz: ogol 3-0, 8-1; Wikipédia 8-1
+- rebaixados (Admira Wacker, Reichsbahn Viena, Sturm Graz) diferentes da marca da Wikipédia (Reichsbahn Viena, Sturm Graz)
 
 ### 1943/44
 
@@ -385,6 +406,7 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1946/47
 
+- 5 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Post SV Viena x Wiener AC, ogol 1947-03-10, RSSSF 1947-05-10)
 - tabela da RSSSF x jogos — Wiener AC tabela [20, 6, 4, 10, 30, 45, 16] jogos [20, 6, 4, 10, 31, 45, 16] (a tabela da Wikipédia fecha com os jogos)
 
 ### 1947/48
@@ -393,19 +415,19 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1948/49
 
-- sem ocorrências
+- 3 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Austria Viena x First Vienna, ogol 1948-09-11, RSSSF 1948-09-12)
 
 ### 1949/50
 
-- sem ocorrências
+- 3 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Austria Viena x Gloggnitz, ogol 1950-04-26, RSSSF 1950-04-23)
 
 ### 1950/51
 
-- sem ocorrências
+- 7 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Austria Viena x Elektra Viena, ogol 1951-02-17, RSSSF 1951-03-17)
 
 ### 1951/52
 
-- sem ocorrências
+- 9 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Grazer AK x LASK, ogol 1952-03-08, RSSSF 1952-03-09)
 
 ### 1952/53
 
@@ -428,10 +450,10 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1953/54
 
-- First Vienna x Simmeringer SC (1953-12-09): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-2 pela matriz
-- Rapid Viena x Austria Viena (1954-03-07): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 3-4 pela matriz
-- FC Wien x Floridsdorfer AC (1954-04-01): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 2-2 pela matriz
-- LASK x FC Wien (1954-03-28): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 0-1 pela matriz
+- First Vienna x Simmeringer SC (1953-12-09): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 1-2
+- Rapid Viena x Austria Viena (1954-03-07): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 3-4
+- FC Wien x Floridsdorfer AC (1954-04-01): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 2-2
+- LASK x FC Wien (1954-03-28): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 0-1
 - placar diferente na matriz da Wikipédia — Admira Wacker x Red Bull Salzburg: ogol 1-1; Wikipédia 2-3
 - placar diferente na matriz da Wikipédia — Admira Wacker x Austria Viena: ogol 5-3; Wikipédia 2-3
 - placar diferente na matriz da Wikipédia — Admira Wacker x First Vienna: ogol 2-2; Wikipédia 1-3
@@ -451,8 +473,8 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1954/55
 
-- Stadlau x Schwarz-Weiß Bregenz (1955-06-09): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-1 pela matriz
-- First Vienna x Red Bull Salzburg (1955-06-12): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-1 pela matriz
+- Stadlau x Schwarz-Weiß Bregenz (1955-06-09): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 1-1
+- First Vienna x Red Bull Salzburg (1955-06-12): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 1-1
 - placar diferente na matriz da Wikipédia — Admira Wacker x Red Bull Salzburg: ogol 4-1; Wikipédia 2-2
 - placar diferente na matriz da Wikipédia — Admira Wacker x First Vienna: ogol 1-6; Wikipédia 1-2
 - placar diferente na matriz da Wikipédia — Admira Wacker x FC Wien: ogol 6-0; Wikipédia 3-2
@@ -472,8 +494,8 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1955/56
 
-- Red Bull Salzburg x FC Wien (1956-03-11): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 0-2 pela matriz
-- Red Bull Salzburg x Grazer AK (1955-10-01): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 3-4 pela matriz
+- Red Bull Salzburg x FC Wien (1956-03-11): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 0-2
+- Red Bull Salzburg x Grazer AK (1955-10-01): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 3-4
 - placar diferente na matriz da Wikipédia — Admira Wacker x Austria Viena: ogol 0-2; Wikipédia 3-4
 - placar diferente na matriz da Wikipédia — Admira Wacker x FC Wien: ogol 7-1; Wikipédia 3-0
 - placar diferente na matriz da Wikipédia — Admira Wacker x Rapid Viena: ogol 3-5; Wikipédia 0-4
@@ -493,10 +515,10 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1956/57
 
-- Kremser SC x Wiener AC (1957-03-17): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 2-2 pela matriz
-- Wacker Viena x Wiener Sport-Club (1957-03-23): fica 0-3 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-1 pela matriz
-- Admira Wacker x Stadlau (1957-03-23): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 2-3 pela matriz
-- First Vienna x Stadlau (1957-05-12): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-1 pela matriz
+- Kremser SC x Wiener AC (1957-03-17): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 2-2
+- Wacker Viena x Wiener Sport-Club (1957-03-23): fica 0-3 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 1-1
+- Admira Wacker x Stadlau (1957-03-23): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 2-3
+- First Vienna x Stadlau (1957-05-12): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 1-1
 - placar diferente na matriz da Wikipédia — Admira Wacker x Austria Viena: ogol 2-6; Wikipédia 1-0
 - placar diferente na matriz da Wikipédia — Admira Wacker x Kremser SC: ogol 0-2; Wikipédia 1-1
 - placar diferente na matriz da Wikipédia — Admira Wacker x Rapid Viena: ogol 1-2; Wikipédia 2-6
@@ -516,8 +538,8 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1957/58
 
-- Wiener Sport-Club x Kremser SC (1958-03-01): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 3-3 pela matriz
-- First Vienna x Wiener AC (1958-05-04): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 0-0 pela matriz
+- Wiener Sport-Club x Kremser SC (1958-03-01): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 3-3
+- First Vienna x Wiener AC (1958-05-04): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 0-0
 - placar diferente na matriz da Wikipédia — Admira Wacker x FC Wien: ogol 0-0; Wikipédia 4-1
 - placar diferente na matriz da Wikipédia — Admira Wacker x Grazer AK: ogol 2-2; Wikipédia 3-3
 - placar diferente na matriz da Wikipédia — Admira Wacker x Kremser SC: ogol 0-1; Wikipédia 2-4
@@ -538,8 +560,9 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1958/59
 
-- Wacker Viena x Admira Wacker (1959-03-21): fica 0-3 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 3-1 pela matriz
-- Kremser SC x Kapfenberger SV (1959-06-21): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 3-3 pela matriz
+- Wacker Viena x Admira Wacker (1959-03-21): fica 0-3 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 3-1
+- Kremser SC x Kapfenberger SV (1959-06-21): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 3-3
+- 13 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Wiener Sport-Club x Kapfenberger SV, ogol 1958-12-07, RSSSF 1958-11-30)
 - placar diferente na matriz da Wikipédia — Admira Wacker x DSV Leoben: ogol 8-1; Wikipédia 3-2
 - placar diferente na matriz da Wikipédia — Admira Wacker x First Vienna: ogol 4-1; Wikipédia 1-4
 - placar diferente na matriz da Wikipédia — Admira Wacker x Grazer AK: ogol 3-4; Wikipédia 0-1
@@ -560,204 +583,91 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 ### 1959/60
 
 - placar diferente na matriz da Wikipédia — Red Bull Salzburg x Wiener AC: ogol 1-3; Wikipédia 2-7
-- placar diferente na matriz da Wikipédia — Austria Viena x Wiener Neustadt: ogol 7-0; Wikipédia 4-0
-- placar diferente na matriz da Wikipédia — DSV Leoben x Wiener Neustadt: ogol 5-1; Wikipédia 2-6
+- placar diferente na matriz da Wikipédia — Austria Viena x 1. Wiener Neustädter SC: ogol 7-0; Wikipédia 4-0
+- placar diferente na matriz da Wikipédia — DSV Leoben x 1. Wiener Neustädter SC: ogol 5-1; Wikipédia 2-6
 - placar diferente na matriz da Wikipédia — Kremser SC x Red Bull Salzburg: ogol 3-1; Wikipédia 0-2
-- placar diferente na matriz da Wikipédia — Kremser SC x Wiener Neustadt: ogol 3-4; Wikipédia 2-3
+- placar diferente na matriz da Wikipédia — Kremser SC x 1. Wiener Neustädter SC: ogol 3-4; Wikipédia 2-3
 
 ### 1960/61
 
-- Simmeringer SC x Austria Viena (1960-09-17): fica 0-3 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-1 pela matriz
-- Rapid Viena x Wacker Viena (1961-04-15): fica 0-3 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-0 pela matriz
-- Wiener AC x Rapid Viena (1961-05-20): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-1 pela matriz
-- Red Bull Salzburg x SVS Linz: o ogol não tem o jogo; entra 1-3 pela matriz da Wikipédia, sem data
-- Austria Viena x SVS Linz: o ogol não tem o jogo; entra 2-0 pela matriz da Wikipédia, sem data
-- Dornbirn x SVS Linz: o ogol não tem o jogo; entra 1-1 pela matriz da Wikipédia, sem data
-- First Vienna x SVS Linz: o ogol não tem o jogo; entra 1-1 pela matriz da Wikipédia, sem data
-- Grazer AK x SVS Linz: o ogol não tem o jogo; entra 3-1 pela matriz da Wikipédia, sem data
-- SVS Linz x Red Bull Salzburg: o ogol não tem o jogo; entra 1-1 pela matriz da Wikipédia, sem data
-- SVS Linz x Austria Viena: o ogol não tem o jogo; entra 1-2 pela matriz da Wikipédia, sem data
-- SVS Linz x Dornbirn: o ogol não tem o jogo; entra 7-2 pela matriz da Wikipédia, sem data
-- SVS Linz x First Vienna: o ogol não tem o jogo; entra 1-3 pela matriz da Wikipédia, sem data
-- SVS Linz x Grazer AK: o ogol não tem o jogo; entra 1-3 pela matriz da Wikipédia, sem data
-- SVS Linz x Rapid Viena: o ogol não tem o jogo; entra 3-2 pela matriz da Wikipédia, sem data
-- SVS Linz x SV Schwechat: o ogol não tem o jogo; entra 1-1 pela matriz da Wikipédia, sem data
-- SVS Linz x Simmeringer SC: o ogol não tem o jogo; entra 4-4 pela matriz da Wikipédia, sem data
-- SVS Linz x SVS Linz: o ogol não tem o jogo; entra 3-0 pela matriz da Wikipédia, sem data
-- SVS Linz x SVS Linz: o ogol não tem o jogo; entra 1-1 pela matriz da Wikipédia, sem data
-- SVS Linz x Wacker Viena: o ogol não tem o jogo; entra 3-4 pela matriz da Wikipédia, sem data
-- SVS Linz x Wiener AC: o ogol não tem o jogo; entra 0-3 pela matriz da Wikipédia, sem data
-- SVS Linz x Wiener Neustadt: o ogol não tem o jogo; entra 6-2 pela matriz da Wikipédia, sem data
-- SVS Linz x Wiener Sport-Club: o ogol não tem o jogo; entra 2-5 pela matriz da Wikipédia, sem data
-- Rapid Viena x SVS Linz: o ogol não tem o jogo; entra 3-1 pela matriz da Wikipédia, sem data
-- SV Schwechat x SVS Linz: o ogol não tem o jogo; entra 0-1 pela matriz da Wikipédia, sem data
-- Simmeringer SC x SVS Linz: o ogol não tem o jogo; entra 2-3 pela matriz da Wikipédia, sem data
-- Wacker Viena x SVS Linz: o ogol não tem o jogo; entra 1-2 pela matriz da Wikipédia, sem data
-- Wiener AC x SVS Linz: o ogol não tem o jogo; entra 2-3 pela matriz da Wikipédia, sem data
-- Wiener Neustadt x SVS Linz: o ogol não tem o jogo; entra 4-2 pela matriz da Wikipédia, sem data
-- Wiener Sport-Club x SVS Linz: o ogol não tem o jogo; entra 2-4 pela matriz da Wikipédia, sem data
+- Rapid Viena x Wacker Viena (1961-04-15): fica 0-3 (interrompido aos 65' com 1-1, quando um torcedor agrediu um jogador do Wacker; a federação deu 0-3 (RSSSF, oost61))
+- Simmeringer SC x Austria Viena (1960-09-17): fica 0-3 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 1-1
+- Wiener AC x SVS Linz (1961-04-09): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 2-3
+- SV Schwechat x LASK (1960-10-16): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 0-2
+- Wiener AC x Rapid Viena (1961-05-20): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 1-1
 - placar diferente na matriz da Wikipédia — Red Bull Salzburg x Austria Viena: ogol 3-1; Wikipédia 0-7
 - placar diferente na matriz da Wikipédia — Red Bull Salzburg x Dornbirn: ogol 9-0; Wikipédia 1-5
 - placar diferente na matriz da Wikipédia — Red Bull Salzburg x Grazer AK: ogol 2-3; Wikipédia 1-2
-- placar diferente na matriz da Wikipédia — Red Bull Salzburg x SVS Linz: ogol 1-1, 1-3; Wikipédia 5-1, 1-3
 - placar diferente na matriz da Wikipédia — Red Bull Salzburg x SV Schwechat: ogol 1-2; Wikipédia 2-1
 - placar diferente na matriz da Wikipédia — Red Bull Salzburg x Simmeringer SC: ogol 1-1; Wikipédia 2-3
+- placar diferente na matriz da Wikipédia — Red Bull Salzburg x SVS Linz: ogol 1-1; Wikipédia 1-3
 - placar diferente na matriz da Wikipédia — Red Bull Salzburg x Wacker Viena: ogol 1-0; Wikipédia 0-0
 - placar diferente na matriz da Wikipédia — Red Bull Salzburg x Wiener AC: ogol 1-1; Wikipédia 1-2
-- placar diferente na matriz da Wikipédia — Red Bull Salzburg x Wiener Neustadt: ogol 0-3; Wikipédia 1-4
+- placar diferente na matriz da Wikipédia — Red Bull Salzburg x 1. Wiener Neustädter SC: ogol 0-3; Wikipédia 1-4
 - placar diferente na matriz da Wikipédia — Austria Viena x Red Bull Salzburg: ogol 7-0; Wikipédia 1-3
 - placar diferente na matriz da Wikipédia — Austria Viena x Grazer AK: ogol 1-1; Wikipédia 3-2
-- placar diferente na matriz da Wikipédia — Austria Viena x SVS Linz: ogol 2-0, 2-0; Wikipédia 2-1, 2-0
 - placar diferente na matriz da Wikipédia — Austria Viena x Rapid Viena: ogol 2-1; Wikipédia 2-2
 - placar diferente na matriz da Wikipédia — Austria Viena x Simmeringer SC: ogol 1-1; Wikipédia 3-0
 - placar diferente na matriz da Wikipédia — Austria Viena x Wiener AC: ogol 2-0; Wikipédia 1-3
+- placar diferente na matriz da Wikipédia — Dornbirn x Red Bull Salzburg: ogol 5-1; Wikipédia 0-9
 - ... e mais 75 pares com placar diferente na matriz da Wikipédia
 
 ### 1961/62
 
-- Kapfenberger SV x Wiener Neustadt (1962-05-26): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 0-1 pela matriz
-- Wiener Neustadt x SV Schwechat (1961-12-02): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 2-4 pela matriz
-- Admira Wacker x SVS Linz: o ogol não tem o jogo; entra 2-1 pela matriz da Wikipédia, sem data
-- Austria Viena x SVS Linz: o ogol não tem o jogo; entra 3-1 pela matriz da Wikipédia, sem data
-- First Vienna x SVS Linz: o ogol não tem o jogo; entra 0-1 pela matriz da Wikipédia, sem data
-- Grazer AK x SVS Linz: o ogol não tem o jogo; entra 4-1 pela matriz da Wikipédia, sem data
-- Kapfenberger SV x SVS Linz: o ogol não tem o jogo; entra 0-1 pela matriz da Wikipédia, sem data
-- SVS Linz x Admira Wacker: o ogol não tem o jogo; entra 0-2 pela matriz da Wikipédia, sem data
-- SVS Linz x Austria Viena: o ogol não tem o jogo; entra 0-3 pela matriz da Wikipédia, sem data
-- SVS Linz x First Vienna: o ogol não tem o jogo; entra 2-4 pela matriz da Wikipédia, sem data
-- SVS Linz x Grazer AK: o ogol não tem o jogo; entra 2-2 pela matriz da Wikipédia, sem data
-- SVS Linz x Kapfenberger SV: o ogol não tem o jogo; entra 0-1 pela matriz da Wikipédia, sem data
-- SVS Linz x Rapid Viena: o ogol não tem o jogo; entra 1-2 pela matriz da Wikipédia, sem data
-- SVS Linz x Salzburger AK: o ogol não tem o jogo; entra 3-3 pela matriz da Wikipédia, sem data
-- SVS Linz x SV Schwechat: o ogol não tem o jogo; entra 7-1 pela matriz da Wikipédia, sem data
-- SVS Linz x Simmeringer SC: o ogol não tem o jogo; entra 1-4 pela matriz da Wikipédia, sem data
-- SVS Linz x SVS Linz: o ogol não tem o jogo; entra 5-1 pela matriz da Wikipédia, sem data
-- SVS Linz x SVS Linz: o ogol não tem o jogo; entra 6-4 pela matriz da Wikipédia, sem data
-- SVS Linz x Wiener AC: o ogol não tem o jogo; entra 0-0 pela matriz da Wikipédia, sem data
-- SVS Linz x Wiener Neustadt: o ogol não tem o jogo; entra 3-0 pela matriz da Wikipédia, sem data
-- SVS Linz x Wiener Sport-Club: o ogol não tem o jogo; entra 4-1 pela matriz da Wikipédia, sem data
-- Rapid Viena x SVS Linz: o ogol não tem o jogo; entra 1-2 pela matriz da Wikipédia, sem data
-- Salzburger AK x SVS Linz: o ogol não tem o jogo; entra 2-3 pela matriz da Wikipédia, sem data
-- SV Schwechat x SVS Linz: o ogol não tem o jogo; entra 2-2 pela matriz da Wikipédia, sem data
-- Simmeringer SC x SVS Linz: o ogol não tem o jogo; entra 1-1 pela matriz da Wikipédia, sem data
-- Wiener AC x SVS Linz: o ogol não tem o jogo; entra 3-1 pela matriz da Wikipédia, sem data
-- Wiener Neustadt x SVS Linz: o ogol não tem o jogo; entra 1-1 pela matriz da Wikipédia, sem data
-- Wiener Sport-Club x SVS Linz: o ogol não tem o jogo; entra 0-1 pela matriz da Wikipédia, sem data
-- placar diferente na matriz da Wikipédia — Admira Wacker x SVS Linz: ogol 2-0, 2-1; Wikipédia 3-4, 2-1
+- Kapfenberger SV x 1. Wiener Neustädter SC (1962-05-26): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 0-1
+- 1. Wiener Neustädter SC x SV Schwechat (1961-12-02): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 2-4
 - placar diferente na matriz da Wikipédia — Admira Wacker x SV Schwechat: ogol 6-2; Wikipédia 1-1
-- placar diferente na matriz da Wikipédia — Admira Wacker x Wiener Neustadt: ogol 5-0; Wikipédia 4-1
+- placar diferente na matriz da Wikipédia — Admira Wacker x SVS Linz: ogol 2-0; Wikipédia 2-1
+- placar diferente na matriz da Wikipédia — Admira Wacker x 1. Wiener Neustädter SC: ogol 5-0; Wikipédia 4-1
 - placar diferente na matriz da Wikipédia — Admira Wacker x Wiener Sport-Club: ogol 4-1; Wikipédia 0-0
 - placar diferente na matriz da Wikipédia — Austria Viena x First Vienna: ogol 1-0; Wikipédia 1-1
-- placar diferente na matriz da Wikipédia — Austria Viena x SVS Linz: ogol 3-0, 3-1; Wikipédia 4-0, 3-1
 - placar diferente na matriz da Wikipédia — Austria Viena x Rapid Viena: ogol 2-0; Wikipédia 2-1
 - placar diferente na matriz da Wikipédia — Austria Viena x Salzburger AK: ogol 7-1; Wikipédia 1-0
 - placar diferente na matriz da Wikipédia — Austria Viena x Simmeringer SC: ogol 4-0; Wikipédia 2-2
+- placar diferente na matriz da Wikipédia — Austria Viena x SVS Linz: ogol 3-0; Wikipédia 3-1
 - placar diferente na matriz da Wikipédia — Austria Viena x Wiener AC: ogol 1-1; Wikipédia 2-0
 - placar diferente na matriz da Wikipédia — First Vienna x Austria Viena: ogol 1-1; Wikipédia 0-1
 - placar diferente na matriz da Wikipédia — First Vienna x Kapfenberger SV: ogol 3-1; Wikipédia 1-4
-- placar diferente na matriz da Wikipédia — First Vienna x SVS Linz: ogol 0-1, 4-2; Wikipédia 3-3, 0-1
+- placar diferente na matriz da Wikipédia — First Vienna x LASK: ogol 1-3; Wikipédia 3-3
 - placar diferente na matriz da Wikipédia — First Vienna x Rapid Viena: ogol 2-4; Wikipédia 1-1
 - placar diferente na matriz da Wikipédia — First Vienna x Simmeringer SC: ogol 2-3; Wikipédia 1-1
-- ... e mais 81 pares com placar diferente na matriz da Wikipédia
+- ... e mais 82 pares com placar diferente na matriz da Wikipédia
 
 ### 1962/63
 
-- Admira Wacker x SVS Linz: o ogol não tem o jogo; entra 2-0 pela matriz da Wikipédia, sem data
-- FC Kärnten x SVS Linz: o ogol não tem o jogo; entra 2-3 pela matriz da Wikipédia, sem data
-- Red Bull Salzburg x SVS Linz: o ogol não tem o jogo; entra 1-2 pela matriz da Wikipédia, sem data
-- Austria Viena x SVS Linz: o ogol não tem o jogo; entra 4-2 pela matriz da Wikipédia, sem data
-- First Vienna x SVS Linz: o ogol não tem o jogo; entra 4-1 pela matriz da Wikipédia, sem data
-- Grazer AK x SVS Linz: o ogol não tem o jogo; entra 0-0 pela matriz da Wikipédia, sem data
-- SVS Linz x Admira Wacker: o ogol não tem o jogo; entra 1-0 pela matriz da Wikipédia, sem data
-- SVS Linz x FC Kärnten: o ogol não tem o jogo; entra 0-1 pela matriz da Wikipédia, sem data
-- SVS Linz x Red Bull Salzburg: o ogol não tem o jogo; entra 1-2 pela matriz da Wikipédia, sem data
-- SVS Linz x Austria Viena: o ogol não tem o jogo; entra 1-2 pela matriz da Wikipédia, sem data
-- SVS Linz x First Vienna: o ogol não tem o jogo; entra 0-0 pela matriz da Wikipédia, sem data
-- SVS Linz x Grazer AK: o ogol não tem o jogo; entra 0-0 pela matriz da Wikipédia, sem data
-- SVS Linz x Rapid Viena: o ogol não tem o jogo; entra 0-3 pela matriz da Wikipédia, sem data
-- SVS Linz x SV Schwechat: o ogol não tem o jogo; entra 2-5 pela matriz da Wikipédia, sem data
-- SVS Linz x Simmeringer SC: o ogol não tem o jogo; entra 1-0 pela matriz da Wikipédia, sem data
-- SVS Linz x SVS Linz: o ogol não tem o jogo; entra 3-2 pela matriz da Wikipédia, sem data
-- SVS Linz x SVS Linz: o ogol não tem o jogo; entra 4-2 pela matriz da Wikipédia, sem data
-- SVS Linz x Wacker Viena: o ogol não tem o jogo; entra 1-0 pela matriz da Wikipédia, sem data
-- SVS Linz x Wiener AC: o ogol não tem o jogo; entra 2-1 pela matriz da Wikipédia, sem data
-- SVS Linz x Wiener Sport-Club: o ogol não tem o jogo; entra 3-0 pela matriz da Wikipédia, sem data
-- Rapid Viena x SVS Linz: o ogol não tem o jogo; entra 4-0 pela matriz da Wikipédia, sem data
-- SV Schwechat x SVS Linz: o ogol não tem o jogo; entra 3-1 pela matriz da Wikipédia, sem data
-- Simmeringer SC x SVS Linz: o ogol não tem o jogo; entra 2-1 pela matriz da Wikipédia, sem data
-- Wacker Viena x SVS Linz: o ogol não tem o jogo; entra 4-2 pela matriz da Wikipédia, sem data
-- Wiener AC x SVS Linz: o ogol não tem o jogo; entra 2-1 pela matriz da Wikipédia, sem data
-- Wiener Sport-Club x SVS Linz: o ogol não tem o jogo; entra 3-3 pela matriz da Wikipédia, sem data
-- placar diferente na matriz da Wikipédia — Admira Wacker x SVS Linz: ogol 2-0, 2-0; Wikipédia 4-0, 2-0
-- placar diferente na matriz da Wikipédia — FC Kärnten x SVS Linz: ogol 2-3, 2-3; Wikipédia 1-0, 2-3
-- placar diferente na matriz da Wikipédia — Austria Viena x SVS Linz: ogol 4-2, 4-2; Wikipédia 4-1, 4-2
-- placar diferente na matriz da Wikipédia — First Vienna x SVS Linz: ogol 4-1, 4-1; Wikipédia 0-1, 4-1
-- placar diferente na matriz da Wikipédia — Grazer AK x SVS Linz: ogol 0-0, 0-0; Wikipédia 1-1, 0-0
-- placar diferente na matriz da Wikipédia — SVS Linz x Admira Wacker: ogol 1-0, 1-0; Wikipédia 3-1, 1-0
-- placar diferente na matriz da Wikipédia — SVS Linz x FC Kärnten: ogol 0-1, 0-1; Wikipédia 1-0, 0-1
-- placar diferente na matriz da Wikipédia — SVS Linz x Red Bull Salzburg: ogol 1-2, 1-2; Wikipédia 2-1, 1-2
-- placar diferente na matriz da Wikipédia — SVS Linz x Austria Viena: ogol 1-2, 1-2; Wikipédia 2-0, 1-2
-- placar diferente na matriz da Wikipédia — SVS Linz x First Vienna: ogol 0-0, 0-0; Wikipédia 2-0, 0-0
-- placar diferente na matriz da Wikipédia — SVS Linz x Grazer AK: ogol 0-0, 0-0; Wikipédia 1-0, 0-0
-- placar diferente na matriz da Wikipédia — SVS Linz x Rapid Viena: ogol 0-3, 0-3; Wikipédia 1-0, 0-3
-- placar diferente na matriz da Wikipédia — SVS Linz x SV Schwechat: ogol 2-5, 2-5; Wikipédia 1-0, 2-5
-- placar diferente na matriz da Wikipédia — SVS Linz x Simmeringer SC: ogol 1-0, 1-0; Wikipédia 5-0, 1-0
-- placar diferente na matriz da Wikipédia — SVS Linz x Wacker Viena: ogol 1-0, 1-0; Wikipédia 1-3, 1-0
-- ... e mais 8 pares com placar diferente na matriz da Wikipédia
+- 5 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: First Vienna x Austria Viena, ogol 1963-03-09, RSSSF 1963-03-10)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Red Bull Salzburg', 'Wacker Viena'])
 
 ### 1963/64
 
-- Austria Viena x Wiener Neustadt (1964-05-17): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 0-1 pela matriz
-- SV Schwechat x Simmeringer SC (1964-05-16): fica 0-3 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 3-1 pela matriz
-- Grazer AK x Wiener AC (1964-04-26): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-1 pela matriz
-- Kapfenberger SV x Dornbirn (1964-04-25): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 0-2 pela matriz
-- Admira Wacker x SVS Linz: o ogol não tem o jogo; entra 1-0 pela matriz da Wikipédia, sem data
-- Austria Viena x SVS Linz: o ogol não tem o jogo; entra 3-2 pela matriz da Wikipédia, sem data
-- Dornbirn x SVS Linz: o ogol não tem o jogo; entra 1-1 pela matriz da Wikipédia, sem data
-- First Vienna x SVS Linz: o ogol não tem o jogo; entra 0-0 pela matriz da Wikipédia, sem data
-- Grazer AK x SVS Linz: o ogol não tem o jogo; entra 3-0 pela matriz da Wikipédia, sem data
-- Kapfenberger SV x SVS Linz: o ogol não tem o jogo; entra 1-3 pela matriz da Wikipédia, sem data
-- SVS Linz x Admira Wacker: o ogol não tem o jogo; entra 1-2 pela matriz da Wikipédia, sem data
-- SVS Linz x Austria Viena: o ogol não tem o jogo; entra 3-6 pela matriz da Wikipédia, sem data
-- SVS Linz x Dornbirn: o ogol não tem o jogo; entra 0-0 pela matriz da Wikipédia, sem data
-- SVS Linz x First Vienna: o ogol não tem o jogo; entra 0-3 pela matriz da Wikipédia, sem data
-- SVS Linz x Grazer AK: o ogol não tem o jogo; entra 7-1 pela matriz da Wikipédia, sem data
-- SVS Linz x Kapfenberger SV: o ogol não tem o jogo; entra 2-3 pela matriz da Wikipédia, sem data
-- SVS Linz x Rapid Viena: o ogol não tem o jogo; entra 3-1 pela matriz da Wikipédia, sem data
-- SVS Linz x SV Schwechat: o ogol não tem o jogo; entra 2-4 pela matriz da Wikipédia, sem data
-- SVS Linz x Simmeringer SC: o ogol não tem o jogo; entra 1-0 pela matriz da Wikipédia, sem data
-- SVS Linz x SVS Linz: o ogol não tem o jogo; entra 0-1 pela matriz da Wikipédia, sem data
-- SVS Linz x SVS Linz: o ogol não tem o jogo; entra 2-3 pela matriz da Wikipédia, sem data
-- SVS Linz x Wiener AC: o ogol não tem o jogo; entra 5-6 pela matriz da Wikipédia, sem data
-- SVS Linz x Wiener Neustadt: o ogol não tem o jogo; entra 0-0 pela matriz da Wikipédia, sem data
-- SVS Linz x Wiener Sport-Club: o ogol não tem o jogo; entra 3-3 pela matriz da Wikipédia, sem data
-- Rapid Viena x SVS Linz: o ogol não tem o jogo; entra 4-0 pela matriz da Wikipédia, sem data
-- SV Schwechat x SVS Linz: o ogol não tem o jogo; entra 3-2 pela matriz da Wikipédia, sem data
-- Simmeringer SC x SVS Linz: o ogol não tem o jogo; entra 3-0 pela matriz da Wikipédia, sem data
-- Wiener AC x SVS Linz: o ogol não tem o jogo; entra 2-2 pela matriz da Wikipédia, sem data
-- Wiener Neustadt x SVS Linz: o ogol não tem o jogo; entra 2-1 pela matriz da Wikipédia, sem data
-- Wiener Sport-Club x SVS Linz: o ogol não tem o jogo; entra 1-1 pela matriz da Wikipédia, sem data
+- Austria Viena x 1. Wiener Neustädter SC (1964-05-17): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 0-1
+- SV Schwechat x Simmeringer SC (1964-05-16): fica 0-3 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 3-1
+- First Vienna x SVS Linz (1964-04-19): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 0-0
+- LASK x Kapfenberger SV (1964-04-18): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 1-3
+- Grazer AK x Wiener AC (1964-04-26): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 1-1
+- Kapfenberger SV x Dornbirn (1964-04-25): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 0-2
+- 3 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: SV Schwechat x Rapid Viena, ogol 1963-11-19, RSSSF 1963-11-16)
 - placar diferente na matriz da Wikipédia — Admira Wacker x Austria Viena: ogol 0-2; Wikipédia 1-2
 - placar diferente na matriz da Wikipédia — Admira Wacker x Dornbirn: ogol 5-3; Wikipédia 4-2
 - placar diferente na matriz da Wikipédia — Admira Wacker x First Vienna: ogol 3-3; Wikipédia 0-5
 - placar diferente na matriz da Wikipédia — Admira Wacker x Grazer AK: ogol 3-3; Wikipédia 2-1
-- placar diferente na matriz da Wikipédia — Admira Wacker x SVS Linz: ogol 1-0, 1-0; Wikipédia 1-2, 1-0
+- placar diferente na matriz da Wikipédia — Admira Wacker x LASK: ogol 2-4; Wikipédia 1-2
 - placar diferente na matriz da Wikipédia — Admira Wacker x Simmeringer SC: ogol 3-0; Wikipédia 2-1
-- placar diferente na matriz da Wikipédia — Admira Wacker x Wiener Neustadt: ogol 1-3; Wikipédia 0-0
+- placar diferente na matriz da Wikipédia — Admira Wacker x 1. Wiener Neustädter SC: ogol 1-3; Wikipédia 0-0
 - placar diferente na matriz da Wikipédia — Admira Wacker x Wiener Sport-Club: ogol 2-3; Wikipédia 7-1
 - placar diferente na matriz da Wikipédia — Austria Viena x Admira Wacker: ogol 2-1; Wikipédia 2-0
 - placar diferente na matriz da Wikipédia — Austria Viena x First Vienna: ogol 2-0; Wikipédia 2-1
 - placar diferente na matriz da Wikipédia — Austria Viena x Grazer AK: ogol 1-2; Wikipédia 0-2
-- placar diferente na matriz da Wikipédia — Austria Viena x SVS Linz: ogol 3-2, 6-3; Wikipédia 4-1, 3-2
 - placar diferente na matriz da Wikipédia — Austria Viena x Rapid Viena: ogol 3-2; Wikipédia 2-2
 - placar diferente na matriz da Wikipédia — Austria Viena x Simmeringer SC: ogol 2-0; Wikipédia 2-3
+- placar diferente na matriz da Wikipédia — Austria Viena x SVS Linz: ogol 6-3; Wikipédia 3-2
 - placar diferente na matriz da Wikipédia — Austria Viena x Wiener AC: ogol 2-1; Wikipédia 0-1
-- ... e mais 78 pares com placar diferente na matriz da Wikipédia
+- ... e mais 79 pares com placar diferente na matriz da Wikipédia
 
 ### 1964/65
 
-- Admira Wacker x Kapfenberger SV (1965-04-30): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 2-2 pela matriz
+- Admira Wacker x Kapfenberger SV (1965-04-30): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 2-2
+- Wacker Viena x 1. Wiener Neustädter SC (1965-06-20): fica 0-3 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 0-0
 - placar diferente na matriz da Wikipédia — Admira Wacker x Grazer AK: ogol 2-0; Wikipédia 0-1
 - placar diferente na matriz da Wikipédia — Admira Wacker x Kapfenberger SV: ogol 3-0; Wikipédia 2-2
 - placar diferente na matriz da Wikipédia — Admira Wacker x Rapid Viena: ogol 1-1; Wikipédia 2-0
@@ -773,11 +683,11 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 - placar diferente na matriz da Wikipédia — First Vienna x Rapid Viena: ogol 1-3; Wikipédia 1-4
 - placar diferente na matriz da Wikipédia — First Vienna x SV Schwechat: ogol 3-1; Wikipédia 5-1
 - placar diferente na matriz da Wikipédia — First Vienna x Wacker Innsbruck: ogol 0-1; Wikipédia 1-3
-- ... e mais 56 pares com placar diferente na matriz da Wikipédia
+- ... e mais 67 pares com placar diferente na matriz da Wikipédia
 
 ### 1965/66
 
-- Red Bull Salzburg x Grazer AK (1965-08-21): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 0-0 pela matriz
+- Red Bull Salzburg x Grazer AK (1965-08-21): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 0-0
 - placar diferente na matriz da Wikipédia — Admira Wacker x FC Kärnten: ogol 2-0; Wikipédia 3-1
 - placar diferente na matriz da Wikipédia — Admira Wacker x Grazer AK: ogol 1-0; Wikipédia 0-1
 - placar diferente na matriz da Wikipédia — Admira Wacker x Kapfenberger SV: ogol 5-2; Wikipédia 0-0
@@ -788,7 +698,7 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 - placar diferente na matriz da Wikipédia — FC Kärnten x Red Bull Salzburg: ogol 4-1; Wikipédia 0-0
 - placar diferente na matriz da Wikipédia — FC Kärnten x Grazer AK: ogol 1-1; Wikipédia 2-0
 - placar diferente na matriz da Wikipédia — FC Kärnten x SV Schwechat: ogol 0-0; Wikipédia 0-1
-- placar diferente na matriz da Wikipédia — FC Kärnten x Wiener Neustadt: ogol 2-1; Wikipédia 1-1
+- placar diferente na matriz da Wikipédia — FC Kärnten x 1. Wiener Neustädter SC: ogol 2-1; Wikipédia 1-1
 - placar diferente na matriz da Wikipédia — FC Kärnten x Wiener Sport-Club: ogol 2-2; Wikipédia 1-0
 - placar diferente na matriz da Wikipédia — Red Bull Salzburg x FC Kärnten: ogol 0-0; Wikipédia 1-4
 - placar diferente na matriz da Wikipédia — Red Bull Salzburg x Grazer AK: ogol 3-0; Wikipédia 0-0
@@ -797,9 +707,9 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1966/67
 
-- Wiener Sport-Club x Sturm Graz (1967-04-01): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 2-2 pela matriz
-- Rapid Viena x LASK (1967-04-29): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 0-4 pela matriz
-- FC Kärnten x Wacker Viena (1967-05-21): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 0-0 pela matriz
+- Wiener Sport-Club x Sturm Graz (1967-04-01): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 2-2
+- Rapid Viena x LASK (1967-04-29): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 0-4
+- FC Kärnten x Wacker Viena (1967-05-21): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 0-0
 - Kapfenberger SV x Schwarz-Weiß Bregenz (1967-02-26): fica 1-1 pela matriz da Wikipédia; o ogol dá 3-0, que fecha pior com as tabelas
 - Schwarz-Weiß Bregenz x Kapfenberger SV (1967-05-20): fica 0-1 pela matriz da Wikipédia; o ogol dá 1-1, que fecha pior com as tabelas
 - placar diferente na matriz da Wikipédia — Admira Wacker x First Vienna: ogol 0-1; Wikipédia 1-1
@@ -821,11 +731,12 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1967/68
 
-- Admira Wacker x Radenthein (1968-02-24): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 2-2 pela matriz
-- Austria Viena x Rapid Viena (1967-09-02): fica 0-3 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 2-1 pela matriz
-- First Vienna x LASK (1967-09-09): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-3 pela matriz
-- Schwarz-Weiß Bregenz x Admira Wacker (1967-11-11): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 3-3 pela matriz
-- Admira Wacker x Grazer AK (1967-11-18): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 0-1 pela matriz
+- Admira Wacker x Radenthein (1968-02-24): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 2-2
+- Austria Viena x Rapid Viena (1967-09-02): fica 0-3 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 2-1
+- First Vienna x LASK (1967-09-09): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 1-3
+- Schwarz-Weiß Bregenz x Admira Wacker (1967-11-11): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 3-3
+- Admira Wacker x Grazer AK (1967-11-18): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 0-1
+- 74 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Wacker Innsbruck x FC Kärnten, ogol 1967-08-19, RSSSF 1967-08-20)
 - placar diferente na matriz da Wikipédia — Admira Wacker x FC Kärnten: ogol 1-2; Wikipédia 1-3
 - placar diferente na matriz da Wikipédia — Admira Wacker x Red Bull Salzburg: ogol 1-1; Wikipédia 2-4
 - placar diferente na matriz da Wikipédia — Admira Wacker x Austria Viena: ogol 1-1; Wikipédia 1-2
@@ -845,9 +756,9 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1968/69
 
-- Rapid Viena x Wiener Sport-Club (1968-10-05): fica 0-3 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 2-2 pela matriz
-- FC Kärnten x Admira Wacker (1968-10-20): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-4 pela matriz
-- SC Eisenstadt x Schwarz-Weiß Bregenz (1969-05-03): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-2 pela matriz
+- FC Kärnten x Admira Wacker (1968-10-20): fica 3-0 (3-1 em campo; o Admira fez 3 substituições, só 2 eram permitidas, e a federação deu 3-0 (RSSSF, oost69))
+- Rapid Viena x Wiener Sport-Club (1968-10-05): fica 0-3 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 2-2
+- SC Eisenstadt x Schwarz-Weiß Bregenz (1969-05-03): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 1-2
 - placar diferente na matriz da Wikipédia — Admira Wacker x FC Kärnten: ogol 4-1; Wikipédia 0-3
 - placar diferente na matriz da Wikipédia — Admira Wacker x Red Bull Salzburg: ogol 0-0; Wikipédia 0-2
 - placar diferente na matriz da Wikipédia — Admira Wacker x SC Eisenstadt: ogol 1-1; Wikipédia 2-2
@@ -867,11 +778,11 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1969/70
 
-- Wiener Sport-Club x Red Bull Salzburg (1969-08-23): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-1 pela matriz
-- Austria Viena x Red Bull Salzburg (1969-09-06): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-1 pela matriz
-- FC Kärnten x Wacker Innsbruck (1970-04-25): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-2 pela matriz
-- VÖEST Linz x Wacker Innsbruck (1970-05-10): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 0-5 pela matriz
-- LASK x WSG Tirol (1970-05-16): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-1 pela matriz
+- Wiener Sport-Club x Red Bull Salzburg (1969-08-23): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 1-1
+- Austria Viena x Red Bull Salzburg (1969-09-06): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 1-1
+- FC Kärnten x Wacker Innsbruck (1970-04-25): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 1-2
+- VÖEST Linz x Wacker Innsbruck (1970-05-10): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 0-5
+- LASK x WSG Tirol (1970-05-16): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 1-1
 - placar diferente na matriz da Wikipédia — Admira Wacker x FC Kärnten: ogol 1-1; Wikipédia 2-3
 - placar diferente na matriz da Wikipédia — Admira Wacker x Red Bull Salzburg: ogol 2-1; Wikipédia 0-4
 - placar diferente na matriz da Wikipédia — Admira Wacker x First Vienna: ogol 1-1; Wikipédia 1-2
@@ -888,13 +799,15 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 - placar diferente na matriz da Wikipédia — FC Kärnten x Wacker Innsbruck: ogol 3-0; Wikipédia 1-2
 - placar diferente na matriz da Wikipédia — FC Kärnten x Wacker Viena: ogol 0-0; Wikipédia 1-1
 - ... e mais 111 pares com placar diferente na matriz da Wikipédia
+- artilheiro Kaltenbrunner: Wiener Sport-Club em vez de Rapid Viena (a lista da Wikipédia alemã e o artigo dele dão o Sport-Club em 1969/70; a RSSSF dá o Rapid, onde ele jogou até 1969 (AUT1-005))
 
 ### 1970/71
 
-- Wiener Sport-Club x Wacker Innsbruck (1970-09-05): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 2-3 pela matriz
-- LASK x WSG Tirol (1971-04-30): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-1 pela matriz
-- LASK x Red Bull Salzburg (1970-11-14): fica 0-3 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 0-0 pela matriz
-- Wacker Viena x Grazer AK (1970-11-15): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 0-1 pela matriz
+- Wiener Sport-Club x Wacker Innsbruck (1970-09-05): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 2-3
+- LASK x WSG Tirol (1971-04-30): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 1-1
+- LASK x Red Bull Salzburg (1970-11-14): fica 0-3 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 0-0
+- Wacker Viena x Grazer AK (1970-11-15): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 0-1
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Wacker Innsbruck x Sturm Graz, ogol 1971-04-28, RSSSF 1971-02-28)
 - placar diferente na matriz da Wikipédia — Admira Wacker x Red Bull Salzburg: ogol 2-1; Wikipédia 4-0
 - placar diferente na matriz da Wikipédia — Admira Wacker x Grazer AK: ogol 2-2; Wikipédia 0-1
 - placar diferente na matriz da Wikipédia — Admira Wacker x Radenthein: ogol 4-3; Wikipédia 1-3
@@ -914,10 +827,10 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1971/72
 
-- LASK x DSV Leoben (1971-10-30): fica 0-3 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-1 pela matriz
-- VÖEST Linz x Rapid Viena (1971-11-06): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 0-3 pela matriz
-- Rapid Viena x VÖEST Linz (1972-05-31): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 0-3 pela matriz
-- Simmeringer SC x LASK (1971-12-14): fica 0-3 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-1 pela matriz
+- Simmeringer SC x LASK (1971-12-14): fica 0-3 (interrompido aos 70' com 0-2; a federação deu 0-3 (RSSSF, oost72))
+- LASK x DSV Leoben (1971-10-30): fica 0-3 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 1-1
+- VÖEST Linz x Rapid Viena (1971-11-06): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 0-3
+- Rapid Viena x VÖEST Linz (1972-05-31): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 0-3
 - placar diferente na matriz da Wikipédia — Admira Wacker x Austria Viena: ogol 0-1; Wikipédia 0-2
 - placar diferente na matriz da Wikipédia — Admira Wacker x Bischofshofen: ogol 1-0; Wikipédia 0-1
 - placar diferente na matriz da Wikipédia — Admira Wacker x Grazer AK: ogol 1-1; Wikipédia 0-0
@@ -937,10 +850,11 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1972/73
 
-- SC Eisenstadt x DSV Leoben (1972-08-18): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-1 pela matriz
-- VÖEST Linz x FC Kärnten (1972-10-18): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 0-2 pela matriz
-- Austria Viena x DSV Leoben (1973-06-16): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-2 pela matriz
-- Wiener Sport-Club x SC Eisenstadt (1972-11-12): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-4 pela matriz
+- SC Eisenstadt x DSV Leoben (1972-08-18): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 1-1
+- VÖEST Linz x FC Kärnten (1972-10-18): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 0-2
+- Austria Viena x DSV Leoben (1973-06-16): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 1-2
+- Wiener Sport-Club x SC Eisenstadt (1972-11-12): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 1-4
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Admira Wacker x First Vienna, ogol 1973-07-07, RSSSF 1973-06-07)
 - placar diferente na matriz da Wikipédia — Admira Wacker x Austria Viena: ogol 2-1; Wikipédia 1-0
 - placar diferente na matriz da Wikipédia — Admira Wacker x DSV Leoben: ogol 7-3; Wikipédia 0-2
 - placar diferente na matriz da Wikipédia — Admira Wacker x First Vienna: ogol 1-2; Wikipédia 1-1
@@ -960,14 +874,14 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1973/74
 
-- Simmeringer SC x Red Bull Salzburg (1973-08-25): fica 0-3 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-0 pela matriz
-- LASK x VÖEST Linz (1974-03-09): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 0-2 pela matriz
-- Admira Wacker x SC Eisenstadt (1974-04-06): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 0-0 pela matriz
-- Admira Wacker x FC Kärnten (1974-04-13): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-2 pela matriz
-- Wacker Innsbruck x Grazer AK (1973-09-29): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 0-2 pela matriz
-- Schwarz-Weiß Bregenz x Sturm Graz (1973-10-06): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-3 pela matriz
-- Red Bull Salzburg x Admira Wacker (1973-10-17): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-1 pela matriz
-- Red Bull Salzburg x Rapid Viena (1974-05-25): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-3 pela matriz
+- Simmeringer SC x Red Bull Salzburg (1973-08-25): fica 0-3 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 1-0
+- LASK x VÖEST Linz (1974-03-09): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 0-2
+- Admira Wacker x SC Eisenstadt (1974-04-06): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 0-0
+- Admira Wacker x FC Kärnten (1974-04-13): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 1-2
+- Wacker Innsbruck x Grazer AK (1973-09-29): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 0-2
+- Schwarz-Weiß Bregenz x Sturm Graz (1973-10-06): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 1-3
+- Red Bull Salzburg x Admira Wacker (1973-10-17): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 1-1
+- Red Bull Salzburg x Rapid Viena (1974-05-25): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 1-3
 - placar diferente na matriz da Wikipédia — Admira Wacker x FC Kärnten: ogol 3-0; Wikipédia 1-2
 - placar diferente na matriz da Wikipédia — Admira Wacker x Red Bull Salzburg: ogol 1-1; Wikipédia 0-3
 - placar diferente na matriz da Wikipédia — Admira Wacker x Austria Viena: ogol 0-0; Wikipédia 3-2
@@ -991,7 +905,7 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1975/76
 
-- sem ocorrências
+- 5 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Admira Wacker x Red Bull Salzburg, ogol 1976-05-18, RSSSF 1976-05-15)
 
 ### 1976/77
 
@@ -999,10 +913,11 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1977/78
 
-- sem ocorrências
+- 8 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Grazer AK x LASK, ogol 1977-11-05, RSSSF 1977-10-22)
 
 ### 1978/79
 
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Austria Viena x Rapid Viena, ogol 1978-10-22, RSSSF 1978-10-21)
 - tabela da RSSSF x jogos — Wiener Sport-Club tabela [36, 15, 11, 6, 71, 54, 41] jogos [36, 15, 11, 10, 71, 54, 41] (a tabela da Wikipédia fecha com os jogos)
 
 ### 1979/80
@@ -1012,6 +927,7 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 ### 1980/81
 
 - a tabela da Wikipédia e a da RSSSF dão 46-49 ao Wiener Sport-Club, mas a soma da tabela da Wikipédia não fecha (509 gols pró, 489 contra): pelos jogos são 69 gols sofridos (erro de digitação das fontes)
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Admira Wacker x Austria Viena, ogol 1980-08-28, RSSSF 1980-08-16)
 - placar diferente na matriz da Wikipédia — Austria Viena x Sturm Graz: ogol 1-2, 5-2; Wikipédia 1-2, 3-1
 - placar diferente na matriz da Wikipédia — Austria Viena x Rapid Viena: ogol 0-0, 3-1; Wikipédia 3-1, 2-0
 - placar diferente na matriz da Wikipédia — Austria Viena x Admira Wacker: ogol 1-0, 2-0; Wikipédia 2-0, 3-2
@@ -1037,11 +953,11 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1982/83
 
-- sem ocorrências
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Austria Viena x Wacker Innsbruck, ogol 1982-08-22, RSSSF 1982-08-21)
 
 ### 1983/84
 
-- sem ocorrências
+- rebaixados (Neusiedl am See, St. Veit, Union Wels) diferentes da marca da Wikipédia (Neusiedl am See, Union Wels)
 
 ### 1984/85
 
@@ -1049,8 +965,8 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1985/86
 
-- Rapid Viena x Sturm Graz (1985-11-02): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 2-2 pela matriz
-- Admira Wacker x Sturm Graz (1985-11-30): fica 3-0 (W.O., ogol), que fecha os resultados com as tabelas; placar de campo 1-2 pela matriz
+- Rapid Viena x Sturm Graz (1985-11-02): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 2-2
+- Admira Wacker x Sturm Graz (1985-11-30): fica 3-0 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 1-2
 - placar diferente na matriz da Wikipédia — Admira Wacker x FC Kärnten: ogol 2-1, 4-0; Wikipédia 0-0, 2-1
 - placar diferente na matriz da Wikipédia — Admira Wacker x Austria Viena: ogol 0-1, 2-2; Wikipédia 0-1, 1-6
 - placar diferente na matriz da Wikipédia — Admira Wacker x LASK: ogol 2-2, 5-1; Wikipédia 1-2, 1-1
@@ -1070,22 +986,22 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1986/87
 
+- placar diferente na matriz da Wikipédia — Admira Wacker x LASK: ogol 2-1, 4-1; Wikipédia 4-1, 1-2
+- placar diferente na matriz da Wikipédia — Admira Wacker x Rapid Viena: ogol 0-1, 0-3; Wikipédia 0-3, 1-2
+- placar diferente na matriz da Wikipédia — Admira Wacker x Sturm Graz: ogol 2-1, 5-2; Wikipédia 5-2, 0-1
+- placar diferente na matriz da Wikipédia — Admira Wacker x Wacker Innsbruck: ogol 2-0, 5-2; Wikipédia 2-0, 2-2
+- placar diferente na matriz da Wikipédia — Admira Wacker x VÖEST Linz: ogol 2-2, 2-2; Wikipédia 2-2, 0-1
 - placar diferente na matriz da Wikipédia — FC Kärnten x SC Eisenstadt: ogol 0-0; Wikipédia 0-0, 0-1
 - placar diferente na matriz da Wikipédia — FC Kärnten x First Vienna: ogol 1-2; Wikipédia 1-2, 1-1
 - placar diferente na matriz da Wikipédia — FC Kärnten x Grazer AK: ogol 1-3; Wikipédia 1-3, 2-1
+- placar diferente na matriz da Wikipédia — Austria Viena x Admira Wacker: ogol 2-0, 3-1; Wikipédia 2-0, 1-1
 - placar diferente na matriz da Wikipédia — Austria Viena x Rapid Viena: ogol 0-2, 1-1; Wikipédia 1-1, 3-1
-- placar diferente na matriz da Wikipédia — Austria Viena x Swarovski Tirol: ogol 1-2, 5-0; Wikipédia 1-2, 5-1
+- placar diferente na matriz da Wikipédia — Austria Viena x Wacker Innsbruck: ogol 1-2, 5-0; Wikipédia 1-2, 5-1
 - placar diferente na matriz da Wikipédia — Austria Viena x VÖEST Linz: ogol 3-0, 5-1; Wikipédia 3-0, 0-1
 - placar diferente na matriz da Wikipédia — SC Eisenstadt x FC Kärnten: ogol 2-0; Wikipédia 2-0, 0-1
 - placar diferente na matriz da Wikipédia — SC Eisenstadt x First Vienna: ogol 2-0; Wikipédia 2-0, 2-3
 - placar diferente na matriz da Wikipédia — SC Eisenstadt x Grazer AK: ogol 2-1; Wikipédia 2-1, 1-1
-- placar diferente na matriz da Wikipédia — First Vienna x FC Kärnten: ogol 3-1; Wikipédia 3-1, 5-0
-- placar diferente na matriz da Wikipédia — First Vienna x SC Eisenstadt: ogol 1-4; Wikipédia 1-4, 2-2
-- placar diferente na matriz da Wikipédia — First Vienna x Grazer AK: ogol 1-0; Wikipédia 1-0, 2-2
-- placar diferente na matriz da Wikipédia — Grazer AK x FC Kärnten: ogol 5-1; Wikipédia 5-1, 4-0
-- placar diferente na matriz da Wikipédia — Grazer AK x SC Eisenstadt: ogol 4-2; Wikipédia 4-2, 1-0
-- placar diferente na matriz da Wikipédia — Grazer AK x First Vienna: ogol 0-0; Wikipédia 0-0, 1-0
-- ... e mais 25 pares com placar diferente na matriz da Wikipédia
+- ... e mais 34 pares com placar diferente na matriz da Wikipédia
 
 ### 1987/88
 
@@ -1113,14 +1029,14 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 - placar diferente na matriz da Wikipédia — LASK x Vorwärts Steyr: ogol 1-3; Wikipédia 1-3, 3-0
 - placar diferente na matriz da Wikipédia — Sturm Graz x FC Kärnten: ogol 0-0; Wikipédia 0-0, 2-0
 - placar diferente na matriz da Wikipédia — Sturm Graz x LASK: ogol 2-3; Wikipédia 2-3, 5-1
-- placar diferente na matriz da Wikipédia — Swarovski Tirol x FC Kärnten: ogol 5-1; Wikipédia 3-1
+- placar diferente na matriz da Wikipédia — Wacker Innsbruck x FC Kärnten: ogol 5-1; Wikipédia 3-1
 - placar diferente na matriz da Wikipédia — Vorwärts Steyr x FC Kärnten: ogol 2-0; Wikipédia 2-0, 3-2
 - placar diferente na matriz da Wikipédia — Vorwärts Steyr x LASK: ogol 1-0; Wikipédia 1-0, 1-1
 - placar diferente na matriz da Wikipédia — Vorwärts Steyr x Sturm Graz: ogol 0-0; Wikipédia 0-0, 3-2
-- campeão diferente na lista de campeões da RSSSF: FC Tirol Innsbruck (classificação: Swarovski Tirol)
 
 ### 1989/90
 
+- 5 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Admira Wacker x Red Bull Salzburg, ogol 1989-12-02, RSSSF 1989-12-12)
 - placar diferente na matriz da Wikipédia — Grazer AK x Kremser SC: ogol 0-1; Wikipédia 0-1, 4-0
 - placar diferente na matriz da Wikipédia — Grazer AK x Vorwärts Steyr: ogol 2-0; Wikipédia 2-0, 3-0
 - placar diferente na matriz da Wikipédia — Kremser SC x Grazer AK: ogol 2-1; Wikipédia 2-1, 2-0
@@ -1132,7 +1048,6 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 - placar diferente na matriz da Wikipédia — Wiener Sport-Club x Grazer AK: ogol 2-4; Wikipédia 2-4, 6-0
 - placar diferente na matriz da Wikipédia — Wiener Sport-Club x Kremser SC: ogol 0-2; Wikipédia 0-2, 1-1
 - placar diferente na matriz da Wikipédia — Wiener Sport-Club x Vorwärts Steyr: ogol 1-4; Wikipédia 1-4, 1-2
-- campeão diferente na lista de campeões da RSSSF: FC Tirol Innsbruck (classificação: Swarovski Tirol)
 
 ### 1990/91
 
@@ -1145,13 +1060,14 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 - placar diferente na matriz da Wikipédia — Kremser SC x Wiener Sport-Club: ogol 0-1; Wikipédia 0-1, 4-0
 - placar diferente na matriz da Wikipédia — St. Pölten x First Vienna: ogol 2-5; Wikipédia 2-5, 3-1
 - placar diferente na matriz da Wikipédia — St. Pölten x Wiener Sport-Club: ogol 0-2; Wikipédia 0-2, 1-0
-- placar diferente na matriz da Wikipédia — Swarovski Tirol x Vorwärts Steyr: ogol 2-2, 3-3; Wikipédia 2-2, 3-2
+- placar diferente na matriz da Wikipédia — Wacker Innsbruck x Vorwärts Steyr: ogol 2-2, 3-3; Wikipédia 2-2, 3-2
 - placar diferente na matriz da Wikipédia — Wiener Sport-Club x First Vienna: ogol 2-0; Wikipédia 2-0, 2-1
 - placar diferente na matriz da Wikipédia — Wiener Sport-Club x Kremser SC: ogol 2-0; Wikipédia 2-0, 2-2
 - placar diferente na matriz da Wikipédia — Wiener Sport-Club x St. Pölten: ogol 2-0; Wikipédia 2-0, 1-3
 
 ### 1991/92
 
+- 5 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Austria Viena x VÖEST Linz, ogol 1991-09-22, RSSSF 1991-09-21)
 - placar diferente na matriz da Wikipédia — DSV Leoben x First Vienna: ogol 0-0; Wikipédia 0-0, 3-2
 - placar diferente na matriz da Wikipédia — DSV Leoben x Sturm Graz: ogol 1-0; Wikipédia 1-0, 0-2
 - placar diferente na matriz da Wikipédia — First Vienna x DSV Leoben: ogol 0-0; Wikipédia 0-0, 0-1
@@ -1180,26 +1096,28 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1993/94
 
-- sem ocorrências
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Austria Viena x Red Bull Salzburg, ogol 1994-03-05, RSSSF 1994-03-06)
 
 ### 1994/95
 
-- sem ocorrências
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: VfB Mödling x Wacker Innsbruck, ogol 1994-08-21, RSSSF 1994-08-20)
 
 ### 1995/96
 
+- nota de W.O. da RSSSF sem um jogo do ogol: ['Red Bull Salzburg'] x ['LASK'] [[3-0 awarded May 2, since LASK made 4 substitutions; originally 3-1]]
 - placar diferente na matriz da Wikipédia — Sturm Graz x Red Bull Salzburg: ogol 0-2, 2-1; Wikipédia 2-1, 2-1
 
 ### 1996/97
 
-- sem ocorrências
+- 24 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Rapid Viena x Austria Viena, ogol 1996-08-11, RSSSF 1996-08-10)
 
 ### 1997/98
 
-- sem ocorrências
+- 29 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Red Bull Salzburg x Rapid Viena, ogol 1997-07-27, RSSSF 1997-07-26)
 
 ### 1998/99
 
+- 2 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: LASK x Sturm Graz, ogol 1998-11-15, RSSSF 1998-11-14)
 - tabela da RSSSF x jogos — Austria Lustenau tabela [36, 4, 11, 21, 24, 61, 22] jogos [36, 4, 11, 21, 24, 61, 23] (a tabela da Wikipédia fecha com os jogos)
 
 ### 1999/00
@@ -1208,6 +1126,7 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 2000/01
 
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Rapid Viena x Wacker Innsbruck, ogol 2000-11-19, RSSSF 2000-11-18)
 - tabela da RSSSF x jogos — Austria Viena tabela [36, 14, 8, 13, 47, 43, 50] jogos [36, 14, 8, 14, 47, 43, 50] (a tabela da Wikipédia fecha com os jogos)
 
 ### 2001/02
@@ -1224,14 +1143,15 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 2004/05
 
-- sem ocorrências
+- 5 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Pasching x Rapid Viena, ogol 2004-08-28, RSSSF 2004-08-29)
 
 ### 2005/06
 
-- sem ocorrências
+- 7 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Pasching x Sturm Graz, ogol 2005-07-30, RSSSF 2005-07-31)
 
 ### 2006/07
 
+- 4 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Rheindorf Altach x Grazer AK, ogol 2007-04-14, RSSSF 2007-08-14)
 - placar diferente na ESPN — Pasching x Austria Viena (2006-07-22): 2-0, ESPN 1-0
 - placar diferente na ESPN — Grazer AK x Mattersburg (2006-07-22): 0-2, ESPN 0-1
 - placar diferente na ESPN — Rapid Viena x Sturm Graz (2006-07-23): 4-1, ESPN 3-1
@@ -1257,33 +1177,39 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 - placar diferente na ESPN — Rheindorf Altach x Rapid Viena (2007-05-05): 2-1, ESPN 1-1
 - placar diferente na ESPN — Rapid Viena x Austria Viena (2007-05-08): 3-0, ESPN 2-0
 - tabela da Wikipédia x jogos — Red Bull Salzburg tabela [36, 22, 9, 5, 70, 23, 75] jogos [36, 22, 9, 5, 72, 25, 75] (a tabela da RSSSF fecha com os jogos)
+- Pasching não está na temporada seguinte, mas não caiu: vendeu a licença, e o Austria Kärnten jogou 2007/08 no lugar dele (RSSSF, oost07)
 
 ### 2007/08
 
+- 2 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Mattersburg x Red Bull Salzburg, ogol 2007-09-02, RSSSF 2007-09-01)
 - placar diferente na matriz da Wikipédia — SV Ried x Rheindorf Altach: ogol 3-0, 3-1; Wikipédia 3-1, 3-1
 
 ### 2008/09
 
-- sem ocorrências
+- 6 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Sturm Graz x Rapid Viena, ogol 2008-07-08, RSSSF 2008-07-09)
 
 ### 2009/10
 
-- placar diferente na matriz da Wikipédia — Red Bull Salzburg x Wiener Neustadt: ogol 1-1, 3-2, 4-2; Wikipédia 1-1, 4-2
-- placar diferente na matriz da Wikipédia — Wiener Neustadt x Red Bull Salzburg: ogol 1-1; Wikipédia 1-1, 2-3
+- placar diferente na matriz da Wikipédia — Red Bull Salzburg x SC Wiener Neustadt: ogol 1-1, 3-2, 4-2; Wikipédia 1-1, 4-2
+- placar diferente na matriz da Wikipédia — SC Wiener Neustadt x Red Bull Salzburg: ogol 1-1; Wikipédia 1-1, 2-3
 
 ### 2010/11
 
 - Rapid Viena x Austria Viena (2011-05-22): DA no ogol; fica 0-3 pela matriz da Wikipédia
+- nota de W.O. da RSSSF sem um jogo do ogol: [] x [] [[awarded 0-3]]
+- 2 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Rapid Viena x Mattersburg, ogol 2010-08-22, RSSSF 2010-04-20)
 - placar diferente na ESPN — Kapfenberger SV x Mattersburg (2011-05-22): 2-1, ESPN 1-1
 
 ### 2011/12
 
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Sturm Graz x Admira Wacker, ogol 2011-11-27, RSSSF 2011-10-26)
 - placar diferente na matriz da Wikipédia — SV Ried x Mattersburg: ogol 2-0, 2-0; Wikipédia 1-0, 2-0
 - placar diferente na ESPN — Wacker Innsbruck (2002) x Admira Wacker (2011-08-20): 2-2, ESPN 1-0
 
 ### 2012/13
 
 - Wacker Innsbruck (2002) x Sturm Graz (2012-11-24): fica 0-3 (interrompido aos 90+1' com 0-1; a federação deu 0-3 ao Sturm (RSSSF, oost2013; a matriz da Wikipédia dá 0-1))
+- 4 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: SV Ried x Red Bull Salzburg, ogol 2012-11-25, RSSSF 2012-11-24)
 - placar diferente na matriz da Wikipédia — Wacker Innsbruck (2002) x Sturm Graz: ogol 0-3, 2-1; Wikipédia 0-1, 2-1
 - artilheiro sem um clube só na lista da RSSSF: Hosiner (Admira and Austria Wien)
 
@@ -1313,13 +1239,13 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 2019/20
 
+- 3 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Mattersburg x Admira Wacker, ogol 2020-06-27, RSSSF 2020-12-08)
 - placar diferente na matriz da Wikipédia — WSG Tirol x Mattersburg: ogol 1-1, 1-3; Wikipédia 0-1, 1-3
-- tabela da RSSSF x jogos — Red Bull Salzburg tabela [22, 17, 3, 2, 50, 20, 54] jogos [22, 14, 6, 2, 74, 26, 48] (a tabela da Wikipédia fecha com os jogos)
-- tabela da RSSSF x jogos — LASK tabela [22, 14, 6, 2, 74, 26, 48] jogos [22, 17, 3, 2, 50, 20, 42] (a tabela da Wikipédia fecha com os jogos)
+- tabela da RSSSF x jogos — LASK tabela [22, 17, 3, 2, 50, 20, 54] jogos [22, 17, 3, 2, 50, 20, 42] (a tabela da Wikipédia fecha com os jogos)
 
 ### 2020/21
 
-- sem ocorrências
+- 4 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Hartberg x SV Ried, ogol 2021-05-08, RSSSF 2021-02-20)
 
 ### 2021/22
 
@@ -1343,7 +1269,7 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ## Identidade dos clubes
 
-- Cadastro em `coleta/comum-europa/clubes_aut.py`, pela linhagem do clube (o alvo do link da Wikipédia, seguindo os redirecionamentos). Exceções: o artigo do Admira Wacker cobre também o SC Wacker Wien (até a fusão de 1971) e o VfB Mödling (até a de 1997), que jogaram contra o Admira: nele vale o nome visível (Wacker Viena e VfB Mödling separados; o título de 1946/47 é do Wacker Viena); e o link "SV Austria Salzburg" (o clube refundado em 2005, que nunca jogou a 1ª divisão) nas temporadas antigas é o Austria Salzburg de antes de 2005, o mesmo clube do Red Bull Salzburg. Wacker Innsbruck, Swarovski Tirol, Tirol Innsbruck e o Wacker Innsbruck de 2002 ficam separados, como os links. Rapid Viena, First Vienna e Admira Wacker têm o mesmo nome do ger-1.
+- Cadastro em `coleta/comum-europa/clubes_aut.py`, pela linhagem do clube (o alvo do link da Wikipédia, seguindo os redirecionamentos). Exceções: o artigo do Admira Wacker cobre também o SC Wacker Wien (até a fusão de 1971) e o VfB Mödling (até a de 1997), que jogaram contra o Admira: nele vale o nome visível (Wacker Viena e VfB Mödling separados; o título de 1946/47 é do Wacker Viena); e o link "SV Austria Salzburg" (o clube refundado em 2005, que nunca jogou a 1ª divisão) nas temporadas antigas é o Austria Salzburg de antes de 2005, o mesmo clube do Red Bull Salzburg. Pela decisão D-29 h do Guilherme (04/12/2026), Wacker Innsbruck, Swarovski Tirol e Tirol Innsbruck são um clube só (a mesma vaga), e o Wacker Innsbruck de 2002 fica à parte; o 1. Wiener Neustädter SC (1908) e o SC Wiener Neustadt (2008) ficam separados. Rapid Viena, First Vienna e Admira Wacker têm o mesmo nome do ger-1.
 - Clubes que o ogol junta num código e a Wikipédia separa (Innsbruck, Klagenfurt, Linz, Nicholson/FC Wien, Reichsbahn/Ostbahn, Radenthein): fica o membro da família que está nas tabelas da temporada.
 - Os nomes de cada fonte, com as temporadas, estão em `nomes_fonte` do `clubes.csv`.
 
@@ -1351,4 +1277,4 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 - **Autores dos gols e cartões** antes da cobertura da ESPN.
 - **O grupo intermediário de 1985/86 a 1992/93** (com clubes da 2ª divisão; fora do escopo).
-- **Artilheiros de 1911/12 a 1919/20** (a lista da RSSSF começa em 1920/21).
+- **Datas conferidas:** cerca de 280 datas do ogol diferem da RSSSF em dias (a RSSSF às vezes dá a data da rodada); ficam as do ogol, à espera de uma 3ª fonte (contadas temporada a temporada acima).

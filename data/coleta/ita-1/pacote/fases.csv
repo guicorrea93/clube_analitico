@@ -208,31 +208,48 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 1920/21,1,Torneio do Norte · Campeonatos regionais de qualificação · Seção emiliana,grupos,2,pontos_corridos,pontos
 1920/21,2,Torneio do Norte · Campeonatos regionais de qualificação,grupos,1,pontos_corridos,pontos
 1920/21,3,Torneio do Norte · Campeonatos regionais de qualificação · Seção lombarda,grupos,6,pontos_corridos,pontos
-1920/21,4,Torneio do Norte · Campeonatos regionais de qualificação · Seção lombarda · Grupo final regional,grupos,1,pontos_corridos,pontos
-1920/21,5,Torneio do Norte · Campeonatos regionais de qualificação · Seção piemontesa,grupos,2,pontos_corridos,pontos
-1920/21,6,Torneio do Norte · Campeonatos regionais de qualificação · Seção vêneta,grupos,2,pontos_corridos,pontos
-1920/21,7,Torneio do Norte · Campeonatos regionais de qualificação · Seção vêneta · Grupo final,grupos,1,pontos_corridos,pontos
-1920/21,8,Torneio do Norte · Semifinais nacionais,grupos,4,pontos_corridos,pontos
-1920/21,9,Torneio do Norte · Semifinais nord,mata_mata,,jogo_unico,resultado
-1920/21,10,Torneio do Norte · Final nord,mata_mata,,jogo_unico,resultado
-1920/21,11,Torneio peninsular · Grupos regionais de qualificação · Seção da Campânia,grupos,2,pontos_corridos,pontos
-1920/21,12,Torneio peninsular · Grupos regionais de qualificação · Seção da Campânia · Grupo final regional,grupos,1,pontos_corridos,pontos
-1920/21,13,Torneio peninsular · Grupos regionais de qualificação,grupos,2,pontos_corridos,pontos
-1920/21,14,Torneio peninsular · Semifinais inter-regionais,grupos,2,pontos_corridos,pontos
-1920/21,15,Torneio peninsular · Final do Centro-Sul,mata_mata,,jogo_unico,resultado
-1920/21,16,Final nacional,mata_mata,,jogo_unico,resultado
+1920/21,4,Torneio do Norte · Campeonatos regionais de qualificação · Seção lombarda · Grupo C · Desempate,grupos,1,pontos_corridos,pontos
+1920/21,5,Torneio do Norte · Campeonatos regionais de qualificação · Seção lombarda · Grupo D · Desempate,grupos,1,pontos_corridos,pontos
+1920/21,6,Torneio do Norte · Campeonatos regionais de qualificação · Seção lombarda · Grupo final regional,grupos,1,pontos_corridos,pontos
+1920/21,7,Torneio do Norte · Campeonatos regionais de qualificação · Seção piemontesa,grupos,2,pontos_corridos,pontos
+1920/21,8,Torneio do Norte · Campeonatos regionais de qualificação · Seção piemontesa · Grupo A · Desempate,mata_mata,,jogo_unico,resultado
+1920/21,9,Torneio do Norte · Campeonatos regionais de qualificação · Seção piemontesa · Finais regionais · Final per il quinto posto,mata_mata,,ida_volta,resultado
+1920/21,10,Torneio do Norte · Campeonatos regionais de qualificação · Seção vêneta,grupos,2,pontos_corridos,pontos
+1920/21,11,Torneio do Norte · Campeonatos regionais de qualificação · Seção vêneta · Grupo B · Desempate retrocessione,grupos,1,pontos_corridos,pontos
+1920/21,12,Torneio do Norte · Campeonatos regionais de qualificação · Seção vêneta · Grupo final,grupos,1,pontos_corridos,pontos
+1920/21,13,Torneio do Norte · Semifinais nacionais,grupos,4,pontos_corridos,pontos
+1920/21,14,Torneio do Norte · Semifinais nacionais · Grupo B · Desempate primo posto,grupos,1,pontos_corridos,pontos
+1920/21,15,Torneio do Norte · Semifinais nord,mata_mata,,jogo_unico,resultado
+1920/21,16,Torneio do Norte · Final nord,mata_mata,,jogo_unico,resultado
+1920/21,17,Torneio peninsular · Grupos regionais de qualificação · Seção da Campânia,grupos,2,pontos_corridos,pontos
+1920/21,18,Torneio peninsular · Grupos regionais de qualificação · Seção da Campânia · Grupo final regional,grupos,1,pontos_corridos,pontos
+1920/21,19,Torneio peninsular · Grupos regionais de qualificação,grupos,2,pontos_corridos,pontos
+1920/21,20,Torneio peninsular · Grupos regionais de qualificação · Seção toscana · Desempate retrocessione,grupos,1,pontos_corridos,pontos
+1920/21,21,Torneio peninsular · Semifinais inter-regionais,grupos,2,pontos_corridos,pontos
+1920/21,22,Torneio peninsular · Final do Centro-Sul,mata_mata,,jogo_unico,resultado
+1920/21,23,Final nacional,mata_mata,,jogo_unico,resultado
 1921/22 (FIGC),1,Grupos regionais de qualificação · Seção emiliana,grupos,2,pontos_corridos,pontos
-1921/22 (FIGC),2,Grupos regionais de qualificação · Seção emiliana · Grupo final,grupos,1,pontos_corridos,pontos
-1921/22 (FIGC),3,Grupos regionais de qualificação,grupos,4,pontos_corridos,pontos
-1921/22 (FIGC),4,Grupos regionais de qualificação · Seção lombarda,grupos,4,pontos_corridos,pontos
-1921/22 (FIGC),5,Grupos regionais de qualificação · Seção lombarda · Grupo final,grupos,1,pontos_corridos,pontos
-1921/22 (FIGC),6,Semifinais nacionais,grupos,2,pontos_corridos,pontos
-1921/22 (FIGC),7,Final nacional,mata_mata,,ida_volta,resultado
-1921/22 (FIGC),8,Final nacional · Desempate,mata_mata,,jogo_unico,resultado
+1921/22 (FIGC),2,Grupos regionais de qualificação · Seção emiliana · Desempate ammissione al girone final,mata_mata,,ida_volta,resultado
+1921/22 (FIGC),3,Grupos regionais de qualificação · Seção emiliana · Desempate per la salvezza,mata_mata,,jogo_unico,resultado
+1921/22 (FIGC),4,Grupos regionais de qualificação · Seção emiliana · Grupo final,grupos,1,pontos_corridos,pontos
+1921/22 (FIGC),5,Grupos regionais de qualificação,grupos,4,pontos_corridos,pontos
+1921/22 (FIGC),6,Grupos regionais de qualificação · Seção lombarda,grupos,4,pontos_corridos,pontos
+1921/22 (FIGC),7,Grupos regionais de qualificação · Seção lombarda · Grupo final,grupos,1,pontos_corridos,pontos
+1921/22 (FIGC),8,Semifinais nacionais,grupos,2,pontos_corridos,pontos
+1921/22 (FIGC),9,Semifinais nacionais · Grupo B · Desempate ammissione al girone final,mata_mata,,jogo_unico,resultado
+1921/22 (FIGC),10,Final nacional,mata_mata,,ida_volta,resultado
+1921/22 (FIGC),11,Final nacional · Desempate,mata_mata,,jogo_unico,resultado
 1921/22 (CCI),1,Liga Norte,grupos,2,pontos_corridos,pontos
-1921/22 (CCI),2,Liga Sul,grupos,4,pontos_corridos,pontos
-1921/22 (CCI),3,Liga Sul · Seção das Marcas,grupos,2,pontos_corridos,pontos
-1921/22 (CCI),4,Liga Sul · Seção das Marcas · Grupo final,grupos,1,pontos_corridos,pontos
+1921/22 (CCI),2,Liga Norte · Finais di Liga Norte,mata_mata,,ida_volta,resultado
+1921/22 (CCI),3,Liga Sul · Seção da Campânia · Desempate pre-campionato,grupos,1,pontos_corridos,pontos
+1921/22 (CCI),4,Liga Sul,grupos,4,pontos_corridos,pontos
+1921/22 (CCI),5,Liga Sul · Seção do Lácio · Desempate retrocessione,grupos,1,pontos_corridos,pontos
+1921/22 (CCI),6,Liga Sul · Seção das Marcas,grupos,2,pontos_corridos,pontos
+1921/22 (CCI),7,Liga Sul · Seção das Marcas · Grupo final,grupos,1,pontos_corridos,pontos
+1921/22 (CCI),8,Liga Sul · Finais da Liga · Primo turno,grupos,1,pontos_corridos,pontos
+1921/22 (CCI),9,Liga Sul · Finais da Liga · Semifinal,mata_mata,,jogo_unico,resultado
+1921/22 (CCI),10,Liga Sul · Finais da Liga · Final,mata_mata,,jogo_unico,resultado
+1921/22 (CCI),11,Final nacional,mata_mata,,ida_volta,resultado
 1922/23,1,Liga Norte,grupos,3,pontos_corridos,pontos
 1922/23,2,Liga Norte · Finais da Liga,grupos,1,pontos_corridos,pontos
 1922/23,3,Liga Sul · Grupos regionais de qualificação,grupos,4,pontos_corridos,pontos
@@ -240,15 +257,29 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 1922/23,5,Liga Sul · Final Liga Sul,mata_mata,,ida_volta,resultado
 1922/23,6,Final nacional,mata_mata,,ida_volta,resultado
 1923/24,1,Liga Norte,grupos,2,pontos_corridos,pontos
-1923/24,2,Liga Norte · Eliminatórias interdivisionali,grupos,1,pontos_corridos,pontos
-1923/24,3,Liga Sul · Grupos regionais de qualificação,grupos,3,pontos_corridos,pontos
-1923/24,4,Liga Sul · Semifinais inter-regionais,grupos,2,pontos_corridos,pontos
+1923/24,2,Liga Norte · Finais da Liga,mata_mata,,ida_volta,resultado
+1923/24,3,Liga Norte · Eliminatórias interdivisionali,grupos,1,pontos_corridos,pontos
+1923/24,4,Liga Sul · Grupos regionais de qualificação,grupos,3,pontos_corridos,pontos
+1923/24,5,Liga Sul · Grupos regionais de qualificação · Seção da Apúlia · Desempate interdivisionali,mata_mata,,jogo_unico,resultado
+1923/24,6,Liga Sul · Grupos regionais de qualificação · Seção siciliana · Desempate,mata_mata,,jogo_unico,resultado
+1923/24,7,Liga Sul · Semifinais inter-regionais,grupos,2,pontos_corridos,pontos
+1923/24,8,Liga Sul · Final da Liga,mata_mata,,jogo_unico,resultado
+1923/24,9,Final nacional,mata_mata,,ida_volta,resultado
 1924/25,1,Liga Norte,grupos,2,pontos_corridos,pontos
-1924/25,2,Liga Sul · Grupos regionais de qualificação,grupos,3,pontos_corridos,pontos
-1924/25,3,Liga Sul · Semifinais inter-regionais,grupos,2,pontos_corridos,pontos
+1924/25,2,Liga Norte · Finais di Liga Norte,mata_mata,,jogo_unico,resultado
+1924/25,3,Liga Sul · Grupos regionais de qualificação · Seção da Campânia · Desempate interdivisionali,mata_mata,,ida_volta,resultado
+1924/25,4,Liga Sul · Grupos regionais de qualificação,grupos,3,pontos_corridos,pontos
+1924/25,5,Liga Sul · Grupos regionais de qualificação · Seção do Lácio · Desempate interdivisionale,mata_mata,,jogo_unico,resultado
+1924/25,6,Liga Sul · Semifinais inter-regionais,grupos,2,pontos_corridos,pontos
+1924/25,7,Liga Sul · Finais di Liga Sul,mata_mata,,jogo_unico,resultado
+1924/25,8,Final nacional,mata_mata,,jogo_unico,resultado
 1925/26,1,Liga Norte,grupos,2,pontos_corridos,pontos
-1925/26,2,Liga Sul · Grupos regionais de qualificação,grupos,3,pontos_corridos,pontos
-1925/26,3,Liga Sul · Semifinais inter-regionais,grupos,2,pontos_corridos,pontos
+1925/26,2,Liga Norte · Finais da Liga,mata_mata,,jogo_unico,resultado
+1925/26,3,Liga Norte · Eliminatórias alla Divisione Nazionale · Primo turno,grupos,1,pontos_corridos,pontos
+1925/26,4,Liga Sul · Grupos regionais de qualificação,grupos,3,pontos_corridos,pontos
+1925/26,5,Liga Sul · Semifinais inter-regionais,grupos,2,pontos_corridos,pontos
+1925/26,6,Liga Sul · Final Liga Sul,mata_mata,,ida_volta,resultado
+1925/26,7,Final nacional,mata_mata,,ida_volta,resultado
 1926/27,1,Primeira fase,grupos,2,pontos_corridos,pontos
 1926/27,2,Grupo final,grupos,1,pontos_corridos,pontos
 1927/28,1,Primeira fase,grupos,2,pontos_corridos,pontos

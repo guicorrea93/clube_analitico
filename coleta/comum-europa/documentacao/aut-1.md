@@ -5,9 +5,9 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 114, de 1911/12 a 2025/26.
-- **Jogos:** 18777; **gols:** 62979; **gols com autor:** 8349 (13%); **cartões:** 12751; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
-- **Clubes:** 83; **artilheiros:** 105 temporadas com artilheiro (110 linhas, com empates).
-- **Classificação final:** 114 temporadas; **rodada a rodada:** 102 temporadas.
+- **Jogos:** 18673; **gols:** 62589; **gols com autor:** 8349 (13%); **cartões:** 12751; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
+- **Clubes:** 81; **artilheiros:** 114 temporadas com artilheiro (121 linhas, com empates).
+- **Classificação final:** 114 temporadas; **rodada a rodada:** 106 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2836 linhas, de 228 tabelas.
 - **Observação da competição:** Os 114 títulos que a federação (ÖFB) reconhece, desde 1911/12: o campeonato de Viena até 1937/38, a Gauliga Ostmark de 1938/39 a 1943/44 (período alemão; os campeões também jogaram o Campeonato Alemão, competição ger-1), a liga nacional e a Bundesliga. Não inclui 1944/45 (interrompida, sem campeão).
 
@@ -42,7 +42,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1930s | 1118 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 922 | 100% | 0% | 73% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 1794 | 100% | 76% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1960s | 2010 | 95% | 45% | 95% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 1906 | 100% | 48% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 2042 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 2020 | 100% | 0% | 86% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 1824 | 100% | 12% | 91% | 0% | 0% | 0% | 0% | 0% | 0.0 |
@@ -133,17 +133,22 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Observações das edições** (formato, punições, casos especiais):
 
+- 1988/89: pontos da fase regular divididos ao meio no início dos grupos finais (a diferença fica em ajuste_pontos)
+- 1989/90: pontos da fase regular divididos ao meio no início dos grupos finais (a diferença fica em ajuste_pontos)
+- 1990/91: pontos da fase regular divididos ao meio no início dos grupos finais (a diferença fica em ajuste_pontos)
+- 1991/92: pontos da fase regular divididos ao meio no início dos grupos finais (a diferença fica em ajuste_pontos)
+- 1992/93: pontos da fase regular divididos ao meio no início dos grupos finais (a diferença fica em ajuste_pontos)
 - 1998/99: punições: Vorwärts Steyr -3 pontos
 - 2006/07: punições: Sturm Graz -13 pontos; Grazer AK -28 pontos
 - 2013/14: punições: Admira Wacker -5 pontos
-- 2018/19: punições: Red Bull Salzburg -28 pontos; LASK -23 pontos; Wolfsberger AC -15 pontos; Austria Viena -15 pontos; Sturm Graz -16 pontos; St. Pölten -15 pontos; Rapid Viena -14 pontos; Mattersburg -15 pontos; Rheindorf Altach -9 pontos; Admira Wacker -11 pontos; Hartberg -13 pontos; Wacker Innsbruck (2002) -9 pontos
-- 2019/20: punições: LASK -31 pontos; Red Bull Salzburg -24 pontos; Rapid Viena -20 pontos; Wolfsberger AC -19 pontos; Hartberg -15 pontos; Sturm Graz -16 pontos; Austria Viena -13 pontos; Rheindorf Altach -12 pontos; St. Pölten -9 pontos; Mattersburg -9 pontos; Admira Wacker -10 pontos; WSG Tirol -10 pontos
-- 2020/21: punições: Red Bull Salzburg -26 pontos; Rapid Viena -23 pontos; Sturm Graz -20 pontos; LASK -21 pontos; Wolfsberger AC -17 pontos; WSG Tirol -15 pontos; Hartberg -15 pontos; Austria Viena -13 pontos; SV Ried -8 pontos; Rheindorf Altach -11 pontos; Admira Wacker -7 pontos; St. Pölten -11 pontos
-- 2021/22: punições: Red Bull Salzburg -28 pontos; Sturm Graz -19 pontos; Austria Viena -17 pontos; Wolfsberger AC -19 pontos; Rapid Viena -16 pontos; Austria Klagenfurt -15 pontos; WSG Tirol -12 pontos; LASK -13 pontos; Rheindorf Altach -7 pontos; SV Ried -15 pontos; Hartberg -11 pontos; Admira Wacker -10 pontos
-- 2022/23: punições: Austria Viena -19 pontos; Red Bull Salzburg -28 pontos; Sturm Graz -24 pontos; LASK -19 pontos; Rapid Viena -17 pontos; Austria Klagenfurt -15 pontos; Wolfsberger AC -11 pontos; Austria Lustenau -14 pontos; WSG Tirol -14 pontos; Hartberg -9 pontos; Rheindorf Altach -9 pontos; SV Ried -9 pontos
-- 2023/24: punições: Sturm Graz -23 pontos; Red Bull Salzburg -25 pontos; LASK -18 pontos; Rapid Viena -17 pontos; Hartberg -17 pontos; Austria Klagenfurt -17 pontos; Wolfsberger AC -15 pontos; Austria Viena -17 pontos; Blau-Weiß Linz -10 pontos; Rheindorf Altach -10 pontos; WSG Tirol -7 pontos; Austria Lustenau -5 pontos
-- 2024/25: punições: Sturm Graz -23 pontos; Red Bull Salzburg -19 pontos; Austria Viena -23 pontos; Wolfsberger AC -18 pontos; Rapid Viena -17 pontos; Blau-Weiß Linz -17 pontos; LASK -16 pontos; Hartberg -13 pontos; WSG Tirol -10 pontos; Grazer AK -8 pontos; Rheindorf Altach -8 pontos; Austria Klagenfurt -11 pontos
-- 2025/26: punições: LASK -19 pontos; Sturm Graz -19 pontos; Red Bull Salzburg -19 pontos; Austria Viena -18 pontos; Rapid Viena -17 pontos; Hartberg -17 pontos; SV Ried -14 pontos; Wolfsberger AC -13 pontos; Rheindorf Altach -15 pontos; Grazer AK -10 pontos; WSG Tirol -16 pontos; Blau-Weiß Linz -8 pontos
+- 2018/19: pontos da fase regular divididos ao meio no início dos grupos finais (a diferença fica em ajuste_pontos)
+- 2019/20: punições: LASK -12 pontos; pontos da fase regular divididos ao meio no início dos grupos finais (a diferença fica em ajuste_pontos)
+- 2020/21: pontos da fase regular divididos ao meio no início dos grupos finais (a diferença fica em ajuste_pontos)
+- 2021/22: pontos da fase regular divididos ao meio no início dos grupos finais (a diferença fica em ajuste_pontos)
+- 2022/23: punições: Austria Viena -3 pontos; pontos da fase regular divididos ao meio no início dos grupos finais (a diferença fica em ajuste_pontos)
+- 2023/24: pontos da fase regular divididos ao meio no início dos grupos finais (a diferença fica em ajuste_pontos)
+- 2024/25: pontos da fase regular divididos ao meio no início dos grupos finais (a diferença fica em ajuste_pontos)
+- 2025/26: pontos da fase regular divididos ao meio no início dos grupos finais (a diferença fica em ajuste_pontos)
 
 ## 6. Campeões, rebaixados e punições
 
@@ -152,14 +157,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Rapid Viena: 32
 - Austria Viena: 24
 - Red Bull Salzburg: 17
+- Wacker Innsbruck: 10
 - Admira Wacker: 8
 - First Vienna: 6
-- Wacker Innsbruck: 5
 - Sturm Graz: 5
 - Wiener Sport-Club: 3
-- Tirol Innsbruck: 3
 - LASK: 2
-- Swarovski Tirol: 2
 - Wiener AF: 1
 - Wiener AC: 1
 - Floridsdorfer AC: 1
@@ -168,11 +171,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - VÖEST Linz: 1
 - Grazer AK: 1
 
-**Rebaixamentos:** 180 no total; quem mais caiu: Simmeringer SC (7), LASK (7), First Vienna (6), Wiener AC (6), Red Bull Salzburg (6).
+**Rebaixamentos:** 182 no total; quem mais caiu: First Vienna (7), Simmeringer SC (7), LASK (7), Wiener AC (6), Red Bull Salzburg (6).
 
 **Punições em pontos:**
 
-- 1988/89: Swarovski Tirol -16
+- 1988/89: Wacker Innsbruck -16
 - 1988/89: Admira Wacker -15
 - 1988/89: Austria Viena -15
 - 1988/89: Rapid Viena -12
@@ -180,7 +183,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1988/89: Wiener Sport-Club -10
 - 1988/89: Grazer AK -11
 - 1988/89: St. Pölten -12
-- 1989/90: Swarovski Tirol -17
+- 1989/90: Wacker Innsbruck -17
 - 1989/90: Austria Viena -15
 - 1989/90: Rapid Viena -14
 - 1989/90: Admira Wacker -14
@@ -189,7 +192,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1989/90: St. Pölten -10
 - 1989/90: First Vienna -10
 - 1990/91: Austria Viena -15
-- 1990/91: Swarovski Tirol -16
+- 1990/91: Wacker Innsbruck -16
 - 1990/91: Sturm Graz -13
 - 1990/91: Rapid Viena -14
 - 1990/91: Red Bull Salzburg -13
@@ -198,7 +201,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1990/91: DSV Leoben -10
 - 1991/92: Austria Viena -16
 - 1991/92: Red Bull Salzburg -17
-- 1991/92: Swarovski Tirol -14
+- 1991/92: Wacker Innsbruck -14
 - 1991/92: Admira Wacker -13
 - 1991/92: Rapid Viena -13
 - 1991/92: VÖEST Linz -14
@@ -317,8 +320,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/aut-1/importar.py`; cada uma também aparece no relatório, na temporada.
 
+### Fora da temporada seguinte sem ter sido rebaixado (`NAO_REBAIXADOS`)
+
+- **2006/07 · Pasching:** vendeu a licença, e o Austria Kärnten jogou 2007/08 no lugar dele (RSSSF, oost07)
+
 ### Jogos decididos fora de campo, com o placar oficial dado à mão (`DECIDIDOS`)
 
+- **1960/61 · Rapid Viena · Wacker Viena · 1961-04-15:** [0, 3] interrompido aos 65' com 1-1, quando um torcedor agrediu um jogador do Wacker; a federação deu 0-3 (RSSSF, oost61)
+- **1968/69 · FC Kärnten · Admira Wacker · 1968-10-20:** [3, 0] 3-1 em campo; o Admira fez 3 substituições, só 2 eram permitidas, e a federação deu 3-0 (RSSSF, oost69)
+- **1971/72 · Simmeringer SC · LASK · 1971-12-14:** [0, 3] interrompido aos 70' com 0-2; a federação deu 0-3 (RSSSF, oost72)
 - **2012/13 · Wacker Innsbruck (2002) · Sturm Graz · 2012-11-24:** [0, 3] interrompido aos 90+1' com 0-1; a federação deu 0-3 ao Sturm (RSSSF, oost2013; a matriz da Wikipédia dá 0-1)
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
@@ -329,7 +339,7 @@ Registradas em `coleta/aut-1/importar.py`; cada uma também aparece no relatóri
 
 - **Autores dos gols e cartões** antes da cobertura da ESPN.
 - **O grupo intermediário de 1985/86 a 1992/93** (com clubes da 2ª divisão; fora do escopo).
-- **Artilheiros de 1911/12 a 1919/20** (a lista da RSSSF começa em 1920/21).
+- **Datas conferidas:** cerca de 280 datas do ogol diferem da RSSSF em dias (a RSSSF às vezes dá a data da rodada); ficam as do ogol, à espera de uma 3ª fonte (contadas temporada a temporada acima).
 
 ## 9. Pendências
 
@@ -337,15 +347,17 @@ Registradas em `coleta/aut-1/importar.py`; cada uma também aparece no relatóri
 
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
-- Artilheiros só desde 1920/21 (a lista da RSSSF começa aí); autores dos gols e cartões só onde a ESPN cobre.
-- De 1911/12 a 1915/16, de 1938/39 a 1942/43 e de 1957/58 a 1963/64, alguns jogos foram decididos fora de campo com o placar de campo valendo para os gols das tabelas: o jogo fica 3-0 para o vencedor (como o ogol registra), com o placar de campo na observação.
+- Autores dos gols e cartões só onde a ESPN cobre.
+- De 1911/12 a 1915/16 e de 1938/39 a 1942/43, alguns jogos foram decididos fora de campo com o placar de campo valendo para os gols das tabelas: o jogo fica 3-0 para o vencedor (como o ogol registra), com o placar de campo na observação.
+- Datas: o ogol erra o ano em alguns jogos antigos (corrigidos pela RSSSF); cerca de 280 datas do ogol diferem da RSSSF em dias (a RSSSF às vezes dá a data da rodada) e ficam as do ogol, à espera de uma 3ª fonte.
 - Fora do escopo (decisão do Guilherme, 02/12/2026): 1944/45 (interrompido, sem campeão) e, de 1985/86 a 1992/93, o grupo intermediário com clubes da 2ª divisão (fica só o grupo do título e a 1ª fase).
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 
 - Identidade pelos links da Wikipédia, com duas exceções: o artigo do Admira Wacker cobre também o SC Wacker Wien (até a fusão de 1971) e o VfB Mödling (até a de 1997), que jogaram contra o Admira, e aí vale o nome visível; e o link "SV Austria Salzburg" (o clube refundado em 2005) nas temporadas antigas é o Austria Salzburg de antes de 2005, que fica com o Red Bull Salzburg. Rapid Viena, First Vienna e Admira Wacker com o mesmo nome do ger-1.
+- Decisão D-29 h (04/12/2026): Wacker Innsbruck, Swarovski Tirol e Tirol Innsbruck num clube; o de 2002 à parte. 1. Wiener Neustädter SC (1908) e SC Wiener Neustadt (2008) separados (AUT1-003).
 - Clubes que o ogol junta num código e a Wikipédia separa (Innsbruck, Klagenfurt, Linz, Nicholson/FC Wien, Reichsbahn/Ostbahn): o importador escolhe o membro que está nas tabelas da temporada (FAMILIAS).
-- W.O. de mesa com o placar de campo nas tabelas (1911/12 a 1915/16, 1938/39 a 1942/43, 1957/58 a 1963/64): fica o 3-0, e o cálculo das tabelas usa os gols de campo quando eles fecham (MESA e a regra automática do 3-0 do ogol).
+- W.O. de mesa com o placar de campo nas tabelas (1911/12 a 1915/16, 1938/39 a 1942/43): fica o 3-0, e o cálculo das tabelas usa os gols de campo (MESA e a regra do 3-0 do ogol). Os demais W.O. pelas notas "awd" da RSSSF, com a nota na observação. O 3-0 do ogol que fecha com as tabelas e difere da matriz da Wikipédia é placar de campo (a matriz troca o mando nesses jogos).
 - 1935/36: Austria x Libertas não disputado, derrota por 0-0 para os dois; 1941/42: os jogos do Sturm, que desistiu, anulados; 1980/81: a tabela da Wikipédia dá 49 gols sofridos ao Sport-Club (são 69; a soma não fecha).
 
 ## 10. Arquivos

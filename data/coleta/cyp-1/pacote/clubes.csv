@@ -1,7 +1,7 @@
 clube,regiao,cidade,pais,nomes_fonte
 AEK Kouklia,,Kouklia,CYP,ogol:AE Kouklion:2013/14|wikipedia:AEK Kouklia:2013/14
 AEK Larnaca,,Larnaca,CYP,ogol:AEK Larnaca:2000/01-2025/26|rsssf:AEK Larnakas:2022/23-2025/26|wikipedia:AEK:1994/95-1999/00|wikipedia:AEK Larnaca:1994/95-2025/26
-AEL Limassol,,Limassol,CYP,ogol:AEL Limassol:2000/01-2025/26|rsssf:AEL Lemesou:2022/23-2025/26|rsssf:AEL Limassol:1934/35-1978/79|rsssf:Pezoporikos Larnaca:1959/60|wikipedia:AEL:1934/35-2007/08|wikipedia:AEL Limassol:1934/35-2025/26
+AEL Limassol,,Limassol,CYP,ogol:AEL Limassol:2000/01-2025/26|rsssf:AEL Lemesou:2022/23-2025/26|rsssf:AEL Limassol:1934/35-1978/79|wikipedia:AEL:1934/35-2007/08|wikipedia:AEL Limassol:1934/35-2025/26
 AEP Paphos,,Pafos,CYP,ogol:AEP:2000/01-2012/13|wikipedia:AEP Paphos:2000/01-2012/13
 AEZ Zakakiou,,Limassol,CYP,ogol:AEZ Zakakiou:2016/17-2023/24|rsssf:AEZ Zakakiou:2023/24|wikipedia:AEZ Zakakiou:2016/17-2023/24
 APEP,,Pitsilia,CYP,ogol:APEP:2005/06-2009/10|wikipedia:APEP:1987/88-2009/10
@@ -23,8 +23,8 @@ Chalkanoras Idaliou,,Dali,CYP,rsssf:Chalkanoras Idaliou:1976/77-1977/78|wikipedi
 Digenis Morphou,,Morphou,CYP,ogol:Digenis Morphou:2000/01-2006/07|rsssf:Digenis Akritas Morphou:1971/72-1978/79|wikipedia:Digenis:1970/71-1978/79|wikipedia:Digenis Akritas Morphou:1970/71-1978/79|wikipedia:Digenis Morphou:2000/01-2006/07
 Doxa Katokopias,,Katokopia,CYP,ogol:DOXA:2000/01-2023/24|rsssf:Doxa Katokopias:2022/23-2023/24|wikipedia:Doxa:1998/99-2007/08|wikipedia:Doxa Katokopias:2000/01-2023/24
 ENTHOI Lakatamia,,Lakatamia,CYP,ogol:EN Thoi:2005/06|wikipedia:THOI Lakatamia:2005/06
-EPA Larnaca,,Larnaca,CYP,rsssf:EPA Larnaca:1934/35-1978/79|rsssf:Orfeas Nicosia:1959/60|wikipedia:EPA:1934/35-1993/94|wikipedia:EPA Larnaca:1980/81-1990/91|wikipedia:EPA Larnaca FC:1934/35-1979/80
-Enosis Neon Trust,,Nicósia,CYP,rsssf:Enosis Neon Trust:1934/35-1936/37|wikipedia:Enosis Neon Trust:1934/35|wikipedia:Trust:1934/35-1937/38
+EPA Larnaca,,Larnaca,CYP,rsssf:EPA Larnaca:1934/35-1978/79|wikipedia:EPA:1934/35-1993/94|wikipedia:EPA Larnaca:1980/81-1990/91|wikipedia:EPA Larnaca FC:1934/35-1979/80
+Enosis Neon Trust,,Nicósia,CYP,rsssf:Enosis Neon Trust:1934/35-1937/38|wikipedia:Enosis Neon Trust:1934/35|wikipedia:Trust:1934/35-1937/38
 Enosis Paralimni,,Paralimni,CYP,ogol:ENP:2000/01-2025/26|rsssf:Enosi Neon Paralimniou:1969/70-2025/26|wikipedia:EN Paralimni:1969/70-1979/80|wikipedia:ENP:1969/70-1995/96|wikipedia:Enosis:1992/93-1999/00|wikipedia:Enosis Neon Paralimni:1980/81-2025/26|wikipedia:Enosis Neon Parlimni:1987/88|wikipedia:Paralimni:2007/08
 Ermis Aradippou,,Aradippou,CYP,ogol:Ermis Aradippou:2001/02-2020/21|wikipedia:Ermis:1983/84-1986/87|wikipedia:Ermis Aradippou:1983/84-2020/21
 Ethnikos Achna,,Achna,CYP,ogol:Ethnikos Achnas:2000/01-2025/26|rsssf:Ethnikos Achna:2023/24-2025/26|wikipedia:Ethinikos Achna:1995/96|wikipedia:Ethnikos:1983/84-1998/99|wikipedia:Ethnikos Achna:1983/84-2025/26|wikipedia:Ethnikos Achnas:2007/08
@@ -39,9 +39,9 @@ Omonia,,Nicósia,CYP,ogol:Omonia:2000/01-2025/26|rsssf:Omonia Lefkosias:2022/23-
 Omonia 29M,,Nicósia,CYP,ogol:Omonia 29is Maiou:2024/25|rsssf:ALS Omonia 29th May:2024/25|wikipedia:Omonia 29M:2024/25
 Omonia Aradippou,,Aradippou,CYP,ogol:Omonia Aradippou:2024/25-2025/26|rsssf:Omonia Aradippou:1978/79-2025/26|wikipedia:Omonia Ar.:1978/79-1995/96|wikipedia:Omonia Aradippou:1978/79-2025/26|wikipedia:Omonoia Aradippou:1991/92
 Onisilos Sotira,,Sotira,CYP,ogol:Onisilos:2003/04|wikipedia:Onisilos Sotira:2003/04
-Orfeas Nicosia,,Nicósia,CYP,rsssf:EPA Larnaca:1959/60|rsssf:Orfeas Nicosia:1960/61-1962/63|wikipedia:Orfeas:1959/60-1962/63|wikipedia:Orfeas Nicosia:1959/60-1962/63
+Orfeas Nicosia,,Nicósia,CYP,rsssf:Orfeas Nicosia:1959/60-1962/63|wikipedia:Orfeas:1959/60-1962/63|wikipedia:Orfeas Nicosia:1959/60-1962/63
 Othellos Athienou,,Athienou,CYP,ogol:Othellos Athienou:2014/15-2023/24|rsssf:Othellos Athienou:2023/24|wikipedia:Othellos Athienou:2014/15-2023/24
 PAEEK,,Lakatamia,CYP,ogol:PAEEK:2021/22|wikipedia:PAEEK:2021/22
 Pafos FC,,Pafos,CYP,ogol:Pafos FC:2015/16-2025/26|rsssf:Pafos FC:2022/23-2025/26|wikipedia:Pafos:2021/22-2025/26|wikipedia:Pafos FC:2015/16-2020/21
-Pezoporikos Larnaca,,Larnaca,CYP,rsssf:AEL Limassol:1959/60|rsssf:Lefkosa Turk Spor Kulubu:1938/39|rsssf:Pezoporikos Larnaca:1939/40-1978/79|wikipedia:Pezoporikos:1938/39-1993/94|wikipedia:Pezoporikos Larnaca:1938/39-1990/91
-Çetinkaya,,Nicósia,CYP,rsssf:Cetinkaya Turk:1949/50-1952/53|rsssf:Lefkosa Turk Spor Kulubu:1934/35-1948/49|rsssf:Pezoporikos Larnaca:1938/39|wikipedia:LTSK:1934/35-1948/49|wikipedia:Lefkoşa Türk Spor Kulübü:1934/35-1948/49|wikipedia:Çetinkaya:1949/50-1954/55|wikipedia:Çetinkaya Türk S.K.:1949/50-1954/55
+Pezoporikos Larnaca,,Larnaca,CYP,rsssf:Pezoporikos Larnaca:1938/39-1978/79|wikipedia:Pezoporikos:1938/39-1993/94|wikipedia:Pezoporikos Larnaca:1938/39-1990/91
+Çetinkaya,,Nicósia,CYP,rsssf:Cetinkaya Turk:1949/50-1952/53|rsssf:Lefkosa Turk Spor Kulubu:1934/35-1948/49|wikipedia:LTSK:1934/35-1948/49|wikipedia:Lefkoşa Türk Spor Kulübü:1934/35-1948/49|wikipedia:Çetinkaya:1949/50-1954/55|wikipedia:Çetinkaya Türk S.K.:1949/50-1954/55

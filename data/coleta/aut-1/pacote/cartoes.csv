@@ -2314,10 +2314,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-09-0180,Sturm Graz,Ferdinand Feldhofer,90,,amarelo,ESPN
 2008-09-0180,Sturm Graz,Peter Hlinka,90,,amarelo,ESPN
 2009-10-0001,Austria Kärnten,Jocelyn Blanchard,27,,amarelo,ESPN
-2009-10-0001,Wiener Neustadt,Yuksel Sariyar,35,,amarelo,ESPN
-2009-10-0001,Wiener Neustadt,Mario Reiter,43,,amarelo,ESPN
-2009-10-0001,Wiener Neustadt,Petr Johana,45,,amarelo,ESPN
-2009-10-0001,Wiener Neustadt,Guido Burgstaller,51,,amarelo,ESPN
+2009-10-0001,SC Wiener Neustadt,Yuksel Sariyar,35,,amarelo,ESPN
+2009-10-0001,SC Wiener Neustadt,Mario Reiter,43,,amarelo,ESPN
+2009-10-0001,SC Wiener Neustadt,Petr Johana,45,,amarelo,ESPN
+2009-10-0001,SC Wiener Neustadt,Guido Burgstaller,51,,amarelo,ESPN
 2009-10-0001,Austria Kärnten,Alexandre Da Silva,61,,amarelo,ESPN
 2009-10-0001,Austria Kärnten,Andreas Schranz,65,,amarelo,ESPN
 2009-10-0001,Austria Kärnten,Fernando Troyansky,79,,vermelho,ESPN
@@ -2369,16 +2369,16 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0008,Rapid Viena,Hannes Eder,74,,amarelo,ESPN
 2009-10-0008,Mattersburg,Ronald Spuller,80,,amarelo,ESPN
 2009-10-0009,Sturm Graz,Mario Sonnleitner,63,,amarelo,ESPN
-2009-10-0009,Wiener Neustadt,Guido Burgstaller,65,,amarelo,ESPN
-2009-10-0009,Wiener Neustadt,Vaclav Kolousek,75,,amarelo,ESPN
+2009-10-0009,SC Wiener Neustadt,Guido Burgstaller,65,,amarelo,ESPN
+2009-10-0009,SC Wiener Neustadt,Vaclav Kolousek,75,,amarelo,ESPN
 2009-10-0009,Sturm Graz,Mario Kienzl,78,,amarelo,ESPN
-2009-10-0009,Wiener Neustadt,Mirnel Sadovic,78,,amarelo,ESPN
+2009-10-0009,SC Wiener Neustadt,Mirnel Sadovic,78,,amarelo,ESPN
 2009-10-0009,Sturm Graz,Mark Prettenthaler,86,,amarelo,ESPN
 2009-10-0010,SV Ried,Ignacio Nacho,5,,amarelo,ESPN
 2009-10-0010,SV Ried,Peter Hackmair,14,,amarelo,ESPN
-2009-10-0010,Wiener Neustadt,Petr Johana,50,,amarelo,ESPN
-2009-10-0010,Wiener Neustadt,Yuksel Sariyar,80,,amarelo,ESPN
-2009-10-0010,Wiener Neustadt,Yuksel Sariyar,86,,vermelho,ESPN
+2009-10-0010,SC Wiener Neustadt,Petr Johana,50,,amarelo,ESPN
+2009-10-0010,SC Wiener Neustadt,Yuksel Sariyar,80,,amarelo,ESPN
+2009-10-0010,SC Wiener Neustadt,Yuksel Sariyar,86,,vermelho,ESPN
 2009-10-0011,Red Bull Salzburg,Christoph Leitgeb,42,,amarelo,ESPN
 2009-10-0011,LASK,Vidas Alunderis,58,,amarelo,ESPN
 2009-10-0011,LASK,Wolfgang Bubenik,89,,amarelo,ESPN
@@ -2418,9 +2418,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0017,Austria Kärnten,da Silva Sandro,40,,amarelo,ESPN
 2009-10-0017,Austria Kärnten,Stefan Hierlander,44,,amarelo,ESPN
 2009-10-0017,Austria Kärnten,Marco Salvatore,62,,amarelo,ESPN
-2009-10-0018,Wiener Neustadt,Pavel Kostal,61,,amarelo,ESPN
+2009-10-0018,SC Wiener Neustadt,Pavel Kostal,61,,amarelo,ESPN
 2009-10-0018,Austria Viena,Petr Vorisek,84,,amarelo,ESPN
-2009-10-0018,Wiener Neustadt,Guido Burgstaller,90,,amarelo,ESPN
+2009-10-0018,SC Wiener Neustadt,Guido Burgstaller,90,,amarelo,ESPN
 2009-10-0018,Austria Viena,Florian Klein,90,,amarelo,ESPN
 2009-10-0019,SV Ried,Martin Stocklasa,24,,amarelo,ESPN
 2009-10-0019,Rapid Viena,Mario Konrad,39,,amarelo,ESPN
@@ -2457,7 +2457,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0027,Rapid Viena,Markus Katzer,75,,amarelo,ESPN
 2009-10-0027,Austria Viena,Joachim Standfest,89,,amarelo,ESPN
 2009-10-0028,LASK,Pablo Vega Chinchilla,1,,amarelo,ESPN
-2009-10-0028,Wiener Neustadt,Christian Ramsebner,58,,amarelo,ESPN
+2009-10-0028,SC Wiener Neustadt,Christian Ramsebner,58,,amarelo,ESPN
 2009-10-0029,Sturm Graz,Andreas Holzl,66,,amarelo,ESPN
 2009-10-0029,Sturm Graz,Jakob Jantscher,66,,amarelo,ESPN
 2009-10-0029,Sturm Graz,Samir Muratovic,66,,amarelo,ESPN
@@ -2472,24 +2472,24 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0031,Mattersburg,Josef Hamouz,54,,amarelo,ESPN
 2009-10-0031,SV Ried,Thomas Burgstaller,84,,amarelo,ESPN
 2009-10-0031,SV Ried,Ignacio Nacho,86,,amarelo,ESPN
-2009-10-0032,LASK,Siegfried Rasswalder,52,,amarelo,ESPN
-2009-10-0032,Sturm Graz,Daniel Beichler,58,,amarelo,ESPN
-2009-10-0032,Sturm Graz,Peter Hlinka,74,,amarelo,ESPN
-2009-10-0032,Sturm Graz,Jakob Jantscher,88,,amarelo,ESPN
-2009-10-0033,Wiener Neustadt,Christian Ramsebner,44,,amarelo,ESPN
-2009-10-0033,Wiener Neustadt,Petr Johana,79,,amarelo,ESPN
-2009-10-0033,Wiener Neustadt,Alexander Grünwald,86,,amarelo,ESPN
-2009-10-0033,Kapfenberger SV,Patrik Siegl,90,,amarelo,ESPN
+2009-10-0032,SC Wiener Neustadt,Christian Ramsebner,44,,amarelo,ESPN
+2009-10-0032,SC Wiener Neustadt,Petr Johana,79,,amarelo,ESPN
+2009-10-0032,SC Wiener Neustadt,Alexander Grünwald,86,,amarelo,ESPN
+2009-10-0032,Kapfenberger SV,Patrik Siegl,90,,amarelo,ESPN
+2009-10-0033,LASK,Siegfried Rasswalder,52,,amarelo,ESPN
+2009-10-0033,Sturm Graz,Daniel Beichler,58,,amarelo,ESPN
+2009-10-0033,Sturm Graz,Peter Hlinka,74,,amarelo,ESPN
+2009-10-0033,Sturm Graz,Jakob Jantscher,88,,amarelo,ESPN
 2009-10-0034,Red Bull Salzburg,Andreas Ulmer,35,,amarelo,ESPN
 2009-10-0034,Red Bull Salzburg,Ibrahim Sekagya,61,,amarelo,ESPN
 2009-10-0034,Red Bull Salzburg,Thomas Augustinussen,89,,amarelo,ESPN
 2009-10-0034,Rapid Viena,Markus Heikkinen,91,,amarelo,ESPN
-2009-10-0035,Wiener Neustadt,Wolfgang Klapf,23,,amarelo,ESPN
-2009-10-0035,Wiener Neustadt,Mario Reiter,28,,amarelo,ESPN
-2009-10-0035,Wiener Neustadt,Alexander Grünwald,31,,amarelo,ESPN
+2009-10-0035,SC Wiener Neustadt,Wolfgang Klapf,23,,amarelo,ESPN
+2009-10-0035,SC Wiener Neustadt,Mario Reiter,28,,amarelo,ESPN
+2009-10-0035,SC Wiener Neustadt,Alexander Grünwald,31,,amarelo,ESPN
 2009-10-0035,Mattersburg,Ronald Spuller,35,,amarelo,ESPN
 2009-10-0035,Mattersburg,Ilco Naumoski,45,,amarelo,ESPN
-2009-10-0035,Wiener Neustadt,Mensur Kurtisi,71,,amarelo,ESPN
+2009-10-0035,SC Wiener Neustadt,Mensur Kurtisi,71,,amarelo,ESPN
 2009-10-0035,Mattersburg,Markus Schmidt,87,,amarelo,ESPN
 2009-10-0035,Mattersburg,Ostoja Stjepanovic,89,,amarelo,ESPN
 2009-10-0035,Mattersburg,Cem Atan,90,,amarelo,ESPN
@@ -2527,12 +2527,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0042,Austria Viena,Mamadou Diabang,58,,amarelo,ESPN
 2009-10-0042,Mattersburg,Markus Schmidt,85,,amarelo,ESPN
 2009-10-0043,Rapid Viena,Hamdi Salihi,22,,amarelo,ESPN
-2009-10-0043,Wiener Neustadt,Tomas Simkovic,32,,amarelo,ESPN
+2009-10-0043,SC Wiener Neustadt,Tomas Simkovic,32,,amarelo,ESPN
 2009-10-0043,Rapid Viena,Hannes Eder,69,,amarelo,ESPN
-2009-10-0043,Wiener Neustadt,Hannes Aigner,83,,amarelo,ESPN
-2009-10-0043,Wiener Neustadt,Christian Ramsebner,86,,amarelo,ESPN
+2009-10-0043,SC Wiener Neustadt,Hannes Aigner,83,,amarelo,ESPN
+2009-10-0043,SC Wiener Neustadt,Christian Ramsebner,86,,amarelo,ESPN
 2009-10-0043,Rapid Viena,Stefan Hoffmann,90,,amarelo,ESPN
-2009-10-0043,Wiener Neustadt,Guido Burgstaller,90,,amarelo,ESPN
+2009-10-0043,SC Wiener Neustadt,Guido Burgstaller,90,,amarelo,ESPN
 2009-10-0044,LASK,Paul Bichelhuber,7,,amarelo,ESPN
 2009-10-0044,SV Ried,Stefan Lexa,22,,amarelo,ESPN
 2009-10-0044,LASK,Roman Wallner,31,,amarelo,ESPN
@@ -2551,15 +2551,15 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0047,Austria Kärnten,Jocelyn Blanchard,42,,amarelo,ESPN
 2009-10-0047,Austria Kärnten,Wolfgang Mair,45,,amarelo,ESPN
 2009-10-0047,Red Bull Salzburg,Alexander Zickler,90,,amarelo,ESPN
-2009-10-0048,Kapfenberger SV,Markus Felfernig,38,,amarelo,ESPN
-2009-10-0048,Kapfenberger SV,Gerald Gansterer,68,,amarelo,ESPN
-2009-10-0048,Kapfenberger SV,Boris Huttenbrenner,78,,amarelo,ESPN
-2009-10-0049,Wiener Neustadt,Petr Johana,24,,amarelo,ESPN
-2009-10-0049,Wiener Neustadt,Wolfgang Klapf,32,,amarelo,ESPN
-2009-10-0049,Rapid Viena,Markus Katzer,36,,amarelo,ESPN
-2009-10-0049,Wiener Neustadt,Hannes Aigner,61,,amarelo,ESPN
-2009-10-0049,Wiener Neustadt,Patrick Wolf,73,,amarelo,ESPN
-2009-10-0049,Rapid Viena,Christian Thonhofer,89,,amarelo,ESPN
+2009-10-0048,SC Wiener Neustadt,Petr Johana,24,,amarelo,ESPN
+2009-10-0048,SC Wiener Neustadt,Wolfgang Klapf,32,,amarelo,ESPN
+2009-10-0048,Rapid Viena,Markus Katzer,36,,amarelo,ESPN
+2009-10-0048,SC Wiener Neustadt,Hannes Aigner,61,,amarelo,ESPN
+2009-10-0048,SC Wiener Neustadt,Patrick Wolf,73,,amarelo,ESPN
+2009-10-0048,Rapid Viena,Christian Thonhofer,89,,amarelo,ESPN
+2009-10-0049,Kapfenberger SV,Markus Felfernig,38,,amarelo,ESPN
+2009-10-0049,Kapfenberger SV,Gerald Gansterer,68,,amarelo,ESPN
+2009-10-0049,Kapfenberger SV,Boris Huttenbrenner,78,,amarelo,ESPN
 2009-10-0051,Red Bull Salzburg,Nikola Pokrivac,22,,amarelo,ESPN
 2009-10-0051,Red Bull Salzburg,Simon Cziommer,58,,amarelo,ESPN
 2009-10-0051,Red Bull Salzburg,Nikola Pokrivac,63,,vermelho,ESPN
@@ -2600,9 +2600,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0058,Red Bull Salzburg,Simon Cziommer,75,,amarelo,ESPN
 2009-10-0058,SV Ried,Oliver Glasner,78,,amarelo,ESPN
 2009-10-0058,SV Ried,Ewald Brenner,90,,amarelo,ESPN
-2009-10-0059,Wiener Neustadt,Wolfgang Klapf,15,,amarelo,ESPN
-2009-10-0059,Wiener Neustadt,Saso Fornezzi,55,,amarelo,ESPN
-2009-10-0059,Wiener Neustadt,Hannes Aigner,70,,amarelo,ESPN
+2009-10-0059,SC Wiener Neustadt,Wolfgang Klapf,15,,amarelo,ESPN
+2009-10-0059,SC Wiener Neustadt,Saso Fornezzi,55,,amarelo,ESPN
+2009-10-0059,SC Wiener Neustadt,Hannes Aigner,70,,amarelo,ESPN
 2009-10-0059,Sturm Graz,Klemen Lavric,90,,amarelo,ESPN
 2009-10-0060,Rapid Viena,Hamdi Salihi,22,,amarelo,ESPN
 2009-10-0060,Austria Kärnten,Fernando Troyanski,43,,amarelo,ESPN
@@ -2629,8 +2629,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0063,Mattersburg,Cem Atan,74,,vermelho,ESPN
 2009-10-0063,Sturm Graz,Andreas Holzl,75,,amarelo,ESPN
 2009-10-0063,Mattersburg,Goce Sedloski,90,,amarelo,ESPN
-2009-10-0064,Wiener Neustadt,Hannes Aigner,65,,amarelo,ESPN
-2009-10-0064,Wiener Neustadt,Diego Viana,85,,amarelo,ESPN
+2009-10-0064,SC Wiener Neustadt,Hannes Aigner,65,,amarelo,ESPN
+2009-10-0064,SC Wiener Neustadt,Diego Viana,85,,amarelo,ESPN
 2009-10-0065,SV Ried,Martin Stocklasa,32,,amarelo,ESPN
 2009-10-0065,Rapid Viena,Markus Katzer,35,,amarelo,ESPN
 2009-10-0065,SV Ried,Thomas Burgstaller,40,,amarelo,ESPN
@@ -2642,14 +2642,14 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0066,Mattersburg,Michael Morz,66,,amarelo,ESPN
 2009-10-0066,Mattersburg,Ostoja Stjepanovic,68,,amarelo,ESPN
 2009-10-0066,Red Bull Salzburg,Franz Schiemer,80,,amarelo,ESPN
-2009-10-0067,Austria Kärnten,Markus Hiden,56,,amarelo,ESPN
-2009-10-0067,Austria Kärnten,Marco Salvatore,70,,amarelo,ESPN
-2009-10-0067,Austria Kärnten,Matthias Dollinger,71,,amarelo,ESPN
-2009-10-0068,Wiener Neustadt,Christian Ramsebner,4,,amarelo,ESPN
-2009-10-0068,Austria Viena,Julian Baumgartlinger,32,,amarelo,ESPN
-2009-10-0068,Austria Viena,Florian Klein,35,,vermelho,ESPN
-2009-10-0068,Wiener Neustadt,Wolfgang Klapf,68,,amarelo,ESPN
-2009-10-0068,Austria Viena,Matthias Hattenberger,83,,amarelo,ESPN
+2009-10-0067,SC Wiener Neustadt,Christian Ramsebner,4,,amarelo,ESPN
+2009-10-0067,Austria Viena,Julian Baumgartlinger,32,,amarelo,ESPN
+2009-10-0067,Austria Viena,Florian Klein,35,,vermelho,ESPN
+2009-10-0067,SC Wiener Neustadt,Wolfgang Klapf,68,,amarelo,ESPN
+2009-10-0067,Austria Viena,Matthias Hattenberger,83,,amarelo,ESPN
+2009-10-0068,Austria Kärnten,Markus Hiden,56,,amarelo,ESPN
+2009-10-0068,Austria Kärnten,Marco Salvatore,70,,amarelo,ESPN
+2009-10-0068,Austria Kärnten,Matthias Dollinger,71,,amarelo,ESPN
 2009-10-0069,Kapfenberger SV,Patrick Osoinik,6,,amarelo,ESPN
 2009-10-0069,Kapfenberger SV,Marek Heinz,12,,amarelo,ESPN
 2009-10-0069,LASK,Roman Wallner,35,,amarelo,ESPN
@@ -2714,12 +2714,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0082,Austria Kärnten,Andre Schembri,21,,amarelo,ESPN
 2009-10-0082,Austria Kärnten,Matthias Dollinger,34,,amarelo,ESPN
 2009-10-0082,Austria Kärnten,Jocelyn Blanchard,58,,amarelo,ESPN
-2009-10-0083,Wiener Neustadt,Ronald Gercaliu,27,,amarelo,ESPN
+2009-10-0083,SC Wiener Neustadt,Ronald Gercaliu,27,,amarelo,ESPN
 2009-10-0083,Kapfenberger SV,Patrik Siegl,29,,amarelo,ESPN
-2009-10-0083,Wiener Neustadt,Wolfgang Klapf,35,,amarelo,ESPN
+2009-10-0083,SC Wiener Neustadt,Wolfgang Klapf,35,,amarelo,ESPN
 2009-10-0083,Kapfenberger SV,Manuel Schmid,37,,amarelo,ESPN
-2009-10-0083,Wiener Neustadt,Saso Fornezzi,44,,amarelo,ESPN
-2009-10-0083,Wiener Neustadt,Wolfgang Klapf,44,,vermelho,ESPN
+2009-10-0083,SC Wiener Neustadt,Saso Fornezzi,44,,amarelo,ESPN
+2009-10-0083,SC Wiener Neustadt,Wolfgang Klapf,44,,vermelho,ESPN
 2009-10-0083,Kapfenberger SV,Gerald Gansterer,64,,amarelo,ESPN
 2009-10-0083,Kapfenberger SV,Manuel Schmid,66,,vermelho,ESPN
 2009-10-0083,Kapfenberger SV,Robert Schellander,87,,amarelo,ESPN
@@ -2732,13 +2732,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0085,Red Bull Salzburg,Ibrahim Sekagya,62,,amarelo,ESPN
 2009-10-0085,Rapid Viena,Andreas Dober,71,,amarelo,ESPN
 2009-10-0085,Red Bull Salzburg,Alexander Zickler,77,,amarelo,ESPN
-2009-10-0086,Wiener Neustadt,Christian Ramsebner,19,,amarelo,ESPN
+2009-10-0086,SC Wiener Neustadt,Christian Ramsebner,19,,amarelo,ESPN
 2009-10-0086,Mattersburg,Ilco Naumoski,21,,amarelo,ESPN
 2009-10-0086,Mattersburg,Josef Hamouz,25,,amarelo,ESPN
 2009-10-0086,Mattersburg,Michael Morz,28,,amarelo,ESPN
-2009-10-0086,Wiener Neustadt,Johannes Aigner,35,,amarelo,ESPN
+2009-10-0086,SC Wiener Neustadt,Johannes Aigner,35,,amarelo,ESPN
 2009-10-0086,Mattersburg,Ostoja Stjepanovic,67,,amarelo,ESPN
-2009-10-0086,Wiener Neustadt,Sanel Kuljic,73,,amarelo,ESPN
+2009-10-0086,SC Wiener Neustadt,Sanel Kuljic,73,,amarelo,ESPN
 2009-10-0087,Kapfenberger SV,Milan Fukal,18,,amarelo,ESPN
 2009-10-0087,Kapfenberger SV,Marek Heinz,65,,amarelo,ESPN
 2009-10-0087,Rapid Viena,Stefan Kulovits,68,,amarelo,ESPN
@@ -2768,7 +2768,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0093,Rapid Viena,Markus Katzer,54,,amarelo,ESPN
 2009-10-0093,Rapid Viena,Stefan Hoffmann,64,,amarelo,ESPN
 2009-10-0094,LASK,Christoph Saurer,6,,amarelo,ESPN
-2009-10-0094,Wiener Neustadt,Taner Ari,56,,amarelo,ESPN
+2009-10-0094,SC Wiener Neustadt,Taner Ari,56,,amarelo,ESPN
 2009-10-0094,LASK,Thomas Prager,58,,amarelo,ESPN
 2009-10-0094,LASK,Christian Mayrleb,63,,amarelo,ESPN
 2009-10-0094,LASK,Christian Mayrleb,64,,vermelho,ESPN
@@ -2788,7 +2788,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0097,Kapfenberger SV,Milan Fukal,79,,vermelho,ESPN
 2009-10-0097,Austria Viena,Zlatko Junuzovic,85,,amarelo,ESPN
 2009-10-0098,Mattersburg,Anton Pauschenwein,49,,amarelo,ESPN
-2009-10-0098,Wiener Neustadt,Tanju Kayman,82,,amarelo,ESPN
+2009-10-0098,SC Wiener Neustadt,Tanju Kayman,82,,amarelo,ESPN
 2009-10-0098,Mattersburg,Robert Waltner,89,,amarelo,ESPN
 2009-10-0098,Mattersburg,Cem Atan,90,,amarelo,ESPN
 2009-10-0099,SV Ried,Stefan Lexa,20,,amarelo,ESPN
@@ -2802,12 +2802,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0100,Sturm Graz,Daniel Beichler,48,,amarelo,ESPN
 2009-10-0100,Austria Kärnten,Stefan Hierlander,70,,vermelho,ESPN
 2009-10-0101,Rapid Viena,Markus Katzer,5,,amarelo,ESPN
-2009-10-0101,Wiener Neustadt,Petr Johana,20,,amarelo,ESPN
-2009-10-0101,Wiener Neustadt,Michael Stanislaw,22,,amarelo,ESPN
-2009-10-0101,Wiener Neustadt,Hannes Aigner,41,,amarelo,ESPN
+2009-10-0101,SC Wiener Neustadt,Petr Johana,20,,amarelo,ESPN
+2009-10-0101,SC Wiener Neustadt,Michael Stanislaw,22,,amarelo,ESPN
+2009-10-0101,SC Wiener Neustadt,Hannes Aigner,41,,amarelo,ESPN
 2009-10-0101,Rapid Viena,Christopher Drazan,88,,amarelo,ESPN
-2009-10-0101,Wiener Neustadt,Mensur Kurtisi,90,,amarelo,ESPN
-2009-10-0101,Wiener Neustadt,Tomas Simkovic,90,,amarelo,ESPN
+2009-10-0101,SC Wiener Neustadt,Mensur Kurtisi,90,,amarelo,ESPN
+2009-10-0101,SC Wiener Neustadt,Tomas Simkovic,90,,amarelo,ESPN
 2009-10-0102,Austria Kärnten,Andreas Schranz,33,,amarelo,ESPN
 2009-10-0102,Austria Kärnten,Matthias Dollinger,36,,amarelo,ESPN
 2009-10-0102,Austria Viena,Zlatko Junuzovic,38,,amarelo,ESPN
@@ -2858,8 +2858,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0112,LASK,Christoph Saurer,29,,amarelo,ESPN
 2009-10-0112,LASK,Wolfgang Bubenik,43,,amarelo,ESPN
 2009-10-0112,LASK,Silvije Cavlina,90,,amarelo,ESPN
-2009-10-0113,Wiener Neustadt,Tomas Simkovic,41,,amarelo,ESPN
-2009-10-0113,Wiener Neustadt,Christian Ramsebner,54,,amarelo,ESPN
+2009-10-0113,SC Wiener Neustadt,Tomas Simkovic,41,,amarelo,ESPN
+2009-10-0113,SC Wiener Neustadt,Christian Ramsebner,54,,amarelo,ESPN
 2009-10-0114,Sturm Graz,Manuel Weber,65,,amarelo,ESPN
 2009-10-0114,Sturm Graz,Klemen Lavric,81,,amarelo,ESPN
 2009-10-0115,Kapfenberger SV,Patrik Siegl,9,,amarelo,ESPN
@@ -2871,24 +2871,24 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0117,Kapfenberger SV,Andreas Rauscher,66,,amarelo,ESPN
 2009-10-0117,Red Bull Salzburg,Nikola Pokrivac,68,,amarelo,ESPN
 2009-10-0117,Kapfenberger SV,Marek Heinz,90,,vermelho,ESPN
-2009-10-0118,Mattersburg,Manuel Seidl,14,,amarelo,ESPN
-2009-10-0118,Mattersburg,P Chrappan,35,,amarelo,ESPN
-2009-10-0119,Wiener Neustadt,Daniel Dunst,33,,amarelo,ESPN
-2009-10-0119,Sturm Graz,Peter Hlinka,44,,amarelo,ESPN
-2009-10-0119,Wiener Neustadt,Wolfgang Klapf,68,,vermelho,ESPN
-2009-10-0119,Sturm Graz,Roman Kienast,84,,amarelo,ESPN
+2009-10-0118,SC Wiener Neustadt,Daniel Dunst,33,,amarelo,ESPN
+2009-10-0118,Sturm Graz,Peter Hlinka,44,,amarelo,ESPN
+2009-10-0118,SC Wiener Neustadt,Wolfgang Klapf,68,,vermelho,ESPN
+2009-10-0118,Sturm Graz,Roman Kienast,84,,amarelo,ESPN
+2009-10-0119,Mattersburg,Manuel Seidl,14,,amarelo,ESPN
+2009-10-0119,Mattersburg,P Chrappan,35,,amarelo,ESPN
 2009-10-0120,Austria Viena,Julian Baumgartlinger,21,,amarelo,ESPN
 2009-10-0120,Austria Viena,Jacek Bak,66,,amarelo,ESPN
 2009-10-0120,Austria Viena,Julian Baumgartlinger,87,,vermelho,ESPN
 2009-10-0120,Austria Viena,Milenko Acimovic,90,,vermelho,ESPN
-2009-10-0121,Wiener Neustadt,Mario Reiter,8,,amarelo,ESPN
+2009-10-0121,SC Wiener Neustadt,Mario Reiter,8,,amarelo,ESPN
 2009-10-0121,Kapfenberger SV,Gerald Gansterer,37,,amarelo,ESPN
 2009-10-0121,Kapfenberger SV,Thomas Schonberger,43,,amarelo,ESPN
 2009-10-0121,Kapfenberger SV,M Tieber,64,,amarelo,ESPN
-2009-10-0121,Wiener Neustadt,Petr Johana,67,,amarelo,ESPN
+2009-10-0121,SC Wiener Neustadt,Petr Johana,67,,amarelo,ESPN
 2009-10-0121,Kapfenberger SV,Patrik Siegl,70,,amarelo,ESPN
 2009-10-0121,Kapfenberger SV,Deni Alar,90,,amarelo,ESPN
-2009-10-0121,Wiener Neustadt,Christian Ramsebner,90,,amarelo,ESPN
+2009-10-0121,SC Wiener Neustadt,Christian Ramsebner,90,,amarelo,ESPN
 2009-10-0122,SV Ried,Florian Mader,74,,amarelo,ESPN
 2009-10-0122,Austria Kärnten,Markus Pink,80,,amarelo,ESPN
 2009-10-0122,SV Ried,Thomas Burgstaller,83,,amarelo,ESPN
@@ -2925,7 +2925,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0127,LASK,Florian Metz,87,,amarelo,ESPN
 2009-10-0128,Sturm Graz,Christian Prawda,84,,amarelo,ESPN
 2009-10-0128,Red Bull Salzburg,Nikola Pokrivac,90,,amarelo,ESPN
-2009-10-0130,Austria Kärnten,Michael Sollbauer,60,,amarelo,ESPN
+2009-10-0129,Austria Kärnten,Michael Sollbauer,60,,amarelo,ESPN
 2009-10-0131,Rapid Viena,Stefan Hoffmann,10,,amarelo,ESPN
 2009-10-0131,Austria Kärnten,Daniel Gramann,26,,amarelo,ESPN
 2009-10-0131,Austria Kärnten,Thomas Riedl,36,,amarelo,ESPN
@@ -2933,12 +2933,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0131,Rapid Viena,Ragnvald Soma,56,,amarelo,ESPN
 2009-10-0132,Austria Viena,Matthias Hattenberger,21,,amarelo,ESPN
 2009-10-0132,Austria Viena,Emin Sulimani,28,,amarelo,ESPN
-2009-10-0132,Wiener Neustadt,Tanju Kayman,39,,amarelo,ESPN
-2009-10-0132,Wiener Neustadt,Mario Reiter,45,,amarelo,ESPN
-2009-10-0132,Wiener Neustadt,Pavel Kostal,56,,amarelo,ESPN
+2009-10-0132,SC Wiener Neustadt,Tanju Kayman,39,,amarelo,ESPN
+2009-10-0132,SC Wiener Neustadt,Mario Reiter,45,,amarelo,ESPN
+2009-10-0132,SC Wiener Neustadt,Pavel Kostal,56,,amarelo,ESPN
 2009-10-0132,Austria Viena,Markus Suttner,61,,amarelo,ESPN
-2009-10-0132,Wiener Neustadt,Patrick Wolf,67,,amarelo,ESPN
-2009-10-0132,Wiener Neustadt,Daniel Dunst,85,,amarelo,ESPN
+2009-10-0132,SC Wiener Neustadt,Patrick Wolf,67,,amarelo,ESPN
+2009-10-0132,SC Wiener Neustadt,Daniel Dunst,85,,amarelo,ESPN
 2009-10-0133,Kapfenberger SV,Milan Fukal,16,,amarelo,ESPN
 2009-10-0133,Sturm Graz,Gordon Schildenfeld,25,,amarelo,ESPN
 2009-10-0133,Sturm Graz,Jakob Jantscher,27,,amarelo,ESPN
@@ -2979,10 +2979,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0139,Sturm Graz,Peter Hlinka,61,,amarelo,ESPN
 2009-10-0139,Sturm Graz,Klemen Lavric,90,,amarelo,ESPN
 2009-10-0139,Kapfenberger SV,Marek Heinz,90,,amarelo,ESPN
-2009-10-0140,Wiener Neustadt,Hannes Aigner,7,,amarelo,ESPN
-2009-10-0140,Wiener Neustadt,Patrick Wolf,21,,amarelo,ESPN
+2009-10-0140,SC Wiener Neustadt,Hannes Aigner,7,,amarelo,ESPN
+2009-10-0140,SC Wiener Neustadt,Patrick Wolf,21,,amarelo,ESPN
 2009-10-0140,Austria Viena,Roland Linz,33,,amarelo,ESPN
-2009-10-0140,Wiener Neustadt,Pavel Kostal,65,,amarelo,ESPN
+2009-10-0140,SC Wiener Neustadt,Pavel Kostal,65,,amarelo,ESPN
 2009-10-0141,Rapid Viena,Christian Thonhofer,40,,amarelo,ESPN
 2009-10-0141,SV Ried,Thomas Schrammel,45,,amarelo,ESPN
 2009-10-0141,SV Ried,Thomas Burgstaller,66,,amarelo,ESPN
@@ -2998,11 +2998,11 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0142,Red Bull Salzburg,Christoph Leitgeb,71,,amarelo,ESPN
 2009-10-0142,Austria Kärnten,Marco Salvatore,90,,amarelo,ESPN
 2009-10-0143,LASK,Vidas Alunderis,8,,amarelo,ESPN
-2009-10-0143,Wiener Neustadt,Diego Viana,53,,amarelo,ESPN
-2009-10-0143,Wiener Neustadt,Christian Ramsebner,58,,amarelo,ESPN
-2009-10-0143,Wiener Neustadt,Christian Ramsebner,72,,vermelho,ESPN
+2009-10-0143,SC Wiener Neustadt,Diego Viana,53,,amarelo,ESPN
+2009-10-0143,SC Wiener Neustadt,Christian Ramsebner,58,,amarelo,ESPN
+2009-10-0143,SC Wiener Neustadt,Christian Ramsebner,72,,vermelho,ESPN
 2009-10-0143,LASK,Rene Aufhauser,89,,amarelo,ESPN
-2009-10-0143,Wiener Neustadt,Guido Burgstaller,89,,amarelo,ESPN
+2009-10-0143,SC Wiener Neustadt,Guido Burgstaller,89,,amarelo,ESPN
 2009-10-0144,Kapfenberger SV,Raphael Wolf,26,,amarelo,ESPN
 2009-10-0144,Mattersburg,Ronald Spuller,27,,amarelo,ESPN
 2009-10-0144,Mattersburg,Markus Schmidt,32,,amarelo,ESPN
@@ -3030,30 +3030,30 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0148,SV Ried,Ewald Brenner,28,,amarelo,ESPN
 2009-10-0148,Red Bull Salzburg,Christoph Leitgeb,32,,amarelo,ESPN
 2009-10-0148,SV Ried,Anel Hadzic,58,,amarelo,ESPN
-2009-10-0149,Austria Kärnten,Oliver Pusztai,15,,amarelo,ESPN
-2009-10-0149,Austria Kärnten,Stefan Hierlander,59,,amarelo,ESPN
-2009-10-0149,Sturm Graz,Jakob Jantscher,60,,amarelo,ESPN
-2009-10-0149,Sturm Graz,Peter Hlinka,76,,amarelo,ESPN
-2009-10-0149,Austria Kärnten,Matthias Dollinger,86,,amarelo,ESPN
-2009-10-0149,Austria Kärnten,Heinz Weber,89,,amarelo,ESPN
-2009-10-0150,Wiener Neustadt,Daniel Dunst,39,,amarelo,ESPN
-2009-10-0150,Mattersburg,Nedejko Malic,48,,amarelo,ESPN
-2009-10-0150,Mattersburg,Thomas,73,,amarelo,ESPN
-2009-10-0150,Mattersburg,Robert Waltner,80,,amarelo,ESPN
+2009-10-0149,SC Wiener Neustadt,Daniel Dunst,39,,amarelo,ESPN
+2009-10-0149,Mattersburg,Nedejko Malic,48,,amarelo,ESPN
+2009-10-0149,Mattersburg,Thomas,73,,amarelo,ESPN
+2009-10-0149,Mattersburg,Robert Waltner,80,,amarelo,ESPN
+2009-10-0150,Austria Kärnten,Oliver Pusztai,15,,amarelo,ESPN
+2009-10-0150,Austria Kärnten,Stefan Hierlander,59,,amarelo,ESPN
+2009-10-0150,Sturm Graz,Jakob Jantscher,60,,amarelo,ESPN
+2009-10-0150,Sturm Graz,Peter Hlinka,76,,amarelo,ESPN
+2009-10-0150,Austria Kärnten,Matthias Dollinger,86,,amarelo,ESPN
+2009-10-0150,Austria Kärnten,Heinz Weber,89,,amarelo,ESPN
 2009-10-0151,Austria Kärnten,Mario Kröpfl,47,,amarelo,ESPN
 2009-10-0151,Austria Viena,Aleksandar Dragovic,53,,amarelo,ESPN
 2009-10-0151,Austria Viena,Joachim Standfest,73,,amarelo,ESPN
 2009-10-0151,Austria Kärnten,Leonhard Kaufmann,83,,amarelo,ESPN
 2009-10-0152,Mattersburg,Michael Morz,23,,amarelo,ESPN
 2009-10-0152,Mattersburg,Nedejko Malic,71,,amarelo,ESPN
-2009-10-0153,Wiener Neustadt,Mario Reiter,4,,amarelo,ESPN
-2009-10-0153,Wiener Neustadt,Wolfgang Klapf,14,,amarelo,ESPN
+2009-10-0153,SC Wiener Neustadt,Mario Reiter,4,,amarelo,ESPN
+2009-10-0153,SC Wiener Neustadt,Wolfgang Klapf,14,,amarelo,ESPN
 2009-10-0153,Rapid Viena,Andreas Dober,50,,amarelo,ESPN
-2009-10-0153,Wiener Neustadt,Tomas Simkovic,60,,amarelo,ESPN
-2009-10-0153,Wiener Neustadt,Guido Burgstaller,68,,amarelo,ESPN
-2009-10-0153,Wiener Neustadt,Petr Johana,73,,amarelo,ESPN
-2009-10-0153,Wiener Neustadt,Daniel Dunst,83,,amarelo,ESPN
-2009-10-0153,Wiener Neustadt,Petr Johana,85,,vermelho,ESPN
+2009-10-0153,SC Wiener Neustadt,Tomas Simkovic,60,,amarelo,ESPN
+2009-10-0153,SC Wiener Neustadt,Guido Burgstaller,68,,amarelo,ESPN
+2009-10-0153,SC Wiener Neustadt,Petr Johana,73,,amarelo,ESPN
+2009-10-0153,SC Wiener Neustadt,Daniel Dunst,83,,amarelo,ESPN
+2009-10-0153,SC Wiener Neustadt,Petr Johana,85,,vermelho,ESPN
 2009-10-0154,Kapfenberger SV,Robert Schellander,6,,amarelo,ESPN
 2009-10-0154,Kapfenberger SV,Milan Fukal,37,,amarelo,ESPN
 2009-10-0154,Kapfenberger SV,Andreas Rauscher,45,,amarelo,ESPN
@@ -3075,9 +3075,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0157,Austria Kärnten,Oliver Pusztai,26,,amarelo,ESPN
 2009-10-0157,Kapfenberger SV,Srdjan Pavlov,54,,amarelo,ESPN
 2009-10-0157,Kapfenberger SV,Boris Huttenbrenner,62,,amarelo,ESPN
-2009-10-0158,Sturm Graz,Roman Kienast,76,,amarelo,ESPN
-2009-10-0159,SV Ried,Ewald Brenner,10,,amarelo,ESPN
-2009-10-0159,SV Ried,Anel Hadzic,85,,amarelo,ESPN
+2009-10-0158,SV Ried,Ewald Brenner,10,,amarelo,ESPN
+2009-10-0158,SV Ried,Anel Hadzic,85,,amarelo,ESPN
+2009-10-0159,Sturm Graz,Roman Kienast,76,,amarelo,ESPN
 2009-10-0160,Mattersburg,Michael Morz,15,,amarelo,ESPN
 2009-10-0160,Mattersburg,Patrick Farkas,17,,amarelo,ESPN
 2009-10-0160,Austria Viena,Markus Suttner,70,,amarelo,ESPN
@@ -3089,9 +3089,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0162,Austria Kärnten,Fernando Troyanski,54,,amarelo,ESPN
 2009-10-0162,Mattersburg,Ilco Naumoski,69,,amarelo,ESPN
 2009-10-0162,Austria Kärnten,Matthias Dollinger,73,,amarelo,ESPN
-2009-10-0163,Wiener Neustadt,C Haselberger,70,,amarelo,ESPN
+2009-10-0163,SC Wiener Neustadt,C Haselberger,70,,amarelo,ESPN
 2009-10-0163,Red Bull Salzburg,Milan Dudic,71,,amarelo,ESPN
-2009-10-0163,Wiener Neustadt,Ronald Gercaliu,85,,amarelo,ESPN
+2009-10-0163,SC Wiener Neustadt,Ronald Gercaliu,85,,amarelo,ESPN
 2009-10-0164,SV Ried,Martin Grasegger,21,,amarelo,ESPN
 2009-10-0164,Sturm Graz,Jakob Jantscher,22,,amarelo,ESPN
 2009-10-0164,Sturm Graz,Ferdinand Feldhofer,44,,amarelo,ESPN
@@ -3124,11 +3124,11 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0169,Mattersburg,Nedejko Malic,74,,amarelo,ESPN
 2009-10-0169,SV Ried,Markus Hammerer,90,,amarelo,ESPN
 2009-10-0169,SV Ried,Anel Hadzic,90,,vermelho,ESPN
-2009-10-0170,Wiener Neustadt,Guido Burgstaller,21,,amarelo,ESPN
-2009-10-0170,Wiener Neustadt,Ronald Gercaliu,24,,amarelo,ESPN
-2009-10-0170,Wiener Neustadt,Petr Johana,24,,vermelho,ESPN
-2009-10-0170,Wiener Neustadt,Hannes Aigner,39,,amarelo,ESPN
-2009-10-0170,Wiener Neustadt,Tomas Simkovic,72,,amarelo,ESPN
+2009-10-0170,SC Wiener Neustadt,Guido Burgstaller,21,,amarelo,ESPN
+2009-10-0170,SC Wiener Neustadt,Ronald Gercaliu,24,,amarelo,ESPN
+2009-10-0170,SC Wiener Neustadt,Petr Johana,24,,vermelho,ESPN
+2009-10-0170,SC Wiener Neustadt,Hannes Aigner,39,,amarelo,ESPN
+2009-10-0170,SC Wiener Neustadt,Tomas Simkovic,72,,amarelo,ESPN
 2009-10-0170,Sturm Graz,Christian Gratzei,90,,amarelo,ESPN
 2009-10-0171,Mattersburg,Robert Waltner,69,,amarelo,ESPN
 2009-10-0171,LASK,Christian Mayrleb,90,,amarelo,ESPN
@@ -3142,21 +3142,21 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0173,Red Bull Salzburg,Christian Schwegler,79,,amarelo,ESPN
 2009-10-0173,Red Bull Salzburg,Alexander Zickler,84,,amarelo,ESPN
 2009-10-0173,Austria Viena,Matthias Hattenberger,85,,amarelo,ESPN
-2009-10-0174,Austria Kärnten,Thomas Hinum,6,,amarelo,ESPN
-2009-10-0174,SV Ried,Ignacio Nacho,60,,amarelo,ESPN
-2009-10-0174,Austria Kärnten,Marco Salvatore,63,,amarelo,ESPN
-2009-10-0174,SV Ried,Florian Sturm,75,,amarelo,ESPN
-2009-10-0174,SV Ried,Thomas Gebauer,77,,amarelo,ESPN
-2009-10-0175,Kapfenberger SV,M Gollner,14,,amarelo,ESPN
-2009-10-0175,Wiener Neustadt,Patrick Wolf,36,,amarelo,ESPN
-2009-10-0175,Kapfenberger SV,Andreas Rauscher,60,,amarelo,ESPN
-2009-10-0175,Wiener Neustadt,Tomas Simkovic,61,,amarelo,ESPN
-2009-10-0175,Kapfenberger SV,Manuel Schmid,61,,amarelo,ESPN
-2009-10-0175,Wiener Neustadt,Vaclav Kolousek,83,,amarelo,ESPN
-2009-10-0176,Wiener Neustadt,Wolfgang Klapf,11,,amarelo,ESPN
-2009-10-0176,Wiener Neustadt,Michael Stanislaw,53,,amarelo,ESPN
-2009-10-0176,Wiener Neustadt,Christian Ramsebner,85,,amarelo,ESPN
-2009-10-0176,Wiener Neustadt,Michael Stanislaw,86,,vermelho,ESPN
+2009-10-0174,Kapfenberger SV,M Gollner,14,,amarelo,ESPN
+2009-10-0174,SC Wiener Neustadt,Patrick Wolf,36,,amarelo,ESPN
+2009-10-0174,Kapfenberger SV,Andreas Rauscher,60,,amarelo,ESPN
+2009-10-0174,SC Wiener Neustadt,Tomas Simkovic,61,,amarelo,ESPN
+2009-10-0174,Kapfenberger SV,Manuel Schmid,61,,amarelo,ESPN
+2009-10-0174,SC Wiener Neustadt,Vaclav Kolousek,83,,amarelo,ESPN
+2009-10-0175,Austria Kärnten,Thomas Hinum,6,,amarelo,ESPN
+2009-10-0175,SV Ried,Ignacio Nacho,60,,amarelo,ESPN
+2009-10-0175,Austria Kärnten,Marco Salvatore,63,,amarelo,ESPN
+2009-10-0175,SV Ried,Florian Sturm,75,,amarelo,ESPN
+2009-10-0175,SV Ried,Thomas Gebauer,77,,amarelo,ESPN
+2009-10-0176,SC Wiener Neustadt,Wolfgang Klapf,11,,amarelo,ESPN
+2009-10-0176,SC Wiener Neustadt,Michael Stanislaw,53,,amarelo,ESPN
+2009-10-0176,SC Wiener Neustadt,Christian Ramsebner,85,,amarelo,ESPN
+2009-10-0176,SC Wiener Neustadt,Michael Stanislaw,86,,vermelho,ESPN
 2009-10-0177,SV Ried,Ignacio Nacho,23,,amarelo,ESPN
 2009-10-0177,SV Ried,Markus Hammerer,60,,amarelo,ESPN
 2009-10-0177,Austria Viena,Tomas Jun,61,,amarelo,ESPN
@@ -3180,13 +3180,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0001,Red Bull Salzburg,David Goncalves,63,,amarelo,ESPN
 2010-11-0001,Red Bull Salzburg,Simon Cziommer,79,,amarelo,ESPN
 2010-11-0001,Kapfenberger SV,Rene Pitter,80,,amarelo,ESPN
-2010-11-0002,Sturm Graz,Roman Kienast,78,,amarelo,ESPN
-2010-11-0002,Sturm Graz,Sandro Foda,90,,amarelo,ESPN
-2010-11-0003,LASK,Daniel Sobkova,23,,amarelo,ESPN
-2010-11-0003,LASK,Pablo Vega Chinchilla,29,,vermelho,ESPN
-2010-11-0003,LASK,Thomas Piermayr,35,,amarelo,ESPN
-2010-11-0003,LASK,Leonhard Kaufmann,39,,vermelho,ESPN
-2010-11-0003,Wiener Neustadt,Michael Stanislaw,87,,amarelo,ESPN
+2010-11-0002,LASK,Daniel Sobkova,23,,amarelo,ESPN
+2010-11-0002,LASK,Pablo Vega Chinchilla,29,,vermelho,ESPN
+2010-11-0002,LASK,Thomas Piermayr,35,,amarelo,ESPN
+2010-11-0002,LASK,Leonhard Kaufmann,39,,vermelho,ESPN
+2010-11-0002,SC Wiener Neustadt,Michael Stanislaw,87,,amarelo,ESPN
+2010-11-0003,Sturm Graz,Roman Kienast,78,,amarelo,ESPN
+2010-11-0003,Sturm Graz,Sandro Foda,90,,amarelo,ESPN
 2010-11-0004,Austria Viena,Zlatko Junuzovic,38,,amarelo,ESPN
 2010-11-0004,Mattersburg,Patrick Farkas,48,,amarelo,ESPN
 2010-11-0004,Mattersburg,Manuel Seidl,64,,amarelo,ESPN
@@ -3211,9 +3211,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0007,Sturm Graz,Roman Kienast,85,,amarelo,ESPN
 2010-11-0008,LASK,Ulrich Winkler,21,,amarelo,ESPN
 2010-11-0009,Rapid Viena,Christopher Drazan,40,,amarelo,ESPN
-2010-11-0009,Wiener Neustadt,Mario Reiter,61,,amarelo,ESPN
-2010-11-0009,Wiener Neustadt,Saso Fornezzi,73,,amarelo,ESPN
-2010-11-0009,Wiener Neustadt,Mario Reiter,75,,vermelho,ESPN
+2010-11-0009,SC Wiener Neustadt,Mario Reiter,61,,amarelo,ESPN
+2010-11-0009,SC Wiener Neustadt,Saso Fornezzi,73,,amarelo,ESPN
+2010-11-0009,SC Wiener Neustadt,Mario Reiter,75,,vermelho,ESPN
 2010-11-0010,Mattersburg,Alois Holler,15,,amarelo,ESPN
 2010-11-0010,Mattersburg,Anton Pauschenwein,27,,amarelo,ESPN
 2010-11-0010,Mattersburg,Patrick Farkas,49,,amarelo,ESPN
@@ -3230,22 +3230,22 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0011,LASK,Florian Metz,90,,amarelo,ESPN
 2010-11-0012,Rapid Viena,Markus Katzer,78,,amarelo,ESPN
 2010-11-0012,Red Bull Salzburg,Franz Schiemer,88,,amarelo,ESPN
-2010-11-0013,Sturm Graz,Dominik Purcher,58,,amarelo,ESPN
-2010-11-0013,Sturm Graz,Ferdinand Feldhofer,76,,amarelo,ESPN
-2010-11-0013,Wacker Innsbruck (2002),Thomas Loffler,90,,amarelo,ESPN
-2010-11-0014,Wiener Neustadt,Christian Thonhofer,38,,amarelo,ESPN
-2010-11-0014,Wiener Neustadt,Alexander Grünwald,77,,amarelo,ESPN
-2010-11-0014,Wiener Neustadt,Guido Burgstaller,79,,amarelo,ESPN
+2010-11-0013,SC Wiener Neustadt,Christian Thonhofer,38,,amarelo,ESPN
+2010-11-0013,SC Wiener Neustadt,Alexander Grünwald,77,,amarelo,ESPN
+2010-11-0013,SC Wiener Neustadt,Guido Burgstaller,79,,amarelo,ESPN
+2010-11-0014,Sturm Graz,Dominik Purcher,58,,amarelo,ESPN
+2010-11-0014,Sturm Graz,Ferdinand Feldhofer,76,,amarelo,ESPN
+2010-11-0014,Wacker Innsbruck (2002),Thomas Loffler,90,,amarelo,ESPN
 2010-11-0015,Kapfenberger SV,Dominique Taboga,45,,amarelo,ESPN
 2010-11-0015,Kapfenberger SV,Ralph Spirk,77,,amarelo,ESPN
 2010-11-0015,LASK,Rene Aufhauser,88,,amarelo,ESPN
 2010-11-0016,Wacker Innsbruck (2002),Boris Prokopic,22,,amarelo,ESPN
 2010-11-0016,Mattersburg,Patrick Burger,24,,amarelo,ESPN
 2010-11-0016,Mattersburg,Markus Schmidt,58,,amarelo,ESPN
-2010-11-0017,Wiener Neustadt,Tomas Simkovic,38,,amarelo,ESPN
-2010-11-0017,Wiener Neustadt,Guido Burgstaller,57,,amarelo,ESPN
-2010-11-0017,Wiener Neustadt,Patrick Wolf,71,,amarelo,ESPN
-2010-11-0017,Wiener Neustadt,Michael Stanislaw,90,,amarelo,ESPN
+2010-11-0017,SC Wiener Neustadt,Tomas Simkovic,38,,amarelo,ESPN
+2010-11-0017,SC Wiener Neustadt,Guido Burgstaller,57,,amarelo,ESPN
+2010-11-0017,SC Wiener Neustadt,Patrick Wolf,71,,amarelo,ESPN
+2010-11-0017,SC Wiener Neustadt,Michael Stanislaw,90,,amarelo,ESPN
 2010-11-0018,SV Ried,Guillem Misut,34,,amarelo,ESPN
 2010-11-0018,SV Ried,Thomas Schrammel,36,,amarelo,ESPN
 2010-11-0018,SV Ried,Anel Hadzic,44,,amarelo,ESPN
@@ -3260,8 +3260,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0020,Austria Viena,Michael Liendl,60,,amarelo,ESPN
 2010-11-0020,Austria Viena,Marko Stankovic,81,,amarelo,ESPN
 2010-11-0020,Austria Viena,Thiago Schumacher,88,,amarelo,ESPN
-2010-11-0021,Wacker Innsbruck (2002),Alexander Hauser,20,,amarelo,ESPN
-2010-11-0021,LASK,Rene Aufhauser,75,,amarelo,ESPN
+2010-11-0022,Wacker Innsbruck (2002),Alexander Hauser,20,,amarelo,ESPN
+2010-11-0022,LASK,Rene Aufhauser,75,,amarelo,ESPN
 2010-11-0023,Mattersburg,Nedejko Malic,53,,amarelo,ESPN
 2010-11-0023,Rapid Viena,Tanju Kayman,60,,amarelo,ESPN
 2010-11-0023,Mattersburg,Michael Morz,72,,amarelo,ESPN
@@ -3281,24 +3281,24 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0027,Rapid Viena,Stefan Hoffmann,36,,amarelo,ESPN
 2010-11-0027,LASK,Alexander Zickler,70,,amarelo,ESPN
 2010-11-0027,LASK,Wolfgang Bubenik,80,,amarelo,ESPN
-2010-11-0028,Wiener Neustadt,Hannes Aigner,32,,amarelo,ESPN
+2010-11-0028,SC Wiener Neustadt,Hannes Aigner,32,,amarelo,ESPN
 2010-11-0028,Sturm Graz,Joachim Standfest,44,,amarelo,ESPN
 2010-11-0028,Sturm Graz,Gordon Schildenfeld,44,,amarelo,ESPN
 2010-11-0028,Sturm Graz,Dominik Purcher,53,,amarelo,ESPN
-2010-11-0028,Wiener Neustadt,Michael Stanislaw,58,,amarelo,ESPN
+2010-11-0028,SC Wiener Neustadt,Michael Stanislaw,58,,amarelo,ESPN
 2010-11-0028,Sturm Graz,Roman Kienast,70,,amarelo,ESPN
 2010-11-0028,Sturm Graz,Ferdinand Feldhofer,90,,amarelo,ESPN
-2010-11-0030,Sturm Graz,Joachim Standfest,39,,amarelo,ESPN
-2010-11-0030,Mattersburg,Manuel Seidl,40,,amarelo,ESPN
-2010-11-0030,Sturm Graz,Andreas Holzl,45,,amarelo,ESPN
-2010-11-0030,Mattersburg,Alois Holler,65,,amarelo,ESPN
-2010-11-0030,Mattersburg,Markus Schmidt,69,,amarelo,ESPN
-2010-11-0031,SV Ried,Hubert Auer,58,,vermelho,ESPN
-2010-11-0031,SV Ried,Mark Prettenthaler,72,,amarelo,ESPN
-2010-11-0032,Kapfenberger SV,Dominique Taboga,37,,amarelo,ESPN
-2010-11-0032,Kapfenberger SV,Boris Huttenbrenner,39,,amarelo,ESPN
-2010-11-0032,Wiener Neustadt,Tomas Simkovic,50,,amarelo,ESPN
-2010-11-0032,Kapfenberger SV,David Sencar,60,,amarelo,ESPN
+2010-11-0030,Kapfenberger SV,Dominique Taboga,37,,amarelo,ESPN
+2010-11-0030,Kapfenberger SV,Boris Huttenbrenner,39,,amarelo,ESPN
+2010-11-0030,SC Wiener Neustadt,Tomas Simkovic,50,,amarelo,ESPN
+2010-11-0030,Kapfenberger SV,David Sencar,60,,amarelo,ESPN
+2010-11-0031,Sturm Graz,Joachim Standfest,39,,amarelo,ESPN
+2010-11-0031,Mattersburg,Manuel Seidl,40,,amarelo,ESPN
+2010-11-0031,Sturm Graz,Andreas Holzl,45,,amarelo,ESPN
+2010-11-0031,Mattersburg,Alois Holler,65,,amarelo,ESPN
+2010-11-0031,Mattersburg,Markus Schmidt,69,,amarelo,ESPN
+2010-11-0032,SV Ried,Hubert Auer,58,,vermelho,ESPN
+2010-11-0032,SV Ried,Mark Prettenthaler,72,,amarelo,ESPN
 2010-11-0033,Rapid Viena,Andreas Dober,35,,amarelo,ESPN
 2010-11-0033,Austria Viena,Markus Suttner,42,,amarelo,ESPN
 2010-11-0033,Austria Viena,Zlatko Junuzovic,78,,amarelo,ESPN
@@ -3317,10 +3317,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0036,Kapfenberger SV,Dominique Taboga,68,,amarelo,ESPN
 2010-11-0036,Wacker Innsbruck (2002),Georg Harding,79,,amarelo,ESPN
 2010-11-0037,Mattersburg,Ilco Naumoski,23,,vermelho,ESPN
-2010-11-0037,Wiener Neustadt,Mario Reiter,35,,amarelo,ESPN
+2010-11-0037,SC Wiener Neustadt,Mario Reiter,35,,amarelo,ESPN
 2010-11-0037,Mattersburg,Stefan Ilsanker,45,,amarelo,ESPN
 2010-11-0037,Mattersburg,Nedejko Malic,58,,amarelo,ESPN
-2010-11-0037,Wiener Neustadt,Alexander Grünwald,84,,amarelo,ESPN
+2010-11-0037,SC Wiener Neustadt,Alexander Grünwald,84,,amarelo,ESPN
 2010-11-0037,Mattersburg,Robert Waltner,90,,amarelo,ESPN
 2010-11-0038,Rapid Viena,Ragnvald Soma,30,,amarelo,ESPN
 2010-11-0038,SV Ried,Florian Mader,39,,amarelo,ESPN
@@ -3344,9 +3344,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0041,SV Ried,Florian Mader,85,,vermelho,ESPN
 2010-11-0042,Wacker Innsbruck (2002),Fabian Koch,53,,amarelo,ESPN
 2010-11-0042,Wacker Innsbruck (2002),Pascal Grunwald,70,,amarelo,ESPN
-2010-11-0042,Wiener Neustadt,Michael Madl,85,,amarelo,ESPN
-2010-11-0042,Wiener Neustadt,Andreas Schicker,89,,amarelo,ESPN
-2010-11-0042,Wiener Neustadt,C Haselberger,90,,amarelo,ESPN
+2010-11-0042,SC Wiener Neustadt,Michael Madl,85,,amarelo,ESPN
+2010-11-0042,SC Wiener Neustadt,Andreas Schicker,89,,amarelo,ESPN
+2010-11-0042,SC Wiener Neustadt,C Haselberger,90,,amarelo,ESPN
 2010-11-0043,Sturm Graz,Patrick Mevoungou,77,,amarelo,ESPN
 2010-11-0043,Austria Viena,Georg Margreitter,89,,amarelo,ESPN
 2010-11-0044,Sturm Graz,Ferdinand Feldhofer,10,,amarelo,ESPN
@@ -3360,12 +3360,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0045,Mattersburg,Thomas,90,,amarelo,ESPN
 2010-11-0045,LASK,Rene Aufhauser,90,,vermelho,ESPN
 2010-11-0046,Wacker Innsbruck (2002),Ernst Obster,28,,amarelo,ESPN
-2010-11-0046,Wiener Neustadt,Guido Burgstaller,32,,amarelo,ESPN
-2010-11-0046,Wiener Neustadt,Tomas Simkovic,35,,amarelo,ESPN
-2010-11-0046,Wiener Neustadt,Alexander Grünwald,51,,amarelo,ESPN
+2010-11-0046,SC Wiener Neustadt,Guido Burgstaller,32,,amarelo,ESPN
+2010-11-0046,SC Wiener Neustadt,Tomas Simkovic,35,,amarelo,ESPN
+2010-11-0046,SC Wiener Neustadt,Alexander Grünwald,51,,amarelo,ESPN
 2010-11-0046,Wacker Innsbruck (2002),Harald Pichler,62,,amarelo,ESPN
-2010-11-0046,Wiener Neustadt,Saso Fornezzi,90,,amarelo,ESPN
-2010-11-0046,Wiener Neustadt,Patrick Wolf,90,,amarelo,ESPN
+2010-11-0046,SC Wiener Neustadt,Saso Fornezzi,90,,amarelo,ESPN
+2010-11-0046,SC Wiener Neustadt,Patrick Wolf,90,,amarelo,ESPN
 2010-11-0047,Kapfenberger SV,Stefan Erkinger,13,,amarelo,ESPN
 2010-11-0047,Kapfenberger SV,Mahmadnaim Sharifi,68,,amarelo,ESPN
 2010-11-0047,Kapfenberger SV,Mahmadnaim Sharifi,76,,vermelho,ESPN
@@ -3374,12 +3374,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0048,SV Ried,Mark Prettenthaler,43,,amarelo,ESPN
 2010-11-0048,Red Bull Salzburg,Simon Cziommer,51,,amarelo,ESPN
 2010-11-0048,Red Bull Salzburg,David Mendes Da Silva,59,,amarelo,ESPN
-2010-11-0049,Wiener Neustadt,Andreas Schicker,16,,amarelo,ESPN
+2010-11-0049,SC Wiener Neustadt,Andreas Schicker,16,,amarelo,ESPN
 2010-11-0049,LASK,Florian Hart,53,,amarelo,ESPN
 2010-11-0049,LASK,Christian Mayrleb,65,,amarelo,ESPN
-2010-11-0049,Wiener Neustadt,Tomas Simkovic,80,,amarelo,ESPN
-2010-11-0049,Wiener Neustadt,Christian Ramsebner,87,,amarelo,ESPN
-2010-11-0049,Wiener Neustadt,Michael Madl,90,,vermelho,ESPN
+2010-11-0049,SC Wiener Neustadt,Tomas Simkovic,80,,amarelo,ESPN
+2010-11-0049,SC Wiener Neustadt,Christian Ramsebner,87,,amarelo,ESPN
+2010-11-0049,SC Wiener Neustadt,Michael Madl,90,,vermelho,ESPN
 2010-11-0050,Rapid Viena,Veli Kavlak,8,,amarelo,ESPN
 2010-11-0050,Rapid Viena,Veli Kavlak,29,,vermelho,ESPN
 2010-11-0050,Wacker Innsbruck (2002),Jauregi Inaki Bea,40,,amarelo,ESPN
@@ -3409,21 +3409,21 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0056,Mattersburg,Alois Holler,68,,vermelho,ESPN
 2010-11-0056,Mattersburg,Thomas,72,,amarelo,ESPN
 2010-11-0056,Mattersburg,Patrick Burger,77,,amarelo,ESPN
-2010-11-0057,Red Bull Salzburg,Christian Schwegler,23,,amarelo,ESPN
-2010-11-0057,Red Bull Salzburg,Roman Wallner,61,,amarelo,ESPN
-2010-11-0057,Wacker Innsbruck (2002),Marcel Schreter,72,,amarelo,ESPN
-2010-11-0058,Rapid Viena,Tanju Kayman,25,,amarelo,ESPN
-2010-11-0058,Wiener Neustadt,Christian Thonhofer,35,,amarelo,ESPN
-2010-11-0058,Wiener Neustadt,Patrick Wolf,41,,amarelo,ESPN
-2010-11-0058,Rapid Viena,Tanju Kayman,51,,vermelho,ESPN
-2010-11-0058,Rapid Viena,Hamdi Salihi,52,,amarelo,ESPN
-2010-11-0058,Wiener Neustadt,Hannes Aigner,58,,amarelo,ESPN
-2010-11-0058,Wiener Neustadt,Andreas Schicker,59,,amarelo,ESPN
-2010-11-0058,Wiener Neustadt,Patrick Wolf,86,,vermelho,ESPN
+2010-11-0057,Rapid Viena,Tanju Kayman,25,,amarelo,ESPN
+2010-11-0057,SC Wiener Neustadt,Christian Thonhofer,35,,amarelo,ESPN
+2010-11-0057,SC Wiener Neustadt,Patrick Wolf,41,,amarelo,ESPN
+2010-11-0057,Rapid Viena,Tanju Kayman,51,,vermelho,ESPN
+2010-11-0057,Rapid Viena,Hamdi Salihi,52,,amarelo,ESPN
+2010-11-0057,SC Wiener Neustadt,Hannes Aigner,58,,amarelo,ESPN
+2010-11-0057,SC Wiener Neustadt,Andreas Schicker,59,,amarelo,ESPN
+2010-11-0057,SC Wiener Neustadt,Patrick Wolf,86,,vermelho,ESPN
+2010-11-0058,Red Bull Salzburg,Christian Schwegler,23,,amarelo,ESPN
+2010-11-0058,Red Bull Salzburg,Roman Wallner,61,,amarelo,ESPN
+2010-11-0058,Wacker Innsbruck (2002),Marcel Schreter,72,,amarelo,ESPN
 2010-11-0059,Wacker Innsbruck (2002),Alexander Hauser,74,,amarelo,ESPN
-2010-11-0060,Wiener Neustadt,Christian Ramsebner,21,,amarelo,ESPN
+2010-11-0060,SC Wiener Neustadt,Christian Ramsebner,21,,amarelo,ESPN
 2010-11-0060,Austria Viena,Roland Linz,45,,amarelo,ESPN
-2010-11-0060,Wiener Neustadt,Hannes Aigner,82,,amarelo,ESPN
+2010-11-0060,SC Wiener Neustadt,Hannes Aigner,82,,amarelo,ESPN
 2010-11-0061,LASK,Thomas Kramner,37,,amarelo,ESPN
 2010-11-0061,LASK,Justice Majabvi,57,,amarelo,ESPN
 2010-11-0062,Mattersburg,Manuel Seidl,68,,amarelo,ESPN
@@ -3447,9 +3447,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0067,Mattersburg,Michael Morz,90,,amarelo,ESPN
 2010-11-0068,Sturm Graz,Timo Perthel,38,,amarelo,ESPN
 2010-11-0068,Sturm Graz,Imre Szabics,74,,amarelo,ESPN
-2010-11-0069,Wiener Neustadt,Andreas Schicker,58,,amarelo,ESPN
+2010-11-0069,SC Wiener Neustadt,Andreas Schicker,58,,amarelo,ESPN
 2010-11-0069,Red Bull Salzburg,David Mendes Da Silva,63,,amarelo,ESPN
-2010-11-0069,Wiener Neustadt,Alexander Grünwald,84,,amarelo,ESPN
+2010-11-0069,SC Wiener Neustadt,Alexander Grünwald,84,,amarelo,ESPN
 2010-11-0070,Austria Viena,Michael Liendl,4,,amarelo,ESPN
 2010-11-0070,Kapfenberger SV,Dominique Taboga,56,,amarelo,ESPN
 2010-11-0070,Austria Viena,Marko Stankovic,72,,amarelo,ESPN
@@ -3471,13 +3471,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0072,Mattersburg,Patrick Burger,80,,vermelho,ESPN
 2010-11-0072,Rapid Viena,Tanju Kayman,87,,amarelo,ESPN
 2010-11-0072,Mattersburg,Thomas Borenitsch,90,,amarelo,ESPN
-2010-11-0073,Wiener Neustadt,Hannes Aigner,21,,amarelo,ESPN
+2010-11-0073,SC Wiener Neustadt,Hannes Aigner,21,,amarelo,ESPN
 2010-11-0073,SV Ried,Regueiro Ivan Carril,33,,amarelo,ESPN
-2010-11-0073,Wiener Neustadt,Christian Thonhofer,53,,amarelo,ESPN
-2010-11-0073,Wiener Neustadt,Michael Stanislaw,53,,amarelo,ESPN
-2010-11-0073,Wiener Neustadt,Alexander Grünwald,65,,amarelo,ESPN
+2010-11-0073,SC Wiener Neustadt,Christian Thonhofer,53,,amarelo,ESPN
+2010-11-0073,SC Wiener Neustadt,Michael Stanislaw,53,,amarelo,ESPN
+2010-11-0073,SC Wiener Neustadt,Alexander Grünwald,65,,amarelo,ESPN
 2010-11-0073,SV Ried,Mark Prettenthaler,71,,vermelho,ESPN
-2010-11-0073,Wiener Neustadt,Christian Ramsebner,80,,amarelo,ESPN
+2010-11-0073,SC Wiener Neustadt,Christian Ramsebner,80,,amarelo,ESPN
 2010-11-0074,Sturm Graz,Timo Perthel,57,,amarelo,ESPN
 2010-11-0074,Sturm Graz,Florian Kainz,72,,amarelo,ESPN
 2010-11-0074,Red Bull Salzburg,Rabiu Afolabi,76,,amarelo,ESPN
@@ -3504,7 +3504,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0077,Mattersburg,Dominik Doleschal,84,,amarelo,ESPN
 2010-11-0077,Mattersburg,P Chrappan,90,,amarelo,ESPN
 2010-11-0078,Sturm Graz,Patrick Mevoungou,30,,amarelo,ESPN
-2010-11-0078,Wiener Neustadt,Patrick Wolf,32,,amarelo,ESPN
+2010-11-0078,SC Wiener Neustadt,Patrick Wolf,32,,amarelo,ESPN
 2010-11-0078,Sturm Graz,Joachim Standfest,84,,amarelo,ESPN
 2010-11-0079,Austria Viena,Roland Linz,29,,amarelo,ESPN
 2010-11-0079,Wacker Innsbruck (2002),Georg Harding,60,,amarelo,ESPN
@@ -3515,12 +3515,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0080,Sturm Graz,Thomas Burgstaller,87,,amarelo,ESPN
 2010-11-0081,Kapfenberger SV,Umut Kocin,6,,amarelo,ESPN
 2010-11-0081,Kapfenberger SV,Dieter Elsneg,13,,amarelo,ESPN
-2010-11-0081,Wiener Neustadt,Alexander Grünwald,21,,amarelo,ESPN
+2010-11-0081,SC Wiener Neustadt,Alexander Grünwald,21,,amarelo,ESPN
 2010-11-0081,Kapfenberger SV,Boris Huttenbrenner,26,,amarelo,ESPN
 2010-11-0081,Kapfenberger SV,Christoph Kropfl,34,,amarelo,ESPN
-2010-11-0081,Wiener Neustadt,Hannes Aigner,54,,amarelo,ESPN
+2010-11-0081,SC Wiener Neustadt,Hannes Aigner,54,,amarelo,ESPN
 2010-11-0081,Kapfenberger SV,Matej Mavrič,65,,amarelo,ESPN
-2010-11-0081,Wiener Neustadt,Diego Viana,85,,amarelo,ESPN
+2010-11-0081,SC Wiener Neustadt,Diego Viana,85,,amarelo,ESPN
 2010-11-0082,LASK,Robert Schellander,44,,amarelo,ESPN
 2010-11-0082,Red Bull Salzburg,Eulogio Zarate,44,,amarelo,ESPN
 2010-11-0082,Red Bull Salzburg,Jakob Jantscher,67,,amarelo,ESPN
@@ -3539,14 +3539,14 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0086,Austria Viena,Peter Hlinka,28,,amarelo,ESPN
 2010-11-0086,Red Bull Salzburg,Roman Wallner,67,,amarelo,ESPN
 2010-11-0086,Red Bull Salzburg,Alan,82,,amarelo,ESPN
-2010-11-0087,LASK,Leonhard Kaufmann,90,,amarelo,ESPN
-2010-11-0088,Wacker Innsbruck (2002),Ernst Obster,20,,amarelo,ESPN
-2010-11-0088,Wacker Innsbruck (2002),Harald Pichler,39,,amarelo,ESPN
-2010-11-0088,Wacker Innsbruck (2002),Georg Harding,55,,amarelo,ESPN
-2010-11-0088,Kapfenberger SV,Deni Alar,55,,amarelo,ESPN
-2010-11-0088,Kapfenberger SV,Stefan Erkinger,90,,amarelo,ESPN
-2010-11-0089,Wiener Neustadt,Tomas Simkovic,49,,amarelo,ESPN
-2010-11-0089,Mattersburg,Alexander Pollhuber,75,,amarelo,ESPN
+2010-11-0087,SC Wiener Neustadt,Tomas Simkovic,49,,amarelo,ESPN
+2010-11-0087,Mattersburg,Alexander Pollhuber,75,,amarelo,ESPN
+2010-11-0088,LASK,Leonhard Kaufmann,90,,amarelo,ESPN
+2010-11-0089,Wacker Innsbruck (2002),Ernst Obster,20,,amarelo,ESPN
+2010-11-0089,Wacker Innsbruck (2002),Harald Pichler,39,,amarelo,ESPN
+2010-11-0089,Wacker Innsbruck (2002),Georg Harding,55,,amarelo,ESPN
+2010-11-0089,Kapfenberger SV,Deni Alar,55,,amarelo,ESPN
+2010-11-0089,Kapfenberger SV,Stefan Erkinger,90,,amarelo,ESPN
 2010-11-0090,SV Ried,Florian Mader,17,,amarelo,ESPN
 2010-11-0090,SV Ried,Oliver Glasner,20,,amarelo,ESPN
 2010-11-0090,Rapid Viena,Markus Heikkinen,54,,amarelo,ESPN
@@ -3565,19 +3565,19 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0093,Rapid Viena,Ragnvald Soma,58,,amarelo,ESPN
 2010-11-0093,Rapid Viena,Veli Kavlak,63,,amarelo,ESPN
 2010-11-0093,Wacker Innsbruck (2002),Boris Prokopic,67,,amarelo,ESPN
-2010-11-0094,Wiener Neustadt,Andreas Schicker,48,,amarelo,ESPN
+2010-11-0094,SC Wiener Neustadt,Andreas Schicker,48,,amarelo,ESPN
 2010-11-0094,SV Ried,Anel Hadzic,50,,amarelo,ESPN
 2010-11-0095,Sturm Graz,Joachim Standfest,23,,amarelo,ESPN
 2010-11-0095,Sturm Graz,Manuel Weber,56,,amarelo,ESPN
-2010-11-0098,Kapfenberger SV,Dominique Taboga,8,,amarelo,ESPN
-2010-11-0098,Sturm Graz,Ferdinand Feldhofer,18,,amarelo,ESPN
-2010-11-0098,Kapfenberger SV,Milan Fukal,34,,amarelo,ESPN
-2010-11-0098,Kapfenberger SV,Stefan Erkinger,57,,amarelo,ESPN
-2010-11-0098,Kapfenberger SV,Boris Huttenbrenner,63,,amarelo,ESPN
-2010-11-0099,Rapid Viena,Markus Katzer,24,,amarelo,ESPN
-2010-11-0099,Rapid Viena,Yasin Pehlivan,42,,amarelo,ESPN
-2010-11-0099,Wiener Neustadt,Tomas Simkovic,49,,amarelo,ESPN
-2010-11-0099,Wiener Neustadt,Christian Ramsebner,64,,amarelo,ESPN
+2010-11-0098,Rapid Viena,Markus Katzer,24,,amarelo,ESPN
+2010-11-0098,Rapid Viena,Yasin Pehlivan,42,,amarelo,ESPN
+2010-11-0098,SC Wiener Neustadt,Tomas Simkovic,49,,amarelo,ESPN
+2010-11-0098,SC Wiener Neustadt,Christian Ramsebner,64,,amarelo,ESPN
+2010-11-0099,Kapfenberger SV,Dominique Taboga,8,,amarelo,ESPN
+2010-11-0099,Sturm Graz,Ferdinand Feldhofer,18,,amarelo,ESPN
+2010-11-0099,Kapfenberger SV,Milan Fukal,34,,amarelo,ESPN
+2010-11-0099,Kapfenberger SV,Stefan Erkinger,57,,amarelo,ESPN
+2010-11-0099,Kapfenberger SV,Boris Huttenbrenner,63,,amarelo,ESPN
 2010-11-0100,Wacker Innsbruck (2002),Miran Burgic,15,,amarelo,ESPN
 2010-11-0100,Red Bull Salzburg,Roman Wallner,15,,amarelo,ESPN
 2010-11-0100,Wacker Innsbruck (2002),Georg Harding,23,,amarelo,ESPN
@@ -3586,10 +3586,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0100,Wacker Innsbruck (2002),Marcel Schreter,60,,amarelo,ESPN
 2010-11-0100,Wacker Innsbruck (2002),Marcel Schreter,61,,vermelho,ESPN
 2010-11-0100,Wacker Innsbruck (2002),Tomas Abraham,79,,amarelo,ESPN
-2010-11-0101,Wiener Neustadt,Christian Thonhofer,26,,amarelo,ESPN
+2010-11-0101,SC Wiener Neustadt,Christian Thonhofer,26,,amarelo,ESPN
 2010-11-0101,Austria Viena,Zlatko Junuzovic,39,,amarelo,ESPN
 2010-11-0101,Austria Viena,Marko Stankovic,45,,amarelo,ESPN
-2010-11-0101,Wiener Neustadt,Christian Thonhofer,55,,vermelho,ESPN
+2010-11-0101,SC Wiener Neustadt,Christian Thonhofer,55,,vermelho,ESPN
 2010-11-0101,Austria Viena,Nacer Barazite,71,,amarelo,ESPN
 2010-11-0102,Mattersburg,Alexander Pollhuber,11,,amarelo,ESPN
 2010-11-0102,Sturm Graz,Manuel Weber,64,,amarelo,ESPN
@@ -3618,13 +3618,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0106,Rapid Viena,Tanju Kayman,54,,amarelo,ESPN
 2010-11-0106,Kapfenberger SV,Mario Grgic,63,,amarelo,ESPN
 2010-11-0106,Rapid Viena,Markus Heikkinen,66,,amarelo,ESPN
-2010-11-0107,Mattersburg,Nedejko Malic,15,,amarelo,ESPN
-2010-11-0107,Mattersburg,Michael Morz,23,,amarelo,ESPN
-2010-11-0107,Mattersburg,P Chrappan,29,,amarelo,ESPN
-2010-11-0107,Mattersburg,Ivan Parlov,38,,amarelo,ESPN
-2010-11-0108,Red Bull Salzburg,Rabiu Afolabi,74,,amarelo,ESPN
-2010-11-0108,Red Bull Salzburg,Nikola Pokrivac,89,,amarelo,ESPN
-2010-11-0108,Wiener Neustadt,Guido Burgstaller,90,,amarelo,ESPN
+2010-11-0107,Red Bull Salzburg,Rabiu Afolabi,74,,amarelo,ESPN
+2010-11-0107,Red Bull Salzburg,Nikola Pokrivac,89,,amarelo,ESPN
+2010-11-0107,SC Wiener Neustadt,Guido Burgstaller,90,,amarelo,ESPN
+2010-11-0108,Mattersburg,Nedejko Malic,15,,amarelo,ESPN
+2010-11-0108,Mattersburg,Michael Morz,23,,amarelo,ESPN
+2010-11-0108,Mattersburg,P Chrappan,29,,amarelo,ESPN
+2010-11-0108,Mattersburg,Ivan Parlov,38,,amarelo,ESPN
 2010-11-0109,SV Ried,Florian Mader,12,,amarelo,ESPN
 2010-11-0109,Sturm Graz,Mario Haas,67,,amarelo,ESPN
 2010-11-0109,Sturm Graz,Manuel Weber,90,,amarelo,ESPN
@@ -3640,10 +3640,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0112,Kapfenberger SV,Milan Fukal,31,,amarelo,ESPN
 2010-11-0112,Kapfenberger SV,Boris Huttenbrenner,45,,amarelo,ESPN
 2010-11-0112,Red Bull Salzburg,Martin Hinteregger,88,,amarelo,ESPN
-2010-11-0113,Wiener Neustadt,Alexander Grünwald,30,,amarelo,ESPN
-2010-11-0113,Wiener Neustadt,Hannes Aigner,42,,amarelo,ESPN
+2010-11-0113,SC Wiener Neustadt,Alexander Grünwald,30,,amarelo,ESPN
+2010-11-0113,SC Wiener Neustadt,Hannes Aigner,42,,amarelo,ESPN
 2010-11-0113,LASK,Petr Lukas,44,,amarelo,ESPN
-2010-11-0113,Wiener Neustadt,Mario Reiter,80,,amarelo,ESPN
+2010-11-0113,SC Wiener Neustadt,Mario Reiter,80,,amarelo,ESPN
 2010-11-0114,Wacker Innsbruck (2002),Georg Harding,17,,amarelo,ESPN
 2010-11-0114,Wacker Innsbruck (2002),Jauregi Inaki Bea,40,,amarelo,ESPN
 2010-11-0114,Wacker Innsbruck (2002),Miran Burgic,60,,amarelo,ESPN
@@ -3654,14 +3654,14 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0115,Red Bull Salzburg,Martin Hinteregger,47,,amarelo,ESPN
 2010-11-0115,Mattersburg,Manuel Seidl,52,,amarelo,ESPN
 2010-11-0115,Mattersburg,Ivan Parlov,60,,amarelo,ESPN
-2010-11-0116,LASK,Wolfgang Bubenik,66,,amarelo,ESPN
-2010-11-0116,LASK,Alexander Zickler,66,,amarelo,ESPN
-2010-11-0116,Sturm Graz,Patrick Wolf,90,,amarelo,ESPN
-2010-11-0116,LASK,Haris Bukwa,90,,amarelo,ESPN
-2010-11-0117,Austria Viena,Marko Stankovic,54,,amarelo,ESPN
-2010-11-0117,Austria Viena,Florian Klein,65,,amarelo,ESPN
-2010-11-0118,Wiener Neustadt,Christian Ramsebner,29,,amarelo,ESPN
-2010-11-0118,Kapfenberger SV,Dominique Taboga,31,,amarelo,ESPN
+2010-11-0116,SC Wiener Neustadt,Christian Ramsebner,29,,amarelo,ESPN
+2010-11-0116,Kapfenberger SV,Dominique Taboga,31,,amarelo,ESPN
+2010-11-0117,LASK,Wolfgang Bubenik,66,,amarelo,ESPN
+2010-11-0117,LASK,Alexander Zickler,66,,amarelo,ESPN
+2010-11-0117,Sturm Graz,Patrick Wolf,90,,amarelo,ESPN
+2010-11-0117,LASK,Haris Bukwa,90,,amarelo,ESPN
+2010-11-0118,Austria Viena,Marko Stankovic,54,,amarelo,ESPN
+2010-11-0118,Austria Viena,Florian Klein,65,,amarelo,ESPN
 2010-11-0119,SV Ried,Ewald Brenner,11,,amarelo,ESPN
 2010-11-0119,Rapid Viena,Stefan Hoffmann,43,,amarelo,ESPN
 2010-11-0119,SV Ried,Mark Prettenthaler,59,,amarelo,ESPN
@@ -3686,8 +3686,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0123,SV Ried,Guillem Misut,90,,amarelo,ESPN
 2010-11-0123,SV Ried,Florian Mader,90,,amarelo,ESPN
 2010-11-0123,Red Bull Salzburg,Joaquin Antonio Boghossian,90,,amarelo,ESPN
-2010-11-0124,Wiener Neustadt,Andreas Schicker,31,,amarelo,ESPN
-2010-11-0124,Wiener Neustadt,Tomas Simkovic,49,,amarelo,ESPN
+2010-11-0124,SC Wiener Neustadt,Andreas Schicker,31,,amarelo,ESPN
+2010-11-0124,SC Wiener Neustadt,Tomas Simkovic,49,,amarelo,ESPN
 2010-11-0124,Sturm Graz,Silvije Cavlina,90,,amarelo,ESPN
 2010-11-0124,Sturm Graz,Ferdinand Feldhofer,90,,amarelo,ESPN
 2010-11-0125,Rapid Viena,Markus Katzer,30,,amarelo,ESPN
@@ -3709,36 +3709,36 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0127,LASK,Alexander Zickler,85,,amarelo,ESPN
 2010-11-0127,Rapid Viena,Ragnvald Soma,90,,amarelo,ESPN
 2010-11-0127,LASK,Leonhard Kaufmann,90,,amarelo,ESPN
-2010-11-0128,Sturm Graz,Timo Perthel,28,,amarelo,ESPN
-2010-11-0128,Wacker Innsbruck (2002),Miran Burgic,51,,amarelo,ESPN
-2010-11-0128,Sturm Graz,Mario Haas,85,,amarelo,ESPN
-2010-11-0128,Wacker Innsbruck (2002),Muhammed Ildiz,88,,amarelo,ESPN
-2010-11-0128,Wacker Innsbruck (2002),Jauregi Inaki Bea,89,,amarelo,ESPN
-2010-11-0129,Wiener Neustadt,Michael Madl,29,,amarelo,ESPN
-2010-11-0129,Wiener Neustadt,Hannes Aigner,41,,amarelo,ESPN
-2010-11-0129,Mattersburg,Markus Schmidt,51,,amarelo,ESPN
-2010-11-0129,Wiener Neustadt,Christian Ramsebner,61,,amarelo,ESPN
-2010-11-0129,Mattersburg,Christian Gartner,75,,amarelo,ESPN
+2010-11-0128,SC Wiener Neustadt,Michael Madl,29,,amarelo,ESPN
+2010-11-0128,SC Wiener Neustadt,Hannes Aigner,41,,amarelo,ESPN
+2010-11-0128,Mattersburg,Markus Schmidt,51,,amarelo,ESPN
+2010-11-0128,SC Wiener Neustadt,Christian Ramsebner,61,,amarelo,ESPN
+2010-11-0128,Mattersburg,Christian Gartner,75,,amarelo,ESPN
+2010-11-0129,Sturm Graz,Timo Perthel,28,,amarelo,ESPN
+2010-11-0129,Wacker Innsbruck (2002),Miran Burgic,51,,amarelo,ESPN
+2010-11-0129,Sturm Graz,Mario Haas,85,,amarelo,ESPN
+2010-11-0129,Wacker Innsbruck (2002),Muhammed Ildiz,88,,amarelo,ESPN
+2010-11-0129,Wacker Innsbruck (2002),Jauregi Inaki Bea,89,,amarelo,ESPN
 2010-11-0130,Austria Viena,Julian Baumgartlinger,52,,amarelo,ESPN
 2010-11-0131,Kapfenberger SV,Matej Mavrič,22,,amarelo,ESPN
 2010-11-0131,Austria Viena,Manuel Ortlechner,24,,amarelo,ESPN
 2010-11-0131,Austria Viena,Marko Stankovic,87,,amarelo,ESPN
-2010-11-0132,Mattersburg,Ivan Parlov,15,,amarelo,ESPN
-2010-11-0132,Mattersburg,Patrick Burger,80,,amarelo,ESPN
-2010-11-0132,Mattersburg,Ronald Spuller,82,,amarelo,ESPN
-2010-11-0132,SV Ried,Jan Marc Riegler,85,,amarelo,ESPN
-2010-11-0133,Sturm Graz,Patrick Wolf,4,,amarelo,ESPN
-2010-11-0133,Sturm Graz,Gordon Schildenfeld,33,,amarelo,ESPN
-2010-11-0133,Sturm Graz,Joachim Standfest,33,,amarelo,ESPN
-2010-11-0133,Sturm Graz,Patrick Mevoungou,53,,amarelo,ESPN
-2010-11-0133,Sturm Graz,Timo Perthel,81,,amarelo,ESPN
-2010-11-0134,Wiener Neustadt,Christian Thonhofer,31,,amarelo,ESPN
-2010-11-0134,Wiener Neustadt,Guido Burgstaller,37,,amarelo,ESPN
-2010-11-0134,Wiener Neustadt,Hannes Aigner,45,,amarelo,ESPN
-2010-11-0134,Wiener Neustadt,Christian Ramsebner,64,,amarelo,ESPN
-2010-11-0134,Wacker Innsbruck (2002),Andreas Bammer,71,,amarelo,ESPN
-2010-11-0134,Wacker Innsbruck (2002),Andreas Bammer,90,,vermelho,ESPN
-2010-11-0134,Wacker Innsbruck (2002),Ernst Obster,90,,vermelho,ESPN
+2010-11-0132,SC Wiener Neustadt,Christian Thonhofer,31,,amarelo,ESPN
+2010-11-0132,SC Wiener Neustadt,Guido Burgstaller,37,,amarelo,ESPN
+2010-11-0132,SC Wiener Neustadt,Hannes Aigner,45,,amarelo,ESPN
+2010-11-0132,SC Wiener Neustadt,Christian Ramsebner,64,,amarelo,ESPN
+2010-11-0132,Wacker Innsbruck (2002),Andreas Bammer,71,,amarelo,ESPN
+2010-11-0132,Wacker Innsbruck (2002),Andreas Bammer,90,,vermelho,ESPN
+2010-11-0132,Wacker Innsbruck (2002),Ernst Obster,90,,vermelho,ESPN
+2010-11-0133,Mattersburg,Ivan Parlov,15,,amarelo,ESPN
+2010-11-0133,Mattersburg,Patrick Burger,80,,amarelo,ESPN
+2010-11-0133,Mattersburg,Ronald Spuller,82,,amarelo,ESPN
+2010-11-0133,SV Ried,Jan Marc Riegler,85,,amarelo,ESPN
+2010-11-0134,Sturm Graz,Patrick Wolf,4,,amarelo,ESPN
+2010-11-0134,Sturm Graz,Gordon Schildenfeld,33,,amarelo,ESPN
+2010-11-0134,Sturm Graz,Joachim Standfest,33,,amarelo,ESPN
+2010-11-0134,Sturm Graz,Patrick Mevoungou,53,,amarelo,ESPN
+2010-11-0134,Sturm Graz,Timo Perthel,81,,amarelo,ESPN
 2010-11-0135,LASK,Thomas Piermayr,26,,amarelo,ESPN
 2010-11-0135,LASK,Petr Lukas,28,,amarelo,ESPN
 2010-11-0136,Mattersburg,Ivan Parlov,27,,amarelo,ESPN
@@ -3755,10 +3755,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0138,Red Bull Salzburg,Christoph Leitgeb,71,,amarelo,ESPN
 2010-11-0138,LASK,Petr Lukas,73,,amarelo,ESPN
 2010-11-0138,LASK,Klodian Duro,87,,amarelo,ESPN
-2010-11-0139,Wiener Neustadt,Tomas Simkovic,33,,amarelo,ESPN
+2010-11-0139,SC Wiener Neustadt,Tomas Simkovic,33,,amarelo,ESPN
 2010-11-0139,Wacker Innsbruck (2002),Tomas Abraham,38,,amarelo,ESPN
-2010-11-0139,Wiener Neustadt,Mario Reiter,54,,amarelo,ESPN
-2010-11-0139,Wiener Neustadt,Alexander Grünwald,60,,amarelo,ESPN
+2010-11-0139,SC Wiener Neustadt,Mario Reiter,54,,amarelo,ESPN
+2010-11-0139,SC Wiener Neustadt,Alexander Grünwald,60,,amarelo,ESPN
 2010-11-0139,Wacker Innsbruck (2002),Georg Harding,90,,amarelo,ESPN
 2010-11-0140,Austria Viena,Georg Margreitter,32,,amarelo,ESPN
 2010-11-0140,Austria Viena,Julian Baumgartlinger,71,,amarelo,ESPN
@@ -3778,13 +3778,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0144,Rapid Viena,Stefan Kulovits,20,,amarelo,ESPN
 2010-11-0144,Wacker Innsbruck (2002),Julius Perstaller,35,,amarelo,ESPN
 2010-11-0144,Wacker Innsbruck (2002),Jauregi Inaki Bea,63,,amarelo,ESPN
-2010-11-0145,Wiener Neustadt,Andreas Schicker,14,,amarelo,ESPN
-2010-11-0145,Wiener Neustadt,Hannes Aigner,45,,amarelo,ESPN
-2010-11-0145,Wiener Neustadt,Tomas Simkovic,59,,amarelo,ESPN
-2010-11-0145,Wiener Neustadt,Pavel Kostal,80,,amarelo,ESPN
-2010-11-0145,Wiener Neustadt,Pavel Kostal,85,,vermelho,ESPN
+2010-11-0145,SC Wiener Neustadt,Andreas Schicker,14,,amarelo,ESPN
+2010-11-0145,SC Wiener Neustadt,Hannes Aigner,45,,amarelo,ESPN
+2010-11-0145,SC Wiener Neustadt,Tomas Simkovic,59,,amarelo,ESPN
+2010-11-0145,SC Wiener Neustadt,Pavel Kostal,80,,amarelo,ESPN
+2010-11-0145,SC Wiener Neustadt,Pavel Kostal,85,,vermelho,ESPN
 2010-11-0145,SV Ried,Jan Marc Riegler,87,,amarelo,ESPN
-2010-11-0145,Wiener Neustadt,Guido Burgstaller,90,,amarelo,ESPN
+2010-11-0145,SC Wiener Neustadt,Guido Burgstaller,90,,amarelo,ESPN
 2010-11-0146,Sturm Graz,Samir Muratovic,44,,amarelo,ESPN
 2010-11-0146,Sturm Graz,Manuel Weber,48,,amarelo,ESPN
 2010-11-0146,Kapfenberger SV,Boris Huttenbrenner,53,,amarelo,ESPN
@@ -3792,11 +3792,11 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0147,LASK,Robert Schellander,15,,amarelo,ESPN
 2010-11-0147,Mattersburg,Michael Morz,35,,amarelo,ESPN
 2010-11-0147,LASK,Justice Majabvi,90,,amarelo,ESPN
-2010-11-0148,Wiener Neustadt,Alexander Grünwald,45,,amarelo,ESPN
-2010-11-0148,Wiener Neustadt,Wolfgang Klapf,49,,amarelo,ESPN
-2010-11-0148,Wiener Neustadt,Christian Ramsebner,67,,amarelo,ESPN
+2010-11-0148,SC Wiener Neustadt,Alexander Grünwald,45,,amarelo,ESPN
+2010-11-0148,SC Wiener Neustadt,Wolfgang Klapf,49,,amarelo,ESPN
+2010-11-0148,SC Wiener Neustadt,Christian Ramsebner,67,,amarelo,ESPN
 2010-11-0148,Rapid Viena,Jurgen Patocka,72,,amarelo,ESPN
-2010-11-0148,Wiener Neustadt,Mirnel Sadovic,72,,amarelo,ESPN
+2010-11-0148,SC Wiener Neustadt,Mirnel Sadovic,72,,amarelo,ESPN
 2010-11-0149,Wacker Innsbruck (2002),Harald Pichler,26,,amarelo,ESPN
 2010-11-0149,Wacker Innsbruck (2002),Alexander Hauser,65,,amarelo,ESPN
 2010-11-0149,Red Bull Salzburg,Milan Dudic,70,,amarelo,ESPN
@@ -3810,14 +3810,14 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0151,LASK,Wolfgang Bubenik,27,,amarelo,ESPN
 2010-11-0151,LASK,Rene Aufhauser,45,,amarelo,ESPN
 2010-11-0151,LASK,Haris Bukwa,45,,amarelo,ESPN
-2010-11-0152,Sturm Graz,Joachim Standfest,15,,amarelo,ESPN
-2010-11-0152,Mattersburg,Alexander Pollhuber,26,,amarelo,ESPN
-2010-11-0152,Mattersburg,P Chrappan,47,,amarelo,ESPN
-2010-11-0153,Kapfenberger SV,Dominique Taboga,12,,amarelo,ESPN
-2010-11-0153,Wacker Innsbruck (2002),Pascal Grunwald,31,,amarelo,ESPN
-2010-11-0153,Wacker Innsbruck (2002),Jauregi Inaki Bea,55,,amarelo,ESPN
-2010-11-0153,Kapfenberger SV,Ralph Spirk,82,,amarelo,ESPN
-2010-11-0154,Wiener Neustadt,Hannes Aigner,42,,amarelo,ESPN
+2010-11-0152,SC Wiener Neustadt,Hannes Aigner,42,,amarelo,ESPN
+2010-11-0153,Sturm Graz,Joachim Standfest,15,,amarelo,ESPN
+2010-11-0153,Mattersburg,Alexander Pollhuber,26,,amarelo,ESPN
+2010-11-0153,Mattersburg,P Chrappan,47,,amarelo,ESPN
+2010-11-0154,Kapfenberger SV,Dominique Taboga,12,,amarelo,ESPN
+2010-11-0154,Wacker Innsbruck (2002),Pascal Grunwald,31,,amarelo,ESPN
+2010-11-0154,Wacker Innsbruck (2002),Jauregi Inaki Bea,55,,amarelo,ESPN
+2010-11-0154,Kapfenberger SV,Ralph Spirk,82,,amarelo,ESPN
 2010-11-0155,Rapid Viena,Markus Katzer,36,,amarelo,ESPN
 2010-11-0155,Rapid Viena,Stefan Hoffmann,43,,amarelo,ESPN
 2010-11-0155,Rapid Viena,Boris Prokopic,45,,amarelo,ESPN
@@ -3840,10 +3840,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0158,Mattersburg,Ilco Naumoski,28,,amarelo,ESPN
 2010-11-0158,Mattersburg,Manuel Seidl,73,,amarelo,ESPN
 2010-11-0158,Mattersburg,Alois Holler,90,,amarelo,ESPN
-2010-11-0159,Wiener Neustadt,Andreas Schicker,28,,amarelo,ESPN
-2010-11-0159,Wiener Neustadt,Michael Madl,37,,amarelo,ESPN
+2010-11-0159,SC Wiener Neustadt,Andreas Schicker,28,,amarelo,ESPN
+2010-11-0159,SC Wiener Neustadt,Michael Madl,37,,amarelo,ESPN
 2010-11-0159,Red Bull Salzburg,Jakob Jantscher,38,,amarelo,ESPN
-2010-11-0159,Wiener Neustadt,Tomas Simkovic,68,,amarelo,ESPN
+2010-11-0159,SC Wiener Neustadt,Tomas Simkovic,68,,amarelo,ESPN
 2010-11-0160,Sturm Graz,Ferdinand Feldhofer,54,,amarelo,ESPN
 2010-11-0160,SV Ried,Regueiro Ivan Carril,57,,amarelo,ESPN
 2010-11-0160,Sturm Graz,Joachim Standfest,62,,amarelo,ESPN
@@ -3860,40 +3860,40 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0162,Rapid Viena,Markus Heikkinen,80,,amarelo,ESPN
 2010-11-0162,Mattersburg,Stefan Ilsanker,81,,amarelo,ESPN
 2010-11-0162,Rapid Viena,Stefan Hoffmann,90,,amarelo,ESPN
-2010-11-0163,Austria Viena,Nacer Barazite,0,,amarelo,ESPN
-2010-11-0163,Sturm Graz,Dominik Purcher,24,,amarelo,ESPN
-2010-11-0163,Austria Viena,Zlatko Junuzovic,28,,amarelo,ESPN
-2010-11-0163,Sturm Graz,Joachim Standfest,42,,amarelo,ESPN
-2010-11-0163,Austria Viena,Julian Baumgartlinger,62,,amarelo,ESPN
-2010-11-0163,Sturm Graz,Dominik Purcher,69,,vermelho,ESPN
-2010-11-0163,Sturm Graz,Gordon Schildenfeld,75,,amarelo,ESPN
-2010-11-0163,Austria Viena,Roland Linz,84,,amarelo,ESPN
-2010-11-0163,Austria Viena,Nacer Barazite,86,,vermelho,ESPN
-2010-11-0164,Wacker Innsbruck (2002),Harald Pichler,35,,amarelo,ESPN
-2010-11-0164,Wacker Innsbruck (2002),Julius Perstaller,43,,amarelo,ESPN
-2010-11-0164,SV Ried,Anel Hadzic,53,,amarelo,ESPN
-2010-11-0164,SV Ried,Guillem Misut,53,,amarelo,ESPN
-2010-11-0164,SV Ried,Florian Mader,56,,amarelo,ESPN
-2010-11-0164,SV Ried,Thomas Schrammel,64,,amarelo,ESPN
-2010-11-0164,Wacker Innsbruck (2002),Tomas Abraham,76,,amarelo,ESPN
-2010-11-0164,Wacker Innsbruck (2002),Marcel Schreter,78,,vermelho,ESPN
-2010-11-0164,Wacker Innsbruck (2002),Harald Pichler,80,,vermelho,ESPN
-2010-11-0164,SV Ried,Thomas Schrammel,83,,vermelho,ESPN
-2010-11-0164,Wacker Innsbruck (2002),Marco Kofler,90,,amarelo,ESPN
-2010-11-0165,Wiener Neustadt,Alexander Grünwald,45,,amarelo,ESPN
-2010-11-0165,Wiener Neustadt,Michael Madl,59,,amarelo,ESPN
-2010-11-0165,LASK,Haris Bukwa,65,,amarelo,ESPN
-2010-11-0165,LASK,Emanuel Schreiner,72,,amarelo,ESPN
-2010-11-0165,Wiener Neustadt,Christian Ramsebner,83,,amarelo,ESPN
-2010-11-0165,LASK,Florian Metz,90,,amarelo,ESPN
+2010-11-0163,SC Wiener Neustadt,Alexander Grünwald,45,,amarelo,ESPN
+2010-11-0163,SC Wiener Neustadt,Michael Madl,59,,amarelo,ESPN
+2010-11-0163,LASK,Haris Bukwa,65,,amarelo,ESPN
+2010-11-0163,LASK,Emanuel Schreiner,72,,amarelo,ESPN
+2010-11-0163,SC Wiener Neustadt,Christian Ramsebner,83,,amarelo,ESPN
+2010-11-0163,LASK,Florian Metz,90,,amarelo,ESPN
+2010-11-0164,Austria Viena,Nacer Barazite,0,,amarelo,ESPN
+2010-11-0164,Sturm Graz,Dominik Purcher,24,,amarelo,ESPN
+2010-11-0164,Austria Viena,Zlatko Junuzovic,28,,amarelo,ESPN
+2010-11-0164,Sturm Graz,Joachim Standfest,42,,amarelo,ESPN
+2010-11-0164,Austria Viena,Julian Baumgartlinger,62,,amarelo,ESPN
+2010-11-0164,Sturm Graz,Dominik Purcher,69,,vermelho,ESPN
+2010-11-0164,Sturm Graz,Gordon Schildenfeld,75,,amarelo,ESPN
+2010-11-0164,Austria Viena,Roland Linz,84,,amarelo,ESPN
+2010-11-0164,Austria Viena,Nacer Barazite,86,,vermelho,ESPN
+2010-11-0165,Wacker Innsbruck (2002),Harald Pichler,35,,amarelo,ESPN
+2010-11-0165,Wacker Innsbruck (2002),Julius Perstaller,43,,amarelo,ESPN
+2010-11-0165,SV Ried,Anel Hadzic,53,,amarelo,ESPN
+2010-11-0165,SV Ried,Guillem Misut,53,,amarelo,ESPN
+2010-11-0165,SV Ried,Florian Mader,56,,amarelo,ESPN
+2010-11-0165,SV Ried,Thomas Schrammel,64,,amarelo,ESPN
+2010-11-0165,Wacker Innsbruck (2002),Tomas Abraham,76,,amarelo,ESPN
+2010-11-0165,Wacker Innsbruck (2002),Marcel Schreter,78,,vermelho,ESPN
+2010-11-0165,Wacker Innsbruck (2002),Harald Pichler,80,,vermelho,ESPN
+2010-11-0165,SV Ried,Thomas Schrammel,83,,vermelho,ESPN
+2010-11-0165,Wacker Innsbruck (2002),Marco Kofler,90,,amarelo,ESPN
 2010-11-0166,Wacker Innsbruck (2002),Ernst Obster,35,,amarelo,ESPN
 2010-11-0166,Wacker Innsbruck (2002),Martin Svejnoha,54,,amarelo,ESPN
 2010-11-0166,Wacker Innsbruck (2002),Miran Burgic,65,,amarelo,ESPN
 2010-11-0166,Wacker Innsbruck (2002),Dario Dakovic,74,,amarelo,ESPN
 2010-11-0166,Austria Viena,Michael Liendl,90,,amarelo,ESPN
 2010-11-0167,Kapfenberger SV,Matej Mavrič,19,,amarelo,ESPN
-2010-11-0167,Wiener Neustadt,Edin Salkic,24,,amarelo,ESPN
-2010-11-0167,Wiener Neustadt,Christian Ramsebner,90,,amarelo,ESPN
+2010-11-0167,SC Wiener Neustadt,Edin Salkic,24,,amarelo,ESPN
+2010-11-0167,SC Wiener Neustadt,Christian Ramsebner,90,,amarelo,ESPN
 2010-11-0168,LASK,Daniel Kogler,24,,amarelo,ESPN
 2010-11-0168,LASK,Emin Sulimani,29,,amarelo,ESPN
 2010-11-0168,Sturm Graz,Florian Kainz,54,,amarelo,ESPN
@@ -3920,13 +3920,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0173,Red Bull Salzburg,Milan Dudic,55,,amarelo,ESPN
 2010-11-0173,Red Bull Salzburg,Eulogio Zarate,56,,amarelo,ESPN
 2010-11-0173,SV Ried,Markus Hammerer,70,,amarelo,ESPN
-2010-11-0174,LASK,Florian Hart,30,,amarelo,ESPN
-2010-11-0174,LASK,Daniel Kogler,40,,amarelo,ESPN
-2010-11-0175,Wiener Neustadt,Wolfgang Klapf,19,,amarelo,ESPN
-2010-11-0175,Sturm Graz,Manuel Weber,25,,amarelo,ESPN
-2010-11-0175,Wiener Neustadt,Alexander Grünwald,63,,amarelo,ESPN
-2010-11-0175,Sturm Graz,Thomas Burgstaller,74,,amarelo,ESPN
-2010-11-0175,Wiener Neustadt,Edin Salkic,86,,amarelo,ESPN
+2010-11-0174,SC Wiener Neustadt,Wolfgang Klapf,19,,amarelo,ESPN
+2010-11-0174,Sturm Graz,Manuel Weber,25,,amarelo,ESPN
+2010-11-0174,SC Wiener Neustadt,Alexander Grünwald,63,,amarelo,ESPN
+2010-11-0174,Sturm Graz,Thomas Burgstaller,74,,amarelo,ESPN
+2010-11-0174,SC Wiener Neustadt,Edin Salkic,86,,amarelo,ESPN
+2010-11-0175,LASK,Florian Hart,30,,amarelo,ESPN
+2010-11-0175,LASK,Daniel Kogler,40,,amarelo,ESPN
 2010-11-0176,Red Bull Salzburg,Roman Wallner,28,,amarelo,ESPN
 2010-11-0176,Austria Viena,Julian Baumgartlinger,46,,amarelo,ESPN
 2010-11-0176,Austria Viena,Manuel Ortlechner,49,,amarelo,ESPN
@@ -3939,11 +3939,11 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0177,Rapid Viena,Markus Katzer,88,,amarelo,ESPN
 2010-11-0177,LASK,Rene Aufhauser,90,,amarelo,ESPN
 2010-11-0178,Mattersburg,Nedejko Malic,14,,vermelho,ESPN
-2010-11-0178,Wiener Neustadt,Tomas Simkovic,16,,amarelo,ESPN
+2010-11-0178,SC Wiener Neustadt,Tomas Simkovic,16,,amarelo,ESPN
 2010-11-0178,Mattersburg,Ilco Naumoski,34,,amarelo,ESPN
-2010-11-0178,Wiener Neustadt,Thomas Kral,63,,amarelo,ESPN
-2010-11-0178,Wiener Neustadt,Thomas Helly,80,,amarelo,ESPN
-2010-11-0178,Wiener Neustadt,Michael Madl,85,,amarelo,ESPN
+2010-11-0178,SC Wiener Neustadt,Thomas Kral,63,,amarelo,ESPN
+2010-11-0178,SC Wiener Neustadt,Thomas Helly,80,,amarelo,ESPN
+2010-11-0178,SC Wiener Neustadt,Michael Madl,85,,amarelo,ESPN
 2010-11-0179,Kapfenberger SV,Mahmadnaim Sharifi,50,,amarelo,ESPN
 2010-11-0179,Kapfenberger SV,Robert Gucher,69,,amarelo,ESPN
 2010-11-0180,Wacker Innsbruck (2002),Alexander Hauser,32,,amarelo,ESPN
@@ -3962,7 +3962,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-13-0060,Austria Viena,Alexander Gorgon,52,,amarelo,ESPN
 2012-13-0071,Mattersburg,Philipp Steiner,75,,amarelo,ESPN
 2012-13-0071,SV Ried,Thomas Reifeltshammer,80,,amarelo,ESPN
-2012-13-0148,SV Ried,Clement Walch,71,,amarelo,ESPN
+2012-13-0149,SV Ried,Clement Walch,71,,amarelo,ESPN
 2013-14-0089,Red Bull Salzburg,Alan,49,,amarelo,ESPN
 2013-14-0162,Austria Viena,Markus Suttner,76,,amarelo,ESPN
 2014-15-0021,Admira Wacker,Stephan Zwierschitz,63,,amarelo,ESPN
@@ -3986,23 +3986,23 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-15-0094,Sturm Graz,Martin Ehrenreich,28,,amarelo,ESPN
 2014-15-0094,Rheindorf Altach,Felix Roth,57,,amarelo,ESPN
 2014-15-0095,SV Ried,Harald Pichler,10,,amarelo,ESPN
-2014-15-0095,Wiener Neustadt,Christoph Freitag,38,,amarelo,ESPN
-2014-15-0095,Wiener Neustadt,Lukas Denner,80,,amarelo,ESPN
+2014-15-0095,SC Wiener Neustadt,Christoph Freitag,38,,amarelo,ESPN
+2014-15-0095,SC Wiener Neustadt,Lukas Denner,80,,amarelo,ESPN
 2014-15-0100,Sturm Graz,Michael Madl,43,,amarelo,ESPN
-2014-15-0106,SV Ried,Bernhard Janeczek,86,,amarelo,ESPN
+2014-15-0107,SV Ried,Bernhard Janeczek,86,,amarelo,ESPN
 2014-15-0146,Admira Wacker,Issiaka Ouedraogo,44,,amarelo,ESPN
 2014-15-0146,Admira Wacker,Christoph Schosswendtner,50,,amarelo,ESPN
 2014-15-0146,Admira Wacker,Philipp Malicsek,53,,amarelo,ESPN
 2014-15-0146,Rapid Viena,Philipp Schobesberger,73,,amarelo,ESPN
 2014-15-0148,Sturm Graz,Anel Hadzic,30,,amarelo,ESPN
-2014-15-0148,Wiener Neustadt,Reinhold Ranftl,45,,amarelo,ESPN
-2014-15-0148,Wiener Neustadt,Sebastian Wimmer,58,,amarelo,ESPN
+2014-15-0148,SC Wiener Neustadt,Reinhold Ranftl,45,,amarelo,ESPN
+2014-15-0148,SC Wiener Neustadt,Sebastian Wimmer,58,,amarelo,ESPN
 2014-15-0148,Sturm Graz,Lukas Spendlhofer,72,,amarelo,ESPN
 2014-15-0148,Sturm Graz,Andreas Pfingstner,77,,amarelo,ESPN
 2014-15-0148,Sturm Graz,Donis Avdijaj,89,,amarelo,ESPN
-2014-15-0148,Wiener Neustadt,Mark Prettenthaler,90,4,amarelo,ESPN
+2014-15-0148,SC Wiener Neustadt,Mark Prettenthaler,90,4,amarelo,ESPN
 2014-15-0148,Sturm Graz,Roman Kienast,90,5,amarelo,ESPN
-2014-15-0148,Wiener Neustadt,Adam Susac,90,5,amarelo,ESPN
+2014-15-0148,SC Wiener Neustadt,Adam Susac,90,5,amarelo,ESPN
 2014-15-0149,Grödig,Lucas Venuto,23,,amarelo,ESPN
 2014-15-0149,Wolfsberger AC,Michael Sollbauer,69,,amarelo,ESPN
 2014-15-0149,Grödig,Tomi Correa,78,,amarelo,ESPN
@@ -4013,8 +4013,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-15-0151,SV Ried,Stefan Lainer,71,,amarelo,ESPN
 2014-15-0151,Admira Wacker,Konstantin Kerschbaumer,89,,amarelo,ESPN
 2014-15-0151,Admira Wacker,Markus Katzer,90,2,amarelo,ESPN
-2014-15-0152,Wiener Neustadt,Lukas Denner,28,,amarelo,ESPN
-2014-15-0152,Wiener Neustadt,Kristijan Dobras,65,,amarelo,ESPN
+2014-15-0152,SC Wiener Neustadt,Lukas Denner,28,,amarelo,ESPN
+2014-15-0152,SC Wiener Neustadt,Kristijan Dobras,65,,amarelo,ESPN
 2014-15-0152,Austria Viena,Manuel Ortlechner,65,,amarelo,ESPN
 2014-15-0152,Austria Viena,Thomas,90,3,amarelo,ESPN
 2014-15-0153,Red Bull Salzburg,Jonatan Soriano,50,,amarelo,ESPN
@@ -4043,14 +4043,14 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-15-0156,Sturm Graz,Thorsten Schick,83,,amarelo,ESPN
 2014-15-0157,Red Bull Salzburg,Benno Schmitz,47,,amarelo,ESPN
 2014-15-0157,Admira Wacker,Richard Windbichler,61,,amarelo,ESPN
-2014-15-0158,SV Ried,Petar Filipovic,43,,amarelo,ESPN
-2014-15-0158,SV Ried,Thomas Reifeltshammer,49,,amarelo,ESPN
-2014-15-0159,Grödig,Robert Strobl,14,,amarelo,ESPN
-2014-15-0159,Grödig,Lucas Venuto,27,,amarelo,ESPN
-2014-15-0159,Grödig,Matthias Maak,40,,amarelo,ESPN
-2014-15-0159,Grödig,Timo Brauer,54,,amarelo,ESPN
-2014-15-0159,Wiener Neustadt,Reinhold Ranftl,66,,amarelo,ESPN
-2014-15-0159,Grödig,P Huspek,75,,amarelo,ESPN
+2014-15-0158,Grödig,Robert Strobl,14,,amarelo,ESPN
+2014-15-0158,Grödig,Lucas Venuto,27,,amarelo,ESPN
+2014-15-0158,Grödig,Matthias Maak,40,,amarelo,ESPN
+2014-15-0158,Grödig,Timo Brauer,54,,amarelo,ESPN
+2014-15-0158,SC Wiener Neustadt,Reinhold Ranftl,66,,amarelo,ESPN
+2014-15-0158,Grödig,P Huspek,75,,amarelo,ESPN
+2014-15-0159,SV Ried,Petar Filipovic,43,,amarelo,ESPN
+2014-15-0159,SV Ried,Thomas Reifeltshammer,49,,amarelo,ESPN
 2014-15-0160,Rapid Viena,Thomas Schramml,13,,amarelo,ESPN
 2014-15-0160,Rheindorf Altach,Benedikt Zech,21,,amarelo,ESPN
 2014-15-0160,Rheindorf Altach,Hannes Aigner,58,,amarelo,ESPN
@@ -4061,8 +4061,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-15-0161,Admira Wacker,Issiaka Ouedraogo,25,,amarelo,ESPN
 2014-15-0161,Admira Wacker,Richard Windbichler,48,,amarelo,ESPN
 2014-15-0161,Admira Wacker,Christoph Schosswendtner,55,,amarelo,ESPN
-2014-15-0161,Wiener Neustadt,Tobias Kainz,67,,amarelo,ESPN
-2014-15-0161,Wiener Neustadt,Dominik Hofbauer,74,,amarelo,ESPN
+2014-15-0161,SC Wiener Neustadt,Tobias Kainz,67,,amarelo,ESPN
+2014-15-0161,SC Wiener Neustadt,Dominik Hofbauer,74,,amarelo,ESPN
 2014-15-0161,Admira Wacker,Markus Katzer,82,,amarelo,ESPN
 2014-15-0162,SV Ried,Thomas Reifeltshammer,29,,amarelo,ESPN
 2014-15-0162,Grödig,Christoph Martschinko,38,,amarelo,ESPN
@@ -4095,26 +4095,26 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-15-0167,Admira Wacker,Eldis Bajrami,56,,amarelo,ESPN
 2014-15-0167,Austria Viena,Christian Ramsebner,73,,amarelo,ESPN
 2014-15-0167,Admira Wacker,Jorg Siebenhandl,90,3,amarelo,ESPN
-2014-15-0168,Red Bull Salzburg,Stefan Ilsanker,48,,amarelo,ESPN
-2014-15-0168,Sturm Graz,David Schloffer,54,,amarelo,ESPN
-2014-15-0168,Sturm Graz,Michael Madl,60,,amarelo,ESPN
-2014-15-0168,Red Bull Salzburg,Takumi Minamino,69,,amarelo,ESPN
-2014-15-0168,Sturm Graz,Donis Avdijaj,73,,amarelo,ESPN
-2014-15-0168,Red Bull Salzburg,Valon Berisha,78,,amarelo,ESPN
-2014-15-0168,Sturm Graz,Simon Piesinger,85,,amarelo,ESPN
-2014-15-0169,Wolfsberger AC,Dario Baldauf,6,,amarelo,ESPN
-2014-15-0169,Wolfsberger AC,Peter Tschernegg,52,,amarelo,ESPN
-2014-15-0169,Wolfsberger AC,Daniel Drescher,65,,amarelo,ESPN
-2014-15-0169,Wiener Neustadt,Tobias Kainz,67,,amarelo,ESPN
+2014-15-0168,Wolfsberger AC,Dario Baldauf,6,,amarelo,ESPN
+2014-15-0168,Wolfsberger AC,Peter Tschernegg,52,,amarelo,ESPN
+2014-15-0168,Wolfsberger AC,Daniel Drescher,65,,amarelo,ESPN
+2014-15-0168,SC Wiener Neustadt,Tobias Kainz,67,,amarelo,ESPN
+2014-15-0169,Red Bull Salzburg,Stefan Ilsanker,48,,amarelo,ESPN
+2014-15-0169,Sturm Graz,David Schloffer,54,,amarelo,ESPN
+2014-15-0169,Sturm Graz,Michael Madl,60,,amarelo,ESPN
+2014-15-0169,Red Bull Salzburg,Takumi Minamino,69,,amarelo,ESPN
+2014-15-0169,Sturm Graz,Donis Avdijaj,73,,amarelo,ESPN
+2014-15-0169,Red Bull Salzburg,Valon Berisha,78,,amarelo,ESPN
+2014-15-0169,Sturm Graz,Simon Piesinger,85,,amarelo,ESPN
 2014-15-0170,Admira Wacker,Richard Windbichler,27,,amarelo,ESPN
 2014-15-0170,Sturm Graz,Simon Piesinger,40,,amarelo,ESPN
 2014-15-0170,Sturm Graz,Martin Ehrenreich,53,,amarelo,ESPN
 2014-15-0170,Admira Wacker,Stephan Auer,74,,amarelo,ESPN
 2014-15-0170,Sturm Graz,Daniel Offenbacher,78,,amarelo,ESPN
 2014-15-0170,Sturm Graz,Anel Hadzic,90,,amarelo,ESPN
-2014-15-0171,Wiener Neustadt,Christoph Freitag,26,,amarelo,ESPN
-2014-15-0171,Wiener Neustadt,Reinhold Ranftl,41,,amarelo,ESPN
-2014-15-0171,Wiener Neustadt,Conor O'Brien,43,,amarelo,ESPN
+2014-15-0171,SC Wiener Neustadt,Christoph Freitag,26,,amarelo,ESPN
+2014-15-0171,SC Wiener Neustadt,Reinhold Ranftl,41,,amarelo,ESPN
+2014-15-0171,SC Wiener Neustadt,Conor O'Brien,43,,amarelo,ESPN
 2014-15-0172,Wolfsberger AC,Herve Marouf Oussale Oubalenga,51,,amarelo,ESPN
 2014-15-0172,Red Bull Salzburg,Martin Hinteregger,59,,amarelo,ESPN
 2014-15-0173,Grödig,Christoph Martschinko,4,,amarelo,ESPN
@@ -4133,8 +4133,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-15-0176,Austria Viena,Christian Ramsebner,78,,amarelo,ESPN
 2014-15-0177,Grödig,Cican Stankovic,70,,amarelo,ESPN
 2014-15-0177,Admira Wacker,Toni Vastic,82,,amarelo,ESPN
-2014-15-0178,Sturm Graz,Anel Hadzic,24,,amarelo,ESPN
-2014-15-0178,SV Ried,Thomas Reifeltshammer,83,,amarelo,ESPN
+2014-15-0179,Sturm Graz,Anel Hadzic,24,,amarelo,ESPN
+2014-15-0179,SV Ried,Thomas Reifeltshammer,83,,amarelo,ESPN
 2014-15-0180,Wolfsberger AC,Boris Huttenbrenner,44,,amarelo,ESPN
 2014-15-0180,Rapid Viena,Maximilian Hofmann,75,,amarelo,ESPN
 2015-16-0001,Grödig,Roman Wallner,35,,amarelo,ESPN

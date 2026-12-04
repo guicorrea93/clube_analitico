@@ -4258,7 +4258,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,1,Chalkidona,5,3,1,1,0,0,1,0,meio
 2004/05,1,Iraklis,6,3,1,1,0,0,1,0,meio
 2004/05,1,PAOK,7,3,1,1,0,0,1,0,meio
-2004/05,1,AEK Atenas,8,1,1,0,1,0,1,1,rebaixamento
+2004/05,1,AEK Atenas,8,1,1,0,1,0,1,1,meio
 2004/05,1,Egaleo,9,1,1,0,1,0,1,1,meio
 2004/05,1,Kallithea,10,0,1,0,0,1,1,2,meio
 2004/05,1,AO Kerkyra,11,0,1,0,0,1,0,1,meio
@@ -4274,7 +4274,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,2,Egaleo,5,4,2,1,1,0,2,1,meio
 2004/05,2,Ionikos,6,3,2,1,0,1,2,3,meio
 2004/05,2,Panionios,7,3,2,1,0,1,2,1,meio
-2004/05,2,Chalkidona,8,3,2,1,0,1,1,1,rebaixamento
+2004/05,2,Chalkidona,8,3,2,1,0,1,1,1,meio
 2004/05,2,Kallithea,9,3,2,1,0,1,4,2,meio
 2004/05,2,Xanthi,10,3,2,1,0,1,4,4,meio
 2004/05,2,Apollon Kalamarias,11,3,2,1,0,1,1,2,meio
@@ -4290,7 +4290,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,3,PAOK,5,6,3,2,0,1,2,2,meio
 2004/05,3,Iraklis,6,6,3,2,0,1,2,1,meio
 2004/05,3,Chalkidona,7,6,3,2,0,1,5,3,meio
-2004/05,3,Olympiacos,8,6,3,2,0,1,4,3,rebaixamento
+2004/05,3,Olympiacos,8,6,3,2,0,1,4,3,meio
 2004/05,3,Ionikos,9,3,3,1,0,2,2,4,meio
 2004/05,3,Kallithea,10,3,3,1,0,2,6,6,meio
 2004/05,3,Panionios,11,3,3,1,0,2,2,3,meio
@@ -4306,7 +4306,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,4,Egaleo,5,8,4,2,2,0,3,1,meio
 2004/05,4,Xanthi,6,7,4,2,1,1,7,6,meio
 2004/05,4,PAOK,7,7,4,2,1,1,3,3,meio
-2004/05,4,Iraklis,8,6,4,2,0,2,3,3,rebaixamento
+2004/05,4,Iraklis,8,6,4,2,0,2,3,3,meio
 2004/05,4,Ionikos,9,4,4,1,1,2,2,4,meio
 2004/05,4,Apollon Kalamarias,10,4,4,1,1,2,2,4,meio
 2004/05,4,Kallithea,11,4,4,1,1,2,7,7,meio
@@ -4322,7 +4322,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,5,Olympiacos,5,10,5,3,1,1,7,4,meio
 2004/05,5,Egaleo,6,9,5,2,3,0,3,1,meio
 2004/05,5,PAOK,7,8,5,2,2,1,5,5,meio
-2004/05,5,OFI Creta,8,7,5,2,1,2,5,4,rebaixamento
+2004/05,5,OFI Creta,8,7,5,2,1,2,5,4,meio
 2004/05,5,Iraklis,9,6,5,2,0,3,4,5,meio
 2004/05,5,Panionios,10,6,5,2,0,3,3,5,meio
 2004/05,5,AO Kerkyra,11,5,5,1,2,2,3,4,meio
@@ -4338,7 +4338,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,6,Chalkidona,5,11,6,3,2,1,9,6,meio
 2004/05,6,Egaleo,6,10,6,2,4,0,4,2,meio
 2004/05,6,Apollon Kalamarias,7,8,6,2,2,2,5,4,meio
-2004/05,6,PAOK,8,8,6,2,2,2,6,10,rebaixamento
+2004/05,6,PAOK,8,8,6,2,2,2,6,10,meio
 2004/05,6,Kallithea,9,7,6,2,1,3,11,12,meio
 2004/05,6,Ionikos,10,7,6,2,1,3,3,5,meio
 2004/05,6,OFI Creta,11,7,6,2,1,3,6,7,meio
@@ -4354,7 +4354,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,7,Egaleo,5,13,7,3,4,0,5,2,meio
 2004/05,7,Chalkidona,6,11,7,3,2,2,9,8,meio
 2004/05,7,Apollon Kalamarias,7,9,7,2,3,2,5,4,meio
-2004/05,7,Kallithea,8,8,7,2,2,3,11,12,rebaixamento
+2004/05,7,Kallithea,8,8,7,2,2,3,11,12,meio
 2004/05,7,Ionikos,9,8,7,2,2,3,3,5,meio
 2004/05,7,PAOK,10,8,7,2,2,3,6,12,meio
 2004/05,7,OFI Creta,11,8,7,2,2,3,7,8,meio
@@ -4370,7 +4370,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,8,Egaleo,5,14,8,3,5,0,5,2,meio
 2004/05,8,Chalkidona,6,14,8,4,2,2,11,8,meio
 2004/05,8,Ionikos,7,11,8,3,2,3,5,5,meio
-2004/05,8,Iraklis,8,9,8,3,0,5,7,11,rebaixamento
+2004/05,8,Iraklis,8,9,8,3,0,5,7,11,meio
 2004/05,8,Apollon Kalamarias,9,9,8,2,3,3,6,7,meio
 2004/05,8,Kallithea,10,8,8,2,2,4,11,13,meio
 2004/05,8,OFI Creta,11,8,8,2,2,4,7,11,meio
@@ -4386,7 +4386,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,9,Xanthi,5,14,9,4,2,3,13,12,meio
 2004/05,9,Chalkidona,6,14,9,4,2,3,11,9,meio
 2004/05,9,Panionios,7,11,9,3,2,4,6,10,meio
-2004/05,9,OFI Creta,8,11,9,3,2,4,12,11,rebaixamento
+2004/05,9,OFI Creta,8,11,9,3,2,4,12,11,meio
 2004/05,9,Ionikos,9,11,9,3,2,4,5,9,meio
 2004/05,9,PAOK,10,11,9,3,2,4,8,14,meio
 2004/05,9,Iraklis,11,10,9,3,1,5,9,13,meio
@@ -4402,7 +4402,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,10,Xanthi,5,15,10,4,3,3,13,12,meio
 2004/05,10,OFI Creta,6,14,10,4,2,4,15,13,meio
 2004/05,10,Ionikos,7,14,10,4,2,4,8,11,meio
-2004/05,10,Chalkidona,8,14,10,4,2,4,13,12,rebaixamento
+2004/05,10,Chalkidona,8,14,10,4,2,4,13,12,meio
 2004/05,10,Iraklis,9,13,10,4,1,5,11,14,meio
 2004/05,10,Panionios,10,12,10,3,3,4,6,10,meio
 2004/05,10,Kallithea,11,12,10,3,3,4,14,15,meio
@@ -4418,7 +4418,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,11,Xanthi,5,16,11,4,4,3,14,13,meio
 2004/05,11,OFI Creta,6,15,11,4,3,4,17,15,meio
 2004/05,11,Chalkidona,7,15,11,4,3,4,13,12,meio
-2004/05,11,Panionios,8,15,11,4,3,4,7,10,rebaixamento
+2004/05,11,Panionios,8,15,11,4,3,4,7,10,meio
 2004/05,11,Ionikos,9,15,11,4,3,4,8,11,meio
 2004/05,11,PAOK,10,13,11,3,4,4,11,17,meio
 2004/05,11,Iraklis,11,13,11,4,1,6,11,15,meio
@@ -4434,7 +4434,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,12,Xanthi,5,17,12,4,5,3,15,14,meio
 2004/05,12,OFI Creta,6,16,12,4,4,4,18,16,meio
 2004/05,12,Panionios,7,16,12,4,4,4,8,11,meio
-2004/05,12,PAOK,8,16,12,4,4,4,14,17,rebaixamento
+2004/05,12,PAOK,8,16,12,4,4,4,14,17,meio
 2004/05,12,Chalkidona,9,15,12,4,3,5,13,14,meio
 2004/05,12,Ionikos,10,15,12,4,3,5,8,14,meio
 2004/05,12,Iraklis,11,14,12,4,2,6,12,16,meio
@@ -4450,7 +4450,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,13,Chalkidona,5,18,13,5,3,5,15,14,meio
 2004/05,13,Egaleo,6,17,13,3,8,2,11,10,meio
 2004/05,13,Kallithea,7,16,13,4,4,5,18,19,meio
-2004/05,13,OFI Creta,8,16,13,4,4,5,19,18,rebaixamento
+2004/05,13,OFI Creta,8,16,13,4,4,5,19,18,meio
 2004/05,13,Panionios,9,16,13,4,4,5,8,12,meio
 2004/05,13,PAOK,10,16,13,4,4,5,15,19,meio
 2004/05,13,Ionikos,11,15,13,4,3,6,10,17,meio
@@ -4466,7 +4466,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,14,OFI Creta,5,19,14,5,4,5,21,18,meio
 2004/05,14,Chalkidona,6,19,14,5,4,5,16,15,meio
 2004/05,14,PAOK,7,19,14,5,4,5,20,21,meio
-2004/05,14,Egaleo,8,18,14,3,9,2,12,11,rebaixamento
+2004/05,14,Egaleo,8,18,14,3,9,2,12,11,meio
 2004/05,14,Kallithea,9,16,14,4,4,6,20,22,meio
 2004/05,14,Panionios,10,16,14,4,4,6,8,14,meio
 2004/05,14,Ionikos,11,15,14,4,3,7,10,19,meio
@@ -4482,7 +4482,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,15,Egaleo,5,21,15,4,9,2,14,12,meio
 2004/05,15,Chalkidona,6,20,15,5,5,5,16,15,meio
 2004/05,15,OFI Creta,7,19,15,5,4,6,22,23,meio
-2004/05,15,Panionios,8,19,15,5,4,6,11,14,rebaixamento
+2004/05,15,Panionios,8,19,15,5,4,6,11,14,meio
 2004/05,15,PAOK,9,19,15,5,4,6,21,23,meio
 2004/05,15,Kallithea,10,17,15,4,5,6,22,24,meio
 2004/05,15,Ionikos,11,15,15,4,3,8,10,21,meio
@@ -4498,7 +4498,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,16,PAOK,5,22,16,6,4,6,22,23,meio
 2004/05,16,Chalkidona,6,21,16,5,6,5,16,15,meio
 2004/05,16,Egaleo,7,21,16,4,9,3,14,13,meio
-2004/05,16,OFI Creta,8,20,16,5,5,6,22,23,rebaixamento
+2004/05,16,OFI Creta,8,20,16,5,5,6,22,23,meio
 2004/05,16,Panionios,9,20,16,5,5,6,11,14,meio
 2004/05,16,Kallithea,10,18,16,4,6,6,23,25,meio
 2004/05,16,Iraklis,11,18,16,5,3,8,15,19,meio
@@ -4514,7 +4514,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,17,PAOK,5,25,17,7,4,6,23,23,meio
 2004/05,17,Egaleo,6,24,17,5,9,3,16,13,meio
 2004/05,17,Chalkidona,7,22,17,5,7,5,16,15,meio
-2004/05,17,OFI Creta,8,20,17,5,5,7,22,25,rebaixamento
+2004/05,17,OFI Creta,8,20,17,5,5,7,22,25,meio
 2004/05,17,Panionios,9,20,17,5,5,7,11,15,meio
 2004/05,17,Kallithea,10,19,17,4,7,6,24,26,meio
 2004/05,17,Iraklis,11,19,17,5,4,8,15,19,meio
@@ -4530,7 +4530,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,18,Egaleo,5,25,18,5,10,3,17,14,meio
 2004/05,18,PAOK,6,25,18,7,4,7,23,24,meio
 2004/05,18,OFI Creta,7,23,18,6,5,7,25,26,meio
-2004/05,18,Kallithea,8,22,18,5,7,6,27,27,rebaixamento
+2004/05,18,Kallithea,8,22,18,5,7,6,27,27,meio
 2004/05,18,Iraklis,9,22,18,6,4,8,16,19,meio
 2004/05,18,Chalkidona,10,22,18,5,7,6,17,18,meio
 2004/05,18,Panionios,11,21,18,5,6,7,12,16,meio
@@ -4546,7 +4546,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,19,PAOK,5,28,19,8,4,7,26,25,meio
 2004/05,19,Egaleo,6,25,19,5,10,4,17,15,meio
 2004/05,19,Chalkidona,7,25,19,6,7,6,18,18,meio
-2004/05,19,Panionios,8,24,19,6,6,7,14,17,rebaixamento
+2004/05,19,Panionios,8,24,19,6,6,7,14,17,meio
 2004/05,19,OFI Creta,9,23,19,6,5,8,26,28,meio
 2004/05,19,Kallithea,10,22,19,5,7,7,28,30,meio
 2004/05,19,Iraklis,11,22,19,6,4,9,17,21,meio
@@ -4562,7 +4562,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,20,PAOK,5,31,20,9,4,7,29,26,meio
 2004/05,20,Egaleo,6,26,20,5,11,4,18,16,meio
 2004/05,20,Chalkidona,7,25,20,6,7,7,18,21,meio
-2004/05,20,Iraklis,8,25,20,7,4,9,18,21,rebaixamento
+2004/05,20,Iraklis,8,25,20,7,4,9,18,21,meio
 2004/05,20,Panionios,9,25,20,6,7,7,14,17,meio
 2004/05,20,OFI Creta,10,23,20,6,5,9,26,29,meio
 2004/05,20,Kallithea,11,22,20,5,7,8,29,32,meio
@@ -4578,7 +4578,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,21,PAOK,5,32,21,9,5,7,30,27,meio
 2004/05,21,Iraklis,6,28,21,8,4,9,20,21,meio
 2004/05,21,Chalkidona,7,28,21,7,7,7,20,21,meio
-2004/05,21,Egaleo,8,26,21,5,11,5,18,18,rebaixamento
+2004/05,21,Egaleo,8,26,21,5,11,5,18,18,meio
 2004/05,21,Panionios,9,25,21,6,7,8,14,18,meio
 2004/05,21,OFI Creta,10,24,21,6,6,9,27,30,meio
 2004/05,21,Kallithea,11,23,21,5,8,8,30,33,meio
@@ -4594,7 +4594,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,22,PAOK,5,35,22,10,5,7,31,27,meio
 2004/05,22,Chalkidona,6,31,22,8,7,7,22,22,meio
 2004/05,22,Egaleo,7,29,22,6,11,5,19,18,meio
-2004/05,22,Iraklis,8,29,22,8,5,9,20,21,rebaixamento
+2004/05,22,Iraklis,8,29,22,8,5,9,20,21,meio
 2004/05,22,Panionios,9,26,22,6,8,8,17,21,meio
 2004/05,22,Kallithea,10,24,22,5,9,8,30,33,meio
 2004/05,22,OFI Creta,11,24,22,6,6,10,29,33,meio
@@ -4610,7 +4610,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,23,PAOK,5,38,23,11,5,7,33,28,meio
 2004/05,23,Chalkidona,6,31,23,8,7,8,23,24,meio
 2004/05,23,Egaleo,7,30,23,6,12,5,19,18,meio
-2004/05,23,Iraklis,8,29,23,8,5,10,22,24,rebaixamento
+2004/05,23,Iraklis,8,29,23,8,5,10,22,24,meio
 2004/05,23,Panionios,9,27,23,6,9,8,17,21,meio
 2004/05,23,OFI Creta,10,25,23,6,7,10,30,34,meio
 2004/05,23,Kallithea,11,24,23,5,9,9,30,35,meio
@@ -4626,7 +4626,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,24,Xanthi,5,40,24,11,7,6,36,25,meio
 2004/05,24,Egaleo,6,33,24,7,12,5,20,18,meio
 2004/05,24,Chalkidona,7,32,24,8,8,8,24,25,meio
-2004/05,24,Panionios,8,30,24,7,9,8,20,22,rebaixamento
+2004/05,24,Panionios,8,30,24,7,9,8,20,22,meio
 2004/05,24,Iraklis,9,29,24,8,5,11,22,25,meio
 2004/05,24,OFI Creta,10,28,24,7,7,10,31,34,meio
 2004/05,24,Kallithea,11,27,24,6,9,9,32,36,meio
@@ -4642,7 +4642,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,25,PAOK,5,41,25,12,5,8,34,30,meio
 2004/05,25,Chalkidona,6,35,25,9,8,8,25,25,meio
 2004/05,25,Egaleo,7,33,25,7,12,6,20,19,meio
-2004/05,25,Iraklis,8,32,25,9,5,11,27,26,rebaixamento
+2004/05,25,Iraklis,8,32,25,9,5,11,27,26,meio
 2004/05,25,Kallithea,9,30,25,7,9,9,33,36,meio
 2004/05,25,Panionios,10,30,25,7,9,9,20,25,meio
 2004/05,25,OFI Creta,11,28,25,7,7,11,31,35,meio
@@ -4658,7 +4658,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,26,Xanthi,5,43,26,12,7,7,40,27,meio
 2004/05,26,Egaleo,6,36,26,8,12,6,22,20,meio
 2004/05,26,Iraklis,7,35,26,10,5,11,29,27,meio
-2004/05,26,Chalkidona,8,35,26,9,8,9,25,26,rebaixamento
+2004/05,26,Chalkidona,8,35,26,9,8,9,25,26,meio
 2004/05,26,Kallithea,9,33,26,8,9,9,34,36,meio
 2004/05,26,Panionios,10,30,26,7,9,10,21,27,meio
 2004/05,26,Ionikos,11,30,26,7,9,10,19,30,meio
@@ -4674,7 +4674,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,27,PAOK,5,45,27,13,6,8,39,32,meio
 2004/05,27,Egaleo,6,36,27,8,12,7,23,23,meio
 2004/05,27,Iraklis,7,35,27,10,5,12,29,28,meio
-2004/05,27,Chalkidona,8,35,27,9,8,10,28,32,rebaixamento
+2004/05,27,Chalkidona,8,35,27,9,8,10,28,32,meio
 2004/05,27,Kallithea,9,34,27,8,10,9,35,37,meio
 2004/05,27,Panionios,10,31,27,7,10,10,22,28,meio
 2004/05,27,Ionikos,11,31,27,7,10,10,20,31,meio
@@ -4690,7 +4690,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,28,Xanthi,5,46,28,13,7,8,41,28,meio
 2004/05,28,Egaleo,6,39,28,9,12,7,25,23,meio
 2004/05,28,Iraklis,7,38,28,11,5,12,34,29,meio
-2004/05,28,Chalkidona,8,35,28,9,8,11,30,35,rebaixamento
+2004/05,28,Chalkidona,8,35,28,9,8,11,30,35,meio
 2004/05,28,Kallithea,9,34,28,8,10,10,36,42,meio
 2004/05,28,Ionikos,10,34,28,8,10,10,21,31,meio
 2004/05,28,Panionios,11,32,28,7,11,10,23,29,meio
@@ -4706,7 +4706,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,29,PAOK,5,46,29,13,7,9,41,35,meio
 2004/05,29,Egaleo,6,42,29,10,12,7,27,24,meio
 2004/05,29,Iraklis,7,41,29,12,5,12,36,29,meio
-2004/05,29,Ionikos,8,35,29,8,11,10,21,31,rebaixamento
+2004/05,29,Ionikos,8,35,29,8,11,10,21,31,meio
 2004/05,29,Chalkidona,9,35,29,9,8,12,31,37,meio
 2004/05,29,Kallithea,10,34,29,8,10,11,36,43,meio
 2004/05,29,Apollon Kalamarias,11,33,29,8,9,12,31,46,meio
@@ -4722,7 +4722,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,30,PAOK,5,46,30,13,7,10,43,39,meio
 2004/05,30,Egaleo,6,45,30,11,12,7,31,26,meio
 2004/05,30,Iraklis,7,41,30,12,5,13,36,30,meio
-2004/05,30,Chalkidona,8,38,30,10,8,12,34,38,rebaixamento
+2004/05,30,Chalkidona,8,38,30,10,8,12,34,38,meio
 2004/05,30,Kallithea,9,37,30,9,10,11,39,44,meio
 2004/05,30,Ionikos,10,36,30,8,12,10,22,32,meio
 2004/05,30,Panionios,11,35,30,8,11,11,25,32,meio

@@ -4,7 +4,7 @@ Gerado por `python coleta/tch-1/importar.py`. Pacote em `data/coleta/tch-1/pacot
 
 **Edições:** 68, de 1925 a 1992/93, com a liga do Protetorado (1938/39-1943/44). O outono de 1948 é edição não oficial.
 
-**Total:** 11791 jogos, 39181 gols, 66 clubes. Sem datas, rodadas, autores dos gols e cartões (só a matriz de resultados).
+**Total:** 11792 jogos, 39183 gols, 66 clubes. Sem datas, rodadas, autores dos gols e cartões (só a matriz de resultados).
 
 **Fontes:**
 - Wikipédia (en): matriz de resultados de cada temporada (base dos jogos), tabela final (ordem oficial, punições);
@@ -50,7 +50,7 @@ Gerado por `python coleta/tch-1/importar.py`. Pacote em `data/coleta/tch-1/pacot
 | 1958/59 | 14 | 182 | 532 | 2 / 0 | Inter Bratislava | — |
 | 1959/60 | 14 | 182 | 513 | 2 / 0 | Hradec Králové | — |
 | 1960/61 | 14 | 182 | 584 | 0 / 2 | Dukla Praga | — |
-| 1961/62 | 14 | 182 | 659 | 1 / 1 | Dukla Praga | — |
+| 1961/62 | 14 | 183 | 661 | 2 / 0 | Dukla Praga | — |
 | 1962/63 | 14 | 182 | 540 | 2 / 0 | Dukla Praga | — |
 | 1963/64 | 14 | 182 | 538 | 0 / 2 | Dukla Praga | — |
 | 1964/65 | 14 | 182 | 491 | 2 / 0 | Sparta Praga | Sparta Praga -2 pontos |
@@ -250,8 +250,6 @@ Gerado por `python coleta/tch-1/importar.py`. Pacote em `data/coleta/tch-1/pacot
 
 ### 1961/62
 
-- tabela da RSSSF x jogos — Sparta Praga tabela [26, 8, 9, 9, 51, 46, 25] jogos [26, 9, 7, 10, 44, 44, 25] (a tabela da Wikipédia fecha com os jogos)
-- tabela da RSSSF x jogos — Žilina tabela [26, 9, 7, 10, 44, 44, 25] jogos [26, 8, 9, 9, 51, 46, 25] (a tabela da Wikipédia fecha com os jogos)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Sparta Praga', 'Žilina'])
 
 ### 1962/63

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 19667; **gols:** 53027; **gols com autor:** 0 (0%); **cartões:** 0; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
 - **Clubes:** 103; **artilheiros:** 98 temporadas com artilheiro (110 linhas, com empates).
 - **Classificação final:** 98 temporadas; **rodada a rodada:** 62 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 2521 linhas, de 166 tabelas.
+- **Tabelas publicadas guardadas para conferência:** 2503 linhas, de 165 tabelas.
 - **Observação da competição:** Os 98 títulos poloneses que a federação (PZPN) reconhece: torneios entre os campeões regionais (1921-1926, 1946 e 1947) e a liga (Liga, I liga e Ekstraklasa) de 1927 a 1938 e desde 1948; 1962 só com a primavera, na passagem para o calendário de outono a primavera. Não inclui 1920 (abandonado), 1924 (não disputado), 1939 (interrompido pela guerra) nem as ligas municipais da guerra.
 
 ## 2. Fontes e regras
@@ -26,7 +26,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF, Wikipédia): 139 tabelas fecham com os jogos e 74 divergem (divergência sempre explicada no relatório).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF, Wikipédia): 139 tabelas fecham com os jogos e 73 divergem (divergência sempre explicada no relatório).
 - Temporadas em que nenhuma tabela publicada fecha: 1922, 1923, 1927, 1934, 1935, 1937, 1938, 1949, 1953, 1956, 1957, 1958, 1960, 1963/64, 1968/69, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1999/00, 2000/01, 2002/03, 2003/04, 2010/11.
 - Temporadas com alguma tabela divergente: 1922, 1923, 1926, 1927, 1928, 1929, 1930, 1931, 1933, 1934, 1935, 1936, 1937, 1938, 1947, 1949, 1953, 1956, 1957, 1958, 1960, 1961, 1963/64, 1968/69, 1972/73, 1974/75, 1978/79, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1999/00, 2000/01, 2002/03, 2003/04, 2010/11.
 - Temporadas com número de jogos diferente do turno e returno completo: nenhuma.

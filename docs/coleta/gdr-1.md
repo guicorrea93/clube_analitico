@@ -184,11 +184,13 @@ Gerado por `python coleta/gdr-1/importar.py`. Pacote em `data/coleta/gdr-1/pacot
 
 - tabela publicada (RSSSF) x jogos — Wismut Gera tabela [26, 4, 4, 18, 27, 57, 10] jogos [26, 4, 4, 18, 27, 57, 12]
 - placar diferente na matriz da Wikipédia — BFC Dynamo x FSV Zwickau: RSSSF 2-2; Wikipédia 0-2
+- pontos da tabela da RSSSF diferentes dos jogos sem a outra fonte confirmar: Wismut Gera 10 (jogos 12); fica 12, sem punição
 
 ### 1967/68
 
 - tabela publicada (RSSSF) x jogos — Vorwärts Frankfurt/Oder tabela [26, 9, 10, 7, 34, 29, 26] jogos [26, 9, 10, 7, 34, 29, 28]
 - tabela publicada (RSSSF) x jogos — Erzgebirge Aue tabela [26, 9, 4, 13, 32, 40, 11] jogos [26, 9, 4, 13, 32, 40, 22]
+- pontos da tabela da RSSSF diferentes dos jogos sem a outra fonte confirmar: Erzgebirge Aue 11 (jogos 22); fica 22, sem punição
 
 ### 1968/69
 
@@ -291,6 +293,7 @@ Gerado por `python coleta/gdr-1/importar.py`. Pacote em `data/coleta/gdr-1/pacot
 ### 1990/91
 
 - tabela publicada (RSSSF) x jogos — BFC Dynamo tabela [26, 7, 8, 11, 25, 39, 26] jogos [26, 7, 8, 11, 25, 39, 22]
+- pontos da tabela da RSSSF diferentes dos jogos sem a outra fonte confirmar: BFC Dynamo 26 (jogos 22); fica 22, sem punição
 
 ## Identidade dos clubes
 

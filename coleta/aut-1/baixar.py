@@ -7,9 +7,10 @@ Fontes (cada uma numa pasta de data/coleta/aut-1/):
   rsssf    RSSSF: campeões (oostchamp.html), artilheiros (oosttops.html) e a página de cada temporada (tabelas, matrizes
            e jogos, para conferir).
   wiki     Wikipédia em inglês: artigo de cada temporada (tabelas, matriz), com os modelos, em lotes (limite de ritmo).
+  wikide   Wikipédia em alemão: a lista de artilheiros (1911/12 a 1919/20, que a RSSSF não tem).
   espn     ESPN (liga aut.1): estádio, público, gols e cartões, nas temporadas que ela cobre (dias de jogo pelo ogol).
 
-Uso: python coleta/aut-1/baixar.py ogol fd rsssf wiki espn
+Uso: python coleta/aut-1/baixar.py ogol fd rsssf wiki wikide espn
 """
 from __future__ import annotations
 
@@ -109,6 +110,22 @@ def wiki() -> None:
             if txt:
                 modelos[titulo].write_text(txt, encoding="utf-8")
                 print(f"wiki {titulo}: {len(txt)}", flush=True)
+
+
+def wikide() -> None:
+    """Wikipédia em alemão: a lista de artilheiros (a da RSSSF começa em 1920/21; AUT1-005)."""
+    import urllib.parse
+    import urllib.request
+    pasta = DADOS / "wikipedia-de"
+    pasta.mkdir(parents=True, exist_ok=True)
+    q = urllib.parse.urlencode({"action": "parse", "page": "Liste der Fußball-Torschützenkönige (Österreich)",
+                                "prop": "wikitext", "format": "json", "formatversion": 2})
+    ua = {"User-Agent": "clube-analitico/1.0 (projeto pessoal; estatisticas de futebol)"}
+    with urllib.request.urlopen(urllib.request.Request(f"https://de.wikipedia.org/w/api.php?{q}", headers=ua),
+                                timeout=60) as r:
+        txt = json.loads(r.read())["parse"]["wikitext"]
+    (pasta / "Torschuetzenkoenige_Oesterreich.wiki").write_text(txt, encoding="utf-8")
+    print(f"wikide: {len(txt)}", flush=True)
 
 
 def ogol(faixa: str | None = None) -> None:
