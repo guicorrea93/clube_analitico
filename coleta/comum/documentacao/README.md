@@ -6,24 +6,24 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 | Competição | Temporadas | Jogos | Gols c/ autor | Cartões | Clubes | Tabelas ok / div. | No banco | Pendências | Ficha |
 |---|---|---|---|---|---|---|---|---|---|
-| Campeonato Brasileiro Série C | 39 (1981–2026) | 8705 | 6051 | 0 | 379 | 418 / 30 | sim (39 edições, 8705 jogos) | 2 | [bra-serie-c](bra-serie-c.md) |
-| Campeonato Brasileiro Série D | 18 (2009–2026) | 6032 | 11227 | 0 | 333 | 431 / 4 | sim (18 edições, 6032 jogos) | 2 | [bra-serie-d](bra-serie-d.md) |
+| Campeonato Brasileiro Série C | 39 (1981–2026) | 8705 | 6051 | 0 | 379 | 417 / 31 | sim (39 edições, 8705 jogos) | 2 | [bra-serie-c](bra-serie-c.md) |
+| Campeonato Brasileiro Série D | 18 (2009–2026) | 6032 | 11227 | 0 | 333 | 429 / 6 | sim (18 edições, 6032 jogos) | 2 | [bra-serie-d](bra-serie-d.md) |
 | Copa do Brasil | 37 (1989–2025) | 4010 | 5764 | 0 | 399 | 61 / 0 | sim (37 edições, 4010 jogos) | 4 | [bra-copa-do-brasil](bra-copa-do-brasil.md) |
 | Campeonato Paulista | 135 (1902–2026) | 21849 | 6405 | 0 | 112 | 222 / 120 | sim (135 edições, 21849 jogos) | 3 | [bra-sp-1](bra-sp-1.md) |
-| Campeonato Paulista Série A2 | 80 (1947–2026) | 9214 | 4526 | 0 | 184 | 134 / 31 | sim (80 edições, 9214 jogos) | 4 | [bra-sp-2](bra-sp-2.md) |
-| Campeonato Carioca | 129 (1906–2026) | 14144 | 3383 | 0 | 83 | 223 / 127 | sim (129 edições, 14144 jogos) | 3 | [bra-rj-1](bra-rj-1.md) |
-| Campeonato Mineiro | 113 (1915–2026) | 11521 | 24324 | 0 | 96 | 285 / 196 | sim (113 edições, 11521 jogos) | 4 | [bra-mg-1](bra-mg-1.md) |
-| Campeonato Gaúcho | 107 (1918–2026) | 13393 | 3843 | 0 | 136 | 230 / 159 | sim (107 edições, 13393 jogos) | 5 | [bra-rs-1](bra-rs-1.md) |
-| Campeonato Paranaense | 113 (1915–2026) | 14315 | 2410 | 0 | 142 | 209 / 225 | sim (113 edições, 14315 jogos) | 6 | [bra-pr-1](bra-pr-1.md) |
-| Campeonato Cearense | 112 (1915–2026) | 8501 | 2821 | 0 | 57 | 185 / 95 | sim (112 edições, 8501 jogos) | 5 | [bra-ce-1](bra-ce-1.md) |
-| Campeonato Goiano | 83 (1944–2026) | 8682 | 2965 | 0 | 62 | 180 / 99 | sim (83 edições, 8682 jogos) | 4 | [bra-go-1](bra-go-1.md) |
-| Campeonato Catarinense | 102 (1924–2026) | 8721 | 3434 | 0 | 116 | 114 / 90 | sim (102 edições, 8721 jogos) | 4 | [bra-sc-1](bra-sc-1.md) |
-| Campeonato Baiano | 122 (1905–2026) | 7359 | 2897 | 0 | 74 | 241 / 121 | sim (122 edições, 7359 jogos) | 5 | [bra-ba-1](bra-ba-1.md) |
-| Campeonato Pernambucano | 112 (1915–2026) | 8749 | 2273 | 0 | 71 | 241 / 132 | sim (112 edições, 8749 jogos) | 5 | [bra-pe-1](bra-pe-1.md) |
-| Campeonato Alagoano | 105 (1918–2026) | 4029 | 2924 | 0 | 52 | 113 / 69 | sim (105 edições, 4029 jogos) | 5 | [bra-al-1](bra-al-1.md) |
-| Campeonato Paraense | 114 (1908–2026) | 4765 | 3581 | 0 | 66 | 239 / 149 | sim (114 edições, 4765 jogos) | 5 | [bra-pa-1](bra-pa-1.md) |
-| Campeonato Mato-Grossense | 88 (1936–2026) | 4024 | 2288 | 0 | 71 | 183 / 78 | sim (88 edições, 4024 jogos) | 5 | [bra-mt-1](bra-mt-1.md) |
-| Campeonato Amazonense | 110 (1914–2026) | 3756 | 2787 | 0 | 47 | 175 / 68 | não | 5 | [bra-am-1](bra-am-1.md) |
+| Campeonato Paulista Série A2 | 80 (1947–2026) | 9214 | 4526 | 0 | 184 | 133 / 32 | sim (80 edições, 9214 jogos) | 4 | [bra-sp-2](bra-sp-2.md) |
+| Campeonato Carioca | 129 (1906–2026) | 14125 | 3383 | 0 | 83 | 222 / 128 | sim (129 edições, 14144 jogos) | 3 | [bra-rj-1](bra-rj-1.md) |
+| Campeonato Mineiro | 113 (1915–2026) | 11518 | 24318 | 0 | 96 | 281 / 200 | sim (113 edições, 11521 jogos) | 4 | [bra-mg-1](bra-mg-1.md) |
+| Campeonato Gaúcho | 107 (1918–2026) | 12636 | 3843 | 0 | 122 | 207 / 143 | sim (107 edições, 13393 jogos) | 5 | [bra-rs-1](bra-rs-1.md) |
+| Campeonato Paranaense | 113 (1915–2026) | 14229 | 2410 | 0 | 142 | 206 / 228 | sim (113 edições, 14315 jogos) | 6 | [bra-pr-1](bra-pr-1.md) |
+| Campeonato Cearense | 112 (1915–2026) | 8499 | 2820 | 0 | 57 | 188 / 92 | sim (112 edições, 8501 jogos) | 5 | [bra-ce-1](bra-ce-1.md) |
+| Campeonato Goiano | 83 (1944–2026) | 8678 | 2965 | 0 | 62 | 184 / 95 | sim (83 edições, 8682 jogos) | 4 | [bra-go-1](bra-go-1.md) |
+| Campeonato Catarinense | 102 (1924–2026) | 8719 | 3434 | 0 | 116 | 114 / 90 | sim (102 edições, 8721 jogos) | 4 | [bra-sc-1](bra-sc-1.md) |
+| Campeonato Baiano | 122 (1905–2026) | 7354 | 2897 | 0 | 74 | 242 / 120 | sim (122 edições, 7359 jogos) | 5 | [bra-ba-1](bra-ba-1.md) |
+| Campeonato Pernambucano | 112 (1915–2026) | 8727 | 2273 | 0 | 71 | 247 / 126 | sim (112 edições, 8749 jogos) | 5 | [bra-pe-1](bra-pe-1.md) |
+| Campeonato Alagoano | 105 (1918–2026) | 3930 | 2902 | 0 | 52 | 114 / 63 | sim (105 edições, 4029 jogos) | 5 | [bra-al-1](bra-al-1.md) |
+| Campeonato Paraense | 114 (1908–2026) | 4664 | 3581 | 0 | 66 | 251 / 133 | sim (114 edições, 4765 jogos) | 5 | [bra-pa-1](bra-pa-1.md) |
+| Campeonato Mato-Grossense | 88 (1936–2026) | 4022 | 2288 | 0 | 71 | 185 / 76 | sim (88 edições, 4024 jogos) | 5 | [bra-mt-1](bra-mt-1.md) |
+| Campeonato Amazonense | 110 (1914–2026) | 3755 | 2784 | 0 | 47 | 177 / 66 | sim (110 edições, 3756 jogos) | 5 | [bra-am-1](bra-am-1.md) |
 
 Fora das fichas: `bra-serie-a-artilheiros` (artilheiros oficiais da Série A, 1937-2025, pedido do agente 1; `coleta/bra-serie-a-artilheiros/montar.py`, relatório `docs/coleta/bra-serie-a-artilheiros.md`). A Série A e a Série B são do agente 1 (`serie_b/`).
 

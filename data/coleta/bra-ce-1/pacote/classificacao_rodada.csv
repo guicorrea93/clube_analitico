@@ -161,6 +161,208 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2000,Terceira fase,10,Guarany,4,10,10,3,1,6,9,16,meio
 2000,Terceira fase,10,Itapipoca,5,8,10,2,2,6,8,15,meio
 2000,Terceira fase,10,Atlético Cearense,6,6,10,2,0,8,13,20,meio
+2002,Fase única,1,Boa Viagem,1,3,1,1,0,0,2,0,meio
+2002,Fase única,1,Guarany,2,3,1,1,0,0,2,1,meio
+2002,Fase única,1,Itapajé,3,1,1,0,1,0,2,2,meio
+2002,Fase única,1,Limoeiro,4,1,1,0,1,0,2,2,meio
+2002,Fase única,1,Maranguape,5,1,1,0,1,0,2,2,meio
+2002,Fase única,1,Tiradentes-CE,6,1,1,0,1,0,2,2,meio
+2002,Fase única,1,Atlético Cearense,7,0,1,0,0,1,1,2,meio
+2002,Fase única,1,Ferroviário-CE,8,0,1,0,0,1,0,2,meio
+2002,Fase única,2,Boa Viagem,1,4,2,1,1,0,2,0,meio
+2002,Fase única,2,Itapajé,2,4,2,1,1,0,3,2,meio
+2002,Fase única,2,Guarany,3,4,2,1,1,0,2,1,meio
+2002,Fase única,2,Atlético Cearense,4,3,2,1,0,1,9,5,meio
+2002,Fase única,2,Ferroviário-CE,5,3,2,1,0,1,2,2,meio
+2002,Fase única,2,Tiradentes-CE,6,1,2,0,1,1,2,3,meio
+2002,Fase única,2,Maranguape,7,1,2,0,1,1,2,4,meio
+2002,Fase única,2,Limoeiro,8,1,2,0,1,1,5,10,meio
+2002,Fase única,3,Ferroviário-CE,1,6,3,2,0,1,3,2,meio
+2002,Fase única,3,Boa Viagem,2,5,3,1,2,0,3,1,meio
+2002,Fase única,3,Maranguape,3,4,3,1,1,1,4,4,meio
+2002,Fase única,3,Tiradentes-CE,4,4,3,1,1,1,4,4,meio
+2002,Fase única,3,Itapajé,5,4,3,1,1,1,3,3,meio
+2002,Fase única,3,Guarany,6,4,3,1,1,1,2,3,meio
+2002,Fase única,3,Atlético Cearense,7,3,3,1,0,2,10,7,meio
+2002,Fase única,3,Limoeiro,8,2,3,0,2,1,6,11,meio
+2002,Fase única,4,Boa Viagem,1,8,4,2,2,0,5,2,meio
+2002,Fase única,4,Maranguape,2,7,4,2,1,1,6,4,meio
+2002,Fase única,4,Itapajé,3,7,4,2,1,1,5,3,meio
+2002,Fase única,4,Ferroviário-CE,4,7,4,2,1,1,4,3,meio
+2002,Fase única,4,Guarany,5,5,4,1,2,1,3,4,meio
+2002,Fase única,4,Tiradentes-CE,6,4,4,1,1,2,4,6,meio
+2002,Fase única,4,Atlético Cearense,7,3,4,1,0,3,11,9,meio
+2002,Fase única,4,Limoeiro,8,2,4,0,2,2,6,13,meio
+2002,Fase única,5,Boa Viagem,1,9,5,2,3,0,7,4,meio
+2002,Fase única,5,Maranguape,2,8,5,2,2,1,7,5,meio
+2002,Fase única,5,Guarany,3,8,5,2,2,1,5,5,meio
+2002,Fase única,5,Itapajé,4,7,5,2,1,2,6,5,meio
+2002,Fase única,5,Ferroviário-CE,5,7,5,2,1,2,6,6,meio
+2002,Fase única,5,Tiradentes-CE,6,5,5,1,2,2,6,8,meio
+2002,Fase única,5,Limoeiro,7,5,5,1,2,2,9,15,meio
+2002,Fase única,5,Atlético Cearense,8,4,5,1,1,3,12,10,meio
+2002,Fase única,6,Maranguape,1,11,6,3,2,1,9,6,meio
+2002,Fase única,6,Boa Viagem,2,10,6,2,4,0,8,5,meio
+2002,Fase única,6,Guarany,3,9,6,2,3,1,6,6,meio
+2002,Fase única,6,Itapajé,4,8,6,2,2,2,7,6,meio
+2002,Fase única,6,Atlético Cearense,5,7,6,2,1,3,14,11,meio
+2002,Fase única,6,Ferroviário-CE,6,7,6,2,1,3,7,8,meio
+2002,Fase única,6,Tiradentes-CE,7,6,6,1,3,2,7,9,meio
+2002,Fase única,6,Limoeiro,8,5,6,1,2,3,10,17,meio
+2002,Fase única,7,Maranguape,1,14,7,4,2,1,10,6,meio
+2002,Fase única,7,Guarany,2,12,7,3,3,1,7,6,meio
+2002,Fase única,7,Atlético Cearense,3,10,7,3,1,3,17,12,meio
+2002,Fase única,7,Ferroviário-CE,4,10,7,3,1,3,8,8,meio
+2002,Fase única,7,Boa Viagem,5,10,7,2,4,1,8,6,meio
+2002,Fase única,7,Itapajé,6,8,7,2,2,3,8,9,meio
+2002,Fase única,7,Tiradentes-CE,7,6,7,1,3,3,7,10,meio
+2002,Fase única,7,Limoeiro,8,5,7,1,2,4,10,18,meio
+2002,Fase única,8,Maranguape,1,17,8,5,2,1,11,6,meio
+2002,Fase única,8,Guarany,2,15,8,4,3,1,11,8,meio
+2002,Fase única,8,Boa Viagem,3,13,8,3,4,1,10,7,meio
+2002,Fase única,8,Atlético Cearense,4,10,8,3,1,4,19,16,meio
+2002,Fase única,8,Ferroviário-CE,5,10,8,3,1,4,9,10,meio
+2002,Fase única,8,Itapajé,6,8,8,2,2,4,8,10,meio
+2002,Fase única,8,Limoeiro,7,8,8,2,2,4,14,21,meio
+2002,Fase única,8,Tiradentes-CE,8,6,8,1,3,4,10,14,meio
+2002,Fase única,9,Maranguape,1,20,9,6,2,1,14,6,meio
+2002,Fase única,9,Guarany,2,18,9,5,3,1,13,9,meio
+2002,Fase única,9,Boa Viagem,3,13,9,3,4,2,11,9,meio
+2002,Fase única,9,Itapajé,4,11,9,3,2,4,10,11,meio
+2002,Fase única,9,Limoeiro,5,11,9,3,2,4,18,22,meio
+2002,Fase única,9,Atlético Cearense,6,10,9,3,1,5,20,20,meio
+2002,Fase única,9,Ferroviário-CE,7,10,9,3,1,5,9,13,meio
+2002,Fase única,9,Tiradentes-CE,8,6,9,1,3,5,11,16,meio
+2002,Fase única,10,Maranguape,1,21,10,6,3,1,15,7,meio
+2002,Fase única,10,Guarany,2,19,10,5,4,1,14,10,meio
+2002,Fase única,10,Itapajé,3,14,10,4,2,4,11,11,meio
+2002,Fase única,10,Limoeiro,4,14,10,4,2,4,20,23,meio
+2002,Fase única,10,Boa Viagem,5,13,10,3,4,3,12,11,meio
+2002,Fase única,10,Atlético Cearense,6,10,10,3,1,6,22,23,meio
+2002,Fase única,10,Ferroviário-CE,7,10,10,3,1,6,9,14,meio
+2002,Fase única,10,Tiradentes-CE,8,9,10,2,3,5,14,18,meio
+2002,Fase única,11,Maranguape,1,24,11,7,3,1,19,9,meio
+2002,Fase única,11,Guarany,2,20,11,5,5,1,14,10,meio
+2002,Fase única,11,Limoeiro,3,17,11,5,2,4,21,23,meio
+2002,Fase única,11,Boa Viagem,4,16,11,4,4,3,13,11,meio
+2002,Fase única,11,Itapajé,5,14,11,4,2,5,11,12,meio
+2002,Fase única,11,Ferroviário-CE,6,11,11,3,2,6,9,14,meio
+2002,Fase única,11,Atlético Cearense,7,10,11,3,1,7,22,24,meio
+2002,Fase única,11,Tiradentes-CE,8,9,11,2,3,6,16,22,meio
+2002,Fase única,12,Maranguape,1,24,12,7,3,2,22,13,meio
+2002,Fase única,12,Guarany,2,21,12,5,6,1,16,12,meio
+2002,Fase única,12,Boa Viagem,3,19,12,5,4,3,15,12,meio
+2002,Fase única,12,Limoeiro,4,17,12,5,2,5,21,28,meio
+2002,Fase única,12,Itapajé,5,15,12,4,3,5,13,14,meio
+2002,Fase única,12,Ferroviário-CE,6,14,12,4,2,6,14,14,meio
+2002,Fase única,12,Atlético Cearense,7,13,12,4,1,7,26,27,meio
+2002,Fase única,12,Tiradentes-CE,8,9,12,2,3,7,17,24,meio
+2002,Fase única,13,Maranguape,1,27,13,8,3,2,24,13,meio
+2002,Fase única,13,Guarany,2,22,13,5,7,1,16,12,meio
+2002,Fase única,13,Boa Viagem,3,19,13,5,4,4,16,14,meio
+2002,Fase única,13,Itapajé,4,18,13,5,3,5,15,15,meio
+2002,Fase única,13,Ferroviário-CE,5,17,13,5,2,6,15,14,meio
+2002,Fase única,13,Limoeiro,6,17,13,5,2,6,21,30,meio
+2002,Fase única,13,Atlético Cearense,7,13,13,4,1,8,26,28,meio
+2002,Fase única,13,Tiradentes-CE,8,10,13,2,4,7,17,24,meio
+2002,Fase única,14,Maranguape,1,27,14,8,3,3,25,16,meio
+2002,Fase única,14,Boa Viagem,2,22,14,6,4,4,19,15,meio
+2002,Fase única,14,Guarany,3,22,14,5,7,2,16,13,meio
+2002,Fase única,14,Ferroviário-CE,4,20,14,6,2,6,18,15,meio
+2002,Fase única,14,Limoeiro,5,20,14,6,2,6,22,30,meio
+2002,Fase única,14,Itapajé,6,19,14,5,4,5,16,16,meio
+2002,Fase única,14,Atlético Cearense,7,14,14,4,2,8,27,29,meio
+2002,Fase única,14,Tiradentes-CE,8,10,14,2,4,8,18,27,meio
+2002,Primeira fase,1,Maranguape,1,3,1,1,0,0,3,0,meio
+2002,Primeira fase,1,Fortaleza,2,3,1,1,0,0,4,2,meio
+2002,Primeira fase,1,Boa Viagem,3,3,1,1,0,0,3,2,meio
+2002,Primeira fase,1,Atlético Cearense,4,3,1,1,0,0,2,1,meio
+2002,Primeira fase,1,Ceará,5,1,1,0,1,0,1,1,meio
+2002,Primeira fase,1,Ferroviário-CE,6,1,1,0,1,0,1,1,meio
+2002,Primeira fase,1,Itapajé,7,0,1,0,0,1,2,3,meio
+2002,Primeira fase,1,Tiradentes-CE,8,0,1,0,0,1,1,2,meio
+2002,Primeira fase,1,Limoeiro,9,0,1,0,0,1,2,4,rebaixamento
+2002,Primeira fase,1,Guarany,10,0,1,0,0,1,0,3,rebaixamento
+2002,Primeira fase,2,Fortaleza,1,6,2,2,0,0,11,2,meio
+2002,Primeira fase,2,Boa Viagem,2,6,2,2,0,0,6,4,meio
+2002,Primeira fase,2,Ceará,3,4,2,1,1,0,5,1,meio
+2002,Primeira fase,2,Atlético Cearense,4,3,2,1,0,1,2,5,meio
+2002,Primeira fase,2,Maranguape,5,3,2,1,0,1,3,7,meio
+2002,Primeira fase,2,Ferroviário-CE,6,1,2,0,1,1,3,4,meio
+2002,Primeira fase,2,Itapajé,7,1,2,0,1,1,3,4,meio
+2002,Primeira fase,2,Tiradentes-CE,8,1,2,0,1,1,2,3,meio
+2002,Primeira fase,2,Limoeiro,9,1,2,0,1,1,3,5,rebaixamento
+2002,Primeira fase,2,Guarany,10,1,2,0,1,1,1,4,rebaixamento
+2002,Primeira fase,3,Fortaleza,1,7,3,2,1,0,12,3,meio
+2002,Primeira fase,3,Boa Viagem,2,7,3,2,1,0,7,5,meio
+2002,Primeira fase,3,Ceará,3,4,3,1,1,1,6,3,meio
+2002,Primeira fase,3,Ferroviário-CE,4,4,3,1,1,1,7,7,meio
+2002,Primeira fase,3,Itapajé,5,4,3,1,1,1,5,5,meio
+2002,Primeira fase,3,Limoeiro,6,4,3,1,1,1,5,5,meio
+2002,Primeira fase,3,Maranguape,7,4,3,1,1,1,5,9,meio
+2002,Primeira fase,3,Atlético Cearense,8,3,3,1,0,2,2,7,meio
+2002,Primeira fase,3,Tiradentes-CE,9,2,3,0,2,1,4,5,rebaixamento
+2002,Primeira fase,3,Guarany,10,1,3,0,1,2,4,8,rebaixamento
+2002,Primeira fase,4,Fortaleza,1,8,4,2,2,0,13,4,meio
+2002,Primeira fase,4,Ceará,2,7,4,2,1,1,7,3,meio
+2002,Primeira fase,4,Ferroviário-CE,3,7,4,2,1,1,11,8,meio
+2002,Primeira fase,4,Boa Viagem,4,7,4,2,1,1,7,6,meio
+2002,Primeira fase,4,Limoeiro,5,7,4,2,1,1,6,5,meio
+2002,Primeira fase,4,Itapajé,6,5,4,1,2,1,6,6,meio
+2002,Primeira fase,4,Guarany,7,4,4,1,1,2,5,8,meio
+2002,Primeira fase,4,Maranguape,8,4,4,1,1,2,5,10,meio
+2002,Primeira fase,4,Atlético Cearense,9,3,4,1,0,3,2,8,rebaixamento
+2002,Primeira fase,4,Tiradentes-CE,10,2,4,0,2,2,5,9,rebaixamento
+2002,Primeira fase,5,Fortaleza,1,11,5,3,2,0,19,8,meio
+2002,Primeira fase,5,Ceará,2,10,5,3,1,1,10,5,meio
+2002,Primeira fase,5,Ferroviário-CE,3,8,5,2,2,1,12,9,meio
+2002,Primeira fase,5,Boa Viagem,4,8,5,2,2,1,7,6,meio
+2002,Primeira fase,5,Limoeiro,5,8,5,2,2,1,7,6,meio
+2002,Primeira fase,5,Itapajé,6,6,5,1,3,1,6,6,meio
+2002,Primeira fase,5,Guarany,7,5,5,1,2,2,5,8,meio
+2002,Primeira fase,5,Maranguape,8,5,5,1,2,2,5,10,meio
+2002,Primeira fase,5,Atlético Cearense,9,3,5,1,0,4,6,14,rebaixamento
+2002,Primeira fase,5,Tiradentes-CE,10,2,5,0,2,3,7,12,rebaixamento
+2002,Primeira fase,6,Fortaleza,1,12,6,3,3,0,19,8,meio
+2002,Primeira fase,6,Limoeiro,2,11,6,3,2,1,9,7,meio
+2002,Primeira fase,6,Ceará,3,10,6,3,1,2,11,7,meio
+2002,Primeira fase,6,Ferroviário-CE,4,9,6,2,3,1,13,10,meio
+2002,Primeira fase,6,Boa Viagem,5,8,6,2,2,2,8,8,meio
+2002,Primeira fase,6,Itapajé,6,7,6,1,4,1,7,7,meio
+2002,Primeira fase,6,Atlético Cearense,7,6,6,2,0,4,12,17,meio
+2002,Primeira fase,6,Guarany,8,6,6,1,3,2,5,8,meio
+2002,Primeira fase,6,Tiradentes-CE,9,5,6,1,2,3,9,13,rebaixamento
+2002,Primeira fase,6,Maranguape,10,5,6,1,2,3,8,16,rebaixamento
+2002,Primeira fase,7,Limoeiro,1,14,7,4,2,1,12,9,meio
+2002,Primeira fase,7,Fortaleza,2,13,7,3,4,0,20,9,meio
+2002,Primeira fase,7,Ferroviário-CE,3,12,7,3,3,1,17,12,meio
+2002,Primeira fase,7,Ceará,4,11,7,3,2,2,12,8,meio
+2002,Primeira fase,7,Boa Viagem,5,9,7,2,3,2,9,9,meio
+2002,Primeira fase,7,Itapajé,6,8,7,1,5,1,9,9,meio
+2002,Primeira fase,7,Guarany,7,7,7,1,4,2,6,9,meio
+2002,Primeira fase,7,Atlético Cearense,8,6,7,2,0,5,14,21,meio
+2002,Primeira fase,7,Maranguape,9,6,7,1,3,3,10,18,rebaixamento
+2002,Primeira fase,7,Tiradentes-CE,10,5,7,1,2,4,11,16,rebaixamento
+2002,Primeira fase,8,Limoeiro,1,17,8,5,2,1,14,10,meio
+2002,Primeira fase,8,Fortaleza,2,16,8,4,4,0,25,12,meio
+2002,Primeira fase,8,Ceará,3,14,8,4,2,2,17,8,meio
+2002,Primeira fase,8,Ferroviário-CE,4,13,8,3,4,1,20,15,meio
+2002,Primeira fase,8,Atlético Cearense,5,9,8,3,0,5,17,21,meio
+2002,Primeira fase,8,Boa Viagem,6,9,8,2,3,3,9,12,meio
+2002,Primeira fase,8,Itapajé,7,8,8,1,5,2,10,11,meio
+2002,Primeira fase,8,Maranguape,8,7,8,1,4,3,13,21,meio
+2002,Primeira fase,8,Guarany,9,7,8,1,4,3,6,14,rebaixamento
+2002,Primeira fase,8,Tiradentes-CE,10,5,8,1,2,5,14,21,rebaixamento
+2002,Primeira fase,9,Fortaleza,1,19,9,5,4,0,26,12,meio
+2002,Primeira fase,9,Limoeiro,2,17,9,5,2,2,15,12,meio
+2002,Primeira fase,9,Ceará,3,15,9,4,3,2,19,10,meio
+2002,Primeira fase,9,Ferroviário-CE,4,13,9,3,4,2,20,16,meio
+2002,Primeira fase,9,Atlético Cearense,5,12,9,4,0,5,20,22,meio
+2002,Primeira fase,9,Boa Viagem,6,10,9,2,4,3,11,14,meio
+2002,Primeira fase,9,Maranguape,7,10,9,2,4,3,15,22,meio
+2002,Primeira fase,9,Itapajé,8,8,9,1,5,3,11,14,meio
+2002,Primeira fase,9,Guarany,9,8,9,1,5,3,9,17,rebaixamento
+2002,Primeira fase,9,Tiradentes-CE,10,6,9,1,3,5,17,24,rebaixamento
 2006,Primeira fase,1,Maranguape,1,3,1,1,0,0,3,0,meio
 2006,Primeira fase,1,Ferroviário-CE,2,3,1,1,0,0,2,0,meio
 2006,Primeira fase,1,Atlético Cearense,3,3,1,1,0,0,2,1,meio

@@ -63,7 +63,7 @@ Guaratinguetá em 2016 e Luverdense em 2019, que não jogaram a D).
 | 2014 | RSSSF + ogol | 20 | 194 (194) | 424 | 421 | 5 / 0 | Macaé | RSSSF (classificação geral publicada) |
 | 2015 | RSSSF + ogol | 20 | 194 (194) | 461 | 461 | 5 / 0 | Vila Nova-GO | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 20 | 194 (194) | 435 | 431 | 8 / 0 | Boa Esporte | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2017 | RSSSF + ogol + ESPN | 20 | 194 (194) | 418 | 408 | 8 / 0 | CSA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2017 | RSSSF + ogol + ESPN | 20 | 194 (194) | 415 | 408 | 7 / 1 | CSA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol + ESPN | 20 | 194 (194) | 456 | 445 | 9 / 0 | Operário-PR | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2019 | ogol + ESPN | 20 | 194 (194) | 439 | 0 | 0 / 0 | Náutico | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol + ESPN | 20 | 206 (206) | 498 | 497 | 2 / 0 | Vila Nova-GO | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
@@ -153,11 +153,15 @@ Guaratinguetá em 2016 e Luverdense em 2019, que não jogaram a D).
 - placar diferente no ogol — América-PB x Vitória-PE (1994-10-23): RSSSF 0-3, ogol 2-0; fica o da RSSSF
 - placar corrigido pelo ogol — Valeriodoce x América-RJ (1994-10-30): RSSSF 1-1, ogol 1-0; fica o do ogol, que fecha com a tabela publicada
 - placar corrigido pelo ogol — Caldas x Vila Nova-GO (1994-10-23): RSSSF 0-3, ogol 1-3; fica o do ogol, que fecha com a tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 28 jogos (ex.: Vitória-ES x Villa Nova-MG, ogol 1994-10-30); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 25 jogos (ex.: Vitória-ES x Villa Nova-MG, ogol 1994-10-30); fica a do ogol
 - adversário diferente no ogol — RSSSF ABC 3-0 Vitória-PE, ogol ABC 3-0 Vitória-ES (1994-11-10); fica a RSSSF
+- jogo só no ogol, incluído em Round of 32: Juventus-SP 1-0 Figueirense (1994-10-29)
+- jogo só no ogol, incluído em Round of 16: Vitória-ES 0-0 Maruinense (1994-11-10)
+- jogo só no ogol, incluído em Round of 16: Ituano 0-0 Esportivo-MG (1994-11-10)
 - ida e volta de Sousa x CSA vinham com a mesma data (1994-10-27); ficam 1994-10-28, 1994-10-30 (do ogol)
 - ida e volta de Valeriodoce x Juventus-SP vinham com a mesma data (1994-11-06); ficam 1994-11-06, 1994-11-09 (do ogol)
 - ida e volta de Vitória-PE x ABC vinham com a mesma data (1994-11-06); ficam 1994-11-06, 1994-11-10 (do ogol)
+- 2 disputas de pênaltis tiradas do placar do ogol ou da nota da página (revisão CB-008)
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Blumenau x Joinville 1994-09-17 -> 1994-09-18, ogol e Bola n@ Área contra a RSSSF (QC-006))
 
 ### 1995
@@ -380,7 +384,9 @@ Guaratinguetá em 2016 e Luverdense em 2019, que não jogaram a D).
 ### 2017
 
 - Mogi Mirim x Ypiranga-RS (grupo B) foi W.O. ('0-WO' na página): entra 0-3, como conta a tabela do grupo
-- placar diferente na ESPN — Mogi Mirim x Ypiranga-RS (2017-08-12): aqui 0-3, ESPN 0-0; fica o daqui
+- tabela publicada x jogos — Primeira fase / Grupo B: Ypiranga-RS tabela [18, 5, 8, 5, 23, 21] jogos [18, 5, 8, 5, 20, 21] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / Grupo B: Mogi Mirim tabela [18, 3, 4, 11, 15, 34] jogos [18, 3, 4, 11, 15, 31] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- placar diferente na ESPN — Mogi Mirim x Ypiranga-RS (2017-08-12): aqui None-None, ESPN 0-0; fica o daqui
 - placar diferente na ESPN — Volta Redonda x Sampaio Corrêa (2017-09-16): aqui 0-1, ESPN 0-0; fica o daqui
 
 ### 2018

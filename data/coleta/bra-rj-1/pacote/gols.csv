@@ -370,13 +370,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1995-0029,Flamengo,Romario,82,,normal,RSSSF
 1995-0029,Botafogo,Adriano,73,,normal,RSSSF
 1995-0029,Botafogo,Adriano,79,,normal,RSSSF
-1997-0113,Botafogo,Gonçalves,,,normal,RSSSF
+1997-0111,Botafogo,Gonçalves,,,normal,RSSSF
 1999-0111,Flamengo,Fábio Baiano,,,normal,RSSSF
 1999-0111,Vasco,Edmundo,,,normal,RSSSF
 1999-0112,Flamengo,Rodrigo Mendes,,,normal,RSSSF
-2000-0152,Flamengo,Athirson,,,normal,RSSSF
-2000-0152,Flamengo,Beto,,,normal,RSSSF
-2000-0152,Flamengo,Fabio Baiano,,,normal,RSSSF
+2000-0150,Flamengo,Athirson,,,normal,RSSSF
+2000-0150,Flamengo,Beto,,,normal,RSSSF
+2000-0150,Flamengo,Fabio Baiano,,,normal,RSSSF
 2003-0001,Vasco,Marques,,,normal,RSSSF
 2003-0002,Fluminense,F�bio Bala,,,normal,RSSSF
 2003-0002,Olaria,Nilo,,,normal,RSSSF
@@ -524,66 +524,66 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0066,América-RJ,Edvaldo,36,,normal,RSSSF
 2003-0066,América-RJ,Josimar,76,,normal,RSSSF
 2003-0066,Botafogo,Camacho,85,,normal,RSSSF
-2004-0006,Portuguesa-RJ,Alexandre Ratinho,,,normal,RSSSF
-2004-0007,Americano-RJ,Fl�vio Santos,,,normal,RSSSF
-2004-0007,Americano-RJ,Luciano Viana,,,normal,RSSSF
-2004-0007,Botafogo,Jo�o Carlos,,,normal,RSSSF
-2004-0008,Vasco,Valdir Bigode,,,normal,RSSSF
-2004-0008,Vasco,Valdir Bigode,,,normal,RSSSF
-2004-0008,Vasco,Valdir Bigode,,,normal,RSSSF
-2004-0019,Friburguense,Abedi,,,normal,RSSSF
-2004-0020,Flamengo,Jean Ferreira,16,,normal,RSSSF
-2004-0020,Flamengo,Fabiano Eller,70,,normal,RSSSF
-2004-0021,América-RJ,Marco Aur�lio,,,normal,RSSSF
-2004-0021,América-RJ,Jo�lson,,,normal,RSSSF
-2004-0021,Madureira,Jo�o Rodrigo,,,normal,RSSSF
-2004-0022,Flamengo,Felipe Loureiro,,,normal,RSSSF
-2004-0022,Friburguense,Ziquinha,,,normal,RSSSF
-2004-0026,Flamengo,Jean Ferreira,41,,normal,RSSSF
-2004-0026,Flamengo,Felipe Loureiro,69,,normal,RSSSF
-2004-0026,Flamengo,Roger Guerreiro,71,,normal,RSSSF
-2004-0026,Flamengo,Roger Guerreiro,75,,normal,RSSSF
-2004-0026,Fluminense,Rom�rio,43,,normal,RSSSF
-2004-0026,Fluminense,Rom�rio,51,,normal,RSSSF
-2004-0026,Fluminense,Rodolfo Bispo,64,,normal,RSSSF
-2004-0040,Madureira,Haroldo,,,normal,RSSSF
-2004-0040,Madureira,Andr� Lima,,,normal,RSSSF
-2004-0040,Americano-RJ,�ndio,,,normal,RSSSF
-2004-0040,Americano-RJ,Ronaldo,,,normal,RSSSF
-2004-0040,Americano-RJ,Wederson,,,normal,RSSSF
-2004-0041,América-RJ,Marco Aur�lio,,,normal,RSSSF
-2004-0041,Olaria,?,,,normal,RSSSF
-2004-0043,Flamengo,Fl�vio,,,normal,RSSSF
-2004-0043,Bangu,Welington Monteiro,,,normal,RSSSF
-2004-0044,Fluminense,Ram�n,,,normal,RSSSF
-2004-0044,Fluminense,Marcelo Moreira,,,normal,RSSSF
-2004-0044,Fluminense,Ant�nio Carlos,,,normal,RSSSF
-2004-0044,Portuguesa-RJ,Marcelo,,,normal,RSSSF
-2004-0045,Vasco,Cadu,,,normal,RSSSF
-2004-0045,Vasco,Victor Boleta,,,normal,RSSSF
-2004-0045,Vasco,Valdir Bigode,,,normal,RSSSF
-2004-0045,Vasco,Valdir Bigode,,,normal,RSSSF
-2004-0045,Vasco,Valdir Bigode,,,normal,RSSSF
-2004-0045,Cabofriense,Marmelo,,,normal,RSSSF
-2005-0071,Fluminense,Gabriel,16,,normal,RSSSF
-2005-0071,Vasco,Marco Brito,48,,normal,RSSSF
-2005-0072,Flamengo,Junior,70,,normal,RSSSF
-2005-0073,Fluminense,Tuta,49,,normal,RSSSF
-2005-0073,Fluminense,Leandro,51,,normal,RSSSF
-2005-0073,Fluminense,Alex,70,,normal,RSSSF
-2005-0073,Fluminense,Preto Casagrande,74,,normal,RSSSF
-2005-0073,Flamengo,Zinho,90,2,normal,RSSSF
-2005-0074,Volta Redonda,Léo Guerra,44,,normal,RSSSF
-2005-0074,Volta Redonda,Léo Guerra,84,,normal,RSSSF
-2005-0074,Volta Redonda,Adriano,,,normal,RSSSF
-2005-0074,Volta Redonda,Túlio,75,,normal,RSSSF
-2005-0074,Fluminense,Preto Casagrande,1,,normal,RSSSF
-2005-0074,Fluminense,Leandro,4,,normal,RSSSF
-2005-0074,Fluminense,Tuta,88,,normal,RSSSF
-2005-0075,Fluminense,Ailson,45,1,contra,RSSSF
-2005-0075,Fluminense,Marcão,68,,normal,RSSSF
-2005-0075,Fluminense,Antônio Carlos,90,3,normal,RSSSF
-2005-0075,Volta Redonda,Fábio,10,,normal,RSSSF
+2004-0004,Portuguesa-RJ,Alexandre Ratinho,,,normal,RSSSF
+2004-0005,Americano-RJ,Fl�vio Santos,,,normal,RSSSF
+2004-0005,Americano-RJ,Luciano Viana,,,normal,RSSSF
+2004-0005,Botafogo,Jo�o Carlos,,,normal,RSSSF
+2004-0006,Vasco,Valdir Bigode,,,normal,RSSSF
+2004-0006,Vasco,Valdir Bigode,,,normal,RSSSF
+2004-0006,Vasco,Valdir Bigode,,,normal,RSSSF
+2004-0017,Friburguense,Abedi,,,normal,RSSSF
+2004-0018,Flamengo,Jean Ferreira,16,,normal,RSSSF
+2004-0018,Flamengo,Fabiano Eller,70,,normal,RSSSF
+2004-0019,América-RJ,Marco Aur�lio,,,normal,RSSSF
+2004-0019,América-RJ,Jo�lson,,,normal,RSSSF
+2004-0019,Madureira,Jo�o Rodrigo,,,normal,RSSSF
+2004-0020,Flamengo,Felipe Loureiro,,,normal,RSSSF
+2004-0020,Friburguense,Ziquinha,,,normal,RSSSF
+2004-0024,Flamengo,Jean Ferreira,41,,normal,RSSSF
+2004-0024,Flamengo,Felipe Loureiro,69,,normal,RSSSF
+2004-0024,Flamengo,Roger Guerreiro,71,,normal,RSSSF
+2004-0024,Flamengo,Roger Guerreiro,75,,normal,RSSSF
+2004-0024,Fluminense,Rom�rio,43,,normal,RSSSF
+2004-0024,Fluminense,Rom�rio,51,,normal,RSSSF
+2004-0024,Fluminense,Rodolfo Bispo,64,,normal,RSSSF
+2004-0038,Madureira,Haroldo,,,normal,RSSSF
+2004-0038,Madureira,Andr� Lima,,,normal,RSSSF
+2004-0038,Americano-RJ,�ndio,,,normal,RSSSF
+2004-0038,Americano-RJ,Ronaldo,,,normal,RSSSF
+2004-0038,Americano-RJ,Wederson,,,normal,RSSSF
+2004-0039,América-RJ,Marco Aur�lio,,,normal,RSSSF
+2004-0039,Olaria,?,,,normal,RSSSF
+2004-0041,Flamengo,Fl�vio,,,normal,RSSSF
+2004-0041,Bangu,Welington Monteiro,,,normal,RSSSF
+2004-0042,Fluminense,Ram�n,,,normal,RSSSF
+2004-0042,Fluminense,Marcelo Moreira,,,normal,RSSSF
+2004-0042,Fluminense,Ant�nio Carlos,,,normal,RSSSF
+2004-0042,Portuguesa-RJ,Marcelo,,,normal,RSSSF
+2004-0043,Vasco,Cadu,,,normal,RSSSF
+2004-0043,Vasco,Victor Boleta,,,normal,RSSSF
+2004-0043,Vasco,Valdir Bigode,,,normal,RSSSF
+2004-0043,Vasco,Valdir Bigode,,,normal,RSSSF
+2004-0043,Vasco,Valdir Bigode,,,normal,RSSSF
+2004-0043,Cabofriense,Marmelo,,,normal,RSSSF
+2005-0070,Fluminense,Gabriel,16,,normal,RSSSF
+2005-0070,Vasco,Marco Brito,48,,normal,RSSSF
+2005-0071,Flamengo,Junior,70,,normal,RSSSF
+2005-0072,Fluminense,Tuta,49,,normal,RSSSF
+2005-0072,Fluminense,Leandro,51,,normal,RSSSF
+2005-0072,Fluminense,Alex,70,,normal,RSSSF
+2005-0072,Fluminense,Preto Casagrande,74,,normal,RSSSF
+2005-0072,Flamengo,Zinho,90,2,normal,RSSSF
+2005-0073,Volta Redonda,Léo Guerra,44,,normal,RSSSF
+2005-0073,Volta Redonda,Léo Guerra,84,,normal,RSSSF
+2005-0073,Volta Redonda,Adriano,,,normal,RSSSF
+2005-0073,Volta Redonda,Túlio,75,,normal,RSSSF
+2005-0073,Fluminense,Preto Casagrande,1,,normal,RSSSF
+2005-0073,Fluminense,Leandro,4,,normal,RSSSF
+2005-0073,Fluminense,Tuta,88,,normal,RSSSF
+2005-0074,Fluminense,Ailson,45,1,contra,RSSSF
+2005-0074,Fluminense,Marcão,68,,normal,RSSSF
+2005-0074,Fluminense,Antônio Carlos,90,3,normal,RSSSF
+2005-0074,Volta Redonda,Fábio,10,,normal,RSSSF
 2010-0001,Boavista-RJ,Léo Guerreiro,,,normal,RSSSF
 2010-0001,Boavista-RJ,Léo Guerreiro,,,normal,RSSSF
 2010-0001,Boavista-RJ,Vinícius,,,normal,RSSSF
@@ -2360,283 +2360,283 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0128,Botafogo,Diego Jardel,74,,normal,RSSSF
 2015-0128,Vasco,Rafael Silva,45,2,normal,RSSSF
 2015-0128,Vasco,Gilberto,90,2,normal,RSSSF
-2017-0001,Carapebus,Willian Bersan,33,,normal,RSSSF
-2017-0001,Carapebus,Willian Bersan,69,,normal,RSSSF
-2017-0001,Tigres do Brasil,Núbio Flávio,45,1,normal,RSSSF
-2017-0001,Tigres do Brasil,Núbio Flávio,54,,normal,RSSSF
-2017-0002,Cabofriense,Rafael Pernão,16,,normal,RSSSF
-2017-0002,Cabofriense,Max,73,,normal,RSSSF
-2017-0002,Bonsucesso,Rodrigo,9,,normal,RSSSF
-2017-0003,Cabofriense,Abner,41,,normal,RSSSF
-2017-0003,Cabofriense,Abner,55,,normal,RSSSF
-2017-0003,Cabofriense,Abner,70,,normal,RSSSF
-2017-0003,Cabofriense,Max,60,,normal,RSSSF
-2017-0004,Bonsucesso,Vander,32,,normal,RSSSF
-2017-0005,Bonsucesso,Jussa,14,,normal,RSSSF
-2017-0005,Bonsucesso,Vinícius,81,,normal,RSSSF
-2017-0006,Carapebus,Willian Bersan,90,1,normal,RSSSF
-2017-0006,Cabofriense,Max,50,,normal,RSSSF
-2017-0007,Cabofriense,Sabão,78,,normal,RSSSF
-2017-0008,Tigres do Brasil,Eberson,35,,penalti,RSSSF
-2017-0008,Carapebus,Anderson Manga,33,,normal,RSSSF
-2017-0008,Carapebus,Willian Bersan,41,,normal,RSSSF
-2017-0008,Carapebus,Emerson Baccas,75,,normal,RSSSF
-2017-0009,Carapebus,Anderson Manga,67,,normal,RSSSF
-2017-0009,Bonsucesso,Jussa,40,,normal,RSSSF
-2017-0010,Cabofriense,Pedro,60,,normal,RSSSF
-2017-0010,Cabofriense,Bruno,77,,normal,RSSSF
-2017-0010,Cabofriense,Hudson,87,,normal,RSSSF
-2017-0010,Tigres do Brasil,Núbio Flávio,3,,normal,RSSSF
-2017-0011,Cabofriense,Jadinho,12,,contra,RSSSF
-2017-0011,Cabofriense,Bruno,34,,normal,RSSSF
-2017-0011,Cabofriense,Pedro,38,,normal,RSSSF
-2017-0011,Cabofriense,Rafael Pernão,89,,normal,RSSSF
-2017-0011,Carapebus,Anderson Manga,52,,penalti,RSSSF
-2017-0013,Carapebus,Anderson Manga,24,,normal,RSSSF
-2017-0013,Bonsucesso,Magnum,27,,normal,RSSSF
-2017-0015,Tigres do Brasil,Núbio Flávio,50,,normal,RSSSF
-2017-0015,Tigres do Brasil,Claudinho,61,,normal,RSSSF
-2017-0015,Cabofriense,Pedro,72,,falta,RSSSF
-2017-0015,Cabofriense,Max,77,,normal,RSSSF
-2017-0016,Carapebus,Willian Bersan,87,,normal,RSSSF
-2017-0017,Nova Iguaçu,Paulo Henrique,2,,normal,RSSSF
-2017-0017,Nova Iguaçu,Adriano,14,,normal,RSSSF
-2017-0018,Portuguesa-RJ,Romarinho,18,,normal,RSSSF
-2017-0019,Cabofriense,Max,45,,normal,RSSSF
-2017-0019,Bonsucesso,Douglas Assis,17,,normal,RSSSF
-2017-0020,Carapebus,Cleiton,84,,normal,RSSSF
-2017-0020,Carapebus,Leandrão,89,,normal,RSSSF
-2017-0020,Nova Iguaçu,Marlon,5,,normal,RSSSF
-2017-0020,Nova Iguaçu,Wescley,50,,normal,RSSSF
-2017-0021,Tigres do Brasil,Marcinho,33,,normal,RSSSF
-2017-0021,Portuguesa-RJ,Romarinho,22,,normal,RSSSF
-2017-0021,Portuguesa-RJ,Fabinho,83,,normal,RSSSF
-2017-0022,Tigres do Brasil,Thiago Elias,45,,normal,RSSSF
-2017-0022,Tigres do Brasil,Marcinho,60,,normal,RSSSF
-2017-0023,Nova Iguaçu,Caio Cézar,51,,normal,RSSSF
-2017-0023,Nova Iguaçu,Marlon,54,,normal,RSSSF
-2017-0023,Cabofriense,Max,26,,penalti,RSSSF
-2017-0023,Cabofriense,Pedro,87,,normal,RSSSF
-2017-0023,Cabofriense,Pedro,90,3,falta,RSSSF
-2017-0024,Portuguesa-RJ,Stênio Garcia,47,,normal,RSSSF
-2017-0025,Carapebus,Bacas,67,,normal,RSSSF
-2017-0025,Carapebus,Anderson Manga,77,,normal,RSSSF
-2017-0025,Tigres do Brasil,Marcinho,85,,normal,RSSSF
-2017-0025,Tigres do Brasil,Marcinho,90,1,normal,RSSSF
-2017-0026,Cabofriense,Rodrigo Dias,8,,normal,RSSSF
-2017-0026,Cabofriense,Max,70,,normal,RSSSF
-2017-0026,Cabofriense,Max,73,,penalti,RSSSF
-2017-0026,Cabofriense,Diego Silva,90,4,normal,RSSSF
-2017-0026,Portuguesa-RJ,Edu,47,,normal,RSSSF
-2017-0027,Bonsucesso,Manfredini,10,,normal,RSSSF
-2017-0027,Bonsucesso,Vander,78,,normal,RSSSF
-2017-0027,Nova Iguaçu,Adriano,17,,normal,RSSSF
-2017-0027,Nova Iguaçu,Marlon,31,,normal,RSSSF
-2017-0027,Nova Iguaçu,Renan Silva,52,,normal,RSSSF
-2017-0027,Nova Iguaçu,Murilo Henrique,64,,normal,RSSSF
-2017-0027,Nova Iguaçu,Paulo Henrique,90,2,penalti,RSSSF
-2017-0028,Madureira,Souza,68,,normal,RSSSF
-2017-0028,Madureira,Geovane Maranhão,80,,normal,RSSSF
-2017-0029,Resende,Jhulliam,3,,normal,RSSSF
-2017-0029,Resende,Jhulliam,49,,normal,RSSSF
-2017-0029,Volta Redonda,Mailson,47,,normal,RSSSF
-2017-0029,Volta Redonda,Higor Leite,52,,normal,RSSSF
-2017-0030,Botafogo,Marcelo,7,,normal,RSSSF
-2017-0030,Nova Iguaçu,Murilo Henrique,56,,normal,RSSSF
-2017-0031,Flamengo,Paolo Guerrero,31,,normal,RSSSF
-2017-0031,Flamengo,Paolo Guerrero,60,,normal,RSSSF
-2017-0031,Flamengo,Trauco,52,,normal,RSSSF
-2017-0031,Flamengo,Diego,90,1,normal,RSSSF
-2017-0031,Boavista-RJ,Mosquito,40,,normal,RSSSF
-2017-0032,Bangu,Leandro Chaves,4,,normal,RSSSF
-2017-0032,Bangu,Loco Abreu,63,,penalti,RSSSF
-2017-0032,Portuguesa-RJ,Fabinho,31,,normal,RSSSF
-2017-0032,Portuguesa-RJ,Romarinho,85,,normal,RSSSF
-2017-0033,Fluminense,Wellington Silva,26,,normal,RSSSF
-2017-0033,Fluminense,Henrique Dourado,31,,normal,RSSSF
-2017-0033,Fluminense,Marcos Junior,80,,normal,RSSSF
-2017-0034,Macaé,Jorge Fellipe,3,,contra,RSSSF
-2017-0034,Madureira,Douglas Lima,33,,normal,RSSSF
-2017-0034,Madureira,Jeferson Maranhão,90,3,normal,RSSSF
-2017-0035,Fluminense,Gustavo Scarpa,13,,normal,RSSSF
-2017-0036,Boavista-RJ,Mosquito,21,,normal,RSSSF
-2017-0036,Nova Iguaçu,Adriano,69,,normal,RSSSF
-2017-0037,Flamengo,Aislan,46,,contra,RSSSF
-2017-0037,Flamengo,Diego,39,,penalti,RSSSF
-2017-0037,Flamengo,Willian Arão,51,,normal,RSSSF
-2017-0038,Bangu,Loco Abreu,53,,normal,RSSSF
-2017-0038,Vasco,Guilherme,38,,normal,RSSSF
-2017-0038,Vasco,Thalles,59,,normal,RSSSF
-2017-0038,Vasco,Nenê,,,normal,RSSSF
-2017-0039,Volta Redonda,Diego Souza,43,,normal,RSSSF
-2017-0039,Volta Redonda,David,49,,normal,RSSSF
-2017-0039,Volta Redonda,Marcelo,85,,normal,RSSSF
-2017-0039,Portuguesa-RJ,Allan,17,,normal,RSSSF
-2017-0039,Portuguesa-RJ,Matías Sosa,90,,normal,RSSSF
-2017-0039,Portuguesa-RJ,Berlamino,90,4,normal,RSSSF
-2017-0040,Flamengo,Mancuello,19,,normal,RSSSF
-2017-0040,Flamengo,Mancuello,56,,normal,RSSSF
-2017-0040,Flamengo,Paolo Guerrero,45,,normal,RSSSF
-2017-0040,Flamengo,Paolo Guerrero,77,,normal,RSSSF
-2017-0041,Madureira,Rezende,42,,normal,RSSSF
-2017-0042,Botafogo,Rodrigo Lindoso,55,,normal,RSSSF
-2017-0042,Botafogo,Vinícius Tanque,90,7,normal,RSSSF
-2017-0042,Macaé,Guilherme Xavier,79,,normal,RSSSF
-2017-0043,Vasco,Escudero,46,,normal,RSSSF
-2017-0043,Vasco,Thalles,84,,normal,RSSSF
-2017-0043,Resende,Kyros,9,,normal,RSSSF
-2017-0044,Fluminense,Henrique Dourado,32,,normal,RSSSF
-2017-0044,Fluminense,Léo,57,,normal,RSSSF
-2017-0044,Fluminense,Gustavo Scarpa,87,,normal,RSSSF
-2017-0045,Volta Redonda,Cristiano,14,,normal,RSSSF
-2017-0045,Bangu,Loco Abreu,25,,normal,RSSSF
-2017-0047,Boavista-RJ,Maicon,12,,normal,RSSSF
-2017-0047,Boavista-RJ,Erick Flores,87,,normal,RSSSF
-2017-0048,Resende,Jhulliam,10,,normal,RSSSF
-2017-0048,Resende,Yago,84,,normal,RSSSF
-2017-0049,Fluminense,Henrique Dourado,4,,normal,RSSSF
-2017-0049,Fluminense,Henrique Dourado,21,,normal,RSSSF
-2017-0049,Fluminense,Gustavo Scarpa,16,,normal,RSSSF
-2017-0049,Fluminense,Osvaldo,85,,normal,RSSSF
-2017-0050,Volta Redonda,David Batista,3,,normal,RSSSF
-2017-0051,Botafogo,Roger,39,,normal,RSSSF
-2017-0051,Flamengo,Paolo Guerrero,35,,normal,RSSSF
-2017-0051,Flamengo,Everton,65,,normal,RSSSF
-2017-0052,Bangu,Raphael Augusto,68,,normal,RSSSF
-2017-0053,Nova Iguaçu,Simões,59,,normal,RSSSF
-2017-0053,Nova Iguaçu,Marlon,69,,normal,RSSSF
-2017-0053,Nova Iguaçu,Adriano,90,,normal,RSSSF
-2017-0053,Macaé,Hudson,43,,penalti,RSSSF
-2017-0054,Fluminense,Richarlison,11,,normal,RSSSF
-2017-0054,Fluminense,Richarlison,32,,normal,RSSSF
-2017-0054,Fluminense,Reginaldo,30,,normal,RSSSF
-2017-0055,Vasco,Thalles,62,,normal,RSSSF
-2017-0056,Boavista-RJ,Pedro Botelho,26,,normal,RSSSF
-2017-0056,Boavista-RJ,Marcelo Nicácio,31,,normal,RSSSF
-2017-0056,Botafogo,Fernandes,39,,normal,RSSSF
-2017-0056,Botafogo,Fernandes,48,,normal,RSSSF
-2017-0056,Botafogo,Leandrinho,62,,normal,RSSSF
-2017-0057,Flamengo,Diego,45,,normal,RSSSF
-2017-0057,Flamengo,Paolo Guerrero,64,,normal,RSSSF
-2017-0057,Flamengo,Mancuello,67,,normal,RSSSF
-2017-0057,Flamengo,Lucas Paquetá,80,,normal,RSSSF
-2017-0059,Flamengo,Diego,40,,penalti,RSSSF
-2017-0060,Nova Iguaçu,Marlon,32,,normal,RSSSF
-2017-0060,Nova Iguaçu,Adriano,39,,normal,RSSSF
-2017-0061,Volta Redonda,Octávio,57,,normal,RSSSF
-2017-0062,Volta Redonda,Gustavo,19,,normal,RSSSF
-2017-0062,Volta Redonda,Diogo Alves,32,,normal,RSSSF
-2017-0062,Nova Iguaçu,Patrick,39,,normal,RSSSF
-2017-0062,Nova Iguaçu,Crispin,52,,normal,RSSSF
-2017-0063,Fluminense,Wellington Silva,4,,normal,RSSSF
-2017-0063,Fluminense,Henrique Dourado,32,,penalti,RSSSF
-2017-0063,Fluminense,Lucas,40,,normal,RSSSF
-2017-0063,Flamengo,Willian Arão,7,,normal,RSSSF
-2017-0063,Flamengo,Everton,23,,normal,RSSSF
-2017-0063,Flamengo,Paolo Guerrero,85,,normal,RSSSF
-2017-0064,Botafogo,Victor Luis,46,,normal,RSSSF
-2017-0065,Nova Iguaçu,Wescley,26,,normal,RSSSF
-2017-0065,Nova Iguaçu,Adriano,78,,normal,RSSSF
-2017-0065,Bangu,João Guilherme,68,,normal,RSSSF
-2017-0066,Flamengo,Leandro Damião,18,,normal,RSSSF
-2017-0066,Flamengo,Leandro Damião,31,,normal,RSSSF
-2017-0066,Flamengo,Leandro Damião,35,,normal,RSSSF
-2017-0066,Flamengo,Juan,50,,normal,RSSSF
-2017-0066,Flamengo,Lucas Paquetá,90,2,falta,RSSSF
-2017-0066,Portuguesa-RJ,Magrão,34,,normal,RSSSF
-2017-0067,Madureira,Souza,38,,normal,RSSSF
-2017-0067,Resende,Jhulliam,10,,normal,RSSSF
-2017-0068,Macaé,Hudson,26,,normal,RSSSF
-2017-0068,Macaé,Rafinha,44,,normal,RSSSF
-2017-0068,Vasco,Nenê,13,,normal,RSSSF
-2017-0068,Vasco,Rodrigo,64,,normal,RSSSF
-2017-0069,Fluminense,Richarlison,72,,normal,RSSSF
-2017-0069,Fluminense,Renato,77,,normal,RSSSF
-2017-0071,Flamengo,Felipe Vizeu,90,1,normal,RSSSF
-2017-0072,Portuguesa-RJ,Willian Amendoim,11,,normal,RSSSF
-2017-0072,Portuguesa-RJ,Adriano,63,,normal,RSSSF
-2017-0072,Macaé,Ramon,57,,normal,RSSSF
-2017-0073,Fluminense,Pedro,12,,normal,RSSSF
-2017-0073,Nova Iguaçu,Nogueira,71,,contra,RSSSF
-2017-0073,Nova Iguaçu,Marlon,5,,normal,RSSSF
-2017-0073,Nova Iguaçu,Adriano,37,,normal,RSSSF
-2017-0075,Volta Redonda,David,5,,normal,RSSSF
-2017-0075,Volta Redonda,Octávio,74,,normal,RSSSF
-2017-0075,Volta Redonda,Octávio,90,,penalti,RSSSF
-2017-0075,Madureira,Geovane Maranhão,58,,normal,RSSSF
-2017-0075,Madureira,Luciano,78,,normal,RSSSF
-2017-0077,Boavista-RJ,Fellype Gabriel,26,,normal,RSSSF
-2017-0078,Vasco,Yago Pikachu,17,,normal,RSSSF
-2017-0079,Flamengo,Renê,73,,normal,RSSSF
-2017-0079,Flamengo,Leandro Damião,84,,normal,RSSSF
-2017-0079,Flamengo,Matheus Sávio,87,,normal,RSSSF
-2017-0080,Macaé,Ramon,62,,normal,RSSSF
-2017-0080,Resende,Kyros,71,,normal,RSSSF
-2017-0080,Resende,Kyros,73,,falta,RSSSF
-2017-0081,Botafogo,Roger,15,,normal,RSSSF
-2017-0081,Botafogo,Roger,25,,normal,RSSSF
-2017-0081,Fluminense,Richarlison,56,,penalti,RSSSF
-2017-0081,Fluminense,Richarlison,61,,normal,RSSSF
-2017-0081,Fluminense,Renato Chaves,68,,normal,RSSSF
-2017-0082,Portuguesa-RJ,Allan,45,1,falta,RSSSF
-2017-0082,Portuguesa-RJ,Fabiano Oliveira,85,,normal,RSSSF
-2017-0083,Volta Redonda,Marcelo,19,,penalti,RSSSF
-2017-0083,Volta Redonda,Pipico,31,,normal,RSSSF
-2017-0083,Nova Iguaçu,Caio Cézar,8,,normal,RSSSF
-2017-0084,Boavista-RJ,Maicon,42,,normal,RSSSF
-2017-0085,Botafogo,Joel,19,,normal,RSSSF
-2017-0085,Botafogo,Sassá,85,,penalti,RSSSF
-2017-0086,Flamengo,Willian Arão,59,,normal,RSSSF
-2017-0086,Flamengo,Berrío,64,,normal,RSSSF
-2017-0086,Vasco,Yago Pikachu,16,,normal,RSSSF
-2017-0086,Vasco,Nenê,90,4,penalti,RSSSF
-2017-0087,Fluminense,Richarlison,32,,normal,RSSSF
-2017-0087,Fluminense,Sornoza,51,,normal,RSSSF
-2017-0087,Fluminense,Wellington Silva,62,,normal,RSSSF
-2017-0088,Nova Iguaçu,Adriano,64,,normal,RSSSF
-2017-0089,Madureira,Júlio César,6,,normal,RSSSF
-2017-0089,Madureira,Júlio César,67,,normal,RSSSF
-2017-0089,Fluminense,Pedro,58,,normal,RSSSF
-2017-0089,Fluminense,Nogueira,62,,normal,RSSSF
-2017-0090,Volta Redonda,Luan,61,,normal,RSSSF
-2017-0090,Flamengo,Felipe Vizeu,36,,normal,RSSSF
-2017-0091,Bangu,Guilherme,41,,normal,RSSSF
-2017-0091,Bangu,Carlinhos,86,,normal,RSSSF
-2017-0092,Portuguesa-RJ,Willian Amendoim,10,,normal,RSSSF
-2017-0092,Botafogo,Bruno Silva,4,,normal,RSSSF
-2017-0092,Botafogo,Bruno Silva,44,,normal,RSSSF
-2017-0092,Botafogo,Roger,53,,normal,RSSSF
-2017-0092,Botafogo,Gilson,80,,normal,RSSSF
-2017-0093,Vasco,Douglas,18,,normal,RSSSF
-2017-0094,Boavista-RJ,Leandrão,10,,normal,RSSSF
-2017-0094,Portuguesa-RJ,Fabinho,56,,normal,RSSSF
-2017-0095,Botafogo,Rodrigo Lindoso,30,,normal,RSSSF
-2017-0095,Botafogo,Sassá,85,,penalti,RSSSF
-2017-0095,Botafogo,Sassá,86,,normal,RSSSF
-2017-0095,Resende,Pingo,66,,normal,RSSSF
-2017-0095,Resende,Thiago Sales,90,2,normal,RSSSF
-2017-0096,Macaé,Élton,6,,normal,RSSSF
-2017-0096,Macaé,Ronaldo,19,,normal,RSSSF
-2017-0096,Volta Redonda,David,13,,normal,RSSSF
-2017-0096,Volta Redonda,Luã Lúcio,68,,normal,RSSSF
-2017-0097,Madureira,William,15,,normal,RSSSF
-2017-0097,Madureira,Júlio César,70,,normal,RSSSF
-2017-0097,Madureira,Souza,88,,normal,RSSSF
-2017-0097,Bangu,Anderson Penna,47,,normal,RSSSF
-2017-0098,Vasco,Rafael Marques,38,,normal,RSSSF
-2017-0098,Vasco,Yago Pikachu,75,,normal,RSSSF
-2017-0099,Fluminense,Wendel,82,,normal,RSSSF
-2017-0099,Flamengo,Willian Arão,90,,normal,RSSSF
-2017-0101,Boavista-RJ,Marcelo Nicácio,33,,penalti,RSSSF
-2017-0103,Nova Iguaçu,Adriano,4,,normal,RSSSF
-2017-0103,Nova Iguaçu,Anderson,30,,normal,RSSSF
-2017-0103,Nova Iguaçu,Iuri,38,,normal,RSSSF
-2017-0104,Botafogo,Igor Rabello,1,,normal,RSSSF
-2017-0104,Botafogo,Dudu Cearense,26,,normal,RSSSF
-2017-0104,Botafogo,Sassá,47,,normal,RSSSF
-2017-0104,Fluminense,Richarlison,88,,penalti,RSSSF
-2017-0105,Vasco,Douglas,86,,normal,RSSSF
-2017-0105,Vasco,Luis Fabiano,90,2,normal,RSSSF
+2017-0001,Carapebus,Anderson Manga,24,,normal,RSSSF
+2017-0001,Bonsucesso,Magnum,27,,normal,RSSSF
+2017-0003,Tigres do Brasil,Núbio Flávio,50,,normal,RSSSF
+2017-0003,Tigres do Brasil,Claudinho,61,,normal,RSSSF
+2017-0003,Cabofriense,Pedro,72,,falta,RSSSF
+2017-0003,Cabofriense,Max,77,,normal,RSSSF
+2017-0004,Carapebus,Willian Bersan,87,,normal,RSSSF
+2017-0005,Nova Iguaçu,Paulo Henrique,2,,normal,RSSSF
+2017-0005,Nova Iguaçu,Adriano,14,,normal,RSSSF
+2017-0006,Portuguesa-RJ,Romarinho,18,,normal,RSSSF
+2017-0007,Cabofriense,Max,45,,normal,RSSSF
+2017-0007,Bonsucesso,Douglas Assis,17,,normal,RSSSF
+2017-0008,Carapebus,Cleiton,84,,normal,RSSSF
+2017-0008,Carapebus,Leandrão,89,,normal,RSSSF
+2017-0008,Nova Iguaçu,Marlon,5,,normal,RSSSF
+2017-0008,Nova Iguaçu,Wescley,50,,normal,RSSSF
+2017-0009,Tigres do Brasil,Marcinho,33,,normal,RSSSF
+2017-0009,Portuguesa-RJ,Romarinho,22,,normal,RSSSF
+2017-0009,Portuguesa-RJ,Fabinho,83,,normal,RSSSF
+2017-0010,Tigres do Brasil,Thiago Elias,45,,normal,RSSSF
+2017-0010,Tigres do Brasil,Marcinho,60,,normal,RSSSF
+2017-0011,Nova Iguaçu,Caio Cézar,51,,normal,RSSSF
+2017-0011,Nova Iguaçu,Marlon,54,,normal,RSSSF
+2017-0011,Cabofriense,Max,26,,penalti,RSSSF
+2017-0011,Cabofriense,Pedro,87,,normal,RSSSF
+2017-0011,Cabofriense,Pedro,90,3,falta,RSSSF
+2017-0012,Portuguesa-RJ,Stênio Garcia,47,,normal,RSSSF
+2017-0013,Carapebus,Bacas,67,,normal,RSSSF
+2017-0013,Carapebus,Anderson Manga,77,,normal,RSSSF
+2017-0013,Tigres do Brasil,Marcinho,85,,normal,RSSSF
+2017-0013,Tigres do Brasil,Marcinho,90,1,normal,RSSSF
+2017-0014,Cabofriense,Rodrigo Dias,8,,normal,RSSSF
+2017-0014,Cabofriense,Max,70,,normal,RSSSF
+2017-0014,Cabofriense,Max,73,,penalti,RSSSF
+2017-0014,Cabofriense,Diego Silva,90,4,normal,RSSSF
+2017-0014,Portuguesa-RJ,Edu,47,,normal,RSSSF
+2017-0015,Bonsucesso,Manfredini,10,,normal,RSSSF
+2017-0015,Bonsucesso,Vander,78,,normal,RSSSF
+2017-0015,Nova Iguaçu,Adriano,17,,normal,RSSSF
+2017-0015,Nova Iguaçu,Marlon,31,,normal,RSSSF
+2017-0015,Nova Iguaçu,Renan Silva,52,,normal,RSSSF
+2017-0015,Nova Iguaçu,Murilo Henrique,64,,normal,RSSSF
+2017-0015,Nova Iguaçu,Paulo Henrique,90,2,penalti,RSSSF
+2017-0016,Madureira,Souza,68,,normal,RSSSF
+2017-0016,Madureira,Geovane Maranhão,80,,normal,RSSSF
+2017-0017,Resende,Jhulliam,3,,normal,RSSSF
+2017-0017,Resende,Jhulliam,49,,normal,RSSSF
+2017-0017,Volta Redonda,Mailson,47,,normal,RSSSF
+2017-0017,Volta Redonda,Higor Leite,52,,normal,RSSSF
+2017-0018,Botafogo,Marcelo,7,,normal,RSSSF
+2017-0018,Nova Iguaçu,Murilo Henrique,56,,normal,RSSSF
+2017-0019,Flamengo,Paolo Guerrero,31,,normal,RSSSF
+2017-0019,Flamengo,Paolo Guerrero,60,,normal,RSSSF
+2017-0019,Flamengo,Trauco,52,,normal,RSSSF
+2017-0019,Flamengo,Diego,90,1,normal,RSSSF
+2017-0019,Boavista-RJ,Mosquito,40,,normal,RSSSF
+2017-0020,Bangu,Leandro Chaves,4,,normal,RSSSF
+2017-0020,Bangu,Loco Abreu,63,,penalti,RSSSF
+2017-0020,Portuguesa-RJ,Fabinho,31,,normal,RSSSF
+2017-0020,Portuguesa-RJ,Romarinho,85,,normal,RSSSF
+2017-0021,Fluminense,Wellington Silva,26,,normal,RSSSF
+2017-0021,Fluminense,Henrique Dourado,31,,normal,RSSSF
+2017-0021,Fluminense,Marcos Junior,80,,normal,RSSSF
+2017-0022,Macaé,Jorge Fellipe,3,,contra,RSSSF
+2017-0022,Madureira,Douglas Lima,33,,normal,RSSSF
+2017-0022,Madureira,Jeferson Maranhão,90,3,normal,RSSSF
+2017-0023,Fluminense,Gustavo Scarpa,13,,normal,RSSSF
+2017-0024,Boavista-RJ,Mosquito,21,,normal,RSSSF
+2017-0024,Nova Iguaçu,Adriano,69,,normal,RSSSF
+2017-0025,Flamengo,Aislan,46,,contra,RSSSF
+2017-0025,Flamengo,Diego,39,,penalti,RSSSF
+2017-0025,Flamengo,Willian Arão,51,,normal,RSSSF
+2017-0026,Bangu,Loco Abreu,53,,normal,RSSSF
+2017-0026,Vasco,Guilherme,38,,normal,RSSSF
+2017-0026,Vasco,Thalles,59,,normal,RSSSF
+2017-0026,Vasco,Nenê,,,normal,RSSSF
+2017-0027,Volta Redonda,Diego Souza,43,,normal,RSSSF
+2017-0027,Volta Redonda,David,49,,normal,RSSSF
+2017-0027,Volta Redonda,Marcelo,85,,normal,RSSSF
+2017-0027,Portuguesa-RJ,Allan,17,,normal,RSSSF
+2017-0027,Portuguesa-RJ,Matías Sosa,90,,normal,RSSSF
+2017-0027,Portuguesa-RJ,Berlamino,90,4,normal,RSSSF
+2017-0028,Flamengo,Mancuello,19,,normal,RSSSF
+2017-0028,Flamengo,Mancuello,56,,normal,RSSSF
+2017-0028,Flamengo,Paolo Guerrero,45,,normal,RSSSF
+2017-0028,Flamengo,Paolo Guerrero,77,,normal,RSSSF
+2017-0029,Madureira,Rezende,42,,normal,RSSSF
+2017-0030,Botafogo,Rodrigo Lindoso,55,,normal,RSSSF
+2017-0030,Botafogo,Vinícius Tanque,90,7,normal,RSSSF
+2017-0030,Macaé,Guilherme Xavier,79,,normal,RSSSF
+2017-0031,Vasco,Escudero,46,,normal,RSSSF
+2017-0031,Vasco,Thalles,84,,normal,RSSSF
+2017-0031,Resende,Kyros,9,,normal,RSSSF
+2017-0032,Fluminense,Henrique Dourado,32,,normal,RSSSF
+2017-0032,Fluminense,Léo,57,,normal,RSSSF
+2017-0032,Fluminense,Gustavo Scarpa,87,,normal,RSSSF
+2017-0033,Volta Redonda,Cristiano,14,,normal,RSSSF
+2017-0033,Bangu,Loco Abreu,25,,normal,RSSSF
+2017-0035,Boavista-RJ,Maicon,12,,normal,RSSSF
+2017-0035,Boavista-RJ,Erick Flores,87,,normal,RSSSF
+2017-0036,Resende,Jhulliam,10,,normal,RSSSF
+2017-0036,Resende,Yago,84,,normal,RSSSF
+2017-0037,Fluminense,Henrique Dourado,4,,normal,RSSSF
+2017-0037,Fluminense,Henrique Dourado,21,,normal,RSSSF
+2017-0037,Fluminense,Gustavo Scarpa,16,,normal,RSSSF
+2017-0037,Fluminense,Osvaldo,85,,normal,RSSSF
+2017-0038,Volta Redonda,David Batista,3,,normal,RSSSF
+2017-0039,Botafogo,Roger,39,,normal,RSSSF
+2017-0039,Flamengo,Paolo Guerrero,35,,normal,RSSSF
+2017-0039,Flamengo,Everton,65,,normal,RSSSF
+2017-0040,Bangu,Raphael Augusto,68,,normal,RSSSF
+2017-0041,Nova Iguaçu,Simões,59,,normal,RSSSF
+2017-0041,Nova Iguaçu,Marlon,69,,normal,RSSSF
+2017-0041,Nova Iguaçu,Adriano,90,,normal,RSSSF
+2017-0041,Macaé,Hudson,43,,penalti,RSSSF
+2017-0042,Fluminense,Richarlison,11,,normal,RSSSF
+2017-0042,Fluminense,Richarlison,32,,normal,RSSSF
+2017-0042,Fluminense,Reginaldo,30,,normal,RSSSF
+2017-0043,Vasco,Thalles,62,,normal,RSSSF
+2017-0044,Boavista-RJ,Pedro Botelho,26,,normal,RSSSF
+2017-0044,Boavista-RJ,Marcelo Nicácio,31,,normal,RSSSF
+2017-0044,Botafogo,Fernandes,39,,normal,RSSSF
+2017-0044,Botafogo,Fernandes,48,,normal,RSSSF
+2017-0044,Botafogo,Leandrinho,62,,normal,RSSSF
+2017-0045,Flamengo,Diego,45,,normal,RSSSF
+2017-0045,Flamengo,Paolo Guerrero,64,,normal,RSSSF
+2017-0045,Flamengo,Mancuello,67,,normal,RSSSF
+2017-0045,Flamengo,Lucas Paquetá,80,,normal,RSSSF
+2017-0047,Flamengo,Diego,40,,penalti,RSSSF
+2017-0048,Nova Iguaçu,Marlon,32,,normal,RSSSF
+2017-0048,Nova Iguaçu,Adriano,39,,normal,RSSSF
+2017-0049,Volta Redonda,Octávio,57,,normal,RSSSF
+2017-0050,Volta Redonda,Gustavo,19,,normal,RSSSF
+2017-0050,Volta Redonda,Diogo Alves,32,,normal,RSSSF
+2017-0050,Nova Iguaçu,Patrick,39,,normal,RSSSF
+2017-0050,Nova Iguaçu,Crispin,52,,normal,RSSSF
+2017-0051,Fluminense,Wellington Silva,4,,normal,RSSSF
+2017-0051,Fluminense,Henrique Dourado,32,,penalti,RSSSF
+2017-0051,Fluminense,Lucas,40,,normal,RSSSF
+2017-0051,Flamengo,Willian Arão,7,,normal,RSSSF
+2017-0051,Flamengo,Everton,23,,normal,RSSSF
+2017-0051,Flamengo,Paolo Guerrero,85,,normal,RSSSF
+2017-0052,Botafogo,Victor Luis,46,,normal,RSSSF
+2017-0053,Nova Iguaçu,Wescley,26,,normal,RSSSF
+2017-0053,Nova Iguaçu,Adriano,78,,normal,RSSSF
+2017-0053,Bangu,João Guilherme,68,,normal,RSSSF
+2017-0054,Flamengo,Leandro Damião,18,,normal,RSSSF
+2017-0054,Flamengo,Leandro Damião,31,,normal,RSSSF
+2017-0054,Flamengo,Leandro Damião,35,,normal,RSSSF
+2017-0054,Flamengo,Juan,50,,normal,RSSSF
+2017-0054,Flamengo,Lucas Paquetá,90,2,falta,RSSSF
+2017-0054,Portuguesa-RJ,Magrão,34,,normal,RSSSF
+2017-0055,Madureira,Souza,38,,normal,RSSSF
+2017-0055,Resende,Jhulliam,10,,normal,RSSSF
+2017-0056,Macaé,Hudson,26,,normal,RSSSF
+2017-0056,Macaé,Rafinha,44,,normal,RSSSF
+2017-0056,Vasco,Nenê,13,,normal,RSSSF
+2017-0056,Vasco,Rodrigo,64,,normal,RSSSF
+2017-0057,Fluminense,Richarlison,72,,normal,RSSSF
+2017-0057,Fluminense,Renato,77,,normal,RSSSF
+2017-0059,Flamengo,Felipe Vizeu,90,1,normal,RSSSF
+2017-0060,Portuguesa-RJ,Willian Amendoim,11,,normal,RSSSF
+2017-0060,Portuguesa-RJ,Adriano,63,,normal,RSSSF
+2017-0060,Macaé,Ramon,57,,normal,RSSSF
+2017-0061,Fluminense,Pedro,12,,normal,RSSSF
+2017-0061,Nova Iguaçu,Nogueira,71,,contra,RSSSF
+2017-0061,Nova Iguaçu,Marlon,5,,normal,RSSSF
+2017-0061,Nova Iguaçu,Adriano,37,,normal,RSSSF
+2017-0063,Volta Redonda,David,5,,normal,RSSSF
+2017-0063,Volta Redonda,Octávio,74,,normal,RSSSF
+2017-0063,Volta Redonda,Octávio,90,,penalti,RSSSF
+2017-0063,Madureira,Geovane Maranhão,58,,normal,RSSSF
+2017-0063,Madureira,Luciano,78,,normal,RSSSF
+2017-0065,Boavista-RJ,Fellype Gabriel,26,,normal,RSSSF
+2017-0066,Vasco,Yago Pikachu,17,,normal,RSSSF
+2017-0067,Flamengo,Renê,73,,normal,RSSSF
+2017-0067,Flamengo,Leandro Damião,84,,normal,RSSSF
+2017-0067,Flamengo,Matheus Sávio,87,,normal,RSSSF
+2017-0068,Macaé,Ramon,62,,normal,RSSSF
+2017-0068,Resende,Kyros,71,,normal,RSSSF
+2017-0068,Resende,Kyros,73,,falta,RSSSF
+2017-0069,Botafogo,Roger,15,,normal,RSSSF
+2017-0069,Botafogo,Roger,25,,normal,RSSSF
+2017-0069,Fluminense,Richarlison,56,,penalti,RSSSF
+2017-0069,Fluminense,Richarlison,61,,normal,RSSSF
+2017-0069,Fluminense,Renato Chaves,68,,normal,RSSSF
+2017-0070,Portuguesa-RJ,Allan,45,1,falta,RSSSF
+2017-0070,Portuguesa-RJ,Fabiano Oliveira,85,,normal,RSSSF
+2017-0071,Volta Redonda,Marcelo,19,,penalti,RSSSF
+2017-0071,Volta Redonda,Pipico,31,,normal,RSSSF
+2017-0071,Nova Iguaçu,Caio Cézar,8,,normal,RSSSF
+2017-0072,Boavista-RJ,Maicon,42,,normal,RSSSF
+2017-0073,Botafogo,Joel,19,,normal,RSSSF
+2017-0073,Botafogo,Sassá,85,,penalti,RSSSF
+2017-0074,Flamengo,Willian Arão,59,,normal,RSSSF
+2017-0074,Flamengo,Berrío,64,,normal,RSSSF
+2017-0074,Vasco,Yago Pikachu,16,,normal,RSSSF
+2017-0074,Vasco,Nenê,90,4,penalti,RSSSF
+2017-0075,Fluminense,Richarlison,32,,normal,RSSSF
+2017-0075,Fluminense,Sornoza,51,,normal,RSSSF
+2017-0075,Fluminense,Wellington Silva,62,,normal,RSSSF
+2017-0076,Nova Iguaçu,Adriano,64,,normal,RSSSF
+2017-0077,Madureira,Júlio César,6,,normal,RSSSF
+2017-0077,Madureira,Júlio César,67,,normal,RSSSF
+2017-0077,Fluminense,Pedro,58,,normal,RSSSF
+2017-0077,Fluminense,Nogueira,62,,normal,RSSSF
+2017-0078,Volta Redonda,Luan,61,,normal,RSSSF
+2017-0078,Flamengo,Felipe Vizeu,36,,normal,RSSSF
+2017-0079,Bangu,Guilherme,41,,normal,RSSSF
+2017-0079,Bangu,Carlinhos,86,,normal,RSSSF
+2017-0080,Portuguesa-RJ,Willian Amendoim,10,,normal,RSSSF
+2017-0080,Botafogo,Bruno Silva,4,,normal,RSSSF
+2017-0080,Botafogo,Bruno Silva,44,,normal,RSSSF
+2017-0080,Botafogo,Roger,53,,normal,RSSSF
+2017-0080,Botafogo,Gilson,80,,normal,RSSSF
+2017-0081,Vasco,Douglas,18,,normal,RSSSF
+2017-0082,Boavista-RJ,Leandrão,10,,normal,RSSSF
+2017-0082,Portuguesa-RJ,Fabinho,56,,normal,RSSSF
+2017-0083,Botafogo,Rodrigo Lindoso,30,,normal,RSSSF
+2017-0083,Botafogo,Sassá,85,,penalti,RSSSF
+2017-0083,Botafogo,Sassá,86,,normal,RSSSF
+2017-0083,Resende,Pingo,66,,normal,RSSSF
+2017-0083,Resende,Thiago Sales,90,2,normal,RSSSF
+2017-0084,Macaé,Élton,6,,normal,RSSSF
+2017-0084,Macaé,Ronaldo,19,,normal,RSSSF
+2017-0084,Volta Redonda,David,13,,normal,RSSSF
+2017-0084,Volta Redonda,Luã Lúcio,68,,normal,RSSSF
+2017-0085,Madureira,William,15,,normal,RSSSF
+2017-0085,Madureira,Júlio César,70,,normal,RSSSF
+2017-0085,Madureira,Souza,88,,normal,RSSSF
+2017-0085,Bangu,Anderson Penna,47,,normal,RSSSF
+2017-0086,Vasco,Rafael Marques,38,,normal,RSSSF
+2017-0086,Vasco,Yago Pikachu,75,,normal,RSSSF
+2017-0087,Fluminense,Wendel,82,,normal,RSSSF
+2017-0087,Flamengo,Willian Arão,90,,normal,RSSSF
+2017-0089,Boavista-RJ,Marcelo Nicácio,33,,penalti,RSSSF
+2017-0091,Nova Iguaçu,Adriano,4,,normal,RSSSF
+2017-0091,Nova Iguaçu,Anderson,30,,normal,RSSSF
+2017-0091,Nova Iguaçu,Iuri,38,,normal,RSSSF
+2017-0092,Botafogo,Igor Rabello,1,,normal,RSSSF
+2017-0092,Botafogo,Dudu Cearense,26,,normal,RSSSF
+2017-0092,Botafogo,Sassá,47,,normal,RSSSF
+2017-0092,Fluminense,Richarlison,88,,penalti,RSSSF
+2017-0093,Vasco,Douglas,86,,normal,RSSSF
+2017-0093,Vasco,Luis Fabiano,90,2,normal,RSSSF
+2017-0094,Carapebus,Willian Bersan,33,,normal,RSSSF
+2017-0094,Carapebus,Willian Bersan,69,,normal,RSSSF
+2017-0094,Tigres do Brasil,Núbio Flávio,45,1,normal,RSSSF
+2017-0094,Tigres do Brasil,Núbio Flávio,54,,normal,RSSSF
+2017-0095,Cabofriense,Rafael Pernão,16,,normal,RSSSF
+2017-0095,Cabofriense,Max,73,,normal,RSSSF
+2017-0095,Bonsucesso,Rodrigo,9,,normal,RSSSF
+2017-0096,Cabofriense,Abner,41,,normal,RSSSF
+2017-0096,Cabofriense,Abner,55,,normal,RSSSF
+2017-0096,Cabofriense,Abner,70,,normal,RSSSF
+2017-0096,Cabofriense,Max,60,,normal,RSSSF
+2017-0097,Bonsucesso,Vander,32,,normal,RSSSF
+2017-0098,Bonsucesso,Jussa,14,,normal,RSSSF
+2017-0098,Bonsucesso,Vinícius,81,,normal,RSSSF
+2017-0099,Carapebus,Willian Bersan,90,1,normal,RSSSF
+2017-0099,Cabofriense,Max,50,,normal,RSSSF
+2017-0100,Cabofriense,Sabão,78,,normal,RSSSF
+2017-0101,Tigres do Brasil,Eberson,35,,penalti,RSSSF
+2017-0101,Carapebus,Anderson Manga,33,,normal,RSSSF
+2017-0101,Carapebus,Willian Bersan,41,,normal,RSSSF
+2017-0101,Carapebus,Emerson Baccas,75,,normal,RSSSF
+2017-0102,Carapebus,Anderson Manga,67,,normal,RSSSF
+2017-0102,Bonsucesso,Jussa,40,,normal,RSSSF
+2017-0103,Cabofriense,Pedro,60,,normal,RSSSF
+2017-0103,Cabofriense,Bruno,77,,normal,RSSSF
+2017-0103,Cabofriense,Hudson,87,,normal,RSSSF
+2017-0103,Tigres do Brasil,Núbio Flávio,3,,normal,RSSSF
+2017-0104,Cabofriense,Jadinho,12,,contra,RSSSF
+2017-0104,Cabofriense,Bruno,34,,normal,RSSSF
+2017-0104,Cabofriense,Pedro,38,,normal,RSSSF
+2017-0104,Cabofriense,Rafael Pernão,89,,normal,RSSSF
+2017-0104,Carapebus,Anderson Manga,52,,penalti,RSSSF
 2017-0106,Fluminense,Richarlison,50,,normal,RSSSF
 2017-0106,Fluminense,Wellington Silva,55,,normal,RSSSF
 2017-0106,Fluminense,Léo,71,,normal,RSSSF
@@ -2893,100 +2893,100 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0057,Resende,Valdeci,66,,normal,RSSSF
 2019-0057,Resende,Zambi,79,,normal,RSSSF
 2019-0057,Resende,Maxwell,82,,normal,RSSSF
-2019-0058,Fluminense,Digão,38,,normal,RSSSF
-2019-0058,Fluminense,Caio Henrique,58,,normal,RSSSF
-2019-0059,Portuguesa-RJ,Patryck,79,,normal,RSSSF
-2019-0059,Flamengo,Bruno Henrique,5,,normal,RSSSF
-2019-0059,Flamengo,Gabriel,6,,normal,RSSSF
-2019-0059,Flamengo,Gabriel,69,,normal,RSSSF
-2019-0060,Vasco,Tiago Reis,6,,normal,RSSSF
-2019-0060,Vasco,Bruno César,18,,normal,RSSSF
-2019-0061,Botafogo,Diego Souza,54,,normal,RSSSF
-2019-0061,Botafogo,Gustavo Ferrareis,56,,normal,RSSSF
-2019-0061,Botafogo,Alex Santana,67,,normal,RSSSF
-2019-0061,Botafogo,Marcão,83,,contra,RSSSF
-2019-0061,Portuguesa-RJ,Nilson,58,,normal,RSSSF
-2019-0062,Volta Redonda,João Carlos,65,,normal,RSSSF
-2019-0064,Botafogo,Marcelo Benevenuto,54,,normal,RSSSF
-2019-0064,Vasco,Yago Pikachu,7,,normal,RSSSF
-2019-0066,Flamengo,Vitinho,2,,normal,RSSSF
-2019-0066,Flamengo,Vitinho,49,,normal,RSSSF
-2019-0066,Flamengo,Gabriel,52,,normal,RSSSF
-2019-0066,Flamengo,Diego,86,,normal,RSSSF
-2019-0066,Americano-RJ,Espinho,83,,normal,RSSSF
-2019-0067,Cabofriense,Anderson Rosa,16,,normal,RSSSF
-2019-0067,Cabofriense,Bruno Lima,28,,normal,RSSSF
-2019-0068,Fluminense,Yony González,73,,normal,RSSSF
-2019-0068,Resende,Maxwell,10,,normal,RSSSF
-2019-0069,Bangu,Rhainer,86,,normal,RSSSF
-2019-0071,Vasco,Marrony,34,,normal,RSSSF
-2019-0071,Vasco,Rossi,52,,normal,RSSSF
-2019-0072,Americano-RJ,Romário,13,,normal,RSSSF
-2019-0072,Cabofriense,Igor,21,,normal,RSSSF
-2019-0072,Cabofriense,Rincon,45,,normal,RSSSF
-2019-0072,Cabofriense,Bruno Lima,80,,penalti,RSSSF
-2019-0072,Cabofriense,Rincon,90,,normal,RSSSF
-2019-0073,Volta Redonda,Bruno Barra,60,,normal,RSSSF
-2019-0074,Bangu,Anderson Lessa,31,,normal,RSSSF
-2019-0075,Portuguesa-RJ,Romarinho,59,,normal,RSSSF
-2019-0075,Boavista-RJ,Arthur,36,,penalti,RSSSF
-2019-0077,Fluminense,Yony González,25,,normal,RSSSF
-2019-0077,Fluminense,Luciano,65,,normal,RSSSF
-2019-0077,Cabofriense,Abner,90,,normal,RSSSF
-2019-0078,Americano-RJ,Espinho,25,,normal,RSSSF
-2019-0078,Resende,Mateus Totó,84,,normal,RSSSF
-2019-0079,Botafogo,Jonathan,62,,normal,RSSSF
-2019-0079,Botafogo,Kieza,85,,normal,RSSSF
-2019-0079,Madureira,Marcinho,12,,contra,RSSSF
-2019-0080,Fluminense,Marcinho,4,,contra,RSSSF
-2019-0080,Fluminense,Luciano,39,,normal,RSSSF
-2019-0080,Fluminense,Luciano,52,,normal,RSSSF
-2019-0081,Bangu,Anderson Lessa,73,,penalti,RSSSF
-2019-0081,Bangu,Uallace,81,,normal,RSSSF
-2019-0081,Bangu,Anderson Lessa,88,,penalti,RSSSF
-2019-0084,Cabofriense,Rincón,12,,normal,RSSSF
-2019-0084,Cabofriense,Bruno Lima,80,,normal,RSSSF
-2019-0085,Fluminense,Paulo Henrique Ganso,25,,normal,RSSSF
-2019-0085,Botafogo,Alex Santana,47,,normal,RSSSF
-2019-0086,Boavista-RJ,Arthur,39,,normal,RSSSF
-2019-0087,Flamengo,Gabriel,45,,normal,RSSSF
-2019-0087,Flamengo,Gabriel,80,,normal,RSSSF
-2019-0088,Bangu,Yaya Banhoro,54,,normal,RSSSF
-2019-0088,Bangu,Anderson Lessa,90,,normal,RSSSF
-2019-0089,Cabofriense,Anderson Rosa,62,,normal,RSSSF
-2019-0089,Volta Redonda,Igor,64,,contra,RSSSF
-2019-0093,Americano-RJ,Romário,59,,normal,RSSSF
-2019-0093,Americano-RJ,Romário,90,,normal,RSSSF
-2019-0093,Botafogo,Alex Santana,50,,normal,RSSSF
-2019-0093,Botafogo,Rodrigo Pimpão,70,,normal,RSSSF
-2019-0095,Portuguesa-RJ,Nilson,55,,normal,RSSSF
-2019-0095,Portuguesa-RJ,Rodrigo Andrade,72,,normal,RSSSF
-2019-0095,Resende,Jackson,89,,normal,RSSSF
-2019-0096,Volta Redonda,Marcelo,71,,normal,RSSSF
-2019-0096,Volta Redonda,Bruno Barra,90,,normal,RSSSF
-2019-0096,Boavista-RJ,Carlos Alberto,32,,normal,RSSSF
-2019-0096,Boavista-RJ,Dija Baiano,37,,normal,RSSSF
-2019-0096,Boavista-RJ,Felipe Augusto,70,,normal,RSSSF
-2019-0096,Boavista-RJ,Arthur Rezende,81,,penalti,RSSSF
-2019-0097,Flamengo,Bruno Henrique,14,,normal,RSSSF
-2019-0097,Flamengo,Bruno Henrique,51,,normal,RSSSF
-2019-0097,Flamengo,Gabriel,58,,normal,RSSSF
-2019-0097,Fluminense,Dodi,64,,normal,RSSSF
-2019-0097,Fluminense,João Pedro,72,,normal,RSSSF
-2019-0101,Vasco,Tiago Reis,57,,normal,RSSSF
-2019-0102,Vasco,Lucas Mineiro,15,,normal,RSSSF
-2019-0102,Vasco,Lucão,33,,contra,RSSSF
-2019-0102,Vasco,Marrony,63,,normal,RSSSF
-2019-0104,Flamengo,Gabriel,69,,normal,RSSSF
-2019-0104,Fluminense,Gilberto,45,,normal,RSSSF
-2019-0105,Vasco,Bruno César,53,,penalti,RSSSF
-2019-0105,Vasco,Yan Sasse,60,,normal,RSSSF
-2019-0105,Bangu,Yaya Banhoro,55,,normal,RSSSF
-2019-0106,Vasco,Danilo Barcelos,81,,normal,RSSSF
-2019-0108,Flamengo,Bruno Henrique,55,,normal,RSSSF
-2019-0108,Flamengo,Bruno Henrique,76,,normal,RSSSF
-2019-0109,Flamengo,Willian Arão,16,,normal,RSSSF
-2019-0109,Flamengo,Vitinho,83,,normal,RSSSF
+2019-0058,Volta Redonda,João Carlos,65,,normal,RSSSF
+2019-0059,Fluminense,Digão,38,,normal,RSSSF
+2019-0059,Fluminense,Caio Henrique,58,,normal,RSSSF
+2019-0061,Botafogo,Marcelo Benevenuto,54,,normal,RSSSF
+2019-0061,Vasco,Yago Pikachu,7,,normal,RSSSF
+2019-0062,Flamengo,Vitinho,2,,normal,RSSSF
+2019-0062,Flamengo,Vitinho,49,,normal,RSSSF
+2019-0062,Flamengo,Gabriel,52,,normal,RSSSF
+2019-0062,Flamengo,Diego,86,,normal,RSSSF
+2019-0062,Americano-RJ,Espinho,83,,normal,RSSSF
+2019-0063,Cabofriense,Anderson Rosa,16,,normal,RSSSF
+2019-0063,Cabofriense,Bruno Lima,28,,normal,RSSSF
+2019-0064,Portuguesa-RJ,Patryck,79,,normal,RSSSF
+2019-0064,Flamengo,Bruno Henrique,5,,normal,RSSSF
+2019-0064,Flamengo,Gabriel,6,,normal,RSSSF
+2019-0064,Flamengo,Gabriel,69,,normal,RSSSF
+2019-0065,Fluminense,Yony González,73,,normal,RSSSF
+2019-0065,Resende,Maxwell,10,,normal,RSSSF
+2019-0066,Bangu,Rhainer,86,,normal,RSSSF
+2019-0067,Vasco,Marrony,34,,normal,RSSSF
+2019-0067,Vasco,Rossi,52,,normal,RSSSF
+2019-0068,Americano-RJ,Romário,13,,normal,RSSSF
+2019-0068,Cabofriense,Igor,21,,normal,RSSSF
+2019-0068,Cabofriense,Rincon,45,,normal,RSSSF
+2019-0068,Cabofriense,Bruno Lima,80,,penalti,RSSSF
+2019-0068,Cabofriense,Rincon,90,,normal,RSSSF
+2019-0069,Volta Redonda,Bruno Barra,60,,normal,RSSSF
+2019-0070,Bangu,Anderson Lessa,31,,normal,RSSSF
+2019-0071,Portuguesa-RJ,Romarinho,59,,normal,RSSSF
+2019-0071,Boavista-RJ,Arthur,36,,penalti,RSSSF
+2019-0073,Fluminense,Yony González,25,,normal,RSSSF
+2019-0073,Fluminense,Luciano,65,,normal,RSSSF
+2019-0073,Cabofriense,Abner,90,,normal,RSSSF
+2019-0074,Americano-RJ,Espinho,25,,normal,RSSSF
+2019-0074,Resende,Mateus Totó,84,,normal,RSSSF
+2019-0075,Botafogo,Jonathan,62,,normal,RSSSF
+2019-0075,Botafogo,Kieza,85,,normal,RSSSF
+2019-0075,Madureira,Marcinho,12,,contra,RSSSF
+2019-0076,Fluminense,Marcinho,4,,contra,RSSSF
+2019-0076,Fluminense,Luciano,39,,normal,RSSSF
+2019-0076,Fluminense,Luciano,52,,normal,RSSSF
+2019-0077,Bangu,Anderson Lessa,73,,penalti,RSSSF
+2019-0077,Bangu,Uallace,81,,normal,RSSSF
+2019-0077,Bangu,Anderson Lessa,88,,penalti,RSSSF
+2019-0080,Cabofriense,Rincón,12,,normal,RSSSF
+2019-0080,Cabofriense,Bruno Lima,80,,normal,RSSSF
+2019-0081,Fluminense,Paulo Henrique Ganso,25,,normal,RSSSF
+2019-0081,Botafogo,Alex Santana,47,,normal,RSSSF
+2019-0082,Boavista-RJ,Arthur,39,,normal,RSSSF
+2019-0083,Flamengo,Gabriel,45,,normal,RSSSF
+2019-0083,Flamengo,Gabriel,80,,normal,RSSSF
+2019-0084,Bangu,Yaya Banhoro,54,,normal,RSSSF
+2019-0084,Bangu,Anderson Lessa,90,,normal,RSSSF
+2019-0085,Vasco,Tiago Reis,6,,normal,RSSSF
+2019-0085,Vasco,Bruno César,18,,normal,RSSSF
+2019-0086,Cabofriense,Anderson Rosa,62,,normal,RSSSF
+2019-0086,Volta Redonda,Igor,64,,contra,RSSSF
+2019-0087,Botafogo,Diego Souza,54,,normal,RSSSF
+2019-0087,Botafogo,Gustavo Ferrareis,56,,normal,RSSSF
+2019-0087,Botafogo,Alex Santana,67,,normal,RSSSF
+2019-0087,Botafogo,Marcão,83,,contra,RSSSF
+2019-0087,Portuguesa-RJ,Nilson,58,,normal,RSSSF
+2019-0089,Americano-RJ,Romário,59,,normal,RSSSF
+2019-0089,Americano-RJ,Romário,90,,normal,RSSSF
+2019-0089,Botafogo,Alex Santana,50,,normal,RSSSF
+2019-0089,Botafogo,Rodrigo Pimpão,70,,normal,RSSSF
+2019-0091,Portuguesa-RJ,Nilson,55,,normal,RSSSF
+2019-0091,Portuguesa-RJ,Rodrigo Andrade,72,,normal,RSSSF
+2019-0091,Resende,Jackson,89,,normal,RSSSF
+2019-0092,Volta Redonda,Marcelo,71,,normal,RSSSF
+2019-0092,Volta Redonda,Bruno Barra,90,,normal,RSSSF
+2019-0092,Boavista-RJ,Carlos Alberto,32,,normal,RSSSF
+2019-0092,Boavista-RJ,Dija Baiano,37,,normal,RSSSF
+2019-0092,Boavista-RJ,Felipe Augusto,70,,normal,RSSSF
+2019-0092,Boavista-RJ,Arthur Rezende,81,,penalti,RSSSF
+2019-0093,Flamengo,Bruno Henrique,14,,normal,RSSSF
+2019-0093,Flamengo,Bruno Henrique,51,,normal,RSSSF
+2019-0093,Flamengo,Gabriel,58,,normal,RSSSF
+2019-0093,Fluminense,Dodi,64,,normal,RSSSF
+2019-0093,Fluminense,João Pedro,72,,normal,RSSSF
+2019-0094,Vasco,Lucas Mineiro,15,,normal,RSSSF
+2019-0094,Vasco,Lucão,33,,contra,RSSSF
+2019-0094,Vasco,Marrony,63,,normal,RSSSF
+2019-0097,Vasco,Tiago Reis,57,,normal,RSSSF
+2019-0098,Flamengo,Gabriel,69,,normal,RSSSF
+2019-0098,Fluminense,Gilberto,45,,normal,RSSSF
+2019-0099,Vasco,Bruno César,53,,penalti,RSSSF
+2019-0099,Vasco,Yan Sasse,60,,normal,RSSSF
+2019-0099,Bangu,Yaya Banhoro,55,,normal,RSSSF
+2019-0100,Vasco,Danilo Barcelos,81,,normal,RSSSF
+2019-0102,Flamengo,Bruno Henrique,55,,normal,RSSSF
+2019-0102,Flamengo,Bruno Henrique,76,,normal,RSSSF
+2019-0103,Flamengo,Willian Arão,16,,normal,RSSSF
+2019-0103,Flamengo,Vitinho,83,,normal,RSSSF
 2020-0001,América-RJ,Bruno Veiga,35,,normal,RSSSF
 2020-0001,América-RJ,Daniel,64,,normal,RSSSF
 2020-0001,América-RJ,Daniel,73,,normal,RSSSF
@@ -3031,160 +3031,160 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0018,Americano-RJ,Pixote,70,,normal,RSSSF
 2020-0018,Friburguense,Jorge Luiz,31,,normal,RSSSF
 2020-0018,Friburguense,Toshiya,75,,normal,RSSSF
-2020-0020,Americano-RJ,Vandinho,79,,normal,RSSSF
-2020-0020,Americano-RJ,Di Maria,85,,normal,RSSSF
-2020-0020,Nova Iguaçu,Espinho,52,,contra,RSSSF
-2020-0022,Nova Iguaçu,Dieguinho,31,,normal,RSSSF
-2020-0022,Americano-RJ,Claudio Maradona,35,,normal,RSSSF
-2020-0022,Americano-RJ,Di Maria,90,6,normal,RSSSF
-2020-0023,Nova Iguaçu,Filipe Silva,10,,normal,RSSSF
-2020-0023,Nova Iguaçu,Canela,56,,normal,RSSSF
-2020-0023,Nova Iguaçu,Canela,74,,normal,RSSSF
-2020-0023,Nova Iguaçu,Fabio Henrique,81,,normal,RSSSF
-2020-0025,América-RJ,Christiano,10,,normal,RSSSF
-2020-0025,América-RJ,Flamel,56,,normal,RSSSF
-2020-0025,América-RJ,Ânderson Künzel,65,,normal,RSSSF
-2020-0025,América-RJ,Wallinson,75,,normal,RSSSF
-2020-0026,América-RJ,Lucas Zen,45,,normal,RSSSF
-2020-0026,Nova Iguaçu,Luã Lúcio,42,,normal,RSSSF
-2020-0026,Nova Iguaçu,Fabinho,57,,normal,RSSSF
-2020-0027,Americano-RJ,Gonçalves,51,,normal,RSSSF
-2020-0027,Americano-RJ,Romário,68,,normal,RSSSF
-2020-0027,Americano-RJ,Gean Miller,71,,normal,RSSSF
-2020-0027,Americano-RJ,Pixote,83,,normal,RSSSF
-2020-0028,Americano-RJ,Araruama,40,,contra,RSSSF
-2020-0028,Americano-RJ,Cláudio Maradona,88,,normal,RSSSF
-2020-0029,Nova Iguaçu,Fábio Henrique,17,,normal,RSSSF
-2020-0029,Nova Iguaçu,Luã Lúcio,89,,normal,RSSSF
-2020-0029,América-RJ,Guilherme,30,,normal,RSSSF
-2020-0029,América-RJ,Rafinha,73,,normal,RSSSF
-2020-0030,Americano-RJ,Paulinho,59,,contra,RSSSF
-2020-0031,América-RJ,Flamel,34,,normal,RSSSF
-2020-0031,América-RJ,Marquinho,90,5,normal,RSSSF
-2020-0035,Flamengo,Lucas Silva,26,,normal,RSSSF
-2020-0037,Madureira,Ygor,78,,normal,RSSSF
-2020-0039,Volta Redonda,Saulo,67,,normal,RSSSF
-2020-0041,Fluminense,Nenê,85,,normal,RSSSF
-2020-0042,Madureira,Emerson,7,,normal,RSSSF
-2020-0042,Madureira,Ygor,63,,normal,RSSSF
-2020-0043,Volta Redonda,Pedro Henrique,35,,normal,RSSSF
-2020-0043,Volta Redonda,Bruno Barra,63,,normal,RSSSF
-2020-0043,Volta Redonda,João Carlos,81,,normal,RSSSF
-2020-0043,Volta Redonda,João Carlos,84,,normal,RSSSF
-2020-0044,Boavista-RJ,Michel,17,,normal,RSSSF
-2020-0044,Boavista-RJ,Tartá,53,,normal,RSSSF
-2020-0044,Boavista-RJ,Michel,64,,normal,RSSSF
-2020-0045,Resende,Caio Cezar,38,,normal,RSSSF
-2020-0045,Bangu,Juliano,57,,normal,RSSSF
-2020-0046,Fluminense,Nenê,51,,penalti,RSSSF
-2020-0046,Fluminense,Gilberto,56,,normal,RSSSF
-2020-0048,Madureira,Nathan,75,,normal,RSSSF
-2020-0049,Flamengo,João Lucas,49,,normal,RSSSF
-2020-0049,Flamengo,Rodrigo Muniz,72,,normal,RSSSF
-2020-0049,Flamengo,Bill,89,,normal,RSSSF
-2020-0049,Volta Redonda,João Carlos,31,,normal,RSSSF
-2020-0049,Volta Redonda,Saulo,85,,normal,RSSSF
-2020-0050,Vasco,German Cano,90,3,normal,RSSSF
-2020-0051,Bangu,Juliano,33,,normal,RSSSF
-2020-0051,Fluminense,Luccas Claro,8,,normal,RSSSF
-2020-0051,Fluminense,Luccas Claro,38,,normal,RSSSF
-2020-0051,Fluminense,Yago,75,,normal,RSSSF
-2020-0051,Fluminense,Felippe Cardoso,80,,normal,RSSSF
-2020-0051,Fluminense,Gabriel Capixaba,87,,normal,RSSSF
-2020-0052,Portuguesa-RJ,Jobinho,66,,normal,RSSSF
-2020-0053,Botafogo,Pedro Raul,5,,normal,RSSSF
-2020-0053,Botafogo,Luis Henrique,66,,normal,RSSSF
-2020-0053,Botafogo,Bruno Nazário,75,,normal,RSSSF
-2020-0053,Macaé,Matheus Babi,86,,normal,RSSSF
-2020-0054,Boavista-RJ,Ygor,24,,contra,RSSSF
-2020-0054,Boavista-RJ,Caio Dantas,40,,normal,RSSSF
-2020-0054,Boavista-RJ,Caio Dantas,45,,normal,RSSSF
-2020-0054,Madureira,Nathan,88,,normal,RSSSF
-2020-0055,Portuguesa-RJ,Marcão,7,,normal,RSSSF
-2020-0055,Portuguesa-RJ,Chay,31,,normal,RSSSF
-2020-0055,Portuguesa-RJ,Chay,38,,normal,RSSSF
-2020-0055,Portuguesa-RJ,Adriano,59,,normal,RSSSF
-2020-0055,Macaé,Alexandro,60,,normal,RSSSF
-2020-0056,Volta Redonda,João Carlos,90,,normal,RSSSF
-2020-0057,Fluminense,Nenê,69,,normal,RSSSF
-2020-0058,Botafogo,Bruno Nazário,54,,normal,RSSSF
-2020-0058,Botafogo,Pedro Raul,90,3,normal,RSSSF
-2020-0058,Resende,Geovani,25,,normal,RSSSF
-2020-0059,Cabofriense,Léo Aquino,44,,penalti,RSSSF
-2020-0061,Boavista-RJ,Caio Dantas,59,,normal,RSSSF
-2020-0062,Botafogo,Igor Cássio,44,,normal,RSSSF
-2020-0063,Macaé,Igor,84,,contra,RSSSF
-2020-0064,Volta Redonda,João Carlos,55,,normal,RSSSF
-2020-0064,Volta Redonda,Bruno Barra,76,,normal,RSSSF
-2020-0065,Resende,Alef Manga,65,,normal,RSSSF
-2020-0065,Flamengo,Pedro,72,,normal,RSSSF
-2020-0065,Flamengo,Gabriel Barbosa,82,,normal,RSSSF
-2020-0065,Flamengo,Bruno Henrique,86,,normal,RSSSF
-2020-0066,Bangu,Juliano,23,,normal,RSSSF
-2020-0067,Flamengo,Gabriel Barbosa,60,,normal,RSSSF
-2020-0067,Flamengo,Pedro,90,1,normal,RSSSF
-2020-0068,Boavista-RJ,Caio Dantas,30,,normal,RSSSF
-2020-0068,Boavista-RJ,Tartá,32,,normal,RSSSF
-2020-0068,Volta Redonda,Saulo,56,,normal,RSSSF
-2020-0069,Fluminense,Nenê,9,,normal,RSSSF
-2020-0069,Fluminense,Nenê,19,,normal,RSSSF
-2020-0069,Fluminense,Wellington Silva,35,,normal,RSSSF
-2020-0070,Cabofriense,Léo Aquino,21,,normal,RSSSF
-2020-0070,Cabofriense,Kaká,84,,normal,RSSSF
-2020-0070,Resende,Thauan,27,,normal,RSSSF
-2020-0070,Resende,Thauan,55,,normal,RSSSF
-2020-0070,Resende,Murilo Henrique,71,,normal,RSSSF
-2020-0071,Portuguesa-RJ,Chay,31,,normal,RSSSF
-2020-0071,Portuguesa-RJ,Maicon,89,,normal,RSSSF
-2020-0071,Vasco,Werley,29,,normal,RSSSF
-2020-0071,Vasco,Werley,45,,normal,RSSSF
-2020-0071,Vasco,German Cano,83,,normal,RSSSF
-2020-0073,Cabofriense,Gama,21,,normal,RSSSF
-2020-0073,Flamengo,Michael,13,,normal,RSSSF
-2020-0073,Flamengo,Gabriel Barbosa,64,,normal,RSSSF
-2020-0073,Flamengo,Gabriel Barbosa,74,,normal,RSSSF
-2020-0073,Flamengo,Gabriel Barbosa,86,,normal,RSSSF
-2020-0074,Bangu,Felipe Dias,29,,normal,RSSSF
-2020-0075,Botafogo,Alex Santana,24,,normal,RSSSF
-2020-0075,Botafogo,Bruno Nazário,90,2,normal,RSSSF
-2020-0075,Boavista-RJ,Michel,50,,normal,RSSSF
-2020-0076,Boavista-RJ,Douglas Pedroso,10,,normal,RSSSF
-2020-0076,Boavista-RJ,Erick Flores,90,,normal,RSSSF
-2020-0076,Bangu,Rodrigo Yuri,68,,normal,RSSSF
-2020-0077,Cabofriense,Felipe Adão,65,,normal,RSSSF
-2020-0077,Portuguesa-RJ,Cafú,29,,normal,RSSSF
-2020-0077,Portuguesa-RJ,Chay,39,,normal,RSSSF
-2020-0077,Portuguesa-RJ,Dilsinho,78,,normal,RSSSF
-2020-0077,Portuguesa-RJ,Adriano,90,2,normal,RSSSF
-2020-0078,Flamengo,Éverton Ribeiro,60,,normal,RSSSF
-2020-0078,Flamengo,Gabriel Barbosa,70,,normal,RSSSF
-2020-0078,Flamengo,Michael,87,,normal,RSSSF
-2020-0088,Resende,Thauan,30,,normal,RSSSF
-2020-0088,Vasco,Andrey,42,,normal,RSSSF
-2020-0089,Volta Redonda,João Carlos,50,,normal,RSSSF
-2020-0090,Fluminense,Evanilson,42,,normal,RSSSF
-2020-0090,Fluminense,Marcos Paulo,45,,normal,RSSSF
-2020-0090,Fluminense,Evanilson,48,,normal,RSSSF
-2020-0090,Fluminense,Marcos Paulo,67,,normal,RSSSF
-2020-0090,Fluminense,Hudson,90,1,normal,RSSSF
-2020-0090,Madureira,Nino,8,,contra,RSSSF
-2020-0091,Madureira,Marlon,18,,normal,RSSSF
-2020-0091,Madureira,Nathan,71,,normal,RSSSF
-2020-0091,Madureira,Nathan,75,,normal,RSSSF
-2020-0093,Fluminense,Wellington Silva,7,,normal,RSSSF
-2020-0093,Fluminense,Marcos Paulo,47,,normal,RSSSF
-2020-0093,Fluminense,Nenê,60,,normal,RSSSF
-2020-0093,Fluminense,Gilberto,65,,normal,RSSSF
-2020-0103,Fluminense,Luccas Claro,60,,normal,RSSSF
-2020-0103,Fluminense,Evanílson,70,,normal,RSSSF
-2020-0103,Flamengo,Bruno Henrique,2,,normal,RSSSF
-2020-0103,Flamengo,Gabriel Barbosa,8,,normal,RSSSF
-2020-0103,Flamengo,Filipe Luís,49,,normal,RSSSF
-2020-0104,Boavista-RJ,Caio Dantas,28,,normal,RSSSF
-2020-0104,Volta Redonda,Marcelo,79,,normal,RSSSF
-2020-0109,Boavista-RJ,Jean Victor,5,,normal,RSSSF
-2020-0109,Flamengo,Diego,43,,normal,RSSSF
-2020-0109,Flamengo,Gabriel Barbosa,79,,normal,RSSSF
+2020-0020,Nova Iguaçu,Dieguinho,31,,normal,RSSSF
+2020-0020,Americano-RJ,Claudio Maradona,35,,normal,RSSSF
+2020-0020,Americano-RJ,Di Maria,90,6,normal,RSSSF
+2020-0021,Nova Iguaçu,Filipe Silva,10,,normal,RSSSF
+2020-0021,Nova Iguaçu,Canela,56,,normal,RSSSF
+2020-0021,Nova Iguaçu,Canela,74,,normal,RSSSF
+2020-0021,Nova Iguaçu,Fabio Henrique,81,,normal,RSSSF
+2020-0023,América-RJ,Christiano,10,,normal,RSSSF
+2020-0023,América-RJ,Flamel,56,,normal,RSSSF
+2020-0023,América-RJ,Ânderson Künzel,65,,normal,RSSSF
+2020-0023,América-RJ,Wallinson,75,,normal,RSSSF
+2020-0024,América-RJ,Lucas Zen,45,,normal,RSSSF
+2020-0024,Nova Iguaçu,Luã Lúcio,42,,normal,RSSSF
+2020-0024,Nova Iguaçu,Fabinho,57,,normal,RSSSF
+2020-0025,Americano-RJ,Gonçalves,51,,normal,RSSSF
+2020-0025,Americano-RJ,Romário,68,,normal,RSSSF
+2020-0025,Americano-RJ,Gean Miller,71,,normal,RSSSF
+2020-0025,Americano-RJ,Pixote,83,,normal,RSSSF
+2020-0026,Americano-RJ,Araruama,40,,contra,RSSSF
+2020-0026,Americano-RJ,Cláudio Maradona,88,,normal,RSSSF
+2020-0027,Nova Iguaçu,Fábio Henrique,17,,normal,RSSSF
+2020-0027,Nova Iguaçu,Luã Lúcio,89,,normal,RSSSF
+2020-0027,América-RJ,Guilherme,30,,normal,RSSSF
+2020-0027,América-RJ,Rafinha,73,,normal,RSSSF
+2020-0028,Americano-RJ,Vandinho,79,,normal,RSSSF
+2020-0028,Americano-RJ,Di Maria,85,,normal,RSSSF
+2020-0028,Nova Iguaçu,Espinho,52,,contra,RSSSF
+2020-0029,Americano-RJ,Paulinho,59,,contra,RSSSF
+2020-0030,América-RJ,Flamel,34,,normal,RSSSF
+2020-0030,América-RJ,Marquinho,90,5,normal,RSSSF
+2020-0035,Madureira,Ygor,78,,normal,RSSSF
+2020-0037,Volta Redonda,Saulo,67,,normal,RSSSF
+2020-0039,Fluminense,Nenê,85,,normal,RSSSF
+2020-0040,Madureira,Emerson,7,,normal,RSSSF
+2020-0040,Madureira,Ygor,63,,normal,RSSSF
+2020-0041,Volta Redonda,Pedro Henrique,35,,normal,RSSSF
+2020-0041,Volta Redonda,Bruno Barra,63,,normal,RSSSF
+2020-0041,Volta Redonda,João Carlos,81,,normal,RSSSF
+2020-0041,Volta Redonda,João Carlos,84,,normal,RSSSF
+2020-0042,Boavista-RJ,Michel,17,,normal,RSSSF
+2020-0042,Boavista-RJ,Tartá,53,,normal,RSSSF
+2020-0042,Boavista-RJ,Michel,64,,normal,RSSSF
+2020-0043,Flamengo,Lucas Silva,26,,normal,RSSSF
+2020-0044,Resende,Caio Cezar,38,,normal,RSSSF
+2020-0044,Bangu,Juliano,57,,normal,RSSSF
+2020-0045,Fluminense,Nenê,51,,penalti,RSSSF
+2020-0045,Fluminense,Gilberto,56,,normal,RSSSF
+2020-0046,Madureira,Nathan,75,,normal,RSSSF
+2020-0047,Flamengo,João Lucas,49,,normal,RSSSF
+2020-0047,Flamengo,Rodrigo Muniz,72,,normal,RSSSF
+2020-0047,Flamengo,Bill,89,,normal,RSSSF
+2020-0047,Volta Redonda,João Carlos,31,,normal,RSSSF
+2020-0047,Volta Redonda,Saulo,85,,normal,RSSSF
+2020-0048,Vasco,German Cano,90,3,normal,RSSSF
+2020-0049,Bangu,Juliano,33,,normal,RSSSF
+2020-0049,Fluminense,Luccas Claro,8,,normal,RSSSF
+2020-0049,Fluminense,Luccas Claro,38,,normal,RSSSF
+2020-0049,Fluminense,Yago,75,,normal,RSSSF
+2020-0049,Fluminense,Felippe Cardoso,80,,normal,RSSSF
+2020-0049,Fluminense,Gabriel Capixaba,87,,normal,RSSSF
+2020-0050,Portuguesa-RJ,Jobinho,66,,normal,RSSSF
+2020-0051,Botafogo,Pedro Raul,5,,normal,RSSSF
+2020-0051,Botafogo,Luis Henrique,66,,normal,RSSSF
+2020-0051,Botafogo,Bruno Nazário,75,,normal,RSSSF
+2020-0051,Macaé,Matheus Babi,86,,normal,RSSSF
+2020-0052,Boavista-RJ,Ygor,24,,contra,RSSSF
+2020-0052,Boavista-RJ,Caio Dantas,40,,normal,RSSSF
+2020-0052,Boavista-RJ,Caio Dantas,45,,normal,RSSSF
+2020-0052,Madureira,Nathan,88,,normal,RSSSF
+2020-0053,Portuguesa-RJ,Marcão,7,,normal,RSSSF
+2020-0053,Portuguesa-RJ,Chay,31,,normal,RSSSF
+2020-0053,Portuguesa-RJ,Chay,38,,normal,RSSSF
+2020-0053,Portuguesa-RJ,Adriano,59,,normal,RSSSF
+2020-0053,Macaé,Alexandro,60,,normal,RSSSF
+2020-0054,Volta Redonda,João Carlos,90,,normal,RSSSF
+2020-0055,Fluminense,Nenê,69,,normal,RSSSF
+2020-0056,Botafogo,Bruno Nazário,54,,normal,RSSSF
+2020-0056,Botafogo,Pedro Raul,90,3,normal,RSSSF
+2020-0056,Resende,Geovani,25,,normal,RSSSF
+2020-0057,Cabofriense,Léo Aquino,44,,penalti,RSSSF
+2020-0059,Boavista-RJ,Caio Dantas,59,,normal,RSSSF
+2020-0060,Botafogo,Igor Cássio,44,,normal,RSSSF
+2020-0061,Macaé,Igor,84,,contra,RSSSF
+2020-0062,Volta Redonda,João Carlos,55,,normal,RSSSF
+2020-0062,Volta Redonda,Bruno Barra,76,,normal,RSSSF
+2020-0063,Resende,Alef Manga,65,,normal,RSSSF
+2020-0063,Flamengo,Pedro,72,,normal,RSSSF
+2020-0063,Flamengo,Gabriel Barbosa,82,,normal,RSSSF
+2020-0063,Flamengo,Bruno Henrique,86,,normal,RSSSF
+2020-0064,Bangu,Juliano,23,,normal,RSSSF
+2020-0065,Flamengo,Gabriel Barbosa,60,,normal,RSSSF
+2020-0065,Flamengo,Pedro,90,1,normal,RSSSF
+2020-0066,Boavista-RJ,Caio Dantas,30,,normal,RSSSF
+2020-0066,Boavista-RJ,Tartá,32,,normal,RSSSF
+2020-0066,Volta Redonda,Saulo,56,,normal,RSSSF
+2020-0067,Fluminense,Nenê,9,,normal,RSSSF
+2020-0067,Fluminense,Nenê,19,,normal,RSSSF
+2020-0067,Fluminense,Wellington Silva,35,,normal,RSSSF
+2020-0068,Cabofriense,Léo Aquino,21,,normal,RSSSF
+2020-0068,Cabofriense,Kaká,84,,normal,RSSSF
+2020-0068,Resende,Thauan,27,,normal,RSSSF
+2020-0068,Resende,Thauan,55,,normal,RSSSF
+2020-0068,Resende,Murilo Henrique,71,,normal,RSSSF
+2020-0069,Portuguesa-RJ,Chay,31,,normal,RSSSF
+2020-0069,Portuguesa-RJ,Maicon,89,,normal,RSSSF
+2020-0069,Vasco,Werley,29,,normal,RSSSF
+2020-0069,Vasco,Werley,45,,normal,RSSSF
+2020-0069,Vasco,German Cano,83,,normal,RSSSF
+2020-0071,Bangu,Felipe Dias,29,,normal,RSSSF
+2020-0072,Cabofriense,Gama,21,,normal,RSSSF
+2020-0072,Flamengo,Michael,13,,normal,RSSSF
+2020-0072,Flamengo,Gabriel Barbosa,64,,normal,RSSSF
+2020-0072,Flamengo,Gabriel Barbosa,74,,normal,RSSSF
+2020-0072,Flamengo,Gabriel Barbosa,86,,normal,RSSSF
+2020-0073,Botafogo,Alex Santana,24,,normal,RSSSF
+2020-0073,Botafogo,Bruno Nazário,90,2,normal,RSSSF
+2020-0073,Boavista-RJ,Michel,50,,normal,RSSSF
+2020-0074,Boavista-RJ,Douglas Pedroso,10,,normal,RSSSF
+2020-0074,Boavista-RJ,Erick Flores,90,,normal,RSSSF
+2020-0074,Bangu,Rodrigo Yuri,68,,normal,RSSSF
+2020-0075,Cabofriense,Felipe Adão,65,,normal,RSSSF
+2020-0075,Portuguesa-RJ,Cafú,29,,normal,RSSSF
+2020-0075,Portuguesa-RJ,Chay,39,,normal,RSSSF
+2020-0075,Portuguesa-RJ,Dilsinho,78,,normal,RSSSF
+2020-0075,Portuguesa-RJ,Adriano,90,2,normal,RSSSF
+2020-0076,Flamengo,Éverton Ribeiro,60,,normal,RSSSF
+2020-0076,Flamengo,Gabriel Barbosa,70,,normal,RSSSF
+2020-0076,Flamengo,Michael,87,,normal,RSSSF
+2020-0086,Volta Redonda,João Carlos,50,,normal,RSSSF
+2020-0087,Resende,Thauan,30,,normal,RSSSF
+2020-0087,Vasco,Andrey,42,,normal,RSSSF
+2020-0088,Fluminense,Evanilson,42,,normal,RSSSF
+2020-0088,Fluminense,Marcos Paulo,45,,normal,RSSSF
+2020-0088,Fluminense,Evanilson,48,,normal,RSSSF
+2020-0088,Fluminense,Marcos Paulo,67,,normal,RSSSF
+2020-0088,Fluminense,Hudson,90,1,normal,RSSSF
+2020-0088,Madureira,Nino,8,,contra,RSSSF
+2020-0089,Madureira,Marlon,18,,normal,RSSSF
+2020-0089,Madureira,Nathan,71,,normal,RSSSF
+2020-0089,Madureira,Nathan,75,,normal,RSSSF
+2020-0091,Fluminense,Wellington Silva,7,,normal,RSSSF
+2020-0091,Fluminense,Marcos Paulo,47,,normal,RSSSF
+2020-0091,Fluminense,Nenê,60,,normal,RSSSF
+2020-0091,Fluminense,Gilberto,65,,normal,RSSSF
+2020-0101,Fluminense,Luccas Claro,60,,normal,RSSSF
+2020-0101,Fluminense,Evanílson,70,,normal,RSSSF
+2020-0101,Flamengo,Bruno Henrique,2,,normal,RSSSF
+2020-0101,Flamengo,Gabriel Barbosa,8,,normal,RSSSF
+2020-0101,Flamengo,Filipe Luís,49,,normal,RSSSF
+2020-0102,Boavista-RJ,Caio Dantas,28,,normal,RSSSF
+2020-0102,Volta Redonda,Marcelo,79,,normal,RSSSF
+2020-0107,Boavista-RJ,Jean Victor,5,,normal,RSSSF
+2020-0107,Flamengo,Diego,43,,normal,RSSSF
+2020-0107,Flamengo,Gabriel Barbosa,79,,normal,RSSSF
 2023-0001,Flamengo,Matheus França,55,,normal,RSSSF
 2023-0003,Fluminense,Joanderson,20,,contra,RSSSF
 2023-0003,Fluminense,Alan,87,,normal,RSSSF

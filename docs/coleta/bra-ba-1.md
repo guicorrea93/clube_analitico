@@ -19,22 +19,22 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
 | 1905 | RSSSF + ogol | 4 | 12 (12) | 36 | 1 | 2 / 0 | Internacional de Cricket | RSSSF (classificação geral publicada) |
-| 1906 | RSSSF + ogol | 5 | 15 (12) | 36 | 0 | 0 / 2 | São Salvador-BA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1906 | RSSSF + ogol | 5 | 15 (12) | 36 | 0 | 0 / 2 | São Salvador-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1907 | RSSSF + ogol | 4 | 12 (12) | 43 | 0 | 2 / 0 | São Salvador-BA | RSSSF (classificação geral publicada) |
-| 1908 | RSSSF | 3 | 6 (0) | 16 | 6 | 0 / 2 | Vitória | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1908 | RSSSF | 3 | 6 (0) | 10 | 6 | 0 / 2 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1909 | RSSSF | 3 | 6 (0) | 10 | 0 | 2 / 0 | Vitória | RSSSF (classificação geral publicada) |
 | 1910 | RSSSF | 4 | 12 (0) | 24 | 0 | 2 / 0 | Santos Dumont | RSSSF (classificação geral publicada) |
-| 1911 | RSSSF | 5 | 20 (0) | 71 | 0 | 0 / 2 | Sport Club Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1912 | RSSSF | 5 | 13 (0) | 34 | 0 | 0 / 2 | Santos Dumont | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1911 | RSSSF | 5 | 20 (0) | 71 | 0 | 0 / 2 | Sport Club Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1912 | RSSSF | 5 | 13 (0) | 34 | 0 | 0 / 2 | Santos Dumont | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1913 | RSSSF | 4 | 12 (0) | 32 | 0 | 2 / 0 | Fluminense de Salvador | RSSSF (classificação geral publicada) |
-| 1914 | RSSSF | 5 | 18 (0) | 27 | 0 | 0 / 1 | Internacional de Cricket | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1915 | RSSSF | 5 | 17 (0) | 38 | 0 | 0 / 1 | Fluminense de Salvador | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1916 | RSSSF | 5 | 20 (0) | 62 | 0 | 1 / 0 | República-BA | RSSSF (classificação geral publicada) |
-| 1917 | RSSSF | 6 | 26 (0) | 59 | 0 | 0 / 1 | Ypiranga-BA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1918 | RSSSF | 5 | 18 (0) | 66 | 0 | 0 / 1 | Ypiranga-BA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1919 | RSSSF | 6 | 31 (0) | 90 | 0 | 0 / 1 | Botafogo-BA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1920 | RSSSF | 12 | 65 (0) | 231 | 0 | 1 / 1 | Ypiranga-BA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1921 | RSSSF | 12 | 64 (0) | 231 | 0 | 0 / 1 | Ypiranga-BA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1914 | RSSSF | 5 | 18 (0) | 27 | 0 | 0 / 1 | Internacional de Cricket | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1915 | RSSSF | 5 | 17 (0) | 38 | 0 | 0 / 1 | Fluminense de Salvador | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1916 | RSSSF | 5 | 20 (0) | 62 | 0 | 1 / 0 | República-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1917 | RSSSF | 6 | 26 (0) | 59 | 0 | 0 / 1 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1918 | RSSSF | 5 | 18 (0) | 66 | 0 | 0 / 1 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1919 | RSSSF | 6 | 31 (0) | 90 | 0 | 0 / 1 | Botafogo-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1920 | RSSSF | 12 | 65 (0) | 231 | 0 | 1 / 1 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1921 | RSSSF | 12 | 64 (0) | 231 | 0 | 0 / 1 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1922 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1923 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1924 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -49,104 +49,103 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1933 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1934 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1935 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1936 | RSSSF | 7 | 39 (0) | 205 | 0 | 0 / 1 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1937 | RSSSF | 5 | 29 (0) | 126 | 0 | 0 / 1 | Galícia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1936 | RSSSF | 7 | 39 (0) | 205 | 0 | 0 / 1 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1937 | RSSSF | 5 | 29 (0) | 126 | 0 | 0 / 1 | Galícia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1938 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1939 | RSSSF | 5 | 30 (0) | 168 | 164 | 1 / 0 | Ypiranga-BA | RSSSF (classificação geral publicada) |
 | 1940 | RSSSF | 5 | 21 (0) | 116 | 0 | 1 / 0 | Bahia | RSSSF (classificação geral publicada) |
 | 1941 | RSSSF | 5 | 20 (0) | 84 | 0 | 1 / 0 | Galícia | RSSSF (classificação geral publicada) |
-| 1942 | RSSSF | 6 | 29 (0) | 141 | 0 | 0 / 1 | Galícia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1943 | RSSSF | 6 | 39 (0) | 185 | 0 | 1 / 3 | Galícia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1942 | RSSSF | 6 | 29 (0) | 141 | 0 | 0 / 1 | Galícia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1943 | RSSSF | 6 | 39 (0) | 185 | 0 | 1 / 3 | Galícia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1944 | RSSSF | 6 | 30 (0) | 135 | 0 | 1 / 0 | Bahia | RSSSF (classificação geral publicada) |
-| 1945 | RSSSF | 6 | 48 (0) | 240 | 0 | 2 / 3 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1945 | RSSSF | 6 | 48 (0) | 240 | 0 | 2 / 3 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1946 | RSSSF | 7 | 48 (0) | 195 | 0 | 3 / 0 | Guarany-BA | RSSSF (classificação geral publicada) |
 | 1947 | RSSSF | 7 | 64 (0) | 295 | 0 | 4 / 0 | Bahia | RSSSF (classificação geral publicada) |
-| 1948 | RSSSF | 7 | 71 (0) | 281 | 0 | 1 / 4 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1949 | RSSSF | 7 | 46 (0) | 167 | 0 | 1 / 3 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1950 | RSSSF | 7 | 44 (0) | 167 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1951 | RSSSF | 7 | 64 (0) | 219 | 0 | 0 / 3 | Ypiranga-BA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1948 | RSSSF | 7 | 71 (0) | 281 | 0 | 1 / 4 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1949 | RSSSF | 7 | 45 (0) | 165 | 0 | 1 / 3 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1950 | RSSSF | 7 | 44 (0) | 167 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1951 | RSSSF | 7 | 64 (0) | 219 | 0 | 0 / 3 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1952 | RSSSF | 7 | 68 (0) | 211 | 0 | 5 / 0 | Bahia | RSSSF (classificação geral publicada) |
-| 1953 | RSSSF | 7 | 63 (0) | 215 | 0 | 2 / 2 | Vitória | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1954 | RSSSF | 3 | 7 (0) | 16 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1953 | RSSSF | 7 | 63 (0) | 215 | 0 | 2 / 2 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1954 | RSSSF | 3 | 7 (0) | 16 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1955 | RSSSF | 7 | 45 (0) | 143 | 0 | 4 / 0 | Vitória | RSSSF (classificação geral publicada) |
-| 1956 | RSSSF | 7 | 46 (0) | 150 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1956 | RSSSF | 7 | 46 (0) | 150 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1957 | RSSSF | 7 | 65 (0) | 223 | 0 | 5 / 0 | Vitória | RSSSF (classificação geral publicada) |
 | 1958 | RSSSF | 7 | 65 (0) | 195 | 0 | 4 / 0 | Bahia | RSSSF (classificação geral publicada) |
-| 1959 | RSSSF | 8 | 87 (0) | 261 | 3 | 3 / 2 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1960 | RSSSF | 9 | 73 (0) | 259 | 0 | 1 / 3 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1959 | RSSSF | 8 | 87 (0) | 261 | 3 | 3 / 2 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1960 | RSSSF | 9 | 73 (0) | 259 | 0 | 1 / 3 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1961 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1962 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1963 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1964 | RSSSF | 9 | 66 (0) | 196 | 0 | 0 / 1 | Vitória | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1965 | RSSSF | 9 | 67 (0) | 177 | 0 | 3 / 0 | Vitória | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1966 | RSSSF | 11 | 76 (0) | 231 | 0 | 3 / 0 | Leônico-BA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1967 | RSSSF | 14 | 186 (0) | 445 | 0 | 0 / 4 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1968 | RSSSF | 14 | 137 (0) | 315 | 0 | 4 / 2 | Galícia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1964 | RSSSF | 9 | 66 (0) | 196 | 0 | 0 / 1 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1965 | RSSSF | 9 | 67 (0) | 177 | 0 | 3 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1966 | RSSSF | 11 | 76 (0) | 231 | 0 | 3 / 0 | Leônico-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1967 | RSSSF | 14 | 186 (0) | 445 | 0 | 0 / 4 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1968 | RSSSF | 14 | 137 (0) | 315 | 0 | 4 / 2 | Galícia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1969 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1970 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1971 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1972 | RSSSF | 13 | 161 (0) | 340 | 0 | 5 / 0 | Vitória | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1973 | RSSSF | 13 | 146 (0) | 299 | 0 | 5 / 2 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1972 | RSSSF | 13 | 161 (0) | 340 | 0 | 5 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1973 | RSSSF | 13 | 146 (0) | 299 | 0 | 5 / 2 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1975 | RSSSF | 10 | 103 (0) | 215 | 0 | 4 / 1 | Bahia | RSSSF (classificação geral publicada) |
-| 1976 | RSSSF | 12 | 156 (0) | 396 | 0 | 4 / 9 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1977 | RSSSF | 12 | 172 (0) | 405 | 0 | 4 / 8 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1978 | RSSSF | 9 | 85 (0) | 203 | 0 | 3 / 1 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1979 | RSSSF | 11 | 153 (0) | 345 | 0 | 2 / 0 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1980 | RSSSF | 13 | 193 (0) | 416 | 0 | 0 / 0 | Vitória | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1981 | RSSSF | 12 | 182 (0) | 442 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1976 | RSSSF | 12 | 156 (0) | 396 | 0 | 4 / 9 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1977 | RSSSF | 12 | 172 (0) | 405 | 0 | 4 / 8 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1978 | RSSSF | 9 | 85 (0) | 203 | 0 | 3 / 1 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1979 | RSSSF | 11 | 153 (0) | 345 | 0 | 2 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1980 | RSSSF | 13 | 191 (0) | 410 | 0 | 0 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1981 | RSSSF | 12 | 182 (0) | 442 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1982 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1983 | RSSSF | 12 | 191 (0) | 362 | 0 | 6 / 3 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1983 | RSSSF | 12 | 191 (0) | 362 | 0 | 6 / 3 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1984 | RSSSF | 10 | 148 (0) | 307 | 0 | 4 / 4 | Bahia | RSSSF (classificação geral publicada) |
-| 1985 | RSSSF | 12 | 154 (0) | 327 | 0 | 2 / 5 | Vitória | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1985 | RSSSF | 12 | 154 (0) | 327 | 0 | 2 / 5 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1986 | RSSSF | 12 | 148 (0) | 325 | 0 | 5 / 1 | Bahia | RSSSF (classificação geral publicada) |
-| 1987 | RSSSF | 12 | 139 (0) | 321 | 0 | 5 / 3 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1988 | RSSSF | 10 | 127 (0) | 283 | 0 | 7 / 7 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1989 | RSSSF | 10 | 127 (0) | 262 | 0 | 13 / 0 | Vitória | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1990 | RSSSF | 10 | 59 (0) | 95 | 0 | 3 / 2 | Vitória | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1991 | RSSSF | 2 | 1 (0) | 2 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1992 | RSSSF | 2 | 1 (0) | 6 | 0 | 0 / 0 | Vitória | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1987 | RSSSF | 12 | 139 (0) | 321 | 0 | 5 / 3 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1988 | RSSSF | 10 | 127 (0) | 283 | 0 | 7 / 7 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1989 | RSSSF | 10 | 127 (0) | 262 | 0 | 13 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1990 | RSSSF | 10 | 59 (0) | 95 | 0 | 3 / 2 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1991 | RSSSF | 2 | 1 (0) | 2 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1992 | RSSSF | 2 | 1 (0) | 6 | 0 | 0 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1993 | RSSSF | 10 | 114 (0) | 237 | 0 | 13 / 0 | Bahia | RSSSF (classificação geral publicada) |
-| 1994 | RSSSF | 3 | 6 (0) | 17 | 2 | 0 / 0 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1994 | RSSSF | 3 | 6 (0) | 17 | 2 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF | 13 | 186 (0) | 438 | 0 | 9 / 2 | Vitória | RSSSF (classificação geral publicada) |
-| 1996 | RSSSF | 14 | 99 (0) | 240 | 0 | 0 / 6 | Vitória | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF + ogol | 15 | 114 (110) | 300 | 0 | 4 / 0 | Vitória | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1998 | RSSSF + ogol | 12 | 78 (78) | 216 | 0 | 5 / 0 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF + ogol | 10 | 59 (59) | 166 | 0 | 4 / 1 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF + ogol | 10 | 96 (96) | 272 | 0 | 0 / 3 | Vitória | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF + ogol | 10 | 95 (95) | 319 | 2 | 3 / 0 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2002 | RSSSF + ogol | 12 | 105 (74) | 299 | 193 | 0 / 2 | Vitória | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2003 | RSSSF + ogol | 13 | 58 (58) | 163 | 61 | 3 / 0 | Vitória | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2004 | RSSSF + ogol | 13 | 58 (58) | 153 | 52 | 2 / 1 | Vitória | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2005 | RSSSF + ogol | 13 | 68 (68) | 186 | 0 | 4 / 2 | Vitória | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2006 | RSSSF + ogol | 12 | 162 (162) | 515 | 0 | 1 / 5 | Colo Colo-BA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 12 | 144 (144) | 460 | 0 | 1 / 2 | Vitória | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 12 | 144 (144) | 428 | 0 | 5 / 0 | Vitória | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2009 | RSSSF + ogol | 12 | 138 (138) | 392 | 284 | 1 / 0 | Vitória | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2010 | RSSSF + ogol | 12 | 114 (114) | 319 | 282 | 6 / 1 | Vitória | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2011 | RSSSF + ogol | 12 | 116 (114) | 322 | 7 | 5 / 1 | Bahia de Feira | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2012 | RSSSF + ogol | 12 | 140 (140) | 405 | 313 | 1 / 0 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 12 | 76 (76) | 188 | 119 | 4 / 0 | Vitória | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2014 | RSSSF + ogol | 12 | 76 (76) | 231 | 231 | 3 / 0 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2015 | RSSSF + ogol | 12 | 56 (56) | 126 | 126 | 6 / 0 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2016 | RSSSF + ogol | 12 | 56 (56) | 136 | 95 | 1 / 0 | Vitória | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2017 | RSSSF + ogol | 11 | 61 (61) | 156 | 156 | 4 / 0 | Vitória | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2018 | RSSSF + ogol | 10 | 50 (51) | 135 | 135 | 3 / 1 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2019 | RSSSF + ogol | 10 | 51 (51) | 142 | 142 | 4 / 0 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2020 | RSSSF + ogol | 10 | 51 (51) | 141 | 141 | 4 / 0 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1996 | RSSSF | 14 | 99 (0) | 240 | 0 | 0 / 6 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF + ogol | 15 | 114 (110) | 300 | 0 | 4 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1998 | RSSSF + ogol | 12 | 78 (78) | 216 | 0 | 5 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF + ogol | 10 | 59 (59) | 166 | 0 | 4 / 1 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF + ogol | 10 | 96 (96) | 272 | 0 | 0 / 3 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2001 | RSSSF + ogol | 10 | 95 (95) | 319 | 2 | 3 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2002 | RSSSF + ogol | 12 | 105 (74) | 299 | 193 | 0 / 2 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2003 | RSSSF + ogol | 13 | 58 (58) | 163 | 61 | 3 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF + ogol | 13 | 58 (58) | 153 | 52 | 2 / 1 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2005 | RSSSF + ogol | 13 | 68 (68) | 186 | 0 | 4 / 2 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF + ogol | 12 | 162 (162) | 515 | 0 | 1 / 5 | Colo Colo-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2007 | RSSSF + ogol | 12 | 144 (144) | 460 | 0 | 1 / 2 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 12 | 144 (144) | 428 | 0 | 5 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2009 | RSSSF + ogol | 12 | 138 (138) | 392 | 284 | 1 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2010 | RSSSF + ogol | 12 | 114 (114) | 319 | 282 | 6 / 1 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2011 | RSSSF + ogol | 12 | 114 (114) | 316 | 7 | 6 / 0 | Bahia de Feira | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2012 | RSSSF + ogol | 12 | 140 (140) | 405 | 313 | 1 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 12 | 76 (76) | 188 | 119 | 4 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2014 | RSSSF + ogol | 12 | 76 (76) | 231 | 231 | 3 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2015 | RSSSF + ogol | 12 | 56 (56) | 126 | 126 | 6 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2016 | RSSSF + ogol | 12 | 56 (56) | 136 | 95 | 1 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2017 | RSSSF + ogol | 11 | 61 (61) | 156 | 156 | 4 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2018 | RSSSF + ogol | 10 | 50 (51) | 135 | 135 | 3 / 1 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2019 | RSSSF + ogol | 10 | 51 (51) | 142 | 142 | 4 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2020 | RSSSF + ogol | 10 | 51 (51) | 141 | 141 | 4 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 10 | 51 (51) | 111 | 111 | 3 / 0 | Atlético-BA | RSSSF (classificação geral publicada) |
-| 2022 | ogol | 10 | 51 (51) | 110 | 0 | 0 / 0 | Atlético-BA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2022 | ogol | 10 | 51 (51) | 110 | 0 | 0 / 0 | Atlético-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 10 | 51 (51) | 113 | 113 | 3 / 0 | Bahia | RSSSF (classificação geral publicada) |
-| 2024 | RSSSF + ogol | 10 | 51 (51) | 134 | 121 | 4 / 0 | Vitória | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2025 | RSSSF + ogol | 10 | 50 (51) | 116 | 37 | 1 / 0 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2026 | ogol | 10 | 48 (48) | 123 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2024 | RSSSF + ogol | 10 | 51 (51) | 134 | 121 | 4 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2025 | RSSSF + ogol | 10 | 50 (51) | 116 | 37 | 1 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2026 | ogol | 10 | 48 (48) | 123 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
 ## Conferência e correções, ano a ano
 
 ### 1905
 
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Bahiano x Internacional de Cricket, ogol 1905-07-23); fica a do ogol
-- vice pela Wikipédia (sem final de dois clubes): São Salvador-BA
 
 ### 1906
 
@@ -161,28 +160,25 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Internacional de Cricket 4-0 Bahiano (1906-05-13)
 - só na RSSSF (não achado no ogol): São Salvador-BA 1-0 Internacional de Cricket (1906-05-27)
 - só na RSSSF (não achado no ogol): Vitória 2-1 Internacional de Cricket (1906-06-10)
-- vice pela Wikipédia (sem final de dois clubes): Vitória
 
 ### 1907
 
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 6 jogos (ex.: São Salvador-BA x Santos Dumont, ogol 1907-06-16); fica a do ogol
-- vice pela Wikipédia (sem final de dois clubes): Vitória
 
 ### 1908
 
-- tabela publicada x jogos — Fase única / -: Vitória tabela [4, 4, 0, 0, 6, 1] jogos [4, 4, 0, 0, 8, 1] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Santos Dumont tabela [4, 2, 0, 2, 6, 4] jogos [4, 2, 0, 2, 8, 4] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: São Salvador-BA tabela [4, 0, 0, 4, 0, 7] jogos [4, 0, 0, 4, 0, 11] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Vitória tabela [4, 4, 0, 0, 6, 1] jogos [4, 4, 0, 0, 8, 1] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Santos Dumont tabela [4, 2, 0, 2, 6, 4] jogos [4, 2, 0, 2, 8, 4] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: São Salvador-BA tabela [4, 0, 0, 4, 0, 7] jogos [4, 0, 0, 4, 0, 11] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: Vitória tabela [4, 4, 0, 0, 6, 1] jogos [4, 4, 0, 0, 5, 1] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: Santos Dumont tabela [4, 2, 0, 2, 6, 4] jogos [4, 2, 0, 2, 5, 4] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: São Salvador-BA tabela [4, 0, 0, 4, 0, 7] jogos [4, 0, 0, 4, 0, 5] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: Vitória tabela [4, 4, 0, 0, 6, 1] jogos [4, 4, 0, 0, 5, 1] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: Santos Dumont tabela [4, 2, 0, 2, 6, 4] jogos [4, 2, 0, 2, 5, 4] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: São Salvador-BA tabela [4, 0, 0, 4, 0, 7] jogos [4, 0, 0, 4, 0, 5] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santos Dumont
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): São Salvador
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vitória
 - Santos Dumont — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santos Dumont)
 - São Salvador — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Salvador-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- vice pela Wikipédia (sem final de dois clubes): Santos Dumont
 
 ### 1909
 
@@ -192,7 +188,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Santos Dumont — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santos Dumont)
 - São Salvador — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Salvador-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- vice pela Wikipédia (sem final de dois clubes): Santos Dumont
 
 ### 1910
 
@@ -217,7 +212,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Santos Dumont — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santos Dumont)
 - São Salvador — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Salvador-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- vice pela Wikipédia (sem final de dois clubes): Vitória
 
 ### 1912
 
@@ -233,7 +227,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Rio Vermelho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Vermelho)
 - São Salvador — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Salvador-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- vice pela Wikipédia (sem final de dois clubes): Vitória
 
 ### 1913
 
@@ -243,7 +236,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Ideal — clube que o ogol não tem; entra só pela RSSSF
 - Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional de Cricket)
 - Sul América — clube que o ogol não tem; entra só pela RSSSF
-- vice pela Wikipédia (sem final de dois clubes): Internacional de Cricket
 
 ### 1914
 
@@ -256,7 +248,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Brasileiro — clube que o ogol não tem; entra só pela RSSSF
 - Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional de Cricket)
 - Sul América — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sul América-BA)
-- vice pela Wikipédia (sem final de dois clubes): Fluminense de Salvador
 
 ### 1915
 
@@ -270,8 +261,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Guarany — clube que o ogol não tem; entra só pela RSSSF
 - Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional de Cricket)
 - Sul América — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sul América-BA)
-- campeão pela lista oficial, Fluminense de Salvador; o 1º pela soma dos jogos da última fase é ? (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): Ypiranga-BA
+- campeão pela lista oficial, Fluminense de Salvador; o 1º pela soma dos jogos da última fase é Ypiranga-BA (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1916
 
@@ -281,8 +271,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional de Cricket)
 - República — clube que o ogol não tem; entra só pela RSSSF
 - Sul América — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sul América-BA)
-- campeão pela lista oficial, República-BA; o 1º pela soma dos jogos da última fase é ? (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): Fluminense de Salvador
 
 ### 1917
 
@@ -298,7 +286,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional de Cricket)
 - República — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (República-BA)
 - Sul América — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sul América-BA)
-- vice pela Wikipédia (sem final de dois clubes): Fluminense de Salvador
+- vice pela Wikipédia: Fluminense de Salvador (Futebol Nacional (Fluminense(S)) e Wikipédia (Fluminense); o 2º da tabela é o Botafogo-BA)
 
 ### 1918
 
@@ -310,7 +298,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Sul América
 - Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional de Cricket)
 - Sul América — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sul América-BA)
-- vice pela Wikipédia (sem final de dois clubes): Botafogo-BA
 
 ### 1919
 
@@ -323,14 +310,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1920
 
-- tabela publicada x jogos — Primeira fase / -: Fluminense de Salvador tabela [11, 9, 1, 1, 44, 5] jogos [10, 9, 1, 0, 44, 5] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Primeira fase / -: Santa Cruz-BA tabela [11, 7, 2, 2, 21, 15] jogos [10, 6, 2, 2, 21, 15] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Primeira fase / -: Botafogo-BA tabela [11, 5, 3, 3, 13, 15] jogos [10, 4, 3, 3, 13, 15] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Primeira fase / -: Vitória tabela [11, 3, 2, 6, 19, 18] jogos [10, 3, 2, 5, 19, 18] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Primeira fase / -: Yankee tabela [11, 3, 2, 6, 14, 27] jogos [11, 2, 2, 7, 11, 30] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Sul América-BA tabela [11, 2, 4, 5, 3, 16] jogos [10, 1, 4, 5, 3, 16] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Primeira fase / -: Internacional de Cricket tabela [11, 0, 3, 8, 4, 21] jogos [10, 1, 3, 6, 7, 18] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Primeira fase / -: Itapagipe tabela [11, 1, 0, 10, 4, 39] jogos [9, 0, 0, 9, 4, 39] — a tabela conta 11 jogos e as fontes trazem 9
+- tabela publicada x jogos — Fase única / -: Fluminense de Salvador tabela [11, 9, 1, 1, 44, 5] jogos [10, 9, 1, 0, 44, 5] — a tabela conta 11 jogos e as fontes trazem 10
+- tabela publicada x jogos — Fase única / -: Santa Cruz-BA tabela [11, 7, 2, 2, 21, 15] jogos [10, 6, 2, 2, 21, 15] — a tabela conta 11 jogos e as fontes trazem 10
+- tabela publicada x jogos — Fase única / -: Botafogo-BA tabela [11, 5, 3, 3, 13, 15] jogos [10, 4, 3, 3, 13, 15] — a tabela conta 11 jogos e as fontes trazem 10
+- tabela publicada x jogos — Fase única / -: Vitória tabela [11, 3, 2, 6, 19, 18] jogos [10, 3, 2, 5, 19, 18] — a tabela conta 11 jogos e as fontes trazem 10
+- tabela publicada x jogos — Fase única / -: Yankee tabela [11, 3, 2, 6, 14, 27] jogos [11, 2, 2, 7, 11, 30] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: Sul América-BA tabela [11, 2, 4, 5, 3, 16] jogos [10, 1, 4, 5, 3, 16] — a tabela conta 11 jogos e as fontes trazem 10
+- tabela publicada x jogos — Fase única / -: Internacional de Cricket tabela [11, 0, 3, 8, 4, 21] jogos [10, 1, 3, 6, 7, 18] — a tabela conta 11 jogos e as fontes trazem 10
+- tabela publicada x jogos — Fase única / -: Itapagipe tabela [11, 1, 0, 10, 4, 39] jogos [9, 0, 0, 9, 4, 39] — a tabela conta 11 jogos e as fontes trazem 9
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Bahiano de Tênis
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Internacional
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Itapagipe
@@ -347,7 +334,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Sul América — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sul América-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
 - Yankee — clube que o ogol não tem; entra só pela RSSSF
-- vice pela Wikipédia (sem final de dois clubes): Fluminense de Salvador
 
 ### 1921
 
@@ -445,7 +431,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Brasil — clube que o ogol não tem; entra só pela RSSSF
 - Galícia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Galícia)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- vice pela Wikipédia (sem final de dois clubes): Galícia
 
 ### 1937
 
@@ -455,7 +440,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Galícia
 - Bahia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahia)
 - Galícia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Galícia)
-- vice pela Wikipédia (sem final de dois clubes): Ypiranga-BA
 
 ### 1938
 
@@ -469,7 +453,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Bahia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahia)
 - Galícia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Galícia)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- vice pela Wikipédia (sem final de dois clubes): Galícia
 
 ### 1940
 
@@ -479,7 +462,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Bahia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahia)
 - Galícia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Galícia)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- vice pela Wikipédia (sem final de dois clubes): Galícia
 
 ### 1941
 
@@ -489,7 +471,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Bahia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahia)
 - Galícia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Galícia)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- vice pela Wikipédia (sem final de dois clubes): Bahia
 
 ### 1942
 
@@ -503,7 +484,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Galícia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Galícia)
 - Guarany — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarany-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- vice pela Wikipédia (sem final de dois clubes): Vitória
 
 ### 1943
 
@@ -529,7 +509,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Galícia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Galícia)
 - Guarany — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarany-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- vice pela Wikipédia (sem final de dois clubes): Botafogo-BA
 
 ### 1944
 
@@ -542,7 +521,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Guarany — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarany-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
 - campeão pela lista oficial, Bahia; o 1º pela soma dos jogos da última fase é Galícia (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): Galícia
 
 ### 1945
 
@@ -569,7 +547,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Galícia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Galícia)
 - Guarany — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarany-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- vice pela Wikipédia (sem final de dois clubes): Galícia
 
 ### 1946
 
@@ -583,7 +560,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Guarany — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarany-BA)
 - São Cristóvão — clube que o ogol não tem; entra só pela RSSSF
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- vice pela Wikipédia (sem final de dois clubes): Ypiranga-BA
 
 ### 1947
 
@@ -624,13 +600,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Guarany — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarany-BA)
 - São Cristóvão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Cristóvão-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- vice pela Wikipédia (sem final de dois clubes): Galícia
 
 ### 1949
 
-- tabela publicada x jogos — 2º Turno / -: Ypiranga-BA tabela [6, 5, 1, 0, 17, 8] jogos [10, 6, 2, 2, 22, 15] — a tabela conta 6 jogos e as fontes trazem 10
-- tabela publicada x jogos — 2º Turno / -: Bahia tabela [6, 2, 3, 1, 11, 9] jogos [10, 4, 4, 2, 18, 14] — a tabela conta 6 jogos e as fontes trazem 10
-- tabela publicada x jogos — 2º Turno / -: Ypiranga-BA tabela [16, 9, 4, 3, 36, 24] jogos [16, 9, 5, 2, 38, 24] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / -: Ypiranga-BA tabela [6, 5, 1, 0, 17, 8] jogos [9, 6, 2, 1, 22, 13] — a tabela conta 6 jogos e as fontes trazem 9
+- tabela publicada x jogos — 2º Turno / -: Bahia tabela [6, 2, 3, 1, 11, 9] jogos [9, 3, 4, 2, 16, 14] — a tabela conta 6 jogos e as fontes trazem 9
+- tabela publicada x jogos — 2º Turno / -: Bahia tabela [16, 8, 6, 2, 36, 19] jogos [15, 7, 6, 2, 34, 19] — a tabela conta 16 jogos e as fontes trazem 15
+- tabela publicada x jogos — 2º Turno / -: Ypiranga-BA tabela [16, 9, 4, 3, 36, 24] jogos [15, 9, 5, 1, 38, 22] — a tabela conta 16 jogos e as fontes trazem 15
 - tabela publicada x jogos — 2º Turno / -: Vitória tabela [12, 4, 3, 5, 23, 21] jogos [12, 4, 6, 2, 19, 15] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / -: Galícia tabela [12, 3, 5, 4, 16, 18] jogos [12, 2, 4, 6, 16, 21] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / -: São Cristóvão-BA tabela [12, 3, 4, 5, 17, 25] jogos [12, 2, 2, 8, 15, 29] — há jogo do clube sem conferência no ogol
@@ -646,7 +622,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - São Cristóvão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Cristóvão-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
 - campeão pela lista oficial, Bahia; o 1º pela soma dos jogos da última fase é Ypiranga-BA (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): Ypiranga-BA
 
 ### 1950
 
@@ -690,7 +665,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Guarany — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarany-BA)
 - São Cristóvão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Cristóvão-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- vice pela Wikipédia (sem final de dois clubes): Ypiranga-BA
 
 ### 1953
 
@@ -916,7 +890,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - São Cristóvão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Cristóvão-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
 - Vitória de Ilhéus — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória de Ilhéus)
-- vice pela Wikipédia (sem final de dois clubes): Fluminense-BA
+- vice pela Wikipédia: Fluminense-BA (Futebol Nacional (Fluminense) e Wikipédia (Fluminense de Feira); o 2º da tabela é o Vitória)
 
 ### 1969
 
@@ -974,7 +948,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Leônico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Leônico-BA)
 - Palestra — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Palestra-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- vice pela Wikipédia (sem final de dois clubes): Atlético-BA
+- vice pela Wikipédia: Atlético-BA (Futebol Nacional e Wikipédia (Atlético); o 2º da tabela é o Vitória)
 
 ### 1974
 
@@ -1072,7 +1046,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Leônico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Leônico-BA)
 - Redenção — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Redenção)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- vice pela Wikipédia (sem final de dois clubes): Botafogo-BA
+- vice pela Wikipédia: Botafogo-BA (Futebol Nacional (Botafogo) e Wikipédia (Botafogo); o 2º da tabela é o Vitória)
 
 ### 1978
 
@@ -1132,7 +1106,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Leônico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Leônico-BA)
 - Redenção — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Redenção)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- vice pela Wikipédia (sem final de dois clubes): Galícia
 
 ### 1981
 
@@ -1150,7 +1123,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Leônico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Leônico-BA)
 - Redenção — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Redenção)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- vice pela Wikipédia (sem final de dois clubes): Vitória
 
 ### 1982
 
@@ -1210,7 +1182,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Leônico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Leônico-BA)
 - Redenção — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Redenção)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- vice pela Wikipédia (sem final de dois clubes): Leônico-BA
+- vice pela Wikipédia: Leônico-BA (Futebol Nacional (Leônico) e Wikipédia (Leônico); o 2º da tabela é o Catuense)
 
 ### 1985
 
@@ -1235,7 +1207,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Leônico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Leônico-BA)
 - Redenção — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Redenção)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- vice pela Wikipédia (sem final de dois clubes): Bahia
 
 ### 1986
 
@@ -1257,7 +1228,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Leônico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Leônico-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
 - campeão pela lista oficial, Bahia; o 1º pela soma dos jogos da última fase é Vitória (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): Catuense
+- vice pela Wikipédia: Catuense (Futebol Nacional (AE Catuense) e Wikipédia (Catuense); o 2º da tabela é o Vitória)
 
 ### 1987
 
@@ -1323,7 +1294,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Itabuna — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Itabuna-BA)
 - Leônico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Leônico-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- vice pela Wikipédia (sem final de dois clubes): Vitória
 
 ### 1989
 
@@ -1339,7 +1309,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Itabuna — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Itabuna-BA)
 - Leônico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Leônico-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- vice pela Wikipédia (sem final de dois clubes): Bahia
 
 ### 1990
 
@@ -1367,7 +1336,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Leônico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Leônico-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
 - vencedor da final pelos jogos (Fluminense-BA) diferente do campeão oficial (Vitória); fica o oficial
-- vice pela Wikipédia (sem final de dois clubes): Fluminense-BA
 
 ### 1991
 
@@ -1375,6 +1343,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vitória
 - Bahia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahia)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
+- vice de VICES_MANUAIS (Fluminense-BA) não está nos jogos; ninguém leva "vice" na classificação
 
 ### 1992
 
@@ -1383,7 +1352,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Bahia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahia)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
 - campeão pela lista oficial, Vitória; o 1º pela soma dos jogos da última fase é Bahia (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): Bahia
 
 ### 1993
 
@@ -1403,7 +1371,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Jacuipense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Jacuipense)
 - Jequié — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Jequié)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- vice pela Wikipédia (sem final de dois clubes): Vitória
 
 ### 1994
 
@@ -1414,7 +1381,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Camaçari — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Camaçari)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
 - campeão pela lista oficial, Bahia; o 1º pela soma dos jogos da última fase é Vitória (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): Vitória
 
 ### 1995
 
@@ -1436,7 +1402,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Jequié — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Jequié)
 - Poções — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Poções)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- vice pela Wikipédia (sem final de dois clubes): Galícia
 
 ### 1996
 
@@ -1488,7 +1453,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Poções — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Poções)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
 - campeão pela lista oficial, Vitória; o 1º pela soma dos jogos da última fase é ? (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): Bahia
+- vice pela Wikipédia: Bahia (Futebol Nacional (Bahia) e Wikipédia (Bahia); o 2º da tabela é o Poções)
 
 ### 1997
 
@@ -1663,13 +1628,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em FIRST STAGE:: Atlético-BA 1-2 Juazeiro (2007-02-21)
 - jogo só no ogol, incluído em Final Stage: Poções 0-2 Bahia (2007-05-03)
 - jogo só no ogol, incluído em Final Stage: Poções 1-2 Vitória (2007-05-06)
-- vice pela Wikipédia (sem final de dois clubes): Bahia
 
 ### 2008
 
 - placar diferente no ogol — Itabuna-BA x Vitória (2008-02-17): RSSSF 2-1, ogol 2-0; fica o da RSSSF
 - placar diferente no ogol — Ipitanga x Vitória da Conquista (2008-03-16): RSSSF 1-2, ogol 0-2; fica o da RSSSF
-- vice pela Wikipédia (sem final de dois clubes): Bahia
 
 ### 2009
 
@@ -1688,54 +1651,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2011
 
-- tabela publicada x jogos — Quartas de final / -: Bahia de Feira tabela [6, 4, 0, 2, 10, 8] jogos [23, 13, 7, 3, 37, 24] — a tabela conta 6 jogos e as fontes trazem 23
-- tabela publicada x jogos — Quartas de final / -: Bahia tabela [6, 3, 1, 2, 10, 4] jogos [21, 11, 3, 7, 35, 20] — a tabela conta 6 jogos e as fontes trazem 21
-- tabela publicada x jogos — Quartas de final / -: Vitória da Conquista tabela [6, 2, 1, 3, 11, 15] jogos [19, 8, 3, 8, 28, 32] — a tabela conta 6 jogos e as fontes trazem 19
-- tabela publicada x jogos — Quartas de final / -: Atlético-BA tabela [6, 2, 0, 4, 7, 11] jogos [19, 7, 3, 9, 30, 31] — a tabela conta 6 jogos e as fontes trazem 19
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Colo Colo-BA x Ipitanga, ogol 2011-01-30); fica a do ogol
-- ano errado na data da RSSSF — Ipitanga 1-0 Colo Colo-BA: RSSSF 2010-03-19, ogol 2011-03-19; fica a do ogol
-- ano errado na data da RSSSF — Juazeiro 1-1 Fluminense-BA: RSSSF 2010-03-19, ogol 2011-03-19; fica a do ogol
-- ano errado na data da RSSSF — Serrano-BA 1-0 Feirense: RSSSF 2010-03-19, ogol 2011-03-19; fica a do ogol
-- ano errado na data da RSSSF — Atlético-BA 2-0 Bahia de Feira: RSSSF 2010-03-20, ogol 2011-03-20; fica a do ogol
-- ano errado na data da RSSSF — Vitória da Conquista 2-2 Bahia: RSSSF 2010-03-20, ogol 2011-03-20; fica a do ogol
-- ano errado na data da RSSSF — Camaçari 0-2 Vitória: RSSSF 2010-03-20, ogol 2011-03-20; fica a do ogol
-- ano errado na data da RSSSF — Fluminense-BA 3-1 Ipitanga: RSSSF 2010-03-22, ogol 2011-03-22; fica a do ogol
-- ano errado na data da RSSSF — Vitória 2-1 Serrano-BA: RSSSF 2010-03-23, ogol 2011-03-23; fica a do ogol
-- ano errado na data da RSSSF — Colo Colo-BA 2-0 Juazeiro: RSSSF 2010-03-23, ogol 2011-03-23; fica a do ogol
-- ano errado na data da RSSSF — Feirense 2-0 Camaçari: RSSSF 2010-03-24, ogol 2011-03-24; fica a do ogol
-- ano errado na data da RSSSF — Fluminense-BA 1-0 Colo Colo-BA: RSSSF 2010-03-26, ogol 2011-03-26; fica a do ogol
-- ano errado na data da RSSSF — Serrano-BA 1-0 Camaçari: RSSSF 2010-03-26, ogol 2011-03-26; fica a do ogol
-- ano errado na data da RSSSF — Bahia 3-0 Bahia de Feira: RSSSF 2010-03-27, ogol 2011-03-27; fica a do ogol
-- ano errado na data da RSSSF — Vitória da Conquista 3-0 Atlético-BA: RSSSF 2010-03-27, ogol 2011-03-27; fica a do ogol
-- ano errado na data da RSSSF — Feirense 1-3 Vitória: RSSSF 2010-03-27, ogol 2011-03-27; fica a do ogol
-- ano errado na data da RSSSF — Juazeiro 7-4 Ipitanga: RSSSF 2010-03-27, ogol 2011-03-27; fica a do ogol
-- ano errado na data da RSSSF — Atlético-BA 3-4 Vitória da Conquista: RSSSF 2010-04-03, ogol 2011-04-03; fica a do ogol
-- ano errado na data da RSSSF — Bahia de Feira 1-0 Bahia: RSSSF 2010-04-03, ogol 2011-04-03; fica a do ogol
-- ano errado na data da RSSSF — Camaçari 1-0 Serrano-BA: RSSSF 2010-04-03, ogol 2011-04-03; fica a do ogol
-- ano errado na data da RSSSF — Vitória 4-1 Feirense: RSSSF 2010-04-03, ogol 2011-04-03; fica a do ogol
-- ano errado na data da RSSSF — Colo Colo-BA 0-2 Fluminense-BA: RSSSF 2010-04-03, ogol 2011-04-03; fica a do ogol
-- ano errado na data da RSSSF — Ipitanga 3-2 Juazeiro: RSSSF 2010-04-03, ogol 2011-04-03; fica a do ogol
-- ano errado na data da RSSSF — Ipitanga 2-0 Fluminense-BA: RSSSF 2010-04-06, ogol 2011-04-06; fica a do ogol
-- ano errado na data da RSSSF — Juazeiro 2-1 Colo Colo-BA: RSSSF 2010-04-06, ogol 2011-04-06; fica a do ogol
-- ano errado na data da RSSSF — Serrano-BA 2-3 Vitória: RSSSF 2010-04-09, ogol 2011-04-09; fica a do ogol
-- ano errado na data da RSSSF — Atlético-BA 1-0 Bahia: RSSSF 2010-04-10, ogol 2011-04-10; fica a do ogol
-- ano errado na data da RSSSF — Vitória da Conquista 1-2 Bahia de Feira: RSSSF 2010-04-10, ogol 2011-04-10; fica a do ogol
-- ano errado na data da RSSSF — Camaçari 1-1 Feirense: RSSSF 2010-04-10, ogol 2011-04-10; fica a do ogol
-- ano errado na data da RSSSF — Fluminense-BA 1-1 Juazeiro: RSSSF 2010-04-10, ogol 2011-04-10; fica a do ogol
-- ano errado na data da RSSSF — Feirense 0-0 Serrano-BA: RSSSF 2010-04-16, ogol 2011-04-16; fica a do ogol
-- ano errado na data da RSSSF — Vitória 0-0 Camaçari: RSSSF 2010-04-16, ogol 2011-04-16; fica a do ogol
-- ano errado na data da RSSSF — Bahia 4-0 Vitória da Conquista: RSSSF 2010-04-17, ogol 2011-04-17; fica a do ogol
-- ano errado na data da RSSSF — Bahia de Feira 3-1 Atlético-BA: RSSSF 2010-04-17, ogol 2011-04-17; fica a do ogol
-- ano errado na data da RSSSF — Bahia 0-1 Vitória: RSSSF 2010-04-24, ogol 2011-04-24; fica a do ogol
-- ano errado na data da RSSSF — Serrano-BA 1-2 Bahia de Feira: RSSSF 2010-04-24, ogol 2011-04-24; fica a do ogol
-- ano errado na data da RSSSF — Bahia de Feira 1-1 Serrano-BA: RSSSF 2010-05-01, ogol 2011-05-01; fica a do ogol
-- ano errado na data da RSSSF — Vitória 2-3 Bahia: RSSSF 2010-05-01, ogol 2011-05-01; fica a do ogol
-- ano errado na data da RSSSF — Bahia de Feira 2-2 Vitória: RSSSF 2010-05-08, ogol 2011-05-08; fica a do ogol
-- ano errado na data da RSSSF — Vitória 1-2 Bahia de Feira: RSSSF 2010-05-15, ogol 2011-05-15; fica a do ogol
-- jogo só no ogol, incluído em Quartas-de-Final: Bahia de Feira 4-1 Vitória da Conquista (2011-03-24)
-- jogo só no ogol, incluído em Quartas-de-Final: Bahia 1-0 Atlético-BA (2011-03-25)
-- só na RSSSF (não achado no ogol): Bahia de Feira 4-1 Vitória da Conquista (2010-03-23)
-- só na RSSSF (não achado no ogol): Bahia 1-0 Atlético-BA (2010-03-24)
+- sem ocorrências
 
 ### 2012
 

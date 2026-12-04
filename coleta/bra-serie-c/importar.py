@@ -339,6 +339,16 @@ def ler_rsssf(ano: int, mapa: dict[str, str], rs: list) -> list[Partida]:
         p = Partida(ano, j.fase, j.grupo, j.rodada, j.data, m, v, j.gm, j.gv, hora=j.hora or None, especial=j.especial,
                     estadio=j.estadio or None, publico=j.publico, fonte=FONTE_RSSSF.format(ano=ano), gols_texto=j.gols, obs=j.nota, linha=j.linha)
         p.pen_m, p.pen_v = penaltis(f"{j.nota} {j.gols}")
+        if j.gm is None and j.especial in ("awd", "dns"):
+            # W.O. sem placar ("A awd B [W.O.: victory awarded to A]"): vitória sem gols (D-15, D-59), pelo nome da página
+            mw = re.search(r"awarded(?:\s+[\d-]+)?\s+to\s+(.+?)(?:[;,\]]|$)", j.nota or "")
+            if mw:
+                sm, sv = _sim(mw.group(1).strip(), j.mandante), _sim(mw.group(1).strip(), j.visitante)
+                if max(sm, sv) >= 0.5 and sm != sv:
+                    p.especial = "wo-m" if sm > sv else "wo-v"
+                    resto = [x.strip() for x in re.split(r";", re.sub(r"(?:W\.O\.:\s*)?victory awarded to [^;\]]+", "", j.nota))
+                             if x.strip(" ;")]
+                    p.obs = "; ".join([f"W.O.: vitória do {nome(m if sm > sv else v)}", *resto])
         txt = limpar_gols_texto(re.sub(r"\[pen \d+-\d+\]", "", j.gols or ""))   # pênaltis junto dos autores (2015); notas (QC-007)
         p.gols_texto = txt
         if txt:
@@ -358,6 +368,11 @@ def ler_rsssf(ano: int, mapa: dict[str, str], rs: list) -> list[Partida]:
 def campanha(partidas: list[Partida], so: set | None = None) -> dict[str, list[int]]:
     c: dict[str, list[int]] = defaultdict(lambda: [0] * 6)
     for p in partidas:
+        if p.gm is None and p.especial in ("wo-m", "wo-v"):   # W.O. sem placar: vitória sem gols (D-15, D-59)
+            venc, perd = (p.mandante, p.visitante) if p.especial == "wo-m" else (p.visitante, p.mandante)
+            c[venc][0] += 1; c[venc][1] += 1
+            c[perd][0] += 1; c[perd][3] += 1
+            continue
         if p.gm is None:
             continue
         for eu, a, b in ((p.mandante, p.gm, p.gv), (p.visitante, p.gv, p.gm)):

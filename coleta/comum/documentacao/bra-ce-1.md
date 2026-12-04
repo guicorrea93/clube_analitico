@@ -5,9 +5,9 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 112, de 1915 a 2026; sem nenhum jogo: 1916, 1917, 1918, 1919, 1924, 1925, 1926, 1927, 1929, 1930, 1931, 1932, 1934, 1935, 1936, 1937, 1938.
-- **Jogos:** 8501; **gols:** 24598; **gols com autor:** 2821 (11%); **cartões:** 0.
+- **Jogos:** 8499; **gols:** 24593; **gols com autor:** 2820 (11%); **cartões:** 0.
 - **Clubes:** 57; **artilheiros:** 102 temporadas com artilheiro (110 linhas, com empates).
-- **Classificação final:** 95 temporadas; **rodada a rodada:** 15 temporadas.
+- **Classificação final:** 95 temporadas; **rodada a rodada:** 16 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1931 linhas.
 - **No banco (`db/futebol.db`):** sim (112 edições, 8501 jogos).
 - **Observação da competição:** 1ª divisão do Ceará, de 1915 a 2026 (1915-1919: torneios da Liga Metropolitana, reconhecidos pela FCF em 2008). 17 edições sem jogos em nenhuma fonte entram só com campeão e vice. 1992 teve título dividido entre quatro clubes; em 2004 não houve final (o STJD deu o título ao Fortaleza).
@@ -22,8 +22,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 185 tabelas fecham com os jogos e 95 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1920, 1923, 1939, 1942, 1945, 1947, 1950, 1956, 1958, 1959, 1960, 1964, 1973, 1974, 1978, 1979, 1980, 1981, 1984, 1988, 1989, 1991, 1994, 1997, 1998, 2000, 2001, 2002, 2003, 2004, 2005, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2015, 2018, 2020, 2023.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 188 tabelas fecham com os jogos e 92 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1920, 1923, 1939, 1942, 1945, 1947, 1950, 1956, 1958, 1959, 1960, 1964, 1973, 1974, 1978, 1979, 1980, 1981, 1984, 1988, 1989, 1991, 1994, 1997, 1998, 2000, 2001, 2002, 2003, 2004, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2015, 2018, 2020, 2023.
 - Temporadas sem tabela para conferir: 1915, 1916, 1917, 1918, 1919, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1982, 1983, 1985, 1986, 1987, 1990, 1993, 1995, 1996, 1999, 2022, 2025, 2026.
 - Temporadas com menos jogos do que o ogol: 2012 (138 de 140), 2017 (61 de 62), 2022 (65 de 66).
 
@@ -38,15 +38,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1930s | 58 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 310 | 100% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 543 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1960s | 755 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 1244 | 94% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 1503 | 93% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 1550 | 66% | 0% | 4% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 754 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 1244 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 1503 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 1550 | 91% | 0% | 4% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1087 | 100% | 38% | 69% | 0% | 0% | 0% | 31% | 0.0 |
 | 2010s | 1003 | 100% | 99% | 92% | 0% | 0% | 0% | 41% | 0.0 |
-| 2020s | 364 | 100% | 100% | 59% | 0% | 0% | 0% | 64% | 0.0 |
+| 2020s | 363 | 100% | 100% | 59% | 0% | 0% | 0% | 64% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 8340; ogol: 161.
+**Fonte de cada jogo:** RSSSF Brasil: 8339; ogol: 160.
 
 ## 5. Formato ao longo do tempo
 
@@ -171,7 +171,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2025: 2 grupos + mata-mata
 - 2026: 5 grupos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Primeira fase (54); Final (48); 1º Turno (37); 2º Turno (35); Segunda fase (30); Semifinal (30); Fase final (22); 3º Turno (17); Desempate (8); Fase única (6); 1º Turno - Fase final (6); 1º Turno - Final (6); 2º Turno - Fase final (4); Terceira fase (4); 3º Turno - Final (4); Turnos - Semifinal (3); 2º Turno - Final (3); Quartas de final (3); 3º Turno - Fase final (2); 1º Turno - Semifinal (2); Torneio de rebaixamento (2); Turnos - Final (1); 4º Turno - Final (1); 4º Turno (1); 4º Turno - Fase final (1); Turnos - Segunda fase (1); 2º Turno - Semifinal (1); Turnos - Fase final (1).
+**Fases que aparecem** (número de temporadas): Primeira fase (52); Final (48); 1º Turno (37); 2º Turno (35); Segunda fase (30); Semifinal (30); Fase final (22); 3º Turno (17); Fase única (10); Desempate (8); 1º Turno - Fase final (6); 1º Turno - Final (6); 2º Turno - Fase final (4); Terceira fase (4); 3º Turno - Final (4); Turnos - Semifinal (3); 2º Turno - Final (3); Quartas de final (3); 3º Turno - Fase final (2); 1º Turno - Semifinal (2); Torneio de rebaixamento (2); Turnos - Final (1); 4º Turno - Final (1); 4º Turno (1); 4º Turno - Fase final (1); Turnos - Segunda fase (1); 2º Turno - Semifinal (1); Turnos - Fase final (1).
 
 **Observações das edições:**
 
@@ -211,7 +211,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 44 no total; quem mais teve: Guarany (4), Tiradentes-CE (4), Maranguape (4), Quixadá (3), Itapipoca (3), Atlético Cearense (3), Guarani de Juazeiro (3), Barbalha (3).
+**Rebaixamentos:** 37 no total; quem mais teve: Guarany (4), Maranguape (4), Quixadá (3), Atlético Cearense (3), Tiradentes-CE (3), Itapipoca (2), Itapajé (2), Boa Viagem (2).
 
 **Punições em pontos:**
 

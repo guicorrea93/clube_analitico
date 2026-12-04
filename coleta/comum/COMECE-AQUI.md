@@ -146,8 +146,11 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
 1. **Mineiro (`bra-mg-1`), Gaúcho (`bra-rs-1`), Paranaense (`bra-pr-1`) e Cearense (`bra-ce-1`) feitos em 25/11.**
    Gaúcho de 1918 incluído como edição sem jogos (25/11). Goiano (`bra-go-1`) feito em 25/11, Catarinense (`bra-sc-1`)
    em 27/11, Baiano (`bra-ba-1`), Pernambucano (`bra-pe-1`) e Alagoano (`bra-al-1`) em 27/11, Paraense (`bra-pa-1`)
-   em 02/12, Mato-Grossense (`bra-mt-1`) e Amazonense (`bra-am-1`) em 02/12. Próximo: o Potiguar (`bra-rn-1`), 15º do
-   RNF; pesquisa e escopo antes, com o ok do Guilherme.
+   em 02/12, Mato-Grossense (`bra-mt-1`) e Amazonense (`bra-am-1`) em 02/12.
+   **Revisão de 03/12 (plano `docs/revisao/plano-coleta-brasil.md`):** o Guilherme mandou parar antes do Potiguar e
+   corrigir primeiro. Feitos em 04/12 os blocos "Antes da próxima coleta" e "Errado no ar" (registro no fim de
+   `docs/coleta/pedidos.md`); próximo: o resto do plano, de cima para baixo (Carioca, Gaúcho, Paranaense...), com D-60 e
+   D-63 no fim. O Potiguar (`bra-rn-1`, 15º do RNF) só depois, com pesquisa e escopo antes.
    **Escopo do Amazonense, aprovado pelo Guilherme em 02/12:**
    - 1914 a 2026, 110 edições (a conta da RSSSF Brasil e da Federação Amazonense, pela Wikipédia). O campeão bate entre a
      RSSSF e a Wikipédia em todos os anos.
@@ -378,6 +381,11 @@ python coleta/comum/testar_carga.py <slug> <pasta temporária (o scratchpad)>
 Deve terminar com `<slug>: N edições, N jogos, N clubes novos -> OK`. O aviso "tabela por rodada ignorada em ... com
 mais de uma fase" (Paulista 1996 e 1997, A2 1996 e 2013) é do carregador e já é conhecido.
 
+Antes da carga, as travas do pacote (revisão de 03/12): nome de clube só de dígitos ou com caractere quebrado, ano
+"0000", data que não existe, data fora da temporada e jogo em dobro (mesmo confronto, data, placar e pênaltis) terminam
+em `-> TRAVADO`. São só aviso: clube sem cidade e dois jogos do mesmo confronto no mesmo dia com placares diferentes (data
+herdada do jogo de cima).
+
 ## 6. Armadilhas já encontradas
 
 **ogol**
@@ -590,6 +598,22 @@ mais de uma fase" (Paulista 1996 e 1997, A2 1996 e 2013) é do carregador e já 
   a linha sai (`pacote.ARTILHEIRO_FORA`).
 - **Turnos "1st Stage"/"3th Stage"** e o fim dos turnos em "Super Stage", "Championship..." e "HEXAGONAL": de 90 para 69
   tabelas divergentes.
+
+**Revisão de 03/12 (o que mudou no código comum dos estaduais; vale para toda coleta nova)**
+- **`classificacao()`** (uma versão só nos 13 `importar.py`): fase sem lugar em `ORDEM`/`TURNO_ALCANCE`/
+  `FORA_DO_ALCANCE` e vice da tabela diferente do da Wikipédia param a importação antes de gravar (`PARAR`). O vice se
+  decide em `VICES_MANUAIS` (nome, motivo), `VICE_PELA_WIKI` ou `VICE_PELA_TABELA` (temporada -> motivo); o Futebol
+  Nacional (`revisao/BRA`, `BRB`, `BRC`: `fn_resumo.json`) desempata. Na mesma fase, a ordem segue os pontos da última
+  fase que o clube jogou (D-02).
+- **`pacote.py`:** "vice" só para o vice (o de `VICES_MANUAIS` incluído), "campeao" para os co-campeões; rebaixado só com
+  "Relegated" (não "Relegation Stage").
+- **`coleta/comum/rsssf.py`:** a virada de ano vale sempre (e volta quando a página recomeça no fim do ano anterior); ano
+  de 2 dígitos pelo século mais perto; `conferir_data` corrige o ano fora da temporada e esvazia a data que não existe;
+  jogo "(cancelled)"/"(anulado ...)" sai; W.O. "0-WO" sem gols ("awd", D-59); `sem_repetidos` tira o mesmo jogo lido
+  duas vezes (os importadores chamam de novo no fim de cada edição). `rsssf.TIRADOS` guarda o que saiu.
+- **`ler_ogol`:** "0000-00-00" vira data vazia e o ano errado do ogol ("3003", "0978") vira o da temporada.
+- **Na pesquisa de um estado novo:** conferir a página da RSSSF que repete outro ano (Alagoano 1984 = 1983, Paraense
+  1971 = 1970) e a que traz a 2ª divisão junto (Gaúcho 1986-1987, "Second Level").
 
 **Amazonense (o que valeu aprender)**
 - **A RSSSF Brasil pode sair do ar no meio do download** (02/12): o baixador vai para a cópia do Internet Archive e anota

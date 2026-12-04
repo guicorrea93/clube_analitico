@@ -1,10 +1,10 @@
 temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,fonte
-1915,Primeira fase,,1,Santa Cruz,Santa Cruz,5,3,2,0,8,0,8,https://rsssfbrasil.com/tablesfq/pe1915.htm
-1915,Primeira fase,,2,Flamengo (RE),Flamengo Recife,5,3,2,0,6,2,8,https://rsssfbrasil.com/tablesfq/pe1915.htm
-1915,Primeira fase,,3,Torre,Torre,5,3,2,0,3,1,8,https://rsssfbrasil.com/tablesfq/pe1915.htm
-1915,Primeira fase,,4,CS Peres,Peres,5,1,1,3,1,5,3,https://rsssfbrasil.com/tablesfq/pe1915.htm
-1915,Primeira fase,,5,América-PE,América-PE,5,1,1,3,0,6,3,https://rsssfbrasil.com/tablesfq/pe1915.htm
-1915,Primeira fase,,6,Colligação SR,Colligação,5,0,0,5,0,4,0,https://rsssfbrasil.com/tablesfq/pe1915.htm
+1915,Fase única,,1,Santa Cruz,Santa Cruz,5,3,2,0,8,0,8,https://rsssfbrasil.com/tablesfq/pe1915.htm
+1915,Fase única,,2,Flamengo (RE),Flamengo Recife,5,3,2,0,6,2,8,https://rsssfbrasil.com/tablesfq/pe1915.htm
+1915,Fase única,,3,Torre,Torre,5,3,2,0,3,1,8,https://rsssfbrasil.com/tablesfq/pe1915.htm
+1915,Fase única,,4,CS Peres,Peres,5,1,1,3,1,5,3,https://rsssfbrasil.com/tablesfq/pe1915.htm
+1915,Fase única,,5,América-PE,América-PE,5,1,1,3,0,6,3,https://rsssfbrasil.com/tablesfq/pe1915.htm
+1915,Fase única,,6,Colligação SR,Colligação,5,0,0,5,0,4,0,https://rsssfbrasil.com/tablesfq/pe1915.htm
 1915,Desempate,,1,Flamengo (RE),Flamengo Recife,2,2,0,0,9,3,4,https://rsssfbrasil.com/tablesfq/pe1915.htm
 1915,Desempate,,2,Santa Cruz,Santa Cruz,2,1,0,1,7,6,2,https://rsssfbrasil.com/tablesfq/pe1915.htm
 1915,Desempate,,3,Torre,Torre,2,0,0,2,1,8,0,https://rsssfbrasil.com/tablesfq/pe1915.htm
@@ -40,21 +40,21 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1919,Fase única,,6,Flamengo (RE),Flamengo Recife,7,2,1,4,12,21,5,https://rsssfbrasil.com/tablesfq/pe1919.htm
 1919,Fase única,,7,CS Peres,Peres,7,1,0,6,7,32,2,https://rsssfbrasil.com/tablesfq/pe1919.htm
 1919,Fase única,,8,Varzeano FC,Varzeano,7,0,0,7,8,33,0,https://rsssfbrasil.com/tablesfq/pe1919.htm
-1920,Primeira fase,,1,Sport Recife,Sport,13,11,0,2,37,13,22,https://rsssfbrasil.com/tablesfq/pe1920.htm
-1920,Primeira fase,,2,Santa Cruz,Santa Cruz,13,11,0,2,32,8,22,https://rsssfbrasil.com/tablesfq/pe1920.htm
-1920,Primeira fase,,3,Torre,Torre,13,8,2,3,24,17,18,https://rsssfbrasil.com/tablesfq/pe1920.htm
-1920,Primeira fase,,4,Flamengo (RE),Flamengo Recife,13,7,0,6,28,22,14,https://rsssfbrasil.com/tablesfq/pe1920.htm
-1920,Primeira fase,,5,Varzeano FC,Varzeano,13,3,1,9,6,31,7,https://rsssfbrasil.com/tablesfq/pe1920.htm
-1920,Primeira fase,,6,Náutico,Náutico,13,3,0,10,17,34,6,https://rsssfbrasil.com/tablesfq/pe1920.htm
-1920,Primeira fase,,7,CS Peres,Peres,13,2,1,10,6,30,5,https://rsssfbrasil.com/tablesfq/pe1920.htm
-1920,Primeira fase,,8,América-PE,América-PE,7,2,0,5,9,4,4,https://rsssfbrasil.com/tablesfq/pe1920.htm
-1921,Primeira fase,,1,América-PE,América-PE,13,8,3,2,27,16,19,https://rsssfbrasil.com/tablesfq/pe1921.htm
-1921,Primeira fase,,2,Santa Cruz,Santa Cruz,13,8,3,2,25,14,19,https://rsssfbrasil.com/tablesfq/pe1921.htm
-1921,Primeira fase,,3,Sport Recife,Sport,13,7,3,3,33,15,17,https://rsssfbrasil.com/tablesfq/pe1921.htm
-1921,Primeira fase,,4,Torre,Torre,13,8,1,4,26,20,17,https://rsssfbrasil.com/tablesfq/pe1921.htm
-1921,Primeira fase,,6,Flamengo (RE),Flamengo Recife,13,3,3,7,14,23,9,https://rsssfbrasil.com/tablesfq/pe1921.htm
-1921,Primeira fase,,7,CS Peres,Peres,13,2,1,10,4,28,5,https://rsssfbrasil.com/tablesfq/pe1921.htm
-1921,Primeira fase,,8,Varzeano FC,Varzeano,7,0,0,7,1,18,0,https://rsssfbrasil.com/tablesfq/pe1921.htm
+1920,Fase única,,1,Sport Recife,Sport,13,11,0,2,37,13,22,https://rsssfbrasil.com/tablesfq/pe1920.htm
+1920,Fase única,,2,Santa Cruz,Santa Cruz,13,11,0,2,32,8,22,https://rsssfbrasil.com/tablesfq/pe1920.htm
+1920,Fase única,,3,Torre,Torre,13,8,2,3,24,17,18,https://rsssfbrasil.com/tablesfq/pe1920.htm
+1920,Fase única,,4,Flamengo (RE),Flamengo Recife,13,7,0,6,28,22,14,https://rsssfbrasil.com/tablesfq/pe1920.htm
+1920,Fase única,,5,Varzeano FC,Varzeano,13,3,1,9,6,31,7,https://rsssfbrasil.com/tablesfq/pe1920.htm
+1920,Fase única,,6,Náutico,Náutico,13,3,0,10,17,34,6,https://rsssfbrasil.com/tablesfq/pe1920.htm
+1920,Fase única,,7,CS Peres,Peres,13,2,1,10,6,30,5,https://rsssfbrasil.com/tablesfq/pe1920.htm
+1920,Fase única,,8,América-PE,América-PE,7,2,0,5,9,4,4,https://rsssfbrasil.com/tablesfq/pe1920.htm
+1921,Fase única,,1,América-PE,América-PE,13,8,3,2,27,16,19,https://rsssfbrasil.com/tablesfq/pe1921.htm
+1921,Fase única,,2,Santa Cruz,Santa Cruz,13,8,3,2,25,14,19,https://rsssfbrasil.com/tablesfq/pe1921.htm
+1921,Fase única,,3,Sport Recife,Sport,13,7,3,3,33,15,17,https://rsssfbrasil.com/tablesfq/pe1921.htm
+1921,Fase única,,4,Torre,Torre,13,8,1,4,26,20,17,https://rsssfbrasil.com/tablesfq/pe1921.htm
+1921,Fase única,,6,Flamengo (RE),Flamengo Recife,13,3,3,7,14,23,9,https://rsssfbrasil.com/tablesfq/pe1921.htm
+1921,Fase única,,7,CS Peres,Peres,13,2,1,10,4,28,5,https://rsssfbrasil.com/tablesfq/pe1921.htm
+1921,Fase única,,8,Varzeano FC,Varzeano,7,0,0,7,1,18,0,https://rsssfbrasil.com/tablesfq/pe1921.htm
 1922,Fase única,,1,América-PE,América-PE,7,6,0,1,17,7,12,https://rsssfbrasil.com/tablesfq/pe1922.htm
 1922,Fase única,,3,Sport Recife,Sport,7,5,1,1,15,3,11,https://rsssfbrasil.com/tablesfq/pe1922.htm
 1922,Fase única,,2,Torre,Torre,7,4,1,2,12,4,9,https://rsssfbrasil.com/tablesfq/pe1922.htm
@@ -134,47 +134,47 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1931,Fase única,,9,Encruzilhada,Encruzilhada,10,4,1,5,33,35,9,https://rsssfbrasil.com/tablesfq/pe1931.htm
 1931,Fase única,,10,AA Arruda,AA Arruda,10,1,0,9,12,45,2,https://rsssfbrasil.com/tablesfq/pe1931.htm
 1931,Fase única,,11,Israelita,Israelita,10,0,0,10,11,68,0,https://rsssfbrasil.com/tablesfq/pe1931.htm
-1932,Primeira fase,Série Azul,1,Íris-PE,Íris-PE,8,6,0,2,23,13,12,https://rsssfbrasil.com/tablesfq/pe1932.htm
-1932,Primeira fase,Série Azul,2,Náutico,Náutico,8,5,1,2,27,18,11,https://rsssfbrasil.com/tablesfq/pe1932.htm
-1932,Primeira fase,Série Azul,3,Sport Recife,Sport,8,4,0,4,22,23,8,https://rsssfbrasil.com/tablesfq/pe1932.htm
-1932,Primeira fase,Série Azul,4,Torre,Torre,8,3,0,5,14,22,6,https://rsssfbrasil.com/tablesfq/pe1932.htm
-1932,Primeira fase,Série Azul,5,Encruzilhada,Encruzilhada,8,1,1,6,12,22,3,https://rsssfbrasil.com/tablesfq/pe1932.htm
-1932,Primeira fase,Série Branca,1,Santa Cruz,Santa Cruz,10,10,0,0,43,11,20,https://rsssfbrasil.com/tablesfq/pe1932.htm
-1932,Primeira fase,Série Branca,2,Flamengo (RE),Flamengo Recife,10,7,0,3,39,21,14,https://rsssfbrasil.com/tablesfq/pe1932.htm
-1932,Primeira fase,Série Branca,3,América-PE,América-PE,10,5,1,4,43,27,11,https://rsssfbrasil.com/tablesfq/pe1932.htm
-1932,Primeira fase,Série Branca,4,Great Western,Great Western,10,3,1,6,30,37,7,https://rsssfbrasil.com/tablesfq/pe1932.htm
-1932,Primeira fase,Série Branca,5,Fluminense (RE),Fluminense-PE,10,2,1,7,19,41,5,https://rsssfbrasil.com/tablesfq/pe1932.htm
-1932,Primeira fase,Série Branca,6,Israelita,Israelita,10,1,1,8,14,51,3,https://rsssfbrasil.com/tablesfq/pe1932.htm
-1933,Primeira fase,Série Azul,1,Santa Cruz,Santa Cruz,14,11,2,1,60,20,24,https://rsssfbrasil.com/tablesfq/pe1933.htm
-1933,Primeira fase,Série Azul,2,Sport Recife,Sport,14,11,1,2,62,29,23,https://rsssfbrasil.com/tablesfq/pe1933.htm
-1933,Primeira fase,Série Azul,3,Náutico,Náutico,14,11,1,2,54,23,23,https://rsssfbrasil.com/tablesfq/pe1933.htm
-1933,Primeira fase,Série Azul,4,Íris-PE,Íris-PE,14,4,3,7,38,29,11,https://rsssfbrasil.com/tablesfq/pe1933.htm
-1933,Primeira fase,Série Azul,5,Flamengo (RE),Flamengo Recife,14,4,1,9,28,50,9,https://rsssfbrasil.com/tablesfq/pe1933.htm
-1933,Primeira fase,Série Azul,6,Encruzilhada,Encruzilhada,14,4,1,9,22,61,9,https://rsssfbrasil.com/tablesfq/pe1933.htm
-1933,Primeira fase,Série Azul,7,América-PE,América-PE,14,3,3,8,29,45,9,https://rsssfbrasil.com/tablesfq/pe1933.htm
-1933,Primeira fase,Série Azul,8,Torre,Torre,14,2,0,12,17,53,4,https://rsssfbrasil.com/tablesfq/pe1933.htm
-1933,Primeira fase,Série Branca,1,Varzeano SC,Varzeano,10,8,1,1,23,7,17,https://rsssfbrasil.com/tablesfq/pe1933.htm
-1933,Primeira fase,Série Branca,2,Tuyuty,Tuyuty,10,6,2,2,30,12,14,https://rsssfbrasil.com/tablesfq/pe1933.htm
-1933,Primeira fase,Série Branca,3,Atheniense,Atheniense,10,6,2,2,23,11,14,https://rsssfbrasil.com/tablesfq/pe1933.htm
-1933,Primeira fase,Série Branca,4,Fluminense (RE),Fluminense-PE,10,3,0,7,13,35,6,https://rsssfbrasil.com/tablesfq/pe1933.htm
-1933,Primeira fase,Série Branca,5,Great Western,Great Western,9,1,2,6,13,23,4,https://rsssfbrasil.com/tablesfq/pe1933.htm
-1933,Primeira fase,Série Branca,6,Israelita,Israelita,9,0,3,6,7,21,3,https://rsssfbrasil.com/tablesfq/pe1933.htm
-1934,Primeira fase,,1,Náutico,Náutico,14,10,1,3,53,28,21,https://rsssfbrasil.com/tablesfq/pe1934.htm
-1934,Primeira fase,,2,Santa Cruz,Santa Cruz,14,10,1,3,40,18,21,https://rsssfbrasil.com/tablesfq/pe1934.htm
-1934,Primeira fase,,3,Sport Recife,Sport,14,8,3,3,37,37,19,https://rsssfbrasil.com/tablesfq/pe1934.htm
-1934,Primeira fase,,4,Flamengo (RE),Flamengo Recife,14,5,3,6,29,25,13,https://rsssfbrasil.com/tablesfq/pe1934.htm
-1934,Primeira fase,,5,Encruzilhada,Encruzilhada,14,4,4,6,28,41,12,https://rsssfbrasil.com/tablesfq/pe1934.htm
-1934,Primeira fase,,6,América-PE,América-PE,14,4,3,7,28,25,11,https://rsssfbrasil.com/tablesfq/pe1934.htm
-1934,Primeira fase,,7,Torre,Torre,14,4,0,10,19,48,8,https://rsssfbrasil.com/tablesfq/pe1934.htm
-1934,Primeira fase,,8,Íris-PE,Íris-PE,14,2,3,9,20,32,7,https://rsssfbrasil.com/tablesfq/pe1934.htm
-1935,Primeira fase,,1,Santa Cruz,Santa Cruz,14,10,2,2,37,19,22,https://rsssfbrasil.com/tablesfq/pe1935.htm
-1935,Primeira fase,,2,Tramways-PE,Tramways-PE,14,9,4,1,53,20,22,https://rsssfbrasil.com/tablesfq/pe1935.htm
-1935,Primeira fase,,3,Náutico,Náutico,14,9,1,4,79,34,19,https://rsssfbrasil.com/tablesfq/pe1935.htm
-1935,Primeira fase,,4,Sport Recife,Sport,14,8,2,4,46,35,18,https://rsssfbrasil.com/tablesfq/pe1935.htm
-1935,Primeira fase,,5,Torre,Torre,13,2,4,7,38,58,8,https://rsssfbrasil.com/tablesfq/pe1935.htm
-1935,Primeira fase,,6,Flamengo (RE),Flamengo Recife,12,2,3,7,29,43,7,https://rsssfbrasil.com/tablesfq/pe1935.htm
-1935,Primeira fase,,7,Encruzilhada,Encruzilhada,14,2,3,9,29,66,7,https://rsssfbrasil.com/tablesfq/pe1935.htm
-1935,Primeira fase,,8,América-PE,América-PE,13,2,1,10,33,69,5,https://rsssfbrasil.com/tablesfq/pe1935.htm
+1932,Fase única,Série Azul,1,Íris-PE,Íris-PE,8,6,0,2,23,13,12,https://rsssfbrasil.com/tablesfq/pe1932.htm
+1932,Fase única,Série Azul,2,Náutico,Náutico,8,5,1,2,27,18,11,https://rsssfbrasil.com/tablesfq/pe1932.htm
+1932,Fase única,Série Azul,3,Sport Recife,Sport,8,4,0,4,22,23,8,https://rsssfbrasil.com/tablesfq/pe1932.htm
+1932,Fase única,Série Azul,4,Torre,Torre,8,3,0,5,14,22,6,https://rsssfbrasil.com/tablesfq/pe1932.htm
+1932,Fase única,Série Azul,5,Encruzilhada,Encruzilhada,8,1,1,6,12,22,3,https://rsssfbrasil.com/tablesfq/pe1932.htm
+1932,Fase única,Série Branca,1,Santa Cruz,Santa Cruz,10,10,0,0,43,11,20,https://rsssfbrasil.com/tablesfq/pe1932.htm
+1932,Fase única,Série Branca,2,Flamengo (RE),Flamengo Recife,10,7,0,3,39,21,14,https://rsssfbrasil.com/tablesfq/pe1932.htm
+1932,Fase única,Série Branca,3,América-PE,América-PE,10,5,1,4,43,27,11,https://rsssfbrasil.com/tablesfq/pe1932.htm
+1932,Fase única,Série Branca,4,Great Western,Great Western,10,3,1,6,30,37,7,https://rsssfbrasil.com/tablesfq/pe1932.htm
+1932,Fase única,Série Branca,5,Fluminense (RE),Fluminense-PE,10,2,1,7,19,41,5,https://rsssfbrasil.com/tablesfq/pe1932.htm
+1932,Fase única,Série Branca,6,Israelita,Israelita,10,1,1,8,14,51,3,https://rsssfbrasil.com/tablesfq/pe1932.htm
+1933,Fase única,Série Azul,1,Santa Cruz,Santa Cruz,14,11,2,1,60,20,24,https://rsssfbrasil.com/tablesfq/pe1933.htm
+1933,Fase única,Série Azul,2,Sport Recife,Sport,14,11,1,2,62,29,23,https://rsssfbrasil.com/tablesfq/pe1933.htm
+1933,Fase única,Série Azul,3,Náutico,Náutico,14,11,1,2,54,23,23,https://rsssfbrasil.com/tablesfq/pe1933.htm
+1933,Fase única,Série Azul,4,Íris-PE,Íris-PE,14,4,3,7,38,29,11,https://rsssfbrasil.com/tablesfq/pe1933.htm
+1933,Fase única,Série Azul,5,Flamengo (RE),Flamengo Recife,14,4,1,9,28,50,9,https://rsssfbrasil.com/tablesfq/pe1933.htm
+1933,Fase única,Série Azul,6,Encruzilhada,Encruzilhada,14,4,1,9,22,61,9,https://rsssfbrasil.com/tablesfq/pe1933.htm
+1933,Fase única,Série Azul,7,América-PE,América-PE,14,3,3,8,29,45,9,https://rsssfbrasil.com/tablesfq/pe1933.htm
+1933,Fase única,Série Azul,8,Torre,Torre,14,2,0,12,17,53,4,https://rsssfbrasil.com/tablesfq/pe1933.htm
+1933,Fase única,Série Branca,1,Varzeano SC,Varzeano,10,8,1,1,23,7,17,https://rsssfbrasil.com/tablesfq/pe1933.htm
+1933,Fase única,Série Branca,2,Tuyuty,Tuyuty,10,6,2,2,30,12,14,https://rsssfbrasil.com/tablesfq/pe1933.htm
+1933,Fase única,Série Branca,3,Atheniense,Atheniense,10,6,2,2,23,11,14,https://rsssfbrasil.com/tablesfq/pe1933.htm
+1933,Fase única,Série Branca,4,Fluminense (RE),Fluminense-PE,10,3,0,7,13,35,6,https://rsssfbrasil.com/tablesfq/pe1933.htm
+1933,Fase única,Série Branca,5,Great Western,Great Western,9,1,2,6,13,23,4,https://rsssfbrasil.com/tablesfq/pe1933.htm
+1933,Fase única,Série Branca,6,Israelita,Israelita,9,0,3,6,7,21,3,https://rsssfbrasil.com/tablesfq/pe1933.htm
+1934,Fase única,,1,Náutico,Náutico,14,10,1,3,53,28,21,https://rsssfbrasil.com/tablesfq/pe1934.htm
+1934,Fase única,,2,Santa Cruz,Santa Cruz,14,10,1,3,40,18,21,https://rsssfbrasil.com/tablesfq/pe1934.htm
+1934,Fase única,,3,Sport Recife,Sport,14,8,3,3,37,37,19,https://rsssfbrasil.com/tablesfq/pe1934.htm
+1934,Fase única,,4,Flamengo (RE),Flamengo Recife,14,5,3,6,29,25,13,https://rsssfbrasil.com/tablesfq/pe1934.htm
+1934,Fase única,,5,Encruzilhada,Encruzilhada,14,4,4,6,28,41,12,https://rsssfbrasil.com/tablesfq/pe1934.htm
+1934,Fase única,,6,América-PE,América-PE,14,4,3,7,28,25,11,https://rsssfbrasil.com/tablesfq/pe1934.htm
+1934,Fase única,,7,Torre,Torre,14,4,0,10,19,48,8,https://rsssfbrasil.com/tablesfq/pe1934.htm
+1934,Fase única,,8,Íris-PE,Íris-PE,14,2,3,9,20,32,7,https://rsssfbrasil.com/tablesfq/pe1934.htm
+1935,Fase única,,1,Santa Cruz,Santa Cruz,14,10,2,2,37,19,22,https://rsssfbrasil.com/tablesfq/pe1935.htm
+1935,Fase única,,2,Tramways-PE,Tramways-PE,14,9,4,1,53,20,22,https://rsssfbrasil.com/tablesfq/pe1935.htm
+1935,Fase única,,3,Náutico,Náutico,14,9,1,4,79,34,19,https://rsssfbrasil.com/tablesfq/pe1935.htm
+1935,Fase única,,4,Sport Recife,Sport,14,8,2,4,46,35,18,https://rsssfbrasil.com/tablesfq/pe1935.htm
+1935,Fase única,,5,Torre,Torre,13,2,4,7,38,58,8,https://rsssfbrasil.com/tablesfq/pe1935.htm
+1935,Fase única,,6,Flamengo (RE),Flamengo Recife,12,2,3,7,29,43,7,https://rsssfbrasil.com/tablesfq/pe1935.htm
+1935,Fase única,,7,Encruzilhada,Encruzilhada,14,2,3,9,29,66,7,https://rsssfbrasil.com/tablesfq/pe1935.htm
+1935,Fase única,,8,América-PE,América-PE,13,2,1,10,33,69,5,https://rsssfbrasil.com/tablesfq/pe1935.htm
 1936,Fase única,,1,Tramways-PE,Tramways-PE,13,11,2,0,69,24,24,https://rsssfbrasil.com/tablesfq/pe1936.htm
 1936,Fase única,,2,Santa Cruz,Santa Cruz,12,8,1,3,56,25,17,https://rsssfbrasil.com/tablesfq/pe1936.htm
 1936,Fase única,,4,Náutico,Náutico,12,8,1,3,47,24,17,https://rsssfbrasil.com/tablesfq/pe1936.htm
@@ -996,7 +996,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1981,3º Turno - Final,,3,Santa Cruz,Santa Cruz,2,0,1,1,0,1,1,https://rsssfbrasil.com/tablesfq/pe1981.htm
 1983,1º Turno,Grupo A,1,Sport,Sport,5,4,1,0,15,1,9,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,1º Turno,Grupo A,2,Santa Cruz,Santa Cruz,5,4,1,0,15,2,9,https://rsssfbrasil.com/tablesfq/pe1983.htm
-1983,1º Turno,Grupo A,3,Paulistano,66985,5,3,0,2,8,6,6,https://rsssfbrasil.com/tablesfq/pe1983.htm
+1983,1º Turno,Grupo A,3,Paulistano,Paulistano-PE,5,3,0,2,8,6,6,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,1º Turno,Grupo A,4,América,América-PE,5,1,1,3,5,15,3,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,1º Turno,Grupo A,5,Santo Amaro,Santo Amaro-PE,5,0,2,3,2,13,2,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,1º Turno,Grupo A,6,Atlético Caruaru,Atlético Caruaru,5,0,1,4,2,10,1,https://rsssfbrasil.com/tablesfq/pe1983.htm
@@ -1011,7 +1011,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1983,1º Turno - Fase final,,4,Central,Central,3,0,0,3,3,11,0,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,1º Turno - Segunda fase,Grupo A,1,Náutico,Náutico,5,4,1,0,18,2,9,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,1º Turno - Segunda fase,Grupo A,2,Santa Cruz,Santa Cruz,5,4,1,0,15,1,9,https://rsssfbrasil.com/tablesfq/pe1983.htm
-1983,1º Turno - Segunda fase,Grupo A,3,Paulistano,66985,5,2,1,2,5,4,5,https://rsssfbrasil.com/tablesfq/pe1983.htm
+1983,1º Turno - Segunda fase,Grupo A,3,Paulistano,Paulistano-PE,5,2,1,2,5,4,5,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,1º Turno - Segunda fase,Grupo A,4,América,América-PE,5,1,2,2,5,10,4,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,1º Turno - Segunda fase,Grupo A,5,Íbis,Íbis,5,0,2,3,5,19,2,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,1º Turno - Segunda fase,Grupo A,6,Santo Amaro,Santo Amaro-PE,5,0,1,4,3,15,1,https://rsssfbrasil.com/tablesfq/pe1983.htm
@@ -1028,7 +1028,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1983,2º Turno,Grupo A,2,Náutico,Náutico,5,3,2,0,15,1,8,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,2º Turno,Grupo A,3,Sete de Setembro,Sete de Setembro-PE,5,1,2,2,7,8,4,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,2º Turno,Grupo A,4,Santo Amaro,Santo Amaro-PE,5,2,0,3,4,8,4,https://rsssfbrasil.com/tablesfq/pe1983.htm
-1983,2º Turno,Grupo A,5,Paulistano,66985,5,1,1,3,4,13,3,https://rsssfbrasil.com/tablesfq/pe1983.htm
+1983,2º Turno,Grupo A,5,Paulistano,Paulistano-PE,5,1,1,3,4,13,3,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,2º Turno,Grupo A,6,Íbis,Íbis,5,0,2,3,4,19,2,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,2º Turno,Grupo B,1,Sport,Sport,4,4,0,0,9,0,8,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,2º Turno,Grupo B,2,Central,Central,4,3,0,1,5,1,6,https://rsssfbrasil.com/tablesfq/pe1983.htm
@@ -1041,7 +1041,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1983,2º Turno - Fase final,,4,Central,Central,3,0,0,3,2,8,0,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,2º Turno - Segunda fase,Grupo A,1,Sport,Sport,4,4,0,0,19,1,8,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,2º Turno - Segunda fase,Grupo A,2,Central,Central,4,3,0,1,15,4,6,https://rsssfbrasil.com/tablesfq/pe1983.htm
-1983,2º Turno - Segunda fase,Grupo A,3,Paulistano,66985,4,1,1,2,4,9,3,https://rsssfbrasil.com/tablesfq/pe1983.htm
+1983,2º Turno - Segunda fase,Grupo A,3,Paulistano,Paulistano-PE,4,1,1,2,4,9,3,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,2º Turno - Segunda fase,Grupo A,4,Santo Amaro,Santo Amaro-PE,4,1,0,3,6,13,2,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,2º Turno - Segunda fase,Grupo A,5,Íbis,Íbis,4,0,1,3,2,19,1,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,2º Turno - Segunda fase,Grupo B,1,Santa Cruz,Santa Cruz,5,4,0,1,18,1,8,https://rsssfbrasil.com/tablesfq/pe1983.htm
@@ -1061,7 +1061,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1983,2º Turno,,5,América,América-PE,9,4,2,3,7,9,10,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,2º Turno,,6,Sete de Setembro,Sete de Setembro-PE,10,2,4,4,13,18,8,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,2º Turno,,7,Santo Amaro,Santo Amaro-PE,9,3,0,6,10,21,6,https://rsssfbrasil.com/tablesfq/pe1983.htm
-1983,2º Turno,,8,Paulistano,66985,9,2,2,5,8,22,6,https://rsssfbrasil.com/tablesfq/pe1983.htm
+1983,2º Turno,,8,Paulistano,Paulistano-PE,9,2,2,5,8,22,6,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,2º Turno,,9,Ferroviário,Ferroviário Recife,8,0,3,5,4,19,3,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,2º Turno,,10,Íbis,Íbis,9,0,3,6,6,38,3,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,2º Turno,,11,Atlético Caruaru,Atlético Caruaru,8,0,1,7,5,20,1,https://rsssfbrasil.com/tablesfq/pe1983.htm
@@ -1070,7 +1070,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1983,3º Turno,,3,Santa Cruz,Santa Cruz,7,5,1,1,18,5,11,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,3º Turno,,4,Central,Central,7,3,1,3,15,4,7,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,3º Turno,,5,América,América-PE,7,2,3,2,11,9,7,https://rsssfbrasil.com/tablesfq/pe1983.htm
-1983,3º Turno,,6,Paulistano,66985,7,1,2,4,5,18,4,https://rsssfbrasil.com/tablesfq/pe1983.htm
+1983,3º Turno,,6,Paulistano,Paulistano-PE,7,1,2,4,5,18,4,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,3º Turno,,7,Sete de Setembro,Sete de Setembro-PE,7,0,2,5,3,24,2,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,3º Turno,,8,Santo Amaro,Santo Amaro-PE,7,0,1,6,5,20,1,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,3º Turno - Fase final,,1,Santa Cruz,Santa Cruz,3,2,1,0,3,1,5,https://rsssfbrasil.com/tablesfq/pe1983.htm
@@ -1084,7 +1084,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1983,Fase final,,3,Sport,Sport,44,27,11,6,83,24,65,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,Fase final,,4,Central,Central,38,16,6,16,62,41,38,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,Fase final,,5,América,América-PE,26,8,8,10,29,44,24,https://rsssfbrasil.com/tablesfq/pe1983.htm
-1983,Fase final,,6,Paulistano,66985,26,8,5,13,26,50,21,https://rsssfbrasil.com/tablesfq/pe1983.htm
+1983,Fase final,,6,Paulistano,Paulistano-PE,26,8,5,13,26,50,21,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,Fase final,,7,Sete de Setembro,Sete de Setembro-PE,25,4,8,13,23,47,16,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,Fase final,,8,Santo Amaro,Santo Amaro-PE,26,3,4,19,20,69,10,https://rsssfbrasil.com/tablesfq/pe1983.htm
 1983,Fase final,,9,Ferroviário,Ferroviário Recife,16,2,4,10,8,40,8,https://rsssfbrasil.com/tablesfq/pe1983.htm
@@ -1096,7 +1096,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1984,Primeira fase,,4,Central,Central,10,6,2,2,23,3,14,https://rsssfbrasil.com/tablesfq/pe1984.htm
 1984,Primeira fase,,5,América,América-PE,10,4,3,3,9,8,11,https://rsssfbrasil.com/tablesfq/pe1984.htm
 1984,Primeira fase,,6,Ferroviário,Ferroviário Recife,10,4,1,5,13,23,9,https://rsssfbrasil.com/tablesfq/pe1984.htm
-1984,Primeira fase,,7,Paulistano,66985,10,2,4,4,11,18,8,https://rsssfbrasil.com/tablesfq/pe1984.htm
+1984,Primeira fase,,7,Paulistano,Paulistano-PE,10,2,4,4,11,18,8,https://rsssfbrasil.com/tablesfq/pe1984.htm
 1984,Primeira fase,,8,Atlético Caruaru,Atlético Caruaru,10,2,3,5,8,16,7,https://rsssfbrasil.com/tablesfq/pe1984.htm
 1984,Primeira fase,,9,Sete de Setembro,Sete de Setembro-PE,10,2,1,7,5,19,5,https://rsssfbrasil.com/tablesfq/pe1984.htm
 1984,Primeira fase,,10,Íbis,Íbis,10,1,1,8,6,30,3,https://rsssfbrasil.com/tablesfq/pe1984.htm
@@ -1107,7 +1107,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1985,1º Turno,Grupo A,4,Náutico,Náutico,5,2,1,2,6,3,5,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,1º Turno,Grupo A,5,Sete de Setembro,Sete de Setembro-PE,5,2,0,3,2,5,4,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,1º Turno,Grupo A,6,América,América-PE,5,0,0,5,0,18,0,https://rsssfbrasil.com/tablesfq/pe1985.htm
-1985,1º Turno - Desempate,Grupo B,1,Paulistano,66985,4,4,0,0,15,3,8,https://rsssfbrasil.com/tablesfq/pe1985.htm
+1985,1º Turno - Desempate,Grupo B,1,Paulistano,Paulistano-PE,4,4,0,0,15,3,8,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,1º Turno - Desempate,Grupo B,2,Íbis,Íbis,4,2,1,1,2,4,5,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,1º Turno - Desempate,Grupo B,3,Atlético Caruaru,Atlético Caruaru,4,1,1,2,6,4,3,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,1º Turno - Desempate,Grupo B,4,Ferroviário,Ferroviário Recife,4,0,2,2,3,5,2,https://rsssfbrasil.com/tablesfq/pe1985.htm
@@ -1117,7 +1117,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1985,1º Turno - Segunda fase,Grupo A,3,Santa Cruz,Santa Cruz,5,2,1,2,7,6,5,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,1º Turno - Segunda fase,Grupo A,4,Central,Central,5,1,2,2,6,7,4,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,1º Turno - Segunda fase,Grupo A,5,Sete de Setembro,Sete de Setembro-PE,5,2,0,3,3,11,4,https://rsssfbrasil.com/tablesfq/pe1985.htm
-1985,1º Turno - Segunda fase,Grupo A,6,Paulistano,66985,5,0,0,5,7,15,0,https://rsssfbrasil.com/tablesfq/pe1985.htm
+1985,1º Turno - Segunda fase,Grupo A,6,Paulistano,Paulistano-PE,5,0,0,5,7,15,0,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,1º Turno - Segunda fase,Grupo B,1,Atlético Caruaru,Atlético Caruaru,4,4,0,0,10,1,8,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,1º Turno - Segunda fase,Grupo B,2,Ferroviário,Ferroviário Recife,4,3,0,1,8,1,6,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,1º Turno - Segunda fase,Grupo B,3,América,América-PE,4,2,0,2,6,7,4,https://rsssfbrasil.com/tablesfq/pe1985.htm
@@ -1129,7 +1129,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1985,2º Turno,Grupo A,4,Sete de Setembro,Sete de Setembro-PE,5,2,1,2,3,3,5,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,2º Turno,Grupo A,5,Atlético Caruaru,Atlético Caruaru,5,1,0,4,2,10,2,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,2º Turno,Grupo A,6,Náutico,Náutico,5,0,0,5,2,8,0,https://rsssfbrasil.com/tablesfq/pe1985.htm
-1985,2º Turno,Grupo B,1,Paulistano,66985,4,3,1,0,9,2,7,https://rsssfbrasil.com/tablesfq/pe1985.htm
+1985,2º Turno,Grupo B,1,Paulistano,Paulistano-PE,4,3,1,0,9,2,7,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,2º Turno,Grupo B,2,Ferroviário,Ferroviário Recife,4,3,1,0,9,3,7,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,2º Turno,Grupo B,3,América,América-PE,4,2,0,2,9,5,4,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,2º Turno,Grupo B,4,Santo Amaro,Santo Amaro-PE,4,0,1,3,1,8,1,https://rsssfbrasil.com/tablesfq/pe1985.htm
@@ -1139,7 +1139,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1985,2º Turno - Segunda fase,Grupo A,3,Central,Central,5,2,1,2,7,6,5,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,2º Turno - Segunda fase,Grupo A,4,Sete de Setembro,Sete de Setembro-PE,5,1,2,2,3,7,4,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,2º Turno - Segunda fase,Grupo A,5,Atlético Caruaru,Atlético Caruaru,5,0,3,2,1,4,3,https://rsssfbrasil.com/tablesfq/pe1985.htm
-1985,2º Turno - Segunda fase,Grupo A,6,Paulistano,66985,5,0,1,4,2,9,1,https://rsssfbrasil.com/tablesfq/pe1985.htm
+1985,2º Turno - Segunda fase,Grupo A,6,Paulistano,Paulistano-PE,5,0,1,4,2,9,1,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,2º Turno - Segunda fase,Grupo B,1,Náutico,Náutico,4,4,0,0,10,1,8,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,2º Turno - Segunda fase,Grupo B,2,Ferroviário,Ferroviário Recife,4,2,1,1,3,1,5,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,2º Turno - Segunda fase,Grupo B,3,América,América-PE,4,2,1,1,7,6,5,https://rsssfbrasil.com/tablesfq/pe1985.htm
@@ -1151,7 +1151,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1985,3º Turno,Grupo A,4,Santa Cruz,Santa Cruz,5,2,1,2,7,5,5,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,3º Turno,Grupo A,5,Atlético Caruaru,Atlético Caruaru,5,1,0,4,5,10,2,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,3º Turno,Grupo A,6,Sete de Setembro,Sete de Setembro-PE,5,0,0,5,1,21,0,https://rsssfbrasil.com/tablesfq/pe1985.htm
-1985,3º Turno,Grupo B,1,Paulistano,66985,4,4,0,0,8,0,8,https://rsssfbrasil.com/tablesfq/pe1985.htm
+1985,3º Turno,Grupo B,1,Paulistano,Paulistano-PE,4,4,0,0,8,0,8,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,3º Turno,Grupo B,2,América,América-PE,4,3,0,1,14,4,6,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,3º Turno,Grupo B,3,Íbis,Íbis,4,1,1,2,5,7,3,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,3º Turno,Grupo B,4,Ferroviário,Ferroviário Recife,4,1,0,3,6,12,2,https://rsssfbrasil.com/tablesfq/pe1985.htm
@@ -1160,7 +1160,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1985,3º Turno - Segunda fase,Grupo A,2,Santa Cruz,Santa Cruz,5,3,1,1,8,5,7,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,3º Turno - Segunda fase,Grupo A,3,Central,Central,5,2,2,1,2,1,6,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,3º Turno - Segunda fase,Grupo A,4,Náutico,Náutico,5,2,1,2,10,7,5,https://rsssfbrasil.com/tablesfq/pe1985.htm
-1985,3º Turno - Segunda fase,Grupo A,5,Paulistano,66985,5,1,2,2,7,11,4,https://rsssfbrasil.com/tablesfq/pe1985.htm
+1985,3º Turno - Segunda fase,Grupo A,5,Paulistano,Paulistano-PE,5,1,2,2,7,11,4,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,3º Turno - Segunda fase,Grupo A,6,Atlético Caruaru,Atlético Caruaru,5,0,0,5,2,9,0,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,3º Turno - Segunda fase,Grupo B,1,Sete de Setembro,Sete de Setembro-PE,4,4,0,0,13,6,8,https://rsssfbrasil.com/tablesfq/pe1985.htm
 1985,3º Turno - Segunda fase,Grupo B,2,Ferroviário,Ferroviário Recife,4,2,1,1,9,8,5,https://rsssfbrasil.com/tablesfq/pe1985.htm
@@ -1172,13 +1172,13 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1986,1º Turno,Grupo A,3,Central,Central,5,2,2,1,5,4,6,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,1º Turno,Grupo A,4,Santa Cruz,Santa Cruz,5,2,1,2,7,4,5,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,1º Turno,Grupo A,5,Sete de Setembro,Sete de Setembro-PE,5,1,0,4,3,7,2,https://rsssfbrasil.com/tablesfq/pe1986.htm
-1986,1º Turno,Grupo A,6,Paulistano,66985,5,0,1,4,2,9,1,https://rsssfbrasil.com/tablesfq/pe1986.htm
+1986,1º Turno,Grupo A,6,Paulistano,Paulistano-PE,5,0,1,4,2,9,1,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,1º Turno,Grupo A,1,Sport,Sport,5,5,0,0,9,3,10,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,1º Turno,Grupo A,2,Náutico,Náutico,5,2,2,1,8,7,6,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,1º Turno,Grupo A,3,Central,Central,5,2,2,1,5,4,6,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,1º Turno,Grupo A,4,Santa Cruz,Santa Cruz,5,2,1,2,7,4,5,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,1º Turno,Grupo A,5,Sete de Setembro,Sete de Setembro-PE,5,1,0,4,3,7,2,https://rsssfbrasil.com/tablesfq/pe1986.htm
-1986,1º Turno,Grupo A,6,Paulistano,66985,5,0,1,4,2,9,1,https://rsssfbrasil.com/tablesfq/pe1986.htm
+1986,1º Turno,Grupo A,6,Paulistano,Paulistano-PE,5,0,1,4,2,9,1,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,1º Turno,Grupo B,1,América,América-PE,4,3,1,0,10,0,7,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,1º Turno,Grupo B,2,Atlético Caruaru,Atlético Caruaru,4,3,0,1,10,2,6,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,1º Turno,Grupo B,3,Íbis,Íbis,4,2,0,2,7,15,4,https://rsssfbrasil.com/tablesfq/pe1986.htm
@@ -1202,12 +1202,12 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1986,1º Turno - Segunda fase,Grupo A,5,Sete de Setembro,Sete de Setembro-PE,5,1,0,4,4,12,2,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,1º Turno - Segunda fase,Grupo A,6,América,América-PE,5,0,0,5,1,19,0,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,1º Turno - Segunda fase,Grupo B,1,Atlético Caruaru,Atlético Caruaru,4,3,1,0,12,1,7,https://rsssfbrasil.com/tablesfq/pe1986.htm
-1986,1º Turno - Segunda fase,Grupo B,2,Paulistano,66985,4,2,1,1,8,2,5,https://rsssfbrasil.com/tablesfq/pe1986.htm
+1986,1º Turno - Segunda fase,Grupo B,2,Paulistano,Paulistano-PE,4,2,1,1,8,2,5,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,1º Turno - Segunda fase,Grupo B,3,Ferroviário,Ferroviário Recife,4,1,2,1,3,5,4,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,1º Turno - Segunda fase,Grupo B,4,Íbis,Íbis,4,1,1,2,3,11,3,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,1º Turno - Segunda fase,Grupo B,5,Santo Amaro,Santo Amaro-PE,4,0,1,3,3,10,1,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,1º Turno - Segunda fase,Grupo B,1,Atlético Caruaru,Atlético Caruaru,4,3,1,0,12,1,7,https://rsssfbrasil.com/tablesfq/pe1986.htm
-1986,1º Turno - Segunda fase,Grupo B,2,Paulistano,66985,4,2,1,1,8,2,5,https://rsssfbrasil.com/tablesfq/pe1986.htm
+1986,1º Turno - Segunda fase,Grupo B,2,Paulistano,Paulistano-PE,4,2,1,1,8,2,5,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,1º Turno - Segunda fase,Grupo B,3,Ferroviário,Ferroviário Recife,4,1,2,1,3,5,4,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,1º Turno - Segunda fase,Grupo B,4,Íbis,Íbis,4,1,1,2,3,11,3,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,1º Turno - Segunda fase,Grupo B,5,Santo Amaro,Santo Amaro-PE,4,0,1,3,3,10,1,https://rsssfbrasil.com/tablesfq/pe1986.htm
@@ -1223,12 +1223,12 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1986,2º Turno,Grupo A,4,Náutico,Náutico,5,2,0,3,13,10,4,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,2º Turno,Grupo A,5,Sete de Setembro,Sete de Setembro-PE,5,0,1,4,2,9,1,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,2º Turno,Grupo A,6,Atlético Caruaru,Atlético Caruaru,5,0,1,4,0,12,1,https://rsssfbrasil.com/tablesfq/pe1986.htm
-1986,2º Turno,Grupo B,1,Paulistano,66985,3,3,0,0,8,1,6,https://rsssfbrasil.com/tablesfq/pe1986.htm
+1986,2º Turno,Grupo B,1,Paulistano,Paulistano-PE,3,3,0,0,8,1,6,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,2º Turno,Grupo B,2,América,América-PE,4,2,1,1,8,7,5,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,2º Turno,Grupo B,3,Ferroviário,Ferroviário Recife,4,1,1,2,8,7,3,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,2º Turno,Grupo B,4,Íbis,Íbis,3,1,0,2,5,7,2,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,2º Turno,Grupo B,5,Santo Amaro,Santo Amaro-PE,4,1,0,3,5,12,2,https://rsssfbrasil.com/tablesfq/pe1986.htm
-1986,2º Turno,Grupo B,1,Paulistano,66985,3,3,0,0,8,1,6,https://rsssfbrasil.com/tablesfq/pe1986.htm
+1986,2º Turno,Grupo B,1,Paulistano,Paulistano-PE,3,3,0,0,8,1,6,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,2º Turno,Grupo B,2,América,América-PE,4,2,1,1,8,7,5,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,2º Turno,Grupo B,3,Ferroviário,Ferroviário Recife,4,1,1,2,8,7,3,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,2º Turno,Grupo B,4,Íbis,Íbis,3,1,0,2,5,7,2,https://rsssfbrasil.com/tablesfq/pe1986.htm
@@ -1237,13 +1237,13 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1986,2º Turno - Segunda fase,,2,Central,Central,5,3,2,0,4,1,8,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,2º Turno - Segunda fase,,3,Náutico,Náutico,5,3,0,2,9,6,6,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,2º Turno - Segunda fase,,4,Santa Cruz,Santa Cruz,5,2,1,2,6,7,5,https://rsssfbrasil.com/tablesfq/pe1986.htm
-1986,2º Turno - Segunda fase,Grupo A,5,Paulistano,66985,5,0,1,4,4,11,1,https://rsssfbrasil.com/tablesfq/pe1986.htm
+1986,2º Turno - Segunda fase,Grupo A,5,Paulistano,Paulistano-PE,5,0,1,4,4,11,1,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,2º Turno - Segunda fase,Grupo A,6,Sete de Setembro,Sete de Setembro-PE,5,0,1,4,1,10,1,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,2º Turno - Segunda fase,,1,Sport,Sport,5,4,1,0,13,2,9,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,2º Turno - Segunda fase,,2,Central,Central,5,3,2,0,4,1,8,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,2º Turno - Segunda fase,,3,Náutico,Náutico,5,3,0,2,9,6,6,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,2º Turno - Segunda fase,,4,Santa Cruz,Santa Cruz,5,2,1,2,6,7,5,https://rsssfbrasil.com/tablesfq/pe1986.htm
-1986,2º Turno - Segunda fase,Grupo A,5,Paulistano,66985,5,0,1,4,4,11,1,https://rsssfbrasil.com/tablesfq/pe1986.htm
+1986,2º Turno - Segunda fase,Grupo A,5,Paulistano,Paulistano-PE,5,0,1,4,4,11,1,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,2º Turno - Segunda fase,Grupo A,6,Sete de Setembro,Sete de Setembro-PE,5,0,1,4,1,10,1,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,2º Turno - Segunda fase,,1,Atlético Caruaru,Atlético Caruaru,4,3,1,0,11,0,7,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,2º Turno - Segunda fase,,2,América,América-PE,4,2,2,0,5,2,6,https://rsssfbrasil.com/tablesfq/pe1986.htm
@@ -1265,13 +1265,13 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1986,Fase final,,5,Atlético Caruaru,Atlético Caruaru,17,9,3,5,33,15,21,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,Fase final,,6,América,América-PE,17,7,4,6,24,28,18,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,Fase final,,7,Ferroviário,Ferroviário Recife,16,4,5,7,25,31,13,https://rsssfbrasil.com/tablesfq/pe1986.htm
-1986,Fase final,,8,Paulistano,66985,17,5,3,9,22,23,13,https://rsssfbrasil.com/tablesfq/pe1986.htm
+1986,Fase final,,8,Paulistano,Paulistano-PE,17,5,3,9,22,23,13,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,Fase final,,9,Íbis,Íbis,15,4,1,10,19,49,9,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,Fase final,,10,Santo Amaro,Santo Amaro-PE,16,2,3,11,15,36,7,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1986,Fase final,,11,Sete de Setembro,Sete de Setembro-PE,20,2,2,16,10,38,4,https://rsssfbrasil.com/tablesfq/pe1986.htm
 1987,1º Turno,,1,Santa Cruz,Santa Cruz,6,4,2,0,11,1,10,https://rsssfbrasil.com/tablesfq/pe1987.htm
 1987,1º Turno,,2,Sport,Sport,6,4,1,1,10,5,9,https://rsssfbrasil.com/tablesfq/pe1987.htm
-1987,1º Turno,,3,Paulistano,66985,6,4,1,1,9,5,9,https://rsssfbrasil.com/tablesfq/pe1987.htm
+1987,1º Turno,,3,Paulistano,Paulistano-PE,6,4,1,1,9,5,9,https://rsssfbrasil.com/tablesfq/pe1987.htm
 1987,1º Turno,,4,Náutico,Náutico,6,2,2,2,6,6,6,https://rsssfbrasil.com/tablesfq/pe1987.htm
 1987,1º Turno,,5,Central,Central,6,1,2,3,5,8,4,https://rsssfbrasil.com/tablesfq/pe1987.htm
 1987,1º Turno,,6,Atlético,Atlético Caruaru,6,1,1,4,11,15,3,https://rsssfbrasil.com/tablesfq/pe1987.htm
@@ -1280,7 +1280,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1987,1º Turno - Segunda fase,,2,Central,Central,6,4,1,1,4,4,9,https://rsssfbrasil.com/tablesfq/pe1987.htm
 1987,1º Turno - Segunda fase,,4,Sport,Sport,6,2,3,1,8,4,7,https://rsssfbrasil.com/tablesfq/pe1987.htm
 1987,1º Turno - Segunda fase,,5,Atlético,Atlético Caruaru,6,2,2,2,4,7,6,https://rsssfbrasil.com/tablesfq/pe1987.htm
-1987,1º Turno - Segunda fase,,6,Paulistano,66985,6,1,4,1,2,3,6,https://rsssfbrasil.com/tablesfq/pe1987.htm
+1987,1º Turno - Segunda fase,,6,Paulistano,Paulistano-PE,6,1,4,1,2,3,6,https://rsssfbrasil.com/tablesfq/pe1987.htm
 1987,1º Turno - Segunda fase,Grupo B,1,Santo Amaro,Santo Amaro-PE,6,3,3,0,9,1,9,https://rsssfbrasil.com/tablesfq/pe1987.htm
 1987,1º Turno - Segunda fase,Grupo B,2,Sete de Setembro,Sete de Setembro-PE,6,3,2,1,5,2,8,https://rsssfbrasil.com/tablesfq/pe1987.htm
 1987,1º Turno - Segunda fase,Grupo B,3,Ferroviário,Ferroviário Recife,6,2,2,2,6,5,6,https://rsssfbrasil.com/tablesfq/pe1987.htm
@@ -1289,7 +1289,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1987,2º Turno,,2,Náutico,Náutico,6,4,1,1,8,4,9,https://rsssfbrasil.com/tablesfq/pe1987.htm
 1987,2º Turno,,3,Central,Central,6,3,1,2,8,7,7,https://rsssfbrasil.com/tablesfq/pe1987.htm
 1987,2º Turno,,4,Santa Cruz,Santa Cruz,6,2,2,2,9,6,6,https://rsssfbrasil.com/tablesfq/pe1987.htm
-1987,2º Turno,,5,Paulistano,66985,6,2,2,2,6,7,6,https://rsssfbrasil.com/tablesfq/pe1987.htm
+1987,2º Turno,,5,Paulistano,Paulistano-PE,6,2,2,2,6,7,6,https://rsssfbrasil.com/tablesfq/pe1987.htm
 1987,2º Turno,,6,Atlético,Atlético Caruaru,6,0,2,4,2,8,2,https://rsssfbrasil.com/tablesfq/pe1987.htm
 1987,2º Turno,,7,Santo Amaro,Santo Amaro-PE,6,0,2,4,3,11,2,https://rsssfbrasil.com/tablesfq/pe1987.htm
 1987,2º Turno,Grupo B,1,América,América-PE,3,2,1,0,10,3,5,https://rsssfbrasil.com/tablesfq/pe1987.htm
@@ -1301,12 +1301,12 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1988,1º Turno,,3,Náutico,Náutico,5,3,0,2,7,5,6,https://rsssfbrasil.com/tablesfq/pe1988.htm
 1988,1º Turno,,4,Santo Amaro,Santo Amaro-PE,5,2,1,2,4,9,5,https://rsssfbrasil.com/tablesfq/pe1988.htm
 1988,1º Turno,,5,Central,Central,5,1,1,3,9,8,3,https://rsssfbrasil.com/tablesfq/pe1988.htm
-1988,1º Turno,,6,Paulistano,66985,5,0,1,4,1,9,1,https://rsssfbrasil.com/tablesfq/pe1988.htm
+1988,1º Turno,,6,Paulistano,Paulistano-PE,5,0,1,4,1,9,1,https://rsssfbrasil.com/tablesfq/pe1988.htm
 1988,1º Turno - Segunda fase,,1,Náutico,Náutico,5,4,1,0,12,3,9,https://rsssfbrasil.com/tablesfq/pe1988.htm
 1988,1º Turno - Segunda fase,,2,Santa Cruz,Santa Cruz,5,4,0,1,11,3,8,https://rsssfbrasil.com/tablesfq/pe1988.htm
 1988,1º Turno - Segunda fase,,3,Sport,Sport,5,3,1,1,7,4,7,https://rsssfbrasil.com/tablesfq/pe1988.htm
 1988,1º Turno - Segunda fase,,4,Central,Central,5,2,0,3,8,7,4,https://rsssfbrasil.com/tablesfq/pe1988.htm
-1988,1º Turno - Segunda fase,,5,Paulistano,66985,5,1,0,4,3,11,2,https://rsssfbrasil.com/tablesfq/pe1988.htm
+1988,1º Turno - Segunda fase,,5,Paulistano,Paulistano-PE,5,1,0,4,3,11,2,https://rsssfbrasil.com/tablesfq/pe1988.htm
 1988,1º Turno - Segunda fase,,6,Santo Amaro,Santo Amaro-PE,5,0,0,5,0,13,0,https://rsssfbrasil.com/tablesfq/pe1988.htm
 1988,1º Turno - Final,Grupo B,1,América,América-PE,6,5,0,1,14,1,10,https://rsssfbrasil.com/tablesfq/pe1988.htm
 1988,1º Turno - Final,Grupo B,2,Sete de Setembro,Sete de Setembro-PE,6,1,3,2,3,6,5,https://rsssfbrasil.com/tablesfq/pe1988.htm
@@ -1318,14 +1318,14 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1988,2º Turno,,4,Central,Central,14,5,3,6,20,17,13,https://rsssfbrasil.com/tablesfq/pe1988.htm
 1988,2º Turno,,5,América,América-PE,14,3,6,5,15,18,12,https://rsssfbrasil.com/tablesfq/pe1988.htm
 1988,2º Turno,,6,Sete de Setembro,Sete de Setembro-PE,14,3,2,9,10,29,8,https://rsssfbrasil.com/tablesfq/pe1988.htm
-1988,2º Turno,,7,Paulistano,66985,14,0,7,7,5,16,7,https://rsssfbrasil.com/tablesfq/pe1988.htm
+1988,2º Turno,,7,Paulistano,Paulistano-PE,14,0,7,7,5,16,7,https://rsssfbrasil.com/tablesfq/pe1988.htm
 1988,2º Turno,,8,Santo Amaro,Santo Amaro-PE,14,1,3,10,6,35,5,https://rsssfbrasil.com/tablesfq/pe1988.htm
 1989,1º Turno,,1,Náutico,Náutico,7,5,1,1,11,4,11,https://rsssfbrasil.com/tablesfq/pe1989.htm
 1989,1º Turno,,1,Santa Cruz,Santa Cruz,7,5,1,1,12,6,11,https://rsssfbrasil.com/tablesfq/pe1989.htm
 1989,1º Turno,,3,Sport,Sport,7,3,4,0,7,3,10,https://rsssfbrasil.com/tablesfq/pe1989.htm
 1989,1º Turno,,4,Central,Central,7,4,1,2,7,2,9,https://rsssfbrasil.com/tablesfq/pe1989.htm
 1989,1º Turno,,5,Sete de Setembro,Sete de Setembro-PE,7,2,2,3,3,5,6,https://rsssfbrasil.com/tablesfq/pe1989.htm
-1989,1º Turno,,6,Paulistano,66985,7,1,3,3,4,7,5,https://rsssfbrasil.com/tablesfq/pe1989.htm
+1989,1º Turno,,6,Paulistano,Paulistano-PE,7,1,3,3,4,7,5,https://rsssfbrasil.com/tablesfq/pe1989.htm
 1989,1º Turno,,7,América,América-PE,7,1,2,4,4,10,4,https://rsssfbrasil.com/tablesfq/pe1989.htm
 1989,1º Turno,,8,Santo Amaro,Santo Amaro-PE,7,0,0,7,1,12,0,https://rsssfbrasil.com/tablesfq/pe1989.htm
 1989,1º Turno - Segunda fase,,1,Náutico,Náutico,7,5,2,0,22,4,12,https://rsssfbrasil.com/tablesfq/pe1989.htm
@@ -1334,7 +1334,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1989,1º Turno - Segunda fase,,4,Central,Central,7,2,2,3,7,8,6,https://rsssfbrasil.com/tablesfq/pe1989.htm
 1989,1º Turno - Segunda fase,,5,América,América-PE,7,2,1,4,12,16,5,https://rsssfbrasil.com/tablesfq/pe1989.htm
 1989,1º Turno - Segunda fase,,6,Santo Amaro,Santo Amaro-PE,7,2,1,4,5,16,5,https://rsssfbrasil.com/tablesfq/pe1989.htm
-1989,1º Turno - Segunda fase,,7,Paulistano,66985,7,1,2,4,10,19,4,https://rsssfbrasil.com/tablesfq/pe1989.htm
+1989,1º Turno - Segunda fase,,7,Paulistano,Paulistano-PE,7,1,2,4,10,19,4,https://rsssfbrasil.com/tablesfq/pe1989.htm
 1989,1º Turno - Segunda fase,,8,Sete de Setembro,Sete de Setembro-PE,7,0,1,6,3,16,1,https://rsssfbrasil.com/tablesfq/pe1989.htm
 1989,1º Turno - Final,Grupo B,1,Estudantes,Estudantes,6,6,0,0,13,2,12,https://rsssfbrasil.com/tablesfq/pe1989.htm
 1989,1º Turno - Final,Grupo B,2,Ferroviário,Ferroviário Recife,6,3,0,3,10,6,6,https://rsssfbrasil.com/tablesfq/pe1989.htm
@@ -1347,7 +1347,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1989,2º Turno,Grupo A,5,Estudantes,Estudantes,14,2,5,7,11,17,9,https://rsssfbrasil.com/tablesfq/pe1989.htm
 1989,2º Turno,Grupo A,6,América,América-PE,14,2,5,7,13,28,9,https://rsssfbrasil.com/tablesfq/pe1989.htm
 1989,2º Turno,Grupo A,7,Sete de Setembro,Sete de Setembro-PE,14,3,0,11,4,33,6,https://rsssfbrasil.com/tablesfq/pe1989.htm
-1989,2º Turno,Grupo A,8,Paulistano,66985,14,0,3,11,4,40,3,https://rsssfbrasil.com/tablesfq/pe1989.htm
+1989,2º Turno,Grupo A,8,Paulistano,Paulistano-PE,14,0,3,11,4,40,3,https://rsssfbrasil.com/tablesfq/pe1989.htm
 1989,2º Turno - Desempate,Grupo B,1,Santo Amaro,Santo Amaro-PE,6,3,3,0,13,7,9,https://rsssfbrasil.com/tablesfq/pe1989.htm
 1989,2º Turno - Desempate,Grupo B,2,Ferroviário,Ferroviário Recife,6,1,5,0,12,8,7,https://rsssfbrasil.com/tablesfq/pe1989.htm
 1989,2º Turno - Desempate,Grupo B,3,Atlético,Atlético Caruaru,6,2,2,2,10,12,6,https://rsssfbrasil.com/tablesfq/pe1989.htm
@@ -1360,14 +1360,14 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1990,Primeira fase,,6,Santo Amaro,Santo Amaro-PE,7,1,2,4,4,11,4,https://rsssfbrasil.com/tablesfq/pe1990.htm
 1990,Primeira fase,,7,Sete de Setembro,Sete de Setembro-PE,7,1,1,5,5,18,3,https://rsssfbrasil.com/tablesfq/pe1990.htm
 1990,Primeira fase,,8,América,América-PE,7,0,0,7,2,17,0,https://rsssfbrasil.com/tablesfq/pe1990.htm
-1990,Primeira fase,Grupo B,1,Paulistano,66985,3,2,1,0,4,2,5,https://rsssfbrasil.com/tablesfq/pe1990.htm
+1990,Primeira fase,Grupo B,1,Paulistano,Paulistano-PE,3,2,1,0,4,2,5,https://rsssfbrasil.com/tablesfq/pe1990.htm
 1990,Primeira fase,Grupo B,2,Atlético,Atlético Caruaru,3,1,1,1,3,3,3,https://rsssfbrasil.com/tablesfq/pe1990.htm
 1990,Primeira fase,Grupo B,3,Ferroviário,Ferroviário Recife,3,1,0,2,4,4,2,https://rsssfbrasil.com/tablesfq/pe1990.htm
 1990,Primeira fase,Grupo B,4,Íbis,Íbis,3,1,0,2,3,5,2,https://rsssfbrasil.com/tablesfq/pe1990.htm
 1990,Segunda fase,Grupo A,1,Santa Cruz,Santa Cruz,7,7,0,0,16,1,14,https://rsssfbrasil.com/tablesfq/pe1990.htm
 1990,Segunda fase,Grupo A,2,Náutico,Náutico,7,5,1,1,12,2,11,https://rsssfbrasil.com/tablesfq/pe1990.htm
 1990,Segunda fase,Grupo A,3,Sport,Sport,7,4,2,1,21,5,10,https://rsssfbrasil.com/tablesfq/pe1990.htm
-1990,Segunda fase,Grupo A,4,Paulistano,66985,7,2,2,3,6,10,6,https://rsssfbrasil.com/tablesfq/pe1990.htm
+1990,Segunda fase,Grupo A,4,Paulistano,Paulistano-PE,7,2,2,3,6,10,6,https://rsssfbrasil.com/tablesfq/pe1990.htm
 1990,Segunda fase,Grupo A,5,Estudantes,Estudantes,7,1,2,4,2,12,4,https://rsssfbrasil.com/tablesfq/pe1990.htm
 1990,Segunda fase,Grupo A,6,Santo Amaro,Santo Amaro-PE,7,1,2,4,1,11,4,https://rsssfbrasil.com/tablesfq/pe1990.htm
 1990,Segunda fase,Grupo A,7,Sete de Setembro,Sete de Setembro-PE,7,1,2,4,7,18,4,https://rsssfbrasil.com/tablesfq/pe1990.htm
@@ -1380,7 +1380,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1994,1º Turno,,2,Sport,Sport,7,6,1,0,16,1,13,https://rsssfbrasil.com/tablesfq/pe1994.htm
 1994,1º Turno,,3,Náutico,Náutico,7,4,0,3,18,7,8,https://rsssfbrasil.com/tablesfq/pe1994.htm
 1994,1º Turno,,4,Central,Central,7,4,0,3,6,5,8,https://rsssfbrasil.com/tablesfq/pe1994.htm
-1994,1º Turno,,5,Vitória,16927,7,1,2,4,4,13,4,https://rsssfbrasil.com/tablesfq/pe1994.htm
+1994,1º Turno,,5,Vitória,Vitória-PE,7,1,2,4,4,13,4,https://rsssfbrasil.com/tablesfq/pe1994.htm
 1994,1º Turno,,6,América,América-PE,7,1,2,4,3,13,4,https://rsssfbrasil.com/tablesfq/pe1994.htm
 1994,1º Turno,,7,Estudantes,Estudantes,7,1,1,5,3,13,3,https://rsssfbrasil.com/tablesfq/pe1994.htm
 1994,1º Turno,,8,Destilaria,Destilaria,7,1,1,5,2,19,3,https://rsssfbrasil.com/tablesfq/pe1994.htm
@@ -1388,7 +1388,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1994,1º Turno - Segunda fase,,2,Santa Cruz,Santa Cruz,10,5,2,3,16,7,12,https://rsssfbrasil.com/tablesfq/pe1994.htm
 1994,1º Turno - Segunda fase,,3,Central,Central,10,4,4,2,10,8,12,https://rsssfbrasil.com/tablesfq/pe1994.htm
 1994,1º Turno - Segunda fase,,4,Náutico,Náutico,10,4,3,3,12,9,11,https://rsssfbrasil.com/tablesfq/pe1994.htm
-1994,1º Turno - Segunda fase,,5,Vitória,16927,10,2,4,4,10,18,8,https://rsssfbrasil.com/tablesfq/pe1994.htm
+1994,1º Turno - Segunda fase,,5,Vitória,Vitória-PE,10,2,4,4,10,18,8,https://rsssfbrasil.com/tablesfq/pe1994.htm
 1994,1º Turno - Segunda fase,,6,América,América-PE,10,1,1,8,3,23,3,https://rsssfbrasil.com/tablesfq/pe1994.htm
 1994,Primeira fase,Grupo A,1,Centro Limoeirense,Centro Limoeirense,4,2,2,0,7,2,6,https://rsssfbrasil.com/tablesfq/pe1994.htm
 1994,Primeira fase,Grupo A,2,Ypiranga,Ypiranga-PE,4,2,2,0,6,1,6,https://rsssfbrasil.com/tablesfq/pe1994.htm
@@ -1403,7 +1403,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1994,Segunda fase,,3,Sete de Setembro,Sete de Setembro-PE,6,2,1,3,8,8,5,https://rsssfbrasil.com/tablesfq/pe1994.htm
 1994,Segunda fase,,4,Centro Limoeirense,Centro Limoeirense,6,1,0,5,7,18,2,https://rsssfbrasil.com/tablesfq/pe1994.htm
 1994,2º Turno,,1,Náutico,Náutico,9,6,2,1,21,6,14,https://rsssfbrasil.com/tablesfq/pe1994.htm
-1994,2º Turno,,2,Vitória,16927,9,6,2,1,17,9,14,https://rsssfbrasil.com/tablesfq/pe1994.htm
+1994,2º Turno,,2,Vitória,Vitória-PE,9,6,2,1,17,9,14,https://rsssfbrasil.com/tablesfq/pe1994.htm
 1994,2º Turno,,3,Sport,Sport,9,6,1,2,18,7,13,https://rsssfbrasil.com/tablesfq/pe1994.htm
 1994,2º Turno,,4,Santa Cruz,Santa Cruz,9,5,3,1,20,8,13,https://rsssfbrasil.com/tablesfq/pe1994.htm
 1994,2º Turno,,5,Porto,Porto-PE,9,5,2,2,16,10,12,https://rsssfbrasil.com/tablesfq/pe1994.htm
@@ -1416,13 +1416,13 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1994,2º Turno - Segunda fase,,3,Náutico,Náutico,10,5,2,3,15,13,12,https://rsssfbrasil.com/tablesfq/pe1994.htm
 1994,2º Turno - Segunda fase,,4,Porto,Porto-PE,10,3,2,5,9,14,8,https://rsssfbrasil.com/tablesfq/pe1994.htm
 1994,2º Turno - Segunda fase,,5,Central,Central,10,3,1,6,13,16,7,https://rsssfbrasil.com/tablesfq/pe1994.htm
-1994,2º Turno - Segunda fase,,6,Vitória,16927,10,2,1,7,10,17,5,https://rsssfbrasil.com/tablesfq/pe1994.htm
+1994,2º Turno - Segunda fase,,6,Vitória,Vitória-PE,10,2,1,7,10,17,5,https://rsssfbrasil.com/tablesfq/pe1994.htm
 1994,Primeira fase,,1,Sport,Sport,40,26,9,5,72,19,61,https://rsssfbrasil.com/tablesfq/pe1994.htm
 1994,Primeira fase,,2,Náutico,Náutico,40,20,8,12,72,40,48,https://rsssfbrasil.com/tablesfq/pe1994.htm
 1994,Primeira fase,,3,Santa Cruz,Santa Cruz,39,23,7,9,79,40,53,https://rsssfbrasil.com/tablesfq/pe1994.htm
 1994,Primeira fase,,4,Porto,Porto-PE,33,16,8,9,60,36,40,https://rsssfbrasil.com/tablesfq/pe1994.htm
 1994,Primeira fase,,5,Central,Central,36,14,7,15,43,38,35,https://rsssfbrasil.com/tablesfq/pe1994.htm
-1994,Primeira fase,,6,Vitória,16927,37,11,10,16,45,60,32,https://rsssfbrasil.com/tablesfq/pe1994.htm
+1994,Primeira fase,,6,Vitória,Vitória-PE,37,11,10,16,45,60,32,https://rsssfbrasil.com/tablesfq/pe1994.htm
 1994,Primeira fase,,7,Sete de Setembro,Sete de Setembro-PE,14,6,6,2,23,14,18,https://rsssfbrasil.com/tablesfq/pe1994.htm
 1994,Primeira fase,,8,Ypiranga,Ypiranga-PE,19,6,6,7,26,26,18,https://rsssfbrasil.com/tablesfq/pe1994.htm
 1994,Primeira fase,,9,Destilaria,Destilaria,16,4,2,10,16,34,10,https://rsssfbrasil.com/tablesfq/pe1994.htm
@@ -1435,7 +1435,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1994,Primeira fase,,16,Íbis,Íbis,4,0,0,4,3,13,0,https://rsssfbrasil.com/tablesfq/pe1994.htm
 1995,1º Turno,,1,Porto,Porto-PE,9,7,1,1,17,6,22,https://rsssfbrasil.com/tablesfq/pe1995.htm
 1995,1º Turno,,2,Santa Cruz,Santa Cruz,9,6,3,0,17,4,21,https://rsssfbrasil.com/tablesfq/pe1995.htm
-1995,1º Turno,,3,Vitória,16927,9,6,1,2,17,8,19,https://rsssfbrasil.com/tablesfq/pe1995.htm
+1995,1º Turno,,3,Vitória,Vitória-PE,9,6,1,2,17,8,19,https://rsssfbrasil.com/tablesfq/pe1995.htm
 1995,1º Turno,,4,Náutico,Náutico,9,5,2,2,28,9,17,https://rsssfbrasil.com/tablesfq/pe1995.htm
 1995,1º Turno,,5,Sport,Sport,9,4,3,2,29,10,15,https://rsssfbrasil.com/tablesfq/pe1995.htm
 1995,1º Turno,,6,Ypiranga,Ypiranga-PE,9,3,1,5,15,12,10,https://rsssfbrasil.com/tablesfq/pe1995.htm
@@ -1444,7 +1444,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1995,1º Turno,,9,Estudantes,Estudantes,9,0,1,8,3,39,1,https://rsssfbrasil.com/tablesfq/pe1995.htm
 1995,1º Turno,,10,Destilaria,Destilaria,9,0,4,5,2,18,-1,https://rsssfbrasil.com/tablesfq/pe1995.htm
 1995,1º Turno - Segunda fase,,1,Náutico,Náutico,9,8,0,1,25,2,24,https://rsssfbrasil.com/tablesfq/pe1995.htm
-1995,1º Turno - Segunda fase,,2,Vitória,16927,9,5,2,2,15,11,17,https://rsssfbrasil.com/tablesfq/pe1995.htm
+1995,1º Turno - Segunda fase,,2,Vitória,Vitória-PE,9,5,2,2,15,11,17,https://rsssfbrasil.com/tablesfq/pe1995.htm
 1995,1º Turno - Segunda fase,,3,Central,Central,9,5,1,3,19,10,16,https://rsssfbrasil.com/tablesfq/pe1995.htm
 1995,1º Turno - Segunda fase,,4,Sport,Sport,9,5,1,3,19,10,16,https://rsssfbrasil.com/tablesfq/pe1995.htm
 1995,1º Turno - Segunda fase,,5,Porto,Porto-PE,9,4,3,2,15,10,15,https://rsssfbrasil.com/tablesfq/pe1995.htm
@@ -1458,7 +1458,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1995,2º Turno,,3,Náutico,Náutico,9,5,2,2,16,7,17,https://rsssfbrasil.com/tablesfq/pe1995.htm
 1995,2º Turno,,4,Porto,Porto-PE,9,5,2,2,13,11,17,https://rsssfbrasil.com/tablesfq/pe1995.htm
 1995,2º Turno,,5,Central,Central,9,3,5,1,13,7,14,https://rsssfbrasil.com/tablesfq/pe1995.htm
-1995,2º Turno,,6,Vitória,16927,9,3,2,4,14,11,11,https://rsssfbrasil.com/tablesfq/pe1995.htm
+1995,2º Turno,,6,Vitória,Vitória-PE,9,3,2,4,14,11,11,https://rsssfbrasil.com/tablesfq/pe1995.htm
 1995,2º Turno,,7,Destilaria,Destilaria,9,2,3,4,9,21,9,https://rsssfbrasil.com/tablesfq/pe1995.htm
 1995,2º Turno,,8,Ypiranga,Ypiranga-PE,9,1,4,4,13,14,7,https://rsssfbrasil.com/tablesfq/pe1995.htm
 1995,2º Turno,,9,América,América-PE,9,1,0,8,7,40,3,https://rsssfbrasil.com/tablesfq/pe1995.htm
@@ -1472,7 +1472,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1995,2º Turno - Segunda fase,,7,Destilaria,Destilaria,9,3,0,6,9,26,9,https://rsssfbrasil.com/tablesfq/pe1995.htm
 1995,2º Turno - Segunda fase,,8,Estudantes,Estudantes,9,2,2,5,8,19,8,https://rsssfbrasil.com/tablesfq/pe1995.htm
 1995,2º Turno - Segunda fase,,9,América,América-PE,9,2,0,7,6,28,6,https://rsssfbrasil.com/tablesfq/pe1995.htm
-1995,2º Turno - Segunda fase,,10,Vitória,16927,9,1,1,7,8,12,4,https://rsssfbrasil.com/tablesfq/pe1995.htm
+1995,2º Turno - Segunda fase,,10,Vitória,Vitória-PE,9,1,1,7,8,12,4,https://rsssfbrasil.com/tablesfq/pe1995.htm
 1997,1º Turno,,1,Santa Cruz,Santa Cruz,6,3,2,1,8,7,12,https://rsssfbrasil.com/tablesfq/pe1997.htm
 1997,1º Turno,,2,Náutico,Náutico,6,2,2,2,8,8,10,https://rsssfbrasil.com/tablesfq/pe1997.htm
 1997,1º Turno,,3,Flamengo,Flamengo-PE,6,2,2,2,6,6,9,https://rsssfbrasil.com/tablesfq/pe1997.htm
@@ -1484,7 +1484,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1997,1º Turno,,3,Cabense,Cabense,6,3,1,2,7,5,10,https://rsssfbrasil.com/tablesfq/pe1997.htm
 1997,1º Turno,,4,Porto,Porto-PE,6,3,1,2,7,7,10,https://rsssfbrasil.com/tablesfq/pe1997.htm
 1997,1º Turno,,5,Primeiro de Maio,,6,2,2,2,6,7,9,https://rsssfbrasil.com/tablesfq/pe1997.htm
-1997,1º Turno,,6,Vitória,16927,6,1,3,2,6,8,9,https://rsssfbrasil.com/tablesfq/pe1997.htm
+1997,1º Turno,,6,Vitória,Vitória-PE,6,1,3,2,6,8,9,https://rsssfbrasil.com/tablesfq/pe1997.htm
 1997,1º Turno - Segunda fase,Grupo C,1,Recife,Santo Amaro-PE,5,2,2,1,9,6,9,https://rsssfbrasil.com/tablesfq/pe1997.htm
 1997,1º Turno - Segunda fase,Grupo C,2,Santa Cruz,Santa Cruz,5,2,1,2,5,7,8,https://rsssfbrasil.com/tablesfq/pe1997.htm
 1997,1º Turno - Segunda fase,Grupo C,3,Cabense,Cabense,5,0,1,4,4,8,2,https://rsssfbrasil.com/tablesfq/pe1997.htm
@@ -1492,7 +1492,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1997,1º Turno - Segunda fase,Grupo D,2,Náutico,Náutico,5,2,2,1,9,10,10,https://rsssfbrasil.com/tablesfq/pe1997.htm
 1997,1º Turno - Segunda fase,Grupo D,3,Flamengo,Flamengo-PE,5,0,3,2,4,8,5,https://rsssfbrasil.com/tablesfq/pe1997.htm
 1997,1º Turno - Final,,1,Porto,Porto-PE,5,3,2,0,11,3,12,https://rsssfbrasil.com/tablesfq/pe1997.htm
-1997,1º Turno - Final,,2,Vitória,16927,5,2,1,2,5,3,7,https://rsssfbrasil.com/tablesfq/pe1997.htm
+1997,1º Turno - Final,,2,Vitória,Vitória-PE,5,2,1,2,5,3,7,https://rsssfbrasil.com/tablesfq/pe1997.htm
 1997,1º Turno - Final,,3,Primeiro de Maio,,5,2,1,2,6,6,7,https://rsssfbrasil.com/tablesfq/pe1997.htm
 1997,1º Turno - Final,,4,Central,Central,5,1,4,0,2,1,7,https://rsssfbrasil.com/tablesfq/pe1997.htm
 1997,1º Turno - Final,,5,Ypiranga,Ypiranga-PE,5,1,2,2,8,12,6,https://rsssfbrasil.com/tablesfq/pe1997.htm
@@ -1506,7 +1506,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1997,2º Turno,,2,Central,Central,5,2,2,1,4,5,9,https://rsssfbrasil.com/tablesfq/pe1997.htm
 1997,2º Turno,,3,Recife,Santo Amaro-PE,5,2,1,2,8,10,8,https://rsssfbrasil.com/tablesfq/pe1997.htm
 1997,2º Turno,,4,Náutico,Náutico,5,2,0,3,5,6,6,https://rsssfbrasil.com/tablesfq/pe1997.htm
-1997,2º Turno,,5,Vitória,16927,5,1,1,3,5,8,4,https://rsssfbrasil.com/tablesfq/pe1997.htm
+1997,2º Turno,,5,Vitória,Vitória-PE,5,1,1,3,5,8,4,https://rsssfbrasil.com/tablesfq/pe1997.htm
 1997,2º Turno - Segunda fase,Grupo C,1,Sport,Sport,5,2,3,0,10,7,12,https://rsssfbrasil.com/tablesfq/pe1997.htm
 1997,2º Turno - Segunda fase,Grupo C,2,Recife,Santo Amaro-PE,5,1,3,1,8,8,9,https://rsssfbrasil.com/tablesfq/pe1997.htm
 1997,2º Turno - Segunda fase,Grupo C,3,Central,Central,5,0,1,4,4,10,1,https://rsssfbrasil.com/tablesfq/pe1997.htm
@@ -1519,7 +1519,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1998,Primeira fase,,4,Santa Cruz,Santa Cruz,11,4,5,2,17,10,20,https://rsssfbrasil.com/tablesfq/pe1998.htm
 1998,Primeira fase,,5,Central,Central,11,4,4,3,14,15,19,https://rsssfbrasil.com/tablesfq/pe1998.htm
 1998,Primeira fase,,6,Ferroviário,Ferroviário Recife,11,4,4,3,13,18,18,https://rsssfbrasil.com/tablesfq/pe1998.htm
-1998,Primeira fase,,7,Vitória,16927,11,4,3,4,11,14,17,https://rsssfbrasil.com/tablesfq/pe1998.htm
+1998,Primeira fase,,7,Vitória,Vitória-PE,11,4,3,4,11,14,17,https://rsssfbrasil.com/tablesfq/pe1998.htm
 1998,Primeira fase,,9,Recife,Santo Amaro-PE,11,3,4,4,15,14,15,https://rsssfbrasil.com/tablesfq/pe1998.htm
 1998,Primeira fase,,10,Flamengo,Flamengo-PE,11,2,4,5,8,14,13,https://rsssfbrasil.com/tablesfq/pe1998.htm
 1998,Primeira fase,,11,Petrolândia,Petrolândia,11,1,1,9,12,26,5,https://rsssfbrasil.com/tablesfq/pe1998.htm
@@ -1529,7 +1529,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1998,Segunda fase,,3,Santa Cruz,Santa Cruz,7,3,2,2,10,7,13,https://rsssfbrasil.com/tablesfq/pe1998.htm
 1998,Segunda fase,,4,Náutico,Náutico,7,3,1,3,15,10,11,https://rsssfbrasil.com/tablesfq/pe1998.htm
 1998,Segunda fase,,5,Ferroviário,Ferroviário Recife,7,3,1,3,11,13,11,https://rsssfbrasil.com/tablesfq/pe1998.htm
-1998,Segunda fase,,6,Vitória,16927,7,1,3,3,5,10,8,https://rsssfbrasil.com/tablesfq/pe1998.htm
+1998,Segunda fase,,6,Vitória,Vitória-PE,7,1,3,3,5,10,8,https://rsssfbrasil.com/tablesfq/pe1998.htm
 1998,Segunda fase,,7,Central,Central,7,2,1,4,5,8,7,https://rsssfbrasil.com/tablesfq/pe1998.htm
 1998,Repescagem,,1,Recife,Santo Amaro-PE,6,4,1,1,13,5,14,https://rsssfbrasil.com/tablesfq/pe1998.htm
 1998,Repescagem,,2,Flamengo,Flamengo-PE,6,4,0,2,11,7,12,https://rsssfbrasil.com/tablesfq/pe1998.htm
@@ -1546,7 +1546,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1998,Terceira fase,,3,Náutico,Náutico,23,13,4,6,46,26,45,https://rsssfbrasil.com/tablesfq/pe1998.htm
 1998,Terceira fase,,4,Santa Cruz,Santa Cruz,23,8,8,7,32,26,38,https://rsssfbrasil.com/tablesfq/pe1998.htm
 1998,Terceira fase,,5,Ferroviário,Ferroviário Recife,23,8,5,10,29,41,32,https://rsssfbrasil.com/tablesfq/pe1998.htm
-1998,Fase final,,1,Vitória,16927,5,5,0,0,19,2,15,https://rsssfbrasil.com/tablesfq/pe1998.htm
+1998,Fase final,,1,Vitória,Vitória-PE,5,5,0,0,19,2,15,https://rsssfbrasil.com/tablesfq/pe1998.htm
 1998,Fase final,,2,Flamengo,Flamengo-PE,5,3,0,2,12,11,9,https://rsssfbrasil.com/tablesfq/pe1998.htm
 1998,Fase final,,3,Central,Central,5,2,1,2,12,8,8,https://rsssfbrasil.com/tablesfq/pe1998.htm
 1998,Fase final,,4,Petrolândia,Petrolândia,5,2,1,2,6,12,8,https://rsssfbrasil.com/tablesfq/pe1998.htm
@@ -2289,16 +2289,16 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2023,Primeira fase,,11,Petrolina,Petrolina,2,0,1,1,2,4,1,https://rsssfbrasil.com/tablesfq/pe2023.htm
 2023,Primeira fase,,12,Caruaru City,Caruaru City,3,0,1,2,0,4,1,https://rsssfbrasil.com/tablesfq/pe2023.htm
 2023,Primeira fase,,13,Belo Jardim,Belo Jardim,3,0,1,2,1,8,1,https://rsssfbrasil.com/tablesfq/pe2023.htm
-2024,Primeira fase,,1,Sport,Sport,9,7,0,2,16,7,21,https://rsssfbrasil.com/tablesfq/pe2024.htm
-2024,Primeira fase,,2,Retrô,Retrô FC,9,6,2,1,16,3,20,https://rsssfbrasil.com/tablesfq/pe2024.htm
-2024,Primeira fase,,3,Náutico,Náutico,9,6,2,1,12,4,20,https://rsssfbrasil.com/tablesfq/pe2024.htm
-2024,Primeira fase,,4,Santa Cruz,Santa Cruz,9,6,1,2,16,7,19,https://rsssfbrasil.com/tablesfq/pe2024.htm
-2024,Primeira fase,,5,Central-PE,Central,9,3,3,3,14,15,12,https://rsssfbrasil.com/tablesfq/pe2024.htm
-2024,Primeira fase,,6,Afogados,Afogados da Ingazeira,9,3,1,5,13,21,10,https://rsssfbrasil.com/tablesfq/pe2024.htm
-2024,Primeira fase,,7,Maguary,Maguary-PE,9,2,4,3,12,10,10,https://rsssfbrasil.com/tablesfq/pe2024.htm
-2024,Primeira fase,,8,Petrolina,Petrolina,9,2,4,3,9,10,10,https://rsssfbrasil.com/tablesfq/pe2024.htm
-2024,Primeira fase,,9,Porto-PE,Porto-PE,9,1,0,8,9,23,3,https://rsssfbrasil.com/tablesfq/pe2024.htm
-2024,Primeira fase,,10,Flamengo-PE,Flamengo-PE,9,0,1,8,8,25,1,https://rsssfbrasil.com/tablesfq/pe2024.htm
+2024,Fase única,,1,Sport,Sport,9,7,0,2,16,7,21,https://rsssfbrasil.com/tablesfq/pe2024.htm
+2024,Fase única,,2,Retrô,Retrô FC,9,6,2,1,16,3,20,https://rsssfbrasil.com/tablesfq/pe2024.htm
+2024,Fase única,,3,Náutico,Náutico,9,6,2,1,12,4,20,https://rsssfbrasil.com/tablesfq/pe2024.htm
+2024,Fase única,,4,Santa Cruz,Santa Cruz,9,6,1,2,16,7,19,https://rsssfbrasil.com/tablesfq/pe2024.htm
+2024,Fase única,,5,Central-PE,Central,9,3,3,3,14,15,12,https://rsssfbrasil.com/tablesfq/pe2024.htm
+2024,Fase única,,6,Afogados,Afogados da Ingazeira,9,3,1,5,13,21,10,https://rsssfbrasil.com/tablesfq/pe2024.htm
+2024,Fase única,,7,Maguary,Maguary-PE,9,2,4,3,12,10,10,https://rsssfbrasil.com/tablesfq/pe2024.htm
+2024,Fase única,,8,Petrolina,Petrolina,9,2,4,3,9,10,10,https://rsssfbrasil.com/tablesfq/pe2024.htm
+2024,Fase única,,9,Porto-PE,Porto-PE,9,1,0,8,9,23,3,https://rsssfbrasil.com/tablesfq/pe2024.htm
+2024,Fase única,,10,Flamengo-PE,Flamengo-PE,9,0,1,8,8,25,1,https://rsssfbrasil.com/tablesfq/pe2024.htm
 2025,Primeira fase,,1,Santa Cruz,Santa Cruz,9,6,2,1,14,4,20,https://rsssfbrasil.com/tablesfq/pe2025.htm
 2025,Primeira fase,,2,Maguary,Maguary-PE,9,5,2,2,13,10,17,https://rsssfbrasil.com/tablesfq/pe2025.htm
 2025,Primeira fase,,3,Náutico,Náutico,9,5,1,3,15,9,16,https://rsssfbrasil.com/tablesfq/pe2025.htm

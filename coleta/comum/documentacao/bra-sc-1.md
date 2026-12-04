@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 102, de 1924 a 2026; sem nenhum jogo: 1925, 1926, 1928, 1933, 1934, 1943, 1945.
-- **Jogos:** 8721; **gols:** 21758; **gols com autor:** 3434 (16%); **cartões:** 0.
+- **Jogos:** 8719; **gols:** 21732; **gols com autor:** 3434 (16%); **cartões:** 0.
 - **Clubes:** 116; **artilheiros:** 79 temporadas com artilheiro (95 linhas, com empates).
 - **Classificação final:** 95 temporadas; **rodada a rodada:** 24 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1494 linhas.
@@ -38,14 +38,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1940s | 52 | 87% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 106 | 78% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 433 | 47% | 0% | 20% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 1635 | 91% | 0% | 58% | 0% | 0% | 0% | 18% | 0.0 |
-| 1980s | 1983 | 66% | 0% | 12% | 0% | 0% | 0% | 1% | 0.0 |
-| 1990s | 1874 | 70% | 0% | 38% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 1634 | 91% | 0% | 58% | 0% | 0% | 0% | 18% | 0.0 |
+| 1980s | 1982 | 66% | 0% | 12% | 0% | 0% | 0% | 1% | 0.0 |
+| 1990s | 1874 | 84% | 0% | 38% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1116 | 100% | 15% | 96% | 0% | 0% | 11% | 25% | 0.0 |
 | 2010s | 934 | 100% | 99% | 94% | 0% | 0% | 0% | 53% | 0.0 |
 | 2020s | 526 | 100% | 100% | 64% | 14% | 14% | 0% | 44% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 8583; ogol: 138.
+**Fonte de cada jogo:** RSSSF Brasil: 8581; ogol: 138.
 
 ## 5. Formato ao longo do tempo
 
@@ -188,7 +188,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2010 a 2011: pontos corridos
 - 2012 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Primeira fase (46); Final (44); Fase final (35); Semifinal (33); Segunda fase (32); 1º Turno (30); 2º Turno (28); Fase preliminar (11); Quartas de final (10); Fase única (9); 3º Turno (5); Terceira fase (5); 1º Turno - Fase final (5); 2º Turno - Final (4); Fase regional (4); Turnos - Semifinal (4); 1º Turno - Final (3); Repescagem (3); Turnos - Final (3); Torneio de rebaixamento (3); Torneio extra (3); 1º Turno - Semifinal (2); Turnos - Segunda fase (2); Desempate do vice (1); Desempate da vaga (1); 2º Turno - Semifinal (1); Primeira fase - Desempate (1); Primeira fase - Final (1); Fase classificatória (1).
+**Fases que aparecem** (número de temporadas): Primeira fase (44); Final (44); Fase final (35); Semifinal (33); Segunda fase (32); 1º Turno (30); 2º Turno (28); Fase única (11); Fase preliminar (11); Quartas de final (10); 3º Turno (5); Terceira fase (5); 1º Turno - Fase final (5); 2º Turno - Final (4); Fase regional (4); Turnos - Semifinal (4); 1º Turno - Final (3); Repescagem (3); Turnos - Final (3); Torneio de rebaixamento (3); Torneio extra (3); 1º Turno - Semifinal (2); Turnos - Segunda fase (2); Desempate do vice (1); Desempate da vaga (1); 2º Turno - Semifinal (1); Primeira fase - Desempate (1); Primeira fase - Final (1); Fase classificatória (1).
 
 **Observações das edições:**
 
@@ -233,7 +233,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 29 no total; quem mais teve: Brusque (3), Marcílio Dias (3), Juventus Jaraguá (3), Imbituba (2), Próspera (2), Tupy-SC (1), Sombrio (1), Jaraguá-SC (1).
+**Rebaixamentos:** 29 no total; quem mais teve: Brusque (3), Marcílio Dias (3), Juventus Jaraguá (3), Imbituba (2), Próspera (2), Sombrio (1), Tupy-SC (1), Jaraguá-SC (1).
 
 **Punições em pontos:**
 
@@ -325,6 +325,7 @@ Registradas nos módulos de `coleta/bra-sc-1/`; cada uma também aparece no rela
 
 ### Nomes ambíguos casados à mão, por temporada (`importar.NOME_ANO`)
 
+- **1973 · Juventus:** [rs:Juventus de Rio do Sul] Juventus, de Rio do Sul, vice de 1973 (Wikipédia: "sob o nome de Juventus Atlético Clube"; BRASC1-003)
 - **1930 · Brasil:** [rs:Brasil de Tijucas] Brasil Futebol Clube, de Tijucas (página de 1930)
 - **2020 · Atlético Catarinense:** [237309] o Atlético Catarinense de Criciúma (2020)
 - **2021 · Atlético Catarinense:** [237309] o Atlético Catarinense de Criciúma (2020)

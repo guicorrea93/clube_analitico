@@ -1,729 +1,279 @@
 temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,zona
-1959,Primeira fase,1,Coritiba,1,2,1,1,0,0,6,0,meio
-1959,Primeira fase,1,Rio Branco-PR,2,2,1,1,0,0,3,0,meio
-1959,Primeira fase,1,Ferroviário-PR,3,2,1,1,0,0,3,1,meio
-1959,Primeira fase,1,Água Verde,4,2,1,1,0,0,3,1,meio
-1959,Primeira fase,1,Guarani-PR,5,2,1,1,0,0,1,0,meio
-1959,Primeira fase,1,Athletico-PR,6,0,0,0,0,0,0,0,meio
-1959,Primeira fase,1,Caramuru,7,0,1,0,0,1,0,1,meio
-1959,Primeira fase,1,Bloco Morgenau,8,0,1,0,0,1,1,3,meio
-1959,Primeira fase,1,Palestra Itália,9,0,1,0,0,1,1,3,meio
-1959,Primeira fase,1,Operário-PR,10,0,1,0,0,1,0,3,meio
-1959,Primeira fase,1,Britânia,11,0,1,0,0,1,0,6,meio
-1959,Primeira fase,2,Coritiba,1,4,2,2,0,0,8,0,meio
-1959,Primeira fase,2,Ferroviário-PR,2,4,2,2,0,0,7,1,meio
-1959,Primeira fase,2,Operário-PR,3,2,2,1,0,1,6,3,meio
-1959,Primeira fase,2,Athletico-PR,4,2,1,1,0,0,2,0,meio
-1959,Primeira fase,2,Água Verde,5,2,2,1,0,1,3,2,meio
-1959,Primeira fase,2,Guarani-PR,6,2,1,1,0,0,1,0,meio
-1959,Primeira fase,2,Rio Branco-PR,7,2,2,1,0,1,3,4,meio
-1959,Primeira fase,2,Britânia,8,2,2,1,0,1,1,6,meio
-1959,Primeira fase,2,Caramuru,9,0,2,0,0,2,0,3,meio
-1959,Primeira fase,2,Palestra Itália,10,0,2,0,0,2,1,5,meio
-1959,Primeira fase,2,Bloco Morgenau,11,0,2,0,0,2,1,9,meio
-1959,Primeira fase,3,Coritiba,1,6,3,3,0,0,13,3,meio
-1959,Primeira fase,3,Ferroviário-PR,2,4,3,2,0,1,8,4,meio
-1959,Primeira fase,3,Athletico-PR,3,4,2,2,0,0,5,1,meio
-1959,Primeira fase,3,Guarani-PR,4,4,2,2,0,0,4,2,meio
-1959,Primeira fase,3,Rio Branco-PR,5,4,3,2,0,1,6,5,meio
-1959,Primeira fase,3,Operário-PR,6,2,3,1,0,2,9,8,meio
-1959,Primeira fase,3,Água Verde,7,2,2,1,0,1,3,2,meio
-1959,Primeira fase,3,Caramuru,8,2,3,1,0,2,3,4,meio
-1959,Primeira fase,3,Britânia,9,2,3,1,0,2,2,9,meio
-1959,Primeira fase,3,Palestra Itália,10,0,3,0,0,3,2,8,meio
-1959,Primeira fase,3,Bloco Morgenau,11,0,3,0,0,3,3,12,meio
-1959,Primeira fase,4,Coritiba,1,8,4,4,0,0,16,4,meio
-1959,Primeira fase,4,Guarani-PR,2,6,3,3,0,0,7,3,meio
-1959,Primeira fase,4,Rio Branco-PR,3,6,4,3,0,1,8,5,meio
-1959,Primeira fase,4,Água Verde,4,4,3,2,0,1,9,2,meio
-1959,Primeira fase,4,Ferroviário-PR,5,4,3,2,0,1,8,4,meio
-1959,Primeira fase,4,Athletico-PR,6,4,3,2,0,1,5,3,meio
-1959,Primeira fase,4,Caramuru,7,3,4,1,1,2,5,6,meio
-1959,Primeira fase,4,Britânia,8,3,4,1,1,2,4,11,meio
-1959,Primeira fase,4,Operário-PR,9,2,4,1,0,3,10,11,meio
-1959,Primeira fase,4,Palestra Itália,10,0,4,0,0,4,3,11,meio
-1959,Primeira fase,4,Bloco Morgenau,11,0,4,0,0,4,3,18,meio
-1959,Primeira fase,5,Coritiba,1,9,5,4,1,0,17,5,meio
-1959,Primeira fase,5,Rio Branco-PR,2,8,5,4,0,1,11,7,meio
-1959,Primeira fase,5,Ferroviário-PR,3,6,4,3,0,1,10,4,meio
-1959,Primeira fase,5,Guarani-PR,4,6,4,3,0,1,9,6,meio
-1959,Primeira fase,5,Caramuru,5,5,5,2,1,2,9,6,meio
-1959,Primeira fase,5,Athletico-PR,6,5,4,2,1,1,6,4,meio
-1959,Primeira fase,5,Água Verde,7,4,4,2,0,2,9,4,meio
-1959,Primeira fase,5,Britânia,8,4,5,1,2,2,5,12,meio
-1959,Primeira fase,5,Operário-PR,9,2,4,1,0,3,10,11,meio
-1959,Primeira fase,5,Palestra Itália,10,1,5,0,1,4,4,12,meio
-1959,Primeira fase,5,Bloco Morgenau,11,0,5,0,0,5,3,22,meio
-1959,Primeira fase,6,Coritiba,1,9,5,4,1,0,17,5,meio
-1959,Primeira fase,6,Ferroviário-PR,2,8,5,4,0,1,12,5,meio
-1959,Primeira fase,6,Guarani-PR,3,8,5,4,0,1,12,8,meio
-1959,Primeira fase,6,Rio Branco-PR,4,8,6,4,0,2,11,9,meio
-1959,Primeira fase,6,Água Verde,5,6,5,3,0,2,11,4,meio
-1959,Primeira fase,6,Athletico-PR,6,5,5,2,1,2,8,7,meio
-1959,Primeira fase,6,Caramuru,7,5,6,2,1,3,9,9,meio
-1959,Primeira fase,6,Operário-PR,8,4,5,2,0,3,13,11,meio
-1959,Primeira fase,6,Britânia,9,4,6,1,2,3,6,14,meio
-1959,Primeira fase,6,Palestra Itália,10,1,5,0,1,4,4,12,meio
-1959,Primeira fase,6,Bloco Morgenau,11,0,5,0,0,5,3,22,meio
-1959,Primeira fase,7,Guarani-PR,1,10,6,5,0,1,15,9,meio
-1959,Primeira fase,7,Coritiba,2,9,6,4,1,1,18,8,meio
-1959,Primeira fase,7,Água Verde,3,8,6,4,0,2,14,6,meio
-1959,Primeira fase,7,Ferroviário-PR,4,8,6,4,0,2,14,12,meio
-1959,Primeira fase,7,Rio Branco-PR,5,8,6,4,0,2,11,9,meio
-1959,Primeira fase,7,Athletico-PR,6,7,6,3,1,2,15,9,meio
-1959,Primeira fase,7,Caramuru,7,5,6,2,1,3,9,9,meio
-1959,Primeira fase,7,Operário-PR,8,4,6,2,0,4,15,14,meio
-1959,Primeira fase,7,Britânia,9,4,6,1,2,3,6,14,meio
-1959,Primeira fase,7,Bloco Morgenau,10,2,6,1,0,5,8,23,meio
-1959,Primeira fase,7,Palestra Itália,11,1,6,0,1,5,5,17,meio
-1959,Primeira fase,8,Guarani-PR,1,12,7,6,0,1,17,9,meio
-1959,Primeira fase,8,Coritiba,2,11,7,5,1,1,23,11,meio
-1959,Primeira fase,8,Ferroviário-PR,3,10,7,5,0,2,16,13,meio
-1959,Primeira fase,8,Água Verde,4,8,7,4,0,3,17,11,meio
-1959,Primeira fase,8,Rio Branco-PR,5,8,7,4,0,3,12,11,meio
-1959,Primeira fase,8,Athletico-PR,6,7,6,3,1,2,15,9,meio
-1959,Primeira fase,8,Caramuru,7,7,7,3,1,3,11,10,meio
-1959,Primeira fase,8,Britânia,8,6,7,2,2,3,9,15,meio
-1959,Primeira fase,8,Operário-PR,9,4,7,2,0,5,16,16,meio
-1959,Primeira fase,8,Bloco Morgenau,10,2,7,1,0,6,9,26,meio
-1959,Primeira fase,8,Palestra Itália,11,1,7,0,1,6,5,19,meio
-1959,Primeira fase,9,Coritiba,1,13,8,6,1,1,27,12,meio
-1959,Primeira fase,9,Guarani-PR,2,12,7,6,0,1,17,9,meio
-1959,Primeira fase,9,Ferroviário-PR,3,11,8,5,1,2,17,14,meio
-1959,Primeira fase,9,Athletico-PR,4,9,7,4,1,2,18,11,meio
-1959,Primeira fase,9,Caramuru,5,9,8,4,1,3,15,10,meio
-1959,Primeira fase,9,Água Verde,6,8,8,4,0,4,17,15,meio
-1959,Primeira fase,9,Rio Branco-PR,7,8,8,4,0,4,13,15,meio
-1959,Primeira fase,9,Britânia,8,8,8,3,2,3,10,15,meio
-1959,Primeira fase,9,Operário-PR,9,4,8,2,0,6,16,17,meio
-1959,Primeira fase,9,Bloco Morgenau,10,2,8,1,0,7,11,29,meio
-1959,Primeira fase,9,Palestra Itália,11,2,8,0,2,6,6,20,meio
-1959,Primeira fase,10,Coritiba,1,13,8,6,1,1,27,12,meio
-1959,Primeira fase,10,Guarani-PR,2,13,8,6,1,1,18,10,meio
-1959,Primeira fase,10,Caramuru,3,11,9,5,1,3,18,11,meio
-1959,Primeira fase,10,Ferroviário-PR,4,11,8,5,1,2,17,14,meio
-1959,Primeira fase,10,Athletico-PR,5,9,8,4,1,3,19,15,meio
-1959,Primeira fase,10,Britânia,6,9,9,3,3,3,11,16,meio
-1959,Primeira fase,10,Água Verde,7,8,8,4,0,4,17,15,meio
-1959,Primeira fase,10,Rio Branco-PR,8,8,9,4,0,5,13,16,meio
-1959,Primeira fase,10,Operário-PR,9,6,9,3,0,6,20,18,meio
-1959,Primeira fase,10,Bloco Morgenau,10,4,9,2,0,7,12,29,meio
-1959,Primeira fase,10,Palestra Itália,11,2,9,0,2,7,7,23,meio
-1959,Primeira fase,11,Coritiba,1,15,9,7,1,1,31,14,meio
-1959,Primeira fase,11,Guarani-PR,2,15,9,7,1,1,21,10,meio
-1959,Primeira fase,11,Caramuru,3,13,10,6,1,3,21,11,meio
-1959,Primeira fase,11,Ferroviário-PR,4,11,9,5,1,3,19,18,meio
-1959,Primeira fase,11,Athletico-PR,5,9,9,4,1,4,19,18,meio
-1959,Primeira fase,11,Britânia,6,9,9,3,3,3,11,16,meio
-1959,Primeira fase,11,Água Verde,7,8,9,4,0,5,17,18,meio
-1959,Primeira fase,11,Rio Branco-PR,8,8,9,4,0,5,13,16,meio
-1959,Primeira fase,11,Operário-PR,9,6,9,3,0,6,20,18,meio
-1959,Primeira fase,11,Bloco Morgenau,10,4,9,2,0,7,12,29,meio
-1959,Primeira fase,11,Palestra Itália,11,2,9,0,2,7,7,23,meio
-1959,Primeira fase,12,Coritiba,1,16,10,7,2,1,32,15,meio
-1959,Primeira fase,12,Guarani-PR,2,15,10,7,1,2,24,14,meio
-1959,Primeira fase,12,Caramuru,3,13,10,6,1,3,21,11,meio
-1959,Primeira fase,12,Ferroviário-PR,4,13,10,6,1,3,23,21,meio
-1959,Primeira fase,12,Britânia,5,11,10,4,3,3,14,18,meio
-1959,Primeira fase,12,Água Verde,6,10,10,5,0,5,20,19,meio
-1959,Primeira fase,12,Athletico-PR,7,9,10,4,1,5,20,21,meio
-1959,Primeira fase,12,Operário-PR,8,8,10,4,0,6,24,20,meio
-1959,Primeira fase,12,Rio Branco-PR,9,8,10,4,0,6,15,19,meio
-1959,Primeira fase,12,Bloco Morgenau,10,5,10,2,1,7,13,30,meio
-1959,Primeira fase,12,Palestra Itália,11,2,10,0,2,8,9,27,meio
-1959,Primeira fase,13,Coritiba,1,17,11,7,3,1,34,17,meio
-1959,Primeira fase,13,Guarani-PR,2,15,10,7,1,2,24,14,meio
-1959,Primeira fase,13,Ferroviário-PR,3,15,11,7,1,3,25,21,meio
-1959,Primeira fase,13,Caramuru,4,13,10,6,1,3,21,11,meio
-1959,Primeira fase,13,Água Verde,5,12,11,6,0,5,24,19,meio
-1959,Primeira fase,13,Britânia,6,11,11,4,3,4,14,21,meio
-1959,Primeira fase,13,Operário-PR,7,10,11,5,0,6,27,20,meio
-1959,Primeira fase,13,Athletico-PR,8,9,10,4,1,5,20,21,meio
-1959,Primeira fase,13,Rio Branco-PR,9,8,11,4,0,7,15,21,meio
-1959,Primeira fase,13,Bloco Morgenau,10,6,11,2,2,7,15,32,meio
-1959,Primeira fase,13,Palestra Itália,11,2,11,0,2,9,9,31,meio
-1959,Primeira fase,14,Coritiba,1,19,12,8,3,1,36,18,meio
-1959,Primeira fase,14,Guarani-PR,2,17,11,8,1,2,29,16,meio
-1959,Primeira fase,14,Ferroviário-PR,3,17,12,8,1,3,31,21,meio
-1959,Primeira fase,14,Caramuru,4,13,11,6,1,4,22,13,meio
-1959,Primeira fase,14,Água Verde,5,12,12,6,0,6,24,24,meio
-1959,Primeira fase,14,Athletico-PR,6,11,11,5,1,5,24,22,meio
-1959,Primeira fase,14,Britânia,7,11,12,4,3,5,15,25,meio
-1959,Primeira fase,14,Operário-PR,8,10,11,5,0,6,27,20,meio
-1959,Primeira fase,14,Rio Branco-PR,9,10,12,5,0,7,20,21,meio
-1959,Primeira fase,14,Bloco Morgenau,10,6,12,2,2,8,17,37,meio
-1959,Primeira fase,14,Palestra Itália,11,2,12,0,2,10,9,37,meio
-1959,Primeira fase,15,Coritiba,1,21,13,9,3,1,40,21,meio
-1959,Primeira fase,15,Ferroviário-PR,2,18,13,8,2,3,33,23,meio
-1959,Primeira fase,15,Guarani-PR,3,17,12,8,1,3,29,18,meio
-1959,Primeira fase,15,Água Verde,4,14,13,7,0,6,26,24,meio
-1959,Primeira fase,15,Caramuru,5,14,12,6,2,4,24,15,meio
-1959,Primeira fase,15,Britânia,6,13,13,5,3,5,18,26,meio
-1959,Primeira fase,15,Athletico-PR,7,12,12,5,2,5,26,24,meio
-1959,Primeira fase,15,Rio Branco-PR,8,11,13,5,1,7,22,23,meio
-1959,Primeira fase,15,Operário-PR,9,10,12,5,0,7,30,24,meio
-1959,Primeira fase,15,Bloco Morgenau,10,6,12,2,2,8,17,37,meio
-1959,Primeira fase,15,Palestra Itália,11,2,13,0,2,11,10,40,meio
-1959,Primeira fase,16,Coritiba,1,21,13,9,3,1,40,21,meio
-1959,Primeira fase,16,Ferroviário-PR,2,18,13,8,2,3,33,23,meio
-1959,Primeira fase,16,Guarani-PR,3,17,13,8,1,4,29,20,meio
-1959,Primeira fase,16,Caramuru,4,16,13,7,2,4,26,15,meio
-1959,Primeira fase,16,Água Verde,5,14,14,7,0,7,28,27,meio
-1959,Primeira fase,16,Athletico-PR,6,14,13,6,2,5,29,26,meio
-1959,Primeira fase,16,Britânia,7,13,13,5,3,5,18,26,meio
-1959,Primeira fase,16,Rio Branco-PR,8,11,13,5,1,7,22,23,meio
-1959,Primeira fase,16,Operário-PR,9,10,12,5,0,7,30,24,meio
-1959,Primeira fase,16,Bloco Morgenau,10,8,13,3,2,8,21,38,meio
-1959,Primeira fase,16,Palestra Itália,11,2,14,0,2,12,11,44,meio
-1959,Primeira fase,17,Coritiba,1,21,13,9,3,1,40,21,meio
-1959,Primeira fase,17,Ferroviário-PR,2,20,14,9,2,3,37,24,meio
-1959,Primeira fase,17,Guarani-PR,3,18,14,8,2,4,31,22,meio
-1959,Primeira fase,17,Caramuru,4,16,14,7,2,5,27,19,meio
-1959,Primeira fase,17,Água Verde,5,14,14,7,0,7,28,27,meio
-1959,Primeira fase,17,Athletico-PR,6,14,13,6,2,5,29,26,meio
-1959,Primeira fase,17,Britânia,7,14,14,5,4,5,20,28,meio
-1959,Primeira fase,17,Rio Branco-PR,8,13,14,6,1,7,25,25,meio
-1959,Primeira fase,17,Operário-PR,9,12,13,6,0,7,33,25,meio
-1959,Primeira fase,17,Bloco Morgenau,10,8,14,3,2,9,23,41,meio
-1959,Primeira fase,17,Palestra Itália,11,2,15,0,2,13,12,47,meio
-1959,Primeira fase,18,Coritiba,1,23,14,10,3,1,41,21,meio
-1959,Primeira fase,18,Ferroviário-PR,2,20,14,9,2,3,37,24,meio
-1959,Primeira fase,18,Guarani-PR,3,18,14,8,2,4,31,22,meio
-1959,Primeira fase,18,Athletico-PR,4,16,14,7,2,5,36,27,meio
-1959,Primeira fase,18,Caramuru,5,16,14,7,2,5,27,19,meio
-1959,Primeira fase,18,Britânia,6,16,15,6,4,5,22,29,meio
-1959,Primeira fase,18,Água Verde,7,14,15,7,0,8,28,28,meio
-1959,Primeira fase,18,Rio Branco-PR,8,13,15,6,1,8,26,32,meio
-1959,Primeira fase,18,Operário-PR,9,12,13,6,0,7,33,25,meio
-1959,Primeira fase,18,Bloco Morgenau,10,8,15,3,2,10,24,43,meio
-1959,Primeira fase,18,Palestra Itália,11,2,15,0,2,13,12,47,meio
-1959,Primeira fase,19,Coritiba,1,23,14,10,3,1,41,21,meio
-1959,Primeira fase,19,Ferroviário-PR,2,20,14,9,2,3,37,24,meio
-1959,Primeira fase,19,Caramuru,3,18,15,8,2,5,31,19,meio
-1959,Primeira fase,19,Guarani-PR,4,18,14,8,2,4,31,22,meio
-1959,Primeira fase,19,Água Verde,5,16,16,8,0,8,33,29,meio
-1959,Primeira fase,19,Athletico-PR,6,16,14,7,2,5,36,27,meio
-1959,Primeira fase,19,Britânia,7,16,16,6,4,6,23,34,meio
-1959,Primeira fase,19,Operário-PR,8,14,14,7,0,7,40,25,meio
-1959,Primeira fase,19,Rio Branco-PR,9,13,15,6,1,8,26,32,meio
-1959,Primeira fase,19,Bloco Morgenau,10,8,16,3,2,11,24,50,meio
-1959,Primeira fase,19,Palestra Itália,11,2,16,0,2,14,12,51,meio
-1959,Primeira fase,20,Coritiba,1,25,15,11,3,1,42,21,meio
-1959,Primeira fase,20,Ferroviário-PR,2,21,15,9,3,3,40,27,meio
-1959,Primeira fase,20,Caramuru,3,20,16,9,2,5,33,20,meio
-1959,Primeira fase,20,Guarani-PR,4,20,15,9,2,4,33,23,meio
-1959,Primeira fase,20,Athletico-PR,5,17,15,7,3,5,36,27,meio
-1959,Primeira fase,20,Água Verde,6,16,17,8,0,9,34,31,meio
-1959,Primeira fase,20,Britânia,7,16,16,6,4,6,23,34,meio
-1959,Primeira fase,20,Operário-PR,8,15,15,7,1,7,43,28,meio
-1959,Primeira fase,20,Rio Branco-PR,9,13,16,6,1,9,26,33,meio
-1959,Primeira fase,20,Bloco Morgenau,10,9,17,3,3,11,24,50,meio
-1959,Primeira fase,20,Palestra Itália,11,2,17,0,2,15,13,53,meio
-1959,Primeira fase,21,Coritiba,1,27,16,12,3,1,45,22,meio
-1959,Primeira fase,21,Ferroviário-PR,2,23,16,10,3,3,43,27,meio
-1959,Primeira fase,21,Caramuru,3,20,16,9,2,5,33,20,meio
-1959,Primeira fase,21,Guarani-PR,4,20,15,9,2,4,33,23,meio
-1959,Primeira fase,21,Athletico-PR,5,19,16,8,3,5,38,27,meio
-1959,Primeira fase,21,Operário-PR,6,17,16,8,1,7,46,28,meio
-1959,Primeira fase,21,Água Verde,7,16,17,8,0,9,34,31,meio
-1959,Primeira fase,21,Britânia,8,16,17,6,4,7,24,37,meio
-1959,Primeira fase,21,Rio Branco-PR,9,13,17,6,1,10,26,36,meio
-1959,Primeira fase,21,Bloco Morgenau,10,9,18,3,3,12,24,53,meio
-1959,Primeira fase,21,Palestra Itália,11,2,18,0,2,16,13,55,meio
-1959,Primeira fase,22,Coritiba,1,29,17,13,3,1,48,22,meio
-1959,Primeira fase,22,Ferroviário-PR,2,23,17,10,3,4,43,30,meio
-1959,Primeira fase,22,Caramuru,3,22,17,10,2,5,35,21,meio
-1959,Primeira fase,22,Guarani-PR,4,21,16,9,3,4,34,24,meio
-1959,Primeira fase,22,Athletico-PR,5,20,17,8,4,5,39,28,meio
-1959,Primeira fase,22,Operário-PR,6,17,16,8,1,7,46,28,meio
-1959,Primeira fase,22,Água Verde,7,16,17,8,0,9,34,31,meio
-1959,Primeira fase,22,Britânia,8,16,18,6,4,8,25,39,meio
-1959,Primeira fase,22,Rio Branco-PR,9,15,18,7,1,10,28,37,meio
-1959,Primeira fase,22,Bloco Morgenau,10,9,18,3,3,12,24,53,meio
-1959,Primeira fase,22,Palestra Itália,11,2,19,0,2,17,14,57,meio
-1959,Primeira fase,23,Coritiba,1,30,18,13,4,1,51,25,meio
-1959,Primeira fase,23,Caramuru,2,24,18,11,2,5,36,21,meio
-1959,Primeira fase,23,Ferroviário-PR,3,23,17,10,3,4,43,30,meio
-1959,Primeira fase,23,Guarani-PR,4,23,17,10,3,4,39,26,meio
-1959,Primeira fase,23,Athletico-PR,5,20,18,8,4,6,39,29,meio
-1959,Primeira fase,23,Operário-PR,6,17,17,8,1,8,48,33,meio
-1959,Primeira fase,23,Água Verde,7,17,18,8,1,9,34,31,meio
-1959,Primeira fase,23,Britânia,8,17,19,6,5,8,27,41,meio
-1959,Primeira fase,23,Rio Branco-PR,9,16,19,7,2,10,30,39,meio
-1959,Primeira fase,23,Bloco Morgenau,10,10,19,3,4,12,24,53,meio
-1959,Primeira fase,23,Palestra Itália,11,3,20,0,3,17,17,60,meio
-1959,Primeira fase,24,Coritiba,1,30,18,13,4,1,51,25,meio
-1959,Primeira fase,24,Caramuru,2,24,18,11,2,5,36,21,meio
-1959,Primeira fase,24,Ferroviário-PR,3,24,18,10,4,4,44,31,meio
-1959,Primeira fase,24,Guarani-PR,4,23,18,10,3,5,40,29,meio
-1959,Primeira fase,24,Athletico-PR,5,21,19,8,5,6,41,31,meio
-1959,Primeira fase,24,Operário-PR,6,18,18,8,2,8,50,35,meio
-1959,Primeira fase,24,Água Verde,7,18,19,8,2,9,35,32,meio
-1959,Primeira fase,24,Rio Branco-PR,8,18,20,8,2,10,33,40,meio
-1959,Primeira fase,24,Britânia,9,17,19,6,5,8,27,41,meio
-1959,Primeira fase,24,Bloco Morgenau,10,10,19,3,4,12,24,53,meio
-1959,Primeira fase,24,Palestra Itália,11,3,20,0,3,17,17,60,meio
-1959,Primeira fase,25,Coritiba,1,31,19,13,5,1,55,29,meio
-1959,Primeira fase,25,Caramuru,2,26,19,12,2,5,38,22,meio
-1959,Primeira fase,25,Ferroviário-PR,3,25,19,10,5,4,47,34,meio
-1959,Primeira fase,25,Guarani-PR,4,24,19,10,4,5,44,33,meio
-1959,Primeira fase,25,Athletico-PR,5,21,19,8,5,6,41,31,meio
-1959,Primeira fase,25,Operário-PR,6,20,19,9,2,8,54,38,meio
-1959,Primeira fase,25,Água Verde,7,18,20,8,2,10,38,36,meio
-1959,Primeira fase,25,Rio Branco-PR,8,18,20,8,2,10,33,40,meio
-1959,Primeira fase,25,Britânia,9,18,20,6,6,8,30,44,meio
-1959,Primeira fase,25,Bloco Morgenau,10,10,20,3,4,13,25,55,meio
-1959,Primeira fase,25,Palestra Itália,11,3,20,0,3,17,17,60,meio
-1972,Primeira fase,1,Colorado-PR,1,2,1,1,0,0,4,0,meio
-1972,Primeira fase,1,Paranavaí,2,2,1,1,0,0,3,1,meio
-1972,Primeira fase,1,Pontagrossense,3,2,1,1,0,0,2,0,meio
-1972,Primeira fase,1,Athletico-PR,4,2,1,1,0,0,1,0,meio
-1972,Primeira fase,1,Grêmio Maringá,5,2,1,1,0,0,1,0,meio
-1972,Primeira fase,1,Iguaçu,6,1,1,0,1,0,2,2,meio
-1972,Primeira fase,1,Pinheiros-PR,7,1,1,0,1,0,2,2,meio
-1972,Primeira fase,1,Coritiba,8,1,1,0,1,0,1,1,meio
-1972,Primeira fase,1,Londrina,9,1,1,0,1,0,1,1,meio
-1972,Primeira fase,1,Jandaia,10,0,0,0,0,0,0,0,meio
-1972,Primeira fase,1,CAFE,11,0,1,0,0,1,0,1,meio
-1972,Primeira fase,1,Rio Branco-PR,12,0,1,0,0,1,0,1,meio
-1972,Primeira fase,1,União Bandeirante,13,0,1,0,0,1,1,3,meio
-1972,Primeira fase,1,Cascavel FC,14,0,1,0,0,1,0,2,meio
-1972,Primeira fase,1,Mourãoense,15,0,1,0,0,1,0,4,meio
-1972,Primeira fase,2,Paranavaí,1,4,2,2,0,0,5,1,meio
-1972,Primeira fase,2,Colorado-PR,2,3,2,1,1,0,5,1,meio
-1972,Primeira fase,2,Pontagrossense,3,3,2,1,1,0,3,1,meio
-1972,Primeira fase,2,Pinheiros-PR,4,3,2,1,1,0,3,2,meio
-1972,Primeira fase,2,Athletico-PR,5,3,2,1,1,0,2,1,meio
-1972,Primeira fase,2,Grêmio Maringá,6,3,2,1,1,0,2,1,meio
-1972,Primeira fase,2,CAFE,7,2,2,1,0,1,2,1,meio
-1972,Primeira fase,2,Londrina,8,2,2,0,2,0,2,2,meio
-1972,Primeira fase,2,Coritiba,9,1,1,0,1,0,1,1,meio
-1972,Primeira fase,2,Jandaia,10,1,1,0,1,0,1,1,meio
-1972,Primeira fase,2,Iguaçu,11,1,2,0,1,1,2,4,meio
-1972,Primeira fase,2,Cascavel FC,12,1,2,0,1,1,1,3,meio
-1972,Primeira fase,2,Mourãoense,13,1,2,0,1,1,1,5,meio
-1972,Primeira fase,2,União Bandeirante,14,0,2,0,0,2,1,4,meio
-1972,Primeira fase,2,Rio Branco-PR,15,0,2,0,0,2,0,3,meio
-1972,Primeira fase,3,Paranavaí,1,6,3,3,0,0,7,2,meio
-1972,Primeira fase,3,Grêmio Maringá,2,5,3,2,1,0,9,2,meio
-1972,Primeira fase,3,Colorado-PR,3,5,3,2,1,0,6,1,meio
-1972,Primeira fase,3,Pinheiros-PR,4,5,3,2,1,0,4,2,meio
-1972,Primeira fase,3,Coritiba,5,3,2,1,1,0,3,1,meio
-1972,Primeira fase,3,Athletico-PR,6,3,2,1,1,0,2,1,meio
-1972,Primeira fase,3,Iguaçu,7,3,3,1,1,1,5,5,meio
-1972,Primeira fase,3,Pontagrossense,8,3,3,1,1,1,3,3,meio
-1972,Primeira fase,3,CAFE,9,2,3,1,0,2,3,3,meio
-1972,Primeira fase,3,União Bandeirante,10,2,3,1,0,2,3,5,meio
-1972,Primeira fase,3,Londrina,11,2,3,0,2,1,2,3,meio
-1972,Primeira fase,3,Jandaia,12,1,2,0,1,1,2,4,meio
-1972,Primeira fase,3,Mourãoense,13,1,3,0,1,2,2,7,meio
-1972,Primeira fase,3,Cascavel FC,14,1,3,0,1,2,2,10,meio
-1972,Primeira fase,3,Rio Branco-PR,15,0,3,0,0,3,0,4,meio
-1972,Primeira fase,4,Grêmio Maringá,1,7,4,3,1,0,12,2,meio
-1972,Primeira fase,4,Pinheiros-PR,2,7,4,3,1,0,8,2,meio
-1972,Primeira fase,4,Paranavaí,3,6,4,3,0,1,8,5,meio
-1972,Primeira fase,4,Colorado-PR,4,6,4,2,2,0,6,1,meio
-1972,Primeira fase,4,Coritiba,5,5,3,2,1,0,5,1,meio
-1972,Primeira fase,4,Athletico-PR,6,5,3,2,1,0,5,2,meio
-1972,Primeira fase,4,Londrina,7,4,4,1,2,1,4,4,meio
-1972,Primeira fase,4,Pontagrossense,8,3,4,1,1,2,4,5,meio
-1972,Primeira fase,4,União Bandeirante,9,3,4,1,1,2,3,5,meio
-1972,Primeira fase,4,Iguaçu,10,3,4,1,1,2,5,8,meio
-1972,Primeira fase,4,CAFE,11,2,3,1,0,2,3,3,meio
-1972,Primeira fase,4,Rio Branco-PR,12,2,4,1,0,3,2,5,meio
-1972,Primeira fase,4,Jandaia,13,1,3,0,1,2,2,8,meio
-1972,Primeira fase,4,Mourãoense,14,1,4,0,1,3,2,9,meio
-1972,Primeira fase,4,Cascavel FC,15,1,4,0,1,3,3,12,meio
-1972,Primeira fase,5,Pinheiros-PR,1,9,5,4,1,0,11,4,meio
-1972,Primeira fase,5,Grêmio Maringá,2,7,5,3,1,1,12,4,meio
-1972,Primeira fase,5,Coritiba,3,7,4,3,1,0,7,1,meio
-1972,Primeira fase,5,Paranavaí,4,6,5,3,0,2,8,9,meio
-1972,Primeira fase,5,Londrina,5,6,5,2,2,1,8,4,meio
-1972,Primeira fase,5,Colorado-PR,6,6,5,2,2,1,7,3,meio
-1972,Primeira fase,5,Athletico-PR,7,6,4,2,2,0,5,2,meio
-1972,Primeira fase,5,Pontagrossense,8,5,5,2,1,2,6,6,meio
-1972,Primeira fase,5,Rio Branco-PR,9,4,5,2,0,3,3,5,meio
-1972,Primeira fase,5,União Bandeirante,10,4,5,1,2,2,3,5,meio
-1972,Primeira fase,5,CAFE,11,3,4,1,1,2,5,5,meio
-1972,Primeira fase,5,Iguaçu,12,3,4,1,1,2,5,8,meio
-1972,Primeira fase,5,Mourãoense,13,2,5,0,2,3,4,11,meio
-1972,Primeira fase,5,Jandaia,14,1,4,0,1,3,2,9,meio
-1972,Primeira fase,5,Cascavel FC,15,1,5,0,1,4,5,15,meio
-1972,Primeira fase,6,Pinheiros-PR,1,10,6,4,2,0,11,4,meio
-1972,Primeira fase,6,Coritiba,2,9,5,4,1,0,10,2,meio
-1972,Primeira fase,6,Athletico-PR,3,8,5,3,2,0,7,3,meio
-1972,Primeira fase,6,Grêmio Maringá,4,7,6,3,1,2,12,7,meio
-1972,Primeira fase,6,Pontagrossense,5,7,6,3,1,2,9,6,meio
-1972,Primeira fase,6,Londrina,6,7,6,2,3,1,8,4,meio
-1972,Primeira fase,6,Paranavaí,7,6,6,3,0,3,9,12,meio
-1972,Primeira fase,6,Colorado-PR,8,6,5,2,2,1,7,3,meio
-1972,Primeira fase,6,União Bandeirante,9,6,6,2,2,2,5,6,meio
-1972,Primeira fase,6,CAFE,10,5,5,2,1,2,7,6,meio
-1972,Primeira fase,6,Rio Branco-PR,11,4,6,2,0,4,4,7,meio
-1972,Primeira fase,6,Mourãoense,12,4,6,1,2,3,6,11,meio
-1972,Primeira fase,6,Iguaçu,13,3,5,1,1,3,6,10,meio
-1972,Primeira fase,6,Jandaia,14,1,5,0,1,4,2,11,meio
-1972,Primeira fase,6,Cascavel FC,15,1,6,0,1,5,6,17,meio
-1972,Primeira fase,7,Pinheiros-PR,1,11,7,4,3,0,13,6,meio
-1972,Primeira fase,7,Athletico-PR,2,10,6,4,2,0,12,3,meio
-1972,Primeira fase,7,Coritiba,3,10,6,4,2,0,12,4,meio
-1972,Primeira fase,7,Pontagrossense,4,9,7,4,1,2,10,6,meio
-1972,Primeira fase,7,Grêmio Maringá,5,8,7,3,2,2,12,7,meio
-1972,Primeira fase,7,Londrina,6,8,7,2,4,1,8,4,meio
-1972,Primeira fase,7,Colorado-PR,7,7,6,2,3,1,7,3,meio
-1972,Primeira fase,7,Paranavaí,8,6,7,3,0,4,9,13,meio
-1972,Primeira fase,7,CAFE,9,6,6,2,2,2,7,6,meio
-1972,Primeira fase,7,União Bandeirante,10,6,6,2,2,2,5,6,meio
-1972,Primeira fase,7,Iguaçu,11,5,6,2,1,3,7,10,meio
-1972,Primeira fase,7,Rio Branco-PR,12,4,7,2,0,5,4,8,meio
-1972,Primeira fase,7,Mourãoense,13,4,7,1,2,4,6,16,meio
-1972,Primeira fase,7,Jandaia,14,2,6,0,2,4,3,12,meio
-1972,Primeira fase,7,Cascavel FC,15,2,7,0,2,5,7,18,meio
-1972,Primeira fase,8,Coritiba,1,12,7,5,2,0,15,4,meio
-1972,Primeira fase,8,Pinheiros-PR,2,12,8,4,4,0,13,6,meio
-1972,Primeira fase,8,Athletico-PR,3,11,7,4,3,0,14,5,meio
-1972,Primeira fase,8,Pontagrossense,4,10,8,4,2,2,10,6,meio
-1972,Primeira fase,8,Londrina,5,10,8,3,4,1,10,5,meio
-1972,Primeira fase,8,Colorado-PR,6,9,7,3,3,1,9,4,meio
-1972,Primeira fase,8,Grêmio Maringá,7,8,7,3,2,2,12,7,meio
-1972,Primeira fase,8,União Bandeirante,8,8,7,3,2,2,6,6,meio
-1972,Primeira fase,8,Iguaçu,9,7,7,3,1,3,10,12,meio
-1972,Primeira fase,8,Paranavaí,10,6,8,3,0,5,10,15,meio
-1972,Primeira fase,8,CAFE,11,6,7,2,2,3,7,9,meio
-1972,Primeira fase,8,Rio Branco-PR,12,4,8,2,0,6,4,9,meio
-1972,Primeira fase,8,Mourãoense,13,4,8,1,2,5,8,19,meio
-1972,Primeira fase,8,Cascavel FC,14,3,8,0,3,5,9,20,meio
-1972,Primeira fase,8,Jandaia,15,2,7,0,2,5,4,14,meio
-1972,Primeira fase,9,Coritiba,1,14,8,6,2,0,17,5,meio
-1972,Primeira fase,9,Athletico-PR,2,13,8,5,3,0,16,5,meio
-1972,Primeira fase,9,Pinheiros-PR,3,13,9,4,5,0,16,9,meio
-1972,Primeira fase,9,Pontagrossense,4,12,9,5,2,2,11,6,meio
-1972,Primeira fase,9,União Bandeirante,5,10,8,4,2,2,8,6,meio
-1972,Primeira fase,9,Colorado-PR,6,10,8,3,4,1,12,7,meio
-1972,Primeira fase,9,Londrina,7,10,9,3,4,2,10,7,meio
-1972,Primeira fase,9,Iguaçu,8,9,8,4,1,3,12,12,meio
-1972,Primeira fase,9,Paranavaí,9,8,9,4,0,5,12,16,meio
-1972,Primeira fase,9,Grêmio Maringá,10,8,8,3,2,3,13,9,meio
-1972,Primeira fase,9,CAFE,11,6,8,2,2,4,7,10,meio
-1972,Primeira fase,9,Rio Branco-PR,12,4,8,2,0,6,4,9,meio
-1972,Primeira fase,9,Mourãoense,13,4,9,1,2,6,8,21,meio
-1972,Primeira fase,9,Cascavel FC,14,3,9,0,3,6,9,22,meio
-1972,Primeira fase,9,Jandaia,15,2,8,0,2,6,5,16,meio
-1972,Primeira fase,10,Coritiba,1,15,9,6,3,0,18,6,meio
-1972,Primeira fase,10,Pontagrossense,2,14,10,6,2,2,13,7,meio
-1972,Primeira fase,10,Athletico-PR,3,14,9,5,4,0,17,6,meio
-1972,Primeira fase,10,Pinheiros-PR,4,14,10,4,6,0,17,10,meio
-1972,Primeira fase,10,Londrina,5,12,10,4,4,2,13,8,meio
-1972,Primeira fase,10,União Bandeirante,6,10,9,4,2,3,8,7,meio
-1972,Primeira fase,10,Colorado-PR,7,10,9,3,4,2,13,9,meio
-1972,Primeira fase,10,Iguaçu,8,9,9,4,1,4,13,15,meio
-1972,Primeira fase,10,Grêmio Maringá,9,9,9,3,3,3,14,10,meio
-1972,Primeira fase,10,Paranavaí,10,8,9,4,0,5,12,16,meio
-1972,Primeira fase,10,CAFE,11,8,9,3,2,4,9,11,meio
-1972,Primeira fase,10,Mourãoense,12,6,10,2,2,6,9,21,meio
-1972,Primeira fase,10,Cascavel FC,13,5,10,1,3,6,10,22,meio
-1972,Primeira fase,10,Rio Branco-PR,14,4,9,2,0,7,4,10,meio
-1972,Primeira fase,10,Jandaia,15,2,9,0,2,7,6,18,meio
-1972,Primeira fase,11,Athletico-PR,1,16,10,6,4,0,20,6,meio
-1972,Primeira fase,11,Coritiba,2,16,10,6,4,0,19,7,meio
-1972,Primeira fase,11,Pontagrossense,3,14,11,6,2,3,13,10,meio
-1972,Primeira fase,11,Pinheiros-PR,4,14,11,4,6,1,17,11,meio
-1972,Primeira fase,11,União Bandeirante,5,12,10,5,2,3,9,7,meio
-1972,Primeira fase,11,Colorado-PR,6,12,10,4,4,2,18,10,meio
-1972,Primeira fase,11,Londrina,7,12,11,4,4,3,13,9,meio
-1972,Primeira fase,11,Paranavaí,8,10,10,5,0,5,13,16,meio
-1972,Primeira fase,11,Iguaçu,9,10,10,4,2,4,14,16,meio
-1972,Primeira fase,11,Grêmio Maringá,10,10,10,3,4,3,14,10,meio
-1972,Primeira fase,11,CAFE,11,9,10,3,3,4,9,11,meio
-1972,Primeira fase,11,Mourãoense,12,6,10,2,2,6,9,21,meio
-1972,Primeira fase,11,Cascavel FC,13,6,11,1,4,6,11,23,meio
-1972,Primeira fase,11,Rio Branco-PR,14,5,10,2,1,7,5,11,meio
-1972,Primeira fase,11,Jandaia,15,2,10,0,2,8,7,23,meio
-1972,Primeira fase,12,Athletico-PR,1,18,11,7,4,0,24,7,meio
-1972,Primeira fase,12,Coritiba,2,16,11,6,4,1,19,9,meio
-1972,Primeira fase,12,Pontagrossense,3,15,12,6,3,3,14,11,meio
-1972,Primeira fase,12,União Bandeirante,4,14,11,6,2,3,11,7,meio
-1972,Primeira fase,12,Londrina,5,14,12,5,4,3,15,10,meio
-1972,Primeira fase,12,Pinheiros-PR,6,14,11,4,6,1,17,11,meio
-1972,Primeira fase,12,Colorado-PR,7,12,11,4,4,3,19,14,meio
-1972,Primeira fase,12,CAFE,8,11,11,4,3,4,12,13,meio
-1972,Primeira fase,12,Iguaçu,9,11,11,4,3,4,15,17,meio
-1972,Primeira fase,12,Grêmio Maringá,10,11,11,3,5,3,15,11,meio
-1972,Primeira fase,12,Paranavaí,11,10,11,5,0,6,15,19,meio
-1972,Primeira fase,12,Mourãoense,12,8,11,3,2,6,10,21,meio
-1972,Primeira fase,12,Cascavel FC,13,6,12,1,4,7,11,24,meio
-1972,Primeira fase,12,Rio Branco-PR,14,5,11,2,1,8,6,13,meio
-1972,Primeira fase,12,Jandaia,15,3,11,0,3,8,8,24,meio
-1972,Primeira fase,13,Athletico-PR,1,18,12,7,4,1,24,8,meio
-1972,Primeira fase,13,Coritiba,2,18,12,7,4,1,20,9,meio
-1972,Primeira fase,13,Pontagrossense,3,17,13,7,3,3,16,11,meio
-1972,Primeira fase,13,Londrina,4,16,13,6,4,3,16,10,meio
-1972,Primeira fase,13,Pinheiros-PR,5,15,12,4,7,1,17,11,meio
-1972,Primeira fase,13,União Bandeirante,6,14,12,6,2,4,11,9,meio
-1972,Primeira fase,13,Colorado-PR,7,14,12,5,4,3,20,14,meio
-1972,Primeira fase,13,Grêmio Maringá,8,13,12,4,5,3,16,11,meio
-1972,Primeira fase,13,Paranavaí,9,12,12,6,0,6,16,19,meio
-1972,Primeira fase,13,CAFE,10,12,12,4,4,4,12,13,meio
-1972,Primeira fase,13,Iguaçu,11,11,12,4,3,5,15,18,meio
-1972,Primeira fase,13,Mourãoense,12,8,12,3,2,7,10,22,meio
-1972,Primeira fase,13,Cascavel FC,13,6,12,1,4,7,11,24,meio
-1972,Primeira fase,13,Rio Branco-PR,14,5,12,2,1,9,6,14,meio
-1972,Primeira fase,13,Jandaia,15,3,12,0,3,9,8,25,meio
-1972,Primeira fase,14,Athletico-PR,1,20,13,8,4,1,28,10,meio
-1972,Primeira fase,14,Coritiba,2,18,13,7,4,2,21,12,meio
-1972,Primeira fase,14,Pontagrossense,3,17,13,7,3,3,16,11,meio
-1972,Primeira fase,14,Pinheiros-PR,4,17,13,5,7,1,23,13,meio
-1972,Primeira fase,14,União Bandeirante,5,16,13,7,2,4,12,9,meio
-1972,Primeira fase,14,Colorado-PR,6,16,13,6,4,3,23,15,meio
-1972,Primeira fase,14,Londrina,7,16,14,6,4,4,17,12,meio
-1972,Primeira fase,14,Grêmio Maringá,8,15,13,5,5,3,18,12,meio
-1972,Primeira fase,14,Paranavaí,9,14,13,7,0,6,18,20,meio
-1972,Primeira fase,14,CAFE,10,12,13,4,4,5,12,14,meio
-1972,Primeira fase,14,Iguaçu,11,11,13,4,3,6,17,22,meio
-1972,Primeira fase,14,Mourãoense,12,8,13,3,2,8,12,28,meio
-1972,Primeira fase,14,Rio Branco-PR,13,7,13,3,1,9,7,14,meio
-1972,Primeira fase,14,Cascavel FC,14,6,13,1,4,8,12,26,meio
-1972,Primeira fase,14,Jandaia,15,3,13,0,3,10,8,26,meio
-1972,Primeira fase,15,Athletico-PR,1,21,14,8,5,1,29,11,meio
-1972,Primeira fase,15,Coritiba,2,20,14,8,4,2,25,12,meio
-1972,Primeira fase,15,Colorado-PR,3,18,14,7,4,3,28,15,meio
-1972,Primeira fase,15,Pinheiros-PR,4,18,14,5,8,1,24,14,meio
-1972,Primeira fase,15,Pontagrossense,5,17,14,7,3,4,17,13,meio
-1972,Primeira fase,15,União Bandeirante,6,17,14,7,3,4,13,10,meio
-1972,Primeira fase,15,Londrina,7,16,14,6,4,4,17,12,meio
-1972,Primeira fase,15,Grêmio Maringá,8,16,14,5,6,3,19,13,meio
-1972,Primeira fase,15,Paranavaí,9,14,14,7,0,7,18,21,meio
-1972,Primeira fase,15,Iguaçu,10,13,14,5,3,6,18,22,meio
-1972,Primeira fase,15,CAFE,11,13,14,4,5,5,12,14,meio
-1972,Primeira fase,15,Mourãoense,12,10,14,4,2,8,14,29,meio
-1972,Primeira fase,15,Rio Branco-PR,13,7,14,3,1,10,7,19,meio
-1972,Primeira fase,15,Cascavel FC,14,6,14,1,4,9,12,30,meio
-1972,Primeira fase,15,Jandaia,15,4,14,0,4,10,8,26,meio
-1972,Primeira fase,16,Athletico-PR,1,23,15,9,5,1,33,12,meio
-1972,Primeira fase,16,Coritiba,2,22,15,9,4,2,29,12,meio
-1972,Primeira fase,16,Colorado-PR,3,20,15,8,4,3,29,15,meio
-1972,Primeira fase,16,Pinheiros-PR,4,20,15,6,8,1,26,15,meio
-1972,Primeira fase,16,Pontagrossense,5,19,15,8,3,4,19,14,meio
-1972,Primeira fase,16,União Bandeirante,6,17,15,7,3,5,13,12,meio
-1972,Primeira fase,16,Paranavaí,7,16,15,8,0,7,20,21,meio
-1972,Primeira fase,16,Londrina,8,16,15,6,4,5,17,16,meio
-1972,Primeira fase,16,Grêmio Maringá,9,16,15,5,6,4,20,15,meio
-1972,Primeira fase,16,Iguaçu,10,13,15,5,3,7,19,24,meio
-1972,Primeira fase,16,CAFE,11,13,15,4,5,6,13,18,meio
-1972,Primeira fase,16,Mourãoense,12,10,15,4,2,9,14,30,meio
-1972,Primeira fase,16,Rio Branco-PR,13,9,15,4,1,10,9,20,meio
-1972,Primeira fase,16,Cascavel FC,14,6,15,1,4,10,13,32,meio
-1972,Primeira fase,16,Jandaia,15,4,14,0,4,10,8,26,meio
-1972,Primeira fase,17,Athletico-PR,1,25,16,10,5,1,39,12,meio
-1972,Primeira fase,17,Colorado-PR,2,22,16,9,4,3,33,16,meio
-1972,Primeira fase,17,Coritiba,3,22,15,9,4,2,29,12,meio
-1972,Primeira fase,17,Pinheiros-PR,4,22,16,7,8,1,27,15,meio
-1972,Primeira fase,17,Pontagrossense,5,20,16,8,4,4,20,15,meio
-1972,Primeira fase,17,Grêmio Maringá,6,18,16,6,6,4,22,16,meio
-1972,Primeira fase,17,União Bandeirante,7,17,16,7,3,6,13,13,meio
-1972,Primeira fase,17,Londrina,8,17,16,6,5,5,18,17,meio
-1972,Primeira fase,17,Paranavaí,9,16,16,8,0,8,22,25,meio
-1972,Primeira fase,17,Iguaçu,10,15,16,6,3,7,22,26,meio
-1972,Primeira fase,17,CAFE,11,13,16,4,5,7,15,21,meio
-1972,Primeira fase,17,Rio Branco-PR,12,11,16,5,1,10,13,22,meio
-1972,Primeira fase,17,Mourãoense,13,10,16,4,2,10,15,32,meio
-1972,Primeira fase,17,Cascavel FC,14,6,16,1,4,11,14,36,meio
-1972,Primeira fase,17,Jandaia,15,4,15,0,4,11,8,32,meio
-1972,Primeira fase,18,Athletico-PR,1,25,16,10,5,1,39,12,meio
-1972,Primeira fase,18,Coritiba,2,24,16,10,4,2,33,12,meio
-1972,Primeira fase,18,Colorado-PR,3,24,17,10,4,3,35,17,meio
-1972,Primeira fase,18,Pinheiros-PR,4,24,17,8,8,1,31,15,meio
-1972,Primeira fase,18,Pontagrossense,5,20,17,8,4,5,20,19,meio
-1972,Primeira fase,18,Grêmio Maringá,6,19,17,6,7,4,23,17,meio
-1972,Primeira fase,18,União Bandeirante,7,18,17,7,4,6,14,14,meio
-1972,Primeira fase,18,Paranavaí,8,17,17,8,1,8,23,26,meio
-1972,Primeira fase,18,Iguaçu,9,17,17,7,3,7,25,27,meio
-1972,Primeira fase,18,Londrina,10,17,17,6,5,6,19,19,meio
-1972,Primeira fase,18,CAFE,11,14,17,4,6,7,16,22,meio
-1972,Primeira fase,18,Rio Branco-PR,12,11,17,5,1,11,13,26,meio
-1972,Primeira fase,18,Mourãoense,13,11,17,4,3,10,16,33,meio
-1972,Primeira fase,18,Cascavel FC,14,7,17,1,5,11,15,37,meio
-1972,Primeira fase,18,Jandaia,15,4,16,0,4,12,9,35,meio
-1972,Primeira fase,19,Athletico-PR,1,27,17,11,5,1,41,12,meio
-1972,Primeira fase,19,Coritiba,2,26,17,11,4,2,35,12,meio
-1972,Primeira fase,19,Pinheiros-PR,3,26,18,9,8,1,34,16,meio
-1972,Primeira fase,19,Colorado-PR,4,25,18,10,5,3,36,18,meio
-1972,Primeira fase,19,Pontagrossense,5,22,18,9,4,5,23,19,meio
-1972,Primeira fase,19,Iguaçu,6,19,18,8,3,7,27,28,meio
-1972,Primeira fase,19,União Bandeirante,7,19,18,7,5,6,15,15,meio
-1972,Primeira fase,19,Grêmio Maringá,8,19,18,6,7,5,24,19,meio
-1972,Primeira fase,19,Londrina,9,18,18,6,6,6,21,21,meio
-1972,Primeira fase,19,Paranavaí,10,17,18,8,1,9,23,28,meio
-1972,Primeira fase,19,CAFE,11,14,17,4,6,7,16,22,meio
-1972,Primeira fase,19,Rio Branco-PR,12,11,18,5,1,12,13,29,meio
-1972,Primeira fase,19,Mourãoense,13,11,18,4,3,11,16,35,meio
-1972,Primeira fase,19,Cascavel FC,14,8,18,1,6,11,17,39,meio
-1972,Primeira fase,19,Jandaia,15,4,17,0,4,13,10,38,meio
-1972,Primeira fase,20,Athletico-PR,1,29,18,12,5,1,42,12,meio
-1972,Primeira fase,20,Coritiba,2,28,18,12,4,2,37,13,meio
-1972,Primeira fase,20,Pinheiros-PR,3,28,19,10,8,1,36,17,meio
-1972,Primeira fase,20,Colorado-PR,4,27,19,11,5,3,38,19,meio
-1972,Primeira fase,20,Pontagrossense,5,22,19,9,4,6,24,21,meio
-1972,Primeira fase,20,Londrina,6,20,19,7,6,6,23,21,meio
-1972,Primeira fase,20,Iguaçu,7,19,18,8,3,7,27,28,meio
-1972,Primeira fase,20,União Bandeirante,8,19,19,7,5,7,15,16,meio
-1972,Primeira fase,20,Grêmio Maringá,9,19,19,6,7,6,25,21,meio
-1972,Primeira fase,20,Paranavaí,10,17,19,8,1,10,23,30,meio
-1972,Primeira fase,20,CAFE,11,16,18,5,6,7,18,22,meio
-1972,Primeira fase,20,Rio Branco-PR,12,13,19,6,1,12,17,29,meio
-1972,Primeira fase,20,Mourãoense,13,11,19,4,3,12,16,37,meio
-1972,Primeira fase,20,Cascavel FC,14,8,19,1,6,12,18,41,meio
-1972,Primeira fase,20,Jandaia,15,4,18,0,4,14,10,42,meio
-1972,Primeira fase,21,Athletico-PR,1,31,19,13,5,1,47,13,meio
-1972,Primeira fase,21,Coritiba,2,30,19,13,4,2,41,13,meio
-1972,Primeira fase,21,Pinheiros-PR,3,28,20,10,8,2,36,18,meio
-1972,Primeira fase,21,Colorado-PR,4,27,19,11,5,3,38,19,meio
-1972,Primeira fase,21,Pontagrossense,5,23,20,9,5,6,25,22,meio
-1972,Primeira fase,21,Londrina,6,22,20,8,6,6,24,21,meio
-1972,Primeira fase,21,União Bandeirante,7,21,20,8,5,7,19,19,meio
-1972,Primeira fase,21,Grêmio Maringá,8,20,20,6,8,6,26,22,meio
-1972,Primeira fase,21,Iguaçu,9,19,19,8,3,8,30,32,meio
-1972,Primeira fase,21,Paranavaí,10,17,20,8,1,11,23,34,meio
-1972,Primeira fase,21,CAFE,11,16,19,5,6,8,19,25,meio
-1972,Primeira fase,21,Rio Branco-PR,12,13,20,6,1,13,18,34,meio
-1972,Primeira fase,21,Mourãoense,13,13,20,5,3,12,18,37,meio
-1972,Primeira fase,21,Cascavel FC,14,10,20,2,6,12,21,42,meio
-1972,Primeira fase,21,Jandaia,15,4,19,0,4,15,10,44,meio
-1972,Primeira fase,22,Athletico-PR,1,33,20,14,5,1,49,13,meio
-1972,Primeira fase,22,Coritiba,2,32,20,14,4,2,44,13,meio
-1972,Primeira fase,22,Colorado-PR,3,29,20,12,5,3,41,20,meio
-1972,Primeira fase,22,Pinheiros-PR,4,28,21,10,8,3,36,21,meio
-1972,Primeira fase,22,Pontagrossense,5,25,21,10,5,6,26,22,meio
-1972,Primeira fase,22,Londrina,6,22,21,8,6,7,25,23,meio
-1972,Primeira fase,22,União Bandeirante,7,21,20,8,5,7,19,19,meio
-1972,Primeira fase,22,Grêmio Maringá,8,20,21,6,8,7,27,25,meio
-1972,Primeira fase,22,Iguaçu,9,19,20,8,3,9,31,34,meio
-1972,Primeira fase,22,CAFE,10,18,20,6,6,8,21,26,meio
-1972,Primeira fase,22,Paranavaí,11,17,21,8,1,12,23,35,meio
-1972,Primeira fase,22,Rio Branco-PR,12,15,21,7,1,13,20,35,meio
-1972,Primeira fase,22,Mourãoense,13,13,21,5,3,13,18,39,meio
-1972,Primeira fase,22,Cascavel FC,14,11,21,2,7,12,21,42,meio
-1972,Primeira fase,22,Jandaia,15,5,20,0,5,15,10,44,meio
-1972,Primeira fase,23,Athletico-PR,1,35,21,15,5,1,54,13,meio
-1972,Primeira fase,23,Coritiba,2,34,21,15,4,2,45,13,meio
-1972,Primeira fase,23,Colorado-PR,3,30,21,12,6,3,43,22,meio
-1972,Primeira fase,23,Pinheiros-PR,4,30,22,11,8,3,38,21,meio
-1972,Primeira fase,23,Pontagrossense,5,25,22,10,5,7,26,24,meio
-1972,Primeira fase,23,Londrina,6,24,22,9,6,7,32,24,meio
-1972,Primeira fase,23,União Bandeirante,7,23,21,9,5,7,23,19,meio
-1972,Primeira fase,23,Iguaçu,8,21,21,9,3,9,33,34,meio
-1972,Primeira fase,23,Grêmio Maringá,9,20,21,6,8,7,27,25,meio
-1972,Primeira fase,23,Paranavaí,10,18,22,8,2,12,25,37,meio
-1972,Primeira fase,23,CAFE,11,18,21,6,6,9,21,27,meio
-1972,Primeira fase,23,Rio Branco-PR,12,15,22,7,1,14,20,39,meio
-1972,Primeira fase,23,Mourãoense,13,13,22,5,3,14,18,41,meio
-1972,Primeira fase,23,Cascavel FC,14,11,22,2,7,13,21,47,meio
-1972,Primeira fase,23,Jandaia,15,5,21,0,5,16,11,51,meio
-1972,Primeira fase,24,Coritiba,1,36,22,16,4,2,50,13,meio
-1972,Primeira fase,24,Athletico-PR,2,36,22,15,6,1,54,13,meio
-1972,Primeira fase,24,Colorado-PR,3,32,22,13,6,3,49,24,meio
-1972,Primeira fase,24,Pinheiros-PR,4,30,23,11,8,4,40,27,meio
-1972,Primeira fase,24,Pontagrossense,5,27,23,11,5,7,29,25,meio
-1972,Primeira fase,24,Londrina,6,25,23,9,7,7,32,24,meio
-1972,Primeira fase,24,União Bandeirante,7,24,22,9,6,7,24,20,meio
-1972,Primeira fase,24,Iguaçu,8,23,22,10,3,9,34,34,meio
-1972,Primeira fase,24,Grêmio Maringá,9,22,22,7,8,7,28,25,meio
-1972,Primeira fase,24,Paranavaí,10,18,23,8,2,13,25,38,meio
-1972,Primeira fase,24,CAFE,11,18,22,6,6,10,22,30,meio
-1972,Primeira fase,24,Rio Branco-PR,12,15,22,7,1,14,20,39,meio
-1972,Primeira fase,24,Mourãoense,13,14,23,5,4,14,19,42,meio
-1972,Primeira fase,24,Cascavel FC,14,11,23,2,7,14,21,48,meio
-1972,Primeira fase,24,Jandaia,15,5,22,0,5,17,11,56,meio
-1972,Primeira fase,25,Coritiba,1,37,23,16,5,2,51,14,meio
-1972,Primeira fase,25,Athletico-PR,2,37,23,15,7,1,55,14,meio
-1972,Primeira fase,25,Colorado-PR,3,34,23,14,6,3,52,24,meio
-1972,Primeira fase,25,Pinheiros-PR,4,30,24,11,8,5,41,31,meio
-1972,Primeira fase,25,Pontagrossense,5,29,24,12,5,7,32,25,meio
-1972,Primeira fase,25,União Bandeirante,6,26,23,10,6,7,27,21,meio
-1972,Primeira fase,25,Londrina,7,26,24,9,8,7,32,24,meio
-1972,Primeira fase,25,Iguaçu,8,24,23,10,4,9,34,34,meio
-1972,Primeira fase,25,Grêmio Maringá,9,24,23,8,8,7,32,26,meio
-1972,Primeira fase,25,Paranavaí,10,18,23,8,2,13,25,38,meio
-1972,Primeira fase,25,CAFE,11,18,23,6,6,11,22,33,meio
-1972,Primeira fase,25,Rio Branco-PR,12,17,23,8,1,14,22,39,meio
-1972,Primeira fase,25,Mourãoense,13,14,24,5,4,15,19,44,meio
-1972,Primeira fase,25,Cascavel FC,14,11,24,2,7,15,22,51,meio
-1972,Primeira fase,25,Jandaia,15,5,23,0,5,18,11,59,meio
-1972,Primeira fase,26,Coritiba,1,39,24,17,5,2,52,14,meio
-1972,Primeira fase,26,Athletico-PR,2,39,24,16,7,1,57,15,meio
-1972,Primeira fase,26,Colorado-PR,3,36,24,15,6,3,54,24,meio
-1972,Primeira fase,26,Pinheiros-PR,4,30,25,11,8,6,41,34,meio
-1972,Primeira fase,26,Pontagrossense,5,29,25,12,5,8,33,27,meio
-1972,Primeira fase,26,União Bandeirante,6,27,24,10,7,7,28,22,meio
-1972,Primeira fase,26,Londrina,7,27,25,9,9,7,33,25,meio
-1972,Primeira fase,26,Grêmio Maringá,8,25,24,8,9,7,33,27,meio
-1972,Primeira fase,26,Iguaçu,9,24,24,10,4,10,34,35,meio
-1972,Primeira fase,26,Paranavaí,10,20,24,9,2,13,28,38,meio
-1972,Primeira fase,26,CAFE,11,19,24,6,7,11,23,34,meio
-1972,Primeira fase,26,Rio Branco-PR,12,17,24,8,1,15,22,44,meio
-1972,Primeira fase,26,Mourãoense,13,14,24,5,4,15,19,44,meio
-1972,Primeira fase,26,Cascavel FC,14,13,25,3,7,15,27,51,meio
-1972,Primeira fase,26,Jandaia,15,5,24,0,5,19,11,61,meio
-1972,Primeira fase,27,Coritiba,1,40,25,17,6,2,53,15,meio
-1972,Primeira fase,27,Athletico-PR,2,40,25,16,8,1,58,16,meio
-1972,Primeira fase,27,Colorado-PR,3,37,25,15,7,3,55,25,meio
-1972,Primeira fase,27,Pontagrossense,4,30,26,12,6,8,33,27,meio
-1972,Primeira fase,27,Pinheiros-PR,5,30,25,11,8,6,41,34,meio
-1972,Primeira fase,27,União Bandeirante,6,28,25,10,8,7,29,23,meio
-1972,Primeira fase,27,Londrina,7,28,26,9,10,7,34,26,meio
-1972,Primeira fase,27,Grêmio Maringá,8,26,25,8,10,7,34,28,meio
-1972,Primeira fase,27,Iguaçu,9,25,25,10,5,10,34,35,meio
-1972,Primeira fase,27,Paranavaí,10,22,25,10,2,13,29,38,meio
-1972,Primeira fase,27,CAFE,11,19,25,6,7,12,23,35,meio
-1972,Primeira fase,27,Rio Branco-PR,12,18,25,8,2,15,23,45,meio
-1972,Primeira fase,27,Cascavel FC,13,15,26,4,7,15,30,51,meio
-1972,Primeira fase,27,Mourãoense,14,14,25,5,4,16,19,47,meio
-1972,Primeira fase,27,Jandaia,15,6,25,0,6,19,12,62,meio
-1972,Primeira fase,28,Coritiba,1,42,26,18,6,2,54,15,meio
-1972,Primeira fase,28,Athletico-PR,2,42,26,17,8,1,61,16,meio
-1972,Primeira fase,28,Colorado-PR,3,38,26,15,8,3,55,25,meio
-1972,Primeira fase,28,Pinheiros-PR,4,32,26,12,8,6,44,34,meio
-1972,Primeira fase,28,Pontagrossense,5,31,27,12,7,8,33,27,meio
-1972,Primeira fase,28,Londrina,6,30,27,10,10,7,36,27,meio
-1972,Primeira fase,28,União Bandeirante,7,29,26,10,9,7,29,23,meio
-1972,Primeira fase,28,Iguaçu,8,26,26,10,6,10,34,35,meio
-1972,Primeira fase,28,Grêmio Maringá,9,26,26,8,10,8,34,31,meio
-1972,Primeira fase,28,Paranavaí,10,24,26,11,2,13,33,39,meio
-1972,Primeira fase,28,CAFE,11,19,26,6,7,13,23,38,meio
-1972,Primeira fase,28,Rio Branco-PR,12,18,26,8,2,16,23,46,meio
-1972,Primeira fase,28,Cascavel FC,13,15,26,4,7,15,30,51,meio
-1972,Primeira fase,28,Mourãoense,14,14,26,5,4,17,20,49,meio
-1972,Primeira fase,28,Jandaia,15,6,26,0,6,20,13,66,meio
-1972,Primeira fase,29,Coritiba,1,43,27,18,7,2,56,17,meio
-1972,Primeira fase,29,Athletico-PR,2,43,27,17,9,1,63,18,meio
-1972,Primeira fase,29,Colorado-PR,3,39,27,15,9,3,57,27,meio
-1972,Primeira fase,29,Pinheiros-PR,4,33,27,12,9,6,44,34,meio
-1972,Primeira fase,29,Pontagrossense,5,31,27,12,7,8,33,27,meio
-1972,Primeira fase,29,União Bandeirante,6,31,27,11,9,7,35,24,meio
-1972,Primeira fase,29,Londrina,7,31,28,10,11,7,36,27,meio
-1972,Primeira fase,29,Iguaçu,8,27,27,10,7,10,36,37,meio
-1972,Primeira fase,29,Grêmio Maringá,9,27,27,8,11,8,34,31,meio
-1972,Primeira fase,29,Paranavaí,10,25,27,11,3,13,34,40,meio
-1972,Primeira fase,29,Rio Branco-PR,11,20,27,9,2,16,24,46,meio
-1972,Primeira fase,29,CAFE,12,19,27,6,7,14,23,39,meio
-1972,Primeira fase,29,Cascavel FC,13,16,27,4,8,15,31,52,meio
-1972,Primeira fase,29,Mourãoense,14,15,27,5,5,17,20,49,meio
-1972,Primeira fase,29,Jandaia,15,6,27,0,6,21,14,72,meio
-1972,Primeira fase,30,Coritiba,1,45,28,19,7,2,58,18,meio
-1972,Primeira fase,30,Athletico-PR,2,45,28,18,9,1,68,18,meio
-1972,Primeira fase,30,Colorado-PR,3,41,28,16,9,3,60,28,meio
-1972,Primeira fase,30,Pontagrossense,4,33,28,13,7,8,34,27,meio
-1972,Primeira fase,30,Pinheiros-PR,5,33,28,12,9,7,44,39,meio
-1972,Primeira fase,30,União Bandeirante,6,31,28,11,9,8,35,28,meio
-1972,Primeira fase,30,Londrina,7,31,28,10,11,7,36,27,meio
-1972,Primeira fase,30,Grêmio Maringá,8,29,28,9,11,8,38,31,meio
-1972,Primeira fase,30,Iguaçu,9,28,28,10,8,10,38,39,meio
-1972,Primeira fase,30,Paranavaí,10,26,28,11,4,13,36,42,meio
-1972,Primeira fase,30,CAFE,11,21,28,7,7,14,25,39,meio
-1972,Primeira fase,30,Rio Branco-PR,12,20,28,9,2,17,25,49,meio
-1972,Primeira fase,30,Cascavel FC,13,16,28,4,8,16,32,54,meio
-1972,Primeira fase,30,Mourãoense,14,15,28,5,5,18,20,50,meio
-1972,Primeira fase,30,Jandaia,15,6,28,0,6,22,14,74,meio
+1959,Fase única,1,Coritiba,1,2,1,1,0,0,6,0,meio
+1959,Fase única,1,Rio Branco-PR,2,2,1,1,0,0,3,0,meio
+1959,Fase única,1,Ferroviário-PR,3,2,1,1,0,0,3,1,meio
+1959,Fase única,1,Água Verde,4,2,1,1,0,0,3,1,meio
+1959,Fase única,1,Guarani-PR,5,2,1,1,0,0,1,0,meio
+1959,Fase única,1,Athletico-PR,6,0,0,0,0,0,0,0,meio
+1959,Fase única,1,Caramuru,7,0,1,0,0,1,0,1,meio
+1959,Fase única,1,Bloco Morgenau,8,0,1,0,0,1,1,3,meio
+1959,Fase única,1,Palestra Itália,9,0,1,0,0,1,1,3,meio
+1959,Fase única,1,Operário-PR,10,0,1,0,0,1,0,3,meio
+1959,Fase única,1,Britânia,11,0,1,0,0,1,0,6,meio
+1959,Fase única,2,Coritiba,1,4,2,2,0,0,8,0,meio
+1959,Fase única,2,Ferroviário-PR,2,4,2,2,0,0,7,1,meio
+1959,Fase única,2,Operário-PR,3,2,2,1,0,1,6,3,meio
+1959,Fase única,2,Athletico-PR,4,2,1,1,0,0,2,0,meio
+1959,Fase única,2,Água Verde,5,2,2,1,0,1,3,2,meio
+1959,Fase única,2,Guarani-PR,6,2,1,1,0,0,1,0,meio
+1959,Fase única,2,Rio Branco-PR,7,2,2,1,0,1,3,4,meio
+1959,Fase única,2,Britânia,8,2,2,1,0,1,1,6,meio
+1959,Fase única,2,Caramuru,9,0,2,0,0,2,0,3,meio
+1959,Fase única,2,Palestra Itália,10,0,2,0,0,2,1,5,meio
+1959,Fase única,2,Bloco Morgenau,11,0,2,0,0,2,1,9,meio
+1959,Fase única,3,Coritiba,1,6,3,3,0,0,13,3,meio
+1959,Fase única,3,Ferroviário-PR,2,4,3,2,0,1,8,4,meio
+1959,Fase única,3,Athletico-PR,3,4,2,2,0,0,5,1,meio
+1959,Fase única,3,Guarani-PR,4,4,2,2,0,0,4,2,meio
+1959,Fase única,3,Rio Branco-PR,5,4,3,2,0,1,6,5,meio
+1959,Fase única,3,Operário-PR,6,2,3,1,0,2,9,8,meio
+1959,Fase única,3,Água Verde,7,2,2,1,0,1,3,2,meio
+1959,Fase única,3,Caramuru,8,2,3,1,0,2,3,4,meio
+1959,Fase única,3,Britânia,9,2,3,1,0,2,2,9,meio
+1959,Fase única,3,Palestra Itália,10,0,3,0,0,3,2,8,meio
+1959,Fase única,3,Bloco Morgenau,11,0,3,0,0,3,3,12,meio
+1959,Fase única,4,Coritiba,1,8,4,4,0,0,16,4,meio
+1959,Fase única,4,Guarani-PR,2,6,3,3,0,0,7,3,meio
+1959,Fase única,4,Rio Branco-PR,3,6,4,3,0,1,8,5,meio
+1959,Fase única,4,Água Verde,4,4,3,2,0,1,9,2,meio
+1959,Fase única,4,Ferroviário-PR,5,4,3,2,0,1,8,4,meio
+1959,Fase única,4,Athletico-PR,6,4,3,2,0,1,5,3,meio
+1959,Fase única,4,Caramuru,7,3,4,1,1,2,5,6,meio
+1959,Fase única,4,Britânia,8,3,4,1,1,2,4,11,meio
+1959,Fase única,4,Operário-PR,9,2,4,1,0,3,10,11,meio
+1959,Fase única,4,Palestra Itália,10,0,4,0,0,4,3,11,meio
+1959,Fase única,4,Bloco Morgenau,11,0,4,0,0,4,3,18,meio
+1959,Fase única,5,Coritiba,1,9,5,4,1,0,17,5,meio
+1959,Fase única,5,Rio Branco-PR,2,8,5,4,0,1,11,7,meio
+1959,Fase única,5,Ferroviário-PR,3,6,4,3,0,1,10,4,meio
+1959,Fase única,5,Guarani-PR,4,6,4,3,0,1,9,6,meio
+1959,Fase única,5,Caramuru,5,5,5,2,1,2,9,6,meio
+1959,Fase única,5,Athletico-PR,6,5,4,2,1,1,6,4,meio
+1959,Fase única,5,Água Verde,7,4,4,2,0,2,9,4,meio
+1959,Fase única,5,Britânia,8,4,5,1,2,2,5,12,meio
+1959,Fase única,5,Operário-PR,9,2,4,1,0,3,10,11,meio
+1959,Fase única,5,Palestra Itália,10,1,5,0,1,4,4,12,meio
+1959,Fase única,5,Bloco Morgenau,11,0,5,0,0,5,3,22,meio
+1959,Fase única,6,Coritiba,1,9,5,4,1,0,17,5,meio
+1959,Fase única,6,Ferroviário-PR,2,8,5,4,0,1,12,5,meio
+1959,Fase única,6,Guarani-PR,3,8,5,4,0,1,12,8,meio
+1959,Fase única,6,Rio Branco-PR,4,8,6,4,0,2,11,9,meio
+1959,Fase única,6,Água Verde,5,6,5,3,0,2,11,4,meio
+1959,Fase única,6,Athletico-PR,6,5,5,2,1,2,8,7,meio
+1959,Fase única,6,Caramuru,7,5,6,2,1,3,9,9,meio
+1959,Fase única,6,Operário-PR,8,4,5,2,0,3,13,11,meio
+1959,Fase única,6,Britânia,9,4,6,1,2,3,6,14,meio
+1959,Fase única,6,Palestra Itália,10,1,5,0,1,4,4,12,meio
+1959,Fase única,6,Bloco Morgenau,11,0,5,0,0,5,3,22,meio
+1959,Fase única,7,Guarani-PR,1,10,6,5,0,1,15,9,meio
+1959,Fase única,7,Coritiba,2,9,6,4,1,1,18,8,meio
+1959,Fase única,7,Água Verde,3,8,6,4,0,2,14,6,meio
+1959,Fase única,7,Ferroviário-PR,4,8,6,4,0,2,14,12,meio
+1959,Fase única,7,Rio Branco-PR,5,8,6,4,0,2,11,9,meio
+1959,Fase única,7,Athletico-PR,6,7,6,3,1,2,15,9,meio
+1959,Fase única,7,Caramuru,7,5,6,2,1,3,9,9,meio
+1959,Fase única,7,Operário-PR,8,4,6,2,0,4,15,14,meio
+1959,Fase única,7,Britânia,9,4,6,1,2,3,6,14,meio
+1959,Fase única,7,Bloco Morgenau,10,2,6,1,0,5,8,23,meio
+1959,Fase única,7,Palestra Itália,11,1,6,0,1,5,5,17,meio
+1959,Fase única,8,Guarani-PR,1,12,7,6,0,1,17,9,meio
+1959,Fase única,8,Coritiba,2,11,7,5,1,1,23,11,meio
+1959,Fase única,8,Ferroviário-PR,3,10,7,5,0,2,16,13,meio
+1959,Fase única,8,Água Verde,4,8,7,4,0,3,17,11,meio
+1959,Fase única,8,Rio Branco-PR,5,8,7,4,0,3,12,11,meio
+1959,Fase única,8,Athletico-PR,6,7,6,3,1,2,15,9,meio
+1959,Fase única,8,Caramuru,7,7,7,3,1,3,11,10,meio
+1959,Fase única,8,Britânia,8,6,7,2,2,3,9,15,meio
+1959,Fase única,8,Operário-PR,9,4,7,2,0,5,16,16,meio
+1959,Fase única,8,Bloco Morgenau,10,2,7,1,0,6,9,26,meio
+1959,Fase única,8,Palestra Itália,11,1,7,0,1,6,5,19,meio
+1959,Fase única,9,Coritiba,1,13,8,6,1,1,27,12,meio
+1959,Fase única,9,Guarani-PR,2,12,7,6,0,1,17,9,meio
+1959,Fase única,9,Ferroviário-PR,3,11,8,5,1,2,17,14,meio
+1959,Fase única,9,Athletico-PR,4,9,7,4,1,2,18,11,meio
+1959,Fase única,9,Caramuru,5,9,8,4,1,3,15,10,meio
+1959,Fase única,9,Água Verde,6,8,8,4,0,4,17,15,meio
+1959,Fase única,9,Rio Branco-PR,7,8,8,4,0,4,13,15,meio
+1959,Fase única,9,Britânia,8,8,8,3,2,3,10,15,meio
+1959,Fase única,9,Operário-PR,9,4,8,2,0,6,16,17,meio
+1959,Fase única,9,Bloco Morgenau,10,2,8,1,0,7,11,29,meio
+1959,Fase única,9,Palestra Itália,11,2,8,0,2,6,6,20,meio
+1959,Fase única,10,Coritiba,1,13,8,6,1,1,27,12,meio
+1959,Fase única,10,Guarani-PR,2,13,8,6,1,1,18,10,meio
+1959,Fase única,10,Caramuru,3,11,9,5,1,3,18,11,meio
+1959,Fase única,10,Ferroviário-PR,4,11,8,5,1,2,17,14,meio
+1959,Fase única,10,Athletico-PR,5,9,8,4,1,3,19,15,meio
+1959,Fase única,10,Britânia,6,9,9,3,3,3,11,16,meio
+1959,Fase única,10,Água Verde,7,8,8,4,0,4,17,15,meio
+1959,Fase única,10,Rio Branco-PR,8,8,9,4,0,5,13,16,meio
+1959,Fase única,10,Operário-PR,9,6,9,3,0,6,20,18,meio
+1959,Fase única,10,Bloco Morgenau,10,4,9,2,0,7,12,29,meio
+1959,Fase única,10,Palestra Itália,11,2,9,0,2,7,7,23,meio
+1959,Fase única,11,Coritiba,1,15,9,7,1,1,31,14,meio
+1959,Fase única,11,Guarani-PR,2,15,9,7,1,1,21,10,meio
+1959,Fase única,11,Caramuru,3,13,10,6,1,3,21,11,meio
+1959,Fase única,11,Ferroviário-PR,4,11,9,5,1,3,19,18,meio
+1959,Fase única,11,Athletico-PR,5,9,9,4,1,4,19,18,meio
+1959,Fase única,11,Britânia,6,9,9,3,3,3,11,16,meio
+1959,Fase única,11,Água Verde,7,8,9,4,0,5,17,18,meio
+1959,Fase única,11,Rio Branco-PR,8,8,9,4,0,5,13,16,meio
+1959,Fase única,11,Operário-PR,9,6,9,3,0,6,20,18,meio
+1959,Fase única,11,Bloco Morgenau,10,4,9,2,0,7,12,29,meio
+1959,Fase única,11,Palestra Itália,11,2,9,0,2,7,7,23,meio
+1959,Fase única,12,Coritiba,1,16,10,7,2,1,32,15,meio
+1959,Fase única,12,Guarani-PR,2,15,10,7,1,2,24,14,meio
+1959,Fase única,12,Caramuru,3,13,10,6,1,3,21,11,meio
+1959,Fase única,12,Ferroviário-PR,4,13,10,6,1,3,23,21,meio
+1959,Fase única,12,Britânia,5,11,10,4,3,3,14,18,meio
+1959,Fase única,12,Água Verde,6,10,10,5,0,5,20,19,meio
+1959,Fase única,12,Athletico-PR,7,9,10,4,1,5,20,21,meio
+1959,Fase única,12,Operário-PR,8,8,10,4,0,6,24,20,meio
+1959,Fase única,12,Rio Branco-PR,9,8,10,4,0,6,15,19,meio
+1959,Fase única,12,Bloco Morgenau,10,5,10,2,1,7,13,30,meio
+1959,Fase única,12,Palestra Itália,11,2,10,0,2,8,9,27,meio
+1959,Fase única,13,Coritiba,1,17,11,7,3,1,34,17,meio
+1959,Fase única,13,Guarani-PR,2,15,10,7,1,2,24,14,meio
+1959,Fase única,13,Ferroviário-PR,3,15,11,7,1,3,25,21,meio
+1959,Fase única,13,Caramuru,4,13,10,6,1,3,21,11,meio
+1959,Fase única,13,Água Verde,5,12,11,6,0,5,24,19,meio
+1959,Fase única,13,Britânia,6,11,11,4,3,4,14,21,meio
+1959,Fase única,13,Operário-PR,7,10,11,5,0,6,27,20,meio
+1959,Fase única,13,Athletico-PR,8,9,10,4,1,5,20,21,meio
+1959,Fase única,13,Rio Branco-PR,9,8,11,4,0,7,15,21,meio
+1959,Fase única,13,Bloco Morgenau,10,6,11,2,2,7,15,32,meio
+1959,Fase única,13,Palestra Itália,11,2,11,0,2,9,9,31,meio
+1959,Fase única,14,Coritiba,1,19,12,8,3,1,36,18,meio
+1959,Fase única,14,Guarani-PR,2,17,11,8,1,2,29,16,meio
+1959,Fase única,14,Ferroviário-PR,3,17,12,8,1,3,31,21,meio
+1959,Fase única,14,Caramuru,4,13,11,6,1,4,22,13,meio
+1959,Fase única,14,Água Verde,5,12,12,6,0,6,24,24,meio
+1959,Fase única,14,Athletico-PR,6,11,11,5,1,5,24,22,meio
+1959,Fase única,14,Britânia,7,11,12,4,3,5,15,25,meio
+1959,Fase única,14,Operário-PR,8,10,11,5,0,6,27,20,meio
+1959,Fase única,14,Rio Branco-PR,9,10,12,5,0,7,20,21,meio
+1959,Fase única,14,Bloco Morgenau,10,6,12,2,2,8,17,37,meio
+1959,Fase única,14,Palestra Itália,11,2,12,0,2,10,9,37,meio
+1959,Fase única,15,Coritiba,1,21,13,9,3,1,40,21,meio
+1959,Fase única,15,Ferroviário-PR,2,18,13,8,2,3,33,23,meio
+1959,Fase única,15,Guarani-PR,3,17,12,8,1,3,29,18,meio
+1959,Fase única,15,Água Verde,4,14,13,7,0,6,26,24,meio
+1959,Fase única,15,Caramuru,5,14,12,6,2,4,24,15,meio
+1959,Fase única,15,Britânia,6,13,13,5,3,5,18,26,meio
+1959,Fase única,15,Athletico-PR,7,12,12,5,2,5,26,24,meio
+1959,Fase única,15,Rio Branco-PR,8,11,13,5,1,7,22,23,meio
+1959,Fase única,15,Operário-PR,9,10,12,5,0,7,30,24,meio
+1959,Fase única,15,Bloco Morgenau,10,6,12,2,2,8,17,37,meio
+1959,Fase única,15,Palestra Itália,11,2,13,0,2,11,10,40,meio
+1959,Fase única,16,Coritiba,1,21,13,9,3,1,40,21,meio
+1959,Fase única,16,Ferroviário-PR,2,18,13,8,2,3,33,23,meio
+1959,Fase única,16,Guarani-PR,3,17,13,8,1,4,29,20,meio
+1959,Fase única,16,Caramuru,4,16,13,7,2,4,26,15,meio
+1959,Fase única,16,Água Verde,5,14,14,7,0,7,28,27,meio
+1959,Fase única,16,Athletico-PR,6,14,13,6,2,5,29,26,meio
+1959,Fase única,16,Britânia,7,13,13,5,3,5,18,26,meio
+1959,Fase única,16,Rio Branco-PR,8,11,13,5,1,7,22,23,meio
+1959,Fase única,16,Operário-PR,9,10,12,5,0,7,30,24,meio
+1959,Fase única,16,Bloco Morgenau,10,8,13,3,2,8,21,38,meio
+1959,Fase única,16,Palestra Itália,11,2,14,0,2,12,11,44,meio
+1959,Fase única,17,Coritiba,1,21,13,9,3,1,40,21,meio
+1959,Fase única,17,Ferroviário-PR,2,20,14,9,2,3,37,24,meio
+1959,Fase única,17,Guarani-PR,3,18,14,8,2,4,31,22,meio
+1959,Fase única,17,Caramuru,4,16,14,7,2,5,27,19,meio
+1959,Fase única,17,Água Verde,5,14,14,7,0,7,28,27,meio
+1959,Fase única,17,Athletico-PR,6,14,13,6,2,5,29,26,meio
+1959,Fase única,17,Britânia,7,14,14,5,4,5,20,28,meio
+1959,Fase única,17,Rio Branco-PR,8,13,14,6,1,7,25,25,meio
+1959,Fase única,17,Operário-PR,9,12,13,6,0,7,33,25,meio
+1959,Fase única,17,Bloco Morgenau,10,8,14,3,2,9,23,41,meio
+1959,Fase única,17,Palestra Itália,11,2,15,0,2,13,12,47,meio
+1959,Fase única,18,Coritiba,1,23,14,10,3,1,41,21,meio
+1959,Fase única,18,Ferroviário-PR,2,20,14,9,2,3,37,24,meio
+1959,Fase única,18,Guarani-PR,3,18,14,8,2,4,31,22,meio
+1959,Fase única,18,Athletico-PR,4,16,14,7,2,5,36,27,meio
+1959,Fase única,18,Caramuru,5,16,14,7,2,5,27,19,meio
+1959,Fase única,18,Britânia,6,16,15,6,4,5,22,29,meio
+1959,Fase única,18,Água Verde,7,14,15,7,0,8,28,28,meio
+1959,Fase única,18,Rio Branco-PR,8,13,15,6,1,8,26,32,meio
+1959,Fase única,18,Operário-PR,9,12,13,6,0,7,33,25,meio
+1959,Fase única,18,Bloco Morgenau,10,8,15,3,2,10,24,43,meio
+1959,Fase única,18,Palestra Itália,11,2,15,0,2,13,12,47,meio
+1959,Fase única,19,Coritiba,1,23,14,10,3,1,41,21,meio
+1959,Fase única,19,Ferroviário-PR,2,20,14,9,2,3,37,24,meio
+1959,Fase única,19,Caramuru,3,18,15,8,2,5,31,19,meio
+1959,Fase única,19,Guarani-PR,4,18,14,8,2,4,31,22,meio
+1959,Fase única,19,Água Verde,5,16,16,8,0,8,33,29,meio
+1959,Fase única,19,Athletico-PR,6,16,14,7,2,5,36,27,meio
+1959,Fase única,19,Britânia,7,16,16,6,4,6,23,34,meio
+1959,Fase única,19,Operário-PR,8,14,14,7,0,7,40,25,meio
+1959,Fase única,19,Rio Branco-PR,9,13,15,6,1,8,26,32,meio
+1959,Fase única,19,Bloco Morgenau,10,8,16,3,2,11,24,50,meio
+1959,Fase única,19,Palestra Itália,11,2,16,0,2,14,12,51,meio
+1959,Fase única,20,Coritiba,1,25,15,11,3,1,42,21,meio
+1959,Fase única,20,Ferroviário-PR,2,21,15,9,3,3,40,27,meio
+1959,Fase única,20,Caramuru,3,20,16,9,2,5,33,20,meio
+1959,Fase única,20,Guarani-PR,4,20,15,9,2,4,33,23,meio
+1959,Fase única,20,Athletico-PR,5,17,15,7,3,5,36,27,meio
+1959,Fase única,20,Água Verde,6,16,17,8,0,9,34,31,meio
+1959,Fase única,20,Britânia,7,16,16,6,4,6,23,34,meio
+1959,Fase única,20,Operário-PR,8,15,15,7,1,7,43,28,meio
+1959,Fase única,20,Rio Branco-PR,9,13,16,6,1,9,26,33,meio
+1959,Fase única,20,Bloco Morgenau,10,9,17,3,3,11,24,50,meio
+1959,Fase única,20,Palestra Itália,11,2,17,0,2,15,13,53,meio
+1959,Fase única,21,Coritiba,1,27,16,12,3,1,45,22,meio
+1959,Fase única,21,Ferroviário-PR,2,23,16,10,3,3,43,27,meio
+1959,Fase única,21,Caramuru,3,20,16,9,2,5,33,20,meio
+1959,Fase única,21,Guarani-PR,4,20,15,9,2,4,33,23,meio
+1959,Fase única,21,Athletico-PR,5,19,16,8,3,5,38,27,meio
+1959,Fase única,21,Operário-PR,6,17,16,8,1,7,46,28,meio
+1959,Fase única,21,Água Verde,7,16,17,8,0,9,34,31,meio
+1959,Fase única,21,Britânia,8,16,17,6,4,7,24,37,meio
+1959,Fase única,21,Rio Branco-PR,9,13,17,6,1,10,26,36,meio
+1959,Fase única,21,Bloco Morgenau,10,9,18,3,3,12,24,53,meio
+1959,Fase única,21,Palestra Itália,11,2,18,0,2,16,13,55,meio
+1959,Fase única,22,Coritiba,1,29,17,13,3,1,48,22,meio
+1959,Fase única,22,Ferroviário-PR,2,23,17,10,3,4,43,30,meio
+1959,Fase única,22,Caramuru,3,22,17,10,2,5,35,21,meio
+1959,Fase única,22,Guarani-PR,4,21,16,9,3,4,34,24,meio
+1959,Fase única,22,Athletico-PR,5,20,17,8,4,5,39,28,meio
+1959,Fase única,22,Operário-PR,6,17,16,8,1,7,46,28,meio
+1959,Fase única,22,Água Verde,7,16,17,8,0,9,34,31,meio
+1959,Fase única,22,Britânia,8,16,18,6,4,8,25,39,meio
+1959,Fase única,22,Rio Branco-PR,9,15,18,7,1,10,28,37,meio
+1959,Fase única,22,Bloco Morgenau,10,9,18,3,3,12,24,53,meio
+1959,Fase única,22,Palestra Itália,11,2,19,0,2,17,14,57,meio
+1959,Fase única,23,Coritiba,1,30,18,13,4,1,51,25,meio
+1959,Fase única,23,Caramuru,2,24,18,11,2,5,36,21,meio
+1959,Fase única,23,Ferroviário-PR,3,23,17,10,3,4,43,30,meio
+1959,Fase única,23,Guarani-PR,4,23,17,10,3,4,39,26,meio
+1959,Fase única,23,Athletico-PR,5,20,18,8,4,6,39,29,meio
+1959,Fase única,23,Operário-PR,6,17,17,8,1,8,48,33,meio
+1959,Fase única,23,Água Verde,7,17,18,8,1,9,34,31,meio
+1959,Fase única,23,Britânia,8,17,19,6,5,8,27,41,meio
+1959,Fase única,23,Rio Branco-PR,9,16,19,7,2,10,30,39,meio
+1959,Fase única,23,Bloco Morgenau,10,10,19,3,4,12,24,53,meio
+1959,Fase única,23,Palestra Itália,11,3,20,0,3,17,17,60,meio
+1959,Fase única,24,Coritiba,1,30,18,13,4,1,51,25,meio
+1959,Fase única,24,Caramuru,2,24,18,11,2,5,36,21,meio
+1959,Fase única,24,Ferroviário-PR,3,24,18,10,4,4,44,31,meio
+1959,Fase única,24,Guarani-PR,4,23,18,10,3,5,40,29,meio
+1959,Fase única,24,Athletico-PR,5,21,19,8,5,6,41,31,meio
+1959,Fase única,24,Operário-PR,6,18,18,8,2,8,50,35,meio
+1959,Fase única,24,Água Verde,7,18,19,8,2,9,35,32,meio
+1959,Fase única,24,Rio Branco-PR,8,18,20,8,2,10,33,40,meio
+1959,Fase única,24,Britânia,9,17,19,6,5,8,27,41,meio
+1959,Fase única,24,Bloco Morgenau,10,10,19,3,4,12,24,53,meio
+1959,Fase única,24,Palestra Itália,11,3,20,0,3,17,17,60,meio
+1959,Fase única,25,Coritiba,1,31,19,13,5,1,55,29,meio
+1959,Fase única,25,Caramuru,2,26,19,12,2,5,38,22,meio
+1959,Fase única,25,Ferroviário-PR,3,25,19,10,5,4,47,34,meio
+1959,Fase única,25,Guarani-PR,4,24,19,10,4,5,44,33,meio
+1959,Fase única,25,Athletico-PR,5,21,19,8,5,6,41,31,meio
+1959,Fase única,25,Operário-PR,6,20,19,9,2,8,54,38,meio
+1959,Fase única,25,Água Verde,7,18,20,8,2,10,38,36,meio
+1959,Fase única,25,Rio Branco-PR,8,18,20,8,2,10,33,40,meio
+1959,Fase única,25,Britânia,9,18,20,6,6,8,30,44,meio
+1959,Fase única,25,Bloco Morgenau,10,10,20,3,4,13,25,55,meio
+1959,Fase única,25,Palestra Itália,11,3,20,0,3,17,17,60,meio
 1975,Primeira fase,1,Colorado-PR,1,2,1,1,0,0,4,1,meio
 1975,Primeira fase,1,Grêmio Maringá,2,2,1,1,0,0,2,1,meio
 1975,Primeira fase,1,Rio Branco-PR,3,2,1,1,0,0,1,0,meio
@@ -1272,13 +822,13 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,1,Guarapuava,8,1,1,0,1,0,2,2,meio
 1979,Primeira fase,1,9 de Julho,9,1,1,0,1,0,0,0,meio
 1979,Primeira fase,1,Centenário,10,1,1,0,1,0,0,0,meio
-1979,Primeira fase,1,Londrina,11,1,1,0,1,0,0,0,rebaixamento
-1979,Primeira fase,1,Rio Branco-PR,12,1,1,0,1,0,0,0,rebaixamento
-1979,Primeira fase,1,Operário-PR,13,0,1,0,0,1,1,2,rebaixamento
-1979,Primeira fase,1,Apucarana,14,0,1,0,0,1,0,1,rebaixamento
-1979,Primeira fase,1,Iguaçu,15,0,1,0,0,1,0,1,rebaixamento
-1979,Primeira fase,1,Umuarama,16,0,1,0,0,1,1,3,rebaixamento
-1979,Primeira fase,1,Palmeiras de Pato Branco,17,0,1,0,0,1,0,2,rebaixamento
+1979,Primeira fase,1,Londrina,11,1,1,0,1,0,0,0,meio
+1979,Primeira fase,1,Rio Branco-PR,12,1,1,0,1,0,0,0,meio
+1979,Primeira fase,1,Operário-PR,13,0,1,0,0,1,1,2,meio
+1979,Primeira fase,1,Apucarana,14,0,1,0,0,1,0,1,meio
+1979,Primeira fase,1,Iguaçu,15,0,1,0,0,1,0,1,meio
+1979,Primeira fase,1,Umuarama,16,0,1,0,0,1,1,3,meio
+1979,Primeira fase,1,Palmeiras de Pato Branco,17,0,1,0,0,1,0,2,meio
 1979,Primeira fase,1,Agroceres,18,0,1,0,0,1,0,4,rebaixamento
 1979,Primeira fase,2,Athletico-PR,1,4,2,2,0,0,6,0,meio
 1979,Primeira fase,2,Colorado-PR,2,4,2,2,0,0,5,0,meio
@@ -1290,13 +840,13 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,2,Operário-PR,8,2,2,1,0,1,2,2,meio
 1979,Primeira fase,2,Agroceres,9,2,2,1,0,1,1,4,meio
 1979,Primeira fase,2,Coritiba,10,2,2,0,2,0,3,3,meio
-1979,Primeira fase,2,Guarapuava,11,1,2,0,1,1,2,3,rebaixamento
-1979,Primeira fase,2,Centenário,12,1,2,0,1,1,0,1,rebaixamento
-1979,Primeira fase,2,9 de Julho,13,1,2,0,1,1,1,4,rebaixamento
-1979,Primeira fase,2,Rio Branco-PR,14,1,2,0,1,1,0,4,rebaixamento
-1979,Primeira fase,2,Umuarama,15,0,1,0,0,1,1,3,rebaixamento
-1979,Primeira fase,2,Apucarana,16,0,2,0,0,2,1,4,rebaixamento
-1979,Primeira fase,2,Iguaçu,17,0,2,0,0,2,1,4,rebaixamento
+1979,Primeira fase,2,Guarapuava,11,1,2,0,1,1,2,3,meio
+1979,Primeira fase,2,Centenário,12,1,2,0,1,1,0,1,meio
+1979,Primeira fase,2,9 de Julho,13,1,2,0,1,1,1,4,meio
+1979,Primeira fase,2,Rio Branco-PR,14,1,2,0,1,1,0,4,meio
+1979,Primeira fase,2,Umuarama,15,0,1,0,0,1,1,3,meio
+1979,Primeira fase,2,Apucarana,16,0,2,0,0,2,1,4,meio
+1979,Primeira fase,2,Iguaçu,17,0,2,0,0,2,1,4,meio
 1979,Primeira fase,2,Palmeiras de Pato Branco,18,0,2,0,0,2,0,3,rebaixamento
 1979,Primeira fase,3,Grêmio Maringá,1,6,3,3,0,0,9,2,meio
 1979,Primeira fase,3,Colorado-PR,2,6,3,3,0,0,6,0,meio
@@ -1308,13 +858,13 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,3,Matsubara,8,3,3,1,1,1,5,6,meio
 1979,Primeira fase,3,Operário-PR,9,2,3,1,0,2,3,4,meio
 1979,Primeira fase,3,Umuarama,10,2,2,1,0,1,3,4,meio
-1979,Primeira fase,3,Iguaçu,11,2,3,1,0,2,2,4,rebaixamento
-1979,Primeira fase,3,Agroceres,12,2,3,1,0,2,2,8,rebaixamento
-1979,Primeira fase,3,Guarapuava,13,2,3,0,2,1,2,3,rebaixamento
-1979,Primeira fase,3,Centenário,14,1,3,0,1,2,1,3,rebaixamento
-1979,Primeira fase,3,Apucarana,15,1,3,0,1,2,2,5,rebaixamento
-1979,Primeira fase,3,Palmeiras de Pato Branco,16,1,3,0,1,2,0,3,rebaixamento
-1979,Primeira fase,3,9 de Julho,17,1,3,0,1,2,2,6,rebaixamento
+1979,Primeira fase,3,Iguaçu,11,2,3,1,0,2,2,4,meio
+1979,Primeira fase,3,Agroceres,12,2,3,1,0,2,2,8,meio
+1979,Primeira fase,3,Guarapuava,13,2,3,0,2,1,2,3,meio
+1979,Primeira fase,3,Centenário,14,1,3,0,1,2,1,3,meio
+1979,Primeira fase,3,Apucarana,15,1,3,0,1,2,2,5,meio
+1979,Primeira fase,3,Palmeiras de Pato Branco,16,1,3,0,1,2,0,3,meio
+1979,Primeira fase,3,9 de Julho,17,1,3,0,1,2,2,6,meio
 1979,Primeira fase,3,Rio Branco-PR,18,1,3,0,1,2,0,5,rebaixamento
 1979,Primeira fase,4,Colorado-PR,1,8,4,4,0,0,9,2,meio
 1979,Primeira fase,4,Grêmio Maringá,2,6,4,3,0,1,9,3,meio
@@ -1326,13 +876,13 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,4,Matsubara,8,5,4,2,1,1,7,6,meio
 1979,Primeira fase,4,Iguaçu,9,4,4,2,0,2,3,4,meio
 1979,Primeira fase,4,Agroceres,10,4,4,2,0,2,4,9,meio
-1979,Primeira fase,4,Guarapuava,11,4,4,1,2,1,4,3,rebaixamento
-1979,Primeira fase,4,9 de Julho,12,3,4,1,1,2,6,7,rebaixamento
-1979,Primeira fase,4,Umuarama,13,2,3,1,0,2,4,6,rebaixamento
-1979,Primeira fase,4,Operário-PR,14,2,4,1,0,3,3,5,rebaixamento
-1979,Primeira fase,4,Palmeiras de Pato Branco,15,2,4,0,2,2,1,4,rebaixamento
-1979,Primeira fase,4,Apucarana,16,1,4,0,1,3,2,7,rebaixamento
-1979,Primeira fase,4,Centenário,17,1,4,0,1,3,2,7,rebaixamento
+1979,Primeira fase,4,Guarapuava,11,4,4,1,2,1,4,3,meio
+1979,Primeira fase,4,9 de Julho,12,3,4,1,1,2,6,7,meio
+1979,Primeira fase,4,Umuarama,13,2,3,1,0,2,4,6,meio
+1979,Primeira fase,4,Operário-PR,14,2,4,1,0,3,3,5,meio
+1979,Primeira fase,4,Palmeiras de Pato Branco,15,2,4,0,2,2,1,4,meio
+1979,Primeira fase,4,Apucarana,16,1,4,0,1,3,2,7,meio
+1979,Primeira fase,4,Centenário,17,1,4,0,1,3,2,7,meio
 1979,Primeira fase,4,Rio Branco-PR,18,1,4,0,1,3,0,7,rebaixamento
 1979,Primeira fase,5,Colorado-PR,1,10,5,5,0,0,10,2,meio
 1979,Primeira fase,5,Grêmio Maringá,2,8,5,4,0,1,10,3,meio
@@ -1344,13 +894,13 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,5,Londrina,8,5,5,2,1,2,9,6,meio
 1979,Primeira fase,5,Iguaçu,9,5,5,2,1,2,4,5,meio
 1979,Primeira fase,5,Operário-PR,10,4,5,2,0,3,4,5,meio
-1979,Primeira fase,5,Agroceres,11,4,5,2,0,3,5,13,rebaixamento
-1979,Primeira fase,5,Palmeiras de Pato Branco,12,4,5,1,2,2,5,5,rebaixamento
-1979,Primeira fase,5,Guarapuava,13,4,5,1,2,2,4,7,rebaixamento
-1979,Primeira fase,5,9 de Julho,14,3,5,1,1,3,7,9,rebaixamento
-1979,Primeira fase,5,Umuarama,15,2,4,1,0,3,4,7,rebaixamento
-1979,Primeira fase,5,Centenário,16,2,5,0,2,3,3,8,rebaixamento
-1979,Primeira fase,5,Rio Branco-PR,17,1,5,0,1,4,0,8,rebaixamento
+1979,Primeira fase,5,Agroceres,11,4,5,2,0,3,5,13,meio
+1979,Primeira fase,5,Palmeiras de Pato Branco,12,4,5,1,2,2,5,5,meio
+1979,Primeira fase,5,Guarapuava,13,4,5,1,2,2,4,7,meio
+1979,Primeira fase,5,9 de Julho,14,3,5,1,1,3,7,9,meio
+1979,Primeira fase,5,Umuarama,15,2,4,1,0,3,4,7,meio
+1979,Primeira fase,5,Centenário,16,2,5,0,2,3,3,8,meio
+1979,Primeira fase,5,Rio Branco-PR,17,1,5,0,1,4,0,8,meio
 1979,Primeira fase,5,Apucarana,18,1,5,0,1,4,2,12,rebaixamento
 1979,Primeira fase,6,Colorado-PR,1,12,6,6,0,0,14,2,meio
 1979,Primeira fase,6,Grêmio Maringá,2,10,6,5,0,1,11,3,meio
@@ -1362,13 +912,13 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,6,Matsubara,8,7,6,3,1,2,9,8,meio
 1979,Primeira fase,6,Iguaçu,9,7,6,3,1,2,5,5,meio
 1979,Primeira fase,6,Guarapuava,10,6,6,2,2,2,5,7,meio
-1979,Primeira fase,6,Agroceres,11,5,6,2,1,3,6,14,rebaixamento
-1979,Primeira fase,6,Palmeiras de Pato Branco,12,5,6,1,3,2,5,5,rebaixamento
-1979,Primeira fase,6,Umuarama,13,4,5,2,0,3,5,7,rebaixamento
-1979,Primeira fase,6,Operário-PR,14,4,6,2,0,4,4,6,rebaixamento
-1979,Primeira fase,6,9 de Julho,15,3,6,1,1,4,7,11,rebaixamento
-1979,Primeira fase,6,Centenário,16,2,6,0,2,4,3,9,rebaixamento
-1979,Primeira fase,6,Rio Branco-PR,17,1,6,0,1,5,0,9,rebaixamento
+1979,Primeira fase,6,Agroceres,11,5,6,2,1,3,6,14,meio
+1979,Primeira fase,6,Palmeiras de Pato Branco,12,5,6,1,3,2,5,5,meio
+1979,Primeira fase,6,Umuarama,13,4,5,2,0,3,5,7,meio
+1979,Primeira fase,6,Operário-PR,14,4,6,2,0,4,4,6,meio
+1979,Primeira fase,6,9 de Julho,15,3,6,1,1,4,7,11,meio
+1979,Primeira fase,6,Centenário,16,2,6,0,2,4,3,9,meio
+1979,Primeira fase,6,Rio Branco-PR,17,1,6,0,1,5,0,9,meio
 1979,Primeira fase,6,Apucarana,18,1,6,0,1,5,2,16,rebaixamento
 1979,Primeira fase,7,Colorado-PR,1,14,7,7,0,0,15,2,meio
 1979,Primeira fase,7,Grêmio Maringá,2,11,7,5,1,1,12,4,meio
@@ -1380,13 +930,13 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,7,Matsubara,8,7,6,3,1,2,9,8,meio
 1979,Primeira fase,7,União Bandeirante,9,7,6,3,1,2,5,4,meio
 1979,Primeira fase,7,Iguaçu,10,7,7,3,1,3,5,6,meio
-1979,Primeira fase,7,Palmeiras de Pato Branco,11,7,7,2,3,2,7,5,rebaixamento
-1979,Primeira fase,7,Umuarama,12,5,6,2,1,3,7,9,rebaixamento
-1979,Primeira fase,7,Agroceres,13,5,7,2,1,4,7,20,rebaixamento
-1979,Primeira fase,7,Operário-PR,14,4,7,2,0,5,4,8,rebaixamento
-1979,Primeira fase,7,9 de Julho,15,3,7,1,1,5,7,12,rebaixamento
-1979,Primeira fase,7,Rio Branco-PR,16,3,7,1,1,5,1,9,rebaixamento
-1979,Primeira fase,7,Apucarana,17,3,7,1,1,5,3,16,rebaixamento
+1979,Primeira fase,7,Palmeiras de Pato Branco,11,7,7,2,3,2,7,5,meio
+1979,Primeira fase,7,Umuarama,12,5,6,2,1,3,7,9,meio
+1979,Primeira fase,7,Agroceres,13,5,7,2,1,4,7,20,meio
+1979,Primeira fase,7,Operário-PR,14,4,7,2,0,5,4,8,meio
+1979,Primeira fase,7,9 de Julho,15,3,7,1,1,5,7,12,meio
+1979,Primeira fase,7,Rio Branco-PR,16,3,7,1,1,5,1,9,meio
+1979,Primeira fase,7,Apucarana,17,3,7,1,1,5,3,16,meio
 1979,Primeira fase,7,Centenário,18,2,7,0,2,5,3,10,rebaixamento
 1979,Primeira fase,8,Colorado-PR,1,16,8,8,0,0,16,2,meio
 1979,Primeira fase,8,Coritiba,2,13,8,5,3,0,18,5,meio
@@ -1398,13 +948,13 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,8,União Bandeirante,8,8,7,3,2,2,6,5,meio
 1979,Primeira fase,8,Iguaçu,9,8,8,3,2,3,5,6,meio
 1979,Primeira fase,8,Guarapuava,10,8,8,3,2,3,6,8,meio
-1979,Primeira fase,8,Umuarama,11,7,7,3,1,3,8,9,rebaixamento
-1979,Primeira fase,8,Palmeiras de Pato Branco,12,7,8,2,3,3,8,7,rebaixamento
-1979,Primeira fase,8,9 de Julho,13,5,8,2,1,5,10,14,rebaixamento
-1979,Primeira fase,8,Agroceres,14,5,8,2,1,5,9,23,rebaixamento
-1979,Primeira fase,8,Operário-PR,15,4,8,2,0,6,5,10,rebaixamento
-1979,Primeira fase,8,Centenário,16,4,8,1,2,5,5,11,rebaixamento
-1979,Primeira fase,8,Rio Branco-PR,17,3,8,1,1,6,1,10,rebaixamento
+1979,Primeira fase,8,Umuarama,11,7,7,3,1,3,8,9,meio
+1979,Primeira fase,8,Palmeiras de Pato Branco,12,7,8,2,3,3,8,7,meio
+1979,Primeira fase,8,9 de Julho,13,5,8,2,1,5,10,14,meio
+1979,Primeira fase,8,Agroceres,14,5,8,2,1,5,9,23,meio
+1979,Primeira fase,8,Operário-PR,15,4,8,2,0,6,5,10,meio
+1979,Primeira fase,8,Centenário,16,4,8,1,2,5,5,11,meio
+1979,Primeira fase,8,Rio Branco-PR,17,3,8,1,1,6,1,10,meio
 1979,Primeira fase,8,Apucarana,18,3,8,1,1,6,3,18,rebaixamento
 1979,Primeira fase,9,Colorado-PR,1,18,9,9,0,0,18,3,meio
 1979,Primeira fase,9,Coritiba,2,15,9,6,3,0,22,5,meio
@@ -1416,13 +966,13 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,9,União Bandeirante,8,10,8,4,2,2,7,5,meio
 1979,Primeira fase,9,Umuarama,9,8,8,3,2,3,9,10,meio
 1979,Primeira fase,9,Iguaçu,10,8,9,3,2,4,6,8,meio
-1979,Primeira fase,9,Guarapuava,11,8,9,3,2,4,7,11,rebaixamento
-1979,Primeira fase,9,Palmeiras de Pato Branco,12,7,9,2,3,4,8,8,rebaixamento
-1979,Primeira fase,9,9 de Julho,13,6,9,2,2,5,10,14,rebaixamento
-1979,Primeira fase,9,Agroceres,14,5,8,2,1,5,9,23,rebaixamento
-1979,Primeira fase,9,Operário-PR,15,4,9,2,0,7,6,14,rebaixamento
-1979,Primeira fase,9,Rio Branco-PR,16,4,9,1,2,6,2,11,rebaixamento
-1979,Primeira fase,9,Centenário,17,4,9,1,2,6,5,15,rebaixamento
+1979,Primeira fase,9,Guarapuava,11,8,9,3,2,4,7,11,meio
+1979,Primeira fase,9,Palmeiras de Pato Branco,12,7,9,2,3,4,8,8,meio
+1979,Primeira fase,9,9 de Julho,13,6,9,2,2,5,10,14,meio
+1979,Primeira fase,9,Agroceres,14,5,8,2,1,5,9,23,meio
+1979,Primeira fase,9,Operário-PR,15,4,9,2,0,7,6,14,meio
+1979,Primeira fase,9,Rio Branco-PR,16,4,9,1,2,6,2,11,meio
+1979,Primeira fase,9,Centenário,17,4,9,1,2,6,5,15,meio
 1979,Primeira fase,9,Apucarana,18,3,9,1,1,7,3,20,rebaixamento
 1979,Primeira fase,10,Colorado-PR,1,18,10,9,0,1,18,4,meio
 1979,Primeira fase,10,Coritiba,2,17,10,7,3,0,24,5,meio
@@ -1434,13 +984,13 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,10,Londrina,8,11,9,4,3,2,12,7,meio
 1979,Primeira fase,10,Palmeiras de Pato Branco,9,9,10,3,3,4,10,8,meio
 1979,Primeira fase,10,Umuarama,10,8,9,3,2,4,9,11,meio
-1979,Primeira fase,10,Iguaçu,11,8,10,3,2,5,6,9,rebaixamento
-1979,Primeira fase,10,Guarapuava,12,8,10,3,2,5,7,12,rebaixamento
-1979,Primeira fase,10,Agroceres,13,7,9,3,1,5,10,23,rebaixamento
-1979,Primeira fase,10,Operário-PR,14,6,10,3,0,7,7,14,rebaixamento
-1979,Primeira fase,10,9 de Julho,15,6,10,2,2,6,10,18,rebaixamento
-1979,Primeira fase,10,Apucarana,16,5,10,2,1,7,4,20,rebaixamento
-1979,Primeira fase,10,Centenário,17,5,10,1,3,6,5,15,rebaixamento
+1979,Primeira fase,10,Iguaçu,11,8,10,3,2,5,6,9,meio
+1979,Primeira fase,10,Guarapuava,12,8,10,3,2,5,7,12,meio
+1979,Primeira fase,10,Agroceres,13,7,9,3,1,5,10,23,meio
+1979,Primeira fase,10,Operário-PR,14,6,10,3,0,7,7,14,meio
+1979,Primeira fase,10,9 de Julho,15,6,10,2,2,6,10,18,meio
+1979,Primeira fase,10,Apucarana,16,5,10,2,1,7,4,20,meio
+1979,Primeira fase,10,Centenário,17,5,10,1,3,6,5,15,meio
 1979,Primeira fase,10,Rio Branco-PR,18,4,10,1,2,7,2,13,rebaixamento
 1979,Primeira fase,11,Colorado-PR,1,20,11,10,0,1,20,4,meio
 1979,Primeira fase,11,Coritiba,2,18,11,7,4,0,24,5,meio
@@ -1452,13 +1002,13 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,11,Londrina,8,11,10,4,3,3,12,10,meio
 1979,Primeira fase,11,Iguaçu,9,10,11,4,2,5,7,9,meio
 1979,Primeira fase,11,Palmeiras de Pato Branco,10,9,11,3,3,5,10,9,meio
-1979,Primeira fase,11,Umuarama,11,9,10,3,3,4,9,11,rebaixamento
-1979,Primeira fase,11,Guarapuava,12,9,11,3,3,5,7,12,rebaixamento
-1979,Primeira fase,11,Operário-PR,13,7,11,3,1,7,7,14,rebaixamento
-1979,Primeira fase,11,Agroceres,14,7,10,3,1,6,10,24,rebaixamento
-1979,Primeira fase,11,9 de Julho,15,6,11,2,2,7,10,20,rebaixamento
-1979,Primeira fase,11,Rio Branco-PR,16,6,11,2,2,7,3,13,rebaixamento
-1979,Primeira fase,11,Centenário,17,6,11,1,4,6,5,15,rebaixamento
+1979,Primeira fase,11,Umuarama,11,9,10,3,3,4,9,11,meio
+1979,Primeira fase,11,Guarapuava,12,9,11,3,3,5,7,12,meio
+1979,Primeira fase,11,Operário-PR,13,7,11,3,1,7,7,14,meio
+1979,Primeira fase,11,Agroceres,14,7,10,3,1,6,10,24,meio
+1979,Primeira fase,11,9 de Julho,15,6,11,2,2,7,10,20,meio
+1979,Primeira fase,11,Rio Branco-PR,16,6,11,2,2,7,3,13,meio
+1979,Primeira fase,11,Centenário,17,6,11,1,4,6,5,15,meio
 1979,Primeira fase,11,Apucarana,18,5,11,2,1,8,4,21,rebaixamento
 1979,Primeira fase,12,Colorado-PR,1,20,12,10,0,2,20,5,meio
 1979,Primeira fase,12,Coritiba,2,19,12,7,5,0,24,5,meio
@@ -1470,13 +1020,13 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,12,Londrina,8,12,11,4,4,3,13,11,meio
 1979,Primeira fase,12,Iguaçu,9,11,12,4,3,5,7,9,meio
 1979,Primeira fase,12,Palmeiras de Pato Branco,10,10,12,3,4,5,10,9,meio
-1979,Primeira fase,12,Guarapuava,11,10,12,3,4,5,8,13,rebaixamento
-1979,Primeira fase,12,Operário-PR,12,9,12,4,1,7,8,14,rebaixamento
-1979,Primeira fase,12,Umuarama,13,9,11,3,3,5,9,14,rebaixamento
-1979,Primeira fase,12,Agroceres,14,8,11,3,2,6,10,24,rebaixamento
-1979,Primeira fase,12,Centenário,15,8,12,2,4,6,7,16,rebaixamento
-1979,Primeira fase,12,9 de Julho,16,7,12,2,3,7,10,20,rebaixamento
-1979,Primeira fase,12,Rio Branco-PR,17,7,12,2,3,7,3,13,rebaixamento
+1979,Primeira fase,12,Guarapuava,11,10,12,3,4,5,8,13,meio
+1979,Primeira fase,12,Operário-PR,12,9,12,4,1,7,8,14,meio
+1979,Primeira fase,12,Umuarama,13,9,11,3,3,5,9,14,meio
+1979,Primeira fase,12,Agroceres,14,8,11,3,2,6,10,24,meio
+1979,Primeira fase,12,Centenário,15,8,12,2,4,6,7,16,meio
+1979,Primeira fase,12,9 de Julho,16,7,12,2,3,7,10,20,meio
+1979,Primeira fase,12,Rio Branco-PR,17,7,12,2,3,7,3,13,meio
 1979,Primeira fase,12,Apucarana,18,5,12,2,1,9,5,23,rebaixamento
 1979,Primeira fase,13,Colorado-PR,1,22,13,11,0,2,24,6,meio
 1979,Primeira fase,13,Coritiba,2,20,13,7,6,0,25,6,meio
@@ -1488,13 +1038,13 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,13,Londrina,8,14,12,5,4,3,18,11,meio
 1979,Primeira fase,13,Operário-PR,9,11,13,5,1,7,11,14,meio
 1979,Primeira fase,13,Umuarama,10,11,12,4,3,5,10,14,meio
-1979,Primeira fase,13,Iguaçu,11,11,13,4,3,6,7,14,rebaixamento
-1979,Primeira fase,13,Palmeiras de Pato Branco,12,10,13,3,4,6,10,10,rebaixamento
-1979,Primeira fase,13,Guarapuava,13,10,13,3,4,6,9,17,rebaixamento
-1979,Primeira fase,13,Agroceres,14,8,12,3,2,7,10,25,rebaixamento
-1979,Primeira fase,13,Centenário,15,8,12,2,4,6,7,16,rebaixamento
-1979,Primeira fase,13,Apucarana,16,7,13,3,1,9,7,23,rebaixamento
-1979,Primeira fase,13,9 de Julho,17,7,13,2,3,8,10,22,rebaixamento
+1979,Primeira fase,13,Iguaçu,11,11,13,4,3,6,7,14,meio
+1979,Primeira fase,13,Palmeiras de Pato Branco,12,10,13,3,4,6,10,10,meio
+1979,Primeira fase,13,Guarapuava,13,10,13,3,4,6,9,17,meio
+1979,Primeira fase,13,Agroceres,14,8,12,3,2,7,10,25,meio
+1979,Primeira fase,13,Centenário,15,8,12,2,4,6,7,16,meio
+1979,Primeira fase,13,Apucarana,16,7,13,3,1,9,7,23,meio
+1979,Primeira fase,13,9 de Julho,17,7,13,2,3,8,10,22,meio
 1979,Primeira fase,13,Rio Branco-PR,18,7,13,2,3,8,3,16,rebaixamento
 1979,Primeira fase,14,Colorado-PR,1,24,14,12,0,2,26,7,meio
 1979,Primeira fase,14,Coritiba,2,21,14,7,7,0,26,7,meio
@@ -1506,13 +1056,13 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,14,Londrina,8,15,13,5,5,3,19,12,meio
 1979,Primeira fase,14,Umuarama,9,13,13,5,3,5,14,16,meio
 1979,Primeira fase,14,Operário-PR,10,12,14,5,2,7,12,15,meio
-1979,Primeira fase,14,Palmeiras de Pato Branco,11,12,14,4,4,6,11,10,rebaixamento
-1979,Primeira fase,14,Iguaçu,12,11,14,4,3,7,9,18,rebaixamento
-1979,Primeira fase,14,Centenário,13,10,13,3,4,6,9,17,rebaixamento
-1979,Primeira fase,14,Guarapuava,14,10,14,3,4,7,9,20,rebaixamento
-1979,Primeira fase,14,Agroceres,15,9,13,3,3,7,11,26,rebaixamento
-1979,Primeira fase,14,9 de Julho,16,8,14,2,4,8,11,23,rebaixamento
-1979,Primeira fase,14,Apucarana,17,7,14,3,1,10,7,24,rebaixamento
+1979,Primeira fase,14,Palmeiras de Pato Branco,11,12,14,4,4,6,11,10,meio
+1979,Primeira fase,14,Iguaçu,12,11,14,4,3,7,9,18,meio
+1979,Primeira fase,14,Centenário,13,10,13,3,4,6,9,17,meio
+1979,Primeira fase,14,Guarapuava,14,10,14,3,4,7,9,20,meio
+1979,Primeira fase,14,Agroceres,15,9,13,3,3,7,11,26,meio
+1979,Primeira fase,14,9 de Julho,16,8,14,2,4,8,11,23,meio
+1979,Primeira fase,14,Apucarana,17,7,14,3,1,10,7,24,meio
 1979,Primeira fase,14,Rio Branco-PR,18,7,14,2,3,9,4,18,rebaixamento
 1979,Primeira fase,15,Colorado-PR,1,26,15,13,0,2,31,7,meio
 1979,Primeira fase,15,Coritiba,2,23,15,8,7,0,27,7,meio
@@ -1524,13 +1074,13 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,15,Londrina,8,15,14,5,5,4,19,13,meio
 1979,Primeira fase,15,Palmeiras de Pato Branco,9,14,15,5,4,6,12,10,meio
 1979,Primeira fase,15,Umuarama,10,13,14,5,3,6,14,17,meio
-1979,Primeira fase,15,Operário-PR,11,13,15,5,3,7,12,15,rebaixamento
-1979,Primeira fase,15,Iguaçu,12,11,15,4,3,8,9,19,rebaixamento
-1979,Primeira fase,15,Guarapuava,13,10,15,3,4,8,10,25,rebaixamento
-1979,Primeira fase,15,Centenário,14,10,14,3,4,7,9,24,rebaixamento
-1979,Primeira fase,15,Apucarana,15,9,15,4,1,10,8,24,rebaixamento
-1979,Primeira fase,15,Agroceres,16,9,14,3,3,8,12,29,rebaixamento
-1979,Primeira fase,15,9 de Julho,17,9,15,2,5,8,11,23,rebaixamento
+1979,Primeira fase,15,Operário-PR,11,13,15,5,3,7,12,15,meio
+1979,Primeira fase,15,Iguaçu,12,11,15,4,3,8,9,19,meio
+1979,Primeira fase,15,Guarapuava,13,10,15,3,4,8,10,25,meio
+1979,Primeira fase,15,Centenário,14,10,14,3,4,7,9,24,meio
+1979,Primeira fase,15,Apucarana,15,9,15,4,1,10,8,24,meio
+1979,Primeira fase,15,Agroceres,16,9,14,3,3,8,12,29,meio
+1979,Primeira fase,15,9 de Julho,17,9,15,2,5,8,11,23,meio
 1979,Primeira fase,15,Rio Branco-PR,18,7,15,2,3,10,4,23,rebaixamento
 1979,Primeira fase,16,Colorado-PR,1,26,16,13,0,3,31,8,meio
 1979,Primeira fase,16,Coritiba,2,25,16,9,7,0,28,7,meio
@@ -1542,13 +1092,13 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,16,Toledo FC,8,17,16,6,5,5,18,14,meio
 1979,Primeira fase,16,Palmeiras de Pato Branco,9,14,16,5,4,7,13,14,meio
 1979,Primeira fase,16,Umuarama,10,13,15,5,3,7,15,19,meio
-1979,Primeira fase,16,Operário-PR,11,13,16,5,3,8,13,17,rebaixamento
-1979,Primeira fase,16,Iguaçu,12,13,16,5,3,8,10,19,rebaixamento
-1979,Primeira fase,16,Guarapuava,13,11,16,3,5,8,11,26,rebaixamento
-1979,Primeira fase,16,Apucarana,14,10,16,4,2,10,8,24,rebaixamento
-1979,Primeira fase,16,Agroceres,15,10,15,3,4,8,12,29,rebaixamento
-1979,Primeira fase,16,Centenário,16,10,15,3,4,8,9,26,rebaixamento
-1979,Primeira fase,16,9 de Julho,17,9,16,2,5,9,11,24,rebaixamento
+1979,Primeira fase,16,Operário-PR,11,13,16,5,3,8,13,17,meio
+1979,Primeira fase,16,Iguaçu,12,13,16,5,3,8,10,19,meio
+1979,Primeira fase,16,Guarapuava,13,11,16,3,5,8,11,26,meio
+1979,Primeira fase,16,Apucarana,14,10,16,4,2,10,8,24,meio
+1979,Primeira fase,16,Agroceres,15,10,15,3,4,8,12,29,meio
+1979,Primeira fase,16,Centenário,16,10,15,3,4,8,9,26,meio
+1979,Primeira fase,16,9 de Julho,17,9,16,2,5,9,11,24,meio
 1979,Primeira fase,16,Rio Branco-PR,18,8,16,2,4,10,6,25,rebaixamento
 1979,Primeira fase,17,Colorado-PR,1,26,16,13,0,3,31,8,meio
 1979,Primeira fase,17,Grêmio Maringá,2,25,16,11,3,2,28,7,meio
@@ -1560,13 +1110,13 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,17,Toledo FC,8,17,16,6,5,5,18,14,meio
 1979,Primeira fase,17,Palmeiras de Pato Branco,9,14,16,5,4,7,13,14,meio
 1979,Primeira fase,17,Operário-PR,10,13,16,5,3,8,13,17,meio
-1979,Primeira fase,17,Umuarama,11,13,16,5,3,8,15,20,rebaixamento
-1979,Primeira fase,17,Iguaçu,12,13,16,5,3,8,10,19,rebaixamento
-1979,Primeira fase,17,Agroceres,13,12,16,4,4,8,13,29,rebaixamento
-1979,Primeira fase,17,Centenário,14,12,16,4,4,8,10,26,rebaixamento
-1979,Primeira fase,17,Guarapuava,15,11,16,3,5,8,11,26,rebaixamento
-1979,Primeira fase,17,Apucarana,16,10,16,4,2,10,8,24,rebaixamento
-1979,Primeira fase,17,9 de Julho,17,9,16,2,5,9,11,24,rebaixamento
+1979,Primeira fase,17,Umuarama,11,13,16,5,3,8,15,20,meio
+1979,Primeira fase,17,Iguaçu,12,13,16,5,3,8,10,19,meio
+1979,Primeira fase,17,Agroceres,13,12,16,4,4,8,13,29,meio
+1979,Primeira fase,17,Centenário,14,12,16,4,4,8,10,26,meio
+1979,Primeira fase,17,Guarapuava,15,11,16,3,5,8,11,26,meio
+1979,Primeira fase,17,Apucarana,16,10,16,4,2,10,8,24,meio
+1979,Primeira fase,17,9 de Julho,17,9,16,2,5,9,11,24,meio
 1979,Primeira fase,17,Rio Branco-PR,18,8,16,2,4,10,6,25,rebaixamento
 1979,Primeira fase,18,Colorado-PR,1,27,17,13,1,3,31,8,meio
 1979,Primeira fase,18,Grêmio Maringá,2,26,17,11,4,2,29,8,meio
@@ -1578,13 +1128,13 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,18,Toledo FC,8,17,17,6,5,6,18,15,meio
 1979,Primeira fase,18,Operário-PR,9,15,17,6,3,8,16,17,meio
 1979,Primeira fase,18,Umuarama,10,15,17,6,3,8,16,20,meio
-1979,Primeira fase,18,Palmeiras de Pato Branco,11,15,17,5,5,7,14,15,rebaixamento
-1979,Primeira fase,18,Centenário,12,14,17,5,4,8,11,26,rebaixamento
-1979,Primeira fase,18,Iguaçu,13,13,17,5,3,9,10,21,rebaixamento
-1979,Primeira fase,18,Guarapuava,14,13,17,4,5,8,13,26,rebaixamento
-1979,Primeira fase,18,Agroceres,15,12,17,4,4,9,13,30,rebaixamento
-1979,Primeira fase,18,9 de Julho,16,11,17,3,5,9,12,24,rebaixamento
-1979,Primeira fase,18,Apucarana,17,10,17,4,2,11,8,27,rebaixamento
+1979,Primeira fase,18,Palmeiras de Pato Branco,11,15,17,5,5,7,14,15,meio
+1979,Primeira fase,18,Centenário,12,14,17,5,4,8,11,26,meio
+1979,Primeira fase,18,Iguaçu,13,13,17,5,3,9,10,21,meio
+1979,Primeira fase,18,Guarapuava,14,13,17,4,5,8,13,26,meio
+1979,Primeira fase,18,Agroceres,15,12,17,4,4,9,13,30,meio
+1979,Primeira fase,18,9 de Julho,16,11,17,3,5,9,12,24,meio
+1979,Primeira fase,18,Apucarana,17,10,17,4,2,11,8,27,meio
 1979,Primeira fase,18,Rio Branco-PR,18,9,17,2,5,10,7,26,rebaixamento
 1995,Segunda fase,1,Coritiba,1,3,1,1,0,0,3,0,meio
 1995,Segunda fase,1,Londrina,2,3,1,1,0,0,3,0,meio
@@ -2566,134 +2116,134 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2002,Fase única,14,União Bandeirante,6,16,14,4,4,6,20,21,meio
 2002,Fase única,14,Portuguesa Londrinense,7,12,14,3,3,8,20,30,meio
 2002,Fase única,14,Ponta Grossa,8,11,14,2,5,7,12,22,meio
-2003,Primeira fase,1,Coritiba,1,3,1,1,0,0,7,1,meio
-2003,Primeira fase,1,Francisco Beltrão,2,3,1,1,0,0,5,1,meio
-2003,Primeira fase,1,Athletico-PR,3,3,1,1,0,0,4,1,meio
-2003,Primeira fase,1,Rio Branco-PR,4,3,1,1,0,0,3,1,meio
-2003,Primeira fase,1,Roma Apucarana,5,3,1,1,0,0,3,1,meio
-2003,Primeira fase,1,Londrina,6,1,1,0,1,0,3,3,meio
-2003,Primeira fase,1,Portuguesa Londrinense,7,1,1,0,1,0,3,3,meio
-2003,Primeira fase,1,Grêmio Maringá,8,1,1,0,1,0,1,1,meio
-2003,Primeira fase,1,Iraty,9,1,1,0,1,0,1,1,meio
-2003,Primeira fase,1,J.Malucelli,10,1,1,0,1,0,1,1,meio
-2003,Primeira fase,1,Paranavaí,11,1,1,0,1,0,1,1,meio
-2003,Primeira fase,1,Paraná,12,0,1,0,0,1,1,3,meio
-2003,Primeira fase,1,Ponta Grossa,13,0,1,0,0,1,1,3,meio
-2003,Primeira fase,1,União Bandeirante,14,0,1,0,0,1,1,4,meio
-2003,Primeira fase,1,Cascavel CR,15,0,1,0,0,1,1,5,rebaixamento
-2003,Primeira fase,1,Prudentópolis EC,16,0,1,0,0,1,1,7,rebaixamento
-2003,Primeira fase,2,Coritiba,1,6,2,2,0,0,10,2,meio
-2003,Primeira fase,2,Francisco Beltrão,2,4,2,1,1,0,7,3,meio
-2003,Primeira fase,2,Paranavaí,3,4,2,1,1,0,5,1,meio
-2003,Primeira fase,2,Athletico-PR,4,4,2,1,1,0,4,1,meio
-2003,Primeira fase,2,Iraty,5,4,2,1,1,0,4,2,meio
-2003,Primeira fase,2,Roma Apucarana,6,3,2,1,0,1,4,3,meio
-2003,Primeira fase,2,Ponta Grossa,7,3,2,1,0,1,3,4,meio
-2003,Primeira fase,2,Rio Branco-PR,8,3,2,1,0,1,3,5,meio
-2003,Primeira fase,2,Prudentópolis EC,9,3,2,1,0,1,5,10,meio
-2003,Primeira fase,2,Grêmio Maringá,10,2,2,0,2,0,1,1,meio
-2003,Primeira fase,2,J.Malucelli,11,2,2,0,2,0,1,1,meio
-2003,Primeira fase,2,Portuguesa Londrinense,12,1,2,0,1,1,6,7,meio
-2003,Primeira fase,2,Londrina,13,1,2,0,1,1,4,6,meio
-2003,Primeira fase,2,Paraná,14,1,2,0,1,1,3,5,meio
-2003,Primeira fase,2,Cascavel CR,15,1,2,0,1,1,1,5,rebaixamento
-2003,Primeira fase,2,União Bandeirante,16,0,2,0,0,2,2,7,rebaixamento
-2003,Primeira fase,3,Coritiba,1,9,3,3,0,0,11,2,meio
-2003,Primeira fase,3,Francisco Beltrão,2,7,3,2,1,0,9,3,meio
-2003,Primeira fase,3,Paranavaí,3,7,3,2,1,0,8,2,meio
-2003,Primeira fase,3,Roma Apucarana,4,6,3,2,0,1,6,3,meio
-2003,Primeira fase,3,Rio Branco-PR,5,6,3,2,0,1,6,7,meio
-2003,Primeira fase,3,Iraty,6,5,3,1,2,0,6,4,meio
-2003,Primeira fase,3,Athletico-PR,7,4,3,1,1,1,4,3,meio
-2003,Primeira fase,3,Ponta Grossa,8,3,3,1,0,2,5,7,meio
-2003,Primeira fase,3,União Bandeirante,9,3,3,1,0,2,5,9,meio
-2003,Primeira fase,3,Prudentópolis EC,10,3,3,1,0,2,5,12,meio
-2003,Primeira fase,3,Grêmio Maringá,11,3,3,0,3,0,3,3,meio
-2003,Primeira fase,3,Portuguesa Londrinense,12,2,3,0,2,1,8,9,meio
-2003,Primeira fase,3,Londrina,13,2,3,0,2,1,6,8,meio
-2003,Primeira fase,3,J.Malucelli,14,2,3,0,2,1,2,4,meio
-2003,Primeira fase,3,Paraná,15,1,3,0,1,2,3,6,rebaixamento
-2003,Primeira fase,3,Cascavel CR,16,1,3,0,1,2,3,8,rebaixamento
-2003,Primeira fase,4,Coritiba,1,12,4,4,0,0,12,2,meio
-2003,Primeira fase,4,Francisco Beltrão,2,8,4,2,2,0,10,4,meio
-2003,Primeira fase,4,Paranavaí,3,8,4,2,2,0,9,3,meio
-2003,Primeira fase,4,Athletico-PR,4,7,4,2,1,1,6,4,meio
-2003,Primeira fase,4,Roma Apucarana,5,6,4,2,0,2,6,5,meio
-2003,Primeira fase,4,Rio Branco-PR,6,6,4,2,0,2,7,9,meio
-2003,Primeira fase,4,Iraty,7,5,4,1,2,1,6,5,meio
-2003,Primeira fase,4,Londrina,8,5,4,1,2,1,8,8,meio
-2003,Primeira fase,4,J.Malucelli,9,5,4,1,2,1,5,5,meio
-2003,Primeira fase,4,Paraná,10,4,4,1,1,2,6,8,meio
-2003,Primeira fase,4,Ponta Grossa,11,4,4,1,1,2,6,8,meio
-2003,Primeira fase,4,Prudentópolis EC,12,4,4,1,1,2,5,12,meio
-2003,Primeira fase,4,Grêmio Maringá,13,4,4,0,4,0,3,3,meio
-2003,Primeira fase,4,União Bandeirante,14,3,4,1,0,3,7,12,meio
-2003,Primeira fase,4,Portuguesa Londrinense,15,3,4,0,3,1,9,10,rebaixamento
-2003,Primeira fase,4,Cascavel CR,16,1,4,0,1,3,4,11,rebaixamento
-2003,Primeira fase,5,Coritiba,1,15,5,5,0,0,14,3,meio
-2003,Primeira fase,5,Paranavaí,2,11,5,3,2,0,12,3,meio
-2003,Primeira fase,5,Francisco Beltrão,3,8,5,2,2,1,10,7,meio
-2003,Primeira fase,5,J.Malucelli,4,8,5,2,2,1,8,5,meio
-2003,Primeira fase,5,Londrina,5,8,5,2,2,1,10,9,meio
-2003,Primeira fase,5,Roma Apucarana,6,7,5,2,1,2,9,8,meio
-2003,Primeira fase,5,Athletico-PR,7,7,5,2,1,2,7,6,meio
-2003,Primeira fase,5,Prudentópolis EC,8,7,5,2,1,2,8,14,meio
-2003,Primeira fase,5,Rio Branco-PR,9,6,5,2,0,3,9,12,meio
-2003,Primeira fase,5,Iraty,10,6,5,1,3,1,9,8,meio
-2003,Primeira fase,5,Paraná,11,5,5,1,2,2,6,8,meio
-2003,Primeira fase,5,Grêmio Maringá,12,5,5,0,5,0,3,3,meio
-2003,Primeira fase,5,Ponta Grossa,13,4,5,1,1,3,6,11,meio
-2003,Primeira fase,5,Portuguesa Londrinense,14,4,5,0,4,1,10,11,meio
-2003,Primeira fase,5,União Bandeirante,15,3,5,1,0,4,8,14,rebaixamento
-2003,Primeira fase,5,Cascavel CR,16,2,5,0,2,3,5,12,rebaixamento
-2003,Primeira fase,6,Coritiba,1,18,6,6,0,0,16,4,meio
-2003,Primeira fase,6,Paranavaí,2,14,6,4,2,0,14,3,meio
-2003,Primeira fase,6,Londrina,3,11,6,3,2,1,12,10,meio
-2003,Primeira fase,6,J.Malucelli,4,9,6,2,3,1,10,7,meio
-2003,Primeira fase,6,Iraty,5,9,6,2,3,1,12,10,meio
-2003,Primeira fase,6,Francisco Beltrão,6,8,6,2,2,2,12,10,meio
-2003,Primeira fase,6,Grêmio Maringá,7,8,6,1,5,0,6,5,meio
-2003,Primeira fase,6,Athletico-PR,8,7,6,2,1,3,9,9,meio
-2003,Primeira fase,6,Roma Apucarana,9,7,6,2,1,3,9,10,meio
-2003,Primeira fase,6,Ponta Grossa,10,7,6,2,1,3,10,12,meio
-2003,Primeira fase,6,Prudentópolis EC,11,7,6,2,1,3,9,16,meio
-2003,Primeira fase,6,Rio Branco-PR,12,6,6,2,0,4,10,14,meio
-2003,Primeira fase,6,União Bandeirante,13,6,6,2,0,4,10,15,meio
-2003,Primeira fase,6,Paraná,14,6,6,1,3,2,8,10,meio
-2003,Primeira fase,6,Portuguesa Londrinense,15,4,6,0,4,2,11,15,rebaixamento
-2003,Primeira fase,6,Cascavel CR,16,2,6,0,2,4,6,14,rebaixamento
-2003,Primeira fase,7,Coritiba,1,21,7,7,0,0,18,4,meio
-2003,Primeira fase,7,Paranavaí,2,17,7,5,2,0,15,3,meio
-2003,Primeira fase,7,Iraty,3,12,7,3,3,1,18,13,meio
-2003,Primeira fase,7,Londrina,4,12,7,3,3,1,14,12,meio
-2003,Primeira fase,7,Athletico-PR,5,10,7,3,1,3,10,9,meio
-2003,Primeira fase,7,J.Malucelli,6,10,7,2,4,1,11,8,meio
-2003,Primeira fase,7,Rio Branco-PR,7,9,7,3,0,4,11,14,meio
-2003,Primeira fase,7,Francisco Beltrão,8,9,7,2,3,2,14,12,meio
-2003,Primeira fase,7,Prudentópolis EC,9,8,7,2,2,3,10,17,meio
-2003,Primeira fase,7,Grêmio Maringá,10,8,7,1,5,1,9,11,meio
-2003,Primeira fase,7,Roma Apucarana,11,7,7,2,1,4,9,11,meio
-2003,Primeira fase,7,Ponta Grossa,12,7,7,2,1,4,10,14,meio
-2003,Primeira fase,7,União Bandeirante,13,6,7,2,0,5,10,16,meio
-2003,Primeira fase,7,Paraná,14,6,7,1,3,3,8,11,meio
-2003,Primeira fase,7,Cascavel CR,15,5,7,1,2,4,7,14,rebaixamento
-2003,Primeira fase,7,Portuguesa Londrinense,16,4,7,0,4,3,11,16,rebaixamento
-2003,Primeira fase,8,Coritiba,1,22,8,7,1,0,20,6,meio
-2003,Primeira fase,8,Paranavaí,2,18,8,5,3,0,17,5,meio
-2003,Primeira fase,8,Iraty,3,15,8,4,3,1,21,15,meio
-2003,Primeira fase,8,Londrina,4,15,8,4,3,1,16,12,meio
-2003,Primeira fase,8,Athletico-PR,5,13,8,4,1,3,11,9,meio
-2003,Primeira fase,8,Prudentópolis EC,6,11,8,3,2,3,12,17,meio
-2003,Primeira fase,8,Grêmio Maringá,7,11,8,2,5,1,13,12,meio
-2003,Primeira fase,8,J.Malucelli,8,10,8,2,4,2,11,10,meio
-2003,Primeira fase,8,Rio Branco-PR,9,9,8,3,0,5,13,17,meio
-2003,Primeira fase,8,Francisco Beltrão,10,9,8,2,3,3,14,14,meio
-2003,Primeira fase,8,Roma Apucarana,11,7,8,2,1,5,9,12,meio
-2003,Primeira fase,8,União Bandeirante,12,7,8,2,1,5,12,18,meio
-2003,Primeira fase,8,Ponta Grossa,13,7,8,2,1,5,11,18,meio
-2003,Primeira fase,8,Paraná,14,7,8,1,4,3,9,12,meio
-2003,Primeira fase,8,Cascavel CR,15,6,8,1,3,4,9,16,rebaixamento
-2003,Primeira fase,8,Portuguesa Londrinense,16,5,8,0,5,3,12,17,rebaixamento
+2003,Fase única,1,Coritiba,1,3,1,1,0,0,7,1,meio
+2003,Fase única,1,Francisco Beltrão,2,3,1,1,0,0,5,1,meio
+2003,Fase única,1,Athletico-PR,3,3,1,1,0,0,4,1,meio
+2003,Fase única,1,Rio Branco-PR,4,3,1,1,0,0,3,1,meio
+2003,Fase única,1,Roma Apucarana,5,3,1,1,0,0,3,1,meio
+2003,Fase única,1,Londrina,6,1,1,0,1,0,3,3,meio
+2003,Fase única,1,Portuguesa Londrinense,7,1,1,0,1,0,3,3,meio
+2003,Fase única,1,Grêmio Maringá,8,1,1,0,1,0,1,1,meio
+2003,Fase única,1,Iraty,9,1,1,0,1,0,1,1,meio
+2003,Fase única,1,J.Malucelli,10,1,1,0,1,0,1,1,meio
+2003,Fase única,1,Paranavaí,11,1,1,0,1,0,1,1,meio
+2003,Fase única,1,Paraná,12,0,1,0,0,1,1,3,meio
+2003,Fase única,1,Ponta Grossa,13,0,1,0,0,1,1,3,meio
+2003,Fase única,1,União Bandeirante,14,0,1,0,0,1,1,4,meio
+2003,Fase única,1,Cascavel CR,15,0,1,0,0,1,1,5,rebaixamento
+2003,Fase única,1,Prudentópolis EC,16,0,1,0,0,1,1,7,rebaixamento
+2003,Fase única,2,Coritiba,1,6,2,2,0,0,10,2,meio
+2003,Fase única,2,Francisco Beltrão,2,4,2,1,1,0,7,3,meio
+2003,Fase única,2,Paranavaí,3,4,2,1,1,0,5,1,meio
+2003,Fase única,2,Athletico-PR,4,4,2,1,1,0,4,1,meio
+2003,Fase única,2,Iraty,5,4,2,1,1,0,4,2,meio
+2003,Fase única,2,Roma Apucarana,6,3,2,1,0,1,4,3,meio
+2003,Fase única,2,Ponta Grossa,7,3,2,1,0,1,3,4,meio
+2003,Fase única,2,Rio Branco-PR,8,3,2,1,0,1,3,5,meio
+2003,Fase única,2,Prudentópolis EC,9,3,2,1,0,1,5,10,meio
+2003,Fase única,2,Grêmio Maringá,10,2,2,0,2,0,1,1,meio
+2003,Fase única,2,J.Malucelli,11,2,2,0,2,0,1,1,meio
+2003,Fase única,2,Portuguesa Londrinense,12,1,2,0,1,1,6,7,meio
+2003,Fase única,2,Londrina,13,1,2,0,1,1,4,6,meio
+2003,Fase única,2,Paraná,14,1,2,0,1,1,3,5,meio
+2003,Fase única,2,Cascavel CR,15,1,2,0,1,1,1,5,rebaixamento
+2003,Fase única,2,União Bandeirante,16,0,2,0,0,2,2,7,rebaixamento
+2003,Fase única,3,Coritiba,1,9,3,3,0,0,11,2,meio
+2003,Fase única,3,Francisco Beltrão,2,7,3,2,1,0,9,3,meio
+2003,Fase única,3,Paranavaí,3,7,3,2,1,0,8,2,meio
+2003,Fase única,3,Roma Apucarana,4,6,3,2,0,1,6,3,meio
+2003,Fase única,3,Rio Branco-PR,5,6,3,2,0,1,6,7,meio
+2003,Fase única,3,Iraty,6,5,3,1,2,0,6,4,meio
+2003,Fase única,3,Athletico-PR,7,4,3,1,1,1,4,3,meio
+2003,Fase única,3,Ponta Grossa,8,3,3,1,0,2,5,7,meio
+2003,Fase única,3,União Bandeirante,9,3,3,1,0,2,5,9,meio
+2003,Fase única,3,Prudentópolis EC,10,3,3,1,0,2,5,12,meio
+2003,Fase única,3,Grêmio Maringá,11,3,3,0,3,0,3,3,meio
+2003,Fase única,3,Portuguesa Londrinense,12,2,3,0,2,1,8,9,meio
+2003,Fase única,3,Londrina,13,2,3,0,2,1,6,8,meio
+2003,Fase única,3,J.Malucelli,14,2,3,0,2,1,2,4,meio
+2003,Fase única,3,Paraná,15,1,3,0,1,2,3,6,rebaixamento
+2003,Fase única,3,Cascavel CR,16,1,3,0,1,2,3,8,rebaixamento
+2003,Fase única,4,Coritiba,1,12,4,4,0,0,12,2,meio
+2003,Fase única,4,Francisco Beltrão,2,8,4,2,2,0,10,4,meio
+2003,Fase única,4,Paranavaí,3,8,4,2,2,0,9,3,meio
+2003,Fase única,4,Athletico-PR,4,7,4,2,1,1,6,4,meio
+2003,Fase única,4,Roma Apucarana,5,6,4,2,0,2,6,5,meio
+2003,Fase única,4,Rio Branco-PR,6,6,4,2,0,2,7,9,meio
+2003,Fase única,4,Iraty,7,5,4,1,2,1,6,5,meio
+2003,Fase única,4,Londrina,8,5,4,1,2,1,8,8,meio
+2003,Fase única,4,J.Malucelli,9,5,4,1,2,1,5,5,meio
+2003,Fase única,4,Paraná,10,4,4,1,1,2,6,8,meio
+2003,Fase única,4,Ponta Grossa,11,4,4,1,1,2,6,8,meio
+2003,Fase única,4,Prudentópolis EC,12,4,4,1,1,2,5,12,meio
+2003,Fase única,4,Grêmio Maringá,13,4,4,0,4,0,3,3,meio
+2003,Fase única,4,União Bandeirante,14,3,4,1,0,3,7,12,meio
+2003,Fase única,4,Portuguesa Londrinense,15,3,4,0,3,1,9,10,rebaixamento
+2003,Fase única,4,Cascavel CR,16,1,4,0,1,3,4,11,rebaixamento
+2003,Fase única,5,Coritiba,1,15,5,5,0,0,14,3,meio
+2003,Fase única,5,Paranavaí,2,11,5,3,2,0,12,3,meio
+2003,Fase única,5,Francisco Beltrão,3,8,5,2,2,1,10,7,meio
+2003,Fase única,5,J.Malucelli,4,8,5,2,2,1,8,5,meio
+2003,Fase única,5,Londrina,5,8,5,2,2,1,10,9,meio
+2003,Fase única,5,Roma Apucarana,6,7,5,2,1,2,9,8,meio
+2003,Fase única,5,Athletico-PR,7,7,5,2,1,2,7,6,meio
+2003,Fase única,5,Prudentópolis EC,8,7,5,2,1,2,8,14,meio
+2003,Fase única,5,Rio Branco-PR,9,6,5,2,0,3,9,12,meio
+2003,Fase única,5,Iraty,10,6,5,1,3,1,9,8,meio
+2003,Fase única,5,Paraná,11,5,5,1,2,2,6,8,meio
+2003,Fase única,5,Grêmio Maringá,12,5,5,0,5,0,3,3,meio
+2003,Fase única,5,Ponta Grossa,13,4,5,1,1,3,6,11,meio
+2003,Fase única,5,Portuguesa Londrinense,14,4,5,0,4,1,10,11,meio
+2003,Fase única,5,União Bandeirante,15,3,5,1,0,4,8,14,rebaixamento
+2003,Fase única,5,Cascavel CR,16,2,5,0,2,3,5,12,rebaixamento
+2003,Fase única,6,Coritiba,1,18,6,6,0,0,16,4,meio
+2003,Fase única,6,Paranavaí,2,14,6,4,2,0,14,3,meio
+2003,Fase única,6,Londrina,3,11,6,3,2,1,12,10,meio
+2003,Fase única,6,J.Malucelli,4,9,6,2,3,1,10,7,meio
+2003,Fase única,6,Iraty,5,9,6,2,3,1,12,10,meio
+2003,Fase única,6,Francisco Beltrão,6,8,6,2,2,2,12,10,meio
+2003,Fase única,6,Grêmio Maringá,7,8,6,1,5,0,6,5,meio
+2003,Fase única,6,Athletico-PR,8,7,6,2,1,3,9,9,meio
+2003,Fase única,6,Roma Apucarana,9,7,6,2,1,3,9,10,meio
+2003,Fase única,6,Ponta Grossa,10,7,6,2,1,3,10,12,meio
+2003,Fase única,6,Prudentópolis EC,11,7,6,2,1,3,9,16,meio
+2003,Fase única,6,Rio Branco-PR,12,6,6,2,0,4,10,14,meio
+2003,Fase única,6,União Bandeirante,13,6,6,2,0,4,10,15,meio
+2003,Fase única,6,Paraná,14,6,6,1,3,2,8,10,meio
+2003,Fase única,6,Portuguesa Londrinense,15,4,6,0,4,2,11,15,rebaixamento
+2003,Fase única,6,Cascavel CR,16,2,6,0,2,4,6,14,rebaixamento
+2003,Fase única,7,Coritiba,1,21,7,7,0,0,18,4,meio
+2003,Fase única,7,Paranavaí,2,17,7,5,2,0,15,3,meio
+2003,Fase única,7,Iraty,3,12,7,3,3,1,18,13,meio
+2003,Fase única,7,Londrina,4,12,7,3,3,1,14,12,meio
+2003,Fase única,7,Athletico-PR,5,10,7,3,1,3,10,9,meio
+2003,Fase única,7,J.Malucelli,6,10,7,2,4,1,11,8,meio
+2003,Fase única,7,Rio Branco-PR,7,9,7,3,0,4,11,14,meio
+2003,Fase única,7,Francisco Beltrão,8,9,7,2,3,2,14,12,meio
+2003,Fase única,7,Prudentópolis EC,9,8,7,2,2,3,10,17,meio
+2003,Fase única,7,Grêmio Maringá,10,8,7,1,5,1,9,11,meio
+2003,Fase única,7,Roma Apucarana,11,7,7,2,1,4,9,11,meio
+2003,Fase única,7,Ponta Grossa,12,7,7,2,1,4,10,14,meio
+2003,Fase única,7,União Bandeirante,13,6,7,2,0,5,10,16,meio
+2003,Fase única,7,Paraná,14,6,7,1,3,3,8,11,meio
+2003,Fase única,7,Cascavel CR,15,5,7,1,2,4,7,14,rebaixamento
+2003,Fase única,7,Portuguesa Londrinense,16,4,7,0,4,3,11,16,rebaixamento
+2003,Fase única,8,Coritiba,1,22,8,7,1,0,20,6,meio
+2003,Fase única,8,Paranavaí,2,18,8,5,3,0,17,5,meio
+2003,Fase única,8,Iraty,3,15,8,4,3,1,21,15,meio
+2003,Fase única,8,Londrina,4,15,8,4,3,1,16,12,meio
+2003,Fase única,8,Athletico-PR,5,13,8,4,1,3,11,9,meio
+2003,Fase única,8,Prudentópolis EC,6,11,8,3,2,3,12,17,meio
+2003,Fase única,8,Grêmio Maringá,7,11,8,2,5,1,13,12,meio
+2003,Fase única,8,J.Malucelli,8,10,8,2,4,2,11,10,meio
+2003,Fase única,8,Rio Branco-PR,9,9,8,3,0,5,13,17,meio
+2003,Fase única,8,Francisco Beltrão,10,9,8,2,3,3,14,14,meio
+2003,Fase única,8,Roma Apucarana,11,7,8,2,1,5,9,12,meio
+2003,Fase única,8,União Bandeirante,12,7,8,2,1,5,12,18,meio
+2003,Fase única,8,Ponta Grossa,13,7,8,2,1,5,11,18,meio
+2003,Fase única,8,Paraná,14,7,8,1,4,3,9,12,meio
+2003,Fase única,8,Cascavel CR,15,6,8,1,3,4,9,16,rebaixamento
+2003,Fase única,8,Portuguesa Londrinense,16,5,8,0,5,3,12,17,rebaixamento
 2004,Torneio de rebaixamento,1,Nacional-PR,1,3,1,1,0,0,3,1,meio
 2004,Torneio de rebaixamento,1,Prudentópolis EC,2,3,1,1,0,0,1,0,meio
 2004,Torneio de rebaixamento,1,Grêmio Maringá,3,0,1,0,0,1,0,1,meio
@@ -3239,188 +2789,6 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2009,Segunda fase,7,Cianorte,6,7,7,2,1,4,7,8,meio
 2009,Segunda fase,7,Iraty,7,7,7,2,1,4,10,15,meio
 2009,Segunda fase,7,Paranavaí,8,0,7,0,0,7,4,18,meio
-2010,Primeira fase,1,Coritiba,1,3,1,1,0,0,2,0,meio
-2010,Primeira fase,1,J.Malucelli,2,3,1,1,0,0,2,1,meio
-2010,Primeira fase,1,Nacional-PR,3,3,1,1,0,0,2,1,meio
-2010,Primeira fase,1,Rio Branco-PR,4,3,1,1,0,0,2,1,meio
-2010,Primeira fase,1,Iraty,5,3,1,1,0,0,1,0,meio
-2010,Primeira fase,1,Operário-PR,6,3,1,1,0,0,1,0,meio
-2010,Primeira fase,1,Athletico-PR,7,1,1,0,1,0,1,1,meio
-2010,Primeira fase,1,Toledo,8,1,1,0,1,0,1,1,meio
-2010,Primeira fase,1,Cianorte,9,0,1,0,0,1,1,2,meio
-2010,Primeira fase,1,Paranavaí,10,0,1,0,0,1,1,2,meio
-2010,Primeira fase,1,Paraná,11,0,1,0,0,1,1,2,rebaixamento
-2010,Primeira fase,1,Cascavel CR,12,0,1,0,0,1,0,1,rebaixamento
-2010,Primeira fase,1,Engenheiro Beltrão,13,0,1,0,0,1,0,1,rebaixamento
-2010,Primeira fase,1,Serrano-PR,14,0,1,0,0,1,0,2,rebaixamento
-2010,Primeira fase,2,Coritiba,1,6,2,2,0,0,6,1,meio
-2010,Primeira fase,2,Operário-PR,2,6,2,2,0,0,3,1,meio
-2010,Primeira fase,2,J.Malucelli,3,4,2,1,1,0,3,2,meio
-2010,Primeira fase,2,Paraná,4,3,2,1,0,1,5,2,meio
-2010,Primeira fase,2,Paranavaí,5,3,2,1,0,1,4,3,meio
-2010,Primeira fase,2,Cianorte,6,3,2,1,0,1,3,2,meio
-2010,Primeira fase,2,Cascavel CR,7,3,2,1,0,1,2,2,meio
-2010,Primeira fase,2,Iraty,8,3,2,1,0,1,2,3,meio
-2010,Primeira fase,2,Nacional-PR,9,3,2,1,0,1,2,3,meio
-2010,Primeira fase,2,Rio Branco-PR,10,3,2,1,0,1,3,5,meio
-2010,Primeira fase,2,Athletico-PR,11,1,2,0,1,1,2,3,rebaixamento
-2010,Primeira fase,2,Toledo,12,1,2,0,1,1,2,3,rebaixamento
-2010,Primeira fase,2,Serrano-PR,13,1,2,0,1,1,1,3,rebaixamento
-2010,Primeira fase,2,Engenheiro Beltrão,14,0,2,0,0,2,0,5,rebaixamento
-2010,Primeira fase,3,Coritiba,1,9,3,3,0,0,11,3,meio
-2010,Primeira fase,3,J.Malucelli,2,7,3,2,1,0,4,2,meio
-2010,Primeira fase,3,Paraná,3,6,3,2,0,1,7,3,meio
-2010,Primeira fase,3,Cianorte,4,6,3,2,0,1,4,2,meio
-2010,Primeira fase,3,Operário-PR,5,6,3,2,0,1,3,2,meio
-2010,Primeira fase,3,Athletico-PR,6,4,3,1,1,1,10,3,meio
-2010,Primeira fase,3,Cascavel CR,7,4,3,1,1,1,3,3,meio
-2010,Primeira fase,3,Iraty,8,4,3,1,1,1,3,4,meio
-2010,Primeira fase,3,Nacional-PR,9,4,3,1,1,1,3,4,meio
-2010,Primeira fase,3,Paranavaí,10,3,3,1,0,2,5,5,meio
-2010,Primeira fase,3,Rio Branco-PR,11,3,3,1,0,2,3,6,rebaixamento
-2010,Primeira fase,3,Toledo,12,2,3,0,2,1,3,4,rebaixamento
-2010,Primeira fase,3,Serrano-PR,13,1,3,0,1,2,1,11,rebaixamento
-2010,Primeira fase,3,Engenheiro Beltrão,14,0,3,0,0,3,2,10,rebaixamento
-2010,Primeira fase,4,Coritiba,1,12,4,4,0,0,13,4,meio
-2010,Primeira fase,4,J.Malucelli,2,10,4,3,1,0,7,4,meio
-2010,Primeira fase,4,Paraná,3,7,4,2,1,1,7,3,meio
-2010,Primeira fase,4,Paranavaí,4,6,4,2,0,2,7,6,meio
-2010,Primeira fase,4,Cianorte,5,6,4,2,0,2,5,4,meio
-2010,Primeira fase,4,Operário-PR,6,6,4,2,0,2,5,5,meio
-2010,Primeira fase,4,Rio Branco-PR,7,6,4,2,0,2,6,8,meio
-2010,Primeira fase,4,Athletico-PR,8,5,4,1,2,1,10,3,meio
-2010,Primeira fase,4,Toledo,9,5,4,1,2,1,4,4,meio
-2010,Primeira fase,4,Cascavel CR,10,5,4,1,2,1,3,3,meio
-2010,Primeira fase,4,Iraty,11,5,4,1,2,1,3,4,rebaixamento
-2010,Primeira fase,4,Nacional-PR,12,4,4,1,1,2,5,7,rebaixamento
-2010,Primeira fase,4,Serrano-PR,13,1,4,0,1,3,1,12,rebaixamento
-2010,Primeira fase,4,Engenheiro Beltrão,14,0,4,0,0,4,3,12,rebaixamento
-2010,Primeira fase,5,Coritiba,1,15,5,5,0,0,16,5,meio
-2010,Primeira fase,5,J.Malucelli,2,10,5,3,1,1,7,6,meio
-2010,Primeira fase,5,Athletico-PR,3,8,5,2,2,1,12,3,meio
-2010,Primeira fase,5,Paraná,4,8,5,2,2,1,8,4,meio
-2010,Primeira fase,5,Iraty,5,8,5,2,2,1,6,5,meio
-2010,Primeira fase,5,Paranavaí,6,7,5,2,1,2,8,7,meio
-2010,Primeira fase,5,Cianorte,7,7,5,2,1,2,6,5,meio
-2010,Primeira fase,5,Rio Branco-PR,8,7,5,2,1,2,7,9,meio
-2010,Primeira fase,5,Operário-PR,9,6,5,2,0,3,6,8,meio
-2010,Primeira fase,5,Cascavel CR,10,5,5,1,2,2,3,4,meio
-2010,Primeira fase,5,Nacional-PR,11,5,5,1,2,2,6,8,rebaixamento
-2010,Primeira fase,5,Toledo,12,5,5,1,2,2,5,7,rebaixamento
-2010,Primeira fase,5,Serrano-PR,13,4,5,1,1,3,2,12,rebaixamento
-2010,Primeira fase,5,Engenheiro Beltrão,14,1,5,0,1,4,4,13,rebaixamento
-2010,Primeira fase,6,Coritiba,1,18,6,6,0,0,17,5,meio
-2010,Primeira fase,6,Athletico-PR,2,11,6,3,2,1,16,4,meio
-2010,Primeira fase,6,Iraty,3,11,6,3,2,1,10,5,meio
-2010,Primeira fase,6,J.Malucelli,4,11,6,3,2,1,7,6,meio
-2010,Primeira fase,6,Paranavaí,5,10,6,3,1,2,10,8,meio
-2010,Primeira fase,6,Paraná,6,9,6,2,3,1,8,4,meio
-2010,Primeira fase,6,Cascavel CR,7,8,6,2,2,2,7,6,meio
-2010,Primeira fase,6,Toledo,8,8,6,2,2,2,7,7,meio
-2010,Primeira fase,6,Cianorte,9,7,6,2,1,3,7,9,meio
-2010,Primeira fase,6,Rio Branco-PR,10,7,6,2,1,3,7,13,meio
-2010,Primeira fase,6,Operário-PR,11,6,6,2,0,4,6,9,rebaixamento
-2010,Primeira fase,6,Nacional-PR,12,5,6,1,2,3,6,10,rebaixamento
-2010,Primeira fase,6,Serrano-PR,13,4,6,1,1,4,3,14,rebaixamento
-2010,Primeira fase,6,Engenheiro Beltrão,14,1,6,0,1,5,6,17,rebaixamento
-2010,Primeira fase,7,Coritiba,1,21,7,7,0,0,20,6,meio
-2010,Primeira fase,7,Athletico-PR,2,14,7,4,2,1,17,4,meio
-2010,Primeira fase,7,Paranavaí,3,13,7,4,1,2,13,9,meio
-2010,Primeira fase,7,Iraty,4,11,7,3,2,2,11,8,meio
-2010,Primeira fase,7,Cascavel CR,5,11,7,3,2,2,10,7,meio
-2010,Primeira fase,7,J.Malucelli,6,11,7,3,2,2,8,9,meio
-2010,Primeira fase,7,Rio Branco-PR,7,10,7,3,1,3,9,14,meio
-2010,Primeira fase,7,Operário-PR,8,9,7,3,0,4,9,9,meio
-2010,Primeira fase,7,Paraná,9,9,7,2,3,2,8,5,meio
-2010,Primeira fase,7,Toledo,10,8,7,2,2,3,8,10,meio
-2010,Primeira fase,7,Cianorte,11,7,7,2,1,4,8,11,rebaixamento
-2010,Primeira fase,7,Serrano-PR,12,7,7,2,1,4,4,14,rebaixamento
-2010,Primeira fase,7,Nacional-PR,13,5,7,1,2,4,6,11,rebaixamento
-2010,Primeira fase,7,Engenheiro Beltrão,14,1,7,0,1,6,6,20,rebaixamento
-2010,Primeira fase,8,Coritiba,1,22,8,7,1,0,21,7,meio
-2010,Primeira fase,8,Athletico-PR,2,17,8,5,2,1,20,4,meio
-2010,Primeira fase,8,Paranavaí,3,14,8,4,2,2,14,10,meio
-2010,Primeira fase,8,Iraty,4,14,8,4,2,2,12,8,meio
-2010,Primeira fase,8,Rio Branco-PR,5,13,8,4,1,3,12,14,meio
-2010,Primeira fase,8,J.Malucelli,6,12,8,3,3,2,9,10,meio
-2010,Primeira fase,8,Cascavel CR,7,11,8,3,2,3,10,8,meio
-2010,Primeira fase,8,Operário-PR,8,10,8,3,1,4,10,10,meio
-2010,Primeira fase,8,Cianorte,9,10,8,3,1,4,9,11,meio
-2010,Primeira fase,8,Paraná,10,10,8,2,4,2,9,6,meio
-2010,Primeira fase,8,Toledo,11,9,8,2,3,3,9,11,rebaixamento
-2010,Primeira fase,8,Serrano-PR,12,7,8,2,1,5,4,15,rebaixamento
-2010,Primeira fase,8,Nacional-PR,13,5,8,1,2,5,6,14,rebaixamento
-2010,Primeira fase,8,Engenheiro Beltrão,14,1,8,0,1,7,6,23,rebaixamento
-2010,Primeira fase,9,Coritiba,1,22,9,7,1,1,21,8,meio
-2010,Primeira fase,9,Athletico-PR,2,18,9,5,3,1,21,5,meio
-2010,Primeira fase,9,J.Malucelli,3,15,9,4,3,2,13,11,meio
-2010,Primeira fase,9,Cascavel CR,4,14,9,4,2,3,13,9,meio
-2010,Primeira fase,9,Iraty,5,14,9,4,2,3,13,11,meio
-2010,Primeira fase,9,Paranavaí,6,14,9,4,2,3,15,14,meio
-2010,Primeira fase,9,Cianorte,7,13,9,4,1,4,11,12,meio
-2010,Primeira fase,9,Rio Branco-PR,8,13,9,4,1,4,12,16,meio
-2010,Primeira fase,9,Paraná,9,13,9,3,4,2,10,6,meio
-2010,Primeira fase,9,Operário-PR,10,11,9,3,2,4,11,11,meio
-2010,Primeira fase,9,Toledo,11,10,9,2,4,3,10,12,rebaixamento
-2010,Primeira fase,9,Serrano-PR,12,7,9,2,1,6,5,17,rebaixamento
-2010,Primeira fase,9,Nacional-PR,13,6,9,1,3,5,7,15,rebaixamento
-2010,Primeira fase,9,Engenheiro Beltrão,14,4,9,1,1,7,8,23,rebaixamento
-2010,Primeira fase,10,Coritiba,1,25,10,8,1,1,25,9,meio
-2010,Primeira fase,10,Athletico-PR,2,21,10,6,3,1,23,6,meio
-2010,Primeira fase,10,Iraty,3,17,10,5,2,3,18,11,meio
-2010,Primeira fase,10,Paranavaí,4,17,10,5,2,3,16,14,meio
-2010,Primeira fase,10,Cascavel CR,5,15,10,4,3,3,14,10,meio
-2010,Primeira fase,10,J.Malucelli,6,15,10,4,3,3,13,16,meio
-2010,Primeira fase,10,Cianorte,7,14,10,4,2,4,12,13,meio
-2010,Primeira fase,10,Paraná,8,14,10,3,5,2,11,7,meio
-2010,Primeira fase,10,Rio Branco-PR,9,13,10,4,1,5,13,18,meio
-2010,Primeira fase,10,Operário-PR,10,11,10,3,2,5,11,12,meio
-2010,Primeira fase,10,Toledo,11,11,10,2,5,3,11,13,rebaixamento
-2010,Primeira fase,10,Serrano-PR,12,10,10,3,1,6,8,19,rebaixamento
-2010,Primeira fase,10,Nacional-PR,13,6,10,1,3,6,8,19,rebaixamento
-2010,Primeira fase,10,Engenheiro Beltrão,14,4,10,1,1,8,10,26,rebaixamento
-2010,Primeira fase,11,Coritiba,1,26,11,8,2,1,26,10,meio
-2010,Primeira fase,11,Athletico-PR,2,22,11,6,4,1,24,7,meio
-2010,Primeira fase,11,Iraty,3,18,11,5,3,3,19,12,meio
-2010,Primeira fase,11,Cascavel CR,4,18,11,5,3,3,18,13,meio
-2010,Primeira fase,11,Paranavaí,5,17,11,5,2,4,19,18,meio
-2010,Primeira fase,11,Cianorte,6,17,11,5,2,4,14,13,meio
-2010,Primeira fase,11,Paraná,7,17,11,4,5,2,12,7,meio
-2010,Primeira fase,11,J.Malucelli,8,15,11,4,3,4,13,18,meio
-2010,Primeira fase,11,Operário-PR,9,14,11,4,2,5,13,12,meio
-2010,Primeira fase,11,Toledo,10,14,11,3,5,3,16,14,meio
-2010,Primeira fase,11,Rio Branco-PR,11,13,11,4,1,6,14,23,rebaixamento
-2010,Primeira fase,11,Serrano-PR,12,10,11,3,1,7,8,20,rebaixamento
-2010,Primeira fase,11,Nacional-PR,13,7,11,1,4,6,9,20,rebaixamento
-2010,Primeira fase,11,Engenheiro Beltrão,14,4,11,1,1,9,10,28,rebaixamento
-2010,Primeira fase,12,Coritiba,1,27,12,8,3,1,26,10,meio
-2010,Primeira fase,12,Athletico-PR,2,22,12,6,4,2,24,8,meio
-2010,Primeira fase,12,Iraty,3,21,12,6,3,3,20,12,meio
-2010,Primeira fase,12,Paranavaí,4,20,12,6,2,4,21,19,meio
-2010,Primeira fase,12,Paraná,5,20,12,5,5,2,14,7,meio
-2010,Primeira fase,12,Cascavel CR,6,19,12,5,4,3,19,14,meio
-2010,Primeira fase,12,Operário-PR,7,17,12,5,2,5,15,13,meio
-2010,Primeira fase,12,Cianorte,8,17,12,5,2,5,15,15,meio
-2010,Primeira fase,12,J.Malucelli,9,16,12,4,4,4,13,18,meio
-2010,Primeira fase,12,Toledo,10,15,12,3,6,3,17,15,meio
-2010,Primeira fase,12,Rio Branco-PR,11,14,12,4,2,6,15,24,rebaixamento
-2010,Primeira fase,12,Serrano-PR,12,10,12,3,1,8,9,22,rebaixamento
-2010,Primeira fase,12,Nacional-PR,13,7,12,1,4,7,9,22,rebaixamento
-2010,Primeira fase,12,Engenheiro Beltrão,14,5,12,1,2,9,11,29,rebaixamento
-2010,Primeira fase,13,Coritiba,1,28,13,8,4,1,26,10,meio
-2010,Primeira fase,13,Athletico-PR,2,25,13,7,4,2,28,8,meio
-2010,Primeira fase,13,Iraty,3,24,13,7,3,3,22,13,meio
-2010,Primeira fase,13,Paraná,4,23,13,6,5,2,16,8,meio
-2010,Primeira fase,13,Operário-PR,5,20,13,6,2,5,16,13,meio
-2010,Primeira fase,13,Paranavaí,6,20,13,6,2,5,21,23,meio
-2010,Primeira fase,13,Cascavel CR,7,20,13,5,5,3,19,14,meio
-2010,Primeira fase,13,J.Malucelli,8,19,13,5,4,4,16,18,meio
-2010,Primeira fase,13,Cianorte,9,17,13,5,2,6,16,17,meio
-2010,Primeira fase,13,Rio Branco-PR,10,15,13,4,3,6,16,25,meio
-2010,Primeira fase,13,Toledo,11,15,13,3,6,4,18,17,rebaixamento
-2010,Primeira fase,13,Serrano-PR,12,11,13,3,2,8,10,23,rebaixamento
-2010,Primeira fase,13,Nacional-PR,13,7,13,1,4,8,9,23,rebaixamento
-2010,Primeira fase,13,Engenheiro Beltrão,14,5,13,1,2,10,11,32,rebaixamento
 2010,Segunda fase,1,Athletico-PR,1,3,1,1,0,0,4,1,titulo
 2010,Segunda fase,1,Coritiba,2,3,1,1,0,0,1,0,meio
 2010,Segunda fase,1,Cascavel CR,3,1,1,0,1,0,2,2,meio

@@ -161,7 +161,7 @@ def _data_pontos(t: str) -> str:
         return f"[{_MESES_EN[mes - 1]} {d}, {ano}]"
     t = re.sub(r"[ \t]{3,}(?=\d{2}\.\d{2}-\S)", "\n", t)   # duas colunas
     t = re.sub(r"(?m)^[ \t]*(\d{2})\.(\d{2})-(?=\S)", lambda m: data((m[0], m[1], m[2], "")) + " ", t)
-    t = re.sub(r"(?m)^[ \t]*(\d{2})\.(\d{2})\.(\d{2}|\d{4})[ \t]*$", data, t)
+    t = re.sub(r"(?m)^[ \t]*(\d{1,2})\.[ \t]*(\d{1,2})\.(\d{2}|\d{4})[ \t]*$", data, t)   # " 3. 9.1978" (BRMT1-002)
     # placar "1 x 0" / "2x1" numa linha de jogo (nome, placar, nome)
     return re.sub(r"(?m)^([ \t]*(?:\[[^\]\n]*\][ \t]*)?[A-Za-zÀ-ú][^\n\d]*?[A-Za-zÀ-ú.)])[ \t]*(\d{1,2})[ \t]*[xX×][ \t]*(\d{1,2})"
                   r"[ \t]*(?=[A-ZÀ-Ýa-zà-ý])", r"\1 \2-\3 ", t)
@@ -246,7 +246,7 @@ MESES_EN = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct"
 
 def _data_pontos(t: str) -> str:
     """"13.03.1938" (ou "16.04.1939 Guarany 1-4 Operário") no começo da linha -> "[Mar 13, 1938]", que o leitor entende."""
-    return re.sub(r"(?m)^[ \t]*(\d{2})\.(\d{2})\.(\d{4})[ \t]*",
+    return re.sub(r"(?m)^[ \t]*(\d{1,2})\.[ \t]*(\d{1,2})\.(\d{4})[ \t]*",   # " 3. 9.1978" (BRMT1-002)
                   lambda m: f"[{MESES_EN[int(m[2]) - 1]} {int(m[1])}, {m[3]}] " if 1 <= int(m[2]) <= 12 else m[0], t)
 
 
@@ -439,7 +439,15 @@ def _data_hora_2025(t: str) -> str:
 # público com ponto de milhar no fim da linha do jogo ("Juazeiro  1-3 Bahia de Feira  1.968"): o leitor recusava o jogo
 _PUBLICO_NO_FIM = (r"^(\S.*?\d+-\d+\s+\S.*?)\s+\d{1,3}(?:\.\d{3})*(?:\s*\((?:em|in)\s[^)]*\))?\s*$", r"\1",
                    "público \"1.968\" no fim da linha do jogo, às vezes com a cidade \"(em Serrinha)\"")
+def _al1984(t: str) -> str:
+    """1984: do 2º turno em diante a página repete a de 1983 (os mesmos jogos, dia e mês, até os "n/p"); fica o 1º turno
+    (decisão D-58 do Guilherme, 04/12/2026; BRAL1-001)."""
+    i = t.find("Campeão do 1o. Turno")
+    return t[:t.find("\n", i)] + "\n" if i >= 0 else t
+
+
 _POR_PAGINA: list[tuple[str, list]] = [
+    ("al1984.htm", [(_al1984, None, "do 2º turno em diante, a página repete a de 1983 (D-58)")]),
     ("al1988.htm", [(_al1988, None, "dia/mês na frente, \"??/??\" e jogos só com \"won\", \"lost\" ou \"drew\"")]),
     ("al2023.htm", [(_dia_mes_hora, None, "dia/mês e hora na frente do jogo")]),
     ("al2025.htm", [(_data_hora_2025, None, "hora depois da data"), (_wo_traco, None, "W.O. \"W-O\" sem dizer quem venceu")]),

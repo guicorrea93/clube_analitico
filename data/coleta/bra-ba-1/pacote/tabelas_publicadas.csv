@@ -99,18 +99,18 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1919,Segunda fase,,4,AA Bahia,AA da Bahia,10,3,0,7,12,23,6,https://rsssfbrasil.com/tablesae/ba1919.htm
 1919,Segunda fase,,5,Sul América,Sul América-BA,10,1,3,6,7,19,5,https://rsssfbrasil.com/tablesae/ba1919.htm
 1919,Segunda fase,,6,Internacional,Internacional de Cricket,10,1,2,7,7,26,4,https://rsssfbrasil.com/tablesae/ba1919.htm
-1920,Primeira fase,,1,Fluminense,Fluminense de Salvador,11,9,1,1,44,5,19,https://rsssfbrasil.com/tablesae/ba1920.htm
-1920,Primeira fase,,2,AA Bahia,AA da Bahia,11,9,1,1,32,5,19,https://rsssfbrasil.com/tablesae/ba1920.htm
-1920,Primeira fase,,3,Ypiranga,Ypiranga-BA,11,9,1,1,40,9,19,https://rsssfbrasil.com/tablesae/ba1920.htm
-1920,Primeira fase,,4,Santa Cruz,Santa Cruz-BA,11,7,2,2,21,15,16,https://rsssfbrasil.com/tablesae/ba1920.htm
-1920,Primeira fase,,5,Botafogo,Botafogo-BA,11,5,3,3,13,15,13,https://rsssfbrasil.com/tablesae/ba1920.htm
-1920,Primeira fase,,6,Bahiano de Tênis,Bahiano de Tênis,11,5,1,5,19,19,11,https://rsssfbrasil.com/tablesae/ba1920.htm
-1920,Primeira fase,,7,Vitória,Vitória,11,3,2,6,19,18,8,https://rsssfbrasil.com/tablesae/ba1920.htm
-1920,Primeira fase,,8,Yankee,Yankee,11,3,2,6,14,27,8,https://rsssfbrasil.com/tablesae/ba1920.htm
-1920,Primeira fase,,9,Sul América,Sul América-BA,11,2,4,5,3,16,8,https://rsssfbrasil.com/tablesae/ba1920.htm
-1920,Primeira fase,,10,Nacional,Nacional-BA,11,2,2,7,12,36,6,https://rsssfbrasil.com/tablesae/ba1920.htm
-1920,Primeira fase,,11,Internacional,Internacional de Cricket,11,0,3,8,4,21,3,https://rsssfbrasil.com/tablesae/ba1920.htm
-1920,Primeira fase,,12,Itapagipe,Itapagipe,11,1,0,10,4,39,2,https://rsssfbrasil.com/tablesae/ba1920.htm
+1920,Fase única,,1,Fluminense,Fluminense de Salvador,11,9,1,1,44,5,19,https://rsssfbrasil.com/tablesae/ba1920.htm
+1920,Fase única,,2,AA Bahia,AA da Bahia,11,9,1,1,32,5,19,https://rsssfbrasil.com/tablesae/ba1920.htm
+1920,Fase única,,3,Ypiranga,Ypiranga-BA,11,9,1,1,40,9,19,https://rsssfbrasil.com/tablesae/ba1920.htm
+1920,Fase única,,4,Santa Cruz,Santa Cruz-BA,11,7,2,2,21,15,16,https://rsssfbrasil.com/tablesae/ba1920.htm
+1920,Fase única,,5,Botafogo,Botafogo-BA,11,5,3,3,13,15,13,https://rsssfbrasil.com/tablesae/ba1920.htm
+1920,Fase única,,6,Bahiano de Tênis,Bahiano de Tênis,11,5,1,5,19,19,11,https://rsssfbrasil.com/tablesae/ba1920.htm
+1920,Fase única,,7,Vitória,Vitória,11,3,2,6,19,18,8,https://rsssfbrasil.com/tablesae/ba1920.htm
+1920,Fase única,,8,Yankee,Yankee,11,3,2,6,14,27,8,https://rsssfbrasil.com/tablesae/ba1920.htm
+1920,Fase única,,9,Sul América,Sul América-BA,11,2,4,5,3,16,8,https://rsssfbrasil.com/tablesae/ba1920.htm
+1920,Fase única,,10,Nacional,Nacional-BA,11,2,2,7,12,36,6,https://rsssfbrasil.com/tablesae/ba1920.htm
+1920,Fase única,,11,Internacional,Internacional de Cricket,11,0,3,8,4,21,3,https://rsssfbrasil.com/tablesae/ba1920.htm
+1920,Fase única,,12,Itapagipe,Itapagipe,11,1,0,10,4,39,2,https://rsssfbrasil.com/tablesae/ba1920.htm
 1920,Fase final,,1,Ypiranga,Ypiranga-BA,2,2,0,0,3,1,4,https://rsssfbrasil.com/tablesae/ba1920.htm
 1920,Fase final,,2,Fluminense,Fluminense de Salvador,2,0,1,1,2,3,1,https://rsssfbrasil.com/tablesae/ba1920.htm
 1920,Fase final,,3,AA Bahia,AA da Bahia,2,0,1,1,1,2,1,https://rsssfbrasil.com/tablesae/ba1920.htm
@@ -1769,18 +1769,18 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2011,Fase final,,10,Camaçari,Camaçari,18,4,6,8,18,25,18,https://rsssfbrasil.com/tablesae/ba2011.htm
 2011,Fase final,,11,Juazeiro,Juazeiro,18,4,5,9,29,34,17,https://rsssfbrasil.com/tablesae/ba2011.htm
 2011,Fase final,,12,Ipitanga,Ipitanga,18,5,1,12,22,37,16,https://rsssfbrasil.com/tablesae/ba2011.htm
-2012,Primeira fase,,1,Bahia,Bahia,22,16,4,2,57,24,52,https://rsssfbrasil.com/tablesae/ba2012.htm
-2012,Primeira fase,,2,Vitória,Vitória,22,12,7,3,53,17,43,https://rsssfbrasil.com/tablesae/ba2012.htm
-2012,Primeira fase,,3,Feirense,Feirense,22,11,6,5,37,25,39,https://rsssfbrasil.com/tablesae/ba2012.htm
-2012,Primeira fase,,4,Vitória da Conquista,Vitória da Conquista,22,10,5,7,32,28,35,https://rsssfbrasil.com/tablesae/ba2012.htm
-2012,Primeira fase,,5,Bahia de Feira,Bahia de Feira,22,10,2,10,34,30,32,https://rsssfbrasil.com/tablesae/ba2012.htm
-2012,Primeira fase,,6,Atlético,Atlético-BA,22,7,10,5,31,24,31,https://rsssfbrasil.com/tablesae/ba2012.htm
-2012,Primeira fase,,7,Juazeiro,Juazeiro,22,6,7,9,25,44,25,https://rsssfbrasil.com/tablesae/ba2012.htm
-2012,Primeira fase,,8,Juazeirense,Juazeirense,22,6,6,10,21,35,24,https://rsssfbrasil.com/tablesae/ba2012.htm
-2012,Primeira fase,,9,Fluminense,Fluminense-BA,22,5,8,9,21,36,23,https://rsssfbrasil.com/tablesae/ba2012.htm
-2012,Primeira fase,,10,Serrano,Serrano-BA,22,4,11,7,22,30,23,https://rsssfbrasil.com/tablesae/ba2012.htm
-2012,Primeira fase,,11,Camaçari,Camaçari,22,4,7,11,28,43,19,https://rsssfbrasil.com/tablesae/ba2012.htm
-2012,Primeira fase,,12,Itabuna,Itabuna-BA,22,2,5,15,20,45,11,https://rsssfbrasil.com/tablesae/ba2012.htm
+2012,Fase única,,1,Bahia,Bahia,22,16,4,2,57,24,52,https://rsssfbrasil.com/tablesae/ba2012.htm
+2012,Fase única,,2,Vitória,Vitória,22,12,7,3,53,17,43,https://rsssfbrasil.com/tablesae/ba2012.htm
+2012,Fase única,,3,Feirense,Feirense,22,11,6,5,37,25,39,https://rsssfbrasil.com/tablesae/ba2012.htm
+2012,Fase única,,4,Vitória da Conquista,Vitória da Conquista,22,10,5,7,32,28,35,https://rsssfbrasil.com/tablesae/ba2012.htm
+2012,Fase única,,5,Bahia de Feira,Bahia de Feira,22,10,2,10,34,30,32,https://rsssfbrasil.com/tablesae/ba2012.htm
+2012,Fase única,,6,Atlético,Atlético-BA,22,7,10,5,31,24,31,https://rsssfbrasil.com/tablesae/ba2012.htm
+2012,Fase única,,7,Juazeiro,Juazeiro,22,6,7,9,25,44,25,https://rsssfbrasil.com/tablesae/ba2012.htm
+2012,Fase única,,8,Juazeirense,Juazeirense,22,6,6,10,21,35,24,https://rsssfbrasil.com/tablesae/ba2012.htm
+2012,Fase única,,9,Fluminense,Fluminense-BA,22,5,8,9,21,36,23,https://rsssfbrasil.com/tablesae/ba2012.htm
+2012,Fase única,,10,Serrano,Serrano-BA,22,4,11,7,22,30,23,https://rsssfbrasil.com/tablesae/ba2012.htm
+2012,Fase única,,11,Camaçari,Camaçari,22,4,7,11,28,43,19,https://rsssfbrasil.com/tablesae/ba2012.htm
+2012,Fase única,,12,Itabuna,Itabuna-BA,22,2,5,15,20,45,11,https://rsssfbrasil.com/tablesae/ba2012.htm
 2013,Fase classificatória,,1,Vitória da Conquista,Vitória da Conquista,8,5,2,1,16,5,17,https://rsssfbrasil.com/tablesae/ba2013.htm
 2013,Fase classificatória,,2,Juazeiro,Juazeiro,8,4,2,2,11,4,14,https://rsssfbrasil.com/tablesae/ba2013.htm
 2013,Fase classificatória,,3,Bahia de Feira,Bahia de Feira,8,3,4,1,10,7,13,https://rsssfbrasil.com/tablesae/ba2013.htm

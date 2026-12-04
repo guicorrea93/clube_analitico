@@ -5,9 +5,9 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 129, de 1906 a 2026.
-- **Jogos:** 14144; **gols:** 44481; **gols com autor:** 3383 (8%); **cartões:** 0.
+- **Jogos:** 14125; **gols:** 44424; **gols com autor:** 3383 (8%); **cartões:** 0.
 - **Clubes:** 83; **artilheiros:** 119 temporadas com artilheiro (128 linhas, com empates).
-- **Classificação final:** 129 temporadas; **rodada a rodada:** 27 temporadas.
+- **Classificação final:** 129 temporadas; **rodada a rodada:** 28 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2894 linhas.
 - **No banco (`db/futebol.db`):** sim (129 edições, 14144 jogos).
 - **Observação da competição:** 1ª divisão do Rio de Janeiro, de 1906 a 2026: até 1959 o campeonato do Distrito Federal (a cidade do Rio), de 1960 a 1974 o do estado da Guanabara e, depois da fusão de 1975, o do estado do Rio de Janeiro. Nos anos de ligas rivais (1912, 1924, 1933-1936) cada torneio reconhecido é uma edição ("1933 AMEA", "1933 LCF"); 1979 teve o campeonato normal e o Especial.
@@ -22,8 +22,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 223 tabelas fecham com os jogos e 127 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1906, 1907, 1909, 1910, 1912 AFRJ, 1913, 1916, 1917, 1918, 1919, 1921, 1922, 1923, 1924 LMDT, 1926, 1928, 1929, 1930, 1931, 1932, 1933 LCF, 1934 AMEA, 1935 FMD, 1935 LCF, 1938, 1941, 1946, 1948, 1953, 1955, 1958, 1959, 1961, 1963, 1970, 1971, 1973, 1974, 1975, 1976, 1977, 1979, 1979 Especial, 1980, 1981, 1983, 1985, 1986, 1987, 1988, 1990, 1991, 1992, 1993, 1995, 1996, 1997, 1998, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2009, 2010, 2011, 2012, 2013, 2017, 2019, 2022, 2024.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 222 tabelas fecham com os jogos e 128 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1906, 1907, 1909, 1910, 1912 AFRJ, 1913, 1916, 1917, 1918, 1919, 1921, 1922, 1923, 1924 LMDT, 1926, 1928, 1929, 1930, 1931, 1932, 1933 LCF, 1934 AMEA, 1935 FMD, 1935 LCF, 1938, 1941, 1946, 1948, 1953, 1955, 1958, 1959, 1961, 1963, 1970, 1971, 1973, 1974, 1975, 1976, 1977, 1979, 1979 Especial, 1980, 1981, 1983, 1985, 1986, 1987, 1988, 1990, 1991, 1992, 1993, 1995, 1996, 1997, 1998, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2009, 2010, 2011, 2012, 2013, 2017, 2022, 2024.
 - Temporadas sem tabela para conferir: 1911, 1912 LMSA, 1915, 1925, 1933 AMEA, 1934 LCF, 1940, 1944, 2018, 2020, 2025, 2026.
 - Temporadas com menos jogos do que o ogol: 1910 (28 de 30), 1912 AFRJ (27 de 30), 1912 LMSA (55 de 56), 1924 LMDT (153 de 156), 1931 (112 de 113), 1934 AMEA (39 de 41), 2011 (126 de 132), 2012 (128 de 134).
 
@@ -42,12 +42,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 1158 | 100% | 2% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 1618 | 100% | 2% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 1491 | 98% | 4% | 18% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 1700 | 92% | 1% | 37% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 1064 | 100% | 59% | 93% | 0% | 0% | 0% | 6% | 0.0 |
-| 2010s | 1214 | 100% | 100% | 89% | 0% | 0% | 0% | 74% | 0.0 |
-| 2020s | 591 | 100% | 100% | 60% | 0% | 0% | 0% | 27% | 0.0 |
+| 1990s | 1696 | 92% | 1% | 37% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 1057 | 100% | 60% | 93% | 0% | 0% | 0% | 6% | 0.0 |
+| 2010s | 1208 | 100% | 100% | 89% | 0% | 0% | 0% | 74% | 0.0 |
+| 2020s | 589 | 100% | 100% | 61% | 0% | 0% | 0% | 27% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 13551; ogol: 593.
+**Fonte de cada jogo:** RSSSF Brasil: 13542; ogol: 583.
 
 ## 5. Formato ao longo do tempo
 
@@ -158,7 +158,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1945 a 1967: pontos corridos
 - 1968: 2 grupos + pontos corridos
 - 1969 a 1972: pontos corridos
-- 1973: mata-mata + pontos corridos + 2 grupos + mata-mata
+- 1973: pontos corridos + 2 grupos + mata-mata
 - 1974 a 1979 Especial: pontos corridos
 - 1980 a 1981: pontos corridos + mata-mata
 - 1982 a 1985: pontos corridos
@@ -166,24 +166,23 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1987: pontos corridos
 - 1988 a 1989: pontos corridos + mata-mata
 - 1990: pontos corridos
-- 1991: mata-mata + 2 grupos + mata-mata
+- 1991: 2 grupos + mata-mata
 - 1992: 2 grupos
 - 1993: 2 grupos + mata-mata
 - 1994: 2 grupos + mata-mata + pontos corridos
 - 1995: pontos corridos + mata-mata + pontos corridos
 - 1996: pontos corridos
-- 1997: mata-mata + pontos corridos + mata-mata
+- 1997: pontos corridos + mata-mata
 - 1998: pontos corridos
 - 1999: pontos corridos + mata-mata
 - 2000: 2 grupos + pontos corridos + mata-mata
 - 2001: pontos corridos + 2 grupos + mata-mata + pontos corridos + mata-mata
 - 2002: pontos corridos + 2 grupos + mata-mata
 - 2003: pontos corridos + mata-mata
-- 2004: mata-mata + 2 grupos + mata-mata + pontos corridos + mata-mata + pontos corridos
+- 2004: 2 grupos + mata-mata + pontos corridos + mata-mata + pontos corridos
 - 2005: 2 grupos + mata-mata + pontos corridos + mata-mata
 - 2006: 2 grupos + mata-mata + pontos corridos + mata-mata + pontos corridos + mata-mata
-- 2007 a 2008: 2 grupos + mata-mata + pontos corridos + mata-mata
-- 2009: mata-mata + 2 grupos + mata-mata + pontos corridos + mata-mata
+- 2007 a 2009: 2 grupos + mata-mata + pontos corridos + mata-mata
 - 2010: 2 grupos + mata-mata + pontos corridos + mata-mata + pontos corridos
 - 2011 a 2012: 2 grupos + mata-mata + pontos corridos + mata-mata
 - 2013: pontos corridos + mata-mata + 2 grupos + mata-mata
@@ -195,7 +194,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2020: pontos corridos + 2 grupos + pontos corridos + mata-mata
 - 2021 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): 1º Turno (62); 2º Turno (57); Fase única (48); Final (30); Primeira fase (23); Fase final (16); 2º Turno - Final (14); 1º Turno - Final (13); Semifinal (13); 2º Turno - Semifinal (11); 1º Turno - Semifinal (10); 3º Turno (6); Segunda fase (6); Fase preliminar (6); Taça Rio - Semifinal (2); Taça Rio - Final (2); 2° TURNO (1); 1° TURNO (1); Prova Eliminatória (1); 4º Turno (1); 3º Turno (Taça José de Albuquerque) (1); First Round (1); 3º Turno (Taça Pedro Magalhães Corrêa) (1); 3º Turno (Taça Danilo Leal Carneiro) (1); 3º Turno (Taça Sylvio Corrêa Pacheco) (1); Taça Rio de Janeiro winner qualified to the final playoff (1); 3º Turno (Taça Euzëbio de Andrade) (1); 3º Turno (Taça Jerônimo Bastos) (1); Second Place Playoff (1); Championship Playoff (1); Terceira fase (1); Vasco da Gama won the 2nd stage (1); LEAGUE FINALS (if needed) (1); Torneio de rebaixamento (1); Quadrangular de Descenso (1); Quartas de final (1).
+**Fases que aparecem** (número de temporadas): 1º Turno (63); 2º Turno (59); Fase única (48); Final (31); Primeira fase (23); Fase final (16); 2º Turno - Final (14); 1º Turno - Final (13); Semifinal (13); 3º Turno (12); 2º Turno - Semifinal (11); 1º Turno - Semifinal (10); Fase preliminar (7); Segunda fase (6); Torneio de rebaixamento (3); Taça Rio - Semifinal (2); Taça Rio - Final (2); 4º Turno (1); Desempate do vice (1); Terceira fase (1); Quartas de final (1).
 
 **Observações das edições:**
 
@@ -218,7 +217,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 55 no total; quem mais teve: América-RJ (5), São Cristóvão (4), Olaria (4), Bonsucesso (4), Cabofriense (4), Campo Grande-RJ (3), Volta Redonda (3), Itaperuna (3).
+**Rebaixamentos:** 49 no total; quem mais teve: América-RJ (5), Bonsucesso (4), Cabofriense (4), São Cristóvão (3), Olaria (3), Volta Redonda (3), Itaperuna (3), Friburguense (3).
 
 **Punições em pontos:**
 

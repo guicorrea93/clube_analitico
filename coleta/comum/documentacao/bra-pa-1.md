@@ -4,11 +4,11 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 1. O que temos
 
-- **Edições:** 114, de 1908 a 2026; sem nenhum jogo: 1910, 1915, 1916, 1918, 1919, 1925, 1926, 1927, 1928, 1930, 1931, 1932, 1933, 1934, 1936, 1940, 1941, 1943, 1944, 1945, 1948, 1949, 1950, 1951, 1954, 1955, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967.
-- **Jogos:** 4765; **gols:** 13601; **gols com autor:** 3581 (26%); **cartões:** 0.
+- **Edições:** 114, de 1908 a 2026; sem nenhum jogo: 1910, 1915, 1916, 1918, 1919, 1925, 1926, 1927, 1928, 1930, 1931, 1932, 1933, 1934, 1936, 1940, 1941, 1943, 1944, 1945, 1948, 1949, 1950, 1951, 1954, 1955, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1971.
+- **Jogos:** 4664; **gols:** 13262; **gols com autor:** 3581 (27%); **cartões:** 0.
 - **Clubes:** 66; **artilheiros:** 74 temporadas com artilheiro (84 linhas, com empates).
-- **Classificação final:** 77 temporadas; **rodada a rodada:** 21 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 2278 linhas.
+- **Classificação final:** 76 temporadas; **rodada a rodada:** 22 temporadas.
+- **Tabelas publicadas guardadas para conferência:** 2250 linhas.
 - **No banco (`db/futebol.db`):** sim (114 edições, 4765 jogos).
 - **Observação da competição:** 1ª divisão do Pará, de 1908 a 2026 (não houve campeonato em 1909, 1911, 1912, 1935 e 1946). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
@@ -22,9 +22,9 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 239 tabelas fecham com os jogos e 149 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1914, 1917, 1923, 1924, 1953, 1968, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1981, 1982, 1983, 1984, 1986, 1988, 1989, 1991, 1993, 1996, 1997, 1998, 1999, 2001, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2018.
-- Temporadas sem tabela para conferir: 1910, 1915, 1916, 1918, 1919, 1920, 1921, 1922, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1936, 1937, 1938, 1939, 1940, 1941, 1943, 1944, 1945, 1948, 1949, 1950, 1951, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1992, 1994, 2000, 2025.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 251 tabelas fecham com os jogos e 133 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1914, 1917, 1923, 1968, 1970, 1972, 1973, 1974, 1975, 1977, 1978, 1979, 1981, 1982, 1983, 1984, 1986, 1988, 1989, 1991, 1993, 1996, 1997, 1998, 1999, 2001, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2018.
+- Temporadas sem tabela para conferir: 1910, 1915, 1916, 1918, 1919, 1920, 1921, 1922, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1936, 1937, 1938, 1939, 1940, 1941, 1943, 1944, 1945, 1948, 1949, 1950, 1951, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1971, 1992, 1994, 2000, 2025.
 - Temporadas com menos jogos do que o ogol: nenhuma.
 
 ## 4. Cobertura de cada campo, por década
@@ -35,19 +35,19 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|
 | 1900s | 5 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1910s | 74 | 100% | 0% | 0% | 0% | 0% | 0% | 4% | 0.0 |
-| 1920s | 58 | 100% | 0% | 0% | 0% | 0% | 0% | 1% | 0.0 |
+| 1920s | 58 | 100% | 0% | 0% | 0% | 0% | 0% | 2% | 0.0 |
 | 1930s | 31 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 20 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 61 | 100% | 0% | 0% | 0% | 0% | 0% | 1% | 0.0 |
 | 1960s | 79 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 552 | 100% | 0% | 5% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 828 | 93% | 0% | 27% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 508 | 100% | 0% | 6% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 826 | 100% | 0% | 27% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 695 | 90% | 0% | 55% | 0% | 0% | 0% | 13% | 0.0 |
-| 2000s | 1136 | 91% | 7% | 84% | 0% | 0% | 0% | 37% | 0.0 |
-| 2010s | 817 | 100% | 77% | 81% | 0% | 0% | 0% | 58% | 0.0 |
+| 2000s | 1107 | 91% | 7% | 86% | 0% | 0% | 0% | 38% | 0.0 |
+| 2010s | 791 | 100% | 80% | 83% | 0% | 0% | 0% | 60% | 0.0 |
 | 2020s | 409 | 100% | 100% | 65% | 0% | 0% | 0% | 76% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 4587; ogol: 178.
+**Fonte de cada jogo:** RSSSF Brasil: 4537; ogol: 127.
 
 ## 5. Formato ao longo do tempo
 
@@ -79,7 +79,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1957 a 1967:  clubes
 - 1968: 6 clubes
 - 1969: 7 clubes
-- 1970 a 1971: 8 clubes
+- 1970: 8 clubes
+- 1971:  clubes
 - 1972: 7 clubes
 - 1973: 8 clubes
 - 1974: 9 clubes
@@ -144,7 +145,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1956: pontos corridos + mata-mata
 - 1957 a 1967: 
 - 1968: pontos corridos
-- 1969 a 1971: pontos corridos + mata-mata
+- 1969 a 1970: pontos corridos + mata-mata
+- 1971: 
 - 1972 a 1973: pontos corridos
 - 1974: 2 grupos + pontos corridos + mata-mata + pontos corridos
 - 1975: 2 grupos + pontos corridos + mata-mata
@@ -167,8 +169,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1994 a 1997: pontos corridos
 - 1998: 2 grupos + pontos corridos + mata-mata
 - 1999: 2 grupos + mata-mata + pontos corridos + mata-mata
-- 2000 a 2004: pontos corridos + mata-mata
-- 2005 a 2006: pontos corridos
+- 2000 a 2003: pontos corridos + mata-mata
+- 2004 a 2006: pontos corridos
 - 2007: pontos corridos + mata-mata
 - 2008: pontos corridos
 - 2009 a 2011: pontos corridos + mata-mata
@@ -180,7 +182,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2025: 2 grupos + mata-mata
 - 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Primeira fase (53); Final (43); Segunda fase (37); Fase final (19); Terceira fase (17); 1º Turno (15); 2º Turno (14); Fase única (12); 3º Turno (5); Semifinal (5); 1º Turno - Final (4); 2º Turno - Final (3); Quarta fase (3); 1º Turno - Segunda fase (3); 2º Turno - Segunda fase (3); Quartas de final (3); 3º Turno - Final (2); 3º Turno - Desempate (1); Desempate (1); 1º Turno - Fase final (1); 2º Turno - Fase final (1); Mata-mata (1); 2º Turno - Semifinal (1); 3º Turno - Semifinal (1).
+**Fases que aparecem** (número de temporadas): Primeira fase (50); Final (41); Segunda fase (36); Fase final (19); Terceira fase (17); 1º Turno (15); Fase única (14); 2º Turno (14); 3º Turno (5); Semifinal (5); 1º Turno - Final (4); 2º Turno - Final (3); Quarta fase (3); 1º Turno - Segunda fase (3); 2º Turno - Segunda fase (3); Quartas de final (3); 3º Turno - Final (2); 3º Turno - Desempate (1); Desempate (1); 1º Turno - Fase final (1); 2º Turno - Fase final (1); Mata-mata (1); 2º Turno - Semifinal (1); 3º Turno - Semifinal (1).
 
 **Observações das edições:**
 
@@ -221,6 +223,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1965: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1966: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1967: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
+- 1971: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; edição sem jogos: a página da RSSSF de 1971 traz o campeonato de 1970; campeão e vice pela lista da RSSSF, pelo Futebol Nacional e pela Wikipédia (BRPA1-001)
 
 ## 6. Campeões, acessos, rebaixados e punições
 
@@ -236,7 +239,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 20 no total; quem mais teve: Vila Rica (3), Tiradentes-PA (3), Bragantino-PA (2), Ananindeua (2), Vênus-PA (2), Pedreira-PA (1), Pinheirense (1), São Francisco-PA (1).
+**Rebaixamentos:** 19 no total; quem mais teve: Vila Rica (3), Tiradentes-PA (3), Ananindeua (2), Vênus-PA (2), Pedreira-PA (1), Pinheirense (1), Bragantino-PA (1), São Francisco-PA (1).
 
 **Punições em pontos:**
 
@@ -248,6 +251,7 @@ Registradas nos módulos de `coleta/bra-pa-1/`; cada uma também aparece no rela
 
 ### Observações das edições (`importar.OBS_EDICAO`)
 
+- **1971:** edição sem jogos: a página da RSSSF de 1971 traz o campeonato de 1970; campeão e vice pela lista da RSSSF, pelo Futebol Nacional e pela Wikipédia (BRPA1-001)
 - **1916:** vice pela Wikipédia (o Brazil Sport, na tabela de campeões do artigo; a tabela de títulos do mesmo artigo dá o Paysandu); a lista da RSSSF não traz o vice
 - **1928:** vice pela lista da RSSSF (Remo); a Wikipédia dá o União Sportiva
 - **1933:** vice pela Wikipédia (final Remo 1x0 Paysandu); a lista da RSSSF não traz o vice

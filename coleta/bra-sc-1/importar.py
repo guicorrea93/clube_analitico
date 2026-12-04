@@ -14,6 +14,7 @@ from __future__ import annotations
 import csv
 import json
 import re
+import unicodedata
 import sys
 from collections import Counter, defaultdict
 from dataclasses import dataclass, field
@@ -113,6 +114,10 @@ def ler_ogol(ano: int) -> list[dict]:
     f = OGOL / f"sc1_{str(ano).replace(" ", "_")}.json"
     js = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
     for o in js:
+        if (o.get("data") or "").startswith("0000"):   # o ogol escreve "0000-00-00" para a data desconhecida
+            o["data"] = None
+        elif o.get("data") and abs(int(o["data"][:4]) - int(str(ano)[:4])) > 1:   # erro de digitação do ogol ("3003-03-16")
+            o["data"] = f"{str(ano)[:4]}{o['data'][4:]}"
         for lado in ("mandante", "visitante"):
             if (ano, o.get(f"{lado}_id")) in CORRIGE_OGOL:
                 novo = CORRIGE_OGOL[(ano, o[f"{lado}_id"])][0]
@@ -174,6 +179,7 @@ def _anos(destino: str, motivo: str, anos, *nomes: str) -> dict:
 # nome ambíguo numa temporada: (temporada, nome da página) -> clube (código do ogol ou "rs:<nome>"), com o motivo. O nome
 # vale sem acento nem caixa (_nome_ano).
 NOME_ANO: dict[tuple[str, str], tuple[str, str]] = {
+    ("1973", "Juventus"): ("rs:Juventus de Rio do Sul", "Juventus, de Rio do Sul, vice de 1973 (Wikipédia: \"sob o nome de Juventus Atlético Clube\"; BRASC1-003)"),
     **_anos("rs:Brasil de Tijucas", "Brasil Futebol Clube, de Tijucas (página de 1930)", (1930,), "Brasil"),
     **_anos("237309", "o Atlético Catarinense de Criciúma (2020)", range(2020, 2027), "Atlético Catarinense"),
 }
@@ -910,31 +916,75 @@ def ajustes_wiki(ano: int, ids_do_ano: set[str]) -> dict[str, int]:
     return saida
 
 
+# problemas que param a importação antes de gravar o pacote (main): fase sem lugar em ORDEM, TURNO_ALCANCE ou
+# FORA_DO_ALCANCE (antes ia para o topo, logo abaixo do campeão: BRARJ1-002) e vice da tabela diferente do da Wikipédia
+# (a decisão vai em VICES_MANUAIS, com o motivo: BRMT1-001)
+PARAR: list[str] = []
+
+
+def _chave_vice(s: str) -> str:
+    """"Internacional-RS", "Internacional (Porto Alegre)", "ADRC Icasa" -> chave sem UF, acento, parênteses e sigla."""
+    s = unicodedata.normalize("NFD", s or "").encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"-[a-z]{2}\b|\(.*?\)|\[.*?\]", "", s)
+    s = re.sub(r"\b(fc|ec|sc|ac|adrc|aa|clube|club|futebol|esporte|sport|de|do|da)\b", " ", s)
+    return re.sub(r"[^a-z0-9]", "", s)
+
+
+def _achar_vice(ano, partidas: list[Partida], wiki: str) -> str | None:
+    """O clube da edição com o nome do vice da Wikipédia: campeao_oficial e, sem ele, a chave do nome (sem UF e sigla)."""
+    oficial = campeao_oficial(ano, partidas, {}, {str(ano): wiki})
+    if oficial:
+        return oficial
+    alvo = _chave_vice(wiki.split(" / ")[0])
+    fs = clubes_sc1.fichas()
+    ids = {x for p in partidas for x in (p.mandante, p.visitante)}
+    achados = [i for i in ids if alvo and any(_chave_vice(n) == alvo for n in
+                                              (nome(i), *(fs.get(i, {}).get("nomes_ogol") or []), fs.get(i, {}).get("curto", "")))]
+    return achados[0] if len(achados) == 1 else None
+
+
 def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes: dict[str, int], campeao: str | None,
                   log: list[str]) -> list[dict]:
-    """Fase alcançada, depois pontos (com punições), vitórias, saldo e gols pró; o campeão e o vice da final em cima.
-    Quando a RSSSF publica a classificação geral com todos os clubes e ela fecha com os jogos, vale a ordem dela."""
+    """Campeão, co-campeões e vice em cima (D-02); depois a fase alcançada e, na mesma fase, os pontos da última fase que o
+    clube jogou (a tabela da fase final, triangular ou hexagonal: D-02), os pontos sem a fase classificatória, o total
+    (com punições), vitórias, saldo e gols pró.
+    Vice: o outro clube da final de dois clubes; VICES_MANUAIS, quando a decisão foi dada à mão; senão, o 2º da tabela,
+    conferido com a Wikipédia (VICES_WIKI): quando divergem, a importação para (PARAR).
+    Quando a RSSSF publica a classificação geral com todos os clubes, ela fecha com os jogos e começa pelo campeão e pelo
+    vice, vale a ordem dela."""
     camp = campanha(partidas)
     pv = pontos_vitoria(ano)
-    ordem_fase: dict[str, int] = {}
+    ordem_fase: dict[str, float] = {}
     for p in partidas:
-        ordem_fase.setdefault(p.fase, 0 if p.fase in FORA_DO_ALCANCE else TURNO_ALCANCE.get(p.fase, ORDEM.get(p.fase, 50)))
-    alcance: dict[str, int] = defaultdict(int)
+        if p.fase in ordem_fase:
+            continue
+        if p.fase in FORA_DO_ALCANCE:
+            ordem_fase[p.fase] = 0
+        elif p.fase in TURNO_ALCANCE:
+            ordem_fase[p.fase] = TURNO_ALCANCE[p.fase]
+        elif p.fase in ORDEM:
+            ordem_fase[p.fase] = ORDEM[p.fase]
+        else:
+            ordem_fase[p.fase] = 0
+            PARAR.append(f"{ano}: fase {p.fase!r} sem lugar em ORDEM, TURNO_ALCANCE ou FORA_DO_ALCANCE")
+    alcance: dict[str, float] = defaultdict(int)
     for p in partidas:
         for c in (p.mandante, p.visitante):
             alcance[c] = max(alcance[c], ordem_fase[p.fase])
+    divididos = set(CAMPEOES_DIVIDIDOS.get(str(ano), []))
+    co = {c for c in camp if c != campeao and nome(c) in divididos}
     final = [p for p in partidas if p.fase == "Final"]
     vice = None
     if campeao and final:
-        fin = {x for p in final for x in (p.mandante, p.visitante)} - {campeao}
+        fin = {x for p in final for x in (p.mandante, p.visitante)} - {campeao} - co
         vice = next(iter(fin)) if len(fin) == 1 else None
-    if campeao and vice is None and VICES_WIKI.get(str(ano)):
-        # sem final de dois clubes, o vice segue a Wikipédia (a RSSSF não traz o vice); a soma dos pontos de
-        # fases diferentes não dá o vice oficial
-        oficial = campeao_oficial(ano, partidas, {}, VICES_WIKI)
-        if oficial and oficial != campeao:
-            vice = oficial
-            log.append(f"{ano}: vice pela Wikipédia (sem final de dois clubes): {nome(vice)}")
+    manual = VICES_MANUAIS.get(str(ano))
+    if campeao and manual:
+        achados = [c for c in camp if nome(c) == manual[0]]
+        if achados:
+            vice = achados[0]
+        else:   # a página só traz parte da fase (Catarinense 1967): ninguém da tabela é o vice; edicoes.csv leva o da lista
+            log.append(f"{ano}: vice de VICES_MANUAIS ({manual[0]}) não está nos jogos; ninguém leva \"vice\" na classificação")
     def pts(c):
         x = camp[c]
         return pv * x[1] + x[2] + ajustes.get(c, 0)
@@ -944,17 +994,44 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
     def pts_nivel(c):
         x = camp_nivel.get(c)
         return pv * x[1] + x[2] if x else 0
+    # pontos da última fase que o clube jogou (a de alcance igual ao dele): a tabela da fase final ordena quem chegou a ela
+    na_ultima: dict[str, list] = defaultdict(list)
+    for p in partidas:
+        for c in (p.mandante, p.visitante):
+            if ordem_fase[p.fase] == alcance[c]:
+                na_ultima[c].append(p)
+    def pts_ultima(c):
+        x = campanha(na_ultima[c]).get(c)
+        return pv * x[1] + x[2] if x else 0
     def chave(c):
         x = camp[c]
-        return (c != campeao, c != vice, -alcance[c], -pts_nivel(c), -pts(c), -x[1], -(x[4] - x[5]), -x[4], nome(c))
+        return (c != campeao, c not in co, c != vice, -alcance[c], -pts_ultima(c), -pts_nivel(c), -pts(c), -x[1],
+                -(x[4] - x[5]), -x[4], nome(c))
+    ordem = sorted(camp, key=chave)
+    if campeao and vice is None and not manual:
+        resto = [c for c in ordem if c != campeao and c not in co]
+        vice = resto[0] if resto else None
+        if vice and VICES_WIKI.get(str(ano)):
+            oficial = _achar_vice(ano, partidas, VICES_WIKI[str(ano)])
+            if oficial == vice or str(ano) in VICE_PELA_TABELA:
+                pass
+            elif str(ano) in VICE_PELA_WIKI and oficial and oficial != campeao:
+                vice = oficial
+                ordem = sorted(camp, key=chave)
+                log.append(f"{ano}: vice pela Wikipédia: {nome(vice)} ({VICE_PELA_WIKI[str(ano)]})")
+            else:
+                PARAR.append(f"{ano}: vice pela tabela {nome(vice)}; pela Wikipédia {VICES_WIKI[str(ano)]}"
+                             f"{' = ' + nome(oficial) if oficial else ' (não achado nos jogos)'}")
     # classificação geral publicada pela RSSSF (todos os clubes da edição)
     geral = [(tb, linhas) for tb, linhas, _ in tabs if len(linhas) >= len(camp) and len(tb.linhas) >= len(camp)]
-    fonte = "calculada (fase alcançada, pontos, vitórias, saldo, gols pró)"
-    ordem = sorted(camp, key=chave)
+    fonte = "calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)"
     if geral:
         tb, linhas = geral[-1]
         bate = sum(camp.get(c) == v for c, v in linhas.items())
-        if bate >= 0.9 * len(camp):   # a ordem das linhas é a ordem da tabela
+        topo = list(linhas)[:2]
+        # a ordem das linhas é a ordem da tabela; só quando ela começa pelo campeão e pelo vice da final (2013: a "Final
+        # Standings" é a soma dos pontos, com o Juazeirense em 1º)
+        if bate >= 0.9 * len(camp) and (not campeao or topo[0] == campeao) and (not vice or topo[1:] == [vice] or co):
             ordem = list(linhas) + [c for c in ordem if c not in linhas]
             fonte = "RSSSF (classificação geral publicada)"
     saida = []
@@ -965,7 +1042,7 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
     return saida
 
 
-ORDEM = {"Primeira fase": 1, "Segunda fase": 2, "Terceira fase": 3, "Quarta fase": 4, "Mata-mata": 5, "Primeira fase eliminatória": 5,
+ORDEM = {"Fase única": 1, "Primeira fase": 1, "Segunda fase": 2, "Terceira fase": 3, "Quarta fase": 4, "Mata-mata": 5, "Primeira fase eliminatória": 5,
          "Oitavas de final": 6, "Quartas de final": 7, "Semifinal": 8, "Fase final": 9, "Final": 10,
          # os turnos e as suas semifinais e finais ficam juntos na 1ª fase (do 3º lugar em diante vale a soma dos pontos);
          # a fase preliminar vem antes
@@ -1029,7 +1106,44 @@ def codigo_podio(c: str) -> str:
     return clubes_sc1.sem_ogol(c[3:], inteiro=True) if c.startswith("rs:") else c
 # vice dado à mão (nome de exibição), com o motivo: o 2º na soma das fases não é o vice oficial e a regra da Wikipédia não
 # acha o clube pelo nome
+# vice sem final de dois clubes, quando o 2º da tabela e o vice da Wikipédia divergem (revisão de 03/12): a decisão
+# pelo Futebol Nacional (temporada -> motivo); sem decisão, a importação para (classificacao, PARAR)
+VICE_PELA_WIKI: dict[str, str] = {
+    "1939": "Futebol Nacional e Wikipédia (Pery Ferroviário); o 2º da tabela é o Hercílio Luz",
+    "1924": "Futebol Nacional (Trabalhista) e Wikipédia (Trabalhista); o 2º da tabela é o Continental",
+    "1927": "Futebol Nacional (Brasil) e Wikipédia (Blumenau); o 2º da tabela é o Figueirense",
+    "1931": "Futebol Nacional (Caxias) e Wikipédia (Caxias); o 2º da tabela é o Atlético-SC",
+    "1935": "Futebol Nacional (Íris) e Wikipédia (Íris); o 2º da tabela é o Atlético Catarinense de Florianópolis",
+    "1936": "Futebol Nacional (Íris) e Wikipédia (Íris); o 2º da tabela é o Pery Ferroviário",
+    "1937": "Futebol Nacional (Caxias) e Wikipédia (Caxias); o 2º da tabela é o Avaí",
+    "1954": "Futebol Nacional (Ferroviário) e Wikipédia (Tubarão); o 2º da tabela é o Hercílio Luz",
+    "1959": "Futebol Nacional (Caxias) e Wikipédia (Caxias); o 2º da tabela é o América-SC",
+    "1962": "Futebol Nacional (Marcílio Dias) e Wikipédia (Marcílio Dias); o 2º da tabela é o Carlos Renaux",
+    "1963": "Futebol Nacional (Almirante Barroso) e Wikipédia (Almirante Barroso); o 2º da tabela é o Caxias-SC",
+    "1967": "Futebol Nacional (Marcílio Dias) e Wikipédia (Marcílio Dias); o 2º da tabela é o Guarani-SC",
+    "1969": "Futebol Nacional (América) e Wikipédia (América); o 2º da tabela é o Blumenau",
+    "1970": "Futebol Nacional (Olímpico) e Wikipédia (Olímpico); o 2º da tabela é o Internacional-SC",
+    "1972": "Futebol Nacional (Avaí) e Wikipédia (Avaí); o 2º da tabela é o América-SC",
+    "1978": "Futebol Nacional (Chapecoense) e Wikipédia (Chapecoense); o 2º da tabela é o Internacional-SC",
+    "1981": "Futebol Nacional (Criciúma) e Wikipédia (Criciúma); o 2º da tabela é o Figueirense",
+    "1984": "Futebol Nacional (Figueirense) e Wikipédia (Figueirense); o 2º da tabela é o Blumenau",
+    "1986": "Futebol Nacional (Marcílio Dias) e Wikipédia (Marcílio Dias); o 2º da tabela é o Joinville",
+    "1990": "Futebol Nacional (Joinville) e Wikipédia (Joinville); o 2º da tabela é o Chapecoense",
+    "1992": "Futebol Nacional (Avaí) e Wikipédia (Avaí); o 2º da tabela é o Criciúma",
+    "1995": "Futebol Nacional (Chapecoense) e Wikipédia (Chapecoense); o 2º da tabela é o Joaçaba EC",
+    "1999": "Futebol Nacional (Avaí) e Wikipédia (Avaí); o 2º da tabela é o Criciúma",
+    "2002": "Futebol Nacional (Criciúma) e Wikipédia (Criciúma); o 2º da tabela é o Chapecoense",
+    "2026": "Futebol Nacional (Chapecoense) e Wikipédia (Chapecoense); o 2º da tabela é o Criciúma",
+}
+VICE_PELA_TABELA: dict[str, str] = {
+    "1964": "tabela (Metropol); o Futebol Nacional dá o vice dividido entre Hercílio Luz e Internacional; a Wikipédia, o Inter de Lages",
+    "1966": "tabela (Metropol); o Futebol Nacional dá o vice dividido entre Comercial e Metropol; a Wikipédia, o Comercial",
+    "1973": "tabela e Futebol Nacional (Juventus(RS)); a Wikipédia dá Atlético Alto Vale",
+}
 VICES_MANUAIS: dict[str, tuple[str, str]] = {
+    "1960": ("Marcílio Dias", "Wikipédia (empatado com o Caxias no quadrangular final; BRASC1-002); a \"Final\" Avaí x Metropol é a da Zona Sul"),
+    "1954": ('Ferroviário-SC', 'Wikipédia (Tubarão, "sob o nome de Esporte Clube Ferroviário") e Futebol Nacional (Ferroviário); o 2º da tabela é o Hercílio Luz'),
+    "1976": ('Juventus de Rio do Sul', 'Wikipédia e Futebol Nacional; a nova final (Juventus x Joinville) não está nos jogos (BRASC1-004)'),
     "1967": ("Marcílio Dias", "vice pela Wikipédia; a página só traz parte da fase estadual (o Marcílio Dias não aparece)"),
     "1969": ("América-SC", "vice pela Wikipédia; a página só traz parte da fase estadual (o América não aparece)"),
     "2004": ("Hermann Aichinger", "2º do quadrangular final (\"Atlético de Ibirama\" na Wikipédia); o Chapecoense passava na "
@@ -1196,6 +1310,11 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
     ids = {x for p in partidas for x in (p.mandante, p.visitante)}
     ajustes = {}   # sem punições lidas da Wikipédia
     # campeão: vencedor da final; conferido com a RSSSF e a Wikipédia (final empatada sem pênaltis: vale a lista oficial)
+    # o mesmo jogo duas vezes depois de juntar RSSSF e ogol (a final de 1993 do Carioca; revisão de 03/12): fica o 1º
+    antes = len(partidas)
+    partidas[:] = rsssf.sem_repetidos(partidas, int(str(ano)[:4]))
+    if len(partidas) < antes:
+        log.append(f"{ano}: {antes - len(partidas)} jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)")
     campeao = vencedor_final(partidas)
     oficial = campeao_oficial(ano, partidas, rs_campeoes, wk_campeoes)
     tem_final = any(p.fase in ("Final", "Fase final") for p in partidas)
@@ -1382,6 +1501,8 @@ def main(anos: list[int], gravar: bool) -> None:
     if len(anos) == 1:
         for l in log:
             print("   ", l)
+    if PARAR:
+        raise SystemExit("importação parada antes de gravar (classificacao):\n" + "\n".join(PARAR))
     if gravar:
         import pacote
         pacote.gravar(edicoes, log, rs_c, wk_c)

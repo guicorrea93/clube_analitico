@@ -5,9 +5,9 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 112, de 1915 a 2026; sem nenhum jogo: 1992, 1993.
-- **Jogos:** 8749; **gols:** 27705; **gols com autor:** 2273 (8%); **cartões:** 0.
+- **Jogos:** 8727; **gols:** 27644; **gols com autor:** 2273 (8%); **cartões:** 0.
 - **Clubes:** 71; **artilheiros:** 89 temporadas com artilheiro (95 linhas, com empates).
-- **Classificação final:** 110 temporadas; **rodada a rodada:** 28 temporadas.
+- **Classificação final:** 110 temporadas; **rodada a rodada:** 29 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2328 linhas.
 - **No banco (`db/futebol.db`):** sim (112 edições, 8749 jogos).
 - **Observação da competição:** 1ª divisão de Pernambuco, de 1915 a 2026, disputada sem interrupção. Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
@@ -22,8 +22,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 241 tabelas fecham com os jogos e 132 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1921, 1923, 1924, 1925, 1926, 1929, 1935, 1936, 1937, 1938, 1940, 1941, 1944, 1946, 1947, 1949, 1950, 1952, 1953, 1954, 1955, 1961, 1964, 1968, 1971, 1972, 1975, 1977, 1978, 1979, 1980, 1981, 1983, 1984, 1985, 1986, 1987, 1989, 1990, 1994, 1997, 1998, 1999, 2000, 2001, 2003, 2004, 2007, 2008, 2012, 2013, 2014, 2015, 2016, 2021, 2022.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 247 tabelas fecham com os jogos e 126 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1921, 1923, 1924, 1925, 1926, 1929, 1935, 1936, 1937, 1938, 1940, 1941, 1944, 1946, 1947, 1949, 1950, 1952, 1953, 1954, 1955, 1961, 1964, 1968, 1971, 1972, 1975, 1977, 1978, 1979, 1980, 1981, 1983, 1984, 1985, 1986, 1987, 1989, 1990, 1994, 1997, 1998, 1999, 2000, 2003, 2004, 2007, 2008, 2012, 2013, 2016, 2021, 2022.
 - Temporadas sem tabela para conferir: 1974, 1976, 1982, 1991, 1992, 1993, 1996.
 - Temporadas com menos jogos do que o ogol: nenhuma.
 
@@ -39,14 +39,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1940s | 462 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 633 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 733 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 974 | 95% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 1313 | 100% | 0% | 36% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 974 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 1311 | 100% | 0% | 36% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 867 | 97% | 0% | 69% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 1100 | 100% | 51% | 96% | 0% | 0% | 0% | 8% | 0.0 |
-| 2010s | 1144 | 100% | 94% | 91% | 0% | 0% | 0% | 57% | 0.0 |
+| 2000s | 1091 | 100% | 51% | 96% | 0% | 0% | 0% | 8% | 0.0 |
+| 2010s | 1133 | 100% | 95% | 92% | 0% | 0% | 0% | 57% | 0.0 |
 | 2020s | 399 | 100% | 100% | 72% | 0% | 0% | 0% | 38% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 8629; ogol: 120.
+**Fonte de cada jogo:** RSSSF Brasil: 8623; ogol: 104.
 
 ## 5. Formato ao longo do tempo
 
@@ -187,7 +187,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2016: 2 grupos + pontos corridos + mata-mata
 - 2017 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Final (59); 1º Turno (48); 2º Turno (47); Primeira fase (46); Segunda fase (30); Desempate (17); 3º Turno (16); Fase única (15); Semifinal (15); 1º Turno - Segunda fase (14); 2º Turno - Segunda fase (11); Terceira fase (10); 1º Turno - Final (10); Fase final (8); Quarta fase (7); 2º Turno - Final (7); 3º Turno - Final (7); Fase preliminar (5); 3º Turno - Segunda fase (5); Quartas de final (4); 2º Turno - Desempate (3); Torneio de rebaixamento (3); Primeira fase - Final (2); Repescagem (2); 1º Turno - Desempate (2); Disputa do 3º lugar (2); 4º Turno (1); 5º Turno (1); Quinta fase (1); Sexta fase (1); 3º Turno - Terceira fase (1); 3º Turno - Desempate (1); 3º Turno - Fase final (1); Segunda fase - Desempate (1); Terceira fase - Desempate (1).
+**Fases que aparecem** (número de temporadas): Final (59); 1º Turno (48); 2º Turno (47); Primeira fase (38); Segunda fase (30); Fase única (23); Desempate (17); 3º Turno (16); Semifinal (15); 1º Turno - Segunda fase (14); 2º Turno - Segunda fase (11); Terceira fase (10); 1º Turno - Final (10); Fase final (8); Quarta fase (7); 2º Turno - Final (7); 3º Turno - Final (7); Fase preliminar (5); 3º Turno - Segunda fase (5); Quartas de final (4); 2º Turno - Desempate (3); Torneio de rebaixamento (3); Primeira fase - Final (2); Repescagem (2); 1º Turno - Desempate (2); 4º Turno (1); 5º Turno (1); Quinta fase (1); Sexta fase (1); 3º Turno - Terceira fase (1); 3º Turno - Desempate (1); 3º Turno - Fase final (1); Segunda fase - Desempate (1); Terceira fase - Desempate (1).
 
 **Observações das edições:**
 
@@ -212,7 +212,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 33 no total; quem mais teve: Petrolina (4), Central (3), Porto-PE (3), Sete de Setembro-PE (3), Cabense (2), Vera Cruz-PE (2), Vitória das Tabocas (2), Intercontinental (1).
+**Rebaixamentos:** 27 no total; quem mais teve: Central (3), Petrolina (3), Cabense (2), Vera Cruz-PE (2), Vitória das Tabocas (2), Porto-PE (2), Intercontinental (1), AGA (1).
 
 **Punições em pontos:**
 

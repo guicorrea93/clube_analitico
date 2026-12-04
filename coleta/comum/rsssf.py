@@ -18,6 +18,7 @@ from __future__ import annotations
 import difflib
 import html
 import re
+from datetime import date
 import sys
 from collections import defaultdict
 from dataclasses import dataclass, field
@@ -142,6 +143,11 @@ PLANILHA = re.compile(r"^\s*(?P<dia>\d{1,2})/(?P<mes>[a-z]{3})/(?P<ano>\d{2})\s+
 
 # correções do texto da página antes da leitura, por arquivo: [(padrão, troca, motivo)] (cada coleta preenche)
 CORRECOES: dict[str, list[tuple[str, str, str]]] = {}
+# jogo cancelado ou anulado na própria linha ("Remo 2-0 Paysandu (cancelled)", "Comercial 4-1 União (jogo válido pelo 1.
+# Turno; anulado a pedido do Comercial...)"): sai do campeonato (o nome do clube perdia a nota e o jogo contava; revisão de
+# 03/12, BRAL1-003, BRPA1-006, BRMT1-009). O jogo refeito ("(replay)") fica. TIRADOS guarda (ano, linha) para o log.
+CANCELADO = re.compile(r"\([^()]*\b(cancell?ed|anulad[oa]|annulled)\b[^()]*\)", re.I)
+TIRADOS: list[tuple[int, str]] = []
 
 
 def ler_planilha(bruta: str) -> dict | None:
@@ -252,12 +258,43 @@ def aplicar_tribunal(jogo: "Jogo") -> None:
             jogo.gm, jogo.gv = a, b
 
 
+def ano_escrito(a: int, ano: int, corrente: int) -> int:
+    """Ano escrito na data da página. Com 2 dígitos, o século mais perto da temporada ("14" na página de 1914 é 1914, não
+    2014; "28" na de 1928 não é 2028: BRABA1-002, BRACE1-004). Longe da temporada (mais de um ano antes ou depois) é erro de
+    digitação ("0978" em 1978, "3003" em 2003, "1987" no campeonato de 1984: BRAPR1-004): fica o ano corrente da página."""
+    if a < 100:
+        a = min((1800 + a, 1900 + a, 2000 + a), key=lambda x: abs(x - ano)) if ano > 31 else a + (1900 if a > 30 else 2000)
+    if ano > 31 and not ano - 1 <= a <= ano + 1:
+        return corrente
+    return a
+
+
+def ano_inicial(linhas: list[str], ano: int) -> int:
+    """Ano das primeiras datas da página. A página que abre em out-dez sem o ano escrito, vira para jan-mar e segue de abril
+    em diante é de uma temporada que começou no ano anterior (Paraense 2006: a 1ª fase em nov-dez de 2005; BRPA1-002); a
+    que só vai de out-dez a jan-mar fica com o ano da temporada."""
+    meses = []
+    for bruta in linhas:
+        m = DATA.match(bruta.strip()) or DATA_PT.match(bruta.strip())
+        if not m:
+            continue
+        if m.groupdict().get("ano") and int(m["ano"]) > 31:
+            break   # o ano escrito manda daqui em diante
+        mes = MESES.get(m["mes"].lower()[:3])
+        if mes:
+            meses.append(mes)
+    if not meses or meses[0] < 10:
+        return ano
+    virada = next((i for i in range(1, len(meses)) if meses[i] <= 3 and meses[i - 1] >= 10), None)
+    return ano - 1 if virada is not None and any(4 <= x <= 9 for x in meses[virada:]) else ano
+
+
 def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]:
     t = texto(ano, arquivo)
     linhas = t.splitlines()
     # começa depois da lista de participantes (o primeiro título de fase/grupo/rodada com jogo logo depois)
     fase, grupo, rodada, data, data2 = "Fase única", "", None, None, None
-    ano_data, mes_ant = ano, 0
+    ano_data, mes_ant, virou = ano_inicial(linhas, ano), 0, False
     jogos: list[Jogo] = []
     tabelas: list[Tabela] = []
     tab: Tabela | None = None
@@ -267,21 +304,21 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
 
     def ler_data(txt: str) -> bool:
         """Aplica a data de "[Sep 12]", "[Nov 04, 12]" (ida e volta), "[09 Outubro]", "[16 Oct]" ou "[xx Oct]"."""
-        nonlocal data, data2, ano_data, mes_ant, iniciou
+        nonlocal data, data2, ano_data, mes_ant, iniciou, virou
+        explicito = False   # a data traz o ano: vale ele, e a virada recomeça dali
         m = DATA.match(txt)
         if m:
             mes, dia, mes2_txt, dia2 = MESES.get(m["mes"].lower()[:3]), m["dia"], m["mes2"], m["dia2"]
             if m["ano"] and int(m["ano"]) > 31:   # "[Sep 12, 1971]" / "[Feb 2/72]" (e não o 2º dia "[Nov 04, 12]")
-                a = int(m["ano"])
-                ano_data = a + (1900 if 30 < a < 100 else 2000 if a < 100 else 0)
+                ano_data, explicito = ano_escrito(int(m["ano"]), ano, ano_data), True
             elif m["ano"]:
                 dia2, mes2_txt = m["ano"], None
         elif (mn := DATA_NUM.match(txt)):
             d_, m_, a_ = int(mn["dia"]), int(mn["mes"]), int(mn["ano"])
             if not (1 <= d_ <= 31 and 1 <= m_ <= 12):
                 return False
-            ano_data = a_ + (1900 if 30 < a_ < 100 else 2000 if a_ < 100 else 0)
-            mes_ant, iniciou, data2 = m_, True, None
+            ano_data = ano_escrito(a_, ano, ano_data)
+            mes_ant, iniciou, data2, virou = m_, True, None, False
             data = f"{ano_data:04d}-{m_:02d}-{d_:02d}"
             return True
         else:
@@ -290,12 +327,20 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
                 return False
             mes, dia, mes2_txt, dia2 = MESES.get(m["mes"].lower()[:3]), m["dia"], None, None
             if m.groupdict().get("ano"):
-                ano_data = int(m["ano"])
+                ano_data, explicito = ano_escrito(int(m["ano"]), ano, ano_data), True
         if not mes:
             return False
-        # virou o ano (temporada que entra em janeiro): só de out-dez para jan-mar, e uma vez
-        if mes_ant >= 10 and mes <= 3 and ano_data == ano:
-            ano_data += 1
+        # virou o ano (temporada que entra em janeiro): de out-dez para jan-mar, uma vez desde o último ano escrito na
+        # página (antes só quando o ano corrente era o da temporada: a página do Paraense de 2010, que abre em
+        # "[Nov 21 2009]", ficava com 2009 até o fim; BRPA1-002)
+        if explicito:
+            virou = False
+        elif mes_ant >= 10 and mes <= 3 and not virou:
+            ano_data, virou = ano_data + 1, True
+        elif virou and mes >= 10 and 1 <= mes_ant <= 6:
+            # a página volta ao fim do ano anterior (o grupo seguinte recomeça em "[Nov 27]" depois de fevereiro: Paraense
+            # 2006, cuja 1ª fase foi em nov-dez de 2005; BRPA1-002): o ano volta também
+            ano_data, virou = ano_data - 1, False
         mes_ant, iniciou = mes, True
         data = f"{ano_data:04d}-{mes:02d}-{int(dia):02d}" if dia.isdigit() and 1 <= int(dia) <= 31 else None   # "[Mar 77]": não é dia
         data2 = None
@@ -322,6 +367,10 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
             continue
         if ler_data(bruta):   # linha só com a data
             ultimo, ficha = None, False
+            continue
+        if CANCELADO.search(s) and not re.search(r"replay|refeito|remarcad", s, re.I) and re.search(r"\d\s*-\s*\d|\bawd\b", s):
+            TIRADOS.append((ano, s))   # jogo cancelado ou anulado: fora
+            ultimo = None
             continue
         # data na mesma linha do jogo: "[16 Oct] Moto Club  2-2  Santa Cruz" (1994), "[Nov 04, 12]  A  1-1  1-1  B" (1989)
         md = re.match(r"^\s*(?P<d>\[[^\]]{3,22}\])\s+(?P<resto>\S.*\d\s*-\s*\d.*)$", bruta)
@@ -371,8 +420,10 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
                           (me["nota"] or "").strip(), especial=me["tipo"].lower(), linha=n)
             aplicar_tribunal(ultimo)
             if ultimo.gm is None and re.fullmatch(r"\d-wo|wo-\d", ultimo.especial):   # "0-WO": W.O. a favor do visitante
-                ultimo.gm, ultimo.gv = (0, 3) if ultimo.especial.endswith("wo") else (3, 0)
-                ultimo.nota = (ultimo.nota + "; " if ultimo.nota else "") + "W.O. (placar de 3-0, como na tabela publicada)"
+                # vitória sem gols, com o vencedor na nota (D-15 e D-59; antes, o placar de 3-0 da tabela publicada)
+                venc = ultimo.visitante if ultimo.especial.endswith("wo") else ultimo.mandante
+                ultimo.especial = "awd"
+                ultimo.nota = f"W.O.: victory awarded to {venc}" + ("; " + ultimo.nota if ultimo.nota else "")
             jogos.append(ultimo)
             continue
         m3 = TRES_JOGOS.match(bruta)
@@ -432,7 +483,60 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
         if re.match(r"^(table|tabela|classifica)", s, re.I):
             tab = Tabela(fase, grupo, s, linha=n)
             tabelas.append(tab)
-    return jogos, tabelas
+    for j in jogos:
+        conferir_data(j, ano)
+    return sem_repetidos(jogos, ano), tabelas
+
+
+def sem_repetidos(jogos: list["Jogo"], ano: int) -> list["Jogo"]:
+    """O mesmo jogo lido duas vezes da página (a página do Paranaense de 1920 repete a 1ª rodada; revisão de 03/12), ou da
+    RSSSF e do ogol depois de juntar as duas (os importadores chamam de novo no fim de cada edição): o mesmo confronto na
+    mesma data, com o mesmo placar e os mesmos pênaltis (o mando trocado com o placar espelhado também). Dias diferentes são
+    jogos diferentes (as finais do Paulista de 1980: São Paulo 1-0 Santos em 16/11 e em 19/11). Fica o 1º; o outro vai para
+    TIRADOS."""
+    def pens(j):
+        if getattr(j, "pen_m", None) is not None:
+            return (j.pen_m, j.pen_v)
+        m = re.search(r"pen\w*\s*(\d+)\s*-\s*(\d+)", getattr(j, "nota", "") or "", re.I)
+        return (int(m[1]), int(m[2])) if m else (None, None)
+    saida: list[Jogo] = []
+    vistos: set[tuple] = set()
+    for j in jogos:
+        if j.data and j.gm is not None:
+            pm, pv = pens(j)
+            if (j.data, j.mandante, j.visitante, j.gm, j.gv, pm, pv) in vistos or                     (j.data, j.visitante, j.mandante, j.gv, j.gm, pv, pm) in vistos:
+                TIRADOS.append((ano, f"repetido: {j.data} {j.mandante} {j.gm}-{j.gv} {j.visitante}"))
+                continue
+            vistos.add((j.data, j.mandante, j.visitante, j.gm, j.gv, pm, pv))
+        saida.append(j)
+    return saida
+
+
+def conferir_data(j: "Jogo", ano: int) -> None:
+    """Última conferência da data de cada jogo (os conversores de cada estado erram: "[Mar 16 and 20]" virou 3003, "05/06/33"
+    virou 2033; revisão de 03/12): data que não existe (29/02 de ano comum, 31/11) fica vazia; ano a mais de um ano da
+    temporada, ou do ano seguinte de julho em diante, ou do anterior até junho, vira o da temporada. A data da página fica
+    na nota."""
+    if not j.data or ano <= 31:
+        return
+    try:
+        dia = date.fromisoformat(j.data)
+    except ValueError:
+        j.nota = (j.nota + "; " if j.nota else "") + f"data da página inválida ({j.data})"
+        j.data = None
+        return
+    # a temporada só entra no ano seguinte nos primeiros meses e no anterior nos últimos: o ano seguinte de julho em diante e
+    # o anterior até junho são do ano da temporada (a página do Paranaense de 1960 lista um grupo de maio depois de
+    # janeiro de 1961; BRAPR1-004)
+    fora = (dia.year == ano + 1 and dia.month >= 7) or (dia.year == ano - 1 and dia.month <= 6)
+    if fora or not ano - 1 <= dia.year <= ano + 1:
+        certo = f"{ano:04d}{j.data[4:]}"
+        try:
+            date.fromisoformat(certo)
+        except ValueError:
+            certo = None
+        j.nota = (j.nota + "; " if j.nota else "") + f"ano da data da página trocado ({j.data})"
+        j.data = certo
 
 
 def somar(jogos: list[Jogo]) -> dict[str, list[int]]:

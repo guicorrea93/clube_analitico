@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 113, de 1915 a 2026.
-- **Jogos:** 11521; **gols:** 31081; **gols com autor:** 24324 (78%); **cartões:** 0.
+- **Jogos:** 11518; **gols:** 31072; **gols com autor:** 24318 (78%); **cartões:** 0.
 - **Clubes:** 96; **artilheiros:** 111 temporadas com artilheiro (122 linhas, com empates).
 - **Classificação final:** 113 temporadas; **rodada a rodada:** 49 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 4045 linhas.
@@ -22,10 +22,10 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 285 tabelas fecham com os jogos e 196 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 281 tabelas fecham com os jogos e 200 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1915, 1918, 1919, 1922, 1923, 1926, 1927, 1928, 1929, 1930, 1931, 1932 LMDT, 1932 AMEG, 1936, 1937, 1938, 1939, 1940, 1941, 1944, 1945, 1946, 1947, 1948, 1949, 1952, 1954, 1955, 1956, 1957, 1958, 1960, 1961, 1963, 1965, 1966, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1993, 1996, 1999, 2000, 2001, 2003, 2004, 2009, 2016, 2018, 2020, 2022, 2023, 2024, 2026.
 - Temporadas sem tabela para conferir: 1925, 1933.
-- Temporadas com menos jogos do que o ogol: 1923 (19 de 21), 1926 (31 de 36), 1927 (58 de 59), 1930 (42 de 52), 1931 (24 de 55), 1936 (9 de 36), 1939 (44 de 45), 1940 (23 de 30), 1942 (30 de 36), 1976 (189 de 251), 1982 (200 de 201), 2020 (72 de 75), 2021 (72 de 75), 2022 (73 de 78), 2023 (59 de 66), 2024 (60 de 66), 2025 (54 de 60), 2026 (53 de 59).
+- Temporadas com menos jogos do que o ogol: 1923 (19 de 21), 1926 (31 de 36), 1927 (58 de 59), 1930 (42 de 52), 1931 (24 de 55), 1936 (9 de 36), 1939 (44 de 45), 1940 (22 de 30), 1942 (30 de 36), 1973 (124 de 125), 1976 (189 de 251), 1982 (199 de 201), 2020 (72 de 75), 2021 (72 de 75), 2022 (73 de 78), 2023 (59 de 66), 2024 (60 de 66), 2025 (54 de 60), 2026 (53 de 59).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -36,17 +36,17 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1910s | 85 | 100% | 0% | 0% | 0% | 0% | 0% | 61% | 0.0 |
 | 1920s | 377 | 100% | 2% | 0% | 0% | 0% | 0% | 62% | 0.0 |
 | 1930s | 429 | 100% | 0% | 10% | 0% | 0% | 0% | 83% | 0.0 |
-| 1940s | 474 | 100% | 0% | 0% | 0% | 0% | 0% | 94% | 0.0 |
+| 1940s | 473 | 100% | 0% | 0% | 0% | 0% | 0% | 94% | 0.0 |
 | 1950s | 1026 | 100% | 0% | 5% | 0% | 0% | 0% | 96% | 0.0 |
 | 1960s | 1594 | 100% | 0% | 25% | 0% | 0% | 0% | 97% | 0.0 |
-| 1970s | 1732 | 100% | 0% | 87% | 0% | 0% | 0% | 93% | 0.0 |
-| 1980s | 1998 | 100% | 1% | 62% | 0% | 0% | 0% | 66% | 0.0 |
+| 1970s | 1731 | 100% | 0% | 87% | 0% | 0% | 0% | 93% | 0.0 |
+| 1980s | 1997 | 100% | 1% | 62% | 0% | 0% | 0% | 66% | 0.0 |
 | 1990s | 1822 | 100% | 1% | 83% | 0% | 0% | 0% | 16% | 0.0 |
 | 2000s | 805 | 100% | 75% | 73% | 0% | 0% | 7% | 98% | 0.0 |
 | 2010s | 736 | 100% | 100% | 90% | 0% | 0% | 0% | 96% | 0.0 |
 | 2020s | 443 | 100% | 100% | 88% | 0% | 0% | 0% | 98% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 11503; ogol: 18.
+**Fonte de cada jogo:** RSSSF Brasil: 11500; ogol: 18.
 
 ## 5. Formato ao longo do tempo
 
@@ -128,7 +128,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1915 a 1919: pontos corridos
 - 1920 a 1922: pontos corridos + mata-mata
-- 1923 a 1930: pontos corridos
+- 1923 a 1928: pontos corridos
+- 1929: mata-mata + pontos corridos
+- 1930: pontos corridos
 - 1931: pontos corridos + mata-mata
 - 1932 LMDT a 1933: pontos corridos
 - 1934: pontos corridos + mata-mata
@@ -182,7 +184,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2015: pontos corridos
 - 2016 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Primeira fase (70); Final (48); Fase única (37); Segunda fase (29); Semifinal (26); Fase final (18); Fase classificatória (7); Primeira fase - Desempate (6); Torneio de rebaixamento (6); Quartas de final (6); Fase classificatória - Desempate (5); 1º Turno (5); Segunda fase - Desempate (4); 1º Turno - Final (4); 2º Turno (4); 1º Turno - Semifinal (3); 2º Turno - Final (3); Terceira fase (2); Primeira fase - Final (1); 2º Turno - Semifinal (1); Disputa do 3º lugar (1).
+**Fases que aparecem** (número de temporadas): Primeira fase (61); Final (48); Fase única (47); Segunda fase (29); Semifinal (26); Fase final (18); Fase classificatória (7); Primeira fase - Desempate (6); Torneio de rebaixamento (6); Quartas de final (6); Fase classificatória - Desempate (5); 1º Turno (5); Segunda fase - Desempate (4); 1º Turno - Final (4); 2º Turno (4); 1º Turno - Semifinal (3); 2º Turno - Final (3); Terceira fase (2); Primeira fase - Final (1); 2º Turno - Semifinal (1); Disputa do 3º lugar (1).
 
 **Observações das edições:**
 
@@ -206,7 +208,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 121 no total; quem mais teve: Guarani-MG (8), Democrata-GV (8), Uberlândia (7), Caldense (6), Valeriodoce (5), Democrata-SL (5), Villa Nova-MG (5), Nacional Uberaba (4).
+**Rebaixamentos:** 91 no total; quem mais teve: Guarani-MG (7), Democrata-GV (6), Uberlândia (6), Caldense (4), Valeriodoce (3), Tupi (3), Villa Nova-MG (3), Democrata-SL (3).
 
 **Punições em pontos:**
 

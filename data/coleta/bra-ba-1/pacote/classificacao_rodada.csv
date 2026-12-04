@@ -153,7 +153,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1999,Primeira fase,1,Juazeiro,6,1,1,0,1,0,2,2,meio
 1999,Primeira fase,1,Cruzeiro-BA,7,0,1,0,0,1,1,2,meio
 1999,Primeira fase,1,Ypiranga-BA,8,0,1,0,0,1,0,1,meio
-1999,Primeira fase,1,Atlético-BA,9,0,1,0,0,1,0,2,rebaixamento
+1999,Primeira fase,1,Atlético-BA,9,0,1,0,0,1,0,2,meio
 1999,Primeira fase,1,Camaçari,10,0,1,0,0,1,0,2,rebaixamento
 1999,Primeira fase,2,Vitória,1,6,2,2,0,0,5,1,meio
 1999,Primeira fase,2,Juazeiro,2,4,2,1,1,0,4,3,meio
@@ -163,7 +163,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1999,Primeira fase,2,Ypiranga-BA,6,3,2,1,0,1,1,1,meio
 1999,Primeira fase,2,Poções,7,3,2,1,0,1,2,3,meio
 1999,Primeira fase,2,Cruzeiro-BA,8,1,2,0,1,1,3,4,meio
-1999,Primeira fase,2,Camaçari,9,0,2,0,0,2,1,4,rebaixamento
+1999,Primeira fase,2,Camaçari,9,0,2,0,0,2,1,4,meio
 1999,Primeira fase,2,Atlético-BA,10,0,2,0,0,2,0,3,rebaixamento
 1999,Primeira fase,3,Vitória,1,7,3,2,1,0,6,2,meio
 1999,Primeira fase,3,Conquista-BA,2,5,3,1,2,0,4,3,meio
@@ -173,7 +173,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1999,Primeira fase,3,Poções,6,4,3,1,1,1,3,4,meio
 1999,Primeira fase,3,Camaçari,7,3,3,1,0,2,5,4,meio
 1999,Primeira fase,3,Atlético-BA,8,3,3,1,0,2,2,4,meio
-1999,Primeira fase,3,Ypiranga-BA,9,3,3,1,0,2,1,5,rebaixamento
+1999,Primeira fase,3,Ypiranga-BA,9,3,3,1,0,2,1,5,meio
 1999,Primeira fase,3,Cruzeiro-BA,10,2,3,0,2,1,4,5,rebaixamento
 1999,Primeira fase,4,Vitória,1,8,4,2,2,0,8,4,meio
 1999,Primeira fase,4,Conquista-BA,2,8,4,2,2,0,7,3,meio
@@ -183,7 +183,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1999,Primeira fase,4,Galícia,6,5,4,1,2,1,5,7,meio
 1999,Primeira fase,4,Camaçari,7,4,4,1,1,2,7,6,meio
 1999,Primeira fase,4,Atlético-BA,8,3,4,1,0,3,2,6,meio
-1999,Primeira fase,4,Ypiranga-BA,9,3,4,1,0,3,1,8,rebaixamento
+1999,Primeira fase,4,Ypiranga-BA,9,3,4,1,0,3,1,8,meio
 1999,Primeira fase,4,Cruzeiro-BA,10,3,4,0,3,1,6,7,rebaixamento
 1999,Primeira fase,5,Vitória,1,11,5,3,2,0,10,4,meio
 1999,Primeira fase,5,Conquista-BA,2,11,5,3,2,0,8,3,meio
@@ -193,7 +193,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1999,Primeira fase,5,Atlético-BA,6,6,5,2,0,3,5,8,meio
 1999,Primeira fase,5,Galícia,7,5,5,1,2,2,5,8,meio
 1999,Primeira fase,5,Camaçari,8,4,5,1,1,3,7,11,meio
-1999,Primeira fase,5,Ypiranga-BA,9,3,5,1,0,4,1,10,rebaixamento
+1999,Primeira fase,5,Ypiranga-BA,9,3,5,1,0,4,1,10,meio
 1999,Primeira fase,5,Cruzeiro-BA,10,3,5,0,3,2,8,10,rebaixamento
 2005,Primeira fase,1,Fluminense-BA,1,3,1,1,0,0,2,0,meio
 2005,Primeira fase,1,Vitória,2,3,1,1,0,0,2,0,meio
@@ -207,7 +207,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2005,Primeira fase,1,Bahia,10,0,1,0,0,1,0,1,meio
 2005,Primeira fase,1,Camaçariense,11,0,1,0,0,1,0,1,meio
 2005,Primeira fase,1,Camaçari,12,0,1,0,0,1,0,2,meio
-2005,Primeira fase,1,Itabuna-BA,13,0,1,0,0,1,0,2,rebaixamento
+2005,Primeira fase,1,Itabuna-BA,13,0,1,0,0,1,0,2,meio
 2005,Primeira fase,2,Vitória,1,6,2,2,0,0,6,0,meio
 2005,Primeira fase,2,Atlético-BA,2,6,2,2,0,0,3,1,meio
 2005,Primeira fase,2,Fluminense-BA,3,4,2,1,1,0,3,1,meio
@@ -220,7 +220,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2005,Primeira fase,2,Camaçari,10,1,2,0,1,1,2,4,meio
 2005,Primeira fase,2,Camaçariense,11,0,2,0,0,2,1,3,meio
 2005,Primeira fase,2,Itabuna-BA,12,0,1,0,0,1,0,2,meio
-2005,Primeira fase,2,Palmeiras Nordeste,13,0,2,0,0,2,1,6,rebaixamento
+2005,Primeira fase,2,Palmeiras Nordeste,13,0,2,0,0,2,1,6,meio
 2005,Primeira fase,3,Vitória,1,6,2,2,0,0,6,0,meio
 2005,Primeira fase,3,Atlético-BA,2,6,2,2,0,0,3,1,meio
 2005,Primeira fase,3,Juazeiro,3,5,3,1,2,0,4,3,meio
@@ -233,7 +233,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2005,Primeira fase,3,Camaçari,10,1,2,0,1,1,2,4,meio
 2005,Primeira fase,3,Itabuna-BA,11,1,2,0,1,1,1,3,meio
 2005,Primeira fase,3,Camaçariense,12,0,2,0,0,2,1,3,meio
-2005,Primeira fase,3,Palmeiras Nordeste,13,0,2,0,0,2,1,6,rebaixamento
+2005,Primeira fase,3,Palmeiras Nordeste,13,0,2,0,0,2,1,6,meio
 2005,Primeira fase,4,Vitória,1,7,3,2,1,0,7,1,meio
 2005,Primeira fase,4,Fluminense-BA,2,7,3,2,1,0,4,1,meio
 2005,Primeira fase,4,Atlético-BA,3,6,3,2,0,1,3,2,meio
@@ -246,7 +246,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2005,Primeira fase,4,Itabuna-BA,10,2,3,0,2,1,2,4,meio
 2005,Primeira fase,4,Poções,11,1,3,0,1,2,3,5,meio
 2005,Primeira fase,4,Camaçariense,12,1,3,0,1,2,1,3,meio
-2005,Primeira fase,4,Palmeiras Nordeste,13,1,3,0,1,2,1,6,rebaixamento
+2005,Primeira fase,4,Palmeiras Nordeste,13,1,3,0,1,2,1,6,meio
 2005,Primeira fase,5,Vitória,1,10,4,3,1,0,10,1,meio
 2005,Primeira fase,5,Ipitanga,2,8,4,2,2,0,6,3,meio
 2005,Primeira fase,5,Fluminense-BA,3,8,4,2,2,0,5,2,meio
@@ -259,7 +259,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2005,Primeira fase,5,Itabuna-BA,10,3,4,0,3,1,3,5,meio
 2005,Primeira fase,5,Poções,11,2,4,0,2,2,4,6,meio
 2005,Primeira fase,5,Camaçariense,12,2,4,0,2,2,2,4,meio
-2005,Primeira fase,5,Palmeiras Nordeste,13,1,4,0,1,3,1,8,rebaixamento
+2005,Primeira fase,5,Palmeiras Nordeste,13,1,4,0,1,3,1,8,meio
 2005,Primeira fase,6,Vitória,1,11,5,3,2,0,11,2,meio
 2005,Primeira fase,6,Ipitanga,2,11,5,3,2,0,9,4,meio
 2005,Primeira fase,6,Bahia,3,10,5,3,1,1,6,3,meio
@@ -272,7 +272,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2005,Primeira fase,6,Catuense,10,5,5,1,2,2,3,6,meio
 2005,Primeira fase,6,Camaçariense,11,3,5,0,3,2,4,6,meio
 2005,Primeira fase,6,Poções,12,2,5,0,2,3,4,10,meio
-2005,Primeira fase,6,Palmeiras Nordeste,13,1,5,0,1,4,2,11,rebaixamento
+2005,Primeira fase,6,Palmeiras Nordeste,13,1,5,0,1,4,2,11,meio
 2005,Primeira fase,7,Vitória,1,14,6,4,2,0,17,4,meio
 2005,Primeira fase,7,Ipitanga,2,14,6,4,2,0,12,6,meio
 2005,Primeira fase,7,Bahia,3,10,6,3,1,2,8,9,meio
@@ -285,7 +285,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2005,Primeira fase,7,Camaçari,10,6,6,1,3,2,6,8,meio
 2005,Primeira fase,7,Catuense,11,5,6,1,2,3,5,9,meio
 2005,Primeira fase,7,Poções,12,2,5,0,2,3,4,10,meio
-2005,Primeira fase,7,Palmeiras Nordeste,13,1,6,0,1,5,2,15,rebaixamento
+2005,Primeira fase,7,Palmeiras Nordeste,13,1,6,0,1,5,2,15,meio
 2005,Primeira fase,8,Vitória,1,14,6,4,2,0,17,4,meio
 2005,Primeira fase,8,Ipitanga,2,14,6,4,2,0,12,6,meio
 2005,Primeira fase,8,Colo Colo-BA,3,12,7,3,3,1,8,6,meio
@@ -298,7 +298,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2005,Primeira fase,8,Camaçari,10,6,6,1,3,2,6,8,meio
 2005,Primeira fase,8,Catuense,11,5,6,1,2,3,5,9,meio
 2005,Primeira fase,8,Poções,12,2,6,0,2,4,4,11,meio
-2005,Primeira fase,8,Palmeiras Nordeste,13,1,6,0,1,5,2,15,rebaixamento
+2005,Primeira fase,8,Palmeiras Nordeste,13,1,6,0,1,5,2,15,meio
 2005,Primeira fase,9,Vitória,1,17,7,5,2,0,21,4,meio
 2005,Primeira fase,9,Ipitanga,2,17,7,5,2,0,14,7,meio
 2005,Primeira fase,9,Colo Colo-BA,3,15,8,4,3,1,11,6,meio
@@ -311,7 +311,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2005,Primeira fase,9,Camaçari,10,6,7,1,3,3,7,10,meio
 2005,Primeira fase,9,Camaçariense,11,6,7,1,3,3,9,16,meio
 2005,Primeira fase,9,Poções,12,5,7,1,2,4,6,12,meio
-2005,Primeira fase,9,Palmeiras Nordeste,13,1,7,0,1,6,2,19,rebaixamento
+2005,Primeira fase,9,Palmeiras Nordeste,13,1,7,0,1,6,2,19,meio
 2005,Primeira fase,10,Vitória,1,20,8,6,2,0,23,5,meio
 2005,Primeira fase,10,Ipitanga,2,20,8,6,2,0,16,8,meio
 2005,Primeira fase,10,Colo Colo-BA,3,15,8,4,3,1,11,6,meio
@@ -324,7 +324,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2005,Primeira fase,10,Camaçari,10,6,8,1,3,4,8,12,meio
 2005,Primeira fase,10,Camaçariense,11,6,8,1,3,4,10,18,meio
 2005,Primeira fase,10,Poções,12,5,8,1,2,5,7,15,meio
-2005,Primeira fase,10,Palmeiras Nordeste,13,1,8,0,1,7,4,24,rebaixamento
+2005,Primeira fase,10,Palmeiras Nordeste,13,1,8,0,1,7,4,24,meio
 2008,Primeira fase,1,Bahia,1,3,1,1,0,0,3,1,meio
 2008,Primeira fase,1,Camaçari,2,3,1,1,0,0,2,0,meio
 2008,Primeira fase,1,Vitória,3,3,1,1,0,0,2,1,meio
@@ -925,6 +925,78 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2011,Fase classificatória,12,Fluminense-BA,10,13,12,3,4,5,14,21,meio
 2011,Fase classificatória,12,Juazeiro,11,9,12,2,3,7,16,22,meio
 2011,Fase classificatória,12,Ipitanga,12,7,12,2,1,9,11,24,meio
+2011,Quartas de final,1,Atlético-BA,1,3,1,1,0,0,2,0,meio
+2011,Quartas de final,1,Vitória,2,3,1,1,0,0,2,0,meio
+2011,Quartas de final,1,Ipitanga,3,3,1,1,0,0,1,0,meio
+2011,Quartas de final,1,Serrano-BA,4,3,1,1,0,0,1,0,meio
+2011,Quartas de final,1,Bahia,5,1,1,0,1,0,2,2,meio
+2011,Quartas de final,1,Vitória da Conquista,6,1,1,0,1,0,2,2,meio
+2011,Quartas de final,1,Fluminense-BA,7,1,1,0,1,0,1,1,meio
+2011,Quartas de final,1,Juazeiro,8,1,1,0,1,0,1,1,meio
+2011,Quartas de final,1,Colo Colo-BA,9,0,1,0,0,1,0,1,meio
+2011,Quartas de final,1,Feirense,10,0,1,0,0,1,0,1,meio
+2011,Quartas de final,1,Bahia de Feira,11,0,1,0,0,1,0,2,meio
+2011,Quartas de final,1,Camaçari,12,0,1,0,0,1,0,2,meio
+2011,Quartas de final,2,Vitória,1,6,2,2,0,0,4,1,meio
+2011,Quartas de final,2,Fluminense-BA,2,4,2,1,1,0,4,2,meio
+2011,Quartas de final,2,Bahia,3,4,2,1,1,0,3,2,meio
+2011,Quartas de final,2,Bahia de Feira,4,3,2,1,0,1,4,3,meio
+2011,Quartas de final,2,Atlético-BA,5,3,2,1,0,1,2,1,meio
+2011,Quartas de final,2,Colo Colo-BA,6,3,2,1,0,1,2,1,meio
+2011,Quartas de final,2,Feirense,7,3,2,1,0,1,2,1,meio
+2011,Quartas de final,2,Serrano-BA,8,3,2,1,0,1,2,2,meio
+2011,Quartas de final,2,Ipitanga,9,3,2,1,0,1,2,3,meio
+2011,Quartas de final,2,Juazeiro,10,1,2,0,1,1,1,3,meio
+2011,Quartas de final,2,Vitória da Conquista,11,1,2,0,1,1,3,6,meio
+2011,Quartas de final,2,Camaçari,12,0,2,0,0,2,0,4,meio
+2011,Quartas de final,3,Vitória,1,9,3,3,0,0,7,2,meio
+2011,Quartas de final,3,Bahia,2,7,3,2,1,0,6,2,meio
+2011,Quartas de final,3,Fluminense-BA,3,7,3,2,1,0,5,2,meio
+2011,Quartas de final,3,Serrano-BA,4,6,3,2,0,1,3,2,meio
+2011,Quartas de final,3,Juazeiro,5,4,3,1,1,1,8,7,meio
+2011,Quartas de final,3,Vitória da Conquista,6,4,3,1,1,1,6,6,meio
+2011,Quartas de final,3,Colo Colo-BA,7,3,3,1,0,2,2,2,meio
+2011,Quartas de final,3,Feirense,8,3,3,1,0,2,3,4,meio
+2011,Quartas de final,3,Bahia de Feira,9,3,3,1,0,2,4,6,meio
+2011,Quartas de final,3,Atlético-BA,10,3,3,1,0,2,2,4,meio
+2011,Quartas de final,3,Ipitanga,11,3,3,1,0,2,6,10,meio
+2011,Quartas de final,3,Camaçari,12,0,3,0,0,3,0,5,meio
+2011,Quartas de final,4,Vitória,1,12,4,4,0,0,11,3,meio
+2011,Quartas de final,4,Fluminense-BA,2,10,4,3,1,0,7,2,meio
+2011,Quartas de final,4,Bahia,3,7,4,2,1,1,6,3,meio
+2011,Quartas de final,4,Vitória da Conquista,4,7,4,2,1,1,10,9,meio
+2011,Quartas de final,4,Serrano-BA,5,6,4,2,0,2,3,3,meio
+2011,Quartas de final,4,Bahia de Feira,6,6,4,2,0,2,5,6,meio
+2011,Quartas de final,4,Ipitanga,7,6,4,2,0,2,9,12,meio
+2011,Quartas de final,4,Juazeiro,8,4,4,1,1,2,10,10,meio
+2011,Quartas de final,4,Colo Colo-BA,9,3,4,1,0,3,2,4,meio
+2011,Quartas de final,4,Atlético-BA,10,3,4,1,0,3,5,8,meio
+2011,Quartas de final,4,Feirense,11,3,4,1,0,3,4,8,meio
+2011,Quartas de final,4,Camaçari,12,3,4,1,0,3,1,5,meio
+2011,Quartas de final,5,Vitória,1,15,5,5,0,0,14,5,meio
+2011,Quartas de final,5,Fluminense-BA,2,10,5,3,1,1,7,4,meio
+2011,Quartas de final,5,Bahia de Feira,3,9,5,3,0,2,7,7,meio
+2011,Quartas de final,5,Ipitanga,4,9,5,3,0,2,11,12,meio
+2011,Quartas de final,5,Bahia,5,7,5,2,1,2,6,4,meio
+2011,Quartas de final,5,Juazeiro,6,7,5,2,1,2,12,11,meio
+2011,Quartas de final,5,Vitória da Conquista,7,7,5,2,1,2,11,11,meio
+2011,Quartas de final,5,Serrano-BA,8,6,5,2,0,3,5,6,meio
+2011,Quartas de final,5,Atlético-BA,9,6,5,2,0,3,6,8,meio
+2011,Quartas de final,5,Feirense,10,4,5,1,1,3,5,9,meio
+2011,Quartas de final,5,Camaçari,11,4,5,1,1,3,2,6,meio
+2011,Quartas de final,5,Colo Colo-BA,12,3,5,1,0,4,3,6,meio
+2011,Quartas de final,6,Vitória,1,16,6,5,1,0,14,5,meio
+2011,Quartas de final,6,Bahia de Feira,2,12,6,4,0,2,10,8,meio
+2011,Quartas de final,6,Fluminense-BA,3,11,6,3,2,1,8,5,meio
+2011,Quartas de final,6,Bahia,4,10,6,3,1,2,10,4,meio
+2011,Quartas de final,6,Ipitanga,5,9,6,3,0,3,11,13,meio
+2011,Quartas de final,6,Juazeiro,6,8,6,2,2,2,13,12,meio
+2011,Quartas de final,6,Serrano-BA,7,7,6,2,1,3,5,6,meio
+2011,Quartas de final,6,Vitória da Conquista,8,7,6,2,1,3,11,15,meio
+2011,Quartas de final,6,Colo Colo-BA,9,6,6,2,0,4,4,6,meio
+2011,Quartas de final,6,Atlético-BA,10,6,6,2,0,4,7,11,meio
+2011,Quartas de final,6,Feirense,11,5,6,1,2,3,5,9,meio
+2011,Quartas de final,6,Camaçari,12,5,6,1,2,3,2,6,meio
 2013,Fase classificatória,1,Serrano-BA,1,3,1,1,0,0,2,1,meio
 2013,Fase classificatória,1,Fluminense-BA,2,3,1,1,0,0,1,0,meio
 2013,Fase classificatória,1,Bahia de Feira,3,1,1,0,1,0,1,1,meio

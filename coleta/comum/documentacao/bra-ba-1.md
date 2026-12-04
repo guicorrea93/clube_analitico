@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 122, de 1905 a 2026; sem nenhum jogo: 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1938, 1961, 1962, 1963, 1969, 1970, 1971, 1974, 1982.
-- **Jogos:** 7359; **gols:** 20027; **gols com autor:** 2897 (14%); **cartões:** 0.
+- **Jogos:** 7354; **gols:** 20007; **gols com autor:** 2897 (14%); **cartões:** 0.
 - **Clubes:** 74; **artilheiros:** 61 temporadas com artilheiro (69 linhas, com empates).
 - **Classificação final:** 99 temporadas; **rodada a rodada:** 18 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2007 linhas.
@@ -22,8 +22,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 241 tabelas fecham com os jogos e 121 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1906, 1908, 1911, 1912, 1914, 1915, 1917, 1918, 1919, 1920, 1921, 1936, 1937, 1942, 1943, 1945, 1948, 1949, 1951, 1953, 1959, 1960, 1964, 1967, 1968, 1973, 1975, 1976, 1977, 1978, 1983, 1984, 1985, 1986, 1987, 1988, 1990, 1995, 1996, 1999, 2000, 2002, 2004, 2005, 2006, 2007, 2010, 2011, 2018.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 242 tabelas fecham com os jogos e 120 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1906, 1908, 1911, 1912, 1914, 1915, 1917, 1918, 1919, 1920, 1921, 1936, 1937, 1942, 1943, 1945, 1948, 1949, 1951, 1953, 1959, 1960, 1964, 1967, 1968, 1973, 1975, 1976, 1977, 1978, 1983, 1984, 1985, 1986, 1987, 1988, 1990, 1995, 1996, 1999, 2000, 2002, 2004, 2005, 2006, 2007, 2010, 2018.
 - Temporadas sem tabela para conferir: 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1938, 1950, 1954, 1956, 1961, 1962, 1963, 1969, 1970, 1971, 1974, 1980, 1981, 1982, 1991, 1992, 1994, 2022, 2026.
 - Temporadas com menos jogos do que o ogol: 2018 (50 de 51), 2025 (50 de 51).
 
@@ -34,20 +34,20 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|
 | 1900s | 51 | 100% | 0% | 47% | 0% | 0% | 0% | 5% | 0.0 |
-| 1910s | 187 | 52% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1920s | 129 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1910s | 187 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1920s | 129 | 98% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1930s | 98 | 100% | 0% | 0% | 0% | 0% | 0% | 33% | 0.0 |
-| 1940s | 416 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1940s | 415 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 554 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 605 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 976 | 60% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 1409 | 97% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 1407 | 97% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 717 | 84% | 0% | 42% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1068 | 100% | 28% | 82% | 0% | 0% | 0% | 19% | 0.0 |
-| 2010s | 796 | 100% | 99% | 88% | 0% | 0% | 0% | 74% | 0.0 |
+| 2010s | 794 | 100% | 99% | 88% | 0% | 0% | 0% | 75% | 0.0 |
 | 2020s | 353 | 100% | 100% | 64% | 14% | 0% | 0% | 62% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 7213; ogol: 146.
+**Fonte de cada jogo:** RSSSF Brasil: 7210; ogol: 144.
 
 ## 5. Formato ao longo do tempo
 
@@ -171,7 +171,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2010: pontos corridos + 2 grupos + pontos corridos + mata-mata
 - 2011 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Final (51); 1º Turno (39); 2º Turno (39); Primeira fase (37); Semifinal (22); Fase única (19); Segunda fase (18); 3º Turno (17); Fase final (13); 2º Turno - Final (11); 1º Turno - Final (8); Quartas de final (8); 1º Turno - Fase final (7); 2º Turno - Fase final (7); 1º Turno - Segunda fase (7); 2º Turno - Segunda fase (7); 2º Turno - Semifinal (5); 4º Turno (4); 1º Turno - Semifinal (4); 3º Turno - Fase final (3); 1º Turno - Desempate (3); Torneio de rebaixamento (3); Fase classificatória (3); Disputa do 3º lugar (3); 4º Turno - Fase final (2); Desempate do 2º turno (1); Desempate (1); 3º Turno - Segunda fase (1); 4º Turno - Segunda fase (1); 1º Turno - Quartas de final (1); 2º Turno - Quartas de final (1); 3º Turno - Quartas de final (1); 3º Turno - Semifinal (1); 3º Turno - Final (1); 4º Turno - Quartas de final (1); 4º Turno - Semifinal (1); 4º Turno - Final (1).
+**Fases que aparecem** (número de temporadas): Final (51); 1º Turno (39); 2º Turno (39); Primeira fase (34); Fase única (22); Semifinal (22); Segunda fase (18); 3º Turno (17); Fase final (13); 2º Turno - Final (11); 1º Turno - Final (8); Quartas de final (8); 1º Turno - Fase final (7); 2º Turno - Fase final (7); 1º Turno - Segunda fase (7); 2º Turno - Segunda fase (7); 2º Turno - Semifinal (5); 4º Turno (4); 1º Turno - Semifinal (4); 3º Turno - Fase final (3); 1º Turno - Desempate (3); Torneio de rebaixamento (3); Fase classificatória (3); Disputa do 3º lugar (3); 4º Turno - Fase final (2); Desempate do 2º turno (1); Desempate (1); 3º Turno - Segunda fase (1); 4º Turno - Segunda fase (1); 1º Turno - Quartas de final (1); 2º Turno - Quartas de final (1); 3º Turno - Quartas de final (1); 3º Turno - Semifinal (1); 3º Turno - Final (1); 4º Turno - Quartas de final (1); 4º Turno - Semifinal (1); 4º Turno - Final (1).
 
 **Observações das edições:**
 
@@ -229,7 +229,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 24 no total; quem mais teve: Fluminense-BA (2), Catuense (2), Itabuna-BA (2), Itapagipe (1), Guarany-BA (1), SMTC (1), Eunápolis (1), Galícia (1).
+**Rebaixamentos:** 21 no total; quem mais teve: Fluminense-BA (2), Catuense (2), Itabuna-BA (2), Itapagipe (1), Guarany-BA (1), SMTC (1), Eunápolis (1), Ypiranga-BA (1).
 
 **Punições em pontos:**
 

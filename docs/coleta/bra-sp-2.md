@@ -110,7 +110,7 @@ O Oeste aparece com a cidade de hoje (Osasco); até 2016 o clube era de Itápoli
 | 2002 | RSSSF + ogol | 16 | 126 (126) | 401 | 0 | 2 / 0 | Marília | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 16 | 118 (118) | 345 | 0 | 4 / 0 | Oeste | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 16 | 148 (148) | 419 | 0 | 3 / 2 | Inter de Limeira | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2005 | RSSSF + ogol | 20 | 205 (205) | 564 | 0 | 3 / 1 | Juventus-SP | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2005 | RSSSF + ogol | 20 | 205 (205) | 561 | 0 | 3 / 1 | Juventus-SP | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 20 | 205 (205) | 644 | 0 | 4 / 0 | Barueri | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 20 | 216 (216) | 602 | 0 | 3 / 1 | Portuguesa | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2008 | RSSSF + ogol | 20 | 216 (216) | 613 | 0 | 5 / 2 | Santo André | RSSSF (classificação geral publicada) |
@@ -123,7 +123,7 @@ O Oeste aparece com a cidade de hoje (Osasco); até 2016 o clube era de Itápoli
 | 2015 | RSSSF + ogol | 20 | 190 (190) | 502 | 486 | 1 / 0 | Ferroviária-SP | RSSSF (classificação geral publicada) |
 | 2016 | RSSSF + ogol | 20 | 203 (203) | 462 | 452 | 7 / 0 | Santo André | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol | 20 | 195 (195) | 508 | 504 | 2 / 0 | São Caetano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2018 | RSSSF + ogol | 16 | 125 (125) | 336 | 331 | 3 / 0 | Guarani | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2018 | RSSSF + ogol | 16 | 125 (125) | 333 | 331 | 2 / 1 | Guarani | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 16 | 134 (134) | 310 | 305 | 8 / 0 | Santo André | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 16 | 134 (134) | 311 | 305 | 8 / 0 | São Caetano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 16 | 134 (134) | 272 | 268 | 1 / 0 | São Bernardo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
@@ -778,8 +778,8 @@ O Oeste aparece com a cidade de hoje (Osasco); até 2016 o clube era de Itápoli
 
 ### 2005
 
-- tabela publicada x jogos — Primeira fase / Grupo 2: São Bento tabela [18, 13, 4, 1, 33, 12] jogos [18, 13, 4, 1, 35, 12] — placar diverge entre RSSSF e ogol em Matonense x São Bento (0-3 x None-None) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Primeira fase / Grupo 2: Matonense tabela [18, 1, 1, 16, 13, 66] jogos [18, 1, 1, 16, 13, 68] — placar diverge entre RSSSF e ogol em Matonense x São Bento (0-3 x None-None) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Primeira fase / Grupo 2: São Bento tabela [18, 13, 4, 1, 33, 12] jogos [17, 12, 4, 1, 32, 12] — a tabela conta 18 jogos e as fontes trazem 17
+- tabela publicada x jogos — Primeira fase / Grupo 2: Matonense tabela [18, 1, 1, 16, 13, 66] jogos [17, 1, 1, 15, 13, 65] — a tabela conta 18 jogos e as fontes trazem 17
 
 ### 2006
 
@@ -876,6 +876,8 @@ O Oeste aparece com a cidade de hoje (Osasco); até 2016 o clube era de Itápoli
 
 ### 2018
 
+- tabela publicada x jogos — Primeira fase / -: Rio Claro tabela [15, 5, 4, 6, 21, 23] jogos [14, 5, 4, 5, 21, 20] — a tabela conta 15 jogos e as fontes trazem 14
+- tabela publicada x jogos — Primeira fase / -: Juventus-SP tabela [15, 4, 1, 10, 11, 16] jogos [14, 3, 1, 10, 8, 16] — a tabela conta 15 jogos e as fontes trazem 14
 - 1 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
 
 ### 2019

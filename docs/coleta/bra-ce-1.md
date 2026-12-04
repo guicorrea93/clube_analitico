@@ -21,118 +21,118 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
-| 1915 | RSSSF | 2 | 1 (0) | 3 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1915 | RSSSF | 2 | 1 (0) | 3 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1916 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1917 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1918 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1919 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1920 | RSSSF + ogol | 4 | 13 (12) | 30 | 0 | 0 / 1 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1921 | RSSSF | 5 | 6 (0) | 17 | 0 | 1 / 0 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1920 | RSSSF + ogol | 4 | 13 (12) | 30 | 0 | 0 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1921 | RSSSF | 5 | 6 (0) | 17 | 0 | 1 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1922 | RSSSF | 5 | 17 (0) | 82 | 0 | 1 / 0 | Ceará | RSSSF (classificação geral publicada) |
-| 1923 | RSSSF | 8 | 28 (0) | 118 | 1 | 0 / 2 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1923 | RSSSF | 8 | 28 (0) | 115 | 1 | 1 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1924 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1925 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1926 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1927 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1928 | RSSSF | 5 | 19 (0) | 87 | 0 | 0 / 0 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1928 | RSSSF | 5 | 19 (0) | 87 | 0 | 0 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1929 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1930 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1931 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1932 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1933 | RSSSF | 5 | 22 (0) | 113 | 0 | 0 / 0 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1933 | RSSSF | 5 | 22 (0) | 113 | 0 | 0 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1934 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1935 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1936 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1937 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1938 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1939 | RSSSF | 7 | 36 (0) | 208 | 0 | 0 / 1 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1940 | RSSSF | 7 | 47 (0) | 245 | 0 | 2 / 0 | Tramways | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1939 | RSSSF | 7 | 36 (0) | 208 | 0 | 0 / 1 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1940 | RSSSF | 7 | 47 (0) | 245 | 0 | 2 / 0 | Tramways | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1941 | RSSSF | 7 | 21 (0) | 111 | 0 | 1 / 0 | Ceará | RSSSF (classificação geral publicada) |
-| 1942 | RSSSF | 6 | 40 (0) | 204 | 0 | 0 / 1 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1943 | RSSSF | 5 | 22 (0) | 100 | 0 | 3 / 0 | Maguari | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1944 | RSSSF | 6 | 22 (0) | 136 | 0 | 2 / 0 | Maguari | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1945 | RSSSF | 5 | 18 (0) | 84 | 0 | 0 / 2 | Ferroviário-CE | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1946 | RSSSF | 5 | 20 (0) | 100 | 0 | 1 / 0 | Fortaleza | RSSSF (classificação geral publicada) |
-| 1947 | RSSSF | 6 | 32 (0) | 164 | 0 | 0 / 1 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1948 | RSSSF | 8 | 55 (0) | 281 | 0 | 3 / 0 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1949 | RSSSF + ogol | 6 | 33 (33) | 135 | 0 | 1 / 0 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1950 | RSSSF | 8 | 43 (0) | 160 | 0 | 0 / 1 | Ferroviário-CE | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1951 | RSSSF | 6 | 35 (0) | 165 | 0 | 2 / 0 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1952 | RSSSF | 5 | 22 (0) | 86 | 0 | 2 / 0 | Ferroviário-CE | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1953 | RSSSF | 8 | 59 (0) | 188 | 0 | 2 / 0 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1954 | RSSSF | 8 | 69 (0) | 236 | 0 | 2 / 0 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1955 | RSSSF | 8 | 46 (0) | 157 | 0 | 2 / 0 | Calouros do Ar | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1956 | RSSSF | 8 | 43 (0) | 154 | 0 | 1 / 1 | Gentilândia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1957 | RSSSF | 7 | 48 (0) | 154 | 0 | 2 / 0 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1958 | RSSSF | 8 | 90 (0) | 285 | 0 | 2 / 2 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1959 | RSSSF | 8 | 88 (0) | 279 | 0 | 2 / 1 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1960 | RSSSF | 8 | 85 (0) | 240 | 0 | 3 / 1 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1961 | RSSSF + ogol | 8 | 91 (87) | 267 | 0 | 3 / 0 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1962 | RSSSF | 8 | 88 (0) | 371 | 0 | 4 / 0 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1963 | RSSSF | 8 | 71 (0) | 237 | 0 | 4 / 0 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1964 | RSSSF | 8 | 85 (0) | 275 | 0 | 4 / 1 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1965 | RSSSF | 7 | 72 (0) | 222 | 0 | 2 / 0 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1966 | RSSSF | 6 | 60 (0) | 151 | 0 | 2 / 0 | América-CE | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1967 | RSSSF | 6 | 63 (0) | 149 | 0 | 2 / 0 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1968 | RSSSF | 8 | 56 (0) | 140 | 0 | 2 / 0 | Ferroviário-CE | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1942 | RSSSF | 6 | 40 (0) | 204 | 0 | 0 / 1 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1943 | RSSSF | 5 | 22 (0) | 100 | 0 | 3 / 0 | Maguari | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1944 | RSSSF | 6 | 22 (0) | 136 | 0 | 2 / 0 | Maguari | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1945 | RSSSF | 5 | 18 (0) | 84 | 0 | 0 / 2 | Ferroviário-CE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1946 | RSSSF | 5 | 20 (0) | 100 | 0 | 1 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1947 | RSSSF | 6 | 32 (0) | 164 | 0 | 0 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1948 | RSSSF | 8 | 55 (0) | 281 | 0 | 3 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1949 | RSSSF + ogol | 6 | 33 (33) | 135 | 0 | 1 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1950 | RSSSF | 8 | 43 (0) | 160 | 0 | 0 / 1 | Ferroviário-CE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1951 | RSSSF | 6 | 35 (0) | 165 | 0 | 2 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1952 | RSSSF | 5 | 22 (0) | 86 | 0 | 2 / 0 | Ferroviário-CE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1953 | RSSSF | 8 | 59 (0) | 188 | 0 | 2 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1954 | RSSSF | 8 | 69 (0) | 236 | 0 | 2 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1955 | RSSSF | 8 | 46 (0) | 157 | 0 | 2 / 0 | Calouros do Ar | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1956 | RSSSF | 8 | 43 (0) | 154 | 0 | 1 / 1 | Gentilândia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1957 | RSSSF | 7 | 48 (0) | 154 | 0 | 2 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1958 | RSSSF | 8 | 90 (0) | 285 | 0 | 2 / 2 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1959 | RSSSF | 8 | 88 (0) | 279 | 0 | 2 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1960 | RSSSF | 8 | 85 (0) | 240 | 0 | 3 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1961 | RSSSF + ogol | 8 | 90 (87) | 266 | 0 | 3 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1962 | RSSSF | 8 | 88 (0) | 371 | 0 | 4 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1963 | RSSSF | 8 | 71 (0) | 237 | 0 | 4 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1964 | RSSSF | 8 | 85 (0) | 275 | 0 | 4 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1965 | RSSSF | 7 | 72 (0) | 222 | 0 | 2 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1966 | RSSSF | 6 | 60 (0) | 151 | 0 | 2 / 0 | América-CE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1967 | RSSSF | 6 | 63 (0) | 149 | 0 | 2 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1968 | RSSSF | 8 | 56 (0) | 140 | 0 | 2 / 0 | Ferroviário-CE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1969 | RSSSF | 8 | 84 (0) | 253 | 0 | 4 / 0 | Fortaleza | RSSSF (classificação geral publicada) |
-| 1970 | RSSSF | 8 | 87 (0) | 264 | 0 | 4 / 0 | Ferroviário-CE | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1971 | RSSSF | 8 | 89 (0) | 279 | 0 | 2 / 0 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1972 | RSSSF | 9 | 109 (0) | 289 | 0 | 3 / 0 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1973 | RSSSF | 11 | 124 (0) | 299 | 0 | 2 / 3 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1974 | RSSSF | 11 | 94 (0) | 272 | 0 | 3 / 2 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1975 | RSSSF | 11 | 78 (0) | 189 | 0 | 3 / 0 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1976 | RSSSF | 10 | 133 (0) | 358 | 0 | 3 / 0 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1977 | RSSSF | 10 | 177 (0) | 433 | 0 | 3 / 0 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1978 | RSSSF | 10 | 144 (0) | 332 | 0 | 2 / 2 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1979 | RSSSF | 10 | 209 (0) | 556 | 0 | 1 / 4 | Ferroviário-CE | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1980 | RSSSF | 10 | 184 (0) | 493 | 0 | 1 / 5 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1981 | RSSSF | 9 | 160 (0) | 438 | 0 | 1 / 5 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1982 | RSSSF | 10 | 168 (0) | 439 | 0 | 0 / 0 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1983 | RSSSF | 10 | 162 (0) | 387 | 0 | 0 / 0 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1984 | RSSSF | 10 | 122 (0) | 293 | 0 | 1 / 3 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1985 | RSSSF | 10 | 172 (0) | 336 | 0 | 0 / 0 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1986 | RSSSF | 10 | 120 (0) | 359 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1987 | RSSSF | 10 | 136 (0) | 332 | 0 | 0 / 0 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1988 | RSSSF | 10 | 149 (0) | 308 | 0 | 2 / 4 | Ferroviário-CE | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1989 | RSSSF | 10 | 130 (0) | 295 | 0 | 1 / 3 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1990 | RSSSF | 10 | 98 (0) | 230 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1991 | RSSSF | 10 | 211 (0) | 406 | 0 | 7 / 1 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1992 | RSSSF | 10 | 112 (0) | 279 | 0 | 11 / 0 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1993 | RSSSF | 10 | 132 (0) | 365 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1994 | RSSSF + ogol | 11 | 169 (168) | 410 | 0 | 2 / 6 | Ferroviário-CE | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1995 | RSSSF | 12 | 133 (0) | 337 | 0 | 0 / 0 | Ferroviário-CE | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1996 | RSSSF | 16 | 187 (0) | 550 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF | 16 | 266 (0) | 785 | 0 | 0 / 4 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1998 | RSSSF | 11 | 75 (0) | 248 | 0 | 3 / 4 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF | 10 | 167 (0) | 489 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF | 10 | 132 (0) | 340 | 0 | 3 / 1 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF + ogol | 10 | 102 (102) | 317 | 0 | 2 / 3 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2002 | RSSSF + ogol | 10 | 152 (151) | 492 | 476 | 0 / 6 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1970 | RSSSF | 8 | 87 (0) | 264 | 0 | 4 / 0 | Ferroviário-CE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1971 | RSSSF | 8 | 89 (0) | 279 | 0 | 2 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1972 | RSSSF | 9 | 109 (0) | 289 | 0 | 3 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1973 | RSSSF | 11 | 124 (0) | 299 | 0 | 2 / 3 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1974 | RSSSF | 11 | 94 (0) | 272 | 0 | 3 / 2 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1975 | RSSSF | 11 | 78 (0) | 189 | 0 | 3 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1976 | RSSSF | 10 | 133 (0) | 358 | 0 | 3 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1977 | RSSSF | 10 | 177 (0) | 433 | 0 | 3 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1978 | RSSSF | 10 | 144 (0) | 332 | 0 | 2 / 2 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1979 | RSSSF | 10 | 209 (0) | 556 | 0 | 1 / 4 | Ferroviário-CE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1980 | RSSSF | 10 | 184 (0) | 493 | 0 | 1 / 5 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1981 | RSSSF | 9 | 160 (0) | 438 | 0 | 1 / 5 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1982 | RSSSF | 10 | 168 (0) | 439 | 0 | 0 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1983 | RSSSF | 10 | 162 (0) | 387 | 0 | 0 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1984 | RSSSF | 10 | 122 (0) | 293 | 0 | 1 / 3 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1985 | RSSSF | 10 | 172 (0) | 336 | 0 | 0 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1986 | RSSSF | 10 | 120 (0) | 359 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1987 | RSSSF | 10 | 136 (0) | 332 | 0 | 0 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1988 | RSSSF | 10 | 149 (0) | 308 | 0 | 2 / 4 | Ferroviário-CE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1989 | RSSSF | 10 | 130 (0) | 295 | 0 | 1 / 3 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1990 | RSSSF | 10 | 98 (0) | 230 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1991 | RSSSF | 10 | 211 (0) | 406 | 0 | 7 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1992 | RSSSF | 10 | 112 (0) | 279 | 0 | 11 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1993 | RSSSF | 10 | 132 (0) | 365 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1994 | RSSSF + ogol | 11 | 169 (168) | 410 | 0 | 2 / 6 | Ferroviário-CE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1995 | RSSSF | 12 | 133 (0) | 337 | 0 | 0 / 0 | Ferroviário-CE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1996 | RSSSF | 16 | 187 (0) | 550 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF | 16 | 266 (0) | 785 | 0 | 0 / 4 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1998 | RSSSF | 11 | 75 (0) | 248 | 0 | 3 / 4 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF | 10 | 167 (0) | 489 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF | 10 | 132 (0) | 340 | 0 | 3 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2001 | RSSSF + ogol | 10 | 102 (102) | 317 | 0 | 2 / 3 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2002 | RSSSF + ogol | 10 | 152 (151) | 492 | 476 | 1 / 5 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 10 | 96 (95) | 300 | 7 | 2 / 1 | Fortaleza | RSSSF (classificação geral publicada) |
-| 2004 | RSSSF + ogol | 10 | 102 (102) | 312 | 285 | 2 / 1 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2005 | RSSSF + ogol | 10 | 102 (102) | 303 | 268 | 2 / 1 | Fortaleza | RSSSF (classificação geral publicada) |
-| 2006 | RSSSF + ogol | 10 | 96 (96) | 313 | 0 | 1 / 0 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 10 | 96 (96) | 323 | 0 | 2 / 1 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF + ogol | 10 | 102 (102) | 312 | 285 | 2 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2005 | RSSSF + ogol | 10 | 102 (102) | 303 | 268 | 3 / 0 | Fortaleza | RSSSF (classificação geral publicada) |
+| 2006 | RSSSF + ogol | 10 | 96 (96) | 313 | 0 | 1 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2007 | RSSSF + ogol | 10 | 96 (96) | 323 | 0 | 2 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2008 | RSSSF + ogol | 10 | 104 (104) | 334 | 0 | 2 / 3 | Fortaleza | RSSSF (classificação geral publicada) |
-| 2009 | RSSSF + ogol | 10 | 105 (105) | 315 | 5 | 2 / 2 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2010 | RSSSF + ogol | 12 | 142 (142) | 432 | 0 | 1 / 4 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2011 | RSSSF + ogol | 12 | 140 (140) | 455 | 0 | 2 / 3 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2012 | RSSSF + ogol | 12 | 138 (140) | 407 | 0 | 0 / 2 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 11 | 134 (134) | 358 | 151 | 1 / 2 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2014 | RSSSF + ogol | 11 | 108 (108) | 319 | 319 | 2 / 0 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2015 | RSSSF + ogol | 10 | 76 (76) | 222 | 222 | 7 / 1 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2016 | RSSSF + ogol | 10 | 76 (76) | 186 | 185 | 10 / 0 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2017 | RSSSF + ogol | 10 | 61 (62) | 163 | 158 | 8 / 0 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2018 | RSSSF + ogol | 10 | 66 (66) | 192 | 0 | 1 / 1 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2019 | RSSSF + ogol | 10 | 62 (62) | 146 | 144 | 5 / 0 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2020 | RSSSF + ogol | 10 | 61 (60) | 140 | 112 | 1 / 1 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2009 | RSSSF + ogol | 10 | 105 (105) | 315 | 5 | 2 / 2 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2010 | RSSSF + ogol | 12 | 142 (142) | 432 | 0 | 1 / 4 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2011 | RSSSF + ogol | 12 | 140 (140) | 455 | 0 | 2 / 3 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2012 | RSSSF + ogol | 12 | 138 (140) | 407 | 0 | 0 / 2 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 11 | 134 (134) | 358 | 151 | 1 / 2 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2014 | RSSSF + ogol | 11 | 108 (108) | 319 | 319 | 2 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2015 | RSSSF + ogol | 10 | 76 (76) | 222 | 222 | 7 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2016 | RSSSF + ogol | 10 | 76 (76) | 186 | 185 | 10 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2017 | RSSSF + ogol | 10 | 61 (62) | 163 | 158 | 8 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2018 | RSSSF + ogol | 10 | 66 (66) | 192 | 0 | 1 / 1 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2019 | RSSSF + ogol | 10 | 62 (62) | 146 | 144 | 5 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2020 | RSSSF + ogol | 10 | 60 (60) | 139 | 111 | 1 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 10 | 59 (59) | 181 | 181 | 5 / 0 | Fortaleza | RSSSF (classificação geral publicada) |
-| 2022 | RSSSF + ogol | 10 | 65 (66) | 152 | 140 | 0 / 0 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2023 | RSSSF + ogol | 11 | 47 (47) | 132 | 62 | 1 / 1 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2024 | RSSSF + ogol | 10 | 47 (47) | 116 | 105 | 6 / 0 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2025 | ogol | 10 | 42 (42) | 117 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2026 | ogol | 10 | 43 (43) | 94 | 0 | 0 / 0 | Fortaleza | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol | 10 | 65 (66) | 152 | 140 | 0 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2023 | RSSSF + ogol | 11 | 47 (47) | 132 | 62 | 1 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2024 | RSSSF + ogol | 10 | 47 (47) | 116 | 105 | 6 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2025 | ogol | 10 | 42 (42) | 117 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2026 | ogol | 10 | 43 (43) | 94 | 0 | 0 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
 ## Conferência e correções, ano a ano
 
@@ -172,7 +172,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Second Stage: Ceará 0-0 Fortaleza (1920-10-28)
 - jogo só no ogol, incluído em Second Stage: Bangu-CE 0-1 Guarany de Fortaleza (1920-11-07)
 - só na RSSSF (não achado no ogol): Fortaleza 2-0 Guarany de Fortaleza (1920-12-12)
-- vice pela Wikipédia (sem final de dois clubes): Guarany de Fortaleza
+- vice pela Wikipédia: Guarany de Fortaleza (Futebol Nacional (Guarany(F)) e Wikipédia (Guarany); o 2º da tabela é o Ceará)
 
 ### 1921
 
@@ -184,7 +184,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Botafogo — clube que o ogol não tem; entra só pela RSSSF
 - Ceará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ceará)
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
-- vice pela Wikipédia (sem final de dois clubes): Guarany de Fortaleza
+- vice pela Wikipédia: Guarany de Fortaleza (Futebol Nacional (Guarany(F)) e Wikipédia (Guarany); o 2º da tabela é o Botafogo-CE)
 
 ### 1922
 
@@ -194,14 +194,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Botafogo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Botafogo-CE)
 - Ceará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ceará)
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
-- vice pela Wikipédia (sem final de dois clubes): Fortaleza
+- vice pela Wikipédia: Fortaleza (Futebol Nacional e Wikipédia (Fortaleza); o 2º da tabela é o Guarany de Fortaleza)
 
 ### 1923
 
-- tabela publicada x jogos — Segunda fase / -: Ceará tabela [9, 4, 3, 2, 16, 11] jogos [9, 4, 3, 2, 19, 11] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: Flamengo-CE tabela [6, 1, 1, 4, 5, 18] jogos [6, 0, 1, 5, 5, 18] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: Humaytá tabela [6, 1, 0, 5, 4, 20] jogos [6, 0, 1, 5, 4, 20] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Segunda fase / -: Botafogo-CE tabela [6, 0, 0, 6, 7, 14] jogos [5, 1, 1, 3, 7, 17] — a tabela conta 6 jogos e as fontes trazem 5
+- tabela publicada x jogos — Segunda fase / -: Botafogo-CE tabela [6, 0, 0, 6, 7, 14] jogos [5, 1, 1, 3, 7, 14] — a tabela conta 6 jogos e as fontes trazem 5
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Botafogo
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ceará
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cutuba
@@ -214,7 +213,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Flamengo — clube que o ogol não tem; entra só pela RSSSF
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
 - Humaytá — clube que o ogol não tem; entra só pela RSSSF
-- vice pela Wikipédia (sem final de dois clubes): América-CE
+- vice pela Wikipédia: América-CE (Futebol Nacional (América) e Wikipédia (América-CE); o 2º da tabela é o Ceará)
 
 ### 1924
 
@@ -242,7 +241,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Fluminense — clube que o ogol não tem; entra só pela RSSSF
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
 - Maguari — clube que o ogol não tem; entra só pela RSSSF
-- vice pela Wikipédia (sem final de dois clubes): Maguari
 
 ### 1929
 
@@ -309,7 +307,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
 - Maguari — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Maguari)
 - Tramways — clube que o ogol não tem; entra só pela RSSSF
-- vice pela Wikipédia (sem final de dois clubes): Estrela do Mar-CE
 
 ### 1940
 
@@ -317,7 +314,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Fortaleza
 - Ceará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ceará)
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
-- vice pela Wikipédia (sem final de dois clubes): Ferroviário-CE
+- vice pela Wikipédia: Ferroviário-CE (Futebol Nacional (Ferroviário) e Wikipédia (Ferroviário-CE); o 2º da tabela é o Ceará)
 
 ### 1941
 
@@ -329,7 +326,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
 - Maguari — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Maguari)
 - Tramways — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tramways)
-- vice pela Wikipédia (sem final de dois clubes): Fortaleza
 
 ### 1942
 
@@ -341,7 +337,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Fortaleza
 - Ceará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ceará)
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
-- vice pela Wikipédia (sem final de dois clubes): Ferroviário-CE
 
 ### 1943
 
@@ -349,7 +344,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Fortaleza
 - Ceará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ceará)
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
-- vice pela Wikipédia (sem final de dois clubes): Ceará
 
 ### 1944
 
@@ -357,7 +351,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Fortaleza
 - Ceará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ceará)
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
-- vice pela Wikipédia (sem final de dois clubes): Fortaleza
+- vice pela Wikipédia: Fortaleza (Futebol Nacional (Fortaleza) e Wikipédia (Fortaleza); o 2º da tabela é o Ceará)
 
 ### 1945
 
@@ -378,17 +372,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Flamengo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Flamengo-CE)
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
 - Luso — clube que o ogol não tem; entra só pela RSSSF
-- vice pela Wikipédia (sem final de dois clubes): Ferroviário-CE
 
 ### 1947
 
-- tabela publicada x jogos — Primeira fase / -: Fortaleza tabela [10, 5, 5, 0, 39, 16] jogos [10, 6, 4, 0, 39, 16] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Ceará tabela [10, 6, 1, 3, 25, 15] jogos [10, 5, 2, 3, 25, 15] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: Fortaleza tabela [10, 5, 5, 0, 39, 16] jogos [10, 6, 4, 0, 39, 16] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: Ceará tabela [10, 6, 1, 3, 25, 15] jogos [10, 5, 2, 3, 25, 15] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ceará
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Fortaleza
 - Ceará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ceará)
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
-- vice pela Wikipédia (sem final de dois clubes): Ferroviário-CE
 
 ### 1948
 
@@ -405,7 +397,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Ceará x Penarol-CE (1949-03-20): RSSSF 2-1, ogol 3-1; fica o da RSSSF
 - adversário diferente no ogol — RSSSF Ferroviário-CE 1-0 Ceará, ogol Ferroviário-CE 1-0 América-CE (1949-07-24); fica a RSSSF
 - campeão pela lista oficial, Fortaleza; o 1º pela soma dos jogos da última fase é Ferroviário-CE (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): Ferroviário-CE
 
 ### 1950
 
@@ -427,7 +418,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Nacional-CE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Nacional-CE)
 - Porangaba — clube que o ogol não tem; entra só pela RSSSF
 - Volante — clube que o ogol não tem; entra só pela RSSSF
-- vice pela Wikipédia (sem final de dois clubes): Fortaleza
 
 ### 1951
 
@@ -439,7 +429,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
 - Gentilândia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Gentilândia)
 - Nacional-CE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Nacional-CE)
-- vice pela Wikipédia (sem final de dois clubes): Ferroviário-CE
 
 ### 1952
 
@@ -511,7 +500,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Gentilândia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Gentilândia)
 - Nacional-CE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Nacional-CE)
 - Usina Ceará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Usina Ceará)
-- vice pela Wikipédia (sem final de dois clubes): Usina Ceará
+- vice pela Wikipédia: Usina Ceará (Wikipédia pt e en (Usina Ceará); o Futebol Nacional dá o Calouros do Ar e o 2º da tabela é o América-CE)
 
 ### 1957
 
@@ -545,7 +534,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Gentilândia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Gentilândia)
 - Nacional-CE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Nacional-CE)
 - Usina Ceará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Usina Ceará)
-- vice pela Wikipédia (sem final de dois clubes): Fortaleza
 
 ### 1959
 
@@ -596,6 +584,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Ceará 0-0 Fortaleza (1961-10-22)
 - só na RSSSF (não achado no ogol): Usina Ceará 1-0 Calouros do Ar (1961-12-17)
 - só na RSSSF (não achado no ogol): Ceará 1-0 Usina Ceará (1962-01-14)
+- 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 
 ### 1962
 
@@ -611,7 +600,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Gentilândia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Gentilândia)
 - Nacional-CE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Nacional-CE)
 - Usina Ceará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Usina Ceará)
-- vice pela Wikipédia (sem final de dois clubes): Usina Ceará
 
 ### 1963
 
@@ -627,7 +615,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Gentilândia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Gentilândia)
 - Nacional-CE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Nacional-CE)
 - Usina Ceará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Usina Ceará)
-- vice pela Wikipédia (sem final de dois clubes): Ferroviário-CE
 
 ### 1964
 
@@ -645,7 +632,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Gentilândia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Gentilândia)
 - Nacional-CE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Nacional-CE)
 - Usina Ceará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Usina Ceará)
-- vice pela Wikipédia (sem final de dois clubes): Ceará
 
 ### 1965
 
@@ -659,7 +645,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
 - Gentilândia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Gentilândia)
 - Nacional-CE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Nacional-CE)
-- vice pela Wikipédia (sem final de dois clubes): Ceará
 
 ### 1966
 
@@ -671,7 +656,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Ceará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ceará)
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
 - Nacional-CE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Nacional-CE)
-- vice pela Wikipédia (sem final de dois clubes): Ceará
 
 ### 1967
 
@@ -694,7 +678,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
 - Messejana — clube que o ogol não tem; entra só pela RSSSF
 - Quixadá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Quixadá)
-- vice pela Wikipédia (sem final de dois clubes): Fortaleza
 
 ### 1969
 
@@ -706,7 +689,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Ceará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ceará)
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
 - Quixadá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Quixadá)
-- vice pela Wikipédia (sem final de dois clubes): Ceará
 
 ### 1970
 
@@ -718,7 +700,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Ceará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ceará)
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
 - Quixadá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Quixadá)
-- vice pela Wikipédia (sem final de dois clubes): Ceará
 
 ### 1971
 
@@ -766,7 +747,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Icasa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Icasa)
 - Maguari — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Maguari)
 - Quixadá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Quixadá)
-- vice pela Wikipédia (sem final de dois clubes): Ceará
 
 ### 1974
 
@@ -907,7 +887,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
 - ICASA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Icasa)
 - Quixadá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Quixadá)
-- vice pela Wikipédia (sem final de dois clubes): Fortaleza
 
 ### 1980
 
@@ -1006,7 +985,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Ceará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ceará)
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
 - ICASA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Icasa)
-- vice pela Wikipédia (sem final de dois clubes): Ferroviário-CE
 
 ### 1982
 
@@ -1020,7 +998,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
 - Icasa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Icasa)
 - Quixadá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Quixadá)
-- vice pela Wikipédia (sem final de dois clubes): Ferroviário-CE
 
 ### 1983
 
@@ -1035,7 +1012,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Icasa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Icasa)
 - Quixadá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Quixadá)
 - campeão pela lista oficial, Fortaleza; o 1º pela soma dos jogos da última fase é Ferroviário-CE (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): Ferroviário-CE
 
 ### 1984
 
@@ -1068,7 +1044,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
 - Icasa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Icasa)
 - Quixadá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Quixadá)
-- vice pela Wikipédia (sem final de dois clubes): Fortaleza
 
 ### 1985
 
@@ -1083,7 +1058,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Icasa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Icasa)
 - Quixadá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Quixadá)
 - vencedor da final pelos jogos (Ceará) diferente do campeão oficial (Fortaleza); fica o oficial
-- vice pela Wikipédia (sem final de dois clubes): Ceará
 
 ### 1986
 
@@ -1111,7 +1085,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Icasa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Icasa)
 - Quixadá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Quixadá)
 - vencedor da final pelos jogos (Ceará) diferente do campeão oficial (Fortaleza); fica o oficial
-- vice pela Wikipédia (sem final de dois clubes): Ceará
 
 ### 1988
 
@@ -1145,7 +1118,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
 - Icasa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Icasa)
 - Quixadá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Quixadá)
-- vice pela Wikipédia (sem final de dois clubes): Fortaleza
 
 ### 1989
 
@@ -1180,7 +1152,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
 - Icasa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Icasa)
 - Quixadá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Quixadá)
-- vice pela Wikipédia (sem final de dois clubes): Ferroviário-CE
 
 ### 1990
 
@@ -1238,7 +1209,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
 - Icasa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Icasa)
 - Quixadá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Quixadá)
-- vice pela Wikipédia (sem final de dois clubes): Icasa
 
 ### 1994
 
@@ -1288,7 +1258,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em First Phase (top 4 qualify for semifinals): Quixadá 1-0 Ceará (1994-10-02)
 - jogo só no ogol, incluído em First Phase (top 4 qualify for semifinals): Fortaleza 1-1 Itapipoca (1994-10-02)
 - só na RSSSF (não achado no ogol): Ferroviário-CE 1-1 Itapipoca (1994-09-01)
-- vice pela Wikipédia (sem final de dois clubes): Ceará
 
 ### 1995
 
@@ -1420,7 +1389,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Quixadá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Quixadá)
 - Uniclinic — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Atlético Cearense)
 - Uruburetama — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Uruburetama)
-- vice pela Wikipédia (sem final de dois clubes): Juazeiro-CE
 
 ### 2000
 
@@ -1439,7 +1407,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Itapipoca — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Itapipoca)
 - Quixadá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Quixadá)
 - Uniclinic — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Atlético Cearense)
-- vice pela Wikipédia (sem final de dois clubes): Ceará
 
 ### 2001
 
@@ -1459,17 +1426,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2002
 
-- tabela publicada x jogos — Primeira fase / -: Limoeiro tabela [14, 6, 2, 6, 21, 31] jogos [14, 6, 2, 6, 22, 30] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase única / -: Limoeiro tabela [14, 6, 2, 6, 21, 31] jogos [14, 6, 2, 6, 22, 30] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Boa Viagem tabela [6, 2, 1, 3, 6, 6] jogos [7, 3, 1, 3, 9, 7] — a tabela conta 6 jogos e as fontes trazem 7
 - tabela publicada x jogos — Segunda fase / -: Maranguape tabela [6, 1, 1, 4, 8, 13] jogos [7, 1, 1, 5, 8, 15] — a tabela conta 6 jogos e as fontes trazem 7
-- tabela publicada x jogos — Primeira fase / -: Limoeiro tabela [9, 5, 2, 2, 15, 12] jogos [23, 11, 4, 8, 37, 42] — a tabela conta 9 jogos e as fontes trazem 23
-- tabela publicada x jogos — Primeira fase / -: Ferroviário-CE tabela [9, 3, 4, 2, 20, 16] jogos [23, 9, 6, 8, 38, 31] — a tabela conta 9 jogos e as fontes trazem 23
-- tabela publicada x jogos — Primeira fase / -: Atlético Cearense tabela [9, 4, 0, 5, 20, 22] jogos [23, 8, 2, 13, 47, 51] — a tabela conta 9 jogos e as fontes trazem 23
-- tabela publicada x jogos — Primeira fase / -: Boa Viagem tabela [9, 2, 4, 3, 11, 14] jogos [23, 8, 8, 7, 30, 29] — a tabela conta 9 jogos e as fontes trazem 23
-- tabela publicada x jogos — Primeira fase / -: Maranguape tabela [9, 2, 4, 3, 15, 22] jogos [23, 10, 7, 6, 40, 38] — a tabela conta 9 jogos e as fontes trazem 23
-- tabela publicada x jogos — Primeira fase / -: Itapajé tabela [9, 1, 5, 3, 11, 14] jogos [23, 6, 9, 8, 27, 30] — a tabela conta 9 jogos e as fontes trazem 23
-- tabela publicada x jogos — Primeira fase / -: Guarany tabela [9, 1, 5, 3, 9, 17] jogos [23, 6, 12, 5, 25, 30] — a tabela conta 9 jogos e as fontes trazem 23
-- tabela publicada x jogos — Primeira fase / -: Tiradentes-CE tabela [9, 1, 3, 5, 17, 24] jogos [23, 3, 7, 13, 35, 51] — a tabela conta 9 jogos e as fontes trazem 23
 - tabela publicada x jogos — Terceira fase / -: Ceará tabela [10, 7, 1, 2, 21, 11] jogos [12, 8, 2, 2, 26, 14] — a tabela conta 10 jogos e as fontes trazem 12
 - tabela publicada x jogos — Terceira fase / -: Maranguape tabela [10, 6, 1, 3, 27, 21] jogos [12, 6, 2, 4, 30, 26] — a tabela conta 10 jogos e as fontes trazem 12
 - tabela publicada x jogos — Final / -: Fortaleza tabela [29, 16, 9, 4, 64, 34] jogos [29, 15, 9, 5, 63, 37] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
@@ -1499,7 +1458,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Boa Viagem tabela [9, 1, 3, 5, 8, 19] jogos [18, 3, 7, 8, 20, 32] — a tabela conta 9 jogos e as fontes trazem 18
 - placar diferente no ogol — Ferroviário-CE x Ceará (2003-01-29): RSSSF 0-3, ogol 0-2; fica o da RSSSF
 - só na RSSSF (não achado no ogol): Boa Viagem 2-6 Quixadá (2003-03-19)
-- vice pela Wikipédia (sem final de dois clubes): Ferroviário-CE
 
 ### 2004
 
@@ -1518,16 +1476,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2005
 
-- tabela publicada x jogos — Primeira fase / -: Fortaleza tabela [9, 6, 2, 1, 17, 8] jogos [26, 15, 7, 4, 49, 29] — a tabela conta 9 jogos e as fontes trazem 26
-- tabela publicada x jogos — Primeira fase / -: Atlético Cearense tabela [9, 6, 1, 2, 16, 9] jogos [21, 9, 4, 8, 32, 30] — a tabela conta 9 jogos e as fontes trazem 21
-- tabela publicada x jogos — Primeira fase / -: Icasa tabela [9, 6, 0, 3, 14, 10] jogos [25, 16, 3, 6, 37, 23] — a tabela conta 9 jogos e as fontes trazem 25
-- tabela publicada x jogos — Primeira fase / -: Ceará tabela [9, 5, 0, 4, 15, 15] jogos [20, 9, 2, 9, 31, 37] — a tabela conta 9 jogos e as fontes trazem 20
-- tabela publicada x jogos — Primeira fase / -: Guarani de Juazeiro tabela [9, 4, 1, 4, 15, 13] jogos [18, 6, 3, 9, 28, 32] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Limoeiro tabela [9, 4, 1, 4, 13, 15] jogos [18, 6, 4, 8, 19, 24] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Ferroviário-CE tabela [9, 3, 2, 4, 15, 14] jogos [20, 9, 4, 7, 37, 30] — a tabela conta 9 jogos e as fontes trazem 20
-- tabela publicada x jogos — Primeira fase / -: Itapipoca tabela [9, 3, 2, 4, 13, 15] jogos [18, 6, 4, 8, 27, 29] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Quixadá tabela [9, 2, 2, 5, 10, 14] jogos [20, 6, 4, 10, 25, 29] — a tabela conta 9 jogos e as fontes trazem 20
-- tabela publicada x jogos — Primeira fase / -: Tiradentes-CE tabela [9, 0, 1, 8, 9, 24] jogos [18, 1, 3, 14, 18, 40] — a tabela conta 9 jogos e as fontes trazem 18
 - placar diferente no ogol — Icasa x Quixadá (2005-02-13): RSSSF 2-1, ogol 1-1; fica o da RSSSF
 - placar diferente no ogol — Atlético Cearense x Icasa (2005-03-31): RSSSF 2-1, ogol 1-0; fica o da RSSSF
 - vencedor da final pelos jogos (Icasa) diferente do campeão oficial (Fortaleza); fica o oficial
@@ -1616,7 +1564,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Horizonte tabela [9, 0, 4, 5, 9, 16] jogos [18, 4, 7, 7, 26, 28] — a tabela conta 9 jogos e as fontes trazem 18
 - jogo só no ogol, incluído em Stage finals:: Ceará 1-0 Ferroviário-CE (2009-02-21)
 - vencedor da final pelos jogos (Ceará) diferente do campeão oficial (Fortaleza); fica o oficial
-- vice pela Wikipédia (sem final de dois clubes): Ceará
 
 ### 2010
 
@@ -1660,7 +1607,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Horizonte tabela [24, 12, 6, 6, 47, 32] jogos [26, 14, 6, 6, 59, 34] — a tabela conta 24 jogos e as fontes trazem 26
 - placar diferente no ogol — Limoeiro x Crato (2010-01-27): RSSSF 0-3, ogol 0-1; fica o da RSSSF
 - vencedor da final pelos jogos (Horizonte) diferente do campeão oficial (Fortaleza); fica o oficial
-- vice pela Wikipédia (sem final de dois clubes): Ceará
+- vice pela Wikipédia: Ceará (Futebol Nacional (Ceará) e Wikipédia (Ceará); o 2º da tabela é o Horizonte)
 
 ### 2011
 
@@ -1704,7 +1651,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 10 jogos (ex.: Guarany x Horizonte, ogol 2011-03-31); fica a do ogol
 - jogo só no ogol, incluído em Final: Horizonte 2-2 Guarani de Juazeiro (2011-05-11)
 - jogo só no ogol, incluído em Final: Guarani de Juazeiro 4-0 Horizonte (2011-05-14)
-- vice pela Wikipédia (sem final de dois clubes): Guarani de Juazeiro
 
 ### 2012
 
@@ -1762,9 +1708,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2020
 
 - tabela publicada x jogos — Segunda fase / -: Ferroviário-CE tabela [6, 4, 1, 1, 7, 5] jogos [13, 7, 4, 2, 13, 9] — a tabela conta 6 jogos e as fontes trazem 13
-- tabela publicada x jogos — Segunda fase / -: Ceará tabela [5, 3, 2, 0, 4, 1] jogos [6, 4, 2, 0, 5, 1] — a tabela conta 5 jogos e as fontes trazem 6
 - tabela publicada x jogos — Segunda fase / -: Guarany tabela [5, 3, 1, 1, 5, 2] jogos [12, 7, 4, 1, 14, 5] — a tabela conta 5 jogos e as fontes trazem 12
-- tabela publicada x jogos — Segunda fase / -: Atlético Cearense tabela [5, 2, 0, 3, 8, 10] jogos [13, 4, 2, 7, 16, 20] — a tabela conta 5 jogos e as fontes trazem 13
+- tabela publicada x jogos — Segunda fase / -: Atlético Cearense tabela [5, 2, 0, 3, 8, 10] jogos [12, 4, 2, 6, 16, 19] — a tabela conta 5 jogos e as fontes trazem 12
 - tabela publicada x jogos — Segunda fase / -: Caucaia tabela [5, 1, 0, 4, 4, 7] jogos [12, 2, 5, 5, 13, 15] — a tabela conta 5 jogos e as fontes trazem 12
 - tabela publicada x jogos — Segunda fase / -: Barbalha tabela [5, 1, 0, 4, 6, 12] jogos [12, 5, 2, 5, 17, 15] — a tabela conta 5 jogos e as fontes trazem 12
 - tabela publicada x jogos — Segunda fase / -: Pacajus tabela [6, 1, 0, 5, 5, 12] jogos [13, 2, 4, 7, 9, 18] — a tabela conta 6 jogos e as fontes trazem 13
@@ -1779,7 +1724,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Semifinal: Ceará 1-0 Ferroviário-CE (2020-07-19)
 - jogo só no ogol, incluído em Final: Ceará 1-2 Fortaleza (2020-10-01)
 - jogo só no ogol, incluído em Final: Fortaleza 1-0 Ceará (2020-10-22)
-- só na RSSSF (não achado no ogol): Atlético Cearense 0-1 Ceará (2020-03-08)
 
 ### 2021
 

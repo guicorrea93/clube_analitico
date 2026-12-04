@@ -7,7 +7,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1920,13,12,0,1,30,0,campeão Fortaleza (RSSSF: Fortaleza Esporte Clube; Wikipédia: Fortaleza); divergências explicadas no relatório
 1921,6,,1,0,17,0,campeão Fortaleza (RSSSF: Fortaleza Esporte Clube; Wikipédia: Fortaleza)
 1922,17,,1,0,82,0,campeão Ceará (RSSSF: Ceará Sporting Club; Wikipédia: Ceará)
-1923,28,,0,2,118,1,campeão Fortaleza (RSSSF: Fortaleza Esporte Clube; Wikipédia: Fortaleza); divergências explicadas no relatório
+1923,28,,1,1,115,1,campeão Fortaleza (RSSSF: Fortaleza Esporte Clube; Wikipédia: Fortaleza); divergências explicadas no relatório
 1924,0,,0,0,0,0,campeão ? (RSSSF: Fortaleza Esporte Clube; Wikipédia: Fortaleza)
 1925,0,,0,0,0,0,campeão ? (RSSSF: Ceará Sporting Club; Wikipédia: Ceará)
 1926,0,,0,0,0,0,campeão ? (RSSSF: Fortaleza Esporte Clube; Wikipédia: Fortaleza)
@@ -45,7 +45,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1958,90,,2,2,285,0,campeão Ceará (RSSSF: Ceará Sporting Club; Wikipédia: Ceará); divergências explicadas no relatório
 1959,88,,2,1,279,0,campeão Fortaleza (RSSSF: Fortaleza Esporte Clube; Wikipédia: Fortaleza); divergências explicadas no relatório
 1960,85,,3,1,240,0,campeão Fortaleza (RSSSF: Fortaleza Esporte Clube; Wikipédia: Fortaleza); divergências explicadas no relatório
-1961,91,87,3,0,267,0,campeão Ceará (RSSSF: Ceará Sporting Club; Wikipédia: Ceará)
+1961,90,87,3,0,266,0,campeão Ceará (RSSSF: Ceará Sporting Club; Wikipédia: Ceará)
 1962,88,,4,0,371,0,campeão Ceará (RSSSF: Ceará Sporting Club; Wikipédia: Ceará)
 1963,71,,4,0,237,0,campeão Ceará (RSSSF: Ceará Sporting Club; Wikipédia: Ceará)
 1964,85,,4,1,275,0,campeão Fortaleza (RSSSF: Fortaleza Esporte Clube; Wikipédia: Fortaleza); divergências explicadas no relatório
@@ -86,10 +86,10 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1999,167,,0,0,489,0,campeão Ceará (RSSSF: Ceará Sporting Club; Wikipédia: Ceará)
 2000,132,,3,1,340,0,campeão Fortaleza (RSSSF: Fortaleza Esporte Clube; Wikipédia: Fortaleza); divergências explicadas no relatório
 2001,102,102,2,3,317,0,campeão Fortaleza (RSSSF: Fortaleza Esporte Clube; Wikipédia: Fortaleza); divergências explicadas no relatório
-2002,152,151,0,6,492,476,campeão Ceará (RSSSF: Ceará Sporting Club; Wikipédia: Ceará); divergências explicadas no relatório
+2002,152,151,1,5,492,476,campeão Ceará (RSSSF: Ceará Sporting Club; Wikipédia: Ceará); divergências explicadas no relatório
 2003,96,95,2,1,300,7,campeão Fortaleza (RSSSF: Fortaleza Esporte Clube; Wikipédia: Fortaleza); divergências explicadas no relatório
 2004,102,102,2,1,312,285,campeão Fortaleza (RSSSF: Fortaleza Esporte Clube; Wikipédia: Fortaleza); divergências explicadas no relatório
-2005,102,102,2,1,303,268,campeão Fortaleza (RSSSF: Fortaleza Esporte Clube; Wikipédia: Fortaleza); divergências explicadas no relatório
+2005,102,102,3,0,303,268,campeão Fortaleza (RSSSF: Fortaleza Esporte Clube; Wikipédia: Fortaleza)
 2006,96,96,1,0,313,0,campeão Ceará (RSSSF: Ceará Sporting Club; Wikipédia: Ceará)
 2007,96,96,2,1,323,0,campeão Fortaleza (RSSSF: Fortaleza Esporte Clube; Wikipédia: Fortaleza); divergências explicadas no relatório
 2008,104,104,2,3,334,0,campeão Fortaleza (RSSSF: Fortaleza Esporte Clube; Wikipédia: Fortaleza); divergências explicadas no relatório
@@ -104,7 +104,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 2017,61,62,8,0,163,158,campeão Ceará (RSSSF: Ceará Sporting Club; Wikipédia: Ceará)
 2018,66,66,1,1,192,0,campeão Ceará (RSSSF: Ceará Sporting Club; Wikipédia: Ceará); divergências explicadas no relatório
 2019,62,62,5,0,146,144,campeão Fortaleza (RSSSF: Fortaleza Esporte Clube; Wikipédia: Fortaleza)
-2020,61,60,1,1,140,112,campeão Fortaleza (RSSSF: Fortaleza Esporte Clube; Wikipédia: Fortaleza); divergências explicadas no relatório
+2020,60,60,1,1,139,111,campeão Fortaleza (RSSSF: Fortaleza Esporte Clube; Wikipédia: Fortaleza); divergências explicadas no relatório
 2021,59,59,5,0,181,181,campeão Fortaleza (RSSSF: Fortaleza Esporte Clube; Wikipédia: Fortaleza)
 2022,65,66,0,0,152,140,campeão Fortaleza (RSSSF: Fortaleza Esporte Clube; Wikipédia: Fortaleza)
 2023,47,47,1,1,132,62,campeão Fortaleza (RSSSF: Fortaleza Esporte Clube; Wikipédia: Fortaleza); divergências explicadas no relatório

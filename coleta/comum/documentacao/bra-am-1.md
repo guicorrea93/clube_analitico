@@ -5,11 +5,11 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 110, de 1914 a 2026; sem nenhum jogo: 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1959, 1960, 1961, 1962.
-- **Jogos:** 3756; **gols:** 10597; **gols com autor:** 2787 (26%); **cartões:** 0.
+- **Jogos:** 3755; **gols:** 10594; **gols com autor:** 2784 (26%); **cartões:** 0.
 - **Clubes:** 47; **artilheiros:** 71 temporadas com artilheiro (86 linhas, com empates).
 - **Classificação final:** 67 temporadas; **rodada a rodada:** 25 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1373 linhas.
-- **No banco (`db/futebol.db`):** não.
+- **No banco (`db/futebol.db`):** sim (110 edições, 3756 jogos).
 - **Observação da competição:** 1ª divisão do Amazonas, de 1914 a 2026 (não houve campeonato de 1924 a 1926). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
 ## 2. Fontes e regras
@@ -22,8 +22,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 175 tabelas fecham com os jogos e 68 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1915, 1963, 1975, 1976, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1991, 1999, 2001, 2002, 2003, 2004, 2006, 2012, 2020.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 177 tabelas fecham com os jogos e 66 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1915, 1963, 1975, 1976, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1991, 1999, 2002, 2003, 2004, 2006, 2012, 2020.
 - Temporadas sem tabela para conferir: 1914, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1959, 1960, 1961, 1962, 2018, 2025.
 - Temporadas com menos jogos do que o ogol: 1976 (93 de 96), 1991 (30 de 31).
 
@@ -39,11 +39,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 537 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 706 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 431 | 100% | 0% | 50% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 598 | 100% | 73% | 84% | 0% | 0% | 0% | 36% | 0.0 |
+| 2000s | 597 | 100% | 73% | 84% | 0% | 0% | 0% | 36% | 0.0 |
 | 2010s | 679 | 100% | 99% | 76% | 0% | 0% | 0% | 81% | 0.0 |
 | 2020s | 362 | 100% | 91% | 50% | 17% | 0% | 0% | 42% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 3593; ogol: 163.
+**Fonte de cada jogo:** RSSSF Brasil: 3592; ogol: 163.
 
 ## 5. Formato ao longo do tempo
 

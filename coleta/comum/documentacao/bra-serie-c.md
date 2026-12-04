@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 39, de 1981 a 2026.
-- **Jogos:** 8705; **gols:** 21235; **gols com autor:** 6051 (28%); **cartões:** 0.
+- **Jogos:** 8705; **gols:** 21232; **gols com autor:** 6051 (28%); **cartões:** 0.
 - **Clubes:** 379; **artilheiros:** 34 temporadas com artilheiro (46 linhas, com empates).
 - **Classificação final:** 39 temporadas; **rodada a rodada:** 0 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2117 linhas.
@@ -20,8 +20,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 418 tabelas fecham com os jogos e 30 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1988, 1992, 1994, 1995, 1996, 1997, 1999, 2002, 2003, 2005, 2006, 2007, 2008, 2010, 2011.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 417 tabelas fecham com os jogos e 31 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1988, 1992, 1994, 1995, 1996, 1997, 1999, 2002, 2003, 2005, 2006, 2007, 2008, 2010, 2011, 2017.
 - Temporadas sem tabela para conferir: 2019, 2026.
 - Temporadas com menos jogos do que o ogol: nenhuma.
 
@@ -37,7 +37,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2010s | 1772 | 100% | 100% | 51% | 55% | 53% | 0% | 69% | 0.0 |
 | 2020s | 1492 | 100% | 100% | 68% | 43% | 43% | 0% | 69% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 7688; Bola n@ Área: 582; ogol: 435.
+**Fonte de cada jogo:** RSSSF Brasil: 7685; Bola n@ Área: 582; ogol: 438.
 
 ## 5. Formato ao longo do tempo
 

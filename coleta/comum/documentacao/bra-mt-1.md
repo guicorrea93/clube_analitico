@@ -5,9 +5,9 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 88, de 1936 a 2026; sem nenhum jogo: 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1975, 1981, 1982, 1989, 1992, 1993.
-- **Jogos:** 4024; **gols:** 11039; **gols com autor:** 2288 (21%); **cartões:** 0.
+- **Jogos:** 4022; **gols:** 10988; **gols com autor:** 2288 (21%); **cartões:** 0.
 - **Clubes:** 71; **artilheiros:** 67 temporadas com artilheiro (81 linhas, com empates).
-- **Classificação final:** 62 temporadas; **rodada a rodada:** 16 temporadas.
+- **Classificação final:** 62 temporadas; **rodada a rodada:** 13 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1331 linhas.
 - **No banco (`db/futebol.db`):** sim (88 edições, 4024 jogos).
 - **Observação da competição:** 1ª divisão de Mato Grosso, de 1936 a 2026 (não houve campeonato em 1939, 1940 e 1946). De 1936 a 1978 o estado ainda não estava dividido (os clubes de Campo Grande jogam aqui). 1944 não teve campeão. Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
@@ -22,8 +22,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 183 tabelas fecham com os jogos e 78 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1937, 1942, 1945, 1950, 1953, 1976, 1977, 1979, 1980, 1985, 1986, 1988, 1990, 1991, 1994, 1996, 1998, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2012.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 185 tabelas fecham com os jogos e 76 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1942, 1953, 1976, 1977, 1979, 1980, 1985, 1986, 1988, 1990, 1991, 1994, 1996, 1998, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2012, 2013, 2018, 2019.
 - Temporadas sem tabela para conferir: 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1975, 1981, 1982, 1989, 1992, 1993, 1999, 2024, 2025.
 - Temporadas com menos jogos do que o ogol: nenhuma.
 
@@ -36,14 +36,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1930s | 63 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 139 | 100% | 0% | 0% | 0% | 0% | 0% | 3% | 0.0 |
 | 1950s | 88 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 325 | 84% | 0% | 0% | 0% | 0% | 0% | 16% | 0.0 |
-| 1980s | 474 | 93% | 0% | 6% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 752 | 64% | 0% | 27% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 324 | 100% | 0% | 0% | 0% | 0% | 0% | 16% | 0.0 |
+| 1980s | 474 | 99% | 0% | 6% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 752 | 80% | 0% | 27% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1080 | 100% | 5% | 71% | 0% | 0% | 0% | 19% | 0.0 |
-| 2010s | 714 | 100% | 94% | 86% | 0% | 0% | 0% | 47% | 0.0 |
+| 2010s | 713 | 100% | 94% | 86% | 0% | 0% | 0% | 47% | 0.0 |
 | 2020s | 389 | 100% | 99% | 58% | 0% | 0% | 0% | 68% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 3905; ogol: 119.
+**Fonte de cada jogo:** RSSSF Brasil: 3903; ogol: 119.
 
 ## 5. Formato ao longo do tempo
 
@@ -141,7 +141,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2016 a 2017: 2 grupos + mata-mata
 - 2018 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Primeira fase (40); Final (37); Semifinal (28); Segunda fase (23); Fase única (15); Quartas de final (10); Fase final (7); 1º Turno (7); 2º Turno (7); 2º Turno - Final (5); Terceira fase (4); 1º Turno - Segunda fase (3); 1º Turno - Final (3); 2º Turno - Segunda fase (3); Desempate da vaga (2); Primeira fase - Final (2); Mata-mata (2); Repescagem (2); Segunda fase - Final (1); 2º Turno - Quartas de final (1); 2º Turno - Semifinal (1); 3º Turno (1); 3º Turno - Final (1); Disputa do 3º lugar (1).
+**Fases que aparecem** (número de temporadas): Primeira fase (39); Final (37); Semifinal (28); Segunda fase (23); Fase única (16); Quartas de final (10); Fase final (7); 1º Turno (7); 2º Turno (7); 2º Turno - Final (5); Terceira fase (4); 1º Turno - Segunda fase (3); 1º Turno - Final (3); 2º Turno - Segunda fase (3); Desempate da vaga (2); Primeira fase - Final (2); Mata-mata (2); Repescagem (2); Segunda fase - Final (1); 2º Turno - Quartas de final (1); 2º Turno - Semifinal (1); 3º Turno (1); 3º Turno - Final (1); Disputa do 3º lugar (1).
 
 **Observações das edições:**
 
@@ -206,7 +206,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 29 no total; quem mais teve: Sinop (4), Sorriso EC (3), Cacerense (3), Dom Bosco-MT (2), Rondonópolis (2), Mato Grosso EC (2), EC Primavera-MT (2), Nova Ubiratã (1).
+**Rebaixamentos:** 27 no total; quem mais teve: Sinop (4), Cacerense (3), Sorriso EC (2), Dom Bosco-MT (2), Mato Grosso EC (2), EC Primavera-MT (2), Nova Ubiratã (1), Nova Xavantina (1).
 
 **Punições em pontos:**
 

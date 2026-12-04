@@ -110,85 +110,82 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0030,Nacional-AM,Ney Bala,,,normal,RSSSF
 2001-0031,Princesa,Alan,,,normal,RSSSF
 2001-0031,Sul América,Alcimar,,,normal,RSSSF
-2001-0033,América-AM,Bolei,,,normal,RSSSF
-2001-0033,Sul América,Marivaldo,,,normal,RSSSF
-2001-0033,Sul América,Marivaldo,,,normal,RSSSF
-2001-0034,São Raimundo,Delmo,,,normal,RSSSF
-2001-0034,Rio Negro-AM,Donizete/OG,,,normal,RSSSF
-2001-0034,Rio Negro-AM,Lopes,,,normal,RSSSF
-2001-0035,Fast-AM,Nélson,,,normal,RSSSF
-2001-0035,Fast-AM,Pissuí,,,normal,RSSSF
-2001-0035,Princesa,Betinho,,,normal,RSSSF
-2001-0035,Princesa,Lúcio,,,normal,RSSSF
+2001-0033,São Raimundo,Delmo,,,normal,RSSSF
+2001-0033,Rio Negro-AM,Donizete/OG,,,normal,RSSSF
+2001-0033,Rio Negro-AM,Lopes,,,normal,RSSSF
+2001-0034,Fast-AM,Nélson,,,normal,RSSSF
+2001-0034,Fast-AM,Pissuí,,,normal,RSSSF
+2001-0034,Princesa,Betinho,,,normal,RSSSF
+2001-0034,Princesa,Lúcio,,,normal,RSSSF
+2001-0036,Nacional-AM,Aílton,,,normal,RSSSF
+2001-0036,Nacional-AM,Ney Bala,,,normal,RSSSF
+2001-0036,São Raimundo,Delmo,,,normal,RSSSF
+2001-0037,Nacional-AM,Júnior Benfica,,,normal,RSSSF
+2001-0037,Nacional-AM,Alex Fonseca,,,normal,RSSSF
 2001-0037,Nacional-AM,Aílton,,,normal,RSSSF
-2001-0037,Nacional-AM,Ney Bala,,,normal,RSSSF
-2001-0037,São Raimundo,Delmo,,,normal,RSSSF
-2001-0038,Nacional-AM,Júnior Benfica,,,normal,RSSSF
-2001-0038,Nacional-AM,Alex Fonseca,,,normal,RSSSF
-2001-0038,Nacional-AM,Aílton,,,normal,RSSSF
-2001-0038,América-AM,Alan Guimarães,,,normal,RSSSF
-2001-0039,Rio Negro-AM,Lopes,,,normal,RSSSF
-2001-0039,Cliper,Maurício,,,normal,RSSSF
-2001-0039,Cliper,Doriva,,,normal,RSSSF
-2001-0040,Princesa,Zé Eduardo,,,normal,RSSSF
-2001-0041,Nacional-AM,Marcos Luiz,,,normal,RSSSF
-2001-0041,Nacional-AM,Sabino,,,normal,RSSSF
-2001-0041,Nacional-AM,Ricardo Oliveira,,,normal,RSSSF
-2001-0041,Cliper,Adriano,,,normal,RSSSF
-2001-0042,Rio Negro-AM,Ieiê,,,normal,RSSSF
-2001-0042,Rio Negro-AM,Lopes,,,normal,RSSSF
-2001-0042,Rio Negro-AM,Ernandes,,,normal,RSSSF
-2001-0042,América-AM,Matias,,,normal,RSSSF
-2001-0043,Princesa,Nélson,,,normal,RSSSF
-2001-0043,Princesa,Alcimar,,,normal,RSSSF
-2001-0043,São Raimundo,Delmo,,,normal,RSSSF
-2001-0043,São Raimundo,Éwerton,,,normal,RSSSF
-2001-0044,Fast-AM,Marco Antônio,,,normal,RSSSF
-2001-0044,Fast-AM,Genival,,,normal,RSSSF
-2001-0044,Nacional-AM,Alex Fonseca,,,normal,RSSSF
-2001-0044,Nacional-AM,Alex Fonseca,,,normal,RSSSF
-2001-0044,Nacional-AM,Genival/OG,,,normal,RSSSF
-2001-0044,Nacional-AM,Ney Bala,,,normal,RSSSF
-2001-0044,Nacional-AM,Aílton,,,normal,RSSSF
-2001-0046,Princesa,Zé Eduardo,,,normal,RSSSF
-2001-0046,América-AM,Pedro,,,normal,RSSSF
-2001-0047,Rio Negro-AM,Ieiê,,,normal,RSSSF
-2001-0048,Cliper,Jean Carlos,,,normal,RSSSF
-2001-0048,Cliper,Maurício,,,normal,RSSSF
-2001-0048,América-AM,Marinho,,,normal,RSSSF
-2001-0049,Nacional-AM,Ney Bala,,,normal,RSSSF
-2001-0049,Nacional-AM,Aílton,,,normal,RSSSF
-2001-0049,Princesa,Píçuí,,,normal,RSSSF
-2001-0049,Princesa,Píçuí,,,normal,RSSSF
-2001-0050,Cliper,Eduardo,,,normal,RSSSF
-2001-0051,São Raimundo,Aílton,,,normal,RSSSF
-2001-0051,São Raimundo,Aílton,,,normal,RSSSF
-2001-0051,Nacional-AM,Marcelo Cabeção,,,normal,RSSSF
-2001-0051,Nacional-AM,Delmo,,,normal,RSSSF
-2001-0053,São Raimundo,Delmo,,,normal,RSSSF
-2001-0053,São Raimundo,Delmo,,,normal,RSSSF
-2001-0053,São Raimundo,Paulinho,,,normal,RSSSF
-2001-0053,São Raimundo,Paulinho,,,normal,RSSSF
-2001-0053,São Raimundo,Carlos Alberto,,,normal,RSSSF
-2001-0053,São Raimundo,Carlos Alberto,,,normal,RSSSF
-2001-0054,Rio Negro-AM,Zé Marco,,,normal,RSSSF
-2001-0054,Rio Negro-AM,Ernandes,,,normal,RSSSF
-2001-0055,Fast-AM,Betinho,,,normal,RSSSF
-2001-0056,São Raimundo,Marcelo Cabeção,,,normal,RSSSF
-2001-0056,São Raimundo,Marcelo Cabeção,,,normal,RSSSF
-2001-0056,São Raimundo,Guara,,,normal,RSSSF
-2001-0056,São Raimundo,Márcio,,,normal,RSSSF
-2001-0057,São Raimundo,Sidney,,,normal,RSSSF
-2001-0057,São Raimundo,Carlos Alberto,,,normal,RSSSF
-2001-0057,São Raimundo,Carlos Alberto,,,normal,RSSSF
-2001-0058,Nacional-AM,Aílton,,,normal,RSSSF
+2001-0037,América-AM,Alan Guimarães,,,normal,RSSSF
+2001-0038,Rio Negro-AM,Lopes,,,normal,RSSSF
+2001-0038,Cliper,Maurício,,,normal,RSSSF
+2001-0038,Cliper,Doriva,,,normal,RSSSF
+2001-0039,Princesa,Zé Eduardo,,,normal,RSSSF
+2001-0040,Nacional-AM,Marcos Luiz,,,normal,RSSSF
+2001-0040,Nacional-AM,Sabino,,,normal,RSSSF
+2001-0040,Nacional-AM,Ricardo Oliveira,,,normal,RSSSF
+2001-0040,Cliper,Adriano,,,normal,RSSSF
+2001-0041,Rio Negro-AM,Ieiê,,,normal,RSSSF
+2001-0041,Rio Negro-AM,Lopes,,,normal,RSSSF
+2001-0041,Rio Negro-AM,Ernandes,,,normal,RSSSF
+2001-0041,América-AM,Matias,,,normal,RSSSF
+2001-0042,Princesa,Nélson,,,normal,RSSSF
+2001-0042,Princesa,Alcimar,,,normal,RSSSF
+2001-0042,São Raimundo,Delmo,,,normal,RSSSF
+2001-0042,São Raimundo,Éwerton,,,normal,RSSSF
+2001-0043,Fast-AM,Marco Antônio,,,normal,RSSSF
+2001-0043,Fast-AM,Genival,,,normal,RSSSF
+2001-0043,Nacional-AM,Alex Fonseca,,,normal,RSSSF
+2001-0043,Nacional-AM,Alex Fonseca,,,normal,RSSSF
+2001-0043,Nacional-AM,Genival/OG,,,normal,RSSSF
+2001-0043,Nacional-AM,Ney Bala,,,normal,RSSSF
+2001-0043,Nacional-AM,Aílton,,,normal,RSSSF
+2001-0045,Princesa,Zé Eduardo,,,normal,RSSSF
+2001-0045,América-AM,Pedro,,,normal,RSSSF
+2001-0046,Rio Negro-AM,Ieiê,,,normal,RSSSF
+2001-0047,Cliper,Jean Carlos,,,normal,RSSSF
+2001-0047,Cliper,Maurício,,,normal,RSSSF
+2001-0047,América-AM,Marinho,,,normal,RSSSF
+2001-0048,Nacional-AM,Ney Bala,,,normal,RSSSF
+2001-0048,Nacional-AM,Aílton,,,normal,RSSSF
+2001-0048,Princesa,Píçuí,,,normal,RSSSF
+2001-0048,Princesa,Píçuí,,,normal,RSSSF
+2001-0049,Cliper,Eduardo,,,normal,RSSSF
+2001-0050,São Raimundo,Aílton,,,normal,RSSSF
+2001-0050,São Raimundo,Aílton,,,normal,RSSSF
+2001-0050,Nacional-AM,Marcelo Cabeção,,,normal,RSSSF
+2001-0050,Nacional-AM,Delmo,,,normal,RSSSF
+2001-0052,São Raimundo,Delmo,,,normal,RSSSF
+2001-0052,São Raimundo,Delmo,,,normal,RSSSF
+2001-0052,São Raimundo,Paulinho,,,normal,RSSSF
+2001-0052,São Raimundo,Paulinho,,,normal,RSSSF
+2001-0052,São Raimundo,Carlos Alberto,,,normal,RSSSF
+2001-0052,São Raimundo,Carlos Alberto,,,normal,RSSSF
+2001-0053,Rio Negro-AM,Zé Marco,,,normal,RSSSF
+2001-0053,Rio Negro-AM,Ernandes,,,normal,RSSSF
+2001-0054,Fast-AM,Betinho,,,normal,RSSSF
+2001-0055,São Raimundo,Marcelo Cabeção,,,normal,RSSSF
+2001-0055,São Raimundo,Marcelo Cabeção,,,normal,RSSSF
+2001-0055,São Raimundo,Guara,,,normal,RSSSF
+2001-0055,São Raimundo,Márcio,,,normal,RSSSF
+2001-0056,São Raimundo,Sidney,,,normal,RSSSF
+2001-0056,São Raimundo,Carlos Alberto,,,normal,RSSSF
+2001-0056,São Raimundo,Carlos Alberto,,,normal,RSSSF
+2001-0057,Nacional-AM,Aílton,,,normal,RSSSF
+2001-0059,Rio Negro-AM,Ernandes,,,normal,RSSSF
+2001-0059,Rio Negro-AM,Rogério,,,normal,RSSSF
+2001-0059,São Raimundo,Sidney,,,normal,RSSSF
+2001-0059,São Raimundo,Delmo,,,normal,RSSSF
+2001-0060,Nacional-AM,Aílton,,,normal,RSSSF
 2001-0060,Rio Negro-AM,Ernandes,,,normal,RSSSF
-2001-0060,Rio Negro-AM,Rogério,,,normal,RSSSF
-2001-0060,São Raimundo,Sidney,,,normal,RSSSF
-2001-0060,São Raimundo,Delmo,,,normal,RSSSF
-2001-0061,Nacional-AM,Aílton,,,normal,RSSSF
-2001-0061,Rio Negro-AM,Ernandes,,,normal,RSSSF
-2001-0061,Rio Negro-AM,Ernandes,,,normal,RSSSF
+2001-0060,Rio Negro-AM,Ernandes,,,normal,RSSSF
 2004-0004,Grêmio Coariense,Zé Eduardo,11,,normal,RSSSF
 2004-0004,Grêmio Coariense,Canhoto,90,,normal,RSSSF
 2004-0004,Nacional-AM,Donizete,42,,normal,RSSSF

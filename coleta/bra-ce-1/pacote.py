@@ -11,8 +11,8 @@ from collections import Counter, defaultdict
 
 import clubes_ce1
 from edicoes import NAO_OFICIAIS, NOME_OFICIAL, NOME_PADRAO, PACOTE, PASTA_DADOS, RAIZ, RELATORIO, SLUG
-from importar import (CAMPEOES_DIVIDIDOS, OBS_EDICAO, ORDEM, PODIO_SEM_JOGOS, SEM_VICE, codigo_podio, fonte_rsssf, nome,
-                      pontos_vitoria)
+from importar import (CAMPEOES_DIVIDIDOS, OBS_EDICAO, ORDEM, PODIO_SEM_JOGOS, SEM_VICE, VICES_MANUAIS, codigo_podio,
+                      fonte_rsssf, nome, pontos_vitoria)
 from observacao import obs_pt
 from rsssf_ce1 import rsssf
 
@@ -124,10 +124,20 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
         rebaixados = rebaixados_rsssf(e)   # marcas "Relegated" das tabelas da RSSSF
         ib = infobox(ano)
         subiram: set = set()   # 1ª divisão: acesso é de quem vem da A2 (fica para o pacote bra-sp-2)
+        # co-campeões (D-07) também "campeao"; "vice" só para o vice (o 1º depois do campeão e dos co-campeões na
+        # classificacao do importar, que já põe o de VICES_MANUAIS ali), não para quem está em 2º (BRASC1-001, BRACE1-007)
+        divididos = set(CAMPEOES_DIVIDIDOS.get(str(ano), []))
+        vice_id = next((f["clube"] for f in final if f["clube"] != campeao and nome(f["clube"]) not in divididos), None)
+        manual = VICES_MANUAIS.get(str(ano))
+        if manual:   # o vice dado à mão (a classificacao do importar já o pôs ali); fora dos jogos, ninguém
+            vice_id = next((f["clube"] for f in final if nome(f["clube"]) == manual[0]), None)
+        if not campeao or str(ano) in SEM_VICE:
+            vice_id = None
         for f in final:
             c = f["clube"]
-            sit = "campeao" if c == campeao else "acesso" if nome(c) in subiram else "rebaixado" if c in rebaixados else ""
-            if f["pos"] == 2 and sit == "" and len(final) > 1 and campeao:
+            sit = ("campeao" if c == campeao or (campeao and nome(c) in divididos) else "acesso" if nome(c) in subiram
+                   else "rebaixado" if c in rebaixados else "")
+            if c == vice_id and sit == "":
                 sit = "vice"
             linhas_cf.append([str(ano), f["pos"], nome(c), f["j"], f["v"], f["e"], f["d"], f["gp"], f["gc"], f["pts"], f["ajuste"] or 0, sit,
                               f["fonte"], "punição de pontos (Wikipédia)" if f["ajuste"] else ""])
@@ -160,6 +170,8 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
             vice = next((nome(f["clube"]) for f in final if nome(f["clube"]) not in CAMPEOES_DIVIDIDOS[str(ano)]), "")
         if str(ano) in SEM_VICE:
             vice = ""
+        if str(ano) in VICES_MANUAIS and str(ano) not in SEM_VICE:   # vice dado à mão (revisão de 03/12: BRAPR1-001)
+            vice = VICES_MANUAIS[str(ano)][0]
         fontes = " + ".join(x for x, ok in (("RSSSF Brasil", bool(e["rs"])), ("ogol", bool(e["og"])),
                                                ("ESPN", any("espn:" in p.fonte_id for p in ps)), ("Wikipédia", bool(e["ajustes"]))) if ok)
         obs = list(OBS_EDICAO.get(str(ano), []))
@@ -285,7 +297,7 @@ def rebaixados_rsssf(e: dict) -> set[str]:
     saida = set()
     for tb, linhas, nome_id in e["tabs"]:
         for r in tb.linhas:
-            if re.search(r"relegat|rebaixad", r.get("obs", ""), re.I):
+            if re.search(r"relegated|rebaixad", r.get("obs", ""), re.I):   # não "Relegation Stage" (BRACE1-002)
                 if r["nome"] in nome_id:
                     saida.add(nome_id[r["nome"]])
     return saida

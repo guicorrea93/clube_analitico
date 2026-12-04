@@ -206,7 +206,7 @@ MESES_EN = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct"
 
 def _data_pontos(t: str) -> str:
     """"13.03.1938" (ou "16.04.1939 Guarany 1-4 Operário") no começo da linha -> "[Mar 13, 1938]", que o leitor entende."""
-    return re.sub(r"(?m)^[ \t]*(\d{2})\.(\d{2})\.(\d{4})[ \t]*",
+    return re.sub(r"(?m)^[ \t]*(\d{1,2})\.[ \t]*(\d{1,2})\.(\d{4})[ \t]*",   # " 3. 9.1978" (BRMT1-002)
                   lambda m: f"[{MESES_EN[int(m[2]) - 1]} {int(m[1])}, {m[3]}] " if 1 <= int(m[2]) <= 12 else m[0], t)
 
 
@@ -397,7 +397,7 @@ DESEMPATE_SERIE = re.compile(r"(?i)^(primeiro |segundo |first |second )?(jogo[- 
 
 # torneios à parte que a página traz junto: ficam fora (o importador tira os mesmos jogos do ogol)
 # a "Final do Interior" (2015 e 2016) é um título à parte, como o Troféu do Interior do Gaúcho: os jogos ficam fora
-ANOS_A_PARTE: set[int] = {2015, 2016}
+ANOS_A_PARTE: set[int] = {2014, 2015, 2016}   # 2014: BRAPR1-008
 A_PARTE = re.compile(r"(?i)^.*(final do interior|countryside final)")
 
 

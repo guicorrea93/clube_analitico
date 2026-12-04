@@ -287,9 +287,9 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1996,2º Turno,3,Volta Redonda,12,0,3,0,0,3,0,4,meio
 1996,2º Turno,4,Botafogo,1,10,4,3,1,0,11,1,titulo
 1996,2º Turno,4,Flamengo,2,10,4,3,1,0,10,2,meio
-1996,2º Turno,4,Fluminense,3,10,4,3,1,0,10,4,meio
-1996,2º Turno,4,Vasco,4,9,4,3,0,1,8,1,meio
-1996,2º Turno,4,Madureira,5,8,4,2,2,0,5,3,meio
+1996,2º Turno,4,Vasco,3,9,4,3,0,1,8,1,meio
+1996,2º Turno,4,Fluminense,4,9,3,3,0,0,9,3,meio
+1996,2º Turno,4,Madureira,5,7,3,2,1,0,4,2,meio
 1996,2º Turno,4,Americano-RJ,6,4,4,1,1,2,2,5,meio
 1996,2º Turno,4,Volta Redonda,7,3,4,1,0,3,2,4,meio
 1996,2º Turno,4,Barreira,8,3,4,1,0,3,4,9,meio
@@ -297,11 +297,11 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1996,2º Turno,4,América-RJ,10,3,4,1,0,3,2,12,meio
 1996,2º Turno,4,Bangu,11,2,4,0,2,2,3,7,meio
 1996,2º Turno,4,Itaperuna,12,2,4,0,2,2,2,6,meio
-1996,2º Turno,5,Fluminense,1,13,5,4,1,0,15,4,titulo
-1996,2º Turno,5,Flamengo,2,13,5,4,1,0,14,3,meio
+1996,2º Turno,5,Flamengo,1,13,5,4,1,0,14,3,titulo
+1996,2º Turno,5,Fluminense,2,12,4,4,0,0,14,3,meio
 1996,2º Turno,5,Vasco,3,12,5,4,0,1,9,1,meio
 1996,2º Turno,5,Botafogo,4,11,5,3,2,0,13,3,meio
-1996,2º Turno,5,Madureira,5,9,5,2,3,0,5,3,meio
+1996,2º Turno,5,Madureira,5,8,4,2,2,0,4,2,meio
 1996,2º Turno,5,Volta Redonda,6,4,5,1,1,3,3,5,meio
 1996,2º Turno,5,Barreira,7,4,5,1,1,3,6,11,meio
 1996,2º Turno,5,Americano-RJ,8,4,5,1,1,3,2,10,meio
@@ -310,10 +310,10 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1996,2º Turno,5,Bangu,11,3,5,0,3,2,4,8,meio
 1996,2º Turno,5,Itaperuna,12,2,5,0,2,3,2,7,meio
 1996,2º Turno,6,Vasco,1,15,6,5,0,1,14,2,titulo
-1996,2º Turno,6,Flamengo,2,14,6,4,2,0,16,5,meio
-1996,2º Turno,6,Fluminense,3,14,6,4,2,0,15,4,meio
-1996,2º Turno,6,Botafogo,4,12,6,3,3,0,15,5,meio
-1996,2º Turno,6,Madureira,5,9,6,2,3,1,6,8,meio
+1996,2º Turno,6,Flamengo,2,13,5,4,1,0,14,3,meio
+1996,2º Turno,6,Fluminense,3,13,5,4,1,0,14,3,meio
+1996,2º Turno,6,Botafogo,4,11,5,3,2,0,13,3,meio
+1996,2º Turno,6,Madureira,5,8,5,2,2,1,5,7,meio
 1996,2º Turno,6,Barreira,6,7,6,2,1,3,8,12,meio
 1996,2º Turno,6,Americano-RJ,7,7,6,2,1,3,3,10,meio
 1996,2º Turno,6,Olaria,8,6,6,2,0,4,7,13,meio
@@ -322,22 +322,22 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1996,2º Turno,6,Bangu,11,4,6,0,4,2,4,8,meio
 1996,2º Turno,6,Itaperuna,12,2,6,0,2,4,2,8,meio
 1996,2º Turno,7,Vasco,1,18,7,6,0,1,16,2,titulo
-1996,2º Turno,7,Flamengo,2,17,7,5,2,0,21,6,meio
-1996,2º Turno,7,Fluminense,3,14,7,4,2,1,15,6,meio
-1996,2º Turno,7,Botafogo,4,13,7,3,4,0,15,5,meio
+1996,2º Turno,7,Flamengo,2,16,6,5,1,0,19,4,meio
+1996,2º Turno,7,Fluminense,3,13,6,4,1,1,14,5,meio
+1996,2º Turno,7,Botafogo,4,12,6,3,3,0,13,3,meio
 1996,2º Turno,7,Olaria,5,9,7,3,0,4,9,14,meio
-1996,2º Turno,7,Madureira,6,9,7,2,3,2,7,13,meio
+1996,2º Turno,7,Madureira,6,8,6,2,2,2,6,12,meio
 1996,2º Turno,7,Americano-RJ,7,8,7,2,2,3,4,11,meio
 1996,2º Turno,7,Barreira,8,7,7,2,1,4,9,14,meio
 1996,2º Turno,7,Volta Redonda,9,5,7,1,2,4,4,7,meio
 1996,2º Turno,7,América-RJ,10,5,7,1,2,4,3,15,meio
 1996,2º Turno,7,Bangu,11,5,7,0,5,2,5,9,meio
 1996,2º Turno,7,Itaperuna,12,3,7,0,3,4,3,9,meio
-1996,2º Turno,8,Flamengo,1,20,8,6,2,0,22,6,titulo
+1996,2º Turno,8,Flamengo,1,19,7,6,1,0,20,4,titulo
 1996,2º Turno,8,Vasco,2,19,8,6,1,1,16,2,meio
-1996,2º Turno,8,Fluminense,3,14,8,4,2,2,15,7,meio
-1996,2º Turno,8,Botafogo,4,14,8,3,5,0,17,7,meio
-1996,2º Turno,8,Madureira,5,12,8,3,3,2,9,14,meio
+1996,2º Turno,8,Fluminense,3,13,7,4,1,2,14,6,meio
+1996,2º Turno,8,Botafogo,4,13,7,3,4,0,15,5,meio
+1996,2º Turno,8,Madureira,5,11,7,3,2,2,8,13,meio
 1996,2º Turno,8,Olaria,6,10,8,3,1,4,11,16,meio
 1996,2º Turno,8,Americano-RJ,7,9,8,2,3,3,5,12,meio
 1996,2º Turno,8,Barreira,8,7,8,2,1,5,9,18,meio
@@ -345,11 +345,11 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1996,2º Turno,8,América-RJ,10,6,8,1,3,4,4,16,meio
 1996,2º Turno,8,Bangu,11,6,8,0,6,2,5,9,meio
 1996,2º Turno,8,Volta Redonda,12,5,8,1,2,5,5,9,meio
-1996,2º Turno,9,Flamengo,1,23,9,7,2,0,23,6,titulo
+1996,2º Turno,9,Flamengo,1,22,8,7,1,0,21,4,titulo
 1996,2º Turno,9,Vasco,2,22,9,7,1,1,17,2,meio
-1996,2º Turno,9,Fluminense,3,17,9,5,2,2,16,7,meio
-1996,2º Turno,9,Botafogo,4,17,9,4,5,0,18,7,meio
-1996,2º Turno,9,Madureira,5,12,9,3,3,3,9,15,meio
+1996,2º Turno,9,Fluminense,3,16,8,5,1,2,15,6,meio
+1996,2º Turno,9,Botafogo,4,16,8,4,4,0,16,5,meio
+1996,2º Turno,9,Madureira,5,11,8,3,2,3,8,14,meio
 1996,2º Turno,9,Olaria,6,10,9,3,1,5,11,17,meio
 1996,2º Turno,9,Itaperuna,7,9,9,2,3,4,9,9,meio
 1996,2º Turno,9,Americano-RJ,8,9,9,2,3,4,5,13,meio
@@ -357,24 +357,24 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1996,2º Turno,9,Barreira,10,7,9,2,1,6,9,19,meio
 1996,2º Turno,9,América-RJ,11,6,9,1,3,5,4,17,meio
 1996,2º Turno,9,Volta Redonda,12,5,9,1,2,6,5,11,meio
-1996,2º Turno,10,Flamengo,1,26,10,8,2,0,27,7,titulo
+1996,2º Turno,10,Flamengo,1,25,9,8,1,0,25,5,titulo
 1996,2º Turno,10,Vasco,2,23,10,7,2,1,17,2,meio
-1996,2º Turno,10,Botafogo,3,20,10,5,5,0,21,8,meio
-1996,2º Turno,10,Fluminense,4,17,10,5,2,3,17,10,meio
+1996,2º Turno,10,Botafogo,3,19,9,5,4,0,19,6,meio
+1996,2º Turno,10,Fluminense,4,16,9,5,1,3,16,9,meio
 1996,2º Turno,10,Olaria,5,13,10,4,1,5,16,21,meio
-1996,2º Turno,10,Madureira,6,13,10,3,4,3,9,15,meio
+1996,2º Turno,10,Madureira,6,12,9,3,3,3,8,14,meio
 1996,2º Turno,10,Bangu,7,10,10,1,7,2,6,9,meio
 1996,2º Turno,10,Itaperuna,8,9,10,2,3,5,13,14,meio
 1996,2º Turno,10,Americano-RJ,9,9,10,2,3,5,5,15,meio
 1996,2º Turno,10,Volta Redonda,10,8,10,2,2,6,7,11,meio
 1996,2º Turno,10,Barreira,11,8,10,2,2,6,9,19,meio
 1996,2º Turno,10,América-RJ,12,6,10,1,3,6,5,21,meio
-1996,2º Turno,11,Flamengo,1,27,11,8,3,0,27,7,titulo
+1996,2º Turno,11,Flamengo,1,26,10,8,2,0,25,5,titulo
 1996,2º Turno,11,Vasco,2,24,11,7,3,1,17,2,meio
-1996,2º Turno,11,Botafogo,3,23,11,6,5,0,25,8,meio
-1996,2º Turno,11,Fluminense,4,17,11,5,2,4,17,11,meio
+1996,2º Turno,11,Botafogo,3,22,10,6,4,0,23,6,meio
+1996,2º Turno,11,Fluminense,4,16,10,5,1,4,16,10,meio
 1996,2º Turno,11,Olaria,5,16,11,5,1,5,17,21,meio
-1996,2º Turno,11,Madureira,6,13,11,3,4,4,9,16,meio
+1996,2º Turno,11,Madureira,6,12,10,3,3,4,8,15,meio
 1996,2º Turno,11,Volta Redonda,7,11,11,3,2,6,8,11,meio
 1996,2º Turno,11,Americano-RJ,8,10,11,2,4,5,7,17,meio
 1996,2º Turno,11,Bangu,9,10,11,1,7,3,6,13,meio
@@ -752,23 +752,23 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2000,1º Turno,8,Botafogo,3,16,7,5,1,1,13,6,meio
 2000,1º Turno,8,Americano-RJ,4,11,7,3,2,2,13,16,meio
 2000,1º Turno,8,Olaria,5,9,7,3,0,4,9,13,meio
-2000,1º Turno,8,América-RJ,6,9,7,2,3,2,7,9,meio
-2000,1º Turno,8,Fluminense,7,8,7,2,2,3,8,8,meio
+2000,1º Turno,8,Fluminense,6,8,7,2,2,3,8,8,meio
+2000,1º Turno,8,América-RJ,7,8,6,2,2,2,6,8,meio
 2000,1º Turno,8,Bangu,8,8,7,2,2,3,5,9,meio
 2000,1º Turno,8,Volta Redonda,9,5,7,1,2,4,4,9,meio
 2000,1º Turno,8,Cabofriense,10,4,7,0,4,3,3,9,meio
-2000,1º Turno,8,Madureira,11,4,7,0,4,3,5,12,meio
-2000,1º Turno,8,Friburguense,12,4,7,0,4,3,4,13,meio
+2000,1º Turno,8,Friburguense,11,4,7,0,4,3,4,13,meio
+2000,1º Turno,8,Madureira,12,3,6,0,3,3,4,11,meio
 2000,1º Turno,9,Vasco,1,22,8,7,1,0,21,3,meio
 2000,1º Turno,9,Flamengo,2,19,8,6,1,1,22,4,meio
 2000,1º Turno,9,Botafogo,3,19,8,6,1,1,17,8,meio
 2000,1º Turno,9,Americano-RJ,4,14,8,4,2,2,15,17,meio
 2000,1º Turno,9,Olaria,5,9,8,3,0,5,10,17,meio
-2000,1º Turno,9,América-RJ,6,9,8,2,3,3,8,12,meio
-2000,1º Turno,9,Fluminense,7,8,8,2,2,4,9,10,meio
+2000,1º Turno,9,Fluminense,6,8,8,2,2,4,9,10,meio
+2000,1º Turno,9,América-RJ,7,8,7,2,2,3,7,11,meio
 2000,1º Turno,9,Bangu,8,8,8,2,2,4,6,11,meio
-2000,1º Turno,9,Madureira,9,7,8,1,4,3,9,13,meio
-2000,1º Turno,9,Friburguense,10,7,8,1,4,3,7,13,meio
+2000,1º Turno,9,Friburguense,9,7,8,1,4,3,7,13,meio
+2000,1º Turno,9,Madureira,10,6,7,1,3,3,8,12,meio
 2000,1º Turno,9,Volta Redonda,11,5,8,1,2,5,6,13,meio
 2000,1º Turno,9,Cabofriense,12,4,8,0,4,4,3,12,meio
 2000,1º Turno,10,Vasco,1,25,9,8,1,0,26,3,meio
@@ -776,10 +776,10 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2000,1º Turno,10,Botafogo,3,20,9,6,2,1,18,9,meio
 2000,1º Turno,10,Americano-RJ,4,14,9,4,2,3,15,19,meio
 2000,1º Turno,10,Olaria,5,10,9,3,1,5,11,18,meio
-2000,1º Turno,10,Madureira,6,10,9,2,4,3,11,14,meio
-2000,1º Turno,10,América-RJ,7,10,9,2,4,3,9,13,meio
-2000,1º Turno,10,Friburguense,8,10,9,2,4,3,9,13,meio
-2000,1º Turno,10,Fluminense,9,9,9,2,3,4,10,11,meio
+2000,1º Turno,10,Friburguense,6,10,9,2,4,3,9,13,meio
+2000,1º Turno,10,Fluminense,7,9,9,2,3,4,10,11,meio
+2000,1º Turno,10,Madureira,8,9,8,2,3,3,10,13,meio
+2000,1º Turno,10,América-RJ,9,9,8,2,3,3,8,12,meio
 2000,1º Turno,10,Bangu,10,8,9,2,2,5,7,17,meio
 2000,1º Turno,10,Volta Redonda,11,5,9,1,2,6,7,15,meio
 2000,1º Turno,10,Cabofriense,12,4,9,0,4,5,3,17,meio
@@ -788,11 +788,11 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2000,1º Turno,11,Flamengo,3,22,10,7,1,2,29,10,meio
 2000,1º Turno,11,Americano-RJ,4,15,10,4,3,3,17,21,meio
 2000,1º Turno,11,Olaria,5,13,10,4,1,5,14,19,meio
-2000,1º Turno,11,Madureira,6,13,10,3,4,3,13,15,meio
-2000,1º Turno,11,América-RJ,7,11,10,2,5,3,11,15,meio
-2000,1º Turno,11,Friburguense,8,11,10,2,5,3,9,13,meio
-2000,1º Turno,11,Fluminense,9,10,10,2,4,4,10,11,meio
-2000,1º Turno,11,Bangu,10,8,10,2,2,6,8,19,meio
+2000,1º Turno,11,Friburguense,6,11,10,2,5,3,9,13,meio
+2000,1º Turno,11,Fluminense,7,10,10,2,4,4,10,11,meio
+2000,1º Turno,11,América-RJ,8,10,9,2,4,3,10,14,meio
+2000,1º Turno,11,Madureira,9,9,8,2,3,3,10,13,meio
+2000,1º Turno,11,Bangu,10,8,9,2,2,5,7,17,meio
 2000,1º Turno,11,Volta Redonda,11,5,10,1,2,7,8,18,meio
 2000,1º Turno,11,Cabofriense,12,4,10,0,4,6,3,20,meio
 2000,1º Turno,12,Vasco,1,28,10,9,1,0,31,4,meio
@@ -800,11 +800,11 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2000,1º Turno,12,Flamengo,3,22,10,7,1,2,29,10,meio
 2000,1º Turno,12,Americano-RJ,4,15,10,4,3,3,17,21,meio
 2000,1º Turno,12,Olaria,5,13,10,4,1,5,14,19,meio
-2000,1º Turno,12,Madureira,6,13,10,3,4,3,13,15,meio
-2000,1º Turno,12,América-RJ,7,11,10,2,5,3,11,15,meio
-2000,1º Turno,12,Friburguense,8,11,10,2,5,3,9,13,meio
-2000,1º Turno,12,Fluminense,9,10,10,2,4,4,10,11,meio
-2000,1º Turno,12,Bangu,10,8,10,2,2,6,8,19,meio
+2000,1º Turno,12,Friburguense,6,11,10,2,5,3,9,13,meio
+2000,1º Turno,12,Fluminense,7,10,10,2,4,4,10,11,meio
+2000,1º Turno,12,América-RJ,8,10,9,2,4,3,10,14,meio
+2000,1º Turno,12,Madureira,9,9,8,2,3,3,10,13,meio
+2000,1º Turno,12,Bangu,10,8,9,2,2,5,7,17,meio
 2000,1º Turno,12,Volta Redonda,11,5,10,1,2,7,8,18,meio
 2000,1º Turno,12,Cabofriense,12,4,10,0,4,6,3,20,meio
 2000,1º Turno,13,Vasco,1,28,10,9,1,0,31,4,meio
@@ -812,11 +812,11 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2000,1º Turno,13,Flamengo,3,22,10,7,1,2,29,10,meio
 2000,1º Turno,13,Americano-RJ,4,15,10,4,3,3,17,21,meio
 2000,1º Turno,13,Olaria,5,13,10,4,1,5,14,19,meio
-2000,1º Turno,13,Madureira,6,13,10,3,4,3,13,15,meio
-2000,1º Turno,13,América-RJ,7,11,10,2,5,3,11,15,meio
-2000,1º Turno,13,Friburguense,8,11,10,2,5,3,9,13,meio
-2000,1º Turno,13,Fluminense,9,10,10,2,4,4,10,11,meio
-2000,1º Turno,13,Bangu,10,8,10,2,2,6,8,19,meio
+2000,1º Turno,13,Friburguense,6,11,10,2,5,3,9,13,meio
+2000,1º Turno,13,Fluminense,7,10,10,2,4,4,10,11,meio
+2000,1º Turno,13,América-RJ,8,10,9,2,4,3,10,14,meio
+2000,1º Turno,13,Madureira,9,9,8,2,3,3,10,13,meio
+2000,1º Turno,13,Bangu,10,8,9,2,2,5,7,17,meio
 2000,1º Turno,13,Volta Redonda,11,5,10,1,2,7,8,18,meio
 2000,1º Turno,13,Cabofriense,12,4,10,0,4,6,3,20,meio
 2000,1º Turno,14,Vasco,1,28,10,9,1,0,31,4,meio
@@ -824,11 +824,11 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2000,1º Turno,14,Flamengo,3,22,10,7,1,2,29,10,meio
 2000,1º Turno,14,Americano-RJ,4,15,10,4,3,3,17,21,meio
 2000,1º Turno,14,Olaria,5,13,10,4,1,5,14,19,meio
-2000,1º Turno,14,Madureira,6,13,10,3,4,3,13,15,meio
-2000,1º Turno,14,América-RJ,7,11,10,2,5,3,11,15,meio
-2000,1º Turno,14,Friburguense,8,11,10,2,5,3,9,13,meio
-2000,1º Turno,14,Fluminense,9,10,10,2,4,4,10,11,meio
-2000,1º Turno,14,Bangu,10,8,10,2,2,6,8,19,meio
+2000,1º Turno,14,Friburguense,6,11,10,2,5,3,9,13,meio
+2000,1º Turno,14,Fluminense,7,10,10,2,4,4,10,11,meio
+2000,1º Turno,14,América-RJ,8,10,9,2,4,3,10,14,meio
+2000,1º Turno,14,Madureira,9,9,8,2,3,3,10,13,meio
+2000,1º Turno,14,Bangu,10,8,9,2,2,5,7,17,meio
 2000,1º Turno,14,Volta Redonda,11,5,10,1,2,7,8,18,meio
 2000,1º Turno,14,Cabofriense,12,4,10,0,4,6,3,20,meio
 2000,1º Turno,15,Vasco,1,28,10,9,1,0,31,4,meio
@@ -836,11 +836,11 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2000,1º Turno,15,Flamengo,3,22,10,7,1,2,29,10,meio
 2000,1º Turno,15,Americano-RJ,4,15,10,4,3,3,17,21,meio
 2000,1º Turno,15,Olaria,5,13,10,4,1,5,14,19,meio
-2000,1º Turno,15,Madureira,6,13,10,3,4,3,13,15,meio
-2000,1º Turno,15,América-RJ,7,11,10,2,5,3,11,15,meio
-2000,1º Turno,15,Friburguense,8,11,10,2,5,3,9,13,meio
-2000,1º Turno,15,Fluminense,9,10,10,2,4,4,10,11,meio
-2000,1º Turno,15,Bangu,10,8,10,2,2,6,8,19,meio
+2000,1º Turno,15,Friburguense,6,11,10,2,5,3,9,13,meio
+2000,1º Turno,15,Fluminense,7,10,10,2,4,4,10,11,meio
+2000,1º Turno,15,América-RJ,8,10,9,2,4,3,10,14,meio
+2000,1º Turno,15,Madureira,9,9,8,2,3,3,10,13,meio
+2000,1º Turno,15,Bangu,10,8,9,2,2,5,7,17,meio
 2000,1º Turno,15,Volta Redonda,11,5,10,1,2,7,8,18,meio
 2000,1º Turno,15,Cabofriense,12,4,10,0,4,6,3,20,meio
 2000,1º Turno,16,Vasco,1,28,10,9,1,0,31,4,meio
@@ -848,11 +848,11 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2000,1º Turno,16,Flamengo,3,22,10,7,1,2,29,10,meio
 2000,1º Turno,16,Americano-RJ,4,15,10,4,3,3,17,21,meio
 2000,1º Turno,16,Olaria,5,13,10,4,1,5,14,19,meio
-2000,1º Turno,16,Madureira,6,13,10,3,4,3,13,15,meio
-2000,1º Turno,16,América-RJ,7,11,10,2,5,3,11,15,meio
-2000,1º Turno,16,Friburguense,8,11,10,2,5,3,9,13,meio
-2000,1º Turno,16,Fluminense,9,10,10,2,4,4,10,11,meio
-2000,1º Turno,16,Bangu,10,8,10,2,2,6,8,19,meio
+2000,1º Turno,16,Friburguense,6,11,10,2,5,3,9,13,meio
+2000,1º Turno,16,Fluminense,7,10,10,2,4,4,10,11,meio
+2000,1º Turno,16,América-RJ,8,10,9,2,4,3,10,14,meio
+2000,1º Turno,16,Madureira,9,9,8,2,3,3,10,13,meio
+2000,1º Turno,16,Bangu,10,8,9,2,2,5,7,17,meio
 2000,1º Turno,16,Volta Redonda,11,5,10,1,2,7,8,18,meio
 2000,1º Turno,16,Cabofriense,12,4,10,0,4,6,3,20,meio
 2000,1º Turno,17,Vasco,1,28,10,9,1,0,31,4,meio
@@ -860,11 +860,11 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2000,1º Turno,17,Flamengo,3,22,10,7,1,2,29,10,meio
 2000,1º Turno,17,Americano-RJ,4,15,10,4,3,3,17,21,meio
 2000,1º Turno,17,Olaria,5,13,10,4,1,5,14,19,meio
-2000,1º Turno,17,Madureira,6,13,10,3,4,3,13,15,meio
-2000,1º Turno,17,América-RJ,7,11,10,2,5,3,11,15,meio
-2000,1º Turno,17,Friburguense,8,11,10,2,5,3,9,13,meio
-2000,1º Turno,17,Fluminense,9,10,10,2,4,4,10,11,meio
-2000,1º Turno,17,Bangu,10,8,10,2,2,6,8,19,meio
+2000,1º Turno,17,Friburguense,6,11,10,2,5,3,9,13,meio
+2000,1º Turno,17,Fluminense,7,10,10,2,4,4,10,11,meio
+2000,1º Turno,17,América-RJ,8,10,9,2,4,3,10,14,meio
+2000,1º Turno,17,Madureira,9,9,8,2,3,3,10,13,meio
+2000,1º Turno,17,Bangu,10,8,9,2,2,5,7,17,meio
 2000,1º Turno,17,Volta Redonda,11,5,10,1,2,7,8,18,meio
 2000,1º Turno,17,Cabofriense,12,4,10,0,4,6,3,20,meio
 2000,1º Turno,18,Vasco,1,28,10,9,1,0,31,4,meio
@@ -872,11 +872,11 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2000,1º Turno,18,Flamengo,3,22,10,7,1,2,29,10,meio
 2000,1º Turno,18,Americano-RJ,4,15,10,4,3,3,17,21,meio
 2000,1º Turno,18,Olaria,5,13,10,4,1,5,14,19,meio
-2000,1º Turno,18,Madureira,6,13,10,3,4,3,13,15,meio
-2000,1º Turno,18,América-RJ,7,11,10,2,5,3,11,15,meio
-2000,1º Turno,18,Friburguense,8,11,10,2,5,3,9,13,meio
-2000,1º Turno,18,Fluminense,9,10,10,2,4,4,10,11,meio
-2000,1º Turno,18,Bangu,10,8,10,2,2,6,8,19,meio
+2000,1º Turno,18,Friburguense,6,11,10,2,5,3,9,13,meio
+2000,1º Turno,18,Fluminense,7,10,10,2,4,4,10,11,meio
+2000,1º Turno,18,América-RJ,8,10,9,2,4,3,10,14,meio
+2000,1º Turno,18,Madureira,9,9,8,2,3,3,10,13,meio
+2000,1º Turno,18,Bangu,10,8,9,2,2,5,7,17,meio
 2000,1º Turno,18,Volta Redonda,11,5,10,1,2,7,8,18,meio
 2000,1º Turno,18,Cabofriense,12,4,10,0,4,6,3,20,meio
 2000,1º Turno,19,Vasco,1,28,10,9,1,0,31,4,meio
@@ -884,11 +884,11 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2000,1º Turno,19,Flamengo,3,22,10,7,1,2,29,10,meio
 2000,1º Turno,19,Americano-RJ,4,15,10,4,3,3,17,21,meio
 2000,1º Turno,19,Olaria,5,13,10,4,1,5,14,19,meio
-2000,1º Turno,19,Madureira,6,13,10,3,4,3,13,15,meio
-2000,1º Turno,19,América-RJ,7,11,10,2,5,3,11,15,meio
-2000,1º Turno,19,Friburguense,8,11,10,2,5,3,9,13,meio
-2000,1º Turno,19,Fluminense,9,10,10,2,4,4,10,11,meio
-2000,1º Turno,19,Bangu,10,8,10,2,2,6,8,19,meio
+2000,1º Turno,19,Friburguense,6,11,10,2,5,3,9,13,meio
+2000,1º Turno,19,Fluminense,7,10,10,2,4,4,10,11,meio
+2000,1º Turno,19,América-RJ,8,10,9,2,4,3,10,14,meio
+2000,1º Turno,19,Madureira,9,9,8,2,3,3,10,13,meio
+2000,1º Turno,19,Bangu,10,8,9,2,2,5,7,17,meio
 2000,1º Turno,19,Volta Redonda,11,5,10,1,2,7,8,18,meio
 2000,1º Turno,19,Cabofriense,12,4,10,0,4,6,3,20,meio
 2000,1º Turno,20,Vasco,1,28,10,9,1,0,31,4,meio
@@ -896,11 +896,11 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2000,1º Turno,20,Flamengo,3,22,10,7,1,2,29,10,meio
 2000,1º Turno,20,Americano-RJ,4,15,10,4,3,3,17,21,meio
 2000,1º Turno,20,Olaria,5,13,10,4,1,5,14,19,meio
-2000,1º Turno,20,Madureira,6,13,10,3,4,3,13,15,meio
-2000,1º Turno,20,América-RJ,7,11,10,2,5,3,11,15,meio
-2000,1º Turno,20,Friburguense,8,11,10,2,5,3,9,13,meio
-2000,1º Turno,20,Fluminense,9,10,10,2,4,4,10,11,meio
-2000,1º Turno,20,Bangu,10,8,10,2,2,6,8,19,meio
+2000,1º Turno,20,Friburguense,6,11,10,2,5,3,9,13,meio
+2000,1º Turno,20,Fluminense,7,10,10,2,4,4,10,11,meio
+2000,1º Turno,20,América-RJ,8,10,9,2,4,3,10,14,meio
+2000,1º Turno,20,Madureira,9,9,8,2,3,3,10,13,meio
+2000,1º Turno,20,Bangu,10,8,9,2,2,5,7,17,meio
 2000,1º Turno,20,Volta Redonda,11,5,10,1,2,7,8,18,meio
 2000,1º Turno,20,Cabofriense,12,4,10,0,4,6,3,20,meio
 2000,1º Turno,21,Vasco,1,28,10,9,1,0,31,4,meio
@@ -908,11 +908,11 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2000,1º Turno,21,Flamengo,3,22,10,7,1,2,29,10,meio
 2000,1º Turno,21,Americano-RJ,4,15,10,4,3,3,17,21,meio
 2000,1º Turno,21,Olaria,5,13,10,4,1,5,14,19,meio
-2000,1º Turno,21,Madureira,6,13,10,3,4,3,13,15,meio
-2000,1º Turno,21,América-RJ,7,11,10,2,5,3,11,15,meio
-2000,1º Turno,21,Friburguense,8,11,10,2,5,3,9,13,meio
-2000,1º Turno,21,Fluminense,9,10,10,2,4,4,10,11,meio
-2000,1º Turno,21,Bangu,10,8,10,2,2,6,8,19,meio
+2000,1º Turno,21,Friburguense,6,11,10,2,5,3,9,13,meio
+2000,1º Turno,21,Fluminense,7,10,10,2,4,4,10,11,meio
+2000,1º Turno,21,América-RJ,8,10,9,2,4,3,10,14,meio
+2000,1º Turno,21,Madureira,9,9,8,2,3,3,10,13,meio
+2000,1º Turno,21,Bangu,10,8,9,2,2,5,7,17,meio
 2000,1º Turno,21,Volta Redonda,11,5,10,1,2,7,8,18,meio
 2000,1º Turno,21,Cabofriense,12,4,10,0,4,6,3,20,meio
 2000,1º Turno,22,Vasco,1,28,10,9,1,0,31,4,meio
@@ -920,11 +920,11 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2000,1º Turno,22,Flamengo,3,22,10,7,1,2,29,10,meio
 2000,1º Turno,22,Americano-RJ,4,15,10,4,3,3,17,21,meio
 2000,1º Turno,22,Olaria,5,13,10,4,1,5,14,19,meio
-2000,1º Turno,22,Madureira,6,13,10,3,4,3,13,15,meio
-2000,1º Turno,22,América-RJ,7,11,10,2,5,3,11,15,meio
-2000,1º Turno,22,Friburguense,8,11,10,2,5,3,9,13,meio
-2000,1º Turno,22,Fluminense,9,10,10,2,4,4,10,11,meio
-2000,1º Turno,22,Bangu,10,8,10,2,2,6,8,19,meio
+2000,1º Turno,22,Friburguense,6,11,10,2,5,3,9,13,meio
+2000,1º Turno,22,Fluminense,7,10,10,2,4,4,10,11,meio
+2000,1º Turno,22,América-RJ,8,10,9,2,4,3,10,14,meio
+2000,1º Turno,22,Madureira,9,9,8,2,3,3,10,13,meio
+2000,1º Turno,22,Bangu,10,8,9,2,2,5,7,17,meio
 2000,1º Turno,22,Volta Redonda,11,5,10,1,2,7,8,18,meio
 2000,1º Turno,22,Cabofriense,12,4,10,0,4,6,3,20,meio
 2000,1º Turno,23,Vasco,1,28,10,9,1,0,31,4,meio
@@ -932,11 +932,11 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2000,1º Turno,23,Flamengo,3,22,10,7,1,2,29,10,meio
 2000,1º Turno,23,Americano-RJ,4,15,10,4,3,3,17,21,meio
 2000,1º Turno,23,Olaria,5,13,10,4,1,5,14,19,meio
-2000,1º Turno,23,Madureira,6,13,10,3,4,3,13,15,meio
-2000,1º Turno,23,América-RJ,7,11,10,2,5,3,11,15,meio
-2000,1º Turno,23,Friburguense,8,11,10,2,5,3,9,13,meio
-2000,1º Turno,23,Fluminense,9,10,10,2,4,4,10,11,meio
-2000,1º Turno,23,Bangu,10,8,10,2,2,6,8,19,meio
+2000,1º Turno,23,Friburguense,6,11,10,2,5,3,9,13,meio
+2000,1º Turno,23,Fluminense,7,10,10,2,4,4,10,11,meio
+2000,1º Turno,23,América-RJ,8,10,9,2,4,3,10,14,meio
+2000,1º Turno,23,Madureira,9,9,8,2,3,3,10,13,meio
+2000,1º Turno,23,Bangu,10,8,9,2,2,5,7,17,meio
 2000,1º Turno,23,Volta Redonda,11,5,10,1,2,7,8,18,meio
 2000,1º Turno,23,Cabofriense,12,4,10,0,4,6,3,20,meio
 2000,1º Turno,24,Vasco,1,28,10,9,1,0,31,4,meio
@@ -944,11 +944,11 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2000,1º Turno,24,Flamengo,3,22,10,7,1,2,29,10,meio
 2000,1º Turno,24,Americano-RJ,4,15,10,4,3,3,17,21,meio
 2000,1º Turno,24,Olaria,5,13,10,4,1,5,14,19,meio
-2000,1º Turno,24,Madureira,6,13,10,3,4,3,13,15,meio
-2000,1º Turno,24,América-RJ,7,11,10,2,5,3,11,15,meio
-2000,1º Turno,24,Friburguense,8,11,10,2,5,3,9,13,meio
-2000,1º Turno,24,Fluminense,9,10,10,2,4,4,10,11,meio
-2000,1º Turno,24,Bangu,10,8,10,2,2,6,8,19,meio
+2000,1º Turno,24,Friburguense,6,11,10,2,5,3,9,13,meio
+2000,1º Turno,24,Fluminense,7,10,10,2,4,4,10,11,meio
+2000,1º Turno,24,América-RJ,8,10,9,2,4,3,10,14,meio
+2000,1º Turno,24,Madureira,9,9,8,2,3,3,10,13,meio
+2000,1º Turno,24,Bangu,10,8,9,2,2,5,7,17,meio
 2000,1º Turno,24,Volta Redonda,11,5,10,1,2,7,8,18,meio
 2000,1º Turno,24,Cabofriense,12,4,10,0,4,6,3,20,meio
 2000,1º Turno,25,Vasco,1,31,11,10,1,0,35,5,meio
@@ -957,10 +957,10 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2000,1º Turno,25,Americano-RJ,4,16,11,4,4,3,19,23,meio
 2000,1º Turno,25,Olaria,5,13,11,4,1,6,15,23,meio
 2000,1º Turno,25,Fluminense,6,13,11,3,4,4,13,12,meio
-2000,1º Turno,25,Madureira,7,13,11,3,4,4,14,18,meio
-2000,1º Turno,25,Bangu,8,11,11,3,2,6,11,19,meio
-2000,1º Turno,25,América-RJ,9,11,11,2,5,4,11,18,meio
-2000,1º Turno,25,Friburguense,10,11,11,2,5,4,10,18,meio
+2000,1º Turno,25,Bangu,7,11,10,3,2,5,10,17,meio
+2000,1º Turno,25,Friburguense,8,11,11,2,5,4,10,18,meio
+2000,1º Turno,25,América-RJ,9,10,10,2,4,4,10,17,meio
+2000,1º Turno,25,Madureira,10,9,9,2,3,4,11,16,meio
 2000,1º Turno,25,Volta Redonda,11,6,11,1,3,7,9,19,meio
 2000,1º Turno,25,Cabofriense,12,5,11,0,5,6,4,21,meio
 2000,2º Turno,1,Flamengo,1,3,1,1,0,0,4,1,meio
@@ -1113,6 +1113,138 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2001,Fase preliminar,10,Itaperuna,4,11,10,3,2,5,15,15,meio
 2001,Fase preliminar,10,Portuguesa-RJ,5,11,10,3,2,5,14,16,meio
 2001,Fase preliminar,10,São Cristóvão,6,8,10,2,2,6,8,16,meio
+2001,2º Turno,1,Americano-RJ,1,3,1,1,0,0,3,1,meio
+2001,2º Turno,1,Vasco,2,3,1,1,0,0,3,1,meio
+2001,2º Turno,1,Olaria,3,3,1,1,0,0,3,2,meio
+2001,2º Turno,1,Flamengo,4,3,1,1,0,0,2,1,meio
+2001,2º Turno,1,América-RJ,5,1,1,0,1,0,2,2,meio
+2001,2º Turno,1,Botafogo,6,1,1,0,1,0,2,2,meio
+2001,2º Turno,1,Friburguense,7,1,1,0,1,0,1,1,meio
+2001,2º Turno,1,Volta Redonda,8,1,1,0,1,0,1,1,meio
+2001,2º Turno,1,Fluminense,9,0,1,0,0,1,2,3,meio
+2001,2º Turno,1,Bangu,10,0,1,0,0,1,1,2,meio
+2001,2º Turno,1,Cabofriense,11,0,1,0,0,1,1,3,meio
+2001,2º Turno,1,Madureira,12,0,1,0,0,1,1,3,meio
+2001,2º Turno,2,Americano-RJ,1,6,2,2,0,0,5,1,meio
+2001,2º Turno,2,Vasco,2,6,2,2,0,0,4,1,meio
+2001,2º Turno,2,Flamengo,3,6,2,2,0,0,3,1,meio
+2001,2º Turno,2,Fluminense,4,3,2,1,0,1,7,4,meio
+2001,2º Turno,2,Olaria,5,3,2,1,0,1,3,3,meio
+2001,2º Turno,2,Botafogo,6,2,2,0,2,0,4,4,meio
+2001,2º Turno,2,América-RJ,7,2,2,0,2,0,3,3,meio
+2001,2º Turno,2,Friburguense,8,2,2,0,2,0,3,3,meio
+2001,2º Turno,2,Bangu,9,1,2,0,1,1,2,3,meio
+2001,2º Turno,2,Volta Redonda,10,1,2,0,1,1,1,2,meio
+2001,2º Turno,2,Cabofriense,11,0,2,0,0,2,1,5,meio
+2001,2º Turno,2,Madureira,12,0,2,0,0,2,2,8,meio
+2001,2º Turno,3,Americano-RJ,1,9,3,3,0,0,7,2,meio
+2001,2º Turno,3,Vasco,2,9,3,3,0,0,6,1,meio
+2001,2º Turno,3,Fluminense,3,6,3,2,0,1,10,5,meio
+2001,2º Turno,3,Flamengo,4,6,3,2,0,1,4,3,meio
+2001,2º Turno,3,Botafogo,5,5,3,1,2,0,6,5,meio
+2001,2º Turno,3,Olaria,6,3,3,1,0,2,4,5,meio
+2001,2º Turno,3,Volta Redonda,7,2,3,0,2,1,4,5,meio
+2001,2º Turno,3,Bangu,8,2,3,0,2,1,3,4,meio
+2001,2º Turno,3,América-RJ,9,2,3,0,2,1,4,6,meio
+2001,2º Turno,3,Friburguense,10,2,3,0,2,1,3,5,meio
+2001,2º Turno,3,Cabofriense,11,1,3,0,1,2,2,6,meio
+2001,2º Turno,3,Madureira,12,1,3,0,1,2,5,11,meio
+2001,2º Turno,4,Vasco,1,12,4,4,0,0,9,2,meio
+2001,2º Turno,4,Americano-RJ,2,12,4,4,0,0,8,2,meio
+2001,2º Turno,4,Fluminense,3,9,4,3,0,1,15,5,meio
+2001,2º Turno,4,Botafogo,4,8,4,2,2,0,10,6,meio
+2001,2º Turno,4,Flamengo,5,6,4,2,0,2,5,5,meio
+2001,2º Turno,4,Olaria,6,6,4,2,0,2,5,5,meio
+2001,2º Turno,4,América-RJ,7,5,4,1,2,1,6,7,meio
+2001,2º Turno,4,Volta Redonda,8,2,4,0,2,2,4,6,meio
+2001,2º Turno,4,Friburguense,9,2,4,0,2,2,3,6,meio
+2001,2º Turno,4,Bangu,10,2,4,0,2,2,4,8,meio
+2001,2º Turno,4,Madureira,11,1,4,0,1,3,6,14,meio
+2001,2º Turno,4,Cabofriense,12,1,4,0,1,3,2,11,meio
+2001,2º Turno,5,Vasco,1,15,5,5,0,0,11,3,meio
+2001,2º Turno,5,Fluminense,2,12,5,4,0,1,16,5,meio
+2001,2º Turno,5,Americano-RJ,3,12,5,4,0,1,8,3,meio
+2001,2º Turno,5,Botafogo,4,9,5,2,3,0,11,7,meio
+2001,2º Turno,5,América-RJ,5,8,5,2,2,1,8,8,meio
+2001,2º Turno,5,Flamengo,6,7,5,2,1,2,6,6,meio
+2001,2º Turno,5,Olaria,7,6,5,2,0,3,5,7,meio
+2001,2º Turno,5,Bangu,8,5,5,1,2,2,6,8,meio
+2001,2º Turno,5,Madureira,9,4,5,1,1,3,10,15,meio
+2001,2º Turno,5,Volta Redonda,10,2,5,0,2,3,5,8,meio
+2001,2º Turno,5,Friburguense,11,2,5,0,2,3,4,8,meio
+2001,2º Turno,5,Cabofriense,12,1,5,0,1,4,3,15,meio
+2001,2º Turno,6,Vasco,1,16,6,5,1,0,12,4,meio
+2001,2º Turno,6,Fluminense,2,13,6,4,1,1,17,6,meio
+2001,2º Turno,6,Americano-RJ,3,13,6,4,1,1,9,4,meio
+2001,2º Turno,6,Flamengo,4,10,6,3,1,2,8,6,meio
+2001,2º Turno,6,Olaria,5,9,6,3,0,3,7,8,meio
+2001,2º Turno,6,Botafogo,6,9,6,2,3,1,13,10,meio
+2001,2º Turno,6,América-RJ,7,8,6,2,2,2,9,10,meio
+2001,2º Turno,6,Madureira,8,7,6,2,1,3,12,16,meio
+2001,2º Turno,6,Bangu,9,6,6,1,3,2,7,9,meio
+2001,2º Turno,6,Volta Redonda,10,5,6,1,2,3,8,10,meio
+2001,2º Turno,6,Friburguense,11,2,6,0,2,4,4,10,meio
+2001,2º Turno,6,Cabofriense,12,1,6,0,1,5,4,17,meio
+2001,2º Turno,7,Vasco,1,17,7,5,2,0,15,7,meio
+2001,2º Turno,7,Americano-RJ,2,16,7,5,1,1,12,6,meio
+2001,2º Turno,7,Fluminense,3,14,7,4,2,1,20,9,meio
+2001,2º Turno,7,Flamengo,4,13,7,4,1,2,12,8,meio
+2001,2º Turno,7,Botafogo,5,12,7,3,3,1,16,12,meio
+2001,2º Turno,7,Olaria,6,9,7,3,0,4,9,12,meio
+2001,2º Turno,7,América-RJ,7,8,7,2,2,3,11,13,meio
+2001,2º Turno,7,Madureira,8,7,7,2,1,4,14,19,meio
+2001,2º Turno,7,Bangu,9,6,7,1,3,3,8,12,meio
+2001,2º Turno,7,Volta Redonda,10,5,7,1,2,4,9,12,meio
+2001,2º Turno,7,Friburguense,11,5,7,1,2,4,7,11,meio
+2001,2º Turno,7,Cabofriense,12,4,7,1,1,5,6,18,meio
+2001,2º Turno,8,Vasco,1,20,8,6,2,0,18,9,meio
+2001,2º Turno,8,Americano-RJ,2,19,8,6,1,1,14,7,meio
+2001,2º Turno,8,Flamengo,3,16,8,5,1,2,15,8,meio
+2001,2º Turno,8,Fluminense,4,15,8,4,3,1,21,10,meio
+2001,2º Turno,8,Botafogo,5,13,8,3,4,1,17,13,meio
+2001,2º Turno,8,Olaria,6,12,8,4,0,4,11,13,meio
+2001,2º Turno,8,América-RJ,7,8,8,2,2,4,13,16,meio
+2001,2º Turno,8,Madureira,8,7,8,2,1,5,14,22,meio
+2001,2º Turno,8,Cabofriense,9,7,8,2,1,5,9,20,meio
+2001,2º Turno,8,Bangu,10,6,8,1,3,4,10,15,meio
+2001,2º Turno,8,Volta Redonda,11,5,8,1,2,5,10,14,meio
+2001,2º Turno,8,Friburguense,12,5,8,1,2,5,8,13,meio
+2001,2º Turno,9,Vasco,1,23,9,7,2,0,25,9,meio
+2001,2º Turno,9,Americano-RJ,2,20,9,6,2,1,15,8,meio
+2001,2º Turno,9,Flamengo,3,19,9,6,1,2,18,9,meio
+2001,2º Turno,9,Olaria,4,15,9,5,0,4,16,13,meio
+2001,2º Turno,9,Fluminense,5,15,9,4,3,2,22,12,meio
+2001,2º Turno,9,Botafogo,6,13,9,3,4,2,17,20,meio
+2001,2º Turno,9,Friburguense,7,8,9,2,2,5,14,14,meio
+2001,2º Turno,9,Volta Redonda,8,8,9,2,2,5,12,15,meio
+2001,2º Turno,9,América-RJ,9,8,9,2,2,5,13,21,meio
+2001,2º Turno,9,Madureira,10,7,9,2,1,6,15,28,meio
+2001,2º Turno,9,Cabofriense,11,7,9,2,1,6,10,23,meio
+2001,2º Turno,9,Bangu,12,7,9,1,4,4,11,16,meio
+2001,2º Turno,10,Vasco,1,26,10,8,2,0,30,9,meio
+2001,2º Turno,10,Flamengo,2,22,10,7,1,2,20,9,meio
+2001,2º Turno,10,Americano-RJ,3,20,10,6,2,2,15,9,meio
+2001,2º Turno,10,Olaria,4,18,10,6,0,4,21,15,meio
+2001,2º Turno,10,Botafogo,5,16,10,4,4,2,18,20,meio
+2001,2º Turno,10,Fluminense,6,15,10,4,3,3,22,14,meio
+2001,2º Turno,10,Bangu,7,10,10,2,4,4,13,16,meio
+2001,2º Turno,10,Friburguense,8,9,10,2,3,5,15,15,meio
+2001,2º Turno,10,Volta Redonda,9,8,10,2,2,6,12,17,meio
+2001,2º Turno,10,América-RJ,10,8,10,2,2,6,13,26,meio
+2001,2º Turno,10,Cabofriense,11,8,10,2,2,6,11,24,meio
+2001,2º Turno,10,Madureira,12,7,10,2,1,7,17,33,meio
+2001,2º Turno,11,Vasco,1,27,11,8,3,0,30,9,meio
+2001,2º Turno,11,Flamengo,2,23,11,7,2,2,20,9,meio
+2001,2º Turno,11,Americano-RJ,3,23,11,7,2,2,17,9,meio
+2001,2º Turno,11,Olaria,4,18,11,6,0,5,21,17,meio
+2001,2º Turno,11,Botafogo,5,17,11,4,5,2,20,22,meio
+2001,2º Turno,11,Fluminense,6,15,11,4,3,4,24,19,meio
+2001,2º Turno,11,Bangu,7,13,11,3,4,4,16,17,meio
+2001,2º Turno,11,Friburguense,8,12,11,3,3,5,20,17,meio
+2001,2º Turno,11,América-RJ,9,11,11,3,2,6,15,26,meio
+2001,2º Turno,11,Cabofriense,10,9,11,2,3,6,13,26,meio
+2001,2º Turno,11,Volta Redonda,11,8,11,2,2,7,12,19,meio
+2001,2º Turno,11,Madureira,12,7,11,2,1,8,18,36,meio
 2002,1º Turno,1,Vasco,1,3,1,1,0,0,3,0,meio
 2002,1º Turno,1,Madureira,2,3,1,1,0,0,3,2,meio
 2002,1º Turno,1,Olaria,3,3,1,1,0,0,3,2,meio
@@ -1729,8 +1861,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2010,2º Turno,1,Volta Redonda,10,0,1,0,0,1,1,2,meio
 2010,2º Turno,1,América-RJ,11,0,1,0,0,1,0,1,meio
 2010,2º Turno,1,Tigres do Brasil,12,0,1,0,0,1,0,1,meio
-2010,2º Turno,1,Americano-RJ,13,0,1,0,0,1,1,3,rebaixamento
-2010,2º Turno,1,Macaé,14,0,1,0,0,1,1,4,rebaixamento
+2010,2º Turno,1,Americano-RJ,13,0,1,0,0,1,1,3,meio
+2010,2º Turno,1,Macaé,14,0,1,0,0,1,1,4,meio
 2010,2º Turno,1,Resende,15,0,1,0,0,1,0,3,rebaixamento
 2010,2º Turno,1,Friburguense,16,0,1,0,0,1,1,5,rebaixamento
 2010,2º Turno,2,Fluminense,1,6,2,2,0,0,8,1,meio
@@ -1745,8 +1877,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2010,2º Turno,2,Duque de Caxias,10,3,2,1,0,1,2,2,meio
 2010,2º Turno,2,Madureira,11,0,2,0,0,2,1,4,meio
 2010,2º Turno,2,Americano-RJ,12,0,2,0,0,2,2,6,meio
-2010,2º Turno,2,Macaé,13,0,2,0,0,2,2,6,rebaixamento
-2010,2º Turno,2,Tigres do Brasil,14,0,2,0,0,2,0,4,rebaixamento
+2010,2º Turno,2,Macaé,13,0,2,0,0,2,2,6,meio
+2010,2º Turno,2,Tigres do Brasil,14,0,2,0,0,2,0,4,meio
 2010,2º Turno,2,Friburguense,15,0,2,0,0,2,2,7,rebaixamento
 2010,2º Turno,2,Resende,16,0,2,0,0,2,0,7,rebaixamento
 2010,2º Turno,3,Flamengo,1,9,3,3,0,0,10,1,meio
@@ -1761,8 +1893,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2010,2º Turno,3,Bangu,10,3,3,1,0,2,4,4,meio
 2010,2º Turno,3,Macaé,11,3,3,1,0,2,4,7,meio
 2010,2º Turno,3,Americano-RJ,12,1,3,0,1,2,3,7,meio
-2010,2º Turno,3,Friburguense,13,1,3,0,1,2,3,8,rebaixamento
-2010,2º Turno,3,Madureira,14,0,3,0,0,3,1,6,rebaixamento
+2010,2º Turno,3,Friburguense,13,1,3,0,1,2,3,8,meio
+2010,2º Turno,3,Madureira,14,0,3,0,0,3,1,6,meio
 2010,2º Turno,3,Tigres do Brasil,15,0,3,0,0,3,1,6,rebaixamento
 2010,2º Turno,3,Resende,16,0,3,0,0,3,0,11,rebaixamento
 2010,2º Turno,4,Flamengo,1,12,4,4,0,0,11,1,meio
@@ -1777,8 +1909,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2010,2º Turno,4,Macaé,10,6,4,2,0,2,6,7,meio
 2010,2º Turno,4,Olaria,11,6,4,2,0,2,3,4,meio
 2010,2º Turno,4,Tigres do Brasil,12,3,4,1,0,3,3,7,meio
-2010,2º Turno,4,Americano-RJ,13,1,4,0,1,3,4,9,rebaixamento
-2010,2º Turno,4,Friburguense,14,1,4,0,1,3,3,9,rebaixamento
+2010,2º Turno,4,Americano-RJ,13,1,4,0,1,3,4,9,meio
+2010,2º Turno,4,Friburguense,14,1,4,0,1,3,3,9,meio
 2010,2º Turno,4,Madureira,15,0,4,0,0,4,2,8,rebaixamento
 2010,2º Turno,4,Resende,16,0,4,0,0,4,1,15,rebaixamento
 2010,2º Turno,5,Flamengo,1,13,5,4,1,0,13,3,meio
@@ -1793,8 +1925,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2010,2º Turno,5,Volta Redonda,10,6,5,2,0,3,7,7,meio
 2010,2º Turno,5,Tigres do Brasil,11,6,5,2,0,3,6,7,meio
 2010,2º Turno,5,Macaé,12,6,5,2,0,3,7,9,meio
-2010,2º Turno,5,Americano-RJ,13,4,5,1,1,3,6,10,rebaixamento
-2010,2º Turno,5,Madureira,14,3,5,1,0,4,3,8,rebaixamento
+2010,2º Turno,5,Americano-RJ,13,4,5,1,1,3,6,10,meio
+2010,2º Turno,5,Madureira,14,3,5,1,0,4,3,8,meio
 2010,2º Turno,5,Friburguense,15,1,5,0,1,4,5,12,rebaixamento
 2010,2º Turno,5,Resende,16,0,5,0,0,5,2,17,rebaixamento
 2010,2º Turno,6,Flamengo,1,16,6,5,1,0,16,4,meio
@@ -1809,8 +1941,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2010,2º Turno,6,Olaria,10,9,6,3,0,3,5,7,meio
 2010,2º Turno,6,Americano-RJ,11,7,6,2,1,3,9,12,meio
 2010,2º Turno,6,Volta Redonda,12,6,6,2,0,4,7,8,meio
-2010,2º Turno,6,Tigres do Brasil,13,6,6,2,0,4,7,10,rebaixamento
-2010,2º Turno,6,Friburguense,14,4,6,1,1,4,6,12,rebaixamento
+2010,2º Turno,6,Tigres do Brasil,13,6,6,2,0,4,7,10,meio
+2010,2º Turno,6,Friburguense,14,4,6,1,1,4,6,12,meio
 2010,2º Turno,6,Madureira,15,3,6,1,0,5,4,11,rebaixamento
 2010,2º Turno,6,Resende,16,3,6,1,0,5,3,17,rebaixamento
 2010,2º Turno,7,Flamengo,1,19,7,6,1,0,18,5,meio
@@ -1825,8 +1957,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2010,2º Turno,7,Olaria,10,9,7,3,0,4,5,9,meio
 2010,2º Turno,7,Americano-RJ,11,8,7,2,2,3,9,12,meio
 2010,2º Turno,7,Volta Redonda,12,7,7,2,1,4,8,9,meio
-2010,2º Turno,7,Tigres do Brasil,13,6,7,2,0,5,8,12,rebaixamento
-2010,2º Turno,7,Resende,14,6,7,2,0,5,5,17,rebaixamento
+2010,2º Turno,7,Tigres do Brasil,13,6,7,2,0,5,8,12,meio
+2010,2º Turno,7,Resende,14,6,7,2,0,5,5,17,meio
 2010,2º Turno,7,Friburguense,15,5,7,1,2,4,7,13,rebaixamento
 2010,2º Turno,7,Madureira,16,4,7,1,1,5,4,11,rebaixamento
 2010,2º Turno,8,Flamengo,1,22,8,7,1,0,21,5,meio
@@ -1841,8 +1973,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2010,2º Turno,8,Macaé,10,10,8,3,1,4,13,15,meio
 2010,2º Turno,8,Olaria,11,9,8,3,0,5,6,11,meio
 2010,2º Turno,8,Volta Redonda,12,7,8,2,1,5,8,11,meio
-2010,2º Turno,8,Madureira,13,7,8,2,1,5,6,12,rebaixamento
-2010,2º Turno,8,Tigres do Brasil,14,6,8,2,0,6,9,15,rebaixamento
+2010,2º Turno,8,Madureira,13,7,8,2,1,5,6,12,meio
+2010,2º Turno,8,Tigres do Brasil,14,6,8,2,0,6,9,15,meio
 2010,2º Turno,8,Resende,15,6,8,2,0,6,5,19,rebaixamento
 2010,2º Turno,8,Friburguense,16,5,8,1,2,5,7,16,rebaixamento
 2011,2º Turno,1,Botafogo,1,3,1,1,0,0,4,2,meio
@@ -2837,30 +2969,6 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2016,Primeira fase,8,Macaé,14,4,8,1,1,6,5,12,meio
 2016,Primeira fase,8,Tigres do Brasil,15,4,8,1,1,6,6,17,rebaixamento
 2016,Primeira fase,8,Bonsucesso,16,1,8,0,1,7,6,22,rebaixamento
-2017,Quadrangular de Descenso,1,Cabofriense,1,3,1,1,0,0,2,1,meio
-2017,Quadrangular de Descenso,1,Carapebus,2,1,1,0,1,0,2,2,meio
-2017,Quadrangular de Descenso,1,Tigres do Brasil,3,1,1,0,1,0,2,2,meio
-2017,Quadrangular de Descenso,1,Bonsucesso,4,0,1,0,0,1,1,2,meio
-2017,Quadrangular de Descenso,2,Cabofriense,1,6,2,2,0,0,6,1,meio
-2017,Quadrangular de Descenso,2,Bonsucesso,2,3,2,1,0,1,2,2,meio
-2017,Quadrangular de Descenso,2,Carapebus,3,1,2,0,1,1,2,3,meio
-2017,Quadrangular de Descenso,2,Tigres do Brasil,4,1,2,0,1,1,2,6,meio
-2017,Quadrangular de Descenso,3,Cabofriense,1,7,3,2,1,0,7,2,meio
-2017,Quadrangular de Descenso,3,Bonsucesso,2,6,3,2,0,1,4,2,meio
-2017,Quadrangular de Descenso,3,Carapebus,3,2,3,0,2,1,3,4,meio
-2017,Quadrangular de Descenso,3,Tigres do Brasil,4,1,3,0,1,2,2,8,meio
-2017,Quadrangular de Descenso,4,Cabofriense,1,10,4,3,1,0,8,2,meio
-2017,Quadrangular de Descenso,4,Bonsucesso,2,6,4,2,0,2,4,3,meio
-2017,Quadrangular de Descenso,4,Carapebus,3,5,4,1,2,1,6,5,meio
-2017,Quadrangular de Descenso,4,Tigres do Brasil,4,1,4,0,1,3,3,11,meio
-2017,Quadrangular de Descenso,5,Cabofriense,1,13,5,4,1,0,11,3,meio
-2017,Quadrangular de Descenso,5,Bonsucesso,2,7,5,2,1,2,5,4,meio
-2017,Quadrangular de Descenso,5,Carapebus,3,6,5,1,3,1,7,6,meio
-2017,Quadrangular de Descenso,5,Tigres do Brasil,4,1,5,0,1,4,4,14,meio
-2017,Quadrangular de Descenso,6,Cabofriense,1,16,6,5,1,0,15,4,meio
-2017,Quadrangular de Descenso,6,Bonsucesso,2,8,6,2,2,2,5,4,meio
-2017,Quadrangular de Descenso,6,Carapebus,3,6,6,1,3,2,8,10,meio
-2017,Quadrangular de Descenso,6,Tigres do Brasil,4,2,6,0,2,4,4,14,meio
 2017,Primeira fase,1,Cabofriense,1,1,1,0,1,0,2,2,meio
 2017,Primeira fase,1,Tigres do Brasil,2,1,1,0,1,0,2,2,meio
 2017,Primeira fase,1,Bonsucesso,3,1,1,0,1,0,1,1,meio
@@ -2891,6 +2999,102 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2017,Primeira fase,5,Carapebus,4,6,5,1,3,1,6,6,meio
 2017,Primeira fase,5,Tigres do Brasil,5,5,5,1,2,2,7,8,meio
 2017,Primeira fase,5,Bonsucesso,6,2,5,0,2,3,4,10,meio
+2017,Torneio de rebaixamento,1,Cabofriense,1,3,1,1,0,0,2,1,meio
+2017,Torneio de rebaixamento,1,Carapebus,2,1,1,0,1,0,2,2,meio
+2017,Torneio de rebaixamento,1,Tigres do Brasil,3,1,1,0,1,0,2,2,meio
+2017,Torneio de rebaixamento,1,Bonsucesso,4,0,1,0,0,1,1,2,meio
+2017,Torneio de rebaixamento,2,Cabofriense,1,6,2,2,0,0,6,1,meio
+2017,Torneio de rebaixamento,2,Bonsucesso,2,3,2,1,0,1,2,2,meio
+2017,Torneio de rebaixamento,2,Carapebus,3,1,2,0,1,1,2,3,meio
+2017,Torneio de rebaixamento,2,Tigres do Brasil,4,1,2,0,1,1,2,6,meio
+2017,Torneio de rebaixamento,3,Cabofriense,1,7,3,2,1,0,7,2,meio
+2017,Torneio de rebaixamento,3,Bonsucesso,2,6,3,2,0,1,4,2,meio
+2017,Torneio de rebaixamento,3,Carapebus,3,2,3,0,2,1,3,4,meio
+2017,Torneio de rebaixamento,3,Tigres do Brasil,4,1,3,0,1,2,2,8,meio
+2017,Torneio de rebaixamento,4,Cabofriense,1,10,4,3,1,0,8,2,meio
+2017,Torneio de rebaixamento,4,Bonsucesso,2,6,4,2,0,2,4,3,meio
+2017,Torneio de rebaixamento,4,Carapebus,3,5,4,1,2,1,6,5,meio
+2017,Torneio de rebaixamento,4,Tigres do Brasil,4,1,4,0,1,3,3,11,meio
+2017,Torneio de rebaixamento,5,Cabofriense,1,13,5,4,1,0,11,3,meio
+2017,Torneio de rebaixamento,5,Bonsucesso,2,7,5,2,1,2,5,4,meio
+2017,Torneio de rebaixamento,5,Carapebus,3,6,5,1,3,1,7,6,meio
+2017,Torneio de rebaixamento,5,Tigres do Brasil,4,1,5,0,1,4,4,14,meio
+2017,Torneio de rebaixamento,6,Cabofriense,1,16,6,5,1,0,15,4,meio
+2017,Torneio de rebaixamento,6,Bonsucesso,2,8,6,2,2,2,5,4,meio
+2017,Torneio de rebaixamento,6,Carapebus,3,6,6,1,3,2,8,10,meio
+2017,Torneio de rebaixamento,6,Tigres do Brasil,4,2,6,0,2,4,4,14,meio
+2019,2º Turno,1,Flamengo,1,3,1,1,0,0,4,1,meio
+2019,2º Turno,1,Cabofriense,2,3,1,1,0,0,2,0,meio
+2019,2º Turno,1,Fluminense,3,3,1,1,0,0,2,0,meio
+2019,2º Turno,1,Volta Redonda,4,3,1,1,0,0,1,0,meio
+2019,2º Turno,1,Boavista-RJ,5,1,1,0,1,0,1,1,meio
+2019,2º Turno,1,Botafogo,6,1,1,0,1,0,1,1,meio
+2019,2º Turno,1,Madureira,7,1,1,0,1,0,1,1,meio
+2019,2º Turno,1,Vasco,8,1,1,0,1,0,1,1,meio
+2019,2º Turno,1,Resende,9,0,1,0,0,1,0,1,meio
+2019,2º Turno,1,Bangu,10,0,1,0,0,1,0,2,meio
+2019,2º Turno,1,Portuguesa-RJ,11,0,1,0,0,1,0,2,meio
+2019,2º Turno,1,Americano-RJ,12,0,1,0,0,1,1,4,meio
+2019,2º Turno,2,Flamengo,1,6,2,2,0,0,7,2,meio
+2019,2º Turno,2,Cabofriense,2,6,2,2,0,0,6,1,meio
+2019,2º Turno,2,Volta Redonda,3,6,2,2,0,0,2,0,meio
+2019,2º Turno,2,Fluminense,4,4,2,1,1,0,3,1,meio
+2019,2º Turno,2,Vasco,5,4,2,1,1,0,3,1,meio
+2019,2º Turno,2,Bangu,6,3,2,1,0,1,1,2,meio
+2019,2º Turno,2,Botafogo,7,1,2,0,1,1,1,2,meio
+2019,2º Turno,2,Madureira,8,1,2,0,1,1,1,2,meio
+2019,2º Turno,2,Resende,9,1,2,0,1,1,1,2,meio
+2019,2º Turno,2,Boavista-RJ,10,1,2,0,1,1,1,3,meio
+2019,2º Turno,2,Portuguesa-RJ,11,0,2,0,0,2,1,5,meio
+2019,2º Turno,2,Americano-RJ,12,0,2,0,0,2,2,8,meio
+2019,2º Turno,3,Flamengo,1,7,3,2,1,0,8,3,meio
+2019,2º Turno,3,Fluminense,2,7,3,2,1,0,5,2,meio
+2019,2º Turno,3,Cabofriense,3,6,3,2,0,1,7,3,meio
+2019,2º Turno,3,Volta Redonda,4,6,3,2,0,1,2,1,meio
+2019,2º Turno,3,Bangu,5,6,3,2,0,1,2,2,meio
+2019,2º Turno,3,Vasco,6,5,3,1,2,0,4,2,meio
+2019,2º Turno,3,Botafogo,7,4,3,1,1,1,3,3,meio
+2019,2º Turno,3,Resende,8,2,3,0,2,1,2,3,meio
+2019,2º Turno,3,Boavista-RJ,9,2,3,0,2,1,2,4,meio
+2019,2º Turno,3,Madureira,10,1,3,0,1,2,2,4,meio
+2019,2º Turno,3,Portuguesa-RJ,11,1,3,0,1,2,2,6,meio
+2019,2º Turno,3,Americano-RJ,12,1,3,0,1,2,3,9,meio
+2019,2º Turno,4,Cabofriense,1,9,4,3,0,1,9,3,meio
+2019,2º Turno,4,Bangu,2,9,4,3,0,1,5,2,meio
+2019,2º Turno,4,Flamengo,3,8,4,2,2,0,8,3,meio
+2019,2º Turno,4,Fluminense,4,8,4,2,2,0,6,3,meio
+2019,2º Turno,4,Volta Redonda,5,7,4,2,1,1,2,1,meio
+2019,2º Turno,4,Botafogo,6,5,4,1,2,1,4,4,meio
+2019,2º Turno,4,Vasco,7,5,4,1,2,1,4,4,meio
+2019,2º Turno,4,Boavista-RJ,8,5,4,1,2,1,3,4,meio
+2019,2º Turno,4,Madureira,9,4,4,1,1,2,4,4,meio
+2019,2º Turno,4,Resende,10,2,4,0,2,2,2,5,meio
+2019,2º Turno,4,Americano-RJ,11,1,4,0,1,3,3,10,meio
+2019,2º Turno,4,Portuguesa-RJ,12,1,4,0,1,3,2,9,meio
+2019,2º Turno,5,Bangu,1,12,5,4,0,1,7,2,meio
+2019,2º Turno,5,Flamengo,2,11,5,3,2,0,10,3,meio
+2019,2º Turno,5,Fluminense,3,11,5,3,2,0,9,3,meio
+2019,2º Turno,5,Cabofriense,4,10,5,3,1,1,10,4,meio
+2019,2º Turno,5,Botafogo,5,8,5,2,2,1,8,5,meio
+2019,2º Turno,5,Vasco,6,8,5,2,2,1,6,4,meio
+2019,2º Turno,5,Volta Redonda,7,8,5,2,2,1,3,2,meio
+2019,2º Turno,5,Boavista-RJ,8,5,5,1,2,2,3,7,meio
+2019,2º Turno,5,Madureira,9,4,5,1,1,3,4,6,meio
+2019,2º Turno,5,Resende,10,2,5,0,2,3,2,7,meio
+2019,2º Turno,5,Americano-RJ,11,1,5,0,1,4,3,12,meio
+2019,2º Turno,5,Portuguesa-RJ,12,1,5,0,1,4,3,13,meio
+2019,2º Turno,6,Bangu,1,15,6,5,0,1,9,3,meio
+2019,2º Turno,6,Flamengo,2,14,6,4,2,0,13,5,meio
+2019,2º Turno,6,Cabofriense,3,11,6,3,2,1,10,4,meio
+2019,2º Turno,6,Fluminense,4,11,6,3,2,1,11,6,meio
+2019,2º Turno,6,Botafogo,5,9,6,2,3,1,10,7,meio
+2019,2º Turno,6,Vasco,6,8,6,2,2,2,7,6,meio
+2019,2º Turno,6,Volta Redonda,7,8,6,2,2,2,5,6,meio
+2019,2º Turno,6,Boavista-RJ,8,8,6,2,2,2,7,9,meio
+2019,2º Turno,6,Madureira,9,5,6,1,2,3,4,6,meio
+2019,2º Turno,6,Portuguesa-RJ,10,4,6,1,1,4,5,14,meio
+2019,2º Turno,6,Resende,11,2,6,0,2,4,3,9,meio
+2019,2º Turno,6,Americano-RJ,12,2,6,0,2,4,5,14,meio
 2021,Fase preliminar,1,Americano-RJ,1,3,1,1,0,0,3,2,meio
 2021,Fase preliminar,1,Nova Iguaçu,2,3,1,1,0,0,1,0,meio
 2021,Fase preliminar,1,América-RJ,3,1,1,0,1,0,1,1,meio

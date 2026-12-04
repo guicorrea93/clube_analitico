@@ -28,7 +28,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1924 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1925 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1926 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1927 | RSSSF | 7 | 19 (0) | 85 | 2 | 0 / 2 | CRB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1927 | RSSSF | 7 | 19 (0) | 85 | 2 | 0 / 2 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1928 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1929 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1930 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -36,11 +36,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1935 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1936 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1937 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1938 | RSSSF | 6 | 31 (0) | 128 | 7 | 0 / 3 | CRB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1938 | RSSSF | 6 | 31 (0) | 128 | 7 | 0 / 3 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1939 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1940 | RSSSF | 6 | 25 (0) | 135 | 0 | 0 / 2 | CRB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1940 | RSSSF | 6 | 25 (0) | 132 | 0 | 0 / 2 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1941 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1942 | RSSSF | 4 | 18 (0) | 100 | 0 | 0 / 1 | CSA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1942 | RSSSF | 4 | 18 (0) | 94 | 0 | 1 / 0 | CSA | RSSSF (classificação geral publicada) |
 | 1944 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1945 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1946 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -51,7 +51,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1951 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1952 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1953 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1954 | RSSSF | 2 | 2 (0) | 9 | 0 | 0 / 0 | Ferroviário-AL | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1954 | RSSSF | 2 | 2 (0) | 9 | 0 | 0 / 0 | Ferroviário-AL | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1955 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1956 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1957 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -70,60 +70,60 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1970 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1971 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1972 | RSSSF | 8 | 76 (0) | 248 | 0 | 4 / 0 | CRB | RSSSF (classificação geral publicada) |
-| 1973 | RSSSF | 9 | 85 (0) | 212 | 0 | 2 / 0 | CRB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1973 | RSSSF | 9 | 85 (0) | 212 | 0 | 2 / 0 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1975 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1976 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1977 | RSSSF | 8 | 103 (0) | 232 | 0 | 8 / 1 | CRB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1977 | RSSSF | 8 | 103 (0) | 232 | 0 | 8 / 1 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1978 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1979 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1980 | RSSSF | 8 | 114 (0) | 282 | 1 | 7 / 0 | CSA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1980 | RSSSF | 8 | 114 (0) | 282 | 1 | 7 / 0 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1981 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1982 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1983 | RSSSF | 9 | 126 (0) | 327 | 0 | 3 / 4 | CRB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1984 | RSSSF | 9 | 117 (0) | 308 | 0 | 3 / 4 | CSA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1985 | RSSSF | 8 | 15 (0) | 27 | 0 | 0 / 0 | CSA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1986 | RSSSF | 8 | 74 (0) | 153 | 0 | 6 / 4 | CRB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1987 | RSSSF | 10 | 146 (0) | 318 | 0 | 3 / 3 | CRB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1988 | RSSSF | 10 | 204 (0) | 433 | 0 | 0 / 4 | CSA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1983 | RSSSF | 9 | 126 (0) | 327 | 0 | 3 / 4 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1984 | RSSSF | 8 | 33 (0) | 66 | 0 | 1 / 1 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1985 | RSSSF | 8 | 15 (0) | 27 | 0 | 0 / 0 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1986 | RSSSF | 8 | 74 (0) | 153 | 0 | 6 / 4 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1987 | RSSSF | 10 | 146 (0) | 315 | 0 | 3 / 3 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1988 | RSSSF | 10 | 204 (0) | 433 | 0 | 0 / 4 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1990 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1991 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1992 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1993 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1994 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1995 | RSSSF + ogol | 10 | 202 (202) | 543 | 0 | 5 / 0 | CRB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1996 | RSSSF + ogol | 12 | 146 (146) | 376 | 0 | 5 / 5 | CSA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF + ogol | 10 | 119 (117) | 341 | 0 | 2 / 8 | CSA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1998 | RSSSF + ogol | 12 | 146 (146) | 467 | 0 | 3 / 0 | CSA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF + ogol | 12 | 140 (139) | 344 | 0 | 1 / 1 | CSA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF + ogol | 9 | 87 (87) | 221 | 0 | 2 / 0 | ASA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF + ogol | 8 | 72 (71) | 173 | 0 | 3 / 1 | ASA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2002 | RSSSF + ogol | 8 | 99 (95) | 267 | 0 | 1 / 2 | CRB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2003 | RSSSF + ogol | 8 | 62 (62) | 177 | 177 | 1 / 1 | ASA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2004 | RSSSF + ogol | 8 | 74 (72) | 221 | 24 | 1 / 2 | Corinthians-AL | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2005 | RSSSF + ogol | 9 | 128 (128) | 388 | 272 | 0 / 0 | ASA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2006 | RSSSF + ogol | 10 | 162 (162) | 444 | 403 | 0 / 1 | Coruripe | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 10 | 120 (120) | 342 | 336 | 2 / 1 | Coruripe | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 10 | 95 (93) | 294 | 272 | 2 / 4 | CSA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2009 | RSSSF + ogol | 10 | 116 (102) | 332 | 213 | 3 / 2 | ASA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1995 | RSSSF + ogol | 10 | 202 (202) | 543 | 0 | 5 / 0 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1996 | RSSSF + ogol | 12 | 146 (146) | 376 | 0 | 5 / 5 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF + ogol | 10 | 119 (117) | 341 | 0 | 2 / 8 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1998 | RSSSF + ogol | 12 | 146 (146) | 467 | 0 | 3 / 0 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF + ogol | 12 | 140 (139) | 344 | 0 | 1 / 1 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF + ogol | 9 | 87 (87) | 221 | 0 | 2 / 0 | ASA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2001 | RSSSF + ogol | 8 | 72 (71) | 173 | 0 | 3 / 1 | ASA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2002 | RSSSF + ogol | 8 | 99 (95) | 267 | 0 | 1 / 2 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2003 | RSSSF + ogol | 8 | 62 (62) | 177 | 177 | 1 / 1 | ASA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF + ogol | 8 | 74 (72) | 221 | 24 | 1 / 2 | Corinthians-AL | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2005 | RSSSF + ogol | 9 | 128 (128) | 388 | 272 | 0 / 0 | ASA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF + ogol | 10 | 162 (162) | 444 | 403 | 0 / 1 | Coruripe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2007 | RSSSF + ogol | 10 | 120 (120) | 342 | 336 | 2 / 1 | Coruripe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 10 | 94 (94) | 295 | 250 | 2 / 4 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2009 | RSSSF + ogol | 10 | 102 (102) | 295 | 213 | 5 / 0 | ASA | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 10 | 98 (98) | 303 | 0 | 3 / 0 | Murici | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 10 | 98 (98) | 300 | 26 | 2 / 0 | ASA | RSSSF (classificação geral publicada) |
-| 2012 | RSSSF + ogol | 10 | 104 (104) | 313 | 3 | 4 / 2 | CRB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 10 | 104 (92) | 290 | 287 | 4 / 3 | CRB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2014 | RSSSF + ogol | 10 | 90 (90) | 230 | 73 | 1 / 0 | Coruripe | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2015 | RSSSF + ogol | 9 | 73 (73) | 172 | 152 | 1 / 2 | CRB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2016 | RSSSF + ogol | 10 | 83 (83) | 206 | 201 | 4 / 2 | CRB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2017 | RSSSF + ogol | 10 | 85 (85) | 199 | 199 | 8 / 0 | CRB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2018 | RSSSF + ogol | 9 | 42 (42) | 101 | 46 | 1 / 0 | CSA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2019 | RSSSF + ogol | 8 | 36 (36) | 99 | 89 | 5 / 0 | CSA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2020 | RSSSF + ogol | 8 | 34 (34) | 69 | 0 | 2 / 1 | CRB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2021 | RSSSF + ogol | 9 | 47 (46) | 107 | 0 | 0 / 2 | CSA | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2022 | RSSSF + ogol | 8 | 39 (38) | 99 | 0 | 2 / 0 | CRB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2023 | RSSSF + ogol | 8 | 36 (36) | 89 | 0 | 0 / 0 | CRB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2024 | RSSSF + ogol | 8 | 36 (36) | 74 | 69 | 2 / 0 | CRB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2025 | RSSSF + ogol | 7 | 36 (36) | 62 | 0 | 0 / 1 | CRB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2026 | RSSSF + ogol | 8 | 34 (34) | 70 | 70 | 4 / 0 | CRB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2012 | RSSSF + ogol | 10 | 104 (104) | 313 | 3 | 4 / 2 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 10 | 104 (92) | 290 | 287 | 4 / 3 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2014 | RSSSF + ogol | 10 | 90 (90) | 230 | 73 | 1 / 0 | Coruripe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2015 | RSSSF + ogol | 9 | 73 (73) | 172 | 152 | 1 / 2 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2016 | RSSSF + ogol | 10 | 83 (83) | 206 | 201 | 4 / 2 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2017 | RSSSF + ogol | 10 | 85 (85) | 199 | 199 | 8 / 0 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2018 | RSSSF + ogol | 9 | 42 (42) | 101 | 46 | 1 / 0 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2019 | RSSSF + ogol | 8 | 36 (36) | 99 | 89 | 5 / 0 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2020 | RSSSF + ogol | 8 | 34 (34) | 69 | 0 | 2 / 1 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2021 | RSSSF + ogol | 9 | 47 (46) | 104 | 0 | 0 / 2 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol | 8 | 39 (38) | 99 | 0 | 2 / 0 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2023 | RSSSF + ogol | 8 | 36 (36) | 89 | 0 | 0 / 0 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2024 | RSSSF + ogol | 8 | 36 (36) | 74 | 69 | 2 / 0 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2025 | RSSSF + ogol | 7 | 36 (36) | 62 | 0 | 0 / 1 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2026 | RSSSF + ogol | 8 | 34 (34) | 70 | 70 | 4 / 0 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
 ## Conferência e correções, ano a ano
 
@@ -188,7 +188,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Uruguai — clube que o ogol não tem; entra só pela RSSSF
 - Vera Cruz — clube que o ogol não tem; entra só pela RSSSF
 - campeão pela lista oficial, CRB; o 1º pela soma dos jogos da última fase é CSA (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): CSA
 
 ### 1928
 
@@ -237,7 +236,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Santa Cruz — clube que o ogol não tem; entra só pela RSSSF
 - Vasco da Gama — clube que o ogol não tem; entra só pela RSSSF
 - campeão pela lista oficial, CRB; o 1º pela soma dos jogos da última fase é ? (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): CSA
 
 ### 1939
 
@@ -245,8 +243,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1940
 
-- tabela publicada x jogos — 1º Turno / -: Barroso tabela [5, 2, 0, 3, 7, 12] jogos [5, 1, 0, 4, 5, 15] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 1º Turno / -: Santa Cruz-AL tabela [5, 0, 2, 3, 8, 20] jogos [5, 1, 2, 2, 11, 18] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 1º Turno / -: Barroso tabela [5, 2, 0, 3, 7, 12] jogos [5, 1, 0, 4, 5, 12] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 1º Turno / -: Santa Cruz-AL tabela [5, 0, 2, 3, 8, 20] jogos [5, 1, 2, 2, 8, 18] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / -: Nordeste tabela [5, 1, 3, 1, 13, 15] jogos [4, 0, 3, 1, 11, 15] — a tabela conta 5 jogos e as fontes trazem 4
 - tabela publicada x jogos — 2º Turno / -: Barroso tabela [3, 0, 0, 3, 0, 7] jogos [2, 0, 0, 2, 0, 5] — a tabela conta 3 jogos e as fontes trazem 2
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Barroso
@@ -262,7 +260,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Santa Cruz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Cruz-AL)
 - Vasco da Gama — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco da Gama-AL)
 - campeão pela lista oficial, CRB; o 1º pela soma dos jogos da última fase é ? (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): CSA
 
 ### 1941
 
@@ -270,9 +267,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1942
 
-- tabela publicada x jogos — Terceira fase / -: CRB tabela [9, 6, 0, 3, 28, 15] jogos [9, 6, 0, 3, 31, 15] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Terceira fase / -: Santa Cruz-AL tabela [9, 4, 1, 4, 24, 22] jogos [9, 4, 1, 4, 27, 22] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Terceira fase / -: Barroso tabela [9, 0, 0, 9, 10, 41] jogos [9, 0, 0, 9, 10, 47] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Barroso
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CRB
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CSA
@@ -282,7 +276,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - CSA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (CSA)
 - Santa Cruz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Cruz-AL)
 - campeão pela lista oficial, CSA; o 1º pela soma dos jogos da última fase é ? (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): CRB
 
 ### 1944
 
@@ -340,7 +333,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - 29 de Setembro — clube que o ogol não tem; entra só pela RSSSF
 - Ferroviário — clube que o ogol não tem; entra só pela RSSSF
 - campeão pela lista oficial, Ferroviário-AL; o 1º pela soma dos jogos da última fase é ? (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): 29 de Setembro
 
 ### 1955
 
@@ -427,7 +419,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-AL)
 - Guarani — clube que o ogol não tem; entra só pela RSSSF
 - campeão pela lista oficial, CRB; o 1º pela soma dos jogos da última fase é ? (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): CSA
 
 ### 1973
 
@@ -503,7 +494,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-AL)
 - Penedense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Penedense)
 - vencedor da final pelos jogos (CRB) diferente do campeão oficial (CSA); fica o oficial
-- vice pela Wikipédia (sem final de dois clubes): CRB
 
 ### 1981
 
@@ -549,27 +539,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1984
 
-- tabela publicada x jogos — Fase final / -: CRB tabela [3, 3, 0, 0, 4, 0] jogos [9, 5, 2, 2, 17, 7] — a tabela conta 3 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase final / -: CSE tabela [3, 1, 1, 1, 3, 2] jogos [9, 0, 3, 6, 4, 17] — a tabela conta 3 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase final / -: ASA tabela [3, 0, 2, 1, 1, 3] jogos [8, 3, 2, 3, 10, 13] — a tabela conta 3 jogos e as fontes trazem 8
-- tabela publicada x jogos — Fase final / -: CSA tabela [3, 0, 1, 2, 0, 3] jogos [8, 4, 3, 1, 10, 4] — a tabela conta 3 jogos e as fontes trazem 8
-- tabela publicada x jogos — Fase final / -: CRB tabela [3, 2, 1, 0, 7, 2] jogos [9, 5, 2, 2, 17, 7] — a tabela conta 3 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase final / -: CSA tabela [3, 1, 1, 1, 1, 2] jogos [8, 4, 3, 1, 10, 4] — a tabela conta 3 jogos e as fontes trazem 8
-- tabela publicada x jogos — Fase final / -: ASA tabela [3, 1, 1, 1, 3, 3] jogos [8, 3, 2, 3, 10, 13] — a tabela conta 3 jogos e as fontes trazem 8
-- tabela publicada x jogos — Fase final / -: CSE tabela [3, 0, 1, 2, 0, 4] jogos [9, 0, 3, 6, 4, 17] — a tabela conta 3 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase final / -: CRB tabela [3, 2, 1, 0, 6, 2] jogos [9, 5, 2, 2, 17, 7] — a tabela conta 3 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase final / -: CSA tabela [3, 1, 2, 0, 5, 1] jogos [8, 4, 3, 1, 10, 4] — a tabela conta 3 jogos e as fontes trazem 8
-- tabela publicada x jogos — Fase final / -: CSE tabela [3, 0, 2, 1, 4, 6] jogos [9, 0, 3, 6, 4, 17] — a tabela conta 3 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase final / -: ASA tabela [3, 0, 1, 2, 3, 9] jogos [8, 3, 2, 3, 10, 13] — a tabela conta 3 jogos e as fontes trazem 8
-- tabela publicada x jogos — Fase final / -: CRB tabela [34, 24, 8, 2, 71, 14] jogos [33, 21, 9, 3, 69, 15] — a tabela conta 34 jogos e as fontes trazem 33
-- tabela publicada x jogos — Fase final / -: CSA tabela [34, 15, 12, 7, 67, 22] jogos [32, 18, 10, 4, 67, 13] — a tabela conta 34 jogos e as fontes trazem 32
-- tabela publicada x jogos — Fase final / -: ASA tabela [33, 15, 11, 7, 58, 38] jogos [30, 15, 9, 6, 57, 33] — a tabela conta 33 jogos e as fontes trazem 30
-- tabela publicada x jogos — Fase final / -: CSE tabela [32, 13, 13, 6, 46, 29] jogos [30, 12, 8, 10, 38, 32] — a tabela conta 32 jogos e as fontes trazem 30
-- tabela publicada x jogos — Fase final / -: São Sebastião tabela [23, 8, 3, 12, 25, 47] jogos [15, 6, 1, 8, 17, 32] — a tabela conta 23 jogos e as fontes trazem 15
-- tabela publicada x jogos — Fase final / -: Ferroviário-AL tabela [23, 5, 6, 12, 18, 33] jogos [22, 7, 3, 12, 20, 36] — a tabela conta 23 jogos e as fontes trazem 22
-- tabela publicada x jogos — Fase final / -: Penedense tabela [23, 5, 5, 13, 19, 31] jogos [22, 4, 3, 15, 13, 34] — a tabela conta 23 jogos e as fontes trazem 22
-- tabela publicada x jogos — Fase final / -: Capelense-AL tabela [22, 4, 5, 13, 15, 46] jogos [21, 3, 4, 14, 15, 54] — a tabela conta 22 jogos e as fontes trazem 21
-- tabela publicada x jogos — Fase final / -: São Domingos tabela [24, 1, 5, 18, 9, 68] jogos [23, 3, 3, 17, 12, 59] — a tabela conta 24 jogos e as fontes trazem 23
+- tabela publicada x jogos — Fase final / -: CRB tabela [3, 3, 0, 0, 4, 0] jogos [3, 1, 0, 2, 4, 3] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: CSE tabela [3, 1, 1, 1, 3, 2] jogos [3, 0, 0, 3, 0, 7] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: ASA tabela [3, 0, 2, 1, 1, 3] jogos [3, 2, 0, 1, 4, 2] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: CSA tabela [3, 0, 1, 2, 0, 3] jogos [3, 3, 0, 0, 5, 1] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): ASA
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CRB
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CSA
@@ -577,7 +550,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Capelense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ferroviário
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Penedense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): São Sebastião
 - ASA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (ASA)
 - CRB — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (CRB)
 - CSA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (CSA)
@@ -585,8 +557,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Capelense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Capelense-AL)
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-AL)
 - Penedense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Penedense)
-- São Sebastião — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Sebastião)
-- final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, CSA
 
 ### 1985
 
@@ -605,7 +575,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-AL)
 - Penedense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Penedense)
 - campeão pela lista oficial, CSA; o 1º pela soma dos jogos da última fase é CRB (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): CRB
 
 ### 1986
 
@@ -638,22 +607,21 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Capelense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Capelense-AL)
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-AL)
 - Penedense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Penedense)
-- vice pela Wikipédia (sem final de dois clubes): CSA
 
 ### 1987
 
 - tabela publicada x jogos — 1º Turno / -: CSE tabela [9, 4, 2, 3, 9, 10] jogos [8, 3, 2, 3, 9, 10] — a tabela conta 9 jogos e as fontes trazem 8
 - tabela publicada x jogos — 1º Turno / -: Comercial-AL tabela [9, 2, 1, 6, 12, 13] jogos [8, 2, 1, 5, 12, 13] — a tabela conta 9 jogos e as fontes trazem 8
 - tabela publicada x jogos — 2º Turno - Final / -: CRB tabela [18, 6, 9, 3, 20, 14] jogos [38, 20, 11, 7, 52, 28] — a tabela conta 18 jogos e as fontes trazem 38
-- tabela publicada x jogos — 2º Turno - Final / -: CSA tabela [18, 6, 9, 3, 17, 14] jogos [34, 10, 15, 9, 27, 24] — a tabela conta 18 jogos e as fontes trazem 34
+- tabela publicada x jogos — 2º Turno - Final / -: CSA tabela [18, 6, 9, 3, 17, 14] jogos [34, 10, 15, 9, 24, 24] — a tabela conta 18 jogos e as fontes trazem 34
 - tabela publicada x jogos — 2º Turno - Final / -: Penedense tabela [18, 6, 7, 5, 18, 18] jogos [33, 8, 8, 17, 29, 49] — a tabela conta 18 jogos e as fontes trazem 33
-- tabela publicada x jogos — 2º Turno - Final / -: CSE tabela [18, 6, 7, 5, 16, 17] jogos [37, 14, 13, 10, 36, 32] — a tabela conta 18 jogos e as fontes trazem 37
+- tabela publicada x jogos — 2º Turno - Final / -: CSE tabela [18, 6, 7, 5, 16, 17] jogos [37, 14, 13, 10, 36, 29] — a tabela conta 18 jogos e as fontes trazem 37
 - tabela publicada x jogos — 2º Turno - Final / -: Comercial-AL tabela [18, 7, 4, 7, 23, 21] jogos [32, 10, 8, 14, 38, 43] — a tabela conta 18 jogos e as fontes trazem 32
 - tabela publicada x jogos — 2º Turno - Final / -: Capelense-AL tabela [18, 5, 8, 5, 20, 18] jogos [24, 5, 11, 8, 22, 27] — a tabela conta 18 jogos e as fontes trazem 24
 - tabela publicada x jogos — 1º Turno / -: CRB tabela [10, 8, 0, 2, 15, 5] jogos [38, 20, 11, 7, 52, 28] — a tabela conta 10 jogos e as fontes trazem 38
 - tabela publicada x jogos — 1º Turno / -: ASA tabela [10, 4, 3, 3, 16, 13] jogos [40, 22, 12, 6, 65, 33] — a tabela conta 10 jogos e as fontes trazem 40
-- tabela publicada x jogos — 1º Turno / -: CSE tabela [10, 4, 3, 3, 9, 7] jogos [37, 14, 13, 10, 36, 32] — a tabela conta 10 jogos e as fontes trazem 37
-- tabela publicada x jogos — 1º Turno / -: CSA tabela [10, 3, 3, 4, 6, 7] jogos [34, 10, 15, 9, 27, 24] — a tabela conta 10 jogos e as fontes trazem 34
+- tabela publicada x jogos — 1º Turno / -: CSE tabela [10, 4, 3, 3, 9, 7] jogos [37, 14, 13, 10, 36, 29] — a tabela conta 10 jogos e as fontes trazem 37
+- tabela publicada x jogos — 1º Turno / -: CSA tabela [10, 3, 3, 4, 6, 7] jogos [34, 10, 15, 9, 24, 24] — a tabela conta 10 jogos e as fontes trazem 34
 - tabela publicada x jogos — 1º Turno / -: Comercial-AL tabela [9, 2, 3, 4, 7, 10] jogos [32, 10, 8, 14, 38, 43] — a tabela conta 9 jogos e as fontes trazem 32
 - tabela publicada x jogos — 1º Turno / -: Penedense tabela [9, 2, 0, 7, 7, 18] jogos [33, 8, 8, 17, 29, 49] — a tabela conta 9 jogos e as fontes trazem 33
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): ASA
@@ -671,7 +639,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-AL)
 - Penedense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Penedense)
 - campeão pela lista oficial, CRB; o 1º pela soma dos jogos da última fase é CSE (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): CSE
+- vice pela Wikipédia: CSE (Futebol Nacional (CSE¹) e Wikipédia (CSE); o 2º da tabela é o ASA)
 
 ### 1988
 
@@ -711,7 +679,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Capelense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Capelense-AL)
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-AL)
 - Penedense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Penedense)
-- vice pela Wikipédia (sem final de dois clubes): São Domingos
 
 ### 1989
 
@@ -740,7 +707,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1995
 
 - placar diferente no ogol — CSA x CRB (1995-08-15): RSSSF 2-2, ogol 1-1; fica o da RSSSF
-- vice pela Wikipédia (sem final de dois clubes): CSA
 
 ### 1996
 
@@ -850,7 +816,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 22 jogos (ex.: Murici x Corinthians-AL, ogol 2001-04-18); fica a do ogol
 - jogo só no ogol, incluído em First Phase: Corinthians-AL 1-1 Penedense (2001-04-18)
 - só na RSSSF (não achado no ogol): Corinthians-AL 3-0 Penedense (2001-07-12)
-- vice pela Wikipédia (sem final de dois clubes): CSA
 
 ### 2002
 
@@ -862,7 +827,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Murici None-None Penedense (2002-06-09)
 - só na RSSSF (não achado no ogol): Bom Jesus-AL None-None Capela (2002-06-09)
 - só na RSSSF (não achado no ogol): Corinthians-AL None-None Murici (2002-06-29)
-- vice pela Wikipédia (sem final de dois clubes): CSA
 
 ### 2003
 
@@ -926,7 +890,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Second Phase: ASA 2-0 Penedense (2005-06-16)
 - jogo só no ogol, incluído em Second Phase Finals: ASA 1-1 Coruripe (2005-06-22)
 - jogo só no ogol, incluído em Second Stage Decision: ASA 0-0 Coruripe (2005-06-29)
-- vice pela Wikipédia (sem final de dois clubes): Coruripe
 
 ### 2006
 
@@ -948,121 +911,40 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2007
 
-- tabela publicada x jogos — Primeira fase / -: ASA tabela [28, 8, 12, 8, 46, 49] jogos [28, 8, 12, 8, 46, 50] — placar diverge entre RSSSF e ogol em Corinthians-AL x ASA (3-3 x 2-3) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Primeira fase / -: Igaci tabela [18, 5, 5, 8, 25, 30] jogos [18, 5, 5, 8, 24, 29] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase única / -: ASA tabela [28, 8, 12, 8, 46, 49] jogos [28, 8, 12, 8, 46, 50] — placar diverge entre RSSSF e ogol em Corinthians-AL x ASA (3-3 x 2-3) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Fase única / -: Igaci tabela [18, 5, 5, 8, 25, 30] jogos [18, 5, 5, 8, 24, 29] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar diferente no ogol — Corinthians-AL x ASA (2007-04-28): RSSSF 3-3, ogol 2-3; fica o da RSSSF
-- vice pela Wikipédia (sem final de dois clubes): Corinthians-AL
+- vice pela Wikipédia: Corinthians-AL (Futebol Nacional (Corinthians) e Wikipédia (Corinthians); o 2º da tabela é o CRB)
 
 ### 2008
 
-- tabela publicada x jogos — Primeira fase / -: ASA tabela [24, 10, 8, 6, 45, 29] jogos [28, 10, 10, 8, 46, 34] — a tabela conta 24 jogos e as fontes trazem 28
-- tabela publicada x jogos — Primeira fase / -: CSA tabela [22, 10, 5, 7, 37, 25] jogos [24, 12, 5, 7, 42, 26] — a tabela conta 22 jogos e as fontes trazem 24
-- tabela publicada x jogos — Primeira fase / -: CRB tabela [18, 5, 9, 4, 37, 30] jogos [19, 6, 10, 3, 34, 26] — a tabela conta 18 jogos e as fontes trazem 19
-- tabela publicada x jogos — Primeira fase / -: Ipanema-AL tabela [16, 6, 3, 7, 24, 33] jogos [17, 5, 4, 8, 20, 30] — a tabela conta 16 jogos e as fontes trazem 17
-- tabela publicada x jogos — Primeira fase / -: Igaci tabela [18, 5, 5, 8, 15, 22] jogos [18, 5, 5, 8, 21, 37] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / -: Coruripe tabela [18, 5, 5, 8, 33, 29] jogos [19, 6, 5, 8, 33, 29] — a tabela conta 18 jogos e as fontes trazem 19
-- tabela publicada x jogos — Primeira fase / -: Santa Rita tabela [16, 4, 3, 9, 29, 42] jogos [17, 5, 3, 9, 29, 42] — a tabela conta 16 jogos e as fontes trazem 17
+- tabela publicada x jogos — Fase única / -: ASA tabela [24, 10, 8, 6, 45, 29] jogos [28, 10, 10, 8, 46, 34] — a tabela conta 24 jogos e as fontes trazem 28
+- tabela publicada x jogos — Fase única / -: CSA tabela [22, 10, 5, 7, 37, 25] jogos [24, 12, 5, 7, 42, 26] — a tabela conta 22 jogos e as fontes trazem 24
+- tabela publicada x jogos — Fase única / -: CRB tabela [18, 5, 9, 4, 37, 30] jogos [20, 6, 10, 4, 37, 30] — a tabela conta 18 jogos e as fontes trazem 20
+- tabela publicada x jogos — Fase única / -: Ipanema-AL tabela [16, 6, 3, 7, 24, 33] jogos [18, 6, 4, 8, 24, 33] — a tabela conta 16 jogos e as fontes trazem 18
+- tabela publicada x jogos — Fase única / -: Igaci tabela [18, 5, 5, 8, 15, 22] jogos [18, 5, 5, 8, 21, 37] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase única / -: Coruripe tabela [18, 5, 5, 8, 33, 29] jogos [18, 5, 5, 8, 31, 28] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase única / -: Santa Rita tabela [16, 4, 3, 9, 29, 42] jogos [16, 4, 3, 9, 27, 41] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 1º Turno / Grupo A: Corinthians-AL tabela [6, 3, 2, 1, 16, 8] jogos [8, 5, 2, 1, 17, 9] — a tabela conta 6 jogos e as fontes trazem 8
 - tabela publicada x jogos — 1º Turno / Grupo A: ASA tabela [6, 2, 2, 2, 10, 8] jogos [8, 2, 4, 2, 10, 8] — a tabela conta 6 jogos e as fontes trazem 8
-- tabela publicada x jogos — 1º Turno / Grupo A: Ipanema-AL tabela [6, 2, 2, 2, 10, 14] jogos [7, 1, 3, 3, 6, 11] — a tabela conta 6 jogos e as fontes trazem 7
-- tabela publicada x jogos — 1º Turno / Grupo A: CRB tabela [6, 0, 4, 2, 13, 15] jogos [7, 1, 5, 1, 10, 11] — a tabela conta 6 jogos e as fontes trazem 7
-- tabela publicada x jogos — 2º Turno / -: Coruripe tabela [8, 3, 1, 4, 15, 15] jogos [9, 4, 1, 4, 15, 15] — a tabela conta 8 jogos e as fontes trazem 9
-- tabela publicada x jogos — 2º Turno / -: Santa Rita tabela [8, 1, 3, 4, 15, 20] jogos [17, 5, 3, 9, 29, 42] — a tabela conta 8 jogos e as fontes trazem 17
-- jogo anulado ou cancelado fica de fora: CRB 3-4 Ipanema (2008-01-20) [(Cancelled)]
-- jogo do ogol tirado junto com o da RSSSF: CRB 3-4 Ipanema (2008-01-20)
+- tabela publicada x jogos — 1º Turno / Grupo A: Ipanema-AL tabela [6, 2, 2, 2, 10, 14] jogos [8, 2, 3, 3, 10, 14] — a tabela conta 6 jogos e as fontes trazem 8
+- tabela publicada x jogos — 1º Turno / Grupo A: CRB tabela [6, 0, 4, 2, 13, 15] jogos [8, 1, 5, 2, 13, 15] — a tabela conta 6 jogos e as fontes trazem 8
+- tabela publicada x jogos — 2º Turno / -: Coruripe tabela [8, 3, 1, 4, 15, 15] jogos [8, 3, 1, 4, 13, 14] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — 2º Turno / -: Santa Rita tabela [8, 1, 3, 4, 15, 20] jogos [16, 4, 3, 9, 27, 41] — a tabela conta 8 jogos e as fontes trazem 16
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 8 jogos (ex.: ASA x Corinthians-AL, ogol 2008-03-02); fica a do ogol
-- só na RSSSF (não achado no ogol): Santa Rita 2-1 Penedense (2008-03-13)
-- só na RSSSF (não achado no ogol): Coruripe 2-1 Penedense (2008-03-16)
+- jogo só no ogol, incluído em 1. Turno / Group A: Penedense 1-1 CRB (2008-01-12)
+- jogo só no ogol, incluído em 1. Turno / Group A: Ipanema-AL 0-0 Penedense (2008-01-16)
+- jogo só no ogol, incluído em 1. Turno / Group A: CRB 3-4 Ipanema-AL (2008-01-20)
+- jogo só no ogol, incluído em 1. Turno / Group A: Corinthians-AL 2-1 Penedense (2008-01-27)
+- jogo só no ogol, incluído em 1. Turno / Group A: CRB 2-0 Penedense (2008-01-30)
+- jogo só no ogol, incluído em 1. Turno / Group A: Penedense 2-1 Ipanema-AL (2008-02-07)
+- jogo só no ogol, incluído em 1. Turno / Group A: ASA 1-1 Penedense (2008-02-10)
+- jogo só no ogol, incluído em 1. Turno / Group A: Penedense 1-3 Corinthians-AL (2008-02-17)
 
 ### 2009
 
-- tabela publicada x jogos — 2º Turno / -: Coruripe tabela [10, 4, 0, 6, 14, 13] jogos [12, 5, 0, 7, 16, 15] — a tabela conta 10 jogos e as fontes trazem 12
-- tabela publicada x jogos — 2º Turno / -: CSA tabela [10, 3, 1, 6, 13, 20] jogos [14, 4, 1, 9, 18, 29] — a tabela conta 10 jogos e as fontes trazem 14
-- tabela publicada x jogos — 2º Turno / -: Ipanema-AL tabela [10, 3, 0, 7, 9, 16] jogos [11, 3, 0, 8, 9, 18] — a tabela conta 10 jogos e as fontes trazem 11
-- tabela publicada x jogos — 2º Turno / -: Capelense-AL tabela [10, 2, 1, 7, 12, 22] jogos [13, 3, 1, 9, 16, 29] — a tabela conta 10 jogos e as fontes trazem 13
-- tabela publicada x jogos — 2º Turno / -: Igaci tabela [10, 7, 1, 2, 20, 11] jogos [23, 9, 3, 11, 30, 31] — a tabela conta 10 jogos e as fontes trazem 23
-- tabela publicada x jogos — 2º Turno / -: ASA tabela [10, 6, 1, 3, 21, 16] jogos [31, 18, 5, 8, 55, 38] — a tabela conta 10 jogos e as fontes trazem 31
-- tabela publicada x jogos — 2º Turno / -: CRB tabela [10, 6, 1, 3, 15, 12] jogos [20, 11, 3, 6, 33, 28] — a tabela conta 10 jogos e as fontes trazem 20
-- tabela publicada x jogos — 2º Turno / -: Murici tabela [10, 5, 0, 5, 17, 13] jogos [22, 11, 2, 9, 36, 28] — a tabela conta 10 jogos e as fontes trazem 22
-- tabela publicada x jogos — 2º Turno / -: CSE tabela [10, 4, 1, 5, 14, 16] jogos [20, 7, 4, 9, 28, 32] — a tabela conta 10 jogos e as fontes trazem 20
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Corinthians-AL x ASA, ogol 2009-03-12); fica a do ogol
-- ano errado na data da RSSSF — Ipanema-AL 3-1 ASA: RSSSF 2008-02-26, ogol 2009-02-26; fica a do ogol
-- ano errado na data da RSSSF — Murici 0-0 Corinthians-AL: RSSSF 2008-02-26, ogol 2009-02-26; fica a do ogol
-- ano errado na data da RSSSF — ASA 3-1 Ipanema-AL: RSSSF 2008-03-01, ogol 2009-03-01; fica a do ogol
-- ano errado na data da RSSSF — Corinthians-AL 3-0 Murici: RSSSF 2008-03-01, ogol 2009-03-01; fica a do ogol
-- ano errado na data da RSSSF — ASA 1-2 Corinthians-AL: RSSSF 2008-03-08, ogol 2009-03-08; fica a do ogol
-- ano errado na data da RSSSF — CSA 1-2 Igaci: RSSSF 2008-03-14, ogol 2009-03-14; fica a do ogol
-- ano errado na data da RSSSF — Corinthians-AL 2-1 Murici: RSSSF 2008-03-15, ogol 2009-03-15; fica a do ogol
-- ano errado na data da RSSSF — Ipanema-AL 1-2 ASA: RSSSF 2008-03-15, ogol 2009-03-15; fica a do ogol
-- ano errado na data da RSSSF — Coruripe 3-0 CSE: RSSSF 2008-03-15, ogol 2009-03-15; fica a do ogol
-- ano errado na data da RSSSF — Capelense-AL 0-2 CRB: RSSSF 2008-03-15, ogol 2009-03-15; fica a do ogol
-- ano errado na data da RSSSF — CRB 2-2 Corinthians-AL: RSSSF 2008-03-21, ogol 2009-03-21; fica a do ogol
-- ano errado na data da RSSSF — Igaci 2-0 Ipanema-AL: RSSSF 2008-03-22, ogol 2009-03-22; fica a do ogol
-- ano errado na data da RSSSF — CSE 1-1 CSA: RSSSF 2008-03-22, ogol 2009-03-22; fica a do ogol
-- ano errado na data da RSSSF — Murici 2-1 Coruripe: RSSSF 2008-03-22, ogol 2009-03-22; fica a do ogol
-- ano errado na data da RSSSF — ASA 3-0 Capelense-AL: RSSSF 2008-03-22, ogol 2009-03-22; fica a do ogol
-- ano errado na data da RSSSF — Ipanema-AL 2-1 CSE: RSSSF 2008-03-25, ogol 2009-03-25; fica a do ogol
-- ano errado na data da RSSSF — Corinthians-AL 1-0 Igaci: RSSSF 2008-03-25, ogol 2009-03-25; fica a do ogol
-- ano errado na data da RSSSF — Coruripe 1-0 CRB: RSSSF 2008-03-25, ogol 2009-03-25; fica a do ogol
-- ano errado na data da RSSSF — CSA 2-1 ASA: RSSSF 2008-03-25, ogol 2009-03-25; fica a do ogol
-- ano errado na data da RSSSF — Capelense-AL 1-0 Murici: RSSSF 2008-03-25, ogol 2009-03-25; fica a do ogol
-- ano errado na data da RSSSF — CRB 2-0 Ipanema-AL: RSSSF 2008-03-28, ogol 2009-03-28; fica a do ogol
-- ano errado na data da RSSSF — Igaci 3-2 Capelense-AL: RSSSF 2008-03-28, ogol 2009-03-28; fica a do ogol
-- ano errado na data da RSSSF — CSE 0-1 Corinthians-AL: RSSSF 2008-03-28, ogol 2009-03-28; fica a do ogol
-- ano errado na data da RSSSF — ASA 1-3 Coruripe: RSSSF 2008-03-28, ogol 2009-03-28; fica a do ogol
-- ano errado na data da RSSSF — Murici 3-0 CSA: RSSSF 2008-03-29, ogol 2009-03-29; fica a do ogol
-- ano errado na data da RSSSF — Ipanema-AL 0-2 Murici: RSSSF 2008-04-02, ogol 2009-04-02; fica a do ogol
-- ano errado na data da RSSSF — Capelense-AL 1-2 CSE: RSSSF 2008-04-02, ogol 2009-04-02; fica a do ogol
-- ano errado na data da RSSSF — ASA 2-1 Ipanema-AL: RSSSF 2008-04-04, ogol 2009-04-04; fica a do ogol
-- ano errado na data da RSSSF — Murici 1-4 Corinthians-AL: RSSSF 2008-04-05, ogol 2009-04-05; fica a do ogol
-- ano errado na data da RSSSF — CSE 3-2 Coruripe: RSSSF 2008-04-05, ogol 2009-04-05; fica a do ogol
-- ano errado na data da RSSSF — Corinthians-AL 3-4 ASA: RSSSF 2008-04-08, ogol 2009-04-08; fica a do ogol
-- ano errado na data da RSSSF — Corinthians-AL 1-0 CRB: RSSSF 2008-04-16, ogol 2009-04-16; fica a do ogol
-- ano errado na data da RSSSF — Ipanema-AL 0-2 Igaci: RSSSF 2008-04-16, ogol 2009-04-16; fica a do ogol
-- ano errado na data da RSSSF — CRB 2-1 Coruripe: RSSSF 2008-04-19, ogol 2009-04-19; fica a do ogol
-- ano errado na data da RSSSF — Igaci 3-0 Corinthians-AL: RSSSF 2008-04-19, ogol 2009-04-19; fica a do ogol
-- ano errado na data da RSSSF — Ipanema-AL 4-1 CRB: RSSSF 2008-04-26, ogol 2009-04-26; fica a do ogol
-- ano errado na data da RSSSF — Corinthians-AL 4-3 CSE: RSSSF 2008-04-26, ogol 2009-04-26; fica a do ogol
-- ano errado na data da RSSSF — Coruripe 1-2 ASA: RSSSF 2008-04-26, ogol 2009-04-26; fica a do ogol
-- ano errado na data da RSSSF — Capelense-AL 4-4 Igaci: RSSSF 2008-04-26, ogol 2009-04-26; fica a do ogol
-- ano errado na data da RSSSF — CSA 3-2 Murici: RSSSF 2008-04-26, ogol 2009-04-26; fica a do ogol
-- ano errado na data da RSSSF — ASA 2-2 Corinthians-AL: RSSSF 2008-05-03, ogol 2009-05-03; fica a do ogol
-- ano errado na data da RSSSF — Murici 0-1 Ipanema-AL: RSSSF 2008-05-03, ogol 2009-05-03; fica a do ogol
-- ano errado na data da RSSSF — CRB 2-1 CSA: RSSSF 2008-05-03, ogol 2009-05-03; fica a do ogol
-- ano errado na data da RSSSF — Igaci 1-0 Coruripe: RSSSF 2008-05-03, ogol 2009-05-03; fica a do ogol
-- ano errado na data da RSSSF — CSE 1-0 Capelense-AL: RSSSF 2008-05-03, ogol 2009-05-03; fica a do ogol
-- ano errado na data da RSSSF — Corinthians-AL 1-2 Coruripe: RSSSF 2008-05-10, ogol 2009-05-10; fica a do ogol
-- ano errado na data da RSSSF — Igaci 1-2 ASA: RSSSF 2008-05-10, ogol 2009-05-10; fica a do ogol
-- jogo só no ogol, incluído em Second Stage - First Phase: CSA 1-2 CRB (2009-04-03)
-- jogo só no ogol, incluído em Second Stage - First Phase: Coruripe 2-1 Igaci (2009-04-03)
-- jogo só no ogol, incluído em Second Stage - First Phase: Igaci 2-1 CSA (2009-04-14)
-- jogo só no ogol, incluído em Second Stage - First Phase: CRB 2-1 Capelense-AL (2009-04-14)
-- jogo só no ogol, incluído em Second Stage - First Phase: CSA 2-1 CSE (2009-04-17)
-- jogo só no ogol, incluído em Second Stage - First Phase: Capelense-AL 2-0 ASA (2009-04-17)
-- jogo só no ogol, incluído em Second Stage - First Phase: Coruripe 0-1 Murici (2009-04-17)
-- jogo só no ogol, incluído em Second Stage - First Phase: Murici 5-1 Capelense-AL (2009-04-19)
-- jogo só no ogol, incluído em Second Stage - First Phase: ASA 4-1 CSA (2009-04-19)
-- jogo só no ogol, incluído em Second Stage - First Phase: CSE 2-0 Ipanema-AL (2009-04-21)
-- jogo só no ogol, incluído em Second Stage - Semifinal: Coruripe 1-0 Corinthians-AL (2009-05-07)
-- jogo só no ogol, incluído em Second Stage - Semifinal: ASA 1-0 Igaci (2009-05-08)
-- jogo só no ogol, incluído em Second Stage - Final: Coruripe 0-0 ASA (2009-05-14)
-- jogo só no ogol, incluído em Second Stage - Final: ASA 2-2 Coruripe (2009-05-24)
-- só na RSSSF (não achado no ogol): Coruripe 2-1 Igaci (2008-04-02)
-- só na RSSSF (não achado no ogol): CSA 1-2 CRB (2008-04-11)
-- só na RSSSF (não achado no ogol): Igaci 2-1 CSA (2008-04-13)
-- só na RSSSF (não achado no ogol): CRB 2-1 Capelense-AL (2008-04-13)
-- só na RSSSF (não achado no ogol): CSA 2-1 CSE (2008-04-16)
-- só na RSSSF (não achado no ogol): Capelense-AL 2-0 ASA (2008-04-16)
-- só na RSSSF (não achado no ogol): Coruripe 0-1 Murici (2008-04-16)
-- só na RSSSF (não achado no ogol): Murici 5-1 Capelense-AL (2008-04-18)
-- só na RSSSF (não achado no ogol): ASA 4-1 CSA (2008-04-18)
-- só na RSSSF (não achado no ogol): CSE 2-0 Ipanema-AL (2008-04-20)
-- só na RSSSF (não achado no ogol): Coruripe 1-0 Corinthians-AL (2008-05-06)
-- só na RSSSF (não achado no ogol): ASA 1-0 Igaci (2008-05-07)
-- só na RSSSF (não achado no ogol): Coruripe 0-0 ASA (2008-05-13)
-- só na RSSSF (não achado no ogol): ASA 2-2 Coruripe (2008-05-17)
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 3 jogos (ex.: Corinthians-AL x Ipanema-AL, ogol 2009-01-14); fica a do ogol
 - campeão pela lista oficial, ASA; o 1º pela soma dos jogos da última fase é Coruripe (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): Corinthians-AL
 
 ### 2010
 
@@ -1101,7 +983,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — CRB x CEO (2013-05-04): RSSSF 1-1, ogol 2-1; fica o da RSSSF
 - placar diferente no ogol — CSA x ASA (2013-05-05): RSSSF 0-1, ogol 1-1; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: CEO x ASA, ogol 2013-04-03); fica a do ogol
-- ano errado na data da RSSSF — Corinthians-AL 2-2 CRB: RSSSF 2013-03-09, ogol 2023-03-09; fica a do ogol
 - só na RSSSF (não achado no ogol): CSE 4-0 União-AL (2013-03-09)
 - só na RSSSF (não achado no ogol): Sport Atalaia 1-1 Comercial-AL (2013-03-10)
 - só na RSSSF (não achado no ogol): União-AL 1-0 Sport Atalaia (2013-03-13)
@@ -1180,7 +1061,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Final: Coruripe 2-1 CRB (2014-04-26)
 - jogo só no ogol, incluído em Final: CRB 0-0 Coruripe (2014-05-01)
 - vencedor da final pelos jogos (Murici) diferente do campeão oficial (Coruripe); fica o oficial
-- vice pela Wikipédia (sem final de dois clubes): CRB
+- vice pela Wikipédia: CRB (Futebol Nacional (CRB) e Wikipédia (CRB); o 2º da tabela é o Murici)
 
 ### 2015
 
@@ -1196,7 +1077,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Semifinal: ASA 2-1 CRB (2015-04-30)
 - jogo só no ogol, incluído em Final: Coruripe 1-1 CRB (2015-05-03)
 - jogo só no ogol, incluído em Final: CRB 2-0 Coruripe (2015-05-07)
-- vice pela Wikipédia (sem final de dois clubes): Coruripe
+- vice pela Wikipédia: Coruripe (Futebol Nacional (Coruripe) e Wikipédia (Coruripe); o 2º da tabela é o ASA)
 
 ### 2016
 
@@ -1250,19 +1131,23 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Murici tabela [9, 4, 4, 1, 10, 9] jogos [11, 4, 6, 1, 12, 11] — a tabela conta 9 jogos e as fontes trazem 11
 - tabela publicada x jogos — Fase final / -: ASA tabela [9, 3, 2, 4, 6, 10] jogos [11, 3, 4, 4, 8, 12] — a tabela conta 9 jogos e as fontes trazem 11
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: ASA x Murici, ogol 2020-08-16); fica a do ogol
-- vice pela Wikipédia (sem final de dois clubes): CSA
+- vice pela Wikipédia: CSA (Futebol Nacional (CSA) e Wikipédia (CSA); o 2º da tabela é o Murici)
 
 ### 2021
 
+- tabela publicada x jogos — Primeira fase / -: CRB tabela [8, 5, 1, 2, 14, 7] jogos [8, 5, 1, 2, 11, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: CSA tabela [8, 4, 3, 1, 17, 5] jogos [9, 4, 4, 1, 18, 6] — a tabela conta 8 jogos e as fontes trazem 9
 - tabela publicada x jogos — Primeira fase / -: CSE tabela [8, 4, 3, 1, 13, 7] jogos [13, 6, 5, 2, 20, 13] — a tabela conta 8 jogos e as fontes trazem 13
 - tabela publicada x jogos — Primeira fase / -: Desportivo Aliança tabela [8, 4, 1, 3, 7, 5] jogos [10, 4, 2, 4, 9, 8] — a tabela conta 8 jogos e as fontes trazem 10
 - tabela publicada x jogos — Primeira fase / -: ASA tabela [8, 3, 4, 1, 11, 5] jogos [10, 4, 4, 2, 14, 8] — a tabela conta 8 jogos e as fontes trazem 10
 - tabela publicada x jogos — Primeira fase / -: Jaciobá tabela [8, 2, 3, 3, 9, 13] jogos [9, 2, 4, 3, 9, 13] — a tabela conta 8 jogos e as fontes trazem 9
+- tabela publicada x jogos — Primeira fase / -: Coruripe tabela [8, 1, 1, 6, 8, 23] jogos [8, 1, 1, 6, 8, 20] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: CEO tabela [8, 0, 2, 6, 2, 15] jogos [9, 0, 3, 6, 2, 15] — a tabela conta 8 jogos e as fontes trazem 9
+- tabela publicada x jogos — Primeira fase / -: CRB tabela [8, 5, 1, 2, 14, 7] jogos [8, 5, 1, 2, 11, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: CSE tabela [8, 4, 3, 1, 13, 7] jogos [7, 4, 3, 0, 13, 6] — a tabela conta 8 jogos e as fontes trazem 7
 - tabela publicada x jogos — Primeira fase / -: Desportivo Aliança tabela [8, 4, 1, 3, 7, 5] jogos [7, 3, 1, 3, 6, 5] — a tabela conta 8 jogos e as fontes trazem 7
 - tabela publicada x jogos — Primeira fase / -: Jaciobá tabela [8, 2, 3, 3, 9, 13] jogos [9, 2, 4, 3, 9, 13] — a tabela conta 8 jogos e as fontes trazem 9
+- tabela publicada x jogos — Primeira fase / -: Coruripe tabela [8, 1, 1, 6, 8, 23] jogos [8, 1, 1, 6, 8, 20] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: CEO tabela [8, 0, 2, 6, 2, 15] jogos [9, 0, 3, 6, 2, 15] — a tabela conta 8 jogos e as fontes trazem 9
 - mando invertido no ogol — RSSSF CEO 0-2 CSE, ogol CSE 2-0 CEO (2021-03-28); fica a RSSSF
 - adversário diferente no ogol — RSSSF CSA 0-0 Jaciobá, ogol CSA 0-0 Murici (2021-02-20); fica a RSSSF
@@ -1286,7 +1171,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - adversário diferente no ogol — RSSSF CSA 3-0 Murici, ogol CSA 3-0 Cruzeiro-AL (2022-05-02); fica a RSSSF
 - só na RSSSF (não achado no ogol): CSA 2-4 CRB (2022-04-06)
 - vencedor da final pelos jogos (CSA) diferente do campeão oficial (CRB); fica o oficial
-- vice pela Wikipédia (sem final de dois clubes): ASA
+- vice pela Wikipédia: ASA (Futebol Nacional (ASA) e Wikipédia (ASA); o 2º da tabela é o CSA)
 
 ### 2023
 
@@ -1295,7 +1180,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2024
 
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: CSA x CSE, ogol 2024-04-12); fica a do ogol
-- vice pela Wikipédia (sem final de dois clubes): ASA
+- vice pela Wikipédia: ASA (Futebol Nacional (ASA) e Wikipédia (ASA); o 2º da tabela é o CSE)
 
 ### 2025
 
@@ -1312,7 +1197,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2026
 
-- vice pela Wikipédia (sem final de dois clubes): ASA
+- sem ocorrências
 
 ## Identidade dos clubes
 

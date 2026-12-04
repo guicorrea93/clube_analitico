@@ -1223,8 +1223,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0119,Penedense,Júnior Santos,,,normal,RSSSF
 2007-0120,Coruripe,Alexsandro,,,normal,RSSSF
 2007-0120,Coruripe,Tú,,,normal,RSSSF
-2008-0001,Penedense,Rog rio,,,normal,RSSSF
-2008-0001,CRB,Júnior Amorim,,,normal,RSSSF
 2008-0002,Corinthians-AL,Luciano Rosa,,,normal,RSSSF
 2008-0002,Corinthians-AL,Luciano Rosa,,,normal,RSSSF
 2008-0002,Corinthians-AL,Tozim,,,normal,RSSSF
@@ -1248,135 +1246,118 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0007,Igaci,Washington,,,normal,RSSSF
 2008-0007,Igaci,Washington,,,normal,RSSSF
 2008-0008,Murici,Nado,,,normal,RSSSF
-2008-0010,Santa Rita,Cal,,,normal,RSSSF
-2008-0010,Santa Rita,Paulo Henrique,,,normal,RSSSF
-2008-0010,CSA,Paulinho Maca ba,,,normal,RSSSF
-2008-0010,CSA,Toninho,,,normal,RSSSF
-2008-0010,CSA,Thiago Silva,,,normal,RSSSF
-2008-0011,Igaci,J nio,,,normal,RSSSF
-2008-0013,CRB,Júnior Amorim,,,normal,RSSSF
-2008-0013,CRB,Júnior Amorim,,,normal,RSSSF
-2008-0013,Corinthians-AL,Jota,,,normal,RSSSF
-2008-0013,Corinthians-AL,Reinaldo,,,normal,RSSSF
-2008-0014,Santa Rita,J lio,,,normal,RSSSF
-2008-0014,Santa Rita,Paulo Henrique,,,normal,RSSSF
-2008-0014,Santa Rita,Júnior Santos,,,normal,RSSSF
-2008-0014,Murici,Franklin,,,normal,RSSSF
-2008-0014,Murici,Hailton,,,normal,RSSSF
-2008-0015,Coruripe,Luciano Dias,,,normal,RSSSF
-2008-0015,CSA,Thiago Silva,,,normal,RSSSF
-2008-0016,Murici,G lson Costa,,,normal,RSSSF
-2008-0017,Corinthians-AL,Reinaldo,,,normal,RSSSF
-2008-0017,Corinthians-AL,Luciano Rosa,,,normal,RSSSF
-2008-0017,Penedense,Luilton,,,normal,RSSSF
-2008-0018,ASA,Andr,,,normal,RSSSF
-2008-0018,CRB,Júnior Amorim,,,normal,RSSSF
-2008-0019,Igaci,Aldo,,,normal,RSSSF
-2008-0019,Igaci,Leandro,,,normal,RSSSF
-2008-0019,Coruripe,Renatinho,,,normal,RSSSF
-2008-0019,Coruripe,L o Magno,,,normal,RSSSF
-2008-0020,Corinthians-AL,Luciano Rosa,,,normal,RSSSF
-2008-0020,Corinthians-AL,Daniel,,,normal,RSSSF
-2008-0020,Corinthians-AL,Reinaldo,,,normal,RSSSF
-2008-0020,Corinthians-AL,Selmo Lima,,,normal,RSSSF
-2008-0020,Ipanema-AL,Jhones,,,normal,RSSSF
-2008-0020,Ipanema-AL,Bimba,,,normal,RSSSF
-2008-0021,CRB,M rcio,,,normal,RSSSF
-2008-0021,CRB,Batista,,,normal,RSSSF
-2008-0022,Santa Rita,F bio Costa,,,normal,RSSSF
-2008-0022,Santa Rita,J lio,,,normal,RSSSF
-2008-0023,Igaci,Mendonça,,,normal,RSSSF
-2008-0023,Igaci,J nio,,,normal,RSSSF
-2008-0023,CSA,Jean Carlo,,,normal,RSSSF
-2008-0024,Coruripe,Dewide,,,normal,RSSSF
-2008-0024,Coruripe,Dewide,,,normal,RSSSF
-2008-0024,Coruripe,Alexandre,,,normal,RSSSF
-2008-0024,Coruripe,Ivan,,,normal,RSSSF
-2008-0024,Coruripe,Geninho,,,normal,RSSSF
-2008-0025,ASA,Anderson,,,normal,RSSSF
-2008-0026,Penedense,Júnior,,,normal,RSSSF
-2008-0026,Penedense,Dinda,,,normal,RSSSF
-2008-0026,Ipanema-AL,Gustavo,,,normal,RSSSF
-2008-0027,Igaci,Joab,,,normal,RSSSF
-2008-0027,Igaci,J nio,,,normal,RSSSF
-2008-0027,Santa Rita,Biriguidi,,,normal,RSSSF
-2008-0028,Ipanema-AL,Jhone,,,normal,RSSSF
-2008-0028,CRB,Bugr o,,,normal,RSSSF
-2008-0029,ASA,Nilson,,,normal,RSSSF
-2008-0029,Penedense,Rog rio,,,normal,RSSSF
-2008-0030,Murici,Dimas,,,normal,RSSSF
-2008-0030,Igaci,Joab,,,normal,RSSSF
-2008-0031,CSA,Ricardo Miranda,,,normal,RSSSF
-2008-0031,CSA,Ricardo Miranda,,,normal,RSSSF
-2008-0031,CSA,Serginho Baiano,,,normal,RSSSF
-2008-0031,CSA,Paulinho Maca ba,,,normal,RSSSF
-2008-0032,Corinthians-AL,Daniel,,,normal,RSSSF
-2008-0032,CRB,Bugr o,,,normal,RSSSF
-2008-0033,ASA,Mari lson,,,normal,RSSSF
-2008-0033,Ipanema-AL,Maikel,,,normal,RSSSF
-2008-0033,Ipanema-AL,Bimba,,,normal,RSSSF
-2008-0034,Murici,Gilson Costa,,,normal,RSSSF
-2008-0034,Murici,Souza,,,normal,RSSSF
-2008-0034,Santa Rita,Júnior Santos,,,normal,RSSSF
-2008-0034,Santa Rita,Rog rio,,,normal,RSSSF
-2008-0034,Santa Rita,Sharly,,,normal,RSSSF
-2008-0035,CSA,Da Silva,,,normal,RSSSF
-2008-0035,CSA,Da Silva,,,normal,RSSSF
-2008-0036,Penedense,Rog rio,,,normal,RSSSF
-2008-0036,Corinthians-AL,Luciano Rosa,,,normal,RSSSF
-2008-0036,Corinthians-AL,Reinaldo,,,normal,RSSSF
-2008-0036,Corinthians-AL,Tozim,,,normal,RSSSF
-2008-0037,CRB,Júnior Amorim,,,normal,RSSSF
-2008-0037,CRB,Júnior Amorim,,,normal,RSSSF
-2008-0037,ASA,Mari lson,,,normal,RSSSF
-2008-0037,ASA,Denilson,,,normal,RSSSF
-2008-0037,ASA,Beke,,,normal,RSSSF
-2008-0037,ASA,Washignton,,,normal,RSSSF
-2008-0037,ASA,Washignton,,,normal,RSSSF
-2008-0038,Murici,Hailton,,,normal,RSSSF
-2008-0038,Murici,Hailton,,,normal,RSSSF
-2008-0039,Coruripe,Geninho,,,normal,RSSSF
-2008-0039,Coruripe,Nilson Sergipano,,,normal,RSSSF
-2008-0039,Igaci,J nio,,,normal,RSSSF
-2008-0039,Igaci,Cicinho,,,normal,RSSSF
-2008-0040,ASA,Montanha,,,normal,RSSSF
-2008-0040,ASA,Eridon,,,normal,RSSSF
-2008-0040,ASA,Anderson,,,normal,RSSSF
-2008-0041,CSA,Daniel/OG,,,normal,RSSSF
-2008-0041,Corinthians-AL,Reinaldo,,,normal,RSSSF
-2008-0041,Corinthians-AL,Irineu,,,normal,RSSSF
-2008-0042,Igaci,J nio,,,normal,RSSSF
-2008-0042,ASA,Didira,,,normal,RSSSF
-2008-0043,Corinthians-AL,Tozim,,,normal,RSSSF
-2008-0044,ASA,Eridon,,,normal,RSSSF
-2008-0044,Corinthians-AL,Irineu,,,normal,RSSSF
-2008-0044,Corinthians-AL,Fabr cio,,,normal,RSSSF
-2008-0046,Corinthians-AL,Victor Boleta,,,normal,RSSSF
-2008-0046,Corinthians-AL,Daniel,,,normal,RSSSF
-2008-0046,Corinthians-AL,Tozim,,,normal,RSSSF
-2008-0046,Corinthians-AL,Fabr cio,,,normal,RSSSF
-2008-0046,Santa Rita,Fof o,,,normal,RSSSF
-2008-0046,Santa Rita,Júnior Santos,,,normal,RSSSF
-2008-0046,Santa Rita,Júnior Santos,,,normal,RSSSF
-2008-0046,Santa Rita,F bio Lopes,,,normal,RSSSF
-2008-0047,CRB,Júnior Amorim,,,normal,RSSSF
-2008-0047,CRB,Ricardo Xavier,,,normal,RSSSF
-2008-0047,Coruripe,Edson S,,,normal,RSSSF
-2008-0048,CSA,Paulinho Maca ba,,,normal,RSSSF
-2008-0049,Ipanema-AL,Bimba,,,normal,RSSSF
-2008-0050,CSA,Serginho Baiano,,,normal,RSSSF
-2008-0050,CSA,Serginho Baiano,,,normal,RSSSF
-2008-0050,Corinthians-AL,Reinaldo,,,normal,RSSSF
-2008-0051,CRB,Bugr o,,,normal,RSSSF
-2008-0052,Igaci,S stenes,,,normal,RSSSF
-2008-0052,ASA,Mari lson,,,normal,RSSSF
-2008-0052,ASA,Ricardo Boiadeiro,,,normal,RSSSF
-2008-0052,ASA,Ricardo Boiadeiro,,,normal,RSSSF
-2008-0052,ASA,Washigton,,,normal,RSSSF
-2008-0052,ASA,Denilson,,,normal,RSSSF
-2008-0053,Santa Rita,Júnior Santos,,,normal,RSSSF
-2008-0053,Santa Rita,Júnior Santos,,,normal,RSSSF
-2008-0053,Penedense,Cristiano,,,normal,RSSSF
+2008-0011,Santa Rita,Cal,,,normal,RSSSF
+2008-0011,Santa Rita,Paulo Henrique,,,normal,RSSSF
+2008-0011,CSA,Paulinho Maca ba,,,normal,RSSSF
+2008-0011,CSA,Toninho,,,normal,RSSSF
+2008-0011,CSA,Thiago Silva,,,normal,RSSSF
+2008-0012,Igaci,J nio,,,normal,RSSSF
+2008-0014,CRB,Júnior Amorim,,,normal,RSSSF
+2008-0014,CRB,Júnior Amorim,,,normal,RSSSF
+2008-0014,Corinthians-AL,Jota,,,normal,RSSSF
+2008-0014,Corinthians-AL,Reinaldo,,,normal,RSSSF
+2008-0015,Santa Rita,J lio,,,normal,RSSSF
+2008-0015,Santa Rita,Paulo Henrique,,,normal,RSSSF
+2008-0015,Santa Rita,Júnior Santos,,,normal,RSSSF
+2008-0015,Murici,Franklin,,,normal,RSSSF
+2008-0015,Murici,Hailton,,,normal,RSSSF
+2008-0016,Coruripe,Luciano Dias,,,normal,RSSSF
+2008-0016,CSA,Thiago Silva,,,normal,RSSSF
+2008-0017,Murici,G lson Costa,,,normal,RSSSF
+2008-0019,ASA,Andr,,,normal,RSSSF
+2008-0019,CRB,Júnior Amorim,,,normal,RSSSF
+2008-0020,Igaci,Aldo,,,normal,RSSSF
+2008-0020,Igaci,Leandro,,,normal,RSSSF
+2008-0020,Coruripe,Renatinho,,,normal,RSSSF
+2008-0020,Coruripe,L o Magno,,,normal,RSSSF
+2008-0022,Corinthians-AL,Luciano Rosa,,,normal,RSSSF
+2008-0022,Corinthians-AL,Daniel,,,normal,RSSSF
+2008-0022,Corinthians-AL,Reinaldo,,,normal,RSSSF
+2008-0022,Corinthians-AL,Selmo Lima,,,normal,RSSSF
+2008-0022,Ipanema-AL,Jhones,,,normal,RSSSF
+2008-0022,Ipanema-AL,Bimba,,,normal,RSSSF
+2008-0023,Santa Rita,F bio Costa,,,normal,RSSSF
+2008-0023,Santa Rita,J lio,,,normal,RSSSF
+2008-0024,Igaci,Mendonça,,,normal,RSSSF
+2008-0024,Igaci,J nio,,,normal,RSSSF
+2008-0024,CSA,Jean Carlo,,,normal,RSSSF
+2008-0025,Coruripe,Dewide,,,normal,RSSSF
+2008-0025,Coruripe,Dewide,,,normal,RSSSF
+2008-0025,Coruripe,Alexandre,,,normal,RSSSF
+2008-0025,Coruripe,Ivan,,,normal,RSSSF
+2008-0025,Coruripe,Geninho,,,normal,RSSSF
+2008-0027,ASA,Anderson,,,normal,RSSSF
+2008-0028,Igaci,Joab,,,normal,RSSSF
+2008-0028,Igaci,J nio,,,normal,RSSSF
+2008-0028,Santa Rita,Biriguidi,,,normal,RSSSF
+2008-0030,Ipanema-AL,Jhone,,,normal,RSSSF
+2008-0030,CRB,Bugr o,,,normal,RSSSF
+2008-0031,Murici,Dimas,,,normal,RSSSF
+2008-0031,Igaci,Joab,,,normal,RSSSF
+2008-0032,CSA,Ricardo Miranda,,,normal,RSSSF
+2008-0032,CSA,Ricardo Miranda,,,normal,RSSSF
+2008-0032,CSA,Serginho Baiano,,,normal,RSSSF
+2008-0032,CSA,Paulinho Maca ba,,,normal,RSSSF
+2008-0033,Corinthians-AL,Daniel,,,normal,RSSSF
+2008-0033,CRB,Bugr o,,,normal,RSSSF
+2008-0034,ASA,Mari lson,,,normal,RSSSF
+2008-0034,Ipanema-AL,Maikel,,,normal,RSSSF
+2008-0034,Ipanema-AL,Bimba,,,normal,RSSSF
+2008-0035,Murici,Gilson Costa,,,normal,RSSSF
+2008-0035,Murici,Souza,,,normal,RSSSF
+2008-0035,Santa Rita,Júnior Santos,,,normal,RSSSF
+2008-0035,Santa Rita,Rog rio,,,normal,RSSSF
+2008-0035,Santa Rita,Sharly,,,normal,RSSSF
+2008-0036,CSA,Da Silva,,,normal,RSSSF
+2008-0036,CSA,Da Silva,,,normal,RSSSF
+2008-0038,CRB,Júnior Amorim,,,normal,RSSSF
+2008-0038,CRB,Júnior Amorim,,,normal,RSSSF
+2008-0038,ASA,Mari lson,,,normal,RSSSF
+2008-0038,ASA,Denilson,,,normal,RSSSF
+2008-0038,ASA,Beke,,,normal,RSSSF
+2008-0038,ASA,Washignton,,,normal,RSSSF
+2008-0038,ASA,Washignton,,,normal,RSSSF
+2008-0039,Murici,Hailton,,,normal,RSSSF
+2008-0039,Murici,Hailton,,,normal,RSSSF
+2008-0040,Coruripe,Geninho,,,normal,RSSSF
+2008-0040,Coruripe,Nilson Sergipano,,,normal,RSSSF
+2008-0040,Igaci,J nio,,,normal,RSSSF
+2008-0040,Igaci,Cicinho,,,normal,RSSSF
+2008-0041,ASA,Montanha,,,normal,RSSSF
+2008-0041,ASA,Eridon,,,normal,RSSSF
+2008-0041,ASA,Anderson,,,normal,RSSSF
+2008-0042,CSA,Daniel/OG,,,normal,RSSSF
+2008-0042,Corinthians-AL,Reinaldo,,,normal,RSSSF
+2008-0042,Corinthians-AL,Irineu,,,normal,RSSSF
+2008-0043,Igaci,J nio,,,normal,RSSSF
+2008-0043,ASA,Didira,,,normal,RSSSF
+2008-0044,Corinthians-AL,Tozim,,,normal,RSSSF
+2008-0045,ASA,Eridon,,,normal,RSSSF
+2008-0045,Corinthians-AL,Irineu,,,normal,RSSSF
+2008-0045,Corinthians-AL,Fabr cio,,,normal,RSSSF
+2008-0047,Corinthians-AL,Victor Boleta,,,normal,RSSSF
+2008-0047,Corinthians-AL,Daniel,,,normal,RSSSF
+2008-0047,Corinthians-AL,Tozim,,,normal,RSSSF
+2008-0047,Corinthians-AL,Fabr cio,,,normal,RSSSF
+2008-0047,Santa Rita,Fof o,,,normal,RSSSF
+2008-0047,Santa Rita,Júnior Santos,,,normal,RSSSF
+2008-0047,Santa Rita,Júnior Santos,,,normal,RSSSF
+2008-0047,Santa Rita,F bio Lopes,,,normal,RSSSF
+2008-0048,CRB,Júnior Amorim,,,normal,RSSSF
+2008-0048,CRB,Ricardo Xavier,,,normal,RSSSF
+2008-0048,Coruripe,Edson S,,,normal,RSSSF
+2008-0049,CSA,Paulinho Maca ba,,,normal,RSSSF
+2008-0050,Ipanema-AL,Bimba,,,normal,RSSSF
+2008-0051,CSA,Serginho Baiano,,,normal,RSSSF
+2008-0051,CSA,Serginho Baiano,,,normal,RSSSF
+2008-0051,Corinthians-AL,Reinaldo,,,normal,RSSSF
+2008-0052,CRB,Bugr o,,,normal,RSSSF
+2008-0053,Igaci,S stenes,,,normal,RSSSF
+2008-0053,ASA,Mari lson,,,normal,RSSSF
+2008-0053,ASA,Ricardo Boiadeiro,,,normal,RSSSF
+2008-0053,ASA,Ricardo Boiadeiro,,,normal,RSSSF
+2008-0053,ASA,Washigton,,,normal,RSSSF
+2008-0053,ASA,Denilson,,,normal,RSSSF
 2008-0054,Coruripe,Dewide,,,normal,RSSSF
 2008-0054,Coruripe,Maicon,,,normal,RSSSF
 2008-0054,Ipanema-AL,Maikel,,,normal,RSSSF
@@ -1392,109 +1373,106 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0057,Santa Rita,Josuel,,,normal,RSSSF
 2008-0057,Santa Rita,Júnior Santos,,,normal,RSSSF
 2008-0057,Santa Rita,Samuel,,,normal,RSSSF
-2008-0058,Coruripe,Dewide,,,normal,RSSSF
-2008-0058,Coruripe,L o Maca,,,normal,RSSSF
-2008-0058,Penedense,Cristiano,,,normal,RSSSF
-2008-0059,CSA,Serginho Baiano,,,normal,RSSSF
-2008-0059,CSA,Serginho Baiano,,,normal,RSSSF
-2008-0059,CSA,Da Silva,,,normal,RSSSF
-2008-0059,Ipanema-AL,Everlan,,,normal,RSSSF
-2008-0060,Igaci,Mário,,,normal,RSSSF
-2008-0060,Corinthians-AL,F bio Neves,,,normal,RSSSF
-2008-0061,Santa Rita,Júnior Santos,,,normal,RSSSF
-2008-0061,CRB,Marcos,,,normal,RSSSF
-2008-0062,Coruripe,L o Maca,,,normal,RSSSF
-2008-0062,Coruripe,Maicon,,,normal,RSSSF
-2008-0062,Coruripe,Maicon,,,normal,RSSSF
-2008-0062,Coruripe,Jaelson,,,normal,RSSSF
-2008-0062,ASA,Fernandinho/OG,,,normal,RSSSF
-2008-0062,ASA,Mari lson,,,normal,RSSSF
-2008-0063,Murici,Gu ba,,,normal,RSSSF
-2008-0063,Murici,Dinda,,,normal,RSSSF
-2008-0063,Ipanema-AL,Eriv lton,,,normal,RSSSF
-2008-0063,Ipanema-AL,Eriv lton,,,normal,RSSSF
-2008-0064,CRB,Júnior Amorim,,,normal,RSSSF
-2008-0064,CSA,Paulinho Maca ba,,,normal,RSSSF
-2008-0066,Santa Rita,Cal,,,normal,RSSSF
-2008-0066,Santa Rita,Júnior Santos,,,normal,RSSSF
-2008-0067,Corinthians-AL,Paul o,,,normal,RSSSF
-2008-0068,ASA,Washington,,,normal,RSSSF
-2008-0069,Igaci,Mendonça,,,normal,RSSSF
-2008-0069,Ipanema-AL,Eriv lton,,,normal,RSSSF
-2008-0069,Ipanema-AL,Bimba,,,normal,RSSSF
-2008-0069,Ipanema-AL,Gustavo,,,normal,RSSSF
-2008-0070,Coruripe,Leandro,,,normal,RSSSF
-2008-0070,CRB,H lder,,,normal,RSSSF
-2008-0070,CRB,Ricardo Xavier,,,normal,RSSSF
-2008-0070,CRB,Marcos,,,normal,RSSSF
-2008-0071,Corinthians-AL,Reinaldo,,,normal,RSSSF
-2008-0071,Corinthians-AL,Jota,,,normal,RSSSF
-2008-0071,Corinthians-AL,Tozim,,,normal,RSSSF
-2008-0072,Ipanema-AL,Edson Baiano,,,normal,RSSSF
-2008-0072,Ipanema-AL,Everlan,,,normal,RSSSF
-2008-0072,Ipanema-AL,Hor cio,,,normal,RSSSF
-2008-0072,Ipanema-AL,Eriv lton,,,normal,RSSSF
-2008-0072,Murici,Gilson Costa,,,normal,RSSSF
-2008-0072,Murici,Gilson Costa,,,normal,RSSSF
-2008-0072,Murici,Gilson Costa,,,normal,RSSSF
-2008-0074,ASA,Mari lson,,,normal,RSSSF
-2008-0074,ASA,Alessandro,,,normal,RSSSF
-2008-0075,CSA,Serginho Baiano,,,normal,RSSSF
-2008-0075,CSA,Marciano,,,normal,RSSSF
-2008-0075,CSA,Matteus,,,normal,RSSSF
-2008-0076,Murici,Dinda,,,normal,RSSSF
-2008-0076,Murici,Hailton,,,normal,RSSSF
-2008-0076,Corinthians-AL,Reinaldo,,,normal,RSSSF
-2008-0077,Santa Rita,Cal,,,normal,RSSSF
-2008-0077,ASA,Anderson,,,normal,RSSSF
-2008-0077,ASA,Washignton,,,normal,RSSSF
-2008-0078,CRB,Júnior Amorim,,,normal,RSSSF
-2008-0078,CRB,Júnior Amorim,,,normal,RSSSF
-2008-0078,CRB,H lder,,,normal,RSSSF
-2008-0079,Corinthians-AL,Reinaldo,,,normal,RSSSF
-2008-0079,Corinthians-AL,Reinaldo,,,normal,RSSSF
-2008-0079,Corinthians-AL,Daniel,,,normal,RSSSF
-2008-0079,Corinthians-AL,F bio Neves,,,normal,RSSSF
-2008-0079,CSA,Paulinho Maca ba,,,normal,RSSSF
-2008-0079,CSA,Paulinho Maca ba,,,normal,RSSSF
-2008-0079,CSA,Serginho Baiano,,,normal,RSSSF
-2008-0080,CRB,Bugr o,,,normal,RSSSF
-2008-0080,Murici,Dinda,,,normal,RSSSF
-2008-0080,Murici,Dinda,,,normal,RSSSF
-2008-0080,Murici,Gu ba,,,normal,RSSSF
-2008-0081,ASA,Will,,,normal,RSSSF
-2008-0081,ASA,Fusc o,,,normal,RSSSF
-2008-0081,Igaci,J nio,,,normal,RSSSF
-2008-0082,Coruripe,Renatinho,,,normal,RSSSF
-2008-0082,Coruripe,Edson Di,,,normal,RSSSF
-2008-0083,Corinthians-AL,Tozim,,,normal,RSSSF
-2008-0083,Coruripe,Aud lio,,,normal,RSSSF
-2008-0084,CSA,Paulinho Maca ba,,,normal,RSSSF
-2008-0084,CRB,Júnior Amorim,,,normal,RSSSF
-2008-0085,Coruripe,Anderson,,,normal,RSSSF
-2008-0085,Coruripe,Edson Di,,,normal,RSSSF
-2008-0085,Corinthians-AL,F bio Neves,,,normal,RSSSF
-2008-0085,Corinthians-AL,Tozim,,,normal,RSSSF
-2008-0085,Corinthians-AL,Selmo Lima,,,normal,RSSSF
-2008-0086,ASA,Mari lson,,,normal,RSSSF
-2008-0086,ASA,Rog rio,,,normal,RSSSF
-2008-0086,ASA,Motanha,,,normal,RSSSF
-2008-0086,ASA,Fusc o,,,normal,RSSSF
-2008-0087,Santa Rita,Fof o,,,normal,RSSSF
-2008-0087,Ipanema-AL,Bimba,,,normal,RSSSF
-2008-0087,Ipanema-AL,Som lia,,,normal,RSSSF
-2008-0088,CRB,Júnior Amorim,,,normal,RSSSF
-2008-0088,ASA,Ricardo Boiadeiro,,,normal,RSSSF
-2008-0089,Coruripe,Anderson,,,normal,RSSSF
-2008-0089,CSA,Serginho Baiano,,,normal,RSSSF
-2008-0089,CSA,Paulinho Maca ba,,,normal,RSSSF
-2008-0090,ASA,Eridon,,,normal,RSSSF
-2008-0090,ASA,Washington,,,normal,RSSSF
-2008-0090,CRB,Marcos,,,normal,RSSSF
-2008-0090,CRB,Edilson,,,normal,RSSSF
-2008-0092,CSA,Jean Carlo,,,normal,RSSSF
-2008-0092,CSA,Paulinho Maca ba,,,normal,RSSSF
-2008-0092,CSA,Gil Baiano,,,normal,RSSSF
+2008-0058,CSA,Serginho Baiano,,,normal,RSSSF
+2008-0058,CSA,Serginho Baiano,,,normal,RSSSF
+2008-0058,CSA,Da Silva,,,normal,RSSSF
+2008-0058,Ipanema-AL,Everlan,,,normal,RSSSF
+2008-0059,Igaci,Mário,,,normal,RSSSF
+2008-0059,Corinthians-AL,F bio Neves,,,normal,RSSSF
+2008-0060,Santa Rita,Júnior Santos,,,normal,RSSSF
+2008-0060,CRB,Marcos,,,normal,RSSSF
+2008-0061,Coruripe,L o Maca,,,normal,RSSSF
+2008-0061,Coruripe,Maicon,,,normal,RSSSF
+2008-0061,Coruripe,Maicon,,,normal,RSSSF
+2008-0061,Coruripe,Jaelson,,,normal,RSSSF
+2008-0061,ASA,Fernandinho/OG,,,normal,RSSSF
+2008-0061,ASA,Mari lson,,,normal,RSSSF
+2008-0062,Murici,Gu ba,,,normal,RSSSF
+2008-0062,Murici,Dinda,,,normal,RSSSF
+2008-0062,Ipanema-AL,Eriv lton,,,normal,RSSSF
+2008-0062,Ipanema-AL,Eriv lton,,,normal,RSSSF
+2008-0063,CRB,Júnior Amorim,,,normal,RSSSF
+2008-0063,CSA,Paulinho Maca ba,,,normal,RSSSF
+2008-0065,Santa Rita,Cal,,,normal,RSSSF
+2008-0065,Santa Rita,Júnior Santos,,,normal,RSSSF
+2008-0066,Corinthians-AL,Paul o,,,normal,RSSSF
+2008-0067,ASA,Washington,,,normal,RSSSF
+2008-0068,Igaci,Mendonça,,,normal,RSSSF
+2008-0068,Ipanema-AL,Eriv lton,,,normal,RSSSF
+2008-0068,Ipanema-AL,Bimba,,,normal,RSSSF
+2008-0068,Ipanema-AL,Gustavo,,,normal,RSSSF
+2008-0069,Coruripe,Leandro,,,normal,RSSSF
+2008-0069,CRB,H lder,,,normal,RSSSF
+2008-0069,CRB,Ricardo Xavier,,,normal,RSSSF
+2008-0069,CRB,Marcos,,,normal,RSSSF
+2008-0070,Corinthians-AL,Reinaldo,,,normal,RSSSF
+2008-0070,Corinthians-AL,Jota,,,normal,RSSSF
+2008-0070,Corinthians-AL,Tozim,,,normal,RSSSF
+2008-0071,Ipanema-AL,Edson Baiano,,,normal,RSSSF
+2008-0071,Ipanema-AL,Everlan,,,normal,RSSSF
+2008-0071,Ipanema-AL,Hor cio,,,normal,RSSSF
+2008-0071,Ipanema-AL,Eriv lton,,,normal,RSSSF
+2008-0071,Murici,Gilson Costa,,,normal,RSSSF
+2008-0071,Murici,Gilson Costa,,,normal,RSSSF
+2008-0071,Murici,Gilson Costa,,,normal,RSSSF
+2008-0073,ASA,Mari lson,,,normal,RSSSF
+2008-0073,ASA,Alessandro,,,normal,RSSSF
+2008-0074,CSA,Serginho Baiano,,,normal,RSSSF
+2008-0074,CSA,Marciano,,,normal,RSSSF
+2008-0074,CSA,Matteus,,,normal,RSSSF
+2008-0075,Murici,Dinda,,,normal,RSSSF
+2008-0075,Murici,Hailton,,,normal,RSSSF
+2008-0075,Corinthians-AL,Reinaldo,,,normal,RSSSF
+2008-0076,Santa Rita,Cal,,,normal,RSSSF
+2008-0076,ASA,Anderson,,,normal,RSSSF
+2008-0076,ASA,Washignton,,,normal,RSSSF
+2008-0077,CRB,Júnior Amorim,,,normal,RSSSF
+2008-0077,CRB,Júnior Amorim,,,normal,RSSSF
+2008-0077,CRB,H lder,,,normal,RSSSF
+2008-0078,Corinthians-AL,Reinaldo,,,normal,RSSSF
+2008-0078,Corinthians-AL,Reinaldo,,,normal,RSSSF
+2008-0078,Corinthians-AL,Daniel,,,normal,RSSSF
+2008-0078,Corinthians-AL,F bio Neves,,,normal,RSSSF
+2008-0078,CSA,Paulinho Maca ba,,,normal,RSSSF
+2008-0078,CSA,Paulinho Maca ba,,,normal,RSSSF
+2008-0078,CSA,Serginho Baiano,,,normal,RSSSF
+2008-0079,CRB,Bugr o,,,normal,RSSSF
+2008-0079,Murici,Dinda,,,normal,RSSSF
+2008-0079,Murici,Dinda,,,normal,RSSSF
+2008-0079,Murici,Gu ba,,,normal,RSSSF
+2008-0080,ASA,Will,,,normal,RSSSF
+2008-0080,ASA,Fusc o,,,normal,RSSSF
+2008-0080,Igaci,J nio,,,normal,RSSSF
+2008-0081,Coruripe,Renatinho,,,normal,RSSSF
+2008-0081,Coruripe,Edson Di,,,normal,RSSSF
+2008-0082,Corinthians-AL,Tozim,,,normal,RSSSF
+2008-0082,Coruripe,Aud lio,,,normal,RSSSF
+2008-0083,CSA,Paulinho Maca ba,,,normal,RSSSF
+2008-0083,CRB,Júnior Amorim,,,normal,RSSSF
+2008-0084,Coruripe,Anderson,,,normal,RSSSF
+2008-0084,Coruripe,Edson Di,,,normal,RSSSF
+2008-0084,Corinthians-AL,F bio Neves,,,normal,RSSSF
+2008-0084,Corinthians-AL,Tozim,,,normal,RSSSF
+2008-0084,Corinthians-AL,Selmo Lima,,,normal,RSSSF
+2008-0085,ASA,Mari lson,,,normal,RSSSF
+2008-0085,ASA,Rog rio,,,normal,RSSSF
+2008-0085,ASA,Motanha,,,normal,RSSSF
+2008-0085,ASA,Fusc o,,,normal,RSSSF
+2008-0086,Santa Rita,Fof o,,,normal,RSSSF
+2008-0086,Ipanema-AL,Bimba,,,normal,RSSSF
+2008-0086,Ipanema-AL,Som lia,,,normal,RSSSF
+2008-0087,CRB,Júnior Amorim,,,normal,RSSSF
+2008-0087,ASA,Ricardo Boiadeiro,,,normal,RSSSF
+2008-0088,Coruripe,Anderson,,,normal,RSSSF
+2008-0088,CSA,Serginho Baiano,,,normal,RSSSF
+2008-0088,CSA,Paulinho Maca ba,,,normal,RSSSF
+2008-0089,ASA,Eridon,,,normal,RSSSF
+2008-0089,ASA,Washington,,,normal,RSSSF
+2008-0089,CRB,Marcos,,,normal,RSSSF
+2008-0089,CRB,Edilson,,,normal,RSSSF
+2008-0091,CSA,Jean Carlo,,,normal,RSSSF
+2008-0091,CSA,Paulinho Maca ba,,,normal,RSSSF
+2008-0091,CSA,Gil Baiano,,,normal,RSSSF
 2009-0001,Corinthians-AL,Tozin,53,,normal,RSSSF
 2009-0001,Corinthians-AL,Tozin,90,,normal,RSSSF
 2009-0001,Ipanema-AL,Sóstenes,31,,normal,RSSSF
@@ -1581,133 +1559,133 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0045,ASA,Paulão,89,,normal,RSSSF
 2009-0045,Corinthians-AL,Marcos Antônio,37,,falta,RSSSF
 2009-0045,Corinthians-AL,Robert,48,,normal,RSSSF
-2009-0047,Coruripe,Everson,26,,normal,RSSSF
-2009-0047,Coruripe,Dil,55,,normal,RSSSF
-2009-0047,Igaci,Hetinho,37,,normal,RSSSF
-2009-0048,CSA,Fábio Lopes,69,,normal,RSSSF
-2009-0048,CRB,Calmon,73,,normal,RSSSF
-2009-0048,CRB,Calmon,90,,normal,RSSSF
-2009-0049,Igaci,Etinho,16,,normal,RSSSF
-2009-0049,Igaci,Leonardo,39,,normal,RSSSF
-2009-0049,CSA,Fábio Lima,82,,normal,RSSSF
-2009-0050,CRB,Da Silva,10,,normal,RSSSF
-2009-0050,CRB,Da Silva,24,,penalti,RSSSF
-2009-0050,Capelense-AL,Iure,78,,normal,RSSSF
-2009-0054,Murici,Neguinho,3,,normal,RSSSF
-2009-0054,Murici,Neguinho,85,,normal,RSSSF
-2009-0054,Murici,Ailton,45,1,normal,RSSSF
-2009-0054,Murici,Ailton,60,,normal,RSSSF
-2009-0054,Murici,Anderson,55,,normal,RSSSF
-2009-0054,Capelense-AL,Youri,72,,normal,RSSSF
-2009-0055,ASA,Didira,46,,normal,RSSSF
-2009-0055,ASA,Paulão,60,,normal,RSSSF
-2009-0055,ASA,Ricardinho,76,,normal,RSSSF
-2009-0055,ASA,Rodrigo,81,,normal,RSSSF
-2009-0055,CSA,Fábio Lopes,16,,normal,RSSSF
-2009-0057,CSA,Camilo,35,,penalti,RSSSF
-2009-0057,Igaci,Rincón,19,,normal,RSSSF
-2009-0057,Igaci,Netinho,85,,normal,RSSSF
-2009-0058,Corinthians-AL,Afonso,,,normal,RSSSF
-2009-0058,Corinthians-AL,Rafael Leandro,,,normal,RSSSF
-2009-0058,Murici,Alan,,,normal,RSSSF
-2009-0059,Ipanema-AL,Neto,,,normal,RSSSF
-2009-0059,ASA,Júnior,,,normal,RSSSF
-2009-0059,ASA,Antonelli ?c,,,normal,RSSSF
-2009-0060,CRB,Jhonnatan,,,normal,RSSSF
-2009-0060,CRB,Tony,,,normal,RSSSF
-2009-0062,CRB,Jhonnatan,30,,normal,RSSSF
-2009-0062,CRB,Calmon,81,,penalti,RSSSF
-2009-0062,Corinthians-AL,Rafael Leandro,39,,normal,RSSSF
-2009-0062,Corinthians-AL,Luiz Carlos,78,,normal,RSSSF
-2009-0063,CSE,Rogério,67,,normal,RSSSF
-2009-0063,CSA,Marciano,89,,normal,RSSSF
-2009-0064,Murici,Hailton,4,,normal,RSSSF
-2009-0064,Murici,Neguinho,42,,normal,RSSSF
-2009-0064,Coruripe,Flávio,31,,normal,RSSSF
-2009-0066,ASA,Ricardinho,10,,normal,RSSSF
-2009-0066,ASA,Jota,26,,falta,RSSSF
-2009-0066,ASA,Gilmar,66,,normal,RSSSF
-2009-0067,Ipanema-AL,Jan,,,normal,RSSSF
-2009-0067,Ipanema-AL,Sóstenes,78,,penalti,RSSSF
-2009-0067,CSE,Cal,35,,normal,RSSSF
-2009-0068,Corinthians-AL,Mica,52,,normal,RSSSF
-2009-0069,CSA,Fábio Lopes,15,,normal,RSSSF
-2009-0069,CSA,Valdiran,38,,normal,RSSSF
-2009-0069,ASA,Maicon,29,,normal,RSSSF
-2009-0070,Capelense-AL,Diogo,48,,normal,RSSSF
-2009-0071,Coruripe,Xuxa,58,,normal,RSSSF
-2009-0072,CRB,Calmon,2,,normal,RSSSF
-2009-0072,CRB,Jhonnatan,34,,normal,RSSSF
-2009-0073,Igaci,Edson,18,,normal,RSSSF
-2009-0073,Igaci,Rincón,25,,normal,RSSSF
-2009-0073,Igaci,Etinho,50,,normal,RSSSF
-2009-0073,Capelense-AL,Clécio,80,,normal,RSSSF
-2009-0073,Capelense-AL,Clayton,87,,normal,RSSSF
-2009-0074,Corinthians-AL,Marcos Antônio,19,,normal,RSSSF
-2009-0075,ASA,Anderson Marabá,86,,normal,RSSSF
-2009-0075,Coruripe,Flávio,28,,normal,RSSSF
-2009-0075,Coruripe,Cleitinho,53,,normal,RSSSF
-2009-0075,Coruripe,Ewerton,71,,normal,RSSSF
-2009-0076,Murici,Sinval,6,,normal,RSSSF
-2009-0076,Murici,Neguinho,77,,normal,RSSSF
-2009-0076,Murici,Gustavo,84,,normal,RSSSF
-2009-0077,Murici,Cleisson Rato,43,,normal,RSSSF
-2009-0077,Murici,Gustavo,59,,normal,RSSSF
-2009-0078,Capelense-AL,Marcelo Fumaça,,,normal,RSSSF
-2009-0078,CSE,Luciano Rosa,,,normal,RSSSF
-2009-0078,CSE,Nino,72,,normal,RSSSF
-2009-0081,ASA,Rodrigo Paulista,63,,normal,RSSSF
-2009-0081,ASA,Rodriguinho,68,,normal,RSSSF
-2009-0081,Ipanema-AL,Temysson,2,,normal,RSSSF
-2009-0082,Murici,Gustavo,90,1,normal,RSSSF
-2009-0082,Corinthians-AL,Afonso,37,,normal,RSSSF
-2009-0082,Corinthians-AL,Rafael Leandro,45,2,normal,RSSSF
-2009-0082,Corinthians-AL,Luis Carlos,86,,normal,RSSSF
-2009-0082,Corinthians-AL,Robélio,90,3,normal,RSSSF
-2009-0083,CSE,Márcio,,,normal,RSSSF
-2009-0083,CSE,Rogério,,,normal,RSSSF
-2009-0083,CSE,Rogério,,,normal,RSSSF
-2009-0083,Coruripe,Everton,,,normal,RSSSF
-2009-0083,Coruripe,Dil,,,normal,RSSSF
-2009-0084,Corinthians-AL,Selmo Lima,,,normal,RSSSF
-2009-0084,Corinthians-AL,Luiz Carlos,,,normal,RSSSF
-2009-0084,Corinthians-AL,Afonso,,,normal,RSSSF
-2009-0084,ASA,Júnior,,,normal,RSSSF
-2009-0084,ASA,Jota,,,normal,RSSSF
-2009-0084,ASA,Augusto,,,normal,RSSSF
-2009-0084,ASA,Didira,,,normal,RSSSF
-2009-0092,CRB,Calmon,19,,normal,RSSSF
-2009-0092,CRB,Léo Borges,66,,normal,RSSSF
-2009-0092,Coruripe,Goiano,50,,normal,RSSSF
-2009-0093,Igaci,Marco Antonio,59,,contra,RSSSF
-2009-0093,Igaci,GC: Heltinho,5,,normal,RSSSF
-2009-0093,Igaci,Rincón,90,,normal,RSSSF
-2009-0097,Ipanema-AL,Alex,,,normal,RSSSF
-2009-0097,Ipanema-AL,Neto,,,normal,RSSSF
-2009-0097,Ipanema-AL,Erivaldo,,,normal,RSSSF
-2009-0097,Ipanema-AL,Temerson,,,normal,RSSSF
-2009-0097,CRB,Rafinha,,,normal,RSSSF
-2009-0098,Corinthians-AL,Flávio,,,normal,RSSSF
-2009-0098,Corinthians-AL,Marco Antônio,,,normal,RSSSF
-2009-0098,Corinthians-AL,Kim,,,normal,RSSSF
-2009-0098,Corinthians-AL,Luís Carlos,,,normal,RSSSF
-2009-0098,CSE,Paulão,,,contra,RSSSF
-2009-0098,CSE,Joilson,,,normal,RSSSF
-2009-0098,CSE,Kal,,,normal,RSSSF
-2009-0099,Coruripe,Cleitinho,,,normal,RSSSF
-2009-0099,ASA,Júnior,,,normal,RSSSF
-2009-0099,ASA,Didira,,,normal,RSSSF
-2009-0101,CSA,Camilo,6,,normal,RSSSF
-2009-0101,CSA,Camilo,84,,normal,RSSSF
-2009-0101,CSA,Fagner,82,,normal,RSSSF
-2009-0101,Murici,Humberto,3,,normal,RSSSF
-2009-0101,Murici,Gustavo,35,,normal,RSSSF
-2009-0111,Corinthians-AL,Rafael Leandro,60,,normal,RSSSF
-2009-0111,Coruripe,Dil,33,,normal,RSSSF
-2009-0111,Coruripe,Xuxa,83,,normal,RSSSF
-2009-0112,Igaci,Adriano Cabeça,16,,normal,RSSSF
-2009-0112,ASA,Leandro,28,,normal,RSSSF
-2009-0112,ASA,Rodriguinho,60,,normal,RSSSF
+2009-0047,CSA,Camilo,35,,penalti,RSSSF
+2009-0047,Igaci,Rincón,19,,normal,RSSSF
+2009-0047,Igaci,Netinho,85,,normal,RSSSF
+2009-0048,Corinthians-AL,Afonso,,,normal,RSSSF
+2009-0048,Corinthians-AL,Rafael Leandro,,,normal,RSSSF
+2009-0048,Murici,Alan,,,normal,RSSSF
+2009-0049,Ipanema-AL,Neto,,,normal,RSSSF
+2009-0049,ASA,Júnior,,,normal,RSSSF
+2009-0049,ASA,Antonelli ?c,,,normal,RSSSF
+2009-0050,CRB,Jhonnatan,,,normal,RSSSF
+2009-0050,CRB,Tony,,,normal,RSSSF
+2009-0052,CRB,Jhonnatan,30,,normal,RSSSF
+2009-0052,CRB,Calmon,81,,penalti,RSSSF
+2009-0052,Corinthians-AL,Rafael Leandro,39,,normal,RSSSF
+2009-0052,Corinthians-AL,Luiz Carlos,78,,normal,RSSSF
+2009-0053,CSE,Rogério,67,,normal,RSSSF
+2009-0053,CSA,Marciano,89,,normal,RSSSF
+2009-0054,Murici,Hailton,4,,normal,RSSSF
+2009-0054,Murici,Neguinho,42,,normal,RSSSF
+2009-0054,Coruripe,Flávio,31,,normal,RSSSF
+2009-0056,ASA,Ricardinho,10,,normal,RSSSF
+2009-0056,ASA,Jota,26,,falta,RSSSF
+2009-0056,ASA,Gilmar,66,,normal,RSSSF
+2009-0057,Ipanema-AL,Jan,,,normal,RSSSF
+2009-0057,Ipanema-AL,Sóstenes,78,,penalti,RSSSF
+2009-0057,CSE,Cal,35,,normal,RSSSF
+2009-0058,Corinthians-AL,Mica,52,,normal,RSSSF
+2009-0059,CSA,Fábio Lopes,15,,normal,RSSSF
+2009-0059,CSA,Valdiran,38,,normal,RSSSF
+2009-0059,ASA,Maicon,29,,normal,RSSSF
+2009-0060,Capelense-AL,Diogo,48,,normal,RSSSF
+2009-0061,Coruripe,Xuxa,58,,normal,RSSSF
+2009-0062,CRB,Calmon,2,,normal,RSSSF
+2009-0062,CRB,Jhonnatan,34,,normal,RSSSF
+2009-0063,Igaci,Edson,18,,normal,RSSSF
+2009-0063,Igaci,Rincón,25,,normal,RSSSF
+2009-0063,Igaci,Etinho,50,,normal,RSSSF
+2009-0063,Capelense-AL,Clécio,80,,normal,RSSSF
+2009-0063,Capelense-AL,Clayton,87,,normal,RSSSF
+2009-0064,Corinthians-AL,Marcos Antônio,19,,normal,RSSSF
+2009-0065,ASA,Anderson Marabá,86,,normal,RSSSF
+2009-0065,Coruripe,Flávio,28,,normal,RSSSF
+2009-0065,Coruripe,Cleitinho,53,,normal,RSSSF
+2009-0065,Coruripe,Ewerton,71,,normal,RSSSF
+2009-0066,Murici,Sinval,6,,normal,RSSSF
+2009-0066,Murici,Neguinho,77,,normal,RSSSF
+2009-0066,Murici,Gustavo,84,,normal,RSSSF
+2009-0067,Murici,Cleisson Rato,43,,normal,RSSSF
+2009-0067,Murici,Gustavo,59,,normal,RSSSF
+2009-0068,Capelense-AL,Marcelo Fumaça,,,normal,RSSSF
+2009-0068,CSE,Luciano Rosa,,,normal,RSSSF
+2009-0068,CSE,Nino,72,,normal,RSSSF
+2009-0069,Coruripe,Everson,26,,normal,RSSSF
+2009-0069,Coruripe,Dil,55,,normal,RSSSF
+2009-0069,Igaci,Hetinho,37,,normal,RSSSF
+2009-0070,CSA,Fábio Lopes,69,,normal,RSSSF
+2009-0070,CRB,Calmon,73,,normal,RSSSF
+2009-0070,CRB,Calmon,90,,normal,RSSSF
+2009-0071,ASA,Rodrigo Paulista,63,,normal,RSSSF
+2009-0071,ASA,Rodriguinho,68,,normal,RSSSF
+2009-0071,Ipanema-AL,Temysson,2,,normal,RSSSF
+2009-0072,Murici,Gustavo,90,1,normal,RSSSF
+2009-0072,Corinthians-AL,Afonso,37,,normal,RSSSF
+2009-0072,Corinthians-AL,Rafael Leandro,45,2,normal,RSSSF
+2009-0072,Corinthians-AL,Luis Carlos,86,,normal,RSSSF
+2009-0072,Corinthians-AL,Robélio,90,3,normal,RSSSF
+2009-0073,CSE,Márcio,,,normal,RSSSF
+2009-0073,CSE,Rogério,,,normal,RSSSF
+2009-0073,CSE,Rogério,,,normal,RSSSF
+2009-0073,Coruripe,Everton,,,normal,RSSSF
+2009-0073,Coruripe,Dil,,,normal,RSSSF
+2009-0074,Corinthians-AL,Selmo Lima,,,normal,RSSSF
+2009-0074,Corinthians-AL,Luiz Carlos,,,normal,RSSSF
+2009-0074,Corinthians-AL,Afonso,,,normal,RSSSF
+2009-0074,ASA,Júnior,,,normal,RSSSF
+2009-0074,ASA,Jota,,,normal,RSSSF
+2009-0074,ASA,Augusto,,,normal,RSSSF
+2009-0074,ASA,Didira,,,normal,RSSSF
+2009-0075,Igaci,Etinho,16,,normal,RSSSF
+2009-0075,Igaci,Leonardo,39,,normal,RSSSF
+2009-0075,CSA,Fábio Lima,82,,normal,RSSSF
+2009-0076,CRB,Da Silva,10,,normal,RSSSF
+2009-0076,CRB,Da Silva,24,,penalti,RSSSF
+2009-0076,Capelense-AL,Iure,78,,normal,RSSSF
+2009-0082,Murici,Neguinho,3,,normal,RSSSF
+2009-0082,Murici,Neguinho,85,,normal,RSSSF
+2009-0082,Murici,Ailton,45,1,normal,RSSSF
+2009-0082,Murici,Ailton,60,,normal,RSSSF
+2009-0082,Murici,Anderson,55,,normal,RSSSF
+2009-0082,Capelense-AL,Youri,72,,normal,RSSSF
+2009-0083,ASA,Didira,46,,normal,RSSSF
+2009-0083,ASA,Paulão,60,,normal,RSSSF
+2009-0083,ASA,Ricardinho,76,,normal,RSSSF
+2009-0083,ASA,Rodrigo,81,,normal,RSSSF
+2009-0083,CSA,Fábio Lopes,16,,normal,RSSSF
+2009-0084,CRB,Calmon,19,,normal,RSSSF
+2009-0084,CRB,Léo Borges,66,,normal,RSSSF
+2009-0084,Coruripe,Goiano,50,,normal,RSSSF
+2009-0085,Igaci,Marco Antonio,59,,contra,RSSSF
+2009-0085,Igaci,GC: Heltinho,5,,normal,RSSSF
+2009-0085,Igaci,Rincón,90,,normal,RSSSF
+2009-0087,Ipanema-AL,Alex,,,normal,RSSSF
+2009-0087,Ipanema-AL,Neto,,,normal,RSSSF
+2009-0087,Ipanema-AL,Erivaldo,,,normal,RSSSF
+2009-0087,Ipanema-AL,Temerson,,,normal,RSSSF
+2009-0087,CRB,Rafinha,,,normal,RSSSF
+2009-0088,Corinthians-AL,Flávio,,,normal,RSSSF
+2009-0088,Corinthians-AL,Marco Antônio,,,normal,RSSSF
+2009-0088,Corinthians-AL,Kim,,,normal,RSSSF
+2009-0088,Corinthians-AL,Luís Carlos,,,normal,RSSSF
+2009-0088,CSE,Paulão,,,contra,RSSSF
+2009-0088,CSE,Joilson,,,normal,RSSSF
+2009-0088,CSE,Kal,,,normal,RSSSF
+2009-0089,Coruripe,Cleitinho,,,normal,RSSSF
+2009-0089,ASA,Júnior,,,normal,RSSSF
+2009-0089,ASA,Didira,,,normal,RSSSF
+2009-0091,CSA,Camilo,6,,normal,RSSSF
+2009-0091,CSA,Camilo,84,,normal,RSSSF
+2009-0091,CSA,Fagner,82,,normal,RSSSF
+2009-0091,Murici,Humberto,3,,normal,RSSSF
+2009-0091,Murici,Gustavo,35,,normal,RSSSF
+2009-0099,Corinthians-AL,Rafael Leandro,60,,normal,RSSSF
+2009-0099,Coruripe,Dil,33,,normal,RSSSF
+2009-0099,Coruripe,Xuxa,83,,normal,RSSSF
+2009-0100,Igaci,Adriano Cabeça,16,,normal,RSSSF
+2009-0100,ASA,Leandro,28,,normal,RSSSF
+2009-0100,ASA,Rodriguinho,60,,normal,RSSSF
 2011-0001,Sport Atalaia,Chiquinho,45,1,normal,RSSSF
 2011-0002,ASA,Thiago,77,,normal,RSSSF
 2011-0003,Coruripe,Jaelson,20,,normal,RSSSF
@@ -1929,94 +1907,94 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0069,Murici,Rambo,49,,normal,RSSSF
 2013-0069,Murici,Alex Murici,90,5,normal,RSSSF
 2013-0069,ASA,Rodrigo Dantas,17,,normal,RSSSF
-2013-0070,CSA,Everaldo,28,,normal,RSSSF
-2013-0070,CSA,Elyeser,33,,normal,RSSSF
-2013-0071,CEO,Etinho,2,,normal,RSSSF
-2013-0071,CEO,Etinho,81,,normal,RSSSF
-2013-0071,CEO,Ivan,32,,normal,RSSSF
-2013-0071,Corinthians-AL,Juliano,66,,normal,RSSSF
-2013-0072,CRB,Schwenck,30,,penalti,RSSSF
-2013-0072,CRB,Schwenck,56,,normal,RSSSF
-2013-0072,CRB,Pikachu,53,,normal,RSSSF
-2013-0072,CRB,Paulo Sérgio,89,,normal,RSSSF
-2013-0072,Murici,Guêba,24,,normal,RSSSF
-2013-0073,Corinthians-AL,Jonathan,3,,normal,RSSSF
-2013-0073,Corinthians-AL,Jonathan,76,,normal,RSSSF
-2013-0074,CSA,Kel,21,,normal,RSSSF
-2013-0074,CRB,Denílson,79,,normal,RSSSF
-2013-0075,Murici,Rambo,11,,normal,RSSSF
-2013-0075,CSA,Diego Clementino,1,,normal,RSSSF
-2013-0075,CSA,Diego Clementino,56,,normal,RSSSF
-2013-0076,ASA,Léo Gamalho,34,,normal,RSSSF
-2013-0076,ASA,Léo Gamalho,39,,normal,RSSSF
-2013-0076,ASA,Léo Gamalho,56,,normal,RSSSF
-2013-0076,ASA,Léo Gamalho,70,,normal,RSSSF
-2013-0076,ASA,Léo Gamalho,77,,normal,RSSSF
-2013-0076,ASA,Didira,36,,normal,RSSSF
-2013-0076,Corinthians-AL,Jonathan,8,,normal,RSSSF
-2013-0076,Corinthians-AL,Jonathan,90,,normal,RSSSF
-2013-0076,Corinthians-AL,Rogélio Ávila,74,,normal,RSSSF
-2013-0077,CRB,Schwenck,10,,normal,RSSSF
-2013-0077,CRB,Schwenck,30,,normal,RSSSF
-2013-0077,CRB,Schwenck,36,,normal,RSSSF
-2013-0077,CRB,Schwenck,69,,normal,RSSSF
-2013-0077,CRB,Schwenck,72,,normal,RSSSF
-2013-0077,CRB,Denílson,25,,normal,RSSSF
-2013-0078,ASA,Rodrigo Dantas,50,,normal,RSSSF
-2013-0079,Murici,Da Silva,29,,normal,RSSSF
-2013-0079,Murici,Williams José,53,,contra,RSSSF
-2013-0079,Murici,Sinval,90,,normal,RSSSF
-2013-0080,Corinthians-AL,Rogélio Ávila,29,,penalti,RSSSF
-2013-0080,Corinthians-AL,Rogélio Ávila,90,3,normal,RSSSF
-2013-0080,CSA,Elyeser,3,,normal,RSSSF
-2013-0080,CSA,Everaldo,53,,penalti,RSSSF
-2013-0081,CRB,Denilson,25,,normal,RSSSF
-2013-0081,CRB,Denilson,29,,normal,RSSSF
-2013-0081,ASA,Tiago Garça,36,,normal,RSSSF
-2013-0082,CEO,Buiú,21,,normal,RSSSF
-2013-0082,CEO,Buiú,24,,normal,RSSSF
-2013-0083,CSA,Diego Clementino,5,,normal,RSSSF
-2013-0083,CSA,Elyeser,16,,normal,RSSSF
-2013-0083,CSA,Adalberto,80,,normal,RSSSF
-2013-0083,Corinthians-AL,Rogélio Ávila,18,,normal,RSSSF
-2013-0083,Corinthians-AL,Jonathan,35,,normal,RSSSF
-2013-0084,Corinthians-AL,Aderlan,51,,normal,RSSSF
-2013-0084,Corinthians-AL,Ytalo,68,,normal,RSSSF
-2013-0085,CEO,Nen,76,,normal,RSSSF
-2013-0086,CSA,Everaldo,26,,normal,RSSSF
-2013-0086,CSA,Everaldo,44,,normal,RSSSF
-2013-0086,Murici,Reinaldo Alagoano,12,,normal,RSSSF
-2013-0086,Murici,Reinaldo Alagoano,90,1,normal,RSSSF
-2013-0087,CEO,Mazinho,89,,normal,RSSSF
-2013-0087,ASA,Didira,5,,normal,RSSSF
-2013-0087,ASA,Thallysson,76,,normal,RSSSF
-2013-0088,ASA,Léo Gamalho,30,,normal,RSSSF
-2013-0088,ASA,Tiago Garça,45,1,normal,RSSSF
-2013-0089,CRB,Schwenck,10,,penalti,RSSSF
-2013-0090,Murici,Reinaldo Alagoano,33,,normal,RSSSF
-2013-0091,CRB,Walter Minhoca,44,,normal,RSSSF
-2013-0092,Corinthians-AL,Thiago Potiguar,43,,normal,RSSSF
-2013-0092,CEO,Cristiano,2,,normal,RSSSF
-2013-0092,CEO,Nen,48,,normal,RSSSF
-2013-0093,ASA,Didira,58,,normal,RSSSF
-2013-0093,CSA,Everaldo,45,3,normal,RSSSF
-2013-0094,CSA,Diego Clementino,42,,normal,RSSSF
-2013-0094,CSA,Diego Clementino,65,,normal,RSSSF
-2013-0095,CRB,Schwenck,25,,penalti,RSSSF
-2013-0095,CRB,Carlão,69,,normal,RSSSF
-2013-0096,ASA,Tiago Garça,55,,normal,RSSSF
-2013-0096,ASA,Léo Gamalho,70,,normal,RSSSF
-2013-0096,Murici,Alex Murici,6,,normal,RSSSF
-2013-0096,Murici,Reinaldo Alagoano,13,,normal,RSSSF
-2013-0097,CEO,Denílson,85,,normal,RSSSF
-2013-0097,CSA,Diego Clementino,28,,normal,RSSSF
-2013-0098,CSA,Everaldo,8,,penalti,RSSSF
-2013-0099,CEO,Denílson,54,,normal,RSSSF
-2013-0099,CRB,Jairo,17,,normal,RSSSF
-2013-0102,Corinthians-AL,Daniel,43,,normal,RSSSF
-2013-0102,Corinthians-AL,Djavan,46,,normal,RSSSF
-2013-0102,CRB,Marcos Antônio,54,,normal,RSSSF
-2013-0102,CRB,Marcos Antônio,73,,normal,RSSSF
+2013-0070,Corinthians-AL,Daniel,43,,normal,RSSSF
+2013-0070,Corinthians-AL,Djavan,46,,normal,RSSSF
+2013-0070,CRB,Marcos Antônio,54,,normal,RSSSF
+2013-0070,CRB,Marcos Antônio,73,,normal,RSSSF
+2013-0071,CSA,Everaldo,28,,normal,RSSSF
+2013-0071,CSA,Elyeser,33,,normal,RSSSF
+2013-0072,CEO,Etinho,2,,normal,RSSSF
+2013-0072,CEO,Etinho,81,,normal,RSSSF
+2013-0072,CEO,Ivan,32,,normal,RSSSF
+2013-0072,Corinthians-AL,Juliano,66,,normal,RSSSF
+2013-0073,CRB,Schwenck,30,,penalti,RSSSF
+2013-0073,CRB,Schwenck,56,,normal,RSSSF
+2013-0073,CRB,Pikachu,53,,normal,RSSSF
+2013-0073,CRB,Paulo Sérgio,89,,normal,RSSSF
+2013-0073,Murici,Guêba,24,,normal,RSSSF
+2013-0074,Corinthians-AL,Jonathan,3,,normal,RSSSF
+2013-0074,Corinthians-AL,Jonathan,76,,normal,RSSSF
+2013-0075,CSA,Kel,21,,normal,RSSSF
+2013-0075,CRB,Denílson,79,,normal,RSSSF
+2013-0076,Murici,Rambo,11,,normal,RSSSF
+2013-0076,CSA,Diego Clementino,1,,normal,RSSSF
+2013-0076,CSA,Diego Clementino,56,,normal,RSSSF
+2013-0077,ASA,Léo Gamalho,34,,normal,RSSSF
+2013-0077,ASA,Léo Gamalho,39,,normal,RSSSF
+2013-0077,ASA,Léo Gamalho,56,,normal,RSSSF
+2013-0077,ASA,Léo Gamalho,70,,normal,RSSSF
+2013-0077,ASA,Léo Gamalho,77,,normal,RSSSF
+2013-0077,ASA,Didira,36,,normal,RSSSF
+2013-0077,Corinthians-AL,Jonathan,8,,normal,RSSSF
+2013-0077,Corinthians-AL,Jonathan,90,,normal,RSSSF
+2013-0077,Corinthians-AL,Rogélio Ávila,74,,normal,RSSSF
+2013-0078,CRB,Schwenck,10,,normal,RSSSF
+2013-0078,CRB,Schwenck,30,,normal,RSSSF
+2013-0078,CRB,Schwenck,36,,normal,RSSSF
+2013-0078,CRB,Schwenck,69,,normal,RSSSF
+2013-0078,CRB,Schwenck,72,,normal,RSSSF
+2013-0078,CRB,Denílson,25,,normal,RSSSF
+2013-0079,ASA,Rodrigo Dantas,50,,normal,RSSSF
+2013-0080,Murici,Da Silva,29,,normal,RSSSF
+2013-0080,Murici,Williams José,53,,contra,RSSSF
+2013-0080,Murici,Sinval,90,,normal,RSSSF
+2013-0081,Corinthians-AL,Rogélio Ávila,29,,penalti,RSSSF
+2013-0081,Corinthians-AL,Rogélio Ávila,90,3,normal,RSSSF
+2013-0081,CSA,Elyeser,3,,normal,RSSSF
+2013-0081,CSA,Everaldo,53,,penalti,RSSSF
+2013-0082,CRB,Denilson,25,,normal,RSSSF
+2013-0082,CRB,Denilson,29,,normal,RSSSF
+2013-0082,ASA,Tiago Garça,36,,normal,RSSSF
+2013-0083,CEO,Buiú,21,,normal,RSSSF
+2013-0083,CEO,Buiú,24,,normal,RSSSF
+2013-0084,CSA,Diego Clementino,5,,normal,RSSSF
+2013-0084,CSA,Elyeser,16,,normal,RSSSF
+2013-0084,CSA,Adalberto,80,,normal,RSSSF
+2013-0084,Corinthians-AL,Rogélio Ávila,18,,normal,RSSSF
+2013-0084,Corinthians-AL,Jonathan,35,,normal,RSSSF
+2013-0085,Corinthians-AL,Aderlan,51,,normal,RSSSF
+2013-0085,Corinthians-AL,Ytalo,68,,normal,RSSSF
+2013-0086,CEO,Nen,76,,normal,RSSSF
+2013-0087,CSA,Everaldo,26,,normal,RSSSF
+2013-0087,CSA,Everaldo,44,,normal,RSSSF
+2013-0087,Murici,Reinaldo Alagoano,12,,normal,RSSSF
+2013-0087,Murici,Reinaldo Alagoano,90,1,normal,RSSSF
+2013-0088,CEO,Mazinho,89,,normal,RSSSF
+2013-0088,ASA,Didira,5,,normal,RSSSF
+2013-0088,ASA,Thallysson,76,,normal,RSSSF
+2013-0089,ASA,Léo Gamalho,30,,normal,RSSSF
+2013-0089,ASA,Tiago Garça,45,1,normal,RSSSF
+2013-0090,CRB,Schwenck,10,,penalti,RSSSF
+2013-0091,Murici,Reinaldo Alagoano,33,,normal,RSSSF
+2013-0092,CRB,Walter Minhoca,44,,normal,RSSSF
+2013-0093,Corinthians-AL,Thiago Potiguar,43,,normal,RSSSF
+2013-0093,CEO,Cristiano,2,,normal,RSSSF
+2013-0093,CEO,Nen,48,,normal,RSSSF
+2013-0094,ASA,Didira,58,,normal,RSSSF
+2013-0094,CSA,Everaldo,45,3,normal,RSSSF
+2013-0095,CSA,Diego Clementino,42,,normal,RSSSF
+2013-0095,CSA,Diego Clementino,65,,normal,RSSSF
+2013-0096,CRB,Schwenck,25,,penalti,RSSSF
+2013-0096,CRB,Carlão,69,,normal,RSSSF
+2013-0097,ASA,Tiago Garça,55,,normal,RSSSF
+2013-0097,ASA,Léo Gamalho,70,,normal,RSSSF
+2013-0097,Murici,Alex Murici,6,,normal,RSSSF
+2013-0097,Murici,Reinaldo Alagoano,13,,normal,RSSSF
+2013-0098,CEO,Denílson,85,,normal,RSSSF
+2013-0098,CSA,Diego Clementino,28,,normal,RSSSF
+2013-0099,CSA,Everaldo,8,,penalti,RSSSF
+2013-0100,CEO,Denílson,54,,normal,RSSSF
+2013-0100,CRB,Jairo,17,,normal,RSSSF
 2013-0103,CSA,Alex Henrique,21,,normal,RSSSF
 2013-0103,CSA,Diego Clementino,82,,normal,RSSSF
 2013-0103,CRB,Schwenck,9,,normal,RSSSF

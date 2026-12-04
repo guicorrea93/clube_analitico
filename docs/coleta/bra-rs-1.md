@@ -22,112 +22,112 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
 | 1918 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1919 | RSSSF + ogol | 2 | 1 (1) | 6 | 0 | 0 / 0 | Brasil de Pelotas | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1920 | RSSSF + ogol | 3 | 3 (3) | 5 | 0 | 0 / 0 | Guarany de Bagé | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1921 | RSSSF + ogol | 5 | 7 (6) | 18 | 8 | 1 / 0 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1922 | RSSSF + ogol | 4 | 8 (8) | 25 | 3 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1925 | RSSSF | 11 | 9 (0) | 32 | 0 | 0 / 0 | Bagé | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1926 | RSSSF | 19 | 18 (0) | 107 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1927 | RSSSF | 20 | 15 (0) | 66 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1928 | RSSSF | 14 | 15 (0) | 69 | 3 | 0 / 0 | Americano-RS | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1929 | RSSSF | 5 | 4 (0) | 11 | 0 | 0 / 0 | Cruzeiro-RS | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1930 | RSSSF | 6 | 4 (0) | 20 | 0 | 0 / 0 | Pelotas | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1931 | RSSSF | 11 | 12 (0) | 51 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1932 | RSSSF | 6 | 5 (0) | 31 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1933 | RSSSF | 11 | 9 (0) | 54 | 0 | 0 / 0 | SÃO PAULO-RS | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1934 | RSSSF | 14 | 12 (0) | 38 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1935 | RSSSF | 20 | 19 (0) | 111 | 0 | 0 / 0 | Farroupilha | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1936 | RSSSF | 9 | 8 (0) | 50 | 0 | 0 / 0 | Rio Grande | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1937 | RSSSF | 11 | 14 (0) | 63 | 0 | 0 / 0 | Grêmio Santanense | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1938 | RSSSF | 11 | 13 (0) | 51 | 0 | 0 / 0 | Guarany de Bagé | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1939 | RSSSF | 10 | 16 (0) | 61 | 8 | 0 / 0 | FC Riograndense | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1940 | RSSSF | 12 | 10 (0) | 49 | 3 | 0 / 0 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1941 | RSSSF | 8 | 10 (0) | 63 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1942 | RSSSF | 7 | 7 (0) | 49 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1943 | RSSSF | 5 | 6 (0) | 39 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1944 | RSSSF | 5 | 6 (0) | 31 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1945 | RSSSF | 4 | 6 (0) | 32 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1946 | RSSSF | 5 | 5 (0) | 24 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1947 | RSSSF | 8 | 11 (0) | 51 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1948 | RSSSF | 8 | 8 (0) | 40 | 40 | 0 / 0 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1949 | RSSSF | 5 | 8 (0) | 34 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1950 | RSSSF | 8 | 18 (0) | 70 | 0 | 0 / 1 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1951 | RSSSF | 3 | 6 (0) | 22 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1952 | RSSSF | 4 | 12 (0) | 41 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1953 | RSSSF | 4 | 9 (0) | 41 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1954 | RSSSF | 3 | 6 (0) | 15 | 0 | 0 / 0 | Renner | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1955 | RSSSF | 5 | 12 (0) | 37 | 3 | 0 / 0 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1956 | RSSSF | 5 | 8 (0) | 30 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1957 | RSSSF | 5 | 10 (0) | 39 | 11 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1958 | RSSSF | 5 | 11 (0) | 28 | 6 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1959 | RSSSF | 4 | 12 (0) | 39 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1960 | RSSSF | 6 | 15 (0) | 65 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1961 | RSSSF | 12 | 132 (0) | 461 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1962 | RSSSF | 13 | 119 (0) | 320 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1963 | RSSSF | 12 | 130 (0) | 331 | 0 | 0 / 1 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1964 | RSSSF | 12 | 129 (0) | 341 | 0 | 1 / 2 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1919 | RSSSF + ogol | 2 | 1 (1) | 6 | 0 | 0 / 0 | Brasil de Pelotas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1920 | RSSSF + ogol | 3 | 3 (3) | 5 | 0 | 0 / 0 | Guarany de Bagé | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1921 | RSSSF + ogol | 4 | 6 (6) | 13 | 8 | 1 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1922 | RSSSF + ogol | 4 | 8 (8) | 25 | 3 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1925 | RSSSF | 11 | 9 (0) | 32 | 0 | 0 / 0 | Bagé | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1926 | RSSSF | 19 | 18 (0) | 104 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1927 | RSSSF | 20 | 15 (0) | 66 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1928 | RSSSF | 14 | 15 (0) | 66 | 3 | 0 / 0 | Americano-RS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1929 | RSSSF | 5 | 4 (0) | 11 | 0 | 0 / 0 | Cruzeiro-RS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1930 | RSSSF | 6 | 4 (0) | 20 | 0 | 0 / 0 | Pelotas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1931 | RSSSF | 11 | 12 (0) | 51 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1932 | RSSSF | 6 | 5 (0) | 31 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1933 | RSSSF | 11 | 9 (0) | 54 | 0 | 0 / 0 | São Paulo-RS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1934 | RSSSF | 14 | 12 (0) | 38 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1935 | RSSSF | 20 | 19 (0) | 111 | 0 | 0 / 0 | Farroupilha | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1936 | RSSSF | 9 | 8 (0) | 50 | 0 | 0 / 0 | Rio Grande | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1937 | RSSSF | 11 | 14 (0) | 63 | 0 | 0 / 0 | Grêmio Santanense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1938 | RSSSF | 11 | 13 (0) | 51 | 0 | 0 / 0 | Guarany de Bagé | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1939 | RSSSF | 10 | 16 (0) | 61 | 8 | 0 / 0 | FC Riograndense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1940 | RSSSF | 12 | 10 (0) | 49 | 3 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1941 | RSSSF | 8 | 10 (0) | 63 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1942 | RSSSF | 7 | 7 (0) | 49 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1943 | RSSSF | 5 | 6 (0) | 39 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1944 | RSSSF | 5 | 6 (0) | 31 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1945 | RSSSF | 4 | 6 (0) | 32 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1946 | RSSSF | 5 | 5 (0) | 24 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1947 | RSSSF | 8 | 11 (0) | 51 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1948 | RSSSF | 8 | 8 (0) | 40 | 40 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1949 | RSSSF | 5 | 8 (0) | 34 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1950 | RSSSF | 8 | 18 (0) | 70 | 0 | 1 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1951 | RSSSF | 3 | 6 (0) | 22 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1952 | RSSSF | 4 | 12 (0) | 41 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1953 | RSSSF | 4 | 9 (0) | 41 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1954 | RSSSF | 3 | 6 (0) | 15 | 0 | 0 / 0 | Renner | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1955 | RSSSF | 5 | 12 (0) | 37 | 3 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1956 | RSSSF | 5 | 8 (0) | 30 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1957 | RSSSF | 5 | 10 (0) | 39 | 11 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1958 | RSSSF | 5 | 11 (0) | 28 | 6 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1959 | RSSSF | 4 | 12 (0) | 39 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1960 | RSSSF | 6 | 15 (0) | 65 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1961 | RSSSF | 12 | 132 (0) | 461 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1962 | RSSSF | 13 | 119 (0) | 320 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1963 | RSSSF | 12 | 130 (0) | 331 | 0 | 0 / 1 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1964 | RSSSF | 12 | 129 (0) | 341 | 0 | 1 / 2 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1965 | RSSSF + ogol | 12 | 132 (132) | 346 | 0 | 1 / 0 | Grêmio | RSSSF (classificação geral publicada) |
-| 1966 | RSSSF | 12 | 131 (0) | 307 | 0 | 0 / 1 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1966 | RSSSF | 12 | 131 (0) | 307 | 0 | 0 / 1 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1967 | RSSSF | 12 | 132 (0) | 309 | 0 | 0 / 1 | Grêmio | RSSSF (classificação geral publicada) |
-| 1968 | RSSSF | 19 | 175 (0) | 449 | 0 | 0 / 3 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1969 | RSSSF | 18 | 199 (0) | 489 | 0 | 1 / 3 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1970 | RSSSF | 17 | 190 (0) | 394 | 0 | 0 / 5 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1971 | RSSSF | 26 | 352 (0) | 818 | 0 | 1 / 3 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1972 | RSSSF | 25 | 200 (0) | 382 | 0 | 3 / 2 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1973 | RSSSF | 22 | 322 (0) | 609 | 0 | 1 / 2 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1974 | RSSSF | 16 | 177 (0) | 355 | 0 | 0 / 2 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1975 | RSSSF | 33 | 327 (0) | 672 | 4 | 8 / 3 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1976 | RSSSF | 32 | 324 (0) | 699 | 0 | 6 / 3 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1977 | RSSSF + ogol | 24 | 311 (311) | 611 | 25 | 5 / 3 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1978 | RSSSF + ogol | 20 | 248 (243) | 501 | 4 | 4 / 5 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1979 | RSSSF + ogol | 21 | 474 (437) | 950 | 0 | 7 / 3 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1980 | RSSSF + ogol | 16 | 270 (270) | 513 | 0 | 1 / 2 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1981 | RSSSF + ogol | 12 | 187 (187) | 371 | 0 | 5 / 5 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1982 | RSSSF + ogol | 12 | 163 (162) | 328 | 7 | 0 / 3 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1983 | RSSSF + ogol | 12 | 193 (193) | 322 | 0 | 0 / 2 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1984 | RSSSF + ogol | 14 | 344 (344) | 601 | 0 | 2 / 2 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1985 | RSSSF + ogol | 14 | 182 (182) | 364 | 0 | 2 / 0 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1986 | RSSSF + ogol | 43 | 487 (194) | 983 | 0 | 11 / 6 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1987 | RSSSF + ogol | 52 | 696 (237) | 1381 | 0 | 17 / 16 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1988 | RSSSF + ogol | 14 | 184 (127) | 349 | 5 | 3 / 5 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1989 | RSSSF + ogol | 14 | 190 (133) | 394 | 0 | 0 / 18 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1990 | RSSSF + ogol | 14 | 198 (195) | 406 | 0 | 0 / 8 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1991 | RSSSF + ogol | 20 | 218 (217) | 453 | 0 | 4 / 0 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1992 | RSSSF + ogol | 22 | 257 (257) | 541 | 0 | 2 / 2 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1993 | RSSSF + ogol | 24 | 336 (335) | 718 | 0 | 7 / 6 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1994 | RSSSF + ogol | 24 | 507 (506) | 1062 | 0 | 0 / 1 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1995 | RSSSF + ogol | 24 | 321 (30) | 771 | 0 | 1 / 6 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1996 | RSSSF + ogol | 27 | 217 (117) | 542 | 0 | 4 / 10 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF + ogol | 28 | 275 (245) | 820 | 0 | 6 / 4 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1998 | RSSSF + ogol | 27 | 189 (189) | 487 | 0 | 6 / 1 | Juventude | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF + ogol | 30 | 226 (225) | 582 | 0 | 11 / 0 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF + ogol | 17 | 142 (142) | 410 | 0 | 4 / 3 | Caxias | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF + ogol | 17 | 136 (136) | 389 | 0 | 0 / 4 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2002 | RSSSF + ogol | 17 | 174 (170) | 507 | 0 | 8 / 2 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2003 | RSSSF + ogol | 18 | 200 (200) | 568 | 0 | 3 / 0 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2004 | RSSSF + ogol | 18 | 222 (222) | 624 | 624 | 4 / 0 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2005 | RSSSF + ogol | 18 | 116 (116) | 318 | 318 | 5 / 0 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2006 | RSSSF + ogol | 18 | 116 (116) | 337 | 0 | 6 / 0 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 18 | 152 (152) | 428 | 0 | 5 / 2 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 16 | 126 (126) | 376 | 0 | 6 / 0 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1968 | RSSSF | 19 | 175 (0) | 449 | 0 | 0 / 3 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1969 | RSSSF | 18 | 199 (0) | 486 | 0 | 2 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1970 | RSSSF | 17 | 190 (0) | 394 | 0 | 0 / 5 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1971 | RSSSF | 26 | 352 (0) | 818 | 0 | 1 / 3 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1972 | RSSSF | 25 | 200 (0) | 382 | 0 | 3 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1973 | RSSSF | 22 | 322 (0) | 609 | 0 | 1 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1974 | RSSSF | 16 | 177 (0) | 355 | 0 | 0 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1975 | RSSSF | 33 | 327 (0) | 672 | 4 | 8 / 3 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1976 | RSSSF | 32 | 324 (0) | 699 | 0 | 6 / 3 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1977 | RSSSF + ogol | 24 | 311 (311) | 611 | 25 | 5 / 3 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1978 | RSSSF + ogol | 20 | 248 (243) | 501 | 4 | 4 / 5 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1979 | RSSSF + ogol | 21 | 474 (437) | 950 | 0 | 7 / 3 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1980 | RSSSF + ogol | 16 | 270 (270) | 513 | 0 | 1 / 2 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1981 | RSSSF + ogol | 12 | 187 (187) | 371 | 0 | 5 / 5 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1982 | RSSSF + ogol | 12 | 163 (162) | 328 | 7 | 0 / 3 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1983 | RSSSF + ogol | 12 | 193 (193) | 322 | 0 | 0 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1984 | RSSSF + ogol | 14 | 344 (344) | 601 | 0 | 2 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1985 | RSSSF + ogol | 14 | 182 (182) | 364 | 0 | 2 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1986 | RSSSF + ogol | 14 | 194 (194) | 425 | 0 | 2 / 2 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1987 | RSSSF + ogol | 14 | 237 (237) | 457 | 0 | 1 / 6 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1988 | RSSSF + ogol | 14 | 184 (127) | 349 | 5 | 3 / 5 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1989 | RSSSF + ogol | 14 | 189 (133) | 392 | 0 | 0 / 18 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1990 | RSSSF + ogol | 14 | 198 (195) | 406 | 0 | 0 / 8 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1991 | RSSSF + ogol | 20 | 218 (217) | 453 | 0 | 4 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1992 | RSSSF + ogol | 22 | 257 (257) | 541 | 0 | 2 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1993 | RSSSF + ogol | 24 | 335 (335) | 713 | 0 | 7 / 6 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1994 | RSSSF + ogol | 24 | 507 (506) | 1062 | 0 | 0 / 1 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1995 | RSSSF + ogol | 24 | 319 (30) | 769 | 0 | 1 / 6 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1996 | RSSSF + ogol | 27 | 217 (117) | 542 | 0 | 4 / 10 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF + ogol | 28 | 275 (245) | 820 | 0 | 6 / 4 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1998 | RSSSF + ogol | 27 | 189 (189) | 487 | 0 | 6 / 1 | Juventude | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF + ogol | 30 | 226 (225) | 582 | 0 | 11 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF + ogol | 17 | 142 (142) | 410 | 0 | 4 / 3 | Caxias | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2001 | RSSSF + ogol | 17 | 136 (136) | 389 | 0 | 0 / 4 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2002 | RSSSF + ogol | 17 | 174 (170) | 507 | 0 | 8 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2003 | RSSSF + ogol | 18 | 200 (200) | 568 | 0 | 3 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF + ogol | 18 | 222 (222) | 624 | 624 | 4 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2005 | RSSSF + ogol | 18 | 116 (116) | 318 | 318 | 5 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF + ogol | 18 | 116 (116) | 337 | 0 | 6 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2007 | RSSSF + ogol | 18 | 152 (152) | 428 | 0 | 5 / 2 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 16 | 126 (126) | 376 | 0 | 6 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF + ogol | 16 | 134 (134) | 407 | 404 | 4 / 3 | Internacional | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 16 | 136 (136) | 450 | 0 | 8 / 2 | Grêmio | RSSSF (classificação geral publicada) |
-| 2011 | RSSSF + ogol | 16 | 135 (136) | 408 | 389 | 4 / 1 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2012 | RSSSF + ogol | 16 | 136 (136) | 364 | 153 | 6 / 1 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 16 | 134 (134) | 285 | 112 | 0 / 0 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2014 | RSSSF + ogol | 16 | 128 (128) | 311 | 308 | 2 / 0 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2011 | RSSSF + ogol | 16 | 135 (136) | 408 | 389 | 4 / 1 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2012 | RSSSF + ogol | 16 | 136 (136) | 364 | 153 | 6 / 1 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 16 | 134 (134) | 285 | 112 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2014 | RSSSF + ogol | 16 | 128 (128) | 311 | 308 | 2 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 16 | 130 (130) | 268 | 0 | 3 / 0 | Internacional | RSSSF (classificação geral publicada) |
 | 2016 | RSSSF + ogol | 14 | 101 (101) | 255 | 251 | 3 / 0 | Internacional | RSSSF (classificação geral publicada) |
-| 2017 | RSSSF + ogol | 12 | 80 (80) | 168 | 168 | 8 / 0 | Novo Hamburgo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2018 | RSSSF + ogol | 12 | 80 (80) | 174 | 169 | 8 / 0 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2019 | RSSSF + ogol | 12 | 80 (80) | 179 | 174 | 8 / 0 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2020 | RSSSF + ogol | 12 | 74 (74) | 162 | 157 | 5 / 0 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2021 | RSSSF + ogol | 12 | 73 (72) | 182 | 173 | 2 / 0 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2022 | RSSSF + ogol | 12 | 72 (72) | 149 | 0 | 2 / 0 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2017 | RSSSF + ogol | 12 | 80 (80) | 168 | 168 | 8 / 0 | Novo Hamburgo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2018 | RSSSF + ogol | 12 | 80 (80) | 174 | 169 | 8 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2019 | RSSSF + ogol | 12 | 80 (80) | 179 | 174 | 8 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2020 | RSSSF + ogol | 12 | 74 (74) | 162 | 157 | 5 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2021 | RSSSF + ogol | 12 | 73 (72) | 182 | 173 | 2 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol | 12 | 72 (72) | 149 | 0 | 2 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 12 | 72 (72) | 158 | 158 | 3 / 0 | Grêmio | RSSSF (classificação geral publicada) |
 | 2024 | RSSSF + ogol | 12 | 76 (76) | 165 | 155 | 2 / 1 | Grêmio | RSSSF (classificação geral publicada) |
-| 2025 | ogol | 12 | 72 (72) | 165 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2026 | ogol | 12 | 64 (64) | 146 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2025 | ogol | 12 | 72 (72) | 165 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2026 | ogol | 12 | 64 (64) | 146 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
 ## Conferência e correções, ano a ano
 
@@ -137,25 +137,20 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1919
 
-- vice pela Wikipédia (sem final de dois clubes): Grêmio
+- sem ocorrências
 
 ### 1920
 
 - mando invertido no ogol — RSSSF Guarany de Bagé 1-0 Uruguaiana, ogol Uruguaiana 0-1 Guarany de Bagé (1920-11-21); fica a RSSSF
-- vice pela Wikipédia (sem final de dois clubes): Grêmio
 
 ### 1921
 
 - mando invertido no ogol — RSSSF Uruguaiana 0-1 Brasil de Pelotas, ogol Brasil de Pelotas 1-0 Uruguaiana (1921-11-15); fica a RSSSF
-- adversário diferente no ogol — RSSSF Grêmio 1-0 FC Riograndense, ogol Grêmio 1-0 Riograndense (1921-11-13); fica a RSSSF
-- adversário diferente no ogol — RSSSF FC Riograndense 2-1 Brasil de Pelotas, ogol Riograndense 2-1 Brasil de Pelotas (1921-11-22); fica a RSSSF
-- jogo só no ogol, incluído em Quadrangular em turno único. Todas: Uruguaiana 1-4 Riograndense (1921-11-19)
-- só na RSSSF (não achado no ogol): FC Riograndense 4-1 Uruguaiana (1921-11-19)
+- mando invertido no ogol — RSSSF Riograndense 4-1 Uruguaiana, ogol Uruguaiana 1-4 Riograndense (1921-11-19); fica a RSSSF
 
 ### 1922
 
 - placar diferente no ogol — Grêmio x Bagé (1922-11-19): RSSSF 2-0, ogol 1-0; fica o da RSSSF
-- vice pela Wikipédia (sem final de dois clubes): Guarani de Alegrete
 
 ### 1925
 
@@ -217,7 +212,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Italo-Brasileiro -
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Lajeadense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Livramento
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): São Paulo
 - 14 de Julho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (14 de Julho)
 - 15 de Novembro - D. Pedrito — clube que o ogol não tem; entra só pela RSSSF
 - Bagé — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bagé)
@@ -228,7 +222,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Italo-Brasileiro - — clube que o ogol não tem; entra só pela RSSSF
 - Lajeadense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Lajeadense)
 - Livramento — clube que o ogol não tem; entra só pela RSSSF
-- São Paulo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (SÃO PAULO-RS)
 
 ### 1928
 
@@ -240,7 +233,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Grêmio Santoangelense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Juventude
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Pelotas
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): São Paulo
 - Americano — clube que o ogol não tem; entra só pela RSSSF
 - Bagé — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bagé)
 - Brasil - Júlio de Castilhos — clube que o ogol não tem; entra só pela RSSSF
@@ -249,7 +241,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Grêmio Santoangelense — clube que o ogol não tem; entra só pela RSSSF
 - Juventude — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Juventude)
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
-- São Paulo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (SÃO PAULO-RS)
 
 ### 1929
 
@@ -262,12 +253,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Grêmio
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Novo Hamburgo
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Pelotas
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): São Paulo
 - 14 de Julho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (14 de Julho)
 - Grêmio — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Grêmio)
 - Novo Hamburgo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
-- São Paulo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (SÃO PAULO-RS)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Pelotas
 
 ### 1931
@@ -278,7 +267,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Juventude
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Lajeadense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Novo Hamburgo
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): São Paulo
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Taquarense
 - Bagé — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bagé)
 - Brasil — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Brasil de Pelotas)
@@ -286,7 +274,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Juventude — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Juventude)
 - Lajeadense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Lajeadense)
 - Novo Hamburgo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
-- São Paulo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (SÃO PAULO-RS)
 - Taquarense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Taquarense)
 
 ### 1932
@@ -295,12 +282,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Novo Hamburgo
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): PELOTAS
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Pelotas
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): São Paulo
 - Grêmio — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Grêmio)
 - Novo Hamburgo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
 - PELOTAS — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
-- São Paulo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (SÃO PAULO-RS)
 
 ### 1933
 
@@ -308,14 +293,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Grêmio
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Novo Hamburgo
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Pelotas
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): São Paulo
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Universal
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vitoriense
 - Bagé — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bagé)
 - Grêmio — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Grêmio)
 - Novo Hamburgo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
-- São Paulo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (SÃO PAULO-RS)
 - Universal — clube que o ogol não tem; entra só pela RSSSF
 - Vitoriense — clube que o ogol não tem; entra só pela RSSSF
 
@@ -343,9 +326,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): NOVO HAMBURGO
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Novo Hamburgo
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Operário de Uruguaiana
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Osório(???) - D. Pedrito
+- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Osório de Dom Pedrito
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): SC Rio Branco
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): SC Sao Paulo
 - Brasil — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Brasil de Pelotas)
 - Brasil das Minas S. Jerônimo — clube que o ogol não tem; entra só pela RSSSF
 - Grêmio — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Grêmio)
@@ -353,11 +335,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - NOVO HAMBURGO — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
 - Novo Hamburgo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
 - Operário de Uruguaiana — clube que o ogol não tem; entra só pela RSSSF
-- Osório(???) - D. Pedrito — clube que o ogol não tem; entra só pela RSSSF
+- Osório de Dom Pedrito — clube que o ogol não tem; entra só pela RSSSF
 - SC Rio Branco — clube que o ogol não tem; entra só pela RSSSF
-- SC Sao Paulo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (SÃO PAULO-RS)
 - vencedor da final pelos jogos (Grêmio Santanense) diferente do campeão oficial (Farroupilha); fica o oficial
-- vice pela Wikipédia (sem final de dois clubes): Grêmio
+- vice pela Wikipédia: Grêmio (Futebol Nacional e Wikipédia (Grêmio); o 2º da tabela é o Grêmio Santanense)
 
 ### 1936
 
@@ -403,7 +384,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Gaúcho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Gaúcho)
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - Rio Branco - STV — clube que o ogol não tem; entra só pela RSSSF
-- vice pela Wikipédia (sem final de dois clubes): Grêmio Santanense
 
 ### 1940
 
@@ -487,7 +467,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Brasil — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Brasil de Pelotas)
 - Cachoeira — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Cachoeira)
 - Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional)
-- vice pela Wikipédia (sem final de dois clubes): Grêmio Santanense
 
 ### 1949
 
@@ -500,10 +479,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1950
 
-- tabela publicada x jogos — Fase única / -: Internacional tabela [3, 2, 1, 0, 6, 2] jogos [7, 4, 1, 2, 13, 9] — a tabela conta 3 jogos e as fontes trazem 7
-- tabela publicada x jogos — Fase única / -: Novo Hamburgo tabela [3, 2, 0, 1, 5, 4] jogos [4, 3, 0, 1, 13, 5] — a tabela conta 3 jogos e as fontes trazem 4
-- tabela publicada x jogos — Fase única / -: Brasil de Pelotas tabela [3, 1, 0, 2, 3, 3] jogos [6, 3, 1, 2, 12, 7] — a tabela conta 3 jogos e as fontes trazem 6
-- tabela publicada x jogos — Fase única / -: Uruguaiana tabela [3, 0, 1, 2, 1, 6] jogos [7, 3, 1, 3, 9, 12] — a tabela conta 3 jogos e as fontes trazem 7
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): BRASIL
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Brasil
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Fluminense
@@ -514,7 +489,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Fluminense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fluminense-RS)
 - INTERNACIONAL — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional)
 - Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional)
-- vice pela Wikipédia (sem final de dois clubes): Novo Hamburgo
+- campeão pela lista oficial, Internacional; o 1º pela soma dos jogos da última fase é Uruguaiana (desempate, jogo extra ou pontos tirados fora de campo)
+- vice pela Wikipédia: Novo Hamburgo (Wikipédia (Novo Hamburgo) e Futebol Nacional (Floriano, o nome antigo do Novo Hamburgo); o 2º da tabela é o Brasil de Pelotas)
 
 ### 1951
 
@@ -524,7 +500,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional)
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - Rio Grande — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
-- vice pela Wikipédia (sem final de dois clubes): Pelotas
 
 ### 1952
 
@@ -534,7 +509,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - 14 de Julho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (14 de Julho)
 - Brasil — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Brasil de Pelotas)
 - Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional)
-- vice pela Wikipédia (sem final de dois clubes): Novo Hamburgo
 
 ### 1953
 
@@ -543,7 +517,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Brasil — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Brasil de Pelotas)
 - Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional)
 - campeão pela lista oficial, Internacional; o 1º pela soma dos jogos da última fase é Brasil de Pelotas (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): Brasil de Pelotas
 
 ### 1954
 
@@ -551,7 +524,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Renner
 - Brasil — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Brasil de Pelotas)
 - Renner — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Renner)
-- vice pela Wikipédia (sem final de dois clubes): Brasil de Pelotas
 
 ### 1955
 
@@ -571,14 +543,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - Veronese — clube que o ogol não tem; entra só pela RSSSF
 - campeão pela lista oficial, Grêmio; o 1º pela soma dos jogos da última fase é Pelotas (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): Pelotas
 
 ### 1957
 
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Grêmio
 - Grêmio — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Grêmio)
 - campeão pela lista oficial, Grêmio; o 1º pela soma dos jogos da última fase é Bagé (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): Bagé
 
 ### 1958
 
@@ -591,7 +561,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - Veronese — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Veronese)
 - campeão pela lista oficial, Grêmio; o 1º pela soma dos jogos da última fase é Guarany de Bagé (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): Guarany de Bagé
 
 ### 1959
 
@@ -599,7 +568,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Grêmio
 - Farroupilha — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Farroupilha)
 - Grêmio — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Grêmio)
-- vice pela Wikipédia (sem final de dois clubes): Farroupilha
 
 ### 1960
 
@@ -613,7 +581,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Bagé — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bagé)
 - Grêmio — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Grêmio)
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
-- vice pela Wikipédia (sem final de dois clubes): Pelotas
 
 ### 1961
 
@@ -631,7 +598,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional)
 - Juventude — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Juventude)
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
-- vice pela Wikipédia (sem final de dois clubes): Grêmio
 
 ### 1962
 
@@ -680,7 +646,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - PELOTAS — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - RIO GRANDE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
 - campeão pela lista oficial, Grêmio; o 1º pela soma dos jogos da última fase é ? (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): Internacional
 
 ### 1964
 
@@ -716,12 +681,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - RIO GRANDE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
 - campeão pela lista oficial, Grêmio; o 1º pela soma dos jogos da última fase é ? (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): Internacional
 
 ### 1965
 
 - placar diferente no ogol — Rio Grande x Guarany de Bagé (1965-10-24): RSSSF 3-0, ogol 0-0; fica o da RSSSF
-- vice pela Wikipédia (sem final de dois clubes): Juventude
 
 ### 1966
 
@@ -746,7 +709,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - PELOTAS — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - RIO GRANDE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
 - campeão pela lista oficial, Grêmio; o 1º pela soma dos jogos da última fase é ? (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): Internacional
 
 ### 1967
 
@@ -772,7 +734,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - PELOTAS — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - RIO GRANDE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
 - campeão pela lista oficial, Grêmio; o 1º pela soma dos jogos da última fase é ? (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): Internacional
 
 ### 1968
 
@@ -804,7 +765,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): PELOTAS
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): RIO GRANDE
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Rio Grande
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): SÃO PAULO
 - AIMORÉ — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Aimoré)
 - BRASIL — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Brasil de Pelotas)
 - FARROUPILHA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Farroupilha)
@@ -819,13 +779,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - PELOTAS — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - RIO GRANDE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
 - Rio Grande — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
-- SÃO PAULO — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (SÃO PAULO-RS)
-- vice pela Wikipédia (sem final de dois clubes): Internacional
 
 ### 1969
 
-- tabela publicada x jogos — Fase preliminar / GRUPO B: Flamengo-RS tabela [16, 9, 2, 5, 19, 17] jogos [16, 9, 2, 5, 22, 17] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase preliminar / GRUPO B: Rio Grande tabela [16, 2, 3, 11, 16, 31] jogos [16, 2, 3, 11, 16, 34] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / -: Internacional tabela [14, 9, 4, 1, 19, 4] jogos [29, 21, 5, 3, 52, 12] — a tabela conta 14 jogos e as fontes trazem 29
 - tabela publicada x jogos — 2º Turno / -: Grêmio tabela [14, 7, 7, 0, 14, 2] jogos [30, 17, 11, 2, 38, 9] — a tabela conta 14 jogos e as fontes trazem 30
 - tabela publicada x jogos — 2º Turno / -: Cruzeiro-RS tabela [14, 4, 5, 5, 12, 9] jogos [30, 12, 9, 9, 39, 27] — a tabela conta 14 jogos e as fontes trazem 30
@@ -844,7 +800,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): NOVO HAMBURGO
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): PELOTAS
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): RIO GRANDE
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): SÃO PAULO
 - AIMORÉ — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Aimoré)
 - BRASIL — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Brasil de Pelotas)
 - FARROUPILHA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Farroupilha)
@@ -856,9 +811,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - NOVO HAMBURGO — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
 - PELOTAS — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - RIO GRANDE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
-- SÃO PAULO — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (SÃO PAULO-RS)
 - campeão pela lista oficial, Internacional; o 1º pela soma dos jogos da última fase é ? (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): Grêmio
 
 ### 1970
 
@@ -906,7 +859,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - NOVO HAMBURGO — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
 - PELOTAS — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - campeão pela lista oficial, Internacional; o 1º pela soma dos jogos da última fase é ? (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): Grêmio
 
 ### 1971
 
@@ -939,7 +891,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Novo Hamburgo
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Pelotas
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Rio Grande
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): São Paulo
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Tamoio
 - 14 de Julho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (14 de Julho)
 - Aimoré — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Aimoré)
@@ -957,10 +908,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Novo Hamburgo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - Rio Grande — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
-- São Paulo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (SÃO PAULO-RS)
 - Tamoio — clube que o ogol não tem; entra só pela RSSSF
 - campeão pela lista oficial, Internacional; o 1º pela soma dos jogos da última fase é ? (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): Grêmio
 
 ### 1972
 
@@ -990,7 +939,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Novo Hamburgo
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Pelotas
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Sá Viana
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): São Paulo
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Tamoio
 - 14 de Julho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (14 de Julho)
 - Aimoré — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Aimoré)
@@ -1008,10 +956,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Novo Hamburgo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - Sá Viana — clube que o ogol não tem; entra só pela RSSSF
-- São Paulo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (SÃO PAULO-RS)
 - Tamoio — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tamoio)
 - vencedor da final pelos jogos (Brasil de Pelotas) diferente do campeão oficial (Internacional); fica o oficial
-- vice pela Wikipédia (sem final de dois clubes): Grêmio
+- vice pela Wikipédia: Grêmio (Futebol Nacional (Grêmio) e Wikipédia (Grêmio); o 2º da tabela é o Brasil de Pelotas)
 
 ### 1973
 
@@ -1058,7 +1005,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Novo Hamburgo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - campeão pela lista oficial, Internacional; o 1º pela soma dos jogos da última fase é ? (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): Grêmio
 
 ### 1974
 
@@ -1086,7 +1032,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - NOVO HAMBURGO — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
 - SÃO LUIZ — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Luiz)
 - campeão pela lista oficial, Internacional; o 1º pela soma dos jogos da última fase é ? (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): Grêmio
+- vice pela Wikipédia: Grêmio (Futebol Nacional (Grêmio) e Wikipédia (Grêmio); o 2º da tabela é o Atlético-RS)
 
 ### 1975
 
@@ -1115,7 +1061,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Rio Grande
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Rio-Grandense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): São Luiz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): São Paulo
 - Aimoré — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Aimoré)
 - Alegrete — clube que o ogol não tem; entra só pela RSSSF
 - Atlântico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Atlântico)
@@ -1135,8 +1080,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Rio Grande — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
 - Rio-Grandense — clube que o ogol não tem; entra só pela RSSSF
 - São Luiz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Luiz)
-- São Paulo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (SÃO PAULO-RS)
-- vice pela Wikipédia (sem final de dois clubes): Grêmio
 
 ### 1976
 
@@ -1278,7 +1221,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Esportivo-RS 1-1 Internacional (None)
 - só na RSSSF (não achado no ogol): Esportivo-RS 1-0 Novo Hamburgo (None)
 - só na RSSSF (não achado no ogol): Santa Cruz-RS 0-1 Cruzeiro-RS (None)
-- vice pela Wikipédia (sem final de dois clubes): Grêmio
 
 ### 1979
 
@@ -1387,7 +1329,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Internacional 3-0 14 de Julho (None)
 - só na RSSSF (não achado no ogol): 14 de Julho 0-0 Grêmio (None)
 - só na RSSSF (não achado no ogol): Bagé 0-0 14 de Julho (None)
-- vice pela Wikipédia (sem final de dois clubes): Esportivo-RS
 
 ### 1980
 
@@ -1427,7 +1368,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em FASE FINAL: Internacional 2-1 Grêmio (1981-11-04)
 - jogo só no ogol, incluído em FASE FINAL: Novo Hamburgo 1-1 Internacional (1981-11-25)
 - jogo só no ogol, incluído em FASE FINAL: Grêmio 1-1 Internacional (1981-11-29)
-- vice pela Wikipédia (sem final de dois clubes): Grêmio
 
 ### 1982
 
@@ -1458,7 +1398,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em FASE FINAL: Internacional 3-1 Grêmio (1982-11-07)
 - jogo só no ogol, incluído em FASE FINAL: Novo Hamburgo 0-0 Internacional (1982-11-14)
 - só na RSSSF (não achado no ogol): Grêmio 0-2 Internacional (None)
-- vice pela Wikipédia (sem final de dois clubes): Grêmio
 
 ### 1983
 
@@ -1485,7 +1424,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em FASE FINAL: SE São Borja 1-0 Grêmio (1983-10-23)
 - jogo só no ogol, incluído em FASE FINAL: Internacional 2-0 Brasil de Pelotas (1983-10-26)
 - jogo só no ogol, incluído em FASE FINAL: Novo Hamburgo 2-1 Grêmio (1983-11-23)
-- vice pela Wikipédia (sem final de dois clubes): Brasil de Pelotas
 
 ### 1984
 
@@ -1515,7 +1453,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Segunda fase / -: Caxias tabela [13, 2, 5, 6, 11, 20] jogos [48, 13, 18, 17, 37, 44] — a tabela conta 13 jogos e as fontes trazem 48
 - tabela publicada x jogos — Segunda fase / -: São Paulo-RS tabela [13, 2, 4, 7, 5, 14] jogos [48, 8, 19, 21, 32, 57] — a tabela conta 13 jogos e as fontes trazem 48
 - tabela publicada x jogos — Segunda fase / -: Bagé tabela [13, 0, 3, 10, 5, 22] jogos [48, 6, 16, 26, 31, 62] — a tabela conta 13 jogos e as fontes trazem 48
-- vice pela Wikipédia (sem final de dois clubes): Grêmio
 
 ### 1985
 
@@ -1532,351 +1469,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Santa Cruz-RS tabela [13, 3, 8, 2, 12, 16] jogos [13, 3, 8, 2, 12, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: SE São Borja tabela [13, 4, 3, 6, 10, 18] jogos [13, 4, 3, 6, 16, 18] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Esportivo-RS tabela [13, 3, 3, 7, 12, 26] jogos [13, 3, 3, 7, 12, 20] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / Southern Group: Rio Grande tabela [8, 2, 5, 1, 7, 8] jogos [8, 2, 5, 1, 7, 7] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / Southern Group: FC Riograndense tabela [8, 0, 4, 4, 4, 8] jogos [8, 0, 4, 4, 3, 8] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / Eastern Group: Pradense tabela [8, 0, 2, 6, 3, 22] jogos [8, 0, 2, 6, 4, 23] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Segunda fase / Eastern/Central Zone: São José-RS tabela [10, 5, 5, 0, 12, 3] jogos [11, 6, 5, 0, 13, 3] — a tabela conta 10 jogos e as fontes trazem 11
-- tabela publicada x jogos — Segunda fase / Eastern/Central Zone: Lajeadense tabela [10, 5, 4, 1, 14, 4] jogos [9, 4, 4, 1, 13, 4] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase final / -: Lajeadense tabela [14, 7, 6, 1, 13, 5] jogos [14, 7, 6, 1, 14, 6] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Ypiranga-RS tabela [14, 5, 5, 4, 11, 12] jogos [14, 5, 5, 4, 11, 13] — há jogo do clube sem conferência no ogol
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): 14 de Julho
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Avenida
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Botafogo
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cruzeiro
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Dínamo
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Elite
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Farroupilha
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Glória
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Igrejinha
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Lajeadense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Oriental
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Passo Fundo
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Pradense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Rio Grande
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Rio-Grandense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Riograndense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Rosário
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santa Bárbara
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santoangelense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): São Gabriel
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): São Luiz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Veranense
-- 14 de Julho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (14 de Julho)
-- Avenida — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Avenida)
-- Botafogo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Botafogo-RS)
-- Cruzeiro — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Cruzeiro-RS)
-- Dínamo — clube que o ogol não tem; entra só pela RSSSF
-- Elite — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Elite)
-- Farroupilha — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Farroupilha)
-- Glória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Glória)
-- Igrejinha — clube que o ogol não tem; entra só pela RSSSF
-- Lajeadense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Lajeadense)
-- Oriental — clube que o ogol não tem; entra só pela RSSSF
-- Passo Fundo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Passo Fundo)
-- Pradense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pradense)
-- Rio Grande — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
-- Rio-Grandense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio-Grandense)
-- Riograndense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (FC Riograndense)
-- Rosário — clube que o ogol não tem; entra só pela RSSSF
-- Santa Bárbara — clube que o ogol não tem; entra só pela RSSSF
-- Santoangelense — clube que o ogol não tem; entra só pela RSSSF
-- São Gabriel — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Gabriel)
-- São Luiz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Luiz)
-- Veranense — clube que o ogol não tem; entra só pela RSSSF
-- só na RSSSF (não achado no ogol): 14 de Julho 1-1 Cruzeiro-RS (1986-04-06)
-- só na RSSSF (não achado no ogol): São Gabriel 2-1 Rosário-RS (1986-04-06)
-- só na RSSSF (não achado no ogol): Grêmio Santanense 1-2 São Gabriel (1986-04-13)
-- só na RSSSF (não achado no ogol): Rosário-RS 0-1 14 de Julho (1986-04-13)
-- só na RSSSF (não achado no ogol): Cruzeiro-RS 2-0 Rosário-RS (1986-04-20)
-- só na RSSSF (não achado no ogol): 14 de Julho 1-0 Grêmio Santanense (1986-04-20)
-- só na RSSSF (não achado no ogol): São Gabriel 1-2 14 de Julho (1986-04-27)
-- só na RSSSF (não achado no ogol): Grêmio Santanense 1-0 Cruzeiro-RS (1986-04-27)
-- só na RSSSF (não achado no ogol): Rosário-RS 2-1 Grêmio Santanense (1986-05-01)
-- só na RSSSF (não achado no ogol): Cruzeiro-RS 1-1 São Gabriel (1986-05-01)
-- só na RSSSF (não achado no ogol): Cruzeiro-RS 1-1 14 de Julho (1986-05-04)
-- só na RSSSF (não achado no ogol): Rosário-RS 2-2 São Gabriel (1986-05-04)
-- só na RSSSF (não achado no ogol): São Gabriel 1-1 Grêmio Santanense (1986-05-11)
-- só na RSSSF (não achado no ogol): 14 de Julho 2-1 Rosário-RS (1986-05-11)
-- só na RSSSF (não achado no ogol): Rosário-RS 1-0 Cruzeiro-RS (1986-05-18)
-- só na RSSSF (não achado no ogol): Grêmio Santanense 0-2 14 de Julho (1986-05-18)
-- só na RSSSF (não achado no ogol): 14 de Julho 1-0 São Gabriel (1986-05-25)
-- só na RSSSF (não achado no ogol): Cruzeiro-RS 2-0 Grêmio Santanense (1986-05-25)
-- só na RSSSF (não achado no ogol): Grêmio Santanense 3-1 Rosário-RS (1986-06-01)
-- só na RSSSF (não achado no ogol): São Gabriel 0-1 Cruzeiro-RS (1986-06-01)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 3-1 FC Riograndense (1986-04-05)
-- só na RSSSF (não achado no ogol): Rio-Grandense 0-0 Farroupilha (1986-04-06)
-- só na RSSSF (não achado no ogol): Rio Grande 1-1 Guarany de Bagé (1986-04-12)
-- só na RSSSF (não achado no ogol): FC Riograndense 0-0 Rio-Grandense (1986-04-13)
-- só na RSSSF (não achado no ogol): Rio-Grandense 3-1 Rio Grande (1986-04-19)
-- só na RSSSF (não achado no ogol): Farroupilha 1-0 FC Riograndense (1986-04-21)
-- só na RSSSF (não achado no ogol): Rio Grande 1-1 Farroupilha (1986-04-26)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 1-1 Rio-Grandense (1986-04-27)
-- só na RSSSF (não achado no ogol): Farroupilha 0-0 Guarany de Bagé (1986-05-01)
-- só na RSSSF (não achado no ogol): FC Riograndense None-None Rio Grande (1986-05-01)
-- só na RSSSF (não achado no ogol): Farroupilha 0-2 Rio-Grandense (1986-05-03)
-- só na RSSSF (não achado no ogol): FC Riograndense 1-1 Guarany de Bagé (1986-05-04)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 0-0 Rio Grande (1986-05-10)
-- só na RSSSF (não achado no ogol): Rio-Grandense 0-0 FC Riograndense (1986-05-11)
-- só na RSSSF (não achado no ogol): Rio Grande 1-1 Rio-Grandense (1986-05-17)
-- só na RSSSF (não achado no ogol): FC Riograndense 1-1 Farroupilha (1986-05-18)
-- só na RSSSF (não achado no ogol): Farroupilha 1-1 Rio Grande (1986-05-24)
-- só na RSSSF (não achado no ogol): Rio-Grandense 1-1 Guarany de Bagé (1986-05-24)
-- só na RSSSF (não achado no ogol): Rio Grande 2-0 FC Riograndense (1986-05-29)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 0-1 Farroupilha (1986-05-29)
-- só na RSSSF (não achado no ogol): Estrela-RS 1-0 Avenida (1986-04-06)
-- só na RSSSF (não achado no ogol): Igrejinha 1-1 Brasil de Pelotas (1986-04-06)
-- só na RSSSF (não achado no ogol): Lajeadense 0-0 Igrejinha (1986-04-13)
-- só na RSSSF (não achado no ogol): Brasil de Pelotas 0-0 Estrela-RS (1986-04-23)
-- só na RSSSF (não achado no ogol): Avenida 5-2 Brasil de Pelotas (1986-04-20)
-- só na RSSSF (não achado no ogol): Estrela-RS 1-1 Lajeadense (1986-04-20)
-- só na RSSSF (não achado no ogol): Igrejinha 1-2 Estrela-RS (1986-04-27)
-- só na RSSSF (não achado no ogol): Lajeadense 2-0 Avenida (1986-04-27)
-- só na RSSSF (não achado no ogol): Brasil de Pelotas 0-0 Lajeadense (1986-05-01)
-- só na RSSSF (não achado no ogol): Avenida 3-1 Igrejinha (1986-05-01)
-- só na RSSSF (não achado no ogol): Brasil de Pelotas 0-4 Igrejinha (1986-05-04)
-- só na RSSSF (não achado no ogol): Avenida 2-0 Estrela-RS (1986-05-05)
-- só na RSSSF (não achado no ogol): Igrejinha 0-2 Lajeadense (1986-05-11)
-- só na RSSSF (não achado no ogol): Estrela-RS 0-1 Brasil de Pelotas (1986-05-11)
-- só na RSSSF (não achado no ogol): Brasil de Pelotas 0-0 Avenida (1986-05-18)
-- só na RSSSF (não achado no ogol): Lajeadense 0-0 Estrela-RS (1986-05-18)
-- só na RSSSF (não achado no ogol): Estrela-RS 3-0 Igrejinha (1986-05-25)
-- só na RSSSF (não achado no ogol): Avenida 1-0 Lajeadense (1986-05-25)
-- só na RSSSF (não achado no ogol): Lajeadense 0-0 Brasil de Pelotas (1986-05-29)
-- só na RSSSF (não achado no ogol): Igrejinha 1-3 Avenida (1986-05-31)
-- só na RSSSF (não achado no ogol): Glória 2-1 Veranense (1986-04-06)
-- só na RSSSF (não achado no ogol): Pratense 0-0 Pradense (1986-04-06)
-- só na RSSSF (não achado no ogol): São José-RS 5-0 Pratense (1986-04-12)
-- só na RSSSF (não achado no ogol): Pradense 0-4 Glória (1986-04-13)
-- só na RSSSF (não achado no ogol): Veranense 1-0 Pradense (1986-04-20)
-- só na RSSSF (não achado no ogol): Glória 1-1 São José-RS (1986-04-20)
-- só na RSSSF (não achado no ogol): São José-RS 2-0 Veranense (1986-04-26)
-- só na RSSSF (não achado no ogol): Pratense 0-1 Glória (1986-04-27)
-- só na RSSSF (não achado no ogol): Pradense 3-8 São José-RS (1986-05-01)
-- só na RSSSF (não achado no ogol): Veranense 1-2 Pratense (1986-06-02)
-- só na RSSSF (não achado no ogol): Veranense 0-1 Glória (1986-05-04)
-- só na RSSSF (não achado no ogol): Pradense 0-2 Pratense (1986-05-04)
-- só na RSSSF (não achado no ogol): Pratense 0-2 São José-RS (1986-05-10)
-- só na RSSSF (não achado no ogol): Glória 6-0 Pradense (1986-05-11)
-- só na RSSSF (não achado no ogol): São José-RS 6-0 Glória (1986-05-17)
-- só na RSSSF (não achado no ogol): Pradense 1-1 Veranense (1986-05-18)
-- só na RSSSF (não achado no ogol): Glória 1-1 Pratense (1986-05-25)
-- só na RSSSF (não achado no ogol): Veranense 1-0 São José-RS (1986-05-25)
-- só na RSSSF (não achado no ogol): São José-RS 1-0 Pradense (1986-05-29)
-- só na RSSSF (não achado no ogol): Pratense 1-0 Veranense (1986-05-31)
-- só na RSSSF (não achado no ogol): Botafogo-RS 0-1 Dínamo (1986-04-06)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 1-0 Passo Fundo (1986-04-06)
-- só na RSSSF (não achado no ogol): Oriental-RS 3-4 Ypiranga-RS (1986-04-13)
-- só na RSSSF (não achado no ogol): Passo Fundo 3-1 Botafogo-RS (1986-04-13)
-- só na RSSSF (não achado no ogol): Dínamo 0-0 Passo Fundo (1986-04-20)
-- só na RSSSF (não achado no ogol): Botafogo-RS 0-0 Oriental-RS (1986-04-20)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 2-1 Botafogo-RS (1986-04-27)
-- só na RSSSF (não achado no ogol): Oriental-RS 1-3 Dínamo (1986-04-27)
-- só na RSSSF (não achado no ogol): Passo Fundo 1-0 Oriental-RS (1986-05-01)
-- só na RSSSF (não achado no ogol): Dínamo 0-0 Ypiranga-RS (1986-05-01)
-- só na RSSSF (não achado no ogol): Dínamo 2-3 Botafogo-RS (1986-05-04)
-- só na RSSSF (não achado no ogol): Passo Fundo 1-0 Ypiranga-RS (1986-05-04)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 1-0 Oriental-RS (1986-05-11)
-- só na RSSSF (não achado no ogol): Botafogo-RS 0-2 Passo Fundo (1986-05-11)
-- só na RSSSF (não achado no ogol): Passo Fundo 2-0 Dínamo (1986-05-18)
-- só na RSSSF (não achado no ogol): Oriental-RS 3-3 Botafogo-RS (1986-05-18)
-- só na RSSSF (não achado no ogol): Botafogo-RS 1-1 Ypiranga-RS (1986-05-25)
-- só na RSSSF (não achado no ogol): Dínamo 2-0 Oriental-RS (1986-05-25)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 3-0 Dínamo (1986-06-30)
-- só na RSSSF (não achado no ogol): Oriental-RS 0-2 Passo Fundo (1986-05-31)
-- só na RSSSF (não achado no ogol): Santoangelense 0-0 Santa Bárbara-RS (1986-04-06)
-- só na RSSSF (não achado no ogol): São Luiz 0-0 Guarany-RS (1986-04-09)
-- só na RSSSF (não achado no ogol): Elite 2-3 São Luiz (1986-04-13)
-- só na RSSSF (não achado no ogol): Guarany-RS 1-0 Santoangelense (1986-04-13)
-- só na RSSSF (não achado no ogol): Santa Bárbara-RS 0-0 Guarany-RS (1986-04-20)
-- só na RSSSF (não achado no ogol): Santoangelense 1-0 Elite (1986-04-20)
-- só na RSSSF (não achado no ogol): São Luiz 1-0 Santoangelense (1986-04-27)
-- só na RSSSF (não achado no ogol): Elite 2-1 Santa Bárbara-RS (1986-04-27)
-- só na RSSSF (não achado no ogol): Guarany-RS 3-0 Elite (1986-05-01)
-- só na RSSSF (não achado no ogol): Santa Bárbara-RS 0-1 São Luiz (1986-05-01)
-- só na RSSSF (não achado no ogol): Santa Bárbara-RS 0-1 Santoangelense (1986-05-04)
-- só na RSSSF (não achado no ogol): Guarany-RS 0-0 São Luiz (1986-05-04)
-- só na RSSSF (não achado no ogol): São Luiz 0-0 Elite (1986-05-11)
-- só na RSSSF (não achado no ogol): Santoangelense 2-2 Guarany-RS (1986-05-11)
-- só na RSSSF (não achado no ogol): Guarany-RS 2-0 Santa Bárbara-RS (1986-05-18)
-- só na RSSSF (não achado no ogol): Elite 1-1 Santoangelense (1986-05-18)
-- só na RSSSF (não achado no ogol): Santoangelense 0-0 São Luiz (1986-05-25)
-- só na RSSSF (não achado no ogol): Santa Bárbara-RS 1-0 Elite (1986-05-25)
-- só na RSSSF (não achado no ogol): Elite 0-1 Guarany-RS (1986-06-01)
-- só na RSSSF (não achado no ogol): São Luiz 1-0 Santa Bárbara-RS (1986-06-01)
-- só na RSSSF (não achado no ogol): São Luiz 1-0 Guarany-RS (1986-06-24)
-- só na RSSSF (não achado no ogol): Guarany-RS 0-0 São Luiz (1986-06-30)
-- só na RSSSF (não achado no ogol): Cruzeiro-RS 1-2 Rio Grande (1986-07-06)
-- só na RSSSF (não achado no ogol): Rio-Grandense 1-0 Farroupilha (1986-07-06)
-- só na RSSSF (não achado no ogol): 14 de Julho 2-1 São Gabriel (1986-07-06)
-- só na RSSSF (não achado no ogol): Farroupilha 1-0 Cruzeiro-RS (1986-07-12)
-- só na RSSSF (não achado no ogol): São Gabriel 0-0 Rio-Grandense (1986-07-12)
-- só na RSSSF (não achado no ogol): Rio Grande 0-0 14 de Julho (1986-07-13)
-- só na RSSSF (não achado no ogol): Cruzeiro-RS 1-1 14 de Julho (1986-07-19)
-- só na RSSSF (não achado no ogol): São Gabriel 1-1 Farroupilha (1986-07-20)
-- só na RSSSF (não achado no ogol): Rio-Grandense 1-2 Rio Grande (1986-07-20)
-- só na RSSSF (não achado no ogol): Cruzeiro-RS 1-0 São Gabriel (1986-07-27)
-- só na RSSSF (não achado no ogol): 14 de Julho 0-0 Rio-Grandense (1986-07-27)
-- só na RSSSF (não achado no ogol): Rio Grande 3-0 Farroupilha (1986-07-27)
-- só na RSSSF (não achado no ogol): Rio-Grandense 2-0 Cruzeiro-RS (1986-08-03)
-- só na RSSSF (não achado no ogol): São Gabriel 0-0 Rio Grande (1986-08-03)
-- só na RSSSF (não achado no ogol): Farroupilha 2-0 14 de Julho (1986-08-03)
-- só na RSSSF (não achado no ogol): Rio Grande 0-1 Cruzeiro-RS (1986-08-10)
-- só na RSSSF (não achado no ogol): Farroupilha 3-0 Rio-Grandense (1986-08-10)
-- só na RSSSF (não achado no ogol): São Gabriel 0-3 14 de Julho (1986-08-10)
-- só na RSSSF (não achado no ogol): Cruzeiro-RS 0-0 Farroupilha (1986-08-17)
-- só na RSSSF (não achado no ogol): 14 de Julho 1-1 Rio Grande (1986-08-17)
-- só na RSSSF (não achado no ogol): Rio-Grandense 3-1 São Gabriel (1986-08-17)
-- só na RSSSF (não achado no ogol): 14 de Julho 1-0 Cruzeiro-RS (1986-08-24)
-- só na RSSSF (não achado no ogol): Farroupilha 1-0 São Gabriel (1986-08-24)
-- só na RSSSF (não achado no ogol): Rio Grande 1-0 Rio-Grandense (1986-08-24)
-- só na RSSSF (não achado no ogol): São Gabriel 2-4 Cruzeiro-RS (1986-08-30)
-- só na RSSSF (não achado no ogol): Rio-Grandense 0-1 14 de Julho (1986-08-31)
-- só na RSSSF (não achado no ogol): Farroupilha 1-1 Rio Grande (1986-08-31)
-- só na RSSSF (não achado no ogol): Cruzeiro-RS 0-0 Rio-Grandense (1986-09-07)
-- só na RSSSF (não achado no ogol): Rio Grande 3-1 São Gabriel (1986-09-07)
-- só na RSSSF (não achado no ogol): 14 de Julho 0-0 Farroupilha (1986-09-07)
-- só na RSSSF (não achado no ogol): São José-RS 1-1 Lajeadense (1986-07-05)
-- só na RSSSF (não achado no ogol): Estrela-RS 0-0 Glória (1986-07-06)
-- só na RSSSF (não achado no ogol): Pratense 0-0 Avenida (1986-07-06)
-- só na RSSSF (não achado no ogol): Glória 0-1 São José-RS (1986-07-12)
-- só na RSSSF (não achado no ogol): Lajeadense 2-0 Pratense (1986-07-12)
-- só na RSSSF (não achado no ogol): Avenida 2-3 Estrela-RS (1986-07-12)
-- só na RSSSF (não achado no ogol): São José-RS 5-1 Pratense (1986-07-19)
-- só na RSSSF (não achado no ogol): Avenida 1-2 Glória (1986-07-19)
-- só na RSSSF (não achado no ogol): Estrela-RS 2-1 Lajeadense (1986-07-19)
-- só na RSSSF (não achado no ogol): São José-RS 0-0 Avenida (1986-07-27)
-- só na RSSSF (não achado no ogol): Pratense 0-1 Estrela-RS (1986-07-27)
-- só na RSSSF (não achado no ogol): Lajeadense 0-0 Glória (1986-07-27)
-- só na RSSSF (não achado no ogol): Estrela-RS 0-0 São José-RS (1986-08-03)
-- só na RSSSF (não achado no ogol): Avenida 0-1 São José-RS (1986-08-03)
-- só na RSSSF (não achado no ogol): Glória 4-0 Pratense (1986-08-03)
-- só na RSSSF (não achado no ogol): Lajeadense 1-1 São José-RS (1986-08-10)
-- só na RSSSF (não achado no ogol): Glória 1-0 Estrela-RS (1986-08-10)
-- só na RSSSF (não achado no ogol): Avenida 3-2 Pratense (1986-08-10)
-- só na RSSSF (não achado no ogol): São José-RS 1-0 Glória (1986-08-17)
-- só na RSSSF (não achado no ogol): Pratense 0-4 Lajeadense (1986-08-17)
-- só na RSSSF (não achado no ogol): Estrela-RS 0-0 Avenida (1986-08-17)
-- só na RSSSF (não achado no ogol): Pratense 0-2 São José-RS (1986-08-24)
-- só na RSSSF (não achado no ogol): Glória 2-1 Avenida (1986-08-24)
-- só na RSSSF (não achado no ogol): Lajeadense 3-0 Estrela-RS (1986-08-24)
-- só na RSSSF (não achado no ogol): Avenida 0-0 São José-RS (1986-08-31)
-- só na RSSSF (não achado no ogol): Estrela-RS 3-1 Pratense (1986-08-31)
-- só na RSSSF (não achado no ogol): Glória 0-0 Lajeadense (1986-08-31)
-- só na RSSSF (não achado no ogol): São José-RS 1-0 Estrela-RS (1986-09-06)
-- só na RSSSF (não achado no ogol): Lajeadense 1-0 Avenida (1986-09-07)
-- só na RSSSF (não achado no ogol): Pratense 1-2 Glória (1986-09-07)
-- só na RSSSF (não achado no ogol): Santoangelense 1-0 Ypiranga-RS (1986-07-04)
-- só na RSSSF (não achado no ogol): Guarany-RS 0-0 Dínamo (1986-07-06)
-- só na RSSSF (não achado no ogol): São Luiz 0-1 Passo Fundo (1986-07-06)
-- só na RSSSF (não achado no ogol): Passo Fundo 0-0 Guarany-RS (1986-07-12)
-- só na RSSSF (não achado no ogol): Dínamo 0-1 Santoangelense (1986-07-12)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 1-0 São Luiz (1986-07-12)
-- só na RSSSF (não achado no ogol): Guarany-RS 3-2 Santoangelense (1986-07-19)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 1-0 Passo Fundo (1986-07-19)
-- só na RSSSF (não achado no ogol): São Luiz 2-1 Dínamo (1986-07-19)
-- só na RSSSF (não achado no ogol): Guarany-RS 1-0 Ypiranga-RS (1986-07-27)
-- só na RSSSF (não achado no ogol): Santoangelense 0-0 São Luiz (1986-07-27)
-- só na RSSSF (não achado no ogol): Dínamo 2-0 Passo Fundo (1986-07-27)
-- só na RSSSF (não achado no ogol): São Luiz 0-0 Guarany-RS (1986-08-02)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 3-0 Dínamo (1986-08-03)
-- só na RSSSF (não achado no ogol): Passo Fundo 3-0 Santoangelense (1986-08-03)
-- só na RSSSF (não achado no ogol): Dínamo 0-1 Guarany-RS (1986-08-10)
-- só na RSSSF (não achado no ogol): Passo Fundo 1-0 São Luiz (1986-08-10)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 5-2 Santoangelense (1986-08-10)
-- só na RSSSF (não achado no ogol): Guarany-RS 1-2 Passo Fundo (1986-08-17)
-- só na RSSSF (não achado no ogol): Santoangelense 0-0 Dínamo (1986-08-17)
-- só na RSSSF (não achado no ogol): São Luiz 0-0 Ypiranga-RS (1986-08-17)
-- só na RSSSF (não achado no ogol): Santoangelense 2-1 Guarany-RS (1986-08-24)
-- só na RSSSF (não achado no ogol): Passo Fundo 1-0 Ypiranga-RS (1986-08-24)
-- só na RSSSF (não achado no ogol): Dínamo 0-0 São Luiz (1986-08-24)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 0-0 Guarany-RS (1986-08-31)
-- só na RSSSF (não achado no ogol): São Luiz 1-0 Santoangelense (1986-08-31)
-- só na RSSSF (não achado no ogol): Passo Fundo 1-0 Dínamo (1986-08-31)
-- só na RSSSF (não achado no ogol): Guarany-RS 4-0 São Luiz (1986-09-07)
-- só na RSSSF (não achado no ogol): Dínamo 0-2 Ypiranga-RS (1986-09-07)
-- só na RSSSF (não achado no ogol): Santoangelense 0-1 Passo Fundo (1986-09-07)
-- só na RSSSF (não achado no ogol): Guarany-RS 0-0 Ypiranga-RS (1986-09-10)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 2-1 Guarany-RS (1986-09-14)
-- só na RSSSF (não achado no ogol): Rosário-RS 1-1 Grêmio Santanense (1986-07-06)
-- só na RSSSF (não achado no ogol): Grêmio Santanense 1-0 Rosário-RS (1986-07-13)
-- só na RSSSF (não achado no ogol): Igrejinha 3-3 Brasil de Pelotas (1986-07-06)
-- só na RSSSF (não achado no ogol): Brasil de Pelotas 2-2 Igrejinha (1986-07-12)
-- só na RSSSF (não achado no ogol): Brasil de Pelotas 2-0 Igrejinha (1986-07-06)
-- só na RSSSF (não achado no ogol): Pradense 3-1 Veranense (1986-07-06)
-- só na RSSSF (não achado no ogol): Veranense 1-2 Pradense (1986-07-12)
-- só na RSSSF (não achado no ogol): Oriental-RS 0-1 Botafogo-RS (1986-07-06)
-- só na RSSSF (não achado no ogol): Botafogo-RS 1-0 Oriental-RS (1986-07-12)
-- só na RSSSF (não achado no ogol): Elite 1-2 Santa Bárbara-RS (1986-07-06)
-- só na RSSSF (não achado no ogol): Santa Bárbara-RS 3-2 Elite (1986-07-12)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 2-1 Grêmio Santanense (1986-07-19)
-- só na RSSSF (não achado no ogol): Grêmio Santanense 3-1 Guarany de Bagé (1986-07-26)
-- só na RSSSF (não achado no ogol): Pradense 0-1 Brasil de Pelotas (1986-07-19)
-- só na RSSSF (não achado no ogol): Brasil de Pelotas 0-0 Pradense (None)
-- só na RSSSF (não achado no ogol): Botafogo-RS 2-2 Santa Bárbara-RS (1986-07-19)
-- só na RSSSF (não achado no ogol): Santa Bárbara-RS 1-0 Botafogo-RS (1986-07-27)
-- só na RSSSF (não achado no ogol): Brasil de Pelotas 1-0 Santa Bárbara-RS (1986-08-03)
-- só na RSSSF (não achado no ogol): Santa Bárbara-RS 0-1 Guarany de Bagé (1986-08-10)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 1-1 Brasil de Pelotas (1986-08-17)
-- só na RSSSF (não achado no ogol): Santa Bárbara-RS 0-1 Brasil de Pelotas (1986-08-24)
-- só na RSSSF (não achado no ogol): Guarany de Bagé None-None Santa Bárbara-RS (1986-08-31)
-- só na RSSSF (não achado no ogol): Brasil de Pelotas 3-1 Guarany de Bagé (1986-09-07)
-- só na RSSSF (não achado no ogol): Lajeadense 0-1 Passo Fundo (1986-09-21)
-- só na RSSSF (não achado no ogol): Brasil de Pelotas 0-2 São José-RS (1986-09-21)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 1-0 Guarany de Bagé (1986-09-21)
-- só na RSSSF (não achado no ogol): Rio Grande 2-1 14 de Julho (1986-09-21)
-- só na RSSSF (não achado no ogol): São José-RS 2-1 Rio Grande (1986-09-27)
-- só na RSSSF (não achado no ogol): Passo Fundo 3-1 Brasil de Pelotas (1986-09-28)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 0-1 Lajeadense (1986-09-28)
-- só na RSSSF (não achado no ogol): 14 de Julho 1-1 Ypiranga-RS (1986-09-28)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 0-1 Passo Fundo (1986-10-05)
-- só na RSSSF (não achado no ogol): Rio Grande 1-1 Brasil de Pelotas (1986-10-05)
-- só na RSSSF (não achado no ogol): Lajeadense 2-1 14 de Julho (1986-10-05)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 2-1 São José-RS (1986-10-05)
-- só na RSSSF (não achado no ogol): São José-RS 1-3 Lajeadense (1986-10-11)
-- só na RSSSF (não achado no ogol): Passo Fundo 2-0 Rio Grande (1986-10-12)
-- só na RSSSF (não achado no ogol): 14 de Julho 2-0 Guarany de Bagé (1986-10-12)
-- só na RSSSF (não achado no ogol): Brasil de Pelotas 1-1 Ypiranga-RS (1986-10-12)
-- só na RSSSF (não achado no ogol): Passo Fundo 0-0 14 de Julho (1986-10-15)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 1-0 Rio Grande (1986-10-15)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 0-2 São José-RS (1986-10-15)
-- só na RSSSF (não achado no ogol): Lajeadense 1-1 Brasil de Pelotas (1986-10-15)
-- só na RSSSF (não achado no ogol): São José-RS 2-1 14 de Julho (1986-10-18)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 1-2 Passo Fundo (1986-10-19)
-- só na RSSSF (não achado no ogol): Rio Grande 0-2 Lajeadense (1986-10-19)
-- só na RSSSF (não achado no ogol): Brasil de Pelotas 1-0 Guarany de Bagé (1986-10-19)
-- só na RSSSF (não achado no ogol): Passo Fundo 0-1 São José-RS (1986-10-26)
-- só na RSSSF (não achado no ogol): 14 de Julho 2-0 Brasil de Pelotas (1986-10-26)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 1-0 Rio Grande (1986-10-26)
-- só na RSSSF (não achado no ogol): Lajeadense 0-0 Ypiranga-RS (1986-10-26)
-- só na RSSSF (não achado no ogol): São José-RS 1-1 Brasil de Pelotas (1986-11-01)
-- só na RSSSF (não achado no ogol): Passo Fundo 0-0 Lajeadense (1986-11-02)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 1-0 Ypiranga-RS (1986-11-02)
-- só na RSSSF (não achado no ogol): 14 de Julho 1-1 Rio Grande (1986-11-02)
-- só na RSSSF (não achado no ogol): Brasil de Pelotas 1-1 Passo Fundo (1986-11-09)
-- só na RSSSF (não achado no ogol): Lajeadense 1-0 Guarany de Bagé (1986-11-09)
-- só na RSSSF (não achado no ogol): Rio Grande 1-2 São José-RS (1986-11-09)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 2-1 14 de Julho (1986-11-09)
-- só na RSSSF (não achado no ogol): Brasil de Pelotas 2-2 Rio Grande (1986-11-12)
-- só na RSSSF (não achado no ogol): Passo Fundo 1-1 Guarany de Bagé (1986-11-12)
-- só na RSSSF (não achado no ogol): 14 de Julho 0-0 Lajeadense (1986-11-12)
-- só na RSSSF (não achado no ogol): São José-RS 0-0 Ypiranga-RS (1986-11-12)
-- só na RSSSF (não achado no ogol): Rio Grande 0-1 Passo Fundo (1986-11-16)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 2-0 14 de Julho (1986-11-16)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 1-0 Brasil de Pelotas (1986-11-16)
-- só na RSSSF (não achado no ogol): Lajeadense 1-0 São José-RS (1986-11-16)
-- só na RSSSF (não achado no ogol): Rio Grande 3-0 Ypiranga-RS (1986-11-19)
-- só na RSSSF (não achado no ogol): 14 de Julho 0-2 Passo Fundo (1986-11-19)
-- só na RSSSF (não achado no ogol): São José-RS 2-0 Guarany de Bagé (1986-11-19)
-- só na RSSSF (não achado no ogol): Brasil de Pelotas 1-1 Lajeadense (1986-11-20)
-- só na RSSSF (não achado no ogol): Passo Fundo 3-1 Ypiranga-RS (1986-11-23)
-- só na RSSSF (não achado no ogol): 14 de Julho 0-1 São José-RS (1986-11-23)
-- só na RSSSF (não achado no ogol): Lajeadense 2-1 Rio Grande (1986-11-23)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 1-1 Brasil de Pelotas (1986-11-23)
-- só na RSSSF (não achado no ogol): São José-RS 0-0 Passo Fundo (1986-11-30)
-- só na RSSSF (não achado no ogol): Brasil de Pelotas 2-2 14 de Julho (1986-11-30)
-- só na RSSSF (não achado no ogol): Rio Grande 0-0 Guarany de Bagé (1986-11-30)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 0-0 Lajeadense (1986-11-30)
-- vencedor da final pelos jogos (Passo Fundo) diferente do campeão oficial (Grêmio); fica o oficial
 
 ### 1987
 
@@ -1884,10 +1476,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Grêmio tabela [6, 3, 1, 2, 6, 5] jogos [49, 23, 18, 8, 65, 33] — a tabela conta 6 jogos e as fontes trazem 49
 - tabela publicada x jogos — Primeira fase / -: Internacional tabela [6, 2, 1, 3, 6, 6] jogos [49, 25, 16, 8, 74, 29] — a tabela conta 6 jogos e as fontes trazem 49
 - tabela publicada x jogos — Primeira fase / -: Juventude tabela [6, 1, 3, 2, 4, 6] jogos [48, 16, 21, 11, 45, 39] — a tabela conta 6 jogos e as fontes trazem 48
-- tabela publicada x jogos — Segunda fase / -: Internacional tabela [13, 6, 6, 1, 19, 5] jogos [19, 10, 7, 2, 29, 9] — a tabela conta 13 jogos e as fontes trazem 19
-- tabela publicada x jogos — Segunda fase / -: Juventude tabela [13, 5, 8, 0, 15, 8] jogos [19, 6, 10, 3, 19, 16] — a tabela conta 13 jogos e as fontes trazem 19
+- tabela publicada x jogos — Segunda fase / -: Internacional tabela [13, 6, 6, 1, 19, 5] jogos [20, 10, 8, 2, 27, 8] — a tabela conta 13 jogos e as fontes trazem 20
+- tabela publicada x jogos — Segunda fase / -: Juventude tabela [13, 5, 8, 0, 15, 8] jogos [20, 7, 10, 3, 21, 14] — a tabela conta 13 jogos e as fontes trazem 20
 - tabela publicada x jogos — Segunda fase / -: Inter de Santa Maria tabela [13, 4, 8, 1, 11, 3] jogos [19, 5, 8, 6, 12, 11] — a tabela conta 13 jogos e as fontes trazem 19
-- tabela publicada x jogos — Segunda fase / -: Grêmio tabela [13, 6, 3, 4, 15, 6] jogos [19, 9, 6, 4, 23, 9] — a tabela conta 13 jogos e as fontes trazem 19
+- tabela publicada x jogos — Segunda fase / -: Grêmio tabela [13, 6, 3, 4, 15, 6] jogos [20, 9, 6, 5, 23, 12] — a tabela conta 13 jogos e as fontes trazem 20
+- tabela publicada x jogos — Segunda fase / -: Caxias tabela [13, 4, 4, 5, 12, 14] jogos [16, 5, 5, 6, 15, 17] — a tabela conta 13 jogos e as fontes trazem 16
 - tabela publicada x jogos — Segunda fase / -: Internacional tabela [6, 4, 1, 1, 10, 4] jogos [49, 25, 16, 8, 74, 29] — a tabela conta 6 jogos e as fontes trazem 49
 - tabela publicada x jogos — Segunda fase / -: Grêmio tabela [6, 3, 3, 0, 8, 3] jogos [49, 23, 18, 8, 65, 33] — a tabela conta 6 jogos e as fontes trazem 49
 - tabela publicada x jogos — Segunda fase / -: Juventude tabela [6, 1, 2, 3, 4, 8] jogos [48, 16, 21, 11, 45, 39] — a tabela conta 6 jogos e as fontes trazem 48
@@ -1895,574 +1488,43 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Esportivo-RS tabela [26, 10, 8, 8, 27, 25] jogos [25, 10, 7, 8, 26, 25] — a tabela conta 26 jogos e as fontes trazem 25
 - tabela publicada x jogos — Primeira fase / -: Brasil de Pelotas tabela [26, 6, 15, 5, 22, 18] jogos [25, 6, 14, 5, 21, 17] — a tabela conta 26 jogos e as fontes trazem 25
 - tabela publicada x jogos — Primeira fase / -: Novo Hamburgo tabela [26, 5, 8, 13, 25, 37] jogos [26, 5, 8, 13, 26, 37] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — CHAMPIONSHIP TOURNAMENT STANDINGS / -: Grêmio tabela [10, 6, 4, 0, 17, 7] jogos [11, 6, 5, 0, 17, 7] — a tabela conta 10 jogos e as fontes trazem 11
-- tabela publicada x jogos — CHAMPIONSHIP TOURNAMENT STANDINGS / -: Internacional tabela [10, 5, 3, 2, 11, 6] jogos [11, 5, 4, 2, 11, 6] — a tabela conta 10 jogos e as fontes trazem 11
+- tabela publicada x jogos — CHAMPIONSHIP TOURNAMENT STANDINGS / -: Grêmio tabela [10, 6, 4, 0, 17, 7] jogos [13, 7, 6, 0, 20, 7] — a tabela conta 10 jogos e as fontes trazem 13
+- tabela publicada x jogos — CHAMPIONSHIP TOURNAMENT STANDINGS / -: Internacional tabela [10, 5, 3, 2, 11, 6] jogos [13, 6, 4, 3, 15, 9] — a tabela conta 10 jogos e as fontes trazem 13
+- tabela publicada x jogos — CHAMPIONSHIP TOURNAMENT STANDINGS / -: Juventude tabela [10, 3, 3, 4, 8, 9] jogos [12, 3, 4, 5, 8, 13] — a tabela conta 10 jogos e as fontes trazem 12
 - tabela publicada x jogos — Fase final / -: Grêmio tabela [48, 24, 15, 9, 65, 33] jogos [49, 23, 18, 8, 65, 33] — a tabela conta 48 jogos e as fontes trazem 49
 - tabela publicada x jogos — Fase final / -: Internacional tabela [42, 21, 14, 7, 64, 25] jogos [49, 25, 16, 8, 74, 29] — a tabela conta 42 jogos e as fontes trazem 49
 - tabela publicada x jogos — Fase final / -: Esportivo-RS tabela [36, 13, 13, 10, 33, 33] jogos [36, 13, 13, 10, 33, 34] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Caxias tabela [42, 15, 17, 10, 44, 37] jogos [42, 14, 19, 9, 44, 37] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Brasil de Pelotas tabela [36, 6, 17, 13, 28, 36] jogos [48, 7, 22, 19, 41, 61] — a tabela conta 36 jogos e as fontes trazem 48
 - tabela publicada x jogos — Fase final / -: Novo Hamburgo tabela [26, 5, 8, 13, 25, 37] jogos [26, 5, 8, 13, 26, 37] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / Frontier Group: São Gabriel tabela [12, 4, 5, 3, 12, 11] jogos [12, 4, 5, 3, 11, 11] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / Frontier Group: Brasil de Pelotas tabela [12, 1, 5, 6, 13, 26] jogos [12, 1, 5, 6, 13, 25] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / Eastern Group: Pradense tabela [12, 5, 4, 3, 13, 9] jogos [12, 5, 4, 3, 14, 10] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / Eastern Group: Veranense tabela [12, 2, 5, 5, 8, 15] jogos [12, 2, 6, 4, 9, 15] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / Eastern Group: Pratense tabela [12, 2, 4, 6, 8, 15] jogos [12, 1, 5, 6, 8, 16] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / Northern Group: Gaúcho tabela [10, 4, 2, 4, 15, 12] jogos [10, 3, 2, 5, 9, 12] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / Northern Group: Tabajara Guaíba tabela [10, 0, 2, 8, 8, 28] jogos [10, 1, 2, 7, 8, 22] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / "Missões" Group: Botafogo/TM tabela [14, 1, 6, 7, 13, 24] jogos [14, 1, 6, 7, 14, 25] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — with the top 2 of Losers group of the 3rd phase / -: Veranense tabela [8, 4, 2, 2, 9, 10] jogos [8, 4, 2, 2, 8, 9] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — with the top 2 of Losers group of the 3rd phase / -: Dalban tabela [8, 2, 4, 2, 9, 8] jogos [8, 2, 4, 2, 8, 7] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Veranense tabela [4, 1, 3, 0, 7, 6] jogos [10, 3, 4, 3, 13, 15] — a tabela conta 4 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase final / -: Tabajara Guaíba tabela [4, 1, 2, 1, 6, 7] jogos [10, 1, 6, 3, 12, 14] — a tabela conta 4 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase final / -: Rio-Grandense tabela [2, 1, 1, 0, 1, 0] jogos [22, 5, 8, 9, 13, 25] — a tabela conta 2 jogos e as fontes trazem 22
-- tabela publicada x jogos — Fase final / -: Elite tabela [2, 0, 2, 0, 1, 1] jogos [22, 6, 13, 3, 25, 17] — a tabela conta 2 jogos e as fontes trazem 22
-- tabela publicada x jogos — 2nd and 3rd Phase Losers Group winners playoff / -: Elite tabela [6, 2, 4, 0, 9, 5] jogos [46, 18, 20, 8, 69, 34] — a tabela conta 6 jogos e as fontes trazem 46
-- tabela publicada x jogos — 2nd and 3rd Phase Losers Group winners playoff / -: Rio-Grandense tabela [6, 2, 3, 1, 7, 7] jogos [38, 8, 14, 16, 25, 51] — a tabela conta 6 jogos e as fontes trazem 38
-- tabela publicada x jogos — 2nd and 3rd Phase Losers Group winners playoff / -: Veranense tabela [6, 2, 1, 3, 6, 9] jogos [30, 9, 12, 9, 30, 39] — a tabela conta 6 jogos e as fontes trazem 30
-- tabela publicada x jogos — Fase final / -: Guarany-RS tabela [14, 6, 7, 1, 12, 8] jogos [16, 8, 7, 1, 16, 10] — a tabela conta 14 jogos e as fontes trazem 16
-- tabela publicada x jogos — Fase final / -: Aimoré tabela [14, 5, 9, 0, 9, 3] jogos [16, 5, 9, 2, 11, 7] — a tabela conta 14 jogos e as fontes trazem 16
-- tabela publicada x jogos — Fase final / -: Elite tabela [14, 4, 7, 3, 15, 11] jogos [22, 6, 13, 3, 25, 17] — a tabela conta 14 jogos e as fontes trazem 22
-- tabela publicada x jogos — Fase final / -: Rio-Grandense tabela [14, 2, 4, 8, 5, 18] jogos [22, 5, 8, 9, 13, 25] — a tabela conta 14 jogos e as fontes trazem 22
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): 14 de Julho
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Aimoré
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Aurora
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Avenida
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Bagé
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Botafogo/FV
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Botafogo/TM
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cruzeiro
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Dalban
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Dínamo
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Farroupilha
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Gaúcho
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Igrejinha
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Oriental
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Pradense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Rio Grande
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Rio-Grandense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Rosário
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santa Bárbara
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santoangelense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): São Gabriel
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): São Luiz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Tabajara Guaíba
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Três Passos
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Veranense
-- 14 de Julho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (14 de Julho)
-- Aimoré — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Aimoré)
-- Aurora — clube que o ogol não tem; entra só pela RSSSF
-- Avenida — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Avenida)
-- Bagé — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bagé)
-- Botafogo/FV — clube que o ogol não tem; entra só pela RSSSF
-- Botafogo/TM — clube que o ogol não tem; entra só pela RSSSF
-- Cruzeiro — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Cruzeiro-RS)
-- Dalban — clube que o ogol não tem; entra só pela RSSSF
-- Dínamo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Dínamo)
-- Farroupilha — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Farroupilha)
-- Gaúcho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Gaúcho)
-- Igrejinha — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Igrejinha)
-- Oriental — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Oriental-RS)
-- Pradense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pradense)
-- Rio Grande — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
-- Rio-Grandense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio-Grandense)
-- Rosário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rosário-RS)
-- Santa Bárbara — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Bárbara-RS)
-- Santoangelense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santoangelense)
-- São Gabriel — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Gabriel)
-- São Luiz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Luiz)
-- Tabajara Guaíba — clube que o ogol não tem; entra só pela RSSSF
-- Três Passos — clube que o ogol não tem; entra só pela RSSSF
-- Veranense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Veranense)
 - placar corrigido pelo ogol — Santa Cruz-RS x Lajeadense (1987-02-23): RSSSF 2-1, ogol 2-2; fica o do ogol, que fecha com a tabela publicada
 - placar corrigido pelo ogol — Inter de Santa Maria x Pelotas (1987-05-26): RSSSF 0-0, ogol 1-1; fica o do ogol, que fecha com a tabela publicada
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Grêmio x Lajeadense, ogol 1987-02-21); fica a do ogol
-- jogo só no ogol, incluído em First Phase: Internacional 2-0 Juventude (1987-03-22)
-- jogo só no ogol, incluído em First Phase: Caxias 0-0 Grêmio (1987-03-22)
-- jogo só no ogol, incluído em First Phase: Grêmio 1-1 Juventude (1987-03-25)
-- jogo só no ogol, incluído em First Phase: Caxias 2-1 Internacional (1987-03-25)
-- jogo só no ogol, incluído em First Phase: Grêmio 2-1 Internacional (1987-03-29)
-- jogo só no ogol, incluído em First Phase: Juventude 1-1 Caxias (1987-03-29)
-- jogo só no ogol, incluído em First Phase: Internacional 1-0 Caxias (1987-04-01)
-- jogo só no ogol, incluído em First Phase: Juventude 1-0 Grêmio (1987-04-01)
-- jogo só no ogol, incluído em First Phase: Internacional 0-1 Grêmio (1987-04-05)
-- jogo só no ogol, incluído em First Phase: Caxias 1-0 Juventude (1987-04-05)
-- jogo só no ogol, incluído em First Phase: Grêmio 2-2 Caxias (1987-04-08)
-- jogo só no ogol, incluído em First Phase: Juventude 1-1 Internacional (1987-04-08)
+- jogo só no ogol, incluído em FIRST STAGE(FIRST TURN): Internacional 2-0 Juventude (1987-03-22)
+- jogo só no ogol, incluído em FIRST STAGE(FIRST TURN): Caxias 0-0 Grêmio (1987-03-22)
+- jogo só no ogol, incluído em FIRST STAGE(FIRST TURN): Grêmio 1-1 Juventude (1987-03-25)
+- jogo só no ogol, incluído em FIRST STAGE(FIRST TURN): Caxias 2-1 Internacional (1987-03-25)
+- jogo só no ogol, incluído em FIRST STAGE(FIRST TURN): Grêmio 2-1 Internacional (1987-03-29)
+- jogo só no ogol, incluído em FIRST STAGE(FIRST TURN): Juventude 1-1 Caxias (1987-03-29)
+- jogo só no ogol, incluído em SECOND STAGE(SECOND TURN): Internacional 1-0 Caxias (1987-04-01)
+- jogo só no ogol, incluído em SECOND STAGE(SECOND TURN): Juventude 1-0 Grêmio (1987-04-01)
+- jogo só no ogol, incluído em SECOND STAGE(SECOND TURN): Internacional 0-1 Grêmio (1987-04-05)
+- jogo só no ogol, incluído em SECOND STAGE(SECOND TURN): Caxias 1-0 Juventude (1987-04-05)
+- jogo só no ogol, incluído em SECOND STAGE(SECOND TURN): Grêmio 2-2 Caxias (1987-04-08)
+- jogo só no ogol, incluído em SECOND STAGE(SECOND TURN): Juventude 1-1 Internacional (1987-04-08)
 - jogo só no ogol, incluído em SECOND STAGE(SECOND TURN): Esportivo-RS 1-1 Brasil de Pelotas (1987-05-17)
 - jogo só no ogol, incluído em SECOND STAGE(SECOND TURN): Grêmio 2-2 Juventude (1987-05-28)
 - jogo só no ogol, incluído em SECOND STAGE(SECOND TURN): Inter de Santa Maria 0-1 Internacional (1987-05-28)
-- jogo só no ogol, incluído em Second Phase: Internacional 1-1 Grêmio (1987-05-31)
-- jogo só no ogol, incluído em Second Phase: Juventude 0-1 Inter de Santa Maria (1987-05-31)
-- jogo só no ogol, incluído em Second Phase: Grêmio 1-0 Inter de Santa Maria (1987-06-03)
-- jogo só no ogol, incluído em Second Phase: Juventude 0-1 Internacional (1987-06-03)
-- jogo só no ogol, incluído em Second Phase: Juventude 0-0 Grêmio (1987-06-07)
-- jogo só no ogol, incluído em Second Phase: Internacional 3-0 Inter de Santa Maria (1987-06-07)
-- jogo só no ogol, incluído em Second Phase: Internacional 4-0 Juventude (1987-06-10)
-- jogo só no ogol, incluído em Second Phase: Inter de Santa Maria 0-1 Grêmio (1987-06-10)
-- jogo só no ogol, incluído em Second Phase: Inter de Santa Maria 0-2 Juventude (1987-06-13)
-- jogo só no ogol, incluído em Second Phase: Grêmio 3-0 Internacional (1987-06-14)
+- jogo só no ogol, incluído em SECOND STAGE(SECOND TURN): Internacional 1-1 Grêmio (1987-05-31)
+- jogo só no ogol, incluído em SECOND STAGE(SECOND TURN): Juventude 0-1 Inter de Santa Maria (1987-05-31)
+- jogo só no ogol, incluído em SECOND STAGE(SECOND TURN): Grêmio 1-0 Inter de Santa Maria (1987-06-03)
+- jogo só no ogol, incluído em SECOND STAGE(SECOND TURN): Juventude 0-1 Internacional (1987-06-03)
+- jogo só no ogol, incluído em CHAMPIONSHIP TOURNAMENT: Juventude 0-0 Grêmio (1987-06-07)
+- jogo só no ogol, incluído em SECOND STAGE(SECOND TURN): Internacional 3-0 Inter de Santa Maria (1987-06-07)
+- jogo só no ogol, incluído em CHAMPIONSHIP TOURNAMENT: Internacional 4-0 Juventude (1987-06-10)
+- jogo só no ogol, incluído em SECOND STAGE(SECOND TURN): Inter de Santa Maria 0-1 Grêmio (1987-06-10)
+- jogo só no ogol, incluído em SECOND STAGE(SECOND TURN): Inter de Santa Maria 0-2 Juventude (1987-06-13)
+- jogo só no ogol, incluído em CHAMPIONSHIP TOURNAMENT: Grêmio 3-0 Internacional (1987-06-14)
 - jogo só no ogol, incluído em CHAMPIONSHIP TOURNAMENT: Grêmio 0-0 Internacional (1987-06-16)
-- só na RSSSF (não achado no ogol): Rosário-RS 0-1 14 de Julho (1987-03-15)
-- só na RSSSF (não achado no ogol): Uruguaiana 0-0 São Gabriel (1987-04-08)
-- só na RSSSF (não achado no ogol): Brasil de Pelotas 1-1 Cruzeiro-RS (1987-04-08)
-- só na RSSSF (não achado no ogol): Cruzeiro-RS 3-0 Rosário-RS (1987-03-22)
-- só na RSSSF (não achado no ogol): 14 de Julho 1-1 Grêmio Santanense (1987-03-22)
-- só na RSSSF (não achado no ogol): Cruzeiro-RS 2-0 Grêmio Santanense (1987-03-25)
-- só na RSSSF (não achado no ogol): Grêmio Santanense 2-0 Rosário-RS (1987-03-29)
-- só na RSSSF (não achado no ogol): São Gabriel 0-0 14 de Julho (1987-03-29)
-- só na RSSSF (não achado no ogol): Brasil de Pelotas 0-1 Uruguaiana (1987-03-29)
-- só na RSSSF (não achado no ogol): São Gabriel 2-0 Brasil de Pelotas (1987-04-05)
-- só na RSSSF (não achado no ogol): Uruguaiana 2-1 Grêmio Santanense (1987-04-05)
-- só na RSSSF (não achado no ogol): 14 de Julho 1-0 Cruzeiro-RS (1987-04-05)
-- só na RSSSF (não achado no ogol): Grêmio Santanense 6-2 Brasil de Pelotas (1987-04-12)
-- só na RSSSF (não achado no ogol): Rosário-RS 3-2 São Gabriel (1987-04-12)
-- só na RSSSF (não achado no ogol): Cruzeiro-RS 1-0 Uruguaiana (1987-04-12)
-- só na RSSSF (não achado no ogol): São Gabriel 0-0 Cruzeiro-RS (1987-04-15)
-- só na RSSSF (não achado no ogol): Brasil de Pelotas 1-1 Rosário-RS (1987-04-15)
-- só na RSSSF (não achado no ogol): Uruguaiana 3-1 14 de Julho (1987-04-16)
-- só na RSSSF (não achado no ogol): 14 de Julho 2-2 Brasil de Pelotas (1987-04-19)
-- só na RSSSF (não achado no ogol): São Gabriel 0-0 Grêmio Santanense (1987-04-19)
-- só na RSSSF (não achado no ogol): Rosário-RS 0-0 Uruguaiana (1987-04-19)
-- só na RSSSF (não achado no ogol): Rosário-RS 0-1 Grêmio Santanense (1987-04-26)
-- só na RSSSF (não achado no ogol): 14 de Julho 4-0 São Gabriel (1987-04-26)
-- só na RSSSF (não achado no ogol): Uruguaiana 2-1 Brasil de Pelotas (1987-04-26)
-- só na RSSSF (não achado no ogol): Brasil de Pelotas 1-0 São Gabriel (1987-05-03)
-- só na RSSSF (não achado no ogol): Cruzeiro-RS 1-0 14 de Julho (1987-05-03)
-- só na RSSSF (não achado no ogol): Grêmio Santanense 1-0 Uruguaiana (1987-05-03)
-- só na RSSSF (não achado no ogol): Grêmio Santanense 2-0 Cruzeiro-RS (1987-05-06)
-- só na RSSSF (não achado no ogol): São Gabriel 2-1 Uruguaiana (1987-05-10)
-- só na RSSSF (não achado no ogol): 14 de Julho 4-2 Rosário-RS (1987-05-13)
-- só na RSSSF (não achado no ogol): Cruzeiro-RS 3-1 Brasil de Pelotas (1987-05-13)
-- só na RSSSF (não achado no ogol): Rosário-RS 0-2 Cruzeiro-RS (1987-05-10)
-- só na RSSSF (não achado no ogol): Grêmio Santanense 0-0 14 de Julho (1987-05-10)
-- só na RSSSF (não achado no ogol): Brasil de Pelotas 1-1 Grêmio Santanense (1987-05-17)
-- só na RSSSF (não achado no ogol): São Gabriel 2-0 Rosário-RS (1987-05-17)
-- só na RSSSF (não achado no ogol): Uruguaiana 0-2 Cruzeiro-RS (1987-05-17)
-- só na RSSSF (não achado no ogol): Cruzeiro-RS 0-1 São Gabriel (1987-05-20)
-- só na RSSSF (não achado no ogol): Rosário-RS 4-1 Brasil de Pelotas (1987-05-20)
-- só na RSSSF (não achado no ogol): 14 de Julho 2-1 Uruguaiana (1987-05-20)
-- só na RSSSF (não achado no ogol): Brasil de Pelotas 2-2 14 de Julho (1987-05-24)
-- só na RSSSF (não achado no ogol): Grêmio Santanense 2-2 São Gabriel (1987-05-24)
-- só na RSSSF (não achado no ogol): Uruguaiana 3-1 Rosário-RS (1987-05-24)
-- só na RSSSF (não achado no ogol): Rio-Grandense 0-2 Guarany de Bagé (1987-03-15)
-- só na RSSSF (não achado no ogol): Bagé 2-0 Rio Grande (1987-03-15)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 1-0 Bagé (1987-03-22)
-- só na RSSSF (não achado no ogol): Rio Grande 0-1 Farroupilha (1987-03-22)
-- só na RSSSF (não achado no ogol): Bagé 4-1 Rio-Grandense (1987-03-29)
-- só na RSSSF (não achado no ogol): Farroupilha 2-1 Guarany de Bagé (1987-03-29)
-- só na RSSSF (não achado no ogol): Rio-Grandense 1-0 Farroupilha (1987-04-05)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 3-1 Rio Grande (1987-04-05)
-- só na RSSSF (não achado no ogol): Rio Grande 1-1 Rio-Grandense (1987-04-11)
-- só na RSSSF (não achado no ogol): Farroupilha 1-1 Bagé (1987-04-11)
-- só na RSSSF (não achado no ogol): Rio Grande 1-1 Bagé (1987-04-18)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 2-0 Rio-Grandense (1987-04-18)
-- só na RSSSF (não achado no ogol): Farroupilha 2-0 Rio Grande (1987-04-25)
-- só na RSSSF (não achado no ogol): Bagé 0-0 Guarany de Bagé (1987-04-26)
-- só na RSSSF (não achado no ogol): Rio-Grandense 0-0 Bagé (1987-05-03)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 1-0 Farroupilha (1987-05-03)
-- só na RSSSF (não achado no ogol): Farroupilha 0-2 Rio-Grandense (1987-05-09)
-- só na RSSSF (não achado no ogol): Rio Grande 2-2 Guarany de Bagé (1987-05-10)
-- só na RSSSF (não achado no ogol): Bagé 0-0 Farroupilha (1987-05-17)
-- só na RSSSF (não achado no ogol): Rio-Grandense 1-1 Rio Grande (1987-05-17)
-- só na RSSSF (não achado no ogol): Avenida 3-1 Igrejinha (1987-03-15)
-- só na RSSSF (não achado no ogol): Estrela-RS 1-0 Botafogo/FV (1987-03-28)
-- só na RSSSF (não achado no ogol): Encantado 2-1 São José-RS (1987-03-29)
-- só na RSSSF (não achado no ogol): São José-RS 1-0 Estrela-RS (1987-04-04)
-- só na RSSSF (não achado no ogol): Igrejinha 3-2 Encantado (1987-04-05)
-- só na RSSSF (não achado no ogol): Botafogo/FV 3-4 Avenida (1987-04-05)
-- só na RSSSF (não achado no ogol): Estrela-RS 0-0 Encantado (1987-04-08)
-- só na RSSSF (não achado no ogol): Igrejinha 1-0 Botafogo/FV (1987-04-08)
-- só na RSSSF (não achado no ogol): Avenida 1-0 São José-RS (1987-04-08)
-- só na RSSSF (não achado no ogol): São José-RS 0-2 Igrejinha (1987-04-11)
-- só na RSSSF (não achado no ogol): Estrela-RS 1-0 Avenida (1987-04-11)
-- só na RSSSF (não achado no ogol): Encantado 0-1 Botafogo/FV (1987-04-12)
-- só na RSSSF (não achado no ogol): Avenida 2-1 Encantado (1987-04-18)
-- só na RSSSF (não achado no ogol): Botafogo/FV 1-1 São José-RS (1987-04-19)
-- só na RSSSF (não achado no ogol): Igrejinha 0-0 Estrela-RS (1987-04-19)
-- só na RSSSF (não achado no ogol): São José-RS 2-0 Encantado (1987-04-25)
-- só na RSSSF (não achado no ogol): Igrejinha 2-2 Avenida (1987-04-26)
-- só na RSSSF (não achado no ogol): Botafogo/FV 1-2 Estrela-RS (1987-04-26)
-- só na RSSSF (não achado no ogol): Estrela-RS 0-1 São José-RS (1987-05-02)
-- só na RSSSF (não achado no ogol): Encantado 0-2 Igrejinha (1987-05-03)
-- só na RSSSF (não achado no ogol): Avenida 3-0 Botafogo/FV (1987-05-03)
-- só na RSSSF (não achado no ogol): São José-RS 2-1 Avenida (1987-05-09)
-- só na RSSSF (não achado no ogol): Encantado 2-1 Estrela-RS (1987-05-10)
-- só na RSSSF (não achado no ogol): Botafogo/FV 1-0 Igrejinha (1987-05-10)
-- só na RSSSF (não achado no ogol): Avenida 0-0 Estrela-RS (1987-05-16)
-- só na RSSSF (não achado no ogol): Botafogo/FV 3-2 Encantado (1987-05-17)
-- só na RSSSF (não achado no ogol): Igrejinha 1-1 São José-RS (1987-05-17)
-- só na RSSSF (não achado no ogol): São José-RS 3-0 Botafogo/FV (1987-05-23)
-- só na RSSSF (não achado no ogol): Estrela-RS 2-0 Igrejinha (1987-05-23)
-- só na RSSSF (não achado no ogol): Encantado 0-2 Avenida (1987-05-23)
-- só na RSSSF (não achado no ogol): Pradense 1-2 Glória (1987-03-15)
-- só na RSSSF (não achado no ogol): Veranense 1-1 Pratense (1987-03-15)
-- só na RSSSF (não achado no ogol): Brasil de Farroupilha 0-2 Aimoré (1987-03-15)
-- só na RSSSF (não achado no ogol): Aimoré 1-0 Veranense (1987-03-21)
-- só na RSSSF (não achado no ogol): Glória 0-0 Brasil de Farroupilha (1987-03-22)
-- só na RSSSF (não achado no ogol): Dalban 0-3 Pradense (1987-04-08)
-- só na RSSSF (não achado no ogol): Pratense 0-1 Aimoré (1987-03-25)
-- só na RSSSF (não achado no ogol): Veranense 1-1 Glória (1987-03-25)
-- só na RSSSF (não achado no ogol): Brasil de Farroupilha 1-0 Dalban (1987-04-01)
-- só na RSSSF (não achado no ogol): Pradense 2-1 Brasil de Farroupilha (1987-03-29)
-- só na RSSSF (não achado no ogol): Glória 5-2 Pratense (1987-03-29)
-- só na RSSSF (não achado no ogol): Dalban 2-2 Veranense (1987-03-29)
-- só na RSSSF (não achado no ogol): Aimoré 1-0 Glória (1987-04-04)
-- só na RSSSF (não achado no ogol): Veranense 0-0 Pradense (1987-04-05)
-- só na RSSSF (não achado no ogol): Pratense 1-1 Dalban (1987-04-05)
-- só na RSSSF (não achado no ogol): Brasil de Farroupilha 1-1 Veranense (1987-04-12)
-- só na RSSSF (não achado no ogol): Dalban 0-0 Aimoré (1987-04-12)
-- só na RSSSF (não achado no ogol): Pradense 0-0 Pratense (1987-04-12)
-- só na RSSSF (não achado no ogol): Aimoré 1-1 Pradense (1987-04-18)
-- só na RSSSF (não achado no ogol): Pratense 2-2 Brasil de Farroupilha (1987-04-19)
-- só na RSSSF (não achado no ogol): Glória 4-0 Dalban (1987-04-19)
-- só na RSSSF (não achado no ogol): Aimoré 2-0 Brasil de Farroupilha (1987-04-25)
-- só na RSSSF (não achado no ogol): Pratense 1-1 Veranense (1987-04-26)
-- só na RSSSF (não achado no ogol): Glória 0-0 Pradense (1987-04-26)
-- só na RSSSF (não achado no ogol): Pradense 3-1 Dalban (1987-05-03)
-- só na RSSSF (não achado no ogol): Brasil de Farroupilha 0-0 Glória (1987-05-03)
-- só na RSSSF (não achado no ogol): Veranense 1-0 Aimoré (1987-05-03)
-- só na RSSSF (não achado no ogol): Aimoré 2-0 Pratense (1987-05-06)
-- só na RSSSF (não achado no ogol): Dalban 2-3 Brasil de Farroupilha (1987-05-06)
-- só na RSSSF (não achado no ogol): Glória 3-0 Veranense (1987-05-06)
-- só na RSSSF (não achado no ogol): Brasil de Farroupilha 3-0 Pradense (1987-05-10)
-- só na RSSSF (não achado no ogol): Pratense 0-1 Glória (1987-05-10)
-- só na RSSSF (não achado no ogol): Veranense 1-0 Dalban (1987-05-10)
-- só na RSSSF (não achado no ogol): Glória 1-1 Aimoré (1987-05-17)
-- só na RSSSF (não achado no ogol): Pradense 3-1 Veranense (1987-05-17)
-- só na RSSSF (não achado no ogol): Dalban 2-0 Pratense (1987-05-17)
-- só na RSSSF (não achado no ogol): Aimoré 3-0 Dalban (1987-05-20)
-- só na RSSSF (não achado no ogol): Veranense 0-2 Brasil de Farroupilha (1987-05-20)
-- só na RSSSF (não achado no ogol): Pratense 1-0 Pradense (1987-05-20)
-- só na RSSSF (não achado no ogol): Dalban 1-0 Glória (1987-05-24)
-- só na RSSSF (não achado no ogol): Pradense 1-0 Aimoré (1987-05-24)
-- só na RSSSF (não achado no ogol): Brasil de Farroupilha None-None Pratense (1987-05-25)
-- só na RSSSF (não achado no ogol): Guarany-RS 3-0 Ypiranga-RS (1987-03-14)
-- só na RSSSF (não achado no ogol): São Luiz 1-0 Tabajara Guaíba (1987-04-18)
-- só na RSSSF (não achado no ogol): Santa Bárbara-RS 0-1 Gaúcho (1987-04-19)
-- só na RSSSF (não achado no ogol): Tabajara Guaíba 1-2 Santa Bárbara-RS (1987-03-22)
-- só na RSSSF (não achado no ogol): Gaúcho 0-1 Guarany-RS (1987-03-22)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 0-0 São Luiz (1987-03-22)
-- só na RSSSF (não achado no ogol): São Luiz 1-1 Gaúcho (1987-03-28)
-- só na RSSSF (não achado no ogol): Santa Bárbara-RS 0-0 Guarany-RS (1987-03-29)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 4-1 Tabajara Guaíba (1987-03-29)
-- só na RSSSF (não achado no ogol): Gaúcho 0-1 Tabajara Guaíba (1987-04-05)
-- só na RSSSF (não achado no ogol): Guarany-RS 1-0 São Luiz (1987-04-05)
-- só na RSSSF (não achado no ogol): Santa Bárbara-RS 1-1 Ypiranga-RS (1987-04-05)
-- só na RSSSF (não achado no ogol): São Luiz 1-0 Santa Bárbara-RS (1987-04-11)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 1-1 Gaúcho (1987-04-12)
-- só na RSSSF (não achado no ogol): Tabajara Guaíba 2-2 Guarany-RS (1987-04-12)
-- só na RSSSF (não achado no ogol): Gaúcho 2-0 Santa Bárbara-RS (1987-04-26)
-- só na RSSSF (não achado no ogol): Tabajara Guaíba 0-1 São Luiz (1987-04-26)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 0-1 Guarany-RS (1987-04-26)
-- só na RSSSF (não achado no ogol): Guarany-RS 3-0 Gaúcho (1987-05-01)
-- só na RSSSF (não achado no ogol): São Luiz 0-0 Ypiranga-RS (1987-05-02)
-- só na RSSSF (não achado no ogol): Santa Bárbara-RS 2-0 Tabajara Guaíba (1987-05-03)
-- só na RSSSF (não achado no ogol): Gaúcho 0-1 São Luiz (1987-05-09)
-- só na RSSSF (não achado no ogol): Guarany-RS 3-0 Santa Bárbara-RS (1987-05-10)
-- só na RSSSF (não achado no ogol): Tabajara Guaíba 2-2 Ypiranga-RS (1987-05-10)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 0-0 Santa Bárbara-RS (1987-05-15)
-- só na RSSSF (não achado no ogol): São Luiz 1-0 Guarany-RS (1987-05-16)
-- só na RSSSF (não achado no ogol): Tabajara Guaíba 1-4 Gaúcho (1987-05-17)
-- só na RSSSF (não achado no ogol): Gaúcho 0-3 Ypiranga-RS (1987-05-24)
-- só na RSSSF (não achado no ogol): Santa Bárbara-RS 3-1 São Luiz (1987-05-24)
-- só na RSSSF (não achado no ogol): Guarany-RS 4-0 Tabajara Guaíba (1987-05-24)
-- só na RSSSF (não achado no ogol): Santoangelense 0-1 Dínamo (1987-03-15)
-- só na RSSSF (não achado no ogol): Botafogo/TM 1-1 Três Passos (1987-03-29)
-- só na RSSSF (não achado no ogol): Tupy 0-0 Oriental-RS (1987-03-29)
-- só na RSSSF (não achado no ogol): Aurora-RS 1-1 Elite (1987-03-29)
-- só na RSSSF (não achado no ogol): Elite 4-0 Botafogo/TM (1987-03-22)
-- só na RSSSF (não achado no ogol): Oriental-RS 2-0 Santoangelense (1987-03-22)
-- só na RSSSF (não achado no ogol): Três Passos 1-2 Tupy (1987-04-15)
-- só na RSSSF (não achado no ogol): Aurora-RS 1-0 Dínamo (1987-04-15)
-- só na RSSSF (não achado no ogol): Dínamo 1-0 Oriental-RS (1987-04-01)
-- só na RSSSF (não achado no ogol): Três Passos 3-0 Santoangelense (1987-04-01)
-- só na RSSSF (não achado no ogol): Elite 3-0 Tupy (1987-04-01)
-- só na RSSSF (não achado no ogol): Botafogo/TM 2-0 Aurora-RS (1987-04-22)
-- só na RSSSF (não achado no ogol): Três Passos 2-1 Elite (1987-04-05)
-- só na RSSSF (não achado no ogol): Tupy 1-1 Dínamo (1987-04-05)
-- só na RSSSF (não achado no ogol): Oriental-RS 1-1 Botafogo/TM (1987-04-05)
-- só na RSSSF (não achado no ogol): Santoangelense 0-0 Aurora-RS (1987-04-05)
-- só na RSSSF (não achado no ogol): Oriental-RS 0-0 Três Passos (1987-04-08)
-- só na RSSSF (não achado no ogol): Dínamo 1-1 Elite (1987-04-08)
-- só na RSSSF (não achado no ogol): Aurora-RS 1-3 Tupy (1987-04-08)
-- só na RSSSF (não achado no ogol): Santoangelense 1-0 Botafogo/TM (1987-04-08)
-- só na RSSSF (não achado no ogol): Tupy 1-1 Santoangelense (1987-04-12)
-- só na RSSSF (não achado no ogol): Elite 5-1 Oriental-RS (1987-04-12)
-- só na RSSSF (não achado no ogol): Botafogo/TM 0-1 Dínamo (1987-04-12)
-- só na RSSSF (não achado no ogol): Três Passos 2-1 Aurora-RS (1987-04-12)
-- só na RSSSF (não achado no ogol): Tupy 1-1 Botafogo/TM (1987-04-19)
-- só na RSSSF (não achado no ogol): Oriental-RS 1-0 Aurora-RS (1987-04-19)
-- só na RSSSF (não achado no ogol): Dínamo 0-0 Três Passos (1987-04-19)
-- só na RSSSF (não achado no ogol): Santoangelense 2-0 Elite (1987-04-19)
-- só na RSSSF (não achado no ogol): Três Passos 1-0 Oriental-RS (1987-04-26)
-- só na RSSSF (não achado no ogol): Elite 5-0 Dínamo (1987-04-26)
-- só na RSSSF (não achado no ogol): Botafogo/TM 0-0 Santoangelense (1987-04-26)
-- só na RSSSF (não achado no ogol): Tupy 4-0 Aurora-RS (1987-04-26)
-- só na RSSSF (não achado no ogol): Santoangelense 0-0 Tupy (1987-05-03)
-- só na RSSSF (não achado no ogol): Oriental-RS 0-0 Elite (1987-05-03)
-- só na RSSSF (não achado no ogol): Dínamo 4-1 Botafogo/TM (1987-05-03)
-- só na RSSSF (não achado no ogol): Aurora-RS 3-2 Três Passos (1987-05-03)
-- só na RSSSF (não achado no ogol): Botafogo/TM 1-3 Tupy (1987-05-10)
-- só na RSSSF (não achado no ogol): Aurora-RS 0-0 Oriental-RS (1987-05-10)
-- só na RSSSF (não achado no ogol): Três Passos 3-1 Dínamo (1987-05-10)
-- só na RSSSF (não achado no ogol): Elite 0-0 Santoangelense (1987-05-10)
-- só na RSSSF (não achado no ogol): Botafogo/TM 3-3 Elite (1987-05-13)
-- só na RSSSF (não achado no ogol): Santoangelense 0-0 Oriental-RS (1987-05-13)
-- só na RSSSF (não achado no ogol): Tupy 2-2 Três Passos (1987-05-13)
-- só na RSSSF (não achado no ogol): Dínamo 4-0 Aurora-RS (1987-05-13)
-- só na RSSSF (não achado no ogol): Dínamo 1-1 Santoangelense (1987-05-17)
-- só na RSSSF (não achado no ogol): Três Passos 2-1 Botafogo/TM (1987-05-17)
-- só na RSSSF (não achado no ogol): Oriental-RS 1-2 Tupy (1987-05-17)
-- só na RSSSF (não achado no ogol): Elite 4-0 Aurora-RS (1987-05-17)
-- só na RSSSF (não achado no ogol): Oriental-RS 0-0 Dínamo (1987-05-20)
-- só na RSSSF (não achado no ogol): Tupy 0-1 Elite (1987-05-20)
-- só na RSSSF (não achado no ogol): Aurora-RS 2-2 Botafogo/TM (1987-05-20)
-- só na RSSSF (não achado no ogol): Santoangelense 1-2 Três Passos (1987-05-20)
-- só na RSSSF (não achado no ogol): Elite 1-0 Três Passos (1987-05-24)
-- só na RSSSF (não achado no ogol): Dínamo 4-0 Tupy (1987-05-24)
-- só na RSSSF (não achado no ogol): Botafogo/TM 1-2 Oriental-RS (1987-05-24)
-- só na RSSSF (não achado no ogol): Aurora-RS 0-2 Santoangelense (1987-05-24)
-- só na RSSSF (não achado no ogol): Cruzeiro-RS 4-1 Grêmio Santanense (1987-05-31)
-- só na RSSSF (não achado no ogol): 14 de Julho 0-1 São Gabriel (1987-05-31)
-- só na RSSSF (não achado no ogol): Grêmio Santanense 0-0 14 de Julho (1987-06-07)
-- só na RSSSF (não achado no ogol): São Gabriel 0-1 Cruzeiro-RS (1987-06-07)
-- só na RSSSF (não achado no ogol): Grêmio Santanense 1-1 São Gabriel (1987-06-14)
-- só na RSSSF (não achado no ogol): Cruzeiro-RS 0-1 14 de Julho (1987-06-14)
-- só na RSSSF (não achado no ogol): São Gabriel 2-2 Grêmio Santanense (1987-06-21)
-- só na RSSSF (não achado no ogol): 14 de Julho 1-2 Cruzeiro-RS (1987-06-21)
-- só na RSSSF (não achado no ogol): Cruzeiro-RS 1-0 São Gabriel (1987-06-27)
-- só na RSSSF (não achado no ogol): 14 de Julho 1-0 Grêmio Santanense (1987-06-28)
-- só na RSSSF (não achado no ogol): São Gabriel 1-1 14 de Julho (1987-07-05)
-- só na RSSSF (não achado no ogol): Grêmio Santanense 1-0 Cruzeiro-RS (1987-07-05)
-- só na RSSSF (não achado no ogol): Rio-Grandense 2-2 Guarany de Bagé (1987-05-31)
-- só na RSSSF (não achado no ogol): Bagé 1-1 Farroupilha (1987-05-31)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 0-0 Bagé (1987-06-07)
-- só na RSSSF (não achado no ogol): Farroupilha 1-1 Rio-Grandense (1987-06-07)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 0-0 Farroupilha (1987-06-14)
-- só na RSSSF (não achado no ogol): Rio-Grandense 1-2 Bagé (1987-06-14)
-- só na RSSSF (não achado no ogol): Farroupilha 0-2 Guarany de Bagé (1987-06-20)
-- só na RSSSF (não achado no ogol): Bagé 4-0 Rio-Grandense (1987-06-21)
-- só na RSSSF (não achado no ogol): Bagé 1-0 Guarany de Bagé (1987-06-28)
-- só na RSSSF (não achado no ogol): Rio-Grandense 0-2 Farroupilha (1987-06-28)
-- só na RSSSF (não achado no ogol): Farroupilha 1-3 Bagé (1987-07-05)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 4-0 Rio-Grandense (1987-07-05)
-- só na RSSSF (não achado no ogol): São José-RS 0-0 Estrela-RS (1987-05-30)
-- só na RSSSF (não achado no ogol): Avenida 2-4 Igrejinha (1987-05-31)
-- só na RSSSF (não achado no ogol): Estrela-RS 1-0 Avenida (1987-06-07)
-- só na RSSSF (não achado no ogol): Igrejinha 1-0 São José-RS (1987-06-07)
-- só na RSSSF (não achado no ogol): São José-RS 0-0 Avenida (1987-06-13)
-- só na RSSSF (não achado no ogol): Igrejinha 1-0 Estrela-RS (1987-06-14)
-- só na RSSSF (não achado no ogol): Avenida 2-1 São José-RS (1987-06-20)
-- só na RSSSF (não achado no ogol): Estrela-RS 0-0 Igrejinha (1987-06-21)
-- só na RSSSF (não achado no ogol): São José-RS 2-1 Igrejinha (1987-06-27)
-- só na RSSSF (não achado no ogol): Avenida 0-0 Estrela-RS (1987-06-28)
-- só na RSSSF (não achado no ogol): Estrela-RS 0-0 São José-RS (1987-07-05)
-- só na RSSSF (não achado no ogol): Igrejinha 1-0 Avenida (1987-07-05)
-- só na RSSSF (não achado no ogol): Brasil de Farroupilha 0-0 Aimoré (1987-05-31)
-- só na RSSSF (não achado no ogol): Glória 0-1 Pradense (1987-05-31)
-- só na RSSSF (não achado no ogol): Aimoré 0-0 Glória (1987-06-06)
-- só na RSSSF (não achado no ogol): Pradense 1-3 Brasil de Farroupilha (1987-06-07)
-- só na RSSSF (não achado no ogol): Aimoré 3-0 Pradense (1987-06-13)
-- só na RSSSF (não achado no ogol): Brasil de Farroupilha 0-0 Glória (1987-06-14)
-- só na RSSSF (não achado no ogol): Pradense 1-0 Aimoré (1987-06-21)
-- só na RSSSF (não achado no ogol): Glória 2-0 Brasil de Farroupilha (1987-06-21)
-- só na RSSSF (não achado no ogol): Glória 0-1 Aimoré (1987-06-28)
-- só na RSSSF (não achado no ogol): Brasil de Farroupilha 1-0 Pradense (1987-06-28)
-- só na RSSSF (não achado no ogol): Aimoré 0-0 Brasil de Farroupilha (1987-07-05)
-- só na RSSSF (não achado no ogol): Pradense 0-0 Glória (1987-07-05)
-- só na RSSSF (não achado no ogol): São Luiz 1-2 Guarany-RS (1987-05-30)
-- só na RSSSF (não achado no ogol): Gaúcho 1-0 Ypiranga-RS (1987-05-31)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 1-0 São Luiz (1987-06-07)
-- só na RSSSF (não achado no ogol): Guarany-RS 2-1 Gaúcho (1987-06-07)
-- só na RSSSF (não achado no ogol): São Luiz 2-0 Gaúcho (1987-06-13)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 1-1 Guarany-RS (1987-06-14)
-- só na RSSSF (não achado no ogol): Gaúcho 0-0 São Luiz (1987-06-21)
-- só na RSSSF (não achado no ogol): Guarany-RS 0-0 Ypiranga-RS (1987-06-21)
-- só na RSSSF (não achado no ogol): São Luiz 2-0 Ypiranga-RS (1987-06-27)
-- só na RSSSF (não achado no ogol): Gaúcho 0-1 Guarany-RS (1987-06-27)
-- só na RSSSF (não achado no ogol): Guarany-RS 0-1 São Luiz (1987-07-05)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 1-0 Gaúcho (1987-07-05)
-- só na RSSSF (não achado no ogol): Elite 1-0 Dínamo (1987-05-31)
-- só na RSSSF (não achado no ogol): Tupy 1-0 Três Passos (1987-05-31)
-- só na RSSSF (não achado no ogol): Três Passos 1-1 Elite (1987-06-06)
-- só na RSSSF (não achado no ogol): Dínamo 2-1 Tupy (1987-06-07)
-- só na RSSSF (não achado no ogol): Dínamo 2-1 Três Passos (1987-06-14)
-- só na RSSSF (não achado no ogol): Elite 0-1 Tupy (1987-06-14)
-- só na RSSSF (não achado no ogol): Três Passos 0-1 Dínamo (1987-06-21)
-- só na RSSSF (não achado no ogol): Tupy 2-1 Elite (1987-06-21)
-- só na RSSSF (não achado no ogol): Elite 5-0 Três Passos (1987-06-27)
-- só na RSSSF (não achado no ogol): Tupy 1-0 Dínamo (1987-06-28)
-- só na RSSSF (não achado no ogol): Três Passos 0-0 Tupy (1987-07-05)
-- só na RSSSF (não achado no ogol): Dínamo 1-0 Elite (1987-07-05)
-- só na RSSSF (não achado no ogol): Rosário-RS 2-1 Uruguaiana (1987-05-31)
-- só na RSSSF (não achado no ogol): Uruguaiana 1-1 Rio Grande (1987-06-07)
-- só na RSSSF (não achado no ogol): Rio Grande None-None Rosário-RS (1987-06-13)
-- só na RSSSF (não achado no ogol): Uruguaiana 3-0 Rosário-RS (1987-06-13)
-- só na RSSSF (não achado no ogol): Rio Grande 0-1 Uruguaiana (1987-06-27)
-- só na RSSSF (não achado no ogol): Rosário-RS 0-1 Rio Grande (1987-08-30)
-- só na RSSSF (não achado no ogol): Pratense 1-0 Encantado (1987-05-31)
-- só na RSSSF (não achado no ogol): Dalban 2-2 Botafogo/FV (1987-05-31)
-- só na RSSSF (não achado no ogol): Encantado 1-1 Dalban (1987-06-07)
-- só na RSSSF (não achado no ogol): Veranense 2-1 Pratense (1987-06-07)
-- só na RSSSF (não achado no ogol): Botafogo/FV 0-0 Encantado (1987-06-14)
-- só na RSSSF (não achado no ogol): Dalban 0-0 Veranense (1987-06-14)
-- só na RSSSF (não achado no ogol): Veranense 1-1 Botafogo/FV (1987-06-17)
-- só na RSSSF (não achado no ogol): Pratense 1-2 Dalban (1987-06-18)
-- só na RSSSF (não achado no ogol): Encantado 2-1 Veranense (1987-06-21)
-- só na RSSSF (não achado no ogol): Botafogo/FV 1-3 Pratense (1987-06-21)
-- só na RSSSF (não achado no ogol): Encantado 3-0 Pratense (1987-06-27)
-- só na RSSSF (não achado no ogol): Botafogo/FV 2-0 Dalban (1987-06-28)
-- só na RSSSF (não achado no ogol): Dalban 3-1 Encantado (1987-07-01)
-- só na RSSSF (não achado no ogol): Pratense 3-0 Veranense (1987-07-01)
-- só na RSSSF (não achado no ogol): Encantado 6-0 Botafogo/FV (1987-07-05)
-- só na RSSSF (não achado no ogol): Veranense None-None Dalban (1987-07-05)
-- só na RSSSF (não achado no ogol): Dalban 0-0 Pratense (1987-07-12)
-- só na RSSSF (não achado no ogol): Botafogo/FV 2-3 Veranense (1987-07-12)
-- só na RSSSF (não achado no ogol): Veranense 1-0 Encantado (1987-07-15)
-- só na RSSSF (não achado no ogol): Pratense 2-0 Botafogo/FV (1987-07-15)
-- só na RSSSF (não achado no ogol): Tabajara Guaíba 1-0 Santa Bárbara-RS (1987-05-31)
-- só na RSSSF (não achado no ogol): Botafogo/TM 1-1 Oriental-RS (1987-05-31)
-- só na RSSSF (não achado no ogol): Santa Bárbara-RS 1-2 Botafogo/TM (1987-06-07)
-- só na RSSSF (não achado no ogol): Oriental-RS 1-0 Tabajara Guaíba (1987-06-07)
-- só na RSSSF (não achado no ogol): Santa Bárbara-RS 1-1 Oriental-RS (1987-06-14)
-- só na RSSSF (não achado no ogol): Botafogo/TM 1-1 Tabajara Guaíba (1987-06-14)
-- só na RSSSF (não achado no ogol): Oriental-RS 1-0 Santa Bárbara-RS (1987-06-21)
-- só na RSSSF (não achado no ogol): Tabajara Guaíba 0-0 Botafogo/TM (1987-06-21)
-- só na RSSSF (não achado no ogol): Tabajara Guaíba 4-3 Oriental-RS (1987-06-27)
-- só na RSSSF (não achado no ogol): Botafogo/TM 1-0 Santa Bárbara-RS (1987-06-28)
-- só na RSSSF (não achado no ogol): Santa Bárbara-RS 1-4 Tabajara Guaíba (1987-07-05)
-- só na RSSSF (não achado no ogol): Oriental-RS 0-0 Botafogo/TM (1987-07-05)
-- só na RSSSF (não achado no ogol): Tabajara Guaíba 2-2 Veranense (1987-07-26)
-- só na RSSSF (não achado no ogol): Uruguaiana 2-0 Tabajara Guaíba (1987-09-02)
-- só na RSSSF (não achado no ogol): Veranense 1-0 Uruguaiana (1987-09-05)
-- só na RSSSF (não achado no ogol): Uruguaiana 2-2 Veranense (1987-09-07)
-- só na RSSSF (não achado no ogol): Veranense 2-2 Tabajara Guaíba (1987-09-10)
-- só na RSSSF (não achado no ogol): Tabajara Guaíba 2-1 Uruguaiana (1987-09-13)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 5-0 14 de Julho (1987-07-19)
-- só na RSSSF (não achado no ogol): Cruzeiro-RS 2-1 Bagé (1987-07-19)
-- só na RSSSF (não achado no ogol): 14 de Julho 2-1 Cruzeiro-RS (1987-07-26)
-- só na RSSSF (não achado no ogol): Bagé 0-0 Guarany de Bagé (1987-07-26)
-- só na RSSSF (não achado no ogol): Bagé 1-0 14 de Julho (1987-08-02)
-- só na RSSSF (não achado no ogol): Cruzeiro-RS 1-1 Guarany de Bagé (1987-08-02)
-- só na RSSSF (não achado no ogol): 14 de Julho 1-0 Bagé (1987-08-16)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 4-0 Cruzeiro-RS (1987-08-16)
-- só na RSSSF (não achado no ogol): Cruzeiro-RS 1-0 14 de Julho (1987-08-23)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 0-0 Bagé (1987-08-23)
-- só na RSSSF (não achado no ogol): 14 de Julho 3-1 Guarany de Bagé (1987-08-30)
-- só na RSSSF (não achado no ogol): Bagé 3-0 Cruzeiro-RS (1987-08-30)
-- só na RSSSF (não achado no ogol): Igrejinha 2-1 Aimoré (1987-07-19)
-- só na RSSSF (não achado no ogol): Brasil de Farroupilha 2-2 Estrela-RS (1987-07-19)
-- só na RSSSF (não achado no ogol): Estrela-RS 0-0 Igrejinha (1987-07-26)
-- só na RSSSF (não achado no ogol): Aimoré 3-0 Brasil de Farroupilha (1987-07-26)
-- só na RSSSF (não achado no ogol): Aimoré 0-1 Estrela-RS (1987-08-02)
-- só na RSSSF (não achado no ogol): Igrejinha 0-1 Brasil de Farroupilha (1987-08-02)
-- só na RSSSF (não achado no ogol): Estrela-RS 1-2 Aimoré (1987-08-16)
-- só na RSSSF (não achado no ogol): Brasil de Farroupilha 0-1 Igrejinha (1987-08-16)
-- só na RSSSF (não achado no ogol): Igrejinha 1-0 Estrela-RS (1987-08-23)
-- só na RSSSF (não achado no ogol): Brasil de Farroupilha 1-0 Aimoré (1987-08-23)
-- só na RSSSF (não achado no ogol): Aimoré 3-0 Igrejinha (1987-08-30)
-- só na RSSSF (não achado no ogol): Estrela-RS 1-1 Brasil de Farroupilha (1987-08-30)
-- só na RSSSF (não achado no ogol): São Luiz 3-1 Tupy (1987-07-18)
-- só na RSSSF (não achado no ogol): Dínamo 1-0 Guarany-RS (1987-07-19)
-- só na RSSSF (não achado no ogol): Guarany-RS 0-0 São Luiz (1987-07-26)
-- só na RSSSF (não achado no ogol): Tupy 0-1 Dínamo (1987-07-26)
-- só na RSSSF (não achado no ogol): Guarany-RS 2-0 Tupy (1987-08-02)
-- só na RSSSF (não achado no ogol): Dínamo 2-0 São Luiz (1987-08-02)
-- só na RSSSF (não achado no ogol): São Luiz 1-1 Dínamo (1987-08-15)
-- só na RSSSF (não achado no ogol): Tupy 2-2 Guarany-RS (1987-08-16)
-- só na RSSSF (não achado no ogol): São Luiz 1-1 Guarany-RS (1987-08-22)
-- só na RSSSF (não achado no ogol): Dínamo 3-0 Tupy (1987-08-23)
-- só na RSSSF (não achado no ogol): Tupy 0-2 São Luiz (1987-08-30)
-- só na RSSSF (não achado no ogol): Guarany-RS 4-1 Dínamo (1987-08-30)
-- só na RSSSF (não achado no ogol): Grêmio Santanense 2-1 São Gabriel (1987-07-12)
-- só na RSSSF (não achado no ogol): São Gabriel 4-1 Grêmio Santanense (1987-07-19)
-- só na RSSSF (não achado no ogol): Rio-Grandense 1-0 São Gabriel (1987-07-26)
-- só na RSSSF (não achado no ogol): São Gabriel 1-1 Rio-Grandense (1987-08-02)
-- só na RSSSF (não achado no ogol): São José-RS 3-3 Avenida (1987-07-11)
-- só na RSSSF (não achado no ogol): Avenida 1-1 São José-RS (1987-07-18)
-- só na RSSSF (não achado no ogol): Glória 1-0 Pradense (1987-07-12)
-- só na RSSSF (não achado no ogol): Pradense 1-1 Glória (1987-07-19)
-- só na RSSSF (não achado no ogol): Avenida 1-0 Glória (1987-07-26)
-- só na RSSSF (não achado no ogol): Glória 2-1 Avenida (None)
-- só na RSSSF (não achado no ogol): Três Passos 1-3 Elite (1987-07-12)
-- só na RSSSF (não achado no ogol): Elite 2-0 Três Passos (1987-07-18)
-- só na RSSSF (não achado no ogol): Elite 1-0 Ypiranga-RS (1987-07-26)
-- só na RSSSF (não achado no ogol): Ypiranga-RS 1-1 Elite (1987-08-02)
-- só na RSSSF (não achado no ogol): Elite 1-1 Glória (1987-08-09)
-- só na RSSSF (não achado no ogol): Glória 0-1 Rio-Grandense (1987-08-16)
-- só na RSSSF (não achado no ogol): Rio-Grandense 0-0 Elite (1987-08-23)
-- só na RSSSF (não achado no ogol): Elite 2-1 Veranense (1987-09-16)
-- só na RSSSF (não achado no ogol): Tabajara Guaíba 0-0 Rio-Grandense (1987-09-17)
-- só na RSSSF (não achado no ogol): Rio-Grandense 0-0 Elite (1987-09-20)
-- só na RSSSF (não achado no ogol): Veranense 2-1 Tabajara Guaíba (1987-09-20)
-- só na RSSSF (não achado no ogol): Tabajara Guaíba 1-1 Elite (1987-09-23)
-- só na RSSSF (não achado no ogol): Veranense 0-2 Rio-Grandense (1987-09-23)
-- só na RSSSF (não achado no ogol): Elite 1-1 Tabajara Guaíba (1987-09-27)
-- só na RSSSF (não achado no ogol): Rio-Grandense 2-1 Veranense (1987-09-27)
-- só na RSSSF (não achado no ogol): Veranense 2-2 Elite (1987-09-30)
-- só na RSSSF (não achado no ogol): Rio-Grandense 3-3 Tabajara Guaíba (1987-10-01)
-- só na RSSSF (não achado no ogol): Elite 3-0 Rio-Grandense (1987-10-04)
-- só na RSSSF (não achado no ogol): Tabajara Guaíba None-None Veranense (1987-10-04)
-- só na RSSSF (não achado no ogol): Dínamo 0-0 Aimoré (1987-09-13)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 1-2 Guarany-RS (1987-09-13)
-- só na RSSSF (não achado no ogol): Igrejinha 0-0 14 de Julho (1987-09-16)
-- só na RSSSF (não achado no ogol): Elite 2-0 Rio-Grandense (1987-10-21)
-- só na RSSSF (não achado no ogol): Aimoré 1-0 Guarany de Bagé (1987-09-19)
-- só na RSSSF (não achado no ogol): 14 de Julho 0-1 Dínamo (1987-09-20)
-- só na RSSSF (não achado no ogol): Rio-Grandense 0-2 Igrejinha (1987-10-28)
-- só na RSSSF (não achado no ogol): Guarany-RS 1-1 Elite (1987-10-28)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 2-0 14 de Julho (1987-09-26)
-- só na RSSSF (não achado no ogol): Guarany-RS 0-0 Igrejinha (1987-09-27)
-- só na RSSSF (não achado no ogol): Elite 1-1 Aimoré (1987-11-17)
-- só na RSSSF (não achado no ogol): Dínamo 2-0 Rio-Grandense (1987-11-18)
-- só na RSSSF (não achado no ogol): Aimoré 0-0 Guarany-RS (1987-10-04)
-- só na RSSSF (não achado no ogol): Igrejinha 0-0 Dínamo (1987-10-04)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 0-0 Elite (1987-11-11)
-- só na RSSSF (não achado no ogol): Rio-Grandense 1-0 14 de Julho (1987-11-11)
-- só na RSSSF (não achado no ogol): Igrejinha 1-1 Elite (1987-10-10)
-- só na RSSSF (não achado no ogol): Rio-Grandense 1-2 Guarany-RS (1987-10-10)
-- só na RSSSF (não achado no ogol): 14 de Julho 0-1 Aimoré (1987-10-11)
-- só na RSSSF (não achado no ogol): Dínamo 1-0 Guarany de Bagé (1987-10-11)
-- só na RSSSF (não achado no ogol): Guarany-RS 1-0 Dínamo (1987-10-14)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 3-1 Rio-Grandense (1987-10-14)
-- só na RSSSF (não achado no ogol): Elite 0-0 14 de Julho (1987-10-14)
-- só na RSSSF (não achado no ogol): Aimoré 1-0 Igrejinha (1987-10-15)
-- só na RSSSF (não achado no ogol): 14 de Julho 0-1 Guarany-RS (1987-10-18)
-- só na RSSSF (não achado no ogol): Igrejinha 1-1 Guarany de Bagé (1987-10-18)
-- só na RSSSF (não achado no ogol): Dínamo 1-1 Elite (1987-10-18)
-- só na RSSSF (não achado no ogol): Rio-Grandense 0-0 Aimoré (1987-10-18)
-- só na RSSSF (não achado no ogol): Aimoré 0-0 Dínamo (1987-10-25)
-- só na RSSSF (não achado no ogol): Guarany-RS 1-1 Guarany de Bagé (1987-10-25)
-- só na RSSSF (não achado no ogol): Rio-Grandense 0-1 Elite (1987-10-25)
-- só na RSSSF (não achado no ogol): 14 de Julho 1-1 Igrejinha (1987-10-25)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 1-1 Aimoré (1987-11-01)
-- só na RSSSF (não achado no ogol): Dínamo 1-3 14 de Julho (1987-11-01)
-- só na RSSSF (não achado no ogol): Igrejinha 0-1 Rio-Grandense (1987-11-01)
-- só na RSSSF (não achado no ogol): Elite 3-0 Guarany-RS (1987-11-01)
-- só na RSSSF (não achado no ogol): Aimoré 1-1 Elite (1987-11-06)
-- só na RSSSF (não achado no ogol): Igrejinha 1-1 Guarany-RS (1987-11-07)
-- só na RSSSF (não achado no ogol): 14 de Julho 1-0 Guarany de Bagé (1987-11-08)
-- só na RSSSF (não achado no ogol): Rio-Grandense 1-1 Dínamo (1987-11-08)
-- só na RSSSF (não achado no ogol): Guarany-RS 0-0 Aimoré (1987-11-15)
-- só na RSSSF (não achado no ogol): Dínamo 1-0 Igrejinha (1987-11-15)
-- só na RSSSF (não achado no ogol): Elite 1-2 Guarany de Bagé (1987-11-15)
-- só na RSSSF (não achado no ogol): 14 de Julho 3-0 Rio-Grandense (1987-11-15)
-- só na RSSSF (não achado no ogol): Aimoré 1-0 14 de Julho (1987-11-22)
-- só na RSSSF (não achado no ogol): Guarany de Bagé 0-1 Dínamo (1987-11-22)
-- só na RSSSF (não achado no ogol): Elite 3-0 Igrejinha (1987-11-22)
-- só na RSSSF (não achado no ogol): Guarany-RS 2-0 Rio-Grandense (1987-11-22)
-- só na RSSSF (não achado no ogol): Igrejinha 0-2 Aimoré (1987-11-25)
-- só na RSSSF (não achado no ogol): Dínamo 0-0 Guarany-RS (1987-11-25)
-- só na RSSSF (não achado no ogol): Rio-Grandense 0-0 Guarany de Bagé (1987-11-25)
-- só na RSSSF (não achado no ogol): 14 de Julho 3-0 Elite (1987-11-25)
-- só na RSSSF (não achado no ogol): Guarany-RS 1-0 14 de Julho (1987-11-29)
-- só na RSSSF (não achado no ogol): Guarany de Bagé None-None Igrejinha (1987-11-29)
-- só na RSSSF (não achado no ogol): Elite 0-1 Dínamo (1987-11-29)
-- só na RSSSF (não achado no ogol): Aimoré 0-0 Rio-Grandense (1987-11-29)
-- só na RSSSF (não achado no ogol): Aimoré 1-2 Guarany-RS (1987-12-04)
-- só na RSSSF (não achado no ogol): Guarany-RS 2-1 Aimoré (1987-12-07)
-- vencedor da final pelos jogos (Elite) diferente do campeão oficial (Grêmio); fica o oficial
 
 ### 1988
 
@@ -2542,16 +1604,16 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1989
 
-- tabela publicada x jogos — Primeira fase / -: Internacional tabela [7, 3, 1, 3, 0, 9] jogos [27, 14, 8, 5, 41, 19] — a tabela conta 7 jogos e as fontes trazem 27
+- tabela publicada x jogos — Primeira fase / -: Internacional tabela [7, 3, 1, 3, 0, 9] jogos [26, 14, 7, 5, 40, 18] — a tabela conta 7 jogos e as fontes trazem 26
 - tabela publicada x jogos — Primeira fase / -: Caxias tabela [7, 4, 3, 0, 0, 9] jogos [29, 12, 8, 9, 35, 31] — a tabela conta 7 jogos e as fontes trazem 29
 - tabela publicada x jogos — Primeira fase / -: Santa Cruz-RS tabela [7, 1, 3, 3, 1, 4] jogos [27, 8, 11, 8, 23, 33] — a tabela conta 7 jogos e as fontes trazem 27
 - tabela publicada x jogos — Primeira fase / -: Inter de Santa Maria tabela [7, 1, 4, 2, 0, 6] jogos [27, 6, 8, 13, 22, 33] — a tabela conta 7 jogos e as fontes trazem 27
 - tabela publicada x jogos — Primeira fase / -: São Paulo-RS tabela [7, 1, 5, 1, 0, 5] jogos [27, 4, 8, 15, 13, 38] — a tabela conta 7 jogos e as fontes trazem 27
 - tabela publicada x jogos — Primeira fase / -: Lajeadense tabela [7, 5, 0, 2, 5, 15] jogos [27, 5, 9, 13, 24, 39] — a tabela conta 7 jogos e as fontes trazem 27
 - tabela publicada x jogos — Primeira fase / -: Grêmio tabela [13, 7, 4, 2, 0, 1] jogos [26, 14, 9, 3, 45, 20] — a tabela conta 13 jogos e as fontes trazem 26
-- tabela publicada x jogos — Primeira fase / -: Esportivo-RS tabela [12, 7, 3, 2, 0, 2] jogos [28, 10, 11, 7, 27, 18] — a tabela conta 12 jogos e as fontes trazem 28
+- tabela publicada x jogos — Primeira fase / -: Esportivo-RS tabela [12, 7, 3, 2, 0, 2] jogos [27, 10, 10, 7, 26, 17] — a tabela conta 12 jogos e as fontes trazem 27
 - tabela publicada x jogos — Primeira fase / -: Novo Hamburgo tabela [7, 3, 3, 1, 0, 10] jogos [27, 7, 10, 10, 26, 26] — a tabela conta 7 jogos e as fontes trazem 27
-- tabela publicada x jogos — Quadrangular First Stage Standings / -: Internacional tabela [3, 2, 0, 1, 0, 5] jogos [27, 14, 8, 5, 41, 19] — a tabela conta 3 jogos e as fontes trazem 27
+- tabela publicada x jogos — Quadrangular First Stage Standings / -: Internacional tabela [3, 2, 0, 1, 0, 5] jogos [26, 14, 7, 5, 40, 18] — a tabela conta 3 jogos e as fontes trazem 26
 - tabela publicada x jogos — Quadrangular First Stage Standings / -: Passo Fundo tabela [3, 1, 2, 0, 0, 3] jogos [26, 7, 10, 9, 29, 33] — a tabela conta 3 jogos e as fontes trazem 26
 - tabela publicada x jogos — Quadrangular First Stage Standings / -: Glória tabela [3, 1, 1, 1, 1, 2] jogos [26, 7, 13, 6, 27, 26] — a tabela conta 3 jogos e as fontes trazem 26
 - tabela publicada x jogos — Segunda fase / -: Aimoré tabela [6, 3, 1, 2, 0, 6] jogos [30, 7, 14, 9, 15, 23] — a tabela conta 6 jogos e as fontes trazem 30
@@ -2565,7 +1627,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — QUADRANGULAR SECOND STAGE STANDINGS / -: Aimoré tabela [3, 2, 0, 1, 0, 3] jogos [30, 7, 14, 9, 15, 23] — a tabela conta 3 jogos e as fontes trazem 30
 - tabela publicada x jogos — Fase final / -: Caxias tabela [13, 8, 5, 0, 0, 17] jogos [29, 12, 8, 9, 35, 31] — a tabela conta 13 jogos e as fontes trazem 29
 - tabela publicada x jogos — Fase final / -: Inter de Santa Maria tabela [13, 6, 4, 3, 0, 19] jogos [27, 6, 8, 13, 22, 33] — a tabela conta 13 jogos e as fontes trazem 27
-- tabela publicada x jogos — Fase final / -: Esportivo-RS tabela [20, 13, 4, 3, 2, 4] jogos [28, 10, 11, 7, 27, 18] — a tabela conta 20 jogos e as fontes trazem 28
+- tabela publicada x jogos — Fase final / -: Esportivo-RS tabela [20, 13, 4, 3, 2, 4] jogos [27, 10, 10, 7, 26, 17] — a tabela conta 20 jogos e as fontes trazem 27
 - tabela publicada x jogos — Torneio de rebaixamento / -: Novo Hamburgo tabela [22, 14, 4, 4, 4, 1] jogos [27, 7, 10, 10, 26, 26] — a tabela conta 22 jogos e as fontes trazem 27
 - tabela publicada x jogos — Torneio de rebaixamento / -: Santa Cruz-RS tabela [21, 14, 4, 3, 4, 2] jogos [27, 8, 11, 8, 23, 33] — a tabela conta 21 jogos e as fontes trazem 27
 - tabela publicada x jogos — Torneio de rebaixamento / -: Aimoré tabela [20, 14, 3, 3, 5, 3] jogos [30, 7, 14, 9, 15, 23] — a tabela conta 20 jogos e as fontes trazem 30
@@ -2631,7 +1693,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Novo Hamburgo 0-0 Lajeadense (1989-08-13)
 - só na RSSSF (não achado no ogol): Lajeadense 3-0 Aimoré (1989-08-06)
 - só na RSSSF (não achado no ogol): Aimoré 1-1 Santa Cruz-RS (1989-08-13)
+- 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 - vencedor da final pelos jogos (Juventude) diferente do campeão oficial (Grêmio); fica o oficial
+- vice pela Wikipédia: Internacional (Futebol Nacional (Internacional) e Wikipédia (Internacional-RS); o 2º da tabela é o Juventude)
 
 ### 1990
 
@@ -2671,7 +1735,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Aimoré 1-1 Ypiranga-RS (None)
 - só na RSSSF (não achado no ogol): Pelotas 2-0 Guarany-RS (None)
 - só na RSSSF (não achado no ogol): Caxias 1-1 Juventude (None)
-- vice pela Wikipédia (sem final de dois clubes): Caxias
 
 ### 1991
 
@@ -2705,10 +1768,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — CLASSIFICAÇÂO PRIMEIRA FASE / -: Santa Cruz-RS tabela [21, 9, 5, 7, 24, 20] jogos [28, 9, 7, 12, 27, 31] — a tabela conta 21 jogos e as fontes trazem 28
 - tabela publicada x jogos — CLASSIFICAÇÂO PRIMEIRA FASE / -: Guarany-RS tabela [21, 8, 5, 8, 25, 26] jogos [22, 8, 6, 8, 26, 27] — a tabela conta 21 jogos e as fontes trazem 22
 - tabela publicada x jogos — CLASSIFICAÇÂO PRIMEIRA FASE / -: Grêmio Santanense tabela [21, 8, 5, 8, 23, 22] jogos [21, 8, 5, 8, 23, 23] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — CLASSIFICAÇÂO PRIMEIRA FASE / -: Passo Fundo tabela [21, 7, 7, 7, 26, 30] jogos [22, 8, 7, 7, 29, 32] — a tabela conta 21 jogos e as fontes trazem 22
 - tabela publicada x jogos — Segunda fase / -: Ypiranga-RS tabela [6, 3, 1, 2, 6, 6] jogos [6, 3, 2, 1, 5, 4] — placar diverge entre RSSSF e ogol em Lajeadense x Ypiranga-RS (0-0 x 1-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Segunda fase / -: Lajeadense tabela [6, 3, 1, 2, 5, 3] jogos [41, 16, 12, 13, 47, 39] — a tabela conta 6 jogos e as fontes trazem 41
-- tabela publicada x jogos — Segunda fase / -: Passo Fundo tabela [6, 0, 3, 3, 5, 8] jogos [28, 8, 10, 10, 33, 39] — a tabela conta 6 jogos e as fontes trazem 28
+- tabela publicada x jogos — Segunda fase / -: Passo Fundo tabela [6, 0, 3, 3, 5, 8] jogos [27, 7, 10, 10, 30, 37] — a tabela conta 6 jogos e as fontes trazem 27
 - tabela publicada x jogos — Fase final / -: Inter de Santa Maria tabela [14, 1, 9, 4, 3, 8] jogos [14, 1, 8, 5, 3, 10] — placar diverge entre RSSSF e ogol em Inter de Santa Maria x Guarany-RS (0-2 x 0-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Fase final / -: Guarany-RS tabela [14, 1, 7, 6, 6, 14] jogos [14, 2, 7, 5, 7, 12] — placar diverge entre RSSSF e ogol em Grêmio Santanense x Guarany-RS (0-0 x 2-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Fase final / -: Grêmio Santanense tabela [14, 3, 2, 9, 13, 21] jogos [14, 2, 3, 9, 11, 20] — placar diverge entre RSSSF e ogol em Grêmio Santanense x Guarany-RS (0-0 x 2-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
@@ -2722,7 +1784,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Grêmio x Grêmio Santanense, ogol 1993-06-11); fica a do ogol
 - adversário diferente no ogol — RSSSF Guarany-RS 1-1 Lajeadense, ogol GA Guarany 1-1 Lajeadense (1993-03-03); fica a RSSSF
 - adversário diferente no ogol — RSSSF Santa Cruz-RS 2-2 Brasil de Pelotas, ogol São Luiz 2-2 Brasil de Pelotas (1993-03-28); fica a RSSSF
-- só na RSSSF (não achado no ogol): Passo Fundo 3-2 Ypiranga-RS (1993-04-04)
 
 ### 1994
 
@@ -2791,20 +1852,18 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em SEGUNDO TURNO: Internacional 0-1 Juventude (1994-12-16)
 - só na RSSSF (não achado no ogol): BRASfL/FAR 0-0 Pelotas (None)
 - campeão pela lista oficial, Internacional; o 1º pela soma dos jogos da última fase é Juventude (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): Juventude
 
 ### 1995
 
-- tabela publicada x jogos — Primeira fase / -: Juventude tabela [26, 10, 15, 1, 46, 24] jogos [34, 14, 15, 5, 55, 33] — a tabela conta 26 jogos e as fontes trazem 34
-- tabela publicada x jogos — Primeira fase / -: Grêmio tabela [26, 11, 9, 6, 52, 27] jogos [36, 19, 11, 6, 78, 36] — a tabela conta 26 jogos e as fontes trazem 36
-- tabela publicada x jogos — Primeira fase / -: Internacional tabela [26, 12, 6, 8, 36, 28] jogos [36, 17, 8, 11, 55, 35] — a tabela conta 26 jogos e as fontes trazem 36
-- tabela publicada x jogos — Primeira fase / -: Ypiranga-RS tabela [26, 10, 10, 6, 43, 30] jogos [31, 13, 10, 8, 49, 36] — a tabela conta 26 jogos e as fontes trazem 31
-- tabela publicada x jogos — Primeira fase / -: Brasil de Farroupilha tabela [26, 9, 10, 7, 38, 39] jogos [33, 10, 13, 10, 40, 42] — a tabela conta 26 jogos e as fontes trazem 33
-- tabela publicada x jogos — Primeira fase / -: São Luiz tabela [26, 8, 11, 7, 27, 25] jogos [35, 10, 13, 12, 35, 42] — a tabela conta 26 jogos e as fontes trazem 35
+- tabela publicada x jogos — Primeira fase / -: Juventude tabela [26, 10, 15, 1, 46, 24] jogos [26, 10, 14, 2, 44, 25] — placar diverge entre RSSSF e ogol em Ypiranga-RS x Juventude (1-1 x 2-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Primeira fase / -: Grêmio tabela [26, 11, 9, 6, 52, 27] jogos [26, 13, 8, 5, 59, 27] — placar diverge entre RSSSF e ogol em Brasil de Farroupilha x Grêmio (2-2 x 0-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Primeira fase / -: Internacional tabela [26, 12, 6, 8, 36, 28] jogos [26, 12, 6, 8, 35, 27] — placar diverge entre RSSSF e ogol em São Luiz x Internacional (0-2 x 1-5) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Primeira fase / -: Ypiranga-RS tabela [26, 10, 10, 6, 43, 30] jogos [25, 10, 9, 6, 42, 29] — a tabela conta 26 jogos e as fontes trazem 25
+- tabela publicada x jogos — Primeira fase / -: Brasil de Farroupilha tabela [26, 9, 10, 7, 38, 39] jogos [27, 9, 11, 7, 38, 39] — a tabela conta 26 jogos e as fontes trazem 27
 - tabela publicada x jogos — Primeira fase / -: Glória tabela [26, 8, 10, 8, 33, 30] jogos [25, 8, 10, 7, 34, 30] — a tabela conta 26 jogos e as fontes trazem 25
 - tabela publicada x jogos — Primeira fase / -: Caxias tabela [26, 8, 9, 9, 35, 27] jogos [25, 8, 8, 9, 34, 26] — a tabela conta 26 jogos e as fontes trazem 25
-- tabela publicada x jogos — Primeira fase / -: Guarany-RS tabela [26, 8, 8, 10, 35, 37] jogos [23, 6, 8, 9, 19, 21] — a tabela conta 26 jogos e as fontes trazem 23
-- tabela publicada x jogos — Primeira fase / -: Veranópolis tabela [26, 6, 12, 8, 25, 27] jogos [26, 5, 14, 7, 21, 25] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Primeira fase / -: Guarany-RS tabela [26, 8, 8, 10, 35, 37] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
+- tabela publicada x jogos — Primeira fase / -: Veranópolis tabela [26, 6, 12, 8, 25, 27] jogos [25, 4, 14, 7, 20, 25] — a tabela conta 26 jogos e as fontes trazem 25
 - tabela publicada x jogos — Primeira fase / -: Grêmio Santanense tabela [26, 6, 12, 8, 23, 38] jogos [25, 6, 11, 8, 20, 41] — a tabela conta 26 jogos e as fontes trazem 25
 - tabela publicada x jogos — Primeira fase / -: Pelotas tabela [26, 5, 12, 9, 28, 43] jogos [25, 4, 13, 8, 28, 42] — a tabela conta 26 jogos e as fontes trazem 25
 - tabela publicada x jogos — Primeira fase / -: Brasil de Pelotas tabela [26, 4, 12, 10, 27, 38] jogos [22, 4, 8, 10, 22, 33] — a tabela conta 26 jogos e as fontes trazem 22
@@ -2820,10 +1879,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / GRUPO B: GA Guarany tabela [4, 1, 2, 1, 5, 6] jogos [8, 3, 2, 3, 11, 11] — a tabela conta 4 jogos e as fontes trazem 8
 - tabela publicada x jogos — Primeira fase / GRUPO B: Passo Fundo tabela [4, 0, 3, 1, 3, 7] jogos [8, 1, 4, 3, 8, 15] — a tabela conta 4 jogos e as fontes trazem 8
 - tabela publicada x jogos — Fase final / -: Grêmio tabela [36, 17, 12, 7, 73, 36] jogos [36, 19, 11, 6, 78, 36] — placar diverge entre RSSSF e ogol em Brasil de Farroupilha x Grêmio (2-2 x 0-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Fase final / -: Internacional tabela [36, 17, 8, 11, 56, 36] jogos [36, 17, 8, 11, 55, 35] — placar diverge entre RSSSF e ogol em São Luiz x Internacional (0-2 x 1-5) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Fase final / -: Internacional tabela [36, 17, 8, 11, 56, 36] jogos [35, 17, 8, 10, 55, 34] — a tabela conta 36 jogos e as fontes trazem 35
 - tabela publicada x jogos — Fase final / -: Juventude tabela [34, 14, 16, 4, 57, 34] jogos [34, 14, 15, 5, 55, 33] — placar diverge entre RSSSF e ogol em Ypiranga-RS x Juventude (1-1 x 2-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Fase final / -: São Luiz tabela [34, 10, 13, 11, 35, 41] jogos [35, 10, 13, 12, 35, 42] — a tabela conta 34 jogos e as fontes trazem 35
-- tabela publicada x jogos — Fase final / -: Ypiranga-RS tabela [32, 13, 11, 8, 50, 37] jogos [31, 13, 10, 8, 49, 36] — a tabela conta 32 jogos e as fontes trazem 31
+- tabela publicada x jogos — Fase final / -: Ypiranga-RS tabela [32, 13, 11, 8, 50, 37] jogos [30, 12, 10, 8, 48, 36] — a tabela conta 32 jogos e as fontes trazem 30
 - tabela publicada x jogos — Fase final / -: Glória tabela [26, 8, 10, 8, 33, 30] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — Fase final / -: Caxias tabela [26, 8, 9, 9, 35, 27] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — Fase final / -: Guarani V. Aires tabela [26, 8, 8, 10, 35, 37] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
@@ -2928,7 +1986,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Santa Cruz-RS 3-2 Grêmio Santanense (1995-04-02)
 - só na RSSSF (não achado no ogol): Santa Cruz-RS 2-1 Brasil de Farroupilha (1995-04-05)
 - só na RSSSF (não achado no ogol): Grêmio 0-0 Pelotas (1995-06-05)
-- só na RSSSF (não achado no ogol): Veranópolis 1-0 São Luiz (1995-04-12)
 - só na RSSSF (não achado no ogol): Grêmio 3-0 Guarani V. Aires (1995-04-12)
 - só na RSSSF (não achado no ogol): Juventude 4-0 Glória (1995-05-09)
 - só na RSSSF (não achado no ogol): Santa Cruz-RS 2-2 Pelotas (1995-04-12)
@@ -3148,6 +2205,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Ypiranga-RS 1-0 Internacional (1995-07-19)
 - só na RSSSF (não achado no ogol): Grêmio 3-3 São Luiz (1995-07-19)
 - só na RSSSF (não achado no ogol): São Luiz 1-5 Internacional (1995-07-22)
+- 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 
 ### 1996
 
@@ -3176,13 +2234,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): PALMEIRENSE
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): PASSO FUNDO
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): RIO GRANDE
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): SÃO PAULO
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): TAQUARIENSE
 - AIMORÉ — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Aimoré)
 - PALMEIRENSE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Palmeirense)
 - PASSO FUNDO — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Passo Fundo)
 - RIO GRANDE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
-- SÃO PAULO — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Paulo-RS)
 - TAQUARIENSE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Taquariense)
 - só na RSSSF (não achado no ogol): Taquariense 1-1 Aimoré (None)
 - só na RSSSF (não achado no ogol): 14 de Julho 1-2 Brasil de Pelotas (None)
@@ -3379,7 +2435,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - placar diferente no ogol — Internacional x Juventude (2004-03-14): RSSSF 0-0, ogol 1-1; fica o da RSSSF
 - vencedor da final pelos jogos (Canoas) diferente do campeão oficial (Internacional); fica o oficial
-- vice pela Wikipédia (sem final de dois clubes): Canoas
 
 ### 2005
 
@@ -3411,7 +2466,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / Grupo 2: Caxias tabela [7, 3, 2, 2, 15, 10] jogos [7, 3, 2, 2, 16, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / Grupo 2: São Luiz tabela [7, 1, 1, 5, 10, 17] jogos [7, 1, 1, 5, 5, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar corrigido pelo ogol — Internacional x Avenida (2009-04-02): RSSSF 4-0, ogol 3-0; fica o do ogol, que fecha com a tabela publicada
-- vice pela Wikipédia (sem final de dois clubes): Grêmio
 
 ### 2010
 
@@ -3457,7 +2511,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em 2º Turno - Semifinal: Juventude 1-1 Grêmio (2013-04-27)
 - jogo só no ogol, incluído em 2º Turno - Quartas de final: Internacional 0-0 Juventude (2013-05-05)
 - campeão pela lista oficial, Internacional; o 1º pela soma dos jogos da última fase é Juventude (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia (sem final de dois clubes): Juventude
 
 ### 2014
 
@@ -3518,11 +2571,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - sem página da RSSSF (a lista de campeões ainda não tem o link): os jogos vêm do ogol
 - vencedor da final pelos jogos (Ypiranga-RS) diferente do campeão oficial (Internacional); fica o oficial
-- vice pela Wikipédia (sem final de dois clubes): Grêmio
+- vice pela Wikipédia: Grêmio (Futebol Nacional (Grêmio) e Wikipédia (Grêmio); o 2º da tabela é o Ypiranga-RS)
 
 ### 2026
 
 - sem página da RSSSF: os jogos vêm do ogol
+- vice pela Wikipédia: Internacional (Futebol Nacional (Internacional) e Wikipédia (Internacional-RS); o 2º da tabela é o São Luiz)
 
 ## Identidade dos clubes
 

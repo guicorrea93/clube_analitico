@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 18, de 2009 a 2026.
-- **Jogos:** 6032; **gols:** 14542; **gols com autor:** 11227 (77%); **cartões:** 0.
+- **Jogos:** 6032; **gols:** 14536; **gols com autor:** 11227 (77%); **cartões:** 0.
 - **Clubes:** 333; **artilheiros:** 18 temporadas com artilheiro (23 linhas, com empates).
 - **Classificação final:** 18 temporadas; **rodada a rodada:** 0 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1541 linhas.
@@ -20,8 +20,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 431 tabelas fecham com os jogos e 4 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 2009, 2010, 2024.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 429 tabelas fecham com os jogos e 6 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 2009, 2010, 2020, 2024.
 - Temporadas sem tabela para conferir: 2021, 2023, 2026.
 - Temporadas com menos jogos do que o ogol: nenhuma.
 

@@ -2,17 +2,17 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1918,0,,0,0,0,0,"campeão ? (RSSSF: -; Wikipédia: Brasil de Pelotas ,  Cruzeiro-RS  e 14 de Julho)"
 1919,1,1,0,0,6,0,campeão Brasil de Pelotas (RSSSF: Grêmio Esportivo Brasil; Wikipédia: Brasil de Pelotas)
 1920,3,3,0,0,5,0,campeão Guarany de Bagé (RSSSF: Guarany Futebol Clube; Wikipédia: Guarany de Bagé)
-1921,7,6,1,0,18,8,campeão Grêmio (RSSSF: Grêmio Foot-ball Porto Alegrense; Wikipédia: Grêmio)
+1921,6,6,1,0,13,8,campeão Grêmio (RSSSF: Grêmio Foot-ball Porto Alegrense; Wikipédia: Grêmio)
 1922,8,8,0,0,25,3,campeão Grêmio (RSSSF: Grêmio Foot-ball Porto Alegrense; Wikipédia: Grêmio)
 1925,9,,0,0,32,0,campeão Bagé (RSSSF: Grêmio Esportivo Bagé; Wikipédia: Bagé)
-1926,18,,0,0,107,0,campeão Grêmio (RSSSF: Grêmio Foot-ball Porto Alegrense; Wikipédia: Grêmio)
+1926,18,,0,0,104,0,campeão Grêmio (RSSSF: Grêmio Foot-ball Porto Alegrense; Wikipédia: Grêmio)
 1927,15,,0,0,66,0,campeão Internacional (RSSSF: Sport Club Internacional; Wikipédia: Internacional-RS)
-1928,15,,0,0,69,3,campeão Americano-RS (RSSSF: Sport Club Americano; Wikipédia: Americano-RS)
+1928,15,,0,0,66,3,campeão Americano-RS (RSSSF: Sport Club Americano; Wikipédia: Americano-RS)
 1929,4,,0,0,11,0,campeão Cruzeiro-RS (RSSSF: Esporte Clube Cruzeiro; Wikipédia: Cruzeiro-RS)
 1930,4,,0,0,20,0,campeão Pelotas (RSSSF: Esporte Clube Pelotas; Wikipédia: Pelotas)
 1931,12,,0,0,51,0,campeão Grêmio (RSSSF: Grêmio Foot-ball Porto Alegrense; Wikipédia: Grêmio)
 1932,5,,0,0,31,0,campeão Grêmio (RSSSF: Grêmio Foot-ball Porto Alegrense; Wikipédia: Grêmio)
-1933,9,,0,0,54,0,campeão SÃO PAULO-RS (RSSSF: Sport Club São Paulo; Wikipédia: São Paulo-RS)
+1933,9,,0,0,54,0,campeão São Paulo-RS (RSSSF: Sport Club São Paulo; Wikipédia: São Paulo-RS)
 1934,12,,0,0,38,0,campeão Internacional (RSSSF: Sport Club Internacional; Wikipédia: Internacional-RS)
 1935,19,,0,0,111,0,campeão Farroupilha (RSSSF: Grêmio Atlético Farroupilha; Wikipédia: Farroupilha)
 1936,8,,0,0,50,0,campeão Rio Grande (RSSSF: Sport Club Rio Grande; Wikipédia: Rio Grande)
@@ -29,7 +29,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1947,11,,0,0,51,0,campeão Internacional (RSSSF: Sport Club Internacional; Wikipédia: Internacional-RS)
 1948,8,,0,0,40,40,campeão Internacional (RSSSF: Sport Club Internacional; Wikipédia: Internacional-RS)
 1949,8,,0,0,34,0,campeão Grêmio (RSSSF: Grêmio Foot-ball Porto Alegrense; Wikipédia: Grêmio)
-1950,18,,0,1,70,0,campeão Internacional (RSSSF: Sport Club Internacional; Wikipédia: Internacional-RS); divergências explicadas no relatório
+1950,18,,1,0,70,0,campeão Internacional (RSSSF: Sport Club Internacional; Wikipédia: Internacional-RS)
 1951,6,,0,0,22,0,campeão Internacional (RSSSF: Sport Club Internacional; Wikipédia: Internacional-RS)
 1952,12,,0,0,41,0,campeão Internacional (RSSSF: Sport Club Internacional; Wikipédia: Internacional-RS)
 1953,9,,0,0,41,0,campeão Internacional (RSSSF: Sport Club Internacional; Wikipédia: Internacional-RS)
@@ -48,7 +48,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1966,131,,0,1,307,0,campeão Grêmio (RSSSF: Grêmio Foot-ball Porto Alegrense; Wikipédia: Grêmio); divergências explicadas no relatório
 1967,132,,0,1,309,0,campeão Grêmio (RSSSF: Grêmio Foot-ball Porto Alegrense; Wikipédia: Grêmio); divergências explicadas no relatório
 1968,175,,0,3,449,0,campeão Grêmio (RSSSF: Grêmio Foot-ball Porto Alegrense; Wikipédia: Grêmio); divergências explicadas no relatório
-1969,199,,1,3,489,0,campeão Internacional (RSSSF: Sport Club Internacional; Wikipédia: Internacional-RS); divergências explicadas no relatório
+1969,199,,2,2,486,0,campeão Internacional (RSSSF: Sport Club Internacional; Wikipédia: Internacional-RS); divergências explicadas no relatório
 1970,190,,0,5,394,0,campeão Internacional (RSSSF: Sport Club Internacional; Wikipédia: Internacional-RS); divergências explicadas no relatório
 1971,352,,1,3,818,0,campeão Internacional (RSSSF: Sport Club Internacional; Wikipédia: Internacional-RS); divergências explicadas no relatório
 1972,200,,3,2,382,0,campeão Internacional (RSSSF: Sport Club Internacional; Wikipédia: Internacional-RS); divergências explicadas no relatório
@@ -65,16 +65,16 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1983,193,193,0,2,322,0,campeão Internacional (RSSSF: Sport Club Internacional; Wikipédia: Internacional-RS); divergências explicadas no relatório
 1984,344,344,2,2,601,0,campeão Internacional (RSSSF: Sport Club Internacional; Wikipédia: Internacional-RS); divergências explicadas no relatório
 1985,182,182,2,0,364,0,campeão Grêmio (RSSSF: Grêmio Foot-ball Porto Alegrense; Wikipédia: Grêmio)
-1986,487,194,11,6,983,0,campeão Grêmio (RSSSF: Grêmio Foot-ball Porto Alegrense; Wikipédia: Grêmio); divergências explicadas no relatório
-1987,696,237,17,16,1381,0,campeão Grêmio (RSSSF: Grêmio Foot-ball Porto Alegrense; Wikipédia: Grêmio); divergências explicadas no relatório
+1986,194,194,2,2,425,0,campeão Grêmio (RSSSF: Grêmio Foot-ball Porto Alegrense; Wikipédia: Grêmio); divergências explicadas no relatório
+1987,237,237,1,6,457,0,campeão Grêmio (RSSSF: Grêmio Foot-ball Porto Alegrense; Wikipédia: Grêmio); divergências explicadas no relatório
 1988,184,127,3,5,349,5,campeão Grêmio (RSSSF: Grêmio Foot-ball Porto Alegrense; Wikipédia: Grêmio); divergências explicadas no relatório
-1989,190,133,0,18,394,0,campeão Grêmio (RSSSF: Grêmio Foot-ball Porto Alegrense; Wikipédia: Grêmio); divergências explicadas no relatório
+1989,189,133,0,18,392,0,campeão Grêmio (RSSSF: Grêmio Foot-ball Porto Alegrense; Wikipédia: Grêmio); divergências explicadas no relatório
 1990,198,195,0,8,406,0,campeão Grêmio (RSSSF: Grêmio Foot-ball Porto Alegrense; Wikipédia: Grêmio); divergências explicadas no relatório
 1991,218,217,4,0,453,0,campeão Internacional (RSSSF: Sport Club Internacional; Wikipédia: Internacional-RS)
 1992,257,257,2,2,541,0,campeão Internacional (RSSSF: Sport Club Internacional; Wikipédia: Internacional-RS); divergências explicadas no relatório
-1993,336,335,7,6,718,0,campeão Grêmio (RSSSF: Grêmio Foot-ball Porto Alegrense; Wikipédia: Grêmio); divergências explicadas no relatório
+1993,335,335,7,6,713,0,campeão Grêmio (RSSSF: Grêmio Foot-ball Porto Alegrense; Wikipédia: Grêmio); divergências explicadas no relatório
 1994,507,506,0,1,1062,0,campeão Internacional (RSSSF: Sport Club Internacional; Wikipédia: Internacional-RS); divergências explicadas no relatório
-1995,321,30,1,6,771,0,campeão Grêmio (RSSSF: Grêmio Foot-ball Porto Alegrense; Wikipédia: Grêmio); divergências explicadas no relatório
+1995,319,30,1,6,769,0,campeão Grêmio (RSSSF: Grêmio Foot-ball Porto Alegrense; Wikipédia: Grêmio); divergências explicadas no relatório
 1996,217,117,4,10,542,0,campeão Grêmio (RSSSF: Grêmio Foot-ball Porto Alegrense; Wikipédia: Grêmio); divergências explicadas no relatório
 1997,275,245,6,4,820,0,campeão Internacional (RSSSF: Sport Club Internacional; Wikipédia: Internacional-RS); divergências explicadas no relatório
 1998,189,189,6,1,487,0,campeão Juventude (RSSSF: Esporte Clube Juventude; Wikipédia: Juventude); divergências explicadas no relatório

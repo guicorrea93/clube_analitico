@@ -25,7 +25,7 @@ posição no grupo dela e a campanha toda. A ordem geral da RSSSF, quando existe
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
 | 2009 | RSSSF + ogol | 39 | 158 (158) | 421 | 383 | 19 / 2 | São Raimundo-PA | RSSSF (classificação geral publicada) |
-| 2010 | RSSSF + ogol | 40 | 164 (164) | 436 | 397 | 10 / 1 | Guarany | RSSSF (classificação geral publicada) |
+| 2010 | RSSSF + ogol | 40 | 164 (164) | 433 | 397 | 9 / 2 | Guarany | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 40 | 190 (190) | 493 | 471 | 10 / 0 | Tupi | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 40 | 190 (190) | 483 | 0 | 9 / 0 | Sampaio Corrêa | RSSSF (classificação geral publicada) |
 | 2013 | RSSSF + ogol | 40 | 190 (190) | 475 | 458 | 17 / 0 | Botafogo-PB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
@@ -35,7 +35,7 @@ posição no grupo dela e a campanha toda. A ordem geral da RSSSF, quando existe
 | 2017 | RSSSF + ogol | 68 | 266 (266) | 631 | 617 | 48 / 0 | Operário-PR | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol | 68 | 266 (266) | 677 | 677 | 48 / 0 | Ferroviário-CE | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 68 | 266 (266) | 639 | 619 | 48 / 0 | Brusque | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2020 | RSSSF + ogol | 68 | 518 (518) | 1392 | 1247 | 12 / 0 | Mirassol | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2020 | RSSSF + ogol | 68 | 518 (518) | 1389 | 1247 | 11 / 1 | Mirassol | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 68 | 518 (518) | 1259 | 271 | 0 / 0 | Aparecidense | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2022 | RSSSF + ogol | 64 | 510 (510) | 1154 | 1131 | 39 / 0 | América-RN | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 64 | 510 (510) | 1191 | 1117 | 0 / 0 | Ferroviário-CE | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
@@ -56,7 +56,11 @@ posição no grupo dela e a campanha toda. A ordem geral da RSSSF, quando existe
 
 ### 2010
 
+- tabela publicada x jogos — Primeira fase / Grupo A2: Vilhena tabela [6, 2, 0, 4, 6, 6] jogos [6, 2, 0, 4, 3, 6] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / Grupo A2: Náuas tabela [6, 0, 1, 5, 3, 15] jogos [6, 0, 1, 5, 3, 12] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Metropolitano tabela [8, 3, 3, 2, 11, 8] jogos [8, 3, 2, 3, 11, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Segunda fase / -: Vilhena tabela [6, 2, 0, 4, 6, 6] jogos [6, 2, 0, 4, 3, 6] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Segunda fase / -: Náuas tabela [6, 0, 1, 5, 3, 15] jogos [6, 0, 1, 5, 3, 12] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - 14 datas corrigidas (datas_corrigidas.csv; ex.: São José-RS x Operário-PR 2010-07-18 -> 2010-07-17, Bola n@ Área e transfermarkt (QC-003); ogol e Bola n@ Área contra a RSSSF (QC-006))
 
 ### 2011
@@ -116,6 +120,8 @@ posição no grupo dela e a campanha toda. A ordem geral da RSSSF, quando existe
 ### 2020
 
 - a página da RSSSF parou no meio da 2ª fase (472 dos 518 jogos); o resto vem do ogol
+- tabela publicada x jogos — Primeira fase / Grupo A8: Marcílio Dias tabela [14, 5, 6, 3, 14, 8] jogos [14, 5, 6, 3, 11, 8] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / Grupo A8: São Caetano tabela [14, 1, 3, 10, 5, 35] jogos [14, 1, 3, 10, 5, 32] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - 8 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
 - jogo só no ogol, incluído em Second Phase: Bragantino-PA 1-1 Juventude-MA (2020-12-12)
 - jogo só no ogol, incluído em Second Phase: Itabaiana 2-2 Floresta-CE (2020-12-12)

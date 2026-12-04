@@ -1,268 +1,268 @@
 temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,zona
-1962,Primeira fase,1,Uberaba,1,2,1,1,0,0,4,0,meio
-1962,Primeira fase,1,Pedro Leopoldo FC,2,2,1,1,0,0,3,0,meio
-1962,Primeira fase,1,Democrata-SL,3,2,1,1,0,0,4,2,meio
-1962,Primeira fase,1,Atlético-MG,4,2,1,1,0,0,3,1,meio
-1962,Primeira fase,1,América-MG,5,2,1,1,0,0,2,1,meio
-1962,Primeira fase,1,Cruzeiro,6,2,1,1,0,0,2,1,meio
-1962,Primeira fase,1,Siderúrgica,7,0,1,0,0,1,1,2,meio
-1962,Primeira fase,1,Valeriodoce,8,0,1,0,0,1,1,2,meio
-1962,Primeira fase,1,Bela Vista-MG,9,0,1,0,0,1,2,4,meio
-1962,Primeira fase,1,Renascença,10,0,1,0,0,1,1,3,meio
-1962,Primeira fase,1,Guarani-MG,11,0,1,0,0,1,0,3,meio
-1962,Primeira fase,1,Villa Nova-MG,12,0,1,0,0,1,0,4,rebaixamento
-1962,Primeira fase,2,América-MG,1,4,2,2,0,0,6,1,meio
-1962,Primeira fase,2,Cruzeiro,2,4,2,2,0,0,5,2,meio
-1962,Primeira fase,2,Democrata-SL,3,3,2,1,1,0,6,4,meio
-1962,Primeira fase,2,Atlético-MG,4,3,2,1,1,0,4,2,meio
-1962,Primeira fase,2,Uberaba,5,2,2,1,0,1,4,1,meio
-1962,Primeira fase,2,Valeriodoce,6,2,2,1,0,1,2,2,meio
-1962,Primeira fase,2,Pedro Leopoldo FC,7,2,2,1,0,1,3,4,meio
-1962,Primeira fase,2,Siderúrgica,8,1,2,0,1,1,2,3,meio
-1962,Primeira fase,2,Bela Vista-MG,9,1,2,0,1,1,3,5,meio
-1962,Primeira fase,2,Renascença,10,1,2,0,1,1,3,5,meio
-1962,Primeira fase,2,Guarani-MG,11,1,2,0,1,1,1,4,meio
-1962,Primeira fase,2,Villa Nova-MG,12,0,2,0,0,2,1,7,rebaixamento
-1962,Primeira fase,3,Cruzeiro,1,6,3,3,0,0,6,2,meio
-1962,Primeira fase,3,América-MG,2,5,3,2,1,0,6,1,meio
-1962,Primeira fase,3,Uberaba,3,4,3,2,0,1,7,3,meio
-1962,Primeira fase,3,Atlético-MG,4,4,3,1,2,0,4,2,meio
-1962,Primeira fase,3,Democrata-SL,5,3,3,1,1,1,6,5,meio
-1962,Primeira fase,3,Siderúrgica,6,3,3,1,1,1,4,3,meio
-1962,Primeira fase,3,Valeriodoce,7,3,3,1,1,1,2,2,meio
-1962,Primeira fase,3,Pedro Leopoldo FC,8,2,3,1,0,2,5,7,meio
-1962,Primeira fase,3,Villa Nova-MG,9,2,3,1,0,2,3,8,meio
-1962,Primeira fase,3,Renascença,10,2,3,0,2,1,3,5,meio
-1962,Primeira fase,3,Bela Vista-MG,11,1,3,0,1,2,3,7,meio
-1962,Primeira fase,3,Guarani-MG,12,1,3,0,1,2,2,6,rebaixamento
-1962,Primeira fase,4,Cruzeiro,1,6,4,3,0,1,6,3,meio
-1962,Primeira fase,4,Atlético-MG,2,6,4,2,2,0,5,2,meio
-1962,Primeira fase,4,América-MG,3,5,4,2,1,1,7,3,meio
-1962,Primeira fase,4,Democrata-SL,4,5,4,2,1,1,8,6,meio
-1962,Primeira fase,4,Uberaba,5,4,4,2,0,2,7,4,meio
-1962,Primeira fase,4,Villa Nova-MG,6,4,4,2,0,2,5,8,meio
-1962,Primeira fase,4,Siderúrgica,7,4,4,1,2,1,5,4,meio
-1962,Primeira fase,4,Valeriodoce,8,4,4,1,2,1,3,3,meio
-1962,Primeira fase,4,Renascença,9,4,4,1,2,1,4,5,meio
-1962,Primeira fase,4,Guarani-MG,10,3,4,1,1,2,7,7,meio
-1962,Primeira fase,4,Pedro Leopoldo FC,11,2,4,1,0,3,5,9,meio
-1962,Primeira fase,4,Bela Vista-MG,12,1,4,0,1,3,4,12,rebaixamento
-1962,Primeira fase,5,Atlético-MG,1,8,5,3,2,0,8,3,meio
-1962,Primeira fase,5,Cruzeiro,2,7,5,3,1,1,7,4,meio
-1962,Primeira fase,5,Uberaba,3,6,5,3,0,2,10,5,meio
-1962,Primeira fase,5,América-MG,4,6,5,2,2,1,8,4,meio
-1962,Primeira fase,5,Democrata-SL,5,5,5,2,1,2,9,9,meio
-1962,Primeira fase,5,Villa Nova-MG,6,5,5,2,1,2,5,8,meio
-1962,Primeira fase,5,Renascença,7,5,5,1,3,1,6,7,meio
-1962,Primeira fase,5,Pedro Leopoldo FC,8,4,5,2,0,3,7,9,meio
-1962,Primeira fase,5,Guarani-MG,9,4,5,1,2,2,9,9,meio
-1962,Primeira fase,5,Siderúrgica,10,4,5,1,2,2,6,7,meio
-1962,Primeira fase,5,Valeriodoce,11,4,5,1,2,2,3,5,meio
-1962,Primeira fase,5,Bela Vista-MG,12,2,5,0,2,3,4,12,rebaixamento
-1962,Primeira fase,6,Uberaba,1,8,6,4,0,2,12,6,meio
-1962,Primeira fase,6,América-MG,2,8,6,3,2,1,10,4,meio
-1962,Primeira fase,6,Atlético-MG,3,8,6,3,2,1,9,5,meio
-1962,Primeira fase,6,Cruzeiro,4,7,6,3,1,2,7,5,meio
-1962,Primeira fase,6,Villa Nova-MG,5,7,6,3,1,2,7,9,meio
-1962,Primeira fase,6,Pedro Leopoldo FC,6,6,6,3,0,3,8,9,meio
-1962,Primeira fase,6,Democrata-SL,7,6,6,2,2,2,10,10,meio
-1962,Primeira fase,6,Valeriodoce,8,6,6,2,2,2,4,5,meio
-1962,Primeira fase,6,Guarani-MG,9,5,6,1,3,2,10,10,meio
-1962,Primeira fase,6,Renascença,10,5,6,1,3,2,6,8,meio
-1962,Primeira fase,6,Siderúrgica,11,4,6,1,2,3,7,9,meio
-1962,Primeira fase,6,Bela Vista-MG,12,2,6,0,2,4,4,14,rebaixamento
-1962,Primeira fase,7,Uberaba,1,10,7,5,0,2,13,6,meio
-1962,Primeira fase,7,Cruzeiro,2,9,7,4,1,2,8,5,meio
-1962,Primeira fase,7,Pedro Leopoldo FC,3,8,7,4,0,3,11,9,meio
-1962,Primeira fase,7,América-MG,4,8,7,3,2,2,10,5,meio
-1962,Primeira fase,7,Democrata-SL,5,8,7,3,2,2,14,11,meio
-1962,Primeira fase,7,Atlético-MG,6,8,7,3,2,2,9,8,meio
-1962,Primeira fase,7,Valeriodoce,7,8,7,3,2,2,6,5,meio
-1962,Primeira fase,7,Villa Nova-MG,8,8,7,3,2,2,8,10,meio
-1962,Primeira fase,7,Renascença,9,6,7,1,4,2,7,9,meio
-1962,Primeira fase,7,Guarani-MG,10,5,7,1,3,3,10,11,meio
-1962,Primeira fase,7,Siderúrgica,11,4,7,1,2,4,8,13,meio
-1962,Primeira fase,7,Bela Vista-MG,12,2,7,0,2,5,4,16,rebaixamento
-1962,Primeira fase,8,Uberaba,1,10,8,5,0,3,13,7,meio
-1962,Primeira fase,8,América-MG,2,10,8,4,2,2,14,5,meio
-1962,Primeira fase,8,Democrata-SL,3,10,8,4,2,2,18,12,meio
-1962,Primeira fase,8,Atlético-MG,4,10,8,4,2,2,11,8,meio
-1962,Primeira fase,8,Villa Nova-MG,5,10,8,4,2,2,10,11,meio
-1962,Primeira fase,8,Cruzeiro,6,9,8,4,1,3,8,7,meio
-1962,Primeira fase,8,Pedro Leopoldo FC,7,8,8,4,0,4,12,13,meio
-1962,Primeira fase,8,Valeriodoce,8,8,8,3,2,3,6,9,meio
-1962,Primeira fase,8,Renascença,9,8,8,2,4,2,9,9,meio
-1962,Primeira fase,8,Guarani-MG,10,7,8,2,3,3,11,11,meio
-1962,Primeira fase,8,Siderúrgica,11,4,8,1,2,5,9,15,meio
-1962,Primeira fase,8,Bela Vista-MG,12,2,8,0,2,6,4,18,rebaixamento
-1962,Primeira fase,9,Villa Nova-MG,1,12,9,5,2,2,13,13,meio
-1962,Primeira fase,9,Cruzeiro,2,11,9,5,1,3,9,7,meio
-1962,Primeira fase,9,Democrata-SL,3,11,9,4,3,2,20,14,meio
-1962,Primeira fase,9,Atlético-MG,4,11,9,4,3,2,11,8,meio
-1962,Primeira fase,9,Uberaba,5,10,9,5,0,4,13,8,meio
-1962,Primeira fase,9,Pedro Leopoldo FC,6,10,9,5,0,4,15,14,meio
-1962,Primeira fase,9,América-MG,7,10,9,4,2,3,16,8,meio
-1962,Primeira fase,9,Renascença,8,10,9,3,4,2,11,10,meio
-1962,Primeira fase,9,Valeriodoce,9,9,9,3,3,3,8,11,meio
-1962,Primeira fase,9,Guarani-MG,10,8,9,2,4,3,11,11,meio
-1962,Primeira fase,9,Siderúrgica,11,4,9,1,2,6,10,17,meio
-1962,Primeira fase,9,Bela Vista-MG,12,2,9,0,2,7,5,21,rebaixamento
-1962,Primeira fase,10,Villa Nova-MG,1,14,10,6,2,2,17,13,meio
-1962,Primeira fase,10,Cruzeiro,2,13,10,6,1,3,10,7,meio
-1962,Primeira fase,10,Pedro Leopoldo FC,3,12,10,6,0,4,18,15,meio
-1962,Primeira fase,10,Democrata-SL,4,12,10,4,4,2,21,15,meio
-1962,Primeira fase,10,Atlético-MG,5,12,10,4,4,2,12,9,meio
-1962,Primeira fase,10,América-MG,6,11,10,4,3,3,18,10,meio
-1962,Primeira fase,10,Uberaba,7,10,10,5,0,5,15,11,meio
-1962,Primeira fase,10,Renascença,8,10,10,3,4,3,12,13,meio
-1962,Primeira fase,10,Valeriodoce,9,9,10,3,3,4,8,15,meio
-1962,Primeira fase,10,Guarani-MG,10,9,10,2,5,3,13,13,meio
-1962,Primeira fase,10,Siderúrgica,11,4,10,1,2,7,10,18,meio
-1962,Primeira fase,10,Bela Vista-MG,12,4,10,1,2,7,8,23,rebaixamento
-1962,Primeira fase,11,Cruzeiro,1,15,11,7,1,3,11,7,meio
-1962,Primeira fase,11,Villa Nova-MG,2,15,11,6,3,2,17,13,meio
-1962,Primeira fase,11,Democrata-SL,3,13,11,4,5,2,21,15,meio
-1962,Primeira fase,11,Atlético-MG,4,13,11,4,5,2,13,10,meio
-1962,Primeira fase,11,Pedro Leopoldo FC,5,12,11,6,0,5,19,19,meio
-1962,Primeira fase,11,América-MG,6,12,11,4,4,3,19,11,meio
-1962,Primeira fase,11,Renascença,7,12,11,4,4,3,13,13,meio
-1962,Primeira fase,11,Valeriodoce,8,11,11,4,3,4,12,17,meio
-1962,Primeira fase,11,Uberaba,9,10,11,5,0,6,15,12,meio
-1962,Primeira fase,11,Guarani-MG,10,9,11,2,5,4,15,17,meio
-1962,Primeira fase,11,Siderúrgica,11,6,11,2,2,7,14,19,meio
-1962,Primeira fase,11,Bela Vista-MG,12,4,11,1,2,8,8,24,rebaixamento
-1962,Primeira fase,12,Cruzeiro,1,17,12,8,1,3,19,11,meio
-1962,Primeira fase,12,Villa Nova-MG,2,17,12,7,3,2,19,14,meio
-1962,Primeira fase,12,América-MG,3,14,12,5,4,3,21,11,meio
-1962,Primeira fase,12,Atlético-MG,4,14,12,4,6,2,14,11,meio
-1962,Primeira fase,12,Pedro Leopoldo FC,5,13,12,6,1,5,20,20,meio
-1962,Primeira fase,12,Democrata-SL,6,13,12,4,5,3,22,17,meio
-1962,Primeira fase,12,Renascença,7,12,12,4,4,4,14,15,meio
-1962,Primeira fase,12,Valeriodoce,8,11,12,4,3,5,13,19,meio
-1962,Primeira fase,12,Uberaba,9,10,12,5,0,7,15,14,meio
-1962,Primeira fase,12,Guarani-MG,10,9,12,2,5,5,19,25,meio
-1962,Primeira fase,12,Siderúrgica,11,8,12,3,2,7,16,20,meio
-1962,Primeira fase,12,Bela Vista-MG,12,6,12,2,2,8,10,25,rebaixamento
-1962,Primeira fase,13,Villa Nova-MG,1,19,13,8,3,2,21,15,meio
-1962,Primeira fase,13,Cruzeiro,2,18,13,8,2,3,22,14,meio
-1962,Primeira fase,13,América-MG,3,16,13,6,4,3,22,11,meio
-1962,Primeira fase,13,Atlético-MG,4,16,13,5,6,2,15,11,meio
-1962,Primeira fase,13,Pedro Leopoldo FC,5,14,13,6,2,5,21,21,meio
-1962,Primeira fase,13,Democrata-SL,6,14,13,4,6,3,25,20,meio
-1962,Primeira fase,13,Renascença,7,12,13,4,4,5,14,16,meio
-1962,Primeira fase,13,Uberaba,8,11,13,5,1,7,16,15,meio
-1962,Primeira fase,13,Valeriodoce,9,11,13,4,3,6,13,20,meio
-1962,Primeira fase,13,Siderúrgica,10,10,13,4,2,7,19,21,meio
-1962,Primeira fase,13,Guarani-MG,11,9,13,2,5,6,20,27,meio
-1962,Primeira fase,13,Bela Vista-MG,12,6,13,2,2,9,11,28,rebaixamento
-1962,Primeira fase,14,Villa Nova-MG,1,20,14,8,4,2,21,15,meio
-1962,Primeira fase,14,Cruzeiro,2,19,14,8,3,3,22,14,meio
-1962,Primeira fase,14,América-MG,3,18,14,7,4,3,26,11,meio
-1962,Primeira fase,14,Atlético-MG,4,18,14,6,6,2,20,12,meio
-1962,Primeira fase,14,Democrata-SL,5,16,14,5,6,3,27,20,meio
-1962,Primeira fase,14,Pedro Leopoldo FC,6,14,14,6,2,6,21,25,meio
-1962,Primeira fase,14,Uberaba,7,13,14,6,1,7,18,15,meio
-1962,Primeira fase,14,Renascença,8,12,14,4,4,6,14,18,meio
-1962,Primeira fase,14,Siderúrgica,9,11,14,4,3,7,20,22,meio
-1962,Primeira fase,14,Valeriodoce,10,11,14,4,3,7,13,22,meio
-1962,Primeira fase,14,Guarani-MG,11,10,14,2,6,6,21,28,meio
-1962,Primeira fase,14,Bela Vista-MG,12,6,14,2,2,10,12,33,rebaixamento
-1962,Primeira fase,15,Cruzeiro,1,20,15,8,4,3,23,15,meio
-1962,Primeira fase,15,Villa Nova-MG,2,20,15,8,4,3,22,20,meio
-1962,Primeira fase,15,Atlético-MG,3,20,15,7,6,2,25,13,meio
-1962,Primeira fase,15,América-MG,4,19,15,7,5,3,28,13,meio
-1962,Primeira fase,15,Democrata-SL,5,16,15,5,6,4,29,23,meio
-1962,Primeira fase,15,Pedro Leopoldo FC,6,15,15,6,3,6,22,26,meio
-1962,Primeira fase,15,Uberaba,7,14,15,6,2,7,19,16,meio
-1962,Primeira fase,15,Valeriodoce,8,13,15,5,3,7,14,22,meio
-1962,Primeira fase,15,Siderúrgica,9,12,15,4,4,7,21,23,meio
-1962,Primeira fase,15,Renascença,10,12,15,4,4,7,14,19,meio
-1962,Primeira fase,15,Guarani-MG,11,12,15,3,6,6,24,30,meio
-1962,Primeira fase,15,Bela Vista-MG,12,7,15,2,3,10,14,35,rebaixamento
-1962,Primeira fase,16,Cruzeiro,1,22,16,9,4,3,26,17,meio
-1962,Primeira fase,16,Villa Nova-MG,2,22,16,9,4,3,23,20,meio
-1962,Primeira fase,16,Atlético-MG,3,22,16,8,6,2,26,13,meio
-1962,Primeira fase,16,América-MG,4,19,16,7,5,4,28,14,meio
-1962,Primeira fase,16,Democrata-SL,5,16,16,5,6,5,29,24,meio
-1962,Primeira fase,16,Pedro Leopoldo FC,6,15,16,6,3,7,24,29,meio
-1962,Primeira fase,16,Uberaba,7,14,16,6,2,8,20,18,meio
-1962,Primeira fase,16,Siderúrgica,8,14,16,5,4,7,24,25,meio
-1962,Primeira fase,16,Renascença,9,14,16,5,4,7,16,20,meio
-1962,Primeira fase,16,Guarani-MG,10,14,16,4,6,6,28,30,meio
-1962,Primeira fase,16,Valeriodoce,11,13,16,5,3,8,14,26,meio
-1962,Primeira fase,16,Bela Vista-MG,12,7,16,2,3,11,16,38,rebaixamento
-1962,Primeira fase,17,Cruzeiro,1,24,17,10,4,3,27,17,meio
-1962,Primeira fase,17,Atlético-MG,2,23,17,8,7,2,26,13,meio
-1962,Primeira fase,17,Villa Nova-MG,3,22,17,9,4,4,23,21,meio
-1962,Primeira fase,17,América-MG,4,21,17,8,5,4,30,15,meio
-1962,Primeira fase,17,Democrata-SL,5,17,17,5,7,5,29,24,meio
-1962,Primeira fase,17,Renascença,6,16,17,6,4,7,18,21,meio
-1962,Primeira fase,17,Uberaba,7,15,17,6,3,8,20,18,meio
-1962,Primeira fase,17,Pedro Leopoldo FC,8,15,17,6,3,8,25,31,meio
-1962,Primeira fase,17,Valeriodoce,9,15,17,6,3,8,15,26,meio
-1962,Primeira fase,17,Siderúrgica,10,14,17,5,4,8,24,26,meio
-1962,Primeira fase,17,Guarani-MG,11,14,17,4,6,7,29,32,meio
-1962,Primeira fase,17,Bela Vista-MG,12,8,17,2,4,11,16,38,rebaixamento
-1962,Primeira fase,18,Cruzeiro,1,26,18,11,4,3,29,17,meio
-1962,Primeira fase,18,América-MG,2,23,18,9,5,4,34,15,meio
-1962,Primeira fase,18,Atlético-MG,3,23,18,8,7,3,26,15,meio
-1962,Primeira fase,18,Villa Nova-MG,4,22,18,9,4,5,24,23,meio
-1962,Primeira fase,18,Uberaba,5,17,18,7,3,8,22,18,meio
-1962,Primeira fase,18,Pedro Leopoldo FC,6,17,18,7,3,8,27,32,meio
-1962,Primeira fase,18,Valeriodoce,7,17,18,7,3,8,19,26,meio
-1962,Primeira fase,18,Democrata-SL,8,17,18,5,7,6,29,28,meio
-1962,Primeira fase,18,Renascença,9,16,18,6,4,8,18,23,meio
-1962,Primeira fase,18,Siderúrgica,10,14,18,5,4,9,24,30,meio
-1962,Primeira fase,18,Guarani-MG,11,14,18,4,6,8,30,34,meio
-1962,Primeira fase,18,Bela Vista-MG,12,10,18,3,4,11,18,39,rebaixamento
-1962,Primeira fase,19,Cruzeiro,1,27,19,11,5,3,30,18,meio
-1962,Primeira fase,19,América-MG,2,25,19,10,5,4,37,16,meio
-1962,Primeira fase,19,Atlético-MG,3,25,19,9,7,3,29,16,meio
-1962,Primeira fase,19,Villa Nova-MG,4,24,19,10,4,5,27,24,meio
-1962,Primeira fase,19,Valeriodoce,5,18,19,7,4,8,20,27,meio
-1962,Primeira fase,19,Uberaba,6,17,19,7,3,9,23,21,meio
-1962,Primeira fase,19,Pedro Leopoldo FC,7,17,19,7,3,9,28,34,meio
-1962,Primeira fase,19,Democrata-SL,8,17,19,5,7,7,29,29,meio
-1962,Primeira fase,19,Renascença,9,16,19,6,4,9,19,26,meio
-1962,Primeira fase,19,Guarani-MG,10,16,19,5,6,8,32,35,meio
-1962,Primeira fase,19,Siderúrgica,11,14,19,5,4,10,25,33,meio
-1962,Primeira fase,19,Bela Vista-MG,12,12,19,4,4,11,19,39,rebaixamento
-1962,Primeira fase,20,Cruzeiro,1,29,20,12,5,3,33,20,meio
-1962,Primeira fase,20,Atlético-MG,2,27,20,10,7,3,31,16,meio
-1962,Primeira fase,20,Villa Nova-MG,3,26,20,11,4,5,32,25,meio
-1962,Primeira fase,20,América-MG,4,25,20,10,5,5,39,19,meio
-1962,Primeira fase,20,Valeriodoce,5,20,20,8,4,8,22,27,meio
-1962,Primeira fase,20,Uberaba,6,18,20,7,4,9,23,21,meio
-1962,Primeira fase,20,Democrata-SL,7,18,20,5,8,7,29,29,meio
-1962,Primeira fase,20,Pedro Leopoldo FC,8,17,20,7,3,10,28,36,meio
-1962,Primeira fase,20,Renascença,9,17,20,6,5,9,20,27,meio
-1962,Primeira fase,20,Guarani-MG,10,17,20,5,7,8,33,36,meio
-1962,Primeira fase,20,Siderúrgica,11,14,20,5,4,11,25,35,meio
-1962,Primeira fase,20,Bela Vista-MG,12,12,20,4,4,12,20,44,rebaixamento
-1962,Primeira fase,21,Cruzeiro,1,29,21,12,5,4,33,21,meio
-1962,Primeira fase,21,Atlético-MG,2,29,21,11,7,3,32,16,meio
-1962,Primeira fase,21,América-MG,3,27,21,11,5,5,42,21,meio
-1962,Primeira fase,21,Villa Nova-MG,4,26,21,11,4,6,33,28,meio
-1962,Primeira fase,21,Uberaba,5,20,21,8,4,9,26,23,meio
-1962,Primeira fase,21,Valeriodoce,6,20,21,8,4,9,24,30,meio
-1962,Primeira fase,21,Pedro Leopoldo FC,7,19,21,8,3,10,30,36,meio
-1962,Primeira fase,21,Democrata-SL,8,18,21,5,8,8,29,31,meio
-1962,Primeira fase,21,Renascença,9,17,21,6,5,10,21,29,meio
-1962,Primeira fase,21,Guarani-MG,10,17,21,5,7,9,35,39,meio
-1962,Primeira fase,21,Siderúrgica,11,16,21,6,4,11,28,36,meio
-1962,Primeira fase,21,Bela Vista-MG,12,14,21,5,4,12,22,45,rebaixamento
-1962,Primeira fase,22,Cruzeiro,1,31,22,13,5,4,34,21,meio
-1962,Primeira fase,22,Atlético-MG,2,31,22,12,7,3,34,16,meio
-1962,Primeira fase,22,América-MG,3,29,22,12,5,5,43,21,meio
-1962,Primeira fase,22,Villa Nova-MG,4,26,22,11,4,7,33,29,meio
-1962,Primeira fase,22,Uberaba,5,20,22,8,4,10,26,24,meio
-1962,Primeira fase,22,Valeriodoce,6,20,22,8,4,10,25,32,meio
-1962,Primeira fase,22,Democrata-SL,7,20,22,6,8,8,31,32,meio
-1962,Primeira fase,22,Pedro Leopoldo FC,8,19,22,8,3,11,31,38,meio
-1962,Primeira fase,22,Siderúrgica,9,18,22,7,4,11,29,36,meio
-1962,Primeira fase,22,Renascença,10,17,22,6,5,11,21,30,meio
-1962,Primeira fase,22,Guarani-MG,11,17,22,5,7,10,35,41,meio
-1962,Primeira fase,22,Bela Vista-MG,12,16,22,6,4,12,24,46,rebaixamento
+1962,Fase única,1,Uberaba,1,2,1,1,0,0,4,0,meio
+1962,Fase única,1,Pedro Leopoldo FC,2,2,1,1,0,0,3,0,meio
+1962,Fase única,1,Democrata-SL,3,2,1,1,0,0,4,2,meio
+1962,Fase única,1,Atlético-MG,4,2,1,1,0,0,3,1,meio
+1962,Fase única,1,América-MG,5,2,1,1,0,0,2,1,meio
+1962,Fase única,1,Cruzeiro,6,2,1,1,0,0,2,1,meio
+1962,Fase única,1,Siderúrgica,7,0,1,0,0,1,1,2,meio
+1962,Fase única,1,Valeriodoce,8,0,1,0,0,1,1,2,meio
+1962,Fase única,1,Bela Vista-MG,9,0,1,0,0,1,2,4,meio
+1962,Fase única,1,Renascença,10,0,1,0,0,1,1,3,meio
+1962,Fase única,1,Guarani-MG,11,0,1,0,0,1,0,3,meio
+1962,Fase única,1,Villa Nova-MG,12,0,1,0,0,1,0,4,rebaixamento
+1962,Fase única,2,América-MG,1,4,2,2,0,0,6,1,meio
+1962,Fase única,2,Cruzeiro,2,4,2,2,0,0,5,2,meio
+1962,Fase única,2,Democrata-SL,3,3,2,1,1,0,6,4,meio
+1962,Fase única,2,Atlético-MG,4,3,2,1,1,0,4,2,meio
+1962,Fase única,2,Uberaba,5,2,2,1,0,1,4,1,meio
+1962,Fase única,2,Valeriodoce,6,2,2,1,0,1,2,2,meio
+1962,Fase única,2,Pedro Leopoldo FC,7,2,2,1,0,1,3,4,meio
+1962,Fase única,2,Siderúrgica,8,1,2,0,1,1,2,3,meio
+1962,Fase única,2,Bela Vista-MG,9,1,2,0,1,1,3,5,meio
+1962,Fase única,2,Renascença,10,1,2,0,1,1,3,5,meio
+1962,Fase única,2,Guarani-MG,11,1,2,0,1,1,1,4,meio
+1962,Fase única,2,Villa Nova-MG,12,0,2,0,0,2,1,7,rebaixamento
+1962,Fase única,3,Cruzeiro,1,6,3,3,0,0,6,2,meio
+1962,Fase única,3,América-MG,2,5,3,2,1,0,6,1,meio
+1962,Fase única,3,Uberaba,3,4,3,2,0,1,7,3,meio
+1962,Fase única,3,Atlético-MG,4,4,3,1,2,0,4,2,meio
+1962,Fase única,3,Democrata-SL,5,3,3,1,1,1,6,5,meio
+1962,Fase única,3,Siderúrgica,6,3,3,1,1,1,4,3,meio
+1962,Fase única,3,Valeriodoce,7,3,3,1,1,1,2,2,meio
+1962,Fase única,3,Pedro Leopoldo FC,8,2,3,1,0,2,5,7,meio
+1962,Fase única,3,Villa Nova-MG,9,2,3,1,0,2,3,8,meio
+1962,Fase única,3,Renascença,10,2,3,0,2,1,3,5,meio
+1962,Fase única,3,Bela Vista-MG,11,1,3,0,1,2,3,7,meio
+1962,Fase única,3,Guarani-MG,12,1,3,0,1,2,2,6,rebaixamento
+1962,Fase única,4,Cruzeiro,1,6,4,3,0,1,6,3,meio
+1962,Fase única,4,Atlético-MG,2,6,4,2,2,0,5,2,meio
+1962,Fase única,4,América-MG,3,5,4,2,1,1,7,3,meio
+1962,Fase única,4,Democrata-SL,4,5,4,2,1,1,8,6,meio
+1962,Fase única,4,Uberaba,5,4,4,2,0,2,7,4,meio
+1962,Fase única,4,Villa Nova-MG,6,4,4,2,0,2,5,8,meio
+1962,Fase única,4,Siderúrgica,7,4,4,1,2,1,5,4,meio
+1962,Fase única,4,Valeriodoce,8,4,4,1,2,1,3,3,meio
+1962,Fase única,4,Renascença,9,4,4,1,2,1,4,5,meio
+1962,Fase única,4,Guarani-MG,10,3,4,1,1,2,7,7,meio
+1962,Fase única,4,Pedro Leopoldo FC,11,2,4,1,0,3,5,9,meio
+1962,Fase única,4,Bela Vista-MG,12,1,4,0,1,3,4,12,rebaixamento
+1962,Fase única,5,Atlético-MG,1,8,5,3,2,0,8,3,meio
+1962,Fase única,5,Cruzeiro,2,7,5,3,1,1,7,4,meio
+1962,Fase única,5,Uberaba,3,6,5,3,0,2,10,5,meio
+1962,Fase única,5,América-MG,4,6,5,2,2,1,8,4,meio
+1962,Fase única,5,Democrata-SL,5,5,5,2,1,2,9,9,meio
+1962,Fase única,5,Villa Nova-MG,6,5,5,2,1,2,5,8,meio
+1962,Fase única,5,Renascença,7,5,5,1,3,1,6,7,meio
+1962,Fase única,5,Pedro Leopoldo FC,8,4,5,2,0,3,7,9,meio
+1962,Fase única,5,Guarani-MG,9,4,5,1,2,2,9,9,meio
+1962,Fase única,5,Siderúrgica,10,4,5,1,2,2,6,7,meio
+1962,Fase única,5,Valeriodoce,11,4,5,1,2,2,3,5,meio
+1962,Fase única,5,Bela Vista-MG,12,2,5,0,2,3,4,12,rebaixamento
+1962,Fase única,6,Uberaba,1,8,6,4,0,2,12,6,meio
+1962,Fase única,6,América-MG,2,8,6,3,2,1,10,4,meio
+1962,Fase única,6,Atlético-MG,3,8,6,3,2,1,9,5,meio
+1962,Fase única,6,Cruzeiro,4,7,6,3,1,2,7,5,meio
+1962,Fase única,6,Villa Nova-MG,5,7,6,3,1,2,7,9,meio
+1962,Fase única,6,Pedro Leopoldo FC,6,6,6,3,0,3,8,9,meio
+1962,Fase única,6,Democrata-SL,7,6,6,2,2,2,10,10,meio
+1962,Fase única,6,Valeriodoce,8,6,6,2,2,2,4,5,meio
+1962,Fase única,6,Guarani-MG,9,5,6,1,3,2,10,10,meio
+1962,Fase única,6,Renascença,10,5,6,1,3,2,6,8,meio
+1962,Fase única,6,Siderúrgica,11,4,6,1,2,3,7,9,meio
+1962,Fase única,6,Bela Vista-MG,12,2,6,0,2,4,4,14,rebaixamento
+1962,Fase única,7,Uberaba,1,10,7,5,0,2,13,6,meio
+1962,Fase única,7,Cruzeiro,2,9,7,4,1,2,8,5,meio
+1962,Fase única,7,Pedro Leopoldo FC,3,8,7,4,0,3,11,9,meio
+1962,Fase única,7,América-MG,4,8,7,3,2,2,10,5,meio
+1962,Fase única,7,Democrata-SL,5,8,7,3,2,2,14,11,meio
+1962,Fase única,7,Atlético-MG,6,8,7,3,2,2,9,8,meio
+1962,Fase única,7,Valeriodoce,7,8,7,3,2,2,6,5,meio
+1962,Fase única,7,Villa Nova-MG,8,8,7,3,2,2,8,10,meio
+1962,Fase única,7,Renascença,9,6,7,1,4,2,7,9,meio
+1962,Fase única,7,Guarani-MG,10,5,7,1,3,3,10,11,meio
+1962,Fase única,7,Siderúrgica,11,4,7,1,2,4,8,13,meio
+1962,Fase única,7,Bela Vista-MG,12,2,7,0,2,5,4,16,rebaixamento
+1962,Fase única,8,Uberaba,1,10,8,5,0,3,13,7,meio
+1962,Fase única,8,América-MG,2,10,8,4,2,2,14,5,meio
+1962,Fase única,8,Democrata-SL,3,10,8,4,2,2,18,12,meio
+1962,Fase única,8,Atlético-MG,4,10,8,4,2,2,11,8,meio
+1962,Fase única,8,Villa Nova-MG,5,10,8,4,2,2,10,11,meio
+1962,Fase única,8,Cruzeiro,6,9,8,4,1,3,8,7,meio
+1962,Fase única,8,Pedro Leopoldo FC,7,8,8,4,0,4,12,13,meio
+1962,Fase única,8,Valeriodoce,8,8,8,3,2,3,6,9,meio
+1962,Fase única,8,Renascença,9,8,8,2,4,2,9,9,meio
+1962,Fase única,8,Guarani-MG,10,7,8,2,3,3,11,11,meio
+1962,Fase única,8,Siderúrgica,11,4,8,1,2,5,9,15,meio
+1962,Fase única,8,Bela Vista-MG,12,2,8,0,2,6,4,18,rebaixamento
+1962,Fase única,9,Villa Nova-MG,1,12,9,5,2,2,13,13,meio
+1962,Fase única,9,Cruzeiro,2,11,9,5,1,3,9,7,meio
+1962,Fase única,9,Democrata-SL,3,11,9,4,3,2,20,14,meio
+1962,Fase única,9,Atlético-MG,4,11,9,4,3,2,11,8,meio
+1962,Fase única,9,Uberaba,5,10,9,5,0,4,13,8,meio
+1962,Fase única,9,Pedro Leopoldo FC,6,10,9,5,0,4,15,14,meio
+1962,Fase única,9,América-MG,7,10,9,4,2,3,16,8,meio
+1962,Fase única,9,Renascença,8,10,9,3,4,2,11,10,meio
+1962,Fase única,9,Valeriodoce,9,9,9,3,3,3,8,11,meio
+1962,Fase única,9,Guarani-MG,10,8,9,2,4,3,11,11,meio
+1962,Fase única,9,Siderúrgica,11,4,9,1,2,6,10,17,meio
+1962,Fase única,9,Bela Vista-MG,12,2,9,0,2,7,5,21,rebaixamento
+1962,Fase única,10,Villa Nova-MG,1,14,10,6,2,2,17,13,meio
+1962,Fase única,10,Cruzeiro,2,13,10,6,1,3,10,7,meio
+1962,Fase única,10,Pedro Leopoldo FC,3,12,10,6,0,4,18,15,meio
+1962,Fase única,10,Democrata-SL,4,12,10,4,4,2,21,15,meio
+1962,Fase única,10,Atlético-MG,5,12,10,4,4,2,12,9,meio
+1962,Fase única,10,América-MG,6,11,10,4,3,3,18,10,meio
+1962,Fase única,10,Uberaba,7,10,10,5,0,5,15,11,meio
+1962,Fase única,10,Renascença,8,10,10,3,4,3,12,13,meio
+1962,Fase única,10,Valeriodoce,9,9,10,3,3,4,8,15,meio
+1962,Fase única,10,Guarani-MG,10,9,10,2,5,3,13,13,meio
+1962,Fase única,10,Siderúrgica,11,4,10,1,2,7,10,18,meio
+1962,Fase única,10,Bela Vista-MG,12,4,10,1,2,7,8,23,rebaixamento
+1962,Fase única,11,Cruzeiro,1,15,11,7,1,3,11,7,meio
+1962,Fase única,11,Villa Nova-MG,2,15,11,6,3,2,17,13,meio
+1962,Fase única,11,Democrata-SL,3,13,11,4,5,2,21,15,meio
+1962,Fase única,11,Atlético-MG,4,13,11,4,5,2,13,10,meio
+1962,Fase única,11,Pedro Leopoldo FC,5,12,11,6,0,5,19,19,meio
+1962,Fase única,11,América-MG,6,12,11,4,4,3,19,11,meio
+1962,Fase única,11,Renascença,7,12,11,4,4,3,13,13,meio
+1962,Fase única,11,Valeriodoce,8,11,11,4,3,4,12,17,meio
+1962,Fase única,11,Uberaba,9,10,11,5,0,6,15,12,meio
+1962,Fase única,11,Guarani-MG,10,9,11,2,5,4,15,17,meio
+1962,Fase única,11,Siderúrgica,11,6,11,2,2,7,14,19,meio
+1962,Fase única,11,Bela Vista-MG,12,4,11,1,2,8,8,24,rebaixamento
+1962,Fase única,12,Cruzeiro,1,17,12,8,1,3,19,11,meio
+1962,Fase única,12,Villa Nova-MG,2,17,12,7,3,2,19,14,meio
+1962,Fase única,12,América-MG,3,14,12,5,4,3,21,11,meio
+1962,Fase única,12,Atlético-MG,4,14,12,4,6,2,14,11,meio
+1962,Fase única,12,Pedro Leopoldo FC,5,13,12,6,1,5,20,20,meio
+1962,Fase única,12,Democrata-SL,6,13,12,4,5,3,22,17,meio
+1962,Fase única,12,Renascença,7,12,12,4,4,4,14,15,meio
+1962,Fase única,12,Valeriodoce,8,11,12,4,3,5,13,19,meio
+1962,Fase única,12,Uberaba,9,10,12,5,0,7,15,14,meio
+1962,Fase única,12,Guarani-MG,10,9,12,2,5,5,19,25,meio
+1962,Fase única,12,Siderúrgica,11,8,12,3,2,7,16,20,meio
+1962,Fase única,12,Bela Vista-MG,12,6,12,2,2,8,10,25,rebaixamento
+1962,Fase única,13,Villa Nova-MG,1,19,13,8,3,2,21,15,meio
+1962,Fase única,13,Cruzeiro,2,18,13,8,2,3,22,14,meio
+1962,Fase única,13,América-MG,3,16,13,6,4,3,22,11,meio
+1962,Fase única,13,Atlético-MG,4,16,13,5,6,2,15,11,meio
+1962,Fase única,13,Pedro Leopoldo FC,5,14,13,6,2,5,21,21,meio
+1962,Fase única,13,Democrata-SL,6,14,13,4,6,3,25,20,meio
+1962,Fase única,13,Renascença,7,12,13,4,4,5,14,16,meio
+1962,Fase única,13,Uberaba,8,11,13,5,1,7,16,15,meio
+1962,Fase única,13,Valeriodoce,9,11,13,4,3,6,13,20,meio
+1962,Fase única,13,Siderúrgica,10,10,13,4,2,7,19,21,meio
+1962,Fase única,13,Guarani-MG,11,9,13,2,5,6,20,27,meio
+1962,Fase única,13,Bela Vista-MG,12,6,13,2,2,9,11,28,rebaixamento
+1962,Fase única,14,Villa Nova-MG,1,20,14,8,4,2,21,15,meio
+1962,Fase única,14,Cruzeiro,2,19,14,8,3,3,22,14,meio
+1962,Fase única,14,América-MG,3,18,14,7,4,3,26,11,meio
+1962,Fase única,14,Atlético-MG,4,18,14,6,6,2,20,12,meio
+1962,Fase única,14,Democrata-SL,5,16,14,5,6,3,27,20,meio
+1962,Fase única,14,Pedro Leopoldo FC,6,14,14,6,2,6,21,25,meio
+1962,Fase única,14,Uberaba,7,13,14,6,1,7,18,15,meio
+1962,Fase única,14,Renascença,8,12,14,4,4,6,14,18,meio
+1962,Fase única,14,Siderúrgica,9,11,14,4,3,7,20,22,meio
+1962,Fase única,14,Valeriodoce,10,11,14,4,3,7,13,22,meio
+1962,Fase única,14,Guarani-MG,11,10,14,2,6,6,21,28,meio
+1962,Fase única,14,Bela Vista-MG,12,6,14,2,2,10,12,33,rebaixamento
+1962,Fase única,15,Cruzeiro,1,20,15,8,4,3,23,15,meio
+1962,Fase única,15,Villa Nova-MG,2,20,15,8,4,3,22,20,meio
+1962,Fase única,15,Atlético-MG,3,20,15,7,6,2,25,13,meio
+1962,Fase única,15,América-MG,4,19,15,7,5,3,28,13,meio
+1962,Fase única,15,Democrata-SL,5,16,15,5,6,4,29,23,meio
+1962,Fase única,15,Pedro Leopoldo FC,6,15,15,6,3,6,22,26,meio
+1962,Fase única,15,Uberaba,7,14,15,6,2,7,19,16,meio
+1962,Fase única,15,Valeriodoce,8,13,15,5,3,7,14,22,meio
+1962,Fase única,15,Siderúrgica,9,12,15,4,4,7,21,23,meio
+1962,Fase única,15,Renascença,10,12,15,4,4,7,14,19,meio
+1962,Fase única,15,Guarani-MG,11,12,15,3,6,6,24,30,meio
+1962,Fase única,15,Bela Vista-MG,12,7,15,2,3,10,14,35,rebaixamento
+1962,Fase única,16,Cruzeiro,1,22,16,9,4,3,26,17,meio
+1962,Fase única,16,Villa Nova-MG,2,22,16,9,4,3,23,20,meio
+1962,Fase única,16,Atlético-MG,3,22,16,8,6,2,26,13,meio
+1962,Fase única,16,América-MG,4,19,16,7,5,4,28,14,meio
+1962,Fase única,16,Democrata-SL,5,16,16,5,6,5,29,24,meio
+1962,Fase única,16,Pedro Leopoldo FC,6,15,16,6,3,7,24,29,meio
+1962,Fase única,16,Uberaba,7,14,16,6,2,8,20,18,meio
+1962,Fase única,16,Siderúrgica,8,14,16,5,4,7,24,25,meio
+1962,Fase única,16,Renascença,9,14,16,5,4,7,16,20,meio
+1962,Fase única,16,Guarani-MG,10,14,16,4,6,6,28,30,meio
+1962,Fase única,16,Valeriodoce,11,13,16,5,3,8,14,26,meio
+1962,Fase única,16,Bela Vista-MG,12,7,16,2,3,11,16,38,rebaixamento
+1962,Fase única,17,Cruzeiro,1,24,17,10,4,3,27,17,meio
+1962,Fase única,17,Atlético-MG,2,23,17,8,7,2,26,13,meio
+1962,Fase única,17,Villa Nova-MG,3,22,17,9,4,4,23,21,meio
+1962,Fase única,17,América-MG,4,21,17,8,5,4,30,15,meio
+1962,Fase única,17,Democrata-SL,5,17,17,5,7,5,29,24,meio
+1962,Fase única,17,Renascença,6,16,17,6,4,7,18,21,meio
+1962,Fase única,17,Uberaba,7,15,17,6,3,8,20,18,meio
+1962,Fase única,17,Pedro Leopoldo FC,8,15,17,6,3,8,25,31,meio
+1962,Fase única,17,Valeriodoce,9,15,17,6,3,8,15,26,meio
+1962,Fase única,17,Siderúrgica,10,14,17,5,4,8,24,26,meio
+1962,Fase única,17,Guarani-MG,11,14,17,4,6,7,29,32,meio
+1962,Fase única,17,Bela Vista-MG,12,8,17,2,4,11,16,38,rebaixamento
+1962,Fase única,18,Cruzeiro,1,26,18,11,4,3,29,17,meio
+1962,Fase única,18,América-MG,2,23,18,9,5,4,34,15,meio
+1962,Fase única,18,Atlético-MG,3,23,18,8,7,3,26,15,meio
+1962,Fase única,18,Villa Nova-MG,4,22,18,9,4,5,24,23,meio
+1962,Fase única,18,Uberaba,5,17,18,7,3,8,22,18,meio
+1962,Fase única,18,Pedro Leopoldo FC,6,17,18,7,3,8,27,32,meio
+1962,Fase única,18,Valeriodoce,7,17,18,7,3,8,19,26,meio
+1962,Fase única,18,Democrata-SL,8,17,18,5,7,6,29,28,meio
+1962,Fase única,18,Renascença,9,16,18,6,4,8,18,23,meio
+1962,Fase única,18,Siderúrgica,10,14,18,5,4,9,24,30,meio
+1962,Fase única,18,Guarani-MG,11,14,18,4,6,8,30,34,meio
+1962,Fase única,18,Bela Vista-MG,12,10,18,3,4,11,18,39,rebaixamento
+1962,Fase única,19,Cruzeiro,1,27,19,11,5,3,30,18,meio
+1962,Fase única,19,América-MG,2,25,19,10,5,4,37,16,meio
+1962,Fase única,19,Atlético-MG,3,25,19,9,7,3,29,16,meio
+1962,Fase única,19,Villa Nova-MG,4,24,19,10,4,5,27,24,meio
+1962,Fase única,19,Valeriodoce,5,18,19,7,4,8,20,27,meio
+1962,Fase única,19,Uberaba,6,17,19,7,3,9,23,21,meio
+1962,Fase única,19,Pedro Leopoldo FC,7,17,19,7,3,9,28,34,meio
+1962,Fase única,19,Democrata-SL,8,17,19,5,7,7,29,29,meio
+1962,Fase única,19,Renascença,9,16,19,6,4,9,19,26,meio
+1962,Fase única,19,Guarani-MG,10,16,19,5,6,8,32,35,meio
+1962,Fase única,19,Siderúrgica,11,14,19,5,4,10,25,33,meio
+1962,Fase única,19,Bela Vista-MG,12,12,19,4,4,11,19,39,rebaixamento
+1962,Fase única,20,Cruzeiro,1,29,20,12,5,3,33,20,meio
+1962,Fase única,20,Atlético-MG,2,27,20,10,7,3,31,16,meio
+1962,Fase única,20,Villa Nova-MG,3,26,20,11,4,5,32,25,meio
+1962,Fase única,20,América-MG,4,25,20,10,5,5,39,19,meio
+1962,Fase única,20,Valeriodoce,5,20,20,8,4,8,22,27,meio
+1962,Fase única,20,Uberaba,6,18,20,7,4,9,23,21,meio
+1962,Fase única,20,Democrata-SL,7,18,20,5,8,7,29,29,meio
+1962,Fase única,20,Pedro Leopoldo FC,8,17,20,7,3,10,28,36,meio
+1962,Fase única,20,Renascença,9,17,20,6,5,9,20,27,meio
+1962,Fase única,20,Guarani-MG,10,17,20,5,7,8,33,36,meio
+1962,Fase única,20,Siderúrgica,11,14,20,5,4,11,25,35,meio
+1962,Fase única,20,Bela Vista-MG,12,12,20,4,4,12,20,44,rebaixamento
+1962,Fase única,21,Cruzeiro,1,29,21,12,5,4,33,21,meio
+1962,Fase única,21,Atlético-MG,2,29,21,11,7,3,32,16,meio
+1962,Fase única,21,América-MG,3,27,21,11,5,5,42,21,meio
+1962,Fase única,21,Villa Nova-MG,4,26,21,11,4,6,33,28,meio
+1962,Fase única,21,Uberaba,5,20,21,8,4,9,26,23,meio
+1962,Fase única,21,Valeriodoce,6,20,21,8,4,9,24,30,meio
+1962,Fase única,21,Pedro Leopoldo FC,7,19,21,8,3,10,30,36,meio
+1962,Fase única,21,Democrata-SL,8,18,21,5,8,8,29,31,meio
+1962,Fase única,21,Renascença,9,17,21,6,5,10,21,29,meio
+1962,Fase única,21,Guarani-MG,10,17,21,5,7,9,35,39,meio
+1962,Fase única,21,Siderúrgica,11,16,21,6,4,11,28,36,meio
+1962,Fase única,21,Bela Vista-MG,12,14,21,5,4,12,22,45,rebaixamento
+1962,Fase única,22,Cruzeiro,1,31,22,13,5,4,34,21,meio
+1962,Fase única,22,Atlético-MG,2,31,22,12,7,3,34,16,meio
+1962,Fase única,22,América-MG,3,29,22,12,5,5,43,21,meio
+1962,Fase única,22,Villa Nova-MG,4,26,22,11,4,7,33,29,meio
+1962,Fase única,22,Uberaba,5,20,22,8,4,10,26,24,meio
+1962,Fase única,22,Valeriodoce,6,20,22,8,4,10,25,32,meio
+1962,Fase única,22,Democrata-SL,7,20,22,6,8,8,31,32,meio
+1962,Fase única,22,Pedro Leopoldo FC,8,19,22,8,3,11,31,38,meio
+1962,Fase única,22,Siderúrgica,9,18,22,7,4,11,29,36,meio
+1962,Fase única,22,Renascença,10,17,22,6,5,11,21,30,meio
+1962,Fase única,22,Guarani-MG,11,17,22,5,7,10,35,41,meio
+1962,Fase única,22,Bela Vista-MG,12,16,22,6,4,12,24,46,rebaixamento
 1963,Fase única,1,Guarani-MG,1,2,1,1,0,0,2,0,titulo
 1963,Fase única,1,Atlético-MG,2,2,1,1,0,0,1,0,meio
 1963,Fase única,1,Cruzeiro,3,2,1,1,0,0,1,0,meio
@@ -2833,11 +2833,11 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1982,Torneio de rebaixamento,4,Valeriodoce,4,3,4,1,1,2,3,4,meio
 1982,Torneio de rebaixamento,5,Democrata-SL,1,7,5,3,1,1,3,2,meio
 1982,Torneio de rebaixamento,5,Tupi,2,5,5,2,1,2,4,3,meio
-1982,Torneio de rebaixamento,5,Valeriodoce,3,5,5,2,1,2,5,5,meio
-1982,Torneio de rebaixamento,5,Caldense,4,3,5,1,1,3,4,6,meio
-1982,Torneio de rebaixamento,6,Valeriodoce,1,7,6,3,1,2,7,5,meio
-1982,Torneio de rebaixamento,6,Democrata-SL,2,7,6,3,1,2,3,3,meio
-1982,Torneio de rebaixamento,6,Caldense,3,5,6,2,1,3,5,6,meio
+1982,Torneio de rebaixamento,5,Caldense,3,3,4,1,1,2,3,4,meio
+1982,Torneio de rebaixamento,5,Valeriodoce,4,3,4,1,1,2,3,4,meio
+1982,Torneio de rebaixamento,6,Democrata-SL,1,7,6,3,1,2,3,3,meio
+1982,Torneio de rebaixamento,6,Valeriodoce,2,5,5,2,1,2,5,4,meio
+1982,Torneio de rebaixamento,6,Caldense,3,5,5,2,1,2,4,4,meio
 1982,Torneio de rebaixamento,6,Tupi,4,5,6,2,1,3,4,5,meio
 1982,Fase final,1,América-MG,1,2,1,1,0,0,2,0,titulo
 1982,Fase final,1,Atlético-MG,2,2,1,1,0,0,1,0,meio
@@ -8988,7 +8988,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2023,Primeira fase,1,Ipatinga,7,0,1,0,0,1,2,3,meio
 2023,Primeira fase,1,CA Patrocinense,8,0,1,0,0,1,1,2,meio
 2023,Primeira fase,1,Caldense,9,0,1,0,0,1,1,2,meio
-2023,Primeira fase,1,Democrata-SL,10,0,1,0,0,1,0,1,rebaixamento
+2023,Primeira fase,1,Democrata-SL,10,0,1,0,0,1,0,1,meio
 2023,Primeira fase,1,Tombense,11,0,1,0,0,1,1,3,rebaixamento
 2023,Primeira fase,1,Pouso Alegre,12,0,1,0,0,1,0,4,rebaixamento
 2023,Primeira fase,2,América-MG,1,6,2,2,0,0,6,1,meio
@@ -9000,7 +9000,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2023,Primeira fase,2,Villa Nova-MG,7,3,2,1,0,1,4,4,meio
 2023,Primeira fase,2,Caldense,8,1,2,0,1,1,3,4,meio
 2023,Primeira fase,2,Democrata-SL,9,1,2,0,1,1,0,1,meio
-2023,Primeira fase,2,Pouso Alegre,10,1,2,0,1,1,0,4,rebaixamento
+2023,Primeira fase,2,Pouso Alegre,10,1,2,0,1,1,0,4,meio
 2023,Primeira fase,2,CA Patrocinense,11,0,2,0,0,2,2,4,rebaixamento
 2023,Primeira fase,2,Tombense,12,0,2,0,0,2,2,5,rebaixamento
 2023,Primeira fase,3,América-MG,1,9,3,3,0,0,7,1,meio
@@ -9012,7 +9012,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2023,Primeira fase,3,Pouso Alegre,7,4,3,1,1,1,3,6,meio
 2023,Primeira fase,3,Tombense,8,3,3,1,0,2,5,5,meio
 2023,Primeira fase,3,Ipatinga,9,3,3,1,0,2,4,5,meio
-2023,Primeira fase,3,Democrata-SL,10,1,3,0,1,2,0,2,rebaixamento
+2023,Primeira fase,3,Democrata-SL,10,1,3,0,1,2,0,2,meio
 2023,Primeira fase,3,Caldense,11,1,3,0,1,2,3,7,rebaixamento
 2023,Primeira fase,3,CA Patrocinense,12,0,3,0,0,3,4,7,rebaixamento
 2023,Primeira fase,4,Atlético-MG,1,12,4,4,0,0,8,2,meio
@@ -9024,7 +9024,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2023,Primeira fase,4,Athletic Club,7,6,4,1,3,0,6,4,meio
 2023,Primeira fase,4,Democrata-GV,8,6,4,1,3,0,5,4,meio
 2023,Primeira fase,4,Cruzeiro,9,4,4,1,1,2,3,4,meio
-2023,Primeira fase,4,Caldense,10,1,4,0,1,3,3,8,rebaixamento
+2023,Primeira fase,4,Caldense,10,1,4,0,1,3,3,8,meio
 2023,Primeira fase,4,Democrata-SL,11,1,4,0,1,3,0,5,rebaixamento
 2023,Primeira fase,4,CA Patrocinense,12,0,4,0,0,4,5,9,rebaixamento
 2023,Primeira fase,5,América-MG,1,13,5,4,1,0,10,3,meio
@@ -9036,7 +9036,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2023,Primeira fase,5,Athletic Club,7,6,5,1,3,1,6,5,meio
 2023,Primeira fase,5,Democrata-GV,8,6,5,1,3,1,6,6,meio
 2023,Primeira fase,5,Cruzeiro,9,5,5,1,2,2,4,5,meio
-2023,Primeira fase,5,Caldense,10,4,5,1,1,3,5,9,rebaixamento
+2023,Primeira fase,5,Caldense,10,4,5,1,1,3,5,9,meio
 2023,Primeira fase,5,CA Patrocinense,11,3,5,1,0,4,6,9,rebaixamento
 2023,Primeira fase,5,Democrata-SL,12,2,5,0,2,3,2,7,rebaixamento
 2023,Primeira fase,6,Atlético-MG,1,16,6,5,1,0,11,4,meio
@@ -9048,7 +9048,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2023,Primeira fase,6,Ipatinga,7,8,6,2,2,2,8,8,meio
 2023,Primeira fase,6,Pouso Alegre,8,8,6,2,2,2,5,8,meio
 2023,Primeira fase,6,Villa Nova-MG,9,7,6,2,1,3,7,11,meio
-2023,Primeira fase,6,Caldense,10,4,6,1,1,4,7,12,rebaixamento
+2023,Primeira fase,6,Caldense,10,4,6,1,1,4,7,12,meio
 2023,Primeira fase,6,CA Patrocinense,11,3,6,1,0,5,7,11,rebaixamento
 2023,Primeira fase,6,Democrata-SL,12,3,6,0,3,3,4,9,rebaixamento
 2023,Primeira fase,7,Atlético-MG,1,17,7,5,2,0,12,5,meio
@@ -9060,7 +9060,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2023,Primeira fase,7,Ipatinga,7,9,7,2,3,2,9,9,meio
 2023,Primeira fase,7,Pouso Alegre,8,9,7,2,3,2,6,9,meio
 2023,Primeira fase,7,Tombense,9,8,7,2,2,3,10,12,meio
-2023,Primeira fase,7,CA Patrocinense,10,4,7,1,1,5,8,12,rebaixamento
+2023,Primeira fase,7,CA Patrocinense,10,4,7,1,1,5,8,12,meio
 2023,Primeira fase,7,Caldense,11,4,7,1,1,5,8,14,rebaixamento
 2023,Primeira fase,7,Democrata-SL,12,3,7,0,3,4,5,11,rebaixamento
 2023,Primeira fase,8,Atlético-MG,1,20,8,6,2,0,15,5,meio
@@ -9072,7 +9072,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2023,Primeira fase,8,Pouso Alegre,7,10,8,2,4,2,7,10,meio
 2023,Primeira fase,8,Ipatinga,8,9,8,2,3,3,9,11,meio
 2023,Primeira fase,8,Tombense,9,8,8,2,2,4,11,15,meio
-2023,Primeira fase,8,Caldense,10,5,8,1,2,5,9,15,rebaixamento
+2023,Primeira fase,8,Caldense,10,5,8,1,2,5,9,15,meio
 2023,Primeira fase,8,CA Patrocinense,11,4,8,1,1,6,8,13,rebaixamento
 2023,Primeira fase,8,Democrata-SL,12,4,8,0,4,4,6,12,rebaixamento
 2024,Primeira fase,1,América-MG,1,3,1,1,0,0,6,0,meio
@@ -9084,7 +9084,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2024,Primeira fase,1,Uberlândia,7,1,1,0,1,0,2,2,meio
 2024,Primeira fase,1,Atlético-MG,8,0,1,0,0,1,1,2,meio
 2024,Primeira fase,1,Ipatinga,9,0,1,0,0,1,1,2,meio
-2024,Primeira fase,1,Villa Nova-MG,10,0,1,0,0,1,1,2,rebaixamento
+2024,Primeira fase,1,Villa Nova-MG,10,0,1,0,0,1,1,2,meio
 2024,Primeira fase,1,Democrata-GV,11,0,1,0,0,1,1,3,rebaixamento
 2024,Primeira fase,1,Pouso Alegre,12,0,1,0,0,1,0,6,rebaixamento
 2024,Primeira fase,2,América-MG,1,6,2,2,0,0,12,1,meio
@@ -9096,7 +9096,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2024,Primeira fase,2,Villa Nova-MG,7,3,2,1,0,1,3,2,meio
 2024,Primeira fase,2,Itabirito FC,8,3,2,1,0,1,3,3,meio
 2024,Primeira fase,2,Uberlândia,9,2,2,0,2,0,3,3,meio
-2024,Primeira fase,2,Ipatinga,10,0,2,0,0,2,2,8,rebaixamento
+2024,Primeira fase,2,Ipatinga,10,0,2,0,0,2,2,8,meio
 2024,Primeira fase,2,Democrata-GV,11,0,2,0,0,2,1,7,rebaixamento
 2024,Primeira fase,2,Pouso Alegre,12,0,2,0,0,2,1,8,rebaixamento
 2024,Primeira fase,3,América-MG,1,7,3,2,1,0,12,1,meio
@@ -9108,7 +9108,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2024,Primeira fase,3,Itabirito FC,7,4,3,1,1,1,3,3,meio
 2024,Primeira fase,3,Atlético-MG,8,3,3,1,0,2,5,4,meio
 2024,Primeira fase,3,Ipatinga,9,3,3,1,0,2,3,8,meio
-2024,Primeira fase,3,Democrata-GV,10,3,3,1,0,2,2,7,rebaixamento
+2024,Primeira fase,3,Democrata-GV,10,3,3,1,0,2,2,7,meio
 2024,Primeira fase,3,Uberlândia,11,2,3,0,2,1,3,4,rebaixamento
 2024,Primeira fase,3,Pouso Alegre,12,0,3,0,0,3,1,9,rebaixamento
 2024,Primeira fase,4,América-MG,1,10,4,3,1,0,14,1,meio
@@ -9120,7 +9120,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2024,Primeira fase,4,Itabirito FC,7,4,4,1,1,2,3,5,meio
 2024,Primeira fase,4,CA Patrocinense,8,4,4,1,1,2,3,6,meio
 2024,Primeira fase,4,Ipatinga,9,4,4,1,1,2,6,11,meio
-2024,Primeira fase,4,Democrata-GV,10,4,4,1,1,2,4,9,rebaixamento
+2024,Primeira fase,4,Democrata-GV,10,4,4,1,1,2,4,9,meio
 2024,Primeira fase,4,Pouso Alegre,11,3,4,1,0,3,3,9,rebaixamento
 2024,Primeira fase,4,Uberlândia,12,2,4,0,2,2,3,6,rebaixamento
 2024,Primeira fase,5,América-MG,1,13,5,4,1,0,16,1,meio
@@ -9132,7 +9132,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2024,Primeira fase,5,Itabirito FC,7,7,5,2,1,2,5,6,meio
 2024,Primeira fase,5,CA Patrocinense,8,7,5,2,1,2,5,7,meio
 2024,Primeira fase,5,Pouso Alegre,9,6,5,2,0,3,4,9,meio
-2024,Primeira fase,5,Ipatinga,10,4,5,1,1,3,7,13,rebaixamento
+2024,Primeira fase,5,Ipatinga,10,4,5,1,1,3,7,13,meio
 2024,Primeira fase,5,Democrata-GV,11,4,5,1,1,3,4,10,rebaixamento
 2024,Primeira fase,5,Uberlândia,12,2,5,0,2,3,4,8,rebaixamento
 2024,Primeira fase,6,América-MG,1,14,6,4,2,0,16,1,meio
@@ -9144,7 +9144,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2024,Primeira fase,6,Itabirito FC,7,7,6,2,1,3,5,8,meio
 2024,Primeira fase,6,CA Patrocinense,8,7,6,2,1,3,5,11,meio
 2024,Primeira fase,6,Pouso Alegre,9,6,6,2,0,4,5,13,meio
-2024,Primeira fase,6,Uberlândia,10,5,6,1,2,3,5,8,rebaixamento
+2024,Primeira fase,6,Uberlândia,10,5,6,1,2,3,5,8,meio
 2024,Primeira fase,6,Ipatinga,11,4,6,1,1,4,7,14,rebaixamento
 2024,Primeira fase,6,Democrata-GV,12,4,6,1,1,4,5,13,rebaixamento
 2024,Primeira fase,7,Cruzeiro,1,16,7,5,1,1,13,5,meio
@@ -9156,7 +9156,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2024,Primeira fase,7,Itabirito FC,7,8,7,2,2,3,7,10,meio
 2024,Primeira fase,7,Villa Nova-MG,8,8,7,2,2,3,8,12,meio
 2024,Primeira fase,7,CA Patrocinense,9,8,7,2,2,3,7,13,meio
-2024,Primeira fase,7,Ipatinga,10,7,7,2,1,4,9,14,rebaixamento
+2024,Primeira fase,7,Ipatinga,10,7,7,2,1,4,9,14,meio
 2024,Primeira fase,7,Pouso Alegre,11,6,7,2,0,5,5,15,rebaixamento
 2024,Primeira fase,7,Democrata-GV,12,4,7,1,1,5,5,15,rebaixamento
 2024,Primeira fase,8,Cruzeiro,1,19,8,6,1,1,15,5,meio
@@ -9168,7 +9168,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2024,Primeira fase,8,Itabirito FC,7,8,8,2,2,4,8,12,meio
 2024,Primeira fase,8,Uberlândia,8,8,8,2,2,4,7,11,meio
 2024,Primeira fase,8,Villa Nova-MG,9,8,8,2,2,4,9,14,meio
-2024,Primeira fase,8,CA Patrocinense,10,8,8,2,2,4,7,14,rebaixamento
+2024,Primeira fase,8,CA Patrocinense,10,8,8,2,2,4,7,14,meio
 2024,Primeira fase,8,Ipatinga,11,7,8,2,1,5,9,17,rebaixamento
 2024,Primeira fase,8,Democrata-GV,12,7,8,2,1,5,7,16,rebaixamento
 2025,Primeira fase,1,Athletic Club,1,3,1,1,0,0,1,0,meio

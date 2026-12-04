@@ -13,7 +13,7 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1926,1926,1926,Campeonato Mineiro,6,2,pontos corridos,Atlético-MG,Palmeiras-MG,,RSSSF Brasil + ogol,
 1927,1927,1927,Campeonato Mineiro,11,2,pontos corridos,Atlético-MG,América-MG,,RSSSF Brasil + ogol,
 1928,1928,1928,Campeonato Mineiro,9,2,pontos corridos,Cruzeiro,Atlético-MG,,RSSSF Brasil + ogol,
-1929,1929,1929,Campeonato Mineiro,10,2,pontos corridos,Cruzeiro,Atlético-MG,,RSSSF Brasil + ogol,
+1929,1929,1929,Campeonato Mineiro,10,2,mata-mata + pontos corridos,Cruzeiro,Atlético-MG,,RSSSF Brasil + ogol,
 1930,1930,1930,Campeonato Mineiro,7,2,pontos corridos,Cruzeiro,América-MG,,RSSSF Brasil + ogol,
 1931,1931,1931,Campeonato Mineiro,7,2,pontos corridos + mata-mata,Atlético-MG,Cruzeiro,,RSSSF Brasil + ogol,
 1932 LMDT,1932,1932,Campeonato Mineiro (LMDT),8,2,pontos corridos,Atlético-MG,Retiro,,RSSSF Brasil + ogol,"torneio da LMDT (Liga Mineira de Desportos Terrestres); no mesmo ano a AMEG fez o seu (""1932 AMEG""), e a FMF reconhece os dois campeões"
@@ -37,7 +37,7 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1949,1949,1949,Campeonato Mineiro,7,2,pontos corridos,Atlético-MG,América-MG,,RSSSF Brasil + ogol,
 1950,1950,1950,Campeonato Mineiro,7,2,pontos corridos,Atlético-MG,Siderúrgica,,RSSSF Brasil + ogol,
 1951,1951,1951,Campeonato Mineiro,8,2,pontos corridos + mata-mata,Villa Nova-MG,Atlético-MG,,RSSSF Brasil + ogol,
-1952,1952,1952,Campeonato Mineiro,9,2,pontos corridos + mata-mata + pontos corridos,Atlético-MG,Siderúrgica,,RSSSF Brasil + ogol,
+1952,1952,1952,Campeonato Mineiro,9,2,pontos corridos + mata-mata + pontos corridos,Atlético-MG,América-MG,,RSSSF Brasil + ogol,
 1953,1953,1953,Campeonato Mineiro,10,2,pontos corridos + mata-mata,Atlético-MG,Villa Nova-MG,,RSSSF Brasil + ogol,
 1954,1954,1954,Campeonato Mineiro,9,2,pontos corridos + mata-mata + pontos corridos + mata-mata + pontos corridos + mata-mata,Atlético-MG,Cruzeiro,,RSSSF Brasil + ogol,
 1955,1955,1955,Campeonato Mineiro,9,2,pontos corridos + mata-mata + pontos corridos,Atlético-MG,Democrata-SL,,RSSSF Brasil + ogol,

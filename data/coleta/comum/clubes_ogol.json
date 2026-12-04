@@ -935,7 +935,8 @@
   "uf": "PE",
   "cidade": "Vitória de Santo Antão",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-pe-1"
   ]
  },
  "17155": {
@@ -6955,7 +6956,8 @@
   "uf": "PE",
   "cidade": "Paulista",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-pe-1"
   ]
  },
  "67119": {
@@ -11995,6 +11997,14 @@
  },
  "rs-rs1-osorio-d-pedrito": {
   "clube": "Osório(???) - D. Pedrito",
+  "uf": "RS",
+  "cidade": null,
+  "competicoes": [
+   "bra-rs-1"
+  ]
+ },
+ "rs-rs1-osorio-de-dom-pedrito": {
+  "clube": "Osório de Dom Pedrito",
   "uf": "RS",
   "cidade": null,
   "competicoes": [

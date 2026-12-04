@@ -245,7 +245,7 @@ até 10 dias de diferença), vale o ogol: a RSSSF escreve o confronto do ponto d
 - ida e volta de Castanhal x Ponte Preta vinham com a mesma data (2001-03-14); ficam 2001-03-14, 2001-03-21 (da página)
 - 2 disputas de pênaltis tiradas do placar do ogol ou da nota da página (revisão CB-008)
 - fases pela chave do mata-mata (Primeira fase 32 / Segunda fase 16 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: First Round → Primeira fase (58); Third Round → Oitavas de final (16)
-- 11 datas corrigidas (datas_corrigidas.csv; ex.: América-MG x Goiânia 2001-03-21 -> 2001-03-14, ogol e Bola n@ Área contra a RSSSF (QC-006))
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Internacional x Fortaleza 2001-04-26 -> 2001-04-25, ogol e Bola n@ Área contra a RSSSF (QC-006))
 
 ### 2002
 
@@ -424,7 +424,7 @@ até 10 dias de diferença), vale o ogol: a RSSSF escreve o confronto do ponto d
 
 ### 2019
 
-- jogo anulado fica de fora (1): Aparecidense/GO 1-0 Ponte Preta/SP — jogo anulado pelo STJD; vale o 2-0 de 03/04 (revisão CB-007)
+- jogo anulado fica de fora (0): Aparecidense/GO 1-0 Ponte Preta/SP — jogo anulado pelo STJD; vale o 2-0 de 03/04 (revisão CB-007)
 - 60 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
 - fases pela chave do mata-mata (Primeira fase 40 / Segunda fase 20 / Terceira fase 10 / Quarta fase 5 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: Fifth Phase → Oitavas de final (16); Sixth Phase → Quartas de final (8)
 

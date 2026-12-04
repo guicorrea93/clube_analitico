@@ -27,12 +27,12 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1910,Fase única,,4,Riachuelo,Riachuelo-RJ,10,3,0,7,16,37,6,https://rsssfbrasil.com/tablesr/rj1910.htm
 1910,Fase única,,5,Rio Cricket,Rio Cricket,10,2,1,7,4,26,5,https://rsssfbrasil.com/tablesr/rj1910.htm
 1910,Fase única,,6,Haddock Lobo,Haddock Lobo,10,1,0,9,11,50,2,https://rsssfbrasil.com/tablesr/rj1910.htm
-1912 AFRJ,1° TURNO,,3,Paulistano F. C,Paulistano-RJ,5,2,1,2,9,12,5,https://rsssfbrasil.com/tablesr/rj1912.htm
-1912 AFRJ,1° TURNO,,4,Germânia F. C,Germânia-RJ,5,1,1,3,8,16,3,https://rsssfbrasil.com/tablesr/rj1912.htm
-1912 AFRJ,1° TURNO,,7,Petropolitano F. C,Petropolitano F.C,3,1,1,1,9,4,3,https://rsssfbrasil.com/tablesr/rj1912.htm
-1912 AFRJ,2° TURNO,,2,S. C. Americano,SC Americano-RJ,10,8,1,1,46,12,17,https://rsssfbrasil.com/tablesr/rj1912.htm
-1912 AFRJ,2° TURNO,,3,Paulistano F. C,Paulistano-RJ,10,4,2,4,17,26,10,https://rsssfbrasil.com/tablesr/rj1912.htm
-1912 AFRJ,2° TURNO,,4,Germânia F. C,Germânia-RJ,10,3,1,6,12,33,7,https://rsssfbrasil.com/tablesr/rj1912.htm
+1912 AFRJ,1º Turno,,3,Paulistano F. C,Paulistano-RJ,5,2,1,2,9,12,5,https://rsssfbrasil.com/tablesr/rj1912.htm
+1912 AFRJ,1º Turno,,4,Germânia F. C,Germânia-RJ,5,1,1,3,8,16,3,https://rsssfbrasil.com/tablesr/rj1912.htm
+1912 AFRJ,1º Turno,,7,Petropolitano F. C,Petropolitano F.C,3,1,1,1,9,4,3,https://rsssfbrasil.com/tablesr/rj1912.htm
+1912 AFRJ,2º Turno,,2,S. C. Americano,SC Americano-RJ,10,8,1,1,46,12,17,https://rsssfbrasil.com/tablesr/rj1912.htm
+1912 AFRJ,2º Turno,,3,Paulistano F. C,Paulistano-RJ,10,4,2,4,17,26,10,https://rsssfbrasil.com/tablesr/rj1912.htm
+1912 AFRJ,2º Turno,,4,Germânia F. C,Germânia-RJ,10,3,1,6,12,33,7,https://rsssfbrasil.com/tablesr/rj1912.htm
 1913,2º Turno,,1,América,América-RJ,15,12,0,3,40,12,24,https://rsssfbrasil.com/tablesr/rj1913.htm
 1913,2º Turno,,2,Botafogo,Botafogo,15,10,2,3,33,12,22,https://rsssfbrasil.com/tablesr/rj1913.htm
 1913,2º Turno,,2,Flamengo,Flamengo,15,10,2,3,43,13,22,https://rsssfbrasil.com/tablesr/rj1913.htm
@@ -787,14 +787,14 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1972,2º Turno,,6,América,América-RJ,7,1,4,2,2,3,6,https://rsssfbrasil.com/tablesr/rj1972.htm
 1972,2º Turno,,7,Botafogo,Botafogo,7,2,1,4,9,8,5,https://rsssfbrasil.com/tablesr/rj1972.htm
 1972,2º Turno,,8,Olaria,Olaria,7,0,3,4,2,7,3,https://rsssfbrasil.com/tablesr/rj1972.htm
-1972,3º Turno (Taça José de Albuquerque),,1,Vasco,Vasco,7,4,3,0,4,0,11,https://rsssfbrasil.com/tablesr/rj1972.htm
-1972,3º Turno (Taça José de Albuquerque),,2,Botafogo,Botafogo,7,4,2,1,5,2,10,https://rsssfbrasil.com/tablesr/rj1972.htm
-1972,3º Turno (Taça José de Albuquerque),,3,Flamengo,Flamengo,7,3,3,1,8,5,9,https://rsssfbrasil.com/tablesr/rj1972.htm
-1972,3º Turno (Taça José de Albuquerque),,4,América,América-RJ,7,3,2,2,7,3,8,https://rsssfbrasil.com/tablesr/rj1972.htm
-1972,3º Turno (Taça José de Albuquerque),,5,Olaria,Olaria,7,3,2,2,4,3,8,https://rsssfbrasil.com/tablesr/rj1972.htm
-1972,3º Turno (Taça José de Albuquerque),,6,Bonsucesso,Bonsucesso,7,3,0,4,5,6,6,https://rsssfbrasil.com/tablesr/rj1972.htm
-1972,3º Turno (Taça José de Albuquerque),,7,Fluminense,Fluminense,7,1,1,5,1,6,3,https://rsssfbrasil.com/tablesr/rj1972.htm
-1972,3º Turno (Taça José de Albuquerque),,8,São Cristóvão,São Cristóvão,7,0,1,6,3,12,1,https://rsssfbrasil.com/tablesr/rj1972.htm
+1972,3º Turno,,1,Vasco,Vasco,7,4,3,0,4,0,11,https://rsssfbrasil.com/tablesr/rj1972.htm
+1972,3º Turno,,2,Botafogo,Botafogo,7,4,2,1,5,2,10,https://rsssfbrasil.com/tablesr/rj1972.htm
+1972,3º Turno,,3,Flamengo,Flamengo,7,3,3,1,8,5,9,https://rsssfbrasil.com/tablesr/rj1972.htm
+1972,3º Turno,,4,América,América-RJ,7,3,2,2,7,3,8,https://rsssfbrasil.com/tablesr/rj1972.htm
+1972,3º Turno,,5,Olaria,Olaria,7,3,2,2,4,3,8,https://rsssfbrasil.com/tablesr/rj1972.htm
+1972,3º Turno,,6,Bonsucesso,Bonsucesso,7,3,0,4,5,6,6,https://rsssfbrasil.com/tablesr/rj1972.htm
+1972,3º Turno,,7,Fluminense,Fluminense,7,1,1,5,1,6,3,https://rsssfbrasil.com/tablesr/rj1972.htm
+1972,3º Turno,,8,São Cristóvão,São Cristóvão,7,0,1,6,3,12,1,https://rsssfbrasil.com/tablesr/rj1972.htm
 1972,Fase final,,1,Flamengo,Flamengo,2,2,0,0,3,1,4,https://rsssfbrasil.com/tablesr/rj1972.htm
 1972,Fase final,,2,Fluminense,Fluminense,2,1,0,1,3,2,2,https://rsssfbrasil.com/tablesr/rj1972.htm
 1972,Fase final,,3,Vasco,Vasco,2,0,0,2,0,3,0,https://rsssfbrasil.com/tablesr/rj1972.htm
@@ -846,14 +846,14 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1974,Primeira fase,,6,Madureira,Madureira,7,2,0,5,7,15,4,https://rsssfbrasil.com/tablesr/rj1974.htm
 1974,Primeira fase,,7,Bonsucesso,Bonsucesso,7,1,2,4,4,12,4,https://rsssfbrasil.com/tablesr/rj1974.htm
 1974,Primeira fase,,8,Campo Grande,Campo Grande-RJ,7,0,2,5,2,10,2,https://rsssfbrasil.com/tablesr/rj1974.htm
-1974,3º Turno (Taça Pedro Magalhães Corrêa),,1,Flamengo,Flamengo,7,5,1,1,11,6,11,https://rsssfbrasil.com/tablesr/rj1974.htm
-1974,3º Turno (Taça Pedro Magalhães Corrêa),,2,Vasco,Vasco,7,4,2,1,14,8,10,https://rsssfbrasil.com/tablesr/rj1974.htm
-1974,3º Turno (Taça Pedro Magalhães Corrêa),,3,América,América-RJ,7,5,0,2,12,8,10,https://rsssfbrasil.com/tablesr/rj1974.htm
-1974,3º Turno (Taça Pedro Magalhães Corrêa),,4,Botafogo,Botafogo,7,2,3,2,11,9,7,https://rsssfbrasil.com/tablesr/rj1974.htm
-1974,3º Turno (Taça Pedro Magalhães Corrêa),,5,Campo Grande,Campo Grande-RJ,7,2,3,2,5,7,7,https://rsssfbrasil.com/tablesr/rj1974.htm
-1974,3º Turno (Taça Pedro Magalhães Corrêa),,6,Fluminense,Fluminense,7,1,3,3,3,6,5,https://rsssfbrasil.com/tablesr/rj1974.htm
-1974,3º Turno (Taça Pedro Magalhães Corrêa),,7,Bonsucesso,Bonsucesso,7,1,2,4,6,9,4,https://rsssfbrasil.com/tablesr/rj1974.htm
-1974,3º Turno (Taça Pedro Magalhães Corrêa),,8,Madureira,Madureira,7,0,2,5,3,12,2,https://rsssfbrasil.com/tablesr/rj1974.htm
+1974,3º Turno,,1,Flamengo,Flamengo,7,5,1,1,11,6,11,https://rsssfbrasil.com/tablesr/rj1974.htm
+1974,3º Turno,,2,Vasco,Vasco,7,4,2,1,14,8,10,https://rsssfbrasil.com/tablesr/rj1974.htm
+1974,3º Turno,,3,América,América-RJ,7,5,0,2,12,8,10,https://rsssfbrasil.com/tablesr/rj1974.htm
+1974,3º Turno,,4,Botafogo,Botafogo,7,2,3,2,11,9,7,https://rsssfbrasil.com/tablesr/rj1974.htm
+1974,3º Turno,,5,Campo Grande,Campo Grande-RJ,7,2,3,2,5,7,7,https://rsssfbrasil.com/tablesr/rj1974.htm
+1974,3º Turno,,6,Fluminense,Fluminense,7,1,3,3,3,6,5,https://rsssfbrasil.com/tablesr/rj1974.htm
+1974,3º Turno,,7,Bonsucesso,Bonsucesso,7,1,2,4,6,9,4,https://rsssfbrasil.com/tablesr/rj1974.htm
+1974,3º Turno,,8,Madureira,Madureira,7,0,2,5,3,12,2,https://rsssfbrasil.com/tablesr/rj1974.htm
 1974,Fase final,,1,Flamengo,Flamengo,2,1,1,0,2,1,3,https://rsssfbrasil.com/tablesr/rj1974.htm
 1974,Fase final,,2,Vasco,Vasco,2,0,2,0,2,2,2,https://rsssfbrasil.com/tablesr/rj1974.htm
 1974,Fase final,,3,América,América-RJ,2,0,1,1,3,4,1,https://rsssfbrasil.com/tablesr/rj1974.htm
@@ -881,14 +881,14 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1975,2º Turno,,10,Campo Grande,Campo Grande-RJ,11,2,2,7,6,16,6,https://rsssfbrasil.com/tablesr/rj1975.htm
 1975,2º Turno,,11,Bonsucesso,Bonsucesso,11,0,5,6,7,18,5,https://rsssfbrasil.com/tablesr/rj1975.htm
 1975,2º Turno,,12,São Cristóvão,São Cristóvão,11,0,5,6,6,17,5,https://rsssfbrasil.com/tablesr/rj1975.htm
-1975,3º Turno (Taça Danilo Leal Carneiro),,1,Vasco,Vasco,7,6,0,1,19,7,12,https://rsssfbrasil.com/tablesr/rj1975.htm
-1975,3º Turno (Taça Danilo Leal Carneiro),,2,Flamengo,Flamengo,7,6,0,1,22,6,12,https://rsssfbrasil.com/tablesr/rj1975.htm
-1975,3º Turno (Taça Danilo Leal Carneiro),,3,América,América-RJ,7,4,1,2,11,6,9,https://rsssfbrasil.com/tablesr/rj1975.htm
-1975,3º Turno (Taça Danilo Leal Carneiro),,4,Fluminense,Fluminense,7,4,1,2,9,5,9,https://rsssfbrasil.com/tablesr/rj1975.htm
-1975,3º Turno (Taça Danilo Leal Carneiro),,5,Botafogo,Botafogo,7,4,0,3,10,8,8,https://rsssfbrasil.com/tablesr/rj1975.htm
-1975,3º Turno (Taça Danilo Leal Carneiro),,6,Madureira,Madureira,7,2,0,5,8,19,4,https://rsssfbrasil.com/tablesr/rj1975.htm
-1975,3º Turno (Taça Danilo Leal Carneiro),,7,Portuguesa,Portuguesa-RJ,7,1,0,6,4,14,2,https://rsssfbrasil.com/tablesr/rj1975.htm
-1975,3º Turno (Taça Danilo Leal Carneiro),,8,Bangu,Bangu,7,0,0,7,1,19,0,https://rsssfbrasil.com/tablesr/rj1975.htm
+1975,3º Turno,,1,Vasco,Vasco,7,6,0,1,19,7,12,https://rsssfbrasil.com/tablesr/rj1975.htm
+1975,3º Turno,,2,Flamengo,Flamengo,7,6,0,1,22,6,12,https://rsssfbrasil.com/tablesr/rj1975.htm
+1975,3º Turno,,3,América,América-RJ,7,4,1,2,11,6,9,https://rsssfbrasil.com/tablesr/rj1975.htm
+1975,3º Turno,,4,Fluminense,Fluminense,7,4,1,2,9,5,9,https://rsssfbrasil.com/tablesr/rj1975.htm
+1975,3º Turno,,5,Botafogo,Botafogo,7,4,0,3,10,8,8,https://rsssfbrasil.com/tablesr/rj1975.htm
+1975,3º Turno,,6,Madureira,Madureira,7,2,0,5,8,19,4,https://rsssfbrasil.com/tablesr/rj1975.htm
+1975,3º Turno,,7,Portuguesa,Portuguesa-RJ,7,1,0,6,4,14,2,https://rsssfbrasil.com/tablesr/rj1975.htm
+1975,3º Turno,,8,Bangu,Bangu,7,0,0,7,1,19,0,https://rsssfbrasil.com/tablesr/rj1975.htm
 1975,Fase final,,1,Fluminense,Fluminense,2,1,0,1,4,2,2,https://rsssfbrasil.com/tablesr/rj1975.htm
 1975,Fase final,,2,Botafogo,Botafogo,2,1,0,1,1,2,2,https://rsssfbrasil.com/tablesr/rj1975.htm
 1975,Fase final,,3,Vasco,Vasco,2,1,0,1,3,4,2,https://rsssfbrasil.com/tablesr/rj1975.htm
@@ -1115,18 +1115,18 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1981,2º Turno,,10,Olaria,Olaria,11,1,3,7,6,18,5,https://rsssfbrasil.com/tablesr/rj1981.htm
 1981,2º Turno,,11,Americano,Americano-RJ,11,1,2,8,9,18,4,https://rsssfbrasil.com/tablesr/rj1981.htm
 1981,2º Turno,,12,Madureira,Madureira,11,0,4,7,4,22,4,https://rsssfbrasil.com/tablesr/rj1981.htm
-1981,3º Turno (Taça Sylvio Corrêa Pacheco),,1,Flamengo,Flamengo,10,8,2,0,34,5,18,https://rsssfbrasil.com/tablesr/rj1981.htm
-1981,3º Turno (Taça Sylvio Corrêa Pacheco),,2,Vasco,Vasco,10,6,3,1,20,10,15,https://rsssfbrasil.com/tablesr/rj1981.htm
-1981,3º Turno (Taça Sylvio Corrêa Pacheco),,3,Fluminense,Fluminense,11,6,2,3,23,15,14,https://rsssfbrasil.com/tablesr/rj1981.htm
-1981,3º Turno (Taça Sylvio Corrêa Pacheco),,4,Botafogo,Botafogo,11,6,2,3,17,13,14,https://rsssfbrasil.com/tablesr/rj1981.htm
-1981,3º Turno (Taça Sylvio Corrêa Pacheco),,5,Bangu,Bangu,11,4,4,3,12,9,12,https://rsssfbrasil.com/tablesr/rj1981.htm
-1981,3º Turno (Taça Sylvio Corrêa Pacheco),,6,Americano,Americano-RJ,11,5,1,5,11,19,11,https://rsssfbrasil.com/tablesr/rj1981.htm
-1981,3º Turno (Taça Sylvio Corrêa Pacheco),,7,Madureira,Madureira,11,4,3,4,9,16,11,https://rsssfbrasil.com/tablesr/rj1981.htm
-1981,3º Turno (Taça Sylvio Corrêa Pacheco),,8,Volta Redonda,Volta Redonda,11,3,4,4,13,17,10,https://rsssfbrasil.com/tablesr/rj1981.htm
-1981,3º Turno (Taça Sylvio Corrêa Pacheco),,9,Campo Grande,Campo Grande-RJ,11,3,3,5,6,12,9,https://rsssfbrasil.com/tablesr/rj1981.htm
-1981,3º Turno (Taça Sylvio Corrêa Pacheco),,10,Serrano,Serrano,11,2,3,6,9,15,7,https://rsssfbrasil.com/tablesr/rj1981.htm
-1981,3º Turno (Taça Sylvio Corrêa Pacheco),,11,América,América-RJ,11,2,3,6,8,18,7,https://rsssfbrasil.com/tablesr/rj1981.htm
-1981,3º Turno (Taça Sylvio Corrêa Pacheco),,12,Olaria,Olaria,11,1,0,10,5,18,2,https://rsssfbrasil.com/tablesr/rj1981.htm
+1981,3º Turno,,1,Flamengo,Flamengo,10,8,2,0,34,5,18,https://rsssfbrasil.com/tablesr/rj1981.htm
+1981,3º Turno,,2,Vasco,Vasco,10,6,3,1,20,10,15,https://rsssfbrasil.com/tablesr/rj1981.htm
+1981,3º Turno,,3,Fluminense,Fluminense,11,6,2,3,23,15,14,https://rsssfbrasil.com/tablesr/rj1981.htm
+1981,3º Turno,,4,Botafogo,Botafogo,11,6,2,3,17,13,14,https://rsssfbrasil.com/tablesr/rj1981.htm
+1981,3º Turno,,5,Bangu,Bangu,11,4,4,3,12,9,12,https://rsssfbrasil.com/tablesr/rj1981.htm
+1981,3º Turno,,6,Americano,Americano-RJ,11,5,1,5,11,19,11,https://rsssfbrasil.com/tablesr/rj1981.htm
+1981,3º Turno,,7,Madureira,Madureira,11,4,3,4,9,16,11,https://rsssfbrasil.com/tablesr/rj1981.htm
+1981,3º Turno,,8,Volta Redonda,Volta Redonda,11,3,4,4,13,17,10,https://rsssfbrasil.com/tablesr/rj1981.htm
+1981,3º Turno,,9,Campo Grande,Campo Grande-RJ,11,3,3,5,6,12,9,https://rsssfbrasil.com/tablesr/rj1981.htm
+1981,3º Turno,,10,Serrano,Serrano,11,2,3,6,9,15,7,https://rsssfbrasil.com/tablesr/rj1981.htm
+1981,3º Turno,,11,América,América-RJ,11,2,3,6,8,18,7,https://rsssfbrasil.com/tablesr/rj1981.htm
+1981,3º Turno,,12,Olaria,Olaria,11,1,0,10,5,18,2,https://rsssfbrasil.com/tablesr/rj1981.htm
 1982,1º Turno,,1,Flamengo,Flamengo,11,8,2,1,33,9,18,https://rsssfbrasil.com/tablesr/rj1982.htm
 1982,1º Turno,,2,Vasco,Vasco,11,8,2,1,20,6,18,https://rsssfbrasil.com/tablesr/rj1982.htm
 1982,1º Turno,,3,Bangu,Bangu,11,4,5,2,12,8,13,https://rsssfbrasil.com/tablesr/rj1982.htm
@@ -1166,18 +1166,18 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1983,1º Turno,,10,Americano,Americano-RJ,11,2,4,5,4,11,8,https://rsssfbrasil.com/tablesr/rj1983.htm
 1983,1º Turno,,11,Bonsucesso,Bonsucesso,11,1,6,4,9,13,8,https://rsssfbrasil.com/tablesr/rj1983.htm
 1983,1º Turno,,12,São Cristóvão,São Cristóvão,11,0,1,10,2,19,1,https://rsssfbrasil.com/tablesr/rj1983.htm
-1983,Taça Rio de Janeiro winner qualified to the final playoff,,1,Flamengo,Flamengo,11,9,0,2,23,6,18,https://rsssfbrasil.com/tablesr/rj1983.htm
-1983,Taça Rio de Janeiro winner qualified to the final playoff,,2,Bangu,Bangu,11,8,2,1,22,6,18,https://rsssfbrasil.com/tablesr/rj1983.htm
-1983,Taça Rio de Janeiro winner qualified to the final playoff,,3,América,América-RJ,11,6,3,2,20,8,15,https://rsssfbrasil.com/tablesr/rj1983.htm
-1983,Taça Rio de Janeiro winner qualified to the final playoff,,4,Goytacaz,Goytacaz,11,5,2,4,8,10,12,https://rsssfbrasil.com/tablesr/rj1983.htm
-1983,Taça Rio de Janeiro winner qualified to the final playoff,,5,Americano,Americano-RJ,11,3,5,3,8,9,11,https://rsssfbrasil.com/tablesr/rj1983.htm
-1983,Taça Rio de Janeiro winner qualified to the final playoff,,6,Campo Grande,Campo Grande-RJ,11,3,5,3,7,9,11,https://rsssfbrasil.com/tablesr/rj1983.htm
-1983,Taça Rio de Janeiro winner qualified to the final playoff,,7,Vasco,Vasco,11,3,4,4,12,12,10,https://rsssfbrasil.com/tablesr/rj1983.htm
-1983,Taça Rio de Janeiro winner qualified to the final playoff,,8,Botafogo,Botafogo,11,2,6,3,7,8,10,https://rsssfbrasil.com/tablesr/rj1983.htm
-1983,Taça Rio de Janeiro winner qualified to the final playoff,,9,Volta Redonda,Volta Redonda,11,3,3,5,10,13,9,https://rsssfbrasil.com/tablesr/rj1983.htm
-1983,Taça Rio de Janeiro winner qualified to the final playoff,,10,Fluminense,Fluminense,11,3,3,5,9,11,9,https://rsssfbrasil.com/tablesr/rj1983.htm
-1983,Taça Rio de Janeiro winner qualified to the final playoff,,11,Bonsucesso,Bonsucesso,11,2,2,7,10,18,6,https://rsssfbrasil.com/tablesr/rj1983.htm
-1983,Taça Rio de Janeiro winner qualified to the final playoff,,12,São Cristóvão,São Cristóvão,11,0,3,8,0,26,3,https://rsssfbrasil.com/tablesr/rj1983.htm
+1983,2º Turno,,1,Flamengo,Flamengo,11,9,0,2,23,6,18,https://rsssfbrasil.com/tablesr/rj1983.htm
+1983,2º Turno,,2,Bangu,Bangu,11,8,2,1,22,6,18,https://rsssfbrasil.com/tablesr/rj1983.htm
+1983,2º Turno,,3,América,América-RJ,11,6,3,2,20,8,15,https://rsssfbrasil.com/tablesr/rj1983.htm
+1983,2º Turno,,4,Goytacaz,Goytacaz,11,5,2,4,8,10,12,https://rsssfbrasil.com/tablesr/rj1983.htm
+1983,2º Turno,,5,Americano,Americano-RJ,11,3,5,3,8,9,11,https://rsssfbrasil.com/tablesr/rj1983.htm
+1983,2º Turno,,6,Campo Grande,Campo Grande-RJ,11,3,5,3,7,9,11,https://rsssfbrasil.com/tablesr/rj1983.htm
+1983,2º Turno,,7,Vasco,Vasco,11,3,4,4,12,12,10,https://rsssfbrasil.com/tablesr/rj1983.htm
+1983,2º Turno,,8,Botafogo,Botafogo,11,2,6,3,7,8,10,https://rsssfbrasil.com/tablesr/rj1983.htm
+1983,2º Turno,,9,Volta Redonda,Volta Redonda,11,3,3,5,10,13,9,https://rsssfbrasil.com/tablesr/rj1983.htm
+1983,2º Turno,,10,Fluminense,Fluminense,11,3,3,5,9,11,9,https://rsssfbrasil.com/tablesr/rj1983.htm
+1983,2º Turno,,11,Bonsucesso,Bonsucesso,11,2,2,7,10,18,6,https://rsssfbrasil.com/tablesr/rj1983.htm
+1983,2º Turno,,12,São Cristóvão,São Cristóvão,11,0,3,8,0,26,3,https://rsssfbrasil.com/tablesr/rj1983.htm
 1983,Primeira fase,,1,Bangu,Bangu,22,14,5,3,41,16,33,https://rsssfbrasil.com/tablesr/rj1983.htm
 1983,Primeira fase,,2,América,América-RJ,22,13,5,4,38,21,31,https://rsssfbrasil.com/tablesr/rj1983.htm
 1983,Primeira fase,,3,Fluminense,Fluminense,22,12,5,5,29,14,29,https://rsssfbrasil.com/tablesr/rj1983.htm
@@ -1307,10 +1307,10 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1987,2º Turno,,12,Mesquita,Mesquita,13,2,4,7,6,21,8,https://rsssfbrasil.com/tablesr/rj1987.htm
 1987,2º Turno,,13,Campo Grande,Campo Grande-RJ,13,2,1,10,5,17,5,https://rsssfbrasil.com/tablesr/rj1987.htm
 1987,2º Turno,,14,Portuguesa,Portuguesa-RJ,13,1,1,11,11,32,3,https://rsssfbrasil.com/tablesr/rj1987.htm
-1987,3º Turno (Taça Euzëbio de Andrade),,1,Flamengo,Flamengo,3,1,2,0,3,2,4,https://rsssfbrasil.com/tablesr/rj1987.htm
-1987,3º Turno (Taça Euzëbio de Andrade),,2,Vasco,Vasco,3,1,1,1,3,2,3,https://rsssfbrasil.com/tablesr/rj1987.htm
-1987,3º Turno (Taça Euzëbio de Andrade),,3,Bangu,Bangu,3,0,2,1,3,6,2,https://rsssfbrasil.com/tablesr/rj1987.htm
-1987,3º Turno (Taça Euzëbio de Andrade),,4,Fluminense,Fluminense,3,1,1,1,3,2,-2,https://rsssfbrasil.com/tablesr/rj1987.htm
+1987,3º Turno,,1,Flamengo,Flamengo,3,1,2,0,3,2,4,https://rsssfbrasil.com/tablesr/rj1987.htm
+1987,3º Turno,,2,Vasco,Vasco,3,1,1,1,3,2,3,https://rsssfbrasil.com/tablesr/rj1987.htm
+1987,3º Turno,,3,Bangu,Bangu,3,0,2,1,3,6,2,https://rsssfbrasil.com/tablesr/rj1987.htm
+1987,3º Turno,,4,Fluminense,Fluminense,3,1,1,1,3,2,-2,https://rsssfbrasil.com/tablesr/rj1987.htm
 1987,Fase final,,1,Vasco,Vasco,2,2,0,0,5,0,4,https://rsssfbrasil.com/tablesr/rj1987.htm
 1987,Fase final,,2,Flamengo,Flamengo,2,1,0,1,1,1,2,https://rsssfbrasil.com/tablesr/rj1987.htm
 1987,Fase final,,3,Bangu,Bangu,2,0,0,2,0,5,0,https://rsssfbrasil.com/tablesr/rj1987.htm
@@ -1338,10 +1338,10 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1988,2º Turno,,10,América,América-RJ,11,2,3,6,9,18,7,https://rsssfbrasil.com/tablesr/rj1988.htm
 1988,2º Turno,,11,Goytacaz,Goytacaz,11,2,1,8,11,21,5,https://rsssfbrasil.com/tablesr/rj1988.htm
 1988,2º Turno,,12,Friburguense,Friburguense,11,0,3,8,5,21,3,https://rsssfbrasil.com/tablesr/rj1988.htm
-1988,3º Turno (Taça Jerônimo Bastos),,1,Vasco,Vasco,3,2,1,0,5,2,5,https://rsssfbrasil.com/tablesr/rj1988.htm
-1988,3º Turno (Taça Jerônimo Bastos),,2,Flamengo,Flamengo,3,1,1,1,4,3,3,https://rsssfbrasil.com/tablesr/rj1988.htm
-1988,3º Turno (Taça Jerônimo Bastos),,3,Americano,Americano-RJ,3,1,0,2,3,6,2,https://rsssfbrasil.com/tablesr/rj1988.htm
-1988,3º Turno (Taça Jerônimo Bastos),,4,Fluminense,Fluminense,3,0,2,1,3,4,2,https://rsssfbrasil.com/tablesr/rj1988.htm
+1988,3º Turno,,1,Vasco,Vasco,3,2,1,0,5,2,5,https://rsssfbrasil.com/tablesr/rj1988.htm
+1988,3º Turno,,2,Flamengo,Flamengo,3,1,1,1,4,3,3,https://rsssfbrasil.com/tablesr/rj1988.htm
+1988,3º Turno,,3,Americano,Americano-RJ,3,1,0,2,3,6,2,https://rsssfbrasil.com/tablesr/rj1988.htm
+1988,3º Turno,,4,Fluminense,Fluminense,3,0,2,1,3,4,2,https://rsssfbrasil.com/tablesr/rj1988.htm
 1989,1º Turno,,1,Flamengo,Flamengo,11,8,3,0,30,5,19,https://rsssfbrasil.com/tablesr/rj1989.htm
 1989,1º Turno,,2,Botafogo,Botafogo,11,7,4,0,19,3,18,https://rsssfbrasil.com/tablesr/rj1989.htm
 1989,1º Turno,,3,Vasco,Vasco,11,6,3,2,14,7,15,https://rsssfbrasil.com/tablesr/rj1989.htm
@@ -1725,8 +1725,8 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1997,Terceira fase,,4,Botafogo,Botafogo,5,1,2,2,3,5,5,https://rsssfbrasil.com/tablesr/rj1997.htm
 1997,Terceira fase,,5,Flamengo,Flamengo,5,1,1,3,2,5,4,https://rsssfbrasil.com/tablesr/rj1997.htm
 1997,Terceira fase,,6,Bangu,Bangu,5,0,1,4,2,9,1,https://rsssfbrasil.com/tablesr/rj1997.htm
-1997,Championship Playoff,,1,Botafogo,Botafogo,2,1,0,1,1,1,7,https://rsssfbrasil.com/tablesr/rj1997.htm
-1997,Championship Playoff,,2,Vasco da Gama,Vasco,2,1,0,1,1,1,3,https://rsssfbrasil.com/tablesr/rj1997.htm
+1997,Final,,1,Botafogo,Botafogo,2,1,0,1,1,1,7,https://rsssfbrasil.com/tablesr/rj1997.htm
+1997,Final,,2,Vasco da Gama,Vasco,2,1,0,1,1,1,3,https://rsssfbrasil.com/tablesr/rj1997.htm
 1998,Primeira fase,,1,Friburguense,Friburguense,10,6,3,1,18,9,21,https://rsssfbrasil.com/tablesr/rj1998.htm
 1998,Primeira fase,,2,Madureira,Madureira,10,5,3,2,16,8,18,https://rsssfbrasil.com/tablesr/rj1998.htm
 1998,Primeira fase,,3,Olaria,Olaria,10,4,4,2,15,9,16,https://rsssfbrasil.com/tablesr/rj1998.htm
@@ -2008,18 +2008,18 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2004,2º Turno,,4,América,América-RJ,6,1,2,3,12,12,5,https://rsssfbrasil.com/tablesr/rj2004.htm
 2004,2º Turno,,5,Flamengo,Flamengo,6,1,2,3,4,6,5,https://rsssfbrasil.com/tablesr/rj2004.htm
 2004,2º Turno,,6,Madureira,Madureira,6,1,2,3,10,13,5,https://rsssfbrasil.com/tablesr/rj2004.htm
-2004,Vasco da Gama won the 2nd stage,,1,Flamengo,Flamengo,11,4,3,4,19,15,15,https://rsssfbrasil.com/tablesr/rj2004.htm
-2004,Vasco da Gama won the 2nd stage,,2,Vasco da Gama,Vasco,11,8,2,1,24,8,26,https://rsssfbrasil.com/tablesr/rj2004.htm
-2004,Vasco da Gama won the 2nd stage,,3,Fluminense,Fluminense,11,7,2,2,23,13,23,https://rsssfbrasil.com/tablesr/rj2004.htm
-2004,Vasco da Gama won the 2nd stage,,4,Americano,Americano-RJ,11,6,5,0,14,8,23,https://rsssfbrasil.com/tablesr/rj2004.htm
-2004,Vasco da Gama won the 2nd stage,,5,Botafogo,Botafogo,11,6,3,2,19,12,21,https://rsssfbrasil.com/tablesr/rj2004.htm
-2004,Vasco da Gama won the 2nd stage,,6,Friburguense,Friburguense,11,5,3,3,10,10,18,https://rsssfbrasil.com/tablesr/rj2004.htm
-2004,Vasco da Gama won the 2nd stage,,7,América,América-RJ,11,3,2,6,20,24,11,https://rsssfbrasil.com/tablesr/rj2004.htm
-2004,Vasco da Gama won the 2nd stage,,8,Portuguesa,Portuguesa-RJ,11,2,4,5,11,17,10,https://rsssfbrasil.com/tablesr/rj2004.htm
-2004,Vasco da Gama won the 2nd stage,,9,Cabofriense,Cabofriense,11,2,4,5,12,19,10,https://rsssfbrasil.com/tablesr/rj2004.htm
-2004,Vasco da Gama won the 2nd stage,,10,Madureira,Madureira,11,2,3,6,15,23,9,https://rsssfbrasil.com/tablesr/rj2004.htm
-2004,Vasco da Gama won the 2nd stage,,11,Olaria,Olaria,11,1,5,5,4,11,8,https://rsssfbrasil.com/tablesr/rj2004.htm
-2004,Vasco da Gama won the 2nd stage,,12,Bangu,Bangu,11,1,2,8,9,22,5,https://rsssfbrasil.com/tablesr/rj2004.htm
+2004,Torneio de rebaixamento,,1,Flamengo,Flamengo,11,4,3,4,19,15,15,https://rsssfbrasil.com/tablesr/rj2004.htm
+2004,Torneio de rebaixamento,,2,Vasco da Gama,Vasco,11,8,2,1,24,8,26,https://rsssfbrasil.com/tablesr/rj2004.htm
+2004,Torneio de rebaixamento,,3,Fluminense,Fluminense,11,7,2,2,23,13,23,https://rsssfbrasil.com/tablesr/rj2004.htm
+2004,Torneio de rebaixamento,,4,Americano,Americano-RJ,11,6,5,0,14,8,23,https://rsssfbrasil.com/tablesr/rj2004.htm
+2004,Torneio de rebaixamento,,5,Botafogo,Botafogo,11,6,3,2,19,12,21,https://rsssfbrasil.com/tablesr/rj2004.htm
+2004,Torneio de rebaixamento,,6,Friburguense,Friburguense,11,5,3,3,10,10,18,https://rsssfbrasil.com/tablesr/rj2004.htm
+2004,Torneio de rebaixamento,,7,América,América-RJ,11,3,2,6,20,24,11,https://rsssfbrasil.com/tablesr/rj2004.htm
+2004,Torneio de rebaixamento,,8,Portuguesa,Portuguesa-RJ,11,2,4,5,11,17,10,https://rsssfbrasil.com/tablesr/rj2004.htm
+2004,Torneio de rebaixamento,,9,Cabofriense,Cabofriense,11,2,4,5,12,19,10,https://rsssfbrasil.com/tablesr/rj2004.htm
+2004,Torneio de rebaixamento,,10,Madureira,Madureira,11,2,3,6,15,23,9,https://rsssfbrasil.com/tablesr/rj2004.htm
+2004,Torneio de rebaixamento,,11,Olaria,Olaria,11,1,5,5,4,11,8,https://rsssfbrasil.com/tablesr/rj2004.htm
+2004,Torneio de rebaixamento,,12,Bangu,Bangu,11,1,2,8,9,22,5,https://rsssfbrasil.com/tablesr/rj2004.htm
 2005,1º Turno,Grupo A,1,Volta Redonda,Volta Redonda,5,3,1,1,5,2,10,https://rsssfbrasil.com/tablesr/rj2005.htm
 2005,1º Turno,Grupo A,2,Botafogo,Botafogo,5,3,1,1,7,5,10,https://rsssfbrasil.com/tablesr/rj2005.htm
 2005,1º Turno,Grupo A,3,Vasco da Gama,Vasco,5,2,2,1,8,5,8,https://rsssfbrasil.com/tablesr/rj2005.htm
@@ -2726,10 +2726,10 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2017,Primeira fase,Grupo A,4,Carapebus-Campos,Carapebus,5,1,3,1,6,6,6,https://rsssfbrasil.com/tablesr/rj2017.htm
 2017,Primeira fase,Grupo A,5,Tigres do Brasil,Tigres do Brasil,5,1,2,2,7,8,5,https://rsssfbrasil.com/tablesr/rj2017.htm
 2017,Primeira fase,Grupo A,6,Bonsucesso,Bonsucesso,5,0,2,3,4,10,2,https://rsssfbrasil.com/tablesr/rj2017.htm
-2017,Quadrangular de Descenso,Grupo X,1,Cabofriense,Cabofriense,6,5,1,0,15,4,16,https://rsssfbrasil.com/tablesr/rj2017.htm
-2017,Quadrangular de Descenso,Grupo X,2,Bonsucesso,Bonsucesso,6,2,2,2,5,4,8,https://rsssfbrasil.com/tablesr/rj2017.htm
-2017,Quadrangular de Descenso,Grupo X,3,Carapebus-Campos,Carapebus,6,1,3,2,8,10,6,https://rsssfbrasil.com/tablesr/rj2017.htm
-2017,Quadrangular de Descenso,Grupo X,4,Tigres do Brasil,Tigres do Brasil,6,0,2,4,4,14,2,https://rsssfbrasil.com/tablesr/rj2017.htm
+2017,Torneio de rebaixamento,Grupo X,1,Cabofriense,Cabofriense,6,5,1,0,15,4,16,https://rsssfbrasil.com/tablesr/rj2017.htm
+2017,Torneio de rebaixamento,Grupo X,2,Bonsucesso,Bonsucesso,6,2,2,2,5,4,8,https://rsssfbrasil.com/tablesr/rj2017.htm
+2017,Torneio de rebaixamento,Grupo X,3,Carapebus-Campos,Carapebus,6,1,3,2,8,10,6,https://rsssfbrasil.com/tablesr/rj2017.htm
+2017,Torneio de rebaixamento,Grupo X,4,Tigres do Brasil,Tigres do Brasil,6,0,2,4,4,14,2,https://rsssfbrasil.com/tablesr/rj2017.htm
 2017,Segunda fase,Grupo B,1,Flamengo,Flamengo,5,5,0,0,17,2,15,https://rsssfbrasil.com/tablesr/rj2017.htm
 2017,Segunda fase,Grupo B,2,Fluminense,Fluminense,5,5,0,0,14,0,15,https://rsssfbrasil.com/tablesr/rj2017.htm
 2017,Segunda fase,Grupo B,3,Madureira,Madureira,5,3,1,1,5,5,10,https://rsssfbrasil.com/tablesr/rj2017.htm

@@ -1538,9 +1538,9 @@ como na RSSSF.
 - ano errado numa das datas — Francana 2-0 XV de Piracicaba: RSSSF 1979-08-19, ogol 1978-08-19; fica a da RSSSF
 - ano errado numa das datas — São Bento 0-1 Inter de Limeira: RSSSF 1979-08-19, ogol 1978-08-19; fica a da RSSSF
 - ano errado numa das datas — XV de Jaú 1-1 Comercial-RP: RSSSF 1979-08-19, ogol 1978-08-19; fica a da RSSSF
-- só na RSSSF (não achado no ogol): Marília 2-0 Santo André (1980-12-05)
-- só na RSSSF (não achado no ogol): Santo André 2-1 Marília (1980-12-08)
-- só na RSSSF (não achado no ogol): Marília 4-1 Santo André (1980-12-12)
+- só na RSSSF (não achado no ogol): Marília 2-0 Santo André (1979-12-05)
+- só na RSSSF (não achado no ogol): Santo André 2-1 Marília (1979-12-08)
+- só na RSSSF (não achado no ogol): Marília 4-1 Santo André (1979-12-12)
 
 ### 1980
 
@@ -1668,7 +1668,7 @@ como na RSSSF.
 
 - tabela publicada x jogos — 2º Turno / Grupo A: XV de Jaú tabela [19, 7, 7, 5, 26, 25] jogos [19, 6, 8, 5, 23, 25] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / Grupo A: União São João tabela [19, 3, 5, 11, 15, 26] jogos [19, 3, 6, 10, 15, 23] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- 13 jogos do Ponte Preta ficam de fora: perdeu a vaga na 1ª divisão e todos os jogos dela foram cancelados (nota da página; FN "Cancelado"; o ogol não os tem; achado SP-014)
+- 11 jogos do Ponte Preta ficam de fora: perdeu a vaga na 1ª divisão e todos os jogos dela foram cancelados (nota da página; FN "Cancelado"; o ogol não os tem; achado SP-014)
 - 10 jogos do Bandeirante ficam de fora: perdeu a vaga na 1ª divisão e todos os jogos dele foram cancelados (nota da página; FN "Cancelado"; o ogol não os tem; achado SP-014)
 - placar diferente no ogol — Guarani x Corinthians (1988-07-31): RSSSF 0-0, ogol 0-1; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Portuguesa x XV de Piracicaba, ogol 1988-06-02); fica a do ogol

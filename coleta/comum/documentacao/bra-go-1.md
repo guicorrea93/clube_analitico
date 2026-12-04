@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 83, de 1944 a 2026; sem nenhum jogo: 1945, 1946, 1950, 1951, 1960, 1963, 1965, 1966.
-- **Jogos:** 8682; **gols:** 22388; **gols com autor:** 2965 (13%); **cartões:** 0.
+- **Jogos:** 8678; **gols:** 22355; **gols com autor:** 2965 (13%); **cartões:** 0.
 - **Clubes:** 62; **artilheiros:** 82 temporadas com artilheiro (89 linhas, com empates).
 - **Classificação final:** 75 temporadas; **rodada a rodada:** 18 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2250 linhas.
@@ -22,8 +22,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 180 tabelas fecham com os jogos e 99 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1947, 1948, 1953, 1954, 1956, 1959, 1962, 1964, 1967, 1968, 1969, 1971, 1972, 1974, 1976, 1977, 1978, 1979, 1980, 1981, 1983, 1984, 1985, 1987, 1988, 1990, 1992, 1993, 1994, 1995, 1996, 1998, 1999, 2000, 2001, 2003, 2004, 2005, 2006, 2020, 2021, 2024.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 184 tabelas fecham com os jogos e 95 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1947, 1948, 1953, 1954, 1956, 1959, 1962, 1964, 1967, 1968, 1969, 1972, 1974, 1976, 1977, 1978, 1979, 1980, 1981, 1983, 1984, 1985, 1987, 1988, 1990, 1992, 1993, 1994, 1995, 1996, 1998, 1999, 2000, 2001, 2003, 2004, 2005, 2006, 2020, 2021, 2024.
 - Temporadas sem tabela para conferir: 1945, 1946, 1950, 1951, 1960, 1963, 1965, 1966, 2026.
 - Temporadas com menos jogos do que o ogol: nenhuma.
 
@@ -35,15 +35,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|
 | 1940s | 122 | 76% | 0% | 0% | 0% | 0% | 0% | 8% | 0.0 |
 | 1950s | 454 | 100% | 0% | 2% | 0% | 0% | 0% | 3% | 0.0 |
-| 1960s | 496 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 1154 | 86% | 0% | 6% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 493 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 1154 | 100% | 0% | 6% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 1775 | 100% | 0% | 10% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 2139 | 76% | 6% | 63% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 2138 | 81% | 6% | 63% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1155 | 100% | 29% | 93% | 0% | 0% | 0% | 35% | 0.0 |
 | 2010s | 850 | 100% | 100% | 87% | 0% | 0% | 0% | 26% | 0.0 |
 | 2020s | 537 | 100% | 100% | 73% | 0% | 0% | 0% | 84% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 8566; ogol: 116.
+**Fonte de cada jogo:** RSSSF Brasil: 8562; ogol: 116.
 
 ## 5. Formato ao longo do tempo
 
@@ -142,7 +142,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2023 a 2025: pontos corridos + mata-mata
 - 2026: 2 grupos + pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Primeira fase (58); Final (38); Segunda fase (31); Semifinal (29); Fase única (17); Fase final (16); Quartas de final (8); Terceira fase (3); Torneio de rebaixamento (1).
+**Fases que aparecem** (número de temporadas): Primeira fase (57); Final (38); Segunda fase (31); Semifinal (29); Fase única (18); Fase final (16); Quartas de final (8); Terceira fase (3); Torneio de rebaixamento (1).
 
 **Observações das edições:**
 
@@ -171,7 +171,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 97 no total; quem mais teve: Goiatuba EC (7), Jataiense (6), Anápolis (6), Itumbiara (6), Goiânia (6), Rio Verde-GO (5), CRAC (5), América-GO (4).
+**Rebaixamentos:** 93 no total; quem mais teve: Goiatuba EC (7), Anápolis (6), Itumbiara (6), Goiânia (6), Rio Verde-GO (5), CRAC (5), Jataiense (5), América-GO (4).
 
 **Punições em pontos:**
 

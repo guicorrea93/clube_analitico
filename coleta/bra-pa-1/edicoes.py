@@ -21,8 +21,9 @@ NAO_OFICIAIS: dict[str, str] = {}
 
 # edições sem página da RSSSF (404 no site) e sem jogos no ogol (que só tem jogos dos anos 2000): entram só com campeão e
 # vice (decisão do Guilherme, 25/11/2026)
+# 1971: a página pa1971.htm da RSSSF traz o campeonato de 1970 ("TUNA LUSO are Pará 1970 champions"; BRPA1-001)
 SEM_JOGOS = {str(a) for a in [1910, 1915, 1916, 1918, 1919, *range(1925, 1929), *range(1930, 1935), 1936, 1940, 1941,
-                               *range(1943, 1946), *range(1948, 1952), 1954, 1955, *range(1957, 1968)]}
+                               *range(1943, 1946), *range(1948, 1952), 1954, 1955, *range(1957, 1968), 1971]}
 
 
 def ano_de(temporada: str) -> int:

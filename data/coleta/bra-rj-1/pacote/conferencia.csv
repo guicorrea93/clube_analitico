@@ -1,12 +1,12 @@
 temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols_com_autor,observacao
 1906,30,30,0,1,137,0,campeão Fluminense (RSSSF: Fluminense Football Club; Wikipédia: Fluminense); divergências explicadas no relatório
-1907,12,12,0,1,42,0,campeão Fluminense (RSSSF: Fluminense Football Club; Wikipédia: Fluminense / Botafogo); divergências explicadas no relatório
+1907,12,12,0,1,40,0,campeão Fluminense (RSSSF: Fluminense Football Club; Wikipédia: Fluminense / Botafogo); divergências explicadas no relatório
 1908,30,30,1,0,103,0,campeão Fluminense (RSSSF: Fluminense Football Club; Wikipédia: Fluminense)
 1909,31,30,0,1,172,0,campeão Fluminense (RSSSF: Fluminense Football Club; Wikipédia: Fluminense); divergências explicadas no relatório
 1910,28,30,0,1,157,0,campeão Botafogo (RSSSF: Botafogo Football Club; Wikipédia: Botafogo); divergências explicadas no relatório
 1911,12,12,0,0,48,0,campeão Fluminense (RSSSF: Fluminense Football Club; Wikipédia: Fluminense)
 1912 AFRJ,27,30,1,2,134,0,campeão Botafogo (RSSSF: Botafogo Football Club; Wikipédia: -); divergências explicadas no relatório
-1912 LMSA,55,56,0,0,272,0,campeão Paysandu-RJ (RSSSF: Paysandu Cricket Club; Wikipédia: -)
+1912 LMSA,55,56,0,0,266,0,campeão Paysandu-RJ (RSSSF: Paysandu Cricket Club; Wikipédia: -)
 1913,67,66,0,1,261,0,campeão América-RJ (RSSSF: América Football Club; Wikipédia: America); divergências explicadas no relatório
 1914,42,42,1,0,166,0,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo)
 1915,44,42,0,0,211,0,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo)
@@ -30,7 +30,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1932,133,132,0,1,568,0,campeão Botafogo (RSSSF: Botafogo Football Club; Wikipédia: Botafogo); divergências explicadas no relatório
 1933 AMEA,95,90,0,0,441,0,campeão Botafogo (RSSSF: Botafogo Football Club; Wikipédia: -)
 1933 LCF,30,30,0,1,113,0,campeão Bangu (RSSSF: Bangu Atlético Clube; Wikipédia: -); divergências explicadas no relatório
-1934 AMEA,39,41,0,2,182,0,campeão Botafogo (RSSSF: Botafogo Football Club; Wikipédia: -); divergências explicadas no relatório
+1934 AMEA,39,41,0,2,179,0,campeão Botafogo (RSSSF: Botafogo Football Club; Wikipédia: -); divergências explicadas no relatório
 1934 LCF,42,42,0,0,169,0,campeão Vasco (RSSSF: Club de Regatas Vasco da Gama; Wikipédia: -)
 1935 FMD,90,84,0,1,405,0,campeão Botafogo (RSSSF: Botafogo Football Club; Wikipédia: -); divergências explicadas no relatório
 1935 LCF,45,45,0,1,226,0,campeão América-RJ (RSSSF: América Football Club; Wikipédia: -); divergências explicadas no relatório
@@ -94,21 +94,21 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1990,134,134,1,1,269,0,campeão Botafogo (RSSSF: Botafogo de Futebol e Regatas; Wikipédia: Botafogo); divergências explicadas no relatório
 1991,265,135,1,3,532,0,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo); divergências explicadas no relatório
 1992,315,157,2,2,659,0,campeão Vasco (RSSSF: Club de Regatas Vasco da Gama; Wikipédia: Vasco); divergências explicadas no relatório
-1993,267,135,3,1,557,0,campeão Vasco (RSSSF: Club de Regatas Vasco da Gama; Wikipédia: Vasco); divergências explicadas no relatório
+1993,266,135,3,1,557,0,campeão Vasco (RSSSF: Club de Regatas Vasco da Gama; Wikipédia: Vasco); divergências explicadas no relatório
 1994,79,79,3,0,179,0,campeão Vasco (RSSSF: Club de Regatas Vasco da Gama; Wikipédia: Vasco)
 1995,170,169,6,1,447,5,campeão Fluminense (RSSSF: Fluminense Football Club; Wikipédia: Fluminense); divergências explicadas no relatório
-1996,160,132,3,3,431,0,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo); divergências explicadas no relatório
-1997,113,112,4,3,295,1,campeão Botafogo (RSSSF: Botafogo de Futebol e Regatas; Wikipédia: Botafogo); divergências explicadas no relatório
+1996,157,132,1,5,424,0,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo); divergências explicadas no relatório
+1997,113,112,3,4,295,1,campeão Botafogo (RSSSF: Botafogo de Futebol e Regatas; Wikipédia: Botafogo); divergências explicadas no relatório
 1998,85,56,0,3,221,0,campeão Vasco (RSSSF: Club de Regatas Vasco da Gama; Wikipédia: Vasco); divergências explicadas no relatório
 1999,112,92,6,0,306,3,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo)
-2000,153,113,8,1,454,3,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo); divergências explicadas no relatório
-2001,133,101,3,3,400,0,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo); divergências explicadas no relatório
+2000,151,113,6,3,449,3,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo); divergências explicadas no relatório
+2001,131,101,5,1,397,0,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo); divergências explicadas no relatório
 2002,148,146,4,1,468,0,campeão Fluminense (RSSSF: Fluminense Football Club; Wikipédia: Fluminense); divergências explicadas no relatório
 2003,72,72,0,2,193,147,campeão Vasco (RSSSF: Club de Regatas Vasco da Gama; Wikipédia: Vasco); divergências explicadas no relatório
 2004,74,74,5,1,206,41,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo); divergências explicadas no relatório
-2005,75,74,3,2,220,19,campeão Fluminense (RSSSF: Fluminense Football Club; Wikipédia: Fluminense); divergências explicadas no relatório
-2006,75,74,3,2,252,0,campeão Botafogo (RSSSF: Botafogo de Futebol e Regatas; Wikipédia: Botafogo); divergências explicadas no relatório
-2007,78,76,3,3,272,0,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo); divergências explicadas no relatório
+2005,74,74,4,1,219,19,campeão Fluminense (RSSSF: Fluminense Football Club; Wikipédia: Fluminense); divergências explicadas no relatório
+2006,74,74,3,2,248,0,campeão Botafogo (RSSSF: Botafogo de Futebol e Regatas; Wikipédia: Botafogo); divergências explicadas no relatório
+2007,77,76,2,4,267,0,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo); divergências explicadas no relatório
 2008,128,128,9,0,421,0,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo)
 2009,128,128,8,1,393,0,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo); divergências explicadas no relatório
 2010,132,132,2,8,403,399,campeão Botafogo (RSSSF: Botafogo de Futebol e Regatas; Wikipédia: Botafogo); divergências explicadas no relatório
@@ -120,8 +120,8 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 2016,127,127,9,0,314,0,campeão Vasco (RSSSF: Club de Regatas Vasco da Gama; Wikipédia: Vasco)
 2017,109,109,2,4,287,287,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo); divergências explicadas no relatório
 2018,103,103,0,0,270,126,campeão Botafogo (RSSSF: Botafogo de Futebol e Regatas; Wikipédia: Botafogo)
-2019,109,103,4,2,248,214,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo); divergências explicadas no relatório
-2020,109,107,0,0,257,198,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo)
+2019,103,103,6,0,231,214,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo)
+2020,107,107,0,0,253,198,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo)
 2021,108,108,6,0,283,0,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo)
 2022,78,78,2,2,189,0,campeão Fluminense (RSSSF: Fluminense Football Club; Wikipédia: Fluminense); divergências explicadas no relatório
 2023,78,78,7,0,198,197,campeão Fluminense (RSSSF: Fluminense Football Club; Wikipédia: Fluminense)

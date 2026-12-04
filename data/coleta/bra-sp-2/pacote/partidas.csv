@@ -606,7 +606,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1985-0099,1985,Primeira fase,Grupo Amarelo,17,1985-08-18,,Internacional de Bebedouro,Catanduvense,2,2,,,,,,,RSSSF Brasil,,,
 1985-0100,1985,Primeira fase,Grupo Amarelo,17,1985-08-18,,Garça,Batatais,2,1,,,,,,,RSSSF Brasil,,,
 1985-0101,1985,Primeira fase,Grupo Amarelo,17,1985-08-18,,Taquaritinga,Linense,1,0,,,,,,,RSSSF Brasil,,,
-1985-0102,1985,Primeira fase,Grupo Amarelo,17,1985-08-18,,Barretos,Sãocarlense,,,,,awd,,,,RSSSF Brasil,,,vitória dada ao Barretos no tribunal (o jogo terminou 1-1; o Sãocarlense escalou jogador irregular)
+1985-0102,1985,Primeira fase,Grupo Amarelo,17,1985-08-18,,Barretos,Sãocarlense,,,,,awd,,,,RSSSF Brasil,,,"vitória dada ao Barretos, originally 1-1, Sãocarlense used an ineligible player"
 1985-0103,1985,Primeira fase,Grupo Amarelo,18,1985-08-25,,Sãocarlense,Taquaritinga,0,0,,,,,,,RSSSF Brasil,,,
 1985-0104,1985,Primeira fase,Grupo Amarelo,18,1985-08-25,,Batatais,Barretos,3,1,,,,,,,RSSSF Brasil,,,
 1985-0105,1985,Primeira fase,Grupo Amarelo,18,1985-08-25,,Catanduvense,Garça,1,2,,,,,,,RSSSF Brasil,,,
@@ -1081,7 +1081,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1985-0574,1985,Primeira fase,Grupo Verde,18,1985-08-25,,São José-SP,Portuguesa Santista,1,1,,,,,,,RSSSF Brasil,,,
 1985-0575,1985,Primeira fase,Grupo Verde,18,1985-08-25,,EC São Bernardo,Ituano,1,1,,,,,,,RSSSF Brasil,,,
 1985-0576,1985,Primeira fase,Grupo Verde,18,1985-08-25,,Taubaté,Bragantino,2,0,,,,,,,RSSSF Brasil,,,
-1985-0577,1985,Primeira fase,Grupo Verde,19,1985-08-31,,Nacional-SP,EC São Bernardo,,,,,awd,,,,RSSSF Brasil,,,vitória dada ao S.Bernardo no tribunal (o jogo terminou 0-0; o Nacional escalou jogador irregular)
+1985-0577,1985,Primeira fase,Grupo Verde,19,1985-08-31,,Nacional-SP,EC São Bernardo,,,,,awd,,,,RSSSF Brasil,,,"vitória dada ao S.Bernardo, originally 0-0, Nacional used an ineligible player"
 1985-0578,1985,Primeira fase,Grupo Verde,19,1985-09-01,,Bragantino,Aparecida,1,0,,,,,,,RSSSF Brasil,,,
 1985-0579,1985,Primeira fase,Grupo Verde,19,1985-09-01,,Portuguesa Santista,Taubaté,3,1,,,,,,,RSSSF Brasil,,,
 1985-0580,1985,Primeira fase,Grupo Verde,19,1985-09-01,,Saad S. Caetano,São José-SP,0,0,,,,,,,RSSSF Brasil,,,
@@ -1156,7 +1156,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1985-0649,1985,Segunda fase,Grupo Preto,1,1985-10-24,,VOCEM,Tanabi,1,0,,,,,,,RSSSF Brasil,,,
 1985-0650,1985,Segunda fase,Grupo Preto,1,1985-10-24,,Araçatuba,Fernandópolis,2,0,,,,,,,RSSSF Brasil,,,
 1985-0651,1985,Segunda fase,Grupo Preto,2,1985-10-27,,Fernandópolis,VOCEM,3,0,,,,,,,RSSSF Brasil,,,
-1985-0652,1985,Segunda fase,Grupo Preto,2,1985-10-27,,Tanabi,Araçatuba,,,,,awd,,,,RSSSF Brasil,,,"vitória dada ao Tanabi no tribunal, orginally 0-0, Araçatuba used an Round 3 ineligible player"
+1985-0652,1985,Segunda fase,Grupo Preto,2,1985-10-27,,Tanabi,Araçatuba,,,,,awd,,,,RSSSF Brasil,,,"vitória dada ao Tanabi, orginally 0-0, Araçatuba used an Round 3 ineligible player"
 1985-0653,1985,Segunda fase,Grupo Preto,2,1985-10-30,,Fernandópolis,Tanabi,1,1,,,,,,,RSSSF Brasil,,,
 1985-0654,1985,Segunda fase,Grupo Preto,2,1985-10-30,,Araçatuba,VOCEM,0,0,,,,,,,RSSSF Brasil,,,
 1985-0655,1985,Segunda fase,Grupo Preto,4,1985-11-03,,Tanabi,Fernandópolis,1,0,,,,,,,RSSSF Brasil,,,
@@ -5422,7 +5422,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0107,2005,Primeira fase,Grupo 2,4,2005-02-13,,Taubaté,Nacional-SP,1,0,,,,,,,RSSSF Brasil,ogol:8830562,,
 2005-0108,2005,Primeira fase,Grupo 2,4,2005-02-13,,Bragantino,Flamengo-SP,3,1,,,,,,,RSSSF Brasil,ogol:8830563,,
 2005-0109,2005,Primeira fase,Grupo 2,4,2005-02-13,,Oeste,Noroeste,1,5,,,,,,,RSSSF Brasil,ogol:8830564,,
-2005-0110,2005,Primeira fase,Grupo 2,4,2005-02-13,,Matonense,São Bento,0,3,,,awd,,,,RSSSF Brasil,ogol:8830565,,"W.O. (placar de 3-0, como na tabela publicada)"
+2005-0110,2005,Primeira fase,Grupo 2,4,2005-02-13,,Matonense,São Bento,,,,,awd,,,,RSSSF Brasil,ogol:8830565,,W.O.: vitória do São Bento
 2005-0111,2005,Primeira fase,Grupo 2,5,2005-02-18,,Noroeste,Juventus-SP,0,0,,,,,,,RSSSF Brasil,ogol:8830566,,
 2005-0112,2005,Primeira fase,Grupo 2,5,2005-02-19,,Nacional-SP,Flamengo-SP,1,0,,,,,,,RSSSF Brasil,ogol:8830567,,
 2005-0113,2005,Primeira fase,Grupo 2,5,2005-02-19,,São Bento,Bragantino,3,1,,,,,,,RSSSF Brasil,ogol:8830568,,
@@ -8019,7 +8019,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0017,2018,Primeira fase,,3,2018-01-23,16:00,EC Água Santa,Batatais,2,1,,,,,,,RSSSF Brasil,ogol:5868296,,
 2018-0018,2018,Primeira fase,,3,2018-01-23,20:00,São Bernardo,Guarani,2,1,,,,,,,RSSSF Brasil,ogol:5868297,,
 2018-0019,2018,Primeira fase,,3,2018-01-24,16:00,Nacional-SP,CA Votuporanguense,5,1,,,,,,,RSSSF Brasil,ogol:5868293,,
-2018-0020,2018,Primeira fase,,3,2018-01-24,19:00,Rio Claro,Juventus-SP,0,3,,,awd,,,,RSSSF Brasil,ogol:5868295,,"W.O. (placar de 3-0, como na tabela publicada)"
+2018-0020,2018,Primeira fase,,3,2018-01-24,19:00,Rio Claro,Juventus-SP,,,,,awd,,,,RSSSF Brasil,ogol:5868295,,W.O.: vitória do Juventus
 2018-0021,2018,Primeira fase,,3,2018-01-24,20:00,Inter de Limeira,Portuguesa,2,1,,,,,,,RSSSF Brasil,ogol:5868292,,
 2018-0022,2018,Primeira fase,,3,2018-01-24,20:00,XV de Piracicaba,Oeste,0,4,,,,,,,RSSSF Brasil,ogol:5868291,,
 2018-0023,2018,Primeira fase,,3,2018-01-24,20:00,Taubaté,Penapolense,1,2,,,,,,,RSSSF Brasil,ogol:5868290,,

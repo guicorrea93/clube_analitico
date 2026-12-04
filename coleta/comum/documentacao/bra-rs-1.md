@@ -5,10 +5,10 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 107, de 1918 a 2026; sem nenhum jogo: 1918.
-- **Jogos:** 13393; **gols:** 31393; **gols com autor:** 3843 (12%); **cartões:** 0.
-- **Clubes:** 136; **artilheiros:** 66 temporadas com artilheiro (76 linhas, com empates).
+- **Jogos:** 12636; **gols:** 29888; **gols com autor:** 3843 (13%); **cartões:** 0.
+- **Clubes:** 122; **artilheiros:** 66 temporadas com artilheiro (76 linhas, com empates).
 - **Classificação final:** 106 temporadas; **rodada a rodada:** 20 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 2316 linhas.
+- **Tabelas publicadas guardadas para conferência:** 2163 linhas.
 - **No banco (`db/futebol.db`):** sim (107 edições, 13393 jogos).
 - **Observação da competição:** 1ª divisão do Rio Grande do Sul, de 1919 a 2026 (1923 e 1924 não foram disputados). Até 1960 o campeonato era por regiões: os campeões regionais disputavam a fase estadual; a Divisão Especial, com clubes de todo o estado, começou em 1961. 1930 foi organizado pela FAGET.
 
@@ -22,8 +22,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 230 tabelas fecham com os jogos e 159 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1950, 1963, 1964, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1986, 1987, 1988, 1989, 1990, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 2000, 2001, 2002, 2007, 2009, 2010, 2011, 2012, 2024.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 207 tabelas fecham com os jogos e 143 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1963, 1964, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1986, 1987, 1988, 1989, 1990, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 2000, 2001, 2002, 2007, 2009, 2010, 2011, 2012, 2024.
 - Temporadas sem tabela para conferir: 1918, 1919, 1920, 1922, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 2013, 2025, 2026.
 - Temporadas com menos jogos do que o ogol: 2011 (135 de 136).
 
@@ -34,19 +34,19 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|
 | 1910s | 1 | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1920s | 79 | 84% | 0% | 8% | 0% | 0% | 0% | 4% | 0.0 |
+| 1920s | 78 | 83% | 0% | 8% | 0% | 0% | 0% | 4% | 0.0 |
 | 1930s | 112 | 41% | 0% | 0% | 0% | 0% | 0% | 2% | 0.0 |
 | 1940s | 77 | 82% | 0% | 0% | 0% | 0% | 0% | 10% | 0.0 |
 | 1950s | 104 | 94% | 0% | 0% | 0% | 0% | 0% | 6% | 0.0 |
 | 1960s | 1294 | 22% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 2925 | 54% | 0% | 16% | 0% | 0% | 0% | 1% | 0.0 |
-| 1980s | 2896 | 98% | 0% | 38% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 2744 | 91% | 0% | 36% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 2143 | 97% | 0% | 19% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 2741 | 90% | 0% | 36% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1518 | 100% | 9% | 96% | 0% | 0% | 0% | 31% | 0.0 |
 | 2010s | 1140 | 100% | 100% | 78% | 0% | 0% | 0% | 60% | 0.0 |
 | 2020s | 503 | 100% | 100% | 66% | 14% | 1% | 0% | 57% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 13060; ogol: 333.
+**Fonte de cada jogo:** RSSSF Brasil: 12304; ogol: 332.
 
 ## 5. Formato ao longo do tempo
 
@@ -55,8 +55,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1918:  clubes
 - 1919: 2 clubes
 - 1920: 3 clubes
-- 1921: 5 clubes
-- 1922: 4 clubes
+- 1921 a 1922: 4 clubes
 - 1925: 11 clubes
 - 1926: 19 clubes
 - 1927: 20 clubes
@@ -103,10 +102,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1979: 21 clubes
 - 1980: 16 clubes
 - 1981 a 1983: 12 clubes
-- 1984 a 1985: 14 clubes
-- 1986: 43 clubes
-- 1987: 52 clubes
-- 1988 a 1990: 14 clubes
+- 1984 a 1990: 14 clubes
 - 1991: 20 clubes
 - 1992: 22 clubes
 - 1993 a 1995: 24 clubes
@@ -166,9 +162,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1978: pontos corridos + 2 grupos + pontos corridos
 - 1979 a 1982: pontos corridos
 - 1983: pontos corridos + mata-mata
-- 1984 a 1985: pontos corridos
-- 1986: 6 grupos + mata-mata + 3 grupos + pontos corridos + mata-mata
-- 1987: 6 grupos + pontos corridos
+- 1984 a 1987: pontos corridos
 - 1988: pontos corridos + 2 grupos + pontos corridos
 - 1989 a 1990: pontos corridos
 - 1991 a 1992: 2 grupos + mata-mata
@@ -195,7 +189,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2025: 2 grupos + mata-mata
 - 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Primeira fase (67); Final (55); Semifinal (49); 2º Turno (27); Segunda fase (26); 1º Turno (26); Fase final (22); Fase regional (18); Quartas de final (13); Fase única (7); 1º Turno - Final (6); 1º Turno - Semifinal (6); 2º Turno - Semifinal (6); Fase preliminar (5); 1º Turno - Quartas de final (5); 2º Turno - Quartas de final (5); 2º Turno - Final (5); Torneio de rebaixamento (4); Primeira fase - Final (2); Terceira fase (2); Repescagem (2); Desempate do vice (2); Disputa do 3º lugar (1); Fase classificatória (1); Segunda fase - Desempate (1); Terceira fase - Desempate (1); 3º Turno (1); Primeira fase - Desempate (1); Desempate da vaga (1); Mata-mata (1).
+**Fases que aparecem** (número de temporadas): Primeira fase (68); Final (55); Semifinal (49); 2º Turno (27); Segunda fase (26); 1º Turno (26); Fase final (22); Fase regional (18); Quartas de final (13); Fase única (7); 1º Turno - Final (6); 1º Turno - Semifinal (6); 2º Turno - Semifinal (6); Fase preliminar (5); 1º Turno - Quartas de final (5); 2º Turno - Quartas de final (5); 2º Turno - Final (5); Torneio de rebaixamento (3); Primeira fase - Final (2); Repescagem (2); Disputa do 3º lugar (1); Fase classificatória (1); Segunda fase - Desempate (1); Terceira fase (1); Terceira fase - Desempate (1); 3º Turno (1); Desempate do vice (1); Desempate da vaga (1); Mata-mata (1).
 
 **Observações das edições:**
 
@@ -214,7 +208,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Americano-RS: 1
 - Cruzeiro-RS: 1
 - Pelotas: 1
-- SÃO PAULO-RS: 1
+- São Paulo-RS: 1
 - Farroupilha: 1
 - Rio Grande: 1
 - Grêmio Santanense: 1
@@ -281,6 +275,9 @@ Registradas nos módulos de `coleta/bra-rs-1/`; cada uma também aparece no rela
 
 ### Nomes da página casados à mão com o clube (todas as temporadas) (`importar.NOME_CODIGO`)
 
+- **São Paulo:** 3468
+- **SC Sao Paulo:** 3468
+- **SC São Paulo:** 3468
 - **Floriano:** 3365
 - **NH:** 3365
 - **9º RI:** 3240
@@ -404,8 +401,9 @@ Registradas nos módulos de `coleta/bra-rs-1/`; cada uma também aparece no rela
 
 ### Nomes ambíguos casados à mão, por temporada (`importar.NOME_ANO`)
 
-- **1919-1960 · Riograndense:** [71957] FC Riograndense, de Rio Grande
+- **1919, 1920, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960 · Riograndense:** [71957] FC Riograndense, de Rio Grande
 - **1919-1960 · RIOGRANDENSE:** [71957] FC Riograndense, de Rio Grande
+- **1921 · Riograndense:** [15856] Riograndense FC, de Santa Maria (quadrangular final de 1921)
 - **1961-1976 · Riograndense:** [15856] Riograndense FC, de Santa Maria
 - **1961-1976 · RIOGRANDENSE:** [15856] Riograndense FC, de Santa Maria
 - **1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960 · Guarany:** [3280] Guarany FC, de Bagé
@@ -462,6 +460,8 @@ Registradas nos módulos de `coleta/bra-rs-1/`; cada uma também aparece no rela
 - **Caxis:** Caxias
 - **SÀO PAULO:** São Paulo
 - **SÁO PAULO:** São Paulo
+- **SÃO PAULO:** São Paulo
+- **Osório(???) - D. Pedrito:** Osório de Dom Pedrito
 - **SAo PAULO:** São Paulo
 - **GAÜCHO:** Gaúcho
 - **iNTERNACIONAL:** Internacional
@@ -547,8 +547,8 @@ Registradas nos módulos de `coleta/bra-rs-1/`; cada uma também aparece no rela
 - **rs1983.htm:** data com o mês por extenso na frente do jogo; data "09 Oct" sem colchete na frente do jogo (páginas antigas); data "10-Abr-1960" na frente de cada jogo, vários na mesma linha; jogos em duas colunas com a data "26/02/89-" colada; "9. RI" / "9.Regimento" (o clube do 9º Regimento de Infantaria): o leitor comum recusa nome com número; lê "Nono RI" e ler() devolve "9º RI"; "14 Livramento": o 14 de Julho de Livramento; cidade de três letras entre parênteses ("BRASIL(PEL)", "BRASIL(FAR)", "GUARANY(GAR)"): o leitor comum tira o parêntese do fim do nome; vira "BRASIL/PEL"; pênaltis repetidos na súmula (o jogo da lista já tem); pênaltis numa linha depois do jogo ("Pk: Cruzeiro 5-4"): vira nota do jogo de cima; linha "Prorrogação: ..." depois do jogo vira nota dele; data colada ao nome ("[Fev 27]São Luiz"); ano com dois dígitos depois da data ("[Dez 28] 52 ..."); placar com travessão ("1–2"); frase ("X are qualified ..."), não título de fase; público "Att: 535" (o leitor lê "att:"); posição na tabela com "°" / "º" ("1° Grêmio"); "Classificação Final - Primeira Fase:" é o título da tabela, não uma fase nova; linha de tabela de clube empatado sem o número da posição
 - **rs1984.htm:** data com o mês por extenso na frente do jogo; data "09 Oct" sem colchete na frente do jogo (páginas antigas); data "10-Abr-1960" na frente de cada jogo, vários na mesma linha; jogos em duas colunas com a data "26/02/89-" colada; "9. RI" / "9.Regimento" (o clube do 9º Regimento de Infantaria): o leitor comum recusa nome com número; lê "Nono RI" e ler() devolve "9º RI"; "14 Livramento": o 14 de Julho de Livramento; cidade de três letras entre parênteses ("BRASIL(PEL)", "BRASIL(FAR)", "GUARANY(GAR)"): o leitor comum tira o parêntese do fim do nome; vira "BRASIL/PEL"; pênaltis repetidos na súmula (o jogo da lista já tem); pênaltis numa linha depois do jogo ("Pk: Cruzeiro 5-4"): vira nota do jogo de cima; linha "Prorrogação: ..." depois do jogo vira nota dele; data colada ao nome ("[Fev 27]São Luiz"); ano com dois dígitos depois da data ("[Dez 28] 52 ..."); placar com travessão ("1–2"); frase ("X are qualified ..."), não título de fase; público "Att: 535" (o leitor lê "att:"); posição na tabela com "°" / "º" ("1° Grêmio"); "Classificação Final - Primeira Fase:" é o título da tabela, não uma fase nova; linha de tabela de clube empatado sem o número da posição
 - **rs1985.htm:** data com o mês por extenso na frente do jogo; data "09 Oct" sem colchete na frente do jogo (páginas antigas); data "10-Abr-1960" na frente de cada jogo, vários na mesma linha; jogos em duas colunas com a data "26/02/89-" colada; "9. RI" / "9.Regimento" (o clube do 9º Regimento de Infantaria): o leitor comum recusa nome com número; lê "Nono RI" e ler() devolve "9º RI"; "14 Livramento": o 14 de Julho de Livramento; cidade de três letras entre parênteses ("BRASIL(PEL)", "BRASIL(FAR)", "GUARANY(GAR)"): o leitor comum tira o parêntese do fim do nome; vira "BRASIL/PEL"; pênaltis repetidos na súmula (o jogo da lista já tem); pênaltis numa linha depois do jogo ("Pk: Cruzeiro 5-4"): vira nota do jogo de cima; linha "Prorrogação: ..." depois do jogo vira nota dele; data colada ao nome ("[Fev 27]São Luiz"); ano com dois dígitos depois da data ("[Dez 28] 52 ..."); placar com travessão ("1–2"); frase ("X are qualified ..."), não título de fase; público "Att: 535" (o leitor lê "att:"); posição na tabela com "°" / "º" ("1° Grêmio"); "Classificação Final - Primeira Fase:" é o título da tabela, não uma fase nova; linha de tabela de clube empatado sem o número da posição
-- **rs1986.htm:** data com o mês por extenso na frente do jogo; data "09 Oct" sem colchete na frente do jogo (páginas antigas); data "10-Abr-1960" na frente de cada jogo, vários na mesma linha; jogos em duas colunas com a data "26/02/89-" colada; "9. RI" / "9.Regimento" (o clube do 9º Regimento de Infantaria): o leitor comum recusa nome com número; lê "Nono RI" e ler() devolve "9º RI"; "14 Livramento": o 14 de Julho de Livramento; cidade de três letras entre parênteses ("BRASIL(PEL)", "BRASIL(FAR)", "GUARANY(GAR)"): o leitor comum tira o parêntese do fim do nome; vira "BRASIL/PEL"; pênaltis repetidos na súmula (o jogo da lista já tem); pênaltis numa linha depois do jogo ("Pk: Cruzeiro 5-4"): vira nota do jogo de cima; linha "Prorrogação: ..." depois do jogo vira nota dele; data colada ao nome ("[Fev 27]São Luiz"); ano com dois dígitos depois da data ("[Dez 28] 52 ..."); placar com travessão ("1–2"); frase ("X are qualified ..."), não título de fase; público "Att: 535" (o leitor lê "att:"); posição na tabela com "°" / "º" ("1° Grêmio"); "Classificação Final - Primeira Fase:" é o título da tabela, não uma fase nova; linha de tabela de clube empatado sem o número da posição
-- **rs1987.htm:** data com o mês por extenso na frente do jogo; data "09 Oct" sem colchete na frente do jogo (páginas antigas); data "10-Abr-1960" na frente de cada jogo, vários na mesma linha; jogos em duas colunas com a data "26/02/89-" colada; "9. RI" / "9.Regimento" (o clube do 9º Regimento de Infantaria): o leitor comum recusa nome com número; lê "Nono RI" e ler() devolve "9º RI"; "14 Livramento": o 14 de Julho de Livramento; cidade de três letras entre parênteses ("BRASIL(PEL)", "BRASIL(FAR)", "GUARANY(GAR)"): o leitor comum tira o parêntese do fim do nome; vira "BRASIL/PEL"; pênaltis repetidos na súmula (o jogo da lista já tem); pênaltis numa linha depois do jogo ("Pk: Cruzeiro 5-4"): vira nota do jogo de cima; linha "Prorrogação: ..." depois do jogo vira nota dele; data colada ao nome ("[Fev 27]São Luiz"); ano com dois dígitos depois da data ("[Dez 28] 52 ..."); placar com travessão ("1–2"); frase ("X are qualified ..."), não título de fase; público "Att: 535" (o leitor lê "att:"); posição na tabela com "°" / "º" ("1° Grêmio"); "Classificação Final - Primeira Fase:" é o título da tabela, não uma fase nova; linha de tabela de clube empatado sem o número da posição
+- **rs1986.htm:** só a 1ª divisão (o "Second Level" é a 2ª); data com o mês por extenso na frente do jogo; data "09 Oct" sem colchete na frente do jogo (páginas antigas); data "10-Abr-1960" na frente de cada jogo, vários na mesma linha; jogos em duas colunas com a data "26/02/89-" colada; "9. RI" / "9.Regimento" (o clube do 9º Regimento de Infantaria): o leitor comum recusa nome com número; lê "Nono RI" e ler() devolve "9º RI"; "14 Livramento": o 14 de Julho de Livramento; cidade de três letras entre parênteses ("BRASIL(PEL)", "BRASIL(FAR)", "GUARANY(GAR)"): o leitor comum tira o parêntese do fim do nome; vira "BRASIL/PEL"; pênaltis repetidos na súmula (o jogo da lista já tem); pênaltis numa linha depois do jogo ("Pk: Cruzeiro 5-4"): vira nota do jogo de cima; linha "Prorrogação: ..." depois do jogo vira nota dele; data colada ao nome ("[Fev 27]São Luiz"); ano com dois dígitos depois da data ("[Dez 28] 52 ..."); placar com travessão ("1–2"); frase ("X are qualified ..."), não título de fase; público "Att: 535" (o leitor lê "att:"); posição na tabela com "°" / "º" ("1° Grêmio"); "Classificação Final - Primeira Fase:" é o título da tabela, não uma fase nova; linha de tabela de clube empatado sem o número da posição
+- **rs1987.htm:** só a 1ª divisão (o "Second Level" é a 2ª); data com o mês por extenso na frente do jogo; data "09 Oct" sem colchete na frente do jogo (páginas antigas); data "10-Abr-1960" na frente de cada jogo, vários na mesma linha; jogos em duas colunas com a data "26/02/89-" colada; "9. RI" / "9.Regimento" (o clube do 9º Regimento de Infantaria): o leitor comum recusa nome com número; lê "Nono RI" e ler() devolve "9º RI"; "14 Livramento": o 14 de Julho de Livramento; cidade de três letras entre parênteses ("BRASIL(PEL)", "BRASIL(FAR)", "GUARANY(GAR)"): o leitor comum tira o parêntese do fim do nome; vira "BRASIL/PEL"; pênaltis repetidos na súmula (o jogo da lista já tem); pênaltis numa linha depois do jogo ("Pk: Cruzeiro 5-4"): vira nota do jogo de cima; linha "Prorrogação: ..." depois do jogo vira nota dele; data colada ao nome ("[Fev 27]São Luiz"); ano com dois dígitos depois da data ("[Dez 28] 52 ..."); placar com travessão ("1–2"); frase ("X are qualified ..."), não título de fase; público "Att: 535" (o leitor lê "att:"); posição na tabela com "°" / "º" ("1° Grêmio"); "Classificação Final - Primeira Fase:" é o título da tabela, não uma fase nova; linha de tabela de clube empatado sem o número da posição
 - **rs1988.htm:** data com o mês por extenso na frente do jogo; data "09 Oct" sem colchete na frente do jogo (páginas antigas); data "10-Abr-1960" na frente de cada jogo, vários na mesma linha; jogos em duas colunas com a data "26/02/89-" colada; "9. RI" / "9.Regimento" (o clube do 9º Regimento de Infantaria): o leitor comum recusa nome com número; lê "Nono RI" e ler() devolve "9º RI"; "14 Livramento": o 14 de Julho de Livramento; cidade de três letras entre parênteses ("BRASIL(PEL)", "BRASIL(FAR)", "GUARANY(GAR)"): o leitor comum tira o parêntese do fim do nome; vira "BRASIL/PEL"; pênaltis repetidos na súmula (o jogo da lista já tem); pênaltis numa linha depois do jogo ("Pk: Cruzeiro 5-4"): vira nota do jogo de cima; linha "Prorrogação: ..." depois do jogo vira nota dele; data colada ao nome ("[Fev 27]São Luiz"); ano com dois dígitos depois da data ("[Dez 28] 52 ..."); placar com travessão ("1–2"); frase ("X are qualified ..."), não título de fase; público "Att: 535" (o leitor lê "att:"); posição na tabela com "°" / "º" ("1° Grêmio"); "Classificação Final - Primeira Fase:" é o título da tabela, não uma fase nova; linha de tabela de clube empatado sem o número da posição
 - **rs1989.htm:** data com o mês por extenso na frente do jogo; data "09 Oct" sem colchete na frente do jogo (páginas antigas); data "10-Abr-1960" na frente de cada jogo, vários na mesma linha; jogos em duas colunas com a data "26/02/89-" colada; "9. RI" / "9.Regimento" (o clube do 9º Regimento de Infantaria): o leitor comum recusa nome com número; lê "Nono RI" e ler() devolve "9º RI"; "14 Livramento": o 14 de Julho de Livramento; cidade de três letras entre parênteses ("BRASIL(PEL)", "BRASIL(FAR)", "GUARANY(GAR)"): o leitor comum tira o parêntese do fim do nome; vira "BRASIL/PEL"; pênaltis repetidos na súmula (o jogo da lista já tem); pênaltis numa linha depois do jogo ("Pk: Cruzeiro 5-4"): vira nota do jogo de cima; linha "Prorrogação: ..." depois do jogo vira nota dele; data colada ao nome ("[Fev 27]São Luiz"); ano com dois dígitos depois da data ("[Dez 28] 52 ..."); placar com travessão ("1–2"); frase ("X are qualified ..."), não título de fase; público "Att: 535" (o leitor lê "att:"); posição na tabela com "°" / "º" ("1° Grêmio"); "Classificação Final - Primeira Fase:" é o título da tabela, não uma fase nova; linha de tabela de clube empatado sem o número da posição
 - **rs1990.htm:** data com o mês por extenso na frente do jogo; data "09 Oct" sem colchete na frente do jogo (páginas antigas); data "10-Abr-1960" na frente de cada jogo, vários na mesma linha; jogos em duas colunas com a data "26/02/89-" colada; "9. RI" / "9.Regimento" (o clube do 9º Regimento de Infantaria): o leitor comum recusa nome com número; lê "Nono RI" e ler() devolve "9º RI"; "14 Livramento": o 14 de Julho de Livramento; cidade de três letras entre parênteses ("BRASIL(PEL)", "BRASIL(FAR)", "GUARANY(GAR)"): o leitor comum tira o parêntese do fim do nome; vira "BRASIL/PEL"; pênaltis repetidos na súmula (o jogo da lista já tem); pênaltis numa linha depois do jogo ("Pk: Cruzeiro 5-4"): vira nota do jogo de cima; linha "Prorrogação: ..." depois do jogo vira nota dele; data colada ao nome ("[Fev 27]São Luiz"); ano com dois dígitos depois da data ("[Dez 28] 52 ..."); placar com travessão ("1–2"); frase ("X are qualified ..."), não título de fase; público "Att: 535" (o leitor lê "att:"); posição na tabela com "°" / "º" ("1° Grêmio"); "Classificação Final - Primeira Fase:" é o título da tabela, não uma fase nova; linha de tabela de clube empatado sem o número da posição

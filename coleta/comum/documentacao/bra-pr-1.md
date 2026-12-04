@@ -5,9 +5,9 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 113, de 1915 a 2026.
-- **Jogos:** 14315; **gols:** 41127; **gols com autor:** 2410 (6%); **cartões:** 0.
+- **Jogos:** 14229; **gols:** 40789; **gols com autor:** 2410 (6%); **cartões:** 0.
 - **Clubes:** 142; **artilheiros:** 112 temporadas com artilheiro (133 linhas, com empates).
-- **Classificação final:** 113 temporadas; **rodada a rodada:** 28 temporadas.
+- **Classificação final:** 113 temporadas; **rodada a rodada:** 27 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 3476 linhas.
 - **No banco (`db/futebol.db`):** sim (113 edições, 14315 jogos).
 - **Observação da competição:** 1ª divisão do Paraná, de 1915 a 2026. 1980 teve título dividido (Colorado e Cascavel). Em 2002 houve dois torneios: o campeonato oficial da FPF ("2002", sem os clubes da Copa Sul-Minas) e o Supercampeonato ("2002 Supercampeonato", edição não oficial, coluna oficial = não).
@@ -22,10 +22,10 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 209 tabelas fecham com os jogos e 225 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1915, 1916, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1929, 1931, 1932, 1934, 1938, 1940, 1941, 1942, 1945, 1946, 1948, 1950, 1951, 1953, 1954, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1969, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1989, 1990, 1991, 1992, 1993, 1995, 1996, 1997, 1998, 2000, 2003, 2004, 2007, 2011, 2012, 2013, 2015, 2024, 2026.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 206 tabelas fecham com os jogos e 228 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1915, 1916, 1918, 1919, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1929, 1931, 1932, 1934, 1938, 1940, 1941, 1942, 1945, 1946, 1948, 1950, 1951, 1953, 1954, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1968, 1969, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1989, 1990, 1991, 1992, 1993, 1995, 1996, 1997, 1998, 2000, 2004, 2007, 2010, 2011, 2012, 2013, 2015, 2024, 2026.
 - Temporadas sem tabela para conferir: 1917, 1930, 1935, 1955, 1970, 1994.
-- Temporadas com menos jogos do que o ogol: nenhuma.
+- Temporadas com menos jogos do que o ogol: 2014 (92 de 94).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -34,19 +34,19 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|
 | 1910s | 176 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1920s | 321 | 98% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1930s | 361 | 95% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1920s | 312 | 98% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1930s | 360 | 95% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 462 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 1032 | 92% | 0% | 10% | 0% | 0% | 0% | 0% | 0.0 |
-| 1960s | 3056 | 94% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 2983 | 94% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 2066 | 79% | 0% | 58% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 1917 | 76% | 0% | 30% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 2244 | 44% | 0% | 33% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 1125 | 100% | 16% | 93% | 0% | 0% | 0% | 0% | 0.0 |
-| 2010s | 1021 | 100% | 98% | 92% | 0% | 0% | 0% | 84% | 0.0 |
+| 2000s | 1124 | 100% | 16% | 93% | 0% | 0% | 0% | 0% | 0.0 |
+| 2010s | 1019 | 100% | 98% | 92% | 0% | 0% | 0% | 84% | 0.0 |
 | 2020s | 534 | 100% | 100% | 84% | 30% | 15% | 0% | 12% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 14283; ogol: 32.
+**Fonte de cada jogo:** RSSSF Brasil: 14200; ogol: 29.
 
 ## 5. Formato ao longo do tempo
 
@@ -138,9 +138,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1922 a 1929: pontos corridos
 - 1930 a 1931: pontos corridos + mata-mata
 - 1932 a 1933: pontos corridos
-- 1934: pontos corridos + mata-mata
-- 1935: pontos corridos + mata-mata + pontos corridos + mata-mata
-- 1936 a 1939: pontos corridos + mata-mata
+- 1934 a 1939: pontos corridos + mata-mata
 - 1940: pontos corridos
 - 1941 a 1943: pontos corridos + mata-mata
 - 1944: pontos corridos
@@ -196,7 +194,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2018 a 2019: pontos corridos + mata-mata + 2 grupos + mata-mata
 - 2020 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Primeira fase (71); Final (54); Segunda fase (53); 2º Turno (40); 1º Turno (39); Semifinal (31); Fase final (23); Quartas de final (11); Terceira fase (11); Torneio de rebaixamento (6); Primeira fase - Final (4); 3º Turno (4); Fase única (3); 2º Turno - Final (3); Fase regional (2); 1º Turno - Semifinal (2); 1º Turno - Final (2); 2º Turno - Semifinal (2); Fase preliminar (1); Desempate do 7º lugar (1); Desempate do 2º turno (1); Desempate do rebaixamento (1); 4º Turno (1); Segunda fase - Desempate (1); Repescagem (1); Desempate da vaga (1); Desempate do ponto extra (1); Desempate da vaga em 1982 (1); Torneio extra (1); Disputa do 3º lugar (1); Quarta fase (1).
+**Fases que aparecem** (número de temporadas): Primeira fase (67); Final (55); Segunda fase (53); 1º Turno (39); 2º Turno (39); Semifinal (31); Fase final (22); Quartas de final (11); Terceira fase (11); Fase única (8); Torneio de rebaixamento (6); Primeira fase - Final (4); 3º Turno (4); 2º Turno - Final (3); Fase regional (2); 1º Turno - Semifinal (2); 1º Turno - Final (2); 2º Turno - Semifinal (2); Fase preliminar (1); Desempate do 7º lugar (1); Desempate do 2º turno (1); Desempate do rebaixamento (1); 4º Turno (1); Segunda fase - Desempate (1); Repescagem (1); Desempate da vaga (1); Desempate do ponto extra (1); Desempate da vaga em 1982 (1); Torneio extra (1); Quarta fase (1).
 
 **Observações das edições:**
 
@@ -230,7 +228,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 86 no total; quem mais teve: Nacional-PR (4), Iguaçu (4), Toledo (4), Rio Branco-PR (3), Operário-PR (3), Paranavaí (3), Cascavel CR (3), Paraná (3).
+**Rebaixamentos:** 79 no total; quem mais teve: Nacional-PR (4), Toledo (4), Rio Branco-PR (3), Operário-PR (3), Paranavaí (3), Iguaçu (3), Cascavel CR (3), Paraná (3).
 
 **Punições em pontos:**
 
@@ -305,7 +303,7 @@ Registradas nos módulos de `coleta/bra-pr-1/`; cada uma também aparece no rela
 
 ### Anos com torneio à parte na página (fica fora) (`rsssf_pr1.ANOS_A_PARTE`)
 
-- 2015, 2016
+- 2014, 2015, 2016
 
 ### Nomes da página casados à mão com o clube (todas as temporadas) (`importar.NOME_CODIGO`)
 

@@ -1,9 +1,9 @@
 temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,fonte
-1921,Fase única,,2,Riograndense/SM,FC Riograndense,3,2,0,1,6,3,4,https://rsssfbrasil.com/tablesr/rs1921.htm
-1950,Fase única,,1,INTERNACIONAL,Internacional,3,2,1,0,6,2,5,https://rsssfbrasil.com/tablesr/rs1950.htm
-1950,Fase única,,2,FLORIANO,Novo Hamburgo,3,2,0,1,5,4,4,https://rsssfbrasil.com/tablesr/rs1950.htm
-1950,Fase única,,3,BRASIL,Brasil de Pelotas,3,1,0,2,3,3,2,https://rsssfbrasil.com/tablesr/rs1950.htm
-1950,Fase única,,4,URUGUAIANA,Uruguaiana,3,0,1,2,1,6,1,https://rsssfbrasil.com/tablesr/rs1950.htm
+1921,Fase única,,2,Riograndense/SM,Riograndense,3,2,0,1,6,3,4,https://rsssfbrasil.com/tablesr/rs1921.htm
+1950,Primeira fase,,1,INTERNACIONAL,Internacional,3,2,1,0,6,2,5,https://rsssfbrasil.com/tablesr/rs1950.htm
+1950,Primeira fase,,2,FLORIANO,Novo Hamburgo,3,2,0,1,5,4,4,https://rsssfbrasil.com/tablesr/rs1950.htm
+1950,Primeira fase,,3,BRASIL,Brasil de Pelotas,3,1,0,2,3,3,2,https://rsssfbrasil.com/tablesr/rs1950.htm
+1950,Primeira fase,,4,URUGUAIANA,Uruguaiana,3,0,1,2,1,6,1,https://rsssfbrasil.com/tablesr/rs1950.htm
 1963,2º Turno,,1,Grêmio,Grêmio,22,18,3,1,42,12,39,https://rsssfbrasil.com/tablesr/rs1963.htm
 1963,2º Turno,,2,INTERNACIONAL,Internacional,22,13,5,4,31,13,31,https://rsssfbrasil.com/tablesr/rs1963.htm
 1963,2º Turno,,3,BRASIL,Brasil de Pelotas,22,11,4,7,35,24,26,https://rsssfbrasil.com/tablesr/rs1963.htm
@@ -77,7 +77,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1968,Fase preliminar,GRUPO B,4,CRUZEIRO,Cruzeiro-RS,14,5,4,5,13,14,14,https://rsssfbrasil.com/tablesr/rs1968.htm
 1968,Fase preliminar,GRUPO B,5,AIMORÉ,Aimoré,14,4,5,5,12,14,13,https://rsssfbrasil.com/tablesr/rs1968.htm
 1968,Fase preliminar,GRUPO B,6,YPIRANGA,Ypiranga-RS,14,5,2,7,10,14,12,https://rsssfbrasil.com/tablesr/rs1968.htm
-1968,Fase preliminar,GRUPO B,7,SÃO PAULO,SÃO PAULO-RS,14,3,3,8,13,20,9,https://rsssfbrasil.com/tablesr/rs1968.htm
+1968,Fase preliminar,GRUPO B,7,SÃO PAULO,São Paulo-RS,14,3,3,8,13,20,9,https://rsssfbrasil.com/tablesr/rs1968.htm
 1968,Fase preliminar,GRUPO B,8,GUARANY,Guarany de Bagé,8,2,1,5,8,13,5,https://rsssfbrasil.com/tablesr/rs1968.htm
 1968,Fase preliminar,GRUPO B,9,FARROUPILHA,Farroupilha,8,0,5,3,7,13,5,https://rsssfbrasil.com/tablesr/rs1968.htm
 1968,2º Turno,,1,GRÊMIO,Grêmio,14,9,4,1,25,6,22,https://rsssfbrasil.com/tablesr/rs1968.htm
@@ -96,7 +96,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1969,Fase preliminar,GRUPO A,6,JUVENTUDE,Juventude,16,5,5,6,17,22,15,https://rsssfbrasil.com/tablesr/rs1969.htm
 1969,Fase preliminar,GRUPO A,7,FARROUPILHA,Farroupilha,16,4,4,8,13,27,12,https://rsssfbrasil.com/tablesr/rs1969.htm
 1969,Fase preliminar,GRUPO A,8,PELOTAS,Pelotas,16,3,4,9,13,23,10,https://rsssfbrasil.com/tablesr/rs1969.htm
-1969,Fase preliminar,GRUPO A,9,SÃO PAULO,SÃO PAULO-RS,16,3,3,10,13,35,9,https://rsssfbrasil.com/tablesr/rs1969.htm
+1969,Fase preliminar,GRUPO A,9,SÃO PAULO,São Paulo-RS,16,3,3,10,13,35,9,https://rsssfbrasil.com/tablesr/rs1969.htm
 1969,Fase preliminar,GRUPO B,1,GRÊMIO,Grêmio,16,10,4,2,24,7,24,https://rsssfbrasil.com/tablesr/rs1969.htm
 1969,Fase preliminar,GRUPO B,2,FLAMENGO,Flamengo-RS,16,9,2,5,19,17,20,https://rsssfbrasil.com/tablesr/rs1969.htm
 1969,Fase preliminar,GRUPO B,3,BRASIL,Brasil de Pelotas,16,8,3,5,25,20,19,https://rsssfbrasil.com/tablesr/rs1969.htm
@@ -149,7 +149,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1971,Primeira fase,,8,Aimoré,Aimoré,24,6,9,9,24,26,21,https://rsssfbrasil.com/tablesr/rs1971.htm
 1971,Primeira fase,,9,Bagé,Bagé,24,8,4,12,21,27,20,https://rsssfbrasil.com/tablesr/rs1971.htm
 1971,Primeira fase,,10,Santa Cruz,Santa Cruz-RS,24,7,5,12,30,39,19,https://rsssfbrasil.com/tablesr/rs1971.htm
-1971,Primeira fase,,11,São Paulo,SÃO PAULO-RS,23,5,5,13,23,42,15,https://rsssfbrasil.com/tablesr/rs1971.htm
+1971,Primeira fase,,11,São Paulo,São Paulo-RS,23,5,5,13,23,42,15,https://rsssfbrasil.com/tablesr/rs1971.htm
 1971,Primeira fase,,12,Farroupilha,Farroupilha,22,3,4,15,12,37,10,https://rsssfbrasil.com/tablesr/rs1971.htm
 1971,Primeira fase,,13,Atlântico,Atlântico,23,0,6,17,15,59,6,https://rsssfbrasil.com/tablesr/rs1971.htm
 1971,Primeira fase,GRUPO B,1,Grêmio,Grêmio,24,16,6,2,49,16,38,https://rsssfbrasil.com/tablesr/rs1971.htm
@@ -190,7 +190,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1972,Fase final,Grupo D,1,Brasil,Brasil de Pelotas,10,7,3,0,16,5,17,https://rsssfbrasil.com/tablesr/rs1972.htm
 1972,Fase final,Grupo D,2,Novo Hamburgo,Novo Hamburgo,10,4,5,1,8,3,13,https://rsssfbrasil.com/tablesr/rs1972.htm
 1972,Fase final,Grupo D,3,Bagé,Bagé,10,5,2,3,14,9,12,https://rsssfbrasil.com/tablesr/rs1972.htm
-1972,Fase final,Grupo D,4,São Paulo,SÃO PAULO-RS,10,3,3,4,9,12,9,https://rsssfbrasil.com/tablesr/rs1972.htm
+1972,Fase final,Grupo D,4,São Paulo,São Paulo-RS,10,3,3,4,9,12,9,https://rsssfbrasil.com/tablesr/rs1972.htm
 1972,Fase final,Grupo D,5,Guarany,Guarany de Bagé,10,3,1,6,7,10,7,https://rsssfbrasil.com/tablesr/rs1972.htm
 1972,Fase final,Grupo D,6,Farroupilha,Farroupilha,10,0,2,8,3,18,2,https://rsssfbrasil.com/tablesr/rs1972.htm
 1972,Segunda fase,,1,Internacional,Internacional,18,16,2,0,42,5,34,https://rsssfbrasil.com/tablesr/rs1972.htm
@@ -289,7 +289,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1975,Primeira fase - Final,Grupo D,5,Encantado,Encantado,8,1,3,4,5,7,5,https://rsssfbrasil.com/tablesr/rs1975.htm
 1975,Primeira fase - Final,Grupo E,1,Rio Grande,Rio Grande,8,5,2,1,9,6,12,https://rsssfbrasil.com/tablesr/rs1975.htm
 1975,Primeira fase - Final,Grupo E,2,Rio-Grandense,Rio-Grandense,8,3,3,2,11,9,9,https://rsssfbrasil.com/tablesr/rs1975.htm
-1975,Primeira fase - Final,Grupo E,3,São Paulo,SÃO PAULO-RS,8,2,4,2,7,5,8,https://rsssfbrasil.com/tablesr/rs1975.htm
+1975,Primeira fase - Final,Grupo E,3,São Paulo,São Paulo-RS,8,2,4,2,7,5,8,https://rsssfbrasil.com/tablesr/rs1975.htm
 1975,Primeira fase - Final,Grupo E,4,Pelotas,Pelotas,8,2,2,4,8,12,6,https://rsssfbrasil.com/tablesr/rs1975.htm
 1975,Primeira fase - Final,Grupo E,5,Farroupilha,Farroupilha,8,1,3,4,7,10,5,https://rsssfbrasil.com/tablesr/rs1975.htm
 1975,Primeira fase - Final,Grupo F,1,Guarany/B,Guarany de Bagé,8,5,1,2,10,3,11,https://rsssfbrasil.com/tablesr/rs1975.htm
@@ -315,7 +315,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1975,Primeira fase,,16,Internacional/SB,Internacional (São Borja),19,4,8,7,13,18,16,https://rsssfbrasil.com/tablesr/rs1975.htm
 1975,Primeira fase,,17,Cachoeira,Cachoeira,19,6,3,10,18,31,15,https://rsssfbrasil.com/tablesr/rs1975.htm
 1975,Primeira fase,,18,Rio Grande,Rio Grande,19,3,3,13,13,37,9,https://rsssfbrasil.com/tablesr/rs1975.htm
-1975,Primeira fase,,19,São Paulo,SÃO PAULO-RS,19,2,4,13,14,35,8,https://rsssfbrasil.com/tablesr/rs1975.htm
+1975,Primeira fase,,19,São Paulo,São Paulo-RS,19,2,4,13,14,35,8,https://rsssfbrasil.com/tablesr/rs1975.htm
 1975,Primeira fase,,20,Novo Hamburgo,Novo Hamburgo,19,1,6,12,11,42,8,https://rsssfbrasil.com/tablesr/rs1975.htm
 1975,Segunda fase,,1,Caxias,Caxias,3,2,0,1,3,2,4,https://rsssfbrasil.com/tablesr/rs1975.htm
 1975,Segunda fase,,4,Santa Cruz,Santa Cruz-RS,3,0,0,3,1,4,0,https://rsssfbrasil.com/tablesr/rs1975.htm
@@ -711,59 +711,6 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1986,Fase final,,2,Internacional,Internacional,6,2,3,1,8,4,8,https://rsssfbrasil.com/tablesr/rs1986.htm
 1986,Fase final,,3,Juventude,Juventude,6,2,1,3,3,8,5,https://rsssfbrasil.com/tablesr/rs1986.htm
 1986,Fase final,,4,Novo Hamburgo,Novo Hamburgo,6,0,2,4,1,14,2,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Primeira fase,Frontier Group,2,Cruzeiro,Cruzeiro-RS,8,3,3,2,8,5,9,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Primeira fase,Frontier Group,3,São Gabriel,São Gabriel,8,2,3,3,9,10,7,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Primeira fase,Frontier Group,4,Santanense,Grêmio Santanense,8,2,1,5,7,11,5,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Primeira fase,Frontier Group,5,Rosário,Rosário-RS,8,2,1,5,8,13,5,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Primeira fase,Southern Group,1,Rio-Grandense,Rio-Grandense,8,2,6,0,8,4,10,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Primeira fase,Southern Group,2,Farroupilha,Farroupilha,8,2,5,1,5,5,9,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Primeira fase,Southern Group,3,Rio Grande,Rio Grande,8,2,5,1,7,8,9,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Primeira fase,Southern Group,4,Guarany/B,Guarany de Bagé,8,1,6,1,7,6,8,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Primeira fase,Southern Group,5,Riograndense,FC Riograndense,8,0,4,4,4,8,4,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Primeira fase,Central Group,1,Avenida,Avenida,8,5,1,2,14,7,11,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Primeira fase,Central Group,4,Brasil,Brasil de Pelotas,8,1,5,2,4,10,7,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Primeira fase,Eastern Group,1,São José,São José-RS,8,6,1,1,25,5,13,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Primeira fase,Eastern Group,2,Glória,Glória,8,5,2,1,16,9,12,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Primeira fase,Eastern Group,3,Pratense,Pratense,8,3,2,3,6,10,8,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Primeira fase,Eastern Group,4,Veranense,Veranense,8,2,1,5,5,9,5,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Primeira fase,Eastern Group,5,Pradense,Pradense,8,0,2,6,3,22,2,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Primeira fase,Northern Group,1,Passo Fundo,Passo Fundo,8,6,1,1,11,2,13,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Primeira fase,Northern Group,2,Ypiranga,Ypiranga-RS,8,5,2,1,12,6,12,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Primeira fase,Northern Group,3,Dínamo,Dínamo,8,3,2,3,8,9,8,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Primeira fase,Northern Group,4,Botafogo,Botafogo-RS,8,1,3,4,9,14,5,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Primeira fase,Northern Group,5,Oriental,Oriental-RS,8,0,2,6,7,16,2,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Primeira fase,"""Missões"" Group",1,Guarany/CA,Guarany-RS,8,4,4,0,9,2,12,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Primeira fase,"""Missões"" Group",2,São Luiz,São Luiz,8,4,4,0,6,2,12,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Primeira fase,"""Missões"" Group",3,Santoangelense,Santoangelense,8,2,4,2,5,5,8,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Primeira fase,"""Missões"" Group",4,Santa Bárbara,Santa Bárbara-RS,8,1,2,5,2,7,4,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Primeira fase,"""Missões"" Group",5,Elite,Elite,8,1,2,5,5,11,4,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Segunda fase,Frontier/Southern Zone,1,Rio Grande,Rio Grande,10,5,4,1,13,6,14,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Segunda fase,Frontier/Southern Zone,3,Farroupilha,Farroupilha,10,4,4,2,9,6,12,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Segunda fase,Frontier/Southern Zone,4,Rio-Grandense,Rio-Grandense,10,3,3,4,7,8,9,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Segunda fase,Frontier/Southern Zone,5,Cruzeiro,Cruzeiro-RS,10,3,3,4,8,9,9,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Segunda fase,Frontier/Southern Zone,6,São Gabriel,São Gabriel,10,0,3,7,6,18,3,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Segunda fase,Eastern/Central Zone,1,São José,São José-RS,10,5,5,0,12,3,15,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Segunda fase,Eastern/Central Zone,2,Lajeadense,Lajeadense,10,5,4,1,14,4,14,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Segunda fase,Eastern/Central Zone,3,Glória,Glória,10,5,3,2,11,5,13,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Segunda fase,Eastern/Central Zone,4,Estrela,Estrela-RS,10,4,3,3,9,9,11,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Segunda fase,Eastern/Central Zone,5,Avenida,Avenida,10,1,4,5,7,11,6,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Segunda fase,Eastern/Central Zone,6,Pratense,Pratense,10,0,1,9,5,26,1,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Desempate do vice,,1,Passo Fundo,Passo Fundo,10,7,1,2,10,4,15,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Desempate do vice,,2,Ypiranga,Ypiranga-RS,10,5,2,3,12,5,12,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Desempate do vice,,3,Guarany/CA,Guarany-RS,10,4,4,2,11,6,12,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Desempate do vice,,4,Santoangelense,Santoangelense,10,3,2,5,8,14,8,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Desempate do vice,,5,São Luiz,São Luiz,10,2,4,4,3,8,8,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Desempate do vice,,6,Dínamo,Dínamo,10,1,3,6,3,10,5,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Torneio de rebaixamento,Final Zone,1,Brasil,Brasil de Pelotas,4,3,1,0,6,2,7,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Torneio de rebaixamento,Final Zone,2,Guarany/B,Guarany de Bagé,4,2,1,1,3,4,5,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Torneio de rebaixamento,Final Zone,3,Santa Bárbara,Santa Bárbara-RS,4,0,0,4,0,3,0,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Fase final,,1,Passo Fundo,Passo Fundo,14,8,5,1,17,6,21,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Fase final,,2,Lajeadense,Lajeadense,14,7,6,1,13,5,20,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Fase final,,3,São José,São José-RS,14,8,3,3,17,10,19,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Fase final,,4,Ypiranga,Ypiranga-RS,14,5,5,4,11,12,15,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Fase final,,5,Brasil,Brasil de Pelotas,14,1,9,4,13,19,11,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Fase final,,6,Guarany/B,Guarany de Bagé,14,3,3,8,6,13,9,https://rsssfbrasil.com/tablesr/rs1986.htm
-1986,Fase final,,8,Rio Grande,Rio Grande,14,2,4,8,12,18,8,https://rsssfbrasil.com/tablesr/rs1986.htm
 1987,Primeira fase,,1,Inter,Internacional,13,8,4,1,28,8,20,https://rsssfbrasil.com/tablesr/rs1987.htm
 1987,Primeira fase,,2,Caxias,Caxias,13,6,7,0,15,7,19,https://rsssfbrasil.com/tablesr/rs1987.htm
 1987,Primeira fase,,3,Juventude,Juventude,13,6,5,2,14,8,17,https://rsssfbrasil.com/tablesr/rs1987.htm
@@ -834,106 +781,6 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1987,Fase final,,12,Lajeadense,Lajeadense,26,4,11,11,20,33,19,https://rsssfbrasil.com/tablesr/rs1987.htm
 1987,Fase final,,13,Nh,Novo Hamburgo,26,5,8,13,25,37,18,https://rsssfbrasil.com/tablesr/rs1987.htm
 1987,Fase final,,14,São Borja,SE São Borja,26,3,11,12,16,38,17,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Frontier Group,1,Cruzeiro,Cruzeiro-RS,12,7,2,3,15,6,16,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Frontier Group,2,Santanense,Grêmio Santanense,12,5,5,2,17,10,15,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Frontier Group,4,São Gabriel,São Gabriel,12,4,5,3,12,11,13,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Frontier Group,5,Uruguaiana,Uruguaiana,12,5,2,5,13,12,12,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Frontier Group,6,Brasil/Q,Brasil de Pelotas,12,1,5,6,13,26,7,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Frontier Group,7,Rosário,Rosário-RS,12,2,2,8,11,22,6,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Southern Group,1,Guarany/B,Guarany de Bagé,8,5,2,1,12,5,12,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Southern Group,2,Bagé,Bagé,8,2,5,1,8,4,9,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Southern Group,3,Farroupilha,Farroupilha,8,3,2,3,6,6,8,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Southern Group,4,Rio-Grandense,Rio-Grandense,8,2,3,3,6,10,7,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Southern Group,5,Rio Grande,Rio Grande,8,0,4,4,6,13,4,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Central Group,1,Avenida,Avenida,10,6,2,2,18,10,14,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Central Group,2,São José,São José-RS,10,5,2,3,12,8,12,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Central Group,3,Igrejinha,Igrejinha,10,4,3,3,12,11,11,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Central Group,4,Estrela,Estrela-RS,10,4,3,3,7,5,11,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Central Group,5,Botafogo/FV,Botafogo/FV,10,3,1,6,10,17,7,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Central Group,6,Encantado,Encantado,10,2,1,7,9,17,5,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Eastern Group,1,Aimoré,Aimoré,12,7,3,2,14,4,17,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Eastern Group,2,Glória,Glória,12,5,5,2,17,7,15,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Eastern Group,3,Pradense,Pradense,12,5,4,3,13,9,14,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Eastern Group,4,Brasil/F,Brasil de Farroupilha,12,5,4,3,13,11,14,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Eastern Group,5,Veranense,Veranense,12,2,5,5,8,15,9,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Eastern Group,6,Pratense,Pratense,12,2,4,6,8,15,8,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Eastern Group,7,Dalban,Dalban,12,2,3,7,9,21,7,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Northern Group,1,Guarany/CA,Guarany-RS,10,7,2,1,18,3,16,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Northern Group,2,São Luiz,São Luiz,10,5,3,2,7,5,13,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Northern Group,3,Gaúcho,Gaúcho,10,4,2,4,15,12,10,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Northern Group,4,Ypiranga,Ypiranga-RS,10,2,6,2,11,9,10,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Northern Group,5,Santa Bárbara,Santa Bárbara-RS,10,3,3,4,8,10,9,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,Northern Group,6,Tabajara Guaíba,Tabajara Guaíba,10,0,2,8,8,28,2,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,"""Missões"" Group",1,Elite,Elite,14,7,5,2,29,10,19,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,"""Missões"" Group",2,Três Passos,Três Passos,14,7,4,3,21,14,18,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,"""Missões"" Group",3,Dínamo,Dínamo,14,6,5,3,19,13,17,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,"""Missões"" Group",4,Tupy,Tupy,14,5,6,3,19,17,16,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,"""Missões"" Group",5,Oriental,Oriental-RS,14,3,7,4,8,11,13,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,"""Missões"" Group",6,Santoangelense,Santoangelense,14,3,7,4,8,10,13,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,"""Missões"" Group",7,Aurora,Aurora-RS,14,2,4,8,9,27,8,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Primeira fase,"""Missões"" Group",8,Botafogo/TM,Botafogo/TM,14,1,6,7,13,24,8,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Segunda fase,were eligible to dipute the 3rd phase losers group,1,Cruzeiro,Cruzeiro-RS,6,4,0,2,8,4,8,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Segunda fase,were eligible to dipute the 3rd phase losers group,3,São Gabriel,São Gabriel,6,1,3,2,5,6,5,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Segunda fase,were eligible to dipute the 3rd phase losers group,4,Santanense,Grêmio Santanense,6,1,3,2,5,8,5,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Segunda fase,were eligible to dipute the 3rd phase losers group,1,Bagé,Bagé,6,4,2,0,11,3,10,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Segunda fase,were eligible to dipute the 3rd phase losers group,2,Guarany/B,Guarany de Bagé,6,2,3,1,8,3,7,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Segunda fase,were eligible to dipute the 3rd phase losers group,3,Farroupilha,Farroupilha,6,1,3,2,5,7,5,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Segunda fase,were eligible to dipute the 3rd phase losers group,4,Rio-Grandense,Rio-Grandense,6,0,2,4,4,15,2,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Segunda fase,were eligible to dipute the 3rd phase losers group,1,Igrejinha,Igrejinha,6,4,1,1,8,4,9,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Segunda fase,were eligible to dipute the 3rd phase losers group,2,Estrela,Estrela-RS,6,1,4,1,1,1,6,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Segunda fase,were eligible to dipute the 3rd phase losers group,3,São José,São José-RS,6,1,3,2,3,4,5,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Segunda fase,were eligible to dipute the 3rd phase losers group,4,Avenida,Avenida,6,1,2,3,4,7,4,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Segunda fase,were eligible to dipute the 3rd phase losers group,1,Aimoré,Aimoré,6,2,3,1,4,1,7,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Segunda fase,were eligible to dipute the 3rd phase losers group,2,Brasil/F,Brasil de Farroupilha,6,2,3,1,4,3,7,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Segunda fase,were eligible to dipute the 3rd phase losers group,3,Glória,Glória,6,1,3,2,2,2,5,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Segunda fase,were eligible to dipute the 3rd phase losers group,4,Pradense,Pradense,6,2,1,3,3,7,5,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Segunda fase,were eligible to dipute the 3rd phase losers group,1,Guarany/CA,Guarany-RS,6,3,2,1,6,4,8,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Segunda fase,were eligible to dipute the 3rd phase losers group,2,São Luiz,São Luiz,6,3,1,2,6,3,7,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Segunda fase,were eligible to dipute the 3rd phase losers group,3,Ypiranga,Ypiranga-RS,6,2,2,2,3,4,6,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Segunda fase,were eligible to dipute the 3rd phase losers group,4,Gaúcho,Gaúcho,6,1,1,4,2,6,3,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Segunda fase,were eligible to dipute the 3rd phase losers group,1,Tupy,Tupy,6,4,1,1,6,3,9,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Segunda fase,were eligible to dipute the 3rd phase losers group,2,Dínamo,Dínamo,6,4,0,2,6,4,8,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Segunda fase,were eligible to dipute the 3rd phase losers group,3,Elite,Elite,6,2,1,3,8,5,5,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Segunda fase,were eligible to dipute the 3rd phase losers group,4,Três Passos,Três Passos,6,0,2,4,2,10,2,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,with the top 2 of Losers group of the 3rd phase,,1,Uruguaiana,Uruguaiana,4,2,1,1,6,3,5,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,with the top 2 of Losers group of the 3rd phase,,2,Rio Grande,Rio Grande,4,2,1,1,2,2,5,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,with the top 2 of Losers group of the 3rd phase,,3,Rosário,Rosário-RS,4,1,0,3,2,5,2,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,with the top 2 of Losers group of the 3rd phase,,1,Veranense,Veranense,8,4,2,2,9,10,10,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,with the top 2 of Losers group of the 3rd phase,,2,Pratense,Pratense,8,4,1,3,11,8,9,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,with the top 2 of Losers group of the 3rd phase,,3,Encantado,Encantado,8,3,2,3,13,7,8,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,with the top 2 of Losers group of the 3rd phase,,4,Dalban,Dalban,8,2,4,2,9,8,8,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,with the top 2 of Losers group of the 3rd phase,,5,Botafogo/FV,Botafogo/FV,8,1,3,4,8,17,5,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,with the top 2 of Losers group of the 3rd phase,"Northern/""Missões"" Group",1,Tabajara Guaíba,Tabajara Guaíba,6,3,2,1,10,6,8,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,with the top 2 of Losers group of the 3rd phase,"Northern/""Missões"" Group",2,Botafogo/TM,Botafogo/TM,6,2,4,0,5,3,8,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,with the top 2 of Losers group of the 3rd phase,"Northern/""Missões"" Group",3,Oriental,Oriental-RS,6,2,3,1,7,6,7,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,with the top 2 of Losers group of the 3rd phase,"Northern/""Missões"" Group",4,Santa Bárbara,Santa Bárbara-RS,6,0,1,5,3,10,1,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Fase final,,1,Veranense,Veranense,4,1,3,0,7,6,5,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Fase final,,2,Tabajara Guaíba,Tabajara Guaíba,4,1,2,1,6,7,4,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Fase final,,3,Uruguaiana,Uruguaiana,4,1,1,2,5,5,3,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Terceira fase,Frontier/Southern Group,1,Guarany/B,Guarany de Bagé,6,2,3,1,11,4,7,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Terceira fase,Frontier/Southern Group,3,Bagé,Bagé,6,2,2,2,5,3,6,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Terceira fase,Frontier/Southern Group,4,Cruzeiro,Cruzeiro-RS,6,2,1,3,5,11,5,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Terceira fase,Frontier/Southern Group,1,Igrejinha,Igrejinha,6,3,1,2,4,5,7,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Terceira fase,Frontier/Southern Group,2,Aimoré,Aimoré,6,3,0,3,9,5,6,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Terceira fase,Frontier/Southern Group,3,Brasil/F,Brasil de Farroupilha,6,2,2,2,5,7,6,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Terceira fase,Frontier/Southern Group,4,Estrela,Estrela-RS,6,1,3,2,5,6,5,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Terceira fase,Frontier/Southern Group,1,Dínamo,Dínamo,6,4,1,1,9,5,9,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Terceira fase,Frontier/Southern Group,2,Guarany/CA,Guarany-RS,6,2,3,1,9,5,7,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Terceira fase,Frontier/Southern Group,3,São Luiz,São Luiz,6,2,3,1,7,5,7,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Terceira fase,Frontier/Southern Group,4,Tupy,Tupy,6,0,1,5,3,13,1,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Fase final,,1,Rio-Grandense,Rio-Grandense,2,1,1,0,1,0,3,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Fase final,,2,Elite,Elite,2,0,2,0,1,1,2,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Fase final,,3,Glória,Glória,2,0,1,1,1,2,1,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,2nd and 3rd Phase Losers Group winners playoff,,1,Elite,Elite,6,2,4,0,9,5,8,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,2nd and 3rd Phase Losers Group winners playoff,,2,Rio-Grandense,Rio-Grandense,6,2,3,1,7,7,7,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,2nd and 3rd Phase Losers Group winners playoff,,3,Veranense,Veranense,6,2,1,3,6,9,5,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Fase final,,1,Guarany/CA,Guarany-RS,14,6,7,1,12,8,19,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Fase final,,2,Aimoré,Aimoré,14,5,9,0,9,3,19,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Fase final,,3,Dínamo,Dínamo,14,6,6,2,10,6,18,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Fase final,,4,Elite,Elite,14,4,7,3,15,11,15,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Fase final,,5,Guarany/B,Guarany de Bagé,14,4,5,5,11,11,13,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Fase final,,7,Igrejinha,Igrejinha,14,1,7,6,6,12,9,https://rsssfbrasil.com/tablesr/rs1987.htm
-1987,Fase final,,8,Rio-Grandense,Rio-Grandense,14,2,4,8,5,18,8,https://rsssfbrasil.com/tablesr/rs1987.htm
 1988,1º Turno,,1,Pelotas,Pelotas,7,3,3,1,7,4,9,https://rsssfbrasil.com/tablesr/rs1988.htm
 1988,1º Turno,,2,Juventude,Juventude,7,2,5,0,9,7,9,https://rsssfbrasil.com/tablesr/rs1988.htm
 1988,1º Turno,,3,Aimoré,Aimoré,7,3,2,2,8,6,8,https://rsssfbrasil.com/tablesr/rs1988.htm
@@ -2219,18 +2066,18 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2021,Fase final,,10,Novo Hamburgo,Novo Hamburgo,11,2,3,6,13,20,9,https://rsssfbrasil.com/tablesr/rs2021.htm
 2021,Fase final,,11,Esportivo,Esportivo-RS,11,2,3,6,9,18,9,https://rsssfbrasil.com/tablesr/rs2021.htm
 2021,Fase final,,12,Pelotas,Pelotas,11,1,6,4,10,18,9,https://rsssfbrasil.com/tablesr/rs2021.htm
-2022,Primeira fase,GRUPO A,1,Ypiranga,Ypiranga-RS,11,6,3,2,17,8,21,https://rsssfbrasil.com/tablesr/rs2022.htm
-2022,Primeira fase,GRUPO A,2,Grêmio,Grêmio,11,6,3,2,18,10,21,https://rsssfbrasil.com/tablesr/rs2022.htm
-2022,Primeira fase,GRUPO A,3,Internacional,Internacional,11,5,4,2,13,10,19,https://rsssfbrasil.com/tablesr/rs2022.htm
-2022,Primeira fase,GRUPO A,4,Brasil,Brasil de Pelotas,11,3,7,1,12,11,16,https://rsssfbrasil.com/tablesr/rs2022.htm
-2022,Primeira fase,GRUPO A,5,Caxias,Caxias,11,4,3,4,15,9,15,https://rsssfbrasil.com/tablesr/rs2022.htm
-2022,Primeira fase,GRUPO A,6,São José,São José-RS,11,4,3,4,10,10,15,https://rsssfbrasil.com/tablesr/rs2022.htm
-2022,Primeira fase,GRUPO A,7,Novo Hamburgo,Novo Hamburgo,11,3,6,2,11,10,15,https://rsssfbrasil.com/tablesr/rs2022.htm
-2022,Primeira fase,GRUPO A,8,Aimoré,Aimoré,11,4,2,5,9,11,14,https://rsssfbrasil.com/tablesr/rs2022.htm
-2022,Primeira fase,GRUPO A,9,São Luiz,São Luiz,11,3,4,4,7,13,13,https://rsssfbrasil.com/tablesr/rs2022.htm
-2022,Primeira fase,GRUPO A,10,Juventude,Juventude,11,2,5,4,9,9,11,https://rsssfbrasil.com/tablesr/rs2022.htm
-2022,Primeira fase,GRUPO A,11,União Frederiquense,União Frederiquense,11,2,3,6,8,16,9,https://rsssfbrasil.com/tablesr/rs2022.htm
-2022,Primeira fase,GRUPO A,12,Guarany,Guarany de Bagé,11,1,3,7,7,19,6,https://rsssfbrasil.com/tablesr/rs2022.htm
+2022,Fase única,GRUPO A,1,Ypiranga,Ypiranga-RS,11,6,3,2,17,8,21,https://rsssfbrasil.com/tablesr/rs2022.htm
+2022,Fase única,GRUPO A,2,Grêmio,Grêmio,11,6,3,2,18,10,21,https://rsssfbrasil.com/tablesr/rs2022.htm
+2022,Fase única,GRUPO A,3,Internacional,Internacional,11,5,4,2,13,10,19,https://rsssfbrasil.com/tablesr/rs2022.htm
+2022,Fase única,GRUPO A,4,Brasil,Brasil de Pelotas,11,3,7,1,12,11,16,https://rsssfbrasil.com/tablesr/rs2022.htm
+2022,Fase única,GRUPO A,5,Caxias,Caxias,11,4,3,4,15,9,15,https://rsssfbrasil.com/tablesr/rs2022.htm
+2022,Fase única,GRUPO A,6,São José,São José-RS,11,4,3,4,10,10,15,https://rsssfbrasil.com/tablesr/rs2022.htm
+2022,Fase única,GRUPO A,7,Novo Hamburgo,Novo Hamburgo,11,3,6,2,11,10,15,https://rsssfbrasil.com/tablesr/rs2022.htm
+2022,Fase única,GRUPO A,8,Aimoré,Aimoré,11,4,2,5,9,11,14,https://rsssfbrasil.com/tablesr/rs2022.htm
+2022,Fase única,GRUPO A,9,São Luiz,São Luiz,11,3,4,4,7,13,13,https://rsssfbrasil.com/tablesr/rs2022.htm
+2022,Fase única,GRUPO A,10,Juventude,Juventude,11,2,5,4,9,9,11,https://rsssfbrasil.com/tablesr/rs2022.htm
+2022,Fase única,GRUPO A,11,União Frederiquense,União Frederiquense,11,2,3,6,8,16,9,https://rsssfbrasil.com/tablesr/rs2022.htm
+2022,Fase única,GRUPO A,12,Guarany,Guarany de Bagé,11,1,3,7,7,19,6,https://rsssfbrasil.com/tablesr/rs2022.htm
 2022,Primeira fase,,1,Ypiranga,Ypiranga-RS,11,6,3,2,17,8,21,https://rsssfbrasil.com/tablesr/rs2022.htm
 2022,Primeira fase,,2,Grêmio,Grêmio,11,6,3,2,18,10,21,https://rsssfbrasil.com/tablesr/rs2022.htm
 2022,Primeira fase,,3,Internacional,Internacional,11,5,4,2,13,10,19,https://rsssfbrasil.com/tablesr/rs2022.htm

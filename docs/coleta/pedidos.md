@@ -1683,3 +1683,68 @@ relatório ano a ano: `docs/coleta/bra-am-1.md`.
    - as 68 tabelas divergentes, quase todas de 1976 a 1987;
    - as fases dos turnos (`rsssf_am1.FASE_ANO` e `ANOS_TURNOS`) e as grafias (`rsssf_am1.GRAFIAS`).
 8. **Próximo campeonato:** Potiguar (`bra-rn-1`), 15º do ranking da CBF; escopo antes, só com o ok do Guilherme.
+
+## Correções da revisão de 03/12 — coleta Brasil — 04/12/2026 ("Antes da próxima coleta" e "Errado no ar")
+
+Para o agente 1 e o agente de revisão. Plano: `docs/revisao/plano-coleta-brasil.md`. As correções mexem no código comum dos
+estaduais (as 13 cópias de `importar.py` e `pacote.py`) e no leitor comum `coleta/comum/rsssf.py`, que também lê o
+Paulista, a A2, as Séries C e D e a Copa do Brasil: as 18 coletas foram reimportadas e passam no teste de carga.
+
+1. **Corrigidos — "Antes da próxima coleta":**
+   - **Regra do vice e da ordem final** (`classificacao()` dos 13 estaduais, uma versão só):
+     - fase sem lugar em `ORDEM`, `TURNO_ALCANCE` ou `FORA_DO_ALCANCE` para a importação (antes ia para o alcance 50, logo
+       abaixo do campeão); "Fase única" entrou na ordem, e as fases do Carioca ganharam nome (3º turno com a taça,
+       "Prova Eliminatória", "Quadrangular de Descenso", "Second Place Playoff"...);
+     - vice: o da final de dois clubes; `VICES_MANUAIS`; senão o 2º da tabela, conferido com a Wikipédia. Quando divergem, a
+       importação para até a decisão entrar em `VICE_PELA_WIKI` ou `VICE_PELA_TABELA` (com o motivo). Das 149 divergências,
+       o Futebol Nacional decidiu 107 (92 Wikipédia, 15 tabela); as outras 42 foram decididas uma a uma (páginas, achados);
+     - na mesma fase alcançada, a ordem segue os pontos da última fase que o clube jogou (a fase final em triangular ou
+       hexagonal, D-02); co-campeões logo abaixo do campeão.
+     - Ids: BRARJ1-001, BRARJ1-002, BRARJ1-003, BRARS1-002, BRAPR1-001, BRMT1-001, BRAM1-001, BRASC1-002, BRASC1-003.
+   - **Situação "vice" na classificação** (`pacote.py`): "vice" para o vice de verdade (o de `VICES_MANUAIS` incluído; fora
+     dos jogos, ninguém), "campeao" para os co-campeões; o vice dado à mão chega ao `edicoes.csv` também no RJ, RS, MG, PR,
+     GO e CE. Ids: BRASC1-001, BRACE1-007, BRABA1-006, BRPA1-004.
+   - **Rebaixados:** só "Relegated"/"rebaixado"; "Relegation Stage/Group" não. Ids: BRACE1-002, BRAPE1-003 (o BRAGO1-002 não:
+     o nome do Vila Nova na tabela de 2000 ainda não casa).
+   - **Datas** (`coleta/comum/rsssf.py`): a virada de ano vale sempre que o mês volta de out-dez para jan-mar e volta atrás
+     quando a página recomeça no fim do ano anterior; página que abre em out-dez sem ano e segue de abril em diante começa no
+     ano anterior; ano de 2 dígitos pelo século mais perto da temporada; ano escrito longe da temporada (ou do ano seguinte
+     de julho em diante, ou do anterior até junho) vira o da temporada; data que não existe fica vazia; "0000-00-00" e ano
+     errado do ogol corrigidos na leitura do ogol; dia e mês de 1 algarismo (" 3. 9.1978") nos conversores. Ids: BRPA1-002,
+     BRABA1-002, BRACE1-004, BRAPE1-004, BRAPR1-004, BRMT1-002.
+   - **Travas no `coleta/comum/testar_carga.py`:** nome só de dígitos ou com caractere quebrado, ano "0000", data que não
+     existe, data fora da temporada e jogo em dobro (mesmo confronto, data, placar e pênaltis) travam a carga; clube sem
+     cidade e "dois jogos no mesmo dia com placares diferentes" são aviso. Teriam pego: BRAPE1-001, CL4-008, BRACE1-004,
+     BRABA1-002, BRAPE1-004, BRARS1-006.
+   - **Nomes:** "SÃO PAULO-RS" (o São Paulo de Rio Grande, ficha 3468) e "Osório de Dom Pedrito" no Gaúcho; "16927" e
+     "66985" do Pernambucano (Vitória-PE e Paulistano-PE). Ids: BRARS1-001, BRAPE1-001, parte do CL4-009. Ficam para
+     depois: CL4-022 (cidade do cabeçalho) e CL4-012/CL4-007.
+   - **Jogos em dobro:** o leitor comum e o fim de cada edição tiram o mesmo jogo lido duas vezes (mesma data, placar e
+     pênaltis). Ids: BRPA1-003, BRAL1-002, BRMT1-003, BRAPE1-005, BRARS1-008, BRARJ1-007, BRAMG1-001, BRAPR1-003.
+   - **W.O.** (D-59: A): "0-WO" sem gols, "awd", vencedor na observação (antes 3-0); também no Carioca e nas Séries C e D.
+     Ids: BRAL1-006, BRMT1-008, BRPA1-009.
+   - **Jogos cancelados:** linha com "(cancelled)"/"(anulado ...)" sai (o "replay" fica). Ids: BRAL1-003, BRPA1-006,
+     BRMT1-009.
+2. **Corrigidos — "Errado no ar":** BRARJ1-001 a 003, BRARS1-001, BRARS1-002, BRARS1-003 (1986 e 1987 só com a 1ª divisão),
+   BRAPR1-001, BRAPR1-003, BRAPR1-008 (2014: a final do Interior à parte), BRASC1-001 a 004 (1976: vice Juventus de Rio do
+   Sul; a nova final ainda não entrou), BRAGO1-001 (vice Mineiros; os play-offs ainda não), BRABA1-001 (vice; os jogos de
+   1991 ainda não), BRAL1-001 (D-58: A; 1984 só com o 1º turno), BRAL1-002, BRAL1-003, BRPA1-001 (1971 sem jogos), BRPA1-003,
+   BRPA1-004, BRMT1-001, BRMT1-003, BRAM1-001, BRAPE1-001, RC4-001 (Copa do Brasil 2001: as voltas em 21/03). A2-009: a
+   coleta já não marca os quatro acessos; falta o lado do site (RC4-014, agente 1).
+3. **Números e conferência:**
+   - Jogos (antes -> depois): Carioca 14.144 -> 14.125; Gaúcho 13.393 -> 12.636 (sem a 2ª divisão de 1986 e 1987);
+     Paranaense 14.315 -> 14.229; Mineiro 11.521 -> 11.518; Catarinense 8.721 -> 8.719; Goiano 8.682 -> 8.678; Baiano
+     7.359 -> 7.354; Pernambucano 8.749 -> 8.727; Cearense 8.501 -> 8.499; Alagoano 4.029 -> 3.930 (1984); Paraense
+     4.765 -> 4.664 (1971 e os repetidos); Mato-Grossense 4.024 -> 4.022; Amazonense 3.756 -> 3.755. Paulista, A2, C, D e
+     Copa: sem mudança no número de jogos.
+   - testar_carga OK nas 18, sem trava; "1 clube novo" no Gaúcho (Osório de Dom Pedrito).
+   - Varreduras (`revisao/tela/varredura.py` e `datas_repetidas.py`, num banco de teste com as 18 coletas novas, só as
+     minhas competições): 2.602 -> 2.117 achados; "jogo repetido" 164 -> 57; "clube 2 jogos no mesmo dia" 1.478 -> 1.128;
+     "fase em inglês" 5 -> 0; "campeão não é 1º" 1 -> 0; datas repetidas 236 -> 212. "Grupo Grupo" (454) e "na
+     classificação sem jogar" (262) ficam para os blocos de cada competição.
+4. **Pedidos ao agente 1:** recarregar as 18 coletas: `bra-rj-1`, `bra-rs-1`, `bra-pr-1`, `bra-mg-1`, `bra-sc-1`, `bra-go-1`,
+   `bra-ba-1`, `bra-pe-1`, `bra-ce-1`, `bra-al-1`, `bra-pa-1`, `bra-mt-1`, `bra-am-1`, `bra-serie-c`, `bra-serie-d`,
+   `bra-sp-1`, `bra-sp-2` e `bra-copa-do-brasil`. Nenhum nome que já existia mudou de clube; entra o clube "Osório de Dom
+   Pedrito" (antes "Osório(???) - D. Pedrito").
+5. **Próximo:** o resto do plano, de cima para baixo (Carioca, Gaúcho, Paranaense...); as decisões D-60 e D-63 no fim. O
+   Potiguar (`bra-rn-1`) depois.

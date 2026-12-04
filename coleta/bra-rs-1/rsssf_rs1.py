@@ -187,7 +187,8 @@ GRAFIAS = {
     "LAJÊADENSE": "Lajeadense", "Lageadense": "Lajeadense", "PELOiAS": "Pelotas", "RtO GRANDE": "Rio Grande",
     "RiOGRANDENSE": "Riograndense", "SANlTACRUZ": "Santa Cruz", "SANTA CRU": "Santa Cruz", "SANTANENSÊ": "Santanense",
     "NOVO. HAMBURGO": "Novo Hamburgo", "NOVÇ HAMBURGO": "Novo Hamburgo", "NÇVO HAMBURGO": "Novo Hamburgo",
-    "VERANÓROLIS": "Veranópolis", "Caxis": "Caxias", "SÀO PAULO": "São Paulo", "SÁO PAULO": "São Paulo",
+    "VERANÓROLIS": "Veranópolis", "Caxis": "Caxias", "SÀO PAULO": "São Paulo", "SÁO PAULO": "São Paulo", "SÃO PAULO": "São Paulo",
+    "Osório(???) - D. Pedrito": "Osório de Dom Pedrito",   # os "???" são da página (1935)
     "SAo PAULO": "São Paulo", "GAÜCHO": "Gaúcho", "iNTERNACIONAL": "Internacional", "Santa cruz": "Santa Cruz",
     "São josé": "São José", "juventude": "Juventude", "GUARANl(VA)": "Guarani (VA)", "GUARANi(VA)": "Guarani (VA)",
     "GUARANYfCA)": "Guarany (CA)", "GUARANY{CA)": "Guarany (CA)", "Brazil P": "Brasil/P", "Brazil F": "Brasil/F",
@@ -412,3 +413,13 @@ if __name__ == "__main__":
         if len(alvo) == 1:
             for e in erros[:60]:
                 print("   ", e)
+
+
+def _so_primeiro_nivel(t: str) -> str:
+    """1986 e 1987: a página traz a 1ª divisão ("First Level") e depois a 2ª ("Second Level"): fica só a 1ª (BRARS1-003)."""
+    m = re.search(r"(?m)^\s*Second Level\s*$", t)
+    return t[:m.start()] if m else t
+
+
+for _arq in ("rs1986.htm", "rs1987.htm"):
+    rsssf.CORRECOES.setdefault(_arq, []).insert(0, (_so_primeiro_nivel, None, "só a 1ª divisão (o \"Second Level\" é a 2ª)"))
