@@ -72,7 +72,18 @@ PARADA CURTA antes da Hungria, só para o bloco "Antes da próxima coleta" do pl
 - mando corrigido só pelo football-data (exige 3ª fonte);
 - o leitor das eras antigas da it.wiki (vice e mando da volta: RC4-004 e RC4-005), antes de usá-lo em outra liga.
 
-URGENTE (errado no ar): Italiano antigo com 4 vices errados (RC4-004); Grécia, vices de 2007/08 a 2016/17 e de 1932/33 (GRE1-001, espera a D-32; GRE1-002); Turquia 1946 (TUR1-001); Polônia 1952 (POL1-001); Escócia, Rangers "rebaixado" em 2011/12 (SCO1-004); Bélgica, Lommel e Mouscron (BEL1-001); Holanda 1892/93 e 1896/97 (NED1-001, espera a D-40).
+URGENTE (errado no ar): Italiano antigo com 4 vices errados (RC4-004); Grécia, vices de 2007/08 a 2016/17 e de 1932/33 (GRE1-001, pela D-32 b; GRE1-002); Turquia 1946 (TUR1-001); Polônia 1952 (POL1-001); Escócia, Rangers "rebaixado" em 2011/12 (SCO1-004); Bélgica, Lommel e Mouscron (BEL1-001); Holanda 1892/93 e 1896/97 (NED1-001, pela D-40).
+
+Decisões respondidas em 04/12 (docs/revisao/decisoes-guilherme.md, "Respostas do Guilherme (04/12/2026)"), ids liberados:
+- D-32 b: A. Grécia 2007/08 a 2016/17: o play-off europeu dá do 2º ao 5º, como a classificação oficial (GRE1-001).
+- D-40: B. Holanda: 1892/93 para o HFC e 1896/97 para o RAP; 1888/89 e 1889/90 seguem sem campeão (NED1-001).
+- D-29 a: regra nova de identidade (vale para todas as coletas): mudança de cidade do mesmo clube = mesmo clube, com a cidade de cada época na observação; compra de vaga ou de franquia que cria time novo, e refundação = outro clube; troca só de nome ou de sociedade na mesma cidade = mesmo clube; fusão = continuação quando o clube resultante assume a história de um dos dois, senão clube novo. O item 2.2 do docs/coleta/plano-de-coleta.md ainda diz que toda mudança de cidade gera outro clube; vale a D-29 a.
+- D-29 c: RDA, Hansa Rostock e Vorwärts num cadastro cada, como está (GDR1-006).
+- D-29 h: Innsbruck: Wacker, Swarovski Tirol e Tirol Innsbruck num clube, o de 2002 à parte; Red Bull Salzburg junto do Austria Salzburg, com o nome da época (AUT1-002, AUT1-007).
+- D-29 i: Atlético Tetuán e Moghreb Tétouan separados; o Atlético sem o escudo do Moghreb.
+- D-62: B. Escócia 1938/39: caem Queen's Park e Raith, com nota da reorganização de 1946 (SCO1-005).
+- D-64: FC Nancy e AS Nancy-Lorraine separados (CL4-017); Admira como está (AUT1-007); Dinamarca, clubes de base separados dos "overbygninger" (DEN1-006); FC Neuchâtel à parte do Xamax (SUI1-007); SG Planitz no FSV Zwickau (GDR1-004); só o Motor Dessau junto ao Dessau 05 (GDR1-005); Chemie Leipzig como está, com nota (GDR1-009).
+Já valia: D-31 (sem campeão, sem vice; Polônia 1951 com o vice vazio). No plano, a tabela "Numeração das decisões" traduz os ids do revisor (NED-A, SCO-A, D-EUC-xx...) para estes números. Nenhum id seu espera decisão agora.
 
 O resto pode esperar: siga o plano de cima para baixo. Ao terminar cada bloco, rode as varreduras (revisao/tela/varredura.py e datas_repetidas.py) e escreva os ids corrigidos em docs/coleta/pedidos-europa.md.
 ```

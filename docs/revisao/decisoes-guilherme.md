@@ -55,8 +55,26 @@ Aceitas também as recomendações das decisões da coleta América do Sul:
   observação. A parte b (Nigéria) continua aberta.
 - **D-65 d:** A. Copa Colombia: Depor FC e Atlético FC de Cali juntos. As outras partes da D-65 continuam abertas.
 
-Continuam esperando resposta: D-28, D-29 (menos a f), D-32 a D-34, D-38 a D-46, D-53, D-57 b, D-60 a D-64, D-65 a a c e
-D-66.
+Aceitas também as recomendações das decisões da coleta Europa:
+- **D-29 a:** A. Regra nova, para todas as coletas: (1) mudança de cidade do mesmo clube = mesmo clube, com a cidade de
+  cada época na observação; (2) compra de vaga ou de franquia que cria time novo, e refundação = outro clube; (3) troca só
+  de nome ou de sociedade na mesma cidade = mesmo clube; (4) fusão = continuação quando o clube resultante assume a
+  história de um dos dois; senão, clube novo. Os casos de outras coletas (b, d, e, g) seguem abertos para o recado de cada
+  uma.
+- **D-29 c:** A. RDA: Empor Lauter/Hansa Rostock e Vorwärts Leipzig/Berlim/Frankfurt num cadastro cada (como está).
+- **D-29 h:** Innsbruck: B (Wacker, Swarovski Tirol e Tirol Innsbruck num clube; o de 2002 à parte). Salzburg: A (Red
+  Bull com o Austria Salzburg, nome da época pela D-03).
+- **D-29 i:** A. Atlético Tetuán e Moghreb Tétouan separados; o Atlético sem o escudo do Moghreb.
+- **D-32 b:** A. Grécia 2007/08 a 2016/17: o play-off europeu dá do 2º ao 5º. As partes a (México) e c (Samoa) continuam
+  abertas.
+- **D-40:** B. Holanda: 1892/93 para o HFC e 1896/97 para o RAP; 1888/89 e 1889/90 seguem sem campeão.
+- **D-62:** B. Escócia 1938/39: caem Queen's Park e Raith, com nota da reorganização de 1946.
+- **D-64:** a) FC Nancy e AS Nancy-Lorraine separados; b) Admira como está; c) Dinamarca: clubes de base separados dos
+  "overbygninger"; d) FC Neuchâtel à parte do Xamax; e) SG Planitz no FSV Zwickau; f) só o Motor Dessau junto ao
+  Dessau 05; g) Chemie Leipzig como está, com nota.
+
+Continuam esperando resposta: D-28, D-29 b, d, e e g, D-32 a e c, D-33, D-34, D-38, D-39, D-41 a D-46, D-53, D-57 b, D-60,
+D-61, D-63, D-65 a a c e D-66.
 
 ## ERRADO NO AR (03/12/2026)
 
@@ -310,10 +328,10 @@ D-55 a (Bolívia 1968) e D-66 d (Lae FC, decidido em 24/11).
 | D-26 | Argentino 2ª | 1970: Morón ou Ferro campeão? | A: Ferro, vice Almirante Brown (**respondida 04/12: A**) |
 | D-27 | Gaúcho | 1918: os 3 honoríficos contam título? | B: edição não oficial, sem título (**respondida 04/12: B**) |
 | D-28 | Sudanês | 2026: Al-Hilal até o CAS decidir? | A: manter o Al-Hilal |
-| D-29 | Várias | Mudança de cidade, compra de vaga, fusão: mesmo clube? | Regra nova + casos (ver partes) (**respondida 04/12: só a f: A**) |
+| D-29 | Várias | Mudança de cidade, compra de vaga, fusão: mesmo clube? | Regra nova + casos (ver partes) (**respondida 04/12: a, c, f, h e i: recomendação**) |
 | D-30 | Várias | Edições de 2026 já terminadas | A: entram já (D-01) (**respondida 04/12: A**) |
 | D-31 | Várias | Edição sem campeão mostra vice? | A: não; só a nota (**respondida 04/12: A**) |
-| D-32 | México, Grécia, Samoa | Ordem final x tabela de uma fase | seguir a D-02 |
+| D-32 | México, Grécia, Samoa | Ordem final x tabela de uma fase | seguir a D-02 (**respondida 04/12: só a b: A**) |
 | D-33 | MLS | Artilheiro com ou sem playoffs? | A: fase regular |
 | D-34 | Escudos | Clube separado com escudo do sucessor? | sem escudo; buscar o da época dos famosos |
 | D-35 | Todas | Nome único sem acento e caixa? | A: comparar sem acento (**respondida 04/12: A**) |
@@ -321,7 +339,7 @@ D-55 a (Bolívia 1968) e D-66 d (Lae FC, decidido em 24/11).
 | D-37 | Painel | Campeão oficial fora da tabela | pódio só com o oficial e nota (**respondida 04/12: 1**) |
 | D-38 | Painel | Clubes que jogaram e estão fora da tabela | lista embaixo, "parcial" |
 | D-39 | Painel | "Títulos por estado" fora do Brasil | "por região" |
-| D-40 | Holandês | Títulos de 1892/93 e 1896/97 | B: HFC e RAP |
+| D-40 | Holandês | Títulos de 1892/93 e 1896/97 | B: HFC e RAP (**respondida 04/12: B**) |
 | D-41 | Trinidad e Tobago | 1982-1983: ASL Sports ou Defence Force? | B: Defence Force |
 | D-42 | Haiti | 1996: Aigle Noir ou Racing Gonaïves? | A: Aigle Noir, com nota |
 | D-43 | El Salvador | Clausura 2020: campeão? | A: sem campeão |
@@ -343,9 +361,9 @@ D-55 a (Bolívia 1968) e D-66 d (Lae FC, decidido em 24/11).
 | D-59 | Estaduais | W.O. com placar 3-0 | A: sem gols (D-15) (**respondida 04/12: A**) |
 | D-60 | Estaduais | Completar pelo Futebol Nacional? | A: sim, depois das correções |
 | D-61 | Norte da África | Wikipédia fr para buracos? | C Tunísia; B Argélia |
-| D-62 | Escocês | Rebaixados de 1938/39 | B: Queen's Park e Raith |
+| D-62 | Escocês | Rebaixados de 1938/39 | B: Queen's Park e Raith (**respondida 04/12: B**) |
 | D-63 | Brasil | Identidade de clubes (3 casos) | ver partes |
-| D-64 | Europa | Identidade de clubes (7 casos) | ver partes |
+| D-64 | Europa | Identidade de clubes (7 casos) | ver partes (**respondida 04/12: recomendação em todas**) |
 | D-65 | Américas | Identidade de clubes (4 casos) | ver partes (**respondida 04/12: só a d: A**) |
 | D-66 | África e Oceania | Identidade de clubes (6 casos) | ver partes |
 
