@@ -433,7 +433,19 @@ def importar(copa: Copa, relatorio: Path) -> None:
                 r[k] += 1
                 r[6] += 3 if a > b else 1 if a == b else 0
         clubes = sorted(alcance)
-        linhas = sorted(clubes, key=lambda c: (-alcance[c], -camp[c][6], -camp[c][1], -(camp[c][4] - camp[c][5]), -camp[c][4], c))
+        # D-02 (CHICOPA-001, 04/12/2026): quem parou numa fase de pontos (liguilla ou quadrangular final) vai pela tabela
+        # dela (pontos, saldo, gols pró na fase); depois a campanha toda
+        fase_pts: dict[str, list[int]] = defaultdict(lambda: [0, 0, 0])
+        for j in jogos:
+            if j["gm"] is None or j["fase"] not in fases_pontos:
+                continue
+            for c, a_, b_ in ((j["m"], j["gm"], j["gv"]), (j["v"], j["gv"], j["gm"])):
+                if fases.index(j["fase"]) == alcance[c]:
+                    fase_pts[c][0] += 3 if a_ > b_ else 1 if a_ == b_ else 0
+                    fase_pts[c][1] += a_ - b_
+                    fase_pts[c][2] += a_
+        linhas = sorted(clubes, key=lambda c: (-alcance[c], *(-x for x in fase_pts[c]), -camp[c][6], -camp[c][1],
+                                               -(camp[c][4] - camp[c][5]), -camp[c][4], c))
         if campeao is None and (ed.pontos or ed.campeao_tabela) and not final:   # pontos corridos ou quadrangular final
             campeao, vice = (linhas + [None, None])[:2]
         for c, nome in ((vice, ed.vice_fonte), (campeao, ed.campeao_fonte)):

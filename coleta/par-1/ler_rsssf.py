@@ -259,18 +259,29 @@ def tabela_parcial(ano: int) -> rsssf_sul.Tabela | None:
     atual, final_antes, titulo_final = None, False, False
     for i in range(ini, fim):
         s = ls[i].strip()
-        m = _PARCIAL.match(ls[i]) or (_PARCIAL_EMPATE.match(ls[i]) if atual is not None else None)
+        # PY-003 (04/12/2026): posição desconhecida ("?.Olimpia  22"), pontos desconhecidos ("?.Sol de América  ?") ou
+        # ausentes ("?.Nacional") e número sem ponto ("4 Nacional  22", 1944) não cortam a tabela
+        l = ls[i]
+        incerta = bool(re.match(r"^\s*\?\.", l))
+        l = re.sub(r"^(\s*)\?\.", r"\g<1>99.", l)
+        l = re.sub(r"^(\s*\d{1,2}) (?=[A-Za-zÀ-ÿ])", r"\1.", l)
+        sem_pts = incerta and not re.search(r"\s\d{1,3}(\s+\S.*)?$", l)
+        if sem_pts:
+            l = re.sub(r"\s*\??\s*$", "", l) + "   0"
+        m = _PARCIAL.match(l) or (_PARCIAL_EMPATE.match(ls[i]) if atual is not None else None)
         if m and not rsssf_sul._jogo(ls[i]):
             if atual is None:
                 atual = rsssf_sul.Tabela(i, pg, "")   # secao = página da tabela parcial (vai para a fonte)
                 tabelas.append((titulo_final, atual))
             pos = (atual.linhas[-1]["pos"] if not m.group(1) else 1 if m.group(1).lower() == "l" else int(m.group(1)))
+            if incerta:   # "?.": a posição seguinte à de cima
+                pos = len(atual.linhas) + 1
             # nome até o primeiro número; o último número são os pontos, os anteriores (quando há) J V E D GP GC
             nome = re.match(r"^([^\d]+?)\s*(\d.*)?$", m.group(2) + " " + m.group(3))
             nums = [int(x) for x in re.findall(r"\d+", nome.group(2) or "")]
             campos = dict(zip(("j", "v", "e", "d", "gp", "gc"), nums[:-1]))
             linha = {"pos": pos, "nome": nome.group(1).strip(), "cidade": None, "j": None, "v": None, "e": None, "d": None,
-                     "gp": None, "gc": None, "pts": nums[-1], "obs": "parcial"}
+                     "gp": None, "gc": None, "pts": None if sem_pts else nums[-1], "obs": "parcial"}
             linha.update(campos)
             atual.linhas.append(linha)
             continue

@@ -62,7 +62,7 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 | 1991 | 14 | 91 (91) | 232 | 0 | 0 / 0 | Bolívar | RSSSF (bol91) |
 | 1992 | 16 | 8 (8) | 27 | 0 | 0 / 0 | Bolívar | RSSSF (bol92) |
 | 1993 | 15 | 112 (112) | 362 | 0 | 0 / 0 | The Strongest | RSSSF (bol93) |
-| 1994 | 13 | 9 (9) | 30 | 0 | 0 / 0 | Bolívar | RSSSF (bol94) |
+| 1994 | 13 | 9 (9) | 30 | 0 | 0 / 0 | Bolívar | RSSSF (soma das tabelas de cada fase e das finais do Apertura: bol94:16, bol94:25, bol94:65, bol94:78, bol94:88) |
 | 1995 | 12 | 174 (174) | 461 | 0 | 3 / 1 | San José | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1996 | 12 | 194 (194) | 604 | 0 | 2 / 3 | Bolívar | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1997 | 12 | 168 (168) | 521 | 114 | 4 / 1 | Bolívar | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -181,7 +181,7 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 
 ### 1963
 
-- a lista de campeões da RSSSF dá o vice Deportivo Municipal e a da Wikipédia em inglês, o Jorge Wilstermann; fica o da RSSSF (fonte de base)
+- a lista de campeões da RSSSF dá o vice Deportivo Municipal e a da Wikipédia em inglês, o Jorge Wilstermann; fica o da RSSSF (fonte de base; a Wikipédia em espanhol também dá o Wilstermann: 2 fontes contra 1, mantido até uma 3ª fonte (D-55 b, 04/12/2026))
 - sem jogos: nenhuma fonte pública traz os jogos deste ano (só o campeão, o vice e a tabela final da RSSSF)
 
 ### 1964
@@ -203,7 +203,7 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 
 ### 1968
 
-- a lista de campeões da RSSSF dá o vice Guabirá e a da Wikipédia em inglês, o Litoral de Cochabamba; fica o da RSSSF (fonte de base; a tabela final da RSSSF também põe o Guabirá em 2º)
+- vice Litoral de Cochabamba (D-55 a, 04/12/2026): o Guabirá, empatado em pontos, se recusou a jogar o desempate e em 17/01/1969 a FBF decretou o Litoral subcampeão (Wikipédia em espanhol, 'El subcampeonato'); a lista e a tabela da RSSSF põem o Guabirá em 2º
 
 ### 1969
 
@@ -277,7 +277,7 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 
 ### 1985
 
-- sem ocorrências
+- vice: finalista Real Santa Cruz; subcampeón da FBF: Jorge Wilstermann (D-54)
 
 ### 1986
 
@@ -301,11 +301,11 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 
 ### 1991
 
-- sem ocorrências
+- vice: finalista Oriente Petrolero; subcampeón da FBF: San José (D-54)
 
 ### 1992
 
-- sem ocorrências
+- vice: finalista Jorge Wilstermann; subcampeón da FBF: San José (D-54)
 
 ### 1993
 
@@ -333,6 +333,7 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 - tabela publicada x jogos — bol97:259: The Strongest tabela [12, 5, 5, 2, 23, 13] jogos [12, 6, 5, 1, 23, 13] — a outra tabela publicada (bol97) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — bol97:259: Jorge Wilstermann tabela [12, 4, 5, 3, 16, 16] jogos [12, 4, 5, 3, 16, 15] — a outra tabela publicada (bol97) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — bol97:259: Guabirá tabela [12, 3, 5, 4, 15, 19] jogos [12, 2, 5, 5, 15, 19] — a outra tabela publicada (bol97) fecha com os jogos: o erro é desta tabela
+- vice: finalista The Strongest; subcampeón da FBF: Oriente Petrolero (D-54)
 
 ### 1998
 

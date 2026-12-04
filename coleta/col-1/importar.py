@@ -190,6 +190,34 @@ def artilheiros_rsssf() -> dict[str, list[tuple[str, str, int]]]:
     return saida
 
 
+# CO-006 (04/12/2026): anos com só parte dos jogos (1986: 22 do octogonal; 1988: o Finalización pela metade): a
+# classificação é a soma das tabelas da RSSSF de cada fase (ids "página:linha"), na ordem da última (o octogonal) e depois
+# pelos pontos somados; os bônus do octogonal (frações de ponto) ficam de fora
+SOMA_TABELAS = {
+    "1986": ["col86:16", "col86:26", "col86:36", "col86:46", "col86:77"],
+    "1988": ["col88:18", "col88:26", "col88:34", "col88:45", "col88:51", "col88:57", "col88:63", "col88:69", "col88:78",
+             "col88:111"],
+}
+
+
+def _soma_tabelas(e: Edicao, p: dict, pv: int) -> list[dict]:
+    por_id = {f"{tb['fonte']}:{tb['t'].linha}": tb for tb in p["tabelas"]}
+    ids = [k for k in SOMA_TABELAS[e.temporada] if k in por_id]
+    soma: dict[str, list[int]] = defaultdict(lambda: [0] * 6)
+    for k in ids:
+        for r in por_id[k]["linhas"]:
+            if r["clube"]:
+                for n, c in enumerate(("j", "v", "e", "d", "gp", "gc")):
+                    soma[r["clube"]][n] += r[c] or 0
+    ordem = [r["clube"] for r in por_id[ids[-1]]["linhas"] if r["clube"]] if ids else []
+    linhas = [{"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": x[1] * pv + x[2],
+               "ajuste": 0, "obs": "", "fonte": "RSSSF (soma das tabelas de cada fase: " + ", ".join(ids) + ")"}
+              for c, x in soma.items()]
+    linhas.sort(key=lambda r: (ordem.index(r["clube"]) if r["clube"] in ordem else 99, -r["pts"], -(r["gp"] - r["gc"]),
+                               -r["gp"], r["clube"]))
+    return linhas
+
+
 def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | None, clubes: list[str]) -> list[dict]:
     """Classificação final: a tabela publicada que traz todos os clubes e fecha com os jogos (ordem oficial, pontos com
     punições); sem ela, calculada (fase alcançada, pontos, saldo, gols pró). O campeão da lista oficial fica em 1º."""
@@ -200,12 +228,14 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         pub = next((tb for tb in p["tabelas"] if tb.get("sem_conferencia")), None)
         if pub is None and p["tabelas"]:   # CO-003 (1987, 1991-1995): a maior tabela da página (a da temporada inteira)
             pub = max(p["tabelas"], key=lambda tb: (len(tb["linhas"]), sum(r["j"] or 0 for r in tb["linhas"])))
-    elif any(nivel[c] > 0 for c in clubes):
+    elif any(nivel[c] > 0 for c in clubes) or e.temporada in SOMA_TABELAS:
         # D-02 (A), CO-002: com fase final, a ordem é a da fase alcançada e, dentro dela, os pontos da campanha toda (números =
         # soma de todos os jogos da edição); campeão e vice da lista em cima. Não a tabela da 1ª fase
         pub = None
     linhas = []
-    if pub:
+    if e.temporada in SOMA_TABELAS:
+        linhas = _soma_tabelas(e, p, pv)
+    elif pub:
         for k, r in enumerate(pub["linhas"], 1):
             pts_calc = r["v"] * pv + r["e"]
             linhas.append({"clube": r["clube"], "j": r["j"], "v": r["v"], "e": r["e"], "d": r["d"], "gp": r["gp"], "gc": r["gc"],

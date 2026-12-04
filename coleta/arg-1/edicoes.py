@@ -69,7 +69,9 @@ EDICOES: list[Edicao] = [
 # 1893-1911: uma liga
 for _a in [*range(1893, 1912)]:
     _p = f"arg{_a}" if _a < 1910 else f"arg{_a % 100:02d}"
-    EDICOES.append(_e(str(_a), _a, _a, [(_p, 0, None)],
+    # AR-013 (04/12/2026): em 1896 a seção "Discrepancies" (linha 93) traz as duas versões do Belgrano x Lomas Athletic de
+    # 13/07 (1:1 e 2:2); o leitor as tomava por jogos novos (22 em vez de 20)
+    EDICOES.append(_e(str(_a), _a, _a, [(_p, 0, 93 if _a == 1896 else None)],
                       ("Championship" if _a <= 1905 else "Campeonato") + f" {_a}", ""))
 EDICOES += [
     _e("1912 Asociación", 1912, 1912, [("arg12", 11, 175)], "Asociación Argentina de Football – Copa Campeonato 1912", "Quilmes Athletic Club"),

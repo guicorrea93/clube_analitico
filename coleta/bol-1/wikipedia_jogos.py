@@ -34,6 +34,7 @@ _SCORE = re.compile(r"(\d{1,2})\s*[-–:]\s*(\d{1,2})")
 
 # título de seção -> fase do pacote ("" = fase de pontos corridos)
 FASES = [
+    (r"definici[oó]n del subcampeonato", "Desempate do vice"),   # 1982 (BOL1-002); antes do "campeonato$" da linha de baixo
     (r"todos contra todos|^resultados|primera vuelta|segunda vuelta|fase regular|campeonato$|^torneo$|primera fase|"
      r"fase de grupos|^fixture|^partidos$", ""),
     (r"^torneo clausura|^clausura", "Clausura"), (r"segunda fase", "Segunda fase"),
@@ -95,8 +96,10 @@ def jogos(chave: str) -> list[Jogo]:
     def contexto() -> tuple[str, str, str]:
         """(fase, grupo, chave da seção)."""
         fase = _fase(tit.get(2, ""))
-        if tit.get(3) and _fase(tit[3]) in ("Oitavas de final", "Quartas de final", "Semifinal", "Final", "Desempate do título"):
-            fase = _fase(tit[3])
+        for n in (3, 4):   # BOL1-002: "Segunda Fase / Ronda de Definición / Final" (1982): a final no nível 4
+            if tit.get(n) and _fase(tit[n]) in ("Oitavas de final", "Quartas de final", "Semifinal", "Final",
+                                                 "Desempate do título", "Desempate do vice"):
+                fase = _fase(tit[n])
         grupo = ""
         for n in (3, 4):
             if m := re.match(r"(?:Grupo|Group)\s+([A-Z0-9])\b", tit.get(n, ""), re.I):

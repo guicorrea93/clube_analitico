@@ -1563,7 +1563,7 @@ O Guilherme pausou o agente 4. Tudo que é meu está no GitHub (último commit e
 
 ## Correções da revisão de 03/12 — bloco "Antes da próxima coleta" — 04/12/2026
 
-Plano: `docs/revisao/plano-coleta-sulamerica.md`. Sem commit até o ok do Guilherme. As 20 competições foram
+Plano: `docs/revisao/plano-coleta-sulamerica.md`. No GitHub: e71b7f4e. As 20 competições foram
 reimportadas; nenhum jogo saiu nem entrou e nenhum placar mudou (só a `arg-2` trocou o clube de 115 jogos: ARG2-002 e
 ARG2-003); teste de carga OK nas 20 (1 clube novo: Unión de Mar del Plata).
 
@@ -1605,3 +1605,44 @@ nga-1, pan-1, rsa-1, sdn-1, slv-1, sur-1, tan-1, tri-1, tun-1, usa-1) liga o jog
 pelo placar e pela data (ARG2-009). A correção está no `coleta/arg-2/outras_fontes.py`: sem lado reconhecido, não
 casa; e, depois do 1º passo, a ligação só fica se o código de cada clube da ESPN, pela maioria das ligações, é o clube
 do jogo.
+
+## Correções da revisão de 03/12 — bloco "Errado no ar" — 04/12/2026
+
+Plano: `docs/revisao/plano-coleta-sulamerica.md`, a lista "URGENTE" do Guilherme, na ordem. Reimportadas as competições
+mexidas; teste de carga das 20 no fim (resultado abaixo).
+
+**Corrigidos:**
+- Colombiano (`col-1`): RC4-002 (voltaram os 118 jogos: Copa de la Paz 1984 com 140 e Finalización 1988 com 76; a regra
+  que descartava a matriz da Wikipédia ficou só para 1964), CO-006 e CO-019 (1986 e 1988: classificação pela soma das
+  tabelas da RSSSF de cada fase, na ordem do octogonal; 1986 com os 14 clubes), CO-002 (no bloco anterior). CO-001: o
+  pacote já está certo; falta o painel (RC4-025, agente 1).
+- Argentino (`arg-1`): AR-005 (2008/09 Apertura: empatados por saldo e gols, D-19), AR-010 (1912 Asociación sem os 33 jogos
+  de Alumni, Estudiantes, Gimnasia de Buenos Aires e Porteño), AR-012 (1895 pela tabela da página: o "~" dos gols
+  provisórios impedia a leitura; Lomas Academicals 2º com 13), AR-013 (1896: as duas versões do Belgrano x Lomas
+  Athletic da seção "Discrepancies" saíram; 20 jogos).
+- Uruguaio (`uru-1`): UY-006 (2003 e 2008/09 pela soma de todos os jogos, D-02).
+- Paraguaio (`par-1`): PY-003 (1919, 1925 e 1944 com os 10 clubes: "?.Olimpia", "?.Nacional" sem pontos e "4 Nacional"
+  sem ponto), PY-004 (1989 pela "Final Table" de 12 clubes, reescrita do formato J-Pts; "Atl.Colegiales" reconhecido).
+- Chileno (`chi-1`): CH-005 (bônus de 1969 e 1970 como ajuste de pontos), CH-009 (no bloco anterior).
+- Equatoriano (`ecu-1`): EC-001 e EC-003 (no bloco anterior).
+- Bolívia (`bol-1`): BOL1-001 (1994: 12 clubes pela soma das tabelas e das finais do Apertura, na ordem do Championship
+  Playoff; fases "Semifinal/Final do Apertura", "Final do Apertura - jogo extra" e "Desempate do rebaixamento (contra a 2ª
+  divisão)", Always Ready fora), BOL1-002 e BOL1-010 (D-54 A: vice = finalista de 1977 a 1999; 1982 com as fases "Final"
+  e "Desempate do vice"; mudaram 1985 Real Santa Cruz, 1991 Oriente, 1992 Wilstermann e 1997 The Strongest; o
+  "subcampeón" da FBF, quando a Wikipédia o traz, vai na observação do vice), BOL1-005 (D-55 a: 1968 vice Litoral de
+  Cochabamba, com a nota da FBF), BOL1-006 (D-55 b: 1963 fica Municipal, com a divergência na observação), BOL1-009 (no
+  bloco anterior). As finais de 1985, 1990 e 1991 também passaram a se chamar "Final" (parte do BOL1-004).
+- Venezuela (`ven-1`): VEN1-001, 002 e 005 (no bloco anterior).
+- 2ª da Argentina (`arg-2`): ARG2-001 a 003 e 007 (no bloco anterior).
+- 2ª do Equador (`ecu-2`): ECU2-001 e 002 (no bloco anterior), ECU2-003 (D-29 f: clube novo "9 de Octubre de Manta",
+  campeão e 1º de 1988; a página escreve "9 de Octubre(M)").
+- 2ª do Uruguai (`uru-2`): URU2-001 (no bloco anterior).
+- Copa Chile (`chi-copa`): CHICOPA-001 (D-52: 1983 = Copa Polla Gol, UC campeã, O'Higgins vice; a Copa República fica
+  de fora). Nas copas, quem parou numa fase de pontos (liguilla, quadrangular) agora vai pela tabela dessa fase.
+- Copa Paraguay (`par-copa`): PARCOPA-001 (no bloco anterior).
+
+**Ficou aberto:** CH-007 (os 2 jogos de 1985 precisam de uma 3ª fonte; a classificação já é a tabela da RSSSF) e CO-004
+(1966: faltam 14 de 364 jogos, sem fonte).
+
+**Para o agente 1:** recarregar arg-1, bol-1, chi-1, chi-copa, col-1, col-copa, ecu-2, par-1, uru-1 e ven-copa;
+clube novo: 9 de Octubre de Manta (Manta, Manabí).

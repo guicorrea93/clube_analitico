@@ -52,11 +52,11 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 | 1981 | 14 | 329 (329) | 836 | 0 | 2 / 4 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1982 | 14 | 387 (387) | 1078 | 0 | 0 / 4 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1983 | 14 | 336 (336) | 833 | 0 | 0 / 5 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1984 | 14 | 336 (336) | 783 | 0 | 2 / 4 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1984 | 14 | 378 (378) | 888 | 0 | 2 / 4 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1985 | 14 | 336 (336) | 873 | 0 | 0 / 5 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1986 | 8 | 21 (21) | 56 | 0 | 0 / 1 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1986 | 8 | 21 (21) | 56 | 0 | 0 / 1 | América de Cali | RSSSF (soma das tabelas de cada fase: col86:16, col86:26, col86:36, col86:46, col86:77) |
 | 1987 | 14 | 0 (0) | 0 | 0 | 0 / 0 | Millonarios | RSSSF (col87) |
-| 1988 | 15 | 146 (146) | 336 | 0 | 5 / 4 | Millonarios | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1988 | 15 | 222 (222) | 515 | 0 | 5 / 5 | Millonarios | RSSSF (soma das tabelas de cada fase: col88:18, col88:26, col88:34, col88:45, col88:51, col88:57, col88:63, col88:69, col88:78, col88:111) |
 | 1989 | 15 | 242 (242) | 544 | 0 | 0 / 0 | None | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1990 | 15 | 335 (335) | 752 | 0 | 1 / 5 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1991 | 15 | 0 (0) | 0 | 0 | 0 / 0 | Atlético Nacional | RSSSF (col91) |
@@ -607,12 +607,17 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 
 ### 1984
 
-- tabela publicada x jogos — col84:16: Atlético Nacional tabela [14, 9, 2, 3, 19, 8] jogos [14, 10, 1, 3, 19, 7] — a outra tabela publicada (col84) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — col84:16: Deportivo Pereira tabela [14, 4, 2, 8, 15, 19] jogos [14, 4, 1, 9, 14, 19] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — col84:16: Junior de Barranquilla tabela [14, 11, 0, 3, 28, 9] jogos [24, 20, 0, 4, 52, 14] — a outra tabela publicada (col84) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — col84:16: Atlético Nacional tabela [14, 9, 2, 3, 19, 8] jogos [24, 15, 3, 6, 32, 15] — a outra tabela publicada (col84) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — col84:16: Deportes Quindío tabela [14, 5, 4, 5, 12, 21] jogos [24, 10, 4, 10, 22, 40] — sobram 10 jogo(s) do clube na página
+- tabela publicada x jogos — col84:16: Independiente Santa Fe tabela [14, 5, 2, 7, 17, 24] jogos [24, 10, 4, 10, 34, 36] — sobram 10 jogo(s) do clube na página
+- tabela publicada x jogos — col84:16: Deportivo Cali tabela [14, 5, 1, 8, 13, 16] jogos [24, 10, 2, 12, 24, 26] — sobram 10 jogo(s) do clube na página
+- tabela publicada x jogos — col84:16: Deportivo Pereira tabela [14, 4, 2, 8, 15, 19] jogos [24, 6, 3, 15, 25, 32] — sobram 10 jogo(s) do clube na página
+- tabela publicada x jogos — col84:16: Cúcuta Deportivo tabela [14, 1, 3, 10, 14, 32] jogos [24, 2, 6, 16, 20, 46] — sobram 10 jogo(s) do clube na página
 - tabela publicada x jogos — col84:28: Millonarios tabela [14, 5, 6, 3, 23, 25] jogos [14, 5, 6, 3, 23, 15] — a outra tabela publicada (col84) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — col84:36: América de Cali tabela [2, 2, 0, 0, 3, 0] jogos [2, 1, 0, 1, 4, 3] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — col84:36: Junior de Barranquilla tabela [2, 0, 0, 2, 0, 3] jogos [2, 1, 0, 1, 4, 1] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — col84:36: Atlético Nacional tabela [2, 1, 1, 0, 4, 3] jogos [2, 1, 0, 1, 1, 4] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — col84:36: Junior de Barranquilla tabela [2, 0, 0, 2, 0, 3] jogos [4, 2, 0, 2, 8, 2] — sobram 2 jogo(s) do clube na página
+- tabela publicada x jogos — col84:36: Atlético Nacional tabela [2, 1, 1, 0, 4, 3] jogos [4, 2, 0, 2, 2, 8] — sobram 2 jogo(s) do clube na página
 - tabela publicada x jogos — col84:36: Deportes Tolima tabela [2, 0, 1, 1, 3, 4] jogos [2, 1, 0, 1, 3, 4] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — col84:46: Independiente Medellín tabela [26, 10, 11, 5, 32, 18] jogos [26, 10, 11, 5, 34, 18] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — col84:46: Independiente Santa Fe tabela [26, 9, 8, 9, 36, 31] jogos [26, 9, 8, 9, 36, 33] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
@@ -670,6 +675,21 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 - tabela publicada x jogos — col88:45: Atlético Nacional tabela [4, 2, 2, 0, 5, 2] jogos [4, 1, 3, 0, 3, 2] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — col88:45: Deportivo Pereira tabela [4, 0, 2, 2, 1, 4] jogos [4, 0, 3, 1, 1, 2] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — col88:69: Once Caldas tabela [4, 0, 2, 2, 5, 9] jogos [4, 0, 1, 3, 5, 9] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — col88:78: Millonarios tabela [28, 19, 4, 5, 49, 21] jogos [12, 5, 5, 2, 11, 7] — faltam 16 jogo(s) do clube na página
+- tabela publicada x jogos — col88:78: Independiente Santa Fe tabela [28, 16, 9, 3, 44, 21] jogos [12, 5, 2, 5, 14, 13] — faltam 16 jogo(s) do clube na página
+- tabela publicada x jogos — col88:78: Atlético Nacional tabela [28, 16, 7, 5, 44, 23] jogos [12, 8, 3, 1, 16, 5] — faltam 16 jogo(s) do clube na página
+- tabela publicada x jogos — col88:78: Junior de Barranquilla tabela [28, 12, 9, 7, 46, 28] jogos [12, 4, 2, 6, 10, 14] — faltam 16 jogo(s) do clube na página
+- tabela publicada x jogos — col88:78: América de Cali tabela [28, 13, 5, 10, 48, 42] jogos [12, 6, 5, 1, 14, 9] — faltam 16 jogo(s) do clube na página
+- tabela publicada x jogos — col88:78: Deportes Quindío tabela [28, 13, 5, 10, 37, 34] jogos [12, 4, 5, 3, 13, 13] — faltam 16 jogo(s) do clube na página
+- tabela publicada x jogos — col88:78: Independiente Medellín tabela [28, 9, 12, 7, 30, 28] jogos [12, 2, 5, 5, 11, 16] — faltam 16 jogo(s) do clube na página
+- tabela publicada x jogos — col88:78: Deportivo Pereira tabela [28, 8, 14, 6, 32, 28] jogos [12, 4, 5, 3, 11, 9] — faltam 16 jogo(s) do clube na página
+- tabela publicada x jogos — col88:78: Cúcuta Deportivo tabela [28, 10, 7, 11, 37, 42] jogos [12, 4, 5, 3, 11, 11] — faltam 16 jogo(s) do clube na página
+- tabela publicada x jogos — col88:78: Deportes Tolima tabela [28, 8, 10, 10, 24, 32] jogos [12, 4, 4, 4, 19, 16] — faltam 16 jogo(s) do clube na página
+- tabela publicada x jogos — col88:78: Deportivo Cali tabela [28, 8, 6, 14, 30, 37] jogos [12, 4, 5, 3, 17, 14] — faltam 16 jogo(s) do clube na página
+- tabela publicada x jogos — col88:78: Sporting de Barranquilla tabela [28, 7, 7, 14, 28, 51] jogos [12, 3, 5, 4, 12, 13] — faltam 16 jogo(s) do clube na página
+- tabela publicada x jogos — col88:78: Atlético Bucaramanga tabela [28, 5, 10, 13, 25, 37] jogos [12, 3, 3, 6, 11, 17] — faltam 16 jogo(s) do clube na página
+- tabela publicada x jogos — col88:78: Once Caldas tabela [28, 3, 9, 16, 26, 49] jogos [12, 1, 4, 7, 11, 17] — faltam 16 jogo(s) do clube na página
+- tabela publicada x jogos — col88:78: Unión Magdalena tabela [28, 2, 8, 18, 16, 43] jogos [12, 3, 2, 7, 8, 15] — faltam 16 jogo(s) do clube na página
 
 ### 1989
 

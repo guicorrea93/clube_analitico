@@ -16,7 +16,7 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/chi-c
 | 1980 | 75 | Fase de grupos, Quartas de final, Semifinal, Final | Deportes Iquique | Colo Colo | Deportes Iquique | 0 de 237 |
 | 1981 | 81 | Fase de grupos, Quartas de final, Semifinal, Final | Colo Colo | Audax Italiano | Colo Colo | 0 de 242 |
 | 1982 | 84 | Fase de grupos, Segunda fase, Fase final (quadrangular) | Colo Colo | Universidad Católica | Colo Colo | 0 de 271 |
-| 1983 | 45 | Primeira fase, Segunda fase, Terceira fase, Semifinal, Final | Universidad Católica | Naval de Talcahuano | Universidad Católica | 0 de 116 |
+| 1983 | 210 | Fase de grupos, Segunda fase, Fase final (quadrangular) | Universidad Católica | O'Higgins | Universidad Católica | 0 de 621 |
 | 1984 | 5 | Semifinal, Final | Everton de Viña del Mar | Universidad Católica | Everton | 0 de 10 |
 | 1985 | 7 | Quartas de final, Semifinal, Final | Colo Colo | Palestino | Colo Colo | 0 de 18 |
 | 1986 | 1 | Final | Cobreloa | Fernández Vial | Cobreloa | 0 de 3 |
@@ -50,7 +50,7 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/chi-c
 | 2024 | 119 | Fase preliminar, Primeira fase preliminar, Segunda fase preliminar, Fase regional: oitavas, Fase regional: quartas, Fase regional: semifinal, Fase regional: final, Semifinal, Final | Universidad de Chile | Ñublense | Universidad de Chile | 1 de 368 |
 | 2025 | 125 | Fase de grupos, Oitavas de final, Quartas de final, Semifinal, Final | Huachipato | Deportes Limache | Huachipato | 0 de 349 |
 
-**Sobre a competição:** Copa nacional da ANFP, de 1958 em diante (sem 1963-73, 1976, 1997, 1999, 2001-07 e 2020). Em 1979-1982 é o Campeonato de Apertura (Copa Polla-Gol) e em 1983 a Copa República. Os jogos de 1984-1986 são parciais.
+**Sobre a competição:** Copa nacional da ANFP, de 1958 em diante (sem 1963-73, 1976, 1997, 1999, 2001-07 e 2020). Em 1979-1983 é o Campeonato de Apertura (Copa Polla-Gol). Os jogos de 1984-1986 são parciais.
 
 **Observações por edição:**
 
@@ -62,7 +62,7 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/chi-c
 - 1980: Campeonato de Apertura (Copa Polla-Gol), só da 1ª divisão
 - 1981: Campeonato de Apertura (Copa Polla-Gol), só da 1ª divisão
 - 1982: Campeonato de Apertura (Copa Polla-Gol), só da 1ª divisão; quadrangular final, campeão pela tabela
-- 1983: Copa República
+- 1983: Campeonato de Apertura (Copa Polla-Gol), só da 1ª divisão; liguilla final, campeão pela tabela
 - 1984: Copa Polla Gol; a RSSSF só traz a tabela dos grupos (jogos e pontos) e o mata-mata
 - 1985: Copa Polla Gol; a RSSSF só traz os grupos (sem jogos) e o mata-mata
 - 1986: Torneo Apertura; a RSSSF só traz as tabelas dos grupos e um jogo da final (a lista de finais dá 0-1, 2-0 e 3-0)

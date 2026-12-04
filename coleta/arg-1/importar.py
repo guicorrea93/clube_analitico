@@ -124,6 +124,10 @@ def acerta_ano(e: Edicao, jogos: list[dict]) -> None:
         x.data = z.isoformat() + x.data[10:]
 
 
+# clubes que saíram no meio da edição (os jogos deles não valem): 1912 Asociación, os que foram para a Federación
+SAIRAM = {"1912 Asociación": {"Alumni", "Estudiantes", "Gimnasia de Buenos Aires", "Porteño"}}
+
+
 def montar(e: Edicao, cps: dict[str, list[str]]) -> dict:
     p = preparar(e)
     acerta_ano(e, p["jogos"])
@@ -134,6 +138,12 @@ def montar(e: Edicao, cps: dict[str, list[str]]) -> dict:
     for j in [j for j in p["jogos"] if not j["m"] or not j["v"]]:
         log.append(f"linha lida como jogo e descartada (clube não reconhecido): {j['j'].texto} «{j['j'].mandante} x {j['j'].visitante}»")
         p["jogos"].remove(j)
+    # AR-010 (04/12/2026): jogos dos clubes que saíram no meio do campeonato e não contam na tabela oficial
+    saiu = SAIRAM.get(e.temporada, set())
+    if saiu:
+        fora = [j for j in p["jogos"] if {j["m"], j["v"]} & saiu]
+        log.append(f"{len(fora)} jogos de {', '.join(sorted(saiu))} fora (saíram para a Federación; não contam na tabela)")
+        p["jogos"] = [j for j in p["jogos"] if not {j["m"], j["v"]} & saiu]
     difs = conferir_tabelas(p)
     jogos = p["jogos"]
     fases = {j["fase"] for j in jogos}
@@ -163,7 +173,7 @@ def montar(e: Edicao, cps: dict[str, list[str]]) -> dict:
 FASE_PELA_TABELA = {"1929": ""}   # "" = 1ª fase
 # AR-020: clube com jogos (anulados) que a tabela publicada não traz entra no fim (1908: Nacional, eliminado depois de 2 jogos)
 FORA_DA_TABELA = {"1908"}
-TABELA_OFICIAL = {"1896", "1908", "1912 Asociación", "1919 Amateurs", "1926 Asociación", "1931 Liga", "1965",
+TABELA_OFICIAL = {"1895", "1896", "1908", "1912 Asociación", "1919 Amateurs", "1926 Asociación", "1931 Liga", "1965",
                   "1989/90", "1997/98 Apertura", "1988/89"}   # 1988/89: 3 pela vitória, 2 ou 1 no empate decidido nos pênaltis (AR-017)
 
 # grafias da lista oficial (Wikipédia em inglês) que as REGRAS não pegam
@@ -293,9 +303,19 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         c = next(r for r in linhas if r["clube"] == campeao)
         linhas.remove(c)
         linhas.insert(0, c)
+    if e.temporada in EMPATE_POR_SALDO and linhas:
+        # AR-005 (D-19, regra da época): entre empatados em pontos, saldo e depois gols pró; os empatados com o campeão
+        # foram decididos no triangular e ficam como estão
+        topo = [r for r in linhas if r["pts"] == linhas[0]["pts"]]
+        resto = sorted(linhas[len(topo):], key=lambda r: (-r["pts"], -(r["gp"] - r["gc"]), -r["gp"]))
+        linhas = linhas[:len(topo)] + resto
     for k, r in enumerate(linhas, 1):
         r["pos"] = k
     return linhas
+
+
+# a tabela da RSSSF ordena os empatados em pontos de outro jeito (AR-005)
+EMPATE_POR_SALDO = {"2008/09 Apertura"}
 
 
 # AR-021: rebaixados por temporada pela Wikipédia em espanhol (rebaixados_es.py), na última edição da temporada em que o clube

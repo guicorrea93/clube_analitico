@@ -28,12 +28,12 @@ Gerado por `python coleta/par-1/importar.py`. Pacote em `data/coleta/par-1/pacot
 | 1916 | 7 | 0 (0) | 0 | 0 | 0 / 0 | Olimpia | RSSSF (parahist, tabela parcial) |
 | 1917 | 3 | 0 (0) | 0 | 0 | 0 / 0 | Libertad | lista de campeões e vices da RSSSF (parachamp.html) |
 | 1918 | 9 | 0 (0) | 0 | 0 | 0 / 0 | Cerro Porteño | RSSSF (parahist, tabela parcial) |
-| 1919 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Cerro Porteño | RSSSF (parahist, tabela parcial) |
+| 1919 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Cerro Porteño | RSSSF (parahist, tabela parcial) |
 | 1920 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Libertad | RSSSF (parahist, tabela parcial) |
 | 1921 | 9 | 0 (0) | 0 | 0 | 0 / 0 | Guaraní de Asunción | RSSSF (parahist, tabela parcial) |
 | 1923 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Guaraní de Asunción | RSSSF (parahist, tabela parcial) |
 | 1924 | 9 | 0 (0) | 0 | 0 | 0 / 0 | Nacional de Asunción | RSSSF (parahist, tabela parcial) |
-| 1925 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Olimpia | RSSSF (parahist, tabela parcial) |
+| 1925 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Olimpia | RSSSF (parahist, tabela parcial) |
 | 1926 | 9 | 0 (0) | 0 | 0 | 0 / 0 | Nacional de Asunción | RSSSF (parahist, tabela parcial) |
 | 1927 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Olimpia | RSSSF (parahist, tabela parcial) |
 | 1928 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Olimpia | RSSSF (parahist, tabela parcial) |
@@ -49,7 +49,7 @@ Gerado por `python coleta/par-1/importar.py`. Pacote em `data/coleta/par-1/pacot
 | 1941 | 11 | 0 (0) | 0 | 0 | 0 / 0 | Cerro Porteño | RSSSF (parahist, tabela parcial) |
 | 1942 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Nacional de Asunción | RSSSF (parahist, tabela parcial) |
 | 1943 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Libertad | RSSSF (para43) |
-| 1944 | 3 | 0 (0) | 0 | 0 | 0 / 0 | Cerro Porteño | RSSSF (parahist, tabela parcial) |
+| 1944 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Cerro Porteño | RSSSF (parahist, tabela parcial) |
 | 1945 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Libertad | RSSSF (para45) |
 | 1946 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Nacional de Asunción | RSSSF (parahist) |
 | 1947 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Olimpia | RSSSF (parahist, tabela parcial) |
@@ -94,7 +94,7 @@ Gerado por `python coleta/par-1/importar.py`. Pacote em `data/coleta/par-1/pacot
 | 1986 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Sol de América | RSSSF (para86) |
 | 1987 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Cerro Porteño | lista de campeões e vices da RSSSF (parachamp.html) |
 | 1988 | 8 | 0 (0) | 0 | 0 | 0 / 0 | Olimpia | lista de campeões e vices da RSSSF (parachamp.html) |
-| 1989 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Olimpia | lista de campeões e vices da RSSSF (parachamp.html) |
+| 1989 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Olimpia | RSSSF (para89) |
 | 1990 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Cerro Porteño | lista de campeões e vices da RSSSF (parachamp.html) |
 | 1991 | 8 | 0 (0) | 0 | 0 | 0 / 0 | Sol de América | lista de campeões e vices da RSSSF (parachamp.html) |
 | 1992 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Cerro Porteño | lista de campeões e vices da RSSSF (parachamp.html) |

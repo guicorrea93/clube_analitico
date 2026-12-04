@@ -36,7 +36,8 @@ from rsssf_sul import chave  # noqa: E402
 
 # ordem das fases (quanto maior, mais longe o clube chegou); os torneios do ano (Apertura, Intermedio, Clausura) e as finais
 # de cada um ficam no nível 0: decidem vaga nas finais do campeonato, não o título
-NIVEL_FASE = {"": 0, "Grupo do rebaixamento": 0, "Desempate do rebaixamento": 0, "Desempate do 2º lugar": 1, "Segunda fase": 1,
+NIVEL_FASE = {"": 0, "Desempate do vice": 5, "Semifinal do Apertura": 0, "Final do Apertura": 0,
+              "Final do Apertura - jogo extra": 0, "Desempate do rebaixamento (contra a 2ª divisão)": 0, "Grupo do rebaixamento": 0, "Desempate do rebaixamento": 0, "Desempate do 2º lugar": 1, "Segunda fase": 1,
               "Quadrangulares semifinais": 4, "Pentagonais": 3, "Triangulares": 4, "Hexagonal final": 5, "Octogonal final": 5,
               "Quadrangular final": 6, "Finalísima": 6,
               "Terceira fase": 1, "Nacional": 2, "Oitavas de final": 3, "Quartas de final": 4,
@@ -89,6 +90,22 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     campeao = clube(camp_txt, e.ano_inicio) if camp_txt else None
     if not campeao and camp_txt:
         log.append(f"campeão da lista da RSSSF não reconhecido: {camp_txt}")
+    if e.temporada in VICE_DECIDIDO:   # D-55 (04/12/2026): vice decidido pelo Guilherme, com o motivo na observação
+        VICES[e.temporada], OBS_VICE[e.temporada] = VICE_DECIDIDO[e.temporada]
+    # D-54 A (04/12/2026; BOL1-002, BOL1-010): de 1977 a 1999 o vice é o finalista que perdeu; o "subcampeón" da FBF (2º
+    # representante na Libertadores, da Wikipédia em espanhol), quando é outro, vai para a observação do vice
+    if 1977 <= e.ano_inicio <= 1999 and campeao:
+        fin = [j for j in p["jogos"] if j["fase"] == "Final" and j["gm"] is not None]
+        # a série decisiva é a do último jogo (1991: a "Final" tem também a do Apertura, Bolívar x San José)
+        ult = max(fin, key=lambda j: (j["j"].data or "") if j.get("j") else "", default=None)
+        vp = ordem_final.vencedor([j for j in fin if {j["m"], j["v"]} == {ult["m"], ult["v"]}]) if ult else None
+        if vp and campeao in vp:
+            perdeu = vp[1] if vp[0] == campeao else vp[0]
+            fbf = clube(VICES_ES.get(e.temporada, ""), e.ano_inicio) if VICES_ES.get(e.temporada) else None
+            if fbf and fbf != perdeu:
+                OBS_VICE[e.temporada] = f"vice = finalista (D-54); a FBF deu o subcampeonato a {fbf} (Wikipédia em espanhol)"
+                log.append(f"vice: finalista {perdeu}; subcampeón da FBF: {fbf} (D-54)")
+            VICES[e.temporada] = perdeu
     final = classificacao(e, p, calc, nivel, campeao, clubes)
     return {"e": e, "p": p, "difs": difs, "log": log, "clubes": clubes, "campeao": campeao, "camp_txt": camp_txt,
             "final": final, "fases": fases}
@@ -120,6 +137,42 @@ def artilheiros_rsssf() -> dict[str, list[tuple[str, str, int]]]:
     return saida
 
 
+# BOL1-001 (04/12/2026): 1994 só tem as tabelas de cada fase (ids "página:linha") e os jogos das finais do Apertura: os
+# números são a soma das tabelas e desses jogos (sem a promoção contra a 2ª divisão); a ordem é a do "Championship Playoff"
+# (a última tabela), depois os pontos somados
+SOMA_TABELAS = {"1994": ["bol94:16", "bol94:25", "bol94:65", "bol94:78", "bol94:88"]}
+
+
+def _soma_tabelas(e: Edicao, p: dict, pv: int, campeao: str | None) -> list[dict]:
+    por_id = {f"{tb['fonte']}:{tb['t'].linha}": tb for tb in p["tabelas"]}
+    ids = [k for k in SOMA_TABELAS[e.temporada] if k in por_id]
+    soma: dict[str, list[int]] = defaultdict(lambda: [0] * 6)
+    for k in ids:
+        for r in por_id[k]["linhas"]:
+            if r["clube"]:
+                for n, c in enumerate(("j", "v", "e", "d", "gp", "gc")):
+                    soma[r["clube"]][n] += r[c] or 0
+    fora_da_soma = {"Desempate do rebaixamento (contra a 2ª divisão)"}
+    for c, x in conferir_soma(p, fora_da_soma, set(soma)).items():
+        for n in range(6):
+            soma[c][n] += x[n]
+    ordem = [r["clube"] for r in por_id[ids[-1]]["linhas"] if r["clube"]] if ids else []
+    linhas = [{"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": x[1] * pv + x[2],
+               "ajuste": 0, "obs": "", "fonte": "RSSSF (soma das tabelas de cada fase e das finais do Apertura: " +
+               ", ".join(ids) + ")"} for c, x in soma.items()]
+    linhas.sort(key=lambda r: (r["clube"] != campeao, ordem.index(r["clube"]) if r["clube"] in ordem else 99, -r["pts"],
+                               -(r["gp"] - r["gc"]), -r["gp"], r["clube"]))
+    for k, r in enumerate(linhas, 1):
+        r["pos"] = k
+    return linhas
+
+
+def conferir_soma(p: dict, fora: set[str], clubes: set[str]) -> dict[str, list[int]]:
+    """Campanha nos jogos que as tabelas não contam (finais do Apertura de 1994)."""
+    return soma([j for j in p["jogos"] if j["fase"] not in fora and j["fase"] in (
+        "Semifinal do Apertura", "Final do Apertura", "Final do Apertura - jogo extra")], clubes)
+
+
 def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | None, clubes: list[str]) -> list[dict]:
     """Classificação final pela D-02 (ordem_final; BOL1-009, 04/12/2026): a tabela publicada só quando traz todos os
     clubes, fecha com os jogos e tem todos os jogos da edição (a "Aggregate Table"); senão, calculada com todos os jogos
@@ -128,6 +181,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     pv = e.pontos_vitoria
     pontos = lambda v, e_, d: pv * v + e_
     pub = ordem_final.tabela_da_edicao(p, clubes, calc)
+    if e.temporada in SOMA_TABELAS:   # BOL1-001: só tabelas e as finais do Apertura: soma de tudo, na ordem do título
+        return _soma_tabelas(e, p, pv, campeao)
     if e.sem_jogos or e.incompleta:   # sem jogos ou com parte deles: a tabela final da RSSSF é a classificação
         pub = next((tb for tb in p["tabelas"] if tb.get("sem_conferencia")), None)
     linhas = []
@@ -165,13 +220,16 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         linhas.remove(c)
         linhas.insert(0, c)
     # vice da lista (da RSSSF até 1976; da Wikipédia depois) logo abaixo do campeão
-    vice = clube(VICES.get(e.temporada, ""), e.ano_inicio) if VICES.get(e.temporada) and campeao and not         (pub and not (e.sem_jogos or e.incompleta)) else None   # com a tabela da página, vale a ordem dela
+    vice = clube(VICES.get(e.temporada, ""), e.ano_inicio) if VICES.get(e.temporada) and campeao and \
+        not (pub and not (e.sem_jogos or e.incompleta)) else None   # com a tabela da página, vale a ordem dela
     if vice and vice != campeao and linhas and not any(r["clube"] == vice for r in linhas) and (e.sem_jogos or e.incompleta):
         linhas.insert(1, sem_campanha(vice))
     if vice and vice != campeao and len(linhas) > 2 and linhas[1]["clube"] != vice and any(r["clube"] == vice for r in linhas):
         v = next(r for r in linhas if r["clube"] == vice)
         linhas.remove(v)
         linhas.insert(1, v)
+    if len(linhas) > 1 and OBS_VICE.get(e.temporada) and linhas[1]["clube"] == VICES.get(e.temporada):
+        linhas[1]["obs"] = (linhas[1]["obs"] + "; " if linhas[1]["obs"] else "") + OBS_VICE[e.temporada]
     for k, r in enumerate(linhas, 1):
         r["pos"] = k
     # clubes com jogos que a tabela da fonte não traz (eliminados numa fase anterior: 1960, 1976, 1990, 1993, 1994; pedido
@@ -187,6 +245,16 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                            "pts": pontos(x[1], x[2], x[3]), "ajuste": None, "obs": "", "pos": pos,
                            "fonte": "calculada (clube com jogos fora da tabela da fonte; fase alcançada e campanha)"})
     return linhas
+
+
+OBS_VICE: dict[str, str] = {}
+VICE_DECIDIDO = {
+    "1968": ("Litoral (Cochabamba)", "subcampeão decretado pela FBF em 17/01/1969: o Guabirá, empatado em pontos, não "
+                                      "jogou o desempate (D-55 a)"),
+    "1963": ("Deportivo Municipal", "vice da RSSSF; a Wikipédia (es e en) dá o Jorge Wilstermann (D-55 b: fica até uma "
+                                    "3ª fonte)"),
+}
+VICES_ES: dict[str, str] = {}
 
 
 def situacao(r: dict, campeao: str | None, k: int) -> str:
@@ -361,7 +429,8 @@ def gravar(eds: list[dict]) -> None:
         for r in d["final"]:
             L["classificacao_final"].append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
                                              r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"]), r["fonte"],
-                                             "punição/bônus de pontos (tabela publicada)" if r["ajuste"] else ""])
+                                             "; ".join(x for x in ("punição/bônus de pontos (tabela publicada)" if r["ajuste"] else "",
+                                                                   OBS_VICE.get(e.temporada, "") if r["pos"] == 2 else "") if x)])
             if r["clube"] in CLUBES and r["fonte"].startswith("lista de campeões"):   # clube só da lista de campeões (1912-1921)
                 so_tabela[r["clube"]][f"wikipedia:{r['clube']}"].append(e.ano_inicio)
         # tabelas publicadas (as que entraram na conferência)
@@ -574,6 +643,7 @@ if __name__ == "__main__":
     from campeoes_wiki import campeoes as campeoes_wiki, vices as vices_wiki
     from ler_rsssf import vices
     VICES.update({**vices_wiki(), **vices()})   # vice da lista da RSSSF; a da Wikipédia confere
+    VICES_ES.update(vices_wiki())   # o "subcampeón" da FBF (D-54: vai para a observação quando não é o finalista)
     WIKI.update(campeoes_wiki())
     from campeoes_wiki import artilheiros as artilheiros_wiki
     for t_, v_ in artilheiros_wiki().items():   # Wikipédia em inglês onde a lista da RSSSF (1977-2005) não chega

@@ -276,8 +276,9 @@ def jogos(chave: str) -> list[Jogo]:
     # seção com lista e matriz: fica a lista
     com_lista = {sec for sec, tp, _ in saida if tp == "lista"}
     # CO-005 (1964): matriz em "Resultados" e lista em "Resultados por fecha" (seções diferentes): quando a página tem pelo
-    # menos tantos jogos em lista quanto em matriz, a matriz repete a lista e sai
-    if sum(1 for _, tp, _ in saida if tp == "lista") >= sum(1 for _, tp, _ in saida if tp == "matriz") > 0:
+    # menos tantos jogos em lista quanto em matriz, a matriz repete a lista e sai. Só em 1964 (RC4-002, 04/12/2026: em 1984
+    # e 1988 a matriz é outra fase, a Copa de la Paz e o Finalización, e 118 jogos tinham sumido)
+    if ano == 1964 and sum(1 for _, tp, _ in saida if tp == "lista") >= sum(1 for _, tp, _ in saida if tp == "matriz") > 0:
         return [j for _, tp, j in saida if tp == "lista"]
     return [j for sec, tp, j in saida if tp == "lista" or sec not in com_lista]
 

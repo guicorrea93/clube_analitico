@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 8563 (8556 com placar); **gols:** 26434; **gols com autor:** 21225 (80%); **cartões:** 5255.
 - **Clubes:** 77; **artilheiros:** 82 edições com artilheiro (92 linhas, com empates).
 - **Classificação final:** 94 edições; **tabelas publicadas guardadas para conferência:** 1626 linhas.
-- **No banco:** sim; **último commit do pacote:** c887a7d4.
+- **No banco:** sim; **último commit do pacote:** e71b7f4e.
 - **Observação da competição:** 1ª divisão boliviana de 1950 a 2025, uma edição por título: liga de La Paz (1950-1953), Torneo Integrado (1954-1957), Certamen Mixto (1957/58), campeonato nacional (1958-1976, Copa Simón Bolívar a partir de 1960; sem campeonato em 1962) e liga profissional (1977 em diante; Apertura, Clausura e Adecuación dão título de 2003 a 2019 e em 2022). Jogos de 1950, 1953, 1971, 1977 e 1990 em diante (incompletos em 1990-1994); nos outros anos, campeão, vice e a tabela final da RSSSF.
 
 ## 2. Edições, fontes e regras
@@ -186,15 +186,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1978: pontos corridos + desempate
 - 1979: pontos corridos
 - 1980 a 1981: sem jogos (só a tabela final)
-- 1982: pontos corridos + desempate
+- 1982: desempate + mata-mata
 - 1983: mata-mata + desempate + mata-mata
 - 1984: sem jogos (só a tabela final)
-- 1985 a 1988: pontos corridos
+- 1985: mata-mata
+- 1986 a 1988: pontos corridos
 - 1989 a 1990: pontos corridos + mata-mata
-- 1991: pontos corridos + mata-mata + desempate
+- 1991: pontos corridos + desempate + mata-mata
 - 1992: mata-mata
 - 1993: 2 grupos + pontos corridos
-- 1994: pontos corridos + mata-mata + desempate
+- 1994: mata-mata + desempate
 - 1995: 2 grupos + mata-mata + 2 grupos + mata-mata
 - 1996 a 1997: 2 grupos + mata-mata + 2 grupos + pontos corridos + mata-mata
 - 1998: pontos corridos + mata-mata
@@ -234,14 +235,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1950: Primeira fase (liga); Desempate do título (mata_mata, jogo_unico)
 - 1977: Primeira fase (grupos, 2 grupos); Desempate da segunda fase (mata_mata, jogo_unico); Segunda fase (grupos, 2 grupos); Fase final (liga); Final (mata_mata, jogo_unico)
 - 1978: Fase final (liga); Desempate do título (mata_mata, jogo_unico)
-- 1982: Segunda fase (liga); Desempate do título (mata_mata, ida_volta)
+- 1982: Desempate do vice (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 1983: Semifinal (mata_mata, ida_volta); Desempate do título (mata_mata, jogo_unico); Final (mata_mata, ida_volta)
 - 1989: Primeira fase (liga); Final (mata_mata, ida_volta)
 - 1990: Apertura (liga); Clausura (liga); Final (mata_mata, ida_volta)
-- 1991: Apertura (liga); Final (mata_mata, ida_volta); Desempate do título (mata_mata, jogo_unico)
+- 1991: Apertura (liga); Desempate do vice (mata_mata, jogo_unico); Final (mata_mata, ida_volta)
 - 1992: Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 1993: Primeira fase (grupos, 2 grupos); Segunda fase (grupos, 2 grupos); Fase final (liga)
-- 1994: Primeira fase (liga); Final (mata_mata, ida_volta); Desempate do título (mata_mata, jogo_unico)
+- 1994: Semifinal do Apertura (mata_mata, ida_volta); Final do Apertura (mata_mata, ida_volta); Final do Apertura - jogo extra (mata_mata, jogo_unico); Desempate do rebaixamento (contra a 2ª divisão) (mata_mata, ida_volta)
 - 1995: Apertura (grupos, 2 grupos); Semifinal do Apertura (mata_mata, ida_volta); Clausura (grupos, 2 grupos); Final (mata_mata, ida_volta)
 - 1996: Apertura (grupos, 2 grupos); Semifinal do Apertura (mata_mata, ida_volta); Clausura (grupos, 2 grupos); Fase final (liga); Final (mata_mata, ida_volta)
 - 1997: Apertura (grupos, 2 grupos); Semifinal do Apertura (mata_mata, ida_volta); Clausura (grupos, 2 grupos); Fase final (liga); Final (mata_mata, ida_volta)
@@ -342,7 +343,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1965 | Municipal de La Paz | Jorge Wilstermann |
 | 1966 | Bolívar | 31 de Octubre |
 | 1967 | Jorge Wilstermann | Always Ready |
-| 1968 | Bolívar | Guabirá |
+| 1968 | Bolívar | Litoral de Cochabamba |
 | 1969 | Universitario de La Paz | Bolívar |
 | 1970 | Chaco Petrolero | The Strongest |
 | 1971 | Oriente Petrolero | Chaco Petrolero |
@@ -359,19 +360,19 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1982 | Bolívar | Jorge Wilstermann |
 | 1983 | Bolívar | Oriente Petrolero |
 | 1984 | Blooming | Bolívar |
-| 1985 | Bolívar | Jorge Wilstermann |
+| 1985 | Bolívar | Real Santa Cruz |
 | 1986 | The Strongest | Oriente Petrolero |
 | 1987 | Bolívar | Oriente Petrolero |
 | 1988 | Bolívar | The Strongest |
 | 1989 | The Strongest | Oriente Petrolero |
 | 1990 | Oriente Petrolero | Bolívar |
-| 1991 | Bolívar | San José |
-| 1992 | Bolívar | San José |
+| 1991 | Bolívar | Oriente Petrolero |
+| 1992 | Bolívar | Jorge Wilstermann |
 | 1993 | The Strongest | Bolívar |
 | 1994 | Bolívar | Jorge Wilstermann |
 | 1995 | San José | Guabirá |
 | 1996 | Bolívar | Oriente Petrolero |
-| 1997 | Bolívar | Oriente Petrolero |
+| 1997 | Bolívar | The Strongest |
 | 1998 | Blooming | Jorge Wilstermann |
 | 1999 | Blooming | The Strongest |
 | 2000 | Jorge Wilstermann | Oriente Petrolero |
@@ -426,7 +427,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1990: Bolívar +2
 - 1990: San José +2
 - 1991: Independiente Petrolero -4
-- 1994: Bolívar +1
 - 2007 Apertura: Bolívar +3
 - 2007 Apertura: Oriente Petrolero -3
 - 2007 Apertura: The Strongest +2
@@ -458,9 +458,9 @@ Registradas em `coleta/bol-1/explicacoes.py`; cada uma também aparece no relat�
 ### Divergências entre fontes já explicadas (`EXPLICACOES`, 6)
 
 - **1961:** a lista de campeões da RSSSF dá o vice Aurora e a da Wikipédia em inglês, o The Strongest; fica o da RSSSF (fonte de base)
-- **1963:** a lista de campeões da RSSSF dá o vice Deportivo Municipal e a da Wikipédia em inglês, o Jorge Wilstermann; fica o da RSSSF (fonte de base)
+- **1963:** a lista de campeões da RSSSF dá o vice Deportivo Municipal e a da Wikipédia em inglês, o Jorge Wilstermann; fica o da RSSSF (fonte de base; a Wikipédia em espanhol também dá o Wilstermann: 2 fontes contra 1, mantido até uma 3ª fonte (D-55 b, 04/12/2026))
 - **1964:** a lista de campeões da RSSSF dá o vice Aurora e a da Wikipédia em inglês, o Deportivo Municipal; fica o da RSSSF (fonte de base)
-- **1968:** a lista de campeões da RSSSF dá o vice Guabirá e a da Wikipédia em inglês, o Litoral de Cochabamba; fica o da RSSSF (fonte de base; a tabela final da RSSSF também põe o Guabirá em 2º)
+- **1968:** vice Litoral de Cochabamba (D-55 a, 04/12/2026): o Guabirá, empatado em pontos, se recusou a jogar o desempate e em 17/01/1969 a FBF decretou o Litoral subcampeão (Wikipédia em espanhol, 'El subcampeonato'); a lista e a tabela da RSSSF põem o Guabirá em 2º
 - **1950:** os jogos vêm da Wikipédia em espanhol e a tabela é da RSSSF: os gols de quatro clubes diferem em um ou dois
 - **1953:** os jogos vêm da Wikipédia em espanhol e a tabela é da RSSSF: os gols do Ferroviario diferem (a Wikipédia tem um placar diferente num jogo dele)
 

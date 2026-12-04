@@ -17,8 +17,8 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 | 1891 | 5 | 21 (21) | 106 | 10 | 2 / 0 | Saint Andrew's | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1893 | 5 | 23 (20) | 67 | 0 | 1 / 0 | Lomas Athletic | RSSSF (arg1893) |
 | 1894 | 7 | 31 (31) | 92 | 0 | 0 / 0 | Lomas Athletic | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1895 | 6 | 24 (24) | 85 | 0 | 0 / 0 | Lomas Athletic | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1896 | 5 | 22 (20) | 73 | 4 | 0 / 1 | Lomas Academicals | RSSSF (arg1896) |
+| 1895 | 6 | 24 (24) | 85 | 0 | 0 / 0 | Lomas Athletic | RSSSF (arg1895) |
+| 1896 | 5 | 20 (20) | 67 | 0 | 1 / 0 | Lomas Academicals | RSSSF (arg1896) |
 | 1897 | 7 | 45 (45) | 215 | 1 | 1 / 0 | Lomas Athletic | RSSSF (arg1897) |
 | 1898 | 7 | 44 (44) | 126 | 3 | 1 / 0 | Lomas Athletic | RSSSF (arg1898) |
 | 1899 | 4 | 12 (12) | 17 | 0 | 1 / 0 | Belgrano Athletic | RSSSF (arg1899) |
@@ -34,7 +34,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 | 1909 | 10 | 90 (90) | 347 | 0 | 0 / 1 | Alumni | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1910 | 9 | 72 (72) | 279 | 0 | 0 / 1 | Alumni | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1911 | 9 | 73 (73) | 248 | 3 | 1 / 0 | Alumni | RSSSF (arg11) |
-| 1912 Asociación | 10 | 64 (64) | 149 | 3 | 1 / 0 | Quilmes | RSSSF (arg12) |
+| 1912 Asociación | 6 | 31 (29) | 107 | 3 | 1 / 0 | Quilmes | RSSSF (arg12) |
 | 1912 Federación | 8 | 58 (58) | 187 | 0 | 1 / 1 | Porteño | RSSSF (arg12) |
 | 1913 Asociación | 15 | 138 (139) | 478 | 0 | 3 / 2 | Racing Club | RSSSF (arg13) |
 | 1913 Federación | 10 | 90 (90) | 338 | 0 | 1 / 1 | Estudiantes | RSSSF (arg13) |
@@ -243,7 +243,6 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 
 ### 1895
 
-- vice pela lista oficial: Lomas Academicals (a tabela o punha em 3º)
 - W.O./pontos para o mandante — Retiro Athletic Alumni (1895-05-25): result not found
 - W.O./pontos para o mandante — Lomas Academicals Alumni (1895-06-08): result not found
 - W.O./pontos para o mandante — Alumni Retiro Athletic (1895-06-15): result not found
@@ -252,8 +251,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 
 ### 1896
 
-- tabela publicada x jogos — arg1896:15: Lomas Athletic tabela [8, 4, 1, 3, 16, 11] jogos [10, 4, 3, 3, 19, 14] — sobram 2 jogo(s) do clube na página
-- tabela publicada x jogos — arg1896:15: Belgrano Athletic tabela [8, 3, 2, 3, 10, 15] jogos [10, 3, 4, 3, 13, 18] — sobram 2 jogo(s) do clube na página
+- sem ocorrências
 
 ### 1897
 
@@ -389,25 +387,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 ### 1912 Asociación
 
 - a classificação é a tabela publicada, sem os clubes que saíram para a FAF no meio do campeonato (os jogos deles ficam) (AR-010)
-- W.O./pontos para o mandante — Estudiantes de Buenos Aires Alumni (1912-04-14): Alumni withdrew
-- não jogado — Estudiantes de Buenos Aires Alumni (1912-04-28): annulled
-- não jogado — River Plate Gimnasia de Buenos Aires (1912-07-17): annulled
-- não jogado — San Isidro Estudiantes (1912-07-17): annulled
-- W.O./pontos para o mandante — Quilmes Alumni (1912-04-21): Alumni withdrew
-- não jogado — Quilmes Alumni (1912-04-28): annulled
-- não jogado — Racing Club Estudiantes (1912-07-17): annulled
-- não jogado — River Plate Porteño (1912-07-17): annulled
-- W.O./pontos para o mandante — Racing Club Alumni (1912-04-28): Alumni withdrew and the match was annulled
-- não jogado — Porteño Quilmes (1912-07-17): annulled
-- não jogado — San Isidro Gimnasia de Buenos Aires (1912-07-17): annulled
-- não jogado — Porteño Racing Club (1912-07-17): annulled
-- não jogado — Quilmes Estudiantes (1912-07-17): annulled
-- não jogado — Belgrano Athletic Porteño (1912-07-17): annulled
-- não jogado — Quilmes Gimnasia de Buenos Aires (1912-07-17): annulled
-- não jogado — Estudiantes Estudiantes de Buenos Aires (1912-07-17): annulled
-- não jogado — Racing Club Gimnasia de Buenos Aires (1912-07-17): annulled
-- não jogado — San Isidro Porteño (1912-07-17): annulled
-- não jogado — Estudiantes Belgrano Athletic (1912-07-17): annulled
+- 33 jogos de Alumni, Estudiantes, Gimnasia de Buenos Aires, Porteño fora (saíram para a Federación; não contam na tabela)
 - W.O./pontos para o mandante — Quilmes Belgrano Athletic (1912-09-26): Belgrano Athletic withdrew
 - W.O./pontos para o mandante — River Plate Belgrano Athletic (1912-10-06): Belgrano Athletic withdrew
 - W.O./pontos para o mandante — Racing Club Quilmes (1912-11-03): Quilmes withdrew

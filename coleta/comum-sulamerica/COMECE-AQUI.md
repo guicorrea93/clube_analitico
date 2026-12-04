@@ -99,7 +99,13 @@ da América do Sul estão todas coletadas (a do Brasil é de outros agentes).
 correção de cada um está no `docs/revisao/achados.csv`, depois de "SUGESTÃO:"). Ordem: "Antes da próxima coleta", depois
 "Errado no ar", depois cada competição de cima para baixo. Depois de cada bloco: reimportar, `testar_carga.py`,
 `documentar.py` e escrever os ids corrigidos no fim de `docs/coleta/pedidos-sulamerica.md`.
-- **04/12: bloco "Antes da próxima coleta" feito (sem commit; espera o ok do Guilherme).** O que mudou:
+- **04/12: bloco "Antes da próxima coleta" feito e no GitHub (e71b7f4e).**
+- **04/12: bloco "Errado no ar" feito (sem commit; espera o ok do Guilherme).** Ids no fim de `pedidos-sulamerica.md`.
+  Mecanismos novos: `SOMA_TABELAS` (col-1 1986 e 1988, bol-1 1994: soma das tabelas da RSSSF de cada fase quando faltam
+  jogos), `SAIRAM` e `EMPATE_POR_SALDO` (arg-1), `CALCULADA` (uru-1), `VICE_DECIDIDO`/`OBS_VICE` e vice = finalista de
+  1977-1999 (bol-1, D-54), `CAMPEAO_DECIDIDO` (ecu-2 1988), `BONUS_NA_TABELA` (chi-1 1969/1970); nas copas, a fase final de
+  pontos vai pela tabela dela. Abertos: CH-007 e CO-004 (sem fonte). Próximo: o resto do plano, competição por competição
+  (começa pelo Colombiano). O que mudou:
   - `rsssf_sul.py`, datas: mês por extenso ("August 13", `_mes` só aceita começo de nome de mês: "Junior" não é junho);
     colchete que fecha na linha de baixo e "[Apr 24, Estádio]" (`_colchete_de_data`; "[Julio 60; Marzán 40]" é linha de
     autores); ano escrito fora da temporada vale só para a linha; temporada aaaa/bb: julho a dezembro em `ano_ini`, o resto

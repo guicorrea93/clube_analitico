@@ -62,7 +62,7 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"river( plate)?", "River Plate de Asunción", 1911, 2100),
     (r"(p |presidente )hayes|p ?hayes", "Presidente Hayes", 1907, 2100),
     (r"atlantida", "Atlántida", 1906, 2100),
-    (r"(at |atletico )?colegiales", "Atlético Colegiales", 1977, 2100),
+    (r"(at |atl |atletico )?colegiales", "Atlético Colegiales", 1977, 2100),   # "Atl.Colegiales" (1989, PY-004)
     (r"(sport )?colombia", "Sport Colombia", 1924, 2100),
     (r"(sp |sportivo )?luque[nñ]o", "Sportivo Luqueño", 1921, 2100),
     (r"(gral |general )d[ií]az", "General Díaz", 1905, 2100),

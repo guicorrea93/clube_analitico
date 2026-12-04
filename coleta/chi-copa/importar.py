@@ -9,7 +9,7 @@ Fontes (um importador comum: coleta/comum-sulamerica/copa_rsssf.py):
 
 Formatos que mudam por época:
 - 1979-1982 a copa é o "Campeonato de Apertura" (Copa Polla-Gol), só da 1ª divisão: grupos e mata-mata (1982: quadrangular
-  final, campeão pela tabela); 1983 é a "Copa República";
+  final, campeão pela tabela); 1983 também (D-52, 04/12/2026: a Copa República de 1983/84 é outro torneio);
 - 1984 e 1985 só trazem a tabela dos grupos (jogos e pontos) e o mata-mata em linhas "A-B 3-1"; 1986, só a final;
 - 1990-1996 os jogos vêm com siglas ("NAV-UC 2-1 [público, árbitro]"), trocadas aqui pelos nomes (SIGLAS em clubes_copa.py).
 
@@ -199,8 +199,11 @@ EDICOES += [
     ed("1982", 1982, 1982, [_secao("chile82", r"^First Division\.$", r"^Campeonato Oficial")],
        [(r"^First Phase", GRU), (r"^Second Phase", P2), (r"^Third Phase", FFIN)] + KO, campeao_tabela=True,
        obs="Campeonato de Apertura (Copa Polla-Gol), só da 1ª divisão; quadrangular final, campeão pela tabela"),
-    ed("1983", 1983, 1983, [_secao("chile83", r"^Copa República", r"^Campeonato Oficial")],
-       [(r"^First Phase", P1), (r"^Second Phase", P2), (r"^Third Phase", P3)] + KO, obs="Copa República"),
+    # CHICOPA-001 (D-52, 04/12/2026): a Copa Chile de 1983 é a Copa Polla Gol (Campeonato de Apertura), como na lista da
+    # RSSSF e nas Wikipédias; a Copa República (jan-mar/1984, final UC 1-0 Naval) é outro torneio e fica de fora
+    ed("1983", 1983, 1983, [_secao("chile83", r"^First Division\.$", r"^Copa República")],
+       [(r"^First Phase", GRU), (r"^Second Phase", P2), (r"^Third Phase", FFIN)] + KO, campeao_tabela=True,
+       obs="Campeonato de Apertura (Copa Polla-Gol), só da 1ª divisão; liguilla final, campeão pela tabela"),
     ed("1984", 1984, 1984, [_secao("chilecup84", r"^POLLA GOL", r"^Segunda División")], [(r"^Group 1", GRU)] + KO,
        trocas=HIFEN, obs="Copa Polla Gol; a RSSSF só traz a tabela dos grupos (jogos e pontos) e o mata-mata"),
     ed("1985", 1985, 1985, [_secao("chilecup85", r"^POLLA GOL", r"^Segunda División")], [(r"^Group 1", GRU)] + KO,
@@ -295,8 +298,8 @@ COMPETICAO = {
     "slug": SLUG, "nome": "Copa Chile", "nome_curto": "Copa Chile", "tipo": "copa", "nivel": None, "pais": "CHI",
     "pais_nome": "Chile", "regiao": None, "confederacao": "CONMEBOL", "rotulo_painel": "Copa Chile",
     "menu_painel": "Chile · Copa Chile", "do_painel": "da Copa Chile", "o_painel": "a Copa Chile",
-    "observacao": "Copa nacional da ANFP, de 1958 em diante (sem 1963-73, 1976, 1997, 1999, 2001-07 e 2020). Em 1979-1982 é o "
-                  "Campeonato de Apertura (Copa Polla-Gol) e em 1983 a Copa República. Os jogos de 1984-1986 são parciais."}
+    "observacao": "Copa nacional da ANFP, de 1958 em diante (sem 1963-73, 1976, 1997, 1999, 2001-07 e 2020). Em 1979-1983 é o "
+                  "Campeonato de Apertura (Copa Polla-Gol). Os jogos de 1984-1986 são parciais."}
 
 # lista de finais da RSSSF (chilecuphist.html), que bate com a da Wikipédia em espanhol ("Copa Chile") salvo os rótulos
 # 1977/78 (Wikipédia: 1977) e 2019/20 (Wikipédia: 2019), pela pesquisa em copas-nacionais.md

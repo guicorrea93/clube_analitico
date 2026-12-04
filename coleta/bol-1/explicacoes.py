@@ -27,9 +27,12 @@ TABELAS_FORA: dict[tuple[str, str], str] = {}
 _VICE = "a lista de campeões da RSSSF dá o vice {r} e a da Wikipédia em inglês, o {w}; fica o da RSSSF (fonte de base{x})"
 EXPLICACOES: dict[str, list[str]] = {
     "1961": [_VICE.format(r="Aurora", w="The Strongest", x="")],
-    "1963": [_VICE.format(r="Deportivo Municipal", w="Jorge Wilstermann", x="")],
+    "1963": [_VICE.format(r="Deportivo Municipal", w="Jorge Wilstermann", x="; a Wikipédia em espanhol também dá o "
+                          "Wilstermann: 2 fontes contra 1, mantido até uma 3ª fonte (D-55 b, 04/12/2026)")],
     "1964": [_VICE.format(r="Aurora", w="Deportivo Municipal", x="")],
-    "1968": [_VICE.format(r="Guabirá", w="Litoral de Cochabamba", x="; a tabela final da RSSSF também põe o Guabirá em 2º")],
+    "1968": ["vice Litoral de Cochabamba (D-55 a, 04/12/2026): o Guabirá, empatado em pontos, se recusou a jogar o "
+             "desempate e em 17/01/1969 a FBF decretou o Litoral subcampeão (Wikipédia em espanhol, 'El subcampeonato'); a "
+             "lista e a tabela da RSSSF põem o Guabirá em 2º"],
     "1950": ["os jogos vêm da Wikipédia em espanhol e a tabela é da RSSSF: os gols de quatro clubes diferem em um ou dois"],
     "1953": ["os jogos vêm da Wikipédia em espanhol e a tabela é da RSSSF: os gols do Ferroviario diferem (a Wikipédia tem "
              "um placar diferente num jogo dele)"],

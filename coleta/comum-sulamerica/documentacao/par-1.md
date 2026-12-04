@@ -7,8 +7,8 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Edições:** 134, de 1906 a 2026 Apertura; 76 sem jogos.
 - **Jogos:** 7823 (7807 com placar); **gols:** 20900; **gols com autor:** 15853 (76%); **cartões:** 14271.
 - **Clubes:** 50; **artilheiros:** 110 edições com artilheiro (140 linhas, com empates).
-- **Classificação final:** 134 edições; **tabelas publicadas guardadas para conferência:** 1483 linhas.
-- **No banco:** sim; **último commit do pacote:** c887a7d4.
+- **Classificação final:** 134 edições; **tabelas publicadas guardadas para conferência:** 1517 linhas.
+- **No banco:** ainda não; **último commit do pacote:** e71b7f4e.
 - **Observação da competição:** 1ª divisão paraguaia de 1906 a 2025: um campeão por ano até 2007 e uma edição por torneio (Apertura e Clausura) de 2008 em diante. Jogos de 1960-1967, 1981 e 1996 em diante; nos outros anos, só o campeão, o vice e a tabela parcial quando há (nenhuma fonte pública tem os jogos).
 
 ## 2. Edições, fontes e regras
@@ -86,12 +86,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1916: 7 clubes
 - 1917: 3 clubes
 - 1918: 9 clubes
-- 1919: 2 clubes
-- 1920: 10 clubes
+- 1919 a 1920: 10 clubes
 - 1921: 9 clubes
 - 1923: 10 clubes
 - 1924: 9 clubes
-- 1925: 2 clubes
+- 1925: 10 clubes
 - 1926: 9 clubes
 - 1927 a 1929: 10 clubes
 - 1930: 2 clubes
@@ -100,9 +99,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1936 a 1938: 11 clubes
 - 1939: 5 clubes
 - 1940 a 1941: 11 clubes
-- 1942 a 1943: 10 clubes
-- 1944: 3 clubes
-- 1945 a 1948: 10 clubes
+- 1942 a 1948: 10 clubes
 - 1949 a 1954: 11 clubes
 - 1955: 9 clubes
 - 1956: 0 clubes
@@ -119,8 +116,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1983 a 1985: 0 clubes
 - 1986 a 1987: 10 clubes
 - 1988: 8 clubes
-- 1989: 1 clubes
-- 1990: 12 clubes
+- 1989 a 1990: 12 clubes
 - 1991: 8 clubes
 - 1992 a 1993: 12 clubes
 - 1994: 20 clubes
@@ -235,8 +231,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- RSSSF: 95 edições
-- lista de campeões e vices da RSSSF: 29 edições
+- RSSSF: 96 edições
+- lista de campeões e vices da RSSSF: 28 edições
 - calculada: 10 edições
 
 **Observações das edições:**
@@ -480,8 +476,20 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/par-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 4)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 16)
 
+- **para89 · 15:** «33-50  (74-35)  19 12  2» → «33  19 12 2  74-35  50»: tabela final de 1989 no formato J-Pts (GP-GC) V E D: reescrita no formato padrão (PY-004)
+- **para89 · 17:** «33-44  (56-28)  17 10  6» → «33  17 10 6  56-28  44»: tabela final de 1989 no formato J-Pts (GP-GC) V E D: reescrita no formato padrão (PY-004)
+- **para89 · 18:** «33-40  (52-33)  16  8  9» → «33  16 8 9  52-33  40»: tabela final de 1989 no formato J-Pts (GP-GC) V E D: reescrita no formato padrão (PY-004)
+- **para89 · 19:** «33-36  (51-49)   9 18  6» → «33  9 18 6  51-49  36»: tabela final de 1989 no formato J-Pts (GP-GC) V E D: reescrita no formato padrão (PY-004)
+- **para89 · 20:** «33-35  (45-45)  11 13  9» → «33  11 13 9  45-45  35»: tabela final de 1989 no formato J-Pts (GP-GC) V E D: reescrita no formato padrão (PY-004)
+- **para89 · 21:** «33-34  (49-45)  10 14  9» → «33  10 14 9  49-45  34»: tabela final de 1989 no formato J-Pts (GP-GC) V E D: reescrita no formato padrão (PY-004)
+- **para89 · 22:** «33-31  (48-46)  10 11 12» → «33  10 11 12  48-46  31»: tabela final de 1989 no formato J-Pts (GP-GC) V E D: reescrita no formato padrão (PY-004)
+- **para89 · 23:** «33-29  (27-36)   7 15 11» → «33  7 15 11  27-36  29»: tabela final de 1989 no formato J-Pts (GP-GC) V E D: reescrita no formato padrão (PY-004)
+- **para89 · 24:** «33-28  (42-49)   9 10 14» → «33  9 10 14  42-49  28»: tabela final de 1989 no formato J-Pts (GP-GC) V E D: reescrita no formato padrão (PY-004)
+- **para89 · 25:** «33-25  (34-48)   6 13 14» → «33  6 13 14  34-48  25»: tabela final de 1989 no formato J-Pts (GP-GC) V E D: reescrita no formato padrão (PY-004)
+- **para89 · 26:** «33-25  (36-53)   5 15 13» → «33  5 15 13  36-53  25»: tabela final de 1989 no formato J-Pts (GP-GC) V E D: reescrita no formato padrão (PY-004)
+- **para89 · 28:** «33-19  (38-69)   5  9 19» → «33  5 9 19  38-69  19»: tabela final de 1989 no formato J-Pts (GP-GC) V E D: reescrita no formato padrão (PY-004)
 - **para2019 · 943:** «Independiente  (Nanawa)» → «Independiente Nanawa»: Copa Paraguay 2019 (par-copa): os dois espaços antes do parêntese partiam o nome do mandante
 - **para05 · 572:** «[awarded to Libertad; originally» → «[awarded to Libertad; originally 2-1, Gral. Caballero used suspended player]»: nota quebrada em três linhas (o fim dela ia para o jogo seguinte e o placar de campo para os autores) (PY-029)
 - **para05 · 573:** «]      2-1, Gral. Caballero» → «]»: nota quebrada em três linhas (o fim dela ia para o jogo seguinte e o placar de campo para os autores) (PY-029)

@@ -178,7 +178,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
 
 # D-22 (a): anos com dois vices na lista da RSSSF ("River Plate and Sol de América"): fica o da Wikipédia em espanhol
 # (lista "Títulos de liga por año", baixada pela revisão em revisao/PY/wiki_es_campeoes.json)
-TABELA_ANO = {"1986": 58, "1994": 72}
+TABELA_ANO = {"1986": 58, "1989": 15, "1994": 72}   # 1989: "Final Table" reescrita no formato padrão (PY-004)
 VICE_ES = {"1926": "River Plate", "1927": "Libertad", "1952": "Libertad", "1953": "Libertad", "1964": "Nacional"}
 
 

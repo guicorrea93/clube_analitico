@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 101, de 1948 a 2025 Finalización; 6 sem jogos.
-- **Jogos:** 23418 (23406 com placar); **gols:** 62516; **gols com autor:** 22905 (37%); **cartões:** 40533.
+- **Jogos:** 23536 (23524 com placar); **gols:** 62800; **gols com autor:** 22905 (36%); **cartões:** 40533.
 - **Clubes:** 42; **artilheiros:** 100 edições com artilheiro (123 linhas, com empates).
-- **Classificação final:** 101 edições; **tabelas publicadas guardadas para conferência:** 2334 linhas.
-- **No banco:** sim; **último commit do pacote:** fd64e74e.
+- **Classificação final:** 101 edições; **tabelas publicadas guardadas para conferência:** 2349 linhas.
+- **No banco:** sim; **último commit do pacote:** e71b7f4e.
 - **Observação da competição:** 1ª divisão colombiana de 1948 a 2025: um campeão por ano até 2001 (1989 sem campeão; 1995/96 e 1996/97 no calendário europeu) e uma edição por torneio (Apertura e Finalización) de 2002 em diante. Jogos de 1948-1986, 1988-1990 e 1995/96 em diante; 1987 e 1991-1995 só com a tabela final e o campeão.
 
 ## 2. Edições, fontes e regras
@@ -60,7 +60,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1950s | 10 | 1915 | 35% | 0% | 40% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 10 | 3182 | 66% | 0% | 77% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 3646 | 21% | 0% | 41% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 10 | 2466 | 21% | 0% | 73% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 10 | 2584 | 20% | 0% | 70% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 1729 | 92% | 0% | 97% | 0% | 0% | 0% | 2% | 0.0 |
 | 2000s | 18 | 3824 | 100% | 44% | 100% | 44% | 44% | 0% | 99% | 1.2 |
 | 2010s | 20 | 3969 | 100% | 97% | 98% | 97% | 97% | 50% | 87% | 5.6 |
@@ -216,7 +216,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1983: Copa de la Paz (liga); Torneo Nacional (liga); Octogonal final (liga)
 - 1984: Copa de la Paz (liga); Torneo Nacional (liga); Octogonal final (liga)
 - 1985: Copa de la Paz (liga); Torneo Nacional (liga); Octogonal final (liga)
-- 1988: Apertura (liga); Octogonal final (liga)
+- 1988: Apertura (liga); Finalización (liga); Octogonal final (liga)
 - 1989: Apertura (liga); Finalización (liga); Quadrangulares semifinais (liga)
 - 1990: Apertura (liga); Finalización (liga); Quadrangulares semifinais (grupos, 2 grupos); Quadrangular final (liga)
 - 1995/96: Copa Mustang I (liga); Quadrangulares semifinais (liga)
@@ -275,8 +275,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 92 edições
-- RSSSF: 9 edições
+- calculada: 90 edições
+- RSSSF: 11 edições
 
 **Observações das edições:**
 

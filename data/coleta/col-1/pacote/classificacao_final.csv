@@ -483,15 +483,15 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1984,3,Independiente Medellín,54,18,22,14,56,40,58,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
 1984,4,Deportes Tolima,54,18,20,16,53,51,56,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)","bônus de 0,25 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
 1984,5,Atlético Bucaramanga,54,23,9,22,71,74,55,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-1984,6,Junior de Barranquilla,54,28,10,16,73,55,66,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)","bônus de 1,25 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
+1984,6,Junior de Barranquilla,66,38,10,18,99,62,86,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)","bônus de 1,25 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
 1984,7,Unión Magdalena,54,19,13,22,49,57,51,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-1984,8,Atlético Nacional,54,26,14,14,69,44,66,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)","bônus de 1,25 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
-1984,9,Independiente Santa Fe,40,14,10,16,53,57,38,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-1984,10,Deportivo Cali,40,11,10,19,39,50,32,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-1984,11,Deportivo Pereira,40,12,8,20,44,63,32,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-1984,12,Once Caldas,40,11,10,19,39,60,32,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-1984,13,Deportes Quindío,40,10,10,20,37,63,30,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-1984,14,Cúcuta Deportivo,40,2,13,25,39,83,17,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
+1984,8,Atlético Nacional,66,33,16,17,85,52,82,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)","bônus de 1,25 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
+1984,9,Independiente Santa Fe,52,19,12,21,70,75,50,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
+1984,10,Deportivo Cali,52,16,11,25,51,63,43,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
+1984,11,Deportes Quindío,52,15,12,25,48,83,42,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
+1984,12,Deportivo Pereira,52,15,10,27,57,79,40,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
+1984,13,Once Caldas,40,11,10,19,39,60,32,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
+1984,14,Cúcuta Deportivo,52,3,16,33,49,106,22,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
 1985,1,América de Cali,54,33,10,11,80,44,76,0,campeao,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)","bônus de 1,50 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
 1985,2,Deportivo Cali,54,25,20,9,66,32,70,0,vice,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)","bônus de 1,00 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
 1985,3,Millonarios,54,20,20,14,82,71,60,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
@@ -506,14 +506,20 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1985,12,Once Caldas,40,12,10,18,37,56,34,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
 1985,13,Independiente Santa Fe,40,10,9,21,54,75,29,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
 1985,14,Cúcuta Deportivo,40,5,10,25,32,86,20,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-1986,1,América de Cali,7,5,2,0,11,4,12,0,campeao,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)","bônus de 1,00 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
-1986,2,Deportivo Cali,7,4,0,3,13,10,8,0,vice,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)","bônus de 0,25 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
-1986,3,Millonarios,7,2,2,3,8,8,6,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)","bônus de 1,50 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
-1986,4,Once Caldas,6,2,2,2,10,11,6,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-1986,5,Junior de Barranquilla,4,2,1,1,6,5,5,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)","bônus de 1,00 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
-1986,6,Deportes Quindío,3,0,3,0,0,0,3,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-1986,7,Independiente Medellín,6,0,2,4,6,14,2,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)","bônus de 1,25 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
-1986,8,Atlético Nacional,2,0,0,2,2,4,0,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
+1986,1,América de Cali,56,30,14,12,95,54,74,0,campeao,"RSSSF (soma das tabelas de cada fase: col86:16, col86:26, col86:36, col86:46, col86:77)","bônus de 1,00 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
+1986,2,Deportivo Cali,54,27,10,17,73,56,64,0,vice,"RSSSF (soma das tabelas de cada fase: col86:16, col86:26, col86:36, col86:46, col86:77)","bônus de 0,25 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
+1986,3,Millonarios,56,26,17,13,81,48,69,0,,"RSSSF (soma das tabelas de cada fase: col86:16, col86:26, col86:36, col86:46, col86:77)","bônus de 1,50 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
+1986,4,Junior de Barranquilla,56,21,20,15,67,58,62,0,,"RSSSF (soma das tabelas de cada fase: col86:16, col86:26, col86:36, col86:46, col86:77)","bônus de 1,00 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
+1986,5,Independiente Medellín,56,21,21,14,63,51,63,0,,"RSSSF (soma das tabelas de cada fase: col86:16, col86:26, col86:36, col86:46, col86:77)","bônus de 1,25 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
+1986,6,Atlético Nacional,54,16,23,15,51,45,55,0,,"RSSSF (soma das tabelas de cada fase: col86:16, col86:26, col86:36, col86:46, col86:77)",
+1986,7,Deportes Quindío,54,17,22,15,66,53,56,0,,"RSSSF (soma das tabelas de cada fase: col86:16, col86:26, col86:36, col86:46, col86:77)",
+1986,8,Once Caldas,54,16,19,19,68,69,51,0,,"RSSSF (soma das tabelas de cada fase: col86:16, col86:26, col86:36, col86:46, col86:77)",
+1986,9,Independiente Santa Fe,40,14,13,13,37,37,41,0,,"RSSSF (soma das tabelas de cada fase: col86:16, col86:26, col86:36, col86:46, col86:77)",
+1986,10,Unión Magdalena,40,16,7,17,42,59,39,0,,"RSSSF (soma das tabelas de cada fase: col86:16, col86:26, col86:36, col86:46, col86:77)",
+1986,11,Atlético Bucaramanga,40,9,17,14,44,58,35,0,,"RSSSF (soma das tabelas de cada fase: col86:16, col86:26, col86:36, col86:46, col86:77)",
+1986,12,Cúcuta Deportivo,40,6,16,18,28,48,28,0,,"RSSSF (soma das tabelas de cada fase: col86:16, col86:26, col86:36, col86:46, col86:77)",
+1986,13,Deportivo Pereira,40,5,12,23,30,70,22,0,,"RSSSF (soma das tabelas de cada fase: col86:16, col86:26, col86:36, col86:46, col86:77)",
+1986,14,Deportes Tolima,40,8,5,27,30,69,21,0,,"RSSSF (soma das tabelas de cada fase: col86:16, col86:26, col86:36, col86:46, col86:77)",
 1987,1,Millonarios,26,17,6,3,47,29,40,0,campeao,RSSSF (col87),"bônus de 2,00 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
 1987,2,América de Cali,26,11,8,7,32,17,30,0,vice,RSSSF (col87),"bônus de 1,25 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
 1987,3,Atlético Nacional,26,15,6,5,37,22,36,0,,RSSSF (col87),"bônus de 1,25 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
@@ -528,21 +534,21 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1987,12,Unión Magdalena,26,6,5,15,18,36,17,0,,RSSSF (col87),
 1987,13,Deportes Tolima,26,4,8,14,22,44,16,0,,RSSSF (col87),
 1987,14,Once Caldas,26,4,5,17,19,45,13,0,,RSSSF (col87),
-1988,1,Millonarios,26,15,8,3,43,17,38,0,campeao,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)","bônus de 1,50 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
-1988,2,Atlético Nacional,26,18,6,2,39,10,42,0,vice,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)","bônus de 1,50 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
-1988,3,América de Cali,26,13,9,4,45,25,35,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)","bônus de 0,75 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
-1988,4,Independiente Santa Fe,26,12,5,9,37,25,29,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)","bônus de 0,75 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
-1988,5,Junior de Barranquilla,26,8,8,10,25,29,24,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)","bônus de 0,25 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
-1988,6,Deportivo Pereira,26,6,8,12,20,41,20,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-1988,7,Deportes Quindío,26,5,9,12,20,46,19,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-1988,8,Cúcuta Deportivo,26,5,7,14,18,35,17,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-1988,9,Deportivo Cali,12,4,5,3,17,14,13,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)","bônus de 0,25 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
-1988,10,Deportes Tolima,12,4,4,4,19,16,12,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-1988,11,Sporting de Barranquilla,12,3,5,4,12,13,11,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-1988,12,Independiente Medellín,12,2,5,5,11,16,9,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-1988,13,Atlético Bucaramanga,12,3,3,6,11,17,9,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-1988,14,Unión Magdalena,12,3,2,7,8,15,8,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-1988,15,Once Caldas,12,1,4,7,11,17,6,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
+1988,1,Millonarios,54,34,12,8,92,38,80,0,campeao,"RSSSF (soma das tabelas de cada fase: col88:18, col88:26, col88:34, col88:45, col88:51, col88:57, col88:63, col88:69, col88:78, col88:111)","bônus de 1,50 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
+1988,2,Atlético Nacional,54,35,12,7,85,33,82,0,vice,"RSSSF (soma das tabelas de cada fase: col88:18, col88:26, col88:34, col88:45, col88:51, col88:57, col88:63, col88:69, col88:78, col88:111)","bônus de 1,50 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
+1988,3,América de Cali,54,26,14,14,93,67,66,0,,"RSSSF (soma das tabelas de cada fase: col88:18, col88:26, col88:34, col88:45, col88:51, col88:57, col88:63, col88:69, col88:78, col88:111)","bônus de 0,75 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
+1988,4,Independiente Santa Fe,54,28,14,12,81,46,70,0,,"RSSSF (soma das tabelas de cada fase: col88:18, col88:26, col88:34, col88:45, col88:51, col88:57, col88:63, col88:69, col88:78, col88:111)","bônus de 0,75 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
+1988,5,Junior de Barranquilla,54,20,17,17,71,57,57,0,,"RSSSF (soma das tabelas de cada fase: col88:18, col88:26, col88:34, col88:45, col88:51, col88:57, col88:63, col88:69, col88:78, col88:111)","bônus de 0,25 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
+1988,6,Deportivo Pereira,54,14,21,19,52,71,49,0,,"RSSSF (soma das tabelas de cada fase: col88:18, col88:26, col88:34, col88:45, col88:51, col88:57, col88:63, col88:69, col88:78, col88:111)",
+1988,7,Deportes Quindío,54,18,14,22,56,79,50,0,,"RSSSF (soma das tabelas de cada fase: col88:18, col88:26, col88:34, col88:45, col88:51, col88:57, col88:63, col88:69, col88:78, col88:111)",
+1988,8,Cúcuta Deportivo,54,15,14,25,55,77,44,0,,"RSSSF (soma das tabelas de cada fase: col88:18, col88:26, col88:34, col88:45, col88:51, col88:57, col88:63, col88:69, col88:78, col88:111)",
+1988,9,Independiente Medellín,40,11,17,12,41,44,39,0,,"RSSSF (soma das tabelas de cada fase: col88:18, col88:26, col88:34, col88:45, col88:51, col88:57, col88:63, col88:69, col88:78, col88:111)",
+1988,10,Deportes Tolima,40,12,14,14,43,58,38,0,,"RSSSF (soma das tabelas de cada fase: col88:18, col88:26, col88:34, col88:45, col88:51, col88:57, col88:63, col88:69, col88:78, col88:111)",
+1988,11,Deportivo Cali,40,12,11,17,47,51,35,0,,"RSSSF (soma das tabelas de cada fase: col88:18, col88:26, col88:34, col88:45, col88:51, col88:57, col88:63, col88:69, col88:78, col88:111)","bônus de 0,25 ponto(s) para a fase final (RSSSF, Bonus Table), fora dos pontos"
+1988,12,Sporting de Barranquilla,40,10,12,18,40,64,32,0,,"RSSSF (soma das tabelas de cada fase: col88:18, col88:26, col88:34, col88:45, col88:51, col88:57, col88:63, col88:69, col88:78, col88:111)",
+1988,13,Atlético Bucaramanga,40,8,13,19,36,54,29,0,,"RSSSF (soma das tabelas de cada fase: col88:18, col88:26, col88:34, col88:45, col88:51, col88:57, col88:63, col88:69, col88:78, col88:111)",
+1988,14,Once Caldas,40,4,14,22,36,65,22,0,,"RSSSF (soma das tabelas de cada fase: col88:18, col88:26, col88:34, col88:45, col88:51, col88:57, col88:63, col88:69, col88:78, col88:111)",
+1988,15,Unión Magdalena,40,5,10,25,24,58,20,0,,"RSSSF (soma das tabelas de cada fase: col88:18, col88:26, col88:34, col88:45, col88:51, col88:57, col88:63, col88:69, col88:78, col88:111)",
 1989,1,Unión Magdalena,38,15,11,12,46,37,41,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
 1989,2,Atlético Nacional,38,13,18,7,49,35,44,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
 1989,3,América de Cali,38,20,14,4,58,33,54,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",

@@ -47,7 +47,7 @@ Gerado por `python coleta/ecu-2/importar.py`. Pacote em `data/coleta/ecu-2/pacot
 | 1985 | 5 | 0 (0) | 0 | 0 | 0 / 0 | Macará | Wikipédia (es) (es_1985-seg) |
 | 1986 | 4 | 0 (0) | 0 | 0 | 0 / 0 | Aucas | Wikipédia (es) (es_1986-seg) |
 | 1987 | 6 | 0 (0) | 0 | 0 | 0 / 0 | Juventus de Esmeraldas | Wikipédia (es) (es_1987-seg) |
-| 1988 | 6 | 0 (0) | 0 | 0 | 0 / 0 | Delfín | Wikipédia (es) (es_1988-seg) |
+| 1988 | 6 | 0 (0) | 0 | 0 | 0 / 0 | 9 de Octubre de Manta | Wikipédia (es) (es_1988-seg) |
 | 1989 1ª etapa | 0 | 0 (0) | 0 | 0 | 0 / 0 | Delfín | - |
 | 1989 2ª etapa | 0 | 0 (0) | 0 | 0 | 0 / 0 | Juventus de Esmeraldas | - |
 | 1990 1ª etapa | 0 | 0 (0) | 0 | 0 | 0 / 0 | Universidad Católica de Quito | - |
@@ -229,6 +229,7 @@ Gerado por `python coleta/ecu-2/importar.py`. Pacote em `data/coleta/ecu-2/pacot
 ### 1988
 
 - Segunda División (2º nível neste ano): a Serie B foi unificada com a Segunda; só as tabelas das zonas e do grupo final (Wikipédia em espanhol, "Segunda Categoría de Ecuador"), sem jogos
+- campeão 9 de Octubre de Manta (D-29 f): a lista da RSSSF dá o Delfín, que nasceu em 1989 da franquia do 9 de Octubre de Manta
 
 ### 1989 1ª etapa
 

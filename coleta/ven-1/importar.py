@@ -161,7 +161,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         linhas.insert(0, c)
     # vice da lista (da RSSSF; da Wikipédia onde ela não tem) logo abaixo do campeão; com a tabela da página, vale a
     # ordem dela (VEN1-005: 1966, a página põe o Portugués em 2º e só a lista diz Galicia)
-    vice = clube(VICES.get(e.temporada, ""), e.ano_inicio) if VICES.get(e.temporada) and campeao and not         (pub and not (e.sem_jogos or e.incompleta)) else None
+    vice = clube(VICES.get(e.temporada, ""), e.ano_inicio) if VICES.get(e.temporada) and campeao and \
+        not (pub and not (e.sem_jogos or e.incompleta)) else None
     if vice and vice != campeao and linhas and not any(r["clube"] == vice for r in linhas) and (e.sem_jogos or e.incompleta):
         linhas.insert(1, sem_campanha(vice))
     if vice and vice != campeao and len(linhas) > 2 and linhas[1]["clube"] != vice and any(r["clube"] == vice for r in linhas):

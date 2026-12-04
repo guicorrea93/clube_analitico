@@ -32,6 +32,11 @@ EXTRAS: dict[str, list[dict]] = {
 
 # erros de digitação da página da RSSSF: (página, linha) -> (trecho, troca, motivo)
 CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
+    ("arg1895", 19): ("~29:~ 8", " 29:  8", "tabela final de 1895 com gols provisórios marcados com '~' (faltam 7 resultados): sem o '~' a linha é lida (AR-012)"),
+    ("arg1895", 21): ("~20:~11", " 20: 11", "tabela final de 1895 com gols provisórios marcados com '~' (faltam 7 resultados): sem o '~' a linha é lida (AR-012)"),
+    ("arg1895", 23): ("~12:~15", " 12: 15", "tabela final de 1895 com gols provisórios marcados com '~' (faltam 7 resultados): sem o '~' a linha é lida (AR-012)"),
+    ("arg1895", 24): ("~ 6:~18", "  6: 18", "tabela final de 1895 com gols provisórios marcados com '~' (faltam 7 resultados): sem o '~' a linha é lida (AR-012)"),
+    ("arg1895", 25): ("~10:~32", " 10: 32", "tabela final de 1895 com gols provisórios marcados com '~' (faltam 7 resultados): sem o '~' a linha é lida (AR-012)"),
     ("arg66", 396): ("0 6 Racing", "0:6 Racing", "placar sem os dois-pontos ('0 6'); 0-6 fecha com a tabela publicada"),
     ("arg49", 246): ("Estudiantes de La Plata Gimnasia", "Estudiantes de La Plata  Gimnasia",
                      "um espaço só entre o visitante e o local do jogo: era lido como 'Gimnasia 1-0 Gimnasia' (AR-016)"),

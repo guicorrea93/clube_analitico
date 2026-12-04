@@ -32,6 +32,7 @@ _T = 2100
 # é o Atlético Santo Domingo (mudou de nome); River Plate Ecuador é o Guayaquil City (como na ecu-1); Centro Juvenil
 # Deportivo é o Juvenil de Esmeraldas; UDJ é a UD Juvenil (Quinindé).
 CLUBES_2: dict[str, tuple[str, str]] = {
+    "9 de Octubre de Manta": ("Manta", "Manabí"),
     "Colón de Portoviejo": ("Portoviejo", "Manabí"), "Municipal Cañar": ("Cañar", "Cañar"),
     "UT Cotopaxi": ("Latacunga", "Cotopaxi"), "Grecia de Chone": ("Chone", "Manabí"), "Atlético Audaz": ("Machala", "El Oro"),
     "Ferroviarios de Durán": ("Durán", "Guayas"), "Rocafuerte FC": ("Guayaquil", "Guayas"), "Valle del Chota": ("Ibarra", "Imbabura"),
@@ -40,6 +41,8 @@ CLUBES_2: dict[str, tuple[str, str]] = {
     "Estudiantes del Guayas": ("", "Guayas"), "Palestino (Equador)": SEM,
 }
 REGRAS_2: list[tuple[str, str, int, int]] = [
+    # D-29 f (04/12/2026; ECU2-003): o "9 de Octubre" da Segunda de 1988 é o de Manta, cuja franquia virou o Delfín em 1989
+    (r"(club deportivo )?(9|nueve) de octubre( de manta| m)?", "9 de Octubre de Manta", 1988, 1988),   # "9 de Octubre(M)"
     (r"(club deportivo )?atletico audaz", "Atlético Audaz", 0, _T), (r"brasilia", "Brasilia (Equador)", 0, _T),
     (r"(c d )?espoli", "Espoli", 0, _T), (r"calvi( f c| fc)?", "Calvi", 0, _T), (r"(centro deportivo )?olmedo", "Olmedo", 0, _T),
     (r"chacaritas?", "Chacaritas", 0, _T), (r"(club deportivo )?macara", "Macará", 0, _T),

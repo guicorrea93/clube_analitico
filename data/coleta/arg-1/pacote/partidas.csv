@@ -118,8 +118,6 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1896-0018,1896,Fase única,,14,1896-08-02,,Retiro Athletic,Belgrano Athletic,0,1,,,,,,,RSSSF,rsssf:arg1896:81,,
 1896-0019,1896,Fase única,,15,1896-08-15,,Belgrano Athletic,Lomas Academicals,3,0,,,,,,,RSSSF,rsssf:arg1896:84,,
 1896-0020,1896,Fase única,,16,1896-07-05,,Lomas Athletic,Flores Athletic,2,1,,,,,,,RSSSF,rsssf:arg1896:87,,
-1896-0021,1896,Fase única,,16,1896-08-17,,Belgrano Athletic,Lomas Athletic,1,1,,,,,,,RSSSF,rsssf:arg1896:98,,
-1896-0022,1896,Fase única,,16,1896-08-17,,Belgrano Athletic,Lomas Athletic,2,2,,,,,,,RSSSF,rsssf:arg1896:100,,
 1897-0001,1897,Fase única,,,1897-05-02,,Flores Athletic,Belgrano Athletic,3,4,,,,,,,RSSSF,rsssf:arg1897:29,,
 1897-0002,1897,Fase única,,,1897-05-09,,Banfield,Lomas Athletic,0,6,,,,,,,RSSSF,rsssf:arg1897:32,,
 1897-0003,1897,Fase única,,,1897-05-09,,Belgrano Athletic B,Flores Athletic,0,8,,,,,,,RSSSF,rsssf:arg1897:33,,
@@ -857,70 +855,37 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1911-0071,1911,Fase única,,28,1911-11-19,,Porteño,Belgrano Athletic,,,,,wo,,,,RSSSF,rsssf:arg11:243,,W.O.: vitória do Porteño (a tabela conta a vitória sem gols); Belgrano Athletic withdrew
 1911-0072,1911,Fase única,,29,1911-11-26,,Racing Club,Gimnasia de Buenos Aires,2,0,,,,,,,RSSSF,rsssf:arg11:248,,
 1911-0073,1911,Desempate do título,,29,1911-11-26,,Alumni,Porteño,2,1,,,,Estádio do Gimnasia de Buenos Aires,,,RSSSF,rsssf:arg11:285,,at Gimnasia y Esgrima BA
-1912-asociacion-0001,1912 Asociación,Fase única,,1,1912-04-14,,Estudiantes de Buenos Aires,Alumni,,,,,wo,,,,RSSSF,rsssf:arg12:29,,W.O.: vitória do Estudiantes de Buenos Aires (a tabela conta a vitória sem gols); Alumni withdrew
-1912-asociacion-0002,1912 Asociación,Fase única,,1,1912-04-14,,Racing Club,Belgrano Athletic,1,1,,,,,,,RSSSF,rsssf:arg12:30,,
-1912-asociacion-0003,1912 Asociación,Fase única,,1,1912-04-14,,River Plate,Gimnasia de Buenos Aires,1,1,,,,,,,RSSSF,rsssf:arg12:31,,see Jul 17
-1912-asociacion-0004,1912 Asociación,Fase única,,1,1912-04-14,,San Isidro,Estudiantes,1,1,,,,,,,RSSSF,rsssf:arg12:32,,see Jul 17
-1912-asociacion-0005,1912 Asociación,Fase única,,1,1912-04-28,,Estudiantes de Buenos Aires,Alumni,,,,,n/p,,,,RSSSF,rsssf:arg12:34,,annulled
-1912-asociacion-0006,1912 Asociación,Fase única,,1,1912-07-17,,River Plate,Gimnasia de Buenos Aires,,,,,n/p,,,,RSSSF,rsssf:arg12:36,,annulled
-1912-asociacion-0007,1912 Asociación,Fase única,,1,1912-07-17,,San Isidro,Estudiantes,,,,,n/p,,,,RSSSF,rsssf:arg12:37,,annulled
-1912-asociacion-0008,1912 Asociación,Fase única,,2,1912-04-21,,Estudiantes de Buenos Aires,Belgrano Athletic,3,4,,,,,,,RSSSF,rsssf:arg12:41,,
-1912-asociacion-0009,1912 Asociación,Fase única,,2,1912-04-21,,Racing Club,Estudiantes,1,1,,,,,,,RSSSF,rsssf:arg12:42,,see Jul 17
-1912-asociacion-0010,1912 Asociación,Fase única,,2,1912-04-21,,River Plate,Porteño,1,1,,,,,,,RSSSF,rsssf:arg12:43,,see Jul 17
-1912-asociacion-0011,1912 Asociación,Fase única,,2,1912-04-21,,Quilmes,Alumni,,,,,wo,,,,RSSSF,rsssf:arg12:44,,W.O.: vitória do Quilmes (a tabela conta a vitória sem gols); Alumni withdrew
-1912-asociacion-0012,1912 Asociación,Fase única,,2,1912-04-28,,Quilmes,Alumni,,,,,n/p,,,,RSSSF,rsssf:arg12:46,,annulled
-1912-asociacion-0013,1912 Asociación,Fase única,,2,1912-07-17,,Racing Club,Estudiantes,,,,,n/p,,,,RSSSF,rsssf:arg12:48,,annulled
-1912-asociacion-0014,1912 Asociación,Fase única,,2,1912-07-17,,River Plate,Porteño,,,,,n/p,,,,RSSSF,rsssf:arg12:49,,annulled
-1912-asociacion-0015,1912 Asociación,Fase única,,3,1912-04-28,,Porteño,Quilmes,2,1,,,,Estádio do Independiente,,,RSSSF,rsssf:arg12:53,,"at Independiente (Ave), see Jul 17"
-1912-asociacion-0016,1912 Asociación,Fase única,,3,1912-04-28,,Racing Club,Alumni,,,,,wo,,,,RSSSF,rsssf:arg12:54,,W.O.: vitória do Racing Club (a tabela conta a vitória sem gols); Alumni withdrew and the match was annulled
-1912-asociacion-0017,1912 Asociación,Fase única,,3,1912-04-28,,San Isidro,Gimnasia de Buenos Aires,1,1,,,,,,,RSSSF,rsssf:arg12:55,,see Jul 17
-1912-asociacion-0018,1912 Asociación,Fase única,,3,1912-07-17,,Porteño,Quilmes,,,,,n/p,,,,RSSSF,rsssf:arg12:57,,annulled
-1912-asociacion-0019,1912 Asociación,Fase única,,3,1912-07-17,,San Isidro,Gimnasia de Buenos Aires,,,,,n/p,,,,RSSSF,rsssf:arg12:58,,annulled
-1912-asociacion-0020,1912 Asociación,Fase única,,4,1912-05-12,,Belgrano Athletic,San Isidro,1,3,,,,,,,RSSSF,rsssf:arg12:62,,
-1912-asociacion-0021,1912 Asociación,Fase única,,4,1912-05-12,,Porteño,Racing Club,2,3,,,,Estádio do Independiente,,,RSSSF,rsssf:arg12:63,,"at Independiente (Ave), see Jul 17"
-1912-asociacion-0022,1912 Asociación,Fase única,,4,1912-05-12,,Quilmes,Estudiantes,3,1,,,,,,,RSSSF,rsssf:arg12:64,,see Jul 17
-1912-asociacion-0023,1912 Asociación,Fase única,,4,1912-07-17,,Porteño,Racing Club,,,,,n/p,,,,RSSSF,rsssf:arg12:66,,annulled
-1912-asociacion-0024,1912 Asociación,Fase única,,4,1912-07-17,,Quilmes,Estudiantes,,,,,n/p,,,,RSSSF,rsssf:arg12:67,,annulled
-1912-asociacion-0025,1912 Asociación,Fase única,,5,1912-05-16,,Estudiantes de Buenos Aires,River Plate,3,0,,,,,,,RSSSF,rsssf:arg12:71,,
-1912-asociacion-0026,1912 Asociación,Fase única,,5,1912-05-16,,Belgrano Athletic,Porteño,2,4,,,,,,,RSSSF,rsssf:arg12:72,,
-1912-asociacion-0027,1912 Asociación,Fase única,,5,1912-05-16,,Quilmes,Gimnasia de Buenos Aires,1,1,,,,,,,RSSSF,rsssf:arg12:73,,see Jul 17
-1912-asociacion-0028,1912 Asociación,Fase única,,5,1912-05-16,,Racing Club,San Isidro,3,4,,,,,,,RSSSF,rsssf:arg12:74,,see Jul 17
-1912-asociacion-0029,1912 Asociación,Fase única,,5,1912-07-17,,Belgrano Athletic,Porteño,,,,,n/p,,,,RSSSF,rsssf:arg12:76,,annulled
-1912-asociacion-0030,1912 Asociación,Fase única,,5,1912-07-17,,Quilmes,Gimnasia de Buenos Aires,,,,,n/p,,,,RSSSF,rsssf:arg12:77,,annulled
-1912-asociacion-0031,1912 Asociación,Fase única,,6,1912-05-19,,Estudiantes,Estudiantes de Buenos Aires,1,2,,,,,,,RSSSF,rsssf:arg12:81,,see Jul 17
-1912-asociacion-0032,1912 Asociación,Fase única,,6,1912-05-19,,Racing Club,Gimnasia de Buenos Aires,1,0,,,,,,,RSSSF,rsssf:arg12:82,,see Jul 17
-1912-asociacion-0033,1912 Asociación,Fase única,,6,1912-05-19,,River Plate,Quilmes,0,1,,,,,,,RSSSF,rsssf:arg12:83,,
-1912-asociacion-0034,1912 Asociación,Fase única,,6,1912-05-19,,San Isidro,Porteño,2,2,,,,,,,RSSSF,rsssf:arg12:84,,see Jul 17
-1912-asociacion-0035,1912 Asociación,Fase única,,6,1912-07-17,,Estudiantes,Estudiantes de Buenos Aires,,,,,n/p,,,,RSSSF,rsssf:arg12:86,,annulled
-1912-asociacion-0036,1912 Asociación,Fase única,,6,1912-07-17,,Racing Club,Gimnasia de Buenos Aires,,,,,n/p,,,,RSSSF,rsssf:arg12:87,,annulled
-1912-asociacion-0037,1912 Asociación,Fase única,,6,1912-07-17,,San Isidro,Porteño,,,,,n/p,,,,RSSSF,rsssf:arg12:88,,annulled
-1912-asociacion-0038,1912 Asociación,Fase única,,7,1912-05-25,,Estudiantes,Belgrano Athletic,3,1,,,,Estádio do San Isidro,,,RSSSF,rsssf:arg12:92,,"at San Isidro, see Jul 17"
-1912-asociacion-0039,1912 Asociación,Fase única,,7,1912-07-17,,Estudiantes,Belgrano Athletic,,,,,n/p,,,,RSSSF,rsssf:arg12:94,,annulled
-1912-asociacion-0040,1912 Asociación,Fase única,,8,1912-05-26,,Estudiantes de Buenos Aires,Quilmes,1,0,,,,,,,RSSSF,rsssf:arg12:98,,
-1912-asociacion-0041,1912 Asociación,Fase única,,8,1912-05-26,,San Isidro,River Plate,2,1,,,,,,,RSSSF,rsssf:arg12:99,,
-1912-asociacion-0042,1912 Asociación,Fase única,,9,1912-07-14,,Racing Club,River Plate,2,2,,,,,,,RSSSF,rsssf:arg12:102,,
-1912-asociacion-0043,1912 Asociación,Fase única,,10,1912-07-21,,Belgrano Athletic,Quilmes,2,3,,,,,,,RSSSF,rsssf:arg12:105,,
-1912-asociacion-0044,1912 Asociación,Fase única,,10,1912-07-21,,River Plate,Estudiantes de Buenos Aires,2,1,,,,,,,RSSSF,rsssf:arg12:106,,
-1912-asociacion-0045,1912 Asociación,Fase única,,10,1912-07-21,,San Isidro,Racing Club,1,2,,,,,,,RSSSF,rsssf:arg12:107,,
-1912-asociacion-0046,1912 Asociación,Fase única,,11,1912-07-28,,Belgrano Athletic,Estudiantes de Buenos Aires,1,0,,,,,,,RSSSF,rsssf:arg12:110,,
-1912-asociacion-0047,1912 Asociación,Fase única,,11,1912-07-28,,Quilmes,Racing Club,3,2,,,,,,,RSSSF,rsssf:arg12:111,,
-1912-asociacion-0048,1912 Asociación,Fase única,,11,1912-07-28,,River Plate,San Isidro,0,1,,,,,,,RSSSF,rsssf:arg12:112,,
-1912-asociacion-0049,1912 Asociación,Fase única,,12,1912-08-04,,River Plate,Racing Club,1,0,,,,,,,RSSSF,rsssf:arg12:115,,
-1912-asociacion-0050,1912 Asociación,Fase única,,12,1912-08-04,,San Isidro,Belgrano Athletic,3,1,,,,,,,RSSSF,rsssf:arg12:116,,
-1912-asociacion-0051,1912 Asociación,Fase única,,13,1912-08-18,,Belgrano Athletic,River Plate,10,1,,,,,,,RSSSF,rsssf:arg12:119,,
-1912-asociacion-0052,1912 Asociación,Fase única,,13,1912-08-18,,Racing Club,Estudiantes de Buenos Aires,6,1,,,,,,,RSSSF,rsssf:arg12:120,,
-1912-asociacion-0053,1912 Asociación,Fase única,,13,1912-08-18,,Quilmes,San Isidro,11,0,,,,,,,RSSSF,rsssf:arg12:121,,
-1912-asociacion-0054,1912 Asociación,Fase única,,14,1912-09-22,,Belgrano Athletic,Racing Club,0,6,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg12:124,,at Racing Club
-1912-asociacion-0055,1912 Asociación,Fase única,,14,1912-09-22,,Quilmes,River Plate,3,1,,,,,,,RSSSF,rsssf:arg12:125,,
-1912-asociacion-0056,1912 Asociación,Fase única,,14,1912-09-22,,San Isidro,Estudiantes de Buenos Aires,1,2,,,,,,,RSSSF,rsssf:arg12:126,,
-1912-asociacion-0057,1912 Asociación,Fase única,,15,1912-09-26,,Quilmes,Belgrano Athletic,,,,,wo,,,,RSSSF,rsssf:arg12:129,,W.O.: vitória do Quilmes (a tabela conta a vitória sem gols); Belgrano Athletic withdrew
-1912-asociacion-0058,1912 Asociación,Fase única,,16,1912-09-29,,Estudiantes de Buenos Aires,Racing Club,3,2,,,,,,,RSSSF,rsssf:arg12:132,,
-1912-asociacion-0059,1912 Asociación,Fase única,,16,1912-09-29,,San Isidro,Quilmes,1,1,,,,,,,RSSSF,rsssf:arg12:133,,
-1912-asociacion-0060,1912 Asociación,Fase única,,17,1912-10-06,,River Plate,Belgrano Athletic,,,,,wo,,,,RSSSF,rsssf:arg12:136,,W.O.: vitória do River Plate (a tabela conta a vitória sem gols); Belgrano Athletic withdrew
-1912-asociacion-0061,1912 Asociación,Fase única,,18,1912-10-13,,Quilmes,Estudiantes de Buenos Aires,2,1,,,,,,,RSSSF,rsssf:arg12:139,,
-1912-asociacion-0062,1912 Asociación,Fase única,,19,1912-11-03,,Racing Club,Quilmes,,,,,wo,,,,RSSSF,rsssf:arg12:153,,W.O.: vitória do Racing Club (a tabela conta a vitória sem gols); Quilmes withdrew
-1912-asociacion-0063,1912 Asociación,Fase única,,20,1912-11-11,,Estudiantes de Buenos Aires,San Isidro,,,,,n/p,,,,RSSSF,rsssf:arg12:157,,both captains decided not play
-1912-asociacion-0064,1912 Asociación,Fase única,,20,1912-12-13,,Estudiantes de Buenos Aires,San Isidro,,,,,n/p,,,,RSSSF,rsssf:arg12:159,,it was published as not played
+1912-asociacion-0001,1912 Asociación,Fase única,,1,1912-04-14,,Racing Club,Belgrano Athletic,1,1,,,,,,,RSSSF,rsssf:arg12:30,,
+1912-asociacion-0002,1912 Asociación,Fase única,,2,1912-04-21,,Estudiantes de Buenos Aires,Belgrano Athletic,3,4,,,,,,,RSSSF,rsssf:arg12:41,,
+1912-asociacion-0003,1912 Asociación,Fase única,,4,1912-05-12,,Belgrano Athletic,San Isidro,1,3,,,,,,,RSSSF,rsssf:arg12:62,,
+1912-asociacion-0004,1912 Asociación,Fase única,,5,1912-05-16,,Estudiantes de Buenos Aires,River Plate,3,0,,,,,,,RSSSF,rsssf:arg12:71,,
+1912-asociacion-0005,1912 Asociación,Fase única,,5,1912-05-16,,Racing Club,San Isidro,3,4,,,,,,,RSSSF,rsssf:arg12:74,,see Jul 17
+1912-asociacion-0006,1912 Asociación,Fase única,,6,1912-05-19,,River Plate,Quilmes,0,1,,,,,,,RSSSF,rsssf:arg12:83,,
+1912-asociacion-0007,1912 Asociación,Fase única,,8,1912-05-26,,Estudiantes de Buenos Aires,Quilmes,1,0,,,,,,,RSSSF,rsssf:arg12:98,,
+1912-asociacion-0008,1912 Asociación,Fase única,,8,1912-05-26,,San Isidro,River Plate,2,1,,,,,,,RSSSF,rsssf:arg12:99,,
+1912-asociacion-0009,1912 Asociación,Fase única,,9,1912-07-14,,Racing Club,River Plate,2,2,,,,,,,RSSSF,rsssf:arg12:102,,
+1912-asociacion-0010,1912 Asociación,Fase única,,10,1912-07-21,,Belgrano Athletic,Quilmes,2,3,,,,,,,RSSSF,rsssf:arg12:105,,
+1912-asociacion-0011,1912 Asociación,Fase única,,10,1912-07-21,,River Plate,Estudiantes de Buenos Aires,2,1,,,,,,,RSSSF,rsssf:arg12:106,,
+1912-asociacion-0012,1912 Asociación,Fase única,,10,1912-07-21,,San Isidro,Racing Club,1,2,,,,,,,RSSSF,rsssf:arg12:107,,
+1912-asociacion-0013,1912 Asociación,Fase única,,11,1912-07-28,,Belgrano Athletic,Estudiantes de Buenos Aires,1,0,,,,,,,RSSSF,rsssf:arg12:110,,
+1912-asociacion-0014,1912 Asociación,Fase única,,11,1912-07-28,,Quilmes,Racing Club,3,2,,,,,,,RSSSF,rsssf:arg12:111,,
+1912-asociacion-0015,1912 Asociación,Fase única,,11,1912-07-28,,River Plate,San Isidro,0,1,,,,,,,RSSSF,rsssf:arg12:112,,
+1912-asociacion-0016,1912 Asociación,Fase única,,12,1912-08-04,,River Plate,Racing Club,1,0,,,,,,,RSSSF,rsssf:arg12:115,,
+1912-asociacion-0017,1912 Asociación,Fase única,,12,1912-08-04,,San Isidro,Belgrano Athletic,3,1,,,,,,,RSSSF,rsssf:arg12:116,,
+1912-asociacion-0018,1912 Asociación,Fase única,,13,1912-08-18,,Belgrano Athletic,River Plate,10,1,,,,,,,RSSSF,rsssf:arg12:119,,
+1912-asociacion-0019,1912 Asociación,Fase única,,13,1912-08-18,,Racing Club,Estudiantes de Buenos Aires,6,1,,,,,,,RSSSF,rsssf:arg12:120,,
+1912-asociacion-0020,1912 Asociación,Fase única,,13,1912-08-18,,Quilmes,San Isidro,11,0,,,,,,,RSSSF,rsssf:arg12:121,,
+1912-asociacion-0021,1912 Asociación,Fase única,,14,1912-09-22,,Belgrano Athletic,Racing Club,0,6,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg12:124,,at Racing Club
+1912-asociacion-0022,1912 Asociación,Fase única,,14,1912-09-22,,Quilmes,River Plate,3,1,,,,,,,RSSSF,rsssf:arg12:125,,
+1912-asociacion-0023,1912 Asociación,Fase única,,14,1912-09-22,,San Isidro,Estudiantes de Buenos Aires,1,2,,,,,,,RSSSF,rsssf:arg12:126,,
+1912-asociacion-0024,1912 Asociación,Fase única,,15,1912-09-26,,Quilmes,Belgrano Athletic,,,,,wo,,,,RSSSF,rsssf:arg12:129,,W.O.: vitória do Quilmes (a tabela conta a vitória sem gols); Belgrano Athletic withdrew
+1912-asociacion-0025,1912 Asociación,Fase única,,16,1912-09-29,,Estudiantes de Buenos Aires,Racing Club,3,2,,,,,,,RSSSF,rsssf:arg12:132,,
+1912-asociacion-0026,1912 Asociación,Fase única,,16,1912-09-29,,San Isidro,Quilmes,1,1,,,,,,,RSSSF,rsssf:arg12:133,,
+1912-asociacion-0027,1912 Asociación,Fase única,,17,1912-10-06,,River Plate,Belgrano Athletic,,,,,wo,,,,RSSSF,rsssf:arg12:136,,W.O.: vitória do River Plate (a tabela conta a vitória sem gols); Belgrano Athletic withdrew
+1912-asociacion-0028,1912 Asociación,Fase única,,18,1912-10-13,,Quilmes,Estudiantes de Buenos Aires,2,1,,,,,,,RSSSF,rsssf:arg12:139,,
+1912-asociacion-0029,1912 Asociación,Fase única,,19,1912-11-03,,Racing Club,Quilmes,,,,,wo,,,,RSSSF,rsssf:arg12:153,,W.O.: vitória do Racing Club (a tabela conta a vitória sem gols); Quilmes withdrew
+1912-asociacion-0030,1912 Asociación,Fase única,,20,1912-11-11,,Estudiantes de Buenos Aires,San Isidro,,,,,n/p,,,,RSSSF,rsssf:arg12:157,,both captains decided not play
+1912-asociacion-0031,1912 Asociación,Fase única,,20,1912-12-13,,Estudiantes de Buenos Aires,San Isidro,,,,,n/p,,,,RSSSF,rsssf:arg12:159,,it was published as not played
 1912-federacion-0001,1912 Federación,Fase única,,1,1912-07-14,,Estudiantes,Atlanta,2,1,,,,,,,RSSSF,rsssf:arg12:204,,
 1912-federacion-0002,1912 Federación,Fase única,,1,1912-07-14,,Gimnasia de Buenos Aires,Argentino de Quilmes,0,2,,,,,,,RSSSF,rsssf:arg12:205,,
 1912-federacion-0003,1912 Federación,Fase única,,1,1912-07-14,,Independiente,Kimberley de Buenos Aires,3,0,,,,,,,RSSSF,rsssf:arg12:206,,

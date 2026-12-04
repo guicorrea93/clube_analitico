@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 12456 (12359 com placar); **gols:** 35118; **gols com autor:** 19085 (54%); **cartões:** 9481.
 - **Clubes:** 84; **artilheiros:** 123 edições com artilheiro (140 linhas, com empates).
 - **Classificação final:** 126 edições; **tabelas publicadas guardadas para conferência:** 2761 linhas.
-- **No banco:** sim; **último commit do pacote:** c887a7d4.
+- **No banco:** ainda não; **último commit do pacote:** e71b7f4e.
 - **Observação da competição:** 1ª divisão uruguaia de 1900 a 2025: uma edição por título (AUF e FUF em 1923 e 1924; Torneo del Consejo Provisorio em 1926; temporadas no calendário europeu de 2005/06 a 2015/16). Apertura, Intermedio e Clausura são fases da edição. Jogos de 1900, 1901, 1905, 1908, 1916, 1932-1974 e 1994 em diante; nos outros anos, só a tabela final e o campeão (nenhuma fonte pública tem os jogos).
 
 ## 2. Edições, fontes e regras
@@ -249,8 +249,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- RSSSF: 110 edições
-- calculada: 16 edições
+- RSSSF: 108 edições
+- calculada: 18 edições
 
 **Observações das edições:**
 
@@ -411,7 +411,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024 | Peñarol | Nacional |
 | 2025 | Nacional | Peñarol |
 
-**Rebaixados marcados na classificação:** 36 em 23 edições (só onde a tabela publicada marca a queda); quem mais caiu: Bella Vista (5), Progreso (4), River Plate de Montevideo (3), Racing de Montevideo (3), Sud América (3).
+**Rebaixados marcados na classificação:** 39 em 24 edições (só onde a tabela publicada marca a queda); quem mais caiu: Bella Vista (5), River Plate de Montevideo (4), Progreso (4), Racing de Montevideo (3), Sud América (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -424,7 +424,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1994: Bella Vista -1
 - 1996: Cerro -5
 - 2006/07: Cerrito -3
-- 2008/09: Peñarol -3
 - 2009/10: Nacional -3
 - 2014/15: Peñarol -1
 - 2014/15: Danubio +3

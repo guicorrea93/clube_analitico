@@ -16,14 +16,14 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 
 | Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|
-| 1900 | 4 | 12 (12) | 65 | 0 | 0 / 1 | Peñarol | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1901 | 5 | 20 (20) | 65 | 0 | 0 / 1 | Peñarol | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1900 | 4 | 12 (12) | 65 | 0 | 0 / 1 | Peñarol | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1901 | 5 | 20 (20) | 65 | 0 | 0 / 1 | Peñarol | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1902 | 6 | 0 (0) | 0 | 0 | 0 / 0 | Nacional | RSSSF (uruhist) |
 | 1903 | 7 | 0 (0) | 0 | 0 | 0 / 0 | Nacional | RSSSF (uruhist) |
-| 1905 | 5 | 20 (20) | 35 | 0 | 0 / 1 | Peñarol | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1905 | 5 | 20 (20) | 35 | 0 | 0 / 1 | Peñarol | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1906 | 6 | 0 (0) | 0 | 0 | 0 / 0 | Montevideo Wanderers | RSSSF (uruhist) |
 | 1907 | 6 | 0 (0) | 0 | 0 | 0 / 0 | Peñarol | RSSSF (uruhist) |
-| 1908 | 10 | 89 (89) | 257 | 0 | 0 / 1 | River Plate FC | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1908 | 10 | 89 (89) | 257 | 0 | 0 / 1 | River Plate FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1909 | 11 | 0 (0) | 0 | 0 | 0 / 0 | Montevideo Wanderers | RSSSF (uruhist) |
 | 1910 | 9 | 0 (0) | 0 | 0 | 0 / 0 | River Plate FC | RSSSF (uruhist) |
 | 1911 | 8 | 0 (0) | 0 | 0 | 0 / 0 | Peñarol | RSSSF (uruhist) |
@@ -31,7 +31,7 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 | 1913 | 8 | 0 (0) | 0 | 0 | 0 / 0 | River Plate FC | RSSSF (uruhist) |
 | 1914 | 8 | 0 (0) | 0 | 0 | 0 / 0 | River Plate FC | RSSSF (uruhist) |
 | 1915 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Nacional | RSSSF (uruhist) |
-| 1916 | 9 | 72 (72) | 154 | 0 | 0 / 1 | Nacional | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1916 | 9 | 72 (72) | 154 | 0 | 0 / 1 | Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1917 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Nacional | RSSSF (uruhist) |
 | 1918 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Peñarol | RSSSF (uruhist) |
 | 1919 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Nacional | RSSSF (uruhist) |
@@ -47,9 +47,9 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 | 1928 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Peñarol | RSSSF (uruhist) |
 | 1929 | 14 | 0 (0) | 0 | 0 | 0 / 0 | Peñarol | RSSSF (uruhist) |
 | 1931 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Montevideo Wanderers | RSSSF (uruhist) |
-| 1932 | 10 | 135 (135) | 396 | 0 | 0 / 1 | Peñarol | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1933 | 10 | 138 (138) | 404 | 0 | 0 / 1 | Nacional | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1934 | 10 | 135 (135) | 375 | 0 | 0 / 1 | Nacional | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1932 | 10 | 135 (135) | 396 | 0 | 0 / 1 | Peñarol | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1933 | 10 | 138 (138) | 404 | 0 | 0 / 1 | Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1934 | 10 | 135 (135) | 375 | 0 | 0 / 1 | Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1935 | 10 | 90 (90) | 274 | 0 | 1 / 0 | Peñarol | RSSSF (uru35) |
 | 1936 | 10 | 90 (90) | 287 | 0 | 1 / 0 | Peñarol | RSSSF (uru36) |
 | 1937 | 10 | 91 (91) | 333 | 0 | 1 / 0 | Peñarol | RSSSF (uru37) |
@@ -75,14 +75,14 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 | 1957 | 10 | 90 (90) | 293 | 0 | 1 / 0 | Nacional | RSSSF (uru57) |
 | 1958 | 10 | 90 (90) | 271 | 0 | 1 / 0 | Peñarol | RSSSF (uru58) |
 | 1959 | 10 | 91 (91) | 287 | 0 | 1 / 0 | Peñarol | RSSSF (uru59) |
-| 1960 | 10 | 91 (91) | 273 | 0 | 0 / 1 | Peñarol | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1961 | 10 | 92 (92) | 309 | 0 | 0 / 1 | Peñarol | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1962 | 10 | 90 (90) | 290 | 0 | 0 / 1 | Peñarol | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1960 | 10 | 91 (91) | 273 | 0 | 0 / 1 | Peñarol | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1961 | 10 | 92 (92) | 309 | 0 | 0 / 1 | Peñarol | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1962 | 10 | 90 (90) | 290 | 0 | 0 / 1 | Peñarol | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1963 | 10 | 90 (90) | 268 | 0 | 1 / 0 | Nacional | RSSSF (uruhist) |
 | 1964 | 10 | 90 (90) | 254 | 0 | 1 / 0 | Peñarol | RSSSF (uruhist) |
-| 1965 | 10 | 90 (90) | 256 | 0 | 0 / 1 | Peñarol | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1965 | 10 | 90 (90) | 256 | 0 | 0 / 1 | Peñarol | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1966 | 10 | 90 (90) | 220 | 0 | 1 / 0 | Nacional | RSSSF (uruhist) |
-| 1967 | 10 | 90 (90) | 204 | 0 | 0 / 1 | Peñarol | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1967 | 10 | 90 (90) | 204 | 0 | 0 / 1 | Peñarol | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1968 | 10 | 90 (90) | 185 | 0 | 1 / 0 | Peñarol | RSSSF (uruhist) |
 | 1969 | 11 | 125 (125) | 297 | 0 | 2 / 0 | Nacional | RSSSF (uruhist) |
 | 1970 | 11 | 135 (135) | 307 | 0 | 2 / 0 | Nacional | RSSSF (uruhist) |
@@ -112,19 +112,19 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 | 1994 | 13 | 159 (159) | 384 | 0 | 3 / 3 | Peñarol | RSSSF (uru94) |
 | 1995 | 13 | 161 (161) | 412 | 35 | 3 / 1 | Peñarol | RSSSF (uruhist) |
 | 1996 | 12 | 134 (134) | 310 | 0 | 3 / 2 | Peñarol | RSSSF (uruhist) |
-| 1997 | 13 | 137 (137) | 371 | 0 | 1 / 3 | Peñarol | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1997 | 13 | 137 (137) | 371 | 0 | 1 / 3 | Peñarol | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1998 | 12 | 132 (132) | 331 | 0 | 1 / 2 | Nacional | RSSSF (uru98) |
 | 1999 | 15 | 214 (214) | 617 | 601 | 3 / 0 | Peñarol | RSSSF (uru99) |
 | 2000 | 18 | 293 (292) | 926 | 907 | 1 / 2 | Nacional | RSSSF (uru00) |
 | 2001 | 18 | 245 (245) | 717 | 678 | 6 / 0 | Nacional | RSSSF (uru01) |
 | 2002 | 18 | 246 (246) | 788 | 768 | 6 / 1 | Nacional | RSSSF (uru02) |
-| 2003 | 18 | 307 (307) | 868 | 867 | 4 / 0 | Peñarol | RSSSF (uru03) |
+| 2003 | 18 | 307 (307) | 868 | 867 | 4 / 0 | Peñarol | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2004 | 18 | 252 (251) | 657 | 650 | 4 / 1 | Danubio | RSSSF (uru04) |
 | 2005 | 18 | 155 (155) | 445 | 426 | 1 / 0 | Nacional | RSSSF (uru05) |
-| 2005/06 | 20 | 293 (293) | 801 | 790 | 3 / 0 | Nacional | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 2005/06 | 20 | 293 (293) | 801 | 790 | 3 / 0 | Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2006/07 | 16 | 245 (245) | 691 | 689 | 3 / 0 | Danubio | RSSSF (uru07) |
 | 2007/08 | 16 | 244 (243) | 726 | 718 | 3 / 0 | Defensor Sporting | RSSSF (uru08) |
-| 2008/09 | 16 | 233 (233) | 639 | 637 | 3 / 0 | Nacional | RSSSF (uru09) |
+| 2008/09 | 16 | 233 (233) | 639 | 637 | 3 / 0 | Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2009/10 | 16 | 243 (243) | 711 | 705 | 3 / 0 | Peñarol | RSSSF (uru2010) |
 | 2010/11 | 16 | 241 (241) | 668 | 663 | 3 / 0 | Nacional | RSSSF (uru2011) |
 | 2011/12 | 16 | 243 (242) | 665 | 665 | 3 / 0 | Nacional | RSSSF (uru2012) |
@@ -134,7 +134,7 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 | 2015/16 | 16 | 241 (241) | 637 | 633 | 3 / 0 | Peñarol | RSSSF (uru2016) |
 | 2016 | 16 | 120 (120) | 289 | 286 | 1 / 0 | Nacional | RSSSF (uru2016a) |
 | 2017 | 16 | 304 (304) | 797 | 791 | 5 / 0 | Peñarol | RSSSF (uru2017) |
-| 2018 | 16 | 292 (292) | 705 | 697 | 6 / 0 | Peñarol | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 2018 | 16 | 292 (292) | 705 | 697 | 6 / 0 | Peñarol | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2019 | 16 | 299 (299) | 802 | 795 | 5 / 0 | Nacional | RSSSF (uru2019) |
 | 2020 | 16 | 302 (301) | 774 | 763 | 5 / 0 | Nacional | RSSSF (uru2020) |
 | 2021 | 16 | 241 (241) | 608 | 605 | 3 / 0 | Peñarol | RSSSF (uru2021) |
@@ -721,7 +721,6 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 
 - ogol: 202 jogos casados (edição 3300 do ogol, 216 jogos)
 - ESPN: 230 jogos casados
-- 3º pela lista oficial: Cerro (a tabela o punha em 7º)
 - data diferente no ogol — Juventud de Las Piedras x Nacional: RSSSF 2008-08-23, ogol 2008-08-31; fica a da RSSSF
 - data diferente no ogol — Tacuarembó x Bella Vista: RSSSF 2008-08-24, ogol 2008-08-31; fica a da RSSSF
 - data diferente no ogol — Montevideo Wanderers x Peñarol: RSSSF 2008-08-24, ogol 2008-08-31; fica a da RSSSF

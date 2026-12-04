@@ -23,6 +23,7 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-sulamerica"))
 sys.path.insert(0, str(AQUI))
 import autores  # noqa: E402
+import ordem_final  # noqa: E402
 import outras_fontes  # noqa: E402
 from clubes_uru import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
@@ -185,6 +186,10 @@ def artilheiros_rsssf() -> dict[str, list[tuple[str, str, int]]]:
     return saida
 
 
+# UY-006: 2003 (a RSSSF não tem a tabela anual) e 2008/09 (a "Aggregate Table" de 29 J não é lida): calculadas pela D-02
+CALCULADA = {"2003", "2008/09"}
+
+
 def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | None, clubes: list[str]) -> list[dict]:
     """Classificação final: a tabela publicada que traz todos os clubes e fecha com os jogos (ordem oficial, pontos com
     punições); sem ela, calculada (fase alcançada, pontos, saldo, gols pró). O campeão da lista oficial fica em 1º."""
@@ -199,6 +204,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         pub = max(cands, key=lambda tb: sum(r["j"] for r in tb["linhas"]), default=pub)
     if e.sem_jogos:   # sem jogos: a tabela final da RSSSF (uruhist.html) é a classificação
         pub = next((tb for tb in p["tabelas"] if tb.get("sem_conferencia")), None)
+    if e.temporada in CALCULADA:   # UY-006 (04/12/2026): sem tabela anual lida, a D-02 com todos os jogos
+        pub = None
     linhas = []
     if pub:
         for k, r in enumerate(pub["linhas"], 1):
@@ -208,11 +215,14 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                            "obs": r.get("obs", ""), "fonte": f"RSSSF ({pub['fonte']})"})
         # a ordem publicada vale; empates sem número herdam a posição de cima
     else:
+        notas = ordem_final.notas_rebaixamento(p)   # "Relegated" das tabelas da página
         for c in clubes:
             x = calc.get(c, [0] * 6)
             linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": x[1] * pv + x[2],
-                           "ajuste": 0, "obs": "", "fonte": "calculada (fase alcançada, pontos, saldo, gols pró)"})
-        linhas.sort(key=lambda r: (-nivel[r["clube"]], -r["pts"], -(r["gp"] - r["gc"]), -r["gp"], r["clube"]))
+                           "ajuste": 0, "obs": notas.get(c, ""),
+                           "fonte": "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
+        fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
+        linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"]))
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):
         c = next(r for r in linhas if r["clube"] == campeao)
         linhas.remove(c)

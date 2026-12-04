@@ -156,7 +156,13 @@ _TRECHOS: dict[str, list[tuple[str, int, int | None]]] = {
     "2019 Apertura": [("bol2019", 24, 616)], "2019 Clausura": [("bol2019", 616, None)],
     "2022 Apertura": [("bol2022", 24, 487)], "2022 Clausura": [("bol2022", 487, None)],
 }
-_FASES_ANO: dict[str, list[tuple[str, str]]] = {}
+_FASES_ANO: dict[str, list[tuple[str, str]]] = {
+    # BOL1-001 (04/12/2026): as finais do Apertura não são as do título (o título sai do "Championship Playoff", só
+    # tabela); a promoção contra o vice da 2ª divisão (Ciclón x Always Ready) não é do campeonato
+    "1994": [(r"^Apertura Semifinals", "Semifinal do Apertura"), (r"^Apertura Final", "Final do Apertura"),
+             (r"^Playoff$", "Final do Apertura - jogo extra"), (r"^Second Stage", "Segunda fase"),
+             (r"runners-up in the Torneo Sim", "Desempate do rebaixamento (contra a 2ª divisão)")],
+}
 _INCOMPLETA = {
     1951: "só o desempate do título (Wikipédia em espanhol); o resto, só a tabela final da RSSSF",
     1960: "só a fase de grupos (Wikipédia em espanhol)",

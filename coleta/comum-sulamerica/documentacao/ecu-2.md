@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 
 - **Edições:** 75, de 1967 Costa a 2025; 44 sem jogos.
 - **Jogos:** 5211 (5207 com placar); **gols:** 13131; **gols com autor:** 0 (0%); **cartões:** 0.
-- **Clubes:** 83; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Clubes:** 84; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 39 edições; **tabelas publicadas guardadas para conferência:** 533 linhas.
-- **No banco:** sim; **último commit do pacote:** f9424b13.
+- **No banco:** sim; **último commit do pacote:** e71b7f4e.
 - **Observação da competição:** 2ª divisão equatoriana de 1967 a 2025, com o torneio de cada época: Segunda División (1967-1970, 1973 e 1983-1988) e Serie B (1971-1972, 1974-1982 e 1989 em diante). Uma edição por título da lista da RSSSF: as etapas com campeão próprio (1972, 1974, 1976-1982, 1989-1992, 2005, 2006) são edições à parte. Jogos de 1971, 1972, 1982 (parcial), 2000, 2002-2010 e 2012-2025; os outros anos com o campeão e o vice (e a tabela, quando há).
 
 ## 2. Edições, fontes e regras
@@ -232,7 +232,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Aucas: 4
 - LDU de Quito: 3
 - Deportivo Quevedo: 3
-- Delfín: 3
 - Universidad Católica de Quito: 3
 - Olmedo: 3
 - Deportivo Quito: 2
@@ -241,6 +240,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Manta Sport: 2
 - El Nacional: 2
 - Juventus de Esmeraldas: 2
+- Delfín: 2
 - Espoli: 2
 - Everest: 1
 - Inecel: 1
@@ -253,6 +253,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Emelec: 1
 - Filanbanco: 1
 - Esmeraldas Petrolero: 1
+- 9 de Octubre de Manta: 1
 - Juvenil de Esmeraldas: 1
 - Green Cross: 1
 - Santos de El Guabo: 1
@@ -303,7 +304,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1985 | Macará | Juventus de Esmeraldas |
 | 1986 | Aucas | Juvenil de Esmeraldas |
 | 1987 | Juventus de Esmeraldas | Calvi |
-| 1988 | Delfín | LDU de Cuenca |
+| 1988 | 9 de Octubre de Manta | LDU de Cuenca |
 | 1989 1ª etapa | Delfín | — |
 | 1989 2ª etapa | Juventus de Esmeraldas | — |
 | 1990 1ª etapa | Universidad Católica de Quito | — |

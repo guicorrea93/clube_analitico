@@ -140,6 +140,9 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     # campeão pela lista da RSSSF (colchamp.html)
     camp_txt = e.campeao_rsssf or cps.get(e.temporada, "")
     campeao = clube(camp_txt, e.ano_inicio) if camp_txt else None
+    if e.temporada in CAMPEAO_DECIDIDO:   # decisão do Guilherme (D-29 f): o campeão da lista é outro clube
+        campeao, nota = CAMPEAO_DECIDIDO[e.temporada]
+        log.append(nota)
     if not campeao and camp_txt:
         log.append(f"campeão da lista da RSSSF não reconhecido: {camp_txt}")
     final = classificacao(e, p, calc, nivel, campeao, clubes)
@@ -211,6 +214,10 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
 
 
 VICES: dict[str, str] = {}
+# D-29 f (04/12/2026; ECU2-003): a RSSSF dá "Delfín Sporting Club (Nueve de Octubre)" em 1988; o Delfín nasceu em 1989 da
+# franquia do 9 de Octubre de Manta, que é outro clube (cessão de vaga): o título de 1988 é do 9 de Octubre de Manta
+CAMPEAO_DECIDIDO = {"1988": ("9 de Octubre de Manta", "campeão 9 de Octubre de Manta (D-29 f): a lista da RSSSF dá o Delfín, "
+                                                      "que nasceu em 1989 da franquia do 9 de Octubre de Manta")}
 REBAIXADOS: dict[str, set[str]] = {}
 
 

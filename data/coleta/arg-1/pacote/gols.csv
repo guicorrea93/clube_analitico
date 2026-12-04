@@ -9,10 +9,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1891-0021,Saint Andrew's,Moffatt,,,normal,RSSSF
 1891-0021,Saint Andrew's,Moffatt,,,normal,RSSSF
 1891-0021,Caledonians,Wilson,,,normal,RSSSF
-1896-0022,Belgrano Athletic,D. Gibson,,,contra,RSSSF
-1896-0022,Belgrano Athletic,H. Rugeroni,,,normal,RSSSF
-1896-0022,Lomas Athletic,N.N. (scrum,,,normal,RSSSF
-1896-0022,Lomas Athletic,C. Comber,,,normal,RSSSF
 1897-0045,Lomas Athletic,Stirling,,,normal,RSSSF
 1898-0044,Lomas Athletic,J. Anderson,,,normal,RSSSF
 1898-0044,Lomas Athletic,J. Anderson,,,normal,RSSSF
@@ -52,9 +48,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1911-0073,Alumni,A.Brown,28,,normal,RSSSF
 1911-0073,Alumni,V.Weiss,55,,normal,RSSSF
 1911-0073,Porteño,M.Genoud,84,,normal,RSSSF
-1912-asociacion-0061,Quilmes,Gabitas,78,,normal,RSSSF
-1912-asociacion-0061,Quilmes,Weiss,83,,normal,RSSSF
-1912-asociacion-0061,Estudiantes de Buenos Aires,Susán,27,,normal,RSSSF
+1912-asociacion-0028,Quilmes,Gabitas,78,,normal,RSSSF
+1912-asociacion-0028,Quilmes,Weiss,83,,normal,RSSSF
+1912-asociacion-0028,Estudiantes de Buenos Aires,Susán,27,,normal,RSSSF
 1914-asociacion-0005,River Plate,Martín,,,normal,RSSSF
 1914-asociacion-0005,River Plate,Lanata,,,normal,RSSSF
 1914-asociacion-0005,River Plate,Isola,,,normal,RSSSF

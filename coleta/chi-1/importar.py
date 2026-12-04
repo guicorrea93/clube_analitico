@@ -112,6 +112,8 @@ def _pontos_ultima_fase(p: dict, nivel: dict, pv: int) -> dict[str, tuple[int, i
     return {c: (0, -x[0], -x[1], -x[2]) for c, x in n.items()}   # quem não jogou a fase vem depois: (1, ...)
 
 
+# 1969 e 1970: os 5 primeiros de cada grupo da 1ª fase levam 5 a 1 ponto de bônus para o Nacional (CH-005)
+BONUS_NA_TABELA = {"1969", "1970"}
 VICES: dict[str, str] = {}
 TERCEIROS: dict[str, str] = {}
 
@@ -248,6 +250,14 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                            "ajuste": 0, "obs": "", "fonte": "calculada (fora da tabela publicada usada)"})
     else:
         aj = ordem_final.ajustes_publicados(p, clubes, pv) if not e.sem_jogos else {}
+        if e.temporada in BONUS_NA_TABELA:   # CH-005 (04/12/2026): "(5 bonus points)" dos 5 primeiros de cada grupo
+            bonus: dict[str, int] = {}
+            for tb in p["tabelas"]:
+                for r in tb["linhas"]:
+                    if r["clube"] and (mb := re.search(r"\((\d) bonus points?\)", r.get("obs", "") or "")):
+                        bonus[r["clube"]] = int(mb.group(1))   # a mesma tabela aparece duas vezes na página: vale uma
+            for c, b in bonus.items():
+                aj[c] = aj.get(c, 0) + b
         notas = ordem_final.notas_rebaixamento(p)   # "Relegated" das tabelas da página
         for c in clubes:
             x = calc.get(c, [0] * 6)
