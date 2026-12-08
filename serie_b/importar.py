@@ -125,6 +125,12 @@ CORRECOES = {
     (1994, "Desportiva-ES", "CRB"): (1, 0, "", "Placar 1-0 (ogol e tabela final da Wikipédia pt). Achado SB-008."),
     (2006, "Ituano", "Vila Nova-GO"): (1, 1, "", "Placar 1-1 (tabela da RSSSF, ogol e Wikipédia pt). Achado SB-009."),
     (2008, "Fortaleza", "Criciúma"): (2, 1, "", "Placar 2-1 (tabela da Wikipédia pt, tabela da RSSSF e ogol). Achado SB-010."),
+    # 5º campo (opcional): a data em que o jogo foi de fato disputado
+    (1981, "Flamengo-PI", "Remo"): (2, 2, "", "Adiado da 6ª rodada (27/01); jogado em 03/02/1981 (ogol, Wikipédia pt e Bola na Área). "
+                                    "Achado QA-007.", "1981-02-03"),
+    (1982, "América-MG", "Uberaba"): (0, 1, "awd", "Vitória dada ao Uberaba (Bola na Área e ogol: 0-1). Achado QA-011."),
+    (1982, "Criciúma", "Athletico-PR"): (0, 1, "awd", "Em campo 4-0; vitória dada ao Atlético-PR, o Criciúma escalou jogador irregular "
+                                         "(Bola na Área e ogol: 0-1). Achado QA-011."),
 }
 # pontos na tabela da RSSSF que não são punição (erro de soma da página): (ano, clube); achados SB-005 e SB-015
 AJUSTE_FALSO = {(2008, "Juventude"), (2009, "Juventude"),
@@ -142,6 +148,8 @@ def corrigir(ano: int, partidas: list[Partida], log: list[str]) -> list[Partida]
         if c:
             antes = f"{p.gm}-{p.gv}"
             p.gm, p.gv, p.especial, p.obs = c[0], c[1], c[2], c[3]
+            if len(c) > 4:
+                p.data = c[4]
             if p.gols and len(p.gols) != p.gm + p.gv:
                 p.gols = []
             log.append(f"{ano}: placar corrigido {p.mandante} {antes} -> {p.gm}-{p.gv} {p.visitante}")

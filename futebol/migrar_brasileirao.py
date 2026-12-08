@@ -29,7 +29,7 @@ ORIGEM = RAIZ / "db" / "brasileirao.db"
 DESTINO = RAIZ / "db" / "futebol.db"
 ESQUEMA = Path(__file__).resolve().parent / "esquema.sql"
 sys.path.insert(0, str(RAIZ))
-from gerar_dashboard_v2 import nome as exibir  # noqa: E402
+from gerar_dashboard_v2 import nome_antigo as exibir  # noqa: E402
 
 UFS = set("AC AL AM AP BA CE DF ES GO MA MG MS MT PA PB PE PI PR RJ RN RO RR RS SC SE SP TO".split())
 # estado de clubes antigos da Série A que o banco antigo não tinha (os da Série B vêm de serie_b/clubes.py)
@@ -107,7 +107,7 @@ def migrar() -> None:
         cid_novo = b.execute("INSERT INTO clube (nome, pais_id, regiao) VALUES (?, 1, ?)", (disp, next(iter(sorted(ufs)), None))).lastrowid
         for cid, nm, _ in linhas:
             novo_id[cid] = cid_novo
-            b.execute("INSERT OR IGNORE INTO clube_nome VALUES (?,?,?,?,?,?)", (cid_novo, nm, chave(nm), "brasileirao.db", None, None))
+            b.execute("INSERT OR IGNORE INTO clube_nome (clube_id, nome, nome_chave, fonte, ano_inicio, ano_fim) VALUES (?,?,?,?,?,?)", (cid_novo, nm, chave(nm), "brasileirao.db", None, None))
     # estado que faltava: identificação da Série B, depois a lista manual
     sys.path.insert(0, str(RAIZ / "serie_b"))
     import clubes as clubes_b, importar as importar_b
@@ -132,10 +132,10 @@ def migrar() -> None:
         for n in ns:
             guardar(n, "espn/ogol/wikipedia", nomes_b.casar(n, ano), ano)
     for (cid, nome_fonte, fonte), (a1, a2) in vistos.items():
-        b.execute("INSERT OR IGNORE INTO clube_nome VALUES (?,?,?,?,?,?)", (cid, nome_fonte, chave(nome_fonte), fonte, a1, a2))
+        b.execute("INSERT OR IGNORE INTO clube_nome (clube_id, nome, nome_chave, fonte, ano_inicio, ano_fim) VALUES (?,?,?,?,?,?)", (cid, nome_fonte, chave(nome_fonte), fonte, a1, a2))
     for nome_alias, cid in a.execute("SELECT alias, clube_id FROM dim_clube_alias"):
         if cid in novo_id:
-            b.execute("INSERT OR IGNORE INTO clube_nome VALUES (?,?,?,?,?,?)", (novo_id[cid], nome_alias, chave(nome_alias), "classificacao_codex", None, None))
+            b.execute("INSERT OR IGNORE INTO clube_nome (clube_id, nome, nome_chave, fonte, ano_inicio, ano_fim) VALUES (?,?,?,?,?,?)", (novo_id[cid], nome_alias, chave(nome_alias), "classificacao_codex", None, None))
 
     # ---- Série A antiga e moderna
     edicao_de: dict[int, int] = {}       # edicao_nacional_id -> edicao_id
@@ -446,7 +446,7 @@ def separar(b: sqlite3.Connection) -> None:
         # nome que cobre os dois períodos (ex.: rsssf "Novorizontino" 1989-2024): parte do antigo até `ate`, o resto fica (CL-030)
         for nm, k, fonte, a1, a2 in b.execute("SELECT nome, nome_chave, fonte, ano_inicio, ano_fim FROM clube_nome WHERE clube_id = ? AND ano_inicio <= ? AND ano_fim > ?",
                                               (cid, ate, ate)).fetchall():
-            b.execute("INSERT OR IGNORE INTO clube_nome VALUES (?,?,?,?,?,?)", (novo, nm, k, fonte, a1, ate))
+            b.execute("INSERT OR IGNORE INTO clube_nome (clube_id, nome, nome_chave, fonte, ano_inicio, ano_fim) VALUES (?,?,?,?,?,?)", (novo, nm, k, fonte, a1, ate))
             depois = b.execute("SELECT min(e.ano_inicio) FROM classificacao_final f JOIN edicao e USING (edicao_id) WHERE f.clube_id = ? AND e.ano_inicio > ?",
                                (cid, ate)).fetchone()[0]
             b.execute("UPDATE clube_nome SET ano_inicio = ? WHERE clube_id = ? AND nome_chave = ? AND fonte = ?", (depois or ate + 1, cid, k, fonte))

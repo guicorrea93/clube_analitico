@@ -9,8 +9,8 @@ em diante, punições de pontos e matriz de resultados).
 | 1971 | RSSSF Brasil + ogol | 23 | 76 | 179 | 28 | 6 | Villa Nova-MG | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
 | 1972 | RSSSF Brasil + ogol | 23 | 135 | 299 | 0 | 0 | Sampaio Corrêa | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
 | 1980 | RSSSF Brasil + ogol | 64 | 278 | 677 | 56 | 261 | Londrina | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
-| 1981 | RSSSF Brasil + ogol | 48 | 199 | 485 | 0 | 168 | Guarani | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
-| 1982 | RSSSF Brasil + ogol + Wikipédia | 48 | 134 | 355 | 0 | 90 | Campo Grande-RJ | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
+| 1981 | RSSSF Brasil + ogol | 48 | 199 | 489 | 0 | 168 | Guarani | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
+| 1982 | RSSSF Brasil + ogol + Wikipédia | 48 | 134 | 357 | 0 | 90 | Campo Grande-RJ | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
 | 1983 | RSSSF Brasil + ogol + Wikipédia | 48 | 133 | 351 | 0 | 90 | Juventus-SP | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
 | 1984 | RSSSF Brasil + ogol | 32 | 62 | 142 | 10 | 0 | Uberlândia | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
 | 1985 | RSSSF Brasil + ogol | 24 | 48 | 109 | 22 | 0 | Tuna Luso | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
@@ -68,11 +68,14 @@ em diante, punições de pontos e matriz de resultados).
 - 1980: jogo só no ogol, sem fase conhecida (fora): Vila Nova-GO 0-1 Brasília EC (1980-03-16, D)
 - 1980: jogo só no ogol, sem fase conhecida (fora): Uberaba 0-0 Vila Nova-GO (1980-03-23, D)
 - 1981: jogo só no ogol, incluído em Primeira fase / Grupo E: América-RJ 1-1 Comercial-SP (1981-02-02)
+- 1981: placar corrigido Flamengo-PI None-None -> 2-2 Remo
 - 1981: jogo repetido retirado: Final Guarani 1-1 Anapolina (1981-03-21)
 - 1982: placar diferente no ogol — América-MG x Uberaba: aqui None-None, ogol 0-1
 - 1982: placar diferente no ogol — Criciúma x Athletico-PR: aqui None-None, ogol 0-1
 - 1982: placar diferente no ogol — Palmeiras x Operário-MT: aqui 1-0, ogol 2-0
 - 1982: data do ogol diferente em 1 jogos (fica a do ogol, jogo a jogo)
+- 1982: placar corrigido América-MG None-None -> 0-1 Uberaba
+- 1982: placar corrigido Criciúma None-None -> 0-1 Athletico-PR
 - 1983: placar diferente no ogol — Londrina x Ferroviário-CE: aqui 3-1, ogol 1-3
 - 1983: placar diferente no ogol — Joinville x Moto Club: aqui 4-2, ogol 2-4
 - 1983: placar diferente no ogol — Central x Paysandu: aqui 2-1, ogol 1-2

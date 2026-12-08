@@ -98,7 +98,10 @@ também não. A uru-2 tem escudo em 25 dos 69 clubes (o ogol só cobre a 1ª div
   volta ao Al-Merreikh.
 - **irn-1, Paykan:** o de Qazvin (2008-2012) e o de Qods (desde 2013) ficaram um clube só com o de Teerã; a regra do
   plano pediria clubes separados. Espera o Guilherme.
-- **Jogos sem placar (painel):** o painel deixa de fora todo jogo sem placar (W.O. sem gols, vitórias "bt" do sur-1 e
-  do alg-1, jogos não disputados) e não mostra a observação da partida. As tabelas ficam certas (vêm do pacote), mas
-  esses jogos não aparecem na lista. Pendência do agente 1, se o Guilherme quiser.
+- ~~Jogos sem placar (painel)~~: no ar desde 69a58b91 (aba Jogos, com a observação como dica; D-36).
+- **van-1 (agente Oceania, 08/12):** o `clubes.csv` tem clubes sem nenhum dado (Capro, Seveners United, Shepherds
+  United, Wayalo, X United não jogam nenhum jogo do pacote); a carga agora apaga os que ficam sem jogo, tabela, gol ou
+  título (RC4-020). Conferir se faltam jogos deles ou se saem do cadastro.
+- **A2-009 (agente 2, 08/12):** os acessos falsos da A2 seguem no ar porque o `bra-sp-1` põe XV de Jaú (1951),
+  Catanduvense (1980), Francana (2002) e Atlético Sorocaba (2003) na classificação (RC4-014).
 - ~~País AUT sem nome~~: corrigido ao carregar o aut-1 (Áustria, UEFA).

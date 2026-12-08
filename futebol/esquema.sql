@@ -34,6 +34,7 @@ CREATE TABLE clube_nome (
     fonte          TEXT NOT NULL,             -- "rsssf", "espn", "ogol", "wikipedia", "cbf", "historico"...
     ano_inicio     INTEGER,
     ano_fim        INTEGER,
+    pacote         TEXT,                      -- pacote de coleta que gravou o nome (a recarga apaga os dele; RC4-020)
     PRIMARY KEY (nome_chave, fonte, clube_id)
 );
 

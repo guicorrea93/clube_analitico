@@ -63,6 +63,7 @@ import base64
 import io
 import json
 import os
+import re
 import sqlite3
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -138,9 +139,30 @@ PAINEL = ROOT / "painel"   # index.html + dados/<competição>.js + escudos/ (ab
 ATALHO = ROOT / "dashboard_v2.html"   # só leva para painel/index.html
 ESCUDOS = ROOT / "data" / "escudos"   # baixados por baixar_escudos.py (Wikipédia)
 
-# nome do banco -> nome para exibir. Vazio: o banco já tem os nomes com acento, e uma entrada aqui vale para o clube
-# desse nome de qualquer país ("Nautico" -> "Náutico" juntava o Nautico do Suriname ao de Recife)
-NOMES_EXIBICAO: dict[str, str] = {}
+# nomes do banco antigo (db/brasileirao.db: sem acento, com sufixo de estado) -> nome do banco novo. Só para quem lê o
+# banco antigo (futebol/migrar_brasileirao.py e serie_b/clubes.py, por nome_antigo()). No painel não vale: uma entrada
+# aqui pegaria o clube desse nome de qualquer país ("Nautico" do Suriname virava o Náutico de Recife)
+NOMES_ANTIGOS = {
+    "America-MG": "América-MG",
+    "America-RN": "América-RN",
+    "Atletico-GO": "Atlético-GO",
+    "Avai": "Avaí",
+    "Criciuma": "Criciúma",
+    "Cuiaba": "Cuiabá",
+    "Gremio Prudente": "Grêmio Prudente",
+    "Parana": "Paraná",
+    "Santo Andre": "Santo André",
+    "America-RJ": "América-RJ",
+    "Atletico-MG": "Atlético-MG",
+    "Botafogo-RJ": "Botafogo",
+    "Ceara": "Ceará",
+    "Goias": "Goiás",
+    "Gremio": "Grêmio",
+    "Nautico": "Náutico",
+    "Sao Caetano": "São Caetano",
+    "Sao Paulo": "São Paulo",
+    "Vitoria": "Vitória",
+}
 # cores do clube (principal, segunda), escritas à mão; os outros clubes têm a cor tirada do escudo (cores_auto)
 CORES = {
     "América-RJ": ("#c8102e", "#f5f5f5"), "Brasil de Pelotas": ("#d50000", "#111111"), "Ceará": ("#111111", "#f5f5f5"),
@@ -170,6 +192,10 @@ NOTAS = {   # competição -> edição -> nota
         "2005": "11 jogos foram anulados e disputados de novo (escândalo da Máfia do Apito); o banco tem os jogos refeitos.",
         "2016": "Chapecoense x Atlético-MG, da última rodada, não foi disputado, por causa do acidente aéreo da Chapecoense.",
         "1987": "A CBF reconhece o Sport. O Flamengo venceu a Copa União (Módulo Verde) e não disputou o quadrangular final com Sport e Guarani.",
+    },
+    "bra-serie-b": {   # D-13: fontes empatadas; vale o banco até a consulta ao jornal da época
+        "1971": "Grupo A: a RSSSF e o ogol dão 12 jogos; a Wikipédia e o Bola n@ Área dão 10 (dois não disputados) e outros 2 placares. "
+                "Fica a versão da RSSSF até a consulta aos jornais da época; o 1º do grupo não muda.",
     },
 }
 
@@ -231,7 +257,8 @@ def abrir(slug: str) -> sqlite3.Connection:
           WHERE d.moderna AND y.nome NOT LIKE 'Desempate%';
         CREATE TABLE fato_classificacao_final_nacional AS
           SELECT c.edicao_id AS edicao_nacional_id, c.clube_id, c.posicao,
-                 c.jogos, c.vitorias, c.empates, c.derrotas, c.gols_pro, c.gols_contra, c.ajuste_pontos, c.situacao, c.pontos
+                 c.jogos, c.vitorias, c.empates, c.derrotas, c.gols_pro, c.gols_contra, c.ajuste_pontos, c.situacao, c.pontos,
+                 c.observacao
           FROM f.classificacao_final c JOIN dim_edicao_nacional d ON d.edicao_nacional_id = c.edicao_id;
         CREATE TABLE fato_classificacao_rodada AS
           SELECT d.temporada_id, r.rodada, r.clube_id, r.posicao, r.pontos, r.zona
@@ -260,7 +287,13 @@ def rotulo_ed(con: sqlite3.Connection, comp: str) -> str:
 
 
 def nome(n: str) -> str:
-    return NOMES_EXIBICAO.get(n, n)
+    """Nome do clube no painel: o do banco (que já tem os acentos)."""
+    return n
+
+
+def nome_antigo(n: str) -> str:
+    """Nome do banco antigo (brasileirao.db) -> nome do banco novo: "Goias" -> "Goiás"."""
+    return NOMES_ANTIGOS.get(n, n)
 
 
 def cores_do_escudo(f: Path) -> tuple[str, str] | None:
@@ -334,6 +367,9 @@ def escudos(clubes: set[str]) -> dict[str, str]:
     return saida
 
 
+NAO_CONTA = re.compile(r"clube da Serie B no torneio misto|não conta como participação", re.I)   # observação da linha da tabela (D-21)
+
+
 def participacoes(con: sqlite3.Connection) -> tuple[list[dict], dict[str, list[list[int]]]]:
     """Edições em ordem (ano, competição, nº de clubes, se foi de pontos corridos) e, por clube, [índice da edição, posição final]."""
     eds = con.execute("SELECT edicao_nacional_id, temporada_id, competicao_nome, moderna, temporada, pontos_vitoria, pontos_empate, pontos_derrota "
@@ -343,10 +379,13 @@ def participacoes(con: sqlite3.Connection) -> tuple[list[dict], dict[str, list[l
              | ({"pe": pe} if pe != 1 else {}) | ({"pd": pd} if pd else {})
              for _, ano, comp, pc, t, pv, pe, pd in eds]
     part: dict[str, list[list[int]]] = {}
-    for eid, clube, pos in con.execute(
-        "SELECT f.edicao_nacional_id, cl.nome, f.posicao FROM fato_classificacao_final_nacional f JOIN dim_clube cl USING (clube_id)"
+    for eid, clube, pos, obs in con.execute(
+        "SELECT f.edicao_nacional_id, cl.nome, f.posicao, f.observacao FROM fato_classificacao_final_nacional f JOIN dim_clube cl USING (clube_id)"
     ):
         lista[idx[eid]]["n"] += 1
+        if NAO_CONTA.match(obs or ""):   # joga a edição sem contar participação nem estreia (D-21: Serie B na Itália 1945/46)
+            lista[idx[eid]].setdefault("nc", []).append([nome(clube), pos])
+            continue
         part.setdefault(nome(clube), []).append([idx[eid], pos])
     for v in part.values():
         v.sort()
@@ -667,22 +706,23 @@ def edicoes_detalhe(con: sqlite3.Connection, edp: list[dict], part: dict, cjv: d
         "SELECT edicao_nacional_id, co_campeao FROM dim_edicao_nacional WHERE co_campeao IS NOT NULL")}   # D-07
     saida = []
     for i, (_, chave, comp, tipo, pv, ano, _) in enumerate(eds):
-        do_i = [c for c, ps in part.items() for k, _ in ps if k == i]
+        da_ed = [(c, pos) for c, ps in part.items() for k, pos in ps if k == i] + [tuple(x) for x in edp[i].get("nc", [])]
+        do_i = [c for c, _ in da_ed]
         da_fonte = True   # a tabela vem da fonte (linhas sem números ficam parciais), não da soma dos jogos
         if i in incompletas:
-            tab = sorted(([c, pos, *[n or 0 for n in publicada.get((i, c), [0] * 6)]] for c, ps in part.items() for k, pos in ps if k == i),
+            tab = sorted(([c, pos, *[n or 0 for n in publicada.get((i, c), [0] * 6)]] for c, pos in da_ed),
                          key=lambda r: r[1])
         elif jogos[i] and do_i and any(publicada.get((i, c), [None])[0] is not None for c in do_i):
             # (com "any": edição com só parte dos jogos em que a fonte publica a tabela de quase todos, ex.: Bolívia 1978)
             # o pacote traz a tabela oficial (pontos de W.O. sem os gols, jogos anulados etc.): vale ela
-            tab = sorted(([c, pos, *[n or 0 for n in publicada.get((i, c), [0] * 6)]] for c, ps in part.items() for k, pos in ps if k == i), key=lambda r: r[1])
+            tab = sorted(([c, pos, *[n or 0 for n in publicada.get((i, c), [0] * 6)]] for c, pos in da_ed), key=lambda r: r[1])
         elif jogos[i]:
             da_fonte = False
             q = lambda d, c: d[c][i] if c in d else 0   # clube só com jogos sem placar (W.O.) não está nas somas
             tab = sorted(([c, pos, q(j, c), q(v, c), q(e_, c), q(j, c) - q(v, c) - q(e_, c), q(gp, c), q(gc, c)]
-                          for c, ps in part.items() for k, pos in ps if k == i), key=lambda r: r[1])
+                          for c, pos in da_ed), key=lambda r: r[1])
         else:   # sem jogos no banco: a tabela como a fonte publicou (os jogos já contam nas edições de onde ela sai)
-            tab = sorted(([c, pos, *[n or 0 for n in publicada.get((i, c), [0] * 6)]] for c, ps in part.items() for k, pos in ps if k == i),
+            tab = sorted(([c, pos, *[n or 0 for n in publicada.get((i, c), [0] * 6)]] for c, pos in da_ed),
                          key=lambda r: r[1])
         for r in tab:
             r.append(ajuste.get((i, r[0]), 0))   # r[8]: pontos ganhos ou perdidos no tribunal
@@ -2113,7 +2153,7 @@ function corridaPosicoes(id, medalhas) {
       : '<span class="mv sobe">' + dois('↑ ' + (de ? 'subiu da ' : 'subiu para a ') + NV(v), '↑ ' + NV(v)) + '</span>';
     document.getElementById('cpp-tabela').innerHTML = '<div class="cp-rolar"><table class="cp-tab cpp-tab"><thead><tr><th></th><th>Clube</th><th><span class="longo">Participação</span><span class="curto">Nº</span></th><th>Chegou</th><th><span class="longo">No ano seguinte</span><span class="curto">Depois</span></th></tr></thead><tbody>' +
       linhas.map(x => '<tr class="' + (x.pos <= 3 ? 'p' + x.pos : '') + '"><td class="pos">' + x.pos + 'º</td><td class="clube"><a class="cl-link" href="#clube/resumo/' + slugClube(x.c) + '">' + escudo(x.c) + esc(x.c) + '</a></td>' +
-        '<td><b class="' + (x.n === 1 ? 'n-novo' : x.n === maxN ? 'n-vet' : '') + '">' + x.n + 'ª</b><span class="longo">' + (x.n === 1 ? ' <span class="mv novo">estreia</span>' : x.n === maxN ? ' <span class="mv vet">mais veterano</span>' : '') + '</span></td>' +
+        '<td><b class="' + (x.n === 1 ? 'n-novo' : x.n === maxN ? 'n-vet' : '') + '">' + (x.n ? x.n + 'ª' : '—') + '</b><span class="longo">' + (x.n === 1 ? ' <span class="mv novo">estreia</span>' : x.n === maxN ? ' <span class="mv vet">mais veterano</span>' : '') + '</span></td>' +
         '<td>' + seta(x.veio, true) + '</td><td>' + seta(x.foi, false) + '</td></tr>').join('') + '</tbody></table></div>';
   }
   // copa: em vez de subir e cair, a divisão em que cada clube jogava naquele ano
@@ -2127,7 +2167,7 @@ function corridaPosicoes(id, medalhas) {
     ].join('') + '</div>';
     document.getElementById('cpp-tabela').innerHTML = '<div class="cp-rolar"><table class="cp-tab cpp-tab"><thead><tr><th></th><th>Clube</th><th><span class="longo">Participação</span><span class="curto">Nº</span></th><th>Série no ano</th></tr></thead><tbody>' +
       linhas.map(x => '<tr class="' + (x.pos <= 3 ? 'p' + x.pos : '') + '"><td class="pos">' + x.pos + 'º</td><td class="clube"><a class="cl-link" href="#clube/resumo/' + slugClube(x.c) + '">' + escudo(x.c) + esc(x.c) + '</a></td>' +
-        '<td><b class="' + (x.n === 1 ? 'n-novo' : x.n === maxN ? 'n-vet' : '') + '">' + x.n + 'ª</b><span class="longo">' + (x.n === 1 ? ' <span class="mv novo">estreia</span>' : x.n === maxN ? ' <span class="mv vet">mais veterano</span>' : '') + '</span></td>' +
+        '<td><b class="' + (x.n === 1 ? 'n-novo' : x.n === maxN ? 'n-vet' : '') + '">' + (x.n ? x.n + 'ª' : '—') + '</b><span class="longo">' + (x.n === 1 ? ' <span class="mv novo">estreia</span>' : x.n === maxN ? ' <span class="mv vet">mais veterano</span>' : '') + '</span></td>' +
         '<td>' + div(x.veio) + '</td></tr>').join('') + '</tbody></table></div>';
   }
   function resumo(e) {

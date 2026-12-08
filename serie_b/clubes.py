@@ -169,7 +169,7 @@ def serie_a() -> tuple[dict, dict]:
     """Clubes que já estão no histórico da Série A: (nome-base, estado) -> (clube_id, nome de exibição), e
     nome-base -> [(clube_id, nome)] dos que estão lá sem estado."""
     sys.path.insert(0, str(RAIZ))
-    from gerar_dashboard_v2 import nome as exibir
+    from gerar_dashboard_v2 import nome_antigo as exibir
     con = sqlite3.connect(RAIZ / "db" / "brasileirao.db")
     com_uf, sem_uf = {}, defaultdict(list)
     for cid, bruto, uf in con.execute("""SELECT DISTINCT c.clube_id, c.nome, c.uf FROM fato_classificacao_final_nacional f

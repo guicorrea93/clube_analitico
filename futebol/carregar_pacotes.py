@@ -70,6 +70,19 @@ def apagar(b: sqlite3.Connection, cid: int) -> None:
     b.execute(f"DELETE FROM competicao WHERE competicao_id = {cid}")
 
 
+# clube que nada no banco usa (só os nomes em clube_nome): sobra de uma carga anterior (RC4-020)
+ORFAOS = """SELECT clube_id FROM clube c WHERE NOT EXISTS (SELECT 1 FROM partida WHERE c.clube_id IN (mandante_id, visitante_id))
+    AND NOT EXISTS (SELECT 1 FROM classificacao_final x WHERE x.clube_id = c.clube_id)
+    AND NOT EXISTS (SELECT 1 FROM classificacao_rodada x WHERE x.clube_id = c.clube_id)
+    AND NOT EXISTS (SELECT 1 FROM tabela_publicada x WHERE x.clube_id = c.clube_id)
+    AND NOT EXISTS (SELECT 1 FROM artilheiro x WHERE x.clube_id = c.clube_id)
+    AND NOT EXISTS (SELECT 1 FROM gol x WHERE x.clube_id = c.clube_id)
+    AND NOT EXISTS (SELECT 1 FROM cartao x WHERE x.clube_id = c.clube_id)
+    AND NOT EXISTS (SELECT 1 FROM estatistica_partida x WHERE x.clube_id = c.clube_id)
+    AND NOT EXISTS (SELECT 1 FROM edicao x WHERE c.clube_id IN (x.campeao_id, x.vice_id, x.co_campeao_id))
+    AND NOT EXISTS (SELECT 1 FROM edicao_co_campeao x WHERE x.clube_id = c.clube_id)"""
+
+
 def carregar(b: sqlite3.Connection, slug: str) -> None:
     pasta = COLETA / slug / "pacote"
     comp = json.loads((pasta / "competicao.json").read_text(encoding="utf-8"))
@@ -81,9 +94,12 @@ def carregar(b: sqlite3.Connection, slug: str) -> None:
     for col in ("pontos_empate", "pontos_derrota", "oficial"):   # banco anterior a 24/11 (pontuação 3-2-1, 4-2-1; D-10)
         if col not in {c[1] for c in b.execute("PRAGMA table_info(edicao)")}:
             b.execute(f"ALTER TABLE edicao ADD COLUMN {col} INTEGER")
+    if "pacote" not in {c[1] for c in b.execute("PRAGMA table_info(clube_nome)")}:   # banco anterior a 04/12 (RC4-020)
+        b.execute("ALTER TABLE clube_nome ADD COLUMN pacote TEXT")
     velho = b.execute("SELECT competicao_id FROM competicao WHERE slug = ?", (slug,)).fetchone()
     if velho:
         apagar(b, velho[0])
+    b.execute("DELETE FROM clube_nome WHERE pacote = ?", (slug,))   # os nomes que este pacote gravou da outra vez (RC4-020)
     paises = dict(PAISES)
     if comp.get("pais") and comp.get("pais_nome"):
         paises[comp["pais"]] = (comp["pais_nome"], comp.get("confederacao"))
@@ -120,8 +136,12 @@ def carregar(b: sqlite3.Connection, slug: str) -> None:
         achou = b.execute("SELECT clube_id FROM clube WHERE nome = ? AND (pais_id = ? OR pais_id IS NULL)", (r["clube"], p)).fetchone()
         if achou:
             clube[r["clube"]] = achou[0]
-            b.execute("UPDATE clube SET regiao = coalesce(regiao, ?), cidade = coalesce(cidade, ?) WHERE clube_id = ?",
-                      (r.get("regiao") or None, r.get("cidade") or None, achou[0]))
+            if p is not None and p == pais(comp.get("pais")):   # pacote do país do clube: vale a cidade e a região dele (RC4-020)
+                b.execute("UPDATE clube SET regiao = coalesce(?, regiao), cidade = coalesce(?, cidade) WHERE clube_id = ?",
+                          (r.get("regiao") or None, r.get("cidade") or None, achou[0]))
+            else:
+                b.execute("UPDATE clube SET regiao = coalesce(regiao, ?), cidade = coalesce(cidade, ?) WHERE clube_id = ?",
+                          (r.get("regiao") or None, r.get("cidade") or None, achou[0]))
         else:
             clube[r["clube"]] = b.execute("INSERT INTO clube (nome, pais_id, regiao, cidade) VALUES (?,?,?,?)",
                                           (r["clube"], p, r.get("regiao") or None, r.get("cidade") or None)).lastrowid
@@ -130,8 +150,8 @@ def carregar(b: sqlite3.Connection, slug: str) -> None:
             fonte, resto = item.split(":", 1)
             nome_fonte, anos = resto.rsplit(":", 1) if ":" in resto else (resto, "")
             ns = re.findall(r"\d{4}", anos)   # "1997-1998", "1914 APEA-1916": só os anos
-            b.execute("INSERT OR IGNORE INTO clube_nome VALUES (?,?,?,?,?,?)",
-                      (clube[r["clube"]], nome_fonte, chave(nome_fonte), fonte, int(ns[0]) if ns else None, int(ns[-1]) if ns else None))
+            b.execute("INSERT OR IGNORE INTO clube_nome (clube_id, nome, nome_chave, fonte, ano_inicio, ano_fim, pacote) VALUES (?,?,?,?,?,?,?)",
+                      (clube[r["clube"]], nome_fonte, chave(nome_fonte), fonte, int(ns[0]) if ns else None, int(ns[-1]) if ns else None, slug))
     if repetidos:
         b.rollback()
         raise NomeRepetido(f"{slug}: nome de clube que já existe em outro país (use um nome que diferencie, "
@@ -239,6 +259,11 @@ def carregar(b: sqlite3.Connection, slug: str) -> None:
                    r.get("fonte") or None))
     for r in ler(pasta, "artilheiros.csv"):
         b.execute("INSERT INTO artilheiro VALUES (?,?,?,?,?)", (ed[r["temporada"]], r["jogador"], cl(r.get("clube")), num(r.get("gols")), r.get("fonte") or None))
+    orfaos = [x for (x,) in b.execute(ORFAOS)]
+    if orfaos:   # RC4-020: cadastro de uma carga anterior que nenhum pacote usa mais
+        print(f"   {slug}: {len(orfaos)} clubes sem jogo, tabela, gol ou título apagados")
+        b.executemany("DELETE FROM clube_nome WHERE clube_id = ?", [(x,) for x in orfaos])
+        b.executemany("DELETE FROM clube WHERE clube_id = ?", [(x,) for x in orfaos])
     b.commit()
     conferir(b, slug, pasta, novos, sem_clube)
 

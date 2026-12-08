@@ -352,3 +352,39 @@ Corrigidos no `gerar_dashboard_v2.py` (gerador e o JavaScript do painel). Não m
   clube de 2025 (BRC-001, parte da classificação).
 - **Fica para o bloco da Série B (agente 1):** os placares do QA-007 e do QA-011 (Série B 1981 e 1982), no
   `serie_b/importar.py`.
+
+## Resposta do agente 1 (08/12/2026): recarga, D-21, D-13 e Série B (RC4-020, QA-007, QA-011)
+
+- **RC4-020:** `futebol/carregar_pacotes.py` passa a limpar o que a carga anterior deixou:
+  - `clube_nome` ganhou a coluna `pacote`; a recarga apaga os nomes que aquele pacote gravou da outra vez;
+  - cidade e região: o pacote do país do clube passa a valer sobre o que já estava (antes só preenchia o vazio);
+  - clube sem jogo, tabela, gol, cartão, artilharia ou título sai do banco junto com os nomes. Na carga do zero só o
+    `van-1` tinha três assim (clubes do `clubes.csv` sem nenhum dado; para o agente Oceania conferir).
+  - **CL4-016 fecha junto:** o "Evian" órfão e o "SÃO PAULO-RS" com a codificação quebrada não existem mais no banco
+    novo (ficam o Évian e o São Paulo-RS); nenhum clube órfão. Os ids citados na revisão (1255, 2905, 5339, 6213, 6215,
+    6237, 5467) mudaram com a carga do zero e hoje são outros clubes.
+- **Banco refeito do zero** com os pacotes do commit b9cdb42f: as 18 coletas do Brasil (3bf3d866), as correções da
+  América do Sul (545ad864, b9cdb42f) e as 15 ligas da Europa (1de17f81). Conferido no banco:
+  - `ned-1`: 1892/93 Koninklijke HFC e 1896/97 RAP Amsterdam; `gre-1`: vices de 2007/08 a 2016/17 pela D-32 b;
+  - `aut-1`: Wacker Innsbruck com 10 títulos num clube só, os dois Wiener Neustadt separados, as chaves "Swarovski
+    Tirol", "Tirol Innsbruck" e "Wiener Neustädter SC (1908)" fora do banco, 53 jogos `awd` (W.O. na aba Jogos) e o SVS
+    Linz com 104 jogos (eram 208);
+  - escudos: só acréscimos (9 clubes novos, entre eles os dois Wiener Neustadt); nenhuma chave antiga mudou.
+- **D-21 (IT-011):** a linha da tabela com a observação "clube da Serie B no torneio misto" (ou "não conta como
+  participação") continua na tabela da edição, mas não conta participação nem estreia: Pescara, Palermo, Salernitana,
+  Siena e Ancona na Itália 1945/46. Na aba Participantes eles aparecem com "—".
+- **D-13 (QA-005):** aviso na Série B 1971 (fontes empatadas; vale o banco até a consulta ao jornal da época).
+- **QA-007 e QA-011 (placares):** `serie_b/importar.py` corrige Flamengo-PI x Remo 1981 (2 x 2, jogado em 03/02/1981),
+  América-MG x Uberaba e Criciúma x Athletico-PR 1982 (vitória de mesa, `awd`). Série B 1981 com 489 gols e 1982 com 357.
+- **Nomes antigos:** o `brasileirao.db` usa nomes sem acento ("Goias"); a tradução para o nome do banco novo passou para
+  `nome_antigo()` (migração e `serie_b/clubes.py`), e o painel mostra o nome do banco como está.
+- **BRMT1-004:** no ar desde b8b5f551 (o pódio usa o `vice_id`); com a recarga, os vices do Catarinense 1967 e 1969 e do
+  Baiano 1991 saem como o pacote diz.
+- **A2-009 continua aberto (coleta Brasil, RC4-014):** os quatro clubes ainda estão na classificação do `bra-sp-1` do ano
+  seguinte (XV de Jaú 1951, Catanduvense 1980, Francana 2002, Atlético Sorocaba 2003). Quando o pacote os tirar, a
+  recarga resolve; o painel não muda.
+- **D-15 (RC-005):** nada a mudar no painel; o W.O. sem gols é da coleta (D-59), e o painel já o mostra como "W.O.".
+- **Ficam para os próximos blocos:** D-03 (nome da época), D-12 (Série A 1986), SA-031 (Módulo Amarelo 1987),
+  D-10/SB-026 (Série B não oficiais) e as Séries A e B de 2026.
+- **Teste:** `futebol/testar_telas.py` em todas as abas das 100 competições; `revisao/tela/varredura.py` (saíram as 20
+  linhas da Copa do Brasil) e `datas_repetidas.py` (de 248 para 224 linhas; as que restam são da coleta).

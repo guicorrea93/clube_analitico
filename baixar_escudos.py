@@ -206,8 +206,14 @@ def chaves() -> dict[str, str]:
                 grupos.setdefault(sem_acento(n), []).append((cid, n, pais, reg))
         finally:
             con.close()
+        # dono do arquivo: o clube da lista de onde o escudo veio (Wikipédia, à mão, ogol, ESPN, nessa ordem); o id só
+        # desempata. Pelo id só, um banco refeito do zero (outra ordem de carga) podia dar o escudo a outro clube.
+        listas = [set(paginas()), set(OUTRAS_FONTES)] + [set(json.loads(f.read_text(encoding="utf-8"))) if f.exists() else set()
+                                                         for f in (OGOL_AUTO, ESPN_AUTO)]
+        prioridade = lambda x: (next((k for k, s in enumerate(listas) if x[1] in s), len(listas)), x[0])
         _CHAVES = {}
         for s, xs in grupos.items():
+            xs.sort(key=prioridade)
             usados: set[str] = set()
             for k, (cid, n, pais, reg) in enumerate(xs):
                 suf = sem_acento(pais if pais != xs[0][2] else reg)
