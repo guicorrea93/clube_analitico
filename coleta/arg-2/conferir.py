@@ -88,6 +88,14 @@ def preparar(e: Edicao) -> dict:
                 jg["j"].data = c["data"]
             log.append(f"corrigido — {jg['m']} x {jg['v']} ({jg['j'].data}): {c['motivo']}")
     jogos = [jg for jg in jogos if not jg.get("descartar")]
+    # rodada interzonal listada dentro de cada subzona (1996/97, "Round 6 [Interzonal]"): o jogo é um só (ARG2-017)
+    vistos_iz: set[tuple] = set()
+    for jg in [jg for jg in jogos if jg["grupo"] == "Interzonal"]:
+        k = (jg["m"], jg["v"], jg["gm"], jg["gv"], jg["j"].data)
+        if k in vistos_iz:
+            jogos.remove(jg)
+            log.append(f"jogo interzonal repetido na outra subzona — {jg['m']} x {jg['v']} ({jg['j'].texto}): fica de fora")
+        vistos_iz.add(k)
     for jg in jogos:   # clube que abandonou o campeonato: jogos anulados (edicoes.Edicao.retirados)
         if {jg["m"], jg["v"]} & e.retirados and jg["esp"] != "anulado":
             jg["esp"] = "anulado"

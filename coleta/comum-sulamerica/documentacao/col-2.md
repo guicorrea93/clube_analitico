@@ -4,12 +4,12 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 
 ## 1. O que temos
 
-- **Edições:** 37, de 1991 a 2025; 2 sem jogos.
+- **Edições:** 38, de 1991 a 2025-II; 2 sem jogos.
 - **Jogos:** 8260 (8260 com placar); **gols:** 19511; **gols com autor:** 614 (3%); **cartões:** 0.
 - **Clubes:** 89; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
-- **Classificação final:** 37 edições; **tabelas publicadas guardadas para conferência:** 1025 linhas.
+- **Classificação final:** 38 edições; **tabelas publicadas guardadas para conferência:** 1025 linhas.
 - **No banco:** ainda não; **último commit do pacote:** e71b7f4e.
-- **Observação da competição:** Categoría Primera B, 2ª divisão colombiana, de 1991 (a primeira temporada) a 2025: uma edição por título da lista de campeões da RSSSF. 1995/96 e 1996/97 no calendário europeu, com o Torneo Adecuación de 1997 à parte; 2021 com dois torneios (I e II). Em 2002 a Primera B foi jogada junto com o Torneo Nacional de Reservas: os times reservas dos clubes da 1ª entram como clube à parte ("<clube> (reservas)"). Jogos completos de 1995/96, 2000, 2001 e 2003 a 2025; parciais nos outros anos; 1993 e 1994 só com a ordem final.
+- **Observação da competição:** Categoría Primera B, 2ª divisão colombiana, de 1991 (a primeira temporada) a 2025: uma edição por título da lista de campeões da RSSSF. 1995/96 e 1996/97 no calendário europeu, com o Torneo Adecuación de 1997 à parte; 2021 e 2025 com dois torneios (I e II). Em 2002 a Primera B foi jogada junto com o Torneo Nacional de Reservas: os times reservas dos clubes da 1ª entram como clube à parte ("<clube> (reservas)"). Jogos completos de 1995/96, 2000, 2001 e 2003 a 2025; parciais nos outros anos; 1993 e 1994 só com a ordem final.
 
 ## 2. Edições, fontes e regras
 
@@ -42,7 +42,7 @@ Fontes dos jogos por edição:
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 17.
+- **Edições em que todas as tabelas fecham com os jogos:** 18.
 - **Edições com alguma tabela divergente** (17; motivo no relatório, na edição): 1991, 1992, 1995, 1995/96, 1996/97, 1997, 1999, 2000, 2002, 2008, 2011, 2012, 2013, 2015, 2016, 2018, 2020.
 - **Edições sem tabela para conferir** (3): 1993, 1994, 1998.
 - **Edições com menos jogos que o esperado:** nenhuma.
@@ -57,7 +57,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 10 | 777 | 44% | 0% | 49% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 2581 | 100% | 0% | 100% | 0% | 0% | 0% | 10% | 0.0 |
 | 2010s | 10 | 3245 | 100% | 0% | 89% | 3% | 0% | 0% | 0% | 0.0 |
-| 2020s | 7 | 1657 | 100% | 0% | 82% | 2% | 0% | 0% | 0% | 0.0 |
+| 2020s | 8 | 1657 | 100% | 0% | 82% | 2% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
 
@@ -84,12 +84,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2021-II: 15 clubes
 - 2022: 16 clubes
 - 2023: 17 clubes
-- 2024 a 2025: 16 clubes
+- 2024 a 2025-II: 16 clubes
 
 **Pontos por vitória:**
 
 - 1991 a 1994: 2
-- 1995 a 2025: 3
+- 1995 a 2025-II: 3
 
 **Nome oficial:**
 
@@ -104,7 +104,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2019 a 2020: Primera B <ano>
 - 2021-I: Primera B <ano>-I
 - 2021-II: Primera B <ano>-II
-- 2022 a 2025: Primera B <ano>
+- 2022 a 2024: Primera B <ano>
+- 2025-I: Primera B <ano>-I (Torneo Apertura)
+- 2025-II: Primera B <ano>-II (Torneo Finalización)
 
 **Formato** (fases na ordem, do edicoes.csv):
 
@@ -131,7 +133,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2021-I: pontos corridos + 2 grupos + mata-mata + desempate
 - 2021-II: pontos corridos + 2 grupos + mata-mata
 - 2022: pontos corridos + 2 grupos + mata-mata + desempate
-- 2023 a 2025: pontos corridos + 2 grupos + mata-mata
+- 2023 a 2025-II: pontos corridos + 2 grupos + mata-mata
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -168,29 +170,32 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2022: Apertura (liga); Finalización (liga); Apertura: Quadrangulares semifinais (grupos, 2 grupos); Finalización: Quadrangulares semifinais (grupos, 2 grupos); Apertura: Final (mata_mata, ida_volta); Finalización: Final (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate do acesso (mata_mata, ida_volta)
 - 2023: Apertura (liga); Finalización (liga); Apertura: Quadrangulares semifinais (grupos, 2 grupos); Finalización: Quadrangulares semifinais (grupos, 2 grupos); Apertura: Final (mata_mata, ida_volta); Finalización: Final (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2024: Apertura (liga); Finalización (liga); Apertura: Quadrangulares semifinais (grupos, 2 grupos); Finalización: Quadrangulares semifinais (grupos, 2 grupos); Apertura: Final (mata_mata, ida_volta); Finalización: Final (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2025: Apertura (liga); Finalización (liga); Apertura: Quadrangulares semifinais (grupos, 2 grupos); Finalización: Quadrangulares semifinais (grupos, 2 grupos); Apertura: Final (mata_mata, ida_volta); Finalización: Final (mata_mata, ida_volta)
+- 2025-I: Primeira fase (liga); Quadrangulares semifinais (grupos, 2 grupos); Final (mata_mata, ida_volta)
+- 2025-II: Primeira fase (liga); Quadrangulares semifinais (grupos, 2 grupos); Final (mata_mata, ida_volta)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 28 edições
+- calculada: 29 edições
 - RSSSF: 9 edições
 
 **Observações das edições:**
 
 - 1995: torneio de transição para o calendário europeu
 - 1997: Torneo Adecuación: torneio à parte, de transição de volta ao calendário anual
-- 2002: jogada junto com o Torneo Nacional de Reservas: os times B dos clubes da 1ª entram como reservas
+- 2002: jogada junto com o Torneo Nacional de Reservas: os times B dos clubes da 1ª entram como reservas; vice o Alianza Petrolera, finalista da Primera B pela Dimayor (a RSSSF dá o Deportes Tolima B, D-57)
 - 2003: fase regular pela Wikipédia em espanhol (a página da RSSSF só traz as últimas rodadas)
 - 2011: fase regular e promoção pela Wikipédia em espanhol; o mata-mata de cada torneio e a final do ano pela RSSSF
 - 2020: sem acesso nem rebaixamento pela pandemia; o campeão jogou a final extra com o da 2021-I
 - 2021-I: a final extra (Huila, campeão de 2020, x Quindío, campeão da 2021-I) entra como fase de desempate
+- 2025-I: Torneo Apertura (D-48): campeão Jaguares, vice Patriotas Boyacá; a grande final do ano não foi jogada porque os dois campeões subiram pela reclassificação
+- 2025-II: Torneo Finalización (D-48): campeão Cúcuta Deportivo, vice Real Cundinamarca; a grande final do ano não foi jogada porque os dois campeões subiram pela reclassificação
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
 **Títulos:**
 
+- Cúcuta Deportivo: 4
 - Atlético Huila: 3
-- Cúcuta Deportivo: 3
 - Real Cartagena: 3
 - Boyacá Chicó: 3
 - Envigado: 2
@@ -227,7 +232,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1999 | Real Cartagena | Deportivo Antioquia |
 | 2000 | Deportivo Pereira | Unión Magdalena |
 | 2001 | Deportes Quindío | Leones FC |
-| 2002 | Centauros Villavicencio | Deportes Tolima (reservas) |
+| 2002 | Centauros Villavicencio | Alianza FC |
 | 2003 | Boyacá Chicó | Pumas de Casanare |
 | 2004 | Real Cartagena | Deportivo Antioquia |
 | 2005 | Cúcuta Deportivo | Bajo Cauca FC |
@@ -251,7 +256,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2022 | Boyacá Chicó | Atlético Huila |
 | 2023 | Patriotas Boyacá | Fortaleza CEIF |
 | 2024 | Unión Magdalena | Llaneros FC |
-| 2025 | Jaguares de Córdoba | Cúcuta Deportivo |
+| 2025-I | Jaguares de Córdoba | Patriotas Boyacá |
+| 2025-II | Cúcuta Deportivo | Real Cundinamarca |
 
 **Rebaixados marcados na classificação:** 4 em 4 edições (só onde a tabela publicada marca a queda); quem mais caiu: River Plate de Buga (1), Alianza Llanos (1), Real Floridablanca (1), Deportivo Antioquia (1).
 
@@ -274,7 +280,7 @@ Registradas em `coleta/col-2/explicacoes.py`; cada uma também aparece no relat�
 - **1995 · col95:65:** é a tabela do hexagonal final, quebrada em duas pela linha "3 Alianza Llanos" (sem ponto); a mesma tabela está na página da Wikipédia (wiki-es_1995:923), que entra na conferência
 - **1995 · col95:68:** segunda metade da tabela do hexagonal final (ver col95:65)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 19)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 20)
 
 - **1991:** Divergências de 1 gol ou de um resultado em 4 linhas: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (sem outra fonte com os jogos).
 - **1992:** Copa Concasa II: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (ex.: pelos 12 jogos listados, o Alianza Llanos fez 8-3-1; a tabela dá 6-5-1). Na Concasa I, diferenças de 1 a 2 gols. Sem outra fonte com os jogos.
@@ -294,7 +300,8 @@ Registradas em `coleta/col-2/explicacoes.py`; cada uma também aparece no relat�
 - **2018:** A linha do Barranquilla FC na tabela da Wikipédia dá 9 vitórias e 10 empates com os mesmos gols dos jogos (que dão 8 e 11): o erro é da tabela.
 - **2020:** As linhas do Real San Andrés e do Tigres na tabela da Wikipédia não somam (6+2+8 = 16 e 2+6+10 = 18 para 17 jogos): o erro é da tabela.
 - **2021-I:** A Wikipédia dá o título da 2021-I ao Atlético Huila, que ganhou a final extra contra o Deportes Quindío (campeão do torneio); a lista da RSSSF e o escopo dão o título ao Quindío, e a final extra entra como "Desempate do título (final extra)".
-- **2025:** Vice: a RSSSF dá o Cúcuta Deportivo; a Wikipédia, o Patriotas Boyacá. Fica o da RSSSF.
+- **2025-I:** D-48 (04/12/2026): 2025 em duas edições, como 2021. A RSSSF (col2champ) dá um título só, do Jaguares, com o Cúcuta Deportivo de vice; a Dimayor e a Wikipédia dão dois campeões: Jaguares no Apertura (0-0 e 3-0 contra o Patriotas Boyacá) e Cúcuta no Finalización (contra o Real Cundinamarca). A grande final não foi jogada.
+- **2025-II:** D-48 (04/12/2026): o Finalización de 2025 é edição à parte; campeão Cúcuta Deportivo (final contra o Real Cundinamarca, 3-2 nos pênaltis).
 
 ### Identidade dos clubes
 

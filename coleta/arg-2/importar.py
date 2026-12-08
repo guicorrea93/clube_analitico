@@ -158,8 +158,7 @@ def montar(e: Edicao, cps: dict[str, list[str]]) -> dict:
     if wc and clube(wc, e.ano_inicio) != campeao:
         log.append(f"campeão na Wikipédia em inglês: {wc}; fica o da lista da RSSSF ({camp_txt})")
     if e.temporada in SEM_CAMPEAO_WIKI and campeao:
-        log.append("a Wikipédia em inglês não dá campeão nesta temporada (2014: os 10 primeiros subiram; a RSSSF dá os "
-                   "campeões das duas zonas)" if e.ano_inicio == 2014 else "a Wikipédia em inglês não dá campeão nesta temporada")
+        log.append("a Wikipédia em inglês não dá campeão nesta temporada")
     if wv and not wv.isdigit() and len(final) > 1 and clube(wv, e.ano_inicio) != final[1]["clube"]:
         log.append(f"vice na Wikipédia em inglês: {wv}; a classificação do pacote põe {final[1]['clube']} em 2º")
     return {"e": e, "p": p, "difs": difs, "log": log, "clubes": clubes, "campeao": campeao, "camp_txt": camp_txt,
@@ -528,7 +527,7 @@ def gravar(eds: list[dict]) -> None:
                         L["artilheiros"].append([e.temporada, jog, c, ng, "contagem dos gols com autor"])
         # edição
         final = d["final"]
-        vice = final[1]["clube"] if len(final) > 1 else ""
+        vice = final[1]["clube"] if len(final) > 1 and d["campeao"] else ""   # sem campeão, sem vice (ARG2-010, D-31)
         L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, len(d["clubes"]), e.pontos_vitoria,
                              ("tabela anual (soma das fases de grupos do Apertura e do Clausura)" if e.soma_de else
                               formato(ordem_f, L["fases"], e.temporada)), d["campeao"] or "", vice, "RSSSF", e.obs])
@@ -637,7 +636,8 @@ def relatorio(eds: list[dict]) -> None:
               "como Primera B Metropolitana (hoje a 3ª divisão).", "",
               "**Edições:** 142, uma por título da lista de campeões do segundo nível da RSSSF (`arg2champ.html`): ligas rivais "
               "em 1912-1914 (Asociación x Federación), 1919-1926 (Asociación x Amateurs) e 1934 (Asociación x Liga); dois "
-              "campeonatos em 1976; duas zonas em 2014. 1948 e 2019/20 foram abandonados, sem campeão. 2025: campeão pela página "
+              "campeonatos em 1976; duas zonas em 2014, sem campeão (D-49: subiram os 5 primeiros de cada zona). 1948 e 2019/20 "
+              "foram abandonados, sem campeão. 2025: campeão pela página "
               "da temporada (a lista vai até 2024). 28 edições sem jogos: 25 só com o campeão (sem página da RSSSF: 1899-1902, "
               "1906-1916, a Asociación de 1921-1926 e a Amateurs de 1919) e 3 com a tabela final (Amateurs de 1920 a 1922).", "",
               "**Reservas:** times reservas que jogaram (e às vezes ganharam) a 2ª divisão entram como clube à parte, "

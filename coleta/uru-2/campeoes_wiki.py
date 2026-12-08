@@ -45,6 +45,33 @@ def vices() -> dict[str, str]:
     return saida
 
 
+def _celula(c: str) -> str:
+    """Texto do 1º link da célula da tabela ("[[Central Español Fútbol Club|Central]]" em negrito -> "Central")."""
+    c = re.sub(r"<ref[^>]*/>|<ref.*?</ref>|<ref.*$", "", c)
+    links = re.findall(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", c)
+    return (links[0] if links else re.sub(r"[\[\]{}'|]", " ", c)).strip()
+
+
+def lista() -> dict[str, tuple[str, str]]:
+    """{temporada: (campeão, subcampeão)} da tabela "Temporada | Equipos | Campeón | Subcampeón ..." do artigo da Segunda
+    División Profesional (es_geral.txt): segunda fonte do vice das edições sem página de temporada (URU2-002)."""
+    arq = PASTA_DADOS / "wikipedia" / "es_geral.txt"
+    if not arq.exists():
+        return {}
+    saida: dict[str, tuple[str, str]] = {}
+    for bloco in arq.read_text(encoding="utf-8").split("\n|-"):
+        cels = [c.split("|", 1)[1] if c.lstrip().startswith("align") else c
+                for c in re.split(r"\n\|(?!\})", "\n" + bloco.strip("\n"))[1:]]
+        if len(cels) < 4:
+            continue
+        m = re.search(r"\[\[Campeonato Uruguayo de Segunda División (\d{4})(?:-(\d{2}))?\|", cels[0])
+        if not m:
+            continue
+        t = m.group(1) + (f"/{m.group(2)}" if m.group(2) else "")
+        saida[t] = (_celula(cels[2]), _celula(cels[3]))
+    return saida
+
+
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     c, v = campeoes(), vices()

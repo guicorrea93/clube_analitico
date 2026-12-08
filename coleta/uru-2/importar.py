@@ -226,6 +226,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
 
 
 VICES: dict[str, str] = {}
+VICES_ES: dict[str, str] = {}   # vice da tabela de temporadas do artigo da Wikipédia es (edições só com o campeão; URU2-002)
 REBAIXADOS: dict[str, set[str]] = {}
 
 
@@ -439,7 +440,9 @@ def gravar(eds: list[dict]) -> None:
                         L["artilheiros"].append([e.temporada, jog, c, ng, "contagem dos gols com autor"])
         # edição
         final = d["final"]
-        vice = final[1]["clube"] if len(final) > 1 and d["campeao"] else (clube(e.vice, e.ano_inicio) or "" if e.vice else "")
+        # sem classificação (edições só com o campeão): o vice da edição ou o da tabela de temporadas da Wikipédia es
+        v_lista = (e.vice or VICES_ES.get(e.temporada, "")) if d["campeao"] else e.vice
+        vice = final[1]["clube"] if len(final) > 1 and d["campeao"] else (clube(v_lista, e.ano_inicio) or "" if v_lista else "")
         L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, len(d["clubes"]), e.pontos_vitoria,
                              ("sem jogos (só a tabela final)" if e.sem_jogos else
                               formato(ordem_f, L["fases"], e.temporada)), d["campeao"] or "", vice,
@@ -628,6 +631,8 @@ if __name__ == "__main__":
     WIKI.update(campeoes_wiki())
     from ler_rsssf import vices
     VICES.update(vices())
+    from campeoes_wiki import lista as lista_es
+    VICES_ES.update({t: v for t, (_c, v) in lista_es().items() if v})
     eds = []
     for e in EDICOES:
         d = montar(e, cps)

@@ -148,6 +148,12 @@ def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
         for x in t:
             x.fase = _fase(x.fase, tor.get(x.linha, ""))
         tabelas += t
+    if e.torneio:   # torneio do ano como edição à parte (2025-I e 2025-II): só as fases dele, sem o prefixo
+        dele = lambda f: f == e.torneio or f.startswith(e.torneio + ": ")
+        jogos = [x for x in jogos if dele(x.fase)]
+        tabelas = [t for t in tabelas if dele(t.fase)]
+        for x in [*jogos, *tabelas]:
+            x.fase = x.fase[len(e.torneio) + 2:] if x.fase != e.torneio else ""
     return jogos, tabelas
 
 

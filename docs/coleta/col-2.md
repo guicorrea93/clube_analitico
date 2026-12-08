@@ -2,7 +2,7 @@
 
 Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacote/`.
 
-**Escopo (ok do Guilherme, 02/12/2026):** a Categoría Primera B de 1991 (a primeira temporada; antes não houve 2ª divisão nacional) a 2025. **Edições:** 37, uma por título da lista de campeões da RSSSF (`col2champ.html`): 1995 foi o torneio de transição; 1995/96 e 1996/97 seguiram o calendário europeu e o Torneo Adecuación de 1997 é edição à parte; 2021 teve dois torneios (2021-I e 2021-II). Os torneios do ano (Copa Concasa I e II, Torneo I e II, Copa Premier I e II, Apertura e Finalización) são fases da edição anual, com o nome no prefixo da fase ("Apertura: Final"). A final extra de 2021 (Atlético Huila, campeão de 2020, x Deportes Quindío, campeão da 2021-I, ganha pelo Huila) é a fase "Desempate do título (final extra)" da 2021-I: não muda o campeão da lista.
+**Escopo (ok do Guilherme, 02/12/2026):** a Categoría Primera B de 1991 (a primeira temporada; antes não houve 2ª divisão nacional) a 2025. **Edições:** 38, uma por título da lista de campeões da RSSSF (`col2champ.html`): 1995 foi o torneio de transição; 1995/96 e 1996/97 seguiram o calendário europeu e o Torneo Adecuación de 1997 é edição à parte; 2021 e 2025 tiveram dois torneios (2021-I e 2021-II; 2025-I e 2025-II, D-48). Os torneios do ano (Copa Concasa I e II, Torneo I e II, Copa Premier I e II, Apertura e Finalización) são fases da edição anual, com o nome no prefixo da fase ("Apertura: Final"). A final extra de 2021 (Atlético Huila, campeão de 2020, x Deportes Quindío, campeão da 2021-I, ganha pelo Huila) é a fase "Desempate do título (final extra)" da 2021-I: não muda o campeão da lista.
 
 **Edições sem jogos (2):** 1993 e 1994 (nem a RSSSF nem a Wikipédia têm os jogos): entram com a ordem final da RSSSF ("Final Ranking") e o campeão.
 
@@ -52,7 +52,8 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 | 2022 | 16 | 289 (289) | 635 | 0 | 1 / 0 | Boyacá Chicó | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2023 | 17 | 310 (310) | 682 | 0 | 6 / 0 | Patriotas Boyacá | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2024 | 16 | 310 (310) | 735 | 0 | 2 / 0 | Unión Magdalena | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2025 | 16 | 308 (308) | 727 | 0 | 2 / 0 | Jaguares de Córdoba | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2025-I | 16 | 154 (154) | 370 | 0 | 1 / 0 | Jaguares de Córdoba | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2025-II | 16 | 154 (154) | 357 | 0 | 1 / 0 | Cúcuta Deportivo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 
 ## Conferência e correções, edição a edição
 
@@ -197,7 +198,7 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 ### 2002
 
 - Grupo Sul: a página da RSSSF tem 4 jogos por rodada para 10 clubes (falta um por rodada); a tabela dá 9 jogos ao Deportivo Pereira B (a página tem 8) e 8 ao El Cerrito (a página tem 9). Grupos Norte e Centro com rodadas incompletas pelo mesmo motivo. O vice da lista da RSSSF é o Deportes Tolima B (finalista); a Wikipédia dá a Alianza Petrolera, porque separa o título da Primera B do torneio de reservas: fica o da RSSSF.
-- jogada junto com o Torneo Nacional de Reservas: os times B dos clubes da 1ª entram como reservas
+- jogada junto com o Torneo Nacional de Reservas: os times B dos clubes da 1ª entram como reservas; vice o Alianza Petrolera, finalista da Primera B pela Dimayor (a RSSSF dá o Deportes Tolima B, D-57)
 - tabela publicada x jogos — col02:1428: Deportivo Pereira (reservas) tabela [9, 2, 3, 4, 8, 7] jogos [8, 2, 3, 3, 7, 7] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — col02:1428: Escuela Carlos Sarmiento Lora tabela [9, 2, 2, 5, 4, 10] jogos [9, 2, 2, 5, 4, 9] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — col02:1428: Deportivo El Cerrito tabela [8, 1, 2, 5, 6, 14] jogos [9, 1, 2, 6, 6, 14] — sobram 1 jogo(s) do clube na página
@@ -325,7 +326,13 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 
 - sem ocorrências
 
-### 2025
+### 2025-I
 
-- Vice: a RSSSF dá o Cúcuta Deportivo; a Wikipédia, o Patriotas Boyacá. Fica o da RSSSF.
+- D-48 (04/12/2026): 2025 em duas edições, como 2021. A RSSSF (col2champ) dá um título só, do Jaguares, com o Cúcuta Deportivo de vice; a Dimayor e a Wikipédia dão dois campeões: Jaguares no Apertura (0-0 e 3-0 contra o Patriotas Boyacá) e Cúcuta no Finalización (contra o Real Cundinamarca). A grande final não foi jogada.
+- Torneo Apertura (D-48): campeão Jaguares, vice Patriotas Boyacá; a grande final do ano não foi jogada porque os dois campeões subiram pela reclassificação
+
+### 2025-II
+
+- D-48 (04/12/2026): o Finalización de 2025 é edição à parte; campeão Cúcuta Deportivo (final contra o Real Cundinamarca, 3-2 nos pênaltis).
+- Torneo Finalización (D-48): campeão Cúcuta Deportivo, vice Real Cundinamarca; a grande final do ano não foi jogada porque os dois campeões subiram pela reclassificação
 

@@ -16,27 +16,32 @@ from rsssf_sul import chave  # noqa: E402
 
 SEM = ("", "")
 SD = ("Santo Domingo", "Santo Domingo de los Tsáchilas")
+# ECU2-006 (08/12/2026): cidades pela Wikipédia es de cada clube (Atlético Porteño: Salinas; Brasilia, hoje Emanuel SC:
+# Quinindé; Independiente Juniors: Sangolquí desde 2020, Latacunga em 2019; Leones FC, ex-Leones del Norte: Atuntaqui; San
+# Antonio: Ibarra; Vargas Torres: Esmeraldas). Sem artigo achado: Atlético Vinotinto, El Globo, Abdón Calderón, Palestino, San Pedro.
 CLUBES_COPA: dict[str, tuple[str, str]] = {
     "7 de Febrero": SEM, "Aampetra": SEM, "Águilas (Equador)": SEM, "Alianza Cotopaxi": SEM,
-    "Alianza de Guano": ("Guano", "Chimborazo"), "Anaconda": SEM, "Atlético Porteño": SEM,
+    "Alianza de Guano": ("Guano", "Chimborazo"), "Anaconda": SEM, "Atlético Porteño": ("Salinas", "Santa Elena"),
     "Atlético Portoviejo": ("Portoviejo", "Manabí"), "Atlético Samborondón": ("Samborondón", "Guayas"),
-    "Atlético Santo Domingo": SD, "Audaz Octubrino": SEM, "Brasilia (Equador)": SEM, "Búhos ULVR": ("Guayaquil", "Guayas"),
-    "Chacaritas": SEM, "Chicos Malos": SEM, "Cuenca Juniors": ("Cuenca", "Azuay"), "Danubio Sporting Club": SEM,
+    "Atlético Santo Domingo": SD, "Audaz Octubrino": ("Machala", "El Oro"), "Brasilia (Equador)": ("Quinindé", "Esmeraldas"), "Búhos ULVR": ("Guayaquil", "Guayas"),
+    "Chacaritas": ("Pelileo", "Tungurahua"), "Chicos Malos": SEM, "Cuenca Juniors": ("Cuenca", "Azuay"), "Danubio Sporting Club": SEM,
     "Deportivo Morona": SEM, "Deportivo Santo Domingo": SD, "Dunamis 04": SEM, "Duros del Balón": SEM,
     "Estudiantes de Cuenca": ("Cuenca", "Azuay"), "Independiente de Azogues": ("Azogues", "Cañar"),
-    "Independiente Juniors": SEM, "Insutec": SEM, "La Cantera": SEM, "La Gloria": SEM, "La Unión (Equador)": SEM,
-    "Leones de Atuntaqui": ("Atuntaqui", "Imbabura"), "Leones del Norte": SEM, "Mineros (Equador)": SEM, "Orellanense": SEM,
+    "Independiente Juniors": ("Sangolquí", "Pichincha"), "Insutec": SEM, "La Cantera": SEM, "La Gloria": SEM, "La Unión (Equador)": SEM,
+    # Leones FC de Atuntaqui: "Leones del Norte" até 2024, "Leones" e "Leones (Atuntaqui)" em 2025 (a mesma campanha da Copa
+    # Ecuador 2025 com as duas grafias); um clube só, com a cidade no nome (o Leones FC colombiano é outro). Ok do Guilherme 08/12
+    "Leones de Atuntaqui": ("Atuntaqui", "Imbabura"), "Mineros (Equador)": SEM, "Orellanense": SEM,
     "Peñarol (Equador)": SEM, "Portoviejo FC": ("Portoviejo", "Manabí"), "Primero de Mayo": SEM, "Quito FC": ("Quito", "Pichincha"),
-    "San Antonio (Equador)": SEM, "San Francisco (Equador)": SEM, "San Pedro (Equador)": SEM,
+    "San Antonio (Equador)": ("Ibarra", "Imbabura"), "San Francisco (Equador)": SEM, "San Pedro (Equador)": SEM,
     "Santa Elena Sumpa": ("Santa Elena", "Santa Elena"), "Spartak (Equador)": SEM, "Toreros (Equador)": SEM,
     "Unibolívar": SEM, "Unión Manabita": SEM, "Universitario de Píllaro": ("Píllaro", "Tungurahua"),
-    "Valle Catamayo": ("Catamayo", "Loja"), "Vargas Torres": SEM,
+    "Valle Catamayo": ("Catamayo", "Loja"), "Vargas Torres": ("Esmeraldas", "Esmeraldas"),
     # 2024 e 2025 (fases iniciais pela Wikipédia em espanhol, pendência D5)
     "22 de Julio": ("Esmeraldas", "Esmeraldas"), "AV25": SEM, "Atlético Quinindé": ("Quinindé", "Esmeraldas"),
     "Atlético Vinotinto": SEM, "Baños Ciudad de Fuego": ("Baños", "Tungurahua"), "Deportivo Coca": ("El Coca", "Orellana"),
     "Deportivo Ibarra": ("Ibarra", "Imbabura"), "Ecuagenera": SEM, "Folke Anderson": ("Esmeraldas", "Esmeraldas"),
     "Grupo 7": SEM, "Huaquillas": ("Huaquillas", "El Oro"), "Junior (Equador)": SEM, "La Castellana": SEM,
-    "La Paz (Equador)": SEM, "La Troncal": ("La Troncal", "Cañar"), "Leones (Equador)": SEM, "Liga de Cuenca": ("Cuenca", "Azuay"),
+    "La Paz (Equador)": SEM, "La Troncal": ("La Troncal", "Cañar"), "Liga de Cuenca": ("Cuenca", "Azuay"),
     "Liga de Macas": ("Macas", "Morona Santiago"), "Loja City": ("Loja", "Loja"), "Luz Valdivia": SEM,
     "Miguel Iturralde": SEM, "Montúfar": ("San Gabriel", "Carchi"), "Municipal de La Troncal": ("La Troncal", "Cañar"),
     "Naranja Mekánica": SEM, "Panamericana": SEM, "Río Aguarico": ("", "Sucumbíos"), "Río Babahoyo": ("Babahoyo", "Los Ríos"),
@@ -55,7 +60,7 @@ REGRAS_COPA: list[tuple[str, str]] = [
     (r"duros del balon", "Duros del Balón"), (r"estudiantes de cuenca", "Estudiantes de Cuenca"),
     (r"independiente azogues", "Independiente de Azogues"), (r"independiente juniors", "Independiente Juniors"),
     (r"ins[ue]l?tec", "Insutec"), (r"la cantera", "La Cantera"), (r"la gloria", "La Gloria"), (r"la union", "La Unión (Equador)"),
-    (r"leones atuntaqui", "Leones de Atuntaqui"), (r"leones del norte", "Leones del Norte"), (r"mineros", "Mineros (Equador)"),
+    (r"leones( del norte| atuntaqui)?( f ?c)?", "Leones de Atuntaqui"), (r"mineros", "Mineros (Equador)"),
     (r"orellanense", "Orellanense"), (r"penarol", "Peñarol (Equador)"), (r"portoviejo", "Portoviejo FC"),
     (r"primero de mayo", "Primero de Mayo"), (r"quito", "Quito FC"), (r"san antonio", "San Antonio (Equador)"),
     (r"san francisco", "San Francisco (Equador)"), (r"san pedro", "San Pedro (Equador)"), (r"santa elena sumpa", "Santa Elena Sumpa"),
@@ -68,7 +73,7 @@ REGRAS_COPA: list[tuple[str, str]] = [
     (r"deportivo coca", "Deportivo Coca"), (r"deportivo ibarra", "Deportivo Ibarra"), (r"ecuagenera", "Ecuagenera"),
     (r"folke anderson", "Folke Anderson"), (r"grupo 7", "Grupo 7"), (r"huaquillas", "Huaquillas"), (r"junior", "Junior (Equador)"),
     (r"la castellana", "La Castellana"), (r"la paz", "La Paz (Equador)"), (r"la troncal", "La Troncal"),
-    (r"leones", "Leones (Equador)"), (r"liga de cuenca", "Liga de Cuenca"), (r"liga de macas", "Liga de Macas"),
+    (r"liga de cuenca", "Liga de Cuenca"), (r"liga de macas", "Liga de Macas"),
     (r"loja city", "Loja City"), (r"luz valdivia", "Luz Valdivia"), (r"miguel iturralde", "Miguel Iturralde"),
     (r"montufar", "Montúfar"), (r"municipal de la troncal", "Municipal de La Troncal"), (r"naranja mekanica", "Naranja Mekánica"),
     (r"panamericana", "Panamericana"), (r"rio aguarico", "Río Aguarico"), (r"rio babahoyo", "Río Babahoyo"),

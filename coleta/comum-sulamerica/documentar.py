@@ -244,6 +244,8 @@ def texto_chave(k) -> str:
 def texto_correcao(v) -> str:
     """Valor de CONSERTA_TEXTO ((antes, depois, motivo)) ou de CORRIGE ({esp, gm_of, descartar, motivo})."""
     if isinstance(v, tuple) and len(v) == 3:
+        if v[1] is None:   # a linha toda sai (jogo repetido)
+            return f"linha de «{v[0].strip()}» apagada: {v[2]}"
         return f"«{v[0].strip()}» → «{v[1].strip()}»: {v[2]}"
     if isinstance(v, dict):
         o_que = []

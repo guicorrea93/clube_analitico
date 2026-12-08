@@ -7,7 +7,7 @@
 """
 from __future__ import annotations
 
-CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
+CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str | None, str]] = {   # troca None: a linha toda sai
     ("arg2-01", 911): ("Atlético  Tucumán", "Atlético Tucumán", "espaço duplo no nome (o leitor cortava o visitante)"),
     ("arg2-27", 177): ("[Jan 8, 1932]", "[Jan 8, 1928]", "erro de ano da página: o jogo é do fim da temporada de 1927, em 1928 (ARG2-004)"),
     ("arg2-04", 808): ("Huracán  (Buenos Aires)", "Huracán (Buenos Aires)", "espaço duplo no nome"),
@@ -28,6 +28,14 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
                         "o visitante (All Boys) e a data da decisão estão na linha de baixo da página"),
     ("arg2017", 1986): ("                                       0-0      Club Atlético All Boys            on Jul 14, Pedro Mutio, Paraná, E",
                         "", "continuação da linha de cima (já juntada)"),
+    # 1939: o Talleres (RE) da tabela geral é o time principal (caiu da 1ª em 1938 e joga o Promotion Tournament), não reserva
+    ("arg2-39", 45): ("  [R]", "", "o \"[R]\" do Talleres (RE) está errado: é o time principal, que joga o Promotion Tournament "
+                                     "(ARG2-005)"),
+    ("arg2-39", 875): ("  [R]", "", "o \"[R]\" do Talleres (RE) está errado: é o time principal, que joga o Promotion Tournament "
+                                      "(ARG2-005)"),
+    # 2024: o reducido (1ª fase, jogo único) traz duas linhas repetidas
+    ("arg2024", 2318): ("CSyD Madryn", None, "linha repetida: Madryn 0-0 San Miguel é um jogo só (ARG2-008)"),
+    ("arg2024", 2321): ("CA All Boys", None, "linha repetida: All Boys 1-1 Colón é um jogo só (ARG2-008)"),
 }
 CORRIGE: dict[tuple[str, str], dict] = {
     ("2016/17", "arg2017:1985"): {"esp": "awd", "motivo": "abandonado aos 78' com 0-0; o tribunal deu 0-1 contra o Paraná e "

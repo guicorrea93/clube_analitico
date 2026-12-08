@@ -39,6 +39,10 @@ CLUBES_2: dict[str, tuple[str, str]] = {
     "Liga Deportiva Estudiantil": ("Guayaquil", "Guayas"), "Tungurahua SC": ("Ambato", "Tungurahua"),
     "UT Equinoccial": ("Quito", "Pichincha"), "El Globo (Equador)": SEM, "Abdón Calderón (Equador)": SEM,
     "Estudiantes del Guayas": ("", "Guayas"), "Palestino (Equador)": SEM,
+    # 2026 (ECU2-007): duas vagas compradas, clubes novos pela regra do plano 2.2. O Atlético FC ("Atlético Rojiblanco") comprou
+    # o Atlético Vinotinto e foi para Guayaquil; a Sociedad Deportivo Santo Domingo comprou o Vargas Torres (de Esmeraldas)
+    "Atlético Rojiblanco": ("Guayaquil", "Guayas"),
+    "Sociedad Deportivo Santo Domingo": ("Santo Domingo", "Santo Domingo de los Tsáchilas"),
 }
 REGRAS_2: list[tuple[str, str, int, int]] = [
     # D-29 f (04/12/2026; ECU2-003): o "9 de Octubre" da Segunda de 1988 é o de Manta, cuja franquia virou o Delfín em 1989
@@ -71,6 +75,8 @@ REGRAS_2: list[tuple[str, str, int, int]] = [
     (r"delfin( sporting club| s c)?", "Delfín", 0, _T),
     (r"centro juvenil( deportivo)?( de esmeraldas)?", "Juvenil de Esmeraldas", 0, _T),
     (r"union deportiva valdez", "UD Valdez", 0, _T),
+    (r"atletico rojiblanco( f(utbol)? ?c(lub)?)?( c)?|atletico f ?c", "Atlético Rojiblanco", 2026, _T),
+    (r"(sociedad )?(deportivo )?santo domingo", "Sociedad Deportivo Santo Domingo", 2026, _T),
 ]
 CLUBES = {**clubes_copa.CLUBES, **CLUBES_2}
 assert all(e in CLUBES for _, e, _, _ in REGRAS_2), [e for _, e, _, _ in REGRAS_2 if e not in CLUBES]

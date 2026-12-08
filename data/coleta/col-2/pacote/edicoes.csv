@@ -11,7 +11,7 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1999,1999,1999,Primera B 1999,8,3,2 grupos + pontos corridos,Real Cartagena,Deportivo Antioquia,Wikipédia (es),
 2000,2000,2000,Primera B 2000,16,3,pontos corridos + 2 grupos + pontos corridos,Deportivo Pereira,Unión Magdalena,RSSSF,
 2001,2001,2001,Primera B 2001,16,3,pontos corridos + 2 grupos + pontos corridos,Deportes Quindío,Leones FC,RSSSF,
-2002,2002,2002,Primera B 2002,27,3,3 grupos + mata-mata,Centauros Villavicencio,Deportes Tolima (reservas),RSSSF,jogada junto com o Torneo Nacional de Reservas: os times B dos clubes da 1ª entram como reservas
+2002,2002,2002,Primera B 2002,27,3,3 grupos + mata-mata,Centauros Villavicencio,Alianza FC,RSSSF,"jogada junto com o Torneo Nacional de Reservas: os times B dos clubes da 1ª entram como reservas; vice o Alianza Petrolera, finalista da Primera B pela Dimayor (a RSSSF dá o Deportes Tolima B, D-57)"
 2003,2003,2003,Primera B 2003,17,3,pontos corridos + 2 grupos + mata-mata,Boyacá Chicó,Pumas de Casanare,RSSSF; Wikipédia (es),fase regular pela Wikipédia em espanhol (a página da RSSSF só traz as últimas rodadas)
 2004,2004,2004,Primera B 2004,18,3,pontos corridos + 2 grupos + mata-mata,Real Cartagena,Deportivo Antioquia,RSSSF,
 2005,2005,2005,Primera B 2005,18,3,pontos corridos + 2 grupos + mata-mata,Cúcuta Deportivo,Bajo Cauca FC,RSSSF,
@@ -35,4 +35,5 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 2022,2022,2022,Primera B 2022,16,3,pontos corridos + 2 grupos + mata-mata + desempate,Boyacá Chicó,Atlético Huila,Wikipédia (es),
 2023,2023,2023,Primera B 2023,17,3,pontos corridos + 2 grupos + mata-mata,Patriotas Boyacá,Fortaleza CEIF,Wikipédia (es),
 2024,2024,2024,Primera B 2024,16,3,pontos corridos + 2 grupos + mata-mata,Unión Magdalena,Llaneros FC,Wikipédia (es),
-2025,2025,2025,Primera B 2025,16,3,pontos corridos + 2 grupos + mata-mata,Jaguares de Córdoba,Cúcuta Deportivo,Wikipédia (es),
+2025-I,2025,2025,Primera B 2025-I (Torneo Apertura),16,3,pontos corridos + 2 grupos + mata-mata,Jaguares de Córdoba,Patriotas Boyacá,Wikipédia (es),"Torneo Apertura (D-48): campeão Jaguares, vice Patriotas Boyacá; a grande final do ano não foi jogada porque os dois campeões subiram pela reclassificação"
+2025-II,2025,2025,Primera B 2025-II (Torneo Finalización),16,3,pontos corridos + 2 grupos + mata-mata,Cúcuta Deportivo,Real Cundinamarca,Wikipédia (es),"Torneo Finalización (D-48): campeão Cúcuta Deportivo, vice Real Cundinamarca; a grande final do ano não foi jogada porque os dois campeões subiram pela reclassificação"

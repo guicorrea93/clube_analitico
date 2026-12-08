@@ -1,5 +1,5 @@
 """Baixa da Wikipédia em espanhol o texto-fonte das páginas da 2ª divisão equatoriana para data/coleta/ecu-2/wikipedia/:
-"Campeonato Ecuatoriano de Fútbol Serie B <ano>" (1971-2018), "Serie B de Ecuador <ano>" (2019-2025) e "Segunda Categoría
+"Campeonato Ecuatoriano de Fútbol Serie B <ano>" (1971-2018), "Serie B de Ecuador <ano>" (2019-2026) e "Segunda Categoría
 de Ecuador <ano>" (os anos em que a Segunda foi o 2º nível: 1967, 1983-1988) -> es_<chave>.txt (Segunda: es_<ano>-seg.txt).
 Página que não existe (404) fica de fora.
 
@@ -20,7 +20,7 @@ URL = "https://es.wikipedia.org/w/index.php?title={t}&action=raw"
 _B = "Campeonato Ecuatoriano de Fútbol Serie B {}"
 _S = "Segunda Categoría de Ecuador {}"
 PAGINAS = {**{str(a): _B.format(a) for a in range(1971, 2019)},
-           **{str(a): f"Serie B de Ecuador {a}" for a in range(2019, 2026)},
+           **{str(a): f"Serie B de Ecuador {a}" for a in range(2019, 2027)},
            **{f"{a}-seg": _S.format(a) for a in (1967, 1968, 1969, 1970, 1973, 1983, 1984, 1985, 1986, 1987, 1988)}}
 
 if __name__ == "__main__":

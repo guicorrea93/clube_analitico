@@ -99,7 +99,7 @@ def linhas(pagina: str) -> tuple[str, ...]:
     for (pg, n), (antes, depois, _motivo) in CONSERTA_TEXTO.items():
         if pg == pagina:
             assert antes in ls[n], f"{pagina}:{n} mudou: {ls[n]!r}"
-            ls[n] = ls[n].replace(antes, depois)
+            ls[n] = "" if depois is None else ls[n].replace(antes, depois)   # None: a linha toda sai (jogo repetido)
     for k, l in enumerate(ls):
         # 1981: posição do time na tabela entre chaves ("{12} Quilmes   1-1   Almirante Brown   {6}")
         l = re.sub(r"\{\d{1,2}\}", lambda m: " " * len(m.group(0)), l)

@@ -2,7 +2,7 @@
 
 Gerado por `python coleta/ecu-2/importar.py`. Pacote em `data/coleta/ecu-2/pacote/`.
 
-**Escopo (ok do Guilherme, 02/12/2026, opção A):** o 2º nível de cada época, de 1967 a 2025. **Edições:** 75, uma por título da lista da RSSSF (`ecua2champ.html`, até 2024; 2025 pela ficha da Wikipédia): Segunda División (1967 Sierra e Costa, 1968-1970, 1973 e 1983-1988, anos em que a Serie B não existiu ou foi unificada com a Segunda) e Serie B (1971-1972, 1974-1982 e 1989-2025). As etapas com campeão próprio (1972, 1974, 1976-1982, 1989-1992, 2005 Apertura e Clausura, 2006) são edições à parte; de 2007 em diante as etapas são fases da edição anual.
+**Escopo (ok do Guilherme, 02/12/2026, opção A):** o 2º nível de cada época, de 1967 a 2025. **Edições:** 76, uma por título da lista da RSSSF (`ecua2champ.html`, até 2024; 2025 pela ficha da Wikipédia): Segunda División (1967 Sierra e Costa, 1968-1970, 1973 e 1983-1988, anos em que a Serie B não existiu ou foi unificada com a Segunda) e Serie B (1971-1972, 1974-1982 e 1989-2025). As etapas com campeão próprio (1972, 1974, 1976-1982, 1989-1992, 2005 Apertura e Clausura, 2006) são edições à parte; de 2007 em diante as etapas são fases da edição anual.
 
 **Edições sem jogos (44):** as páginas da Wikipédia de 1973-2008 têm os moldes de resultados e de tabela vazios e a RSSSF só tem a Serie B de 2000 em diante: 1967-1970, 1973-1981, 1983-1999 e 2001 entram com o campeão e o vice (a Segunda de 1983-1988 e 2001 também com a tabela; 2011 só com as tabelas).
 
@@ -91,6 +91,7 @@ Gerado por `python coleta/ecu-2/importar.py`. Pacote em `data/coleta/ecu-2/pacot
 | 2023 | 10 | 180 (180) | 433 | 0 | 2 / 0 | Macará | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2024 | 10 | 180 (180) | 385 | 0 | 2 / 0 | Vinotinto | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2025 | 12 | 192 (192) | 439 | 0 | 1 / 1 | Guayaquil City | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2026 | 12 | 192 (192) | 405 | 0 | 2 / 0 | Atlético Rojiblanco | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 
 ## Conferência e correções, edição a edição
 
@@ -440,4 +441,8 @@ Gerado por `python coleta/ecu-2/importar.py`. Pacote em `data/coleta/ecu-2/pacot
 
 - Gualaceo: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol ou um resultado).
 - tabela publicada x jogos — wiki-es_2025:1888: Gualaceo tabela [32, 12, 10, 10, 39, 47] jogos [32, 12, 9, 11, 39, 47] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+
+### 2026
+
+- sem ocorrências
 

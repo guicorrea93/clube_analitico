@@ -5,9 +5,9 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 142, de 1899 a 2025; 28 sem jogos.
-- **Jogos:** 38503 (38147 com placar); **gols:** 107692; **gols com autor:** 24352 (23%); **cartões:** 42366.
+- **Jogos:** 38497 (38141 com placar); **gols:** 107681; **gols com autor:** 24354 (23%); **cartões:** 42381.
 - **Clubes:** 205; **artilheiros:** 23 edições com artilheiro (25 linhas, com empates).
-- **Classificação final:** 114 edições; **tabelas publicadas guardadas para conferência:** 2902 linhas.
+- **Classificação final:** 114 edições; **tabelas publicadas guardadas para conferência:** 2910 linhas.
 - **No banco:** sim; **último commit do pacote:** e71b7f4e.
 - **Observação da competição:** 2ª divisão argentina de 1899 a 2025, com o nome de cada época: Segunda División (1899-1910), Intermedia (1911-1926), Primera División B (1927-1932), Segunda División (1933-1948), Primera B (1949-1985), Nacional B (1986/87-1995/96), Primera B Nacional (1996/97-2018/19) e Primera Nacional (2019/20 em diante). Uma edição por título (lista de campeões da RSSSF): ligas rivais em 1912-1914, 1919-1926 e 1934; dois campeonatos em 1976; duas zonas em 2014. Times reservas campeões ou participantes entram como clube à parte ("<clube> (reservas)"). A AFA conta a história da Primera Nacional desde 1986/87; a Primera B antiga seguiu como Primera B Metropolitana (hoje a 3ª divisão).
 
@@ -43,7 +43,7 @@ arg2-<aa> (1917-1985, 1986/87 = arg2-87 ... 2008/09 = arg2-09), arg2-2010 (2009/
 houver fonte).
 ```
 
-**Edições:** 142, uma por título da lista de campeões do segundo nível da RSSSF (`arg2champ.html`): ligas rivais em 1912-1914 (Asociación x Federación), 1919-1926 (Asociación x Amateurs) e 1934 (Asociación x Liga); dois campeonatos em 1976; duas zonas em 2014. 1948 e 2019/20 foram abandonados, sem campeão. 2025: campeão pela página da temporada (a lista vai até 2024). 28 edições sem jogos: 25 só com o campeão (sem página da RSSSF: 1899-1902, 1906-1916, a Asociación de 1921-1926 e a Amateurs de 1919) e 3 com a tabela final (Amateurs de 1920 a 1922).
+**Edições:** 142, uma por título da lista de campeões do segundo nível da RSSSF (`arg2champ.html`): ligas rivais em 1912-1914 (Asociación x Federación), 1919-1926 (Asociación x Amateurs) e 1934 (Asociación x Liga); dois campeonatos em 1976; duas zonas em 2014, sem campeão (D-49: subiram os 5 primeiros de cada zona). 1948 e 2019/20 foram abandonados, sem campeão. 2025: campeão pela página da temporada (a lista vai até 2024). 28 edições sem jogos: 25 só com o campeão (sem página da RSSSF: 1899-1902, 1906-1916, a Asociación de 1921-1926 e a Amateurs de 1919) e 3 com a tabela final (Amateurs de 1920 a 1922).
 
 **Fontes:** RSSSF (uma página por temporada, `data/coleta/arg-2/rsssf/arg2-*.html`, 1903-2009/10; de 2010/11 em diante, a seção da 2ª divisão das páginas anuais em `data/coleta/arg-1/rsssf/`): base de jogos, fases, grupos, rodadas, datas e autores dos gols; as tabelas da página e o índice `arg2hist.html` são a conferência. ESPN (liga `arg.2`, de 2008 em diante; em 2007 ela só tem os jogos agendados, sem resultado): hora, estádio, público, gols com minuto e cartões. Wikipédia em inglês (Intermedia 1911-1926, Primera B Metropolitana 1899-1910 e 1927-1985, Primera Nacional 1986/87 em diante): segunda fonte do campeão e do vice.
 
@@ -73,12 +73,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1940s | 10 | 3549 | 100% | 0% | 100% | 2% | 0% | 0% | 0% | 0.0 |
 | 1950s | 10 | 2823 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 10 | 3102 | 100% | 0% | 100% | 4% | 0% | 0% | 0% | 0.0 |
-| 1970s | 11 | 3232 | 100% | 0% | 100% | 2% | 0% | 0% | 0% | 0.0 |
+| 1970s | 11 | 3260 | 100% | 0% | 100% | 2% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 4680 | 100% | 0% | 100% | 1% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 5371 | 100% | 0% | 100% | 0% | 0% | 0% | 11% | 0.0 |
+| 1990s | 10 | 5339 | 100% | 0% | 100% | 0% | 0% | 0% | 11% | 0.0 |
 | 2000s | 10 | 4053 | 97% | 19% | 100% | 23% | 22% | 0% | 83% | 1.1 |
 | 2010s | 12 | 3997 | 100% | 93% | 100% | 94% | 92% | 0% | 95% | 5.1 |
-| 2020s | 6 | 3451 | 100% | 97% | 100% | 97% | 97% | 0% | 99% | 5.1 |
+| 2020s | 6 | 3449 | 100% | 98% | 100% | 97% | 97% | 0% | 99% | 5.1 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
 
@@ -299,7 +299,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1966: Fase única (liga); Reducido: 1ª fase (mata_mata, ida_volta); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
 - 1967: Primeira fase (liga); Final (mata_mata, jogo_unico)
 - 1969: Primeira fase (liga); Fase final (liga)
-- 1970: Primeira fase (liga); Fase final (liga)
+- 1970: Primeira fase (liga); Grupo do rebaixamento (liga); Fase final (liga)
 - 1974: Torneo Preparación (grupos, 2 grupos); Copa Campeonato (grupos, 2 grupos); Grupo final do Torneo Preparación (liga); Grupo final da Copa Campeonato (liga); Reducido (mata_mata, jogo_unico); Fase final (liga)
 - 1975: Fase única (liga); Reducido (mata_mata, jogo_unico)
 - 1976 1º: Fase única (liga); Desempate da vaga (liga); Torneio de promoção (liga)
@@ -345,7 +345,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2021: Primeira fase (grupos, 2 grupos); Reducido: 1ª fase (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2022: Fase única (liga); Reducido: 1ª fase (mata_mata, jogo_unico); Reducido: 2ª fase (mata_mata, jogo_unico); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
 - 2023: Primeira fase (grupos, 2 grupos); Reducido: 1ª fase (mata_mata, jogo_unico); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 2024: Primeira fase (grupos, 2 grupos); Reducido: 1ª fase (mata_mata, ida_volta); Reducido: 2ª fase (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, jogo_unico); Desempate do rebaixamento (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2024: Primeira fase (grupos, 2 grupos); Reducido: 1ª fase (mata_mata, jogo_unico); Reducido: 2ª fase (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, jogo_unico); Desempate do rebaixamento (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2025: Primeira fase (grupos, 2 grupos); Reducido: 1ª fase (mata_mata, jogo_unico); Reducido: 2ª fase (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
@@ -388,8 +388,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1948: campeonato interrompido pela greve dos jogadores e abandonado, sem campeão (o Argentinos Juniors liderava); a AFA devolveu à 1ª divisão os últimos rebaixados (Atlanta e Ferro Carril Oeste) e não houve rebaixamento
 - 1976 1º: primeiro dos dois campeonatos de 1976, cada um com seu campeão e acesso
 - 1976 2º: segundo dos dois campeonatos de 1976, com o grupo do rebaixamento do ano
-- 2014 Zona A: torneio de transição de 2014 em duas zonas, cada uma com seu campeão e acesso
-- 2014 Zona B: torneio de transição de 2014 em duas zonas, cada uma com seu campeão e acesso
+- 2014 Zona A: torneio de transição de 2014 em duas zonas, sem campeão (D-49): subiram os 5 primeiros de cada zona (a RSSSF dá o Colón, 1º da Zona A, como campeão)
+- 2014 Zona B: torneio de transição de 2014 em duas zonas, sem campeão (D-49): subiram os 5 primeiros de cada zona (a RSSSF dá o Unión, 1º da Zona B, como campeão)
 - 2019/20: abandonado pela pandemia, sem campeão (Atlanta e San Martín de Tucumán lideravam as zonas)
 - 2025: campeão pela final do 1º acesso (Gimnasia de Mendoza 1-1 Deportivo Madryn, 3-0 nos pênaltis); o 2º acesso, pelo reducido, foi do Estudiantes de Río Cuarto (a lista de campeões da RSSSF vai até 2024; campeão pela página da temporada)
 
@@ -420,8 +420,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Nueva Chicago: 2
 - Almagro: 2
 - Atlanta: 2
-- Colón: 2
-- Unión: 2
 - Sarmiento: 2
 - Talleres: 2
 - Instituto: 2
@@ -456,6 +454,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Vélez Sarsfield: 1
 - Central Córdoba de Rosario: 1
 - Los Andes: 1
+- Colón: 1
+- Unión: 1
 - All Boys: 1
 - Temperley: 1
 - Platense: 1
@@ -474,7 +474,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Belgrano: 1
 - Independiente Rivadavia: 1
 - Gimnasia de Mendoza: 1
-- Sem campeão: 1948, 2019/20
+- Sem campeão: 1948, 2014 Zona A, 2014 Zona B, 2019/20
 
 **Campeão e vice de cada edição:**
 
@@ -541,7 +541,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1945 | Tigre | Argentino de Rosario |
 | 1946 | Banfield | Gimnasia La Plata |
 | 1947 | Gimnasia La Plata | Quilmes |
-| 1948 | — | Atlanta |
+| 1948 | — | — |
 | 1949 | Quilmes | Colón |
 | 1950 | Lanús | Colón |
 | 1951 | Rosario Central | Colón |
@@ -608,14 +608,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2011/12 | River Plate | Quilmes |
 | 2012/13 | Rosario Central | Gimnasia La Plata |
 | 2013/14 | Banfield | Defensa y Justicia |
-| 2014 Zona A | Colón | San Martín de San Juan |
-| 2014 Zona B | Unión | Crucero del Norte |
+| 2014 Zona A | — | — |
+| 2014 Zona B | — | — |
 | 2015 | Atlético Tucumán | Patronato |
 | 2016 | Talleres | Chacarita Juniors |
 | 2016/17 | Argentinos Juniors | Chacarita Juniors |
 | 2017/18 | Aldosivi | Almagro |
 | 2018/19 | Arsenal de Sarandí | Sarmiento |
-| 2019/20 | — | Atlanta |
+| 2019/20 | — | — |
 | 2020 | Sarmiento | Estudiantes de Río Cuarto |
 | 2021 | Tigre | Barracas Central |
 | 2022 | Belgrano | Instituto |
@@ -623,7 +623,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024 | Aldosivi | San Martín de Tucumán |
 | 2025 | Gimnasia de Mendoza | Deportivo Madryn |
 
-**Rebaixados marcados na classificação:** 109 em 50 edições (só onde a tabela publicada marca a queda); quem mais caiu: Defensores de Belgrano (5), Talleres de Remedios de Escalada (4), Sarmiento (4), Argentino de Quilmes (3), Barracas Central (3).
+**Rebaixados marcados na classificação:** 110 em 51 edições (só onde a tabela publicada marca a queda); quem mais caiu: Defensores de Belgrano (5), Talleres de Remedios de Escalada (4), Sarmiento (4), Argentino de Quilmes (3), Barracas Central (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -635,7 +635,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/arg-2/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 14)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 18)
 
 - **arg2-01 · 911:** «Atlético  Tucumán» → «Atlético Tucumán»: espaço duplo no nome (o leitor cortava o visitante)
 - **arg2-27 · 177:** «[Jan 8, 1932]» → «[Jan 8, 1928]»: erro de ano da página: o jogo é do fim da temporada de 1927, em 1928 (ARG2-004)
@@ -651,6 +651,10 @@ Registradas em `coleta/arg-2/explicacoes.py`; cada uma também aparece no relat�
 - **arg2-02 · 1158:** «4 Atlético Rafaela» → «4.Atlético Rafaela»: posição sem o ponto (" 8 Instituto"): o leitor quebrava a tabela e perdia a linha
 - **arg2017 · 1985:** «0-1                                        abandoned at 0-0 in 78m, awarded» → «0-1      Club Atlético All Boys   [abandoned at 0-0 in 78m, awarded on Jul 14]»: o visitante (All Boys) e a data da decisão estão na linha de baixo da página
 - **arg2017 · 1986:** «0-0      Club Atlético All Boys            on Jul 14, Pedro Mutio, Paraná, E» → «»: continuação da linha de cima (já juntada)
+- **arg2-39 · 45:** «[R]» → «»: o "[R]" do Talleres (RE) está errado: é o time principal, que joga o Promotion Tournament (ARG2-005)
+- **arg2-39 · 875:** «[R]» → «»: o "[R]" do Talleres (RE) está errado: é o time principal, que joga o Promotion Tournament (ARG2-005)
+- **arg2024 · 2318:** linha de «CSyD Madryn» apagada: linha repetida: Madryn 0-0 San Miguel é um jogo só (ARG2-008)
+- **arg2024 · 2321:** linha de «CA All Boys» apagada: linha repetida: All Boys 1-1 Colón é um jogo só (ARG2-008)
 
 ### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 2)
 

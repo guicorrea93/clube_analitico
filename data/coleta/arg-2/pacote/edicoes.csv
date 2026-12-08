@@ -60,7 +60,7 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1945,1945,1945,Segunda División 1945,21,2,pontos corridos,Tigre,Argentino de Rosario,RSSSF,
 1946,1946,1946,Segunda División 1946,21,2,pontos corridos,Banfield,Gimnasia La Plata,RSSSF,
 1947,1947,1947,Segunda División 1947,20,2,pontos corridos,Gimnasia La Plata,Quilmes,RSSSF,
-1948,1948,1948,Segunda División 1948,22,2,2 grupos + pontos corridos,,Atlanta,RSSSF,"campeonato interrompido pela greve dos jogadores e abandonado, sem campeão (o Argentinos Juniors liderava); a AFA devolveu à 1ª divisão os últimos rebaixados (Atlanta e Ferro Carril Oeste) e não houve rebaixamento"
+1948,1948,1948,Segunda División 1948,22,2,2 grupos + pontos corridos,,,RSSSF,"campeonato interrompido pela greve dos jogadores e abandonado, sem campeão (o Argentinos Juniors liderava); a AFA devolveu à 1ª divisão os últimos rebaixados (Atlanta e Ferro Carril Oeste) e não houve rebaixamento"
 1949,1949,1949,Primera B 1949,21,2,pontos corridos,Quilmes,Colón,RSSSF,
 1950,1950,1950,Primera B 1950,12,2,pontos corridos,Lanús,Colón,RSSSF,
 1951,1951,1951,Primera B 1951,16,2,pontos corridos,Rosario Central,Colón,RSSSF,
@@ -127,14 +127,14 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 2011/12,2011,2012,Primera B Nacional 2011/12,20,3,pontos corridos + desempate,River Plate,Quilmes,RSSSF,
 2012/13,2012,2013,Primera B Nacional 2012/13,20,3,pontos corridos,Rosario Central,Gimnasia La Plata,RSSSF,
 2013/14,2013,2014,Primera B Nacional 2013/14,22,3,pontos corridos + desempate,Banfield,Defensa y Justicia,RSSSF,
-2014 Zona A,2014,2014,Primera B Nacional 2014 – Zona A,11,3,pontos corridos + mata-mata,Colón,San Martín de San Juan,RSSSF,"torneio de transição de 2014 em duas zonas, cada uma com seu campeão e acesso"
-2014 Zona B,2014,2014,Primera B Nacional 2014 – Zona B,11,3,pontos corridos + mata-mata,Unión,Crucero del Norte,RSSSF,"torneio de transição de 2014 em duas zonas, cada uma com seu campeão e acesso"
+2014 Zona A,2014,2014,Primera B Nacional 2014 – Zona A,11,3,pontos corridos + mata-mata,,,RSSSF,"torneio de transição de 2014 em duas zonas, sem campeão (D-49): subiram os 5 primeiros de cada zona (a RSSSF dá o Colón, 1º da Zona A, como campeão)"
+2014 Zona B,2014,2014,Primera B Nacional 2014 – Zona B,11,3,pontos corridos + mata-mata,,,RSSSF,"torneio de transição de 2014 em duas zonas, sem campeão (D-49): subiram os 5 primeiros de cada zona (a RSSSF dá o Unión, 1º da Zona B, como campeão)"
 2015,2015,2015,Primera B Nacional 2015,22,3,pontos corridos + mata-mata + desempate,Atlético Tucumán,Patronato,RSSSF,
 2016,2016,2016,Primera B Nacional 2016,22,3,pontos corridos,Talleres,Chacarita Juniors,RSSSF,
 2016/17,2016,2017,Primera B Nacional 2016/17,23,3,pontos corridos,Argentinos Juniors,Chacarita Juniors,RSSSF,
 2017/18,2017,2018,Primera B Nacional 2017/18,25,3,pontos corridos + mata-mata,Aldosivi,Almagro,RSSSF,
 2018/19,2018,2019,Primera B Nacional 2018/19,25,3,pontos corridos + mata-mata,Arsenal de Sarandí,Sarmiento,RSSSF,
-2019/20,2019,2020,Primera Nacional 2019/20,32,3,2 grupos,,Atlanta,RSSSF,"abandonado pela pandemia, sem campeão (Atlanta e San Martín de Tucumán lideravam as zonas)"
+2019/20,2019,2020,Primera Nacional 2019/20,32,3,2 grupos,,,RSSSF,"abandonado pela pandemia, sem campeão (Atlanta e San Martín de Tucumán lideravam as zonas)"
 2020,2020,2021,Primera Nacional 2020 – Campeonato Transición,32,3,2 grupos + mata-mata,Sarmiento,Estudiantes de Río Cuarto,RSSSF,
 2021,2021,2021,Primera Nacional 2021,35,3,2 grupos + mata-mata,Tigre,Barracas Central,RSSSF,
 2022,2022,2022,Primera Nacional 2022,37,3,pontos corridos + mata-mata,Belgrano,Instituto,RSSSF,

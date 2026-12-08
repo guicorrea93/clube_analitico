@@ -1701,3 +1701,46 @@ clube novo: 9 de Octubre de Manta (Manta, Manabí).
 - Abertos: VEN1-009 (1986 Marítimo x Estudiantes, anotar), VEN1-007 (3ª fonte).
 
 **Para o agente 1:** recarregar arg-1, bol-1 e ven-1; ler a coluna `oficial` do edicoes.csv da ven-1 (D-47).
+
+## Correções da revisão de 03/12 — 2ªs divisões (resto do plano) — 08/12/2026
+
+**Argentino 2ª (`arg-2`):**
+- ARG2-005: 1939, o Talleres (RE) é o time principal (a página marcava "[R]" na tabela geral): 33 jogos trocaram de clube.
+- ARG2-006: 1970 com o "Relegation Group" (28 jogos, Tigre rebaixado); o reclassificatório contra a 3ª fica de fora.
+- ARG2-008: 2024, as duas linhas repetidas do reducido saíram (Madryn x San Miguel, All Boys x Colón).
+- ARG2-017: 1996/97, as rodadas interzonais 6 e 14 ficam uma vez só (32 jogos saíram; grupo "Interzonal").
+- ARG2-011 (D-49 B): 2014 Zona A e Zona B sem campeão, com a nota "subiram os 5 primeiros de cada zona".
+- ARG2-010: sem campeão, sem vice também no edicoes.csv (1948, 2014 e 2019/20 tinham vice).
+- Abertos: ARG2-013 (2026 só depois da final do reducido, 12 e 19/12; a RSSSF ainda não tem a temporada), ARG2-012
+  (3ª fonte).
+
+**Equatoriano 2ª (`ecu-2`):**
+- ECU2-004: vices das 30 edições só com campeão (1974-1999) pela lista da RSSSF, conferidos com a Wikipédia es (todos
+  iguais).
+- ECU2-006: cidade de 9 dos 15 clubes (Atlético Porteño, Audaz Octubrino, Brasilia, Chacaritas, Independiente Juniors,
+  Leones, Leones del Norte, San Antonio, Vargas Torres); sem artigo: Atlético Vinotinto, El Globo, Abdón Calderón,
+  Estudiantes del Guayas, Palestino, San Pedro. Vale também na `ecu-copa`.
+- ECU2-007: Serie B 2026 (192 jogos, campeão Atlético Rojiblanco, vice Vinotinto). Dois clubes novos por compra de vaga:
+  Atlético Rojiblanco (Guayaquil, ex-vaga do Atlético Vinotinto) e Sociedad Deportivo Santo Domingo (ex-vaga do Vargas
+  Torres).
+- Leones del Norte (2022-2024), Leones e Leones (Atuntaqui) (2025) juntos em "Leones de Atuntaqui" (o mesmo clube, que
+  mudou de nome; ok do Guilherme 08/12), na `ecu-2` e na `ecu-copa`. Os clubes novos de 2026 e a cidade atual dos clubes
+  colombianos que mudaram de sede também com ok dele.
+- Aberto: ECU2-005 (3ª fonte).
+
+**Uruguaio 2ª (`uru-2`):**
+- URU2-002: vices das 28 edições só com campeão (1961-2008/09) pela tabela de temporadas da Wikipédia es.
+- URU2-004: já estava certo no pacote (resto do jogo em 06/10/2018), pelo leitor de datas do bloco "Antes".
+- Aberto: URU2-005 (3ª fonte).
+
+**Colombiano 2ª (`col-2`):**
+- COL2-001 (D-48 A): 2025 em duas edições, 2025-I (Jaguares, vice Patriotas Boyacá) e 2025-II (Cúcuta, vice Real
+  Cundinamarca); a "2025" sai.
+- COL2-002 (D-57 a): vice de 2002 Alianza Petrolera (Alianza FC), com a nota do Deportes Tolima B.
+- COL2-004: o "|" saiu dos nomes de 1995; cidade do Expreso Rojo (Zipaquirá), Real Cundinamarca (Mosquera) e Real
+  Santander (Piedecuesta), pela ficha atual de cada clube (as mudanças de sede ficam no comentário); Orsomarso sem artigo.
+- Aberto: COL2-003 (2026: os dois torneios acabaram, mas a temporada só fecha em 08/12/2026, com a repescagem do
+  2º acesso).
+
+**Para o agente 1:** recarregar arg-2, ecu-2, uru-2, col-2, ecu-copa e col-copa; na col-2, a edição "2025" virou
+"2025-I" e "2025-II"; na ecu-2 e na ecu-copa, "Leones (Equador)" e "Leones del Norte" viraram "Leones de Atuntaqui".

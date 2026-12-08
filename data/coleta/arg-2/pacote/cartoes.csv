@@ -39007,107 +39007,122 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2024-0727,San Martín de San Juan,Alejandro Molina,53,,amarelo,ESPN
 2024-0727,Gimnasia y Tiro,Lautaro Gordillo,89,,amarelo,ESPN
 2024-0727,Gimnasia y Tiro,Walter Busse,89,,vermelho,ESPN
-2024-0732,All Boys,Maximiliano Coronel,40,,amarelo,ESPN
-2024-0732,All Boys,Juan Passaglia,40,,amarelo,ESPN
-2024-0732,San Martín de San Juan,Santiago López Garcia,45,1,amarelo,ESPN
-2024-0732,San Martín de San Juan,Rodrigo Cáceres,59,,amarelo,ESPN
-2024-0733,Deportivo Madryn,Pablo Calderón,40,,amarelo,ESPN
-2024-0733,Deportivo Madryn,Diego Braghieri,40,,amarelo,ESPN
-2024-0733,Deportivo Madryn,Yair Bonnín,40,,amarelo,ESPN
-2024-0733,Gimnasia de Mendoza,Diego Mondino,42,,amarelo,ESPN
-2024-0733,Gimnasia de Mendoza,Nicolás Rinaldi,44,,amarelo,ESPN
-2024-0733,Gimnasia de Mendoza,Luis Silba,78,,amarelo,ESPN
-2024-0733,Deportivo Madryn,Pablo Calderón,78,,vermelho,ESPN
-2024-0733,Gimnasia de Mendoza,Matías Recalde,84,,amarelo,ESPN
-2024-0734,San Martín de Tucumán,Matias Garcia,55,,amarelo,ESPN
-2024-0734,San Telmo,Emiliano Franco,66,,amarelo,ESPN
-2024-0734,San Martín de Tucumán,Matías García,72,,amarelo,ESPN
-2024-0734,San Martín de Tucumán,Lautaro Fedele,79,,amarelo,ESPN
-2024-0735,Quilmes,Santiago Moya,44,,amarelo,ESPN
-2024-0735,Nueva Chicago,Stefano Callegari,54,,amarelo,ESPN
-2024-0735,Nueva Chicago,Iván Maggi,61,,amarelo,ESPN
-2024-0735,Nueva Chicago,Diego Arroyo,88,,amarelo,ESPN
-2024-0736,Quilmes,Maximiliano Gagliardo,45,2,amarelo,ESPN
-2024-0736,Quilmes,Leandro Allende,50,,amarelo,ESPN
-2024-0736,Nueva Chicago,Facundo Castro,55,,amarelo,ESPN
-2024-0736,Quilmes,Leandro Allende,59,,vermelho,ESPN
-2024-0736,Nueva Chicago,Agustin Paz,61,,amarelo,ESPN
-2024-0736,Quilmes,Santiago Moya,62,,vermelho,ESPN
-2024-0736,Nueva Chicago,Evelio Cardozo,65,,vermelho,ESPN
-2024-0736,Nueva Chicago,Roque Ramirez,76,,amarelo,ESPN
-2024-0736,Quilmes,Esteban Glellel,85,,amarelo,ESPN
-2024-0736,Quilmes,Santiago Puzzo,90,7,amarelo,ESPN
-2024-0737,All Boys,Hernán Grana,35,,amarelo,ESPN
-2024-0737,San Martín de San Juan,Rodrigo Cáceres,58,,amarelo,ESPN
-2024-0737,All Boys,Jonathan Ferrari,67,,amarelo,ESPN
-2024-0737,All Boys,Santiago Gallucci,79,,amarelo,ESPN
-2024-0737,All Boys,Franco Toloza,81,,vermelho,ESPN
-2024-0737,All Boys,Maximiliano Coronel,82,,amarelo,ESPN
-2024-0737,All Boys,Juan Salas,88,,vermelho,ESPN
-2024-0737,All Boys,Jonathan Ferrari,90,4,vermelho,ESPN
-2024-0738,San Telmo,Agustín Lamosa,31,,amarelo,ESPN
-2024-0738,San Telmo,Alexis Cossio,51,,amarelo,ESPN
-2024-0738,San Martín de Tucumán,Juan Cuevas,61,,amarelo,ESPN
-2024-0738,San Telmo,Hector González,70,,amarelo,ESPN
-2024-0739,Deportivo Madryn,Federico Recalde,7,,amarelo,ESPN
-2024-0739,Gimnasia de Mendoza,Matías Tagliamonte,29,,amarelo,ESPN
-2024-0739,Deportivo Madryn,Facundo Giacopuzzi,44,,amarelo,ESPN
-2024-0739,Gimnasia de Mendoza,Jere Rodríguez,56,,amarelo,ESPN
-2024-0739,Gimnasia de Mendoza,Maximiliano Padilla,74,,amarelo,ESPN
-2024-0740,Nueva Chicago,Agustin Paz,28,,amarelo,ESPN
-2024-0740,San Martín de San Juan,Nicolás Franco,82,,amarelo,ESPN
-2024-0741,San Martín de Tucumán,Lucas Diarte,31,,amarelo,ESPN
-2024-0741,San Martín de Tucumán,Axel Bordón,37,,amarelo,ESPN
-2024-0741,San Martín de Tucumán,Matías García,46,,amarelo,ESPN
-2024-0741,San Martín de Tucumán,Nicolás Moreno,81,,amarelo,ESPN
-2024-0741,Gimnasia de Mendoza,Federico Torres,83,,amarelo,ESPN
-2024-0741,San Martín de Tucumán,Darío Sand,88,,amarelo,ESPN
-2024-0741,San Martín de Tucumán,Nicolás Moreno,90,9,vermelho,ESPN
-2024-0742,San Martín de San Juan,Nicolas Pelaitay,12,,amarelo,ESPN
-2024-0742,Nueva Chicago,Mauro Zurita,21,,amarelo,ESPN
-2024-0742,Nueva Chicago,Facundo Castro,31,,amarelo,ESPN
-2024-0742,Nueva Chicago,Agustin Paz,37,,amarelo,ESPN
-2024-0742,Nueva Chicago,Stefano Callegari,38,,amarelo,ESPN
-2024-0742,San Martín de San Juan,Sebastián Emmanuel González,38,,amarelo,ESPN
-2024-0742,San Martín de San Juan,Maximiliano Casa,59,,amarelo,ESPN
-2024-0742,San Martín de San Juan,Enzo Avaro,90,1,amarelo,ESPN
-2024-0743,Gimnasia de Mendoza,Maximiliano Padilla,12,,amarelo,ESPN
-2024-0743,San Martín de Tucumán,Guillermo Ferracuti,36,,amarelo,ESPN
-2024-0743,San Martín de Tucumán,Matias Garcia,45,1,amarelo,ESPN
-2024-0743,San Martín de Tucumán,Darío Sand,72,,amarelo,ESPN
-2024-0744,San Martín de San Juan,Federico González,48,,amarelo,ESPN
-2024-0744,Gimnasia de Mendoza,Nazareno Solis,54,,amarelo,ESPN
-2024-0744,San Martín de San Juan,Maximiliano Casa,67,,amarelo,ESPN
-2024-0744,San Martín de San Juan,Matias Borgogno,74,,amarelo,ESPN
-2024-0744,Gimnasia de Mendoza,Agustín Bindella,89,,amarelo,ESPN
-2024-0745,Brown de Adrogué,Rafael Sangiovani,31,,amarelo,ESPN
-2024-0745,Brown de Adrogué,Abel Masuero,36,,amarelo,ESPN
-2024-0745,Brown de Adrogué,Lautaro Lovazzano,45,3,amarelo,ESPN
-2024-0745,Brown de Adrogué,Carlos Aguirre,49,,amarelo,ESPN
-2024-0745,Brown de Adrogué,Leonel Buter,63,,amarelo,ESPN
-2024-0745,Atlético Rafaela,Rodrigo Colombo,67,,amarelo,ESPN
-2024-0745,Brown de Adrogué,Francisco Nouet,71,,amarelo,ESPN
-2024-0745,Atlético Rafaela,Matias Pardo,80,,amarelo,ESPN
-2024-0745,Atlético Rafaela,Kevin Jappert,83,,amarelo,ESPN
-2024-0745,Atlético Rafaela,Emanuel Bilbao,90,4,amarelo,ESPN
-2024-0745,Brown de Adrogué,Gonzalo Desio,90,7,amarelo,ESPN
-2024-0745,Brown de Adrogué,Matías Nouet,90,8,amarelo,ESPN
-2024-0746,Atlético Rafaela,Matias Pardo,50,,amarelo,ESPN
-2024-0746,Talleres de Remedios de Escalada,Fernando Enrique,57,,amarelo,ESPN
-2024-0746,Talleres de Remedios de Escalada,Nicolás Molina,65,,amarelo,ESPN
-2024-0746,Talleres de Remedios de Escalada,Franco Pulicastro,72,,amarelo,ESPN
-2024-0746,Atlético Rafaela,Kevin Jappert,73,,amarelo,ESPN
-2024-0746,Talleres de Remedios de Escalada,Fernando Duré,80,,amarelo,ESPN
-2024-0746,Atlético Rafaela,Juan Galeano,81,,amarelo,ESPN
-2024-0746,Talleres de Remedios de Escalada,Nicolás Malvacio,87,,amarelo,ESPN
-2024-0746,Atlético Rafaela,Matías Valdivia,90,3,amarelo,ESPN
-2024-0746,Talleres de Remedios de Escalada,Mauro Casoli,98,,vermelho,ESPN
-2024-0747,Aldosivi,Jorge Carranza,65,,amarelo,ESPN
-2024-0747,Aldosivi,Emanuel Iñiguez,65,,amarelo,ESPN
-2024-0747,Aldosivi,Marcelo Esponda,75,,amarelo,ESPN
-2024-0747,San Martín de Tucumán,Juan Cuevas,84,,amarelo,ESPN
-2024-0747,San Martín de Tucumán,Gonzalo Klusener,89,,amarelo,ESPN
-2024-0747,San Martín de Tucumán,Lucas Diarte,90,3,amarelo,ESPN
+2024-0728,Deportivo Madryn,Nicolás Sánchez,8,,amarelo,ESPN
+2024-0728,San Miguel (Argentina),Thiago Cravero,21,,amarelo,ESPN
+2024-0728,San Miguel (Argentina),Facundo Cardozo,37,,amarelo,ESPN
+2024-0728,San Miguel (Argentina),Lautaro Villegas,60,,amarelo,ESPN
+2024-0728,San Miguel (Argentina),Ariel Kippes,82,,amarelo,ESPN
+2024-0728,Deportivo Madryn,Pablo Calderón,83,,amarelo,ESPN
+2024-0728,San Miguel (Argentina),Peter Martínez Grance,84,,amarelo,ESPN
+2024-0728,Deportivo Madryn,Hernán Zuliani,84,,amarelo,ESPN
+2024-0728,Deportivo Madryn,Jonatan Palacio,90,,amarelo,ESPN
+2024-0728,Deportivo Madryn,Facundo Giacopuzzi,90,,amarelo,ESPN
+2024-0729,Colón,Braian Guille,24,,amarelo,ESPN
+2024-0729,All Boys,Franco Toloza,40,,amarelo,ESPN
+2024-0729,Colón,Ezequiel Herrera,53,,amarelo,ESPN
+2024-0729,Colón,Nicolás Talpone,60,,amarelo,ESPN
+2024-0729,All Boys,Santiago Gallucci,60,,amarelo,ESPN
+2024-0730,All Boys,Maximiliano Coronel,40,,amarelo,ESPN
+2024-0730,All Boys,Juan Passaglia,40,,amarelo,ESPN
+2024-0730,San Martín de San Juan,Santiago López Garcia,45,1,amarelo,ESPN
+2024-0730,San Martín de San Juan,Rodrigo Cáceres,59,,amarelo,ESPN
+2024-0731,Deportivo Madryn,Pablo Calderón,40,,amarelo,ESPN
+2024-0731,Deportivo Madryn,Diego Braghieri,40,,amarelo,ESPN
+2024-0731,Deportivo Madryn,Yair Bonnín,40,,amarelo,ESPN
+2024-0731,Gimnasia de Mendoza,Diego Mondino,42,,amarelo,ESPN
+2024-0731,Gimnasia de Mendoza,Nicolás Rinaldi,44,,amarelo,ESPN
+2024-0731,Gimnasia de Mendoza,Luis Silba,78,,amarelo,ESPN
+2024-0731,Deportivo Madryn,Pablo Calderón,78,,vermelho,ESPN
+2024-0731,Gimnasia de Mendoza,Matías Recalde,84,,amarelo,ESPN
+2024-0732,San Martín de Tucumán,Matias Garcia,55,,amarelo,ESPN
+2024-0732,San Telmo,Emiliano Franco,66,,amarelo,ESPN
+2024-0732,San Martín de Tucumán,Matías García,72,,amarelo,ESPN
+2024-0732,San Martín de Tucumán,Lautaro Fedele,79,,amarelo,ESPN
+2024-0733,Quilmes,Santiago Moya,44,,amarelo,ESPN
+2024-0733,Nueva Chicago,Stefano Callegari,54,,amarelo,ESPN
+2024-0733,Nueva Chicago,Iván Maggi,61,,amarelo,ESPN
+2024-0733,Nueva Chicago,Diego Arroyo,88,,amarelo,ESPN
+2024-0734,Quilmes,Maximiliano Gagliardo,45,2,amarelo,ESPN
+2024-0734,Quilmes,Leandro Allende,50,,amarelo,ESPN
+2024-0734,Nueva Chicago,Facundo Castro,55,,amarelo,ESPN
+2024-0734,Quilmes,Leandro Allende,59,,vermelho,ESPN
+2024-0734,Nueva Chicago,Agustin Paz,61,,amarelo,ESPN
+2024-0734,Quilmes,Santiago Moya,62,,vermelho,ESPN
+2024-0734,Nueva Chicago,Evelio Cardozo,65,,vermelho,ESPN
+2024-0734,Nueva Chicago,Roque Ramirez,76,,amarelo,ESPN
+2024-0734,Quilmes,Esteban Glellel,85,,amarelo,ESPN
+2024-0734,Quilmes,Santiago Puzzo,90,7,amarelo,ESPN
+2024-0735,All Boys,Hernán Grana,35,,amarelo,ESPN
+2024-0735,San Martín de San Juan,Rodrigo Cáceres,58,,amarelo,ESPN
+2024-0735,All Boys,Jonathan Ferrari,67,,amarelo,ESPN
+2024-0735,All Boys,Santiago Gallucci,79,,amarelo,ESPN
+2024-0735,All Boys,Franco Toloza,81,,vermelho,ESPN
+2024-0735,All Boys,Maximiliano Coronel,82,,amarelo,ESPN
+2024-0735,All Boys,Juan Salas,88,,vermelho,ESPN
+2024-0735,All Boys,Jonathan Ferrari,90,4,vermelho,ESPN
+2024-0736,San Telmo,Agustín Lamosa,31,,amarelo,ESPN
+2024-0736,San Telmo,Alexis Cossio,51,,amarelo,ESPN
+2024-0736,San Martín de Tucumán,Juan Cuevas,61,,amarelo,ESPN
+2024-0736,San Telmo,Hector González,70,,amarelo,ESPN
+2024-0737,Deportivo Madryn,Federico Recalde,7,,amarelo,ESPN
+2024-0737,Gimnasia de Mendoza,Matías Tagliamonte,29,,amarelo,ESPN
+2024-0737,Deportivo Madryn,Facundo Giacopuzzi,44,,amarelo,ESPN
+2024-0737,Gimnasia de Mendoza,Jere Rodríguez,56,,amarelo,ESPN
+2024-0737,Gimnasia de Mendoza,Maximiliano Padilla,74,,amarelo,ESPN
+2024-0738,Nueva Chicago,Agustin Paz,28,,amarelo,ESPN
+2024-0738,San Martín de San Juan,Nicolás Franco,82,,amarelo,ESPN
+2024-0739,San Martín de Tucumán,Lucas Diarte,31,,amarelo,ESPN
+2024-0739,San Martín de Tucumán,Axel Bordón,37,,amarelo,ESPN
+2024-0739,San Martín de Tucumán,Matías García,46,,amarelo,ESPN
+2024-0739,San Martín de Tucumán,Nicolás Moreno,81,,amarelo,ESPN
+2024-0739,Gimnasia de Mendoza,Federico Torres,83,,amarelo,ESPN
+2024-0739,San Martín de Tucumán,Darío Sand,88,,amarelo,ESPN
+2024-0739,San Martín de Tucumán,Nicolás Moreno,90,9,vermelho,ESPN
+2024-0740,San Martín de San Juan,Nicolas Pelaitay,12,,amarelo,ESPN
+2024-0740,Nueva Chicago,Mauro Zurita,21,,amarelo,ESPN
+2024-0740,Nueva Chicago,Facundo Castro,31,,amarelo,ESPN
+2024-0740,Nueva Chicago,Agustin Paz,37,,amarelo,ESPN
+2024-0740,Nueva Chicago,Stefano Callegari,38,,amarelo,ESPN
+2024-0740,San Martín de San Juan,Sebastián Emmanuel González,38,,amarelo,ESPN
+2024-0740,San Martín de San Juan,Maximiliano Casa,59,,amarelo,ESPN
+2024-0740,San Martín de San Juan,Enzo Avaro,90,1,amarelo,ESPN
+2024-0741,Gimnasia de Mendoza,Maximiliano Padilla,12,,amarelo,ESPN
+2024-0741,San Martín de Tucumán,Guillermo Ferracuti,36,,amarelo,ESPN
+2024-0741,San Martín de Tucumán,Matias Garcia,45,1,amarelo,ESPN
+2024-0741,San Martín de Tucumán,Darío Sand,72,,amarelo,ESPN
+2024-0742,San Martín de San Juan,Federico González,48,,amarelo,ESPN
+2024-0742,Gimnasia de Mendoza,Nazareno Solis,54,,amarelo,ESPN
+2024-0742,San Martín de San Juan,Maximiliano Casa,67,,amarelo,ESPN
+2024-0742,San Martín de San Juan,Matias Borgogno,74,,amarelo,ESPN
+2024-0742,Gimnasia de Mendoza,Agustín Bindella,89,,amarelo,ESPN
+2024-0743,Brown de Adrogué,Rafael Sangiovani,31,,amarelo,ESPN
+2024-0743,Brown de Adrogué,Abel Masuero,36,,amarelo,ESPN
+2024-0743,Brown de Adrogué,Lautaro Lovazzano,45,3,amarelo,ESPN
+2024-0743,Brown de Adrogué,Carlos Aguirre,49,,amarelo,ESPN
+2024-0743,Brown de Adrogué,Leonel Buter,63,,amarelo,ESPN
+2024-0743,Atlético Rafaela,Rodrigo Colombo,67,,amarelo,ESPN
+2024-0743,Brown de Adrogué,Francisco Nouet,71,,amarelo,ESPN
+2024-0743,Atlético Rafaela,Matias Pardo,80,,amarelo,ESPN
+2024-0743,Atlético Rafaela,Kevin Jappert,83,,amarelo,ESPN
+2024-0743,Atlético Rafaela,Emanuel Bilbao,90,4,amarelo,ESPN
+2024-0743,Brown de Adrogué,Gonzalo Desio,90,7,amarelo,ESPN
+2024-0743,Brown de Adrogué,Matías Nouet,90,8,amarelo,ESPN
+2024-0744,Atlético Rafaela,Matias Pardo,50,,amarelo,ESPN
+2024-0744,Talleres de Remedios de Escalada,Fernando Enrique,57,,amarelo,ESPN
+2024-0744,Talleres de Remedios de Escalada,Nicolás Molina,65,,amarelo,ESPN
+2024-0744,Talleres de Remedios de Escalada,Franco Pulicastro,72,,amarelo,ESPN
+2024-0744,Atlético Rafaela,Kevin Jappert,73,,amarelo,ESPN
+2024-0744,Talleres de Remedios de Escalada,Fernando Duré,80,,amarelo,ESPN
+2024-0744,Atlético Rafaela,Juan Galeano,81,,amarelo,ESPN
+2024-0744,Talleres de Remedios de Escalada,Nicolás Malvacio,87,,amarelo,ESPN
+2024-0744,Atlético Rafaela,Matías Valdivia,90,3,amarelo,ESPN
+2024-0744,Talleres de Remedios de Escalada,Mauro Casoli,98,,vermelho,ESPN
+2024-0745,Aldosivi,Jorge Carranza,65,,amarelo,ESPN
+2024-0745,Aldosivi,Emanuel Iñiguez,65,,amarelo,ESPN
+2024-0745,Aldosivi,Marcelo Esponda,75,,amarelo,ESPN
+2024-0745,San Martín de Tucumán,Juan Cuevas,84,,amarelo,ESPN
+2024-0745,San Martín de Tucumán,Gonzalo Klusener,89,,amarelo,ESPN
+2024-0745,San Martín de Tucumán,Lucas Diarte,90,3,amarelo,ESPN
 2025-0001,Arsenal de Sarandí,Alexis Sosa,1,,amarelo,ESPN
 2025-0001,All Boys,Jonathan Ferrari,28,,amarelo,ESPN
 2025-0001,Arsenal de Sarandí,Iván Cabrera,28,,amarelo,ESPN

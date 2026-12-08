@@ -48,6 +48,7 @@ class Edicao:
     espn: tuple[str, str] | None = None  # (não usado: a ESPN não tem a Primera B)
     tabelas: list[tuple[str, int, int | None]] = field(default_factory=list)   # trechos lidos só pelas tabelas
     ranking: tuple[str, int, int] | None = None   # "Final Ranking" da RSSSF (1991-1998): a ordem oficial da classificação
+    torneio: str = ""                   # torneio do ano que é edição à parte (2025-I: "Apertura"): só as fases dele, sem o prefixo
 
     @property
     def pontos_vitoria(self) -> int:
@@ -85,7 +86,8 @@ EDICOES: list[Edicao] = [
     # Centauros, os melhores clubes da Primera B) são as semifinais; "Final Second Level", a final (Tolima B x Centauros)
     _e("2002", 2002, 2002, [("col02", 1286, 1540)], "Primera B 2002",
        fases=[(r"^Final Reserves", "Semifinal"), (r"^Playoff Promotion", "Semifinal")],
-       obs="jogada junto com o Torneo Nacional de Reservas: os times B dos clubes da 1ª entram como reservas"),
+       obs="jogada junto com o Torneo Nacional de Reservas: os times B dos clubes da 1ª entram como reservas; vice o Alianza "
+           "Petrolera, finalista da Primera B pela Dimayor (a RSSSF dá o Deportes Tolima B, D-57)"),
     _e("2003", 2003, 2003, [("col03", 1129, 1345)], "Primera B 2003", wiki="2003", wiki_fases={""},
        obs="fase regular pela Wikipédia em espanhol (a página da RSSSF só traz as últimas rodadas)"),
     _e("2004", 2004, 2004, [("col04", 1155, 1304)], "Primera B 2004"),
@@ -107,9 +109,19 @@ EDICOES: list[Edicao] = [
     _e("2021-I", 2021, 2021, [], "Primera B 2021-I", wiki="2021-I",
        obs="a final extra (Huila, campeão de 2020, x Quindío, campeão da 2021-I) entra como fase de desempate"),
     _e("2021-II", 2021, 2021, [], "Primera B 2021-II", wiki="2021-II"),
-    *[_e(str(a), a, a, [], f"Primera B {a}", wiki=str(a)) for a in range(2022, 2026)],
+    *[_e(str(a), a, a, [], f"Primera B {a}", wiki=str(a)) for a in range(2022, 2025)],
+    # D-48 A (04/12/2026, COL2-001): 2025 teve dois campeões (Dimayor e Wikipédia es), como 2021; a grande final não foi jogada
+    # porque os dois subiram pela reclassificação. A RSSSF (col2champ) dá só o Jaguares, com o Cúcuta de vice
+    _e("2025-I", 2025, 2025, [], "Primera B 2025-I (Torneo Apertura)", wiki="2025", torneio="Apertura",
+       campeao_rsssf="Jaguares de Córdoba",
+       obs="Torneo Apertura (D-48): campeão Jaguares, vice Patriotas Boyacá; a grande final do ano não foi jogada porque os "
+           "dois campeões subiram pela reclassificação"),
+    _e("2025-II", 2025, 2025, [], "Primera B 2025-II (Torneo Finalización)", wiki="2025", torneio="Finalización",
+       campeao_rsssf="Cúcuta Deportivo",
+       obs="Torneo Finalización (D-48): campeão Cúcuta Deportivo, vice Real Cundinamarca; a grande final do ano não foi "
+           "jogada porque os dois campeões subiram pela reclassificação"),
 ]
-assert len(EDICOES) == 37, len(EDICOES)
+assert len(EDICOES) == 38, len(EDICOES)
 _RANKING = {"1991": ("col91", 115, 125), "1992": ("col92", 139, 151), "1993": ("col93", 144, 158), "1994": ("col94", 150, 164),
             "1995": ("col95", 77, 91), "1995/96": ("col96", 1506, 1520), "1996/97": ("col97", 1519, 1535),
             "1997": ("col97", 1608, 1624), "1998": ("col98", 1006, 1022)}

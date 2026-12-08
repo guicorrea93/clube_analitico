@@ -61,5 +61,9 @@ EXPLICACOES: dict[str, list[str]] = {
     "2021-I": ["A Wikipédia dá o título da 2021-I ao Atlético Huila, que ganhou a final extra contra o Deportes Quindío "
                "(campeão do torneio); a lista da RSSSF e o escopo dão o título ao Quindío, e a final extra entra como "
                "\"Desempate do título (final extra)\"."],
-    "2025": ["Vice: a RSSSF dá o Cúcuta Deportivo; a Wikipédia, o Patriotas Boyacá. Fica o da RSSSF."],
+    "2025-I": ["D-48 (04/12/2026): 2025 em duas edições, como 2021. A RSSSF (col2champ) dá um título só, do Jaguares, com o "
+               "Cúcuta Deportivo de vice; a Dimayor e a Wikipédia dão dois campeões: Jaguares no Apertura (0-0 e 3-0 contra o "
+               "Patriotas Boyacá) e Cúcuta no Finalización (contra o Real Cundinamarca). A grande final não foi jogada."],
+    "2025-II": ["D-48 (04/12/2026): o Finalización de 2025 é edição à parte; campeão Cúcuta Deportivo (final contra o Real "
+                "Cundinamarca, 3-2 nos pênaltis)."],
 }

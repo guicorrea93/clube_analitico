@@ -431,7 +431,9 @@ def gravar(eds: list[dict]) -> None:
                         L["artilheiros"].append([e.temporada, jog, c, ng, "contagem dos gols com autor"])
         # edição
         final = d["final"]
-        vice = final[1]["clube"] if len(final) > 1 and d["campeao"] else (clube(e.vice, e.ano_inicio) or "" if e.vice else "")
+        # sem classificação (edições só com o campeão): o vice da edição ou o da lista da RSSSF (ecua2champ; ECU2-004)
+        v_lista = e.vice or VICES.get(e.temporada, "")
+        vice = final[1]["clube"] if len(final) > 1 and d["campeao"] else (clube(v_lista, e.ano_inicio) or "" if v_lista else "")
         L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, len(d["clubes"]), e.pontos_vitoria,
                              ("sem jogos (só a tabela final)" if e.sem_jogos else
                               formato(ordem_f, L["fases"], e.temporada)), d["campeao"] or "", vice,
@@ -449,7 +451,8 @@ def gravar(eds: list[dict]) -> None:
         for r in d["final"]:
             if r["clube"] in CLUBES:
                 so_tabela[r["clube"]][f"tabela:{r['clube']}"].append(e.ano_inicio)
-        for nome_ in (d["camp_txt"], e.vice):
+        # o vice da lista entra também nas edições só com o campeão (ECU2-004: UD Valdez, River Plate de Riobamba)
+        for nome_ in (d["camp_txt"], e.vice or (VICES.get(e.temporada, "") if len(d["final"]) < 2 else "")):
             if nome_ and (c_ := clube(nome_, e.ano_inicio)):
                 so_tabela[c_][f"lista:{nome_}"].append(e.ano_inicio)
     # clubes que só estão no "Final Ranking" (sem jogos nem tabela: 1993, 1994, o Torneo Adecuación de 1997)

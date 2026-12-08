@@ -185,7 +185,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         for c in clubes:
             x = calc.get(c, [0] * 6)
             linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": x[1] * pv + x[2],
-                           "ajuste": 0, "obs": notas.get(c, ""),
+                           "ajuste": 0, "obs": OBS_CLASSIF.get((e.temporada, c), notas.get(c, "")),
                            "fonte": "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
         # D-02: fase alcançada; na fase final de liga (quadrangulares, hexagonal), a ordem dela; depois a campanha (CO-002)
         fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
@@ -206,6 +206,11 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
 
 
 VICES: dict[str, str] = {}
+# D-57 a (04/12/2026, COL2-002): o vice de 2002 é o Alianza Petrolera, finalista da Primera B na lista homologada pela Dimayor
+# (Wikipédia es: final Centauros 0-0 e 1-0); a RSSSF dá o Deportes Tolima B, time reserva que não podia subir
+VICE_DECIDIDO = {"2002": "Alianza Petrolera"}
+OBS_CLASSIF = {("2002", "Deportes Tolima (reservas)"): "finalista da \"Final Second Level\" da RSSSF com o Centauros; como "
+                                                      "time reserva não subia, e o vice da Dimayor é o Alianza Petrolera (D-57)"}
 REBAIXADOS: dict[str, set[str]] = {}
 
 
@@ -238,7 +243,7 @@ def gravar(eds: list[dict]) -> None:
         "menu_painel": "Colômbia · 2ª divisão", "do_painel": "da 2ª divisão colombiana", "o_painel": "a 2ª divisão colombiana",
         "observacao": "Categoría Primera B, 2ª divisão colombiana, de 1991 (a primeira temporada) a 2025: uma edição por título da "
                       "lista de campeões da RSSSF. 1995/96 e 1996/97 no calendário europeu, com o Torneo Adecuación de 1997 à "
-                      "parte; 2021 com dois torneios (I e II). Em 2002 a Primera B foi jogada junto com o Torneo Nacional de "
+                      "parte; 2021 e 2025 com dois torneios (I e II). Em 2002 a Primera B foi jogada junto com o Torneo Nacional de "
                       "Reservas: os times reservas dos clubes da 1ª entram como clube à parte (\"<clube> (reservas)\"). Jogos "
                       "completos de 1995/96, 2000, 2001 e 2003 a 2025; parciais nos outros anos; 1993 e 1994 só com a ordem final."},
         ensure_ascii=False, indent=1), encoding="utf-8")
@@ -382,7 +387,8 @@ def gravar(eds: list[dict]) -> None:
             L["classificacao_final"].append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
                                              r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"], e.temporada), r["fonte"],
                                              "; ".join(x for x in ("punição/bônus de pontos (tabela publicada)" if r["ajuste"] else "",
-                                                                   BONUS.get(e.temporada, {}).get(r["clube"], "")) if x)])
+                                                                   BONUS.get(e.temporada, {}).get(r["clube"], ""),
+                                                                   OBS_CLASSIF.get((e.temporada, r["clube"]), "")) if x)])
         # tabelas publicadas (as que entraram na conferência)
         vistas = set()
         for tb in p["tabelas"]:
@@ -534,7 +540,7 @@ def relatorio(eds: list[dict]) -> None:
               f"**Escopo (ok do Guilherme, 02/12/2026):** a Categoría Primera B de 1991 (a primeira temporada; antes não houve 2ª "
               f"divisão nacional) a 2025. **Edições:** {n_ed}, uma por título da lista de campeões da RSSSF (`col2champ.html`): "
               "1995 foi o torneio de transição; 1995/96 e 1996/97 seguiram o calendário europeu e o Torneo Adecuación de 1997 é "
-              "edição à parte; 2021 teve dois torneios (2021-I e 2021-II). Os torneios do ano (Copa Concasa I e II, Torneo I e "
+              "edição à parte; 2021 e 2025 tiveram dois torneios (2021-I e 2021-II; 2025-I e 2025-II, D-48). Os torneios do ano (Copa Concasa I e II, Torneo I e "
               "II, Copa Premier I e II, Apertura e Finalización) são fases da edição anual, com o nome no prefixo da fase "
               "(\"Apertura: Final\"). A final extra de 2021 (Atlético Huila, campeão de 2020, x Deportes Quindío, campeão da "
               "2021-I, ganha pelo Huila) é a fase \"Desempate do título (final extra)\" da 2021-I: não muda o campeão da lista.", "",
@@ -602,6 +608,7 @@ if __name__ == "__main__":
     WIKI.update(campeoes_wiki())
     from ler_rsssf import vices
     VICES.update(vices())
+    VICES.update(VICE_DECIDIDO)
     eds = []
     for e in EDICOES:
         d = montar(e, cps)

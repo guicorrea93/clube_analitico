@@ -4,7 +4,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 **Escopo (ok do Guilherme, 25/11/2026):** a 2ª divisão de cada época, de 1899 a 2025, com o nome que a AFA deu em cada era: Segunda División (1899-1910), Intermedia (1911-1926), Primera División B (1927-1932), Segunda División (1933-1948), Primera B (1949-1985), Nacional B (1986/87-1995/96), Primera B Nacional (1996/97-2018/19) e Primera Nacional (2019/20 em diante). A AFA conta a história da Primera Nacional desde 1986/87; a Primera B antiga seguiu como Primera B Metropolitana (hoje a 3ª divisão).
 
-**Edições:** 142, uma por título da lista de campeões do segundo nível da RSSSF (`arg2champ.html`): ligas rivais em 1912-1914 (Asociación x Federación), 1919-1926 (Asociación x Amateurs) e 1934 (Asociación x Liga); dois campeonatos em 1976; duas zonas em 2014. 1948 e 2019/20 foram abandonados, sem campeão. 2025: campeão pela página da temporada (a lista vai até 2024). 28 edições sem jogos: 25 só com o campeão (sem página da RSSSF: 1899-1902, 1906-1916, a Asociación de 1921-1926 e a Amateurs de 1919) e 3 com a tabela final (Amateurs de 1920 a 1922).
+**Edições:** 142, uma por título da lista de campeões do segundo nível da RSSSF (`arg2champ.html`): ligas rivais em 1912-1914 (Asociación x Federación), 1919-1926 (Asociación x Amateurs) e 1934 (Asociación x Liga); dois campeonatos em 1976; duas zonas em 2014, sem campeão (D-49: subiram os 5 primeiros de cada zona). 1948 e 2019/20 foram abandonados, sem campeão. 2025: campeão pela página da temporada (a lista vai até 2024). 28 edições sem jogos: 25 só com o campeão (sem página da RSSSF: 1899-1902, 1906-1916, a Asociación de 1921-1926 e a Amateurs de 1919) e 3 com a tabela final (Amateurs de 1920 a 1922).
 
 **Reservas:** times reservas que jogaram (e às vezes ganharam) a 2ª divisão entram como clube à parte, "<clube> (reservas)" (1902-1906, 1922-1923, 1934 Liga, 1935, 1936, 1939); em 1905, o segundo time de um clube vira "<clube> (time B)".
 
@@ -99,7 +99,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 | 1967 | 21 | 201 (201) | 548 | 0 | 2 / 0 | Defensores de Belgrano | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1968 | 19 | 171 (171) | 455 | 0 | 1 / 0 | Almagro | RSSSF (arg2-68) |
 | 1969 | 17 | 208 (208) | 604 | 0 | 2 / 0 | Ferro Carril Oeste | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1970 | 16 | 268 (268) | 754 | 0 | 1 / 1 | Ferro Carril Oeste | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1970 | 16 | 296 (296) | 823 | 0 | 2 / 1 | Ferro Carril Oeste | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1971 | 15 | 210 (210) | 600 | 0 | 0 / 1 | Lanús | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1972 | 17 | 272 (272) | 718 | 0 | 1 / 0 | All Boys | RSSSF (arg2-72) |
 | 1973 | 19 | 342 (342) | 936 | 0 | 0 / 1 | Banfield | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -126,7 +126,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 | 1993/94 | 23 | 476 (476) | 1155 | 0 | 0 / 1 | Gimnasia de Jujuy | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1994/95 | 23 | 476 (476) | 1213 | 0 | 1 / 0 | Estudiantes | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1995/96 | 23 | 478 (478) | 1281 | 0 | 3 / 0 | Huracán de Corrientes | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1996/97 | 32 | 630 (630) | 1760 | 0 | 6 / 1 | Argentinos Juniors | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1996/97 | 32 | 598 (598) | 1682 | 0 | 6 / 1 | Argentinos Juniors | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1997/98 | 32 | 718 (718) | 2002 | 0 | 6 / 0 | Talleres | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1998/99 | 33 | 570 (570) | 1494 | 4 | 0 / 2 | Instituto | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1999/00 | 34 | 577 (577) | 1484 | 1460 | 1 / 1 | Huracán | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -144,8 +144,8 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 | 2011/12 | 20 | 384 (384) | 836 | 828 | 1 / 1 | River Plate | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2012/13 | 20 | 380 (380) | 776 | 769 | 0 / 1 | Rosario Central | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2013/14 | 22 | 463 (463) | 986 | 737 | 1 / 0 | Banfield | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2014 Zona A | 11 | 113 (113) | 209 | 205 | 2 / 0 | Colón | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2014 Zona B | 11 | 111 (111) | 238 | 231 | 2 / 0 | Unión | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2014 Zona A | 11 | 113 (113) | 209 | 205 | 2 / 0 | None | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2014 Zona B | 11 | 111 (111) | 238 | 231 | 2 / 0 | None | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2015 | 22 | 469 (469) | 994 | 940 | 3 / 1 | Atlético Tucumán | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2016 | 22 | 231 (231) | 530 | 521 | 1 / 0 | Talleres | RSSSF (arg2016) |
 | 2016/17 | 23 | 506 (506) | 1085 | 1024 | 0 / 1 | Argentinos Juniors | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -156,7 +156,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 | 2021 | 35 | 590 (1167) | 1226 | 1218 | 3 / 0 | Tigre | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2022 | 37 | 680 (680) | 1390 | 1388 | 1 / 0 | Belgrano | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2023 | 37 | 669 (669) | 1413 | 1407 | 2 / 0 | Independiente Rivadavia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2024 | 38 | 747 (747) | 1332 | 1322 | 2 / 0 | Aldosivi | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2024 | 38 | 745 (745) | 1330 | 1324 | 2 / 0 | Aldosivi | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2025 | 36 | 634 (634) | 1136 | 1133 | 4 / 1 | Gimnasia de Mendoza | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 
 ## Conferência e correções, edição a edição
@@ -795,7 +795,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 - tabela publicada x jogos — arg2-39:72: Quilmes tabela [16, 5, 2, 9, 33, 36] jogos [16, 5, 2, 9, 32, 36] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-39:932: Barracas Central tabela [5, 2, 2, 1, 14, 11] jogos [5, 3, 0, 2, 14, 11] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - abandonado/suspenso, sem valer — Chacarita Juniors (reservas) 1-1 Estudiantes (reservas) (1939-08-26): Suspended; played again Aug 30
-- abandonado/suspenso, sem valer — Argentinos Juniors 1-1 Talleres de Remedios de Escalada (reservas) (1939-08-26): Suspended; played again Aug 30
+- abandonado/suspenso, sem valer — Argentinos Juniors 1-1 Talleres de Remedios de Escalada (1939-08-26): Suspended; played again Aug 30
 - W.O./pontos para o visitante — Argentino de Quilmes (reservas) Chacarita Juniors (reservas) (1939-11-18): Suspended; continued Nov 18
 - W.O./pontos para o mandante — El Porvenir Tigre (reservas) (1939-11-18): Suspended; continued Nov 18
 - W.O./pontos para o mandante — Barracas Central Estudiantes (reservas) (1939-11-18): Suspended; continued Nov 18
@@ -1021,7 +1021,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 ### 1970
 
-- tabela publicada x jogos — arg2-70:22: Defensores de Belgrano tabela [30, 11, 6, 13, 49, 52] jogos [30, 11, 6, 13, 48, 52] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — arg2-70:22: Defensores de Belgrano tabela [30, 11, 6, 13, 49, 52] jogos [30, 11, 6, 13, 48, 52] — a outra tabela publicada (arg2-70) fecha com os jogos: o erro é desta tabela
 
 ### 1971
 
@@ -1177,6 +1177,38 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 - tabela publicada x jogos — arg2-97:1257: Instituto tabela [16, 9, 1, 6, 35, 29] jogos [16, 9, 1, 6, 31, 29] — a outra tabela publicada (arg2-97) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — arg2-97:1257: San Martín de Tucumán tabela [16, 6, 4, 6, 26, 26] jogos [16, 6, 4, 6, 26, 22] — a outra tabela publicada (arg2-97) fecha com os jogos: o erro é desta tabela
+- jogo interzonal repetido na outra subzona — Instituto x Atlético Rafaela (arg2-97:297): fica de fora
+- jogo interzonal repetido na outra subzona — Olimpo x Cipolletti (arg2-97:298): fica de fora
+- jogo interzonal repetido na outra subzona — Chaco For Ever x Gimnasia de Concepción del Uruguay (arg2-97:299): fica de fora
+- jogo interzonal repetido na outra subzona — San Martín de San Juan x Godoy Cruz (arg2-97:301): fica de fora
+- jogo interzonal repetido na outra subzona — Gimnasia y Tiro x Juventud Antoniana (arg2-97:302): fica de fora
+- jogo interzonal repetido na outra subzona — Belgrano x Talleres (arg2-97:303): fica de fora
+- jogo interzonal repetido na outra subzona — Douglas Haig x Aldosivi (arg2-97:304): fica de fora
+- jogo interzonal repetido na outra subzona — Atlético Tucumán x San Martín de Tucumán (arg2-97:305): fica de fora
+- jogo interzonal repetido na outra subzona — Godoy Cruz x San Martín de San Juan (arg2-97:382): fica de fora
+- jogo interzonal repetido na outra subzona — Talleres x Belgrano (arg2-97:383): fica de fora
+- jogo interzonal repetido na outra subzona — Aldosivi x Douglas Haig (arg2-97:384): fica de fora
+- jogo interzonal repetido na outra subzona — Atlético Rafaela x Instituto (arg2-97:386): fica de fora
+- jogo interzonal repetido na outra subzona — Cipolletti x Olimpo (arg2-97:387): fica de fora
+- jogo interzonal repetido na outra subzona — Gimnasia de Concepción del Uruguay x Chaco For Ever (arg2-97:388): fica de fora
+- jogo interzonal repetido na outra subzona — Juventud Antoniana x Gimnasia y Tiro (arg2-97:389): fica de fora
+- jogo interzonal repetido na outra subzona — San Martín de Tucumán x Atlético Tucumán (arg2-97:390): fica de fora
+- jogo interzonal repetido na outra subzona — Almagro x Estudiantes de Buenos Aires (arg2-97:685): fica de fora
+- jogo interzonal repetido na outra subzona — Arsenal de Sarandí x Deportivo Italiano (arg2-97:686): fica de fora
+- jogo interzonal repetido na outra subzona — Deportivo Morón x Almirante Brown (arg2-97:687): fica de fora
+- jogo interzonal repetido na outra subzona — Los Andes x Temperley (arg2-97:688): fica de fora
+- jogo interzonal repetido na outra subzona — Chacarita Juniors x Atlanta (arg2-97:689): fica de fora
+- jogo interzonal repetido na outra subzona — All Boys x Nueva Chicago (arg2-97:690): fica de fora
+- jogo interzonal repetido na outra subzona — Quilmes x Argentinos Juniors (arg2-97:692): fica de fora
+- jogo interzonal repetido na outra subzona — Sarmiento x Central Córdoba de Rosario (arg2-97:693): fica de fora
+- jogo interzonal repetido na outra subzona — Deportivo Italiano x Arsenal de Sarandí (arg2-97:769): fica de fora
+- jogo interzonal repetido na outra subzona — Atlanta x Chacarita Juniors (arg2-97:770): fica de fora
+- jogo interzonal repetido na outra subzona — Central Córdoba de Rosario x Sarmiento (arg2-97:771): fica de fora
+- jogo interzonal repetido na outra subzona — Nueva Chicago x All Boys (arg2-97:772): fica de fora
+- jogo interzonal repetido na outra subzona — Estudiantes de Buenos Aires x Almagro (arg2-97:773): fica de fora
+- jogo interzonal repetido na outra subzona — Almirante Brown x Deportivo Morón (arg2-97:775): fica de fora
+- jogo interzonal repetido na outra subzona — Argentinos Juniors x Quilmes (arg2-97:776): fica de fora
+- jogo interzonal repetido na outra subzona — Temperley x Los Andes (arg2-97:778): fica de fora
 
 ### 1997/98
 
@@ -1342,12 +1374,12 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 ### 2014 Zona A
 
-- torneio de transição de 2014 em duas zonas, cada uma com seu campeão e acesso
+- torneio de transição de 2014 em duas zonas, sem campeão (D-49): subiram os 5 primeiros de cada zona (a RSSSF dá o Colón, 1º da Zona A, como campeão)
 - ESPN: 112 jogos casados
 
 ### 2014 Zona B
 
-- torneio de transição de 2014 em duas zonas, cada uma com seu campeão e acesso
+- torneio de transição de 2014 em duas zonas, sem campeão (D-49): subiram os 5 primeiros de cada zona (a RSSSF dá o Unión, 1º da Zona B, como campeão)
 - ESPN: 111 jogos casados
 
 ### 2015
@@ -1400,7 +1432,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 ### 2024
 
-- ESPN: 743 jogos casados
+- ESPN: 745 jogos casados
 
 ### 2025
 

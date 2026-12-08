@@ -374,28 +374,28 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1958 | Racing de Montevideo | Progreso |
 | 1959 | Fénix | Colón de Montevideo |
 | 1960 | Danubio | Central Español |
-| 1961 | Central Español | — |
-| 1962 | Montevideo Wanderers | — |
-| 1963 | Sud América | — |
-| 1964 | Colón de Montevideo | — |
+| 1961 | Central Español | Sud América |
+| 1962 | Montevideo Wanderers | Sud América |
+| 1963 | Sud América | Colón de Montevideo |
+| 1964 | Colón de Montevideo | Liverpool de Montevideo |
 | 1965 | Defensor Sporting | La Luz |
-| 1966 | Liverpool de Montevideo | — |
-| 1967 | River Plate de Montevideo | — |
-| 1968 | Bella Vista | — |
+| 1966 | Liverpool de Montevideo | River Plate de Montevideo |
+| 1967 | River Plate de Montevideo | La Luz |
+| 1968 | Bella Vista | Huracán Buceo |
 | 1969 | Huracán Buceo | Central Español |
 | 1970 | Danubio | Central Español |
-| 1971 | Rentistas | — |
-| 1972 | Montevideo Wanderers | — |
-| 1973 | Fénix | — |
-| 1974 | Racing de Montevideo | — |
-| 1975 | Sud América | — |
-| 1976 | Bella Vista | — |
-| 1977 | Fénix | — |
-| 1978 | River Plate de Montevideo | — |
-| 1979 | Progreso | — |
-| 1980 | Rampla Juniors | — |
-| 1981 | El Tanque Sisley | — |
-| 1982 | Colón de Montevideo | — |
+| 1971 | Rentistas | Fénix |
+| 1972 | Montevideo Wanderers | Fénix |
+| 1973 | Fénix | Rampla Juniors |
+| 1974 | Racing de Montevideo | Colón de Montevideo |
+| 1975 | Sud América | El Tanque Sisley |
+| 1976 | Bella Vista | Rampla Juniors |
+| 1977 | Fénix | Rampla Juniors |
+| 1978 | River Plate de Montevideo | La Luz |
+| 1979 | Progreso | Miramar |
+| 1980 | Rampla Juniors | Racing de Montevideo |
+| 1981 | El Tanque Sisley | Racing de Montevideo |
+| 1982 | Colón de Montevideo | Fénix |
 | 1983 | Central Español | Racing de Montevideo |
 | 1984 | River Plate de Montevideo | Huracán de Paso de la Arena |
 | 1985 | Fénix | Liverpool de Montevideo |
@@ -412,17 +412,17 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1996 | Rentistas | Racing de Montevideo |
 | 1997 | Bella Vista | Villa Española |
 | 1998 | Cerro | Progreso |
-| 1999 | Juventud de Las Piedras | — |
-| 2000 | Montevideo Wanderers | — |
-| 2001 | Villa Española | — |
-| 2002 | Liverpool de Montevideo | — |
-| 2003 | Cerrito | — |
-| 2004 | River Plate de Montevideo | — |
+| 1999 | Juventud de Las Piedras | Villa Española |
+| 2000 | Montevideo Wanderers | Central Español |
+| 2001 | Villa Española | Progreso |
+| 2002 | Liverpool de Montevideo | Miramar Misiones |
+| 2003 | Cerrito | Rentistas |
+| 2004 | River Plate de Montevideo | Rampla Juniors |
 | 2005 | Bella Vista | Central Español |
 | 2006 | Progreso | Juventud de Las Piedras |
-| 2006/07 | Fénix | — |
-| 2007/08 | Racing de Montevideo | — |
-| 2008/09 | Fénix | — |
+| 2006/07 | Fénix | Cerro |
+| 2007/08 | Racing de Montevideo | Cerro Largo |
+| 2008/09 | Fénix | Cerrito |
 | 2009/10 | El Tanque Sisley | Bella Vista |
 | 2010/11 | Rentistas | Cerrito |
 | 2011/12 | Central Español | Juventud de Las Piedras |

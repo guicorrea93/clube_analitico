@@ -4,10 +4,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 
 ## 1. O que temos
 
-- **Edições:** 75, de 1967 Costa a 2025; 44 sem jogos.
-- **Jogos:** 5211 (5207 com placar); **gols:** 13131; **gols com autor:** 0 (0%); **cartões:** 0.
-- **Clubes:** 84; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 39 edições; **tabelas publicadas guardadas para conferência:** 533 linhas.
+- **Edições:** 76, de 1967 Costa a 2026; 44 sem jogos.
+- **Jogos:** 5403 (5399 com placar); **gols:** 13536; **gols com autor:** 0 (0%); **cartões:** 0.
+- **Clubes:** 88; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Classificação final:** 40 edições; **tabelas publicadas guardadas para conferência:** 551 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 545ad864.
 - **Observação da competição:** 2ª divisão equatoriana de 1967 a 2025, com o torneio de cada época: Segunda División (1967-1970, 1973 e 1983-1988) e Serie B (1971-1972, 1974-1982 e 1989 em diante). Uma edição por título da lista da RSSSF: as etapas com campeão próprio (1972, 1974, 1976-1982, 1989-1992, 2005, 2006) são edições à parte. Jogos de 1971, 1972, 1982 (parcial), 2000, 2002-2010 e 2012-2025; os outros anos com o campeão e o vice (e a tabela, quando há).
 
@@ -43,7 +43,7 @@ As páginas da Wikipédia de 1973-2008 têm os moldes de resultados e de tabela 
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 13.
+- **Edições em que todas as tabelas fecham com os jogos:** 14.
 - **Edições com alguma tabela divergente** (14; motivo no relatório, na edição): 1971, 1982 1ª etapa, 1982 2ª etapa, 2000, 2002, 2005 Clausura, 2009, 2012, 2013, 2014, 2015, 2017, 2018, 2025.
 - **Edições sem tabela para conferir** (48): 1967 Costa, 1967 Sierra, 1968, 1969, 1970, 1972 1ª etapa, 1972 2ª etapa, 1973, 1974 1ª etapa, 1974 2ª etapa, 1975, 1976 1ª etapa, 1976 2ª etapa, 1977 1ª etapa, 1977 2ª etapa, 1978 1ª etapa, 1978 2ª etapa, 1979 1ª etapa, 1979 2ª etapa, 1980 1ª etapa, 1980 2ª etapa, 1981 1ª etapa, 1981 2ª etapa, 1983, 1984, 1985, 1986, 1987, 1988, 1989 1ª etapa, 1989 2ª etapa, 1990 1ª etapa, 1990 2ª etapa, 1991 1ª etapa, 1991 2ª etapa, 1992 1ª etapa, 1992 2ª etapa, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2001, 2011, 2019, 2020.
 - **Edições com menos jogos que o esperado:** nenhuma.
@@ -61,7 +61,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 13 | 0 | — | — | — | — | — | — | — | — |
 | 2000s | 12 | 1680 | 90% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 10 | 2279 | 99% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 6 | 998 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 7 | 1190 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
 
@@ -80,12 +80,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2000 a 2009: 10 clubes
 - 2010 a 2018: 12 clubes
 - 2019 a 2024: 10 clubes
-- 2025: 12 clubes
+- 2025 a 2026: 12 clubes
 
 **Pontos por vitória:**
 
 - 1967 Costa a 1994: 2
-- 1995 a 2025: 3
+- 1995 a 2026: 3
 
 **Nome oficial:**
 
@@ -127,7 +127,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2005 Clausura: Serie B <ano> – Torneo Clausura
 - 2006 1ª etapa: Serie B <ano> – Primera Etapa
 - 2006 2ª etapa: Serie B <ano> – Segunda Etapa
-- 2007 a 2025: Serie B <ano>
+- 2007 a 2026: Serie B <ano>
 
 **Formato** (fases na ordem, do edicoes.csv):
 
@@ -143,7 +143,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2011: sem jogos (só a tabela final)
 - 2012 a 2018: pontos corridos
 - 2019: pontos corridos + mata-mata
-- 2020 a 2025: pontos corridos
+- 2020 a 2026: pontos corridos
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -168,10 +168,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2023: Primera etapa (liga); Segunda etapa (liga)
 - 2024: Primera etapa (liga); Segunda etapa (liga)
 - 2025: Primeira fase (liga); Grupo Descenso (liga); Grupo Ascenso (liga)
+- 2026: Primeira fase (liga); Grupo Descenso (liga); Grupo Ascenso (liga)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 25 edições
+- calculada: 26 edições
 - Wikipédia: 7 edições
 - RSSSF: 7 edições
 
@@ -268,6 +269,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Cumbayá: 1
 - Vinotinto: 1
 - Guayaquil City: 1
+- Atlético Rojiblanco: 1
 
 **Campeão e vice de cada edição:**
 
@@ -282,21 +284,21 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1972 1ª etapa | LDU de Portoviejo | Deportivo Quito |
 | 1972 2ª etapa | Deportivo Cuenca | Universidad Católica de Quito |
 | 1973 | LDU de Quito | Aucas |
-| 1974 1ª etapa | LDU de Quito | — |
-| 1974 2ª etapa | Aucas | — |
-| 1975 | Audaz Octubrino | — |
-| 1976 1ª etapa | Carmen Mora | — |
-| 1976 2ª etapa | LDU de Portoviejo | — |
-| 1977 1ª etapa | LDU de Cuenca | — |
-| 1977 2ª etapa | Técnico Universitario | — |
-| 1978 1ª etapa | Bonita Banana | — |
-| 1978 2ª etapa | América de Quito | — |
-| 1979 1ª etapa | Manta Sport | — |
-| 1979 2ª etapa | El Nacional | — |
-| 1980 1ª etapa | Deportivo Quito | — |
-| 1980 2ª etapa | LDU de Portoviejo | — |
-| 1981 1ª etapa | Emelec | — |
-| 1981 2ª etapa | Técnico Universitario | — |
+| 1974 1ª etapa | LDU de Quito | América de Quito |
+| 1974 2ª etapa | Aucas | Deportivo Quito |
+| 1975 | Audaz Octubrino | 9 de Octubre |
+| 1976 1ª etapa | Carmen Mora | Deportivo Quito |
+| 1976 2ª etapa | LDU de Portoviejo | América de Quito |
+| 1977 1ª etapa | LDU de Cuenca | Manta Sport |
+| 1977 2ª etapa | Técnico Universitario | Deportivo Quito |
+| 1978 1ª etapa | Bonita Banana | UD Valdez |
+| 1978 2ª etapa | América de Quito | LDU de Quito |
+| 1979 1ª etapa | Manta Sport | Aucas |
+| 1979 2ª etapa | El Nacional | Everest |
+| 1980 1ª etapa | Deportivo Quito | LDU de Cuenca |
+| 1980 2ª etapa | LDU de Portoviejo | Deportivo Cuenca |
+| 1981 1ª etapa | Emelec | 9 de Octubre |
+| 1981 2ª etapa | Técnico Universitario | LDU de Portoviejo |
 | 1982 1ª etapa | Deportivo Quevedo | Aucas |
 | 1982 2ª etapa | Manta Sport | América de Quito |
 | 1983 | Filanbanco | Esmeraldas Petrolero |
@@ -305,21 +307,21 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1986 | Aucas | Juvenil de Esmeraldas |
 | 1987 | Juventus de Esmeraldas | Calvi |
 | 1988 | 9 de Octubre de Manta | LDU de Cuenca |
-| 1989 1ª etapa | Delfín | — |
-| 1989 2ª etapa | Juventus de Esmeraldas | — |
-| 1990 1ª etapa | Universidad Católica de Quito | — |
-| 1990 2ª etapa | Juvenil de Esmeraldas | — |
-| 1991 1ª etapa | Green Cross | — |
-| 1991 2ª etapa | Aucas | — |
-| 1992 1ª etapa | LDU de Portoviejo | — |
-| 1992 2ª etapa | Santos de El Guabo | — |
-| 1993 | Espoli | — |
-| 1994 | Olmedo | — |
-| 1995 | Deportivo Cuenca | — |
-| 1996 | Deportivo Quevedo | — |
-| 1997 | Panamá | — |
-| 1998 | Macará | — |
-| 1999 | Técnico Universitario | — |
+| 1989 1ª etapa | Delfín | Universidad Católica de Quito |
+| 1989 2ª etapa | Juventus de Esmeraldas | River Plate de Riobamba |
+| 1990 1ª etapa | Universidad Católica de Quito | LDU de Portoviejo |
+| 1990 2ª etapa | Juvenil de Esmeraldas | LDU de Loja |
+| 1991 1ª etapa | Green Cross | LDU de Portoviejo |
+| 1991 2ª etapa | Aucas | Espoli |
+| 1992 1ª etapa | LDU de Portoviejo | Espoli |
+| 1992 2ª etapa | Santos de El Guabo | Calvi |
+| 1993 | Espoli | LDU de Portoviejo |
+| 1994 | Olmedo | 9 de Octubre |
+| 1995 | Deportivo Cuenca | Técnico Universitario |
+| 1996 | Deportivo Quevedo | Calvi |
+| 1997 | Panamá | Delfín |
+| 1998 | Macará | Audaz Octubrino |
+| 1999 | Técnico Universitario | LDU de Portoviejo |
 | 2000 | LDU de Portoviejo | Delfín |
 | 2001 | LDU de Quito | Deportivo Cuenca |
 | 2002 | Técnico Universitario | Manta FC |
@@ -347,7 +349,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2022 | El Nacional | Independiente Juniors |
 | 2023 | Macará | Imbabura |
 | 2024 | Vinotinto | Manta FC |
-| 2025 | Guayaquil City | Leones (Equador) |
+| 2025 | Guayaquil City | Leones de Atuntaqui |
+| 2026 | Atlético Rojiblanco | Vinotinto |
 
 **Rebaixados marcados na classificação:** 13 em 8 edições (só onde a tabela publicada marca a queda); quem mais caiu: LDU de Portoviejo (1), Esmeraldas Petrolero (1), UD Juvenil (1), Audaz Octubrino (1), Deportivo Saquisilí (1).
 

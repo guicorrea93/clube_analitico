@@ -270,11 +270,11 @@ def campeoes() -> dict[str, str]:
              "Torneo Clausura": f"{ano} Clausura"}.get(et, ano)
         saida.setdefault(t, m.group(3).strip())
         _VICE.setdefault(t, re.sub(r"\s*\(\d\)$", "", m.group(4).strip()))
-    if "2025" not in saida:
-        from campeoes_wiki import campeoes as cw, vices as vw
-        if (c := cw().get("2025")):
-            saida["2025"] = c
-            _VICE.setdefault("2025", vw().get("2025", ""))
+    from campeoes_wiki import campeoes as cw, vices as vw
+    for t in ("2025", "2026"):   # depois da lista da RSSSF (até 2024): a ficha da Wikipédia
+        if t not in saida and (c := cw().get(t)):
+            saida[t] = c
+            _VICE.setdefault(t, vw().get(t, ""))
     return saida
 
 

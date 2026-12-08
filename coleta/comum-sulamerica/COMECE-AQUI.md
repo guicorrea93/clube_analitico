@@ -108,7 +108,7 @@ correção de cada um está no `docs/revisao/achados.csv`, depois de "SUGESTÃO:
 - **04/12: resto do plano, Colombiano e Chileno, no GitHub (b9cdb42f).** Ids no fim de `pedidos-sulamerica.md`.
   Novos: `_grupos_pelos_jogos` (col-1), "Cuadrangular A" como grupo na Wikipédia, `rebaixados_hist()` e `REBAIXADOS`
   (chi-1), `ajustes_publicados` junta tabelas de grupo.
-- **04/12: Argentino, Bolívia e Venezuela (sem commit; espera o ok).** Novos: `FECHA_2016` (ven-1: cada torneio com o seu
+- **04/12: Argentino, Bolívia e Venezuela, no GitHub (92fc5919).** Novos: `FECHA_2016` (ven-1: cada torneio com o seu
   playoff), `NAO_OFICIAL` e coluna `oficial` (ven-1, D-47). Próximo: 2ªs divisões (arg-2, ecu-2, uru-2, col-2), ecu-1,
   par-1, uru-1, per-1 e as copas. O que mudou:
   - `rsssf_sul.py`, datas: mês por extenso ("August 13", `_mes` só aceita começo de nome de mês: "Junior" não é junho);
@@ -132,6 +132,15 @@ correção de cada um está no `docs/revisao/achados.csv`, depois de "SUGESTÃO:
     nenhum); 1997 Clausura do chi-1 sem os rebaixados da "Overall Table" (ela está só no trecho do Apertura); nomes "2011
     Adecuación" e "2017 Clausura" da bol-1 (só o ano foi corrigido); datas da Wikipédia nas copas (CHICOPA-002,
     VENCOPA-001: hoje ficam vazias).
+- **08/12: 2ªs divisões (arg-2, ecu-2, uru-2, col-2), feito, sem commit.** Ids no fim de `pedidos-sulamerica.md`.
+  Novos: troca `None` no `CONSERTA_TEXTO` da arg-2 apaga a linha toda (jogo repetido; o `documentar.py` mostra "linha
+  apagada"); grupo "Interzonal" por faixa de linhas e cópia interzonal fora no `conferir` (arg-2 1996/97); vice da lista
+  quando a edição só tem o campeão (ecu-2 pela RSSSF; uru-2 pela tabela de temporadas da Wikipédia es, `lista()` em
+  `campeoes_wiki.py`); campo `torneio` na col-2 (2025-I e 2025-II saem da mesma página, sem o prefixo da fase);
+  `VICE_DECIDIDO` e `OBS_CLASSIF` na col-2 (2002); ecu-2 vai até 2026 (`baixar_wikipedia.py 2026`); "Leones de Atuntaqui"
+  junta os três Leones do Equador (ok 08/12). Esperam: arg-2 2026
+  (final do reducido em 12 e 19/12) e col-2 2026 (temporada fechou em 08/12). Próximo: ecu-1, par-1, uru-1, per-1 e as
+  copas.
 
 **Vale acima de tudo: `docs/coleta/plano-de-coleta.md` (Guilherme, 25/11).** Fases: 1) 1ªs divisões; 2) copas
 nacionais; 3) 2ªs divisões; 4) o resto (3ª divisão e abaixo, supercopa e copa da liga, regionais). Sempre na ordem do

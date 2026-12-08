@@ -123,6 +123,6 @@ EDICOES += [
        obs="só as tabelas (RSSSF e Wikipédia em espanhol): nenhuma fonte tem os jogos"),
     _e("2012", 2012, 2012, [], "Serie B 2012", wiki="2012", tabelas=[("ecua2012", 100, 152)]),
     *[_e(str(a), a, a, [], f"Serie B {a}", wiki=str(a), tabelas=[("ecua2018", 638, 668)] if a == 2018 else [])
-      for a in range(2013, 2026)],
+      for a in range(2013, 2027)],   # 2026: ECU2-007 (D-01/D-30: já terminou, em 28/10/2026)
 ]
-assert len(EDICOES) == 75, len(EDICOES)
+assert len(EDICOES) == 76, len(EDICOES)

@@ -67,6 +67,8 @@ def _limpa(c: str) -> str:
     c = re.sub(r"\{\{[^{}]*\}\}|<[^>]+>", " ", c)
     if re.match(r"^\s*(?:[a-z-]+\s*=\s*\"?[^|\"]*\"?\s*)+\|", c, re.I):   # atributos da célula: "bgcolor=#D0E7FF|'''Santa Fe"
         c = c.split("|", 1)[1]
+    # COL2-004 (1995): "Deportivo Unicosta|Deportivo Antioquia", "|" sobrando na célula da página: vale o texto depois dele
+    c = c.rsplit("|", 1)[-1]
     return re.sub(r"\s+", " ", c.replace("'''", "").replace("''", "")).strip()
 
 

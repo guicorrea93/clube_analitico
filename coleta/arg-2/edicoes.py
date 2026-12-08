@@ -176,6 +176,9 @@ _CAMP_B = {1949: "Quilmes", 1950: "Lanús", 1951: "Rosario Central", 1952: "Gimn
            1981: "Nueva Chicago", 1982: "San Lorenzo de Almagro", 1983: "Atlanta", 1984: "Deportivo Español", 1985: "Rosario Central"}
 _TRECHOS_B: dict[int, list] = {
     1964: [("arg2-64", 0, 914)],     # a Copa de Honor (linha 914, sem acesso nem rebaixamento) fica de fora
+    # o "Relegation Group" (linha 669) vem depois do reclassificatório da Primera A, que fecha o 1º trecho (ARG2-006); o
+    # "Reclassification Tournament Primera B" (linha 796) é contra a 3ª divisão e fica de fora
+    1970: [("arg2-70", 0, None), ("arg2-70", 669, 790)],
 }
 # 1974: Torneo Preparación e Copa Campeonato (zonas Norte e Sur, cada um com grupo final) e o grupo dos campeões
 _FASES_B: dict[int, list] = {
@@ -220,7 +223,10 @@ _CAMP_N = {1986: "Deportivo Armenio", 1987: "Deportivo Mandiyú", 1988: "Chaco F
 _FF = "Fase final"
 _ZONAS: dict[str, list] = {
     "1996/97": [("arg2-97", 21, 222, None, "A1"), ("arg2-97", 222, 419, None, "A2"), ("arg2-97", 422, 610, None, "B1"),
-                ("arg2-97", 610, 803, None, "B2"), ("arg2-97", 1250, 1468, None, "Interior"), ("arg2-97", 1468, 1716, None, "Metropolitana")],
+                ("arg2-97", 610, 803, None, "B2"), ("arg2-97", 1250, 1468, None, "Interior"), ("arg2-97", 1468, 1716, None, "Metropolitana"),
+                # rodadas 6 e 14 [Interzonal]: a página lista cada uma nas duas subzonas; o conferir deixa uma cópia (ARG2-017)
+                *[("arg2-97", z0, z1, None, "Interzonal") for z0, z1 in ((98, 110), (184, 195), (295, 307), (380, 391),
+                                                                        (492, 504), (573, 586), (683, 695), (767, 780))]],
     "1997/98": [("arg2-98", 18, 489, None, "Interior"), ("arg2-98", 489, 952, None, "Metropolitana"),
                 ("arg2-98", 955, 1115, _FF, "A"), ("arg2-98", 1115, 1278, _FF, "B"),
                 ("arg2-98", 1340, 1499, None, "Interior"), ("arg2-98", 1499, 1662, None, "Metropolitana")],
@@ -249,10 +255,13 @@ for _a, _c in _CAMP_N.items():
     EDICOES[-1].zonas = _ZONAS.get(_t, [])
 EDICOES += [
     # 2014: tabelas das duas zonas no começo da seção (linhas 1244 e 1269); jogos da Zona A (1292) e da Zona B (1563)
-    _e("2014 Zona A", 2014, 2014, [("arg2015", 1244, 1269), ("arg2015", 1292, 1563)], "Primera B Nacional 2014 – Zona A", "CA Colón",
-       "torneio de transição de 2014 em duas zonas, cada uma com seu campeão e acesso"),
-    _e("2014 Zona B", 2014, 2014, [("arg2015", 1269, 1290), ("arg2015", 1563, 1816)], "Primera B Nacional 2014 – Zona B", "CA Unión",
-       "torneio de transição de 2014 em duas zonas, cada uma com seu campeão e acesso"),
+    # D-49 B (04/12/2026, ARG2-011): sem campeão, como dizem a Wikipédia es e en ("campeón: no hubo"); a RSSSF dá o 1º de cada zona
+    _e("2014 Zona A", 2014, 2014, [("arg2015", 1244, 1269), ("arg2015", 1292, 1563)], "Primera B Nacional 2014 – Zona A", "",
+       "torneio de transição de 2014 em duas zonas, sem campeão (D-49): subiram os 5 primeiros de cada zona (a RSSSF dá o "
+       "Colón, 1º da Zona A, como campeão)"),
+    _e("2014 Zona B", 2014, 2014, [("arg2015", 1269, 1290), ("arg2015", 1563, 1816)], "Primera B Nacional 2014 – Zona B", "",
+       "torneio de transição de 2014 em duas zonas, sem campeão (D-49): subiram os 5 primeiros de cada zona (a RSSSF dá o "
+       "Unión, 1º da Zona B, como campeão)"),
 ]
 # 2014 Zona B: o "5th position playoff" (Huracán 4-1 Atlético Tucumán) é o playoff pelo último acesso
 EDICOES[-1].zonas = [("arg2015", 1813, 1816, "Reducido", "")]
