@@ -570,9 +570,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1943-0034,1943,2º Turno,,,1944-04-06,,Botafogo-BA,Vitória,4,1,,,,,,,RSSSF Brasil,,,Canguru (2) e Dino (2)(Bot); Juvenal (Vit)
 1943-0035,1943,2º Turno,,,1944-04-09,,Galícia,Botafogo-BA,3,0,,,,,,,RSSSF Brasil,,,Isaltino (2) e Curto (Gal)
 1943-0036,1943,2º Turno,,,1944-04-13,,Galícia,Vitória,3,2,,,,,,,RSSSF Brasil,,,Louro (2) e Pequeno (Gal)
-1943-0037,1943,2º Turno,,,1944-04-13,,Galícia,Botafogo-BA,4,2,,,,,,,RSSSF Brasil,,,"Isaltino, Pequeno, Louro e Curto (Gal); Didi (2)(Bot)"
-1943-0038,1943,2º Turno,,,1944-04-13,,Botafogo-BA,Galícia,2,1,,,,,,,RSSSF Brasil,,,Dino e Nandinho (Bot); Novinha (Gal)
-1943-0039,1943,2º Turno,,,1944-04-13,,Galícia,Botafogo-BA,5,1,,,,,,,RSSSF Brasil,,,"Pequeno (2), Curto, Isaltino e Alberto (Gal); Nandinho (Bot)"
+1943-0037,1943,2º Turno,,,1944-04-13,,Botafogo-BA,Galícia,2,1,,,,,,,RSSSF Brasil,,,Dino e Nandinho (Bot); Novinha (Gal)
+1943-0038,1943,2º Turno,,,1944-04-18,,Galícia,Botafogo-BA,4,2,,,,,,,RSSSF Brasil,,,"Isaltino, Pequeno, Louro e Curto (Gal); Didi (2)(Bot)"
+1943-0039,1943,2º Turno,,,1944-04-27,,Galícia,Botafogo-BA,5,1,,,,,,,RSSSF Brasil,,,"Pequeno (2), Curto, Isaltino e Alberto (Gal); Nandinho (Bot)"
 1944-0001,1944,1º Turno,,,1944-05-11,,Vitória,Galícia,3,1,,,,,,,RSSSF Brasil,,,
 1944-0002,1944,1º Turno,,,1944-05-14,,Bahia,Botafogo-BA,3,1,,,,,,,RSSSF Brasil,,,
 1944-0003,1944,1º Turno,,,1944-05-20,,Ypiranga-BA,Guarany-BA,5,3,,,,,,,RSSSF Brasil,,,
@@ -696,9 +696,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1946-0043,1946,2º Turno - Final,,,1947-01-16,,Ypiranga-BA,Guarany-BA,2,1,,,,,,,RSSSF Brasil,,,Cacuá (2)(Ypi); Camerino (Gua)
 1946-0044,1946,2º Turno - Final,,,1947-01-18,,Guarany-BA,Ypiranga-BA,2,1,,,,,,,RSSSF Brasil,,,Tuta e Aurélio (Gua); Chaves (Ypi)
 1946-0045,1946,2º Turno - Final,,,1947-01-26,,Ypiranga-BA,Guarany-BA,3,1,,,,,,,RSSSF Brasil,,,"Dedé, Estanislau e Passarinho (Ypi); Mundinho (Gua)"
-1946-0046,1946,2º Turno - Final,,,1947-01-26,,Ypiranga-BA,Guarany-BA,2,2,,,,,,,RSSSF Brasil,,,Elísio e Camerino (Gua); Chaves e Pequeno (Ypi)
-1946-0047,1946,2º Turno - Final,,,1947-01-26,,Guarany-BA,Ypiranga-BA,1,0,,,,,,,RSSSF Brasil,,,Elísio (Gua)
-1946-0048,1946,2º Turno - Final,,,1947-01-26,,Guarany-BA,Ypiranga-BA,2,0,,,,,,,RSSSF Brasil,,,Mundinho e Elísio (Gua)
+1946-0046,1946,2º Turno - Final,,,1947-02-23,,Ypiranga-BA,Guarany-BA,2,2,,,,,,,RSSSF Brasil,,,Elísio e Camerino (Gua); Chaves e Pequeno (Ypi)
+1946-0047,1946,2º Turno - Final,,,1947-02-26,,Guarany-BA,Ypiranga-BA,1,0,,,,,,,RSSSF Brasil,,,Elísio (Gua)
+1946-0048,1946,2º Turno - Final,,,1947-03-16,,Guarany-BA,Ypiranga-BA,2,0,,,,,,,RSSSF Brasil,,,Mundinho e Elísio (Gua)
 1947-0001,1947,1º Turno,,,1947-04-13,,Bahia,Galícia,2,1,,,,,,,RSSSF Brasil,,,Fernando Cacetão e Viana (Bah); Dino (Bot)
 1947-0002,1947,1º Turno,,,1947-04-17,,Ypiranga-BA,São Cristóvão-BA,4,4,,,,,,,RSSSF Brasil,,,"Pequeno (3) e Dedé (Ypi); Calado (2), Prazeres e Novinha (SCr)"
 1947-0003,1947,1º Turno,,,1947-04-20,,Vitória,Botafogo-BA,7,1,,,,,,,RSSSF Brasil,,,Gringo (5) e Dilson (2)(Vit); Nivaldino (Bot)
@@ -2448,10 +2448,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1975-0101,1975,2º Turno - Fase final,,,1975-08-03,,Botafogo-BA,Atlético-BA,1,2,,,,,,,RSSSF Brasil,,,Miguel (Bot); Piolho e El�sio (Atl)
 1975-0102,1975,2º Turno - Fase final,,,1975-08-03,,Bahia,Vitória,1,1,,,,,,,RSSSF Brasil,,,Douglas (Bah); Andr� (Vit)
 1975-0103,1975,Final,,,1975-08-07,,Bahia,Vitória,0,0,,,,,,,RSSSF Brasil,,,
-1976-0001,1976,1º Turno,,,1977-03-17,,Vitória,Jequié,2,1,,,,,,,RSSSF Brasil,,,Fischer e Silvinho (Vit); Chiquinho (Jeq)
-1976-0002,1976,1º Turno,,,1977-03-17,,Bahia,Atlético-BA,2,0,,,,,,,RSSSF Brasil,,,Mickey (2)(Bah)
-1976-0003,1976,1º Turno,,,1977-03-21,,Atlético-BA,Jequié,4,1,,,,,,,RSSSF Brasil,,,"Elisio (2), Z� Amaro e Luciano (Atl); Vazinho (Jeq)"
-1976-0004,1976,1º Turno,,,1977-03-21,,Vitória,Bahia,1,0,,,,,,,RSSSF Brasil,,,Fischer (Vit)
+1976-0001,1976,1º Turno,,,1976-03-17,,Vitória,Jequié,2,1,,,,,,,RSSSF Brasil,,,Fischer e Silvinho (Vit); Chiquinho (Jeq)
+1976-0002,1976,1º Turno,,,1976-03-17,,Bahia,Atlético-BA,2,0,,,,,,,RSSSF Brasil,,,Mickey (2)(Bah)
+1976-0003,1976,1º Turno,,,1976-03-21,,Atlético-BA,Jequié,4,1,,,,,,,RSSSF Brasil,,,"Elisio (2), Z� Amaro e Luciano (Atl); Vazinho (Jeq)"
+1976-0004,1976,1º Turno,,,1976-03-21,,Vitória,Bahia,1,0,,,,,,,RSSSF Brasil,,,Fischer (Vit)
 1976-0005,1976,1º Turno,Grupo A,,1976-02-01,,Bahia,Redenção,6,0,,,,,,,RSSSF Brasil,,,"Mickey (3), Jorge Campos, Baiaco e Gibira (Bah)"
 1976-0006,1976,1º Turno,Grupo A,,1976-02-01,,Jequié,Leônico-BA,1,1,,,,,,,RSSSF Brasil,,,Vazinho (Jeq); Washington (Le�)
 1976-0007,1976,1º Turno,Grupo A,,1976-02-04,,Ypiranga-BA,Jequié,0,1,,,,,,,RSSSF Brasil,,,Tabatinga (Jeq)
@@ -2462,12 +2462,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1976-0012,1976,1º Turno,Grupo A,,1976-02-15,,Ypiranga-BA,Leônico-BA,3,0,,,,,,,RSSSF Brasil,,,"Beca, Severo e Iv� (Ypi)"
 1976-0013,1976,1º Turno,Grupo A,,1976-02-15,,Jequié,Bahia,0,5,,,,,,,RSSSF Brasil,,,"Douglas (2), Mickey (2) e Jam�lton (Contra)(Bah)"
 1976-0014,1976,1º Turno,Grupo A,,1976-02-15,,Fluminense-BA,Redenção,2,2,,,,,,,RSSSF Brasil,,,Neinha e Anselmo (Flu); Laurentino (Contra) e Bito (Red)
-1976-0015,1976,1º Turno,Grupo A,,1976-12-19,,Ypiranga-BA,Redenção,3,0,,,,,,,RSSSF Brasil,,,Ademilton (2) e Severo (Ypi)
-1976-0016,1976,1º Turno,Grupo A,,1977-02-22,,Leônico-BA,Redenção,3,0,,,,,,,RSSSF Brasil,,,"Heck, Nilo e Jorge Ot�vio (Le�)"
-1976-0017,1976,1º Turno,Grupo A,,1977-02-22,,Bahia,Ypiranga-BA,4,0,,,,,,,RSSSF Brasil,,,"Mickey (2), Douglas e Gibira (Bah)"
-1976-0018,1976,1º Turno,Grupo A,,1977-02-22,,Fluminense-BA,Jequié,0,0,,,,,,,RSSSF Brasil,,,
-1976-0019,1976,1º Turno,Grupo A,,1977-02-25,,Bahia,Fluminense-BA,4,2,,,,,,,RSSSF Brasil,,,Mickey (3) e Baiaco (Bah); Anselmo (2)(Flu)
-1976-0020,1976,1º Turno,Grupo A,,1977-03-14,,Bahia,Jequié,3,0,,,,,,,RSSSF Brasil,,,"Mickey, Alberto e Perivaldo (Bah)"
+1976-0015,1976,1º Turno,Grupo A,,1976-02-19,,Ypiranga-BA,Redenção,3,0,,,,,,,RSSSF Brasil,,,Ademilton (2) e Severo (Ypi)
+1976-0016,1976,1º Turno,Grupo A,,1976-02-22,,Leônico-BA,Redenção,3,0,,,,,,,RSSSF Brasil,,,"Heck, Nilo e Jorge Ot�vio (Le�)"
+1976-0017,1976,1º Turno,Grupo A,,1976-02-22,,Bahia,Ypiranga-BA,4,0,,,,,,,RSSSF Brasil,,,"Mickey (2), Douglas e Gibira (Bah)"
+1976-0018,1976,1º Turno,Grupo A,,1976-02-22,,Fluminense-BA,Jequié,0,0,,,,,,,RSSSF Brasil,,,
+1976-0019,1976,1º Turno,Grupo A,,1976-02-25,,Bahia,Fluminense-BA,4,2,,,,,,,RSSSF Brasil,,,Mickey (3) e Baiaco (Bah); Anselmo (2)(Flu)
+1976-0020,1976,1º Turno,Grupo A,,1976-03-14,,Bahia,Jequié,3,0,,,,,,,RSSSF Brasil,,,"Mickey, Alberto e Perivaldo (Bah)"
 1976-0021,1976,1º Turno,Grupo B,,1976-02-01,,Vitória,Botafogo-BA,1,1,,,,,,,RSSSF Brasil,,,Florisvaldo (Contra)(Vit); Nen� (Bot)
 1976-0022,1976,1º Turno,Grupo B,,1976-02-01,,Itabuna-BA,Atlético-BA,0,0,,,,,,,RSSSF Brasil,,,
 1976-0023,1976,1º Turno,Grupo B,,1976-02-04,,Galícia,Humaitá-BA,4,1,,,,,,,RSSSF Brasil,,,Evil�sio (3) e Esquerdinha (Gal); Naldo (Hum)
@@ -2478,130 +2478,130 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1976-0028,1976,1º Turno,Grupo B,,1976-02-12,,Galícia,Atlético-BA,0,1,,,,,,,RSSSF Brasil,,,Sivaldo (Atl)
 1976-0029,1976,1º Turno,Grupo B,,1976-02-15,,Vitória,Galícia,2,0,,,,,,,RSSSF Brasil,,,Valdo e Geraldo (Vit)
 1976-0030,1976,1º Turno,Grupo B,,1976-02-15,,Humaitá-BA,Botafogo-BA,1,1,,,,,,,RSSSF Brasil,,,Z� da Gaita (Bot); Piolho (Hum)
-1976-0031,1976,1º Turno,Grupo B,,1976-12-19,,Botafogo-BA,Galícia,1,0,,,,,,,RSSSF Brasil,,,Reginaldo (Gal)
-1976-0032,1976,1º Turno,Grupo B,,1977-02-22,,Atlético-BA,Vitória,1,1,,,,,,,RSSSF Brasil,,,Z� Amaro (Atl); Osni (Vit)
-1976-0033,1976,1º Turno,Grupo B,,1977-02-22,,Humaitá-BA,Itabuna-BA,0,0,,,,,,,RSSSF Brasil,,,
-1976-0034,1976,1º Turno,Grupo B,,1977-02-25,,Vitória,Itabuna-BA,3,0,,,,,,,RSSSF Brasil,,,Osni (2) e Afr�nio (Vit)
-1976-0035,1976,1º Turno,Grupo B,,1977-02-25,,Atlético-BA,Humaitá-BA,4,0,,,,,,,RSSSF Brasil,,,Sivaldo (2) e Caro�o (2)(Atl)
-1976-0036,1976,1º Turno,Grupo B,,1977-03-14,,Vitória,Atlético-BA,3,1,,,,,,,RSSSF Brasil,,,"Jo�ozinho, Osni e Fischer (Vit); Z� Amaro (Atl)"
-1976-0037,1976,1º Turno - Segunda fase,,,1977-03-28,,Botafogo-BA,Redenção,5,1,,,,,,,RSSSF Brasil,,,"Nunes (2), Chiquinho, Neneco e Florisvaldo (Bot); Bito (Red)"
-1976-0038,1976,1º Turno - Segunda fase,,,1977-03-28,,Leônico-BA,Vitória,2,1,,,,,,,RSSSF Brasil,,,Ventilador e Boquinha (Le�); Valdo (Vit)
-1976-0039,1976,1º Turno - Segunda fase,,,1977-03-28,,Humaitá-BA,Bahia,0,4,,,,,,,RSSSF Brasil,,,"Mickey (2), Douglas e Fito (Bah)"
-1976-0040,1976,1º Turno - Segunda fase,,,1977-03-28,,Itabuna-BA,Fluminense-BA,2,0,,,,,,,RSSSF Brasil,,,Gerson e Sabino (Ita)
-1976-0041,1976,1º Turno - Segunda fase,,,1977-03-31,,Bahia,Atlético-BA,4,1,,,,,,,RSSSF Brasil,,,"Douglas (2), Tirson e Mickey (Bah); Z� Amaro (Atl)"
-1976-0042,1976,1º Turno - Segunda fase,,,1977-03-31,,Ypiranga-BA,Humaitá-BA,2,1,,,,,,,RSSSF Brasil,,,Freitas e Iv� (Ypi); Naldo (Hum)
-1976-0043,1976,1º Turno - Segunda fase,,,1977-04-04,,Bahia,Botafogo-BA,3,0,,,,,,,RSSSF Brasil,,,Mickey (2) e J�sum (Bah)
-1976-0044,1976,1º Turno - Segunda fase,,,1977-04-04,,Vitória,Ypiranga-BA,3,0,,,,,,,RSSSF Brasil,,,"Valdo, L�o Oliveira e Osni (Vit)"
-1976-0045,1976,1º Turno - Segunda fase,,,1977-04-04,,Galícia,Redenção,2,1,,,,,,,RSSSF Brasil,,,Luisinho e Esquerdinha (Gal); Toninho (Red)
-1976-0046,1976,1º Turno - Segunda fase,,,1977-04-04,,Jequié,Itabuna-BA,2,2,,,,,,,RSSSF Brasil,,,Sabino (2)(Ita); Chiquinho e Tabatinga (Jeq)
-1976-0047,1976,1º Turno - Segunda fase,,,1977-04-04,,Fluminense-BA,Humaitá-BA,5,0,,,,,,,RSSSF Brasil,,,"Anselmo (2), Tat�, Edinho e Lu�s Eduardo (Flu)"
-1976-0048,1976,1º Turno - Segunda fase,,,1977-04-04,,Atlético-BA,Leônico-BA,1,1,,,,,,,RSSSF Brasil,,,Santana (Contra)(Atl); Ventilador (Le�)
-1976-0049,1976,1º Turno - Segunda fase,,,1977-04-08,,Galícia,Leônico-BA,0,0,,,,,,,RSSSF Brasil,,,
-1976-0050,1976,1º Turno - Segunda fase,,,1977-04-08,,Botafogo-BA,Ypiranga-BA,2,1,,,,,,,RSSSF Brasil,,,Nen� e Nunes (Bot); Freitas (Ypi)
-1976-0051,1976,1º Turno - Segunda fase,,,1977-04-11,,Bahia,Vitória,1,1,,,,,,,RSSSF Brasil,,,J�sum (Bah); Geraldo (Vit)
-1976-0052,1976,1º Turno - Segunda fase,,,1977-04-11,,Leônico-BA,Itabuna-BA,1,2,,,,,,,RSSSF Brasil,,,Sabino e Deo (Ita); Washington Lu�s (Le�)
-1976-0053,1976,1º Turno - Segunda fase,,,1977-04-11,,Atlético-BA,Jequié,3,0,,,,,,,RSSSF Brasil,,,"Lib�nio, Z� Amaro e El�sio (Atl)"
-1976-0054,1976,1º Turno - Segunda fase,,,1977-04-11,,Fluminense-BA,Galícia,0,0,,,,,,,RSSSF Brasil,,,
-1976-0055,1976,1º Turno - Segunda fase,,,1977-04-11,,Humaitá-BA,Redenção,1,1,,,,,,,RSSSF Brasil,,,Sabar� (Hum); Bertinho (Red)
-1976-0056,1976,1º Turno - Segunda fase,,,1977-04-14,,Redenção,Itabuna-BA,0,0,,,,,,,RSSSF Brasil,,,
-1976-0057,1976,1º Turno - Segunda fase,,,1977-04-14,,Vitória,Jequié,4,0,,,,,,,RSSSF Brasil,,,"Fischer (2), Washington e Osni (Vit)"
-1976-0058,1976,1º Turno - Segunda fase,,,1977-04-18,,Redenção,Atlético-BA,1,5,,,,,,,RSSSF Brasil,,,Z� Amaro (4) e Luciano (Atl); Bito (Red)
-1976-0059,1976,1º Turno - Segunda fase,,,1977-04-18,,Bahia,Galícia,1,1,,,,,,,RSSSF Brasil,,,Jorge Campos (Bah); Esquerdinha (Gal)
-1976-0060,1976,1º Turno - Segunda fase,,,1977-04-18,,Itabuna-BA,Ypiranga-BA,1,1,,,,,,,RSSSF Brasil,,,Bira (Ita); Iv� (Ypi)
-1976-0061,1976,1º Turno - Segunda fase,,,1977-04-18,,Fluminense-BA,Vitória,0,4,,,,,,,RSSSF Brasil,,,"Osni, Fischer, Geraldo e Valdo (Vit)"
-1976-0062,1976,1º Turno - Segunda fase,,,1977-04-18,,Jequié,Botafogo-BA,1,0,,,,,,,RSSSF Brasil,,,Zezinho (Jeq)
-1976-0063,1976,1º Turno - Segunda fase,,,1977-04-18,,Humaitá-BA,Leônico-BA,1,0,,,,,,,RSSSF Brasil,,,Washington (Hum)
-1976-0064,1976,1º Turno - Segunda fase,,,1977-04-21,,Botafogo-BA,Fluminense-BA,0,0,,,,,,,RSSSF Brasil,,,
-1976-0065,1976,1º Turno - Segunda fase,,,1977-04-21,,Ypiranga-BA,Galícia,0,0,,,,,,,RSSSF Brasil,,,
-1976-0066,1976,1º Turno - Segunda fase,,,1977-04-25,,Leônico-BA,Botafogo-BA,3,0,,,,,,,RSSSF Brasil,,,"Jair, Washington Lu�s e Boquinha (Le�)"
-1976-0067,1976,1º Turno - Segunda fase,,,1977-04-25,,Vitória,Redenção,4,0,,,,,,,RSSSF Brasil,,,Osni (3) e Fischer (Vit)
-1976-0068,1976,1º Turno - Segunda fase,,,1977-04-25,,Itabuna-BA,Bahia,0,1,,,,,,,RSSSF Brasil,,,Mickey (Bah)
-1976-0069,1976,1º Turno - Segunda fase,,,1977-04-25,,Atlético-BA,Fluminense-BA,3,1,,,,,,,RSSSF Brasil,,,Z� Amaro (2) e Sivaldo (Atl); Anselmo (Flu)
-1976-0070,1976,1º Turno - Segunda fase,,,1977-04-25,,Jequié,Humaitá-BA,4,0,,,,,,,RSSSF Brasil,,,"Tabatinga (2), Almir e Roberto Oliveira (Jeq)"
-1976-0071,1976,1º Turno - Segunda fase,,,1977-04-29,,Galícia,Jequié,0,0,,,,,,,RSSSF Brasil,,,
-1976-0072,1976,1º Turno - Segunda fase,,,1977-04-29,,Ypiranga-BA,Atlético-BA,1,2,,,,,,,RSSSF Brasil,,,Z� Amaro e Luciano (Atl); Iv� (Ypi)
-1976-0073,1976,1º Turno - Segunda fase,,,1977-05-05,,Vitória,Atlético-BA,5,2,,,,,,,RSSSF Brasil,,,"Osni (3), Fischer e Gerald�o (Vit); Sivaldo e Elisio (Atl)"
-1976-0074,1976,1º Turno - Segunda fase,,,1977-05-05,,Bahia,Leônico-BA,0,0,,,,,,,RSSSF Brasil,,,
-1976-0075,1976,1º Turno - Segunda fase,,,1977-05-09,,Bahia,Atlético-BA,3,0,,,,,,,RSSSF Brasil,,,Mickey (2) e Douglas (Bah)
-1976-0076,1976,1º Turno - Segunda fase,,,1977-05-09,,Vitória,Leônico-BA,1,0,,,,,,,RSSSF Brasil,,,Jorge Ot�vio (Contra)(Vit)
-1976-0077,1976,1º Turno - Segunda fase,,,1977-05-16,,Atlético-BA,Leônico-BA,4,2,,,,,,,RSSSF Brasil,,,"H�lio, Sivaldo e Luciano (2)(Atl); N�lson e Orlando (Le�)"
-1976-0078,1976,1º Turno - Segunda fase,,,1977-05-16,,Bahia,Vitória,0,1,,,,,,,RSSSF Brasil,,,Afr�nio (Vit)
-1976-0079,1976,2º Turno,Grupo A,,1977-05-23,,Redenção,Fluminense-BA,0,1,,,,,,,RSSSF Brasil,,,Chiquinho (Flu)
-1976-0080,1976,2º Turno,Grupo A,,1977-05-23,,Bahia,Leônico-BA,2,0,,,,,,,RSSSF Brasil,,,Baiano e Gibira (Bah)
-1976-0081,1976,2º Turno,Grupo A,,1977-05-23,,Jequié,Ypiranga-BA,1,0,,,,,,,RSSSF Brasil,,,J�lio Porto (Jeq)
-1976-0082,1976,2º Turno,Grupo A,,1977-05-26,,Leônico-BA,Redenção,4,3,,,,,,,RSSSF Brasil,,,"Boquinha, N�lson, Ventilador e Orlando (Le�); Buldogue, Jorge Machado e Bertinho (Red)"
-1976-0083,1976,2º Turno,Grupo A,,1977-05-26,,Bahia,Jequié,2,0,,,,,,,RSSSF Brasil,,,Beijoca (2)(Bah)
-1976-0084,1976,2º Turno,Grupo A,,1977-05-29,,Bahia,Ypiranga-BA,4,0,,,,,,,RSSSF Brasil,,,Beijoca (2) e Jorge Campos (2)(Bah)
-1976-0085,1976,2º Turno,Grupo A,,1977-05-30,,Fluminense-BA,Leônico-BA,1,0,,,,,,,RSSSF Brasil,,,Tat� (Flu)
-1976-0086,1976,2º Turno,Grupo A,,1977-06-03,,Redenção,Jequié,0,4,,,,,,,RSSSF Brasil,,,"Ademir (2), Chiquinho e Jam�lton (Jeq)"
-1976-0087,1976,2º Turno,Grupo A,,1977-06-06,,Leônico-BA,Jequié,2,1,,,,,,,RSSSF Brasil,,,Teixeira e Ventilador (Le�); Tabatinga (Jeq)
-1976-0088,1976,2º Turno,Grupo A,,1977-06-06,,Fluminense-BA,Bahia,1,2,,,,,,,RSSSF Brasil,,,Chiquinho (Flu); Beijoca e Bira (Contra)(Bah)
-1976-0089,1976,2º Turno,Grupo A,,1977-06-08,,Ypiranga-BA,Fluminense-BA,1,0,,,,,,,RSSSF Brasil,,,Adenilton (Ypi)
-1976-0090,1976,2º Turno,Grupo A,,1977-06-10,,Ypiranga-BA,Redenção,3,2,,,,,,,RSSSF Brasil,,,Freitas (2) e Iv� (Ypi); Dito e Jorge Machado (Red)
-1976-0091,1976,2º Turno,Grupo A,,1977-06-13,,Ypiranga-BA,Leônico-BA,3,0,,,,,,,RSSSF Brasil,,,"Freitas, Deca e Fernando (Ypi)"
-1976-0092,1976,2º Turno,Grupo A,,1977-06-13,,Bahia,Redenção,4,0,,,,,,,RSSSF Brasil,,,Beijoca (3) e Fito (Bah)
-1976-0093,1976,2º Turno,Grupo A,,1977-06-13,,Jequié,Fluminense-BA,0,1,,,,,,,RSSSF Brasil,,,Calu (Flu)
-1976-0094,1976,2º Turno,Grupo B,,1977-05-20,,Botafogo-BA,Humaitá-BA,3,1,,,,,,,RSSSF Brasil,,,Marco Ant�nio (2) e Da Silva (Bot); Piolho (Hum)
-1976-0095,1976,2º Turno,Grupo B,,1977-05-20,,Galícia,Itabuna-BA,1,1,,,,,,,RSSSF Brasil,,,Evil�sio (Gal); Luis S�rgio (Ita)
-1976-0096,1976,2º Turno,Grupo B,,1977-05-23,,Itabuna-BA,Vitória,0,0,,,,,,,RSSSF Brasil,,,
-1976-0097,1976,2º Turno,Grupo B,,1977-05-23,,Humaitá-BA,Galícia,1,1,,,,,,,RSSSF Brasil,,,Juca (Contra) e Evil�sio (Gal)
-1976-0098,1976,2º Turno,Grupo B,,1977-05-23,,Atlético-BA,Botafogo-BA,2,0,,,,,,,RSSSF Brasil,,,Deri e Z� Amaro (Atl)
-1976-0099,1976,2º Turno,Grupo B,,1977-05-29,,Vitória,Botafogo-BA,5,0,,,,,,,RSSSF Brasil,,,Osni (4) e Jo�ozinho (Vit)
-1976-0100,1976,2º Turno,Grupo B,,1977-05-30,,Atlético-BA,Galícia,2,1,,,,,,,RSSSF Brasil,,,Z� Amaro e Caro�o (Atl); Esquerdinha (Gal)
-1976-0101,1976,2º Turno,Grupo B,,1977-05-30,,Itabuna-BA,Humaitá-BA,1,0,,,,,,,RSSSF Brasil,,,C�sar (Ita)
-1976-0102,1976,2º Turno,Grupo B,,1977-06-03,,Vitória,Atlético-BA,4,1,,,,,,,RSSSF Brasil,,,"Fischer (2), Osni e L�o Oliveira (Vit); Sivaldo (Atl)"
-1976-0103,1976,2º Turno,Grupo B,,1977-06-06,,Vitória,Galícia,2,0,,,,,,,RSSSF Brasil,,,Afr�nio e Osni (Vit)
-1976-0104,1976,2º Turno,Grupo B,,1977-06-06,,Humaitá-BA,Atlético-BA,0,0,,,,,,,RSSSF Brasil,,,
-1976-0105,1976,2º Turno,Grupo B,,1977-06-08,,Galícia,Botafogo-BA,1,1,,,,,,,RSSSF Brasil,,,Ade�lton (Gal); Marco Ant�nio (Bot)
-1976-0106,1976,2º Turno,Grupo B,,1977-06-10,,Atlético-BA,Itabuna-BA,0,0,,,,,,,RSSSF Brasil,,,
-1976-0107,1976,2º Turno,Grupo B,,1977-06-13,,Humaitá-BA,Vitória,0,3,,,,,,,RSSSF Brasil,,,Fischer (2) e Osni (Vit)
-1976-0108,1976,2º Turno,Grupo B,,1977-06-13,,Itabuna-BA,Botafogo-BA,1,2,,,,,,,RSSSF Brasil,,,Gerson (Ita); Chiquinho e Da Silva (Bot)
-1976-0109,1976,2º Turno - Segunda fase,,,1976-07-07,,Botafogo-BA,Leônico-BA,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1977-07-07)
-1976-0110,1976,2º Turno - Segunda fase,,,1976-07-11,,Bahia,Galícia,5,0,,,,,,,RSSSF Brasil,,,"Beijoca (2), Douglas (2) e Jorge Campos (Bah); ano da data da página trocado (1977-07-11)"
-1976-0111,1976,2º Turno - Segunda fase,,,1976-07-11,,Vitória,Ypiranga-BA,0,2,,,,,,,RSSSF Brasil,,,Freitas (2)(Ypi); ano da data da página trocado (1977-07-11)
-1976-0112,1976,2º Turno - Segunda fase,,,1976-07-11,,Itabuna-BA,Jequié,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1977-07-11)
-1976-0113,1976,2º Turno - Segunda fase,,,1976-07-11,,Atlético-BA,Redenção,2,0,,,,,,,RSSSF Brasil,,,Luciano e Z� Amaro (Atl); ano da data da página trocado (1977-07-11)
-1976-0114,1976,2º Turno - Segunda fase,,,1976-07-15,,Leônico-BA,Humaitá-BA,2,3,,,,,,,RSSSF Brasil,,,Piolho (2) e Sabar� (Hum); Ventilador e Ademar (Le�); ano da data da página trocado (1977-07-15)
-1976-0115,1976,2º Turno - Segunda fase,,,1976-07-15,,Bahia,Itabuna-BA,6,2,,,,,,,RSSSF Brasil,,,"J�sum (2), Beijoca (2) e Jorge Campos (Bah); Baiaco (Contra) e �lson (Ita); ano da data da página trocado (1977-07-15)"
-1976-0116,1976,2º Turno - Segunda fase,,,1976-07-18,,Bahia,Botafogo-BA,3,0,,,,,,,RSSSF Brasil,,,"Edu, Jorge Campos e Beijoca (Bah); ano da data da página trocado (1977-07-18)"
-1976-0117,1976,2º Turno - Segunda fase,,,1976-07-18,,Jequié,Vitória,1,1,,,,,,,RSSSF Brasil,,,Valtinho (Contra)(Vit); J�lio Porto (Jeq); ano da data da página trocado (1977-07-18)
-1976-0118,1976,2º Turno - Segunda fase,,,1976-07-18,,Fluminense-BA,Atlético-BA,0,2,,,,,,,RSSSF Brasil,,,Z� Amaro e El�sio (Atl); ano da data da página trocado (1977-07-18)
-1976-0119,1976,2º Turno - Segunda fase,,,1976-07-18,,Humaitá-BA,Ypiranga-BA,1,3,,,,,,,RSSSF Brasil,,,"Z� Carlos, Fernando e Freitas (Ypi); Cl�lio (Hum); ano da data da página trocado (1977-07-18)"
-1976-0120,1976,2º Turno - Segunda fase,,,1976-07-18,,Itabuna-BA,Leônico-BA,3,1,,,,,,,RSSSF Brasil,,,Gerson (2) e �lson (Ita); Boquinha (Le�); ano da data da página trocado (1977-07-18)
-1976-0121,1976,2º Turno - Segunda fase,,,1976-07-21,,Leônico-BA,Atlético-BA,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1977-07-21)
-1976-0122,1976,2º Turno - Segunda fase,,,1976-07-21,,Ypiranga-BA,Botafogo-BA,1,0,,,,,,,RSSSF Brasil,,,�dson (Ypi); ano da data da página trocado (1977-07-21)
-1976-0123,1976,2º Turno - Segunda fase,,,1976-07-25,,Ypiranga-BA,Galícia,2,1,,,,,,,RSSSF Brasil,,,Freitas e Iv� (Ypi); Evil�sio (Gal); ano da data da página trocado (1977-07-25)
-1976-0124,1976,2º Turno - Segunda fase,,,1976-07-25,,Bahia,Vitória,0,1,,,,,,,RSSSF Brasil,,,Ferreti (Vit); ano da data da página trocado (1977-07-25)
-1976-0125,1976,2º Turno - Segunda fase,,,1976-07-25,,Fluminense-BA,Humaitá-BA,3,3,,,,,,,RSSSF Brasil,,,"Lulinha, Edinho e Magno (Flu); Serginho, Piolho e Pina (Hum); ano da data da página trocado (1977-07-25)"
-1976-0126,1976,2º Turno - Segunda fase,,,1976-07-25,,Jequié,Atlético-BA,0,1,,,,,,,RSSSF Brasil,,,Deri (Atl); ano da data da página trocado (1977-07-25)
-1976-0127,1976,2º Turno - Segunda fase,,,1976-07-25,,Itabuna-BA,Redenção,1,0,,,,,,,RSSSF Brasil,,,Gerson (Ita); ano da data da página trocado (1977-07-25)
-1976-0128,1976,2º Turno - Segunda fase,,,1976-07-29,,Galícia,Leônico-BA,2,1,,,,,,,RSSSF Brasil,,,Evil�sio e Piau (Gal); Nilo (Le�); ano da data da página trocado (1977-07-29)
-1976-0129,1976,2º Turno - Segunda fase,,,1976-07-29,,Vitória,Fluminense-BA,3,0,,,,,,,RSSSF Brasil,,,Fischer (2) e Ferreti (Vit); ano da data da página trocado (1977-07-29)
-1976-0130,1976,2º Turno - Segunda fase,,,1976-08-01,,Vitória,Leônico-BA,2,0,,,,,,,RSSSF Brasil,,,Fischer (2)(Vit); ano da data da página trocado (1977-08-01)
-1976-0131,1976,2º Turno - Segunda fase,,,1976-08-01,,Galícia,Redenção,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1977-08-01)
-1976-0132,1976,2º Turno - Segunda fase,,,1976-08-01,,Atlético-BA,Bahia,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1977-08-01)
-1976-0133,1976,2º Turno - Segunda fase,,,1976-08-01,,Fluminense-BA,Itabuna-BA,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1977-08-01)
-1976-0134,1976,2º Turno - Segunda fase,,,1976-08-01,,Jequié,Humaitá-BA,1,1,,,,,,,RSSSF Brasil,,,Ademir (Jeq); Piolho (Hum); ano da data da página trocado (1977-08-01)
-1976-0135,1976,2º Turno - Segunda fase,,,1976-08-08,,Humaitá-BA,Redenção,1,1,,,,,,,RSSSF Brasil,,,Rubens (Red); Piolho (Hum); ano da data da página trocado (1977-08-08)
-1976-0136,1976,2º Turno - Segunda fase,,,1976-08-08,,Vitória,Atlético-BA,3,1,,,,,,,RSSSF Brasil,,,Fischer (2) e Gerald�o (Vit); Sivaldo (Atl); ano da data da página trocado (1977-08-08)
-1976-0137,1976,2º Turno - Segunda fase,,,1976-08-08,,Bahia,Ypiranga-BA,3,1,,,,,,,RSSSF Brasil,,,"Beijoca, Jorge Campos e J�sum (Bah); Freitas (Ypi); ano da data da página trocado (1977-08-08)"
-1976-0138,1976,2º Turno - Segunda fase,,,1976-08-12,,Vitória,Ypiranga-BA,3,0,,,,,,,RSSSF Brasil,,,"Osni, L�o Oliveira e Fischer (Vit); ano da data da página trocado (1977-08-12)"
-1976-0139,1976,2º Turno - Segunda fase,,,1976-08-12,,Bahia,Atlético-BA,2,0,,,,,,,RSSSF Brasil,,,Jorge Campos e J�sum (Bah); ano da data da página trocado (1977-08-12)
-1976-0140,1976,2º Turno - Segunda fase,,,1976-08-15,,Ypiranga-BA,Atlético-BA,1,2,,,,,,,RSSSF Brasil,,,Sivaldo e Luciano (Atl); Iv� (Ypi); ano da data da página trocado (1977-08-15)
-1976-0141,1976,2º Turno - Segunda fase,,,1976-08-15,,Bahia,Vitória,1,0,,,,,,,RSSSF Brasil,,,Beijoca (Bah); ano da data da página trocado (1977-08-15)
-1976-0142,1976,2º Turno - Segunda fase,,,1977-06-04,,Bahia,Humaitá-BA,2,0,,,,,,,RSSSF Brasil,,,Beijoca e Jorge Campos (Bah)
-1976-0143,1976,2º Turno - Segunda fase,,,1977-06-04,,Vitória,Redenção,4,0,,,,,,,RSSSF Brasil,,,"Geraldo (2), Silvinho e Jo�ozinho (Vit)"
-1976-0144,1976,2º Turno - Segunda fase,,,1977-06-04,,Atlético-BA,Ypiranga-BA,1,0,,,,,,,RSSSF Brasil,,,Luciano (Atl)
-1976-0145,1976,2º Turno - Segunda fase,,,1977-06-04,,Fluminense-BA,Botafogo-BA,1,1,,,,,,,RSSSF Brasil,,,Da Silva (Bot); Lu�s Eduardo (Flu)
-1976-0146,1976,2º Turno - Segunda fase,,,1977-06-04,,Jequié,Galícia,1,0,,,,,,,RSSSF Brasil,,,Chiquinho (Jeq)
-1976-0147,1976,2º Turno - Segunda fase,,,1977-06-30,,Botafogo-BA,Redenção,1,1,,,,,,,RSSSF Brasil,,,Nunes (Bot); Rubens (Red)
-1976-0148,1976,2º Turno - Segunda fase,,,1977-06-30,,Ypiranga-BA,Itabuna-BA,1,1,,,,,,,RSSSF Brasil,,,Cai�ara (Ypi); Barril (Ita)
-1976-0149,1976,2º Turno - Final,,,1977-06-20,,Vitória,Atlético-BA,2,2,,,,,,,RSSSF Brasil,,,Fischer e Osni (Vit); Luciano e El�sio (Atl)
-1976-0150,1976,2º Turno - Final,,,1977-06-20,,Bahia,Fluminense-BA,2,0,,,,,,,RSSSF Brasil,,,Beijoca e Baiaco (Bah)
-1976-0151,1976,2º Turno - Final,,,1977-06-22,,Bahia,Atlético-BA,0,0,,,,,,,RSSSF Brasil,,,
-1976-0152,1976,2º Turno - Final,,,1977-06-22,,Vitória,Fluminense-BA,1,1,,,,,,,RSSSF Brasil,,,Fischer (Vit); Bira (Flu)
-1976-0153,1976,2º Turno - Final,,,1977-06-27,,Fluminense-BA,Atlético-BA,1,0,,,,,,,RSSSF Brasil,,,Paulo Rog�rio (Flu)
-1976-0154,1976,2º Turno - Final,,,1977-06-27,,Vitória,Bahia,1,1,,,,,,,RSSSF Brasil,,,Osni (Vit); Douglas (Bah)
+1976-0031,1976,1º Turno,Grupo B,,1976-02-19,,Botafogo-BA,Galícia,1,0,,,,,,,RSSSF Brasil,,,Reginaldo (Gal)
+1976-0032,1976,1º Turno,Grupo B,,1976-02-22,,Atlético-BA,Vitória,1,1,,,,,,,RSSSF Brasil,,,Z� Amaro (Atl); Osni (Vit)
+1976-0033,1976,1º Turno,Grupo B,,1976-02-22,,Humaitá-BA,Itabuna-BA,0,0,,,,,,,RSSSF Brasil,,,
+1976-0034,1976,1º Turno,Grupo B,,1976-02-25,,Vitória,Itabuna-BA,3,0,,,,,,,RSSSF Brasil,,,Osni (2) e Afr�nio (Vit)
+1976-0035,1976,1º Turno,Grupo B,,1976-02-25,,Atlético-BA,Humaitá-BA,4,0,,,,,,,RSSSF Brasil,,,Sivaldo (2) e Caro�o (2)(Atl)
+1976-0036,1976,1º Turno,Grupo B,,1976-03-14,,Vitória,Atlético-BA,3,1,,,,,,,RSSSF Brasil,,,"Jo�ozinho, Osni e Fischer (Vit); Z� Amaro (Atl)"
+1976-0037,1976,1º Turno - Segunda fase,,,1976-03-28,,Botafogo-BA,Redenção,5,1,,,,,,,RSSSF Brasil,,,"Nunes (2), Chiquinho, Neneco e Florisvaldo (Bot); Bito (Red)"
+1976-0038,1976,1º Turno - Segunda fase,,,1976-03-28,,Leônico-BA,Vitória,2,1,,,,,,,RSSSF Brasil,,,Ventilador e Boquinha (Le�); Valdo (Vit)
+1976-0039,1976,1º Turno - Segunda fase,,,1976-03-28,,Humaitá-BA,Bahia,0,4,,,,,,,RSSSF Brasil,,,"Mickey (2), Douglas e Fito (Bah)"
+1976-0040,1976,1º Turno - Segunda fase,,,1976-03-28,,Itabuna-BA,Fluminense-BA,2,0,,,,,,,RSSSF Brasil,,,Gerson e Sabino (Ita)
+1976-0041,1976,1º Turno - Segunda fase,,,1976-03-31,,Bahia,Atlético-BA,4,1,,,,,,,RSSSF Brasil,,,"Douglas (2), Tirson e Mickey (Bah); Z� Amaro (Atl)"
+1976-0042,1976,1º Turno - Segunda fase,,,1976-03-31,,Ypiranga-BA,Humaitá-BA,2,1,,,,,,,RSSSF Brasil,,,Freitas e Iv� (Ypi); Naldo (Hum)
+1976-0043,1976,1º Turno - Segunda fase,,,1976-04-04,,Bahia,Botafogo-BA,3,0,,,,,,,RSSSF Brasil,,,Mickey (2) e J�sum (Bah)
+1976-0044,1976,1º Turno - Segunda fase,,,1976-04-04,,Vitória,Ypiranga-BA,3,0,,,,,,,RSSSF Brasil,,,"Valdo, L�o Oliveira e Osni (Vit)"
+1976-0045,1976,1º Turno - Segunda fase,,,1976-04-04,,Galícia,Redenção,2,1,,,,,,,RSSSF Brasil,,,Luisinho e Esquerdinha (Gal); Toninho (Red)
+1976-0046,1976,1º Turno - Segunda fase,,,1976-04-04,,Jequié,Itabuna-BA,2,2,,,,,,,RSSSF Brasil,,,Sabino (2)(Ita); Chiquinho e Tabatinga (Jeq)
+1976-0047,1976,1º Turno - Segunda fase,,,1976-04-04,,Fluminense-BA,Humaitá-BA,5,0,,,,,,,RSSSF Brasil,,,"Anselmo (2), Tat�, Edinho e Lu�s Eduardo (Flu)"
+1976-0048,1976,1º Turno - Segunda fase,,,1976-04-04,,Atlético-BA,Leônico-BA,1,1,,,,,,,RSSSF Brasil,,,Santana (Contra)(Atl); Ventilador (Le�)
+1976-0049,1976,1º Turno - Segunda fase,,,1976-04-08,,Galícia,Leônico-BA,0,0,,,,,,,RSSSF Brasil,,,
+1976-0050,1976,1º Turno - Segunda fase,,,1976-04-08,,Botafogo-BA,Ypiranga-BA,2,1,,,,,,,RSSSF Brasil,,,Nen� e Nunes (Bot); Freitas (Ypi)
+1976-0051,1976,1º Turno - Segunda fase,,,1976-04-11,,Bahia,Vitória,1,1,,,,,,,RSSSF Brasil,,,J�sum (Bah); Geraldo (Vit)
+1976-0052,1976,1º Turno - Segunda fase,,,1976-04-11,,Leônico-BA,Itabuna-BA,1,2,,,,,,,RSSSF Brasil,,,Sabino e Deo (Ita); Washington Lu�s (Le�)
+1976-0053,1976,1º Turno - Segunda fase,,,1976-04-11,,Atlético-BA,Jequié,3,0,,,,,,,RSSSF Brasil,,,"Lib�nio, Z� Amaro e El�sio (Atl)"
+1976-0054,1976,1º Turno - Segunda fase,,,1976-04-11,,Fluminense-BA,Galícia,0,0,,,,,,,RSSSF Brasil,,,
+1976-0055,1976,1º Turno - Segunda fase,,,1976-04-11,,Humaitá-BA,Redenção,1,1,,,,,,,RSSSF Brasil,,,Sabar� (Hum); Bertinho (Red)
+1976-0056,1976,1º Turno - Segunda fase,,,1976-04-14,,Redenção,Itabuna-BA,0,0,,,,,,,RSSSF Brasil,,,
+1976-0057,1976,1º Turno - Segunda fase,,,1976-04-14,,Vitória,Jequié,4,0,,,,,,,RSSSF Brasil,,,"Fischer (2), Washington e Osni (Vit)"
+1976-0058,1976,1º Turno - Segunda fase,,,1976-04-18,,Redenção,Atlético-BA,1,5,,,,,,,RSSSF Brasil,,,Z� Amaro (4) e Luciano (Atl); Bito (Red)
+1976-0059,1976,1º Turno - Segunda fase,,,1976-04-18,,Bahia,Galícia,1,1,,,,,,,RSSSF Brasil,,,Jorge Campos (Bah); Esquerdinha (Gal)
+1976-0060,1976,1º Turno - Segunda fase,,,1976-04-18,,Itabuna-BA,Ypiranga-BA,1,1,,,,,,,RSSSF Brasil,,,Bira (Ita); Iv� (Ypi)
+1976-0061,1976,1º Turno - Segunda fase,,,1976-04-18,,Fluminense-BA,Vitória,0,4,,,,,,,RSSSF Brasil,,,"Osni, Fischer, Geraldo e Valdo (Vit)"
+1976-0062,1976,1º Turno - Segunda fase,,,1976-04-18,,Jequié,Botafogo-BA,1,0,,,,,,,RSSSF Brasil,,,Zezinho (Jeq)
+1976-0063,1976,1º Turno - Segunda fase,,,1976-04-18,,Humaitá-BA,Leônico-BA,1,0,,,,,,,RSSSF Brasil,,,Washington (Hum)
+1976-0064,1976,1º Turno - Segunda fase,,,1976-04-21,,Botafogo-BA,Fluminense-BA,0,0,,,,,,,RSSSF Brasil,,,
+1976-0065,1976,1º Turno - Segunda fase,,,1976-04-21,,Ypiranga-BA,Galícia,0,0,,,,,,,RSSSF Brasil,,,
+1976-0066,1976,1º Turno - Segunda fase,,,1976-04-25,,Leônico-BA,Botafogo-BA,3,0,,,,,,,RSSSF Brasil,,,"Jair, Washington Lu�s e Boquinha (Le�)"
+1976-0067,1976,1º Turno - Segunda fase,,,1976-04-25,,Vitória,Redenção,4,0,,,,,,,RSSSF Brasil,,,Osni (3) e Fischer (Vit)
+1976-0068,1976,1º Turno - Segunda fase,,,1976-04-25,,Itabuna-BA,Bahia,0,1,,,,,,,RSSSF Brasil,,,Mickey (Bah)
+1976-0069,1976,1º Turno - Segunda fase,,,1976-04-25,,Atlético-BA,Fluminense-BA,3,1,,,,,,,RSSSF Brasil,,,Z� Amaro (2) e Sivaldo (Atl); Anselmo (Flu)
+1976-0070,1976,1º Turno - Segunda fase,,,1976-04-25,,Jequié,Humaitá-BA,4,0,,,,,,,RSSSF Brasil,,,"Tabatinga (2), Almir e Roberto Oliveira (Jeq)"
+1976-0071,1976,1º Turno - Segunda fase,,,1976-04-29,,Galícia,Jequié,0,0,,,,,,,RSSSF Brasil,,,
+1976-0072,1976,1º Turno - Segunda fase,,,1976-04-29,,Ypiranga-BA,Atlético-BA,1,2,,,,,,,RSSSF Brasil,,,Z� Amaro e Luciano (Atl); Iv� (Ypi)
+1976-0073,1976,1º Turno - Segunda fase,,,1976-05-05,,Vitória,Atlético-BA,5,2,,,,,,,RSSSF Brasil,,,"Osni (3), Fischer e Gerald�o (Vit); Sivaldo e Elisio (Atl)"
+1976-0074,1976,1º Turno - Segunda fase,,,1976-05-05,,Bahia,Leônico-BA,0,0,,,,,,,RSSSF Brasil,,,
+1976-0075,1976,1º Turno - Segunda fase,,,1976-05-09,,Bahia,Atlético-BA,3,0,,,,,,,RSSSF Brasil,,,Mickey (2) e Douglas (Bah)
+1976-0076,1976,1º Turno - Segunda fase,,,1976-05-09,,Vitória,Leônico-BA,1,0,,,,,,,RSSSF Brasil,,,Jorge Ot�vio (Contra)(Vit)
+1976-0077,1976,1º Turno - Segunda fase,,,1976-05-16,,Atlético-BA,Leônico-BA,4,2,,,,,,,RSSSF Brasil,,,"H�lio, Sivaldo e Luciano (2)(Atl); N�lson e Orlando (Le�)"
+1976-0078,1976,1º Turno - Segunda fase,,,1976-05-16,,Bahia,Vitória,0,1,,,,,,,RSSSF Brasil,,,Afr�nio (Vit)
+1976-0079,1976,2º Turno,Grupo A,,1976-05-23,,Redenção,Fluminense-BA,0,1,,,,,,,RSSSF Brasil,,,Chiquinho (Flu)
+1976-0080,1976,2º Turno,Grupo A,,1976-05-23,,Bahia,Leônico-BA,2,0,,,,,,,RSSSF Brasil,,,Baiano e Gibira (Bah)
+1976-0081,1976,2º Turno,Grupo A,,1976-05-23,,Jequié,Ypiranga-BA,1,0,,,,,,,RSSSF Brasil,,,J�lio Porto (Jeq)
+1976-0082,1976,2º Turno,Grupo A,,1976-05-26,,Leônico-BA,Redenção,4,3,,,,,,,RSSSF Brasil,,,"Boquinha, N�lson, Ventilador e Orlando (Le�); Buldogue, Jorge Machado e Bertinho (Red)"
+1976-0083,1976,2º Turno,Grupo A,,1976-05-26,,Bahia,Jequié,2,0,,,,,,,RSSSF Brasil,,,Beijoca (2)(Bah)
+1976-0084,1976,2º Turno,Grupo A,,1976-05-29,,Bahia,Ypiranga-BA,4,0,,,,,,,RSSSF Brasil,,,Beijoca (2) e Jorge Campos (2)(Bah)
+1976-0085,1976,2º Turno,Grupo A,,1976-05-30,,Fluminense-BA,Leônico-BA,1,0,,,,,,,RSSSF Brasil,,,Tat� (Flu)
+1976-0086,1976,2º Turno,Grupo A,,1976-06-03,,Redenção,Jequié,0,4,,,,,,,RSSSF Brasil,,,"Ademir (2), Chiquinho e Jam�lton (Jeq)"
+1976-0087,1976,2º Turno,Grupo A,,1976-06-06,,Leônico-BA,Jequié,2,1,,,,,,,RSSSF Brasil,,,Teixeira e Ventilador (Le�); Tabatinga (Jeq)
+1976-0088,1976,2º Turno,Grupo A,,1976-06-06,,Fluminense-BA,Bahia,1,2,,,,,,,RSSSF Brasil,,,Chiquinho (Flu); Beijoca e Bira (Contra)(Bah)
+1976-0089,1976,2º Turno,Grupo A,,1976-06-08,,Ypiranga-BA,Fluminense-BA,1,0,,,,,,,RSSSF Brasil,,,Adenilton (Ypi)
+1976-0090,1976,2º Turno,Grupo A,,1976-06-10,,Ypiranga-BA,Redenção,3,2,,,,,,,RSSSF Brasil,,,Freitas (2) e Iv� (Ypi); Dito e Jorge Machado (Red)
+1976-0091,1976,2º Turno,Grupo A,,1976-06-13,,Ypiranga-BA,Leônico-BA,3,0,,,,,,,RSSSF Brasil,,,"Freitas, Deca e Fernando (Ypi)"
+1976-0092,1976,2º Turno,Grupo A,,1976-06-13,,Bahia,Redenção,4,0,,,,,,,RSSSF Brasil,,,Beijoca (3) e Fito (Bah)
+1976-0093,1976,2º Turno,Grupo A,,1976-06-13,,Jequié,Fluminense-BA,0,1,,,,,,,RSSSF Brasil,,,Calu (Flu)
+1976-0094,1976,2º Turno,Grupo B,,1976-05-20,,Botafogo-BA,Humaitá-BA,3,1,,,,,,,RSSSF Brasil,,,Marco Ant�nio (2) e Da Silva (Bot); Piolho (Hum)
+1976-0095,1976,2º Turno,Grupo B,,1976-05-20,,Galícia,Itabuna-BA,1,1,,,,,,,RSSSF Brasil,,,Evil�sio (Gal); Luis S�rgio (Ita)
+1976-0096,1976,2º Turno,Grupo B,,1976-05-23,,Itabuna-BA,Vitória,0,0,,,,,,,RSSSF Brasil,,,
+1976-0097,1976,2º Turno,Grupo B,,1976-05-23,,Humaitá-BA,Galícia,1,1,,,,,,,RSSSF Brasil,,,Juca (Contra) e Evil�sio (Gal)
+1976-0098,1976,2º Turno,Grupo B,,1976-05-23,,Atlético-BA,Botafogo-BA,2,0,,,,,,,RSSSF Brasil,,,Deri e Z� Amaro (Atl)
+1976-0099,1976,2º Turno,Grupo B,,1976-05-29,,Vitória,Botafogo-BA,5,0,,,,,,,RSSSF Brasil,,,Osni (4) e Jo�ozinho (Vit)
+1976-0100,1976,2º Turno,Grupo B,,1976-05-30,,Atlético-BA,Galícia,2,1,,,,,,,RSSSF Brasil,,,Z� Amaro e Caro�o (Atl); Esquerdinha (Gal)
+1976-0101,1976,2º Turno,Grupo B,,1976-05-30,,Itabuna-BA,Humaitá-BA,1,0,,,,,,,RSSSF Brasil,,,C�sar (Ita)
+1976-0102,1976,2º Turno,Grupo B,,1976-06-03,,Vitória,Atlético-BA,4,1,,,,,,,RSSSF Brasil,,,"Fischer (2), Osni e L�o Oliveira (Vit); Sivaldo (Atl)"
+1976-0103,1976,2º Turno,Grupo B,,1976-06-06,,Vitória,Galícia,2,0,,,,,,,RSSSF Brasil,,,Afr�nio e Osni (Vit)
+1976-0104,1976,2º Turno,Grupo B,,1976-06-06,,Humaitá-BA,Atlético-BA,0,0,,,,,,,RSSSF Brasil,,,
+1976-0105,1976,2º Turno,Grupo B,,1976-06-08,,Galícia,Botafogo-BA,1,1,,,,,,,RSSSF Brasil,,,Ade�lton (Gal); Marco Ant�nio (Bot)
+1976-0106,1976,2º Turno,Grupo B,,1976-06-10,,Atlético-BA,Itabuna-BA,0,0,,,,,,,RSSSF Brasil,,,
+1976-0107,1976,2º Turno,Grupo B,,1976-06-13,,Humaitá-BA,Vitória,0,3,,,,,,,RSSSF Brasil,,,Fischer (2) e Osni (Vit)
+1976-0108,1976,2º Turno,Grupo B,,1976-06-13,,Itabuna-BA,Botafogo-BA,1,2,,,,,,,RSSSF Brasil,,,Gerson (Ita); Chiquinho e Da Silva (Bot)
+1976-0109,1976,2º Turno - Segunda fase,,,1976-06-04,,Vitória,Redenção,4,0,,,,,,,RSSSF Brasil,,,"Geraldo (2), Silvinho e Jo�ozinho (Vit)"
+1976-0110,1976,2º Turno - Segunda fase,,,1976-06-04,,Atlético-BA,Ypiranga-BA,1,0,,,,,,,RSSSF Brasil,,,Luciano (Atl)
+1976-0111,1976,2º Turno - Segunda fase,,,1976-06-30,,Botafogo-BA,Redenção,1,1,,,,,,,RSSSF Brasil,,,Nunes (Bot); Rubens (Red)
+1976-0112,1976,2º Turno - Segunda fase,,,1976-06-30,,Ypiranga-BA,Itabuna-BA,1,1,,,,,,,RSSSF Brasil,,,Cai�ara (Ypi); Barril (Ita)
+1976-0113,1976,2º Turno - Segunda fase,,,1976-07-04,,Bahia,Humaitá-BA,2,0,,,,,,,RSSSF Brasil,,,Beijoca e Jorge Campos (Bah)
+1976-0114,1976,2º Turno - Segunda fase,,,1976-07-04,,Fluminense-BA,Botafogo-BA,1,1,,,,,,,RSSSF Brasil,,,Da Silva (Bot); Lu�s Eduardo (Flu)
+1976-0115,1976,2º Turno - Segunda fase,,,1976-07-04,,Jequié,Galícia,1,0,,,,,,,RSSSF Brasil,,,Chiquinho (Jeq)
+1976-0116,1976,2º Turno - Segunda fase,,,1976-07-07,,Botafogo-BA,Leônico-BA,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1977-07-07)
+1976-0117,1976,2º Turno - Segunda fase,,,1976-07-11,,Bahia,Galícia,5,0,,,,,,,RSSSF Brasil,,,"Beijoca (2), Douglas (2) e Jorge Campos (Bah); ano da data da página trocado (1977-07-11)"
+1976-0118,1976,2º Turno - Segunda fase,,,1976-07-11,,Vitória,Ypiranga-BA,0,2,,,,,,,RSSSF Brasil,,,Freitas (2)(Ypi); ano da data da página trocado (1977-07-11)
+1976-0119,1976,2º Turno - Segunda fase,,,1976-07-11,,Itabuna-BA,Jequié,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1977-07-11)
+1976-0120,1976,2º Turno - Segunda fase,,,1976-07-11,,Atlético-BA,Redenção,2,0,,,,,,,RSSSF Brasil,,,Luciano e Z� Amaro (Atl); ano da data da página trocado (1977-07-11)
+1976-0121,1976,2º Turno - Segunda fase,,,1976-07-15,,Leônico-BA,Humaitá-BA,2,3,,,,,,,RSSSF Brasil,,,Piolho (2) e Sabar� (Hum); Ventilador e Ademar (Le�); ano da data da página trocado (1977-07-15)
+1976-0122,1976,2º Turno - Segunda fase,,,1976-07-15,,Bahia,Itabuna-BA,6,2,,,,,,,RSSSF Brasil,,,"J�sum (2), Beijoca (2) e Jorge Campos (Bah); Baiaco (Contra) e �lson (Ita); ano da data da página trocado (1977-07-15)"
+1976-0123,1976,2º Turno - Segunda fase,,,1976-07-18,,Bahia,Botafogo-BA,3,0,,,,,,,RSSSF Brasil,,,"Edu, Jorge Campos e Beijoca (Bah); ano da data da página trocado (1977-07-18)"
+1976-0124,1976,2º Turno - Segunda fase,,,1976-07-18,,Jequié,Vitória,1,1,,,,,,,RSSSF Brasil,,,Valtinho (Contra)(Vit); J�lio Porto (Jeq); ano da data da página trocado (1977-07-18)
+1976-0125,1976,2º Turno - Segunda fase,,,1976-07-18,,Fluminense-BA,Atlético-BA,0,2,,,,,,,RSSSF Brasil,,,Z� Amaro e El�sio (Atl); ano da data da página trocado (1977-07-18)
+1976-0126,1976,2º Turno - Segunda fase,,,1976-07-18,,Humaitá-BA,Ypiranga-BA,1,3,,,,,,,RSSSF Brasil,,,"Z� Carlos, Fernando e Freitas (Ypi); Cl�lio (Hum); ano da data da página trocado (1977-07-18)"
+1976-0127,1976,2º Turno - Segunda fase,,,1976-07-18,,Itabuna-BA,Leônico-BA,3,1,,,,,,,RSSSF Brasil,,,Gerson (2) e �lson (Ita); Boquinha (Le�); ano da data da página trocado (1977-07-18)
+1976-0128,1976,2º Turno - Segunda fase,,,1976-07-21,,Leônico-BA,Atlético-BA,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1977-07-21)
+1976-0129,1976,2º Turno - Segunda fase,,,1976-07-21,,Ypiranga-BA,Botafogo-BA,1,0,,,,,,,RSSSF Brasil,,,�dson (Ypi); ano da data da página trocado (1977-07-21)
+1976-0130,1976,2º Turno - Segunda fase,,,1976-07-25,,Ypiranga-BA,Galícia,2,1,,,,,,,RSSSF Brasil,,,Freitas e Iv� (Ypi); Evil�sio (Gal); ano da data da página trocado (1977-07-25)
+1976-0131,1976,2º Turno - Segunda fase,,,1976-07-25,,Bahia,Vitória,0,1,,,,,,,RSSSF Brasil,,,Ferreti (Vit); ano da data da página trocado (1977-07-25)
+1976-0132,1976,2º Turno - Segunda fase,,,1976-07-25,,Fluminense-BA,Humaitá-BA,3,3,,,,,,,RSSSF Brasil,,,"Lulinha, Edinho e Magno (Flu); Serginho, Piolho e Pina (Hum); ano da data da página trocado (1977-07-25)"
+1976-0133,1976,2º Turno - Segunda fase,,,1976-07-25,,Jequié,Atlético-BA,0,1,,,,,,,RSSSF Brasil,,,Deri (Atl); ano da data da página trocado (1977-07-25)
+1976-0134,1976,2º Turno - Segunda fase,,,1976-07-25,,Itabuna-BA,Redenção,1,0,,,,,,,RSSSF Brasil,,,Gerson (Ita); ano da data da página trocado (1977-07-25)
+1976-0135,1976,2º Turno - Segunda fase,,,1976-07-29,,Galícia,Leônico-BA,2,1,,,,,,,RSSSF Brasil,,,Evil�sio e Piau (Gal); Nilo (Le�); ano da data da página trocado (1977-07-29)
+1976-0136,1976,2º Turno - Segunda fase,,,1976-07-29,,Vitória,Fluminense-BA,3,0,,,,,,,RSSSF Brasil,,,Fischer (2) e Ferreti (Vit); ano da data da página trocado (1977-07-29)
+1976-0137,1976,2º Turno - Segunda fase,,,1976-08-01,,Vitória,Leônico-BA,2,0,,,,,,,RSSSF Brasil,,,Fischer (2)(Vit); ano da data da página trocado (1977-08-01)
+1976-0138,1976,2º Turno - Segunda fase,,,1976-08-01,,Galícia,Redenção,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1977-08-01)
+1976-0139,1976,2º Turno - Segunda fase,,,1976-08-01,,Atlético-BA,Bahia,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1977-08-01)
+1976-0140,1976,2º Turno - Segunda fase,,,1976-08-01,,Fluminense-BA,Itabuna-BA,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1977-08-01)
+1976-0141,1976,2º Turno - Segunda fase,,,1976-08-01,,Jequié,Humaitá-BA,1,1,,,,,,,RSSSF Brasil,,,Ademir (Jeq); Piolho (Hum); ano da data da página trocado (1977-08-01)
+1976-0142,1976,2º Turno - Segunda fase,,,1976-08-08,,Humaitá-BA,Redenção,1,1,,,,,,,RSSSF Brasil,,,Rubens (Red); Piolho (Hum); ano da data da página trocado (1977-08-08)
+1976-0143,1976,2º Turno - Segunda fase,,,1976-08-08,,Vitória,Atlético-BA,3,1,,,,,,,RSSSF Brasil,,,Fischer (2) e Gerald�o (Vit); Sivaldo (Atl); ano da data da página trocado (1977-08-08)
+1976-0144,1976,2º Turno - Segunda fase,,,1976-08-08,,Bahia,Ypiranga-BA,3,1,,,,,,,RSSSF Brasil,,,"Beijoca, Jorge Campos e J�sum (Bah); Freitas (Ypi); ano da data da página trocado (1977-08-08)"
+1976-0145,1976,2º Turno - Segunda fase,,,1976-08-12,,Vitória,Ypiranga-BA,3,0,,,,,,,RSSSF Brasil,,,"Osni, L�o Oliveira e Fischer (Vit); ano da data da página trocado (1977-08-12)"
+1976-0146,1976,2º Turno - Segunda fase,,,1976-08-12,,Bahia,Atlético-BA,2,0,,,,,,,RSSSF Brasil,,,Jorge Campos e J�sum (Bah); ano da data da página trocado (1977-08-12)
+1976-0147,1976,2º Turno - Segunda fase,,,1976-08-15,,Ypiranga-BA,Atlético-BA,1,2,,,,,,,RSSSF Brasil,,,Sivaldo e Luciano (Atl); Iv� (Ypi); ano da data da página trocado (1977-08-15)
+1976-0148,1976,2º Turno - Segunda fase,,,1976-08-15,,Bahia,Vitória,1,0,,,,,,,RSSSF Brasil,,,Beijoca (Bah); ano da data da página trocado (1977-08-15)
+1976-0149,1976,2º Turno - Final,,,1976-06-20,,Vitória,Atlético-BA,2,2,,,,,,,RSSSF Brasil,,,Fischer e Osni (Vit); Luciano e El�sio (Atl)
+1976-0150,1976,2º Turno - Final,,,1976-06-20,,Bahia,Fluminense-BA,2,0,,,,,,,RSSSF Brasil,,,Beijoca e Baiaco (Bah)
+1976-0151,1976,2º Turno - Final,,,1976-06-22,,Bahia,Atlético-BA,0,0,,,,,,,RSSSF Brasil,,,
+1976-0152,1976,2º Turno - Final,,,1976-06-22,,Vitória,Fluminense-BA,1,1,,,,,,,RSSSF Brasil,,,Fischer (Vit); Bira (Flu)
+1976-0153,1976,2º Turno - Final,,,1976-06-27,,Fluminense-BA,Atlético-BA,1,0,,,,,,,RSSSF Brasil,,,Paulo Rog�rio (Flu)
+1976-0154,1976,2º Turno - Final,,,1976-06-27,,Vitória,Bahia,1,1,,,,,,,RSSSF Brasil,,,Osni (Vit); Douglas (Bah)
 1976-0155,1976,Final,,,1976-08-18,,Bahia,Vitória,2,1,,,,,,,RSSSF Brasil,,,Beijoca e Fito (Bah); Valdo (Vit); ano da data da página trocado (1977-08-18)
 1976-0156,1976,Final,,,1976-08-22,,Bahia,Vitória,1,0,,,,,,,RSSSF Brasil,,,Beijoca (Bah); ano da data da página trocado (1977-08-22)
 1977-0001,1977,1º Turno,Grupo A,,1977-02-06,,Bahia,Redenção,4,1,,,,,,,RSSSF Brasil,,,
@@ -3205,42 +3205,42 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1980-0189,1980,2º Turno,,,1980-11-16,,Vitória,Bahia,1,0,,,,,,,RSSSF Brasil,,,
 1980-0190,1980,Fase final,,,1980-11-19,,Galícia,Bahia,1,1,,,,,,,RSSSF Brasil,,,
 1980-0191,1980,Fase final,,,1980-11-23,,Vitória,Galícia,1,0,,,,,,,RSSSF Brasil,,,
-1981-0001,1981,Fase única,1. Turno - 1ª Etapa,,1981-04-19,,Vitória,Ypiranga-BA,1,1,,,,,,,RSSSF Brasil,,,
-1981-0002,1981,Fase única,1. Turno - 1ª Etapa,,1981-04-19,,Leônico-BA,Botafogo-BA,5,0,,,,,,,RSSSF Brasil,,,
-1981-0003,1981,Fase única,1. Turno - 1ª Etapa,,1981-04-19,,Itabuna-BA,Bahia,0,1,,,,,,,RSSSF Brasil,,,
-1981-0004,1981,Fase única,1. Turno - 1ª Etapa,,1981-04-19,,Serrano-BA,Redenção,3,0,,,,,,,RSSSF Brasil,,,
-1981-0005,1981,Fase única,1. Turno - 1ª Etapa,,1981-04-19,,Fluminense-BA,Catuense,2,2,,,,,,,RSSSF Brasil,,,
-1981-0006,1981,Fase única,1. Turno - 1ª Etapa,,1981-04-19,,Atlético-BA,Galícia,2,3,,,,,,,RSSSF Brasil,,,
-1981-0007,1981,Fase única,1. Turno - 1ª Etapa,,1981-04-21,,Vitória,Atlético-BA,3,1,,,,,,,RSSSF Brasil,,,
-1981-0008,1981,Fase única,1. Turno - 1ª Etapa,,1981-04-21,,Galícia,Ypiranga-BA,3,0,,,,,,,RSSSF Brasil,,,
-1981-0009,1981,Fase única,1. Turno - 1ª Etapa,,1981-04-21,,Serrano-BA,Bahia,1,2,,,,,,,RSSSF Brasil,,,
-1981-0010,1981,Fase única,1. Turno - 1ª Etapa,,1981-04-21,,Leônico-BA,Itabuna-BA,2,0,,,,,,,RSSSF Brasil,,,
-1981-0011,1981,Fase única,1. Turno - 1ª Etapa,,1981-04-21,,Fluminense-BA,Botafogo-BA,1,0,,,,,,,RSSSF Brasil,,,
-1981-0012,1981,Fase única,1. Turno - 1ª Etapa,,1981-04-21,,Catuense,Redenção,2,0,,,,,,,RSSSF Brasil,,,
-1981-0013,1981,Fase única,1. Turno - 1ª Etapa,,1981-04-25,,Bahia,Vitória,2,1,,,,,,,RSSSF Brasil,,,
-1981-0014,1981,Fase única,1. Turno - 1ª Etapa,,1981-04-25,,Botafogo-BA,Redenção,2,1,,,,,,,RSSSF Brasil,,,
-1981-0015,1981,Fase única,1. Turno - 1ª Etapa,,1981-04-25,,Catuense,Ypiranga-BA,2,1,,,,,,,RSSSF Brasil,,,
-1981-0016,1981,Fase única,1. Turno - 1ª Etapa,,1981-04-25,,Fluminense-BA,Itabuna-BA,1,1,,,,,,,RSSSF Brasil,,,
-1981-0017,1981,Fase única,1. Turno - 1ª Etapa,,1981-04-25,,Leônico-BA,Galícia,0,3,,,,,,,RSSSF Brasil,,,
-1981-0018,1981,Fase única,1. Turno - 1ª Etapa,,1981-04-25,,Atlético-BA,Serrano-BA,2,0,,,,,,,RSSSF Brasil,,,
-1981-0019,1981,Fase única,1. Turno - 1ª Etapa,,1981-04-28,,Bahia,Catuense,0,0,,,,,,,RSSSF Brasil,,,
-1981-0020,1981,Fase única,1. Turno - 1ª Etapa,,1981-04-28,,Botafogo-BA,Ypiranga-BA,1,1,,,,,,,RSSSF Brasil,,,
-1981-0021,1981,Fase única,1. Turno - 1ª Etapa,,1981-04-29,,Itabuna-BA,Atlético-BA,1,1,,,,,,,RSSSF Brasil,,,
-1981-0022,1981,Fase única,1. Turno - 1ª Etapa,,1981-04-30,,Leônico-BA,Serrano-BA,0,0,,,,,,,RSSSF Brasil,,,
-1981-0023,1981,Fase única,1. Turno - 1ª Etapa,,1981-05-01,,Vitória,Redenção,4,0,,,,,,,RSSSF Brasil,,,
-1981-0024,1981,Fase única,1. Turno - 1ª Etapa,,1981-05-01,,Galícia,Fluminense-BA,2,1,,,,,,,RSSSF Brasil,,,
-1981-0025,1981,Fase única,1. Turno - 1ª Etapa,,1981-05-03,,Catuense,Atlético-BA,2,1,,,,,,,RSSSF Brasil,,,
-1981-0026,1981,Fase única,1. Turno - 1ª Etapa,,1981-05-03,,Itabuna-BA,Ypiranga-BA,4,1,,,,,,,RSSSF Brasil,,,
-1981-0027,1981,Fase única,1. Turno - 1ª Etapa,,1981-05-03,,Serrano-BA,Fluminense-BA,0,1,,,,,,,RSSSF Brasil,,,
-1981-0028,1981,Fase única,1. Turno - 1ª Etapa,,1981-05-06,,Vitória,Leônico-BA,1,4,,,,,,,RSSSF Brasil,,,
-1981-0029,1981,Fase única,1. Turno - 1ª Etapa,,1981-05-06,,Ypiranga-BA,Serrano-BA,2,0,,,,,,,RSSSF Brasil,,,
-1981-0030,1981,Fase única,1. Turno - 1ª Etapa,,1981-05-07,,Bahia,Botafogo-BA,2,0,,,,,,,RSSSF Brasil,,,
-1981-0031,1981,Fase única,1. Turno - 1ª Etapa,,1981-05-07,,Galícia,Redenção,2,1,,,,,,,RSSSF Brasil,,,
-1981-0032,1981,Fase única,1. Turno - 1ª Etapa,,1981-05-09,,Atlético-BA,Botafogo-BA,2,0,,,,,,,RSSSF Brasil,,,
-1981-0033,1981,Fase única,1. Turno - 1ª Etapa,,1981-05-10,,Bahia,Galícia,2,1,,,,,,,RSSSF Brasil,,,
-1981-0034,1981,Fase única,1. Turno - 1ª Etapa,,1981-05-10,,Redenção,Itabuna-BA,2,2,,,,,,,RSSSF Brasil,,,
-1981-0035,1981,Fase única,1. Turno - 1ª Etapa,,1981-05-10,,Fluminense-BA,Vitória,0,2,,,,,,,RSSSF Brasil,,,
-1981-0036,1981,Fase única,1. Turno - 1ª Etapa,,1981-05-10,,Catuense,Leônico-BA,2,0,,,,,,,RSSSF Brasil,,,
+1981-0001,1981,Fase única,,,1981-04-19,,Vitória,Ypiranga-BA,1,1,,,,,,,RSSSF Brasil,,,
+1981-0002,1981,Fase única,,,1981-04-19,,Leônico-BA,Botafogo-BA,5,0,,,,,,,RSSSF Brasil,,,
+1981-0003,1981,Fase única,,,1981-04-19,,Itabuna-BA,Bahia,0,1,,,,,,,RSSSF Brasil,,,
+1981-0004,1981,Fase única,,,1981-04-19,,Serrano-BA,Redenção,3,0,,,,,,,RSSSF Brasil,,,
+1981-0005,1981,Fase única,,,1981-04-19,,Fluminense-BA,Catuense,2,2,,,,,,,RSSSF Brasil,,,
+1981-0006,1981,Fase única,,,1981-04-19,,Atlético-BA,Galícia,2,3,,,,,,,RSSSF Brasil,,,
+1981-0007,1981,Fase única,,,1981-04-21,,Vitória,Atlético-BA,3,1,,,,,,,RSSSF Brasil,,,
+1981-0008,1981,Fase única,,,1981-04-21,,Galícia,Ypiranga-BA,3,0,,,,,,,RSSSF Brasil,,,
+1981-0009,1981,Fase única,,,1981-04-21,,Serrano-BA,Bahia,1,2,,,,,,,RSSSF Brasil,,,
+1981-0010,1981,Fase única,,,1981-04-21,,Leônico-BA,Itabuna-BA,2,0,,,,,,,RSSSF Brasil,,,
+1981-0011,1981,Fase única,,,1981-04-21,,Fluminense-BA,Botafogo-BA,1,0,,,,,,,RSSSF Brasil,,,
+1981-0012,1981,Fase única,,,1981-04-21,,Catuense,Redenção,2,0,,,,,,,RSSSF Brasil,,,
+1981-0013,1981,Fase única,,,1981-04-25,,Bahia,Vitória,2,1,,,,,,,RSSSF Brasil,,,
+1981-0014,1981,Fase única,,,1981-04-25,,Botafogo-BA,Redenção,2,1,,,,,,,RSSSF Brasil,,,
+1981-0015,1981,Fase única,,,1981-04-25,,Catuense,Ypiranga-BA,2,1,,,,,,,RSSSF Brasil,,,
+1981-0016,1981,Fase única,,,1981-04-25,,Fluminense-BA,Itabuna-BA,1,1,,,,,,,RSSSF Brasil,,,
+1981-0017,1981,Fase única,,,1981-04-25,,Leônico-BA,Galícia,0,3,,,,,,,RSSSF Brasil,,,
+1981-0018,1981,Fase única,,,1981-04-25,,Atlético-BA,Serrano-BA,2,0,,,,,,,RSSSF Brasil,,,
+1981-0019,1981,Fase única,,,1981-04-28,,Bahia,Catuense,0,0,,,,,,,RSSSF Brasil,,,
+1981-0020,1981,Fase única,,,1981-04-28,,Botafogo-BA,Ypiranga-BA,1,1,,,,,,,RSSSF Brasil,,,
+1981-0021,1981,Fase única,,,1981-04-29,,Itabuna-BA,Atlético-BA,1,1,,,,,,,RSSSF Brasil,,,
+1981-0022,1981,Fase única,,,1981-04-30,,Leônico-BA,Serrano-BA,0,0,,,,,,,RSSSF Brasil,,,
+1981-0023,1981,Fase única,,,1981-05-01,,Vitória,Redenção,4,0,,,,,,,RSSSF Brasil,,,
+1981-0024,1981,Fase única,,,1981-05-01,,Galícia,Fluminense-BA,2,1,,,,,,,RSSSF Brasil,,,
+1981-0025,1981,Fase única,,,1981-05-03,,Catuense,Atlético-BA,2,1,,,,,,,RSSSF Brasil,,,
+1981-0026,1981,Fase única,,,1981-05-03,,Itabuna-BA,Ypiranga-BA,4,1,,,,,,,RSSSF Brasil,,,
+1981-0027,1981,Fase única,,,1981-05-03,,Serrano-BA,Fluminense-BA,0,1,,,,,,,RSSSF Brasil,,,
+1981-0028,1981,Fase única,,,1981-05-06,,Vitória,Leônico-BA,1,4,,,,,,,RSSSF Brasil,,,
+1981-0029,1981,Fase única,,,1981-05-06,,Ypiranga-BA,Serrano-BA,2,0,,,,,,,RSSSF Brasil,,,
+1981-0030,1981,Fase única,,,1981-05-07,,Bahia,Botafogo-BA,2,0,,,,,,,RSSSF Brasil,,,
+1981-0031,1981,Fase única,,,1981-05-07,,Galícia,Redenção,2,1,,,,,,,RSSSF Brasil,,,
+1981-0032,1981,Fase única,,,1981-05-09,,Atlético-BA,Botafogo-BA,2,0,,,,,,,RSSSF Brasil,,,
+1981-0033,1981,Fase única,,,1981-05-10,,Bahia,Galícia,2,1,,,,,,,RSSSF Brasil,,,
+1981-0034,1981,Fase única,,,1981-05-10,,Redenção,Itabuna-BA,2,2,,,,,,,RSSSF Brasil,,,
+1981-0035,1981,Fase única,,,1981-05-10,,Fluminense-BA,Vitória,0,2,,,,,,,RSSSF Brasil,,,
+1981-0036,1981,Fase única,,,1981-05-10,,Catuense,Leônico-BA,2,0,,,,,,,RSSSF Brasil,,,
 1981-0037,1981,1º Turno - Semifinal,,,1981-05-17,,Bahia,Fluminense-BA,1,0,,,,,,,RSSSF Brasil,,,
 1981-0038,1981,1º Turno - Semifinal,,,1981-05-17,,Vitória,Galícia,2,0,,,,,,,RSSSF Brasil,,,
 1981-0039,1981,1º Turno - Semifinal,,,1981-05-20,,Leônico-BA,Fluminense-BA,0,0,,,,,,,RSSSF Brasil,,,
@@ -6756,16 +6756,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0028,2015,Primeira fase,,5,2015-03-01,16:00,Vitória da Conquista,Serrano-BA,2,1,,,,,,,RSSSF Brasil,ogol:4248471,,
 2015-0029,2015,Primeira fase,,5,2015-03-01,16:00,Feirense,Bahia de Feira,0,0,,,,,,,RSSSF Brasil,ogol:4248472,,
 2015-0030,2015,Primeira fase,,5,2015-03-01,16:00,Jacobina,Colo Colo-BA,0,1,,,,,,,RSSSF Brasil,ogol:4248475,,
-2015-0031,2015,Primeira fase,,6,2015-03-08,16:00,Colo Colo-BA,Vitória da Conquista,0,1,,,,,,,RSSSF Brasil,ogol:4248480,,
-2015-0032,2015,Primeira fase,,6,2015-03-08,16:00,Bahia de Feira,Jacuipense,0,0,,,,,,,RSSSF Brasil,ogol:4248481,,
-2015-0033,2015,Primeira fase,,6,2015-03-08,16:00,Bahia,Feirense,7,1,,,,,,,RSSSF Brasil,ogol:4248476,,
-2015-0034,2015,Primeira fase,,6,2015-03-08,16:00,Juazeirense,Vitória,0,0,,,,,,,RSSSF Brasil,ogol:4248477,,
-2015-0035,2015,Primeira fase,,6,2015-03-08,16:00,Galícia,Catuense,1,0,,,,,,,RSSSF Brasil,ogol:4248478,,
-2015-0036,2015,Primeira fase,,,2015-03-15,,Jacobina,Serrano-BA,1,1,,,,,,,RSSSF Brasil,ogol:4423539,,
-2015-0037,2015,Primeira fase,,,2015-03-15,,Feirense,Catuense,2,2,,,,,,,RSSSF Brasil,ogol:4423538,,
-2015-0038,2015,Primeira fase,,,2015-03-21,,Catuense,Feirense,0,1,,,,,,,RSSSF Brasil,ogol:4423540,,
-2015-0039,2015,Primeira fase,,,2015-03-22,,Serrano-BA,Jacobina,1,3,,,,,,,RSSSF Brasil,ogol:4423541,,
-2015-0040,2015,Primeira fase,,6,2015-03-22,16:00,Serrano-BA,Jacobina,1,0,,,,,,,RSSSF Brasil,ogol:4248479,,
+2015-0031,2015,Primeira fase,,6,2015-03-08,16:00,Serrano-BA,Jacobina,1,0,,,,,,,RSSSF Brasil,ogol:4248479,,
+2015-0032,2015,Primeira fase,,6,2015-03-08,16:00,Colo Colo-BA,Vitória da Conquista,0,1,,,,,,,RSSSF Brasil,ogol:4248480,,
+2015-0033,2015,Primeira fase,,6,2015-03-08,16:00,Bahia de Feira,Jacuipense,0,0,,,,,,,RSSSF Brasil,ogol:4248481,,
+2015-0034,2015,Primeira fase,,6,2015-03-08,16:00,Bahia,Feirense,7,1,,,,,,,RSSSF Brasil,ogol:4248476,,
+2015-0035,2015,Primeira fase,,6,2015-03-08,16:00,Juazeirense,Vitória,0,0,,,,,,,RSSSF Brasil,ogol:4248477,,
+2015-0036,2015,Primeira fase,,6,2015-03-08,16:00,Galícia,Catuense,1,0,,,,,,,RSSSF Brasil,ogol:4248478,,
+2015-0037,2015,Primeira fase,,,2015-03-15,,Jacobina,Serrano-BA,1,1,,,,,,,RSSSF Brasil,ogol:4423539,,
+2015-0038,2015,Primeira fase,,,2015-03-15,,Feirense,Catuense,2,2,,,,,,,RSSSF Brasil,ogol:4423538,,
+2015-0039,2015,Primeira fase,,,2015-03-21,,Catuense,Feirense,0,1,,,,,,,RSSSF Brasil,ogol:4423540,,
+2015-0040,2015,Primeira fase,,,2015-03-22,,Serrano-BA,Jacobina,1,3,,,,,,,RSSSF Brasil,ogol:4423541,,
 2015-0041,2015,Quartas de final,,,2015-03-11,22:00,Bahia de Feira,Vitória da Conquista,0,0,,,,,,,RSSSF Brasil,ogol:4393023,,
 2015-0042,2015,Quartas de final,,,2015-03-15,16:00,Galícia,Bahia,0,5,,,,,,,RSSSF Brasil,ogol:4393026,,
 2015-0043,2015,Quartas de final,,,2015-03-15,16:00,Colo Colo-BA,Vitória,1,2,,,,,,,RSSSF Brasil,ogol:4393024,,

@@ -211,6 +211,19 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
                                      "pontos", "ajuste_pontos", "situacao", "fonte", "observacao"], linhas_cf)
     _csv("tabelas_publicadas.csv", ["temporada", "fase", "grupo", "posicao", "nome_fonte", "clube", "jogos", "vitorias", "empates", "derrotas",
                                     "gols_pro", "gols_contra", "pontos", "fonte"], linhas_tp)
+    # artilheiros conferidos com a página do ano e o Futebol Nacional (achado BRAMG1-005 da revisão de 03/12): a página e o
+    # FN dão outro número que a lista (mgtops.htm) -> vale o da página; só o FN diverge -> fica a lista, com a nota
+    GOLS_DA_PAGINA = {"1942": 13, "1956": 17, "1974": 24}
+    NOTA_ARTILHEIRO = {"1942": "a página do ano e o Futebol Nacional dão 13 (a lista dá 12)",
+                       "1956": "a página do ano, o Futebol Nacional e os gols com autor dão 17 (a lista dá 15)",
+                       "1974": "a página do ano e o Futebol Nacional dão 24 (a lista dá 23)",
+                       "1922": "o Futebol Nacional dá Gerson com 16", "1926": "o Futebol Nacional dá Mário de Castro com 23",
+                       "1993": "a página do ano também dá 10; o Futebol Nacional dá Hamílton com 12"}
+    for r in linhas_art:
+        if r[0] in GOLS_DA_PAGINA:
+            r[3] = GOLS_DA_PAGINA[r[0]]
+        if r[0] in NOTA_ARTILHEIRO and NOTA_ARTILHEIRO[r[0]] not in r[4]:
+            r[4] += "; " + NOTA_ARTILHEIRO[r[0]]
     _csv("artilheiros.csv", ["temporada", "jogador", "clube", "gols", "fonte"], linhas_art)
     _csv("classificacao_rodada.csv", ["temporada", "fase", "rodada", "clube", "posicao", "pontos", "jogos", "vitorias", "empates", "derrotas",
                                       "gols_pro", "gols_contra", "zona"], linhas_rod)

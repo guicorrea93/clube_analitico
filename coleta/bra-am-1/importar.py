@@ -28,6 +28,7 @@ sys.path.insert(0, str(AQUI))
 import clubes_am1  # noqa: E402
 import gols as gols_rsssf  # noqa: E402
 import rsssf_am1  # noqa: E402
+import datas_corrigidas  # noqa: E402
 import wiki  # noqa: E402
 from edicoes import ANOS, NOME_OFICIAL, NOME_PADRAO, PACOTE, PASTA_DADOS, RELATORIO, SLUG  # noqa: E402
 from rsssf_am1 import rsssf  # noqa: E402
@@ -116,8 +117,12 @@ def ler_ogol(ano: int) -> list[dict]:
     for o in js:
         if (o.get("data") or "").startswith("0000"):   # o ogol escreve "0000-00-00" para a data desconhecida
             o["data"] = None
-        elif o.get("data") and abs(int(o["data"][:4]) - int(str(ano)[:4])) > 1:   # erro de digitação do ogol ("3003-03-16")
-            o["data"] = f"{str(ano)[:4]}{o['data'][4:]}"
+        elif o.get("data"):
+            a, mes, t = int(o["data"][:4]), int(o["data"][5:7] or 0), int(str(ano)[:4])
+            # erro de digitação ("3003-03-16") ou o ano vizinho fora dos meses em que a temporada entra nele (o ano
+            # seguinte de julho em diante, o anterior até junho: Carioca 2020 com jogos de jan-fev "2019"; BRARJ1-005)
+            if abs(a - t) > 1 or (a == t + 1 and mes >= 7) or (a == t - 1 and 1 <= mes <= 6):
+                o["data"] = f"{t}{o['data'][4:]}"
         for lado in ("mandante", "visitante"):
             if (ano, o.get(f"{lado}_id")) in CORRIGE_OGOL:
                 novo = CORRIGE_OGOL[(ano, o[f"{lado}_id"])][0]
@@ -177,7 +182,9 @@ OGOL_IGNORAR: dict[str, str] = {}
 # jogos da RSSSF que ficam de fora: (ano, nome do clube) -> motivo
 RSSSF_FORA: dict[tuple[str, str], str] = {}
 # jogos da RSSSF anulados: (ano, mandante, visitante, gols, gols) como na página -> motivo
-JOGOS_ANULADOS: dict[tuple, str] = {}
+JOGOS_ANULADOS: dict[tuple, str] = {
+    ("2001", "América", "Sul América", None, None): "abandonado aos 50' por falta de luz (1-0) e refeito em 09/05 (BRAM1-002)",
+}
 
 
 def mapear_nomes(ano: int, rs: list, og: list[dict], log: list[str]) -> dict:
@@ -1064,6 +1071,11 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         if bate >= 0.9 * len(camp) and (not campeao or topo[0] == campeao) and (not vice or topo[1:] == [vice] or co):
             ordem = list(linhas) + [c for c in ordem if c not in linhas]
             fonte = "RSSSF (classificação geral publicada)"
+    # clube com os jogos anulados pela federação depois do campeonato: vai para o fim da classificação (NO_FIM)
+    fim = [c for c in ordem if nome(c) in NO_FIM.get(str(ano), {})]
+    if fim:
+        ordem = [c for c in ordem if c not in fim] + fim
+        log.append(f"{ano}: no fim da classificação: {', '.join(nome(c) for c in fim)} (NO_FIM)")
     saida = []
     for i, c in enumerate(ordem, 1):
         x = camp[c]
@@ -1167,6 +1179,9 @@ VICE_PELA_TABELA: dict[str, str] = {
 VICES_MANUAIS: dict[str, tuple[str, str]] = {
     "1996": ("Cliper", "tabela da fase final da RSSSF (\"2.Clíper ... Runner-up\"), Futebol Nacional e Wikipédia en (BRAM1-001)"),
 }
+# clube que vai para o fim da classificação (jogos anulados pela federação depois do campeonato): temporada -> {nome:
+# motivo}
+NO_FIM: dict[str, dict[str, str]] = {}
 # edição sem vice (vazio em edicoes.csv): temporada -> motivo
 SEM_VICE: dict[str, str] = {}
 # edição sem campeão (com os jogos; campeão e vice vazios em edicoes.csv): temporada -> motivo
@@ -1187,7 +1202,11 @@ OBS_EDICAO: dict[str, list[str]] = {
              " a tabela de títulos por clube do mesmo artigo dá o Nacional"],
     "1947": ["vice pela tabela ano a ano da Wikipédia (Tijuca);"
              " a tabela de títulos por clube do mesmo artigo dá o Fast Clube"],
-    "1960": ["vice pela tabela ano a ano da Wikipédia (Auto Esporte); a tabela de títulos por clube não traz vice"],
+    "1960": ["vice pela tabela ano a ano da Wikipédia (Auto Esporte); a tabela de títulos por clube não traz vice; vice em "
+             "dúvida: o Futebol Nacional e a Wikipédia em inglês dão o América (achado BRAM1-003 da revisão de 03/12)"],
+    "1919": ["vice em dúvida: o Futebol Nacional dá o Amazonas SC (achado BRAM1-003 da revisão de 03/12)"],
+    "2001": ["o jogo América x Sul América de 03/05, abandonado aos 50' por falta de luz (1-0), foi refeito em 09/05 "
+             "(1-2); fica só o jogo refeito (RSSSF; achado BRAM1-002 da revisão de 03/12)"],
 }
 
 
@@ -1262,7 +1281,7 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
             fora_total += fora
             log.append(f"{ano}: {len(fora)} jogos do {n} ficam de fora: {motivo}")
     for (a, m, v, gm, gv), motivo in JOGOS_ANULADOS.items():
-        if a == ano:
+        if a == str(ano):
             fora = [j for j in rs if (j.mandante, j.visitante, j.gm, j.gv) == (m, v, gm, gv)]
             rs = [j for j in rs if j not in fora]
             fora_total += fora
@@ -1344,11 +1363,21 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
     ids = {x for p in partidas for x in (p.mandante, p.visitante)}
     ajustes = {}   # sem punições lidas da Wikipédia
     # campeão: vencedor da final; conferido com a RSSSF e a Wikipédia (final empatada sem pênaltis: vale a lista oficial)
+    # datas por jogo com a fonte (data/coleta/<slug>/datas_corrigidas.csv): os confrontos com dois jogos no mesmo dia, pelo
+    # Futebol Nacional (BRARJ1-007)
+    datas_corrigidas.aplicar(PASTA_DADOS, ano, partidas, nome, log)
     # o mesmo jogo duas vezes depois de juntar RSSSF e ogol (a final de 1993 do Carioca; revisão de 03/12): fica o 1º
     antes = len(partidas)
     partidas[:] = rsssf.sem_repetidos(partidas, int(str(ano)[:4]))
     if len(partidas) < antes:
         log.append(f"{ano}: {antes - len(partidas)} jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)")
+    # um grupo só numa fase não é grupo (os "Grupo C" das edições de turno único do Carioca; BRARJ1-019)
+    grupos_da_fase: dict[str, set] = defaultdict(set)
+    for p in partidas:
+        grupos_da_fase[p.fase].add(p.grupo or "")
+    for p in partidas:
+        if p.grupo and grupos_da_fase[p.fase] == {p.grupo}:
+            p.grupo = ""
     campeao = vencedor_final(partidas)
     oficial = campeao_oficial(ano, partidas, rs_campeoes, wk_campeoes)
     tem_final = any(p.fase in ("Final", "Fase final") for p in partidas)

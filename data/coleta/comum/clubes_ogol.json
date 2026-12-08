@@ -58,7 +58,7 @@
   ]
  },
  "102452": {
-  "clube": "Armour (Particulares)",
+  "clube": "Armour",
   "uf": "RS",
   "cidade": "Santana do Livramento",
   "competicoes": [
@@ -1047,7 +1047,7 @@
   ]
  },
  "18915": {
-  "clube": "Ferroviário Recife",
+  "clube": "Ferroviário do Recife",
   "uf": "PE",
   "cidade": "Recife",
   "competicoes": [
@@ -5125,7 +5125,7 @@
   ]
  },
  "3412": {
-  "clube": "1° de Maio",
+  "clube": "1º de Maio de Petrolina",
   "uf": "PE",
   "cidade": "Petrolina",
   "competicoes": [
@@ -7025,7 +7025,8 @@
   "uf": "RJ",
   "cidade": "Teresópolis",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-rj-1"
   ]
  },
  "68510": {
@@ -7110,7 +7111,8 @@
   "uf": "RJ",
   "cidade": "Cabo Frio",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-rj-1"
   ]
  },
  "71957": {
@@ -8016,7 +8018,7 @@
  "98437": {
   "clube": "Carioca FC",
   "uf": "RJ",
-  "cidade": "Rio de janeiro",
+  "cidade": "Rio de Janeiro",
   "competicoes": [
    "bra-rj-1"
   ]
@@ -9090,14 +9092,6 @@
    "bra-sp-2"
   ]
  },
- "rs-barra": {
-  "clube": "Barra-RJ",
-  "uf": "RJ",
-  "cidade": null,
-  "competicoes": [
-   "bra-rj-1"
-  ]
- },
  "rs-barra-bonita": {
   "clube": "Barra Bonita",
   "uf": "SP",
@@ -9509,7 +9503,7 @@
  "rs-go1-abg": {
   "clube": "ABG",
   "uf": "GO",
-  "cidade": null,
+  "cidade": "Goiânia",
   "competicoes": [
    "bra-go-1"
   ]
@@ -9539,9 +9533,9 @@
   ]
  },
  "rs-go1-botafogo-ba": {
-  "clube": "Botafogo/BA",
+  "clube": "Botafogo de Buriti Alegre",
   "uf": "GO",
-  "cidade": null,
+  "cidade": "Buriti Alegre",
   "competicoes": [
    "bra-go-1"
   ]
@@ -9549,7 +9543,7 @@
  "rs-go1-botafogo-de-goiania": {
   "clube": "Botafogo de Goiânia",
   "uf": "GO",
-  "cidade": null,
+  "cidade": "Goiânia",
   "competicoes": [
    "bra-go-1"
   ]
@@ -9613,7 +9607,7 @@
  "rs-go1-independente": {
   "clube": "Independente-GO",
   "uf": "GO",
-  "cidade": null,
+  "cidade": "Goiás",
   "competicoes": [
    "bra-go-1"
   ]
@@ -9709,23 +9703,15 @@
  "rs-go1-sao-luis": {
   "clube": "São Luís",
   "uf": "GO",
-  "cidade": null,
+  "cidade": "São Luís de Montes Belos",
   "competicoes": [
    "bra-go-1"
   ]
  },
  "rs-go1-sao-luis-g": {
-  "clube": "São Luís/G",
+  "clube": "São Luís de Goiânia",
   "uf": "GO",
-  "cidade": null,
-  "competicoes": [
-   "bra-go-1"
-  ]
- },
- "rs-go1-sao-luis-slmb": {
-  "clube": "São Luís/SLMB",
-  "uf": "GO",
-  "cidade": null,
+  "cidade": "Goiânia",
   "competicoes": [
    "bra-go-1"
   ]
@@ -10342,7 +10328,15 @@
  "rs-pa1-internacional": {
   "clube": "Internacional-PA",
   "uf": "PA",
-  "cidade": null,
+  "cidade": "Belém",
+  "competicoes": [
+   "bra-pa-1"
+  ]
+ },
+ "rs-pa1-internacional-alenquer": {
+  "clube": "Internacional (Alenquer)",
+  "uf": "PA",
+  "cidade": "Alenquer",
   "competicoes": [
    "bra-pa-1"
   ]
@@ -10740,9 +10734,9 @@
   ]
  },
  "rs-petropolitano-f-c": {
-  "clube": "Petropolitano F.C",
+  "clube": "Petropolitano",
   "uf": "RJ",
-  "cidade": null,
+  "cidade": "Petrópolis",
   "competicoes": [
    "bra-rj-1"
   ]
@@ -10918,7 +10912,15 @@
  "rs-pr1-bela-vista": {
   "clube": "Bela Vista-PR",
   "uf": "PR",
-  "cidade": null,
+  "cidade": "Curitiba",
+  "competicoes": [
+   "bra-pr-1"
+  ]
+ },
+ "rs-pr1-bela-vista-bela-vista-do-paraiso": {
+  "clube": "Bela Vista (Bela Vista do Paraíso)",
+  "uf": "PR",
+  "cidade": "Bela Vista do Paraíso",
   "competicoes": [
    "bra-pr-1"
   ]
@@ -10949,14 +10951,6 @@
  },
  "rs-pr1-cafe": {
   "clube": "CAFE",
-  "uf": "PR",
-  "cidade": null,
-  "competicoes": [
-   "bra-pr-1"
-  ]
- },
- "rs-pr1-cama": {
-  "clube": "CAMA",
   "uf": "PR",
   "cidade": null,
   "competicoes": [
@@ -10998,7 +10992,7 @@
  "rs-pr1-campo-mourao": {
   "clube": "Campo Mourão",
   "uf": "PR",
-  "cidade": null,
+  "cidade": "Campo Mourão",
   "competicoes": [
    "bra-pr-1"
   ]
@@ -11238,7 +11232,7 @@
  "rs-pr1-monte-alegre": {
   "clube": "Monte Alegre",
   "uf": "PR",
-  "cidade": null,
+  "cidade": "Telêmaco Borba",
   "competicoes": [
    "bra-pr-1"
   ]
@@ -11459,14 +11453,6 @@
    "bra-pr-1"
   ]
  },
- "rs-pr1-sport-campo-mourao": {
-  "clube": "SPORT CAMPO MOURÃO",
-  "uf": "PR",
-  "cidade": null,
-  "competicoes": [
-   "bra-pr-1"
-  ]
- },
  "rs-pr1-tavorense": {
   "clube": "Tavorense",
   "uf": "PR",
@@ -11587,18 +11573,10 @@
    "bra-rs-1"
   ]
  },
- "rs-rs1-14-de-julho-l": {
-  "clube": "14 de Julho/L",
-  "uf": "RS",
-  "cidade": null,
-  "competicoes": [
-   "bra-rs-1"
-  ]
- },
  "rs-rs1-15-de-novembro-d-pedrito": {
-  "clube": "15 de Novembro - D. Pedrito",
+  "clube": "15 de Novembro (Dom Pedrito)",
   "uf": "RS",
-  "cidade": null,
+  "cidade": "Dom Pedrito",
   "competicoes": [
    "bra-rs-1"
   ]
@@ -11678,7 +11656,7 @@
  "rs-rs1-botafogo": {
   "clube": "Botafogo-RS",
   "uf": "RS",
-  "cidade": null,
+  "cidade": "São Gabriel",
   "competicoes": [
    "bra-rs-1"
   ]
@@ -11699,14 +11677,6 @@
    "bra-rs-1"
   ]
  },
- "rs-rs1-brasfl-far": {
-  "clube": "BRASfL/FAR",
-  "uf": "RS",
-  "cidade": null,
-  "competicoes": [
-   "bra-rs-1"
-  ]
- },
  "rs-rs1-brasil-das-minas-s-jeronimo": {
   "clube": "Brasil das Minas S. Jerônimo",
   "uf": "RS",
@@ -11716,9 +11686,9 @@
   ]
  },
  "rs-rs1-brasil-julio-de-castilhos": {
-  "clube": "Brasil - Júlio de Castilhos",
+  "clube": "Brasil (Júlio de Castilhos)",
   "uf": "RS",
-  "cidade": null,
+  "cidade": "Júlio de Castilhos",
   "competicoes": [
    "bra-rs-1"
   ]
@@ -11740,9 +11710,9 @@
   ]
  },
  "rs-rs1-cruzeiro-do-sul-jaguarao": {
-  "clube": "Cruzeiro do Sul - Jaguarão",
+  "clube": "Cruzeiro do Sul (Jaguarão)",
   "uf": "RS",
-  "cidade": null,
+  "cidade": "Jaguarão",
   "competicoes": [
    "bra-rs-1"
   ]
@@ -11844,25 +11814,25 @@
   ]
  },
  "rs-rs1-gen-osorio-rio-grande": {
-  "clube": "Gen. Osório - Rio Grande",
+  "clube": "General Osório (Rio Grande)",
   "uf": "RS",
-  "cidade": null,
+  "cidade": "Rio Grande",
   "competicoes": [
    "bra-rs-1"
   ]
  },
  "rs-rs1-general-osorio": {
-  "clube": "General Osório",
+  "clube": "General Osório (Jaguarão)",
   "uf": "RS",
-  "cidade": null,
+  "cidade": "Jaguarão",
   "competicoes": [
    "bra-rs-1"
   ]
  },
  "rs-rs1-gremio-e-7o-ri-sm": {
-  "clube": "Grêmio E. 7º RI - SM",
+  "clube": "Grêmio 7º RI (Santa Maria)",
   "uf": "RS",
-  "cidade": null,
+  "cidade": "Santa Maria",
   "competicoes": [
    "bra-rs-1"
   ]
@@ -11940,7 +11910,7 @@
   ]
  },
  "rs-rs1-italo-brasileiro": {
-  "clube": "Italo-Brasileiro -",
+  "clube": "Italo-Brasileiro",
   "uf": "RS",
   "cidade": null,
   "competicoes": [
@@ -11948,9 +11918,9 @@
   ]
  },
  "rs-rs1-juventude-gup": {
-  "clube": "Juventude-gup",
+  "clube": "Juventude (Guaporé)",
   "uf": "RS",
-  "cidade": null,
+  "cidade": "Guaporé",
   "competicoes": [
    "bra-rs-1"
   ]
@@ -11958,7 +11928,7 @@
  "rs-rs1-lajeado": {
   "clube": "Lajeado",
   "uf": "RS",
-  "cidade": null,
+  "cidade": "Lajeado",
   "competicoes": [
    "bra-rs-1"
   ]
@@ -12036,17 +12006,9 @@
   ]
  },
  "rs-rs1-rio-branco-stv": {
-  "clube": "Rio Branco - STV",
+  "clube": "Rio Branco (Santa Vitória do Palmar)",
   "uf": "RS",
-  "cidade": null,
-  "competicoes": [
-   "bra-rs-1"
-  ]
- },
- "rs-rs1-rio-grandense": {
-  "clube": "Rio-Grandense",
-  "uf": "RS",
-  "cidade": null,
+  "cidade": "Santa Vitória do Palmar",
   "competicoes": [
    "bra-rs-1"
   ]
@@ -12116,9 +12078,9 @@
   ]
  },
  "rs-rs1-tabajara-erechim": {
-  "clube": "Tabajara - Erechim",
+  "clube": "Tabajara (Erechim)",
   "uf": "RS",
-  "cidade": null,
+  "cidade": "Erechim",
   "competicoes": [
    "bra-rs-1"
   ]

@@ -146,7 +146,7 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 2011,1,Primeira fase,grupos,2,pontos_corridos,
 2011,2,Quartas de final,mata_mata,,ida_volta,
 2011,3,Semifinal,mata_mata,,ida_volta,
-2011,4,Final,mata_mata,,melhor_de_3,
+2011,4,Final,mata_mata,,ida_volta,
 2012,1,Primeira fase,liga,,pontos_corridos,
 2012,2,Semifinal,mata_mata,,ida_volta,
 2012,3,Final,mata_mata,,ida_volta,

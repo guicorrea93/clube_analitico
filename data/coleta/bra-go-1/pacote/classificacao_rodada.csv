@@ -363,130 +363,130 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1989,Primeira fase,26,Quirinópolis,12,19,26,6,7,13,11,24,meio
 1989,Primeira fase,26,Anápolis,13,18,26,5,8,13,20,31,rebaixamento
 1989,Primeira fase,26,Ceres,14,16,26,5,6,15,19,33,rebaixamento
-1990,Segunda fase,1,Goiás,1,2,1,1,0,0,6,1,meio
-1990,Segunda fase,1,Mineiros,2,2,1,1,0,0,1,0,meio
-1990,Segunda fase,1,Anapolina,3,1,1,0,1,0,0,0,meio
-1990,Segunda fase,1,Goiânia,4,1,1,0,1,0,0,0,meio
-1990,Segunda fase,1,Novo Horizonte,5,1,1,0,1,0,0,0,meio
-1990,Segunda fase,1,Santa Helena,6,1,1,0,1,0,0,0,meio
-1990,Segunda fase,1,Goiatuba EC,7,0,1,0,0,1,0,1,meio
-1990,Segunda fase,1,América-GO,8,0,1,0,0,1,1,6,meio
-1990,Segunda fase,2,Goiás,1,3,2,1,1,0,6,1,meio
-1990,Segunda fase,2,Novo Horizonte,2,3,2,1,1,0,3,1,meio
-1990,Segunda fase,2,Mineiros,3,3,2,1,1,0,2,1,meio
-1990,Segunda fase,2,Anapolina,4,2,2,0,2,0,1,1,meio
-1990,Segunda fase,2,Goiânia,5,2,2,0,2,0,1,1,meio
-1990,Segunda fase,2,Goiatuba EC,6,1,2,0,1,1,0,1,meio
-1990,Segunda fase,2,Santa Helena,7,1,2,0,1,1,1,3,meio
-1990,Segunda fase,2,América-GO,8,1,2,0,1,1,2,7,meio
-1990,Segunda fase,3,Goiás,1,5,3,2,1,0,10,2,meio
-1990,Segunda fase,3,Mineiros,2,5,3,2,1,0,3,1,meio
-1990,Segunda fase,3,Novo Horizonte,3,3,3,1,1,1,3,2,meio
-1990,Segunda fase,3,América-GO,4,3,3,1,1,1,3,7,meio
-1990,Segunda fase,3,Anapolina,5,3,3,0,3,0,1,1,meio
-1990,Segunda fase,3,Goiatuba EC,6,2,3,0,2,1,0,1,meio
-1990,Segunda fase,3,Goiânia,7,2,3,0,2,1,2,5,meio
-1990,Segunda fase,3,Santa Helena,8,1,3,0,1,2,1,4,meio
-1990,Segunda fase,4,Goiás,1,7,4,3,1,0,13,2,meio
-1990,Segunda fase,4,Mineiros,2,6,4,2,2,0,3,1,meio
-1990,Segunda fase,4,Novo Horizonte,3,4,4,1,2,1,4,3,meio
-1990,Segunda fase,4,América-GO,4,4,4,1,2,1,3,7,meio
-1990,Segunda fase,4,Anapolina,5,4,4,0,4,0,1,1,meio
-1990,Segunda fase,4,Goiatuba EC,6,3,4,0,3,1,1,2,meio
-1990,Segunda fase,4,Goiânia,7,3,4,0,3,1,2,5,meio
-1990,Segunda fase,4,Santa Helena,8,1,4,0,1,3,1,7,meio
-1990,Segunda fase,5,Goiás,1,9,5,4,1,0,16,3,meio
-1990,Segunda fase,5,Mineiros,2,7,5,2,3,0,5,3,meio
-1990,Segunda fase,5,Goiatuba EC,3,5,5,1,3,1,3,3,meio
-1990,Segunda fase,5,Goiânia,4,5,5,1,3,1,3,5,meio
-1990,Segunda fase,5,Novo Horizonte,5,4,5,1,2,2,4,4,meio
-1990,Segunda fase,5,América-GO,6,4,5,1,2,2,4,10,meio
-1990,Segunda fase,5,Anapolina,7,4,5,0,4,1,2,3,meio
-1990,Segunda fase,5,Santa Helena,8,2,5,0,2,3,3,9,meio
-1990,Segunda fase,6,Goiás,1,11,6,5,1,0,17,3,meio
-1990,Segunda fase,6,Mineiros,2,8,6,2,4,0,6,4,meio
-1990,Segunda fase,6,Goiatuba EC,3,6,6,1,4,1,3,3,meio
-1990,Segunda fase,6,Goiânia,4,6,6,1,4,1,4,6,meio
-1990,Segunda fase,6,Novo Horizonte,5,5,6,1,3,2,4,4,meio
-1990,Segunda fase,6,América-GO,6,5,6,1,3,2,5,11,meio
-1990,Segunda fase,6,Anapolina,7,5,6,0,5,1,3,4,meio
-1990,Segunda fase,6,Santa Helena,8,2,6,0,2,4,3,10,meio
-1990,Segunda fase,7,Goiás,1,11,7,5,1,1,17,4,meio
-1990,Segunda fase,7,Mineiros,2,10,7,3,4,0,9,4,meio
-1990,Segunda fase,7,Goiatuba EC,3,8,7,2,4,1,4,3,meio
-1990,Segunda fase,7,Goiânia,4,8,7,2,4,1,8,9,meio
-1990,Segunda fase,7,Novo Horizonte,5,7,7,2,3,2,5,4,meio
-1990,Segunda fase,7,América-GO,6,5,7,1,3,3,5,14,meio
-1990,Segunda fase,7,Anapolina,7,5,7,0,5,2,6,8,meio
-1990,Segunda fase,7,Santa Helena,8,2,7,0,2,5,3,11,meio
-1990,Segunda fase,8,Goiás,1,13,8,6,1,1,21,5,meio
-1990,Segunda fase,8,Mineiros,2,10,8,3,4,1,9,6,meio
-1990,Segunda fase,8,Goiatuba EC,3,10,8,3,4,1,6,3,meio
-1990,Segunda fase,8,Novo Horizonte,4,9,8,3,3,2,6,4,meio
-1990,Segunda fase,8,Goiânia,5,8,8,2,4,2,9,13,meio
-1990,Segunda fase,8,Anapolina,6,7,8,1,5,2,9,10,meio
-1990,Segunda fase,8,América-GO,7,5,8,1,3,4,5,15,meio
-1990,Segunda fase,8,Santa Helena,8,2,8,0,2,6,5,14,meio
-1990,Fase final,1,Atlético-GO,1,1,1,0,1,0,1,1,titulo
-1990,Fase final,1,Itumbiara,2,1,1,0,1,0,1,1,meio
-1990,Fase final,1,Jataiense,3,1,1,0,1,0,1,1,meio
-1990,Fase final,1,Quirinópolis,4,1,1,0,1,0,1,1,meio
-1990,Fase final,1,Rio Verde-GO,5,1,1,0,1,0,1,1,meio
-1990,Fase final,1,Vila Nova-GO,6,1,1,0,1,0,1,1,meio
-1990,Fase final,2,Vila Nova-GO,1,3,2,1,1,0,6,3,titulo
-1990,Fase final,2,Jataiense,2,3,2,1,1,0,3,1,meio
-1990,Fase final,2,Atlético-GO,3,3,2,1,1,0,3,2,meio
-1990,Fase final,2,Itumbiara,4,1,2,0,1,1,2,3,meio
-1990,Fase final,2,Quirinópolis,5,1,2,0,1,1,1,3,meio
-1990,Fase final,2,Rio Verde-GO,6,1,2,0,1,1,3,6,meio
-1990,Fase final,3,Vila Nova-GO,1,4,3,1,2,0,8,5,titulo
-1990,Fase final,3,Jataiense,2,4,3,1,2,0,3,1,meio
-1990,Fase final,3,Atlético-GO,3,4,3,1,2,0,5,4,meio
-1990,Fase final,3,Itumbiara,4,3,3,1,1,1,7,4,meio
-1990,Fase final,3,Rio Verde-GO,5,2,3,0,2,1,3,6,meio
-1990,Fase final,3,Quirinópolis,6,1,3,0,1,2,2,8,meio
-1990,Fase final,4,Atlético-GO,1,6,4,2,2,0,6,4,titulo
-1990,Fase final,4,Itumbiara,2,5,4,2,1,1,11,5,meio
-1990,Fase final,4,Jataiense,3,4,4,1,2,1,3,2,meio
-1990,Fase final,4,Vila Nova-GO,4,4,4,1,2,1,9,9,meio
-1990,Fase final,4,Quirinópolis,5,3,4,1,1,2,3,8,meio
-1990,Fase final,4,Rio Verde-GO,6,2,4,0,2,2,3,7,meio
-1990,Fase final,5,Atlético-GO,1,7,5,2,3,0,7,5,titulo
-1990,Fase final,5,Vila Nova-GO,2,6,5,2,2,1,13,10,meio
-1990,Fase final,5,Itumbiara,3,5,5,2,1,2,11,6,meio
-1990,Fase final,5,Jataiense,4,4,5,1,2,2,4,6,meio
-1990,Fase final,5,Rio Verde-GO,5,4,5,1,2,2,4,7,meio
-1990,Fase final,5,Quirinópolis,6,4,5,1,2,2,4,9,meio
-1990,Fase final,6,Atlético-GO,1,9,6,3,3,0,11,6,titulo
-1990,Fase final,6,Vila Nova-GO,2,6,6,2,2,2,14,14,meio
-1990,Fase final,6,Quirinópolis,3,6,6,2,2,2,6,9,meio
-1990,Fase final,6,Itumbiara,4,5,6,2,1,3,11,8,meio
-1990,Fase final,6,Jataiense,5,5,6,1,3,2,5,7,meio
-1990,Fase final,6,Rio Verde-GO,6,5,6,1,3,2,5,8,meio
-1990,Fase final,7,Atlético-GO,1,10,7,3,4,0,11,6,titulo
-1990,Fase final,7,Jataiense,2,7,7,2,3,2,7,7,meio
-1990,Fase final,7,Quirinópolis,3,7,7,2,3,2,6,9,meio
-1990,Fase final,7,Itumbiara,4,6,7,2,2,3,11,8,meio
-1990,Fase final,7,Vila Nova-GO,5,6,7,2,2,3,14,16,meio
-1990,Fase final,7,Rio Verde-GO,6,6,7,1,4,2,5,8,meio
-1990,Fase final,8,Atlético-GO,1,11,8,3,5,0,12,7,titulo
-1990,Fase final,8,Quirinópolis,2,9,8,3,3,2,8,10,meio
-1990,Fase final,8,Jataiense,3,8,8,2,4,2,8,8,meio
-1990,Fase final,8,Itumbiara,4,7,8,2,3,3,11,8,meio
-1990,Fase final,8,Vila Nova-GO,5,7,8,2,3,3,14,16,meio
-1990,Fase final,8,Rio Verde-GO,6,6,8,1,4,3,6,10,meio
-1990,Fase final,9,Atlético-GO,1,12,9,3,6,0,12,7,titulo
-1990,Fase final,9,Quirinópolis,2,10,9,3,4,2,8,10,meio
-1990,Fase final,9,Vila Nova-GO,3,9,9,3,3,3,16,17,meio
-1990,Fase final,9,Jataiense,4,9,9,2,5,2,8,8,meio
-1990,Fase final,9,Itumbiara,5,8,9,2,4,3,11,8,meio
-1990,Fase final,9,Rio Verde-GO,6,6,9,1,4,4,7,12,meio
-1990,Fase final,10,Atlético-GO,1,14,10,4,6,0,13,7,titulo
-1990,Fase final,10,Vila Nova-GO,2,11,10,4,3,3,18,17,meio
-1990,Fase final,10,Quirinópolis,3,10,10,3,4,3,8,12,meio
-1990,Fase final,10,Jataiense,4,10,10,2,6,2,8,8,meio
-1990,Fase final,10,Itumbiara,5,9,10,2,5,3,11,8,meio
-1990,Fase final,10,Rio Verde-GO,6,6,10,1,4,5,7,13,meio
+1990,2º Turno,1,Goiás,1,2,1,1,0,0,6,1,meio
+1990,2º Turno,1,Mineiros,2,2,1,1,0,0,1,0,meio
+1990,2º Turno,1,Anapolina,3,1,1,0,1,0,0,0,meio
+1990,2º Turno,1,Goiânia,4,1,1,0,1,0,0,0,meio
+1990,2º Turno,1,Novo Horizonte,5,1,1,0,1,0,0,0,meio
+1990,2º Turno,1,Santa Helena,6,1,1,0,1,0,0,0,meio
+1990,2º Turno,1,Goiatuba EC,7,0,1,0,0,1,0,1,meio
+1990,2º Turno,1,América-GO,8,0,1,0,0,1,1,6,meio
+1990,2º Turno,2,Goiás,1,3,2,1,1,0,6,1,meio
+1990,2º Turno,2,Novo Horizonte,2,3,2,1,1,0,3,1,meio
+1990,2º Turno,2,Mineiros,3,3,2,1,1,0,2,1,meio
+1990,2º Turno,2,Anapolina,4,2,2,0,2,0,1,1,meio
+1990,2º Turno,2,Goiânia,5,2,2,0,2,0,1,1,meio
+1990,2º Turno,2,Goiatuba EC,6,1,2,0,1,1,0,1,meio
+1990,2º Turno,2,Santa Helena,7,1,2,0,1,1,1,3,meio
+1990,2º Turno,2,América-GO,8,1,2,0,1,1,2,7,meio
+1990,2º Turno,3,Goiás,1,5,3,2,1,0,10,2,meio
+1990,2º Turno,3,Mineiros,2,5,3,2,1,0,3,1,meio
+1990,2º Turno,3,Novo Horizonte,3,3,3,1,1,1,3,2,meio
+1990,2º Turno,3,América-GO,4,3,3,1,1,1,3,7,meio
+1990,2º Turno,3,Anapolina,5,3,3,0,3,0,1,1,meio
+1990,2º Turno,3,Goiatuba EC,6,2,3,0,2,1,0,1,meio
+1990,2º Turno,3,Goiânia,7,2,3,0,2,1,2,5,meio
+1990,2º Turno,3,Santa Helena,8,1,3,0,1,2,1,4,meio
+1990,2º Turno,4,Goiás,1,7,4,3,1,0,13,2,meio
+1990,2º Turno,4,Mineiros,2,6,4,2,2,0,3,1,meio
+1990,2º Turno,4,Novo Horizonte,3,4,4,1,2,1,4,3,meio
+1990,2º Turno,4,América-GO,4,4,4,1,2,1,3,7,meio
+1990,2º Turno,4,Anapolina,5,4,4,0,4,0,1,1,meio
+1990,2º Turno,4,Goiatuba EC,6,3,4,0,3,1,1,2,meio
+1990,2º Turno,4,Goiânia,7,3,4,0,3,1,2,5,meio
+1990,2º Turno,4,Santa Helena,8,1,4,0,1,3,1,7,meio
+1990,2º Turno,5,Goiás,1,9,5,4,1,0,16,3,meio
+1990,2º Turno,5,Mineiros,2,7,5,2,3,0,5,3,meio
+1990,2º Turno,5,Goiatuba EC,3,5,5,1,3,1,3,3,meio
+1990,2º Turno,5,Goiânia,4,5,5,1,3,1,3,5,meio
+1990,2º Turno,5,Novo Horizonte,5,4,5,1,2,2,4,4,meio
+1990,2º Turno,5,América-GO,6,4,5,1,2,2,4,10,meio
+1990,2º Turno,5,Anapolina,7,4,5,0,4,1,2,3,meio
+1990,2º Turno,5,Santa Helena,8,2,5,0,2,3,3,9,meio
+1990,2º Turno,6,Goiás,1,11,6,5,1,0,17,3,meio
+1990,2º Turno,6,Mineiros,2,8,6,2,4,0,6,4,meio
+1990,2º Turno,6,Goiatuba EC,3,6,6,1,4,1,3,3,meio
+1990,2º Turno,6,Goiânia,4,6,6,1,4,1,4,6,meio
+1990,2º Turno,6,Novo Horizonte,5,5,6,1,3,2,4,4,meio
+1990,2º Turno,6,América-GO,6,5,6,1,3,2,5,11,meio
+1990,2º Turno,6,Anapolina,7,5,6,0,5,1,3,4,meio
+1990,2º Turno,6,Santa Helena,8,2,6,0,2,4,3,10,meio
+1990,2º Turno,7,Goiás,1,11,7,5,1,1,17,4,meio
+1990,2º Turno,7,Mineiros,2,10,7,3,4,0,9,4,meio
+1990,2º Turno,7,Goiatuba EC,3,8,7,2,4,1,4,3,meio
+1990,2º Turno,7,Goiânia,4,8,7,2,4,1,8,9,meio
+1990,2º Turno,7,Novo Horizonte,5,7,7,2,3,2,5,4,meio
+1990,2º Turno,7,América-GO,6,5,7,1,3,3,5,14,meio
+1990,2º Turno,7,Anapolina,7,5,7,0,5,2,6,8,meio
+1990,2º Turno,7,Santa Helena,8,2,7,0,2,5,3,11,meio
+1990,2º Turno,8,Goiás,1,13,8,6,1,1,21,5,meio
+1990,2º Turno,8,Mineiros,2,10,8,3,4,1,9,6,meio
+1990,2º Turno,8,Goiatuba EC,3,10,8,3,4,1,6,3,meio
+1990,2º Turno,8,Novo Horizonte,4,9,8,3,3,2,6,4,meio
+1990,2º Turno,8,Goiânia,5,8,8,2,4,2,9,13,meio
+1990,2º Turno,8,Anapolina,6,7,8,1,5,2,9,10,meio
+1990,2º Turno,8,América-GO,7,5,8,1,3,4,5,15,meio
+1990,2º Turno,8,Santa Helena,8,2,8,0,2,6,5,14,meio
+1990,Torneio de rebaixamento,1,Atlético-GO,1,1,1,0,1,0,1,1,titulo
+1990,Torneio de rebaixamento,1,Itumbiara,2,1,1,0,1,0,1,1,meio
+1990,Torneio de rebaixamento,1,Jataiense,3,1,1,0,1,0,1,1,meio
+1990,Torneio de rebaixamento,1,Quirinópolis,4,1,1,0,1,0,1,1,meio
+1990,Torneio de rebaixamento,1,Rio Verde-GO,5,1,1,0,1,0,1,1,meio
+1990,Torneio de rebaixamento,1,Vila Nova-GO,6,1,1,0,1,0,1,1,meio
+1990,Torneio de rebaixamento,2,Vila Nova-GO,1,3,2,1,1,0,6,3,titulo
+1990,Torneio de rebaixamento,2,Jataiense,2,3,2,1,1,0,3,1,meio
+1990,Torneio de rebaixamento,2,Atlético-GO,3,3,2,1,1,0,3,2,meio
+1990,Torneio de rebaixamento,2,Itumbiara,4,1,2,0,1,1,2,3,meio
+1990,Torneio de rebaixamento,2,Quirinópolis,5,1,2,0,1,1,1,3,meio
+1990,Torneio de rebaixamento,2,Rio Verde-GO,6,1,2,0,1,1,3,6,meio
+1990,Torneio de rebaixamento,3,Vila Nova-GO,1,4,3,1,2,0,8,5,titulo
+1990,Torneio de rebaixamento,3,Jataiense,2,4,3,1,2,0,3,1,meio
+1990,Torneio de rebaixamento,3,Atlético-GO,3,4,3,1,2,0,5,4,meio
+1990,Torneio de rebaixamento,3,Itumbiara,4,3,3,1,1,1,7,4,meio
+1990,Torneio de rebaixamento,3,Rio Verde-GO,5,2,3,0,2,1,3,6,meio
+1990,Torneio de rebaixamento,3,Quirinópolis,6,1,3,0,1,2,2,8,meio
+1990,Torneio de rebaixamento,4,Atlético-GO,1,6,4,2,2,0,6,4,titulo
+1990,Torneio de rebaixamento,4,Itumbiara,2,5,4,2,1,1,11,5,meio
+1990,Torneio de rebaixamento,4,Jataiense,3,4,4,1,2,1,3,2,meio
+1990,Torneio de rebaixamento,4,Vila Nova-GO,4,4,4,1,2,1,9,9,meio
+1990,Torneio de rebaixamento,4,Quirinópolis,5,3,4,1,1,2,3,8,meio
+1990,Torneio de rebaixamento,4,Rio Verde-GO,6,2,4,0,2,2,3,7,meio
+1990,Torneio de rebaixamento,5,Atlético-GO,1,7,5,2,3,0,7,5,titulo
+1990,Torneio de rebaixamento,5,Vila Nova-GO,2,6,5,2,2,1,13,10,meio
+1990,Torneio de rebaixamento,5,Itumbiara,3,5,5,2,1,2,11,6,meio
+1990,Torneio de rebaixamento,5,Jataiense,4,4,5,1,2,2,4,6,meio
+1990,Torneio de rebaixamento,5,Rio Verde-GO,5,4,5,1,2,2,4,7,meio
+1990,Torneio de rebaixamento,5,Quirinópolis,6,4,5,1,2,2,4,9,meio
+1990,Torneio de rebaixamento,6,Atlético-GO,1,9,6,3,3,0,11,6,titulo
+1990,Torneio de rebaixamento,6,Vila Nova-GO,2,6,6,2,2,2,14,14,meio
+1990,Torneio de rebaixamento,6,Quirinópolis,3,6,6,2,2,2,6,9,meio
+1990,Torneio de rebaixamento,6,Itumbiara,4,5,6,2,1,3,11,8,meio
+1990,Torneio de rebaixamento,6,Jataiense,5,5,6,1,3,2,5,7,meio
+1990,Torneio de rebaixamento,6,Rio Verde-GO,6,5,6,1,3,2,5,8,meio
+1990,Torneio de rebaixamento,7,Atlético-GO,1,10,7,3,4,0,11,6,titulo
+1990,Torneio de rebaixamento,7,Jataiense,2,7,7,2,3,2,7,7,meio
+1990,Torneio de rebaixamento,7,Quirinópolis,3,7,7,2,3,2,6,9,meio
+1990,Torneio de rebaixamento,7,Itumbiara,4,6,7,2,2,3,11,8,meio
+1990,Torneio de rebaixamento,7,Vila Nova-GO,5,6,7,2,2,3,14,16,meio
+1990,Torneio de rebaixamento,7,Rio Verde-GO,6,6,7,1,4,2,5,8,meio
+1990,Torneio de rebaixamento,8,Atlético-GO,1,11,8,3,5,0,12,7,titulo
+1990,Torneio de rebaixamento,8,Quirinópolis,2,9,8,3,3,2,8,10,meio
+1990,Torneio de rebaixamento,8,Jataiense,3,8,8,2,4,2,8,8,meio
+1990,Torneio de rebaixamento,8,Itumbiara,4,7,8,2,3,3,11,8,meio
+1990,Torneio de rebaixamento,8,Vila Nova-GO,5,7,8,2,3,3,14,16,meio
+1990,Torneio de rebaixamento,8,Rio Verde-GO,6,6,8,1,4,3,6,10,meio
+1990,Torneio de rebaixamento,9,Atlético-GO,1,12,9,3,6,0,12,7,titulo
+1990,Torneio de rebaixamento,9,Quirinópolis,2,10,9,3,4,2,8,10,meio
+1990,Torneio de rebaixamento,9,Vila Nova-GO,3,9,9,3,3,3,16,17,meio
+1990,Torneio de rebaixamento,9,Jataiense,4,9,9,2,5,2,8,8,meio
+1990,Torneio de rebaixamento,9,Itumbiara,5,8,9,2,4,3,11,8,meio
+1990,Torneio de rebaixamento,9,Rio Verde-GO,6,6,9,1,4,4,7,12,meio
+1990,Torneio de rebaixamento,10,Atlético-GO,1,14,10,4,6,0,13,7,titulo
+1990,Torneio de rebaixamento,10,Vila Nova-GO,2,11,10,4,3,3,18,17,meio
+1990,Torneio de rebaixamento,10,Quirinópolis,3,10,10,3,4,3,8,12,meio
+1990,Torneio de rebaixamento,10,Jataiense,4,10,10,2,6,2,8,8,meio
+1990,Torneio de rebaixamento,10,Itumbiara,5,9,10,2,5,3,11,8,meio
+1990,Torneio de rebaixamento,10,Rio Verde-GO,6,6,10,1,4,5,7,13,meio
 1992,Primeira fase,1,Goiatuba EC,1,2,1,1,0,0,3,0,meio
 1992,Primeira fase,1,Novo Horizonte,2,2,1,1,0,0,3,0,meio
 1992,Primeira fase,1,Goiás,3,2,1,1,0,0,1,0,meio

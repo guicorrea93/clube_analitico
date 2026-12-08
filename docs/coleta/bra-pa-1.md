@@ -109,18 +109,18 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2001 | RSSSF + ogol | 14 | 120 (120) | 363 | 0 | 2 / 2 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 14 | 107 (107) | 289 | 0 | 2 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 14 | 81 (81) | 259 | 197 | 6 / 2 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2004 | RSSSF + ogol | 14 | 102 (102) | 305 | 267 | 3 / 1 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2005 | RSSSF + ogol | 14 | 103 (103) | 297 | 191 | 1 / 6 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2006 | RSSSF + ogol | 14 | 106 (105) | 325 | 208 | 0 / 5 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 14 | 145 (143) | 371 | 172 | 1 / 3 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 13 | 134 (134) | 418 | 0 | 2 / 5 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2009 | RSSSF + ogol | 14 | 111 (111) | 356 | 190 | 1 / 2 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2010 | RSSSF | 14 | 111 (0) | 342 | 296 | 2 / 2 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2011 | RSSSF + ogol | 14 | 98 (98) | 325 | 63 | 2 / 2 | Independente Tucuruí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF + ogol | 14 | 102 (102) | 305 | 267 | 4 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2005 | RSSSF + ogol | 14 | 103 (103) | 297 | 191 | 2 / 5 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF + ogol | 14 | 106 (105) | 325 | 208 | 1 / 4 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2007 | RSSSF + ogol | 14 | 145 (143) | 371 | 172 | 2 / 2 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 13 | 134 (134) | 418 | 0 | 4 / 3 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2009 | RSSSF + ogol | 14 | 111 (111) | 356 | 190 | 3 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2010 | RSSSF | 14 | 111 (0) | 342 | 296 | 4 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2011 | RSSSF + ogol | 14 | 98 (98) | 325 | 63 | 4 / 0 | Independente Tucuruí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 14 | 99 (98) | 273 | 0 | 4 / 3 | Cametá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 12 | 85 (85) | 260 | 28 | 1 / 3 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2014 | RSSSF + ogol | 14 | 98 (98) | 273 | 273 | 1 / 2 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2015 | RSSSF + ogol | 16 | 75 (75) | 193 | 193 | 3 / 5 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 12 | 85 (85) | 260 | 28 | 2 / 2 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2014 | RSSSF + ogol | 14 | 98 (98) | 273 | 273 | 3 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2015 | RSSSF + ogol | 16 | 75 (75) | 193 | 193 | 8 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 10 | 52 (52) | 134 | 72 | 2 / 2 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol | 10 | 58 (58) | 140 | 140 | 6 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol | 10 | 58 (58) | 146 | 140 | 5 / 1 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -789,7 +789,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Altamira
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Castanhal
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Comercial
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Internacional
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Júlio César
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Liberato de Castro
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Paysandu
@@ -802,7 +801,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Altamira — clube que o ogol não tem; entra só pela RSSSF
 - Castanhal — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Castanhal)
 - Comercial — clube que o ogol não tem; entra só pela RSSSF
-- Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional-PA)
 - Júlio César — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Júlio César)
 - Liberato de Castro — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Liberato de Castro)
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu)
@@ -1445,10 +1443,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2004
 
-- tabela publicada x jogos — Primeira fase / -: Castanhal tabela [7, 4, 0, 3, 13, 5] jogos [17, 8, 3, 6, 29, 17] — a tabela conta 7 jogos e as fontes trazem 17
-- tabela publicada x jogos — Primeira fase / -: Ananindeua tabela [7, 3, 3, 1, 5, 3] jogos [16, 8, 5, 3, 26, 10] — a tabela conta 7 jogos e as fontes trazem 16
-- tabela publicada x jogos — Primeira fase / -: Bragantino-PA tabela [7, 1, 3, 3, 4, 10] jogos [16, 5, 8, 3, 19, 18] — a tabela conta 7 jogos e as fontes trazem 16
-- tabela publicada x jogos — Primeira fase / -: Carajás tabela [7, 0, 1, 6, 0, 15] jogos [17, 7, 3, 7, 18, 22] — a tabela conta 7 jogos e as fontes trazem 17
 - placar diferente no ogol — Carajás x Castanhal (2004-01-25): RSSSF 2-0, ogol 0-2; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Carajás x Castanhal, ogol 2004-01-25); fica a do ogol
 - ano errado na data da RSSSF — Vênus-PA 1-1 Sport Belém: RSSSF 2003-12-21, ogol 2004-12-21; fica a do ogol
@@ -1465,23 +1459,18 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - ano errado na data da RSSSF — Ananindeua 4-0 Vila Rica: RSSSF 2003-12-28, ogol 2004-12-28; fica a do ogol
 - ano errado na data da RSSSF — São Raimundo-PA 4-1 Tiradentes-PA: RSSSF 2003-12-28, ogol 2004-12-28; fica a do ogol
 - ano errado na data da RSSSF — Sport Belém 0-0 Bragantino-PA: RSSSF 2003-12-28, ogol 2004-12-28; fica a do ogol
-- jogo só no ogol, incluído em Second Stage: Paysandu 0-2 Remo (2004-04-04)
-- jogo só no ogol, incluído em First Phase (Preliminary): Carajás 2-0 Castanhal (2004-12-28)
+- jogo só no ogol, incluído em 2º Turno: Paysandu 0-2 Remo (2004-04-04)
+- jogo só no ogol, incluído em Fase preliminar: Carajás 2-0 Castanhal (2004-12-28)
 - só na RSSSF (não achado no ogol): Carajás 0-2 Castanhal (2004-01-25)
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
-- campeão pela lista oficial, Remo; o 1º pela soma dos jogos da última fase é Ananindeua (desempate, jogo extra ou pontos tirados fora de campo)
+- campeão pela lista oficial, Remo; o 1º pela soma dos jogos da última fase é Carajás (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 2005
 
-- tabela publicada x jogos — Primeira fase / Grupo A: São Raimundo-PA tabela [7, 3, 1, 3, 10, 8] jogos [16, 9, 2, 5, 25, 18] — a tabela conta 7 jogos e as fontes trazem 16
-- tabela publicada x jogos — Primeira fase / Grupo A: Castanhal tabela [7, 1, 2, 4, 8, 11] jogos [7, 2, 2, 3, 9, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / Grupo A: Pedreira-PA tabela [7, 1, 2, 4, 11, 17] jogos [17, 8, 1, 8, 28, 26] — a tabela conta 7 jogos e as fontes trazem 17
-- tabela publicada x jogos — Primeira fase / Grupo B: Águia tabela [7, 4, 2, 1, 8, 4] jogos [16, 8, 5, 3, 26, 19] — a tabela conta 7 jogos e as fontes trazem 16
-- tabela publicada x jogos — Primeira fase / Grupo B: Abaeté tabela [7, 2, 3, 2, 11, 13] jogos [17, 8, 7, 2, 25, 18] — a tabela conta 7 jogos e as fontes trazem 17
-- tabela publicada x jogos — Segunda fase / Grupo A: Remo tabela [7, 4, 0, 3, 16, 10] jogos [9, 4, 2, 3, 18, 12] — a tabela conta 7 jogos e as fontes trazem 9
-- tabela publicada x jogos — Segunda fase / Grupo A: Pedreira-PA tabela [7, 1, 2, 4, 10, 16] jogos [6, 1, 2, 3, 9, 14] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — Segunda fase / Grupo B: Paysandu tabela [7, 4, 3, 0, 15, 6] jogos [9, 4, 5, 0, 17, 8] — a tabela conta 7 jogos e as fontes trazem 9
-- tabela publicada x jogos — Segunda fase / Grupo B: Abaeté tabela [7, 3, 3, 1, 6, 4] jogos [6, 2, 3, 1, 4, 3] — a tabela conta 7 jogos e as fontes trazem 6
+- tabela publicada x jogos — 1º Turno / Grupo A: Castanhal tabela [7, 1, 2, 4, 8, 11] jogos [7, 2, 2, 3, 9, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — 1º Turno / Grupo A: Pedreira-PA tabela [7, 1, 2, 4, 11, 17] jogos [7, 2, 1, 4, 11, 16] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — 2º Turno / Grupo A: Pedreira-PA tabela [7, 1, 2, 4, 10, 16] jogos [6, 1, 2, 3, 9, 14] — a tabela conta 7 jogos e as fontes trazem 6
+- tabela publicada x jogos — 2º Turno / Grupo B: Abaeté tabela [7, 3, 3, 1, 6, 4] jogos [6, 2, 3, 1, 4, 3] — a tabela conta 7 jogos e as fontes trazem 6
 - tabela publicada x jogos — Segunda fase / -: Abaeté tabela [14, 5, 6, 3, 17, 17] jogos [23, 10, 10, 3, 29, 21] — a tabela conta 14 jogos e as fontes trazem 23
 - tabela publicada x jogos — Segunda fase / -: São Raimundo-PA tabela [14, 6, 2, 6, 24, 21] jogos [23, 12, 3, 8, 39, 31] — a tabela conta 14 jogos e as fontes trazem 23
 - tabela publicada x jogos — Segunda fase / -: Águia tabela [14, 5, 2, 7, 15, 17] jogos [23, 9, 6, 8, 33, 32] — a tabela conta 14 jogos e as fontes trazem 23
@@ -1490,7 +1479,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Segunda fase / -: Águia tabela [23, 9, 5, 9, 33, 32] jogos [23, 9, 6, 8, 33, 32] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: Pedreira-PA tabela [23, 8, 4, 11, 37, 41] jogos [23, 9, 3, 11, 37, 40] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: Castanhal tabela [14, 5, 2, 7, 16, 23] jogos [14, 6, 2, 6, 17, 22] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Remo x Paysandu na Stage Final sempre na mesma ordem) — ogol Paysandu 0-0 Remo (2005-04-03)
+- mando invertido no ogol — RSSSF Remo 0-0 Paysandu, ogol Paysandu 0-0 Remo (2005-04-03); fica a RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Pedreira-PA x Abaeté, ogol 2005-03-13); fica a do ogol
 - ano errado na data da RSSSF — Abaeté 0-0 Vênus-PA: RSSSF 2004-12-08, ogol 2005-12-08; fica a do ogol
 - ano errado na data da RSSSF — Independente Tucuruí 0-1 Sport Belém: RSSSF 2004-12-08, ogol 2005-12-08; fica a do ogol
@@ -1521,29 +1510,20 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - ano errado na data da RSSSF — Bragantino-PA 0-0 Vênus-PA: RSSSF 2004-12-29, ogol 2005-12-29; fica a do ogol
 - ano errado na data da RSSSF — São Raimundo-PA 1-0 Pedreira-PA: RSSSF 2004-12-29, ogol 2005-12-29; fica a do ogol
 - ano errado na data da RSSSF — Águia 3-1 Sport Belém: RSSSF 2004-12-29, ogol 2005-12-29; fica a do ogol
-- jogo só no ogol, incluído em FIRST STAGE (Preliminary) - Ta a Cidade de Bel m: Pedreira-PA 1-2 Abaeté (2005-12-22)
+- jogo só no ogol, incluído em Fase preliminar: Pedreira-PA 1-2 Abaeté (2005-12-22)
 - só na RSSSF (não achado no ogol): Pedreira-PA 1-2 Abaeté (2005-03-13)
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
+- campeão pela lista oficial, Paysandu; o 1º pela soma dos jogos da última fase é Abaeté (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 2006
 
-- tabela publicada x jogos — Primeira fase / -: Castanhal tabela [9, 6, 3, 0, 22, 11] jogos [9, 6, 3, 0, 22, 10] — placar diverge entre RSSSF e ogol em Castanhal x Tiradentes-PA (2-2 x None-None) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Primeira fase / -: Águia tabela [9, 5, 2, 2, 14, 9] jogos [9, 5, 2, 2, 13, 10] — placar diverge entre RSSSF e ogol em Águia x Ananindeua (0-2 x 0-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Primeira fase / -: Izabelense tabela [9, 0, 2, 7, 9, 19] jogos [9, 0, 2, 7, 10, 19] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / Grupo A: Abaeté tabela [7, 3, 2, 2, 14, 13] jogos [7, 3, 2, 2, 14, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / Grupo A: Castanhal tabela [7, 2, 2, 3, 13, 15] jogos [16, 8, 5, 3, 35, 25] — a tabela conta 7 jogos e as fontes trazem 16
-- tabela publicada x jogos — Primeira fase / Grupo A: Águia tabela [7, 2, 1, 4, 10, 17] jogos [16, 7, 3, 6, 23, 27] — a tabela conta 7 jogos e as fontes trazem 16
-- tabela publicada x jogos — Primeira fase / Grupo B: Ananindeua tabela [7, 2, 2, 3, 10, 12] jogos [16, 8, 3, 5, 26, 20] — a tabela conta 7 jogos e as fontes trazem 16
-- tabela publicada x jogos — Primeira fase / Grupo B: São Raimundo-PA tabela [7, 1, 3, 3, 10, 13] jogos [7, 1, 3, 3, 12, 15] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / Grupo B: Vênus-PA tabela [7, 1, 2, 4, 7, 16] jogos [16, 4, 6, 6, 28, 33] — a tabela conta 7 jogos e as fontes trazem 16
-- tabela publicada x jogos — Segunda fase / Grupo A: Castanhal tabela [7, 4, 2, 1, 14, 7] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo A: Abaeté tabela [7, 3, 2, 2, 9, 9] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo A: Paysandu tabela [7, 2, 3, 2, 7, 7] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo A: Águia tabela [7, 0, 3, 4, 9, 18] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo B: Ananindeua tabela [7, 5, 0, 2, 17, 8] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo B: Remo tabela [7, 4, 3, 0, 11, 4] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo B: Vênus-PA tabela [7, 2, 0, 5, 8, 12] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo B: São Raimundo-PA tabela [7, 1, 1, 5, 7, 19] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
+- tabela publicada x jogos — Fase preliminar / -: Castanhal tabela [9, 6, 3, 0, 22, 11] jogos [9, 6, 3, 0, 22, 10] — placar diverge entre RSSSF e ogol em Castanhal x Tiradentes-PA (2-2 x None-None) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Fase preliminar / -: Águia tabela [9, 5, 2, 2, 14, 9] jogos [9, 5, 2, 2, 13, 10] — placar diverge entre RSSSF e ogol em Águia x Ananindeua (0-2 x 0-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Fase preliminar / -: Izabelense tabela [9, 0, 2, 7, 9, 19] jogos [9, 0, 2, 7, 10, 19] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 1º Turno / Grupo A: Abaeté tabela [7, 3, 2, 2, 14, 13] jogos [7, 3, 2, 2, 14, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — 1º Turno / Grupo B: Ananindeua tabela [7, 2, 2, 3, 10, 12] jogos [7, 2, 3, 2, 10, 9] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 1º Turno / Grupo B: São Raimundo-PA tabela [7, 1, 3, 3, 10, 13] jogos [7, 1, 3, 3, 12, 15] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — 2º Turno / Grupo A: Águia tabela [7, 0, 3, 4, 9, 18] jogos [7, 0, 3, 4, 9, 16] — há jogo do clube sem conferência no ogol
 - mando invertido no ogol — RSSSF Ananindeua 1-1 Castanhal, ogol Castanhal 1-1 Ananindeua (2006-03-29); fica a RSSSF
 - placar diferente no ogol — Águia x Ananindeua (2006-01-22): RSSSF 0-2, ogol 0-1; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Águia x Ananindeua, ogol 2006-01-22); fica a do ogol
@@ -1590,28 +1570,19 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - ano errado na data da RSSSF — Ananindeua 1-2 Tuna Luso: RSSSF 2005-12-28, ogol 2006-12-28; fica a do ogol
 - ano errado na data da RSSSF — Sport Belém 2-4 Vênus-PA: RSSSF 2005-12-28, ogol 2006-12-28; fica a do ogol
 - ano errado na data da RSSSF — Castanhal 2-1 Bragantino-PA: RSSSF 2005-12-28, ogol 2006-12-28; fica a do ogol
-- jogo só no ogol, incluído em First Stage (Preliminary): São Raimundo-PA 3-2 Vênus-PA (2006-03-15)
-- jogo só no ogol, incluído em First Stage (Preliminary): Remo 1-0 Ananindeua (2006-03-19)
-- jogo só no ogol, incluído em First Stage (Preliminary): Castanhal 2-1 Águia (2006-03-19)
-- jogo só no ogol, incluído em First Stage (Preliminary): São Raimundo-PA 0-3 Remo (2006-03-26)
-- jogo só no ogol, incluído em First Stage (Preliminary): Remo 0-0 Paysandu (2006-07-21)
-- jogo só no ogol, incluído em First Stage (Preliminary): Águia 0-2 Ananindeua (2006-12-18)
+- jogo só no ogol, incluído em 2º Turno / Group B: São Raimundo-PA 3-2 Vênus-PA (2006-03-15)
+- jogo só no ogol, incluído em 2º Turno / Group B: Remo 1-0 Ananindeua (2006-03-19)
+- jogo só no ogol, incluído em 2º Turno / Group A: Castanhal 2-1 Águia (2006-03-19)
+- jogo só no ogol, incluído em 2º Turno / Group B: São Raimundo-PA 0-3 Remo (2006-03-26)
+- jogo só no ogol, incluído em Fase preliminar: Remo 0-0 Paysandu (2006-07-21)
+- jogo só no ogol, incluído em Fase preliminar: Águia 0-2 Ananindeua (2006-12-18)
 - só na RSSSF (não achado no ogol): Águia 0-1 Ananindeua (2006-01-22)
-- vencedor da final pelos jogos (Ananindeua) diferente do campeão oficial (Paysandu); fica o oficial
+- final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Paysandu
 
 ### 2007
 
-- tabela publicada x jogos — Segunda fase / -: Tuna Luso tabela [9, 5, 3, 1, 10, 4] jogos [18, 10, 4, 4, 23, 14] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Segunda fase / -: Abaeté tabela [9, 3, 5, 1, 10, 9] jogos [18, 7, 8, 3, 23, 17] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Segunda fase / -: Águia tabela [9, 4, 1, 4, 12, 9] jogos [17, 6, 4, 7, 25, 19] — a tabela conta 9 jogos e as fontes trazem 17
-- tabela publicada x jogos — Segunda fase / -: Bragantino-PA tabela [9, 2, 2, 5, 6, 14] jogos [18, 7, 5, 6, 19, 20] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Segunda fase / -: Pedreira-PA tabela [9, 1, 2, 6, 6, 14] jogos [17, 5, 2, 10, 14, 21] — a tabela conta 9 jogos e as fontes trazem 17
-- tabela publicada x jogos — Segunda fase / -: Vênus-PA tabela [9, 0, 2, 7, 9, 24] jogos [18, 3, 7, 8, 15, 29] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Segunda fase / -: Remo tabela [9, 7, 2, 0, 23, 10] jogos [12, 9, 3, 0, 27, 11] — a tabela conta 9 jogos e as fontes trazem 12
-- tabela publicada x jogos — Segunda fase / -: Ananindeua tabela [9, 4, 5, 0, 18, 10] jogos [12, 5, 5, 2, 20, 17] — a tabela conta 9 jogos e as fontes trazem 12
-- tabela publicada x jogos — Segunda fase / -: Paysandu tabela [9, 5, 1, 3, 14, 10] jogos [12, 6, 1, 5, 20, 14] — a tabela conta 9 jogos e as fontes trazem 12
-- tabela publicada x jogos — Segunda fase / -: Abaeté tabela [9, 4, 2, 3, 15, 13] jogos [10, 4, 2, 4, 15, 14] — a tabela conta 9 jogos e as fontes trazem 10
-- tabela publicada x jogos — Segunda fase / -: Tuna Luso tabela [9, 0, 6, 3, 7, 15] jogos [11, 1, 7, 3, 9, 16] — a tabela conta 9 jogos e as fontes trazem 11
+- tabela publicada x jogos — 1º Turno / -: Águia tabela [9, 4, 1, 4, 12, 9] jogos [8, 3, 1, 4, 10, 9] — a tabela conta 9 jogos e as fontes trazem 8
+- tabela publicada x jogos — 1º Turno / -: Pedreira-PA tabela [9, 1, 2, 6, 6, 14] jogos [8, 1, 2, 5, 6, 12] — a tabela conta 9 jogos e as fontes trazem 8
 - tabela publicada x jogos — Fase final / -: Águia tabela [27, 10, 8, 9, 41, 31] jogos [26, 9, 8, 9, 39, 31] — a tabela conta 27 jogos e as fontes trazem 26
 - tabela publicada x jogos — Fase final / -: Pedreira-PA tabela [27, 5, 5, 17, 20, 45] jogos [26, 5, 5, 16, 20, 43] — a tabela conta 27 jogos e as fontes trazem 26
 - mando invertido no ogol — RSSSF Paysandu 0-2 Remo, ogol Remo 2-0 Paysandu (2007-04-22); fica a RSSSF
@@ -1650,9 +1621,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - ano errado na data da RSSSF — Pedreira-PA 2-1 Tiradentes-PA: RSSSF 2006-12-23, ogol 2007-12-23; fica a do ogol
 - ano errado na data da RSSSF — São Raimundo-PA 0-3 Bragantino-PA: RSSSF 2006-12-23, ogol 2007-12-23; fica a do ogol
 - ano errado na data da RSSSF — Sport Belém 1-0 Vila Rica: RSSSF 2006-12-23, ogol 2007-12-23; fica a do ogol
-- jogo só no ogol, incluído em 1st Phase: Águia 2-0 Pedreira-PA (2007-12-03)
-- jogo só no ogol, incluído em 1st Phase: Vênus-PA 0-2 Bragantino-PA (2007-12-17)
-- jogo só no ogol, incluído em 1st Phase: Águia 0-1 Bragantino-PA (2007-12-20)
+- jogo só no ogol, incluído em Fase preliminar: Águia 2-0 Pedreira-PA (2007-12-03)
+- jogo só no ogol, incluído em Fase preliminar: Vênus-PA 0-2 Bragantino-PA (2007-12-17)
+- jogo só no ogol, incluído em Fase preliminar: Águia 0-1 Bragantino-PA (2007-12-20)
 - só na RSSSF (não achado no ogol): Vênus-PA 1-2 Bragantino-PA (2007-01-17)
 - só na RSSSF (não achado no ogol): Águia 2-0 Bragantino-PA (2007-01-24)
 - só na RSSSF (não achado no ogol): Águia 2-0 Pedreira-PA (2007-01-31)
@@ -1660,42 +1631,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2008
 
-- tabela publicada x jogos — Primeira fase / -: Paysandu tabela [9, 7, 0, 2, 19, 7] jogos [18, 13, 1, 4, 43, 21] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Ananindeua tabela [9, 6, 0, 3, 14, 8] jogos [18, 11, 2, 5, 31, 19] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Castanhal tabela [9, 5, 3, 1, 14, 8] jogos [18, 9, 6, 3, 36, 28] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Águia tabela [9, 5, 1, 3, 16, 7] jogos [18, 7, 2, 9, 27, 21] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Vila Rica tabela [9, 5, 1, 3, 17, 11] jogos [18, 8, 2, 8, 29, 28] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Tiradentes-PA tabela [9, 4, 2, 3, 12, 13] jogos [18, 6, 5, 7, 26, 27] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Remo tabela [9, 3, 2, 4, 6, 6] jogos [18, 10, 3, 5, 28, 15] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Tuna Luso tabela [9, 2, 2, 5, 8, 15] jogos [18, 4, 4, 10, 19, 36] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Pedreira-PA tabela [9, 2, 1, 6, 9, 23] jogos [18, 3, 1, 14, 19, 52] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: São Raimundo-PA tabela [9, 0, 0, 9, 9, 25] jogos [18, 5, 2, 11, 26, 37] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Castanhal tabela [9, 5, 3, 1, 14, 8] jogos [17, 9, 5, 3, 27, 18] — a tabela conta 9 jogos e as fontes trazem 17
-- tabela publicada x jogos — Primeira fase / -: Águia tabela [9, 5, 1, 3, 16, 7] jogos [17, 9, 4, 4, 29, 13] — a tabela conta 9 jogos e as fontes trazem 17
-- tabela publicada x jogos — Primeira fase / -: Vila Rica tabela [9, 5, 1, 3, 17, 11] jogos [17, 11, 3, 3, 34, 17] — a tabela conta 9 jogos e as fontes trazem 17
-- tabela publicada x jogos — Primeira fase / -: Tiradentes-PA tabela [9, 4, 2, 3, 12, 13] jogos [17, 7, 5, 5, 23, 22] — a tabela conta 9 jogos e as fontes trazem 17
-- tabela publicada x jogos — Primeira fase / -: Pedreira-PA tabela [9, 2, 1, 6, 9, 23] jogos [17, 5, 3, 9, 21, 35] — a tabela conta 9 jogos e as fontes trazem 17
-- tabela publicada x jogos — Primeira fase / -: São Raimundo-PA tabela [9, 0, 0, 9, 9, 25] jogos [17, 4, 1, 12, 28, 42] — a tabela conta 9 jogos e as fontes trazem 17
-- tabela publicada x jogos — Primeira fase / -: Remo tabela [9, 7, 1, 1, 22, 9] jogos [18, 10, 3, 5, 28, 15] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Paysandu tabela [9, 6, 1, 2, 24, 14] jogos [18, 13, 1, 4, 43, 21] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Ananindeua tabela [9, 5, 2, 2, 17, 11] jogos [18, 11, 2, 5, 31, 19] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: São Raimundo-PA tabela [9, 5, 2, 2, 17, 12] jogos [18, 5, 2, 11, 26, 37] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Castanhal tabela [9, 4, 3, 2, 22, 19] jogos [18, 9, 6, 3, 36, 28] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Vila Rica tabela [9, 3, 1, 5, 12, 17] jogos [18, 8, 2, 8, 29, 28] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Tiradentes-PA tabela [9, 2, 3, 4, 14, 14] jogos [18, 6, 5, 7, 26, 27] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Tuna Luso tabela [9, 2, 2, 5, 11, 21] jogos [18, 4, 4, 10, 19, 36] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Águia tabela [9, 2, 1, 6, 11, 14] jogos [18, 7, 2, 9, 27, 21] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Pedreira-PA tabela [9, 1, 0, 8, 10, 29] jogos [18, 3, 1, 14, 19, 52] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Remo tabela [9, 7, 1, 1, 22, 9] jogos [18, 10, 3, 5, 28, 15] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Paysandu tabela [9, 6, 1, 2, 24, 14] jogos [18, 13, 1, 4, 43, 21] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Ananindeua tabela [9, 5, 2, 2, 17, 11] jogos [18, 11, 2, 5, 31, 19] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: São Raimundo-PA tabela [9, 5, 2, 2, 17, 12] jogos [18, 5, 2, 11, 26, 37] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Castanhal tabela [9, 4, 3, 2, 22, 19] jogos [18, 9, 6, 3, 36, 28] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Vila Rica tabela [9, 3, 1, 5, 12, 17] jogos [18, 8, 2, 8, 29, 28] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Tiradentes-PA tabela [9, 2, 3, 4, 14, 14] jogos [18, 6, 5, 7, 26, 27] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Tuna Luso tabela [9, 2, 2, 5, 11, 21] jogos [18, 4, 4, 10, 19, 36] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Águia tabela [9, 2, 1, 6, 11, 14] jogos [18, 7, 2, 9, 27, 21] — a tabela conta 9 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Pedreira-PA tabela [9, 1, 0, 8, 10, 29] jogos [18, 3, 1, 14, 19, 52] — a tabela conta 9 jogos e as fontes trazem 18
+- tabela publicada x jogos — 2º Turno / -: Castanhal tabela [9, 5, 3, 1, 14, 8] jogos [9, 5, 3, 1, 14, 9] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / -: Castanhal tabela [9, 5, 3, 1, 14, 8] jogos [9, 5, 3, 1, 14, 9] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Águia tabela [20, 8, 3, 9, 31, 24] jogos [30, 12, 7, 11, 46, 33] — a tabela conta 20 jogos e as fontes trazem 30
 - tabela publicada x jogos — Fase final / -: Castanhal tabela [19, 9, 7, 3, 37, 28] jogos [27, 13, 9, 5, 50, 38] — a tabela conta 19 jogos e as fontes trazem 27
 - tabela publicada x jogos — Fase final / -: Vila Rica tabela [18, 8, 2, 8, 29, 28] jogos [26, 14, 4, 8, 46, 34] — a tabela conta 18 jogos e as fontes trazem 26
@@ -1704,47 +1641,23 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Pedreira-PA tabela [18, 3, 1, 14, 19, 52] jogos [26, 6, 3, 17, 31, 64] — a tabela conta 18 jogos e as fontes trazem 26
 - mando invertido no ogol — RSSSF Pedreira-PA 0-1 Castanhal, ogol Castanhal 1-0 Pedreira-PA (2008-03-02); fica a RSSSF
 - mando invertido no ogol — RSSSF Ananindeua 2-2 Águia, ogol Águia 2-2 Ananindeua (2008-04-06); fica a RSSSF
-- mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Tiradentes-PA x Pedreira-PA na First Phase sempre na mesma ordem) — ogol Pedreira-PA 0-3 Tiradentes-PA (2008-05-17)
-- mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Ananindeua x Paysandu na First Phase sempre na mesma ordem) — ogol Paysandu 1-3 Ananindeua (2008-05-18)
-- mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Castanhal x São Raimundo-PA na First Phase sempre na mesma ordem) — ogol São Raimundo-PA 3-3 Castanhal (2008-05-18)
-- mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Paysandu x Pedreira-PA na First Phase sempre na mesma ordem) — ogol Pedreira-PA 1-6 Paysandu (2008-05-25)
-- mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Vila Rica x São Raimundo-PA na First Phase sempre na mesma ordem) — ogol São Raimundo-PA 1-0 Vila Rica (2008-05-25)
-- mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Pedreira-PA x Ananindeua na First Phase sempre na mesma ordem) — ogol Ananindeua 4-2 Pedreira-PA (2008-05-31)
-- mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Águia x São Raimundo-PA na First Phase sempre na mesma ordem) — ogol São Raimundo-PA 2-1 Águia (2008-06-01)
-- mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Pedreira-PA x São Raimundo-PA na First Phase sempre na mesma ordem) — ogol São Raimundo-PA 3-0 Pedreira-PA (2008-06-07)
+- mando invertido no ogol — RSSSF Tiradentes-PA 3-0 Pedreira-PA, ogol Pedreira-PA 0-3 Tiradentes-PA (2008-05-17); fica a RSSSF
+- mando invertido no ogol — RSSSF Ananindeua 3-1 Paysandu, ogol Paysandu 1-3 Ananindeua (2008-05-18); fica a RSSSF
+- mando invertido no ogol — RSSSF Castanhal 3-3 São Raimundo-PA, ogol São Raimundo-PA 3-3 Castanhal (2008-05-18); fica a RSSSF
+- mando invertido no ogol — RSSSF Paysandu 6-1 Pedreira-PA, ogol Pedreira-PA 1-6 Paysandu (2008-05-25); fica a RSSSF
+- mando invertido no ogol — RSSSF Vila Rica 0-1 São Raimundo-PA, ogol São Raimundo-PA 1-0 Vila Rica (2008-05-25); fica a RSSSF
+- mando invertido no ogol — RSSSF Pedreira-PA 2-4 Ananindeua, ogol Ananindeua 4-2 Pedreira-PA (2008-05-31); fica a RSSSF
+- mando invertido no ogol — RSSSF Águia 1-2 São Raimundo-PA, ogol São Raimundo-PA 2-1 Águia (2008-06-01); fica a RSSSF
+- mando invertido no ogol — RSSSF Pedreira-PA 0-3 São Raimundo-PA, ogol São Raimundo-PA 3-0 Pedreira-PA (2008-06-07); fica a RSSSF
 - mando invertido no ogol — RSSSF Paysandu 2-3 Remo, ogol Remo 3-2 Paysandu (2008-06-22); fica a RSSSF
 
 ### 2009
 
-- tabela publicada x jogos — Segunda fase / -: São Raimundo-PA tabela [7, 4, 1, 2, 13, 7] jogos [16, 8, 3, 5, 25, 19] — a tabela conta 7 jogos e as fontes trazem 16
-- tabela publicada x jogos — Segunda fase / -: Castanhal tabela [7, 3, 1, 3, 12, 11] jogos [16, 9, 4, 3, 27, 15] — a tabela conta 7 jogos e as fontes trazem 16
-- tabela publicada x jogos — Segunda fase / -: Vila Rica tabela [7, 2, 2, 3, 9, 10] jogos [16, 7, 4, 5, 20, 15] — a tabela conta 7 jogos e as fontes trazem 16
-- tabela publicada x jogos — Segunda fase / -: Carajás tabela [7, 1, 1, 5, 7, 19] jogos [16, 5, 4, 7, 24, 26] — a tabela conta 7 jogos e as fontes trazem 16
-- tabela publicada x jogos — Segunda fase / -: São Raimundo-PA tabela [7, 5, 1, 1, 14, 8] jogos [31, 16, 6, 9, 52, 46] — a tabela conta 7 jogos e as fontes trazem 31
-- tabela publicada x jogos — Segunda fase / -: Paysandu tabela [7, 5, 1, 1, 13, 9] jogos [20, 14, 3, 3, 52, 29] — a tabela conta 7 jogos e as fontes trazem 20
-- tabela publicada x jogos — Segunda fase / -: Remo tabela [7, 4, 2, 1, 16, 7] jogos [18, 8, 6, 4, 33, 25] — a tabela conta 7 jogos e as fontes trazem 18
-- tabela publicada x jogos — Segunda fase / -: Águia tabela [7, 4, 2, 1, 15, 10] jogos [15, 7, 3, 5, 29, 25] — a tabela conta 7 jogos e as fontes trazem 15
-- tabela publicada x jogos — Segunda fase / -: Vila Rica tabela [7, 2, 1, 4, 7, 10] jogos [23, 9, 5, 9, 27, 25] — a tabela conta 7 jogos e as fontes trazem 23
-- tabela publicada x jogos — Segunda fase / -: Castanhal tabela [7, 2, 0, 5, 9, 16] jogos [24, 11, 4, 9, 40, 37] — a tabela conta 7 jogos e as fontes trazem 24
-- tabela publicada x jogos — Segunda fase / -: Carajás tabela [7, 1, 2, 4, 12, 15] jogos [23, 6, 6, 11, 36, 41] — a tabela conta 7 jogos e as fontes trazem 23
-- tabela publicada x jogos — Segunda fase / -: Ananindeua tabela [7, 0, 1, 6, 7, 18] jogos [14, 1, 3, 10, 16, 30] — a tabela conta 7 jogos e as fontes trazem 14
 - mando invertido no ogol — RSSSF São Raimundo-PA 1-6 Paysandu, ogol Paysandu 6-1 São Raimundo-PA (2009-05-03); fica a RSSSF
 - mando invertido no ogol — RSSSF Paysandu 3-2 São Raimundo-PA, ogol São Raimundo-PA 2-3 Paysandu (2009-05-10); fica a RSSSF
 
 ### 2010
 
-- tabela publicada x jogos — Segunda fase / -: Independente Tucuruí tabela [7, 4, 1, 2, 15, 11] jogos [16, 8, 4, 4, 27, 20] — a tabela conta 7 jogos e as fontes trazem 16
-- tabela publicada x jogos — Segunda fase / -: Santa Rosa tabela [7, 2, 2, 3, 5, 9] jogos [16, 6, 6, 4, 19, 18] — a tabela conta 7 jogos e as fontes trazem 16
-- tabela publicada x jogos — Segunda fase / -: Cametá tabela [7, 1, 4, 2, 6, 7] jogos [16, 7, 7, 2, 27, 12] — a tabela conta 7 jogos e as fontes trazem 16
-- tabela publicada x jogos — Segunda fase / -: Ananindeua tabela [7, 2, 0, 5, 10, 20] jogos [16, 7, 1, 8, 25, 34] — a tabela conta 7 jogos e as fontes trazem 16
-- tabela publicada x jogos — Segunda fase / -: Águia tabela [7, 5, 1, 1, 10, 9] jogos [19, 9, 4, 6, 32, 30] — a tabela conta 7 jogos e as fontes trazem 19
-- tabela publicada x jogos — Segunda fase / -: Remo tabela [7, 4, 2, 1, 14, 11] jogos [20, 10, 7, 3, 46, 34] — a tabela conta 7 jogos e as fontes trazem 20
-- tabela publicada x jogos — Segunda fase / -: Paysandu tabela [7, 4, 1, 2, 20, 11] jogos [20, 9, 7, 4, 44, 30] — a tabela conta 7 jogos e as fontes trazem 20
-- tabela publicada x jogos — Segunda fase / -: Cametá tabela [7, 4, 1, 2, 15, 10] jogos [24, 11, 8, 5, 42, 24] — a tabela conta 7 jogos e as fontes trazem 24
-- tabela publicada x jogos — Segunda fase / -: São Raimundo-PA tabela [7, 2, 2, 3, 10, 13] jogos [15, 4, 5, 6, 20, 24] — a tabela conta 7 jogos e as fontes trazem 15
-- tabela publicada x jogos — Segunda fase / -: Independente Tucuruí tabela [7, 1, 4, 2, 13, 15] jogos [24, 9, 8, 7, 41, 37] — a tabela conta 7 jogos e as fontes trazem 24
-- tabela publicada x jogos — Segunda fase / -: Ananindeua tabela [7, 2, 0, 5, 12, 17] jogos [23, 9, 1, 13, 37, 51] — a tabela conta 7 jogos e as fontes trazem 23
-- tabela publicada x jogos — Segunda fase / -: Santa Rosa tabela [7, 0, 1, 6, 8, 16] jogos [23, 6, 7, 10, 27, 34] — a tabela conta 7 jogos e as fontes trazem 23
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ananindeua
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cametá
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Castanhal
@@ -1770,16 +1683,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2011
 
-- tabela publicada x jogos — Segunda fase / -: Tuna Luso tabela [7, 1, 5, 1, 7, 8] jogos [14, 6, 5, 3, 18, 15] — a tabela conta 7 jogos e as fontes trazem 14
-- tabela publicada x jogos — Segunda fase / -: Castanhal tabela [7, 1, 3, 3, 9, 14] jogos [14, 5, 5, 4, 26, 22] — a tabela conta 7 jogos e as fontes trazem 14
-- tabela publicada x jogos — Segunda fase / -: Independente Tucuruí tabela [7, 5, 0, 2, 13, 8] jogos [22, 10, 4, 8, 40, 33] — a tabela conta 7 jogos e as fontes trazem 22
-- tabela publicada x jogos — Segunda fase / -: Cametá tabela [7, 5, 0, 2, 11, 8] jogos [22, 9, 4, 9, 46, 43] — a tabela conta 7 jogos e as fontes trazem 22
-- tabela publicada x jogos — Segunda fase / -: São Raimundo-PA tabela [7, 4, 1, 2, 14, 8] jogos [16, 6, 4, 6, 26, 27] — a tabela conta 7 jogos e as fontes trazem 16
-- tabela publicada x jogos — Segunda fase / -: Remo tabela [7, 4, 1, 2, 13, 9] jogos [18, 10, 4, 4, 30, 21] — a tabela conta 7 jogos e as fontes trazem 18
-- tabela publicada x jogos — Segunda fase / -: Paysandu tabela [7, 2, 2, 3, 10, 11] jogos [20, 10, 5, 5, 47, 38] — a tabela conta 7 jogos e as fontes trazem 20
-- tabela publicada x jogos — Segunda fase / -: Águia tabela [7, 2, 1, 4, 9, 12] jogos [14, 3, 4, 7, 18, 25] — a tabela conta 7 jogos e as fontes trazem 14
-- tabela publicada x jogos — Segunda fase / -: Castanhal tabela [7, 1, 2, 4, 3, 7] jogos [21, 6, 7, 8, 29, 29] — a tabela conta 7 jogos e as fontes trazem 21
-- tabela publicada x jogos — Segunda fase / -: Tuna Luso tabela [7, 1, 1, 5, 6, 16] jogos [21, 7, 6, 8, 24, 31] — a tabela conta 7 jogos e as fontes trazem 21
+- sem ocorrências
 
 ### 2012
 
@@ -1802,51 +1706,20 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2013
 
-- tabela publicada x jogos — Segunda fase / -: Paragominas tabela [7, 3, 2, 2, 11, 10] jogos [12, 6, 3, 3, 20, 17] — a tabela conta 7 jogos e as fontes trazem 12
-- tabela publicada x jogos — Segunda fase / -: Santa Cruz-PA tabela [7, 2, 1, 4, 6, 9] jogos [12, 7, 1, 4, 22, 15] — a tabela conta 7 jogos e as fontes trazem 12
-- tabela publicada x jogos — Segunda fase / -: Paragominas tabela [7, 5, 0, 2, 15, 11] jogos [27, 13, 5, 9, 43, 42] — a tabela conta 7 jogos e as fontes trazem 27
-- tabela publicada x jogos — Segunda fase / -: Paysandu tabela [7, 4, 3, 0, 16, 7] jogos [22, 14, 5, 3, 52, 25] — a tabela conta 7 jogos e as fontes trazem 22
-- tabela publicada x jogos — Segunda fase / -: Remo tabela [7, 4, 0, 3, 10, 10] jogos [22, 14, 3, 5, 37, 28] — a tabela conta 7 jogos e as fontes trazem 22
-- tabela publicada x jogos — Segunda fase / -: Tuna Luso tabela [7, 3, 1, 3, 13, 10] jogos [16, 3, 3, 10, 15, 23] — a tabela conta 7 jogos e as fontes trazem 16
-- tabela publicada x jogos — Segunda fase / -: Santa Cruz-PA tabela [7, 3, 1, 3, 9, 12] jogos [19, 10, 2, 7, 31, 24] — a tabela conta 7 jogos e as fontes trazem 19
-- tabela publicada x jogos — Segunda fase / -: Cametá tabela [7, 1, 4, 2, 10, 13] jogos [14, 3, 5, 6, 16, 20] — a tabela conta 7 jogos e as fontes trazem 14
-- tabela publicada x jogos — Segunda fase / -: Águia tabela [7, 1, 2, 4, 10, 15] jogos [14, 2, 5, 7, 17, 27] — a tabela conta 7 jogos e as fontes trazem 14
-- tabela publicada x jogos — Segunda fase / -: São Francisco-PA tabela [7, 1, 1, 5, 9, 14] jogos [16, 4, 3, 9, 24, 34] — a tabela conta 7 jogos e as fontes trazem 16
+- tabela publicada x jogos — 2º Turno / -: Paysandu tabela [7, 4, 3, 0, 16, 7] jogos [7, 4, 3, 0, 13, 7] — placar diverge entre RSSSF e ogol em Santa Cruz-PA x Paysandu (None-None x 0-3) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — 2º Turno / -: Santa Cruz-PA tabela [7, 3, 1, 3, 9, 12] jogos [7, 3, 1, 3, 9, 9] — placar diverge entre RSSSF e ogol em Santa Cruz-PA x Paysandu (None-None x 0-3) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Fase final / -: Paysandu tabela [22, 14, 5, 3, 55, 25] jogos [22, 14, 5, 3, 52, 25] — placar diverge entre RSSSF e ogol em Santa Cruz-PA x Paysandu (None-None x 0-3) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Fase final / -: Santa Cruz-PA tabela [19, 10, 2, 7, 31, 27] jogos [19, 10, 2, 7, 31, 24] — placar diverge entre RSSSF e ogol em Santa Cruz-PA x Paysandu (None-None x 0-3) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Paysandu x Remo na 1st Phase sempre na mesma ordem) — ogol Remo 1-1 Paysandu (2013-02-24)
-- mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Remo x Paysandu na 1st Phase sempre na mesma ordem) — ogol Paysandu 2-1 Remo (2013-03-03)
+- mando invertido no ogol — RSSSF Paysandu 1-1 Remo, ogol Remo 1-1 Paysandu (2013-02-24); fica a RSSSF
+- mando invertido no ogol — RSSSF Remo 1-2 Paysandu, ogol Paysandu 2-1 Remo (2013-03-03); fica a RSSSF
 - placar diferente no ogol — Remo x Paragominas (2013-05-01): RSSSF 1-0, ogol 1-1; fica o da RSSSF
 
 ### 2014
 
-- tabela publicada x jogos — Segunda fase / -: Independente Tucuruí tabela [7, 1, 5, 1, 5, 6] jogos [14, 6, 5, 3, 17, 15] — a tabela conta 7 jogos e as fontes trazem 14
-- tabela publicada x jogos — Segunda fase / -: Gavião Kyikatejê tabela [7, 0, 5, 2, 6, 11] jogos [14, 4, 8, 2, 15, 14] — a tabela conta 7 jogos e as fontes trazem 14
-- tabela publicada x jogos — Segunda fase / -: Paysandu tabela [7, 4, 3, 0, 15, 6] jogos [24, 11, 10, 3, 47, 27] — a tabela conta 7 jogos e as fontes trazem 24
-- tabela publicada x jogos — Segunda fase / -: Remo tabela [7, 3, 4, 0, 13, 8] jogos [24, 11, 9, 4, 45, 27] — a tabela conta 7 jogos e as fontes trazem 24
-- tabela publicada x jogos — Segunda fase / -: Independente Tucuruí tabela [7, 4, 0, 3, 10, 10] jogos [23, 11, 5, 7, 30, 29] — a tabela conta 7 jogos e as fontes trazem 23
-- tabela publicada x jogos — Segunda fase / -: São Francisco-PA tabela [7, 3, 2, 2, 11, 9] jogos [16, 4, 7, 5, 17, 24] — a tabela conta 7 jogos e as fontes trazem 16
-- tabela publicada x jogos — Segunda fase / -: Cametá tabela [7, 2, 3, 2, 9, 12] jogos [16, 5, 5, 6, 17, 23] — a tabela conta 7 jogos e as fontes trazem 16
-- tabela publicada x jogos — Segunda fase / -: Paragominas tabela [7, 2, 0, 5, 8, 12] jogos [16, 4, 6, 6, 20, 23] — a tabela conta 7 jogos e as fontes trazem 16
-- tabela publicada x jogos — Segunda fase / -: Santa Cruz-PA tabela [7, 1, 3, 3, 12, 16] jogos [14, 1, 6, 7, 19, 29] — a tabela conta 7 jogos e as fontes trazem 14
-- tabela publicada x jogos — Segunda fase / -: Gavião Kyikatejê tabela [7, 0, 3, 4, 8, 13] jogos [21, 4, 11, 6, 23, 27] — a tabela conta 7 jogos e as fontes trazem 21
+- sem ocorrências
 
 ### 2015
 
-- tabela publicada x jogos — Segunda fase / -: Parauapebas tabela [4, 3, 0, 1, 6, 3] jogos [18, 8, 7, 3, 24, 12] — a tabela conta 4 jogos e as fontes trazem 18
-- tabela publicada x jogos — Segunda fase / Grupo A: Castanhal tabela [4, 0, 1, 3, 3, 8] jogos [9, 1, 5, 3, 10, 12] — a tabela conta 4 jogos e as fontes trazem 9
-- tabela publicada x jogos — Segunda fase / Grupo B: Tapajós tabela [4, 2, 1, 1, 5, 4] jogos [10, 4, 4, 2, 10, 11] — a tabela conta 4 jogos e as fontes trazem 10
-- tabela publicada x jogos — Segunda fase / Grupo B: Gavião Kyikatejê tabela [4, 1, 1, 2, 3, 8] jogos [9, 2, 5, 2, 7, 11] — a tabela conta 4 jogos e as fontes trazem 9
-- tabela publicada x jogos — Segunda fase / Grupo A: Remo tabela [5, 3, 1, 1, 10, 9] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo A: Parauapebas tabela [5, 2, 2, 1, 9, 6] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo A: Independente Tucuruí tabela [5, 2, 1, 2, 6, 7] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo A: São Francisco-PA tabela [5, 2, 1, 2, 9, 16] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo A: Castanhal tabela [5, 1, 2, 2, 6, 9] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo B: Paysandu tabela [5, 3, 0, 2, 14, 6] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo B: Paragominas tabela [5, 2, 2, 1, 7, 3] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo B: Cametá tabela [5, 2, 1, 2, 8, 9] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo B: Tapajós tabela [5, 1, 1, 3, 11, 12] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo B: Gavião Kyikatejê tabela [5, 0, 3, 2, 7, 10] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 4 jogos (ex.: Castanhal x Parauapebas, ogol 2015-03-17); fica a do ogol
 
 ### 2016

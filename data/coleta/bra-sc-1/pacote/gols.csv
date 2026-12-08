@@ -659,10 +659,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1982-0006,Figueirense,Jorge Carraro,,,normal,RSSSF
 1982-0006,Figueirense,Édson,,,normal,RSSSF
 1982-0010,Figueirense,Gersinho,,,normal,RSSSF
-1982-0277,Criciúma,Paulinho Cascavel,81,,normal,RSSSF
-1982-0294,Figueirense,Albeneir,45,,normal,RSSSF
-1982-0295,Joinville,Ademir,,,normal,RSSSF
-1982-0297,Marcílio Dias,Jorge,,,normal,RSSSF
+1982-0292,Figueirense,Albeneir,45,,normal,RSSSF
+1982-0293,Joinville,Ademir,,,normal,RSSSF
+1982-0295,Marcílio Dias,Jorge,,,normal,RSSSF
+1982-0304,Criciúma,Paulinho Cascavel,81,,normal,RSSSF
 1982-0306,Joinville,Zé Carlos Paulista,12,,penalti,RSSSF
 1988-0091,Brusque,Feb,24,,normal,RSSSF
 1988-0091,Brusque,Feb,988,,normal,RSSSF
@@ -777,17 +777,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0030,Avaí,Luciano,35,,normal,RSSSF
 2003-0030,Avaí,Luciano,67,,normal,RSSSF
 2003-0030,Avaí,Reinaldo,81,,normal,RSSSF
-2003-0031,Lages,Agnaldo,13,,normal,RSSSF
-2003-0031,Lages,Rivelino,26,,normal,RSSSF
-2003-0031,Lages,Rivelino,59,,normal,RSSSF
-2003-0031,Lages,Alex Ânderson,90,,normal,RSSSF
-2003-0032,Chapecoense,Ademir Sopa,73,,normal,RSSSF
-2003-0032,Caxias-SC,Fernando,10,,normal,RSSSF
-2003-0032,Caxias-SC,Régis,16,,normal,RSSSF
-2003-0032,Caxias-SC,Ailton,64,,normal,RSSSF
-2003-0033,Marcílio Dias,Junior,14,,normal,RSSSF
-2003-0033,Marcílio Dias,Robinho,32,,normal,RSSSF
-2003-0033,Atlético Alto Vale,Claudinei,60,,normal,RSSSF
+2003-0031,Chapecoense,Ademir Sopa,73,,normal,RSSSF
+2003-0031,Caxias-SC,Fernando,10,,normal,RSSSF
+2003-0031,Caxias-SC,Régis,16,,normal,RSSSF
+2003-0031,Caxias-SC,Ailton,64,,normal,RSSSF
+2003-0032,Marcílio Dias,Junior,14,,normal,RSSSF
+2003-0032,Marcílio Dias,Robinho,32,,normal,RSSSF
+2003-0032,Atlético Alto Vale,Claudinei,60,,normal,RSSSF
+2003-0033,Lages,Agnaldo,13,,normal,RSSSF
+2003-0033,Lages,Rivelino,26,,normal,RSSSF
+2003-0033,Lages,Rivelino,59,,normal,RSSSF
+2003-0033,Lages,Alex Ânderson,90,,normal,RSSSF
 2003-0034,Chapecoense,Mário Sérgio,15,,normal,RSSSF
 2003-0034,Chapecoense,Bill,44,,normal,RSSSF
 2003-0035,Lages,Juliano,31,,normal,RSSSF

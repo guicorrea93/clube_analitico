@@ -25,15 +25,23 @@ def aplicar(pasta: Path, ano, partidas: list, nome, log: list[str]) -> None:
     linhas = [r for r in ler(pasta) if r["temporada"] == str(ano)]
     if not linhas:
         return
-    por_chave = {(r["data_pacote"], r["mandante"], r["visitante"]): r for r in linhas}
+    # jogo sem data no pacote (data_pacote vazia): a chave leva o placar (o mesmo confronto pode ter mais de um jogo sem data)
+    # o mesmo confronto duas vezes no mesmo dia do pacote (Baiano 1943, jogos de dias diferentes com a mesma data): a chave
+    # também leva o placar
+    pares = [(r["data_pacote"], r["mandante"], r["visitante"]) for r in linhas]
+    chave = lambda d, m, v, pl: (d, m, v) if d and pares.count((d, m, v)) == 1 else (d, m, v, pl)
+    por_chave = {chave(r["data_pacote"], r["mandante"], r["visitante"], r["placar"]): r for r in linhas}
+    if len(por_chave) < len(linhas):
+        raise ValueError(f"{ano}: datas_corrigidas.csv com duas linhas para o mesmo jogo")
     usados = set()
     for p in partidas:
-        k = (p.data, nome(p.mandante), nome(p.visitante))
+        d, pm, pv, pl = p.data or "", nome(p.mandante), nome(p.visitante), f"{p.gm}-{p.gv}"
+        k = (d, pm, pv, pl) if (d, pm, pv, pl) in por_chave else chave(d, pm, pv, pl)
         r = por_chave.get(k)
-        if not r or k in usados:
+        # a linha com placar só vale para o jogo de mesmo placar (o outro jogo do confronto no mesmo dia fica como está;
+        # se nenhum jogo tiver o placar, a linha sobra e a importação para)
+        if not r or k in usados or (r["placar"] and r["placar"] != pl):
             continue
-        if r["placar"] and r["placar"] != f"{p.gm}-{p.gv}":
-            raise ValueError(f"{ano}: data corrigida com placar diferente no pacote: {k} {p.gm}-{p.gv} x {r['placar']}")
         usados.add(k)
         p.data = r["data_certa"]
     faltam = [k for k in por_chave if k not in usados]

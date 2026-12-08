@@ -5,11 +5,11 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 110, de 1914 a 2026; sem nenhum jogo: 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1959, 1960, 1961, 1962.
-- **Jogos:** 3755; **gols:** 10594; **gols com autor:** 2784 (26%); **cartões:** 0.
+- **Jogos:** 3755; **gols:** 10594; **gols com autor:** 2787 (26%); **cartões:** 0.
 - **Clubes:** 47; **artilheiros:** 71 temporadas com artilheiro (86 linhas, com empates).
 - **Classificação final:** 67 temporadas; **rodada a rodada:** 25 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1373 linhas.
-- **No banco (`db/futebol.db`):** sim (110 edições, 3756 jogos).
+- **No banco (`db/futebol.db`):** sim (110 edições, 3755 jogos).
 - **Observação da competição:** 1ª divisão do Amazonas, de 1914 a 2026 (não houve campeonato de 1924 a 1926). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
 ## 2. Fontes e regras
@@ -156,7 +156,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1916: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1917: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1918: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
-- 1919: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
+- 1919: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; vice em dúvida: o Futebol Nacional dá o Amazonas SC (achado BRAM1-003 da revisão de 03/12)
 - 1920: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1921: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; vice pela tabela ano a ano da Wikipédia (Luso); a tabela de títulos por clube do mesmo artigo dá o Nacional
 - 1922: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
@@ -193,9 +193,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1956: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1957: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1959: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
-- 1960: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; vice pela tabela ano a ano da Wikipédia (Auto Esporte); a tabela de títulos por clube não traz vice
+- 1960: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; vice pela tabela ano a ano da Wikipédia (Auto Esporte); a tabela de títulos por clube não traz vice; vice em dúvida: o Futebol Nacional e a Wikipédia em inglês dão o América (achado BRAM1-003 da revisão de 03/12)
 - 1961: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1962: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
+- 2001: o jogo América x Sul América de 03/05, abandonado aos 50' por falta de luz (1-0), foi refeito em 09/05 (1-2); fica só o jogo refeito (RSSSF; achado BRAM1-002 da revisão de 03/12)
 
 ## 6. Campeões, acessos, rebaixados e punições
 
@@ -249,7 +250,13 @@ Registradas nos módulos de `coleta/bra-am-1/`; cada uma também aparece no rela
 - **1937:** vice pela tabela ano a ano da Wikipédia (União Esportiva Portuguesa); a tabela de títulos por clube do mesmo artigo dá o Fast Clube
 - **1940:** vice pela tabela ano a ano da Wikipédia (Fast Clube); a tabela de títulos por clube do mesmo artigo dá o Nacional
 - **1947:** vice pela tabela ano a ano da Wikipédia (Tijuca); a tabela de títulos por clube do mesmo artigo dá o Fast Clube
-- **1960:** vice pela tabela ano a ano da Wikipédia (Auto Esporte); a tabela de títulos por clube não traz vice
+- **1960:** vice pela tabela ano a ano da Wikipédia (Auto Esporte); a tabela de títulos por clube não traz vice; vice em dúvida: o Futebol Nacional e a Wikipédia em inglês dão o América (achado BRAM1-003 da revisão de 03/12)
+- **1919:** vice em dúvida: o Futebol Nacional dá o Amazonas SC (achado BRAM1-003 da revisão de 03/12)
+- **2001:** o jogo América x Sul América de 03/05, abandonado aos 50' por falta de luz (1-0), foi refeito em 09/05 (1-2); fica só o jogo refeito (RSSSF; achado BRAM1-002 da revisão de 03/12)
+
+### Jogos anulados (`importar.JOGOS_ANULADOS`)
+
+- **2001 · América · Sul América · None · None:** abandonado aos 50' por falta de luz (1-0) e refeito em 09/05 (BRAM1-002)
 
 ### Fases da página renomeadas (por temporada) (`rsssf_am1.FASE_ANO`)
 

@@ -69,7 +69,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1973 | RSSSF | 10 | 134 (0) | 276 | 0 | 2 / 2 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 | RSSSF | 7 | 17 (0) | 35 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1975 | RSSSF | 13 | 213 (0) | 498 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1976 | RSSSF | 15 | 134 (0) | 282 | 0 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1976 | RSSSF | 15 | 143 (0) | 286 | 0 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1977 | RSSSF | 20 | 373 (0) | 839 | 0 | 9 / 5 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1978 | RSSSF | 17 | 347 (0) | 671 | 653 | 6 / 12 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1979 | RSSSF | 14 | 47 (0) | 100 | 0 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -84,7 +84,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1988 | RSSSF | 12 | 173 (0) | 372 | 12 | 0 / 2 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 | RSSSF | 12 | 206 (0) | 372 | 0 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1990 | RSSSF | 12 | 117 (0) | 127 | 0 | 0 / 5 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1991 | RSSSF | 14 | 332 (0) | 688 | 0 | 7 / 2 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1991 | RSSSF | 14 | 332 (0) | 688 | 0 | 8 / 1 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1992 | RSSSF | 14 | 196 (0) | 389 | 0 | 0 / 0 | Brusque | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1993 | RSSSF | 14 | 185 (0) | 410 | 0 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF | 14 | 263 (0) | 701 | 0 | 4 / 2 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -436,6 +436,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
 - Operário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Operário-SC)
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
+- 2 datas corrigidas (datas_corrigidas.csv; ex.: Cruzeiro-SC x Ferroviário-SC 1955-02-06 -> 1955-02-13, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 
 ### 1955
 
@@ -473,6 +474,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Juventus — clube que o ogol não tem; entra só pela RSSSF
 - Sadia — clube que o ogol não tem; entra só pela RSSSF
 - Ypiranga — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ypiranga-SC)
+- 7 datas corrigidas (datas_corrigidas.csv; ex.: Sadia x Carlos Renaux 1957-03-16 -> 1958-03-16, Futebol Nacional (a fase final de 1957 foi em 1958; a página não traz o ano; BRASC1-006))
 
 ### 1958
 
@@ -486,6 +488,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Carlos Renaux — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Carlos Renaux)
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Baependi x Marcílio Dias 1959-01-25 -> 1959-02-01, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 - vencedor da final pelos jogos (Marcílio Dias) diferente do campeão oficial (Hercílio Luz); fica o oficial
 
 ### 1959
@@ -968,7 +971,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Palmitos — clube que o ogol não tem; entra só pela RSSSF
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
-- 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 
 ### 1977
 
@@ -1173,10 +1175,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1982
 
-- tabela publicada x jogos — 1º Turno - Fase final / -: Joinville tabela [6, 3, 3, 0, 11, 6] jogos [49, 23, 13, 13, 55, 35] — a tabela conta 6 jogos e as fontes trazem 49
-- tabela publicada x jogos — 1º Turno - Fase final / -: Marcílio Dias tabela [6, 2, 4, 0, 8, 6] jogos [65, 25, 23, 17, 75, 63] — a tabela conta 6 jogos e as fontes trazem 65
-- tabela publicada x jogos — 1º Turno - Fase final / -: Criciúma tabela [6, 2, 1, 3, 8, 9] jogos [54, 23, 16, 15, 67, 55] — a tabela conta 6 jogos e as fontes trazem 54
-- tabela publicada x jogos — 1º Turno - Fase final / -: Avaí tabela [6, 0, 2, 4, 4, 9] jogos [59, 24, 16, 19, 74, 56] — a tabela conta 6 jogos e as fontes trazem 59
+- tabela publicada x jogos — 1º Turno - Fase final / -: Criciúma tabela [6, 2, 1, 3, 8, 9] jogos [6, 2, 1, 3, 7, 9] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Carlos Renaux
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Chapecoense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Criciuma
@@ -1398,6 +1397,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Prospera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
 - Próspera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
+- 10 datas corrigidas (datas_corrigidas.csv; ex.: Marcílio Dias x Joinville 1989-05-14 -> 1989-05-31, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 - vencedor da final pelos jogos (Joinville) diferente do campeão oficial (Criciúma); fica o oficial
 
@@ -1476,11 +1476,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1991
 
-- tabela publicada x jogos — Primeira fase / Grupo 5: Caçadorense tabela [6, 2, 2, 2, 8, 10] jogos [10, 3, 3, 4, 12, 17] — a tabela conta 6 jogos e as fontes trazem 10
-- tabela publicada x jogos — Primeira fase / Grupo 5: Juventus-SC tabela [6, 1, 3, 2, 8, 8] jogos [8, 2, 4, 2, 12, 10] — a tabela conta 6 jogos e as fontes trazem 8
-- tabela publicada x jogos — Primeira fase / Grupo 5: Marcílio Dias tabela [6, 2, 1, 3, 7, 10] jogos [8, 3, 1, 4, 10, 12] — a tabela conta 6 jogos e as fontes trazem 8
-- tabela publicada x jogos — Segunda fase / -: Chapecoense tabela [26, 11, 10, 5, 36, 28] jogos [25, 10, 10, 5, 34, 27] — a tabela conta 26 jogos e as fontes trazem 25
-- tabela publicada x jogos — Segunda fase / -: Araranguá tabela [26, 11, 6, 9, 30, 22] jogos [25, 11, 6, 8, 29, 20] — a tabela conta 26 jogos e as fontes trazem 25
+- tabela publicada x jogos — Terceira fase / -: Chapecoense tabela [26, 11, 10, 5, 36, 28] jogos [25, 10, 10, 5, 34, 27] — a tabela conta 26 jogos e as fontes trazem 25
+- tabela publicada x jogos — Terceira fase / -: Araranguá tabela [26, 11, 6, 9, 30, 22] jogos [25, 11, 6, 8, 29, 20] — a tabela conta 26 jogos e as fontes trazem 25
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Araranguá
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Brusque
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Chapecoense
@@ -1950,7 +1947,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2003
 
 - tabela publicada x jogos — Primeira fase / Grupo B: Chapecoense tabela [10, 6, 1, 3, 15, 13] jogos [10, 5, 1, 4, 15, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- ano errado na data da RSSSF — Tiradentes-SC 0-4 Lages: RSSSF 2003-01-23, ogol 2002-01-23; fica a do ogol
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Figueirense
 
 ### 2004

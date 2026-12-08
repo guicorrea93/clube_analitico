@@ -6,10 +6,10 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 - **Edições:** 114, de 1908 a 2026; sem nenhum jogo: 1910, 1915, 1916, 1918, 1919, 1925, 1926, 1927, 1928, 1930, 1931, 1932, 1933, 1934, 1936, 1940, 1941, 1943, 1944, 1945, 1948, 1949, 1950, 1951, 1954, 1955, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1971.
 - **Jogos:** 4664; **gols:** 13262; **gols com autor:** 3581 (27%); **cartões:** 0.
-- **Clubes:** 66; **artilheiros:** 74 temporadas com artilheiro (84 linhas, com empates).
-- **Classificação final:** 76 temporadas; **rodada a rodada:** 22 temporadas.
+- **Clubes:** 67; **artilheiros:** 74 temporadas com artilheiro (84 linhas, com empates).
+- **Classificação final:** 76 temporadas; **rodada a rodada:** 28 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2250 linhas.
-- **No banco (`db/futebol.db`):** sim (114 edições, 4765 jogos).
+- **No banco (`db/futebol.db`):** sim (114 edições, 4664 jogos).
 - **Observação da competição:** 1ª divisão do Pará, de 1908 a 2026 (não houve campeonato em 1909, 1911, 1912, 1935 e 1946). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
 ## 2. Fontes e regras
@@ -22,8 +22,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 251 tabelas fecham com os jogos e 133 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1914, 1917, 1923, 1968, 1970, 1972, 1973, 1974, 1975, 1977, 1978, 1979, 1981, 1982, 1983, 1984, 1986, 1988, 1989, 1991, 1993, 1996, 1997, 1998, 1999, 2001, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2018.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 271 tabelas fecham com os jogos e 113 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1914, 1917, 1923, 1968, 1970, 1972, 1973, 1974, 1975, 1977, 1978, 1979, 1981, 1982, 1983, 1984, 1986, 1988, 1989, 1991, 1993, 1996, 1997, 1998, 1999, 2001, 2003, 2005, 2006, 2007, 2008, 2012, 2013, 2016, 2018.
 - Temporadas sem tabela para conferir: 1910, 1915, 1916, 1918, 1919, 1920, 1921, 1922, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1936, 1937, 1938, 1939, 1940, 1941, 1943, 1944, 1945, 1948, 1949, 1950, 1951, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1971, 1992, 1994, 2000, 2025.
 - Temporadas com menos jogos do que o ogol: nenhuma.
 
@@ -170,19 +170,17 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1998: 2 grupos + pontos corridos + mata-mata
 - 1999: 2 grupos + mata-mata + pontos corridos + mata-mata
 - 2000 a 2003: pontos corridos + mata-mata
-- 2004 a 2006: pontos corridos
-- 2007: pontos corridos + mata-mata
-- 2008: pontos corridos
-- 2009 a 2011: pontos corridos + mata-mata
-- 2012: pontos corridos + mata-mata + pontos corridos + mata-mata
-- 2013 a 2014: pontos corridos + mata-mata
-- 2015: 2 grupos + mata-mata
+- 2004: pontos corridos
+- 2005: pontos corridos + 2 grupos + mata-mata + 2 grupos + mata-mata
+- 2006: pontos corridos + 2 grupos + mata-mata
+- 2007 a 2014: pontos corridos + mata-mata + pontos corridos + mata-mata
+- 2015: 2 grupos + mata-mata + pontos corridos + mata-mata
 - 2016: 2 grupos + pontos corridos + mata-mata
 - 2017 a 2024: pontos corridos + mata-mata
 - 2025: 2 grupos + mata-mata
 - 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Primeira fase (50); Final (41); Segunda fase (36); Fase final (19); Terceira fase (17); 1º Turno (15); Fase única (14); 2º Turno (14); 3º Turno (5); Semifinal (5); 1º Turno - Final (4); 2º Turno - Final (3); Quarta fase (3); 1º Turno - Segunda fase (3); 2º Turno - Segunda fase (3); Quartas de final (3); 3º Turno - Final (2); 3º Turno - Desempate (1); Desempate (1); 1º Turno - Fase final (1); 2º Turno - Fase final (1); Mata-mata (1); 2º Turno - Semifinal (1); 3º Turno - Semifinal (1).
+**Fases que aparecem** (número de temporadas): Final (43); Primeira fase (39); Segunda fase (33); 1º Turno (25); 2º Turno (25); Terceira fase (17); Fase final (16); Fase única (14); 2º Turno - Final (13); 1º Turno - Final (12); Fase preliminar (10); 2º Turno - Semifinal (9); 1º Turno - Semifinal (7); 3º Turno (6); Semifinal (4); 3º Turno - Final (3); Quarta fase (3); 1º Turno - Segunda fase (3); 2º Turno - Segunda fase (3); Quartas de final (3); 3º Turno - Semifinal (2); 3º Turno - Desempate (1); Desempate (1); 1º Turno - Fase final (1); 2º Turno - Fase final (1); Mata-mata (1).
 
 **Observações das edições:**
 
@@ -280,6 +278,10 @@ Registradas nos módulos de `coleta/bra-pa-1/`; cada uma também aparece no rela
 - **Vênus:** 3526
 - **Independente:** 3289
 - **Sport Club:** rs:Sport Club do Pará
+
+### Nomes ambíguos casados à mão, por temporada (`importar.NOME_ANO`)
+
+- **1977 · Internacional:** [rs:Internacional (Alenquer)] EC Internacional, de Alenquer
 
 ### Grafias erradas da página (texto escaneado) (`rsssf_pa1.GRAFIAS`)
 

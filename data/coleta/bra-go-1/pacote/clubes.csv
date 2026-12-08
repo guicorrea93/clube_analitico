@@ -1,5 +1,5 @@
 clube,regiao,cidade,pais,nomes_fonte
-ABG,GO,,BRA,rsssf:ABG:1947-1948
+ABG,GO,Goiânia,BRA,rsssf:ABG:1947-1948|rsssf:Independente:1948
 Agro EC,GO,Ouvidor,BRA,ogol:ABECAT Ouvidorense:2026|ogol:Agro EC:2025|rsssf:ABECAT:2025
 América-GO,GO,,BRA,rsssf:AMÉRICA:1986-1992|rsssf:América:1959-1997
 Anapolina,GO,Anápolis,BRA,ogol:Anapolina:1999-2026|rsssf:ANAPOLINA:1983-1992|rsssf:Anapolina:1948-2020
@@ -8,9 +8,9 @@ Aparecida-GO,GO,,BRA,rsssf:Aparecida:2000
 Aparecidense,GO,Aparecida de Goiânia,BRA,ogol:Aparecidense:2005-2026|rsssf:Aparecidense:1997-2025
 Atlético-GO,GO,Goiânia,BRA,ogol:Atlético Goianiense:1999-2026|rsssf:ATLÉTICO:1973-1992|rsssf:Atlético:1944-2025
 Bom Jesus EC,GO,Bom Jesus de Goiás,BRA,ogol:Bom Jesus EC:1999|rsssf:Bom Jesus:1997-1999
-Botafogo de Goiânia,GO,,BRA,rsssf:Botafogo/G:1948-1954|rsssf:Sírio Libanês:1955-1959
+Botafogo de Buriti Alegre,GO,,BRA,rsssf:Botafogo/BA:1962-1964
+Botafogo de Goiânia,GO,Goiânia,BRA,rsssf:Botafogo/G:1948-1954|rsssf:Sírio Libanês:1955-1959
 Botafogo-GO,GO,,BRA,rsssf:Botafogo:1949
-Botafogo/BA,GO,,BRA,rsssf:Botafogo/BA:1962-1964
 CRAC,GO,Catalão,BRA,ogol:CRAC:1999-2026|rsssf:C.R.A.C:1995|rsssf:CRAC:1967-2025|rsssf:Crac:1981-1982
 Caldas,GO,Caldas Novas,BRA,ogol:Caldas:2001|rsssf:Caldas:1993-2001
 Caldas Novas,GO,Caldas Novas,BRA,ogol:Caldas Novas:2015|rsssf:Caldas Novas:2015
@@ -28,7 +28,7 @@ Goiás,GO,Goiânia,BRA,ogol:Goiás:1999-2026|rsssf:GOIÁS:1973-1992|rsssf:Goiás
 Goiânia,GO,Goiânia,BRA,ogol:Goiânia:1999-2025|rsssf:GOIÂNIA:1973-1990|rsssf:Goiânia:1944-2025
 Grêmio Anapolino,GO,,BRA,rsssf:G. Anapolino:1970|rsssf:Gr. Anapolino:1971|rsssf:Grêmio Anapolino:1970-1971
 Grêmio Anápolis,GO,Anápolis,BRA,ogol:Grémio Inhumense:2001-2005|ogol:Grêmio Anápolis:2006-2023|rsssf:Gr. Anápolis:2013|rsssf:Grêmio Anápolis:2006-2023|rsssf:Grêmio Inhumense:2002-2005|rsssf:Gr�mio Inhumense:2001
-Independente-GO,GO,,BRA,rsssf:Independente:1948-1974
+Independente-GO,GO,Goiás,BRA,rsssf:Independente:1974
 Inhumas,GO,Inhumas,BRA,ogol:Inhumas:2023-2026|rsssf:INHUMAS:1992|rsssf:Inhumas:1947-2025
 Ipiranga-GO,GO,,BRA,rsssf:Ipiranga:1953-1978
 Iporá,GO,Iporá,BRA,ogol:Iporá:2017-2024|rsssf:Iporá:2017-2024
@@ -53,9 +53,8 @@ Rioverdense,GO,Rio Verde,BRA,ogol:Rioverdense:1999-2007|rsssf:Rioverdense:1999-2
 Santa Helena,GO,Santa Helena de Goiás,BRA,ogol:Santa Helena:2001-2011|rsssf:SANTA HELENA:1973-1992|rsssf:Santa Helena:1970-2011
 Santa Rita-GO,GO,,BRA,rsssf:Santa Rita:1959-1962
 São Francisco-GO,GO,,BRA,rsssf:São Francisco:1953
-São Luís,GO,,BRA,rsssf:São Luís:1970
-São Luís/G,GO,,BRA,rsssf:São Luís/G:1955-1957
-São Luís/SLMB,GO,,BRA,rsssf:São Luís/SLMB:1964
+São Luís,GO,São Luís de Montes Belos,BRA,rsssf:São Luís:1970|rsssf:São Luís/SLMB:1964
+São Luís de Goiânia,GO,,BRA,rsssf:São Luís/G:1955-1957
 São Paulo-GO,GO,,BRA,rsssf:São Paulo:1956-1957
 Trindade,GO,Trindade,BRA,ogol:Trindade:2007-2016|rsssf:Trindade:2007-2016
 União Inhumas,GO,Inhumas,BRA,ogol:União Inhumas:2001|rsssf:U.Inhumas:2000|rsssf:União Inhumas:2000-2001

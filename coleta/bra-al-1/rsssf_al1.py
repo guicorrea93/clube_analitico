@@ -888,3 +888,20 @@ if __name__ == "__main__":
         if len(alvo) == 1:
             for e in erros[:60]:
                 print("   ", e)
+
+
+def _al2022(t: str) -> str:
+    """2022 (BRAL1-004): os pênaltis da semifinal de 06/04 vinham numa linha de jogo ("APÓS OS PENALTIS" / "CSA 2-4 CRB"),
+    e os títulos "DISPUTA 3° LUGAR" e "SELETIVA COPA DO BRASIL" não eram lidos como fase (os jogos ficavam na semifinal e na
+    final). A seletiva para a Copa do Brasil entra como "Torneio extra" (fora do alcance; o Futebol Nacional a dá como
+    3ª fase)."""
+    a = re.search(r"(CSA\s+0-1\s+CRB)[ \t]*\n\s*APÓS OS PENALTIS\s*\n\s*CSA 2-4 CRB", t)
+    assert a and "DISPUTA 3° LUGAR" in t and "SELETIVA COPA DO BRASIL" in t, "al2022: o texto da página mudou"
+    t = t[:a.start()] + a[1] + "  [pen 2-4]" + t[a.end():]
+    return t.replace("DISPUTA 3° LUGAR", "Third Place Playoff").replace("SELETIVA COPA DO BRASIL",
+                                                                       "Torneio Seletiva Copa do Brasil")
+
+
+rsssf.CORRECOES.setdefault(pagina_rsssf("2022"), []).append(
+    (_al2022, None, "pênaltis numa linha de jogo; 3º lugar e seletiva sem título de fase (BRAL1-004)"))
+FASE_ANO.setdefault("2022", {})["Torneio Seletiva Copa do Brasil"] = "Torneio extra"

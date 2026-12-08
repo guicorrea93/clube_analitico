@@ -36,6 +36,17 @@ MANUAL_DB: dict[str, tuple[str, str]] = {
 }
 # código do ogol -> nome de exibição de clube novo (quando o nome curto do ogol não serve ou confunde), com o motivo
 MANUAL_NOVO: dict[str, tuple[str, str]] = {
+    'rs-rs1-15-de-novembro-d-pedrito': ('15 de Novembro (Dom Pedrito)', '"15 de Novembro - D. Pedrito" na página (1927); troca de nome com o ok do Guilherme em 04/12/2026'),
+    '102452': ('Armour', '"Armour (Particulares)": o Armour, de Santana do Livramento; troca de nome com o ok do Guilherme em 04/12/2026'),
+    'rs-rs1-brasil-julio-de-castilhos': ('Brasil (Júlio de Castilhos)', '"Brasil - Júlio de Castilhos" na página (1928); troca de nome com o ok do Guilherme em 04/12/2026'),
+    'rs-rs1-cruzeiro-do-sul-jaguarao': ('Cruzeiro do Sul (Jaguarão)', '"Cruzeiro do Sul - Jaguarão" na página (1934); troca de nome com o ok do Guilherme em 04/12/2026'),
+    'rs-rs1-gen-osorio-rio-grande': ('General Osório (Rio Grande)', '"Gen. Osório - Rio Grande" na página (1925); troca de nome com o ok do Guilherme em 04/12/2026'),
+    "rs-rs1-general-osorio": ("General Osório (Jaguarão)", "Grêmio Sportivo General Osório, de Jaguarão (1935): não é o de Rio Grande; troca de nome com o ok do Guilherme em 04/12/2026"),
+    'rs-rs1-gremio-e-7o-ri-sm': ('Grêmio 7º RI (Santa Maria)', '"Grêmio E. 7º RI - SM" na página (1934); troca de nome com o ok do Guilherme em 04/12/2026'),
+    'rs-rs1-juventude-gup': ('Juventude (Guaporé)', '"Juventude-gup" na página de 1976 ("Juventude-gup  Guaporé"); troca de nome com o ok do Guilherme em 04/12/2026'),
+    'rs-rs1-rio-branco-stv': ('Rio Branco (Santa Vitória do Palmar)', '"Rio Branco - STV" / "Rio Branco - Sta. Vitoria do Palmar" (1939); troca de nome com o ok do Guilherme em 04/12/2026'),
+    'rs-rs1-tabajara-erechim': ('Tabajara (Erechim)', '"Tabajara - Erechim" na página (1926); troca de nome com o ok do Guilherme em 04/12/2026'),
+    'rs-rs1-italo-brasileiro': ('Italo-Brasileiro', '"Italo-Brasileiro -" na página (1927), sem a cidade; troca de nome com o ok do Guilherme em 04/12/2026'),
     "68358": ("Corinthians Prudente", "EC Corinthians de Presidente Prudente (1996): não é o Corinthians paulistano do banco"),
     "45210": ("Maringá", "Maringá FC fundado em 2010 (Copa do Brasil 2025): não é o GE Maringá do banco"),
     "241210": ("Maringá FC 1995", "Maringá FC fundado em 1995 (Copa do Brasil 1997): outro clube, nome como no ogol"),
@@ -191,7 +202,8 @@ def exibicao() -> dict[str, dict]:
     for i, f in fs.items():
         if i in reg and i not in MANUAL_DB and i not in MANUAL_NOVO:   # nome já dado antes (em qualquer coleta): não muda mais
             r = reg[i]
-            saida[i] = {"clube": r["clube"], "uf": r["uf"], "cidade": r["cidade"], "no_banco": r["clube"] in banco(),
+            saida[i] = {"clube": r["clube"], "uf": r["uf"],
+                        "cidade": registro.FICHA_COMUM.get(i, ({}, ""))[0].get("cidade") or r["cidade"], "no_banco": r["clube"] in banco(),
                         "nome_completo": f.get("nome_completo")}
             continue
         nb = _no_banco(f)

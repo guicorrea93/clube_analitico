@@ -189,7 +189,8 @@ def exibicao() -> dict[str, dict]:
     for i, f in fs.items():
         if i in reg and i not in MANUAL_DB and i not in MANUAL_NOVO:   # nome já dado antes (em qualquer coleta): não muda mais
             r = reg[i]
-            saida[i] = {"clube": r["clube"], "uf": r["uf"], "cidade": r["cidade"], "no_banco": r["clube"] in banco(),
+            saida[i] = {"clube": r["clube"], "uf": r["uf"],
+                        "cidade": registro.FICHA_COMUM.get(i, ({}, ""))[0].get("cidade") or r["cidade"], "no_banco": r["clube"] in banco(),
                         "nome_completo": f.get("nome_completo")}
             continue
         nb = _no_banco(f)

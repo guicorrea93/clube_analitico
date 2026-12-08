@@ -5,11 +5,11 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 129, de 1906 a 2026.
-- **Jogos:** 14125; **gols:** 44424; **gols com autor:** 3383 (8%); **cartões:** 0.
-- **Clubes:** 83; **artilheiros:** 119 temporadas com artilheiro (128 linhas, com empates).
-- **Classificação final:** 129 temporadas; **rodada a rodada:** 28 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 2894 linhas.
-- **No banco (`db/futebol.db`):** sim (129 edições, 14144 jogos).
+- **Jogos:** 14054; **gols:** 44200; **gols com autor:** 3383 (8%); **cartões:** 0.
+- **Clubes:** 84; **artilheiros:** 119 temporadas com artilheiro (128 linhas, com empates).
+- **Classificação final:** 129 temporadas; **rodada a rodada:** 30 temporadas.
+- **Tabelas publicadas guardadas para conferência:** 2878 linhas.
+- **No banco (`db/futebol.db`):** sim (129 edições, 14125 jogos).
 - **Observação da competição:** 1ª divisão do Rio de Janeiro, de 1906 a 2026: até 1959 o campeonato do Distrito Federal (a cidade do Rio), de 1960 a 1974 o do estado da Guanabara e, depois da fusão de 1975, o do estado do Rio de Janeiro. Nos anos de ligas rivais (1912, 1924, 1933-1936) cada torneio reconhecido é uma edição ("1933 AMEA", "1933 LCF"); 1979 teve o campeonato normal e o Especial.
 
 ## 2. Fontes e regras
@@ -22,8 +22,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 222 tabelas fecham com os jogos e 128 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1906, 1907, 1909, 1910, 1912 AFRJ, 1913, 1916, 1917, 1918, 1919, 1921, 1922, 1923, 1924 LMDT, 1926, 1928, 1929, 1930, 1931, 1932, 1933 LCF, 1934 AMEA, 1935 FMD, 1935 LCF, 1938, 1941, 1946, 1948, 1953, 1955, 1958, 1959, 1961, 1963, 1970, 1971, 1973, 1974, 1975, 1976, 1977, 1979, 1979 Especial, 1980, 1981, 1983, 1985, 1986, 1987, 1988, 1990, 1991, 1992, 1993, 1995, 1996, 1997, 1998, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2009, 2010, 2011, 2012, 2013, 2017, 2022, 2024.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 229 tabelas fecham com os jogos e 119 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1906, 1907, 1909, 1910, 1912 AFRJ, 1913, 1916, 1917, 1918, 1919, 1921, 1922, 1923, 1924 LMDT, 1926, 1928, 1929, 1930, 1931, 1932, 1933 LCF, 1934 AMEA, 1935 FMD, 1935 LCF, 1938, 1941, 1946, 1948, 1953, 1955, 1958, 1959, 1961, 1963, 1970, 1971, 1973, 1974, 1975, 1976, 1977, 1979, 1979 Especial, 1980, 1981, 1983, 1985, 1986, 1987, 1988, 1990, 1991, 1992, 1993, 1995, 1997, 1998, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2009, 2010, 2011, 2012, 2013, 2022, 2024.
 - Temporadas sem tabela para conferir: 1911, 1912 LMSA, 1915, 1925, 1933 AMEA, 1934 LCF, 1940, 1944, 2018, 2020, 2025, 2026.
 - Temporadas com menos jogos do que o ogol: 1910 (28 de 30), 1912 AFRJ (27 de 30), 1912 LMSA (55 de 56), 1924 LMDT (153 de 156), 1931 (112 de 113), 1934 AMEA (39 de 41), 2011 (126 de 132), 2012 (128 de 134).
 
@@ -35,19 +35,19 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|
 | 1900s | 103 | 100% | 10% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1910s | 595 | 99% | 12% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1920s | 1081 | 100% | 10% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1920s | 1071 | 100% | 10% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1930s | 1129 | 100% | 11% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 1065 | 100% | 9% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1950s | 1335 | 94% | 8% | 10% | 0% | 0% | 0% | 7% | 0.0 |
+| 1950s | 1312 | 96% | 8% | 10% | 0% | 0% | 0% | 8% | 0.0 |
 | 1960s | 1158 | 100% | 2% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 1618 | 100% | 2% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 1491 | 98% | 4% | 18% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 1696 | 92% | 1% | 37% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 1483 | 99% | 4% | 18% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 1666 | 92% | 2% | 36% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1057 | 100% | 60% | 93% | 0% | 0% | 0% | 6% | 0.0 |
 | 2010s | 1208 | 100% | 100% | 89% | 0% | 0% | 0% | 74% | 0.0 |
 | 2020s | 589 | 100% | 100% | 61% | 0% | 0% | 0% | 27% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 13542; ogol: 583.
+**Fonte de cada jogo:** RSSSF Brasil: 13520; ogol: 534.
 
 ## 5. Formato ao longo do tempo
 
@@ -188,19 +188,23 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2013: pontos corridos + mata-mata + 2 grupos + mata-mata
 - 2014 a 2015: pontos corridos + mata-mata
 - 2016: pontos corridos + 2 grupos + mata-mata
-- 2017: pontos corridos
-- 2018: pontos corridos + 2 grupos + pontos corridos + mata-mata
-- 2019: pontos corridos + 2 grupos + pontos corridos
-- 2020: pontos corridos + 2 grupos + pontos corridos + mata-mata
-- 2021 a 2026: pontos corridos + mata-mata
+- 2017: pontos corridos + mata-mata + pontos corridos + mata-mata + pontos corridos + mata-mata
+- 2018 a 2019: pontos corridos + 2 grupos + mata-mata + pontos corridos + mata-mata + pontos corridos + mata-mata
+- 2020: pontos corridos + mata-mata + 2 grupos + mata-mata + pontos corridos + mata-mata
+- 2021 a 2025: pontos corridos + mata-mata
+- 2026: pontos corridos + mata-mata + pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): 1º Turno (63); 2º Turno (59); Fase única (48); Final (31); Primeira fase (23); Fase final (16); 2º Turno - Final (14); 1º Turno - Final (13); Semifinal (13); 3º Turno (12); 2º Turno - Semifinal (11); 1º Turno - Semifinal (10); Fase preliminar (7); Segunda fase (6); Torneio de rebaixamento (3); Taça Rio - Semifinal (2); Taça Rio - Final (2); 4º Turno (1); Desempate do vice (1); Terceira fase (1); Quartas de final (1).
+**Fases que aparecem** (número de temporadas): 1º Turno (64); 2º Turno (61); Fase única (48); Final (31); Primeira fase (20); 2º Turno - Final (18); 1º Turno - Final (17); Fase final (16); 2º Turno - Semifinal (15); 1º Turno - Semifinal (14); Semifinal (13); 3º Turno (12); Fase preliminar (9); Torneio de rebaixamento (7); Segunda fase (5); Taça Rio - Semifinal (4); Taça Rio - Final (4); 4º Turno (1); Desempate do vice (1); Terceira fase (1); Torneio extra (1); Quartas de final (1).
 
 **Observações das edições:**
 
 - 1907: título dividido entre Fluminense e Botafogo: terminaram empatados, a LMSA acabou sem decidir e a FERJ declarou os dois campeões em 1996 (D-07); sem vice
+- 1908: artilheiro pela lista da RSSSF: Edwin Cox (Fluminense), 12 gols; o Futebol Nacional dá 11 (BRARJ1-017)
+- 1934 AMEA: artilheiro pela lista da RSSSF: Bianco (Andarahy), 18 gols; o Futebol Nacional dá 17 (BRARJ1-017)
+- 1935 FMD: artilheiro pela lista da RSSSF: Ladislau (Bangu), 19 gols; o Futebol Nacional dá 18 (BRARJ1-017)
 - 1937: torneio da LFRJ, a liga da pacificação (FMD e LCF juntas); o da FMD, que parou no meio, é a edição "1937 FMD"
 - 1937 FMD: torneio inacabado: parou na 8ª rodada (26 jogos) com a pacificação das ligas; a FMD proclamou o São Cristóvão campeão (invicto, 7 vitórias em 7 jogos) em 03/09/1937, e a FERJ homologou o título em dezembro de 2023
+- 2015: artilheiro pela lista da RSSSF: Fred (Fluminense), 12 gols; o Futebol Nacional dá 11 (BRARJ1-017)
 
 ## 6. Campeões, acessos, rebaixados e punições
 
@@ -239,9 +243,22 @@ Registradas nos módulos de `coleta/bra-rj-1/`; cada uma também aparece no rela
 
 ### Observações das edições (`importar.OBS_EDICAO`)
 
+- **2015:** artilheiro pela lista da RSSSF: Fred (Fluminense), 12 gols; o Futebol Nacional dá 11 (BRARJ1-017)
+- **1935 FMD:** artilheiro pela lista da RSSSF: Ladislau (Bangu), 19 gols; o Futebol Nacional dá 18 (BRARJ1-017)
+- **1934 AMEA:** artilheiro pela lista da RSSSF: Bianco (Andarahy), 18 gols; o Futebol Nacional dá 17 (BRARJ1-017)
+- **1908:** artilheiro pela lista da RSSSF: Edwin Cox (Fluminense), 12 gols; o Futebol Nacional dá 11 (BRARJ1-017)
 - **1907:** título dividido entre Fluminense e Botafogo: terminaram empatados, a LMSA acabou sem decidir e a FERJ declarou os dois campeões em 1996 (D-07); sem vice
 - **1937:** torneio da LFRJ, a liga da pacificação (FMD e LCF juntas); o da FMD, que parou no meio, é a edição "1937 FMD"
 - **1937 FMD:** torneio inacabado: parou na 8ª rodada (26 jogos) com a pacificação das ligas; a FMD proclamou o São Cristóvão campeão (invicto, 7 vitórias em 7 jogos) em 03/09/1937, e a FERJ homologou o título em dezembro de 2023
+
+### Clube trocado pelo ogol numa temporada (código -> código) (`importar.CORRIGE_OGOL`)
+
+- **1987 · 3161:** [71868] AA Cabofriense, a de 1983-1996 (a AD Cabofriense é de 1997)
+- **1988 · 3161:** [71868] AA Cabofriense, a de 1983-1996 (a AD Cabofriense é de 1997)
+- **1989 · 3161:** [71868] AA Cabofriense, a de 1983-1996 (a AD Cabofriense é de 1997)
+- **1990 · 3161:** [71868] AA Cabofriense, a de 1983-1996 (a AD Cabofriense é de 1997)
+- **1991 · 3161:** [71868] AA Cabofriense, a de 1983-1996 (a AD Cabofriense é de 1997)
+- **1992 · 3161:** [71868] AA Cabofriense, a de 1983-1996 (a AD Cabofriense é de 1997)
 
 ### Nome da página casado à mão com o clube (`importar.NOME_MANUAL`)
 
@@ -268,6 +285,9 @@ Registradas nos módulos de `coleta/bra-rj-1/`; cada uma também aparece no rela
 - **1925 · AMERICANO FC:** [98562] Americano FC, do Rio (o do ogol em 1924 LMDT): o nome parecido levava ao America FC
 - **1998 · America:** [2228] America FC, do Rio: o casamento pelos jogos levava ao Americano de Campos
 - **1999 · America:** [2228] America FC, do Rio: o casamento pelos jogos levava ao Americano de Campos
+- **1991 · Bonsucesso:** [3151] Bonsucesso FC (grupo B do 1º turno)
+- **1995 · Barra:** [68504] Barra FC, de Teresópolis: a repescagem contra o Entrerriense (Wikipédia; CL4-011)
+- **1991 · Nova Cidade:** [38858] Nova Cidade, de Nilópolis (grupo B do 1º turno)
 
 ### Jogos anulados (`importar.JOGOS_ANULADOS`)
 
@@ -275,6 +295,19 @@ Registradas nos módulos de `coleta/bra-rj-1/`; cada uma também aparece no rela
 - **1928 · SC AMÉRICA · CAMPO GRANDE AC · 1 · 0:** decisão da série de subúrbio (SC América, não o America FC); outra divisão
 - **1929 · SC AMÉRICA · MAVILIS FC · 3 · 2:** final da série de subúrbio (SC América, não o America FC); outra divisão
 - **1930 · GS SANTA CRUZ · SC AMÉRICA · 2 · 0:** final da série de subúrbio (GS Santa Cruz x SC América); outra divisão
+
+### Jogos do ogol ignorados (`importar.OGOL_IGNORAR`)
+
+- **4317116:** 1928, 1º turno: o Syrio e Libanez estava suspenso
+- **4317115:** 1928, 1º turno: o Syrio e Libanez estava suspenso
+- **4317108:** 1928, 1º turno: o Syrio e Libanez estava suspenso
+- **4317103:** 1928, 1º turno: o Syrio e Libanez estava suspenso
+- **4317096:** 1928, 1º turno: o Syrio e Libanez estava suspenso
+- **4317091:** 1928, 1º turno: o Syrio e Libanez estava suspenso
+- **4317086:** 1928, 1º turno: o Syrio e Libanez estava suspenso
+- **4317083:** 1928, 1º turno: o Syrio e Libanez estava suspenso
+- **4317078:** 1928, 1º turno: o Syrio e Libanez estava suspenso
+- **4317075:** 1928, 1º turno: o Syrio e Libanez estava suspenso
 
 ### Ocorrências explicadas, por temporada (`explicacoes.EXPLICACOES`)
 
@@ -291,6 +324,7 @@ Registradas nos módulos de `coleta/bra-rj-1/`; cada uma também aparece no rela
 
 ### Nome de exibição de clube novo, dado à mão (`clubes_rj1.MANUAL_NOVO`)
 
+- **rs-petropolitano-f-c:** [Petropolitano] "Petropolitano F.C" na página: o Petropolitano FC, de Petrópolis; troca de nome com o ok do Guilherme em 04/12/2026
 - **68358:** [Corinthians Prudente] EC Corinthians de Presidente Prudente (1996): não é o Corinthians paulistano do banco
 - **45210:** [Maringá] Maringá FC fundado em 2010 (Copa do Brasil 2025): não é o GE Maringá do banco
 - **241210:** [Maringá FC 1995] Maringá FC fundado em 1995 (Copa do Brasil 1997): outro clube, nome como no ogol
@@ -336,7 +370,7 @@ Registradas nos módulos de `coleta/bra-rj-1/`; cada uma também aparece no rela
 
 ### Páginas da RSSSF corrigidas na leitura (`rsssf.CORRECOES`, registradas em `coleta/bra-rj-1/rsssf_*.py`)
 
-- **rj1906.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio; data dd/mm na frente e o local do jogo no fim
+- **rj1906.htm:** W.O. "0-WO": o visitante não compareceu; letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio; data dd/mm na frente e o local do jogo no fim
 - **rj1907.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio; data dd/mm na frente e o local do jogo no fim
 - **rj1908.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio; data dd/mm na frente e o local do jogo no fim
 - **rj1909.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio; data dd/mm na frente e o local do jogo no fim
@@ -427,7 +461,7 @@ Registradas nos módulos de `coleta/bra-rj-1/`; cada uma também aparece no rela
 - **rj1993.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio; turnos (Taça Guanabara e Taça Rio) nos títulos das fases
 - **rj1994.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio; turnos (Taça Guanabara e Taça Rio) nos títulos das fases
 - **rj1995.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio; turnos (Taça Guanabara e Taça Rio) nos títulos das fases
-- **rj1996.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio; turnos (Taça Guanabara e Taça Rio) nos títulos das fases
+- **rj1996.htm:** a Taça Cidade Maravilhosa sai; letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio; turnos (Taça Guanabara e Taça Rio) nos títulos das fases
 - **rj1997.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio; turnos (Taça Guanabara e Taça Rio) nos títulos das fases
 - **rj1998.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio
 - **rj1999.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio; turnos (Taça Guanabara e Taça Rio) nos títulos das fases

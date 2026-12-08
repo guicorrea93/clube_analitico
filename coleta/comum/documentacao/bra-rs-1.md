@@ -5,16 +5,16 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 107, de 1918 a 2026; sem nenhum jogo: 1918.
-- **Jogos:** 12636; **gols:** 29888; **gols com autor:** 3843 (13%); **cartões:** 0.
-- **Clubes:** 122; **artilheiros:** 66 temporadas com artilheiro (76 linhas, com empates).
+- **Jogos:** 12626; **gols:** 29867; **gols com autor:** 3843 (13%); **cartões:** 0.
+- **Clubes:** 119; **artilheiros:** 66 temporadas com artilheiro (76 linhas, com empates).
 - **Classificação final:** 106 temporadas; **rodada a rodada:** 20 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2163 linhas.
-- **No banco (`db/futebol.db`):** sim (107 edições, 13393 jogos).
+- **No banco (`db/futebol.db`):** não.
 - **Observação da competição:** 1ª divisão do Rio Grande do Sul, de 1919 a 2026 (1923 e 1924 não foram disputados). Até 1960 o campeonato era por regiões: os campeões regionais disputavam a fase estadual; a Divisão Especial, com clubes de todo o estado, começou em 1961. 1930 foi organizado pela FAGET.
 
 ## 2. Fontes e regras
 
-**Temporadas:** 1919 a 2026 (escopo aprovado pelo Guilherme em 25/11/2026). 1918, 1923 e 1924 não foram disputados. Até 1960 o campeonato era por regiões: os campeões das cidades disputavam os regionais e os campeões regionais, a fase estadual. Entram a fase estadual e as decisões de zona e região que a página da RSSSF traz ("Fase regional"), não os campeonatos das cidades. A Divisão Especial, com clubes de todo o estado, começou em 1961. 1930 foi organizado pela FAGET, no lugar da FRGD.
+**Temporadas:** 1918 a 2026 (escopo aprovado pelo Guilherme em 25/11/2026). 1923 e 1924 não foram disputados; 1918 foi suspenso e entra sem jogos, como edição não oficial com os três campeões honoríficos da FGF (D-27, 04/12/2026). Até 1960 o campeonato era por regiões: os campeões das cidades disputavam os regionais e os campeões regionais, a fase estadual. Entram a fase estadual e as decisões de zona e região que a página da RSSSF traz ("Fase regional"), não os campeonatos das cidades. A Divisão Especial, com clubes de todo o estado, começou em 1961. 1930 foi organizado pela FAGET, no lugar da FRGD.
 
 **Fontes:** RSSSF Brasil (`tablesr/rs{ano}.htm`, 1919-2024: jogos, fases, datas, autores e tabelas); ogol (calendário de cada edição e o código de cada clube; não tem jogos de 1925 a 1976, salvo 1965; 2025 e 2026 só nele); Wikipédia em português (artigo do Campeonato Gaúcho: campeão e vice de cada ano, segunda fonte). Artilheiros pela lista da RSSSF (`rstops.htm`), menos 1940-1960, em que ela traz os do campeonato de Porto Alegre.
 
@@ -22,10 +22,10 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 207 tabelas fecham com os jogos e 143 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1963, 1964, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1986, 1987, 1988, 1989, 1990, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 2000, 2001, 2002, 2007, 2009, 2010, 2011, 2012, 2024.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 208 tabelas fecham com os jogos e 142 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1963, 1964, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1986, 1987, 1988, 1989, 1990, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 2000, 2001, 2002, 2007, 2009, 2010, 2011, 2012, 2024.
 - Temporadas sem tabela para conferir: 1918, 1919, 1920, 1922, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 2013, 2025, 2026.
-- Temporadas com menos jogos do que o ogol: 2011 (135 de 136).
+- Temporadas com menos jogos do que o ogol: 1980 (269 de 270), 2011 (135 de 136).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -34,19 +34,19 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|
 | 1910s | 1 | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1920s | 78 | 83% | 0% | 8% | 0% | 0% | 0% | 4% | 0.0 |
-| 1930s | 112 | 41% | 0% | 0% | 0% | 0% | 0% | 2% | 0.0 |
-| 1940s | 77 | 82% | 0% | 0% | 0% | 0% | 0% | 10% | 0.0 |
-| 1950s | 104 | 94% | 0% | 0% | 0% | 0% | 0% | 6% | 0.0 |
-| 1960s | 1294 | 22% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 2925 | 54% | 0% | 16% | 0% | 0% | 0% | 1% | 0.0 |
-| 1980s | 2143 | 97% | 0% | 19% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 2741 | 90% | 0% | 36% | 0% | 0% | 0% | 0% | 0.0 |
+| 1920s | 78 | 91% | 0% | 8% | 0% | 0% | 0% | 4% | 0.0 |
+| 1930s | 112 | 61% | 0% | 0% | 0% | 0% | 0% | 2% | 0.0 |
+| 1940s | 77 | 86% | 0% | 0% | 0% | 0% | 0% | 10% | 0.0 |
+| 1950s | 104 | 97% | 0% | 0% | 0% | 0% | 0% | 6% | 0.0 |
+| 1960s | 1294 | 85% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 2922 | 91% | 0% | 16% | 0% | 0% | 0% | 1% | 0.0 |
+| 1980s | 2140 | 99% | 0% | 19% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 2738 | 97% | 0% | 36% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1518 | 100% | 9% | 96% | 0% | 0% | 0% | 31% | 0.0 |
 | 2010s | 1140 | 100% | 100% | 78% | 0% | 0% | 0% | 60% | 0.0 |
-| 2020s | 503 | 100% | 100% | 66% | 14% | 1% | 0% | 57% | 0.0 |
+| 2020s | 502 | 100% | 100% | 66% | 14% | 1% | 0% | 57% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 12304; ogol: 332.
+**Fonte de cada jogo:** RSSSF Brasil: 12298; ogol: 328.
 
 ## 5. Formato ao longo do tempo
 
@@ -84,7 +84,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1954: 3 clubes
 - 1955 a 1958: 5 clubes
 - 1959: 4 clubes
-- 1960: 6 clubes
+- 1960: 5 clubes
 - 1961: 12 clubes
 - 1962: 13 clubes
 - 1963 a 1967: 12 clubes
@@ -105,7 +105,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1984 a 1990: 14 clubes
 - 1991: 20 clubes
 - 1992: 22 clubes
-- 1993 a 1995: 24 clubes
+- 1993: 24 clubes
+- 1994: 23 clubes
+- 1995: 24 clubes
 - 1996: 27 clubes
 - 1997: 28 clubes
 - 1998: 27 clubes
@@ -189,11 +191,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2025: 2 grupos + mata-mata
 - 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Primeira fase (68); Final (55); Semifinal (49); 2º Turno (27); Segunda fase (26); 1º Turno (26); Fase final (22); Fase regional (18); Quartas de final (13); Fase única (7); 1º Turno - Final (6); 1º Turno - Semifinal (6); 2º Turno - Semifinal (6); Fase preliminar (5); 1º Turno - Quartas de final (5); 2º Turno - Quartas de final (5); 2º Turno - Final (5); Torneio de rebaixamento (3); Primeira fase - Final (2); Repescagem (2); Disputa do 3º lugar (1); Fase classificatória (1); Segunda fase - Desempate (1); Terceira fase (1); Terceira fase - Desempate (1); 3º Turno (1); Desempate do vice (1); Desempate da vaga (1); Mata-mata (1).
+**Fases que aparecem** (número de temporadas): Primeira fase (67); Final (55); Semifinal (49); 2º Turno (28); 1º Turno (27); Segunda fase (25); Fase final (21); Fase regional (18); Quartas de final (13); Fase única (7); 1º Turno - Final (6); 1º Turno - Semifinal (6); 2º Turno - Semifinal (6); Fase preliminar (5); 1º Turno - Quartas de final (5); 2º Turno - Quartas de final (5); 2º Turno - Final (5); Torneio de rebaixamento (3); Primeira fase - Final (2); Repescagem (2); Disputa do 3º lugar (1); Fase classificatória (1); Segunda fase - Desempate (1); Terceira fase (1); Terceira fase - Desempate (1); 3º Turno (1); Desempate do vice (1); Copa ACEG (1); Desempate da vaga (1); Mata-mata (1).
 
 **Observações das edições:**
 
-- 1918: edição sem jogos; campeonato suspenso pela gripe espanhola; em 2021 a FGF reconheceu Brasil de Pelotas, Cruzeiro e 14 de Julho como campeões honoríficos (Wikipédia)
+- 1918: edição sem jogos; edição não oficial: campeonato suspenso pela gripe espanhola; Brasil de Pelotas, Cruzeiro e 14 de Julho são campeões honoríficos, reconhecidos pela FGF em dez/2021; não é título oficial (FGF, 12/04/2022; D-27)
 - 1930: organizado pela FAGET (Federação Atlética Gaúcha de Esportes Terrestres): a FRGD não conseguiu organizar o seu campeonato
 
 ## 6. Campeões, acessos, rebaixados e punições
@@ -237,7 +239,7 @@ Registradas nos módulos de `coleta/bra-rs-1/`; cada uma também aparece no rela
 
 ### Observações das edições (`importar.OBS_EDICAO`)
 
-- **1918:** campeonato suspenso pela gripe espanhola; em 2021 a FGF reconheceu Brasil de Pelotas, Cruzeiro e 14 de Julho como campeões honoríficos (Wikipédia)
+- **1918:** edição não oficial: campeonato suspenso pela gripe espanhola; Brasil de Pelotas, Cruzeiro e 14 de Julho são campeões honoríficos, reconhecidos pela FGF em dez/2021; não é título oficial (FGF, 12/04/2022; D-27)
 - **1930:** organizado pela FAGET (Federação Atlética Gaúcha de Esportes Terrestres): a FRGD não conseguiu organizar o seu campeonato
 
 ### Clube trocado pelo ogol numa temporada (código -> código) (`importar.CORRIGE_OGOL`)
@@ -255,6 +257,10 @@ Registradas nos módulos de `coleta/bra-rs-1/`; cada uma também aparece no rela
 - **1987 · Uruguaiana:** [85473] EC Uruguaiana
 - **1987 · Elite:** [rs-rs1-elite] Elite Clube Desportivo, de Santo Ângelo (o ogol não tem)
 
+### Fases da página renomeadas (por temporada) (`rsssf_rs1.FASE_ANO`)
+
+- **1984:** First Round - First Phase → Copa ACEG; First Round - Second Phase → Copa ACEG; Second Round - First Phase → 1º Turno; Second Round - Second Phase → 2º Turno; Final Phase → Fase final
+
 ### Clube do ogol casado à mão com o nome do banco (`clubes_rs1.MANUAL_DB`)
 
 - **3333:** [J.Malucelli] o ogol escreve 'JMalucelli'; é o J. Malucelli do banco (Série A 2000)
@@ -262,6 +268,17 @@ Registradas nos módulos de `coleta/bra-rs-1/`; cada uma também aparece no rela
 
 ### Nome de exibição de clube novo, dado à mão (`clubes_rs1.MANUAL_NOVO`)
 
+- **rs-rs1-15-de-novembro-d-pedrito:** [15 de Novembro (Dom Pedrito)] "15 de Novembro - D. Pedrito" na página (1927); troca de nome com o ok do Guilherme em 04/12/2026
+- **102452:** [Armour] "Armour (Particulares)": o Armour, de Santana do Livramento; troca de nome com o ok do Guilherme em 04/12/2026
+- **rs-rs1-brasil-julio-de-castilhos:** [Brasil (Júlio de Castilhos)] "Brasil - Júlio de Castilhos" na página (1928); troca de nome com o ok do Guilherme em 04/12/2026
+- **rs-rs1-cruzeiro-do-sul-jaguarao:** [Cruzeiro do Sul (Jaguarão)] "Cruzeiro do Sul - Jaguarão" na página (1934); troca de nome com o ok do Guilherme em 04/12/2026
+- **rs-rs1-gen-osorio-rio-grande:** [General Osório (Rio Grande)] "Gen. Osório - Rio Grande" na página (1925); troca de nome com o ok do Guilherme em 04/12/2026
+- **rs-rs1-general-osorio:** [General Osório (Jaguarão)] Grêmio Sportivo General Osório, de Jaguarão (1935): não é o de Rio Grande; troca de nome com o ok do Guilherme em 04/12/2026
+- **rs-rs1-gremio-e-7o-ri-sm:** [Grêmio 7º RI (Santa Maria)] "Grêmio E. 7º RI - SM" na página (1934); troca de nome com o ok do Guilherme em 04/12/2026
+- **rs-rs1-juventude-gup:** [Juventude (Guaporé)] "Juventude-gup" na página de 1976 ("Juventude-gup  Guaporé"); troca de nome com o ok do Guilherme em 04/12/2026
+- **rs-rs1-rio-branco-stv:** [Rio Branco (Santa Vitória do Palmar)] "Rio Branco - STV" / "Rio Branco - Sta. Vitoria do Palmar" (1939); troca de nome com o ok do Guilherme em 04/12/2026
+- **rs-rs1-tabajara-erechim:** [Tabajara (Erechim)] "Tabajara - Erechim" na página (1926); troca de nome com o ok do Guilherme em 04/12/2026
+- **rs-rs1-italo-brasileiro:** [Italo-Brasileiro] "Italo-Brasileiro -" na página (1927), sem a cidade; troca de nome com o ok do Guilherme em 04/12/2026
 - **68358:** [Corinthians Prudente] EC Corinthians de Presidente Prudente (1996): não é o Corinthians paulistano do banco
 - **45210:** [Maringá] Maringá FC fundado em 2010 (Copa do Brasil 2025): não é o GE Maringá do banco
 - **241210:** [Maringá FC 1995] Maringá FC fundado em 1995 (Copa do Brasil 1997): outro clube, nome como no ogol
@@ -335,6 +352,7 @@ Registradas nos módulos de `coleta/bra-rs-1/`; cada uma também aparece no rela
 - **CRUZEIRO - POA:** 15853
 - **XIV DE JULHO:** 24898
 - **XIV de Julho:** 24898
+- **14 de Julho/L:** 24898
 - **XV DE NOVEMBRO:** 3081
 - **XV de Novembro:** 3081
 - **Brasil-P:** 3157
@@ -346,6 +364,7 @@ Registradas nos módulos de `coleta/bra-rs-1/`; cada uma também aparece no rela
 - **Brasil/F:** 11646
 - **Brasil/FA:** 11646
 - **BRASIL/FAR:** 11646
+- **BRASfL/FAR:** 11646
 - **GUARANY/GAR:** 61591
 - **Ulbra:** 3507
 - **Universidade:** 3507
@@ -422,6 +441,7 @@ Registradas nos módulos de `coleta/bra-rs-1/`; cada uma também aparece no rela
 - **1919-2008 · São Borja:** [241325] SE São Borja, antes da AE São Borja (2009)
 - **1919-2008 · SÃO BORJA:** [241325] SE São Borja, antes da AE São Borja (2009)
 - **1919-2008 · Sao Borja:** [241325] SE São Borja, antes da AE São Borja (2009)
+- **1975 · Rio-Grandense:** [71957] FC Riograndense, de Rio Grande ("Football Club RIO-GRANDENSE (Rio Grande)")
 
 ### Grafias erradas da página (texto escaneado) (`rsssf_rs1.GRAFIAS`)
 

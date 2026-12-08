@@ -163,6 +163,12 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
                 for (jog, c), n in cont.items():
                     if n == topo:
                         linhas_art.append([str(ano), jog, nome(c), n, "contagem dos gols com autor"])
+        # artilheiro diferente no Futebol Nacional: fica a RSSSF, que a lista da Wikipédia confirma (BRABA1-005)
+        NOTA_ARTILHEIRO = {"1928": "a lista da Wikipédia também dá 9; o Futebol Nacional dá 16",
+                           "1953": "a lista da Wikipédia também dá Quarentinha, 13; o Futebol Nacional dá Juvenal, 16"}
+        for r in linhas_art:
+            if r[0] == str(ano) and str(ano) in NOTA_ARTILHEIRO and NOTA_ARTILHEIRO[str(ano)] not in r[4]:
+                r[4] += "; " + NOTA_ARTILHEIRO[str(ano)]
         # edição
         num_clubes = len({x for p in ps for x in (p.mandante, p.visitante)})
         vice = next((nome(f["clube"]) for f in final if f["pos"] == 2), "") if campeao else ""

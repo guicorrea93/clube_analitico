@@ -28,6 +28,7 @@ sys.path.insert(0, str(AQUI))
 import clubes_sc1  # noqa: E402
 import gols as gols_rsssf  # noqa: E402
 import rsssf_sc1  # noqa: E402
+import datas_corrigidas  # noqa: E402
 import wiki  # noqa: E402
 from edicoes import ANOS, NOME_OFICIAL, NOME_PADRAO, PACOTE, PASTA_DADOS, RELATORIO, SLUG  # noqa: E402
 from rsssf_sc1 import rsssf  # noqa: E402
@@ -116,8 +117,12 @@ def ler_ogol(ano: int) -> list[dict]:
     for o in js:
         if (o.get("data") or "").startswith("0000"):   # o ogol escreve "0000-00-00" para a data desconhecida
             o["data"] = None
-        elif o.get("data") and abs(int(o["data"][:4]) - int(str(ano)[:4])) > 1:   # erro de digitação do ogol ("3003-03-16")
-            o["data"] = f"{str(ano)[:4]}{o['data'][4:]}"
+        elif o.get("data"):
+            a, mes, t = int(o["data"][:4]), int(o["data"][5:7] or 0), int(str(ano)[:4])
+            # erro de digitação ("3003-03-16") ou o ano vizinho fora dos meses em que a temporada entra nele (o ano
+            # seguinte de julho em diante, o anterior até junho: Carioca 2020 com jogos de jan-fev "2019"; BRARJ1-005)
+            if abs(a - t) > 1 or (a == t + 1 and mes >= 7) or (a == t - 1 and 1 <= mes <= 6):
+                o["data"] = f"{t}{o['data'][4:]}"
         for lado in ("mandante", "visitante"):
             if (ano, o.get(f"{lado}_id")) in CORRIGE_OGOL:
                 novo = CORRIGE_OGOL[(ano, o[f"{lado}_id"])][0]
@@ -1034,6 +1039,11 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         if bate >= 0.9 * len(camp) and (not campeao or topo[0] == campeao) and (not vice or topo[1:] == [vice] or co):
             ordem = list(linhas) + [c for c in ordem if c not in linhas]
             fonte = "RSSSF (classificação geral publicada)"
+    # clube com os jogos anulados pela federação depois do campeonato: vai para o fim da classificação (NO_FIM)
+    fim = [c for c in ordem if nome(c) in NO_FIM.get(str(ano), {})]
+    if fim:
+        ordem = [c for c in ordem if c not in fim] + fim
+        log.append(f"{ano}: no fim da classificação: {', '.join(nome(c) for c in fim)} (NO_FIM)")
     saida = []
     for i, c in enumerate(ordem, 1):
         x = camp[c]
@@ -1064,7 +1074,9 @@ ORDEM = {"Fase única": 1, "Primeira fase": 1, "Segunda fase": 2, "Terceira fase
          # Catarinense: a fase final de cada turno (quadrangular ou triangular) e as fases de todos os turnos juntos
          "1º Turno - Fase final": 1.5, "2º Turno - Fase final": 2.5, "3º Turno - Fase final": 3.5, "3º Turno - Final": 3.6,
          "4º Turno - Fase final": 4.5, "4º Turno - Final": 4.6, "Turnos - Segunda fase": 4.7, "Turnos - Semifinal": 4.8,
-         "Turnos - Fase final": 4.85, "Turnos - Final": 4.9}
+         "Turnos - Fase final": 4.85, "Turnos - Final": 4.9,
+         # Catarinense 1991: a final entre os vencedores das duas etapas da 3ª fase (BRASC1-007)
+         "Terceira fase - Final": 3.6}
 # fases que não são avanço na classificação: quem as joga fica com a fase anterior (o torneio de rebaixamento)
 FORA_DO_ALCANCE = {"Torneio de rebaixamento", "Repescagem", "Torneio extra", "Desempate do rebaixamento",
                    "Desempate da vaga em 1982"}
@@ -1077,7 +1089,8 @@ TURNO_ALCANCE = {"1º Turno": 1, "1º Turno - Semifinal": 1, "1º Turno - Final"
                  "4º Turno": 1, "Desempate do 7º lugar": 1, "Desempate do 2º turno": 1, "Desempate": 2,
                  "Desempate do ponto extra": 1, "1º Turno - Fase final": 1, "2º Turno - Fase final": 1,
                  "3º Turno - Fase final": 1, "3º Turno - Final": 1, "4º Turno - Fase final": 1, "4º Turno - Final": 1,
-                 "Turnos - Segunda fase": 1, "Turnos - Semifinal": 1, "Turnos - Fase final": 1, "Turnos - Final": 1}
+                 "Turnos - Segunda fase": 1, "Turnos - Semifinal": 1, "Turnos - Fase final": 1, "Turnos - Final": 1,
+                 "Terceira fase - Final": 3}
 
 
 # --------------------------------------------------------------------------------------------- uma edição
@@ -1143,18 +1156,24 @@ VICE_PELA_TABELA: dict[str, str] = {
 VICES_MANUAIS: dict[str, tuple[str, str]] = {
     "1960": ("Marcílio Dias", "Wikipédia (empatado com o Caxias no quadrangular final; BRASC1-002); a \"Final\" Avaí x Metropol é a da Zona Sul"),
     "1954": ('Ferroviário-SC', 'Wikipédia (Tubarão, "sob o nome de Esporte Clube Ferroviário") e Futebol Nacional (Ferroviário); o 2º da tabela é o Hercílio Luz'),
-    "1976": ('Juventus de Rio do Sul', 'Wikipédia e Futebol Nacional; a nova final (Juventus x Joinville) não está nos jogos (BRASC1-004)'),
+    "1976": ('Juventus de Rio do Sul', 'perdedor da nova final contra o Joinville (RSSSF), como a Wikipédia e o Futebol Nacional (BRASC1-004)'),
     "1967": ("Marcílio Dias", "vice pela Wikipédia; a página só traz parte da fase estadual (o Marcílio Dias não aparece)"),
     "1969": ("América-SC", "vice pela Wikipédia; a página só traz parte da fase estadual (o América não aparece)"),
     "2004": ("Hermann Aichinger", "2º do quadrangular final (\"Atlético de Ibirama\" na Wikipédia); o Chapecoense passava na "
                                   "soma das duas fases"),
 }
+# clube que vai para o fim da classificação (jogos anulados pela federação depois do campeonato): temporada -> {nome:
+# motivo}
+NO_FIM: dict[str, dict[str, str]] = {}
 # edição sem vice (vazio em edicoes.csv): temporada -> motivo
 SEM_VICE: dict[str, str] = {}
 # observação de cada edição (coluna "observacao" de edicoes.csv)
 OBS_EDICAO: dict[str, list[str]] = {
     "1933": ["o campeonato não terminou e não teve campeão (RSSSF e Wikipédia)"],
     "1935": ["só o campeonato da FCD, reconhecido pela FCF; o da ACD (clubes de Joinville), paralelo, fica fora"],
+    "1976": ["o Juventus de Rio do Sul ganhou no recurso os pontos do 1-1 contra o Figueirense (08/08, 1-0 por convenção) e o "
+             "1º lugar da Série D; a final Joinville x Figueirense (19 e 22/08: 1-0 e 0-0) foi cancelada e fica fora; a nova "
+             "final foi Juventus x Joinville (RSSSF; BRASC1-004)"],
 }
 
 
@@ -1310,11 +1329,21 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
     ids = {x for p in partidas for x in (p.mandante, p.visitante)}
     ajustes = {}   # sem punições lidas da Wikipédia
     # campeão: vencedor da final; conferido com a RSSSF e a Wikipédia (final empatada sem pênaltis: vale a lista oficial)
+    # datas por jogo com a fonte (data/coleta/<slug>/datas_corrigidas.csv): os confrontos com dois jogos no mesmo dia, pelo
+    # Futebol Nacional (BRARJ1-007)
+    datas_corrigidas.aplicar(PASTA_DADOS, ano, partidas, nome, log)
     # o mesmo jogo duas vezes depois de juntar RSSSF e ogol (a final de 1993 do Carioca; revisão de 03/12): fica o 1º
     antes = len(partidas)
     partidas[:] = rsssf.sem_repetidos(partidas, int(str(ano)[:4]))
     if len(partidas) < antes:
         log.append(f"{ano}: {antes - len(partidas)} jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)")
+    # um grupo só numa fase não é grupo (os "Grupo C" das edições de turno único do Carioca; BRARJ1-019)
+    grupos_da_fase: dict[str, set] = defaultdict(set)
+    for p in partidas:
+        grupos_da_fase[p.fase].add(p.grupo or "")
+    for p in partidas:
+        if p.grupo and grupos_da_fase[p.fase] == {p.grupo}:
+            p.grupo = ""
     campeao = vencedor_final(partidas)
     oficial = campeao_oficial(ano, partidas, rs_campeoes, wk_campeoes)
     tem_final = any(p.fase in ("Final", "Fase final") for p in partidas)

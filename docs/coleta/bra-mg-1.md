@@ -43,7 +43,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 | 1928 | RSSSF + ogol | 9 | 72 (72) | 423 | 349 | 0 / 2 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1929 | RSSSF + ogol | 10 | 63 (57) | 364 | 315 | 0 / 2 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1930 | RSSSF + ogol | 7 | 42 (52) | 243 | 219 | 0 / 2 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1931 | RSSSF + ogol | 5 | 24 (55) | 124 | 110 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1931 | RSSSF + ogol | 5 | 22 (55) | 124 | 110 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1932 LMDT | RSSSF + ogol | 8 | 56 (56) | 249 | 220 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1932 AMEG | RSSSF + ogol | 6 | 30 (30) | 126 | 0 | 0 / 2 | Villa Nova-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1933 | RSSSF + ogol | 9 | 72 (68) | 291 | 253 | 0 / 0 | Villa Nova-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -387,6 +387,8 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - tabela publicada x jogos — Fase única / -: Guarany B. Horizonte tabela [8, 2, 0, 6, 19, 38] jogos [8, 2, 0, 6, 18, 38] — placar diverge entre RSSSF e ogol em Guarany B. Horizonte x Calafate (3-2 x 3-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Fase única / -: Cruzeiro tabela [8, 7, 0, 1, 45, 11] jogos [8, 7, 0, 1, 45, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase única / -: Guarany B. Horizonte tabela [8, 2, 0, 6, 19, 38] jogos [8, 2, 0, 6, 18, 38] — placar diverge entre RSSSF e ogol em Guarany B. Horizonte x Calafate (3-2 x 3-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- 1 jogos do América ficam de fora: abandonou o campeonato (desacordo com a federação); todos os jogos dele foram anulados e a tabela final o traz sem jogos (RSSSF)
+- 1 jogos do Sete de Setembro ficam de fora: abandonou o campeonato (desacordo com a federação); todos os jogos dele foram anulados e a tabela final o traz sem jogos (RSSSF)
 - jogo anulado ou cancelado fica de fora: Villa Nova 4-3 Fluminense (1931-04-19) [annulled]
 - jogo anulado ou cancelado fica de fora: América 4-2 Sete de Setembro (1931-04-19) [annulled]
 - jogo anulado ou cancelado fica de fora: Guarany 4-5 Villa Nova (1931-04-26) [annulled]
@@ -426,8 +428,6 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - mando invertido no ogol — RSSSF Guarany B. Horizonte 2-3 Atlético-MG, ogol Atlético-MG 3-2 Guarany B. Horizonte (1931-09-20); fica a RSSSF
 - placar diferente no ogol — Guarany B. Horizonte x Calafate (1931-10-11): RSSSF 3-2, ogol 3-1; fica o da RSSSF
 - só na RSSSF (não achado no ogol): Fluminense-BH 4-1 Guarany B. Horizonte (1931-05-31)
-- só na RSSSF (não achado no ogol): América-MG None-None Atlético-MG (1931-10-11)
-- só na RSSSF (não achado no ogol): Fluminense-BH None-None Sete de Setembro-MG (1931-10-11)
 
 ### 1932 LMDT
 
@@ -492,6 +492,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Atlético-MG x Retiro, ogol 1938-01-26); fica a do ogol
 - jogo só no ogol, incluído em Fase única: Retiro 1-2 Atlético-MG (1938-01-02)
 - só na RSSSF (não achado no ogol): Atlético-MG 3-0 Retiro (1938-01-26)
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Atlético-MG x Retiro 1938-01-26 -> 1938-01-02, página da RSSSF (o ogol dá outra data; revisão de 03/12, BRAMG1-001))
 
 ### 1938
 
@@ -709,12 +710,14 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - ano errado na data da RSSSF — Cruzeiro 1-1 América-MG: RSSSF 1959-04-05, ogol 1958-04-05; fica a do ogol
 - ano errado na data da RSSSF — América-MG 1-1 Cruzeiro: RSSSF 1959-04-09, ogol 1958-04-09; fica a do ogol
 - ano errado na data da RSSSF — América-MG 3-1 Cruzeiro: RSSSF 1959-04-12, ogol 1958-04-12; fica a do ogol
+- 3 datas corrigidas (datas_corrigidas.csv; ex.: Cruzeiro x América-MG 1958-04-05 -> 1959-04-05, página da RSSSF: o desempate vem entre 29/03/1959 e a final de 19/04/1959 (ano de fora no ogol; BRAMG1-008))
 
 ### 1959
 
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Sete de Setembro-MG x Atlético-MG na QUALIFY TOURNAMENTS sempre na mesma ordem) — ogol Atlético-MG 0-0 Sete de Setembro-MG (1959-07-04)
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Atlético-MG x Renascença na LEAGUE sempre na mesma ordem) — ogol Renascença 0-2 Atlético-MG (1960-03-27)
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 24 jogos (ex.: Bela Vista-MG x Curvelo, ogol 1959-07-05); fica a do ogol
+- 19 datas corrigidas (datas_corrigidas.csv; ex.: Asas x Bela Vista-MG 1959-07-05 -> 1959-08-09, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 
 ### 1960
 
@@ -889,6 +892,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - tabela publicada x jogos — Segunda fase / Grupo A: Atlético-MG tabela [8, 4, 3, 1, 8, 6] jogos [8, 2, 4, 2, 8, 6] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - mando invertido no ogol — RSSSF Uberaba 1-3 Atlético-MG, ogol Atlético-MG 3-1 Uberaba (1973-07-22); fica a RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 30 jogos (ex.: Araguari x União Tijucana, ogol 1972-10-29); fica a do ogol
+- 25 datas corrigidas (datas_corrigidas.csv; ex.: Nacional Atl. Muriaé x Uberaba 1973-03-31 -> 1973-04-08, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 
 ### 1974
@@ -902,6 +906,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - S.Setembro — clube que o ogol não tem; entra só pela RSSSF
 - mando invertido no ogol — RSSSF Atlético-MG 1-0 Sete de Setembro-MG, ogol Sete de Setembro-MG 0-1 Atlético-MG (1974-08-31); fica a RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 30 jogos (ex.: Uberaba x Cruzeiro, ogol 1974-08-21); fica a do ogol
+- 19 datas corrigidas (datas_corrigidas.csv; ex.: Villa Nova-MG x ESAB 1974-08-21 -> 1974-08-25, página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002))
 
 ### 1975
 
@@ -933,6 +938,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - tabela publicada x jogos — Fase final / -: Caldense tabela [6, 1, 0, 5, 3, 9] jogos [6, 1, 0, 5, 4, 11] — há jogo do clube sem conferência no ogol
 - mando invertido no ogol — RSSSF Caldense 0-1 Atlético-MG, ogol Atlético-MG 1-0 Caldense (1976-02-04); fica a RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 23 jogos (ex.: Fluminense-MG x Caldense, ogol 1975-04-20); fica a do ogol
+- 20 datas corrigidas (datas_corrigidas.csv; ex.: Fluminense-MG x Caldense 1975-04-20 -> 1975-04-26, página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002))
 
 ### 1976
 
@@ -1026,6 +1032,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - só na RSSSF (não achado no ogol): Cruzeiro None-None Guarani-MG (1976-07-25)
 - só na RSSSF (não achado no ogol): Atlético-MG None-None Caldense (1976-07-25)
 - só na RSSSF (não achado no ogol): América-MG None-None Uberlândia (1976-07-25)
+- 65 datas corrigidas (datas_corrigidas.csv; ex.: América-MG x Democrata-GV 1976-03-07 -> 1976-03-11, página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002))
 
 ### 1977
 
@@ -1105,6 +1112,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - mando invertido no ogol — RSSSF Villa Nova-MG 1-2 Atlético-MG, ogol Atlético-MG 2-1 Villa Nova-MG (1981-09-19); fica a RSSSF
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Atlético-MG x América-MG na FINAL PHASE sempre na mesma ordem) — ogol América-MG 0-1 Atlético-MG (1981-11-22)
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 24 jogos (ex.: Villa Nova-MG x Guarani-MG, ogol 1981-06-21); fica a do ogol
+- 19 datas corrigidas (datas_corrigidas.csv; ex.: Villa Nova-MG x Guarani-MG 1981-06-21 -> 1981-07-05, página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002))
 
 ### 1982
 
@@ -1120,6 +1128,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - jogo do ogol tirado junto com o da RSSSF: Fluminense-MG 2-1 Caldense (1983-02-20)
 - jogo do ogol tirado junto com o da RSSSF: Caldense 0-0 Fluminense-MG (1983-02-27)
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 20 jogos (ex.: Villa Nova-MG x Cruzeiro, ogol 1982-10-21); fica a do ogol
+- 17 datas corrigidas (datas_corrigidas.csv; ex.: Tupi x Caldense 1982-10-31 -> 1982-11-07, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 
 ### 1983
@@ -1154,6 +1163,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 5 jogos (ex.: América-MG x Democrata-SL, ogol 1983-06-02); fica a do ogol
 - jogo só no ogol, incluído em 1º Turno: Uberaba 2-0 Nacional Uberaba (1983-06-02)
 - só na RSSSF (não achado no ogol): Uberaba 1-2 Nacional Uberaba (1983-11-27)
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Uberaba x Nacional Uberaba 1983-11-27 -> 1983-06-12, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 
 ### 1984
 
@@ -1230,6 +1240,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - só na RSSSF (não achado no ogol): Cruzeiro 1-1 América-MG (1985-10-06)
 - só na RSSSF (não achado no ogol): Uberlândia 0-2 Valeriodoce (1985-12-01)
 - só na RSSSF (não achado no ogol): Cruzeiro 0-0 Atlético-MG (1985-12-08)
+- 17 datas corrigidas (datas_corrigidas.csv; ex.: Cruzeiro x Atlético-MG 1985-12-08 -> 1985-12-01, página da RSSSF (o ogol dá outra data; revisão de 03/12, BRAMG1-001))
 
 ### 1986
 
@@ -1247,6 +1258,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - mando invertido no ogol — RSSSF Villa Nova-MG 0-2 Cruzeiro, ogol Cruzeiro 2-0 Villa Nova-MG (1986-02-06); fica a RSSSF
 - placar diferente no ogol — Caldense x América-MG (1986-03-02): RSSSF 2-1, ogol 2-0; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 5 jogos (ex.: Villa Nova-MG x Tupi, ogol 1986-03-09); fica a do ogol
+- 5 datas corrigidas (datas_corrigidas.csv; ex.: Villa Nova-MG x Tupi 1986-03-09 -> 1986-03-19, página da RSSSF (o ogol dá outra data; revisão de 03/12, BRAMG1-001))
 
 ### 1987
 

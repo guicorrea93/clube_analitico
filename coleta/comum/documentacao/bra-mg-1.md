@@ -5,11 +5,11 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 113, de 1915 a 2026.
-- **Jogos:** 11518; **gols:** 31072; **gols com autor:** 24318 (78%); **cartões:** 0.
+- **Jogos:** 11516; **gols:** 31072; **gols com autor:** 24318 (78%); **cartões:** 0.
 - **Clubes:** 96; **artilheiros:** 111 temporadas com artilheiro (122 linhas, com empates).
 - **Classificação final:** 113 temporadas; **rodada a rodada:** 49 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 4045 linhas.
-- **No banco (`db/futebol.db`):** sim (113 edições, 11521 jogos).
+- **No banco (`db/futebol.db`):** sim (113 edições, 11518 jogos).
 - **Observação da competição:** 1ª divisão de Minas Gerais, de 1915 a 2026 (até os anos 1940 com os clubes de Belo Horizonte e arredores). Em 1932 houve duas ligas, e a FMF reconhece os dois títulos: cada torneio é uma edição ("1932 LMDT" e "1932 AMEG"). 1956 teve título dividido (Atlético e Cruzeiro).
 
 ## 2. Fontes e regras
@@ -25,7 +25,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - Cada temporada é comparada com as tabelas publicadas (RSSSF): 281 tabelas fecham com os jogos e 200 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1915, 1918, 1919, 1922, 1923, 1926, 1927, 1928, 1929, 1930, 1931, 1932 LMDT, 1932 AMEG, 1936, 1937, 1938, 1939, 1940, 1941, 1944, 1945, 1946, 1947, 1948, 1949, 1952, 1954, 1955, 1956, 1957, 1958, 1960, 1961, 1963, 1965, 1966, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1993, 1996, 1999, 2000, 2001, 2003, 2004, 2009, 2016, 2018, 2020, 2022, 2023, 2024, 2026.
 - Temporadas sem tabela para conferir: 1925, 1933.
-- Temporadas com menos jogos do que o ogol: 1923 (19 de 21), 1926 (31 de 36), 1927 (58 de 59), 1930 (42 de 52), 1931 (24 de 55), 1936 (9 de 36), 1939 (44 de 45), 1940 (22 de 30), 1942 (30 de 36), 1973 (124 de 125), 1976 (189 de 251), 1982 (199 de 201), 2020 (72 de 75), 2021 (72 de 75), 2022 (73 de 78), 2023 (59 de 66), 2024 (60 de 66), 2025 (54 de 60), 2026 (53 de 59).
+- Temporadas com menos jogos do que o ogol: 1923 (19 de 21), 1926 (31 de 36), 1927 (58 de 59), 1930 (42 de 52), 1931 (22 de 55), 1936 (9 de 36), 1939 (44 de 45), 1940 (22 de 30), 1942 (30 de 36), 1973 (124 de 125), 1976 (189 de 251), 1982 (199 de 201), 2020 (72 de 75), 2021 (72 de 75), 2022 (73 de 78), 2023 (59 de 66), 2024 (60 de 66), 2025 (54 de 60), 2026 (53 de 59).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -35,7 +35,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|
 | 1910s | 85 | 100% | 0% | 0% | 0% | 0% | 0% | 61% | 0.0 |
 | 1920s | 377 | 100% | 2% | 0% | 0% | 0% | 0% | 62% | 0.0 |
-| 1930s | 429 | 100% | 0% | 10% | 0% | 0% | 0% | 83% | 0.0 |
+| 1930s | 427 | 100% | 0% | 10% | 0% | 0% | 0% | 83% | 0.0 |
 | 1940s | 473 | 100% | 0% | 0% | 0% | 0% | 0% | 94% | 0.0 |
 | 1950s | 1026 | 100% | 0% | 5% | 0% | 0% | 0% | 96% | 0.0 |
 | 1960s | 1594 | 100% | 0% | 25% | 0% | 0% | 0% | 97% | 0.0 |
@@ -46,7 +46,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2010s | 736 | 100% | 100% | 90% | 0% | 0% | 0% | 96% | 0.0 |
 | 2020s | 443 | 100% | 100% | 88% | 0% | 0% | 0% | 98% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 11500; ogol: 18.
+**Fonte de cada jogo:** RSSSF Brasil: 11498; ogol: 18.
 
 ## 5. Formato ao longo do tempo
 
@@ -64,7 +64,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1927: 11 clubes
 - 1928: 9 clubes
 - 1929: 10 clubes
-- 1930 a 1931: 7 clubes
+- 1930: 7 clubes
+- 1931: 5 clubes
 - 1932 LMDT: 8 clubes
 - 1932 AMEG: 6 clubes
 - 1933: 9 clubes
@@ -252,6 +253,8 @@ Registradas nos módulos de `coleta/bra-mg-1/`; cada uma também aparece no rela
 - **1936 · Palestra Itália:** abandonou a liga em 28/10/1936, antes do 3º turno; todos os jogos dele foram cancelados e não contam (RSSSF: a tabela final o traz com 0 jogos)
 - **1936 · América:** abandonou a liga em 28/10/1936, antes do 3º turno; todos os jogos dele foram cancelados e não contam (RSSSF: a tabela final o traz com 0 jogos)
 - **1936 · Villa Nova:** abandonou a liga em 28/10/1936, antes do 3º turno; todos os jogos dele foram cancelados e não contam (RSSSF: a tabela final o traz com 0 jogos)
+- **1931 · América:** abandonou o campeonato (desacordo com a federação); todos os jogos dele foram anulados e a tabela final o traz sem jogos (RSSSF)
+- **1931 · Sete de Setembro:** abandonou o campeonato (desacordo com a federação); todos os jogos dele foram anulados e a tabela final o traz sem jogos (RSSSF)
 
 ### Fases da página renomeadas (por temporada) (`rsssf_mg1.FASE_ANO`)
 

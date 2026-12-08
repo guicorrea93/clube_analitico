@@ -2106,31 +2106,31 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0012,Santa Rita,Rafael Silva,25,,normal,RSSSF
 2015-0012,ASA,André Nunes,12,,normal,RSSSF
 2015-0012,ASA,Didira,63,,normal,RSSSF
-2015-0013,CSE,Luiz Paulo,29,,normal,RSSSF
-2015-0013,CEO,Tarcísio,31,,normal,RSSSF
-2015-0013,CEO,Cristiano,33,,normal,RSSSF
-2015-0013,CEO,Etinho,36,,normal,RSSSF
-2015-0014,ASA,Alex Henrique,47,,normal,RSSSF
-2015-0014,ASA,Didira,59,,normal,RSSSF
-2015-0015,Santa Rita,Daniel Cruz,11,,normal,RSSSF
-2015-0015,Santa Rita,Daniel Cruz,81,,penalti,RSSSF
-2015-0015,Ipanema-AL,Mendonça,8,,normal,RSSSF
-2015-0015,Ipanema-AL,Val,85,,normal,RSSSF
+2015-0013,Santa Rita,Daniel Cruz,11,,normal,RSSSF
+2015-0013,Santa Rita,Daniel Cruz,81,,penalti,RSSSF
+2015-0013,Ipanema-AL,Mendonça,8,,normal,RSSSF
+2015-0013,Ipanema-AL,Val,85,,normal,RSSSF
+2015-0014,CSE,Luiz Paulo,29,,normal,RSSSF
+2015-0014,CEO,Tarcísio,31,,normal,RSSSF
+2015-0014,CEO,Cristiano,33,,normal,RSSSF
+2015-0014,CEO,Etinho,36,,normal,RSSSF
+2015-0015,ASA,Alex Henrique,47,,normal,RSSSF
+2015-0015,ASA,Didira,59,,normal,RSSSF
 2015-0016,CSA,Afonso,80,,normal,RSSSF
 2015-0016,ASA,Didira,63,,normal,RSSSF
-2015-0017,Santa Rita,Elton Lira,41,,normal,RSSSF
-2015-0017,CSE,Alex Murici,17,,normal,RSSSF
-2015-0018,Murici,João Paulo,3,,normal,RSSSF
-2015-0018,Murici,Alan,21,,normal,RSSSF
-2015-0018,Murici,Katê,43,,normal,RSSSF
-2015-0018,Murici,Diogo,76,,normal,RSSSF
-2015-0018,Santa Rita,Daniel Cruz,41,,normal,RSSSF
-2015-0019,Ipanema-AL,Kal,66,,penalti,RSSSF
-2015-0019,Ipanema-AL,Kal,72,,penalti,RSSSF
-2015-0021,CEO,Ivan,80,,normal,RSSSF
-2015-0021,CEO,Cleristone,82,,normal,RSSSF
-2015-0021,Murici,Gustavo,22,,normal,RSSSF
-2015-0021,Murici,Aldair,91,,normal,RSSSF
+2015-0017,CEO,Ivan,80,,normal,RSSSF
+2015-0017,CEO,Cleristone,82,,normal,RSSSF
+2015-0017,Murici,Gustavo,22,,normal,RSSSF
+2015-0017,Murici,Aldair,91,,normal,RSSSF
+2015-0018,Santa Rita,Elton Lira,41,,normal,RSSSF
+2015-0018,CSE,Alex Murici,17,,normal,RSSSF
+2015-0019,Murici,João Paulo,3,,normal,RSSSF
+2015-0019,Murici,Alan,21,,normal,RSSSF
+2015-0019,Murici,Katê,43,,normal,RSSSF
+2015-0019,Murici,Diogo,76,,normal,RSSSF
+2015-0019,Santa Rita,Daniel Cruz,41,,normal,RSSSF
+2015-0021,Ipanema-AL,Kal,66,,penalti,RSSSF
+2015-0021,Ipanema-AL,Kal,72,,penalti,RSSSF
 2015-0022,Santa Rita,Léo Carioca,40,,normal,RSSSF
 2015-0022,Santa Rita,Daniel Cruz,61,,normal,RSSSF
 2015-0024,CEO,Nem,75,,normal,RSSSF
@@ -2170,16 +2170,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0039,Murici,Katê,70,,normal,RSSSF
 2015-0039,Murici,Diogo Franã,78,,normal,RSSSF
 2015-0039,Ipanema-AL,Braw,23,,normal,RSSSF
-2015-0041,Ipanema-AL,Toninho,56,,normal,RSSSF
-2015-0041,Ipanema-AL,Palhinha,80,,normal,RSSSF
-2015-0041,Murici,Alexsandro,17,,penalti,RSSSF
-2015-0042,ASA,Rayro,6,,normal,RSSSF
-2015-0043,Coruripe,Tiago Lima,11,,normal,RSSSF
-2015-0043,Coruripe,Thiago Papel,13,,normal,RSSSF
-2015-0043,Coruripe,Thiago Papel,30,,normal,RSSSF
-2015-0043,Coruripe,Edson,83,,normal,RSSSF
-2015-0043,CSE,Luiz Paulo,69,,normal,RSSSF
-2015-0044,CRB,Gabriel,68,,normal,RSSSF
+2015-0041,ASA,Rayro,6,,normal,RSSSF
+2015-0042,Coruripe,Tiago Lima,11,,normal,RSSSF
+2015-0042,Coruripe,Thiago Papel,13,,normal,RSSSF
+2015-0042,Coruripe,Thiago Papel,30,,normal,RSSSF
+2015-0042,Coruripe,Edson,83,,normal,RSSSF
+2015-0042,CSE,Luiz Paulo,69,,normal,RSSSF
+2015-0043,CRB,Gabriel,68,,normal,RSSSF
+2015-0044,Ipanema-AL,Toninho,56,,normal,RSSSF
+2015-0044,Ipanema-AL,Palhinha,80,,normal,RSSSF
+2015-0044,Murici,Alexsandro,17,,penalti,RSSSF
 2015-0045,ASA,Rayro,33,,normal,RSSSF
 2015-0045,ASA,Alex Henrique,47,,normal,RSSSF
 2015-0045,Coruripe,Anselmo,41,,normal,RSSSF
@@ -2220,11 +2220,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0059,ASA,Alex Henrique,40,,normal,RSSSF
 2015-0060,Murici,Alexsandro,90,,normal,RSSSF
 2015-0061,Ipanema-AL,Queiroz,46,,normal,RSSSF
-2015-0063,ASA,Fábio Alves,32,,normal,RSSSF
-2015-0063,ASA,Fábio Alves,35,,normal,RSSSF
-2015-0064,CSA,Breno,47,,normal,RSSSF
-2015-0064,CSA,Reinaldo Alagoano,82,,normal,RSSSF
-2015-0065,CEO,Ivanzinho,64,,normal,RSSSF
+2015-0063,CEO,Ivanzinho,64,,normal,RSSSF
+2015-0064,ASA,Fábio Alves,32,,normal,RSSSF
+2015-0064,ASA,Fábio Alves,35,,normal,RSSSF
+2015-0065,CSA,Breno,47,,normal,RSSSF
+2015-0065,CSA,Reinaldo Alagoano,82,,normal,RSSSF
 2015-0066,ASA,Alex Henrique,30,,normal,RSSSF
 2015-0066,ASA,André Nunes,77,,normal,RSSSF
 2016-0001,Coruripe,Fabiano,69,,normal,RSSSF

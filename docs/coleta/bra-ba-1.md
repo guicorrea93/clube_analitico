@@ -509,6 +509,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Galícia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Galícia)
 - Guarany — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarany-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
+- 2 datas corrigidas (datas_corrigidas.csv; ex.: Galícia x Botafogo-BA 1944-04-13 -> 1944-04-18, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 
 ### 1944
 
@@ -560,6 +561,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Guarany — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarany-BA)
 - São Cristóvão — clube que o ogol não tem; entra só pela RSSSF
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
+- 3 datas corrigidas (datas_corrigidas.csv; ex.: Ypiranga-BA x Guarany-BA 1947-01-26 -> 1947-02-23, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 
 ### 1947
 
@@ -1017,6 +1019,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Redenção — clube que o ogol não tem; entra só pela RSSSF
 - Vitoria — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
+- 101 datas corrigidas (datas_corrigidas.csv; ex.: Vitória x Jequié 1977-03-17 -> 1976-03-17, Futebol Nacional (ano a mais na leitura da página; a edição foi de fevereiro a agosto de 1976; BRABA1-002))
 
 ### 1977
 
@@ -1673,6 +1676,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2015
 
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Serrano-BA x Jacobina, ogol 2015-03-22); fica a do ogol
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Serrano-BA x Jacobina 2015-03-22 -> 2015-03-08, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 
 ### 2016
 

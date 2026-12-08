@@ -103,7 +103,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1998 | RSSSF + ogol | 8 | 52 (52) | 191 | 0 | 2 / 0 | São Raimundo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF + ogol | 7 | 42 (42) | 145 | 0 | 2 / 1 | São Raimundo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF + ogol | 8 | 56 (56) | 162 | 0 | 13 / 0 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF + ogol | 9 | 60 (60) | 198 | 173 | 4 / 0 | Rio Negro-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2001 | RSSSF + ogol | 9 | 60 (60) | 198 | 176 | 4 / 0 | Rio Negro-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 9 | 61 (61) | 212 | 0 | 2 / 1 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 6 | 32 (32) | 143 | 0 | 3 / 1 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 10 | 92 (92) | 350 | 255 | 2 / 1 | São Raimundo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -705,9 +705,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2001
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: América-AM x Sul América, ogol 2001-05-09); fica a do ogol
-- só na RSSSF (não achado no ogol): América-AM 1-2 Sul América (2001-05-09)
-- 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
+- jogo anulado fica de fora (1): América None-None Sul América — abandonado aos 50' por falta de luz (1-0) e refeito em 09/05 (BRAM1-002)
 
 ### 2002
 

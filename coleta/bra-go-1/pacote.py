@@ -121,6 +121,13 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
         final = e["final"]
         campeao = e["campeao"]
         rebaixados = rebaixados_rsssf(e)   # marcas "Relegated" das tabelas da RSSSF
+        # "Relegated" em linha da tabela que o leitor não aceita (J diferente de V+E+D: o W.O. contra o Goiânia conta jogo sem
+        # resultado; o Vila Nova, com 0 jogo, teve os jogos anulados pela FGF): 2000, "12.Aparecida 26 4 4 17 ... Relegated"
+        # e "14.Vila Nova 0 0 0 0 0- 0 0 Relegated" (BRAGO1-002)
+        for n in {"2000": ["Aparecida", "Vila Nova"]}.get(str(ano), []):
+            if not e["mapa"].get(n):
+                raise ValueError(f"{ano}: rebaixado {n!r} sem clube nos jogos")
+            rebaixados.add(e["mapa"][n])
         ib = infobox(ano)
         subiram: set = set()   # 1ª divisão: acesso é de quem vem da A2 (fica para o pacote bra-sp-2)
         # co-campeões (D-07) também "campeao"; "vice" só para o vice (o 1º depois do campeão e dos co-campeões na
@@ -162,6 +169,12 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
                 for (jog, c), n in cont.items():
                     if n == topo:
                         linhas_art.append([str(ano), jog, nome(c), n, "contagem dos gols com autor"])
+        # artilheiro diferente no Futebol Nacional: fica a RSSSF, que a lista da Wikipédia confirma (BRAGO1-009)
+        NOTA_ARTILHEIRO = {"1953": "a lista da Wikipédia também dá 26; o Futebol Nacional dá 23",
+                           "1959": "a lista da Wikipédia também dá Laílson, 8; o Futebol Nacional dá Élson, 5"}
+        for r in linhas_art:
+            if r[0] == str(ano) and str(ano) in NOTA_ARTILHEIRO and NOTA_ARTILHEIRO[str(ano)] not in r[4]:
+                r[4] += "; " + NOTA_ARTILHEIRO[str(ano)]
         # edição
         num_clubes = len({x for p in ps for x in (p.mandante, p.visitante)})
         vice = next((nome(f["clube"]) for f in final if f["pos"] == 2), "") if campeao else ""

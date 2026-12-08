@@ -347,15 +347,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0111,Maranguape,Leilson,,,normal,RSSSF
 2002-0111,Maranguape,Adailton/PEN,,,normal,RSSSF
 2002-0111,Maranguape,Berim/PEN,,,normal,RSSSF
-2002-0112,Boa Viagem,Airton,,,normal,RSSSF
-2002-0112,Boa Viagem,Gildásio,,,normal,RSSSF
-2002-0112,Boa Viagem,Rogério,,,normal,RSSSF
-2002-0112,Fortaleza,Claudinho Paulista,,,normal,RSSSF
-2002-0112,Fortaleza,Sinval,,,normal,RSSSF
-2002-0113,Maranguape,Sérgio,,,normal,RSSSF
-2002-0113,Ceará,Vágner Mancini,,,normal,RSSSF
-2002-0114,Boa Viagem,Thompson,,,normal,RSSSF
-2002-0114,Boa Viagem,Thompson,,,normal,RSSSF
+2002-0112,Boa Viagem,Thompson,,,normal,RSSSF
+2002-0112,Boa Viagem,Thompson,,,normal,RSSSF
+2002-0113,Boa Viagem,Airton,,,normal,RSSSF
+2002-0113,Boa Viagem,Gildásio,,,normal,RSSSF
+2002-0113,Boa Viagem,Rogério,,,normal,RSSSF
+2002-0113,Fortaleza,Claudinho Paulista,,,normal,RSSSF
+2002-0113,Fortaleza,Sinval,,,normal,RSSSF
+2002-0114,Maranguape,Sérgio,,,normal,RSSSF
+2002-0114,Ceará,Vágner Mancini,,,normal,RSSSF
 2002-0115,Limoeiro,Fred,,,normal,RSSSF
 2002-0115,Limoeiro,Fred,,,normal,RSSSF
 2002-0115,Limoeiro,Paulinho Limoeiro,,,normal,RSSSF
@@ -2644,11 +2644,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0056,Iguatu,Davi,61,,normal,RSSSF
 2022-0057,Fortaleza,Titi,52,,normal,RSSSF
 2022-0058,Iguatu,Otacílio Marcos,80,,normal,RSSSF
-2022-0059,Pacajus,Robson,11,,normal,RSSSF
-2022-0059,Pacajus,Yago Picachu,45,3,normal,RSSSF
-2022-0059,Pacajus,Moisés,51,,normal,RSSSF
-2022-0059,Pacajus,Silvio Romero,75,,normal,RSSSF
-2022-0059,Pacajus,Hercules,86,,normal,RSSSF
+2022-0059,Fortaleza,Robson,11,,normal,RSSSF
+2022-0059,Fortaleza,Yago Picachu,45,3,normal,RSSSF
+2022-0059,Fortaleza,Moisés,51,,normal,RSSSF
+2022-0059,Fortaleza,Silvio Romero,75,,normal,RSSSF
+2022-0059,Fortaleza,Hercules,86,,normal,RSSSF
 2022-0060,Caucaia,Bravo,84,,normal,RSSSF
 2022-0060,Caucaia,Bravo,86,,normal,RSSSF
 2022-0061,Fortaleza,Yago,40,,normal,RSSSF

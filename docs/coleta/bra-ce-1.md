@@ -85,7 +85,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1976 | RSSSF | 10 | 133 (0) | 358 | 0 | 3 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1977 | RSSSF | 10 | 177 (0) | 433 | 0 | 3 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1978 | RSSSF | 10 | 144 (0) | 332 | 0 | 2 / 2 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1979 | RSSSF | 10 | 209 (0) | 556 | 0 | 1 / 4 | Ferroviário-CE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1979 | RSSSF | 10 | 210 (0) | 556 | 0 | 2 / 4 | Ferroviário-CE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1980 | RSSSF | 10 | 184 (0) | 493 | 0 | 1 / 5 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1981 | RSSSF | 9 | 160 (0) | 438 | 0 | 1 / 5 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1982 | RSSSF | 10 | 168 (0) | 439 | 0 | 0 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -117,7 +117,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2008 | RSSSF + ogol | 10 | 104 (104) | 334 | 0 | 2 / 3 | Fortaleza | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 10 | 105 (105) | 315 | 5 | 2 / 2 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF + ogol | 12 | 142 (142) | 432 | 0 | 1 / 4 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2011 | RSSSF + ogol | 12 | 140 (140) | 455 | 0 | 2 / 3 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2011 | RSSSF + ogol | 12 | 140 (140) | 456 | 0 | 1 / 4 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 12 | 138 (140) | 407 | 0 | 0 / 2 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2013 | RSSSF + ogol | 11 | 134 (134) | 358 | 151 | 1 / 2 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 11 | 108 (108) | 319 | 319 | 2 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -849,10 +849,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1979
 
-- tabela publicada x jogos — Primeira fase / -: Ceará tabela [9, 8, 1, 0, 27, 7] jogos [51, 34, 11, 6, 116, 40] — a tabela conta 9 jogos e as fontes trazem 51
+- tabela publicada x jogos — Primeira fase / -: Ceará tabela [9, 8, 1, 0, 27, 7] jogos [52, 34, 11, 7, 116, 40] — a tabela conta 9 jogos e as fontes trazem 52
 - tabela publicada x jogos — Primeira fase / -: Ferroviário-CE tabela [9, 6, 3, 0, 26, 10] jogos [52, 36, 11, 5, 113, 43] — a tabela conta 9 jogos e as fontes trazem 52
 - tabela publicada x jogos — Primeira fase / -: Guarani de Juazeiro tabela [9, 6, 1, 2, 14, 9] jogos [48, 21, 11, 16, 60, 54] — a tabela conta 9 jogos e as fontes trazem 48
-- tabela publicada x jogos — Primeira fase / -: Fortaleza tabela [9, 5, 1, 3, 12, 10] jogos [45, 23, 9, 13, 64, 44] — a tabela conta 9 jogos e as fontes trazem 45
+- tabela publicada x jogos — Primeira fase / -: Fortaleza tabela [9, 5, 1, 3, 12, 10] jogos [46, 24, 9, 13, 64, 44] — a tabela conta 9 jogos e as fontes trazem 46
 - tabela publicada x jogos — Primeira fase / -: América-CE tabela [9, 4, 2, 3, 9, 8] jogos [36, 9, 11, 16, 29, 49] — a tabela conta 9 jogos e as fontes trazem 36
 - tabela publicada x jogos — Primeira fase / -: Tiradentes-CE tabela [9, 3, 2, 4, 7, 12] jogos [36, 12, 12, 12, 44, 51] — a tabela conta 9 jogos e as fontes trazem 36
 - tabela publicada x jogos — Primeira fase / -: Guarany tabela [9, 2, 2, 5, 10, 14] jogos [36, 10, 9, 17, 32, 51] — a tabela conta 9 jogos e as fontes trazem 36
@@ -860,20 +860,20 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Calouros do Ar tabela [9, 1, 1, 7, 4, 21] jogos [36, 4, 6, 26, 25, 79] — a tabela conta 9 jogos e as fontes trazem 36
 - tabela publicada x jogos — Primeira fase / -: Quixadá tabela [9, 0, 3, 6, 3, 15] jogos [36, 2, 10, 24, 24, 76] — a tabela conta 9 jogos e as fontes trazem 36
 - tabela publicada x jogos — Segunda fase / -: Ferroviário-CE tabela [15, 10, 5, 0, 41, 16] jogos [52, 36, 11, 5, 113, 43] — a tabela conta 15 jogos e as fontes trazem 52
-- tabela publicada x jogos — Segunda fase / -: Ceará tabela [15, 10, 4, 1, 37, 13] jogos [51, 34, 11, 6, 116, 40] — a tabela conta 15 jogos e as fontes trazem 51
-- tabela publicada x jogos — Segunda fase / -: Fortaleza tabela [15, 6, 4, 5, 18, 20] jogos [45, 23, 9, 13, 64, 44] — a tabela conta 15 jogos e as fontes trazem 45
+- tabela publicada x jogos — Segunda fase / -: Ceará tabela [15, 10, 4, 1, 37, 13] jogos [52, 34, 11, 7, 116, 40] — a tabela conta 15 jogos e as fontes trazem 52
+- tabela publicada x jogos — Segunda fase / -: Fortaleza tabela [15, 6, 4, 5, 18, 20] jogos [46, 24, 9, 13, 64, 44] — a tabela conta 15 jogos e as fontes trazem 46
 - tabela publicada x jogos — Segunda fase / -: Guarani de Juazeiro tabela [15, 6, 3, 6, 19, 23] jogos [48, 21, 11, 16, 60, 54] — a tabela conta 15 jogos e as fontes trazem 48
-- tabela publicada x jogos — Primeira fase / -: Ceará tabela [9, 7, 2, 0, 30, 4] jogos [51, 34, 11, 6, 116, 40] — a tabela conta 9 jogos e as fontes trazem 51
+- tabela publicada x jogos — Primeira fase / -: Ceará tabela [9, 7, 2, 0, 30, 4] jogos [52, 34, 11, 7, 116, 40] — a tabela conta 9 jogos e as fontes trazem 52
 - tabela publicada x jogos — Primeira fase / -: Ferroviário-CE tabela [9, 7, 1, 1, 16, 4] jogos [52, 36, 11, 5, 113, 43] — a tabela conta 9 jogos e as fontes trazem 52
 - tabela publicada x jogos — Primeira fase / -: Icasa tabela [9, 4, 3, 2, 15, 11] jogos [42, 9, 8, 25, 49, 69] — a tabela conta 9 jogos e as fontes trazem 42
 - tabela publicada x jogos — Primeira fase / -: Guarani de Juazeiro tabela [9, 3, 5, 1, 8, 5] jogos [48, 21, 11, 16, 60, 54] — a tabela conta 9 jogos e as fontes trazem 48
 - tabela publicada x jogos — Primeira fase / -: Tiradentes-CE tabela [9, 3, 4, 2, 11, 12] jogos [36, 12, 12, 12, 44, 51] — a tabela conta 9 jogos e as fontes trazem 36
-- tabela publicada x jogos — Primeira fase / -: Fortaleza tabela [9, 4, 1, 4, 15, 7] jogos [45, 23, 9, 13, 64, 44] — a tabela conta 9 jogos e as fontes trazem 45
+- tabela publicada x jogos — Primeira fase / -: Fortaleza tabela [9, 4, 1, 4, 15, 7] jogos [46, 24, 9, 13, 64, 44] — a tabela conta 9 jogos e as fontes trazem 46
 - tabela publicada x jogos — Primeira fase / -: Quixadá tabela [9, 1, 5, 3, 7, 16] jogos [36, 2, 10, 24, 24, 76] — a tabela conta 9 jogos e as fontes trazem 36
 - tabela publicada x jogos — Primeira fase / -: América-CE tabela [9, 1, 3, 5, 7, 19] jogos [36, 9, 11, 16, 29, 49] — a tabela conta 9 jogos e as fontes trazem 36
 - tabela publicada x jogos — Primeira fase / -: Calouros do Ar tabela [9, 0, 4, 5, 7, 23] jogos [36, 4, 6, 26, 25, 79] — a tabela conta 9 jogos e as fontes trazem 36
 - tabela publicada x jogos — Primeira fase / -: Guarany tabela [9, 0, 2, 7, 3, 18] jogos [36, 10, 9, 17, 32, 51] — a tabela conta 9 jogos e as fontes trazem 36
-- tabela publicada x jogos — Segunda fase / -: Ceará tabela [15, 11, 2, 2, 42, 10] jogos [51, 34, 11, 6, 116, 40] — a tabela conta 15 jogos e as fontes trazem 51
+- tabela publicada x jogos — Segunda fase / -: Ceará tabela [15, 11, 2, 2, 42, 10] jogos [52, 34, 11, 7, 116, 40] — a tabela conta 15 jogos e as fontes trazem 52
 - tabela publicada x jogos — Segunda fase / -: Ferroviário-CE tabela [15, 11, 2, 2, 27, 11] jogos [52, 36, 11, 5, 113, 43] — a tabela conta 15 jogos e as fontes trazem 52
 - tabela publicada x jogos — Segunda fase / -: Guarani de Juazeiro tabela [15, 5, 7, 3, 13, 12] jogos [48, 21, 11, 16, 60, 54] — a tabela conta 15 jogos e as fontes trazem 48
 - tabela publicada x jogos — Segunda fase / -: Icasa tabela [15, 4, 4, 7, 16, 20] jogos [42, 9, 8, 25, 49, 69] — a tabela conta 15 jogos e as fontes trazem 42
@@ -1442,6 +1442,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Second Phase: Boa Viagem 2-0 Maranguape (2002-04-12)
 - jogo só no ogol, incluído em Third Stage: Ceará 4-2 Boa Viagem (2002-07-16)
 - só na RSSSF (não achado no ogol): Boa Viagem 0-0 Maranguape (2002-06-02)
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Boa Viagem x Maranguape 2002-06-02 -> 2002-05-12, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Ceará
 
 ### 2003
@@ -1615,42 +1616,45 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Fortaleza tabela [11, 7, 3, 1, 25, 12] jogos [22, 12, 3, 7, 44, 29] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Guarani de Juazeiro tabela [11, 6, 3, 2, 23, 15] jogos [22, 12, 6, 4, 44, 30] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Horizonte tabela [11, 5, 2, 4, 20, 17] jogos [22, 11, 4, 7, 48, 37] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Guarany tabela [11, 4, 5, 2, 19, 13] jogos [22, 10, 7, 5, 38, 30] — a tabela conta 11 jogos e as fontes trazem 22
+- tabela publicada x jogos — Primeira fase / -: Guarany tabela [11, 4, 5, 2, 19, 13] jogos [22, 10, 7, 5, 39, 30] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Tiradentes-CE tabela [11, 5, 0, 6, 21, 15] jogos [22, 10, 2, 10, 45, 33] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Icasa tabela [11, 4, 1, 6, 9, 12] jogos [22, 8, 4, 10, 30, 35] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Itapipoca tabela [11, 4, 1, 6, 13, 23] jogos [22, 10, 2, 10, 29, 36] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Limoeiro tabela [11, 3, 2, 6, 14, 18] jogos [22, 3, 5, 14, 22, 42] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Crato tabela [11, 2, 3, 6, 13, 20] jogos [22, 6, 3, 13, 33, 46] — a tabela conta 11 jogos e as fontes trazem 22
+- tabela publicada x jogos — Primeira fase / -: Crato tabela [11, 2, 3, 6, 13, 20] jogos [22, 6, 3, 13, 33, 47] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Quixadá tabela [11, 2, 3, 6, 12, 25] jogos [22, 5, 4, 13, 27, 49] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Ferroviário-CE tabela [11, 2, 1, 8, 12, 26] jogos [22, 6, 2, 14, 21, 45] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Ceará tabela [11, 8, 0, 3, 27, 11] jogos [22, 17, 2, 3, 49, 18] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Guarani de Juazeiro tabela [11, 6, 3, 2, 21, 15] jogos [22, 12, 6, 4, 44, 30] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Horizonte tabela [11, 6, 2, 3, 28, 20] jogos [22, 11, 4, 7, 48, 37] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Guarany tabela [11, 6, 2, 3, 19, 17] jogos [22, 10, 7, 5, 38, 30] — a tabela conta 11 jogos e as fontes trazem 22
+- tabela publicada x jogos — Primeira fase / -: Guarany tabela [11, 6, 2, 3, 19, 17] jogos [22, 10, 7, 5, 39, 30] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Itapipoca tabela [11, 6, 1, 4, 16, 13] jogos [22, 10, 2, 10, 29, 36] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Tiradentes-CE tabela [11, 5, 2, 4, 24, 18] jogos [22, 10, 2, 10, 45, 33] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Fortaleza tabela [11, 5, 0, 6, 19, 17] jogos [22, 12, 3, 7, 44, 29] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Icasa tabela [11, 4, 3, 4, 21, 23] jogos [22, 8, 4, 10, 30, 35] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Ferroviário-CE tabela [11, 4, 1, 6, 9, 19] jogos [22, 6, 2, 14, 21, 45] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Crato tabela [11, 4, 0, 7, 20, 26] jogos [22, 6, 3, 13, 33, 46] — a tabela conta 11 jogos e as fontes trazem 22
+- tabela publicada x jogos — Primeira fase / -: Crato tabela [11, 4, 0, 7, 20, 26] jogos [22, 6, 3, 13, 33, 47] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Quixadá tabela [11, 3, 1, 7, 15, 24] jogos [22, 5, 4, 13, 27, 49] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Limoeiro tabela [11, 0, 3, 8, 8, 24] jogos [22, 3, 5, 14, 22, 42] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Ceará tabela [11, 8, 0, 3, 27, 11] jogos [22, 17, 2, 3, 49, 18] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Guarani de Juazeiro tabela [11, 6, 3, 2, 21, 15] jogos [22, 12, 6, 4, 44, 30] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Horizonte tabela [11, 6, 2, 3, 28, 20] jogos [22, 11, 4, 7, 48, 37] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Guarany tabela [11, 6, 2, 3, 19, 17] jogos [22, 10, 7, 5, 38, 30] — a tabela conta 11 jogos e as fontes trazem 22
+- tabela publicada x jogos — Primeira fase / -: Guarany tabela [11, 6, 2, 3, 19, 17] jogos [22, 10, 7, 5, 39, 30] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Itapipoca tabela [11, 6, 1, 4, 16, 13] jogos [22, 10, 2, 10, 29, 36] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Tiradentes-CE tabela [11, 5, 2, 4, 24, 18] jogos [22, 10, 2, 10, 45, 33] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Fortaleza tabela [11, 5, 0, 6, 19, 17] jogos [22, 12, 3, 7, 44, 29] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Icasa tabela [11, 4, 3, 4, 21, 23] jogos [22, 8, 4, 10, 30, 35] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Ferroviário-CE tabela [11, 4, 1, 6, 9, 19] jogos [22, 6, 2, 14, 21, 45] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — Primeira fase / -: Crato tabela [11, 4, 0, 7, 20, 26] jogos [22, 6, 3, 13, 33, 46] — a tabela conta 11 jogos e as fontes trazem 22
+- tabela publicada x jogos — Primeira fase / -: Crato tabela [11, 4, 0, 7, 20, 26] jogos [22, 6, 3, 13, 33, 47] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Quixadá tabela [11, 3, 1, 7, 15, 24] jogos [22, 5, 4, 13, 27, 49] — a tabela conta 11 jogos e as fontes trazem 22
 - tabela publicada x jogos — Primeira fase / -: Limoeiro tabela [11, 0, 3, 8, 8, 24] jogos [22, 3, 5, 14, 22, 42] — a tabela conta 11 jogos e as fontes trazem 22
+- tabela publicada x jogos — Fase final / -: Guarany tabela [23, 10, 7, 6, 38, 31] jogos [23, 10, 7, 6, 39, 31] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase final / -: Crato tabela [22, 6, 3, 13, 33, 46] jogos [22, 6, 3, 13, 33, 47] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar diferente no ogol — Guarany x Crato (2011-03-20): RSSSF 2-1, ogol 3-1; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 10 jogos (ex.: Guarany x Horizonte, ogol 2011-03-31); fica a do ogol
 - jogo só no ogol, incluído em Final: Horizonte 2-2 Guarani de Juazeiro (2011-05-11)
 - jogo só no ogol, incluído em Final: Guarani de Juazeiro 4-0 Horizonte (2011-05-14)
+- 1 placares corrigidos (placares_corrigidos.csv, Futebol Nacional e ogol dão 3-1 (BRACE1-005))
 
 ### 2012
 
@@ -1700,6 +1704,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Semifinal: Ceará 0-1 Atlético Cearense (2018-04-01)
 - jogo só no ogol, incluído em Final: Ceará 2-1 Fortaleza (2018-04-05)
 - jogo só no ogol, incluído em Final: Fortaleza 1-2 Ceará (2018-04-08)
+- 2 datas corrigidas (datas_corrigidas.csv; ex.: Fortaleza x Ceará 2018-03-04 -> 2018-02-04, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 
 ### 2019
 
@@ -1738,6 +1743,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Final: Caucaia 0-0 Fortaleza (2022-04-23)
 - jogo só no ogol, incluído em Final: Fortaleza 4-0 Caucaia (2022-04-24)
 - W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Crato x Ferroviário (2022-02-19)
+- 1 placares corrigidos (placares_corrigidos.csv, Futebol Nacional e ogol dão 0-5; os cinco autores da página são do Fortaleza (BRACE1-005))
 
 ### 2023
 

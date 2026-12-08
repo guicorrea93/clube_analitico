@@ -405,7 +405,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1977,1º Turno,Grupo C,2,Tuna Luso,Tuna Luso,4,3,0,1,5,1,6,https://rsssfbrasil.com/tablesfq/pa1977.htm
 1977,1º Turno,Grupo C,3,Santarém,Santarém,4,1,1,2,4,5,3,https://rsssfbrasil.com/tablesfq/pa1977.htm
 1977,1º Turno,Grupo C,4,Altamira,Altamira,4,1,1,2,2,5,3,https://rsssfbrasil.com/tablesfq/pa1977.htm
-1977,1º Turno,Grupo C,5,Internacional,Internacional-PA,4,0,1,3,1,6,1,https://rsssfbrasil.com/tablesfq/pa1977.htm
+1977,1º Turno,Grupo C,5,Internacional,Internacional (Alenquer),4,0,1,3,1,6,1,https://rsssfbrasil.com/tablesfq/pa1977.htm
 1977,Primeira fase,,1,Remo,Remo,2,1,1,0,4,1,3,https://rsssfbrasil.com/tablesfq/pa1977.htm
 1977,Primeira fase,,2,Comercial,Comercial-PA,2,1,1,0,4,2,3,https://rsssfbrasil.com/tablesfq/pa1977.htm
 1977,Primeira fase,,3,Castanhal,Castanhal,2,0,0,2,1,6,0,https://rsssfbrasil.com/tablesfq/pa1977.htm
@@ -422,7 +422,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1977,2º Turno,Grupo C,2,Altamira,Altamira,4,3,0,1,6,6,6,https://rsssfbrasil.com/tablesfq/pa1977.htm
 1977,2º Turno,Grupo C,3,Santarém,Santarém,4,2,0,2,7,9,4,https://rsssfbrasil.com/tablesfq/pa1977.htm
 1977,2º Turno,Grupo C,4,Liberato de Castro,Liberato de Castro,4,1,0,3,4,12,2,https://rsssfbrasil.com/tablesfq/pa1977.htm
-1977,2º Turno,Grupo C,5,Internacional,Internacional-PA,4,0,1,3,1,5,1,https://rsssfbrasil.com/tablesfq/pa1977.htm
+1977,2º Turno,Grupo C,5,Internacional,Internacional (Alenquer),4,0,1,3,1,5,1,https://rsssfbrasil.com/tablesfq/pa1977.htm
 1977,Segunda fase,,1,Remo,Remo,2,1,1,0,3,1,3,https://rsssfbrasil.com/tablesfq/pa1977.htm
 1977,Segunda fase,,2,Paysandu,Paysandu,2,1,0,1,2,3,2,https://rsssfbrasil.com/tablesfq/pa1977.htm
 1977,Segunda fase,,3,Tuna Luso,Tuna Luso,2,0,1,1,2,3,1,https://rsssfbrasil.com/tablesfq/pa1977.htm
@@ -455,7 +455,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1977,Combined Table - All stages,,11,Sacramenta,Sacramenta,10,2,2,6,4,13,6,https://rsssfbrasil.com/tablesfq/pa1977.htm
 1977,Combined Table - All stages,,12,Júlio César,Júlio César,8,2,1,5,6,18,5,https://rsssfbrasil.com/tablesfq/pa1977.htm
 1977,Combined Table - All stages,,13,Sport Belém,Sport Belém,7,0,3,4,2,10,3,https://rsssfbrasil.com/tablesfq/pa1977.htm
-1977,Combined Table - All stages,,14,Internacional,Internacional-PA,8,0,2,6,2,11,2,https://rsssfbrasil.com/tablesfq/pa1977.htm
+1977,Combined Table - All stages,,14,Internacional,Internacional (Alenquer),8,0,2,6,2,11,2,https://rsssfbrasil.com/tablesfq/pa1977.htm
 1977,Fase final,,1,Remo,Remo,6,5,1,0,12,5,13,https://rsssfbrasil.com/tablesfq/pa1977.htm
 1977,Fase final,,2,Paysandu,Paysandu,6,2,3,1,8,6,7,https://rsssfbrasil.com/tablesfq/pa1977.htm
 1977,Fase final,,3,Tuna Luso,Tuna Luso,6,1,1,4,2,5,4,https://rsssfbrasil.com/tablesfq/pa1977.htm
@@ -1565,24 +1565,24 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2003,Terceira fase,,2,Tuna Luso,Tuna Luso,3,1,1,1,4,2,4,https://rsssfbrasil.com/tablesfq/pa2003.htm
 2003,Terceira fase,,3,Paysandu,Paysandu,3,1,1,1,3,2,4,https://rsssfbrasil.com/tablesfq/pa2003.htm
 2003,Terceira fase,,4,Águia de Marabá,Águia,3,1,0,2,2,6,3,https://rsssfbrasil.com/tablesfq/pa2003.htm
-2004,Primeira fase,,1,Carajás,Carajás,9,6,2,1,16,7,20,https://rsssfbrasil.com/tablesfq/pa2004.htm
-2004,Primeira fase,,2,Ananindeua,Ananindeua,9,5,2,2,21,7,17,https://rsssfbrasil.com/tablesfq/pa2004.htm
-2004,Primeira fase,,3,Bragantino,Bragantino-PA,9,4,5,0,15,8,17,https://rsssfbrasil.com/tablesfq/pa2004.htm
-2004,Primeira fase,,4,Castanhal,Castanhal,9,4,3,2,16,10,15,https://rsssfbrasil.com/tablesfq/pa2004.htm
-2004,Primeira fase,,5,São Raimundo,São Raimundo-PA,9,4,3,2,17,14,15,https://rsssfbrasil.com/tablesfq/pa2004.htm
-2004,Primeira fase,,6,Pedreira,Pedreira-PA,9,4,2,3,20,13,14,https://rsssfbrasil.com/tablesfq/pa2004.htm
-2004,Primeira fase,,7,Vênus,Vênus-PA,9,2,3,4,11,13,9,https://rsssfbrasil.com/tablesfq/pa2004.htm
-2004,Primeira fase,,8,Sport Belém,Sport Belém,9,2,3,4,13,17,9,https://rsssfbrasil.com/tablesfq/pa2004.htm
-2004,Primeira fase,,9,Vila Rica,Vila Rica,9,2,1,6,12,21,7,https://rsssfbrasil.com/tablesfq/pa2004.htm
-2004,Primeira fase,,10,Tiradentes,Tiradentes-PA,9,0,0,9,5,36,0,https://rsssfbrasil.com/tablesfq/pa2004.htm
-2004,Primeira fase,,1,Remo,Remo,7,7,0,0,15,4,21,https://rsssfbrasil.com/tablesfq/pa2004.htm
-2004,Primeira fase,,2,Paysandu,Paysandu,7,4,2,1,15,6,14,https://rsssfbrasil.com/tablesfq/pa2004.htm
-2004,Primeira fase,,3,Castanhal,Castanhal,7,4,0,3,13,5,12,https://rsssfbrasil.com/tablesfq/pa2004.htm
-2004,Primeira fase,,4,Ananindeua,Ananindeua,7,3,3,1,5,3,12,https://rsssfbrasil.com/tablesfq/pa2004.htm
-2004,Primeira fase,,5,Tuna Luso,Tuna Luso,7,3,1,3,10,9,10,https://rsssfbrasil.com/tablesfq/pa2004.htm
-2004,Primeira fase,,6,Bragantino,Bragantino-PA,7,1,3,3,4,10,6,https://rsssfbrasil.com/tablesfq/pa2004.htm
-2004,Primeira fase,,7,guia de Marab,,7,1,0,6,5,15,3,https://rsssfbrasil.com/tablesfq/pa2004.htm
-2004,Primeira fase,,8,Carajás,Carajás,7,0,1,6,0,15,1,https://rsssfbrasil.com/tablesfq/pa2004.htm
+2004,Fase preliminar,,1,Carajás,Carajás,9,6,2,1,16,7,20,https://rsssfbrasil.com/tablesfq/pa2004.htm
+2004,Fase preliminar,,2,Ananindeua,Ananindeua,9,5,2,2,21,7,17,https://rsssfbrasil.com/tablesfq/pa2004.htm
+2004,Fase preliminar,,3,Bragantino,Bragantino-PA,9,4,5,0,15,8,17,https://rsssfbrasil.com/tablesfq/pa2004.htm
+2004,Fase preliminar,,4,Castanhal,Castanhal,9,4,3,2,16,10,15,https://rsssfbrasil.com/tablesfq/pa2004.htm
+2004,Fase preliminar,,5,São Raimundo,São Raimundo-PA,9,4,3,2,17,14,15,https://rsssfbrasil.com/tablesfq/pa2004.htm
+2004,Fase preliminar,,6,Pedreira,Pedreira-PA,9,4,2,3,20,13,14,https://rsssfbrasil.com/tablesfq/pa2004.htm
+2004,Fase preliminar,,7,Vênus,Vênus-PA,9,2,3,4,11,13,9,https://rsssfbrasil.com/tablesfq/pa2004.htm
+2004,Fase preliminar,,8,Sport Belém,Sport Belém,9,2,3,4,13,17,9,https://rsssfbrasil.com/tablesfq/pa2004.htm
+2004,Fase preliminar,,9,Vila Rica,Vila Rica,9,2,1,6,12,21,7,https://rsssfbrasil.com/tablesfq/pa2004.htm
+2004,Fase preliminar,,10,Tiradentes,Tiradentes-PA,9,0,0,9,5,36,0,https://rsssfbrasil.com/tablesfq/pa2004.htm
+2004,1º Turno,,1,Remo,Remo,7,7,0,0,15,4,21,https://rsssfbrasil.com/tablesfq/pa2004.htm
+2004,1º Turno,,2,Paysandu,Paysandu,7,4,2,1,15,6,14,https://rsssfbrasil.com/tablesfq/pa2004.htm
+2004,1º Turno,,3,Castanhal,Castanhal,7,4,0,3,13,5,12,https://rsssfbrasil.com/tablesfq/pa2004.htm
+2004,1º Turno,,4,Ananindeua,Ananindeua,7,3,3,1,5,3,12,https://rsssfbrasil.com/tablesfq/pa2004.htm
+2004,1º Turno,,5,Tuna Luso,Tuna Luso,7,3,1,3,10,9,10,https://rsssfbrasil.com/tablesfq/pa2004.htm
+2004,1º Turno,,6,Bragantino,Bragantino-PA,7,1,3,3,4,10,6,https://rsssfbrasil.com/tablesfq/pa2004.htm
+2004,1º Turno,,7,guia de Marab,,7,1,0,6,5,15,3,https://rsssfbrasil.com/tablesfq/pa2004.htm
+2004,1º Turno,,8,Carajás,Carajás,7,0,1,6,0,15,1,https://rsssfbrasil.com/tablesfq/pa2004.htm
 2004,Final,,1,Remo,Remo,7,7,0,0,22,5,21,https://rsssfbrasil.com/tablesfq/pa2004.htm
 2004,Final,,2,Paysandu,Paysandu,7,6,0,1,16,4,18,https://rsssfbrasil.com/tablesfq/pa2004.htm
 2004,Final,,3,Castanhal,Castanhal,7,4,1,2,14,13,13,https://rsssfbrasil.com/tablesfq/pa2004.htm
@@ -1605,31 +1605,31 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2004,Fase final,,12,Sport Belém,Sport Belém,9,2,3,4,13,17,9,https://rsssfbrasil.com/tablesfq/pa2004.htm
 2004,Fase final,,13,Vila Rica,Vila Rica,9,2,1,6,12,21,7,https://rsssfbrasil.com/tablesfq/pa2004.htm
 2004,Fase final,,14,Tiradentes,Tiradentes-PA,9,0,0,9,5,36,0,https://rsssfbrasil.com/tablesfq/pa2004.htm
-2005,Primeira fase,,1,São Raimundo,São Raimundo-PA,9,6,1,2,15,10,19,https://rsssfbrasil.com/tablesfq/pa2005.htm
-2005,Primeira fase,,2,Abaeté,Abaeté,9,5,4,0,12,4,19,https://rsssfbrasil.com/tablesfq/pa2005.htm
-2005,Primeira fase,,3,Pedreira,Pedreira-PA,9,6,0,3,16,8,18,https://rsssfbrasil.com/tablesfq/pa2005.htm
-2005,Primeira fase,,4,Águia,Águia,9,4,3,2,18,15,15,https://rsssfbrasil.com/tablesfq/pa2005.htm
-2005,Primeira fase,,5,Bragantino,Bragantino-PA,9,4,1,4,12,10,13,https://rsssfbrasil.com/tablesfq/pa2005.htm
-2005,Primeira fase,,6,Carajás,Carajás,9,3,4,2,15,8,13,https://rsssfbrasil.com/tablesfq/pa2005.htm
-2005,Primeira fase,,7,Tuna Luso,Tuna Luso,9,3,3,3,15,14,12,https://rsssfbrasil.com/tablesfq/pa2005.htm
-2005,Primeira fase,,8,Sport Belém,Sport Belém,9,3,0,6,9,21,9,https://rsssfbrasil.com/tablesfq/pa2005.htm
-2005,Primeira fase,,9,Vênus,Vênus-PA,9,1,3,5,7,14,6,https://rsssfbrasil.com/tablesfq/pa2005.htm
-2005,Primeira fase,,10,Independente,Independente Tucuruí,9,0,1,8,6,21,1,https://rsssfbrasil.com/tablesfq/pa2005.htm
-2005,Primeira fase,Grupo A,1,Remo,Remo,7,3,1,3,14,12,10,https://rsssfbrasil.com/tablesfq/pa2005.htm
-2005,Primeira fase,Grupo A,2,São Raimundo,São Raimundo-PA,7,3,1,3,10,8,10,https://rsssfbrasil.com/tablesfq/pa2005.htm
-2005,Primeira fase,Grupo A,3,Castanhal,Castanhal,7,1,2,4,8,11,5,https://rsssfbrasil.com/tablesfq/pa2005.htm
-2005,Primeira fase,Grupo A,4,Pedreira,Pedreira-PA,7,1,2,4,11,17,5,https://rsssfbrasil.com/tablesfq/pa2005.htm
-2005,Primeira fase,Grupo B,1,Paysandu,Paysandu,7,5,0,2,14,8,15,https://rsssfbrasil.com/tablesfq/pa2005.htm
-2005,Primeira fase,Grupo B,2,Águia,Águia,7,4,2,1,8,4,14,https://rsssfbrasil.com/tablesfq/pa2005.htm
-2005,Primeira fase,Grupo B,3,Abaeté,Abaeté,7,2,3,2,11,13,9,https://rsssfbrasil.com/tablesfq/pa2005.htm
-2005,Primeira fase,Grupo B,4,Ananindeua,Ananindeua,7,1,2,4,8,14,5,https://rsssfbrasil.com/tablesfq/pa2005.htm
-2005,Segunda fase,Grupo A,1,Remo,Remo,7,4,0,3,16,10,12,https://rsssfbrasil.com/tablesfq/pa2005.htm
-2005,Segunda fase,Grupo A,2,Castanhal,Castanhal,7,4,0,3,8,12,12,https://rsssfbrasil.com/tablesfq/pa2005.htm
-2005,Segunda fase,Grupo A,3,São Raimundo,São Raimundo-PA,7,3,1,3,14,13,10,https://rsssfbrasil.com/tablesfq/pa2005.htm
-2005,Segunda fase,Grupo A,4,Pedreira,Pedreira-PA,7,1,2,4,10,16,5,https://rsssfbrasil.com/tablesfq/pa2005.htm
-2005,Segunda fase,Grupo B,1,Paysandu,Paysandu,7,4,3,0,15,6,15,https://rsssfbrasil.com/tablesfq/pa2005.htm
-2005,Segunda fase,Grupo B,2,Abaeté,Abaeté,7,3,3,1,6,4,12,https://rsssfbrasil.com/tablesfq/pa2005.htm
-2005,Segunda fase,Grupo B,3,Ananindeua,Ananindeua,7,2,2,3,7,9,8,https://rsssfbrasil.com/tablesfq/pa2005.htm
+2005,Fase preliminar,,1,São Raimundo,São Raimundo-PA,9,6,1,2,15,10,19,https://rsssfbrasil.com/tablesfq/pa2005.htm
+2005,Fase preliminar,,2,Abaeté,Abaeté,9,5,4,0,12,4,19,https://rsssfbrasil.com/tablesfq/pa2005.htm
+2005,Fase preliminar,,3,Pedreira,Pedreira-PA,9,6,0,3,16,8,18,https://rsssfbrasil.com/tablesfq/pa2005.htm
+2005,Fase preliminar,,4,Águia,Águia,9,4,3,2,18,15,15,https://rsssfbrasil.com/tablesfq/pa2005.htm
+2005,Fase preliminar,,5,Bragantino,Bragantino-PA,9,4,1,4,12,10,13,https://rsssfbrasil.com/tablesfq/pa2005.htm
+2005,Fase preliminar,,6,Carajás,Carajás,9,3,4,2,15,8,13,https://rsssfbrasil.com/tablesfq/pa2005.htm
+2005,Fase preliminar,,7,Tuna Luso,Tuna Luso,9,3,3,3,15,14,12,https://rsssfbrasil.com/tablesfq/pa2005.htm
+2005,Fase preliminar,,8,Sport Belém,Sport Belém,9,3,0,6,9,21,9,https://rsssfbrasil.com/tablesfq/pa2005.htm
+2005,Fase preliminar,,9,Vênus,Vênus-PA,9,1,3,5,7,14,6,https://rsssfbrasil.com/tablesfq/pa2005.htm
+2005,Fase preliminar,,10,Independente,Independente Tucuruí,9,0,1,8,6,21,1,https://rsssfbrasil.com/tablesfq/pa2005.htm
+2005,1º Turno,Grupo A,1,Remo,Remo,7,3,1,3,14,12,10,https://rsssfbrasil.com/tablesfq/pa2005.htm
+2005,1º Turno,Grupo A,2,São Raimundo,São Raimundo-PA,7,3,1,3,10,8,10,https://rsssfbrasil.com/tablesfq/pa2005.htm
+2005,1º Turno,Grupo A,3,Castanhal,Castanhal,7,1,2,4,8,11,5,https://rsssfbrasil.com/tablesfq/pa2005.htm
+2005,1º Turno,Grupo A,4,Pedreira,Pedreira-PA,7,1,2,4,11,17,5,https://rsssfbrasil.com/tablesfq/pa2005.htm
+2005,1º Turno,Grupo B,1,Paysandu,Paysandu,7,5,0,2,14,8,15,https://rsssfbrasil.com/tablesfq/pa2005.htm
+2005,1º Turno,Grupo B,2,Águia,Águia,7,4,2,1,8,4,14,https://rsssfbrasil.com/tablesfq/pa2005.htm
+2005,1º Turno,Grupo B,3,Abaeté,Abaeté,7,2,3,2,11,13,9,https://rsssfbrasil.com/tablesfq/pa2005.htm
+2005,1º Turno,Grupo B,4,Ananindeua,Ananindeua,7,1,2,4,8,14,5,https://rsssfbrasil.com/tablesfq/pa2005.htm
+2005,2º Turno,Grupo A,1,Remo,Remo,7,4,0,3,16,10,12,https://rsssfbrasil.com/tablesfq/pa2005.htm
+2005,2º Turno,Grupo A,2,Castanhal,Castanhal,7,4,0,3,8,12,12,https://rsssfbrasil.com/tablesfq/pa2005.htm
+2005,2º Turno,Grupo A,3,São Raimundo,São Raimundo-PA,7,3,1,3,14,13,10,https://rsssfbrasil.com/tablesfq/pa2005.htm
+2005,2º Turno,Grupo A,4,Pedreira,Pedreira-PA,7,1,2,4,10,16,5,https://rsssfbrasil.com/tablesfq/pa2005.htm
+2005,2º Turno,Grupo B,1,Paysandu,Paysandu,7,4,3,0,15,6,15,https://rsssfbrasil.com/tablesfq/pa2005.htm
+2005,2º Turno,Grupo B,2,Abaeté,Abaeté,7,3,3,1,6,4,12,https://rsssfbrasil.com/tablesfq/pa2005.htm
+2005,2º Turno,Grupo B,3,Ananindeua,Ananindeua,7,2,2,3,7,9,8,https://rsssfbrasil.com/tablesfq/pa2005.htm
 2005,Segunda fase,,1,Paysandu,Paysandu,16,9,5,2,31,16,32,https://rsssfbrasil.com/tablesfq/pa2005.htm
 2005,Segunda fase,,2,Remo,Remo,16,7,3,6,32,24,24,https://rsssfbrasil.com/tablesfq/pa2005.htm
 2005,Segunda fase,,3,Abaeté,Abaeté,14,5,6,3,17,17,21,https://rsssfbrasil.com/tablesfq/pa2005.htm
@@ -1652,62 +1652,62 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2005,Segunda fase,,12,Sport Belém,Sport Belém,9,3,0,6,9,21,9,https://rsssfbrasil.com/tablesfq/pa2005.htm
 2005,Segunda fase,,13,Vênus,Vênus-PA,9,1,3,5,7,14,6,https://rsssfbrasil.com/tablesfq/pa2005.htm
 2005,Segunda fase,,14,Independente,Independente Tucuruí,9,0,1,8,6,21,1,https://rsssfbrasil.com/tablesfq/pa2005.htm
-2006,Primeira fase,,1,Castanhal,Castanhal,9,6,3,0,22,11,21,https://rsssfbrasil.com/tablesfq/pa2006.htm
-2006,Primeira fase,,2,Ananindeua,Ananindeua,9,6,0,3,16,11,18,https://rsssfbrasil.com/tablesfq/pa2006.htm
-2006,Primeira fase,,3,Águia,Águia,9,5,2,2,14,9,17,https://rsssfbrasil.com/tablesfq/pa2006.htm
-2006,Primeira fase,,4,Vênus,Vênus-PA,9,3,4,2,21,17,13,https://rsssfbrasil.com/tablesfq/pa2006.htm
-2006,Primeira fase,,5,Pedreira,Pedreira-PA,9,3,4,2,9,10,13,https://rsssfbrasil.com/tablesfq/pa2006.htm
-2006,Primeira fase,,6,Tuna Luso,Tuna Luso,9,3,3,3,15,13,12,https://rsssfbrasil.com/tablesfq/pa2006.htm
-2006,Primeira fase,,7,Bragantino,Bragantino-PA,9,3,3,3,7,8,12,https://rsssfbrasil.com/tablesfq/pa2006.htm
-2006,Primeira fase,,8,Sport Belém,Sport Belém,9,3,1,5,10,13,10,https://rsssfbrasil.com/tablesfq/pa2006.htm
-2006,Primeira fase,,9,Tiradentes,Tiradentes-PA,9,0,4,5,7,19,4,https://rsssfbrasil.com/tablesfq/pa2006.htm
-2006,Primeira fase,,10,Izabelense,Izabelense,9,0,2,7,9,19,2,https://rsssfbrasil.com/tablesfq/pa2006.htm
-2006,Primeira fase,Grupo A,1,Paysandu,Paysandu,7,3,2,2,17,13,11,https://rsssfbrasil.com/tablesfq/pa2006.htm
-2006,Primeira fase,Grupo A,2,Abaeté,Abaeté,7,3,2,2,14,13,11,https://rsssfbrasil.com/tablesfq/pa2006.htm
-2006,Primeira fase,Grupo A,3,Castanhal,Castanhal,7,2,2,3,13,15,8,https://rsssfbrasil.com/tablesfq/pa2006.htm
-2006,Primeira fase,Grupo A,4,Águia,Águia,7,2,1,4,10,17,7,https://rsssfbrasil.com/tablesfq/pa2006.htm
-2006,Primeira fase,Grupo B,1,Remo,Remo,7,6,1,0,18,5,19,https://rsssfbrasil.com/tablesfq/pa2006.htm
-2006,Primeira fase,Grupo B,2,Ananindeua,Ananindeua,7,2,2,3,10,12,8,https://rsssfbrasil.com/tablesfq/pa2006.htm
-2006,Primeira fase,Grupo B,3,São Raimundo,São Raimundo-PA,7,1,3,3,10,13,6,https://rsssfbrasil.com/tablesfq/pa2006.htm
-2006,Primeira fase,Grupo B,4,Vênus,Vênus-PA,7,1,2,4,7,16,5,https://rsssfbrasil.com/tablesfq/pa2006.htm
-2006,Segunda fase,Grupo A,1,Castanhal,Castanhal,7,4,2,1,14,7,14,https://rsssfbrasil.com/tablesfq/pa2006.htm
-2006,Segunda fase,Grupo A,2,Abaeté,Abaeté,7,3,2,2,9,9,11,https://rsssfbrasil.com/tablesfq/pa2006.htm
-2006,Segunda fase,Grupo A,3,Paysandu,Paysandu,7,2,3,2,7,7,9,https://rsssfbrasil.com/tablesfq/pa2006.htm
-2006,Segunda fase,Grupo A,4,Águia,Águia,7,0,3,4,9,18,3,https://rsssfbrasil.com/tablesfq/pa2006.htm
-2006,Segunda fase,Grupo B,1,Ananindeua,Ananindeua,7,5,0,2,17,8,15,https://rsssfbrasil.com/tablesfq/pa2006.htm
-2006,Segunda fase,Grupo B,2,Remo,Remo,7,4,3,0,11,4,14,https://rsssfbrasil.com/tablesfq/pa2006.htm
-2006,Segunda fase,Grupo B,3,Vênus,Vênus-PA,7,2,0,5,8,12,6,https://rsssfbrasil.com/tablesfq/pa2006.htm
-2006,Segunda fase,Grupo B,4,São Raimundo,São Raimundo-PA,7,1,1,5,7,19,4,https://rsssfbrasil.com/tablesfq/pa2006.htm
-2007,Primeira fase,,1,Bragantino,Bragantino-PA,9,5,3,1,13,6,18,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Primeira fase,,2,Tuna Luso,Tuna Luso,9,5,1,3,13,10,16,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Primeira fase,,3,Abaeté,Abaeté,9,4,3,2,13,8,15,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Primeira fase,,4,Vênus,Vênus-PA,9,3,5,1,6,5,14,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Primeira fase,,5,Pedreira,Pedreira-PA,9,4,0,5,8,9,12,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Primeira fase,,6,Águia,Águia,9,3,3,3,15,10,12,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Primeira fase,,7,Tiradentes,Tiradentes-PA,9,3,2,4,9,14,11,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Primeira fase,,8,São Raimundo,São Raimundo-PA,9,3,1,5,6,12,10,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Primeira fase,,9,Sport Belém,Sport Belém,9,3,0,6,9,10,9,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Primeira fase,,10,Vila Rica,Vila Rica,9,1,4,4,7,15,7,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Segunda fase,,1,Ananindeua,Ananindeua,9,6,1,2,15,10,19,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Segunda fase,,2,Tuna Luso,Tuna Luso,9,5,3,1,10,4,18,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Segunda fase,,3,Remo,Remo,9,5,2,2,20,6,17,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Segunda fase,,4,Paysandu,Paysandu,9,4,3,2,15,11,15,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Segunda fase,,5,Abaeté,Abaeté,9,3,5,1,10,9,14,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Segunda fase,,6,Águia,Águia,9,4,1,4,12,9,13,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Segunda fase,,7,Castanhal,Castanhal,9,3,3,3,10,12,12,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Segunda fase,,8,Bragantino,Bragantino-PA,9,2,2,5,6,14,8,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Segunda fase,,9,Pedreira,Pedreira-PA,9,1,2,6,6,14,5,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Segunda fase,,10,Vênus,Vênus-PA,9,0,2,7,9,24,2,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Segunda fase,,1,Remo,Remo,9,7,2,0,23,10,23,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Segunda fase,,2,Ananindeua,Ananindeua,9,4,5,0,18,10,17,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Segunda fase,,3,Paysandu,Paysandu,9,5,1,3,14,10,16,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Segunda fase,,4,Abaeté,Abaeté,9,4,2,3,15,13,14,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Segunda fase,,5,Vênus,Vênus-PA,9,3,4,2,15,13,13,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Segunda fase,,6,Águia,Águia,9,3,4,2,14,12,13,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Segunda fase,,7,Castanhal,Castanhal,9,3,1,5,15,16,10,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Segunda fase,,8,Tuna Luso,Tuna Luso,9,0,6,3,7,15,6,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Segunda fase,,9,Bragantino,Bragantino-PA,9,0,4,5,8,14,4,https://rsssfbrasil.com/tablesfq/pa2007.htm
-2007,Segunda fase,,10,Pedreira,Pedreira-PA,9,0,3,6,6,22,3,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2006,Fase preliminar,,1,Castanhal,Castanhal,9,6,3,0,22,11,21,https://rsssfbrasil.com/tablesfq/pa2006.htm
+2006,Fase preliminar,,2,Ananindeua,Ananindeua,9,6,0,3,16,11,18,https://rsssfbrasil.com/tablesfq/pa2006.htm
+2006,Fase preliminar,,3,Águia,Águia,9,5,2,2,14,9,17,https://rsssfbrasil.com/tablesfq/pa2006.htm
+2006,Fase preliminar,,4,Vênus,Vênus-PA,9,3,4,2,21,17,13,https://rsssfbrasil.com/tablesfq/pa2006.htm
+2006,Fase preliminar,,5,Pedreira,Pedreira-PA,9,3,4,2,9,10,13,https://rsssfbrasil.com/tablesfq/pa2006.htm
+2006,Fase preliminar,,6,Tuna Luso,Tuna Luso,9,3,3,3,15,13,12,https://rsssfbrasil.com/tablesfq/pa2006.htm
+2006,Fase preliminar,,7,Bragantino,Bragantino-PA,9,3,3,3,7,8,12,https://rsssfbrasil.com/tablesfq/pa2006.htm
+2006,Fase preliminar,,8,Sport Belém,Sport Belém,9,3,1,5,10,13,10,https://rsssfbrasil.com/tablesfq/pa2006.htm
+2006,Fase preliminar,,9,Tiradentes,Tiradentes-PA,9,0,4,5,7,19,4,https://rsssfbrasil.com/tablesfq/pa2006.htm
+2006,Fase preliminar,,10,Izabelense,Izabelense,9,0,2,7,9,19,2,https://rsssfbrasil.com/tablesfq/pa2006.htm
+2006,1º Turno,Grupo A,1,Paysandu,Paysandu,7,3,2,2,17,13,11,https://rsssfbrasil.com/tablesfq/pa2006.htm
+2006,1º Turno,Grupo A,2,Abaeté,Abaeté,7,3,2,2,14,13,11,https://rsssfbrasil.com/tablesfq/pa2006.htm
+2006,1º Turno,Grupo A,3,Castanhal,Castanhal,7,2,2,3,13,15,8,https://rsssfbrasil.com/tablesfq/pa2006.htm
+2006,1º Turno,Grupo A,4,Águia,Águia,7,2,1,4,10,17,7,https://rsssfbrasil.com/tablesfq/pa2006.htm
+2006,1º Turno,Grupo B,1,Remo,Remo,7,6,1,0,18,5,19,https://rsssfbrasil.com/tablesfq/pa2006.htm
+2006,1º Turno,Grupo B,2,Ananindeua,Ananindeua,7,2,2,3,10,12,8,https://rsssfbrasil.com/tablesfq/pa2006.htm
+2006,1º Turno,Grupo B,3,São Raimundo,São Raimundo-PA,7,1,3,3,10,13,6,https://rsssfbrasil.com/tablesfq/pa2006.htm
+2006,1º Turno,Grupo B,4,Vênus,Vênus-PA,7,1,2,4,7,16,5,https://rsssfbrasil.com/tablesfq/pa2006.htm
+2006,2º Turno,Grupo A,1,Castanhal,Castanhal,7,4,2,1,14,7,14,https://rsssfbrasil.com/tablesfq/pa2006.htm
+2006,2º Turno,Grupo A,2,Abaeté,Abaeté,7,3,2,2,9,9,11,https://rsssfbrasil.com/tablesfq/pa2006.htm
+2006,2º Turno,Grupo A,3,Paysandu,Paysandu,7,2,3,2,7,7,9,https://rsssfbrasil.com/tablesfq/pa2006.htm
+2006,2º Turno,Grupo A,4,Águia,Águia,7,0,3,4,9,18,3,https://rsssfbrasil.com/tablesfq/pa2006.htm
+2006,2º Turno,Grupo B,1,Ananindeua,Ananindeua,7,5,0,2,17,8,15,https://rsssfbrasil.com/tablesfq/pa2006.htm
+2006,2º Turno,Grupo B,2,Remo,Remo,7,4,3,0,11,4,14,https://rsssfbrasil.com/tablesfq/pa2006.htm
+2006,2º Turno,Grupo B,3,Vênus,Vênus-PA,7,2,0,5,8,12,6,https://rsssfbrasil.com/tablesfq/pa2006.htm
+2006,2º Turno,Grupo B,4,São Raimundo,São Raimundo-PA,7,1,1,5,7,19,4,https://rsssfbrasil.com/tablesfq/pa2006.htm
+2007,Fase preliminar,,1,Bragantino,Bragantino-PA,9,5,3,1,13,6,18,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,Fase preliminar,,2,Tuna Luso,Tuna Luso,9,5,1,3,13,10,16,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,Fase preliminar,,3,Abaeté,Abaeté,9,4,3,2,13,8,15,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,Fase preliminar,,4,Vênus,Vênus-PA,9,3,5,1,6,5,14,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,Fase preliminar,,5,Pedreira,Pedreira-PA,9,4,0,5,8,9,12,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,Fase preliminar,,6,Águia,Águia,9,3,3,3,15,10,12,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,Fase preliminar,,7,Tiradentes,Tiradentes-PA,9,3,2,4,9,14,11,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,Fase preliminar,,8,São Raimundo,São Raimundo-PA,9,3,1,5,6,12,10,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,Fase preliminar,,9,Sport Belém,Sport Belém,9,3,0,6,9,10,9,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,Fase preliminar,,10,Vila Rica,Vila Rica,9,1,4,4,7,15,7,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,1º Turno,,1,Ananindeua,Ananindeua,9,6,1,2,15,10,19,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,1º Turno,,2,Tuna Luso,Tuna Luso,9,5,3,1,10,4,18,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,1º Turno,,3,Remo,Remo,9,5,2,2,20,6,17,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,1º Turno,,4,Paysandu,Paysandu,9,4,3,2,15,11,15,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,1º Turno,,5,Abaeté,Abaeté,9,3,5,1,10,9,14,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,1º Turno,,6,Águia,Águia,9,4,1,4,12,9,13,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,1º Turno,,7,Castanhal,Castanhal,9,3,3,3,10,12,12,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,1º Turno,,8,Bragantino,Bragantino-PA,9,2,2,5,6,14,8,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,1º Turno,,9,Pedreira,Pedreira-PA,9,1,2,6,6,14,5,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,1º Turno,,10,Vênus,Vênus-PA,9,0,2,7,9,24,2,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,2º Turno,,1,Remo,Remo,9,7,2,0,23,10,23,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,2º Turno,,2,Ananindeua,Ananindeua,9,4,5,0,18,10,17,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,2º Turno,,3,Paysandu,Paysandu,9,5,1,3,14,10,16,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,2º Turno,,4,Abaeté,Abaeté,9,4,2,3,15,13,14,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,2º Turno,,5,Vênus,Vênus-PA,9,3,4,2,15,13,13,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,2º Turno,,6,Águia,Águia,9,3,4,2,14,12,13,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,2º Turno,,7,Castanhal,Castanhal,9,3,1,5,15,16,10,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,2º Turno,,8,Tuna Luso,Tuna Luso,9,0,6,3,7,15,6,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,2º Turno,,9,Bragantino,Bragantino-PA,9,0,4,5,8,14,4,https://rsssfbrasil.com/tablesfq/pa2007.htm
+2007,2º Turno,,10,Pedreira,Pedreira-PA,9,0,3,6,6,22,3,https://rsssfbrasil.com/tablesfq/pa2007.htm
 2007,Fase final,,1,Remo,Remo,23,15,6,2,52,19,51,https://rsssfbrasil.com/tablesfq/pa2007.htm
 2007,Fase final,,2,Tuna Luso,Tuna Luso,31,11,12,8,34,35,45,https://rsssfbrasil.com/tablesfq/pa2007.htm
 2007,Fase final,,3,Abaeté,Abaeté,28,11,10,7,38,31,43,https://rsssfbrasil.com/tablesfq/pa2007.htm
@@ -1740,46 +1740,46 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2008,1º Turno,,7,Pinheirense,Pinheirense,8,1,3,4,7,16,6,https://rsssfbrasil.com/tablesfq/pa2008.htm
 2008,1º Turno,,8,Bragantino,Bragantino-PA,8,1,2,5,7,13,5,https://rsssfbrasil.com/tablesfq/pa2008.htm
 2008,1º Turno,,9,Vênus,Vênus-PA,8,1,0,7,10,21,3,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,1,Paysandu,Paysandu,9,7,0,2,19,7,21,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,2,Ananindeua,Ananindeua,9,6,0,3,14,8,18,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,3,Castanhal,Castanhal,9,5,3,1,14,8,18,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,4,Águia,Águia,9,5,1,3,16,7,16,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,5,Vila Rica,Vila Rica,9,5,1,3,17,11,16,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,6,Tiradentes,Tiradentes-PA,9,4,2,3,12,13,14,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,7,Remo,Remo,9,3,2,4,6,6,11,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,8,Tuna Luso,Tuna Luso,9,2,2,5,8,15,8,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,9,Pedreira,Pedreira-PA,9,2,1,6,9,23,7,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,10,São Raimundo,São Raimundo-PA,9,0,0,9,9,25,0,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,1,Paysandu,Paysandu,9,7,0,2,19,7,21,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,2,Ananindeua,Ananindeua,9,6,0,3,14,8,18,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,3,Castanhal,Castanhal,9,5,3,1,14,8,18,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,4,Águia,Águia,9,5,1,3,16,7,16,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,5,Vila Rica,Vila Rica,9,5,1,3,17,11,16,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,6,Tiradentes,Tiradentes-PA,9,4,2,3,12,13,14,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,7,Remo,Remo,9,3,2,4,6,6,11,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,8,Tuna Luso,Tuna Luso,9,2,2,5,8,15,8,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,9,Pedreira,Pedreira-PA,9,2,1,6,9,23,7,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,10,São Raimundo,São Raimundo-PA,9,0,0,9,9,25,0,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,1,Remo,Remo,9,7,1,1,22,9,22,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,2,Paysandu,Paysandu,9,6,1,2,24,14,19,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,3,Ananindeua,Ananindeua,9,5,2,2,17,11,17,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,4,São Raimundo,São Raimundo-PA,9,5,2,2,17,12,17,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,5,Castanhal,Castanhal,9,4,3,2,22,19,15,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,6,Vila Rica,Vila Rica,9,3,1,5,12,17,10,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,7,Tiradentes,Tiradentes-PA,9,2,3,4,14,14,9,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,8,Tuna Luso,Tuna Luso,9,2,2,5,11,21,8,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,9,Águia,Águia,9,2,1,6,11,14,7,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,10,Pedreira,Pedreira-PA,9,1,0,8,10,29,3,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,1,Remo,Remo,9,7,1,1,22,9,22,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,2,Paysandu,Paysandu,9,6,1,2,24,14,19,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,3,Ananindeua,Ananindeua,9,5,2,2,17,11,17,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,4,São Raimundo,São Raimundo-PA,9,5,2,2,17,12,17,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,5,Castanhal,Castanhal,9,4,3,2,22,19,15,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,6,Vila Rica,Vila Rica,9,3,1,5,12,17,10,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,7,Tiradentes,Tiradentes-PA,9,2,3,4,14,14,9,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,8,Tuna Luso,Tuna Luso,9,2,2,5,11,21,8,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,9,Águia,Águia,9,2,1,6,11,14,7,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2008,Primeira fase,,10,Pedreira,Pedreira-PA,9,1,0,8,10,29,3,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,1,Paysandu,Paysandu,9,7,0,2,19,7,21,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,2,Ananindeua,Ananindeua,9,6,0,3,14,8,18,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,3,Castanhal,Castanhal,9,5,3,1,14,8,18,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,4,Águia,Águia,9,5,1,3,16,7,16,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,5,Vila Rica,Vila Rica,9,5,1,3,17,11,16,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,6,Tiradentes,Tiradentes-PA,9,4,2,3,12,13,14,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,7,Remo,Remo,9,3,2,4,6,6,11,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,8,Tuna Luso,Tuna Luso,9,2,2,5,8,15,8,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,9,Pedreira,Pedreira-PA,9,2,1,6,9,23,7,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,10,São Raimundo,São Raimundo-PA,9,0,0,9,9,25,0,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,1,Paysandu,Paysandu,9,7,0,2,19,7,21,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,2,Ananindeua,Ananindeua,9,6,0,3,14,8,18,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,3,Castanhal,Castanhal,9,5,3,1,14,8,18,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,4,Águia,Águia,9,5,1,3,16,7,16,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,5,Vila Rica,Vila Rica,9,5,1,3,17,11,16,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,6,Tiradentes,Tiradentes-PA,9,4,2,3,12,13,14,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,7,Remo,Remo,9,3,2,4,6,6,11,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,8,Tuna Luso,Tuna Luso,9,2,2,5,8,15,8,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,9,Pedreira,Pedreira-PA,9,2,1,6,9,23,7,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,10,São Raimundo,São Raimundo-PA,9,0,0,9,9,25,0,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,1,Remo,Remo,9,7,1,1,22,9,22,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,2,Paysandu,Paysandu,9,6,1,2,24,14,19,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,3,Ananindeua,Ananindeua,9,5,2,2,17,11,17,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,4,São Raimundo,São Raimundo-PA,9,5,2,2,17,12,17,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,5,Castanhal,Castanhal,9,4,3,2,22,19,15,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,6,Vila Rica,Vila Rica,9,3,1,5,12,17,10,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,7,Tiradentes,Tiradentes-PA,9,2,3,4,14,14,9,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,8,Tuna Luso,Tuna Luso,9,2,2,5,11,21,8,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,9,Águia,Águia,9,2,1,6,11,14,7,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,10,Pedreira,Pedreira-PA,9,1,0,8,10,29,3,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,1,Remo,Remo,9,7,1,1,22,9,22,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,2,Paysandu,Paysandu,9,6,1,2,24,14,19,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,3,Ananindeua,Ananindeua,9,5,2,2,17,11,17,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,4,São Raimundo,São Raimundo-PA,9,5,2,2,17,12,17,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,5,Castanhal,Castanhal,9,4,3,2,22,19,15,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,6,Vila Rica,Vila Rica,9,3,1,5,12,17,10,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,7,Tiradentes,Tiradentes-PA,9,2,3,4,14,14,9,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,8,Tuna Luso,Tuna Luso,9,2,2,5,11,21,8,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,9,Águia,Águia,9,2,1,6,11,14,7,https://rsssfbrasil.com/tablesfq/pa2008.htm
+2008,2º Turno,,10,Pedreira,Pedreira-PA,9,1,0,8,10,29,3,https://rsssfbrasil.com/tablesfq/pa2008.htm
 2008,Fase final,,1,Remo,Remo,22,12,5,5,35,20,41,https://rsssfbrasil.com/tablesfq/pa2008.htm
 2008,Fase final,,2,Águia,Águia,20,8,3,9,31,24,27,https://rsssfbrasil.com/tablesfq/pa2008.htm
 2008,Fase final,,3,Paysandu,Paysandu,21,13,2,6,48,28,41,https://rsssfbrasil.com/tablesfq/pa2008.htm
@@ -1790,58 +1790,58 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2008,Fase final,,8,São Raimundo,São Raimundo-PA,19,5,3,11,27,38,18,https://rsssfbrasil.com/tablesfq/pa2008.htm
 2008,Fase final,,9,Tuna Luso,Tuna Luso,18,4,4,10,19,36,16,https://rsssfbrasil.com/tablesfq/pa2008.htm
 2008,Fase final,,10,Pedreira,Pedreira-PA,18,3,1,14,19,52,10,https://rsssfbrasil.com/tablesfq/pa2008.htm
-2009,Primeira fase,,1,Castanhal,Castanhal,9,6,3,0,15,4,21,https://rsssfbrasil.com/tablesfq/pa2009.htm
-2009,Primeira fase,,2,Vila Rica,Vila Rica,9,5,2,2,11,5,17,https://rsssfbrasil.com/tablesfq/pa2009.htm
-2009,Primeira fase,,3,Time Negra,Carajás,9,4,3,2,17,7,15,https://rsssfbrasil.com/tablesfq/pa2009.htm
-2009,Primeira fase,,4,São Raimundo,São Raimundo-PA,9,4,2,3,12,12,14,https://rsssfbrasil.com/tablesfq/pa2009.htm
-2009,Primeira fase,,5,Sport Belém,Sport Belém,9,3,4,2,12,12,13,https://rsssfbrasil.com/tablesfq/pa2009.htm
-2009,Primeira fase,,6,Tuna Luso,Tuna Luso,9,3,3,3,14,9,12,https://rsssfbrasil.com/tablesfq/pa2009.htm
-2009,Primeira fase,,7,Bragantino,Bragantino-PA,9,3,1,5,13,17,10,https://rsssfbrasil.com/tablesfq/pa2009.htm
-2009,Primeira fase,,8,Pinheirense,Pinheirense,9,2,4,3,14,19,10,https://rsssfbrasil.com/tablesfq/pa2009.htm
-2009,Primeira fase,,9,Pedreira,Pedreira-PA,9,1,3,5,12,25,6,https://rsssfbrasil.com/tablesfq/pa2009.htm
-2009,Primeira fase,,10,Tiradentes,Tiradentes-PA,9,0,3,6,6,16,3,https://rsssfbrasil.com/tablesfq/pa2009.htm
-2009,Segunda fase,,1,Paysandu,Paysandu,7,5,2,0,18,8,17,https://rsssfbrasil.com/tablesfq/pa2009.htm
-2009,Segunda fase,,2,São Raimundo,São Raimundo-PA,7,4,1,2,13,7,13,https://rsssfbrasil.com/tablesfq/pa2009.htm
-2009,Segunda fase,,3,Remo,Remo,7,3,2,2,12,13,11,https://rsssfbrasil.com/tablesfq/pa2009.htm
-2009,Segunda fase,,4,Castanhal,Castanhal,7,3,1,3,12,11,10,https://rsssfbrasil.com/tablesfq/pa2009.htm
-2009,Segunda fase,,5,Águia,Águia,7,3,1,3,12,12,10,https://rsssfbrasil.com/tablesfq/pa2009.htm
-2009,Segunda fase,,6,Vila Rica,Vila Rica,7,2,2,3,9,10,8,https://rsssfbrasil.com/tablesfq/pa2009.htm
-2009,Segunda fase,,7,Ananindeua,Ananindeua,7,1,2,4,9,12,5,https://rsssfbrasil.com/tablesfq/pa2009.htm
-2009,Segunda fase,,8,Time Negra,Carajás,7,1,1,5,7,19,4,https://rsssfbrasil.com/tablesfq/pa2009.htm
-2009,Segunda fase,,1,São Raimundo,São Raimundo-PA,7,5,1,1,14,8,16,https://rsssfbrasil.com/tablesfq/pa2009.htm
-2009,Segunda fase,,2,Paysandu,Paysandu,7,5,1,1,13,9,16,https://rsssfbrasil.com/tablesfq/pa2009.htm
-2009,Segunda fase,,3,Remo,Remo,7,4,2,1,16,7,14,https://rsssfbrasil.com/tablesfq/pa2009.htm
-2009,Segunda fase,,4,Águia,Águia,7,4,2,1,15,10,14,https://rsssfbrasil.com/tablesfq/pa2009.htm
-2009,Segunda fase,,5,Vila Rica,Vila Rica,7,2,1,4,7,10,7,https://rsssfbrasil.com/tablesfq/pa2009.htm
-2009,Segunda fase,,6,Castanhal,Castanhal,7,2,0,5,9,16,6,https://rsssfbrasil.com/tablesfq/pa2009.htm
-2009,Segunda fase,,7,Time Negra,Carajás,7,1,2,4,12,15,5,https://rsssfbrasil.com/tablesfq/pa2009.htm
-2009,Segunda fase,,8,Ananindeua,Ananindeua,7,0,1,6,7,18,1,https://rsssfbrasil.com/tablesfq/pa2009.htm
-2010,Primeira fase,,1,Cametá,Cametá,9,6,3,0,21,5,21,https://rsssfbrasil.com/tablesfq/pa2010.htm
-2010,Primeira fase,,2,Ananindeua,Ananindeua,9,5,1,3,15,14,16,https://rsssfbrasil.com/tablesfq/pa2010.htm
-2010,Primeira fase,,3,Santa Rosa,Santa Rosa,9,4,4,1,14,9,16,https://rsssfbrasil.com/tablesfq/pa2010.htm
-2010,Primeira fase,,4,Independente,Independente Tucuruí,9,4,3,2,12,9,15,https://rsssfbrasil.com/tablesfq/pa2010.htm
-2010,Primeira fase,,5,Tuna Luso,Tuna Luso,9,4,2,3,11,6,14,https://rsssfbrasil.com/tablesfq/pa2010.htm
-2010,Primeira fase,,6,Castanhal,Castanhal,9,4,1,4,13,7,13,https://rsssfbrasil.com/tablesfq/pa2010.htm
-2010,Primeira fase,,7,Sport Belém,Sport Belém,9,3,1,5,10,12,10,https://rsssfbrasil.com/tablesfq/pa2010.htm
-2010,Primeira fase,,8,Time Negra,Carajás,9,3,1,5,5,11,10,https://rsssfbrasil.com/tablesfq/pa2010.htm
-2010,Primeira fase,,9,Vila Rica,Vila Rica,9,3,0,6,9,19,9,https://rsssfbrasil.com/tablesfq/pa2010.htm
-2010,Primeira fase,,10,Bragantino,Bragantino-PA,9,0,2,7,5,23,2,https://rsssfbrasil.com/tablesfq/pa2010.htm
-2010,Segunda fase,,1,Remo,Remo,7,5,2,0,21,9,17,https://rsssfbrasil.com/tablesfq/pa2010.htm
-2010,Segunda fase,,2,Independente,Independente Tucuruí,7,4,1,2,15,11,13,https://rsssfbrasil.com/tablesfq/pa2010.htm
-2010,Segunda fase,,3,Paysandu,Paysandu,7,2,4,1,10,9,10,https://rsssfbrasil.com/tablesfq/pa2010.htm
-2010,Segunda fase,,4,São Raimundo,São Raimundo-PA,7,2,2,3,8,9,8,https://rsssfbrasil.com/tablesfq/pa2010.htm
-2010,Segunda fase,,5,Santa Rosa,Santa Rosa,7,2,2,3,5,9,8,https://rsssfbrasil.com/tablesfq/pa2010.htm
-2010,Segunda fase,,6,Cametá,Cametá,7,1,4,2,6,7,7,https://rsssfbrasil.com/tablesfq/pa2010.htm
-2010,Segunda fase,,7,Ananindeua,Ananindeua,7,2,0,5,10,20,6,https://rsssfbrasil.com/tablesfq/pa2010.htm
-2010,Segunda fase,,8,Águia,Águia,7,1,3,3,15,16,6,https://rsssfbrasil.com/tablesfq/pa2010.htm
-2010,Segunda fase,,1,Águia,Águia,7,5,1,1,10,9,16,https://rsssfbrasil.com/tablesfq/pa2010.htm
-2010,Segunda fase,,2,Remo,Remo,7,4,2,1,14,11,14,https://rsssfbrasil.com/tablesfq/pa2010.htm
-2010,Segunda fase,,3,Paysandu,Paysandu,7,4,1,2,20,11,13,https://rsssfbrasil.com/tablesfq/pa2010.htm
-2010,Segunda fase,,4,Cametá,Cametá,7,4,1,2,15,10,13,https://rsssfbrasil.com/tablesfq/pa2010.htm
-2010,Segunda fase,,5,São Raimundo,São Raimundo-PA,7,2,2,3,10,13,8,https://rsssfbrasil.com/tablesfq/pa2010.htm
-2010,Segunda fase,,6,Independente,Independente Tucuruí,7,1,4,2,13,15,7,https://rsssfbrasil.com/tablesfq/pa2010.htm
-2010,Segunda fase,,7,Ananindeua,Ananindeua,7,2,0,5,12,17,6,https://rsssfbrasil.com/tablesfq/pa2010.htm
-2010,Segunda fase,,8,Santa Rosa,Santa Rosa,7,0,1,6,8,16,1,https://rsssfbrasil.com/tablesfq/pa2010.htm
+2009,Fase preliminar,,1,Castanhal,Castanhal,9,6,3,0,15,4,21,https://rsssfbrasil.com/tablesfq/pa2009.htm
+2009,Fase preliminar,,2,Vila Rica,Vila Rica,9,5,2,2,11,5,17,https://rsssfbrasil.com/tablesfq/pa2009.htm
+2009,Fase preliminar,,3,Time Negra,Carajás,9,4,3,2,17,7,15,https://rsssfbrasil.com/tablesfq/pa2009.htm
+2009,Fase preliminar,,4,São Raimundo,São Raimundo-PA,9,4,2,3,12,12,14,https://rsssfbrasil.com/tablesfq/pa2009.htm
+2009,Fase preliminar,,5,Sport Belém,Sport Belém,9,3,4,2,12,12,13,https://rsssfbrasil.com/tablesfq/pa2009.htm
+2009,Fase preliminar,,6,Tuna Luso,Tuna Luso,9,3,3,3,14,9,12,https://rsssfbrasil.com/tablesfq/pa2009.htm
+2009,Fase preliminar,,7,Bragantino,Bragantino-PA,9,3,1,5,13,17,10,https://rsssfbrasil.com/tablesfq/pa2009.htm
+2009,Fase preliminar,,8,Pinheirense,Pinheirense,9,2,4,3,14,19,10,https://rsssfbrasil.com/tablesfq/pa2009.htm
+2009,Fase preliminar,,9,Pedreira,Pedreira-PA,9,1,3,5,12,25,6,https://rsssfbrasil.com/tablesfq/pa2009.htm
+2009,Fase preliminar,,10,Tiradentes,Tiradentes-PA,9,0,3,6,6,16,3,https://rsssfbrasil.com/tablesfq/pa2009.htm
+2009,1º Turno,,1,Paysandu,Paysandu,7,5,2,0,18,8,17,https://rsssfbrasil.com/tablesfq/pa2009.htm
+2009,1º Turno,,2,São Raimundo,São Raimundo-PA,7,4,1,2,13,7,13,https://rsssfbrasil.com/tablesfq/pa2009.htm
+2009,1º Turno,,3,Remo,Remo,7,3,2,2,12,13,11,https://rsssfbrasil.com/tablesfq/pa2009.htm
+2009,1º Turno,,4,Castanhal,Castanhal,7,3,1,3,12,11,10,https://rsssfbrasil.com/tablesfq/pa2009.htm
+2009,1º Turno,,5,Águia,Águia,7,3,1,3,12,12,10,https://rsssfbrasil.com/tablesfq/pa2009.htm
+2009,1º Turno,,6,Vila Rica,Vila Rica,7,2,2,3,9,10,8,https://rsssfbrasil.com/tablesfq/pa2009.htm
+2009,1º Turno,,7,Ananindeua,Ananindeua,7,1,2,4,9,12,5,https://rsssfbrasil.com/tablesfq/pa2009.htm
+2009,1º Turno,,8,Time Negra,Carajás,7,1,1,5,7,19,4,https://rsssfbrasil.com/tablesfq/pa2009.htm
+2009,2º Turno,,1,São Raimundo,São Raimundo-PA,7,5,1,1,14,8,16,https://rsssfbrasil.com/tablesfq/pa2009.htm
+2009,2º Turno,,2,Paysandu,Paysandu,7,5,1,1,13,9,16,https://rsssfbrasil.com/tablesfq/pa2009.htm
+2009,2º Turno,,3,Remo,Remo,7,4,2,1,16,7,14,https://rsssfbrasil.com/tablesfq/pa2009.htm
+2009,2º Turno,,4,Águia,Águia,7,4,2,1,15,10,14,https://rsssfbrasil.com/tablesfq/pa2009.htm
+2009,2º Turno,,5,Vila Rica,Vila Rica,7,2,1,4,7,10,7,https://rsssfbrasil.com/tablesfq/pa2009.htm
+2009,2º Turno,,6,Castanhal,Castanhal,7,2,0,5,9,16,6,https://rsssfbrasil.com/tablesfq/pa2009.htm
+2009,2º Turno,,7,Time Negra,Carajás,7,1,2,4,12,15,5,https://rsssfbrasil.com/tablesfq/pa2009.htm
+2009,2º Turno,,8,Ananindeua,Ananindeua,7,0,1,6,7,18,1,https://rsssfbrasil.com/tablesfq/pa2009.htm
+2010,Fase preliminar,,1,Cametá,Cametá,9,6,3,0,21,5,21,https://rsssfbrasil.com/tablesfq/pa2010.htm
+2010,Fase preliminar,,2,Ananindeua,Ananindeua,9,5,1,3,15,14,16,https://rsssfbrasil.com/tablesfq/pa2010.htm
+2010,Fase preliminar,,3,Santa Rosa,Santa Rosa,9,4,4,1,14,9,16,https://rsssfbrasil.com/tablesfq/pa2010.htm
+2010,Fase preliminar,,4,Independente,Independente Tucuruí,9,4,3,2,12,9,15,https://rsssfbrasil.com/tablesfq/pa2010.htm
+2010,Fase preliminar,,5,Tuna Luso,Tuna Luso,9,4,2,3,11,6,14,https://rsssfbrasil.com/tablesfq/pa2010.htm
+2010,Fase preliminar,,6,Castanhal,Castanhal,9,4,1,4,13,7,13,https://rsssfbrasil.com/tablesfq/pa2010.htm
+2010,Fase preliminar,,7,Sport Belém,Sport Belém,9,3,1,5,10,12,10,https://rsssfbrasil.com/tablesfq/pa2010.htm
+2010,Fase preliminar,,8,Time Negra,Carajás,9,3,1,5,5,11,10,https://rsssfbrasil.com/tablesfq/pa2010.htm
+2010,Fase preliminar,,9,Vila Rica,Vila Rica,9,3,0,6,9,19,9,https://rsssfbrasil.com/tablesfq/pa2010.htm
+2010,Fase preliminar,,10,Bragantino,Bragantino-PA,9,0,2,7,5,23,2,https://rsssfbrasil.com/tablesfq/pa2010.htm
+2010,1º Turno,,1,Remo,Remo,7,5,2,0,21,9,17,https://rsssfbrasil.com/tablesfq/pa2010.htm
+2010,1º Turno,,2,Independente,Independente Tucuruí,7,4,1,2,15,11,13,https://rsssfbrasil.com/tablesfq/pa2010.htm
+2010,1º Turno,,3,Paysandu,Paysandu,7,2,4,1,10,9,10,https://rsssfbrasil.com/tablesfq/pa2010.htm
+2010,1º Turno,,4,São Raimundo,São Raimundo-PA,7,2,2,3,8,9,8,https://rsssfbrasil.com/tablesfq/pa2010.htm
+2010,1º Turno,,5,Santa Rosa,Santa Rosa,7,2,2,3,5,9,8,https://rsssfbrasil.com/tablesfq/pa2010.htm
+2010,1º Turno,,6,Cametá,Cametá,7,1,4,2,6,7,7,https://rsssfbrasil.com/tablesfq/pa2010.htm
+2010,1º Turno,,7,Ananindeua,Ananindeua,7,2,0,5,10,20,6,https://rsssfbrasil.com/tablesfq/pa2010.htm
+2010,1º Turno,,8,Águia,Águia,7,1,3,3,15,16,6,https://rsssfbrasil.com/tablesfq/pa2010.htm
+2010,2º Turno,,1,Águia,Águia,7,5,1,1,10,9,16,https://rsssfbrasil.com/tablesfq/pa2010.htm
+2010,2º Turno,,2,Remo,Remo,7,4,2,1,14,11,14,https://rsssfbrasil.com/tablesfq/pa2010.htm
+2010,2º Turno,,3,Paysandu,Paysandu,7,4,1,2,20,11,13,https://rsssfbrasil.com/tablesfq/pa2010.htm
+2010,2º Turno,,4,Cametá,Cametá,7,4,1,2,15,10,13,https://rsssfbrasil.com/tablesfq/pa2010.htm
+2010,2º Turno,,5,São Raimundo,São Raimundo-PA,7,2,2,3,10,13,8,https://rsssfbrasil.com/tablesfq/pa2010.htm
+2010,2º Turno,,6,Independente,Independente Tucuruí,7,1,4,2,13,15,7,https://rsssfbrasil.com/tablesfq/pa2010.htm
+2010,2º Turno,,7,Ananindeua,Ananindeua,7,2,0,5,12,17,6,https://rsssfbrasil.com/tablesfq/pa2010.htm
+2010,2º Turno,,8,Santa Rosa,Santa Rosa,7,0,1,6,8,16,1,https://rsssfbrasil.com/tablesfq/pa2010.htm
 2010,Primeira fase,,1,Cametá,Cametá,24,11,8,5,42,24,41,https://rsssfbrasil.com/tablesfq/pa2010.htm
 2010,Primeira fase,,2,Remo,Remo,20,10,7,3,46,34,37,https://rsssfbrasil.com/tablesfq/pa2010.htm
 2010,Primeira fase,,3,Independente,Independente Tucuruí,24,9,8,7,41,37,35,https://rsssfbrasil.com/tablesfq/pa2010.htm
@@ -1856,29 +1856,29 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2010,Primeira fase,,12,Time Negra,Carajás,9,3,1,5,5,11,10,https://rsssfbrasil.com/tablesfq/pa2010.htm
 2010,Primeira fase,,13,Vila Rica,Vila Rica,9,3,0,6,9,19,9,https://rsssfbrasil.com/tablesfq/pa2010.htm
 2010,Primeira fase,,14,Bragantino,Bragantino-PA,9,0,2,7,5,23,2,https://rsssfbrasil.com/tablesfq/pa2010.htm
-2011,Primeira fase,,1,Tuna Luso,Tuna Luso,7,5,0,2,11,7,15,https://rsssfbrasil.com/tablesfq/pa2011.htm
-2011,Primeira fase,,2,Castanhal,Castanhal,7,4,2,1,17,8,14,https://rsssfbrasil.com/tablesfq/pa2011.htm
-2011,Primeira fase,,3,Ananindeua,Ananindeua,7,4,1,2,14,9,13,https://rsssfbrasil.com/tablesfq/pa2011.htm
-2011,Primeira fase,,4,Abaeté,Abaeté,7,4,0,3,17,14,12,https://rsssfbrasil.com/tablesfq/pa2011.htm
-2011,Primeira fase,,5,Parauapebas,Parauapebas,7,2,2,3,13,15,8,https://rsssfbrasil.com/tablesfq/pa2011.htm
-2011,Primeira fase,,6,Sport Belém,Sport Belém,7,2,2,3,8,14,8,https://rsssfbrasil.com/tablesfq/pa2011.htm
-2011,Primeira fase,,7,Santa Rosa,Santa Rosa,7,2,0,5,7,13,6,https://rsssfbrasil.com/tablesfq/pa2011.htm
-2011,Primeira fase,,8,Time Negra,Carajás,7,0,3,4,6,13,3,https://rsssfbrasil.com/tablesfq/pa2011.htm
-2011,Segunda fase,,1,Remo,Remo,7,5,2,0,12,3,17,https://rsssfbrasil.com/tablesfq/pa2011.htm
-2011,Segunda fase,,2,Paysandu,Paysandu,7,5,0,2,21,15,15,https://rsssfbrasil.com/tablesfq/pa2011.htm
-2011,Segunda fase,,3,Independente,Independente Tucuruí,7,3,0,4,12,10,9,https://rsssfbrasil.com/tablesfq/pa2011.htm
-2011,Segunda fase,,4,Cametá,Cametá,7,2,2,3,17,19,8,https://rsssfbrasil.com/tablesfq/pa2011.htm
-2011,Segunda fase,,5,Tuna Luso,Tuna Luso,7,1,5,1,7,8,8,https://rsssfbrasil.com/tablesfq/pa2011.htm
-2011,Segunda fase,,6,Águia,Águia,7,1,3,3,9,13,6,https://rsssfbrasil.com/tablesfq/pa2011.htm
-2011,Segunda fase,,7,Castanhal,Castanhal,7,1,3,3,9,14,6,https://rsssfbrasil.com/tablesfq/pa2011.htm
-2011,Segunda fase,,1,Independente,Independente Tucuruí,7,5,0,2,13,8,15,https://rsssfbrasil.com/tablesfq/pa2011.htm
-2011,Segunda fase,,2,Cametá,Cametá,7,5,0,2,11,8,15,https://rsssfbrasil.com/tablesfq/pa2011.htm
-2011,Segunda fase,,3,São Raimundo,São Raimundo-PA,7,4,1,2,14,8,13,https://rsssfbrasil.com/tablesfq/pa2011.htm
-2011,Segunda fase,,4,Remo,Remo,7,4,1,2,13,9,13,https://rsssfbrasil.com/tablesfq/pa2011.htm
-2011,Segunda fase,,5,Paysandu,Paysandu,7,2,2,3,10,11,8,https://rsssfbrasil.com/tablesfq/pa2011.htm
-2011,Segunda fase,,6,Águia,Águia,7,2,1,4,9,12,7,https://rsssfbrasil.com/tablesfq/pa2011.htm
-2011,Segunda fase,,7,Castanhal,Castanhal,7,1,2,4,3,7,5,https://rsssfbrasil.com/tablesfq/pa2011.htm
-2011,Segunda fase,,8,Tuna Luso,Tuna Luso,7,1,1,5,6,16,4,https://rsssfbrasil.com/tablesfq/pa2011.htm
+2011,Fase preliminar,,1,Tuna Luso,Tuna Luso,7,5,0,2,11,7,15,https://rsssfbrasil.com/tablesfq/pa2011.htm
+2011,Fase preliminar,,2,Castanhal,Castanhal,7,4,2,1,17,8,14,https://rsssfbrasil.com/tablesfq/pa2011.htm
+2011,Fase preliminar,,3,Ananindeua,Ananindeua,7,4,1,2,14,9,13,https://rsssfbrasil.com/tablesfq/pa2011.htm
+2011,Fase preliminar,,4,Abaeté,Abaeté,7,4,0,3,17,14,12,https://rsssfbrasil.com/tablesfq/pa2011.htm
+2011,Fase preliminar,,5,Parauapebas,Parauapebas,7,2,2,3,13,15,8,https://rsssfbrasil.com/tablesfq/pa2011.htm
+2011,Fase preliminar,,6,Sport Belém,Sport Belém,7,2,2,3,8,14,8,https://rsssfbrasil.com/tablesfq/pa2011.htm
+2011,Fase preliminar,,7,Santa Rosa,Santa Rosa,7,2,0,5,7,13,6,https://rsssfbrasil.com/tablesfq/pa2011.htm
+2011,Fase preliminar,,8,Time Negra,Carajás,7,0,3,4,6,13,3,https://rsssfbrasil.com/tablesfq/pa2011.htm
+2011,1º Turno,,1,Remo,Remo,7,5,2,0,12,3,17,https://rsssfbrasil.com/tablesfq/pa2011.htm
+2011,1º Turno,,2,Paysandu,Paysandu,7,5,0,2,21,15,15,https://rsssfbrasil.com/tablesfq/pa2011.htm
+2011,1º Turno,,3,Independente,Independente Tucuruí,7,3,0,4,12,10,9,https://rsssfbrasil.com/tablesfq/pa2011.htm
+2011,1º Turno,,4,Cametá,Cametá,7,2,2,3,17,19,8,https://rsssfbrasil.com/tablesfq/pa2011.htm
+2011,1º Turno,,5,Tuna Luso,Tuna Luso,7,1,5,1,7,8,8,https://rsssfbrasil.com/tablesfq/pa2011.htm
+2011,1º Turno,,6,Águia,Águia,7,1,3,3,9,13,6,https://rsssfbrasil.com/tablesfq/pa2011.htm
+2011,1º Turno,,7,Castanhal,Castanhal,7,1,3,3,9,14,6,https://rsssfbrasil.com/tablesfq/pa2011.htm
+2011,2º Turno,,1,Independente,Independente Tucuruí,7,5,0,2,13,8,15,https://rsssfbrasil.com/tablesfq/pa2011.htm
+2011,2º Turno,,2,Cametá,Cametá,7,5,0,2,11,8,15,https://rsssfbrasil.com/tablesfq/pa2011.htm
+2011,2º Turno,,3,São Raimundo,São Raimundo-PA,7,4,1,2,14,8,13,https://rsssfbrasil.com/tablesfq/pa2011.htm
+2011,2º Turno,,4,Remo,Remo,7,4,1,2,13,9,13,https://rsssfbrasil.com/tablesfq/pa2011.htm
+2011,2º Turno,,5,Paysandu,Paysandu,7,2,2,3,10,11,8,https://rsssfbrasil.com/tablesfq/pa2011.htm
+2011,2º Turno,,6,Águia,Águia,7,2,1,4,9,12,7,https://rsssfbrasil.com/tablesfq/pa2011.htm
+2011,2º Turno,,7,Castanhal,Castanhal,7,1,2,4,3,7,5,https://rsssfbrasil.com/tablesfq/pa2011.htm
+2011,2º Turno,,8,Tuna Luso,Tuna Luso,7,1,1,5,6,16,4,https://rsssfbrasil.com/tablesfq/pa2011.htm
 2011,Fase final,,1,Paysandu,Paysandu,20,10,5,5,47,38,35,https://rsssfbrasil.com/tablesfq/pa2011.htm
 2011,Fase final,,2,Remo,Remo,18,10,4,4,30,21,34,https://rsssfbrasil.com/tablesfq/pa2011.htm
 2011,Fase final,,3,Independente,Independente Tucuruí,22,10,4,8,40,33,34,https://rsssfbrasil.com/tablesfq/pa2011.htm
@@ -1955,28 +1955,28 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2012,Fase final,,12,Abaeté,Abaeté,7,2,2,3,6,9,8,https://rsssfbrasil.com/tablesfq/pa2012.htm
 2012,Fase final,,13,Ananindeua,Ananindeua,7,2,1,4,7,7,7,https://rsssfbrasil.com/tablesfq/pa2012.htm
 2012,Fase final,,14,Sport Belém,Sport Belém,7,2,0,5,7,15,6,https://rsssfbrasil.com/tablesfq/pa2012.htm
-2013,Primeira fase,,1,Santa Cruz,Santa Cruz-PA,5,5,0,0,16,6,15,https://rsssfbrasil.com/tablesfq/pa2013.htm
-2013,Primeira fase,,2,Paragominas,Paragominas,5,3,1,1,9,7,10,https://rsssfbrasil.com/tablesfq/pa2013.htm
-2013,Primeira fase,,3,Parauapebas,Parauapebas,5,2,2,1,9,10,8,https://rsssfbrasil.com/tablesfq/pa2013.htm
-2013,Primeira fase,,4,São Raimundo,São Raimundo-PA,5,2,1,2,8,5,7,https://rsssfbrasil.com/tablesfq/pa2013.htm
-2013,Primeira fase,,5,Independente,Independente Tucuruí,5,1,0,4,7,14,3,https://rsssfbrasil.com/tablesfq/pa2013.htm
-2013,Primeira fase,,6,Castanhal,Castanhal,5,0,0,5,1,8,0,https://rsssfbrasil.com/tablesfq/pa2013.htm
-2013,Segunda fase,,1,Remo,Remo,7,6,1,0,15,8,19,https://rsssfbrasil.com/tablesfq/pa2013.htm
-2013,Segunda fase,,2,Paysandu,Paysandu,7,5,1,1,19,10,16,https://rsssfbrasil.com/tablesfq/pa2013.htm
-2013,Segunda fase,,3,São Francisco,São Francisco-PA,7,3,2,2,14,12,11,https://rsssfbrasil.com/tablesfq/pa2013.htm
-2013,Segunda fase,,4,Paragominas,Paragominas,7,3,2,2,11,10,11,https://rsssfbrasil.com/tablesfq/pa2013.htm
-2013,Segunda fase,,5,Cametá,Cametá,7,2,1,4,6,7,7,https://rsssfbrasil.com/tablesfq/pa2013.htm
-2013,Segunda fase,,6,Santa Cruz,Santa Cruz-PA,7,2,1,4,6,9,7,https://rsssfbrasil.com/tablesfq/pa2013.htm
-2013,Segunda fase,,7,Águia,Águia,7,1,3,3,7,12,6,https://rsssfbrasil.com/tablesfq/pa2013.htm
-2013,Segunda fase,,8,Tuna Luso,Tuna Luso,7,0,1,6,1,11,1,https://rsssfbrasil.com/tablesfq/pa2013.htm
-2013,Segunda fase,,1,Paragominas,Paragominas,7,5,0,2,15,11,15,https://rsssfbrasil.com/tablesfq/pa2013.htm
-2013,Segunda fase,,2,Paysandu,Paysandu,7,4,3,0,16,7,15,https://rsssfbrasil.com/tablesfq/pa2013.htm
-2013,Segunda fase,,3,Remo,Remo,7,4,0,3,10,10,12,https://rsssfbrasil.com/tablesfq/pa2013.htm
-2013,Segunda fase,,4,Tuna Luso,Tuna Luso,7,3,1,3,13,10,10,https://rsssfbrasil.com/tablesfq/pa2013.htm
-2013,Segunda fase,,5,Santa Cruz,Santa Cruz-PA,7,3,1,3,9,12,10,https://rsssfbrasil.com/tablesfq/pa2013.htm
-2013,Segunda fase,,6,Cametá,Cametá,7,1,4,2,10,13,7,https://rsssfbrasil.com/tablesfq/pa2013.htm
-2013,Segunda fase,,7,Águia,Águia,7,1,2,4,10,15,5,https://rsssfbrasil.com/tablesfq/pa2013.htm
-2013,Segunda fase,,8,São Francisco,São Francisco-PA,7,1,1,5,9,14,4,https://rsssfbrasil.com/tablesfq/pa2013.htm
+2013,Fase preliminar,,1,Santa Cruz,Santa Cruz-PA,5,5,0,0,16,6,15,https://rsssfbrasil.com/tablesfq/pa2013.htm
+2013,Fase preliminar,,2,Paragominas,Paragominas,5,3,1,1,9,7,10,https://rsssfbrasil.com/tablesfq/pa2013.htm
+2013,Fase preliminar,,3,Parauapebas,Parauapebas,5,2,2,1,9,10,8,https://rsssfbrasil.com/tablesfq/pa2013.htm
+2013,Fase preliminar,,4,São Raimundo,São Raimundo-PA,5,2,1,2,8,5,7,https://rsssfbrasil.com/tablesfq/pa2013.htm
+2013,Fase preliminar,,5,Independente,Independente Tucuruí,5,1,0,4,7,14,3,https://rsssfbrasil.com/tablesfq/pa2013.htm
+2013,Fase preliminar,,6,Castanhal,Castanhal,5,0,0,5,1,8,0,https://rsssfbrasil.com/tablesfq/pa2013.htm
+2013,1º Turno,,1,Remo,Remo,7,6,1,0,15,8,19,https://rsssfbrasil.com/tablesfq/pa2013.htm
+2013,1º Turno,,2,Paysandu,Paysandu,7,5,1,1,19,10,16,https://rsssfbrasil.com/tablesfq/pa2013.htm
+2013,1º Turno,,3,São Francisco,São Francisco-PA,7,3,2,2,14,12,11,https://rsssfbrasil.com/tablesfq/pa2013.htm
+2013,1º Turno,,4,Paragominas,Paragominas,7,3,2,2,11,10,11,https://rsssfbrasil.com/tablesfq/pa2013.htm
+2013,1º Turno,,5,Cametá,Cametá,7,2,1,4,6,7,7,https://rsssfbrasil.com/tablesfq/pa2013.htm
+2013,1º Turno,,6,Santa Cruz,Santa Cruz-PA,7,2,1,4,6,9,7,https://rsssfbrasil.com/tablesfq/pa2013.htm
+2013,1º Turno,,7,Águia,Águia,7,1,3,3,7,12,6,https://rsssfbrasil.com/tablesfq/pa2013.htm
+2013,1º Turno,,8,Tuna Luso,Tuna Luso,7,0,1,6,1,11,1,https://rsssfbrasil.com/tablesfq/pa2013.htm
+2013,2º Turno,,1,Paragominas,Paragominas,7,5,0,2,15,11,15,https://rsssfbrasil.com/tablesfq/pa2013.htm
+2013,2º Turno,,2,Paysandu,Paysandu,7,4,3,0,16,7,15,https://rsssfbrasil.com/tablesfq/pa2013.htm
+2013,2º Turno,,3,Remo,Remo,7,4,0,3,10,10,12,https://rsssfbrasil.com/tablesfq/pa2013.htm
+2013,2º Turno,,4,Tuna Luso,Tuna Luso,7,3,1,3,13,10,10,https://rsssfbrasil.com/tablesfq/pa2013.htm
+2013,2º Turno,,5,Santa Cruz,Santa Cruz-PA,7,3,1,3,9,12,10,https://rsssfbrasil.com/tablesfq/pa2013.htm
+2013,2º Turno,,6,Cametá,Cametá,7,1,4,2,10,13,7,https://rsssfbrasil.com/tablesfq/pa2013.htm
+2013,2º Turno,,7,Águia,Águia,7,1,2,4,10,15,5,https://rsssfbrasil.com/tablesfq/pa2013.htm
+2013,2º Turno,,8,São Francisco,São Francisco-PA,7,1,1,5,9,14,4,https://rsssfbrasil.com/tablesfq/pa2013.htm
 2013,Fase final,,1,Paysandu,Paysandu,22,14,5,3,55,25,47,https://rsssfbrasil.com/tablesfq/pa2013.htm
 2013,Fase final,,2,Remo,Remo,22,14,3,5,37,28,45,https://rsssfbrasil.com/tablesfq/pa2013.htm
 2013,Fase final,,3,Paragominas,Paragominas,27,13,5,9,43,42,44,https://rsssfbrasil.com/tablesfq/pa2013.htm
@@ -1989,58 +1989,58 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2013,Fase final,,10,São Raimundo,São Raimundo-PA,5,2,1,2,8,5,7,https://rsssfbrasil.com/tablesfq/pa2013.htm
 2013,Fase final,,11,Independente,Independente Tucuruí,5,1,0,4,7,14,3,https://rsssfbrasil.com/tablesfq/pa2013.htm
 2013,Fase final,,12,Castanhal,Castanhal,5,0,0,5,1,8,0,https://rsssfbrasil.com/tablesfq/pa2013.htm
-2014,Primeira fase,,1,Independente,Independente Tucuruí,7,5,0,2,12,9,15,https://rsssfbrasil.com/tablesfq/pa2014.htm
-2014,Primeira fase,,2,Gavião Kyikatejé,Gavião Kyikatejê,7,4,3,0,9,3,15,https://rsssfbrasil.com/tablesfq/pa2014.htm
-2014,Primeira fase,,3,Águia,Águia,7,4,1,2,17,12,13,https://rsssfbrasil.com/tablesfq/pa2014.htm
-2014,Primeira fase,,4,São Raimundo,São Raimundo-PA,7,3,3,1,9,5,12,https://rsssfbrasil.com/tablesfq/pa2014.htm
-2014,Primeira fase,,5,Parauapebas,Parauapebas,7,3,0,4,10,12,9,https://rsssfbrasil.com/tablesfq/pa2014.htm
-2014,Primeira fase,,6,Castanhal,Castanhal,7,1,2,4,8,11,5,https://rsssfbrasil.com/tablesfq/pa2014.htm
-2014,Primeira fase,,7,Time Negra,Carajás,7,0,4,3,8,15,4,https://rsssfbrasil.com/tablesfq/pa2014.htm
-2014,Primeira fase,,8,Tuna Luso,Tuna Luso,7,0,3,4,3,9,3,https://rsssfbrasil.com/tablesfq/pa2014.htm
-2014,Segunda fase,,1,Paysandu,Paysandu,7,4,1,2,16,8,13,https://rsssfbrasil.com/tablesfq/pa2014.htm
-2014,Segunda fase,,2,Remo,Remo,7,4,1,2,12,6,13,https://rsssfbrasil.com/tablesfq/pa2014.htm
-2014,Segunda fase,,3,Cametá,Cametá,7,3,2,2,7,5,11,https://rsssfbrasil.com/tablesfq/pa2014.htm
-2014,Segunda fase,,4,Paragominas,Paragominas,7,2,4,1,9,8,10,https://rsssfbrasil.com/tablesfq/pa2014.htm
-2014,Segunda fase,,5,Independente,Independente Tucuruí,7,1,5,1,5,6,8,https://rsssfbrasil.com/tablesfq/pa2014.htm
-2014,Segunda fase,,6,São Francisco,São Francisco-PA,7,1,5,1,6,11,8,https://rsssfbrasil.com/tablesfq/pa2014.htm
-2014,Segunda fase,,7,Gavião Kyikatejé,Gavião Kyikatejê,7,0,5,2,6,11,5,https://rsssfbrasil.com/tablesfq/pa2014.htm
-2014,Segunda fase,,8,Santa Cruz,Santa Cruz-PA,7,0,3,4,7,13,3,https://rsssfbrasil.com/tablesfq/pa2014.htm
-2014,Segunda fase,,1,Paysandu,Paysandu,7,4,3,0,15,6,15,https://rsssfbrasil.com/tablesfq/pa2014.htm
-2014,Segunda fase,,2,Remo,Remo,7,3,4,0,13,8,13,https://rsssfbrasil.com/tablesfq/pa2014.htm
-2014,Segunda fase,,3,Independente,Independente Tucuruí,7,4,0,3,10,10,12,https://rsssfbrasil.com/tablesfq/pa2014.htm
-2014,Segunda fase,,4,São Francisco,São Francisco-PA,7,3,2,2,11,9,11,https://rsssfbrasil.com/tablesfq/pa2014.htm
-2014,Segunda fase,,5,Cametá,Cametá,7,2,3,2,9,12,9,https://rsssfbrasil.com/tablesfq/pa2014.htm
-2014,Segunda fase,,6,Paragominas,Paragominas,7,2,0,5,8,12,6,https://rsssfbrasil.com/tablesfq/pa2014.htm
-2014,Segunda fase,,7,Santa Cruz,Santa Cruz-PA,7,1,3,3,12,16,6,https://rsssfbrasil.com/tablesfq/pa2014.htm
-2014,Segunda fase,,8,Gavião Kyikatejé,Gavião Kyikatejê,7,0,3,4,8,13,3,https://rsssfbrasil.com/tablesfq/pa2014.htm
-2015,Primeira fase,,1,Parauapebas,Parauapebas,4,2,1,1,7,2,7,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Primeira fase,,2,Tapajós,Tapajós,4,2,1,1,4,6,7,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Primeira fase,,3,Izabelense,Izabelense,4,2,0,2,6,4,6,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Primeira fase,,4,Vênus,Vênus-PA,4,1,2,1,4,5,5,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Primeira fase,,5,Águia,Águia,4,1,0,3,6,10,3,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Primeira fase,,1,Castanhal,Castanhal,4,1,3,0,7,4,6,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Primeira fase,,2,Gavião Kyikatejé,Gavião Kyikatejê,4,1,3,0,4,3,6,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Primeira fase,,3,Tuna Luso,Tuna Luso,4,1,2,1,3,3,5,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Primeira fase,Grupo A2,5,Bragantino,Bragantino-PA,4,1,0,3,2,6,3,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Segunda fase,,1,Parauapebas,Parauapebas,4,3,0,1,6,3,9,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Segunda fase,Grupo A,3,São Francisco,São Francisco-PA,4,1,2,1,6,6,5,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Segunda fase,Grupo A,4,Remo,Remo,4,1,1,2,3,4,4,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Segunda fase,Grupo A,5,Castanhal,Castanhal,4,0,1,3,3,8,1,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Segunda fase,Grupo B,1,Tapajós,Tapajós,4,2,1,1,5,4,7,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Segunda fase,Grupo B,2,Cametá,Cametá,4,2,1,1,4,3,7,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Segunda fase,Grupo B,3,Paysandu,Paysandu,4,2,0,2,7,4,6,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Segunda fase,Grupo B,4,Paragominas,Paragominas,4,1,1,2,5,5,4,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Segunda fase,Grupo B,5,Gavião Kyikatejé,Gavião Kyikatejê,4,1,1,2,3,8,4,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Segunda fase,Grupo A,1,Remo,Remo,5,3,1,1,10,9,10,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Segunda fase,Grupo A,2,Parauapebas,Parauapebas,5,2,2,1,9,6,8,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Segunda fase,Grupo A,3,Independente,Independente Tucuruí,5,2,1,2,6,7,7,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Segunda fase,Grupo A,4,São Francisco,São Francisco-PA,5,2,1,2,9,16,7,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Segunda fase,Grupo A,5,Castanhal,Castanhal,5,1,2,2,6,9,5,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Segunda fase,Grupo B,1,Paysandu,Paysandu,5,3,0,2,14,6,9,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Segunda fase,Grupo B,2,Paragominas,Paragominas,5,2,2,1,7,3,8,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Segunda fase,Grupo B,3,Cametá,Cametá,5,2,1,2,8,9,7,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Segunda fase,Grupo B,4,Tapajós,Tapajós,5,1,1,3,11,12,4,https://rsssfbrasil.com/tablesfq/pa2015.htm
-2015,Segunda fase,Grupo B,5,Gavião Kyikatejé,Gavião Kyikatejê,5,0,3,2,7,10,3,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2014,Fase preliminar,,1,Independente,Independente Tucuruí,7,5,0,2,12,9,15,https://rsssfbrasil.com/tablesfq/pa2014.htm
+2014,Fase preliminar,,2,Gavião Kyikatejé,Gavião Kyikatejê,7,4,3,0,9,3,15,https://rsssfbrasil.com/tablesfq/pa2014.htm
+2014,Fase preliminar,,3,Águia,Águia,7,4,1,2,17,12,13,https://rsssfbrasil.com/tablesfq/pa2014.htm
+2014,Fase preliminar,,4,São Raimundo,São Raimundo-PA,7,3,3,1,9,5,12,https://rsssfbrasil.com/tablesfq/pa2014.htm
+2014,Fase preliminar,,5,Parauapebas,Parauapebas,7,3,0,4,10,12,9,https://rsssfbrasil.com/tablesfq/pa2014.htm
+2014,Fase preliminar,,6,Castanhal,Castanhal,7,1,2,4,8,11,5,https://rsssfbrasil.com/tablesfq/pa2014.htm
+2014,Fase preliminar,,7,Time Negra,Carajás,7,0,4,3,8,15,4,https://rsssfbrasil.com/tablesfq/pa2014.htm
+2014,Fase preliminar,,8,Tuna Luso,Tuna Luso,7,0,3,4,3,9,3,https://rsssfbrasil.com/tablesfq/pa2014.htm
+2014,1º Turno,,1,Paysandu,Paysandu,7,4,1,2,16,8,13,https://rsssfbrasil.com/tablesfq/pa2014.htm
+2014,1º Turno,,2,Remo,Remo,7,4,1,2,12,6,13,https://rsssfbrasil.com/tablesfq/pa2014.htm
+2014,1º Turno,,3,Cametá,Cametá,7,3,2,2,7,5,11,https://rsssfbrasil.com/tablesfq/pa2014.htm
+2014,1º Turno,,4,Paragominas,Paragominas,7,2,4,1,9,8,10,https://rsssfbrasil.com/tablesfq/pa2014.htm
+2014,1º Turno,,5,Independente,Independente Tucuruí,7,1,5,1,5,6,8,https://rsssfbrasil.com/tablesfq/pa2014.htm
+2014,1º Turno,,6,São Francisco,São Francisco-PA,7,1,5,1,6,11,8,https://rsssfbrasil.com/tablesfq/pa2014.htm
+2014,1º Turno,,7,Gavião Kyikatejé,Gavião Kyikatejê,7,0,5,2,6,11,5,https://rsssfbrasil.com/tablesfq/pa2014.htm
+2014,1º Turno,,8,Santa Cruz,Santa Cruz-PA,7,0,3,4,7,13,3,https://rsssfbrasil.com/tablesfq/pa2014.htm
+2014,2º Turno,,1,Paysandu,Paysandu,7,4,3,0,15,6,15,https://rsssfbrasil.com/tablesfq/pa2014.htm
+2014,2º Turno,,2,Remo,Remo,7,3,4,0,13,8,13,https://rsssfbrasil.com/tablesfq/pa2014.htm
+2014,2º Turno,,3,Independente,Independente Tucuruí,7,4,0,3,10,10,12,https://rsssfbrasil.com/tablesfq/pa2014.htm
+2014,2º Turno,,4,São Francisco,São Francisco-PA,7,3,2,2,11,9,11,https://rsssfbrasil.com/tablesfq/pa2014.htm
+2014,2º Turno,,5,Cametá,Cametá,7,2,3,2,9,12,9,https://rsssfbrasil.com/tablesfq/pa2014.htm
+2014,2º Turno,,6,Paragominas,Paragominas,7,2,0,5,8,12,6,https://rsssfbrasil.com/tablesfq/pa2014.htm
+2014,2º Turno,,7,Santa Cruz,Santa Cruz-PA,7,1,3,3,12,16,6,https://rsssfbrasil.com/tablesfq/pa2014.htm
+2014,2º Turno,,8,Gavião Kyikatejé,Gavião Kyikatejê,7,0,3,4,8,13,3,https://rsssfbrasil.com/tablesfq/pa2014.htm
+2015,Fase preliminar,,1,Parauapebas,Parauapebas,4,2,1,1,7,2,7,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,Fase preliminar,,2,Tapajós,Tapajós,4,2,1,1,4,6,7,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,Fase preliminar,,3,Izabelense,Izabelense,4,2,0,2,6,4,6,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,Fase preliminar,,4,Vênus,Vênus-PA,4,1,2,1,4,5,5,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,Fase preliminar,,5,Águia,Águia,4,1,0,3,6,10,3,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,Fase preliminar,,1,Castanhal,Castanhal,4,1,3,0,7,4,6,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,Fase preliminar,,2,Gavião Kyikatejé,Gavião Kyikatejê,4,1,3,0,4,3,6,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,Fase preliminar,,3,Tuna Luso,Tuna Luso,4,1,2,1,3,3,5,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,Fase preliminar,Grupo A2,5,Bragantino,Bragantino-PA,4,1,0,3,2,6,3,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,1º Turno,Grupo A,1,Parauapebas,Parauapebas,4,3,0,1,6,3,9,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,1º Turno,,3,São Francisco,São Francisco-PA,4,1,2,1,6,6,5,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,1º Turno,,4,Remo,Remo,4,1,1,2,3,4,4,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,1º Turno,,5,Castanhal,Castanhal,4,0,1,3,3,8,1,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,1º Turno,,1,Tapajós,Tapajós,4,2,1,1,5,4,7,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,1º Turno,,2,Cametá,Cametá,4,2,1,1,4,3,7,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,1º Turno,,3,Paysandu,Paysandu,4,2,0,2,7,4,6,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,1º Turno,,4,Paragominas,Paragominas,4,1,1,2,5,5,4,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,1º Turno,,5,Gavião Kyikatejé,Gavião Kyikatejê,4,1,1,2,3,8,4,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,2º Turno,,1,Remo,Remo,5,3,1,1,10,9,10,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,2º Turno,,2,Parauapebas,Parauapebas,5,2,2,1,9,6,8,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,2º Turno,,3,Independente,Independente Tucuruí,5,2,1,2,6,7,7,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,2º Turno,,4,São Francisco,São Francisco-PA,5,2,1,2,9,16,7,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,2º Turno,,5,Castanhal,Castanhal,5,1,2,2,6,9,5,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,2º Turno,,1,Paysandu,Paysandu,5,3,0,2,14,6,9,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,2º Turno,,2,Paragominas,Paragominas,5,2,2,1,7,3,8,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,2º Turno,,3,Cametá,Cametá,5,2,1,2,8,9,7,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,2º Turno,,4,Tapajós,Tapajós,5,1,1,3,11,12,4,https://rsssfbrasil.com/tablesfq/pa2015.htm
+2015,2º Turno,,5,Gavião Kyikatejé,Gavião Kyikatejê,5,0,3,2,7,10,3,https://rsssfbrasil.com/tablesfq/pa2015.htm
 2016,Primeira fase,Grupo A1,1,Remo,Remo,4,3,0,1,10,6,9,https://rsssfbrasil.com/tablesfq/pa2016.htm
 2016,Primeira fase,Grupo A1,2,Águia,Águia,4,2,1,1,8,6,7,https://rsssfbrasil.com/tablesfq/pa2016.htm
 2016,Primeira fase,Grupo A1,3,São Francisco,São Francisco-PA,4,2,1,1,5,3,7,https://rsssfbrasil.com/tablesfq/pa2016.htm

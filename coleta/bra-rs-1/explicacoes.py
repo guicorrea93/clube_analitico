@@ -5,7 +5,8 @@ INTRO = [
     "Gerado por `python coleta/bra-rs-1/importar.py`. Pacote em `data/coleta/bra-rs-1/pacote/`. Mesmo código do Mineiro",
     "(`docs/coleta/bra-mg-1.md`), com as fontes do Rio Grande do Sul.",
     "",
-    "**Temporadas:** 1919 a 2026 (escopo aprovado pelo Guilherme em 25/11/2026). 1918, 1923 e 1924 não foram disputados.",
+    "**Temporadas:** 1918 a 2026 (escopo aprovado pelo Guilherme em 25/11/2026). 1923 e 1924 não foram disputados; 1918 foi "
+    "suspenso e entra sem jogos, como edição não oficial com os três campeões honoríficos da FGF (D-27, 04/12/2026).",
     "Até 1960 o campeonato era por regiões: os campeões das cidades disputavam os regionais e os campeões regionais, a fase",
     "estadual. Entram a fase estadual e as decisões de zona e região que a página da RSSSF traz (\"Fase regional\"), não os",
     "campeonatos das cidades. A Divisão Especial, com clubes de todo o estado, começou em 1961. 1930 foi organizado pela",

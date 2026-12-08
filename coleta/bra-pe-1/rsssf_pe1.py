@@ -855,3 +855,15 @@ if __name__ == "__main__":
         if len(alvo) == 1:
             for e in erros[:60]:
                 print("   ", e)
+
+
+def _pe2007_rodada_repetida(t: str) -> str:
+    """2007: a rodada 6 aparece de novo depois da rodada 9, com "Náutico 3-1 Belo Jardim" (na 1ª vez, 3-2, como o Futebol
+    Nacional e o ogol): a cópia sai (BRAPE1-005)."""
+    m = re.search(r"\nRound 6\n\[Jan 31\]\nYpiranga\s+1-0 Serrano\n.*?Sport\s+5-1 Vera Cruz\n", t, re.S)
+    assert m and t.count("Round 6\n[Jan 31]") == 2, "pe2007: o texto da página mudou"
+    return t[:m.start()] + "\n" + t[m.end():]
+
+
+rsssf.CORRECOES.setdefault(pagina_rsssf("2007"), []).append(
+    (_pe2007_rodada_repetida, None, "rodada 6 repetida depois da rodada 9 (BRAPE1-005)"))

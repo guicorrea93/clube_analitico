@@ -14,7 +14,7 @@ ARQUIVO = Path(__file__).resolve().parent.parent.parent / "data" / "coleta" / "c
 
 
 # grafias de cidade da ficha do ogol que a regra de cidade_pt não resolve (achado CL-028)
-CIDADE_GRAFIA = {"Divinopolis": "Divinópolis", "Alegre - Espirito Santo": "Alegre"}
+CIDADE_GRAFIA = {"Divinopolis": "Divinópolis", "Alegre - Espirito Santo": "Alegre", "Rio de janeiro": "Rio de Janeiro"}
 
 
 def cidade_pt(cidade: str | None) -> str | None:
@@ -37,6 +37,34 @@ FICHA_COMUM: dict[str, tuple[dict, str]] = {
               "Grêmio Ludopédio Calafate, de Belo Horizonte (Mineiro 1932 AMEG); a ficha do ogol é a do Grêmio Calafate de "
               "Rio Branco (AC)"),
     "39780": ({"cidade": "Curitiba"}, "EC Água Verde: a ficha do ogol escreve a cidade \"Curitiba. PR\""),
+    # Gaúcho: clubes só da RSSSF, com a cidade do cabeçalho de participantes da página (BRARS1-010, CL4-018)
+    "rs-rs1-botafogo": ({"cidade": "São Gabriel"}, "Botafogo de São Gabriel (rs1936, \"Zona Fronteira: Botafogo (São Gabriel)\")"),
+    "rs-rs1-lajeado": ({"cidade": "Lajeado"}, "AE Lajeado (rs1975, \"LAJEADO Associação de Esportes (Lajeado)\"; o FN também o "
+                                              "separa do Lajeadense)"),
+    "rs-rs1-gen-osorio-rio-grande": ({"cidade": "Rio Grande"}, "General Osório, de Rio Grande (rs1925)"),
+    "rs-rs1-general-osorio": ({"cidade": "Jaguarão"}, "Grêmio Sportivo General Osório, de Jaguarão (rs1935): não é o de Rio Grande"),
+    # Paranaense: clubes só da RSSSF (BRAPR1-009, CL4-013, CL4-019)
+    "rs-pr1-monte-alegre": ({"cidade": "Telêmaco Borba"}, "Clube Atlético Monte Alegre (CAMA), de Telêmaco Borba (Wikipédia)"),
+    "rs-pr1-campo-mourao": ({"cidade": "Campo Mourão"}, "Sport Club Campo Mourão (rs1990: \"Sport Club Campo Mourão (Campo Mourão)\")"),
+    "rs-pr1-bela-vista": ({"cidade": "Curitiba"}, "Bela Vista Football Club, de Curitiba (rs1916)"),
+    # Goiano: clubes só da RSSSF, com a cidade dos participantes da página (BRAGO1-005, BRAGO1-006, CL4-021, CL4-038)
+    "rs-go1-abg": ({"cidade": "Goiânia"}, "Associação Bancária de Goiás, depois CA Independente (go1948)"),
+    "rs-go1-independente": ({"cidade": "Goiás"}, "Independente EC, da cidade de Goiás (go1974)"),
+    "rs-go1-botafogo-ba": ({"cidade": "Buriti Alegre"}, "Botafogo FC, de Buriti Alegre (go1962 e go1964)"),
+    "rs-go1-sao-luis": ({"cidade": "São Luís de Montes Belos"}, "São Luís FC, de São Luís de Montes Belos (go1964 e go1970)"),
+    "rs-go1-botafogo-de-goiania": ({"cidade": "Goiânia"}, "Botafogo FC, de Goiânia (go1948)"),
+    # Paraense: o Internacional FBC de 1913 (pa1913: "Internacional Foot-Ball Club (Belém)"; CL4-020)
+    "rs-pa1-internacional": ({"cidade": "Belém"}, "Internacional FBC, de Belém (pa1913)"),
+    # cidades dos clubes renomeados com a cidade por extenso (04/12/2026)
+    'rs-rs1-15-de-novembro-d-pedrito': ({"cidade": 'Dom Pedrito'}, "página da RSSSF"),
+    'rs-rs1-brasil-julio-de-castilhos': ({"cidade": 'Júlio de Castilhos'}, "página da RSSSF"),
+    'rs-rs1-cruzeiro-do-sul-jaguarao': ({"cidade": 'Jaguarão'}, "página da RSSSF"),
+    'rs-rs1-gremio-e-7o-ri-sm': ({"cidade": 'Santa Maria'}, "página da RSSSF"),
+    'rs-rs1-juventude-gup': ({"cidade": 'Guaporé'}, "página da RSSSF"),
+    'rs-rs1-rio-branco-stv': ({"cidade": 'Santa Vitória do Palmar'}, "página da RSSSF"),
+    'rs-rs1-tabajara-erechim': ({"cidade": 'Erechim'}, "página da RSSSF"),
+    'rs-go1-sao-luis-g': ({"cidade": 'Goiânia'}, "página da RSSSF"),
+    'rs-petropolitano-f-c': ({"cidade": 'Petrópolis'}, "página da RSSSF"),
     "3493": ({"uf": "SC", "cidade": "Tijucas"}, "Tiradentes EC, de Tijucas: a ficha do ogol não traz a UF e escreve a cidade "
                                                "\"Tijucas - Santa Catarina\""),
 }

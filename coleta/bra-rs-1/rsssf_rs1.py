@@ -176,7 +176,13 @@ rsssf.FASE = re.compile(rsssf.FASE.pattern[:-1] + r"|tournament|^league$|tie-?br
 
 # nome da fase em português, por temporada, quando o nome da página não basta: temporada -> nome na página (sem ":" no
 # fim) -> fase. O importador usa o nome como está.
-FASE_ANO: dict[str, dict[str, str]] = {}
+FASE_ANO: dict[str, dict[str, str]] = {
+    # 1984: o 1º "round" da página é a Copa ACEG, só os 12 do interior (turno e returno; deu ao Novo Hamburgo, que jogou o
+    # hexagonal, 1 ponto de bônus na fase final: contava para o campeonato); depois os dois turnos dos 14 e o hexagonal
+    # (como o Futebol Nacional chama os turnos; BRARS1-004)
+    "1984": {"First Round - First Phase": "Copa ACEG", "First Round - Second Phase": "Copa ACEG",
+             "Second Round - First Phase": "1º Turno", "Second Round - Second Phase": "2º Turno", "Final Phase": "Fase final"},
+}
 
 # grafias erradas da página (as páginas dos anos 1960-1990 vêm de texto escaneado): nome na página -> nome certo
 GRAFIAS = {

@@ -149,8 +149,10 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
    em 02/12, Mato-Grossense (`bra-mt-1`) e Amazonense (`bra-am-1`) em 02/12.
    **Revisão de 03/12 (plano `docs/revisao/plano-coleta-brasil.md`):** o Guilherme mandou parar antes do Potiguar e
    corrigir primeiro. Feitos em 04/12 os blocos "Antes da próxima coleta" e "Errado no ar" (registro no fim de
-   `docs/coleta/pedidos.md`); próximo: o resto do plano, de cima para baixo (Carioca, Gaúcho, Paranaense...), com D-60 e
-   D-63 no fim. O Potiguar (`bra-rn-1`, 15º do RNF) só depois, com pesquisa e escopo antes.
+   `docs/coleta/pedidos.md`); de 04/12 a 08/12 os estaduais do plano, do Carioca ao Mineiro (registro "Correções da
+   revisão de 03/12 — coleta Brasil, estaduais" no fim de `pedidos.md`; o que espera o Guilherme ou a 3ª fonte está no
+   item 3 dele). Próximo: CL4-022 (cidade dos clubes sem cidade, pelo cabeçalho das páginas), Paulista, A2 e Série C;
+   D-60 e D-63 no fim. O Potiguar (`bra-rn-1`, 15º do RNF) só depois, com pesquisa e escopo antes.
    **Escopo do Amazonense, aprovado pelo Guilherme em 02/12:**
    - 1914 a 2026, 110 edições (a conta da RSSSF Brasil e da Federação Amazonense, pela Wikipédia). O campeão bate entre a
      RSSSF e a Wikipédia em todos os anos.
@@ -612,6 +614,19 @@ herdada do jogo de cima).
   jogo "(cancelled)"/"(anulado ...)" sai; W.O. "0-WO" sem gols ("awd", D-59); `sem_repetidos` tira o mesmo jogo lido
   duas vezes (os importadores chamam de novo no fim de cada edição). `rsssf.TIRADOS` guarda o que saiu.
 - **`ler_ogol`:** "0000-00-00" vira data vazia e o ano errado do ogol ("3003", "0978") vira o da temporada.
+- **Correções por jogo, com a fonte, em `data/coleta/<slug>/`** (linha que não acha o jogo para a importação):
+  `datas_corrigidas.csv` (o mesmo confronto duas vezes no mesmo dia, ou sem data, casa pelo placar; a linha com placar
+  só vale para o jogo de mesmo placar), `placares_corrigidos.csv` (gols com autor só ficam se batem com o placar certo;
+  coluna `gols_trocam_de_lado` = "sim" quando a página deu os autores ao outro time, Cearense 2022) e
+  `fases_corrigidas.csv` (Carioca 2017-2020).
+- **Mineiro:** o importador fica com a data do ogol quando ela passa de 3 dias da página; onde a página e o Futebol
+  Nacional concordam contra o ogol, a data vai em `datas_corrigidas.csv` (BRAMG1-002; script de comparação das três
+  datas por jogo, página x FN x ogol, a repetir em outro estado; 39 jogos com três datas diferentes ficaram como estavam).
+- **Clube anulado pela federação depois do campeonato** (Goiano 2000, Vila Nova): `NO_FIM` (nos 13 `importar.py`) o
+  põe no fim da classificação; a linha mostra a campanha em campo e a nota da edição explica.
+- **Troca de nome de exibição** (só com o ok do Guilherme; 04/12, nomes com a cidade por extenso): `MANUAL_NOVO` do
+  `clubes_*.py` com "troca de nome com o ok do Guilherme" no motivo, e o mesmo nome no cadastro comum
+  (`clubes_ogol.json`, que não troca nome sozinho). O banco só muda na recarga (o código fica).
 - **Na pesquisa de um estado novo:** conferir a página da RSSSF que repete outro ano (Alagoano 1984 = 1983, Paraense
   1971 = 1970) e a que traz a 2ª divisão junto (Gaúcho 1986-1987, "Second Level").
 
@@ -662,7 +677,8 @@ herdada do jogo de cima).
   rodada pode ficar com o nome sem cidade: confira os novos no cadastro comum depois de cada rodada e ponha o nome em
   `MANUAL_NOVO`.
 - **Sobras no cadastro comum:** rodadas intermediárias podem deixar entradas sem uso em `clubes_ogol.json`. Antes do
-  commit, compare com o `clubes.csv` do pacote e tire as que sobraram; nenhum nome já existente pode mudar.
+  commit, compare com o `clubes.csv` do pacote e tire as que sobraram; nenhum nome já existente pode mudar sem o ok do
+  Guilherme (as trocas de 04/12 estão na seção 6, "Revisão de 03/12").
 
 ## 7. Decisões do Guilherme já tomadas
 

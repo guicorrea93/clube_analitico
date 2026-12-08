@@ -28,6 +28,8 @@ sys.path.insert(0, str(AQUI))
 import clubes_pr1  # noqa: E402
 import gols as gols_rsssf  # noqa: E402
 import rsssf_pr1  # noqa: E402
+import datas_corrigidas  # noqa: E402
+import placares_corrigidos  # noqa: E402
 import wiki  # noqa: E402
 from edicoes import ANOS, NOME_OFICIAL, NOME_PADRAO, PACOTE, PASTA_DADOS, RELATORIO, SLUG  # noqa: E402
 from rsssf_pr1 import rsssf  # noqa: E402
@@ -120,8 +122,12 @@ def ler_ogol(ano: int) -> list[dict]:
     for o in js:
         if (o.get("data") or "").startswith("0000"):   # o ogol escreve "0000-00-00" para a data desconhecida
             o["data"] = None
-        elif o.get("data") and abs(int(o["data"][:4]) - int(str(ano)[:4])) > 1:   # erro de digitação do ogol ("3003-03-16")
-            o["data"] = f"{str(ano)[:4]}{o['data'][4:]}"
+        elif o.get("data"):
+            a, mes, t = int(o["data"][:4]), int(o["data"][5:7] or 0), int(str(ano)[:4])
+            # erro de digitação ("3003-03-16") ou o ano vizinho fora dos meses em que a temporada entra nele (o ano
+            # seguinte de julho em diante, o anterior até junho: Carioca 2020 com jogos de jan-fev "2019"; BRARJ1-005)
+            if abs(a - t) > 1 or (a == t + 1 and mes >= 7) or (a == t - 1 and 1 <= mes <= 6):
+                o["data"] = f"{t}{o['data'][4:]}"
         for lado in ("mandante", "visitante"):
             if (ano, o.get(f"{lado}_id")) in CORRIGE_OGOL:
                 novo = CORRIGE_OGOL[(ano, o[f"{lado}_id"])][0]
@@ -175,6 +181,11 @@ NOME_CODIGO: dict[str, str] = {
     **_nomes("rs:Palestra Itália", "Palestra Itália", "Palestra", "P. Itália"),
     **_nomes("rs:Palmeiras", "Reco-Reco"),   # Reco-Reco Independente SC: vira Palmeiras FBC durante o campeonato de 1916
     **_nomes("rs:América de Paranaguá", "América - Pguá", "América-Pguá"),
+    # Clube Atlético Monte Alegre, de Telêmaco Borba: a página o chama "Monte Alegre" (1951, 1953, 1955) e "CAMA" (1952,
+    # 1954, 1956); campeão de 1955 pela Wikipédia (BRAPR1-009)
+    **_nomes("rs:Monte Alegre", "Monte Alegre", "CAMA"),
+    # Sport Club Campo Mourão: "Campo Mourão" (1990-1991) e "SPORT CAMPO MOURÃO" (1992) (CL4-013)
+    **_nomes("rs:Campo Mourão", "Campo Mourão", "SPORT CAMPO MOURÃO", "Sport Campo Mourão"),
     **_nomes("52741", "Cascavel E. C"),   # Cascavel EC (1979), "Cascavel" no cadastro comum (Série C)
     **_nomes("24179", "Grêmio Maringá"),
     **_nomes("241210", "Maringá Futebol"),   # Maringá FC (1995), já no banco como "Maringá FC 1995" (Copa do Brasil 1997)
@@ -199,6 +210,9 @@ def _anos(destino: str, motivo: str, anos, *nomes: str) -> dict:
 # nome ambíguo numa temporada: (temporada, nome da página) -> clube (código do ogol ou "rs:<nome>"), com o motivo. O nome
 # vale sem acento nem caixa (_nome_ano).
 NOME_ANO: dict[tuple[str, str], tuple[str, str]] = {
+    # 1964: o Bela Vista FC de Bela Vista do Paraíso ("BELA VISTA Futebol Clube - Bela Vista do Paraíso" nos participantes);
+    # o "Bela Vista" de 1916 é o de Curitiba (CL4-019)
+    ("1964", "Bela Vista"): ("rs:Bela Vista (Bela Vista do Paraíso)", "Bela Vista FC, de Bela Vista do Paraíso"),
     **_anos("rs:Água Verde FBC", "Água Verde Foot Ball Club (1918-1919), que em 1920 se juntou ao Savóia", (1918, 1919),
             "Água Verde"),
     **_anos("39780", "EC Brasil, o Savóia Água Verde com o nome da II Guerra (1942-1944)", (1942, 1943, 1944), "Brasil"),
@@ -1072,6 +1086,11 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         if bate >= 0.9 * len(camp) and (not campeao or topo[0] == campeao) and (not vice or topo[1:] == [vice] or co):
             ordem = list(linhas) + [c for c in ordem if c not in linhas]
             fonte = "RSSSF (classificação geral publicada)"
+    # clube com os jogos anulados pela federação depois do campeonato: vai para o fim da classificação (NO_FIM)
+    fim = [c for c in ordem if nome(c) in NO_FIM.get(str(ano), {})]
+    if fim:
+        ordem = [c for c in ordem if c not in fim] + fim
+        log.append(f"{ano}: no fim da classificação: {', '.join(nome(c) for c in fim)} (NO_FIM)")
     saida = []
     for i, c in enumerate(ordem, 1):
         x = camp[c]
@@ -1162,12 +1181,19 @@ CAMPEOES_MANUAIS: dict[str, tuple[str, str]] = {
 # títulos divididos (D-07): temporada -> clubes campeões; o 1º fica em campeao e o outro na coluna co_campeao de
 # edicoes.csv (formato do agente 1, 23/11)
 CAMPEOES_DIVIDIDOS: dict[str, list[str]] = {"1980": ["Colorado-PR", "Cascavel"]}   # decisão do escopo (25/11)
+# clube que vai para o fim da classificação (jogos anulados pela federação depois do campeonato): temporada -> {nome:
+# motivo}
+NO_FIM: dict[str, dict[str, str]] = {}
 # edição sem vice (vazio em edicoes.csv): temporada -> motivo
 SEM_VICE: dict[str, str] = {}
 # observação de cada edição (coluna "observacao" de edicoes.csv)
 OBS_EDICAO: dict[str, list[str]] = {
     "1924": ["fora o jogo de 24/08 \"Atlético 2-1 Atlético\": a página da RSSSF não diz o adversário (Britânia ou Campo "
-             "Alegre, pela tabela)"],
+             "Alegre, pela tabela)",
+             "vice incerto: Coritiba pela tabela da RSSSF; a Wikipédia dá o Operário Ferroviário e o Futebol Nacional, o "
+             "Savóia (BRAPR1-002; espera uma 3ª fonte)"],
+    "1926": ["vice incerto: Coritiba pela tabela da RSSSF; a Wikipédia dá o Operário Ferroviário e o Futebol Nacional, o "
+             "Athletico (BRAPR1-002; espera uma 3ª fonte)"],
     "1980": ["título dividido entre Colorado e Cascavel (D-07)"],
     "2002": ["campeonato oficial da FPF, sem os clubes da Copa Sul-Minas (Atlético, Coritiba, Paraná e Malutrom), que "
              "jogaram o Supercampeonato (\"2002 Supercampeonato\")"],
@@ -1319,11 +1345,24 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
     ids = {x for p in partidas for x in (p.mandante, p.visitante)}
     ajustes = {}   # sem punições lidas da Wikipédia
     # campeão: vencedor da final; conferido com a RSSSF e a Wikipédia (final empatada sem pênaltis: vale a lista oficial)
+    # datas por jogo com a fonte (data/coleta/<slug>/datas_corrigidas.csv): os confrontos com dois jogos no mesmo dia, pelo
+    # Futebol Nacional (BRARJ1-007)
+    datas_corrigidas.aplicar(PASTA_DADOS, ano, partidas, nome, log)
+    # placares por jogo com a fonte (data/coleta/<slug>/placares_corrigidos.csv): 1966, a lista de jogos da página não fecha a
+    # tabela da página e os placares do Futebol Nacional fecham (BRAPR1-007)
+    placares_corrigidos.aplicar(PASTA_DADOS, ano, partidas, nome, log)
     # o mesmo jogo duas vezes depois de juntar RSSSF e ogol (a final de 1993 do Carioca; revisão de 03/12): fica o 1º
     antes = len(partidas)
     partidas[:] = rsssf.sem_repetidos(partidas, int(str(ano)[:4]))
     if len(partidas) < antes:
         log.append(f"{ano}: {antes - len(partidas)} jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)")
+    # um grupo só numa fase não é grupo (os "Grupo C" das edições de turno único do Carioca; BRARJ1-019)
+    grupos_da_fase: dict[str, set] = defaultdict(set)
+    for p in partidas:
+        grupos_da_fase[p.fase].add(p.grupo or "")
+    for p in partidas:
+        if p.grupo and grupos_da_fase[p.fase] == {p.grupo}:
+            p.grupo = ""
     campeao = vencedor_final(partidas)
     oficial = campeao_oficial(ano, partidas, rs_campeoes, wk_campeoes)
     tem_final = any(p.fase in ("Final", "Fase final") for p in partidas)

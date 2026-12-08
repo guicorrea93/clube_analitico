@@ -149,7 +149,7 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 1980,1,1º Turno,liga,,pontos_corridos,
 1980,2,2º Turno,liga,,pontos_corridos,
 1980,3,Fase final,liga,,pontos_corridos,
-1981,1,Fase única,liga,1,pontos_corridos,
+1981,1,Fase única,liga,,pontos_corridos,
 1981,2,1º Turno - Semifinal,liga,,pontos_corridos,
 1981,3,1º Turno - Fase final,liga,,pontos_corridos,
 1981,4,1º Turno - Final,liga,,pontos_corridos,

@@ -36,6 +36,7 @@ MANUAL_DB: dict[str, tuple[str, str]] = {
 }
 # código do ogol -> nome de exibição de clube novo (quando o nome curto do ogol não serve ou confunde), com o motivo
 MANUAL_NOVO: dict[str, tuple[str, str]] = {
+    'rs-petropolitano-f-c': ('Petropolitano', '"Petropolitano F.C" na página: o Petropolitano FC, de Petrópolis; troca de nome com o ok do Guilherme em 04/12/2026'),
     "68358": ("Corinthians Prudente", "EC Corinthians de Presidente Prudente (1996): não é o Corinthians paulistano do banco"),
     "45210": ("Maringá", "Maringá FC fundado em 2010 (Copa do Brasil 2025): não é o GE Maringá do banco"),
     "241210": ("Maringá FC 1995", "Maringá FC fundado em 1995 (Copa do Brasil 1997): outro clube, nome como no ogol"),
@@ -110,8 +111,20 @@ def fichas() -> dict[str, dict]:
     for i, certo in FICHA_CORRIGIDA.items():
         if i in d:
             d[i].update(certo)
+    reg = registro.ler()
+    for i in DE_OUTRAS_COLETAS:   # ficha que a lista do ogol desta coleta não traz: vem do cadastro comum
+        if i not in d and i in reg:
+            r = reg[i]
+            d[i] = {"id": i, "curto": r["clube"], "nomes_ogol": [], "uf": r["uf"], "cidade": r["cidade"], "nome_completo": None}
     d.update(SEM_OGOL)
     return d
+
+
+# clubes de outra coleta (já no cadastro comum) que as tabelas de nomes do importador usam: código -> motivo
+DE_OUTRAS_COLETAS: dict[str, str] = {
+    "71868": "AA Cabofriense (1983-1996; Série C 1988, Série B 1989): o Carioca de 1987 a 1992 (CL4-010)",
+    "68504": "Barra FC, de Teresópolis (Série C 1995): a repescagem do Carioca de 1995 (CL4-011)",
+}
 
 
 # fichas do ogol com cidade/estado de outro clube (conferido na RSSSF e na Wikipédia)
@@ -177,7 +190,8 @@ def exibicao() -> dict[str, dict]:
     for i, f in fs.items():
         if i in reg and i not in MANUAL_DB and i not in MANUAL_NOVO:   # nome já dado antes (em qualquer coleta): não muda mais
             r = reg[i]
-            saida[i] = {"clube": r["clube"], "uf": r["uf"], "cidade": r["cidade"], "no_banco": r["clube"] in banco(),
+            saida[i] = {"clube": r["clube"], "uf": r["uf"],
+                        "cidade": registro.FICHA_COMUM.get(i, ({}, ""))[0].get("cidade") or r["cidade"], "no_banco": r["clube"] in banco(),
                         "nome_completo": f.get("nome_completo")}
             continue
         nb = _no_banco(f)

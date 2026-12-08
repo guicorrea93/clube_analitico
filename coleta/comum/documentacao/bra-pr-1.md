@@ -5,11 +5,11 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 113, de 1915 a 2026.
-- **Jogos:** 14229; **gols:** 40789; **gols com autor:** 2410 (6%); **cartões:** 0.
-- **Clubes:** 142; **artilheiros:** 112 temporadas com artilheiro (133 linhas, com empates).
+- **Jogos:** 14228; **gols:** 40789; **gols com autor:** 2410 (6%); **cartões:** 0.
+- **Clubes:** 141; **artilheiros:** 112 temporadas com artilheiro (133 linhas, com empates).
 - **Classificação final:** 113 temporadas; **rodada a rodada:** 27 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 3476 linhas.
-- **No banco (`db/futebol.db`):** sim (113 edições, 14315 jogos).
+- **No banco (`db/futebol.db`):** sim (113 edições, 14229 jogos).
 - **Observação da competição:** 1ª divisão do Paraná, de 1915 a 2026. 1980 teve título dividido (Colorado e Cascavel). Em 2002 houve dois torneios: o campeonato oficial da FPF ("2002", sem os clubes da Copa Sul-Minas) e o Supercampeonato ("2002 Supercampeonato", edição não oficial, coluna oficial = não).
 
 ## 2. Fontes e regras
@@ -22,8 +22,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 206 tabelas fecham com os jogos e 228 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1915, 1916, 1918, 1919, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1929, 1931, 1932, 1934, 1938, 1940, 1941, 1942, 1945, 1946, 1948, 1950, 1951, 1953, 1954, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1968, 1969, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1989, 1990, 1991, 1992, 1993, 1995, 1996, 1997, 1998, 2000, 2004, 2007, 2010, 2011, 2012, 2013, 2015, 2024, 2026.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 207 tabelas fecham com os jogos e 227 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1915, 1916, 1918, 1919, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1929, 1931, 1932, 1934, 1938, 1940, 1941, 1942, 1945, 1946, 1948, 1950, 1951, 1953, 1954, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1968, 1969, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1989, 1990, 1991, 1992, 1993, 1995, 1996, 1997, 1998, 2000, 2004, 2007, 2010, 2011, 2012, 2013, 2015, 2024, 2026.
 - Temporadas sem tabela para conferir: 1917, 1930, 1935, 1955, 1970, 1994.
 - Temporadas com menos jogos do que o ogol: 2014 (92 de 94).
 
@@ -37,16 +37,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1920s | 312 | 98% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1930s | 360 | 95% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 462 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1950s | 1032 | 92% | 0% | 10% | 0% | 0% | 0% | 0% | 0.0 |
-| 1960s | 2983 | 94% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 2066 | 79% | 0% | 58% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 1917 | 76% | 0% | 30% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 2244 | 44% | 0% | 33% | 0% | 0% | 0% | 0% | 0.0 |
+| 1950s | 1032 | 96% | 0% | 10% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 2983 | 99% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 2066 | 95% | 0% | 58% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 1917 | 95% | 0% | 30% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 2243 | 90% | 0% | 33% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1124 | 100% | 16% | 93% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 1019 | 100% | 98% | 92% | 0% | 0% | 0% | 84% | 0.0 |
 | 2020s | 534 | 100% | 100% | 84% | 30% | 15% | 0% | 12% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 14200; ogol: 29.
+**Fonte de cada jogo:** RSSSF Brasil: 14199; ogol: 29.
 
 ## 5. Formato ao longo do tempo
 
@@ -198,7 +198,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Observações das edições:**
 
-- 1924: fora o jogo de 24/08 "Atlético 2-1 Atlético": a página da RSSSF não diz o adversário (Britânia ou Campo Alegre, pela tabela)
+- 1924: fora o jogo de 24/08 "Atlético 2-1 Atlético": a página da RSSSF não diz o adversário (Britânia ou Campo Alegre, pela tabela); vice incerto: Coritiba pela tabela da RSSSF; a Wikipédia dá o Operário Ferroviário e o Futebol Nacional, o Savóia (BRAPR1-002; espera uma 3ª fonte)
+- 1926: vice incerto: Coritiba pela tabela da RSSSF; a Wikipédia dá o Operário Ferroviário e o Futebol Nacional, o Athletico (BRAPR1-002; espera uma 3ª fonte)
 - 1980: título dividido entre Colorado e Cascavel (D-07)
 - 2002: campeonato oficial da FPF, sem os clubes da Copa Sul-Minas (Atlético, Coritiba, Paraná e Malutrom), que jogaram o Supercampeonato ("2002 Supercampeonato")
 - 2002 Supercampeonato: edição não oficial: o Supercampeonato Paranaense, com os clubes da Copa Sul-Minas; o Athletico conta o título, mas a lista oficial da FPF não foi achada
@@ -240,7 +241,8 @@ Registradas nos módulos de `coleta/bra-pr-1/`; cada uma também aparece no rela
 
 ### Observações das edições (`importar.OBS_EDICAO`)
 
-- **1924:** fora o jogo de 24/08 "Atlético 2-1 Atlético": a página da RSSSF não diz o adversário (Britânia ou Campo Alegre, pela tabela)
+- **1924:** fora o jogo de 24/08 "Atlético 2-1 Atlético": a página da RSSSF não diz o adversário (Britânia ou Campo Alegre, pela tabela) / vice incerto: Coritiba pela tabela da RSSSF; a Wikipédia dá o Operário Ferroviário e o Futebol Nacional, o Savóia (BRAPR1-002; espera uma 3ª fonte)
+- **1926:** vice incerto: Coritiba pela tabela da RSSSF; a Wikipédia dá o Operário Ferroviário e o Futebol Nacional, o Athletico (BRAPR1-002; espera uma 3ª fonte)
 - **1980:** título dividido entre Colorado e Cascavel (D-07)
 - **2002:** campeonato oficial da FPF, sem os clubes da Copa Sul-Minas (Atlético, Coritiba, Paraná e Malutrom), que jogaram o Supercampeonato ("2002 Supercampeonato")
 - **2002 Supercampeonato:** edição não oficial: o Supercampeonato Paranaense, com os clubes da Copa Sul-Minas; o Athletico conta o título, mas a lista oficial da FPF não foi achada
@@ -336,6 +338,11 @@ Registradas nos módulos de `coleta/bra-pr-1/`; cada uma também aparece no rela
 - **Reco-Reco:** rs:Palmeiras
 - **América - Pguá:** rs:América de Paranaguá
 - **América-Pguá:** rs:América de Paranaguá
+- **Monte Alegre:** rs:Monte Alegre
+- **CAMA:** rs:Monte Alegre
+- **Campo Mourão:** rs:Campo Mourão
+- **SPORT CAMPO MOURÃO:** rs:Campo Mourão
+- **Sport Campo Mourão:** rs:Campo Mourão
 - **Cascavel E. C:** 52741
 - **Grêmio Maringá:** 24179
 - **Maringá Futebol:** 241210
@@ -357,6 +364,7 @@ Registradas nos módulos de `coleta/bra-pr-1/`; cada uma também aparece no rela
 
 ### Nomes ambíguos casados à mão, por temporada (`importar.NOME_ANO`)
 
+- **1964 · Bela Vista:** [rs:Bela Vista (Bela Vista do Paraíso)] Bela Vista FC, de Bela Vista do Paraíso
 - **1918-1919 · Água Verde:** [rs:Água Verde FBC] Água Verde Foot Ball Club (1918-1919), que em 1920 se juntou ao Savóia
 - **1942-1944 · Brasil:** [39780] EC Brasil, o Savóia Água Verde com o nome da II Guerra (1942-1944)
 - **1916 · Pinheiros:** [rs:Pinheiro SC] Pinheiro Sport Club (1916), não o EC Pinheiros de 1971

@@ -10,7 +10,7 @@ import sqlite3
 from collections import Counter, defaultdict
 
 import clubes_rs1
-from edicoes import NOME_OFICIAL, NOME_PADRAO, PACOTE, PASTA_DADOS, RAIZ, RELATORIO, SLUG
+from edicoes import NAO_OFICIAIS, NOME_OFICIAL, NOME_PADRAO, PACOTE, PASTA_DADOS, RAIZ, RELATORIO, SLUG
 from importar import (CAMPEOES_DIVIDIDOS, OBS_EDICAO, ORDEM, PODIO_SEM_JOGOS, SEM_VICE, VICES_MANUAIS, codigo_podio,
                       fonte_rsssf, nome, pontos_vitoria)
 from observacao import obs_pt
@@ -163,6 +163,13 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
                 for (jog, c), n in cont.items():
                     if n == topo:
                         linhas_art.append([str(ano), jog, nome(c), n, "contagem dos gols com autor"])
+        # grafia do artilheiro pela Wikipédia e pelo Futebol Nacional, quando os dois concordam contra a RSSSF; os gols ficam
+        # os da RSSSF (BRARS1-013; 1986 fica "Balalo", da RSSSF e da Wikipédia, e o FN escreve "Babalo")
+        GRAFIA_ARTILHEIRO = {("1948", "Ghizoni"): "Ghizzoni", ("2010", "Jéferson"): "Jefferson"}
+        for r in linhas_art:
+            if (r[0], r[1]) in GRAFIA_ARTILHEIRO:
+                r[1] = GRAFIA_ARTILHEIRO[(r[0], r[1])]
+                r[4] += "; grafia da Wikipédia e do Futebol Nacional"
         # edição
         num_clubes = len({x for p in ps for x in (p.mandante, p.visitante)})
         vice = next((nome(f["clube"]) for f in final if f["pos"] == 2), "") if campeao else ""
@@ -183,7 +190,8 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
             obs.insert(0, "edição sem jogos")
         co_campeao = " / ".join(n for n in CAMPEOES_DIVIDIDOS.get(str(ano), []) if n != nome_campeao)
         linhas_e.append([str(ano), int(str(ano)[:4]), int(str(ano)[:4]), NOME_OFICIAL.get(ano, NOME_PADRAO), num_clubes, pontos_vitoria(ano),
-                         formato(desenho) if ps else "", nome_campeao, vice, co_campeao, fontes, "; ".join(obs)])
+                         formato(desenho) if ps else "", nome_campeao, vice, co_campeao, fontes, "; ".join(obs),
+                         "não" if str(ano) in NAO_OFICIAIS else ""])
         ng = sum((p.gm or 0) + (p.gv or 0) for p in ps)
         conf = e["conf"]
         linhas_conf.append([str(ano), len(ps), len(e["og"]) or "", conf["ok"], conf["dif"], ng, sum(len(p.gols) for p in ps),
@@ -208,7 +216,7 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
         linhas_c.append([n, c.get("uf"), c.get("cidade"), "BRA", "|".join(partes)])
     _csv("clubes.csv", ["clube", "regiao", "cidade", "pais", "nomes_fonte"], linhas_c)
     _csv("edicoes.csv", ["temporada", "ano_inicio", "ano_fim", "nome_oficial", "num_clubes", "pontos_vitoria", "formato", "campeao", "vice",
-                         "co_campeao", "fontes", "observacao"], linhas_e)
+                         "co_campeao", "fontes", "observacao", "oficial"], linhas_e)
     _csv("fases.csv", ["temporada", "ordem", "fase", "tipo", "num_grupos", "formato_serie", "criterio"], linhas_f)
     _csv("partidas.csv", ["id", "temporada", "fase", "grupo", "rodada", "data", "hora", "mandante", "visitante", "gols_mandante",
                           "gols_visitante", "penaltis_mandante", "penaltis_visitante", "resultado_especial", "estadio", "cidade", "publico",

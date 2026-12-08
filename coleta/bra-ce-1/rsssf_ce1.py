@@ -539,6 +539,8 @@ def ler(temporada: str):
         if "|" in x.fase:
             x.fase, x.grupo = x.fase.split("|")
         x.grupo = _grupo_limpo(x.grupo)
+        if ":" in x.grupo and re.match(r"Grupo \w+:", x.grupo):   # "Grupo A: América, Ceará..." (1982; BRACE1-009)
+            x.grupo = x.grupo.split(":")[0]
     for j in jogos:
         j.mandante, j.visitante = j.mandante.lstrip("-– ").strip(), j.visitante.lstrip("-– ").strip()
     _somar_prorrogacao(jogos)
@@ -584,3 +586,10 @@ if __name__ == "__main__":
         if len(alvo) == 1:
             for e in erros[:60]:
                 print("   ", e)
+
+
+# 1979: o W.O. do triangular final sem placar ("Fortaleza - Ceará (Fortaleza won by W.O.)") ia para a observação do jogo
+# anterior; entra como jogo, "awd" e sem gols (D-59; BRACE1-001)
+rsssf.CORRECOES.setdefault(pagina_rsssf("1979"), []).append(
+    (r"^(\[Sep 19, 1979\]) Fortaleza - Ceará \(Fortaleza won by W\.O\.\)\s*$",
+     "\\1\nFortaleza  awd  Ceará  [W.O.: victory awarded to Fortaleza]", "W.O. sem placar no triangular final (BRACE1-001)"))

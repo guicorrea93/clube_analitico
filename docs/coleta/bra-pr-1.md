@@ -70,7 +70,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1963 | RSSSF | 34 | 391 (0) | 1351 | 0 | 3 / 5 | Grêmio Maringá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1964 | RSSSF | 35 | 355 (0) | 1155 | 0 | 1 / 8 | Grêmio Maringá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1965 | RSSSF + ogol | 30 | 431 (2) | 1411 | 0 | 0 / 7 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1966 | RSSSF | 12 | 132 (0) | 359 | 0 | 0 / 1 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1966 | RSSSF | 12 | 132 (0) | 360 | 0 | 1 / 0 | Ferroviário-PR | RSSSF (classificação geral publicada) |
 | 1967 | RSSSF + ogol | 12 | 136 (3) | 331 | 0 | 2 / 0 | Água Verde | RSSSF (classificação geral publicada) |
 | 1968 | RSSSF | 14 | 184 (0) | 489 | 0 | 0 / 2 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1969 | RSSSF | 14 | 167 (0) | 476 | 0 | 0 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -103,7 +103,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1996 | RSSSF | 20 | 110 (0) | 283 | 0 | 1 / 15 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 21 | 236 (0) | 706 | 0 | 4 / 1 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 12 | 147 (0) | 407 | 0 | 1 / 4 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF | 12 | 86 (0) | 241 | 0 | 2 / 0 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF | 12 | 85 (0) | 240 | 0 | 2 / 0 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 12 | 95 (0) | 299 | 0 | 2 / 2 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 10 | 97 (97) | 350 | 0 | 2 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 8 | 56 (56) | 155 | 0 | 1 / 0 | Iraty | RSSSF (classificação geral publicada) |
@@ -714,25 +714,21 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Britânia
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Coritiba
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Jacarezinho
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Monte Alegre
 - Bloco Morgenau — clube que o ogol não tem; entra só pela RSSSF
 - Britânia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Britânia)
 - Coritiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Coritiba)
 - Jacarezinho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Jacarezinho)
-- Monte Alegre — clube que o ogol não tem; entra só pela RSSSF
 - campeão pela lista oficial, Coritiba; o 1º pela soma dos jogos da última fase é Palestra Itália (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1952
 
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Bloco Morgenau
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Britânia
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CAMA
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cambaraense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Coritiba
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Jacarezinho
 - Bloco Morgenau — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bloco Morgenau)
 - Britânia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Britânia)
-- CAMA — clube que o ogol não tem; entra só pela RSSSF
 - Cambaraense — clube que o ogol não tem; entra só pela RSSSF
 - Coritiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Coritiba)
 - Jacarezinho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Jacarezinho)
@@ -750,28 +746,24 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cambaraense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Coritiba
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Jacarezinho
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Monte Alegre
 - Bloco Morgenau — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bloco Morgenau)
 - Britânia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Britânia)
 - Cambaraense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Cambaraense)
 - Coritiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Coritiba)
 - Jacarezinho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Jacarezinho)
-- Monte Alegre — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Monte Alegre)
 
 ### 1954
 
 - tabela publicada x jogos — Final / -: Athletico-PR tabela [23, 9, 10, 4, 41, 34] jogos [22, 9, 9, 4, 41, 34] — a tabela conta 23 jogos e as fontes trazem 22
-- tabela publicada x jogos — Final / -: CAMA tabela [23, 11, 3, 9, 65, 40] jogos [22, 11, 2, 9, 65, 40] — a tabela conta 23 jogos e as fontes trazem 22
+- tabela publicada x jogos — Final / -: Monte Alegre tabela [23, 11, 3, 9, 65, 40] jogos [22, 11, 2, 9, 65, 40] — a tabela conta 23 jogos e as fontes trazem 22
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Bloco Morgenau
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Britânia
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CAMA
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Coritiba
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guarani
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Jacarezinho
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): guarani
 - Bloco Morgenau — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bloco Morgenau)
 - Britânia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Britânia)
-- CAMA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (CAMA)
 - Coritiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Coritiba)
 - Guarani — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarani-PR)
 - Jacarezinho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Jacarezinho)
@@ -783,20 +775,18 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Britânia
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Caramuru
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Coritiba
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Monte Alegre
 - Bloco Morgenau — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bloco Morgenau)
 - Britânia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Britânia)
 - Caramuru — clube que o ogol não tem; entra só pela RSSSF
 - Coritiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Coritiba)
-- Monte Alegre — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Monte Alegre)
-- campeão pela lista oficial, Monte Alegre; o 1º pela soma dos jogos da última fase é ? (desempate, jogo extra ou pontos tirados fora de campo)
+- 41 datas corrigidas (datas_corrigidas.csv; ex.: Água Verde x Caramuru  -> 1955-04-30, Futebol Nacional (jogo sem data na página; BRAPR1-005))
+- campeão pela lista oficial, Monte Alegre; o 1º pela soma dos jogos da última fase é Coritiba (desempate, jogo extra ou pontos tirados fora de campo)
 - vice pela Wikipédia: Ferroviário-PR (Futebol Nacional (Ferroviário) e Wikipédia (Ferroviário); o 2º da tabela é o Coritiba)
 
 ### 1956
 
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Bloco Morgenau
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Britânia
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CAMA
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Caramuru EC
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Coritiba
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guarani
@@ -804,12 +794,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Rio Branco
 - Bloco Morgenau — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bloco Morgenau)
 - Britânia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Britânia)
-- CAMA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (CAMA)
 - Caramuru EC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Caramuru)
 - Coritiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Coritiba)
 - Guarani — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarani-PR)
 - Jacarezinho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Jacarezinho)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
+- 3 datas corrigidas (datas_corrigidas.csv; ex.: Coritiba x Guarani-PR 1957-06-02 -> 1956-06-02, Futebol Nacional (ano a mais, ou dia e mês trocados, na leitura da página; BRAPR1-004))
 
 ### 1957
 
@@ -956,6 +946,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Mandaguari — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Mandaguari)
 - Paranavaí — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paranavaí)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
+- 30 datas corrigidas (datas_corrigidas.csv; ex.: Independente-PR x Londrina 1961-05-22 -> 1960-05-22, Futebol Nacional (ano a mais, ou dia e mês trocados, na leitura da página; BRAPR1-004))
 
 ### 1961
 
@@ -1063,6 +1054,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Seleto — clube que o ogol não tem; entra só pela RSSSF
 - Tavorense — clube que o ogol não tem; entra só pela RSSSF
 - União Olímpico — clube que o ogol não tem; entra só pela RSSSF
+- 132 datas corrigidas (datas_corrigidas.csv; ex.: Palestra Itália x Britânia 1961-01-05 -> 1961-05-01, Futebol Nacional (ano a mais, ou dia e mês trocados, na leitura da página; BRAPR1-004))
 
 ### 1962
 
@@ -1167,6 +1159,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Tavorense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tavorense)
 - União Olímpico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (União Olímpico)
 - VII de Setembro — clube que o ogol não tem; entra só pela RSSSF
+- 52 datas corrigidas (datas_corrigidas.csv; ex.: Mandaguari x Nacional-PR 1963-05-20 -> 1962-05-20, Futebol Nacional (ano a mais, ou dia e mês trocados, na leitura da página; BRAPR1-004))
 
 ### 1963
 
@@ -1287,10 +1280,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Pindorama-PR tabela [12, 3, 0, 9, 5, 2] jogos [11, 2, 0, 9, 13, 38] — a tabela conta 12 jogos e as fontes trazem 11
 - tabela publicada x jogos — Fase final / -: Astorga tabela [25, 4, 4, 17, 14, 38] jogos [25, 2, 4, 19, 19, 61] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Jandaia tabela [25, 4, 4, 17, 17, 27] jogos [24, 3, 4, 17, 25, 65] — a tabela conta 25 jogos e as fontes trazem 24
-- tabela publicada x jogos — Fase final / -: Bela Vista-PR tabela [25, 3, 2, 20, 14, 30] jogos [25, 3, 2, 20, 21, 66] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Bela Vista (Bela Vista do Paraíso) tabela [25, 3, 2, 20, 14, 30] jogos [25, 3, 2, 20, 21, 66] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Estrela do Norte-PR tabela [25, 2, 4, 19, 18, 31] jogos [25, 3, 4, 18, 23, 55] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Astorga
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Bela Vista
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Bloco Morgenau
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Britânia
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cambará
@@ -1320,7 +1312,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): VII de Setembro
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): XV de Novembro
 - Astorga — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Astorga)
-- Bela Vista — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bela Vista-PR)
 - Bloco Morgenau — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bloco Morgenau)
 - Britânia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Britânia)
 - Cambará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Cambará)
@@ -1851,18 +1842,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1966
 
-- tabela publicada x jogos — Segunda fase / -: Ferroviário-PR tabela [22, 9, 10, 3, 32, 21] jogos [11, 7, 2, 2, 26, 13] — a tabela conta 22 jogos e as fontes trazem 11
-- tabela publicada x jogos — Segunda fase / -: União Bandeirante tabela [22, 11, 5, 6, 31, 19] jogos [11, 7, 1, 3, 18, 12] — a tabela conta 22 jogos e as fontes trazem 11
-- tabela publicada x jogos — Segunda fase / -: São Paulo-PR tabela [22, 10, 6, 6, 38, 33] jogos [11, 4, 4, 3, 15, 16] — a tabela conta 22 jogos e as fontes trazem 11
-- tabela publicada x jogos — Segunda fase / -: Grêmio Maringá tabela [22, 9, 8, 5, 36, 27] jogos [11, 4, 2, 5, 14, 14] — a tabela conta 22 jogos e as fontes trazem 11
-- tabela publicada x jogos — Segunda fase / -: Athletico-PR tabela [22, 9, 8, 5, 33, 25] jogos [11, 5, 4, 2, 20, 12] — a tabela conta 22 jogos e as fontes trazem 11
-- tabela publicada x jogos — Segunda fase / -: Londrina tabela [22, 9, 7, 6, 33, 24] jogos [11, 1, 5, 5, 10, 16] — a tabela conta 22 jogos e as fontes trazem 11
-- tabela publicada x jogos — Segunda fase / -: Coritiba tabela [22, 8, 5, 9, 27, 26] jogos [11, 3, 3, 5, 12, 14] — a tabela conta 22 jogos e as fontes trazem 11
-- tabela publicada x jogos — Segunda fase / -: Apucarana tabela [22, 7, 5, 10, 27, 45] jogos [11, 2, 3, 6, 10, 18] — a tabela conta 22 jogos e as fontes trazem 11
-- tabela publicada x jogos — Segunda fase / -: Primavera-PR tabela [22, 6, 6, 10, 28, 32] jogos [11, 4, 5, 2, 14, 11] — a tabela conta 22 jogos e as fontes trazem 11
-- tabela publicada x jogos — Segunda fase / -: Água Verde tabela [22, 6, 6, 10, 27, 31] jogos [11, 5, 4, 2, 19, 12] — a tabela conta 22 jogos e as fontes trazem 11
-- tabela publicada x jogos — Segunda fase / -: Seleto tabela [22, 3, 10, 9, 20, 33] jogos [11, 3, 4, 4, 10, 16] — a tabela conta 22 jogos e as fontes trazem 11
-- tabela publicada x jogos — Segunda fase / -: Arapongas FC tabela [22, 5, 4, 13, 28, 44] jogos [11, 1, 3, 7, 10, 24] — a tabela conta 22 jogos e as fontes trazem 11
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Apucarana
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Coritiba
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Londrina
@@ -1875,6 +1854,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Primavera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Primavera-PR)
 - Seleto — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Seleto)
 - São Paulo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Paulo-PR)
+- 32 placares corrigidos (placares_corrigidos.csv, Futebol Nacional: os placares do FN fecham a tabela final da página (BRAPR1-007))
+- campeão pela lista oficial, Ferroviário-PR; o 1º pela soma dos jogos da última fase é União Bandeirante (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1967
 
@@ -2079,7 +2060,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Paranavaí — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paranavaí)
 - Primavera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Primavera-PR)
 - Seleto — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Seleto)
-- campeão pela lista oficial, Coritiba; o 1º pela soma dos jogos da última fase é ? (desempate, jogo extra ou pontos tirados fora de campo)
+- 138 datas corrigidas (datas_corrigidas.csv; ex.: Apucarana x Paraná EC  -> 1969-01-26, Futebol Nacional (jogo sem data na página; BRAPR1-005))
 
 ### 1970
 
@@ -2097,7 +2078,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Londrina — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Londrina)
 - Paranavaí — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paranavaí)
 - Seleto — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Seleto)
-- campeão pela lista oficial, Athletico-PR; o 1º pela soma dos jogos da última fase é ? (desempate, jogo extra ou pontos tirados fora de campo)
+- 168 datas corrigidas (datas_corrigidas.csv; ex.: Operário-PR x Apucarana  -> 1970-02-01, Futebol Nacional (jogo sem data na página; BRAPR1-005))
 
 ### 1971
 
@@ -2181,6 +2162,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Paranavaí — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paranavaí)
 - Pontagrossense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pontagrossense)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
+- 28 datas corrigidas (datas_corrigidas.csv; ex.: Londrina x Pontagrossense 1972-11-21 -> 1971-11-21, Futebol Nacional (ano a mais, ou dia e mês trocados, na leitura da página; BRAPR1-004))
 
 ### 1973
 
@@ -2209,6 +2191,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Pontagrossense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pontagrossense)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
 - Umuarama — clube que o ogol não tem; entra só pela RSSSF
+- 62 datas corrigidas (datas_corrigidas.csv; ex.: Iguaçu x Pontagrossense  -> 1973-04-22, Futebol Nacional (jogo sem data na página; BRAPR1-005))
 
 ### 1974
 
@@ -2277,6 +2260,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Paranavaí — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paranavaí)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
 - Umuarama — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Umuarama)
+- 4 datas corrigidas (datas_corrigidas.csv; ex.: Londrina x Colorado-PR 1976-03-06 -> 1977-03-06, Futebol Nacional (ano a mais, ou dia e mês trocados, na leitura da página; BRAPR1-004))
 
 ### 1977
 
@@ -2352,6 +2336,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Londrina — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Londrina)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
 - Umuarama — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Umuarama)
+- 93 datas corrigidas (datas_corrigidas.csv; ex.: Coritiba x Iguaçu  -> 1978-08-20, Futebol Nacional (jogo sem data na página; BRAPR1-005))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Coritiba
 
 ### 1979
@@ -2460,6 +2445,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - A. C. Paranavaí — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paranavaí)
 - Coritiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Coritiba)
 - Londrina — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Londrina)
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Grêmio Maringá x Londrina 1981-11-02 -> 1981-11-22, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 
 ### 1982
 
@@ -2557,6 +2543,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Londrina — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Londrina)
 - Paranavaí — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paranavaí)
 - Pato Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pato Branco)
+- 158 datas corrigidas (datas_corrigidas.csv; ex.: Coritiba x Colorado-PR  -> 1984-06-03, Futebol Nacional (jogo sem data na página; BRAPR1-005))
 
 ### 1985
 
@@ -2660,6 +2647,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Londrina — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Londrina)
 - Pato Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pato Branco)
 - Platinense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Platinense)
+- 86 datas corrigidas (datas_corrigidas.csv; ex.: Coritiba x Matsubara  -> 1987-02-08, Futebol Nacional (jogo sem data na página; BRAPR1-005))
 - campeão pela lista oficial, Pinheiros-PR; o 1º pela soma dos jogos da última fase é Athletico-PR (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1988
@@ -2676,6 +2664,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Londrina — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Londrina)
 - Pato Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pato Branco)
 - Platinense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Platinense)
+- 110 datas corrigidas (datas_corrigidas.csv; ex.: Pinheiros-PR x Cascavel 1988-07-03 -> 1988-07-09, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 
 ### 1989
 
@@ -2740,7 +2729,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): 9 de Julho
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Apucarana
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Arapongas
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Campo Mourão
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Coritiba
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Iguaçu
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Londrina
@@ -2753,7 +2741,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - 9 de Julho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (9 de Julho)
 - Apucarana — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Apucarana)
 - Arapongas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Arapongas)
-- Campo Mourão — clube que o ogol não tem; entra só pela RSSSF
 - Coritiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Coritiba)
 - Iguaçu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Iguaçu)
 - Londrina — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Londrina)
@@ -2763,6 +2750,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Pato Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pato Branco)
 - Platinense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Platinense)
 - Umuarama — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Umuarama)
+- 211 datas corrigidas (datas_corrigidas.csv; ex.: Coritiba x Paraná  -> 1990-02-04, Futebol Nacional (jogo sem data na página; BRAPR1-005))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Athletico-PR
 
 ### 1991
@@ -2798,7 +2786,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): 9 de Julho
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Apucarana
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Arapongas
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Campo Mourão
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Coritiba
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Iguaçu
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Londrina
@@ -2812,7 +2799,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - 9 de Julho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (9 de Julho)
 - Apucarana — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Apucarana)
 - Arapongas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Arapongas)
-- Campo Mourão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Campo Mourão)
 - Coritiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Coritiba)
 - Iguaçu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Iguaçu)
 - Londrina — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Londrina)
@@ -2823,6 +2809,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Pato Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pato Branco)
 - Platinense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Platinense)
 - Umuarama — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Umuarama)
+- 313 datas corrigidas (datas_corrigidas.csv; ex.: Arapongas x Apucarana  -> 1991-05-05, Futebol Nacional (jogo sem data na página; BRAPR1-005))
 
 ### 1992
 
@@ -2840,7 +2827,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): PATO BRANCO
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): PLATINENSE
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Pato Branco
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): SPORT CAMPO MOURÃO
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): UMUARAMA
 - APUCARANA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Apucarana)
 - COMERCIAL — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Comercial-PR)
@@ -2852,8 +2838,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - PATO BRANCO — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pato Branco)
 - PLATINENSE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Platinense)
 - Pato Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pato Branco)
-- SPORT CAMPO MOURÃO — clube que o ogol não tem; entra só pela RSSSF
 - UMUARAMA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Umuarama)
+- 191 datas corrigidas (datas_corrigidas.csv; ex.: Coritiba x Platinense  -> 1992-06-14, Futebol Nacional (jogo sem data na página; BRAPR1-005))
 
 ### 1993
 
@@ -2878,6 +2864,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - PARANÁ — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paraná)
 - PLATINENSE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Platinense)
 - UMUARAMA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Umuarama)
+- 228 datas corrigidas (datas_corrigidas.csv; ex.: Londrina x Apucarana  -> 1993-01-31, Futebol Nacional (jogo sem data na página; BRAPR1-005))
 
 ### 1994
 
@@ -3031,6 +3018,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Paraná — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paraná)
 - Ponta Grossa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ponta Grossa)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
+- 95 datas corrigidas (datas_corrigidas.csv; ex.: Paraná x Francisco Beltrão  -> 1996-02-04, Futebol Nacional (jogo sem data na página; BRAPR1-005))
 - vencedor da final pelos jogos (Coritiba) diferente do campeão oficial (Paraná); fica o oficial
 
 ### 1997
@@ -3115,6 +3103,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Malutrom — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (J.Malucelli)
 - Paraná — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paraná)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Coritiba x Paraná  -> 1999-06-27, Futebol Nacional (jogo sem data na página; BRAPR1-005))
+- 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 
 ### 2000
 
@@ -3169,6 +3159,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em First Phase / Group B: J.Malucelli 2-0 Iraty (None)
 - jogo só no ogol, incluído em First Phase / Group A: Coritiba 2-1 Engenheiro Beltrão (2005-01-19)
 - jogo só no ogol, incluído em First Phase / Group A: Rio Branco-PR 0-2 Paraná (2005-02-05)
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Nacional-PR x Londrina  -> 2005-02-27, Futebol Nacional (jogo sem data na página; BRAPR1-005))
 
 ### 2006
 

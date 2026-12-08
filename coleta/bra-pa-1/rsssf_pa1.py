@@ -575,6 +575,48 @@ rsssf.FASE = re.compile(rsssf.FASE.pattern[:-1] + r"|tournament|^league$|tie-?br
 # "fase|grupo": a fase e o grupo
 FASE_ANO: dict[str, dict[str, str]] = {}
 
+# fase de cada bloco de jogos da página, na ordem em que aparecem (o mesmo título se repete nos dois turnos, como o
+# "Stage Final" de 2005): 2004-2015 (BRPA1-005). A fase preliminar (nov-dez, sem Remo e Paysandu) antes dos dois turnos
+# ("stages"), cada um com semifinal e final, e a final do campeonato; 2008 como a página, que chama a Taça ACLEP de
+# "1. Turno" (igual a 2012)
+_TURNOS = ["1º Turno", "1º Turno - Semifinal", "1º Turno - Final", "2º Turno", "2º Turno - Semifinal", "2º Turno - Final",
+           "Final"]
+FASE_SEQ: dict[str, list[str]] = {
+    "2004": ["Fase preliminar", "1º Turno", "2º Turno"],   # o "Final Match" sai como anulado (BRPA1-003)
+    "2005": ["Fase preliminar", "1º Turno", "1º Turno - Final", "2º Turno", "2º Turno - Final"],
+    "2006": ["Fase preliminar", "1º Turno", "2º Turno", "2º Turno - Final", "Final"],
+    "2007": ["Fase preliminar", *_TURNOS],
+    "2008": ["1º Turno", "2º Turno", "2º Turno - Semifinal", "2º Turno - Final", "3º Turno", "3º Turno - Semifinal",
+             "3º Turno - Final", "Final"],
+    "2009": ["Fase preliminar", *_TURNOS],
+    "2010": ["Fase preliminar", *_TURNOS],
+    "2011": ["Fase preliminar", *_TURNOS],
+    "2013": ["Fase preliminar", *_TURNOS],
+    "2014": ["Fase preliminar", *_TURNOS],
+    "2015": ["Fase preliminar", "Fase preliminar", "Fase preliminar", *_TURNOS],
+}
+
+
+def _fases_em_ordem(temporada: str, jogos: list, tabelas: list) -> None:
+    """Aplica FASE_SEQ: cada bloco seguido de jogos com a mesma fase da página recebe a fase da lista; as tabelas, a fase
+    do primeiro bloco com o mesmo título."""
+    nomes = FASE_SEQ.get(temporada)
+    if not nomes:
+        return
+    blocos, ant = -1, None
+    de_titulo: dict[str, str] = {}
+    for j in jogos:
+        if j.fase != ant:
+            blocos, ant = blocos + 1, j.fase
+            if blocos >= len(nomes):
+                raise ValueError(f"{temporada}: FASE_SEQ com menos fases que os blocos da página")
+            de_titulo.setdefault(j.fase, nomes[blocos])
+        j.fase = nomes[blocos]
+    if blocos + 1 != len(nomes):
+        raise ValueError(f"{temporada}: FASE_SEQ com {len(nomes)} fases e a página com {blocos + 1} blocos")
+    for t in tabelas:
+        t.fase = de_titulo.get(t.fase, t.fase)
+
 # grafias erradas da página (as páginas dos anos 1960-1990 vêm de texto escaneado): nome na página -> nome certo
 GRAFIAS: dict[str, str] = {
     # páginas que perderam as letras acentuadas ("S o Raimundo", "guia" = Águia)
@@ -843,6 +885,7 @@ def ler(temporada: str):
         if "|" in x.fase:
             x.fase, x.grupo = x.fase.split("|")
         x.grupo = _grupo_limpo(x.grupo)
+    _fases_em_ordem(temporada, jogos, tabelas)
     for j in jogos:
         j.mandante, j.visitante = j.mandante.lstrip("-– ").strip(), j.visitante.lstrip("-– ").strip()
     _somar_prorrogacao(jogos)

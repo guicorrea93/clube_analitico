@@ -119,7 +119,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2019 | RSSSF + ogol | 8 | 36 (36) | 99 | 89 | 5 / 0 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 8 | 34 (34) | 69 | 0 | 2 / 1 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 9 | 47 (46) | 104 | 0 | 0 / 2 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2022 | RSSSF + ogol | 8 | 39 (38) | 99 | 0 | 2 / 0 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol | 8 | 38 (38) | 93 | 0 | 2 / 0 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 8 | 36 (36) | 89 | 0 | 0 / 0 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2024 | RSSSF + ogol | 8 | 36 (36) | 74 | 69 | 2 / 0 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | RSSSF + ogol | 7 | 36 (36) | 62 | 0 | 0 / 1 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -925,10 +925,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase única / -: Igaci tabela [18, 5, 5, 8, 15, 22] jogos [18, 5, 5, 8, 21, 37] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase única / -: Coruripe tabela [18, 5, 5, 8, 33, 29] jogos [18, 5, 5, 8, 31, 28] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase única / -: Santa Rita tabela [16, 4, 3, 9, 29, 42] jogos [16, 4, 3, 9, 27, 41] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — 1º Turno / Grupo A: Corinthians-AL tabela [6, 3, 2, 1, 16, 8] jogos [8, 5, 2, 1, 17, 9] — a tabela conta 6 jogos e as fontes trazem 8
-- tabela publicada x jogos — 1º Turno / Grupo A: ASA tabela [6, 2, 2, 2, 10, 8] jogos [8, 2, 4, 2, 10, 8] — a tabela conta 6 jogos e as fontes trazem 8
-- tabela publicada x jogos — 1º Turno / Grupo A: Ipanema-AL tabela [6, 2, 2, 2, 10, 14] jogos [8, 2, 3, 3, 10, 14] — a tabela conta 6 jogos e as fontes trazem 8
-- tabela publicada x jogos — 1º Turno / Grupo A: CRB tabela [6, 0, 4, 2, 13, 15] jogos [8, 1, 5, 2, 13, 15] — a tabela conta 6 jogos e as fontes trazem 8
+- tabela publicada x jogos — 1º Turno / Grupo A: Corinthians-AL tabela [6, 3, 2, 1, 16, 8] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
+- tabela publicada x jogos — 1º Turno / Grupo A: ASA tabela [6, 2, 2, 2, 10, 8] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
+- tabela publicada x jogos — 1º Turno / Grupo A: Ipanema-AL tabela [6, 2, 2, 2, 10, 14] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
+- tabela publicada x jogos — 1º Turno / Grupo A: CRB tabela [6, 0, 4, 2, 13, 15] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — 2º Turno / -: Coruripe tabela [8, 3, 1, 4, 15, 15] jogos [8, 3, 1, 4, 13, 14] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / -: Santa Rita tabela [8, 1, 3, 4, 15, 20] jogos [16, 4, 3, 9, 27, 41] — a tabela conta 8 jogos e as fontes trazem 16
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 8 jogos (ex.: ASA x Corinthians-AL, ogol 2008-03-02); fica a do ogol
@@ -1077,6 +1077,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Semifinal: ASA 2-1 CRB (2015-04-30)
 - jogo só no ogol, incluído em Final: Coruripe 1-1 CRB (2015-05-03)
 - jogo só no ogol, incluído em Final: CRB 2-0 Coruripe (2015-05-07)
+- 8 datas corrigidas (datas_corrigidas.csv; ex.: ASA x CEO 2015-04-05 -> 2015-02-22, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 - vice pela Wikipédia: Coruripe (Futebol Nacional (Coruripe) e Wikipédia (Coruripe); o 2º da tabela é o ASA)
 
 ### 2016
@@ -1169,9 +1170,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - a página dá o mesmo nome aos dois clubes; vale o jogo do ogol: CRB 1-4 ASA (2022-03-08)
 - adversário diferente no ogol — RSSSF CSA 3-0 Murici, ogol CSA 3-0 Cruzeiro-AL (2022-05-02); fica a RSSSF
-- só na RSSSF (não achado no ogol): CSA 2-4 CRB (2022-04-06)
-- vencedor da final pelos jogos (CSA) diferente do campeão oficial (CRB); fica o oficial
-- vice pela Wikipédia: ASA (Futebol Nacional (ASA) e Wikipédia (ASA); o 2º da tabela é o CSA)
 
 ### 2023
 

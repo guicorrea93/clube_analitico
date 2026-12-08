@@ -1,6 +1,6 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
-1970-0210,Coritiba,Leocádio,11,,normal,RSSSF
-1970-0210,Coritiba,Verneck,37,,normal,RSSSF
+1970-0190,Coritiba,Leocádio,11,,normal,RSSSF
+1970-0190,Coritiba,Verneck,37,,normal,RSSSF
 1970-0211,União Bandeirante,Tião Abatiá,24,,normal,RSSSF
 1970-0211,União Bandeirante,Tião Abatiá,29,,normal,RSSSF
 1977-0118,Londrina,Toninho Galo Bravo,,,normal,RSSSF
@@ -28,22 +28,22 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1982-0204,Athletico-PR,Washington,,,normal,RSSSF
 1982-0204,Athletico-PR,Nivaldo,,,normal,RSSSF
 1982-0204,Colorado-PR,Castor,,,normal,RSSSF
-1992-0023,Operário-PR,Éder,,,normal,RSSSF
-1992-0023,Operário-PR,Serrano,,,normal,RSSSF
-1992-0023,Goioerê,Tiziu,,,normal,RSSSF
-1992-0130,Athletico-PR,Tico,,,normal,RSSSF
-1992-0130,Athletico-PR,Tostão,,,normal,RSSSF
-1992-0166,Coritiba,Jetson,,,normal,RSSSF
-1992-0166,Coritiba,Jetson,,,normal,RSSSF
-1992-0166,Coritiba,Fabiano,,,normal,RSSSF
-1992-0166,União Bandeirante,Niltinho,,,normal,RSSSF
-1992-0166,União Bandeirante,Alessandro,,,normal,RSSSF
-1992-0177,Cascavel,Fernando,,,normal,RSSSF
-1992-0177,Cascavel,Biro-Biro,,,normal,RSSSF
-1992-0177,Cascavel,Naldo,,,normal,RSSSF
-1992-0177,Goioerê,?,,,normal,RSSSF
-1992-0186,Cascavel,Lela,,,normal,RSSSF
-1992-0186,Batel,?,,,normal,RSSSF
+1992-0019,Operário-PR,Éder,,,normal,RSSSF
+1992-0019,Operário-PR,Serrano,,,normal,RSSSF
+1992-0019,Goioerê,Tiziu,,,normal,RSSSF
+1992-0159,Coritiba,Jetson,,,normal,RSSSF
+1992-0159,Coritiba,Jetson,,,normal,RSSSF
+1992-0159,Coritiba,Fabiano,,,normal,RSSSF
+1992-0159,União Bandeirante,Niltinho,,,normal,RSSSF
+1992-0159,União Bandeirante,Alessandro,,,normal,RSSSF
+1992-0169,Cascavel,Fernando,,,normal,RSSSF
+1992-0169,Cascavel,Biro-Biro,,,normal,RSSSF
+1992-0169,Cascavel,Naldo,,,normal,RSSSF
+1992-0169,Goioerê,?,,,normal,RSSSF
+1992-0193,Athletico-PR,Tico,,,normal,RSSSF
+1992-0193,Athletico-PR,Tostão,,,normal,RSSSF
+1992-0199,Cascavel,Lela,,,normal,RSSSF
+1992-0199,Batel,?,,,normal,RSSSF
 2005-0011,Coritiba,Marciano,,,normal,RSSSF
 2005-0024,Coritiba,Marquinhos,,,normal,RSSSF
 2010-0001,J.Malucelli,Oliveira,,,normal,RSSSF

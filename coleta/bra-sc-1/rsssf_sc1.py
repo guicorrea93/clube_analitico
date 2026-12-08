@@ -167,6 +167,69 @@ def _data_pontos(t: str) -> str:
                   r"[ \t]*(?=[A-ZÀ-Ýa-zà-ý])", r"\1 \2-\3 ", t)
 
 
+_SC1976_SEGUNDA = """
+[Jul 25, 1976]
+Marcílio Dias 0-0 Avaí
+Figueirense 0-0 Juventus (RSU)
+Joinville 1-0 Internacional
+Palmeiras 0-0 Carlos Renaux
+[Jul 28, 1976]
+Avaí 0-0 Joinville
+Carlos Renaux 0-0 Figueirense
+[Jul 29, 1976]
+Juventus (RSU) 0-0 Palmeiras
+[Aug 1, 1976]
+Internacional 0-1 Avaí
+Figueirense 0-0 Palmeiras
+Carlos Renaux 2-1 Juventus (RSU)
+Marcílio Dias 2-1 Joinville
+[Aug 4, 1976]
+Internacional 1-1 Marcílio Dias
+[Aug 8, 1976]
+Avaí 0-0 Marcílio Dias
+Juventus (RSU)  awd  Figueirense  [awarded 1-0; 1-1 em campo: o Juventus ganhou os pontos no recurso, por convenção 1-0]
+Internacional 1-2 Joinville
+Carlos Renaux 0-0 Palmeiras
+[Aug 11, 1976]
+Joinville 1-0 Avaí
+Figueirense 2-1 Carlos Renaux
+Palmeiras 0-1 Juventus (RSU)
+Marcílio Dias 0-0 Internacional
+[Aug 15, 1976]
+Avaí 2-2 Internacional
+Palmeiras 1-1 Figueirense
+Juventus (RSU) 2-2 Carlos Renaux
+Joinville 1-0 Marcílio Dias
+
+"""
+_SC1976_FINAL = """
+Final
+[Oct 3, 1976]
+Juventus (RSU) 0-1 Joinville
+[Oct 10, 1976]
+Joinville 1-0 Juventus (RSU)
+
+"""
+
+
+def _sc1976(t: str) -> str:
+    """1976 (BRASC1-004): a 2ª fase e a final em duas colunas, com as datas de ida e volta em cima e os nomes quebrados
+    ("Marcílio\nDias 0-0 Avaí"): os 24 jogos da 2ª fase numa coluna, cada um com a sua data, o jogo de 08/08 Juventus x
+    Figueirense (1-1) dado ao Juventus no recurso (1-0 por convenção, "Nova classificação" da página), e a final.
+    A 1ª final (Joinville x Figueirense, 19 e 22/08) foi cancelada pelo recurso: fica fora; a nova final (Juventus x
+    Joinville, 03 e 10/10) entra. Os jogos e as datas são os da página."""
+    a = re.search(r"Jogos\s+de\s+ida\s+Jogos\s+de\s+volta", t)
+    b = re.search(r"Classifica\S*\s+da\s+Segunda\s+Fase", t)
+    c = re.search(r"Obs:\s+Joinville\s+e\s+Figueirense\s+se\s+classificaram\s+para\s+a\s+Final\.", t)
+    d = re.search(r"Obs:\s+Joinville\s+campe\S+\s+catarinense\s+de\s+1976", t)
+    assert a and b and c and d and a.end() < b.start() < c.end() < d.start(), "sc1976: o texto da página mudou"
+    return t[:a.start()] + _SC1976_SEGUNDA + t[b.start():c.end()] + _SC1976_FINAL + t[d.start():]
+
+
+rsssf.CORRECOES.setdefault(pagina_rsssf("1976"), []).append(
+    (_sc1976, None, "2ª fase e final em duas colunas; a 1ª final cancelada e a nova final (BRASC1-004)"))
+
+
 for _t in TEMPORADAS:
     _arq = pagina_rsssf(_t)
     rsssf.CORRECOES.setdefault(_arq, []).append((_data_ano_na_frente, None, "data \"23/04/39\" na frente de cada jogo"))
@@ -293,6 +356,41 @@ for _t in TEMPORADAS:
         (_mes_pt_colchete, None, "data com o mês em português (\"[11 Fev 1945]\")"),
         (_duas_colunas, None, "dois jogos lado a lado, com as duas datas em cima"),
     ]
+_DATA_SO = re.compile(r"^\s*\[[A-Z][a-z]{2} \d{1,2}(?:, \d{4})?\]\s*$")
+_JOGO_SO = re.compile(r"\S.*?\s\d{1,2}-\d{1,2}\s+\S")
+
+
+def _ida_volta_lado_a_lado(t: str) -> str:
+    """Páginas em tabela (1948, 1949, 1957, 1958, 1966): a linha de cima traz a data da ida e a da volta ("[Jan 9, 1949]" e
+    "[Jan 30, 1949]", cada uma numa célula) e as linhas de baixo, o jogo de ida e o de volta lado a lado. O leitor dava a 2ª
+    data aos dois jogos (ida e volta no mesmo dia, BRASC1-006): os jogos se alternam entre as duas colunas, e cada coluna sai
+    com a sua data. Conferido com o Futebol Nacional (as datas novas de 1958 e 1966 são as dele)."""
+    linhas = t.split("\n")
+    saida, i = [], 0
+    while i < len(linhas):
+        l = linhas[i]
+        if _DATA_SO.match(l):
+            j = i + 1
+            while j < len(linhas) and not linhas[j].strip():
+                j += 1
+            if j < len(linhas) and _DATA_SO.match(linhas[j]):
+                k, c1, c2, n = j + 1, [], [], 0
+                while k < len(linhas) and not _DATA_SO.match(linhas[k]):
+                    if _JOGO_SO.match(linhas[k].strip()):
+                        (c1 if n % 2 == 0 else c2).append(linhas[k].strip())
+                        n += 1
+                    elif linhas[k].strip() and not re.match(r"^[\s(*)]*$", linhas[k]):
+                        break
+                    k += 1
+                if c1 and c2 and len(c1) == len(c2):
+                    saida += [l.strip(), *c1, linhas[j].strip(), *c2]
+                    i = k
+                    continue
+        saida.append(l)
+        i += 1
+    return "\n".join(saida)
+
+
 _MESES_PT = ("janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro",
              "dezembro")
 
@@ -324,6 +422,9 @@ rsssf.FASE = re.compile(rsssf.FASE.pattern[:-1] + r"|tournament|^league$|tie-?br
 # fim) -> fase. O importador usa o nome como está.
 # "fase|grupo": a fase e o grupo. Anos 1980: os turnos tinham nome de taça (Copa Governador do Estado, Taça J. A. Rebelo...)
 # e o título saía de um quadrangular ou hexagonal decisivo ("Fase final")
+# temporadas em que os grupos listados antes dos jogos ("CHAVE A: Joinville, Rio do Sul e Carlos Renaux") só dividem a
+# tabela: todos jogam contra todos, e os jogos ficam sem grupo (1982; BRASC1-007)
+GRUPOS_SO_DE_TABELA = {"1982"}
 FASE_ANO: dict[str, dict[str, str]] = {
     "1930": {"Fase": "Primeira fase"},
     "1935": {"Turno: Returno": "Primeira fase"},
@@ -337,12 +438,16 @@ FASE_ANO: dict[str, dict[str, str]] = {
     "1980": {"Stage": "Primeira fase"},   # a 1ª fase só com os jogos do Joinville (a página não traz os outros)
     "1981": {"PRIMEIRO TURNO": "1º Turno", "SEGUNDO TURNO": "2º Turno",
              "QUADRANGULAR FINAL DA COPA GOVERNADOR DO ESTADO": "1º Turno - Fase final", "Stage": "Segunda fase"},
-    "1982": {"PRIMEIRA FASE": "1º Turno", "RETURNO": "1º Turno", "OCTOGONAL SEMIFINAL": "1º Turno - Fase final",
-             "QUADRANGULAR DECISIVO": "1º Turno - Fase final", "Primeira Fase": "2º Turno", "SEMIFINAIS": "1º Turno - Semifinal",
-             "FINAL": "1º Turno - Final", "Joinville campeao do primeiro turno": "1º Turno - Final",
-             "REPESCAGEM - DEFINICAO DOS CABECAS DE CHAVE": "Repescagem", "SEGUNDO TURNO - PRIMEIRA FASE": "2º Turno",
+    # 1982 (BRASC1-007): a Copa Governador do Estado é o 1º turno, como em 1981 e 1983-1986; o "TURNO" da página (o
+    # "primeiro turno" do Joinville campeão) é o 2º, com as suas semifinais e final; o "SEGUNDO TURNO" é o 3º, com quartas,
+    # (o octogonal "semifinal" da Copa Governador vem antes do quadrangular decisivo)
+    # semifinal e finais ("Turnos - ..."). Antes o turno e o segundo turno saíam os dois "2º Turno" (4 jogos por par)
+    "1982": {"PRIMEIRA FASE": "1º Turno", "RETURNO": "1º Turno", "OCTOGONAL SEMIFINAL": "1º Turno - Semifinal",
+             "QUADRANGULAR DECISIVO": "1º Turno - Fase final", "Primeira Fase": "2º Turno", "SEMIFINAIS": "2º Turno - Semifinal",
+             "FINAL": "2º Turno - Final", "Joinville campeao do primeiro turno": "2º Turno - Final",
+             "REPESCAGEM - DEFINICAO DOS CABECAS DE CHAVE": "Repescagem", "SEGUNDO TURNO - PRIMEIRA FASE": "3º Turno",
              "QUARTAS DA SEGUNDA FASE": "Turnos - Segunda fase", "SEMIFINAL DA SEGUNDA FASE": "Turnos - Semifinal",
-             "FINAIS DA SEGUNDA FASE": "2º Turno - Final", "CHAMPIONSHIP FINALS": "Final"},
+             "FINAIS DA SEGUNDA FASE": "Turnos - Final", "CHAMPIONSHIP FINALS": "Final"},
     "1983": {"COPA GOVERNADOR DO ESTADO (Primeira Fase do Campeonato)": "1º Turno", "Segunda Fase": "1º Turno",
              "Returno": "1º Turno", "Semifinais": "1º Turno - Semifinal", "Finais": "1º Turno - Final", "1. TURNO": "2º Turno",
              "Final": "2º Turno - Final", "TAÇA JOSÉ ELIAS GIULIARI": "3º Turno", "Decisão da 4ª vaga": "Desempate da vaga",
@@ -364,9 +469,12 @@ FASE_ANO: dict[str, dict[str, str]] = {
              "QUADRANGULAR SELETIVO DE REPESCAGEM": "Repescagem", "QUADRANGULAR SELETIVO DE DESCENSO": "Torneio de rebaixamento",
              "QUADRANGULAR FINAL": "Fase final"},
     "1990": {"DECISÃO TAÇA GOVERNADOR": "1º Turno - Final", "Turno": "Fase final", "HEXAGONAL SECUNDÁRIO": "Torneio extra"},
-    "1991": {"First Phase - First Stage": "Primeira fase", "First Phase - Second Stage": "Primeira fase",
-             "First Phase Playoff": "Primeira fase - Desempate", "Second Phase - First Stage": "Segunda fase",
-             "Second Phase - Second Stage": "Segunda fase", "Second Phase - Final": "Primeira fase - Final",
+    # 1991 (BRASC1-007): as duas etapas da 1ª fase da página com nomes próprios (antes as duas eram "Primeira fase", e os
+    # jogos da 1ª etapa entre clubes do grupo 5 levavam o grupo da 2ª); a 2ª fase da página (turno e returno dos 14) é a
+    # terceira, e a final entre os vencedores das duas etapas dela, a "Terceira fase - Final"
+    "1991": {"First Phase - First Stage": "Primeira fase", "First Phase - Second Stage": "Segunda fase",
+             "First Phase Playoff": "Segunda fase - Desempate", "Second Phase - First Stage": "Terceira fase",
+             "Second Phase - Second Stage": "Terceira fase", "Second Phase - Final": "Terceira fase - Final",
              "Main Quadrangular": "Fase final", "Secondary Quadrangular": "Torneio extra",
              "Relegation Hexagonal": "Torneio de rebaixamento", "Championship Semifinals": "Semifinal",
              "Championship Final": "Final"},
@@ -584,6 +692,10 @@ def ler(temporada: str):
         if "|" in x.fase:
             x.fase, x.grupo = x.fase.split("|")
         x.grupo = _grupo_limpo(x.grupo)
+    if temporada in GRUPOS_SO_DE_TABELA:   # "GRUPO 8: Avaí, Chapecoense e Internacional": grupo de tabela, não de jogos
+        for j in jogos:
+            if ":" in j.grupo:
+                j.grupo = ""
     for j in jogos:
         j.mandante, j.visitante = j.mandante.lstrip("-– ").strip(), j.visitante.lstrip("-– ").strip()
     _somar_prorrogacao(jogos)
@@ -629,3 +741,8 @@ if __name__ == "__main__":
         if len(alvo) == 1:
             for e in erros[:60]:
                 print("   ", e)
+
+
+for _t in ("1948", "1949", "1957", "1958", "1966"):
+    rsssf.CORRECOES.setdefault(pagina_rsssf(_t), []).append(
+        (_ida_volta_lado_a_lado, None, "ida e volta lado a lado, com as duas datas em cima (BRASC1-006)"))

@@ -85,14 +85,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2001 | RSSSF | 10 | 83 (0) | 232 | 0 | 0 / 2 | Juventude-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 12 | 54 (8) | 161 | 0 | 0 / 2 | EC Operário-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 12 | 72 (72) | 229 | 0 | 2 / 1 | Cuiabá | RSSSF (classificação geral publicada) |
-| 2004 | RSSSF + ogol | 15 | 143 (140) | 433 | 385 | 0 / 7 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF + ogol | 15 | 142 (140) | 430 | 385 | 0 / 7 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 14 | 115 (115) | 377 | 238 | 2 / 4 | Vila Aurora | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2006 | RSSSF + ogol | 12 | 117 (115) | 325 | 0 | 1 / 5 | Operário-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF + ogol | 12 | 116 (115) | 323 | 0 | 3 / 3 | Operário-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 12 | 112 (112) | 321 | 0 | 8 / 7 | Cacerense | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 20 | 150 (150) | 467 | 0 | 18 / 1 | Mixto | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 16 | 135 (135) | 386 | 0 | 4 / 5 | Luverdense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF + ogol | 15 | 112 (112) | 364 | 0 | 5 / 0 | União-MT | RSSSF (classificação geral publicada) |
-| 2011 | RSSSF + ogol | 12 | 75 (74) | 209 | 0 | 2 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2011 | RSSSF + ogol | 12 | 74 (74) | 207 | 0 | 2 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 10 | 96 (96) | 236 | 0 | 2 / 1 | Luverdense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2013 | RSSSF + ogol | 9 | 78 (78) | 176 | 29 | 0 / 2 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 9 | 46 (46) | 89 | 89 | 8 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -865,10 +865,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Segunda fase / -: Vila Aurora tabela [7, 3, 3, 1, 16, 9] jogos [7, 4, 3, 0, 16, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Repescagem / Grupo D: Tangará tabela [2, 0, 1, 1, 2, 6] jogos [2, 0, 1, 1, 2, 5] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Repescagem / Grupo E: Dom Bosco-MT tabela [2, 0, 1, 1, 4, 4] jogos [2, 0, 1, 1, 4, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Semifinal / -: Cuiabá tabela [6, 2, 2, 2, 9, 7] jogos [6, 2, 2, 2, 10, 7] — há jogo do clube sem conferência no ogol
-- mando invertido no ogol — RSSSF Cuiabá 2-1 CEOV Operário, ogol CEOV Operário 1-2 Cuiabá (2004-06-01); fica a RSSSF
-- placar diferente no ogol — CEOV Operário x Cuiabá (2004-06-13): RSSSF 2-1, ogol 2-2; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: CEOV Operário x Cuiabá, ogol 2004-06-13); fica a do ogol
+- tabela publicada x jogos — Semifinal / -: Cuiabá tabela [6, 2, 2, 2, 9, 7] jogos [6, 2, 2, 2, 10, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - adversário diferente no ogol — RSSSF Sinop 1-1 Atlético Sorriso, ogol Sinop 1-1 Sorriso EC (2004-03-06); fica a RSSSF
 - adversário diferente no ogol — RSSSF Atlético Sorriso 1-1 Luverdense, ogol Sorriso EC 1-1 Luverdense (2004-03-13); fica a RSSSF
 - adversário diferente no ogol — RSSSF Atlético Sorriso 3-0 Parecis, ogol Sorriso EC 3-0 Parecis (2004-03-20); fica a RSSSF
@@ -885,10 +882,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - adversário diferente no ogol — RSSSF Parecis 0-1 Atlético Sorriso, ogol Parecis 0-1 Sorriso EC (2004-05-16); fica a RSSSF
 - jogo só no ogol, incluído em Final: Sorriso EC 0-1 Mixto (2004-05-20)
 - jogo só no ogol, incluído em Final: Mixto 3-1 Sorriso EC (2004-05-22)
-- jogo só no ogol, incluído em THIRD STAGE:: Cuiabá 1-2 CEOV Operário (2004-05-27)
 - só na RSSSF (não achado no ogol): Mixto 1-0 Atlético Sorriso (2004-05-20)
 - só na RSSSF (não achado no ogol): Atlético Sorriso 1-3 Mixto (2004-05-22)
-- só na RSSSF (não achado no ogol): CEOV Operário 2-2 Cuiabá (2004-06-13)
 - vencedor da final pelos jogos (Mixto) diferente do campeão oficial (Cuiabá); fica o oficial
 - vice pela Wikipédia: União-MT (Futebol Nacional (União) e Wikipédia (União Rondonópolis); o 2º da tabela é o Mixto)
 
@@ -904,17 +899,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 1º Turno / Grupo A: Cacerense tabela [10, 3, 5, 2, 11, 9] jogos [10, 3, 5, 2, 11, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 1º Turno / Grupo A: Mixto tabela [10, 4, 1, 5, 10, 15] jogos [10, 4, 1, 5, 11, 15] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 1º Turno / Grupo B: Cuiabá tabela [10, 3, 2, 5, 14, 19] jogos [10, 3, 2, 5, 14, 18] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — 2º Turno / -: Operário-MT tabela [10, 6, 2, 2, 18, 11] jogos [11, 7, 2, 2, 20, 11] — a tabela conta 10 jogos e as fontes trazem 11
-- tabela publicada x jogos — 2º Turno / -: Barra do Garças tabela [10, 3, 2, 5, 16, 13] jogos [11, 3, 2, 6, 16, 15] — a tabela conta 10 jogos e as fontes trazem 11
 - tabela publicada x jogos — Fase final / -: Mixto tabela [20, 8, 5, 7, 25, 26] jogos [20, 8, 5, 7, 26, 26] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Cacerense tabela [20, 6, 5, 9, 18, 28] jogos [20, 6, 5, 9, 18, 29] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Cuiabá tabela [19, 6, 2, 11, 27, 37] jogos [19, 6, 2, 11, 27, 36] — há jogo do clube sem conferência no ogol
-- placar diferente no ogol — Operário-MT x Barra do Garças (2006-04-13): RSSSF 2-0, ogol 3-1; fica o da RSSSF
-- placar diferente no ogol — Barra do Garças x Operário-MT (2006-05-03): RSSSF 1-2, ogol 0-0; fica o da RSSSF
-- placar diferente no ogol — Barra do Garças x Operário-MT (2006-05-28): RSSSF 0-0, ogol 1-2; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 3 jogos (ex.: Operário-MT x Barra do Garças, ogol 2006-04-13); fica a do ogol
-- jogo só no ogol, incluído em 2. Turno: Operário-MT 2-0 Barra do Garças (2006-05-24)
-- só na RSSSF (não achado no ogol): Operário-MT 3-1 Barra do Garças (2006-04-13)
 - só na RSSSF (não achado no ogol): Cuiabá None-None Santa Cruz-MT (2006-05-09)
 
 ### 2007
@@ -1003,11 +990,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - mando invertido no ogol — RSSSF Cuiabá 2-2 União-MT, ogol União-MT 2-2 Cuiabá (2011-04-14); fica a RSSSF
 - mando invertido no ogol — RSSSF Vila Aurora 1-2 Barra do Garças, ogol Barra do Garças 2-1 Vila Aurora (2011-04-10); fica a RSSSF
 - mando invertido no ogol — RSSSF Barra do Garças 1-1 Vila Aurora, ogol Vila Aurora 1-1 Barra do Garças (2011-04-15); fica a RSSSF
-- mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Cuiabá x Barra do Garças na FINALS: sempre na mesma ordem) — ogol Barra do Garças 1-3 Cuiabá (2011-04-17)
-- mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Barra do Garças x Cuiabá na FINALS: sempre na mesma ordem) — ogol Cuiabá 1-1 Barra do Garças (2011-04-24)
-- só na RSSSF (não achado no ogol): Barra do Garças 1-3 Cuiabá (2011-04-17)
-- só na RSSSF (não achado no ogol): Cuiabá 1-1 Barra do Garças (2011-04-17)
-- 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 
 ### 2012
 

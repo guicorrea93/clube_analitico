@@ -236,7 +236,15 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
         # a lista dá "Bife (Comercial-CPE)", mas o Comercial de Campo Grande já não jogava em Mato Grosso; as páginas de
         # 1979 e 1980 dão "Bife (Mixto)"
         ("1979", "Comercial-CPE"): "Mixto", ("1980", "Comercial-CPE"): "Mixto",
+        # "Tadeu Macrini (Operário-CPE)": CPE = Campo Grande (como no "Comercial-CPE"), o Operário-MS, não o CEOV de
+        # Várzea Grande (achado BRMT1-007 da revisão de 03/12; 1978 tem o mesmo texto)
+        ("1974", "CEOV Operário"): "Operário-MS", ("1978", "CEOV Operário"): "Operário-MS",
     }
+    # o Futebol Nacional dá outro número de gols (fica o da lista da RSSSF, com a nota)
+    NOTA_ARTILHEIRO = {"1974": "o Futebol Nacional dá Tadeu Macrini (Operário) com 14"}
+    for r in linhas_art:
+        if r[0] in NOTA_ARTILHEIRO and NOTA_ARTILHEIRO[r[0]] not in r[4]:
+            r[4] += "; " + NOTA_ARTILHEIRO[r[0]]
     # artilheiro de um clube que não está nos jogos do pacote (a edição só tem parte dos jogos): sai, com o motivo
     ARTILHEIRO_FORA: dict[tuple[str, str], str] = {}
     linhas_art[:] = [r for r in linhas_art if (r[0], r[2]) not in ARTILHEIRO_FORA]

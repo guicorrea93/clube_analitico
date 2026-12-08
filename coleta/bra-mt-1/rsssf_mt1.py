@@ -677,6 +677,38 @@ for _t in TEMPORADAS:
                                                    "o turno na frente das fases de dentro dele"))
 
 
+def _trocar_jogo(de: str, para: str):
+    """Troca um trecho exato da página (o trecho precisa aparecer uma vez só; se a página mudar, a leitura para)."""
+    def f(t: str) -> str:
+        assert len(re.findall(de, t)) == 1, de
+        return re.sub(de, para, t)
+    return f
+
+
+# jogos em dobro com o ogol (achado BRMT1-003 da revisão de 03/12; Futebol Nacional e Bola n@ Área)
+_EM_DOBRO = {
+    "2011": [(r"\[Apr 17 and 24\]\n[ \t]*Cuiabá[ \t]+3-1[ \t]+1-1[ \t]+Barra[ \t]*\n",
+              "[Apr 17]\nBarra         1-3   Cuiabá\n[Apr 24]\nCuiabá        1-1   Barra\n",
+              "a final vem duas vezes, no resumo \"Cuiabá 3-1 1-1 Barra\" e nas súmulas; fica o resumo, com o mandante das "
+              "súmulas (Futebol Nacional e ogol: 17/04 Barra 1x3 Cuiabá e 24/04 Cuiabá 1x1 Barra)"),
+             (r"(?s)\nBARRA 1-3 CUIABÁ\n.*?(?=\n\*\*\* CUIABÁ are)", "\n",
+              "súmulas das finais de 17/04 e 24/04 (os jogos já estão no resumo; escalações sem lugar no pacote)")],
+    "2006": [(r"\[Mar 25\](\s*\n[ \t]*Operário[ \t]+2-0[ \t]+Barra do Garças)", r"[May 24]\1",
+              "final de 24/05, não 25/03 (ogol e Bola n@ Área)"),
+             (r"\[Mar 28\](\s*\n[ \t]*Barra do Garças[ \t]+1-2[ \t]+Operário)", r"[May 28]\1",
+              "final de 28/05, não 28/03 (ogol e Bola n@ Área)")],
+    "2004": [(r"\[May 30\]\n[ \t]*Operário[ \t]+2-1[ \t]+Cuiabá\n[ \t]*\[Leonardo 13', Leonardo Goiano 48'; Ricardo Boiadeiro 8'\]",
+              "[May 30]\nCuiabá            1-2  Operário\n  [Ricardo Boiadeiro 8'; Leonardo 13', Leonardo Goiano 48']",
+              "terceira fase: Cuiabá 1x2 Operário em Cuiabá (ogol e Bola n@ Área; a página troca o mandante)"),
+             (r"\[Jun 1\]\n[ \t]*Cuiabá[ \t]+2-1[ \t]+Operário\n[ \t]*\[Ricardo Boiadeiro 10'p, Robinho 63'p; Sandro Goiano 69'\]",
+              "[Jun 1]\nOperário          1-2  Cuiabá\n  [Sandro Goiano 69'; Ricardo Boiadeiro 10'p, Robinho 63'p]",
+              "terceira fase: Operário 1x2 Cuiabá em Várzea Grande (ogol e Bola n@ Área; a página troca o mandante)")],
+}
+for _t, _lista in _EM_DOBRO.items():
+    for _de, _para, _motivo in _lista:
+        rsssf.CORRECOES[pagina_rsssf(_t)].append((_trocar_jogo(_de, _para), None, _motivo))
+
+
 def _grafia(n: str) -> str:
     n = NOTA_NO_NOME.sub("", n)
     n = GRAFIAS.get(n, n)

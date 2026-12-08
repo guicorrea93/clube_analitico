@@ -162,6 +162,16 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
                 for (jog, c), n in cont.items():
                     if n == topo:
                         linhas_art.append([str(ano), jog, nome(c), n, "contagem dos gols com autor"])
+        # artilheiro da RSSSF (prtops.htm) trocado quando duas outras fontes concordam (BRAPR1-010): 2015 pelos gols com autor
+        # do ogol (207 de 208) e pelo Futebol Nacional; 2021 e 2024 pela Wikipédia (infobox da edição) e pelo Futebol Nacional
+        ARTILHEIRO_CORRIGIDO = {
+            "2015": (("Raphael Lucas", "Coritiba", 12), "contagem dos gols com autor e Futebol Nacional (a RSSSF dá Douglas, 8)"),
+            "2021": (("Rodrigo Bassani", "Maringá", 7), "Wikipédia e Futebol Nacional (a RSSSF escreve \"Rodrigo\")"),
+            "2024": (("Robson", "Coritiba", 11), "Wikipédia e Futebol Nacional (a RSSSF dá Róbson, 9)"),
+        }
+        if str(ano) in ARTILHEIRO_CORRIGIDO:
+            (jog, clube, n), fonte = ARTILHEIRO_CORRIGIDO[str(ano)]
+            linhas_art[:] = [r for r in linhas_art if r[0] != str(ano)] + [[str(ano), jog, clube, n, fonte]]
         # edição
         num_clubes = len({x for p in ps for x in (p.mandante, p.visitante)})
         vice = next((nome(f["clube"]) for f in final if f["pos"] == 2), "") if campeao else ""

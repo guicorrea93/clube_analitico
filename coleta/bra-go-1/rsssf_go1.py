@@ -306,6 +306,11 @@ rsssf.FASE = re.compile(rsssf.FASE.pattern[:-1] + r"|tournament|^league$|tie-?br
 # fim) -> fase. O importador usa o nome como está.
 # "fase|grupo": a fase e o grupo
 FASE_ANO: dict[str, dict[str, str]] = {
+    # 1990 (BRAGO1-001): dois turnos ("stages"), cada um com semifinais e final; o grupo de rebaixamento à parte
+    "1990": {"FIRST STAGE": "1º Turno", "FIRST STAGE PLAYOFFS - SEMIFINALS": "1º Turno - Semifinal",
+             "FIRST STAGE PLAYOFFS - FINAL": "1º Turno - Final", "RELEGATION TOURNAMENT": "Torneio de rebaixamento",
+             "SECOND STAGE": "2º Turno", "SECOND STAGE PLAYOFFS - SEMIFINALS": "2º Turno - Semifinal",
+             "SECOND STAGE PLAYOFFS - FINALS": "2º Turno - Final"},
     "1997": {"Playoff": "Semifinal"},   # o jogo-desempate da semifinal CRAC x Jataiense fica na fase da série
     "2005": {"FINAL STAGE": "Final"},
 }
@@ -544,3 +549,48 @@ if __name__ == "__main__":
         if len(alvo) == 1:
             for e in erros[:60]:
                 print("   ", e)
+
+
+_GO1990_TURNO1 = """FIRST STAGE PLAYOFFS - SEMIFINALS
+[Mar 21]
+AMÉRICA 0-0 GOIÁS
+ANAPOLINA 0-0 GOIÂNIA
+[Mar 24]
+GOIÂNIA 1-1 ANAPOLINA  [pen 5-4]
+[Mar 25]
+GOIÁS 3-0 AMÉRICA
+FIRST STAGE PLAYOFFS - FINAL
+[Mar 28]
+GOIÂNIA 0-2 GOIÁS
+[Apr 1]
+GOIÁS 2-0 GOIÂNIA
+"""
+_GO1990_TURNO2 = """SECOND STAGE PLAYOFFS - SEMIFINALS
+[May 9]
+GOIÂNIA 0-2 GOIÁS
+MINEIROS 2-0 GOIATUBA
+[May 12]
+GOIÁS 5-0 GOIÂNIA
+GOIATUBA 2-0 MINEIROS  [pen 2-3]
+SECOND STAGE PLAYOFFS - FINALS
+[May 16]
+MINEIROS 1-1 GOIÁS
+[May 20]
+GOIÁS 3-2 MINEIROS
+"""
+
+
+def _go1990(t: str) -> str:
+    """1990 (BRAGO1-001): as séries de mata-mata vêm numa linha só, com o placar somado e os dois jogos entre parênteses
+    ("Mar 21/25 GOIÁS 3-0 AMÉRICA (0-0, 3-0)"), sem o mando: cada série vira dois jogos, com o mando e a data do Futebol
+    Nacional (o 1º jogo na casa do 2º clube da linha, como a página). O título "RELEGATION GROUP" não era lido como fase e
+    os jogos do grupo de rebaixamento caíam na "Final" do 1º turno."""
+    a = re.search(r"FIRST STAGE - PLAYOFFS:.*?(?=RELEGATION GROUP:)", t, re.S)
+    b = re.search(r"SECOND STAGE - PLAYOFFS:.*?(?=\*+ GOI\S+ also win Second Stage)", t, re.S)
+    assert a and b and a.end() < b.start(), "go1990: o texto da página mudou"
+    t = t[:a.start()] + _GO1990_TURNO1 + t[a.end():b.start()] + _GO1990_TURNO2 + t[b.end():]
+    return t.replace("RELEGATION GROUP:", "RELEGATION TOURNAMENT:", 1)
+
+
+rsssf.CORRECOES.setdefault(pagina_rsssf("1990"), []).append(
+    (_go1990, None, "séries de mata-mata numa linha só e o grupo de rebaixamento (BRAGO1-001)"))

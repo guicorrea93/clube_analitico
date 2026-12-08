@@ -23,7 +23,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1945 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1946 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1947 | RSSSF | 8 | 42 (0) | 168 | 0 | 0 / 2 | Atlético-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1948 | RSSSF | 8 | 40 (0) | 215 | 49 | 0 / 1 | Goiânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1948 | RSSSF | 7 | 40 (0) | 215 | 49 | 0 / 1 | Goiânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1949 | RSSSF | 6 | 30 (0) | 145 | 0 | 2 / 0 | Atlético-GO | RSSSF (classificação geral publicada) |
 | 1950 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1951 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -65,7 +65,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1987 | RSSSF | 12 | 132 (0) | 249 | 0 | 1 / 2 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF | 14 | 218 (0) | 403 | 0 | 3 / 8 | Atlético-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 | RSSSF | 14 | 215 (0) | 409 | 0 | 3 / 0 | Goiás | RSSSF (classificação geral publicada) |
-| 1990 | RSSSF | 14 | 146 (0) | 277 | 0 | 4 / 2 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1990 | RSSSF | 14 | 158 (0) | 304 | 0 | 4 / 2 | Goiás | RSSSF (classificação geral publicada) |
 | 1991 | RSSSF | 14 | 183 (0) | 379 | 0 | 2 / 0 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1992 | RSSSF | 16 | 276 (0) | 626 | 0 | 3 / 2 | Goiatuba EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1993 | RSSSF | 18 | 337 (0) | 771 | 0 | 1 / 3 | Vila Nova-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -82,7 +82,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2004 | RSSSF + ogol | 12 | 108 (107) | 344 | 335 | 2 / 2 | CRAC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 12 | 108 (108) | 315 | 0 | 2 / 1 | Vila Nova-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 12 | 108 (108) | 328 | 0 | 1 / 1 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 12 | 108 (108) | 339 | 0 | 8 / 0 | Atlético-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2007 | RSSSF + ogol | 12 | 108 (108) | 338 | 0 | 3 / 5 | Atlético-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2008 | RSSSF + ogol | 12 | 108 (108) | 357 | 0 | 5 / 0 | Itumbiara | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 12 | 108 (108) | 324 | 0 | 5 / 0 | Goiás | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 10 | 96 (96) | 316 | 0 | 3 / 0 | Atlético-GO | RSSSF (classificação geral publicada) |
@@ -155,18 +155,16 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Fase única / -: Atlético-GO tabela [12, 9, 1, 2, 56, 10] jogos [10, 8, 0, 2, 54, 8] — a tabela conta 12 jogos e as fontes trazem 10
 - tabela publicada x jogos — Fase única / -: Anapolina tabela [12, 5, 0, 7, 25, 24] jogos [11, 5, 0, 6, 25, 24] — a tabela conta 12 jogos e as fontes trazem 11
-- tabela publicada x jogos — Fase única / -: Independente-GO tabela [12, 4, 1, 7, 20, 47] jogos [3, 2, 0, 1, 10, 8] — a tabela conta 12 jogos e as fontes trazem 3
+- tabela publicada x jogos — Fase única / -: ABG tabela [12, 4, 1, 7, 20, 47] jogos [11, 4, 0, 7, 18, 45] — a tabela conta 12 jogos e as fontes trazem 11
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): ABG
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Anapolina
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Goiás
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Goiânia
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Independente
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vila Nova
 - ABG — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (ABG)
 - Anapolina — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Anapolina)
 - Goiás — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Goiás)
 - Goiânia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Goiânia)
-- Independente — clube que o ogol não tem; entra só pela RSSSF
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
 - vice pela Wikipédia: Atlético-GO (Futebol Nacional e Wikipédia (Atlético Goianiense); o 2º da tabela é o Goiás)
 
@@ -261,7 +259,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Goiás — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Goiás)
 - Goiânia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Goiânia)
 - Nova Vila — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Nova Vila)
-- São Luís/G — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Luís/G)
+- São Luís/G — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Luís de Goiânia)
 - São Paulo — clube que o ogol não tem; entra só pela RSSSF
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
 
@@ -276,7 +274,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Goianás — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Goianás)
 - Goiás — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Goiás)
 - Goiânia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Goiânia)
-- São Luís/G — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Luís/G)
+- São Luís/G — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Luís de Goiânia)
 - São Paulo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Paulo-GO)
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
 
@@ -385,7 +383,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1964
 
 - tabela publicada x jogos — Fase única / -: Ipiranga-GO tabela [22, 10, 2, 10, 48, 33] jogos [22, 10, 2, 10, 47, 34] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: São Luís/SLMB tabela [22, 4, 2, 16, 21, 55] jogos [22, 4, 2, 16, 25, 51] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: São Luís tabela [22, 4, 2, 16, 21, 55] jogos [22, 4, 2, 16, 25, 51] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Anapolina
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Anápolis
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Botafogo/BA
@@ -395,18 +393,16 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Goiânia
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Inhumas
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ipiranga
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): São Luís/SLMB
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vila Nova
 - Anapolina — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Anapolina)
 - Anápolis — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Anápolis)
-- Botafogo/BA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Botafogo/BA)
+- Botafogo/BA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Botafogo de Buriti Alegre)
 - Campinas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Campinas)
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-GO)
 - Goiás — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Goiás)
 - Goiânia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Goiânia)
 - Inhumas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Inhumas)
 - Ipiranga — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ipiranga-GO)
-- São Luís/SLMB — clube que o ogol não tem; entra só pela RSSSF
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
 
 ### 1965
@@ -504,7 +500,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Itumbiara
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Jataiense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santa Helena
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): São Luís
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vila Nova
 - América — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (América-GO)
 - CRAC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (CRAC)
@@ -516,7 +511,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Itumbiara — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Itumbiara)
 - Jataiense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Jataiense)
 - Santa Helena — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Helena)
-- São Luís — clube que o ogol não tem; entra só pela RSSSF
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
 - vice pela Wikipédia: Goiânia (Futebol Nacional (Goiânia) e Wikipédia (Goiânia); o 2º da tabela é o Vila Nova-GO)
 
@@ -608,7 +602,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Goiatuba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Goiatuba EC)
 - Goiás — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Goiás)
 - Goiânia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Goiânia)
-- Independente — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Independente-GO)
+- Independente — clube que o ogol não tem; entra só pela RSSSF
 - Itumbiara — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Itumbiara)
 - Santa Helena — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Helena)
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
@@ -1082,13 +1076,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1990
 
-- tabela publicada x jogos — Fase final / -: Itumbiara tabela [10, 2, 3, 5, 11, 8] jogos [10, 2, 5, 3, 11, 8] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Goiás tabela [28, 19, 5, 4, 61, 16] jogos [20, 13, 3, 4, 43, 13] — a tabela conta 28 jogos e as fontes trazem 20
-- tabela publicada x jogos — Fase final / -: Mineiros tabela [24, 8, 11, 5, 26, 22] jogos [20, 7, 10, 3, 21, 16] — a tabela conta 24 jogos e as fontes trazem 20
-- tabela publicada x jogos — Fase final / -: Goiânia tabela [26, 8, 10, 8, 19, 30] jogos [20, 8, 8, 4, 18, 18] — a tabela conta 26 jogos e as fontes trazem 20
-- tabela publicada x jogos — Fase final / -: Goiatuba EC tabela [22, 8, 8, 6, 20, 14] jogos [20, 7, 8, 5, 18, 12] — a tabela conta 22 jogos e as fontes trazem 20
-- tabela publicada x jogos — Fase final / -: Anapolina tabela [22, 6, 12, 4, 23, 18] jogos [20, 6, 10, 4, 22, 17] — a tabela conta 22 jogos e as fontes trazem 20
-- tabela publicada x jogos — Fase final / -: América-GO tabela [22, 7, 5, 10, 18, 30] jogos [20, 7, 4, 9, 18, 27] — a tabela conta 22 jogos e as fontes trazem 20
+- tabela publicada x jogos — Torneio de rebaixamento / -: Itumbiara tabela [10, 2, 3, 5, 11, 8] jogos [10, 2, 5, 3, 11, 8] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Itumbiara tabela [22, 5, 7, 10, 23, 20] jogos [22, 5, 9, 8, 23, 20] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): AMÉRICA
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): ANAPOLINA
@@ -1114,7 +1102,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Quirinópolis — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Quirinópolis)
 - SANTA HELENA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Helena)
 - VILA NOVA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
-- vencedor da final pelos jogos (Atlético-GO) diferente do campeão oficial (Goiás); fica o oficial
+- campeão pela lista oficial, Goiás; o 1º pela soma dos jogos da última fase é Atlético-GO (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1991
 
@@ -1468,6 +1456,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Rioverdense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rioverdense)
 - União Inhumas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (União Inhumas)
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
+- no fim da classificação: Vila Nova-GO (NO_FIM)
 
 ### 2001
 
@@ -1507,8 +1496,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2007
 
+- tabela publicada x jogos — Primeira fase / -: Rioverdense tabela [17, 4, 1, 12, 15, 37] jogos [17, 4, 1, 12, 15, 36] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / Grupo B: Goiânia tabela [17, 2, 7, 8, 19, 31] jogos [17, 2, 7, 8, 18, 31] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / -: Rioverdense tabela [17, 4, 1, 12, 15, 37] jogos [17, 4, 1, 12, 15, 36] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / Grupo B: Goiânia tabela [17, 2, 7, 8, 19, 31] jogos [17, 2, 7, 8, 18, 31] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase final / -: Rioverdense tabela [17, 4, 1, 12, 15, 37] jogos [17, 4, 1, 12, 15, 36] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase final / -: Goiânia tabela [17, 2, 7, 8, 19, 31] jogos [17, 2, 7, 8, 18, 31] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar diferente no ogol — Goiânia x Rioverdense (2007-02-24): RSSSF 1-2, ogol 0-2; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Goiás x Atlético-GO, ogol 2007-04-20); fica a do ogol
+- 1 placares corrigidos (placares_corrigidos.csv, Futebol Nacional e ogol (go1_2007.json) dão 0-2 (BRAGO1-008))
 
 ### 2008
 

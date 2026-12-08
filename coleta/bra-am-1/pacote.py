@@ -233,6 +233,12 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
     # artilheiro de um clube que não está nos jogos do pacote (a edição só tem parte dos jogos): sai, com o motivo
     ARTILHEIRO_FORA: dict[tuple[str, str], str] = {}
     linhas_art[:] = [r for r in linhas_art if (r[0], r[2]) not in ARTILHEIRO_FORA]
+    # o Futebol Nacional dá outro número de gols (fica o da lista da RSSSF, com a nota; achado BRAM1-004 da revisão de 03/12)
+    NOTA_ARTILHEIRO = {"1915": "o Futebol Nacional dá Craveiro com 15",
+                       "2013": "o Futebol Nacional dá Robemar com 12; os gols com autor da página (103 de 174) já dão 8 a ele"}
+    for r in linhas_art:
+        if r[0] in NOTA_ARTILHEIRO and NOTA_ARTILHEIRO[r[0]] not in r[4]:
+            r[4] += "; " + NOTA_ARTILHEIRO[r[0]]
     for r in linhas_art:
         r[2] = ARTILHEIRO_CLUBE.get((r[0], r[2]), r[2])
         if r[2] not in nomes_cl:

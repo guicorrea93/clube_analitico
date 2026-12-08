@@ -13,14 +13,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1928-0013,Gaúcho,Javel,,,normal,RSSSF
 1928-0013,Gaúcho,Javel,,,normal,RSSSF
 1928-0013,Nacional (São Leopoldo),?,,,normal,RSSSF
-1939-0006,FC Riograndense,Carruira,,,normal,RSSSF
-1939-0006,Pelotas,Pedro Arruda,,,normal,RSSSF
-1939-0008,FC Riograndense,?,,,normal,RSSSF
-1939-0008,Pelotas,Pardal,,,normal,RSSSF
-1939-0008,Pelotas,Arruda,,,normal,RSSSF
-1939-0009,Pelotas,?,,,normal,RSSSF
-1939-0009,FC Riograndense,?,,,normal,RSSSF
-1939-0009,FC Riograndense,Piá,,,normal,RSSSF
+1939-0006,FC Riograndense,?,,,normal,RSSSF
+1939-0006,Pelotas,Pardal,,,normal,RSSSF
+1939-0006,Pelotas,Arruda,,,normal,RSSSF
+1939-0007,Pelotas,?,,,normal,RSSSF
+1939-0007,FC Riograndense,?,,,normal,RSSSF
+1939-0007,FC Riograndense,Piá,,,normal,RSSSF
+1939-0008,FC Riograndense,Carruira,,,normal,RSSSF
+1939-0008,Pelotas,Pedro Arruda,,,normal,RSSSF
 1940-0010,Internacional,Motorzinho,,,normal,RSSSF
 1940-0010,Internacional,Russinho,,,normal,RSSSF
 1940-0010,Bagé,Tupã,,,normal,RSSSF
@@ -88,7 +88,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1975-0315,Bagé,Oly,86,,normal,RSSSF
 1975-0315,Alegrete,Ney,32,,normal,RSSSF
 1975-0315,Alegrete,Mariotti,55,,normal,RSSSF
-1977-0049,Internacional,Pedrinho,,,normal,RSSSF
+1977-0045,Internacional,Pedrinho,,,normal,RSSSF
 1977-0081,Internacional,Santos,,,normal,RSSSF
 1977-0122,Grêmio,Alcindo,,,normal,RSSSF
 1977-0122,Grêmio,Éder,,,normal,RSSSF
@@ -104,19 +104,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1977-0153,Grêmio,Eurico,,,normal,RSSSF
 1977-0153,Grêmio,Tarciso,,,normal,RSSSF
 1977-0164,Caxias,Cedenir,57,,normal,RSSSF
-1977-0243,Juventude,Tonho,,,normal,RSSSF
-1977-0246,Caxias,Delmar,,,normal,RSSSF
+1977-0243,Caxias,Delmar,,,normal,RSSSF
+1977-0246,Juventude,Tonho,,,normal,RSSSF
 1977-0294,Bagé,Negrinho,,,normal,RSSSF
 1977-0294,Bagé,Neco,,,normal,RSSSF
 1977-0294,Bagé,Djalma,,,normal,RSSSF
 1977-0294,Bagé,Galeno,,,normal,RSSSF
-1977-0305,Bagé,Galeno,,,normal,RSSSF
-1977-0305,Cruzeiro-RS,Guta,,,normal,RSSSF
+1977-0306,Bagé,Galeno,,,normal,RSSSF
+1977-0306,Cruzeiro-RS,Guta,,,normal,RSSSF
 1977-0311,Grêmio,André Catimba,,,normal,RSSSF
-1978-0113,Gaúcho,Luis Fernando Paim,,,normal,RSSSF
-1978-0113,Gaúcho,Bebeto,,,normal,RSSSF
-1978-0126,Guarany de Bagé,Badico,,,normal,RSSSF
-1978-0126,Guarany de Bagé,Totonho,,,normal,RSSSF
+1978-0111,Gaúcho,Luis Fernando Paim,,,normal,RSSSF
+1978-0111,Gaúcho,Bebeto,,,normal,RSSSF
+1978-0124,Guarany de Bagé,Badico,,,normal,RSSSF
+1978-0124,Guarany de Bagé,Totonho,,,normal,RSSSF
 1982-0159,Grêmio,Tonho,60,,normal,RSSSF
 1982-0161,Novo Hamburgo,Mano,55,,normal,RSSSF
 1982-0161,Novo Hamburgo,Zé Paulo,58,,normal,RSSSF
@@ -124,9 +124,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1982-0161,Novo Hamburgo,Romario,73,,normal,RSSSF
 1982-0162,Internacional,Geraldão,26,,normal,RSSSF
 1982-0162,Internacional,Geraldão,77,,normal,RSSSF
-1988-0037,Aimoré,Sílvio,7,,normal,RSSSF
-1988-0037,Aimoré,Daniel,37,,normal,RSSSF
-1988-0037,Brasil de Pelotas,Dias,80,,normal,RSSSF
+1988-0038,Aimoré,Sílvio,7,,normal,RSSSF
+1988-0038,Aimoré,Daniel,37,,normal,RSSSF
+1988-0038,Brasil de Pelotas,Dias,80,,normal,RSSSF
 1988-0117,Pelotas,Zé Melo,24,,normal,RSSSF
 1988-0117,Pelotas,Anchieta,85,,normal,RSSSF
 2004-0001,Grêmio,Christian,,,normal,RSSSF
@@ -2969,32 +2969,32 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0051,Novo Hamburgo,Roberto Dias,37,,normal,RSSSF
 2018-0051,Novo Hamburgo,Ricardo Lobo,68,,normal,RSSSF
 2018-0051,Brasil de Pelotas,Léo Bahia,54,,normal,RSSSF
-2018-0052,Grêmio,Jael,47,,normal,RSSSF
-2018-0052,Grêmio,Madson,70,,normal,RSSSF
-2018-0055,Caxias,Ramon,90,,normal,RSSSF
-2018-0055,São Luiz,Michel,28,,normal,RSSSF
-2018-0056,Brasil de Pelotas,Clayson,85,,normal,RSSSF
-2018-0056,Avenida,Hyantony,73,,normal,RSSSF
-2018-0057,Veranópolis,Matheus Bertotto,26,,normal,RSSSF
-2018-0057,Veranópolis,Juba,51,,normal,RSSSF
-2018-0057,Veranópolis,William Paulista,90,4,normal,RSSSF
-2018-0057,Novo Hamburgo,Juninho Silva,80,,normal,RSSSF
-2018-0058,Grêmio,Maicon,66,,penalti,RSSSF
-2018-0059,São José-RS,Fábio,35,,normal,RSSSF
-2018-0059,Juventude,Matheus Santana,47,,normal,RSSSF
-2018-0059,Juventude,Bruno Ribeiro,69,,normal,RSSSF
-2018-0060,São Luiz,Michel,8,,normal,RSSSF
-2018-0060,São José-RS,Everton Alemão,24,,normal,RSSSF
-2018-0060,São José-RS,Zequinha,90,1,normal,RSSSF
-2018-0061,Caxias,Cruz,75,,normal,RSSSF
-2018-0063,Avenida,Camargo,80,,normal,RSSSF
-2018-0063,Novo Hamburgo,Zotti,77,,normal,RSSSF
-2018-0064,São Paulo-RS,Rafael Paraíba,72,,normal,RSSSF
-2018-0064,Brasil de Pelotas,Leandro Leite,36,,normal,RSSSF
-2018-0064,Brasil de Pelotas,Alisson Farias,88,,normal,RSSSF
-2018-0065,Internacional,Rodrigo Dourado,48,,normal,RSSSF
-2018-0065,Grêmio,Luan,24,,normal,RSSSF
-2018-0065,Grêmio,Luan,28,,penalti,RSSSF
+2018-0053,Grêmio,Jael,47,,normal,RSSSF
+2018-0053,Grêmio,Madson,70,,normal,RSSSF
+2018-0056,Caxias,Ramon,90,,normal,RSSSF
+2018-0056,São Luiz,Michel,28,,normal,RSSSF
+2018-0057,Brasil de Pelotas,Clayson,85,,normal,RSSSF
+2018-0057,Avenida,Hyantony,73,,normal,RSSSF
+2018-0058,Veranópolis,Matheus Bertotto,26,,normal,RSSSF
+2018-0058,Veranópolis,Juba,51,,normal,RSSSF
+2018-0058,Veranópolis,William Paulista,90,4,normal,RSSSF
+2018-0058,Novo Hamburgo,Juninho Silva,80,,normal,RSSSF
+2018-0059,Grêmio,Maicon,66,,penalti,RSSSF
+2018-0060,São José-RS,Fábio,35,,normal,RSSSF
+2018-0060,Juventude,Matheus Santana,47,,normal,RSSSF
+2018-0060,Juventude,Bruno Ribeiro,69,,normal,RSSSF
+2018-0061,São Luiz,Michel,8,,normal,RSSSF
+2018-0061,São José-RS,Everton Alemão,24,,normal,RSSSF
+2018-0061,São José-RS,Zequinha,90,1,normal,RSSSF
+2018-0062,Caxias,Cruz,75,,normal,RSSSF
+2018-0064,Avenida,Camargo,80,,normal,RSSSF
+2018-0064,Novo Hamburgo,Zotti,77,,normal,RSSSF
+2018-0065,São Paulo-RS,Rafael Paraíba,72,,normal,RSSSF
+2018-0065,Brasil de Pelotas,Leandro Leite,36,,normal,RSSSF
+2018-0065,Brasil de Pelotas,Alisson Farias,88,,normal,RSSSF
+2018-0066,Internacional,Rodrigo Dourado,48,,normal,RSSSF
+2018-0066,Grêmio,Luan,24,,normal,RSSSF
+2018-0066,Grêmio,Luan,28,,penalti,RSSSF
 2018-0067,Avenida,Claudinho,39,,normal,RSSSF
 2018-0067,Caxias,Diego Miranda,22,,normal,RSSSF
 2018-0068,Grêmio,Everton,45,3,normal,RSSSF
@@ -3524,11 +3524,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0068,Grêmio,Diego Souza,83,,penalti,RSSSF
 2021-0070,Grêmio,Matheus Henrique,28,,normal,RSSSF
 2021-0070,Grêmio,Ferreira,81,,normal,RSSSF
-2021-0072,Internacional,Thiago Galhardo,26,,normal,RSSSF
-2021-0072,Grêmio,Diego Souza,58,,normal,RSSSF
-2021-0072,Grêmio,Ricardinho,88,,normal,RSSSF
-2021-0073,Grêmio,Ferreira,45,6,normal,RSSSF
-2021-0073,Internacional,Rodrigo Dourado,66,,normal,RSSSF
+2021-0071,Internacional,Thiago Galhardo,26,,normal,RSSSF
+2021-0071,Grêmio,Diego Souza,58,,normal,RSSSF
+2021-0071,Grêmio,Ricardinho,88,,normal,RSSSF
+2021-0072,Grêmio,Ferreira,45,6,normal,RSSSF
+2021-0072,Internacional,Rodrigo Dourado,66,,normal,RSSSF
 2023-0001,Caxias,David Peninha,8,,normal,RSSSF
 2023-0001,Grêmio,Bitello,26,,normal,RSSSF
 2023-0001,Grêmio,Luis Suárez,75,,normal,RSSSF

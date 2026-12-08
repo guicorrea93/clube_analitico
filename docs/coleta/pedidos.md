@@ -1748,3 +1748,102 @@ Paulista, a A2, as Séries C e D e a Copa do Brasil: as 18 coletas foram reimpor
    Pedrito" (antes "Osório(???) - D. Pedrito").
 5. **Próximo:** o resto do plano, de cima para baixo (Carioca, Gaúcho, Paranaense...); as decisões D-60 e D-63 no fim. O
    Potiguar (`bra-rn-1`) depois.
+
+## Correções da revisão de 03/12 — coleta Brasil, estaduais (Carioca ao Mineiro) — 04 a 08/12/2026
+
+Para o agente 1 e o agente de revisão. Plano: `docs/revisao/plano-coleta-brasil.md`, de cima para baixo, do Carioca ao
+Mineiro. Decisões de 04/12 aplicadas: D-27 (Gaúcho 1918), D-56 (vices com nota) e D-58/D-59 (já no bloco anterior);
+e as respostas do Guilherme de 04/12: Goiano 2000 com vice Anapolina e o Vila Nova no fim, rebaixado; nomes de exibição
+com a cidade por extenso.
+
+1. **Código comum novo ou mudado** (`coleta/comum`):
+   - `placares_corrigidos.py` + `data/coleta/<slug>/placares_corrigidos.csv` (placar por jogo, com a fonte; para a
+     importação se a linha não acha o jogo): PR 1966, GO 2007, PE 1976 e 2024, CE 2011 e 2022 (gols com
+     autor só ficam se já batem com o placar certo; coluna opcional `gols_trocam_de_lado`, ver o Cearense);
+   - `fases_corrigidas.py` + `data/coleta/bra-rj-1/fases_corrigidas.csv` (Carioca 2017-2020 pelo FN);
+   - `datas_corrigidas.py`: jogo sem data casa pelo placar; linha repetida para a importação; o mesmo confronto
+     duas vezes no mesmo dia casa pelo placar; a linha com placar só vale para o jogo de mesmo placar. Arquivos novos ou maiores:
+     RJ (42 linhas), RS (2.306), PR (2.146), MG (211, novo), CE, BA, AL;
+   - `registro.py`: `FICHA_COMUM` com a cidade dos clubes só da RSSSF que a revisão pediu (RS, PR, GO, PA), e a cidade do
+     cadastro comum vale já na 1ª rodada em todas as coletas (`clubes_*.py`).
+2. **Corrigidos, por competição:**
+   - **Carioca:** BRARJ1-003, 004, 005, 006, 007, 008, 010, 011, 013, 014, 015, 016, 017, 019; CL4-010, CL4-011, CL4-027,
+     PN4-012; a cidade do Carioca FC.
+   - **Gaúcho:** BRARS1-012 (D-27: 1918 edição não oficial, coluna `oficial` = "não", sem título), BRARS1-005 e 007
+     (datas pelo FN; jogos sem data de 2.773 para 614), BRARS1-008, BRARS1-010 ("BRASfL/FAR" = Brasil de Farroupilha;
+     "14 de Julho/L" = 14 de Julho; "Rio-Grandense" de 1975 = FC Riograndense; Lajeado, Gen. Osório e General Osório
+     ficam separados, com cidade), CL4-018 (o Botafogo-RS é só o de São Gabriel, 1936), BRARS1-004 (1984: a "Copa ACEG"
+     dos 12 do interior é fase própria e conta para o campeonato: deu ao Novo Hamburgo ponto de bônus no hexagonal; os
+     turnos dos 14 e a fase final como o FN), BRARS1-013 (Ghizzoni 1948, Jefferson 2010; Balalo fica, RSSSF e Wikipédia).
+   - **Paranaense:** BRAPR1-004 e 005 (datas pelo FN: 249 com ano a mais ou dia e mês trocados, 1.895 sem data),
+     BRAPR1-007 (1966: os placares da página não fecham a tabela da própria página; os 32 do FN fecham), BRAPR1-009
+     (CAMA = Monte Alegre, de Telêmaco Borba; América-Paraná e Água Verde FBC ficam separados: fusões de 1917 e 1920,
+     como a coleta já documentava), CL4-013 (um Campo Mourão), CL4-019 (Bela Vista de 1964 = "Bela Vista (Bela Vista do
+     Paraíso)", clube novo; o de 1916 é o de Curitiba), BRAPR1-002 (nota do vice de 1924 e 1926), BRAPR1-010 (2015
+     Raphael Lucas 12, 2021 Rodrigo Bassani 7, 2024 Robson 11).
+   - **Catarinense:** BRASC1-004 (1976: 2ª fase com os 24 jogos, o 1-1 de 08/08 dado ao Juventus, a final cancelada fora e
+     a nova final Juventus x Joinville), BRASC1-006 (ida e volta lado a lado em 1948, 1949, 1957, 1958 e 1966; datas do
+     FN conferidas), BRASC1-007 (1982: Copa Governador = 1º turno, turno = 2º, segundo turno = 3º, como 1981 e 1983-1986;
+     1991: as etapas com nome próprio), BRASC1-009 (nota: 1973 a Wikipédia confirma a RSSSF; 2001 sem 3ª fonte).
+   - **Goiano:** BRAGO1-001 (1990: as séries de mata-mata e o grupo de rebaixamento; 158 jogos, como o FN), BRAGO1-002
+     (Aparecida rebaixada em 2000), BRAGO1-003 e 004 (D-56 b e c: notas de 1958 e 1985), BRAGO1-005 (um São Luís, de São
+     Luís de Montes Belos), BRAGO1-008 (2007 Goiânia 0-2 Rioverdense), BRAGO1-009 (notas: a Wikipédia confirma a RSSSF),
+     CL4-021 (o Independente de 1948 é a ABG; o de 1974, da cidade de Goiás), cidades de Botafogo/BA (Buriti Alegre) e
+     Botafogo de Goiânia; 2000: vice Anapolina (resposta do Guilherme) e o Vila Nova no fim da classificação, rebaixado,
+     com nota da anulação (`NO_FIM`, novo nos 13 estaduais).
+   - **Paraense:** BRPA1-005 (fases de 2004 a 2015: fase preliminar, dois turnos com semifinal e final, e a final),
+     BRPA1-007 (D-56 d: vice de 1988 Paysandu), CL4-020 (o Internacional de 1977 é o de Alenquer, clube novo
+     "Internacional (Alenquer)"; o de 1913, de Belém).
+   - **Pernambucano:** BRAPE1-002 = CL4-007 (o 18915 usa o nome do banco, "Ferroviário do Recife"), BRAPE1-005 (2007: a
+     rodada 6 repetida na página sai), BRAPE1-006 (1976 Central 0-1 Náutico; 2024 Sport 0-0 Santa Cruz).
+   - **Cearense:** BRACE1-001 (D-56 a: vice Ceará em 1979, com a nota da pt; o W.O. de 19/09 entra como jogo "awd"),
+     BRACE1-005 (2 placares: 2011 Guarany 3-1 Crato; 2022 Pacajus 0-5 Fortaleza, e os cinco autores da página, todos
+     do Fortaleza, passam para o Fortaleza; o de 2021 fica, ver item 3), BRACE1-006 (3 datas pelo FN), BRACE1-009 (1982 "Grupo A"/"Grupo B").
+   - **Baiano:** BRABA1-002 (1976: 66 datas pelo FN e 33 com o ano trocado para 1976), BRABA1-003 (6 datas pelo FN),
+     BRABA1-005 (notas: a Wikipédia confirma a RSSSF).
+   - **Alagoano:** BRAL1-004 (2022: pênaltis da semifinal, disputa do 3º lugar e a seletiva da Copa do Brasil como
+     "Torneio extra"), BRAL1-005 (8 datas de 2015 pelo FN), BRAL1-007 (D-56 e: "vice em dúvida" em 1957 e 1944),
+     BRAL1-008 (notas do FN em 6 artilheiros). BRAL1-009 não é erro: a página diz que o 3-1 de 28/03/1948 foi anulado.
+   - **Mato-Grossense:** BRMT1-003 (jogos em dobro: 2011, a final do resumo com o mando das súmulas e as súmulas fora;
+     2006, final em 24/05 e 28/05, não em março; 2004, o mando dos dois jogos da terceira fase como o ogol e o Bola n@
+     Área; um jogo a menos em cada ano), BRMT1-007 (Tadeu Macrini 1974 e 1978 = Operário-MS, "CPE" = Campo Grande; nota
+     do FN, 14), BRMT1-009 (o jogo anulado de 1976 já estava fora; agora com a observação da edição).
+   - **Amazonense:** BRAM1-002 (2001: o jogo abandonado de 03/05 sai, fica o refeito de 09/05, com observação),
+     BRAM1-003 (D-56: "vice em dúvida" em 1919 e 1960), BRAM1-004 (notas do FN em 1915 e 2013). BRAM1-005: a página de
+     1979 confirma os seus três placares; o FN diverge; espera a 3ª fonte (D-13).
+   - **Mineiro:** BRAMG1-001 (os 25 jogos repetidos no mesmo dia: 28 datas do FN e 11 da própria página, onde o ogol dava
+     outra), BRAMG1-002 (169 datas de 1973-1985: em 168 a página da RSSSF e o FN concordam e só o ogol diverge; o
+     importador ficava com a do ogol quando a diferença passava de 3 dias; 39 casos com três datas diferentes ficam),
+     BRAMG1-005 (1942, 1956 e 1974 pela página do ano, que bate com o FN; 1922, 1926 e 1993 com a nota do FN),
+     BRAMG1-006 (1931: os dois "n/p" de 11/10 de América e Sete de Setembro saem), BRAMG1-008 (desempate de 1958 em
+     abril de 1959).
+3. **Não feitos (esperam o Guilherme ou outra fonte):** BRARJ1-009 (3ª fonte, D-13); BRARJ1-012, BRARS1-009, BRAPR1-006,
+   BRPA1-008, BRABA1-004, BRASC1-010, BRAGO1-010, BRACE1-008, BRAPE1-007 (jogos do FN, D-60); BRASC1-005 (D-BRB-05);
+   BRABA1-007 (D-BRB-04); BRACE1-005 2021 (Icasa 2-3 Caucaia: os 5 autores da página fecham o 2-3; FN e ogol dão 3-2;
+   3ª fonte, D-13); BRAM1-005 (D-13); BRAMG1-003 (D-13) e BRAMG1-007 (D-07); BRMT1-006 e 008 (D-BRC-02 e 03).
+   Nos casos de D-13 o pacote fica como está, como a decisão de 22/11 manda (C, o jornal da época; até lá, A).
+   Feitas com a resposta do Guilherme: trocas de nome de exibição (BRARJ1-018, BRARS1-011, BRAGO1-006, BRAPE1-008,
+   CL4-038), ver item 5.
+4. **Números e conferência (08/12):** as 18 coletas reimportadas e com o teste de carga OK. Carioca 129 edições e
+   14.054 jogos; Gaúcho 107 e 12.626; Paranaense 113 e 14.228; Catarinense 102 e 8.728; Goiano 83 e 8.690; Paraense
+   114 e 4.664; Pernambucano 112 e 8.726; Cearense 112 e 8.500; Baiano 122 e 7.354; Alagoano 105 e 3.929;
+   Mato-Grossense 88 e 4.019 (3 jogos em dobro a menos); Amazonense 110 e 3.755 (o jogo abandonado de 2001 a menos);
+   Mineiro 113 e 11.516; Série C 39 e 8.705; Série D 18 e 6.032; Copa do Brasil 37 e 4.010; Paulista 135 e 21.849; A2
+   80 e 9.214. Varreduras: `revisao/tela/varredura.py` e `datas_repetidas.py` rodadas sobre o banco (ainda sem esta
+   rodada); a mesma conta de datas repetidas sobre os pacotes: Mineiro de 323 jogos no mesmo dia para 84 (sobram
+   1974-1981, os 39 jogos com três datas diferentes, e casos isolados), Mato-Grossense 2006 e 2011 zerados e 2004 de 6
+   para 4.
+5. **Pedidos ao agente 1:** recarregar as 18 coletas. Clubes novos: "Bela Vista (Bela Vista do Paraíso)" e
+   "Internacional (Alenquer)". Somem (juntados a outro): "BRASfL/FAR", "14 de Julho/L", "Rio-Grandense", "CAMA",
+   "SPORT CAMPO MOURÃO", "São Luís/SLMB" e "Ferroviário Recife" (vai para o "Ferroviário do Recife" do banco).
+   Nomes de exibição trocados (mesmo código, só o nome): "15 de Novembro (Dom Pedrito)", "Armour", "Brasil (Júlio de
+   Castilhos)", "Cruzeiro do Sul (Jaguarão)", "General Osório (Rio Grande)", "General Osório (Jaguarão)", "Grêmio 7º RI
+   (Santa Maria)", "Juventude (Guaporé)", "Rio Branco (Santa Vitória do Palmar)", "Tabajara (Erechim)", "Italo-Brasileiro"
+   (RS); "Botafogo de Buriti Alegre", "São Luís de Goiânia" (GO); "1º de Maio de Petrolina" (PE, código 3412);
+   "Petropolitano" (RJ). A recarga precisa trocar o nome no banco (o código não muda). O cadastro comum
+   (`clubes_ogol.json`) já tem os 15 nomes novos e o 18915 como "Ferroviário do Recife"; saíram dele as 7 entradas
+   juntadas a outro clube e o "Barra-RJ" (o de 1995 é o Barra FC de Teresópolis, código 68504, CL4-011). Goiano 2000:
+   a linha do Vila Nova mostra a campanha em campo (69 pontos), e a nota explica que a FGF a zerou. O
+   edicoes.csv do Gaúcho ganhou a coluna `oficial` (1918 = "não"), como o do Paranaense.
+6. **Próximo:** CL4-022 (cidade dos clubes sem cidade, pelo cabeçalho das páginas), Paulista, A2 e Série C; D-60 e
+   D-63 no fim; depois o Potiguar.

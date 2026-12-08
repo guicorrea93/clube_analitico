@@ -331,6 +331,28 @@ def conferir(temporada: str):
     return jogos, tabelas, rsssf.conferir(jogos, tabelas)
 
 
+def _wo_1906(t: str) -> str:
+    """1906: "17/Jun - Rio Cricket 0-WO Paysandu (Rua ...). " = o visitante não compareceu ("O Bangu não compareceu"): W.O.
+    a favor do mandante, sem gols (D-15; o ogol grava 1-0; BRARJ1-010)."""
+    def troca(m):
+        return f"[{m[2]} {int(m[1])}]\n{m[3]}  awd  {m[4]}  [W.O.: victory awarded to {m[3]}]"
+    return re.sub(r"(?m)^[ \t]*(\d{1,2})/([A-Z][a-z]{2})[ \t]*-[ \t]*(.+?)[ \t]+0-WO[ \t]+(.+?)[ \t]*\(.*$", troca, t)
+
+
+rsssf.CORRECOES.setdefault("rj1906.htm", []).insert(0, (_wo_1906, None, "W.O. \"0-WO\": o visitante não compareceu"))
+
+
+def _sem_cidade_maravilhosa(t: str) -> str:
+    """1996: a página abre com a Taça Cidade Maravilhosa (o campeonato municipal, outro torneio): sai até o 1º turno
+    (28 jogos que o Futebol Nacional não tem; BRARJ1-008)."""
+    i = t.find("Taça Cidade Maravilhosa 1996")
+    j = t.find("Carioca League 1996", i)
+    return t[:i] + t[j:] if 0 <= i < j else t
+
+
+rsssf.CORRECOES.setdefault("rj1996.htm", []).insert(0, (_sem_cidade_maravilhosa, None, "a Taça Cidade Maravilhosa sai"))
+
+
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     alvo = sys.argv[1:] or [t for t in TEMPORADAS if tem_pagina(t)]

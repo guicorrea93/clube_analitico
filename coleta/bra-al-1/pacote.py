@@ -164,6 +164,13 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
                 for (jog, c), n in cont.items():
                     if n == topo:
                         linhas_art.append([str(ano), jog, nome(c), n, "contagem dos gols com autor"])
+        # artilheiro diferente no Futebol Nacional, sem 3ª fonte: fica a RSSSF, com a divergência na fonte (BRAL1-008)
+        NOTA_ARTILHEIRO = {"1954": "o Futebol Nacional dá Aldo (Ferroviário), 3", "1960": "o Futebol Nacional dá Edinho (CRB), 7",
+                           "1973": "o Futebol Nacional dá 14", "1975": "o Futebol Nacional dá 15",
+                           "2012": "o Futebol Nacional dá 21", "2016": "o Futebol Nacional dá Katê, 9"}
+        for r in linhas_art:
+            if r[0] == str(ano) and str(ano) in NOTA_ARTILHEIRO and NOTA_ARTILHEIRO[str(ano)] not in r[4]:
+                r[4] += "; " + NOTA_ARTILHEIRO[str(ano)]
         # edição
         num_clubes = len({x for p in ps for x in (p.mandante, p.visitante)})
         vice = next((nome(f["clube"]) for f in final if f["pos"] == 2), "") if campeao else ""

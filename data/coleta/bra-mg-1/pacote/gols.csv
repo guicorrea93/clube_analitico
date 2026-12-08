@@ -1555,23 +1555,23 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1931-0015,Atlético-MG,Orlando Vaz,,,normal,RSSSF
 1931-0015,Atlético-MG,Said,,,normal,RSSSF
 1931-0015,Fluminense-BH,Armando,,,normal,RSSSF
-1931-0020,Guarany B. Horizonte,Marinho,,,normal,RSSSF
-1931-0020,Guarany B. Horizonte,Sá Veia,,,normal,RSSSF
-1931-0020,Guarany B. Horizonte,Pianetti,,,normal,RSSSF
-1931-0020,Calafate,Fite,,,normal,RSSSF
-1931-0020,Calafate,Jesus,,,normal,RSSSF
-1931-0021,Fluminense-BH,Brandão,,,normal,RSSSF
-1931-0021,Fluminense-BH,Zezé,,,normal,RSSSF
-1931-0021,Fluminense-BH,Paulista,,,normal,RSSSF
-1931-0021,Guarany B. Horizonte,Marinheiro,,,normal,RSSSF
-1931-0022,Atlético-MG,Said,,,normal,RSSSF
-1931-0022,Atlético-MG,Mário de Castro,,,normal,RSSSF
-1931-0022,Cruzeiro,Niginho,,,normal,RSSSF
-1931-0022,Cruzeiro,Piorra,,,normal,RSSSF
-1931-0022,Cruzeiro,Bengala,,,normal,RSSSF
-1931-0023,Cruzeiro,Carazzo,57,,normal,RSSSF
-1931-0023,Atlético-MG,Geraldino,20,,normal,RSSSF
-1931-0023,Atlético-MG,Chaffir,72,,normal,RSSSF
+1931-0018,Guarany B. Horizonte,Marinho,,,normal,RSSSF
+1931-0018,Guarany B. Horizonte,Sá Veia,,,normal,RSSSF
+1931-0018,Guarany B. Horizonte,Pianetti,,,normal,RSSSF
+1931-0018,Calafate,Fite,,,normal,RSSSF
+1931-0018,Calafate,Jesus,,,normal,RSSSF
+1931-0019,Fluminense-BH,Brandão,,,normal,RSSSF
+1931-0019,Fluminense-BH,Zezé,,,normal,RSSSF
+1931-0019,Fluminense-BH,Paulista,,,normal,RSSSF
+1931-0019,Guarany B. Horizonte,Marinheiro,,,normal,RSSSF
+1931-0020,Atlético-MG,Said,,,normal,RSSSF
+1931-0020,Atlético-MG,Mário de Castro,,,normal,RSSSF
+1931-0020,Cruzeiro,Niginho,,,normal,RSSSF
+1931-0020,Cruzeiro,Piorra,,,normal,RSSSF
+1931-0020,Cruzeiro,Bengala,,,normal,RSSSF
+1931-0021,Cruzeiro,Carazzo,57,,normal,RSSSF
+1931-0021,Atlético-MG,Geraldino,20,,normal,RSSSF
+1931-0021,Atlético-MG,Chaffir,72,,normal,RSSSF
 1932 LMDT-0001,Guarany B. Horizonte,Tula,,,normal,RSSSF
 1932 LMDT-0001,Guarany B. Horizonte,Souza,,,normal,RSSSF
 1932 LMDT-0001,Guarany B. Horizonte,Neném,,,normal,RSSSF
@@ -2410,21 +2410,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1937-0012,Atlético-MG,Guará,,,normal,RSSSF
 1937-0012,Atlético-MG,Paulista,,,normal,RSSSF
 1937-0012,Atlético-MG,Paulista,,,normal,RSSSF
-1937-0014,Cruzeiro,Calixto,,,normal,RSSSF
-1937-0014,Cruzeiro,Orlando,,,normal,RSSSF
-1937-0016,Siderúrgica,Arlindo,,,normal,RSSSF
-1937-0016,Siderúrgica,Arlindo,,,normal,RSSSF
-1937-0016,Siderúrgica,Rômulo,,,normal,RSSSF
-1937-0016,Siderúrgica,Rômulo,,,normal,RSSSF
-1937-0016,Siderúrgica,Tonho,,,normal,RSSSF
-1937-0016,Retiro,Canhoto,,,normal,RSSSF
-1937-0017,Villa Nova-MG,Abras,,,normal,RSSSF
-1937-0017,Villa Nova-MG,Geraldino,,,normal,RSSSF
-1937-0017,Villa Nova-MG,Remo,,,normal,RSSSF
+1937-0014,Atlético-MG,Guará,,,normal,RSSSF
+1937-0014,Retiro,Canhoto,,,normal,RSSSF
+1937-0015,Cruzeiro,Calixto,,,normal,RSSSF
+1937-0015,Cruzeiro,Orlando,,,normal,RSSSF
+1937-0017,Siderúrgica,Arlindo,,,normal,RSSSF
+1937-0017,Siderúrgica,Arlindo,,,normal,RSSSF
+1937-0017,Siderúrgica,Rômulo,,,normal,RSSSF
 1937-0017,Siderúrgica,Rômulo,,,normal,RSSSF
 1937-0017,Siderúrgica,Tonho,,,normal,RSSSF
-1937-0018,Atlético-MG,Guará,,,normal,RSSSF
-1937-0018,Retiro,Canhoto,,,normal,RSSSF
+1937-0017,Retiro,Canhoto,,,normal,RSSSF
+1937-0018,Villa Nova-MG,Abras,,,normal,RSSSF
+1937-0018,Villa Nova-MG,Geraldino,,,normal,RSSSF
+1937-0018,Villa Nova-MG,Remo,,,normal,RSSSF
+1937-0018,Siderúrgica,Rômulo,,,normal,RSSSF
+1937-0018,Siderúrgica,Tonho,,,normal,RSSSF
 1937-0019,Atlético-MG,Bazzoni,,,normal,RSSSF
 1937-0019,Atlético-MG,Guará,,,normal,RSSSF
 1937-0019,Atlético-MG,Nicola,,,normal,RSSSF
@@ -7085,83 +7085,83 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1959-0003,Curvelo,Baiano,,,normal,RSSSF
 1959-0003,Curvelo,Joãosinho,,,normal,RSSSF
 1959-0003,Guarani-MG,Edinho,,,normal,RSSSF
-1959-0004,Bela Vista-MG,Hélcio,,,normal,RSSSF
-1959-0004,Bela Vista-MG,Hélcio,,,normal,RSSSF
-1959-0004,Bela Vista-MG,Zico,,,normal,RSSSF
-1959-0004,Curvelo,Colega,,,normal,RSSSF
-1959-0004,Curvelo,Dirceu,,,normal,RSSSF
-1959-0005,Pedro Leopoldo FC,Gilberto,,,normal,RSSSF
-1959-0005,Pedro Leopoldo FC,Gilberto,,,normal,RSSSF
-1959-0005,Pedro Leopoldo FC,Pelau,,,normal,RSSSF
-1959-0005,Asas,Jesus,,,normal,RSSSF
-1959-0005,Asas,Tarcísio,,,normal,RSSSF
+1959-0004,Pedro Leopoldo FC,Gilberto,,,normal,RSSSF
+1959-0004,Pedro Leopoldo FC,Gilberto,,,normal,RSSSF
+1959-0004,Pedro Leopoldo FC,Pelau,,,normal,RSSSF
+1959-0004,Asas,Jesus,,,normal,RSSSF
+1959-0004,Asas,Tarcísio,,,normal,RSSSF
+1959-0005,Democrata-SL,Silvinho,,,normal,RSSSF
+1959-0005,Democrata-SL,Silvinho,,,normal,RSSSF
+1959-0005,Democrata-SL,Silvinho,,,normal,RSSSF
 1959-0006,Guarani-MG,China,,,normal,RSSSF
-1959-0006,Guarani-MG,China,,,normal,RSSSF
-1959-0006,Democrata-SL,Zé Roberto,,,normal,RSSSF
-1959-0006,Democrata-SL,Silvinho,,,normal,RSSSF
-1959-0007,Asas,Tarcísio,,,normal,RSSSF
-1959-0007,Democrata-SL,Silvinho,,,normal,RSSSF
-1959-0007,Democrata-SL,Bertôlo,,,normal,RSSSF
-1959-0007,Democrata-SL,Barrica,,,normal,RSSSF
-1959-0008,Curvelo,Joãosinho,,,normal,RSSSF
-1959-0008,Curvelo,Joãosinho,,,normal,RSSSF
-1959-0008,Curvelo,Baianinho,,,normal,RSSSF
-1959-0008,Pedro Leopoldo FC,Fabio,,,normal,RSSSF
-1959-0008,Pedro Leopoldo FC,Zé Leite,,,normal,RSSSF
+1959-0006,Guarani-MG,Leston,,,normal,RSSSF
+1959-0006,Pedro Leopoldo FC,Gilberto,,,normal,RSSSF
+1959-0007,Curvelo,Joãosinho,,,normal,RSSSF
+1959-0007,Guarani-MG,Leston,,,normal,RSSSF
+1959-0008,Guarani-MG,Grilo,,,normal,RSSSF
+1959-0008,Guarani-MG,Edinho,,,normal,RSSSF
+1959-0008,Asas,Fabio,,,normal,RSSSF
 1959-0009,Bela Vista-MG,Hélcio,,,normal,RSSSF
-1959-0010,Pedro Leopoldo FC,Gilberto,,,normal,RSSSF
-1959-0010,Pedro Leopoldo FC,Gilberto,,,normal,RSSSF
-1959-0010,Bela Vista-MG,Tobias,,,normal,RSSSF
+1959-0009,Bela Vista-MG,Hélcio,,,normal,RSSSF
+1959-0009,Bela Vista-MG,Zico,,,normal,RSSSF
+1959-0009,Curvelo,Colega,,,normal,RSSSF
+1959-0009,Curvelo,Dirceu,,,normal,RSSSF
+1959-0010,Guarani-MG,China,,,normal,RSSSF
+1959-0010,Guarani-MG,China,,,normal,RSSSF
+1959-0010,Democrata-SL,Zé Roberto,,,normal,RSSSF
+1959-0010,Democrata-SL,Silvinho,,,normal,RSSSF
+1959-0011,Asas,Tarcísio,,,normal,RSSSF
 1959-0011,Democrata-SL,Silvinho,,,normal,RSSSF
-1959-0011,Democrata-SL,Silvinho,,,normal,RSSSF
-1959-0011,Democrata-SL,Silvinho,,,normal,RSSSF
-1959-0012,Asas,Waldir,,,normal,RSSSF
-1959-0012,Asas,Tarcísio,,,normal,RSSSF
-1959-0012,Asas,Tarcísio,,,normal,RSSSF
-1959-0012,Guarani-MG,Waldir,,,normal,RSSSF
-1959-0012,Guarani-MG,China,,,normal,RSSSF
-1959-0013,Democrata-SL,Barrica,,,normal,RSSSF
-1959-0013,Democrata-SL,Silvinho,,,normal,RSSSF
-1959-0013,Democrata-SL,Bertôlo,,,normal,RSSSF
-1959-0014,Guarani-MG,China,,,normal,RSSSF
-1959-0014,Guarani-MG,Leston,,,normal,RSSSF
+1959-0011,Democrata-SL,Bertôlo,,,normal,RSSSF
+1959-0011,Democrata-SL,Barrica,,,normal,RSSSF
+1959-0012,Curvelo,Joãosinho,,,normal,RSSSF
+1959-0012,Curvelo,Joãosinho,,,normal,RSSSF
+1959-0012,Curvelo,Baianinho,,,normal,RSSSF
+1959-0012,Pedro Leopoldo FC,Fabio,,,normal,RSSSF
+1959-0012,Pedro Leopoldo FC,Zé Leite,,,normal,RSSSF
+1959-0013,Bela Vista-MG,Hélcio,,,normal,RSSSF
 1959-0014,Pedro Leopoldo FC,Gilberto,,,normal,RSSSF
-1959-0015,Curvelo,Baiano,,,normal,RSSSF
-1959-0015,Curvelo,Dirceu,,,normal,RSSSF
-1959-0015,Asas,Jair,,,normal,RSSSF
-1959-0015,Asas,Jesus,,,normal,RSSSF
-1959-0017,Curvelo,Joãosinho,,,normal,RSSSF
-1959-0017,Guarani-MG,Leston,,,normal,RSSSF
-1959-0018,Pedro Leopoldo FC,Joca,,,normal,RSSSF
-1959-0018,Democrata-SL,Barrica,,,normal,RSSSF
-1959-0019,Curvelo,Tobias,,,normal,RSSSF
-1959-0019,Bela Vista-MG,Hamilton,,,normal,RSSSF
-1959-0019,Bela Vista-MG,Dirceu,,,normal,RSSSF
-1959-0019,Bela Vista-MG,Nenenzão,,,normal,RSSSF
-1959-0020,Democrata-SL,Silvinho,,,normal,RSSSF
-1959-0020,Guarani-MG,Wander,,,normal,RSSSF
-1959-0021,Asas,Gilberto,,,normal,RSSSF
-1959-0021,Asas,Gilberto,,,normal,RSSSF
-1959-0021,Asas,Gilberto,,,normal,RSSSF
-1959-0021,Pedro Leopoldo FC,Nozinho,,,normal,RSSSF
-1959-0021,Pedro Leopoldo FC,Ceci,,,normal,RSSSF
-1959-0021,Pedro Leopoldo FC,Baiano,,,normal,RSSSF
-1959-0022,Pedro Leopoldo FC,Caé,,,normal,RSSSF
-1959-0022,Pedro Leopoldo FC,Pelau,,,normal,RSSSF
-1959-0022,Pedro Leopoldo FC,Leite,,,normal,RSSSF
-1959-0022,Curvelo,Alípio,,,normal,RSSSF
-1959-0023,Democrata-SL,Braúna,,,normal,RSSSF
-1959-0023,Democrata-SL,Zé Roberto,,,normal,RSSSF
-1959-0024,Guarani-MG,China,,,normal,RSSSF
-1959-0024,Guarani-MG,China,,,normal,RSSSF
-1959-0024,Guarani-MG,Grilo,,,normal,RSSSF
-1959-0025,Bela Vista-MG,Nenenzão,,,normal,RSSSF
-1959-0025,Bela Vista-MG,Nenenzão,,,normal,RSSSF
-1959-0025,Bela Vista-MG,Hamilton,,,normal,RSSSF
-1959-0025,Pedro Leopoldo FC,Antenor,,,normal,RSSSF
-1959-0026,Guarani-MG,Grilo,,,normal,RSSSF
-1959-0026,Guarani-MG,Edinho,,,normal,RSSSF
-1959-0026,Asas,Fabio,,,normal,RSSSF
+1959-0014,Pedro Leopoldo FC,Gilberto,,,normal,RSSSF
+1959-0014,Bela Vista-MG,Tobias,,,normal,RSSSF
+1959-0015,Asas,Waldir,,,normal,RSSSF
+1959-0015,Asas,Tarcísio,,,normal,RSSSF
+1959-0015,Asas,Tarcísio,,,normal,RSSSF
+1959-0015,Guarani-MG,Waldir,,,normal,RSSSF
+1959-0015,Guarani-MG,China,,,normal,RSSSF
+1959-0016,Democrata-SL,Barrica,,,normal,RSSSF
+1959-0016,Democrata-SL,Silvinho,,,normal,RSSSF
+1959-0016,Democrata-SL,Bertôlo,,,normal,RSSSF
+1959-0017,Curvelo,Baiano,,,normal,RSSSF
+1959-0017,Curvelo,Dirceu,,,normal,RSSSF
+1959-0017,Asas,Jair,,,normal,RSSSF
+1959-0017,Asas,Jesus,,,normal,RSSSF
+1959-0019,Pedro Leopoldo FC,Joca,,,normal,RSSSF
+1959-0019,Democrata-SL,Barrica,,,normal,RSSSF
+1959-0020,Curvelo,Tobias,,,normal,RSSSF
+1959-0020,Bela Vista-MG,Hamilton,,,normal,RSSSF
+1959-0020,Bela Vista-MG,Dirceu,,,normal,RSSSF
+1959-0020,Bela Vista-MG,Nenenzão,,,normal,RSSSF
+1959-0021,Democrata-SL,Silvinho,,,normal,RSSSF
+1959-0021,Guarani-MG,Wander,,,normal,RSSSF
+1959-0022,Asas,Gilberto,,,normal,RSSSF
+1959-0022,Asas,Gilberto,,,normal,RSSSF
+1959-0022,Asas,Gilberto,,,normal,RSSSF
+1959-0022,Pedro Leopoldo FC,Nozinho,,,normal,RSSSF
+1959-0022,Pedro Leopoldo FC,Ceci,,,normal,RSSSF
+1959-0022,Pedro Leopoldo FC,Baiano,,,normal,RSSSF
+1959-0023,Pedro Leopoldo FC,Caé,,,normal,RSSSF
+1959-0023,Pedro Leopoldo FC,Pelau,,,normal,RSSSF
+1959-0023,Pedro Leopoldo FC,Leite,,,normal,RSSSF
+1959-0023,Curvelo,Alípio,,,normal,RSSSF
+1959-0024,Democrata-SL,Braúna,,,normal,RSSSF
+1959-0024,Democrata-SL,Zé Roberto,,,normal,RSSSF
+1959-0025,Guarani-MG,China,,,normal,RSSSF
+1959-0025,Guarani-MG,China,,,normal,RSSSF
+1959-0025,Guarani-MG,Grilo,,,normal,RSSSF
+1959-0026,Bela Vista-MG,Nenenzão,,,normal,RSSSF
+1959-0026,Bela Vista-MG,Nenenzão,,,normal,RSSSF
+1959-0026,Bela Vista-MG,Hamilton,,,normal,RSSSF
+1959-0026,Pedro Leopoldo FC,Antenor,,,normal,RSSSF
 1959-0027,Curvelo,Ladinho,,,normal,RSSSF
 1959-0027,Curvelo,Colega,,,normal,RSSSF
 1959-0027,Democrata-SL,Silvinho,,,normal,RSSSF
@@ -13491,19 +13491,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1973-0024,Cruzeiro,Dirceu Alves,,,normal,RSSSF
 1973-0024,Cruzeiro,Roberto Batata,,,normal,RSSSF
 1973-0024,Cruzeiro,Leonardo,,,normal,RSSSF
-1973-0025,América-MG,Câmdido,,,normal,RSSSF
-1973-0025,América-MG,Câmdido,,,normal,RSSSF
-1973-0025,América-MG,Dirceu,,,normal,RSSSF
-1973-0025,América-MG,Tião,,,normal,RSSSF
-1973-0025,Villa Nova-MG,Gil,,,normal,RSSSF
-1973-0026,Cruzeiro,Baiano,,,normal,RSSSF
-1973-0026,Cruzeiro,Baiano,,,normal,RSSSF
-1973-0027,Nacional Uberaba,Edson,,,normal,RSSSF
-1973-0028,Villa Nova-MG,Dario Alegria,,,normal,RSSSF
-1973-0028,Nacional Uberaba,Tinoco,,,normal,RSSSF
-1973-0029,Atl. Três Corações,Jeremias,,,normal,RSSSF
-1973-0029,Atl. Três Corações,Mauro,,,normal,RSSSF
-1973-0029,Cruzeiro,Toninho,,,normal,RSSSF
+1973-0025,Nacional Uberaba,Edson,,,normal,RSSSF
+1973-0026,Atl. Três Corações,Jeremias,,,normal,RSSSF
+1973-0026,Atl. Três Corações,Mauro,,,normal,RSSSF
+1973-0026,Cruzeiro,Toninho,,,normal,RSSSF
+1973-0027,América-MG,Câmdido,,,normal,RSSSF
+1973-0027,América-MG,Câmdido,,,normal,RSSSF
+1973-0027,América-MG,Dirceu,,,normal,RSSSF
+1973-0027,América-MG,Tião,,,normal,RSSSF
+1973-0027,Villa Nova-MG,Gil,,,normal,RSSSF
+1973-0028,Cruzeiro,Baiano,,,normal,RSSSF
+1973-0028,Cruzeiro,Baiano,,,normal,RSSSF
+1973-0029,Villa Nova-MG,Dario Alegria,,,normal,RSSSF
+1973-0029,Nacional Uberaba,Tinoco,,,normal,RSSSF
 1973-0030,América-MG,Pedro Omar,,,normal,RSSSF
 1973-0030,América-MG,Rangel,,,normal,RSSSF
 1973-0030,Uberlândia,Valfrido,,,normal,RSSSF
@@ -13517,16 +13517,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1973-0034,Uberlândia,Banga,,,normal,RSSSF
 1973-0034,Uberlândia,Cacá,,,normal,RSSSF
 1973-0036,Uberlândia,Neriberto,,,normal,RSSSF
-1973-0037,Villa Nova-MG,Gil,,,normal,RSSSF
-1973-0037,Villa Nova-MG,Piorra,,,normal,RSSSF
-1973-0037,América-MG,Eli,,,normal,RSSSF
-1973-0038,Cruzeiro,Dirceu Lopes,,,normal,RSSSF
-1973-0038,Cruzeiro,Evaldo,,,normal,RSSSF
-1973-0039,Atl. Três Corações,Calu,,,normal,RSSSF
-1973-0039,Atl. Três Corações,Divino,,,normal,RSSSF
-1973-0039,Atl. Três Corações,Jeremias,,,normal,RSSSF
-1973-0039,Uberlândia,Mauro,,,normal,RSSSF
-1973-0040,América-MG,Cândido,,,normal,RSSSF
+1973-0037,América-MG,Cândido,,,normal,RSSSF
+1973-0038,Villa Nova-MG,Gil,,,normal,RSSSF
+1973-0038,Villa Nova-MG,Piorra,,,normal,RSSSF
+1973-0038,América-MG,Eli,,,normal,RSSSF
+1973-0039,Cruzeiro,Dirceu Lopes,,,normal,RSSSF
+1973-0039,Cruzeiro,Evaldo,,,normal,RSSSF
+1973-0040,Atl. Três Corações,Calu,,,normal,RSSSF
+1973-0040,Atl. Três Corações,Divino,,,normal,RSSSF
+1973-0040,Atl. Três Corações,Jeremias,,,normal,RSSSF
+1973-0040,Uberlândia,Mauro,,,normal,RSSSF
 1973-0041,Cruzeiro,Baiano,,,normal,RSSSF
 1973-0041,Cruzeiro,Evaldo,,,normal,RSSSF
 1973-0041,Cruzeiro,Lima,,,normal,RSSSF
@@ -13544,12 +13544,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1973-0046,Atl. Três Corações,Jeremias,,,normal,RSSSF
 1973-0046,Atl. Três Corações,Petronilho,,,normal,RSSSF
 1973-0047,Villa Nova-MG,Jurandí,,,normal,RSSSF
-1973-0049,Cruzeiro,Palhinha,,,normal,RSSSF
-1973-0049,América-MG,Pedro Omar,,,normal,RSSSF
-1973-0050,Uberlândia,Cacá,,,normal,RSSSF
-1973-0050,Uberlândia,Neriberto,,,normal,RSSSF
-1973-0050,Uberlândia,Toninho,,,normal,RSSSF
-1973-0051,Villa Nova-MG,Gil,,,normal,RSSSF
+1973-0049,Villa Nova-MG,Gil,,,normal,RSSSF
+1973-0050,Cruzeiro,Palhinha,,,normal,RSSSF
+1973-0050,América-MG,Pedro Omar,,,normal,RSSSF
+1973-0051,Uberlândia,Cacá,,,normal,RSSSF
+1973-0051,Uberlândia,Neriberto,,,normal,RSSSF
+1973-0051,Uberlândia,Toninho,,,normal,RSSSF
 1973-0053,Caldense,Ganzepe,,,normal,RSSSF
 1973-0053,Uberaba,Dilson,,,normal,RSSSF
 1973-0054,Uberaba,Paulo Espanha,,,normal,RSSSF
@@ -13558,52 +13558,52 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1973-0055,Atlético-MG,Lôla,,,normal,RSSSF
 1973-0055,Atlético-MG,Romeu,,,normal,RSSSF
 1973-0055,Atlético-MG,Vanderlei Paiva,,,normal,RSSSF
-1973-0057,Nacional Atl. Muriaé,Mazinho,,,normal,RSSSF
-1973-0057,Uberaba,Dilson,,,normal,RSSSF
-1973-0057,Uberaba,Toinzinho,,,normal,RSSSF
-1973-0058,União Tijucana,Marcos,,,normal,RSSSF
-1973-0058,Caldense,Marquinhos,,,normal,RSSSF
-1973-0058,Caldense,Carlos Martins,,,normal,RSSSF
-1973-0059,União Tijucana,Geada,,,normal,RSSSF
-1973-0059,União Tijucana,Lincoln,,,normal,RSSSF
-1973-0059,União Tijucana,Robertinho,,,normal,RSSSF
-1973-0059,Nacional Atl. Muriaé,Luiz Carlos,,,normal,RSSSF
-1973-0061,Valeriodoce,Lacy,,,normal,RSSSF
-1973-0061,Valeriodoce,Maneca,,,normal,RSSSF
-1973-0062,Uberaba,Silva,,,normal,RSSSF
-1973-0062,Uberaba,Silva,,,normal,RSSSF
+1973-0057,Valeriodoce,Lacy,,,normal,RSSSF
+1973-0057,Valeriodoce,Maneca,,,normal,RSSSF
+1973-0058,Atlético-MG,Campos,,,normal,RSSSF
+1973-0058,Atlético-MG,Lôla,,,normal,RSSSF
+1973-0058,Atlético-MG,Paulinho,,,normal,RSSSF
+1973-0058,Atlético-MG,Rodrigues,,,normal,RSSSF
+1973-0059,Nacional Atl. Muriaé,Mazinho,,,normal,RSSSF
+1973-0059,Uberaba,Dilson,,,normal,RSSSF
+1973-0059,Uberaba,Toinzinho,,,normal,RSSSF
+1973-0061,União Tijucana,Marcos,,,normal,RSSSF
+1973-0061,Caldense,Marquinhos,,,normal,RSSSF
+1973-0061,Caldense,Carlos Martins,,,normal,RSSSF
+1973-0062,Atlético-MG,Campos,,,normal,RSSSF
+1973-0062,Atlético-MG,Campos,,,normal,RSSSF
+1973-0062,Atlético-MG,Cláudio Mineiro,,,normal,RSSSF
+1973-0062,Atlético-MG,Lôla,,,normal,RSSSF
+1973-0062,Uberaba,Zé Francisco,,,normal,RSSSF
 1973-0062,Uberaba,Toinzinho,,,normal,RSSSF
-1973-0063,Caldense,Airton,,,normal,RSSSF
-1973-0064,Valeriodoce,Lucindo,,,normal,RSSSF
-1973-0064,Uberaba,Marinho,,,normal,RSSSF
-1973-0064,Uberaba,Zé Francisco,,,normal,RSSSF
-1973-0065,Uberaba,Edinho,,,normal,RSSSF
-1973-0065,Uberaba,Naim,,,normal,RSSSF
-1973-0065,Uberaba,Veran,,,normal,RSSSF
-1973-0065,Nacional Atl. Muriaé,Zezé,,,normal,RSSSF
-1973-0066,Valeriodoce,Fausto,,,normal,RSSSF
-1973-0066,Valeriodoce,Lucinda,,,normal,RSSSF
-1973-0067,Caldense,Vandu,,,normal,RSSSF
-1973-0068,Atlético-MG,Campos,,,normal,RSSSF
-1973-0068,Atlético-MG,Lôla,,,normal,RSSSF
-1973-0068,Atlético-MG,Paulinho,,,normal,RSSSF
-1973-0068,Atlético-MG,Rodrigues,,,normal,RSSSF
+1973-0063,União Tijucana,Geada,,,normal,RSSSF
+1973-0063,União Tijucana,Lincoln,,,normal,RSSSF
+1973-0063,União Tijucana,Robertinho,,,normal,RSSSF
+1973-0063,Nacional Atl. Muriaé,Luiz Carlos,,,normal,RSSSF
+1973-0066,Uberaba,Silva,,,normal,RSSSF
+1973-0066,Uberaba,Silva,,,normal,RSSSF
+1973-0066,Uberaba,Toinzinho,,,normal,RSSSF
+1973-0067,Nacional Atl. Muriaé,Luizinho,,,normal,RSSSF
+1973-0067,Atlético-MG,Campos,,,normal,RSSSF
+1973-0067,Atlético-MG,Campos,,,normal,RSSSF
+1973-0067,Atlético-MG,Campos,,,normal,RSSSF
+1973-0067,Atlético-MG,Oldair,,,normal,RSSSF
+1973-0068,Caldense,Airton,,,normal,RSSSF
+1973-0069,Valeriodoce,Lucindo,,,normal,RSSSF
+1973-0069,Uberaba,Marinho,,,normal,RSSSF
+1973-0069,Uberaba,Zé Francisco,,,normal,RSSSF
 1973-0070,Atlético-MG,Campos,,,normal,RSSSF
 1973-0070,Atlético-MG,Campos,,,normal,RSSSF
-1973-0070,Atlético-MG,Cláudio Mineiro,,,normal,RSSSF
-1973-0070,Atlético-MG,Lôla,,,normal,RSSSF
-1973-0070,Uberaba,Zé Francisco,,,normal,RSSSF
-1973-0070,Uberaba,Toinzinho,,,normal,RSSSF
-1973-0072,Nacional Atl. Muriaé,Luizinho,,,normal,RSSSF
-1973-0072,Atlético-MG,Campos,,,normal,RSSSF
-1973-0072,Atlético-MG,Campos,,,normal,RSSSF
-1973-0072,Atlético-MG,Campos,,,normal,RSSSF
-1973-0072,Atlético-MG,Oldair,,,normal,RSSSF
+1973-0071,Uberaba,Edinho,,,normal,RSSSF
+1973-0071,Uberaba,Naim,,,normal,RSSSF
+1973-0071,Uberaba,Veran,,,normal,RSSSF
+1973-0071,Nacional Atl. Muriaé,Zezé,,,normal,RSSSF
+1973-0072,Valeriodoce,Fausto,,,normal,RSSSF
+1973-0072,Valeriodoce,Lucinda,,,normal,RSSSF
 1973-0073,Atlético-MG,Campos,,,normal,RSSSF
 1973-0073,Atlético-MG,Campos,,,normal,RSSSF
-1973-0074,Atlético-MG,Campos,,,normal,RSSSF
-1973-0074,Atlético-MG,Campos,,,normal,RSSSF
-1973-0074,Atlético-MG,Reinaldo,,,normal,RSSSF
+1973-0073,Atlético-MG,Reinaldo,,,normal,RSSSF
+1973-0074,Caldense,Vandu,,,normal,RSSSF
 1973-0075,Caldense,Vandu,,,normal,RSSSF
 1973-0075,Caldense,Vandu,,,normal,RSSSF
 1973-0075,Caldense,Carlos Roberto,,,normal,RSSSF
@@ -13728,9 +13728,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1974-0017,União Tijucana,Ari,,,normal,RSSSF
 1974-0018,Atlético-MG,Dario,,,normal,RSSSF
 1974-0018,Atlético-MG,Marcelo,,,normal,RSSSF
-1974-0020,Caldense,Cafuringa,,,normal,RSSSF
-1974-0021,Atlético-MG,Cláudio Mineiro,,,normal,RSSSF
-1974-0021,Atlético-MG,Dario,,,normal,RSSSF
+1974-0020,Atlético-MG,Cláudio Mineiro,,,normal,RSSSF
+1974-0020,Atlético-MG,Dario,,,normal,RSSSF
+1974-0021,Caldense,Cafuringa,,,normal,RSSSF
 1974-0025,Uberaba,Naim,,,normal,RSSSF
 1974-0027,Cruzeiro,Eduardo,,,normal,RSSSF
 1974-0028,Villa Nova-MG,Miro,,,normal,RSSSF
@@ -13739,18 +13739,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1974-0031,Cruzeiro,Roberto Batata,,,normal,RSSSF
 1974-0031,Cruzeiro,Roberto Batata,,,normal,RSSSF
 1974-0031,Cruzeiro,Joãozinho,,,normal,RSSSF
-1974-0032,Villa Nova-MG,Totonho,,,normal,RSSSF
-1974-0032,Villa Nova-MG,Totonho,,,normal,RSSSF
-1974-0032,ESAB,Evaldo,,,normal,RSSSF
-1974-0035,Uberlândia,Toninho,,,normal,RSSSF
-1974-0035,Atl. Três Corações,Marinho,,,normal,RSSSF
-1974-0036,Valeriodoce,Fernando,,,normal,RSSSF
-1974-0036,Villa Nova-MG,Jurandí,,,normal,RSSSF
-1974-0037,Cruzeiro,Dirceu Lopes,,,normal,RSSSF
-1974-0037,Cruzeiro,Joãozinho,,,normal,RSSSF
-1974-0037,Cruzeiro,Palhinha,,,normal,RSSSF
-1974-0037,Cruzeiro,Roberto Batata,,,normal,RSSSF
-1974-0037,Cruzeiro,Zé Carlos,,,normal,RSSSF
+1974-0033,Uberlândia,Toninho,,,normal,RSSSF
+1974-0033,Atl. Três Corações,Marinho,,,normal,RSSSF
+1974-0034,Cruzeiro,Dirceu Lopes,,,normal,RSSSF
+1974-0034,Cruzeiro,Joãozinho,,,normal,RSSSF
+1974-0034,Cruzeiro,Palhinha,,,normal,RSSSF
+1974-0034,Cruzeiro,Roberto Batata,,,normal,RSSSF
+1974-0034,Cruzeiro,Zé Carlos,,,normal,RSSSF
+1974-0035,Villa Nova-MG,Totonho,,,normal,RSSSF
+1974-0035,Villa Nova-MG,Totonho,,,normal,RSSSF
+1974-0035,ESAB,Evaldo,,,normal,RSSSF
+1974-0037,Valeriodoce,Fernando,,,normal,RSSSF
+1974-0037,Villa Nova-MG,Jurandí,,,normal,RSSSF
 1974-0038,Uberaba,Toinzinho,,,normal,RSSSF
 1974-0038,Uberaba,Toinzinho,,,normal,RSSSF
 1974-0038,Uberaba,Elter,,,normal,RSSSF
@@ -13758,12 +13758,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1974-0038,Uberaba,Tião Marino,,,normal,RSSSF
 1974-0039,ESAB,Evaldo,,,normal,RSSSF
 1974-0039,ESAB,Moacir,,,normal,RSSSF
-1974-0040,Cruzeiro,Palhinha,,,normal,RSSSF
-1974-0041,Atl. Três Corações,Eduardo,,,normal,RSSSF
-1974-0041,Villa Nova-MG,Jurandí,,,normal,RSSSF
-1974-0041,Villa Nova-MG,Totonho,,,normal,RSSSF
-1974-0041,Villa Nova-MG,Totonho,,,normal,RSSSF
-1974-0041,Villa Nova-MG,Toninho,,,normal,RSSSF
+1974-0040,Atl. Três Corações,Eduardo,,,normal,RSSSF
+1974-0040,Villa Nova-MG,Jurandí,,,normal,RSSSF
+1974-0040,Villa Nova-MG,Totonho,,,normal,RSSSF
+1974-0040,Villa Nova-MG,Totonho,,,normal,RSSSF
+1974-0040,Villa Nova-MG,Toninho,,,normal,RSSSF
+1974-0041,Cruzeiro,Palhinha,,,normal,RSSSF
 1974-0042,Valeriodoce,Jorge Nobre,,,normal,RSSSF
 1974-0042,Valeriodoce,Valdeci,,,normal,RSSSF
 1974-0043,Atlético-MG,Dario,,,normal,RSSSF
@@ -13810,26 +13810,26 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1974-0062,Cruzeiro,Roberto Batata,,,normal,RSSSF
 1974-0062,Cruzeiro,Roberto Batata,,,normal,RSSSF
 1974-0062,Cruzeiro,Waender,,,normal,RSSSF
-1974-0063,América-MG,Dirceu,,,normal,RSSSF
-1974-0063,América-MG,Dirceu,,,normal,RSSSF
-1974-0063,América-MG,Maurício,,,normal,RSSSF
-1974-0063,América-MG,Maurício,,,normal,RSSSF
+1974-0063,Atlético-MG,Arlem,,,normal,RSSSF
 1974-0063,América-MG,Guará,,,normal,RSSSF
-1974-0064,Cruzeiro,Roberto Batata,,,normal,RSSSF
-1974-0064,Cruzeiro,Misael,,,normal,RSSSF
-1974-0064,Villa Nova-MG,Jurandí,,,normal,RSSSF
-1974-0064,Villa Nova-MG,Stélio,,,normal,RSSSF
-1974-0065,Atlético-MG,Dario,,,normal,RSSSF
-1974-0066,Caldense,Airton,,,normal,RSSSF
-1974-0066,Caldense,Airton,,,normal,RSSSF
-1974-0067,Atlético-MG,Arlem,,,normal,RSSSF
+1974-0064,Caldense,Cafuringa,,,normal,RSSSF
+1974-0065,Valeriodoce,Lucinho,,,normal,RSSSF
+1974-0066,Villa Nova-MG,Jurandí,,,normal,RSSSF
+1974-0066,Villa Nova-MG,Jurandí,,,normal,RSSSF
+1974-0066,Villa Nova-MG,Totonho,,,normal,RSSSF
+1974-0066,Nacional Atl. Muriaé,Dé,,,normal,RSSSF
+1974-0067,América-MG,Dirceu,,,normal,RSSSF
+1974-0067,América-MG,Dirceu,,,normal,RSSSF
+1974-0067,América-MG,Maurício,,,normal,RSSSF
+1974-0067,América-MG,Maurício,,,normal,RSSSF
 1974-0067,América-MG,Guará,,,normal,RSSSF
-1974-0068,Caldense,Cafuringa,,,normal,RSSSF
-1974-0069,Valeriodoce,Lucinho,,,normal,RSSSF
-1974-0070,Villa Nova-MG,Jurandí,,,normal,RSSSF
-1974-0070,Villa Nova-MG,Jurandí,,,normal,RSSSF
-1974-0070,Villa Nova-MG,Totonho,,,normal,RSSSF
-1974-0070,Nacional Atl. Muriaé,Dé,,,normal,RSSSF
+1974-0068,Cruzeiro,Roberto Batata,,,normal,RSSSF
+1974-0068,Cruzeiro,Misael,,,normal,RSSSF
+1974-0068,Villa Nova-MG,Jurandí,,,normal,RSSSF
+1974-0068,Villa Nova-MG,Stélio,,,normal,RSSSF
+1974-0069,Atlético-MG,Dario,,,normal,RSSSF
+1974-0070,Caldense,Airton,,,normal,RSSSF
+1974-0070,Caldense,Airton,,,normal,RSSSF
 1974-0071,Atlético-MG,Dario,,,normal,RSSSF
 1974-0071,Atlético-MG,Getúlio,,,normal,RSSSF
 1974-0071,Atlético-MG,Marcelo,,,normal,RSSSF
@@ -13871,26 +13871,26 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1974-0087,Cruzeiro,Dirceu Lopes,,,normal,RSSSF
 1974-0087,Cruzeiro,Nelinho,,,normal,RSSSF
 1974-0087,Cruzeiro,Lucio,,,normal,RSSSF
-1974-0088,Atlético-MG,Marcelo,,,normal,RSSSF
-1974-0089,Uberaba,Toinzinho,,,normal,RSSSF
-1974-0090,Valeriodoce,Jorge,,,normal,RSSSF
-1974-0091,Uberaba,Modesto,,,normal,RSSSF
-1974-0091,Cruzeiro,Zé Carlos,,,normal,RSSSF
-1974-0092,América-MG,Dirceu,,,normal,RSSSF
-1974-0092,Valeriodoce,Carlos Roberto,,,normal,RSSSF
-1974-0093,Atlético-MG,Dario,,,normal,RSSSF
-1974-0093,Atlético-MG,Dario,,,normal,RSSSF
-1974-0093,Atlético-MG,Campos,,,normal,RSSSF
-1974-0093,Villa Nova-MG,Carlos Roberto,,,normal,RSSSF
-1974-0094,Caldense,Cafuringa,,,normal,RSSSF
-1974-0094,Caldense,Airton,,,normal,RSSSF
-1974-0094,Nacional Atl. Muriaé,Camilo,,,normal,RSSSF
-1974-0096,Nacional Atl. Muriaé,Edmar,,,normal,RSSSF
-1974-0096,Nacional Atl. Muriaé,Edmar,,,normal,RSSSF
-1974-0096,Nacional Atl. Muriaé,Freitas,,,normal,RSSSF
-1974-0097,Villa Nova-MG,Stélio,,,normal,RSSSF
-1974-0097,Caldense,Cafuringa,,,normal,RSSSF
-1974-0097,Caldense,Mauro,,,normal,RSSSF
+1974-0088,América-MG,Dirceu,,,normal,RSSSF
+1974-0088,Valeriodoce,Carlos Roberto,,,normal,RSSSF
+1974-0089,Caldense,Cafuringa,,,normal,RSSSF
+1974-0089,Caldense,Airton,,,normal,RSSSF
+1974-0089,Nacional Atl. Muriaé,Camilo,,,normal,RSSSF
+1974-0090,Nacional Atl. Muriaé,Edmar,,,normal,RSSSF
+1974-0090,Nacional Atl. Muriaé,Edmar,,,normal,RSSSF
+1974-0090,Nacional Atl. Muriaé,Freitas,,,normal,RSSSF
+1974-0091,Villa Nova-MG,Stélio,,,normal,RSSSF
+1974-0091,Caldense,Cafuringa,,,normal,RSSSF
+1974-0091,Caldense,Mauro,,,normal,RSSSF
+1974-0092,Atlético-MG,Marcelo,,,normal,RSSSF
+1974-0093,Uberaba,Toinzinho,,,normal,RSSSF
+1974-0094,Valeriodoce,Jorge,,,normal,RSSSF
+1974-0095,Uberaba,Modesto,,,normal,RSSSF
+1974-0095,Cruzeiro,Zé Carlos,,,normal,RSSSF
+1974-0096,Atlético-MG,Dario,,,normal,RSSSF
+1974-0096,Atlético-MG,Dario,,,normal,RSSSF
+1974-0096,Atlético-MG,Campos,,,normal,RSSSF
+1974-0096,Villa Nova-MG,Carlos Roberto,,,normal,RSSSF
 1974-0099,América-MG,Diguito,,,normal,RSSSF
 1974-0100,Atlético-MG,Campos,,,normal,RSSSF
 1974-0100,Atlético-MG,Dario,,,normal,RSSSF
@@ -13915,54 +13915,54 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1974-0105,Uberaba,Naim,,,normal,RSSSF
 1974-0106,Atlético-MG,Veran,,,normal,RSSSF
 1974-0106,Atlético-MG,Dario,,,normal,RSSSF
-1974-0107,Atlético-MG,Campos,,,normal,RSSSF
-1974-0107,Atlético-MG,Campos,,,normal,RSSSF
-1974-0107,Atlético-MG,Dario,,,normal,RSSSF
-1974-0107,Atlético-MG,Romeu,,,normal,RSSSF
-1974-0108,Valeriodoce,Jorge Nobre,,,normal,RSSSF
-1974-0108,Valeriodoce,Jorge Nobre,,,normal,RSSSF
-1974-0109,América-MG,Alemão,,,normal,RSSSF
-1974-0109,América-MG,Fabio,,,normal,RSSSF
-1974-0109,Villa Nova-MG,Totonho,,,normal,RSSSF
-1974-0110,Atlético-MG,Dario,,,normal,RSSSF
-1974-0110,Atlético-MG,Dario,,,normal,RSSSF
-1974-0110,Atlético-MG,Romeu,,,normal,RSSSF
-1974-0110,Atlético-MG,Romeu,,,normal,RSSSF
-1974-0110,Atlético-MG,Arlem,,,normal,RSSSF
+1974-0107,Cruzeiro,Roberto Batata,,,normal,RSSSF
+1974-0107,Cruzeiro,Roberto Batata,,,normal,RSSSF
+1974-0107,Cruzeiro,Roberto Batata,,,normal,RSSSF
+1974-0107,Cruzeiro,Dirceu Lopes,,,normal,RSSSF
+1974-0107,Cruzeiro,Nelinho,,,normal,RSSSF
+1974-0107,Cruzeiro,Palhinha,,,normal,RSSSF
+1974-0108,América-MG,Éder Aleixo,,,normal,RSSSF
 1974-0110,Atlético-MG,Campos,,,normal,RSSSF
-1974-0110,Atlético-MG,Marcelo,,,normal,RSSSF
-1974-0111,Cruzeiro,Palhinha,,,normal,RSSSF
-1974-0111,Cruzeiro,Palhinha,,,normal,RSSSF
-1974-0111,Cruzeiro,Roberto Batata,,,normal,RSSSF
-1974-0112,Uberaba,Toinzinho,,,normal,RSSSF
-1974-0112,Uberaba,Toinzinho,,,normal,RSSSF
-1974-0112,Uberaba,Toinzinho,,,normal,RSSSF
-1974-0112,Uberaba,Petronilho,,,normal,RSSSF
-1974-0113,Caldense,Cafuringa,,,normal,RSSSF
-1974-0113,Caldense,Lelo,,,normal,RSSSF
-1974-0114,Cruzeiro,Dirceu Lopes,,,normal,RSSSF
-1974-0114,Cruzeiro,Dirceu Lopes,,,normal,RSSSF
-1974-0114,Cruzeiro,Joãozinho,,,normal,RSSSF
+1974-0110,Atlético-MG,Campos,,,normal,RSSSF
+1974-0110,Atlético-MG,Dario,,,normal,RSSSF
+1974-0110,Atlético-MG,Romeu,,,normal,RSSSF
+1974-0111,Valeriodoce,Jorge Nobre,,,normal,RSSSF
+1974-0111,Valeriodoce,Jorge Nobre,,,normal,RSSSF
+1974-0112,América-MG,Alemão,,,normal,RSSSF
+1974-0112,América-MG,Fabio,,,normal,RSSSF
+1974-0112,Villa Nova-MG,Totonho,,,normal,RSSSF
+1974-0113,Atlético-MG,Dario,,,normal,RSSSF
+1974-0113,Atlético-MG,Dario,,,normal,RSSSF
+1974-0113,Atlético-MG,Romeu,,,normal,RSSSF
+1974-0113,Atlético-MG,Romeu,,,normal,RSSSF
+1974-0113,Atlético-MG,Arlem,,,normal,RSSSF
+1974-0113,Atlético-MG,Campos,,,normal,RSSSF
+1974-0113,Atlético-MG,Marcelo,,,normal,RSSSF
+1974-0114,Cruzeiro,Palhinha,,,normal,RSSSF
 1974-0114,Cruzeiro,Palhinha,,,normal,RSSSF
 1974-0114,Cruzeiro,Roberto Batata,,,normal,RSSSF
-1974-0114,Uberaba,Toinzinho,,,normal,RSSSF
-1974-0115,Cruzeiro,Dirceu Lopes,,,normal,RSSSF
-1974-0115,Cruzeiro,Moraes,,,normal,RSSSF
-1974-0115,Cruzeiro,Palhinha,,,normal,RSSSF
-1974-0115,Cruzeiro,Roberto Batata,,,normal,RSSSF
-1974-0116,Uberaba,Toinzinho,,,normal,RSSSF
-1974-0116,Villa Nova-MG,Totonho,,,normal,RSSSF
-1974-0117,Atlético-MG,Vanderlei Paiva,,,normal,RSSSF
-1974-0118,Nacional Atl. Muriaé,Eduardo,,,normal,RSSSF
-1974-0118,Caldense,Cafuringa,,,normal,RSSSF
-1974-0118,Caldense,Lelo,,,normal,RSSSF
-1974-0120,Cruzeiro,Roberto Batata,,,normal,RSSSF
-1974-0120,Cruzeiro,Roberto Batata,,,normal,RSSSF
-1974-0120,Cruzeiro,Roberto Batata,,,normal,RSSSF
-1974-0120,Cruzeiro,Dirceu Lopes,,,normal,RSSSF
-1974-0120,Cruzeiro,Nelinho,,,normal,RSSSF
-1974-0120,Cruzeiro,Palhinha,,,normal,RSSSF
-1974-0121,América-MG,Éder Aleixo,,,normal,RSSSF
+1974-0115,Uberaba,Toinzinho,,,normal,RSSSF
+1974-0115,Uberaba,Toinzinho,,,normal,RSSSF
+1974-0115,Uberaba,Toinzinho,,,normal,RSSSF
+1974-0115,Uberaba,Petronilho,,,normal,RSSSF
+1974-0116,Caldense,Cafuringa,,,normal,RSSSF
+1974-0116,Caldense,Lelo,,,normal,RSSSF
+1974-0117,Cruzeiro,Dirceu Lopes,,,normal,RSSSF
+1974-0117,Cruzeiro,Dirceu Lopes,,,normal,RSSSF
+1974-0117,Cruzeiro,Joãozinho,,,normal,RSSSF
+1974-0117,Cruzeiro,Palhinha,,,normal,RSSSF
+1974-0117,Cruzeiro,Roberto Batata,,,normal,RSSSF
+1974-0117,Uberaba,Toinzinho,,,normal,RSSSF
+1974-0118,Cruzeiro,Dirceu Lopes,,,normal,RSSSF
+1974-0118,Cruzeiro,Moraes,,,normal,RSSSF
+1974-0118,Cruzeiro,Palhinha,,,normal,RSSSF
+1974-0118,Cruzeiro,Roberto Batata,,,normal,RSSSF
+1974-0119,Uberaba,Toinzinho,,,normal,RSSSF
+1974-0119,Villa Nova-MG,Totonho,,,normal,RSSSF
+1974-0120,Atlético-MG,Vanderlei Paiva,,,normal,RSSSF
+1974-0121,Nacional Atl. Muriaé,Eduardo,,,normal,RSSSF
+1974-0121,Caldense,Cafuringa,,,normal,RSSSF
+1974-0121,Caldense,Lelo,,,normal,RSSSF
 1974-0124,Caldense,Airton,,,normal,RSSSF
 1974-0124,Caldense,Airton,,,normal,RSSSF
 1974-0125,Villa Nova-MG,Totonho,,,normal,RSSSF
@@ -14005,24 +14005,24 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1975-0014,ESAB,Evaldo,,,normal,RSSSF
 1975-0014,ESAB,Helinho,,,normal,RSSSF
 1975-0015,Nacional Atl. Muriaé,Mário Sérgio,,,normal,RSSSF
-1975-0017,Nacional Uberaba,Adão,,,normal,RSSSF
-1975-0017,Cruzeiro,Joãozinho,,,normal,RSSSF
-1975-0017,Cruzeiro,Palhinha,,,normal,RSSSF
-1975-0018,Esportiva Guaxupé,Escarasate,,,normal,RSSSF
-1975-0018,Uberaba,Naim,,,normal,RSSSF
-1975-0019,ESAB,Helinho,,,normal,RSSSF
-1975-0019,ESAB,Helinho,,,normal,RSSSF
-1975-0019,ESAB,natal,,,normal,RSSSF
-1975-0019,ESAB,Toninho,,,normal,RSSSF
-1975-0019,União Tijucana,Fuminho,,,normal,RSSSF
-1975-0019,União Tijucana,Fuminho,,,normal,RSSSF
-1975-0020,Valeriodoce,Mundinho,,,normal,RSSSF
-1975-0021,Caldense,Cafuringa,,,normal,RSSSF
-1975-0021,Caldense,Cafuringa,,,normal,RSSSF
-1975-0021,Caldense,Netinho,,,normal,RSSSF
-1975-0021,Caldense,Jeremias,,,normal,RSSSF
-1975-0023,Fluminense-MG,Ailton,,,normal,RSSSF
-1975-0023,Atlético-MG,Paulo Isidoro,,,normal,RSSSF
+1975-0017,Esportiva Guaxupé,Escarasate,,,normal,RSSSF
+1975-0017,Uberaba,Naim,,,normal,RSSSF
+1975-0018,Fluminense-MG,Ailton,,,normal,RSSSF
+1975-0018,Atlético-MG,Paulo Isidoro,,,normal,RSSSF
+1975-0019,Nacional Uberaba,Adão,,,normal,RSSSF
+1975-0019,Cruzeiro,Joãozinho,,,normal,RSSSF
+1975-0019,Cruzeiro,Palhinha,,,normal,RSSSF
+1975-0020,ESAB,Helinho,,,normal,RSSSF
+1975-0020,ESAB,Helinho,,,normal,RSSSF
+1975-0020,ESAB,natal,,,normal,RSSSF
+1975-0020,ESAB,Toninho,,,normal,RSSSF
+1975-0020,União Tijucana,Fuminho,,,normal,RSSSF
+1975-0020,União Tijucana,Fuminho,,,normal,RSSSF
+1975-0021,Valeriodoce,Mundinho,,,normal,RSSSF
+1975-0022,Caldense,Cafuringa,,,normal,RSSSF
+1975-0022,Caldense,Cafuringa,,,normal,RSSSF
+1975-0022,Caldense,Netinho,,,normal,RSSSF
+1975-0022,Caldense,Jeremias,,,normal,RSSSF
 1975-0024,Cruzeiro,Palhinha,,,normal,RSSSF
 1975-0024,Cruzeiro,Roberto Batata,,,normal,RSSSF
 1975-0024,Cruzeiro,Cléber,,,normal,RSSSF
@@ -14216,118 +14216,118 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1976-0005,Atlético-MG,Chiquito,,,normal,RSSSF
 1976-0005,Atlético-MG,Paulo Isidoro,,,normal,RSSSF
 1976-0005,Atlético-MG,Roberto,,,normal,RSSSF
-1976-0006,América-MG,Éder Aleixo,,,normal,RSSSF
-1976-0006,América-MG,Vilfredo,,,normal,RSSSF
-1976-0008,Tupi,Fiapo,,,normal,RSSSF
-1976-0009,ESAB,Evaldo,,,normal,RSSSF
-1976-0011,Democrata-GV,Guilherme,,,normal,RSSSF
-1976-0011,Democrata-GV,Rôni,,,normal,RSSSF
-1976-0012,Villa Nova-MG,Dirceu,,,normal,RSSSF
-1976-0012,ESAB,Ademir Pereira,,,normal,RSSSF
-1976-0014,Atlético-MG,Arlem,,,normal,RSSSF
-1976-0014,Atlético-MG,Reinaldo,,,normal,RSSSF
-1976-0014,Atlético-MG,Reinaldo,,,normal,RSSSF
-1976-0014,Atlético-MG,Reinaldo,,,normal,RSSSF
-1976-0014,Atlético-MG,Marcelo,,,normal,RSSSF
-1976-0015,Atlético-MG,Reinaldo,,,normal,RSSSF
-1976-0015,Atlético-MG,Reinaldo,,,normal,RSSSF
-1976-0015,Atlético-MG,Toninho Cerezo,,,normal,RSSSF
-1976-0016,América-MG,Edinho,,,normal,RSSSF
-1976-0016,América-MG,Marcão,,,normal,RSSSF
-1976-0016,América-MG,Vilfredo,,,normal,RSSSF
-1976-0019,Atlético-MG,Marco Aurélio,,,normal,RSSSF
-1976-0019,Atlético-MG,Roberto,,,normal,RSSSF
-1976-0019,Atlético-MG,Roberto,,,normal,RSSSF
-1976-0019,Atlético-MG,Campos,,,normal,RSSSF
-1976-0019,Atlético-MG,Reinaldo,,,normal,RSSSF
-1976-0019,Atlético-MG,Marinho,,,normal,RSSSF
-1976-0019,Sete de Setembro-MG,Vantuir,,,normal,RSSSF
+1976-0007,Atlético-MG,Arlem,,,normal,RSSSF
+1976-0007,Atlético-MG,Reinaldo,,,normal,RSSSF
+1976-0007,Atlético-MG,Reinaldo,,,normal,RSSSF
+1976-0007,Atlético-MG,Reinaldo,,,normal,RSSSF
+1976-0007,Atlético-MG,Marcelo,,,normal,RSSSF
+1976-0008,América-MG,Éder Aleixo,,,normal,RSSSF
+1976-0008,América-MG,Vilfredo,,,normal,RSSSF
+1976-0010,Tupi,Fiapo,,,normal,RSSSF
+1976-0011,ESAB,Evaldo,,,normal,RSSSF
+1976-0012,Atlético-MG,Reinaldo,,,normal,RSSSF
+1976-0012,Atlético-MG,Reinaldo,,,normal,RSSSF
+1976-0012,Atlético-MG,Toninho Cerezo,,,normal,RSSSF
+1976-0014,Democrata-GV,Guilherme,,,normal,RSSSF
+1976-0014,Democrata-GV,Rôni,,,normal,RSSSF
+1976-0015,Villa Nova-MG,Dirceu,,,normal,RSSSF
+1976-0015,ESAB,Ademir Pereira,,,normal,RSSSF
+1976-0016,Atlético-MG,Marco Aurélio,,,normal,RSSSF
+1976-0016,Atlético-MG,Roberto,,,normal,RSSSF
+1976-0016,Atlético-MG,Roberto,,,normal,RSSSF
+1976-0016,Atlético-MG,Campos,,,normal,RSSSF
+1976-0016,Atlético-MG,Reinaldo,,,normal,RSSSF
+1976-0016,Atlético-MG,Marinho,,,normal,RSSSF
+1976-0016,Sete de Setembro-MG,Vantuir,,,normal,RSSSF
+1976-0017,América-MG,Edinho,,,normal,RSSSF
+1976-0017,América-MG,Marcão,,,normal,RSSSF
+1976-0017,América-MG,Vilfredo,,,normal,RSSSF
 1976-0020,Atlético-MG,Tim,,,normal,RSSSF
 1976-0020,Atlético-MG,Marcelo,,,normal,RSSSF
 1976-0020,Atlético-MG,Danival,,,normal,RSSSF
 1976-0020,Valeriodoce,Mundinho,,,normal,RSSSF
-1976-0021,Atlético-MG,Marcelo,,,normal,RSSSF
-1976-0021,Atlético-MG,Reinaldo,,,normal,RSSSF
-1976-0022,Atlético-MG,Reinaldo,,,normal,RSSSF
-1976-0022,Atlético-MG,Reinaldo,,,normal,RSSSF
-1976-0022,Atlético-MG,Toninho Cerezo,,,normal,RSSSF
-1976-0022,Atlético-MG,Campos,,,normal,RSSSF
-1976-0022,Atlético-MG,Getúlio,,,normal,RSSSF
-1976-0023,Atlético-MG,Reinaldo,,,normal,RSSSF
-1976-0023,Atlético-MG,Reinaldo,,,normal,RSSSF
-1976-0023,Atlético-MG,Reinaldo,,,normal,RSSSF
-1976-0023,Atlético-MG,Danival,,,normal,RSSSF
-1976-0023,Atlético-MG,Marcelo,,,normal,RSSSF
-1976-0024,Atlético-MG,Marcelo,,,normal,RSSSF
-1976-0024,Atlético-MG,Danival,,,normal,RSSSF
-1976-0024,Atlético-MG,Danival,,,normal,RSSSF
-1976-0024,Atlético-MG,Paulinho,,,normal,RSSSF
-1976-0025,Atlético-MG,Getúlio,,,normal,RSSSF
-1976-0025,Atlético-MG,Paulinho,,,normal,RSSSF
+1976-0021,América-MG,Zé Ronaldo,,,normal,RSSSF
+1976-0021,América-MG,Edinho,,,normal,RSSSF
+1976-0022,Democrata-GV,Reinaldo,,,normal,RSSSF
+1976-0022,Sete de Setembro-MG,Dico,,,normal,RSSSF
+1976-0022,Sete de Setembro-MG,Zé Antônio,,,normal,RSSSF
+1976-0023,Villa Nova-MG,Nini,,,normal,RSSSF
+1976-0023,Villa Nova-MG,Jurandí,,,normal,RSSSF
+1976-0023,Villa Nova-MG,Jurandí,,,normal,RSSSF
+1976-0023,Villa Nova-MG,Dirceu,,,normal,RSSSF
+1976-0024,ESAB,Evaldo,,,normal,RSSSF
+1976-0024,Nacional Atl. Muriaé,Nazareno,,,normal,RSSSF
+1976-0025,Atlético-MG,Marcelo,,,normal,RSSSF
 1976-0025,Atlético-MG,Reinaldo,,,normal,RSSSF
-1976-0025,Atlético-MG,Reinaldo,,,normal,RSSSF
-1976-0027,América-MG,Zé Ronaldo,,,normal,RSSSF
-1976-0027,América-MG,Edinho,,,normal,RSSSF
-1976-0028,Democrata-GV,Reinaldo,,,normal,RSSSF
-1976-0028,Sete de Setembro-MG,Dico,,,normal,RSSSF
-1976-0028,Sete de Setembro-MG,Zé Antônio,,,normal,RSSSF
-1976-0029,Villa Nova-MG,Nini,,,normal,RSSSF
-1976-0029,Villa Nova-MG,Jurandí,,,normal,RSSSF
-1976-0029,Villa Nova-MG,Jurandí,,,normal,RSSSF
-1976-0029,Villa Nova-MG,Dirceu,,,normal,RSSSF
-1976-0030,ESAB,Evaldo,,,normal,RSSSF
-1976-0030,Nacional Atl. Muriaé,Nazareno,,,normal,RSSSF
-1976-0031,América-MG,Adelmo,,,normal,RSSSF
-1976-0031,América-MG,Adelmo,,,normal,RSSSF
-1976-0031,América-MG,Vilfredo,,,normal,RSSSF
-1976-0031,América-MG,Aguillar,,,normal,RSSSF
-1976-0031,América-MG,Marco Aurélio,,,normal,RSSSF
-1976-0031,América-MG,Éder Aleixo,,,normal,RSSSF
-1976-0032,Guarani-MG,Puxa,,,normal,RSSSF
-1976-0032,ESAB,Evaldo,,,normal,RSSSF
-1976-0032,ESAB,Juarez,,,normal,RSSSF
-1976-0033,Tupi,Carlinhos,,,normal,RSSSF
-1976-0033,Tupi,Fiapo,,,normal,RSSSF
-1976-0033,Tupi,Fiapo,,,normal,RSSSF
-1976-0034,Nacional Atl. Muriaé,Guilherme,,,normal,RSSSF
-1976-0035,Valeriodoce,Marcio,,,normal,RSSSF
-1976-0035,Valeriodoce,Maneca,,,normal,RSSSF
-1976-0035,Valeriodoce,Maneca,,,normal,RSSSF
-1976-0035,Valeriodoce,Valdeci,,,normal,RSSSF
-1976-0035,Valeriodoce,Rogério,,,normal,RSSSF
-1976-0035,Valeriodoce,Rogério,,,normal,RSSSF
-1976-0036,Villa Nova-MG,Marquinhos,,,normal,RSSSF
-1976-0037,Nacional Atl. Muriaé,Guilherme,,,normal,RSSSF
-1976-0038,Sport-MG,Lema,,,normal,RSSSF
-1976-0038,ESAB,João Batista,,,normal,RSSSF
-1976-0039,América-MG,Marcão,,,normal,RSSSF
-1976-0039,América-MG,Aguillar,,,normal,RSSSF
-1976-0040,Guarani-MG,Quentão,,,normal,RSSSF
-1976-0041,Tupi,Venâncio,,,normal,RSSSF
-1976-0041,Democrata-GV,Reinaldo,,,normal,RSSSF
-1976-0043,América-MG,Aguillar,,,normal,RSSSF
-1976-0043,América-MG,Aguillar,,,normal,RSSSF
-1976-0043,Valeriodoce,Maneca,,,normal,RSSSF
-1976-0043,Valeriodoce,Mundinho,,,normal,RSSSF
-1976-0044,Guarani-MG,Acesita,,,normal,RSSSF
-1976-0046,Nacional Atl. Muriaé,Gabriel,,,normal,RSSSF
-1976-0046,Nacional Atl. Muriaé,Gabriel,,,normal,RSSSF
-1976-0047,ESAB,Santos,,,normal,RSSSF
-1976-0049,Guarani-MG,Marquinhos,,,normal,RSSSF
-1976-0049,Villa Nova-MG,Marquinhos,,,normal,RSSSF
-1976-0050,Tupi,Luís Carlos,,,normal,RSSSF
-1976-0050,Nacional Atl. Muriaé,Osvaldo,,,normal,RSSSF
-1976-0051,Valeriodoce,Jorge Nobre,,,normal,RSSSF
-1976-0052,Democrata-GV,Marcio,,,normal,RSSSF
-1976-0052,ESAB,Juarez,,,normal,RSSSF
-1976-0053,Nacional Atl. Muriaé,Marcio Heleno,,,normal,RSSSF
-1976-0054,Valeriodoce,Rogério,,,normal,RSSSF
-1976-0054,Valeriodoce,Rogério,,,normal,RSSSF
-1976-0054,Guarani-MG,Acesita,,,normal,RSSSF
-1976-0055,Villa Nova-MG,Falcão,,,normal,RSSSF
-1976-0055,Villa Nova-MG,Claudinho,,,normal,RSSSF
-1976-0055,Villa Nova-MG,Dé,,,normal,RSSSF
-1976-0055,Villa Nova-MG,China,,,normal,RSSSF
+1976-0026,América-MG,Adelmo,,,normal,RSSSF
+1976-0026,América-MG,Adelmo,,,normal,RSSSF
+1976-0026,América-MG,Vilfredo,,,normal,RSSSF
+1976-0026,América-MG,Aguillar,,,normal,RSSSF
+1976-0026,América-MG,Marco Aurélio,,,normal,RSSSF
+1976-0026,América-MG,Éder Aleixo,,,normal,RSSSF
+1976-0027,Guarani-MG,Puxa,,,normal,RSSSF
+1976-0027,ESAB,Evaldo,,,normal,RSSSF
+1976-0027,ESAB,Juarez,,,normal,RSSSF
+1976-0028,Tupi,Carlinhos,,,normal,RSSSF
+1976-0028,Tupi,Fiapo,,,normal,RSSSF
+1976-0028,Tupi,Fiapo,,,normal,RSSSF
+1976-0029,Nacional Atl. Muriaé,Guilherme,,,normal,RSSSF
+1976-0030,Atlético-MG,Reinaldo,,,normal,RSSSF
+1976-0030,Atlético-MG,Reinaldo,,,normal,RSSSF
+1976-0030,Atlético-MG,Toninho Cerezo,,,normal,RSSSF
+1976-0030,Atlético-MG,Campos,,,normal,RSSSF
+1976-0030,Atlético-MG,Getúlio,,,normal,RSSSF
+1976-0031,Valeriodoce,Marcio,,,normal,RSSSF
+1976-0031,Valeriodoce,Maneca,,,normal,RSSSF
+1976-0031,Valeriodoce,Maneca,,,normal,RSSSF
+1976-0031,Valeriodoce,Valdeci,,,normal,RSSSF
+1976-0031,Valeriodoce,Rogério,,,normal,RSSSF
+1976-0031,Valeriodoce,Rogério,,,normal,RSSSF
+1976-0032,Villa Nova-MG,Marquinhos,,,normal,RSSSF
+1976-0033,Nacional Atl. Muriaé,Guilherme,,,normal,RSSSF
+1976-0034,Sport-MG,Lema,,,normal,RSSSF
+1976-0034,ESAB,João Batista,,,normal,RSSSF
+1976-0035,Atlético-MG,Reinaldo,,,normal,RSSSF
+1976-0035,Atlético-MG,Reinaldo,,,normal,RSSSF
+1976-0035,Atlético-MG,Reinaldo,,,normal,RSSSF
+1976-0035,Atlético-MG,Danival,,,normal,RSSSF
+1976-0035,Atlético-MG,Marcelo,,,normal,RSSSF
+1976-0036,América-MG,Marcão,,,normal,RSSSF
+1976-0036,América-MG,Aguillar,,,normal,RSSSF
+1976-0037,Guarani-MG,Quentão,,,normal,RSSSF
+1976-0038,Tupi,Venâncio,,,normal,RSSSF
+1976-0038,Democrata-GV,Reinaldo,,,normal,RSSSF
+1976-0040,América-MG,Aguillar,,,normal,RSSSF
+1976-0040,América-MG,Aguillar,,,normal,RSSSF
+1976-0040,Valeriodoce,Maneca,,,normal,RSSSF
+1976-0040,Valeriodoce,Mundinho,,,normal,RSSSF
+1976-0041,Guarani-MG,Acesita,,,normal,RSSSF
+1976-0043,ESAB,Santos,,,normal,RSSSF
+1976-0044,Atlético-MG,Marcelo,,,normal,RSSSF
+1976-0044,Atlético-MG,Danival,,,normal,RSSSF
+1976-0044,Atlético-MG,Danival,,,normal,RSSSF
+1976-0044,Atlético-MG,Paulinho,,,normal,RSSSF
+1976-0046,Guarani-MG,Marquinhos,,,normal,RSSSF
+1976-0046,Villa Nova-MG,Marquinhos,,,normal,RSSSF
+1976-0047,Tupi,Luís Carlos,,,normal,RSSSF
+1976-0047,Nacional Atl. Muriaé,Osvaldo,,,normal,RSSSF
+1976-0048,Valeriodoce,Jorge Nobre,,,normal,RSSSF
+1976-0049,Atlético-MG,Getúlio,,,normal,RSSSF
+1976-0049,Atlético-MG,Paulinho,,,normal,RSSSF
+1976-0049,Atlético-MG,Reinaldo,,,normal,RSSSF
+1976-0049,Atlético-MG,Reinaldo,,,normal,RSSSF
+1976-0050,Democrata-GV,Marcio,,,normal,RSSSF
+1976-0050,ESAB,Juarez,,,normal,RSSSF
+1976-0051,Nacional Atl. Muriaé,Marcio Heleno,,,normal,RSSSF
+1976-0052,Valeriodoce,Rogério,,,normal,RSSSF
+1976-0052,Valeriodoce,Rogério,,,normal,RSSSF
+1976-0052,Guarani-MG,Acesita,,,normal,RSSSF
+1976-0053,Villa Nova-MG,Falcão,,,normal,RSSSF
+1976-0053,Villa Nova-MG,Claudinho,,,normal,RSSSF
+1976-0053,Villa Nova-MG,Dé,,,normal,RSSSF
+1976-0053,Villa Nova-MG,China,,,normal,RSSSF
+1976-0055,Nacional Atl. Muriaé,Gabriel,,,normal,RSSSF
+1976-0055,Nacional Atl. Muriaé,Gabriel,,,normal,RSSSF
 1976-0056,Arsenal-MG,Roberto,,,normal,RSSSF
 1976-0056,Nacional Uberaba,Vandinho,,,normal,RSSSF
 1976-0056,Nacional Uberaba,Vandinho,,,normal,RSSSF
@@ -14368,106 +14368,106 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1976-0067,União Tijucana,Zinho,,,normal,RSSSF
 1976-0067,Uberlândia,Edmar,,,normal,RSSSF
 1976-0067,Uberlândia,Ziza,,,normal,RSSSF
-1976-0069,Uberlândia,Dick,,,normal,RSSSF
-1976-0069,Uberlândia,Noé,,,normal,RSSSF
-1976-0069,Uberlândia,Noé,,,normal,RSSSF
-1976-0071,União Tijucana,Zinho,,,normal,RSSSF
-1976-0072,Caldense,Buzuca,,,normal,RSSSF
-1976-0072,Caldense,Aílton,,,normal,RSSSF
-1976-0073,Uberaba,Naim,,,normal,RSSSF
-1976-0073,Uberaba,Naim,,,normal,RSSSF
-1976-0073,Uberaba,Toninho Campos,,,normal,RSSSF
-1976-0073,Uberaba,Vicente,,,normal,RSSSF
-1976-0073,Uberaba,Henrique,,,normal,RSSSF
-1976-0074,União Tijucana,Muarez,,,normal,RSSSF
-1976-0074,União Tijucana,Muarez,,,normal,RSSSF
-1976-0074,União Tijucana,Muarez,,,normal,RSSSF
-1976-0074,Arsenal-MG,Dico,,,normal,RSSSF
-1976-0075,Esportiva Guaxupé,Quincas,,,normal,RSSSF
-1976-0075,Esportiva Guaxupé,Quincas,,,normal,RSSSF
-1976-0075,Esportiva Guaxupé,Vander,,,normal,RSSSF
-1976-0075,Esportiva Guaxupé,Vander,,,normal,RSSSF
-1976-0075,Esportiva Guaxupé,Ademir,,,normal,RSSSF
-1976-0075,Araguari,Milton,,,normal,RSSSF
-1976-0076,Fluminense-MG,Vandão,,,normal,RSSSF
-1976-0076,URT,Bico,,,normal,RSSSF
+1976-0069,Caldense,Aílton,,,normal,RSSSF
+1976-0069,Caldense,Jeremias,,,normal,RSSSF
+1976-0070,Uberlândia,Eurípedes,,,normal,RSSSF
+1976-0070,Uberlândia,Julio César,,,normal,RSSSF
+1976-0070,Uberlândia,Nenzinho,,,normal,RSSSF
+1976-0070,Uberlândia,Noé,,,normal,RSSSF
+1976-0070,URT,Caiaba,,,normal,RSSSF
+1976-0071,Arsenal-MG,valdeci,,,normal,RSSSF
+1976-0072,13 De Maio,Pintinho,,,normal,RSSSF
+1976-0073,URT,Cido,,,normal,RSSSF
+1976-0073,Arsenal-MG,Jorge Luís,,,normal,RSSSF
+1976-0075,Nacional Uberaba,Aílton,,,normal,RSSSF
+1976-0075,Nacional Uberaba,Aílton,,,normal,RSSSF
+1976-0075,Nacional Uberaba,Aílton,,,normal,RSSSF
+1976-0075,Nacional Uberaba,Jairo,,,normal,RSSSF
+1976-0075,Nacional Uberaba,Adilson,,,normal,RSSSF
+1976-0075,Araguari,Paulo Faria,,,normal,RSSSF
+1976-0076,Uberlândia,Ziza,,,normal,RSSSF
+1976-0076,Fluminense-MG,Gil,,,normal,RSSSF
+1976-0077,União Tijucana,Robson,,,normal,RSSSF
+1976-0077,União Tijucana,Maurinho,,,normal,RSSSF
+1976-0077,Uberaba,Naim,,,normal,RSSSF
+1976-0077,Uberaba,Toninho,,,normal,RSSSF
+1976-0077,Uberaba,Vicente,,,normal,RSSSF
+1976-0078,Uberaba,Henrique,,,normal,RSSSF
+1976-0078,Uberaba,Henrique,,,normal,RSSSF
+1976-0078,Uberaba,Vicente,,,normal,RSSSF
 1976-0078,Uberaba,Toninho Campos,,,normal,RSSSF
-1976-0079,Araguari,Dick,,,normal,RSSSF
-1976-0079,Uberlândia,Edmar,,,normal,RSSSF
-1976-0080,Nacional Uberaba,Aílton,,,normal,RSSSF
-1976-0080,Nacional Uberaba,Aílton,,,normal,RSSSF
-1976-0080,Nacional Uberaba,Aílton,,,normal,RSSSF
-1976-0080,União Tijucana,Zinho,,,normal,RSSSF
-1976-0081,Uberaba,Henrique,,,normal,RSSSF
-1976-0081,Uberaba,Naim,,,normal,RSSSF
-1976-0082,Caldense,Aílton,,,normal,RSSSF
-1976-0082,Caldense,Aílton,,,normal,RSSSF
-1976-0082,Caldense,Zé Luís,,,normal,RSSSF
-1976-0082,Caldense,Zé Luís,,,normal,RSSSF
-1976-0082,Caldense,Zé Luís,,,normal,RSSSF
-1976-0083,URT,Caiaba,,,normal,RSSSF
-1976-0084,Araguari,Nenzinho,,,normal,RSSSF
-1976-0085,Arsenal-MG,Da Silva,,,normal,RSSSF
-1976-0085,Arsenal-MG,Valdeci,,,normal,RSSSF
-1976-0086,Esportiva Guaxupé,Lete,,,normal,RSSSF
-1976-0088,Uberaba,Soares,,,normal,RSSSF
-1976-0089,Nacional Uberaba,Aílton,,,normal,RSSSF
-1976-0089,Fluminense-MG,Luisinho,,,normal,RSSSF
-1976-0090,Uberaba,Henrique,,,normal,RSSSF
-1976-0090,Uberaba,Henrique,,,normal,RSSSF
-1976-0090,Uberaba,Vicente,,,normal,RSSSF
-1976-0091,Caldense,Zé Luís,,,normal,RSSSF
-1976-0091,Caldense,jeremias,,,normal,RSSSF
-1976-0091,Caldense,jeremias,,,normal,RSSSF
-1976-0091,Caldense,Aílton,,,normal,RSSSF
-1976-0091,União Tijucana,Muarez,,,normal,RSSSF
-1976-0092,URT,Valtinho,,,normal,RSSSF
-1976-0092,13 De Maio,Ademir,,,normal,RSSSF
-1976-0092,13 De Maio,Paulimho,,,normal,RSSSF
-1976-0092,13 De Maio,Toninho,,,normal,RSSSF
-1976-0093,Arsenal-MG,Camilo,,,normal,RSSSF
-1976-0093,Esportiva Guaxupé,Caixa,,,normal,RSSSF
-1976-0095,Nacional Uberaba,Enéias,,,normal,RSSSF
-1976-0095,Nacional Uberaba,Enéias,,,normal,RSSSF
-1976-0095,Nacional Uberaba,Aírton,,,normal,RSSSF
-1976-0095,13 De Maio,Marcão,,,normal,RSSSF
-1976-0096,Caldense,Aílton,,,normal,RSSSF
-1976-0096,Caldense,Jeremias,,,normal,RSSSF
-1976-0097,Uberlândia,Eurípedes,,,normal,RSSSF
-1976-0097,Uberlândia,Julio César,,,normal,RSSSF
-1976-0097,Uberlândia,Nenzinho,,,normal,RSSSF
-1976-0097,Uberlândia,Noé,,,normal,RSSSF
-1976-0097,URT,Caiaba,,,normal,RSSSF
-1976-0098,Esportiva Guaxupé,Fernando,,,normal,RSSSF
-1976-0099,Arsenal-MG,valdeci,,,normal,RSSSF
-1976-0100,13 De Maio,Pintinho,,,normal,RSSSF
-1976-0101,URT,Cido,,,normal,RSSSF
-1976-0101,Arsenal-MG,Jorge Luís,,,normal,RSSSF
-1976-0103,Nacional Uberaba,Aílton,,,normal,RSSSF
-1976-0103,Nacional Uberaba,Aílton,,,normal,RSSSF
-1976-0103,Nacional Uberaba,Aílton,,,normal,RSSSF
-1976-0103,Nacional Uberaba,Jairo,,,normal,RSSSF
-1976-0103,Nacional Uberaba,Adilson,,,normal,RSSSF
-1976-0103,Araguari,Paulo Faria,,,normal,RSSSF
-1976-0104,Uberlândia,Ziza,,,normal,RSSSF
-1976-0104,Fluminense-MG,Gil,,,normal,RSSSF
-1976-0105,União Tijucana,Robson,,,normal,RSSSF
-1976-0105,União Tijucana,Maurinho,,,normal,RSSSF
-1976-0105,Uberaba,Naim,,,normal,RSSSF
-1976-0105,Uberaba,Toninho,,,normal,RSSSF
-1976-0105,Uberaba,Vicente,,,normal,RSSSF
-1976-0106,Uberaba,Henrique,,,normal,RSSSF
-1976-0106,Uberaba,Henrique,,,normal,RSSSF
-1976-0106,Uberaba,Vicente,,,normal,RSSSF
-1976-0106,Uberaba,Toninho Campos,,,normal,RSSSF
-1976-0106,Uberaba,Laércio,,,normal,RSSSF
-1976-0106,Uberlândia,Noé,,,normal,RSSSF
-1976-0106,Uberlândia,Da Silva,,,normal,RSSSF
-1976-0107,Caldense,Aílton,,,normal,RSSSF
-1976-0107,Caldense,Marcio,,,normal,RSSSF
-1976-0109,Esportiva Guaxupé,Ademir,,,normal,RSSSF
-1976-0109,Esportiva Guaxupé,Nilton,,,normal,RSSSF
+1976-0078,Uberaba,Laércio,,,normal,RSSSF
+1976-0078,Uberlândia,Noé,,,normal,RSSSF
+1976-0078,Uberlândia,Da Silva,,,normal,RSSSF
+1976-0079,Caldense,Aílton,,,normal,RSSSF
+1976-0079,Caldense,Marcio,,,normal,RSSSF
+1976-0082,Uberlândia,Dick,,,normal,RSSSF
+1976-0082,Uberlândia,Noé,,,normal,RSSSF
+1976-0082,Uberlândia,Noé,,,normal,RSSSF
+1976-0084,União Tijucana,Zinho,,,normal,RSSSF
+1976-0085,Caldense,Buzuca,,,normal,RSSSF
+1976-0085,Caldense,Aílton,,,normal,RSSSF
+1976-0086,Uberaba,Naim,,,normal,RSSSF
+1976-0086,Uberaba,Naim,,,normal,RSSSF
+1976-0086,Uberaba,Toninho Campos,,,normal,RSSSF
+1976-0086,Uberaba,Vicente,,,normal,RSSSF
+1976-0086,Uberaba,Henrique,,,normal,RSSSF
+1976-0087,Esportiva Guaxupé,Quincas,,,normal,RSSSF
+1976-0087,Esportiva Guaxupé,Quincas,,,normal,RSSSF
+1976-0087,Esportiva Guaxupé,Vander,,,normal,RSSSF
+1976-0087,Esportiva Guaxupé,Vander,,,normal,RSSSF
+1976-0087,Esportiva Guaxupé,Ademir,,,normal,RSSSF
+1976-0087,Araguari,Milton,,,normal,RSSSF
+1976-0088,URT,Caiaba,,,normal,RSSSF
+1976-0089,Esportiva Guaxupé,Lete,,,normal,RSSSF
+1976-0090,Nacional Uberaba,Aílton,,,normal,RSSSF
+1976-0090,Fluminense-MG,Luisinho,,,normal,RSSSF
+1976-0091,Uberaba,Henrique,,,normal,RSSSF
+1976-0091,Uberaba,Henrique,,,normal,RSSSF
+1976-0091,Uberaba,Vicente,,,normal,RSSSF
+1976-0092,Caldense,Zé Luís,,,normal,RSSSF
+1976-0092,Caldense,jeremias,,,normal,RSSSF
+1976-0092,Caldense,jeremias,,,normal,RSSSF
+1976-0092,Caldense,Aílton,,,normal,RSSSF
+1976-0092,União Tijucana,Muarez,,,normal,RSSSF
+1976-0093,URT,Valtinho,,,normal,RSSSF
+1976-0093,13 De Maio,Ademir,,,normal,RSSSF
+1976-0093,13 De Maio,Paulimho,,,normal,RSSSF
+1976-0093,13 De Maio,Toninho,,,normal,RSSSF
+1976-0094,Arsenal-MG,Camilo,,,normal,RSSSF
+1976-0094,Esportiva Guaxupé,Caixa,,,normal,RSSSF
+1976-0095,União Tijucana,Muarez,,,normal,RSSSF
+1976-0095,União Tijucana,Muarez,,,normal,RSSSF
+1976-0095,União Tijucana,Muarez,,,normal,RSSSF
+1976-0095,Arsenal-MG,Dico,,,normal,RSSSF
+1976-0096,Fluminense-MG,Vandão,,,normal,RSSSF
+1976-0096,URT,Bico,,,normal,RSSSF
+1976-0098,Uberaba,Toninho Campos,,,normal,RSSSF
+1976-0099,Araguari,Dick,,,normal,RSSSF
+1976-0099,Uberlândia,Edmar,,,normal,RSSSF
+1976-0100,Nacional Uberaba,Aílton,,,normal,RSSSF
+1976-0100,Nacional Uberaba,Aílton,,,normal,RSSSF
+1976-0100,Nacional Uberaba,Aílton,,,normal,RSSSF
+1976-0100,União Tijucana,Zinho,,,normal,RSSSF
+1976-0101,Uberaba,Henrique,,,normal,RSSSF
+1976-0101,Uberaba,Naim,,,normal,RSSSF
+1976-0102,Caldense,Aílton,,,normal,RSSSF
+1976-0102,Caldense,Aílton,,,normal,RSSSF
+1976-0102,Caldense,Zé Luís,,,normal,RSSSF
+1976-0102,Caldense,Zé Luís,,,normal,RSSSF
+1976-0102,Caldense,Zé Luís,,,normal,RSSSF
+1976-0103,Araguari,Nenzinho,,,normal,RSSSF
+1976-0104,Arsenal-MG,Da Silva,,,normal,RSSSF
+1976-0104,Arsenal-MG,Valdeci,,,normal,RSSSF
+1976-0106,Uberaba,Soares,,,normal,RSSSF
+1976-0108,Nacional Uberaba,Enéias,,,normal,RSSSF
+1976-0108,Nacional Uberaba,Enéias,,,normal,RSSSF
+1976-0108,Nacional Uberaba,Aírton,,,normal,RSSSF
+1976-0108,13 De Maio,Marcão,,,normal,RSSSF
 1976-0109,Esportiva Guaxupé,Fernando,,,normal,RSSSF
+1976-0110,Esportiva Guaxupé,Ademir,,,normal,RSSSF
+1976-0110,Esportiva Guaxupé,Nilton,,,normal,RSSSF
+1976-0110,Esportiva Guaxupé,Fernando,,,normal,RSSSF
 1976-0111,Uberaba,Henrique,,,normal,RSSSF
 1976-0111,Uberaba,Morais,,,normal,RSSSF
 1976-0111,Cruzeiro,Jairzinho,,,normal,RSSSF
@@ -14544,19 +14544,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1976-0137,ESAB,Juarez,,,normal,RSSSF
 1976-0137,ESAB,Juarez,,,normal,RSSSF
 1976-0137,ESAB,Toninho,,,normal,RSSSF
-1976-0138,América-MG,Marcão,,,normal,RSSSF
-1976-0138,América-MG,Marcão,,,normal,RSSSF
-1976-0138,América-MG,Aguillar,,,normal,RSSSF
-1976-0138,América-MG,Aguillar,,,normal,RSSSF
-1976-0138,América-MG,Zé Ronaldo,,,normal,RSSSF
-1976-0138,América-MG,Zé Ronaldo,,,normal,RSSSF
-1976-0138,Nacional Uberaba,Zanata,,,normal,RSSSF
-1976-0138,Nacional Uberaba,Itamar,,,normal,RSSSF
-1976-0139,Atlético-MG,Paulo Isidoro,,,normal,RSSSF
-1976-0139,Atlético-MG,Márcio,,,normal,RSSSF
-1976-0141,Uberlândia,Da Silva,,,normal,RSSSF
-1976-0141,América-MG,Éder Aleixo,,,normal,RSSSF
-1976-0141,América-MG,Éder Aleixo,,,normal,RSSSF
+1976-0138,Atlético-MG,Paulo Isidoro,,,normal,RSSSF
+1976-0138,Atlético-MG,Márcio,,,normal,RSSSF
+1976-0140,Uberlândia,Da Silva,,,normal,RSSSF
+1976-0140,América-MG,Éder Aleixo,,,normal,RSSSF
+1976-0140,América-MG,Éder Aleixo,,,normal,RSSSF
+1976-0141,América-MG,Marcão,,,normal,RSSSF
+1976-0141,América-MG,Marcão,,,normal,RSSSF
+1976-0141,América-MG,Aguillar,,,normal,RSSSF
+1976-0141,América-MG,Aguillar,,,normal,RSSSF
+1976-0141,América-MG,Zé Ronaldo,,,normal,RSSSF
+1976-0141,América-MG,Zé Ronaldo,,,normal,RSSSF
+1976-0141,Nacional Uberaba,Zanata,,,normal,RSSSF
+1976-0141,Nacional Uberaba,Itamar,,,normal,RSSSF
 1976-0142,Atlético-MG,Modesto,,,normal,RSSSF
 1976-0143,América-MG,Marcão,,,normal,RSSSF
 1976-0143,América-MG,Marcão,,,normal,RSSSF
@@ -14619,20 +14619,20 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1976-0175,Atlético-MG,Reinaldo,,,normal,RSSSF
 1976-0175,Atlético-MG,Reinaldo,,,normal,RSSSF
 1976-0175,América-MG,Natal,,,normal,RSSSF
-1976-0176,América-MG,Jorge Nobre,,,normal,RSSSF
-1976-0176,América-MG,Jorge Nobre,,,normal,RSSSF
-1976-0176,Caldense,Neto,,,normal,RSSSF
-1976-0177,Guarani-MG,Fabinho,,,normal,RSSSF
-1976-0177,Guarani-MG,Lucinho,,,normal,RSSSF
-1976-0178,Cruzeiro,Palhinha,,,normal,RSSSF
-1976-0178,Cruzeiro,Eli,,,normal,RSSSF
-1976-0179,Atlético-MG,Reinaldo,,,normal,RSSSF
-1976-0179,Atlético-MG,Cafuringa,,,normal,RSSSF
-1976-0179,Atlético-MG,Cafuringa,,,normal,RSSSF
-1976-0179,Atlético-MG,Paulo Isidoro,,,normal,RSSSF
-1976-0180,Cruzeiro,Cléber,,,normal,RSSSF
-1976-0181,Guarani-MG,Fabinho,,,normal,RSSSF
-1976-0181,Caldense,Eufrásio,,,normal,RSSSF
+1976-0176,Atlético-MG,Reinaldo,,,normal,RSSSF
+1976-0176,Atlético-MG,Cafuringa,,,normal,RSSSF
+1976-0176,Atlético-MG,Cafuringa,,,normal,RSSSF
+1976-0176,Atlético-MG,Paulo Isidoro,,,normal,RSSSF
+1976-0177,Cruzeiro,Cléber,,,normal,RSSSF
+1976-0178,Guarani-MG,Fabinho,,,normal,RSSSF
+1976-0178,Caldense,Eufrásio,,,normal,RSSSF
+1976-0179,América-MG,Jorge Nobre,,,normal,RSSSF
+1976-0179,América-MG,Jorge Nobre,,,normal,RSSSF
+1976-0179,Caldense,Neto,,,normal,RSSSF
+1976-0180,Guarani-MG,Fabinho,,,normal,RSSSF
+1976-0180,Guarani-MG,Lucinho,,,normal,RSSSF
+1976-0181,Cruzeiro,Palhinha,,,normal,RSSSF
+1976-0181,Cruzeiro,Eli,,,normal,RSSSF
 1976-0182,América-MG,Éder Aleixo,,,normal,RSSSF
 1976-0182,América-MG,Éder Aleixo,,,normal,RSSSF
 1976-0182,América-MG,Jorge Nobre,,,normal,RSSSF
@@ -16195,29 +16195,29 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1981-0027,Villa Nova-MG,Natal,,,normal,RSSSF
 1981-0027,Tupi,Mequinha,,,normal,RSSSF
 1981-0028,Uberlândia,Nenê Ramos,,,normal,RSSSF
-1981-0030,Villa Nova-MG,Rubens,,,normal,RSSSF
-1981-0031,Tupi,Mequinha,,,normal,RSSSF
-1981-0031,Tupi,Mequinha,,,normal,RSSSF
-1981-0031,Esportiva Guaxupé,Pereira,,,normal,RSSSF
-1981-0033,Democrata-GV,Ferreira,,,normal,RSSSF
-1981-0034,Cruzeiro,Luiz Carlos Oliveira,,,normal,RSSSF
-1981-0034,Valeriodoce,Luiz Alberto,,,normal,RSSSF
-1981-0035,Valeriodoce,Claudionho,,,normal,RSSSF
-1981-0035,Valeriodoce,Luiz Alberto,,,normal,RSSSF
-1981-0036,Atlético-MG,Fernando Roberto,,,normal,RSSSF
-1981-0036,Atlético-MG,Jorge Valença,,,normal,RSSSF
-1981-0036,Atlético-MG,Paulo Martins,,,normal,RSSSF
-1981-0036,Atlético-MG,Vilmar,,,normal,RSSSF
-1981-0037,Villa Nova-MG,Elísio,,,normal,RSSSF
-1981-0037,Villa Nova-MG,Rubens,,,normal,RSSSF
-1981-0038,Tupi,Júlio,,,normal,RSSSF
-1981-0039,Valeriodoce,Domingos,,,normal,RSSSF
-1981-0039,Valeriodoce,Mequinha,,,normal,RSSSF
-1981-0039,Democrata-GV,Darci Menezes,,,normal,RSSSF
-1981-0041,Valeriodoce,Domingos,,,normal,RSSSF
-1981-0041,Valeriodoce,Luiz Alberto,,,normal,RSSSF
-1981-0042,Cruzeiro,Carlinhos,,,normal,RSSSF
+1981-0030,Tupi,Mequinha,,,normal,RSSSF
+1981-0030,Tupi,Mequinha,,,normal,RSSSF
+1981-0030,Esportiva Guaxupé,Pereira,,,normal,RSSSF
+1981-0031,Valeriodoce,Claudionho,,,normal,RSSSF
+1981-0031,Valeriodoce,Luiz Alberto,,,normal,RSSSF
+1981-0032,Atlético-MG,Fernando Roberto,,,normal,RSSSF
+1981-0032,Atlético-MG,Jorge Valença,,,normal,RSSSF
+1981-0032,Atlético-MG,Paulo Martins,,,normal,RSSSF
+1981-0032,Atlético-MG,Vilmar,,,normal,RSSSF
+1981-0033,Villa Nova-MG,Elísio,,,normal,RSSSF
+1981-0033,Villa Nova-MG,Rubens,,,normal,RSSSF
+1981-0034,Tupi,Júlio,,,normal,RSSSF
+1981-0035,Valeriodoce,Domingos,,,normal,RSSSF
+1981-0035,Valeriodoce,Mequinha,,,normal,RSSSF
+1981-0035,Democrata-GV,Darci Menezes,,,normal,RSSSF
+1981-0037,Valeriodoce,Domingos,,,normal,RSSSF
+1981-0037,Valeriodoce,Luiz Alberto,,,normal,RSSSF
+1981-0038,Cruzeiro,Carlinhos,,,normal,RSSSF
+1981-0038,Cruzeiro,Luiz Carlos Oliveira,,,normal,RSSSF
+1981-0039,Villa Nova-MG,Rubens,,,normal,RSSSF
+1981-0041,Democrata-GV,Ferreira,,,normal,RSSSF
 1981-0042,Cruzeiro,Luiz Carlos Oliveira,,,normal,RSSSF
+1981-0042,Valeriodoce,Luiz Alberto,,,normal,RSSSF
 1981-0043,Atlético-MG,Fernando Roberto,,,normal,RSSSF
 1981-0043,Atlético-MG,Toninho Cerezo,,,normal,RSSSF
 1981-0043,Uberaba,Paulo Luciano,,,normal,RSSSF
@@ -16280,15 +16280,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1981-0072,Guarani-MG,Félix,,,normal,RSSSF
 1981-0072,Guarani-MG,Félix,,,normal,RSSSF
 1981-0072,Guarani-MG,Reinaldo,,,normal,RSSSF
-1981-0073,Democrata-GV,Darci Menezes,,,normal,RSSSF
-1981-0073,América-MG,Eraldo,,,normal,RSSSF
-1981-0073,América-MG,Paulinho Kiss,,,normal,RSSSF
-1981-0074,Cruzeiro,Edmar,,,normal,RSSSF
-1981-0074,Cruzeiro,Nelinho,,,normal,RSSSF
-1981-0074,Guarani-MG,Coca,,,normal,RSSSF
-1981-0076,Valeriodoce,Zé Luiz,,,normal,RSSSF
-1981-0076,Tupi,Renato,,,normal,RSSSF
-1981-0077,Caldense,Paulo Roberto,,,normal,RSSSF
+1981-0074,Caldense,Paulo Roberto,,,normal,RSSSF
+1981-0075,Democrata-GV,Darci Menezes,,,normal,RSSSF
+1981-0075,América-MG,Eraldo,,,normal,RSSSF
+1981-0075,América-MG,Paulinho Kiss,,,normal,RSSSF
+1981-0076,Cruzeiro,Edmar,,,normal,RSSSF
+1981-0076,Cruzeiro,Nelinho,,,normal,RSSSF
+1981-0076,Guarani-MG,Coca,,,normal,RSSSF
+1981-0077,Valeriodoce,Zé Luiz,,,normal,RSSSF
+1981-0077,Tupi,Renato,,,normal,RSSSF
 1981-0078,Uberlândia,Luiz Cláudio,,,normal,RSSSF
 1981-0078,Uberlândia,Marinho,,,normal,RSSSF
 1981-0078,Uberlândia,Nenê Ramos,,,normal,RSSSF
@@ -16299,54 +16299,54 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1981-0080,América-MG,Wagner Oliveira,,,normal,RSSSF
 1981-0080,Cruzeiro,Eudes,,,normal,RSSSF
 1981-0082,Tupi,Chicletes,,,normal,RSSSF
-1981-0085,Democrata-GV,Fausto,,,normal,RSSSF
-1981-0085,Cruzeiro,Nelinho,,,normal,RSSSF
-1981-0086,Uberaba,Alexandre,,,normal,RSSSF
-1981-0086,Uberaba,Binga,,,normal,RSSSF
-1981-0086,Uberaba,Toninho,,,normal,RSSSF
-1981-0087,Valeriodoce,Felipe,,,normal,RSSSF
-1981-0087,Valeriodoce,Luiz Antônio,,,normal,RSSSF
-1981-0087,Valeriodoce,Zé Luiz,,,normal,RSSSF
+1981-0086,Democrata-GV,Fausto,,,normal,RSSSF
+1981-0086,Cruzeiro,Nelinho,,,normal,RSSSF
+1981-0087,Uberaba,Alexandre,,,normal,RSSSF
+1981-0087,Uberaba,Binga,,,normal,RSSSF
+1981-0087,Uberaba,Toninho,,,normal,RSSSF
+1981-0088,Valeriodoce,Felipe,,,normal,RSSSF
+1981-0088,Valeriodoce,Luiz Antônio,,,normal,RSSSF
+1981-0088,Valeriodoce,Zé Luiz,,,normal,RSSSF
 1981-0089,Uberlândia,Maurinho,,,normal,RSSSF
-1981-0090,Guarani-MG,Jeremias,,,normal,RSSSF
-1981-0090,Caldense,Alexandrino,,,normal,RSSSF
-1981-0090,Caldense,Alfredo,,,normal,RSSSF
-1981-0091,Villa Nova-MG,Geraldo Touro,,,normal,RSSSF
-1981-0092,Cruzeiro,Vágner,,,normal,RSSSF
-1981-0092,Uberlândia,Nenê Ramos,,,normal,RSSSF
-1981-0093,Uberaba,Binga,,,normal,RSSSF
-1981-0093,Uberaba,Nino,,,normal,RSSSF
-1981-0094,América-MG,Giba,,,normal,RSSSF
-1981-0094,América-MG,Wagner Oliveira,,,normal,RSSSF
-1981-0094,Valeriodoce,Felipe,,,normal,RSSSF
-1981-0095,Atlético-MG,Alexandre,,,normal,RSSSF
-1981-0095,Atlético-MG,Fernando Roberto,,,normal,RSSSF
+1981-0090,Atlético-MG,Alexandre,,,normal,RSSSF
+1981-0090,Atlético-MG,Fernando Roberto,,,normal,RSSSF
+1981-0091,Guarani-MG,Jeremias,,,normal,RSSSF
+1981-0091,Caldense,Alexandrino,,,normal,RSSSF
+1981-0091,Caldense,Alfredo,,,normal,RSSSF
+1981-0092,Villa Nova-MG,Geraldo Touro,,,normal,RSSSF
+1981-0093,Cruzeiro,Vágner,,,normal,RSSSF
+1981-0093,Uberlândia,Nenê Ramos,,,normal,RSSSF
+1981-0094,Uberaba,Binga,,,normal,RSSSF
+1981-0094,Uberaba,Nino,,,normal,RSSSF
+1981-0095,América-MG,Giba,,,normal,RSSSF
+1981-0095,América-MG,Wagner Oliveira,,,normal,RSSSF
+1981-0095,Valeriodoce,Felipe,,,normal,RSSSF
 1981-0096,Atlético-MG,Éder Aleixo,,,normal,RSSSF
 1981-0097,Villa Nova-MG,Ernani,,,normal,RSSSF
 1981-0097,Villa Nova-MG,Natal,,,normal,RSSSF
 1981-0097,Esportiva Guaxupé,Micael,,,normal,RSSSF
 1981-0101,Cruzeiro,Eudes,,,normal,RSSSF
 1981-0102,Atlético-MG,Tita,,,normal,RSSSF
-1981-0103,Tupi,unknown scorer,,,normal,RSSSF
-1981-0105,Cruzeiro,Edmar,,,normal,RSSSF
-1981-0105,Cruzeiro,Nelinho,,,normal,RSSSF
+1981-0104,Guarani-MG,Félix,,,normal,RSSSF
+1981-0105,Esportiva Guaxupé,Nenê,,,normal,RSSSF
+1981-0105,Tupi,Chicletes,,,normal,RSSSF
+1981-0105,Tupi,Chicletes,,,normal,RSSSF
+1981-0105,Tupi,Lane,,,normal,RSSSF
+1981-0106,Uberaba,Binga,,,normal,RSSSF
 1981-0106,Uberaba,Cabeça,,,normal,RSSSF
-1981-0106,Uberaba,Celso Roberto,,,normal,RSSSF
-1981-0107,Guarani-MG,Félix,,,normal,RSSSF
-1981-0108,Esportiva Guaxupé,Nenê,,,normal,RSSSF
-1981-0108,Tupi,Chicletes,,,normal,RSSSF
-1981-0108,Tupi,Chicletes,,,normal,RSSSF
-1981-0108,Tupi,Lane,,,normal,RSSSF
-1981-0109,Uberaba,Binga,,,normal,RSSSF
-1981-0109,Uberaba,Cabeça,,,normal,RSSSF
-1981-0109,Uberaba,Toinzinho,,,normal,RSSSF
-1981-0109,Uberlândia,Paulo José,,,normal,RSSSF
-1981-0111,Cruzeiro,Carlos Alberto,,,normal,RSSSF
-1981-0111,Cruzeiro,Vagner,,,normal,RSSSF
-1981-0112,América-MG,Wagner Oliveira,,,normal,RSSSF
-1981-0112,Atlético-MG,Vaguinho,,,normal,RSSSF
-1981-0112,Atlético-MG,Vaguinho,,,normal,RSSSF
-1981-0112,Atlético-MG,Éder Aleixo,,,normal,RSSSF
+1981-0106,Uberaba,Toinzinho,,,normal,RSSSF
+1981-0106,Uberlândia,Paulo José,,,normal,RSSSF
+1981-0108,Cruzeiro,Carlos Alberto,,,normal,RSSSF
+1981-0108,Cruzeiro,Vagner,,,normal,RSSSF
+1981-0109,América-MG,Wagner Oliveira,,,normal,RSSSF
+1981-0109,Atlético-MG,Vaguinho,,,normal,RSSSF
+1981-0109,Atlético-MG,Vaguinho,,,normal,RSSSF
+1981-0109,Atlético-MG,Éder Aleixo,,,normal,RSSSF
+1981-0110,Tupi,unknown scorer,,,normal,RSSSF
+1981-0111,Cruzeiro,Edmar,,,normal,RSSSF
+1981-0111,Cruzeiro,Nelinho,,,normal,RSSSF
+1981-0112,Uberaba,Cabeça,,,normal,RSSSF
+1981-0112,Uberaba,Celso Roberto,,,normal,RSSSF
 1981-0114,Villa Nova-MG,Elísio,,,normal,RSSSF
 1981-0114,Villa Nova-MG,Jânio,,,normal,RSSSF
 1981-0114,América-MG,Wagner Oliveira,,,normal,RSSSF
@@ -16704,26 +16704,26 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1982-0146,Guarani-MG,Félix,,,normal,RSSSF
 1982-0147,Cruzeiro,Carlinhos,,,normal,RSSSF
 1982-0147,Uberaba,Simões,,,normal,RSSSF
-1982-0148,Villa Nova-MG,Cândido,,,normal,RSSSF
-1982-0149,Guarani-MG,Félix,,,normal,RSSSF
-1982-0149,Guarani-MG,Félix,,,normal,RSSSF
-1982-0149,Guarani-MG,Félix,,,normal,RSSSF
-1982-0149,Guarani-MG,Félix,,,normal,RSSSF
-1982-0149,Guarani-MG,Lucinho,,,normal,RSSSF
-1982-0151,Democrata-GV,Antônio Carlos,,,normal,RSSSF
-1982-0152,Uberaba,Cabeça,,,normal,RSSSF
-1982-0152,Uberaba,Cabeça,,,normal,RSSSF
-1982-0152,Uberaba,Simões,,,normal,RSSSF
-1982-0152,Uberaba,Zé Humberto,,,normal,RSSSF
-1982-0153,Cruzeiro,Mauro,,,normal,RSSSF
-1982-0155,Uberaba,Binga,,,normal,RSSSF
-1982-0156,Cruzeiro,Sávio,,,normal,RSSSF
-1982-0156,Cruzeiro,Tostão II,,,normal,RSSSF
-1982-0156,América-MG,Cláudio Barbosa,,,normal,RSSSF
-1982-0157,Atlético-MG,Éder Aleixo,,,normal,RSSSF
-1982-0157,Atlético-MG,Rômulo,,,normal,RSSSF
-1982-0158,Atlético-MG,Bira,,,normal,RSSSF
-1982-0158,Atlético-MG,Gabriel,,,normal,RSSSF
+1982-0149,Uberaba,Binga,,,normal,RSSSF
+1982-0150,Cruzeiro,Sávio,,,normal,RSSSF
+1982-0150,Cruzeiro,Tostão II,,,normal,RSSSF
+1982-0150,América-MG,Cláudio Barbosa,,,normal,RSSSF
+1982-0151,Atlético-MG,Éder Aleixo,,,normal,RSSSF
+1982-0151,Atlético-MG,Rômulo,,,normal,RSSSF
+1982-0152,Villa Nova-MG,Cândido,,,normal,RSSSF
+1982-0153,Guarani-MG,Félix,,,normal,RSSSF
+1982-0153,Guarani-MG,Félix,,,normal,RSSSF
+1982-0153,Guarani-MG,Félix,,,normal,RSSSF
+1982-0153,Guarani-MG,Félix,,,normal,RSSSF
+1982-0153,Guarani-MG,Lucinho,,,normal,RSSSF
+1982-0154,Atlético-MG,Bira,,,normal,RSSSF
+1982-0154,Atlético-MG,Gabriel,,,normal,RSSSF
+1982-0156,Democrata-GV,Antônio Carlos,,,normal,RSSSF
+1982-0157,Uberaba,Cabeça,,,normal,RSSSF
+1982-0157,Uberaba,Cabeça,,,normal,RSSSF
+1982-0157,Uberaba,Simões,,,normal,RSSSF
+1982-0157,Uberaba,Zé Humberto,,,normal,RSSSF
+1982-0158,Cruzeiro,Mauro,,,normal,RSSSF
 1982-0159,América-MG,Paulinho Kiss,,,normal,RSSSF
 1982-0161,Atlético-MG,Heleno,,,normal,RSSSF
 1982-0161,Atlético-MG,Marcus Vinícius,,,normal,RSSSF
@@ -16747,23 +16747,23 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1982-0171,Uberaba,Cabeça,,,normal,RSSSF
 1982-0171,Uberaba,Joãozinho,,,normal,RSSSF
 1982-0171,Democrata-GV,Antônio Carlos,,,normal,RSSSF
-1982-0172,Villa Nova-MG,Jefferson,,,normal,RSSSF
-1982-0172,Villa Nova-MG,Osmar,,,normal,RSSSF
-1982-0175,Villa Nova-MG,Cândido,,,normal,RSSSF
-1982-0176,Guarani-MG,Lucinho,,,normal,RSSSF
-1982-0176,Cruzeiro,Tostão II,,,normal,RSSSF
-1982-0177,Uberaba,Celso Sá,,,normal,RSSSF
-1982-0177,Uberlândia,Péricles,,,normal,RSSSF
-1982-0179,Uberaba,Binga,,,normal,RSSSF
-1982-0179,Uberaba,Hilton,,,normal,RSSSF
-1982-0179,Uberaba,Zé Roberto,,,normal,RSSSF
-1982-0179,Atlético-MG,Catatau,,,normal,RSSSF
-1982-0180,América-MG,Paulinho Kiss,,,normal,RSSSF
-1982-0181,Uberlândia,Péricles,,,normal,RSSSF
-1982-0182,Atlético-MG,Catatau,,,normal,RSSSF
-1982-0182,Atlético-MG,Marcus Vinícius,,,normal,RSSSF
-1982-0182,Atlético-MG,Nelinho,,,normal,RSSSF
-1982-0182,Atlético-MG,Rômulo,,,normal,RSSSF
+1982-0174,Uberaba,Binga,,,normal,RSSSF
+1982-0174,Uberaba,Hilton,,,normal,RSSSF
+1982-0174,Uberaba,Zé Roberto,,,normal,RSSSF
+1982-0174,Atlético-MG,Catatau,,,normal,RSSSF
+1982-0175,América-MG,Paulinho Kiss,,,normal,RSSSF
+1982-0176,Uberlândia,Péricles,,,normal,RSSSF
+1982-0177,Atlético-MG,Catatau,,,normal,RSSSF
+1982-0177,Atlético-MG,Marcus Vinícius,,,normal,RSSSF
+1982-0177,Atlético-MG,Nelinho,,,normal,RSSSF
+1982-0177,Atlético-MG,Rômulo,,,normal,RSSSF
+1982-0178,Villa Nova-MG,Jefferson,,,normal,RSSSF
+1982-0178,Villa Nova-MG,Osmar,,,normal,RSSSF
+1982-0180,Villa Nova-MG,Cândido,,,normal,RSSSF
+1982-0181,Guarani-MG,Lucinho,,,normal,RSSSF
+1982-0181,Cruzeiro,Tostão II,,,normal,RSSSF
+1982-0182,Uberaba,Celso Sá,,,normal,RSSSF
+1982-0182,Uberlândia,Péricles,,,normal,RSSSF
 1982-0183,Atlético-MG,Renato Queirós,,,normal,RSSSF
 1982-0183,Atlético-MG,Renato Queirós,,,normal,RSSSF
 1982-0183,Atlético-MG,Catatau,,,normal,RSSSF
@@ -16816,123 +16816,123 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1983-0004,Democrata-GV,Jairo,,,normal,RSSSF
 1983-0004,Valeriodoce,Roberto,,,normal,RSSSF
 1983-0004,Valeriodoce,Eduardo,,,normal,RSSSF
-1983-0006,Atlético-MG,Formiga,,,normal,RSSSF
-1983-0006,Atlético-MG,Formiga,,,normal,RSSSF
-1983-0006,Atlético-MG,Formiga,,,normal,RSSSF
-1983-0006,Atlético-MG,Rômulo,,,normal,RSSSF
-1983-0006,Uberaba,Nei,,,normal,RSSSF
-1983-0008,Democrata-SL,Ademar,,,normal,RSSSF
-1983-0008,Democrata-GV,Jairo,,,normal,RSSSF
-1983-0012,Atlético-MG,Paulinho Kiss,,,normal,RSSSF
-1983-0013,Uberlândia,Candinho,,,normal,RSSSF
-1983-0014,Villa Nova-MG,Celso,,,normal,RSSSF
-1983-0015,Guarani-MG,Gilson,,,normal,RSSSF
-1983-0015,Valeriodoce,Edvaldo,,,normal,RSSSF
-1983-0015,Valeriodoce,Manguinha,,,normal,RSSSF
-1983-0015,Valeriodoce,Naldo,,,normal,RSSSF
-1983-0016,Caldense,Alexandrino,,,normal,RSSSF
+1983-0007,Atlético-MG,Formiga,,,normal,RSSSF
+1983-0007,Atlético-MG,Formiga,,,normal,RSSSF
+1983-0007,Atlético-MG,Formiga,,,normal,RSSSF
+1983-0007,Atlético-MG,Rômulo,,,normal,RSSSF
+1983-0007,Uberaba,Nei,,,normal,RSSSF
+1983-0009,Democrata-SL,Ademar,,,normal,RSSSF
+1983-0009,Democrata-GV,Jairo,,,normal,RSSSF
+1983-0013,Atlético-MG,Paulinho Kiss,,,normal,RSSSF
+1983-0014,Uberlândia,Candinho,,,normal,RSSSF
+1983-0015,Villa Nova-MG,Celso,,,normal,RSSSF
+1983-0016,Guarani-MG,Gilson,,,normal,RSSSF
+1983-0016,Valeriodoce,Edvaldo,,,normal,RSSSF
+1983-0016,Valeriodoce,Manguinha,,,normal,RSSSF
+1983-0016,Valeriodoce,Naldo,,,normal,RSSSF
 1983-0017,Caldense,Alexandrino,,,normal,RSSSF
-1983-0017,Uberlândia,Geraldo Touro,,,normal,RSSSF
-1983-0018,Villa Nova-MG,Zé Carlos,,,normal,RSSSF
-1983-0019,Nacional Uberaba,Édson Shell,,,normal,RSSSF
-1983-0020,Atlético-MG,Paulinho Kiss,,,normal,RSSSF
-1983-0020,Atlético-MG,Paulinho Kiss,,,normal,RSSSF
-1983-0020,Atlético-MG,Reinaldo,,,normal,RSSSF
-1983-0021,Uberlândia,Geraldo Touro,,,normal,RSSSF
-1983-0021,Uberlândia,Geraldo Touro,,,normal,RSSSF
-1983-0023,Uberaba,Binga,,,normal,RSSSF
-1983-0024,Cruzeiro,Carlinhos,,,normal,RSSSF
-1983-0024,Cruzeiro,Joãozinho,,,normal,RSSSF
-1983-0024,Cruzeiro,Palhinha,,,normal,RSSSF
-1983-0024,Cruzeiro,Tostão II,,,normal,RSSSF
-1983-0025,Atlético-MG,Formiga,,,normal,RSSSF
-1983-0025,Valeriodoce,Jaiminho,,,normal,RSSSF
-1983-0026,Nacional Uberaba,Riva,,,normal,RSSSF
-1983-0026,Nacional Uberaba,Riva,,,normal,RSSSF
-1983-0026,Nacional Uberaba,Baco,,,normal,RSSSF
-1983-0026,Nacional Uberaba,Baía,,,normal,RSSSF
-1983-0026,Nacional Uberaba,Édson Shell,,,normal,RSSSF
-1983-0027,América-MG,Adilson,,,normal,RSSSF
-1983-0027,América-MG,Luiz Alberto,,,normal,RSSSF
-1983-0027,América-MG,Rogério,,,normal,RSSSF
-1983-0028,Atlético-MG,Éder Aleixo,,,normal,RSSSF
-1983-0031,Atlético-MG,Jorge Valença,,,normal,RSSSF
-1983-0031,Atlético-MG,Marcus Vinícius,,,normal,RSSSF
-1983-0031,Nacional Uberaba,Tepa,,,normal,RSSSF
-1983-0032,Villa Nova-MG,Elier,,,normal,RSSSF
-1983-0032,Villa Nova-MG,Nei,,,normal,RSSSF
-1983-0032,Villa Nova-MG,Serginho,,,normal,RSSSF
-1983-0032,Uberaba,Cacá,,,normal,RSSSF
-1983-0032,Uberaba,Osmar,,,normal,RSSSF
-1983-0032,Uberaba,Wellington,,,normal,RSSSF
-1983-0034,Atlético-MG,Reinaldo,,,normal,RSSSF
-1983-0034,Atlético-MG,Reinaldo,,,normal,RSSSF
-1983-0034,Atlético-MG,Reinaldo,,,normal,RSSSF
-1983-0034,Atlético-MG,Marcelo Oliveira,,,normal,RSSSF
-1983-0034,Atlético-MG,Nelinho,,,normal,RSSSF
-1983-0036,Nacional Uberaba,Lúcio,,,normal,RSSSF
-1983-0036,Democrata-SL,Rosemil,,,normal,RSSSF
-1983-0036,Democrata-SL,Rosemil,,,normal,RSSSF
-1983-0038,Valeriodoce,Luiz Carlos,,,normal,RSSSF
-1983-0038,Valeriodoce,Luiz Carlos,,,normal,RSSSF
-1983-0038,Valeriodoce,Zé Carlos,,,normal,RSSSF
-1983-0039,Uberlândia,Biro Biro,,,normal,RSSSF
-1983-0040,Cruzeiro,Edmar,,,normal,RSSSF
-1983-0040,Cruzeiro,Joãozinho,,,normal,RSSSF
-1983-0041,Democrata-GV,Dirceu,,,normal,RSSSF
-1983-0041,Uberaba,Cedenir,,,normal,RSSSF
-1983-0041,Uberaba,Cabeça,,,normal,RSSSF
-1983-0042,Villa Nova-MG,Osmar,,,normal,RSSSF
-1983-0042,Villa Nova-MG,Rubens,,,normal,RSSSF
-1983-0042,Nacional Uberaba,Tepa,,,normal,RSSSF
-1983-0042,Nacional Uberaba,Tepa,,,normal,RSSSF
-1983-0043,Democrata-SL,Batata,,,normal,RSSSF
-1983-0043,Valeriodoce,Manguinha,,,normal,RSSSF
-1983-0045,Caldense,Gilbertinho,,,normal,RSSSF
-1983-0045,Guarani-MG,Gilson,,,normal,RSSSF
-1983-0045,Guarani-MG,Chicão,,,normal,RSSSF
-1983-0046,Uberlândia,Gilmar,,,normal,RSSSF
-1983-0046,Uberlândia,Luiz Carlos,,,normal,RSSSF
-1983-0047,Uberaba,Binga,,,normal,RSSSF
-1983-0047,América-MG,Almir,,,normal,RSSSF
+1983-0018,Caldense,Alexandrino,,,normal,RSSSF
+1983-0018,Uberlândia,Geraldo Touro,,,normal,RSSSF
+1983-0019,Villa Nova-MG,Zé Carlos,,,normal,RSSSF
+1983-0020,Nacional Uberaba,Édson Shell,,,normal,RSSSF
+1983-0021,Atlético-MG,Paulinho Kiss,,,normal,RSSSF
+1983-0021,Atlético-MG,Paulinho Kiss,,,normal,RSSSF
+1983-0021,Atlético-MG,Reinaldo,,,normal,RSSSF
+1983-0022,Uberlândia,Geraldo Touro,,,normal,RSSSF
+1983-0022,Uberlândia,Geraldo Touro,,,normal,RSSSF
+1983-0024,Uberaba,Binga,,,normal,RSSSF
+1983-0025,Cruzeiro,Carlinhos,,,normal,RSSSF
+1983-0025,Cruzeiro,Joãozinho,,,normal,RSSSF
+1983-0025,Cruzeiro,Palhinha,,,normal,RSSSF
+1983-0025,Cruzeiro,Tostão II,,,normal,RSSSF
+1983-0026,Atlético-MG,Formiga,,,normal,RSSSF
+1983-0026,Valeriodoce,Jaiminho,,,normal,RSSSF
+1983-0027,Nacional Uberaba,Riva,,,normal,RSSSF
+1983-0027,Nacional Uberaba,Riva,,,normal,RSSSF
+1983-0027,Nacional Uberaba,Baco,,,normal,RSSSF
+1983-0027,Nacional Uberaba,Baía,,,normal,RSSSF
+1983-0027,Nacional Uberaba,Édson Shell,,,normal,RSSSF
+1983-0028,América-MG,Adilson,,,normal,RSSSF
+1983-0028,América-MG,Luiz Alberto,,,normal,RSSSF
+1983-0028,América-MG,Rogério,,,normal,RSSSF
+1983-0029,Atlético-MG,Éder Aleixo,,,normal,RSSSF
+1983-0032,Atlético-MG,Jorge Valença,,,normal,RSSSF
+1983-0032,Atlético-MG,Marcus Vinícius,,,normal,RSSSF
+1983-0032,Nacional Uberaba,Tepa,,,normal,RSSSF
+1983-0033,Villa Nova-MG,Elier,,,normal,RSSSF
+1983-0033,Villa Nova-MG,Nei,,,normal,RSSSF
+1983-0033,Villa Nova-MG,Serginho,,,normal,RSSSF
+1983-0033,Uberaba,Cacá,,,normal,RSSSF
+1983-0033,Uberaba,Osmar,,,normal,RSSSF
+1983-0033,Uberaba,Wellington,,,normal,RSSSF
+1983-0035,Atlético-MG,Reinaldo,,,normal,RSSSF
+1983-0035,Atlético-MG,Reinaldo,,,normal,RSSSF
+1983-0035,Atlético-MG,Reinaldo,,,normal,RSSSF
+1983-0035,Atlético-MG,Marcelo Oliveira,,,normal,RSSSF
+1983-0035,Atlético-MG,Nelinho,,,normal,RSSSF
+1983-0037,Nacional Uberaba,Lúcio,,,normal,RSSSF
+1983-0037,Democrata-SL,Rosemil,,,normal,RSSSF
+1983-0037,Democrata-SL,Rosemil,,,normal,RSSSF
+1983-0039,Valeriodoce,Luiz Carlos,,,normal,RSSSF
+1983-0039,Valeriodoce,Luiz Carlos,,,normal,RSSSF
+1983-0039,Valeriodoce,Zé Carlos,,,normal,RSSSF
+1983-0040,Uberlândia,Biro Biro,,,normal,RSSSF
+1983-0041,Cruzeiro,Edmar,,,normal,RSSSF
+1983-0041,Cruzeiro,Joãozinho,,,normal,RSSSF
+1983-0042,Democrata-GV,Dirceu,,,normal,RSSSF
+1983-0042,Uberaba,Cedenir,,,normal,RSSSF
+1983-0042,Uberaba,Cabeça,,,normal,RSSSF
+1983-0043,Villa Nova-MG,Osmar,,,normal,RSSSF
+1983-0043,Villa Nova-MG,Rubens,,,normal,RSSSF
+1983-0043,Nacional Uberaba,Tepa,,,normal,RSSSF
+1983-0043,Nacional Uberaba,Tepa,,,normal,RSSSF
+1983-0044,Democrata-SL,Batata,,,normal,RSSSF
+1983-0044,Valeriodoce,Manguinha,,,normal,RSSSF
+1983-0046,Caldense,Gilbertinho,,,normal,RSSSF
+1983-0046,Guarani-MG,Gilson,,,normal,RSSSF
+1983-0046,Guarani-MG,Chicão,,,normal,RSSSF
+1983-0047,Uberlândia,Gilmar,,,normal,RSSSF
+1983-0047,Uberlândia,Luiz Carlos,,,normal,RSSSF
+1983-0048,Uberaba,Binga,,,normal,RSSSF
 1983-0048,América-MG,Almir,,,normal,RSSSF
-1983-0048,América-MG,Almir,,,normal,RSSSF
-1983-0049,Guarani-MG,Gilson,,,normal,RSSSF
-1983-0049,Uberaba,Ilton,,,normal,RSSSF
-1983-0050,Valeriodoce,Zé Carlos,,,normal,RSSSF
-1983-0050,Villa Nova-MG,Osmar,,,normal,RSSSF
-1983-0051,Cruzeiro,Tostão II,,,normal,RSSSF
-1983-0052,Uberaba,Elier,,,normal,RSSSF
-1983-0052,Uberaba,Ilton,,,normal,RSSSF
-1983-0052,Uberaba,Ivanildo,,,normal,RSSSF
-1983-0053,Villa Nova-MG,Wellington,,,normal,RSSSF
-1983-0053,Cruzeiro,Orlando,,,normal,RSSSF
-1983-0054,Uberlândia,Geraldo Touro,,,normal,RSSSF
-1983-0054,Uberlândia,Geraldo Touro,,,normal,RSSSF
-1983-0054,Uberlândia,Geraldo Touro,,,normal,RSSSF
-1983-0054,Uberlândia,Maurinho,,,normal,RSSSF
-1983-0054,Uberlândia,Maurinho,,,normal,RSSSF
-1983-0054,Uberlândia,Gilmar,,,normal,RSSSF
-1983-0056,Nacional Uberaba,Givaldo,,,normal,RSSSF
-1983-0056,Nacional Uberaba,Sabará,,,normal,RSSSF
-1983-0057,Cruzeiro,Tostão II,,,normal,RSSSF
-1983-0058,América-MG,Adilson,,,normal,RSSSF
-1983-0059,Democrata-SL,Serginho,,,normal,RSSSF
-1983-0059,Villa Nova-MG,Tite,,,normal,RSSSF
-1983-0060,Democrata-GV,Jairo,,,normal,RSSSF
-1983-0061,Nacional Uberaba,Tepa,,,normal,RSSSF
-1983-0061,Nacional Uberaba,Tepa,,,normal,RSSSF
-1983-0061,Nacional Uberaba,Baco,,,normal,RSSSF
+1983-0049,América-MG,Almir,,,normal,RSSSF
+1983-0049,América-MG,Almir,,,normal,RSSSF
+1983-0050,Guarani-MG,Gilson,,,normal,RSSSF
+1983-0050,Uberaba,Ilton,,,normal,RSSSF
+1983-0051,Valeriodoce,Zé Carlos,,,normal,RSSSF
+1983-0051,Villa Nova-MG,Osmar,,,normal,RSSSF
+1983-0052,Cruzeiro,Tostão II,,,normal,RSSSF
+1983-0053,Uberaba,Elier,,,normal,RSSSF
+1983-0053,Uberaba,Ilton,,,normal,RSSSF
+1983-0053,Uberaba,Ivanildo,,,normal,RSSSF
+1983-0054,Villa Nova-MG,Wellington,,,normal,RSSSF
+1983-0054,Cruzeiro,Orlando,,,normal,RSSSF
+1983-0055,Uberlândia,Geraldo Touro,,,normal,RSSSF
+1983-0055,Uberlândia,Geraldo Touro,,,normal,RSSSF
+1983-0055,Uberlândia,Geraldo Touro,,,normal,RSSSF
+1983-0055,Uberlândia,Maurinho,,,normal,RSSSF
+1983-0055,Uberlândia,Maurinho,,,normal,RSSSF
+1983-0055,Uberlândia,Gilmar,,,normal,RSSSF
+1983-0057,Nacional Uberaba,Givaldo,,,normal,RSSSF
+1983-0057,Nacional Uberaba,Sabará,,,normal,RSSSF
+1983-0058,Cruzeiro,Tostão II,,,normal,RSSSF
+1983-0059,América-MG,Adilson,,,normal,RSSSF
+1983-0060,Democrata-SL,Serginho,,,normal,RSSSF
+1983-0060,Villa Nova-MG,Tite,,,normal,RSSSF
 1983-0061,Democrata-GV,Jairo,,,normal,RSSSF
-1983-0062,Uberaba,Ilton,,,normal,RSSSF
-1983-0063,América-MG,Adilson,,,normal,RSSSF
-1983-0063,América-MG,Almir,,,normal,RSSSF
-1983-0063,América-MG,Zezinho,,,normal,RSSSF
-1983-0063,Caldense,Miro,,,normal,RSSSF
-1983-0065,Democrata-SL,Toninho,,,normal,RSSSF
-1983-0065,Guarani-MG,Gilson,,,normal,RSSSF
-1983-0065,Guarani-MG,Lucinho,,,normal,RSSSF
-1983-0066,Caldense,Serginho,,,normal,RSSSF
+1983-0062,Nacional Uberaba,Tepa,,,normal,RSSSF
+1983-0062,Nacional Uberaba,Tepa,,,normal,RSSSF
+1983-0062,Nacional Uberaba,Baco,,,normal,RSSSF
+1983-0062,Democrata-GV,Jairo,,,normal,RSSSF
+1983-0063,Uberaba,Ilton,,,normal,RSSSF
+1983-0064,América-MG,Adilson,,,normal,RSSSF
+1983-0064,América-MG,Almir,,,normal,RSSSF
+1983-0064,América-MG,Zezinho,,,normal,RSSSF
+1983-0064,Caldense,Miro,,,normal,RSSSF
+1983-0066,Democrata-SL,Toninho,,,normal,RSSSF
+1983-0066,Guarani-MG,Gilson,,,normal,RSSSF
+1983-0066,Guarani-MG,Lucinho,,,normal,RSSSF
+1983-0067,Caldense,Serginho,,,normal,RSSSF
 1983-0068,América-MG,Zezinho,,,normal,RSSSF
 1983-0069,Cruzeiro,Edmar,,,normal,RSSSF
 1983-0069,Cruzeiro,Edmar,,,normal,RSSSF
@@ -17662,43 +17662,43 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1985-0049,América-MG,Adílson,,,normal,RSSSF
 1985-0049,América-MG,Almir,,,normal,RSSSF
 1985-0051,América-MG,Colatina,,,normal,RSSSF
-1985-0053,Villa Nova-MG,Emerson,,,normal,RSSSF
-1985-0053,Atlético-MG,Vito Capucho,,,normal,RSSSF
-1985-0053,Atlético-MG,Edvaldo,,,normal,RSSSF
-1985-0054,Valeriodoce,unknown scorer,,,normal,RSSSF
-1985-0055,Nacional Uberaba,unknown scorer,,,normal,RSSSF
-1985-0060,Fabril,unknown scorer,,,normal,RSSSF
-1985-0062,Nacional Uberaba,unknown scorer,,,normal,RSSSF
-1985-0065,Democrata-SL,unknown scorer,,,normal,RSSSF
-1985-0068,Fabril,unknown scorer,,,normal,RSSSF
-1985-0070,Nacional Uberaba,Pintinho,,,normal,RSSSF
-1985-0074,Democrata-GV,unknown scorer,,,normal,RSSSF
-1985-0077,América-MG,Marquinhos,,,normal,RSSSF
-1985-0079,Nacional Uberaba,Tonhão,,,normal,RSSSF
-1985-0081,Cruzeiro,Tostão II,,,normal,RSSSF
-1985-0081,Cruzeiro,Tostão II,,,normal,RSSSF
-1985-0081,Cruzeiro,Mirandinha,,,normal,RSSSF
+1985-0052,Villa Nova-MG,Emerson,,,normal,RSSSF
+1985-0052,Atlético-MG,Vito Capucho,,,normal,RSSSF
+1985-0052,Atlético-MG,Edvaldo,,,normal,RSSSF
+1985-0053,Nacional Uberaba,unknown scorer,,,normal,RSSSF
+1985-0055,Fabril,unknown scorer,,,normal,RSSSF
+1985-0057,Nacional Uberaba,unknown scorer,,,normal,RSSSF
+1985-0060,Democrata-SL,unknown scorer,,,normal,RSSSF
+1985-0063,Fabril,unknown scorer,,,normal,RSSSF
+1985-0065,Nacional Uberaba,Pintinho,,,normal,RSSSF
+1985-0069,Democrata-GV,unknown scorer,,,normal,RSSSF
+1985-0072,América-MG,Marquinhos,,,normal,RSSSF
+1985-0074,Nacional Uberaba,Tonhão,,,normal,RSSSF
+1985-0076,Cruzeiro,Tostão II,,,normal,RSSSF
+1985-0076,Cruzeiro,Tostão II,,,normal,RSSSF
+1985-0076,Cruzeiro,Mirandinha,,,normal,RSSSF
+1985-0076,Cruzeiro,Edu Lima,,,normal,RSSSF
+1985-0076,Uberaba,Zé Humberto,,,normal,RSSSF
+1985-0076,Uberaba,Toinzinho,,,normal,RSSSF
+1985-0078,Uberlândia,unknown scorer,,,normal,RSSSF
+1985-0079,Villa Nova-MG,Felipe,,,normal,RSSSF
+1985-0081,Cruzeiro,Orlando,,,normal,RSSSF
 1985-0081,Cruzeiro,Edu Lima,,,normal,RSSSF
-1985-0081,Uberaba,Zé Humberto,,,normal,RSSSF
-1985-0081,Uberaba,Toinzinho,,,normal,RSSSF
-1985-0083,Uberlândia,unknown scorer,,,normal,RSSSF
-1985-0084,Villa Nova-MG,Felipe,,,normal,RSSSF
-1985-0086,Cruzeiro,Orlando,,,normal,RSSSF
-1985-0086,Cruzeiro,Edu Lima,,,normal,RSSSF
-1985-0087,Tupi,unknown scorer,,,normal,RSSSF
-1985-0090,Guarani-MG,unknown scorer,,,normal,RSSSF
-1985-0091,Atlético-MG,Everton,,,normal,RSSSF
-1985-0091,Atlético-MG,Everton,,,normal,RSSSF
-1985-0091,Atlético-MG,Edvaldo,,,normal,RSSSF
-1985-0092,Atlético-MG,Everton,,,normal,RSSSF
-1985-0094,Villa Nova-MG,Felipe,,,normal,RSSSF
-1985-0098,Valeriodoce,Claudinho,,,normal,RSSSF
-1985-0098,Cruzeiro,Eduardo,,,normal,RSSSF
-1985-0098,Cruzeiro,Geraldão,,,normal,RSSSF
-1985-0099,Cruzeiro,Mirandinha,,,normal,RSSSF
-1985-0099,Atlético-MG,Nelinho,,,normal,RSSSF
-1985-0099,Atlético-MG,Everton,,,normal,RSSSF
-1985-0099,Atlético-MG,Edvaldo,,,normal,RSSSF
+1985-0082,Tupi,unknown scorer,,,normal,RSSSF
+1985-0085,Guarani-MG,unknown scorer,,,normal,RSSSF
+1985-0086,Atlético-MG,Everton,,,normal,RSSSF
+1985-0086,Atlético-MG,Everton,,,normal,RSSSF
+1985-0086,Atlético-MG,Edvaldo,,,normal,RSSSF
+1985-0087,Atlético-MG,Everton,,,normal,RSSSF
+1985-0091,Valeriodoce,unknown scorer,,,normal,RSSSF
+1985-0095,Cruzeiro,Mirandinha,,,normal,RSSSF
+1985-0095,Atlético-MG,Nelinho,,,normal,RSSSF
+1985-0095,Atlético-MG,Everton,,,normal,RSSSF
+1985-0095,Atlético-MG,Edvaldo,,,normal,RSSSF
+1985-0096,Villa Nova-MG,Felipe,,,normal,RSSSF
+1985-0099,Valeriodoce,Claudinho,,,normal,RSSSF
+1985-0099,Cruzeiro,Eduardo,,,normal,RSSSF
+1985-0099,Cruzeiro,Geraldão,,,normal,RSSSF
 1985-0100,Atlético-MG,Marquinhos,,,normal,RSSSF
 1985-0100,Atlético-MG,Sérgio Araújo,,,normal,RSSSF
 1985-0101,Cruzeiro,Orlando,,,normal,RSSSF
@@ -17786,23 +17786,23 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1985-0185,América-MG,Mateus,,,normal,RSSSF
 1985-0185,Cruzeiro,Edu Lima,,,normal,RSSSF
 1985-0185,Cruzeiro,Robson,,,normal,RSSSF
-1985-0186,Atlético-MG,Batista,,,normal,RSSSF
-1985-0186,América-MG,Marcelo Oliveira,,,normal,RSSSF
-1985-0188,Cruzeiro,Mirandinha,,,normal,RSSSF
-1985-0188,Cruzeiro,Mirandinha,,,normal,RSSSF
-1985-0188,Tupi,Nequinha,,,normal,RSSSF
-1985-0189,América-MG,Adílson,,,normal,RSSSF
-1985-0189,América-MG,Teófilo,,,normal,RSSSF
+1985-0186,Atlético-MG,Everton,,,normal,RSSSF
+1985-0186,Atlético-MG,Sergio Araújo,,,normal,RSSSF
+1985-0186,Atlético-MG,Sergio Araújo,,,normal,RSSSF
+1985-0187,Atlético-MG,Batista,,,normal,RSSSF
+1985-0187,América-MG,Marcelo Oliveira,,,normal,RSSSF
+1985-0189,Tupi,Ricardo Strade,,,normal,RSSSF
 1985-0190,Atlético-MG,Everton,,,normal,RSSSF
-1985-0190,Atlético-MG,Sergio Araújo,,,normal,RSSSF
-1985-0190,Atlético-MG,Sergio Araújo,,,normal,RSSSF
-1985-0191,Tupi,Ricardo Strade,,,normal,RSSSF
-1985-0192,Atlético-MG,Everton,,,normal,RSSSF
-1985-0192,Cruzeiro,Mirandinha,,,normal,RSSSF
-1985-0193,Tupi,Sidnei,,,normal,RSSSF
-1985-0194,América-MG,Almir,,,normal,RSSSF
-1985-0194,Atlético-MG,Everton,,,normal,RSSSF
-1985-0194,Atlético-MG,Edvaldo,,,normal,RSSSF
+1985-0190,Cruzeiro,Mirandinha,,,normal,RSSSF
+1985-0192,Tupi,Sidnei,,,normal,RSSSF
+1985-0193,América-MG,Almir,,,normal,RSSSF
+1985-0193,Atlético-MG,Everton,,,normal,RSSSF
+1985-0193,Atlético-MG,Edvaldo,,,normal,RSSSF
+1985-0194,Cruzeiro,Mirandinha,,,normal,RSSSF
+1985-0194,Cruzeiro,Mirandinha,,,normal,RSSSF
+1985-0194,Tupi,Nequinha,,,normal,RSSSF
+1985-0195,América-MG,Adílson,,,normal,RSSSF
+1985-0195,América-MG,Teófilo,,,normal,RSSSF
 1985-0197,Atlético-MG,Nelinho,,,normal,RSSSF
 1985-0201,Cruzeiro,Aílton,,,normal,RSSSF
 1985-0201,Uberlândia,Péricles,,,normal,RSSSF
@@ -17956,12 +17956,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1986-0118,Caldense,Magu,,,normal,RSSSF
 1986-0118,Caldense,Careca,,,normal,RSSSF
 1986-0118,Caldense,Careca,,,normal,RSSSF
-1986-0121,Villa Nova-MG,Jânio,,,normal,RSSSF
-1986-0121,Villa Nova-MG,Adilson,,,normal,RSSSF
-1986-0121,Tupi,Ademir,,,normal,RSSSF
-1986-0121,Tupi,Arildo,,,normal,RSSSF
-1986-0126,Atlético-MG,Nelinho,,,normal,RSSSF
-1986-0126,Atlético-MG,Nunes,,,normal,RSSSF
+1986-0121,Atlético-MG,Nelinho,,,normal,RSSSF
+1986-0121,Atlético-MG,Nunes,,,normal,RSSSF
+1986-0122,Villa Nova-MG,Jânio,,,normal,RSSSF
+1986-0122,Villa Nova-MG,Adilson,,,normal,RSSSF
+1986-0122,Tupi,Ademir,,,normal,RSSSF
+1986-0122,Tupi,Arildo,,,normal,RSSSF
 1986-0127,América-MG,Tepa,,,normal,RSSSF
 1986-0127,América-MG,Tita,,,normal,RSSSF
 1986-0127,Guarani-MG,Weber,,,normal,RSSSF

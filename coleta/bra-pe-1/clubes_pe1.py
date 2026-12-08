@@ -33,9 +33,12 @@ GENERICOS = r"(?:ec|fc|sc|ac|aa|ad|cs|ca|se|ge|cr|ae|aec|ser|sad|saf|esporte clu
 MANUAL_DB: dict[str, tuple[str, str]] = {
     "3333": ("J.Malucelli", "o ogol escreve 'JMalucelli'; é o J. Malucelli do banco (Série A 2000)"),
     "24836": ("Novorizontino", "Grêmio Novorizontino (2010-); o banco separou o GE Novorizontino (1973-1999) em 20/11/2026"),
+    "18915": ("Ferroviário do Recife", "Clube Ferroviário do Recife (1928): o mesmo clube da Série B de 1971 e 1972 do banco; "
+                                       "antes um 2º cadastro, \"Ferroviário Recife\" (BRAPE1-002, CL4-007)"),
 }
 # código do ogol -> nome de exibição de clube novo (quando o nome curto do ogol não serve ou confunde), com o motivo
 MANUAL_NOVO: dict[str, tuple[str, str]] = {
+    '3412': ('1º de Maio de Petrolina', '"1° de Maio" (sinal de grau) no ogol: o de Petrolina, não o 1º de Maio de Benguela do banco; troca de nome com o ok do Guilherme em 04/12/2026'),
     "68358": ("Corinthians Prudente", "EC Corinthians de Presidente Prudente (1996): não é o Corinthians paulistano do banco"),
     "45210": ("Maringá", "Maringá FC fundado em 2010 (Copa do Brasil 2025): não é o GE Maringá do banco"),
     "241210": ("Maringá FC 1995", "Maringá FC fundado em 1995 (Copa do Brasil 1997): outro clube, nome como no ogol"),
@@ -191,7 +194,8 @@ def exibicao() -> dict[str, dict]:
     for i, f in fs.items():
         if i in reg and i not in MANUAL_DB and i not in MANUAL_NOVO:   # nome já dado antes (em qualquer coleta): não muda mais
             r = reg[i]
-            saida[i] = {"clube": r["clube"], "uf": r["uf"], "cidade": r["cidade"], "no_banco": r["clube"] in banco(),
+            saida[i] = {"clube": r["clube"], "uf": r["uf"],
+                        "cidade": registro.FICHA_COMUM.get(i, ({}, ""))[0].get("cidade") or r["cidade"], "no_banco": r["clube"] in banco(),
                         "nome_completo": f.get("nome_completo")}
             continue
         nb = _no_banco(f)
