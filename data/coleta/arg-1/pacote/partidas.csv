@@ -854,7 +854,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1911-0070,1911,Fase única,,28,1911-11-19,,Quilmes,Racing Club,2,5,,,,,,,RSSSF,rsssf:arg11:242,,
 1911-0071,1911,Fase única,,28,1911-11-19,,Porteño,Belgrano Athletic,,,,,wo,,,,RSSSF,rsssf:arg11:243,,W.O.: vitória do Porteño (a tabela conta a vitória sem gols); Belgrano Athletic withdrew
 1911-0072,1911,Fase única,,29,1911-11-26,,Racing Club,Gimnasia de Buenos Aires,2,0,,,,,,,RSSSF,rsssf:arg11:248,,
-1911-0073,1911,Desempate do título,,29,1911-11-26,,Alumni,Porteño,2,1,,,,Estádio do Gimnasia de Buenos Aires,,,RSSSF,rsssf:arg11:285,,at Gimnasia y Esgrima BA
+1911-0073,1911,Desempate do título,,,1911-11-26,,Alumni,Porteño,2,1,,,,Estádio do Gimnasia de Buenos Aires,,,RSSSF,rsssf:arg11:285,,at Gimnasia y Esgrima BA
 1912-asociacion-0001,1912 Asociación,Fase única,,1,1912-04-14,,Racing Club,Belgrano Athletic,1,1,,,,,,,RSSSF,rsssf:arg12:30,,
 1912-asociacion-0002,1912 Asociación,Fase única,,2,1912-04-21,,Estudiantes de Buenos Aires,Belgrano Athletic,3,4,,,,,,,RSSSF,rsssf:arg12:41,,
 1912-asociacion-0003,1912 Asociación,Fase única,,4,1912-05-12,,Belgrano Athletic,San Isidro,1,3,,,,,,,RSSSF,rsssf:arg12:62,,
@@ -942,8 +942,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1912-federacion-0054,1912 Federación,Fase única,,17,1912-11-17,,Porteño,Gimnasia de Buenos Aires,1,0,,,,Estádio do Independiente,,,RSSSF,rsssf:arg12:292,,at Independiente (Ave)
 1912-federacion-0055,1912 Federación,Fase única,,18,1912-12-01,,Argentino de Quilmes,Estudiantes,2,3,,,,,,,RSSSF,rsssf:arg12:295,,
 1912-federacion-0056,1912 Federación,Fase única,,19,1912-12-08,,Independiente,Argentino de Quilmes,5,0,,,,,,,RSSSF,rsssf:arg12:298,,
-1912-federacion-0057,1912 Federación,Desempate do título,,19,1912-12-22,,Porteño,Independiente,,,,,abd,Estádio do Gimnasia de Buenos Aires,,,RSSSF,rsssf:arg12:306,P. Rithner / Lloveras,"abandonado ou suspenso; não vale na tabela; at Gimnasia y Esgrima BUE, abandoned at 1:1 in 87"
-1912-federacion-0058,1912 Federación,Desempate do título,,19,1912-12-23,,Porteño,Independiente,,,,,wo,,,,RSSSF,rsssf:arg12:309,,W.O.: vitória do Porteño (a tabela conta a vitória sem gols); awarded wp:lp; jogo repetido (o primeiro foi suspenso)
+1912-federacion-0057,1912 Federación,Desempate do título,,,1912-12-22,,Porteño,Independiente,,,,,abd,Estádio do Gimnasia de Buenos Aires,,,RSSSF,rsssf:arg12:306,P. Rithner / Lloveras,"abandonado ou suspenso; não vale na tabela; at Gimnasia y Esgrima BUE, abandoned at 1:1 in 87"
+1912-federacion-0058,1912 Federación,Desempate do título,,,1912-12-23,,Porteño,Independiente,,,,,wo,,,,RSSSF,rsssf:arg12:309,,W.O.: vitória do Porteño (a tabela conta a vitória sem gols); awarded wp:lp; jogo repetido (o primeiro foi suspenso)
 1913-asociacion-0001,1913 Asociación,Primeira fase,,,1913-04-13,,Belgrano Athletic,Quilmes,3,2,,,,,,,RSSSF,rsssf:arg13:37,,jogo interzonal
 1913-asociacion-0002,1913 Asociación,Primeira fase,B,,1913-04-13,,Estudiantil Porteño,Boca Juniors,2,4,,,,,,,RSSSF,rsssf:arg13:38,,
 1913-asociacion-0003,1913 Asociación,Primeira fase,C,,1913-04-13,,Ferro Carril Oeste,Riachuelo,1,1,,,,,,,RSSSF,rsssf:arg13:39,,
@@ -5188,7 +5188,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1925-asociacion-0234,1925 Asociación,Fase única,,31,1926-01-10,,Argentinos Juniors,El Porvenir,,,,,wo,,,,RSSSF,rsssf:arg25:483,,W.O.: vitória do El Porvenir (a tabela conta a vitória sem gols)
 1925-asociacion-0235,1925 Asociación,Fase única,,31,1926-01-10,,Sportivo Barracas,All Boys,,,,,wo,,,,RSSSF,rsssf:arg25:484,,W.O.: vitória do Sportivo Barracas (a tabela conta a vitória sem gols)
 1925-asociacion-0236,1925 Asociación,Fase única,,32,1925-06-29,,Colegiales,Nueva Chicago,2,3,,,,,,,RSSSF,rsssf:arg25:490,,"Suspended at 73; continued on Jun 29, 1926"
-1925-asociacion-0237,1925 Asociación,Desempate do título,,32,1925-08-22,,Huracán,Nueva Chicago,1,1,,,,Estádio do Sportivo Barracas,,,RSSSF,rsssf:arg25:562,,at Sportivo Barracas
+1925-asociacion-0237,1925 Asociación,Desempate do título,,,1925-08-22,,Huracán,Nueva Chicago,1,1,,,,Estádio do Sportivo Barracas,,,RSSSF,rsssf:arg25:562,,at Sportivo Barracas
 1925-amateurs-0001,1925 Amateurs,Fase única,,1,1925-04-05,,River Plate,Estudiantil Porteño,2,0,,,,,,,RSSSF,rsssf:arg25:671,,
 1925-amateurs-0002,1925 Amateurs,Fase única,,1,1925-04-05,,Banfield,Lanús,1,4,,,,,,,RSSSF,rsssf:arg25:673,,
 1925-amateurs-0003,1925 Amateurs,Fase única,,1,1925-04-05,,Liberal Argentino,Excursionistas,0,0,,,,,,,RSSSF,rsssf:arg25:674,,
@@ -6597,8 +6597,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1927-0560,1927,Fase única,,33,1928-01-15,,Independiente,Almagro,4,0,,,,,,,RSSSF,rsssf:arg27:953,,
 1927-0561,1927,Fase única,,33,1928-01-29,,San Lorenzo,Sportivo Barracas,3,0,,,,,,,RSSSF,rsssf:arg27:956,,
 1927-0562,1927,Fase única,,33,1928-02-05,,Estudiantil Porteño,Excursionistas,1,1,,,,,,,RSSSF,rsssf:arg27:958,,
-1927-0563,1927,Desempate do rebaixamento,,33,1927-04-05,,Defensores de Belgrano,Tigre,1,1,,,,Estádio do Sportivo Barracas,,,RSSSF,rsssf:arg27:966,,at Sportivo Barracas
-1927-0564,1927,Desempate do rebaixamento,,33,1927-04-08,,Defensores de Belgrano,Tigre,1,0,,,,Estádio do Sportivo Barracas,,,RSSSF,rsssf:arg27:969,,at Sportivo Barracas
+1927-0563,1927,Desempate do rebaixamento,,,1927-04-05,,Defensores de Belgrano,Tigre,1,1,,,,Estádio do Sportivo Barracas,,,RSSSF,rsssf:arg27:966,,at Sportivo Barracas
+1927-0564,1927,Desempate do rebaixamento,,,1927-04-08,,Defensores de Belgrano,Tigre,1,0,,,,Estádio do Sportivo Barracas,,,RSSSF,rsssf:arg27:969,,at Sportivo Barracas
 1928-0001,1928,Fase única,,1,1928-04-15,,Huracán,Quilmes,0,0,,,,,,,RSSSF,rsssf:arg28:99,,
 1928-0002,1928,Fase única,,1,1928-04-15,,Racing Club,San Fernando,3,0,,,,,,,RSSSF,rsssf:arg28:100,,
 1928-0003,1928,Fase única,,1,1928-04-15,,Excursionistas,Boca Juniors,0,0,,,,,,,RSSSF,rsssf:arg28:101,,
@@ -7516,11 +7516,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1929-0284,1929,Primeira fase,EVEN,17,1930-01-12,,Argentino de Lomas,Vélez Sarsfield,1,2,,,,,,,RSSSF,rsssf:arg29:527,,
 1929-0285,1929,Primeira fase,EVEN,17,1930-01-12,,Chacarita Juniors,Argentinos Juniors,1,0,,,,,,,RSSSF,rsssf:arg29:528,,
 1929-0286,1929,Primeira fase,EVEN,17,1930-01-12,,Estudiantil Porteño,Independiente,0,0,,,,,,,RSSSF,rsssf:arg29:529,,
-1929-0287,1929,Disputa do 3º lugar,,17,1930-02-09,,River Plate,San Lorenzo,,,,,wo,Estádio do Racing Club,,,RSSSF,rsssf:arg29:570,,W.O.: vitória do River Plate (a tabela conta a vitória sem gols); at Racing Club San Lorenzo de Almagro forfeited
-1929-0288,1929,Desempate do título,,17,1930-01-19,,Boca Juniors,San Lorenzo,2,2,,,,Estádio do River Plate,,,RSSSF,rsssf:arg29:557,,at River Plate
-1929-0289,1929,Desempate do título,,17,1930-01-26,,Boca Juniors,San Lorenzo,2,2,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg29:560,,at Racing Club
-1929-0290,1929,Desempate do título,,17,1930-02-02,,Boca Juniors,San Lorenzo,3,1,,,,Estádio do River Plate,,,RSSSF,rsssf:arg29:563,,at River Plate
-1929-0291,1929,Final,,17,1930-02-09,,Boca Juniors,Gimnasia La Plata,1,2,,,,,,,RSSSF,rsssf:arg29:576,,
+1929-0287,1929,Disputa do 3º lugar,,,1930-02-09,,River Plate,San Lorenzo,,,,,wo,Estádio do Racing Club,,,RSSSF,rsssf:arg29:570,,W.O.: vitória do River Plate (a tabela conta a vitória sem gols); at Racing Club San Lorenzo de Almagro forfeited
+1929-0288,1929,Desempate do título,,,1930-01-19,,Boca Juniors,San Lorenzo,2,2,,,,Estádio do River Plate,,,RSSSF,rsssf:arg29:557,,at River Plate
+1929-0289,1929,Desempate do título,,,1930-01-26,,Boca Juniors,San Lorenzo,2,2,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg29:560,,at Racing Club
+1929-0290,1929,Desempate do título,,,1930-02-02,,Boca Juniors,San Lorenzo,3,1,,,,Estádio do River Plate,,,RSSSF,rsssf:arg29:563,,at River Plate
+1929-0291,1929,Final,,,1930-02-09,,Boca Juniors,Gimnasia La Plata,1,2,,,,,,,RSSSF,rsssf:arg29:576,,
 1930-0001,1930,Fase única,,1,1930-03-23,,Barracas Central,Almagro,0,3,,,,,,,RSSSF,rsssf:arg30:71,,
 1930-0002,1930,Fase única,,1,1930-03-23,,Gimnasia La Plata,Defensores de Belgrano,4,0,,,,,,,RSSSF,rsssf:arg30:73,,
 1930-0003,1930,Fase única,,1,1930-03-23,,Vélez Sarsfield,Chacarita Juniors,2,3,,,,,,,RSSSF,rsssf:arg30:75,,
@@ -8903,7 +8903,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1932-liga-0308,1932 Liga,Fase única,,34,1932-11-13,,Quilmes,Ferro Carril Oeste,0,0,,,,,,,RSSSF,rsssf:arg32:420,,
 1932-liga-0309,1932 Liga,Fase única,,34,1932-11-13,,San Lorenzo,River Plate,1,1,,,,,,,RSSSF,rsssf:arg32:421,,
 1932-liga-0310,1932 Liga,Fase única,,34,1932-11-13,,Vélez Sarsfield,Tigre,1,0,,,,,,,RSSSF,rsssf:arg32:422,,
-1932-liga-0311,1932 Liga,Desempate do título,,34,1932-11-20,,River Plate,Independiente,3,0,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg32:453,,at San Lorenzo de Almagro
+1932-liga-0311,1932 Liga,Desempate do título,,,1932-11-20,,River Plate,Independiente,3,0,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg32:453,,at San Lorenzo de Almagro
 1932-asociacion-0001,1932 Asociación,Fase única,,,1932-03-20,,Barracas Central,Temperley,3,0,,,,,,,RSSSF,rsssf:arg32a:65,,
 1932-asociacion-0002,1932 Asociación,Fase única,,,1932-03-20,,Nueva Chicago,Excursionistas,3,2,,,,,,,RSSSF,rsssf:arg32a:67,,Suspended at 57; not continued
 1932-asociacion-0003,1932 Asociación,Fase única,,,1932-03-20,,Colegiales,Estudiantes de Buenos Aires,4,2,,,,,,,RSSSF,rsssf:arg32a:69,,
@@ -11125,7 +11125,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1937-0304,1937,Fase única,,2,1937-12-19,,Platense,River Plate,2,3,,,,,,,RSSSF,rsssf:arg37:450,,
 1937-0305,1937,Fase única,,2,1937-12-19,,San Lorenzo,Talleres de Remedios de Escalada,4,2,,,,,,,RSSSF,rsssf:arg37:451,,
 1937-0306,1937,Fase única,,2,1937-12-19,,Vélez Sarsfield,Gimnasia La Plata,1,0,,,,,,,RSSSF,rsssf:arg37:452,,
-1937-0307,1937,Desempate do 1º turno,,1,1939-02-11,,River Plate,Boca Juniors,5,3,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg37:223,,
+1937-0307,1937,Desempate do 1º turno,,,1939-02-11,,River Plate,Boca Juniors,5,3,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg37:223,,
 1938-0001,1938,Fase única,,1,1938-04-03,,Almagro,Estudiantes,0,3,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg38:16,,
 1938-0002,1938,Fase única,,1,1938-04-03,,Atlanta,Platense,2,2,,,,,,,RSSSF,rsssf:arg38:17,,
 1938-0003,1938,Fase única,,1,1938-04-03,,Ferro Carril Oeste,Boca Juniors,1,1,,,,,,,RSSSF,rsssf:arg38:18,,
@@ -11705,8 +11705,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1939-0305,1939,Fase única,,34,1939-12-03,,Racing Club,Rosario Central,0,2,,,,,,,RSSSF,rsssf:arg39:458,,
 1939-0306,1939,Fase única,,34,1939-12-03,,Vélez Sarsfield,River Plate,0,4,,,,,,,RSSSF,rsssf:arg39:459,,
 1939-0307,1939,Fase única,,34,1939-12-22,,Boca Juniors,Ferro Carril Oeste,,,,,wo,,,,RSSSF,rsssf:arg39:461,,W.O.: vitória do Boca Juniors (a tabela conta a vitória sem gols); awarded; jogo repetido (o primeiro foi suspenso)
-1939-0308,1939,Desempate do 1º turno,,17,1939-12-10,,Huracán,Independiente,2,1,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg39:243,,at San Lorenzo de Almagro
-1939-0309,1939,Desempate do 2º lugar,,34,1941-11-09,,River Plate,Huracán,3,3,,,,,,,RSSSF,rsssf:arg39:464,,"aet, at Chacarita Juniors"
+1939-0308,1939,Desempate do 1º turno,,,1939-12-10,,Huracán,Independiente,2,1,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg39:243,,at San Lorenzo de Almagro
+1939-0309,1939,Desempate do 2º lugar,,,1941-11-09,,River Plate,Huracán,3,3,,,,,,,RSSSF,rsssf:arg39:464,,"aet, at Chacarita Juniors"
 1940-0001,1940,Fase única,,1,1940-04-07,,River Plate,Independiente,1,2,,,,,,,RSSSF,rsssf:arg40:16,,
 1940-0002,1940,Fase única,,1,1940-04-07,,Atlanta,Gimnasia La Plata,5,1,,,,,,,RSSSF,rsssf:arg40:17,,
 1940-0003,1940,Fase única,,1,1940-04-07,,Lanús,Rosario Central,6,5,,,,,,,RSSSF,rsssf:arg40:18,,
@@ -14240,12 +14240,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1949-0304,1949,Fase única,,34,1949-12-08,,Ferro Carril Oeste,Gimnasia La Plata,1,1,,,,,,,RSSSF,rsssf:arg49:425,,"Ferro Carril Oeste, Buenos Aires"
 1949-0305,1949,Fase única,,34,1949-12-08,,Independiente,Tigre,2,2,,,,,,,RSSSF,rsssf:arg49:426,,"Independiente, Avellaneda"
 1949-0306,1949,Fase única,,34,1949-12-08,,Platense,Newell's Old Boys,4,1,,,,,,,RSSSF,rsssf:arg49:427,,"Platense, Buenos Aires"
-1949-0307,1949,Desempate do rebaixamento,,34,1949-12-18,,Huracán,Lanús,1,0,,,,,,,RSSSF,rsssf:arg49:459,,"San Lorenzo de Almagro, Buenos Aires"
-1949-0308,1949,Desempate do rebaixamento,,34,1949-12-24,,Lanús,Huracán,4,1,,,,,,,RSSSF,rsssf:arg49:462,,"Independiente, Avellaneda"
-1949-0309,1949,Desempate do rebaixamento,,34,1950-01-08,,Huracán,Lanús,,,,,n/p,,,,RSSSF,rsssf:arg49:465,,"jogo anulado; ended at 3:3 in 90m, extra time not played, annulled on Jan 12, San Lorenzo de Almagro, Buenos Aires"
-1949-0310,1949,Desempate do rebaixamento,,34,1950-02-16,,Lanús,Huracán,2,3,,,,,,,RSSSF,rsssf:arg49:468,,"abandoned at 2:3 in 80m, score stood at Feb 23, River Plate, Buenos Aires"
-1949-0311,1949,Desempate do 2º lugar,,34,1949-12-14,,Platense,River Plate,1,2,,,,,,,RSSSF,rsssf:arg49:451,,"San Lorenzo de Almagro, Buenos Aires"
-1949-0312,1949,Desempate do 2º lugar,,34,1949-12-26,,River Plate,Platense,4,0,,,,,,,RSSSF,rsssf:arg49:454,,"San Lorenzo de Almagro, Buenos Aires"
+1949-0307,1949,Desempate do rebaixamento,,,1949-12-18,,Huracán,Lanús,1,0,,,,,,,RSSSF,rsssf:arg49:459,,"San Lorenzo de Almagro, Buenos Aires"
+1949-0308,1949,Desempate do rebaixamento,,,1949-12-24,,Lanús,Huracán,4,1,,,,,,,RSSSF,rsssf:arg49:462,,"Independiente, Avellaneda"
+1949-0309,1949,Desempate do rebaixamento,,,1950-01-08,,Huracán,Lanús,,,,,n/p,,,,RSSSF,rsssf:arg49:465,,"jogo anulado; ended at 3:3 in 90m, extra time not played, annulled on Jan 12, San Lorenzo de Almagro, Buenos Aires"
+1949-0310,1949,Desempate do rebaixamento,,,1950-02-16,,Lanús,Huracán,2,3,,,,,,,RSSSF,rsssf:arg49:468,,"abandoned at 2:3 in 80m, score stood at Feb 23, River Plate, Buenos Aires"
+1949-0311,1949,Desempate do 2º lugar,,,1949-12-14,,Platense,River Plate,1,2,,,,,,,RSSSF,rsssf:arg49:451,,"San Lorenzo de Almagro, Buenos Aires"
+1949-0312,1949,Desempate do 2º lugar,,,1949-12-26,,River Plate,Platense,4,0,,,,,,,RSSSF,rsssf:arg49:454,,"San Lorenzo de Almagro, Buenos Aires"
 1950-0001,1950,Fase única,,1,1950-04-02,,Atlanta,San Lorenzo,3,3,,,,,,,RSSSF,rsssf:arg50:53,,
 1950-0002,1950,Fase única,,1,1950-04-02,,Banfield,Gimnasia La Plata,0,0,,,,,,,RSSSF,rsssf:arg50:54,,
 1950-0003,1950,Fase única,,1,1950-04-02,,Estudiantes,Tigre,3,3,,,,,,,RSSSF,rsssf:arg50:55,,
@@ -14552,11 +14552,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1950-0304,1950,Fase única,,34,1950-11-26,,Quilmes,Tigre,5,1,,,,,,,RSSSF,rsssf:arg50:462,,
 1950-0305,1950,Fase única,,34,1950-11-26,,Racing Club,Rosario Central,4,2,,,,,,,RSSSF,rsssf:arg50:463,,
 1950-0306,1950,Fase única,,34,1950-11-26,,River Plate,Platense,4,1,,,,,,,RSSSF,rsssf:arg50:464,,
-1950-0307,1950,Desempate do rebaixamento,,34,1950-12-03,,Tigre,Huracán,1,3,,,,Estádio do Independiente,,,RSSSF,rsssf:arg50:484,,at Independiente
-1950-0308,1950,Desempate do rebaixamento,,34,1950-12-10,,Huracán,Tigre,5,1,,,,Estádio do River Plate,,,RSSSF,rsssf:arg50:487,,at River Plate
-1950-0309,1950,Desempate do 2º lugar,,34,1950-12-03,,Boca Juniors,Independiente,2,3,,,,Estádio do River Plate,,,RSSSF,rsssf:arg50:469,,at River Plate
-1950-0310,1950,Desempate do 2º lugar,,34,1950-12-08,,Independiente,Boca Juniors,2,3,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg50:472,,at Racing Club
-1950-0311,1950,Desempate do 2º lugar,,34,1950-12-10,,Boca Juniors,Independiente,3,3,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg50:475,,at Racing Club
+1950-0307,1950,Desempate do rebaixamento,,,1950-12-03,,Tigre,Huracán,1,3,,,,Estádio do Independiente,,,RSSSF,rsssf:arg50:484,,at Independiente
+1950-0308,1950,Desempate do rebaixamento,,,1950-12-10,,Huracán,Tigre,5,1,,,,Estádio do River Plate,,,RSSSF,rsssf:arg50:487,,at River Plate
+1950-0309,1950,Desempate do 2º lugar,,,1950-12-03,,Boca Juniors,Independiente,2,3,,,,Estádio do River Plate,,,RSSSF,rsssf:arg50:469,,at River Plate
+1950-0310,1950,Desempate do 2º lugar,,,1950-12-08,,Independiente,Boca Juniors,2,3,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg50:472,,at Racing Club
+1950-0311,1950,Desempate do 2º lugar,,,1950-12-10,,Boca Juniors,Independiente,3,3,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg50:475,,at Racing Club
 1951-0001,1951,Fase única,,1,1951-04-15,,Banfield,Platense,3,1,,,,,,,RSSSF,rsssf:arg51:14,,
 1951-0002,1951,Fase única,,1,1951-04-15,,Chacarita Juniors,Gimnasia La Plata,3,3,,,,,,,RSSSF,rsssf:arg51:15,,
 1951-0003,1951,Fase única,,1,1951-04-15,,Estudiantes,Atlanta,3,0,,,,,,,RSSSF,rsssf:arg51:16,,
@@ -16514,8 +16514,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1958-0238,1958,Fase única,,30,1958-12-28,,Atlanta,Rosario Central,2,1,,,,,,,RSSSF,rsssf:arg58:384 ogol:10801430,,
 1958-0239,1958,Fase única,,30,1958-12-28,,Boca Juniors,Tigre,5,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg58:385 ogol:10801431,,at Huracán
 1958-0240,1958,Fase única,,30,1958-12-28,,Lanús,River Plate,1,1,,,,,,,RSSSF,rsssf:arg58:386 ogol:10801432,,
-1958-0241,1958,Desempate do 2º lugar,,30,1959-04-23,,Boca Juniors,San Lorenzo,3,4,,,,Estádio do Huracán,,,RSSSF,rsssf:arg58:391 ogol:10801433,,at Huracán
-1958-0242,1958,Desempate do 2º lugar,,30,1959-04-26,,San Lorenzo,Boca Juniors,1,3,,,,Estádio do Huracán,,,RSSSF,rsssf:arg58:393 ogol:10801434,,at Huracán
+1958-0241,1958,Desempate do 2º lugar,,,1959-04-23,,Boca Juniors,San Lorenzo,3,4,,,,Estádio do Huracán,,,RSSSF,rsssf:arg58:391 ogol:10801433,,at Huracán
+1958-0242,1958,Desempate do 2º lugar,,,1959-04-26,,San Lorenzo,Boca Juniors,1,3,,,,Estádio do Huracán,,,RSSSF,rsssf:arg58:393 ogol:10801434,,at Huracán
 1959-0001,1959,Fase única,,1,1959-05-03,,Atlanta,Racing Club,3,1,,,,,,,RSSSF,rsssf:arg59:34 ogol:7871955,,
 1959-0002,1959,Fase única,,1,1959-05-03,,Boca Juniors,Central Córdoba de Rosario,2,1,,,,,,,RSSSF,rsssf:arg59:35 ogol:7871954,,
 1959-0003,1959,Fase única,,1,1959-05-03,,Ferro Carril Oeste,Argentinos Juniors,0,0,,,,,,,RSSSF,rsssf:arg59:36 ogol:7871959,,
@@ -18796,9 +18796,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1967-metropolitano-0240,1967 Metropolitano,Primeira fase,,20,1967-07-16,,Colón,Unión,1,1,,,,,,,RSSSF,rsssf:arg67:501,,jogo interzonal
 1967-metropolitano-0241,1967 Metropolitano,Primeira fase,,21,1967-07-23,,Independiente,Racing Club,0,3,,,,,,,RSSSF,rsssf:arg67:504,,jogo interzonal
 1967-metropolitano-0242,1967 Metropolitano,Primeira fase,,22,1967-08-01,,Estudiantes,Gimnasia La Plata,3,0,,,,,,,RSSSF,rsssf:arg67:507,,jogo interzonal
-1967-metropolitano-0243,1967 Metropolitano,Semifinal,,22,1967-08-03,,Estudiantes,Platense,4,3,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg67:551,,at Boca Juniors
-1967-metropolitano-0244,1967 Metropolitano,Semifinal,,22,1967-08-04,,Racing Club,Independiente,2,0,,,,,,,RSSSF,rsssf:arg67:553,,
-1967-metropolitano-0245,1967 Metropolitano,Final,,22,1967-08-06,,Estudiantes,Racing Club,3,0,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg67:556,,at San Lorenzo de Almagro
+1967-metropolitano-0243,1967 Metropolitano,Semifinal,,,1967-08-03,,Estudiantes,Platense,4,3,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg67:551,,at Boca Juniors
+1967-metropolitano-0244,1967 Metropolitano,Semifinal,,,1967-08-04,,Racing Club,Independiente,2,0,,,,,,,RSSSF,rsssf:arg67:553,,
+1967-metropolitano-0245,1967 Metropolitano,Final,,,1967-08-06,,Estudiantes,Racing Club,3,0,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg67:556,,at San Lorenzo de Almagro
 1967-nacional-0001,1967 Nacional,Fase única,,1,1967-09-08,,San Lorenzo,Quilmes,0,0,,,,,,,RSSSF,rsssf:arg67:603,,
 1967-nacional-0002,1967 Nacional,Fase única,,1,1967-09-10,,Boca Juniors,Chaco For Ever,3,1,,,,,,,RSSSF,rsssf:arg67:605,,
 1967-nacional-0003,1967 Nacional,Fase única,,1,1967-09-10,,Central Córdoba de Santiago del Estero,River Plate,0,1,,,,,,,RSSSF,rsssf:arg67:606,,
@@ -19162,9 +19162,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1968-metropolitano-0241,1968 Metropolitano,Primeira fase,,20,1968-07-14,,Colón,Tigre,4,0,,,,,,,RSSSF,rsssf:arg68:511,,jogo interzonal
 1968-metropolitano-0242,1968 Metropolitano,Primeira fase,,21,1968-07-21,,Independiente,Racing Club,2,2,,,,,,,RSSSF,rsssf:arg68:514,,jogo interzonal
 1968-metropolitano-0243,1968 Metropolitano,Primeira fase,,22,1968-07-27,,San Lorenzo,Huracán,2,2,,,,,,,RSSSF,rsssf:arg68:517,,jogo interzonal
-1968-metropolitano-0244,1968 Metropolitano,Semifinal,,22,1968-07-31,,San Lorenzo,River Plate,3,1,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg68:522,,at Racing Club
-1968-metropolitano-0245,1968 Metropolitano,Semifinal,,22,1968-08-01,,Vélez Sarsfield,Estudiantes,0,1,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg68:524,,at Racing Club
-1968-metropolitano-0246,1968 Metropolitano,Final,,22,1968-08-04,,San Lorenzo,Estudiantes,2,1,,,,Estádio do River Plate,,,RSSSF,rsssf:arg68:528,,"at River Plate, aet"
+1968-metropolitano-0244,1968 Metropolitano,Semifinal,,,1968-07-31,,San Lorenzo,River Plate,3,1,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg68:522,,at Racing Club
+1968-metropolitano-0245,1968 Metropolitano,Semifinal,,,1968-08-01,,Vélez Sarsfield,Estudiantes,0,1,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg68:524,,at Racing Club
+1968-metropolitano-0246,1968 Metropolitano,Final,,,1968-08-04,,San Lorenzo,Estudiantes,2,1,,,,Estádio do River Plate,,,RSSSF,rsssf:arg68:528,,"at River Plate, aet"
 1968-nacional-0001,1968 Nacional,Fase única,,1,1968-09-06,,Estudiantes,Independiente Rivadavia,1,0,,,,,,,RSSSF,rsssf:arg68:820,,
 1968-nacional-0002,1968 Nacional,Fase única,,1,1968-09-08,,Belgrano,Lanús,0,0,,,,,,,RSSSF,rsssf:arg68:822,,
 1968-nacional-0003,1968 Nacional,Fase única,,1,1968-09-08,,Los Andes,Huracán de Ingeniero White,5,0,,,,,,,RSSSF,rsssf:arg68:823,,
@@ -19285,9 +19285,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1968-nacional-0118,1968 Nacional,Fase única,,15,1968-12-15,,Racing Club,River Plate,1,1,,,,,,,RSSSF,rsssf:arg68:1006,,
 1968-nacional-0119,1968 Nacional,Fase única,,15,1968-12-15,,Vélez Sarsfield,Huracán,2,0,,,,,,,RSSSF,rsssf:arg68:1007,,
 1968-nacional-0120,1968 Nacional,Fase única,,15,1968-12-16,,San Lorenzo,Los Andes,3,2,,,,,,,RSSSF,rsssf:arg68:1009,,
-1968-nacional-0121,1968 Nacional,Desempate do título,,15,1968-12-19,,River Plate,Racing Club,2,0,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg68:1014,,at San Lorenzo de Almagro
-1968-nacional-0122,1968 Nacional,Desempate do título,,15,1968-12-22,,River Plate,Vélez Sarsfield,1,1,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg68:1017,,at San Lorenzo de Almagro
-1968-nacional-0123,1968 Nacional,Desempate do título,,15,1968-12-29,,Racing Club,Vélez Sarsfield,2,4,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg68:1020,,at San Lorenzo de Almagro
+1968-nacional-0121,1968 Nacional,Desempate do título,,,1968-12-19,,River Plate,Racing Club,2,0,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg68:1014,,at San Lorenzo de Almagro
+1968-nacional-0122,1968 Nacional,Desempate do título,,,1968-12-22,,River Plate,Vélez Sarsfield,1,1,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg68:1017,,at San Lorenzo de Almagro
+1968-nacional-0123,1968 Nacional,Desempate do título,,,1968-12-29,,Racing Club,Vélez Sarsfield,2,4,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg68:1020,,at San Lorenzo de Almagro
 1969-metropolitano-0001,1969 Metropolitano,Primeira fase,A,1,1969-02-21,,Rosario Central,Vélez Sarsfield,1,3,,,,,,,RSSSF,rsssf:arg69:73,,
 1969-metropolitano-0002,1969 Metropolitano,Primeira fase,A,1,1969-02-23,,Banfield,Independiente,3,1,,,,,,,RSSSF,rsssf:arg69:75,,
 1969-metropolitano-0003,1969 Metropolitano,Primeira fase,A,1,1969-02-23,,Boca Juniors,Atlanta,2,0,,,,,,,RSSSF,rsssf:arg69:76,,
@@ -19532,9 +19532,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1969-metropolitano-0242,1969 Metropolitano,Primeira fase,,20,1969-06-15,,Independiente,Racing Club,2,1,,,,,,,RSSSF,rsssf:arg69:491,,jogo interzonal
 1969-metropolitano-0243,1969 Metropolitano,Primeira fase,,21,1969-06-22,,Huracán,San Lorenzo,3,1,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg69:494,,at Boca Juniors; jogo interzonal
 1969-metropolitano-0244,1969 Metropolitano,Primeira fase,,22,1969-06-29,,Atlanta,Argentinos Juniors,0,2,,,,,,,RSSSF,rsssf:arg69:497,,jogo interzonal
-1969-metropolitano-0245,1969 Metropolitano,Semifinal,,22,1969-07-02,,Chacarita Juniors,Racing Club,1,0,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg69:502,,at Boca Juniors
-1969-metropolitano-0246,1969 Metropolitano,Semifinal,,22,1969-07-03,,Boca Juniors,River Plate,0,0,,,,,,,RSSSF,rsssf:arg69:504,,"aet, at Racing Club"
-1969-metropolitano-0247,1969 Metropolitano,Final,,22,1969-07-06,,Chacarita Juniors,River Plate,4,1,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg69:507,,at Racing Club
+1969-metropolitano-0245,1969 Metropolitano,Semifinal,,,1969-07-02,,Chacarita Juniors,Racing Club,1,0,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg69:502,,at Boca Juniors
+1969-metropolitano-0246,1969 Metropolitano,Semifinal,,,1969-07-03,,Boca Juniors,River Plate,0,0,,,,,,,RSSSF,rsssf:arg69:504,,"aet, at Racing Club"
+1969-metropolitano-0247,1969 Metropolitano,Final,,,1969-07-06,,Chacarita Juniors,River Plate,4,1,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg69:507,,at Racing Club
 1969-nacional-0001,1969 Nacional,Fase única,,1,1969-09-05,,Chacarita Juniors,San Martín de Tucumán,1,1,,,,,,,RSSSF,rsssf:arg69:845,,
 1969-nacional-0002,1969 Nacional,Fase única,,1,1969-09-07,,Boca Juniors,San Lorenzo,3,2,,,,,,,RSSSF,rsssf:arg69:847,,
 1969-nacional-0003,1969 Nacional,Fase única,,1,1969-09-07,,Huracán,Estudiantes,2,0,,,,Estádio do Platense,,,RSSSF,rsssf:arg69:848,,at Platense (VL)
@@ -19688,8 +19688,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1969-nacional-0151,1969 Nacional,Fase única,,17,1969-12-14,,San Martín de Tucumán,Vélez Sarsfield,1,2,,,,,,,RSSSF,rsssf:arg69:1059,,
 1969-nacional-0152,1969 Nacional,Fase única,,17,1969-12-14,,Sportivo Desamparados,Lanús,4,2,,,,,,,RSSSF,rsssf:arg69:1060,,
 1969-nacional-0153,1969 Nacional,Fase única,,17,1969-12-14,,Talleres,Quilmes,3,2,,,,,,,RSSSF,rsssf:arg69:1061,,
-1969-nacional-0154,1969 Nacional,Desempate do rebaixamento,,17,1969-12-17,,San Lorenzo,River Plate,0,1,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg69:1105,,at Vélez Sarsfield
-1969-nacional-0155,1969 Nacional,Desempate do rebaixamento,,17,1969-12-21,,River Plate,San Lorenzo,3,2,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg69:1108,,at Racing Club
+1969-nacional-0154,1969 Nacional,Desempate do rebaixamento,,,1969-12-17,,San Lorenzo,River Plate,0,1,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg69:1105,,at Vélez Sarsfield
+1969-nacional-0155,1969 Nacional,Desempate do rebaixamento,,,1969-12-21,,River Plate,San Lorenzo,3,2,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg69:1108,,at Racing Club
 1970-metropolitano-0001,1970 Metropolitano,Fase única,,1,1970-03-20,,Vélez Sarsfield,Racing Club,1,2,,,,,,,RSSSF,rsssf:arg70:46,,
 1970-metropolitano-0002,1970 Metropolitano,Fase única,,1,1970-03-22,,Banfield,Gimnasia La Plata,2,0,,,,,,,RSSSF,rsssf:arg70:48,,
 1970-metropolitano-0003,1970 Metropolitano,Fase única,,1,1970-03-22,,Boca Juniors,Chacarita Juniors,2,0,,,,,,,RSSSF,rsssf:arg70:49,,
@@ -20102,9 +20102,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1970-nacional-0200,1970 Nacional,Primeira fase,,14,1970-11-15,,San Lorenzo,Vélez Sarsfield,1,0,,,,,,,RSSSF,rsssf:arg70:860,,jogo interzonal
 1970-nacional-0201,1970 Nacional,Primeira fase,,14,1970-11-15,,San Martín de San Juan,Gimnasia de Mendoza,2,0,,,,Parque Mayo,,,RSSSF,rsssf:arg70:861,,at Parque Mayo; jogo interzonal
 1970-nacional-0202,1970 Nacional,Primeira fase,,14,1970-11-15,,San Martín de Tucumán,Gimnasia de Jujuy,1,1,,,,,,,RSSSF,rsssf:arg70:862,,jogo interzonal
-1970-nacional-0203,1970 Nacional,Semifinal,,14,1970-12-19,,Rosario Central,Gimnasia La Plata,3,0,,,,Estádio do Newell's Old Boys,,,RSSSF,rsssf:arg70:865,,at Newell's Old Boys
-1970-nacional-0204,1970 Nacional,Semifinal,,14,1970-12-20,,Boca Juniors,Chacarita Juniors,2,0,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg70:867,,at Racing Club
-1970-nacional-0205,1970 Nacional,Final,,14,1970-12-23,,Boca Juniors,Rosario Central,2,1,,,,,,,RSSSF,rsssf:arg70:869,,"aet, at River Plate"
+1970-nacional-0203,1970 Nacional,Semifinal,,,1970-12-19,,Rosario Central,Gimnasia La Plata,3,0,,,,Estádio do Newell's Old Boys,,,RSSSF,rsssf:arg70:865,,at Newell's Old Boys
+1970-nacional-0204,1970 Nacional,Semifinal,,,1970-12-20,,Boca Juniors,Chacarita Juniors,2,0,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg70:867,,at Racing Club
+1970-nacional-0205,1970 Nacional,Final,,,1970-12-23,,Boca Juniors,Rosario Central,2,1,,,,,,,RSSSF,rsssf:arg70:869,,"aet, at River Plate"
 1971-metropolitano-0001,1971 Metropolitano,Fase única,,1,1971-03-05,,San Lorenzo,Gimnasia La Plata,2,2,,,,,,,RSSSF,rsssf:arg71:49,,
 1971-metropolitano-0002,1971 Metropolitano,Fase única,,1,1971-03-07,,Atlanta,Colón,1,1,,,,,,,RSSSF,rsssf:arg71:52,,
 1971-metropolitano-0003,1971 Metropolitano,Fase única,,1,1971-03-07,,Vélez Sarsfield,Los Andes,4,0,,,,,,,RSSSF,rsssf:arg71:54,,
@@ -20643,9 +20643,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1971-nacional-0194,1971 Nacional,Primeira fase,,11,1971-11-28,,Huracán,San Lorenzo,0,3,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg71:1642,,at Atlanta; jogo interzonal
 1971-nacional-0195,1971 Nacional,Primeira fase,,11,1971-11-28,,Gimnasia de Mendoza,San Martín de Mendoza,1,1,,,,,,,RSSSF,rsssf:arg71:1644,,jogo interzonal
 1971-nacional-0196,1971 Nacional,Primeira fase,,11,1971-11-28,,Chacarita Juniors,Banfield,3,0,,,,,,,RSSSF,rsssf:arg71:1646,,jogo interzonal
-1971-nacional-0197,1971 Nacional,Semifinal,,11,1971-12-18,,Independiente,San Lorenzo,2,2,6,7,,,,,RSSSF,rsssf:arg71:1653,,aet]          [at River Plate
-1971-nacional-0198,1971 Nacional,Semifinal,,11,1971-12-19,,Rosario Central,Newell's Old Boys,1,0,,,,Estádio do River Plate,,,RSSSF,rsssf:arg71:1656,,at River Plate
-1971-nacional-0199,1971 Nacional,Final,,11,1971-12-22,,Rosario Central,San Lorenzo,2,1,,,,Estádio do Newell's Old Boys,,,RSSSF,rsssf:arg71:1662,,at Newell's Old Boys
+1971-nacional-0197,1971 Nacional,Semifinal,,,1971-12-18,,Independiente,San Lorenzo,2,2,6,7,,,,,RSSSF,rsssf:arg71:1653,,aet]          [at River Plate
+1971-nacional-0198,1971 Nacional,Semifinal,,,1971-12-19,,Rosario Central,Newell's Old Boys,1,0,,,,Estádio do River Plate,,,RSSSF,rsssf:arg71:1656,,at River Plate
+1971-nacional-0199,1971 Nacional,Final,,,1971-12-22,,Rosario Central,San Lorenzo,2,1,,,,Estádio do Newell's Old Boys,,,RSSSF,rsssf:arg71:1662,,at Newell's Old Boys
 1972-metropolitano-0001,1972 Metropolitano,Fase única,,1,1972-02-25,,Estudiantes,Atlanta,2,0,,,,,,,RSSSF,rsssf:arg72:45,,
 1972-metropolitano-0002,1972 Metropolitano,Fase única,,1,1972-02-27,,Banfield,Argentinos Juniors,1,0,,,,,,,RSSSF,rsssf:arg72:47,,
 1972-metropolitano-0003,1972 Metropolitano,Fase única,,1,1972-02-27,,Chacarita Juniors,Gimnasia La Plata,2,0,,,,,,,RSSSF,rsssf:arg72:48,,
@@ -21123,8 +21123,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1972-nacional-0169,1972 Nacional,Primeira fase,,11,1972-12-03,,Newell's Old Boys,Rosario Central,1,0,,,,,,,RSSSF,rsssf:arg72:854,,jogo interzonal
 1972-nacional-0170,1972 Nacional,Primeira fase,,12,1972-12-06,,San Lorenzo,Huracán,3,0,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg72:857,,at Racing Club; jogo interzonal
 1972-nacional-0171,1972 Nacional,Primeira fase,,13,1972-12-10,,Gimnasia La Plata,Estudiantes,4,1,,,,,,,RSSSF,rsssf:arg72:860,,jogo interzonal
-1972-nacional-0172,1972 Nacional,Semifinal,,13,1972-12-13,,River Plate,Boca Juniors,3,2,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg72:863,,at Vélez Sarsfield
-1972-nacional-0173,1972 Nacional,Final,,13,1972-12-17,,San Lorenzo,River Plate,1,0,,,,,,,RSSSF,rsssf:arg72:866,,"aet, at Vélez Sarsfield"
+1972-nacional-0172,1972 Nacional,Semifinal,,,1972-12-13,,River Plate,Boca Juniors,3,2,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg72:863,,at Vélez Sarsfield
+1972-nacional-0173,1972 Nacional,Final,,,1972-12-17,,San Lorenzo,River Plate,1,0,,,,,,,RSSSF,rsssf:arg72:866,,"aet, at Vélez Sarsfield"
 1973-metropolitano-0001,1973 Metropolitano,Fase única,,1,1973-03-02,,Racing Club,Colón,1,1,,,,,,,RSSSF,rsssf:arg73:16,,
 1973-metropolitano-0002,1973 Metropolitano,Fase única,,1,1973-03-04,,River Plate,Boca Juniors,2,1,,,,,,,RSSSF,rsssf:arg73:18,,
 1973-metropolitano-0003,1973 Metropolitano,Fase única,,1,1973-03-04,,All Boys,San Lorenzo,1,3,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg73:19,,
@@ -21622,12 +21622,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1973-nacional-0223,1973 Nacional,Primeira fase,B,15,1973-12-16,,Atlético Tucumán,Independiente Rivadavia,2,2,,,,,,,RSSSF,rsssf:arg73:851,,
 1973-nacional-0224,1973 Nacional,Primeira fase,B,15,1973-12-16,,Sportivo Desamparados,Chaco For Ever,1,3,,,,,,,RSSSF,rsssf:arg73:852,,
 1973-nacional-0225,1973 Nacional,Primeira fase,,15,1973-12-16,,Ferro Carril Oeste,Vélez Sarsfield,0,0,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg73:856,,jogo interzonal
-1973-nacional-0226,1973 Nacional,Final,,15,1973-12-18,,Atlanta,San Lorenzo,0,0,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg73:861,,
-1973-nacional-0227,1973 Nacional,Final,,15,1973-12-19,,Rosario Central,River Plate,3,1,,,,Estádio do Newell's Old Boys,,,RSSSF,rsssf:arg73:863,,
-1973-nacional-0228,1973 Nacional,Final,,15,1973-12-22,,River Plate,San Lorenzo,3,2,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg73:865,,
-1973-nacional-0229,1973 Nacional,Final,,15,1973-12-23,,Atlanta,Rosario Central,1,2,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg73:867,,
-1973-nacional-0230,1973 Nacional,Final,,15,1973-12-29,,River Plate,Atlanta,2,2,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg73:869,,
-1973-nacional-0231,1973 Nacional,Final,,15,1973-12-29,,San Lorenzo,Rosario Central,1,1,,,,Estádio do River Plate,,,RSSSF,rsssf:arg73:870,,
+1973-nacional-0226,1973 Nacional,Final,,,1973-12-18,,Atlanta,San Lorenzo,0,0,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg73:861,,
+1973-nacional-0227,1973 Nacional,Final,,,1973-12-19,,Rosario Central,River Plate,3,1,,,,Estádio do Newell's Old Boys,,,RSSSF,rsssf:arg73:863,,
+1973-nacional-0228,1973 Nacional,Final,,,1973-12-22,,River Plate,San Lorenzo,3,2,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg73:865,,
+1973-nacional-0229,1973 Nacional,Final,,,1973-12-23,,Atlanta,Rosario Central,1,2,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg73:867,,
+1973-nacional-0230,1973 Nacional,Final,,,1973-12-29,,River Plate,Atlanta,2,2,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg73:869,,
+1973-nacional-0231,1973 Nacional,Final,,,1973-12-29,,San Lorenzo,Rosario Central,1,1,,,,Estádio do River Plate,,,RSSSF,rsssf:arg73:870,,
 1974-metropolitano-0001,1974 Metropolitano,Primeira fase,A,1,1974-02-03,,All Boys,Racing Club,2,1,,,,,,,RSSSF,rsssf:arg74:58,,
 1974-metropolitano-0002,1974 Metropolitano,Primeira fase,A,1,1974-02-03,,Banfield,Gimnasia La Plata,1,2,,,,,,,RSSSF,rsssf:arg74:59,,
 1974-metropolitano-0003,1974 Metropolitano,Primeira fase,A,1,1974-02-03,,Huracán,Atlanta,6,2,,,,,,,RSSSF,rsssf:arg74:60,,
@@ -23463,15 +23463,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1976-nacional-0289,1976 Nacional,Primeira fase,,16,1976-12-05,,Unión,Colón,1,0,,,,,,,RSSSF,rsssf:arg76:2156,,jogo interzonal
 1976-nacional-0290,1976 Nacional,Primeira fase,,17,1976-12-12,,Huracán de Comodoro Rivadavia,Platense,4,0,,,,,,,RSSSF,rsssf:arg76:2161,,jogo interzonal
 1976-nacional-0291,1976 Nacional,Primeira fase,,18,1976-12-14,,Huracán,San Lorenzo,2,1,,,,,,,RSSSF,rsssf:arg76:2166,,jogo interzonal
-1976-nacional-0292,1976 Nacional,Desempate do grupo,,16,1976-12-14,,Boca Juniors,Quilmes,2,1,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg76:1374,,at Racing Club
-1976-nacional-0293,1976 Nacional,Desempate do grupo,,18,1976-12-14,,Talleres,Newell's Old Boys,3,1,,,,,,,RSSSF,rsssf:arg76:2071,,aet
-1976-nacional-0294,1976 Nacional,Quartas de final,,18,1976-12-16,,Boca Juniors,Banfield,2,1,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg76:2175,,at Racing Club
-1976-nacional-0295,1976 Nacional,Quartas de final,,18,1976-12-16,,Huracán,Newell's Old Boys,2,0,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg76:2177,,at Boca Juniors
-1976-nacional-0296,1976 Nacional,Quartas de final,,18,1976-12-16,,River Plate,Quilmes,2,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:2179,,at Huracán (Buenos Aires)
-1976-nacional-0297,1976 Nacional,Quartas de final,,18,1976-12-16,,Talleres,Unión,4,0,,,,Estádio do Instituto,,,RSSSF,rsssf:arg76:2181,,at Instituto
-1976-nacional-0298,1976 Nacional,Semifinal,,18,1976-12-19,,Boca Juniors,Huracán,1,0,,,,Estádio do Independiente,,,RSSSF,rsssf:arg76:2190,,at Independiente (Avellaneda)
-1976-nacional-0299,1976 Nacional,Semifinal,,18,1976-12-19,,River Plate,Talleres,1,0,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg76:2192,,at Boca Juniors
-1976-nacional-0300,1976 Nacional,Final,,18,1976-12-22,,Boca Juniors,River Plate,1,0,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg76:2201,,at Racing Club
+1976-nacional-0292,1976 Nacional,Desempate do grupo,,,1976-12-14,,Boca Juniors,Quilmes,2,1,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg76:1374,,at Racing Club
+1976-nacional-0293,1976 Nacional,Desempate do grupo,,,1976-12-14,,Talleres,Newell's Old Boys,3,1,,,,,,,RSSSF,rsssf:arg76:2071,,aet
+1976-nacional-0294,1976 Nacional,Quartas de final,,,1976-12-16,,Boca Juniors,Banfield,2,1,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg76:2175,,at Racing Club
+1976-nacional-0295,1976 Nacional,Quartas de final,,,1976-12-16,,Huracán,Newell's Old Boys,2,0,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg76:2177,,at Boca Juniors
+1976-nacional-0296,1976 Nacional,Quartas de final,,,1976-12-16,,River Plate,Quilmes,2,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:2179,,at Huracán (Buenos Aires)
+1976-nacional-0297,1976 Nacional,Quartas de final,,,1976-12-16,,Talleres,Unión,4,0,,,,Estádio do Instituto,,,RSSSF,rsssf:arg76:2181,,at Instituto
+1976-nacional-0298,1976 Nacional,Semifinal,,,1976-12-19,,Boca Juniors,Huracán,1,0,,,,Estádio do Independiente,,,RSSSF,rsssf:arg76:2190,,at Independiente (Avellaneda)
+1976-nacional-0299,1976 Nacional,Semifinal,,,1976-12-19,,River Plate,Talleres,1,0,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg76:2192,,at Boca Juniors
+1976-nacional-0300,1976 Nacional,Final,,,1976-12-22,,Boca Juniors,River Plate,1,0,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg76:2201,,at Racing Club
 1977-metropolitano-0001,1977 Metropolitano,Fase única,,1,1977-02-20,,Racing Club,Chacarita Juniors,1,0,,,,,,,RSSSF,rsssf:arg77:54,,
 1977-metropolitano-0002,1977 Metropolitano,Fase única,,1,1977-02-20,,Newell's Old Boys,Platense,1,0,,,,,,,RSSSF,rsssf:arg77:56,,
 1977-metropolitano-0003,1977 Metropolitano,Fase única,,1,1977-02-20,,Argentinos Juniors,Quilmes,,,,,abd,,,,RSSSF,rsssf:arg77:58,C.Alvarez]                     [Filardo,abandonado ou suspenso com 1-1; não vale na tabela; Suspended in 45' because the rain
@@ -23984,7 +23984,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1977-metropolitano-0510,1977 Metropolitano,Fase única,,46,1977-11-13,,Argentinos Juniors,Gimnasia La Plata,2,2,,,,,,,RSSSF,rsssf:arg77:1310,,
 1977-metropolitano-0511,1977 Metropolitano,Fase única,,46,1977-11-13,,Newell's Old Boys,Quilmes,2,1,,,,,,,RSSSF,rsssf:arg77:1312,,
 1977-metropolitano-0512,1977 Metropolitano,Fase única,,46,1977-11-13,,Racing Club,Platense,1,0,,,,,,,RSSSF,rsssf:arg77:1314,,
-1977-metropolitano-0513,1977 Metropolitano,Desempate do rebaixamento,,46,1977-11-16,,Platense,Lanús,0,0,8,7,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg77:1334,,at San Lorenzo
+1977-metropolitano-0513,1977 Metropolitano,Desempate do rebaixamento,,,1977-11-16,,Platense,Lanús,0,0,8,7,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg77:1334,,at San Lorenzo
 1977-nacional-0001,1977 Nacional,Primeira fase,A,1,1977-11-20,,Círculo Deportivo,Newell's Old Boys,0,2,,,,,,,RSSSF,rsssf:arg77:1422,,
 1977-nacional-0002,1977 Nacional,Primeira fase,A,1,1977-11-20,,Banfield,Estudiantes de Buenos Aires,0,0,,,,,,,RSSSF,rsssf:arg77:1424,,
 1977-nacional-0003,1977 Nacional,Primeira fase,A,1,1977-11-20,,Gimnasia La Plata,San Lorenzo,2,2,,,,,,,RSSSF,rsssf:arg77:1425,,
@@ -24209,12 +24209,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1977-nacional-0222,1977 Nacional,Primeira fase,D,14,1978-01-11,,Belgrano,Atlanta,1,0,,,,,,,RSSSF,rsssf:arg77:2198,,
 1977-nacional-0223,1977 Nacional,Primeira fase,D,14,1978-01-11,,All Boys,Unión,3,2,,,,,,,RSSSF,rsssf:arg77:2200,,
 1977-nacional-0224,1977 Nacional,Primeira fase,D,14,1978-01-11,,Huracán,Atlético Ledesma,2,2,,,,,,,RSSSF,rsssf:arg77:2202,,
-1977-nacional-0225,1977 Nacional,Semifinal,,14,1978-01-14,,Talleres,Newell's Old Boys,1,1,,,,,,,RSSSF,rsssf:arg77:2229,,
-1977-nacional-0226,1977 Nacional,Semifinal,,14,1978-01-14,,Estudiantes,Independiente,1,1,,,,,,,RSSSF,rsssf:arg77:2231,,
-1977-nacional-0227,1977 Nacional,Semifinal,,14,1978-01-18,,Newell's Old Boys,Talleres,0,1,,,,,,,RSSSF,rsssf:arg77:2236,,
-1977-nacional-0228,1977 Nacional,Semifinal,,14,1978-01-18,,Independiente,Estudiantes,3,1,,,,,,,RSSSF,rsssf:arg77:2238,,
-1977-nacional-0229,1977 Nacional,Final,,14,1978-01-21,,Independiente,Talleres,1,1,,,,,,,RSSSF,rsssf:arg77:2249 ogol:12231736,,
-1977-nacional-0230,1977 Nacional,Final,,14,1978-01-25,,Talleres,Independiente,2,2,,,,,,,RSSSF,rsssf:arg77:2254 ogol:12231737,,Independiente won on goals away rule
+1977-nacional-0225,1977 Nacional,Semifinal,,,1978-01-14,,Talleres,Newell's Old Boys,1,1,,,,,,,RSSSF,rsssf:arg77:2229,,
+1977-nacional-0226,1977 Nacional,Semifinal,,,1978-01-14,,Estudiantes,Independiente,1,1,,,,,,,RSSSF,rsssf:arg77:2231,,
+1977-nacional-0227,1977 Nacional,Semifinal,,,1978-01-18,,Newell's Old Boys,Talleres,0,1,,,,,,,RSSSF,rsssf:arg77:2236,,
+1977-nacional-0228,1977 Nacional,Semifinal,,,1978-01-18,,Independiente,Estudiantes,3,1,,,,,,,RSSSF,rsssf:arg77:2238,,
+1977-nacional-0229,1977 Nacional,Final,,,1978-01-21,,Independiente,Talleres,1,1,,,,,,,RSSSF,rsssf:arg77:2249 ogol:12231736,,
+1977-nacional-0230,1977 Nacional,Final,,,1978-01-25,,Talleres,Independiente,2,2,,,,,,,RSSSF,rsssf:arg77:2254 ogol:12231737,,Independiente won on goals away rule
 1978-metropolitano-0001,1978 Metropolitano,Fase única,,1,1978-03-03,,All Boys,Huracán,1,1,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg78:54,,at San Lorenzo
 1978-metropolitano-0002,1978 Metropolitano,Fase única,,1,1978-03-05,,Chacarita Juniors,Banfield,1,1,,,,,,,RSSSF,rsssf:arg78:56,,
 1978-metropolitano-0003,1978 Metropolitano,Fase única,,1,1978-03-05,,Rosario Central,Platense,0,0,,,,Estádio do Newell's Old Boys,,,RSSSF,rsssf:arg78:57,,at Newell's Old Boys
@@ -24859,20 +24859,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1978-nacional-0222,1978 Nacional,Primeira fase,D,14,1978-12-20,,Atlanta,Quilmes,2,0,,,,,,,RSSSF,rsssf:arg78:1337,,
 1978-nacional-0223,1978 Nacional,Primeira fase,D,14,1978-12-20,,Alvarado,San Martín de Mendoza,2,3,,,,,,,RSSSF,rsssf:arg78:1338,,
 1978-nacional-0224,1978 Nacional,Primeira fase,D,14,1978-12-20,,River Plate,Colón,1,0,,,,,,,RSSSF,rsssf:arg78:1339,,
-1978-nacional-0225,1978 Nacional,Quartas de final,,14,1978-12-23,,Colón,Independiente,2,2,,,,,,,RSSSF,rsssf:arg78:1366,,
-1978-nacional-0226,1978 Nacional,Quartas de final,,14,1978-12-23,,Huracán,Talleres,2,1,,,,,,,RSSSF,rsssf:arg78:1367,,
-1978-nacional-0227,1978 Nacional,Quartas de final,,14,1978-12-23,,River Plate,Vélez Sarsfield,2,0,,,,,,,RSSSF,rsssf:arg78:1368,,
-1978-nacional-0228,1978 Nacional,Quartas de final,,14,1978-12-23,,Racing Club,Unión,1,2,,,,,,,RSSSF,rsssf:arg78:1369,,
-1978-nacional-0229,1978 Nacional,Quartas de final,,14,1978-12-27,,Independiente,Colón,2,0,,,,,,,RSSSF,rsssf:arg78:1373,,
-1978-nacional-0230,1978 Nacional,Quartas de final,,14,1978-12-27,,Talleres,Huracán,3,0,,,,,,,RSSSF,rsssf:arg78:1374,,
-1978-nacional-0231,1978 Nacional,Quartas de final,,14,1978-12-27,,Vélez Sarsfield,River Plate,2,1,,,,,,,RSSSF,rsssf:arg78:1375,,
-1978-nacional-0232,1978 Nacional,Quartas de final,,14,1978-12-27,,Unión,Racing Club,1,0,,,,,,,RSSSF,rsssf:arg78:1376,,
-1978-nacional-0233,1978 Nacional,Semifinal,,14,1978-12-30,,Independiente,Talleres,2,1,,,,,,,RSSSF,rsssf:arg78:1385,,
-1978-nacional-0234,1978 Nacional,Semifinal,,14,1978-12-30,,Unión,River Plate,0,1,,,,,,,RSSSF,rsssf:arg78:1386,,
-1978-nacional-0235,1978 Nacional,Semifinal,,14,1979-01-03,,Talleres,Independiente,1,2,,,,Córdoba,,,RSSSF,rsssf:arg78:1390,,at Córdoba
-1978-nacional-0236,1978 Nacional,Semifinal,,14,1979-01-03,,River Plate,Unión,1,1,,,,,,,RSSSF,rsssf:arg78:1391,,
-1978-nacional-0237,1978 Nacional,Final,,14,1979-01-07,,River Plate,Independiente,0,0,,,,,,,RSSSF,rsssf:arg78:1402,,
-1978-nacional-0238,1978 Nacional,Final,,14,1979-01-10,,Independiente,River Plate,2,0,,,,,,,RSSSF,rsssf:arg78:1406,,
+1978-nacional-0225,1978 Nacional,Quartas de final,,,1978-12-23,,Colón,Independiente,2,2,,,,,,,RSSSF,rsssf:arg78:1366,,
+1978-nacional-0226,1978 Nacional,Quartas de final,,,1978-12-23,,Huracán,Talleres,2,1,,,,,,,RSSSF,rsssf:arg78:1367,,
+1978-nacional-0227,1978 Nacional,Quartas de final,,,1978-12-23,,River Plate,Vélez Sarsfield,2,0,,,,,,,RSSSF,rsssf:arg78:1368,,
+1978-nacional-0228,1978 Nacional,Quartas de final,,,1978-12-23,,Racing Club,Unión,1,2,,,,,,,RSSSF,rsssf:arg78:1369,,
+1978-nacional-0229,1978 Nacional,Quartas de final,,,1978-12-27,,Independiente,Colón,2,0,,,,,,,RSSSF,rsssf:arg78:1373,,
+1978-nacional-0230,1978 Nacional,Quartas de final,,,1978-12-27,,Talleres,Huracán,3,0,,,,,,,RSSSF,rsssf:arg78:1374,,
+1978-nacional-0231,1978 Nacional,Quartas de final,,,1978-12-27,,Vélez Sarsfield,River Plate,2,1,,,,,,,RSSSF,rsssf:arg78:1375,,
+1978-nacional-0232,1978 Nacional,Quartas de final,,,1978-12-27,,Unión,Racing Club,1,0,,,,,,,RSSSF,rsssf:arg78:1376,,
+1978-nacional-0233,1978 Nacional,Semifinal,,,1978-12-30,,Independiente,Talleres,2,1,,,,,,,RSSSF,rsssf:arg78:1385,,
+1978-nacional-0234,1978 Nacional,Semifinal,,,1978-12-30,,Unión,River Plate,0,1,,,,,,,RSSSF,rsssf:arg78:1386,,
+1978-nacional-0235,1978 Nacional,Semifinal,,,1979-01-03,,Talleres,Independiente,1,2,,,,Córdoba,,,RSSSF,rsssf:arg78:1390,,at Córdoba
+1978-nacional-0236,1978 Nacional,Semifinal,,,1979-01-03,,River Plate,Unión,1,1,,,,,,,RSSSF,rsssf:arg78:1391,,
+1978-nacional-0237,1978 Nacional,Final,,,1979-01-07,,River Plate,Independiente,0,0,,,,,,,RSSSF,rsssf:arg78:1402,,
+1978-nacional-0238,1978 Nacional,Final,,,1979-01-10,,Independiente,River Plate,2,0,,,,,,,RSSSF,rsssf:arg78:1406,,
 1979-metropolitano-0001,1979 Metropolitano,Primeira fase,A,1,1979-03-04,,Vélez Sarsfield,Racing Club,1,1,,,,,,,RSSSF,rsssf:arg79:85,,
 1979-metropolitano-0002,1979 Metropolitano,Primeira fase,A,1,1979-03-05,,Gimnasia La Plata,Platense,2,1,,,,,,,RSSSF,rsssf:arg79:87,,
 1979-metropolitano-0003,1979 Metropolitano,Primeira fase,A,1,1979-03-05,,Quilmes,Newell's Old Boys,0,0,,,,Estádio do Banfield,,,RSSSF,rsssf:arg79:88,,at Banfield
@@ -25065,13 +25065,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1979-metropolitano-0190,1979 Metropolitano,Grupo do rebaixamento,,5,1979-08-19,,Platense,Atlanta,1,0,,,,,,,RSSSF,rsssf:arg79:437,,
 1979-metropolitano-0191,1979 Metropolitano,Grupo do rebaixamento,,6,1979-08-26,,Atlanta,Gimnasia La Plata,3,1,,,,,,,RSSSF,rsssf:arg79:440,,
 1979-metropolitano-0192,1979 Metropolitano,Grupo do rebaixamento,,6,1979-08-26,,Chacarita Juniors,Platense,1,2,,,,,,,RSSSF,rsssf:arg79:441,,
-1979-metropolitano-0193,1979 Metropolitano,Desempate do grupo,,18,1979-07-22,,Vélez Sarsfield,Argentinos Juniors,4,0,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg79:214,,at Ferro Carril Oeste (BUE)
-1979-metropolitano-0194,1979 Metropolitano,Semifinal,,18,1979-07-29,,River Plate,Independiente,4,3,,,,,,,RSSSF,rsssf:arg79:375,,
-1979-metropolitano-0195,1979 Metropolitano,Semifinal,,18,1979-07-29,,Rosario Central,Vélez Sarsfield,0,1,,,,,,,RSSSF,rsssf:arg79:376,,
-1979-metropolitano-0196,1979 Metropolitano,Semifinal,,18,1979-08-05,,Independiente,River Plate,1,2,,,,,,,RSSSF,rsssf:arg79:379,,
-1979-metropolitano-0197,1979 Metropolitano,Semifinal,,18,1979-08-05,,Vélez Sarsfield,Rosario Central,0,0,,,,,,,RSSSF,rsssf:arg79:380,,
-1979-metropolitano-0198,1979 Metropolitano,Final,,18,1979-08-12,,Vélez Sarsfield,River Plate,0,2,,,,,,,RSSSF,rsssf:arg79:385,,
-1979-metropolitano-0199,1979 Metropolitano,Final,,18,1979-08-19,,River Plate,Vélez Sarsfield,5,1,,,,,,,RSSSF,rsssf:arg79:388,,
+1979-metropolitano-0193,1979 Metropolitano,Desempate do grupo,,,1979-07-22,,Vélez Sarsfield,Argentinos Juniors,4,0,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg79:214,,at Ferro Carril Oeste (BUE)
+1979-metropolitano-0194,1979 Metropolitano,Semifinal,,,1979-07-29,,River Plate,Independiente,4,3,,,,,,,RSSSF,rsssf:arg79:375,,
+1979-metropolitano-0195,1979 Metropolitano,Semifinal,,,1979-07-29,,Rosario Central,Vélez Sarsfield,0,1,,,,,,,RSSSF,rsssf:arg79:376,,
+1979-metropolitano-0196,1979 Metropolitano,Semifinal,,,1979-08-05,,Independiente,River Plate,1,2,,,,,,,RSSSF,rsssf:arg79:379,,
+1979-metropolitano-0197,1979 Metropolitano,Semifinal,,,1979-08-05,,Vélez Sarsfield,Rosario Central,0,0,,,,,,,RSSSF,rsssf:arg79:380,,
+1979-metropolitano-0198,1979 Metropolitano,Final,,,1979-08-12,,Vélez Sarsfield,River Plate,0,2,,,,,,,RSSSF,rsssf:arg79:385,,
+1979-metropolitano-0199,1979 Metropolitano,Final,,,1979-08-19,,River Plate,Vélez Sarsfield,5,1,,,,,,,RSSSF,rsssf:arg79:388,,
 1979-nacional-0001,1979 Nacional,Primeira fase,A,1,1979-09-02,,Alianza Juventud Pringles,San Martín de Tucumán,0,0,,,,Estudiantes (LUQ),,,RSSSF,rsssf:arg79:543,,at Estudiantes (LUQ)
 1979-nacional-0002,1979 Nacional,Primeira fase,A,1,1979-09-02,,Atlético Ledesma,Vélez Sarsfield,0,0,,,,,,,RSSSF,rsssf:arg79:544,,
 1979-nacional-0003,1979 Nacional,Primeira fase,A,1,1979-09-02,,Ferro Carril Oeste,Unión,0,1,,,,,,,RSSSF,rsssf:arg79:545,,
@@ -25269,20 +25269,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1979-nacional-0195,1979 Nacional,Primeira fase,,13,1979-11-25,,Chaco For Ever,Gimnasia y Tiro,4,1,,,,,,,RSSSF,rsssf:arg79:918,,jogo interzonal
 1979-nacional-0196,1979 Nacional,Primeira fase,,14,1979-12-02,,Atlético Tucumán,San Martín de Tucumán,2,2,,,,,,,RSSSF,rsssf:arg79:921,,jogo interzonal
 1979-nacional-0197,1979 Nacional,Primeira fase,,14,1979-12-02,,Kimberley,Cipolletti,3,0,,,,Mar del Plata,,,RSSSF,rsssf:arg79:922,,at Mar del Plata; jogo interzonal
-1979-nacional-0198,1979 Nacional,Quartas de final,,14,1979-12-05,,Instituto,Atlético Tucumán,3,2,,,,Córdoba,,,RSSSF,rsssf:arg79:937,,at Córdoba
-1979-nacional-0199,1979 Nacional,Quartas de final,,14,1979-12-05,,Racing Club,Rosario Central,1,3,,,,,,,RSSSF,rsssf:arg79:938,,
-1979-nacional-0200,1979 Nacional,Quartas de final,,14,1979-12-05,,Unión,Talleres,3,0,,,,,,,RSSSF,rsssf:arg79:939,,
-1979-nacional-0201,1979 Nacional,Quartas de final,,14,1979-12-05,,Vélez Sarsfield,River Plate,1,0,,,,,,,RSSSF,rsssf:arg79:940,,
-1979-nacional-0202,1979 Nacional,Quartas de final,,14,1979-12-09,,Atlético Tucumán,Instituto,3,0,,,,,,,RSSSF,rsssf:arg79:943,,
-1979-nacional-0203,1979 Nacional,Quartas de final,,14,1979-12-09,,River Plate,Vélez Sarsfield,1,0,4,3,,,,,RSSSF,rsssf:arg79:944,,"aet, pen 4-3"
-1979-nacional-0204,1979 Nacional,Quartas de final,,14,1979-12-09,,Rosario Central,Racing Club,3,0,,,,,,,RSSSF,rsssf:arg79:945,,
-1979-nacional-0205,1979 Nacional,Quartas de final,,14,1979-12-09,,Talleres,Unión,2,0,,,,Córdoba,,,RSSSF,rsssf:arg79:946,,at Córdoba
-1979-nacional-0206,1979 Nacional,Semifinal,,14,1979-12-12,,Atlético Tucumán,Unión,0,2,,,,,,,RSSSF,rsssf:arg79:951,,
-1979-nacional-0207,1979 Nacional,Semifinal,,14,1979-12-12,,River Plate,Rosario Central,4,0,,,,,,,RSSSF,rsssf:arg79:952,,
-1979-nacional-0208,1979 Nacional,Semifinal,,14,1979-12-16,,Rosario Central,River Plate,1,3,,,,,,,RSSSF,rsssf:arg79:955,,
-1979-nacional-0209,1979 Nacional,Semifinal,,14,1979-12-16,,Unión,Atlético Tucumán,2,0,,,,,,,RSSSF,rsssf:arg79:956,,
-1979-nacional-0210,1979 Nacional,Final,,14,1979-12-19,,Unión,River Plate,1,1,,,,,,,RSSSF,rsssf:arg79:961,,
-1979-nacional-0211,1979 Nacional,Final,,14,1979-12-23,,River Plate,Unión,0,0,,,,,,,RSSSF,rsssf:arg79:964,,
+1979-nacional-0198,1979 Nacional,Quartas de final,,,1979-12-05,,Instituto,Atlético Tucumán,3,2,,,,Córdoba,,,RSSSF,rsssf:arg79:937,,at Córdoba
+1979-nacional-0199,1979 Nacional,Quartas de final,,,1979-12-05,,Racing Club,Rosario Central,1,3,,,,,,,RSSSF,rsssf:arg79:938,,
+1979-nacional-0200,1979 Nacional,Quartas de final,,,1979-12-05,,Unión,Talleres,3,0,,,,,,,RSSSF,rsssf:arg79:939,,
+1979-nacional-0201,1979 Nacional,Quartas de final,,,1979-12-05,,Vélez Sarsfield,River Plate,1,0,,,,,,,RSSSF,rsssf:arg79:940,,
+1979-nacional-0202,1979 Nacional,Quartas de final,,,1979-12-09,,Atlético Tucumán,Instituto,3,0,,,,,,,RSSSF,rsssf:arg79:943,,
+1979-nacional-0203,1979 Nacional,Quartas de final,,,1979-12-09,,River Plate,Vélez Sarsfield,1,0,4,3,,,,,RSSSF,rsssf:arg79:944,,"aet, pen 4-3"
+1979-nacional-0204,1979 Nacional,Quartas de final,,,1979-12-09,,Rosario Central,Racing Club,3,0,,,,,,,RSSSF,rsssf:arg79:945,,
+1979-nacional-0205,1979 Nacional,Quartas de final,,,1979-12-09,,Talleres,Unión,2,0,,,,Córdoba,,,RSSSF,rsssf:arg79:946,,at Córdoba
+1979-nacional-0206,1979 Nacional,Semifinal,,,1979-12-12,,Atlético Tucumán,Unión,0,2,,,,,,,RSSSF,rsssf:arg79:951,,
+1979-nacional-0207,1979 Nacional,Semifinal,,,1979-12-12,,River Plate,Rosario Central,4,0,,,,,,,RSSSF,rsssf:arg79:952,,
+1979-nacional-0208,1979 Nacional,Semifinal,,,1979-12-16,,Rosario Central,River Plate,1,3,,,,,,,RSSSF,rsssf:arg79:955,,
+1979-nacional-0209,1979 Nacional,Semifinal,,,1979-12-16,,Unión,Atlético Tucumán,2,0,,,,,,,RSSSF,rsssf:arg79:956,,
+1979-nacional-0210,1979 Nacional,Final,,,1979-12-19,,Unión,River Plate,1,1,,,,,,,RSSSF,rsssf:arg79:961,,
+1979-nacional-0211,1979 Nacional,Final,,,1979-12-23,,River Plate,Unión,0,0,,,,,,,RSSSF,rsssf:arg79:964,,
 1980-metropolitano-0001,1980 Metropolitano,Fase única,,1,1980-02-10,,All Boys,Platense,0,0,,,,,,,RSSSF,rsssf:arg80:44,,
 1980-metropolitano-0002,1980 Metropolitano,Fase única,,1,1980-02-10,,Huracán,Talleres,1,1,,,,,,,RSSSF,rsssf:arg80:45,,
 1980-metropolitano-0003,1980 Metropolitano,Fase única,,1,1980-02-10,,Independiente,Argentinos Juniors,2,3,,,,,,,RSSSF,rsssf:arg80:46,,
@@ -26691,7 +26691,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1982-metropolitano-0340,1982 Metropolitano,Fase única,,38,1983-02-14,,Vélez Sarsfield,Ferro Carril Oeste,1,0,,,,,,,RSSSF,rsssf:arg82:1292,,
 1982-metropolitano-0341,1982 Metropolitano,Fase única,,38,1983-02-14,,Talleres,Estudiantes,0,2,,,,Córdoba,,,RSSSF,rsssf:arg82:1293,,at Córdoba
 1982-metropolitano-0342,1982 Metropolitano,Fase única,,38,1983-02-14,,Racing de Córdoba,Independiente,2,2,,,,Estádio do Instituto,,,RSSSF,rsssf:arg82:1294,,at Instituto
-1982-metropolitano-0343,1982 Metropolitano,Desempate do rebaixamento,,38,1983-02-20,,Unión,Quilmes,1,0,,,,Estádio do Sarmiento,,,RSSSF,rsssf:arg82:1352,,at Sarmiento
+1982-metropolitano-0343,1982 Metropolitano,Desempate do rebaixamento,,,1983-02-20,,Unión,Quilmes,1,0,,,,Estádio do Sarmiento,,,RSSSF,rsssf:arg82:1352,,at Sarmiento
 1982-nacional-0001,1982 Nacional,Primeira fase,A,1,1982-02-12,,Independiente Rivadavia,Newell's Old Boys,0,0,,,,Malvinas Argentinas,,,RSSSF,rsssf:arg82:25,,at Malvinas Argentinas
 1982-nacional-0002,1982 Nacional,Primeira fase,A,1,1982-02-12,,Instituto,Quilmes,1,1,,,,Córdoba,,,RSSSF,rsssf:arg82:26,,at Córdoba
 1982-nacional-0003,1982 Nacional,Primeira fase,A,1,1982-02-14,,Gimnasia de Jujuy,Sarmiento,0,0,,,,,,,RSSSF,rsssf:arg82:28,,
@@ -26948,20 +26948,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1982-nacional-0254,1982 Nacional,Primeira fase,,13,1982-04-25,,Argentinos Juniors,Platense,1,1,,,,,,,RSSSF,rsssf:arg82:633,,jogo interzonal
 1982-nacional-0255,1982 Nacional,Primeira fase,,13,1982-04-25,,Unión San Vicente,Racing de Córdoba,0,3,,,,Córdoba,,,RSSSF,rsssf:arg82:634,,at Córdoba; jogo interzonal
 1982-nacional-0256,1982 Nacional,Primeira fase,,13,1982-04-25,,Ferro Carril Oeste,Vélez Sarsfield,2,1,,,,,,,RSSSF,rsssf:arg82:635,,jogo interzonal
-1982-nacional-0257,1982 Nacional,Quartas de final,,13,1982-05-23,,Independiente Rivadavia,Ferro Carril Oeste,0,1,,,,Malvinas Argentinas,,,RSSSF,rsssf:arg82:642,,at Malvinas Argentinas
-1982-nacional-0258,1982 Nacional,Quartas de final,,13,1982-05-23,,Talleres,Racing de Córdoba,1,1,,,,Córdoba,,,RSSSF,rsssf:arg82:643,,at Córdoba
-1982-nacional-0259,1982 Nacional,Quartas de final,,13,1982-05-23,,Estudiantes,San Martín de Tucumán,3,1,,,,,,,RSSSF,rsssf:arg82:644,,
-1982-nacional-0260,1982 Nacional,Quartas de final,,13,1982-05-23,,Unión,Quilmes,1,1,,,,,,,RSSSF,rsssf:arg82:645,,
-1982-nacional-0261,1982 Nacional,Quartas de final,,13,1982-05-30,,Ferro Carril Oeste,Independiente Rivadavia,0,0,,,,,,,RSSSF,rsssf:arg82:649,,
-1982-nacional-0262,1982 Nacional,Quartas de final,,13,1982-05-30,,Racing de Córdoba,Talleres,1,3,,,,Córdoba,,,RSSSF,rsssf:arg82:650,,at Córdoba
-1982-nacional-0263,1982 Nacional,Quartas de final,,13,1982-05-30,,San Martín de Tucumán,Estudiantes,2,2,,,,,,,RSSSF,rsssf:arg82:651,,
-1982-nacional-0264,1982 Nacional,Quartas de final,,13,1982-05-30,,Quilmes,Unión,1,1,5,4,,,,,RSSSF,rsssf:arg82:652,,
-1982-nacional-0265,1982 Nacional,Semifinal,,13,1982-06-06,,Ferro Carril Oeste,Talleres,4,0,,,,,,,RSSSF,rsssf:arg82:658,,
-1982-nacional-0266,1982 Nacional,Semifinal,,13,1982-06-06,,Quilmes,Estudiantes,2,0,,,,,,,RSSSF,rsssf:arg82:659,,
-1982-nacional-0267,1982 Nacional,Semifinal,,13,1982-06-13,,Talleres,Ferro Carril Oeste,4,4,,,,Córdoba,,,RSSSF,rsssf:arg82:663,,at Córdoba
-1982-nacional-0268,1982 Nacional,Semifinal,,13,1982-06-13,,Estudiantes,Quilmes,0,1,,,,,,,RSSSF,rsssf:arg82:664,,
-1982-nacional-0269,1982 Nacional,Final,,13,1982-06-20,,Quilmes,Ferro Carril Oeste,0,0,,,,,,,RSSSF,rsssf:arg82:671,,
-1982-nacional-0270,1982 Nacional,Final,,13,1982-06-27,,Ferro Carril Oeste,Quilmes,2,0,,,,,,,RSSSF,rsssf:arg82:675,,
+1982-nacional-0257,1982 Nacional,Quartas de final,,,1982-05-23,,Independiente Rivadavia,Ferro Carril Oeste,0,1,,,,Malvinas Argentinas,,,RSSSF,rsssf:arg82:642,,at Malvinas Argentinas
+1982-nacional-0258,1982 Nacional,Quartas de final,,,1982-05-23,,Talleres,Racing de Córdoba,1,1,,,,Córdoba,,,RSSSF,rsssf:arg82:643,,at Córdoba
+1982-nacional-0259,1982 Nacional,Quartas de final,,,1982-05-23,,Estudiantes,San Martín de Tucumán,3,1,,,,,,,RSSSF,rsssf:arg82:644,,
+1982-nacional-0260,1982 Nacional,Quartas de final,,,1982-05-23,,Unión,Quilmes,1,1,,,,,,,RSSSF,rsssf:arg82:645,,
+1982-nacional-0261,1982 Nacional,Quartas de final,,,1982-05-30,,Ferro Carril Oeste,Independiente Rivadavia,0,0,,,,,,,RSSSF,rsssf:arg82:649,,
+1982-nacional-0262,1982 Nacional,Quartas de final,,,1982-05-30,,Racing de Córdoba,Talleres,1,3,,,,Córdoba,,,RSSSF,rsssf:arg82:650,,at Córdoba
+1982-nacional-0263,1982 Nacional,Quartas de final,,,1982-05-30,,San Martín de Tucumán,Estudiantes,2,2,,,,,,,RSSSF,rsssf:arg82:651,,
+1982-nacional-0264,1982 Nacional,Quartas de final,,,1982-05-30,,Quilmes,Unión,1,1,5,4,,,,,RSSSF,rsssf:arg82:652,,
+1982-nacional-0265,1982 Nacional,Semifinal,,,1982-06-06,,Ferro Carril Oeste,Talleres,4,0,,,,,,,RSSSF,rsssf:arg82:658,,
+1982-nacional-0266,1982 Nacional,Semifinal,,,1982-06-06,,Quilmes,Estudiantes,2,0,,,,,,,RSSSF,rsssf:arg82:659,,
+1982-nacional-0267,1982 Nacional,Semifinal,,,1982-06-13,,Talleres,Ferro Carril Oeste,4,4,,,,Córdoba,,,RSSSF,rsssf:arg82:663,,at Córdoba
+1982-nacional-0268,1982 Nacional,Semifinal,,,1982-06-13,,Estudiantes,Quilmes,0,1,,,,,,,RSSSF,rsssf:arg82:664,,
+1982-nacional-0269,1982 Nacional,Final,,,1982-06-20,,Quilmes,Ferro Carril Oeste,0,0,,,,,,,RSSSF,rsssf:arg82:671,,
+1982-nacional-0270,1982 Nacional,Final,,,1982-06-27,,Ferro Carril Oeste,Quilmes,2,0,,,,,,,RSSSF,rsssf:arg82:675,,
 1983-metropolitano-0001,1983 Metropolitano,Fase única,,1,1983-06-11,,Newell's Old Boys,Racing Club,1,0,,,,,,,RSSSF,rsssf:arg83:632,,
 1983-metropolitano-0002,1983 Metropolitano,Fase única,,1,1983-06-12,,Argentinos Juniors,Temperley,2,1,,,,,,,RSSSF,rsssf:arg83:634,,
 1983-metropolitano-0003,1983 Metropolitano,Fase única,,1,1983-06-12,,Estudiantes,Vélez Sarsfield,2,1,,,,,,,RSSSF,rsssf:arg83:635,,
@@ -27956,20 +27956,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1984-nacional-0110,1984 Nacional,Primeira fase,H,6,1984-04-11,,Huracán,Ferro Carril Oeste,1,0,6,7,,,,,RSSSF,rsssf:arg84:481,,aet
 1984-nacional-0111,1984 Nacional,Primeira fase,H,6,1984-04-11,,Newell's Old Boys,Olimpo,1,1,7,6,,,,,RSSSF,rsssf:arg84:482,,aet
 1984-nacional-0112,1984 Nacional,Primeira fase,H,6,1984-04-14,,Atlético Tucumán,Belgrano,0,0,,,,Estádio do Central Córdoba de Santiago del Estero,,,RSSSF,rsssf:arg84:484,,Suspended in 64'; continued on Apr 14; at Central Córdoba (Santiago del Estero)
-1984-nacional-0113,1984 Nacional,Quartas de final,,6,1984-04-18,,Belgrano,River Plate,0,4,,,,Estadio Córdoba,,,RSSSF,rsssf:arg84:493,,at Estadio Córdoba
-1984-nacional-0114,1984 Nacional,Quartas de final,,6,1984-04-18,,Argentinos Juniors,Talleres,2,1,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg84:494,,at Ferro Carril Oeste
-1984-nacional-0115,1984 Nacional,Quartas de final,,6,1984-04-18,,Newell's Old Boys,San Lorenzo,2,2,,,,,,,RSSSF,rsssf:arg84:495,,
-1984-nacional-0116,1984 Nacional,Quartas de final,,6,1984-04-26,,Ferro Carril Oeste,Independiente,1,1,,,,,,,RSSSF,rsssf:arg84:497,,
-1984-nacional-0117,1984 Nacional,Quartas de final,,6,1984-04-25,,River Plate,Belgrano,0,2,,,,,,,RSSSF,rsssf:arg84:502,,
-1984-nacional-0118,1984 Nacional,Quartas de final,,6,1984-04-25,,Talleres,Argentinos Juniors,4,2,,,,Estadio Córdoba,,,RSSSF,rsssf:arg84:503,,at Estadio Córdoba
-1984-nacional-0119,1984 Nacional,Quartas de final,,6,1984-04-25,,San Lorenzo,Newell's Old Boys,2,1,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg84:504,,at Atlanta
-1984-nacional-0120,1984 Nacional,Quartas de final,,6,1984-05-02,,Independiente,Ferro Carril Oeste,0,1,,,,,,,RSSSF,rsssf:arg84:506,,
-1984-nacional-0121,1984 Nacional,Semifinal,,6,1984-05-02,,San Lorenzo,River Plate,1,2,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg84:514,,at Vélez Sarsfield
-1984-nacional-0122,1984 Nacional,Semifinal,,6,1984-05-09,,Ferro Carril Oeste,Talleres,1,0,,,,,,,RSSSF,rsssf:arg84:516 ogol:1716572,,
-1984-nacional-0123,1984 Nacional,Semifinal,,6,1984-05-09,,River Plate,San Lorenzo,2,1,,,,,,,RSSSF,rsssf:arg84:521,,
-1984-nacional-0124,1984 Nacional,Semifinal,,6,1984-05-16,,Talleres,Ferro Carril Oeste,1,1,,,,Estadio Córdoba,,,RSSSF,rsssf:arg84:523,,at Estadio Córdoba
-1984-nacional-0125,1984 Nacional,Final,,6,1984-05-24,,River Plate,Ferro Carril Oeste,0,3,,,,,,,RSSSF,rsssf:arg84:532,,
-1984-nacional-0126,1984 Nacional,Final,,6,1984-05-30,,Ferro Carril Oeste,River Plate,1,0,,,,,,,RSSSF,rsssf:arg84:537,,Suspended in 70; not continued
+1984-nacional-0113,1984 Nacional,Quartas de final,,,1984-04-18,,Belgrano,River Plate,0,4,,,,Estadio Córdoba,,,RSSSF,rsssf:arg84:493,,at Estadio Córdoba
+1984-nacional-0114,1984 Nacional,Quartas de final,,,1984-04-18,,Argentinos Juniors,Talleres,2,1,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg84:494,,at Ferro Carril Oeste
+1984-nacional-0115,1984 Nacional,Quartas de final,,,1984-04-18,,Newell's Old Boys,San Lorenzo,2,2,,,,,,,RSSSF,rsssf:arg84:495,,
+1984-nacional-0116,1984 Nacional,Quartas de final,,,1984-04-26,,Ferro Carril Oeste,Independiente,1,1,,,,,,,RSSSF,rsssf:arg84:497,,
+1984-nacional-0117,1984 Nacional,Quartas de final,,,1984-04-25,,River Plate,Belgrano,0,2,,,,,,,RSSSF,rsssf:arg84:502,,
+1984-nacional-0118,1984 Nacional,Quartas de final,,,1984-04-25,,Talleres,Argentinos Juniors,4,2,,,,Estadio Córdoba,,,RSSSF,rsssf:arg84:503,,at Estadio Córdoba
+1984-nacional-0119,1984 Nacional,Quartas de final,,,1984-04-25,,San Lorenzo,Newell's Old Boys,2,1,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg84:504,,at Atlanta
+1984-nacional-0120,1984 Nacional,Quartas de final,,,1984-05-02,,Independiente,Ferro Carril Oeste,0,1,,,,,,,RSSSF,rsssf:arg84:506,,
+1984-nacional-0121,1984 Nacional,Semifinal,,,1984-05-02,,San Lorenzo,River Plate,1,2,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg84:514,,at Vélez Sarsfield
+1984-nacional-0122,1984 Nacional,Semifinal,,5,1984-05-09,,Ferro Carril Oeste,Talleres,1,0,,,,,,,RSSSF,rsssf:arg84:516 ogol:1716572,,
+1984-nacional-0123,1984 Nacional,Semifinal,,,1984-05-09,,River Plate,San Lorenzo,2,1,,,,,,,RSSSF,rsssf:arg84:521,,
+1984-nacional-0124,1984 Nacional,Semifinal,,,1984-05-16,,Talleres,Ferro Carril Oeste,1,1,,,,Estadio Córdoba,,,RSSSF,rsssf:arg84:523,,at Estadio Córdoba
+1984-nacional-0125,1984 Nacional,Final,,,1984-05-24,,River Plate,Ferro Carril Oeste,0,3,,,,,,,RSSSF,rsssf:arg84:532,,
+1984-nacional-0126,1984 Nacional,Final,,,1984-05-30,,Ferro Carril Oeste,River Plate,1,0,,,,,,,RSSSF,rsssf:arg84:537,,Suspended in 70; not continued
 1985-nacional-0001,1985 Nacional,Primeira fase,A,1,1985-01-01,,Estudiantes,Racing de Córdoba,4,0,,,,,,,RSSSF,rsssf:arg85:18,,
 1985-nacional-0002,1985 Nacional,Primeira fase,A,1,1985-01-01,,Ramón Santamarina,Platense,2,1,,,,,,,RSSSF,rsssf:arg85:19,,Municipal General San Martín
 1985-nacional-0003,1985 Nacional,Primeira fase,A,1,1985-02-01,,Estudiantes,Ramón Santamarina,1,0,,,,,,,RSSSF,rsssf:arg85:24,,
@@ -28853,7 +28853,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1986-87-0379,1986/87,Fase única,,38,1987-05-02,,Argentinos Juniors,Ferro Carril Oeste,0,0,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg87:534 ogol:1627887,,
 1986-87-0380,1986/87,Fase única,,38,1987-05-02,,Estudiantes,Racing de Córdoba,1,0,,,,,,,RSSSF,rsssf:arg87:535 ogol:1627889,,
 1986-87-0381,1986/87,Fase única,,38,1987-05-02,,Unión,Gimnasia La Plata,2,1,,,,,,,RSSSF,rsssf:arg87:536 ogol:1627896,,
-1986-87-0382,1986/87,Desempate do rebaixamento,,38,1987-05-06,,Platense,Temperley,2,0,,,,Estádio do Huracán,,,RSSSF,rsssf:arg87:588,,at Huracán
+1986-87-0382,1986/87,Desempate do rebaixamento,,,1987-05-06,,Platense,Temperley,2,0,,,,Estádio do Huracán,,,RSSSF,rsssf:arg87:588,,at Huracán
 1987-88-0001,1987/88,Fase única,,1,1987-08-30,,Gimnasia La Plata,River Plate,0,0,,,,,,,RSSSF,rsssf:arg88:14 ogol:1621996,,
 1987-88-0002,1987/88,Fase única,,1,1987-08-30,,Argentinos Juniors,Instituto,0,0,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg88:15 ogol:1621993,,at Ferro Carril Oeste
 1987-88-0003,1987/88,Fase única,,1,1987-08-30,,Banfield,Rosario Central,0,1,,,,,,,RSSSF,rsssf:arg88:16 ogol:1621994,,
@@ -29234,7 +29234,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1987-88-0378,1987/88,Fase única,,38,1988-06-05,,San Lorenzo,Vélez Sarsfield,0,0,,,,Estádio do Huracán,,,RSSSF,rsssf:arg88:544 ogol:1622370,,at Huracán
 1987-88-0379,1987/88,Fase única,,38,1988-06-05,,Talleres,Estudiantes,2,1,,,,Estadio Córdoba,,,RSSSF,rsssf:arg88:545 ogol:1622371,,at Estadio Córdoba
 1987-88-0380,1987/88,Fase única,,38,1988-06-05,,Unión,Racing de Córdoba,1,0,,,,,,,RSSSF,rsssf:arg88:546 ogol:1622372,,
-1987-88-0381,1987/88,Desempate do rebaixamento,,38,1988-06-08,,Unión,Racing de Córdoba,1,1,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg88:588,,at Boca Juniors
+1987-88-0381,1987/88,Desempate do rebaixamento,,,1988-06-08,,Unión,Racing de Córdoba,1,1,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg88:588,,at Boca Juniors
 1988-89-0001,1988/89,Fase única,,1,1988-09-11,,San Martín de Tucumán,Instituto,2,0,,,,,,,RSSSF,rsssf:arg89:80,,
 1988-89-0002,1988/89,Fase única,,1,1988-09-11,,Ferro Carril Oeste,Newell's Old Boys,0,0,3,1,,,,,RSSSF,rsssf:arg89:81,,
 1988-89-0003,1988/89,Fase única,,1,1988-09-11,,Racing de Córdoba,Gimnasia La Plata,2,1,,,,,,,RSSSF,rsssf:arg89:82,,
@@ -29995,7 +29995,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1989-90-0378,1989/90,Fase única,,38,1990-05-20,,Deportivo Español,Deportivo Mandiyú,0,0,,,,,,,RSSSF,rsssf:arg90:638 ogol:1715217,,
 1989-90-0379,1989/90,Fase única,,38,1990-05-20,,Vélez Sarsfield,Estudiantes,2,0,,,,,,,RSSSF,rsssf:arg90:639 ogol:1715225,,
 1989-90-0380,1989/90,Fase única,,38,1990-05-20,,Ferro Carril Oeste,Independiente,2,0,,,,,,,RSSSF,rsssf:arg90:640 ogol:1715218,,
-1989-90-0381,1989/90,Desempate do rebaixamento,,38,1990-05-25,,Chaco For Ever,Racing de Córdoba,5,0,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg90:718,"Ortolá, Scatolaro(2), Salaberry",at Boca Juniors
+1989-90-0381,1989/90,Desempate do rebaixamento,,,1990-05-25,,Chaco For Ever,Racing de Córdoba,5,0,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg90:718,"Ortolá, Scatolaro(2), Salaberry",at Boca Juniors
 1990-91-0001,1990/91,Apertura,,1,1990-08-20,,Estudiantes,San Lorenzo,1,1,,,,,,,RSSSF,rsssf:arg91:51 ogol:2844206,,
 1990-91-0002,1990/91,Apertura,,1,1990-08-20,,Newell's Old Boys,Platense,1,0,,,,,,,RSSSF,rsssf:arg91:53 ogol:2844208,,
 1990-91-0003,1990/91,Apertura,,1,1990-08-20,,Boca Juniors,Argentinos Juniors,3,2,,,,,,,RSSSF,rsssf:arg91:55 ogol:2844203,,
@@ -30376,8 +30376,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1990-91-0378,1990/91,Clausura,,19,1991-06-30,,Deportivo Mandiyú,Argentinos Juniors,2,0,,,,Estádio do Huracán de Corrientes,,,RSSSF,rsssf:arg91:996 ogol:2844583,,at Huracán Corrientes
 1990-91-0379,1990/91,Clausura,,19,1991-06-30,,Boca Juniors,Platense,3,0,,,,,,,RSSSF,rsssf:arg91:998 ogol:2844581,,
 1990-91-0380,1990/91,Clausura,,19,1991-06-30,,Newell's Old Boys,San Lorenzo,1,1,,,,,,,RSSSF,rsssf:arg91:1000 ogol:2844587,,
-1990-91-0381,1990/91,Final,,19,1991-07-06,,Newell's Old Boys,Boca Juniors,1,0,,,,Estádio do Rosario Central,,,RSSSF,rsssf:arg91:1047 ogol:2844591,,at Rosario Central]  [Berizzo
-1990-91-0382,1990/91,Final,,19,1991-07-09,,Boca Juniors,Newell's Old Boys,1,0,1,3,,,,,RSSSF,rsssf:arg91:1051 ogol:2844592,,Reinoso
+1990-91-0381,1990/91,Final,,,1991-07-06,,Newell's Old Boys,Boca Juniors,1,0,,,,Estádio do Rosario Central,,,RSSSF,rsssf:arg91:1047 ogol:2844591,,at Rosario Central]  [Berizzo
+1990-91-0382,1990/91,Final,,,1991-07-09,,Boca Juniors,Newell's Old Boys,1,0,1,3,,,,,RSSSF,rsssf:arg91:1051 ogol:2844592,,Reinoso
 1991-92-apertura-0001,1991/92 Apertura,Fase única,,1,1991-09-10,,Platense,Independiente,1,0,,,,,,,RSSSF,rsssf:arg92:47,,
 1991-92-apertura-0002,1991/92 Apertura,Fase única,,1,1991-09-10,,Quilmes,Newell's Old Boys,0,1,,,,,,,RSSSF,rsssf:arg92:48 ogol:1635158,,
 1991-92-apertura-0003,1991/92 Apertura,Fase única,,1,1991-09-10,,Gimnasia La Plata,Deportivo Español,1,0,,,,,,,RSSSF,rsssf:arg92:49 ogol:1635156,,
@@ -36285,7 +36285,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-apertura-0191,2006/07 Apertura,Fase única,,19,2006-12-10,18:10,Estudiantes,Arsenal de Sarandí,2,0,,,,Ciudad de La Plata,La Plata,,RSSSF,rsssf:arg07:516 ogol:227323 espn:204451,,
 2006-07-apertura-0192,2006/07 Apertura,Fase única,,19,2006-12-10,17:00,Banfield,Belgrano,3,1,,,,Florencio Sola,Banfield,,RSSSF,rsssf:arg07:518 ogol:227321 espn:204447,,
 2006-07-apertura-0193,2006/07 Apertura,Fase única,,19,2006-12-10,18:10,Boca Juniors,Lanús,1,2,,,,Alberto J. Armando,Ipira,,RSSSF,rsssf:arg07:521 ogol:227322 espn:204446,,
-2006-07-apertura-0194,2006/07 Apertura,Desempate do título,,19,2006-12-13,17:10,Boca Juniors,Estudiantes,1,2,,,,José Amalfitani,Ipira,,RSSSF,rsssf:arg07:548 ogol:244251 espn:211855,,
+2006-07-apertura-0194,2006/07 Apertura,Desempate do título,,,2006-12-13,17:10,Boca Juniors,Estudiantes,1,2,,,,José Amalfitani,Ipira,,RSSSF,rsssf:arg07:548 ogol:244251 espn:211855,,
 2006-07-clausura-0001,2006/07 Clausura,Fase única,,1,2007-02-09,21:10,Independiente,Colón,1,3,,,,Presidente Perón,Avellaneda,18000,RSSSF,rsssf:arg07:592 ogol:244651 espn:214078,,at Racing Club
 2006-07-clausura-0002,2006/07 Clausura,Fase única,,1,2007-02-09,19:00,Gimnasia La Plata,Arsenal de Sarandí,0,2,,,,Ciudad de La Plata,La Plata,13000,RSSSF,rsssf:arg07:593 ogol:244649 espn:214077,,
 2006-07-clausura-0003,2006/07 Clausura,Fase única,,1,2007-02-10,21:10,Banfield,Boca Juniors,0,4,,,,Presidente Perón,Avellaneda,30000,RSSSF,rsssf:arg07:595 ogol:244647 espn:214080,,at Racing Club
@@ -37051,9 +37051,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-apertura-0189,2008/09 Apertura,Fase única,,19,2008-12-14,16:20,Lanús,San Martín de Tucumán,1,0,,,,Ciudad de Lanús,Lanús,,RSSSF,rsssf:arg09:532 ogol:468259 espn:246120,,
 2008-09-apertura-0190,2008/09 Apertura,Fase única,,19,2008-12-14,16:20,Independiente,Arsenal de Sarandí,1,2,,,,Presidente Perón,Avellaneda,,RSSSF,rsssf:arg09:534 ogol:468261 espn:246122,,at Racing Club
 2008-09-apertura-0191,2008/09 Apertura,Fase única,,19,2008-12-14,16:20,Argentinos Juniors,San Lorenzo,0,1,,,,Diego Armando Maradona,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg09:536 ogol:468262 espn:246123,,
-2008-09-apertura-0192,2008/09 Apertura,Desempate do título,,19,2008-12-17,17:30,Tigre,San Lorenzo,1,2,,,,José Amalfitani,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg09:570 espn:259204,,at Vélez Sarsfield
-2008-09-apertura-0193,2008/09 Apertura,Desempate do título,,19,2008-12-20,17:30,San Lorenzo,Boca Juniors,1,3,,,,Presidente Perón,Avellaneda,,RSSSF,rsssf:arg09:573 espn:259205,,at Racing Club
-2008-09-apertura-0194,2008/09 Apertura,Desempate do título,,19,2008-12-23,19:30,Boca Juniors,Tigre,0,1,,,,Presidente Perón,Avellaneda,,RSSSF,rsssf:arg09:577 espn:259206,,at Racing Club
+2008-09-apertura-0192,2008/09 Apertura,Desempate do título,,,2008-12-17,17:30,Tigre,San Lorenzo,1,2,,,,José Amalfitani,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg09:570 espn:259204,,at Vélez Sarsfield
+2008-09-apertura-0193,2008/09 Apertura,Desempate do título,,,2008-12-20,17:30,San Lorenzo,Boca Juniors,1,3,,,,Presidente Perón,Avellaneda,,RSSSF,rsssf:arg09:573 espn:259205,,at Racing Club
+2008-09-apertura-0194,2008/09 Apertura,Desempate do título,,,2008-12-23,19:30,Boca Juniors,Tigre,0,1,,,,Presidente Perón,Avellaneda,,RSSSF,rsssf:arg09:577 espn:259206,,at Racing Club
 2008-09-clausura-0001,2008/09 Clausura,Fase única,,1,2009-02-06,20:00,Huracán,San Martín de Tucumán,1,0,,,,Tomás A. Ducó,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg09:620 ogol:689928 espn:261124,,
 2008-09-clausura-0002,2008/09 Clausura,Fase única,,1,2009-02-06,18:00,Tigre,San Lorenzo,1,3,,,,Coliseo de Victoria,Victoria,,RSSSF,rsssf:arg09:622 ogol:689935 espn:261131,,
 2008-09-clausura-0003,2008/09 Clausura,Fase única,,1,2009-02-07,16:10,Newell's Old Boys,Gimnasia La Plata,3,0,,,,Newells (Santa Fe),Santa Fé,,RSSSF,rsssf:arg09:626 ogol:689930 espn:261126,,
@@ -40036,7 +40036,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0239,2016,Primeira fase,2,16,2016-05-22,18:30,Unión,Estudiantes,1,1,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2016:510 ogol:4854077 espn:440362,,"15 de Abril, Santa Fe, S"
 2016-0240,2016,Primeira fase,,16,2016-05-22,16:15,San Martín de San Juan,Godoy Cruz,2,0,,,,Ing. Hilario Sánchez,San Juan,,RSSSF,rsssf:arg2016:513 ogol:4854073 espn:440363,,"Ingeniero Hilario Sánchez, San Juan, J; jogo interzonal"
 2016-0241,2016,Primeira fase,,17,2016-05-28,17:00,Godoy Cruz,Estudiantes,0,1,,,,Mario Alberto Kempes,Córdoba,,RSSSF,rsssf:arg2016:517 ogol:5017071 espn:448823,,"Mario Alberto Kempes, Córdoba, X; jogo interzonal"
-2016-0242,2016,Final,,17,2016-05-29,16:15,San Lorenzo,Lanús,0,4,,,,Mâs Monumental,Buenos Aires,,RSSSF,rsssf:arg2016:520 espn:448810,,"Monumental Antonio Vespucio Liberti, Belgrano, C"
+2016-0242,2016,Final,,,2016-05-29,16:15,San Lorenzo,Lanús,0,4,,,,Mâs Monumental,Buenos Aires,,RSSSF,rsssf:arg2016:520 espn:448810,,"Monumental Antonio Vespucio Liberti, Belgrano, C"
 2016-17-0001,2016/17,Fase única,,1,2016-08-26,21:15,Godoy Cruz,Huracán,1,0,,,,Malvinas Argentinas (Mendoza),Mendoza,,RSSSF,rsssf:arg2017:81 ogol:5028358 espn:462912,,"Malvinas Argentinas, Mendoza, M"
 2016-17-0002,2016/17,Fase única,,1,2016-08-26,19:00,Sarmiento,Arsenal de Sarandí,1,0,,,,Eva Perón,Junin,,RSSSF,rsssf:arg2017:82 ogol:5028355 espn:462904,,"Eva Perón, Junín, B"
 2016-17-0003,2016/17,Fase única,,1,2016-08-27,14:00,Gimnasia La Plata,Vélez Sarsfield,2,0,,,,Juan Carmelo Zerillo (El Bosque),La Plata,,RSSSF,rsssf:arg2017:84 ogol:5028352 espn:462918,,"Del Bosque Juan Carmelo Zerillo, La Plata, B"
@@ -43165,21 +43165,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-apertura-0238,2025 Apertura,Primeira fase,,16,2025-05-04,15:30,San Martín de San Juan,Aldosivi,0,3,,,,Estadio Ingeniero Hilario Sánchez,San Juan,,RSSSF,rsssf:arg2025:414 ogol:10691469 espn:728188,,"Ingeniero Hilario Sánchez, San Juan, J; jogo interzonal"
 2025-apertura-0239,2025 Apertura,Primeira fase,A,16,2025-05-04,18:00,Tigre,Boca Juniors,1,1,,,,Monumental de Victoria (José Dellagiovanna),Buenos Aires,,RSSSF,rsssf:arg2025:415 ogol:10691477 espn:728191,,"José Dellagiovanna, Victoria, B"
 2025-apertura-0240,2025 Apertura,Primeira fase,B,16,2025-05-04,15:30,Gimnasia La Plata,Platense,1,0,,,,Juan Carmelo Zerillo (El Bosque),La Plata,,RSSSF,rsssf:arg2025:416 ogol:10691474 espn:728182,,"Juan Carmelo Zerillo, La Plata, B"
-2025-apertura-0241,2025 Apertura,Oitavas de final,,16,2025-05-10,,Boca Juniors,Lanús,0,0,4,2,,Alberto José Armando (La Bombonera),Buenos Aires,,RSSSF,rsssf:arg2025:457 ogol:10913961 espn:735663,,"Alberto J. Armando, La Boca, C"
-2025-apertura-0242,2025 Apertura,Oitavas de final,,16,2025-05-10,16:30,Rosario Central,Estudiantes,2,0,,,,Gigante de Arroyito,Rosario,,RSSSF,rsssf:arg2025:458 ogol:10913960 espn:735662,,"Gigante de Arroyito, Rosario, S"
-2025-apertura-0243,2025 Apertura,Oitavas de final,,16,2025-05-10,14:00,San Lorenzo,Tigre,2,1,,,,Nuevo Gasómetro,Buenos Aires,,RSSSF,rsssf:arg2025:459 ogol:10913958 espn:735658,,"Pedro Bidegain, Flores, C"
-2025-apertura-0244,2025 Apertura,Oitavas de final,,16,2025-05-10,18:45,Racing Club,Platense,0,1,,,,Presidente Perón (Cilindro de Avellaneda),Buenos Aires,,RSSSF,rsssf:arg2025:460 ogol:10913956 espn:735660,,"Presidente Perón, Avellaneda, B"
-2025-apertura-0245,2025 Apertura,Oitavas de final,,16,2025-05-11,18:00,Argentinos Juniors,Instituto,3,1,,,,Diego Armando Maradona,Buenos Aires,,RSSSF,rsssf:arg2025:462 ogol:10913959 espn:735664,,"Diego Armando Maradona, Villa General Mitre, C"
-2025-apertura-0246,2025 Apertura,Oitavas de final,,16,2025-05-11,20:30,Huracán,Deportivo Riestra,3,2,,,,Tomás Adolfo Ducó,Buenos Aires,,RSSSF,rsssf:arg2025:463 ogol:10913957 espn:735665,,"Tomás Adolfo Ducó, Parque Patricios, C"
-2025-apertura-0247,2025 Apertura,Oitavas de final,,16,2025-05-11,15:30,Independiente,Independiente Rivadavia,1,0,,,,Estadio Libertadores de América,Avellaneda,,RSSSF,rsssf:arg2025:464 ogol:10913962 espn:735659,,"Libertadores de América - Ricardo Enrique Bochini, Avellaneda, B"
-2025-apertura-0248,2025 Apertura,Oitavas de final,,16,2025-05-12,20:30,River Plate,Barracas Central,3,0,,,,Mâs Monumental,Buenos Aires,,RSSSF,rsssf:arg2025:466 ogol:10913955 espn:735661,,"Mâs Monumental, Belgrano, C"
-2025-apertura-0249,2025 Apertura,Quartas de final,,16,2025-05-18,19:00,Rosario Central,Huracán,0,1,,,,Gigante de Arroyito,Rosario,,RSSSF,rsssf:arg2025:469 ogol:10938211 espn:735759,,"Gigante de Arroyito, Rosario, S"
-2025-apertura-0250,2025 Apertura,Quartas de final,,16,2025-05-19,19:00,Argentinos Juniors,San Lorenzo,1,1,7,8,,Diego Armando Maradona,Buenos Aires,,RSSSF,rsssf:arg2025:471 ogol:10938212 espn:735760,,"Diego Armando Maradona, Villa General Mitre, C"
-2025-apertura-0251,2025 Apertura,Quartas de final,,16,2025-05-19,21:30,Boca Juniors,Independiente,0,1,,,,Alberto José Armando (La Bombonera),Buenos Aires,,RSSSF,rsssf:arg2025:472 ogol:10938213 espn:735761,,"Alberto J. Armando, La Boca, C"
-2025-apertura-0252,2025 Apertura,Quartas de final,,16,2025-05-20,20:30,River Plate,Platense,1,1,2,4,,Mâs Monumental,Buenos Aires,,RSSSF,rsssf:arg2025:474 ogol:10938214 espn:735763,,"Mâs Monumental, Belgrano, C"
-2025-apertura-0253,2025 Apertura,Semifinal,,16,2025-05-25,18:30,Independiente,Huracán,0,0,5,6,,Estadio Libertadores de América,Avellaneda,,RSSSF,rsssf:arg2025:477 ogol:11004720 espn:735837,,"Libertadores de América - Ricardo Enrique Bochini, Avellaneda, B"
-2025-apertura-0254,2025 Apertura,Semifinal,,16,2025-05-25,16:00,San Lorenzo,Platense,0,1,,,,Nuevo Gasómetro,Buenos Aires,,RSSSF,rsssf:arg2025:478 ogol:11006215 espn:735839,,"Pedro Bidegain, Flores, C"
-2025-apertura-0255,2025 Apertura,Final,,16,2025-06-01,17:00,Huracán,Platense,0,1,,,,Estadio Único Madre de Ciudades,Santiago del Estero,,RSSSF,rsssf:arg2025:481 ogol:11006876 espn:736029,,"Único Madre de Ciudades, Santiago del Estero, G"
+2025-apertura-0241,2025 Apertura,Oitavas de final,,,2025-05-10,,Boca Juniors,Lanús,0,0,4,2,,Alberto José Armando (La Bombonera),Buenos Aires,,RSSSF,rsssf:arg2025:457 ogol:10913961 espn:735663,,"Alberto J. Armando, La Boca, C"
+2025-apertura-0242,2025 Apertura,Oitavas de final,,,2025-05-10,16:30,Rosario Central,Estudiantes,2,0,,,,Gigante de Arroyito,Rosario,,RSSSF,rsssf:arg2025:458 ogol:10913960 espn:735662,,"Gigante de Arroyito, Rosario, S"
+2025-apertura-0243,2025 Apertura,Oitavas de final,,,2025-05-10,14:00,San Lorenzo,Tigre,2,1,,,,Nuevo Gasómetro,Buenos Aires,,RSSSF,rsssf:arg2025:459 ogol:10913958 espn:735658,,"Pedro Bidegain, Flores, C"
+2025-apertura-0244,2025 Apertura,Oitavas de final,,,2025-05-10,18:45,Racing Club,Platense,0,1,,,,Presidente Perón (Cilindro de Avellaneda),Buenos Aires,,RSSSF,rsssf:arg2025:460 ogol:10913956 espn:735660,,"Presidente Perón, Avellaneda, B"
+2025-apertura-0245,2025 Apertura,Oitavas de final,,,2025-05-11,18:00,Argentinos Juniors,Instituto,3,1,,,,Diego Armando Maradona,Buenos Aires,,RSSSF,rsssf:arg2025:462 ogol:10913959 espn:735664,,"Diego Armando Maradona, Villa General Mitre, C"
+2025-apertura-0246,2025 Apertura,Oitavas de final,,,2025-05-11,20:30,Huracán,Deportivo Riestra,3,2,,,,Tomás Adolfo Ducó,Buenos Aires,,RSSSF,rsssf:arg2025:463 ogol:10913957 espn:735665,,"Tomás Adolfo Ducó, Parque Patricios, C"
+2025-apertura-0247,2025 Apertura,Oitavas de final,,,2025-05-11,15:30,Independiente,Independiente Rivadavia,1,0,,,,Estadio Libertadores de América,Avellaneda,,RSSSF,rsssf:arg2025:464 ogol:10913962 espn:735659,,"Libertadores de América - Ricardo Enrique Bochini, Avellaneda, B"
+2025-apertura-0248,2025 Apertura,Oitavas de final,,,2025-05-12,20:30,River Plate,Barracas Central,3,0,,,,Mâs Monumental,Buenos Aires,,RSSSF,rsssf:arg2025:466 ogol:10913955 espn:735661,,"Mâs Monumental, Belgrano, C"
+2025-apertura-0249,2025 Apertura,Quartas de final,,,2025-05-18,19:00,Rosario Central,Huracán,0,1,,,,Gigante de Arroyito,Rosario,,RSSSF,rsssf:arg2025:469 ogol:10938211 espn:735759,,"Gigante de Arroyito, Rosario, S"
+2025-apertura-0250,2025 Apertura,Quartas de final,,,2025-05-19,19:00,Argentinos Juniors,San Lorenzo,1,1,7,8,,Diego Armando Maradona,Buenos Aires,,RSSSF,rsssf:arg2025:471 ogol:10938212 espn:735760,,"Diego Armando Maradona, Villa General Mitre, C"
+2025-apertura-0251,2025 Apertura,Quartas de final,,,2025-05-19,21:30,Boca Juniors,Independiente,0,1,,,,Alberto José Armando (La Bombonera),Buenos Aires,,RSSSF,rsssf:arg2025:472 ogol:10938213 espn:735761,,"Alberto J. Armando, La Boca, C"
+2025-apertura-0252,2025 Apertura,Quartas de final,,,2025-05-20,20:30,River Plate,Platense,1,1,2,4,,Mâs Monumental,Buenos Aires,,RSSSF,rsssf:arg2025:474 ogol:10938214 espn:735763,,"Mâs Monumental, Belgrano, C"
+2025-apertura-0253,2025 Apertura,Semifinal,,,2025-05-25,18:30,Independiente,Huracán,0,0,5,6,,Estadio Libertadores de América,Avellaneda,,RSSSF,rsssf:arg2025:477 ogol:11004720 espn:735837,,"Libertadores de América - Ricardo Enrique Bochini, Avellaneda, B"
+2025-apertura-0254,2025 Apertura,Semifinal,,,2025-05-25,16:00,San Lorenzo,Platense,0,1,,,,Nuevo Gasómetro,Buenos Aires,,RSSSF,rsssf:arg2025:478 ogol:11006215 espn:735839,,"Pedro Bidegain, Flores, C"
+2025-apertura-0255,2025 Apertura,Final,,,2025-06-01,17:00,Huracán,Platense,0,1,,,,Estadio Único Madre de Ciudades,Santiago del Estero,,RSSSF,rsssf:arg2025:481 ogol:11006876 espn:736029,,"Único Madre de Ciudades, Santiago del Estero, G"
 2025-clausura-0001,2025 Clausura,Primeira fase,A,1,2025-07-11,15:30,Aldosivi,Central Córdoba de Santiago del Estero,0,0,,,,José María Minella,Buenos Aires,,RSSSF,rsssf:arg2025:539 ogol:10699579 espn:728987,,"José María Minella, Mar del Plata, B"
 2025-clausura-0002,2025 Clausura,Primeira fase,B,1,2025-07-11,20:00,Talleres,San Lorenzo,1,2,,,,Mario Alberto Kempes,Córdoba,,RSSSF,rsssf:arg2025:540 ogol:10699589 espn:728999,,"Mario Alberto Kempes, Córdoba, X"
 2025-clausura-0003,2025 Clausura,Primeira fase,A,1,2025-07-12,18:30,Huracán,Belgrano,0,3,,,,Estadio Tomás Adolfo Ducó,Buenos Aires,,RSSSF,rsssf:arg2025:542 ogol:10699578 espn:728993,,"Tomás Adolfo Ducó, Parque Patricios, C"
@@ -43420,21 +43420,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-clausura-0238,2025 Clausura,Primeira fase,A,16,2025-11-17,17:00,Belgrano,Unión,0,0,,,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2025:861 ogol:10699816 espn:729214,,"Julio César Villagra, Córdoba X"
 2025-clausura-0239,2025 Clausura,Primeira fase,B,16,2025-11-17,19:30,Platense,Gimnasia La Plata,0,3,,,,Ciudad de Vicente López,Buenos Aires,,RSSSF,rsssf:arg2025:862 ogol:10699809 espn:729224,,"Ciudad de Vicente López, Florida, B"
 2025-clausura-0240,2025 Clausura,Primeira fase,A,16,2025-11-17,17:00,Defensa y Justicia,Independiente Rivadavia,0,2,,,,Norberto Tomaghello,Buenos Aires,,RSSSF,rsssf:arg2025:863 ogol:10699814 espn:729217,,"Norberto ""Tito"" Tomaghello, Gobernador Costa, B"
-2025-clausura-0241,2025 Clausura,Oitavas de final,,16,2025-11-22,22:00,Central Córdoba de Santiago del Estero,San Lorenzo,2,1,,,,Alfredo Terrera,Santiago del Estero,,RSSSF,rsssf:arg2025:903 ogol:11810090 espn:761361,,"Único Madre de Ciudades, Santiago del Estero, G"
-2025-clausura-0242,2025 Clausura,Oitavas de final,,16,2025-11-22,20:00,Vélez Sarsfield,Argentinos Juniors,0,2,,,,José Amalfitani,Buenos Aires,,RSSSF,rsssf:arg2025:904 ogol:11810095 espn:761360,,"José Amalfitani, Liniers, C"
-2025-clausura-0243,2025 Clausura,Oitavas de final,,16,2025-11-23,20:00,Boca Juniors,Talleres,2,0,,,,Alberto José Armando (La Bombonera),Buenos Aires,,RSSSF,rsssf:arg2025:906 ogol:11810088 espn:761363,,"Alberto J. Armando, La Boca, C"
-2025-clausura-0244,2025 Clausura,Oitavas de final,,16,2025-11-23,17:30,Rosario Central,Estudiantes,0,1,,,,Gigante de Arroyito,Rosario,,RSSSF,rsssf:arg2025:907 ogol:11810089 espn:761362,,"Gigante de Arroyito, Rosario, S"
-2025-clausura-0245,2025 Clausura,Oitavas de final,,16,2025-11-24,22:00,Unión,Gimnasia La Plata,1,2,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2025:909 ogol:11810094 espn:761366,,"15 de Abril, Santa Fe, S"
-2025-clausura-0246,2025 Clausura,Oitavas de final,,16,2025-11-24,17:00,Deportivo Riestra,Barracas Central,0,1,,,,Guillermo Laza,Buenos Aires,,RSSSF,rsssf:arg2025:910 ogol:11810091 espn:761364,,"aet, Guillermo Laza, Villa Soldati, C"
-2025-clausura-0247,2025 Clausura,Oitavas de final,,16,2025-11-24,19:15,Racing Club,River Plate,3,2,,,,Presidente Perón (Cilindro de Avellaneda),Buenos Aires,,RSSSF,rsssf:arg2025:911 ogol:11810093 espn:761365,,"Presidente Perón, Avellaneda, B"
-2025-clausura-0248,2025 Clausura,Oitavas de final,,16,2025-11-26,21:30,Lanús,Tigre,0,1,,,,Ciudad de Lanús,Buenos Aires,,RSSSF,rsssf:arg2025:913 ogol:11810092 espn:761367,,"Ciudad de Lanús - Néstor Díaz Pérez, Remedios de Escalada, B"
-2025-clausura-0249,2025 Clausura,Quartas de final,,16,2025-11-29,21:30,Central Córdoba de Santiago del Estero,Estudiantes,0,1,,,,Alfredo Terrera,Santiago del Estero,,RSSSF,rsssf:arg2025:916 ogol:11820966 espn:761966,,"Único Madre de Ciudades, Santiago del Estero, G"
-2025-clausura-0250,2025 Clausura,Quartas de final,,16,2025-11-30,18:30,Boca Juniors,Argentinos Juniors,1,0,,,,Alberto José Armando (La Bombonera),Buenos Aires,,RSSSF,rsssf:arg2025:918 ogol:11820967 espn:761967,,"Alberto J. Armando, La Boca, C"
-2025-clausura-0251,2025 Clausura,Quartas de final,,16,2025-12-01,17:00,Barracas Central,Gimnasia La Plata,0,2,,,,Estadio Claudio Chiqui Tapia,Buenos Aires,,RSSSF,rsssf:arg2025:920 ogol:11820968 espn:762062,,"Claudio ""Chiqui"" Tapia, Barracas, C"
-2025-clausura-0252,2025 Clausura,Quartas de final,,16,2025-12-01,21:30,Racing Club,Tigre,0,0,4,2,,Presidente Perón (Cilindro de Avellaneda),Buenos Aires,,RSSSF,rsssf:arg2025:921 ogol:11823377 espn:762066,,"aet, pso, Presidente Perón, Avellaneda, B"
-2025-clausura-0253,2025 Clausura,Semifinal,,16,2025-12-07,19:00,Boca Juniors,Racing Club,0,1,,,,Alberto José Armando (La Bombonera),Buenos Aires,,RSSSF,rsssf:arg2025:924 ogol:11823787 espn:762356,,"Alberto J. Armando, La Boca, C"
-2025-clausura-0254,2025 Clausura,Semifinal,,16,2025-12-08,17:00,Gimnasia La Plata,Estudiantes,0,1,,,,Juan Carmelo Zerillo (El Bosque),La Plata,,RSSSF,rsssf:arg2025:926 ogol:11823788 espn:762357,,"Juan Carmelo Zerillo, La Plata, B"
-2025-clausura-0255,2025 Clausura,Final,,16,2025-12-14,,Racing Club,Estudiantes,1,1,4,5,,'Estadio Único Madre de Ciudades,Santiago del Estero,,RSSSF,rsssf:arg2025:929 ogol:11832999 espn:762487,,"aet, pso, Único Madre de Ciudades, Santiago del Estero, G"
+2025-clausura-0241,2025 Clausura,Oitavas de final,,,2025-11-22,22:00,Central Córdoba de Santiago del Estero,San Lorenzo,2,1,,,,Alfredo Terrera,Santiago del Estero,,RSSSF,rsssf:arg2025:903 ogol:11810090 espn:761361,,"Único Madre de Ciudades, Santiago del Estero, G"
+2025-clausura-0242,2025 Clausura,Oitavas de final,,,2025-11-22,20:00,Vélez Sarsfield,Argentinos Juniors,0,2,,,,José Amalfitani,Buenos Aires,,RSSSF,rsssf:arg2025:904 ogol:11810095 espn:761360,,"José Amalfitani, Liniers, C"
+2025-clausura-0243,2025 Clausura,Oitavas de final,,,2025-11-23,20:00,Boca Juniors,Talleres,2,0,,,,Alberto José Armando (La Bombonera),Buenos Aires,,RSSSF,rsssf:arg2025:906 ogol:11810088 espn:761363,,"Alberto J. Armando, La Boca, C"
+2025-clausura-0244,2025 Clausura,Oitavas de final,,,2025-11-23,17:30,Rosario Central,Estudiantes,0,1,,,,Gigante de Arroyito,Rosario,,RSSSF,rsssf:arg2025:907 ogol:11810089 espn:761362,,"Gigante de Arroyito, Rosario, S"
+2025-clausura-0245,2025 Clausura,Oitavas de final,,,2025-11-24,22:00,Unión,Gimnasia La Plata,1,2,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2025:909 ogol:11810094 espn:761366,,"15 de Abril, Santa Fe, S"
+2025-clausura-0246,2025 Clausura,Oitavas de final,,,2025-11-24,17:00,Deportivo Riestra,Barracas Central,0,1,,,,Guillermo Laza,Buenos Aires,,RSSSF,rsssf:arg2025:910 ogol:11810091 espn:761364,,"aet, Guillermo Laza, Villa Soldati, C"
+2025-clausura-0247,2025 Clausura,Oitavas de final,,,2025-11-24,19:15,Racing Club,River Plate,3,2,,,,Presidente Perón (Cilindro de Avellaneda),Buenos Aires,,RSSSF,rsssf:arg2025:911 ogol:11810093 espn:761365,,"Presidente Perón, Avellaneda, B"
+2025-clausura-0248,2025 Clausura,Oitavas de final,,,2025-11-26,21:30,Lanús,Tigre,0,1,,,,Ciudad de Lanús,Buenos Aires,,RSSSF,rsssf:arg2025:913 ogol:11810092 espn:761367,,"Ciudad de Lanús - Néstor Díaz Pérez, Remedios de Escalada, B"
+2025-clausura-0249,2025 Clausura,Quartas de final,,,2025-11-29,21:30,Central Córdoba de Santiago del Estero,Estudiantes,0,1,,,,Alfredo Terrera,Santiago del Estero,,RSSSF,rsssf:arg2025:916 ogol:11820966 espn:761966,,"Único Madre de Ciudades, Santiago del Estero, G"
+2025-clausura-0250,2025 Clausura,Quartas de final,,,2025-11-30,18:30,Boca Juniors,Argentinos Juniors,1,0,,,,Alberto José Armando (La Bombonera),Buenos Aires,,RSSSF,rsssf:arg2025:918 ogol:11820967 espn:761967,,"Alberto J. Armando, La Boca, C"
+2025-clausura-0251,2025 Clausura,Quartas de final,,,2025-12-01,17:00,Barracas Central,Gimnasia La Plata,0,2,,,,Estadio Claudio Chiqui Tapia,Buenos Aires,,RSSSF,rsssf:arg2025:920 ogol:11820968 espn:762062,,"Claudio ""Chiqui"" Tapia, Barracas, C"
+2025-clausura-0252,2025 Clausura,Quartas de final,,,2025-12-01,21:30,Racing Club,Tigre,0,0,4,2,,Presidente Perón (Cilindro de Avellaneda),Buenos Aires,,RSSSF,rsssf:arg2025:921 ogol:11823377 espn:762066,,"aet, pso, Presidente Perón, Avellaneda, B"
+2025-clausura-0253,2025 Clausura,Semifinal,,,2025-12-07,19:00,Boca Juniors,Racing Club,0,1,,,,Alberto José Armando (La Bombonera),Buenos Aires,,RSSSF,rsssf:arg2025:924 ogol:11823787 espn:762356,,"Alberto J. Armando, La Boca, C"
+2025-clausura-0254,2025 Clausura,Semifinal,,,2025-12-08,17:00,Gimnasia La Plata,Estudiantes,0,1,,,,Juan Carmelo Zerillo (El Bosque),La Plata,,RSSSF,rsssf:arg2025:926 ogol:11823788 espn:762357,,"Juan Carmelo Zerillo, La Plata, B"
+2025-clausura-0255,2025 Clausura,Final,,,2025-12-14,,Racing Club,Estudiantes,1,1,4,5,,'Estadio Único Madre de Ciudades,Santiago del Estero,,RSSSF,rsssf:arg2025:929 ogol:11832999 espn:762487,,"aet, pso, Único Madre de Ciudades, Santiago del Estero, G"
 2026-apertura-0001,2026 Apertura,Primeira fase,,1,2026-01-22,,Aldosivi,Defensa y Justicia,0,0,,,,,,,RSSSF,rsssf:arg2026:67,,"José María Minella, Mar del Plata, B; jogo interzonal"
 2026-apertura-0002,2026 Apertura,Primeira fase,B,1,2026-01-22,,Banfield,Huracán,1,1,,,,,,,RSSSF,rsssf:arg2026:68,,"Florencio Sola, Banfield, B"
 2026-apertura-0003,2026 Apertura,Primeira fase,A,1,2026-01-22,,Central Córdoba de Santiago del Estero,Gimnasia de Mendoza,0,1,,,,,,,RSSSF,rsssf:arg2026:69,,"Único Madre de Ciudades, Santiago del Estero, G"
@@ -43675,18 +43675,18 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2026-apertura-0238,2026 Apertura,Primeira fase,,16,2026-04-26,,Independiente Rivadavia,Gimnasia de Mendoza,5,1,,,,,,,RSSSF,rsssf:arg2026:386,,"Bautista Gargantini, Mendoza, M; jogo interzonal"
 2026-apertura-0239,2026 Apertura,Primeira fase,B,16,2026-04-27,,Huracán,Argentinos Juniors,1,2,,,,,,,RSSSF,rsssf:arg2026:388,,"Tomás Adolfo Ducó, Parque Patricios, C"
 2026-apertura-0240,2026 Apertura,Primeira fase,A,16,2026-04-27,,Vélez Sarsfield,Unión,2,2,,,,,,,RSSSF,rsssf:arg2026:389,,"José Amalfitani, Liniers, C"
-2026-apertura-0241,2026 Apertura,Oitavas de final,,16,2026-05-09,,Argentinos Juniors,Lanús,2,0,,,,,,,RSSSF,rsssf:arg2026:438,,"Diego Armando Maradona, Villa General Mitre, C"
-2026-apertura-0242,2026 Apertura,Oitavas de final,,16,2026-05-09,,Boca Juniors,Huracán,2,3,,,,,,,RSSSF,rsssf:arg2026:439,,"aet, Alberto J. Armando, La Boca, C"
-2026-apertura-0243,2026 Apertura,Oitavas de final,,16,2026-05-09,,Talleres,Belgrano,0,1,,,,,,,RSSSF,rsssf:arg2026:440,,"Mario Alberto Kempes, Córdoba, X"
-2026-apertura-0244,2026 Apertura,Oitavas de final,,16,2026-05-09,,Independiente Rivadavia,Unión,1,2,,,,,,,RSSSF,rsssf:arg2026:441,,"Bautista Gargantini, Mendoza, M"
-2026-apertura-0245,2026 Apertura,Oitavas de final,,16,2026-05-10,,River Plate,San Lorenzo,2,2,4,3,,,,,RSSSF,rsssf:arg2026:443,,"aet, pso, Mâs Monumental, Belgrano, C"
-2026-apertura-0246,2026 Apertura,Oitavas de final,,16,2026-05-10,,Rosario Central,Independiente,3,1,,,,,,,RSSSF,rsssf:arg2026:444,,"Gigante de Arroyito, Rosario, S"
-2026-apertura-0247,2026 Apertura,Oitavas de final,,16,2026-05-10,,Vélez Sarsfield,Gimnasia La Plata,0,1,,,,,,,RSSSF,rsssf:arg2026:445,,"José Amalfitani, Liniers, C"
-2026-apertura-0248,2026 Apertura,Oitavas de final,,16,2026-05-10,,Estudiantes,Racing Club,0,1,,,,,,,RSSSF,rsssf:arg2026:446,,"UNO Dr. Jorge Luis Hirschi, La Plata, B"
-2026-apertura-0249,2026 Apertura,Quartas de final,,16,2026-05-12,,Argentinos Juniors,Huracán,1,0,,,,,,,RSSSF,rsssf:arg2026:449,,"aet, Diego Armando Maradona, Villa General Mitre, C"
-2026-apertura-0250,2026 Apertura,Quartas de final,,16,2026-05-12,,Belgrano,Unión,2,0,,,,,,,RSSSF,rsssf:arg2026:450,,"Julio César Villagra, Córdoba X"
-2026-apertura-0251,2026 Apertura,Quartas de final,,16,2026-05-13,,River Plate,Gimnasia La Plata,2,0,,,,,,,RSSSF,rsssf:arg2026:452,,"Mâs Monumental, Belgrano, C"
-2026-apertura-0252,2026 Apertura,Quartas de final,,16,2026-05-13,,Rosario Central,Racing Club,2,1,,,,,,,RSSSF,rsssf:arg2026:453,,"aet, Gigante de Arroyito, Rosario, S"
-2026-apertura-0253,2026 Apertura,Semifinal,,16,2026-05-16,,River Plate,Rosario Central,1,0,,,,,,,RSSSF,rsssf:arg2026:456,,"Mâs Monumental, Belgrano, C"
-2026-apertura-0254,2026 Apertura,Semifinal,,16,2026-05-17,,Argentinos Juniors,Belgrano,1,1,3,4,,,,,RSSSF,rsssf:arg2026:458,,"aet, pso, Diego Armando Maradona, Villa General Mitre, C"
-2026-apertura-0255,2026 Apertura,Final,,16,2026-05-24,,River Plate,Belgrano,2,3,,,,,,,RSSSF,rsssf:arg2026:461,,"Mario Alberto Kempes, Córdoba, X (neutral)"
+2026-apertura-0241,2026 Apertura,Oitavas de final,,,2026-05-09,,Argentinos Juniors,Lanús,2,0,,,,,,,RSSSF,rsssf:arg2026:438,,"Diego Armando Maradona, Villa General Mitre, C"
+2026-apertura-0242,2026 Apertura,Oitavas de final,,,2026-05-09,,Boca Juniors,Huracán,2,3,,,,,,,RSSSF,rsssf:arg2026:439,,"aet, Alberto J. Armando, La Boca, C"
+2026-apertura-0243,2026 Apertura,Oitavas de final,,,2026-05-09,,Talleres,Belgrano,0,1,,,,,,,RSSSF,rsssf:arg2026:440,,"Mario Alberto Kempes, Córdoba, X"
+2026-apertura-0244,2026 Apertura,Oitavas de final,,,2026-05-09,,Independiente Rivadavia,Unión,1,2,,,,,,,RSSSF,rsssf:arg2026:441,,"Bautista Gargantini, Mendoza, M"
+2026-apertura-0245,2026 Apertura,Oitavas de final,,,2026-05-10,,River Plate,San Lorenzo,2,2,4,3,,,,,RSSSF,rsssf:arg2026:443,,"aet, pso, Mâs Monumental, Belgrano, C"
+2026-apertura-0246,2026 Apertura,Oitavas de final,,,2026-05-10,,Rosario Central,Independiente,3,1,,,,,,,RSSSF,rsssf:arg2026:444,,"Gigante de Arroyito, Rosario, S"
+2026-apertura-0247,2026 Apertura,Oitavas de final,,,2026-05-10,,Vélez Sarsfield,Gimnasia La Plata,0,1,,,,,,,RSSSF,rsssf:arg2026:445,,"José Amalfitani, Liniers, C"
+2026-apertura-0248,2026 Apertura,Oitavas de final,,,2026-05-10,,Estudiantes,Racing Club,0,1,,,,,,,RSSSF,rsssf:arg2026:446,,"UNO Dr. Jorge Luis Hirschi, La Plata, B"
+2026-apertura-0249,2026 Apertura,Quartas de final,,,2026-05-12,,Argentinos Juniors,Huracán,1,0,,,,,,,RSSSF,rsssf:arg2026:449,,"aet, Diego Armando Maradona, Villa General Mitre, C"
+2026-apertura-0250,2026 Apertura,Quartas de final,,,2026-05-12,,Belgrano,Unión,2,0,,,,,,,RSSSF,rsssf:arg2026:450,,"Julio César Villagra, Córdoba X"
+2026-apertura-0251,2026 Apertura,Quartas de final,,,2026-05-13,,River Plate,Gimnasia La Plata,2,0,,,,,,,RSSSF,rsssf:arg2026:452,,"Mâs Monumental, Belgrano, C"
+2026-apertura-0252,2026 Apertura,Quartas de final,,,2026-05-13,,Rosario Central,Racing Club,2,1,,,,,,,RSSSF,rsssf:arg2026:453,,"aet, Gigante de Arroyito, Rosario, S"
+2026-apertura-0253,2026 Apertura,Semifinal,,,2026-05-16,,River Plate,Rosario Central,1,0,,,,,,,RSSSF,rsssf:arg2026:456,,"Mâs Monumental, Belgrano, C"
+2026-apertura-0254,2026 Apertura,Semifinal,,,2026-05-17,,Argentinos Juniors,Belgrano,1,1,3,4,,,,,RSSSF,rsssf:arg2026:458,,"aet, pso, Diego Armando Maradona, Villa General Mitre, C"
+2026-apertura-0255,2026 Apertura,Final,,,2026-05-24,,River Plate,Belgrano,2,3,,,,,,,RSSSF,rsssf:arg2026:461,,"Mario Alberto Kempes, Córdoba, X (neutral)"

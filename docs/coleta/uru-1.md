@@ -318,6 +318,7 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 
 ### 1933
 
+- Defensor x Bella Vista (es 3-3): placar diferente da Wikipédia em espanhol, sem 3ª fonte; fica o da RSSSF (UY-016)
 - tabela publicada x jogos — uru33:16: Defensor Sporting tabela [27, 12, 5, 10, 50, 39] jogos [27, 13, 4, 10, 51, 39] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — uru33:16: River Plate de Montevideo tabela [27, 6, 6, 15, 19, 45] jogos [27, 5, 7, 15, 18, 45] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 
@@ -333,7 +334,7 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 
 ### 1936
 
-- sem ocorrências
+- Bella Vista 4-2 Sud América (es 5-2): placar diferente da Wikipédia em espanhol, sem 3ª fonte; fica o da RSSSF (UY-016)
 
 ### 1937
 
@@ -386,11 +387,12 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 
 ### 1948
 
+- Rampla Juniors 4-3 Montevideo Wanderers (es 3-0) e Peñarol 2-2 Danubio (es 2-1): placar diferente da Wikipédia em espanhol, sem 3ª fonte; fica o da RSSSF (UY-016)
 - campeonato abandonado na 10ª rodada pela greve dos jogadores; sem campeão (RSSSF)
 
 ### 1949
 
-- sem ocorrências
+- Central Español x Defensor (es 2-2): placar diferente da Wikipédia em espanhol, sem 3ª fonte; fica o da RSSSF (UY-016)
 
 ### 1950
 
@@ -399,12 +401,13 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 ### 1951
 
 - a tabela publicada (RSSSF e es concordam) não fecha com nenhum jogo da página (Nacional e Danubio com 1 vitória trocada); a classificação é a tabela publicada (UY-011)
+- Peñarol 1-1 Danubio (es 2-1): placar diferente da Wikipédia em espanhol, sem 3ª fonte; fica o da RSSSF (UY-016)
 - tabela publicada x jogos — uru51:16: Nacional tabela [18, 12, 3, 3, 50, 21] jogos [18, 11, 3, 4, 49, 22] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — uru51:16: Danubio tabela [18, 6, 4, 8, 30, 36] jogos [18, 7, 4, 7, 31, 35] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 
 ### 1952
 
-- sem ocorrências
+- Danubio 3-1 River Plate (es 5-2): placar diferente da Wikipédia em espanhol, sem 3ª fonte; fica o da RSSSF (UY-016)
 
 ### 1953
 
@@ -413,6 +416,7 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 ### 1954
 
 - vice Nacional (RSSSF e Wikipédia em inglês); a es dá o Danubio. Fica o da RSSSF até uma 3ª fonte (D-22 b, UY-007)
+- Danubio 3-0 Defensor (es 4-2): placar diferente da Wikipédia em espanhol, sem 3ª fonte; fica o da RSSSF (UY-016)
 
 ### 1955
 
@@ -432,7 +436,7 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 
 ### 1959
 
-- sem ocorrências
+- 22 jogos, quase todos do Central Español, do Racing e do Fénix (lista em revisao/UY/saida_jogos_es.txt): placar diferente da Wikipédia em espanhol, sem 3ª fonte; fica o da RSSSF (UY-016)
 
 ### 1960
 
@@ -588,6 +592,7 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 - tabela publicada x jogos — uruhist:2301: Cerro tabela [12, 6, 3, 3, 16, 11] jogos [12, 5, 4, 3, 14, 10] — a outra tabela publicada (uru94) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — uruhist:2301: Central Español tabela [12, 2, 3, 7, 8, 20] jogos [12, 2, 4, 6, 7, 18] — a outra tabela publicada (uru94) fecha com os jogos: o erro é desta tabela
 - corrigido — Peñarol x None (None): linha com os dois primeiros jogos da final ("1-1 1-1"): vira dois jogos escritos à mão (EXTRAS)
+- corrigido — Peñarol x Defensor Sporting (1994-11-20): 3º jogo da final (decisivo): data pela Wikipédia em espanhol; a página da RSSSF não dá data (UY-014)
 
 ### 1995
 

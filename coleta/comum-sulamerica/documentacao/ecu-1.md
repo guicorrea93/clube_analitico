@@ -45,8 +45,8 @@ Fontes dos jogos por edição:
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 48.
-- **Edições com alguma tabela divergente** (20; motivo no relatório, na edição): 1965, 1968, 1970, 1971, 1973, 1977, 1981, 1982, 1986, 1989, 1990, 1991, 1993, 1994, 1995, 1996, 1998, 2000, 2003, 2009.
+- **Edições em que todas as tabelas fecham com os jogos:** 47.
+- **Edições com alguma tabela divergente** (21; motivo no relatório, na edição): 1965, 1968, 1970, 1971, 1973, 1977, 1981, 1982, 1986, 1989, 1990, 1991, 1993, 1994, 1995, 1996, 1998, 2000, 2003, 2009, 2025.
 - **Edições sem tabela para conferir** (0): nenhuma.
 - **Edições com menos jogos que o esperado:** nenhuma.
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): nenhuma.
@@ -61,10 +61,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 757 | 5% | 0% | 40% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 1954 | 0% | 0% | 54% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 2732 | 84% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 2404 | 90% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 11 | 2148 | 100% | 46% | 100% | 46% | 35% | 0% | 70% | 1.3 |
-| 2010s | 10 | 2650 | 100% | 100% | 80% | 100% | 94% | 0% | 39% | 2.3 |
-| 2020s | 6 | 1522 | 100% | 100% | 80% | 100% | 100% | 1% | 83% | 4.6 |
+| 1990s | 10 | 2404 | 90% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 11 | 2148 | 100% | 46% | 99% | 46% | 35% | 0% | 70% | 1.3 |
+| 2010s | 10 | 2650 | 100% | 100% | 79% | 100% | 94% | 0% | 39% | 2.3 |
+| 2020s | 6 | 1522 | 100% | 100% | 79% | 100% | 100% | 1% | 83% | 4.6 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
 
@@ -327,7 +327,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024 | LDU de Quito | Independiente del Valle |
 | 2025 | Independiente del Valle | LDU de Quito |
 
-**Rebaixados marcados na classificação:** 141 em 58 edições (só onde a tabela publicada marca a queda); quem mais caiu: LDU de Portoviejo (10), Macará (8), Aucas (7), 9 de Octubre (7), Técnico Universitario (7).
+**Rebaixados marcados na classificação:** 142 em 59 edições (só onde a tabela publicada marca a queda); quem mais caiu: LDU de Portoviejo (10), Macará (8), Aucas (7), 9 de Octubre (7), Técnico Universitario (7).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -394,16 +394,17 @@ Registradas em `coleta/ecu-1/explicacoes.py`; cada uma também aparece no relat�
 - **1965 · ecua65:46:** [wo_m] Aucas perdeu os pontos (jogadores irregulares); placar de campo 0-0 (EC-012)
 - **1965 · ecua65:53:** [wo_v] Aucas perdeu os pontos (jogadores irregulares); placar de campo 0-0 (EC-012)
 - **1965 · ecua65:72:** [wo_v] Aucas perdeu os pontos (jogadores irregulares); placar de campo 2-2 (EC-012)
-- **2025 · espn:759348:** [não jogado] último jogo do Hexagonal 2 (El Nacional x Delfín, 19/12): a RSSSF diz que não foi disputado e as tabelas contam 39 jogos para os dois; a ESPN registra 0-3 (provável W.O. do El Nacional, rebaixado por dívidas)
+- **2025 · espn:759348:** [wo_v, gm = None, gv = None] El Nacional x Delfín: W.O. 0-3 para o Delfín (ESPN e es; a RSSSF diz que não foi disputado), como decidido pelo Guilherme (D-20 c, EC-015); o 0-3 é o placar do W.O., não de campo
 - **1998 · ecua98:129:** [vale o placar de campo] jogo interrompido por invasão de campo aos 81 minutos, com 1-2, e terminado em 16 de maio (nota da página): vale o 1-2, como a tabela conta
 - **2003 · ecua03:46:** [descartado] jogo interrompido e completado depois: a página traz as duas linhas ("abd" e a do restante do jogo, com o placar final); fica a segunda
 - **2006 · ecua06:260:** [descartado] jogo interrompido e completado depois: a página traz as duas linhas ("abd" e a do restante do jogo, com o placar final); fica a segunda
 - **2024 · ecua2024:106:** [descartado] jogo interrompido e completado depois: a página traz as duas linhas ("abd" e a do restante do jogo, com o placar final); fica a segunda
 - **1998 · ecua98:418:** [decidido fora de campo, placar oficial 2-0] jogo abandonado no intervalo com 2-0 (o Emelec não voltou para o 2º tempo) e dado ao Deportivo Quito por 2-0 (nota da página), como a tabela do Hexagonal 1 conta
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 3)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 4)
 
 - **1988:** artilheiro Janio Pinto (LDU de Quito) com 19 gols, como a página do ano na RSSSF (Topscorers) e a Wikipédia em espanhol; a lista da RSSSF (ecuatops) dá 18 (EC-014)
+- **1988:** Macará 3-1 LDU de Portoviejo (rodada 11) fica em 20/04/1988, a data que a página escreve, embora o LDU de Portoviejo tenha jogado no mesmo dia pela rodada 9; o resto da rodada foi em 30/04. Sem outra fonte, a data não muda (EC-017)
 - **1996:** artilheiro Ariel Graziani (Emelec) com 29 gols, como a RSSSF, a Wikipédia em inglês (temporada 1996) e o El Universo (26/12/2002); a Wikipédia em espanhol dá 30 (EC-014)
 - **1999:** artilheiro Christian Bottero (Macará) com 25 gols, como a RSSSF e o El Universo (26/12/2002); a Wikipédia em espanhol dá 24 (EC-014)
 

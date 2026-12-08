@@ -62,7 +62,23 @@ def _estadio(nome: str | None) -> str | None:
     if not nome:
         return nome
     nome = re.sub(r"\b(ueno|UENO|Tigo|TIGO)\s+", "", nome).strip()
-    return re.sub(r"\s{2,}", " ", nome)
+    nome = re.sub(r"\s{2,}", " ", nome)
+    # uma grafia por estádio (PY-025, 08/12/2026): "Estadio" na frente, como a maioria; variantes do mesmo estádio juntas
+    if nome in _ESTADIO_IGUAL:
+        return _ESTADIO_IGUAL[nome]
+    if not re.match(r"(?i)(estadio|estádio|cancha)\b", nome):
+        nome = f"Estadio {nome}"
+    return _ESTADIO_IGUAL.get(nome, nome)
+
+
+_ESTADIO_IGUAL: dict[str, str | None] = {
+    "Sin confirmar": None,
+    "LPF": "Estadio de la Liga Paraguaya de Fútbol",   # RSSSF dos anos 1960: "LPF"
+    "Nacional": "Estadio Arsenio Erico",                # ESPN 2005-2006: o estádio do Nacional de Asunción
+    "Capiatá": "Estadio Erico Galeano Segovia (Capiatá)",
+    "Estadio Lic. Erico Galeano Segovia": "Estadio Erico Galeano Segovia (Capiatá)",
+    "Estadio Rogelio Lorenzo Livieres": "Estadio Rogelio Livieres",
+}
 
 
 def montar(e: Edicao, cps: dict[str, str]) -> dict:
@@ -310,7 +326,7 @@ def gravar(eds: list[dict]) -> None:
                     obs.append(ex["obs"])
             local = x.local if x else None
             loc_clube = clube(local, e.ano_inicio) if local else None
-            estadio = (ex or {}).get("estadio") or (f"Estádio do {loc_clube}" if loc_clube else local)
+            estadio = (ex or {}).get("estadio") or (f"Estádio do {loc_clube}" if loc_clube else _estadio(local))
             cidade = (ex or {}).get("cidade")
             rodada, data, hora = (x.rodada if x else None), (x.data if x else ex.get("data")), None
             base = ("wikipedia" if x.texto.startswith("wiki") else "rsssf") if x else "rsssf"

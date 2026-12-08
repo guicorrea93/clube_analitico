@@ -161,10 +161,17 @@ def achar_data(s: str) -> tuple[int, int, int | None] | None:
 _DATA_TITULO = re.compile(r"\[\s*((?:[A-Za-z]{3,10}\.?\s+\d{1,2}|\d{1,2}\s+[A-Za-z]{3,10}\.?)(?:,?\s*\d{4})?)\s*(?:(?:[,;][^\]]*)?\]|[,;][^\]]*$)")
 
 
+# local antes da data ("First Leg [Ciudad del Este, Jun 16]", "[Cusco, Apr 11]"; PY-009, 08/12/2026): o grupo 1 é a data
+_DATA_LOCAL = re.compile(r"\[\s*[A-ZÀ-Ý][A-Za-zÀ-ÿ .'-]+,\s*((?:[A-Za-z]{3,10}\.?\s+\d{1,2}|\d{1,2}\s+[A-Za-z]{3,10}\.?)"
+                         r"(?:,?\s*\d{4})?)\s*\]")
+
+
 def _colchete_de_data(s: str) -> bool:
     """Linha que é só a data entre colchetes, com o estádio ou outra nota: "[Apr 24, Estadio Centenario]" (URU2-003).
     Não é data a linha de autores que começa por um nome de mês ("[Julio 60; Marzán 40]"): fora a data, o ano e o dia
     da semana, não pode sobrar número de minuto."""
+    if (ml := _DATA_LOCAL.fullmatch(s.strip())) and not _jogo(s):   # "[Cusco, Apr 11]"
+        return bool(achar_data(ml.group(1)))
     m = _DATA_TITULO.match(s.strip())
     if not m or not achar_data(s) or _jogo(s):
         return False
@@ -415,6 +422,7 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                         break   # "Playoff [Dec 10]" dentro dos desempates do 2º lugar: segue a mesma fase
                     if nome_fase != fase:
                         grupo = ""
+                        rodada = None   # o mata-mata não herda a rodada da liga (PE-009, 08/12/2026)
                         if data_por_fase:
                             data = None
                     fase = nome_fase
@@ -423,8 +431,11 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         # "Semifinals [Jun 28]"): vale para os jogos de baixo (antes eles herdavam a data do último jogo da liga; AR-023,
         # UY-014, CH-012, CO-008, PY-009, PE-009, EC-009, 23/11/2026)
         if _colchete_de_data(s):   # "[Apr 24, Estadio Centenario]": data dos jogos de baixo (URU2-003)
-            data = fixa_data(achar_data(s))   # a linha toda: o ano pode vir depois ("[Jan 16, 1927 Sun]")
+            ml = _DATA_LOCAL.fullmatch(s.strip())   # "[Cusco, Apr 11]": só a data, sem o local
+            data = fixa_data(achar_data(ml.group(1) if ml else s))   # o ano pode vir depois ("[Jan 16, 1927 Sun]")
             continue
+        if len(s) < 100 and not s.startswith(("[", "NB", "(")) and not _jogo(l) and                 (ml := _DATA_LOCAL.search(s)) and (md := achar_data(ml.group(1))):   # "First Leg [Ciudad del Este, Jun 16]"
+            data = fixa_data(md)
         if len(s) < 100 and not s.startswith(("[", "NB", "(")) and not _jogo(l) and \
                 (mt := _DATA_TITULO.search(s)) and (md := achar_data(mt.group(0))):
             data = fixa_data(md)

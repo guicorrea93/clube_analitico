@@ -49,6 +49,16 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
 }
 
 CORRIGE: dict[tuple[str, str], dict] = {
+    # PE-011 (08/12/2026): os dois desempates de 1987 fora da liguilla final do Regional
+    ("1987", "peru87:242"): {"fase": "Desempate do 1º lugar", "grupo": "Metropolitana",
+                             "motivo": "\"First place playoff\" da Zona Metropolitana (Universitario e Unión Huaral empatados)"},
+    ("1987", "peru87:545"): {"fase": "Desempate do título do Regional",
+                             "motivo": "\"Regional Championship playoff\": Universitario e Unión Huaral empatados em 7 pontos na "
+                                       "liguilla final do Regional"},
+    # PE-012: o "Final Group (in Lima)" do Descentralizado "B" (4 dos 6 jogos, sem data); o resto do "B" já fica de fora
+    **{("1988", f"peru88:{n}"): {"descartar": True, "motivo": "grupo final do Descentralizado \"B\" (o vencedor, o Alianza "
+                                                             "Lima, ia para o grupo final): sem data, como o resto do \"B\""}
+       for n in (679, 680, 683, 687)},
     ("2004", "peru04:367"): {"esp": "", "gm": 1, "gv": 1, "motivo": "Cienciano 1-1 Universitario, abandonado nos acréscimos "
                              "(Universitario com 6 jogadores): o resultado ficou, como contam a tabela do Apertura (26 jogos, "
                              "Cienciano 53-28, Universitario 31-25) e a Wikipédia em espanhol (PE-017)"},
@@ -103,8 +113,8 @@ EXPLICACOES: dict[str, list[str]] = {
     "2004": ['placar da RSSSF x Wikipédia em espanhol (PE-017): '
              'Cienciano 2-0 Universitario, Clausura (es 1-1): fica a RSSSF, com a qual a tabela do Clausura fecha; o 1-1 da es é o jogo do Apertura (abandonado e mantido, agora contado)'],
     "1914": ["vice Jorge Chávez N°1 pela página peru1914; a Wikipédia dá o Sport Alianza (2 fontes x 1: fica a RSSSF) (PE-026)"],
-    "2022": ["ajustes de pontos da tabela publicada (Alianza Lima +2, Ayacucho +1, César Vallejo -2) sem terceira fonte que "
-             "explique a origem; ficam os da tabela (PE-018)"],
+    "2022": ["pontos pela tabela acumulada da Wikipédia em espanhol (PE-018, 08/12/2026): Alianza Lima 75, Ayacucho 26 e César "
+             "Vallejo 60 (-3, Resolución N° 046-CCL-FPF-2022); a tabela da RSSSF dá 77, 27 e 61, com ajustes sem origem conhecida"],
     "1996": ["artilheiros Waldir Sáenz (Alianza Lima) e Adrián Czornomaz (Universitario), 20 gols cada, como as Wikipédias em "
              "espanhol e em inglês e o national-football-teams.com; a lista da RSSSF (perutops) dá só Sáenz, com 19 (PE-015)"],
     "1977": ["artilheiros pela lista da RSSSF (perutops), igual à Wikipédia em inglês; a es diverge em alguns anos (1934, 1977, "

@@ -10,10 +10,15 @@ from __future__ import annotations
 
 EXTRAS: dict[str, list[dict]] = {
     "1994": [
+        # UY-014 (08/12/2026): datas e mando pela Wikipédia es da temporada (final em melhor de três, no Centenário)
         {"mandante": "Peñarol", "visitante": "Defensor Sporting", "gm": 1, "gv": 1, "fase": "Final", "fonte_id": "rsssf:uru94:314",
-         "obs": "1º jogo da final (a página traz os dois empates na mesma linha, \"1-1 1-1\"; mando não informado)"},
-        {"mandante": "Peñarol", "visitante": "Defensor Sporting", "gm": 1, "gv": 1, "fase": "Final", "fonte_id": "rsssf:uru94:314",
-         "obs": "2º jogo da final (a página traz os dois empates na mesma linha, \"1-1 1-1\"; mando não informado)"},
+         "data": "1994-11-06",
+         "obs": "1º jogo da final (a página traz os dois empates na mesma linha, \"1-1 1-1\"; data e mando pela Wikipédia em "
+                "espanhol)"},
+        {"mandante": "Defensor Sporting", "visitante": "Peñarol", "gm": 1, "gv": 1, "fase": "Final", "fonte_id": "rsssf:uru94:314",
+         "data": "1994-11-13",
+         "obs": "2º jogo da final (a página traz os dois empates na mesma linha, \"1-1 1-1\"; data e mando pela Wikipédia em "
+                "espanhol)"},
     ],
 }
 
@@ -21,6 +26,9 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     ("uru06", 838): ("[Apr 17]", "[May 17]", "mês trocado: entre a rodada 12 (13/05) e a 15 (21/05); a ESPN dá maio (QU-006)"),
     ("uru06", 855): ("[Apr 18]", "[May 18]", "mês trocado (QU-006)"),
     ("uru06", 860): ("[Apr 20]", "[May 20]", "mês trocado (QU-006)"),
+    ("uru96", 417): ("First leg, Oct 13", "First leg [Oct 13]", "data da final depois de vírgula, sem colchete: o leitor não a "
+                                                               "pegava e o jogo ficava sem data (UY-014)"),
+    ("uru96", 419): ("Second leg, Oct 20", "Second leg [Oct 20]", "data da final depois de vírgula, sem colchete (UY-014)"),
     ("uru96", 420): ("Nacional 1-1 Peñarol (59' Juan Martín Parodi; 55' Antonio Pacheco)",
                      "Nacional 1-1 Peñarol [59' Juan Martín Parodi; 55' Antonio Pacheco]",
                      "autores entre parênteses na linha do jogo viravam parte do nome do Peñarol (UY-023)"),
@@ -37,6 +45,8 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
 }
 
 CORRIGE: dict[tuple[str, str], dict] = {
+    ("1994", "uru94:317"): {"data": "1994-11-20", "motivo": "3º jogo da final (decisivo): data pela Wikipédia em espanhol; a "
+                                                           "página da RSSSF não dá data (UY-014)"},
     ("2018", "uru2018:1010"): {"descartar": True, "motivo": "Supercopa 2019 (03/02/2019) entre o campeão e o vencedor da tabela anual: outra competição, não a "
                                                    "final do campeonato (UY-013)"},
     ("2019", "uru2019:1040"): {"descartar": True, "motivo": "Supercopa 2020 (01/02/2020) entre o campeão e o vencedor da tabela anual: outra competição, não a "
@@ -82,3 +92,12 @@ EXPLICACOES: dict[str, list[str]] = {
     "2017": ["artilheiro pela AUF: Maureen Franco 25; a es dá Cristian Palacios 29 (QU-008)"],
     "2023": ["artilheiro pela AUF: Juan Ignacio Ramírez 18; a es dá 19 (QU-008)"],
 }
+
+# UY-016 (08/12/2026): placares de 1933-1959 diferentes da Wikipédia em espanhol, sem 3ª fonte; fica a RSSSF (base da coleta)
+_ES = "placar diferente da Wikipédia em espanhol, sem 3ª fonte; fica o da RSSSF (UY-016)"
+for _t, _txt in (("1933", "Defensor x Bella Vista (es 3-3)"), ("1936", "Bella Vista 4-2 Sud América (es 5-2)"),
+                 ("1948", "Rampla Juniors 4-3 Montevideo Wanderers (es 3-0) e Peñarol 2-2 Danubio (es 2-1)"),
+                 ("1949", "Central Español x Defensor (es 2-2)"), ("1951", "Peñarol 1-1 Danubio (es 2-1)"),
+                 ("1952", "Danubio 3-1 River Plate (es 5-2)"), ("1954", "Danubio 3-0 Defensor (es 4-2)"),
+                 ("1959", "22 jogos, quase todos do Central Español, do Racing e do Fénix (lista em revisao/UY/saida_jogos_es.txt)")):
+    EXPLICACOES.setdefault(_t, []).append(f"{_txt}: {_ES}")

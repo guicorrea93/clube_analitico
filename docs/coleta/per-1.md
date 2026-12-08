@@ -4,7 +4,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 
 **Edições:** 109, uma por título de campeão peruano, de 1912 a 2025, como na lista de campeões da RSSSF (`peruchamp.html`) e na Wikipédia em inglês ("List of Peruvian football champions"). Um campeão por ano; sem campeonato de 1922 a 1925 e em 1936 (sem torneio oficial, ano dos Jogos Olímpicos). Apertura, Clausura, Torneo de Verano, Regional, liguillas e finais são fases da edição anual.
 
-**1912-1921 (Liga Peruana de Football):** a liga anterior à Federação Peruana de Futebol (1922). A RSSSF lista esses campeões à parte e não os soma aos títulos nacionais; a Wikipédia em inglês os conta (numera os títulos a partir de 1912). Entram como edições só com o campeão e o vice (da Wikipédia): nenhuma fonte pública tem tabela ou jogos completos (a RSSSF tem 8 jogos soltos de 1912). Se o agente 1 preferir a contagem da RSSSF, basta tirar essas 10 edições.
+**1912-1921 (Liga Peruana de Football):** a liga anterior à Federação Peruana de Futebol (1922). A RSSSF lista esses campeões à parte e não os soma aos títulos nacionais; a Wikipédia em inglês os conta (numera os títulos a partir de 1912). Entram sem jogos (a RSSSF tem 8 jogos soltos de 1912, que não entram), com a ordem e os participantes das páginas peru1912-1921 da RSSSF (D-06 A); pontos só em 1912 ("Reported Final Standings") e a linha do campeão de 1919. Se o agente 1 preferir a contagem da RSSSF, basta tirar essas 10 edições.
 
 **Edições sem jogos (18):** 1912-1921, 1970-1974, 1976, 1977 e 1979. Pesquisamos RSSSF, ogol (sem jogos peruanos), Wikipédias em espanhol e inglês (as tabelas de confrontos em inglês desses anos estão incompletas) e ESPN (só de 2005 em diante): nenhuma fonte pública traz os jogos. De 1970 em diante entram com a tabela final de `peruhist.html`.
 
@@ -90,8 +90,8 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 | 1984 | 15 | 186 (186) | 413 | 0 | 1 / 5 | Sport Boys | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1985 | 30 | 528 (528) | 1199 | 0 | 2 / 4 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1986 | 18 | 106 (106) | 260 | 0 | 1 / 6 | Deportivo San Agustín | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1987 | 30 | 542 (542) | 1300 | 0 | 3 / 4 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1988 | 37 | 425 (425) | 984 | 0 | 7 / 2 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1987 | 30 | 542 (542) | 1300 | 0 | 4 / 3 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1988 | 37 | 421 (421) | 977 | 0 | 7 / 2 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1989 | 14 | 148 (148) | 328 | 0 | 3 / 5 | Unión Huaral | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1990 | 13 | 70 (70) | 185 | 0 | 2 / 2 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1991 | 15 | 28 (28) | 75 | 0 | 0 / 3 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
@@ -134,44 +134,44 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 
 ### 1912
 
-- sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); nenhuma fonte pública traz os jogos nem a tabela, só o campeão
+- sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); a classificação é a ordem e os participantes da página da RSSSF (pontos só em 1912)
 
 ### 1913
 
-- sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); nenhuma fonte pública traz os jogos nem a tabela, só o campeão
+- sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); a classificação é a ordem e os participantes da página da RSSSF (pontos só em 1912)
 
 ### 1914
 
 - vice Jorge Chávez N°1 pela página peru1914; a Wikipédia dá o Sport Alianza (2 fontes x 1: fica a RSSSF) (PE-026)
-- sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); nenhuma fonte pública traz os jogos nem a tabela, só o campeão
+- sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); a classificação é a ordem e os participantes da página da RSSSF (pontos só em 1912)
 
 ### 1915
 
-- sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); nenhuma fonte pública traz os jogos nem a tabela, só o campeão
+- sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); a classificação é a ordem e os participantes da página da RSSSF (pontos só em 1912)
 
 ### 1916
 
-- sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); nenhuma fonte pública traz os jogos nem a tabela, só o campeão
+- sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); a classificação é a ordem e os participantes da página da RSSSF (pontos só em 1912)
 
 ### 1917
 
-- sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); nenhuma fonte pública traz os jogos nem a tabela, só o campeão
+- sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); a classificação é a ordem e os participantes da página da RSSSF (pontos só em 1912)
 
 ### 1918
 
-- sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); nenhuma fonte pública traz os jogos nem a tabela, só o campeão
+- sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); a classificação é a ordem e os participantes da página da RSSSF (pontos só em 1912)
 
 ### 1919
 
-- sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); nenhuma fonte pública traz os jogos nem a tabela, só o campeão
+- sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); a classificação é a ordem e os participantes da página da RSSSF (pontos só em 1912)
 
 ### 1920
 
-- sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); nenhuma fonte pública traz os jogos nem a tabela, só o campeão
+- sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); a classificação é a ordem e os participantes da página da RSSSF (pontos só em 1912)
 
 ### 1921
 
-- sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); nenhuma fonte pública traz os jogos nem a tabela, só o campeão
+- sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); a classificação é a ordem e os participantes da página da RSSSF (pontos só em 1912)
 
 ### 1926
 
@@ -626,27 +626,32 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 ### 1987
 
 - tabela publicada x jogos — peru87:17: Universitario tabela [22, 13, 6, 3, 37, 22] jogos [23, 13, 7, 3, 38, 23] — a outra tabela publicada (peru87) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — peru87:17: Deportivo San Agustín tabela [22, 11, 6, 5, 33, 27] jogos [23, 11, 7, 5, 34, 28] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — peru87:17: Deportivo San Agustín tabela [22, 11, 6, 5, 33, 27] jogos [23, 11, 7, 5, 34, 28] — a outra tabela publicada (peru87) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — peru87:246: Hungaritos Agustinos tabela [15, 6, 4, 5, 29, 30] jogos [14, 5, 4, 5, 27, 30] — a diferença vem de Hungaritos Agustinos x Atlético Torino (1987-07-26), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — peru87:246: Atlético Torino tabela [15, 4, 5, 6, 18, 23] jogos [14, 4, 5, 5, 18, 21] — a diferença vem de Hungaritos Agustinos x Atlético Torino (1987-07-26), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — peru87:511: Universitario tabela [5, 3, 1, 1, 7, 3] jogos [7, 5, 1, 1, 10, 3] — a outra tabela publicada (peru87) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — peru87:511: Unión Huaral tabela [5, 3, 1, 1, 8, 4] jogos [7, 3, 1, 3, 8, 7] — a outra tabela publicada (peru87) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — peru87:562: Alianza Lima tabela [30, 17, 9, 4, 40, 16] jogos [31, 18, 9, 4, 42, 16] — a outra tabela publicada (peru87) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — peru87:562: Coronel Bolognesi tabela [30, 12, 12, 6, 37, 26] jogos [31, 12, 12, 7, 37, 27] — a outra tabela publicada (peru87) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — peru87:562: Deportivo Municipal tabela [30, 12, 7, 11, 38, 38] jogos [31, 12, 7, 12, 39, 40] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — peru87:562: Deportivo Pucallpa tabela [30, 8, 6, 16, 24, 48] jogos [30, 8, 6, 16, 24, 49] — a outra tabela publicada (peru87) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — peru87:562: Hungaritos Agustinos tabela [30, 7, 7, 16, 37, 50] jogos [31, 8, 7, 16, 38, 50] — sobram 1 jogo(s) do clube na página
+- corrigido — Universitario x Unión Huaral (1987-08-26): "First place playoff" da Zona Metropolitana (Universitario e Unión Huaral empatados)
+- corrigido — Universitario x Unión Huaral (1987-09-16): "Regional Championship playoff": Universitario e Unión Huaral empatados em 7 pontos na liguilla final do Regional
 - decidido fora de campo — Hungaritos Agustinos Atlético Torino (1987-07-26): 2-0 walkover
 
 ### 1988
 
-- tabela publicada x jogos — peru88:673: Deportivo Cañaña tabela [3, 2, 0, 1, 3, 3] jogos [1, 0, 0, 1, 0, 2] — a outra tabela publicada (peru88) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — peru88:673: Alfonso Ugarte tabela [3, 1, 0, 2, 1, 3] jogos [2, 1, 0, 1, 1, 2] — a outra tabela publicada (peru88) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — peru88:673: Defensor ANDA tabela [3, 0, 0, 3, 1, 5] jogos [2, 0, 0, 2, 0, 3] — a outra tabela publicada (peru88) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — peru88:673: Alianza Lima tabela [3, 3, 0, 0, 6, 0] jogos [0, 0, 0, 0, 0, 0] — a outra tabela publicada (peru88) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — peru88:673: Deportivo Cañaña tabela [3, 2, 0, 1, 3, 3] jogos [0, 0, 0, 0, 0, 0] — a outra tabela publicada (peru88) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — peru88:673: Alfonso Ugarte tabela [3, 1, 0, 2, 1, 3] jogos [0, 0, 0, 0, 0, 0] — a outra tabela publicada (peru88) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — peru88:673: Defensor ANDA tabela [3, 0, 0, 3, 1, 5] jogos [0, 0, 0, 0, 0, 0] — a outra tabela publicada (peru88) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — peru88:699: Deportivo San Agustín tabela [22, 5, 8, 9, 19, 33] jogos [22, 5, 8, 9, 19, 34] — a outra tabela publicada (peru88) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — peru88:699: Deportivo Municipal tabela [22, 5, 7, 10, 25, 33] jogos [22, 5, 7, 10, 26, 33] — a outra tabela publicada (peru88) fecha com os jogos: o erro é desta tabela
 - corrigido — Deportivo Tintaya x None (1988-10-16): linha da tabela de confrontos do Descentralizado "B" (não é jogo)
 - corrigido — Diablos Rojos x None (1988-10-16): linha da tabela de confrontos do Descentralizado "B" (não é jogo)
+- corrigido — Alianza Lima x Deportivo Cañaña (1988-10-16): grupo final do Descentralizado "B" (o vencedor, o Alianza Lima, ia para o grupo final): sem data, como o resto do "B"
+- corrigido — Alfonso Ugarte x Defensor ANDA (1988-10-16): grupo final do Descentralizado "B" (o vencedor, o Alianza Lima, ia para o grupo final): sem data, como o resto do "B"
+- corrigido — Alianza Lima x Alfonso Ugarte (1988-10-16): grupo final do Descentralizado "B" (o vencedor, o Alianza Lima, ia para o grupo final): sem data, como o resto do "B"
+- corrigido — Alianza Lima x Defensor ANDA (1988-10-16): grupo final do Descentralizado "B" (o vencedor, o Alianza Lima, ia para o grupo final): sem data, como o resto do "B"
 
 ### 1989
 
@@ -945,7 +950,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 
 ### 2022
 
-- ajustes de pontos da tabela publicada (Alianza Lima +2, Ayacucho +1, César Vallejo -2) sem terceira fonte que explique a origem; ficam os da tabela (PE-018)
+- pontos pela tabela acumulada da Wikipédia em espanhol (PE-018, 08/12/2026): Alianza Lima 75, Ayacucho 26 e César Vallejo 60 (-3, Resolución N° 046-CCL-FPF-2022); a tabela da RSSSF dá 77, 27 e 61, com ajustes sem origem conhecida
 - ESPN: 346 jogos casados
 - abandonado/suspenso, sem valer — Universitario Sport Huancayo (2022-10-23): Monumental “U” Stadium, Lima; abd in 30´ at 1-0 because a fan died in the stands
 

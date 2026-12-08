@@ -154,17 +154,21 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     if pub:
         parcial = any(r["v"] is None for r in pub["linhas"])
         for k, r in enumerate(pub["linhas"], 1):
-            ajuste = None if None in (r["v"], r["e"], r["d"], r["pts"]) else r["pts"] - pontos(r["v"], r["e"], r["d"])
+            pts, nota = PONTOS_ES.get((e.temporada, r["clube"]), (r["pts"], ""))
+            ajuste = None if None in (r["v"], r["e"], r["d"], pts) else pts - pontos(r["v"], r["e"], r["d"])
             linhas.append({"clube": r["clube"], "j": r["j"], "v": r["v"], "e": r["e"], "d": r["d"], "gp": r["gp"], "gc": r["gc"],
-                           "pts": r["pts"], "ajuste": ajuste, "obs": r.get("obs", ""),
+                           "pts": pts, "ajuste": ajuste, "obs": r.get("obs", ""), "nota_ajuste": nota,
                            "fonte": f"RSSSF ({pub['fonte']}{', tabela parcial' if parcial else ''})"})
         # a ordem publicada vale; empates sem número herdam a posição de cima
     elif e.sem_jogos and 1912 <= e.ano_inicio <= 1921:   # Liga Peruana (D-06 A, PE-019): a ordem e os participantes da página
         from ler_rsssf import ranking_liga
-        for pos, nome in ranking_liga(e.ano_inicio):
+        for pos, nome, nums in ranking_liga(e.ano_inicio):
             c = clube(nome, e.ano_inicio)
             if c and all(r["clube"] != c for r in linhas):
-                linhas.append({"clube": c, "j": None, "v": None, "e": None, "d": None, "gp": None, "gc": None, "pts": None,
+                # PE-019: os números que a página dá (1912: os pontos; 1919: a linha do campeão)
+                n_ = [int(x) for x in re.findall(r"\d+", nums)]
+                j_, v_, e_, d_, gp_, gc_, pts_ = n_ if len(n_) == 7 else [None] * 6 + [n_[0] if len(n_) == 1 else None]
+                linhas.append({"clube": c, "j": j_, "v": v_, "e": e_, "d": d_, "gp": gp_, "gc": gc_, "pts": pts_,
                                "ajuste": None, "obs": "" if pos else "participante (a página não dá a posição)",
                                "fonte": f"RSSSF (peru{e.ano_inicio}: ordem{'' if pos else ' e participantes'})"})
     elif e.sem_jogos:   # sem jogos e sem tabela: só o campeão e o vice da Wikipédia
@@ -221,6 +225,12 @@ TABELAS_CLASS = {
     "2012": ["peru2012:734", "peru2012:751"], "2020": ["peru2020:919"], "2021": ["peru2021:783"],
 }
 POR_PONTOS = {"2009", "2012"}
+# PE-018 (plano da revisão de 03/12): pontos da tabela acumulada da Wikipédia em espanhol, no lugar dos da RSSSF (Alianza Lima
+# 77, Ayacucho 27 e César Vallejo 61, sem origem conhecida para os ajustes): (temporada, clube) -> (pontos, motivo do ajuste)
+PONTOS_ES: dict[tuple[str, str], tuple[int, str]] = {
+    ("2022", "Alianza Lima"): (75, ""), ("2022", "Ayacucho"): (26, ""),
+    ("2022", "César Vallejo"): (60, "-3 pontos (Resolución N° 046-CCL-FPF-2022), pela Wikipédia em espanhol"),
+}
 SOMA_ANO = {"2001", "2004", "2005"}
 
 
@@ -401,7 +411,7 @@ def gravar(eds: list[dict]) -> None:
         for r in d["final"]:
             L["classificacao_final"].append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
                                              r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"], e.temporada), r["fonte"],
-                                             "punição/bônus de pontos (tabela publicada)" if r["ajuste"] else ""])
+                                             r.get("nota_ajuste") or ("punição/bônus de pontos (tabela publicada)" if r["ajuste"] else "")])
             if r["clube"] in CLUBES and r["fonte"].startswith("lista de campeões"):   # clube só da lista de campeões (1912-1921)
                 so_tabela[r["clube"]][f"wikipedia:{r['clube']}"].append(e.ano_inicio)
             elif r["clube"] in CLUBES and r["fonte"].startswith(f"RSSSF (peru{e.ano_inicio}:"):   # ordem da Liga Peruana
@@ -544,9 +554,9 @@ def relatorio(eds: list[dict]) -> None:
               "Verano, Regional, liguillas e finais são fases da edição anual.", "",
               "**1912-1921 (Liga Peruana de Football):** a liga anterior à Federação Peruana de Futebol (1922). A RSSSF lista "
               "esses campeões à parte e não os soma aos títulos nacionais; a Wikipédia em inglês os conta (numera os títulos a "
-              "partir de 1912). Entram como edições só com o campeão e o vice (da Wikipédia): nenhuma fonte pública tem tabela "
-              "ou jogos completos (a RSSSF tem 8 jogos soltos de 1912). Se o agente 1 preferir a contagem da RSSSF, basta tirar "
-              "essas 10 edições.", "",
+              "partir de 1912). Entram sem jogos (a RSSSF tem 8 jogos soltos de 1912, que não entram), com a ordem e os "
+              "participantes das páginas peru1912-1921 da RSSSF (D-06 A); pontos só em 1912 (\"Reported Final Standings\") e a "
+              "linha do campeão de 1919. Se o agente 1 preferir a contagem da RSSSF, basta tirar essas 10 edições.", "",
               f"**Edições sem jogos ({n_sem}):** 1912-1921, 1970-1974, 1976, 1977 e 1979. Pesquisamos RSSSF, ogol (sem jogos "
               "peruanos), Wikipédias em espanhol e inglês (as tabelas de confrontos em inglês desses anos estão incompletas) e "
               "ESPN (só de 2005 em diante): nenhuma fonte pública traz os jogos. De 1970 em diante entram com a tabela final de "

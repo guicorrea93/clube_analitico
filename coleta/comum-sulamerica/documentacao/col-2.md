@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 8260 (8260 com placar); **gols:** 19511; **gols com autor:** 614 (3%); **cartões:** 0.
 - **Clubes:** 89; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 38 edições; **tabelas publicadas guardadas para conferência:** 1025 linhas.
-- **No banco:** ainda não; **último commit do pacote:** e71b7f4e.
+- **No banco:** ainda não; **último commit do pacote:** c2307357.
 - **Observação da competição:** Categoría Primera B, 2ª divisão colombiana, de 1991 (a primeira temporada) a 2025: uma edição por título da lista de campeões da RSSSF. 1995/96 e 1996/97 no calendário europeu, com o Torneo Adecuación de 1997 à parte; 2021 e 2025 com dois torneios (I e II). Em 2002 a Primera B foi jogada junto com o Torneo Nacional de Reservas: os times reservas dos clubes da 1ª entram como clube à parte ("<clube> (reservas)"). Jogos completos de 1995/96, 2000, 2001 e 2003 a 2025; parciais nos outros anos; 1993 e 1994 só com a ordem final.
 
 ## 2. Edições, fontes e regras
@@ -55,7 +55,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1990s | 10 | 777 | 44% | 0% | 49% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 2581 | 100% | 0% | 100% | 0% | 0% | 0% | 10% | 0.0 |
+| 2000s | 10 | 2581 | 100% | 0% | 99% | 0% | 0% | 0% | 10% | 0.0 |
 | 2010s | 10 | 3245 | 100% | 0% | 89% | 3% | 0% | 0% | 0% | 0.0 |
 | 2020s | 8 | 1657 | 100% | 0% | 82% | 2% | 0% | 0% | 0% | 0.0 |
 

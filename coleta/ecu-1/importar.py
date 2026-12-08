@@ -626,6 +626,15 @@ if __name__ == "__main__":
         d = montar(e, cps)
         eds.append(d)
         print(f"{e.temporada:20s} {len(d['p']['jogos']):4d} jogos  campeão {d['campeao']}  divergências {len(d['difs'])}", flush=True)
+    # rebaixado do ano que não jogou a última edição dele (2005: o Deportivo Quevedo caiu no Apertura e não jogou o Clausura;
+    # EC-004): a marca vai para a edição do mesmo ano em que ele jogou por último
+    for d in eds:
+        t_ = d["e"].temporada
+        for c in sorted(REBAIXADOS.get(t_, set()) - {r["clube"] for r in d["final"]}):
+            antes = [x for x in eds if x["e"].ano_inicio == d["e"].ano_inicio and x is not d
+                     and any(r["clube"] == c for r in x["final"])]
+            if antes:
+                REBAIXADOS.setdefault(antes[-1]["e"].temporada, set()).add(c)
     gravar(eds)
     relatorio(eds)
     print("pacote gravado em", PACOTE, "e relatório em", RELATORIO)

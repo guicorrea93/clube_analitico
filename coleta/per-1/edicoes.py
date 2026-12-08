@@ -1,7 +1,8 @@
 """Edições da 1ª divisão peruana (per-1): uma por título de campeão peruano, como na lista da RSSSF (peruchamp.html).
 
 1912-1921: Liga Peruana de Football (antes da Federação, de 1922). A RSSSF lista os campeões à parte e não os soma aos
-títulos nacionais; a Wikipédia os conta. Entram como edições só com o campeão (nenhuma fonte tem tabela ou jogos completos).
+títulos nacionais; a Wikipédia os conta. Entram sem jogos, com a ordem e os participantes das páginas peru1912-1921 da RSSSF
+(D-06 A; os pontos só em 1912 e os números do campeão de 1919; PE-019 e PE-023).
 1926-2025: um campeão por ano (sem campeonato oficial em 1936). Apertura, Clausura, Torneo de Verano, liguillas e finais são
 fases da edição anual. Ficam de fora a Copa Perú e a Segunda División, as ligas de reservas (que davam pontos de bônus de
 1931 a 1934), o Intermedio, o Torneo del Inca, a Copa Bicentenario, as liguillas pré-Libertadores e os jogos de promoção
@@ -102,8 +103,9 @@ _TRECHOS: dict[int, list[tuple[str, int, int | None]]] = {
 # fases marcadas no título da rodada ("Round 1 (Liguilla Final)")
 _FASES_ANO: dict[int, list[tuple[str, str]]] = {
     1969: [(r"^Round \d+ \(Liguilla Final\)", "Fase final"), (r"^Round \d+ \(Liguilla No Descenso\)", "Grupo do rebaixamento")],
-    1987: [(r"^Regional Final", "Final do Regional")],   # PE-011: a liguilla final do Regional, à parte da Zona Sul
-    1988: [(r"^Regional Final", "Final do Regional")],
+    # PE-011: a liguilla final do Regional, à parte da Zona Sul; RC4-010: é fase de pontos, não final de mata-mata
+    1987: [(r"^Regional Final", "Fase final do Regional")],
+    1988: [(r"^Regional Final", "Fase final do Regional")],
 }
 # jogos que faltam nas fontes (entra na observação da edição)
 _INCOMPLETA = {
@@ -122,8 +124,8 @@ _INCOMPLETA = {
 EDICOES: list[Edicao] = []
 for _a in range(1912, 1922):
     EDICOES.append(_e(str(_a), _a, _a, [], f"Liga Peruana de Football {_a}",
-                      obs="sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); nenhuma "
-                          "fonte pública traz os jogos nem a tabela, só o campeão"))
+                      obs="sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); a "
+                          "classificação é a ordem e os participantes da página da RSSSF (pontos só em 1912)"))
 for _a in range(1926, 2026):
     if _a == 1936:   # sem campeonato oficial (a seleção foi aos Jogos Olímpicos de Berlim)
         continue

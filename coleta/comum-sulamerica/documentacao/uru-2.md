@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 6108 (6064 com placar); **gols:** 15608; **gols com autor:** 7607 (49%); **cartões:** 0.
 - **Clubes:** 69; **artilheiros:** 17 edições com artilheiro (21 linhas, com empates).
 - **Classificação final:** 57 edições; **tabelas publicadas guardadas para conferência:** 798 linhas.
-- **No banco:** ainda não; **último commit do pacote:** e71b7f4e.
+- **No banco:** ainda não; **último commit do pacote:** c2307357.
 - **Observação da competição:** 2ª divisão uruguaia de 1903 a 2025, com o torneio de cada época: Segunda División (1903-1914, com times reservas), Divisional Intermedia (1915-1931 e 1936-1941), Primera División da Liga Uruguaya de Football Amateur (1932-1934) e Primera "B" / Segunda División Profesional (1942 em diante). Antes de 1942 só o campeão; de 1942 em diante, jogos de 1942-1956, 1960, 1965, 1969, 1970, 1983-1998, 2005, 2006 e 2009/10-2025; os outros anos com o campeão (e a tabela, quando há).
 
 ## 2. Edições, fontes e regras
@@ -67,10 +67,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 246 | 0% | 0% | 34% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 78 | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 656 | 0% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 1240 | 24% | 0% | 100% | 0% | 0% | 0% | 16% | 0.0 |
-| 2000s | 11 | 140 | 100% | 0% | 100% | 0% | 0% | 0% | 93% | 0.0 |
-| 2010s | 10 | 1702 | 100% | 0% | 100% | 0% | 0% | 0% | 99% | 0.0 |
-| 2020s | 6 | 1142 | 100% | 0% | 100% | 0% | 0% | 0% | 100% | 0.0 |
+| 1990s | 10 | 1240 | 24% | 0% | 99% | 0% | 0% | 0% | 16% | 0.0 |
+| 2000s | 11 | 140 | 100% | 0% | 94% | 0% | 0% | 0% | 93% | 0.0 |
+| 2010s | 10 | 1702 | 100% | 0% | 95% | 0% | 0% | 0% | 99% | 0.0 |
+| 2020s | 6 | 1142 | 100% | 0% | 96% | 0% | 0% | 0% | 100% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
 

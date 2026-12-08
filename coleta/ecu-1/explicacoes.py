@@ -68,16 +68,15 @@ CORRIGE: dict[tuple[str, str], dict] = {
     ("1965", "ecua65:46"): {"esp": "wo_m", "motivo": "Aucas perdeu os pontos (jogadores irregulares); placar de campo 0-0 (EC-012)"},
     ("1965", "ecua65:53"): {"esp": "wo_v", "motivo": "Aucas perdeu os pontos (jogadores irregulares); placar de campo 0-0 (EC-012)"},
     ("1965", "ecua65:72"): {"esp": "wo_v", "motivo": "Aucas perdeu os pontos (jogadores irregulares); placar de campo 2-2 (EC-012)"},
-    ("2025", "espn:759348"): {"esp": "wo_v", "motivo": "El Nacional x Delfín: W.O. 0-3 para o Delfín (ESPN e es), como decidido "
-                                                    "pelo Guilherme (D-20 c, EC-015)"},
+    ("2025", "espn:759348"): {"esp": "wo_v", "gm": None, "gv": None,
+                              "motivo": "El Nacional x Delfín: W.O. 0-3 para o Delfín (ESPN e es; a RSSSF diz que não foi "
+                                        "disputado), como decidido pelo Guilherme (D-20 c, EC-015); o 0-3 é o placar do W.O., "
+                                        "não de campo"},
     ("1998", "ecua98:129"): {"esp": "", "motivo": "jogo interrompido por invasão de campo aos 81 minutos, com 1-2, e terminado em "
                                                   "16 de maio (nota da página): vale o 1-2, como a tabela conta"},
     **{(t, f"{pg}:{n}"): {"descartar": True, "motivo": "jogo interrompido e completado depois: a página traz as duas linhas "
                                                        "(\"abd\" e a do restante do jogo, com o placar final); fica a segunda"}
        for t, pg, n in (("2003", "ecua03", 46), ("2006", "ecua06", 260), ("2024", "ecua2024", 106))},
-    ("2025", "espn:759348"): {"esp": "n/p", "motivo": "último jogo do Hexagonal 2 (El Nacional x Delfín, 19/12): a RSSSF diz que "
-                                                     "não foi disputado e as tabelas contam 39 jogos para os dois; a ESPN "
-                                                     "registra 0-3 (provável W.O. do El Nacional, rebaixado por dívidas)"},
     ("1998", "ecua98:418"): {"esp": "awd", "gm_of": 2, "gv_of": 0,
                              "motivo": "jogo abandonado no intervalo com 2-0 (o Emelec não voltou para o 2º tempo) e dado ao "
                                        "Deportivo Quito por 2-0 (nota da página), como a tabela do Hexagonal 1 conta"},
@@ -85,7 +84,10 @@ CORRIGE: dict[tuple[str, str], dict] = {
 TABELAS_FORA: dict[tuple[str, str], str] = {}
 EXPLICACOES: dict[str, list[str]] = {
     "1988": ["artilheiro Janio Pinto (LDU de Quito) com 19 gols, como a página do ano na RSSSF (Topscorers) e a Wikipédia em "
-             "espanhol; a lista da RSSSF (ecuatops) dá 18 (EC-014)"],
+             "espanhol; a lista da RSSSF (ecuatops) dá 18 (EC-014)",
+             "Macará 3-1 LDU de Portoviejo (rodada 11) fica em 20/04/1988, a data que a página escreve, embora o LDU de "
+             "Portoviejo tenha jogado no mesmo dia pela rodada 9; o resto da rodada foi em 30/04. Sem outra fonte, a data não "
+             "muda (EC-017)"],
     "1996": ["artilheiro Ariel Graziani (Emelec) com 29 gols, como a RSSSF, a Wikipédia em inglês (temporada 1996) e o El "
              "Universo (26/12/2002); a Wikipédia em espanhol dá 30 (EC-014)"],
     "1999": ["artilheiro Christian Bottero (Macará) com 25 gols, como a RSSSF e o El Universo (26/12/2002); a Wikipédia em "

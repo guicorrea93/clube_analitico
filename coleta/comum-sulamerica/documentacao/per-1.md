@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 109, de 1912 a 2025; 18 sem jogos.
-- **Jogos:** 17318 (17272 com placar); **gols:** 47454; **gols com autor:** 23573 (50%); **cartões:** 21067.
+- **Jogos:** 17314 (17268 com placar); **gols:** 47447; **gols com autor:** 23573 (50%); **cartões:** 21067.
 - **Clubes:** 167; **artilheiros:** 97 edições com artilheiro (101 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 2552 linhas.
 - **No banco:** ainda não; **último commit do pacote:** e71b7f4e.
@@ -19,7 +19,8 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 Edições da 1ª divisão peruana (per-1): uma por título de campeão peruano, como na lista da RSSSF (peruchamp.html).
 
 1912-1921: Liga Peruana de Football (antes da Federação, de 1922). A RSSSF lista os campeões à parte e não os soma aos
-títulos nacionais; a Wikipédia os conta. Entram como edições só com o campeão (nenhuma fonte tem tabela ou jogos completos).
+títulos nacionais; a Wikipédia os conta. Entram sem jogos, com a ordem e os participantes das páginas peru1912-1921 da RSSSF
+(D-06 A; os pontos só em 1912 e os números do campeão de 1919; PE-019 e PE-023).
 1926-2025: um campeão por ano (sem campeonato oficial em 1936). Apertura, Clausura, Torneo de Verano, liguillas e finais são
 fases da edição anual. Ficam de fora a Copa Perú e a Segunda División, as ligas de reservas (que davam pontos de bônus de
 1931 a 1934), o Intermedio, o Torneo del Inca, a Copa Bicentenario, as liguillas pré-Libertadores e os jogos de promoção
@@ -36,7 +37,7 @@ Fontes dos jogos por edição:
 
 **Edições:** 109, uma por título de campeão peruano, de 1912 a 2025, como na lista de campeões da RSSSF (`peruchamp.html`) e na Wikipédia em inglês ("List of Peruvian football champions"). Um campeão por ano; sem campeonato de 1922 a 1925 e em 1936 (sem torneio oficial, ano dos Jogos Olímpicos). Apertura, Clausura, Torneo de Verano, Regional, liguillas e finais são fases da edição anual.
 
-**1912-1921 (Liga Peruana de Football):** a liga anterior à Federação Peruana de Futebol (1922). A RSSSF lista esses campeões à parte e não os soma aos títulos nacionais; a Wikipédia em inglês os conta (numera os títulos a partir de 1912). Entram como edições só com o campeão e o vice (da Wikipédia): nenhuma fonte pública tem tabela ou jogos completos (a RSSSF tem 8 jogos soltos de 1912). Se o agente 1 preferir a contagem da RSSSF, basta tirar essas 10 edições.
+**1912-1921 (Liga Peruana de Football):** a liga anterior à Federação Peruana de Futebol (1922). A RSSSF lista esses campeões à parte e não os soma aos títulos nacionais; a Wikipédia em inglês os conta (numera os títulos a partir de 1912). Entram sem jogos (a RSSSF tem 8 jogos soltos de 1912, que não entram), com a ordem e os participantes das páginas peru1912-1921 da RSSSF (D-06 A); pontos só em 1912 ("Reported Final Standings") e a linha do campeão de 1919. Se o agente 1 preferir a contagem da RSSSF, basta tirar essas 10 edições.
 
 **Fontes:** RSSSF (uma página por temporada e a lista de tabelas finais `peruhist.html`, em `data/coleta/per-1/rsssf/`: base de jogos de 1930-1942, 1968, 1969, 1975, 1978, 1980, 1981, 1983, 1984 e 1986 em diante, com fases, grupos, rodadas, datas e autores dos gols); Wikipédia em espanhol (jogos de 1926-1929, 1943-1967, 1982 e 1985, quase sempre em tabela de confrontos, sem rodada nem data; em `data/coleta/per-1/wikipedia/`); ESPN (liga `per.1`, 2005 em diante: hora, estádio, público, gols com minuto e cartões); Wikipédia em inglês (lista de campeões, segunda fonte do campeão e vice de 1912-1921). O ogol não tem jogos peruanos.
 
@@ -62,16 +63,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1910s | 8 | 0 | — | — | — | — | — | — | — | — |
 | 1920s | 6 | 206 | 28% | 0% | 41% | 6% | 0% | 0% | 0% | 0.0 |
-| 1930s | 9 | 347 | 100% | 0% | 100% | 0% | 0% | 0% | 3% | 0.0 |
+| 1930s | 9 | 347 | 100% | 0% | 99% | 0% | 0% | 0% | 3% | 0.0 |
 | 1940s | 10 | 685 | 23% | 0% | 23% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 10 | 960 | 7% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 10 | 1266 | 25% | 0% | 32% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 687 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 10 | 3010 | 76% | 0% | 75% | 1% | 0% | 0% | 20% | 0.0 |
+| 1980s | 10 | 3006 | 76% | 0% | 75% | 1% | 0% | 0% | 20% | 0.0 |
 | 1990s | 10 | 2127 | 76% | 0% | 99% | 0% | 0% | 0% | 26% | 0.0 |
-| 2000s | 10 | 2964 | 100% | 47% | 100% | 44% | 43% | 0% | 98% | 1.4 |
-| 2010s | 10 | 3217 | 100% | 100% | 100% | 99% | 91% | 1% | 98% | 2.2 |
-| 2020s | 6 | 1849 | 100% | 100% | 100% | 100% | 100% | 0% | 99% | 5.3 |
+| 2000s | 10 | 2964 | 100% | 47% | 99% | 44% | 43% | 0% | 98% | 1.4 |
+| 2010s | 10 | 3217 | 100% | 100% | 99% | 99% | 91% | 1% | 98% | 2.2 |
+| 2020s | 6 | 1849 | 100% | 100% | 99% | 100% | 100% | 0% | 99% | 5.3 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
 
@@ -175,8 +176,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1984: 4 grupos + pontos corridos + mata-mata
 - 1985: 4 grupos + desempate + mata-mata + pontos corridos
 - 1986: 3 grupos + pontos corridos + mata-mata
-- 1987: 4 grupos + mata-mata + 3 grupos + pontos corridos + mata-mata
-- 1988: 4 grupos + desempate + mata-mata + 4 grupos + pontos corridos + mata-mata
+- 1987: 4 grupos + desempate + pontos corridos + desempate + 3 grupos + pontos corridos + mata-mata
+- 1988: 4 grupos + desempate + pontos corridos + 4 grupos + pontos corridos + mata-mata
 - 1989: 2 grupos + 3 grupos + pontos corridos + mata-mata
 - 1990: pontos corridos + mata-mata
 - 1991: mata-mata + pontos corridos + 2 grupos
@@ -229,11 +230,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1984: Primeira fase (grupos, 4 grupos); Fase final (liga); Semifinal (mata_mata, jogo_unico)
 - 1985: Regional (grupos, 4 grupos); Desempate do Regional (mata_mata, jogo_unico); Repechaje do Regional (mata_mata, ida_volta); Quartas de final do Regional (mata_mata, jogo_unico); Semifinal do Regional (mata_mata, jogo_unico); Final do Regional (mata_mata, jogo_unico); Primeira fase (liga); Fase final (liga)
 - 1986: Primeira fase (grupos, 3 grupos); Fase final (liga); Final (mata_mata, jogo_unico)
-- 1987: Regional (grupos, 4 grupos); Final do Regional (mata_mata, ida_volta); Primeira fase (grupos, 3 grupos); Fase final (liga); Final (mata_mata, jogo_unico)
-- 1988: Regional (grupos, 4 grupos); Desempate do rebaixamento (mata_mata, jogo_unico); Final do Regional (mata_mata, jogo_unico); Primeira fase (grupos, 4 grupos); Fase final (liga); Final (mata_mata, jogo_unico)
+- 1987: Regional (grupos, 4 grupos); Desempate do 1º lugar (mata_mata, jogo_unico); Fase final do Regional (liga); Desempate do título do Regional (mata_mata, jogo_unico); Primeira fase (grupos, 3 grupos); Fase final (liga); Final (mata_mata, jogo_unico)
+- 1988: Regional (grupos, 4 grupos); Desempate do rebaixamento (mata_mata, jogo_unico); Fase final do Regional (liga); Primeira fase (grupos, 4 grupos); Fase final (liga); Final (mata_mata, jogo_unico)
 - 1989: Regional (grupos, 2 grupos); Primeira fase (grupos, 3 grupos); Fase final (liga); Final (mata_mata, jogo_unico)
 - 1990: Regional (liga); Regional II (liga); Final do Regional II (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 1991: Quartas de final do Regional (mata_mata, ida_volta); Quartas de final do Regional II (mata_mata, ida_volta); Regional (liga); Regional II (grupos, 2 grupos)
+- 1991: Quartas de final do Regional II (mata_mata, ida_volta); Quartas de final do Regional (mata_mata, ida_volta); Regional (liga); Regional II (grupos, 2 grupos)
 - 1994: Apertura (grupos, 2 grupos); Final do Apertura (mata_mata, jogo_unico); Primeira fase (grupos, 2 grupos)
 - 1995: Primeira fase (liga); Fase final (liga)
 - 1997: Apertura (liga); Clausura (liga)
@@ -273,16 +274,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Observações das edições:**
 
-- 1912: sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); nenhuma fonte pública traz os jogos nem a tabela, só o campeão
-- 1913: sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); nenhuma fonte pública traz os jogos nem a tabela, só o campeão
-- 1914: sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); nenhuma fonte pública traz os jogos nem a tabela, só o campeão
-- 1915: sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); nenhuma fonte pública traz os jogos nem a tabela, só o campeão
-- 1916: sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); nenhuma fonte pública traz os jogos nem a tabela, só o campeão
-- 1917: sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); nenhuma fonte pública traz os jogos nem a tabela, só o campeão
-- 1918: sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); nenhuma fonte pública traz os jogos nem a tabela, só o campeão
-- 1919: sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); nenhuma fonte pública traz os jogos nem a tabela, só o campeão
-- 1920: sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); nenhuma fonte pública traz os jogos nem a tabela, só o campeão
-- 1921: sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); nenhuma fonte pública traz os jogos nem a tabela, só o campeão
+- 1912: sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); a classificação é a ordem e os participantes da página da RSSSF (pontos só em 1912)
+- 1913: sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); a classificação é a ordem e os participantes da página da RSSSF (pontos só em 1912)
+- 1914: sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); a classificação é a ordem e os participantes da página da RSSSF (pontos só em 1912)
+- 1915: sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); a classificação é a ordem e os participantes da página da RSSSF (pontos só em 1912)
+- 1916: sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); a classificação é a ordem e os participantes da página da RSSSF (pontos só em 1912)
+- 1917: sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); a classificação é a ordem e os participantes da página da RSSSF (pontos só em 1912)
+- 1918: sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); a classificação é a ordem e os participantes da página da RSSSF (pontos só em 1912)
+- 1919: sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); a classificação é a ordem e os participantes da página da RSSSF (pontos só em 1912)
+- 1920: sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); a classificação é a ordem e os participantes da página da RSSSF (pontos só em 1912)
+- 1921: sem jogos: campeonato da Liga Peruana (antes da Federação Peruana de Futebol, de 1922); a classificação é a ordem e os participantes da página da RSSSF (pontos só em 1912)
 - 1970: sem jogos: nenhuma fonte pública traz os jogos deste ano (só o campeão e a tabela final da RSSSF)
 - 1971: sem jogos: nenhuma fonte pública traz os jogos deste ano (só o campeão e a tabela final da RSSSF)
 - 1972: sem jogos: nenhuma fonte pública traz os jogos deste ano (só o campeão e a tabela final da RSSSF)
@@ -521,11 +522,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2021: Universidad San Martín -1
 - 2021: Cusco FC -1
 - 2021: Alianza Universidad -1
-- 2022: Alianza Lima +2
-- 2022: César Vallejo -2
+- 2022: César Vallejo -3
 - 2022: Deportivo Municipal -4
 - 2022: Sport Boys -7
-- 2022: Ayacucho +1
 - 2022: Carlos Stein -2
 - 2023: Deportivo Garcilaso -1
 - 2023: Sport Boys -4
@@ -545,8 +544,14 @@ Registradas em `coleta/per-1/explicacoes.py`; cada uma também aparece no relat�
 - **peru2025 · 1058:** «35 -  9 - 20 - 16» → «35 -  9 - 10 - 16»: Comerciantes Unidos com 20 empates na tabela acumulada (9+20+16 não dá 35 jogos); são 10, como na soma do Apertura e do Clausura
 - **peru75 · 406:** «Union Huaraz» → «Unión Huaral»: "Union Huaraz" não está na tabela de 1975; é o Unión Huaral, o único clube da tabela sem esse jogo contra o Juan Aurich
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 42)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 48)
 
+- **1987 · peru87:242:** [fase = Desempate do 1º lugar, grupo = Metropolitana] "First place playoff" da Zona Metropolitana (Universitario e Unión Huaral empatados)
+- **1987 · peru87:545:** [fase = Desempate do título do Regional] "Regional Championship playoff": Universitario e Unión Huaral empatados em 7 pontos na liguilla final do Regional
+- **1988 · peru88:679:** [descartado] grupo final do Descentralizado "B" (o vencedor, o Alianza Lima, ia para o grupo final): sem data, como o resto do "B"
+- **1988 · peru88:680:** [descartado] grupo final do Descentralizado "B" (o vencedor, o Alianza Lima, ia para o grupo final): sem data, como o resto do "B"
+- **1988 · peru88:683:** [descartado] grupo final do Descentralizado "B" (o vencedor, o Alianza Lima, ia para o grupo final): sem data, como o resto do "B"
+- **1988 · peru88:687:** [descartado] grupo final do Descentralizado "B" (o vencedor, o Alianza Lima, ia para o grupo final): sem data, como o resto do "B"
 - **2004 · peru04:367:** [vale o placar de campo, gm = 1, gv = 1] Cienciano 1-1 Universitario, abandonado nos acréscimos (Universitario com 6 jogadores): o resultado ficou, como contam a tabela do Apertura (26 jogos, Cienciano 53-28, Universitario 31-25) e a Wikipédia em espanhol (PE-017)
 - **2021 · peru2021:542:** [vale o placar de campo, gm = 2, gv = 2] Cusco FC 2-2 Cienciano: o TAS (21/01/2022) anulou a vitória dada ao Cusco (PE-007)
 - **2017 · peru2017:396:** [fase = Final do Torneo de Verano] final do Torneo de Verano (maio), não a do campeonato (PE-013)
@@ -617,7 +622,7 @@ Registradas em `coleta/per-1/explicacoes.py`; cada uma também aparece no relat�
 - **2000:** placar da RSSSF x Wikipédia em espanhol (PE-017): Deportivo Wanka 3-2 Alianza Lima e Wanka 1-0 Universitario (es 0-1 e 0-0): fica a RSSSF, com a qual as tabelas publicadas fecham para o Wanka
 - **2004:** placar da RSSSF x Wikipédia em espanhol (PE-017): Cienciano 2-0 Universitario, Clausura (es 1-1): fica a RSSSF, com a qual a tabela do Clausura fecha; o 1-1 da es é o jogo do Apertura (abandonado e mantido, agora contado)
 - **1914:** vice Jorge Chávez N°1 pela página peru1914; a Wikipédia dá o Sport Alianza (2 fontes x 1: fica a RSSSF) (PE-026)
-- **2022:** ajustes de pontos da tabela publicada (Alianza Lima +2, Ayacucho +1, César Vallejo -2) sem terceira fonte que explique a origem; ficam os da tabela (PE-018)
+- **2022:** pontos pela tabela acumulada da Wikipédia em espanhol (PE-018, 08/12/2026): Alianza Lima 75, Ayacucho 26 e César Vallejo 60 (-3, Resolución N° 046-CCL-FPF-2022); a tabela da RSSSF dá 77, 27 e 61, com ajustes sem origem conhecida
 - **1996:** artilheiros Waldir Sáenz (Alianza Lima) e Adrián Czornomaz (Universitario), 20 gols cada, como as Wikipédias em espanhol e em inglês e o national-football-teams.com; a lista da RSSSF (perutops) dá só Sáenz, com 19 (PE-015)
 - **1977:** artilheiros pela lista da RSSSF (perutops), igual à Wikipédia em inglês; a es diverge em alguns anos (1934, 1977, 1980, 1981, 1986-1988): fica a RSSSF até uma 3ª fonte (PE-016)
 - **1929:** a página da Wikipédia traz os jogos duas vezes (lista das rodadas 1-9 e tabela de confrontos); em três confrontos os placares das duas não batem (Universitario x Ciclista Lima, Universitario x Unión Buenos Aires, Hidroaviación x Ciclista Lima) e os dois jogos ficam; falta um jogo do Atlético Chalaco

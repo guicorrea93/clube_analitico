@@ -68,10 +68,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 828 | 99% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 1397 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 11 | 1869 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 2382 | 72% | 0% | 62% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 2220 | 100% | 58% | 100% | 57% | 52% | 0% | 78% | 1.5 |
-| 2010s | 10 | 3213 | 100% | 99% | 88% | 99% | 92% | 0% | 30% | 1.0 |
-| 2020s | 6 | 1431 | 100% | 99% | 84% | 99% | 99% | 0% | 0% | 0.0 |
+| 1990s | 10 | 2382 | 72% | 0% | 61% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 2220 | 100% | 58% | 99% | 57% | 52% | 0% | 78% | 1.5 |
+| 2010s | 10 | 3213 | 100% | 99% | 84% | 99% | 92% | 0% | 30% | 1.0 |
+| 2020s | 6 | 1431 | 100% | 99% | 83% | 99% | 99% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
 
@@ -203,7 +203,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2020: 2 grupos + mata-mata
 - 2021 a 2023: pontos corridos + mata-mata
 - 2024: pontos corridos + 2 grupos + mata-mata + pontos corridos + 2 grupos + mata-mata
-- 2025: pontos corridos + mata-mata + 2 grupos + pontos corridos + mata-mata + 2 grupos + mata-mata
+- 2025: pontos corridos + mata-mata + 2 grupos + mata-mata + pontos corridos + 2 grupos + mata-mata
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -262,7 +262,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2022: Primeira fase (liga); Fase final (liga); Final (mata_mata, jogo_unico)
 - 2023: Primeira fase (liga); Fase final (liga); Final (mata_mata, jogo_unico)
 - 2024: Apertura (liga); Liguillas do Apertura (grupos, 2 grupos); Final do Apertura (mata_mata, jogo_unico); Clausura (liga); Liguillas do Clausura (grupos, 2 grupos); Final do Clausura (mata_mata, jogo_unico); Final (mata_mata, ida_volta)
-- 2025: Apertura (liga); Final do Apertura (mata_mata, jogo_unico); Liguillas do Apertura (grupos, 2 grupos); Clausura (liga); Final do Clausura (mata_mata, jogo_unico); Liguillas do Clausura (grupos, 2 grupos); Final (mata_mata, ida_volta)
+- 2025: Apertura (liga); Final do Apertura (mata_mata, jogo_unico); Liguillas do Apertura (grupos, 2 grupos); Final do Clausura (mata_mata, jogo_unico); Clausura (liga); Liguillas do Clausura (grupos, 2 grupos); Final (mata_mata, ida_volta)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 

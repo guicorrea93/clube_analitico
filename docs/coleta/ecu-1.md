@@ -83,7 +83,7 @@ Gerado por `python coleta/ecu-1/importar.py`. Pacote em `data/coleta/ecu-1/pacot
 | 2022 | 16 | 242 (242) | 587 | 584 | 3 / 0 | Aucas | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 2023 | 16 | 242 (242) | 598 | 583 | 3 / 0 | LDU de Quito | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 2024 | 16 | 242 (242) | 636 | 632 | 3 / 0 | LDU de Quito | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2025 | 16 | 312 (312) | 794 | 794 | 4 / 0 | Independiente del Valle | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 2025 | 16 | 312 (312) | 794 | 794 | 3 / 1 | Independiente del Valle | calculada (fase alcançada, pontos, saldo, gols pró) |
 
 ## Conferência e correções, edição a edição
 
@@ -239,6 +239,7 @@ Gerado por `python coleta/ecu-1/importar.py`. Pacote em `data/coleta/ecu-1/pacot
 ### 1988
 
 - artilheiro Janio Pinto (LDU de Quito) com 19 gols, como a página do ano na RSSSF (Topscorers) e a Wikipédia em espanhol; a lista da RSSSF (ecuatops) dá 18 (EC-014)
+- Macará 3-1 LDU de Portoviejo (rodada 11) fica em 20/04/1988, a data que a página escreve, embora o LDU de Portoviejo tenha jogado no mesmo dia pela rodada 9; o resto da rodada foi em 30/04. Sem outra fonte, a data não muda (EC-017)
 
 ### 1989
 
@@ -434,6 +435,8 @@ Gerado por `python coleta/ecu-1/importar.py`. Pacote em `data/coleta/ecu-1/pacot
 ### 2025
 
 - ESPN: 312 jogos casados
-- corrigido — El Nacional x Delfín (2025-12-19): último jogo do Hexagonal 2 (El Nacional x Delfín, 19/12): a RSSSF diz que não foi disputado e as tabelas contam 39 jogos para os dois; a ESPN registra 0-3 (provável W.O. do El Nacional, rebaixado por dívidas)
-- não jogado — El Nacional 0-3 Delfín (2025-12-19)
+- tabela publicada x jogos — ecua2025:66: El Nacional tabela [39, 12, 9, 18, 44, 67] jogos [40, 12, 9, 19, 44, 67] — a outra tabela publicada (ecua2025) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — ecua2025:66: Delfín tabela [39, 7, 15, 17, 30, 62] jogos [40, 8, 15, 17, 30, 62] — a outra tabela publicada (ecua2025) fecha com os jogos: o erro é desta tabela
+- corrigido — El Nacional x Delfín (2025-12-19): El Nacional x Delfín: W.O. 0-3 para o Delfín (ESPN e es; a RSSSF diz que não foi disputado), como decidido pelo Guilherme (D-20 c, EC-015); o 0-3 é o placar do W.O., não de campo
+- W.O./pontos para o visitante — El Nacional 0-3 Delfín (2025-12-19)
 

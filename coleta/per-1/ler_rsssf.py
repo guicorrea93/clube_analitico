@@ -307,11 +307,12 @@ if __name__ == "__main__":
         print(f"{e.temporada:10s} {len(js):4d} jogos  {len(ts):2d} tabelas  fases {fases}")
 
 
-def ranking_liga(ano: int) -> list[tuple[int | None, str]]:
+def ranking_liga(ano: int) -> list[tuple[int | None, str, str]]:
     """Liga Peruana (1912-1921, D-06 A): a ordem da 1ª divisão na página do ano ("Final Ranking:" / "Top Final Ranking:",
     " 1.Sport Alianza") e os outros participantes ("Participants (8):", "Other participants (12, ...)"), sem posição.
-    [(posição ou None, nome como na página)]; para no primeiro título de outra divisão, rodada ou nota."""
-    saida: list[tuple[int | None, str]] = []
+    [(posição ou None, nome como na página, números do fim da linha)]; para no primeiro título de outra divisão, rodada ou
+    nota. Números: 1912 só os pontos ("12"); 1919, a linha completa do campeão ("26  17  5  4  49-24  39"); os outros anos, nada."""
+    saida: list[tuple[int | None, str, str]] = []
     lendo = False
     for l in linhas(f"peru{ano}")[12:]:
         s = l.strip()
@@ -325,15 +326,15 @@ def ranking_liga(ano: int) -> list[tuple[int | None, str]]:
         if re.match(r"^(Round|NB|Promoted|Relegated|Segunda|Second|Division|list of|\d{4}$|\[)", s):
             lendo = False
             continue
-        if lendo:   # (1912: " 1.Lima Cricket   12", " -.Escuela Militar": o número de pontos sai; "-." é sem posição)
-            m = re.match(r"^(?:(\d+|-)\.)?\s*(.+?)(?:\s{2,}\d[\d\s-]*)?\s*$", s)
-            saida.append((int(m.group(1)) if m.group(1) and m.group(1) != "-" else None, m.group(2)))
+        if lendo:   # (1912: " 1.Lima Cricket   12", " -.Escuela Militar": "-." é sem posição)
+            m = re.match(r"^(?:(\d+|-)\.)?\s*(.+?)(?:\s{2,}(\d[\d\s-]*))?\s*$", s)
+            saida.append((int(m.group(1)) if m.group(1) and m.group(1) != "-" else None, m.group(2), (m.group(3) or "").strip()))
     # a ordem vem antes dos participantes sem posição; cada clube uma vez (1912 lista os participantes e depois a tabela)
     from clubes_per import clube
     vistos, ordem = set(), []
-    for pos, n in sorted(saida, key=lambda x: (x[0] is None, x[0] or 0)):
+    for pos, n, nums in sorted(saida, key=lambda x: (x[0] is None, x[0] or 0)):
         c = clube(n, ano) or n
         if c not in vistos:
             vistos.add(c)
-            ordem.append((pos, n))
+            ordem.append((pos, n, nums))
     return ordem

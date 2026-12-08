@@ -66,16 +66,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1900s | 9 | 141 | 99% | 0% | 63% | 97% | 0% | 0% | 0% | 0.0 |
 | 1910s | 10 | 72 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1920s | 11 | 0 | — | — | — | — | — | — | — | — |
-| 1930s | 9 | 900 | 1% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1930s | 9 | 900 | 1% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 10 | 905 | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 1950s | 10 | 905 | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1950s | 10 | 905 | 0% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 10 | 938 | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 693 | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 10 | 937 | 54% | 0% | 100% | 0% | 0% | 0% | 26% | 0.0 |
-| 2000s | 11 | 2756 | 100% | 45% | 100% | 45% | 45% | 0% | 98% | 1.6 |
-| 2010s | 10 | 2468 | 100% | 98% | 100% | 98% | 96% | 0% | 99% | 2.0 |
-| 2020s | 6 | 1741 | 100% | 99% | 100% | 96% | 95% | 0% | 99% | 0.0 |
+| 1990s | 10 | 937 | 54% | 0% | 98% | 0% | 0% | 0% | 26% | 0.0 |
+| 2000s | 11 | 2756 | 100% | 45% | 99% | 45% | 45% | 0% | 98% | 1.6 |
+| 2010s | 10 | 2468 | 100% | 98% | 99% | 98% | 96% | 0% | 99% | 2.0 |
+| 2020s | 6 | 1741 | 100% | 99% | 99% | 96% | 95% | 0% | 99% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
 
@@ -436,11 +436,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/uru-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 9)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 11)
 
 - **uru06 · 838:** «[Apr 17]» → «[May 17]»: mês trocado: entre a rodada 12 (13/05) e a 15 (21/05); a ESPN dá maio (QU-006)
 - **uru06 · 855:** «[Apr 18]» → «[May 18]»: mês trocado (QU-006)
 - **uru06 · 860:** «[Apr 20]» → «[May 20]»: mês trocado (QU-006)
+- **uru96 · 417:** «First leg, Oct 13» → «First leg [Oct 13]»: data da final depois de vírgula, sem colchete: o leitor não a pegava e o jogo ficava sem data (UY-014)
+- **uru96 · 419:** «Second leg, Oct 20» → «Second leg [Oct 20]»: data da final depois de vírgula, sem colchete (UY-014)
 - **uru96 · 420:** «Nacional 1-1 Peñarol (59' Juan Martín Parodi; 55' Antonio Pacheco)» → «Nacional 1-1 Peñarol [59' Juan Martín Parodi; 55' Antonio Pacheco]»: autores entre parênteses na linha do jogo viravam parte do nome do Peñarol (UY-023)
 - **uru34 · 156:** «4-1 Defensor» → «4-1 Sud América»: linha "Defensor 4-1 Defensor"; falta o 3º Defensor x Sud América e, com o Sud América, as linhas dos dois clubes fecham com a tabela publicada
 - **uru41 · 169:** «1-0 Sud América» → «1-0 Liverpool»: linha "Sud América 1-0 Sud América"; falta o 2º Sud América x Liverpool e, com o Liverpool, as linhas dos dois clubes fecham com a tabela publicada
@@ -448,8 +450,9 @@ Registradas em `coleta/uru-1/explicacoes.py`; cada uma também aparece no relat�
 - **uru56 · 127:** «5-1 Liverpool» → «3-1 Liverpool»: o 2º Peñarol x Liverpool aparece como 5-1, igual ao 1º; a Wikipédia em espanhol (Campeonato Uruguayo 1956) traz 3-1, que fecha com a tabela publicada para os dois clubes
 - **uru40 · 119:** «3-9 Peñarol» → «3-0 Peñarol»: "3-9" não fecha com a tabela; com 3-0 (vitória do Wanderers) as linhas dos dois clubes fecham com ela
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 14)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 15)
 
+- **1994 · uru94:317:** [data = 1994-11-20] 3º jogo da final (decisivo): data pela Wikipédia em espanhol; a página da RSSSF não dá data (UY-014)
 - **2018 · uru2018:1010:** [descartado] Supercopa 2019 (03/02/2019) entre o campeão e o vencedor da tabela anual: outra competição, não a final do campeonato (UY-013)
 - **2019 · uru2019:1040:** [descartado] Supercopa 2020 (01/02/2020) entre o campeão e o vencedor da tabela anual: outra competição, não a final do campeonato (UY-013)
 - **2020 · uru2020:1152:** [descartado] Supercopa 2021 (02/05/2021) entre o campeão e o vencedor da tabela anual: outra competição, não a final do campeonato (UY-013)
@@ -467,17 +470,19 @@ Registradas em `coleta/uru-1/explicacoes.py`; cada uma também aparece no relat�
 
 ### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 2)
 
-- **1994:** Peñarol 1-1 Defensor Sporting (Final, rsssf:uru94:314) 1º jogo da final (a página traz os dois empates na mesma linha, "1-1 1-1"; mando não informado)
-- **1994:** Peñarol 1-1 Defensor Sporting (Final, rsssf:uru94:314) 2º jogo da final (a página traz os dois empates na mesma linha, "1-1 1-1"; mando não informado)
+- **1994:** Peñarol 1-1 Defensor Sporting (Final, rsssf:uru94:314) 1º jogo da final (a página traz os dois empates na mesma linha, "1-1 1-1"; data e mando pela Wikipédia em espanhol)
+- **1994:** Defensor Sporting 1-1 Peñarol (Final, rsssf:uru94:314) 2º jogo da final (a página traz os dois empates na mesma linha, "1-1 1-1"; data e mando pela Wikipédia em espanhol)
 
 ### Tabelas da página que não são da edição (`TABELAS_FORA`, 1)
 
 - **2005/06 · uru06:494:** "Annual Table 2005": soma o Torneo Especial 2005 e o Apertura 2005/06 (ano civil, para rebaixamento e vagas), não é tabela desta edição
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 10)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 18)
 
 - **1951:** a tabela publicada (RSSSF e es concordam) não fecha com nenhum jogo da página (Nacional e Danubio com 1 vitória trocada); a classificação é a tabela publicada (UY-011)
+- **1951:** Peñarol 1-1 Danubio (es 2-1): placar diferente da Wikipédia em espanhol, sem 3ª fonte; fica o da RSSSF (UY-016)
 - **1954:** vice Nacional (RSSSF e Wikipédia em inglês); a es dá o Danubio. Fica o da RSSSF até uma 3ª fonte (D-22 b, UY-007)
+- **1954:** Danubio 3-0 Defensor (es 4-2): placar diferente da Wikipédia em espanhol, sem 3ª fonte; fica o da RSSSF (UY-016)
 - **1913:** tabela da RSSSF (uruhist) e da Wikipédia em espanhol diferem um pouco; fica a da RSSSF, base da coleta (UY-012)
 - **1917:** tabela da RSSSF (uruhist) e da Wikipédia em espanhol diferem um pouco; fica a da RSSSF (UY-012)
 - **1919:** tabela da RSSSF (uruhist) e da Wikipédia em espanhol diferem um pouco; fica a da RSSSF (UY-012)
@@ -486,6 +491,12 @@ Registradas em `coleta/uru-1/explicacoes.py`; cada uma também aparece no relat�
 - **1991:** tabela da RSSSF (uruhist) e da Wikipédia em espanhol diferem um pouco; fica a da RSSSF (UY-012)
 - **2017:** artilheiro pela AUF: Maureen Franco 25; a es dá Cristian Palacios 29 (QU-008)
 - **2023:** artilheiro pela AUF: Juan Ignacio Ramírez 18; a es dá 19 (QU-008)
+- **1933:** Defensor x Bella Vista (es 3-3): placar diferente da Wikipédia em espanhol, sem 3ª fonte; fica o da RSSSF (UY-016)
+- **1936:** Bella Vista 4-2 Sud América (es 5-2): placar diferente da Wikipédia em espanhol, sem 3ª fonte; fica o da RSSSF (UY-016)
+- **1948:** Rampla Juniors 4-3 Montevideo Wanderers (es 3-0) e Peñarol 2-2 Danubio (es 2-1): placar diferente da Wikipédia em espanhol, sem 3ª fonte; fica o da RSSSF (UY-016)
+- **1949:** Central Español x Defensor (es 2-2): placar diferente da Wikipédia em espanhol, sem 3ª fonte; fica o da RSSSF (UY-016)
+- **1952:** Danubio 3-1 River Plate (es 5-2): placar diferente da Wikipédia em espanhol, sem 3ª fonte; fica o da RSSSF (UY-016)
+- **1959:** 22 jogos, quase todos do Central Español, do Racing e do Fénix (lista em revisao/UY/saida_jogos_es.txt): placar diferente da Wikipédia em espanhol, sem 3ª fonte; fica o da RSSSF (UY-016)
 
 ### Identidade dos clubes
 

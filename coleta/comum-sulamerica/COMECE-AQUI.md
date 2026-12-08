@@ -132,7 +132,7 @@ correção de cada um está no `docs/revisao/achados.csv`, depois de "SUGESTÃO:
     nenhum); 1997 Clausura do chi-1 sem os rebaixados da "Overall Table" (ela está só no trecho do Apertura); nomes "2011
     Adecuación" e "2017 Clausura" da bol-1 (só o ano foi corrigido); datas da Wikipédia nas copas (CHICOPA-002,
     VENCOPA-001: hoje ficam vazias).
-- **08/12: 2ªs divisões (arg-2, ecu-2, uru-2, col-2), feito, sem commit.** Ids no fim de `pedidos-sulamerica.md`.
+- **08/12: 2ªs divisões (arg-2, ecu-2, uru-2, col-2), no GitHub (c2307357).** Ids no fim de `pedidos-sulamerica.md`.
   Novos: troca `None` no `CONSERTA_TEXTO` da arg-2 apaga a linha toda (jogo repetido; o `documentar.py` mostra "linha
   apagada"); grupo "Interzonal" por faixa de linhas e cópia interzonal fora no `conferir` (arg-2 1996/97); vice da lista
   quando a edição só tem o campeão (ecu-2 pela RSSSF; uru-2 pela tabela de temporadas da Wikipédia es, `lista()` em
@@ -141,6 +141,11 @@ correção de cada um está no `docs/revisao/achados.csv`, depois de "SUGESTÃO:
   junta os três Leones do Equador (ok 08/12). Esperam: arg-2 2026
   (final do reducido em 12 e 19/12) e col-2 2026 (temporada fechou em 08/12). Próximo: ecu-1, par-1, uru-1, per-1 e as
   copas.
+- **08/12: Equatoriano, Paraguaio, Uruguaio e Peruano, feito, sem commit.** Ids no fim de `pedidos-sulamerica.md`.
+  Novos no `rsssf_sul.py`: `_DATA_LOCAL` (data com o local antes, "[Cusco, Apr 11]", no título ou em linha própria) e a
+  fase nova zera a rodada (mata-mata sem rodada herdada). par-1: `_estadio` com uma grafia por estádio (`_ESTADIO_IGUAL`).
+  per-1: `PONTOS_ES` (pontos da es por clube, 2022) e `ranking_liga` devolve os números da linha (pontos de 1912). uru-1:
+  CORRIGE aceita "data". Próximo: as copas.
 
 **Vale acima de tudo: `docs/coleta/plano-de-coleta.md` (Guilherme, 25/11).** Fases: 1) 1ªs divisões; 2) copas
 nacionais; 3) 2ªs divisões; 4) o resto (3ª divisão e abaixo, supercopa e copa da liga, regionais). Sempre na ordem do

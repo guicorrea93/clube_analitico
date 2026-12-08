@@ -1744,3 +1744,42 @@ clube novo: 9 de Octubre de Manta (Manta, Manabí).
 
 **Para o agente 1:** recarregar arg-2, ecu-2, uru-2, col-2, ecu-copa e col-copa; na col-2, a edição "2025" virou
 "2025-I" e "2025-II"; na ecu-2 e na ecu-copa, "Leones (Equador)" e "Leones del Norte" viraram "Leones de Atuntaqui".
+
+## Correções da revisão de 03/12 — Equatoriano, Paraguaio, Uruguaio e Peruano (resto do plano) — 08/12/2026
+
+**Leitor comum (`rsssf_sul.py`), vale para as 20 competições:**
+- PY-009 e PE-009: data com o local antes ("First Leg [Ciudad del Este, Jun 16]", "[Cusco, Apr 11]"): 14 casos em 5
+  páginas; mudaram 2 datas (par-1 2001, final do Apertura em 16/06; bol-1 2001, desempate em 27/06), as outras já estavam
+  certas.
+- PE-009: fase nova zera a rodada; o mata-mata não herda mais a rodada da liga (2.266 jogos em 12 ligas; nenhum jogo,
+  data ou placar mudou).
+
+**Equatoriano (`ecu-1`):**
+- EC-015 (D-20 c): 2025 El Nacional x Delfín como W.O. para o Delfín (havia uma 2ª entrada "n/p" que anulava a decisão).
+- EC-004: o Deportivo Quevedo, rebaixado no Apertura 2005 (não jogou o Clausura), agora marcado; os outros da lista do
+  revisor já estavam.
+- EC-017: 2006 já estava em 29/10; 1988 (Macará x LDU de Portoviejo em 20/04) fica com a data da página, anotado.
+- RC4-023: 1988 já está como pedido (3º LDU de Quito, 4º Barcelona).
+
+**Paraguaio (`par-1`):**
+- PY-009: sobram 2 casos de clube com dois jogos no mesmo dia (de 84); a final do Apertura 2001 em 16/06.
+- PY-025: uma grafia por estádio (66 -> 52): "Estadio" na frente; "LPF" = estádio da Liga Paraguaya; "Nacional" (ESPN) =
+  Arsenio Erico; "Sin confirmar" vazio.
+
+**Uruguaio (`uru-1`):**
+- UY-014: final de 1994 em 06/11, 13/11 (Defensor mandante) e 20/11, pela Wikipédia es; 1996 em 13/10 e 20/10 (a página
+  escreve a data depois de vírgula); 2017 já estava certo.
+- UY-016: os placares de 1933-1959 diferentes da es, sem 3ª fonte, anotados ano a ano (fica a RSSSF).
+
+**Peruano (`per-1`):**
+- PE-011 e RC4-010: 1987 e 1988 com a "Fase final do Regional" (liga de 6); em 1987 o "Desempate do 1º lugar" da Zona
+  Metropolitana e o "Desempate do título do Regional" (Universitario x Unión Huaral) à parte.
+- PE-012: 1988, saem os 4 jogos do grupo final do Descentralizado "B" (sem data; o resto do "B" já ficava de fora).
+- PE-018: 2022 pela tabela acumulada da es: Alianza Lima 75, Ayacucho 26, César Vallejo 60 (-3, Resolución
+  046-CCL-FPF-2022).
+- PE-019 (D-06): 1912 com os pontos da RSSSF e 1919 com a linha do campeão; 1913-1921 a página só dá a ordem.
+- PE-023: textos de 1912-1921 corrigidos (a ordem e os participantes vêm da RSSSF).
+- PE-017: 1975 e 1999 já estavam anotados. Abertos: PE-003 (só banco, agente 1).
+
+**Para o agente 1:** recarregar as 20 competições da América do Sul (rodadas do mata-mata vazias); na per-1, 1987 e 1988
+têm fases novas e 4 jogos a menos em 1988.
