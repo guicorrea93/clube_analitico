@@ -9,7 +9,10 @@
 from __future__ import annotations
 
 EXTRAS: dict[str, list[dict]] = {}
-CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {}
+CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
+    ('venez66', 21): ('22-50  25', '22-50  15', 'erro de digitação: 5 vitórias e 5 empates dão 15 pontos (2 por vitória), e com 25 o Litoral seria 4º, não 8º (VEN1-012)'),
+    ('venez66', 148): ('22-50  25', '22-50  15', 'erro de digitação: 5 vitórias e 5 empates dão 15 pontos (2 por vitória), e com 25 o Litoral seria 4º, não 8º (VEN1-012)'),
+}
 CORRIGE: dict[tuple[str, str], dict] = {
     ("1940", "venez40:64"): {"descartar": True, "motivo": "quarto Deportivo Español x Loyola num turno triplo (as rodadas 11-15 "
                                                          "listam 16 jogos para 15); sem ele a tabela final fecha com os jogos"},
@@ -24,7 +27,10 @@ _ZULIA = ("o Atlético Zulia (Maracaibo) é o Unicol (Lagunillas) renomeado, com
           "1996/97, a Wikipédia em espanhol e a ForoVinotinto (decisão C1 do Guilherme, 24/11/2026); a nota da lista de campeões "
           "da RSSSF (\"ULA relocated and renamed Atlético Zulia\") não se sustenta: a ULA jogou o Torneo de Promoción de 1997")
 EXPLICACOES: dict[str, list[str]] = {
-    "1966": [_VICE.format(r="Deportivo Galicia", w="Deportivo Portugués")],
+    "1973": ["os 8 W.O. do Aragua FC (abandonou o campeonato) estão todos em 02/11/1973: é a data que a página escreve em "
+             "cada um (\"02.11 ... (Forfeit)\"), provavelmente a da decisão; fica a da fonte (VEN1-010)"],
+    "1966": ["a lista de campeões da RSSSF dá o vice Deportivo Galicia; a tabela da própria página, a Wikipédia em espanhol e a em "
+             "inglês dão o Deportivo Portugués, que fica em 2º (VEN1-005, 04/12/2026)"],
     "1975": [_VICE.format(r="Deportivo Galicia", w="Estudiantes de Mérida")],
     "1984": ["Petroleros del Zulia x Universidad de Los Andes (15/08) está como \"awd\" sem placar: a tabela conta derrota "
              "por 0-1 para os dois clubes"],

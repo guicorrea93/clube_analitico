@@ -315,7 +315,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
 
 
 # a tabela da RSSSF ordena os empatados em pontos de outro jeito (AR-005)
-EMPATE_POR_SALDO = {"2008/09 Apertura"}
+EMPATE_POR_SALDO = {"2008/09 Apertura", "1965"}   # 1965: Racing 5º à frente do Estudiantes (AR-020)
 
 
 # AR-021: rebaixados por temporada pela Wikipédia em espanhol (rebaixados_es.py), na última edição da temporada em que o clube

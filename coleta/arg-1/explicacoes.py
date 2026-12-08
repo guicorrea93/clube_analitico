@@ -60,6 +60,13 @@ CORRIGE: dict[tuple[str, str], dict] = {
                                                             "primeiro, abandonado com 0-0 aos 75' e anulado); vale na tabela"},
     ("1936 Copa de Oro", "arg-oro36:17"): {"descartar": True, "motivo": "a linha do texto corrido vira o jogo escrito à mão "
                                                                        "(EXTRAS), com data, local e autores dos gols"},
+    ("1989/90", "arg90:512"): {"gm": 0, "gv": 2, "esp": "awd",
+                               "motivo": "Newell's 1-2 Boca suspenso aos 89' e não continuado: o resultado que valeu é 0-2 "
+                                         "(historiadeboca; a tabela da RSSSF só fecha assim: Newell's 40-43, Boca 49-35) (QU-004)"},
+    ("1976 Nacional", "arg76:1374"): {"fase": "Desempate do grupo", "motivo": "Boca x Quilmes de 14/12 desempata o grupo, "
+                                                                              "antes das semifinais; não decide o título (AR-025)"},
+    ("1976 Nacional", "arg76:2071"): {"fase": "Desempate do grupo", "motivo": "Talleres x Newell's de 14/12 desempata o grupo, "
+                                                                              "antes das semifinais (AR-025)"},
     ("1965", "arg65:198"): {"esp": "abd", "motivo": "Independiente 2-2 Racing Club suspenso aos 68' e não continuado; a tabela "
                                                     "publicada não conta o jogo (33 jogos para os dois)"},
     ("1945", "arg45:154"): {"data": "1945-07-29", "motivo": "River Plate 1-0 Boca Juniors foi em 29/07/1945 (13ª rodada), como "
@@ -80,7 +87,7 @@ EXPLICACOES: dict[str, list[str]] = {
     "1929": ["classificação com os números das tabelas dos grupos (com os pontos dados por W.O.: Tigre x Lanús, Defensores x "
              "Barracas Central, Quilmes x Sportivo Barracas) mais os desempates, o 3º lugar e a final (AR-020)"],
     "1965": ["Estudiantes e Racing empatam com 36 pontos: a tabela da RSSSF põe o Estudiantes em 5º, a Wikipédia em espanhol, o "
-             "Racing (saldo de gols); fica a ordem publicada (AR-020)"],
+             "Racing; vale o saldo de gols, a regra da época (D-19): Racing 5º (AR-020, 04/12/2026)"],
     "1934 Liga": ["fusões temporárias de 1934 à parte dos clubes (D-25 h): os jogos de \"Atlanta/Argentinos Jrs\" ficam com o "
                   "Atlanta-Argentinos Juniors e os de \"Talleres/Lanús\" com a Unión Talleres-Lanús; a tabela da RSSSF põe a "
                   "campanha inteira (39 jogos) na linha do Argentinos Juniors, que fica com só os 14 jogos de antes da fusão"],

@@ -1672,3 +1672,32 @@ clube novo: 9 de Octubre de Manta (Manta, Manabí).
   baixado), rebaixados de 1997 no Clausura (RC4-021).
 
 **Para o agente 1:** recarregar col-1 e chi-1.
+
+## Correções da revisão de 03/12 — Argentino, Bolívia e Venezuela (resto do plano) — 04/12/2026
+
+**Argentino (`arg-1`):**
+- AR-020: 1965 com o Racing 5º (saldo de gols, D-19), à frente do Estudiantes.
+- QU-004: 1989/90 Newell's x Boca suspenso aos 89' fica 0-2 com resultado especial "awd" (a tabela da RSSSF só fecha
+  assim).
+- AR-025: 1976 Nacional, Boca x Quilmes e Talleres x Newell's de 14/12 em "Desempate do grupo" (não do título).
+- AR-023: as datas copiadas saíram quase todas com o leitor novo (final de 1990/91 em 06/07 e 09/07; 1920 Asociación,
+  de 78 jogos na mesma data para 5).
+- Abertos: QU-005 (3 datas do Boca: 3ª fonte), AR-023 (o resto), AR-034 (agente 1, recarga limpa).
+
+**Bolívia (`bol-1`):**
+- BOL1-003: 1983 com "Desempate do 2º lugar" e "Desempate do rebaixamento".
+- BOL1-004: finais com o nome certo: 1987 "Final"; 1989 "Final" (The Strongest 1-0 Oriente) e "Semifinal"; 1991 "Final do
+  Apertura"; 1992 "Final do Octogonal" e "Final" (vice San José, o finalista do título); 1995 "Final do Apertura".
+- Abertos: BOL1-012 e BOL1-013 (3ª fonte).
+
+**Venezuela (`ven-1`):**
+- VEN1-004: de 2016 a 2025, "Quartas/Semifinal/Final do Apertura", "... do Clausura" e "Final" (a do ano); 2009/10 com
+  "Final" (a página escreve "Championhip").
+- VEN1-006 (D-47 B): Adecuación 2015 com a coluna `oficial` = "não" no edicoes.csv (como a Série C da D-10) e o aviso na
+  observação; o painel tira o título do Zamora das contagens.
+- VEN1-012: 1966 Litoral com 15 pontos (a página escreve 25; erro de digitação).
+- VEN1-005: explicação de 1966 atualizada.
+- VEN1-010: os 8 W.O. do Aragua FC ficam em 02/11/1973, a data que a página escreve em cada um; anotado.
+- Abertos: VEN1-009 (1986 Marítimo x Estudiantes, anotar), VEN1-007 (3ª fonte).
+
+**Para o agente 1:** recarregar arg-1, bol-1 e ven-1; ler a coluna `oficial` do edicoes.csv da ven-1 (D-47).

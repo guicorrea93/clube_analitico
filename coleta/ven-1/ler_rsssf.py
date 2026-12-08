@@ -76,7 +76,7 @@ TORNEIOS: list[tuple[str, str]] = [
 ]
 # título que volta ao campeonato (fim do torneio em vigor)
 # (vale a linha inteira: ler_rsssf._torneios junta _FIM)
-FECHA = (r"^(Torneo Nacional( \d{4})?|Torneo Iniciaci[oó]n|Aggregate( Table)?|Agreggate( Table)?|Combined Table|Overall Table|Tabla Anual|Playoffs?|Championship (Playoff|Final|Match)|"
+FECHA = (r"^(Torneo Nacional( \d{4})?|Torneo Iniciaci[oó]n|Aggregate( Table)?|Agreggate( Table)?|Combined Table|Overall Table|Tabla Anual|Playoffs?|Champions?hip (Playoff|Final|Match)|"
          r"Finals?|Liguilla Final|Final Liguilla|Hexagonal Final|Cuadrangular final|Second Stage|Playoff Stage|"
          r"Relegation Group|Relegation Table|Hexagonal (por|para) .*|Liguilla de no descenso)")
 
@@ -203,7 +203,12 @@ def confrontos(ls: list[str], ini: int, fim: int) -> tuple[list[tuple[int, str, 
     return jogos, usadas
 
 
-def _torneios(ls: tuple[str, ...], ini: int, fim: int, fases: list[tuple[str, str]]
+# VEN1-004 (04/12/2026): de 2016 em diante cada torneio tem o seu "Playoff Stage" e a sua "Final"; só a final do ano
+# ("Final 2016", "Championship Playoff") e a tabela anual fecham o torneio
+FECHA_2016 = r"^(Final \d{4}|Champions?hip (Playoff|Final|Match)( \(.*\))?|Tabla Anual)"   # "(Final Absoluta)", 2025
+
+
+def _torneios(ls: tuple[str, ...], ini: int, fim: int, fases: list[tuple[str, str]], fecha: str = FECHA
               ) -> tuple[dict[int, str], dict[int, str], dict[int, bool], dict[int, str]]:
     """Por linha: o torneio em vigor ("" = campeonato), o grupo marcado em título, se a fase de mata-mata lida antes ficou
     velha (título de fase anterior ao começo do torneio em vigor) e a fase do último título."""
@@ -212,7 +217,7 @@ def _torneios(ls: tuple[str, ...], ini: int, fim: int, fases: list[tuple[str, st
     por_linha, grupos, velha, ult = {}, {}, {}, {}
     for i in range(ini, fim):
         s = ls[i].strip()
-        if re.match(FECHA + _FIM, s, re.I):   # a linha inteira (não a nota "...qualify for / Hexagonal Final.")
+        if re.match(fecha + _FIM, s, re.I):   # a linha inteira (não a nota "...qualify for / Hexagonal Final.")
             torneio, grupo, ini_t = "", "", i
         else:
             for rx, nome in TORNEIOS:
@@ -316,7 +321,7 @@ def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
                 x.gm_of, x.gv_of, x.especial = gm, gv, "awd"
             j.append(x)
         j.sort(key=lambda x: x.linha)
-        tor, gru, velha, ult = _torneios(ls, ini, fim, e.fases + FASES)
+        tor, gru, velha, ult = _torneios(ls, ini, fim, e.fases + FASES, FECHA_2016 if e.ano_inicio >= 2016 else FECHA)
         if re.search(r"(Apertura|Clausura|Adecuación)$", e.temporada):   # a edição já é o torneio: o título não vira fase
             tor = {}
         for x in j:

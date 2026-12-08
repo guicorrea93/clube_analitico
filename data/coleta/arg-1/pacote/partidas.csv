@@ -23463,14 +23463,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1976-nacional-0289,1976 Nacional,Primeira fase,,16,1976-12-05,,Unión,Colón,1,0,,,,,,,RSSSF,rsssf:arg76:2156,,jogo interzonal
 1976-nacional-0290,1976 Nacional,Primeira fase,,17,1976-12-12,,Huracán de Comodoro Rivadavia,Platense,4,0,,,,,,,RSSSF,rsssf:arg76:2161,,jogo interzonal
 1976-nacional-0291,1976 Nacional,Primeira fase,,18,1976-12-14,,Huracán,San Lorenzo,2,1,,,,,,,RSSSF,rsssf:arg76:2166,,jogo interzonal
-1976-nacional-0292,1976 Nacional,Quartas de final,,18,1976-12-16,,Boca Juniors,Banfield,2,1,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg76:2175,,at Racing Club
-1976-nacional-0293,1976 Nacional,Quartas de final,,18,1976-12-16,,Huracán,Newell's Old Boys,2,0,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg76:2177,,at Boca Juniors
-1976-nacional-0294,1976 Nacional,Quartas de final,,18,1976-12-16,,River Plate,Quilmes,2,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:2179,,at Huracán (Buenos Aires)
-1976-nacional-0295,1976 Nacional,Quartas de final,,18,1976-12-16,,Talleres,Unión,4,0,,,,Estádio do Instituto,,,RSSSF,rsssf:arg76:2181,,at Instituto
-1976-nacional-0296,1976 Nacional,Semifinal,,18,1976-12-19,,Boca Juniors,Huracán,1,0,,,,Estádio do Independiente,,,RSSSF,rsssf:arg76:2190,,at Independiente (Avellaneda)
-1976-nacional-0297,1976 Nacional,Semifinal,,18,1976-12-19,,River Plate,Talleres,1,0,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg76:2192,,at Boca Juniors
-1976-nacional-0298,1976 Nacional,Desempate do título,,16,1976-12-14,,Boca Juniors,Quilmes,2,1,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg76:1374,,at Racing Club
-1976-nacional-0299,1976 Nacional,Desempate do título,,18,1976-12-14,,Talleres,Newell's Old Boys,3,1,,,,,,,RSSSF,rsssf:arg76:2071,,aet
+1976-nacional-0292,1976 Nacional,Desempate do grupo,,16,1976-12-14,,Boca Juniors,Quilmes,2,1,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg76:1374,,at Racing Club
+1976-nacional-0293,1976 Nacional,Desempate do grupo,,18,1976-12-14,,Talleres,Newell's Old Boys,3,1,,,,,,,RSSSF,rsssf:arg76:2071,,aet
+1976-nacional-0294,1976 Nacional,Quartas de final,,18,1976-12-16,,Boca Juniors,Banfield,2,1,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg76:2175,,at Racing Club
+1976-nacional-0295,1976 Nacional,Quartas de final,,18,1976-12-16,,Huracán,Newell's Old Boys,2,0,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg76:2177,,at Boca Juniors
+1976-nacional-0296,1976 Nacional,Quartas de final,,18,1976-12-16,,River Plate,Quilmes,2,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:2179,,at Huracán (Buenos Aires)
+1976-nacional-0297,1976 Nacional,Quartas de final,,18,1976-12-16,,Talleres,Unión,4,0,,,,Estádio do Instituto,,,RSSSF,rsssf:arg76:2181,,at Instituto
+1976-nacional-0298,1976 Nacional,Semifinal,,18,1976-12-19,,Boca Juniors,Huracán,1,0,,,,Estádio do Independiente,,,RSSSF,rsssf:arg76:2190,,at Independiente (Avellaneda)
+1976-nacional-0299,1976 Nacional,Semifinal,,18,1976-12-19,,River Plate,Talleres,1,0,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg76:2192,,at Boca Juniors
 1976-nacional-0300,1976 Nacional,Final,,18,1976-12-22,,Boca Juniors,River Plate,1,0,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg76:2201,,at Racing Club
 1977-metropolitano-0001,1977 Metropolitano,Fase única,,1,1977-02-20,,Racing Club,Chacarita Juniors,1,0,,,,,,,RSSSF,rsssf:arg77:54,,
 1977-metropolitano-0002,1977 Metropolitano,Fase única,,1,1977-02-20,,Newell's Old Boys,Platense,1,0,,,,,,,RSSSF,rsssf:arg77:56,,
@@ -29904,7 +29904,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1989-90-0287,1989/90,Fase única,,29,1990-04-08,,Estudiantes,San Lorenzo,0,0,,,,,,,RSSSF,rsssf:arg90:509 ogol:1715127,,
 1989-90-0288,1989/90,Fase única,,29,1990-04-08,,Deportivo Mandiyú,Platense,3,1,,,,Estádio do Huracán de Corrientes,,,RSSSF,rsssf:arg90:510 ogol:1715131,,at Huracán Corrientes
 1989-90-0289,1989/90,Fase única,,29,1990-04-08,,Unión,Argentinos Juniors,0,1,,,,,,,RSSSF,rsssf:arg90:511 ogol:1715134,,
-1989-90-0290,1989/90,Fase única,,29,1990-04-08,,Newell's Old Boys,Boca Juniors,1,2,,,,,,,RSSSF,rsssf:arg90:512 ogol:1715132,,Suspended in 89'; not continued
+1989-90-0290,1989/90,Fase única,,29,1990-04-08,,Newell's Old Boys,Boca Juniors,0,2,,,awd,,,,RSSSF,rsssf:arg90:512 ogol:1715132,,Suspended in 89'; not continued
 1989-90-0291,1989/90,Fase única,,30,1990-04-15,,Boca Juniors,Instituto,3,0,,,,,,,RSSSF,rsssf:arg90:517 ogol:1715137,,
 1989-90-0292,1989/90,Fase única,,30,1990-04-15,,Argentinos Juniors,Newell's Old Boys,0,2,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg90:518 ogol:1715136,,at Atlanta
 1989-90-0293,1989/90,Fase única,,30,1990-04-15,,Platense,Unión,0,0,,,,,,,RSSSF,rsssf:arg90:519 ogol:1715140,,

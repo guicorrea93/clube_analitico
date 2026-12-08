@@ -105,9 +105,12 @@ correção de cada um está no `docs/revisao/achados.csv`, depois de "SUGESTÃO:
   jogos), `SAIRAM` e `EMPATE_POR_SALDO` (arg-1), `CALCULADA` (uru-1), `VICE_DECIDIDO`/`OBS_VICE` e vice = finalista de
   1977-1999 (bol-1, D-54), `CAMPEAO_DECIDIDO` (ecu-2 1988), `BONUS_NA_TABELA` (chi-1 1969/1970); nas copas, a fase final de
   pontos vai pela tabela dela. Abertos: CH-007 e CO-004 (sem fonte).
-- **04/12: resto do plano, Colombiano e Chileno (sem commit; espera o ok).** Ids no fim de `pedidos-sulamerica.md`.
+- **04/12: resto do plano, Colombiano e Chileno, no GitHub (b9cdb42f).** Ids no fim de `pedidos-sulamerica.md`.
   Novos: `_grupos_pelos_jogos` (col-1), "Cuadrangular A" como grupo na Wikipédia, `rebaixados_hist()` e `REBAIXADOS`
-  (chi-1), `ajustes_publicados` junta tabelas de grupo. Próximo: Argentino (`arg-1`), depois Bolívia, Venezuela... O que mudou:
+  (chi-1), `ajustes_publicados` junta tabelas de grupo.
+- **04/12: Argentino, Bolívia e Venezuela (sem commit; espera o ok).** Novos: `FECHA_2016` (ven-1: cada torneio com o seu
+  playoff), `NAO_OFICIAL` e coluna `oficial` (ven-1, D-47). Próximo: 2ªs divisões (arg-2, ecu-2, uru-2, col-2), ecu-1,
+  par-1, uru-1, per-1 e as copas. O que mudou:
   - `rsssf_sul.py`, datas: mês por extenso ("August 13", `_mes` só aceita começo de nome de mês: "Junior" não é junho);
     colchete que fecha na linha de baixo e "[Apr 24, Estádio]" (`_colchete_de_data`; "[Julio 60; Marzán 40]" é linha de
     autores); ano escrito fora da temporada vale só para a linha; temporada aaaa/bb: julho a dezembro em `ano_ini`, o resto

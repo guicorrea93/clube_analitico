@@ -438,12 +438,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1982-0002,1982,Desempate do vice,,,1982-12-23,,Jorge Wilstermann,Blooming,1,1,,,,Estadio Félix Capriles,,,Wikipédia (es),wikipedia:es_1982:353,,
 1982-0003,1982,Final,,,1982-12-12,,Bolívar,Jorge Wilstermann,2,1,,,,Estadio Hernando Siles,,,Wikipédia (es),wikipedia:es_1982:298,,
 1982-0004,1982,Final,,,1982-12-16,,Jorge Wilstermann,Bolívar,1,1,,,,Estadio Félix Capriles,,,Wikipédia (es),wikipedia:es_1982:311,,
-1983-0001,1983,Semifinal,,,1983-12-04,,Oriente Petrolero,Blooming,0,0,,,,Estadio Ramón Tahuichi Aguilera,,,Wikipédia (es),wikipedia:es_1983:343,,
-1983-0002,1983,Semifinal,,,1983-12-08,,Blooming,Oriente Petrolero,0,1,,,,Estadio Ramón Tahuichi Aguilera,,,Wikipédia (es),wikipedia:es_1983:357,,
-1983-0003,1983,Semifinal,,,1983-12-04,,The Strongest,Bolívar,0,1,,,,Estadio Hernando Siles,,,Wikipédia (es),wikipedia:es_1983:374,,
-1983-0004,1983,Semifinal,,,1983-12-08,,Bolívar,The Strongest,3,3,,,,Estadio Hernando Siles,,,Wikipédia (es),wikipedia:es_1983:388,,
-1983-0005,1983,Desempate do título,,,1983-10-09,,Bolívar,The Strongest,4,3,,,,Estadio Hernando Siles,,,Wikipédia (es),wikipedia:es_1983:241,,
-1983-0006,1983,Desempate do título,,,1983-10-13,,Primero de Mayo de Potosí,Independiente Petrolero,3,1,,,,Estadio Félix Capriles,,,Wikipédia (es),wikipedia:es_1983:475,,
+1983-0001,1983,Desempate do rebaixamento,,,1983-10-13,,Primero de Mayo de Potosí,Independiente Petrolero,3,1,,,,Estadio Félix Capriles,,,Wikipédia (es),wikipedia:es_1983:475,,
+1983-0002,1983,Desempate do 2º lugar,,,1983-10-09,,Bolívar,The Strongest,4,3,,,,Estadio Hernando Siles,,,Wikipédia (es),wikipedia:es_1983:241,,
+1983-0003,1983,Semifinal,,,1983-12-04,,Oriente Petrolero,Blooming,0,0,,,,Estadio Ramón Tahuichi Aguilera,,,Wikipédia (es),wikipedia:es_1983:343,,
+1983-0004,1983,Semifinal,,,1983-12-08,,Blooming,Oriente Petrolero,0,1,,,,Estadio Ramón Tahuichi Aguilera,,,Wikipédia (es),wikipedia:es_1983:357,,
+1983-0005,1983,Semifinal,,,1983-12-04,,The Strongest,Bolívar,0,1,,,,Estadio Hernando Siles,,,Wikipédia (es),wikipedia:es_1983:374,,
+1983-0006,1983,Semifinal,,,1983-12-08,,Bolívar,The Strongest,3,3,,,,Estadio Hernando Siles,,,Wikipédia (es),wikipedia:es_1983:388,,
 1983-0007,1983,Final,,,1983-12-11,,Bolívar,Oriente Petrolero,2,1,,,,Estadio Hernando Siles,,,Wikipédia (es),wikipedia:es_1983:415,,
 1983-0008,1983,Final,,,1983-12-18,,Oriente Petrolero,Bolívar,5,1,,,,Estadio Ramón Tahuichi Aguilera,,,Wikipédia (es),wikipedia:es_1983:428,,
 1983-0009,1983,Final,,,1983-12-21,,Bolívar,Oriente Petrolero,2,1,,,,Estadio Félix Capriles,,,Wikipédia (es),wikipedia:es_1983:441,,
@@ -453,14 +453,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1986-0001,1986,Fase única,,,1987-03-15,,The Strongest,Oriente Petrolero,3,0,,,,Estadio Hernando Siles,,,Wikipédia (es),wikipedia:es_1986:407,,
 1986-0002,1986,Fase única,,,1987-03-18,,Oriente Petrolero,The Strongest,3,1,,,,Estadio Ramón Tahuichi Aguilera,,,Wikipédia (es),wikipedia:es_1986:420,,
 1986-0003,1986,Fase única,,,1987-03-22,,The Strongest,Oriente Petrolero,3,0,,,,Estadio Félix Capriles,,,Wikipédia (es),wikipedia:es_1986:433,,
-1987-0001,1987,Fase única,,,1988-05-22,,Bolívar,Oriente Petrolero,6,0,,,,Estadio Hernando Siles,,,Wikipédia (es),wikipedia:es_1987:324,,
-1987-0002,1987,Fase única,,,1988-05-29,,Oriente Petrolero,Bolívar,3,0,,,,Estadio Ramón Tahuichi Aguilera,,,Wikipédia (es),wikipedia:es_1987:337,,
-1987-0003,1987,Fase única,,,1988-06-02,,Bolívar,Oriente Petrolero,5,2,,,,Estadio Félix Capriles,,,Wikipédia (es),wikipedia:es_1987:351,,
+1987-0001,1987,Final,,,1988-05-22,,Bolívar,Oriente Petrolero,6,0,,,,Estadio Hernando Siles,,,Wikipédia (es),wikipedia:es_1987:324,,
+1987-0002,1987,Final,,,1988-05-29,,Oriente Petrolero,Bolívar,3,0,,,,Estadio Ramón Tahuichi Aguilera,,,Wikipédia (es),wikipedia:es_1987:337,,
+1987-0003,1987,Final,,,1988-06-02,,Bolívar,Oriente Petrolero,5,2,,,,Estadio Félix Capriles,,,Wikipédia (es),wikipedia:es_1987:351,,
 1988-0001,1988,Fase única,,,1989-01-29,,Bolívar,The Strongest,3,0,,,,Estadio Hernando Siles,,,Wikipédia (es),wikipedia:es_1988:307,,
-1989-0001,1989,Primeira fase,,,1990-03-04,,The Strongest,Oriente Petrolero,1,0,,,,Estadio Félix Capriles,,,Wikipédia (es),wikipedia:es_1989:410,,
-1989-0002,1989,Final,,,1990-02-21,,Oriente Petrolero,Bolívar,1,0,,,,Estadio Ramón Tahuichi Aguilera,,,Wikipédia (es),wikipedia:es_1989:368,,
-1989-0003,1989,Final,,,1990-02-24,,Bolívar,Oriente Petrolero,1,0,,,,Estadio Hernando Siles,,,Wikipédia (es),wikipedia:es_1989:381,,
-1989-0004,1989,Final,,,1990-02-28,,Bolívar,Oriente Petrolero,0,1,,,,Estadio Félix Capriles,,,Wikipédia (es),wikipedia:es_1989:394,,
+1989-0001,1989,Semifinal,,,1990-02-21,,Oriente Petrolero,Bolívar,1,0,,,,Estadio Ramón Tahuichi Aguilera,,,Wikipédia (es),wikipedia:es_1989:368,,
+1989-0002,1989,Semifinal,,,1990-02-24,,Bolívar,Oriente Petrolero,1,0,,,,Estadio Hernando Siles,,,Wikipédia (es),wikipedia:es_1989:381,,
+1989-0003,1989,Semifinal,,,1990-02-28,,Bolívar,Oriente Petrolero,0,1,,,,Estadio Félix Capriles,,,Wikipédia (es),wikipedia:es_1989:394,,
+1989-0004,1989,Final,,,1990-03-04,,The Strongest,Oriente Petrolero,1,0,,,,Estadio Félix Capriles,,,Wikipédia (es),wikipedia:es_1989:410,,
 1990-0001,1990,Apertura,,,1990-04-22,,Bolívar,Ciclón,5,1,,,,,,,Wikipédia (es),wikipedia:es_1990:224,,
 1990-0002,1990,Apertura,,,1990-04-22,,Jorge Wilstermann,San José,0,1,,,,,,,Wikipédia (es),wikipedia:es_1990:233,,
 1990-0003,1990,Apertura,,,1990-04-22,,Blooming,Independiente Petrolero,2,0,,,,,,,Wikipédia (es),wikipedia:es_1990:239,,
@@ -713,10 +713,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1991-0082,1991,Apertura,,,1991-06-09,,Chaco Petrolero,Always Ready,2,0,,,,,,,Wikipédia (es),wikipedia:es_1991:863,,
 1991-0083,1991,Apertura,,,1991-06-09,,San José,Ciclón,1,0,,,,,,,Wikipédia (es),wikipedia:es_1991:871,,
 1991-0084,1991,Apertura,,,1991-06-09,,Independiente Petrolero,Bolívar,3,1,,,,,,,Wikipédia (es),wikipedia:es_1991:877,,
-1991-0085,1991,Desempate do vice,,,1992-01-22,,San José,Oriente Petrolero,1,0,,,,Estadio Félix Capriles,,,Wikipédia (es),wikipedia:es_1991:1202,,
-1991-0086,1991,Final,,,1991-09-15,,Bolívar,San José,1,0,,,,Estadio Hernando Siles,,,Wikipédia (es),wikipedia:es_1991:962,,
-1991-0087,1991,Final,,,1991-09-18,,San José,Bolívar,1,0,,,,Estadio Jesús Bermúdez,,,Wikipédia (es),wikipedia:es_1991:975,,
-1991-0088,1991,Final,,,1991-09-22,,San José,Bolívar,0,1,,,,Estadio Félix Capriles,,,Wikipédia (es),wikipedia:es_1991:988,,
+1991-0085,1991,Final do Apertura,,,1991-09-15,,Bolívar,San José,1,0,,,,Estadio Hernando Siles,,,Wikipédia (es),wikipedia:es_1991:962,,
+1991-0086,1991,Final do Apertura,,,1991-09-18,,San José,Bolívar,1,0,,,,Estadio Jesús Bermúdez,,,Wikipédia (es),wikipedia:es_1991:975,,
+1991-0087,1991,Final do Apertura,,,1991-09-22,,San José,Bolívar,0,1,,,,Estadio Félix Capriles,,,Wikipédia (es),wikipedia:es_1991:988,,
+1991-0088,1991,Desempate do vice,,,1992-01-22,,San José,Oriente Petrolero,1,0,,,,Estadio Félix Capriles,,,Wikipédia (es),wikipedia:es_1991:1202,,
 1991-0089,1991,Final,,,1992-01-12,,Bolívar,Oriente Petrolero,5,0,,,,Estadio Hernando Siles,,,Wikipédia (es),wikipedia:es_1991:1148,,
 1991-0090,1991,Final,,,1992-01-16,,Oriente Petrolero,Bolívar,3,1,,,,Estadio Ramón Tahuichi Aguilera,,,Wikipédia (es),wikipedia:es_1991:1161,,
 1991-0091,1991,Final,,,1992-01-19,,Bolívar,Oriente Petrolero,1,0,,,,Estadio Félix Capriles,,,Wikipédia (es),wikipedia:es_1991:1174,,
@@ -724,8 +724,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-0002,1992,Semifinal,,,,,Bolívar,Oriente Petrolero,4,0,,,,,,,RSSSF,rsssf:bol92:94,,ida e volta numa linha só; mando da volta presumido
 1992-0003,1992,Semifinal,,,,,Jorge Wilstermann,Destroyers,3,2,5,4,,,,,RSSSF,rsssf:bol92:95,,5-4 pen; ida e volta numa linha só
 1992-0004,1992,Semifinal,,,,,Destroyers,Jorge Wilstermann,1,0,,,,,,,RSSSF,rsssf:bol92:95,,ida e volta numa linha só; mando da volta presumido
-1992-0005,1992,Final,,,,,Jorge Wilstermann,Bolívar,0,0,,,,,,,RSSSF,rsssf:bol92:98,,ida e volta numa linha só
-1992-0006,1992,Final,,,,,Bolívar,Jorge Wilstermann,3,2,,,,,,,RSSSF,rsssf:bol92:98,,ida e volta numa linha só; mando da volta presumido
+1992-0005,1992,Final do Octogonal,,,,,Jorge Wilstermann,Bolívar,0,0,,,,,,,RSSSF,rsssf:bol92:98,,ida e volta numa linha só
+1992-0006,1992,Final do Octogonal,,,,,Bolívar,Jorge Wilstermann,3,2,,,,,,,RSSSF,rsssf:bol92:98,,ida e volta numa linha só; mando da volta presumido
 1992-0007,1992,Final,,,,,Bolívar,San José,6,1,,,,,,,RSSSF,rsssf:bol92:104,,ida e volta numa linha só
 1992-0008,1992,Final,,,,,San José,Bolívar,1,3,,,,,,,RSSSF,rsssf:bol92:104,,ida e volta numa linha só; mando da volta presumido
 1993-0001,1993,Primeira fase,,,,,Blooming,Bolívar,2,0,,,,,,,RSSSF,rsssf:bol93:178,,jogo interzonal
@@ -937,92 +937,92 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-0086,1995,Semifinal do Apertura,,,1995-07-26,,The Strongest,Guabirá,1,0,,,,,,,RSSSF,rsssf:bol95:257,,
 1995-0087,1995,Semifinal do Apertura,,,1995-07-30,,Guabirá,The Strongest,3,1,,,,,,,RSSSF,rsssf:bol95:262,,
 1995-0088,1995,Semifinal do Apertura,,,1995-07-30,,San José,Oriente Petrolero,1,1,,,,,,,RSSSF,rsssf:bol95:264,,
-1995-0089,1995,Clausura,A,,1995-08-13,,Blooming,Guabirá,0,2,,,,,,,RSSSF,rsssf:bol95:311,,
-1995-0090,1995,Clausura,B,,1995-08-13,,Ciclón,The Strongest,1,1,,,,,,,RSSSF,rsssf:bol95:313,,
-1995-0091,1995,Clausura,A,,1995-08-13,,Stormers,Real Santa Cruz,0,1,,,,,,,RSSSF,rsssf:bol95:315,,
-1995-0092,1995,Clausura,A,,1995-08-13,,Jorge Wilstermann,Bolívar,0,0,,,,,,,RSSSF,rsssf:bol95:317,,
-1995-0093,1995,Clausura,B,,1995-08-16,,Destroyers,San José,2,0,,,,,,,RSSSF,rsssf:bol95:319,,
-1995-0094,1995,Clausura,A,,1995-08-20,,Bolívar,Stormers,1,0,,,,,,,RSSSF,rsssf:bol95:322,,
-1995-0095,1995,Clausura,B,,1995-08-20,,Ciclón,Independiente Petrolero,2,2,,,,,,,RSSSF,rsssf:bol95:324,,
-1995-0096,1995,Clausura,A,,1995-08-20,,Real Santa Cruz,Guabirá,0,0,,,,,,,RSSSF,rsssf:bol95:326,,
-1995-0097,1995,Clausura,B,,1995-08-20,,San José,Oriente Petrolero,2,0,,,,,,,RSSSF,rsssf:bol95:327,,
-1995-0098,1995,Clausura,A,,1995-08-20,,Jorge Wilstermann,Blooming,6,3,,,,,,,RSSSF,rsssf:bol95:329,,
-1995-0099,1995,Clausura,B,,1995-08-23,,Independiente Petrolero,Oriente Petrolero,1,1,,,,,,,RSSSF,rsssf:bol95:332,,
-1995-0100,1995,Clausura,B,,1995-08-23,,The Strongest,Destroyers,2,0,,,,,,,RSSSF,rsssf:bol95:334,,
-1995-0101,1995,Clausura,A,,1995-08-28,,Guabirá,Bolívar,0,0,,,,,,,RSSSF,rsssf:bol95:337,,
-1995-0102,1995,Clausura,A,,1995-08-28,,Stormers,Jorge Wilstermann,3,1,,,,,,,RSSSF,rsssf:bol95:338,,
-1995-0103,1995,Clausura,B,,1995-08-29,,Oriente Petrolero,The Strongest,2,2,,,,,,,RSSSF,rsssf:bol95:341,,
-1995-0104,1995,Clausura,A,,1995-08-30,,Blooming,Real Santa Cruz,1,3,,,,,,,RSSSF,rsssf:bol95:344,,
-1995-0105,1995,Clausura,B,,1995-08-30,,Destroyers,Ciclón,2,1,,,,,,,RSSSF,rsssf:bol95:346,,
-1995-0106,1995,Clausura,B,,1995-08-30,,Independiente Petrolero,San José,4,0,,,,,,,RSSSF,rsssf:bol95:348,,
-1995-0107,1995,Clausura,,,1995-09-03,,Bolívar,The Strongest,1,0,,,,,,,RSSSF,rsssf:bol95:351,,jogo interzonal
-1995-0108,1995,Clausura,,,1995-09-03,,Guabirá,Ciclón,4,1,,,,,,,RSSSF,rsssf:bol95:353,,jogo interzonal
-1995-0109,1995,Clausura,,,1995-09-03,,Real Santa Cruz,Destroyers,2,3,,,,,,,RSSSF,rsssf:bol95:355,,jogo interzonal
-1995-0110,1995,Clausura,,,1995-09-03,,Stormers,Independiente Petrolero,1,1,,,,,,,RSSSF,rsssf:bol95:357,,jogo interzonal
-1995-0111,1995,Clausura,,,1995-09-03,,Jorge Wilstermann,San José,0,0,,,,,,,RSSSF,rsssf:bol95:359,,jogo interzonal
-1995-0112,1995,Clausura,,,1995-09-06,,Blooming,Oriente Petrolero,0,1,,,,,,,RSSSF,rsssf:bol95:361,,jogo interzonal
-1995-0113,1995,Clausura,A,,1995-09-09,,Jorge Wilstermann,Guabirá,0,1,,,,,,,RSSSF,rsssf:bol95:364,,
-1995-0114,1995,Clausura,B,,1995-09-10,,Ciclón,Oriente Petrolero,1,1,,,,,,,RSSSF,rsssf:bol95:367,,
-1995-0115,1995,Clausura,B,,1995-09-10,,Destroyers,Independiente Petrolero,4,0,,,,,,,RSSSF,rsssf:bol95:369,,
-1995-0116,1995,Clausura,A,,1995-09-10,,Stormers,Blooming,2,1,,,,,,,RSSSF,rsssf:bol95:371,,
-1995-0117,1995,Clausura,B,,1995-09-10,,The Strongest,San José,1,1,,,,,,,RSSSF,rsssf:bol95:373,,
-1995-0118,1995,Clausura,A,,1995-09-13,,Bolívar,Real Santa Cruz,6,0,,,,,,,RSSSF,rsssf:bol95:376,,
-1995-0119,1995,Clausura,B,,1995-09-16,,Oriente Petrolero,Destroyers,3,2,,,,,,,RSSSF,rsssf:bol95:379,,
-1995-0120,1995,Clausura,A,,1995-09-17,,Guabirá,Stormers,3,1,,,,,,,RSSSF,rsssf:bol95:382,,
-1995-0121,1995,Clausura,A,,1995-09-17,,Real Santa Cruz,Jorge Wilstermann,0,1,,,,,,,RSSSF,rsssf:bol95:386,,
-1995-0122,1995,Clausura,B,,1995-09-17,,San José,Ciclón,3,1,,,,,,,RSSSF,rsssf:bol95:388,,
-1995-0123,1995,Clausura,A,,1995-09-20,,Blooming,Bolívar,0,0,,,,,,,RSSSF,rsssf:bol95:391,,
-1995-0124,1995,Clausura,,,1995-09-24,,Ciclón,Guabirá,0,0,,,,,,,RSSSF,rsssf:bol95:393,,jogo interzonal
-1995-0125,1995,Clausura,,,1995-09-24,,Destroyers,Real Santa Cruz,1,2,,,,,,,RSSSF,rsssf:bol95:394,,jogo interzonal
-1995-0126,1995,Clausura,,,1995-09-24,,Independiente Petrolero,Stormers,1,1,,,,,,,RSSSF,rsssf:bol95:396,,jogo interzonal
-1995-0127,1995,Clausura,,,1995-09-24,,San José,Jorge Wilstermann,1,0,,,,,,,RSSSF,rsssf:bol95:398,,jogo interzonal
-1995-0128,1995,Clausura,,,1995-09-24,,The Strongest,Bolívar,0,1,,,,,,,RSSSF,rsssf:bol95:400,,jogo interzonal
-1995-0129,1995,Clausura,,,1995-09-27,,Oriente Petrolero,Blooming,5,1,,,,,,,RSSSF,rsssf:bol95:403,,jogo interzonal
-1995-0130,1995,Clausura,A,,1995-10-01,,Bolívar,Jorge Wilstermann,0,0,,,,,,,RSSSF,rsssf:bol95:406,,
-1995-0131,1995,Clausura,A,,1995-10-01,,Guabirá,Blooming,2,0,,,,,,,RSSSF,rsssf:bol95:407,,
-1995-0132,1995,Clausura,B,,1995-10-01,,San José,Destroyers,5,0,,,,,,,RSSSF,rsssf:bol95:409,,
-1995-0133,1995,Clausura,A,,1995-10-02,,Real Santa Cruz,Stormers,0,0,,,,,,,RSSSF,rsssf:bol95:412,,
-1995-0134,1995,Clausura,B,,1995-10-04,,Oriente Petrolero,Independiente Petrolero,5,0,,,,,,,RSSSF,rsssf:bol95:414,,
-1995-0135,1995,Clausura,B,,1995-10-04,,The Strongest,Ciclón,2,1,,,,,,,RSSSF,rsssf:bol95:416,,
-1995-0136,1995,Clausura,A,,1995-10-08,,Blooming,Jorge Wilstermann,2,1,,,,,,,RSSSF,rsssf:bol95:419,,
-1995-0137,1995,Clausura,A,,1995-10-08,,Guabirá,Real Santa Cruz,1,2,,,,,,,RSSSF,rsssf:bol95:421,,
-1995-0138,1995,Clausura,B,,1995-10-08,,Independiente Petrolero,Ciclón,2,1,,,,,,,RSSSF,rsssf:bol95:423,,
-1995-0139,1995,Clausura,B,,1995-10-09,,Oriente Petrolero,San José,1,1,,,,,,,RSSSF,rsssf:bol95:426,,
-1995-0140,1995,Clausura,B,,1995-10-11,,Destroyers,The Strongest,2,0,,,,,,,RSSSF,rsssf:bol95:429,,
-1995-0141,1995,Clausura,A,,1995-10-11,,Stormers,Bolívar,1,3,,,,,,,RSSSF,rsssf:bol95:431,,
-1995-0142,1995,Clausura,B,,1995-10-15,,Ciclón,Destroyers,1,1,,,,,,,RSSSF,rsssf:bol95:434,,
-1995-0143,1995,Clausura,A,,1995-10-15,,Real Santa Cruz,Blooming,0,2,,,,,,,RSSSF,rsssf:bol95:436,,
-1995-0144,1995,Clausura,B,,1995-10-15,,San José,Independiente Petrolero,2,0,,,,,,,RSSSF,rsssf:bol95:438,,
-1995-0145,1995,Clausura,B,,1995-10-15,,The Strongest,Oriente Petrolero,0,0,,,,,,,RSSSF,rsssf:bol95:440,,
-1995-0146,1995,Clausura,A,,1995-10-15,,Jorge Wilstermann,Stormers,2,0,,,,,,,RSSSF,rsssf:bol95:441,,
-1995-0147,1995,Clausura,A,,1995-10-18,,Bolívar,Guabirá,2,0,,,,,,,RSSSF,rsssf:bol95:444,,
-1995-0148,1995,Clausura,,,1995-10-21,,Blooming,Oriente Petrolero,1,1,,,,,,,RSSSF,rsssf:bol95:447,,jogo interzonal
-1995-0149,1995,Clausura,,,1995-10-22,,Bolívar,The Strongest,1,2,,,,,,,RSSSF,rsssf:bol95:450,,jogo interzonal
-1995-0150,1995,Clausura,,,1995-10-22,,Guabirá,Ciclón,2,0,,,,,,,RSSSF,rsssf:bol95:452,,jogo interzonal
-1995-0151,1995,Clausura,,,1995-10-22,,Real Santa Cruz,Destroyers,2,3,,,,,,,RSSSF,rsssf:bol95:454,,jogo interzonal
-1995-0152,1995,Clausura,,,1995-10-22,,Stormers,Independiente Petrolero,1,1,,,,,,,RSSSF,rsssf:bol95:456,,jogo interzonal
-1995-0153,1995,Clausura,,,1995-10-22,,Jorge Wilstermann,San José,3,2,,,,,,,RSSSF,rsssf:bol95:458,,jogo interzonal
-1995-0154,1995,Clausura,B,,1995-11-05,,Independiente Petrolero,Destroyers,1,2,,,,,,,RSSSF,rsssf:bol95:461,,
-1995-0155,1995,Clausura,A,,1995-11-05,,Real Santa Cruz,Bolívar,1,1,,,,,,,RSSSF,rsssf:bol95:463,,
-1995-0156,1995,Clausura,B,,1995-11-05,,San José,The Strongest,2,1,,,,,,,RSSSF,rsssf:bol95:465,,
-1995-0157,1995,Clausura,A,,1995-11-06,,Guabirá,Jorge Wilstermann,1,0,,,,,,,RSSSF,rsssf:bol95:468,,
-1995-0158,1995,Clausura,A,,1995-11-08,,Blooming,Stormers,1,0,,,,,,,RSSSF,rsssf:bol95:471,,
-1995-0159,1995,Clausura,B,,1995-11-08,,Oriente Petrolero,Ciclón,2,2,,,,,,,RSSSF,rsssf:bol95:473,,
-1995-0160,1995,Clausura,A,,1995-11-12,,Bolívar,Blooming,4,0,,,,,,,RSSSF,rsssf:bol95:476,,
-1995-0161,1995,Clausura,B,,1995-11-12,,Ciclón,San José,1,0,,,,,,,RSSSF,rsssf:bol95:478,,
-1995-0162,1995,Clausura,B,,1995-11-12,,Destroyers,Oriente Petrolero,1,1,,,,,,,RSSSF,rsssf:bol95:480,,
-1995-0163,1995,Clausura,A,,1995-11-12,,Stormers,Guabirá,4,2,,,,,,,RSSSF,rsssf:bol95:482,,
-1995-0164,1995,Clausura,A,,1995-11-12,,Jorge Wilstermann,Real Santa Cruz,1,0,,,,,,,RSSSF,rsssf:bol95:484,,
-1995-0165,1995,Clausura,B,,1995-11-15,,The Strongest,Independiente Petrolero,2,2,,,,,,,RSSSF,rsssf:bol95:487,,
-1995-0166,1995,Clausura,,,1995-11-18,,Ciclón,Guabirá,1,0,,,,,,,RSSSF,rsssf:bol95:490,,jogo interzonal
-1995-0167,1995,Clausura,,,1995-11-18,,Oriente Petrolero,Blooming,1,0,,,,,,,RSSSF,rsssf:bol95:492,,jogo interzonal
-1995-0168,1995,Clausura,,,1995-11-19,,Destroyers,Real Santa Cruz,1,4,,,,,,,RSSSF,rsssf:bol95:495,,jogo interzonal
-1995-0169,1995,Clausura,,,1995-11-19,,Independiente Petrolero,Stormers,0,3,,,,,,,RSSSF,rsssf:bol95:497,,jogo interzonal
-1995-0170,1995,Clausura,,,1995-11-19,,San José,Jorge Wilstermann,2,0,,,,,,,RSSSF,rsssf:bol95:499,,jogo interzonal
-1995-0171,1995,Clausura,,,1995-11-19,,The Strongest,Bolívar,5,1,,,,,,,RSSSF,rsssf:bol95:501,,jogo interzonal
-1995-0172,1995,Final,,,1995-08-02,,Guabirá,San José,2,1,,,,,,,RSSSF,rsssf:bol95:271,,
-1995-0173,1995,Final,,,1995-08-07,,San José,Guabirá,3,0,,,,,,,RSSSF,rsssf:bol95:276,,
-1995-0174,1995,Final,,,1995-08-10,,Guabirá,San José,1,1,,,,,,,RSSSF,rsssf:bol95:281,,
+1995-0089,1995,Final do Apertura,,,1995-08-02,,Guabirá,San José,2,1,,,,,,,RSSSF,rsssf:bol95:271,,
+1995-0090,1995,Final do Apertura,,,1995-08-07,,San José,Guabirá,3,0,,,,,,,RSSSF,rsssf:bol95:276,,
+1995-0091,1995,Final do Apertura,,,1995-08-10,,Guabirá,San José,1,1,,,,,,,RSSSF,rsssf:bol95:281,,
+1995-0092,1995,Clausura,A,,1995-08-13,,Blooming,Guabirá,0,2,,,,,,,RSSSF,rsssf:bol95:311,,
+1995-0093,1995,Clausura,B,,1995-08-13,,Ciclón,The Strongest,1,1,,,,,,,RSSSF,rsssf:bol95:313,,
+1995-0094,1995,Clausura,A,,1995-08-13,,Stormers,Real Santa Cruz,0,1,,,,,,,RSSSF,rsssf:bol95:315,,
+1995-0095,1995,Clausura,A,,1995-08-13,,Jorge Wilstermann,Bolívar,0,0,,,,,,,RSSSF,rsssf:bol95:317,,
+1995-0096,1995,Clausura,B,,1995-08-16,,Destroyers,San José,2,0,,,,,,,RSSSF,rsssf:bol95:319,,
+1995-0097,1995,Clausura,A,,1995-08-20,,Bolívar,Stormers,1,0,,,,,,,RSSSF,rsssf:bol95:322,,
+1995-0098,1995,Clausura,B,,1995-08-20,,Ciclón,Independiente Petrolero,2,2,,,,,,,RSSSF,rsssf:bol95:324,,
+1995-0099,1995,Clausura,A,,1995-08-20,,Real Santa Cruz,Guabirá,0,0,,,,,,,RSSSF,rsssf:bol95:326,,
+1995-0100,1995,Clausura,B,,1995-08-20,,San José,Oriente Petrolero,2,0,,,,,,,RSSSF,rsssf:bol95:327,,
+1995-0101,1995,Clausura,A,,1995-08-20,,Jorge Wilstermann,Blooming,6,3,,,,,,,RSSSF,rsssf:bol95:329,,
+1995-0102,1995,Clausura,B,,1995-08-23,,Independiente Petrolero,Oriente Petrolero,1,1,,,,,,,RSSSF,rsssf:bol95:332,,
+1995-0103,1995,Clausura,B,,1995-08-23,,The Strongest,Destroyers,2,0,,,,,,,RSSSF,rsssf:bol95:334,,
+1995-0104,1995,Clausura,A,,1995-08-28,,Guabirá,Bolívar,0,0,,,,,,,RSSSF,rsssf:bol95:337,,
+1995-0105,1995,Clausura,A,,1995-08-28,,Stormers,Jorge Wilstermann,3,1,,,,,,,RSSSF,rsssf:bol95:338,,
+1995-0106,1995,Clausura,B,,1995-08-29,,Oriente Petrolero,The Strongest,2,2,,,,,,,RSSSF,rsssf:bol95:341,,
+1995-0107,1995,Clausura,A,,1995-08-30,,Blooming,Real Santa Cruz,1,3,,,,,,,RSSSF,rsssf:bol95:344,,
+1995-0108,1995,Clausura,B,,1995-08-30,,Destroyers,Ciclón,2,1,,,,,,,RSSSF,rsssf:bol95:346,,
+1995-0109,1995,Clausura,B,,1995-08-30,,Independiente Petrolero,San José,4,0,,,,,,,RSSSF,rsssf:bol95:348,,
+1995-0110,1995,Clausura,,,1995-09-03,,Bolívar,The Strongest,1,0,,,,,,,RSSSF,rsssf:bol95:351,,jogo interzonal
+1995-0111,1995,Clausura,,,1995-09-03,,Guabirá,Ciclón,4,1,,,,,,,RSSSF,rsssf:bol95:353,,jogo interzonal
+1995-0112,1995,Clausura,,,1995-09-03,,Real Santa Cruz,Destroyers,2,3,,,,,,,RSSSF,rsssf:bol95:355,,jogo interzonal
+1995-0113,1995,Clausura,,,1995-09-03,,Stormers,Independiente Petrolero,1,1,,,,,,,RSSSF,rsssf:bol95:357,,jogo interzonal
+1995-0114,1995,Clausura,,,1995-09-03,,Jorge Wilstermann,San José,0,0,,,,,,,RSSSF,rsssf:bol95:359,,jogo interzonal
+1995-0115,1995,Clausura,,,1995-09-06,,Blooming,Oriente Petrolero,0,1,,,,,,,RSSSF,rsssf:bol95:361,,jogo interzonal
+1995-0116,1995,Clausura,A,,1995-09-09,,Jorge Wilstermann,Guabirá,0,1,,,,,,,RSSSF,rsssf:bol95:364,,
+1995-0117,1995,Clausura,B,,1995-09-10,,Ciclón,Oriente Petrolero,1,1,,,,,,,RSSSF,rsssf:bol95:367,,
+1995-0118,1995,Clausura,B,,1995-09-10,,Destroyers,Independiente Petrolero,4,0,,,,,,,RSSSF,rsssf:bol95:369,,
+1995-0119,1995,Clausura,A,,1995-09-10,,Stormers,Blooming,2,1,,,,,,,RSSSF,rsssf:bol95:371,,
+1995-0120,1995,Clausura,B,,1995-09-10,,The Strongest,San José,1,1,,,,,,,RSSSF,rsssf:bol95:373,,
+1995-0121,1995,Clausura,A,,1995-09-13,,Bolívar,Real Santa Cruz,6,0,,,,,,,RSSSF,rsssf:bol95:376,,
+1995-0122,1995,Clausura,B,,1995-09-16,,Oriente Petrolero,Destroyers,3,2,,,,,,,RSSSF,rsssf:bol95:379,,
+1995-0123,1995,Clausura,A,,1995-09-17,,Guabirá,Stormers,3,1,,,,,,,RSSSF,rsssf:bol95:382,,
+1995-0124,1995,Clausura,A,,1995-09-17,,Real Santa Cruz,Jorge Wilstermann,0,1,,,,,,,RSSSF,rsssf:bol95:386,,
+1995-0125,1995,Clausura,B,,1995-09-17,,San José,Ciclón,3,1,,,,,,,RSSSF,rsssf:bol95:388,,
+1995-0126,1995,Clausura,A,,1995-09-20,,Blooming,Bolívar,0,0,,,,,,,RSSSF,rsssf:bol95:391,,
+1995-0127,1995,Clausura,,,1995-09-24,,Ciclón,Guabirá,0,0,,,,,,,RSSSF,rsssf:bol95:393,,jogo interzonal
+1995-0128,1995,Clausura,,,1995-09-24,,Destroyers,Real Santa Cruz,1,2,,,,,,,RSSSF,rsssf:bol95:394,,jogo interzonal
+1995-0129,1995,Clausura,,,1995-09-24,,Independiente Petrolero,Stormers,1,1,,,,,,,RSSSF,rsssf:bol95:396,,jogo interzonal
+1995-0130,1995,Clausura,,,1995-09-24,,San José,Jorge Wilstermann,1,0,,,,,,,RSSSF,rsssf:bol95:398,,jogo interzonal
+1995-0131,1995,Clausura,,,1995-09-24,,The Strongest,Bolívar,0,1,,,,,,,RSSSF,rsssf:bol95:400,,jogo interzonal
+1995-0132,1995,Clausura,,,1995-09-27,,Oriente Petrolero,Blooming,5,1,,,,,,,RSSSF,rsssf:bol95:403,,jogo interzonal
+1995-0133,1995,Clausura,A,,1995-10-01,,Bolívar,Jorge Wilstermann,0,0,,,,,,,RSSSF,rsssf:bol95:406,,
+1995-0134,1995,Clausura,A,,1995-10-01,,Guabirá,Blooming,2,0,,,,,,,RSSSF,rsssf:bol95:407,,
+1995-0135,1995,Clausura,B,,1995-10-01,,San José,Destroyers,5,0,,,,,,,RSSSF,rsssf:bol95:409,,
+1995-0136,1995,Clausura,A,,1995-10-02,,Real Santa Cruz,Stormers,0,0,,,,,,,RSSSF,rsssf:bol95:412,,
+1995-0137,1995,Clausura,B,,1995-10-04,,Oriente Petrolero,Independiente Petrolero,5,0,,,,,,,RSSSF,rsssf:bol95:414,,
+1995-0138,1995,Clausura,B,,1995-10-04,,The Strongest,Ciclón,2,1,,,,,,,RSSSF,rsssf:bol95:416,,
+1995-0139,1995,Clausura,A,,1995-10-08,,Blooming,Jorge Wilstermann,2,1,,,,,,,RSSSF,rsssf:bol95:419,,
+1995-0140,1995,Clausura,A,,1995-10-08,,Guabirá,Real Santa Cruz,1,2,,,,,,,RSSSF,rsssf:bol95:421,,
+1995-0141,1995,Clausura,B,,1995-10-08,,Independiente Petrolero,Ciclón,2,1,,,,,,,RSSSF,rsssf:bol95:423,,
+1995-0142,1995,Clausura,B,,1995-10-09,,Oriente Petrolero,San José,1,1,,,,,,,RSSSF,rsssf:bol95:426,,
+1995-0143,1995,Clausura,B,,1995-10-11,,Destroyers,The Strongest,2,0,,,,,,,RSSSF,rsssf:bol95:429,,
+1995-0144,1995,Clausura,A,,1995-10-11,,Stormers,Bolívar,1,3,,,,,,,RSSSF,rsssf:bol95:431,,
+1995-0145,1995,Clausura,B,,1995-10-15,,Ciclón,Destroyers,1,1,,,,,,,RSSSF,rsssf:bol95:434,,
+1995-0146,1995,Clausura,A,,1995-10-15,,Real Santa Cruz,Blooming,0,2,,,,,,,RSSSF,rsssf:bol95:436,,
+1995-0147,1995,Clausura,B,,1995-10-15,,San José,Independiente Petrolero,2,0,,,,,,,RSSSF,rsssf:bol95:438,,
+1995-0148,1995,Clausura,B,,1995-10-15,,The Strongest,Oriente Petrolero,0,0,,,,,,,RSSSF,rsssf:bol95:440,,
+1995-0149,1995,Clausura,A,,1995-10-15,,Jorge Wilstermann,Stormers,2,0,,,,,,,RSSSF,rsssf:bol95:441,,
+1995-0150,1995,Clausura,A,,1995-10-18,,Bolívar,Guabirá,2,0,,,,,,,RSSSF,rsssf:bol95:444,,
+1995-0151,1995,Clausura,,,1995-10-21,,Blooming,Oriente Petrolero,1,1,,,,,,,RSSSF,rsssf:bol95:447,,jogo interzonal
+1995-0152,1995,Clausura,,,1995-10-22,,Bolívar,The Strongest,1,2,,,,,,,RSSSF,rsssf:bol95:450,,jogo interzonal
+1995-0153,1995,Clausura,,,1995-10-22,,Guabirá,Ciclón,2,0,,,,,,,RSSSF,rsssf:bol95:452,,jogo interzonal
+1995-0154,1995,Clausura,,,1995-10-22,,Real Santa Cruz,Destroyers,2,3,,,,,,,RSSSF,rsssf:bol95:454,,jogo interzonal
+1995-0155,1995,Clausura,,,1995-10-22,,Stormers,Independiente Petrolero,1,1,,,,,,,RSSSF,rsssf:bol95:456,,jogo interzonal
+1995-0156,1995,Clausura,,,1995-10-22,,Jorge Wilstermann,San José,3,2,,,,,,,RSSSF,rsssf:bol95:458,,jogo interzonal
+1995-0157,1995,Clausura,B,,1995-11-05,,Independiente Petrolero,Destroyers,1,2,,,,,,,RSSSF,rsssf:bol95:461,,
+1995-0158,1995,Clausura,A,,1995-11-05,,Real Santa Cruz,Bolívar,1,1,,,,,,,RSSSF,rsssf:bol95:463,,
+1995-0159,1995,Clausura,B,,1995-11-05,,San José,The Strongest,2,1,,,,,,,RSSSF,rsssf:bol95:465,,
+1995-0160,1995,Clausura,A,,1995-11-06,,Guabirá,Jorge Wilstermann,1,0,,,,,,,RSSSF,rsssf:bol95:468,,
+1995-0161,1995,Clausura,A,,1995-11-08,,Blooming,Stormers,1,0,,,,,,,RSSSF,rsssf:bol95:471,,
+1995-0162,1995,Clausura,B,,1995-11-08,,Oriente Petrolero,Ciclón,2,2,,,,,,,RSSSF,rsssf:bol95:473,,
+1995-0163,1995,Clausura,A,,1995-11-12,,Bolívar,Blooming,4,0,,,,,,,RSSSF,rsssf:bol95:476,,
+1995-0164,1995,Clausura,B,,1995-11-12,,Ciclón,San José,1,0,,,,,,,RSSSF,rsssf:bol95:478,,
+1995-0165,1995,Clausura,B,,1995-11-12,,Destroyers,Oriente Petrolero,1,1,,,,,,,RSSSF,rsssf:bol95:480,,
+1995-0166,1995,Clausura,A,,1995-11-12,,Stormers,Guabirá,4,2,,,,,,,RSSSF,rsssf:bol95:482,,
+1995-0167,1995,Clausura,A,,1995-11-12,,Jorge Wilstermann,Real Santa Cruz,1,0,,,,,,,RSSSF,rsssf:bol95:484,,
+1995-0168,1995,Clausura,B,,1995-11-15,,The Strongest,Independiente Petrolero,2,2,,,,,,,RSSSF,rsssf:bol95:487,,
+1995-0169,1995,Clausura,,,1995-11-18,,Ciclón,Guabirá,1,0,,,,,,,RSSSF,rsssf:bol95:490,,jogo interzonal
+1995-0170,1995,Clausura,,,1995-11-18,,Oriente Petrolero,Blooming,1,0,,,,,,,RSSSF,rsssf:bol95:492,,jogo interzonal
+1995-0171,1995,Clausura,,,1995-11-19,,Destroyers,Real Santa Cruz,1,4,,,,,,,RSSSF,rsssf:bol95:495,,jogo interzonal
+1995-0172,1995,Clausura,,,1995-11-19,,Independiente Petrolero,Stormers,0,3,,,,,,,RSSSF,rsssf:bol95:497,,jogo interzonal
+1995-0173,1995,Clausura,,,1995-11-19,,San José,Jorge Wilstermann,2,0,,,,,,,RSSSF,rsssf:bol95:499,,jogo interzonal
+1995-0174,1995,Clausura,,,1995-11-19,,The Strongest,Bolívar,5,1,,,,,,,RSSSF,rsssf:bol95:501,,jogo interzonal
 1996-0001,1996,Apertura,B,,1996-03-02,,Destroyers,Oriente Petrolero,1,4,,,,,,,RSSSF,rsssf:bol96:35,,
 1996-0002,1996,Apertura,A,,1996-03-03,,Guabirá,Independiente Petrolero,3,0,,,,,,,RSSSF,rsssf:bol96:38,,
 1996-0003,1996,Apertura,A,,1996-03-03,,Municipal de La Paz,Real Santa Cruz,2,0,,,,,,,RSSSF,rsssf:bol96:40,,

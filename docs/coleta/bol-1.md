@@ -269,7 +269,8 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 
 ### 1983
 
-- sem ocorrências
+- corrigido — Bolívar x The Strongest (1983-10-09): "Partido de desempate por el Segundo Lugar" da 1ª fase, não do título (BOL1-003, BOL1-004)
+- corrigido — Primero de Mayo de Potosí x Independiente Petrolero (1983-10-13): "Sistema de Descenso - Partido de desempate": o Independiente caiu (BOL1-003, BOL1-004)
 
 ### 1984
 
@@ -285,7 +286,9 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 
 ### 1987
 
-- sem ocorrências
+- corrigido — Bolívar x Oriente Petrolero (1988-05-22): a final do título (Bolívar x Oriente), não uma fase de liga (BOL1-003, BOL1-004)
+- corrigido — Oriente Petrolero x Bolívar (1988-05-29): a final do título (Bolívar x Oriente), não uma fase de liga (BOL1-003, BOL1-004)
+- corrigido — Bolívar x Oriente Petrolero (1988-06-02): a final do título (Bolívar x Oriente), não uma fase de liga (BOL1-003, BOL1-004)
 
 ### 1988
 
@@ -293,7 +296,10 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 
 ### 1989
 
-- sem ocorrências
+- corrigido — Oriente Petrolero x Bolívar (1990-02-21): Oriente x Bolívar: classificou o finalista, não decidiu o título (BOL1-003, BOL1-004)
+- corrigido — Bolívar x Oriente Petrolero (1990-02-24): Oriente x Bolívar: classificou o finalista, não decidiu o título (BOL1-003, BOL1-004)
+- corrigido — Bolívar x Oriente Petrolero (1990-02-28): Oriente x Bolívar: classificou o finalista, não decidiu o título (BOL1-003, BOL1-004)
+- corrigido — The Strongest x Oriente Petrolero (1990-03-04): o jogo do título (The Strongest 1-0 Oriente, 04/03/1990) (BOL1-003, BOL1-004)
 
 ### 1990
 
@@ -301,11 +307,15 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 
 ### 1991
 
+- corrigido — Bolívar x San José (1991-09-15): final do Apertura (Bolívar x San José, set/1991), não a do título (BOL1-003, BOL1-004)
+- corrigido — San José x Bolívar (1991-09-18): final do Apertura (Bolívar x San José, set/1991), não a do título (BOL1-003, BOL1-004)
+- corrigido — San José x Bolívar (1991-09-22): final do Apertura (Bolívar x San José, set/1991), não a do título (BOL1-003, BOL1-004)
 - vice: finalista Oriente Petrolero; subcampeón da FBF: San José (D-54)
 
 ### 1992
 
-- vice: finalista Jorge Wilstermann; subcampeón da FBF: San José (D-54)
+- corrigido — Jorge Wilstermann x Bolívar (None): "Final" do octogonal (Bolívar x Wilstermann); a do título é a "Second Round Final" (BOL1-003, BOL1-004)
+- corrigido — Bolívar x Jorge Wilstermann (None): "Final" do octogonal (Bolívar x Wilstermann); a do título é a "Second Round Final" (BOL1-003, BOL1-004)
 
 ### 1993
 
@@ -319,6 +329,9 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 
 - tabela publicada x jogos — bol95:303: The Strongest tabela [14, 4, 5, 5, 19, 17] jogos [13, 4, 5, 4, 18, 15] — a outra tabela publicada (bol95) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — bol95:303: Independiente Petrolero tabela [14, 3, 6, 5, 17, 26] jogos [13, 2, 6, 5, 15, 25] — a outra tabela publicada (bol95) fecha com os jogos: o erro é desta tabela
+- corrigido — Guabirá x San José (1995-08-02): "Apertura Final" (Guabirá x San José), não a do título (BOL1-003, BOL1-004)
+- corrigido — San José x Guabirá (1995-08-07): "Apertura Final" (Guabirá x San José), não a do título (BOL1-003, BOL1-004)
+- corrigido — Guabirá x San José (1995-08-10): "Apertura Final" (Guabirá x San José), não a do título (BOL1-003, BOL1-004)
 
 ### 1996
 

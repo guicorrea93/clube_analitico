@@ -20,6 +20,22 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
 }
 
 CORRIGE: dict[tuple[str, str], dict] = {
+    ('1983', 'wiki-es_1983:241'): {'fase': 'Desempate do 2º lugar', 'motivo': '"Partido de desempate por el Segundo Lugar" da 1ª fase, não do título (BOL1-003, BOL1-004)'},
+    ('1983', 'wiki-es_1983:475'): {'fase': 'Desempate do rebaixamento', 'motivo': '"Sistema de Descenso - Partido de desempate": o Independiente caiu (BOL1-003, BOL1-004)'},
+    ('1987', 'wiki-es_1987:324'): {'fase': 'Final', 'motivo': 'a final do título (Bolívar x Oriente), não uma fase de liga (BOL1-003, BOL1-004)'},
+    ('1987', 'wiki-es_1987:337'): {'fase': 'Final', 'motivo': 'a final do título (Bolívar x Oriente), não uma fase de liga (BOL1-003, BOL1-004)'},
+    ('1987', 'wiki-es_1987:351'): {'fase': 'Final', 'motivo': 'a final do título (Bolívar x Oriente), não uma fase de liga (BOL1-003, BOL1-004)'},
+    ('1989', 'wiki-es_1989:410'): {'fase': 'Final', 'motivo': 'o jogo do título (The Strongest 1-0 Oriente, 04/03/1990) (BOL1-003, BOL1-004)'},
+    ('1989', 'wiki-es_1989:368'): {'fase': 'Semifinal', 'motivo': 'Oriente x Bolívar: classificou o finalista, não decidiu o título (BOL1-003, BOL1-004)'},
+    ('1989', 'wiki-es_1989:381'): {'fase': 'Semifinal', 'motivo': 'Oriente x Bolívar: classificou o finalista, não decidiu o título (BOL1-003, BOL1-004)'},
+    ('1989', 'wiki-es_1989:394'): {'fase': 'Semifinal', 'motivo': 'Oriente x Bolívar: classificou o finalista, não decidiu o título (BOL1-003, BOL1-004)'},
+    ('1991', 'wiki-es_1991:962'): {'fase': 'Final do Apertura', 'motivo': 'final do Apertura (Bolívar x San José, set/1991), não a do título (BOL1-003, BOL1-004)'},
+    ('1991', 'wiki-es_1991:975'): {'fase': 'Final do Apertura', 'motivo': 'final do Apertura (Bolívar x San José, set/1991), não a do título (BOL1-003, BOL1-004)'},
+    ('1991', 'wiki-es_1991:988'): {'fase': 'Final do Apertura', 'motivo': 'final do Apertura (Bolívar x San José, set/1991), não a do título (BOL1-003, BOL1-004)'},
+    ('1992', 'bol92:98'): {'fase': 'Final do Octogonal', 'motivo': '"Final" do octogonal (Bolívar x Wilstermann); a do título é a "Second Round Final" (BOL1-003, BOL1-004)'},
+    ('1995', 'bol95:271'): {'fase': 'Final do Apertura', 'motivo': '"Apertura Final" (Guabirá x San José), não a do título (BOL1-003, BOL1-004)'},
+    ('1995', 'bol95:276'): {'fase': 'Final do Apertura', 'motivo': '"Apertura Final" (Guabirá x San José), não a do título (BOL1-003, BOL1-004)'},
+    ('1995', 'bol95:281'): {'fase': 'Final do Apertura', 'motivo': '"Apertura Final" (Guabirá x San José), não a do título (BOL1-003, BOL1-004)'},
     ("2003 Apertura", "bol03:230"): {"descartar": True, "motivo": "jogo interrompido por temporal no intervalo (1-2) e completado "
                                                                   "depois (linha 233, \"[remaining 45']\", 2-3): fica a segunda"},
 }

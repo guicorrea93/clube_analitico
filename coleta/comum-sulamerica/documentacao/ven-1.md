@@ -49,11 +49,11 @@ Fontes dos jogos por edição:
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 48.
-- **Edições com alguma tabela divergente** (23; motivo no relatório, na edição): 1960, 1964, 1973, 1977, 1980, 1982, 1984, 1985, 1986, 1987/88, 1988/89, 1990/91, 1991/92, 1992/93, 1995/96, 1996/97, 1997/98, 1999/00, 2003/04, 2007/08, 2008/09, 2010/11, 2011/12.
+- **Edições em que todas as tabelas fecham com os jogos:** 47.
+- **Edições com alguma tabela divergente** (24; motivo no relatório, na edição): 1960, 1964, 1973, 1977, 1980, 1982, 1984, 1985, 1986, 1987/88, 1988/89, 1990/91, 1991/92, 1992/93, 1995/96, 1996/97, 1997/98, 1999/00, 2003/04, 2007/08, 2008/09, 2010/11, 2011/12, 2020.
 - **Edições sem tabela para conferir** (35): 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1993/94, 1994/95.
 - **Edições com menos jogos que o esperado:** 1992/93 (241 de 242), 2011/12 (304 de 306).
-- **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 1955 (30 de 28), 1961 (40 de 39), 1962 (62 de 55), 1973 (145 de 144), 1975 (124 de 123), 1983 (90 de 89), 2005/06 (183 de 182), 2008/09 (310 de 308), 2009/10 (309 de 308).
+- **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 1955 (30 de 28), 1961 (40 de 39), 1962 (62 de 55), 1973 (145 de 144), 1975 (124 de 123), 1983 (90 de 89), 2005/06 (183 de 182), 2008/09 (310 de 308), 2009/10 (309 de 308), 2020 (185 de 55).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -198,10 +198,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2003/04 a 2004/05: pontos corridos
 - 2005/06 a 2010/11: pontos corridos + mata-mata
 - 2011/12: pontos corridos
-- 2012/13 a 2019: pontos corridos + mata-mata
-- 2020: pontos corridos + 2 grupos + mata-mata
+- 2012/13 a 2015: pontos corridos + mata-mata
+- 2016 a 2019: pontos corridos + mata-mata + pontos corridos + mata-mata
+- 2020: 2 grupos + mata-mata
 - 2021 a 2023: pontos corridos + mata-mata
-- 2024 a 2025: pontos corridos + 2 grupos + pontos corridos + 2 grupos + mata-mata
+- 2024: pontos corridos + 2 grupos + mata-mata + pontos corridos + 2 grupos + mata-mata
+- 2025: pontos corridos + mata-mata + 2 grupos + pontos corridos + mata-mata + 2 grupos + mata-mata
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -244,23 +246,23 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2006/07: Apertura (liga); Clausura (liga); Final (mata_mata, ida_volta)
 - 2007/08: Apertura (liga); Clausura (liga); Final (mata_mata, ida_volta)
 - 2008/09: Apertura (liga); Clausura (liga); Final (mata_mata, ida_volta)
-- 2009/10: Apertura (liga); Clausura (liga); Final do Clausura (mata_mata, ida_volta)
+- 2009/10: Apertura (liga); Clausura (liga); Final (mata_mata, ida_volta)
 - 2010/11: Primeira fase (liga); Clausura (liga); Final (mata_mata, ida_volta)
 - 2011/12: Apertura (liga); Clausura (liga)
 - 2012/13: Apertura (liga); Clausura (liga); Final (mata_mata, ida_volta)
 - 2013/14: Apertura (liga); Clausura (liga); Final (mata_mata, ida_volta)
 - 2014/15: Apertura (liga); Clausura (liga); Final (mata_mata, ida_volta)
 - 2015: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2016: Apertura (liga); Clausura (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2017: Apertura (liga); Clausura (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2018: Apertura (liga); Clausura (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2019: Apertura (liga); Clausura (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2020: Apertura (liga); Primeira fase (grupos, 2 grupos); Final (mata_mata, jogo_unico)
+- 2016: Apertura (liga); Quartas de final do Apertura (mata_mata, ida_volta); Semifinal do Apertura (mata_mata, ida_volta); Final do Apertura (mata_mata, ida_volta); Clausura (liga); Quartas de final do Clausura (mata_mata, ida_volta); Semifinal do Clausura (mata_mata, ida_volta); Final do Clausura (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2017: Apertura (liga); Quartas de final do Apertura (mata_mata, ida_volta); Semifinal do Apertura (mata_mata, ida_volta); Final do Apertura (mata_mata, ida_volta); Clausura (liga); Quartas de final do Clausura (mata_mata, ida_volta); Semifinal do Clausura (mata_mata, ida_volta); Final do Clausura (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2018: Apertura (liga); Quartas de final do Apertura (mata_mata, ida_volta); Semifinal do Apertura (mata_mata, ida_volta); Final do Apertura (mata_mata, ida_volta); Clausura (liga); Quartas de final do Clausura (mata_mata, ida_volta); Semifinal do Clausura (mata_mata, ida_volta); Final do Clausura (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2019: Apertura (liga); Quartas de final do Apertura (mata_mata, ida_volta); Semifinal do Apertura (mata_mata, ida_volta); Final do Apertura (mata_mata, ida_volta); Clausura (liga); Quartas de final do Clausura (mata_mata, ida_volta); Semifinal do Clausura (mata_mata, ida_volta); Final do Clausura (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2020: Apertura (grupos, 2 grupos); Final do Apertura (mata_mata, jogo_unico)
 - 2021: Primeira fase (liga); Hexagonal B (liga); Fase final (liga); Final (mata_mata, jogo_unico)
 - 2022: Primeira fase (liga); Fase final (liga); Final (mata_mata, jogo_unico)
 - 2023: Primeira fase (liga); Fase final (liga); Final (mata_mata, jogo_unico)
-- 2024: Apertura (liga); Liguillas do Apertura (grupos, 2 grupos); Clausura (liga); Liguillas do Clausura (grupos, 2 grupos); Final (mata_mata, ida_volta)
-- 2025: Apertura (liga); Liguillas do Apertura (grupos, 2 grupos); Clausura (liga); Liguillas do Clausura (grupos, 2 grupos); Final (mata_mata, ida_volta)
+- 2024: Apertura (liga); Liguillas do Apertura (grupos, 2 grupos); Final do Apertura (mata_mata, jogo_unico); Clausura (liga); Liguillas do Clausura (grupos, 2 grupos); Final do Clausura (mata_mata, jogo_unico); Final (mata_mata, ida_volta)
+- 2025: Apertura (liga); Final do Apertura (mata_mata, jogo_unico); Liguillas do Apertura (grupos, 2 grupos); Clausura (liga); Final do Clausura (mata_mata, jogo_unico); Liguillas do Clausura (grupos, 2 grupos); Final (mata_mata, ida_volta)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
@@ -277,6 +279,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1939: sem jogos: a RSSSF não tem página deste ano (só o campeão e o vice da lista)
 - 1949: sem jogos: a RSSSF não tem página deste ano (só o campeão e o vice da lista)
 - 1950: sem jogos: a RSSSF não tem página deste ano (só o campeão e o vice da lista)
+- 2015: edição não oficial (D-47): torneio de transição de meio ano; a RSSSF dá o título ao Zamora, as Wikipédias em espanhol e em inglês não o contam
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
@@ -434,7 +437,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
-- 1966: Litoral +10
 - 1993/94: Caracas FC +2
 - 1993/94: Trujillanos +1
 - 1993/94: Minervén +1
@@ -452,15 +454,21 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/ven-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 2)
+
+- **venez66 · 21:** «22-50  25» → «22-50  15»: erro de digitação: 5 vitórias e 5 empates dão 15 pontos (2 por vitória), e com 25 o Litoral seria 4º, não 8º (VEN1-012)
+- **venez66 · 148:** «22-50  25» → «22-50  15»: erro de digitação: 5 vitórias e 5 empates dão 15 pontos (2 por vitória), e com 25 o Litoral seria 4º, não 8º (VEN1-012)
+
 ### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 3)
 
 - **1940 · venez40:64:** [descartado] quarto Deportivo Español x Loyola num turno triplo (as rodadas 11-15 listam 16 jogos para 15); sem ele a tabela final fecha com os jogos
 - **2010/11 · espn:311428:** [gm = 3, gv = 0] a ESPN dá 15-0; a tabela final da RSSSF só fecha com 3-0 (gols pró do El Vigía e contra do Caroní)
 - **2010/11 · espn:311418:** [placar oficial 0-3] a ESPN dá 0-0 e a RSSSF lista o jogo sem placar; a tabela final da RSSSF conta vitória do Mineros por 3-0 (provável W.O.)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 12)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 13)
 
-- **1966:** a lista de campeões da RSSSF dá o vice Deportivo Galicia e a da Wikipédia em inglês, o Deportivo Portugués; fica o da RSSSF (fonte de base)
+- **1973:** os 8 W.O. do Aragua FC (abandonou o campeonato) estão todos em 02/11/1973: é a data que a página escreve em cada um ("02.11 ... (Forfeit)"), provavelmente a da decisão; fica a da fonte (VEN1-010)
+- **1966:** a lista de campeões da RSSSF dá o vice Deportivo Galicia; a tabela da própria página, a Wikipédia em espanhol e a em inglês dão o Deportivo Portugués, que fica em 2º (VEN1-005, 04/12/2026)
 - **1975:** a lista de campeões da RSSSF dá o vice Deportivo Galicia e a da Wikipédia em inglês, o Estudiantes de Mérida; fica o da RSSSF (fonte de base)
 - **1984:** Petroleros del Zulia x Universidad de Los Andes (15/08) está como "awd" sem placar: a tabela conta derrota por 0-1 para os dois clubes
 - **1992/93:** falta um Unión Deportiva Lara x Atlético Zamora (a página só lista o de 13/12, 0-0); pela tabela final, o Zamora venceu o que falta por 1-0

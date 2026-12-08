@@ -36,7 +36,7 @@ from rsssf_sul import chave  # noqa: E402
 
 # ordem das fases (quanto maior, mais longe o clube chegou); os torneios do ano (Apertura, Intermedio, Clausura) e as finais
 # de cada um ficam no nível 0: decidem vaga nas finais do campeonato, não o título
-NIVEL_FASE = {"": 0, "Desempate do vice": 5, "Semifinal do Apertura": 0, "Final do Apertura": 0,
+NIVEL_FASE = {"": 0, "Desempate do vice": 5, "Final do Octogonal": 5, "Semifinal do Apertura": 0, "Final do Apertura": 0,
               "Final do Apertura - jogo extra": 0, "Desempate do rebaixamento (contra a 2ª divisão)": 0, "Grupo do rebaixamento": 0, "Desempate do rebaixamento": 0, "Desempate do 2º lugar": 1, "Segunda fase": 1,
               "Quadrangulares semifinais": 4, "Pentagonais": 3, "Triangulares": 4, "Hexagonal final": 5, "Octogonal final": 5,
               "Quadrangular final": 6, "Finalísima": 6,

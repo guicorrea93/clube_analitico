@@ -186,17 +186,19 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1978: pontos corridos + desempate
 - 1979: pontos corridos
 - 1980 a 1981: sem jogos (só a tabela final)
-- 1982: desempate + mata-mata
-- 1983: mata-mata + desempate + mata-mata
+- 1982 a 1983: desempate + mata-mata
 - 1984: sem jogos (só a tabela final)
 - 1985: mata-mata
-- 1986 a 1988: pontos corridos
-- 1989 a 1990: pontos corridos + mata-mata
-- 1991: pontos corridos + desempate + mata-mata
+- 1986: pontos corridos
+- 1987: mata-mata
+- 1988: pontos corridos
+- 1989: mata-mata
+- 1990: pontos corridos + mata-mata
+- 1991: pontos corridos + mata-mata + desempate + mata-mata
 - 1992: mata-mata
 - 1993: 2 grupos + pontos corridos
 - 1994: mata-mata + desempate
-- 1995: 2 grupos + mata-mata + 2 grupos + mata-mata
+- 1995: 2 grupos + mata-mata + 2 grupos
 - 1996 a 1997: 2 grupos + mata-mata + 2 grupos + pontos corridos + mata-mata
 - 1998: pontos corridos + mata-mata
 - 1999: pontos corridos + 2 grupos + pontos corridos + mata-mata
@@ -236,14 +238,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1977: Primeira fase (grupos, 2 grupos); Desempate da segunda fase (mata_mata, jogo_unico); Segunda fase (grupos, 2 grupos); Fase final (liga); Final (mata_mata, jogo_unico)
 - 1978: Fase final (liga); Desempate do título (mata_mata, jogo_unico)
 - 1982: Desempate do vice (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 1983: Semifinal (mata_mata, ida_volta); Desempate do título (mata_mata, jogo_unico); Final (mata_mata, ida_volta)
-- 1989: Primeira fase (liga); Final (mata_mata, ida_volta)
+- 1983: Desempate do rebaixamento (mata_mata, jogo_unico); Desempate do 2º lugar (mata_mata, jogo_unico); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 1989: Semifinal (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
 - 1990: Apertura (liga); Clausura (liga); Final (mata_mata, ida_volta)
-- 1991: Apertura (liga); Desempate do vice (mata_mata, jogo_unico); Final (mata_mata, ida_volta)
-- 1992: Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 1991: Apertura (liga); Final do Apertura (mata_mata, ida_volta); Desempate do vice (mata_mata, jogo_unico); Final (mata_mata, ida_volta)
+- 1992: Semifinal (mata_mata, ida_volta); Final do Octogonal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 1993: Primeira fase (grupos, 2 grupos); Segunda fase (grupos, 2 grupos); Fase final (liga)
 - 1994: Semifinal do Apertura (mata_mata, ida_volta); Final do Apertura (mata_mata, ida_volta); Final do Apertura - jogo extra (mata_mata, jogo_unico); Desempate do rebaixamento (contra a 2ª divisão) (mata_mata, ida_volta)
-- 1995: Apertura (grupos, 2 grupos); Semifinal do Apertura (mata_mata, ida_volta); Clausura (grupos, 2 grupos); Final (mata_mata, ida_volta)
+- 1995: Apertura (grupos, 2 grupos); Semifinal do Apertura (mata_mata, ida_volta); Final do Apertura (mata_mata, ida_volta); Clausura (grupos, 2 grupos)
 - 1996: Apertura (grupos, 2 grupos); Semifinal do Apertura (mata_mata, ida_volta); Clausura (grupos, 2 grupos); Fase final (liga); Final (mata_mata, ida_volta)
 - 1997: Apertura (grupos, 2 grupos); Semifinal do Apertura (mata_mata, ida_volta); Clausura (grupos, 2 grupos); Fase final (liga); Final (mata_mata, ida_volta)
 - 1998: Apertura (liga); Clausura (liga); Fase final (liga); Final (mata_mata, ida_volta)
@@ -367,7 +369,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1989 | The Strongest | Oriente Petrolero |
 | 1990 | Oriente Petrolero | Bolívar |
 | 1991 | Bolívar | Oriente Petrolero |
-| 1992 | Bolívar | Jorge Wilstermann |
+| 1992 | Bolívar | San José |
 | 1993 | The Strongest | Bolívar |
 | 1994 | Bolívar | Jorge Wilstermann |
 | 1995 | San José | Guabirá |
@@ -451,8 +453,24 @@ Registradas em `coleta/bol-1/explicacoes.py`; cada uma também aparece no relat�
 - **bol77 · 84:** «10 de Agosto» → «20 de Agosto»: o 20 de Agosto (Beni) é o único dos 16 clubes que falta na rodada; "2 de Agosto" e "10 de Agosto" não existem no campeonato de 1977
 - **bol2024 · 325:** «Final» → «Apertura Final»: a final do Apertura 2024 (o título do ano veio do Clausura): o título "Final" sozinho é lido como a final do ano
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 1)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 17)
 
+- **1983 · wiki-es_1983:241:** [fase = Desempate do 2º lugar] "Partido de desempate por el Segundo Lugar" da 1ª fase, não do título (BOL1-003, BOL1-004)
+- **1983 · wiki-es_1983:475:** [fase = Desempate do rebaixamento] "Sistema de Descenso - Partido de desempate": o Independiente caiu (BOL1-003, BOL1-004)
+- **1987 · wiki-es_1987:324:** [fase = Final] a final do título (Bolívar x Oriente), não uma fase de liga (BOL1-003, BOL1-004)
+- **1987 · wiki-es_1987:337:** [fase = Final] a final do título (Bolívar x Oriente), não uma fase de liga (BOL1-003, BOL1-004)
+- **1987 · wiki-es_1987:351:** [fase = Final] a final do título (Bolívar x Oriente), não uma fase de liga (BOL1-003, BOL1-004)
+- **1989 · wiki-es_1989:410:** [fase = Final] o jogo do título (The Strongest 1-0 Oriente, 04/03/1990) (BOL1-003, BOL1-004)
+- **1989 · wiki-es_1989:368:** [fase = Semifinal] Oriente x Bolívar: classificou o finalista, não decidiu o título (BOL1-003, BOL1-004)
+- **1989 · wiki-es_1989:381:** [fase = Semifinal] Oriente x Bolívar: classificou o finalista, não decidiu o título (BOL1-003, BOL1-004)
+- **1989 · wiki-es_1989:394:** [fase = Semifinal] Oriente x Bolívar: classificou o finalista, não decidiu o título (BOL1-003, BOL1-004)
+- **1991 · wiki-es_1991:962:** [fase = Final do Apertura] final do Apertura (Bolívar x San José, set/1991), não a do título (BOL1-003, BOL1-004)
+- **1991 · wiki-es_1991:975:** [fase = Final do Apertura] final do Apertura (Bolívar x San José, set/1991), não a do título (BOL1-003, BOL1-004)
+- **1991 · wiki-es_1991:988:** [fase = Final do Apertura] final do Apertura (Bolívar x San José, set/1991), não a do título (BOL1-003, BOL1-004)
+- **1992 · bol92:98:** [fase = Final do Octogonal] "Final" do octogonal (Bolívar x Wilstermann); a do título é a "Second Round Final" (BOL1-003, BOL1-004)
+- **1995 · bol95:271:** [fase = Final do Apertura] "Apertura Final" (Guabirá x San José), não a do título (BOL1-003, BOL1-004)
+- **1995 · bol95:276:** [fase = Final do Apertura] "Apertura Final" (Guabirá x San José), não a do título (BOL1-003, BOL1-004)
+- **1995 · bol95:281:** [fase = Final do Apertura] "Apertura Final" (Guabirá x San José), não a do título (BOL1-003, BOL1-004)
 - **2003 Apertura · bol03:230:** [descartado] jogo interrompido por temporal no intervalo (1-2) e completado depois (linha 233, "[remaining 45']", 2-3): fica a segunda
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`, 6)

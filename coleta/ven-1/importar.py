@@ -115,6 +115,12 @@ def artilheiros_rsssf() -> dict[str, list[tuple[str, str, int]]]:
     return saida
 
 
+# D-47 B (04/12/2026; VEN1-006): o Torneo de Adecuación 2015 entra com aviso e sem contar título (como a D-10 do Brasil:
+# coluna "oficial" = "não" no edicoes.csv; o painel tira o título das contagens)
+NAO_OFICIAL = {"2015": "edição não oficial (D-47): torneio de transição de meio ano; a RSSSF dá o título ao Zamora, as "
+                       "Wikipédias em espanhol e em inglês não o contam"}
+
+
 def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | None, clubes: list[str]) -> list[dict]:
     """Classificação final pela D-02 (ordem_final; VEN1-001, VEN1-002, 04/12/2026): a tabela publicada só quando traz
     todos os clubes, fecha com os jogos e tem todos os jogos da edição (a "Aggregate Table"); senão, calculada com todos
@@ -400,7 +406,9 @@ def gravar(eds: list[dict]) -> None:
                              ("sem jogos (só a tabela final)" if e.sem_jogos else
                               formato(ordem_f, L["fases"], e.temporada)), d["campeao"] or "", vice,
                              "; ".join((["RSSSF"] if e.trechos or e.tabelas else []) +
-                                       (["ogol"] if og["ligado"] else []) + (["ESPN"] if es["ligado"] else [])), e.obs])
+                                       (["ogol"] if og["ligado"] else []) + (["ESPN"] if es["ligado"] else [])),
+                             "; ".join(x for x in (e.obs, NAO_OFICIAL.get(e.temporada, "")) if x),
+                             "não" if e.temporada in NAO_OFICIAL else ""])
         n_tab = 0 if e.sem_jogos or e.incompleta else len(vistas)   # sem jogos: a tabela não tem com o que ser conferida
         n_div = len({x[0] for x in d["difs"]})
         L["conferencia"].append([e.temporada, n, esperados(d), n_tab - n_div, n_div, gols_ed, autor_ed,
@@ -419,7 +427,7 @@ def gravar(eds: list[dict]) -> None:
         L["clubes"].append([c, prov or None, cid or None, "VEN", "|".join(partes)])
     _csv("clubes.csv", ["clube", "regiao", "cidade", "pais", "nomes_fonte"], L["clubes"])
     _csv("edicoes.csv", ["temporada", "ano_inicio", "ano_fim", "nome_oficial", "num_clubes", "pontos_vitoria", "formato", "campeao", "vice",
-                         "fontes", "observacao"], L["edicoes"])
+                         "fontes", "observacao", "oficial"], L["edicoes"])
     _csv("fases.csv", ["temporada", "ordem", "fase", "tipo", "num_grupos", "formato_serie", "criterio"], L["fases"])
     _csv("partidas.csv", ["id", "temporada", "fase", "grupo", "rodada", "data", "hora", "mandante", "visitante", "gols_mandante",
                           "gols_visitante", "penaltis_mandante", "penaltis_visitante", "resultado_especial", "estadio", "cidade", "publico",

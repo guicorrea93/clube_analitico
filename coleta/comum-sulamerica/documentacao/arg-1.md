@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 197, de 1891 a 2026 Apertura; 1 sem jogos.
-- **Jogos:** 43691 (43001 com placar); **gols:** 121787; **gols com autor:** 37015 (30%); **cartões:** 41343.
+- **Jogos:** 43691 (43001 com placar); **gols:** 121786; **gols com autor:** 37015 (30%); **cartões:** 41343.
 - **Clubes:** 173; **artilheiros:** 194 edições com artilheiro (233 linhas, com empates).
 - **Classificação final:** 197 edições; **tabelas publicadas guardadas para conferência:** 4453 linhas.
 - **No banco:** sim; **último commit do pacote:** 545ad864.
@@ -387,7 +387,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1975 Metropolitano: pontos corridos
 - 1975 Nacional: 4 grupos + pontos corridos
 - 1976 Metropolitano: 2 grupos + pontos corridos
-- 1976 Nacional: 4 grupos + mata-mata + desempate + mata-mata
+- 1976 Nacional: 4 grupos + desempate + mata-mata
 - 1977 Metropolitano: pontos corridos + desempate
 - 1977 Nacional: 4 grupos + mata-mata
 - 1978 Metropolitano: pontos corridos
@@ -456,7 +456,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1974 Nacional: Primeira fase (grupos, 4 grupos); Fase final (liga)
 - 1975 Nacional: Primeira fase (grupos, 4 grupos); Fase final (liga)
 - 1976 Metropolitano: Primeira fase (grupos, 2 grupos); Grupo do rebaixamento (liga); Fase final (liga)
-- 1976 Nacional: Primeira fase (grupos, 4 grupos); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Desempate do título (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1976 Nacional: Primeira fase (grupos, 4 grupos); Desempate do grupo (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 1977 Metropolitano: Fase única (liga); Desempate do rebaixamento (mata_mata, jogo_unico)
 - 1977 Nacional: Primeira fase (grupos, 4 grupos); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 1978 Nacional: Primeira fase (grupos, 4 grupos); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
@@ -781,7 +781,7 @@ Registradas em `coleta/arg-1/explicacoes.py`; cada uma também aparece no relat�
 - **arg49 · 246:** «Estudiantes de La Plata Gimnasia» → «Estudiantes de La Plata  Gimnasia»: um espaço só entre o visitante e o local do jogo: era lido como 'Gimnasia 1-0 Gimnasia' (AR-016)
 - **arg98 · 61:** «River Plate   1-3 Rosario» → «River Plate   1-3 Rosario Central»: 'Rosario' sozinho não era reconhecido e o jogo caía (AR-014)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 9)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 12)
 
 - **1923 Asociación · arg23:820:** [fase = Desempate do título] desempate Boca x Huracán de 1924, sem título na página (AR-025)
 - **1923 Asociación · arg23:824:** [fase = Desempate do título] desempate Boca x Huracán de 1924, sem título na página (AR-025)
@@ -790,6 +790,9 @@ Registradas em `coleta/arg-1/explicacoes.py`; cada uma também aparece no relat�
 - **1987/88 · arg88:483:** [decidido fora de campo, gm = 0, gv = 1] abandonado antes de começar; "later awarded 0-1" (nota da página); vale na tabela (AR-003)
 - **1913 Federación · arg13:447:** [vale o placar de campo] Kimberley 3-1 Porteño é o jogo repetido em 15/08 (a nota fala do primeiro, abandonado com 0-0 aos 75' e anulado); vale na tabela
 - **1936 Copa de Oro · arg-oro36:17:** [descartado] a linha do texto corrido vira o jogo escrito à mão (EXTRAS), com data, local e autores dos gols
+- **1989/90 · arg90:512:** [decidido fora de campo, gm = 0, gv = 2] Newell's 1-2 Boca suspenso aos 89' e não continuado: o resultado que valeu é 0-2 (historiadeboca; a tabela da RSSSF só fecha assim: Newell's 40-43, Boca 49-35) (QU-004)
+- **1976 Nacional · arg76:1374:** [fase = Desempate do grupo] Boca x Quilmes de 14/12 desempata o grupo, antes das semifinais; não decide o título (AR-025)
+- **1976 Nacional · arg76:2071:** [fase = Desempate do grupo] Talleres x Newell's de 14/12 desempata o grupo, antes das semifinais (AR-025)
 - **1965 · arg65:198:** [abandonado] Independiente 2-2 Racing Club suspenso aos 68' e não continuado; a tabela publicada não conta o jogo (33 jogos para os dois)
 - **1945 · arg45:154:** [data = 1945-07-29] River Plate 1-0 Boca Juniors foi em 29/07/1945 (13ª rodada), como dizem o historiadeboca, a lista de superclássicos da RSSSF (bocariverpro.html) e a Wikipédia em espanhol; a página do ano diz 22/07 (QU-005)
 
@@ -809,7 +812,7 @@ Registradas em `coleta/arg-1/explicacoes.py`; cada uma também aparece no relat�
 - **1989/90:** o historiadeboca dá 25/03/1990 para Deportivo Mandiyú 2-2 Boca Juniors (RSSSF, ogol e footballdatabase: 18/03); sem uma 3ª fonte independente (pesquisa de 24/11/2026), fica a data da RSSSF (QU-005)
 - **1908:** Nacional de Buenos Aires: eliminado depois de 2 jogos, anulados (nota da página); fica no fim da classificação, fora da tabela publicada (AR-020)
 - **1929:** classificação com os números das tabelas dos grupos (com os pontos dados por W.O.: Tigre x Lanús, Defensores x Barracas Central, Quilmes x Sportivo Barracas) mais os desempates, o 3º lugar e a final (AR-020)
-- **1965:** Estudiantes e Racing empatam com 36 pontos: a tabela da RSSSF põe o Estudiantes em 5º, a Wikipédia em espanhol, o Racing (saldo de gols); fica a ordem publicada (AR-020)
+- **1965:** Estudiantes e Racing empatam com 36 pontos: a tabela da RSSSF põe o Estudiantes em 5º, a Wikipédia em espanhol, o Racing; vale o saldo de gols, a regra da época (D-19): Racing 5º (AR-020, 04/12/2026)
 - **1934 Liga:** fusões temporárias de 1934 à parte dos clubes (D-25 h): os jogos de "Atlanta/Argentinos Jrs" ficam com o Atlanta-Argentinos Juniors e os de "Talleres/Lanús" com a Unión Talleres-Lanús; a tabela da RSSSF põe a campanha inteira (39 jogos) na linha do Argentinos Juniors, que fica com só os 14 jogos de antes da fusão
 - **1893:** Quilmes Club (1893) e Quilmes Rovers (1895) são clubes à parte do Quilmes atual: a ligação não tem prova (D-25 g)
 - **2026 Apertura:** edição de 2026 que já terminou, entra agora (D-01); o Clausura 2026 e a tabela anual entram quando acabarem
