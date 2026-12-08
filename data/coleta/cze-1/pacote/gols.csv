@@ -932,7 +932,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0168,Slavia Praga,Ulich,33,,normal,RSSSF
 1999-0168,Slavia Praga,Kuchar,52,,normal,RSSSF
 1999-0168,Slavia Praga,Horvath,77,,penalti,RSSSF
-1999-0168,Příbram,R. cizek,19,,penalti,RSSSF
+1999-0168,Příbram,R. Cizek,19,,penalti,RSSSF
 1999-0169,Teplice,Divecky,25,,normal,RSSSF
 1999-0169,Teplice,Pavel Holomek,85,,normal,RSSSF
 1999-0170,Drnovice,Cupak,27,,normal,RSSSF
@@ -2704,8 +2704,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0235,Hradec Králové,David Breda,13,,normal,RSSSF
 2002-0235,Hradec Králové,Miroslav Zemanek,90,,normal,RSSSF
 2002-0235,Dynamo České Budějovice,Petr Bouchal,58,,normal,RSSSF
-2002-0236,Jablonec,vladimir Majsniar,33,,normal,RSSSF
-2002-0236,Jablonec,vladimir Majsniar,60,,normal,RSSSF
+2002-0236,Jablonec,Vladimir Majsniar,33,,normal,RSSSF
+2002-0236,Jablonec,Vladimir Majsniar,60,,normal,RSSSF
 2002-0236,Jablonec,Petr Jirousek,36,,normal,RSSSF
 2002-0236,Jablonec,Jiri Masek,56,,normal,RSSSF
 2002-0236,Zbrojovka Brno,Martin Zivny,44,,normal,RSSSF
@@ -3568,7 +3568,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0126,Příbram,P.Jendruscak,80,,normal,RSSSF
 2004-0127,Zbrojovka Brno,L.Balaz,18,,normal,RSSSF
 2004-0127,Chmel Blšany,M.Muller,44,,normal,RSSSF
-2004-0128,Zlín,V.CIncala,6,,normal,RSSSF
+2004-0128,Zlín,V.Cincala,6,,normal,RSSSF
 2004-0128,Zlín,J.Svach,60,,normal,RSSSF
 2004-0129,Baník Ostrava,L.Magera,8,,normal,RSSSF
 2004-0130,Slavia Praga,R.Hubnik,20,,contra,RSSSF
@@ -4274,8 +4274,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0222,Sparta Praga,K.Kisel,18,,normal,RSSSF
 2005-0223,Baník Ostrava,A.Varadi,68,,normal,RSSSF
 2005-0223,Zbrojovka Brno,P.Pavlik,90,,penalti,RSSSF
-2005-0225,Baník Most,H.SIegl,7,,normal,RSSSF
-2005-0225,Baník Most,H.SIegl,10,,normal,RSSSF
+2005-0225,Baník Most,H.Siegl,7,,normal,RSSSF
+2005-0225,Baník Most,H.Siegl,10,,normal,RSSSF
 2005-0225,Baník Most,P.Jendruscak,45,,normal,RSSSF
 2005-0225,Zbrojovka Brno,A. Besta,22,,normal,RSSSF
 2005-0225,Zbrojovka Brno,A. Besta,25,,normal,RSSSF
@@ -4310,9 +4310,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0234,Zlín,J.Kraus,37,,normal,RSSSF
 2005-0235,Slovan Liberec,M.Matula,63,,normal,RSSSF
 2005-0235,Slovan Liberec,M.Abraham,74,,normal,RSSSF
-2005-0235,Mladá Boleslav,M.KUlic,23,,penalti,RSSSF
-2005-0235,Mladá Boleslav,M.KUlic,58,,penalti,RSSSF
-2005-0235,Mladá Boleslav,M.KUlic,90,,normal,RSSSF
+2005-0235,Mladá Boleslav,M.Kulic,23,,penalti,RSSSF
+2005-0235,Mladá Boleslav,M.Kulic,58,,penalti,RSSSF
+2005-0235,Mladá Boleslav,M.Kulic,90,,normal,RSSSF
 2005-0236,Slovácko,J.Rajnoch,12,,normal,RSSSF
 2005-0237,Sparta Praga,D.Kolar,66,,normal,RSSSF
 2005-0237,Viktoria Plzeň,M.Fillo,5,,normal,RSSSF
@@ -5039,8 +5039,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0080,Slovan Liberec,J.Nezmar,65,,normal,RSSSF
 2007-0081,Jablonec,J.Homola,5,,normal,RSSSF
 2007-0082,Baník Ostrava,V.Sverkos,6,,normal,RSSSF
-2007-0082,Baník Ostrava,T.MIcola,14,,normal,RSSSF
-2007-0082,Baník Ostrava,T.MIcola,58,,normal,RSSSF
+2007-0082,Baník Ostrava,T.Micola,14,,normal,RSSSF
+2007-0082,Baník Ostrava,T.Micola,58,,normal,RSSSF
 2007-0082,Mladá Boleslav,M.Matejovsky,29,,normal,RSSSF
 2007-0082,Mladá Boleslav,J.Kysela,45,,normal,RSSSF
 2007-0082,Mladá Boleslav,D.Vanecek,80,,normal,RSSSF
@@ -6208,7 +6208,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0117,Bohemians Střížkov,J.Jeslinek,86,,normal,RSSSF
 2009-0118,Mladá Boleslav,L.Sylvestre,16,,penalti,RSSSF
 2009-0118,Mladá Boleslav,M.Kulic,73,,normal,RSSSF
-2009-0118,Mladá Boleslav,J.rajnoch,85,,normal,RSSSF
+2009-0118,Mladá Boleslav,J.Rajnoch,85,,normal,RSSSF
 2009-0118,Baník Ostrava,R.Bolf,18,,normal,RSSSF
 2009-0119,Dynamo České Budějovice,P.Mezlik,27,,normal,RSSSF
 2009-0119,Dynamo České Budějovice,M.Dolezal,62,,penalti,RSSSF

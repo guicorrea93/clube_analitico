@@ -79,6 +79,13 @@ TRADUCAO = [(r"(?i)^round (\d+)$", lambda m: f"{m.group(1)}ª eliminatória"), (
             (r"(?i)^third place.*$", "Disputa de 3º lugar"), (r"(?i)^final group$", "Grupo final"), (r"(?i)^finals?$", "Final"),
             (r"(?i)^group stage$", "Fase de grupos"), (r"(?i)^final stage$", "Fase final"), (r"(?i)^group final$", "Final do grupo"),
             (r"(?i)^play-?offs?$", "Desempate"), (r"(?i)^qualification$", "Eliminatórias"),
+            # PN4-013 e TUR1-011: o que ficava em inglês
+            (r"(?i)^first round$", "Primeira fase"), (r"(?i)^second round$", "Segunda fase"),
+            (r"(?i)^resumed match(es)?$", "jogos retomados"), (r"(?i)^qualification play-?off$", "Eliminatória"),
+            (r"(?i)^play-?off final$", "Final"),
+            (r"(?i)^red group$", "Grupo Vermelho"), (r"(?i)^white group$", "Grupo Branco"),
+            (r"(?i)^black sea group$", "Grupo do Mar Negro"), (r"(?i)^central anatolia group$", "Grupo da Anatólia Central"),
+            (r"(?i)^western anatolia group$", "Grupo da Anatólia Ocidental"), (r"(?i)^marmara group$", "Grupo de Mármara"),
             (r"(?i)^(.+?) group$", lambda m: f"Grupo de {m.group(1).replace('Istanbul', 'Istambul').replace('İzmir', 'Esmirna').replace('Ankara', 'Ancara')}")]
 
 
@@ -124,6 +131,39 @@ def rsssf_tabela(rs: dict, a: int, comp: str):
         if (comp == MK and "küme" in t) or (comp != MK and "final group" in t):
             return tb
     return None
+
+
+def artilheiros_tr(ocorr: dict) -> list[dict]:
+    """Artilheiros da era antiga pela Wikipédia turca ("Türkiye futbol şampiyonları listesi"; TUR1-008): a linha traz o
+    link da edição ("[[1933 Türkiye Futbol Şampiyonası|1933]]", "[[1943 Maarif Mükâfâtı|1943]]", que é a Millî Küme), o
+    artilheiro ("{{Bayraksimge|TUR}} [[Zeki Rıza Sporel|Zeki Rıza]] (Fenerbahçe)", às vezes dois, com "<br>") e os gols."""
+    arq = DADOS / "wikipedia-tr" / "Turkiye_futbol_sampiyonlari_listesi.wiki"
+    if not arq.exists():
+        return []
+    comp_de = {"Türkiye Futbol Şampiyonası": "Şampiyonası", "Millî Küme": "Millî Küme", "Maarif Mükâfâtı": "Millî Küme",
+               "Millî Eğitim Kupası": "Millî Küme", "Federasyon Kupası": "Federasyon Kupası"}
+    edicoes = {T: a1 for _, T, a1, _, _, _, _ in EDICOES}
+    res = []
+    for linha in arq.read_text(encoding="utf-8").split("\n|-"):
+        m = re.search(r"\[\[(\d{4})(?:-(\d{2}))? (Türkiye Futbol Şampiyonası|Millî Küme|Maarif Mükâfâtı|Millî Eğitim Kupası|"
+                      r"Federasyon Kupası)\|", linha)
+        if not m:
+            continue
+        T = f"{m.group(1)}/{m.group(2)} ({comp_de[m.group(3)]})" if m.group(2) else f"{m.group(1)} ({comp_de[m.group(3)]})"
+        if T not in edicoes:
+            continue
+        cels = [c.strip() for c in linha.split("\n|}")[0].split("\n|") if c.strip()]   # a última linha leva o "|}"
+        gols = re.search(r"\|\s*(\d+)\s*$", "|" + cels[-1]) if cels else None
+        artis = re.findall(r"\[\[([^\]|]+)(?:\|([^\]]*))?\]\]\s*(?:<br\s*/?>)?\s*\(([^)]*)\)", cels[-2]) if len(cels) >= 2 else []
+        if not gols or not artis:
+            continue
+        for alvo, rotulo, clube_txt in artis:
+            c = clubes.esd(clube_txt, edicoes[T])
+            if c is None:
+                ocorr[T].append(f"artilheiro com clube sem cadastro na Wikipédia turca: {rotulo or alvo} ({clube_txt})")
+            res.append({"temporada": T, "jogador": (rotulo or alvo).strip(), "clube": clubes.exibicao(c) if c else None,
+                        "gols": int(gols.group(1)), "fonte": "Wikipédia (tr): Türkiye futbol şampiyonları listesi"})
+    return res
 
 
 def montar(tab: dict, nomes: dict, ocorr: dict) -> list[tuple]:
@@ -210,6 +250,12 @@ def montar(tab: dict, nomes: dict, ocorr: dict) -> list[tuple]:
             if ordem_tabela is None:
                 ordem_tabela = [x["clube"] for x in linhas_tb]
                 pontos_tabela = {x["clube"]: x for x in linhas_tb}
+                erro_ordem = bool(js and erro)
+            elif fonte == "RSSSF" and js and not erro and erro_ordem and [x["clube"] for x in linhas_tb] != ordem_tabela:
+                # a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: vale a ordem da RSSSF (TUR1-003: 1945, a
+                # Wikipédia troca os números de Beykoz e Karşıyaka)
+                ordem_tabela = [x["clube"] for x in linhas_tb]
+                ocorr[T].append("ordem da RSSSF: a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha")
             if fonte == "RSSSF":   # os pontos da RSSSF valem (trazem as exceções, como W.O. sem ponto)
                 pontos_rsssf = {x["clube"]: x["pontos"] for x in linhas_tb}
         total = calcular(jogos, pts)

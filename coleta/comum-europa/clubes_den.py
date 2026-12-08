@@ -5,7 +5,8 @@ Chave: o nome de exibição no painel, o nome curto usado no Brasil e na Dinamar
 
 Identidade (27/11/2026): pelo alvo do link da Wikipédia em cada temporada (LINKS), seguindo os redirecionamentos. Pelos
 links, são o mesmo clube: Horsens fS e AC Horsens; Farum BK e FC Nordsjælland; Haderslev FK e SønderjyskE; B 1901 e
-Nykøbing FC; Helsingør IF e FC Helsingør; Næstved IF e Næstved BK. Ficam separados: KB, B 1903 e FC København (a fusão de
+Nykøbing FC; Helsingør IF e FC Helsingør (pela D-64 c, de 04/12/2026, o clube de base e a overbygning ficam separados no
+pacote: EPOCAS em coleta/den-1/importar.py); Næstved IF e Næstved BK. Ficam separados: KB, B 1903 e FC København (a fusão de
 1992; a RSSSF conta os títulos à parte); Køge BK e HB Køge; Herfølge e HB Køge.
 
 Nas fontes sem link: OGOL (código do ogol -> chave) e PADROES (nome normalizado -> chave), para o football-data, a ESPN e a
@@ -26,7 +27,8 @@ CLUBES = {
     "Lyngby": ("Lyngby", "DEN"), "Nordsjælland": ("Farum", "DEN"), "Helsingør": ("Helsingør", "DEN"),
     "Køge": ("Køge", "DEN"), "HB Køge": ("Køge", "DEN"), "Herfølge": ("Herfølge", "DEN"), "Næstved": ("Næstved", "DEN"),
     "Holbæk": ("Holbæk", "DEN"), "Slagelse": ("Slagelse", "DEN"), "Vestsjælland": ("Slagelse", "DEN"),
-    "Nykøbing FC": ("Nykøbing Falster", "DEN"), "Haslev": ("Haslev", "DEN"), "Nakskov": ("Nakskov", "DEN"),
+    "Nykøbing FC": ("Nykøbing Falster", "DEN"), "B 1901": ("Nykøbing Falster", "DEN"), "Horsens fS": ("Horsens", "DEN"),
+    "Haderslev FK": ("Haderslev", "DEN"), "Helsingør IF": ("Helsingør", "DEN"), "Haslev": ("Haslev", "DEN"), "Nakskov": ("Nakskov", "DEN"),
     "OB": ("Odense", "DEN"), "B 1909": ("Odense", "DEN"), "B 1913": ("Odense", "DEN"), "AGF": ("Aarhus", "DEN"),
     "Aarhus Fremad": ("Aarhus", "DEN"), "VSK Aarhus": ("Aarhus", "DEN"), "AaB": ("Aalborg", "DEN"),
     "Aalborg Chang": ("Aalborg", "DEN"), "Esbjerg": ("Esbjerg", "DEN"), "Vejle": ("Vejle", "DEN"),

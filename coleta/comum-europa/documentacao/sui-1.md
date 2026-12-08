@@ -6,7 +6,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 - **Edições:** 127, de 1898/99 a 2025/26.
 - **Jogos:** 21965; **gols:** 76273; **gols com autor:** 8232 (11%); **cartões:** 12960; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
-- **Clubes:** 65; **artilheiros:** 93 temporadas com artilheiro (102 linhas, com empates).
+- **Clubes:** 66; **artilheiros:** 93 temporadas com artilheiro (102 linhas, com empates).
 - **Classificação final:** 127 temporadas; **rodada a rodada:** 89 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 3199 linhas, de 210 tabelas.
 - **Observação da competição:** Os 127 títulos que a federação (ASF/SFV) reconhece, desde 1898/99 (Serie A, Nationalliga, Nationalliga A, Super League). Não inclui 1897/98 (não oficial) nem 1922/23 (título não dado). Até 1932/33, grupos regionais e fase final; de 1987/88 a 2002/03, o grupo de acesso e rebaixamento com clubes da 2ª divisão fica de fora. O Vaduz, de Liechtenstein, joga a liga suíça.
@@ -39,7 +39,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1890s | 32 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1900s | 710 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1910s | 1428 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1910s | 1428 | 99% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1920s | 1899 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1930s | 1716 | 100% | 67% | 67% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 1772 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
@@ -173,6 +173,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Observações das edições** (formato, punições, casos especiais):
 
+- 1902/03: 2º lugar dividido entre Zürich e FC Neuchâtel (empatados no grupo final; o jogo entre eles não foi disputado; RSSSF zwit1903)
+- 1904/05: 2º lugar dividido entre La Chaux-de-Fonds e Young Boys (empatados com 1 ponto no grupo final; RSSSF zwit1905)
 - 1995/96: punições: Grasshopper +22 pontos; Sion +21 pontos; Neuchâtel Xamax +21 pontos; Aarau +14 pontos; Luzern +20 pontos; Basel +15 pontos; Servette +14 pontos; St. Gallen +14 pontos
 - 1996/97: punições: Sion +19 pontos; Neuchâtel Xamax +22 pontos; Grasshopper +20 pontos; Lausanne-Sport +17 pontos; Aarau +18 pontos; St. Gallen +14 pontos; Zürich +14 pontos; Basel +13 pontos
 - 1997/98: punições: Grasshopper +23 pontos; Servette +20 pontos; Lausanne-Sport +21 pontos; Zürich +15 pontos; Sion +15 pontos; St. Gallen +15 pontos; Aarau +18 pontos; Luzern +15 pontos

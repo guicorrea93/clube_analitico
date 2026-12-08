@@ -4,7 +4,7 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 
 **Edições:** 88, de 1932/33 a 2025/26 (Division 1 até 2001/02, Ligue 1 depois). Sem 1939/40-1944/45 (campeonatos de guerra, não reconhecidos).
 
-**Total:** 30466 jogos, 84818 gols, 22613 gols com autor (ESPN), 35434 cartões, 77 clubes.
+**Total:** 30466 jogos, 84818 gols, 22613 gols com autor (ESPN), 35434 cartões, 78 clubes.
 
 **Fontes:**
 - engsoccerdata (GitHub jalapic/engsoccerdata, licença GPL >= 2): base dos jogos, 1932/33-2024/25, menos 1937/38, 1994/95 e 2025/26 (que vêm do ogol) e 1932/33 (errada);
@@ -299,12 +299,12 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 ### 1955/56
 
 - a tabela da RSSSF conta Nancy x Marseille (0-0, vitória do Marseille no tribunal) como empate; a da Wikipédia en erra 1 gol de Marseille e Nancy (a Wikipédia fr fecha com os jogos)
-- resultado do tribunal: AS Nancy x Olympique Marseille fica 0-0 com vitória do Olympique de Marseille (base 0-0) — vitória dada ao Marseille com 0-0 (Wikipédia fr: "gagné sur tapis vert par l'OM"; transfermarkt: W.O.) (revisão FR-004)
+- resultado do tribunal: FC Nancy (1935) x Olympique Marseille fica 0-0 com vitória do Olympique de Marseille (base 0-0) — vitória dada ao Marseille com 0-0 (Wikipédia fr: "gagné sur tapis vert par l'OM"; transfermarkt: W.O.) (revisão FR-004)
 - data diferente no ogol em 3 jogos (ex.: AS Saint-Etienne x AS Monaco: base 1956-04-02, ogol 1956-04-01); fica a da base
 - tabela publicada x jogos (RSSSF) — Olympique Marseille tabela [34, 15, 9, 10, 54, 49, 39] jogos [34, 16, 8, 10, 54, 49, 40]
-- tabela publicada x jogos (RSSSF) — AS Nancy tabela [34, 13, 7, 14, 51, 60, 33] jogos [34, 13, 6, 15, 51, 60, 32]
+- tabela publicada x jogos (RSSSF) — FC Nancy (1935) tabela [34, 13, 7, 14, 51, 60, 33] jogos [34, 13, 6, 15, 51, 60, 32]
 - tabela publicada x jogos (Wikipédia) — Olympique Marseille tabela [34, 16, 8, 10, 55, 49, 40] jogos [34, 16, 8, 10, 54, 49, 40]
-- tabela publicada x jogos (Wikipédia) — AS Nancy tabela [34, 13, 6, 15, 51, 61, 32] jogos [34, 13, 6, 15, 51, 60, 32]
+- tabela publicada x jogos (Wikipédia) — FC Nancy (1935) tabela [34, 13, 6, 15, 51, 61, 32] jogos [34, 13, 6, 15, 51, 60, 32]
 - ordem diferente entre RSSSF e Wikipédia em 4 posições (ex.: RSSSF Racing Club de France, Wikipédia Olympique Marseille); fica a da Wikipédia
 
 ### 1956/57
@@ -1412,6 +1412,8 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 ## Identidade dos clubes
 
 - Cadastro em `coleta/comum-europa/clubes_fra.py` (serve para todas as divisões francesas): nome de exibição como o clube é conhecido no Brasil ("PSG", "Olympique de Marseille", "Lyon", "Saint-Étienne"), cidade e país. O Monaco é de Mônaco (`MON`, em `paises.csv`). As grafias de época do engsoccerdata viram um clube só (Red Star; Racing Paris e Matra Racing; Montpellier La Paillade e Montpellier; Brest Armorique e Brest; Sedan; Valenciennes; Troyes; Cannes).
+- Clubes da mesma cidade separados pela história (decisões do Guilherme): o Toulouse FC de 1937 (1ª divisão de 1946/47 a 1966/67, fundido ao Red Star) não é o Toulouse FC de 1970 (D-24 a); o FC Nancy (1935-1965) não é a AS Nancy-Lorraine, criada em 1967 (D-64 a); o SO Montpellier (1932-1963) fica separado do Montpellier HSC, que reivindica a história dele (D-24 b).
+- Contado como o mesmo clube, com nota (D-24 b): o Lyon OU de 1945/46 (Lyon olympique universitaire) é o Lyon; o Olympique Lyonnais nasceu em 1950 da seção de futebol do LOU.
 - ogol e ESPN são casados pelo código do clube, por votação jogo a jogo (mesma data e placar): 73 códigos do ogol e 41 da ESPN.
 - Os nomes de cada fonte, com os anos, estão em `nomes_fonte` do `clubes.csv`.
 

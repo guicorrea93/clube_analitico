@@ -177,7 +177,15 @@ Ferramentas novas no código comum, para as próximas ligas:
 - `nomes_jogadores.py`: nomes da ESPN em formato de documento, aplicado ao gravar o pacote;
 - `bdfutbol.py`: página de temporada do BDFutbol (árbitro, estádio);
 - `ogol_ficha.py`: autores dos gols na ficha do ogol. O importador lista as fichas que faltam em
-  `data/coleta/<slug>/fichas_pendentes.json`, e `baixar.py fichas` as baixa.
+  `data/coleta/<slug>/fichas_pendentes.json`, e `baixar.py fichas` as baixa. Vários minutos do mesmo jogador vêm
+  separados por espaço ("44' 69'"; corrigido em 08/12, PT-019);
+- `transfermarkt.py` (08/12, PT-019 e DE-010): calendário da temporada e autores dos gols na ficha do transfermarkt, para
+  os jogos que seguem sem autor depois da ESPN, da RSSSF e do ogol. O importador lista em
+  `data/coleta/<slug>/tm_pendentes.json`, e `baixar.py tm` baixa (calendários e fichas em `data/cache/tm-<slug>/`). Em
+  uso no por-1 e no ger-1. O site pode bloquear (405) depois de muitos pedidos: esperar e rodar de novo, sem trocar o
+  User-Agent;
+- `nomes_jogadores.unificar()` (08/12, RC4-015): no mesmo clube, nomes que só diferem por acento, hífen ou maiúscula
+  ficam com uma grafia (a de mais acentos), em todas as ligas ao gravar o pacote; `DOIS_JOGADORES` guarda as exceções.
 
 Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tavolino), com a fonte de cada linha.
 

@@ -15,7 +15,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0006,Lille,Fernando Osvaldo D'Amico,12,,amarelo,ESPN
 2001-0006,PSG,Mauricio Pochettino,25,,amarelo,ESPN
 2001-0006,Lille,Adekanmi Olufade,85,,amarelo,ESPN
-2001-0006,PSG,Edouard Cisse,87,,amarelo,ESPN
+2001-0006,PSG,Edouard Cissé,87,,amarelo,ESPN
 2001-0007,Lyon,Claudio Caçapa,24,,amarelo,ESPN
 2001-0007,Lyon,Jean-Marc Chanelet,39,,amarelo,ESPN
 2001-0007,Lens,Valerien Ismael,45,,amarelo,ESPN
@@ -29,7 +29,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0010,Olympique de Marseille,Brahim Hemdani,79,,amarelo,ESPN
 2001-0010,Bordeaux,Correa Dionisio Christian,79,,amarelo,ESPN
 2001-0010,Olympique de Marseille,Piotr Swierczewski,81,,amarelo,ESPN
-2001-0011,PSG,Edouard Cisse,34,,amarelo,ESPN
+2001-0011,PSG,Edouard Cissé,34,,amarelo,ESPN
 2001-0011,Auxerre,Khalilou Fadiga,56,,amarelo,ESPN
 2001-0011,PSG,Jose Da Silva Aloisio,57,,amarelo,ESPN
 2001-0011,PSG,Mikel Arteta,82,,amarelo,ESPN
@@ -140,7 +140,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0040,Lorient,Jacques Abardonado,62,,amarelo,ESPN
 2001-0040,Monaco,Ludovic Giuly,73,,amarelo,ESPN
 2001-0040,Monaco,Marcelo Gallardo,81,,amarelo,ESPN
-2001-0041,Auxerre,Jean-Sebastien Jaures,25,,amarelo,ESPN
+2001-0041,Auxerre,Jean-Sébastien Jaurès,25,,amarelo,ESPN
 2001-0041,Bordeaux,Alain Roche,78,,amarelo,ESPN
 2001-0041,Bordeaux,Herve Alicarte,84,,vermelho,ESPN
 2001-0042,Sochaux,Adel Chedli,14,,amarelo,ESPN
@@ -219,7 +219,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0061,Auxerre,Philippe Mexes,31,,amarelo,ESPN
 2001-0061,Auxerre,Amdy Faye,34,,amarelo,ESPN
 2001-0061,Auxerre,Lionel Mathis,56,,amarelo,ESPN
-2001-0061,Auxerre,Jean-Sebastien Jaures,61,,amarelo,ESPN
+2001-0061,Auxerre,Jean-Sébastien Jaurès,61,,amarelo,ESPN
 2001-0061,Auxerre,Lassina Diabate,89,,amarelo,ESPN
 2001-0061,Auxerre,Yann Lachuer,90,,amarelo,ESPN
 2001-0062,Sedan,Luis Satorra,31,,amarelo,ESPN
@@ -282,7 +282,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0076,Lyon,Patrick Müller,25,,amarelo,ESPN
 2001-0076,Rennes,Lamine Diatta,43,,amarelo,ESPN
 2001-0076,Rennes,Yoann Bigne,57,,amarelo,ESPN
-2001-0077,Auxerre,Jean-Sebastien Jaures,49,,amarelo,ESPN
+2001-0077,Auxerre,Jean-Sébastien Jaurès,49,,amarelo,ESPN
 2001-0077,Auxerre,Lassina Diabate,72,,amarelo,ESPN
 2001-0077,Auxerre,Olivier Kapo,81,,amarelo,ESPN
 2001-0077,Auxerre,Lassina Diabate,81,,vermelho,ESPN
@@ -293,7 +293,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0078,Monaco,Moussa Sidibe,80,,amarelo,ESPN
 2001-0078,Bastia,Cedric Uras,88,,amarelo,ESPN
 2001-0078,Monaco,Oliver Bierhoff,89,,amarelo,ESPN
-2001-0079,Sedan,Stephane Noro,52,,amarelo,ESPN
+2001-0079,Sedan,Stéphane Noro,52,,amarelo,ESPN
 2001-0079,Lille,Fernando Osvaldo D'Amico,53,,amarelo,ESPN
 2001-0079,Sedan,Jean-Louis Montero,68,,amarelo,ESPN
 2001-0080,Sochaux,Omar Daf,43,,amarelo,ESPN
@@ -345,7 +345,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0092,Auxerre,Teemu Tainio,22,,amarelo,ESPN
 2001-0092,Auxerre,Jean Alain Boumsong,32,,amarelo,ESPN
 2001-0092,Nantes,Nestor Ariel Fabbri,38,,amarelo,ESPN
-2001-0092,Nantes,Frederic Da Rocha,59,,amarelo,ESPN
+2001-0092,Nantes,Frédéric Da Rocha,59,,amarelo,ESPN
 2001-0092,Nantes,Mickaël Landreau,68,,amarelo,ESPN
 2001-0092,Auxerre,Teemu Tainio,70,,vermelho,ESPN
 2001-0092,Nantes,Nicolas Laspalles,71,,amarelo,ESPN
@@ -362,7 +362,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0096,Bastia,Cyril Jeunechamp,80,,amarelo,ESPN
 2001-0096,Rennes,Gregory Paisley,90,,vermelho,ESPN
 2001-0097,PSG,Gabriel Heinze,19,,amarelo,ESPN
-2001-0097,PSG,Edouard Cisse,36,,amarelo,ESPN
+2001-0097,PSG,Edouard Cissé,36,,amarelo,ESPN
 2001-0097,Sedan,Eduardo Oliveira Dos Santos,38,,amarelo,ESPN
 2001-0097,PSG,Jose Da Silva Aloisio,66,,amarelo,ESPN
 2001-0097,Sedan,Cedric Elzeard,90,,amarelo,ESPN
@@ -385,7 +385,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0103,Nantes,Hassan Ahamada,64,,amarelo,ESPN
 2001-0103,Nantes,Eric Djemba-Djemba,80,,amarelo,ESPN
 2001-0103,Sochaux,Maxence Flachez,87,,amarelo,ESPN
-2001-0104,Sedan,Stephane Noro,16,,amarelo,ESPN
+2001-0104,Sedan,Stéphane Noro,16,,amarelo,ESPN
 2001-0104,Sedan,Henri Camara,77,,amarelo,ESPN
 2001-0104,Bordeaux,Jerome Bonnissel,80,,vermelho,ESPN
 2001-0104,Sedan,Cedric Elzeard,80,,vermelho,ESPN
@@ -581,7 +581,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0157,Lille,Edwin Murati,90,,amarelo,ESPN
 2001-0158,PSG,Jose Da Silva Aloisio,27,,amarelo,ESPN
 2001-0158,Auxerre,Amdy Faye,32,,amarelo,ESPN
-2001-0158,PSG,Edouard Cisse,37,,amarelo,ESPN
+2001-0158,PSG,Edouard Cissé,37,,amarelo,ESPN
 2001-0158,PSG,Laurent Leroy,45,,amarelo,ESPN
 2001-0158,Auxerre,Yann Lachuer,66,,amarelo,ESPN
 2001-0159,Guingamp,Laurent Herve,29,,amarelo,ESPN
@@ -718,7 +718,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0191,PSG,Jerome Leroy,29,,amarelo,ESPN
 2001-0191,Lens,Daniel Moreira,50,,amarelo,ESPN
 2001-0191,PSG,Miguel Ribeiro Hugo Leal,57,,amarelo,ESPN
-2001-0191,PSG,Edouard Cisse,66,,amarelo,ESPN
+2001-0191,PSG,Edouard Cissé,66,,amarelo,ESPN
 2001-0191,Lens,Valerien Ismael,67,,amarelo,ESPN
 2001-0192,Troyes,Medhi Leroy,15,,amarelo,ESPN
 2001-0192,Olympique de Marseille,Daniel Van Buyten,17,,amarelo,ESPN
@@ -795,7 +795,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0210,Lens,Jacek Bak,5,,amarelo,ESPN
 2001-0210,Lens,Jocelyn Blanchard,38,,amarelo,ESPN
 2001-0210,Auxerre,Lionel Mathis,41,,amarelo,ESPN
-2001-0210,Auxerre,Jean-Sebastien Jaures,83,,amarelo,ESPN
+2001-0210,Auxerre,Jean-Sébastien Jaurès,83,,amarelo,ESPN
 2001-0210,Lens,Charles-Edouard Coridon,90,,amarelo,ESPN
 2001-0211,Bastia,Patrick Beneforti,36,,amarelo,ESPN
 2001-0211,Monaco,Marcelo Gallardo,40,,amarelo,ESPN
@@ -812,7 +812,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0214,Sochaux,Benoît Pedretti,78,,amarelo,ESPN
 2001-0215,Lille,Fernando Osvaldo D'Amico,12,,amarelo,ESPN
 2001-0215,Sedan,Stephane Leoni,29,,amarelo,ESPN
-2001-0215,Sedan,Stephane Noro,44,,amarelo,ESPN
+2001-0215,Sedan,Stéphane Noro,44,,amarelo,ESPN
 2001-0215,Sedan,Eddy Capron,68,,amarelo,ESPN
 2001-0215,Sedan,Modeste M'Bami,75,,amarelo,ESPN
 2001-0215,Sedan,Patrick Regnault,90,,amarelo,ESPN
@@ -841,7 +841,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0220,Troyes,Medhi Meniri,72,,amarelo,ESPN
 2001-0221,Monaco,Marcelo Gallardo,33,,amarelo,ESPN
 2001-0221,Sedan,Modeste M'Bami,41,,amarelo,ESPN
-2001-0221,Sedan,Stephane Noro,57,,amarelo,ESPN
+2001-0221,Sedan,Stéphane Noro,57,,amarelo,ESPN
 2001-0221,Sedan,Dusko Djurisik,82,,amarelo,ESPN
 2001-0222,Guingamp,Claude Michel,41,,amarelo,ESPN
 2001-0222,Guingamp,Yannick Baret,53,,amarelo,ESPN
@@ -872,10 +872,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0228,PSG,Gabriel Heinze,70,,vermelho,ESPN
 2001-0230,Nantes,Mauro Cetto,31,,vermelho,ESPN
 2001-0230,Nantes,Eric Djemba-Djemba,32,,amarelo,ESPN
-2001-0230,Auxerre,Jean-Sebastien Jaures,36,,amarelo,ESPN
+2001-0230,Auxerre,Jean-Sébastien Jaurès,36,,amarelo,ESPN
 2001-0230,Auxerre,Djibril Cissé,48,,amarelo,ESPN
 2001-0230,Auxerre,Lassina Diabate,59,,amarelo,ESPN
-2001-0230,Nantes,Frederic Da Rocha,85,,amarelo,ESPN
+2001-0230,Nantes,Frédéric Da Rocha,85,,amarelo,ESPN
 2001-0230,Auxerre,Philippe Mexes,87,,amarelo,ESPN
 2001-0231,Guingamp,Morten Nielsen,15,,amarelo,ESPN
 2001-0231,Monaco,Lucas Ademar Bernardi,35,,amarelo,ESPN
@@ -923,7 +923,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0241,Sedan,Pius N'Diefi,65,,amarelo,ESPN
 2001-0241,Sedan,Eddy Capron,74,,amarelo,ESPN
 2001-0241,Bordeaux,Bruno Basto,77,,amarelo,ESPN
-2001-0241,Sedan,Stephane Noro,93,,amarelo,ESPN
+2001-0241,Sedan,Stéphane Noro,93,,amarelo,ESPN
 2001-0242,Guingamp,Claude Michel,43,,amarelo,ESPN
 2001-0242,Guingamp,Blaise Kouassi,55,,amarelo,ESPN
 2001-0242,Lorient,Richard Martini,81,,amarelo,ESPN
@@ -948,7 +948,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0246,Monaco,Sebastien Carole,89,,amarelo,ESPN
 2001-0247,Lens,Ferdinand Coly,76,,amarelo,ESPN
 2001-0248,Bastia,Frederic Mendy,7,,amarelo,ESPN
-2001-0248,PSG,Edouard Cisse,36,,amarelo,ESPN
+2001-0248,PSG,Edouard Cissé,36,,amarelo,ESPN
 2001-0248,Bastia,Cyril Jeunechamp,58,,amarelo,ESPN
 2001-0248,Bastia,Lilian Nalis,64,,amarelo,ESPN
 2001-0248,PSG,Talal El Karkouri,70,,amarelo,ESPN
@@ -980,7 +980,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0255,Sedan,Luis Satorra,7,,vermelho,ESPN
 2001-0255,Montpellier,Nenad Dzodic,20,,amarelo,ESPN
 2001-0255,Sedan,Salif Diao,63,,amarelo,ESPN
-2001-0256,PSG,Edouard Cisse,26,,amarelo,ESPN
+2001-0256,PSG,Edouard Cissé,26,,amarelo,ESPN
 2001-0256,Troyes,Sekou Berthe,35,,amarelo,ESPN
 2001-0257,Rennes,Lamine Diatta,22,,amarelo,ESPN
 2001-0257,Rennes,Christophe Le Roux,28,,amarelo,ESPN
@@ -1049,7 +1049,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0270,Sedan,Salif Diao,63,,amarelo,ESPN
 2001-0270,Sedan,Salif Diao,71,,vermelho,ESPN
 2001-0270,Lorient,Pape Malick Diop,79,,amarelo,ESPN
-2001-0270,Sedan,Stephane Noro,89,,amarelo,ESPN
+2001-0270,Sedan,Stéphane Noro,89,,amarelo,ESPN
 2001-0271,Olympique de Marseille,Daniel Van Buyten,34,,amarelo,ESPN
 2001-0271,Sochaux,Mickael Pagis,36,,amarelo,ESPN
 2001-0271,Olympique de Marseille,Jose Teixeira Delfim,67,,amarelo,ESPN
@@ -1062,7 +1062,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0273,Guingamp,Claude Michel,21,,amarelo,ESPN
 2001-0273,Guingamp,Blaise Kouassi,45,,amarelo,ESPN
 2001-0274,Nantes,Nestor Ariel Fabbri,31,,amarelo,ESPN
-2001-0274,Nantes,Frederic Da Rocha,54,,amarelo,ESPN
+2001-0274,Nantes,Frédéric Da Rocha,54,,amarelo,ESPN
 2001-0274,PSG,Jerome Leroy,56,,vermelho,ESPN
 2001-0274,Nantes,Sylvain Armand,65,,amarelo,ESPN
 2001-0274,Nantes,Nicolas Laspalles,72,,amarelo,ESPN
@@ -1097,7 +1097,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0280,Sochaux,Pierre-Alain Frau,59,,amarelo,ESPN
 2001-0280,Sochaux,Omar Daf,62,,amarelo,ESPN
 2001-0281,Troyes,Medhi Meniri,8,,amarelo,ESPN
-2001-0281,Sedan,Stephane Noro,64,,amarelo,ESPN
+2001-0281,Sedan,Stéphane Noro,64,,amarelo,ESPN
 2001-0281,Sedan,Moussa N'Diaye,68,,vermelho,ESPN
 2001-0281,Sedan,Modeste M'Bami,88,,amarelo,ESPN
 2001-0282,Bordeaux,Eduardo Costa,3,,amarelo,ESPN
@@ -1207,8 +1207,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0008,PSG,Didier Domi,33,,amarelo,ESPN
 2002-0008,PSG,Alex Nyarko,64,,amarelo,ESPN
 2002-0008,PSG,Alex Nyarko,80,,vermelho,ESPN
-2002-0008,Auxerre,Jean-Sebastien Jaures,85,,amarelo,ESPN
-2002-0008,Auxerre,Jean-Sebastien Jaures,90,,vermelho,ESPN
+2002-0008,Auxerre,Jean-Sébastien Jaurès,85,,amarelo,ESPN
+2002-0008,Auxerre,Jean-Sébastien Jaurès,90,,vermelho,ESPN
 2002-0009,Ajaccio,Martial Robin,4,,amarelo,ESPN
 2002-0009,Strasbourg,Christian Bassila,12,,amarelo,ESPN
 2002-0009,Strasbourg,Danijel Ljuboja,45,,amarelo,ESPN
@@ -1477,7 +1477,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0060,Rennes,Makhtar N'Diaye,86,,amarelo,ESPN
 2002-0060,Sochaux,Adel Chedli,90,,amarelo,ESPN
 2002-0061,Monaco,Julien Rodriguez,21,,amarelo,ESPN
-2002-0061,Sedan,Stephane Noro,45,,amarelo,ESPN
+2002-0061,Sedan,Stéphane Noro,45,,amarelo,ESPN
 2002-0061,Sedan,Moussa N'Diaye,50,,amarelo,ESPN
 2002-0061,Monaco,Gaël Givet,52,,amarelo,ESPN
 2002-0061,Sedan,Eddy Capron,65,,amarelo,ESPN
@@ -1575,7 +1575,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0078,Rennes,Lamine Diatta,44,,amarelo,ESPN
 2002-0078,Nantes,Mario Alberto Yepes,74,,vermelho,ESPN
 2002-0078,Rennes,Stephane N'Guema,77,,amarelo,ESPN
-2002-0078,Nantes,Frederic Da Rocha,85,,amarelo,ESPN
+2002-0078,Nantes,Frédéric Da Rocha,85,,amarelo,ESPN
 2002-0078,Nantes,Eric Djemba-Djemba,85,,amarelo,ESPN
 2002-0079,Bastia,Cedric Uras,21,,amarelo,ESPN
 2002-0079,PSG,Jerome Leroy,38,,amarelo,ESPN
@@ -1593,7 +1593,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0081,Monaco,Hassan El Fakiri,65,,amarelo,ESPN
 2002-0081,Rennes,Julien Escudé,82,,amarelo,ESPN
 2002-0081,Rennes,Étienne Didot,82,,amarelo,ESPN
-2002-0082,Sedan,Stephane Noro,18,,amarelo,ESPN
+2002-0082,Sedan,Stéphane Noro,18,,amarelo,ESPN
 2002-0082,Le Havre,Florent Sinama-Pongolle,38,,amarelo,ESPN
 2002-0082,Sedan,Richard Jezierski,64,,amarelo,ESPN
 2002-0082,Sedan,Alcaly Camara,66,,amarelo,ESPN
@@ -1662,7 +1662,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0096,Rennes,Étienne Didot,60,,amarelo,ESPN
 2002-0097,Monaco,Patrice Evra,5,,amarelo,ESPN
 2002-0097,Monaco,Lucas Ademar Bernardi,31,,amarelo,ESPN
-2002-0097,Auxerre,Jean-Sebastien Jaures,40,,amarelo,ESPN
+2002-0097,Auxerre,Jean-Sébastien Jaurès,40,,amarelo,ESPN
 2002-0097,Monaco,Philippe Leonard,55,,amarelo,ESPN
 2002-0097,Auxerre,Lionel Mathis,59,,amarelo,ESPN
 2002-0097,Monaco,Gaël Givet,68,,amarelo,ESPN
@@ -1685,7 +1685,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0103,PSG,Frederic Dehu,81,,amarelo,ESPN
 2002-0103,PSG,Parralo Aguilera Cristobal,92,,amarelo,ESPN
 2002-0104,Nantes,Viorel Moldovan,16,,amarelo,ESPN
-2002-0104,Nantes,Frederic Da Rocha,55,,amarelo,ESPN
+2002-0104,Nantes,Frédéric Da Rocha,55,,amarelo,ESPN
 2002-0104,Nice,Kaba Diawara,69,,amarelo,ESPN
 2002-0104,Nice,Eric Roy,86,,amarelo,ESPN
 2002-0105,Sochaux,Omar Daf,8,,amarelo,ESPN
@@ -1716,13 +1716,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0112,Rennes,Laurent Batlles,37,,amarelo,ESPN
 2002-0112,Rennes,Lamine Diatta,38,,amarelo,ESPN
 2002-0113,Sedan,David Di Tommaso,40,,amarelo,ESPN
-2002-0113,Sedan,Stephane Noro,45,,amarelo,ESPN
+2002-0113,Sedan,Stéphane Noro,45,,amarelo,ESPN
 2002-0113,Sedan,David Ducourtioux,53,,amarelo,ESPN
 2002-0113,Guingamp,Yannick Baret,58,,amarelo,ESPN
 2002-0113,Sedan,Richard Jezierski,77,,amarelo,ESPN
 2002-0113,Guingamp,Claude Michel,79,,amarelo,ESPN
 2002-0113,Sedan,Alcaly Camara,90,,amarelo,ESPN
-2002-0114,Nantes,Frederic Da Rocha,42,,amarelo,ESPN
+2002-0114,Nantes,Frédéric Da Rocha,42,,amarelo,ESPN
 2002-0114,Nantes,Pascal Delhommeau,69,,amarelo,ESPN
 2002-0114,Nantes,Jean Hugues Ateba Bilayi,80,,amarelo,ESPN
 2002-0115,Sochaux,Mickael Pagis,35,,amarelo,ESPN
@@ -1749,7 +1749,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0119,Bastia,A. Daye Prince,12,,amarelo,ESPN
 2002-0119,Strasbourg,Christian Bassila,27,,amarelo,ESPN
 2002-0119,Bastia,Anthar Yahia,28,,vermelho,ESPN
-2002-0119,Strasbourg,Jean Christophe Devaux,53,,amarelo,ESPN
+2002-0119,Strasbourg,Jean-Christophe Devaux,53,,amarelo,ESPN
 2002-0119,Strasbourg,Pierre Laurent,55,,amarelo,ESPN
 2002-0120,Monaco,Flavio Roma,4,,vermelho,ESPN
 2002-0120,Le Havre,Thomas Lecossais,17,,amarelo,ESPN
@@ -1763,7 +1763,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0122,Sochaux,Francileudo Silva Santos,19,,amarelo,ESPN
 2002-0122,Sochaux,Nisa Saveljic,42,,amarelo,ESPN
 2002-0122,Strasbourg,Pascal Camadini,72,,amarelo,ESPN
-2002-0122,Strasbourg,Jean Christophe Devaux,80,,amarelo,ESPN
+2002-0122,Strasbourg,Jean-Christophe Devaux,80,,amarelo,ESPN
 2002-0122,Strasbourg,Teddy Bertin,82,,vermelho,ESPN
 2002-0123,Nice,Everson Pereira,23,,amarelo,ESPN
 2002-0123,Nice,Jacques Abardonado,33,,amarelo,ESPN
@@ -1889,7 +1889,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0153,Bordeaux,Nicholas Sahnoun,90,,amarelo,ESPN
 2002-0154,Le Havre,Gregory Paisley,19,,amarelo,ESPN
 2002-0154,Auxerre,Lionel Mathis,23,,amarelo,ESPN
-2002-0154,Auxerre,Jean-Sebastien Jaures,35,,amarelo,ESPN
+2002-0154,Auxerre,Jean-Sébastien Jaurès,35,,amarelo,ESPN
 2002-0154,Le Havre,Alou Diarra,67,,amarelo,ESPN
 2002-0155,Lille,Fernando Osvaldo D'Amico,16,,amarelo,ESPN
 2002-0155,Lyon,Eric Deflandre,46,,amarelo,ESPN
@@ -1920,14 +1920,14 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0161,PSG,Arruda Parente Paulo Cesar,83,,amarelo,ESPN
 2002-0161,PSG,Francis Llacer,90,,vermelho,ESPN
 2002-0162,Nice,Laurent Gagnier,28,,amarelo,ESPN
-2002-0162,Sedan,Stephane Noro,38,,amarelo,ESPN
+2002-0162,Sedan,Stéphane Noro,38,,amarelo,ESPN
 2002-0162,Sedan,Modeste M'Bami,66,,amarelo,ESPN
 2002-0163,Nantes,Mario Alberto Yepes,29,,amarelo,ESPN
 2002-0163,Montpellier,Bruno Carotti,45,,amarelo,ESPN
 2002-0163,Nantes,Nicolas Gillet,61,,amarelo,ESPN
 2002-0163,Montpellier,Habib Bamogo,72,,vermelho,ESPN
 2002-0163,Nantes,Mario Alberto Yepes,72,,vermelho,ESPN
-2002-0163,Nantes,Frederic Da Rocha,82,,amarelo,ESPN
+2002-0163,Nantes,Frédéric Da Rocha,82,,amarelo,ESPN
 2002-0163,Montpellier,Cédric Barbosa,88,,amarelo,ESPN
 2002-0164,Troyes,Sekou Berthe,6,,amarelo,ESPN
 2002-0164,Sochaux,Nisa Saveljic,36,,amarelo,ESPN
@@ -2000,7 +2000,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0178,Strasbourg,Pierre Njanka,54,,amarelo,ESPN
 2002-0178,Rennes,Laurent Batlles,77,,amarelo,ESPN
 2002-0178,Rennes,Laurent Batlles,90,,vermelho,ESPN
-2002-0179,Sedan,Stephane Noro,33,,amarelo,ESPN
+2002-0179,Sedan,Stéphane Noro,33,,amarelo,ESPN
 2002-0179,Sedan,Eddy Capron,60,,amarelo,ESPN
 2002-0179,Bastia,Cyril Jeunechamp,83,,amarelo,ESPN
 2002-0179,Sedan,Patrick Vaz,83,,amarelo,ESPN
@@ -2014,7 +2014,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0182,Ajaccio,Abdelnasser Ouadah,62,,amarelo,ESPN
 2002-0182,Ajaccio,Xavier Becas,66,,amarelo,ESPN
 2002-0182,Lille,Stephane Pichot,78,,amarelo,ESPN
-2002-0183,Strasbourg,Jean Christophe Devaux,27,,amarelo,ESPN
+2002-0183,Strasbourg,Jean-Christophe Devaux,27,,amarelo,ESPN
 2002-0183,Strasbourg,Pascal Camadini,77,,amarelo,ESPN
 2002-0184,Guingamp,Hakim Saci,35,,amarelo,ESPN
 2002-0184,Guingamp,Ronan Le Crom,39,,amarelo,ESPN
@@ -2050,7 +2050,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0190,PSG,Jerome Leroy,37,,amarelo,ESPN
 2002-0190,Bordeaux,Sávio,66,,amarelo,ESPN
 2002-0190,Bordeaux,Marco Caneira,85,,vermelho,ESPN
-2002-0190,Bordeaux,Ulrich Rame,85,,amarelo,ESPN
+2002-0190,Bordeaux,Ulrich Ramé,85,,amarelo,ESPN
 2002-0191,Sedan,Modeste M'Bami,30,,amarelo,ESPN
 2002-0191,Sedan,Hamada Jambay,36,,amarelo,ESPN
 2002-0192,Ajaccio,Martial Robin,30,,amarelo,ESPN
@@ -2191,7 +2191,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0221,Le Havre,Florent Sinama-Pongolle,85,,amarelo,ESPN
 2002-0222,Lille,Eric Abidal,45,,amarelo,ESPN
 2002-0222,Strasbourg,Christian Bassila,45,,amarelo,ESPN
-2002-0222,Strasbourg,Jean Christophe Devaux,86,,amarelo,ESPN
+2002-0222,Strasbourg,Jean-Christophe Devaux,86,,amarelo,ESPN
 2002-0222,Strasbourg,Ulrich Le Pen,93,,amarelo,ESPN
 2002-0223,PSG,Alex Nyarko,9,,amarelo,ESPN
 2002-0223,Nice,Jacques Abardonado,17,,amarelo,ESPN
@@ -2226,7 +2226,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0230,Monaco,Jerome Rothen,51,,amarelo,ESPN
 2002-0230,Nantes,Mauro Cetto,71,,amarelo,ESPN
 2002-0230,Nantes,Olivier Quint,84,,amarelo,ESPN
-2002-0230,Nantes,Frederic Da Rocha,90,,amarelo,ESPN
+2002-0230,Nantes,Frédéric Da Rocha,90,,amarelo,ESPN
 2002-0231,Sochaux,Benoît Pedretti,14,,amarelo,ESPN
 2002-0231,Sochaux,Nisa Saveljic,38,,amarelo,ESPN
 2002-0231,Rennes,Frederic Jay,57,,amarelo,ESPN
@@ -2370,7 +2370,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0259,Montpellier,Thierry Gathuessi,72,,amarelo,ESPN
 2002-0259,PSG,Arruda Parente Paulo Cesar,80,,vermelho,ESPN
 2002-0260,Guingamp,Claude Michel,55,,amarelo,ESPN
-2002-0260,Strasbourg,Jean Christophe Devaux,65,,amarelo,ESPN
+2002-0260,Strasbourg,Jean-Christophe Devaux,65,,amarelo,ESPN
 2002-0260,Guingamp,Hakim Saci,66,,amarelo,ESPN
 2002-0260,Guingamp,Didier Drogba,68,,amarelo,ESPN
 2002-0260,Guingamp,Nestor Ariel Fabbri,73,,amarelo,ESPN
@@ -2431,7 +2431,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0274,Auxerre,Amdy Faye,75,,amarelo,ESPN
 2002-0274,Monaco,Lucas Ademar Bernardi,87,,amarelo,ESPN
 2002-0274,Auxerre,Benjamin Mwaruwari,90,,amarelo,ESPN
-2002-0275,Nantes,Frederic Da Rocha,18,,amarelo,ESPN
+2002-0275,Nantes,Frédéric Da Rocha,18,,amarelo,ESPN
 2002-0275,Nantes,Olivier Quint,51,,amarelo,ESPN
 2002-0275,Nice,Jose Cobos,58,,amarelo,ESPN
 2002-0275,Nice,Kaba Diawara,66,,amarelo,ESPN
@@ -2465,7 +2465,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0282,Olympique de Marseille,Johnny Ecker,88,,amarelo,ESPN
 2002-0282,Strasbourg,Eric Mouloungui,89,,amarelo,ESPN
 2002-0283,Sedan,Pius N'Diefi,22,,amarelo,ESPN
-2002-0283,Sedan,Stephane Noro,31,,amarelo,ESPN
+2002-0283,Sedan,Stéphane Noro,31,,amarelo,ESPN
 2002-0283,Rennes,Frederic Jay,61,,amarelo,ESPN
 2002-0283,Sedan,Ludovic Asuar,77,,amarelo,ESPN
 2002-0284,Auxerre,Pantxi Sirieix,37,,amarelo,ESPN
@@ -2523,9 +2523,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0298,Guingamp,Nestor Ariel Fabbri,80,,amarelo,ESPN
 2002-0298,Lille,Philippe Brunel,87,,amarelo,ESPN
 2002-0299,Bordeaux,Eduardo Costa,19,,vermelho,ESPN
-2002-0299,Bordeaux,Ulrich Rame,40,,amarelo,ESPN
+2002-0299,Bordeaux,Ulrich Ramé,40,,amarelo,ESPN
 2002-0299,Bordeaux,Camel Meriem,50,,amarelo,ESPN
-2002-0299,Strasbourg,Jean Christophe Devaux,76,,amarelo,ESPN
+2002-0299,Strasbourg,Jean-Christophe Devaux,76,,amarelo,ESPN
 2002-0299,Bordeaux,Sávio,84,,vermelho,ESPN
 2002-0300,Rennes,Jacques Faty,29,,amarelo,ESPN
 2002-0300,Ajaccio,Yohan Demont,45,,amarelo,ESPN
@@ -2535,7 +2535,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0302,Troyes,Laurent Leroy,60,,amarelo,ESPN
 2002-0302,Troyes,Selim Benachour,81,,amarelo,ESPN
 2002-0302,Guingamp,Alaeddine Yahia,88,,amarelo,ESPN
-2002-0302,Troyes,Gael Sanz,88,,amarelo,ESPN
+2002-0302,Troyes,Gaël Sanz,88,,amarelo,ESPN
 2002-0303,Nantes,Eric Djemba-Djemba,54,,amarelo,ESPN
 2002-0303,Nantes,Mauro Cetto,64,,amarelo,ESPN
 2002-0303,Nantes,Nicolas Savinaud,85,,amarelo,ESPN
@@ -2552,7 +2552,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0309,Nice,Everson Pereira,53,,amarelo,ESPN
 2002-0309,Lyon,Juninho,90,,amarelo,ESPN
 2002-0310,Ajaccio,Walid Regragui,23,,amarelo,ESPN
-2002-0310,Auxerre,Jean-Sebastien Jaures,44,,amarelo,ESPN
+2002-0310,Auxerre,Jean-Sébastien Jaurès,44,,amarelo,ESPN
 2002-0310,Ajaccio,David Terrier,90,,amarelo,ESPN
 2002-0311,Montpellier,Valery Mezague,14,,amarelo,ESPN
 2002-0311,Montpellier,Serge Blanc,34,,amarelo,ESPN
@@ -2563,7 +2563,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0312,Lille,Eric Abidal,47,,vermelho,ESPN
 2002-0312,Lille,Gregory Tafforeau,54,,amarelo,ESPN
 2002-0312,Nantes,Stephane Ziani,73,,amarelo,ESPN
-2002-0312,Nantes,Frederic Da Rocha,73,,amarelo,ESPN
+2002-0312,Nantes,Frédéric Da Rocha,73,,amarelo,ESPN
 2002-0312,Nantes,Sylvain Armand,90,,amarelo,ESPN
 2002-0313,PSG,Lionel Potillon,4,,amarelo,ESPN
 2002-0313,PSG,Fabrice Fiorese,26,,amarelo,ESPN
@@ -2655,7 +2655,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0334,PSG,Jerome Leroy,31,,amarelo,ESPN
 2002-0334,PSG,Mauricio Pochettino,33,,amarelo,ESPN
 2002-0334,Nantes,Nicolas Savinaud,45,,amarelo,ESPN
-2002-0334,Nantes,Frederic Da Rocha,69,,amarelo,ESPN
+2002-0334,Nantes,Frédéric Da Rocha,69,,amarelo,ESPN
 2002-0334,Nantes,Eric Djemba-Djemba,74,,amarelo,ESPN
 2002-0334,PSG,Jose Da Silva Aloisio,76,,amarelo,ESPN
 2002-0334,PSG,Jerome Alonzo,90,,amarelo,ESPN
@@ -2690,7 +2690,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0341,Guingamp,Didier Drogba,77,,amarelo,ESPN
 2002-0342,Troyes,Karim Ziani,42,,amarelo,ESPN
 2002-0342,Sochaux,Mickael Pagis,42,,amarelo,ESPN
-2002-0343,Auxerre,Stephane Grichting,13,,amarelo,ESPN
+2002-0343,Auxerre,Stéphane Grichting,13,,amarelo,ESPN
 2002-0343,Bordeaux,Alexey Smertin,34,,amarelo,ESPN
 2002-0343,Auxerre,Lionel Mathis,38,,amarelo,ESPN
 2002-0343,Auxerre,Philippe Mexes,63,,amarelo,ESPN
@@ -2758,7 +2758,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0356,Sochaux,Sylvain Monsoreau,71,,amarelo,ESPN
 2002-0356,Olympique de Marseille,Daniel Van Buyten,78,,vermelho,ESPN
 2002-0357,Le Havre,Guillaume Beuzelin,56,,amarelo,ESPN
-2002-0359,Strasbourg,Jean Christophe Devaux,2,,amarelo,ESPN
+2002-0359,Strasbourg,Jean-Christophe Devaux,2,,amarelo,ESPN
 2002-0359,Strasbourg,Habib Beye,27,,amarelo,ESPN
 2002-0359,Strasbourg,Yannick Fischer,29,,amarelo,ESPN
 2002-0359,Rennes,Francois Grenet,67,,amarelo,ESPN
@@ -2848,7 +2848,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0006,Nantes,Stephane Drouin,24,,amarelo,ESPN
 2003-0006,Nantes,Marama Vahirua,42,,amarelo,ESPN
 2003-0006,Nantes,Jean Hugues Ateba Bilayi,55,,vermelho,ESPN
-2003-0006,Nantes,Frederic Da Rocha,59,,amarelo,ESPN
+2003-0006,Nantes,Frédéric Da Rocha,59,,amarelo,ESPN
 2003-0006,Sochaux,Benoît Pedretti,81,,amarelo,ESPN
 2003-0007,Rennes,Jacques Faty,44,,amarelo,ESPN
 2003-0007,Rennes,Étienne Didot,57,,amarelo,ESPN
@@ -2858,7 +2858,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0009,Lens,Pape Sarr,45,,amarelo,ESPN
 2003-0009,Le Mans,Fernando Osvaldo D'Amico,55,,amarelo,ESPN
 2003-0009,Le Mans,Laurent Peyrelade,62,,amarelo,ESPN
-2003-0009,Le Mans,Frederic Thomas,75,,amarelo,ESPN
+2003-0009,Le Mans,Frédéric Thomas,75,,amarelo,ESPN
 2003-0009,Lens,Yoann Lachor,86,,amarelo,ESPN
 2003-0009,Lens,Jean Diane,90,,amarelo,ESPN
 2003-0010,Strasbourg,Vaclav Drobny,22,,amarelo,ESPN
@@ -2893,7 +2893,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0019,Bastia,Cedric Uras,61,,amarelo,ESPN
 2003-0019,Metz,Gregory Leca,77,,amarelo,ESPN
 2003-0019,Bastia,Jocelyn Gourvennec,90,,amarelo,ESPN
-2003-0020,Toulouse,Achille Emana,43,,amarelo,ESPN
+2003-0020,Toulouse,Achille Emaná,43,,amarelo,ESPN
 2003-0020,Toulouse,Ousmane N'Doye,58,,amarelo,ESPN
 2003-0020,Toulouse,Ousmane N'Doye,82,,amarelo,ESPN
 2003-0020,Rennes,Severino Lucas,89,,amarelo,ESPN
@@ -3003,13 +3003,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0047,Bastia,Nisa Saveljic,31,,amarelo,ESPN
 2003-0047,Bastia,Jocelyn Gourvennec,78,,amarelo,ESPN
 2003-0047,Toulouse,Ludovic Clement,90,,amarelo,ESPN
-2003-0047,Toulouse,Achille Emana,90,,amarelo,ESPN
+2003-0047,Toulouse,Achille Emaná,90,,amarelo,ESPN
 2003-0048,Ajaccio,Mamadou Bagayoko,19,,amarelo,ESPN
 2003-0048,Olympique de Marseille,Stepan Vachousek,27,,amarelo,ESPN
 2003-0048,Ajaccio,Xavier Collin,32,,amarelo,ESPN
 2003-0048,Ajaccio,Stephane Gregoire,83,,amarelo,ESPN
 2003-0048,Olympique de Marseille,Fabio Celestini,90,,amarelo,ESPN
-2003-0049,Metz,Sebastien Renouard,67,,amarelo,ESPN
+2003-0049,Metz,Sébastien Renouard,67,,amarelo,ESPN
 2003-0049,Metz,Stephane Borbiconi,70,,amarelo,ESPN
 2003-0049,Metz,Pape Thiaw,90,,amarelo,ESPN
 2003-0050,Nice,Cedric Varrault,15,,amarelo,ESPN
@@ -3028,7 +3028,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0053,Lille,Stephane Pichot,9,,amarelo,ESPN
 2003-0053,Lille,Marius Baciu,79,,amarelo,ESPN
 2003-0054,Nantes,Loic Guillon,14,,amarelo,ESPN
-2003-0054,Nantes,Frederic Da Rocha,37,,amarelo,ESPN
+2003-0054,Nantes,Frédéric Da Rocha,37,,amarelo,ESPN
 2003-0054,Nice,Yoann Bigne,45,,amarelo,ESPN
 2003-0054,Nice,Everson Pereira,78,,amarelo,ESPN
 2003-0054,Nantes,Loic Guillon,78,,vermelho,ESPN
@@ -3058,7 +3058,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0060,PSG,Bernard Mendy,23,,amarelo,ESPN
 2003-0060,PSG,Lorik Cana,36,,amarelo,ESPN
 2003-0060,Toulouse,Christophe Avezac,51,,amarelo,ESPN
-2003-0060,Toulouse,Achille Emana,53,,amarelo,ESPN
+2003-0060,Toulouse,Achille Emaná,53,,amarelo,ESPN
 2003-0060,PSG,Frederic Dehu,76,,amarelo,ESPN
 2003-0061,Rennes,Lamine Diatta,16,,amarelo,ESPN
 2003-0061,Ajaccio,Nicolas Bonnal,45,,amarelo,ESPN
@@ -3097,7 +3097,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0069,Lyon,Sidney Govou,39,,amarelo,ESPN
 2003-0069,Lyon,Sidney Govou,56,,vermelho,ESPN
 2003-0069,Le Mans,Desire Periatambee,81,,amarelo,ESPN
-2003-0069,Le Mans,Frederic Thomas,84,,vermelho,ESPN
+2003-0069,Le Mans,Frédéric Thomas,84,,vermelho,ESPN
 2003-0069,Le Mans,Fernando Osvaldo D'Amico,90,,amarelo,ESPN
 2003-0070,Montpellier,Mansour Assoumani,39,,amarelo,ESPN
 2003-0070,Monaco,Julien Rodriguez,76,,amarelo,ESPN
@@ -3331,7 +3331,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0125,Ajaccio,Walid Regragui,77,,amarelo,ESPN
 2003-0125,Monaco,Edouard Cisse,88,,amarelo,ESPN
 2003-0126,Guingamp,Auriol Guillaume,20,,amarelo,ESPN
-2003-0126,Auxerre,Stephane Grichting,27,,amarelo,ESPN
+2003-0126,Auxerre,Stéphane Grichting,27,,amarelo,ESPN
 2003-0126,Guingamp,Kemal Bourhani,38,,amarelo,ESPN
 2003-0126,Guingamp,Ricardo Cabanas,50,,amarelo,ESPN
 2003-0127,Toulouse,Issou Dao,24,,amarelo,ESPN
@@ -3390,7 +3390,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0141,Toulouse,Ousmane N'Doye,14,,amarelo,ESPN
 2003-0141,Ajaccio,Christophe Destruhaut,17,,amarelo,ESPN
 2003-0141,Toulouse,Stephane Lievre,34,,amarelo,ESPN
-2003-0141,Toulouse,Achille Emana,63,,amarelo,ESPN
+2003-0141,Toulouse,Achille Emaná,63,,amarelo,ESPN
 2003-0141,Toulouse,Julien Baudet,78,,amarelo,ESPN
 2003-0141,Toulouse,Issou Dao,80,,amarelo,ESPN
 2003-0142,Nantes,Mathieu Berson,12,,amarelo,ESPN
@@ -3441,7 +3441,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0152,Ajaccio,Gregory Lacombe,31,,vermelho,ESPN
 2003-0152,Ajaccio,Bernard Diomede,45,,amarelo,ESPN
 2003-0153,Nantes,Mario Alberto Yepes,30,,vermelho,ESPN
-2003-0153,Nantes,Frederic Da Rocha,33,,amarelo,ESPN
+2003-0153,Nantes,Frédéric Da Rocha,33,,amarelo,ESPN
 2003-0153,Lille,Vladimir Manchev,37,,amarelo,ESPN
 2003-0153,Lille,Stephane Pichot,48,,amarelo,ESPN
 2003-0153,Lille,Marius Baciu,73,,amarelo,ESPN
@@ -3514,7 +3514,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0171,Lille,Matthieu Delpierre,43,,amarelo,ESPN
 2003-0171,Le Mans,Daniel Cousin,66,,amarelo,ESPN
 2003-0171,Lille,Christophe Landrin,85,,amarelo,ESPN
-2003-0172,Bordeaux,Ulrich Rame,16,,amarelo,ESPN
+2003-0172,Bordeaux,Ulrich Ramé,16,,amarelo,ESPN
 2003-0172,Bordeaux,Pascal Feindouno,27,,amarelo,ESPN
 2003-0172,Bordeaux,Franck Jurietti,32,,amarelo,ESPN
 2003-0172,PSG,Fabrice Fiorese,44,,amarelo,ESPN
@@ -3528,7 +3528,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0174,Nice,Abdelmalek Cherrad,44,,vermelho,ESPN
 2003-0174,Toulouse,Lucien Aubey,49,,amarelo,ESPN
 2003-0174,Nice,Noe Pamarot,51,,amarelo,ESPN
-2003-0174,Toulouse,Achille Emana,58,,amarelo,ESPN
+2003-0174,Toulouse,Achille Emaná,58,,amarelo,ESPN
 2003-0175,Monaco,Dado Prso,28,,amarelo,ESPN
 2003-0175,Monaco,Lucas Ademar Bernardi,45,,amarelo,ESPN
 2003-0175,Monaco,Julien Rodriguez,56,,amarelo,ESPN
@@ -3539,7 +3539,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0177,Ajaccio,Laurent Moracchini,30,,amarelo,ESPN
 2003-0177,Lens,Mounir Diane,34,,amarelo,ESPN
 2003-0177,Lens,Rigobert Song,64,,amarelo,ESPN
-2003-0178,Auxerre,Stephane Grichting,68,,amarelo,ESPN
+2003-0178,Auxerre,Stéphane Grichting,68,,amarelo,ESPN
 2003-0178,Auxerre,Olivier Kapo,83,,amarelo,ESPN
 2003-0179,Metz,Stephane Borbiconi,33,,amarelo,ESPN
 2003-0179,Bordeaux,Eduardo Costa,42,,amarelo,ESPN
@@ -3613,7 +3613,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0197,Bordeaux,Franck Jurietti,15,,amarelo,ESPN
 2003-0197,Guingamp,Claude Michel,20,,amarelo,ESPN
 2003-0197,Guingamp,Nicolas Laspalles,27,,amarelo,ESPN
-2003-0197,Bordeaux,Ulrich Rame,81,,amarelo,ESPN
+2003-0197,Bordeaux,Ulrich Ramé,81,,amarelo,ESPN
 2003-0198,Toulouse,Predrag Ocokoljic,11,,amarelo,ESPN
 2003-0198,Toulouse,Nicolas Dieuze,25,,amarelo,ESPN
 2003-0198,Toulouse,Issou Dao,26,,amarelo,ESPN
@@ -3718,7 +3718,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0219,Toulouse,Lucio da Costa Fernandao,43,,amarelo,ESPN
 2003-0219,Lyon,Anthony Reveillere,65,,amarelo,ESPN
 2003-0219,Toulouse,Florent Balmont,71,,amarelo,ESPN
-2003-0219,Toulouse,Achille Emana,80,,amarelo,ESPN
+2003-0219,Toulouse,Achille Emaná,80,,amarelo,ESPN
 2003-0220,Olympique de Marseille,Didier Drogba,24,,amarelo,ESPN
 2003-0220,Montpellier,Geoffrey Doumeng,37,,amarelo,ESPN
 2003-0222,Metz,Toifilou Maoulida,21,,amarelo,ESPN
@@ -3762,7 +3762,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0233,Guingamp,Blaise Kouassi,59,,amarelo,ESPN
 2003-0234,Nice,Jose Cobos,28,,amarelo,ESPN
 2003-0234,Nice,Romain Pitau,39,,amarelo,ESPN
-2003-0234,Nantes,Frederic Da Rocha,70,,amarelo,ESPN
+2003-0234,Nantes,Frédéric Da Rocha,70,,amarelo,ESPN
 2003-0234,Nice,Noe Pamarot,76,,amarelo,ESPN
 2003-0234,Nantes,Mario Alberto Yepes,77,,amarelo,ESPN
 2003-0234,Nantes,Jérémy Toulalan,77,,amarelo,ESPN
@@ -3928,7 +3928,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0276,Bastia,Benoit Cauet,68,,amarelo,ESPN
 2003-0277,Monaco,Edouard Cisse,36,,amarelo,ESPN
 2003-0277,Monaco,Emmanuel Adebayor,60,,amarelo,ESPN
-2003-0277,Auxerre,Jean-Sebastien Jaures,68,,amarelo,ESPN
+2003-0277,Auxerre,Jean-Sébastien Jaurès,68,,amarelo,ESPN
 2003-0277,Monaco,Dado Prso,76,,amarelo,ESPN
 2003-0277,Auxerre,Yann Lachuer,81,,amarelo,ESPN
 2003-0277,Monaco,Flavio Roma,88,,amarelo,ESPN
@@ -3937,10 +3937,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0278,Olympique de Marseille,Demetrius Ferreira,41,,amarelo,ESPN
 2003-0278,Strasbourg,Jean-Christophe Devaux,41,,amarelo,ESPN
 2003-0279,Bordeaux,Albert Celades,17,,amarelo,ESPN
-2003-0279,Toulouse,Achille Emana,72,,amarelo,ESPN
+2003-0279,Toulouse,Achille Emaná,72,,amarelo,ESPN
 2003-0279,Bordeaux,Marc Planus,82,,amarelo,ESPN
 2003-0279,Toulouse,Predrag Ocokoljic,86,,amarelo,ESPN
-2003-0280,Toulouse,Achille Emana,89,,amarelo,ESPN
+2003-0280,Toulouse,Achille Emaná,89,,amarelo,ESPN
 2003-0281,Sochaux,Wilson Oruma,4,,amarelo,ESPN
 2003-0281,Monaco,Patrice Evra,90,,amarelo,ESPN
 2003-0282,Strasbourg,Mamadou Niang,20,,amarelo,ESPN
@@ -3953,7 +3953,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0283,Bordeaux,Albert Celades,58,,amarelo,ESPN
 2003-0283,Bordeaux,Albert Celades,61,,vermelho,ESPN
 2003-0283,Bordeaux,David Jemmali,80,,amarelo,ESPN
-2003-0283,Bordeaux,Ulrich Rame,80,,amarelo,ESPN
+2003-0283,Bordeaux,Ulrich Ramé,80,,amarelo,ESPN
 2003-0283,Nice,Sammy Traore,85,,amarelo,ESPN
 2003-0283,Bordeaux,David Jemmali,87,,vermelho,ESPN
 2003-0283,Nice,Sammy Traore,90,,vermelho,ESPN
@@ -3965,7 +3965,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0284,Lens,Papa Bouba Diop,54,,vermelho,ESPN
 2003-0284,Lens,Rigobert Song,55,,vermelho,ESPN
 2003-0284,Lens,John Utaka,59,,amarelo,ESPN
-2003-0285,Auxerre,Jean-Sebastien Jaures,19,,amarelo,ESPN
+2003-0285,Auxerre,Jean-Sébastien Jaurès,19,,amarelo,ESPN
 2003-0285,Montpellier,Jimmy Mainfroi,55,,amarelo,ESPN
 2003-0285,Montpellier,Valery Mezague,62,,amarelo,ESPN
 2003-0285,Montpellier,Valery Mezague,66,,vermelho,ESPN
@@ -4074,7 +4074,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0310,Ajaccio,Yohan Demont,78,,amarelo,ESPN
 2003-0310,Montpellier,Cyril Ramond,81,,amarelo,ESPN
 2003-0311,Auxerre,Philippe Violeau,11,,amarelo,ESPN
-2003-0311,Auxerre,Stephane Grichting,37,,amarelo,ESPN
+2003-0311,Auxerre,Stéphane Grichting,37,,amarelo,ESPN
 2003-0311,Metz,Babacar Guèye,38,,amarelo,ESPN
 2003-0312,Nantes,Viorel Moldovan,87,,amarelo,ESPN
 2003-0312,Bastia,Benoit Cauet,89,,amarelo,ESPN
@@ -4102,7 +4102,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0319,Lille,Matthieu Chalmé,81,,vermelho,ESPN
 2003-0320,Rennes,Cyril Jeunechamp,89,,amarelo,ESPN
 2003-0321,Sochaux,Jérémy Mathieu,53,,amarelo,ESPN
-2003-0321,Auxerre,Kanga Akale,73,,amarelo,ESPN
+2003-0321,Auxerre,Kanga Akalé,73,,amarelo,ESPN
 2003-0321,Sochaux,Benoît Pedretti,78,,amarelo,ESPN
 2003-0321,Auxerre,Bonaventure Kalou,78,,amarelo,ESPN
 2003-0321,Sochaux,Guiranne N'daw,85,,vermelho,ESPN
@@ -4163,7 +4163,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0335,Le Mans,Yannick Fischer,70,,amarelo,ESPN
 2003-0336,Olympique de Marseille,David Sommeil,57,,amarelo,ESPN
 2003-0336,Metz,Ludovic Butelle,61,,amarelo,ESPN
-2003-0336,Metz,Sebastien Renouard,66,,amarelo,ESPN
+2003-0336,Metz,Sébastien Renouard,66,,amarelo,ESPN
 2003-0336,Olympique de Marseille,David Sommeil,70,,vermelho,ESPN
 2003-0337,Toulouse,Issou Dao,90,,amarelo,ESPN
 2003-0338,PSG,Lorik Cana,40,,vermelho,ESPN
@@ -4176,11 +4176,11 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0339,Bastia,Frederic Mendy,45,,amarelo,ESPN
 2003-0339,Bastia,Vitorino Da Silva Hilton,75,,vermelho,ESPN
 2003-0340,Bordeaux,David Jemmali,37,,amarelo,ESPN
-2003-0340,Bordeaux,Ulrich Rame,78,,amarelo,ESPN
+2003-0340,Bordeaux,Ulrich Ramé,78,,amarelo,ESPN
 2003-0341,Ajaccio,David Terrier,33,,amarelo,ESPN
 2003-0341,Ajaccio,Walid Regragui,38,,amarelo,ESPN
 2003-0341,Ajaccio,Mamadou Bagayoko,51,,amarelo,ESPN
-2003-0341,Auxerre,Jean-Sebastien Jaures,54,,amarelo,ESPN
+2003-0341,Auxerre,Jean-Sébastien Jaurès,54,,amarelo,ESPN
 2003-0341,Auxerre,Bonaventure Kalou,75,,amarelo,ESPN
 2003-0342,Le Mans,Desire Periatambee,11,,amarelo,ESPN
 2003-0342,Guingamp,Nicolas Laspalles,45,,amarelo,ESPN
@@ -4196,9 +4196,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0345,Bordeaux,Albert Riera,18,,amarelo,ESPN
 2003-0345,Lille,Marius Baciu,63,,amarelo,ESPN
 2003-0345,Bordeaux,Marc Planus,64,,vermelho,ESPN
-2003-0345,Bordeaux,Ulrich Rame,65,,amarelo,ESPN
+2003-0345,Bordeaux,Ulrich Ramé,65,,amarelo,ESPN
 2003-0345,Bordeaux,Franck Jurietti,70,,amarelo,ESPN
-2003-0345,Lille,Gregory Malicki,90,,amarelo,ESPN
+2003-0345,Lille,Grégory Malicki,90,,amarelo,ESPN
 2003-0346,Nice,Jacques Abardonado,77,,amarelo,ESPN
 2003-0347,PSG,Modeste M'Bami,35,,amarelo,ESPN
 2003-0347,Rennes,Cyril Jeunechamp,51,,amarelo,ESPN
@@ -4222,7 +4222,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0354,Guingamp,Blaise Kouassi,50,,amarelo,ESPN
 2003-0354,Guingamp,Nicolas Laspalles,54,,amarelo,ESPN
 2003-0354,Nantes,Mathieu Berson,76,,amarelo,ESPN
-2003-0354,Nantes,Frederic Da Rocha,88,,amarelo,ESPN
+2003-0354,Nantes,Frédéric Da Rocha,88,,amarelo,ESPN
 2003-0355,Lille,Gregory Tafforeau,35,,amarelo,ESPN
 2003-0355,Lille,Milenko Acimovic,44,,amarelo,ESPN
 2003-0355,Lille,Matthieu Chalmé,45,,amarelo,ESPN
@@ -4279,7 +4279,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0369,Ajaccio,Bernard Diomede,40,,amarelo,ESPN
 2003-0369,Lens,Patrick Barul,67,,vermelho,ESPN
 2003-0370,Toulouse,Julien Cardy,10,,amarelo,ESPN
-2003-0370,Toulouse,Achille Emana,17,,amarelo,ESPN
+2003-0370,Toulouse,Achille Emaná,17,,amarelo,ESPN
 2003-0370,Toulouse,Anthony Braizat,18,,amarelo,ESPN
 2003-0370,Olympique de Marseille,Elhadji-Khalifa Ba,34,,amarelo,ESPN
 2003-0370,Olympique de Marseille,Philippe Christanval,45,,amarelo,ESPN
@@ -4290,7 +4290,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0373,Nantes,Pascal Delhommeau,41,,amarelo,ESPN
 2003-0373,Sochaux,Fabien Boudarene,58,,amarelo,ESPN
 2003-0373,Sochaux,Gregory Paisley,75,,amarelo,ESPN
-2003-0373,Nantes,Frederic Da Rocha,78,,amarelo,ESPN
+2003-0373,Nantes,Frédéric Da Rocha,78,,amarelo,ESPN
 2003-0373,Sochaux,Souleymane Diawara,78,,amarelo,ESPN
 2003-0373,Sochaux,Mickael Pagis,88,,amarelo,ESPN
 2003-0373,Sochaux,Fabien Boudarene,89,,vermelho,ESPN
@@ -4317,11 +4317,11 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0001,Lyon,Juninho,89,,amarelo,ESPN
 2004-0002,Monaco,Diego Pérez,48,,amarelo,ESPN
 2004-0002,Monaco,Ernesto Javier Chevanton,49,,amarelo,ESPN
-2004-0002,Saint-Étienne,Julien Sable,55,,amarelo,ESPN
+2004-0002,Saint-Étienne,Julien Sablé,55,,amarelo,ESPN
 2004-0002,Monaco,Jimmy Juan,84,,amarelo,ESPN
 2004-0002,Monaco,Vassilis Zikos,85,,amarelo,ESPN
 2004-0002,Monaco,Flavio Roma,89,,amarelo,ESPN
-2004-0003,Nantes,Frederic Da Rocha,57,,amarelo,ESPN
+2004-0003,Nantes,Frédéric Da Rocha,57,,amarelo,ESPN
 2004-0003,Nantes,Hassan Ahamada,68,,amarelo,ESPN
 2004-0003,Metz,Dino Djiba,74,,amarelo,ESPN
 2004-0003,Nantes,Stephane Drouin,86,,amarelo,ESPN
@@ -4329,7 +4329,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0004,Ajaccio,Lacerda Ramos Ferrugem Rodrigo,54,,amarelo,ESPN
 2004-0005,Lille,Gregory Tafforeau,27,,amarelo,ESPN
 2004-0005,Lille,Geoffrey Dernis,38,,amarelo,ESPN
-2004-0005,Auxerre,Jean-Sebastien Jaures,49,,amarelo,ESPN
+2004-0005,Auxerre,Jean-Sébastien Jaurès,49,,amarelo,ESPN
 2004-0006,Olympique de Marseille,Habib Bamogo,14,,amarelo,ESPN
 2004-0006,Bordeaux,Cyril Rool,19,,amarelo,ESPN
 2004-0006,Bordeaux,Cyril Rool,71,,vermelho,ESPN
@@ -4347,12 +4347,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0009,PSG,Jose Pierre-Fanfan,84,,amarelo,ESPN
 2004-0010,Lens,Vitorino Da Silva Hilton,25,,amarelo,ESPN
 2004-0010,Toulouse,Julien Cardy,55,,amarelo,ESPN
-2004-0010,Lens,Eric Carriere,57,,amarelo,ESPN
+2004-0010,Lens,Eric Carrière,57,,amarelo,ESPN
 2004-0011,Ajaccio,Xavier Collin,29,,amarelo,ESPN
 2004-0011,Ajaccio,Joao Gaspar,30,,amarelo,ESPN
 2004-0011,Ajaccio,Cyril Chapuis,90,,amarelo,ESPN
 2004-0012,Rennes,Yoann Gourcuff,31,,amarelo,ESPN
-2004-0012,Auxerre,Jean-Sebastien Jaures,42,,amarelo,ESPN
+2004-0012,Auxerre,Jean-Sébastien Jaurès,42,,amarelo,ESPN
 2004-0012,Rennes,Jean-Joel Perrier Doumbe,78,,amarelo,ESPN
 2004-0013,Monaco,Mohammed Kallon,6,,amarelo,ESPN
 2004-0013,Istres,Amor Kehiha,46,,amarelo,ESPN
@@ -4368,12 +4368,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0016,Sochaux,Lionel Potillon,40,,amarelo,ESPN
 2004-0016,Sochaux,Mickael Isabey,46,,amarelo,ESPN
 2004-0017,Caen,Reynald Lemaître,31,,amarelo,ESPN
-2004-0017,PSG,Edouard Cisse,32,,amarelo,ESPN
+2004-0017,PSG,Edouard Cissé,32,,amarelo,ESPN
 2004-0017,PSG,Selim Benachour,88,,amarelo,ESPN
 2004-0017,PSG,Mario Alberto Yepes,90,,vermelho,ESPN
 2004-0019,Strasbourg,Jean-Christophe Devaux,3,,amarelo,ESPN
 2004-0019,Toulouse,Stephane Dalmat,3,,amarelo,ESPN
-2004-0019,Toulouse,Achille Emana,5,,amarelo,ESPN
+2004-0019,Toulouse,Achille Emaná,5,,amarelo,ESPN
 2004-0019,Strasbourg,Abdelilah Fahmi,17,,vermelho,ESPN
 2004-0019,Strasbourg,Christian Bassila,37,,amarelo,ESPN
 2004-0019,Toulouse,Julien Cardy,42,,amarelo,ESPN
@@ -4394,8 +4394,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0022,Lens,Alou Diarra,48,,amarelo,ESPN
 2004-0022,Lens,Yoann Lachor,56,,amarelo,ESPN
 2004-0022,Istres,Abdoulaye Faye,59,,amarelo,ESPN
-2004-0023,Auxerre,Jean-Sebastien Jaures,24,,amarelo,ESPN
-2004-0023,Auxerre,Benoit Cheyrou,60,,amarelo,ESPN
+2004-0023,Auxerre,Jean-Sébastien Jaurès,24,,amarelo,ESPN
+2004-0023,Auxerre,Benoît Cheyrou,60,,amarelo,ESPN
 2004-0023,Sochaux,Mickael Isabey,83,,amarelo,ESPN
 2004-0024,Lille,Stathis Tavlaridis,66,,amarelo,ESPN
 2004-0025,Olympique de Marseille,Benoît Pedretti,12,,amarelo,ESPN
@@ -4423,7 +4423,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0028,Nantes,Denis Stinat,48,,amarelo,ESPN
 2004-0028,Rennes,Alexander Frei,51,,amarelo,ESPN
 2004-0028,Rennes,Jacques Faty,66,,amarelo,ESPN
-2004-0029,Toulouse,Achille Emana,42,,amarelo,ESPN
+2004-0029,Toulouse,Achille Emaná,42,,amarelo,ESPN
 2004-0029,Toulouse,Pantxi Sirieix,74,,amarelo,ESPN
 2004-0029,PSG,Jose Pierre-Fanfan,90,,amarelo,ESPN
 2004-0030,Lyon,Anthony Reveillere,7,,amarelo,ESPN
@@ -4468,7 +4468,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0039,Strasbourg,Salim Arrache,64,,amarelo,ESPN
 2004-0039,Istres,Christophe Dumolin,69,,amarelo,ESPN
 2004-0040,Saint-Étienne,Frédéric Piquionne,49,,amarelo,ESPN
-2004-0040,PSG,Edouard Cisse,60,,amarelo,ESPN
+2004-0040,PSG,Edouard Cissé,60,,amarelo,ESPN
 2004-0040,PSG,Modeste M'Bami,66,,amarelo,ESPN
 2004-0041,Monaco,Mohammed Kallon,58,,amarelo,ESPN
 2004-0041,Monaco,Vassilis Zikos,85,,amarelo,ESPN
@@ -4498,7 +4498,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0046,Auxerre,Rene Bolf,15,,amarelo,ESPN
 2004-0046,Bastia,Pascal Chimbonda,48,,amarelo,ESPN
 2004-0046,Bastia,Pierre-Yves Andre,50,,amarelo,ESPN
-2004-0046,Auxerre,Kanga Akale,80,,amarelo,ESPN
+2004-0046,Auxerre,Kanga Akalé,80,,amarelo,ESPN
 2004-0046,Auxerre,Jean-Pascal Mignot,89,,amarelo,ESPN
 2004-0047,Caen,Cédric Hengbart,38,,amarelo,ESPN
 2004-0047,Lens,Vitorino Da Silva Hilton,52,,amarelo,ESPN
@@ -4531,17 +4531,17 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0054,Bastia,Greg Vanney,66,,amarelo,ESPN
 2004-0055,Toulouse,Henri Bedimo N'same,8,,amarelo,ESPN
 2004-0055,Olympique de Marseille,Benoît Pedretti,23,,amarelo,ESPN
-2004-0055,Toulouse,Achille Emana,25,,amarelo,ESPN
+2004-0055,Toulouse,Achille Emaná,25,,amarelo,ESPN
 2004-0055,Olympique de Marseille,Johnny Ecker,39,,vermelho,ESPN
 2004-0055,Toulouse,Eduardo Adelino Da Silva,39,,vermelho,ESPN
 2004-0055,Olympique de Marseille,Bruno Cheyrou,45,,amarelo,ESPN
 2004-0056,Strasbourg,Cedric Kante,88,,amarelo,ESPN
 2004-0056,Lens,John Utaka,88,,amarelo,ESPN
 2004-0057,Metz,Venn Toure,17,,amarelo,ESPN
-2004-0057,Auxerre,Stephane Grichting,58,,amarelo,ESPN
+2004-0057,Auxerre,Stéphane Grichting,58,,amarelo,ESPN
 2004-0057,Auxerre,Philippe Violeau,61,,amarelo,ESPN
 2004-0057,Metz,Venn Toure,64,,vermelho,ESPN
-2004-0057,Metz,Sebastien Renouard,90,,amarelo,ESPN
+2004-0057,Metz,Sébastien Renouard,90,,amarelo,ESPN
 2004-0058,Lille,Matthieu Chalmé,20,,amarelo,ESPN
 2004-0058,Lille,Milenko Acimovic,25,,amarelo,ESPN
 2004-0058,Caen,Steve Dugardien,44,,amarelo,ESPN
@@ -4569,7 +4569,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0062,Nantes,Jérémy Toulalan,32,,amarelo,ESPN
 2004-0062,Monaco,Maicon,56,,amarelo,ESPN
 2004-0062,Monaco,Vassilis Zikos,61,,amarelo,ESPN
-2004-0062,Nantes,Frederic Da Rocha,61,,amarelo,ESPN
+2004-0062,Nantes,Frédéric Da Rocha,61,,amarelo,ESPN
 2004-0062,Monaco,Julien Rodriguez,67,,amarelo,ESPN
 2004-0062,Nantes,Aurélien Capoue,88,,amarelo,ESPN
 2004-0063,Saint-Étienne,Nicolas Marin,15,,amarelo,ESPN
@@ -4618,14 +4618,14 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0071,Caen,Nicolas Seube,83,,amarelo,ESPN
 2004-0071,Caen,Sebastien Mazure,87,,amarelo,ESPN
 2004-0071,Ajaccio,Martial Robin,91,,amarelo,ESPN
-2004-0072,Auxerre,Stephane Grichting,51,,amarelo,ESPN
+2004-0072,Auxerre,Stéphane Grichting,51,,amarelo,ESPN
 2004-0072,Istres,Laurent Courtois,88,,amarelo,ESPN
 2004-0072,Istres,Laurent Courtois,88,,vermelho,ESPN
 2004-0073,Saint-Étienne,David Hellebuyck,25,,amarelo,ESPN
 2004-0073,Sochaux,Romain Pitau,67,,amarelo,ESPN
 2004-0073,Saint-Étienne,Didier Zokora,69,,amarelo,ESPN
 2004-0073,Sochaux,Johann Lonfat,80,,amarelo,ESPN
-2004-0074,Toulouse,Achille Emana,61,,amarelo,ESPN
+2004-0074,Toulouse,Achille Emaná,61,,amarelo,ESPN
 2004-0074,Bordeaux,Michalis Kapsis,74,,amarelo,ESPN
 2004-0075,Lille,Milivoje Vitakic,11,,amarelo,ESPN
 2004-0075,Lille,Gregory Tafforeau,29,,amarelo,ESPN
@@ -4703,7 +4703,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0092,Strasbourg,Arthur Boka,71,,amarelo,ESPN
 2004-0092,Strasbourg,Mamadou Niang,84,,amarelo,ESPN
 2004-0093,Lens,Alou Diarra,6,,amarelo,ESPN
-2004-0093,Lens,Eric Carriere,35,,amarelo,ESPN
+2004-0093,Lens,Eric Carrière,35,,amarelo,ESPN
 2004-0093,Lens,Benoît Assou-Ekotto,43,,amarelo,ESPN
 2004-0094,Metz,Christophe Avezac,24,,amarelo,ESPN
 2004-0094,Metz,Gregory Leca,33,,amarelo,ESPN
@@ -4742,7 +4742,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0101,Bordeaux,Camel Meriem,3,,amarelo,ESPN
 2004-0101,Saint-Étienne,Didier Zokora,35,,amarelo,ESPN
 2004-0101,Saint-Étienne,Vincent Hognon,62,,amarelo,ESPN
-2004-0101,Bordeaux,Ulrich Rame,62,,amarelo,ESPN
+2004-0101,Bordeaux,Ulrich Ramé,62,,amarelo,ESPN
 2004-0101,Bordeaux,Marouane Chamakh,63,,amarelo,ESPN
 2004-0102,Istres,Dejan Ilic,45,,amarelo,ESPN
 2004-0102,Lyon,Michael Essien,51,,amarelo,ESPN
@@ -4801,7 +4801,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0114,Bastia,Pascal Chimbonda,90,,amarelo,ESPN
 2004-0115,Toulouse,Nicolas Dieuze,19,,amarelo,ESPN
 2004-0115,Sochaux,Mickael Isabey,24,,amarelo,ESPN
-2004-0115,Toulouse,Achille Emana,75,,amarelo,ESPN
+2004-0115,Toulouse,Achille Emaná,75,,amarelo,ESPN
 2004-0115,Toulouse,Ludovic Clement,90,,amarelo,ESPN
 2004-0116,Bordeaux,Antonio Mavuba,4,,amarelo,ESPN
 2004-0116,Lens,Seydou Keita,23,,amarelo,ESPN
@@ -4860,7 +4860,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0126,Caen,Reynald Lemaître,55,,amarelo,ESPN
 2004-0126,Caen,Vincent Plante,58,,amarelo,ESPN
 2004-0127,Metz,Medhi Meniri,2,,amarelo,ESPN
-2004-0127,Metz,Sebastien Renouard,39,,amarelo,ESPN
+2004-0127,Metz,Sébastien Renouard,39,,amarelo,ESPN
 2004-0127,Metz,Dino Djiba,69,,amarelo,ESPN
 2004-0128,Lille,Dante,8,,amarelo,ESPN
 2004-0128,Istres,David Hamed,23,,amarelo,ESPN
@@ -4871,10 +4871,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0128,Istres,Rafik Saifi,89,,amarelo,ESPN
 2004-0129,Auxerre,Bonaventure Kalou,25,,amarelo,ESPN
 2004-0129,Nantes,Emerse Fae,38,,amarelo,ESPN
-2004-0129,Auxerre,Stephane Grichting,47,,amarelo,ESPN
+2004-0129,Auxerre,Stéphane Grichting,47,,amarelo,ESPN
 2004-0129,Nantes,Gilles Yapi Yapo,49,,amarelo,ESPN
 2004-0129,Nantes,Emerse Fae,55,,vermelho,ESPN
-2004-0129,Auxerre,Benoit Cheyrou,57,,amarelo,ESPN
+2004-0129,Auxerre,Benoît Cheyrou,57,,amarelo,ESPN
 2004-0130,PSG,Sylvain Armand,20,,vermelho,ESPN
 2004-0130,Olympique de Marseille,Bixente Lizarazu,26,,amarelo,ESPN
 2004-0130,Olympique de Marseille,Laurent Batlles,67,,amarelo,ESPN
@@ -4883,7 +4883,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0130,Olympique de Marseille,Steve Marlet,78,,amarelo,ESPN
 2004-0130,Olympique de Marseille,Eduardo Costa,86,,amarelo,ESPN
 2004-0131,Auxerre,Rene Bolf,21,,amarelo,ESPN
-2004-0131,Auxerre,Kanga Akale,75,,amarelo,ESPN
+2004-0131,Auxerre,Kanga Akalé,75,,amarelo,ESPN
 2004-0131,Ajaccio,Xavier Collin,90,,amarelo,ESPN
 2004-0132,Metz,Benjamin Nicaise,43,,amarelo,ESPN
 2004-0132,Caen,Cédric Hengbart,50,,amarelo,ESPN
@@ -4932,10 +4932,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0145,Istres,Dejan Ilic,37,,amarelo,ESPN
 2004-0145,Istres,Ibrahim Thiam,67,,amarelo,ESPN
 2004-0145,Metz,Jean-Philippe Caillet,75,,amarelo,ESPN
-2004-0146,Nantes,Frederic Da Rocha,10,,amarelo,ESPN
+2004-0146,Nantes,Frédéric Da Rocha,10,,amarelo,ESPN
 2004-0147,Lille,Jean Makoun,24,,amarelo,ESPN
 2004-0148,Strasbourg,Jean-Christophe Devaux,62,,amarelo,ESPN
-2004-0148,Auxerre,Jean-Sebastien Jaures,80,,amarelo,ESPN
+2004-0148,Auxerre,Jean-Sébastien Jaurès,80,,amarelo,ESPN
 2004-0149,Caen,Anthony Deroin,35,,amarelo,ESPN
 2004-0149,Nice,Roland Linz,58,,amarelo,ESPN
 2004-0150,Bastia,Paul Essola,20,,amarelo,ESPN
@@ -4949,7 +4949,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0152,Ajaccio,Xavier Collin,57,,amarelo,ESPN
 2004-0152,Bordeaux,Camel Meriem,72,,amarelo,ESPN
 2004-0152,Ajaccio,Cyril Chapuis,78,,amarelo,ESPN
-2004-0153,Auxerre,Kanga Akale,44,,amarelo,ESPN
+2004-0153,Auxerre,Kanga Akalé,44,,amarelo,ESPN
 2004-0153,Lyon,Michael Essien,93,,amarelo,ESPN
 2004-0154,Nantes,Loic Guillon,24,,amarelo,ESPN
 2004-0154,Nantes,Alexander Viveros,37,,amarelo,ESPN
@@ -4986,8 +4986,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0160,PSG,Sylvain Armand,45,,amarelo,ESPN
 2004-0160,PSG,Jose Pierre-Fanfan,45,,amarelo,ESPN
 2004-0160,Nice,Florent Balmont,51,,amarelo,ESPN
-2004-0160,PSG,Edouard Cisse,62,,amarelo,ESPN
-2004-0160,PSG,Edouard Cisse,64,,vermelho,ESPN
+2004-0160,PSG,Edouard Cissé,62,,amarelo,ESPN
+2004-0160,PSG,Edouard Cissé,64,,vermelho,ESPN
 2004-0160,Nice,Sébastien Roudet,72,,amarelo,ESPN
 2004-0160,Nice,Roberto Bisconti,82,,amarelo,ESPN
 2004-0161,Rennes,Ivica Mornar,16,,amarelo,ESPN
@@ -5040,7 +5040,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0175,Ajaccio,Mamadou Seck,84,,amarelo,ESPN
 2004-0176,Olympique de Marseille,Sergio Koke,4,,amarelo,ESPN
 2004-0176,Auxerre,Rene Bolf,42,,amarelo,ESPN
-2004-0176,Auxerre,Benoit Cheyrou,57,,amarelo,ESPN
+2004-0176,Auxerre,Benoît Cheyrou,57,,amarelo,ESPN
 2004-0177,Bastia,Djibril Sidibé,13,,amarelo,ESPN
 2004-0177,Monaco,Sébastien Squillaci,18,,amarelo,ESPN
 2004-0177,Bastia,Fabrice Jau,24,,amarelo,ESPN
@@ -5056,7 +5056,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0180,PSG,Jose Pierre-Fanfan,37,,amarelo,ESPN
 2004-0180,PSG,Bernard Mendy,59,,amarelo,ESPN
 2004-0180,PSG,Marino Helder,65,,amarelo,ESPN
-2004-0180,PSG,Edouard Cisse,78,,amarelo,ESPN
+2004-0180,PSG,Edouard Cissé,78,,amarelo,ESPN
 2004-0180,PSG,Pedro Miguel Pauleta,82,,amarelo,ESPN
 2004-0181,Olympique de Marseille,Demetrius Ferreira,26,,amarelo,ESPN
 2004-0181,Olympique de Marseille,Benoît Pedretti,36,,amarelo,ESPN
@@ -5065,7 +5065,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0182,Ajaccio,Nenad Dzodic,55,,amarelo,ESPN
 2004-0182,Lille,Stathis Tavlaridis,69,,amarelo,ESPN
 2004-0183,Nice,Sébastien Roudet,14,,amarelo,ESPN
-2004-0183,Auxerre,Benoit Cheyrou,25,,amarelo,ESPN
+2004-0183,Auxerre,Benoît Cheyrou,25,,amarelo,ESPN
 2004-0183,Nice,Victor Okechekwu Agali,26,,amarelo,ESPN
 2004-0183,Nice,Victor Okechekwu Agali,44,,vermelho,ESPN
 2004-0183,Nice,Francois Grenet,75,,amarelo,ESPN
@@ -5127,14 +5127,14 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0195,Sochaux,Johann Lonfat,78,,amarelo,ESPN
 2004-0196,Bordeaux,Renaud Cohade,24,,amarelo,ESPN
 2004-0196,Bordeaux,Frederic Roux,34,,amarelo,ESPN
-2004-0196,Bordeaux,Gerald Cid,43,,amarelo,ESPN
+2004-0196,Bordeaux,Gérald Cid,43,,amarelo,ESPN
 2004-0196,Nice,Sammy Traore,63,,amarelo,ESPN
 2004-0196,Bordeaux,Frederic Roux,90,,vermelho,ESPN
 2004-0197,Nantes,Olivier Quint,13,,amarelo,ESPN
 2004-0197,Bastia,Anthar Yahia,19,,amarelo,ESPN
 2004-0198,Caen,Salah Bakour,59,,amarelo,ESPN
 2004-0199,Auxerre,Benjamin Mwaruwari,34,,amarelo,ESPN
-2004-0199,Auxerre,Stephane Grichting,70,,amarelo,ESPN
+2004-0199,Auxerre,Stéphane Grichting,70,,amarelo,ESPN
 2004-0200,Strasbourg,Yves Deroff,20,,amarelo,ESPN
 2004-0200,Toulouse,Nicolas Dieuze,29,,amarelo,ESPN
 2004-0200,Strasbourg,Karim Haggui,61,,amarelo,ESPN
@@ -5189,10 +5189,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0211,Monaco,Gaël Givet,53,,amarelo,ESPN
 2004-0212,PSG,Bernard Mendy,25,,amarelo,ESPN
 2004-0212,Saint-Étienne,Frédéric Piquionne,54,,amarelo,ESPN
-2004-0212,Saint-Étienne,Julien Sable,73,,amarelo,ESPN
+2004-0212,Saint-Étienne,Julien Sablé,73,,amarelo,ESPN
 2004-0212,PSG,Bernard Mendy,75,,vermelho,ESPN
 2004-0212,PSG,Mario Alberto Yepes,76,,amarelo,ESPN
-2004-0212,Saint-Étienne,Julien Sable,90,,vermelho,ESPN
+2004-0212,Saint-Étienne,Julien Sablé,90,,vermelho,ESPN
 2004-0213,Istres,Abdoulaye Faye,27,,amarelo,ESPN
 2004-0213,Strasbourg,Pascal Johansen,34,,amarelo,ESPN
 2004-0213,Istres,Rafik Saifi,45,,amarelo,ESPN
@@ -5202,7 +5202,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0214,Olympique de Marseille,Demetrius Ferreira,36,,amarelo,ESPN
 2004-0214,Metz,Gregory Leca,79,,amarelo,ESPN
 2004-0214,Olympique de Marseille,Fabien Barthez,90,,amarelo,ESPN
-2004-0215,Bordeaux,Gerald Cid,24,,amarelo,ESPN
+2004-0215,Bordeaux,Gérald Cid,24,,amarelo,ESPN
 2004-0215,Bordeaux,David Jemmali,37,,amarelo,ESPN
 2004-0215,Bordeaux,David Jemmali,53,,vermelho,ESPN
 2004-0215,Sochaux,Romain Pitau,58,,amarelo,ESPN
@@ -5266,7 +5266,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0232,Lens,Alou Diarra,90,,amarelo,ESPN
 2004-0233,Caen,Cyrille Watier,31,,amarelo,ESPN
 2004-0233,Lille,Johan Audel,53,,amarelo,ESPN
-2004-0233,Lille,Stephane Dumont,80,,amarelo,ESPN
+2004-0233,Lille,Stéphane Dumont,80,,amarelo,ESPN
 2004-0233,Caen,Reynald Lemaître,81,,amarelo,ESPN
 2004-0234,Bordeaux,David Jemmali,31,,amarelo,ESPN
 2004-0234,Bordeaux,Franck Jurietti,39,,amarelo,ESPN
@@ -5298,9 +5298,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0240,Saint-Étienne,Lamine Sakho,44,,amarelo,ESPN
 2004-0240,Saint-Étienne,Herita Ilunga,46,,amarelo,ESPN
 2004-0240,Auxerre,Jean-Pascal Mignot,63,,amarelo,ESPN
-2004-0240,Auxerre,Benoit Cheyrou,71,,amarelo,ESPN
+2004-0240,Auxerre,Benoît Cheyrou,71,,amarelo,ESPN
 2004-0240,Saint-Étienne,Lilian Compan,77,,amarelo,ESPN
-2004-0241,Nantes,Frederic Da Rocha,24,,amarelo,ESPN
+2004-0241,Nantes,Frédéric Da Rocha,24,,amarelo,ESPN
 2004-0241,Monaco,Jaroslav Plasil,24,,amarelo,ESPN
 2004-0241,Nantes,Alexander Viveros,75,,amarelo,ESPN
 2004-0241,Monaco,Sébastien Squillaci,77,,amarelo,ESPN
@@ -5361,7 +5361,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0256,Sochaux,Omar Daf,53,,amarelo,ESPN
 2004-0256,Saint-Étienne,Pascal Feindouno,90,,amarelo,ESPN
 2004-0256,Sochaux,Fabien Boudarene,90,,amarelo,ESPN
-2004-0257,Auxerre,Benoit Cheyrou,23,,amarelo,ESPN
+2004-0257,Auxerre,Benoît Cheyrou,23,,amarelo,ESPN
 2004-0257,Istres,Adel Chedli,83,,amarelo,ESPN
 2004-0257,Istres,Victor Montaño,90,,amarelo,ESPN
 2004-0258,Lille,Rafael Schmitz,22,,amarelo,ESPN
@@ -5370,7 +5370,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0258,Metz,Franck Signorino,53,,amarelo,ESPN
 2004-0258,Lille,Nicolas Plestan,65,,amarelo,ESPN
 2004-0258,Metz,Ludovic Obraniak,66,,amarelo,ESPN
-2004-0258,Metz,Sebastien Renouard,67,,amarelo,ESPN
+2004-0258,Metz,Sébastien Renouard,67,,amarelo,ESPN
 2004-0258,Lille,Matt Moussilou,87,,amarelo,ESPN
 2004-0258,Lille,Yohan Cabaye,89,,amarelo,ESPN
 2004-0258,Lille,Yohan Cabaye,90,,vermelho,ESPN
@@ -5421,7 +5421,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0269,Bordeaux,Antonio Mavuba,65,,amarelo,ESPN
 2004-0270,PSG,Marino Helder,26,,amarelo,ESPN
 2004-0270,Nantes,Jérémy Toulalan,53,,amarelo,ESPN
-2004-0270,PSG,Edouard Cisse,77,,amarelo,ESPN
+2004-0270,PSG,Edouard Cissé,77,,amarelo,ESPN
 2004-0270,PSG,Pedro Miguel Pauleta,84,,amarelo,ESPN
 2004-0271,Auxerre,Lionel Mathis,11,,amarelo,ESPN
 2004-0271,Auxerre,Philippe Violeau,37,,amarelo,ESPN
@@ -5433,7 +5433,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0273,Lille,Mathieu Debuchy,43,,amarelo,ESPN
 2004-0273,Bastia,Anthar Yahia,69,,amarelo,ESPN
 2004-0273,Bastia,Djibril Sidibé,85,,amarelo,ESPN
-2004-0274,Sochaux,Kader Toure,29,,amarelo,ESPN
+2004-0274,Sochaux,Kader Touré,29,,amarelo,ESPN
 2004-0274,Sochaux,Gregory Paisley,53,,amarelo,ESPN
 2004-0274,Rennes,Olivier Monterrubio,56,,amarelo,ESPN
 2004-0274,Rennes,Cyril Jeunechamp,65,,vermelho,ESPN
@@ -5477,7 +5477,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0283,Istres,Moussa N'Diaye,69,,amarelo,ESPN
 2004-0283,Istres,Rafik Saifi,72,,amarelo,ESPN
 2004-0284,Lens,Jerome Leroy,90,,amarelo,ESPN
-2004-0285,Auxerre,Kanga Akale,16,,amarelo,ESPN
+2004-0285,Auxerre,Kanga Akalé,16,,amarelo,ESPN
 2004-0285,Monaco,François Modesto,26,,amarelo,ESPN
 2004-0285,Monaco,Diego Pérez,28,,amarelo,ESPN
 2004-0286,Toulouse,Pantxi Sirieix,8,,amarelo,ESPN
@@ -5573,7 +5573,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0308,Rennes,Abdeslam Ouaddou,69,,amarelo,ESPN
 2004-0308,Bastia,Pascal Chimbonda,73,,amarelo,ESPN
 2004-0308,Rennes,Jean-Joel Perrier Doumbe,90,,amarelo,ESPN
-2004-0309,PSG,Jerome Rothen,12,,amarelo,ESPN
+2004-0309,PSG,Jérôme Rothen,12,,amarelo,ESPN
 2004-0309,Olympique de Marseille,Laurent Batlles,30,,amarelo,ESPN
 2004-0310,Bastia,Franck Matingou,19,,amarelo,ESPN
 2004-0310,Bastia,Stephane Ziani,28,,amarelo,ESPN
@@ -5639,13 +5639,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0326,Saint-Étienne,Pascal Feindouno,71,,amarelo,ESPN
 2004-0326,Saint-Étienne,Zoumana Camara,76,,amarelo,ESPN
 2004-0326,Rennes,Étienne Didot,87,,amarelo,ESPN
-2004-0326,Saint-Étienne,Julien Sable,87,,amarelo,ESPN
+2004-0326,Saint-Étienne,Julien Sablé,87,,amarelo,ESPN
 2004-0327,Strasbourg,Christian Bassila,13,,amarelo,ESPN
 2004-0327,Strasbourg,Karim Haggui,44,,amarelo,ESPN
 2004-0327,Auxerre,David Recorbet,63,,amarelo,ESPN
 2004-0327,Strasbourg,Christian Bassila,85,,vermelho,ESPN
 2004-0327,Strasbourg,Stephane Cassard,90,,amarelo,ESPN
-2004-0328,PSG,Jerome Rothen,61,,amarelo,ESPN
+2004-0328,PSG,Jérôme Rothen,61,,amarelo,ESPN
 2004-0328,PSG,Bernard Mendy,73,,amarelo,ESPN
 2004-0329,Nice,Jacques Abardonado,38,,amarelo,ESPN
 2004-0329,PSG,Bernard Mendy,68,,amarelo,ESPN
@@ -5687,7 +5687,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0338,Lyon,Michael Essien,39,,amarelo,ESPN
 2004-0338,Auxerre,David Recorbet,40,,amarelo,ESPN
 2004-0339,Toulouse,David Suárez,22,,amarelo,ESPN
-2004-0339,Toulouse,Achille Emana,24,,amarelo,ESPN
+2004-0339,Toulouse,Achille Emaná,24,,amarelo,ESPN
 2004-0339,Toulouse,Stephane Dalmat,67,,amarelo,ESPN
 2004-0339,Auxerre,Philippe Violeau,86,,amarelo,ESPN
 2004-0340,Lille,Gregory Tafforeau,24,,amarelo,ESPN
@@ -5703,7 +5703,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0342,Metz,Ruslan Pimenov,83,,amarelo,ESPN
 2004-0342,Lens,Mounir Diane,87,,amarelo,ESPN
 2004-0343,Strasbourg,Sidi Keita,43,,amarelo,ESPN
-2004-0343,Sochaux,Kader Toure,56,,amarelo,ESPN
+2004-0343,Sochaux,Kader Touré,56,,amarelo,ESPN
 2004-0344,PSG,Lorik Cana,1,,amarelo,ESPN
 2004-0344,Lille,Mathieu Bodmer,68,,amarelo,ESPN
 2004-0345,Nice,Cedric Varrault,16,,amarelo,ESPN
@@ -5763,7 +5763,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0361,Istres,Sebastien Perez,47,,amarelo,ESPN
 2004-0361,Saint-Étienne,Didier Zokora,51,,amarelo,ESPN
 2004-0361,Istres,Abdoulaye Faye,51,,vermelho,ESPN
-2004-0362,Metz,Sebastien Renouard,57,,amarelo,ESPN
+2004-0362,Metz,Sébastien Renouard,57,,amarelo,ESPN
 2004-0363,Sochaux,Wilson Oruma,58,,vermelho,ESPN
 2004-0363,Nantes,Milos Dimitrijevic,82,,vermelho,ESPN
 2004-0364,Bordeaux,Franck Jurietti,6,,amarelo,ESPN
@@ -5775,7 +5775,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0365,Lille,Stathis Tavlaridis,45,,amarelo,ESPN
 2004-0366,Auxerre,Lionel Mathis,8,,amarelo,ESPN
 2004-0366,Auxerre,Johan Radet,9,,amarelo,ESPN
-2004-0366,Auxerre,Benoit Cheyrou,69,,amarelo,ESPN
+2004-0366,Auxerre,Benoît Cheyrou,69,,amarelo,ESPN
 2004-0367,Olympique de Marseille,Habib Bamogo,32,,amarelo,ESPN
 2004-0367,Olympique de Marseille,Frederic Dehu,76,,amarelo,ESPN
 2004-0368,Bastia,Christian Karembeu,20,,amarelo,ESPN
@@ -5801,7 +5801,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0372,Lille,Milivoje Vitakic,87,,amarelo,ESPN
 2004-0373,Monaco,Vassilis Zikos,28,,amarelo,ESPN
 2004-0373,Saint-Étienne,David Hellebuyck,42,,amarelo,ESPN
-2004-0373,Saint-Étienne,Julien Sable,43,,amarelo,ESPN
+2004-0373,Saint-Étienne,Julien Sablé,43,,amarelo,ESPN
 2004-0373,Saint-Étienne,Frédéric Piquionne,57,,amarelo,ESPN
 2004-0373,Monaco,Gaël Givet,87,,amarelo,ESPN
 2004-0373,Saint-Étienne,Pascal Feindouno,90,,amarelo,ESPN
@@ -5820,7 +5820,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0377,Nice,Serge Die,65,,amarelo,ESPN
 2004-0377,Lyon,Michael Essien,75,,amarelo,ESPN
 2004-0378,PSG,Jean-Michel Badiane,27,,amarelo,ESPN
-2004-0378,PSG,Edouard Cisse,29,,amarelo,ESPN
+2004-0378,PSG,Edouard Cissé,29,,amarelo,ESPN
 2004-0378,Rennes,Gregory Bourillon,42,,amarelo,ESPN
 2004-0379,Toulouse,Henri Bedimo N'same,22,,amarelo,ESPN
 2004-0379,Lens,Vitorino Da Silva Hilton,76,,vermelho,ESPN
@@ -5830,7 +5830,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0380,Bastia,Alex Song,66,,amarelo,ESPN
 2005-0001,Metz,Samuel Allegro,31,,amarelo,ESPN
 2005-0001,Metz,Gregory Paisley,43,,amarelo,ESPN
-2005-0001,PSG,Jerome Rothen,53,,amarelo,ESPN
+2005-0001,PSG,Jérôme Rothen,53,,amarelo,ESPN
 2005-0001,PSG,Sylvain Armand,63,,amarelo,ESPN
 2005-0001,Metz,Sylvain Marchal,67,,amarelo,ESPN
 2005-0001,Metz,Szavbolcs Huszti,70,,amarelo,ESPN
@@ -5885,7 +5885,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0011,Ajaccio,Waldir Lucas Pereira,42,,amarelo,ESPN
 2005-0011,Lille,Mathieu Bodmer,83,,amarelo,ESPN
 2005-0011,Lille,Yohan Cabaye,83,,amarelo,ESPN
-2005-0012,Auxerre,Benoit Cheyrou,9,,amarelo,ESPN
+2005-0012,Auxerre,Benoît Cheyrou,9,,amarelo,ESPN
 2005-0012,Monaco,Patrice Evra,42,,amarelo,ESPN
 2005-0012,Monaco,Patrice Evra,43,,vermelho,ESPN
 2005-0012,Auxerre,Rene Bolf,81,,amarelo,ESPN
@@ -5897,7 +5897,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0013,Saint-Étienne,Bafetimbi Gomis,90,,amarelo,ESPN
 2005-0014,Le Mans,Yohann Hautcoeur,31,,amarelo,ESPN
 2005-0014,Metz,Gregory Proment,79,,amarelo,ESPN
-2005-0015,PSG,Edouard Cisse,32,,amarelo,ESPN
+2005-0015,PSG,Edouard Cissé,32,,amarelo,ESPN
 2005-0015,Sochaux,Fabien Boudarene,63,,amarelo,ESPN
 2005-0015,PSG,Lionel Letizi,79,,amarelo,ESPN
 2005-0015,Sochaux,Guiranne N'daw,81,,amarelo,ESPN
@@ -5954,8 +5954,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0028,PSG,Bernard Mendy,22,,amarelo,ESPN
 2005-0028,Toulouse,Bryan Bergougnoux,30,,vermelho,ESPN
 2005-0028,PSG,Bonaventure Kalou,36,,amarelo,ESPN
-2005-0028,Toulouse,Achille Emana,56,,amarelo,ESPN
-2005-0028,PSG,Edouard Cisse,57,,amarelo,ESPN
+2005-0028,Toulouse,Achille Emaná,56,,amarelo,ESPN
+2005-0028,PSG,Edouard Cissé,57,,amarelo,ESPN
 2005-0029,Olympique de Marseille,Wilson Oruma,45,,amarelo,ESPN
 2005-0029,Olympique de Marseille,Mamadou Niang,79,,amarelo,ESPN
 2005-0029,Lyon,Florent Malouda,90,,amarelo,ESPN
@@ -5994,19 +5994,19 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0036,Nancy,Da Silva Santos Adailton,26,,amarelo,ESPN
 2005-0036,Lyon,Claudio Caçapa,33,,amarelo,ESPN
 2005-0036,Lyon,Anthony Reveillere,60,,amarelo,ESPN
-2005-0036,Nancy,Sebastien Puygrenier,73,,amarelo,ESPN
+2005-0036,Nancy,Sébastien Puygrenier,73,,amarelo,ESPN
 2005-0036,Nancy,Frederic Biancalani,90,,amarelo,ESPN
 2005-0037,Auxerre,Luigi Pieroni,49,,amarelo,ESPN
 2005-0038,Rennes,Alain Rochat,66,,amarelo,ESPN
 2005-0038,Olympique de Marseille,Sabri Lamouchi,70,,amarelo,ESPN
-2005-0039,PSG,Edouard Cisse,15,,amarelo,ESPN
+2005-0039,PSG,Edouard Cissé,15,,amarelo,ESPN
 2005-0039,Troyes,Blaise Matuidi,19,,amarelo,ESPN
 2005-0039,PSG,Pedro Miguel Pauleta,51,,amarelo,ESPN
-2005-0039,PSG,Edouard Cisse,56,,vermelho,ESPN
+2005-0039,PSG,Edouard Cissé,56,,vermelho,ESPN
 2005-0039,Troyes,Blaise Kouassi,60,,amarelo,ESPN
 2005-0039,PSG,Lorik Cana,65,,amarelo,ESPN
 2005-0039,Troyes,Jean-Louis Montero,86,,amarelo,ESPN
-2005-0039,PSG,Jerome Rothen,89,,amarelo,ESPN
+2005-0039,PSG,Jérôme Rothen,89,,amarelo,ESPN
 2005-0040,Saint-Étienne,Didier Zokora,40,,amarelo,ESPN
 2005-0040,Toulouse,Julien Cardy,62,,amarelo,ESPN
 2005-0040,Toulouse,Alexandre Bonnet,74,,amarelo,ESPN
@@ -6020,7 +6020,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0043,Sochaux,Araujo Dall'Igna Ilan,51,,vermelho,ESPN
 2005-0043,Sochaux,Arnaud Buhler,62,,amarelo,ESPN
 2005-0043,Sochaux,Souleymane Diawara,73,,amarelo,ESPN
-2005-0043,Saint-Étienne,Julien Sable,90,,amarelo,ESPN
+2005-0043,Saint-Étienne,Julien Sablé,90,,amarelo,ESPN
 2005-0044,Nantes,Gilles Yapi Yapo,32,,amarelo,ESPN
 2005-0044,Metz,Szavbolcs Huszti,34,,amarelo,ESPN
 2005-0044,Metz,Franck Béria,56,,amarelo,ESPN
@@ -6083,15 +6083,15 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0056,Strasbourg,Hosni Ebrahim,65,,vermelho,ESPN
 2005-0056,PSG,Sergey Semak,84,,amarelo,ESPN
 2005-0056,PSG,Bernard Mendy,85,,amarelo,ESPN
-2005-0057,Auxerre,Jean-Sebastien Jaures,31,,amarelo,ESPN
-2005-0057,Auxerre,Benoit Cheyrou,67,,amarelo,ESPN
+2005-0057,Auxerre,Jean-Sébastien Jaurès,31,,amarelo,ESPN
+2005-0057,Auxerre,Benoît Cheyrou,67,,amarelo,ESPN
 2005-0057,Auxerre,Thomas Kahlenberg,70,,amarelo,ESPN
-2005-0058,Le Mans,Frederic Thomas,15,,amarelo,ESPN
+2005-0058,Le Mans,Frédéric Thomas,15,,amarelo,ESPN
 2005-0058,Le Mans,Olivier Thomas,20,,amarelo,ESPN
 2005-0058,Le Mans,Chiguy Lucau,24,,amarelo,ESPN
 2005-0058,Toulouse,Daniel Moreira,40,,amarelo,ESPN
 2005-0058,Le Mans,Marko Basa,49,,vermelho,ESPN
-2005-0058,Toulouse,Achille Emana,65,,amarelo,ESPN
+2005-0058,Toulouse,Achille Emaná,65,,amarelo,ESPN
 2005-0059,Sochaux,Guiranne N'daw,4,,amarelo,ESPN
 2005-0060,Bordeaux,Marc Planus,31,,amarelo,ESPN
 2005-0060,Bordeaux,Bruno Cheyrou,39,,amarelo,ESPN
@@ -6122,7 +6122,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0065,Lille,Gregory Tafforeau,42,,amarelo,ESPN
 2005-0065,Nice,Mamadou Bagayoko,44,,amarelo,ESPN
 2005-0065,Lille,Jean Makoun,47,,amarelo,ESPN
-2005-0065,Lille,Stephane Dumont,51,,amarelo,ESPN
+2005-0065,Lille,Stéphane Dumont,51,,amarelo,ESPN
 2005-0065,Nice,Sammy Traore,56,,amarelo,ESPN
 2005-0065,Nice,Bill Tchato,61,,vermelho,ESPN
 2005-0065,Lille,Milivoje Vitakic,76,,amarelo,ESPN
@@ -6163,12 +6163,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0073,Monaco,Gerard Lopez,63,,amarelo,ESPN
 2005-0073,Monaco,Gerard Lopez,67,,vermelho,ESPN
 2005-0073,Monaco,Guillaume Warmuz,81,,amarelo,ESPN
-2005-0074,Auxerre,Stephane Grichting,62,,amarelo,ESPN
+2005-0074,Auxerre,Stéphane Grichting,62,,amarelo,ESPN
 2005-0074,Metz,Stephane Morisot,90,,amarelo,ESPN
 2005-0075,Sochaux,Guiranne N'daw,40,,amarelo,ESPN
-2005-0075,Nantes,Frederic Da Rocha,45,,amarelo,ESPN
+2005-0075,Nantes,Frédéric Da Rocha,45,,amarelo,ESPN
 2005-0075,Nantes,Mauro Cetto,90,,amarelo,ESPN
-2005-0076,Le Mans,Ismael Bangoura,2,,amarelo,ESPN
+2005-0076,Le Mans,Ismaël Bangoura,2,,amarelo,ESPN
 2005-0076,Le Mans,Sebastien Gourmond,30,,amarelo,ESPN
 2005-0076,Nice,Florent Balmont,35,,amarelo,ESPN
 2005-0076,Nice,Jacques Abardonado,45,,amarelo,ESPN
@@ -6177,13 +6177,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0077,PSG,Christophe Landrin,50,,amarelo,ESPN
 2005-0077,Lille,Stephan Lichtsteiner,53,,amarelo,ESPN
 2005-0077,Lille,Jean Makoun,59,,amarelo,ESPN
-2005-0077,PSG,Edouard Cisse,71,,amarelo,ESPN
+2005-0077,PSG,Edouard Cissé,71,,amarelo,ESPN
 2005-0078,Rennes,Kim Källström,20,,amarelo,ESPN
 2005-0078,Bordeaux,Fernando Menegazzo,23,,amarelo,ESPN
 2005-0078,Bordeaux,Marouane Chamakh,58,,amarelo,ESPN
 2005-0079,Toulouse,Dominique Arribage,20,,vermelho,ESPN
 2005-0079,Olympique de Marseille,Demetrius Ferreira,45,,amarelo,ESPN
-2005-0079,Toulouse,Achille Emana,50,,amarelo,ESPN
+2005-0079,Toulouse,Achille Emaná,50,,amarelo,ESPN
 2005-0079,Toulouse,Francileudo Silva Santos,73,,amarelo,ESPN
 2005-0079,Olympique de Marseille,Lorik Cana,73,,amarelo,ESPN
 2005-0080,Lens,Daniel Cousin,42,,amarelo,ESPN
@@ -6246,8 +6246,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0093,Nancy,Frederic Biancalani,28,,amarelo,ESPN
 2005-0093,Sochaux,Kader Touré,73,,amarelo,ESPN
 2005-0094,Nantes,David Leray,19,,amarelo,ESPN
-2005-0094,PSG,Edouard Cisse,45,,amarelo,ESPN
-2005-0094,PSG,Edouard Cisse,48,,vermelho,ESPN
+2005-0094,PSG,Edouard Cissé,45,,amarelo,ESPN
+2005-0094,PSG,Edouard Cissé,48,,vermelho,ESPN
 2005-0094,Nantes,Luigi Glombard,59,,amarelo,ESPN
 2005-0094,Nantes,Jérémy Toulalan,66,,amarelo,ESPN
 2005-0094,Nantes,Franck Signorino,79,,amarelo,ESPN
@@ -6291,7 +6291,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0104,Bordeaux,Franck Jurietti,81,,amarelo,ESPN
 2005-0105,Lille,Geoffrey Dernis,20,,amarelo,ESPN
 2005-0105,Le Mans,Marko Basa,28,,amarelo,ESPN
-2005-0105,Le Mans,Frederic Thomas,70,,amarelo,ESPN
+2005-0105,Le Mans,Frédéric Thomas,70,,amarelo,ESPN
 2005-0106,Lens,Vitorino Da Silva Hilton,31,,amarelo,ESPN
 2005-0106,Nice,Mamadou Bagayoko,31,,amarelo,ESPN
 2005-0106,Lens,Seydou Keita,39,,amarelo,ESPN
@@ -6316,7 +6316,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0111,Lille,Milenko Acimovic,83,,amarelo,ESPN
 2005-0111,Nantes,Mauro Cetto,84,,amarelo,ESPN
 2005-0111,Lille,Matt Moussilou,90,,amarelo,ESPN
-2005-0112,Auxerre,Benoit Cheyrou,54,,amarelo,ESPN
+2005-0112,Auxerre,Benoît Cheyrou,54,,amarelo,ESPN
 2005-0112,Nice,Rod Fanni,88,,amarelo,ESPN
 2005-0113,Nancy,Pascal Berenguer,19,,amarelo,ESPN
 2005-0113,Nancy,Da Silva Santos Adailton,36,,amarelo,ESPN
@@ -6377,7 +6377,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0124,Lille,Mathieu Debuchy,66,,amarelo,ESPN
 2005-0125,Lens,Alou Diarra,21,,amarelo,ESPN
 2005-0125,Lens,Vitorino Da Silva Hilton,44,,amarelo,ESPN
-2005-0125,Toulouse,Achille Emana,73,,amarelo,ESPN
+2005-0125,Toulouse,Achille Emaná,73,,amarelo,ESPN
 2005-0125,Toulouse,Dominique Arribage,77,,amarelo,ESPN
 2005-0126,Saint-Étienne,Didier Zokora,39,,amarelo,ESPN
 2005-0127,Metz,Ludovic Obraniak,38,,amarelo,ESPN
@@ -6385,12 +6385,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0127,Metz,Gregory Proment,63,,amarelo,ESPN
 2005-0127,Metz,Gregory Proment,73,,vermelho,ESPN
 2005-0128,PSG,Sylvain Armand,29,,amarelo,ESPN
-2005-0128,PSG,Jerome Rothen,35,,amarelo,ESPN
+2005-0128,PSG,Jérôme Rothen,35,,amarelo,ESPN
 2005-0128,PSG,Pedro Miguel Pauleta,54,,amarelo,ESPN
 2005-0128,Auxerre,Jean-Pascal Mignot,67,,amarelo,ESPN
 2005-0128,PSG,Fabrice Pancrate,82,,amarelo,ESPN
-2005-0129,Nancy,Cedric Lecluse,40,,amarelo,ESPN
-2005-0129,Nancy,Cedric Lecluse,44,,vermelho,ESPN
+2005-0129,Nancy,Cédric Lecluse,40,,amarelo,ESPN
+2005-0129,Nancy,Cédric Lecluse,44,,vermelho,ESPN
 2005-0129,Nice,Cyril Rool,50,,amarelo,ESPN
 2005-0129,Nancy,Silva Do Nascimento Andre Luiz,63,,amarelo,ESPN
 2005-0129,Nice,Bakari Koné,73,,amarelo,ESPN
@@ -6444,10 +6444,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0143,Saint-Étienne,David Hellebuyck,45,,amarelo,ESPN
 2005-0143,Monaco,Guillaume Warmuz,85,,amarelo,ESPN
 2005-0143,Monaco,Olivier Sorlin,86,,amarelo,ESPN
-2005-0144,Nancy,Sebastien Puygrenier,43,,amarelo,ESPN
-2005-0144,Le Mans,Ismael Bangoura,59,,amarelo,ESPN
-2005-0144,Le Mans,Ismael Bangoura,65,,vermelho,ESPN
-2005-0144,Le Mans,Frederic Thomas,73,,amarelo,ESPN
+2005-0144,Nancy,Sébastien Puygrenier,43,,amarelo,ESPN
+2005-0144,Le Mans,Ismaël Bangoura,59,,amarelo,ESPN
+2005-0144,Le Mans,Ismaël Bangoura,65,,vermelho,ESPN
+2005-0144,Le Mans,Frédéric Thomas,73,,amarelo,ESPN
 2005-0144,Nancy,Carlos Enrique Dias Kim,75,,amarelo,ESPN
 2005-0145,Troyes,Karl Tourenne,66,,amarelo,ESPN
 2005-0145,Lyon,Florent Malouda,83,,amarelo,ESPN
@@ -6463,19 +6463,19 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0148,Strasbourg,Arthur Boka,38,,amarelo,ESPN
 2005-0148,Strasbourg,Habib Bellaid,55,,amarelo,ESPN
 2005-0148,Nice,Sammy Traore,83,,amarelo,ESPN
-2005-0149,PSG,Edouard Cisse,10,,amarelo,ESPN
+2005-0149,PSG,Edouard Cissé,10,,amarelo,ESPN
 2005-0149,Bordeaux,Kodjo Afanou,22,,amarelo,ESPN
 2005-0149,PSG,Vikash Dhorasoo,43,,amarelo,ESPN
 2005-0150,Toulouse,Jérémy Mathieu,30,,amarelo,ESPN
 2005-0151,Auxerre,Yann Lachuer,37,,amarelo,ESPN
 2005-0152,Bordeaux,Edixon Perea,53,,amarelo,ESPN
 2005-0152,Bordeaux,Jean Claude Darcheville,90,1,vermelho,ESPN
-2005-0152,Saint-Étienne,Julien Sable,90,2,amarelo,ESPN
+2005-0152,Saint-Étienne,Julien Sablé,90,2,amarelo,ESPN
 2005-0153,Metz,Medhi Meniri,22,,amarelo,ESPN
 2005-0153,Troyes,Blaise Kouassi,28,,amarelo,ESPN
 2005-0155,Lille,Stathis Tavlaridis,24,,vermelho,ESPN
 2005-0155,Nancy,Frederic Biancalani,33,,amarelo,ESPN
-2005-0155,Nancy,Sebastien Puygrenier,41,,amarelo,ESPN
+2005-0155,Nancy,Sébastien Puygrenier,41,,amarelo,ESPN
 2005-0155,Nancy,Jonathan Brison,72,,amarelo,ESPN
 2005-0156,Nice,Cyril Rool,31,,amarelo,ESPN
 2005-0156,Lyon,Tiago,31,,amarelo,ESPN
@@ -6503,7 +6503,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0162,Nantes,Pascal Delhommeau,87,,amarelo,ESPN
 2005-0163,Le Mans,Laurent Bonnart,40,,amarelo,ESPN
 2005-0163,Monaco,David Gigliotti,83,,amarelo,ESPN
-2005-0164,Toulouse,Fode Mansare,41,,amarelo,ESPN
+2005-0164,Toulouse,Fodé Mansaré,41,,amarelo,ESPN
 2005-0165,Lille,Geoffrey Dernis,16,,amarelo,ESPN
 2005-0165,Bordeaux,De Oliveira Denilson,30,,amarelo,ESPN
 2005-0165,Bordeaux,Franck Jurietti,37,,amarelo,ESPN
@@ -6532,7 +6532,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0170,Nice,Bill Tchato,60,,vermelho,ESPN
 2005-0170,Nice,Cyril Rool,74,,amarelo,ESPN
 2005-0170,Rennes,Kim Källström,89,,amarelo,ESPN
-2005-0171,Nancy,Sebastien Puygrenier,15,,amarelo,ESPN
+2005-0171,Nancy,Sébastien Puygrenier,15,,amarelo,ESPN
 2005-0171,Strasbourg,Mickael Pagis,20,,amarelo,ESPN
 2005-0171,Nancy,Frederic Biancalani,21,,amarelo,ESPN
 2005-0171,Nancy,Pape Malickou Diakhate,36,,amarelo,ESPN
@@ -6546,7 +6546,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0173,Bordeaux,Fernando Menegazzo,22,,vermelho,ESPN
 2005-0173,Bordeaux,David Jemmali,62,,amarelo,ESPN
 2005-0173,Bordeaux,De Oliveira Denilson,88,,amarelo,ESPN
-2005-0173,Le Mans,Frederic Thomas,90,,amarelo,ESPN
+2005-0173,Le Mans,Frédéric Thomas,90,,amarelo,ESPN
 2005-0174,Lille,Nicolas Fauvergue,28,,amarelo,ESPN
 2005-0174,Lens,Benoît Assou-Ekotto,28,,amarelo,ESPN
 2005-0174,Lens,Aruna Dindane,63,,amarelo,ESPN
@@ -6564,7 +6564,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0177,Rennes,Abdeslam Ouaddou,85,,amarelo,ESPN
 2005-0178,Toulouse,Laurent Batlles,3,,amarelo,ESPN
 2005-0178,Troyes,Blaise Matuidi,17,,amarelo,ESPN
-2005-0178,Toulouse,Achille Emana,18,,amarelo,ESPN
+2005-0178,Toulouse,Achille Emaná,18,,amarelo,ESPN
 2005-0178,Troyes,Karl Tourenne,78,,amarelo,ESPN
 2005-0178,Troyes,Gharib Amzine,82,,amarelo,ESPN
 2005-0178,Toulouse,Nicolas Dieuze,86,,amarelo,ESPN
@@ -6581,12 +6581,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0182,PSG,Bonaventure Kalou,9,,amarelo,ESPN
 2005-0183,Auxerre,Bacary Sagna,5,,amarelo,ESPN
 2005-0183,Nancy,Pascal Berenguer,25,,amarelo,ESPN
-2005-0183,Nancy,Cedric Lecluse,28,,amarelo,ESPN
+2005-0183,Nancy,Cédric Lecluse,28,,amarelo,ESPN
 2005-0183,Nancy,Gennaro Bracigliano,30,,amarelo,ESPN
 2005-0183,Auxerre,Jean-Pascal Mignot,35,,amarelo,ESPN
 2005-0183,Nancy,Michael Basser Chretien,45,,amarelo,ESPN
 2005-0183,Nancy,Benjamin Gavanon,46,,amarelo,ESPN
-2005-0183,Nancy,Cedric Lecluse,70,,vermelho,ESPN
+2005-0183,Nancy,Cédric Lecluse,70,,vermelho,ESPN
 2005-0184,Sochaux,Jaouad Zairi,35,,amarelo,ESPN
 2005-0184,Sochaux,Souleymane Diawara,45,,amarelo,ESPN
 2005-0184,Troyes,Zied Jaziri,54,,amarelo,ESPN
@@ -6595,20 +6595,20 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0185,Metz,Herve Tum,75,,amarelo,ESPN
 2005-0186,Nantes,Milos Dimitrijevic,24,,amarelo,ESPN
 2005-0186,Bordeaux,Franck Jurietti,44,,amarelo,ESPN
-2005-0186,Nantes,Frederic Da Rocha,54,,amarelo,ESPN
+2005-0186,Nantes,Frédéric Da Rocha,54,,amarelo,ESPN
 2005-0186,Bordeaux,Bruno Cheyrou,57,,amarelo,ESPN
 2005-0186,Nantes,Aurélien Capoue,74,,amarelo,ESPN
 2005-0186,Nantes,Aurélien Capoue,88,,vermelho,ESPN
 2005-0187,Strasbourg,Yves Deroff,43,,amarelo,ESPN
 2005-0187,Olympique de Marseille,Lorik Cana,44,,amarelo,ESPN
 2005-0187,Olympique de Marseille,Jose Teixeira Delfim,73,,amarelo,ESPN
-2005-0188,Saint-Étienne,Julien Sable,56,,amarelo,ESPN
+2005-0188,Saint-Étienne,Julien Sablé,56,,amarelo,ESPN
 2005-0188,Rennes,John Utaka,62,,amarelo,ESPN
 2005-0188,Saint-Étienne,Mouhamadou Dabo,72,,amarelo,ESPN
 2005-0188,Saint-Étienne,Didier Zokora,81,,amarelo,ESPN
 2005-0188,Saint-Étienne,Herita Ilunga,88,,vermelho,ESPN
-2005-0189,Toulouse,Fode Mansare,29,,amarelo,ESPN
-2005-0189,Toulouse,Achille Emana,86,,amarelo,ESPN
+2005-0189,Toulouse,Fodé Mansaré,29,,amarelo,ESPN
+2005-0189,Toulouse,Achille Emaná,86,,amarelo,ESPN
 2005-0189,Toulouse,Lucien Aubey,86,,amarelo,ESPN
 2005-0190,Lens,Alou Diarra,16,,amarelo,ESPN
 2005-0190,Lens,Olivier Thomert,26,,amarelo,ESPN
@@ -6644,13 +6644,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0197,Lens,Charles Itandje,44,,vermelho,ESPN
 2005-0197,Olympique de Marseille,Bostjan Cesar,83,,amarelo,ESPN
 2005-0197,Lens,Daniel Cousin,86,,amarelo,ESPN
-2005-0198,PSG,Jerome Rothen,52,,amarelo,ESPN
+2005-0198,PSG,Jérôme Rothen,52,,amarelo,ESPN
 2005-0198,PSG,Christophe Landrin,83,,amarelo,ESPN
 2005-0198,PSG,Pedro Miguel Pauleta,87,,amarelo,ESPN
 2005-0199,Strasbourg,Pontus Farnerud,57,,amarelo,ESPN
 2005-0200,Monaco,Olivier Veigneau,50,,amarelo,ESPN
 2005-0200,Monaco,Gaël Givet,59,,amarelo,ESPN
-2005-0200,Auxerre,Stephane Grichting,60,,amarelo,ESPN
+2005-0200,Auxerre,Stéphane Grichting,60,,amarelo,ESPN
 2005-0201,Ajaccio,Fabien Laurenti,43,,amarelo,ESPN
 2005-0201,Ajaccio,Nenad Dzodic,48,,amarelo,ESPN
 2005-0201,Ajaccio,Lacerda Ramos Ferrugem Rodrigo,67,,amarelo,ESPN
@@ -6705,7 +6705,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0213,Lyon,Mahamadou Diarra,90,2,amarelo,ESPN
 2005-0214,Nantes,Mauro Cetto,28,,amarelo,ESPN
 2005-0214,Nice,David Bellion,85,,amarelo,ESPN
-2005-0214,Nantes,Frederic Da Rocha,86,,amarelo,ESPN
+2005-0214,Nantes,Frédéric Da Rocha,86,,amarelo,ESPN
 2005-0215,Le Mans,Olivier Thomas,13,,amarelo,ESPN
 2005-0215,Ajaccio,Marcelo Edson,20,,amarelo,ESPN
 2005-0215,Le Mans,Yohann Hautcoeur,73,,amarelo,ESPN
@@ -6746,7 +6746,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0225,PSG,Modeste M'Bami,37,,amarelo,ESPN
 2005-0225,Nice,Sammy Traore,88,,amarelo,ESPN
 2005-0226,Rennes,Jacques Faty,15,,amarelo,ESPN
-2005-0226,Nancy,Sebastien Puygrenier,21,,amarelo,ESPN
+2005-0226,Nancy,Sébastien Puygrenier,21,,amarelo,ESPN
 2005-0226,Nancy,Jonathan Brison,40,,amarelo,ESPN
 2005-0226,Rennes,Dos Santos Adailton,53,,amarelo,ESPN
 2005-0226,Rennes,Jean-Joel Perrier Doumbe,56,,amarelo,ESPN
@@ -6765,7 +6765,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0231,Nancy,Gergely Rudolf,50,,amarelo,ESPN
 2005-0231,Ajaccio,Moreira Andre Luiz,65,,amarelo,ESPN
 2005-0231,Ajaccio,Martial Robin,80,,amarelo,ESPN
-2005-0231,Nancy,Sebastien Puygrenier,81,,amarelo,ESPN
+2005-0231,Nancy,Sébastien Puygrenier,81,,amarelo,ESPN
 2005-0231,Nancy,Romain Chouleur,87,,amarelo,ESPN
 2005-0232,Lens,Seydou Keita,14,,amarelo,ESPN
 2005-0232,Bordeaux,Lilian Laslandes,29,,amarelo,ESPN
@@ -6823,7 +6823,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0246,PSG,Modeste M'Bami,60,,amarelo,ESPN
 2005-0246,Strasbourg,Yves Deroff,82,,amarelo,ESPN
 2005-0246,Strasbourg,Yacine Abdessadki,90,2,amarelo,ESPN
-2005-0247,Auxerre,Stephane Grichting,17,,amarelo,ESPN
+2005-0247,Auxerre,Stéphane Grichting,17,,amarelo,ESPN
 2005-0247,Metz,Ludovic Obraniak,67,,amarelo,ESPN
 2005-0247,Metz,Abdelnasser Ouadah,67,,amarelo,ESPN
 2005-0247,Metz,Roy Contout,73,,amarelo,ESPN
@@ -6858,7 +6858,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0256,Toulouse,Julien Cardy,30,,amarelo,ESPN
 2005-0256,Toulouse,Daniel Moreira,40,,amarelo,ESPN
 2005-0256,Toulouse,Dominique Arribage,46,,amarelo,ESPN
-2005-0257,Saint-Étienne,Julien Sable,49,,amarelo,ESPN
+2005-0257,Saint-Étienne,Julien Sablé,49,,amarelo,ESPN
 2005-0257,Nice,Sammy Traore,51,,amarelo,ESPN
 2005-0257,Nice,Florian Jarjat,84,,amarelo,ESPN
 2005-0258,Troyes,Gharib Amzine,16,,amarelo,ESPN
@@ -6874,7 +6874,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0261,Saint-Étienne,Herita Ilunga,27,,amarelo,ESPN
 2005-0261,Saint-Étienne,Zoumana Camara,58,,amarelo,ESPN
 2005-0262,Nancy,Benjamin Gavanon,44,,amarelo,ESPN
-2005-0262,Nancy,Cedric Lecluse,87,,amarelo,ESPN
+2005-0262,Nancy,Cédric Lecluse,87,,amarelo,ESPN
 2005-0262,Troyes,Jean-Louis Montero,90,,amarelo,ESPN
 2005-0263,Sochaux,Souleymane Diawara,42,,amarelo,ESPN
 2005-0263,Sochaux,Miranda,90,,amarelo,ESPN
@@ -6887,7 +6887,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0264,Monaco,Christian Vieri,90,1,amarelo,ESPN
 2005-0265,Le Mans,Daisuke Matsui,54,,amarelo,ESPN
 2005-0265,PSG,Mario Alberto Yepes,76,,amarelo,ESPN
-2005-0265,Le Mans,Ismael Bangoura,78,,amarelo,ESPN
+2005-0265,Le Mans,Ismaël Bangoura,78,,amarelo,ESPN
 2005-0266,Lens,Seydou Keita,16,,amarelo,ESPN
 2005-0266,Rennes,John Mensah,62,,amarelo,ESPN
 2005-0266,Lens,Daniel Cousin,86,,amarelo,ESPN
@@ -6900,7 +6900,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0270,Sochaux,Valery Mezague,61,,amarelo,ESPN
 2005-0270,Nancy,Carlos Enrique Dias Kim,78,,amarelo,ESPN
 2005-0270,Nancy,Carlos Enrique Dias Kim,80,,vermelho,ESPN
-2005-0271,PSG,Edouard Cisse,45,1,amarelo,ESPN
+2005-0271,PSG,Edouard Cissé,45,1,amarelo,ESPN
 2005-0271,PSG,Sylvain Armand,50,,amarelo,ESPN
 2005-0271,Nantes,Jérémy Toulalan,61,,amarelo,ESPN
 2005-0271,PSG,Sylvain Armand,69,,vermelho,ESPN
@@ -6938,7 +6938,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0280,Monaco,Marco Di Vaio,31,,amarelo,ESPN
 2005-0281,Lille,Stathis Tavlaridis,25,,amarelo,ESPN
 2005-0281,Le Mans,Yohann Hautcoeur,27,,amarelo,ESPN
-2005-0281,Le Mans,Yohann Pele,38,,amarelo,ESPN
+2005-0281,Le Mans,Yohann Pelé,38,,amarelo,ESPN
 2005-0281,Le Mans,Davide Chiumiento,65,,amarelo,ESPN
 2005-0281,Lille,Kevin Mirallas,76,,amarelo,ESPN
 2005-0282,Lens,Patrick Barul,8,,amarelo,ESPN
@@ -6972,7 +6972,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0291,Nancy,Benjamin Gavanon,45,,amarelo,ESPN
 2005-0292,Bordeaux,De Oliveira Denilson,81,,amarelo,ESPN
 2005-0292,Toulouse,Henri Bedimo N'same,83,,amarelo,ESPN
-2005-0292,Toulouse,Fode Mansare,86,,amarelo,ESPN
+2005-0292,Toulouse,Fodé Mansaré,86,,amarelo,ESPN
 2005-0294,Troyes,Éloge Enza-Yamissi,81,,vermelho,ESPN
 2005-0294,Lens,Facundo Ferreyra,90,2,amarelo,ESPN
 2005-0294,Troyes,Ibrahima Faye,90,5,amarelo,ESPN
@@ -6985,7 +6985,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0296,Nantes,Bocundji Ca,11,,amarelo,ESPN
 2005-0296,Lille,Nicolas Fauvergue,14,,amarelo,ESPN
 2005-0296,Nantes,Mauro Cetto,16,,amarelo,ESPN
-2005-0296,Nantes,Frederic Da Rocha,25,,amarelo,ESPN
+2005-0296,Nantes,Frédéric Da Rocha,25,,amarelo,ESPN
 2005-0296,Lille,Stathis Tavlaridis,25,,amarelo,ESPN
 2005-0296,Lille,Milivoje Vitakic,28,,amarelo,ESPN
 2005-0296,Nantes,Emerse Fae,80,,amarelo,ESPN
@@ -7015,13 +7015,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0302,Lyon,Mahamadou Diarra,29,,amarelo,ESPN
 2005-0302,Lyon,Juninho,67,,amarelo,ESPN
 2005-0303,Nantes,Bocundji Ca,30,,amarelo,ESPN
-2005-0303,Nantes,Frederic Da Rocha,67,,amarelo,ESPN
-2005-0303,Le Mans,Ismael Bangoura,79,,amarelo,ESPN
+2005-0303,Nantes,Frédéric Da Rocha,67,,amarelo,ESPN
+2005-0303,Le Mans,Ismaël Bangoura,79,,amarelo,ESPN
 2005-0304,Nancy,Pape Malickou Diakhate,14,,amarelo,ESPN
 2005-0304,Nancy,Silva Do Nascimento Andre Luiz,18,,amarelo,ESPN
 2005-0304,Nice,Cedric Varrault,22,,amarelo,ESPN
 2005-0304,Nancy,Silva Do Nascimento Andre Luiz,45,,vermelho,ESPN
-2005-0304,Nancy,Cedric Lecluse,59,,amarelo,ESPN
+2005-0304,Nancy,Cédric Lecluse,59,,amarelo,ESPN
 2005-0305,Toulouse,Nicolas Dieuze,41,,amarelo,ESPN
 2005-0305,Toulouse,Dominique Arribage,73,,amarelo,ESPN
 2005-0306,Strasbourg,Habib Bellaid,87,,amarelo,ESPN
@@ -7032,8 +7032,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0307,Olympique de Marseille,Samir Nasri,90,,amarelo,ESPN
 2005-0308,PSG,Vikash Dhorasoo,85,,amarelo,ESPN
 2005-0310,Saint-Étienne,Hélder Postiga,26,,amarelo,ESPN
-2005-0311,Nantes,Frederic Da Rocha,57,,amarelo,ESPN
-2005-0311,Nancy,Sebastien Puygrenier,66,,amarelo,ESPN
+2005-0311,Nantes,Frédéric Da Rocha,57,,amarelo,ESPN
+2005-0311,Nancy,Sébastien Puygrenier,66,,amarelo,ESPN
 2005-0311,Nantes,Franck Signorino,68,,amarelo,ESPN
 2005-0312,Lyon,Florent Malouda,29,,amarelo,ESPN
 2005-0312,Toulouse,Albin Ebondo,45,,amarelo,ESPN
@@ -7043,7 +7043,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0313,Le Mans,Romaric,53,,amarelo,ESPN
 2005-0313,Olympique de Marseille,Lorik Cana,53,,amarelo,ESPN
 2005-0313,Le Mans,James Fanchone,79,,amarelo,ESPN
-2005-0313,Le Mans,Yohann Pele,90,2,amarelo,ESPN
+2005-0313,Le Mans,Yohann Pelé,90,2,amarelo,ESPN
 2005-0314,Sochaux,Romain Pitau,16,,amarelo,ESPN
 2005-0314,Lens,Yohan Demont,74,,amarelo,ESPN
 2005-0314,Lens,Seydou Keita,90,2,amarelo,ESPN
@@ -7085,7 +7085,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0325,Nice,Florian Jarjat,69,,amarelo,ESPN
 2005-0325,Strasbourg,Cedric Kante,79,,amarelo,ESPN
 2005-0325,Strasbourg,Ahmed Farag Abu Moslem,85,,amarelo,ESPN
-2005-0326,Nancy,Cedric Lecluse,50,,amarelo,ESPN
+2005-0326,Nancy,Cédric Lecluse,50,,amarelo,ESPN
 2005-0327,Bordeaux,Marc Planus,37,,amarelo,ESPN
 2005-0327,Bordeaux,Julien Faubert,49,,amarelo,ESPN
 2005-0327,PSG,Carlos Bueno,86,,amarelo,ESPN
@@ -7097,7 +7097,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0330,Monaco,Maicon,79,,amarelo,ESPN
 2005-0331,Nancy,Pape Malickou Diakhate,23,,amarelo,ESPN
 2005-0331,Lille,Stephan Lichtsteiner,28,,amarelo,ESPN
-2005-0332,Troyes,Gregory Paisley,21,,amarelo,ESPN
+2005-0332,Troyes,Grégory Paisley,21,,amarelo,ESPN
 2005-0332,Troyes,Gharib Amzine,32,,amarelo,ESPN
 2005-0332,Metz,Abdelnasser Ouadah,67,,amarelo,ESPN
 2005-0332,Troyes,Sebastien Dallet,79,,amarelo,ESPN
@@ -7117,7 +7117,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0336,Nantes,Dennis Oliech,58,,amarelo,ESPN
 2005-0336,Strasbourg,Rabo Hosni,59,,amarelo,ESPN
 2005-0337,Auxerre,Bacary Sagna,16,,amarelo,ESPN
-2005-0337,Le Mans,Ismael Bangoura,18,,amarelo,ESPN
+2005-0337,Le Mans,Ismaël Bangoura,18,,amarelo,ESPN
 2005-0337,Auxerre,Mathieu Berson,25,,amarelo,ESPN
 2005-0337,Le Mans,Olivier Thomas,37,,amarelo,ESPN
 2005-0337,Auxerre,Johan Radet,90,,amarelo,ESPN
@@ -7146,7 +7146,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0345,Lille,Tony Sylva,15,,amarelo,ESPN
 2005-0345,Lille,Matthieu Chalmé,42,,amarelo,ESPN
 2005-0345,Bordeaux,Henrique,43,,amarelo,ESPN
-2005-0345,Bordeaux,Ulrich Rame,90,,amarelo,ESPN
+2005-0345,Bordeaux,Ulrich Ramé,90,,amarelo,ESPN
 2005-0347,Rennes,Stéphane M'bia,25,,amarelo,ESPN
 2005-0347,Rennes,Jimmy Briand,87,,amarelo,ESPN
 2005-0348,PSG,Bernard Mendy,9,,amarelo,ESPN
@@ -7171,7 +7171,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0353,Nantes,Aurélien Capoue,11,,amarelo,ESPN
 2005-0353,Monaco,Lucas Ademar Bernardi,41,,amarelo,ESPN
 2005-0353,Monaco,Maicon,51,,amarelo,ESPN
-2005-0353,Nantes,Frederic Da Rocha,90,,amarelo,ESPN
+2005-0353,Nantes,Frédéric Da Rocha,90,,amarelo,ESPN
 2005-0353,Monaco,Jaroslav Plasil,90,4,amarelo,ESPN
 2005-0355,Metz,Franck Béria,41,,amarelo,ESPN
 2005-0356,Bordeaux,Julien Faubert,23,,amarelo,ESPN
@@ -7182,7 +7182,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0359,Olympique de Marseille,Taye Ismaila Taiwo,50,,amarelo,ESPN
 2005-0359,Olympique de Marseille,Franck Ribéry,56,,amarelo,ESPN
 2005-0359,Auxerre,Jean-Pascal Mignot,59,,amarelo,ESPN
-2005-0359,Auxerre,Stephane Grichting,82,,amarelo,ESPN
+2005-0359,Auxerre,Stéphane Grichting,82,,amarelo,ESPN
 2005-0360,Rennes,Olivier Sorlin,43,,amarelo,ESPN
 2005-0360,Rennes,Stéphane M'bia,53,,amarelo,ESPN
 2005-0360,PSG,Stephane Pichot,62,,amarelo,ESPN
@@ -7190,12 +7190,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0362,Saint-Étienne,Didier Zokora,38,,amarelo,ESPN
 2005-0362,Rennes,Jimmy Briand,44,,amarelo,ESPN
 2005-0362,Rennes,Kim Källström,90,,amarelo,ESPN
-2005-0363,Nantes,Frederic Da Rocha,35,,amarelo,ESPN
+2005-0363,Nantes,Frédéric Da Rocha,35,,amarelo,ESPN
 2005-0363,Bordeaux,Fernando Menegazzo,45,,amarelo,ESPN
 2005-0363,Nantes,Franck Signorino,69,,amarelo,ESPN
 2005-0363,Nantes,Bocundji Ca,78,,amarelo,ESPN
 2005-0363,Nantes,Nicolas Savinaud,90,1,amarelo,ESPN
-2005-0364,Troyes,Gregory Paisley,18,,amarelo,ESPN
+2005-0364,Troyes,Grégory Paisley,18,,amarelo,ESPN
 2005-0364,Troyes,Blaise Kouassi,40,,amarelo,ESPN
 2005-0364,Sochaux,Araujo Dall'Igna Ilan,86,,amarelo,ESPN
 2005-0365,Lens,Alou Diarra,46,,amarelo,ESPN
@@ -7218,7 +7218,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0371,Ajaccio,Frederic Danjou,31,,amarelo,ESPN
 2005-0371,Saint-Étienne,Bafetimbi Gomis,43,,vermelho,ESPN
 2005-0371,Ajaccio,Xavier Collin,90,,amarelo,ESPN
-2005-0373,Nancy,Cedric Lecluse,31,,amarelo,ESPN
+2005-0373,Nancy,Cédric Lecluse,31,,amarelo,ESPN
 2005-0373,Nancy,Pape Malickou Diakhate,35,,amarelo,ESPN
 2005-0373,Nancy,Pascal Berenguer,42,,amarelo,ESPN
 2005-0373,Monaco,Diego Pérez,56,,amarelo,ESPN
@@ -7231,7 +7231,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0376,Olympique de Marseille,Wilson Oruma,71,,amarelo,ESPN
 2005-0377,Le Mans,Gregory Cerdan,42,,amarelo,ESPN
 2005-0378,Nantes,Bocundji Ca,18,,amarelo,ESPN
-2005-0378,Nantes,Frederic Da Rocha,30,,amarelo,ESPN
+2005-0378,Nantes,Frédéric Da Rocha,30,,amarelo,ESPN
 2005-0378,Nantes,Emerse Fae,45,2,amarelo,ESPN
 2005-0378,Lens,Benoît Assou-Ekotto,48,,amarelo,ESPN
 2005-0378,Nantes,Mauro Cetto,64,,amarelo,ESPN
@@ -7392,7 +7392,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0032,Nantes,Mauro Cetto,2,,amarelo,ESPN
 2006-0032,Nantes,Aurélien Capoue,62,,amarelo,ESPN
 2006-0032,Nantes,Mauro Cetto,78,,vermelho,ESPN
-2006-0032,Nantes,Frëdëric Da Rocha,88,,amarelo,ESPN
+2006-0032,Nantes,Frédéric Da Rocha,88,,amarelo,ESPN
 2006-0033,PSG,Pauleta,45,1,amarelo,ESPN
 2006-0033,PSG,Bonaventure Kalou,0,,amarelo,ESPN
 2006-0033,PSG,Bernard Mendy,52,,amarelo,ESPN
@@ -7867,7 +7867,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0146,Toulouse,Fodé Mansaré,82,,amarelo,ESPN
 2006-0146,Rennes,Mario Melchiot,89,,amarelo,ESPN
 2006-0147,Nantes,Jean-Jacques Pierre,23,,amarelo,ESPN
-2006-0147,Nantes,Frëdëric Da Rocha,28,,amarelo,ESPN
+2006-0147,Nantes,Frédéric Da Rocha,28,,amarelo,ESPN
 2006-0147,PSG,Bernard Mendy,31,,amarelo,ESPN
 2006-0147,Nantes,Kevin Das Neves,42,,amarelo,ESPN
 2006-0147,PSG,Mario Yepes,55,,amarelo,ESPN
@@ -8157,7 +8157,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0224,Le Mans,Daisuke Matsui,68,,amarelo,ESPN
 2006-0224,Lorient,André-Pierre Gignac,71,,amarelo,ESPN
 2006-0224,Lorient,Ulrich Le Pen,80,,amarelo,ESPN
-2006-0226,Nantes,Frëdëric Da Rocha,52,,amarelo,ESPN
+2006-0226,Nantes,Frédéric Da Rocha,52,,amarelo,ESPN
 2006-0226,Nantes,Milos Dimitrijevic,66,,amarelo,ESPN
 2006-0226,Lille,Yohan Cabaye,74,,amarelo,ESPN
 2006-0226,Nantes,Alioum Saïdou,77,,amarelo,ESPN
@@ -8195,7 +8195,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0233,Sedan,Mansour Boutabout,62,,vermelho,ESPN
 2006-0233,Sedan,Morgan Amalfitano,71,,amarelo,ESPN
 2006-0233,Le Mans,Ismaël Bangoura,75,,amarelo,ESPN
-2006-0233,Le Mans,Tulio de Melo,84,,amarelo,ESPN
+2006-0233,Le Mans,Túlio de Melo,84,,amarelo,ESPN
 2006-0234,Troyes,Cédric Barbosa,28,,amarelo,ESPN
 2006-0234,Troyes,Blaise Matuidi,36,,amarelo,ESPN
 2006-0234,Troyes,Benjamin Nivet,84,,amarelo,ESPN
@@ -8442,7 +8442,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0302,Nantes,Luigi Pieroni,88,,amarelo,ESPN
 2006-0303,Nice,Drissa Diakité,77,,amarelo,ESPN
 2006-0304,Le Mans,Mamadou Samassa,62,,amarelo,ESPN
-2006-0304,Le Mans,Tulio de Melo,85,,amarelo,ESPN
+2006-0304,Le Mans,Túlio de Melo,85,,amarelo,ESPN
 2006-0305,Lens,Seydou Keita,22,,amarelo,ESPN
 2006-0305,Lens,Adama Coulibaly,55,,amarelo,ESPN
 2006-0305,Rennes,Olivier Sorlin,90,4,amarelo,ESPN
@@ -8739,7 +8739,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0014,Lorient,Oscar Ewolo,32,,amarelo,ESPN
 2007-0014,Monaco,Flavio Roma,74,,amarelo,ESPN
 2007-0014,Lorient,Fabien Audard,90,2,amarelo,ESPN
-2007-0015,Le Mans,Tulio de Melo,22,,amarelo,ESPN
+2007-0015,Le Mans,Túlio de Melo,22,,amarelo,ESPN
 2007-0015,Sochaux,Stéphane Dalmat,56,,amarelo,ESPN
 2007-0016,Strasbourg,Renaud Cohade,36,,amarelo,ESPN
 2007-0016,Nice,Florent Balmont,37,,amarelo,ESPN
@@ -8763,7 +8763,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0021,Metz,Cheikh Gueye,90,,amarelo,ESPN
 2007-0022,Bordeaux,Ulrich Ramé,23,,vermelho,ESPN
 2007-0022,Le Mans,Mamadou Samassa,33,,amarelo,ESPN
-2007-0022,Le Mans,Tulio de Melo,45,,amarelo,ESPN
+2007-0022,Le Mans,Túlio de Melo,45,,amarelo,ESPN
 2007-0022,Le Mans,Martin Douillard,79,,amarelo,ESPN
 2007-0023,Sochaux,Stephane Pichot,45,1,amarelo,ESPN
 2007-0023,Lille,Emra Tahirovic,87,,amarelo,ESPN
@@ -8997,7 +8997,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0085,Bordeaux,Matthieu Chalmé,53,,amarelo,ESPN
 2007-0085,PSG,Pauleta,71,,amarelo,ESPN
 2007-0085,PSG,Jérôme Rothen,86,,amarelo,ESPN
-2007-0086,Sochaux,Beli-Moumouni Dagano,6,,amarelo,ESPN
+2007-0086,Sochaux,Beli Moumouni Dagano,6,,amarelo,ESPN
 2007-0086,Rennes,Olivier Thomert,26,,amarelo,ESPN
 2007-0086,Sochaux,Guirane N'Daw,30,,amarelo,ESPN
 2007-0086,Rennes,Sylvain Marveaux,44,,amarelo,ESPN
@@ -10279,7 +10279,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0052,Valenciennes,José Saez,32,,amarelo,ESPN
 2008-0052,Valenciennes,Milan Bisevac,39,,amarelo,ESPN
 2008-0052,Nantes,Ricardo Faty,47,,amarelo,ESPN
-2008-0052,Nantes,Frëdëric Da Rocha,65,,amarelo,ESPN
+2008-0052,Nantes,Frédéric Da Rocha,65,,amarelo,ESPN
 2008-0053,Bordeaux,Marouane Chamakh,44,,amarelo,ESPN
 2008-0053,Bordeaux,Alou Diarra,44,,amarelo,ESPN
 2008-0053,Grenoble,Albert Baning,48,,amarelo,ESPN
@@ -10328,7 +10328,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0066,Caen,Reynald Lemaître,36,,amarelo,ESPN
 2008-0066,Nantes,Ricardo Faty,42,,amarelo,ESPN
 2008-0066,Nantes,Jean-Jacques Pierre,45,,amarelo,ESPN
-2008-0066,Nantes,Frëdëric Da Rocha,84,,amarelo,ESPN
+2008-0066,Nantes,Frédéric Da Rocha,84,,amarelo,ESPN
 2008-0066,Caen,Nicolas Florentin,84,,amarelo,ESPN
 2008-0067,Rennes,Kader Mangane,9,,amarelo,ESPN
 2008-0067,Rennes,Fabien Lemoine,18,,amarelo,ESPN
@@ -10590,7 +10590,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0149,Nancy,Alfred N'Diaye,40,,amarelo,ESPN
 2008-0149,Nancy,Jonathan Brison,71,,amarelo,ESPN
 2008-0149,Nantes,Loic Guillon,83,,amarelo,ESPN
-2008-0149,Nantes,Frëdëric Da Rocha,85,,amarelo,ESPN
+2008-0149,Nantes,Frédéric Da Rocha,85,,amarelo,ESPN
 2008-0150,Lille,Eden Hazard,31,,amarelo,ESPN
 2008-0150,Olympique de Marseille,Elamin Erbate,36,,amarelo,ESPN
 2008-0150,Lille,Émerson Conceição,57,,amarelo,ESPN
@@ -10732,7 +10732,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0183,Sochaux,Bojan Jokic,44,,amarelo,ESPN
 2008-0183,Sochaux,Michael Isabey,74,,amarelo,ESPN
 2008-0183,Sochaux,Mevlut Erdinç,77,,amarelo,ESPN
-2008-0183,Nantes,Frëdëric Da Rocha,77,,amarelo,ESPN
+2008-0183,Nantes,Frédéric Da Rocha,77,,amarelo,ESPN
 2008-0183,Sochaux,Rabiu Afolabi,86,,amarelo,ESPN
 2008-0184,Le Mans,Cyriaque Louvion,28,,amarelo,ESPN
 2008-0184,Grenoble,Alaixys Romao,30,,amarelo,ESPN
@@ -10830,7 +10830,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0211,Nantes,Jean-Jacques Pierre,27,,amarelo,ESPN
 2008-0211,Le Mans,Gregory Cerdan,63,,amarelo,ESPN
 2008-0211,Nantes,Ricardo Faty,71,,amarelo,ESPN
-2008-0211,Nantes,Frëdëric Da Rocha,71,,amarelo,ESPN
+2008-0211,Nantes,Frédéric Da Rocha,71,,amarelo,ESPN
 2008-0211,Le Mans,Gervinho,73,,amarelo,ESPN
 2008-0211,Nantes,Rémi Maréval,81,,amarelo,ESPN
 2008-0211,Le Mans,Sabeur Ben Frej,85,,amarelo,ESPN
@@ -10953,7 +10953,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0242,Lorient,Yann Jouffre,43,,amarelo,ESPN
 2008-0242,Lorient,Hamed Namouchi,72,,amarelo,ESPN
 2008-0243,Caen,Jérémy Sorbon,27,,amarelo,ESPN
-2008-0243,Nantes,Frëdëric Da Rocha,39,,amarelo,ESPN
+2008-0243,Nantes,Frédéric Da Rocha,39,,amarelo,ESPN
 2008-0243,Caen,Florian Boucansaud,42,,amarelo,ESPN
 2008-0243,Nantes,Jean-Jacques Pierre,61,,amarelo,ESPN
 2008-0243,Caen,Pablo Barzola,66,,amarelo,ESPN
@@ -11116,7 +11116,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0285,Caen,Gregory Leca,72,,amarelo,ESPN
 2008-0285,Caen,Gregory Leca,82,,vermelho,ESPN
 2008-0286,Nantes,William Vainqueur,34,,amarelo,ESPN
-2008-0286,Nantes,Frëdëric Da Rocha,48,,amarelo,ESPN
+2008-0286,Nantes,Frédéric Da Rocha,48,,amarelo,ESPN
 2008-0287,Rennes,Kader Mangane,25,,vermelho,ESPN
 2008-0287,Valenciennes,Carlos Sánchez,58,,vermelho,ESPN
 2008-0287,Rennes,Rod Fanni,60,,amarelo,ESPN
@@ -11255,7 +11255,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0323,Nantes,Mamadou Bagayoko,34,,amarelo,ESPN
 2008-0323,Nancy,Alfred N'Diaye,44,,amarelo,ESPN
 2008-0323,Nantes,William Vainqueur,60,,amarelo,ESPN
-2008-0323,Nantes,Frëdëric Da Rocha,67,,amarelo,ESPN
+2008-0323,Nantes,Frédéric Da Rocha,67,,amarelo,ESPN
 2008-0323,Nantes,Rémi Maréval,70,,amarelo,ESPN
 2008-0324,Valenciennes,Rafael Schmitz,25,,amarelo,ESPN
 2008-0324,Sochaux,Teddy Richert,53,,vermelho,ESPN
@@ -11663,7 +11663,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0056,Montpellier,Mapou Yanga-Mbiwa,90,2,amarelo,ESPN
 2009-0057,Boulogne,Damien Marcq,22,,amarelo,ESPN
 2009-0057,Bordeaux,Fernando,26,,amarelo,ESPN
-2009-0057,Boulogne,Frëdëric Da Rocha,77,,amarelo,ESPN
+2009-0057,Boulogne,Frédéric Da Rocha,77,,amarelo,ESPN
 2009-0057,Bordeaux,Matthieu Chalmé,77,,amarelo,ESPN
 2009-0058,Lyon,François Clerc,21,,amarelo,ESPN
 2009-0058,PSG,Clément Chantôme,70,,amarelo,ESPN
@@ -12271,7 +12271,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0211,Nancy,Mickaël Chrétien,64,,amarelo,ESPN
 2009-0212,Bordeaux,Marouane Chamakh,23,,amarelo,ESPN
 2009-0212,Boulogne,Olivier Kapo,26,,amarelo,ESPN
-2009-0212,Boulogne,Frëdëric Da Rocha,29,,amarelo,ESPN
+2009-0212,Boulogne,Frédéric Da Rocha,29,,amarelo,ESPN
 2009-0212,Bordeaux,Marc Planus,77,,amarelo,ESPN
 2009-0212,Boulogne,Olubayo Adefemi,80,,amarelo,ESPN
 2009-0212,Boulogne,Damien Marcq,88,,amarelo,ESPN
@@ -12624,7 +12624,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0305,Lens,Sèrge Aurier,72,,amarelo,ESPN
 2009-0305,Olympique de Marseille,Stéphane M'bia,75,,vermelho,ESPN
 2009-0306,Toulouse,André-Pierre Gignac,28,,amarelo,ESPN
-2009-0306,Boulogne,Frëdëric Da Rocha,31,,amarelo,ESPN
+2009-0306,Boulogne,Frédéric Da Rocha,31,,amarelo,ESPN
 2009-0306,Toulouse,Mathieu Berson,66,,amarelo,ESPN
 2009-0306,Boulogne,Olivier Kapo,79,,amarelo,ESPN
 2009-0307,Sochaux,Boukary Dramé,56,,amarelo,ESPN
@@ -16044,7 +16044,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0054,PSG,Mamadou Sakho,33,,amarelo,ESPN
 2012-0054,Bastia,Yannick Cahuzac,33,,amarelo,ESPN
 2012-0054,Bastia,Sambou Yatabaré,43,,amarelo,ESPN
-2012-0054,PSG,Zlatan Ibrahimovic,44,,amarelo,ESPN
+2012-0054,PSG,Zlatan Ibrahimović,44,,amarelo,ESPN
 2012-0054,PSG,Gregory van der Wiel,55,,amarelo,ESPN
 2012-0054,PSG,Nenê,84,,amarelo,ESPN
 2012-0055,Valenciennes,Rudy Mater,4,,amarelo,ESPN
@@ -16226,7 +16226,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0102,Nancy,Salif Sané,90,,amarelo,ESPN
 2012-0103,PSG,Gregory van der Wiel,25,,amarelo,ESPN
 2012-0103,Saint-Étienne,Josuha Guilavogui,44,,amarelo,ESPN
-2012-0103,PSG,Zlatan Ibrahimovic,70,,vermelho,ESPN
+2012-0103,PSG,Zlatan Ibrahimović,70,,vermelho,ESPN
 2012-0103,PSG,Mohamed Sissoko,77,,amarelo,ESPN
 2012-0103,PSG,Jérémy Ménez,87,,amarelo,ESPN
 2012-0103,PSG,Mamadou Sakho,90,1,amarelo,ESPN
@@ -16391,7 +16391,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0145,Nice,Jérémy Pied,27,,amarelo,ESPN
 2012-0145,PSG,Sylvain Armand,32,,amarelo,ESPN
 2012-0145,PSG,Blaise Matuidi,48,,amarelo,ESPN
-2012-0145,PSG,Zlatan Ibrahimovic,90,2,amarelo,ESPN
+2012-0145,PSG,Zlatan Ibrahimović,90,2,amarelo,ESPN
 2012-0145,PSG,Blaise Matuidi,90,3,vermelho,ESPN
 2012-0146,Montpellier,Abdelhamid El Kaoutari,17,,amarelo,ESPN
 2012-0146,Lyon,Maxime Gonalons,23,,amarelo,ESPN
@@ -16528,7 +16528,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0180,PSG,Salvatore Sirigu,73,,amarelo,ESPN
 2012-0180,PSG,Jérémy Ménez,82,,amarelo,ESPN
 2012-0181,Brest,Abdoul Sissoko,34,,vermelho,ESPN
-2012-0181,PSG,Zlatan Ibrahimovic,40,,amarelo,ESPN
+2012-0181,PSG,Zlatan Ibrahimović,40,,amarelo,ESPN
 2012-0181,PSG,Salvatore Sirigu,67,,amarelo,ESPN
 2012-0181,Brest,Jonathan Ayité,84,,amarelo,ESPN
 2012-0182,Rennes,Romain Alessandrini,9,,amarelo,ESPN
@@ -16574,7 +16574,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0192,Ajaccio,Frédéric Samaritano,41,,amarelo,ESPN
 2012-0192,PSG,Thiago Motta,45,1,vermelho,ESPN
 2012-0192,Ajaccio,Andy Delort,73,,amarelo,ESPN
-2012-0192,PSG,Zlatan Ibrahimovic,89,,amarelo,ESPN
+2012-0192,PSG,Zlatan Ibrahimović,89,,amarelo,ESPN
 2012-0193,Lille,Marvin Martin,19,,amarelo,ESPN
 2012-0193,Nancy,Salif Sané,79,,amarelo,ESPN
 2012-0193,Nancy,Jordan Loties,85,,amarelo,ESPN
@@ -16751,7 +16751,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0247,Troyes,Jérémie Bréchet,45,1,amarelo,ESPN
 2012-0248,PSG,Marco Verratti,49,,amarelo,ESPN
 2012-0248,Sochaux,Sloan Privat,82,,amarelo,ESPN
-2012-0248,PSG,Zlatan Ibrahimovic,90,,amarelo,ESPN
+2012-0248,PSG,Zlatan Ibrahimović,90,,amarelo,ESPN
 2012-0249,Lyon,Samuel Umtiti,22,,amarelo,ESPN
 2012-0249,Bordeaux,Cédric Carrasso,88,,amarelo,ESPN
 2012-0250,Saint-Étienne,Yohan Mollo,69,,amarelo,ESPN
@@ -16849,7 +16849,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0274,Sochaux,Giovanni Sio,39,,amarelo,ESPN
 2012-0274,Évian,Betão,90,1,amarelo,ESPN
 2012-0275,Nancy,Benjamin Moukandjo,21,,amarelo,ESPN
-2012-0275,PSG,Zlatan Ibrahimovic,90,4,amarelo,ESPN
+2012-0275,PSG,Zlatan Ibrahimović,90,4,amarelo,ESPN
 2012-0276,Toulouse,Cheikh M'Bengue,6,,amarelo,ESPN
 2012-0276,Toulouse,Eden Ben Basat,39,,amarelo,ESPN
 2012-0276,Brest,Ahmed Kantari,43,,amarelo,ESPN
@@ -16892,7 +16892,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0289,PSG,Blaise Matuidi,90,,amarelo,ESPN
 2012-0289,Saint-Étienne,Brandão,90,,amarelo,ESPN
 2012-0290,Bordeaux,Henri Saivet,90,,amarelo,ESPN
-2012-0291,PSG,Zlatan Ibrahimovic,60,,amarelo,ESPN
+2012-0291,PSG,Zlatan Ibrahimović,60,,amarelo,ESPN
 2012-0291,Montpellier,Jonas Martin,70,,amarelo,ESPN
 2012-0292,Toulouse,Jonathan Zebina,73,,amarelo,ESPN
 2012-0292,Ajaccio,Paul Lasne,90,1,amarelo,ESPN
@@ -17020,7 +17020,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0324,Sochaux,Cédric Bakambu,87,,amarelo,ESPN
 2012-0325,PSG,Jérémy Ménez,24,,amarelo,ESPN
 2012-0325,Nice,Didier Digard,43,,amarelo,ESPN
-2012-0325,PSG,Zlatan Ibrahimovic,45,1,amarelo,ESPN
+2012-0325,PSG,Zlatan Ibrahimović,45,1,amarelo,ESPN
 2012-0325,Nice,Renato Civelli,45,1,amarelo,ESPN
 2012-0325,Nice,David Ospina,63,,vermelho,ESPN
 2012-0326,Bastia,Wahbi Khazri,9,,amarelo,ESPN
@@ -17111,7 +17111,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0349,Valenciennes,Gaëtan Bong,51,,amarelo,ESPN
 2012-0349,Valenciennes,Kenny Lala,53,,amarelo,ESPN
 2012-0349,PSG,Kevin Gameiro,77,,amarelo,ESPN
-2012-0349,PSG,Zlatan Ibrahimovic,90,4,amarelo,ESPN
+2012-0349,PSG,Zlatan Ibrahimović,90,4,amarelo,ESPN
 2012-0350,Rennes,Vincent Pajot,50,,amarelo,ESPN
 2012-0350,Rennes,Chris Mavinga,56,,vermelho,ESPN
 2012-0350,Nice,Dario Cvitanich,58,,amarelo,ESPN
@@ -17581,7 +17581,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0090,PSG,Marco Verratti,32,,amarelo,ESPN
 2013-0090,Olympique de Marseille,Rod Fanni,40,,amarelo,ESPN
 2013-0090,Olympique de Marseille,Dimitri Payet,56,,amarelo,ESPN
-2013-0090,PSG,Zlatan Ibrahimovic,76,,amarelo,ESPN
+2013-0090,PSG,Zlatan Ibrahimović,76,,amarelo,ESPN
 2013-0090,Olympique de Marseille,Alaixys Romao,80,,amarelo,ESPN
 2013-0090,PSG,Edinson Cavani,81,,amarelo,ESPN
 2013-0090,PSG,Maxwell,90,4,amarelo,ESPN
@@ -17804,7 +17804,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0148,Ajaccio,Cédric Hengbart,42,,amarelo,ESPN
 2013-0148,Ajaccio,Johan Cavalli,89,,amarelo,ESPN
 2013-0149,PSG,Javier Pastore,20,,amarelo,ESPN
-2013-0149,PSG,Zlatan Ibrahimovic,39,,amarelo,ESPN
+2013-0149,PSG,Zlatan Ibrahimović,39,,amarelo,ESPN
 2013-0149,Lyon,Rémy Vercoutre,40,,amarelo,ESPN
 2013-0149,Lyon,Miguel Lopes,53,,amarelo,ESPN
 2013-0149,Lyon,Henri Bedimo,70,,amarelo,ESPN
@@ -17847,7 +17847,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0163,Sochaux,Carlão,49,,amarelo,ESPN
 2013-0163,PSG,Alex,55,,amarelo,ESPN
 2013-0163,PSG,Edinson Cavani,83,,amarelo,ESPN
-2013-0163,PSG,Zlatan Ibrahimovic,83,,amarelo,ESPN
+2013-0163,PSG,Zlatan Ibrahimović,83,,amarelo,ESPN
 2013-0163,Sochaux,Mathieu Peybernes,85,,amarelo,ESPN
 2013-0164,Nice,Grégoire Puel,27,,amarelo,ESPN
 2013-0164,Reims,Gaetan Charbonnier,30,,amarelo,ESPN
@@ -17938,7 +17938,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0188,Bordeaux,Lamine Sané,40,,amarelo,ESPN
 2013-0188,Olympique de Marseille,Souleymane Diawara,55,,amarelo,ESPN
 2013-0188,Olympique de Marseille,Saber Khalifa,62,,amarelo,ESPN
-2013-0189,PSG,Zlatan Ibrahimovic,41,,amarelo,ESPN
+2013-0189,PSG,Zlatan Ibrahimović,41,,amarelo,ESPN
 2013-0189,Lille,Rio Mavuba,41,,amarelo,ESPN
 2013-0189,PSG,Lucas Digne,51,,amarelo,ESPN
 2013-0189,Lille,Florent Balmont,60,,amarelo,ESPN
@@ -17957,7 +17957,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0192,Ajaccio,Ricardo Faty,17,,amarelo,ESPN
 2013-0192,Ajaccio,Claude Dielna,34,,amarelo,ESPN
 2013-0192,PSG,Gregory van der Wiel,45,1,amarelo,ESPN
-2013-0192,PSG,Zlatan Ibrahimovic,68,,amarelo,ESPN
+2013-0192,PSG,Zlatan Ibrahimović,68,,amarelo,ESPN
 2013-0193,Saint-Étienne,Jérémy Clément,75,,amarelo,ESPN
 2013-0194,Toulouse,Uros Spajic,24,,vermelho,ESPN
 2013-0194,Bordeaux,Maxime Poundjé,34,,vermelho,ESPN
@@ -18219,7 +18219,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0274,Ajaccio,Joshua Nadeau,77,,amarelo,ESPN
 2013-0275,Bastia,Yannick Cahuzac,16,,amarelo,ESPN
 2013-0275,PSG,Alex,26,,amarelo,ESPN
-2013-0275,PSG,Zlatan Ibrahimovic,47,,amarelo,ESPN
+2013-0275,PSG,Zlatan Ibrahimović,47,,amarelo,ESPN
 2013-0275,PSG,Lucas Moura,63,,amarelo,ESPN
 2013-0275,Bastia,Fethi Harek,70,,amarelo,ESPN
 2013-0276,Toulouse,Issiaga Sylla,34,,amarelo,ESPN
@@ -18538,7 +18538,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0366,PSG,Lucas Digne,58,,amarelo,ESPN
 2013-0366,PSG,Marquinhos,61,,amarelo,ESPN
 2013-0366,Lille,Rio Mavuba,90,,amarelo,ESPN
-2013-0366,PSG,Zlatan Ibrahimovic,90,1,amarelo,ESPN
+2013-0366,PSG,Zlatan Ibrahimović,90,1,amarelo,ESPN
 2013-0367,Montpellier,Jonas Martin,25,,amarelo,ESPN
 2013-0367,Bastia,Sambou Yatabaré,81,,amarelo,ESPN
 2013-0368,Lyon,Mouhamadou Dabo,14,,vermelho,ESPN
@@ -19312,7 +19312,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0216,Saint-Étienne,Franck Tabanou,28,,amarelo,ESPN
 2014-0216,PSG,Lucas Moura,72,,amarelo,ESPN
 2014-0216,PSG,Thiago Motta,88,,amarelo,ESPN
-2014-0216,PSG,Zlatan Ibrahimovic,90,3,amarelo,ESPN
+2014-0216,PSG,Zlatan Ibrahimović,90,3,amarelo,ESPN
 2014-0217,Toulouse,Alexis Blin,57,,amarelo,ESPN
 2014-0217,Toulouse,Pavle Ninkov,61,,vermelho,ESPN
 2014-0217,Toulouse,Dragos Grigore,80,,amarelo,ESPN
@@ -19416,7 +19416,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0243,Lille,Rio Mavuba,45,3,amarelo,ESPN
 2014-0243,Nice,Alassane Pléa,69,,amarelo,ESPN
 2014-0243,Nice,Eric Bauthéac,70,,amarelo,ESPN
-2014-0244,PSG,Zlatan Ibrahimovic,2,,amarelo,ESPN
+2014-0244,PSG,Zlatan Ibrahimović,2,,amarelo,ESPN
 2014-0244,Caen,Damien Da Silva,36,,amarelo,ESPN
 2014-0244,Caen,Hervé Bazile,58,,amarelo,ESPN
 2014-0244,Caen,Jordan Adéoti,86,,amarelo,ESPN
@@ -19856,7 +19856,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0350,Lille,Simon Kjaer,69,,amarelo,ESPN
 2014-0350,Lille,Sofiane Boufal,78,,amarelo,ESPN
 2014-0350,Lens,Ahmed Kantari,81,,amarelo,ESPN
-2014-0351,PSG,Zlatan Ibrahimovic,30,,amarelo,ESPN
+2014-0351,PSG,Zlatan Ibrahimović,30,,amarelo,ESPN
 2014-0351,Guingamp,Younousse Sankharé,55,,amarelo,ESPN
 2014-0351,Guingamp,Reynald Lemaître,90,2,amarelo,ESPN
 2014-0352,Reims,David N'Gog,11,,amarelo,ESPN
@@ -20280,7 +20280,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0070,Lille,Eric Bauthéac,33,,amarelo,ESPN
 2015-0070,Lille,Rio Mavuba,39,,amarelo,ESPN
 2015-0071,Nantes,Ermir Lenjani,40,,amarelo,ESPN
-2015-0071,PSG,Zlatan Ibrahimovic,67,,amarelo,ESPN
+2015-0071,PSG,Zlatan Ibrahimović,67,,amarelo,ESPN
 2015-0071,Nantes,Oswaldo Vizcarrondo,69,,amarelo,ESPN
 2015-0072,Bordeaux,Clément Chantôme,26,,amarelo,ESPN
 2015-0072,Bordeaux,Pablo,71,,amarelo,ESPN

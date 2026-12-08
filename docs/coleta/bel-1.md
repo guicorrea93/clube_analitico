@@ -162,6 +162,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - tabela publicada x jogos (Wikipédia) — Club Brugge tabela [12, 5, 1, 6, 22, 21, 11] jogos [12, 5, 2, 5, 27, 21, 12]
 - tabela publicada x jogos (Wikipédia) — Union d'Ixelles tabela [12, 1, 0, 11, 5, 51, 2] jogos [12, 1, 0, 11, 5, 61, 2]
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (vitorias) difere em 2 posições (ex.: ['Racing Club de Bruxelles', 'Club Brugge'])
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Samuel Hickson ?
 
 ### 1896/97
 
@@ -171,6 +172,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - tabela publicada x jogos (RSSSF) — Léopold Club tabela [10, 4, 0, 6, 9, 28, 8] jogos [10, 4, 0, 6, 24, 33, 8]
 - tabela publicada x jogos (RSSSF) — Athletic & Running Club de Bruxelles tabela [10, 3, 1, 6, 25, 14, 7] jogos [10, 3, 1, 6, 25, 24, 7]
 - tabela publicada x jogos (RSSSF) — Sporting Club de Bruxelles tabela [10, 0, 0, 10, 2, 39, 0] jogos [10, 0, 0, 10, 2, 64, 0]
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Samuel Hickson ?
 
 ### 1897/98
 
@@ -183,6 +185,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - tabela publicada x jogos (Wikipédia) — Léopold Club tabela [8, 2, 4, 2, 17, 23, 8] jogos [7, 2, 3, 2, 15, 13, 7]
 - tabela publicada x jogos (Wikipédia) — Athletic & Running Club de Bruxelles tabela [8, 2, 2, 4, 11, 17, 6] jogos [8, 2, 1, 5, 11, 36, 5]
 - tabela publicada x jogos (Wikipédia) — Antwerp tabela [8, 1, 0, 7, 7, 31, 2] jogos [7, 1, 0, 6, 7, 29, 2]
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Frank König ?
 
 ### 1898/99
 
@@ -190,6 +193,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - nota da RSSSF: (no official final table known at this moment)
 - nota da RSSSF: (and uncertainty about participating teams)
 - nota da RSSSF: Skill FC Bruxelles was admitted to the league
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Frank König ?
 
 ### 1899/00
 
@@ -197,6 +201,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - nota da RSSSF: (no official final table known at this moment)
 - nota da RSSSF: For the new season there will be only one division
 - nota da RSSSF: Antwerp FC withdrew from the league, 3 new clubs were admitted
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Charles Atkinson ?
 
 ### 1900/01
 
@@ -216,11 +221,13 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - tabela publicada x jogos (Wikipédia) — RFC Liège tabela [16, 5, 3, 8, 21, 29, 13] jogos [16, 5, 3, 8, 22, 45, 13]
 - tabela publicada x jogos (Wikipédia) — CS Verviétois tabela [16, 6, 0, 10, 19, 43, 12] jogos [16, 6, 0, 10, 24, 49, 12]
 - tabela publicada x jogos (Wikipédia) — Club Brugge tabela [16, 2, 4, 10, 10, 45, 8] jogos [16, 2, 4, 10, 15, 45, 8]
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Herbert Potts 26
 
 ### 1901/02
 
 - temporada com dois grupos: sem a matriz de resultados, entram as tabelas da RSSSF (grupos e torneio final) e os jogos finais e de desempate listados nas notas
 - nota da RSSSF: Skill FC  Bruxelles withdrew
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Herbert Potts 16
 
 ### 1902/03
 
@@ -228,11 +235,13 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - nota da RSSSF: Olympia Club de Bruxelles and Daring Club de Bruxelles were admitted
 - nota da RSSSF: to the league
 - nota da RSSSF: Verviers FC changed their name in CS Verviétois
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Gustave Vanderstappen ?
 
 ### 1903/04
 
 - temporada com dois grupos: sem a matriz de resultados, entram as tabelas da RSSSF (grupos e torneio final) e os jogos finais e de desempate listados nas notas
 - nota da RSSSF: Olympia Club de Bruxelles withdrew, only one first division next season
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Gustave Vanderstappen 30
 
 ### 1904/05
 
@@ -253,6 +262,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - tabela publicada x jogos (Wikipédia) — Cercle Brugge tabela [19, 6, 3, 10, 33, 40, 15] jogos [19, 6, 3, 10, 33, 44, 15]
 - tabela publicada x jogos (Wikipédia) — Léopold Club tabela [19, 5, 2, 12, 35, 60, 12] jogos [20, 6, 2, 12, 40, 60, 14]
 - tabela publicada x jogos (Wikipédia) — Antwerp tabela [18, 4, 1, 13, 28, 56, 9] jogos [19, 4, 1, 14, 28, 57, 9]
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Robert De Veen ?
 
 ### 1905/06
 
@@ -260,6 +270,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - tabela publicada x jogos (RSSSF) — Cercle Brugge tabela [18, 4, 4, 10, 30, 45, 12] jogos [18, 4, 4, 10, 30, 47, 12]
 - tabela publicada x jogos (Wikipédia) — Léopold Club tabela [18, 7, 2, 9, 38, 52, 16] jogos [18, 7, 2, 9, 40, 52, 16]
 - tabela publicada x jogos (Wikipédia) — Cercle Brugge tabela [18, 4, 4, 10, 30, 45, 12] jogos [18, 4, 4, 10, 30, 47, 12]
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Robert De Veen 26
 
 ### 1906/07
 
@@ -271,6 +282,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - tabela publicada x jogos (Wikipédia) — Kortrijk tabela [18, 4, 2, 12, 29, 61, 10] jogos [18, 4, 2, 12, 29, 65, 10]
 - tabela publicada x jogos (Wikipédia) — RFC Liège tabela [18, 5, 0, 13, 25, 65, 10] jogos [18, 5, 0, 13, 25, 63, 10]
 - tabela publicada x jogos (Wikipédia) — CS Verviétois tabela [18, 3, 0, 15, 32, 77, 6] jogos [18, 3, 0, 15, 21, 77, 6]
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Maurice Vertongen 29
 
 ### 1907/08
 
@@ -283,6 +295,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - tabela publicada x jogos (Wikipédia) — Daring Club de Bruxelles tabela [18, 9, 0, 9, 58, 35, 18] jogos [18, 9, 0, 9, 58, 34, 18]
 - tabela publicada x jogos (Wikipédia) — Antwerp tabela [18, 8, 2, 8, 30, 42, 18] jogos [17, 8, 2, 7, 30, 42, 18]
 - tabela publicada x jogos (Wikipédia) — Cercle Brugge tabela [18, 2, 2, 14, 23, 57, 6] jogos [18, 2, 2, 14, 22, 57, 6]
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Maurice Vertongen 23
 
 ### 1908/09
 
@@ -295,6 +308,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - tabela publicada x jogos (Wikipédia) — Léopold Club tabela [22, 3, 5, 14, 30, 70, 11] jogos [22, 2, 6, 14, 30, 70, 10]
 - tabela publicada x jogos (Wikipédia) — Racing Gent tabela [22, 2, 3, 17, 19, 78, 7] jogos [22, 2, 4, 16, 19, 78, 8]
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (vitorias) difere em 4 posições (ex.: ['Cercle Brugge', 'Excelsior SC de Bruxelles'])
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Vahram Kevorkian 30
 
 ### 1909/10
 
@@ -302,6 +316,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - tabela publicada x jogos (RSSSF) — Kortrijk tabela [22, 3, 5, 14, 18, 62, 11] jogos [22, 3, 5, 14, 17, 62, 11]
 - tabela publicada x jogos (Wikipédia) — Excelsior SC de Bruxelles tabela [22, 8, 3, 11, 48, 44, 19] jogos [22, 8, 3, 11, 48, 43, 19]
 - tabela publicada x jogos (Wikipédia) — Kortrijk tabela [22, 3, 5, 14, 18, 62, 11] jogos [22, 3, 5, 14, 17, 62, 11]
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Maurice Vertongen 36
 
 ### 1910/11
 
@@ -315,6 +330,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - tabela publicada x jogos (Wikipédia) — Racing Club de Bruxelles tabela [22, 11, 2, 9, 52, 42, 24] jogos [22, 11, 2, 9, 52, 43, 24]
 - tabela publicada x jogos (Wikipédia) — Antwerp tabela [22, 9, 3, 10, 43, 46, 21] jogos [22, 9, 3, 10, 44, 46, 21]
 - tabela publicada x jogos (Wikipédia) — Racing Mechelen tabela [22, 8, 2, 12, 39, 59, 18] jogos [22, 8, 2, 12, 39, 56, 18]
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Alphonse Six 40
 
 ### 1911/12
 
@@ -329,12 +345,14 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - tabela publicada x jogos (Wikipédia) — Racing Mechelen tabela [22, 3, 7, 12, 22, 42, 13] jogos [22, 3, 7, 12, 24, 42, 13]
 - tabela publicada x jogos (Wikipédia) — Léopold Club tabela [22, 3, 4, 15, 24, 46, 10] jogos [22, 3, 4, 15, 23, 47, 10]
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (vitorias) difere em 2 posições (ex.: ['Club Brugge', 'Cercle Brugge'])
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Maurice Bunyan 35
 
 ### 1912/13
 
 - tabela publicada x jogos (RSSSF) — Standard Liège tabela [22, 6, 5, 11, 24, 66, 17] jogos [22, 6, 5, 11, 26, 64, 17]
 - tabela publicada x jogos (Wikipédia) — Standard Liège tabela [22, 6, 5, 11, 24, 66, 17] jogos [22, 6, 5, 11, 26, 64, 17]
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Union Saint-Gilloise', 'Daring Club de Bruxelles'])
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Sylva Brébart 31
 
 ### 1913/14
 
@@ -347,6 +365,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - tabela publicada x jogos (Wikipédia) — Standard Liège tabela [23, 6, 1, 16, 29, 53, 13] jogos [22, 6, 1, 15, 21, 55, 13]
 - tabela publicada x jogos (Wikipédia) — Léopold Club tabela [22, 4, 1, 17, 31, 63, 9] jogos [22, 4, 1, 17, 32, 70, 9]
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (vitorias) difere em 2 posições (ex.: ['Gent', 'Standard Liège'])
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Maurice Bunyan 28
 
 ### 1919/20
 
@@ -354,10 +373,11 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - tabela publicada x jogos (RSSSF) — Gent tabela [22, 3, 4, 15, 28, 68, 10] jogos [22, 3, 4, 15, 28, 67, 10]
 - tabela publicada x jogos (Wikipédia) — Beerschot VAC tabela [22, 11, 3, 8, 44, 34, 25] jogos [22, 11, 3, 8, 44, 35, 25]
 - tabela publicada x jogos (Wikipédia) — Gent tabela [22, 3, 4, 15, 28, 68, 10] jogos [22, 3, 4, 15, 28, 67, 10]
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Honoré Vlamynck 26
 
 ### 1920/21
 
-- sem ocorrências
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Ivan Thys 23
 
 ### 1921/22
 
@@ -366,25 +386,29 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - tabela publicada x jogos (Wikipédia) — Daring Club de Bruxelles tabela [26, 10, 6, 10, 28, 32, 26] jogos [26, 10, 5, 11, 28, 31, 25]
 - tabela publicada x jogos (Wikipédia) — Club Brugge tabela [26, 8, 8, 10, 38, 42, 24] jogos [26, 9, 7, 10, 39, 42, 25]
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (vitorias) difere em 2 posições (ex.: ['CS Verviétois', 'Gent'])
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Ivan Thys 21
 
 ### 1922/23
 
 - tabela publicada x jogos (RSSSF) — Club Brugge tabela [26, 9, 6, 11, 47, 54, 24] jogos [26, 9, 5, 12, 47, 54, 23]
 - tabela publicada x jogos (Wikipédia) — Club Brugge tabela [26, 9, 6, 11, 47, 54, 24] jogos [26, 9, 5, 12, 47, 54, 23]
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Achille Meyskens 24
 
 ### 1923/24
 
 - tabela publicada x jogos (RSSSF) — CS Verviétois tabela [26, 5, 5, 16, 23, 59, 15] jogos [26, 5, 5, 16, 28, 59, 15]
 - tabela publicada x jogos (Wikipédia) — CS Verviétois tabela [26, 5, 5, 16, 23, 59, 15] jogos [26, 5, 5, 16, 28, 59, 15]
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Charles Jooris 18
 
 ### 1924/25
 
 - tabela publicada x jogos (RSSSF) — Gent tabela [26, 7, 9, 10, 24, 33, 23] jogos [26, 7, 9, 10, 24, 38, 23]
 - tabela publicada x jogos (Wikipédia) — Gent tabela [26, 7, 9, 10, 24, 33, 23] jogos [26, 7, 9, 10, 24, 38, 23]
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Joseph Taeymans 20
 
 ### 1925/26
 
-- sem ocorrências
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Laurent Grimmonprez 28
 
 ### 1926/27
 
@@ -394,6 +418,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - tabela publicada x jogos (Wikipédia) — Racing Gent tabela [26, 9, 8, 9, 61, 59, 26] jogos [26, 9, 7, 10, 58, 57, 25]
 - tabela publicada x jogos (Wikipédia) — Gent tabela [26, 11, 4, 11, 56, 63, 26] jogos [26, 11, 5, 10, 59, 65, 27]
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (vitorias) difere em 2 posições (ex.: ['Racing Gent', 'Gent'])
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Lucien Fabry 28
 
 ### 1927/28
 
@@ -402,6 +427,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - tabela publicada x jogos (Wikipédia) — Club Brugge tabela [26, 9, 4, 13, 53, 58, 22] jogos [26, 9, 4, 13, 43, 59, 22]
 - tabela publicada x jogos (Wikipédia) — Racing Club de Bruxelles tabela [26, 8, 6, 12, 43, 59, 22] jogos [26, 8, 6, 12, 53, 58, 22]
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (vitorias) difere em 3 posições (ex.: ['Daring Club de Bruxelles', 'Club Brugge'])
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Raymond Braine 35
 
 ### 1928/29
 
@@ -409,22 +435,25 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - tabela publicada x jogos (RSSSF) — Racing Club de Bruxelles tabela [26, 9, 8, 9, 48, 41, 26] jogos [26, 10, 6, 10, 48, 44, 26]
 - tabela publicada x jogos (Wikipédia) — Berchem Sport tabela [26, 10, 6, 10, 48, 44, 26] jogos [26, 9, 8, 9, 48, 41, 26]
 - tabela publicada x jogos (Wikipédia) — Racing Club de Bruxelles tabela [26, 9, 8, 9, 48, 41, 26] jogos [26, 10, 6, 10, 48, 44, 26]
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Raymond Braine 30
 
 ### 1929/30
 
-- sem ocorrências
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Pierre De Vidts 26
 
 ### 1930/31
 
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (vitorias) difere em 2 posições (ex.: ['Standard Liège', 'Racing Mechelen'])
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Jacques Secretin 21, Joseph Van Beeck 21
 
 ### 1931/32
 
-- sem ocorrências
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Bernard Delmez 26
 
 ### 1932/33
 
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Racing Club de Bruxelles', 'Racing Mechelen'])
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Willy Ulens 26
 
 ### 1933/34
 
@@ -433,22 +462,26 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - tabela publicada x jogos (Wikipédia) — Lierse tabela [26, 14, 1, 11, 56, 57, 29] jogos [26, 13, 1, 12, 54, 59, 27]
 - tabela publicada x jogos (Wikipédia) — Cercle Brugge tabela [26, 9, 7, 10, 53, 50, 25] jogos [26, 10, 7, 9, 55, 48, 27]
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 6 posições (ex.: ['Lierse', 'Beerschot VAC'])
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Vital Van Landeghem 29
 
 ### 1934/35
 
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (vitorias) difere em 2 posições (ex.: ['Racing Mechelen', 'Berchem Sport'])
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Marius Mondelé 28
 
 ### 1935/36
 
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (vitorias) difere em 2 posições (ex.: ['Union Saint-Gilloise', 'Antwerp'])
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Flor Lambrechts 37
 
 ### 1936/37
 
-- sem ocorrências
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Jean Collet 22
 
 ### 1937/38
 
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 4 posições (ex.: ['Club Brugge', 'Gent'])
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Marius Mondelé 32
 
 ### 1938/39
 
@@ -457,10 +490,12 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - tabela publicada x jogos (Wikipédia) — RWD Molenbeek tabela [26, 8, 6, 12, 45, 64, 22] jogos [26, 7, 7, 12, 44, 64, 21]
 - tabela publicada x jogos (Wikipédia) — Club Brugge tabela [26, 6, 5, 15, 40, 64, 17] jogos [26, 6, 6, 14, 40, 63, 18]
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (vitorias) difere em 3 posições (ex.: ['RWD Molenbeek', 'Cercle Brugge'])
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Jozef Wagner 31
 
 ### 1941/42
 
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Anderlecht', 'Gent'])
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Bert De Cleyn 34
 
 ### 1942/43
 
@@ -468,6 +503,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - tabela publicada x jogos (RSSSF) — La Forestoise tabela [30, 9, 5, 16, 40, 92, 23] jogos [30, 9, 5, 16, 40, 93, 23]
 - tabela publicada x jogos (Wikipédia) — Tilleur tabela [30, 10, 9, 11, 52, 55, 29] jogos [30, 10, 9, 11, 53, 56, 29]
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 4 posições (ex.: ['Union Saint-Gilloise', 'Standard Liège'])
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Arthur Ceuleers 41, Jules Van Craen 41
 
 ### 1943/44
 
@@ -477,6 +513,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - tabela publicada x jogos (Wikipédia) — Standard Liège tabela [29, 9, 4, 16, 57, 87, 22] jogos [29, 9, 4, 16, 57, 88, 22]
 - tabela publicada x jogos (Wikipédia) — Tilleur tabela [30, 5, 8, 17, 36, 71, 18] jogos [30, 5, 8, 17, 35, 72, 18]
 - a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: fica a ordem da RSSSF
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Jan Goossens 34
 
 ### 1945/46
 
@@ -491,6 +528,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - tabela publicada x jogos (Wikipédia) — Racing Club de Bruxelles tabela [36, 16, 11, 9, 82, 69, 43] jogos [36, 15, 12, 9, 78, 68, 42]
 - tabela publicada x jogos (Wikipédia) — Gent tabela [35, 14, 6, 15, 64, 76, 34] jogos [36, 14, 6, 16, 64, 76, 34]
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 4 posições (ex.: ['Lyra', 'Standard Liège'])
+- gols do artilheiro Jef Mermans: RSSSF 38, Wikipédia 39 (fica a RSSSF)
 
 ### 1947/48
 
@@ -542,6 +580,8 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 
 - tabela publicada x jogos (RSSSF) — Olympic Charleroi tabela [30, 10, 11, 9, 47, 38, 31] jogos [30, 10, 11, 9, 47, 48, 31]
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Daring Club de Bruxelles', 'Beerschot VAC'])
+- artilheiro pela Wikipédia: em 2011 um torcedor mostrou que Jozef Mannaerts (KRC Mechelen) fez mais gols que Rik Coppens, e o título de artilheiro mudou de mãos (sporza.be, 06/12/2011, citado na Wikipédia); a RSSSF ainda dá Rik Coppens 23
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Jozef Mannaerts 25
 
 ### 1952/53
 
@@ -594,6 +634,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - tabela publicada x jogos (Wikipédia) — Union Saint-Gilloise tabela [30, 14, 8, 8, 61, 44, 36] jogos [30, 14, 8, 8, 61, 47, 36]
 - tabela publicada x jogos (Wikipédia) — Berchem Sport tabela [30, 8, 8, 14, 38, 52, 24] jogos [30, 8, 8, 14, 41, 52, 24]
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (media) difere em 2 posições (ex.: ['Sint-Truiden', 'Berchem Sport'])
+- artilheiro da RSSSF que a Wikipédia não traz: Jef van Gool 25 (Wikipédia: Jef Vliers 25)
 
 ### 1958/59
 
@@ -621,7 +662,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 
 ### 1962/63
 
-- sem ocorrências
+- gols do artilheiro Victor Wegria: RSSSF 24, Wikipédia 29 (fica a RSSSF)
 
 ### 1963/64
 
@@ -696,6 +737,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 ### 1976/77
 
 - placar diferente na matriz da Wikipédia — RFC Liège x Kortrijk: ogol 3-1; Wikipédia 2-1
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): François Van der Elst 21
 
 ### 1977/78
 
@@ -939,12 +981,14 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 ### 2014/15
 
 - placar diferente na ESPN — Lierse x Anderlecht (2014-09-13): ogol 2-2, ESPN 3-2
+- artilharia só na Wikipédia (a RSSSF não tem a temporada): Aleksandar Mitrović 20
 
 ### 2015/16
 
 - placar diferente na ESPN — Lokeren x Royal Excel Mouscron (2015-09-19): ogol 1-2, ESPN 0-1
 - placar diferente na ESPN — Genk x Royal Excel Mouscron (2015-10-23): ogol 0-4, ESPN 0-2
 - placar diferente na ESPN — Kortrijk x Anderlecht (2015-10-29): ogol 1-1, ESPN 0-1
+- gols do artilheiro Jérémy Perbet: RSSSF 20, Wikipédia 22 (fica a RSSSF)
 
 ### 2016/17
 
@@ -966,6 +1010,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - Sint-Truiden x Genk (2019-09-28): SUSP no ogol; fica 3-3 pela matriz da Wikipédia
 - Charleroi x KV Mechelen (2020-02-11): SUSP no ogol; fica 2-1 pela matriz da Wikipédia
 - tabela publicada x jogos (Wikipédia) — Sint-Truiden tabela [29, 9, 6, 14, 36, 53, 33] jogos [29, 9, 6, 14, 33, 50, 33]
+- artilheiro da RSSSF que a Wikipédia não traz: Jonathan David 18 (Wikipédia: Dieumerci Mbokani 18)
 
 ### 2020/21
 
@@ -975,12 +1020,14 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 
 - OH Leuven x KV Mechelen (2022-01-15): DA no ogol; fica 5-0 pela matriz da Wikipédia
 - Union Saint-Gilloise x Beerschot (2022-04-10): DA no ogol; fica 5-0 pela matriz da Wikipédia
+- gols do artilheiro Deniz Undav: RSSSF 25, Wikipédia 26 (fica a RSSSF)
 
 ### 2022/23
 
 - Standard Liège x Anderlecht (2022-10-23): DA no ogol; fica 5-0 pela matriz da Wikipédia
 - Charleroi x KV Mechelen (2022-11-12): AJ no ogol; fica 0-5 pela matriz da Wikipédia
 - placar diferente na matriz da Wikipédia — Genk x Seraing: ogol 4-0; Wikipédia 2-0; engsoccerdata 4-0; football-data 4-0
+- gols do artilheiro Hugo Cuypers: RSSSF 27, Wikipédia 24 (fica a RSSSF)
 
 ### 2023/24
 

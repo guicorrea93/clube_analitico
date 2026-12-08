@@ -113,7 +113,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0033,Atalanta,Alessandro Rinaldi,5,,amarelo,ESPN
 2001-0033,Verona,Leonardo Colucci,46,,amarelo,ESPN
 2001-0033,Atalanta,Daniele Berretta,51,,amarelo,ESPN
-2001-0034,Chievo,Luciano Siquera De Oliveira,13,,amarelo,ESPN
+2001-0034,Chievo,Luciano Siquera de Oliveira,13,,amarelo,ESPN
 2001-0034,Piacenza,Sergio Volpi,17,,amarelo,ESPN
 2001-0034,Chievo,Christian Manfredini,58,,amarelo,ESPN
 2001-0034,Piacenza,Francesco Matuzalem,60,,amarelo,ESPN
@@ -243,7 +243,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0067,Piacenza,Nicola Mora,15,,amarelo,ESPN
 2001-0067,Piacenza,Salvatore Miceli,59,,amarelo,ESPN
 2001-0067,Perugia,Fabio Bazzani,63,,amarelo,ESPN
-2001-0067,Piacenza,Dario Hubner,65,,amarelo,ESPN
+2001-0067,Piacenza,Dario Hübner,65,,amarelo,ESPN
 2001-0067,Piacenza,Salvatore Miceli,72,,vermelho,ESPN
 2001-0067,Piacenza,Francesco Statuto,82,,amarelo,ESPN
 2001-0067,Perugia,Fabio Gatti,83,,amarelo,ESPN
@@ -368,7 +368,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0087,Verona,Anthony Seric,37,,amarelo,ESPN
 2001-0087,Chievo,Paolo Foglio,42,,amarelo,ESPN
 2001-0087,Verona,Leonardo Colucci,49,,amarelo,ESPN
-2001-0087,Chievo,Luciano Siquera De Oliveira,55,,amarelo,ESPN
+2001-0087,Chievo,Luciano Siquera de Oliveira,55,,amarelo,ESPN
 2001-0087,Chievo,Massimo Marazzina,60,,vermelho,ESPN
 2001-0087,Verona,Alberto Gilardino,89,,amarelo,ESPN
 2001-0087,Verona,Marco Zanchi,90,,amarelo,ESPN
@@ -441,7 +441,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0100,Perugia,Andrea Mazza,68,,amarelo,ESPN
 2001-0101,Chievo,Bernardo Corradi,25,,amarelo,ESPN
 2001-0101,Chievo,Eugenio Corini,62,,amarelo,ESPN
-2001-0101,Chievo,Luciano Siquera De Oliveira,76,,amarelo,ESPN
+2001-0101,Chievo,Luciano Siquera de Oliveira,76,,amarelo,ESPN
 2001-0101,Chievo,Salvatore Lanna,90,,amarelo,ESPN
 2001-0102,Piacenza,Nicola Mora,36,,amarelo,ESPN
 2001-0102,Piacenza,Alessandro Lucarelli,62,,amarelo,ESPN
@@ -477,7 +477,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0109,Bologna,Renato Olive,20,,amarelo,ESPN
 2001-0109,Piacenza,Paolo Poggi,30,,amarelo,ESPN
 2001-0109,Bologna,Giulio Falcone,31,,amarelo,ESPN
-2001-0109,Piacenza,Dario Hubner,34,,amarelo,ESPN
+2001-0109,Piacenza,Dario Hübner,34,,amarelo,ESPN
 2001-0109,Bologna,Pierre Wome,61,,vermelho,ESPN
 2001-0110,Milan,Thomas Helveg,17,,amarelo,ESPN
 2001-0110,Milan,Alessandro Costacurta,51,,amarelo,ESPN
@@ -523,7 +523,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0118,Chievo,Eugenio Corini,25,,amarelo,ESPN
 2001-0118,Inter de Milão,Luigi Di Biagio,39,,amarelo,ESPN
 2001-0118,Inter de Milão,Iván Córdoba,74,,amarelo,ESPN
-2001-0118,Chievo,Luciano Siquera De Oliveira,74,,amarelo,ESPN
+2001-0118,Chievo,Luciano Siquera de Oliveira,74,,amarelo,ESPN
 2001-0119,Venezia,Stefano Bettarini,25,,amarelo,ESPN
 2001-0119,Venezia,Pablo García,49,,amarelo,ESPN
 2001-0119,Udinese,Andrea Sottil,50,,amarelo,ESPN
@@ -589,7 +589,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0135,Roma,Marco Delvecchio,42,,amarelo,ESPN
 2001-0135,Chievo,Eugenio Corini,43,,amarelo,ESPN
 2001-0135,Roma,Francesco Antonioli,53,,vermelho,ESPN
-2001-0135,Chievo,Luciano Siquera De Oliveira,79,,vermelho,ESPN
+2001-0135,Chievo,Luciano Siquera de Oliveira,79,,vermelho,ESPN
 2001-0135,Roma,Jonathan Zebina,85,,amarelo,ESPN
 2001-0136,Lazio,Alessandro Nesta,14,,amarelo,ESPN
 2001-0136,Lazio,Paulo Negro,20,,amarelo,ESPN
@@ -816,14 +816,14 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0187,Lazio,Karel Poborsky,90,,amarelo,ESPN
 2001-0188,Piacenza,Matteo Guardalben,26,,amarelo,ESPN
 2001-0188,Chievo,Fabio Moro,27,,amarelo,ESPN
-2001-0188,Piacenza,Dario Hubner,38,,amarelo,ESPN
+2001-0188,Piacenza,Dario Hübner,38,,amarelo,ESPN
 2001-0188,Chievo,Simone Perrotta,45,,amarelo,ESPN
 2001-0189,Perugia,Fabio Gatti,12,,amarelo,ESPN
 2001-0189,Perugia,Sean Sogliano,34,,amarelo,ESPN
 2001-0189,Udinese,Luis Helguera,76,,amarelo,ESPN
 2001-0189,Perugia,Fabio Bazzani,89,,amarelo,ESPN
 2001-0190,Udinese,Jorge Samuel Caballero,14,,amarelo,ESPN
-2001-0190,Chievo,Luciano Siquera De Oliveira,45,,amarelo,ESPN
+2001-0190,Chievo,Luciano Siquera de Oliveira,45,,amarelo,ESPN
 2001-0190,Udinese,Luigi Turci,60,,amarelo,ESPN
 2001-0190,Udinese,Hector Mauricio Pineda,71,,amarelo,ESPN
 2001-0190,Udinese,Luigi Turci,90,,vermelho,ESPN
@@ -1009,7 +1009,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0233,Chievo,Fabio Moro,39,,amarelo,ESPN
 2001-0233,Chievo,Cristiano Lupatelli,39,,amarelo,ESPN
 2001-0233,Chievo,Bernardo Corradi,42,,amarelo,ESPN
-2001-0233,Chievo,Luciano Siquera De Oliveira,75,,amarelo,ESPN
+2001-0233,Chievo,Luciano Siquera de Oliveira,75,,amarelo,ESPN
 2001-0234,Chievo,Nicola Legrottaglie,26,,amarelo,ESPN
 2001-0234,Parma,Matias Almeyda,55,,amarelo,ESPN
 2001-0234,Chievo,Eugenio Corini,75,,amarelo,ESPN
@@ -1069,7 +1069,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0248,Verona,Adrian Mutu,56,,amarelo,ESPN
 2001-0248,Verona,Carlo Teodorani,76,,amarelo,ESPN
 2001-0248,Chievo,Salvatore Lanna,80,,amarelo,ESPN
-2001-0248,Chievo,Luciano Siquera De Oliveira,87,,amarelo,ESPN
+2001-0248,Chievo,Luciano Siquera de Oliveira,87,,amarelo,ESPN
 2001-0248,Chievo,Fabio Moro,88,,vermelho,ESPN
 2001-0249,Roma,Cafu,21,,amarelo,ESPN
 2001-0249,Inter de Milão,Luigi Di Biagio,49,,amarelo,ESPN
@@ -1088,7 +1088,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0250,Udinese,David Di Michele,66,,amarelo,ESPN
 2001-0250,Udinese,Gennaro Scarlato,71,,vermelho,ESPN
 2001-0251,Piacenza,Carmine Gautieri,21,,amarelo,ESPN
-2001-0251,Piacenza,Dario Hubner,45,,amarelo,ESPN
+2001-0251,Piacenza,Dario Hübner,45,,amarelo,ESPN
 2001-0252,Fiorentina,Roberto Baronio,29,,amarelo,ESPN
 2001-0253,Parma,Alain Boghossian,63,,amarelo,ESPN
 2001-0253,Milan,Paolo Maldini,76,,amarelo,ESPN
@@ -1168,7 +1168,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0274,Torino,Stefano Fattori,34,,amarelo,ESPN
 2001-0274,Atalanta,Ousmane Dabo,37,,amarelo,ESPN
 2001-0275,Bologna,Salvatore Fresi,2,,amarelo,ESPN
-2001-0275,Piacenza,Dario Hubner,5,,amarelo,ESPN
+2001-0275,Piacenza,Dario Hübner,5,,amarelo,ESPN
 2001-0275,Piacenza,Gianluca Lamacchi,19,,amarelo,ESPN
 2001-0275,Bologna,Renato Olive,75,,amarelo,ESPN
 2001-0275,Bologna,Giulio Falcone,76,,amarelo,ESPN
@@ -1192,7 +1192,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0279,Chievo,Lorenzo D'Anna,5,,amarelo,ESPN
 2001-0279,Lecce,Alessandro Conticchio,22,,amarelo,ESPN
 2001-0279,Chievo,Simone Barone,36,,amarelo,ESPN
-2001-0279,Chievo,Luciano Siquera De Oliveira,80,,amarelo,ESPN
+2001-0279,Chievo,Luciano Siquera de Oliveira,80,,amarelo,ESPN
 2001-0280,Roma,Vincent Candela,51,,amarelo,ESPN
 2001-0281,Bologna,Salvatore Fresi,28,,amarelo,ESPN
 2001-0281,Bologna,Renato Olive,54,,amarelo,ESPN
@@ -1243,7 +1243,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0294,Milan,Thomas Helveg,79,,amarelo,ESPN
 2001-0295,Inter de Milão,Iván Córdoba,15,,amarelo,ESPN
 2001-0295,Inter de Milão,Vratislav Gresko,43,,amarelo,ESPN
-2001-0295,Piacenza,Dario Hubner,45,,amarelo,ESPN
+2001-0295,Piacenza,Dario Hübner,45,,amarelo,ESPN
 2001-0295,Piacenza,Vincenzo Sommese,49,,amarelo,ESPN
 2001-0295,Piacenza,Stefano Sacchetti,60,,amarelo,ESPN
 2001-0295,Piacenza,Vincenzo Sommese,68,,vermelho,ESPN
@@ -1343,7 +1343,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0021,Perugia,Rahman Rezaei,69,,amarelo,ESPN
 2002-0022,Bologna,Marco Zanchi,12,,amarelo,ESPN
 2002-0022,Bologna,Giulio Falcone,24,,amarelo,ESPN
-2002-0022,Piacenza,Dario Hubner,31,,amarelo,ESPN
+2002-0022,Piacenza,Dario Hübner,31,,amarelo,ESPN
 2002-0022,Piacenza,Luigi Riccio,55,,amarelo,ESPN
 2002-0022,Bologna,Renato Olive,57,,amarelo,ESPN
 2002-0022,Bologna,Giulio Falcone,78,,vermelho,ESPN
@@ -1406,7 +1406,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0035,Parma,Antonio Benarrivo,78,,amarelo,ESPN
 2002-0036,Inter de Milão,Luigi Di Biagio,42,,amarelo,ESPN
 2002-0036,Piacenza,Vittorio Tosto,44,,amarelo,ESPN
-2002-0036,Piacenza,Dario Hubner,57,,vermelho,ESPN
+2002-0036,Piacenza,Dario Hübner,57,,vermelho,ESPN
 2002-0037,Roma,Vincent Candela,6,,amarelo,ESPN
 2002-0037,Roma,Damiano Tommasi,45,,amarelo,ESPN
 2002-0037,Roma,Emerson Ferreira,46,,amarelo,ESPN
@@ -1553,7 +1553,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0069,Parma,Sabri Lamouchi,56,,amarelo,ESPN
 2002-0069,Parma,Paolo Cannavaro,58,,amarelo,ESPN
 2002-0069,Parma,Jenilson Junior,90,,amarelo,ESPN
-2002-0070,Piacenza,Dario Hubner,15,,amarelo,ESPN
+2002-0070,Piacenza,Dario Hübner,15,,amarelo,ESPN
 2002-0070,Piacenza,Amedeo Mangone,24,,amarelo,ESPN
 2002-0070,Piacenza,Giuseppe Cardone,40,,amarelo,ESPN
 2002-0070,Juventus,Emiliano Moretti,74,,amarelo,ESPN
@@ -1662,7 +1662,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0094,Udinese,Maurizio Bedin,90,,vermelho,ESPN
 2002-0095,Chievo,Daniel Andersson,14,,amarelo,ESPN
 2002-0095,Chievo,Nicola Legrottaglie,31,,amarelo,ESPN
-2002-0095,Empoli,Antonio Busce,41,,amarelo,ESPN
+2002-0095,Empoli,Antonio Buscé,41,,amarelo,ESPN
 2002-0095,Empoli,Gianluca Atzori,49,,amarelo,ESPN
 2002-0095,Chievo,Daniel Andersson,58,,vermelho,ESPN
 2002-0095,Chievo,Lorenzo D'Anna,61,,amarelo,ESPN
@@ -1753,7 +1753,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0115,Udinese,Giampiero Pinzi,10,,amarelo,ESPN
 2002-0115,Empoli,Vince Grella,22,,amarelo,ESPN
 2002-0115,Empoli,Stefano Lucchini,48,,amarelo,ESPN
-2002-0115,Empoli,Antonio Busce,58,,amarelo,ESPN
+2002-0115,Empoli,Antonio Buscé,58,,amarelo,ESPN
 2002-0115,Udinese,Vincenzo Iaquinta,90,,amarelo,ESPN
 2002-0116,Bologna,Gianluca Pagliuca,27,,amarelo,ESPN
 2002-0116,Bologna,Carlo Nervo,28,,amarelo,ESPN
@@ -2098,7 +2098,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0205,Juventus,Mauro Camoranesi,85,,amarelo,ESPN
 2002-0206,Piacenza,Davide Baiocco,52,,amarelo,ESPN
 2002-0206,Como,Stjepan Tomas,59,,amarelo,ESPN
-2002-0206,Piacenza,Dario Hubner,74,,amarelo,ESPN
+2002-0206,Piacenza,Dario Hübner,74,,amarelo,ESPN
 2002-0207,Reggina,Martin Jinarek,5,,amarelo,ESPN
 2002-0207,Reggina,Francesco Cozza,27,,amarelo,ESPN
 2002-0207,Udinese,Valerio Bertotto,45,,amarelo,ESPN
@@ -2227,7 +2227,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0242,Modena,Diomansy Kamara,37,,amarelo,ESPN
 2002-0242,Modena,Antonio Marasco,55,,amarelo,ESPN
 2002-0243,Empoli,Manuel Belleri,44,,amarelo,ESPN
-2002-0243,Empoli,Antonio Busce,47,,amarelo,ESPN
+2002-0243,Empoli,Antonio Buscé,47,,amarelo,ESPN
 2002-0244,Como,Riccardo Allegretti,19,,amarelo,ESPN
 2002-0244,Como,Nicola Corrent,30,,amarelo,ESPN
 2002-0244,Perugia,Fabio Grosso,73,,amarelo,ESPN
@@ -2868,7 +2868,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0103,Chievo,Stefano Morrone,38,,amarelo,ESPN
 2003-0103,Chievo,Fabio Moro,57,,amarelo,ESPN
 2003-0103,Roma,Alessandro Mancini,70,,amarelo,ESPN
-2003-0103,Chievo,Marco Malago,89,,amarelo,ESPN
+2003-0103,Chievo,Marco Malagò,89,,amarelo,ESPN
 2003-0104,Perugia,Emanuele Berrettoni,45,,amarelo,ESPN
 2003-0104,Inter de Milão,Javier Zanetti,45,,amarelo,ESPN
 2003-0104,Perugia,Giovanni Ignoffo,63,,amarelo,ESPN
@@ -2911,7 +2911,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0114,Brescia,Andrea Caracciolo,1,,amarelo,ESPN
 2003-0114,Brescia,Matteo Brighi,36,,amarelo,ESPN
 2003-0114,Brescia,Federico Agliardi,79,,amarelo,ESPN
-2003-0116,Chievo,Marco Malago,18,,amarelo,ESPN
+2003-0116,Chievo,Marco Malagò,18,,amarelo,ESPN
 2003-0116,Chievo,Luca Marchegiani,24,,amarelo,ESPN
 2003-0116,Chievo,Stefano Morrone,27,,amarelo,ESPN
 2003-0116,Reggina,Giandomenico Mesto,65,,amarelo,ESPN
@@ -2919,7 +2919,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0117,Empoli,Fabrizio Ficini,11,,amarelo,ESPN
 2003-0117,Empoli,Francesco Pratali,21,,amarelo,ESPN
 2003-0117,Empoli,Antonio Di Natale,23,,amarelo,ESPN
-2003-0117,Empoli,Antonio Busce,25,,amarelo,ESPN
+2003-0117,Empoli,Antonio Buscé,25,,amarelo,ESPN
 2003-0117,Empoli,Massimiliano Cappellini,43,,amarelo,ESPN
 2003-0117,Roma,Walter Samuel,63,,amarelo,ESPN
 2003-0117,Roma,Olivier Dacourt,90,,amarelo,ESPN
@@ -3015,7 +3015,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0139,Modena,Paolo Ponzo,60,,amarelo,ESPN
 2003-0139,Modena,Paolo Ponzo,66,,vermelho,ESPN
 2003-0140,Ancona,Marko Perovic,40,,amarelo,ESPN
-2003-0140,Empoli,Antonio Busce,43,,amarelo,ESPN
+2003-0140,Empoli,Antonio Buscé,43,,amarelo,ESPN
 2003-0140,Ancona,Salvatore Bruno,49,,amarelo,ESPN
 2003-0140,Ancona,Eusebio Di Francesco,72,,amarelo,ESPN
 2003-0141,Brescia,Federico Agliardi,10,,amarelo,ESPN
@@ -3091,7 +3091,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0157,Chievo,Simone Perrotta,34,,amarelo,ESPN
 2003-0157,Brescia,Luigi Di Biagio,55,,amarelo,ESPN
 2003-0157,Brescia,Francesco Matuzalem,65,,amarelo,ESPN
-2003-0157,Chievo,Marco Malago,68,,amarelo,ESPN
+2003-0157,Chievo,Marco Malagò,68,,amarelo,ESPN
 2003-0157,Chievo,Giuseppe Sculli,81,,amarelo,ESPN
 2003-0158,Empoli,Paolo Zanetti,72,,amarelo,ESPN
 2003-0159,Modena,Fabio Vignaroli,29,,amarelo,ESPN
@@ -3253,7 +3253,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0194,Brescia,Matteo Brighi,39,,amarelo,ESPN
 2003-0194,Lecce,Vincenzo Sicignano,45,,amarelo,ESPN
 2003-0195,Chievo,Roberto Baronio,26,,amarelo,ESPN
-2003-0195,Chievo,Marco Malago,57,,vermelho,ESPN
+2003-0195,Chievo,Marco Malagò,57,,vermelho,ESPN
 2003-0195,Chievo,Fabio Moro,87,,amarelo,ESPN
 2003-0196,Modena,Mauro Mayer,41,,amarelo,ESPN
 2003-0196,Empoli,Fabrizio Ficini,55,,amarelo,ESPN
@@ -3275,7 +3275,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0200,Udinese,Giampiero Pinzi,45,,amarelo,ESPN
 2003-0200,Empoli,Antonio Di Natale,61,,amarelo,ESPN
 2003-0200,Udinese,Valerio Bertotto,62,,amarelo,ESPN
-2003-0200,Empoli,Antonio Busce,63,,amarelo,ESPN
+2003-0200,Empoli,Antonio Buscé,63,,amarelo,ESPN
 2003-0200,Udinese,Dino Fava,84,,amarelo,ESPN
 2003-0201,Bologna,Samuele Dalla Bona,34,,amarelo,ESPN
 2003-0201,Bologna,Cristian Zaccardo,37,,amarelo,ESPN
@@ -3425,7 +3425,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0233,Bologna,Alessandro Gamberini,78,,amarelo,ESPN
 2003-0233,Lazio,Giuseppe Favalli,85,,amarelo,ESPN
 2003-0234,Chievo,Federico Cossato,70,,amarelo,ESPN
-2003-0234,Chievo,Marco Malago,86,,amarelo,ESPN
+2003-0234,Chievo,Marco Malagò,86,,amarelo,ESPN
 2003-0235,Lazio,Aparecido César,51,,amarelo,ESPN
 2003-0235,Lazio,Roberto Muzzi,54,,amarelo,ESPN
 2003-0235,Lazio,Giuliano Giannichedda,87,,amarelo,ESPN
@@ -3968,7 +3968,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0057,Inter de Milão,Andy Van der Meyde,37,,amarelo,ESPN
 2004-0057,Udinese,Giampiero Pinzi,53,,amarelo,ESPN
 2004-0057,Inter de Milão,Cristiano Zanetti,82,,amarelo,ESPN
-2004-0058,Chievo,Marco Malago,7,,amarelo,ESPN
+2004-0058,Chievo,Marco Malagò,7,,amarelo,ESPN
 2004-0058,Chievo,Simone Tiribocchi,10,,amarelo,ESPN
 2004-0058,Chievo,Simone Tiribocchi,35,,vermelho,ESPN
 2004-0059,Sampdoria,Fabio Bazzani,15,,amarelo,ESPN
@@ -4474,7 +4474,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0173,Atalanta,Andrea Lazzari,68,,amarelo,ESPN
 2004-0173,Atalanta,Andrea Lazzari,90,,vermelho,ESPN
 2004-0174,Bologna, Valentin Nastase,12,,amarelo,ESPN
-2004-0174,Chievo,Marco Malago,14,,amarelo,ESPN
+2004-0174,Chievo,Marco Malagò,14,,amarelo,ESPN
 2004-0174,Bologna,Federico Giunti,39,,amarelo,ESPN
 2004-0174,Bologna,Claudio Bellucci,68,,amarelo,ESPN
 2004-0174,Chievo,Matteo Brighi,80,,amarelo,ESPN
@@ -4530,7 +4530,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0186,Roma,Antonio Cassano,45,,amarelo,ESPN
 2004-0186,Chievo,Lorenzo D'Anna,71,,amarelo,ESPN
 2004-0186,Roma,Leandro Cufré,83,,amarelo,ESPN
-2004-0186,Chievo,Marco Malago,90,,amarelo,ESPN
+2004-0186,Chievo,Marco Malagò,90,,amarelo,ESPN
 2004-0187,Lazio,José Leonardo Talamonti,10,,amarelo,ESPN
 2004-0187,Lazio,Fabio Bazzani,15,,amarelo,ESPN
 2004-0187,Palermo FC,Giuseppe Biava,29,,amarelo,ESPN
@@ -4545,7 +4545,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0190,Atalanta,Luigi Sala,18,,amarelo,ESPN
 2004-0191,Bologna,Stefano Torrisi,30,,amarelo,ESPN
 2004-0191,Cagliari,Daniele Conti,89,,amarelo,ESPN
-2004-0192,Chievo,Marco Malago,30,,amarelo,ESPN
+2004-0192,Chievo,Marco Malagò,30,,amarelo,ESPN
 2004-0192,Chievo,Matteo Brighi,36,,amarelo,ESPN
 2004-0192,Chievo,Franco Semioli,45,,amarelo,ESPN
 2004-0192,Inter de Milão,Alvaro Recoba,55,,amarelo,ESPN
@@ -4778,7 +4778,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0240,Lecce,Samuele Dalla Bona,49,,amarelo,ESPN
 2004-0240,Chievo,Lorenzo D'Anna,55,,amarelo,ESPN
 2004-0240,Chievo,Fabio Moro,56,,amarelo,ESPN
-2004-0240,Chievo,Marco Malago,57,,amarelo,ESPN
+2004-0240,Chievo,Marco Malagò,57,,amarelo,ESPN
 2004-0241,Juventus,Emerson Ferreira,35,,amarelo,ESPN
 2004-0241,Messina,Marc Zoro,45,,amarelo,ESPN
 2004-0241,Messina,Alessandro Parisi,59,,amarelo,ESPN
@@ -4807,7 +4807,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0247,Lazio,Sebastiano Siviglia,37,,amarelo,ESPN
 2004-0247,Chievo,Fabio Moro,63,,amarelo,ESPN
 2004-0247,Lazio,Giuliano Giannichedda,64,,amarelo,ESPN
-2004-0247,Chievo,Marco Malago,74,,amarelo,ESPN
+2004-0247,Chievo,Marco Malagò,74,,amarelo,ESPN
 2004-0247,Lazio,Tommaso Rocchi,80,,amarelo,ESPN
 2004-0247,Chievo,Matteo Brighi,81,,vermelho,ESPN
 2004-0247,Chievo,Roberto Baronio,84,,vermelho,ESPN
@@ -5205,7 +5205,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0328,Cagliari,Alessandro Agostini,25,,amarelo,ESPN
 2004-0328,Cagliari,Massimo Gobbi,36,,amarelo,ESPN
 2004-0328,Cagliari,Francesco Bega,41,,amarelo,ESPN
-2004-0328,Chievo,Marco Malago,50,,amarelo,ESPN
+2004-0328,Chievo,Marco Malagò,50,,amarelo,ESPN
 2004-0328,Chievo,Fabio Moro,63,,amarelo,ESPN
 2004-0328,Chievo,Paolo Sammarco,80,,amarelo,ESPN
 2004-0329,Juventus,Alessio Tacchinardi,1,,amarelo,ESPN
@@ -5431,7 +5431,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0005,Treviso,Stefano Lorenzi,86,,amarelo,ESPN
 2005-0006,Juventus,Zlatan Ibrahimovic,13,,amarelo,ESPN
 2005-0006,Chievo,Paolo Sammarco,51,,amarelo,ESPN
-2005-0006,Chievo,Marco Malago,68,,amarelo,ESPN
+2005-0006,Chievo,Marco Malagò,68,,amarelo,ESPN
 2005-0007,Messina,Vito Jose Mamede,28,,amarelo,ESPN
 2005-0007,Lazio,Ousmane Dabo,69,,amarelo,ESPN
 2005-0007,Lazio,Massimo Oddo,89,,amarelo,ESPN
@@ -5748,7 +5748,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0086,Juventus,Gianluca Zambrotta,50,,amarelo,ESPN
 2005-0087,Chievo,Paolo Sammarco,25,,amarelo,ESPN
 2005-0087,Lazio,Ousmane Dabo,37,,amarelo,ESPN
-2005-0087,Chievo,Marco Malago,58,,amarelo,ESPN
+2005-0087,Chievo,Marco Malagò,58,,amarelo,ESPN
 2005-0087,Lazio,Paolo Di Canio,90,,amarelo,ESPN
 2005-0088,Messina,Vito Jose Mamede,31,,amarelo,ESPN
 2005-0088,Parma,Vince Grella,33,,amarelo,ESPN
@@ -5871,7 +5871,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0113,Milan,Manuel Rui Costa,85,,amarelo,ESPN
 2005-0114,Livorno,Jorge Vargas,24,,amarelo,ESPN
 2005-0114,Livorno,Stefano Morrone,50,,amarelo,ESPN
-2005-0114,Empoli,Antonio Busce,61,,amarelo,ESPN
+2005-0114,Empoli,Antonio Buscé,61,,amarelo,ESPN
 2005-0114,Livorno,David Balleri,86,,amarelo,ESPN
 2005-0115,Ascoli,Massimo Paci,27,,amarelo,ESPN
 2005-0115,Ascoli,Roberto Guana,56,,amarelo,ESPN
@@ -5906,7 +5906,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0122,Chievo,Lorenzo D'Anna,30,,amarelo,ESPN
 2005-0122,Livorno,Cristiano Lucarelli,31,,amarelo,ESPN
 2005-0122,Livorno,Dario Passoni,59,,amarelo,ESPN
-2005-0122,Chievo,Marco Malago,90,2,amarelo,ESPN
+2005-0122,Chievo,Marco Malagò,90,2,amarelo,ESPN
 2005-0123,Messina,Giuseppe Sculli,18,,amarelo,ESPN
 2005-0123,Inter de Milão,Giuseppe Favalli,18,,amarelo,ESPN
 2005-0123,Messina,Gaetano D'Agostino,72,,amarelo,ESPN
@@ -5938,7 +5938,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0129,Juventus,Pavel Nedved,75,,amarelo,ESPN
 2005-0130,Parma,Jorge Bolano,46,,amarelo,ESPN
 2005-0130,Parma,Bernardo Corradi,50,,amarelo,ESPN
-2005-0131,Chievo,Marco Malago,46,,amarelo,ESPN
+2005-0131,Chievo,Marco Malagò,46,,amarelo,ESPN
 2005-0131,Milan,Dario Simic,52,,amarelo,ESPN
 2005-0131,Milan,Marek Jankulovski,64,,amarelo,ESPN
 2005-0131,Milan,Alessandro Nesta,69,,amarelo,ESPN
@@ -6163,7 +6163,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0182,Sampdoria,Luigi Sala,63,,amarelo,ESPN
 2005-0183,Fiorentina,Luis Antonio Garces Jimenez,12,,amarelo,ESPN
 2005-0183,Chievo,Giuseppe Scurto,18,,amarelo,ESPN
-2005-0183,Chievo,Marco Malago,63,,amarelo,ESPN
+2005-0183,Chievo,Marco Malagò,63,,amarelo,ESPN
 2005-0183,Fiorentina,Luca Toni,82,,amarelo,ESPN
 2005-0183,Chievo,Andrea Zanchetta,88,,amarelo,ESPN
 2005-0184,Livorno,Diego De Ascentis,56,,amarelo,ESPN
@@ -7057,7 +7057,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0001,Fiorentina,Luca Toni,69,,amarelo,ESPN
 2006-0001,Fiorentina,Marco Donadel,81,,amarelo,ESPN
 2006-0001,Fiorentina,Manuel Pasqual,88,,amarelo,ESPN
-2006-0001,Inter de Milão,Zlatan Ibrahimovic,90,4,amarelo,ESPN
+2006-0001,Inter de Milão,Zlatan Ibrahimović,90,4,amarelo,ESPN
 2006-0002,Livorno,Samuel Kuffour,21,,amarelo,ESPN
 2006-0002,Roma,Max Tonetto,46,,amarelo,ESPN
 2006-0002,Livorno,David Balleri,60,,amarelo,ESPN
@@ -7644,9 +7644,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0108,Inter de Milão,Patrick Vieira,38,,amarelo,ESPN
 2006-0108,Inter de Milão,Olivier Dacourt,85,,amarelo,ESPN
 2006-0108,Parma,Fernando Couto,86,,amarelo,ESPN
-2006-0108,Inter de Milão,Zlatan Ibrahimovic,89,,amarelo,ESPN
+2006-0108,Inter de Milão,Zlatan Ibrahimović,89,,amarelo,ESPN
 2006-0108,Parma,Ferdinand Coly,89,,amarelo,ESPN
-2006-0108,Inter de Milão,Zlatan Ibrahimovic,90,4,vermelho,ESPN
+2006-0108,Inter de Milão,Zlatan Ibrahimović,90,4,vermelho,ESPN
 2006-0109,Sampdoria,Sergio Volpi,13,,amarelo,ESPN
 2006-0109,Chievo,Federico Cossato,35,,amarelo,ESPN
 2006-0109,Sampdoria,Mirko Pieri,41,,amarelo,ESPN
@@ -7827,7 +7827,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0147,Fiorentina,Dario Dainelli,62,,amarelo,ESPN
 2006-0147,Chievo,Michele Marcolini,82,,amarelo,ESPN
 2006-0147,Chievo,Victor Obinna,88,,amarelo,ESPN
-2006-0148,Inter de Milão,Zlatan Ibrahimovic,9,,amarelo,ESPN
+2006-0148,Inter de Milão,Zlatan Ibrahimović,9,,amarelo,ESPN
 2006-0148,Empoli,Andrea Raggi,17,,amarelo,ESPN
 2006-0148,Empoli,Luca Saudati,27,,amarelo,ESPN
 2006-0148,Inter de Milão,Dejan Stankovic,68,,amarelo,ESPN
@@ -7937,8 +7937,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0165,Siena,Tomas Locatelli,75,,amarelo,ESPN
 2006-0165,Empoli,Francesco Pratali,80,,amarelo,ESPN
 2006-0165,Empoli,Daniele Adani,83,,amarelo,ESPN
-2006-0166,Inter de Milão,Zlatan Ibrahimovic,24,,amarelo,ESPN
-2006-0166,Inter de Milão,Zlatan Ibrahimovic,45,2,vermelho,ESPN
+2006-0166,Inter de Milão,Zlatan Ibrahimović,24,,amarelo,ESPN
+2006-0166,Inter de Milão,Zlatan Ibrahimović,45,2,vermelho,ESPN
 2006-0166,Lazio,Gaby Mudingayi,50,,amarelo,ESPN
 2006-0166,Inter de Milão,Marco Materazzi,53,,amarelo,ESPN
 2006-0166,Lazio,Massimo Oddo,72,,amarelo,ESPN
@@ -8431,7 +8431,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0267,Livorno,Alessandro Grandoni,40,,amarelo,ESPN
 2006-0267,Empoli,Andrea Raggi,90,1,amarelo,ESPN
 2006-0267,Empoli,Luca Saudati,90,2,amarelo,ESPN
-2006-0268,Inter de Milão,Zlatan Ibrahimovic,30,,amarelo,ESPN
+2006-0268,Inter de Milão,Zlatan Ibrahimović,30,,amarelo,ESPN
 2006-0268,Inter de Milão,Walter Samuel,71,,amarelo,ESPN
 2006-0268,Milan,Andrea Pirlo,72,,amarelo,ESPN
 2006-0268,Inter de Milão,Iván Córdoba,86,,amarelo,ESPN
@@ -8470,7 +8470,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0276,Inter de Milão,Javier Zanetti,15,,amarelo,ESPN
 2006-0276,Inter de Milão,Maicon,17,,amarelo,ESPN
 2006-0276,Ascoli,Paolo Foglio,19,,amarelo,ESPN
-2006-0276,Inter de Milão,Zlatan Ibrahimovic,21,,amarelo,ESPN
+2006-0276,Inter de Milão,Zlatan Ibrahimović,21,,amarelo,ESPN
 2006-0276,Ascoli,Stefano Lombardi,44,,amarelo,ESPN
 2006-0276,Ascoli, Valentin Nastase,68,,amarelo,ESPN
 2006-0276,Inter de Milão,Dejan Stankovic,85,,amarelo,ESPN
@@ -9228,7 +9228,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0044,Udinese,Cristián Zapata,73,,amarelo,ESPN
 2007-0044,Genoa,Francesco Bega,76,,amarelo,ESPN
 2007-0044,Udinese,Fabio Quagliarella,88,,amarelo,ESPN
-2007-0045,Inter de Milão,Zlatan Ibrahimovic,56,,amarelo,ESPN
+2007-0045,Inter de Milão,Zlatan Ibrahimović,56,,amarelo,ESPN
 2007-0045,Sampdoria,Reto Ziegler,70,,amarelo,ESPN
 2007-0046,Juventus,Cristiano Zanetti,86,,amarelo,ESPN
 2007-0046,Reggina,Emmanuel Cascione,89,,amarelo,ESPN
@@ -9374,7 +9374,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0072,Reggina,Francesco Cozza,41,,amarelo,ESPN
 2007-0072,Inter de Milão,Julio Cruz,43,,amarelo,ESPN
 2007-0072,Inter de Milão,Patrick Vieira,68,,amarelo,ESPN
-2007-0072,Inter de Milão,Zlatan Ibrahimovic,90,1,amarelo,ESPN
+2007-0072,Inter de Milão,Zlatan Ibrahimović,90,1,amarelo,ESPN
 2007-0073,Empoli,Richard Vanigli,30,,amarelo,ESPN
 2007-0074,Siena,Lukas Jarolim,33,,amarelo,ESPN
 2007-0074,Siena,Simone Loria,44,,amarelo,ESPN
@@ -9746,7 +9746,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0145,Torino,Alessandro Rosina,28,,amarelo,ESPN
 2007-0145,Torino,Paolo Zanetti,53,,amarelo,ESPN
 2007-0145,Torino,Salvatore Lanna,56,,amarelo,ESPN
-2007-0145,Inter de Milão,Zlatan Ibrahimovic,60,,amarelo,ESPN
+2007-0145,Inter de Milão,Zlatan Ibrahimović,60,,amarelo,ESPN
 2007-0146,Juventus,Jonathan Zebina,61,,amarelo,ESPN
 2007-0146,Atalanta,Moris Carrozzieri,74,,amarelo,ESPN
 2007-0146,Atalanta,Maximiliano Pellegrino,78,,amarelo,ESPN
@@ -10036,7 +10036,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0197,Torino,Sasa Bjelanovic,90,2,amarelo,ESPN
 2007-0198,Inter de Milão,Aparecido César,21,,amarelo,ESPN
 2007-0198,Inter de Milão,Aparecido César,21,,vermelho,ESPN
-2007-0198,Inter de Milão,Zlatan Ibrahimovic,32,,amarelo,ESPN
+2007-0198,Inter de Milão,Zlatan Ibrahimović,32,,amarelo,ESPN
 2007-0198,Udinese,Fabio Quagliarella,49,,amarelo,ESPN
 2007-0199,Reggina,Maurizio Lanzaro,34,,amarelo,ESPN
 2007-0199,Reggina,Pablo Álvarez,43,,amarelo,ESPN
@@ -10972,7 +10972,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0379,Inter de Milão,Aparecido César,25,,amarelo,ESPN
 2007-0379,Inter de Milão,Patrick Vieira,36,,amarelo,ESPN
 2007-0379,Parma,Luca Cigarini,43,,amarelo,ESPN
-2007-0379,Inter de Milão,Zlatan Ibrahimovic,62,,amarelo,ESPN
+2007-0379,Inter de Milão,Zlatan Ibrahimović,62,,amarelo,ESPN
 2007-0379,Parma,Paolo Castellini,67,,amarelo,ESPN
 2007-0379,Parma,Cristiano Lucarelli,88,,amarelo,ESPN
 2007-0380,Fiorentina,Franco Semioli,74,,amarelo,ESPN
@@ -11371,7 +11371,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0075,Inter de Milão,Maicon,50,,amarelo,ESPN
 2008-0075,Genoa,Ivan Juric,51,,amarelo,ESPN
 2008-0075,Genoa,Thiago Motta,55,,amarelo,ESPN
-2008-0075,Inter de Milão,Zlatan Ibrahimovic,55,,amarelo,ESPN
+2008-0075,Inter de Milão,Zlatan Ibrahimović,55,,amarelo,ESPN
 2008-0075,Genoa,Ivan Juric,60,,vermelho,ESPN
 2008-0075,Inter de Milão,Nicolás Burdisso,69,,amarelo,ESPN
 2008-0076,Napoli,Manuele Blasi,41,,amarelo,ESPN
@@ -11774,7 +11774,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0155,Chievo,Andrea Mantovani,66,,amarelo,ESPN
 2008-0155,Chievo,Santiago Morero,82,,vermelho,ESPN
 2008-0155,Chievo,Mario Yepes,84,,amarelo,ESPN
-2008-0155,Inter de Milão,Zlatan Ibrahimovic,85,,amarelo,ESPN
+2008-0155,Inter de Milão,Zlatan Ibrahimović,85,,amarelo,ESPN
 2008-0156,Milan,Emerson Ferreira,35,,amarelo,ESPN
 2008-0156,Milan,Gianluca Zambrotta,37,,amarelo,ESPN
 2008-0156,Juventus,Olof Mellberg,38,,amarelo,ESPN
@@ -11922,7 +11922,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0182,Reggina,Maurizio Lanzaro,40,,amarelo,ESPN
 2008-0182,Reggina,Santos,90,2,amarelo,ESPN
 2008-0183,Inter de Milão,Nicolás Burdisso,36,,amarelo,ESPN
-2008-0183,Inter de Milão,Zlatan Ibrahimovic,45,3,amarelo,ESPN
+2008-0183,Inter de Milão,Zlatan Ibrahimović,45,3,amarelo,ESPN
 2008-0183,Atalanta,Gianpaolo Bellini,67,,amarelo,ESPN
 2008-0183,Atalanta,Christian Vieri,90,1,amarelo,ESPN
 2008-0184,Udinese,Andrea Coda,44,,amarelo,ESPN
@@ -12048,7 +12048,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0205,Siena,Daniele Ficagna,48,,amarelo,ESPN
 2008-0205,Siena,Daniele Galloppa,64,,amarelo,ESPN
 2008-0206,Catania,Giuseppe Mascara,13,,amarelo,ESPN
-2008-0206,Inter de Milão,Zlatan Ibrahimovic,15,,amarelo,ESPN
+2008-0206,Inter de Milão,Zlatan Ibrahimović,15,,amarelo,ESPN
 2008-0206,Inter de Milão,Sulley Muntari,32,,vermelho,ESPN
 2008-0206,Catania,Giacomo Tedesco,60,,amarelo,ESPN
 2008-0206,Catania,Andrea D'Amico,88,,amarelo,ESPN
@@ -12124,7 +12124,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0221,Reggina,Francesco Cozza,63,,amarelo,ESPN
 2008-0221,Reggina,Maurizio Lanzaro,86,,amarelo,ESPN
 2008-0221,Reggina,Carlos Carmona,87,,amarelo,ESPN
-2008-0222,Inter de Milão,Zlatan Ibrahimovic,37,,amarelo,ESPN
+2008-0222,Inter de Milão,Zlatan Ibrahimović,37,,amarelo,ESPN
 2008-0222,Lecce,Andrea Esposito,47,,amarelo,ESPN
 2008-0222,Lecce,Simone Tiribocchi,55,,amarelo,ESPN
 2008-0222,Lecce,Fabio Caserta,77,,amarelo,ESPN
@@ -12335,7 +12335,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0261,Udinese,Gaetano D'Agostino,89,,amarelo,ESPN
 2008-0261,Udinese,Alexis Sánchez,90,1,amarelo,ESPN
 2008-0262,Genoa,Diego Milito,22,,amarelo,ESPN
-2008-0262,Inter de Milão,Zlatan Ibrahimovic,45,2,amarelo,ESPN
+2008-0262,Inter de Milão,Zlatan Ibrahimović,45,2,amarelo,ESPN
 2008-0262,Genoa,Thiago Motta,53,,amarelo,ESPN
 2008-0262,Genoa,Giuseppe Biava,59,,amarelo,ESPN
 2008-0262,Genoa,Matteo Ferrari,72,,amarelo,ESPN
@@ -12682,7 +12682,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0332,Lazio,Simone Del Nero,44,,amarelo,ESPN
 2008-0332,Inter de Milão,Patrick Vieira,82,,amarelo,ESPN
 2008-0332,Lazio,Francesco Matuzalem,86,,amarelo,ESPN
-2008-0332,Inter de Milão,Zlatan Ibrahimovic,86,,amarelo,ESPN
+2008-0332,Inter de Milão,Zlatan Ibrahimović,86,,amarelo,ESPN
 2008-0332,Lazio,Cristian Ledesma,89,,amarelo,ESPN
 2008-0332,Inter de Milão,Cristian Chivu,90,1,amarelo,ESPN
 2008-0333,Siena,Daniele Galloppa,88,,amarelo,ESPN
@@ -12860,7 +12860,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0374,Lecce,Axel Konan,55,,amarelo,ESPN
 2008-0374,Lecce,Fabio Caserta,70,,amarelo,ESPN
 2008-0375,Inter de Milão,Dejan Stankovic,57,,amarelo,ESPN
-2008-0375,Inter de Milão,Zlatan Ibrahimovic,81,,amarelo,ESPN
+2008-0375,Inter de Milão,Zlatan Ibrahimović,81,,amarelo,ESPN
 2008-0376,Lazio,Stephan Lichtsteiner,78,,amarelo,ESPN
 2008-0377,Siena,Emanuele Calaiò,47,,amarelo,ESPN
 2008-0377,Reggina,Andrea Costa,48,,amarelo,ESPN
@@ -15073,7 +15073,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0051,Parma,Ângelo,3,,amarelo,ESPN
 2010-0051,Milan,Luca Antonini,8,,amarelo,ESPN
 2010-0051,Milan,Gennaro Gattuso,23,,amarelo,ESPN
-2010-0051,Milan,Zlatan Ibrahimovic,77,,amarelo,ESPN
+2010-0051,Milan,Zlatan Ibrahimović,77,,amarelo,ESPN
 2010-0051,Milan,Kevin-Prince Boateng,81,,amarelo,ESPN
 2010-0051,Milan,Christian Abbiati,83,,amarelo,ESPN
 2010-0051,Parma,Massimo Paci,90,2,amarelo,ESPN
@@ -15365,7 +15365,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0116,Milan,Gennaro Gattuso,19,,amarelo,ESPN
 2010-0116,Milan,Ignazio Abate,60,,vermelho,ESPN
 2010-0116,Inter de Milão,Goran Pandev,60,,amarelo,ESPN
-2010-0116,Milan,Zlatan Ibrahimovic,65,,amarelo,ESPN
+2010-0116,Milan,Zlatan Ibrahimović,65,,amarelo,ESPN
 2010-0116,Milan,Massimo Ambrosini,80,,amarelo,ESPN
 2010-0117,Lazio,Andre Dias,52,,amarelo,ESPN
 2010-0117,Napoli,Gianluca Grava,57,,amarelo,ESPN
@@ -15380,7 +15380,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0119,Palermo FC,Ezequiel Muñoz,86,,amarelo,ESPN
 2010-0120,Lecce,Rubén Olivera,65,,amarelo,ESPN
 2010-0121,Milan,Mathieu Flamini,32,,amarelo,ESPN
-2010-0121,Milan,Zlatan Ibrahimovic,90,2,amarelo,ESPN
+2010-0121,Milan,Zlatan Ibrahimović,90,2,amarelo,ESPN
 2010-0121,Fiorentina,Per Kroldrup,90,3,amarelo,ESPN
 2010-0121,Fiorentina,Per Kroldrup,90,4,vermelho,ESPN
 2010-0122,Udinese,Gökhan Inler,39,,amarelo,ESPN
@@ -15540,7 +15540,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0160,Cagliari,Davide Astori,39,,amarelo,ESPN
 2010-0160,Cesena,Luis Jimenez,83,,amarelo,ESPN
 2010-0161,Roma,Matteo Brighi,22,,amarelo,ESPN
-2010-0161,Milan,Zlatan Ibrahimovic,90,1,amarelo,ESPN
+2010-0161,Milan,Zlatan Ibrahimović,90,1,amarelo,ESPN
 2010-0161,Roma,Aleandro Rosi,90,2,amarelo,ESPN
 2010-0161,Roma,Philippe Mexes,90,4,amarelo,ESPN
 2010-0162,Bari,Marco Rossi,17,,amarelo,ESPN
@@ -15859,7 +15859,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0231,Brescia,Gaetano Berardi,40,,amarelo,ESPN
 2010-0231,Bari,Kamil Glik,86,,amarelo,ESPN
 2010-0232,Milan,Daniele Bonera,25,,amarelo,ESPN
-2010-0232,Milan,Zlatan Ibrahimovic,45,,amarelo,ESPN
+2010-0232,Milan,Zlatan Ibrahimović,45,,amarelo,ESPN
 2010-0232,Genoa,Abdoulay Konko,75,,amarelo,ESPN
 2010-0232,Milan,Thiago Silva,76,,amarelo,ESPN
 2010-0233,Inter de Milão,Houssine Kharja,37,,amarelo,ESPN
@@ -16049,7 +16049,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0271,Lecce,Gianni Munari,89,,amarelo,ESPN
 2010-0272,Milan,Mark van Bommel,44,,amarelo,ESPN
 2010-0272,Milan,Gennaro Gattuso,46,,amarelo,ESPN
-2010-0272,Milan,Zlatan Ibrahimovic,90,3,amarelo,ESPN
+2010-0272,Milan,Zlatan Ibrahimović,90,3,amarelo,ESPN
 2010-0273,Fiorentina,Adrian Mutu,22,,amarelo,ESPN
 2010-0273,Fiorentina,Manuel Pasqual,28,,amarelo,ESPN
 2010-0273,Fiorentina,Marco Donadel,50,,amarelo,ESPN
@@ -16109,9 +16109,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0282,Cesena,Maurizio Lauro,64,,amarelo,ESPN
 2010-0282,Juventus,Alberto Aquilani,75,,amarelo,ESPN
 2010-0283,Bari,Simone Bentivoglio,32,,amarelo,ESPN
-2010-0283,Milan,Zlatan Ibrahimovic,60,,amarelo,ESPN
+2010-0283,Milan,Zlatan Ibrahimović,60,,amarelo,ESPN
 2010-0283,Bari,Jean-Francois Gillet,66,,amarelo,ESPN
-2010-0283,Milan,Zlatan Ibrahimovic,73,,vermelho,ESPN
+2010-0283,Milan,Zlatan Ibrahimović,73,,vermelho,ESPN
 2010-0283,Milan,Alessandro Nesta,76,,amarelo,ESPN
 2010-0283,Bari,Marco Rossi,87,,amarelo,ESPN
 2010-0284,Lazio,Stephan Lichtsteiner,15,,amarelo,ESPN
@@ -16257,8 +16257,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0313,Fiorentina,Marco Donadel,21,,amarelo,ESPN
 2010-0313,Fiorentina,Alberto Gilardino,72,,amarelo,ESPN
 2010-0313,Fiorentina,Mario Santana,75,,amarelo,ESPN
-2010-0313,Milan,Zlatan Ibrahimovic,77,,amarelo,ESPN
-2010-0313,Milan,Zlatan Ibrahimovic,87,,vermelho,ESPN
+2010-0313,Milan,Zlatan Ibrahimović,77,,amarelo,ESPN
+2010-0313,Milan,Zlatan Ibrahimović,87,,vermelho,ESPN
 2010-0314,Bari,Andrea Masiello,68,,amarelo,ESPN
 2010-0315,Bologna,Archimede Morleo,14,,amarelo,ESPN
 2010-0315,Napoli,Hugo Campagnaro,15,,amarelo,ESPN
@@ -16984,7 +16984,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0094,Milan,Daniele Bonera,45,1,amarelo,ESPN
 2011-0094,Catania,Pablo Barrientos,71,,amarelo,ESPN
 2011-0094,Milan,Ignazio Abate,71,,amarelo,ESPN
-2011-0094,Milan,Zlatan Ibrahimovic,90,1,amarelo,ESPN
+2011-0094,Milan,Zlatan Ibrahimović,90,1,amarelo,ESPN
 2011-0095,Cagliari,Davide Biondini,41,,amarelo,ESPN
 2011-0095,Atalanta,Luca Cigarini,59,,amarelo,ESPN
 2011-0095,Atalanta,Andrea Masiello,77,,amarelo,ESPN
@@ -17491,7 +17491,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0206,Milan,Clarence Seedorf,39,,amarelo,ESPN
 2011-0206,Napoli,Edinson Cavani,60,,amarelo,ESPN
 2011-0206,Napoli,Morgan De Sanctis,63,,amarelo,ESPN
-2011-0206,Milan,Zlatan Ibrahimovic,64,,vermelho,ESPN
+2011-0206,Milan,Zlatan Ibrahimović,64,,vermelho,ESPN
 2011-0206,Milan,Urby Emanuelson,75,,amarelo,ESPN
 2011-0206,Milan,Philippe Mexes,78,,amarelo,ESPN
 2011-0206,Napoli,Paolo Cannavaro,88,,amarelo,ESPN
@@ -17793,7 +17793,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0264,Siena,Cristiano Del Grosso,79,,amarelo,ESPN
 2011-0264,Cesena,Vangelis Moras,88,,amarelo,ESPN
 2011-0265,Lecce,Moris Carrozzieri,55,,amarelo,ESPN
-2011-0265,Milan,Zlatan Ibrahimovic,83,,amarelo,ESPN
+2011-0265,Milan,Zlatan Ibrahimović,83,,amarelo,ESPN
 2011-0266,Atalanta,Thomas Manfredini,20,,amarelo,ESPN
 2011-0266,Parma,Cristian Zaccardo,26,,amarelo,ESPN
 2011-0266,Parma,Gabriel Paletta,90,2,amarelo,ESPN
@@ -17866,7 +17866,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0280,Genoa,Bosko Jankovic,51,,amarelo,ESPN
 2011-0280,Genoa,Kakha Kaladze,74,,amarelo,ESPN
 2011-0281,Roma,Pablo Osvaldo,29,,amarelo,ESPN
-2011-0281,Milan,Zlatan Ibrahimovic,30,,amarelo,ESPN
+2011-0281,Milan,Zlatan Ibrahimović,30,,amarelo,ESPN
 2011-0281,Roma,Gabriel Heinze,52,,amarelo,ESPN
 2011-0281,Milan,Djamel Mesbah,58,,amarelo,ESPN
 2011-0281,Milan,Sulley Muntari,90,3,amarelo,ESPN
@@ -24421,7 +24421,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0013,Roma,Daniele De Rossi,64,,amarelo,ESPN
 2015-0013,Juventus,Rubinho,66,,vermelho,ESPN
 2015-0013,Juventus,Patrice Evra,75,,amarelo,ESPN
-2015-0013,Roma,Edin Dzeko,77,,amarelo,ESPN
+2015-0013,Roma,Edin Džeko,77,,amarelo,ESPN
 2015-0013,Juventus,Patrice Evra,78,,vermelho,ESPN
 2015-0014,Frosinone,Leonardo Blanchard,8,,amarelo,ESPN
 2015-0014,Frosinone,Mobido Diakité,36,,amarelo,ESPN
@@ -24842,7 +24842,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0084,Milan,Ignazio Abate,33,,amarelo,ESPN
 2015-0084,Sassuolo,Paolo Cannavaro,71,,amarelo,ESPN
 2015-0084,Sassuolo,Simone Missiroli,87,,amarelo,ESPN
-2015-0085,Roma,Edin Dzeko,18,,amarelo,ESPN
+2015-0085,Roma,Edin Džeko,18,,amarelo,ESPN
 2015-0085,Roma,Alessandro Florenzi,26,,amarelo,ESPN
 2015-0085,Roma,Daniele De Rossi,35,,amarelo,ESPN
 2015-0085,Fiorentina,Facundo Roncaglia,53,,amarelo,ESPN
@@ -25268,7 +25268,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0162,Roma,Radja Nainggolan,22,,amarelo,ESPN
 2015-0162,Roma,Alessandro Florenzi,29,,amarelo,ESPN
 2015-0162,Roma,Miralem Pjanic,35,,amarelo,ESPN
-2015-0162,Roma,Edin Dzeko,74,,vermelho,ESPN
+2015-0162,Roma,Edin Džeko,74,,vermelho,ESPN
 2015-0163,Napoli,Kalidou Koulibaly,41,,amarelo,ESPN
 2015-0163,Napoli,Jorginho,71,,amarelo,ESPN
 2015-0163,Napoli,Jorginho,73,,vermelho,ESPN
@@ -25913,7 +25913,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0289,Napoli,David López,90,4,amarelo,ESPN
 2015-0290,Roma,Radja Nainggolan,6,,amarelo,ESPN
 2015-0290,Roma,Seydou Keita,17,,amarelo,ESPN
-2015-0290,Roma,Edin Dzeko,31,,amarelo,ESPN
+2015-0290,Roma,Edin Džeko,31,,amarelo,ESPN
 2015-0290,Udinese,Duván Zapata,87,,amarelo,ESPN
 2015-0290,Udinese,Danilo,90,,amarelo,ESPN
 2015-0291,Roma,Seydou Keita,22,,amarelo,ESPN
@@ -26118,7 +26118,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0325,Roma,Daniele De Rossi,67,,amarelo,ESPN
 2015-0325,Roma,,88,,vermelho,ESPN
 2015-0325,Atalanta,Cristian Raimondi,90,,amarelo,ESPN
-2015-0325,Roma,Edin Dzeko,90,,amarelo,ESPN
+2015-0325,Roma,Edin Džeko,90,,amarelo,ESPN
 2015-0325,Atalanta,Jasmin Kurtic,90,4,amarelo,ESPN
 2015-0325,Roma,Kostas Manolas,90,4,amarelo,ESPN
 2015-0326,Verona,Matteo Bianchetti,23,,amarelo,ESPN
@@ -26775,7 +26775,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0072,Roma,Leandro Paredes,45,1,amarelo,ESPN
 2016-0072,Roma,Juan Jesus,50,,amarelo,ESPN
 2016-0072,Napoli,Dries Mertens,53,,amarelo,ESPN
-2016-0072,Roma,Edin Dzeko,83,,amarelo,ESPN
+2016-0072,Roma,Edin Džeko,83,,amarelo,ESPN
 2016-0072,Napoli,Allan,85,,amarelo,ESPN
 2016-0073,Atalanta,Mattia Caldara,8,,amarelo,ESPN
 2016-0073,Fiorentina,Milan Badelj,13,,amarelo,ESPN
@@ -27010,7 +27010,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0123,Inter de Milão,Ivan Perisic,90,3,amarelo,ESPN
 2016-0124,Atalanta,Rafael Tolói,39,,amarelo,ESPN
 2016-0124,Roma,Kevin Strootman,53,,amarelo,ESPN
-2016-0124,Roma,Edin Dzeko,90,,amarelo,ESPN
+2016-0124,Roma,Edin Džeko,90,,amarelo,ESPN
 2016-0125,Palermo FC,Thiago Cionek,31,,amarelo,ESPN
 2016-0125,Bologna,Daniele Gastaldello,44,,amarelo,ESPN
 2016-0126,Fiorentina,Cristian Tello,35,,amarelo,ESPN
@@ -27222,7 +27222,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0162,Cagliari,Roberto Colombo,80,,vermelho,ESPN
 2016-0162,Empoli,Alberto Gilardino,90,1,amarelo,ESPN
 2016-0163,Roma,Daniele De Rossi,12,,amarelo,ESPN
-2016-0163,Roma,Edin Dzeko,16,,amarelo,ESPN
+2016-0163,Roma,Edin Džeko,16,,amarelo,ESPN
 2016-0163,Juventus,Daniele Rugani,26,,amarelo,ESPN
 2016-0163,Roma,Gerson,28,,amarelo,ESPN
 2016-0163,Juventus,Alex Sandro,78,,amarelo,ESPN
@@ -28226,7 +28226,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0373,Fiorentina,Davide Astori,65,,amarelo,ESPN
 2016-0373,Fiorentina,Ianis Hagi,77,,amarelo,ESPN
 2016-0374,Roma,Diego Perotti,90,2,amarelo,ESPN
-2016-0374,Roma,Edin Dzeko,90,5,amarelo,ESPN
+2016-0374,Roma,Edin Džeko,90,5,amarelo,ESPN
 2016-0375,Cagliari,João Pedro,42,,amarelo,ESPN
 2016-0375,Cagliari,Alessandro Deiola,61,,amarelo,ESPN
 2016-0375,Milan,Gustavo Gómez,65,,amarelo,ESPN
@@ -28485,7 +28485,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0061,Udinese,Seko Fofana,76,,amarelo,ESPN
 2017-0061,Udinese,Andrija Balic,83,,amarelo,ESPN
 2017-0062,Milan,Hakan Çalhanoglu,33,,amarelo,ESPN
-2017-0062,Roma,Edin Dzeko,51,,amarelo,ESPN
+2017-0062,Roma,Edin Džeko,51,,amarelo,ESPN
 2017-0062,Milan,Lucas Biglia,62,,amarelo,ESPN
 2017-0062,Milan,Hakan Çalhanoglu,80,,vermelho,ESPN
 2017-0063,Juventus,Stephan Lichtsteiner,58,,amarelo,ESPN
@@ -28983,7 +28983,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0179,Napoli,Raúl Albiol,51,,amarelo,ESPN
 2017-0180,Milan,Alessio Romagnoli,39,,amarelo,ESPN
 2017-0180,Fiorentina,Jordan Veretout,82,,amarelo,ESPN
-2017-0181,Roma,Edin Dzeko,58,,amarelo,ESPN
+2017-0181,Roma,Edin Džeko,58,,amarelo,ESPN
 2017-0181,Sassuolo,Francesco Magnanelli,90,1,amarelo,ESPN
 2017-0181,Sassuolo,Diego Falcinelli,90,3,amarelo,ESPN
 2017-0182,Cagliari,Luca Cigarini,21,,amarelo,ESPN
@@ -29098,7 +29098,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0208,Genoa,Goran Pandev,72,,amarelo,ESPN
 2017-0208,Genoa,Mattia Perin,84,,amarelo,ESPN
 2017-0208,Genoa,Andrej Galabinov,85,,amarelo,ESPN
-2017-0209,Roma,Edin Dzeko,15,,amarelo,ESPN
+2017-0209,Roma,Edin Džeko,15,,amarelo,ESPN
 2017-0209,Sampdoria,Karol Linetty,38,,amarelo,ESPN
 2017-0209,Roma,Kevin Strootman,61,,amarelo,ESPN
 2017-0209,Roma,Alessandro Florenzi,90,2,amarelo,ESPN
@@ -29225,7 +29225,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0242,Inter de Milão,Andrea Ranocchia,27,,amarelo,ESPN
 2017-0243,Udinese,Jens Stryger Larsen,48,,amarelo,ESPN
 2017-0243,Udinese,Stipe Perica,62,,amarelo,ESPN
-2017-0243,Roma,Edin Dzeko,77,,amarelo,ESPN
+2017-0243,Roma,Edin Džeko,77,,amarelo,ESPN
 2017-0243,Udinese,Jakub Jankto,88,,amarelo,ESPN
 2017-0244,Sampdoria,Karol Linetty,40,,amarelo,ESPN
 2017-0244,Sampdoria,Gian Marco Ferrari,54,,amarelo,ESPN
@@ -29308,7 +29308,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0261,SPAL,Federico Mattiello,90,3,vermelho,ESPN
 2017-0262,Napoli,Dries Mertens,54,,amarelo,ESPN
 2017-0262,Roma,Federico Fazio,55,,amarelo,ESPN
-2017-0262,Roma,Edin Dzeko,86,,amarelo,ESPN
+2017-0262,Roma,Edin Džeko,86,,amarelo,ESPN
 2017-0263,Roma,Daniele De Rossi,8,,amarelo,ESPN
 2017-0263,Torino,Cristian Ansaldi,36,,amarelo,ESPN
 2017-0263,Torino,Daniele Baselli,87,,amarelo,ESPN
@@ -29490,7 +29490,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0300,Torino,Tomás Rincón,66,,amarelo,ESPN
 2017-0301,Fiorentina,Vitor Hugo,14,,amarelo,ESPN
 2017-0301,Fiorentina,Vincent Laurini,43,,amarelo,ESPN
-2017-0301,Roma,Edin Dzeko,57,,amarelo,ESPN
+2017-0301,Roma,Edin Džeko,57,,amarelo,ESPN
 2017-0301,Roma,Stephan El Shaarawy,75,,amarelo,ESPN
 2017-0301,Roma,Juan Jesus,85,,amarelo,ESPN
 2017-0301,Roma,Bruno Peres,90,1,amarelo,ESPN
@@ -29882,7 +29882,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0007,Roma,Federico Fazio,30,,amarelo,ESPN
 2018-0007,Torino,Iago Falque,57,,amarelo,ESPN
 2018-0007,Roma,Alessandro Florenzi,84,,amarelo,ESPN
-2018-0007,Roma,Edin Dzeko,90,1,amarelo,ESPN
+2018-0007,Roma,Edin Džeko,90,1,amarelo,ESPN
 2018-0008,Frosinone,Stipe Perica,31,,amarelo,ESPN
 2018-0008,Frosinone,Edoardo Goldaniga,88,,amarelo,ESPN
 2018-0009,Juventus,Alex Sandro,45,1,amarelo,ESPN
@@ -30101,7 +30101,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0058,Milan,Diego Laxalt,83,,amarelo,ESPN
 2018-0059,SPAL,Jasmin Kurtic,66,,amarelo,ESPN
 2018-0060,Roma,Robin Olsen,55,,amarelo,ESPN
-2018-0060,Roma,Edin Dzeko,62,,amarelo,ESPN
+2018-0060,Roma,Edin Džeko,62,,amarelo,ESPN
 2018-0060,Roma,Lorenzo Pellegrini,66,,amarelo,ESPN
 2018-0060,Lazio,Milan Badelj,70,,amarelo,ESPN
 2018-0061,Cagliari,Marco Andreolli,44,,amarelo,ESPN
@@ -30297,7 +30297,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0096,Frosinone,Marco Sportiello,82,,amarelo,ESPN
 2018-0096,Frosinone,Joel Campbell,86,,amarelo,ESPN
 2018-0096,Frosinone,Andrea Pinamonti,90,,amarelo,ESPN
-2018-0097,Roma,Edin Dzeko,55,,amarelo,ESPN
+2018-0097,Roma,Edin Džeko,55,,amarelo,ESPN
 2018-0097,Roma,Steven N'Zonzi,58,,amarelo,ESPN
 2018-0097,Roma,Kostas Manolas,68,,amarelo,ESPN
 2018-0097,Roma,Robin Olsen,80,,amarelo,ESPN
@@ -31019,7 +31019,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0241,Empoli,Giovanni Di Lorenzo,55,,amarelo,ESPN
 2018-0241,Milan,Hakan Çalhanoglu,71,,amarelo,ESPN
 2018-0242,Roma,Stephan El Shaarawy,39,,amarelo,ESPN
-2018-0242,Roma,Edin Dzeko,42,,amarelo,ESPN
+2018-0242,Roma,Edin Džeko,42,,amarelo,ESPN
 2018-0242,Frosinone,Edoardo Goldaniga,68,,amarelo,ESPN
 2018-0242,Frosinone,Francesco Cassata,78,,amarelo,ESPN
 2018-0243,Atalanta,Timothy Castagne,7,,amarelo,ESPN
@@ -31073,7 +31073,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0253,Roma,Federico Fazio,72,,amarelo,ESPN
 2018-0253,Lazio,Sergej Milinkovic-Savic,77,,amarelo,ESPN
 2018-0253,Lazio,Danilo Cataldi,90,,amarelo,ESPN
-2018-0253,Roma,Edin Dzeko,90,2,amarelo,ESPN
+2018-0253,Roma,Edin Džeko,90,2,amarelo,ESPN
 2018-0253,Roma,Aleksandar Kolarov,90,3,amarelo,ESPN
 2018-0253,Lazio,Stefan Radu,90,3,amarelo,ESPN
 2018-0253,Roma,Aleksandar Kolarov,90,3,vermelho,ESPN
@@ -31171,7 +31171,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0270,Fiorentina,Germán Pezzella,90,3,amarelo,ESPN
 2018-0271,SPAL,Francesco Vicari,5,,amarelo,ESPN
 2018-0271,Roma,Steven N'Zonzi,40,,amarelo,ESPN
-2018-0271,Roma,Edin Dzeko,45,2,amarelo,ESPN
+2018-0271,Roma,Edin Džeko,45,2,amarelo,ESPN
 2018-0271,SPAL,Thiago Cionek,52,,amarelo,ESPN
 2018-0271,SPAL,Mohamed Fares,54,,amarelo,ESPN
 2018-0271,Roma,Juan Jesus,57,,amarelo,ESPN
@@ -31246,7 +31246,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0285,Roma,Patrik Schick,13,,amarelo,ESPN
 2018-0285,Napoli,Nikola Maksimovic,17,,amarelo,ESPN
 2018-0285,Roma,Kostas Manolas,36,,amarelo,ESPN
-2018-0285,Roma,Edin Dzeko,37,,amarelo,ESPN
+2018-0285,Roma,Edin Džeko,37,,amarelo,ESPN
 2018-0285,Napoli,Arkadiusz Milik,43,,amarelo,ESPN
 2018-0285,Roma,Aleksandar Kolarov,66,,amarelo,ESPN
 2018-0286,Bologna,Filip Helander,22,,amarelo,ESPN
@@ -31371,7 +31371,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0311,Udinese,Marco D'Alessandro,59,,amarelo,ESPN
 2018-0311,Udinese,Juan Musso,63,,amarelo,ESPN
 2018-0311,Udinese,William Troost-Ekong,77,,amarelo,ESPN
-2018-0311,Roma,Edin Dzeko,81,,amarelo,ESPN
+2018-0311,Roma,Edin Džeko,81,,amarelo,ESPN
 2018-0312,SPAL,Manuel Lazzari,28,,amarelo,ESPN
 2018-0312,Juventus,Juan Cuadrado,38,,amarelo,ESPN
 2018-0312,Juventus,João Cancelo,45,1,amarelo,ESPN
@@ -31583,7 +31583,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0353,Cagliari,Nicolò Barella,85,,amarelo,ESPN
 2018-0353,Cagliari,Fabrizio Cacciatore,90,4,amarelo,ESPN
 2018-0353,Lazio,Luiz Felipe,90,4,amarelo,ESPN
-2018-0354,Roma,Edin Dzeko,51,,amarelo,ESPN
+2018-0354,Roma,Edin Džeko,51,,amarelo,ESPN
 2018-0354,Juventus,Emre Can,74,,amarelo,ESPN
 2018-0354,Roma,Nicolò Zaniolo,75,,amarelo,ESPN
 2018-0354,Roma,Aleksandar Kolarov,90,1,amarelo,ESPN
@@ -31879,7 +31879,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0036,Bologna,Mitchell Dijks,41,,amarelo,ESPN
 2019-0036,Bologna,Takehiro Tomiyasu,56,,amarelo,ESPN
 2019-0036,Roma,Nicolò Zaniolo,59,,amarelo,ESPN
-2019-0036,Roma,Edin Dzeko,62,,amarelo,ESPN
+2019-0036,Roma,Edin Džeko,62,,amarelo,ESPN
 2019-0036,Roma,Jordan Veretout,64,,amarelo,ESPN
 2019-0036,Roma,Gianluca Mancini,71,,amarelo,ESPN
 2019-0036,Roma,Gianluca Mancini,85,,vermelho,ESPN
@@ -32237,7 +32237,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0097,Fiorentina,Gaetano Castrovilli,89,,amarelo,ESPN
 2019-0098,Roma,Gianluca Mancini,3,,amarelo,ESPN
 2019-0098,Roma,Federico Fazio,31,,vermelho,ESPN
-2019-0098,Roma,Edin Dzeko,33,,amarelo,ESPN
+2019-0098,Roma,Edin Džeko,33,,amarelo,ESPN
 2019-0098,Udinese,Stefano Okaka,35,,amarelo,ESPN
 2019-0098,Udinese,Mato Jajalo,47,,amarelo,ESPN
 2019-0098,Udinese,Antonín Barák,50,,amarelo,ESPN
@@ -32779,7 +32779,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0193,Udinese,Ken Sema,27,,amarelo,ESPN
 2019-0193,Milan,Ismaël Bennacer,40,,amarelo,ESPN
 2019-0193,Milan,Andrea Conti,62,,amarelo,ESPN
-2019-0193,Milan,Zlatan Ibrahimovic,80,,amarelo,ESPN
+2019-0193,Milan,Zlatan Ibrahimović,80,,amarelo,ESPN
 2019-0193,Milan,Samu Castillejo,90,4,amarelo,ESPN
 2019-0194,Verona,Sofyan Amrabat,14,,amarelo,ESPN
 2019-0194,Verona,Mattia Zaccagni,25,,amarelo,ESPN
@@ -32801,7 +32801,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0196,Roma,Jordan Veretout,26,,amarelo,ESPN
 2019-0196,Genoa,Cristian Romero,38,,amarelo,ESPN
 2019-0196,Genoa,Francesco Cassata,61,,amarelo,ESPN
-2019-0196,Roma,Edin Dzeko,73,,amarelo,ESPN
+2019-0196,Roma,Edin Džeko,73,,amarelo,ESPN
 2019-0196,Roma,Pau López,81,,amarelo,ESPN
 2019-0197,Parma,Jasmin Kurtic,71,,amarelo,ESPN
 2019-0198,Lecce,Giulio Donati,20,,amarelo,ESPN
@@ -32839,7 +32839,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0203,Torino,Salvatore Sirigu,89,,amarelo,ESPN
 2019-0203,Atalanta,Hans Hateboer,89,,amarelo,ESPN
 2019-0204,Lazio,Luiz Felipe,40,,amarelo,ESPN
-2019-0204,Roma,Edin Dzeko,53,,amarelo,ESPN
+2019-0204,Roma,Edin Džeko,53,,amarelo,ESPN
 2019-0204,Lazio,Sergej Milinkovic-Savic,64,,amarelo,ESPN
 2019-0204,Lazio,Senad Lulic,82,,amarelo,ESPN
 2019-0204,Roma,Aleksandar Kolarov,86,,amarelo,ESPN
@@ -33799,7 +33799,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0029,Crotone,Lisandro Magallán,84,,amarelo,ESPN
 2020-0030,Milan,Simon Kjaer,22,,amarelo,ESPN
 2020-0030,Milan,Franck Kessié,45,1,amarelo,ESPN
-2020-0030,Milan,Zlatan Ibrahimovic,60,,amarelo,ESPN
+2020-0030,Milan,Zlatan Ibrahimović,60,,amarelo,ESPN
 2020-0030,Inter de Milão,Marcelo Brozovic,64,,amarelo,ESPN
 2020-0030,Inter de Milão,Arturo Vidal,69,,amarelo,ESPN
 2020-0030,Inter de Milão,Achraf Hakimi,83,,amarelo,ESPN
@@ -33883,7 +33883,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0047,Spezia,Salvador Ferrer,85,,amarelo,ESPN
 2020-0047,Parma,Simon Sohm,90,,amarelo,ESPN
 2020-0048,Milan,Rafael Leão,70,,amarelo,ESPN
-2020-0048,Milan,Zlatan Ibrahimovic,75,,amarelo,ESPN
+2020-0048,Milan,Zlatan Ibrahimović,75,,amarelo,ESPN
 2020-0048,Roma,Pedro,77,,amarelo,ESPN
 2020-0048,Roma,Bryan Cristante,81,,amarelo,ESPN
 2020-0048,Milan,Theo Hernández,82,,amarelo,ESPN
@@ -33899,7 +33899,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0050,Atalanta,Cristian Romero,70,,amarelo,ESPN
 2020-0051,Parma,Hernani,23,,amarelo,ESPN
 2020-0051,Inter de Milão,Andrea Ranocchia,67,,amarelo,ESPN
-2020-0052,Roma,Edin Dzeko,24,,amarelo,ESPN
+2020-0052,Roma,Edin Džeko,24,,amarelo,ESPN
 2020-0052,Fiorentina,Gaetano Castrovilli,32,,amarelo,ESPN
 2020-0052,Roma,Jordan Veretout,33,,amarelo,ESPN
 2020-0052,Fiorentina,Pol Lirola,51,,amarelo,ESPN
@@ -34907,7 +34907,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0266,Roma,Bruno Peres,32,,amarelo,ESPN
 2020-0266,Roma,Lorenzo Pellegrini,54,,amarelo,ESPN
 2020-0266,Parma,Hernani,66,,amarelo,ESPN
-2020-0266,Roma,Edin Dzeko,69,,amarelo,ESPN
+2020-0266,Roma,Edin Džeko,69,,amarelo,ESPN
 2020-0266,Parma,Yann Karamoh,90,1,amarelo,ESPN
 2020-0267,Inter de Milão,Roberto Gagliardini,53,,amarelo,ESPN
 2020-0268,Sassuolo,Grégoire Defrel,56,,amarelo,ESPN
@@ -35026,7 +35026,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0290,Milan,Hakan Çalhanoglu,24,,amarelo,ESPN
 2020-0290,Parma,Giuseppe Pezzella,37,,amarelo,ESPN
 2020-0290,Parma,Riccardo Gagliolo,38,,amarelo,ESPN
-2020-0290,Milan,Zlatan Ibrahimovic,60,,vermelho,ESPN
+2020-0290,Milan,Zlatan Ibrahimović,60,,vermelho,ESPN
 2020-0290,Parma,Juraj Kucka,63,,amarelo,ESPN
 2020-0290,Milan,Theo Hernández,78,,amarelo,ESPN
 2020-0290,Milan,Franck Kessié,80,,amarelo,ESPN
@@ -35941,7 +35941,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2021-0104,Fiorentina,Youssef Maleh,82,,amarelo,ESPN
 2021-0105,Roma,Nicolò Zaniolo,7,,amarelo,ESPN
 2021-0105,Roma,Rick Karsdorp,24,,amarelo,ESPN
-2021-0105,Milan,Zlatan Ibrahimovic,27,,amarelo,ESPN
+2021-0105,Milan,Zlatan Ibrahimović,27,,amarelo,ESPN
 2021-0105,Milan,Theo Hernández,41,,amarelo,ESPN
 2021-0105,Roma,Gianluca Mancini,49,,amarelo,ESPN
 2021-0105,Milan,Fikayo Tomori,65,,amarelo,ESPN
@@ -37030,7 +37030,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2021-0334,Lazio,Lucas Leiva,53,,amarelo,ESPN
 2021-0334,Lazio,Danilo Cataldi,74,,amarelo,ESPN
 2021-0334,Milan,Pierre Kalulu,83,,amarelo,ESPN
-2021-0334,Milan,Zlatan Ibrahimovic,85,,amarelo,ESPN
+2021-0334,Milan,Zlatan Ibrahimović,85,,amarelo,ESPN
 2021-0334,Milan,Sandro Tonali,90,2,amarelo,ESPN
 2021-0335,Salernitana,Norbert Gyömbér,22,,amarelo,ESPN
 2021-0335,Fiorentina,Nikola Milenkovic,82,,amarelo,ESPN

@@ -190,7 +190,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0092,Auxerre,Teemu Tainio,58,,normal,ESPN
 2001-0092,Nantes,Olivier Quint,68,,normal,ESPN
 2001-0092,Auxerre,Khalilou Fadiga,68,,normal,ESPN
-2001-0092,Nantes,Frederic Da Rocha,83,,normal,ESPN
+2001-0092,Nantes,Frédéric Da Rocha,83,,normal,ESPN
 2001-0093,Sochaux,Mickael Isabey,38,,normal,ESPN
 2001-0093,Lyon,Juninho,83,,normal,ESPN
 2001-0095,Lens,Charles-Edouard Coridon,36,,normal,ESPN
@@ -537,7 +537,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0234,Montpellier,Pascal Fugier,88,,normal,ESPN
 2001-0235,PSG,Mikel Arteta,23,,penalti,ESPN
 2001-0235,PSG,Alex Dias,83,,normal,ESPN
-2001-0235,PSG,Edouard Cisse,90,,normal,ESPN
+2001-0235,PSG,Edouard Cissé,90,,normal,ESPN
 2001-0236,Bastia,Tony Vairelles,32,,penalti,ESPN
 2001-0236,Rennes,Severino Lucas,44,,normal,ESPN
 2001-0236,Rennes,Toifilou Maoulida,57,,normal,ESPN
@@ -770,7 +770,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0033,Auxerre,Djibril Cissé,73,,normal,ESPN
 2002-0034,Monaco,Jerome Rothen,41,,normal,ESPN
 2002-0035,Nantes,Mario Alberto Yepes,5,,normal,ESPN
-2002-0035,Nantes,Frederic Da Rocha,26,,normal,ESPN
+2002-0035,Nantes,Frédéric Da Rocha,26,,normal,ESPN
 2002-0035,Lens,John Utaka,62,,normal,ESPN
 2002-0035,Lens,Papa Bouba Diop,72,,normal,ESPN
 2002-0036,Strasbourg,Teddy Bertin,5,,penalti,ESPN
@@ -789,7 +789,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0039,Olympique de Marseille,Cyril Chapuis,70,,normal,ESPN
 2002-0039,Olympique de Marseille,Lamine Sakho,90,,normal,ESPN
 2002-0040,PSG,Jose Da Silva Aloisio,90,,normal,ESPN
-2002-0041,Sedan,Stephane Noro,28,,normal,ESPN
+2002-0041,Sedan,Stéphane Noro,28,,normal,ESPN
 2002-0043,Troyes,Mamadou Niang,4,,normal,ESPN
 2002-0044,Sochaux,Sylvain Monsoreau,68,,normal,ESPN
 2002-0044,Sochaux,Mickael Pagis,85,,normal,ESPN
@@ -875,9 +875,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0081,Rennes,Anthony Reveillere,33,,normal,ESPN
 2002-0081,Monaco,Patrice Evra,78,,normal,ESPN
 2002-0082,Sedan,Henri Camara,1,,normal,ESPN
-2002-0082,Sedan,Stephane Noro,49,,normal,ESPN
+2002-0082,Sedan,Stéphane Noro,49,,normal,ESPN
 2002-0082,Sedan,Serge Alain Liri,74,,normal,ESPN
-2002-0082,Sedan,Stephane Noro,85,,normal,ESPN
+2002-0082,Sedan,Stéphane Noro,85,,normal,ESPN
 2002-0083,Strasbourg,Corentin Martins,44,,normal,ESPN
 2002-0083,Guingamp,Wagneau Eloi,69,,normal,ESPN
 2002-0083,Strasbourg,Danijel Ljuboja,72,,normal,ESPN
@@ -981,7 +981,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0125,Lens,Antoine Sibierski,45,,normal,ESPN
 2002-0125,Lens,Eric Sikora,90,,normal,ESPN
 2002-0126,Bastia,Lilian Laslandes,25,,normal,ESPN
-2002-0128,Sedan,Stephane Noro,9,,normal,ESPN
+2002-0128,Sedan,Stéphane Noro,9,,normal,ESPN
 2002-0128,PSG,Frederic Dehu,35,,normal,ESPN
 2002-0128,Sedan,Ludovic Asuar,51,,normal,ESPN
 2002-0128,Sedan,Ludovic Asuar,69,,normal,ESPN
@@ -1055,7 +1055,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0162,Sedan,Henri Camara,46,,normal,ESPN
 2002-0162,Sedan,Serge Alain Liri,89,,normal,ESPN
 2002-0163,Nantes,Marama Vahirua,32,,normal,ESPN
-2002-0163,Nantes,Frederic Da Rocha,59,,normal,ESPN
+2002-0163,Nantes,Frédéric Da Rocha,59,,normal,ESPN
 2002-0163,Montpellier,Bruno Carotti,79,,normal,ESPN
 2002-0163,Nantes,Nicolas Gillet,89,,penalti,ESPN
 2002-0164,Sochaux,Wilson Oruma,66,,normal,ESPN
@@ -1455,8 +1455,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0353,Monaco,Shabani Nonda,86,,normal,ESPN
 2002-0354,Bastia,Laurent Battles,8,,normal,ESPN
 2002-0354,Bastia,Florian Maurice,35,,penalti,ESPN
-2002-0354,Sedan,Stephane Noro,39,,normal,ESPN
-2002-0354,Sedan,Stephane Noro,76,,normal,ESPN
+2002-0354,Sedan,Stéphane Noro,39,,normal,ESPN
+2002-0354,Sedan,Stéphane Noro,76,,normal,ESPN
 2002-0355,Guingamp,Christophe Le Roux,29,,penalti,ESPN
 2002-0355,Guingamp,Christophe Le Roux,38,,normal,ESPN
 2002-0355,Guingamp,Stephane Carnot,48,,normal,ESPN
@@ -1533,7 +1533,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0001,Lille,Jean Makoun,12,,normal,ESPN
 2003-0002,Nice,Lilian Laslandes,8,,normal,ESPN
 2003-0002,Nice,Romain Pitau,47,,normal,ESPN
-2003-0002,Auxerre,Jean-Sebastien Jaures,90,,penalti,ESPN
+2003-0002,Auxerre,Jean-Sébastien Jaurès,90,,penalti,ESPN
 2003-0003,Monaco,Shabani Nonda,32,,normal,ESPN
 2003-0003,Monaco,Shabani Nonda,56,,penalti,ESPN
 2003-0004,Olympique de Marseille,Ibrahima Bakayoko,90,,normal,ESPN
@@ -1561,7 +1561,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0019,Metz,Hakim Saci,45,,normal,ESPN
 2003-0019,Metz,Pape Thiaw,55,,normal,ESPN
 2003-0020,Rennes,Stephane N'Guema,4,,normal,ESPN
-2003-0021,Nantes,Frederic Da Rocha,24,,normal,ESPN
+2003-0021,Nantes,Frédéric Da Rocha,24,,normal,ESPN
 2003-0021,Nantes,Sylvain Armand,43,,normal,ESPN
 2003-0021,Nantes,Gregory Pujol,48,,normal,ESPN
 2003-0021,Ajaccio,Mamadou Bagayoko,87,,normal,ESPN
@@ -1714,7 +1714,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0085,PSG,Pedro Miguel Pauleta,20,,normal,ESPN
 2003-0088,Metz,Toifilou Maoulida,57,,normal,ESPN
 2003-0088,Metz,Toifilou Maoulida,90,,normal,ESPN
-2003-0089,Toulouse,Achille Emana,11,,normal,ESPN
+2003-0089,Toulouse,Achille Emaná,11,,normal,ESPN
 2003-0089,Montpellier,Habib Bamogo,42,,penalti,ESPN
 2003-0089,Montpellier,Habib Bamogo,58,,normal,ESPN
 2003-0089,Toulouse,Cedric Faure,74,,penalti,ESPN
@@ -1944,7 +1944,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0176,Lyon,Eric Carriere,84,,normal,ESPN
 2003-0177,Ajaccio,Nicolas Bonnal,12,,normal,ESPN
 2003-0177,Ajaccio,Yohan Demont,83,,normal,ESPN
-2003-0178,Nantes,Frederic Da Rocha,2,,normal,ESPN
+2003-0178,Nantes,Frédéric Da Rocha,2,,normal,ESPN
 2003-0179,Bordeaux,Juan Pablo Francia,45,,normal,ESPN
 2003-0179,Bordeaux,Marouane Chamakh,62,,normal,ESPN
 2003-0180,Le Mans,Daniel Cousin,28,,normal,ESPN
@@ -2020,10 +2020,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0211,Ajaccio,Frederic Danjou,7,,normal,ESPN
 2003-0211,Nice,Georges Ba,74,,normal,ESPN
 2003-0212,Auxerre,Djibril Cissé,8,,normal,ESPN
-2003-0212,Auxerre,Kanga Akale,11,,normal,ESPN
+2003-0212,Auxerre,Kanga Akalé,11,,normal,ESPN
 2003-0212,Auxerre,Teemu Tainio,28,,normal,ESPN
 2003-0212,Auxerre,Djibril Cissé,44,,normal,ESPN
-2003-0212,Auxerre,Kanga Akale,60,,normal,ESPN
+2003-0212,Auxerre,Kanga Akalé,60,,normal,ESPN
 2003-0213,Rennes,Dominique Arribage,70,,normal,ESPN
 2003-0213,Rennes,Cédric Barbosa,79,,normal,ESPN
 2003-0214,Lille,Milenko Acimovic,40,,normal,ESPN
@@ -2101,7 +2101,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0249,Rennes,Kim Källström,87,,normal,ESPN
 2003-0250,Olympique de Marseille,Didier Drogba,29,,normal,ESPN
 2003-0250,Nantes,Viorel Moldovan,41,,normal,ESPN
-2003-0251,Nantes,Frederic Da Rocha,24,,normal,ESPN
+2003-0251,Nantes,Frédéric Da Rocha,24,,normal,ESPN
 2003-0251,Strasbourg,Mario Alberto Yepes,90,,contra,ESPN
 2003-0252,Rennes,Frédéric Piquionne,13,,normal,ESPN
 2003-0252,Le Mans,Laurent Peyrelade,41,,normal,ESPN
@@ -2132,7 +2132,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0263,Bordeaux,Albert Celades,27,,normal,ESPN
 2003-0263,Bordeaux,Mathieu Beda,59,,normal,ESPN
 2003-0264,Lille,Matt Moussilou,52,,normal,ESPN
-2003-0265,Toulouse,Achille Emana,14,,normal,ESPN
+2003-0265,Toulouse,Achille Emaná,14,,normal,ESPN
 2003-0266,PSG,Pedro Miguel Pauleta,49,,penalti,ESPN
 2003-0266,Sochaux,Francileudo Silva Santos,56,,normal,ESPN
 2003-0267,Nice,Romain Pitau,32,,normal,ESPN
@@ -2208,7 +2208,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0296,Rennes,Alexander Frei,63,,normal,ESPN
 2003-0296,Rennes,Olivier Monterrubio,83,,normal,ESPN
 2003-0297,Toulouse,Cedric Faure,10,,normal,ESPN
-2003-0297,Auxerre,Kanga Akale,15,,normal,ESPN
+2003-0297,Auxerre,Kanga Akalé,15,,normal,ESPN
 2003-0297,Auxerre,Djibril Cissé,41,,normal,ESPN
 2003-0297,Auxerre,Djibril Cissé,66,,normal,ESPN
 2003-0297,Toulouse,Eduardo Adelino Da Silva,81,,normal,ESPN
@@ -2283,7 +2283,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0327,Lyon,Peguy Luyindula,72,,normal,ESPN
 2003-0328,Bordeaux,Albert Celades,38,,normal,ESPN
 2003-0328,Bordeaux,Pascal Feindouno,48,,normal,ESPN
-2003-0329,Toulouse,Achille Emana,41,,normal,ESPN
+2003-0329,Toulouse,Achille Emaná,41,,normal,ESPN
 2003-0329,Toulouse,Cedric Faure,64,,penalti,ESPN
 2003-0329,Toulouse,Christophe Avezac,89,,normal,ESPN
 2003-0329,Ajaccio,Mamadou Bagayoko,90,,normal,ESPN
@@ -2293,8 +2293,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0331,Nice,Cedric Varrault,11,,normal,ESPN
 2003-0331,Monaco,Dado Prso,35,,normal,ESPN
 2003-0331,Monaco,Ludovic Giuly,45,,normal,ESPN
-2003-0333,Nantes,Frederic Da Rocha,24,,normal,ESPN
-2003-0333,Nantes,Frederic Da Rocha,44,,normal,ESPN
+2003-0333,Nantes,Frédéric Da Rocha,24,,normal,ESPN
+2003-0333,Nantes,Frédéric Da Rocha,44,,normal,ESPN
 2003-0334,Sochaux,Jaouad Zairi,6,,normal,ESPN
 2003-0334,Montpellier,Habib Bamogo,15,,normal,ESPN
 2003-0334,Sochaux,Pierre-Alain Frau,23,,normal,ESPN
@@ -2363,7 +2363,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0364,Bordeaux,Juan Pablo Francia,25,,normal,ESPN
 2003-0364,Metz,Gregory Proment,54,,penalti,ESPN
 2003-0364,Metz,Medhi Meniri,64,,normal,ESPN
-2003-0364,Metz,Sebastien Renouard,72,,normal,ESPN
+2003-0364,Metz,Sébastien Renouard,72,,normal,ESPN
 2003-0365,Sochaux,Jérémy Mathieu,38,,normal,ESPN
 2003-0365,Sochaux,Francileudo Silva Santos,88,,normal,ESPN
 2003-0365,Sochaux,Pierre-Alain Frau,90,,normal,ESPN
@@ -2386,12 +2386,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0372,Ajaccio,Bernard Diomede,39,,penalti,ESPN
 2003-0372,Ajaccio,Bernard Diomede,45,,normal,ESPN
 2003-0372,Ajaccio,Bernard Diomede,60,,normal,ESPN
-2003-0373,Nantes,Frederic Da Rocha,7,,normal,ESPN
+2003-0373,Nantes,Frédéric Da Rocha,7,,normal,ESPN
 2003-0373,Nantes,Gilles Yapi Yapo,35,,normal,ESPN
 2003-0373,Sochaux,Souleymane Diawara,64,,normal,ESPN
 2003-0373,Nantes,Nicolas Savinaud,70,,normal,ESPN
 2003-0374,Le Mans,Laurent Bonnart,19,,normal,ESPN
-2003-0374,Le Mans,Frederic Thomas,53,,normal,ESPN
+2003-0374,Le Mans,Frédéric Thomas,53,,normal,ESPN
 2003-0374,Le Mans,Fabrice Pancrate,72,,normal,ESPN
 2003-0375,Nice,Kamel Larbi,70,,normal,ESPN
 2003-0375,Auxerre,Lionel Mathis,85,,normal,ESPN
@@ -2522,7 +2522,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0056,Strasbourg,Yacine Abdessadki,12,,normal,ESPN
 2004-0056,Lens,Daniel Cousin,32,,normal,ESPN
 2004-0056,Strasbourg,Ulrich Le Pen,72,,normal,ESPN
-2004-0056,Lens,Eric Carriere,88,,normal,ESPN
+2004-0056,Lens,Eric Carrière,88,,normal,ESPN
 2004-0057,Auxerre,Benjamin Mwaruwari,6,,normal,ESPN
 2004-0057,Auxerre,Benjamin Mwaruwari,20,,normal,ESPN
 2004-0057,Auxerre,Bonaventure Kalou,24,,normal,ESPN
@@ -2610,7 +2610,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0092,Ajaccio,Waldir Lucas Pereira,49,,normal,ESPN
 2004-0092,Strasbourg,Mamadou Niang,64,,normal,ESPN
 2004-0092,Ajaccio,Waldir Lucas Pereira,73,,normal,ESPN
-2004-0093,Auxerre,Stephane Grichting,23,,normal,ESPN
+2004-0093,Auxerre,Stéphane Grichting,23,,normal,ESPN
 2004-0093,Auxerre,Benjamin Mwaruwari,42,,normal,ESPN
 2004-0093,Auxerre,Philippe Violeau,84,,normal,ESPN
 2004-0094,Monaco,Emmanuel Adebayor,55,,normal,ESPN
@@ -2650,13 +2650,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0112,Ajaccio,Cyril Chapuis,36,,normal,ESPN
 2004-0113,PSG,Pedro Miguel Pauleta,35,,normal,ESPN
 2004-0113,Auxerre,Bonaventure Kalou,58,,normal,ESPN
-2004-0114,Metz,Sebastien Renouard,3,,normal,ESPN
+2004-0114,Metz,Sébastien Renouard,3,,normal,ESPN
 2004-0114,Metz,Gregory Leca,5,,normal,ESPN
 2004-0115,Sochaux,Jérémy Mathieu,45,,normal,ESPN
 2004-0115,Sochaux,Araujo Dall'Igna Ilan,86,,normal,ESPN
 2004-0116,Lens,John Utaka,59,,normal,ESPN
 2004-0116,Bordeaux,Camel Meriem,67,,normal,ESPN
-2004-0117,Lille,Stephane Dumont,10,,normal,ESPN
+2004-0117,Lille,Stéphane Dumont,10,,normal,ESPN
 2004-0119,Lyon,Pierre-Alain Frau,67,,normal,ESPN
 2004-0120,Caen,Salah Bakour,72,,normal,ESPN
 2004-0120,Rennes,Olivier Monterrubio,84,,penalti,ESPN
@@ -2681,7 +2681,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0129,Auxerre,Teemu Tainio,77,,normal,ESPN
 2004-0130,PSG,Pedro Miguel Pauleta,33,,normal,ESPN
 2004-0130,Olympique de Marseille,Laurent Batlles,43,,normal,ESPN
-2004-0130,PSG,Edouard Cisse,71,,normal,ESPN
+2004-0130,PSG,Edouard Cissé,71,,normal,ESPN
 2004-0131,Auxerre,Yann Lachuer,57,,normal,ESPN
 2004-0132,Metz,Babacar Guèye,40,,normal,ESPN
 2004-0132,Caen,Sebastien Mazure,45,,normal,ESPN
@@ -2720,12 +2720,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0148,Auxerre,Luigi Pieroni,65,,normal,ESPN
 2004-0150,Toulouse,Nicolas Dieuze,66,,normal,ESPN
 2004-0151,Metz,Medhi Meniri,7,,normal,ESPN
-2004-0151,Saint-Étienne,Julien Sable,13,,normal,ESPN
+2004-0151,Saint-Étienne,Julien Sablé,13,,normal,ESPN
 2004-0151,Metz,Gregory Proment,23,,normal,ESPN
 2004-0151,Saint-Étienne,Vincent Hognon,73,,normal,ESPN
 2004-0153,Lyon,Sylvain Wiltord,6,,normal,ESPN
 2004-0153,Lyon,Juninho,29,,normal,ESPN
-2004-0153,Auxerre,Benoit Cheyrou,67,,normal,ESPN
+2004-0153,Auxerre,Benoît Cheyrou,67,,normal,ESPN
 2004-0154,Olympique de Marseille,Abdoulaye Méité,15,,normal,ESPN
 2004-0154,Olympique de Marseille,Fabrice Fiorese,21,,normal,ESPN
 2004-0154,Nantes,Gilles Yapi Yapo,57,,normal,ESPN
@@ -2763,7 +2763,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0171,Saint-Étienne,Frederic Mendy,37,,normal,ESPN
 2004-0171,Saint-Étienne,Frédéric Piquionne,45,,normal,ESPN
 2004-0171,Saint-Étienne,Lilian Compan,85,,normal,ESPN
-2004-0172,Metz,Sebastien Renouard,43,,normal,ESPN
+2004-0172,Metz,Sébastien Renouard,43,,normal,ESPN
 2004-0174,Nantes,Shiva N'Zigou,32,,normal,ESPN
 2004-0174,Lille,Geoffrey Dernis,49,,normal,ESPN
 2004-0174,Lille,Matt Moussilou,52,,normal,ESPN
@@ -2777,7 +2777,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0178,Lens,Jerome Leroy,41,,normal,ESPN
 2004-0178,Rennes,Olivier Monterrubio,61,,normal,ESPN
 2004-0178,Rennes,Toifilou Maoulida,76,,normal,ESPN
-2004-0179,Toulouse,Achille Emana,26,,normal,ESPN
+2004-0179,Toulouse,Achille Emaná,26,,normal,ESPN
 2004-0179,Istres,Laurent Courtois,34,,normal,ESPN
 2004-0179,Toulouse,Thibault Giresse,61,,normal,ESPN
 2004-0180,PSG,Pedro Miguel Pauleta,24,,normal,ESPN
@@ -2794,7 +2794,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0183,Auxerre,Benjamin Mwaruwari,62,,normal,ESPN
 2004-0184,Bordeaux,Jean Claude Darcheville,8,,normal,ESPN
 2004-0184,Monaco,Mohammed Kallon,42,,normal,ESPN
-2004-0185,Saint-Étienne,Julien Sable,32,,normal,ESPN
+2004-0185,Saint-Étienne,Julien Sablé,32,,normal,ESPN
 2004-0185,Saint-Étienne,Frederic Mendy,45,,normal,ESPN
 2004-0186,PSG,Medhi Meniri,40,,contra,ESPN
 2004-0186,PSG,Pedro Miguel Pauleta,61,,penalti,ESPN
@@ -2817,7 +2817,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0195,Lyon,Bryan Bergougnoux,6,,normal,ESPN
 2004-0195,Lyon,Mahamadou Diarra,42,,normal,ESPN
 2004-0196,Nice,Sammy Traore,33,,normal,ESPN
-2004-0196,Bordeaux,Gerald Cid,45,,normal,ESPN
+2004-0196,Bordeaux,Gérald Cid,45,,normal,ESPN
 2004-0196,Nice,Marama Vahirua,45,,normal,ESPN
 2004-0196,Bordeaux,Juan Pablo Francia,56,,normal,ESPN
 2004-0196,Bordeaux,Marouane Chamakh,64,,normal,ESPN
@@ -2826,7 +2826,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0200,Toulouse,Benjamin Psaume,21,,normal,ESPN
 2004-0200,Toulouse,Eduardo Adelino Da Silva,90,,normal,ESPN
 2004-0201,Ajaccio,Mamadou Seck,40,,normal,ESPN
-2004-0202,Auxerre,Kanga Akale,68,,normal,ESPN
+2004-0202,Auxerre,Kanga Akalé,68,,normal,ESPN
 2004-0202,Auxerre,Luigi Pieroni,84,,normal,ESPN
 2004-0203,Monaco,Mohammed Kallon,8,,normal,ESPN
 2004-0203,Caen,Cyrille Watier,34,,normal,ESPN
@@ -2864,7 +2864,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0218,Rennes,Alexander Frei,28,,normal,ESPN
 2004-0218,Rennes,Olivier Monterrubio,66,,normal,ESPN
 2004-0219,Nantes,Mamadou Diallo,14,,normal,ESPN
-2004-0219,Toulouse,Achille Emana,30,,normal,ESPN
+2004-0219,Toulouse,Achille Emaná,30,,normal,ESPN
 2004-0219,Toulouse,Benjamin Psaume,73,,normal,ESPN
 2004-0220,Lille,Matt Moussilou,3,,normal,ESPN
 2004-0220,Lille,Matt Moussilou,70,,normal,ESPN
@@ -2875,7 +2875,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0223,Bastia,Frederic Nee,9,,normal,ESPN
 2004-0223,Auxerre,Benjamin Mwaruwari,12,,normal,ESPN
 2004-0223,Auxerre,Benjamin Mwaruwari,62,,normal,ESPN
-2004-0223,Auxerre,Kanga Akale,75,,normal,ESPN
+2004-0223,Auxerre,Kanga Akalé,75,,normal,ESPN
 2004-0223,Auxerre,Bonaventure Kalou,90,,normal,ESPN
 2004-0225,Bordeaux,Jean Claude Darcheville,67,,normal,ESPN
 2004-0226,Lille,Milenko Acimovic,38,,penalti,ESPN
@@ -2929,7 +2929,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0249,Monaco,Julien Rodriguez,84,,normal,ESPN
 2004-0249,Lyon,Jérémy Clément,90,,normal,ESPN
 2004-0250,Lens,Daniel Cousin,24,,normal,ESPN
-2004-0250,Lens,Eric Carriere,75,,normal,ESPN
+2004-0250,Lens,Eric Carrière,75,,normal,ESPN
 2004-0251,Strasbourg,Mamadou Niang,20,,normal,ESPN
 2004-0251,Strasbourg,Mickael Pagis,36,,penalti,ESPN
 2004-0251,Strasbourg,Yacine Abdessadki,63,,normal,ESPN
@@ -3002,7 +3002,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0285,Monaco,Julien Rodriguez,45,,normal,ESPN
 2004-0285,Auxerre,Luigi Pieroni,53,,normal,ESPN
 2004-0285,Monaco,François Modesto,57,,normal,ESPN
-2004-0285,Auxerre,Jean-Sebastien Jaures,78,,penalti,ESPN
+2004-0285,Auxerre,Jean-Sébastien Jaurès,78,,penalti,ESPN
 2004-0286,Lille,Peter Odemwingie,61,,normal,ESPN
 2004-0286,Toulouse,Daniel Moreira,74,,normal,ESPN
 2004-0288,Saint-Étienne,Pascal Feindouno,52,,normal,ESPN
@@ -3049,7 +3049,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0308,Rennes,Kim Källström,28,,normal,ESPN
 2004-0309,PSG,Koji Nakata,46,,contra,ESPN
 2004-0309,Olympique de Marseille,Laurent Batlles,75,,normal,ESPN
-2004-0310,Saint-Étienne,Julien Sable,8,,normal,ESPN
+2004-0310,Saint-Étienne,Julien Sablé,8,,normal,ESPN
 2004-0310,Saint-Étienne,Pascal Feindouno,87,,penalti,ESPN
 2004-0310,Saint-Étienne,Frédéric Piquionne,90,,normal,ESPN
 2004-0311,Istres,Ibrahima Bakayoko,51,,normal,ESPN
@@ -3070,7 +3070,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0318,Ajaccio,Marcelo Edson,57,,normal,ESPN
 2004-0318,Ajaccio,Moreira Andre Luiz,69,,normal,ESPN
 2004-0318,Auxerre,Teemu Tainio,85,,normal,ESPN
-2004-0318,Auxerre,Kanga Akale,90,,normal,ESPN
+2004-0318,Auxerre,Kanga Akalé,90,,normal,ESPN
 2004-0319,Metz,Herve Tum,8,,normal,ESPN
 2004-0319,Istres,Moussa N'Diaye,87,,normal,ESPN
 2004-0319,Metz,Herve Tum,90,,normal,ESPN
@@ -3087,14 +3087,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0324,Olympique de Marseille,Habib Beye,59,,normal,ESPN
 2004-0325,Bastia,Pierre-Yves Andre,20,,normal,ESPN
 2004-0325,Bastia,Pierre-Yves Andre,53,,normal,ESPN
-2004-0325,Toulouse,Achille Emana,77,,normal,ESPN
+2004-0325,Toulouse,Achille Emaná,77,,normal,ESPN
 2004-0326,Saint-Étienne,Frédéric Piquionne,7,,normal,ESPN
 2004-0326,Rennes,Alexander Frei,33,,normal,ESPN
-2004-0326,Saint-Étienne,Julien Sable,63,,normal,ESPN
+2004-0326,Saint-Étienne,Julien Sablé,63,,normal,ESPN
 2004-0326,Rennes,Olivier Monterrubio,75,,penalti,ESPN
 2004-0328,PSG,Danijel Ljuboja,45,,normal,ESPN
 2004-0329,PSG,Pedro Miguel Pauleta,40,,penalti,ESPN
-2004-0329,PSG,Jerome Rothen,43,,normal,ESPN
+2004-0329,PSG,Jérôme Rothen,43,,normal,ESPN
 2004-0329,PSG,Sergey Semak,85,,normal,ESPN
 2004-0329,Nice,Sylvain Armand,90,,contra,ESPN
 2004-0331,Monaco,Javier Saviola,55,,normal,ESPN
@@ -3112,13 +3112,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0335,Lens,Olivier Thomert,82,,normal,ESPN
 2004-0335,Sochaux,Francileudo Silva Santos,88,,normal,ESPN
 2004-0336,Lille,Matt Moussilou,34,,normal,ESPN
-2004-0336,Lille,Stephane Dumont,63,,normal,ESPN
+2004-0336,Lille,Stéphane Dumont,63,,normal,ESPN
 2004-0336,Strasbourg,Mamadou Niang,70,,normal,ESPN
 2004-0337,Bastia,Pierre-Yves Andre,57,,normal,ESPN
 2004-0338,Lyon,Juninho,27,,normal,ESPN
 2004-0338,Lyon,Michael Essien,45,,normal,ESPN
 2004-0338,Lyon,Cris,55,,normal,ESPN
-2004-0339,Auxerre,Jean-Sebastien Jaures,26,,normal,ESPN
+2004-0339,Auxerre,Jean-Sébastien Jaurès,26,,normal,ESPN
 2004-0339,Auxerre,Benjamin Mwaruwari,52,,normal,ESPN
 2004-0339,Toulouse,David Suárez,55,,normal,ESPN
 2004-0339,Toulouse,David Suárez,63,,normal,ESPN
@@ -3152,7 +3152,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0353,Bastia,Pascal Chimbonda,57,,normal,ESPN
 2004-0353,Monaco,Emmanuel Adebayor,86,,normal,ESPN
 2004-0354,Istres,Azzedine Ourahou,81,,normal,ESPN
-2004-0355,Lille,Stephane Dumont,9,,normal,ESPN
+2004-0355,Lille,Stéphane Dumont,9,,normal,ESPN
 2004-0355,Nantes,Nicolas Savinaud,19,,normal,ESPN
 2004-0355,Lille,Rafael Schmitz,51,,normal,ESPN
 2004-0355,Lille,Mathieu Debuchy,73,,normal,ESPN
@@ -3163,7 +3163,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0357,Rennes,Alexander Frei,16,,normal,ESPN
 2004-0357,Lens,John Utaka,28,,normal,ESPN
 2004-0357,Lens,John Utaka,42,,normal,ESPN
-2004-0357,Lens,Eric Carriere,57,,normal,ESPN
+2004-0357,Lens,Eric Carrière,57,,normal,ESPN
 2004-0357,Lens,John Utaka,59,,normal,ESPN
 2004-0357,Rennes,Alexander Frei,62,,normal,ESPN
 2004-0357,Lens,Abdeslam Ouaddou,83,,contra,ESPN
@@ -3215,7 +3215,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0372,Lille,Mathieu Bodmer,47,,penalti,ESPN
 2004-0372,Lille,Matt Moussilou,88,,normal,ESPN
 2004-0373,Monaco,Ernesto Javier Chevanton,1,,normal,ESPN
-2004-0373,Saint-Étienne,Julien Sable,10,,normal,ESPN
+2004-0373,Saint-Étienne,Julien Sablé,10,,normal,ESPN
 2004-0374,Istres,Rafik Saifi,5,,normal,ESPN
 2004-0374,Caen,Sebastien Mazure,29,,normal,ESPN
 2004-0374,Istres,Franck Chaussidiere,32,,normal,ESPN
@@ -3233,8 +3233,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0380,Strasbourg,Mamadou Niang,85,,normal,ESPN
 2004-0380,Strasbourg,Alexander Farnerud,89,,normal,ESPN
 2005-0001,PSG,Bonaventure Kalou,5,,normal,ESPN
-2005-0001,PSG,Edouard Cisse,38,,normal,ESPN
-2005-0001,PSG,Jerome Rothen,49,,normal,ESPN
+2005-0001,PSG,Edouard Cissé,38,,normal,ESPN
+2005-0001,PSG,Jérôme Rothen,49,,normal,ESPN
 2005-0001,Metz,Ahn Jung-Hwan,68,,normal,ESPN
 2005-0001,PSG,Christophe Landrin,80,,normal,ESPN
 2005-0002,Monaco,Olivier Kapo,68,,normal,ESPN
@@ -3257,7 +3257,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0011,Lille,Mathieu Debuchy,90,,normal,ESPN
 2005-0012,Auxerre,Philippe Violeau,26,,normal,ESPN
 2005-0012,Auxerre,Luigi Pieroni,79,,normal,ESPN
-2005-0015,PSG,Edouard Cisse,52,,normal,ESPN
+2005-0015,PSG,Edouard Cissé,52,,normal,ESPN
 2005-0016,Bordeaux,Marouane Chamakh,5,,normal,ESPN
 2005-0017,Lens,Seydou Keita,37,,normal,ESPN
 2005-0017,Lens,Vitorino Da Silva Hilton,61,,normal,ESPN
@@ -3278,7 +3278,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0025,Le Mans,Túlio de Melo,9,,penalti,ESPN
 2005-0025,Le Mans,Túlio de Melo,33,,normal,ESPN
 2005-0025,Le Mans,Chiguy Lucau,56,,normal,ESPN
-2005-0025,Le Mans,Ismael Bangoura,79,,normal,ESPN
+2005-0025,Le Mans,Ismaël Bangoura,79,,normal,ESPN
 2005-0026,Troyes,Benjamin Nivet,2,,penalti,ESPN
 2005-0026,Troyes,Sebastien Dallet,45,,normal,ESPN
 2005-0026,Lille,Mathieu Debuchy,69,,normal,ESPN
@@ -3317,8 +3317,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0042,Nancy,Alain Rochat,39,,contra,ESPN
 2005-0042,Nancy,Pape Malickou Diakhate,45,,normal,ESPN
 2005-0042,Nancy,Elie Kroupi,78,,normal,ESPN
-2005-0042,Nancy,Sebastien Puygrenier,85,,normal,ESPN
-2005-0045,Le Mans,Frederic Thomas,41,,normal,ESPN
+2005-0042,Nancy,Sébastien Puygrenier,85,,normal,ESPN
+2005-0045,Le Mans,Frédéric Thomas,41,,normal,ESPN
 2005-0046,Olympique de Marseille,Christian Gimenez,59,,normal,ESPN
 2005-0046,Ajaccio,Rafik Saifi,88,,normal,ESPN
 2005-0049,Lyon,Mahamadou Diarra,6,,normal,ESPN
@@ -3342,7 +3342,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0060,Bordeaux,Marouane Chamakh,29,,normal,ESPN
 2005-0060,Lens,Daniel Cousin,30,,normal,ESPN
 2005-0061,Nancy,Silva Do Nascimento Andre Luiz,2,,normal,ESPN
-2005-0061,Metz,Sebastien Renouard,71,,normal,ESPN
+2005-0061,Metz,Sébastien Renouard,71,,normal,ESPN
 2005-0062,Nantes,Mamadou Diallo,18,,normal,ESPN
 2005-0062,Nantes,Mamadou Diallo,32,,normal,ESPN
 2005-0063,Bordeaux,Vladimir Smicer,5,,normal,ESPN
@@ -3354,7 +3354,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0065,Lille,Milenko Acimovic,77,,normal,ESPN
 2005-0065,Lille,Peter Odemwingie,80,,normal,ESPN
 2005-0065,Lille,Daniel Gygax,84,,normal,ESPN
-2005-0066,Auxerre,Kanga Akale,74,,normal,ESPN
+2005-0066,Auxerre,Kanga Akalé,74,,normal,ESPN
 2005-0066,Auxerre,Peguy Luyindula,85,,normal,ESPN
 2005-0067,Rennes,Kim Källström,36,,normal,ESPN
 2005-0067,Rennes,Yoann Gourcuff,60,,normal,ESPN
@@ -3366,7 +3366,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0069,Troyes,Sebastien Grax,54,,penalti,ESPN
 2005-0070,Lens,Aruna Dindane,42,,normal,ESPN
 2005-0070,Strasbourg,Mickael Pagis,62,,normal,ESPN
-2005-0072,Nancy,Cedric Lecluse,31,,normal,ESPN
+2005-0072,Nancy,Cédric Lecluse,31,,normal,ESPN
 2005-0072,Nancy,Adrian Carlos Balerio Sarkissian,69,,normal,ESPN
 2005-0073,Troyes,Sebastien Grax,32,,normal,ESPN
 2005-0073,Monaco,Emmanuel Adebayor,57,,normal,ESPN
@@ -3388,14 +3388,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0080,Lyon,Tiago,37,,normal,ESPN
 2005-0081,Auxerre,Peguy Luyindula,19,,normal,ESPN
 2005-0081,Auxerre,Thomas Kahlenberg,42,,normal,ESPN
-2005-0081,Auxerre,Benoit Cheyrou,53,,normal,ESPN
+2005-0081,Auxerre,Benoît Cheyrou,53,,normal,ESPN
 2005-0083,Troyes,Sebastien Grax,27,,normal,ESPN
 2005-0083,Nancy,Gaston Curbelo,54,,normal,ESPN
 2005-0083,Nancy,Gaston Curbelo,72,,normal,ESPN
 2005-0084,Bordeaux,Jean Claude Darcheville,31,,normal,ESPN
 2005-0086,Lille,Matt Moussilou,26,,normal,ESPN
 2005-0086,Lille,Hicham Aboucherouane,66,,normal,ESPN
-2005-0087,Metz,Sebastien Renouard,11,,normal,ESPN
+2005-0087,Metz,Sébastien Renouard,11,,normal,ESPN
 2005-0087,Olympique de Marseille,Frederic Dehu,25,,normal,ESPN
 2005-0087,Olympique de Marseille,Franck Ribéry,47,,normal,ESPN
 2005-0087,Olympique de Marseille,Mamadou Niang,69,,normal,ESPN
@@ -3422,7 +3422,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0098,Lyon,Juninho,53,,normal,ESPN
 2005-0098,Lyon,Tiago,74,,normal,ESPN
 2005-0098,Lyon,Sylvain Wiltord,88,,normal,ESPN
-2005-0099,Toulouse,Achille Emana,46,,normal,ESPN
+2005-0099,Toulouse,Achille Emaná,46,,normal,ESPN
 2005-0099,Toulouse,Bryan Bergougnoux,53,,normal,ESPN
 2005-0100,Auxerre,Yann Lachuer,28,,normal,ESPN
 2005-0100,Auxerre,Peguy Luyindula,80,,normal,ESPN
@@ -3436,7 +3436,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0103,Saint-Étienne,Nicolas Savinaud,10,,contra,ESPN
 2005-0104,Sochaux,Jérémy Ménez,30,,normal,ESPN
 2005-0104,Bordeaux,Alejandro Cesar Alonso,90,,normal,ESPN
-2005-0105,Le Mans,Frederic Thomas,7,,penalti,ESPN
+2005-0105,Le Mans,Frédéric Thomas,7,,penalti,ESPN
 2005-0105,Lille,Matt Moussilou,9,,normal,ESPN
 2005-0106,Nice,Sébastien Roudet,29,,normal,ESPN
 2005-0106,Lens,Alou Diarra,46,,normal,ESPN
@@ -3484,18 +3484,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0127,Rennes,John Utaka,17,,normal,ESPN
 2005-0127,Rennes,Alexander Frei,56,,normal,ESPN
 2005-0127,Metz,Herve Tum,90,,normal,ESPN
-2005-0128,Auxerre,Edouard Cisse,52,,contra,ESPN
+2005-0128,Auxerre,Edouard Cissé,52,,contra,ESPN
 2005-0128,Auxerre,Luigi Pieroni,87,,normal,ESPN
 2005-0130,Saint-Étienne,Vincent Hognon,34,,normal,ESPN
 2005-0130,Auxerre,Jean-Pascal Mignot,81,,normal,ESPN
 2005-0131,Metz,Babacar Guèye,59,,normal,ESPN
 2005-0131,Metz,Dino Djiba,87,,normal,ESPN
-2005-0132,Nantes,Frederic Da Rocha,27,,normal,ESPN
+2005-0132,Nantes,Frédéric Da Rocha,27,,normal,ESPN
 2005-0132,Nantes,Franck Signorino,63,,normal,ESPN
 2005-0132,Nantes,Habib Bamogo,69,,normal,ESPN
 2005-0133,Le Mans,Davide Chiumiento,5,,normal,ESPN
 2005-0133,Le Mans,James Fanchone,69,,normal,ESPN
-2005-0133,Le Mans,Ismael Bangoura,75,,normal,ESPN
+2005-0133,Le Mans,Ismaël Bangoura,75,,normal,ESPN
 2005-0134,Bordeaux,Lilian Laslandes,48,,normal,ESPN
 2005-0135,Lyon,Sidney Govou,9,,normal,ESPN
 2005-0136,Rennes,Yoann Gourcuff,17,,normal,ESPN
@@ -3543,7 +3543,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0158,Strasbourg,Mickael Pagis,49,,normal,ESPN
 2005-0158,Nantes,Habib Bamogo,55,,normal,ESPN
 2005-0158,Nantes,Milos Dimitrijevic,60,,normal,ESPN
-2005-0158,Nantes,Frederic Da Rocha,90,4,normal,ESPN
+2005-0158,Nantes,Frédéric Da Rocha,90,4,normal,ESPN
 2005-0159,Monaco,Camel Meriem,20,,normal,ESPN
 2005-0159,Olympique de Marseille,Wilson Oruma,64,,normal,ESPN
 2005-0159,Olympique de Marseille,Sabri Lamouchi,75,,normal,ESPN
@@ -3558,7 +3558,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0162,Auxerre,Peguy Luyindula,2,,normal,ESPN
 2005-0162,Auxerre,Luigi Pieroni,30,,normal,ESPN
 2005-0162,Auxerre,Peguy Luyindula,38,,normal,ESPN
-2005-0162,Auxerre,Benoit Cheyrou,90,,normal,ESPN
+2005-0162,Auxerre,Benoît Cheyrou,90,,normal,ESPN
 2005-0163,Monaco,François Modesto,11,,normal,ESPN
 2005-0163,Monaco,Olivier Sorlin,42,,normal,ESPN
 2005-0164,Metz,Gregory Proment,14,,penalti,ESPN
@@ -3579,7 +3579,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0171,Strasbourg,Salim Diane,53,,normal,ESPN
 2005-0172,Sochaux,Mickael Isabey,3,,normal,ESPN
 2005-0172,Metz,Ahn Jung-Hwan,10,,normal,ESPN
-2005-0173,Le Mans,Ismael Bangoura,45,,normal,ESPN
+2005-0173,Le Mans,Ismaël Bangoura,45,,normal,ESPN
 2005-0175,Nice,Bakari Koné,48,,normal,ESPN
 2005-0176,Olympique de Marseille,Mamadou Niang,2,,normal,ESPN
 2005-0177,PSG,Pedro Miguel Pauleta,39,,normal,ESPN
@@ -3590,7 +3590,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0181,Lille,Peter Odemwingie,8,,normal,ESPN
 2005-0181,Lille,Mathieu Debuchy,60,,normal,ESPN
 2005-0181,Lyon,Sidney Govou,69,,normal,ESPN
-2005-0181,Lille,Stephane Dumont,70,,normal,ESPN
+2005-0181,Lille,Stéphane Dumont,70,,normal,ESPN
 2005-0182,PSG,Bonaventure Kalou,40,,normal,ESPN
 2005-0182,Ajaccio,Romain Rocchi,43,,normal,ESPN
 2005-0183,Nancy,Monsef Zerka,5,,penalti,ESPN
@@ -3617,7 +3617,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0197,Olympique de Marseille,Habib Beye,4,,normal,ESPN
 2005-0197,Lens,Vitorino Da Silva Hilton,76,,normal,ESPN
 2005-0198,PSG,Christophe Landrin,28,,normal,ESPN
-2005-0198,Sochaux,Badara Sene,57,,normal,ESPN
+2005-0198,Sochaux,Badara Sène,57,,normal,ESPN
 2005-0198,PSG,Fabrice Pancrate,59,,normal,ESPN
 2005-0198,PSG,Pedro Miguel Pauleta,76,,normal,ESPN
 2005-0199,Lyon,Sylvain Wiltord,6,,normal,ESPN
@@ -3730,7 +3730,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0251,Bordeaux,Fernando Menegazzo,40,,normal,ESPN
 2005-0251,Bordeaux,Vladimir Smicer,68,,normal,ESPN
 2005-0252,Le Mans,James Fanchone,61,,normal,ESPN
-2005-0252,Le Mans,Ismael Bangoura,65,,normal,ESPN
+2005-0252,Le Mans,Ismaël Bangoura,65,,normal,ESPN
 2005-0253,Lens,Facundo Ferreyra,56,,normal,ESPN
 2005-0253,Lyon,Sylvain Wiltord,90,1,normal,ESPN
 2005-0254,Strasbourg,Alexander Farnerud,3,,normal,ESPN
@@ -3762,7 +3762,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0267,Strasbourg,Yacine Abdessadki,59,,penalti,ESPN
 2005-0267,Toulouse,Daniel Moreira,78,,normal,ESPN
 2005-0268,Metz,Babacar Guèye,88,,normal,ESPN
-2005-0269,Auxerre,Kanga Akale,20,,normal,ESPN
+2005-0269,Auxerre,Kanga Akalé,20,,normal,ESPN
 2005-0269,Auxerre,Thomas Kahlenberg,68,,normal,ESPN
 2005-0270,Sochaux,Beli Moumouni Dagano,16,,normal,ESPN
 2005-0270,Sochaux,Cedric Lecluse,45,1,contra,ESPN
@@ -3799,11 +3799,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0283,Rennes,Jimmy Briand,66,,normal,ESPN
 2005-0283,Strasbourg,Cedric Kante,80,,normal,ESPN
 2005-0284,Nancy,Adrian Carlos Balerio Sarkissian,67,,normal,ESPN
-2005-0284,Toulouse,Achille Emana,74,,normal,ESPN
+2005-0284,Toulouse,Achille Emaná,74,,normal,ESPN
 2005-0285,Saint-Étienne,Sebastien Mazure,90,,normal,ESPN
 2005-0286,Troyes,Georges Ba,39,,normal,ESPN
 2005-0286,Auxerre,Thomas Kahlenberg,61,,normal,ESPN
-2005-0289,Auxerre,Kanga Akale,52,,normal,ESPN
+2005-0289,Auxerre,Kanga Akalé,52,,normal,ESPN
 2005-0289,Auxerre,Rene Bolf,76,,normal,ESPN
 2005-0290,Monaco,Ernesto Javier Chevanton,9,,normal,ESPN
 2005-0290,Monaco,Marco Di Vaio,18,,normal,ESPN
@@ -3827,7 +3827,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0297,Olympique de Marseille,Mickael Pagis,17,,normal,ESPN
 2005-0297,Olympique de Marseille,Mickael Pagis,19,,normal,ESPN
 2005-0298,Strasbourg,Amara Diane,18,,normal,ESPN
-2005-0298,Le Mans,Ismael Bangoura,57,,normal,ESPN
+2005-0298,Le Mans,Ismaël Bangoura,57,,normal,ESPN
 2005-0298,Le Mans,Libano Batista Edinaldo Grafite,90,,normal,ESPN
 2005-0299,Ajaccio,Moussa N'Diaye,11,,normal,ESPN
 2005-0300,Bordeaux,Jean Claude Darcheville,30,,normal,ESPN
@@ -3838,7 +3838,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0302,Lyon,Sylvain Wiltord,52,,normal,ESPN
 2005-0302,Lyon,Florent Malouda,57,,normal,ESPN
 2005-0304,Nice,Bakari Koné,56,,normal,ESPN
-2005-0305,Toulouse,Fode Mansare,28,,normal,ESPN
+2005-0305,Toulouse,Fodé Mansaré,28,,normal,ESPN
 2005-0305,Lens,Pierre-Alain Frau,67,,normal,ESPN
 2005-0306,Strasbourg,Amara Diane,61,,normal,ESPN
 2005-0306,Strasbourg,Pontus Farnerud,76,,normal,ESPN
@@ -3906,13 +3906,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0338,Rennes,Kim Källström,80,,penalti,ESPN
 2005-0339,Toulouse,Francileudo Silva Santos,18,,normal,ESPN
 2005-0339,Toulouse,Daniel Moreira,45,,normal,ESPN
-2005-0340,Saint-Étienne,Julien Sable,1,,normal,ESPN
+2005-0340,Saint-Étienne,Julien Sablé,1,,normal,ESPN
 2005-0340,Saint-Étienne,Frédéric Piquionne,37,,normal,ESPN
 2005-0341,Troyes,Karl Tourenne,35,,normal,ESPN
 2005-0341,Troyes,Ibrahima Faye,42,,normal,ESPN
 2005-0341,Troyes,Ibrahima Bangoura,62,,normal,ESPN
 2005-0342,Nantes,Dennis Oliech,6,,normal,ESPN
-2005-0342,Auxerre,Kanga Akale,60,,normal,ESPN
+2005-0342,Auxerre,Kanga Akalé,60,,normal,ESPN
 2005-0342,Auxerre,Thomas Kahlenberg,67,,normal,ESPN
 2005-0342,Nantes,Mauro Cetto,68,,normal,ESPN
 2005-0342,Nantes,Emerse Fae,85,,normal,ESPN
@@ -3955,7 +3955,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0354,Troyes,Sebastien Grax,80,,penalti,ESPN
 2005-0354,Troyes,Zied Jaziri,81,,normal,ESPN
 2005-0355,Sochaux,Mickael Isabey,56,,normal,ESPN
-2005-0356,Le Mans,Ismael Bangoura,20,,normal,ESPN
+2005-0356,Le Mans,Ismaël Bangoura,20,,normal,ESPN
 2005-0356,Bordeaux,Marouane Chamakh,40,,penalti,ESPN
 2005-0356,Bordeaux,Jean Claude Darcheville,53,,normal,ESPN
 2005-0356,Le Mans,Libano Batista Edinaldo Grafite,81,,normal,ESPN
@@ -4005,7 +4005,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0371,Ajaccio,Djamel Abdoun,22,,normal,ESPN
 2005-0371,Ajaccio,Mathieu Scarpelli,23,,normal,ESPN
 2005-0371,Ajaccio,Mathieu Scarpelli,26,,normal,ESPN
-2005-0371,Saint-Étienne,Julien Sable,63,,normal,ESPN
+2005-0371,Saint-Étienne,Julien Sablé,63,,normal,ESPN
 2005-0372,Auxerre,Thomas Kahlenberg,20,,normal,ESPN
 2005-0372,Auxerre,Luigi Pieroni,43,,penalti,ESPN
 2005-0372,Auxerre,Luigi Pieroni,47,,normal,ESPN
@@ -4110,7 +4110,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0031,Toulouse,Achille Emaná,57,,normal,ESPN
 2006-0031,Troyes,Benjamin Nivet,68,,normal,ESPN
 2006-0032,Lorient,André-Pierre Gignac,2,,falta,ESPN
-2006-0032,Nantes,Frëdëric Da Rocha,12,,normal,ESPN
+2006-0032,Nantes,Frédéric Da Rocha,12,,normal,ESPN
 2006-0032,Lorient,André-Pierre Gignac,15,,normal,ESPN
 2006-0032,Lorient,André-Pierre Gignac,28,,normal,ESPN
 2006-0033,Sochaux,Karim Ziani,30,,falta,ESPN
@@ -4380,7 +4380,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0145,Sedan,Grégory Pujol,86,,normal,ESPN
 2006-0146,Toulouse,Bryan Bergougnoux,66,,penalti,ESPN
 2006-0147,PSG,Bonaventure Kalou,2,,normal,ESPN
-2006-0147,Nantes,Frëdëric Da Rocha,75,,normal,ESPN
+2006-0147,Nantes,Frédéric Da Rocha,75,,normal,ESPN
 2006-0148,Le Mans,Ismaël Bangoura,22,,normal,ESPN
 2006-0148,Lens,Olivier Thomert,42,,normal,ESPN
 2006-0149,Lyon,Florent Malouda,25,,normal,ESPN
@@ -4505,7 +4505,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0208,Olympique de Marseille,Franck Ribéry,39,,normal,ESPN
 2006-0208,Olympique de Marseille,Taye Taiwo,88,,normal,ESPN
 2006-0209,Valenciennes,Sébastien Roudet,40,,normal,ESPN
-2006-0209,Le Mans,Tulio de Melo,89,,normal,ESPN
+2006-0209,Le Mans,Túlio de Melo,89,,normal,ESPN
 2006-0210,Saint-Étienne,Aruajo Ilan,56,,normal,ESPN
 2006-0210,Saint-Étienne,Bafetimbi Gomis,71,,normal,ESPN
 2006-0211,Monaco,Jan Koller,2,,normal,ESPN
@@ -4661,7 +4661,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0279,Auxerre,Younes Kaboul,41,,normal,ESPN
 2006-0280,Sedan,Grégory Pujol,2,,normal,ESPN
 2006-0280,Lens,Seydou Keita,30,,normal,ESPN
-2006-0281,Nantes,Frëdëric Da Rocha,15,,normal,ESPN
+2006-0281,Nantes,Frédéric Da Rocha,15,,normal,ESPN
 2006-0281,Monaco,Diego Pérez,35,,normal,ESPN
 2006-0281,Monaco,Gaël Givet,43,,normal,ESPN
 2006-0282,Lyon,Milan Baros,36,,normal,ESPN
@@ -4692,7 +4692,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0292,Sochaux,Romain Pitau,33,,normal,ESPN
 2006-0293,Sedan,David Ducourtioux,61,,normal,ESPN
 2006-0294,Le Mans,Ismaël Bangoura,46,,normal,ESPN
-2006-0294,Le Mans,Tulio de Melo,52,,normal,ESPN
+2006-0294,Le Mans,Túlio de Melo,52,,normal,ESPN
 2006-0294,Auxerre,Kanga Akalé,66,,normal,ESPN
 2006-0294,Auxerre,Younes Kaboul,71,,normal,ESPN
 2006-0295,Valenciennes,Geoffrey Doumeng,78,,normal,ESPN
@@ -4708,7 +4708,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0302,Nantes,Mamadou Diallo,29,,normal,ESPN
 2006-0302,Saint-Étienne,Bafetimbi Gomis,34,,normal,ESPN
 2006-0303,Nice,David Bellion,68,,normal,ESPN
-2006-0303,Sochaux,Beli-Moumouni Dagano,71,,normal,ESPN
+2006-0303,Sochaux,Beli Moumouni Dagano,71,,normal,ESPN
 2006-0304,Le Mans,Grafite,30,,normal,ESPN
 2006-0304,PSG,Péguy Luyindula,56,,normal,ESPN
 2006-0304,PSG,Amara Diané,81,,normal,ESPN
@@ -4835,7 +4835,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0363,Sochaux,Valter Birsa,45,,normal,ESPN
 2006-0363,Nancy,Benjamin Gavanon,68,,falta,ESPN
 2006-0363,Nancy,Marc-Antoine Fortuné,80,,normal,ESPN
-2006-0363,Sochaux,Beli-Moumouni Dagano,90,,normal,ESPN
+2006-0363,Sochaux,Beli Moumouni Dagano,90,,normal,ESPN
 2006-0363,Nancy,David Sauget,90,1,normal,ESPN
 2006-0364,Olympique de Marseille,Djibril Cissé,54,,normal,ESPN
 2006-0364,Saint-Étienne,Pascal Feindouno,69,,normal,ESPN
@@ -4903,9 +4903,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0014,Lorient,Rafik Saifi,30,,normal,ESPN
 2007-0014,Monaco,Serge Gakpé,66,,normal,ESPN
 2007-0015,Sochaux,Valter Birsa,18,,normal,ESPN
-2007-0015,Le Mans,Tulio de Melo,30,,penalti,ESPN
-2007-0015,Le Mans,Tulio de Melo,52,,normal,ESPN
-2007-0015,Le Mans,Tulio de Melo,61,,normal,ESPN
+2007-0015,Le Mans,Túlio de Melo,30,,penalti,ESPN
+2007-0015,Le Mans,Túlio de Melo,52,,normal,ESPN
+2007-0015,Le Mans,Túlio de Melo,61,,normal,ESPN
 2007-0016,Nice,Vincent Hognon,86,,normal,ESPN
 2007-0018,Toulouse,Johan Elmander,90,,normal,ESPN
 2007-0019,Lille,Michel Bastos,20,,normal,ESPN
@@ -4914,7 +4914,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0021,Monaco,François Modesto,31,,normal,ESPN
 2007-0021,Monaco,Frédéric Piquionne,85,,normal,ESPN
 2007-0022,Bordeaux,David Bellion,14,,normal,ESPN
-2007-0022,Le Mans,Tulio de Melo,48,,normal,ESPN
+2007-0022,Le Mans,Túlio de Melo,48,,normal,ESPN
 2007-0022,Le Mans,Grafite,72,,normal,ESPN
 2007-0023,Lille,Stéphane Dumont,27,,normal,ESPN
 2007-0023,Sochaux,Stéphane Dalmat,45,3,normal,ESPN
@@ -5033,7 +5033,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0069,Lyon,Hatem Ben Arfa,59,,normal,ESPN
 2007-0069,Lyon,Juninho,87,,falta,ESPN
 2007-0071,Le Mans,Stéphane Sessegnon,41,,normal,ESPN
-2007-0071,Le Mans,Tulio de Melo,48,,normal,ESPN
+2007-0071,Le Mans,Túlio de Melo,48,,normal,ESPN
 2007-0072,Lille,Yohan Cabaye,3,,normal,ESPN
 2007-0072,Bordeaux,David Bellion,40,,normal,ESPN
 2007-0073,Toulouse,Achille Emaná,11,,normal,ESPN
@@ -5078,7 +5078,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0092,Strasbourg,Eric Mouloungui,42,,normal,ESPN
 2007-0092,Strasbourg,Wason Rentería,52,,normal,ESPN
 2007-0092,Metz,Julian Francois,62,,normal,ESPN
-2007-0093,Le Mans,Tulio de Melo,31,,normal,ESPN
+2007-0093,Le Mans,Túlio de Melo,31,,normal,ESPN
 2007-0093,Le Mans,Daisuke Matsui,61,,normal,ESPN
 2007-0094,Lille,Patrick Kluivert,5,,penalti,ESPN
 2007-0094,Lille,Stephan Lichtsteiner,44,,normal,ESPN
@@ -5157,7 +5157,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0127,Le Mans,Marko Basa,46,,normal,ESPN
 2007-0127,Caen,Juan Eduardo Eluchans,58,,normal,ESPN
 2007-0127,Caen,Yoan Gouffran,66,,normal,ESPN
-2007-0127,Le Mans,Tulio de Melo,73,,normal,ESPN
+2007-0127,Le Mans,Túlio de Melo,73,,normal,ESPN
 2007-0129,Monaco,Serge Gakpé,44,,normal,ESPN
 2007-0129,Monaco,Nenê,63,,normal,ESPN
 2007-0129,Monaco,Nenê,90,1,normal,ESPN
@@ -5166,11 +5166,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0130,Lens,Seid Khiter,87,,normal,ESPN
 2007-0131,Auxerre,Thomas Kahlenberg,8,,penalti,ESPN
 2007-0131,Sochaux,Romain Pitau,90,1,normal,ESPN
-2007-0132,Le Mans,Tulio de Melo,19,,penalti,ESPN
+2007-0132,Le Mans,Túlio de Melo,19,,penalti,ESPN
 2007-0132,Saint-Étienne,Cedric Varrault,21,,normal,ESPN
 2007-0132,Saint-Étienne,David Gigliotti,42,,penalti,ESPN
 2007-0132,Le Mans,Christian Koffi,43,,normal,ESPN
-2007-0132,Le Mans,Tulio de Melo,70,,penalti,ESPN
+2007-0132,Le Mans,Túlio de Melo,70,,penalti,ESPN
 2007-0133,Lille,Nicolas Fauvergue,19,,normal,ESPN
 2007-0133,Nice,Nicolas Plestan,42,,contra,ESPN
 2007-0135,Valenciennes,Filip Sebo,16,,normal,ESPN
@@ -5244,7 +5244,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0163,Sochaux,Mevlut Erdinç,81,,normal,ESPN
 2007-0164,Olympique de Marseille,Julien Rodriguez,53,,normal,ESPN
 2007-0164,Olympique de Marseille,Lorik Cana,70,,normal,ESPN
-2007-0165,Le Mans,Tulio de Melo,23,,normal,ESPN
+2007-0165,Le Mans,Túlio de Melo,23,,normal,ESPN
 2007-0165,Lens,Aruna Dindane,45,,normal,ESPN
 2007-0165,Le Mans,Gervinho,50,,normal,ESPN
 2007-0165,Le Mans,Anthony Tallec,89,,normal,ESPN
@@ -5414,7 +5414,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0243,Metz,Williams Martinez,66,,contra,ESPN
 2007-0244,Sochaux,Nico Mau,41,,normal,ESPN
 2007-0244,Caen,Yoan Gouffran,55,,normal,ESPN
-2007-0245,Le Mans,Tulio de Melo,71,,normal,ESPN
+2007-0245,Le Mans,Túlio de Melo,71,,normal,ESPN
 2007-0246,Lille,Patrick Kluivert,43,,penalti,ESPN
 2007-0246,Lille,Patrick Kluivert,53,,normal,ESPN
 2007-0246,Lille,Michel Bastos,56,,falta,ESPN
@@ -5496,7 +5496,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0285,Sochaux,Mevlut Erdinç,55,,normal,ESPN
 2007-0285,Nancy,Monsef Zerka,82,,normal,ESPN
 2007-0286,Rennes,Olivier Thomert,39,,normal,ESPN
-2007-0286,Le Mans,Tulio de Melo,49,,normal,ESPN
+2007-0286,Le Mans,Túlio de Melo,49,,normal,ESPN
 2007-0287,Lille,Stephan Lichtsteiner,34,,normal,ESPN
 2007-0287,Lille,Yohan Cabaye,44,,normal,ESPN
 2007-0287,Lille,Yohan Cabaye,62,,penalti,ESPN
@@ -5721,7 +5721,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0375,Metz,Cédric Barbosa,4,,normal,ESPN
 2007-0375,Metz,Miralem Pjanic,13,,normal,ESPN
 2007-0375,Metz,Babacar Guèye,33,,normal,ESPN
-2007-0375,Le Mans,Tulio de Melo,51,,normal,ESPN
+2007-0375,Le Mans,Túlio de Melo,51,,normal,ESPN
 2007-0375,Le Mans,Mathieu Coutadeur,55,,normal,ESPN
 2007-0375,Metz,Vincent Bessat,84,,normal,ESPN
 2007-0375,Le Mans,Ludovic Baal,85,,normal,ESPN
@@ -6212,7 +6212,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0210,Le Havre,Amadou Alassane,90,2,normal,ESPN
 2008-0210,Nancy,Landry N'Guemo,90,3,normal,ESPN
 2008-0211,Nantes,Yoann Poulard,53,,normal,ESPN
-2008-0211,Nantes,Frëdëric Da Rocha,65,,normal,ESPN
+2008-0211,Nantes,Frédéric Da Rocha,65,,normal,ESPN
 2008-0212,PSG,Guillaume Hoarau,49,,normal,ESPN
 2008-0212,PSG,Péguy Luyindula,58,,normal,ESPN
 2008-0214,Valenciennes,Grégory Pujol,77,,normal,ESPN
@@ -9351,8 +9351,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0006,Sochaux,Tapé Moussé Doubai,89,,normal,ESPN
 2012-0008,Lorient,Maxwell,4,,contra,ESPN
 2012-0008,Lorient,Jeremie Aliadiere,45,3,normal,ESPN
-2012-0008,PSG,Zlatan Ibrahimovic,64,,normal,ESPN
-2012-0008,PSG,Zlatan Ibrahimovic,90,,penalti,ESPN
+2012-0008,PSG,Zlatan Ibrahimović,64,,normal,ESPN
+2012-0008,PSG,Zlatan Ibrahimović,90,,penalti,ESPN
 2012-0009,Lyon,Yoann Gourcuff,16,,normal,ESPN
 2012-0010,Olympique de Marseille,Benoît Cheyrou,77,,normal,ESPN
 2012-0011,Nancy,Djamel Bakar,33,,normal,ESPN
@@ -9424,15 +9424,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0037,Toulouse,Wissam Ben Yedder,89,,normal,ESPN
 2012-0038,Bordeaux,Henri Saivet,86,,normal,ESPN
 2012-0038,Nice,Mahamane Traore,90,2,normal,ESPN
-2012-0039,PSG,Zlatan Ibrahimovic,1,,normal,ESPN
+2012-0039,PSG,Zlatan Ibrahimović,1,,normal,ESPN
 2012-0039,Lille,Aurélien Chedjou,12,,normal,ESPN
-2012-0039,PSG,Zlatan Ibrahimovic,21,,normal,ESPN
+2012-0039,PSG,Zlatan Ibrahimović,21,,normal,ESPN
 2012-0040,Olympique de Marseille,Jérémy Morel,35,,normal,ESPN
 2012-0040,Rennes,Julien Féret,57,,normal,ESPN
 2012-0040,Olympique de Marseille,André-Pierre Gignac,83,,normal,ESPN
 2012-0040,Olympique de Marseille,Romain Danzé,90,4,contra,ESPN
 2012-0041,PSG,Javier Pastore,38,,normal,ESPN
-2012-0041,PSG,Zlatan Ibrahimovic,69,,normal,ESPN
+2012-0041,PSG,Zlatan Ibrahimović,69,,normal,ESPN
 2012-0042,Reims,Diego,38,,normal,ESPN
 2012-0042,Montpellier,Rémy Cabella,55,,normal,ESPN
 2012-0042,Reims,Christopher Glombard,70,,normal,ESPN
@@ -9464,9 +9464,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0053,Sochaux,Cédric Bakambu,54,,normal,ESPN
 2012-0053,Sochaux,Cédric Bakambu,70,,normal,ESPN
 2012-0054,PSG,Jérémy Ménez,6,,normal,ESPN
-2012-0054,PSG,Zlatan Ibrahimovic,40,,normal,ESPN
+2012-0054,PSG,Zlatan Ibrahimović,40,,normal,ESPN
 2012-0054,PSG,Blaise Matuidi,72,,normal,ESPN
-2012-0054,PSG,Zlatan Ibrahimovic,90,,normal,ESPN
+2012-0054,PSG,Zlatan Ibrahimović,90,,normal,ESPN
 2012-0055,Valenciennes,Mathieu Dossevi,11,,normal,ESPN
 2012-0055,Brest,Jonathan Ayité,61,,normal,ESPN
 2012-0055,Brest,Eden Ben Basat,76,,penalti,ESPN
@@ -9533,8 +9533,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0078,Lyon,Bafetimbi Gomis,23,,normal,ESPN
 2012-0078,Lorient,Jeremie Aliadiere,47,,normal,ESPN
 2012-0079,Olympique de Marseille,André-Pierre Gignac,17,,normal,ESPN
-2012-0079,PSG,Zlatan Ibrahimovic,23,,normal,ESPN
-2012-0079,PSG,Zlatan Ibrahimovic,25,,falta,ESPN
+2012-0079,PSG,Zlatan Ibrahimović,23,,normal,ESPN
+2012-0079,PSG,Zlatan Ibrahimović,25,,falta,ESPN
 2012-0079,Olympique de Marseille,André-Pierre Gignac,32,,normal,ESPN
 2012-0080,Brest,Eden Ben Basat,37,,normal,ESPN
 2012-0080,Bordeaux,Cheick Diabaté,68,,normal,ESPN
@@ -9563,7 +9563,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0090,Lyon,Bafetimbi Gomis,57,,normal,ESPN
 2012-0091,Saint-Étienne,Pierre-Emerick Aubameyang,22,,normal,ESPN
 2012-0091,Saint-Étienne,Renaud Cohade,49,,normal,ESPN
-2012-0092,PSG,Zlatan Ibrahimovic,74,,normal,ESPN
+2012-0092,PSG,Zlatan Ibrahimović,74,,normal,ESPN
 2012-0093,Lille,Gaëtan Bong,2,,contra,ESPN
 2012-0093,Lille,Dimitri Payet,41,,normal,ESPN
 2012-0093,Valenciennes,Anthony Tallec,70,,normal,ESPN
@@ -9684,8 +9684,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0132,Nice,Dario Cvitanich,44,,penalti,ESPN
 2012-0133,PSG,Maxwell,17,,normal,ESPN
 2012-0133,PSG,Blaise Matuidi,63,,normal,ESPN
-2012-0133,PSG,Zlatan Ibrahimovic,70,,normal,ESPN
-2012-0133,PSG,Zlatan Ibrahimovic,89,,normal,ESPN
+2012-0133,PSG,Zlatan Ibrahimović,70,,normal,ESPN
+2012-0133,PSG,Zlatan Ibrahimović,89,,normal,ESPN
 2012-0134,Bastia,Anthony Modeste,11,,normal,ESPN
 2012-0134,Lorient,Lamine Koné,31,,normal,ESPN
 2012-0134,Bastia,Wahbi Khazri,34,,normal,ESPN
@@ -9707,7 +9707,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0143,Bordeaux,Yoan Gouffran,47,,normal,ESPN
 2012-0143,Sochaux,Rafael Dias,87,,falta,ESPN
 2012-0145,Nice,Eric Bauthéac,76,,normal,ESPN
-2012-0145,PSG,Zlatan Ibrahimovic,82,,falta,ESPN
+2012-0145,PSG,Zlatan Ibrahimović,82,,falta,ESPN
 2012-0145,Nice,Valentin Eysseric,86,,normal,ESPN
 2012-0146,Lyon,Bafetimbi Gomis,26,,normal,ESPN
 2012-0147,Valenciennes,Foued Kadir,6,,normal,ESPN
@@ -9729,7 +9729,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0155,Montpellier,John Utaka,28,,normal,ESPN
 2012-0155,Montpellier,Rémy Cabella,32,,normal,ESPN
 2012-0155,Montpellier,Younès Belhanda,67,,normal,ESPN
-2012-0156,PSG,Zlatan Ibrahimovic,28,,normal,ESPN
+2012-0156,PSG,Zlatan Ibrahimović,28,,normal,ESPN
 2012-0156,PSG,Ezequiel Lavezzi,31,,normal,ESPN
 2012-0156,PSG,Thiago Motta,84,,normal,ESPN
 2012-0156,PSG,Kevin Gameiro,86,,normal,ESPN
@@ -9744,9 +9744,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0161,Lille,Marko Basa,55,,normal,ESPN
 2012-0161,Lille,Dimitri Payet,83,,normal,ESPN
 2012-0162,Nice,Dario Cvitanich,66,,penalti,ESPN
-2012-0163,PSG,Zlatan Ibrahimovic,28,,normal,ESPN
-2012-0163,PSG,Zlatan Ibrahimovic,49,,normal,ESPN
-2012-0163,PSG,Zlatan Ibrahimovic,53,,normal,ESPN
+2012-0163,PSG,Zlatan Ibrahimović,28,,normal,ESPN
+2012-0163,PSG,Zlatan Ibrahimović,49,,normal,ESPN
+2012-0163,PSG,Zlatan Ibrahimović,53,,normal,ESPN
 2012-0163,PSG,Ezequiel Lavezzi,82,,normal,ESPN
 2012-0164,Ajaccio,Adrian Mutu,31,,falta,ESPN
 2012-0164,Ajaccio,Mickaël Tacalfred,77,,contra,ESPN
@@ -9789,7 +9789,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0179,Lorient,Jeremie Aliadiere,20,,normal,ESPN
 2012-0179,Lorient,Alain Traoré,38,,normal,ESPN
 2012-0180,PSG,Blaise Matuidi,45,1,normal,ESPN
-2012-0181,PSG,Zlatan Ibrahimovic,55,,normal,ESPN
+2012-0181,PSG,Zlatan Ibrahimović,55,,normal,ESPN
 2012-0181,PSG,Kevin Gameiro,73,,normal,ESPN
 2012-0181,PSG,Bernard Mendy,90,2,contra,ESPN
 2012-0182,Ajaccio,Adrian Mutu,2,,normal,ESPN
@@ -9868,7 +9868,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0207,Toulouse,Franck Tabanou,57,,normal,ESPN
 2012-0207,Toulouse,Franck Tabanou,78,,normal,ESPN
 2012-0207,Nancy,Loosémy Karaboué,89,,normal,ESPN
-2012-0208,PSG,Zlatan Ibrahimovic,43,,normal,ESPN
+2012-0208,PSG,Zlatan Ibrahimović,43,,normal,ESPN
 2012-0209,Nice,Renato Civelli,77,,normal,ESPN
 2012-0209,Nice,Neal Maupay,85,,normal,ESPN
 2012-0210,Rennes,Romain Alessandrini,33,,normal,ESPN
@@ -9897,7 +9897,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0219,Bordeaux,Henri Saivet,58,,normal,ESPN
 2012-0220,PSG,Aurélien Chedjou,68,,contra,ESPN
 2012-0221,PSG,Javier Pastore,4,,normal,ESPN
-2012-0221,PSG,Zlatan Ibrahimovic,36,,normal,ESPN
+2012-0221,PSG,Zlatan Ibrahimović,36,,normal,ESPN
 2012-0221,PSG,Mamadou Sakho,70,,normal,ESPN
 2012-0221,PSG,Gregory van der Wiel,72,,normal,ESPN
 2012-0222,Lorient,Yann Jouffre,30,,normal,ESPN
@@ -9923,7 +9923,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0229,Montpellier,Younès Belhanda,70,,normal,ESPN
 2012-0230,Nancy,Salif Sané,73,,normal,ESPN
 2012-0231,PSG,Jérémy Ménez,56,,normal,ESPN
-2012-0231,PSG,Zlatan Ibrahimovic,71,,penalti,ESPN
+2012-0231,PSG,Zlatan Ibrahimović,71,,penalti,ESPN
 2012-0231,Bastia,Wahbi Khazri,83,,falta,ESPN
 2012-0231,PSG,Ezequiel Lavezzi,89,,normal,ESPN
 2012-0232,Ajaccio,Ricardo Faty,31,,normal,ESPN
@@ -9994,7 +9994,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0259,Lyon,Rachid Ghezzal,50,,normal,ESPN
 2012-0259,Lyon,Arnold Mvuemba,90,2,normal,ESPN
 2012-0260,PSG,Nicolas Nkoulou,11,,contra,ESPN
-2012-0260,PSG,Zlatan Ibrahimovic,90,1,normal,ESPN
+2012-0260,PSG,Zlatan Ibrahimović,90,1,normal,ESPN
 2012-0261,Montpellier,Hilton,75,,normal,ESPN
 2012-0261,Montpellier,Souleymane Camara,86,,normal,ESPN
 2012-0262,Saint-Étienne,Pierre-Emerick Aubameyang,7,,penalti,ESPN
@@ -10034,8 +10034,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0274,Évian,Cédric Barbosa,74,,normal,ESPN
 2012-0274,Évian,Saber Khalifa,78,,normal,ESPN
 2012-0275,Nancy,Benjamin Moukandjo,36,,normal,ESPN
-2012-0275,PSG,Zlatan Ibrahimovic,59,,normal,ESPN
-2012-0275,PSG,Zlatan Ibrahimovic,62,,normal,ESPN
+2012-0275,PSG,Zlatan Ibrahimović,59,,normal,ESPN
+2012-0275,PSG,Zlatan Ibrahimović,62,,normal,ESPN
 2012-0276,Toulouse,Adrien Rabiot,45,,normal,ESPN
 2012-0277,Valenciennes,Maor Melikson,24,,normal,ESPN
 2012-0277,Lille,Ronny Rodelin,55,,normal,ESPN
@@ -10063,7 +10063,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0287,Reims,Mohamed Fofana,32,,normal,ESPN
 2012-0288,Nancy,Djamel Bakar,23,,normal,ESPN
 2012-0289,PSG,Javier Pastore,9,,normal,ESPN
-2012-0289,PSG,Zlatan Ibrahimovic,19,,penalti,ESPN
+2012-0289,PSG,Zlatan Ibrahimović,19,,penalti,ESPN
 2012-0289,Saint-Étienne,Alex,37,,contra,ESPN
 2012-0289,Saint-Étienne,François Clerc,72,,normal,ESPN
 2012-0291,PSG,Kevin Gameiro,80,,normal,ESPN
@@ -10109,7 +10109,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0305,Bastia,Florian Thauvin,71,,normal,ESPN
 2012-0305,Bastia,Anthony Modeste,79,,penalti,ESPN
 2012-0306,PSG,Jérémy Ménez,56,,normal,ESPN
-2012-0306,PSG,Zlatan Ibrahimovic,90,3,normal,ESPN
+2012-0306,PSG,Zlatan Ibrahimović,90,3,normal,ESPN
 2012-0307,Nice,Eric Bauthéac,1,,normal,ESPN
 2012-0307,Toulouse,Wissam Ben Yedder,8,,normal,ESPN
 2012-0307,Toulouse,Étienne Capoue,19,,normal,ESPN
@@ -10166,7 +10166,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0324,Sochaux,Cédric Bakambu,64,,normal,ESPN
 2012-0324,Bordeaux,Cheick Diabaté,78,,normal,ESPN
 2012-0325,PSG,Jérémy Ménez,10,,normal,ESPN
-2012-0325,PSG,Zlatan Ibrahimovic,65,,penalti,ESPN
+2012-0325,PSG,Zlatan Ibrahimović,65,,penalti,ESPN
 2012-0325,PSG,Clément Chantôme,88,,normal,ESPN
 2012-0326,Bastia,Wahbi Khazri,47,,normal,ESPN
 2012-0326,Lille,Lucas Digne,85,,normal,ESPN
@@ -10268,9 +10268,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0365,Toulouse,Issiaga Sylla,14,,normal,ESPN
 2012-0365,Toulouse,Jean-Daniel Akpa Akpro,21,,normal,ESPN
 2012-0365,Sochaux,Giovanni Sio,42,,normal,ESPN
-2012-0367,PSG,Zlatan Ibrahimovic,5,,normal,ESPN
+2012-0367,PSG,Zlatan Ibrahimović,5,,normal,ESPN
 2012-0367,PSG,Blaise Matuidi,31,,normal,ESPN
-2012-0367,PSG,Zlatan Ibrahimovic,36,,falta,ESPN
+2012-0367,PSG,Zlatan Ibrahimović,36,,falta,ESPN
 2012-0367,Brest,Charlison Benschop,81,,normal,ESPN
 2012-0368,Reims,Grzegorz Krychowiak,33,,penalti,ESPN
 2012-0369,Ajaccio,Fousséni Diawara,5,,normal,ESPN
@@ -10279,7 +10279,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0370,Lyon,Clément Grenier,76,,falta,ESPN
 2012-0371,Nice,Dario Cvitanich,50,,normal,ESPN
 2012-0371,Nice,Eric Bauthéac,77,,normal,ESPN
-2012-0372,PSG,Zlatan Ibrahimovic,51,,normal,ESPN
+2012-0372,PSG,Zlatan Ibrahimović,51,,normal,ESPN
 2012-0372,PSG,Kevin Gameiro,62,,normal,ESPN
 2012-0372,PSG,Kevin Gameiro,65,,normal,ESPN
 2012-0372,Lorient,Arnaud Le Lan,84,,penalti,ESPN
@@ -10364,7 +10364,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0031,Lyon,Jordan Ferri,49,,normal,ESPN
 2013-0032,Lorient,Vincent Aboubakar,14,,normal,ESPN
 2013-0034,PSG,Adrien Rabiot,90,1,normal,ESPN
-2013-0034,PSG,Zlatan Ibrahimovic,90,3,normal,ESPN
+2013-0034,PSG,Zlatan Ibrahimović,90,3,normal,ESPN
 2013-0035,Bastia,Claudiu Keserü,43,,normal,ESPN
 2013-0035,Toulouse,Martin Braithwaite,57,,normal,ESPN
 2013-0035,Bastia,Romaric,67,,normal,ESPN
@@ -10424,7 +10424,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0059,Lyon,Bafetimbi Gomis,26,,normal,ESPN
 2013-0059,Lyon,Clément Grenier,55,,falta,ESPN
 2013-0059,Lyon,Jimmy Briand,72,,normal,ESPN
-2013-0060,PSG,Zlatan Ibrahimovic,5,,normal,ESPN
+2013-0060,PSG,Zlatan Ibrahimović,5,,normal,ESPN
 2013-0060,Monaco,Radamel Falcao,20,,normal,ESPN
 2013-0061,Lille,Salomon Kalou,12,,normal,ESPN
 2013-0061,Lille,Jesper Hansen,32,,contra,ESPN
@@ -10501,7 +10501,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0089,Montpellier,Victor Montaño,68,,normal,ESPN
 2013-0090,Olympique de Marseille,André Ayew,34,,penalti,ESPN
 2013-0090,PSG,Maxwell,45,,normal,ESPN
-2013-0090,PSG,Zlatan Ibrahimovic,66,,penalti,ESPN
+2013-0090,PSG,Zlatan Ibrahimović,66,,penalti,ESPN
 2013-0091,Nice,Dario Cvitanich,40,,normal,ESPN
 2013-0092,Toulouse,Óscar Trejo,42,,normal,ESPN
 2013-0092,Reims,Prince Oniangué,59,,normal,ESPN
@@ -10511,8 +10511,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0094,Guingamp,Thibault Giresse,74,,normal,ESPN
 2013-0094,Guingamp,Ladislas Dounima,78,,normal,ESPN
 2013-0095,Lille,Pape Souaré,4,,normal,ESPN
-2013-0096,PSG,Zlatan Ibrahimovic,10,,normal,ESPN
-2013-0096,PSG,Zlatan Ibrahimovic,13,,normal,ESPN
+2013-0096,PSG,Zlatan Ibrahimović,10,,normal,ESPN
+2013-0096,PSG,Zlatan Ibrahimović,13,,normal,ESPN
 2013-0096,PSG,Edinson Cavani,62,,normal,ESPN
 2013-0096,PSG,Edinson Cavani,89,,penalti,ESPN
 2013-0097,Rennes,Foued Kadir,7,,normal,ESPN
@@ -10588,10 +10588,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0120,Nice,Dario Cvitanich,77,,penalti,ESPN
 2013-0121,Évian,Daniel Wass,20,,normal,ESPN
 2013-0121,Monaco,Radamel Falcao,27,,normal,ESPN
-2013-0124,PSG,Zlatan Ibrahimovic,39,,normal,ESPN
-2013-0124,PSG,Zlatan Ibrahimovic,57,,penalti,ESPN
+2013-0124,PSG,Zlatan Ibrahimović,39,,normal,ESPN
+2013-0124,PSG,Zlatan Ibrahimović,57,,penalti,ESPN
 2013-0124,Nice,Nemanja Pejcinovic,70,,normal,ESPN
-2013-0124,PSG,Zlatan Ibrahimovic,75,,normal,ESPN
+2013-0124,PSG,Zlatan Ibrahimović,75,,normal,ESPN
 2013-0125,Bastia,Gianni Bruno,8,,normal,ESPN
 2013-0126,Ajaccio,Paul Lasne,7,,normal,ESPN
 2013-0126,Toulouse,Issiaga Sylla,42,,normal,ESPN
@@ -10622,7 +10622,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0135,Valenciennes,Jean-Christophe Bahebeck,66,,normal,ESPN
 2013-0136,PSG,Lucas Moura,24,,normal,ESPN
 2013-0136,PSG,Jérémy Ménez,60,,normal,ESPN
-2013-0136,PSG,Zlatan Ibrahimovic,90,,normal,ESPN
+2013-0136,PSG,Zlatan Ibrahimović,90,,normal,ESPN
 2013-0137,Rennes,Jean-Armel Kana-Biyik,63,,normal,ESPN
 2013-0137,Bordeaux,Cheick Diabaté,64,,normal,ESPN
 2013-0138,Monaco,Mounir Obaddi,70,,normal,ESPN
@@ -10652,9 +10652,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0148,Bordeaux,Nico Mau,55,,normal,ESPN
 2013-0148,Bordeaux,Jussie,68,,normal,ESPN
 2013-0149,PSG,Edinson Cavani,36,,normal,ESPN
-2013-0149,PSG,Zlatan Ibrahimovic,41,,penalti,ESPN
+2013-0149,PSG,Zlatan Ibrahimović,41,,penalti,ESPN
 2013-0149,PSG,Thiago Silva,60,,normal,ESPN
-2013-0149,PSG,Zlatan Ibrahimovic,83,,penalti,ESPN
+2013-0149,PSG,Zlatan Ibrahimović,83,,penalti,ESPN
 2013-0150,Bastia,Milos Krasic,49,,normal,ESPN
 2013-0150,Bastia,Wahbi Khazri,90,5,normal,ESPN
 2013-0151,Valenciennes,José Saez,52,,normal,ESPN
@@ -10685,8 +10685,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0163,PSG,Thiago Silva,14,,normal,ESPN
 2013-0163,PSG,Ezequiel Lavezzi,47,,normal,ESPN
 2013-0163,PSG,Edinson Cavani,62,,normal,ESPN
-2013-0163,PSG,Zlatan Ibrahimovic,86,,falta,ESPN
-2013-0163,PSG,Zlatan Ibrahimovic,90,1,normal,ESPN
+2013-0163,PSG,Zlatan Ibrahimović,86,,falta,ESPN
+2013-0163,PSG,Zlatan Ibrahimović,90,1,normal,ESPN
 2013-0164,Reims,Gaetan Charbonnier,90,3,normal,ESPN
 2013-0165,Valenciennes,Tongo Doumbia,18,,normal,ESPN
 2013-0165,Guingamp,Younousse Sankharé,70,,normal,ESPN
@@ -10711,7 +10711,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0174,Nantes,Papy Djilobodji,82,,normal,ESPN
 2013-0175,Nice,Eric Bauthéac,24,,normal,ESPN
 2013-0176,PSG,Thiago Motta,19,,normal,ESPN
-2013-0176,PSG,Zlatan Ibrahimovic,52,,penalti,ESPN
+2013-0176,PSG,Zlatan Ibrahimović,52,,penalti,ESPN
 2013-0176,Rennes,Romain Alessandrini,67,,falta,ESPN
 2013-0176,PSG,Edinson Cavani,90,1,normal,ESPN
 2013-0177,Valenciennes,Tongo Doumbia,55,,normal,ESPN
@@ -10749,7 +10749,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0188,Bordeaux,Nico Mau,66,,normal,ESPN
 2013-0188,Olympique de Marseille,Alaixys Romao,73,,normal,ESPN
 2013-0188,Olympique de Marseille,André-Pierre Gignac,74,,normal,ESPN
-2013-0189,PSG,Zlatan Ibrahimovic,36,,falta,ESPN
+2013-0189,PSG,Zlatan Ibrahimović,36,,falta,ESPN
 2013-0189,Lille,Rio Mavuba,44,,normal,ESPN
 2013-0189,Lille,Salomon Kalou,53,,penalti,ESPN
 2013-0189,PSG,Marko Basa,72,,contra,ESPN
@@ -10784,10 +10784,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0204,Nice,Dario Cvitanich,90,1,normal,ESPN
 2013-0205,Bastia,Adama Ba,42,,normal,ESPN
 2013-0207,PSG,Thiago Silva,10,,normal,ESPN
-2013-0207,PSG,Zlatan Ibrahimovic,36,,penalti,ESPN
+2013-0207,PSG,Zlatan Ibrahimović,36,,penalti,ESPN
 2013-0207,PSG,Thiago Motta,51,,normal,ESPN
 2013-0207,PSG,Edinson Cavani,58,,normal,ESPN
-2013-0207,PSG,Zlatan Ibrahimovic,64,,normal,ESPN
+2013-0207,PSG,Zlatan Ibrahimović,64,,normal,ESPN
 2013-0208,Lyon,Alexandre Lacazette,25,,normal,ESPN
 2013-0208,Lyon,Gueïda Fofana,84,,normal,ESPN
 2013-0209,Monaco,Layvin Kurzawa,36,,normal,ESPN
@@ -10814,7 +10814,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0219,Olympique de Marseille,André-Pierre Gignac,31,,normal,ESPN
 2013-0219,Valenciennes,Arthur Masuaku,37,,normal,ESPN
 2013-0219,Olympique de Marseille,Florian Thauvin,63,,normal,ESPN
-2013-0220,PSG,Zlatan Ibrahimovic,58,,normal,ESPN
+2013-0220,PSG,Zlatan Ibrahimović,58,,normal,ESPN
 2013-0220,PSG,Alex,88,,normal,ESPN
 2013-0221,Saint-Étienne,Renaud Cohade,45,1,normal,ESPN
 2013-0221,Saint-Étienne,Benjamin Corgnet,56,,normal,ESPN
@@ -10871,7 +10871,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0239,Bastia,François Modesto,45,2,normal,ESPN
 2013-0239,Bastia,Gianni Bruno,90,2,penalti,ESPN
 2013-0240,PSG,Ezequiel Lavezzi,18,,normal,ESPN
-2013-0240,PSG,Zlatan Ibrahimovic,50,,normal,ESPN
+2013-0240,PSG,Zlatan Ibrahimović,50,,normal,ESPN
 2013-0240,PSG,Gary Kagelmacher,52,,contra,ESPN
 2013-0241,Lorient,Wesley Lautoa,41,,normal,ESPN
 2013-0241,Toulouse,Wissam Ben Yedder,59,,normal,ESPN
@@ -10916,12 +10916,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0257,Rennes,Paul-Georges Ntep,16,,normal,ESPN
 2013-0257,Rennes,Anders Konradsen,63,,normal,ESPN
 2013-0257,Rennes,Ola Toivonen,90,,normal,ESPN
-2013-0259,PSG,Zlatan Ibrahimovic,32,,penalti,ESPN
+2013-0259,PSG,Zlatan Ibrahimović,32,,penalti,ESPN
 2013-0259,Toulouse,Wissam Ben Yedder,44,,normal,ESPN
 2013-0259,PSG,Ezequiel Lavezzi,55,,normal,ESPN
-2013-0259,PSG,Zlatan Ibrahimovic,68,,normal,ESPN
+2013-0259,PSG,Zlatan Ibrahimović,68,,normal,ESPN
 2013-0259,Toulouse,Wissam Ben Yedder,72,,normal,ESPN
-2013-0259,PSG,Zlatan Ibrahimovic,89,,normal,ESPN
+2013-0259,PSG,Zlatan Ibrahimović,89,,normal,ESPN
 2013-0260,Bordeaux,Henri Saivet,22,,normal,ESPN
 2013-0260,Lorient,Sadio Diallo,26,,normal,ESPN
 2013-0260,Bordeaux,Cheick Diabaté,36,,normal,ESPN
@@ -10959,7 +10959,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0274,Nantes,Serge Gakpé,8,,normal,ESPN
 2013-0274,Nantes,Filip Djordjevic,76,,normal,ESPN
 2013-0274,Ajaccio,Sigamary Diarra,90,2,normal,ESPN
-2013-0275,PSG,Zlatan Ibrahimovic,6,,normal,ESPN
+2013-0275,PSG,Zlatan Ibrahimović,6,,normal,ESPN
 2013-0275,PSG,Ezequiel Lavezzi,19,,normal,ESPN
 2013-0275,PSG,Ezequiel Lavezzi,88,,normal,ESPN
 2013-0276,Reims,Grzegorz Krychowiak,22,,penalti,ESPN
@@ -10998,8 +10998,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0289,Lyon,Jimmy Briand,32,,normal,ESPN
 2013-0289,Monaco,Dimitar Berbatov,52,,normal,ESPN
 2013-0289,Lyon,Jimmy Briand,78,,normal,ESPN
-2013-0290,PSG,Zlatan Ibrahimovic,14,,normal,ESPN
-2013-0290,PSG,Zlatan Ibrahimovic,41,,normal,ESPN
+2013-0290,PSG,Zlatan Ibrahimović,14,,normal,ESPN
+2013-0290,PSG,Zlatan Ibrahimović,41,,normal,ESPN
 2013-0291,PSG,Thiago Motta,41,,normal,ESPN
 2013-0292,Nantes,Serge Gakpé,3,,normal,ESPN
 2013-0292,Nantes,Koffi Djidji,21,,normal,ESPN
@@ -11215,7 +11215,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0375,Lyon,Bakary Koné,5,,normal,ESPN
 2013-0376,Olympique de Marseille,André Ayew,51,,normal,ESPN
 2013-0377,PSG,Ezequiel Lavezzi,2,,normal,ESPN
-2013-0377,PSG,Zlatan Ibrahimovic,20,,normal,ESPN
+2013-0377,PSG,Zlatan Ibrahimović,20,,normal,ESPN
 2013-0377,PSG,Lucas Moura,49,,normal,ESPN
 2013-0377,PSG,Adrien Rabiot,88,,normal,ESPN
 2013-0379,Rennes,Abdoulaye Doucouré,34,,normal,ESPN
@@ -11226,10 +11226,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0380,Toulouse,Wissam Ben Yedder,45,,penalti,ESPN
 2013-0380,Valenciennes,Anthony Tallec,87,,normal,ESPN
 2013-0380,Toulouse,Wissam Ben Yedder,90,1,normal,ESPN
-2014-0001,PSG,Zlatan Ibrahimovic,7,,normal,ESPN
+2014-0001,PSG,Zlatan Ibrahimović,7,,normal,ESPN
 2014-0001,Reims,Prince Oniangué,22,,normal,ESPN
 2014-0001,Reims,Antoine Devaux,34,,normal,ESPN
-2014-0001,PSG,Zlatan Ibrahimovic,63,,normal,ESPN
+2014-0001,PSG,Zlatan Ibrahimović,63,,normal,ESPN
 2014-0002,Saint-Étienne,Mevlut Erdinç,39,,penalti,ESPN
 2014-0002,Saint-Étienne,Mevlut Erdinç,90,2,normal,ESPN
 2014-0003,Caen,N'Golo Kanté,12,,normal,ESPN
@@ -11320,10 +11320,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0039,Bastia,Junior Tallo,18,,normal,ESPN
 2014-0039,Bordeaux,Diego Rolán,78,,normal,ESPN
 2014-0040,PSG,Stéphane Ruffier,24,,contra,ESPN
-2014-0040,PSG,Zlatan Ibrahimovic,41,,normal,ESPN
-2014-0040,PSG,Zlatan Ibrahimovic,62,,normal,ESPN
+2014-0040,PSG,Zlatan Ibrahimović,41,,normal,ESPN
+2014-0040,PSG,Zlatan Ibrahimović,62,,normal,ESPN
 2014-0040,PSG,Edinson Cavani,63,,normal,ESPN
-2014-0040,PSG,Zlatan Ibrahimovic,72,,normal,ESPN
+2014-0040,PSG,Zlatan Ibrahimović,72,,normal,ESPN
 2014-0041,Lyon,Nabil Fekir,30,,normal,ESPN
 2014-0041,Monaco,Lucas Ocampos,39,,normal,ESPN
 2014-0041,Lyon,Corentin Tolisso,73,,normal,ESPN
@@ -11551,7 +11551,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0139,Olympique de Marseille,Michy Batshuayi,89,,normal,ESPN
 2014-0140,Olympique de Marseille,Florian Thauvin,24,,normal,ESPN
 2014-0140,Olympique de Marseille,Rod Fanni,39,,normal,ESPN
-2014-0141,PSG,Zlatan Ibrahimovic,15,,penalti,ESPN
+2014-0141,PSG,Zlatan Ibrahimović,15,,penalti,ESPN
 2014-0142,Lens,Alharbi El Jadeyaoui,65,,normal,ESPN
 2014-0142,Lens,Benjamin Bourigeaud,79,,normal,ESPN
 2014-0143,Montpellier,Hilton,17,,normal,ESPN
@@ -11607,8 +11607,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0162,Bordeaux,Cheick Diabaté,64,,normal,ESPN
 2014-0162,Bordeaux,Cheick Diabaté,66,,normal,ESPN
 2014-0163,Nantes,Alejandro Bedoya,8,,normal,ESPN
-2014-0163,PSG,Zlatan Ibrahimovic,34,,normal,ESPN
-2014-0163,PSG,Zlatan Ibrahimovic,48,,falta,ESPN
+2014-0163,PSG,Zlatan Ibrahimović,34,,normal,ESPN
+2014-0163,PSG,Zlatan Ibrahimović,48,,falta,ESPN
 2014-0164,Nice,Jordan Amavi,32,,normal,ESPN
 2014-0164,Caen,Mathieu Duhamel,39,,penalti,ESPN
 2014-0164,Caen,Lenny Nangis,45,,normal,ESPN
@@ -11753,7 +11753,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0214,Montpellier,Kévin Berigaud,57,,normal,ESPN
 2014-0214,Montpellier,Anthony Mounier,78,,normal,ESPN
 2014-0214,Montpellier,Lucas Barrios,82,,normal,ESPN
-2014-0216,PSG,Zlatan Ibrahimovic,60,,penalti,ESPN
+2014-0216,PSG,Zlatan Ibrahimović,60,,penalti,ESPN
 2014-0217,Évian,Adrien Thomasson,4,,normal,ESPN
 2014-0218,Lyon,Alexandre Lacazette,31,,penalti,ESPN
 2014-0218,Lyon,Corentin Tolisso,83,,normal,ESPN
@@ -11794,14 +11794,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0237,Olympique de Marseille,Lucas Ocampos,60,,normal,ESPN
 2014-0238,Guingamp,Dorian Lévêque,51,,normal,ESPN
 2014-0240,Lyon,Clinton N'Jie,31,,normal,ESPN
-2014-0240,PSG,Zlatan Ibrahimovic,69,,penalti,ESPN
+2014-0240,PSG,Zlatan Ibrahimović,69,,penalti,ESPN
 2014-0241,Reims,Nicolas de Préville,6,,normal,ESPN
 2014-0241,Olympique de Marseille,Dimitri Payet,58,,normal,ESPN
 2014-0241,Olympique de Marseille,André Ayew,69,,normal,ESPN
 2014-0241,Reims,David N'Gog,90,,normal,ESPN
 2014-0242,Bastia,Giovanni Sio,30,,normal,ESPN
 2014-0242,Bastia,Floyd Ayité,75,,normal,ESPN
-2014-0244,PSG,Zlatan Ibrahimovic,2,,normal,ESPN
+2014-0244,PSG,Zlatan Ibrahimović,2,,normal,ESPN
 2014-0244,PSG,Ezequiel Lavezzi,40,,normal,ESPN
 2014-0244,Caen,Emiliano Sala,89,,normal,ESPN
 2014-0244,Caen,Hervé Bazile,90,2,falta,ESPN
@@ -11872,7 +11872,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0271,Monaco,Almamy Touré,60,,normal,ESPN
 2014-0271,Évian,Modou Sougou,78,,normal,ESPN
 2014-0272,PSG,David Luiz,43,,falta,ESPN
-2014-0272,PSG,Zlatan Ibrahimovic,60,,penalti,ESPN
+2014-0272,PSG,Zlatan Ibrahimović,60,,penalti,ESPN
 2014-0272,Lens,Yoann Touzghar,68,,normal,ESPN
 2014-0272,PSG,Blaise Matuidi,80,,normal,ESPN
 2014-0272,PSG,Javier Pastore,82,,normal,ESPN
@@ -11919,17 +11919,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0285,Montpellier,Morgan Sanson,90,2,normal,ESPN
 2014-0286,Lens,Pablo Chavarría,76,,normal,ESPN
 2014-0287,Bordeaux,Lamine Sané,18,,normal,ESPN
-2014-0287,PSG,Zlatan Ibrahimovic,50,,normal,ESPN
+2014-0287,PSG,Zlatan Ibrahimović,50,,normal,ESPN
 2014-0287,Bordeaux,Wahbi Khazri,70,,normal,ESPN
-2014-0287,PSG,Zlatan Ibrahimovic,85,,penalti,ESPN
+2014-0287,PSG,Zlatan Ibrahimović,85,,penalti,ESPN
 2014-0287,Bordeaux,Diego Rolán,88,,normal,ESPN
 2014-0288,Lille,Divock Origi,38,,normal,ESPN
 2014-0288,Lille,Divock Origi,63,,penalti,ESPN
 2014-0288,Lille,Divock Origi,72,,normal,ESPN
-2014-0290,PSG,Zlatan Ibrahimovic,4,,penalti,ESPN
+2014-0290,PSG,Zlatan Ibrahimović,4,,penalti,ESPN
 2014-0290,Lorient,Jordan Ayew,67,,normal,ESPN
-2014-0290,PSG,Zlatan Ibrahimovic,82,,penalti,ESPN
-2014-0290,PSG,Zlatan Ibrahimovic,90,1,normal,ESPN
+2014-0290,PSG,Zlatan Ibrahimović,82,,penalti,ESPN
+2014-0290,PSG,Zlatan Ibrahimović,90,1,normal,ESPN
 2014-0291,Évian,Clarck Nsikulu,85,,normal,ESPN
 2014-0292,Nice,Carlos Eduardo,23,,normal,ESPN
 2014-0292,Lyon,Maxime Gonalons,56,,penalti,ESPN
@@ -12081,11 +12081,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0350,Lille,Djibril Sidibé,74,,normal,ESPN
 2014-0350,Lille,Divock Origi,90,3,normal,ESPN
 2014-0351,PSG,Edinson Cavani,2,,normal,ESPN
-2014-0351,PSG,Zlatan Ibrahimovic,18,,normal,ESPN
+2014-0351,PSG,Zlatan Ibrahimović,18,,normal,ESPN
 2014-0351,PSG,Edinson Cavani,52,,normal,ESPN
 2014-0351,PSG,Maxwell,56,,normal,ESPN
 2014-0351,PSG,Edinson Cavani,70,,normal,ESPN
-2014-0351,PSG,Zlatan Ibrahimovic,90,,penalti,ESPN
+2014-0351,PSG,Zlatan Ibrahimović,90,,penalti,ESPN
 2014-0352,Reims,David N'Gog,40,,normal,ESPN
 2014-0352,Évian,Gilles Sunu,45,3,falta,ESPN
 2014-0352,Évian,Mathieu Duhamel,48,,normal,ESPN
@@ -12310,7 +12310,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0060,Olympique de Marseille,Karim Rekik,68,,normal,ESPN
 2015-0062,PSG,Javier Pastore,18,,normal,ESPN
 2015-0062,PSG,Ángel Di María,76,,normal,ESPN
-2015-0062,PSG,Zlatan Ibrahimovic,83,,normal,ESPN
+2015-0062,PSG,Zlatan Ibrahimović,83,,normal,ESPN
 2015-0063,Saint-Étienne,Thomas Ayasse,13,,contra,ESPN
 2015-0064,Lorient,Benjamin Moukandjo,13,,normal,ESPN
 2015-0064,Lorient,Majeed Waris,36,,normal,ESPN
@@ -12334,7 +12334,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0069,Monaco,Fabinho,90,5,penalti,ESPN
 2015-0070,Reims,David N'Gog,56,,normal,ESPN
 2015-0071,Nantes,Yacine Bammou,11,,normal,ESPN
-2015-0071,PSG,Zlatan Ibrahimovic,48,,normal,ESPN
+2015-0071,PSG,Zlatan Ibrahimović,48,,normal,ESPN
 2015-0071,PSG,Edinson Cavani,73,,normal,ESPN
 2015-0071,PSG,Ángel Di María,80,,normal,ESPN
 2015-0071,PSG,Sèrge Aurier,90,,normal,ESPN
@@ -12384,8 +12384,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0087,Lorient,Zargo Touré,79,,normal,ESPN
 2015-0087,Bordeaux,Adam Ounas,89,,normal,ESPN
 2015-0088,Olympique de Marseille,Michy Batshuayi,30,,normal,ESPN
-2015-0088,PSG,Zlatan Ibrahimovic,41,,penalti,ESPN
-2015-0088,PSG,Zlatan Ibrahimovic,44,,penalti,ESPN
+2015-0088,PSG,Zlatan Ibrahimović,41,,penalti,ESPN
+2015-0088,PSG,Zlatan Ibrahimović,44,,penalti,ESPN
 2015-0089,Caen,Andy Delort,62,,normal,ESPN
 2015-0090,Monaco,Mario Pasalic,39,,normal,ESPN
 2015-0090,Lyon,Rafael,84,,normal,ESPN
@@ -12396,8 +12396,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0093,Nantes,Valentin Rongier,41,,normal,ESPN
 2015-0093,Nantes,Youssouf Sabaly,50,,normal,ESPN
 2015-0093,Nantes,Yacine Bammou,62,,normal,ESPN
-2015-0094,PSG,Zlatan Ibrahimovic,72,,normal,ESPN
-2015-0094,PSG,Zlatan Ibrahimovic,83,,normal,ESPN
+2015-0094,PSG,Zlatan Ibrahimović,72,,normal,ESPN
+2015-0094,PSG,Zlatan Ibrahimović,83,,normal,ESPN
 2015-0095,Caen,Julien Féret,74,,normal,ESPN
 2015-0096,Toulouse,Óscar Trejo,24,,normal,ESPN
 2015-0096,Angers,Cheikh N'Doye,27,,normal,ESPN
@@ -12428,7 +12428,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0107,Lille,Sébastien Corchia,71,,normal,ESPN
 2015-0108,PSG,Layvin Kurzawa,23,,normal,ESPN
 2015-0108,PSG,Edinson Cavani,48,,normal,ESPN
-2015-0108,PSG,Zlatan Ibrahimovic,67,,normal,ESPN
+2015-0108,PSG,Zlatan Ibrahimović,67,,normal,ESPN
 2015-0108,Saint-Étienne,Marco Verratti,73,,contra,ESPN
 2015-0108,PSG,Lucas Moura,87,,normal,ESPN
 2015-0109,Monaco,Bernardo Silva,11,,normal,ESPN
@@ -12464,9 +12464,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0124,Nantes,Yacine Bammou,63,,normal,ESPN
 2015-0124,Montpellier,Hilton,90,,normal,ESPN
 2015-0125,PSG,Ángel Di María,6,,falta,ESPN
-2015-0125,PSG,Zlatan Ibrahimovic,18,,normal,ESPN
+2015-0125,PSG,Zlatan Ibrahimović,18,,normal,ESPN
 2015-0125,PSG,Lucas Moura,66,,normal,ESPN
-2015-0125,PSG,Zlatan Ibrahimovic,75,,normal,ESPN
+2015-0125,PSG,Zlatan Ibrahimović,75,,normal,ESPN
 2015-0125,PSG,Ezequiel Lavezzi,78,,normal,ESPN
 2015-0126,Caen,Julien Féret,62,,normal,ESPN
 2015-0126,Caen,Andy Delort,71,,normal,ESPN
@@ -12517,7 +12517,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0144,Gazélec Ajaccio,Mohamed Larbi,18,,normal,ESPN
 2015-0144,Lorient,Benjamin Moukandjo,31,,penalti,ESPN
 2015-0145,PSG,Edinson Cavani,20,,normal,ESPN
-2015-0145,PSG,Zlatan Ibrahimovic,58,,penalti,ESPN
+2015-0145,PSG,Zlatan Ibrahimović,58,,penalti,ESPN
 2015-0145,PSG,Layvin Kurzawa,67,,normal,ESPN
 2015-0145,PSG,Jean-Kévin Augustin,84,,normal,ESPN
 2015-0145,Troyes,Thomas Ayasse,90,1,normal,ESPN
@@ -12555,8 +12555,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0159,Bastia,Florian Raspentino,88,,normal,ESPN
 2015-0160,Olympique de Marseille,Rémy Cabella,21,,normal,ESPN
 2015-0161,PSG,Edinson Cavani,35,,normal,ESPN
-2015-0161,PSG,Zlatan Ibrahimovic,44,,penalti,ESPN
-2015-0161,PSG,Zlatan Ibrahimovic,61,,normal,ESPN
+2015-0161,PSG,Zlatan Ibrahimović,44,,penalti,ESPN
+2015-0161,PSG,Zlatan Ibrahimović,61,,normal,ESPN
 2015-0162,Nantes,Emiliano Sala,56,,normal,ESPN
 2015-0162,Gazélec Ajaccio,John Tshibumbu,84,,normal,ESPN
 2015-0163,Angers,Cheikh N'Doye,17,,normal,ESPN
@@ -12600,11 +12600,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0178,Angers,Romain Thomas,83,,normal,ESPN
 2015-0179,Gazélec Ajaccio,Jacques Zoua,19,,penalti,ESPN
 2015-0179,Olympique de Marseille,Michy Batshuayi,37,,normal,ESPN
-2015-0180,PSG,Zlatan Ibrahimovic,11,,normal,ESPN
+2015-0180,PSG,Zlatan Ibrahimović,11,,normal,ESPN
 2015-0180,PSG,Sèrge Aurier,17,,normal,ESPN
 2015-0180,Lyon,Jordan Ferri,24,,normal,ESPN
 2015-0180,PSG,Edinson Cavani,61,,normal,ESPN
-2015-0180,PSG,Zlatan Ibrahimovic,77,,penalti,ESPN
+2015-0180,PSG,Zlatan Ibrahimović,77,,penalti,ESPN
 2015-0180,PSG,Lucas Moura,90,1,normal,ESPN
 2015-0181,Nice,Olivier Boscagli,31,,normal,ESPN
 2015-0182,Rennes,Ousmane Dembélé,63,,normal,ESPN
@@ -12612,7 +12612,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0185,Bastia,Floyd Ayité,21,,normal,ESPN
 2015-0185,Bastia,Julien Romain,79,,normal,ESPN
 2015-0186,PSG,Ángel Di María,16,,normal,ESPN
-2015-0186,PSG,Zlatan Ibrahimovic,36,,normal,ESPN
+2015-0186,PSG,Zlatan Ibrahimović,36,,normal,ESPN
 2015-0186,PSG,Ángel Di María,50,,normal,ESPN
 2015-0187,Toulouse,Wissam Ben Yedder,11,,normal,ESPN
 2015-0187,Lille,Sofiane Boufal,87,,normal,ESPN
@@ -12668,7 +12668,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0204,Gazélec Ajaccio,Damjan Djokovic,72,,normal,ESPN
 2015-0205,Bordeaux,Cheick Diabaté,51,,normal,ESPN
 2015-0206,Bastia,Floyd Ayité,48,,normal,ESPN
-2015-0207,PSG,Zlatan Ibrahimovic,73,,normal,ESPN
+2015-0207,PSG,Zlatan Ibrahimović,73,,normal,ESPN
 2015-0208,Saint-Étienne,Alexander Söderlund,76,,normal,ESPN
 2015-0209,Monaco,Thomas Lemar,53,,normal,ESPN
 2015-0209,Monaco,João Moutinho,57,,falta,ESPN
@@ -12692,7 +12692,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0216,Lorient,Yann Jouffre,23,,normal,ESPN
 2015-0216,Nice,Hatem Ben Arfa,35,,normal,ESPN
 2015-0216,Nice,Vincent Koziello,44,,normal,ESPN
-2015-0217,PSG,Zlatan Ibrahimovic,32,,normal,ESPN
+2015-0217,PSG,Zlatan Ibrahimović,32,,normal,ESPN
 2015-0217,PSG,Lucas Moura,40,,normal,ESPN
 2015-0217,PSG,Gregory van der Wiel,54,,normal,ESPN
 2015-0217,Angers,Pierrick Capelle,59,,normal,ESPN
@@ -12722,8 +12722,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0227,Guingamp,Younousse Sankharé,12,,normal,ESPN
 2015-0227,Toulouse,Wissam Ben Yedder,64,,penalti,ESPN
 2015-0227,Guingamp,Jimmy Briand,72,,normal,ESPN
-2015-0228,PSG,Zlatan Ibrahimovic,61,,normal,ESPN
-2015-0228,PSG,Zlatan Ibrahimovic,90,2,normal,ESPN
+2015-0228,PSG,Zlatan Ibrahimović,61,,normal,ESPN
+2015-0228,PSG,Zlatan Ibrahimović,90,2,normal,ESPN
 2015-0229,Bordeaux,Cheick Diabaté,29,,normal,ESPN
 2015-0229,Bordeaux,Cheick Diabaté,51,,normal,ESPN
 2015-0229,Bordeaux,Diego Rolán,67,,normal,ESPN
@@ -12748,7 +12748,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0237,Lyon,Aldo Kalulu,90,3,normal,ESPN
 2015-0238,PSG,Edinson Cavani,6,,normal,ESPN
 2015-0238,Lorient,Raphaël Guerreiro,19,,normal,ESPN
-2015-0238,PSG,Zlatan Ibrahimovic,55,,normal,ESPN
+2015-0238,PSG,Zlatan Ibrahimović,55,,normal,ESPN
 2015-0238,PSG,Layvin Kurzawa,69,,normal,ESPN
 2015-0239,Angers,Arnold Bouka-Moutou,15,,normal,ESPN
 2015-0239,Reims,Hamari Traoré,43,,normal,ESPN
@@ -12771,7 +12771,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0248,Saint-Étienne,Nolan Roux,74,,normal,ESPN
 2015-0249,Lille,Éder,42,,normal,ESPN
 2015-0249,Rennes,Ousmane Dembélé,89,,penalti,ESPN
-2015-0250,PSG,Zlatan Ibrahimovic,2,,normal,ESPN
+2015-0250,PSG,Zlatan Ibrahimović,2,,normal,ESPN
 2015-0250,Olympique de Marseille,Rémy Cabella,25,,normal,ESPN
 2015-0250,PSG,Ángel Di María,71,,normal,ESPN
 2015-0251,Rennes,Arnold Bouka-Moutou,90,1,contra,ESPN
@@ -12819,9 +12819,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0264,Lorient,Raphaël Guerreiro,90,3,falta,ESPN
 2015-0265,PSG,Gregory van der Wiel,12,,normal,ESPN
 2015-0265,Reims,Prince Oniangué,34,,normal,ESPN
-2015-0265,PSG,Zlatan Ibrahimovic,43,,normal,ESPN
+2015-0265,PSG,Zlatan Ibrahimović,43,,normal,ESPN
 2015-0265,PSG,Edinson Cavani,45,1,normal,ESPN
-2015-0265,PSG,Zlatan Ibrahimovic,68,,normal,ESPN
+2015-0265,PSG,Zlatan Ibrahimović,68,,normal,ESPN
 2015-0266,Gazélec Ajaccio,Kévin Mayi,59,,normal,ESPN
 2015-0266,Toulouse,Martin Braithwaite,90,1,normal,ESPN
 2015-0267,Lille,Sofiane Boufal,28,,falta,ESPN
@@ -12899,12 +12899,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0298,PSG,Edinson Cavani,13,,normal,ESPN
 2015-0298,PSG,Javier Pastore,17,,normal,ESPN
 2015-0298,PSG,Adrien Rabiot,19,,normal,ESPN
-2015-0298,PSG,Zlatan Ibrahimovic,46,,normal,ESPN
-2015-0298,PSG,Zlatan Ibrahimovic,52,,normal,ESPN
-2015-0298,PSG,Zlatan Ibrahimovic,55,,normal,ESPN
+2015-0298,PSG,Zlatan Ibrahimović,46,,normal,ESPN
+2015-0298,PSG,Zlatan Ibrahimović,52,,normal,ESPN
+2015-0298,PSG,Zlatan Ibrahimović,55,,normal,ESPN
 2015-0298,PSG,Matthieu Saunier,58,,contra,ESPN
 2015-0298,PSG,Edinson Cavani,75,,normal,ESPN
-2015-0298,PSG,Zlatan Ibrahimovic,88,,normal,ESPN
+2015-0298,PSG,Zlatan Ibrahimović,88,,normal,ESPN
 2015-0299,Nantes,Emiliano Sala,49,,normal,ESPN
 2015-0299,Nantes,Emiliano Sala,69,,normal,ESPN
 2015-0300,Lyon,Rachid Ghezzal,33,,normal,ESPN
@@ -12951,11 +12951,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0313,Angers,Charles Diers,90,2,normal,ESPN
 2015-0314,Saint-Étienne,Nolan Roux,14,,normal,ESPN
 2015-0314,Saint-Étienne,Kévin Théophile-Catherine,58,,normal,ESPN
-2015-0315,PSG,Zlatan Ibrahimovic,15,,normal,ESPN
+2015-0315,PSG,Zlatan Ibrahimović,15,,normal,ESPN
 2015-0315,Nice,Hatem Ben Arfa,18,,normal,ESPN
-2015-0315,PSG,Zlatan Ibrahimovic,34,,falta,ESPN
+2015-0315,PSG,Zlatan Ibrahimović,34,,falta,ESPN
 2015-0315,PSG,David Luiz,48,,normal,ESPN
-2015-0315,PSG,Zlatan Ibrahimovic,82,,normal,ESPN
+2015-0315,PSG,Zlatan Ibrahimović,82,,normal,ESPN
 2015-0316,Rennes,Kamil Grosicki,12,,normal,ESPN
 2015-0316,Rennes,Ousmane Dembélé,15,,normal,ESPN
 2015-0316,Reims,Aïssa Mandi,59,,normal,ESPN
@@ -13012,11 +13012,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0335,Angers,Mohamed Yattara,64,,normal,ESPN
 2015-0335,Bordeaux,Diego Rolán,70,,normal,ESPN
 2015-0335,Angers,Gregory Bourillon,87,,normal,ESPN
-2015-0336,PSG,Zlatan Ibrahimovic,12,,normal,ESPN
+2015-0336,PSG,Zlatan Ibrahimović,12,,normal,ESPN
 2015-0336,PSG,Blaise Matuidi,45,1,normal,ESPN
 2015-0336,PSG,Edinson Cavani,49,,normal,ESPN
 2015-0336,PSG,Ángel Di María,52,,normal,ESPN
-2015-0336,PSG,Zlatan Ibrahimovic,56,,normal,ESPN
+2015-0336,PSG,Zlatan Ibrahimović,56,,normal,ESPN
 2015-0336,PSG,Maxwell,76,,normal,ESPN
 2015-0337,Saint-Étienne,Nolan Roux,75,,normal,ESPN
 2015-0338,Monaco,Bernardo Silva,47,,normal,ESPN
@@ -13053,8 +13053,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0348,Monaco,Hélder Costa,14,,normal,ESPN
 2015-0348,Rennes,Giovanni Sio,80,,normal,ESPN
 2015-0350,PSG,Maxwell,50,,normal,ESPN
-2015-0350,PSG,Zlatan Ibrahimovic,54,,normal,ESPN
-2015-0350,PSG,Zlatan Ibrahimovic,78,,normal,ESPN
+2015-0350,PSG,Zlatan Ibrahimović,54,,normal,ESPN
+2015-0350,PSG,Zlatan Ibrahimović,78,,normal,ESPN
 2015-0350,PSG,Edinson Cavani,90,1,normal,ESPN
 2015-0351,Monaco,Lacina Traoré,17,,normal,ESPN
 2015-0351,Monaco,Nabil Dirar,40,,normal,ESPN
@@ -13084,7 +13084,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0361,PSG,Edinson Cavani,13,,normal,ESPN
 2015-0361,PSG,Edinson Cavani,49,,normal,ESPN
 2015-0361,PSG,Edinson Cavani,58,,normal,ESPN
-2015-0361,PSG,Zlatan Ibrahimovic,90,2,normal,ESPN
+2015-0361,PSG,Zlatan Ibrahimović,90,2,normal,ESPN
 2015-0362,Bordeaux,Malcom,12,,normal,ESPN
 2015-0362,Bordeaux,Cheick Diabaté,21,,normal,ESPN
 2015-0362,Bordeaux,Cheick Diabaté,48,,normal,ESPN
@@ -13102,7 +13102,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0367,Olympique de Marseille,Michy Batshuayi,56,,normal,ESPN
 2015-0368,Bastia,Yannick Cahuzac,43,,normal,ESPN
 2015-0369,Toulouse,Óscar Trejo,53,,normal,ESPN
-2015-0370,PSG,Zlatan Ibrahimovic,59,,normal,ESPN
+2015-0370,PSG,Zlatan Ibrahimović,59,,normal,ESPN
 2015-0370,Bordeaux,Nicolas Pallois,66,,normal,ESPN
 2015-0371,Monaco,Ivan Cavaleiro,3,,normal,ESPN
 2015-0371,Monaco,Fabinho,32,,penalti,ESPN
@@ -13120,10 +13120,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0375,Troyes,Fabien Camus,10,,normal,ESPN
 2015-0375,Olympique de Marseille,Steven Fletcher,61,,normal,ESPN
 2015-0376,Lorient,Benjamin Moukandjo,27,,normal,ESPN
-2015-0377,PSG,Zlatan Ibrahimovic,17,,normal,ESPN
+2015-0377,PSG,Zlatan Ibrahimović,17,,normal,ESPN
 2015-0377,PSG,Lucas Moura,43,,normal,ESPN
 2015-0377,PSG,Marquinhos,52,,normal,ESPN
-2015-0377,PSG,Zlatan Ibrahimovic,89,,normal,ESPN
+2015-0377,PSG,Zlatan Ibrahimović,89,,normal,ESPN
 2015-0378,Caen,Andy Delort,14,,penalti,ESPN
 2015-0379,Reims,Aïssa Mandi,14,,normal,ESPN
 2015-0379,Reims,Diego,34,,normal,ESPN

@@ -83,6 +83,9 @@ DERROTA_DOIS_OGOL = {
                                        "fecha com derrota para os dois",
 }
 # clube que não está na temporada seguinte sem ter caído: (ano, clube) -> motivo (os cipriotas entram sozinhos)
+# data do ogol corrigida pelo transfermarkt onde o ogol põe um clube com 2 jogos no mesmo dia: id -> data
+# (GRE1-006: 2023/24, Aris x Panserraikos da 8ª rodada em 03/02/2024, dia do jogo da 21ª)
+DATAS_OGOL = {"9461099": "2023-10-21"}
 # saiu da liga sem cair (D-18; GRE1-003)
 NAO_REBAIXADOS: dict[tuple, str] = {
     (2004, "Chalkidona"): "fundiu-se com o Atromitos em 2005 (a caixa da Wikipédia lista como rebaixados só Aris, "
@@ -280,7 +283,8 @@ def carregar_ogol(a: int) -> list[dict]:
             raise SystemExit(f"{temporada(a)}: clube do ogol sem cadastro: {o['mandante']} ({o['mandante_id']}) x "
                              f"{o['visitante']} ({o['visitante_id']})")
         r = re.match(r"^R(\d+)$", o["fase"] or "")
-        res.append({"data": o["data"], "m": m, "v": v, "nm": o["mandante"], "nv": o["visitante"], "gm": o["gols_mandante"],
+        res.append({"data": DATAS_OGOL.get(str(o["id"]), o["data"]), "m": m, "v": v, "nm": o["mandante"], "nv": o["visitante"],
+                    "gm": o["gols_mandante"],
                     "gv": o["gols_visitante"], "rodada": int(r.group(1)) if r else None, "fonte": "ogol", "ogol": o,
                     "fase": "Liga", "grupo": None})
     return res

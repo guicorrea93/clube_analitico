@@ -1553,8 +1553,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0240,Iraklis,Dimitris Giantsis,76,,normal,ESPN
 2009-0001,Aris Salônica,Cristian Nasuti,67,,normal,ESPN
 2009-0002,Panathinaikos,Djibril Cissé,9,,normal,ESPN
-2009-0002,Panathinaikos,Sebastian Leto,40,,normal,ESPN
-2009-0002,Panathinaikos,Sebastian Leto,90,,normal,ESPN
+2009-0002,Panathinaikos,Sebastián Leto,40,,normal,ESPN
+2009-0002,Panathinaikos,Sebastián Leto,90,,normal,ESPN
 2009-0003,PAS Giannina,Minas Tzanis,35,,normal,ESPN
 2009-0003,Xanthi,Marcelinho ,58,,normal,ESPN
 2009-0005,Kavala,Sinisa Dobrasinovic,28,,normal,ESPN
@@ -1587,7 +1587,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0019,Asteras Tripolis,Danijel Cesarec,62,,normal,ESPN
 2009-0020,Ergotelis,Sergio Leal,2,,normal,ESPN
 2009-0021,Levadiakos,Giorgos Barkoglou,70,,normal,ESPN
-2009-0022,Panathinaikos,Sebastian Leto,78,,normal,ESPN
+2009-0022,Panathinaikos,Sebastián Leto,78,,normal,ESPN
 2009-0023,Iraklis,Denis Epstein,65,,normal,ESPN
 2009-0023,Larissa,Shimon Abuhazira,70,,normal,ESPN
 2009-0023,Iraklis,Victoras Iacob,71,,normal,ESPN
@@ -1838,7 +1838,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0128,Panathinaikos,Djibril Cissé,26,,normal,ESPN
 2009-0128,Panathinaikos,Georgios Karagounis,44,,normal,ESPN
 2009-0128,Panathinaikos,Djibril Cissé,66,,normal,ESPN
-2009-0128,Panathinaikos,Sebastian Leto,90,,normal,ESPN
+2009-0128,Panathinaikos,Sebastián Leto,90,,normal,ESPN
 2009-0130,PAOK,Vladimir Ivic,11,,normal,ESPN
 2009-0130,PAOK,Dorvalino Alves Maciel Lino,82,,normal,ESPN
 2009-0131,Panathinaikos,Djibril Cissé,26,,normal,ESPN
@@ -1991,7 +1991,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0197,Iraklis,Bogdan Mara,6,,penalti,ESPN
 2009-0198,PAS Giannina,Ibrahima Bakayoko,90,,normal,ESPN
 2009-0199,Panathinaikos,Dimitris Salpingidis,64,,normal,ESPN
-2009-0199,Panathinaikos,Sebastian Leto,71,,normal,ESPN
+2009-0199,Panathinaikos,Sebastián Leto,71,,normal,ESPN
 2009-0199,Panathinaikos,Djibril Cissé,74,,normal,ESPN
 2009-0200,Panionios,Bennard Kumordzi,21,,normal,ESPN
 2009-0200,Panionios,Martin Latka,39,,normal,ESPN
@@ -2042,7 +2042,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0219,Panthrakikos,Fotis Papoulis,80,,normal,ESPN
 2009-0220,Panathinaikos,Dimitris Salpingidis,18,,normal,ESPN
 2009-0220,Panathinaikos,Djibril Cissé,74,,normal,ESPN
-2009-0220,Panathinaikos,Sebastian Leto,89,,normal,ESPN
+2009-0220,Panathinaikos,Sebastián Leto,89,,normal,ESPN
 2009-0221,Iraklis,Victoras Iacob,27,,normal,ESPN
 2009-0221,Iraklis,Stelios Iliadis,90,,normal,ESPN
 2009-0222,Ergotelis,Deividas Cesnauskis,22,,normal,ESPN
@@ -2450,7 +2450,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0177,AO Kerkyra,Denis Epstein,69,,penalti,ESPN
 2010-0177,AO Kerkyra,Kalantzis Christos,75,,normal,ESPN
 2010-0179,Olympiacos,Kevin Mirallas,20,,normal,ESPN
-2010-0179,Panathinaikos,Sebastian Leto,58,,normal,ESPN
+2010-0179,Panathinaikos,Sebastián Leto,58,,normal,ESPN
 2010-0179,Olympiacos,Rafik Djebbour,90,,normal,ESPN
 2010-0180,AEK Atenas,Nikos Liberopoulos,45,,normal,ESPN
 2010-0180,Panionios,Kostas Mitroglou,89,,normal,ESPN
@@ -2616,7 +2616,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0240,Xanthi,Stavros Stamatis,40,,normal,ESPN
 2010-0240,Aris Salônica,Garbini Michel,47,,normal,ESPN
 2011-0013,Atromitos,Kostas Mitroglou,53,,normal,ESPN
-2011-0013,Panathinaikos,Sebastian Leto,86,,normal,ESPN
+2011-0013,Panathinaikos,Sebastián Leto,86,,normal,ESPN
 2011-0078,Xanthi,Petros Mandalos,21,,normal,ESPN
 2011-0078,Xanthi,Mauro Poy,58,,normal,ESPN
 2011-0095,Atromitos,Stelios Sfakianakis,58,,normal,ESPN
@@ -2654,7 +2654,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0274,Ergotelis,Vladimir Dilas,66,,penalti,ESPN
 2014-0281,Panathinaikos,Nikos Karelis,67,,normal,ESPN
 2014-0281,Panathinaikos,Danijel Pranjic,90,5,penalti,ESPN
-2014-0282,Asteras Tripolis,Jeronimo Barrales,68,,normal,ESPN
+2014-0282,Asteras Tripolis,Jerónimo Barrales,68,,normal,ESPN
 2014-0282,Asteras Tripolis,Martín Rolle,73,,normal,ESPN
 2014-0282,Panthrakikos,Christos Tzanis,82,,normal,ESPN
 2014-0283,Levadiakos,Evangelos Mantzios,4,,penalti,ESPN
@@ -2815,7 +2815,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0053,Iraklis,Apostolos Vellios,43,,normal,ESPN
 2015-0053,PAOK,Dimitar Berbatov,65,,normal,ESPN
 2015-0053,PAOK,Giorgos Tzavellas,77,,normal,ESPN
-2015-0053,Iraklis,Sebastian Bartolini,90,3,normal,ESPN
+2015-0053,Iraklis,Sebastián Bartolini,90,3,normal,ESPN
 2015-0055,Atromitos,Anthony Tallec,46,,normal,ESPN
 2015-0056,Panathinaikos,Nikos Karelis,17,,normal,ESPN
 2015-0056,Panathinaikos,Mladen Petric,60,,penalti,ESPN
@@ -2865,7 +2865,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0080,Panetolikos,Stauros Tsoukalas,44,,contra,ESPN
 2015-0080,Panetolikos,Marko Markovski,56,,normal,ESPN
 2015-0080,PAS Giannina,Antonis Iliadis,90,1,normal,ESPN
-2015-0081,Asteras Tripolis,Nicolas Fernandez,87,,normal,ESPN
+2015-0081,Asteras Tripolis,Nicolás Fernández,87,,normal,ESPN
 2015-0082,PAS Giannina,Michalis Manias,7,,normal,ESPN
 2015-0082,AEL Kalloni,Kenan Bargan,64,,normal,ESPN
 2015-0082,PAS Giannina,Michalis Manias,79,,normal,ESPN
@@ -3133,7 +3133,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0215,PAS Giannina,Brana Ilic,23,,normal,ESPN
 2015-0215,Panionios,Anastasios Karamanos,84,,normal,ESPN
 2015-0217,Atromitos,Anthony Tallec,45,,normal,ESPN
-2015-0218,Asteras Tripolis,Nicolas Fernandez,24,,normal,ESPN
+2015-0218,Asteras Tripolis,Nicolás Fernández,24,,normal,ESPN
 2015-0219,PAS Giannina,Evripidis Giakos,86,,normal,ESPN
 2015-0219,Levadiakos,Petros Giakoimakis,90,4,normal,ESPN
 2015-0220,Olympiacos,Alan Pulido,26,,normal,ESPN
@@ -3143,8 +3143,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0221,Panathinaikos,Stelios Maragos,15,,contra,ESPN
 2015-0221,Veria,Thomas Nazlidis,25,,normal,ESPN
 2015-0221,Veria,Dimitris Melikiotis,58,,normal,ESPN
-2015-0221,Panathinaikos,Sebastian Leto,65,,normal,ESPN
-2015-0221,Panathinaikos,Sebastian Leto,90,3,normal,ESPN
+2015-0221,Panathinaikos,Sebastián Leto,65,,normal,ESPN
+2015-0221,Panathinaikos,Sebastián Leto,90,3,normal,ESPN
 2015-0222,Panionios,Tasos Bakasetas,39,,normal,ESPN
 2015-0222,PAOK,Giorgos Tzavellas,52,,normal,ESPN
 2015-0222,Panionios,Tasos Bakasetas,66,,normal,ESPN
@@ -7156,267 +7156,267 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0049,Lamia,Rubén Martínez Granja,8,,normal,ESPN
 2023-0049,PAS Giannina,Rodrigo Erramuspe,18,,normal,ESPN
 2023-0049,Lamia,Sam Long,37,,normal,ESPN
-2023-0050,Panetolikos,Georgios Liavas,45,2,normal,ESPN
-2023-0050,Panetolikos,Bruno Duarte,80,,normal,ESPN
-2023-0051,AEK Atenas,Niclas Eliasson,45,3,normal,ESPN
-2023-0051,AEK Atenas,Milad Mohammadi,77,,normal,ESPN
-2023-0051,AEK Atenas,Steven Zuber,86,,normal,ESPN
-2023-0054,PAOK,Magomed Ozdoev,43,,normal,ESPN
-2023-0054,PAOK,Magomed Ozdoev,51,,normal,ESPN
-2023-0055,Panetolikos,Frederico Duarte,21,,normal,ESPN
-2023-0055,Atromitos,Gaëtan Robail,49,,normal,ESPN
-2023-0055,Atromitos,Gaëtan Robail,73,,normal,ESPN
-2023-0055,Panetolikos,Georgios Liavas,82,,normal,ESPN
-2023-0055,Atromitos,Nikolaos Vergos,90,1,normal,ESPN
-2023-0056,Volos NFC,Facundo Bertoglio,21,,normal,ESPN
-2023-0056,Volos NFC,Milos Deletic,75,,normal,ESPN
-2023-0056,Kifisia,Ognjen Ozegovic,82,,normal,ESPN
-2023-0057,Aris Salônica,Shapi Suleymanov,55,,normal,ESPN
-2023-0057,Aris Salônica,Álvaro Zamora,75,,normal,ESPN
-2023-0058,Lamia,Sotiris Tsiloulis,88,,normal,ESPN
-2023-0059,Panathinaikos,Andraz Sporar,1,,normal,ESPN
-2023-0059,Panathinaikos,Adrian Chovan,10,,contra,ESPN
-2023-0059,Panathinaikos,Andraz Sporar,42,,penalti,ESPN
-2023-0059,Panathinaikos,Adam Gnezda Cerin,57,,normal,ESPN
-2023-0059,Panathinaikos,Daniel Mancini,77,,normal,ESPN
-2023-0060,AEK Atenas,Orbelín Pineda,17,,normal,ESPN
-2023-0060,AEK Atenas,Niclas Eliasson,54,,normal,ESPN
-2023-0061,Olympiacos,Daniel Podence,10,,normal,ESPN
-2023-0061,Olympiacos,Daniel Podence,54,,normal,ESPN
-2023-0062,AEK Atenas,Morgan Schneiderlin,58,,contra,ESPN
-2023-0062,Kifisia,Nikolaos Vafeas,85,,normal,ESPN
-2023-0063,Panathinaikos,Filip Mladenovic,31,,normal,ESPN
-2023-0063,Lamia,Carlitos,64,,normal,ESPN
-2023-0063,Panathinaikos,Andraz Sporar,90,,normal,ESPN
-2023-0064,Atromitos,Samúel Fridjónsson,25,,normal,ESPN
-2023-0064,Aris Salônica,Fabiano,39,,normal,ESPN
-2023-0064,Atromitos,Diego Valencia,55,,penalti,ESPN
-2023-0064,Atromitos,Aguibou Camara,77,,normal,ESPN
-2023-0065,PAOK,Andrija Zivkovic,38,,normal,ESPN
-2023-0065,PAOK,Brandon Thomas,56,,penalti,ESPN
-2023-0065,PAOK,Brandon Thomas,65,,normal,ESPN
-2023-0065,PAOK,Magomed Ozdoev,78,,normal,ESPN
-2023-0065,Olympiacos,Kostas Fortounis,86,,normal,ESPN
-2023-0065,Olympiacos,Georgios Masouras,90,8,normal,ESPN
-2023-0066,PAS Giannina,Giannis Kiakos,50,,normal,ESPN
-2023-0066,Volos NFC,Maximiliano Comba,73,,normal,ESPN
-2023-0067,Asteras Tripolis,Juan Miritello,8,,normal,ESPN
-2023-0068,OFI Creta,Adrián Riera,16,,normal,ESPN
-2023-0068,Panserraikos,Zisis Chatzistravos,24,,normal,ESPN
-2023-0068,Panserraikos,Savvas Mourgos,88,,penalti,ESPN
-2023-0069,Panserraikos,Zisis Chatzistravos,40,,normal,ESPN
-2023-0069,Atromitos,Karol Angielski,90,4,normal,ESPN
-2023-0070,OFI Creta,Nikolaos Marinakis,1,,normal,ESPN
-2023-0070,PAS Giannina,Rodrigo Erramuspe,86,,normal,ESPN
-2023-0071,Aris Salônica,Lorenzo Morón,60,,penalti,ESPN
-2023-0071,Aris Salônica,Vladimír Darida,75,,normal,ESPN
-2023-0072,AEK Atenas,Levi García,11,,normal,ESPN
-2023-0072,AEK Atenas,Sergio Araujo,36,,normal,ESPN
-2023-0072,AEK Atenas,Petros Mantalos,90,4,penalti,ESPN
-2023-0073,Olympiacos,Kostas Fortounis,69,,normal,ESPN
-2023-0073,Olympiacos,Kostas Fortounis,90,6,normal,ESPN
-2023-0074,Panathinaikos,Daniel Mancini,58,,normal,ESPN
-2023-0075,Panetolikos,Pedro Silva Torrejón,19,,normal,ESPN
-2023-0075,PAOK,Mbwana Samatta,26,,normal,ESPN
-2023-0075,PAOK,Andrija Zivkovic,36,,normal,ESPN
-2023-0076,Volos NFC,Maximiliano Comba,40,,normal,ESPN
-2023-0076,OFI Creta,Gudmundur Thórarinsson,60,,normal,ESPN
-2023-0077,Panetolikos,Ilias Chatzitheodoridis,13,,normal,ESPN
-2023-0077,Olympiacos,Marios Oikonomou,17,,contra,ESPN
-2023-0077,Olympiacos,Kostas Fortounis,40,,normal,ESPN
-2023-0077,Olympiacos,Ayoub El Kaabi,70,,normal,ESPN
-2023-0078,Aris Salônica,Lorenzo Morón,43,,normal,ESPN
-2023-0078,Aris Salônica,Jonathan Menéndez,72,,normal,ESPN
-2023-0079,Asteras Tripolis,Vassilis Mantzis,13,,normal,ESPN
-2023-0079,Asteras Tripolis,Francesc Regis,34,,normal,ESPN
-2023-0079,Asteras Tripolis,Ervin Zukanovic,73,,normal,ESPN
-2023-0079,Kifisia,Thievy Bifouma,88,,normal,ESPN
-2023-0080,Atromitos,Lucas Acevedo,4,,normal,ESPN
-2023-0080,Atromitos,Eder Gonzalez,8,,normal,ESPN
-2023-0080,Lamia,Rubén Martínez Granja,13,,normal,ESPN
-2023-0080,Lamia,Vykintas Slivka,22,,normal,ESPN
-2023-0080,Lamia,Sidcley,55,,normal,ESPN
-2023-0080,Atromitos,Nikolaos Vergos,65,,penalti,ESPN
-2023-0081,PAOK,Magomed Ozdoev,21,,normal,ESPN
-2023-0081,PAOK,Thomas Murg,28,,normal,ESPN
-2023-0081,PAOK,Thomas Murg,71,,normal,ESPN
-2023-0081,PAOK,Damil Dankerlui,74,,contra,ESPN
-2023-0081,PAOK,Rafa Soares,80,,normal,ESPN
-2023-0082,AEK Atenas,Steven Zuber,7,,normal,ESPN
-2023-0083,Volos NFC,Panagiotis Moraitis,54,,penalti,ESPN
-2023-0084,Asteras Tripolis,Juan Miritello,78,,normal,ESPN
-2023-0085,Panetolikos,João Pedro,45,1,penalti,ESPN
-2023-0085,Panetolikos,Frederico Duarte,61,,normal,ESPN
-2023-0085,Panetolikos,Bruno Duarte,78,,normal,ESPN
-2023-0086,Atromitos,Gaëtan Robail,64,,normal,ESPN
-2023-0086,PAS Giannina,Rodrigo Erramuspe,87,,penalti,ESPN
-2023-0087,Panathinaikos,Fotis Ioannidis,34,,penalti,ESPN
-2023-0087,Panathinaikos,Aitor Cantalapiedra,61,,normal,ESPN
-2023-0087,Panathinaikos,Sebastián Palacios,69,,normal,ESPN
-2023-0087,Panathinaikos,Fotis Ioannidis,90,1,normal,ESPN
-2023-0088,Volos NFC,Panagiotis Moraitis,20,,normal,ESPN
-2023-0088,Olympiacos,Ayoub El Kaabi,44,,penalti,ESPN
-2023-0088,Volos NFC,Juan Manuel García,51,,penalti,ESPN
-2023-0088,Olympiacos,Alexios Kalogeropoulos,54,,contra,ESPN
-2023-0089,AEK Atenas,Domagoj Vida,59,,normal,ESPN
-2023-0090,PAOK,Giannis Konstantelias,21,,normal,ESPN
-2023-0090,PAOK,Rafa Soares,43,,normal,ESPN
-2023-0090,PAOK,Joan Sastre,57,,normal,ESPN
-2023-0091,Kifisia,Ognjen Ozegovic,6,,normal,ESPN
-2023-0091,PAS Giannina,Kevin Rosero,10,,normal,ESPN
-2023-0091,Kifisia,Mateus Criciúma,11,,normal,ESPN
-2023-0091,PAS Giannina,Epaminondas Pantelakis,23,,normal,ESPN
-2023-0091,Kifisia,Loïck Landre,34,,normal,ESPN
-2023-0091,Kifisia,Ognjen Ozegovic,90,,normal,ESPN
-2023-0092,Aris Salônica,Vladimír Darida,39,,normal,ESPN
-2023-0093,PAOK,Thomas Murg,34,,normal,ESPN
-2023-0093,PAOK,Kiril Despodov,59,,normal,ESPN
-2023-0093,Asteras Tripolis,Ervin Zukanovic,63,,normal,ESPN
-2023-0093,PAOK,Thomas Murg,69,,normal,ESPN
-2023-0093,PAOK,Kiril Despodov,90,,normal,ESPN
-2023-0094,Panathinaikos,Fotis Ioannidis,38,,penalti,ESPN
-2023-0094,Atromitos,Eder Gonzalez,45,2,normal,ESPN
-2023-0094,Atromitos,Nikolaos Vergos,49,,normal,ESPN
-2023-0094,Atromitos,Gaëtan Robail,64,,normal,ESPN
-2023-0094,Panathinaikos,Fotis Ioannidis,90,3,penalti,ESPN
-2023-0095,Volos NFC,Juan Manuel García,56,,normal,ESPN
-2023-0095,Lamia,Carlitos,71,,normal,ESPN
-2023-0095,Volos NFC,Maximiliano Comba,80,,normal,ESPN
-2023-0096,AEK Atenas,Levi García,2,,normal,ESPN
-2023-0096,AEK Atenas,Niclas Eliasson,14,,normal,ESPN
-2023-0096,Panetolikos,João Pedro,37,,penalti,ESPN
-2023-0096,Panetolikos,Franco Baldassarra,65,,normal,ESPN
-2023-0097,Olympiacos,Youssef El Arabi,65,,penalti,ESPN
-2023-0098,Aris Salônica,Lorenzo Morón,48,,penalti,ESPN
-2023-0098,Lamia,Mathías Acuña,56,,normal,ESPN
-2023-0098,Aris Salônica,Lorenzo Morón,74,,normal,ESPN
-2023-0098,Lamia,Flosard Malci,90,5,normal,ESPN
-2023-0099,Panathinaikos,Alexander Jeremejeff,64,,normal,ESPN
-2023-0099,Panathinaikos,Willian Arão,66,,normal,ESPN
-2023-0099,Panathinaikos,Alexander Jeremejeff,72,,normal,ESPN
-2023-0101,PAOK,Giannis Konstantelias,13,,normal,ESPN
-2023-0101,PAOK,Brandon Thomas,28,,normal,ESPN
-2023-0101,PAOK,Kiril Despodov,34,,normal,ESPN
-2023-0101,PAOK,Thomas Murg,52,,normal,ESPN
-2023-0101,PAOK,Magomed Ozdoev,72,,normal,ESPN
-2023-0101,PAOK,Theocharis Tsiggaras,80,,normal,ESPN
-2023-0102,Asteras Tripolis,Juan Miritello,37,,normal,ESPN
-2023-0102,Asteras Tripolis,Francesc Regis,55,,penalti,ESPN
-2023-0104,AEK Atenas,Lazaros Rota,16,,normal,ESPN
-2023-0104,Panserraikos,Konstantinos Thymianis,39,,normal,ESPN
-2023-0104,AEK Atenas,Levi García,45,,normal,ESPN
-2023-0104,Panserraikos,Konstantinos Thymianis,90,4,normal,ESPN
-2023-0105,AEK Atenas,Levi García,32,,normal,ESPN
-2023-0105,AEK Atenas,Levi García,51,,penalti,ESPN
-2023-0105,AEK Atenas,Nordin Amrabat,73,,normal,ESPN
-2023-0106,Aris Salônica,Lorenzo Morón,8,,penalti,ESPN
-2023-0106,Aris Salônica,Shapi Suleymanov,14,,normal,ESPN
-2023-0106,Asteras Tripolis,Juan Miritello,45,2,penalti,ESPN
-2023-0106,Asteras Tripolis,Juan Miritello,50,,normal,ESPN
-2023-0106,Asteras Tripolis,Juan Munafo,61,,normal,ESPN
-2023-0107,Lamia,Vykintas Slivka,4,,normal,ESPN
-2023-0108,PAOK,Kiril Despodov,39,,normal,ESPN
-2023-0108,PAOK,Baba Rahman,41,,normal,ESPN
-2023-0108,PAOK,Marcos Antonio,89,,normal,ESPN
-2023-0108,PAOK,Brandon Thomas,90,2,normal,ESPN
-2023-0109,Panathinaikos,Fotis Ioannidis,25,,normal,ESPN
-2023-0109,Panathinaikos,Tonny Vilhena,48,,normal,ESPN
-2023-0110,Atromitos,Denzel Jubitana,8,,normal,ESPN
-2023-0110,Atromitos,Andreas Kuen,56,,normal,ESPN
-2023-0110,Atromitos,Nikolaos Vergos,78,,normal,ESPN
-2023-0111,Panserraikos,Panagiotis Deligiannidis,15,,normal,ESPN
-2023-0111,Panetolikos,Pedro Silva Torrejón,35,,normal,ESPN
-2023-0111,Panetolikos,Pedro Silva Torrejón,64,,normal,ESPN
-2023-0111,Panserraikos,Konstantinos Thymianis,71,,penalti,ESPN
-2023-0111,Panetolikos,Pedro Silva Torrejón,84,,normal,ESPN
-2023-0112,Aris Salônica,Shapi Suleymanov,46,,normal,ESPN
-2023-0112,Aris Salônica,Enrique Saverio,59,,normal,ESPN
-2023-0112,PAOK,Baba Rahman,75,,normal,ESPN
-2023-0113,AEK Atenas,Levi García,32,,normal,ESPN
-2023-0113,AEK Atenas,Steven Zuber,38,,normal,ESPN
-2023-0113,Olympiacos,Georgios Masouras,44,,normal,ESPN
-2023-0114,Asteras Tripolis,Juan Miritello,10,,normal,ESPN
-2023-0114,PAS Giannina,Georgios Pamlidis,32,,normal,ESPN
-2023-0114,PAS Giannina,Jean-Baptiste Leo,36,,normal,ESPN
-2023-0115,Panathinaikos,Andraz Sporar,51,,normal,ESPN
-2023-0115,Panathinaikos,Andraz Sporar,89,,normal,ESPN
-2023-0115,Panetolikos,Levan Shengelia,90,2,normal,ESPN
-2023-0116,Kifisia,Thievy Bifouma,43,,normal,ESPN
-2023-0116,Panserraikos,Jefté,85,,normal,ESPN
-2023-0117,Atromitos,Karol Angielski,25,,normal,ESPN
-2023-0117,Atromitos,Karol Angielski,59,,penalti,ESPN
-2023-0117,Volos NFC,Panagiotis Moraitis,90,7,normal,ESPN
-2023-0118,Lamia,Mathías Acuña,3,,normal,ESPN
-2023-0118,OFI Creta,Juan Ángel Neira,38,,penalti,ESPN
-2023-0119,OFI Creta,Vasilios Lampropoulos,81,,normal,ESPN
-2023-0119,Atromitos,Diego Valencia,90,8,normal,ESPN
-2023-0120,Panserraikos,Amr Warda,14,,normal,ESPN
-2023-0120,Panserraikos,Kosta Aleksic,85,,normal,ESPN
-2023-0121,AEK Atenas,Levi García,24,,normal,ESPN
-2023-0121,Panathinaikos,Tin Jedvaj,31,,normal,ESPN
-2023-0121,Panathinaikos,Willian Arão,66,,normal,ESPN
-2023-0121,AEK Atenas,Levi García,90,6,penalti,ESPN
-2023-0122,Asteras Tripolis,Juan Miritello,90,,normal,ESPN
-2023-0123,Olympiacos,Georgios Masouras,11,,normal,ESPN
-2023-0123,Olympiacos,Fran Navarro,39,,penalti,ESPN
-2023-0123,Kifisia,Ivan Milicevic,45,2,normal,ESPN
-2023-0123,Kifisia,Ognjen Ozegovic,64,,penalti,ESPN
-2023-0123,Olympiacos,Youssef El Arabi,85,,normal,ESPN
-2023-0124,PAOK,Baba Rahman,29,,normal,ESPN
-2023-0124,PAOK,Souahilo Meïté,49,,normal,ESPN
-2023-0124,PAOK,Stefanos Tzimas,53,,normal,ESPN
-2023-0124,PAOK,Daan Rienstra,66,,contra,ESPN
-2023-0125,Aris Salônica,Neven Djurasek,19,,normal,ESPN
-2023-0125,Aris Salônica,Shapi Suleymanov,78,,normal,ESPN
-2023-0125,Aris Salônica,Enrique Saverio,90,,normal,ESPN
-2023-0125,Aris Salônica,Álvaro Zamora,90,6,normal,ESPN
-2023-0126,Kifisia,Loïck Landre,12,,normal,ESPN
-2023-0126,Lamia,David Simón,23,,normal,ESPN
-2023-0126,Lamia,Rubén Martínez Granja,37,,normal,ESPN
-2023-0126,Lamia,Carlitos,56,,normal,ESPN
-2023-0126,Lamia,Flosard Malci,87,,normal,ESPN
-2023-0127,OFI Creta,Luiz Phellype,28,,penalti,ESPN
-2023-0128,Panserraikos,Jefté,11,,normal,ESPN
-2023-0128,Panserraikos,Jefté,16,,normal,ESPN
-2023-0129,Olympiacos,Fran Navarro,17,,normal,ESPN
-2023-0129,Olympiacos,Rodinei,21,,penalti,ESPN
-2023-0129,Aris Salônica,Quini,90,,contra,ESPN
-2023-0130,AEK Atenas,Ezequiel Ponce,2,,normal,ESPN
-2023-0130,AEK Atenas,Ezequiel Ponce,15,,normal,ESPN
-2023-0130,AEK Atenas,Alexander Callens,35,,normal,ESPN
-2023-0130,AEK Atenas,Ezequiel Ponce,58,,normal,ESPN
-2023-0130,AEK Atenas,Jens Jonsson,66,,normal,ESPN
-2023-0131,Panathinaikos,Aitor Cantalapiedra,50,,normal,ESPN
-2023-0131,Panathinaikos,Tin Jedvaj,74,,normal,ESPN
-2023-0132,PAOK,Kiril Despodov,22,,normal,ESPN
-2023-0132,PAOK,Thomas Murg,45,1,normal,ESPN
-2023-0132,PAOK,Kiril Despodov,51,,normal,ESPN
-2023-0132,Volos NFC,Milos Deletic,58,,normal,ESPN
-2023-0132,PAOK,Taison,71,,normal,ESPN
-2023-0132,PAOK,Stefanos Tzimas,89,,normal,ESPN
-2023-0133,Aris Salônica,Ioannis Fetfatzidis,16,,normal,ESPN
-2023-0134,Lamia,Flosard Malci,11,,normal,ESPN
-2023-0134,Panetolikos,Charalampos Mavrias,46,,normal,ESPN
-2023-0134,Lamia,Christopher Nuñez,82,,normal,ESPN
-2023-0135,Volos NFC,Jasin-Amin Assehnoun,45,2,normal,ESPN
-2023-0135,Panserraikos,Konstantinos Thymianis,50,,penalti,ESPN
-2023-0135,Panserraikos,Panagiotis Deligiannidis,59,,normal,ESPN
-2023-0135,Volos NFC,Juan Manuel García,90,4,penalti,ESPN
-2023-0136,AEK Atenas,Ezequiel Ponce,28,,normal,ESPN
-2023-0136,AEK Atenas,Ezequiel Ponce,67,,normal,ESPN
-2023-0136,AEK Atenas,Tom van Weert,90,6,normal,ESPN
-2023-0137,Asteras Tripolis,Francesc Regis,19,,normal,ESPN
-2023-0137,Asteras Tripolis,Francesc Regis,53,,normal,ESPN
-2023-0137,Atromitos,Pepe Castaño,64,,contra,ESPN
-2023-0137,Asteras Tripolis,Nikolaos Kaltsas,77,,normal,ESPN
-2023-0138,Olympiacos,Andreas Ntoi,57,,normal,ESPN
-2023-0138,Olympiacos,Fran Navarro,65,,normal,ESPN
-2023-0138,PAS Giannina,Pedro Perez Conde,75,,penalti,ESPN
-2023-0138,Olympiacos,Stevan Jovetic,90,3,normal,ESPN
-2023-0139,PAOK,Kiril Despodov,43,,normal,ESPN
-2023-0139,Panathinaikos,Anastasios Bakasetas,51,,penalti,ESPN
-2023-0139,PAOK,Kiril Despodov,56,,normal,ESPN
-2023-0140,Aris Salônica,Fabiano,90,7,normal,ESPN
+2023-0050,Aris Salônica,Fabiano,90,7,normal,ESPN
+2023-0051,Panetolikos,Georgios Liavas,45,2,normal,ESPN
+2023-0051,Panetolikos,Bruno Duarte,80,,normal,ESPN
+2023-0052,AEK Atenas,Niclas Eliasson,45,3,normal,ESPN
+2023-0052,AEK Atenas,Milad Mohammadi,77,,normal,ESPN
+2023-0052,AEK Atenas,Steven Zuber,86,,normal,ESPN
+2023-0055,PAOK,Magomed Ozdoev,43,,normal,ESPN
+2023-0055,PAOK,Magomed Ozdoev,51,,normal,ESPN
+2023-0056,Panetolikos,Frederico Duarte,21,,normal,ESPN
+2023-0056,Atromitos,Gaëtan Robail,49,,normal,ESPN
+2023-0056,Atromitos,Gaëtan Robail,73,,normal,ESPN
+2023-0056,Panetolikos,Georgios Liavas,82,,normal,ESPN
+2023-0056,Atromitos,Nikolaos Vergos,90,1,normal,ESPN
+2023-0057,Volos NFC,Facundo Bertoglio,21,,normal,ESPN
+2023-0057,Volos NFC,Milos Deletic,75,,normal,ESPN
+2023-0057,Kifisia,Ognjen Ozegovic,82,,normal,ESPN
+2023-0058,Aris Salônica,Shapi Suleymanov,55,,normal,ESPN
+2023-0058,Aris Salônica,Álvaro Zamora,75,,normal,ESPN
+2023-0059,Lamia,Sotiris Tsiloulis,88,,normal,ESPN
+2023-0060,Panathinaikos,Andraz Sporar,1,,normal,ESPN
+2023-0060,Panathinaikos,Adrian Chovan,10,,contra,ESPN
+2023-0060,Panathinaikos,Andraz Sporar,42,,penalti,ESPN
+2023-0060,Panathinaikos,Adam Gnezda Cerin,57,,normal,ESPN
+2023-0060,Panathinaikos,Daniel Mancini,77,,normal,ESPN
+2023-0061,AEK Atenas,Orbelín Pineda,17,,normal,ESPN
+2023-0061,AEK Atenas,Niclas Eliasson,54,,normal,ESPN
+2023-0062,Olympiacos,Daniel Podence,10,,normal,ESPN
+2023-0062,Olympiacos,Daniel Podence,54,,normal,ESPN
+2023-0063,AEK Atenas,Morgan Schneiderlin,58,,contra,ESPN
+2023-0063,Kifisia,Nikolaos Vafeas,85,,normal,ESPN
+2023-0064,Panathinaikos,Filip Mladenovic,31,,normal,ESPN
+2023-0064,Lamia,Carlitos,64,,normal,ESPN
+2023-0064,Panathinaikos,Andraz Sporar,90,,normal,ESPN
+2023-0065,Atromitos,Samúel Fridjónsson,25,,normal,ESPN
+2023-0065,Aris Salônica,Fabiano,39,,normal,ESPN
+2023-0065,Atromitos,Diego Valencia,55,,penalti,ESPN
+2023-0065,Atromitos,Aguibou Camara,77,,normal,ESPN
+2023-0066,PAOK,Andrija Zivkovic,38,,normal,ESPN
+2023-0066,PAOK,Brandon Thomas,56,,penalti,ESPN
+2023-0066,PAOK,Brandon Thomas,65,,normal,ESPN
+2023-0066,PAOK,Magomed Ozdoev,78,,normal,ESPN
+2023-0066,Olympiacos,Kostas Fortounis,86,,normal,ESPN
+2023-0066,Olympiacos,Georgios Masouras,90,8,normal,ESPN
+2023-0067,PAS Giannina,Giannis Kiakos,50,,normal,ESPN
+2023-0067,Volos NFC,Maximiliano Comba,73,,normal,ESPN
+2023-0068,Asteras Tripolis,Juan Miritello,8,,normal,ESPN
+2023-0069,OFI Creta,Adrián Riera,16,,normal,ESPN
+2023-0069,Panserraikos,Zisis Chatzistravos,24,,normal,ESPN
+2023-0069,Panserraikos,Savvas Mourgos,88,,penalti,ESPN
+2023-0070,Panserraikos,Zisis Chatzistravos,40,,normal,ESPN
+2023-0070,Atromitos,Karol Angielski,90,4,normal,ESPN
+2023-0071,OFI Creta,Nikolaos Marinakis,1,,normal,ESPN
+2023-0071,PAS Giannina,Rodrigo Erramuspe,86,,normal,ESPN
+2023-0072,Aris Salônica,Lorenzo Morón,60,,penalti,ESPN
+2023-0072,Aris Salônica,Vladimír Darida,75,,normal,ESPN
+2023-0073,AEK Atenas,Levi García,11,,normal,ESPN
+2023-0073,AEK Atenas,Sergio Araujo,36,,normal,ESPN
+2023-0073,AEK Atenas,Petros Mantalos,90,4,penalti,ESPN
+2023-0074,Olympiacos,Kostas Fortounis,69,,normal,ESPN
+2023-0074,Olympiacos,Kostas Fortounis,90,6,normal,ESPN
+2023-0075,Panathinaikos,Daniel Mancini,58,,normal,ESPN
+2023-0076,Panetolikos,Pedro Silva Torrejón,19,,normal,ESPN
+2023-0076,PAOK,Mbwana Samatta,26,,normal,ESPN
+2023-0076,PAOK,Andrija Zivkovic,36,,normal,ESPN
+2023-0077,Volos NFC,Maximiliano Comba,40,,normal,ESPN
+2023-0077,OFI Creta,Gudmundur Thórarinsson,60,,normal,ESPN
+2023-0078,Panetolikos,Ilias Chatzitheodoridis,13,,normal,ESPN
+2023-0078,Olympiacos,Marios Oikonomou,17,,contra,ESPN
+2023-0078,Olympiacos,Kostas Fortounis,40,,normal,ESPN
+2023-0078,Olympiacos,Ayoub El Kaabi,70,,normal,ESPN
+2023-0079,Aris Salônica,Lorenzo Morón,43,,normal,ESPN
+2023-0079,Aris Salônica,Jonathan Menéndez,72,,normal,ESPN
+2023-0080,Asteras Tripolis,Vassilis Mantzis,13,,normal,ESPN
+2023-0080,Asteras Tripolis,Francesc Regis,34,,normal,ESPN
+2023-0080,Asteras Tripolis,Ervin Zukanovic,73,,normal,ESPN
+2023-0080,Kifisia,Thievy Bifouma,88,,normal,ESPN
+2023-0081,Atromitos,Lucas Acevedo,4,,normal,ESPN
+2023-0081,Atromitos,Eder Gonzalez,8,,normal,ESPN
+2023-0081,Lamia,Rubén Martínez Granja,13,,normal,ESPN
+2023-0081,Lamia,Vykintas Slivka,22,,normal,ESPN
+2023-0081,Lamia,Sidcley,55,,normal,ESPN
+2023-0081,Atromitos,Nikolaos Vergos,65,,penalti,ESPN
+2023-0082,PAOK,Magomed Ozdoev,21,,normal,ESPN
+2023-0082,PAOK,Thomas Murg,28,,normal,ESPN
+2023-0082,PAOK,Thomas Murg,71,,normal,ESPN
+2023-0082,PAOK,Damil Dankerlui,74,,contra,ESPN
+2023-0082,PAOK,Rafa Soares,80,,normal,ESPN
+2023-0083,AEK Atenas,Steven Zuber,7,,normal,ESPN
+2023-0084,Volos NFC,Panagiotis Moraitis,54,,penalti,ESPN
+2023-0085,Asteras Tripolis,Juan Miritello,78,,normal,ESPN
+2023-0086,Panetolikos,João Pedro,45,1,penalti,ESPN
+2023-0086,Panetolikos,Frederico Duarte,61,,normal,ESPN
+2023-0086,Panetolikos,Bruno Duarte,78,,normal,ESPN
+2023-0087,Atromitos,Gaëtan Robail,64,,normal,ESPN
+2023-0087,PAS Giannina,Rodrigo Erramuspe,87,,penalti,ESPN
+2023-0088,Panathinaikos,Fotis Ioannidis,34,,penalti,ESPN
+2023-0088,Panathinaikos,Aitor Cantalapiedra,61,,normal,ESPN
+2023-0088,Panathinaikos,Sebastián Palacios,69,,normal,ESPN
+2023-0088,Panathinaikos,Fotis Ioannidis,90,1,normal,ESPN
+2023-0089,Volos NFC,Panagiotis Moraitis,20,,normal,ESPN
+2023-0089,Olympiacos,Ayoub El Kaabi,44,,penalti,ESPN
+2023-0089,Volos NFC,Juan Manuel García,51,,penalti,ESPN
+2023-0089,Olympiacos,Alexios Kalogeropoulos,54,,contra,ESPN
+2023-0090,AEK Atenas,Domagoj Vida,59,,normal,ESPN
+2023-0091,PAOK,Giannis Konstantelias,21,,normal,ESPN
+2023-0091,PAOK,Rafa Soares,43,,normal,ESPN
+2023-0091,PAOK,Joan Sastre,57,,normal,ESPN
+2023-0092,Kifisia,Ognjen Ozegovic,6,,normal,ESPN
+2023-0092,PAS Giannina,Kevin Rosero,10,,normal,ESPN
+2023-0092,Kifisia,Mateus Criciúma,11,,normal,ESPN
+2023-0092,PAS Giannina,Epaminondas Pantelakis,23,,normal,ESPN
+2023-0092,Kifisia,Loïck Landre,34,,normal,ESPN
+2023-0092,Kifisia,Ognjen Ozegovic,90,,normal,ESPN
+2023-0093,Aris Salônica,Vladimír Darida,39,,normal,ESPN
+2023-0094,PAOK,Thomas Murg,34,,normal,ESPN
+2023-0094,PAOK,Kiril Despodov,59,,normal,ESPN
+2023-0094,Asteras Tripolis,Ervin Zukanovic,63,,normal,ESPN
+2023-0094,PAOK,Thomas Murg,69,,normal,ESPN
+2023-0094,PAOK,Kiril Despodov,90,,normal,ESPN
+2023-0095,Panathinaikos,Fotis Ioannidis,38,,penalti,ESPN
+2023-0095,Atromitos,Eder Gonzalez,45,2,normal,ESPN
+2023-0095,Atromitos,Nikolaos Vergos,49,,normal,ESPN
+2023-0095,Atromitos,Gaëtan Robail,64,,normal,ESPN
+2023-0095,Panathinaikos,Fotis Ioannidis,90,3,penalti,ESPN
+2023-0096,Volos NFC,Juan Manuel García,56,,normal,ESPN
+2023-0096,Lamia,Carlitos,71,,normal,ESPN
+2023-0096,Volos NFC,Maximiliano Comba,80,,normal,ESPN
+2023-0097,AEK Atenas,Levi García,2,,normal,ESPN
+2023-0097,AEK Atenas,Niclas Eliasson,14,,normal,ESPN
+2023-0097,Panetolikos,João Pedro,37,,penalti,ESPN
+2023-0097,Panetolikos,Franco Baldassarra,65,,normal,ESPN
+2023-0098,Olympiacos,Youssef El Arabi,65,,penalti,ESPN
+2023-0099,Aris Salônica,Lorenzo Morón,48,,penalti,ESPN
+2023-0099,Lamia,Mathías Acuña,56,,normal,ESPN
+2023-0099,Aris Salônica,Lorenzo Morón,74,,normal,ESPN
+2023-0099,Lamia,Flosard Malci,90,5,normal,ESPN
+2023-0100,Panathinaikos,Alexander Jeremejeff,64,,normal,ESPN
+2023-0100,Panathinaikos,Willian Arão,66,,normal,ESPN
+2023-0100,Panathinaikos,Alexander Jeremejeff,72,,normal,ESPN
+2023-0102,PAOK,Giannis Konstantelias,13,,normal,ESPN
+2023-0102,PAOK,Brandon Thomas,28,,normal,ESPN
+2023-0102,PAOK,Kiril Despodov,34,,normal,ESPN
+2023-0102,PAOK,Thomas Murg,52,,normal,ESPN
+2023-0102,PAOK,Magomed Ozdoev,72,,normal,ESPN
+2023-0102,PAOK,Theocharis Tsiggaras,80,,normal,ESPN
+2023-0103,Asteras Tripolis,Juan Miritello,37,,normal,ESPN
+2023-0103,Asteras Tripolis,Francesc Regis,55,,penalti,ESPN
+2023-0105,AEK Atenas,Lazaros Rota,16,,normal,ESPN
+2023-0105,Panserraikos,Konstantinos Thymianis,39,,normal,ESPN
+2023-0105,AEK Atenas,Levi García,45,,normal,ESPN
+2023-0105,Panserraikos,Konstantinos Thymianis,90,4,normal,ESPN
+2023-0106,AEK Atenas,Levi García,32,,normal,ESPN
+2023-0106,AEK Atenas,Levi García,51,,penalti,ESPN
+2023-0106,AEK Atenas,Nordin Amrabat,73,,normal,ESPN
+2023-0107,Aris Salônica,Lorenzo Morón,8,,penalti,ESPN
+2023-0107,Aris Salônica,Shapi Suleymanov,14,,normal,ESPN
+2023-0107,Asteras Tripolis,Juan Miritello,45,2,penalti,ESPN
+2023-0107,Asteras Tripolis,Juan Miritello,50,,normal,ESPN
+2023-0107,Asteras Tripolis,Juan Munafo,61,,normal,ESPN
+2023-0108,Lamia,Vykintas Slivka,4,,normal,ESPN
+2023-0109,PAOK,Kiril Despodov,39,,normal,ESPN
+2023-0109,PAOK,Baba Rahman,41,,normal,ESPN
+2023-0109,PAOK,Marcos Antonio,89,,normal,ESPN
+2023-0109,PAOK,Brandon Thomas,90,2,normal,ESPN
+2023-0110,Panathinaikos,Fotis Ioannidis,25,,normal,ESPN
+2023-0110,Panathinaikos,Tonny Vilhena,48,,normal,ESPN
+2023-0111,Atromitos,Denzel Jubitana,8,,normal,ESPN
+2023-0111,Atromitos,Andreas Kuen,56,,normal,ESPN
+2023-0111,Atromitos,Nikolaos Vergos,78,,normal,ESPN
+2023-0112,Panserraikos,Panagiotis Deligiannidis,15,,normal,ESPN
+2023-0112,Panetolikos,Pedro Silva Torrejón,35,,normal,ESPN
+2023-0112,Panetolikos,Pedro Silva Torrejón,64,,normal,ESPN
+2023-0112,Panserraikos,Konstantinos Thymianis,71,,penalti,ESPN
+2023-0112,Panetolikos,Pedro Silva Torrejón,84,,normal,ESPN
+2023-0113,Aris Salônica,Shapi Suleymanov,46,,normal,ESPN
+2023-0113,Aris Salônica,Enrique Saverio,59,,normal,ESPN
+2023-0113,PAOK,Baba Rahman,75,,normal,ESPN
+2023-0114,AEK Atenas,Levi García,32,,normal,ESPN
+2023-0114,AEK Atenas,Steven Zuber,38,,normal,ESPN
+2023-0114,Olympiacos,Georgios Masouras,44,,normal,ESPN
+2023-0115,Asteras Tripolis,Juan Miritello,10,,normal,ESPN
+2023-0115,PAS Giannina,Georgios Pamlidis,32,,normal,ESPN
+2023-0115,PAS Giannina,Jean-Baptiste Leo,36,,normal,ESPN
+2023-0116,Panathinaikos,Andraz Sporar,51,,normal,ESPN
+2023-0116,Panathinaikos,Andraz Sporar,89,,normal,ESPN
+2023-0116,Panetolikos,Levan Shengelia,90,2,normal,ESPN
+2023-0117,Kifisia,Thievy Bifouma,43,,normal,ESPN
+2023-0117,Panserraikos,Jefté,85,,normal,ESPN
+2023-0118,Atromitos,Karol Angielski,25,,normal,ESPN
+2023-0118,Atromitos,Karol Angielski,59,,penalti,ESPN
+2023-0118,Volos NFC,Panagiotis Moraitis,90,7,normal,ESPN
+2023-0119,Lamia,Mathías Acuña,3,,normal,ESPN
+2023-0119,OFI Creta,Juan Ángel Neira,38,,penalti,ESPN
+2023-0120,OFI Creta,Vasilios Lampropoulos,81,,normal,ESPN
+2023-0120,Atromitos,Diego Valencia,90,8,normal,ESPN
+2023-0121,Panserraikos,Amr Warda,14,,normal,ESPN
+2023-0121,Panserraikos,Kosta Aleksic,85,,normal,ESPN
+2023-0122,AEK Atenas,Levi García,24,,normal,ESPN
+2023-0122,Panathinaikos,Tin Jedvaj,31,,normal,ESPN
+2023-0122,Panathinaikos,Willian Arão,66,,normal,ESPN
+2023-0122,AEK Atenas,Levi García,90,6,penalti,ESPN
+2023-0123,Asteras Tripolis,Juan Miritello,90,,normal,ESPN
+2023-0124,Olympiacos,Georgios Masouras,11,,normal,ESPN
+2023-0124,Olympiacos,Fran Navarro,39,,penalti,ESPN
+2023-0124,Kifisia,Ivan Milicevic,45,2,normal,ESPN
+2023-0124,Kifisia,Ognjen Ozegovic,64,,penalti,ESPN
+2023-0124,Olympiacos,Youssef El Arabi,85,,normal,ESPN
+2023-0125,PAOK,Baba Rahman,29,,normal,ESPN
+2023-0125,PAOK,Souahilo Meïté,49,,normal,ESPN
+2023-0125,PAOK,Stefanos Tzimas,53,,normal,ESPN
+2023-0125,PAOK,Daan Rienstra,66,,contra,ESPN
+2023-0126,Aris Salônica,Neven Djurasek,19,,normal,ESPN
+2023-0126,Aris Salônica,Shapi Suleymanov,78,,normal,ESPN
+2023-0126,Aris Salônica,Enrique Saverio,90,,normal,ESPN
+2023-0126,Aris Salônica,Álvaro Zamora,90,6,normal,ESPN
+2023-0127,Kifisia,Loïck Landre,12,,normal,ESPN
+2023-0127,Lamia,David Simón,23,,normal,ESPN
+2023-0127,Lamia,Rubén Martínez Granja,37,,normal,ESPN
+2023-0127,Lamia,Carlitos,56,,normal,ESPN
+2023-0127,Lamia,Flosard Malci,87,,normal,ESPN
+2023-0128,OFI Creta,Luiz Phellype,28,,penalti,ESPN
+2023-0129,Panserraikos,Jefté,11,,normal,ESPN
+2023-0129,Panserraikos,Jefté,16,,normal,ESPN
+2023-0130,Olympiacos,Fran Navarro,17,,normal,ESPN
+2023-0130,Olympiacos,Rodinei,21,,penalti,ESPN
+2023-0130,Aris Salônica,Quini,90,,contra,ESPN
+2023-0131,AEK Atenas,Ezequiel Ponce,2,,normal,ESPN
+2023-0131,AEK Atenas,Ezequiel Ponce,15,,normal,ESPN
+2023-0131,AEK Atenas,Alexander Callens,35,,normal,ESPN
+2023-0131,AEK Atenas,Ezequiel Ponce,58,,normal,ESPN
+2023-0131,AEK Atenas,Jens Jonsson,66,,normal,ESPN
+2023-0132,Panathinaikos,Aitor Cantalapiedra,50,,normal,ESPN
+2023-0132,Panathinaikos,Tin Jedvaj,74,,normal,ESPN
+2023-0133,PAOK,Kiril Despodov,22,,normal,ESPN
+2023-0133,PAOK,Thomas Murg,45,1,normal,ESPN
+2023-0133,PAOK,Kiril Despodov,51,,normal,ESPN
+2023-0133,Volos NFC,Milos Deletic,58,,normal,ESPN
+2023-0133,PAOK,Taison,71,,normal,ESPN
+2023-0133,PAOK,Stefanos Tzimas,89,,normal,ESPN
+2023-0134,Aris Salônica,Ioannis Fetfatzidis,16,,normal,ESPN
+2023-0135,Lamia,Flosard Malci,11,,normal,ESPN
+2023-0135,Panetolikos,Charalampos Mavrias,46,,normal,ESPN
+2023-0135,Lamia,Christopher Nuñez,82,,normal,ESPN
+2023-0136,Volos NFC,Jasin-Amin Assehnoun,45,2,normal,ESPN
+2023-0136,Panserraikos,Konstantinos Thymianis,50,,penalti,ESPN
+2023-0136,Panserraikos,Panagiotis Deligiannidis,59,,normal,ESPN
+2023-0136,Volos NFC,Juan Manuel García,90,4,penalti,ESPN
+2023-0137,AEK Atenas,Ezequiel Ponce,28,,normal,ESPN
+2023-0137,AEK Atenas,Ezequiel Ponce,67,,normal,ESPN
+2023-0137,AEK Atenas,Tom van Weert,90,6,normal,ESPN
+2023-0138,Asteras Tripolis,Francesc Regis,19,,normal,ESPN
+2023-0138,Asteras Tripolis,Francesc Regis,53,,normal,ESPN
+2023-0138,Atromitos,Pepe Castaño,64,,contra,ESPN
+2023-0138,Asteras Tripolis,Nikolaos Kaltsas,77,,normal,ESPN
+2023-0139,Olympiacos,Andreas Ntoi,57,,normal,ESPN
+2023-0139,Olympiacos,Fran Navarro,65,,normal,ESPN
+2023-0139,PAS Giannina,Pedro Perez Conde,75,,penalti,ESPN
+2023-0139,Olympiacos,Stevan Jovetic,90,3,normal,ESPN
+2023-0140,PAOK,Kiril Despodov,43,,normal,ESPN
+2023-0140,Panathinaikos,Anastasios Bakasetas,51,,penalti,ESPN
+2023-0140,PAOK,Kiril Despodov,56,,normal,ESPN
 2023-0141,Aris Salônica,Lorenzo Morón,52,,normal,ESPN
 2023-0141,Panserraikos,Kosta Aleksic,90,5,normal,ESPN
 2023-0142,Panetolikos,Levan Shengelia,8,,normal,ESPN

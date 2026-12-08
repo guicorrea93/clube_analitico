@@ -43,6 +43,30 @@ FASES_EN = [(r"(?i)qualif", "Eliminatória"), (r"(?i)quarter", "Quartas de final
 # explicação das divergências que sobram (vai para o relatório)
 # punição que só a tabela da RSSSF traz (a inglesa não), confirmada por outra fonte: (temporada, clube) -> fonte
 PUNICOES = {("1967/68", "Vorwärts Frankfurt/Oder"): "Wikipédia alemã, DDR-Fußball-Oberliga 1967/68: \"Abzug 2\""}
+# jogos extras depois da liga, fora da tabela (plano de coleta 2.2; GDR1-003), pela RSSSF:
+# ano -> [(fase, data, mandante e visitante (nomes da RSSSF), gols, gols, cidade, público, observação)]
+EXTRAS: dict[int, list[tuple]] = {
+    1949: [("Desempate do rebaixamento", "1950-06-17", "ZSG Altenburg", "ZSG Anker Wismar", 3, 2, "Magdeburg", None,
+            "jogo extra pelo 12º lugar (empatados em pontos); o Motor Wismar caiu")],
+    1950: [("Desempate do título", "1951-05-20", "BSG Turbine Erfurt", "BSG Chemie Leipzig", 0, 2, "Chemnitz", None,
+            "jogo extra pelo título (empatados em pontos)")],
+    1952: [("Desempate do título", "1953-07-05", "SG Dynamo Dresden", "BSG Wismut Aue", 3, 2, "Berlim", 40000,
+            "jogo extra pelo título (empatados em pontos); 2-2 no tempo normal, 3-2 na prorrogação")],
+    1983: [("Desempate do rebaixamento", None, "1. FC Union Berlin", "BSG Chemie Leipzig", 1, 1, None, None,
+            "play-off do rebaixamento (empatados em pontos), ida; data não informada pela RSSSF"),
+           ("Desempate do rebaixamento", None, "BSG Chemie Leipzig", "1. FC Union Berlin", 2, 1, None, None,
+            "play-off do rebaixamento, volta; o Union Berlin caiu")],
+}
+# empate de campo que virou vitória fora de campo (GDR1-007; Wikipédia alemã: Erfurt 15-5-6 e Stendal 7-5-14 em
+# 1949/50, Chemie Leipzig 15-5-8 e Stahl Thale 4-7-17 em 1953/54): (ano, mandante, visitante) -> (vencedor, motivo)
+DECIDIDOS = {
+    (1949, "Rot-Weiß Erfurt", "Lokomotive Stendal"): ("m", "empate de 0-0 em campo; vitória dada ao Erfurt (a Wikipédia "
+                                                           "alemã conta 15 vitórias do Erfurt e 14 derrotas do Stendal)"),
+    (1953, "Chemie Leipzig", "Stahl Thale"): ("v", "empate de 0-0 em campo; vitória dada ao Stahl Thale (a Wikipédia "
+                                                   "alemã conta 4 vitórias do Thale e 8 derrotas do Chemie)"),
+}
+# não está na temporada seguinte sem ter caído: (ano, clube) -> motivo
+NAO_REBAIXADOS = {(1949, "SG Friedrichstadt"): "não caiu: o clube foi dissolvido depois da temporada (GDR1-007)"}
 EXPLICACOES: dict[int, list[str]] = {
     1951: ["a tabela final da RSSSF de 1951/52 não traz o 3º, o 4º e o 5º colocados: a ordem e a conferência ficam com a "
            "tabela da Wikipédia"],
@@ -233,6 +257,10 @@ def main() -> None:
             nomes[m][f"rsssf:{x['nm']}"].add(a)
             nomes[v][f"rsssf:{x['nv']}"].add(a)
             jogos.append({**x, "m": m, "v": v})
+            dec = DECIDIDOS.get((a, clubes.exibicao(m), clubes.exibicao(v)))
+            if dec:
+                jogos[-1].update(vencedor=dec[0], nota=dec[1])
+                ocorr[a].append(f"{clubes.exibicao(m)} x {clubes.exibicao(v)}: {dec[1]}")
         clubes_ano = sorted({j["m"] for j in jogos} | {j["v"] for j in jogos})
         n = len(clubes_ano)
         esperados = n * (n - 1) * (3 // 2 if a != 1961 else 1) if a != 1955 else n * (n - 1) // 2
@@ -318,6 +346,9 @@ def main() -> None:
             if prox in rs else set()
         relegados_rs = {x["clube"] for x in tb_rs if re.search(r"(?i)relegated", x["resto"])}
         rebaixados = (relegados_rs or {c for c in clubes_ano if prox_cl and c not in prox_cl}) if a != 1990 else set()
+        for c in [c for c in rebaixados if (a, clubes.exibicao(c)) in NAO_REBAIXADOS]:
+            rebaixados.discard(c)
+            ocorr[a].append(f"{clubes.exibicao(c)}: {NAO_REBAIXADOS[(a, clubes.exibicao(c))]}")
         campeao = None if a in SEM_TITULO else camp.get(a)
         if a in SEM_TITULO:
             ocorr[a].append(SEM_TITULO[a])
@@ -344,7 +375,8 @@ def main() -> None:
                 "derrotas": d_, "gols_pro": gp, "gols_contra": gc, "pontos": pts, "ajuste_pontos": pts - p,
                 "situacao": "campeao" if c == campeao else "rebaixado" if c in rebaixados else None,
                 "fonte": "RSSSF (ordem oficial)" if base is tb_rs else "Wikipédia (ordem oficial)",
-                "observacao": ("1º da rodada de transição, sem título" if (a in SEM_TITULO and pos == 1) else None)})
+                "observacao": ("1º da rodada de transição, sem título" if (a in SEM_TITULO and pos == 1) else
+                               NAO_REBAIXADOS.get((a, clubes.exibicao(c))))})
         # ---- partidas e Corrida
         jogos.sort(key=lambda j: (j["rodada"], j["data"] or "9999", j["m"]))
         for i, j in enumerate(jogos, 1):
@@ -358,6 +390,15 @@ def main() -> None:
                                f"{clubes.exibicao(j['m'] if j['vencedor'] == 'm' else j['v'])} (gols 0:0)"
                                + (f"; {j['nota']}" if j["nota"] else "")) if j["vencedor"] else (j["nota"] or None),
                 "arbitro": None})
+        for k, (fase, dt, m, v, gm, gv, cid, pub, obs) in enumerate(EXTRAS.get(a, []), len(jogos) + 1):
+            m, v = chave(m, a, "RSSSF"), chave(v, a, "RSSSF")
+            tab["partidas"].append({
+                "id": f"{a}-{k:04d}", "temporada": T, "fase": fase, "grupo": None, "rodada": None, "data": dt, "hora": None,
+                "mandante": clubes.exibicao(m), "visitante": clubes.exibicao(v), "gols_mandante": gm, "gols_visitante": gv,
+                "penaltis_mandante": None, "penaltis_visitante": None, "resultado_especial": None, "estadio": None,
+                "cidade": cid, "publico": pub, "fonte": "RSSSF", "fonte_id": None, "gols_texto": None,
+                "observacao": f"{obs}; fora da tabela", "arbitro": None})
+            ocorr[a].append(f"{fase}: {clubes.exibicao(m)} {gm}-{gv} {clubes.exibicao(v)} ({obs}); fora da tabela")
         pos_reb = {p for p, c in enumerate(ordem, 1) if c in rebaixados}
         for rd in sorted({j["rodada"] for j in jogos}):
             ate = [j for j in jogos if j["rodada"] <= rd]
@@ -381,6 +422,11 @@ def main() -> None:
                     "confronto": "pontos, confronto direto, saldo de gols"}[criterio]
         tab["fases"].append({"temporada": T, "ordem": 1, "fase": "Liga", "tipo": "liga", "num_grupos": None,
                              "formato_serie": "pontos_corridos", "criterio": crit_txt})
+        for k, f in enumerate(dict.fromkeys(x[0] for x in EXTRAS.get(a, [])), 2):
+            n_f = sum(x[0] == f for x in EXTRAS[a])
+            tab["fases"].append({"temporada": T, "ordem": k, "fase": f, "tipo": "mata_mata", "num_grupos": None,
+                                 "formato_serie": "ida_volta" if n_f == 2 else "jogo_unico",
+                                 "criterio": "jogos-desempate, fora da tabela"})
         tab["conferencia"].append({"temporada": T, "jogos": len(jogos), "jogos_esperados": esperados,
                                    "tabelas_conferidas": conferidas, "tabelas_divergentes": divergentes, "gols": gols,
                                    "gols_com_autor": 0, "observacao": f"campeão {clubes.exibicao(campeao) if campeao else '—'} (RSSSF)"})
@@ -423,7 +469,15 @@ def artilheiros(ocorr) -> list[dict]:
             ocorr[ano].append(f"artilheiro com clube sem cadastro: {nome} ({clube})")
         res.append({"temporada": temporada(ano), "jogador": nome.strip(), "clube": clubes.exibicao(c) if c else None,
                     "gols": gols, "fonte": "RSSSF (tablesd/ddrtops.html)"})
+    for t, nome, clube, gols, fonte in ARTILHEIROS_EXTRAS:
+        res.append({"temporada": t, "jogador": nome, "clube": clube, "gols": gols, "fonte": fonte})
+        ocorr[int(t[:4])].append(f"artilheiro empatado que a lista da RSSSF não traz: {nome} ({clube}), {gols} ({fonte})")
     return res
+
+
+# artilheiro que falta na lista da RSSSF (GDR1-008): (temporada, jogador, clube, gols, fonte)
+ARTILHEIROS_EXTRAS = [("1951/52", "Kurt Weißenfels", "Lokomotive Stendal", 27,
+                       "Wikipédia (de), Liste der Torschützenkönige der DDR-Oberliga (empatado com Rudolf Krause)")]
 
 
 def relatorio(linhas, ocorr, tab, criterios) -> None:
@@ -463,7 +517,11 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         "- Cadastro em `coleta/comum-europa/clubes_gdr.py`, pela linhagem do clube através das mudanças de nome e de cidade "
         "da RDA (Empor Lauter -> Hansa Rostock; SC Dynamo Berlin -> BFC Dynamo; KVP Leipzig -> Vorwärts Berlin -> Vorwärts "
         "Frankfurt/Oder; SC Lokomotive Leipzig -> 1. FC Lok -> VfB Leipzig). Os clubes que também jogaram a Bundesliga usam o "
-        "nome do `ger-1` (Hansa Rostock, Union Berlin, Dynamo Dresden, Energie Cottbus, Carl Zeiss Jena, VfB Leipzig).", "",
+        "nome do `ger-1` (Hansa Rostock, Union Berlin, Dynamo Dresden, Energie Cottbus, Carl Zeiss Jena, VfB Leipzig).",
+        "- Decisões de 04/12/2026: SG Planitz (1948) no FSV Zwickau, como o Planitzer SC do `ger-1` (D-64 e); Waggonbau e "
+        "Motor Dessau no Dessau 05 do `ger-1` (D-64 f; o SG Friedrichstadt fica à parte do Dresdner SC); o SC Lokomotive "
+        "Leipzig de 1954-1963 no VfB Leipzig, e não no Chemie Leipzig, como a Wikipédia en (D-64 g; a Wikipédia alemã diz "
+        "que os jogadores do Chemie foram para o SC Lokomotive em 1954).", "",
         "## O que não deu para coletar", "",
         "- Autores dos gols, público e estádio dos jogos da Oberliga (a RSSSF traz só o placar).",
         "- A primeira fase (campeonatos estaduais) de 1948 e 1949.",

@@ -13,7 +13,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0005,Ankaragücü,Ayhan Evren,47,,amarelo,ESPN
 2006-0005,Ankaragücü,Onur Acar,89,,amarelo,ESPN
 2006-0005,Ankaragücü,Srebrenko Posavec,90,,amarelo,ESPN
-2006-0005,Bursaspor,Volkan Bekiroglu,90,,amarelo,ESPN
+2006-0005,Bursaspor,Volkan Bekiroğlu,90,,amarelo,ESPN
 2006-0006,Gaziantepspor,Giani Kirita,22,,amarelo,ESPN
 2006-0006,Gaziantepspor,Engin Öztonga,79,,amarelo,ESPN
 2006-0007,Sakaryaspor,Savas Bahadir,36,,amarelo,ESPN
@@ -98,7 +98,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0024,Gaziantepspor,Engin Öztonga,0,,amarelo,ESPN
 2006-0025,Ankaragücü,Sidney Tita,0,,amarelo,ESPN
 2006-0025,Kayserispor,Ragip Basdag,0,,amarelo,ESPN
-2006-0025,Kayserispor,Gokhan Unal,0,,amarelo,ESPN
+2006-0025,Kayserispor,Gökhan Ünal,0,,amarelo,ESPN
 2006-0025,Ankaragücü,Ceyhun Eris,0,,amarelo,ESPN
 2006-0025,Kayserispor,Bulent Bolukbasi,0,,amarelo,ESPN
 2006-0025,Ankaragücü,Sedat Bayrak,0,,amarelo,ESPN
@@ -139,14 +139,14 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0035,Denizlispor,Mustafa Keceli,68,,amarelo,ESPN
 2006-0036,Çaykur Rizespor,Bashir Al Tabiyi,27,,amarelo,ESPN
 2006-0036,Çaykur Rizespor,Serhat Akyuz,50,,amarelo,ESPN
-2006-0036,Bursaspor,Volkan Bekiroglu,68,,amarelo,ESPN
+2006-0036,Bursaspor,Volkan Bekiroğlu,68,,amarelo,ESPN
 2006-0038,Fenerbahçe,Diego Lugano,47,,amarelo,ESPN
 2006-0038,Fenerbahçe,Umit Ozat,60,,amarelo,ESPN
 2006-0039,Gençlerbirliği,Haminu Dramani,30,,amarelo,ESPN
 2006-0039,Gençlerbirliği,Kerem Seras,43,,amarelo,ESPN
 2006-0039,Gençlerbirliği,Mehmet Nas,46,,amarelo,ESPN
 2006-0039,Kayserispor,Bulent Bolukbasi,55,,amarelo,ESPN
-2006-0039,Kayserispor,Gokhan Unal,90,,amarelo,ESPN
+2006-0039,Kayserispor,Gökhan Ünal,90,,amarelo,ESPN
 2006-0040,Çaykur Rizespor,Eyyup Ugur,27,,amarelo,ESPN
 2006-0040,Çaykur Rizespor,Erhan Albayrak,35,,amarelo,ESPN
 2006-0040,Ankaraspor,Adam Petrous,48,,amarelo,ESPN
@@ -211,7 +211,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0054,Kayserispor,Leonardo,44,,amarelo,ESPN
 2006-0054,Kayserispor,Marcelo Mendez,64,,amarelo,ESPN
 2006-0054,Kayserispor,Fatih Ceylan,66,,amarelo,ESPN
-2006-0054,Kayserispor,Gokhan Unal,82,,amarelo,ESPN
+2006-0054,Kayserispor,Gökhan Ünal,82,,amarelo,ESPN
 2006-0054,Çaykur Rizespor,Tolga Dogantez,87,,amarelo,ESPN
 2006-0054,Kayserispor,Bulent Bolukbasi,90,,amarelo,ESPN
 2006-0055,Konyaspor,Omer Gundostu,69,,amarelo,ESPN
@@ -220,7 +220,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0056,Galatasaray,Orhan Ak,49,,amarelo,ESPN
 2006-0056,Trabzonspor,Gokdeniz Karadeniz,72,,amarelo,ESPN
 2006-0056,Trabzonspor,Jefferson Oliveira,85,,amarelo,ESPN
-2006-0056,Galatasaray,Hakan Sukur,89,,amarelo,ESPN
+2006-0056,Galatasaray,Hakan Şükür,89,,amarelo,ESPN
 2006-0056,Trabzonspor,Hasan Ucuncu,90,,amarelo,ESPN
 2006-0057,Antalyaspor,Senol Can,10,,amarelo,ESPN
 2006-0057,Antalyaspor,Taner Gulleri,45,,amarelo,ESPN
@@ -318,7 +318,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0078,Beşiktaş,Serdar Kurtulus,59,,amarelo,ESPN
 2006-0078,Beşiktaş,Vedran Runje,90,,amarelo,ESPN
 2006-0079,Denizlispor,Serhat Gulpinar,66,,amarelo,ESPN
-2006-0080,Kayserispor,Gokhan Unal,30,,amarelo,ESPN
+2006-0080,Kayserispor,Gökhan Ünal,30,,amarelo,ESPN
 2006-0080,Kayserispor,Marcelo Mendez,45,,amarelo,ESPN
 2006-0080,Sivasspor,Sergio,55,,amarelo,ESPN
 2006-0080,Sivasspor,Ilhan Ummak,66,,amarelo,ESPN
@@ -755,7 +755,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0188,Manisaspor,Fevzi Tuncay,35,,amarelo,ESPN
 2006-0188,Manisaspor,Ugur Inceman,47,,amarelo,ESPN
 2006-0188,Ankaragücü,Serkan Kirintili,86,,amarelo,ESPN
-2006-0188,Manisaspor,okan Koc,89,,amarelo,ESPN
+2006-0188,Manisaspor,Okan Koc,89,,amarelo,ESPN
 2006-0189,Sivasspor,Sergio,15,,amarelo,ESPN
 2006-0189,Sivasspor,Yasir Elmaci,40,,amarelo,ESPN
 2006-0189,Antalyaspor,Jaroslaw Bieniuk,49,,amarelo,ESPN
@@ -769,7 +769,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0191,Kayseri Erciyesspor,Daouda Jabi,56,,amarelo,ESPN
 2006-0191,Kayseri Erciyesspor,Zdravko Ivanov Lazarov,70,,amarelo,ESPN
 2006-0191,Kayseri Erciyesspor,Mehmet Eren,90,,amarelo,ESPN
-2006-0191,Manisaspor,okan Koc,90,,amarelo,ESPN
+2006-0191,Manisaspor,Okan Koc,90,,amarelo,ESPN
 2006-0191,Kayseri Erciyesspor,Ali Turan,90,,amarelo,ESPN
 2006-0192,Gaziantepspor,Kaba Diawara,16,,amarelo,ESPN
 2006-0192,Gaziantepspor,Cristian Zurita,30,,amarelo,ESPN
@@ -788,7 +788,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0194,Antalyaspor,Çoskun,82,,amarelo,ESPN
 2006-0194,Antalyaspor,Ali Bilgin,82,,amarelo,ESPN
 2006-0194,Fenerbahçe,Mehmet Aurélio,90,,amarelo,ESPN
-2006-0194,Fenerbahçe,Semih Senturk,90,,amarelo,ESPN
+2006-0194,Fenerbahçe,Semih Şentürk,90,,amarelo,ESPN
 2006-0195,Gençlerbirliği,Mehmet Nas,50,,amarelo,ESPN
 2006-0195,Gençlerbirliği,Isaac Promise,61,,amarelo,ESPN
 2006-0195,Kayserispor,Marcelo Mendez,68,,amarelo,ESPN
@@ -844,7 +844,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0207,Manisaspor,Burak Ozsarak,57,,amarelo,ESPN
 2006-0207,Manisaspor,Selcuk Inan,69,,amarelo,ESPN
 2006-0208,Sakaryaspor,Murat Duman,44,,amarelo,ESPN
-2006-0208,Kayserispor,Gokhan Unal,65,,amarelo,ESPN
+2006-0208,Kayserispor,Gökhan Ünal,65,,amarelo,ESPN
 2006-0208,Kayserispor,Ugur Ucar,70,,amarelo,ESPN
 2006-0208,Kayserispor,Ozgurcan Ozcan,71,,amarelo,ESPN
 2006-0208,Sakaryaspor,Musa Aydin,85,,amarelo,ESPN
@@ -881,7 +881,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0215,Kayseri Erciyesspor,Emre Toraman,66,,amarelo,ESPN
 2006-0216,Manisaspor,Metin Akan,51,,amarelo,ESPN
 2006-0216,Manisaspor,Filip Holosko,64,,amarelo,ESPN
-2006-0216,Manisaspor,okan Koc,70,,amarelo,ESPN
+2006-0216,Manisaspor,Okan Koc,70,,amarelo,ESPN
 2006-0217,Galatasaray,Ergun Penbe,15,,amarelo,ESPN
 2006-0217,Konyaspor,Eder Ceccon,64,,amarelo,ESPN
 2006-0217,Galatasaray,Emre Aktas,66,,amarelo,ESPN
@@ -967,7 +967,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0236,Çaykur Rizespor,Serhat Akyuz,81,,amarelo,ESPN
 2006-0236,Beşiktaş,Mehmet Sedef,87,,amarelo,ESPN
 2006-0237,Fenerbahçe,Mateja Kezman,6,,amarelo,ESPN
-2006-0237,Kayserispor,Gokhan Unal,57,,amarelo,ESPN
+2006-0237,Kayserispor,Gökhan Ünal,57,,amarelo,ESPN
 2006-0237,Kayserispor,Ugur Ucar,67,,amarelo,ESPN
 2006-0237,Kayserispor,Tayfun Cora,84,,amarelo,ESPN
 2006-0238,Gençlerbirliği,Erkan Ozbey,22,,amarelo,ESPN
@@ -1019,7 +1019,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0248,Bursaspor,Veli Acar,45,,amarelo,ESPN
 2006-0248,Kayserispor,Delio Toledo,52,,amarelo,ESPN
 2006-0249,Fenerbahçe,Tuncay Sanli,0,,amarelo,ESPN
-2006-0249,Manisaspor,okan Koc,42,,amarelo,ESPN
+2006-0249,Manisaspor,Okan Koc,42,,amarelo,ESPN
 2006-0249,Manisaspor,Selcuk Inan,70,,amarelo,ESPN
 2006-0249,Manisaspor,Ugur Inceman,77,,amarelo,ESPN
 2006-0250,Kayseri Erciyesspor,Ilhan Ozbey,38,,amarelo,ESPN
@@ -1178,7 +1178,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0284,Çaykur Rizespor,Altan Aksoy,88,,amarelo,ESPN
 2006-0285,Gaziantepspor,Kodjo Afanou,3,,amarelo,ESPN
 2006-0285,Kayserispor,Tayfun Cora,43,,amarelo,ESPN
-2006-0285,Kayserispor,Gokhan Unal,72,,amarelo,ESPN
+2006-0285,Kayserispor,Gökhan Ünal,72,,amarelo,ESPN
 2006-0285,Kayserispor,Marcelo Mendez,76,,amarelo,ESPN
 2006-0285,Gaziantepspor,Giani Kirita,78,,amarelo,ESPN
 2006-0286,Manisaspor,Umit Bozkurt,74,,amarelo,ESPN
@@ -1241,7 +1241,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0011,Gaziantepspor,Ozgur Yildirim,57,,amarelo,ESPN
 2007-0011,Gaziantepspor,Ekrem Dag,61,,amarelo,ESPN
 2007-0011,Gaziantepspor,Ozgur Bayer,71,,amarelo,ESPN
-2007-0011,Fenerbahçe,Semih Senturk,81,,amarelo,ESPN
+2007-0011,Fenerbahçe,Semih Şentürk,81,,amarelo,ESPN
 2007-0011,Fenerbahçe,Can Arat,90,,amarelo,ESPN
 2007-0011,Gaziantepspor,Omer Catkic,90,,amarelo,ESPN
 2007-0012,Ankaragücü,Giani Kirita,13,,amarelo,ESPN
@@ -1253,7 +1253,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0013,Galatasaray,Ugur Ucar,9,,amarelo,ESPN
 2007-0013,Bursaspor,Volkan Bekiroğlu,22,,amarelo,ESPN
 2007-0013,Galatasaray,Ayhan Akman,37,,amarelo,ESPN
-2007-0013,Galatasaray,Hakan Sukur,45,,amarelo,ESPN
+2007-0013,Galatasaray,Hakan Şükür,45,,amarelo,ESPN
 2007-0013,Bursaspor,Mustafa Sarp,86,,amarelo,ESPN
 2007-0014,Kasımpaşa,Merthan Acil,49,,amarelo,ESPN
 2007-0014,Kasımpaşa,Gokhan Caba,90,,amarelo,ESPN
@@ -1264,7 +1264,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0016,Manisaspor,Nizamettin Caliskan,23,,amarelo,ESPN
 2007-0016,Ankaraspor,Ediz Bahtiyaroglu,24,,amarelo,ESPN
 2007-0016,Ankaraspor,Tayfun Turkmen,61,,amarelo,ESPN
-2007-0016,Manisaspor,okan Koc,72,,amarelo,ESPN
+2007-0016,Manisaspor,Okan Koc,72,,amarelo,ESPN
 2007-0016,Ankaraspor,Özer Hurmaci,84,,amarelo,ESPN
 2007-0016,Manisaspor,Sinan Ozkan,86,,amarelo,ESPN
 2007-0016,Ankaraspor,Muhamet Yoldas,89,,amarelo,ESPN
@@ -1345,7 +1345,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0030,Kayserispor,Delio Toledo,15,,amarelo,ESPN
 2007-0030,Kayserispor,Franco Cangele,27,,amarelo,ESPN
 2007-0030,Kayserispor,Dimitar Ivanov Ivankov,66,,amarelo,ESPN
-2007-0030,Kayserispor,Gokhan Unal,68,,amarelo,ESPN
+2007-0030,Kayserispor,Gökhan Ünal,68,,amarelo,ESPN
 2007-0030,Kayserispor,Fatih Ceylan,87,,amarelo,ESPN
 2007-0030,Kayserispor,Ragip Basdag,89,,amarelo,ESPN
 2007-0031,Denizlispor,Fatih Egedik,48,,amarelo,ESPN
@@ -1451,7 +1451,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0053,Ankaraspor,Necati Ates,28,,amarelo,ESPN
 2007-0053,Kayserispor,Kamber Arslan,61,,amarelo,ESPN
 2007-0053,Ankaraspor,Ediz Bahtiyaroglu,66,,amarelo,ESPN
-2007-0053,Kayserispor,Gokhan Unal,67,,vermelho,ESPN
+2007-0053,Kayserispor,Gökhan Ünal,67,,vermelho,ESPN
 2007-0053,Ankaraspor,Murat Akyuz,70,,amarelo,ESPN
 2007-0054,Sivasspor,Pini Balili,37,,amarelo,ESPN
 2007-0054,Çaykur Rizespor,Fahri Tatan,45,,amarelo,ESPN
@@ -1626,7 +1626,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0092,Beşiktaş,Ibrahim Toraman,21,,amarelo,ESPN
 2007-0092,Beşiktaş,Edouard Cisse,34,,amarelo,ESPN
 2007-0092,Beşiktaş,Burak Yilmaz,59,,amarelo,ESPN
-2007-0092,Fenerbahçe,Semih Senturk,61,,amarelo,ESPN
+2007-0092,Fenerbahçe,Semih Şentürk,61,,amarelo,ESPN
 2007-0092,Fenerbahçe,de Souza Deivid,68,,amarelo,ESPN
 2007-0092,Beşiktaş,Ibrahim Uzulmez,68,,amarelo,ESPN
 2007-0092,Fenerbahçe,Stephen Appiah,84,,amarelo,ESPN
@@ -1698,7 +1698,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0107,Galatasaray,Rigobert Song,78,,amarelo,ESPN
 2007-0107,Galatasaray,Shabani Nonda,82,,amarelo,ESPN
 2007-0107,Gençlerbirliği,Sedat Yesilkaya,90,,amarelo,ESPN
-2007-0108,Kayserispor,Gokhan Unal,26,,amarelo,ESPN
+2007-0108,Kayserispor,Gökhan Ünal,26,,amarelo,ESPN
 2007-0108,Fenerbahçe,Luis Abonizio Souza Edu Dracena,28,,vermelho,ESPN
 2007-0108,Kayserispor,Durmus Bayram,58,,amarelo,ESPN
 2007-0108,Kayserispor,Delio Toledo,71,,amarelo,ESPN
@@ -1773,7 +1773,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0125,Hacettepe,Mile Sterjovski,38,,amarelo,ESPN
 2007-0125,Kayserispor,Mehmet Topuz,40,,amarelo,ESPN
 2007-0125,Kayserispor,Delio Toledo,45,,amarelo,ESPN
-2007-0125,Kayserispor,Gokhan Unal,53,,amarelo,ESPN
+2007-0125,Kayserispor,Gökhan Ünal,53,,amarelo,ESPN
 2007-0125,Kayserispor,Durmus Bayram,55,,amarelo,ESPN
 2007-0125,Hacettepe,Kadir Bekmezci,77,,amarelo,ESPN
 2007-0125,Kayserispor,Mehmet Boyraz,78,,amarelo,ESPN
@@ -1792,7 +1792,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0128,Kasımpaşa,André Moritz,87,,amarelo,ESPN
 2007-0128,Kasımpaşa,Barbaros Barut,90,,amarelo,ESPN
 2007-0129,Fenerbahçe,Ugur Boral,23,,amarelo,ESPN
-2007-0129,Fenerbahçe,Semih Senturk,34,,amarelo,ESPN
+2007-0129,Fenerbahçe,Semih Şentürk,34,,amarelo,ESPN
 2007-0129,Galatasaray,Rigobert Song,53,,amarelo,ESPN
 2007-0129,Galatasaray,Volkan Yaman,55,,amarelo,ESPN
 2007-0129,Galatasaray,Arda Turan,68,,amarelo,ESPN
@@ -1871,7 +1871,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0143,Kasımpaşa,Faruk Bayar,33,,amarelo,ESPN
 2007-0143,Kasımpaşa,Khalid Sinouh,74,,amarelo,ESPN
 2007-0143,Kasımpaşa,Gokhan Caba,88,,amarelo,ESPN
-2007-0144,Kayserispor,Gokhan Unal,40,,amarelo,ESPN
+2007-0144,Kayserispor,Gökhan Ünal,40,,amarelo,ESPN
 2007-0144,Bursaspor,Ismail Gulduren,44,,amarelo,ESPN
 2007-0144,Kayserispor,Mehmet Topuz,58,,amarelo,ESPN
 2007-0144,Bursaspor,Daniel Pancu,84,,amarelo,ESPN
@@ -1954,7 +1954,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0160,Kayserispor,Aydin Toscali,14,,amarelo,ESPN
 2007-0160,Manisaspor,Rafael Marques,19,,amarelo,ESPN
 2007-0160,Kayserispor,Koray Colgecen,26,,amarelo,ESPN
-2007-0160,Kayserispor,Gokhan Unal,29,,amarelo,ESPN
+2007-0160,Kayserispor,Gökhan Ünal,29,,amarelo,ESPN
 2007-0160,Kayserispor,Ali Turan,36,,amarelo,ESPN
 2007-0160,Manisaspor,Selcuk Inan,53,,amarelo,ESPN
 2007-0160,Manisaspor,Burak Yilmaz,64,,amarelo,ESPN
@@ -2044,7 +2044,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0179,Gençlerbirliği,Kerem Seras,89,,amarelo,ESPN
 2007-0179,Gençlerbirliği,Mehmet Nas,90,,vermelho,ESPN
 2007-0181,Manisaspor,Sener Askaroglu,26,,amarelo,ESPN
-2007-0181,Galatasaray,Hakan Sukur,35,,amarelo,ESPN
+2007-0181,Galatasaray,Hakan Şükür,35,,amarelo,ESPN
 2007-0181,Manisaspor,Tiago Da Silva,78,,amarelo,ESPN
 2007-0181,Manisaspor,Ugur Inceman,90,,amarelo,ESPN
 2007-0182,Beşiktaş,Matías Delgado,31,,amarelo,ESPN
@@ -2122,7 +2122,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0199,Denizlispor,Zafer Demir,77,,amarelo,ESPN
 2007-0200,Fenerbahçe,Yasin Cakmak,0,,amarelo,ESPN
 2007-0200,Bursaspor,Egeman Korkmaz,24,,amarelo,ESPN
-2007-0200,Fenerbahçe,Semih Senturk,34,,amarelo,ESPN
+2007-0200,Fenerbahçe,Semih Şentürk,34,,amarelo,ESPN
 2007-0200,Fenerbahçe,Ali Bilgin,37,,amarelo,ESPN
 2007-0200,Bursaspor,Mustafa Sarp,46,,amarelo,ESPN
 2007-0200,Bursaspor,Omer Aysan Baris,51,,amarelo,ESPN
@@ -2207,7 +2207,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0218,Ankaraspor,Duarte Neca,85,,vermelho,ESPN
 2007-0218,Denizlispor,Serhat Gulpinar,90,,amarelo,ESPN
 2007-0218,Ankaraspor,Antonio De Nigris,90,,amarelo,ESPN
-2007-0219,Kayserispor,Gokhan Unal,44,,amarelo,ESPN
+2007-0219,Kayserispor,Gökhan Ünal,44,,amarelo,ESPN
 2007-0219,Galatasaray,Umit Karan,45,,amarelo,ESPN
 2007-0219,Kayserispor,Ali Turan,45,,amarelo,ESPN
 2007-0219,Galatasaray,Ayhan Akman,90,,amarelo,ESPN
@@ -2322,7 +2322,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0245,Beşiktaş,Serdar Ozcan,50,,amarelo,ESPN
 2007-0245,Fenerbahçe,Gokcek Luis da Silva Medeiros Wederson,50,,amarelo,ESPN
 2007-0245,Fenerbahçe,De Souza Alexsandro Alex,81,,amarelo,ESPN
-2007-0245,Fenerbahçe,Semih Senturk,81,,amarelo,ESPN
+2007-0245,Fenerbahçe,Semih Şentürk,81,,amarelo,ESPN
 2007-0246,Denizlispor,Moreira Julio Cesar,21,,amarelo,ESPN
 2007-0246,Denizlispor,Yusuf Simsek,33,,amarelo,ESPN
 2007-0246,Denizlispor,Musa Kus,45,,amarelo,ESPN
@@ -2360,7 +2360,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0254,Kayserispor,Ragip Basdag,45,,amarelo,ESPN
 2007-0254,Kayserispor,Franco Cangele,59,,amarelo,ESPN
 2007-0254,Fenerbahçe,Gokcek Luis da Silva Medeiros Wederson,69,,amarelo,ESPN
-2007-0254,Fenerbahçe,Semih Senturk,90,,amarelo,ESPN
+2007-0254,Fenerbahçe,Semih Şentürk,90,,amarelo,ESPN
 2007-0255,Hacettepe,Mariel Everton Cosmo da Silva Tozo,30,,amarelo,ESPN
 2007-0255,Hacettepe,Remzi Giray Kacar,53,,amarelo,ESPN
 2007-0255,Kasımpaşa,Alpaslan Kartal,54,,amarelo,ESPN
@@ -2591,7 +2591,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0013,Sivasspor,Ibrahim Dagasan,70,,amarelo,ESPN
 2008-0013,Kocaelispor,Volkan Bekiroğlu,76,,amarelo,ESPN
 2008-0013,Kocaelispor,Bulent Bolukbasi,81,,amarelo,ESPN
-2008-0013,Sivasspor,Fabio Bilica,90,,amarelo,ESPN
+2008-0013,Sivasspor,Fábio Bilica,90,,amarelo,ESPN
 2008-0014,Bursaspor,Volkan Sen,11,,amarelo,ESPN
 2008-0014,Bursaspor,Omer Erdogan,20,,amarelo,ESPN
 2008-0014,Bursaspor,Dimitar Ivanov Ivankov,71,,amarelo,ESPN
@@ -2760,13 +2760,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0049,Gençlerbirliği,Emre Balak,84,,amarelo,ESPN
 2008-0050,Galatasaray,Sabri Sarioglu,60,,amarelo,ESPN
 2008-0050,Bursaspor,Veli Acar,63,,amarelo,ESPN
-2008-0050,Galatasaray,Milan Baros,76,,amarelo,ESPN
+2008-0050,Galatasaray,Milan Baroš,76,,amarelo,ESPN
 2008-0051,Denizlispor,Douglas Peruibe,9,,amarelo,ESPN
 2008-0051,İstanbul Başakşehir,Serhat Gulpinar,36,,amarelo,ESPN
 2008-0051,İstanbul Başakşehir,Marcos Marquinhos,73,,amarelo,ESPN
 2008-0051,Denizlispor,Musa S.Yilmazer,81,,amarelo,ESPN
 2008-0051,Denizlispor,Caglar Birinci,83,,amarelo,ESPN
-2008-0051,Denizlispor,Cenk Gonen,90,,amarelo,ESPN
+2008-0051,Denizlispor,Cenk Gönen,90,,amarelo,ESPN
 2008-0052,Eskişehirspor,Serdar Ozbayraktar,3,,amarelo,ESPN
 2008-0052,Eskişehirspor,Luca Vucko,7,,amarelo,ESPN
 2008-0052,Eskişehirspor,Serkan Özdemir,32,,amarelo,ESPN
@@ -2793,7 +2793,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0056,Denizlispor,Darryl Roberts,90,,amarelo,ESPN
 2008-0057,Kocaelispor,Tolga Seyhan,7,,amarelo,ESPN
 2008-0057,Fenerbahçe,Diego Lugano,7,,amarelo,ESPN
-2008-0057,Fenerbahçe,Semih Senturk,25,,amarelo,ESPN
+2008-0057,Fenerbahçe,Semih Şentürk,25,,amarelo,ESPN
 2008-0057,Fenerbahçe,De Souza Alexsandro Alex,28,,amarelo,ESPN
 2008-0057,Kocaelispor,Semavi Ozgur,66,,amarelo,ESPN
 2008-0057,Kocaelispor,Musa Kus,71,,amarelo,ESPN
@@ -2857,7 +2857,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0070,Galatasaray,Umit Karan,69,,amarelo,ESPN
 2008-0070,Galatasaray,Fernando Meira,69,,amarelo,ESPN
 2008-0070,Eskişehirspor,Serdar Ozbayraktar,78,,amarelo,ESPN
-2008-0070,Galatasaray,Milan Baros,83,,amarelo,ESPN
+2008-0070,Galatasaray,Milan Baroš,83,,amarelo,ESPN
 2008-0070,Eskişehirspor,Vanja Ivesa,85,,amarelo,ESPN
 2008-0070,Galatasaray,Arda Turan,86,,amarelo,ESPN
 2008-0071,İstanbul Başakşehir,Efe Inanc,6,,amarelo,ESPN
@@ -2935,7 +2935,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0085,Eskişehirspor,Can Cumhur Bozaci,35,,amarelo,ESPN
 2008-0085,Ankaraspor,Muhamet Yoldas,61,,amarelo,ESPN
 2008-0085,Ankaraspor,Theo Lewis,90,,amarelo,ESPN
-2008-0086,Sivasspor,Fabio Bilica,49,,amarelo,ESPN
+2008-0086,Sivasspor,Fábio Bilica,49,,amarelo,ESPN
 2008-0086,Antalyaspor,Serge Djiehoua,49,,vermelho,ESPN
 2008-0086,Antalyaspor,Korhan Ozturk,53,,amarelo,ESPN
 2008-0086,Antalyaspor,Ertugrul Arslan,67,,amarelo,ESPN
@@ -2949,7 +2949,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0088,Fenerbahçe,Selcuk Sahin,26,,amarelo,ESPN
 2008-0088,Galatasaray,Servet Cetin,28,,amarelo,ESPN
 2008-0088,Fenerbahçe,Josico,45,,amarelo,ESPN
-2008-0088,Galatasaray,Milan Baros,45,,amarelo,ESPN
+2008-0088,Galatasaray,Milan Baroš,45,,amarelo,ESPN
 2008-0088,Galatasaray,Ayhan Akman,62,,amarelo,ESPN
 2008-0088,Galatasaray,Shabani Nonda,67,,amarelo,ESPN
 2008-0088,Fenerbahçe,Gokcek Luis da Silva Medeiros Wederson,69,,amarelo,ESPN
@@ -2985,7 +2985,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0095,Eskişehirspor,Murat Onur,80,,amarelo,ESPN
 2008-0095,Ankaragücü,Moin Chaabani,82,,amarelo,ESPN
 2008-0095,Eskişehirspor,Anderson,87,,amarelo,ESPN
-2008-0096,Galatasaray,Milan Baros,35,,amarelo,ESPN
+2008-0096,Galatasaray,Milan Baroš,35,,amarelo,ESPN
 2008-0096,İstanbul Başakşehir,Marcin Kus,47,,amarelo,ESPN
 2008-0096,Galatasaray,Aydin Yilmaz,70,,amarelo,ESPN
 2008-0096,İstanbul Başakşehir,Mahmut Tekdemir,79,,amarelo,ESPN
@@ -3018,7 +3018,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0104,Beşiktaş,Tomas Sivok,90,,amarelo,ESPN
 2008-0104,Eskişehirspor,Krunoslav Lovrek,90,,amarelo,ESPN
 2008-0105,Denizlispor,Suleyman Olgun,73,,amarelo,ESPN
-2008-0105,Denizlispor,Cenk Gonen,88,,amarelo,ESPN
+2008-0105,Denizlispor,Cenk Gönen,88,,amarelo,ESPN
 2008-0106,Kayserispor,Eren Gungor,15,,amarelo,ESPN
 2008-0106,Konyaspor,Erhan Albayrak,55,,amarelo,ESPN
 2008-0107,Trabzonspor,Serkan Balci,4,,amarelo,ESPN
@@ -3116,7 +3116,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0127,Gençlerbirliği,Hakan Aslantas,29,,amarelo,ESPN
 2008-0127,Gençlerbirliği,Burhan Eser,41,,amarelo,ESPN
 2008-0127,Gençlerbirliği,Lamine Traore,45,,amarelo,ESPN
-2008-0127,Galatasaray,Milan Baros,76,,amarelo,ESPN
+2008-0127,Galatasaray,Milan Baroš,76,,amarelo,ESPN
 2008-0128,Ankaragücü,Ilkem Ozkaynak,55,,amarelo,ESPN
 2008-0129,Trabzonspor,Tayfun Cora,7,,amarelo,ESPN
 2008-0129,Trabzonspor,Serkan Balci,80,,amarelo,ESPN
@@ -3229,7 +3229,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0156,Sivasspor,Sedat Bayrak,73,,amarelo,ESPN
 2008-0156,Sivasspor,Pini Balili,74,,amarelo,ESPN
 2008-0156,Kayserispor,Furkan Ozcal,89,,vermelho,ESPN
-2008-0156,Sivasspor,Fabio Bilica,89,,vermelho,ESPN
+2008-0156,Sivasspor,Fábio Bilica,89,,vermelho,ESPN
 2008-0157,Gençlerbirliği,James Troisi,71,,amarelo,ESPN
 2008-0158,Ankaragücü,Ismael Bouzid,18,,amarelo,ESPN
 2008-0158,Konyaspor,Erhan Albayrak,56,,amarelo,ESPN
@@ -3256,7 +3256,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0163,Ankaragücü,Barbaros Barut,78,,amarelo,ESPN
 2008-0163,Ankaragücü,Ilkem Ozkaynak,90,,vermelho,ESPN
 2008-0164,Galatasaray,Lincoln,29,,vermelho,ESPN
-2008-0164,Galatasaray,Milan Baros,34,,amarelo,ESPN
+2008-0164,Galatasaray,Milan Baroš,34,,amarelo,ESPN
 2008-0164,Kayserispor,Julius Aghahowa,45,,amarelo,ESPN
 2008-0164,Galatasaray,Emre Asik,62,,amarelo,ESPN
 2008-0164,Kayserispor,Franco Cangele,75,,amarelo,ESPN
@@ -3324,7 +3324,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0179,Konyaspor,Serhat Akyuz,44,,vermelho,ESPN
 2008-0179,Denizlispor,Ibrahima Bangoura,45,,amarelo,ESPN
 2008-0179,Konyaspor,Veysel Cihan,79,,amarelo,ESPN
-2008-0179,Denizlispor,Cenk Gonen,81,,amarelo,ESPN
+2008-0179,Denizlispor,Cenk Gönen,81,,amarelo,ESPN
 2008-0180,Kocaelispor,Adem Calik,23,,amarelo,ESPN
 2008-0180,Kocaelispor,Emrah Kiraz,45,,amarelo,ESPN
 2008-0180,Kocaelispor,Levent Kartop,63,,amarelo,ESPN
@@ -3430,7 +3430,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0208,Kocaelispor,Akeem Agbetu,41,,amarelo,ESPN
 2008-0208,Fenerbahçe,Selcuk Sahin,45,,amarelo,ESPN
 2008-0208,Fenerbahçe,Josico,63,,amarelo,ESPN
-2008-0208,Fenerbahçe,Semih Senturk,75,,amarelo,ESPN
+2008-0208,Fenerbahçe,Semih Şentürk,75,,amarelo,ESPN
 2008-0208,Kocaelispor,Adem Calik,82,,amarelo,ESPN
 2008-0209,Sivasspor,Fábio Bilica,4,,amarelo,ESPN
 2008-0209,Sivasspor,Ibrahim Dagasan,52,,amarelo,ESPN
@@ -3461,7 +3461,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0215,Bursaspor,Giani Kirita,90,,amarelo,ESPN
 2008-0216,Trabzonspor,Huseyin Cimsir,19,,amarelo,ESPN
 2008-0216,Trabzonspor,Egeman Korkmaz,45,,amarelo,ESPN
-2008-0216,Galatasaray,Milan Baros,58,,amarelo,ESPN
+2008-0216,Galatasaray,Milan Baroš,58,,amarelo,ESPN
 2008-0216,Galatasaray,Yaser Yildiz,82,,vermelho,ESPN
 2008-0216,Galatasaray,Baris Ozbek,88,,amarelo,ESPN
 2008-0217,Bursaspor,Bekir Has,38,,amarelo,ESPN
@@ -3564,7 +3564,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0241,Fenerbahçe,Daniel Güiza,90,,amarelo,ESPN
 2008-0241,Galatasaray,Arda Turan,90,,vermelho,ESPN
 2008-0241,Galatasaray,Emre Asik,90,,vermelho,ESPN
-2008-0241,Fenerbahçe,Semih Senturk,90,,vermelho,ESPN
+2008-0241,Fenerbahçe,Semih Şentürk,90,,vermelho,ESPN
 2008-0241,Fenerbahçe,Diego Lugano,90,,vermelho,ESPN
 2008-0242,Gençlerbirliği,Mustafa Koray Avci,3,,amarelo,ESPN
 2008-0242,Konyaspor,Celaleddin Kocak,44,,amarelo,ESPN
@@ -3687,7 +3687,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0273,Eskişehirspor,Emre Toraman,90,,amarelo,ESPN
 2008-0273,Antalyaspor,Ertugrul Arslan,90,,vermelho,ESPN
 2008-0274,Denizlispor,Burak Akyildiz,27,,amarelo,ESPN
-2008-0275,Galatasaray,Milan Baros,4,,amarelo,ESPN
+2008-0275,Galatasaray,Milan Baroš,4,,amarelo,ESPN
 2008-0275,Galatasaray,Lincoln,18,,amarelo,ESPN
 2008-0275,Galatasaray,Emre Asik,33,,amarelo,ESPN
 2008-0275,Ankaragücü,Ismael Bouzid,52,,vermelho,ESPN
@@ -3793,7 +3793,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0302,Sivasspor,Onur Tuncer,41,,amarelo,ESPN
 2008-0302,Galatasaray,Mehmet Topal,43,,amarelo,ESPN
 2008-0302,Sivasspor,Kanfory Sylla,48,,amarelo,ESPN
-2008-0302,Galatasaray,Milan Baros,69,,amarelo,ESPN
+2008-0302,Galatasaray,Milan Baroš,69,,amarelo,ESPN
 2008-0302,Galatasaray,Harry Kewell,73,,amarelo,ESPN
 2008-0302,Sivasspor,Murat Sozgelmez,81,,amarelo,ESPN
 2008-0302,Galatasaray,Arda Turan,82,,amarelo,ESPN
@@ -3861,7 +3861,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0010,Ankaragücü,Abdullah Sume,86,,amarelo,ESPN
 2009-0010,Ankaragücü,Darius Vassel,90,,amarelo,ESPN
 2009-0010,Manisaspor,Ilker Avcibay,90,,amarelo,ESPN
-2009-0011,Galatasaray,Milan Baros,40,,amarelo,ESPN
+2009-0011,Galatasaray,Milan Baroš,40,,amarelo,ESPN
 2009-0011,Denizlispor,Damien Chrysostome,48,,amarelo,ESPN
 2009-0011,Galatasaray,Baris Ozbek,49,,amarelo,ESPN
 2009-0011,Denizlispor,Burak Akyildiz,81,,amarelo,ESPN
@@ -3974,7 +3974,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0037,Beşiktaş,Rodrigo Tabata,37,,amarelo,ESPN
 2009-0037,Galatasaray,Mustafa Sarp,38,,amarelo,ESPN
 2009-0037,Beşiktaş,Serdar Ozkan,68,,amarelo,ESPN
-2009-0037,Galatasaray,Milan Baros,85,,amarelo,ESPN
+2009-0037,Galatasaray,Milan Baroš,85,,amarelo,ESPN
 2009-0037,Beşiktaş,Tomas Sivok,85,,amarelo,ESPN
 2009-0037,Galatasaray,Emre Asik,90,,amarelo,ESPN
 2009-0039,Manisaspor,Nizamettin Caliskan,29,,amarelo,ESPN
@@ -4153,7 +4153,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0077,Trabzonspor,Engin Baytar,66,,amarelo,ESPN
 2009-0077,Galatasaray,Baris Ozbek,74,,amarelo,ESPN
 2009-0077,Galatasaray,Arda Turan,77,,amarelo,ESPN
-2009-0077,Galatasaray,Milan Baros,88,,amarelo,ESPN
+2009-0077,Galatasaray,Milan Baroš,88,,amarelo,ESPN
 2009-0077,Galatasaray,Abdulkader Keita,90,,amarelo,ESPN
 2009-0078,Gaziantepspor,Julio Cesar,34,,amarelo,ESPN
 2009-0078,Gaziantepspor,Julio César da Silva,40,,amarelo,ESPN
@@ -4363,7 +4363,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0132,Antalyaspor,Sedat Agcay,69,,amarelo,ESPN
 2009-0132,Antalyaspor,Ali Zitouni,85,,amarelo,ESPN
 2009-0133,Gençlerbirliği,Orhan Sam,48,,amarelo,ESPN
-2009-0133,Denizlispor,Cenk Gonen,69,,amarelo,ESPN
+2009-0133,Denizlispor,Cenk Gönen,69,,amarelo,ESPN
 2009-0133,Denizlispor,Ahmet Solakel,74,,amarelo,ESPN
 2009-0133,Gençlerbirliği,Cem Can,78,,amarelo,ESPN
 2009-0134,Kayserispor,Serdar Kesimal,24,,amarelo,ESPN
@@ -4518,7 +4518,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0168,Ankaragücü,Cihan Haspolatli,77,,amarelo,ESPN
 2009-0168,Ankaragücü,Serkan Kirintili,78,,amarelo,ESPN
 2009-0168,Manisaspor,Eren Aydin,84,,amarelo,ESPN
-2009-0169,Fenerbahçe,Semih Senturk,28,,amarelo,ESPN
+2009-0169,Fenerbahçe,Semih Şentürk,28,,amarelo,ESPN
 2009-0170,Gençlerbirliği,Kerem Seras,40,,amarelo,ESPN
 2009-0170,Gençlerbirliği,Aykut Demir,57,,amarelo,ESPN
 2009-0171,İstanbul Başakşehir,Kanfory Sylla,37,,amarelo,ESPN
@@ -4841,7 +4841,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0266,Fenerbahçe,Gokcek Vederson,90,,vermelho,ESPN
 2009-0266,Beşiktaş,Ibrahim Toraman,90,,vermelho,ESPN
 2009-0267,Manisaspor,Huseyin Tok,20,,amarelo,ESPN
-2009-0267,Galatasaray,Milan Baros,41,,amarelo,ESPN
+2009-0267,Galatasaray,Milan Baroš,41,,amarelo,ESPN
 2009-0267,Galatasaray,Giovani Dos Santos,82,,amarelo,ESPN
 2009-0269,İstanbul Başakşehir,Gokhan Suzen,42,,amarelo,ESPN
 2009-0269,Gençlerbirliği,Aykut Demir,61,,amarelo,ESPN
@@ -4907,7 +4907,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0286,Denizlispor,Erhan Kartal,51,,amarelo,ESPN
 2009-0286,Gençlerbirliği,Patiyo Tambwe,53,,amarelo,ESPN
 2009-0286,Gençlerbirliği,Labinot Harbuzi,67,,amarelo,ESPN
-2009-0286,Denizlispor,Cenk Gonen,84,,amarelo,ESPN
+2009-0286,Denizlispor,Cenk Gönen,84,,amarelo,ESPN
 2009-0287,Diyarbakırspor,Erdinc Yavuz,61,,amarelo,ESPN
 2009-0288,Sivasspor,Mehmet Yildiz,24,,amarelo,ESPN
 2009-0288,Sivasspor,Ibrahim Sahin,84,,amarelo,ESPN
@@ -4994,7 +4994,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0004,Galatasaray,Ali Turan,62,,amarelo,ESPN
 2010-0004,Galatasaray,Lorik Cana,65,,amarelo,ESPN
 2010-0004,Sivasspor,Abdurrahman Dereli,69,,amarelo,ESPN
-2010-0004,Galatasaray,Milan Baros,89,,amarelo,ESPN
+2010-0004,Galatasaray,Milan Baroš,89,,amarelo,ESPN
 2010-0005,Trabzonspor,Ceyhun Gülselam,15,,amarelo,ESPN
 2010-0005,Trabzonspor,Egeman Korkmaz,42,,amarelo,ESPN
 2010-0005,Ankaragücü,Aydin Toscali,60,,amarelo,ESPN
@@ -5041,7 +5041,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0013,İstanbul Başakşehir,Efe Inanc,86,,amarelo,ESPN
 2010-0014,Bursaspor,Volkan Sen,19,,amarelo,ESPN
 2010-0014,Galatasaray,Ayhan Akman,45,,amarelo,ESPN
-2010-0014,Galatasaray,Milan Baros,45,,amarelo,ESPN
+2010-0014,Galatasaray,Milan Baroš,45,,amarelo,ESPN
 2010-0014,Bursaspor,Huseyin Cimsir,68,,amarelo,ESPN
 2010-0014,Galatasaray,Elano,75,,amarelo,ESPN
 2010-0014,Galatasaray,Harry Kewell,76,,amarelo,ESPN
@@ -5796,7 +5796,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0177,Eskişehirspor,Burhan Eser,50,,amarelo,ESPN
 2010-0177,Galatasaray,Juan Emanuel Culio,65,,amarelo,ESPN
 2010-0177,Eskişehirspor,Rodrigo Tello,83,,amarelo,ESPN
-2010-0177,Galatasaray,Milan Baros,88,,amarelo,ESPN
+2010-0177,Galatasaray,Milan Baroš,88,,amarelo,ESPN
 2010-0178,Bucaspor,Jose Moreira Gomes,22,,amarelo,ESPN
 2010-0178,Gençlerbirliği,Mahmut Boz,33,,amarelo,ESPN
 2010-0178,Gençlerbirliği,Ermin Zec,79,,amarelo,ESPN
@@ -5963,7 +5963,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0208,Kayserispor,Nordin Amrabat,90,,amarelo,ESPN
 2010-0209,Galatasaray,Gokhan Zan,22,,amarelo,ESPN
 2010-0209,Karabükspor,Senol Akin,43,,amarelo,ESPN
-2010-0209,Galatasaray,Milan Baros,61,,amarelo,ESPN
+2010-0209,Galatasaray,Milan Baroš,61,,amarelo,ESPN
 2010-0209,Karabükspor,Hakan Özmert,71,,amarelo,ESPN
 2010-0210,Gaziantepspor,Ivelin Popov,9,,amarelo,ESPN
 2010-0210,Gaziantepspor,dos Santos Wagner,58,,amarelo,ESPN
@@ -6043,7 +6043,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0226,Galatasaray,Servet Cetin,30,,amarelo,ESPN
 2010-0226,Galatasaray,Gokhan Zan,32,,amarelo,ESPN
 2010-0226,Fenerbahçe,Özer Hurmaci,43,,amarelo,ESPN
-2010-0226,Galatasaray,Milan Baros,70,,amarelo,ESPN
+2010-0226,Galatasaray,Milan Baroš,70,,amarelo,ESPN
 2010-0226,Galatasaray,Juan Emanuel Culio,71,,amarelo,ESPN
 2010-0227,Beşiktaş,Matteo Ferrari,23,,amarelo,ESPN
 2010-0227,Beşiktaş,Ricardo Quaresma,36,,amarelo,ESPN
@@ -6199,7 +6199,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0255,Gaziantepspor,Murat Ceylan,45,,amarelo,ESPN
 2010-0255,Gaziantepspor,Ismael Sosa,68,,amarelo,ESPN
 2010-0255,Gaziantepspor,dos Santos Wagner,69,,amarelo,ESPN
-2010-0255,Fenerbahçe,Semih Senturk,76,,amarelo,ESPN
+2010-0255,Fenerbahçe,Semih Şentürk,76,,amarelo,ESPN
 2010-0255,Gaziantepspor,Senol Can,76,,amarelo,ESPN
 2010-0255,Gaziantepspor,Murat Ceylan,83,,vermelho,ESPN
 2010-0255,Gaziantepspor,Cristian Zurita,90,,amarelo,ESPN
@@ -6293,7 +6293,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0272,Antalyaspor,Sidney Tita,83,,amarelo,ESPN
 2010-0273,Galatasaray,Fatih Serkan Kurtulus,23,,amarelo,ESPN
 2010-0273,Galatasaray,Arda Turan,59,,amarelo,ESPN
-2010-0273,Galatasaray,Milan Baros,68,,amarelo,ESPN
+2010-0273,Galatasaray,Milan Baroš,68,,amarelo,ESPN
 2010-0273,Beşiktaş,Ekrem Dag,70,,amarelo,ESPN
 2010-0274,Konyaspor,Musa Cagiran,45,,amarelo,ESPN
 2010-0274,Kasımpaşa,Christian Keller,73,,amarelo,ESPN
@@ -6352,7 +6352,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0288,Kasımpaşa,Korhan Ozturk,48,,amarelo,ESPN
 2010-0288,Kasımpaşa,Sadrettin Kocaoglu,59,,amarelo,ESPN
 2010-0288,Galatasaray,Ayhan Akman,75,,amarelo,ESPN
-2010-0288,Galatasaray,Milan Baros,89,,amarelo,ESPN
+2010-0288,Galatasaray,Milan Baroš,89,,amarelo,ESPN
 2010-0288,Kasımpaşa,Luiz Henrique,90,,amarelo,ESPN
 2010-0288,Kasımpaşa,Luiz Henrique,90,,vermelho,ESPN
 2010-0289,Karabükspor,Kerim Zengin,18,,amarelo,ESPN
@@ -6554,7 +6554,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0246,Çaykur Rizespor,Ousmane Diarrassouba,90,4,amarelo,ESPN
 2014-0247,Kayseri Erciyesspor,Mahmut Özen,45,2,amarelo,ESPN
 2014-0247,Kayseri Erciyesspor,Yasin Pehlivan,51,,amarelo,ESPN
-2014-0248,İstanbul Başakşehir,Ferhat Oztorun,40,,amarelo,ESPN
+2014-0248,İstanbul Başakşehir,Ferhat Öztorun,40,,amarelo,ESPN
 2014-0248,Bursaspor,Volkan Sen,42,,amarelo,ESPN
 2014-0248,İstanbul Başakşehir,Edin Visca,44,,amarelo,ESPN
 2014-0249,Galatasaray,Felipe Melo,26,,amarelo,ESPN
@@ -6641,7 +6641,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0264,Kayseri Erciyesspor,Mehmet Akgun,81,,amarelo,ESPN
 2014-0264,Kayseri Erciyesspor,Pape Malickou Diakhate,90,3,vermelho,ESPN
 2014-0264,Kayseri Erciyesspor,Jacques Zoua,90,6,amarelo,ESPN
-2014-0265,İstanbul Başakşehir,Ferhat Oztorun,4,,vermelho,ESPN
+2014-0265,İstanbul Başakşehir,Ferhat Öztorun,4,,vermelho,ESPN
 2014-0265,İstanbul Başakşehir,Ugur Ucar,40,,amarelo,ESPN
 2014-0265,İstanbul Başakşehir,Francisco Lima Madureira,66,,amarelo,ESPN
 2014-0265,İstanbul Başakşehir,Semih Senturk,90,2,amarelo,ESPN
@@ -6750,7 +6750,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0284,Trabzonspor,Íshak Dogan,79,,amarelo,ESPN
 2014-0284,Eskişehirspor,Mustafa Yumlu,90,4,amarelo,ESPN
 2014-0285,İstanbul Başakşehir,Stéphane Badji,33,,amarelo,ESPN
-2014-0285,İstanbul Başakşehir,Ferhat Oztorun,56,,amarelo,ESPN
+2014-0285,İstanbul Başakşehir,Ferhat Öztorun,56,,amarelo,ESPN
 2014-0285,İstanbul Başakşehir,Gencer Cansev,58,,amarelo,ESPN
 2014-0285,Kayseri Erciyesspor,Ethem Pulgir,62,,amarelo,ESPN
 2014-0285,Kayseri Erciyesspor,Mahmut Özen,90,4,amarelo,ESPN
@@ -6839,12 +6839,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0304,İstanbul Başakşehir,Marcio Jose da Costa Mossoro,35,,amarelo,ESPN
 2014-0304,Mersin İdmanyurdu,Murat Ceylan,38,,amarelo,ESPN
 2014-0304,Mersin İdmanyurdu,Serkan Balci,61,,amarelo,ESPN
-2014-0304,İstanbul Başakşehir,Ferhat Oztorun,78,,amarelo,ESPN
+2014-0304,İstanbul Başakşehir,Ferhat Öztorun,78,,amarelo,ESPN
 2014-0304,Mersin İdmanyurdu,Murat Ceylan,80,,vermelho,ESPN
 2014-0305,Sivasspor,Adem Kocak,68,,amarelo,ESPN
 2014-0305,Sivasspor,Burhan Eser,84,,amarelo,ESPN
 2014-0305,Trabzonspor,Ugur Demirok,90,1,amarelo,ESPN
-2014-0306,Galatasaray,Koray Gunter,81,,vermelho,ESPN
+2014-0306,Galatasaray,Koray Günter,81,,vermelho,ESPN
 2014-0306,Çaykur Rizespor,Sercan Kaya,90,2,amarelo,ESPN
 2015-0001,Eskişehirspor,Nzuzi Bundebele,25,,amarelo,ESPN
 2015-0001,Eskişehirspor,Birol Parlak,30,,amarelo,ESPN
@@ -6890,7 +6890,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0009,Gençlerbirliği,Ólafur Skúlason,50,,amarelo,ESPN
 2015-0009,Gençlerbirliği,Ahmet Calik,70,,amarelo,ESPN
 2015-0009,Çaykur Rizespor,Ahmet Ozek,71,,amarelo,ESPN
-2015-0010,İstanbul Başakşehir,Bekir Irtegun,19,,amarelo,ESPN
+2015-0010,İstanbul Başakşehir,Bekir Irtegün,19,,amarelo,ESPN
 2015-0010,Kasımpaşa,Veysel Sari,54,,amarelo,ESPN
 2015-0010,Kasımpaşa,Ryan Donk,73,,amarelo,ESPN
 2015-0010,İstanbul Başakşehir,Francisco Lima Madureira,73,,amarelo,ESPN
@@ -6945,7 +6945,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0019,Gaziantepspor,Jucimar Lima Pacheco Abuda,63,,amarelo,ESPN
 2015-0019,Gaziantepspor,Abdulkadir Kayali,75,,amarelo,ESPN
 2015-0020,Gençlerbirliği,Ahmet Calik,31,,amarelo,ESPN
-2015-0020,Kasımpaşa,Adem Buyuk,43,,amarelo,ESPN
+2015-0020,Kasımpaşa,Adem Büyük,43,,amarelo,ESPN
 2015-0020,Kasımpaşa,Veysel Sari,51,,amarelo,ESPN
 2015-0020,Gençlerbirliği,Ahmet Oguz,81,,amarelo,ESPN
 2015-0020,Kasımpaşa,Ezequiel Scarione,83,,amarelo,ESPN
@@ -7012,7 +7012,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0032,Ankaraspor,Erdal Kiliçaslan,73,,amarelo,ESPN
 2015-0032,Konyaspor,Omer Sahiner,73,,amarelo,ESPN
 2015-0032,Konyaspor,Serkan Kirintili,84,,amarelo,ESPN
-2015-0033,İstanbul Başakşehir,Bekir Irtegun,32,,amarelo,ESPN
+2015-0033,İstanbul Başakşehir,Bekir Irtegün,32,,amarelo,ESPN
 2015-0033,İstanbul Başakşehir,Sedat Agcay,40,,amarelo,ESPN
 2015-0033,Beşiktaş,Gökhan Töre,54,,amarelo,ESPN
 2015-0033,İstanbul Başakşehir,Marcio Jose da Costa Mossoro,70,,amarelo,ESPN
@@ -7415,7 +7415,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0112,Eskişehirspor,Kamil Ahmet Corekci,45,,amarelo,ESPN
 2015-0112,Eskişehirspor,Raheem Lawal,90,,amarelo,ESPN
 2015-0112,Mersin İdmanyurdu,Milan Mitrovic,90,2,amarelo,ESPN
-2015-0113,İstanbul Başakşehir,Bekir Irtegun,48,,amarelo,ESPN
+2015-0113,İstanbul Başakşehir,Bekir Irtegün,48,,amarelo,ESPN
 2015-0113,İstanbul Başakşehir,Mehmet Batdal,54,,amarelo,ESPN
 2015-0114,Beşiktaş,Olcay Sahan,41,,amarelo,ESPN
 2015-0114,Akhisarspor,Guray Vural,41,,amarelo,ESPN
@@ -9559,7 +9559,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0119,Galatasaray,Fernando,48,,amarelo,ESPN
 2017-0119,Beşiktaş,Tolgay Arslan,53,,amarelo,ESPN
 2017-0119,Beşiktaş,Cenk Tosun,61,,amarelo,ESPN
-2017-0119,Galatasaray,Bafetimbi Gomis,65,,amarelo,ESPN
+2017-0119,Galatasaray,Bafétimbi Gomis,65,,amarelo,ESPN
 2017-0120,Karabükspor,André Biyogo Poko,59,,amarelo,ESPN
 2017-0120,Karabükspor,Mustapha Yatabaré,67,,amarelo,ESPN
 2017-0120,Göztepe,Ricardo Cardoso Martins,72,,amarelo,ESPN
@@ -9611,7 +9611,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0129,Akhisarspor,Miguel Lopes,43,,vermelho,ESPN
 2017-0129,Galatasaray,Sofiane Feghouli,55,,amarelo,ESPN
 2017-0129,Akhisarspor,Olcan Adin,63,,amarelo,ESPN
-2017-0129,Galatasaray,Bafetimbi Gomis,68,,vermelho,ESPN
+2017-0129,Galatasaray,Bafétimbi Gomis,68,,vermelho,ESPN
 2017-0129,Akhisarspor,Orhan Tasdelen,89,,amarelo,ESPN
 2017-0129,Galatasaray,Fernando Muslera,90,2,amarelo,ESPN
 2017-0130,Kasımpaşa,David Pavelka,7,,amarelo,ESPN
@@ -16591,7 +16591,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2021-0258,Göztepe,Adis Jahovic,82,,amarelo,ESPN
 2021-0258,Galatasaray,Victor Nelsson,90,5,amarelo,ESPN
 2021-0258,Göztepe,Berkan Emir,90,6,amarelo,ESPN
-2021-0258,Galatasaray,Bafetimbi Gomis,90,9,amarelo,ESPN
+2021-0258,Galatasaray,Bafétimbi Gomis,90,9,amarelo,ESPN
 2021-0259,Konyaspor,Amir Hadziahmetovic,10,,amarelo,ESPN
 2021-0259,İstanbul Başakşehir,Tolga Cigerci,18,,amarelo,ESPN
 2021-0259,İstanbul Başakşehir,Hasan Ali Kaldirim,45,1,amarelo,ESPN
@@ -16747,7 +16747,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2021-0298,Konyaspor,Soner Dikmen,69,,amarelo,ESPN
 2021-0298,Fenerbahçe,Diego Rossi,90,2,amarelo,ESPN
 2021-0299,Galatasaray,Olimpiu Morutan,22,,amarelo,ESPN
-2021-0299,Galatasaray,Bafetimbi Gomis,45,3,amarelo,ESPN
+2021-0299,Galatasaray,Bafétimbi Gomis,45,3,amarelo,ESPN
 2021-0299,Galatasaray,Emre Kilinc,66,,amarelo,ESPN
 2021-0300,Sivasspor,Faycal Fajr,45,1,amarelo,ESPN
 2021-0300,Altay,Ceyhun Gülselam,45,1,amarelo,ESPN
@@ -17084,7 +17084,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2022-0004,Antalyaspor,Ömer Toprak,43,,amarelo,ESPN
 2022-0004,Galatasaray,Berkan Kutlu,45,,amarelo,ESPN
 2022-0004,Galatasaray,Fernando Muslera,45,2,amarelo,ESPN
-2022-0004,Galatasaray,Bafetimbi Gomis,90,3,amarelo,ESPN
+2022-0004,Galatasaray,Bafétimbi Gomis,90,3,amarelo,ESPN
 2022-0004,Antalyaspor,Fedor Kudryashov,90,5,amarelo,ESPN
 2022-0005,Giresunspor,Murat Cem Akpinar,28,,amarelo,ESPN
 2022-0005,Giresunspor,Hamidou Traoré,40,,amarelo,ESPN

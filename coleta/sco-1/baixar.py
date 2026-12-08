@@ -10,8 +10,10 @@ Fontes (cada uma numa pasta de data/coleta/sco-1/):
          lista de campeões (scotchamp.html) e de artilheiros (scottops.html).
   wiki   Wikipédia em inglês: artigo de cada temporada (tabela final, punições), lista de campeões.
   espn   ESPN (liga sco.1): hora, estádio, público, gols e cartões com minuto, nas temporadas que ela cobre.
+  fitbastats  fitbastats.com: resultados de cada clube nas temporadas com data sem ano ou repetida no ogol (SCO1-001,
+         SCO1-002). Páginas em data/cache/fitbastats-sco-1/.
 
-Uso: python coleta/sco-1/baixar.py ogol esd fd rsssf wiki espn
+Uso: python coleta/sco-1/baixar.py ogol esd fd rsssf wiki espn fitbastats
 """
 from __future__ import annotations
 
@@ -134,6 +136,56 @@ def espn() -> None:
         js = dias("sco.1", sorted(lista), CACHE / "espn-europa")
         arq.write_text(json.dumps(js, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print(f"espn {temporada(a)}: {len(js)} jogos, {sum(1 for j in js if j['lances'])} com lances", flush=True)
+
+
+# fitbastats (SCO1-001, SCO1-002): temporadas com datas sem ano no ogol ("0000-00-00") ou com clube em 2 jogos no mesmo
+# dia, e a página de resultados de cada clube que tem subsite lá (o clube sem subsite aparece pelos adversários)
+FITBA_TEMPORADAS = [1890, 1891, 1894, 1896, 1912, 1916, 1923, 1924, 1928, 1976, 1977, 1978, 1979, 1983]
+FITBA_SLUG = {
+    "Aberdeen": "aberdeen", "Airdrieonians": "airdrieonians1878", "Ayr United": "ayrunited", "Celtic": "celtic",
+    "Clyde": "clyde", "Clydebank": "clydebank", "Cowdenbeath": "cowdenbeath", "Dumbarton": "dumbarton", "Dundee": "dundee",
+    "Dundee United": "dundeeutd", "Falkirk": "falkirk", "Greenock Morton": "morton", "Hamilton Academical": "hamilton",
+    "Hearts": "hearts", "Hibernian": "hibs", "Kilmarnock": "kilmarnock", "Leith Athletic": "leith",
+    "Motherwell": "motherwell", "Partick Thistle": "partickthistle", "Queen's Park": "queenspark",
+    "Raith Rovers": "raithrovers", "Rangers": "rangers", "St Bernard's": "stbernards", "St Johnstone": "stjohnstone",
+    "St Mirren": "stmirren", "Third Lanark": "thirdlanark", "Vale of Leven": "valeofleven",
+}
+
+
+def fitbastats() -> None:
+    """Resultados de cada clube na temporada (todas as competições; o importador fica com a liga)."""
+    import html as html_m
+    cache = CACHE / "fitbastats-sco-1"
+    pasta = DADOS / "fitbastats"
+    pasta.mkdir(parents=True, exist_ok=True)
+    base = "https://www.fitbastats.com"
+    form = pegar(f"{base}/celtic/team_results_season.php", cache / "form.html", espera=2.0).decode("latin-1")
+    ids = {txt: v for v, txt in re.findall(r'option value="(\d+)">(\d{4}/\d{4})', form)}
+    for a in FITBA_TEMPORADAS:
+        destino = pasta / f"sco1_{a}.json"
+        if destino.exists():
+            continue
+        sid = ids[f"{a}/{a + 1}"]
+        with (DADOS / "pacote" / "classificacao_final.csv").open(encoding="utf-8") as f:
+            clubes_a = {r["clube"] for r in csv.DictReader(f) if r["temporada"] == temporada(a)}
+        res = []
+        for nome, slug in FITBA_SLUG.items():
+            if nome not in clubes_a:
+                continue
+            url = (f"{base}/{slug}/team_results_season.php?from={sid}&to={sid}&competition=0&venue=0&opposition=0"
+                   f"&type=0")
+            pg = pegar(url, cache / f"{slug}_{a}.html", espera=2.0)
+            if not pg:
+                continue
+            t = re.sub(r"(?s)<script.*?</script>|<style.*?</style>", "", pg.decode("latin-1"))
+            for tr in re.split(r"<tr[^>]*>", t):
+                cels = [html_m.unescape(re.sub(r"<[^>]+>", "", c)).strip() for c in re.split(r"<td[^>]*>", tr)[1:]]
+                if len(cels) >= 6 and re.match(r"\d{2}/\d{2}/\d{4}$", cels[0]) and "League" in cels[2]:
+                    d, mes, ano = cels[0].split("/")
+                    res.append({"clube": nome, "data": f"{ano}-{mes}-{d}", "local": cels[1], "competicao": cels[2],
+                                "adversario": cels[3], "resultado": cels[4], "placar": cels[5], "url": url})
+        destino.write_text(json.dumps(res, ensure_ascii=False, indent=0), encoding="utf-8")
+        print(f"fitbastats {a}: {len(res)} linhas ({len(clubes_a & set(FITBA_SLUG))} de {len(clubes_a)} clubes)", flush=True)
 
 
 if __name__ == "__main__":

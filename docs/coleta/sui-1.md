@@ -4,7 +4,7 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 
 **Edições:** 127, de 1898/99 a 2025/26: os 127 títulos que a federação reconhece.
 
-**Total:** 21965 jogos, 76273 gols, 65 clubes. Autores dos gols e cartões pela ESPN, nas temporadas que ela cobre.
+**Total:** 21965 jogos, 76273 gols, 66 clubes. Autores dos gols e cartões pela ESPN, nas temporadas que ela cobre.
 
 **Fontes:**
 - RSSSF: página de cada temporada (base dos jogos até 1932/33, com data), lista de campeões e de artilheiros;
@@ -165,7 +165,7 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - tabela (Leste) da Wikipédia x jogos — Fortuna Basel tabela [10, 1, 0, 9, 6, 35, 2] jogos [10, 1, 0, 9, 6, 33, 2]
 - tabela (Oeste) da Wikipédia x jogos — FC Bern tabela [6, 5, 0, 1, 16, 2, 10] jogos [6, 5, 0, 1, 16, 12, 10]
 - tabela (Oeste) da Wikipédia x jogos — Servette tabela [6, 2, 0, 4, 10, 11, 4] jogos [6, 2, 0, 4, 10, 14, 4]
-- tabela (Oeste) da Wikipédia x jogos — Neuchâtel Xamax tabela [6, 2, 0, 4, 7, 13, 4] jogos [6, 2, 0, 4, 7, 10, 4]
+- tabela (Oeste) da Wikipédia x jogos — FC Neuchâtel tabela [6, 2, 0, 4, 7, 13, 4] jogos [6, 2, 0, 4, 7, 10, 4]
 
 ### 1901/02
 
@@ -192,11 +192,11 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - FC Bern x Fortuna Basel (1903-03-08): não disputado na RSSSF; fora do pacote
 - Fortuna Basel x Young Boys (1903-03-08): não disputado na RSSSF; fora do pacote
 - Old Boys Basel x Fortuna Basel (1903-03-08): não disputado na RSSSF; fora do pacote
-- Zürich x Neuchâtel Xamax (1903-03-29): não disputado na RSSSF; fora do pacote
+- Zürich x FC Neuchâtel (None): não disputado na RSSSF; fora do pacote
 - nenhum critério calculado reproduz a ordem oficial (Leste); o mais próximo (media) difere em 2 posições (ex.: ['International Zürich', 'Winterthur'])
 - 26 jogos (Leste) para 6 clubes (esperados 30)
 - 17 jogos (Centro) para 5 clubes (esperados 20)
-- tabela (Oeste) da Wikipédia x jogos — Neuchâtel Xamax tabela [6, 4, 0, 2, 17, 8, 8] jogos [6, 4, 2, 0, 17, 8, 10]
+- tabela (Oeste) da Wikipédia x jogos — FC Neuchâtel tabela [6, 4, 0, 2, 17, 8, 8] jogos [6, 4, 2, 0, 17, 8, 10]
 - 2 jogos para 3 clubes (esperados 6)
 
 ### 1903/04
@@ -226,7 +226,7 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 
 ### 1906/07
 
-- St. Gallen x Zürich (1907-04-14): não disputado na RSSSF; fora do pacote
+- St. Gallen x Zürich (None): não disputado na RSSSF; fora do pacote
 - Aarau x FC Bern (1906-12-16, 2-7): jogo anulado, protesto e jogado de novo ("Protest; Annuled, Replayed April 7"); fica o jogo refeito
 - La Chaux-de-Fonds x Servette (1906-10-28, 3-1): jogo anulado e jogado de novo ("Annuled; Replayed April 7"); fica o jogo refeito
 - Servette x Lausanne-Sport (1906-11-11, 2-1): jogo anulado e jogado de novo ("Annuled; Replayed March 3"); fica o jogo refeito
@@ -376,10 +376,10 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 
 ### 1918/19
 
-- Neumünster Zürich x St. Gallen (1918-07-06): não disputado na RSSSF; fora do pacote
-- St. Gallen x Young Fellows Juventus (1918-07-06): não disputado na RSSSF; fora do pacote
-- St. Gallen x Neumünster Zürich (1918-07-06): não disputado na RSSSF; fora do pacote
-- Young Fellows Juventus x St. Gallen (1918-07-06): não disputado na RSSSF; fora do pacote
+- Neumünster Zürich x St. Gallen (1919-07-06): não disputado na RSSSF; fora do pacote
+- St. Gallen x Young Fellows Juventus (1919-07-06): não disputado na RSSSF; fora do pacote
+- St. Gallen x Neumünster Zürich (1919-07-06): não disputado na RSSSF; fora do pacote
+- Young Fellows Juventus x St. Gallen (1919-07-06): não disputado na RSSSF; fora do pacote
 - Neuchâtel Xamax x FC Bern (1918-11-03): não disputado na RSSSF (Replayed June 8, 1919); fora do pacote
 - Young Boys x Servette (1919-02-24): W.O. sem placar na RSSSF (Forfait, awd 3-0 but replayed April 6); fora do pacote
 - Montreux-Sports x Young Boys (1919-05-11): não disputado na RSSSF (Played friendly 1-2); fora do pacote
@@ -1191,7 +1191,6 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 ### 2014/15
 
 - placar diferente na matriz da Wikipédia — Basel x Grasshopper: ogol 2-0, 2-1; Wikipédia 2-0, 2-0
-- placar diferente na ESPN — Sion x Luzern (2015-03-01): 3-1, ESPN 2-2
 
 ### 2015/16
 

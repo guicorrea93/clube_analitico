@@ -6,11 +6,13 @@ Fontes (cada uma numa pasta de data/coleta/den-1/):
   fd       football-data.co.uk, DNK.csv ("new"), desde 2012/13: placar e hora.
   rsssf    RSSSF: campeões (denchamp.html), tabelas de 1927 a 1998 (denhist.html), artilheiros (dentops.html) e a página
            de cada temporada da Superliga que existir.
-  wiki     Wikipédia em inglês: artigo de cada temporada (tabelas, matriz, mata-mata), com os modelos.
+  wiki     Wikipédia em inglês: artigo de cada temporada (tabelas, matriz, mata-mata), com os modelos; e a lista de
+           artilheiros da Wikipédia em dinamarquês (pasta wikipedia-da).
+  haslund  haslund.info: matriz com data e placar da 1ª divisão, 1945/46 a 1990 (DEN1-004).
   espn     ESPN (liga den.1): estádio, público, gols e cartões, nas temporadas que ela cobre (dias de jogo pelo ogol).
            JSON bruto por dia em data/cache/espn-europa/den.1/.
 
-Uso: python coleta/den-1/baixar.py ogol fd rsssf wiki espn
+Uso: python coleta/den-1/baixar.py ogol fd rsssf wiki espn haslund
 """
 from __future__ import annotations
 
@@ -110,6 +112,12 @@ def wiki() -> None:
             if txt:
                 modelos[titulo].write_text(txt, encoding="utf-8")
                 print(f"wiki {titulo}: {len(txt)}", flush=True)
+    # artilheiros pela Wikipédia em dinamarquês (DEN1-002, DEN1-003)
+    from wikipedia import wikitexto
+    arq = DADOS / "wikipedia-da" / "Topscorere_i_Danmarksturneringen_i_fodbold.wiki"
+    if not arq.exists():
+        arq.parent.mkdir(parents=True, exist_ok=True)
+        arq.write_text(wikitexto("da", "Topscorere i Danmarksturneringen i fodbold", espera=2.0), encoding="utf-8")
 
 
 def ogol(faixa: str | None = None) -> None:
@@ -152,6 +160,19 @@ def espn() -> None:
         js = dias("den.1", sorted(lista), CACHE / "espn-europa")
         arq.write_text(json.dumps(js, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print(f"espn {rot}: {len(js)} jogos, {sum(1 for j in js if j['lances'])} com lances", flush=True)
+
+
+def haslund() -> None:
+    """haslund.info: matriz da 1ª divisão com a data e o placar de cada jogo, de 1945/46 a 1990 (DEN1-004)."""
+    pasta = DADOS / "haslund"
+    pasta.mkdir(parents=True, exist_ok=True)
+    for t in TEMPORADAS:
+        if not "1945/46" <= t <= "1990":
+            continue
+        rot = f"{t[:4]}_{int(t[:4]) + 1}" if "/" in t else t
+        d = pegar(f"https://www.haslund.info/10_danmark/30_danmarksturneringen/{rot}/division_1.asp",
+                  pasta / f"{t.replace('/', '-')}.html", espera=2.0)
+        print(f"haslund {t}: {len(d or b'')} bytes", flush=True)
 
 
 if __name__ == "__main__":

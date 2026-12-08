@@ -3,9 +3,10 @@
 Fontes (cada uma numa pasta de data/coleta/tch-1/):
   rsssf  RSSSF: tabelas finais de todas as temporadas (tablest/tsjslhist.html) e lista de campeões (tsjslchamp.html).
   wiki   Wikipédia em inglês: artigo de cada temporada (matriz de resultados, tabela final, punições), com os modelos.
+  wiki_cs Wikipédia tcheca: artigo da liga (lista dos artilheiros, "Nejlepší střelci").
 O ogol, a ESPN e o football-data não têm esta liga.
 
-Uso: python coleta/tch-1/baixar.py rsssf wiki
+Uso: python coleta/tch-1/baixar.py rsssf wiki wiki_cs
 """
 from __future__ import annotations
 
@@ -55,6 +56,20 @@ def wiki() -> None:
             if txt:
                 arq.write_text(txt, encoding="utf-8")
                 print(f"wiki Template:{mod}: {len(txt)}", flush=True)
+
+
+def wiki_cs() -> None:
+    """Wikipédia tcheca: artigo da liga, com a lista dos artilheiros de cada temporada ('Nejlepší střelci', TCH1-002)."""
+    from wikipedia import wikitexto
+    pasta = DADOS / "wikipedia-cs"
+    pasta.mkdir(parents=True, exist_ok=True)
+    t = "Fotbalová liga Československa"
+    txt = wikitexto("cs", t, espera=3.0)
+    if txt is None:
+        print(f"wiki_cs: não achei '{t}'", flush=True)
+        return
+    (pasta / f"{t}.wiki").write_text(txt, encoding="utf-8")
+    print(f"wiki_cs {t}: {len(txt)}", flush=True)
 
 
 if __name__ == "__main__":

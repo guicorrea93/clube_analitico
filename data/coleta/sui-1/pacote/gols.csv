@@ -427,7 +427,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0068,Zürich,Alexandre Alphonse,25,,normal,ESPN
 2007-08-0068,St. Gallen,Francisco Aguirre,34,,normal,ESPN
 2007-08-0068,Zürich,De Araujo Rafael,46,,normal,ESPN
-2007-08-0068,Zürich,Marco Schonbachler,66,,normal,ESPN
+2007-08-0068,Zürich,Marco Schönbächler,66,,normal,ESPN
 2007-08-0068,St. Gallen,Jurgen Gjasula,69,,normal,ESPN
 2007-08-0069,Aarau,Cristian Florin Ianu,11,,normal,ESPN
 2007-08-0069,Aarau,Luis Da Silva Rogerio,19,,normal,ESPN
@@ -649,7 +649,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0155,Basel,David Degen,78,,normal,ESPN
 2007-08-0156,Luzern,Pascal Bader,0,,normal,ESPN
 2007-08-0157,Grasshopper,Raúl Bobadilla,45,,normal,ESPN
-2007-08-0157,Zürich,Marco Schonbachler,74,,normal,ESPN
+2007-08-0157,Zürich,Marco Schönbächler,74,,normal,ESPN
 2007-08-0158,Neuchâtel Xamax,Alexandre Quennoz,47,,normal,ESPN
 2007-08-0158,Sion,Goran Obradovic,50,,normal,ESPN
 2007-08-0159,Young Boys,Hakan Yakin,36,,penalti,ESPN
@@ -1435,7 +1435,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0059,Bellinzona,Gurkan Sermeter,42,,normal,ESPN
 2009-10-0059,Bellinzona,Shkelzen Gashi,59,,normal,ESPN
 2009-10-0059,Bellinzona,Mauro Lustrinelli,89,,penalti,ESPN
-2009-10-0059,Zürich,Marco Schonbachler,90,,normal,ESPN
+2009-10-0059,Zürich,Marco Schönbächler,90,,normal,ESPN
 2009-10-0060,Young Boys,Saif Ghezal,39,,normal,ESPN
 2009-10-0060,Young Boys,Seydou Doumbia,43,,normal,ESPN
 2009-10-0060,Young Boys,Seydou Doumbia,71,,normal,ESPN
@@ -1809,13 +1809,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0174,Bellinzona,Frank Feltscher,80,,normal,ESPN
 2009-10-0174,St. Gallen,Moreno Merenda,82,,normal,ESPN
 2009-10-0175,Zürich,Admir Mehmedi,5,,normal,ESPN
-2009-10-0175,Zürich,Marco Schonbachler,57,,normal,ESPN
+2009-10-0175,Zürich,Marco Schönbächler,57,,normal,ESPN
 2009-10-0176,Aarau,Steven Lang,12,,normal,ESPN
 2009-10-0176,Aarau,David Marazzi,24,,normal,ESPN
 2009-10-0176,Bellinzona,Drissa Diarra,52,,normal,ESPN
 2009-10-0177,Luzern,Cristian Florin Ianu,38,,normal,ESPN
 2009-10-0178,Zürich,Xavier Margairaz,6,,normal,ESPN
-2009-10-0178,Zürich,Marco Schonbachler,42,,normal,ESPN
+2009-10-0178,Zürich,Marco Schönbächler,42,,normal,ESPN
 2009-10-0178,Neuchâtel Xamax,Raphaël Nuzzolo,59,,normal,ESPN
 2009-10-0178,Zürich,Admir Mehmedi,61,,normal,ESPN
 2009-10-0178,Neuchâtel Xamax,Franck Etoundi,73,,normal,ESPN
@@ -1868,7 +1868,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0017,Zürich,Alexandre Alphonse,35,,normal,ESPN
 2010-11-0017,Neuchâtel Xamax,Frederic Page,41,,normal,ESPN
 2010-11-0017,Zürich,Abdou Rahman Dampha,52,,contra,ESPN
-2010-11-0017,Zürich,Marco Schonbachler,54,,normal,ESPN
+2010-11-0017,Zürich,Marco Schönbächler,54,,normal,ESPN
 2010-11-0017,Neuchâtel Xamax,Frederic Page,62,,normal,ESPN
 2010-11-0017,Zürich,Alexandre Alphonse,89,,normal,ESPN
 2010-11-0018,Young Boys,Henri Bienvenu,45,,normal,ESPN
@@ -2038,7 +2038,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0071,Thun,Nick Proschwitz,27,,normal,ESPN
 2010-11-0071,Basel,Scott Chipperfield,61,,normal,ESPN
 2010-11-0071,Thun,Ifet Taljevic,79,,normal,ESPN
-2010-11-0072,Neuchâtel Xamax,Geoffrey Treand,26,,normal,ESPN
+2010-11-0072,Neuchâtel Xamax,Geoffrey Tréand,26,,normal,ESPN
 2010-11-0072,Neuchâtel Xamax,Abdulla Ismaeel,43,,normal,ESPN
 2010-11-0072,Neuchâtel Xamax,Raphaël Nuzzolo,48,,normal,ESPN
 2010-11-0072,Bellinzona,Mauro Lustrinelli,63,,penalti,ESPN
@@ -2052,7 +2052,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0074,St. Gallen,Sandro Calabro,30,,normal,ESPN
 2010-11-0074,St. Gallen,Fabian Frei,90,,normal,ESPN
 2010-11-0075,Zürich,Alexandre Alphonse,38,,normal,ESPN
-2010-11-0075,Zürich,Marco Schonbachler,45,,normal,ESPN
+2010-11-0075,Zürich,Marco Schönbächler,45,,normal,ESPN
 2010-11-0075,Young Boys,Emmanuel Mayuka,78,,normal,ESPN
 2010-11-0075,Young Boys,Henri Bienvenu,87,,normal,ESPN
 2010-11-0076,Bellinzona,Alessandro Ciarrocchi,26,,normal,ESPN
@@ -2099,7 +2099,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0091,Young Boys,Emmanuel Mayuka,80,,normal,ESPN
 2010-11-0091,Young Boys,Jerome Thiesson,90,,contra,ESPN
 2010-11-0092,Zürich,Silvan Aegerter,11,,normal,ESPN
-2010-11-0092,Zürich,Marco Schonbachler,20,,normal,ESPN
+2010-11-0092,Zürich,Marco Schönbächler,20,,normal,ESPN
 2010-11-0093,Neuchâtel Xamax,Raphaël Nuzzolo,77,,normal,ESPN
 2010-11-0094,Grasshopper,Mario Frick,8,,normal,ESPN
 2010-11-0094,St. Gallen,Klemen Lavric,12,,normal,ESPN
@@ -2251,7 +2251,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0149,Grasshopper,Innocent Emeghara,20,,normal,ESPN
 2010-11-0150,Zürich,Ricardo Rodríguez,12,,normal,ESPN
 2010-11-0150,Zürich,Florian Stahel,48,,normal,ESPN
-2010-11-0150,Zürich,Marco Schonbachler,90,,normal,ESPN
+2010-11-0150,Zürich,Marco Schönbächler,90,,normal,ESPN
 2010-11-0151,Grasshopper,Boris Smiljanic,25,,penalti,ESPN
 2010-11-0151,Grasshopper,Steven Zuber,38,,normal,ESPN
 2010-11-0151,Luzern,Burki Roman,67,,contra,ESPN
@@ -2259,7 +2259,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0153,Zürich,Admir Mehmedi,65,,normal,ESPN
 2010-11-0154,Neuchâtel Xamax,Baye Baye Niasse,1,,normal,ESPN
 2010-11-0154,St. Gallen,Alberto Regazzoni,89,,normal,ESPN
-2010-11-0154,Neuchâtel Xamax,Geoffrey Treand,90,,normal,ESPN
+2010-11-0154,Neuchâtel Xamax,Geoffrey Tréand,90,,normal,ESPN
 2010-11-0155,Sion,Aleksander Prijovic,26,,normal,ESPN
 2010-11-0155,Sion,Giovanni Sio,28,,normal,ESPN
 2010-11-0155,Sion,Aleksander Prijovic,47,,normal,ESPN
@@ -2521,7 +2521,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-16-0021,Basel,Marc Janko,4,,normal,ESPN
 2015-16-0021,Thun,Gianluca Frontino,29,,penalti,ESPN
 2015-16-0021,Basel,Marc Janko,49,,normal,ESPN
-2015-16-0021,Basel,Shkelzen Gashi,80,,penalti,ESPN
+2015-16-0021,Basel,Shkëlzen Gashi,80,,penalti,ESPN
 2015-16-0022,St. Gallen,Geoffrey Treand,53,,normal,ESPN
 2015-16-0023,Lugano,Patrick Rossini,6,,normal,ESPN
 2015-16-0024,Sion,Moussa Konaté,14,,normal,ESPN
@@ -2554,7 +2554,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-16-0032,Vaduz,Stjepan Kukuruzovic,82,,normal,ESPN
 2015-16-0033,Basel,Michael Lang,5,,normal,ESPN
 2015-16-0033,Zürich,Ivan Kecojevic,45,5,normal,ESPN
-2015-16-0033,Basel,Shkelzen Gashi,71,,normal,ESPN
+2015-16-0033,Basel,Shkëlzen Gashi,71,,normal,ESPN
 2015-16-0033,Basel,Marc Janko,85,,penalti,ESPN
 2015-16-0034,Grasshopper,Yoric Ravet,15,,normal,ESPN
 2015-16-0034,Grasshopper,Shani Tarashaj,40,,normal,ESPN
@@ -3538,7 +3538,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-18-0005,Sion,Moussa Konaté,28,,normal,ESPN
 2017-18-0006,Young Boys,Christian Fassnacht,15,,normal,ESPN
 2017-18-0006,Young Boys,Milan Vilotic,64,,contra,ESPN
-2017-18-0006,Young Boys,Jean-Pierre Nsame,72,,normal,ESPN
+2017-18-0006,Young Boys,Jean-Pierre Nsamé,72,,normal,ESPN
 2017-18-0006,Young Boys,Christian Fassnacht,74,,normal,ESPN
 2017-18-0007,Basel,Mohamed Elyounoussi,14,,normal,ESPN
 2017-18-0007,Basel,Kevin Bua,22,,normal,ESPN
@@ -3602,7 +3602,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-18-0028,Zürich,Moussa Koné,60,,normal,ESPN
 2017-18-0029,Basel,Ricky van Wolfswinkel,7,,normal,ESPN
 2017-18-0029,Sion,Matheus Cunha,47,,normal,ESPN
-2017-18-0030,Young Boys,Jean-Pierre Nsame,25,,normal,ESPN
+2017-18-0030,Young Boys,Jean-Pierre Nsamé,25,,normal,ESPN
 2017-18-0030,St. Gallen,Marco Aratore,37,,normal,ESPN
 2017-18-0030,St. Gallen,Marco Aratore,46,,normal,ESPN
 2017-18-0030,Young Boys,Kasim Nuhu,90,1,normal,ESPN
@@ -3620,9 +3620,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-18-0034,Thun,Marvin Spielmann,57,,normal,ESPN
 2017-18-0034,Luzern,Daniel Follonier,68,,normal,ESPN
 2017-18-0034,Luzern,Shkelqim Demhasaj,84,,normal,ESPN
-2017-18-0035,Young Boys,Jean-Pierre Nsame,43,,normal,ESPN
+2017-18-0035,Young Boys,Jean-Pierre Nsamé,43,,normal,ESPN
 2017-18-0035,Young Boys,Roger Assalé,66,,normal,ESPN
-2017-18-0035,Young Boys,Jean-Pierre Nsame,70,,normal,ESPN
+2017-18-0035,Young Boys,Jean-Pierre Nsamé,70,,normal,ESPN
 2017-18-0036,Zürich,Roberto Rodríguez,13,,normal,ESPN
 2017-18-0036,Lausanne-Sport,Francesco Margiotta,45,,normal,ESPN
 2017-18-0037,St. Gallen,Marco Aratore,15,,normal,ESPN
@@ -3630,7 +3630,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-18-0037,Basel,Luca Zuffi,89,,normal,ESPN
 2017-18-0038,Young Boys,Roger Assalé,34,,normal,ESPN
 2017-18-0038,Luzern,Yannick Schmid,38,,normal,ESPN
-2017-18-0038,Young Boys,Jean-Pierre Nsame,45,,normal,ESPN
+2017-18-0038,Young Boys,Jean-Pierre Nsamé,45,,normal,ESPN
 2017-18-0038,Young Boys,Christian Fassnacht,78,,normal,ESPN
 2017-18-0038,Young Boys,Moumi Ngamaleu,87,,normal,ESPN
 2017-18-0039,Sion,Marco Schneuwly,52,,normal,ESPN
@@ -3661,7 +3661,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-18-0049,Young Boys,Kevin Mbabu,47,,normal,ESPN
 2017-18-0049,St. Gallen,Danijel Aleksic,53,,penalti,ESPN
 2017-18-0049,Young Boys,Roger Assalé,55,,normal,ESPN
-2017-18-0049,Young Boys,Jean-Pierre Nsame,61,,normal,ESPN
+2017-18-0049,Young Boys,Jean-Pierre Nsamé,61,,normal,ESPN
 2017-18-0049,Young Boys,Kasim Nuhu,71,,normal,ESPN
 2017-18-0049,Young Boys,Christian Fassnacht,76,,normal,ESPN
 2017-18-0050,Zürich,Fabio Daprelá,20,,contra,ESPN
@@ -3711,15 +3711,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-18-0065,Young Boys,Miralem Sulejmani,10,,normal,ESPN
 2017-18-0065,Young Boys,Roger Assalé,19,,normal,ESPN
 2017-18-0065,Sion,Pajtim Kasami,36,,normal,ESPN
-2017-18-0065,Young Boys,Jean-Pierre Nsame,44,,normal,ESPN
+2017-18-0065,Young Boys,Jean-Pierre Nsamé,44,,normal,ESPN
 2017-18-0065,Young Boys,Miralem Sulejmani,60,,penalti,ESPN
-2017-18-0065,Young Boys,Jean-Pierre Nsame,82,,normal,ESPN
+2017-18-0065,Young Boys,Jean-Pierre Nsamé,82,,normal,ESPN
 2017-18-0066,Grasshopper,Jeffrén Suárez,68,,normal,ESPN
 2017-18-0066,Grasshopper,Marko Basic,90,3,penalti,ESPN
 2017-18-0067,Zürich,Roberto Rodríguez,47,,normal,ESPN
 2017-18-0067,Sion,Pajtim Kasami,81,,normal,ESPN
 2017-18-0068,Basel,Serey Dié,57,,normal,ESPN
-2017-18-0068,Young Boys,Jean-Pierre Nsame,80,,normal,ESPN
+2017-18-0068,Young Boys,Jean-Pierre Nsamé,80,,normal,ESPN
 2017-18-0069,Luzern,Francisco Rodriguez,2,,normal,ESPN
 2017-18-0069,Luzern,Shkelqim Demhasaj,51,,normal,ESPN
 2017-18-0069,Luzern,Tomi Juric,54,,normal,ESPN
@@ -3864,7 +3864,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-18-0114,St. Gallen,Runar Mar Sigurjonsson,63,,normal,ESPN
 2017-18-0114,St. Gallen,Cedric Itten,88,,normal,ESPN
 2017-18-0116,Lugano,Mattia Bottani,5,,normal,ESPN
-2017-18-0116,Young Boys,Jean-Pierre Nsame,10,,normal,ESPN
+2017-18-0116,Young Boys,Jean-Pierre Nsamé,10,,normal,ESPN
 2017-18-0116,Young Boys,Roger Assalé,30,,normal,ESPN
 2017-18-0116,Young Boys,Thorsten Schick,78,,normal,ESPN
 2017-18-0116,Lugano,Marc Janko,86,,normal,ESPN
@@ -3950,7 +3950,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-18-0145,Young Boys,Sekou Sanogo,70,,normal,ESPN
 2017-18-0146,Basel,Mohamed Elyounoussi,74,,normal,ESPN
 2017-18-0147,Lugano,Marc Janko,63,,normal,ESPN
-2017-18-0148,Young Boys,Jean-Pierre Nsame,27,,normal,ESPN
+2017-18-0148,Young Boys,Jean-Pierre Nsamé,27,,normal,ESPN
 2017-18-0148,Thun,Marvin Spielmann,58,,penalti,ESPN
 2017-18-0148,Thun,Roy Gelmi,61,,normal,ESPN
 2017-18-0148,Young Boys,Christian Fassnacht,82,,normal,ESPN
@@ -3982,7 +3982,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-18-0156,Grasshopper,Kenan Kodro,81,,normal,ESPN
 2017-18-0157,Luzern,Christian Schneuwly,47,,normal,ESPN
 2017-18-0157,Young Boys,Guillaume Hoarau,52,,penalti,ESPN
-2017-18-0157,Young Boys,Jean-Pierre Nsame,89,,normal,ESPN
+2017-18-0157,Young Boys,Jean-Pierre Nsamé,89,,normal,ESPN
 2017-18-0158,Basel,Valentin Stocker,7,,normal,ESPN
 2017-18-0158,Basel,Samuele Campo,13,,normal,ESPN
 2017-18-0158,Thun,Dejan Sorgic,40,,normal,ESPN
@@ -4044,7 +4044,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-18-0176,Basel,Albian Ajeti,82,,normal,ESPN
 2017-18-0176,Luzern,Pascal Schürpf,85,,normal,ESPN
 2017-18-0177,Grasshopper,Kenan Kodro,62,,normal,ESPN
-2017-18-0177,Young Boys,Jean-Pierre Nsame,80,,normal,ESPN
+2017-18-0177,Young Boys,Jean-Pierre Nsamé,80,,normal,ESPN
 2017-18-0177,Young Boys,Christian Fassnacht,90,,normal,ESPN
 2017-18-0178,Lugano,Marian David,69,,normal,ESPN
 2017-18-0178,Zürich,Marco Schönbächler,80,,normal,ESPN
@@ -4107,7 +4107,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-19-0015,Young Boys,Miralem Sulejmani,12,,normal,ESPN
 2018-19-0015,Young Boys,Christian Fassnacht,15,,normal,ESPN
 2018-19-0015,Young Boys,Guillaume Hoarau,45,,normal,ESPN
-2018-19-0015,Young Boys,Jean-Pierre Nsame,75,,normal,ESPN
+2018-19-0015,Young Boys,Jean-Pierre Nsamé,75,,normal,ESPN
 2018-19-0016,Lugano,Assan Ceesay,35,,penalti,ESPN
 2018-19-0016,Lugano,Assan Ceesay,57,,normal,ESPN
 2018-19-0016,Grasshopper,Nathan Cardoso,75,,normal,ESPN
@@ -4136,7 +4136,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-19-0022,Young Boys,Moumi Ngamaleu,44,,normal,ESPN
 2018-19-0022,Neuchâtel Xamax,Mustafa Sejmenovic,58,,normal,ESPN
 2018-19-0022,Young Boys,Michel Aebischer,70,,normal,ESPN
-2018-19-0022,Young Boys,Jean-Pierre Nsame,81,,penalti,ESPN
+2018-19-0022,Young Boys,Jean-Pierre Nsamé,81,,penalti,ESPN
 2018-19-0022,Young Boys,Marcis Oss,90,1,contra,ESPN
 2018-19-0023,Luzern,Idriz Voca,55,,normal,ESPN
 2018-19-0024,Lugano,Fabio Daprelá,51,,normal,ESPN
@@ -4187,7 +4187,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-19-0038,Neuchâtel Xamax,Samir Ramizi,8,,normal,ESPN
 2018-19-0038,Neuchâtel Xamax,Raphaël Nuzzolo,70,,normal,ESPN
 2018-19-0038,Lugano,Alexander Gerndt,90,2,normal,ESPN
-2018-19-0039,Young Boys,Jean-Pierre Nsame,5,,normal,ESPN
+2018-19-0039,Young Boys,Jean-Pierre Nsamé,5,,normal,ESPN
 2018-19-0039,Young Boys,Moumi Ngamaleu,31,,normal,ESPN
 2018-19-0040,Zürich,Salim Khelifi,38,,normal,ESPN
 2018-19-0040,Sion,Itaitinga,79,,normal,ESPN
@@ -4195,7 +4195,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-19-0041,Grasshopper,Vincent Sierro,22,,contra,ESPN
 2018-19-0041,St. Gallen,Tranquillo Barnetta,60,,normal,ESPN
 2018-19-0041,St. Gallen,Tranquillo Barnetta,78,,normal,ESPN
-2018-19-0042,Young Boys,Jean-Pierre Nsame,10,,normal,ESPN
+2018-19-0042,Young Boys,Jean-Pierre Nsamé,10,,normal,ESPN
 2018-19-0042,Thun,Marvin Spielmann,18,,normal,ESPN
 2018-19-0042,Young Boys,Miralem Sulejmani,30,,penalti,ESPN
 2018-19-0042,Young Boys,Michel Aebischer,60,,normal,ESPN
@@ -4214,7 +4214,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-19-0046,Basel,Blas Riveros,84,,normal,ESPN
 2018-19-0047,Luzern,Shkelqim Demhasaj,16,,normal,ESPN
 2018-19-0047,Young Boys,Guillaume Hoarau,68,,normal,ESPN
-2018-19-0047,Young Boys,Jean-Pierre Nsame,79,,normal,ESPN
+2018-19-0047,Young Boys,Jean-Pierre Nsamé,79,,normal,ESPN
 2018-19-0047,Luzern,Marvin Schulz,82,,normal,ESPN
 2018-19-0047,Luzern,Stefan Knezevic,87,,normal,ESPN
 2018-19-0048,Lugano,Mattia Bottani,6,,normal,ESPN
@@ -4297,8 +4297,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-19-0068,Neuchâtel Xamax,Raphaël Nuzzolo,69,,normal,ESPN
 2018-19-0068,Neuchâtel Xamax,Raphaël Nuzzolo,87,,normal,ESPN
 2018-19-0069,St. Gallen,Dereck Kutesa,13,,normal,ESPN
-2018-19-0069,Young Boys,Jean-Pierre Nsame,18,,normal,ESPN
-2018-19-0069,Young Boys,Jean-Pierre Nsame,26,,normal,ESPN
+2018-19-0069,Young Boys,Jean-Pierre Nsamé,18,,normal,ESPN
+2018-19-0069,Young Boys,Jean-Pierre Nsamé,26,,normal,ESPN
 2018-19-0069,Young Boys,Roger Assalé,34,,normal,ESPN
 2018-19-0069,St. Gallen,Vincent Sierro,86,,penalti,ESPN
 2018-19-0070,Zürich,Antonio Marchesano,62,,normal,ESPN
@@ -4416,7 +4416,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-19-0107,St. Gallen,Vincent Sierro,38,,penalti,ESPN
 2018-19-0107,Sion,Pajtim Kasami,55,,normal,ESPN
 2018-19-0107,St. Gallen,Axel Bakayoko,64,,normal,ESPN
-2018-19-0108,Young Boys,Jean-Pierre Nsame,90,4,normal,ESPN
+2018-19-0108,Young Boys,Jean-Pierre Nsamé,90,4,normal,ESPN
 2018-19-0109,Thun,Basil Stillhart,13,,normal,ESPN
 2018-19-0109,Grasshopper,Arlind Ajeti,19,,normal,ESPN
 2018-19-0110,Zürich,Salim Khelifi,8,,normal,ESPN
@@ -4451,8 +4451,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-19-0122,Lugano,Alexander Gerndt,15,,normal,ESPN
 2018-19-0122,Lugano,Jonathan Sabbatini,49,,normal,ESPN
 2018-19-0123,Basel,Michel Aebischer,17,,contra,ESPN
-2018-19-0123,Young Boys,Jean-Pierre Nsame,41,,normal,ESPN
-2018-19-0123,Young Boys,Jean-Pierre Nsame,44,,normal,ESPN
+2018-19-0123,Young Boys,Jean-Pierre Nsamé,41,,normal,ESPN
+2018-19-0123,Young Boys,Jean-Pierre Nsamé,44,,normal,ESPN
 2018-19-0123,Basel,Noah Okafor,53,,normal,ESPN
 2018-19-0124,Thun,David Zibung,58,,contra,ESPN
 2018-19-0124,Luzern,Pascal Schürpf,73,,normal,ESPN
@@ -4493,14 +4493,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-19-0139,Young Boys,Moumi Ngamaleu,39,,normal,ESPN
 2018-19-0139,Thun,Dennis Salanovic,51,,normal,ESPN
 2018-19-0139,Young Boys,Guillaume Hoarau,61,,normal,ESPN
-2018-19-0140,Young Boys,Jean-Pierre Nsame,56,,normal,ESPN
+2018-19-0140,Young Boys,Jean-Pierre Nsamé,56,,normal,ESPN
 2018-19-0140,Young Boys,Djibril Sow,61,,normal,ESPN
 2018-19-0140,Luzern,Blessing Eleke,63,,penalti,ESPN
 2018-19-0140,Young Boys,Ulisses Garcia,70,,normal,ESPN
 2018-19-0142,Neuchâtel Xamax,Kemal Ademi,80,,normal,ESPN
 2018-19-0143,Sion,Adryan,74,,normal,ESPN
 2018-19-0143,Lugano,Carlinhos,77,,normal,ESPN
-2018-19-0145,Young Boys,Jean-Pierre Nsame,79,,normal,ESPN
+2018-19-0145,Young Boys,Jean-Pierre Nsamé,79,,normal,ESPN
 2018-19-0146,Lugano,Carlinhos,40,,normal,ESPN
 2018-19-0146,Lugano,Petar Brlek,83,,normal,ESPN
 2018-19-0146,Lugano,Carlinhos,90,1,normal,ESPN
@@ -4532,7 +4532,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-19-0156,Basel,Albian Ajeti,90,2,normal,ESPN
 2018-19-0157,St. Gallen,Tranquillo Barnetta,59,,normal,ESPN
 2018-19-0158,Lugano,Alexander Gerndt,39,,normal,ESPN
-2018-19-0159,Young Boys,Jean-Pierre Nsame,7,,normal,ESPN
+2018-19-0159,Young Boys,Jean-Pierre Nsamé,7,,normal,ESPN
 2018-19-0159,Young Boys,Christian Fassnacht,40,,normal,ESPN
 2018-19-0159,Young Boys,Thorsten Schick,49,,normal,ESPN
 2018-19-0159,Young Boys,Guillaume Hoarau,90,,normal,ESPN
@@ -4546,7 +4546,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-19-0164,Sion,Adryan,48,,normal,ESPN
 2018-19-0164,St. Gallen,Tranquillo Barnetta,80,,normal,ESPN
 2018-19-0165,Basel,Fabian Frei,4,,normal,ESPN
-2018-19-0165,Young Boys,Jean-Pierre Nsame,62,,normal,ESPN
+2018-19-0165,Young Boys,Jean-Pierre Nsamé,62,,normal,ESPN
 2018-19-0165,Young Boys,Moumi Ngamaleu,81,,normal,ESPN
 2018-19-0165,Young Boys,Moumi Ngamaleu,90,2,normal,ESPN
 2018-19-0166,Basel,Zdravko Kuzmanovic,18,,penalti,ESPN
@@ -4562,7 +4562,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-19-0170,Young Boys,Roger Assalé,23,,normal,ESPN
 2018-19-0170,Young Boys,Roger Assalé,32,,normal,ESPN
 2018-19-0170,Young Boys,Gianluca Gaudino,38,,normal,ESPN
-2018-19-0170,Young Boys,Jean-Pierre Nsame,47,,normal,ESPN
+2018-19-0170,Young Boys,Jean-Pierre Nsamé,47,,normal,ESPN
 2018-19-0170,Grasshopper,Petar Pusic,63,,normal,ESPN
 2018-19-0170,Young Boys,Guillaume Hoarau,72,,normal,ESPN
 2018-19-0170,Young Boys,Guillaume Hoarau,88,,normal,ESPN
@@ -4633,17 +4633,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0013,St. Gallen,Victor Ruiz,33,,normal,ESPN
 2019-20-0013,Neuchâtel Xamax,Raphaël Nuzzolo,46,,normal,ESPN
 2019-20-0014,Servette,Miroslav Stevanovic,62,,normal,ESPN
-2019-20-0015,Young Boys,Jean-Pierre Nsame,15,,normal,ESPN
-2019-20-0015,Young Boys,Jean-Pierre Nsame,60,,normal,ESPN
+2019-20-0015,Young Boys,Jean-Pierre Nsamé,15,,normal,ESPN
+2019-20-0015,Young Boys,Jean-Pierre Nsamé,60,,normal,ESPN
 2019-20-0016,Basel,Steve Rouiller,4,,contra,ESPN
 2019-20-0016,Servette,Sébastien Wüthrich,19,,normal,ESPN
 2019-20-0016,Basel,Kemal Ademi,41,,normal,ESPN
 2019-20-0016,Basel,Kevin Bua,81,,normal,ESPN
-2019-20-0017,Young Boys,Jean-Pierre Nsame,12,,normal,ESPN
+2019-20-0017,Young Boys,Jean-Pierre Nsamé,12,,normal,ESPN
 2019-20-0017,Young Boys,Ulisses Garcia,31,,normal,ESPN
 2019-20-0017,St. Gallen,Jordi Quintillá,45,,normal,ESPN
 2019-20-0017,St. Gallen,Cedric Itten,51,,penalti,ESPN
-2019-20-0017,Young Boys,Jean-Pierre Nsame,80,,normal,ESPN
+2019-20-0017,Young Boys,Jean-Pierre Nsamé,80,,normal,ESPN
 2019-20-0018,Sion,Itaitinga,86,,normal,ESPN
 2019-20-0019,Thun,Nikki Havenaar,33,,normal,ESPN
 2019-20-0019,Thun,Chris Kablan,90,1,normal,ESPN
@@ -4658,7 +4658,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0022,Basel,Kemal Ademi,70,,normal,ESPN
 2019-20-0022,Basel,Valentin Stocker,87,,normal,ESPN
 2019-20-0023,Young Boys,Yanick Brecher,29,,contra,ESPN
-2019-20-0023,Young Boys,Jean-Pierre Nsame,59,,normal,ESPN
+2019-20-0023,Young Boys,Jean-Pierre Nsamé,59,,normal,ESPN
 2019-20-0023,Young Boys,Moumi Ngamaleu,69,,penalti,ESPN
 2019-20-0023,Young Boys,Gianluca Gaudino,77,,normal,ESPN
 2019-20-0024,Sion,Anto Grgic,39,,penalti,ESPN
@@ -4681,7 +4681,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0028,Basel,Kemal Ademi,48,,normal,ESPN
 2019-20-0028,Lugano,Nicola Dal Monte,86,,normal,ESPN
 2019-20-0029,Luzern,Ibrahima Ndiaye,22,,normal,ESPN
-2019-20-0029,Young Boys,Jean-Pierre Nsame,38,,penalti,ESPN
+2019-20-0029,Young Boys,Jean-Pierre Nsamé,38,,penalti,ESPN
 2019-20-0029,Young Boys,Roger Assalé,44,,normal,ESPN
 2019-20-0029,Luzern,Lucão,60,,normal,ESPN
 2019-20-0030,Sion,Ermir Lenjani,17,,normal,ESPN
@@ -4696,7 +4696,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0033,Lugano,Carlinhos,4,,normal,ESPN
 2019-20-0033,Luzern,Francesco Margiotta,28,,normal,ESPN
 2019-20-0034,Basel,Silvan Widmer,5,,normal,ESPN
-2019-20-0034,Young Boys,Jean-Pierre Nsame,59,,normal,ESPN
+2019-20-0034,Young Boys,Jean-Pierre Nsamé,59,,normal,ESPN
 2019-20-0035,Zürich,Simon Sohm,41,,normal,ESPN
 2019-20-0035,Zürich,Tosin Aiyegun,52,,normal,ESPN
 2019-20-0036,Basel,Arthur Cabral,9,,normal,ESPN
@@ -4715,7 +4715,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0041,St. Gallen,Jordi Quintillá,90,1,normal,ESPN
 2019-20-0042,Sion,Roberts Uldrikis,8,,normal,ESPN
 2019-20-0042,Young Boys,Michel Aebischer,12,,normal,ESPN
-2019-20-0042,Young Boys,Jean-Pierre Nsame,22,,normal,ESPN
+2019-20-0042,Young Boys,Jean-Pierre Nsamé,22,,normal,ESPN
 2019-20-0042,Sion,Birama Ndoye,49,,normal,ESPN
 2019-20-0042,Young Boys,Christian Fassnacht,56,,normal,ESPN
 2019-20-0043,Basel,Arthur Cabral,28,,normal,ESPN
@@ -4735,12 +4735,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0050,Young Boys,Christian Fassnacht,22,,normal,ESPN
 2019-20-0050,Young Boys,Michel Aebischer,64,,normal,ESPN
 2019-20-0050,Young Boys,Christian Fassnacht,76,,normal,ESPN
-2019-20-0050,Young Boys,Jean-Pierre Nsame,90,3,normal,ESPN
+2019-20-0050,Young Boys,Jean-Pierre Nsamé,90,3,normal,ESPN
 2019-20-0051,Basel,Kevin Bua,50,,normal,ESPN
 2019-20-0051,Thun,Simone Rapp,67,,normal,ESPN
 2019-20-0051,Basel,Simone Rapp,72,,contra,ESPN
 2019-20-0051,Basel,Luca Zuffi,78,,normal,ESPN
-2019-20-0052,Young Boys,Jean-Pierre Nsame,33,,normal,ESPN
+2019-20-0052,Young Boys,Jean-Pierre Nsamé,33,,normal,ESPN
 2019-20-0052,Young Boys,Nicolas Bürgy,49,,normal,ESPN
 2019-20-0052,Young Boys,Gianluca Gaudino,52,,normal,ESPN
 2019-20-0052,Neuchâtel Xamax,Gaëtan Karlen,79,,normal,ESPN
@@ -4762,7 +4762,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0058,St. Gallen,Jordi Quintillá,89,,normal,ESPN
 2019-20-0059,Thun,Matteo Tosetti,24,,normal,ESPN
 2019-20-0059,Young Boys,Moumi Ngamaleu,26,,normal,ESPN
-2019-20-0059,Young Boys,Jean-Pierre Nsame,43,,normal,ESPN
+2019-20-0059,Young Boys,Jean-Pierre Nsamé,43,,normal,ESPN
 2019-20-0059,Young Boys,Roger Assalé,50,,normal,ESPN
 2019-20-0059,Young Boys,Roger Assalé,69,,normal,ESPN
 2019-20-0059,Thun,Chris Kablan,86,,penalti,ESPN
@@ -4800,7 +4800,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0069,Young Boys,Christian Fassnacht,30,,normal,ESPN
 2019-20-0069,Young Boys,Cédric Zesiger,50,,normal,ESPN
 2019-20-0069,St. Gallen,Ermedin Demirovic,55,,normal,ESPN
-2019-20-0069,Young Boys,Jean-Pierre Nsame,80,,normal,ESPN
+2019-20-0069,Young Boys,Jean-Pierre Nsamé,80,,normal,ESPN
 2019-20-0070,Zürich,Blaz Kramer,3,,normal,ESPN
 2019-20-0070,Sion,Bastien Toma,7,,normal,ESPN
 2019-20-0070,Sion,Ermir Lenjani,12,,normal,ESPN
@@ -4812,11 +4812,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0072,Zürich,Blaz Kramer,13,,normal,ESPN
 2019-20-0072,Zürich,Marco Schönbächler,59,,normal,ESPN
 2019-20-0072,Zürich,Blaz Kramer,68,,normal,ESPN
-2019-20-0073,Young Boys,Jean-Pierre Nsame,1,,normal,ESPN
-2019-20-0073,Young Boys,Jean-Pierre Nsame,3,,normal,ESPN
+2019-20-0073,Young Boys,Jean-Pierre Nsamé,1,,normal,ESPN
+2019-20-0073,Young Boys,Jean-Pierre Nsamé,3,,normal,ESPN
 2019-20-0073,Sion,Pajtim Kasami,22,,normal,ESPN
 2019-20-0073,Sion,Pajtim Kasami,23,,normal,ESPN
-2019-20-0073,Young Boys,Jean-Pierre Nsame,29,,normal,ESPN
+2019-20-0073,Young Boys,Jean-Pierre Nsamé,29,,normal,ESPN
 2019-20-0073,Sion,Pajtim Kasami,69,,normal,ESPN
 2019-20-0073,Young Boys,Roger Assalé,76,,normal,ESPN
 2019-20-0074,St. Gallen,Yannis Letard,28,,normal,ESPN
@@ -4884,7 +4884,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0094,Thun,Miguel Castroman,3,,normal,ESPN
 2019-20-0094,Thun,Matteo Tosetti,4,,normal,ESPN
 2019-20-0094,Sion,Ermir Lenjani,70,,normal,ESPN
-2019-20-0095,Young Boys,Jean-Pierre Nsame,39,,normal,ESPN
+2019-20-0095,Young Boys,Jean-Pierre Nsamé,39,,normal,ESPN
 2019-20-0095,Young Boys,Guillaume Hoarau,78,,normal,ESPN
 2019-20-0096,Lugano,Mijat Maric,35,,normal,ESPN
 2019-20-0096,Neuchâtel Xamax,Serey Dié,41,,penalti,ESPN
@@ -4897,7 +4897,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0099,Servette,Jung-Bin Park,79,,normal,ESPN
 2019-20-0100,Sion,Patrick,3,,normal,ESPN
 2019-20-0100,Zürich,Marco Schönbächler,9,,normal,ESPN
-2019-20-0101,Young Boys,Jean-Pierre Nsame,10,,normal,ESPN
+2019-20-0101,Young Boys,Jean-Pierre Nsamé,10,,normal,ESPN
 2019-20-0102,Basel,Fabian Frei,1,,normal,ESPN
 2019-20-0102,Basel,Valentin Stocker,45,1,normal,ESPN
 2019-20-0102,Basel,Fabian Frei,80,,normal,ESPN
@@ -4931,16 +4931,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0113,Servette,Kastriot Imeri,75,,penalti,ESPN
 2019-20-0113,Servette,Miroslav Stevanovic,87,,normal,ESPN
 2019-20-0115,St. Gallen,Betim Fazliji,10,,normal,ESPN
-2019-20-0115,Young Boys,Jean-Pierre Nsame,44,,normal,ESPN
+2019-20-0115,Young Boys,Jean-Pierre Nsamé,44,,normal,ESPN
 2019-20-0115,Young Boys,Moumi Ngamaleu,45,2,normal,ESPN
 2019-20-0115,St. Gallen,Jordan Lefort,73,,contra,ESPN
 2019-20-0115,St. Gallen,Lukas Görtler,90,1,normal,ESPN
 2019-20-0115,Young Boys,Guillaume Hoarau,90,9,penalti,ESPN
 2019-20-0116,Zürich,Tosin Aiyegun,25,,normal,ESPN
-2019-20-0116,Young Boys,Jean-Pierre Nsame,32,,normal,ESPN
+2019-20-0116,Young Boys,Jean-Pierre Nsamé,32,,normal,ESPN
 2019-20-0116,Zürich,Benjamin Kololli,38,,normal,ESPN
-2019-20-0116,Young Boys,Jean-Pierre Nsame,81,,normal,ESPN
-2019-20-0116,Young Boys,Jean-Pierre Nsame,85,,normal,ESPN
+2019-20-0116,Young Boys,Jean-Pierre Nsamé,81,,normal,ESPN
+2019-20-0116,Young Boys,Jean-Pierre Nsamé,85,,normal,ESPN
 2019-20-0117,Neuchâtel Xamax,Samir Ramizi,45,2,normal,ESPN
 2019-20-0117,Thun,Ridge Munsy,75,,normal,ESPN
 2019-20-0117,Neuchâtel Xamax,Raphaël Nuzzolo,86,,penalti,ESPN
@@ -4969,9 +4969,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0126,Luzern,Francesco Margiotta,60,,normal,ESPN
 2019-20-0126,Luzern,Francesco Margiotta,65,,normal,ESPN
 2019-20-0127,Young Boys,Michel Aebischer,37,,normal,ESPN
-2019-20-0127,Young Boys,Jean-Pierre Nsame,40,,normal,ESPN
+2019-20-0127,Young Boys,Jean-Pierre Nsamé,40,,normal,ESPN
 2019-20-0127,Young Boys,Christian Fassnacht,42,,normal,ESPN
-2019-20-0127,Young Boys,Jean-Pierre Nsame,45,,normal,ESPN
+2019-20-0127,Young Boys,Jean-Pierre Nsamé,45,,normal,ESPN
 2019-20-0127,Young Boys,Vincent Sierro,79,,normal,ESPN
 2019-20-0127,Young Boys,Meschack Elia,90,1,normal,ESPN
 2019-20-0128,Basel,Kemal Ademi,86,,normal,ESPN
@@ -5028,7 +5028,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0146,Basel,Samuele Campo,13,,normal,ESPN
 2019-20-0146,Basel,Arthur Cabral,48,,normal,ESPN
 2019-20-0146,Basel,Arthur Cabral,61,,normal,ESPN
-2019-20-0146,Young Boys,Jean-Pierre Nsame,66,,normal,ESPN
+2019-20-0146,Young Boys,Jean-Pierre Nsamé,66,,normal,ESPN
 2019-20-0146,Young Boys,Christian Fassnacht,70,,normal,ESPN
 2019-20-0147,Lugano,Numa Lavanchy,15,,normal,ESPN
 2019-20-0147,Lugano,Sandi Lovric,23,,normal,ESPN
@@ -5052,16 +5052,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0152,Young Boys,Christopher Martins Pereira,56,,normal,ESPN
 2019-20-0152,Young Boys,Meschack Elia,61,,normal,ESPN
 2019-20-0152,Servette,Grejohn Kyei,68,,normal,ESPN
-2019-20-0152,Young Boys,Jean-Pierre Nsame,90,3,penalti,ESPN
+2019-20-0152,Young Boys,Jean-Pierre Nsamé,90,3,penalti,ESPN
 2019-20-0154,St. Gallen,André Ribeiro,9,,normal,ESPN
 2019-20-0154,St. Gallen,Cedric Itten,27,,normal,ESPN
 2019-20-0154,St. Gallen,Cedric Itten,29,,normal,ESPN
 2019-20-0154,St. Gallen,Jordi Quintillá,49,,penalti,ESPN
 2019-20-0154,Luzern,Mark Marleku,60,,normal,ESPN
 2019-20-0155,Young Boys,Miralem Sulejmani,33,,normal,ESPN
-2019-20-0155,Young Boys,Jean-Pierre Nsame,42,,normal,ESPN
-2019-20-0155,Young Boys,Jean-Pierre Nsame,48,,normal,ESPN
-2019-20-0155,Young Boys,Jean-Pierre Nsame,59,,penalti,ESPN
+2019-20-0155,Young Boys,Jean-Pierre Nsamé,42,,normal,ESPN
+2019-20-0155,Young Boys,Jean-Pierre Nsamé,48,,normal,ESPN
+2019-20-0155,Young Boys,Jean-Pierre Nsamé,59,,penalti,ESPN
 2019-20-0155,Young Boys,Marvin Spielmann,73,,normal,ESPN
 2019-20-0156,Neuchâtel Xamax,Raphaël Nuzzolo,38,,normal,ESPN
 2019-20-0156,Luzern,Lorik Emini,57,,normal,ESPN
@@ -5090,7 +5090,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0163,Servette,Alex Schalk,52,,normal,ESPN
 2019-20-0163,Thun,Miguel Castroman,56,,normal,ESPN
 2019-20-0163,Thun,Ridge Munsy,71,,normal,ESPN
-2019-20-0164,Young Boys,Jean-Pierre Nsame,8,,normal,ESPN
+2019-20-0164,Young Boys,Jean-Pierre Nsamé,8,,normal,ESPN
 2019-20-0165,Sion,Birama Ndoye,80,,normal,ESPN
 2019-20-0165,Thun,Nikki Havenaar,84,,normal,ESPN
 2019-20-0166,St. Gallen,Jordi Quintillá,2,,penalti,ESPN
@@ -5110,7 +5110,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0168,Servette,Miroslav Stevanovic,46,,normal,ESPN
 2019-20-0168,Servette,Miroslav Stevanovic,53,,normal,ESPN
 2019-20-0168,Servette,Boris Céspedes,82,,normal,ESPN
-2019-20-0169,Young Boys,Jean-Pierre Nsame,72,,normal,ESPN
+2019-20-0169,Young Boys,Jean-Pierre Nsamé,72,,normal,ESPN
 2019-20-0170,Sion,Roberts Uldrikis,34,,normal,ESPN
 2019-20-0170,Sion,Filip Stojilkovic,90,4,normal,ESPN
 2019-20-0171,Servette,Koro Issa Kone,20,,normal,ESPN
@@ -5131,8 +5131,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-20-0178,Servette,Koro Issa Kone,22,,normal,ESPN
 2019-20-0178,Sion,Pajtim Kasami,38,,normal,ESPN
 2019-20-0178,Sion,Roberts Uldrikis,74,,normal,ESPN
-2019-20-0179,Young Boys,Jean-Pierre Nsame,14,,normal,ESPN
-2019-20-0179,Young Boys,Jean-Pierre Nsame,22,,normal,ESPN
+2019-20-0179,Young Boys,Jean-Pierre Nsamé,14,,normal,ESPN
+2019-20-0179,Young Boys,Jean-Pierre Nsamé,22,,normal,ESPN
 2019-20-0179,St. Gallen,Jeremy Guillemenot,39,,normal,ESPN
 2019-20-0179,Young Boys,Moumi Ngamaleu,86,,normal,ESPN
 2019-20-0180,Zürich,Benjamin Kololli,15,,normal,ESPN
@@ -5179,7 +5179,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0013,Luzern,Lucão,58,,normal,ESPN
 2020-21-0013,Basel,Valentin Stocker,77,,normal,ESPN
 2020-21-0014,St. Gallen,Kwadwo Duah,24,,normal,ESPN
-2020-21-0015,Young Boys,Jean-Pierre Nsame,62,,normal,ESPN
+2020-21-0015,Young Boys,Jean-Pierre Nsamé,62,,normal,ESPN
 2020-21-0017,Vaduz,Tunahan Cicek,45,,penalti,ESPN
 2020-21-0017,Lugano,Marcis Oss,90,2,normal,ESPN
 2020-21-0018,St. Gallen,Victor Ruiz,5,,normal,ESPN
@@ -5194,7 +5194,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0021,Zürich,Blaz Kramer,78,,normal,ESPN
 2020-21-0022,Luzern,Marvin Schulz,19,,penalti,ESPN
 2020-21-0022,Young Boys,Meschack Elia,58,,normal,ESPN
-2020-21-0022,Young Boys,Jean-Pierre Nsame,69,,normal,ESPN
+2020-21-0022,Young Boys,Jean-Pierre Nsamé,69,,normal,ESPN
 2020-21-0023,Basel,Arthur Cabral,6,,normal,ESPN
 2020-21-0023,St. Gallen,Kwadwo Duah,13,,normal,ESPN
 2020-21-0023,Basel,Fabian Frei,39,,normal,ESPN
@@ -5206,7 +5206,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0028,Luzern,Dejan Sorgic,31,,normal,ESPN
 2020-21-0028,Vaduz,Milan Gajic,87,,penalti,ESPN
 2020-21-0029,Basel,Arthur Cabral,22,,penalti,ESPN
-2020-21-0029,Young Boys,Jean-Pierre Nsame,41,,normal,ESPN
+2020-21-0029,Young Boys,Jean-Pierre Nsamé,41,,normal,ESPN
 2020-21-0029,Young Boys,Meschack Elia,61,,normal,ESPN
 2020-21-0030,Servette,Grejohn Kyei,38,,normal,ESPN
 2020-21-0030,Lugano,Numa Lavanchy,63,,normal,ESPN
@@ -5234,7 +5234,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0036,Vaduz,Mohamed Coulibaly,59,,normal,ESPN
 2020-21-0037,Young Boys,Jordan Lefort,30,,normal,ESPN
 2020-21-0037,Young Boys,Félix Mambimbi,53,,normal,ESPN
-2020-21-0037,Young Boys,Jean-Pierre Nsame,87,,normal,ESPN
+2020-21-0037,Young Boys,Jean-Pierre Nsamé,87,,normal,ESPN
 2020-21-0038,Lugano,Mattia Bottani,90,2,normal,ESPN
 2020-21-0039,Lausanne-Sport,Aldin Turkes,59,,penalti,ESPN
 2020-21-0039,Lausanne-Sport,Aldin Turkes,68,,normal,ESPN
@@ -5245,7 +5245,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0041,Zürich,Toni Domgjoni,74,,normal,ESPN
 2020-21-0041,Servette,Theo Valls,90,4,normal,ESPN
 2020-21-0042,Basel,Pajtim Kasami,51,,normal,ESPN
-2020-21-0043,Young Boys,Jean-Pierre Nsame,19,,penalti,ESPN
+2020-21-0043,Young Boys,Jean-Pierre Nsamé,19,,penalti,ESPN
 2020-21-0043,Young Boys,Christian Fassnacht,24,,normal,ESPN
 2020-21-0043,Young Boys,Ulisses Garcia,27,,normal,ESPN
 2020-21-0043,Luzern,Marvin Schulz,53,,penalti,ESPN
@@ -5276,7 +5276,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0052,Servette,Alex Schalk,65,,normal,ESPN
 2020-21-0052,Young Boys,Félix Mambimbi,84,,normal,ESPN
 2020-21-0053,Young Boys,Meschack Elia,12,,normal,ESPN
-2020-21-0053,Young Boys,Jean-Pierre Nsame,20,,normal,ESPN
+2020-21-0053,Young Boys,Jean-Pierre Nsamé,20,,normal,ESPN
 2020-21-0056,Sion,Anto Grgic,15,,normal,ESPN
 2020-21-0056,Servette,Boubacar Fofana,71,,normal,ESPN
 2020-21-0057,Lausanne-Sport,Cameron Puertas,49,,normal,ESPN
@@ -5303,7 +5303,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0068,Sion,Anto Grgic,75,,penalti,ESPN
 2020-21-0068,Lugano,Fabio Daprelá,90,5,normal,ESPN
 2020-21-0069,Young Boys,Christian Fassnacht,55,,normal,ESPN
-2020-21-0069,Young Boys,Jean-Pierre Nsame,75,,normal,ESPN
+2020-21-0069,Young Boys,Jean-Pierre Nsamé,75,,normal,ESPN
 2020-21-0070,St. Gallen,Kwadwo Duah,62,,normal,ESPN
 2020-21-0070,St. Gallen,Basil Stillhart,70,,normal,ESPN
 2020-21-0071,Zürich,Eray Cömert,67,,contra,ESPN
@@ -5367,10 +5367,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0088,Servette,Steve Rouiller,54,,normal,ESPN
 2020-21-0088,Servette,Boris Céspedes,67,,normal,ESPN
 2020-21-0088,Luzern,Marvin Schulz,75,,normal,ESPN
-2020-21-0089,Young Boys,Jean-Pierre Nsame,11,,normal,ESPN
+2020-21-0089,Young Boys,Jean-Pierre Nsamé,11,,normal,ESPN
 2020-21-0089,Young Boys,Christian Fassnacht,19,,normal,ESPN
-2020-21-0089,Young Boys,Jean-Pierre Nsame,24,,penalti,ESPN
-2020-21-0089,Young Boys,Jean-Pierre Nsame,33,,normal,ESPN
+2020-21-0089,Young Boys,Jean-Pierre Nsamé,24,,penalti,ESPN
+2020-21-0089,Young Boys,Jean-Pierre Nsamé,33,,normal,ESPN
 2020-21-0089,Lausanne-Sport,Per-Egil Flo,59,,normal,ESPN
 2020-21-0089,Lausanne-Sport,Brahima Ouattara,78,,normal,ESPN
 2020-21-0090,Lugano,Oliver Custodio,25,,penalti,ESPN
@@ -5386,7 +5386,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0093,Lausanne-Sport,Cameron Puertas,69,,normal,ESPN
 2020-21-0094,Sion,Anto Grgic,4,,penalti,ESPN
 2020-21-0094,St. Gallen,Jeremy Guillemenot,51,,normal,ESPN
-2020-21-0095,Young Boys,Jean-Pierre Nsame,10,,penalti,ESPN
+2020-21-0095,Young Boys,Jean-Pierre Nsamé,10,,penalti,ESPN
 2020-21-0095,Young Boys,Meschack Elia,17,,normal,ESPN
 2020-21-0095,Young Boys,Sandro Lauper,45,1,normal,ESPN
 2020-21-0095,Lugano,Alexander Gerndt,59,,normal,ESPN
@@ -5410,7 +5410,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0102,Luzern,Varol Salman Tasar,81,,normal,ESPN
 2020-21-0102,Luzern,Varol Salman Tasar,88,,normal,ESPN
 2020-21-0103,Young Boys,Steve Rouiller,4,,contra,ESPN
-2020-21-0103,Young Boys,Jean-Pierre Nsame,41,,normal,ESPN
+2020-21-0103,Young Boys,Jean-Pierre Nsamé,41,,normal,ESPN
 2020-21-0104,Sion,Luca Clemenza,12,,normal,ESPN
 2020-21-0104,Zürich,Blaz Kramer,39,,normal,ESPN
 2020-21-0105,Luzern,Louis Schaub,24,,normal,ESPN
@@ -5470,7 +5470,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0123,Servette,Theo Valls,36,,normal,ESPN
 2020-21-0123,Sion,Yamato Wakatsuki,84,,normal,ESPN
 2020-21-0124,St. Gallen,Élie Youan,9,,normal,ESPN
-2020-21-0124,Young Boys,Jean-Pierre Nsame,62,,penalti,ESPN
+2020-21-0124,Young Boys,Jean-Pierre Nsamé,62,,penalti,ESPN
 2020-21-0124,St. Gallen,Victor Ruiz,74,,penalti,ESPN
 2020-21-0124,Young Boys,Meschack Elia,82,,normal,ESPN
 2020-21-0125,Lugano,Joaquín Ardáiz,3,,normal,ESPN
@@ -5502,7 +5502,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0132,St. Gallen,Kwadwo Duah,76,,normal,ESPN
 2020-21-0133,Lugano,Oliver Custodio,66,,normal,ESPN
 2020-21-0133,Servette,Miroslav Stevanovic,85,,normal,ESPN
-2020-21-0134,Young Boys,Jean-Pierre Nsame,86,,normal,ESPN
+2020-21-0134,Young Boys,Jean-Pierre Nsamé,86,,normal,ESPN
 2020-21-0134,Young Boys,Marvin Spielmann,90,1,penalti,ESPN
 2020-21-0134,Young Boys,Moumi Ngamaleu,90,2,normal,ESPN
 2020-21-0135,Vaduz,Joel Schmied,37,,normal,ESPN
@@ -5520,7 +5520,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0138,Vaduz,Dejan Djokic,79,,normal,ESPN
 2020-21-0138,Vaduz,Dejan Djokic,84,,normal,ESPN
 2020-21-0139,Young Boys,Christopher Martins Pereira,62,,normal,ESPN
-2020-21-0139,Young Boys,Jean-Pierre Nsame,83,,normal,ESPN
+2020-21-0139,Young Boys,Jean-Pierre Nsamé,83,,normal,ESPN
 2020-21-0140,Servette,Alex Schalk,46,,normal,ESPN
 2020-21-0140,Servette,Kastriot Imeri,69,,normal,ESPN
 2020-21-0140,Zürich,Marco Schönbächler,85,,normal,ESPN
@@ -5536,9 +5536,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0144,Vaduz,Milan Gajic,34,,penalti,ESPN
 2020-21-0144,Lausanne-Sport,Lucas Da Cunha,53,,normal,ESPN
 2020-21-0144,Lausanne-Sport,Jonathan Bolingi,58,,normal,ESPN
-2020-21-0145,Young Boys,Jean-Pierre Nsame,39,,normal,ESPN
-2020-21-0145,Young Boys,Jean-Pierre Nsame,68,,normal,ESPN
-2020-21-0145,Young Boys,Jean-Pierre Nsame,76,,penalti,ESPN
+2020-21-0145,Young Boys,Jean-Pierre Nsamé,39,,normal,ESPN
+2020-21-0145,Young Boys,Jean-Pierre Nsamé,68,,normal,ESPN
+2020-21-0145,Young Boys,Jean-Pierre Nsamé,76,,penalti,ESPN
 2020-21-0146,Lugano,Numa Lavanchy,2,,normal,ESPN
 2020-21-0146,Lugano,Joaquín Ardáiz,72,,normal,ESPN
 2020-21-0147,Luzern,Varol Salman Tasar,90,,normal,ESPN
@@ -5633,7 +5633,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0175,Luzern,Varol Salman Tasar,40,,normal,ESPN
 2020-21-0175,Young Boys,Christian Fassnacht,47,,normal,ESPN
 2020-21-0175,Young Boys,Christian Fassnacht,60,,normal,ESPN
-2020-21-0175,Young Boys,Jean-Pierre Nsame,74,,normal,ESPN
+2020-21-0175,Young Boys,Jean-Pierre Nsamé,74,,normal,ESPN
 2020-21-0175,Young Boys,Marvin Spielmann,77,,normal,ESPN
 2020-21-0176,Young Boys,Marvin Spielmann,6,,normal,ESPN
 2020-21-0176,Young Boys,Vincent Sierro,26,,normal,ESPN
@@ -6270,7 +6270,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-23-0012,Lugano,Maren Haile-Selassie,22,,normal,ESPN
 2022-23-0012,Lugano,Mattia Bottani,31,,normal,ESPN
 2022-23-0012,Lugano,Zan Celar,90,1,penalti,ESPN
-2022-23-0013,Young Boys,Jean-Pierre Nsame,31,,normal,ESPN
+2022-23-0013,Young Boys,Jean-Pierre Nsamé,31,,normal,ESPN
 2022-23-0013,Grasshopper,Renat Dadachov,49,,normal,ESPN
 2022-23-0014,St. Gallen,Emmanuel Latte Lath,5,,normal,ESPN
 2022-23-0014,St. Gallen,Fabian Schubert,12,,normal,ESPN
@@ -6315,7 +6315,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-23-0027,Lugano,Boris Babic,65,,normal,ESPN
 2022-23-0028,Winterthur,Roman Buess,3,,penalti,ESPN
 2022-23-0028,Young Boys,Meschack Elia,17,,normal,ESPN
-2022-23-0028,Young Boys,Jean-Pierre Nsame,50,,normal,ESPN
+2022-23-0028,Young Boys,Jean-Pierre Nsamé,50,,normal,ESPN
 2022-23-0028,Young Boys,Filip Ugrinic,52,,normal,ESPN
 2022-23-0028,Young Boys,Cedric Itten,69,,normal,ESPN
 2022-23-0028,Young Boys,Cedric Itten,76,,normal,ESPN
@@ -6359,9 +6359,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-23-0038,Servette,Moritz Bauer,43,,normal,ESPN
 2022-23-0038,Zürich,Jonathan Okita,50,,normal,ESPN
 2022-23-0038,Servette,David Douline,90,5,normal,ESPN
-2022-23-0039,Young Boys,Jean-Pierre Nsame,2,,normal,ESPN
+2022-23-0039,Young Boys,Jean-Pierre Nsamé,2,,normal,ESPN
 2022-23-0039,Young Boys,Cedric Itten,41,,penalti,ESPN
-2022-23-0039,Young Boys,Jean-Pierre Nsame,63,,normal,ESPN
+2022-23-0039,Young Boys,Jean-Pierre Nsamé,63,,normal,ESPN
 2022-23-0040,St. Gallen,Jeremy Guillemenot,6,,normal,ESPN
 2022-23-0040,Basel,Zeki Amdouni,15,,normal,ESPN
 2022-23-0040,Basel,Lawrence Ati Zigi,17,,contra,ESPN
@@ -6372,7 +6372,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-23-0042,Lugano,Jonathan Sabbatini,35,,normal,ESPN
 2022-23-0043,Young Boys,Meschack Elia,15,,normal,ESPN
 2022-23-0043,Luzern,Pascal Schürpf,18,,normal,ESPN
-2022-23-0043,Young Boys,Jean-Pierre Nsame,90,5,normal,ESPN
+2022-23-0043,Young Boys,Jean-Pierre Nsamé,90,5,normal,ESPN
 2022-23-0044,Winterthur,Roman Buess,45,,penalti,ESPN
 2022-23-0044,Sion,Mario Balotelli,45,4,penalti,ESPN
 2022-23-0044,Winterthur,Samuel Ballet,59,,normal,ESPN
@@ -6385,7 +6385,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-23-0045,Sion,Luca Zuffi,75,,normal,ESPN
 2022-23-0045,Sion,Mario Balotelli,82,,normal,ESPN
 2022-23-0045,Sion,Giovanni Sio,84,,normal,ESPN
-2022-23-0046,Young Boys,Jean-Pierre Nsame,13,,normal,ESPN
+2022-23-0046,Young Boys,Jean-Pierre Nsamé,13,,normal,ESPN
 2022-23-0046,St. Gallen,Chadrac Akolo,38,,normal,ESPN
 2022-23-0046,Young Boys,Leonidas Stergiou,87,,contra,ESPN
 2022-23-0047,Lugano,Hicham Mahou,33,,normal,ESPN
@@ -6397,7 +6397,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-23-0053,St. Gallen,Chadrac Akolo,9,,normal,ESPN
 2022-23-0053,Lugano,Zan Celar,83,,normal,ESPN
 2022-23-0055,Winterthur,Matteo Di Giusto,25,,normal,ESPN
-2022-23-0056,Young Boys,Jean-Pierre Nsame,21,,normal,ESPN
+2022-23-0056,Young Boys,Jean-Pierre Nsamé,21,,normal,ESPN
 2022-23-0056,Lugano,Reto Ziegler,25,,normal,ESPN
 2022-23-0056,Young Boys,Ulisses Garcia,68,,normal,ESPN
 2022-23-0056,Young Boys,Kastriot Imeri,80,,normal,ESPN
@@ -6418,7 +6418,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-23-0060,Luzern,Mohamed Drager,69,,normal,ESPN
 2022-23-0060,Luzern,Max Meyer,82,,normal,ESPN
 2022-23-0061,Sion,Mario Balotelli,53,,penalti,ESPN
-2022-23-0061,Young Boys,Jean-Pierre Nsame,64,,penalti,ESPN
+2022-23-0061,Young Boys,Jean-Pierre Nsamé,64,,penalti,ESPN
 2022-23-0062,Basel,Arnau Comas,2,,normal,ESPN
 2022-23-0062,Basel,Arnau Comas,8,,normal,ESPN
 2022-23-0062,Basel,Bradley Fink,58,,normal,ESPN
@@ -6468,7 +6468,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-23-0078,Winterthur,Matteo Di Giusto,20,,normal,ESPN
 2022-23-0078,Lugano,Mohamed Amoura,89,,normal,ESPN
 2022-23-0079,Young Boys,Christian Fassnacht,5,,normal,ESPN
-2022-23-0079,Young Boys,Jean-Pierre Nsame,32,,normal,ESPN
+2022-23-0079,Young Boys,Jean-Pierre Nsamé,32,,normal,ESPN
 2022-23-0079,Young Boys,Sandro Lauper,70,,normal,ESPN
 2022-23-0080,Zürich,Tosin Aiyegun,31,,normal,ESPN
 2022-23-0080,Zürich,Nikola Katic,50,,normal,ESPN
@@ -6500,12 +6500,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-23-0087,Servette,Chris Bedia,33,,normal,ESPN
 2022-23-0087,Sion,Giovanni Sio,50,,normal,ESPN
 2022-23-0087,Sion,David Douline,85,,contra,ESPN
-2022-23-0088,Young Boys,Jean-Pierre Nsame,17,,normal,ESPN
+2022-23-0088,Young Boys,Jean-Pierre Nsamé,17,,normal,ESPN
 2022-23-0088,Young Boys,Cedric Itten,24,,normal,ESPN
 2022-23-0088,Young Boys,Cedric Itten,27,,normal,ESPN
 2022-23-0088,Winterthur,Samir Ramizi,40,,penalti,ESPN
-2022-23-0088,Young Boys,Jean-Pierre Nsame,52,,normal,ESPN
-2022-23-0088,Young Boys,Jean-Pierre Nsame,79,,normal,ESPN
+2022-23-0088,Young Boys,Jean-Pierre Nsamé,52,,normal,ESPN
+2022-23-0088,Young Boys,Jean-Pierre Nsamé,79,,normal,ESPN
 2022-23-0089,Zürich,Marc Hornschuh,88,,normal,ESPN
 2022-23-0090,Grasshopper,Hayao Kawabe,90,4,normal,ESPN
 2022-23-0091,St. Gallen,Lukas Görtler,8,,normal,ESPN
@@ -6538,7 +6538,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-23-0101,Winterthur,Samir Ramizi,16,,penalti,ESPN
 2022-23-0101,Sion,Giovanni Sio,85,,normal,ESPN
 2022-23-0102,Lugano,Milton Valenzuela,38,,normal,ESPN
-2022-23-0102,Young Boys,Jean-Pierre Nsame,48,,normal,ESPN
+2022-23-0102,Young Boys,Jean-Pierre Nsamé,48,,normal,ESPN
 2022-23-0103,Servette,Alexis Antunes,20,,normal,ESPN
 2022-23-0103,Basel,Zeki Amdouni,51,,normal,ESPN
 2022-23-0103,Basel,Andi Zeqiri,61,,normal,ESPN
@@ -6599,7 +6599,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-23-0125,Young Boys,Cedric Itten,89,,normal,ESPN
 2022-23-0126,Basel,Jean-Kévin Augustin,25,,normal,ESPN
 2022-23-0126,Basel,Bradley Fink,85,,normal,ESPN
-2022-23-0127,Young Boys,Jean-Pierre Nsame,25,,normal,ESPN
+2022-23-0127,Young Boys,Jean-Pierre Nsamé,25,,normal,ESPN
 2022-23-0127,Servette,Chris Bedia,69,,normal,ESPN
 2022-23-0127,Servette,Patrick Pflücke,84,,normal,ESPN
 2022-23-0128,Lugano,Zan Celar,30,,normal,ESPN
@@ -6624,13 +6624,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-23-0134,Luzern,Dejan Sorgic,60,,normal,ESPN
 2022-23-0134,Winterthur,Sayfallah Ltaief,78,,normal,ESPN
 2022-23-0135,Young Boys,Cédric Zesiger,73,,normal,ESPN
-2022-23-0135,Young Boys,Jean-Pierre Nsame,88,,normal,ESPN
+2022-23-0135,Young Boys,Jean-Pierre Nsamé,88,,normal,ESPN
 2022-23-0136,Luzern,Max Meyer,28,,normal,ESPN
 2022-23-0136,Luzern,Dejan Sorgic,37,,normal,ESPN
 2022-23-0136,Zürich,Ifeanyi Mathew,45,,normal,ESPN
 2022-23-0136,Luzern,Pius Dorn,49,,normal,ESPN
 2022-23-0136,Luzern,Pius Dorn,64,,normal,ESPN
-2022-23-0138,Young Boys,Jean-Pierre Nsame,8,,normal,ESPN
+2022-23-0138,Young Boys,Jean-Pierre Nsamé,8,,normal,ESPN
 2022-23-0138,Basel,Zeki Amdouni,68,,normal,ESPN
 2022-23-0139,Sion,Mario Balotelli,45,2,normal,ESPN
 2022-23-0139,Sion,Giovanni Sio,46,,normal,ESPN
@@ -6688,7 +6688,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-23-0153,Winterthur,Joaquín Ardáiz,20,,penalti,ESPN
 2022-23-0153,Basel,Zeki Amdouni,71,,normal,ESPN
 2022-23-0153,Basel,Andi Zeqiri,83,,normal,ESPN
-2022-23-0154,Young Boys,Jean-Pierre Nsame,32,,normal,ESPN
+2022-23-0154,Young Boys,Jean-Pierre Nsamé,32,,normal,ESPN
 2022-23-0154,Young Boys,Christian Fassnacht,38,,normal,ESPN
 2022-23-0154,Luzern,Aurèle Amenda,41,,contra,ESPN
 2022-23-0154,Young Boys,Sandro Lauper,44,,normal,ESPN
@@ -6700,7 +6700,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-23-0155,Zürich,Blerim Džemaili,78,,penalti,ESPN
 2022-23-0156,Winterthur,Nishan Burkart,21,,normal,ESPN
 2022-23-0157,Young Boys,Cedric Itten,53,,penalti,ESPN
-2022-23-0157,Young Boys,Jean-Pierre Nsame,83,,normal,ESPN
+2022-23-0157,Young Boys,Jean-Pierre Nsamé,83,,normal,ESPN
 2022-23-0158,Zürich,Roko Simic,90,1,penalti,ESPN
 2022-23-0158,Zürich,Ifeanyi Mathew,90,4,normal,ESPN
 2022-23-0159,Grasshopper,Meritan Shabani,7,,normal,ESPN
@@ -6736,8 +6736,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-23-0167,Servette,Chris Bedia,52,,normal,ESPN
 2022-23-0168,Basel,Andi Zeqiri,34,,normal,ESPN
 2022-23-0168,Lugano,Renato Steffen,84,,normal,ESPN
-2022-23-0169,Young Boys,Jean-Pierre Nsame,27,,penalti,ESPN
-2022-23-0169,Young Boys,Jean-Pierre Nsame,50,,normal,ESPN
+2022-23-0169,Young Boys,Jean-Pierre Nsamé,27,,penalti,ESPN
+2022-23-0169,Young Boys,Jean-Pierre Nsamé,50,,normal,ESPN
 2022-23-0170,Grasshopper,Petar Pusic,8,,normal,ESPN
 2022-23-0170,Zürich,Lindrit Kamberi,24,,normal,ESPN
 2022-23-0170,Zürich,Blerim Džemaili,54,,normal,ESPN
@@ -6767,7 +6767,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-23-0178,St. Gallen,Emmanuel Latte Lath,21,,normal,ESPN
 2022-23-0178,St. Gallen,Julian von Moos,45,2,normal,ESPN
 2022-23-0178,St. Gallen,Chadrac Akolo,89,,normal,ESPN
-2022-23-0179,Young Boys,Jean-Pierre Nsame,30,,normal,ESPN
+2022-23-0179,Young Boys,Jean-Pierre Nsamé,30,,normal,ESPN
 2022-23-0179,Winterthur,Roman Buess,48,,normal,ESPN
 2022-23-0179,Young Boys,Kastriot Imeri,88,,normal,ESPN
 2022-23-0180,Lugano,Kreshnik Hajrizi,18,,normal,ESPN
@@ -6807,7 +6807,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-24-0011,Luzern,Vars Villiger,50,,normal,ESPN
 2023-24-0011,Stade Lausanne-Ouchy,Elies Mahmoud,82,,normal,ESPN
 2023-24-0011,Luzern,Vars Villiger,85,,normal,ESPN
-2023-24-0012,Young Boys,Jean-Pierre Nsame,45,,penalti,ESPN
+2023-24-0012,Young Boys,Jean-Pierre Nsamé,45,,penalti,ESPN
 2023-24-0012,Yverdon-Sport,Varol Salman Tasar,66,,normal,ESPN
 2023-24-0012,Young Boys,Filip Ugrinic,77,,normal,ESPN
 2023-24-0012,Yverdon-Sport,Evans Maurin,85,,normal,ESPN
@@ -6819,7 +6819,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-24-0014,Young Boys,Fabian Rieder,45,1,normal,ESPN
 2023-24-0014,Young Boys,Cedric Itten,50,,normal,ESPN
 2023-24-0014,Winterthur,Sayfallah Ltaief,78,,normal,ESPN
-2023-24-0014,Young Boys,Jean-Pierre Nsame,90,,normal,ESPN
+2023-24-0014,Young Boys,Jean-Pierre Nsamé,90,,normal,ESPN
 2023-24-0015,Zürich,Daniel Afriyie Barnieh,68,,normal,ESPN
 2023-24-0015,Zürich,Daniel Afriyie Barnieh,76,,normal,ESPN
 2023-24-0015,Zürich,Jonathan Okita,80,,normal,ESPN
@@ -6894,9 +6894,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-24-0037,Winterthur,Aldin Turkes,40,,normal,ESPN
 2023-24-0038,Luzern,Bendegúz Bolla,7,,contra,ESPN
 2023-24-0038,Luzern,Max Meyer,18,,normal,ESPN
-2023-24-0039,Young Boys,Jean-Pierre Nsame,19,,normal,ESPN
+2023-24-0039,Young Boys,Jean-Pierre Nsamé,19,,normal,ESPN
 2023-24-0039,Young Boys,Joel Monteiro,32,,normal,ESPN
-2023-24-0039,Young Boys,Jean-Pierre Nsame,37,,normal,ESPN
+2023-24-0039,Young Boys,Jean-Pierre Nsamé,37,,normal,ESPN
 2023-24-0039,Young Boys,Fabian Lustenberger,57,,normal,ESPN
 2023-24-0039,Lugano,Yanis Cimignani,80,,normal,ESPN
 2023-24-0040,Yverdon-Sport,Varol Salman Tasar,12,,normal,ESPN
@@ -6956,7 +6956,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-24-0056,Lausanne-Sport,Noe Dussenne,73,,penalti,ESPN
 2023-24-0056,Lausanne-Sport,Mamadou Kaly Sene,77,,penalti,ESPN
 2023-24-0057,Servette,Enzo Crivelli,38,,normal,ESPN
-2023-24-0058,Young Boys,Jean-Pierre Nsame,3,,normal,ESPN
+2023-24-0058,Young Boys,Jean-Pierre Nsamé,3,,normal,ESPN
 2023-24-0058,Young Boys,Ulisses Garcia,39,,normal,ESPN
 2023-24-0058,Young Boys,Cedric Itten,79,,normal,ESPN
 2023-24-0059,Servette,Yoan Severin,63,,normal,ESPN
@@ -7027,7 +7027,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-24-0078,Young Boys,Meschack Elia,45,,normal,ESPN
 2023-24-0078,Young Boys,Silvére Ganvoula,67,,penalti,ESPN
 2023-24-0078,Young Boys,Ebrima Colley,73,,normal,ESPN
-2023-24-0078,Young Boys,Jean-Pierre Nsame,74,,normal,ESPN
+2023-24-0078,Young Boys,Jean-Pierre Nsamé,74,,normal,ESPN
 2023-24-0079,Yverdon-Sport,Varol Salman Tasar,1,,normal,ESPN
 2023-24-0079,Lausanne-Sport,Mamadou Kaly Sene,33,,normal,ESPN
 2023-24-0079,Lausanne-Sport,Mamadou Kaly Sene,39,,penalti,ESPN
@@ -7079,7 +7079,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-24-0093,Lugano,Roman Macek,54,,normal,ESPN
 2023-24-0093,Basel,Djordje Jovanovic,61,,normal,ESPN
 2023-24-0093,Basel,Roméo Beney,90,2,normal,ESPN
-2023-24-0094,Young Boys,Jean-Pierre Nsame,76,,normal,ESPN
+2023-24-0094,Young Boys,Jean-Pierre Nsamé,76,,normal,ESPN
 2023-24-0095,St. Gallen,Willem Geubbels,8,,normal,ESPN
 2023-24-0095,St. Gallen,Chadrac Akolo,16,,normal,ESPN
 2023-24-0095,St. Gallen,Willem Geubbels,29,,normal,ESPN
@@ -7088,8 +7088,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-24-0097,Servette,Bendegúz Bolla,3,,normal,ESPN
 2023-24-0097,Lausanne-Sport,Samuel Kalu,72,,normal,ESPN
 2023-24-0098,Young Boys,Jozo Stanic,21,,contra,ESPN
-2023-24-0098,Young Boys,Jean-Pierre Nsame,33,,normal,ESPN
-2023-24-0098,Young Boys,Jean-Pierre Nsame,49,,normal,ESPN
+2023-24-0098,Young Boys,Jean-Pierre Nsamé,33,,normal,ESPN
+2023-24-0098,Young Boys,Jean-Pierre Nsamé,49,,normal,ESPN
 2023-24-0099,Lugano,Renato Steffen,39,,normal,ESPN
 2023-24-0099,Lugano,Zan Celar,83,,normal,ESPN
 2023-24-0099,Winterthur,Samuel Ballet,90,2,normal,ESPN

@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 92, de 1934/35 a 2025/26.
-- **Jogos:** 20978; **gols:** 59542; **gols com autor:** 18958 (32%); **cartões:** 30915; **jogos com estatísticas** (chutes, faltas, escanteios): 2754.
+- **Jogos:** 20978; **gols:** 59542; **gols com autor:** 19532 (33%); **cartões:** 30915; **jogos com estatísticas** (chutes, faltas, escanteios): 2754.
 - **Clubes:** 73; **artilheiros:** 92 temporadas com artilheiro (99 linhas, com empates).
 - **Classificação final:** 92 temporadas; **rodada a rodada:** 92 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2820 linhas, de 184 tabelas.
@@ -46,8 +46,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 2342 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 2746 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 3134 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 10% | 0.0 |
-| 2000s | 2796 | 100% | 34% | 100% | 34% | 33% | 0% | 0% | 94% | 1.7 |
-| 2010s | 2796 | 100% | 100% | 100% | 92% | 74% | 0% | 33% | 98% | 5.7 |
+| 2000s | 2796 | 100% | 34% | 100% | 34% | 33% | 0% | 0% | 100% | 1.7 |
+| 2010s | 2796 | 100% | 100% | 100% | 92% | 74% | 0% | 33% | 100% | 5.7 |
 | 2020s | 1836 | 100% | 100% | 100% | 100% | 83% | 0% | 100% | 100% | 5.5 |
 
 ## 5. Formato do campeonato ao longo do tempo
@@ -165,6 +165,32 @@ Registradas em `coleta/por-1/importar.py`; cada uma também aparece no relatóri
 
 - **1944/45:** 2º Sporting e 3º Belenenses (27 pontos), 6º Olhanense e 7º Estoril (16): confronto direto, como na RSSSF (lista de campeões: "runners-up: Sporting CP") e na Wikipédia pt (revisão PT-003)
 - **2005/06:** 13º Naval e 14º Académica (39 pontos, com o Belenenses): confronto direto entre os três (Naval 7, Académica 5, Belenenses 4), como na RSSSF e na Wikipédia pt (revisão PT-005, decisão D-19 c)
+
+### Nomes de artilheiros acertados (`NOMES_ARTILHEIRO`)
+
+- **Artur de Sousa "Pinga":** Pinga
+- **José Monteiro "Costuras":** Costuras
+- **Slavkoo Kordnya:** Slavko Kodrnja
+- **Júlio Silva "Julinho":** Julinho
+- **Lucas Fonseca "Matateu":** Matateu
+- **Edmur Ribeiro:** Edmur
+- **Azumir Veríssimo:** Azumir
+- **Eusébio Ferreira:** Eusébio
+- **Hector Yazalde:** Héctor Yazalde
+- **Tamagnini Nené:** Nené
+- **Paulo Bacinello "Paulinho Cascavel":** Paulinho Cascavel
+- **Vata Garcia:** Vata
+- **Richard Owubokiri "Ricky":** Ricky
+- **Renivaldo Jesus "Pena":** Pena
+- **Benedict "Benny" McCarthy:** Benni McCarthy
+- **Liedson Muniz:** Liédson
+- **Anderson Miguel da Silva "Nene":** Nenê
+- **Givanildo Vieira de Souza "Hulk":** Hulk
+- **Rodrigo José dos Santos "Lima":** Lima
+- **Jonas Gonçalves Oliveira:** Jonas
+- **Carlos Vinicius:** Carlos Vinícius
+- **Luis Miguel Afonso "Pizzi":** Pizzi
+- **Pedro Gonçalves "Pote":** Pedro Gonçalves
 
 ### Posições fixadas por decisão de tribunal (`ORDEM_FIXA`)
 

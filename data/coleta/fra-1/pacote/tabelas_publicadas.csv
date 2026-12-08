@@ -254,7 +254,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1946/47,Liga,,9,RENNES,Rennes,38,16,6,16,67,78,38,https://www.rsssf.org/tablesf/franfullhist.html
 1946/47,Liga,,10,METZ,Metz,38,12,13,13,93,75,37,https://www.rsssf.org/tablesf/franfullhist.html
 1946/47,Liga,,11,ST ETIENNE,Saint-Étienne,38,13,11,14,71,84,37,https://www.rsssf.org/tablesf/franfullhist.html
-1946/47,Liga,,12,NANCY,Nancy,38,13,10,15,62,59,36,https://www.rsssf.org/tablesf/franfullhist.html
+1946/47,Liga,,12,NANCY,FC Nancy (1935),38,13,10,15,62,59,36,https://www.rsssf.org/tablesf/franfullhist.html
 1946/47,Liga,,13,SETE,Sète,38,12,11,15,64,79,35,https://www.rsssf.org/tablesf/franfullhist.html
 1946/47,Liga,,14,TOULOUSE,Toulouse FC (1937),38,15,4,19,70,80,34,https://www.rsssf.org/tablesf/franfullhist.html
 1946/47,Liga,,15,RC PARIS,Racing Paris,38,14,5,19,76,80,33,https://www.rsssf.org/tablesf/franfullhist.html
@@ -274,7 +274,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1946/47,Liga,,9,Rennes,Rennes,38,16,6,16,67,78,38,https://en.wikipedia.org/wiki/1946–47_French_Division_1
 1946/47,Liga,,10,Metz,Metz,38,12,13,13,93,75,37,https://en.wikipedia.org/wiki/1946–47_French_Division_1
 1946/47,Liga,,11,Saint-Étienne,Saint-Étienne,38,13,11,14,71,84,37,https://en.wikipedia.org/wiki/1946–47_French_Division_1
-1946/47,Liga,,12,Nancy,Nancy,38,13,10,15,62,59,36,https://en.wikipedia.org/wiki/1946–47_French_Division_1
+1946/47,Liga,,12,Nancy,FC Nancy (1935),38,13,10,15,62,59,36,https://en.wikipedia.org/wiki/1946–47_French_Division_1
 1946/47,Liga,,13,Sète,Sète,38,12,11,15,65,79,35,https://en.wikipedia.org/wiki/1946–47_French_Division_1
 1946/47,Liga,,14,Toulouse,Toulouse FC (1937),38,15,4,19,70,80,34,https://en.wikipedia.org/wiki/1946–47_French_Division_1
 1946/47,Liga,,15,Racing Paris,Racing Paris,38,14,5,19,76,80,33,https://en.wikipedia.org/wiki/1946–47_French_Division_1
@@ -294,7 +294,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1947/48,Liga,,9,SOCHAUX,Sochaux,34,13,8,13,63,59,34,https://www.rsssf.org/tablesf/franfullhist.html
 1947/48,Liga,,10,RENNES,Rennes,34,13,8,13,56,59,34,https://www.rsssf.org/tablesf/franfullhist.html
 1947/48,Liga,,11,METZ,Metz,34,13,4,17,70,82,30,https://www.rsssf.org/tablesf/franfullhist.html
-1947/48,Liga,,12,NANCY,Nancy,34,11,8,15,49,64,30,https://www.rsssf.org/tablesf/franfullhist.html
+1947/48,Liga,,12,NANCY,FC Nancy (1935),34,11,8,15,49,64,30,https://www.rsssf.org/tablesf/franfullhist.html
 1947/48,Liga,,13,TOULOUSE,Toulouse FC (1937),34,13,3,18,50,62,29,https://www.rsssf.org/tablesf/franfullhist.html
 1947/48,Liga,,14,CANNES,Cannes,34,10,9,15,47,66,29,https://www.rsssf.org/tablesf/franfullhist.html
 1947/48,Liga,,15,MONTPELLIER,SO Montpellier,34,10,8,16,52,67,28,https://www.rsssf.org/tablesf/franfullhist.html
@@ -312,7 +312,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1947/48,Liga,,9,Sochaux,Sochaux,34,13,8,13,63,59,34,https://en.wikipedia.org/wiki/1947–48_French_Division_1
 1947/48,Liga,,10,Rennes,Rennes,34,13,8,13,56,59,34,https://en.wikipedia.org/wiki/1947–48_French_Division_1
 1947/48,Liga,,11,Metz,Metz,34,13,4,17,70,82,30,https://en.wikipedia.org/wiki/1947–48_French_Division_1
-1947/48,Liga,,12,Nancy,Nancy,34,11,8,15,49,64,30,https://en.wikipedia.org/wiki/1947–48_French_Division_1
+1947/48,Liga,,12,Nancy,FC Nancy (1935),34,11,8,15,49,64,30,https://en.wikipedia.org/wiki/1947–48_French_Division_1
 1947/48,Liga,,13,Toulouse,Toulouse FC (1937),34,13,3,18,50,62,29,https://en.wikipedia.org/wiki/1947–48_French_Division_1
 1947/48,Liga,,14,Cannes,Cannes,34,10,9,15,47,66,29,https://en.wikipedia.org/wiki/1947–48_French_Division_1
 1947/48,Liga,,15,Montpellier,SO Montpellier,34,10,8,16,52,67,28,https://en.wikipedia.org/wiki/1947–48_French_Division_1
@@ -333,7 +333,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1948/49,Liga,,12,MONTPELLIER,SO Montpellier,34,12,5,17,57,71,29,https://www.rsssf.org/tablesf/franfullhist.html
 1948/49,Liga,,13,ROUBAIX,CO Roubaix-Tourcoing,34,11,7,16,55,89,29,https://www.rsssf.org/tablesf/franfullhist.html
 1948/49,Liga,,14,SETE,Sète,34,10,9,15,34,58,29,https://www.rsssf.org/tablesf/franfullhist.html
-1948/49,Liga,,15,NANCY,Nancy,34,11,6,17,53,69,28,https://www.rsssf.org/tablesf/franfullhist.html
+1948/49,Liga,,15,NANCY,FC Nancy (1935),34,11,6,17,53,69,28,https://www.rsssf.org/tablesf/franfullhist.html
 1948/49,Liga,,16,METZ,Metz,34,10,6,18,60,79,26,https://www.rsssf.org/tablesf/franfullhist.html
 1948/49,Liga,,17,STRASBOURG,Strasbourg,34,10,6,18,40,68,26,https://www.rsssf.org/tablesf/franfullhist.html
 1948/49,Liga,,18,CANNES,Cannes,34,10,5,19,42,62,25,https://www.rsssf.org/tablesf/franfullhist.html
@@ -351,7 +351,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1948/49,Liga,,12,Montpellier,SO Montpellier,34,12,5,17,57,71,29,https://en.wikipedia.org/wiki/1948–49_French_Division_1
 1948/49,Liga,,13,Roubaix-Tourcoing,CO Roubaix-Tourcoing,34,11,7,16,55,89,29,https://en.wikipedia.org/wiki/1948–49_French_Division_1
 1948/49,Liga,,14,Sète,Sète,34,10,9,15,34,58,29,https://en.wikipedia.org/wiki/1948–49_French_Division_1
-1948/49,Liga,,15,Nancy,Nancy,34,11,6,17,53,69,28,https://en.wikipedia.org/wiki/1948–49_French_Division_1
+1948/49,Liga,,15,Nancy,FC Nancy (1935),34,11,6,17,53,69,28,https://en.wikipedia.org/wiki/1948–49_French_Division_1
 1948/49,Liga,,16,Metz,Metz,34,10,6,18,60,79,26,https://en.wikipedia.org/wiki/1948–49_French_Division_1
 1948/49,Liga,,17,Strasbourg,Strasbourg,34,10,6,18,40,68,26,https://en.wikipedia.org/wiki/1948–49_French_Division_1
 1948/49,Liga,,18,Cannes,Cannes,34,10,5,19,42,62,25,https://en.wikipedia.org/wiki/1948–49_French_Division_1
@@ -366,7 +366,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1949/50,Liga,,9,RENNES,Rennes,34,12,10,12,64,58,34,https://www.rsssf.org/tablesf/franfullhist.html
 1949/50,Liga,,10,ROUBAIX,CO Roubaix-Tourcoing,34,9,15,10,49,46,33,https://www.rsssf.org/tablesf/franfullhist.html
 1949/50,Liga,,11,ST ETIENNE,Saint-Étienne,34,12,8,14,60,58,32,https://www.rsssf.org/tablesf/franfullhist.html
-1949/50,Liga,,12,NANCY,Nancy,34,12,7,15,52,58,31,https://www.rsssf.org/tablesf/franfullhist.html
+1949/50,Liga,,12,NANCY,FC Nancy (1935),34,12,7,15,52,58,31,https://www.rsssf.org/tablesf/franfullhist.html
 1949/50,Liga,,13,STRASBOURG,Strasbourg,34,11,9,14,46,73,31,https://www.rsssf.org/tablesf/franfullhist.html
 1949/50,Liga,,14,SETE,Sète,34,12,5,17,59,72,29,https://www.rsssf.org/tablesf/franfullhist.html
 1949/50,Liga,,15,LENS,Lens,34,9,8,17,49,68,26,https://www.rsssf.org/tablesf/franfullhist.html
@@ -384,7 +384,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1949/50,Liga,,9,Rennes,Rennes,34,12,10,12,64,58,34,https://en.wikipedia.org/wiki/1949–50_French_Division_1
 1949/50,Liga,,10,Roubaix-Tourcoing,CO Roubaix-Tourcoing,34,9,15,10,49,46,33,https://en.wikipedia.org/wiki/1949–50_French_Division_1
 1949/50,Liga,,11,Saint-Étienne,Saint-Étienne,34,12,8,14,60,58,32,https://en.wikipedia.org/wiki/1949–50_French_Division_1
-1949/50,Liga,,12,Nancy,Nancy,34,12,7,15,52,58,31,https://en.wikipedia.org/wiki/1949–50_French_Division_1
+1949/50,Liga,,12,Nancy,FC Nancy (1935),34,12,7,15,52,58,31,https://en.wikipedia.org/wiki/1949–50_French_Division_1
 1949/50,Liga,,13,Strasbourg,Strasbourg,34,11,9,14,46,73,31,https://en.wikipedia.org/wiki/1949–50_French_Division_1
 1949/50,Liga,,14,Sète,Sète,34,12,5,17,59,72,29,https://en.wikipedia.org/wiki/1949–50_French_Division_1
 1949/50,Liga,,15,Lens,Lens,34,9,8,17,49,68,26,https://en.wikipedia.org/wiki/1949–50_French_Division_1
@@ -401,7 +401,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1950/51,Liga,,8,MARSEILLE,Olympique de Marseille,34,11,14,9,60,46,36,https://www.rsssf.org/tablesf/franfullhist.html
 1950/51,Liga,,9,STRASBOURG,Strasbourg,34,14,6,14,49,58,34,https://www.rsssf.org/tablesf/franfullhist.html
 1950/51,Liga,,10,ROUBAIX,CO Roubaix-Tourcoing,34,12,8,14,55,53,32,https://www.rsssf.org/tablesf/franfullhist.html
-1950/51,Liga,,11,NANCY,Nancy,34,13,6,15,66,66,32,https://www.rsssf.org/tablesf/franfullhist.html
+1950/51,Liga,,11,NANCY,FC Nancy (1935),34,13,6,15,66,66,32,https://www.rsssf.org/tablesf/franfullhist.html
 1950/51,Liga,,12,SOCHAUX,Sochaux,34,13,6,15,52,56,32,https://www.rsssf.org/tablesf/franfullhist.html
 1950/51,Liga,,13,RC PARIS,Racing Paris,34,12,8,14,53,59,32,https://www.rsssf.org/tablesf/franfullhist.html
 1950/51,Liga,,14,RENNES,Rennes,34,13,5,16,63,69,31,https://www.rsssf.org/tablesf/franfullhist.html
@@ -419,7 +419,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1950/51,Liga,,8,Marseille,Olympique de Marseille,34,11,14,9,60,46,36,https://en.wikipedia.org/wiki/1950–51_French_Division_1
 1950/51,Liga,,9,Strasbourg,Strasbourg,34,14,6,14,49,58,34,https://en.wikipedia.org/wiki/1950–51_French_Division_1
 1950/51,Liga,,10,Roubaix-Tourcoing,CO Roubaix-Tourcoing,34,12,8,14,55,53,32,https://en.wikipedia.org/wiki/1950–51_French_Division_1
-1950/51,Liga,,11,Nancy,Nancy,34,13,6,15,66,66,32,https://en.wikipedia.org/wiki/1950–51_French_Division_1
+1950/51,Liga,,11,Nancy,FC Nancy (1935),34,13,6,15,66,66,32,https://en.wikipedia.org/wiki/1950–51_French_Division_1
 1950/51,Liga,,12,Sochaux,Sochaux,34,13,6,15,52,56,32,https://en.wikipedia.org/wiki/1950–51_French_Division_1
 1950/51,Liga,,13,Racing Paris,Racing Paris,34,12,8,14,53,59,32,https://en.wikipedia.org/wiki/1950–51_French_Division_1
 1950/51,Liga,,14,Rennes,Rennes,34,13,5,16,63,69,31,https://en.wikipedia.org/wiki/1950–51_French_Division_1
@@ -437,7 +437,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1951/52,Liga,,8,ROUBAIX,CO Roubaix-Tourcoing,34,14,8,12,57,44,36,https://www.rsssf.org/tablesf/franfullhist.html
 1951/52,Liga,,9,ST ETIENNE,Saint-Étienne,34,15,6,13,69,68,36,https://www.rsssf.org/tablesf/franfullhist.html
 1951/52,Liga,,10,SETE,Sète,34,14,8,12,54,56,36,https://www.rsssf.org/tablesf/franfullhist.html
-1951/52,Liga,,11,NANCY,Nancy,34,12,11,11,59,53,35,https://www.rsssf.org/tablesf/franfullhist.html
+1951/52,Liga,,11,NANCY,FC Nancy (1935),34,12,11,11,59,53,35,https://www.rsssf.org/tablesf/franfullhist.html
 1951/52,Liga,,12,SOCHAUX,Sochaux,34,12,7,15,51,54,31,https://www.rsssf.org/tablesf/franfullhist.html
 1951/52,Liga,,13,LENS,Lens,34,12,7,15,54,61,31,https://www.rsssf.org/tablesf/franfullhist.html
 1951/52,Liga,,14,RC PARIS,Racing Paris,34,12,6,16,60,71,30,https://www.rsssf.org/tablesf/franfullhist.html
@@ -455,7 +455,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1951/52,Liga,,8,Roubaix-Tourcoing,CO Roubaix-Tourcoing,34,14,8,12,57,44,36,https://en.wikipedia.org/wiki/1951–52_French_Division_1
 1951/52,Liga,,9,Saint-Étienne,Saint-Étienne,34,15,6,13,69,68,36,https://en.wikipedia.org/wiki/1951–52_French_Division_1
 1951/52,Liga,,10,Sète,Sète,34,14,8,12,54,56,36,https://en.wikipedia.org/wiki/1951–52_French_Division_1
-1951/52,Liga,,11,Nancy,Nancy,34,12,11,11,59,53,35,https://en.wikipedia.org/wiki/1951–52_French_Division_1
+1951/52,Liga,,11,Nancy,FC Nancy (1935),34,12,11,11,59,53,35,https://en.wikipedia.org/wiki/1951–52_French_Division_1
 1951/52,Liga,,12,Sochaux,Sochaux,34,12,7,15,51,54,31,https://en.wikipedia.org/wiki/1951–52_French_Division_1
 1951/52,Liga,,13,Lens,Lens,34,12,7,15,54,61,31,https://en.wikipedia.org/wiki/1951–52_French_Division_1
 1951/52,Liga,,14,Racing Paris,Racing Paris,34,13,5,16,60,71,31,https://en.wikipedia.org/wiki/1951–52_French_Division_1
@@ -470,7 +470,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1952/53,Liga,,5,NIMES,Nîmes,34,17,6,11,62,47,40,https://www.rsssf.org/tablesf/franfullhist.html
 1952/53,Liga,,6,MARSEILLE,Olympique de Marseille,34,15,7,12,62,53,37,https://www.rsssf.org/tablesf/franfullhist.html
 1952/53,Liga,,7,LENS,Lens,34,13,8,13,50,48,34,https://www.rsssf.org/tablesf/franfullhist.html
-1952/53,Liga,,8,NANCY,Nancy,34,16,2,16,48,58,34,https://www.rsssf.org/tablesf/franfullhist.html
+1952/53,Liga,,8,NANCY,FC Nancy (1935),34,16,2,16,48,58,34,https://www.rsssf.org/tablesf/franfullhist.html
 1952/53,Liga,,9,STADE FRANCAIS,Stade Français,34,12,9,13,54,51,33,https://www.rsssf.org/tablesf/franfullhist.html
 1952/53,Liga,,10,SETE,Sète,34,13,7,14,42,49,33,https://www.rsssf.org/tablesf/franfullhist.html
 1952/53,Liga,,11,ST ETIENNE,Saint-Étienne,34,11,8,15,44,59,30,https://www.rsssf.org/tablesf/franfullhist.html
@@ -488,7 +488,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1952/53,Liga,,5,Nîmes,Nîmes,34,17,6,11,62,47,40,https://en.wikipedia.org/wiki/1952–53_French_Division_1
 1952/53,Liga,,6,Marseille,Olympique de Marseille,34,15,7,12,62,53,37,https://en.wikipedia.org/wiki/1952–53_French_Division_1
 1952/53,Liga,,7,Lens,Lens,34,13,8,13,50,48,34,https://en.wikipedia.org/wiki/1952–53_French_Division_1
-1952/53,Liga,,8,Nancy,Nancy,34,16,2,16,48,58,34,https://en.wikipedia.org/wiki/1952–53_French_Division_1
+1952/53,Liga,,8,Nancy,FC Nancy (1935),34,16,2,16,48,58,34,https://en.wikipedia.org/wiki/1952–53_French_Division_1
 1952/53,Liga,,9,Stade Français,Stade Français,34,12,9,13,54,51,33,https://en.wikipedia.org/wiki/1952–53_French_Division_1
 1952/53,Liga,,10,Sète,Sète,34,13,7,14,42,49,33,https://en.wikipedia.org/wiki/1952–53_French_Division_1
 1952/53,Liga,,11,Saint-Étienne,Saint-Étienne,34,11,8,15,44,59,30,https://en.wikipedia.org/wiki/1952–53_French_Division_1
@@ -511,7 +511,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1953/54,Liga,,10,MONACO,Monaco,34,11,9,14,44,48,31,https://www.rsssf.org/tablesf/franfullhist.html
 1953/54,Liga,,11,SOCHAUX,Sochaux,34,9,12,13,55,57,30,https://www.rsssf.org/tablesf/franfullhist.html
 1953/54,Liga,,12,METZ,Metz,34,10,10,14,45,59,30,https://www.rsssf.org/tablesf/franfullhist.html
-1953/54,Liga,,13,NANCY,Nancy,34,12,6,16,50,65,30,https://www.rsssf.org/tablesf/franfullhist.html
+1953/54,Liga,,13,NANCY,FC Nancy (1935),34,12,6,16,50,65,30,https://www.rsssf.org/tablesf/franfullhist.html
 1953/54,Liga,,14,MARSEILLE,Olympique de Marseille,34,10,9,15,49,56,29,https://www.rsssf.org/tablesf/franfullhist.html
 1953/54,Liga,,15,ROUBAIX,CO Roubaix-Tourcoing,34,11,6,17,47,65,28,https://www.rsssf.org/tablesf/franfullhist.html
 1953/54,Liga,,16,STADE FRANCAIS,Stade Français,34,8,11,15,44,49,27,https://www.rsssf.org/tablesf/franfullhist.html
@@ -529,7 +529,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1953/54,Liga,,10,Monaco,Monaco,34,11,9,14,44,48,31,https://en.wikipedia.org/wiki/1953–54_French_Division_1
 1953/54,Liga,,11,Sochaux,Sochaux,34,9,12,13,55,57,30,https://en.wikipedia.org/wiki/1953–54_French_Division_1
 1953/54,Liga,,12,Metz,Metz,34,10,10,14,45,59,30,https://en.wikipedia.org/wiki/1953–54_French_Division_1
-1953/54,Liga,,13,Nancy,Nancy,34,12,6,16,50,65,30,https://en.wikipedia.org/wiki/1953–54_French_Division_1
+1953/54,Liga,,13,Nancy,FC Nancy (1935),34,12,6,16,50,65,30,https://en.wikipedia.org/wiki/1953–54_French_Division_1
 1953/54,Liga,,14,Marseille,Olympique de Marseille,34,10,9,15,49,56,29,https://en.wikipedia.org/wiki/1953–54_French_Division_1
 1953/54,Liga,,15,Roubaix-Tourcoing,CO Roubaix-Tourcoing,34,11,6,17,47,65,28,https://en.wikipedia.org/wiki/1953–54_French_Division_1
 1953/54,Liga,,16,Stade Français,Stade Français,34,8,11,15,44,49,27,https://en.wikipedia.org/wiki/1953–54_French_Division_1
@@ -547,7 +547,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1954/55,Liga,,10,MARSEILLE,Olympique de Marseille,34,13,7,14,58,51,33,https://www.rsssf.org/tablesf/franfullhist.html
 1954/55,Liga,,11,NIMES,Nîmes,34,14,5,15,48,52,33,https://www.rsssf.org/tablesf/franfullhist.html
 1954/55,Liga,,12,LYON,Lyon,34,12,9,13,54,63,33,https://www.rsssf.org/tablesf/franfullhist.html
-1954/55,Liga,,13,NANCY,Nancy,34,12,8,14,59,54,32,https://www.rsssf.org/tablesf/franfullhist.html
+1954/55,Liga,,13,NANCY,FC Nancy (1935),34,12,8,14,59,54,32,https://www.rsssf.org/tablesf/franfullhist.html
 1954/55,Liga,,14,MONACO,Monaco,34,10,11,13,43,45,31,https://www.rsssf.org/tablesf/franfullhist.html
 1954/55,Liga,,15,METZ,Metz,34,12,7,15,42,72,31,https://www.rsssf.org/tablesf/franfullhist.html
 1954/55,Liga,,16,OSC LILLE,Lille,34,11,8,15,61,58,30,https://www.rsssf.org/tablesf/franfullhist.html
@@ -565,7 +565,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1954/55,Liga,,10,Marseille,Olympique de Marseille,34,13,7,14,58,51,33,https://en.wikipedia.org/wiki/1954–55_French_Division_1
 1954/55,Liga,,11,Nîmes,Nîmes,34,14,5,15,48,52,33,https://en.wikipedia.org/wiki/1954–55_French_Division_1
 1954/55,Liga,,12,Lyon,Lyon,34,12,9,13,54,63,33,https://en.wikipedia.org/wiki/1954–55_French_Division_1
-1954/55,Liga,,13,Nancy,Nancy,34,12,8,14,59,54,32,https://en.wikipedia.org/wiki/1954–55_French_Division_1
+1954/55,Liga,,13,Nancy,FC Nancy (1935),34,12,8,14,59,54,32,https://en.wikipedia.org/wiki/1954–55_French_Division_1
 1954/55,Liga,,14,Monaco,Monaco,34,10,11,13,43,45,31,https://en.wikipedia.org/wiki/1954–55_French_Division_1
 1954/55,Liga,,15,Metz,Metz,34,12,7,15,42,72,31,https://en.wikipedia.org/wiki/1954–55_French_Division_1
 1954/55,Liga,,16,Lille,Lille,34,11,8,15,61,58,30,https://en.wikipedia.org/wiki/1954–55_French_Division_1
@@ -581,7 +581,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1955/56,Liga,,8,LYON,Lyon,34,15,7,12,50,49,37,https://www.rsssf.org/tablesf/franfullhist.html
 1955/56,Liga,,9,SEDAN,Sedan,34,14,8,12,53,56,36,https://www.rsssf.org/tablesf/franfullhist.html
 1955/56,Liga,,10,STADE REIMS,Reims,34,13,8,13,61,50,34,https://www.rsssf.org/tablesf/franfullhist.html
-1955/56,Liga,,11,NANCY,Nancy,34,13,7,14,51,60,33,https://www.rsssf.org/tablesf/franfullhist.html
+1955/56,Liga,,11,NANCY,FC Nancy (1935),34,13,7,14,51,60,33,https://www.rsssf.org/tablesf/franfullhist.html
 1955/56,Liga,,12,SOCHAUX,Sochaux,34,12,8,14,47,50,32,https://www.rsssf.org/tablesf/franfullhist.html
 1955/56,Liga,,13,NIMES,Nîmes,34,11,9,14,64,56,31,https://www.rsssf.org/tablesf/franfullhist.html
 1955/56,Liga,,14,STRASBOURG,Strasbourg,34,12,6,16,54,66,30,https://www.rsssf.org/tablesf/franfullhist.html
@@ -600,7 +600,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1955/56,Liga,,9,Sedan,Sedan,34,14,8,12,53,56,36,https://en.wikipedia.org/wiki/1955–56_French_Division_1
 1955/56,Liga,,10,Reims,Reims,34,13,8,13,61,50,34,https://en.wikipedia.org/wiki/1955–56_French_Division_1
 1955/56,Liga,,11,Sochaux,Sochaux,34,12,8,14,47,50,32,https://en.wikipedia.org/wiki/1955–56_French_Division_1
-1955/56,Liga,,12,Nancy,Nancy,34,13,6,15,51,61,32,https://en.wikipedia.org/wiki/1955–56_French_Division_1
+1955/56,Liga,,12,Nancy,FC Nancy (1935),34,13,6,15,51,61,32,https://en.wikipedia.org/wiki/1955–56_French_Division_1
 1955/56,Liga,,13,Nîmes,Nîmes,34,11,9,14,64,56,31,https://en.wikipedia.org/wiki/1955–56_French_Division_1
 1955/56,Liga,,14,Strasbourg,Strasbourg,34,12,6,16,54,66,30,https://en.wikipedia.org/wiki/1955–56_French_Division_1
 1955/56,Liga,,15,Metz,Metz,34,11,7,16,49,68,29,https://en.wikipedia.org/wiki/1955–56_French_Division_1
@@ -624,7 +624,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1956/57,Liga,,15,METZ,Metz,34,9,10,15,51,58,28,https://www.rsssf.org/tablesf/franfullhist.html
 1956/57,Liga,,16,RENNES,Rennes,34,11,5,18,36,63,27,https://www.rsssf.org/tablesf/franfullhist.html
 1956/57,Liga,,17,STRASBOURG,Strasbourg,34,9,8,17,43,66,26,https://www.rsssf.org/tablesf/franfullhist.html
-1956/57,Liga,,18,NANCY,Nancy,34,8,9,17,43,76,25,https://www.rsssf.org/tablesf/franfullhist.html
+1956/57,Liga,,18,NANCY,FC Nancy (1935),34,8,9,17,43,76,25,https://www.rsssf.org/tablesf/franfullhist.html
 1956/57,Liga,,1,Saint-Étienne,Saint-Étienne,34,20,9,5,88,45,49,https://en.wikipedia.org/wiki/1956–57_French_Division_1
 1956/57,Liga,,2,Lens,Lens,34,21,3,10,77,49,45,https://en.wikipedia.org/wiki/1956–57_French_Division_1
 1956/57,Liga,,3,Reims,Reims,34,18,7,9,73,47,43,https://en.wikipedia.org/wiki/1956–57_French_Division_1
@@ -642,7 +642,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1956/57,Liga,,15,Metz,Metz,34,9,10,15,51,58,28,https://en.wikipedia.org/wiki/1956–57_French_Division_1
 1956/57,Liga,,16,Rennes,Rennes,34,11,5,18,36,63,27,https://en.wikipedia.org/wiki/1956–57_French_Division_1
 1956/57,Liga,,17,Strasbourg,Strasbourg,34,9,8,17,43,66,26,https://en.wikipedia.org/wiki/1956–57_French_Division_1
-1956/57,Liga,,18,Nancy,Nancy,34,8,9,17,43,76,25,https://en.wikipedia.org/wiki/1956–57_French_Division_1
+1956/57,Liga,,18,Nancy,FC Nancy (1935),34,8,9,17,43,76,25,https://en.wikipedia.org/wiki/1956–57_French_Division_1
 1957/58,Liga,,1,STADE REIMS,Reims,34,22,4,8,89,42,48,https://www.rsssf.org/tablesf/franfullhist.html
 1957/58,Liga,,2,NIMES,Nîmes,34,16,9,9,61,39,41,https://www.rsssf.org/tablesf/franfullhist.html
 1957/58,Liga,,3,ANGERS,Angers,34,16,9,9,65,46,41,https://www.rsssf.org/tablesf/franfullhist.html
@@ -695,7 +695,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1958/59,Liga,,14,TOULOUSE,Toulouse FC (1937),38,12,11,15,59,59,35,https://www.rsssf.org/tablesf/franfullhist.html
 1958/59,Liga,,15,LIMOGES,Limoges,38,12,10,16,48,57,34,https://www.rsssf.org/tablesf/franfullhist.html
 1958/59,Liga,,16,LENS,Lens,38,12,8,18,56,66,32,https://www.rsssf.org/tablesf/franfullhist.html
-1958/59,Liga,,17,NANCY,Nancy,38,10,9,19,58,79,29,https://www.rsssf.org/tablesf/franfullhist.html
+1958/59,Liga,,17,NANCY,FC Nancy (1935),38,10,9,19,58,79,29,https://www.rsssf.org/tablesf/franfullhist.html
 1958/59,Liga,,18,OSC LILLE,Lille,38,9,11,18,56,78,29,https://www.rsssf.org/tablesf/franfullhist.html
 1958/59,Liga,,19,ALES,Alès,38,8,8,22,45,83,24,https://www.rsssf.org/tablesf/franfullhist.html
 1958/59,Liga,,20,MARSEILLE,Olympique de Marseille,38,6,11,21,50,84,23,https://www.rsssf.org/tablesf/franfullhist.html
@@ -715,7 +715,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1958/59,Liga,,14,Toulouse,Toulouse FC (1937),38,12,11,15,59,59,35,https://en.wikipedia.org/wiki/1958–59_French_Division_1
 1958/59,Liga,,15,Limoges,Limoges,38,12,10,16,48,57,34,https://en.wikipedia.org/wiki/1958–59_French_Division_1
 1958/59,Liga,,16,Lens,Lens,38,12,8,18,56,66,32,https://en.wikipedia.org/wiki/1958–59_French_Division_1
-1958/59,Liga,,17,Nancy,Nancy,38,10,9,19,58,79,29,https://en.wikipedia.org/wiki/1958–59_French_Division_1
+1958/59,Liga,,17,Nancy,FC Nancy (1935),38,10,9,19,58,79,29,https://en.wikipedia.org/wiki/1958–59_French_Division_1
 1958/59,Liga,,18,Lille,Lille,38,9,11,18,56,78,29,https://en.wikipedia.org/wiki/1958–59_French_Division_1
 1958/59,Liga,,19,Alès,Alès,38,8,8,22,45,83,24,https://en.wikipedia.org/wiki/1958–59_French_Division_1
 1958/59,Liga,,20,Marseille,Olympique de Marseille,38,6,11,21,50,84,23,https://en.wikipedia.org/wiki/1958–59_French_Division_1
@@ -766,7 +766,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1960/61,Liga,,5,ST ETIENNE,Saint-Étienne,38,16,11,11,60,54,43,https://www.rsssf.org/tablesf/franfullhist.html
 1960/61,Liga,,6,NIMES,Nîmes,38,17,8,13,70,61,42,https://www.rsssf.org/tablesf/franfullhist.html
 1960/61,Liga,,7,ANGERS,Angers,38,16,8,14,64,56,40,https://www.rsssf.org/tablesf/franfullhist.html
-1960/61,Liga,,8,NANCY,Nancy,38,13,13,12,55,52,39,https://www.rsssf.org/tablesf/franfullhist.html
+1960/61,Liga,,8,NANCY,FC Nancy (1935),38,13,13,12,55,52,39,https://www.rsssf.org/tablesf/franfullhist.html
 1960/61,Liga,,9,SEDAN,Sedan,38,15,8,15,64,63,38,https://www.rsssf.org/tablesf/franfullhist.html
 1960/61,Liga,,10,LENS,Lens,38,14,9,15,50,54,37,https://www.rsssf.org/tablesf/franfullhist.html
 1960/61,Liga,,11,LE HAVRE,Le Havre,38,13,10,15,61,62,36,https://www.rsssf.org/tablesf/franfullhist.html
@@ -786,7 +786,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1960/61,Liga,,5,Saint-Étienne,Saint-Étienne,38,16,11,11,60,54,43,https://en.wikipedia.org/wiki/1960–61_French_Division_1
 1960/61,Liga,,6,Nîmes,Nîmes,38,17,8,13,70,61,42,https://en.wikipedia.org/wiki/1960–61_French_Division_1
 1960/61,Liga,,7,Angers,Angers,38,16,8,14,64,56,40,https://en.wikipedia.org/wiki/1960–61_French_Division_1
-1960/61,Liga,,8,Nancy,Nancy,38,13,13,12,55,52,39,https://en.wikipedia.org/wiki/1960–61_French_Division_1
+1960/61,Liga,,8,Nancy,FC Nancy (1935),38,13,13,12,55,52,39,https://en.wikipedia.org/wiki/1960–61_French_Division_1
 1960/61,Liga,,9,Sedan,Sedan,38,15,8,15,64,63,38,https://en.wikipedia.org/wiki/1960–61_French_Division_1
 1960/61,Liga,,10,Lens,Lens,38,14,9,15,50,54,37,https://en.wikipedia.org/wiki/1960–61_French_Division_1
 1960/61,Liga,,11,Le Havre,Le Havre,38,13,10,15,61,62,36,https://en.wikipedia.org/wiki/1960–61_French_Division_1
@@ -802,7 +802,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1961/62,Liga,,1,STADE REIMS,Reims,38,21,6,11,83,60,48,https://www.rsssf.org/tablesf/franfullhist.html
 1961/62,Liga,,2,RC PARIS,Racing Paris,38,21,6,11,86,63,48,https://www.rsssf.org/tablesf/franfullhist.html
 1961/62,Liga,,3,NIMES,Nîmes,38,21,5,12,68,60,47,https://www.rsssf.org/tablesf/franfullhist.html
-1961/62,Liga,,4,NANCY,Nancy,38,16,12,10,52,46,44,https://www.rsssf.org/tablesf/franfullhist.html
+1961/62,Liga,,4,NANCY,FC Nancy (1935),38,16,12,10,52,46,44,https://www.rsssf.org/tablesf/franfullhist.html
 1961/62,Liga,,5,SEDAN,Sedan,38,16,11,11,63,49,43,https://www.rsssf.org/tablesf/franfullhist.html
 1961/62,Liga,,6,MONACO,Monaco,38,17,9,12,65,57,43,https://www.rsssf.org/tablesf/franfullhist.html
 1961/62,Liga,,7,LENS,Lens,38,19,4,15,67,52,42,https://www.rsssf.org/tablesf/franfullhist.html
@@ -822,7 +822,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1961/62,Liga,,1,Reims,Reims,38,21,6,11,83,60,48,https://en.wikipedia.org/wiki/1961–62_French_Division_1
 1961/62,Liga,,2,Racing Paris,Racing Paris,38,21,6,11,86,63,48,https://en.wikipedia.org/wiki/1961–62_French_Division_1
 1961/62,Liga,,3,Nîmes,Nîmes,38,21,5,12,68,60,47,https://en.wikipedia.org/wiki/1961–62_French_Division_1
-1961/62,Liga,,4,Nancy,Nancy,38,16,12,10,52,46,44,https://en.wikipedia.org/wiki/1961–62_French_Division_1
+1961/62,Liga,,4,Nancy,FC Nancy (1935),38,16,12,10,52,46,44,https://en.wikipedia.org/wiki/1961–62_French_Division_1
 1961/62,Liga,,5,Sedan,Sedan,38,16,11,11,63,49,43,https://en.wikipedia.org/wiki/1961–62_French_Division_1
 1961/62,Liga,,6,Monaco,Monaco,38,17,9,12,65,57,43,https://en.wikipedia.org/wiki/1961–62_French_Division_1
 1961/62,Liga,,7,Lens,Lens,38,19,4,15,67,52,42,https://en.wikipedia.org/wiki/1961–62_French_Division_1
@@ -856,7 +856,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1962/63,Liga,,15,STADE FRANCAIS,Stade Français,38,11,10,17,54,70,32,https://www.rsssf.org/tablesf/franfullhist.html
 1962/63,Liga,,16,LENS,Lens,38,10,10,18,60,67,30,https://www.rsssf.org/tablesf/franfullhist.html
 1962/63,Liga,,17,GRENOBLE,Grenoble,38,7,14,17,36,61,28,https://www.rsssf.org/tablesf/franfullhist.html
-1962/63,Liga,,18,NANCY,Nancy,38,9,10,19,37,66,28,https://www.rsssf.org/tablesf/franfullhist.html
+1962/63,Liga,,18,NANCY,FC Nancy (1935),38,9,10,19,37,66,28,https://www.rsssf.org/tablesf/franfullhist.html
 1962/63,Liga,,19,MONTPELLIER,SO Montpellier,38,9,9,20,50,77,27,https://www.rsssf.org/tablesf/franfullhist.html
 1962/63,Liga,,20,MARSEILLE,Olympique de Marseille,38,9,8,21,42,75,26,https://www.rsssf.org/tablesf/franfullhist.html
 1962/63,Liga,,1,Monaco,Monaco,38,20,10,8,77,44,50,https://en.wikipedia.org/wiki/1962–63_French_Division_1
@@ -876,7 +876,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1962/63,Liga,,15,Stade Français,Stade Français,38,11,10,17,54,70,32,https://en.wikipedia.org/wiki/1962–63_French_Division_1
 1962/63,Liga,,16,Lens,Lens,38,10,10,18,60,67,30,https://en.wikipedia.org/wiki/1962–63_French_Division_1
 1962/63,Liga,,17,Grenoble,Grenoble,38,7,14,17,36,61,28,https://en.wikipedia.org/wiki/1962–63_French_Division_1
-1962/63,Liga,,18,Nancy,Nancy,38,9,10,19,37,66,28,https://en.wikipedia.org/wiki/1962–63_French_Division_1
+1962/63,Liga,,18,Nancy,FC Nancy (1935),38,9,10,19,37,66,28,https://en.wikipedia.org/wiki/1962–63_French_Division_1
 1962/63,Liga,,19,Montpellier,SO Montpellier,38,9,9,20,50,77,27,https://en.wikipedia.org/wiki/1962–63_French_Division_1
 1962/63,Liga,,20,Marseille,Olympique de Marseille,38,9,8,21,42,75,26,https://en.wikipedia.org/wiki/1962–63_French_Division_1
 1963/64,Liga,,1,ST ETIENNE,Saint-Étienne,34,18,8,8,71,48,44,https://www.rsssf.org/tablesf/franfullhist.html

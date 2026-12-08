@@ -6,7 +6,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 - **Edições:** 88, de 1932/33 a 2025/26.
 - **Jogos:** 30466; **gols:** 84818; **gols com autor:** 22613 (27%); **cartões:** 35434; **jogos com estatísticas** (chutes, faltas, escanteios): 7655.
-- **Clubes:** 77; **artilheiros:** 88 temporadas com artilheiro (99 linhas, com empates).
+- **Clubes:** 78; **artilheiros:** 88 temporadas com artilheiro (99 linhas, com empates).
 - **Classificação final:** 88 temporadas; **rodada a rodada:** 82 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 3314 linhas, de 173 tabelas.
 - **Observação da competição:** 1ª divisão francesa desde a criação do campeonato profissional (1932/33): Division 1 até 2001/02 e Ligue 1 depois. Sem 1939/40-1944/45 (campeonatos de guerra, não reconhecidos). 1932/33 teve dois grupos e final. Não inclui os barrages (jogos de acesso e rebaixamento contra clubes da 2ª divisão).
@@ -128,7 +128,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Montpellier: 1
 - Sem campeão: 1992/93
 
-**Rebaixamentos:** 243 no total; quem mais caiu: Metz (12), Strasbourg (10), Nancy (10), Valenciennes (8), Rennes (8).
+**Rebaixamentos:** 243 no total; quem mais caiu: Metz (12), Strasbourg (10), Valenciennes (8), Rennes (8), Sochaux (7).
 
 **Punições em pontos:**
 
@@ -159,7 +159,7 @@ Registradas em `coleta/fra-1/importar.py`; cada uma também aparece no relatóri
 - **2013/14 · FC Nantes · SC Bastia:** [0, 0, v, 2-0] vitória dada ao Bastia com 0-0 (RSSSF: "awarded 0-0 win to Bastia; originally 2-0")
 - **1946/47 · Olympique Marseille · Girondins Bordeaux:** [0, 0, m, 0-0] as tabelas das Wikipédias fr e en contam a vitória do Marseille (a grade fr mostra 0-0), e só com ela as tabelas fecham; não conferido em jornal da época (revisão FR-005)
 - **1951/52 · Olympique Marseille · Racing Club de France:** [0, 0, v, 2-3 (abandonado aos 88 minutos, invasão de campo)] vitória dada ao Racing com 0-0 (Wikipédia fr: "gagné 0-0 sur tapis vert"; transfermarkt: W.O.) (revisão FR-003)
-- **1955/56 · AS Nancy · Olympique Marseille:** [0, 0, v, 2-4 (abandonado aos 87 minutos, invasão de campo)] vitória dada ao Marseille com 0-0 (Wikipédia fr: "gagné sur tapis vert par l'OM"; transfermarkt: W.O.) (revisão FR-004)
+- **1955/56 · FC Nancy (1935) · Olympique Marseille:** [0, 0, v, 2-4 (abandonado aos 87 minutos, invasão de campo)] vitória dada ao Marseille com 0-0 (Wikipédia fr: "gagné sur tapis vert par l'OM"; transfermarkt: W.O.) (revisão FR-004)
 - **1992/93 · Valenciennes FC · Olympique Marseille:** [0, 0, nenhum, 0-1] declarado perdido para os dois clubes (caso VA-OM; Wikipédia fr; a RSSSF também conta derrota para o Marseille) (revisão FR-006)
 - **2016/17 · SC Bastia · Olympique Lyon:** [0, 0, v, 0-0 (abandonado no intervalo)] abandonado no intervalo por invasão de campo; vitória dada ao Lyon com 0-0 (RSSSF; as tabelas não contam os gols)
 
@@ -231,6 +231,15 @@ Registradas em `coleta/fra-1/importar.py`; cada uma também aparece no relatóri
 - **Alen Boksic:** Alen Bokšić
 - **Zlatan Ibrahimovic:** Zlatan Ibrahimović
 - **Vahid Halilhodzic:** Vahid Halilhodžić
+- **"Sonny" Anderson:** Sonny Anderson
+- **Jozef "Pépi" Humpal:** Josef Humpal
+- **Anderson Luiz de Carvalho Nenê:** Nenê
+
+### Observações na classificação final (`OBS_CLASSIF`)
+
+- **1992/93 · Olympique Marseille:** Valenciennes x Marseille (20/05/1993) declarado perdido para os dois (caso VA-OM); sem desconto de pontos
+- **1992/93 · Valenciennes FC:** Valenciennes x Marseille (20/05/1993) declarado perdido para os dois (caso VA-OM); sem desconto de pontos
+- **1945/46 · Olympique Lyon:** Lyon OU (Lyon olympique universitaire); o Olympique Lyonnais nasceu em 1950 da seção de futebol do LOU e é contado como o mesmo clube
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 

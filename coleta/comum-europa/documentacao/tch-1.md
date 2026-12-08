@@ -6,7 +6,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 - **Edições:** 68, de 1925 a 1992/93.
 - **Jogos:** 11792; **gols:** 39183; **gols com autor:** 0 (0%); **cartões:** 0; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
-- **Clubes:** 66; **artilheiros:** 0 temporadas com artilheiro (0 linhas, com empates).
+- **Clubes:** 66; **artilheiros:** 67 temporadas com artilheiro (77 linhas, com empates).
 - **Classificação final:** 68 temporadas; **rodada a rodada:** 0 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1854 linhas, de 136 tabelas.
 - **Observação da competição:** Campeonato da Tchecoslováquia, de 1925 (primeiro título oficial) a 1992/93, com a liga do Protetorado da Boêmia e Morávia (Národní liga, 1938/39-1943/44). O outono de 1948 é edição não oficial. Não inclui o campeonato da Boêmia Central antes de 1925, o campeonato amador, 1944/45 (abandonado) nem a liga eslovaca da guerra. Depois de 1993: Campeonato Tcheco e Campeonato Eslovaco.
@@ -16,7 +16,8 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 **Fontes:**
 
 - Wikipédia (en): matriz de resultados de cada temporada (base dos jogos), tabela final (ordem oficial, punições);
-- RSSSF: tabelas finais (tsjslhist.html, casadas pela posição com as da Wikipédia), lista de campeões, final de 1945/46.
+- RSSSF: tabelas finais (tsjslhist.html, casadas pelos números com as da Wikipédia), lista de campeões, final de 1945/46;
+- Wikipédia (cs): artigo da liga, seção "Nejlepší střelci" (artilheiro e gols de cada temporada; não traz o outono de 1948).
 
 **Regras da importação:** (ver relatório)
 
@@ -111,7 +112,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Títulos:**
 
 - Sparta Praga: 21
-- Slavia Praga: 14
+- Slavia Praga: 13
 - Dukla Praga: 11
 - Slovan Bratislava: 8
 - Spartak Trnava: 5
@@ -122,6 +123,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Zbrojovka Brno: 1
 - Bohemians 1905: 1
 - Vítkovice: 1
+- Vencedores das edições não oficiais (fora da contagem): Slavia Praga 1
 
 **Rebaixamentos:** 157 no total; quem mais caiu: Viktoria Plzeň (9), Čechie Karlín (7), SK Libeň (6), Bohemians 1905 (6), Žilina (6).
 

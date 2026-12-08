@@ -8,7 +8,7 @@ Fontes (cada uma numa pasta de data/coleta/bel-1/):
   fd     football-data.co.uk, B1.csv de 1995/96 a 2025/26: placar, hora, árbitro, estatísticas e cartões por time.
   rsssf  RSSSF: tabelas finais de 1895/96 a 2007/08 (belghist.html), página de cada temporada depois,
          lista de campeões (belgchamp.html) e de artilheiros (belgtops.html).
-  wiki   Wikipédia em inglês: artigo de cada temporada (tabela final, punições), lista de campeões.
+  wiki   Wikipédia em inglês: artigo de cada temporada (tabela final, punições), lista de campeões e de artilheiros.
   espn   ESPN (liga bel.1): hora, estádio, público, gols e cartões com minuto, nas temporadas que ela cobre.
 
 Uso: python coleta/bel-1/baixar.py ogol esd fd rsssf wiki espn
@@ -68,7 +68,7 @@ def wiki() -> None:
     from wikipedia import wikitexto
     pasta = DADOS / "wikipedia"
     pasta.mkdir(parents=True, exist_ok=True)
-    titulos = [wiki_titulo(a) for a in TEMPORADAS] + ["List of Belgian football champions"]
+    titulos = [wiki_titulo(a) for a in TEMPORADAS] + ["List of Belgian football champions", "Belgian Pro League top scorers"]
     for t in titulos:
         arq = pasta / (t.replace("/", "_") + ".wiki")
         if arq.exists():

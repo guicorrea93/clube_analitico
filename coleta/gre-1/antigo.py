@@ -63,6 +63,13 @@ EXTRAS: dict[int, list[tuple]] = {
             "desempate pelo título, jogo extra; gol de Mesologgitis aos 46 minutos; no estádio do AEK (RSSSF)")],
 }
 GOLS_EXTRAS = {(1956, "1957-07-18"): [("Olympiacos", "Mesologgitis", 46)]}
+# datas pela Wikipédia grega, que cita os jornais da época (GRE1-005: em 1945/46 as fichas da inglesa estão deslocadas de
+# um jogo e põem o AEK com 2 jogos em 02/06/1946): (ano, mandante, visitante) -> data
+DATAS_EL = {(1945, "AEK Atenas", "Olympiacos"): "1946-06-06", (1945, "Aris Salônica", "Olympiacos"): "1946-06-16",
+            (1945, "Aris Salônica", "AEK Atenas"): "1946-06-23"}
+# ordem de clubes empatados pela Wikipédia grega, que fecha com os pontos dos jogos: ano -> (clubes na ordem, motivo)
+ORDEM_EL = {1957: (["Apollon Smyrnis", "Iraklis", "Ethnikos Piraeus"],
+                   "Wikipédia grega (a RSSSF dá 39 ao Apollon e o põe atrás do Ethnikos; os jogos dão 40; GRE1-007)")}
 # temporadas decididas em final de ida e volta (sem grupo): o campeão pela soma dos placares
 FINAIS = {1933, 1938, 1939}
 # punição que a tabela da RSSSF não deixa tirar sozinha (linha com erro de digitação): (ano, clube) -> pontos
@@ -400,6 +407,13 @@ def montar(tab: dict, nomes: dict, ocorr: dict) -> list[tuple]:
             ordem = [x["clube"] for x in sorted(tb, key=lambda x: x["posicao"])] if tb else sorted(calc, key=lambda c: -calc[c][6])
             fonte_cl = "RSSSF (tabela da fase nacional)"
             soma = calc
+        if a in ORDEM_EL:   # clubes reordenados nas mesmas posições que ocupam
+            fixos = ORDEM_EL[a][0]
+            pos = sorted(ordem.index(c) for c in fixos)
+            for i, c in zip(pos, fixos):
+                ordem[i] = c
+            fonte_cl += "; " + ORDEM_EL[a][1]
+            ocorr[a].append(f"ordem de {', '.join(fixos)}: {ORDEM_EL[a][1]}")
         if set(ordem) != cs:
             raise SystemExit(f"{T}: classificação da era antiga com outros clubes: {sorted(set(ordem) ^ cs)}")
         if ordem[0] != campeao:
@@ -417,6 +431,11 @@ def montar(tab: dict, nomes: dict, ocorr: dict) -> list[tuple]:
                                                                              if a in FINAIS and pos == 1 else "")})
 
         # ---- partidas e gols
+        for j in jogos:   # datas da Wikipédia grega (jornais da época) contra as fichas da inglesa
+            d_el = DATAS_EL.get((a, j["m"], j["v"]))
+            if d_el and d_el != j["data"]:
+                ocorr[a].append(f"{j['m']} x {j['v']}: data {d_el} pela Wikipédia grega (a ficha da inglesa dá {j['data']})")
+                j["data"] = d_el
         jogos.sort(key=lambda j: (j["fase"] == "Desempate", j["data"] or "9999", j["m"]))
         gols_ano = autor = 0
         for i, j in enumerate(jogos, 1):

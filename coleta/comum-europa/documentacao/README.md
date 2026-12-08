@@ -8,23 +8,23 @@ Regras de trabalho, ordem das pendências e como fazer uma liga nova: `coleta/co
 |---|---|---|---|---|---|---|---|---|
 | Campeonato Inglês | 127 (1888/89–2025/26) | 51330 | 25878 | 33166 | 65 | 226 / 1 | 0 | [eng-1](eng-1.md) |
 | Campeonato Espanhol | 95 (1928/29–2025/26) | 27716 | 25072 | 51662 | 63 | 180 / 11 | 0 | [esp-1](esp-1.md) |
-| Campeonato Italiano | 124 (1898–2025/26) | 34780 | 24598 | 43962 | 191 | 268 / 42 | 0 | [ita-1](ita-1.md) |
-| Campeonato Alemão | 124 (1902/03–2025/26) | 20303 | 56842 | 30251 | 194 | 181 / 7 | 0 | [ger-1](ger-1.md) |
-| Campeonato Francês | 88 (1932/33–2025/26) | 30466 | 22613 | 35434 | 77 | 153 / 21 | 0 | [fra-1](fra-1.md) |
-| Campeonato Português | 92 (1934/35–2025/26) | 20978 | 18958 | 30915 | 73 | 171 / 13 | 0 | [por-1](por-1.md) |
+| Campeonato Italiano | 124 (1898–2025/26) | 34771 | 24598 | 43962 | 191 | 269 / 41 | 0 | [ita-1](ita-1.md) |
+| Campeonato Alemão | 124 (1902/03–2025/26) | 20303 | 57523 | 30251 | 194 | 181 / 7 | 0 | [ger-1](ger-1.md) |
+| Campeonato Francês | 88 (1932/33–2025/26) | 30466 | 22613 | 35434 | 78 | 153 / 21 | 0 | [fra-1](fra-1.md) |
+| Campeonato Português | 92 (1934/35–2025/26) | 20978 | 19532 | 30915 | 73 | 171 / 13 | 0 | [por-1](por-1.md) |
 | Campeonato Holandês | 138 (1888/89–2025/26) | 21878 | 23019 | 24431 | 93 | 191 / 3 | 0 | [ned-1](ned-1.md) |
 | Campeonato Escocês | 129 (1890/91–2025/26) | 33076 | 14565 | 19812 | 46 | 197 / 60 | 0 | [sco-1](sco-1.md) |
 | Campeonato Belga | 123 (1895/96–2025/26) | 28712 | 12031 | 18167 | 81 | 185 / 83 | 0 | [bel-1](bel-1.md) |
 | Campeonato Turco | 97 (1924 (Şampiyonası)–2025/26) | 20971 | 13891 | 23395 | 168 | 128 / 29 | 0 | [tur-1](tur-1.md) |
-| Campeonato da Alemanha Oriental | 44 (1948–1990/91) | 8062 | 0 | 0 | 52 | 65 / 19 | 0 | [gdr-1](gdr-1.md) |
+| Campeonato da Alemanha Oriental | 44 (1948–1990/91) | 8067 | 0 | 0 | 52 | 66 / 18 | 0 | [gdr-1](gdr-1.md) |
 | Campeonato Grego | 90 (1927/28–2025/26) | 18689 | 8900 | 20025 | 69 | 164 / 31 | 0 | [gre-1](gre-1.md) |
 | Campeonato Tcheco | 33 (1993/94–2025/26) | 8234 | 7121 | 0 | 35 | 75 / 1 | 0 | [cze-1](cze-1.md) |
 | Campeonato Tchecoslovaco | 68 (1925–1992/93) | 11792 | 0 | 0 | 66 | 121 / 17 | 0 | [tch-1](tch-1.md) |
-| Campeonato Polonês | 98 (1921–2025/26) | 19667 | 0 | 0 | 103 | 139 / 73 | 0 | [pol-1](pol-1.md) |
-| Campeonato Norueguês | 80 (1937/38–2025) | 12368 | 14830 | 11950 | 128 | 116 / 4 | 0 | [nor-1](nor-1.md) |
-| Campeonato Dinamarquês | 112 (1912/13–2025/26) | 14016 | 11661 | 12026 | 72 | 166 / 13 | 0 | [den-1](den-1.md) |
-| Campeonato Cipriota | 86 (1934/35–2025/26) | 13465 | 231 | 0 | 46 | 126 / 39 | 0 | [cyp-1](cyp-1.md) |
-| Campeonato Suíço | 127 (1898/99–2025/26) | 21965 | 8232 | 12960 | 65 | 261 / 63 | 0 | [sui-1](sui-1.md) |
+| Campeonato Polonês | 98 (1921–2025/26) | 19667 | 0 | 0 | 103 | 139 / 74 | 0 | [pol-1](pol-1.md) |
+| Campeonato Norueguês | 80 (1937/38–2025) | 12368 | 14832 | 11952 | 128 | 116 / 4 | 0 | [nor-1](nor-1.md) |
+| Campeonato Dinamarquês | 112 (1912/13–2025/26) | 14016 | 11648 | 12026 | 75 | 170 / 9 | 0 | [den-1](den-1.md) |
+| Campeonato Cipriota | 86 (1934/35–2025/26) | 13465 | 231 | 0 | 46 | 128 / 37 | 0 | [cyp-1](cyp-1.md) |
+| Campeonato Suíço | 127 (1898/99–2025/26) | 21965 | 8232 | 12960 | 66 | 261 / 63 | 0 | [sui-1](sui-1.md) |
 | Campeonato Austríaco | 114 (1911/12–2025/26) | 18673 | 8349 | 12751 | 81 | 239 / 13 | 0 | [aut-1](aut-1.md) |
 
 ## Pendências de todas as ligas
@@ -39,7 +39,7 @@ Nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 - **eng-1:** Nomes de jogadores da ESPN: os casos em formato de documento (sobrenomes na frente) que repetem um jogador com o nome de jogo no mesmo clube e temporada foram trocados (coleta/comum-europa/nomes_jogadores.py, aplicado em todas as ligas; varredura de 24/11/2026). Os outros ~2 mil nomes de 3 palavras ou mais são quase todos nomes de verdade ("Kevin De Bruyne"); a ESPN não dá o código do jogador para conferir um a um.
 - **esp-1:** Autores dos gols e cartões antes de 2001/02: a RSSSF tem de 2000/01 em diante; antes, jogo a jogo (ficha do ogol).
 - **ita-1:** Autores dos gols e cartões antes de 2001/02: jogo a jogo (ficha do ogol).
-- **ita-1:** Era antiga (1898 a 1928/29, IT-017, em antigo.py): 29 edições pela Wikipédia em italiano. 713 jogos vêm só do Tabellone (sem data); 37 classificações de grupo diferem dos jogos (quase todas em 1 ou 2 gols, ou um jogo que o calendário não traz), listadas no relatório. A RSSSF (italhist98-25.html e ital24-29.html, em data/coleta/ita-1/rsssf-antigo/) só tem tabelas a partir de 1909/10; o próximo passo seria o Almanacco Illustrato.
+- **ita-1:** Era antiga (1898 a 1928/29, IT-017, em antigo.py): 29 edições pela Wikipédia em italiano. 138 jogos sem data: 124 vêm só do Tabellone (matriz, sem data) e 14 têm a data em branco, "???" ou "a tav." no calendário; em 1927/28 a Wikipédia dá "11 dic." a duas rodadas seguidas do Grupo B (9 clubes com 2 jogos no dia); 36 classificações de grupo diferem dos jogos (quase todas em 1 ou 2 gols, ou um jogo que o calendário não traz), listadas no relatório. A RSSSF (italhist98-25.html e ital24-29.html, em data/coleta/ita-1/rsssf-antigo/) só tem tabelas a partir de 1909/10; o próximo passo seria o Almanacco Illustrato.
 - **ita-1:** Era antiga: a classificação final de cada edição é montada (campeão do albo d'oro, depois a fase alcançada e a posição no grupo); não há classificação oficial além do campeão.
 - **ger-1:** Autores dos gols: RSSSF (1963/64-1998/99, só os jogos em que a soma fecha, cerca de 97%), ficha do ogol (1999/00, 2000/01 e os jogos em que a ESPN falta ou não fecha) e ESPN (2001/02+). Os jogos que nenhuma das três fecha ficam sem autor; cartões só pela ESPN.
 - **ger-1:** Era antiga (1902/03-1962/63, em antigo.py): entra só a fase final; as ligas regionais (Oberligen, Gauligen e as ligas de antes) ficam de fora (são outras competições, por região).
@@ -54,11 +54,15 @@ Nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 - **por-1:** Autores dos gols: RSSSF (1999/00-2005/06, onde a soma fecha), ficha do ogol (2001/02, que a RSSSF não traz, e os jogos em que a ESPN falta ou não fecha) e ESPN (2006/07+). Antes de 1999/00, nenhuma fonte em lote. Sem autor ficam 103 jogos de 2001/02 e 27 de 2010/11 (a ficha do ogol também não fecha).
 - **por-1:** Revisão PT-020: árbitro e público só jogo a jogo (transfermarkt, ~11 mil páginas, ou a ficha do ogol); o football-data de Portugal não traz árbitro.
 - **por-1:** Revisão PT-010: Belenenses x Sporting (1938/39) e os dois jogos do Académico do Porto em 04/02/1940 (1939/40) ficam com a data do ogol; o transfermarkt repete o ogol e não há terceira fonte (anotado em EXPLICACOES).
+- **ned-1:** Datas com 1 dia de diferença do transfermarkt (sábado x domingo) em 1975/76 (56 jogos), 1979/80 (cerca de 120), 1984/85 (95) e 1993/94 (83), com o mesmo placar: a base (engsoccerdata) concorda com o ogol ou com o football-data; sem uma 3ª fonte (jornais da época, Delpher), ficam as da base (NED1-004).
 - **ned-1:** Era antiga (1888/89-1955/56, em antigo.py): de 1888/89 a 1896/97 e nas temporadas sem a fase final legível na RSSSF, só o campeão e a tabela da Eerste Klasse, sem jogos; os jogos da fase final vêm da matriz da RSSSF, sem data (datados só em 1954/55 e 1955/56). As ligas regionais ficam de fora.
 - **ned-1:** Era antiga: tabelas da fase final que não fecham com os jogos por erro de digitação da RSSSF (1906/07, 1922/23, 1923/24); ficam anotadas no relatório.
 - **ned-1:** Autores dos gols e cartões antes de 2001/02: jogo a jogo (ficha do ogol).
 - **sco-1:** Autores dos gols e cartões antes da ESPN (2001/02): jogo a jogo (ficha do ogol).
 - **sco-1:** Rodada vazia até os anos 1930 em várias temporadas: não havia rodadas fixas (como no Inglês) e o ogol não traz.
+- **sco-1:** Datas: o ogol grava o ano "0000" nos jogos antigos; o ano sai da temporada, e os 86 sem dia nem mês vêm do fitbastats (2 de 1890/91 ficam sem data: Abercorn x Cowlairs e Cambuslang x Abercorn, clubes sem página lá).
+- **sco-1:** Três placares em que duas fontes concordam contra outras duas (1891/92, 1924/25, 1938/39): fica o do ogol até um jornal da época decidir (SCO1-007).
+- **sco-1:** 1938/39 (D-62): caem Queen's Park e Raith Rovers; St Johnstone, Ayr United, Albion Rovers e Arbroath só ficaram fora da Divisão A na reorganização de 1946.
 - **bel-1:** Antes de 1960/61: jogos só pela matriz da Wikipédia, sem data nem rodada (o ogol não tem); quando a soma não fecha com a tabela da RSSSF, a classificação final fica com os números publicados (observação na linha).
 - **bel-1:** 1898/99, 1899/00, 1901/02, 1902/03 e 1903/04 (grupos): só as tabelas da RSSSF e os jogos finais e de desempate; sem os jogos dos grupos e sem classificação oficial além do campeão e do torneio final.
 - **bel-1:** Autores dos gols e cartões: só com a ESPN (2006/07+), que não tem lances de 2011/12 a 2014/15 nem dos play-offs; antes e nesses anos, jogo a jogo (ficha do ogol).
@@ -70,7 +74,10 @@ Nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 - **tur-1:** Placares do ogol que só a matriz da Wikipédia contesta nas temporadas antigas (sem football-data nem engsoccerdata antes de 1994/95): ficam os do ogol, que fecham com as tabelas.
 - **gdr-1:** Autores dos gols, público e estádio dos jogos da Oberliga: a RSSSF traz só o placar; fonte possível: as fichas do weltfussball.de ou o arquivo do jornal Neues Deutschland, jogo a jogo.
 - **gdr-1:** 1948 e 1949: só a fase final (mata-mata entre os campeões estaduais); os campeonatos estaduais ficam de fora.
-- **gdr-1:** Punições de pontos que só a tabela da RSSSF traz (1966/67, 1967/68, 1973/74, 1990/91): os pontos oficiais vão para a classificação e a diferença para ajuste_pontos; o motivo de cada uma não está nas fontes.
+- **gdr-1:** Punições de pontos (1961/62 Erzgebirge Aue, 1967/68 Vorwärts Frankfurt/Oder, 1973/74 Stahl Riesa): só quando a RSSSF e a Wikipédia concordam, ou com a fonte em PUNICOES (GDR1-002); o motivo de cada uma não está nas fontes.
+- **gdr-1:** Datas: 1949/50 sem datas (a RSSSF não dá) e a rodada 16 de 1971/72 sem a linha de data; as outras rodadas pela linha de data da RSSSF, nunca com a data da rodada anterior (GDR1-001).
+- **gdr-1:** Jogos extras fora da tabela (GDR1-003): desempates de 1949/50 (12º lugar), 1950/51 e 1952/53 (título) e o play-off do rebaixamento de 1983/84 (sem data na RSSSF).
+- **gdr-1:** Escudos: o ogol não tem a DDR-Oberliga num endereço achável; os escudos dos clubes da RDA ficam para o agente 1 (páginas da Wikipédia; CL4-036).
 - **gre-1:** 1959/60 a 1992/93: jogos sem data nem rodada (só a matriz da RSSSF e a da Wikipédia; o ogol não tem esses jogos). Rodadas de 1994/95 a 1996/97: o ogol não traz.
 - **gre-1:** Era antiga (1927/28-1958/59, em antigo.py): só a fase nacional entre os campeões regionais; as ligas regionais, a fase semifinal de 1955/56 e as eliminatórias inter-regionais ficam de fora. Datas só nas finais e em 1929/30 e 1945/46.
 - **gre-1:** Era antiga: em 1954/55 e 1955/56 as tabelas da RSSSF e da Wikipédia concordam entre si e não fecham com nenhuma matriz (diferenças de 1 a 4 gols); só o jornal da época decidiria.
@@ -83,15 +90,16 @@ Nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 - **tch-1:** Sem datas, rodadas, autores dos gols, cartões e público: a base é a matriz da Wikipédia (en); o ogol, a ESPN e o football-data não têm esta liga.
 - **tch-1:** 10 temporadas em que a matriz da Wikipédia não fecha com as tabelas (que concordam entre si): a classificação fica com os números publicados; só um jornal da época diria qual jogo está errado.
 - **tch-1:** Fora do escopo (decisão do Guilherme, 25/11/2026): Boêmia Central antes de 1925, campeonato amador, 1944/45 e liga eslovaca da guerra.
-- **pol-1:** Sem datas e rodadas de 1921 a 1962 (só as matrizes de resultados da Wikipédia e da RSSSF, fora as fichas das finais e do mata-mata de 1946); sem autores dos gols, cartões e público em toda a liga (sem ESPN; o football-data não traz cartões da Polônia).
+- **pol-1:** Sem datas de 1921 a 1926, 1946 e 1947 e sem rodadas até 1962 (só as matrizes de resultados da Wikipédia e da RSSSF, fora as fichas das finais e do mata-mata de 1946); de 1927 em diante, data, hora e público do 90minut (até 2005/06 a data dele vale sobre a do ogol: POL1-003, POL1-004). Sem autores dos gols e cartões em toda a liga (sem ESPN; o football-data não traz cartões da Polônia).
+- **pol-1:** Artilheiros de 1932, 1934, 1950 e 1981/82: a RSSSF e a Wikipédia polonesa divergem em 1 gol, sem 3ª fonte (o 90minut não tem a lista dessas temporadas); fica a RSSSF.
 - **pol-1:** Grupo final de 1926 sem os jogos em nenhuma fonte (RSSSF, Wikipédia em inglês e em polonês): fica a tabela publicada.
 - **pol-1:** 9 temporadas antigas em que a matriz não fecha com as tabelas (que concordam entre si): a classificação fica com os números publicados.
 - **pol-1:** Fora do escopo (decisão do Guilherme, 25/11/2026): 1920 (abandonado), 1924 (não disputado), 1939 (interrompido) e as ligas municipais da guerra; os jogos de acesso contra a 2ª divisão.
 - **nor-1:** Norgesserien (1937/38, 1938/39, 1947/48): só um grupo por temporada tem os jogos (Distrito V, grupo B, na Wikipédia em norueguês); os outros ficam com a tabela publicada.
 - **nor-1:** Sem datas e rodadas até 1960/61 (só matrizes e tabelas do mata-mata). Autores dos gols e cartões só com a ESPN (2008-2025) e, para os gols, com as páginas da RSSSF (1999-2003 e 2005); antes, nenhuma fonte em lote.
 - **nor-1:** Fora do escopo (decisão do Guilherme, 25/11/2026): Prøveligaen de 1914-16, 1939/40 (interrompida) e a copa (fase 2); 2026 entra quando a temporada terminar.
-- **den-1:** Sem os jogos das ligas de Copenhague (até 1927), da liga de 1928/29 a 1939/40 e das séries da guerra: só as tabelas (Wikipédia e RSSSF); o banco Haslund não é baixável em lote. 1928/29 só pela RSSSF (a Wikipédia não tem o artigo).
-- **den-1:** Sem datas e rodadas até 1990; autores dos gols e cartões só com a ESPN (desde 2006/07; quase sem lances de 2011/12 a 2013/14) e, para os gols, com as páginas da RSSSF.
+- **den-1:** Sem os jogos das ligas de Copenhague (até 1927), da liga de 1928/29 a 1939/40 e das séries da guerra: só as tabelas (Wikipédia e RSSSF). 1928/29 só pela RSSSF (a Wikipédia não tem o artigo).
+- **den-1:** Sem datas até 1944/45 e sem rodadas até 1990; de 1945/46 a 1990, data (e público, nos primeiros anos) do haslund.info quando o placar é o mesmo da matriz da Wikipédia (27 jogos sem data; em 1990 as linhas do AGF e do B 1903 no haslund têm outros placares). Autores dos gols e cartões só com a ESPN (desde 2006/07; quase sem lances de 2011/12 a 2013/14) e, para os gols, com as páginas da RSSSF.
 - **den-1:** Fora do escopo (decisão do Guilherme, 25/11/2026): Copenhague de 1889 a 1912, 1914/15 (suspenso), 1927/28 (sem campeão) e 2026/27 (em andamento).
 - **cyp-1:** Sem autores dos gols e cartões: nenhuma fonte em lote cobre Chipre (sem ESPN e sem football-data). Sem datas e rodadas até 1995/96 (só a matriz da Wikipédia).
 - **cyp-1:** Matrizes antigas incompletas (anos 1930 a 1950 e algumas depois): a classificação fica com os números publicados quando a matriz não fecha (observação na linha).
@@ -108,13 +116,15 @@ Nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
 Decisões da coleta que a revisão confere.
 
-- **ita-1:** Era antiga: as 37 classificações de grupo que diferem dos jogos e a identidade dos clubes antigos (clubes_ita.py, _ANTIGOS).
+- **ita-1:** Era antiga: as 36 classificações de grupo que diferem dos jogos e a identidade dos clubes antigos (clubes_ita.py, _ANTIGOS).
 - **ita-1:** Era antiga (revisão de 03/12/2026): vice = o finalista derrotado quando a última fase do campeão é uma final (1901 Genoa, 1902 Milan, 1921/22 CCI Fortitudo, 1923/24 Savoia; RC4-004); mando invertido no jogo de volta do calendário da it.wiki (RC4-005); finais em tabela simples lidas (1921/22, 1923/24 a 1925/26).
+- **ita-1:** Era antiga (revisão de 03/12/2026, 2ª parte): datas com "&nbsp;" e "1° apr." lidas, cada data só pelas linhas do rowspan e linhas de tabela escritas em várias linhas de texto juntadas (713 jogos sem data caem para 138; RC4-007); o calendário de um lado só (data, jogo, placar) é o jogo como escrito, sem inverter o mando (128 jogos de 1921/22 CCI, 1922/23 e 1924/25 voltam ao mando certo); 1912/13: os 6 jogos das seções que o regulamento manteve no grupo final ficam uma vez só (RC4-006) e o "Verona" da tabela é o Hellas de 1907; 1909: fichas lidas antes do calendário não duplicam o jogo; fases em português e na ordem das datas (RC4-008).
 - **ned-1:** Identidade de clubes em fusões (GVAV x FC Groningen, SC Enschede x FC Twente, Rapid JC x Roda JC, Alkmaar '54 x AZ, BVV x FC Den Bosch): separados como clubes diferentes, contra o ogol, que junta alguns na ficha do sucessor.
 - **ned-1:** Decisão D-40 (04/12/2026; NED1-001): 1892/93 para o Koninklijke HFC e 1896/97 para o RAP, como o voetbalarchieven.nl; 1888/89 e 1889/90 seguem sem campeão.
 - **sco-1:** Temporadas em que as duas tabelas publicadas erram em clubes diferentes: o ogol fecha com uma delas em cada clube; conferir com uma terceira fonte (jornais da época, fitbastats.com, statto.com).
 - **tur-1:** Kayseri: o Kayserispor de 1966 a 2004 está como Kayseri Erciyesspor (troca de nomes de 2004, como na Wikipédia); o ogol e boa parte da imprensa contam a história no Kayserispor de hoje.
 - **gdr-1:** Identidade dos clubes (coleta/comum-europa/clubes_gdr.py), sobretudo Chemie Leipzig, e o título de 1952/53 (Dynamo Dresden, como a RSSSF); as 19 tabelas que diferem dos jogos.
+- **gdr-1:** Decisões de 04/12/2026: mudança de cidade imposta pelo regime = o mesmo clube (D-29 a e c: Empor Lauter/Hansa Rostock, Vorwärts Leipzig/Berlim/Frankfurt); SG Planitz e Planitzer SC no FSV Zwickau (D-64 e); Waggonbau/Motor Dessau no Dessau 05, e o SG Friedrichstadt à parte do Dresdner SC (D-64 f); o SC Lokomotive Leipzig (1954-1963) no VfB Leipzig, e não no Chemie Leipzig, como a Wikipédia en (D-64 g; a alemã liga ao Chemie).
 - **gre-1:** 1959/60 a 1992/93: onde a matriz da RSSSF e a da Wikipédia discordam, ficou o placar que fecha com as duas tabelas publicadas (a maioria é da Wikipédia; trocas jogo a jogo e em pares, anotadas no relatório e na observação do jogo).
 - **gre-1:** Era antiga: o mesmo critério na fase nacional (1930/31, 1931/32, 1953/54, 1956/57, 1957/58, 1958/59 com trocas).
 - **gre-1:** Identidade: Chalkidona em 2004/05 (o ogol põe no Atromitos, que absorveu o clube em 2005); Rodos x AE Rodos e AO Kerkyra x PAE Kerkyra separados como na Wikipédia; Megas Alexandros (1959/60) como Pierikos.
@@ -130,7 +140,7 @@ Decisões da coleta que a revisão confere.
 - **nor-1:** Identidade: clube e departamento de futebol com artigos separados na Wikipédia como um clube só (Vålerengens IF e Vålerenga Fotball, como a RSSSF; Mjøndalen, Sogndal, Ranheim, Strømsgodset, Kongsvinger, Lyn); refundados à parte (Sarpsborg FK x Sarpsborg 08, Kristiansund FK x BK, Sandefjord BK x Sandefjord Fotball, que o ogol junta num código).
 - **nor-1:** Norgesserien: classificação pelo mata-mata e depois pela posição no grupo, com os números da tabela do grupo; jogos extras do mata-mata sem o mando (a Wikipédia não diz).
 - **nor-1:** 1987: o vencedor dos pênaltis de Molde x Lillestrøm (0-0) saiu da contagem da tabela da Wikipédia (o placar dos pênaltis não está nas fontes).
-- **den-1:** Identidade: KB, B 1903 e FC København separados (como a RSSSF); pelos links, Horsens fS = AC Horsens, Farum = Nordsjælland, Haderslev = SønderjyskE, B 1901 = Nykøbing FC, Helsingør IF = FC Helsingør; em 1976 a matriz da Wikipédia liga o Randers Freja ao Randers FC (fica o Freja, pela tabela); o BK Viktoria de 1928/29 sem cidade confirmada.
+- **den-1:** Identidade: KB, B 1903 e FC København separados (como a RSSSF); pelos links, Farum = Nordsjælland; o clube de base fica separado da 'overbygning' que o sucedeu (D-64 c): B 1901 e Nykøbing FC, Horsens fS e AC Horsens, Haderslev FK e SønderjyskE, Helsingør IF e FC Helsingør; em 1976 a matriz da Wikipédia liga o Randers Freja ao Randers FC (fica o Freja, pela tabela); o BK Viktoria de 1928/29 sem cidade confirmada.
 - **den-1:** Antes de 1945: ordem pela final e pelo mata-mata, depois pela tabela; números da tabela mais os do mata-mata.
 - **den-1:** Superliga com grupos (1991/92-1994/95 e desde 2016/17): fase regular pelo primeiro encontro de cada par (o ogol não numera as rodadas); 2016/17 completado pelo football-data nos grupos de classificação; do 7º ao 14º de 2016/17 a 2019/20 pela fase regular.
 - **cyp-1:** Pontos 3-2-1 de 1960/61 a 1969/70, como a RSSSF anota (a Wikipédia calcula com 2-1-0).

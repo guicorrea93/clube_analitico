@@ -24,6 +24,7 @@ import html
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta
 from pathlib import Path
@@ -111,7 +112,13 @@ TABELA_OFICIAL = {(1995, "Eendracht Aalst"): "perdeu por 0-5, só para ele, os j
 # código da matriz da Wikipédia com o nome errado no próprio artigo: ano -> {código: clube}
 MATRIZ_CODIGOS = {1948: {"KVM": "KV Mechelen", "RCM": "Racing Mechelen"}}
 # nome do artilheiro sem o acento na página da RSSSF
-NOMES_ARTILHEIRO = {"Ren Thirifays": "René Thirifays"}
+NOMES_ARTILHEIRO = {"Ren Thirifays": "René Thirifays",
+                    # BEL1-005: grafia da Wikipédia
+                    "Attila Ladinsky": "Attila Ladinszky", "Hans Postumus": "Hans Posthumus",
+                    "Arnor Gudjohson": "Arnór Guðjohnsen", "Ole Martin Aarst": "Ole Martin Årst",
+                    "Albert De Hert": "Albert Dehert"}
+# clube da lista de artilheiros da Wikipédia (o nome da época) -> cadastro
+CLUBE_WIKI_ART = {"RC Gent": "Racing Gent", "RCFC Montegnée": "Montegnée", "White Star WAC": "RWD Molenbeek"}
 # ajuste de pontos da tabela da Wikipédia que não vale
 IGNORAR_AJUSTE = {(1970, "Sint-Truiden")}
 # clube que saiu no meio da temporada, com os jogos anulados: fica no fim da classificação, zerado (como nas tabelas da
@@ -453,7 +460,9 @@ def temporada_grupos(a: int, rs_hist: dict, camp: dict, tab, nomes, ocorr) -> tu
                 "clube": clubes.exibicao(c), "jogos": x["jogos"], "vitorias": x["vitorias"], "empates": x["empates"],
                 "derrotas": x["derrotas"], "gols_pro": x["gols_pro"], "gols_contra": x["gols_contra"], "pontos": x["pontos"],
                 "fonte": url})
-    for p in extras:   # os jogos finais e de desempate entram na soma
+    for p in extras:   # os jogos finais entram na soma; os de desempate ficam fora (BEL1-002, plano de coleta 2.2)
+        if p["fase"] == "Desempate":
+            continue
         for c, gp, gc in ((p["m"], p["gm"], p["gv"]), (p["v"], p["gv"], p["gm"])):
             x = soma[c]
             x[0] += 1; x[4] += gp; x[5] += gc
@@ -491,7 +500,8 @@ def temporada_grupos(a: int, rs_hist: dict, camp: dict, tab, nomes, ocorr) -> tu
             "derrotas": d_, "gols_pro": gp, "gols_contra": gc, "pontos": p, "ajuste_pontos": 0,
             "situacao": "campeao" if c == campeao else None,
             "fonte": "RSSSF (torneio final ou final; depois a posição no grupo)",
-            "observacao": "soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação "
+            "observacao": "soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há "
+                          "classificação "
                           "oficial além do campeão" + (" e da ordem do torneio final" if final_tour else " e do vice")})
     n = len(ordem)
     formato = ("dois grupos (A e B) e torneio final entre os melhores" if final_tour else
@@ -863,7 +873,7 @@ def main() -> None:
                     ordem_final.remove(camp_d)
                     ordem_final.insert(0, camp_d)
                     fonte_final = fonte_ordem + "; campeão pelo desempate"
-        total = calcular(jogos, pv)
+        total = calcular([j for j in jogos if j["fase"] != "Desempate"], pv)   # o desempate fica fora (BEL1-002)
         prox = next((b for b in TEMPORADAS if b > a), None)
         if prox is not None:
             prox_clubes = (rebaixados_m.clubes_pelos_jogos(ogol[prox]) if prox >= OGOL_DESDE else None)
@@ -896,7 +906,11 @@ def main() -> None:
                        if f_ == "Play-off do título" else f"pontos do {f_.lower()}: {aj_} de partida mais os do play-off")
             else:
                 pts = ref[c][6] + ajuste.get(c, 0)
-                obs = None
+                # BEL1-006: os jogos do play-off da Europa League entram nos números, mas não nos pontos da classificação
+                obs = ("pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+                       if j_ > ref[c][0] else None)
+                if obs and ajuste.get(c):
+                    obs += f"; punição de {ajuste[c]:+d} pontos"
                 fonte_pub, pub = numeros_pub.get(c, (None, None))
                 if (a, c) in TABELA_OFICIAL and publicadas:
                     fonte_pub, _, linhas_pub, _ = publicadas[0]
@@ -1073,7 +1087,83 @@ def artilheiros(ocorr) -> list[dict]:
                     "gols": gols, "fonte": "RSSSF (tablesb/belgtops.html)"})
         if c is None:
             ocorr[ano].append(f"artilheiro com clube sem cadastro ou sem clube na lista: {nome} ({clube_txt})")
+    juntar_artilheiros_wiki(res, ocorr)
     return res
+
+
+FONTE_WIKI_ART = "Wikipédia (en), Belgian Pro League top scorers"
+# artilheiro trocado pela Wikipédia: ano -> motivo
+TROCA_ARTILHEIRO = {
+    1951: "em 2011 um torcedor mostrou que Jozef Mannaerts (KRC Mechelen) fez mais gols que Rik Coppens, e o título de "
+          "artilheiro mudou de mãos (sporza.be, 06/12/2011, citado na Wikipédia); a RSSSF ainda dá Rik Coppens 23",
+}
+
+
+def artilheiros_wiki() -> dict[int, list[dict]]:
+    """Wikipédia en, "Belgian Pro League top scorers": uma linha por artilheiro (temporada, {{sortname|Nome|Sobrenome}},
+    nacionalidade, clube, gols ou "?"); o empatado vem em outra linha, com a mesma temporada."""
+    txt = (DADOS / "wikipedia" / "Belgian Pro League top scorers.wiki").read_text(encoding="utf-8")
+    tabela = txt[txt.index("|+Belgian Pro League top scorers"):]
+    res, ano = defaultdict(list), None
+    for linha in tabela.split("\n|-")[1:]:
+        cels = [c.strip() for c in re.split(r"\n[|!]", "\n" + linha.strip())[1:]]
+        if not cels:
+            continue
+        a = re.match(r"\[\[(\d{4})[–-]", cels[0].split("|", 1)[-1].strip()) or re.match(r"\[\[(\d{4})[–-]", cels[0])
+        if a:
+            ano, cels = int(a.group(1)), cels[1:]
+        nome = re.search(r"\{\{sortname\|([^|}]*)\|([^|}]*)", cels[0]) if cels else None
+        gols = re.match(r"(?:style=\"[^\"]*\"\|)?\s*(\d+|\?)", cels[-1]) if cels else None
+        if ano is None or not nome or not gols:
+            continue
+        clube = re.findall(r"\[\[([^\]|]+)(?:\|([^\]]*))?\]\]", cels[-2])
+        res[ano].append({"jogador": f"{nome.group(1)} {nome.group(2)}".strip(),
+                         "clube_txt": (clube[-1][1] or clube[-1][0]) if clube else None,
+                         "gols": int(gols.group(1)) if gols.group(1).isdigit() else None})
+    return res
+
+
+def juntar_artilheiros_wiki(res: list[dict], ocorr) -> None:
+    """BEL1-005: a lista da Wikipédia completa as temporadas que a RSSSF não tem (antes de 1945/46, 1976/77, 2014/15) e
+    dá a grafia dos nomes; quando os gols divergem fica a RSSSF (a Wikipédia conta, em parte, os gols dos play-offs)."""
+    wk = artilheiros_wiki()
+    def chave(n: str) -> str:
+        return unicodedata.normalize("NFKD", n).encode("ascii", "ignore").decode().lower().split()[-1][:5]
+    tem = {x["temporada"] for x in res}
+    for ano, lst in sorted(wk.items()):
+        if ano not in TEMPORADAS:
+            continue
+        T = temporada(ano)
+        if ano in TROCA_ARTILHEIRO:
+            res[:] = [r for r in res if r["temporada"] != T]
+            tem.discard(T)
+            ocorr[ano].append(f"artilheiro pela Wikipédia: {TROCA_ARTILHEIRO[ano]}")
+        if T not in tem:
+            for x in lst:
+                c = CLUBE_WIKI_ART.get(x["clube_txt"]) or (clubes.esd(x["clube_txt"], ano) if x["clube_txt"] else None)
+                res.append({"temporada": T, "jogador": x["jogador"], "clube": clubes.exibicao(c) if c else None,
+                            "gols": x["gols"], "fonte": FONTE_WIKI_ART})
+                if c is None:
+                    ocorr[ano].append(f"artilheiro da Wikipédia com clube sem cadastro: {x['jogador']} ({x['clube_txt']})")
+            ocorr[ano].append("artilharia só na Wikipédia (a RSSSF não tem a temporada): "
+                              + ", ".join(f"{x['jogador']} {x['gols'] if x['gols'] is not None else '?'}" for x in lst))
+            continue
+        usados = set()
+        for r in (r for r in res if r["temporada"] == T):
+            x = next((x for x in lst if chave(x["jogador"]) == chave(r["jogador"])), None)
+            if x is not None:
+                usados.add(x["jogador"])
+            if x is None:
+                ocorr[ano].append(f"artilheiro da RSSSF que a Wikipédia não traz: {r['jogador']} {r['gols']} (Wikipédia: "
+                                  + ", ".join(f"{y['jogador']} {y['gols']}" for y in lst) + ")")
+                continue
+            r["jogador"] = x["jogador"]
+            r["fonte"] += f" + {FONTE_WIKI_ART}"
+            if x["gols"] is not None and x["gols"] != r["gols"]:
+                ocorr[ano].append(f"gols do artilheiro {r['jogador']}: RSSSF {r['gols']}, Wikipédia {x['gols']} (fica a RSSSF)")
+        for x in lst:
+            if x["jogador"] not in usados and any(r["temporada"] == T for r in res):
+                ocorr[ano].append(f"artilheiro só na Wikipédia (fora do pacote): {x['jogador']} {x['gols']}")
 
 
 def relatorio(linhas, ocorr, tab, mapa_espn, criterios) -> None:

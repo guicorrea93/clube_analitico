@@ -18,7 +18,7 @@ import re
 
 MESES = {"gen": 1, "feb": 2, "mar": 3, "apr": 4, "mag": 5, "giu": 6, "lug": 7, "ago": 8, "set": 9, "ott": 10, "nov": 11,
          "dic": 12}
-DATA = re.compile(r"(\d{1,2})\s*º?\s*(gen|feb|mar|apr|mag|giu|lug|ago|set|ott|nov|dic)[a-z]*\.?", re.I)
+DATA = re.compile(r"(\d{1,2})\s*[º°]?\s*(gen|feb|mar|apr|mag|giu|lug|ago|set|ott|nov|dic)[a-z]*\.?", re.I)
 PLACAR = re.compile(r"^(\d+)\s*[-–]\s*(\d+)(.*)$")
 
 
@@ -52,8 +52,9 @@ def notas_em_marcas(corpo: str) -> str:
 
 
 def limpar(s: str) -> str:
-    """Texto visível de uma célula: tira refs, negrito, links e modelos de formatação."""
-    s = re.sub(r"⟦[^⟧]*⟧", "", sem_refs(s))
+    """Texto visível de uma célula: tira refs, negrito, links e modelos de formatação. O &nbsp; vira espaço ("4&nbsp;ott.":
+    RC4-007, as datas de 1909/10 a 1924/25 vinham vazias)."""
+    s = re.sub(r"⟦[^⟧]*⟧", "", sem_refs(s.replace("&nbsp;", " ")))
     s = re.sub(r"\{\{(?:Calcio|Bandiera|simbolo|Sfondo)[^{}]*\}\}", lambda m: _modelo(m.group(0)), s)
     s = re.sub(r"\{\{[^{}]*\}\}", "", s)
     s = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", s)
@@ -94,8 +95,9 @@ def data_iso(d: str, ano_ini: int, ano_fim: int) -> str | None:
     return f"{ano:04d}-{mes:02d}-{int(m.group(1)):02d}"
 
 
-def _celulas(linha: str) -> list[str]:
-    """Células de uma linha de tabela wiki ("| a || b || c"), sem os atributos ("bgcolor=... | 24 ott.")."""
+def _celulas(linha: str, attrs: list | None = None) -> list[str]:
+    """Células de uma linha de tabela wiki ("| a || b || c"), sem os atributos ("bgcolor=... | 24 ott."); com `attrs`,
+    guarda nela o texto dos atributos de cada célula ("rowspan=3 bgcolor=...")."""
     linha = linha.strip()
     if linha.startswith("||"):   # primeira célula vazia
         linha = linha[2:]
@@ -103,9 +105,12 @@ def _celulas(linha: str) -> list[str]:
         linha = linha[1:]
     res = []
     for c in sem_refs(linha).split("||"):
+        at = ""
         if "|" in c and not re.search(r"\[\[[^\]]*\|", c) and re.match(r"^\s*[\w-]+\s*=", c):
-            c = c.rsplit("|", 1)[1]
+            at, c = c.rsplit("|", 1)
         res.append(c.strip())
+        if attrs is not None:
+            attrs.append(at)
     return res
 
 
@@ -116,12 +121,45 @@ def _placar(c: str) -> tuple[int, int, str] | None:
     return int(x.group(1)), int(x.group(2)), x.group(3).strip()
 
 
+def _linhas_tabela(corpo: str) -> list[str]:
+    """Junta numa linha só as células de cada linha de tabela que o artigo escreve em várias linhas de texto (entre dois
+    "|-"): "| rowspan=2 |1 mag." numa linha e "|4-2 || Milan-Genoa ||0-2" na seguinte, ou a data da volta numa linha
+    depois do jogo ("|25 feb."). As linhas de abertura e fecho ({|, |-, |}) ficam como estão."""
+    res, atual = [], []
+    for l in corpo.split("\n"):
+        t = l.strip()
+        if t.startswith(("{|", "|-", "|}")):
+            if atual:
+                res.append("|" + " || ".join(atual))
+                atual = []
+            res.append(t)
+        elif t.startswith("|") and not t.startswith("|+"):
+            atual.append(t[1:].strip())
+        else:
+            if atual:
+                res.append("|" + " || ".join(atual))
+                atual = []
+            res.append(l)
+    if atual:
+        res.append("|" + " || ".join(atual))
+    return res
+
+
 def calendario(corpo: str, ano_ini: int, ano_fim: int) -> list[dict]:
     """Jogos de um "Calendario": [{data, rodada, casa_fora ("A-B" como escrito), gm, gv, nota}]."""
     res = []
     ida = volta = None
+    # a data vale pelas linhas do rowspan da célula (RC4-007): a de um jogo adiado (sem rowspan) só na linha dela; sem
+    # célula de data e sem rowspan em curso, a data fica desconhecida
     d_ida = d_volta = None
-    for linha in notas_em_marcas(corpo).split("\n"):
+    resta_ida = resta_volta = 0
+    for linha in _linhas_tabela(notas_em_marcas(corpo)):
+        if linha.strip().startswith("{|"):   # tabela nova = rodada nova: a data não passa de uma rodada para outra
+            d_ida = d_volta = None
+            resta_ida = resta_volta = 0
+        if linha.strip().startswith("|") and not linha.strip().startswith(("|-", "|}", "|+")):   # uma linha da tabela
+            resta_ida -= 1
+            resta_volta -= 1
         cab = re.findall(r"(andata|ritorno)\s*\((\d+)\s*ª?\)", linha, re.I)
         if cab:
             for tipo, n in cab:
@@ -135,7 +173,8 @@ def calendario(corpo: str, ano_ini: int, ano_fim: int) -> list[dict]:
         g = re.search(r"'''\s*(?:\d+)?\s*([A-Za-zàèéìòù]+ giornata|Giornata \d+)\s*'''", linha)
         if not linha.strip().startswith("|") or linha.strip().startswith(("|-", "|}", "{|", "|+")) or "||" not in linha:
             continue
-        cels = _celulas(linha)
+        attrs: list[str] = []
+        cels = _celulas(linha, attrs)
         idx_time = next((i for i, c in enumerate(cels) if re.search(r"[A-Za-zÀ-ÿ].*[-–].*[A-Za-zÀ-ÿ]", limpar(c))
                          and not DATA.fullmatch(limpar(c)) and not re.search(r"riposa", c, re.I)), None)
         if idx_time is None:
@@ -145,16 +184,27 @@ def calendario(corpo: str, ano_ini: int, ano_fim: int) -> list[dict]:
         dir_ = next((p for i, p in placares[idx_time + 1:] if p), None)
         for i, c in enumerate(cels):
             if DATA.search(limpar(c)) and not _placar(c):
+                rs = re.search(r'rowspan\s*=\s*"?(\d+)', attrs[i])
                 if i < idx_time:
-                    d_ida = data_iso(limpar(c), ano_ini, ano_fim)
+                    d_ida, resta_ida = data_iso(limpar(c), ano_ini, ano_fim), (int(rs.group(1)) if rs else 1) - 1
                 else:
-                    d_volta = data_iso(limpar(c), ano_ini, ano_fim)
+                    d_volta, resta_volta = data_iso(limpar(c), ano_ini, ano_fim), (int(rs.group(1)) if rs else 1) - 1
+        di = d_ida if resta_ida >= 0 else None
+        dv = d_volta if resta_volta >= 0 else None
         times = limpar(cels[idx_time])
         nota = " ".join(limpar(x) for x in re.findall(r"⟦([^⟧]*)⟧", linha) if x.strip())
+        # calendário de um lado só ("| 6 nov. || Juventus Audax-Vittoria || 4-0"): antes do jogo só a data, depois só o
+        # placar; é o jogo como escrito (mandante à esquerda), com a data da esquerda, e não a volta (RC4-007)
+        antes = [limpar(c) for c in cels[:idx_time]]
+        if esq is None and dir_ and (not antes or (len(antes) == 1 and (DATA.search(antes[0]) or re.fullmatch(r"\?+", antes[0])))):
+            if antes and not DATA.search(antes[0]):   # "???": data desconhecida
+                di = None
+            res.append({"data": di, "rodada": ida, "casa_fora": times, "placar": dir_, "lado": "unico", "nota": nota})
+            continue
         if esq or not dir_:
-            res.append({"data": d_ida, "rodada": ida, "casa_fora": times, "placar": esq, "lado": "ida", "nota": nota})
+            res.append({"data": di, "rodada": ida, "casa_fora": times, "placar": esq, "lado": "ida", "nota": nota})
         if dir_:
-            res.append({"data": d_volta, "rodada": volta, "casa_fora": times, "placar": dir_, "lado": "volta", "nota": nota})
+            res.append({"data": dv, "rodada": volta, "casa_fora": times, "placar": dir_, "lado": "volta", "nota": nota})
     return res
 
 

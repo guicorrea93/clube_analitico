@@ -60,6 +60,11 @@ ORDEM_FASES = {"Fase regional": 0, "Grupos": 0, "Liga": 0, "Fase regular": 0, "G
 CORRIGE_OGOL: dict[str, tuple] = {
     "445008": ("2009-03-11", 1, 0, "o ogol repete o Aarau 0-3 Grasshopper de 28/02/2009 com outro código; o jogo da 18ª "
                                    "rodada foi em 11/03/2009, 1-0 (RSSSF e matriz da Wikipédia)"),
+    # SUI1-003: o ogol grava a data marcada, não a do jogo adiado (RSSSF e transfermarkt)
+    "180775": ("2005-04-06", 2, 3, "o ogol dá 02/03/2005, a data marcada; adiado para 06/04/2005 (RSSSF e transfermarkt)"),
+    "180776": ("2005-04-06", 4, 0, "o ogol dá 02/03/2005, a data marcada; adiado para 06/04/2005 (RSSSF e transfermarkt)"),
+    "180778": ("2005-04-06", 0, 1, "o ogol dá 02/03/2005, a data marcada; adiado para 06/04/2005 (RSSSF e transfermarkt)"),
+    "3578763": ("2014-10-05", 3, 1, "o ogol dá 01/03/2015, a data do jogo da 22ª rodada; 05/10/2014 pelo transfermarkt"),
 }
 COMPLETA_FD: set = set()
 # 1967/68: Zürich, Grasshopper e Lugano empataram no 1º lugar e decidiram o título num triangular (tabela da Wikipédia)
@@ -94,6 +99,13 @@ DECIDIDOS: dict[tuple, tuple] = {
                                                            "para o St. Gallen (RSSSF; em campo, 0-1)"),
 }
 NAO_REBAIXADOS: dict[tuple, str] = {}
+# observação da edição (SUI1-005: 2º lugar dividido no grupo final, sem jogo de desempate; RSSSF)
+OBS_EDICAO = {
+    "1902/03": "2º lugar dividido entre Zürich e FC Neuchâtel (empatados no grupo final; o jogo entre eles não foi "
+               "disputado; RSSSF zwit1903)",
+    "1904/05": "2º lugar dividido entre La Chaux-de-Fonds e Young Boys (empatados com 1 ponto no grupo final; RSSSF "
+               "zwit1905)",
+}
 # rebaixado fora de campo (D-18: marca e explica): (temporada, clube) -> motivo
 REBAIXADO_OBS: dict[tuple, str] = {
     ("2001/02", "Lugano"): "rebaixado sem licença para 2002/03 (falência)",
@@ -162,8 +174,8 @@ def ler_wiki(t: str) -> dict:
         vis.setdefault((nome or alvo).strip(), alvo.strip())
 
     def ident(alvo: str | None, nome: str) -> str:
-        c = clubes.link(alvo) if alvo else None
-        c = c or clubes.link(vis.get((nome or "").strip())) or getattr(clubes, "VISIVEIS", {}).get((nome or "").strip())
+        c = clubes.link(alvo, nome) if alvo else None
+        c = c or clubes.link(vis.get((nome or "").strip()), nome) or getattr(clubes, "VISIVEIS", {}).get((nome or "").strip())
         if c is None:   # clube da 2ª divisão sem link, nas tabelas dela no mesmo artigo: só para se cair na 1ª (sem_cadastro)
             return f"?{nome} ({alvo})"
         return c
@@ -401,10 +413,10 @@ REGIOES = (("east", "Leste"), ("central", "Centro"), ("west", "Oeste"))
 # 1898/99, em mata-mata e sem tabelas na Wikipédia: a região de cada clube e a ordem final (campeão, vice, o semifinalista
 # desclassificado, os vencidos nas finais regionais e os vencidos nas semifinais regionais)
 REGIAO_1899 = {"Anglo-American Zürich": "Leste", "Grasshopper": "Leste", "Zürich": "Leste", "Old Boys Basel": "Centro",
-               "Basel": "Centro", "FC Yverdon": "Oeste", "Neuchâtel Xamax": "Oeste", "Lausanne FC": "Oeste",
+               "Basel": "Centro", "FC Yverdon": "Oeste", "FC Neuchâtel": "Oeste", "Lausanne FC": "Oeste",
                "Geneva United": "Oeste"}
 ORDEM_1899 = ["Anglo-American Zürich", "Old Boys Basel", "Lausanne FC", "Zürich", "Basel", "FC Yverdon", "Grasshopper",
-              "Neuchâtel Xamax", "Geneva United"]
+              "FC Neuchâtel", "Geneva United"]
 # a RSSSF chama de Montreux-Narcisse o clube de 1910 a 1920; a Wikipédia liga "Montreux Narcisse" até 1916/17 e
 # "Montreux Sports" (FC Montreux-Sports) desde 1917/18: vale o alvo da Wikipédia de cada temporada
 # jogo da RSSSF que não valeu (a nota está na linha de baixo): (temporada, mandante, visitante, data) -> motivo
@@ -1277,9 +1289,12 @@ def main() -> None:
             if (t, c) in REBAIXADO_OBS and c in rebaixados:
                 obs.append(REBAIXADO_OBS[(t, c)])
             aj = (oficial[c] - p) if c in oficial else ajuste.get(c, 0) + b
+            if t in EXCLUI_CLUBE and EXCLUI_CLUBE[t][0] == c:   # SUI1-008: linha parcial, sem números, como a tabela oficial
+                j_ = v_ = e_ = d_ = gp = gc = p = aj = None
             tab["classificacao_final"].append({
                 "temporada": t, "posicao": pos, "clube": clubes.exibicao(c), "jogos": j_, "vitorias": v_, "empates": e_,
-                "derrotas": d_, "gols_pro": gp, "gols_contra": gc, "pontos": p + aj, "ajuste_pontos": aj,
+                "derrotas": d_, "gols_pro": gp, "gols_contra": gc, "pontos": p + aj if p is not None else None,
+                "ajuste_pontos": aj,
                 "situacao": "campeao" if c == campeao else "rebaixado" if c in rebaixados else None,
                 "fonte": est["fonte_ordem"], "observacao": "; ".join(obs) or None})
 
@@ -1371,6 +1386,7 @@ def main() -> None:
             f"punições: {pun}" if pun else "",
             "empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao perdedor (o ponto a mais em ajuste_pontos)"
             if t in PENALTIS else "",
+            OBS_EDICAO.get(t, ""),
         ) if x]
         tab["edicoes"].append({
             "temporada": t, "ano_inicio": ano_inicio(t), "ano_fim": ano_fim(t), "nome_oficial": nome_oficial(t),

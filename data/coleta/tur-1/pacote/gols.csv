@@ -36,7 +36,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0024,Gaziantepspor,Engin Öztonga,75,,normal,ESPN
 2006-0025,Ankaragücü,Sidney Tita,36,,normal,ESPN
 2006-0025,Kayserispor,Leonardo Iglesias,47,,normal,ESPN
-2006-0025,Kayserispor,Gokhan Unal,89,,normal,ESPN
+2006-0025,Kayserispor,Gökhan Ünal,89,,normal,ESPN
 2006-0027,Sakaryaspor,Savas Bahadir,42,,normal,ESPN
 2006-0027,Sakaryaspor,Franco Cangele,84,,penalti,ESPN
 2006-0028,Beşiktaş,Burak Yilmaz,2,,normal,ESPN
@@ -51,10 +51,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0032,Antalyaspor,Pavol Straka,2,,normal,ESPN
 2006-0032,Sivasspor,Pini Balili,7,,normal,ESPN
 2006-0032,Sivasspor,Anderson,73,,normal,ESPN
-2006-0033,Kayserispor,Gokhan Unal,23,,normal,ESPN
+2006-0033,Kayserispor,Gökhan Ünal,23,,normal,ESPN
 2006-0033,Kayserispor,Leonardo Iglesias,50,,normal,ESPN
 2006-0033,Kayserispor,Kamber Arslan,74,,normal,ESPN
-2006-0033,Kayserispor,Gokhan Unal,79,,normal,ESPN
+2006-0033,Kayserispor,Gökhan Ünal,79,,normal,ESPN
 2006-0034,Sakaryaspor,Okan Yilmaz,56,,normal,ESPN
 2006-0034,Sakaryaspor,Musa Aydin,90,,normal,ESPN
 2006-0034,Fenerbahçe,Selcuk Sahin,90,1,normal,ESPN
@@ -108,11 +108,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0052,Sivasspor,Gokhan Bozkaya,34,,normal,ESPN
 2006-0054,Çaykur Rizespor,Ergin Yucetas,17,,normal,ESPN
 2006-0054,Çaykur Rizespor,Eyyup Ugur,65,,normal,ESPN
-2006-0054,Kayserispor,Gokhan Unal,74,,normal,ESPN
+2006-0054,Kayserispor,Gökhan Ünal,74,,normal,ESPN
 2006-0055,Fenerbahçe,Mateja Kezman,31,,normal,ESPN
 2006-0056,Trabzonspor,Gokdeniz Karadeniz,8,,normal,ESPN
 2006-0056,Trabzonspor,Ersen Martin,18,,normal,ESPN
-2006-0056,Galatasaray,Hakan Sukur,42,,normal,ESPN
+2006-0056,Galatasaray,Hakan Şükür,42,,normal,ESPN
 2006-0056,Trabzonspor,Ersen Martin,47,,normal,ESPN
 2006-0057,Antalyaspor,Ali Bilgin,26,,normal,ESPN
 2006-0057,Ankaraspor,Gokcek Luis da Silva Medeiros Wederson,48,,penalti,ESPN
@@ -159,7 +159,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0079,Denizlispor,Huseyin Kartal,49,,normal,ESPN
 2006-0079,Denizlispor,Yusuf Simsek,79,,normal,ESPN
 2006-0080,Sivasspor,Hakki Hocaoglu,28,,normal,ESPN
-2006-0080,Kayserispor,Gokhan Unal,79,,penalti,ESPN
+2006-0080,Kayserispor,Gökhan Ünal,79,,penalti,ESPN
 2006-0082,Gençlerbirliği,Okan Öztürk,1,,normal,ESPN
 2006-0082,Gençlerbirliği,Isaac Promise,52,,normal,ESPN
 2006-0082,Gençlerbirliği,Mehmet Nas,78,,normal,ESPN
@@ -177,7 +177,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0087,Ankaragücü,Mustafa Ozkan,28,,normal,ESPN
 2006-0087,Ankaragücü,Ceyhun Eris,88,,normal,ESPN
 2006-0090,Beşiktaş,Deivison Bobo,86,,normal,ESPN
-2006-0091,Galatasaray,Hakan Sukur,69,,normal,ESPN
+2006-0091,Galatasaray,Hakan Şükür,69,,normal,ESPN
 2006-0094,Antalyaspor,Mustafa Gürsel,46,,normal,ESPN
 2006-0094,Denizlispor,Serhat Gulpinar,81,,normal,ESPN
 2006-0095,Gaziantepspor,Antonio De Nigris,55,,normal,ESPN
@@ -277,7 +277,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0153,Trabzonspor,Umut Bulut,12,,normal,ESPN
 2006-0153,Trabzonspor,Cagdas Atan,48,,normal,ESPN
 2006-0153,Trabzonspor,Gokdeniz Karadeniz,75,,normal,ESPN
-2006-0155,Galatasaray,Hakan Sukur,44,,normal,ESPN
+2006-0155,Galatasaray,Hakan Şükür,44,,normal,ESPN
 2006-0155,Galatasaray,Sabri Sarioglu,84,,normal,ESPN
 2006-0156,Sivasspor,Pini Balili,45,,normal,ESPN
 2006-0157,Ankaragücü,Gustan Mbangue Anilet Bebbe,35,,normal,ESPN
@@ -294,14 +294,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0167,Ankaraspor,Hurriyet Gucer,25,,normal,ESPN
 2006-0171,Sivasspor,Mehmet Yildiz,65,,normal,ESPN
 2006-0172,Kayserispor,Ozgurcan Ozcan,10,,normal,ESPN
-2006-0172,Kayserispor,Gokhan Unal,19,,normal,ESPN
+2006-0172,Kayserispor,Gökhan Ünal,19,,normal,ESPN
 2006-0172,Kayserispor,Ozgurcan Ozcan,21,,normal,ESPN
 2006-0172,Kayserispor,Kamber Arslan,79,,normal,ESPN
 2006-0173,Beşiktaş,Luis Ricardinho,19,,normal,ESPN
 2006-0173,Beşiktaş,Deivison Bobo,46,,normal,ESPN
 2006-0174,Çaykur Rizespor,Zafer Biryol,5,,penalti,ESPN
 2006-0174,Çaykur Rizespor,Ferdi Elmas,17,,normal,ESPN
-2006-0174,Fenerbahçe,Semih Senturk,70,,normal,ESPN
+2006-0174,Fenerbahçe,Semih Şentürk,70,,normal,ESPN
 2006-0175,Antalyaspor,Ugur Kavruk,65,,normal,ESPN
 2006-0176,Galatasaray,Umit Karan,26,,normal,ESPN
 2006-0176,Galatasaray,Umit Karan,54,,normal,ESPN
@@ -351,7 +351,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0198,Çaykur Rizespor,Seydihan Baslanti,29,,normal,ESPN
 2006-0198,Ankaraspor,Özer Hurmaci,59,,normal,ESPN
 2006-0201,Denizlispor,Fatih Egedik,40,,normal,ESPN
-2006-0202,Kayserispor,Gokhan Unal,71,,normal,ESPN
+2006-0202,Kayserispor,Gökhan Ünal,71,,normal,ESPN
 2006-0203,Ankaraspor,Bilal Kisa,65,,normal,ESPN
 2006-0205,Kayseri Erciyesspor,Zdravko Ivanov Lazarov,46,,normal,ESPN
 2006-0207,Gençlerbirliği,Okan Öztürk,45,,normal,ESPN
@@ -423,7 +423,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0247,Denizlispor,Roman Kratochvil,5,,penalti,ESPN
 2006-0247,Antalyaspor,Çoskun,26,,normal,ESPN
 2006-0248,Kayserispor,Mehmet Topuz,74,,normal,ESPN
-2006-0248,Kayserispor,Gokhan Unal,78,,normal,ESPN
+2006-0248,Kayserispor,Gökhan Ünal,78,,normal,ESPN
 2006-0248,Kayserispor,Ilhan Parlak,90,,normal,ESPN
 2006-0250,Ankaragücü,Burak Karaduman,75,,normal,ESPN
 2006-0251,Gaziantepspor,Engin Öztonga,45,,normal,ESPN
@@ -453,7 +453,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0265,Gençlerbirliği,Haminu Dramani,52,,normal,ESPN
 2006-0265,Kayseri Erciyesspor,Radomir Dalovic,89,,normal,ESPN
 2006-0266,Kayserispor,Dimitar Ivanov Ivankov,4,,penalti,ESPN
-2006-0266,Kayserispor,Gokhan Unal,22,,normal,ESPN
+2006-0266,Kayserispor,Gökhan Ünal,22,,normal,ESPN
 2006-0266,Konyaspor,Cedric Sabin,90,,normal,ESPN
 2006-0267,Galatasaray,Mehmet Güven,28,,normal,ESPN
 2006-0267,Galatasaray,Umit Karan,33,,normal,ESPN
@@ -487,7 +487,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0284,Gençlerbirliği,Isaac Promise,80,,normal,ESPN
 2006-0284,Gençlerbirliği,Isaac Promise,90,,normal,ESPN
 2006-0285,Gaziantepspor,Veysel Cihan,8,,normal,ESPN
-2006-0285,Kayserispor,Gokhan Unal,33,,normal,ESPN
+2006-0285,Kayserispor,Gökhan Ünal,33,,normal,ESPN
 2006-0285,Gaziantepspor,Kaba Diawara,73,,normal,ESPN
 2006-0286,Konyaspor,Kaue Da Silva,86,,normal,ESPN
 2006-0287,Sakaryaspor,Murat Erdogan,2,,penalti,ESPN
@@ -503,27 +503,27 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0003,Beşiktaş,Deivson Rogerio Da Silva Bobo,37,,normal,ESPN
 2007-0005,Galatasaray,Lincoln,14,,normal,ESPN
 2007-0005,Galatasaray,Volkan Yaman,72,,normal,ESPN
-2007-0005,Galatasaray,Hakan Sukur,77,,normal,ESPN
-2007-0005,Galatasaray,Hakan Sukur,84,,normal,ESPN
+2007-0005,Galatasaray,Hakan Şükür,77,,normal,ESPN
+2007-0005,Galatasaray,Hakan Şükür,84,,normal,ESPN
 2007-0006,Gaziantepspor,Ali Bayraktar,12,,normal,ESPN
 2007-0006,Gaziantepspor,Cristian Zurita,90,,normal,ESPN
 2007-0007,Gençlerbirliği,Mehmet Cakir,8,,normal,ESPN
 2007-0007,Hacettepe,Serkan Atak,32,,normal,ESPN
 2007-0007,Hacettepe,Kemal Yildirim,34,,normal,ESPN
-2007-0008,Kayserispor,Gokhan Unal,44,,normal,ESPN
+2007-0008,Kayserispor,Gökhan Ünal,44,,normal,ESPN
 2007-0008,Manisaspor,Hakan Balta,52,,normal,ESPN
 2007-0008,Kayserispor,Colgecen Koray,63,,normal,ESPN
 2007-0008,Kayserispor,Mehmet Topuz,90,,normal,ESPN
 2007-0010,Trabzonspor,Umut Bulut,47,,normal,ESPN
 2007-0010,Trabzonspor,Gokdeniz Karadeniz,90,,normal,ESPN
 2007-0011,Fenerbahçe,Kemal Aslan,7,,normal,ESPN
-2007-0011,Fenerbahçe,Semih Senturk,15,,normal,ESPN
+2007-0011,Fenerbahçe,Semih Şentürk,15,,normal,ESPN
 2007-0011,Gaziantepspor,Antonio De Nigris,45,,normal,ESPN
 2007-0013,Galatasaray,Umit Karan,60,,normal,ESPN
 2007-0014,Kasımpaşa,Jens Berthel Askou,40,,normal,ESPN
 2007-0014,Beşiktaş,Ibrahim Toraman,63,,normal,ESPN
 2007-0014,Beşiktaş,Luis Ricardinho,85,,normal,ESPN
-2007-0015,Kayserispor,Gokhan Unal,4,,normal,ESPN
+2007-0015,Kayserispor,Gökhan Ünal,4,,normal,ESPN
 2007-0015,Konyaspor,Murat Hacioglu,60,,normal,ESPN
 2007-0016,Manisaspor,Metin Akan,27,,normal,ESPN
 2007-0016,Manisaspor,Oumar Kalabane,34,,normal,ESPN
@@ -549,7 +549,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0024,Denizlispor,Yusuf Simsek,78,,normal,ESPN
 2007-0025,Galatasaray,Lincoln,22,,normal,ESPN
 2007-0026,Kayserispor,Leonardo Iglesias,88,,normal,ESPN
-2007-0026,Kayserispor,Gokhan Unal,89,,normal,ESPN
+2007-0026,Kayserispor,Gökhan Ünal,89,,normal,ESPN
 2007-0027,Trabzonspor,Umut Bulut,13,,normal,ESPN
 2007-0027,Trabzonspor,Ceyhun Eris,36,,normal,ESPN
 2007-0027,Trabzonspor,Gokdeniz Karadeniz,50,,normal,ESPN
@@ -578,7 +578,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0034,Kasımpaşa,Jonathan Tehoue,86,,normal,ESPN
 2007-0035,Manisaspor,Filip Holosko,6,,normal,ESPN
 2007-0035,Galatasaray,Umit Karan,32,,penalti,ESPN
-2007-0035,Galatasaray,Hakan Sukur,66,,normal,ESPN
+2007-0035,Galatasaray,Hakan Şükür,66,,normal,ESPN
 2007-0035,Manisaspor,Selcuk Inan,75,,normal,ESPN
 2007-0036,Sivasspor,Mehmet Yildiz,55,,normal,ESPN
 2007-0036,Sivasspor,Pini Balili,88,,normal,ESPN
@@ -589,7 +589,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0041,Galatasaray,Shabani Nonda,4,,penalti,ESPN
 2007-0041,Galatasaray,Shabani Nonda,28,,normal,ESPN
 2007-0041,Galatasaray,Marcelo Carrusca,32,,normal,ESPN
-2007-0041,Galatasaray,Hakan Sukur,81,,normal,ESPN
+2007-0041,Galatasaray,Hakan Şükür,81,,normal,ESPN
 2007-0041,Galatasaray,Umit Karan,88,,normal,ESPN
 2007-0041,Galatasaray,Hasan Sas,90,,normal,ESPN
 2007-0042,Kayserispor,Franco Cangele,55,,normal,ESPN
@@ -601,7 +601,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0042,Gaziantepspor,Ugur Yildirim,90,,normal,ESPN
 2007-0043,Manisaspor,Ugur Inceman,68,,normal,ESPN
 2007-0043,Manisaspor,Filip Holosko,84,,normal,ESPN
-2007-0045,İstanbul Başakşehir,Marcus Vinicius,20,,normal,ESPN
+2007-0045,İstanbul Başakşehir,Marcus Vinícius,20,,normal,ESPN
 2007-0046,Ankaragücü,Abdullah Sume,90,,normal,ESPN
 2007-0047,Manisaspor,Filip Holosko,54,,normal,ESPN
 2007-0047,Trabzonspor,Gokdeniz Karadeniz,72,,normal,ESPN
@@ -613,13 +613,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0049,Konyaspor,Duarte Neca,35,,normal,ESPN
 2007-0049,Gençlerbirliği,Okan Öztürk,89,,penalti,ESPN
 2007-0050,Bursaspor,Herve Tum,55,,normal,ESPN
-2007-0050,Fenerbahçe,Semih Senturk,62,,normal,ESPN
+2007-0050,Fenerbahçe,Semih Şentürk,62,,normal,ESPN
 2007-0051,Gaziantepspor,Ugur Yildirim,37,,penalti,ESPN
 2007-0051,Hacettepe,Bulent Kocabey,60,,normal,ESPN
 2007-0051,Gaziantepspor,Antonio De Nigris,85,,normal,ESPN
 2007-0052,Galatasaray,Umit Karan,73,,normal,ESPN
 2007-0053,Kayserispor,Leonardo Iglesias,26,,normal,ESPN
-2007-0053,Kayserispor,Gokhan Unal,39,,normal,ESPN
+2007-0053,Kayserispor,Gökhan Ünal,39,,normal,ESPN
 2007-0053,Kayserispor,Dimitar Ivanov Ivankov,72,,penalti,ESPN
 2007-0053,Ankaraspor,Necati Ates,89,,normal,ESPN
 2007-0054,Sivasspor,Pini Balili,25,,normal,ESPN
@@ -658,7 +658,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0068,Ankaragücü,Giani Kirita,48,,normal,ESPN
 2007-0068,Ankaragücü,Silvino Joao Jaba,81,,normal,ESPN
 2007-0069,Beşiktaş,Mert Nobre,45,,normal,ESPN
-2007-0070,Kayserispor,Gokhan Unal,32,,normal,ESPN
+2007-0070,Kayserispor,Gökhan Ünal,32,,normal,ESPN
 2007-0070,Galatasaray,Umit Karan,56,,normal,ESPN
 2007-0071,Konyaspor,Mascarenhas Washington Luiz,31,,normal,ESPN
 2007-0071,İstanbul Başakşehir,Efe Inanc,51,,normal,ESPN
@@ -669,7 +669,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0072,Gaziantepspor,Ali Cansun Begecarslan,51,,normal,ESPN
 2007-0072,Çaykur Rizespor,Anderson,56,,normal,ESPN
 2007-0073,Konyaspor,Mascarenhas Washington Luiz,11,,normal,ESPN
-2007-0073,Fenerbahçe,Semih Senturk,12,,normal,ESPN
+2007-0073,Fenerbahçe,Semih Şentürk,12,,normal,ESPN
 2007-0073,Fenerbahçe,De Souza Alexsandro Alex,22,,normal,ESPN
 2007-0073,Fenerbahçe,Gokcek Luis da Silva Medeiros Wederson,36,,normal,ESPN
 2007-0073,Fenerbahçe,Luis Abonizio Souza Edu Dracena,53,,normal,ESPN
@@ -713,7 +713,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0091,Bursaspor,Herve Tum,65,,normal,ESPN
 2007-0092,Beşiktaş,Deivson Rogerio Da Silva Bobo,3,,normal,ESPN
 2007-0092,Fenerbahçe,de Souza Deivid,29,,normal,ESPN
-2007-0092,Fenerbahçe,Semih Senturk,60,,normal,ESPN
+2007-0092,Fenerbahçe,Semih Şentürk,60,,normal,ESPN
 2007-0093,Gaziantepspor,Erdal Kiliçaslan,56,,normal,ESPN
 2007-0093,Galatasaray,Servet Cetin,89,,normal,ESPN
 2007-0094,Denizlispor,Yusuf Simsek,55,,penalti,ESPN
@@ -756,11 +756,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0107,Galatasaray,Serkan Calik,30,,normal,ESPN
 2007-0107,Galatasaray,Lincoln,50,,normal,ESPN
 2007-0107,Gençlerbirliği,Ayhan Tuna Uzumcu,90,,normal,ESPN
-2007-0108,Fenerbahçe,Semih Senturk,17,,normal,ESPN
+2007-0108,Fenerbahçe,Semih Şentürk,17,,normal,ESPN
 2007-0108,Kayserispor,Mehmet Boyraz,43,,normal,ESPN
 2007-0108,Kayserispor,Mehmet Boyraz,62,,normal,ESPN
 2007-0109,Fenerbahçe,De Souza Alexsandro Alex,3,,normal,ESPN
-2007-0109,Fenerbahçe,Semih Senturk,26,,normal,ESPN
+2007-0109,Fenerbahçe,Semih Şentürk,26,,normal,ESPN
 2007-0109,Ankaraspor,Mehmet Yilmaz,58,,normal,ESPN
 2007-0109,Fenerbahçe,De Souza Alexsandro Alex,74,,normal,ESPN
 2007-0109,Fenerbahçe,De Souza Alexsandro Alex,76,,normal,ESPN
@@ -798,7 +798,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0128,Kasımpaşa,Ozgur Ocal,32,,normal,ESPN
 2007-0128,Ankaragücü,Murat Erdogan,47,,normal,ESPN
 2007-0128,Ankaragücü,Silvino Joao Jaba,61,,normal,ESPN
-2007-0129,Fenerbahçe,Semih Senturk,5,,normal,ESPN
+2007-0129,Fenerbahçe,Semih Şentürk,5,,normal,ESPN
 2007-0129,Fenerbahçe,de Souza Deivid,56,,normal,ESPN
 2007-0132,Manisaspor,Filip Holosko,1,,normal,ESPN
 2007-0132,Konyaspor,Murat Hacioglu,5,,normal,ESPN
@@ -832,24 +832,24 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0141,Denizlispor,Caner Celep,33,,normal,ESPN
 2007-0141,Denizlispor,Caner Celep,62,,normal,ESPN
 2007-0142,Gençlerbirliği,Burhan Eser,11,,normal,ESPN
-2007-0142,Fenerbahçe,Semih Senturk,66,,normal,ESPN
-2007-0142,Fenerbahçe,Semih Senturk,85,,normal,ESPN
+2007-0142,Fenerbahçe,Semih Şentürk,66,,normal,ESPN
+2007-0142,Fenerbahçe,Semih Şentürk,85,,normal,ESPN
 2007-0143,Manisaspor,Stephane Borbiconi,38,,normal,ESPN
 2007-0143,Kasımpaşa,Jonathan Tehoue,44,,normal,ESPN
 2007-0143,Kasımpaşa,Jonathan Tehoue,45,,normal,ESPN
 2007-0143,Manisaspor,Rafael Marques,79,,normal,ESPN
 2007-0144,Bursaspor,Sercan Yildirim,13,,normal,ESPN
 2007-0144,Kayserispor,Mehmet Topuz,20,,normal,ESPN
-2007-0144,Kayserispor,Gokhan Unal,39,,normal,ESPN
+2007-0144,Kayserispor,Gökhan Ünal,39,,normal,ESPN
 2007-0144,Kayserispor,Franco Cangele,45,,normal,ESPN
-2007-0144,Kayserispor,Gokhan Unal,90,,normal,ESPN
+2007-0144,Kayserispor,Gökhan Ünal,90,,normal,ESPN
 2007-0145,Manisaspor,Ugur Inceman,24,,normal,ESPN
 2007-0145,Beşiktaş,Deivson Rogerio Da Silva Bobo,41,,penalti,ESPN
 2007-0145,Beşiktaş,Deivson Rogerio Da Silva Bobo,54,,normal,ESPN
 2007-0146,Ankaragücü,Alper Aydin,13,,normal,ESPN
 2007-0146,Kayserispor,Delio Toledo,79,,normal,ESPN
 2007-0147,Fenerbahçe,de Souza Deivid,4,,normal,ESPN
-2007-0147,Fenerbahçe,Semih Senturk,17,,normal,ESPN
+2007-0147,Fenerbahçe,Semih Şentürk,17,,normal,ESPN
 2007-0147,Trabzonspor,Ceyhun Eris,21,,normal,ESPN
 2007-0147,Fenerbahçe,De Souza Alexsandro Alex,32,,normal,ESPN
 2007-0147,Trabzonspor,Ceyhun Eris,34,,normal,ESPN
@@ -877,7 +877,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0159,Konyaspor,Sedat Agcay,14,,normal,ESPN
 2007-0159,Beşiktaş,Ibrahim Toraman,49,,normal,ESPN
 2007-0159,Beşiktaş,Mert Nobre,90,,normal,ESPN
-2007-0160,Kayserispor,Gokhan Unal,4,,normal,ESPN
+2007-0160,Kayserispor,Gökhan Ünal,4,,normal,ESPN
 2007-0161,Sivasspor,Ivan Cvetkov,50,,normal,ESPN
 2007-0161,Sivasspor,Mehmet Yildiz,78,,penalti,ESPN
 2007-0162,Galatasaray,Shabani Nonda,5,,normal,ESPN
@@ -924,12 +924,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0173,Hacettepe,Bulent Kocabey,55,,normal,ESPN
 2007-0173,Hacettepe,da Silva Sandro,58,,normal,ESPN
 2007-0173,Hacettepe,da Silva Sandro,83,,normal,ESPN
-2007-0174,Galatasaray,Hakan Sukur,36,,normal,ESPN
+2007-0174,Galatasaray,Hakan Şükür,36,,normal,ESPN
 2007-0174,Galatasaray,Arda Turan,41,,normal,ESPN
 2007-0174,Galatasaray,Umit Karan,43,,normal,ESPN
 2007-0174,Galatasaray,Serkan Calik,88,,normal,ESPN
 2007-0175,Kayserispor,Alioum Saidou,17,,normal,ESPN
-2007-0175,Kayserispor,Gokhan Unal,82,,normal,ESPN
+2007-0175,Kayserispor,Gökhan Ünal,82,,normal,ESPN
 2007-0176,Konyaspor,Caeteno Kaue,42,,normal,ESPN
 2007-0176,Ankaraspor,Antonio De Nigris,51,,normal,ESPN
 2007-0176,Ankaraspor,Bilal Kisa,64,,normal,ESPN
@@ -940,7 +940,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0177,Denizlispor,Roman Kratochvil,89,,normal,ESPN
 2007-0177,Denizlispor,Fatih Yigen,90,,normal,ESPN
 2007-0178,Fenerbahçe,De Souza Alexsandro Alex,28,,normal,ESPN
-2007-0178,Fenerbahçe,Semih Senturk,39,,normal,ESPN
+2007-0178,Fenerbahçe,Semih Şentürk,39,,normal,ESPN
 2007-0178,Sivasspor,Musa Aydin,58,,normal,ESPN
 2007-0178,Fenerbahçe,Mateja Kezman,78,,normal,ESPN
 2007-0178,Fenerbahçe,Mateja Kezman,86,,normal,ESPN
@@ -952,16 +952,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0180,Trabzonspor,Umut Bulut,74,,normal,ESPN
 2007-0180,Trabzonspor,Umut Bulut,85,,normal,ESPN
 2007-0181,Galatasaray,Baris Ozbek,7,,normal,ESPN
-2007-0181,Galatasaray,Hakan Sukur,23,,normal,ESPN
+2007-0181,Galatasaray,Hakan Şükür,23,,normal,ESPN
 2007-0181,Galatasaray,Arda Turan,27,,penalti,ESPN
-2007-0181,Galatasaray,Hakan Sukur,47,,normal,ESPN
+2007-0181,Galatasaray,Hakan Şükür,47,,normal,ESPN
 2007-0181,Manisaspor,Selcuk Inan,57,,normal,ESPN
 2007-0181,Galatasaray,Umit Karan,59,,normal,ESPN
 2007-0181,Manisaspor,Selcuk Inan,65,,normal,ESPN
 2007-0181,Manisaspor,Burak Yilmaz,68,,normal,ESPN
-2007-0181,Galatasaray,Hakan Sukur,83,,normal,ESPN
+2007-0181,Galatasaray,Hakan Şükür,83,,normal,ESPN
 2007-0182,Kayserispor,Koray Colgecen,45,,normal,ESPN
-2007-0182,Kayserispor,Gokhan Unal,90,,normal,ESPN
+2007-0182,Kayserispor,Gökhan Ünal,90,,normal,ESPN
 2007-0183,Çaykur Rizespor,Nascimento Elionar,30,,normal,ESPN
 2007-0183,İstanbul Başakşehir,Ibrahim Akin,37,,normal,ESPN
 2007-0183,İstanbul Başakşehir,Ibrahim Akin,67,,normal,ESPN
@@ -1019,7 +1019,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0202,Gençlerbirliği,Engin Baytar,47,,normal,ESPN
 2007-0202,Gençlerbirliği,Isaac Promise,54,,normal,ESPN
 2007-0202,Gençlerbirliği,Burhan Eser,90,,normal,ESPN
-2007-0203,Kayserispor,Gokhan Unal,0,,normal,ESPN
+2007-0203,Kayserispor,Gökhan Ünal,0,,normal,ESPN
 2007-0203,Kayserispor,Dimitar Ivanov Ivankov,37,,penalti,ESPN
 2007-0203,Kayserispor,Mehmet Topuz,90,,normal,ESPN
 2007-0204,Kasımpaşa,Erhan Kucuk,45,,normal,ESPN
@@ -1088,12 +1088,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0232,Denizlispor,Serhat Gulpinar,68,,normal,ESPN
 2007-0233,Kasımpaşa,Joseph Mawaye,11,,normal,ESPN
 2007-0234,Konyaspor,Ceyhun Eris,48,,normal,ESPN
-2007-0234,Fenerbahçe,Semih Senturk,58,,normal,ESPN
-2007-0234,Fenerbahçe,Semih Senturk,60,,normal,ESPN
+2007-0234,Fenerbahçe,Semih Şentürk,58,,normal,ESPN
+2007-0234,Fenerbahçe,Semih Şentürk,60,,normal,ESPN
 2007-0234,Fenerbahçe,Mateja Kezman,81,,normal,ESPN
 2007-0234,Fenerbahçe,Mateja Kezman,84,,normal,ESPN
 2007-0235,Fenerbahçe,De Souza Alexsandro Alex,67,,normal,ESPN
-2007-0235,Fenerbahçe,Semih Senturk,85,,normal,ESPN
+2007-0235,Fenerbahçe,Semih Şentürk,85,,normal,ESPN
 2007-0235,Fenerbahçe,de Souza Deivid,90,,normal,ESPN
 2007-0236,Gaziantepspor,Bulent Bolukbasi,40,,normal,ESPN
 2007-0237,Hacettepe,Murat Kalkan,24,,normal,ESPN
@@ -1134,7 +1134,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0253,Trabzonspor,Baris Memis,51,,normal,ESPN
 2007-0254,Kayserispor,Alioum Saidou,32,,normal,ESPN
 2007-0254,Fenerbahçe,De Souza Alexsandro Alex,65,,penalti,ESPN
-2007-0254,Fenerbahçe,Semih Senturk,90,,normal,ESPN
+2007-0254,Fenerbahçe,Semih Şentürk,90,,normal,ESPN
 2007-0255,Kasımpaşa,Jens Berthel Askou,10,,normal,ESPN
 2007-0256,Bursaspor,Eser Yagmur,0,,normal,ESPN
 2007-0257,Gaziantepspor,Bulent Bolukbasi,29,,normal,ESPN
@@ -1177,7 +1177,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0273,Fenerbahçe,de Souza Deivid,59,,normal,ESPN
 2007-0273,Fenerbahçe,Murat Karakoc,75,,contra,ESPN
 2007-0273,Denizlispor,Guray Vural,89,,normal,ESPN
-2007-0273,Fenerbahçe,Semih Senturk,90,,normal,ESPN
+2007-0273,Fenerbahçe,Semih Şentürk,90,,normal,ESPN
 2007-0274,Gaziantepspor,Erdal Kiliçaslan,68,,normal,ESPN
 2007-0275,Sivasspor,Musa Aydin,71,,normal,ESPN
 2007-0275,Sivasspor,Muhammet Kurtulus,81,,normal,ESPN
@@ -1188,7 +1188,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0278,Beşiktaş,Ibrahim Kas,45,,normal,ESPN
 2007-0278,Beşiktaş,Matías Delgado,77,,normal,ESPN
 2007-0279,Galatasaray,Kerim Zengin,0,,contra,ESPN
-2007-0279,Galatasaray,Hakan Sukur,90,,normal,ESPN
+2007-0279,Galatasaray,Hakan Şükür,90,,normal,ESPN
 2007-0279,Galatasaray,Lincoln,61,,normal,ESPN
 2007-0280,Ankaraspor,Mehmet Yilmaz,19,,normal,ESPN
 2007-0281,Beşiktaş,Serdar Ozcan,10,,normal,ESPN
@@ -1219,7 +1219,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0293,Kayserispor,Kemal Okyay,11,,normal,ESPN
 2007-0294,Gençlerbirliği,Carlos Kahe,30,,normal,ESPN
 2007-0294,Fenerbahçe,Luis Abonizio Souza Edu Dracena,45,,normal,ESPN
-2007-0294,Fenerbahçe,Semih Senturk,52,,normal,ESPN
+2007-0294,Fenerbahçe,Semih Şentürk,52,,normal,ESPN
 2007-0294,Fenerbahçe,de Souza Deivid,71,,normal,ESPN
 2007-0294,Gençlerbirliği,Hakan Aslantas,82,,normal,ESPN
 2007-0296,Kasımpaşa,André Moritz,30,,normal,ESPN
@@ -1232,7 +1232,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0297,Galatasaray,Ayhan Akman,52,,normal,ESPN
 2007-0297,Sivasspor,Sezer Badur,67,,normal,ESPN
 2007-0297,Galatasaray,Arda Turan,76,,normal,ESPN
-2007-0297,Galatasaray,Hakan Sukur,88,,normal,ESPN
+2007-0297,Galatasaray,Hakan Şükür,88,,normal,ESPN
 2007-0298,Bursaspor,Israel Zuniga,12,,normal,ESPN
 2007-0298,Ankaraspor,Erhan Albayrak,45,,normal,ESPN
 2007-0299,Beşiktaş,Mert Nobre,0,,normal,ESPN
@@ -1247,7 +1247,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0300,Denizlispor,Guray Vural,74,,normal,ESPN
 2007-0300,Denizlispor,Engin Memisler,84,,normal,ESPN
 2007-0300,Denizlispor,Fatih Yigen,86,,normal,ESPN
-2007-0301,Galatasaray,Hakan Sukur,36,,normal,ESPN
+2007-0301,Galatasaray,Hakan Şükür,36,,normal,ESPN
 2007-0301,Galatasaray,Hakan Balta,45,,normal,ESPN
 2007-0302,Gaziantepspor,da Silva Beto,27,,normal,ESPN
 2007-0303,Sivasspor,Sezer Badur,49,,normal,ESPN
@@ -1288,7 +1288,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0011,Gaziantepspor,da Silva Beto,38,,normal,ESPN
 2008-0011,Gaziantepspor,Rodrigo Tabata,81,,normal,ESPN
 2008-0012,Fenerbahçe,Colin Kazim-Richards,51,,normal,ESPN
-2008-0012,Fenerbahçe,Semih Senturk,61,,normal,ESPN
+2008-0012,Fenerbahçe,Semih Şentürk,61,,normal,ESPN
 2008-0013,Sivasspor,Ibrahim Dagasan,64,,normal,ESPN
 2008-0013,Sivasspor,Mehmet Yildiz,79,,normal,ESPN
 2008-0014,Bursaspor,Sercan Yildirim,58,,normal,ESPN
@@ -1341,9 +1341,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0034,Beşiktaş,Mert Nobre,87,,normal,ESPN
 2008-0035,Bursaspor,Mustafa Sarp,44,,normal,ESPN
 2008-0036,Kocaelispor,Taner Gulleri,10,,normal,ESPN
-2008-0036,Galatasaray,Milan Baros,31,,normal,ESPN
+2008-0036,Galatasaray,Milan Baroš,31,,normal,ESPN
 2008-0036,Galatasaray,Shabani Nonda,57,,normal,ESPN
-2008-0036,Galatasaray,Milan Baros,80,,normal,ESPN
+2008-0036,Galatasaray,Milan Baroš,80,,normal,ESPN
 2008-0036,Galatasaray,Harry Kewell,82,,normal,ESPN
 2008-0037,Fenerbahçe,Selcuk Sahin,34,,normal,ESPN
 2008-0037,Sivasspor,Murat Sozgelmez,77,,normal,ESPN
@@ -1362,10 +1362,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0040,Trabzonspor,Gokhan Unal,87,,normal,ESPN
 2008-0041,Beşiktaş,Filip Holosko,4,,normal,ESPN
 2008-0041,İstanbul Başakşehir,Adriano Nascimento,57,,normal,ESPN
-2008-0042,Galatasaray,Milan Baros,8,,normal,ESPN
+2008-0042,Galatasaray,Milan Baroš,8,,normal,ESPN
 2008-0042,Konyaspor,Erhan Albayrak,11,,normal,ESPN
 2008-0042,Galatasaray,Lincoln,51,,normal,ESPN
-2008-0042,Galatasaray,Milan Baros,61,,normal,ESPN
+2008-0042,Galatasaray,Milan Baroš,61,,normal,ESPN
 2008-0042,Galatasaray,Harry Kewell,66,,normal,ESPN
 2008-0043,Gaziantepspor,Mehmet Yozgatli,45,,normal,ESPN
 2008-0043,Gaziantepspor,Eduardo Pacheco,79,,normal,ESPN
@@ -1411,7 +1411,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0057,Fenerbahçe,Daniel Güiza,64,,normal,ESPN
 2008-0057,Fenerbahçe,Ugur Boral,67,,normal,ESPN
 2008-0057,Kocaelispor,Nenad Jestrovic,78,,normal,ESPN
-2008-0057,Fenerbahçe,Semih Senturk,90,,normal,ESPN
+2008-0057,Fenerbahçe,Semih Şentürk,90,,normal,ESPN
 2008-0058,Antalyaspor,Serge Djiehoua,11,,normal,ESPN
 2008-0058,İstanbul Başakşehir,Erman Kilic,45,,penalti,ESPN
 2008-0058,İstanbul Başakşehir,Ibrahim Akin,90,,normal,ESPN
@@ -1454,7 +1454,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0069,Hacettepe,da Silva Sandro,90,,normal,ESPN
 2008-0070,Eskişehirspor,Souleymane Youla,20,,normal,ESPN
 2008-0070,Galatasaray,Ayhan Akman,35,,normal,ESPN
-2008-0070,Galatasaray,Milan Baros,51,,normal,ESPN
+2008-0070,Galatasaray,Milan Baroš,51,,normal,ESPN
 2008-0070,Eskişehirspor,Murat Onur,66,,normal,ESPN
 2008-0070,Eskişehirspor,Souleymane Youla,89,,normal,ESPN
 2008-0070,Eskişehirspor,Krunoslav Lovrek,90,,normal,ESPN
@@ -1565,9 +1565,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0114,Antalyaspor,Orhan Ak,53,,normal,ESPN
 2008-0114,Bursaspor,Maxim Romashchenko,73,,normal,ESPN
 2008-0115,Hacettepe,da Silva Sandro,33,,normal,ESPN
-2008-0115,Galatasaray,Milan Baros,45,,normal,ESPN
-2008-0115,Galatasaray,Milan Baros,58,,penalti,ESPN
-2008-0115,Galatasaray,Milan Baros,72,,normal,ESPN
+2008-0115,Galatasaray,Milan Baroš,45,,normal,ESPN
+2008-0115,Galatasaray,Milan Baroš,58,,penalti,ESPN
+2008-0115,Galatasaray,Milan Baroš,72,,normal,ESPN
 2008-0117,Kocaelispor,Ahmet Dursun,82,,normal,ESPN
 2008-0117,Kocaelispor,Bulent Bolukbasi,85,,normal,ESPN
 2008-0117,Kocaelispor,Taner Gulleri,90,,normal,ESPN
@@ -1579,18 +1579,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0122,Gençlerbirliği,Burhan Eser,42,,normal,ESPN
 2008-0122,Gençlerbirliği,Bruce Djité,57,,normal,ESPN
 2008-0122,Gençlerbirliği,Kemal Akbaba,71,,normal,ESPN
-2008-0123,Galatasaray,Milan Baros,61,,normal,ESPN
+2008-0123,Galatasaray,Milan Baroš,61,,normal,ESPN
 2008-0123,Galatasaray,Harry Kewell,62,,normal,ESPN
-2008-0123,Galatasaray,Milan Baros,65,,normal,ESPN
+2008-0123,Galatasaray,Milan Baroš,65,,normal,ESPN
 2008-0125,Kocaelispor,Taner Gulleri,11,,normal,ESPN
 2008-0125,Trabzonspor,Umut Bulut,31,,normal,ESPN
 2008-0125,Trabzonspor,Tayfun Cora,70,,normal,ESPN
-2008-0126,Sivasspor,Fabio Bilica,45,,normal,ESPN
+2008-0126,Sivasspor,Fábio Bilica,45,,normal,ESPN
 2008-0126,Sivasspor,Mehmet Yildiz,50,,normal,ESPN
 2008-0126,Sivasspor,Pini Balili,84,,normal,ESPN
 2008-0127,Gençlerbirliği,Burhan Eser,26,,normal,ESPN
 2008-0127,Galatasaray,Lincoln,28,,normal,ESPN
-2008-0127,Galatasaray,Milan Baros,39,,normal,ESPN
+2008-0127,Galatasaray,Milan Baroš,39,,normal,ESPN
 2008-0127,Galatasaray,Arda Turan,42,,normal,ESPN
 2008-0128,Beşiktaş,Filip Holosko,25,,normal,ESPN
 2008-0129,Bursaspor,Gokhan Gulec,35,,normal,ESPN
@@ -1632,10 +1632,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0141,Denizlispor,Izzet Akgul,67,,normal,ESPN
 2008-0142,Galatasaray,Servet Cetin,8,,normal,ESPN
 2008-0142,Beşiktaş,Matías Delgado,13,,normal,ESPN
-2008-0142,Galatasaray,Milan Baros,16,,penalti,ESPN
-2008-0142,Galatasaray,Milan Baros,53,,normal,ESPN
+2008-0142,Galatasaray,Milan Baroš,16,,penalti,ESPN
+2008-0142,Galatasaray,Milan Baroš,53,,normal,ESPN
 2008-0142,Beşiktaş,Filip Holosko,55,,normal,ESPN
-2008-0142,Galatasaray,Milan Baros,67,,penalti,ESPN
+2008-0142,Galatasaray,Milan Baroš,67,,penalti,ESPN
 2008-0143,Gaziantepspor,Rodrigo Tabata,25,,normal,ESPN
 2008-0143,Gaziantepspor,Ibrahim Coskun,84,,normal,ESPN
 2008-0144,Sivasspor,Musa Aydin,37,,normal,ESPN
@@ -1662,7 +1662,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0153,Kocaelispor,Hamza Mutlu,90,,normal,ESPN
 2008-0154,Trabzonspor,Gokhan Unal,9,,normal,ESPN
 2008-0154,Trabzonspor,Umut Bulut,74,,normal,ESPN
-2008-0155,Galatasaray,Milan Baros,9,,normal,ESPN
+2008-0155,Galatasaray,Milan Baroš,9,,normal,ESPN
 2008-0155,Galatasaray,Shabani Nonda,72,,normal,ESPN
 2008-0157,Gençlerbirliği,Ilhan Eker,33,,normal,ESPN
 2008-0157,Gençlerbirliği,Bruce Djité,84,,normal,ESPN
@@ -1709,9 +1709,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0175,Fenerbahçe,De Souza Alexsandro Alex,10,,normal,ESPN
 2008-0175,Fenerbahçe,De Souza Alexsandro Alex,14,,normal,ESPN
 2008-0175,Fenerbahçe,Diego Lugano,35,,normal,ESPN
-2008-0175,Fenerbahçe,Semih Senturk,41,,normal,ESPN
+2008-0175,Fenerbahçe,Semih Şentürk,41,,normal,ESPN
 2008-0175,Fenerbahçe,de Souza Deivid,45,,normal,ESPN
-2008-0175,Fenerbahçe,Semih Senturk,49,,normal,ESPN
+2008-0175,Fenerbahçe,Semih Şentürk,49,,normal,ESPN
 2008-0175,Fenerbahçe,De Souza Alexsandro Alex,58,,normal,ESPN
 2008-0176,İstanbul Başakşehir,Erman Kilic,4,,normal,ESPN
 2008-0176,İstanbul Başakşehir,Erman Kilic,23,,normal,ESPN
@@ -1758,7 +1758,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0194,Sivasspor,Mehmet Yildiz,4,,normal,ESPN
 2008-0194,Fenerbahçe,Ugur Boral,5,,normal,ESPN
 2008-0194,Sivasspor,Murat Sozgelmez,24,,normal,ESPN
-2008-0194,Fenerbahçe,Semih Senturk,27,,normal,ESPN
+2008-0194,Fenerbahçe,Semih Şentürk,27,,normal,ESPN
 2008-0194,Fenerbahçe,Ugur Boral,34,,normal,ESPN
 2008-0194,Fenerbahçe,Diego Lugano,77,,normal,ESPN
 2008-0195,Ankaragücü,Antonio De Nigris,72,,normal,ESPN
@@ -1781,7 +1781,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0203,Denizlispor,Tijani Babangida,62,,normal,ESPN
 2008-0204,Gençlerbirliği,Mustafa Pektemek,63,,normal,ESPN
 2008-0204,Gençlerbirliği,James Troisi,90,,normal,ESPN
-2008-0205,Fenerbahçe,Semih Senturk,11,,normal,ESPN
+2008-0205,Fenerbahçe,Semih Şentürk,11,,normal,ESPN
 2008-0205,Fenerbahçe,De Souza Alexsandro Alex,29,,normal,ESPN
 2008-0206,Kocaelispor,Taner Gulleri,84,,normal,ESPN
 2008-0207,Sivasspor,Muhammet Kurtulus,3,,normal,ESPN
@@ -1803,7 +1803,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0215,Bursaspor,Emre Toraman,37,,contra,ESPN
 2008-0215,Eskişehirspor,Luka Vicko,62,,normal,ESPN
 2008-0216,Trabzonspor,Gomes da Costa Carlos Alanzinho,7,,normal,ESPN
-2008-0216,Galatasaray,Milan Baros,19,,normal,ESPN
+2008-0216,Galatasaray,Milan Baroš,19,,normal,ESPN
 2008-0216,Galatasaray,Arda Turan,66,,normal,ESPN
 2008-0216,Trabzonspor,Gustavo Colman,84,,normal,ESPN
 2008-0217,Fenerbahçe,Daniel Güiza,4,,normal,ESPN
@@ -1848,7 +1848,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0232,Fenerbahçe,de Souza Deivid,59,,normal,ESPN
 2008-0232,Fenerbahçe,Daniel Güiza,87,,normal,ESPN
 2008-0232,Eskişehirspor,Batuhan Karadeniz,90,,normal,ESPN
-2008-0234,Galatasaray,Milan Baros,10,,normal,ESPN
+2008-0234,Galatasaray,Milan Baroš,10,,normal,ESPN
 2008-0235,Kocaelispor,Akeem Agbetu,2,,normal,ESPN
 2008-0235,Beşiktaş,Tomas Zapotocny,75,,penalti,ESPN
 2008-0235,Beşiktaş,Deivson Rogerio Da Silva Bobo,85,,normal,ESPN
@@ -1882,7 +1882,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0250,Denizlispor,Tijani Babangida,72,,normal,ESPN
 2008-0250,Kocaelispor,Murat Hacioglu,78,,normal,ESPN
 2008-0250,Denizlispor,Guray Vural,81,,normal,ESPN
-2008-0252,Galatasaray,Milan Baros,65,,normal,ESPN
+2008-0252,Galatasaray,Milan Baroš,65,,normal,ESPN
 2008-0253,Ankaragücü,Leonardo Iglesias,4,,normal,ESPN
 2008-0253,Ankaragücü,Silvino Joao Jaba,60,,penalti,ESPN
 2008-0253,Fenerbahçe,de Souza Deivid,78,,normal,ESPN
@@ -1911,7 +1911,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0265,Bursaspor,Shin Young-rok,82,,normal,ESPN
 2008-0265,Antalyaspor,Ali Zitouni,84,,normal,ESPN
 2008-0266,Fenerbahçe,Daniel Güiza,32,,normal,ESPN
-2008-0266,Fenerbahçe,Semih Senturk,54,,normal,ESPN
+2008-0266,Fenerbahçe,Semih Şentürk,54,,normal,ESPN
 2008-0266,Beşiktaş,Filip Holosko,65,,normal,ESPN
 2008-0267,Eskişehirspor,Anderson,31,,normal,ESPN
 2008-0267,Denizlispor,Ibrahima Bangoura,36,,normal,ESPN
@@ -1938,7 +1938,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0273,Eskişehirspor,Batuhan Karadeniz,36,,normal,ESPN
 2008-0273,Eskişehirspor,Batuhan Karadeniz,50,,normal,ESPN
 2008-0274,Fenerbahçe,Daniel Güiza,62,,normal,ESPN
-2008-0275,Galatasaray,Milan Baros,13,,penalti,ESPN
+2008-0275,Galatasaray,Milan Baroš,13,,penalti,ESPN
 2008-0276,Gençlerbirliği,Mustafa Pektemek,15,,normal,ESPN
 2008-0276,Gençlerbirliği,Mustafa Pektemek,26,,normal,ESPN
 2008-0276,Hacettepe,Mariel Everton Cosmo da Silva Tozo,62,,normal,ESPN
@@ -2072,16 +2072,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0019,Bursaspor,Omer Erdogan,25,,normal,ESPN
 2009-0022,Antalyaspor,Mile Jedinak,60,,normal,ESPN
 2009-0022,Antalyaspor,Veysel Cihan,84,,normal,ESPN
-2009-0023,Galatasaray,Milan Baros,14,,normal,ESPN
+2009-0023,Galatasaray,Milan Baroš,14,,normal,ESPN
 2009-0023,Kayserispor,Ariza Makukula,31,,normal,ESPN
 2009-0023,Galatasaray,Ariza Makukula,35,,contra,ESPN
 2009-0023,Galatasaray,Elano,65,,normal,ESPN
-2009-0023,Galatasaray,Milan Baros,89,,normal,ESPN
+2009-0023,Galatasaray,Milan Baroš,89,,normal,ESPN
 2009-0025,Manisaspor,Isaac Promise,18,,normal,ESPN
 2009-0026,Diyarbakırspor,Alhassan Weah,20,,normal,ESPN
 2009-0026,Fenerbahçe,Gökhan Gönül,36,,normal,ESPN
 2009-0026,Fenerbahçe,Colin Kazim-Richards,55,,normal,ESPN
-2009-0026,Fenerbahçe,Semih Senturk,69,,penalti,ESPN
+2009-0026,Fenerbahçe,Semih Şentürk,69,,penalti,ESPN
 2009-0028,İstanbul Başakşehir,Iskender Alin,7,,normal,ESPN
 2009-0028,Ankaragücü,Emre Aygun,39,,normal,ESPN
 2009-0028,İstanbul Başakşehir,Herve Tum,41,,normal,ESPN
@@ -2094,7 +2094,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0030,Kayserispor,Franco Cangele,84,,normal,ESPN
 2009-0031,Fenerbahçe,Daniel Güiza,80,,normal,ESPN
 2009-0031,Manisaspor,Ergin Keles,86,,normal,ESPN
-2009-0031,Fenerbahçe,Semih Senturk,90,,normal,ESPN
+2009-0031,Fenerbahçe,Semih Şentürk,90,,normal,ESPN
 2009-0032,Gençlerbirliği,Labinot Harbuzi,21,,normal,ESPN
 2009-0032,Gençlerbirliği,Mustafa Pektemek,59,,normal,ESPN
 2009-0032,Gençlerbirliği,Carlos Kahe,77,,normal,ESPN
@@ -2104,8 +2104,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0034,Bursaspor,Turgay Bahadir,12,,normal,ESPN
 2009-0034,Trabzonspor,Gustavo Colman,28,,normal,ESPN
 2009-0037,Galatasaray,Mustafa Sarp,4,,normal,ESPN
-2009-0037,Galatasaray,Milan Baros,65,,normal,ESPN
-2009-0037,Galatasaray,Milan Baros,82,,normal,ESPN
+2009-0037,Galatasaray,Milan Baroš,65,,normal,ESPN
+2009-0037,Galatasaray,Milan Baroš,82,,normal,ESPN
 2009-0039,Manisaspor,Josh Simpson,8,,normal,ESPN
 2009-0039,Manisaspor,Isaac Promise,45,,normal,ESPN
 2009-0039,Sivasspor,Ibrahim Sahin,54,,normal,ESPN
@@ -2154,7 +2154,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0056,Gençlerbirliği,Bilal Cubukcu,76,,normal,ESPN
 2009-0057,Fenerbahçe,Colin Kazim-Richards,10,,normal,ESPN
 2009-0057,Antalyaspor,Ali Zitouni,21,,normal,ESPN
-2009-0057,Fenerbahçe,Semih Senturk,90,,normal,ESPN
+2009-0057,Fenerbahçe,Semih Şentürk,90,,normal,ESPN
 2009-0058,Bursaspor,Volkan Sen,30,,normal,ESPN
 2009-0058,Bursaspor,Dimitar Ivanov Ivankov,48,,penalti,ESPN
 2009-0058,Bursaspor,Ivan Ergic,66,,normal,ESPN
@@ -2202,9 +2202,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0077,Trabzonspor,Tayfun Cora,44,,normal,ESPN
 2009-0077,Trabzonspor,Gustavo Colman,54,,normal,ESPN
 2009-0077,Galatasaray,Arda Turan,69,,normal,ESPN
-2009-0077,Galatasaray,Milan Baros,71,,normal,ESPN
+2009-0077,Galatasaray,Milan Baroš,71,,normal,ESPN
 2009-0077,Trabzonspor,Gustavo Colman,86,,normal,ESPN
-2009-0078,Fenerbahçe,Semih Senturk,25,,normal,ESPN
+2009-0078,Fenerbahçe,Semih Şentürk,25,,normal,ESPN
 2009-0078,Gaziantepspor,Julio César da Silva,84,,normal,ESPN
 2009-0078,Gaziantepspor,Julio César da Silva,90,,normal,ESPN
 2009-0079,Gençlerbirliği,Mustafa Pektemek,58,,normal,ESPN
@@ -2406,9 +2406,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0165,Denizlispor,Engin Memisler,54,,normal,ESPN
 2009-0165,Galatasaray,Jô,61,,normal,ESPN
 2009-0166,Kayserispor,Ariza Makukula,49,,normal,ESPN
-2009-0169,Fenerbahçe,Semih Senturk,30,,normal,ESPN
+2009-0169,Fenerbahçe,Semih Şentürk,30,,normal,ESPN
 2009-0169,Sivasspor,Mehmet Yildiz,37,,normal,ESPN
-2009-0169,Fenerbahçe,Semih Senturk,55,,normal,ESPN
+2009-0169,Fenerbahçe,Semih Şentürk,55,,normal,ESPN
 2009-0169,Fenerbahçe,Ugur Boral,66,,normal,ESPN
 2009-0169,Fenerbahçe,Ugur Boral,70,,normal,ESPN
 2009-0169,Fenerbahçe,Gökhan Gönül,84,,normal,ESPN
@@ -2514,7 +2514,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0221,Bursaspor,Omer Erdogan,89,,normal,ESPN
 2009-0222,Galatasaray,Jô,4,,normal,ESPN
 2009-0222,Galatasaray,Abdulkader Keita,37,,normal,ESPN
-2009-0222,Galatasaray,Milan Baros,90,,normal,ESPN
+2009-0222,Galatasaray,Milan Baroš,90,,normal,ESPN
 2009-0223,Eskişehirspor,Koray Arslan,10,,normal,ESPN
 2009-0223,Kayserispor,Gokhan Emreciksin,80,,penalti,ESPN
 2009-0223,Eskişehirspor,Mehmet Yilmaz,86,,normal,ESPN
@@ -2578,10 +2578,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0255,İstanbul Başakşehir,Ali Guzeldal,64,,normal,ESPN
 2009-0255,İstanbul Başakşehir,Iskender Alin,70,,normal,ESPN
 2009-0257,Denizlispor,Tijani Babangida,89,,normal,ESPN
-2009-0258,Galatasaray,Milan Baros,18,,normal,ESPN
-2009-0258,Galatasaray,Milan Baros,28,,normal,ESPN
+2009-0258,Galatasaray,Milan Baroš,18,,normal,ESPN
+2009-0258,Galatasaray,Milan Baroš,28,,normal,ESPN
 2009-0258,Galatasaray,Lucas Neill,51,,normal,ESPN
-2009-0258,Galatasaray,Milan Baros,52,,normal,ESPN
+2009-0258,Galatasaray,Milan Baroš,52,,normal,ESPN
 2009-0258,Diyarbakırspor,Alper Aydin,72,,normal,ESPN
 2009-0260,Kasımpaşa,Cenk Isler,34,,normal,ESPN
 2009-0260,Kasımpaşa,Sahin Aygunes,59,,normal,ESPN
@@ -2603,7 +2603,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0265,Kayserispor,Alioum Saidou,62,,normal,ESPN
 2009-0266,Fenerbahçe,De Souza Alexsandro Alex,2,,normal,ESPN
 2009-0267,Galatasaray,Abdulkader Keita,31,,normal,ESPN
-2009-0267,Galatasaray,Milan Baros,64,,normal,ESPN
+2009-0267,Galatasaray,Milan Baroš,64,,normal,ESPN
 2009-0267,Manisaspor,Mehmet Topal,74,,contra,ESPN
 2009-0269,İstanbul Başakşehir,Orhan Sam,10,,contra,ESPN
 2009-0269,Gençlerbirliği,Mustafa Pektemek,37,,normal,ESPN
@@ -2632,7 +2632,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0281,Bursaspor,Dimitar Ivanov Ivankov,37,,penalti,ESPN
 2009-0282,Fenerbahçe,De Souza Alexsandro Alex,13,,normal,ESPN
 2009-0282,Fenerbahçe,Özer Hurmaci,24,,normal,ESPN
-2009-0284,Galatasaray,Milan Baros,23,,normal,ESPN
+2009-0284,Galatasaray,Milan Baroš,23,,normal,ESPN
 2009-0285,Antalyaspor,Necati Ates,48,,normal,ESPN
 2009-0286,Denizlispor,Branimir Bajic,13,,normal,ESPN
 2009-0286,Denizlispor,Douglas Peruibe,22,,normal,ESPN
@@ -2688,8 +2688,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0004,Sivasspor,Cihan Yilmaz,60,,normal,ESPN
 2010-0005,Trabzonspor,Teofilo Gutierrez,70,,normal,ESPN
 2010-0005,Trabzonspor,Teofilo Gutierrez,82,,normal,ESPN
-2010-0006,Fenerbahçe,Semih Senturk,8,,normal,ESPN
-2010-0006,Fenerbahçe,Semih Senturk,13,,normal,ESPN
+2010-0006,Fenerbahçe,Semih Şentürk,8,,normal,ESPN
+2010-0006,Fenerbahçe,Semih Şentürk,13,,normal,ESPN
 2010-0006,Fenerbahçe,De Souza Alexsandro Alex,24,,normal,ESPN
 2010-0006,Fenerbahçe,Gökhan Gönül,28,,normal,ESPN
 2010-0007,Karabükspor,Emmanuel Emenike,46,,normal,ESPN
@@ -2732,7 +2732,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0023,İstanbul Başakşehir,Ibrahim Akin,50,,normal,ESPN
 2010-0023,İstanbul Başakşehir,Herve Tum,68,,normal,ESPN
 2010-0023,Kasımpaşa,Luiz Henrique,90,,normal,ESPN
-2010-0024,Galatasaray,Milan Baros,4,,normal,ESPN
+2010-0024,Galatasaray,Milan Baroš,4,,normal,ESPN
 2010-0024,Eskişehirspor,Luka Vicko,37,,normal,ESPN
 2010-0024,Galatasaray,Volkan Yaman,68,,contra,ESPN
 2010-0024,Galatasaray,Servet Cetin,71,,normal,ESPN
@@ -2800,9 +2800,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0047,Beşiktaş,Deivson Rogerio Da Silva Bobo,90,,normal,ESPN
 2010-0048,Gaziantepspor,Serdar Kurtulus,20,,normal,ESPN
 2010-0049,Gençlerbirliği,Shane Smeltz,45,,penalti,ESPN
-2010-0050,Galatasaray,Milan Baros,5,,normal,ESPN
-2010-0050,Galatasaray,Milan Baros,11,,penalti,ESPN
-2010-0050,Galatasaray,Milan Baros,41,,normal,ESPN
+2010-0050,Galatasaray,Milan Baroš,5,,normal,ESPN
+2010-0050,Galatasaray,Milan Baroš,11,,penalti,ESPN
+2010-0050,Galatasaray,Milan Baroš,41,,normal,ESPN
 2010-0050,İstanbul Başakşehir,Herve Tum,66,,normal,ESPN
 2010-0052,Konyaspor,Ivan Lietava,1,,normal,ESPN
 2010-0052,Karabükspor,Florin Cernat,15,,normal,ESPN
@@ -2850,9 +2850,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0067,Gaziantepspor,Ivelin Popov,44,,normal,ESPN
 2010-0068,Ankaragücü,Metin Akan,4,,normal,ESPN
 2010-0068,Ankaragücü,Ozgur Cek,51,,normal,ESPN
-2010-0068,Galatasaray,Milan Baros,57,,normal,ESPN
+2010-0068,Galatasaray,Milan Baroš,57,,normal,ESPN
 2010-0068,Ankaragücü,Stanislav Sestak,60,,normal,ESPN
-2010-0068,Galatasaray,Milan Baros,65,,normal,ESPN
+2010-0068,Galatasaray,Milan Baroš,65,,normal,ESPN
 2010-0068,Ankaragücü,Turgut Dogan Sahin,90,,normal,ESPN
 2010-0069,Gençlerbirliği,Billy Mehmet,6,,penalti,ESPN
 2010-0069,Antalyaspor,Kerem Seras,29,,normal,ESPN
@@ -2873,7 +2873,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0071,Kayserispor,Marcelo Zalayeta,84,,normal,ESPN
 2010-0072,Fenerbahçe,Emre Belözoglu,26,,normal,ESPN
 2010-0072,Konyaspor,Peter Grajciar,31,,normal,ESPN
-2010-0072,Fenerbahçe,Semih Senturk,34,,normal,ESPN
+2010-0072,Fenerbahçe,Semih Şentürk,34,,normal,ESPN
 2010-0072,Fenerbahçe,Miroslav Stoch,41,,normal,ESPN
 2010-0072,Fenerbahçe,Diego Lugano,64,,normal,ESPN
 2010-0073,Eskişehirspor,Sezgin Coskun,11,,normal,ESPN
@@ -2897,7 +2897,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0080,Kasımpaşa,Fernando Varela,25,,normal,ESPN
 2010-0080,Manisaspor,Josh Simpson,30,,normal,ESPN
 2010-0081,Kayserispor,Furkan Ozcal,90,,normal,ESPN
-2010-0082,Fenerbahçe,Semih Senturk,17,,normal,ESPN
+2010-0082,Fenerbahçe,Semih Şentürk,17,,normal,ESPN
 2010-0082,Bursaspor,Ivan Ergic,52,,normal,ESPN
 2010-0084,Galatasaray,Servet Cetin,31,,normal,ESPN
 2010-0084,Galatasaray,Juan Pablo Pino,34,,normal,ESPN
@@ -2925,10 +2925,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0093,Bursaspor,Ozan Ipek,74,,normal,ESPN
 2010-0094,Fenerbahçe,De Souza Alexsandro Alex,4,,penalti,ESPN
 2010-0094,Eskişehirspor,Sezer Ozturk,11,,normal,ESPN
-2010-0094,Fenerbahçe,Semih Senturk,18,,normal,ESPN
+2010-0094,Fenerbahçe,Semih Şentürk,18,,normal,ESPN
 2010-0094,Fenerbahçe,Gökhan Gönül,45,,normal,ESPN
 2010-0094,Eskişehirspor,Serdar Ozbayraktar,65,,normal,ESPN
-2010-0094,Fenerbahçe,Semih Senturk,72,,normal,ESPN
+2010-0094,Fenerbahçe,Semih Şentürk,72,,normal,ESPN
 2010-0095,Karabükspor,Emmanuel Emenike,7,,normal,ESPN
 2010-0095,Karabükspor,Emmanuel Emenike,11,,normal,ESPN
 2010-0095,Karabükspor,Emmanuel Emenike,59,,normal,ESPN
@@ -2980,7 +2980,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0117,Fenerbahçe,De Souza Alexsandro Alex,23,,normal,ESPN
 2010-0117,Bucaspor,Manucho,65,,normal,ESPN
 2010-0117,Fenerbahçe,Mamadou Niang,81,,normal,ESPN
-2010-0117,Fenerbahçe,Semih Senturk,86,,normal,ESPN
+2010-0117,Fenerbahçe,Semih Şentürk,86,,normal,ESPN
 2010-0117,Bucaspor,Musa Aydin,88,,normal,ESPN
 2010-0118,Manisaspor,Mehmet Güven,18,,normal,ESPN
 2010-0118,Eskişehirspor,Burhan Eser,74,,normal,ESPN
@@ -3132,7 +3132,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0177,Galatasaray,Harry Kewell,45,,normal,ESPN
 2010-0177,Eskişehirspor,Burhan Eser,75,,normal,ESPN
 2010-0177,Eskişehirspor,Umit Karan,77,,normal,ESPN
-2010-0177,Galatasaray,Milan Baros,82,,normal,ESPN
+2010-0177,Galatasaray,Milan Baroš,82,,normal,ESPN
 2010-0178,Gençlerbirliği,Oktay Delibalta,64,,normal,ESPN
 2010-0179,Gaziantepspor,Ivelin Popov,74,,normal,ESPN
 2010-0179,Gaziantepspor,Olcan Adin,90,,normal,ESPN
@@ -3203,7 +3203,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0202,Gaziantepspor,Cenk Tosun,3,,normal,ESPN
 2010-0202,Gaziantepspor,Cenk Tosun,37,,normal,ESPN
 2010-0202,Eskişehirspor,Umit Karan,87,,normal,ESPN
-2010-0203,Galatasaray,Milan Baros,32,,normal,ESPN
+2010-0203,Galatasaray,Milan Baroš,32,,normal,ESPN
 2010-0203,İstanbul Başakşehir,Samuel Holmén,61,,normal,ESPN
 2010-0203,İstanbul Başakşehir,Ibrahim Akin,66,,normal,ESPN
 2010-0203,İstanbul Başakşehir,Ibrahim Akin,76,,penalti,ESPN
@@ -3264,10 +3264,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0223,Gaziantepspor,Cenk Tosun,11,,normal,ESPN
 2010-0223,Bucaspor,Ali Kucik,39,,normal,ESPN
 2010-0224,Fenerbahçe,Mamadou Niang,16,,normal,ESPN
-2010-0224,Fenerbahçe,Semih Senturk,77,,normal,ESPN
+2010-0224,Fenerbahçe,Semih Şentürk,77,,normal,ESPN
 2010-0225,Sivasspor,Ricardo Pedriel,3,,normal,ESPN
 2010-0226,Galatasaray,Colin Kazim-Richards,14,,normal,ESPN
-2010-0226,Fenerbahçe,Semih Senturk,75,,normal,ESPN
+2010-0226,Fenerbahçe,Semih Şentürk,75,,normal,ESPN
 2010-0226,Fenerbahçe,De Souza Alexsandro Alex,87,,normal,ESPN
 2010-0227,Kayserispor,Marcelo Zalayeta,22,,normal,ESPN
 2010-0227,Beşiktaş,Hugo Almeida,61,,normal,ESPN
@@ -3324,7 +3324,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0246,Eskişehirspor,Batuhan Karadeniz,6,,normal,ESPN
 2010-0246,Fenerbahçe,Caner Erkin,10,,normal,ESPN
 2010-0246,Fenerbahçe,Mamadou Niang,14,,normal,ESPN
-2010-0246,Fenerbahçe,Semih Senturk,86,,normal,ESPN
+2010-0246,Fenerbahçe,Semih Şentürk,86,,normal,ESPN
 2010-0248,Trabzonspor,Burak Yilmaz,81,,normal,ESPN
 2010-0249,Gaziantepspor,Olcan Adin,58,,normal,ESPN
 2010-0249,Gaziantepspor,Cenk Tosun,60,,normal,ESPN
@@ -3440,7 +3440,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0287,Sivasspor,Sedat Bayrak,73,,normal,ESPN
 2010-0288,Galatasaray,Bogdan Stancu,35,,normal,ESPN
 2010-0288,Kasımpaşa,Nikolay Dimitrov,45,,normal,ESPN
-2010-0288,Galatasaray,Milan Baros,60,,penalti,ESPN
+2010-0288,Galatasaray,Milan Baroš,60,,penalti,ESPN
 2010-0288,Galatasaray,Servet Cetin,81,,normal,ESPN
 2010-0289,Antalyaspor,Necati Ates,1,,normal,ESPN
 2010-0289,Karabükspor,Dyego Rocha Coelho,68,,normal,ESPN
@@ -3780,7 +3780,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0004,Antalyaspor,Samuel Eto'o,64,,normal,ESPN
 2015-0005,Ankaraspor,Mehmet Umut Nayir,88,,normal,ESPN
 2015-0005,Kayserispor,Sinan Bakıs,90,1,normal,ESPN
-2015-0006,Kasımpaşa,Adem Buyuk,80,,normal,ESPN
+2015-0006,Kasımpaşa,Adem Büyük,80,,normal,ESPN
 2015-0006,Kasımpaşa,Titi,89,,normal,ESPN
 2015-0006,Kasımpaşa,Yonathan Del Valle,90,3,normal,ESPN
 2015-0007,Akhisarspor,Custódio,20,,normal,ESPN
@@ -3973,7 +3973,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0078,Trabzonspor,Okay Yokuslu,50,,normal,ESPN
 2015-0079,Fenerbahçe,Diego,37,,normal,ESPN
 2015-0079,Galatasaray,Olcan Adin,84,,normal,ESPN
-2015-0080,İstanbul Başakşehir,Bekir Irtegun,28,,normal,ESPN
+2015-0080,İstanbul Başakşehir,Bekir Irtegün,28,,normal,ESPN
 2015-0080,İstanbul Başakşehir,Edin Visca,68,,normal,ESPN
 2015-0080,İstanbul Başakşehir,Mehmet Batdal,77,,normal,ESPN
 2015-0080,İstanbul Başakşehir,Edin Visca,82,,normal,ESPN
@@ -4089,7 +4089,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0123,Mersin İdmanyurdu,Gokcek Luis da Silva Medeiros Vederson,13,,penalti,ESPN
 2015-0123,Mersin İdmanyurdu,Serkan Balci,71,,normal,ESPN
 2015-0123,Mersin İdmanyurdu,Welliton,74,,normal,ESPN
-2015-0124,İstanbul Başakşehir,Bekir Irtegun,78,,normal,ESPN
+2015-0124,İstanbul Başakşehir,Bekir Irtegün,78,,normal,ESPN
 2015-0124,İstanbul Başakşehir,Marcio Jose da Costa Mossoro,84,,normal,ESPN
 2015-0125,Akhisarspor,Douglas Ferreira,90,2,normal,ESPN
 2015-0126,Trabzonspor,Óscar Cardozo,17,,normal,ESPN
@@ -4267,7 +4267,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0196,Kayserispor,Marko Simic,73,,normal,ESPN
 2015-0196,Gaziantepspor,Ilhan Parlak,87,,normal,ESPN
 2015-0197,Beşiktaş,Mario Gómez,64,,normal,ESPN
-2015-0198,İstanbul Başakşehir,Bekir Irtegun,50,,normal,ESPN
+2015-0198,İstanbul Başakşehir,Bekir Irtegün,50,,normal,ESPN
 2015-0199,Bursaspor,Pablo Batalla,25,,normal,ESPN
 2015-0200,Konyaspor,Abdoulrazak Traore,62,,normal,ESPN
 2015-0200,Konyaspor,Riad Bajic,76,,normal,ESPN
@@ -4327,7 +4327,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0225,Beşiktaş,Olcay Sahan,86,,normal,ESPN
 2015-0228,Ankaraspor,Cifci Ugur,90,,contra,ESPN
 2015-0228,Ankaraspor,Musa Cagiran,3,,normal,ESPN
-2015-0228,Gençlerbirliği,Selcuk Sahin,34,,normal,ESPN
+2015-0228,Gençlerbirliği,Selçuk Sahin,34,,normal,ESPN
 2015-0228,Ankaraspor,Aminu Umar,49,,normal,ESPN
 2015-0229,Beşiktaş,Oguzhan Özyakup,27,,normal,ESPN
 2015-0230,Trabzonspor,Aytac Kara,61,,normal,ESPN
@@ -4429,7 +4429,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0268,Mersin İdmanyurdu,Mehmet Tas,37,,normal,ESPN
 2015-0268,Eskişehirspor,Mehmet Ucar,55,,normal,ESPN
 2015-0270,Gençlerbirliği,Mostapha Kabir,19,,normal,ESPN
-2015-0270,Gençlerbirliği,Selcuk Sahin,60,,normal,ESPN
+2015-0270,Gençlerbirliği,Selçuk Sahin,60,,normal,ESPN
 2015-0270,Gaziantepspor,Anton Putsilo,63,,normal,ESPN
 2015-0270,Gençlerbirliği,Bogdan Stancu,68,,normal,ESPN
 2015-0274,Eskişehirspor,Engin Bekdemir,45,,penalti,ESPN
@@ -4480,7 +4480,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0296,Fenerbahçe,Robin van Persie,38,,normal,ESPN
 2015-0296,Gençlerbirliği,Serdar Gürler,61,,normal,ESPN
 2015-0296,Fenerbahçe,Robin van Persie,75,,normal,ESPN
-2015-0297,Kasımpaşa,Adem Buyuk,19,,normal,ESPN
+2015-0297,Kasımpaşa,Adem Büyük,19,,normal,ESPN
 2015-0297,Kasımpaşa,Bengali-Fodé Koita,35,,normal,ESPN
 2015-0297,Kasımpaşa,Ezequiel Scarione,44,,normal,ESPN
 2015-0297,Kasımpaşa,Andre Pereira Castro,56,,normal,ESPN
@@ -4515,7 +4515,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0306,Kasımpaşa,Yonathan Del Valle,33,,normal,ESPN
 2015-0306,Kasımpaşa,Eren Derdiyok,40,,normal,ESPN
 2015-0306,Kasımpaşa,Ezequiel Scarione,83,,normal,ESPN
-2015-0306,Kasımpaşa,Adem Buyuk,85,,normal,ESPN
+2015-0306,Kasımpaşa,Adem Büyük,85,,normal,ESPN
 2015-0306,Kasımpaşa,Titi,88,,normal,ESPN
 2016-0001,Adanaspor,Renan Diniz,24,,normal,ESPN
 2016-0001,Bursaspor,Ertugrul Ersoy,57,,normal,ESPN
@@ -5357,14 +5357,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0009,Galatasaray,Tolga Cigerci,16,,normal,ESPN
 2017-0009,Kayserispor,Levent Gülen,29,,normal,ESPN
 2017-0009,Galatasaray,Younès Belhanda,35,,normal,ESPN
-2017-0009,Galatasaray,Bafetimbi Gomis,37,,normal,ESPN
-2017-0009,Galatasaray,Bafetimbi Gomis,87,,normal,ESPN
+2017-0009,Galatasaray,Bafétimbi Gomis,37,,normal,ESPN
+2017-0009,Galatasaray,Bafétimbi Gomis,87,,normal,ESPN
 2017-0010,Beşiktaş,Ryan Babel,7,,normal,ESPN
 2017-0010,Kasımpaşa,Markus Neumayr,23,,normal,ESPN
 2017-0010,Beşiktaş,Talisca,34,,normal,ESPN
 2017-0010,Kasımpaşa,Trézéguet,78,,normal,ESPN
 2017-0011,Galatasaray,Maicon,14,,normal,ESPN
-2017-0011,Galatasaray,Bafetimbi Gomis,31,,normal,ESPN
+2017-0011,Galatasaray,Bafétimbi Gomis,31,,normal,ESPN
 2017-0011,Galatasaray,Tolga Cigerci,56,,normal,ESPN
 2017-0011,Ankaraspor,Serdar Gürler,58,,normal,ESPN
 2017-0012,Bursaspor,Emmanuel Badu,38,,normal,ESPN
@@ -5394,7 +5394,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0019,Alanyaspor,Emre Akbaba,90,2,normal,ESPN
 2017-0020,Galatasaray,Tolga Cigerci,41,,normal,ESPN
 2017-0020,Galatasaray,Tolga Cigerci,71,,normal,ESPN
-2017-0020,Galatasaray,Bafetimbi Gomis,83,,penalti,ESPN
+2017-0020,Galatasaray,Bafétimbi Gomis,83,,penalti,ESPN
 2017-0021,Beşiktaş,Dusko Tosic,18,,normal,ESPN
 2017-0021,Bursaspor,Dzon Delarge,23,,normal,ESPN
 2017-0021,Beşiktaş,Atiba Hutchinson,64,,normal,ESPN
@@ -5430,7 +5430,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0031,Kayserispor,Nikola Stojiljkovic,83,,normal,ESPN
 2017-0032,Göztepe,Tayfur Bingöl,25,,normal,ESPN
 2017-0032,Göztepe,Adis Jahovic,45,3,penalti,ESPN
-2017-0033,Galatasaray,Bafetimbi Gomis,34,,normal,ESPN
+2017-0033,Galatasaray,Bafétimbi Gomis,34,,normal,ESPN
 2017-0033,Antalyaspor,Samuel Eto'o,82,,normal,ESPN
 2017-0034,Bursaspor,Pablo Batalla,51,,normal,ESPN
 2017-0034,Bursaspor,Dzon Delarge,66,,normal,ESPN
@@ -5449,8 +5449,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0038,Karabükspor,Gheorghe Grozav,6,,normal,ESPN
 2017-0038,Akhisarspor,Paulo Henrique,27,,normal,ESPN
 2017-0038,Akhisarspor,Soner Aydogdu,58,,penalti,ESPN
-2017-0039,Galatasaray,Bafetimbi Gomis,44,,normal,ESPN
-2017-0039,Galatasaray,Bafetimbi Gomis,79,,normal,ESPN
+2017-0039,Galatasaray,Bafétimbi Gomis,44,,normal,ESPN
+2017-0039,Galatasaray,Bafétimbi Gomis,79,,normal,ESPN
 2017-0040,Bursaspor,William Troost-Ekong,12,,normal,ESPN
 2017-0040,Bursaspor,Pablo Batalla,45,3,normal,ESPN
 2017-0040,Bursaspor,Jires Kembo-Ekoko,48,,normal,ESPN
@@ -5550,8 +5550,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0065,Antalyaspor,Maicon,27,,normal,ESPN
 2017-0065,Göztepe,Ömer Sismanoglu,90,2,normal,ESPN
 2017-0066,Karabükspor,Gabriel Torje,77,,normal,ESPN
-2017-0067,Galatasaray,Bafetimbi Gomis,54,,normal,ESPN
-2017-0067,Galatasaray,Bafetimbi Gomis,77,,penalti,ESPN
+2017-0067,Galatasaray,Bafétimbi Gomis,54,,normal,ESPN
+2017-0067,Galatasaray,Bafétimbi Gomis,77,,penalti,ESPN
 2017-0068,Alanyaspor,Emre Akbaba,9,,normal,ESPN
 2017-0068,İstanbul Başakşehir,Emre Belözoglu,18,,normal,ESPN
 2017-0068,İstanbul Başakşehir,Emmanuel Adebayor,56,,normal,ESPN
@@ -5627,9 +5627,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0090,Kayserispor,Asamoah Gyan,90,5,normal,ESPN
 2017-0091,Galatasaray,Mariano ,7,,normal,ESPN
 2017-0091,Galatasaray,Maicon,43,,normal,ESPN
-2017-0091,Galatasaray,Bafetimbi Gomis,46,,normal,ESPN
+2017-0091,Galatasaray,Bafétimbi Gomis,46,,normal,ESPN
 2017-0091,Galatasaray,Tolga Cigerci,50,,normal,ESPN
-2017-0091,Galatasaray,Bafetimbi Gomis,81,,penalti,ESPN
+2017-0091,Galatasaray,Bafétimbi Gomis,81,,penalti,ESPN
 2017-0091,Gençlerbirliği,Aleksandar Scekic,84,,normal,ESPN
 2017-0092,Fenerbahçe,Giuliano ,7,,normal,ESPN
 2017-0092,Ankaraspor,Aminu Umar,89,,normal,ESPN
@@ -5657,7 +5657,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0102,Antalyaspor,Samuel Eto'o,85,,normal,ESPN
 2017-0103,İstanbul Başakşehir,Joseph Attamah,25,,normal,ESPN
 2017-0103,İstanbul Başakşehir,Emmanuel Adebayor,42,,normal,ESPN
-2017-0103,Galatasaray,Bafetimbi Gomis,55,,normal,ESPN
+2017-0103,Galatasaray,Bafétimbi Gomis,55,,normal,ESPN
 2017-0103,İstanbul Başakşehir,Emmanuel Adebayor,58,,normal,ESPN
 2017-0103,İstanbul Başakşehir,Emmanuel Adebayor,76,,penalti,ESPN
 2017-0103,İstanbul Başakşehir,Kerim Frei,89,,normal,ESPN
@@ -5682,7 +5682,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0109,Ankaraspor,Serdar Gürler,39,,normal,ESPN
 2017-0109,Ankaraspor,Serdar Gürler,79,,normal,ESPN
 2017-0110,Galatasaray,Yasin Oztekin,33,,normal,ESPN
-2017-0110,Galatasaray,Bafetimbi Gomis,88,,normal,ESPN
+2017-0110,Galatasaray,Bafétimbi Gomis,88,,normal,ESPN
 2017-0111,Göztepe,Selçuk Sahin,69,,normal,ESPN
 2017-0111,Göztepe,Halil Akbunar,79,,normal,ESPN
 2017-0113,Fenerbahçe,Giuliano ,45,,normal,ESPN
@@ -5724,7 +5724,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0129,Akhisarspor,Maicon,16,,contra,ESPN
 2017-0129,Akhisarspor,Olcan Adin,45,,normal,ESPN
 2017-0129,Galatasaray,Fernando,49,,normal,ESPN
-2017-0129,Galatasaray,Bafetimbi Gomis,51,,normal,ESPN
+2017-0129,Galatasaray,Bafétimbi Gomis,51,,normal,ESPN
 2017-0129,Galatasaray,Younès Belhanda,70,,normal,ESPN
 2017-0129,Galatasaray,Sofiane Feghouli,90,4,normal,ESPN
 2017-0130,Trabzonspor,Burak Yilmaz,45,1,normal,ESPN
@@ -5828,7 +5828,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0165,Alanyaspor,Junior Fernándes,59,,normal,ESPN
 2017-0165,Alanyaspor,Emre Akbaba,62,,normal,ESPN
 2017-0166,Galatasaray,Sofiane Feghouli,37,,normal,ESPN
-2017-0166,Galatasaray,Bafetimbi Gomis,88,,normal,ESPN
+2017-0166,Galatasaray,Bafétimbi Gomis,88,,normal,ESPN
 2017-0167,Kayserispor,Stéphane Badji,20,,normal,ESPN
 2017-0167,Göztepe,Tayfur Bingöl,72,,normal,ESPN
 2017-0168,Antalyaspor,Emre Güral,21,,normal,ESPN
@@ -5883,8 +5883,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0187,Kayserispor,Umut Bulut,66,,normal,ESPN
 2017-0188,Fenerbahçe,Fernandão,32,,normal,ESPN
 2017-0188,Fenerbahçe,Fernandão,56,,normal,ESPN
-2017-0189,Galatasaray,Bafetimbi Gomis,14,,normal,ESPN
-2017-0189,Galatasaray,Bafetimbi Gomis,20,,normal,ESPN
+2017-0189,Galatasaray,Bafétimbi Gomis,14,,normal,ESPN
+2017-0189,Galatasaray,Bafétimbi Gomis,20,,normal,ESPN
 2017-0189,Galatasaray,Sofiane Feghouli,38,,normal,ESPN
 2017-0190,Beşiktaş,Atiba Hutchinson,27,,normal,ESPN
 2017-0190,Konyaspor,Adis Jahovic,60,,normal,ESPN
@@ -5912,11 +5912,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0199,Akhisarspor,Yevhen Seleznyov,15,,normal,ESPN
 2017-0199,Akhisarspor,Yevhen Seleznyov,68,,normal,ESPN
 2017-0199,Akhisarspor,Sérginho,88,,normal,ESPN
-2017-0200,Galatasaray,Bafetimbi Gomis,11,,normal,ESPN
+2017-0200,Galatasaray,Bafétimbi Gomis,11,,normal,ESPN
 2017-0200,Galatasaray,Garry Rodrigues,42,,normal,ESPN
 2017-0200,Galatasaray,Serdar Aziz,49,,normal,ESPN
-2017-0200,Galatasaray,Bafetimbi Gomis,72,,normal,ESPN
-2017-0200,Galatasaray,Bafetimbi Gomis,90,3,normal,ESPN
+2017-0200,Galatasaray,Bafétimbi Gomis,72,,normal,ESPN
+2017-0200,Galatasaray,Bafétimbi Gomis,90,3,normal,ESPN
 2017-0201,Alanyaspor,Emre Akbaba,8,,normal,ESPN
 2017-0201,Trabzonspor,Burak Yilmaz,68,,normal,ESPN
 2017-0201,Trabzonspor,Abdülkadir Ömür,77,,normal,ESPN
@@ -5937,11 +5937,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0207,İstanbul Başakşehir,Emmanuel Adebayor,28,,normal,ESPN
 2017-0207,Gençlerbirliği,Abdul Khalili,50,,normal,ESPN
 2017-0208,Bursaspor,Bogdan Stancu,76,,normal,ESPN
-2017-0209,Galatasaray,Bafetimbi Gomis,5,,normal,ESPN
+2017-0209,Galatasaray,Bafétimbi Gomis,5,,normal,ESPN
 2017-0209,Galatasaray,Ozgur Yilmaz,16,,contra,ESPN
-2017-0209,Galatasaray,Bafetimbi Gomis,18,,normal,ESPN
-2017-0209,Galatasaray,Bafetimbi Gomis,25,,normal,ESPN
-2017-0209,Galatasaray,Bafetimbi Gomis,33,,normal,ESPN
+2017-0209,Galatasaray,Bafétimbi Gomis,18,,normal,ESPN
+2017-0209,Galatasaray,Bafétimbi Gomis,25,,normal,ESPN
+2017-0209,Galatasaray,Bafétimbi Gomis,33,,normal,ESPN
 2017-0209,Galatasaray,Garry Rodrigues,40,,normal,ESPN
 2017-0209,Galatasaray,Sinan Gumus,64,,normal,ESPN
 2017-0210,Ankaraspor,Payam Sadeghian,37,,penalti,ESPN
@@ -5976,7 +5976,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0220,Sivasspor,Arouna Koné,86,,penalti,ESPN
 2017-0220,Kasımpaşa,Mbaye Diagne,90,2,normal,ESPN
 2017-0221,Konyaspor,Wilfred Moke,2,,normal,ESPN
-2017-0221,Galatasaray,Bafetimbi Gomis,69,,normal,ESPN
+2017-0221,Galatasaray,Bafétimbi Gomis,69,,normal,ESPN
 2017-0221,Galatasaray,Sinan Gumus,86,,normal,ESPN
 2017-0222,Göztepe,Demba Ba,36,,normal,ESPN
 2017-0222,Göztepe,Demba Ba,74,,normal,ESPN
@@ -6027,7 +6027,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0239,İstanbul Başakşehir,Eljero Elia,46,,normal,ESPN
 2017-0239,İstanbul Başakşehir,Edin Visca,75,,normal,ESPN
 2017-0241,Galatasaray,Sofiane Feghouli,7,,normal,ESPN
-2017-0241,Galatasaray,Bafetimbi Gomis,60,,normal,ESPN
+2017-0241,Galatasaray,Bafétimbi Gomis,60,,normal,ESPN
 2017-0241,Trabzonspor,Juraj Kucka,90,2,normal,ESPN
 2017-0242,Kasımpaşa,Veysel Sari,24,,normal,ESPN
 2017-0242,Kasımpaşa,Trézéguet,90,2,normal,ESPN
@@ -6093,7 +6093,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0262,Kayserispor,Umut Bulut,54,,normal,ESPN
 2017-0262,İstanbul Başakşehir,Arda Turan,66,,normal,ESPN
 2017-0262,İstanbul Başakşehir,Eljero Elia,90,,normal,ESPN
-2017-0263,Galatasaray,Bafetimbi Gomis,4,,normal,ESPN
+2017-0263,Galatasaray,Bafétimbi Gomis,4,,normal,ESPN
 2017-0263,Galatasaray,Giorgos Tzavellas,16,,contra,ESPN
 2017-0263,Alanyaspor,Junior Fernándes,22,,normal,ESPN
 2017-0263,Alanyaspor,Emre Akbaba,60,,penalti,ESPN
@@ -6172,7 +6172,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0289,İstanbul Başakşehir,Riad Bajic,30,,normal,ESPN
 2017-0289,İstanbul Başakşehir,Edin Visca,76,,normal,ESPN
 2017-0290,Galatasaray,Younès Belhanda,1,,normal,ESPN
-2017-0290,Galatasaray,Bafetimbi Gomis,12,,normal,ESPN
+2017-0290,Galatasaray,Bafétimbi Gomis,12,,normal,ESPN
 2017-0291,Kasımpaşa,Mbaye Diagne,39,,normal,ESPN
 2017-0291,Kasımpaşa,Mbaye Diagne,49,,normal,ESPN
 2017-0291,Gençlerbirliği,Elvis Manu,64,,normal,ESPN
@@ -6230,7 +6230,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0304,Fenerbahçe,Roberto Soldado,65,,penalti,ESPN
 2017-0304,Konyaspor,Moryké Fofana,70,,normal,ESPN
 2017-0304,Konyaspor,Adis Jahovic,73,,normal,ESPN
-2017-0305,Galatasaray,Bafetimbi Gomis,66,,penalti,ESPN
+2017-0305,Galatasaray,Bafétimbi Gomis,66,,penalti,ESPN
 2017-0306,Kasımpaşa,Ahmed Ildiz,6,,normal,ESPN
 2017-0306,Kasımpaşa,Mbaye Diagne,27,,penalti,ESPN
 2017-0306,İstanbul Başakşehir,Edin Visca,30,,normal,ESPN
@@ -9596,8 +9596,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0258,Galatasaray,Victor Nelsson,3,,normal,ESPN
 2021-0258,Göztepe,Cherif Ndiaye,45,1,penalti,ESPN
 2021-0258,Göztepe,Cherif Ndiaye,70,,penalti,ESPN
-2021-0258,Galatasaray,Bafetimbi Gomis,87,,penalti,ESPN
-2021-0258,Galatasaray,Bafetimbi Gomis,90,9,penalti,ESPN
+2021-0258,Galatasaray,Bafétimbi Gomis,87,,penalti,ESPN
+2021-0258,Galatasaray,Bafétimbi Gomis,90,9,penalti,ESPN
 2021-0259,Konyaspor,Zymer Bytyqi,37,,normal,ESPN
 2021-0259,İstanbul Başakşehir,Fredrik Gulbrandsen,49,,normal,ESPN
 2021-0259,İstanbul Başakşehir,Musa Cagiran,62,,contra,ESPN
@@ -9630,7 +9630,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0267,Çaykur Rizespor,Tyler Boyd,49,,normal,ESPN
 2021-0267,Galatasaray,Ryan Babel,70,,penalti,ESPN
 2021-0267,Galatasaray,Patrick van Aanholt,87,,normal,ESPN
-2021-0267,Galatasaray,Bafetimbi Gomis,90,8,normal,ESPN
+2021-0267,Galatasaray,Bafétimbi Gomis,90,8,normal,ESPN
 2021-0268,Giresunspor,Mehmet Umut Nayir,27,,normal,ESPN
 2021-0268,Giresunspor,Alexis Pérez,51,,normal,ESPN
 2021-0268,Giresunspor,Muhammed Gumuskaya,69,,normal,ESPN
@@ -9733,7 +9733,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0298,Konyaspor,Zymer Bytyqi,35,,normal,ESPN
 2021-0298,Fenerbahçe,Kim Min-Jae,66,,normal,ESPN
 2021-0298,Fenerbahçe,Dimitris Pelkas,88,,normal,ESPN
-2021-0299,Galatasaray,Bafetimbi Gomis,34,,normal,ESPN
+2021-0299,Galatasaray,Bafétimbi Gomis,34,,normal,ESPN
 2021-0299,Gaziantep FK,Papy Djilobodji,45,4,normal,ESPN
 2021-0299,Gaziantep FK,Alexandru Maxim,71,,penalti,ESPN
 2021-0299,Gaziantep FK,João Figueiredo,81,,normal,ESPN
@@ -9743,7 +9743,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0301,Antalyaspor,Luiz Adriano,25,,normal,ESPN
 2021-0301,Antalyaspor,Haji Wright,70,,normal,ESPN
 2021-0301,Altay,Ahmed Rayan,74,,penalti,ESPN
-2021-0302,Galatasaray,Bafetimbi Gomis,4,,penalti,ESPN
+2021-0302,Galatasaray,Bafétimbi Gomis,4,,penalti,ESPN
 2021-0302,Galatasaray,Ryan Babel,12,,normal,ESPN
 2021-0303,Sivasspor,Olarenwaju Kayode,39,,normal,ESPN
 2021-0303,Sivasspor,Max Gradel,44,,normal,ESPN
@@ -9873,10 +9873,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0347,Yeni Malatyaspor,Nouha Dicko,31,,normal,ESPN
 2021-0347,Alanyaspor,Daniel João Santos Candeias,65,,normal,ESPN
 2021-0347,Alanyaspor,Oguz Aydin,66,,normal,ESPN
-2021-0348,Galatasaray,Bafetimbi Gomis,10,,normal,ESPN
+2021-0348,Galatasaray,Bafétimbi Gomis,10,,normal,ESPN
 2021-0348,Sivasspor,Mustapha Yatabaré,44,,normal,ESPN
 2021-0348,Sivasspor,Fredrik Ulvestad,49,,normal,ESPN
-2021-0348,Galatasaray,Bafetimbi Gomis,58,,penalti,ESPN
+2021-0348,Galatasaray,Bafétimbi Gomis,58,,penalti,ESPN
 2021-0348,Sivasspor,Ahmet Oguz,64,,normal,ESPN
 2021-0349,Göztepe,Makana Baku,7,,normal,ESPN
 2021-0349,Çaykur Rizespor,Kahraman Demirtapa,16,,contra,ESPN
@@ -9943,9 +9943,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0368,Altay,Martín Rodríguez,70,,normal,ESPN
 2021-0368,Trabzonspor,Tony Nwakaeme,84,,penalti,ESPN
 2021-0369,Adana Demirspor,Yunus Akgün,9,,normal,ESPN
-2021-0369,Galatasaray,Bafetimbi Gomis,30,,penalti,ESPN
+2021-0369,Galatasaray,Bafétimbi Gomis,30,,penalti,ESPN
 2021-0369,Galatasaray,Kerem Aktürkoglu,55,,normal,ESPN
-2021-0369,Galatasaray,Bafetimbi Gomis,63,,normal,ESPN
+2021-0369,Galatasaray,Bafétimbi Gomis,63,,normal,ESPN
 2021-0369,Adana Demirspor,Mario Balotelli,67,,normal,ESPN
 2021-0370,Çaykur Rizespor,Tyler Boyd,22,,normal,ESPN
 2021-0370,Sivasspor,Erdogan Yesilyurt,31,,normal,ESPN
@@ -9992,7 +9992,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0002,Beşiktaş,Rachid Ghezzal,90,6,normal,ESPN
 2022-0003,Gaziantep FK,Alexandru Maxim,22,,normal,ESPN
 2022-0003,Sivasspor,Max Gradel,64,,penalti,ESPN
-2022-0004,Galatasaray,Bafetimbi Gomis,90,,normal,ESPN
+2022-0004,Galatasaray,Bafétimbi Gomis,90,,normal,ESPN
 2022-0005,Adana Demirspor,Gökhan Inler,23,,normal,ESPN
 2022-0005,Adana Demirspor,Younès Belhanda,28,,normal,ESPN
 2022-0005,Giresunspor,Borja Sainz,56,,normal,ESPN
@@ -10034,7 +10034,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0017,Fenerbahçe,Enner Valencia,58,,normal,ESPN
 2022-0017,Fenerbahçe,Arda Güler,86,,normal,ESPN
 2022-0017,Fenerbahçe,Arda Güler,90,2,normal,ESPN
-2022-0019,Galatasaray,Bafetimbi Gomis,86,,normal,ESPN
+2022-0019,Galatasaray,Bafétimbi Gomis,86,,normal,ESPN
 2022-0020,Antalyaspor,Fernando,14,,normal,ESPN
 2022-0020,Antalyaspor,Haji Wright,40,,penalti,ESPN
 2022-0020,Trabzonspor,Enis Bardhi,45,5,normal,ESPN
@@ -10104,7 +10104,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0044,Hatayspor,Onur Ergün,21,,normal,ESPN
 2022-0044,Adana Demirspor,Tayyib Talha Sanuc,90,9,normal,ESPN
 2022-0045,Gaziantep FK,Ángelo Sagal,27,,normal,ESPN
-2022-0045,Galatasaray,Bafetimbi Gomis,36,,normal,ESPN
+2022-0045,Galatasaray,Bafétimbi Gomis,36,,normal,ESPN
 2022-0045,Galatasaray,Stelios Kitsiou,90,1,contra,ESPN
 2022-0046,Alanyaspor,Koka,65,,normal,ESPN
 2022-0046,Ankaragücü,Yasin Güreler,69,,normal,ESPN
@@ -10115,7 +10115,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0049,Gaziantep FK,Alexandru Maxim,59,,penalti,ESPN
 2022-0049,Ümraniyespor,Antonio Mrsic,90,,penalti,ESPN
 2022-0050,Kasımpaşa,Stéphane Bahoken,16,,normal,ESPN
-2022-0050,Galatasaray,Bafetimbi Gomis,20,,normal,ESPN
+2022-0050,Galatasaray,Bafétimbi Gomis,20,,normal,ESPN
 2022-0050,Galatasaray,Kerem Aktürkoglu,50,,normal,ESPN
 2022-0050,Galatasaray,Kerem Aktürkoglu,69,,normal,ESPN
 2022-0050,Kasımpaşa,Sadik Ciftpinar,90,,normal,ESPN
@@ -10359,8 +10359,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0131,Adana Demirspor,Emre Akbaba,11,,normal,ESPN
 2022-0131,Karagümrük,Fabio Borini,19,,normal,ESPN
 2022-0131,Adana Demirspor,Emre Akbaba,43,,normal,ESPN
-2022-0132,Galatasaray,Bafetimbi Gomis,15,,normal,ESPN
-2022-0132,Galatasaray,Bafetimbi Gomis,37,,normal,ESPN
+2022-0132,Galatasaray,Bafétimbi Gomis,15,,normal,ESPN
+2022-0132,Galatasaray,Bafétimbi Gomis,37,,normal,ESPN
 2022-0132,İstanbulspor,Mehmet Yesil,82,,normal,ESPN
 2022-0133,Gaziantep FK,João Figueiredo,71,,normal,ESPN
 2022-0133,Beşiktaş,Wout Weghorst,86,,normal,ESPN
@@ -10405,7 +10405,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0145,Ümraniyespor,Mehmet Umut Nayir,67,,penalti,ESPN
 2022-0146,Ankaragücü,Taylan Antalyali,7,,normal,ESPN
 2022-0146,Galatasaray,Baris Alper Yilmaz,16,,normal,ESPN
-2022-0146,Galatasaray,Bafetimbi Gomis,30,,normal,ESPN
+2022-0146,Galatasaray,Bafétimbi Gomis,30,,normal,ESPN
 2022-0147,Kasımpaşa,Mortadha Ben Ouanes,11,,normal,ESPN
 2022-0147,Kasımpaşa,Mamadou Fall,32,,normal,ESPN
 2022-0147,Kasımpaşa,Valentin Eysseric,67,,normal,ESPN
@@ -10461,7 +10461,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0162,Galatasaray,Kerem Aktürkoglu,9,,normal,ESPN
 2022-0162,Galatasaray,Juan Mata,45,4,normal,ESPN
 2022-0162,Galatasaray,Juan Mata,45,6,normal,ESPN
-2022-0162,Galatasaray,Bafetimbi Gomis,76,,normal,ESPN
+2022-0162,Galatasaray,Bafétimbi Gomis,76,,normal,ESPN
 2022-0163,Kayserispor,Majid Hosseini,23,,normal,ESPN
 2022-0163,Kayserispor,Olivier Kemen,31,,normal,ESPN
 2022-0163,Kayserispor,Gokhan Sazdagi,41,,normal,ESPN

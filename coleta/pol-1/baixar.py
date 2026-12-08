@@ -71,6 +71,69 @@ def wiki() -> None:
                 print(f"wiki Template:{mod}: {len(txt)}", flush=True)
 
 
+MESES_PL = {"stycznia": 1, "lutego": 2, "marca": 3, "kwietnia": 4, "maja": 5, "czerwca": 6, "lipca": 7, "sierpnia": 8,
+            "września": 9, "października": 10, "listopada": 11, "grudnia": 12}
+
+
+def _jogos_90(t: str, temporada: str) -> list[dict]:
+    """Jogos de uma página de liga do 90minut: mandante, placar, visitante e "2 sierpnia, 19:00 (16 000)"."""
+    a1 = int(temporada[:4])
+    res = []
+    for linha in re.findall(r"<tr align=\"left\">(.*?)</tr>", t, flags=re.S):
+        cels = [re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", c)).strip()
+                for c in re.findall(r"<td[^>]*>(.*?)</td>", linha, flags=re.S)]
+        if len(cels) < 4:
+            continue
+        p = re.match(r"^(\d+)-(\d+)", cels[1])
+        if not p:
+            continue
+        d = re.match(r"^(\d{1,2}) (\w+)(?: (\d{4}))?", cels[3])
+        data = None
+        if d and d.group(2) in MESES_PL:
+            mes = MESES_PL[d.group(2)]
+            ano = int(d.group(3)) if d.group(3) else (a1 if "/" not in temporada or mes >= 7 else a1 + 1)
+            data = f"{ano}-{mes:02d}-{int(d.group(1)):02d}"
+        h = re.search(r"(\d{1,2}:\d{2})", cels[3])
+        pub = re.search(r"\(\s*([\d ]+)\s*\)", cels[3])
+        res.append({"m": cels[0], "v": cels[2], "gm": int(p.group(1)), "gv": int(p.group(2)), "data": data,
+                    "hora": h.group(1) if h else None,
+                    "publico": int(pub.group(1).replace(" ", "")) if pub and pub.group(1).strip() else None,
+                    "resto": cels[3]})
+    return res
+
+
+def minut() -> None:
+    """90minut.pl: data, hora e público de cada jogo da 1ª divisão (POL1-003, POL1-004). O arquivo de temporadas
+    (archsezon.php) leva às páginas da liga ("Liga 1928", "I liga 1975/1976", "I liga 1952, grupa: I", "Ekstraklasa")."""
+    base = "http://www.90minut.pl"
+    pasta, cache = DADOS / "90minut", CACHE / "90minut-pol-1"
+    pasta.mkdir(parents=True, exist_ok=True)
+    arq = pegar(f"{base}/strona.php?id=archiwum_sezony", cache / "archiwum.html", espera=2).decode("iso-8859-2", "replace")
+    sezony = {}
+    for sid, rot in re.findall(r'href="/archsezon\.php\?id_sezon=(-?\d+)"[^>]*>([^<]+)<', arq):
+        a, _, b = rot.partition(" / ") if " / " in rot else rot.partition("/")
+        t = f"{a.strip()}/{b.strip()[-2:]}" if b else a.strip()
+        sezony.setdefault(t, sid)
+    for t in TEMPORADAS:
+        destino = pasta / f"pol1_{t.replace('/', '-')}.json"
+        if destino.exists() or t not in sezony:
+            continue
+        pg = pegar(f"{base}/archsezon.php?id_sezon={sezony[t]}", cache / f"archsezon_{sezony[t]}.html", espera=2)
+        pg = pg.decode("iso-8859-2", "replace")
+        ligas = [(u, r) for u, r in re.findall(r'href="(/liga/\d+/liga\d+\.html)"[^>]*>([^<]+)<', pg)
+                 if re.match(r"(?i)^(liga|i liga|.*ekstraklasa)\b", r.strip()) and not re.match(r"(?i)^ii", r.strip())
+                 and not re.search(r"(?i)kobiet|futsal|młod|junior", r)]   # sem a liga feminina, o futsal e as reservas
+        if any("ekstraklasa" in r.lower() for _, r in ligas):   # desde 2008/09 a "I liga" é a 2ª divisão
+            ligas = [(u, r) for u, r in ligas if "ekstraklasa" in r.lower()]
+        jogos = []
+        for u, rot in ligas:
+            html = pegar(base + u, cache / u.rsplit("/", 1)[1], espera=2).decode("iso-8859-2", "replace")
+            for j in _jogos_90(html, t):
+                jogos.append(dict(j, pagina=rot.strip(), url=base + u))
+        destino.write_text(json.dumps(jogos, ensure_ascii=False, indent=0), encoding="utf-8")
+        print(f"90minut {t}: {len(jogos)} jogos em {len(ligas)} páginas", flush=True)
+
+
 def ogol(faixa: str | None = None) -> None:
     """faixa "1962-1990": só as temporadas que começam nesses anos."""
     from ogol import calendario, edicoes

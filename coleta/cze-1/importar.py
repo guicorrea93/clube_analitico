@@ -58,6 +58,13 @@ EXPLICACOES: dict[int, list[str]] = {
 CORRECOES: dict[tuple, tuple] = {
     (2015, "FK Dukla Praga", "Slovan Liberec"): (2, 0, "o ogol dá 1-0; a matriz da Wikipédia, a página da RSSSF e as tabelas "
                                                        "da RSSSF e da Wikipédia dão 2-0"),
+    # CZE1-003: decididos fora de campo, pela página da RSSSF da temporada (o ogol traz o placar oficial como jogo normal)
+    (1993, "Drnovice", "Viktoria Plzeň"): (0, 3, "resultado dado fora de campo: 0-3 (em campo, 3-0; RSSSF)", "awd"),
+    (1995, "Slavia Praga", "Opava"): (3, 0, "resultado dado fora de campo: 3-0 (o Opava não compareceu; RSSSF)", "awd"),
+    (2002, "Bohemians 1905", "Sparta Praga"): (0, 3, "resultado dado fora de campo: 0-3 (jogo abandonado com 1-2; RSSSF)",
+                                               "awd"),
+    (2009, "Bohemians 1905", "Bohemians Střížkov"): (3, 0, "resultado dado fora de campo: 3-0 (o Bohemians Střížkov não "
+                                                           "compareceu; RSSSF)", "awd"),
 }
 # jogo decidido fora de campo ("DA" no ogol) com o placar oficial dado aqui: (ano, mandante, visitante) -> (gols, gols, motivo)
 DECIDIDOS: dict[tuple, tuple] = {
@@ -268,8 +275,8 @@ def main() -> None:
             j["gm"], j["gv"] = g1, g2
             if esp:
                 j["especial"] = esp[0]
-            j["obs"] = f"placar corrigido: {motivo}"
-            ocorr[a].append(f"{m_} x {v_} ({j['data']}): placar corrigido para {g1}-{g2} ({motivo})")
+            j["obs"] = motivo if esp else f"placar corrigido: {motivo}"
+            ocorr[a].append(f"{m_} x {v_} ({j['data']}): " + (motivo if esp else f"placar corrigido para {g1}-{g2} ({motivo})"))
         clubes_ano = sorted(liga)
         esperados = n * (n - 1)
         if len(regular) != esperados:
@@ -513,7 +520,8 @@ def main() -> None:
                        ("; play-off europeu em mata-mata do 7º ao 10º" if any(f == "Play-off europeu" for f, *_ in fases_po)
                         else ""))
         tab["edicoes"].append({"temporada": T, "ano_inicio": a, "ano_fim": a + 1, "nome_oficial": nome_oficial(a), "num_clubes": n,
-                               "pontos_vitoria": 3, "formato": formato, "campeao": clubes.exibicao(campeao),
+                               "pontos_vitoria": pontos(a)[0],   # 2 em 1993/94 (CZE1-001)
+                               "formato": formato, "campeao": clubes.exibicao(campeao),
                                "vice": clubes.exibicao(ordem_final[1]),
                                "fontes": "ogol + Wikipédia" + (" + RSSSF" if rs else ""),
                                "observacao": f"punições: {pun}" if pun else None})

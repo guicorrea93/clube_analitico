@@ -2000,3 +2000,74 @@ Para o agente 1 (banco e painel) e o agente de revisão. Plano: `docs/revisao/pl
 7. **Onde a revisão deve olhar primeiro:** a regra nova de "rebaixado" (rodar `revisao/EUD/rebaixados.py` nas 8 ligas);
    os W.O. da Áustria; os jogos novos do ita-1 antigo.
 8. **Próxima tarefa:** seguir o plano de cima para baixo (Turquia, Grécia, ...); a Hungria depois do ok do Guilherme.
+
+## Correções da revisão de 03/12 — plano por liga (2ª parte) — 08/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão. Plano: `docs/revisao/plano-coleta-europa.md`, de Turquia a
+"Várias ligas" (a 1ª parte, "Antes" e "Errado no ar", está na seção anterior).
+
+1. **Ids corrigidos:**
+   - **tur-1:** TUR1-003, TUR1-005, TUR1-006, TUR1-008 (artilheiros antigos pela Wikipédia tr), TUR1-009, TUR1-011,
+     TUR1-012, TUR1-013, PN4-013;
+   - **gre-1:** GRE1-005, GRE1-006, GRE1-007;
+   - **cyp-1:** CYP1-005, CL4-014 ("Omonia Nicosia", o cadastro do gre-1), CL4-024;
+   - **pol-1:** POL1-003 e POL1-004 (datas, hora e público do 90minut.pl; 19.224 de 19.285 jogos casados), POL1-007;
+   - **sui-1:** SUI1-002, SUI1-003, SUI1-005, SUI1-008, SUI1-007 (D-64 d: FC Neuchâtel de 1898-1905 à parte do Xamax);
+   - **nor-1:** NOR1-001, NOR1-003, NOR1-004, NOR1-005;
+   - **den-1:** DEN1-001, DEN1-002, DEN1-003 (Wikipédia da), DEN1-004 (haslund.info: 6.892 de 6.919 jogos de 1945/46 a
+     1990 com data), DEN1-006 (D-64 c: B 1901, Horsens fS, Haderslev FK e Helsingør IF separados das "overbygninger");
+   - **sco-1:** SCO1-001 (o resto, pelo fitbastats), SCO1-002, SCO1-007, SCO1-005 (D-62: Queen's Park e Raith Rovers
+     caem em 1938/39);
+   - **bel-1:** BEL1-002, BEL1-005 (lista de artilheiros da Wikipédia en), BEL1-006;
+   - **ned-1:** NED1-003, NED1-004, NED1-005, NED1-006;
+   - **gdr-1:** GDR1-001, GDR1-002, GDR1-003 (5 desempates fora da tabela), GDR1-007, GDR1-008, GDR1-004 (D-64 e: SG
+     Planitz no FSV Zwickau, também no ger-1), GDR1-005 (D-64 f: Motor Dessau no Dessau 05), GDR1-009 (D-64 g, com nota);
+     GDR1-006 fica como está (D-29 c);
+   - **cze-1:** CZE1-001, CZE1-003;
+   - **tch-1:** TCH1-002 (artilheiros de todas as temporadas pela Wikipédia cs), CL4-015 ("DFC Praga", o cadastro do ger-1);
+   - **ita-1 (1898-1929):** RC4-006 (1912/13: os 6 jogos das seções mantidos no grupo final contam uma vez; o "Verona"
+     da tabela é o Hellas de 1907), RC4-007 (713 jogos sem data caem para 138), RC4-008 (fases em português e na ordem
+     das datas);
+   - **fra-1:** RC4-017, FR-013 (nota do Lyon OU), CL4-017 (D-64 a: "FC Nancy (1935)" à parte da AS Nancy-Lorraine);
+   - **por-1:** PT-019 (todos os jogos com gols desde 1999/00 têm autor);
+   - **ger-1:** DE-009, DE-010 (de 36 jogos sem autor desde 2001/02 restam 10);
+   - **várias ligas:** RC4-015 (uma grafia por jogador no clube), RC4-016 (nome usual dos artilheiros: Pinga, Matateu,
+     Hulk, Sonny Anderson, Klaas-Jan Huntelaar...).
+2. **Commit:** o deste recado ("Coleta Europa: correções da revisão de 03/12 (plano por liga)").
+3. **Teste de carga:** as 17 ligas "-> OK" (tur, gre, cyp, pol, sui, nor, den, bel, sco, ned, gdr, ger, cze, tch, ita,
+   por, fra). O `db/futebol.db` local foi recriado em 08/12 com 22 competições, sem as europeias: por isso o teste conta
+   os clubes como "novos".
+4. **Pedidos ao banco e ao painel:**
+   - recarregar as 17 ligas acima;
+   - **cadastros que mudam:** "DFC Prag" (tch-1) some e vira o "DFC Praga" do ger-1; "FC Nancy (1935)" novo (fra-1,
+     1946/47-1962/63); "FC Neuchâtel" novo (sui-1); B 1901, Horsens fS, Haderslev FK e Helsingør IF novos (den-1);
+     "Omonia" vira "Omonia Nicosia"; Planitz e Motor Dessau entram no FSV Zwickau e no Dessau 05;
+   - **nomes de jogadores:** cerca de 2 mil linhas de gols mudam de grafia (acentos) nas ligas regeneradas; o site
+     passa a somar Liédson, Aílton, Élber etc. num nome só;
+   - **ita-1:** 128 jogos de 1921/22 CCI, 1922/23 e 1924/25 voltam ao mando certo (o RC4-005 da 1ª parte os tinha
+     invertido: calendário de um lado só); ids das partidas antigas mudam (ordem por data);
+   - **escudos (já pedidos):** CYP1-006, DEN1-005 e CL4-036 (calendários do ogol da DDR-Oberliga); nota do POL1-005 no
+     painel.
+5. **Decisões tomadas, com o motivo:**
+   - (a) **grafia do jogador:** no mesmo clube, nomes iguais a menos de acento, hífen ou maiúscula são uma pessoa só; fica
+     a grafia com mais acentos (a da língua dele). Exceções em `DOIS_JOGADORES`: Pepe e Pepê (Porto), Schöll (1968) e
+     Scholl (1994) no Hamburgo;
+   - (b) **transfermarkt** como 3ª fonte de autores (`coleta/comum-europa/transfermarkt.py`), só quando a ESPN, a RSSSF
+     e o ogol faltam ou não fecham, e só se a soma fecha com o placar; minutos conferidos com o ogol nos gols em comum;
+   - (c) **ita-1, data do calendário:** vale pelas linhas do rowspan; a de um jogo adiado só na linha dela; tabela nova
+     zera a data;
+   - (d) **"Camara Do Amaralo Leandro"** (Dortmund, 15/03/2003) fica como está: não deu para saber se é o Léandro (o de
+     "De Deus Santos Leandro", agora "Leandro").
+6. **O que não deu para fazer agora:**
+   - TUR1-007 e CZE1-004 (só com a súmula); NOR1-006, SUI1-006 e POL1-006 (artilheiros: falta 3ª fonte; o 90minut não
+     traz); SUI1-004 (rodadas de 1952/53 a 1958/59: só com jornal);
+   - FR-009 (os 99 jogos de 1 ou 2 dias) e FR-017: só com jornal da época;
+   - PT-010 (1938/39 Belenenses x Sporting e 1939/40 Académico do Porto): o transfermarkt repete o ogol, a RSSSF e as
+     Wikipédias não têm data; PT-020 (árbitro: 11 mil fichas);
+   - DE-010: os 10 jogos restantes (2001/02 em diante) e 63 de 1999/00 e 2000/01 esperam a ficha do transfermarkt, que
+     respondeu 405 (bloqueio) no meio do download: rodar `python coleta/ger-1/baixar.py tm` e o importador mais tarde;
+   - ita-1: 1927/28, a Wikipédia dá "11 dic." a duas rodadas seguidas do Grupo B (9 clubes com 2 jogos no dia);
+   - den-1: 11 casos de clube com 2 jogos no mesmo dia nas datas do haslund (1956/57 a 1980).
+7. **Onde a revisão deve olhar primeiro:** a regra de grafia de jogador (falsos pares como Pepe e Pepê); os autores
+   vindos do transfermarkt (por-1: 146 gols); as datas novas do ita-1 antigo; o mando de 1921/22 CCI no ita-1.
+8. **Próxima tarefa:** com o ok do Guilherme, commit e push; depois a Hungria (escopo antes).

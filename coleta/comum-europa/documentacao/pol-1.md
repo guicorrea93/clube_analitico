@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 19667; **gols:** 53027; **gols com autor:** 0 (0%); **cartões:** 0; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
 - **Clubes:** 103; **artilheiros:** 98 temporadas com artilheiro (110 linhas, com empates).
 - **Classificação final:** 98 temporadas; **rodada a rodada:** 62 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 2503 linhas, de 165 tabelas.
+- **Tabelas publicadas guardadas para conferência:** 2521 linhas, de 166 tabelas.
 - **Observação da competição:** Os 98 títulos poloneses que a federação (PZPN) reconhece: torneios entre os campeões regionais (1921-1926, 1946 e 1947) e a liga (Liga, I liga e Ekstraklasa) de 1927 a 1938 e desde 1948; 1962 só com a primavera, na passagem para o calendário de outono a primavera. Não inclui 1920 (abandonado), 1924 (não disputado), 1939 (interrompido pela guerra) nem as ligas municipais da guerra.
 
 ## 2. Fontes e regras
@@ -26,7 +26,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF, Wikipédia): 139 tabelas fecham com os jogos e 73 divergem (divergência sempre explicada no relatório).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF, Wikipédia): 139 tabelas fecham com os jogos e 74 divergem (divergência sempre explicada no relatório).
 - Temporadas em que nenhuma tabela publicada fecha: 1922, 1923, 1927, 1934, 1935, 1937, 1938, 1949, 1953, 1956, 1957, 1958, 1960, 1963/64, 1968/69, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1999/00, 2000/01, 2002/03, 2003/04, 2010/11.
 - Temporadas com alguma tabela divergente: 1922, 1923, 1926, 1927, 1928, 1929, 1930, 1931, 1933, 1934, 1935, 1936, 1937, 1938, 1947, 1949, 1953, 1956, 1957, 1958, 1960, 1961, 1963/64, 1968/69, 1972/73, 1974/75, 1978/79, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1999/00, 2000/01, 2002/03, 2003/04, 2010/11.
 - Temporadas com número de jogos diferente do turno e returno completo: nenhuma.
@@ -37,17 +37,17 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Jogos | data | hora | rodada | estádio | público | árbitro | estatísticas | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1920s | 664 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1930s | 1010 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1940s | 581 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1950s | 1228 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1960s | 1868 | 78% | 78% | 78% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 2226 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 2400 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 2860 | 100% | 8% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 2268 | 100% | 98% | 95% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2010s | 2792 | 100% | 99% | 86% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 1770 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1920s | 664 | 81% | 78% | 0% | 0% | 78% | 0% | 0% | 0% | 0.0 |
+| 1930s | 1010 | 99% | 96% | 0% | 0% | 98% | 0% | 0% | 0% | 0.0 |
+| 1940s | 581 | 54% | 37% | 0% | 0% | 54% | 0% | 0% | 0% | 0.0 |
+| 1950s | 1228 | 100% | 83% | 0% | 0% | 100% | 0% | 0% | 0% | 0.0 |
+| 1960s | 1868 | 99% | 99% | 78% | 0% | 99% | 0% | 0% | 0% | 0.0 |
+| 1970s | 2226 | 100% | 100% | 100% | 0% | 100% | 0% | 0% | 0% | 0.0 |
+| 1980s | 2400 | 100% | 100% | 100% | 0% | 100% | 0% | 0% | 0% | 0.0 |
+| 1990s | 2860 | 100% | 100% | 100% | 0% | 100% | 0% | 0% | 0% | 0.0 |
+| 2000s | 2268 | 100% | 100% | 95% | 0% | 99% | 0% | 0% | 0% | 0.0 |
+| 2010s | 2792 | 100% | 100% | 86% | 0% | 98% | 0% | 0% | 0% | 0.0 |
+| 2020s | 1770 | 100% | 100% | 100% | 0% | 89% | 0% | 0% | 0% | 0.0 |
 
 ## 5. Formato do campeonato ao longo do tempo
 
@@ -321,9 +321,10 @@ Registradas em `coleta/pol-1/importar.py`; cada uma também aparece no relatóri
 
 ## 8. O que não deu para coletar
 
-- **Datas e rodadas de 1921 a 1962** (só a matriz de resultados, exceto as fichas da Wikipédia e a final de 1952).
+- **Datas de 1921 a 1926, 1946 e 1947 e rodadas até 1962** (só a matriz de resultados, fora as fichas da Wikipédia e a final de 1952); de 1927 a 1962 as datas vêm do 90minut, menos os jogos que ele não tem ou com outro placar.
 - **Os jogos do grupo final de 1926:** nenhuma fonte traz (a Wikipédia polonesa só cita a vitória decisiva do Pogoń sobre a Polonia, 2-0, sem o mando); fica a tabela publicada.
-- **Autores dos gols, cartões, público, estádio e árbitro:** nenhuma fonte em lote cobre a Polônia (sem ESPN; o football-data não traz cartões da Polônia); só a ficha de cada jogo no ogol.
+- **Autores dos gols, cartões, estádio e árbitro:** nenhuma fonte em lote cobre a Polônia (sem ESPN; o football-data não traz cartões da Polônia); só a ficha de cada jogo no ogol. Público só onde o 90minut tem.
+- **Artilheiros de 1932, 1934, 1950 e 1981/82 (POL1-006):** a RSSSF e a Wikipédia polonesa divergem em 1 gol; o 90minut não tem a lista de artilheiros dessas temporadas (página vazia); fica a RSSSF.
 - **Jogos de acesso e rebaixamento contra clubes da 2ª divisão:** ficam de fora.
 
 ## 9. Pendências
@@ -332,7 +333,8 @@ Registradas em `coleta/pol-1/importar.py`; cada uma também aparece no relatóri
 
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
-- Sem datas e rodadas de 1921 a 1962 (só as matrizes de resultados da Wikipédia e da RSSSF, fora as fichas das finais e do mata-mata de 1946); sem autores dos gols, cartões e público em toda a liga (sem ESPN; o football-data não traz cartões da Polônia).
+- Sem datas de 1921 a 1926, 1946 e 1947 e sem rodadas até 1962 (só as matrizes de resultados da Wikipédia e da RSSSF, fora as fichas das finais e do mata-mata de 1946); de 1927 em diante, data, hora e público do 90minut (até 2005/06 a data dele vale sobre a do ogol: POL1-003, POL1-004). Sem autores dos gols e cartões em toda a liga (sem ESPN; o football-data não traz cartões da Polônia).
+- Artilheiros de 1932, 1934, 1950 e 1981/82: a RSSSF e a Wikipédia polonesa divergem em 1 gol, sem 3ª fonte (o 90minut não tem a lista dessas temporadas); fica a RSSSF.
 - Grupo final de 1926 sem os jogos em nenhuma fonte (RSSSF, Wikipédia em inglês e em polonês): fica a tabela publicada.
 - 9 temporadas antigas em que a matriz não fecha com as tabelas (que concordam entre si): a classificação fica com os números publicados.
 - Fora do escopo (decisão do Guilherme, 25/11/2026): 1920 (abandonado), 1924 (não disputado), 1939 (interrompido) e as ligas municipais da guerra; os jogos de acesso contra a 2ª divisão.

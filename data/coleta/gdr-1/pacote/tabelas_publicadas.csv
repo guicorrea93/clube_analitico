@@ -1,7 +1,7 @@
 temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,fonte
 1949/50,Liga,,1,ZSG Horch Zwickau,FSV Zwickau,26,20,1,5,69,27,41,https://www.rsssf.org/tablesd/ddr50.html
 1949/50,Liga,,2,SG Dresden-Friedrichstadt,SG Friedrichstadt,26,18,3,5,87,29,39,https://www.rsssf.org/tablesd/ddr50.html
-1949/50,Liga,,3,BSG Waggonbau Dessau,Motor Dessau,26,17,3,6,67,36,37,https://www.rsssf.org/tablesd/ddr50.html
+1949/50,Liga,,3,BSG Waggonbau Dessau,Dessau 05,26,17,3,6,67,36,37,https://www.rsssf.org/tablesd/ddr50.html
 1949/50,Liga,,4,BSG KWU Erfurt,Rot-Weiß Erfurt,26,14,6,6,58,30,35,https://www.rsssf.org/tablesd/ddr50.html
 1949/50,Liga,,5,ZSG Union Halle,Hallescher FC,26,13,5,8,56,38,31,https://www.rsssf.org/tablesd/ddr50.html
 1949/50,Liga,,6,BSG Franz Mehring Marga,Franz Mehring Marga,26,13,5,8,49,48,31,https://www.rsssf.org/tablesd/ddr50.html
@@ -15,7 +15,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1949/50,Liga,,14,BSG Vorwärts Schwerin,Vorwärts Schwerin,26,4,3,19,30,84,11,https://www.rsssf.org/tablesd/ddr50.html
 1949/50,Liga,,1,ZSG Horch Zwickau,FSV Zwickau,26,20,1,5,69,27,41,https://en.wikipedia.org/wiki/1949–50_DDR-Oberliga
 1949/50,Liga,,2,SG Friedrichstadt,SG Friedrichstadt,26,18,3,5,87,29,39,https://en.wikipedia.org/wiki/1949–50_DDR-Oberliga
-1949/50,Liga,,3,BSG Waggonbau Dessau,Motor Dessau,26,17,3,6,67,36,37,https://en.wikipedia.org/wiki/1949–50_DDR-Oberliga
+1949/50,Liga,,3,BSG Waggonbau Dessau,Dessau 05,26,17,3,6,67,36,37,https://en.wikipedia.org/wiki/1949–50_DDR-Oberliga
 1949/50,Liga,,4,BSG KWU Erfurt,Rot-Weiß Erfurt,26,15,5,6,58,30,35,https://en.wikipedia.org/wiki/1949–50_DDR-Oberliga
 1949/50,Liga,,5,ZSG Union Halle,Hallescher FC,26,13,5,8,56,38,31,https://en.wikipedia.org/wiki/1949–50_DDR-Oberliga
 1949/50,Liga,,6,BSG Franz Mehring Marga,Franz Mehring Marga,26,13,5,8,49,48,31,https://en.wikipedia.org/wiki/1949–50_DDR-Oberliga
@@ -35,7 +35,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1950/51,Liga,,6,BSG Turbine Halle,Hallescher FC,34,16,8,10,74,50,40,https://www.rsssf.org/tablesd/ddr51.html
 1950/51,Liga,,7,BSG Rotation Babelsberg,Rotation Babelsberg,34,18,3,13,95,78,39,https://www.rsssf.org/tablesd/ddr51.html
 1950/51,Liga,,8,BSG Stahl Thale,Stahl Thale,34,17,5,12,82,65,39,https://www.rsssf.org/tablesd/ddr51.html
-1950/51,Liga,,9,BSG Motor Dessau,Motor Dessau,34,14,7,13,68,62,34,https://www.rsssf.org/tablesd/ddr51.html
+1950/51,Liga,,9,BSG Motor Dessau,Dessau 05,34,14,7,13,68,62,34,https://www.rsssf.org/tablesd/ddr51.html
 1950/51,Liga,,10,BSG Fortschritt Meerane,Fortschritt Meerane,34,12,8,14,65,71,32,https://www.rsssf.org/tablesd/ddr51.html
 1950/51,Liga,,11,BSG Stahl Altenburg,Stahl Altenburg,34,11,8,15,46,61,31,https://www.rsssf.org/tablesd/ddr51.html
 1950/51,Liga,,12,BSG Rotation Dresden,Einheit Dresden,34,12,6,16,64,61,30,https://www.rsssf.org/tablesd/ddr51.html
@@ -53,7 +53,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1950/51,Liga,,6,BSG Turbine Halle,Hallescher FC,34,16,8,10,74,50,40,https://en.wikipedia.org/wiki/1950–51_DDR-Oberliga
 1950/51,Liga,,7,BSG Stahl Thale,Stahl Thale,34,17,5,12,82,65,39,https://en.wikipedia.org/wiki/1950–51_DDR-Oberliga
 1950/51,Liga,,8,BSG Rotation Babelsberg,Rotation Babelsberg,34,18,3,13,95,78,39,https://en.wikipedia.org/wiki/1950–51_DDR-Oberliga
-1950/51,Liga,,9,BSG Motor Dessau,Motor Dessau,34,14,6,14,68,62,34,https://en.wikipedia.org/wiki/1950–51_DDR-Oberliga
+1950/51,Liga,,9,BSG Motor Dessau,Dessau 05,34,14,6,14,68,62,34,https://en.wikipedia.org/wiki/1950–51_DDR-Oberliga
 1950/51,Liga,,10,BSG Fortschritt Meerane,Fortschritt Meerane,34,12,8,14,65,71,32,https://en.wikipedia.org/wiki/1950–51_DDR-Oberliga
 1950/51,Liga,,11,BSG Stahl Altenburg,Stahl Altenburg,34,12,7,15,46,61,31,https://en.wikipedia.org/wiki/1950–51_DDR-Oberliga
 1950/51,Liga,,12,BSG Rotation Dresden,Einheit Dresden,34,12,6,16,64,61,30,https://en.wikipedia.org/wiki/1950–51_DDR-Oberliga
@@ -71,7 +71,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1951/52,Liga,,9,BSG Aktivist Brieske-Ost,Aktivist Brieske-Senftenberg,36,16,6,14,72,74,38,https://www.rsssf.org/tablesd/ddr52.html
 1951/52,Liga,,10,BSG Lokomotive Stendal,Lokomotive Stendal,36,16,5,15,70,69,37,https://www.rsssf.org/tablesd/ddr52.html
 1951/52,Liga,,11,SG Motor Oberschöneweide Berlin,Union Berlin,36,14,7,15,53,66,35,https://www.rsssf.org/tablesd/ddr52.html
-1951/52,Liga,,12,BSG Motor Dessau,Motor Dessau,36,14,6,16,67,69,34,https://www.rsssf.org/tablesd/ddr52.html
+1951/52,Liga,,12,BSG Motor Dessau,Dessau 05,36,14,6,16,67,69,34,https://www.rsssf.org/tablesd/ddr52.html
 1951/52,Liga,,13,BSG Stahl Thale,Stahl Thale,36,12,7,17,52,59,31,https://www.rsssf.org/tablesd/ddr52.html
 1951/52,Liga,,14,BSG Motor Gera,Motor Gera,36,11,9,16,56,72,31,https://www.rsssf.org/tablesd/ddr52.html
 1951/52,Liga,,15,SV Vorwärts der KVP Leipzig,Vorwärts Frankfurt/Oder,36,10,10,16,57,60,30,https://www.rsssf.org/tablesd/ddr52.html
@@ -90,7 +90,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1951/52,Liga,,9,BSG Aktivist Brieske-Ost,Aktivist Brieske-Senftenberg,36,16,6,14,72,74,38,https://en.wikipedia.org/wiki/1951–52_DDR-Oberliga
 1951/52,Liga,,10,BSG Lokomotive Stendal,Lokomotive Stendal,36,16,5,15,70,69,37,https://en.wikipedia.org/wiki/1951–52_DDR-Oberliga
 1951/52,Liga,,11,BSG Motor Oberschöneweide,Union Berlin,36,14,7,15,53,66,35,https://en.wikipedia.org/wiki/1951–52_DDR-Oberliga
-1951/52,Liga,,12,BSG Motor Dessau,Motor Dessau,36,14,6,16,67,69,34,https://en.wikipedia.org/wiki/1951–52_DDR-Oberliga
+1951/52,Liga,,12,BSG Motor Dessau,Dessau 05,36,14,6,16,67,69,34,https://en.wikipedia.org/wiki/1951–52_DDR-Oberliga
 1951/52,Liga,,13,BSG Stahl Thale,Stahl Thale,36,12,7,17,52,59,31,https://en.wikipedia.org/wiki/1951–52_DDR-Oberliga
 1951/52,Liga,,14,BSG Motor Gera,Motor Gera,36,11,9,16,56,72,31,https://en.wikipedia.org/wiki/1951–52_DDR-Oberliga
 1951/52,Liga,,15,SV Vorwärts der HVA Leipzig,Vorwärts Frankfurt/Oder,36,10,10,16,57,60,30,https://en.wikipedia.org/wiki/1951–52_DDR-Oberliga
@@ -103,7 +103,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1952/53,Liga,,3,BSG Motor Zwickau,FSV Zwickau,32,16,5,11,54,43,37,https://www.rsssf.org/tablesd/ddr53.html
 1952/53,Liga,,4,BSG Rotation Dresden,Einheit Dresden,32,15,6,11,65,55,36,https://www.rsssf.org/tablesd/ddr53.html
 1952/53,Liga,,5,BSG Stahl Thale,Stahl Thale,32,14,8,10,45,47,36,https://www.rsssf.org/tablesd/ddr53.html
-1952/53,Liga,,6,BSG Motor Dessau,Motor Dessau,32,15,5,12,66,55,35,https://www.rsssf.org/tablesd/ddr53.html
+1952/53,Liga,,6,BSG Motor Dessau,Dessau 05,32,15,5,12,66,55,35,https://www.rsssf.org/tablesd/ddr53.html
 1952/53,Liga,,7,BSG Turbine Erfurt,Rot-Weiß Erfurt,32,14,6,12,51,44,34,https://www.rsssf.org/tablesd/ddr53.html
 1952/53,Liga,,8,BSG Chemie Leipzig,Chemie Leipzig,32,14,6,12,55,51,34,https://www.rsssf.org/tablesd/ddr53.html
 1952/53,Liga,,9,BSG Aktivist Brieske-Ost,Aktivist Brieske-Senftenberg,32,13,8,11,55,52,34,https://www.rsssf.org/tablesd/ddr53.html
@@ -120,7 +120,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1952/53,Liga,,3,BSG Motor Zwickau,FSV Zwickau,32,16,5,11,54,43,37,https://en.wikipedia.org/wiki/1952–53_DDR-Oberliga
 1952/53,Liga,,4,BSG Rotation Dresden,Einheit Dresden,32,15,6,11,65,55,36,https://en.wikipedia.org/wiki/1952–53_DDR-Oberliga
 1952/53,Liga,,5,BSG Stahl Thale,Stahl Thale,32,14,8,10,45,47,36,https://en.wikipedia.org/wiki/1952–53_DDR-Oberliga
-1952/53,Liga,,6,Motor Dessau,Motor Dessau,32,15,5,12,66,55,35,https://en.wikipedia.org/wiki/1952–53_DDR-Oberliga
+1952/53,Liga,,6,Motor Dessau,Dessau 05,32,15,5,12,66,55,35,https://en.wikipedia.org/wiki/1952–53_DDR-Oberliga
 1952/53,Liga,,7,BSG Turbine Erfurt,Rot-Weiß Erfurt,32,14,6,12,51,44,34,https://en.wikipedia.org/wiki/1952–53_DDR-Oberliga
 1952/53,Liga,,8,BSG Chemie Leipzig,Chemie Leipzig,32,14,6,12,55,51,34,https://en.wikipedia.org/wiki/1952–53_DDR-Oberliga
 1952/53,Liga,,9,BSG Aktivist Brieske-Ost,Aktivist Brieske-Senftenberg,32,13,8,11,55,52,34,https://en.wikipedia.org/wiki/1952–53_DDR-Oberliga
@@ -145,7 +145,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1953/54,Liga,,11,BSG Motor Zwickau,FSV Zwickau,28,10,5,13,39,56,25,https://www.rsssf.org/tablesd/ddr54.html
 1953/54,Liga,,12,BSG Einheit Ost Leipzig,Einheit Ost Leipzig,28,9,5,14,43,57,23,https://www.rsssf.org/tablesd/ddr54.html
 1953/54,Liga,,13,BSG Lokomotive Stendal,Lokomotive Stendal,28,6,11,11,38,51,23,https://www.rsssf.org/tablesd/ddr54.html
-1953/54,Liga,,14,BSG Motor Dessau,Motor Dessau,28,7,9,12,38,55,23,https://www.rsssf.org/tablesd/ddr54.html
+1953/54,Liga,,14,BSG Motor Dessau,Dessau 05,28,7,9,12,38,55,23,https://www.rsssf.org/tablesd/ddr54.html
 1953/54,Liga,,15,BSG Stahl Thale,Stahl Thale,28,3,8,17,28,59,15,https://www.rsssf.org/tablesd/ddr54.html
 1953/54,Liga,,1,BSG Turbine Erfurt,Rot-Weiß Erfurt,28,17,5,6,58,36,39,https://en.wikipedia.org/wiki/1953–54_DDR-Oberliga
 1953/54,Liga,,2,BSG Chemie Leipzig,Chemie Leipzig,28,15,5,8,51,37,35,https://en.wikipedia.org/wiki/1953–54_DDR-Oberliga
@@ -160,7 +160,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1953/54,Liga,,11,BSG Motor Zwickau,FSV Zwickau,28,10,5,13,39,56,25,https://en.wikipedia.org/wiki/1953–54_DDR-Oberliga
 1953/54,Liga,,12,BSG Einheit Ost,Einheit Ost Leipzig,28,9,5,14,43,57,23,https://en.wikipedia.org/wiki/1953–54_DDR-Oberliga
 1953/54,Liga,,13,BSG Lokomotive Stendal,Lokomotive Stendal,28,6,11,11,38,51,23,https://en.wikipedia.org/wiki/1953–54_DDR-Oberliga
-1953/54,Liga,,14,BSG Motor Dessau,Motor Dessau,28,7,9,12,38,55,23,https://en.wikipedia.org/wiki/1953–54_DDR-Oberliga
+1953/54,Liga,,14,BSG Motor Dessau,Dessau 05,28,7,9,12,38,55,23,https://en.wikipedia.org/wiki/1953–54_DDR-Oberliga
 1953/54,Liga,,15,BSG Stahl Thale,Stahl Thale,28,4,7,17,28,59,15,https://en.wikipedia.org/wiki/1953–54_DDR-Oberliga
 1954/55,Liga,,1,SC Turbine Erfurt,Rot-Weiß Erfurt,26,13,8,5,58,25,34,https://www.rsssf.org/tablesd/ddr55.html
 1954/55,Liga,,2,SC Wismut Karl-Marx-Stadt,Erzgebirge Aue,26,13,7,6,62,38,33,https://www.rsssf.org/tablesd/ddr55.html

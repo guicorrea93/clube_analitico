@@ -4,7 +4,7 @@ Gerado por `python coleta/ger-1/importar.py`. Pacote em `data/coleta/ger-1/pacot
 
 **Edições:** 124, de 1902/03 a 2025/26. Até 1962/63, o campeonato tinha ligas regionais e uma fase final entre os campeões regionais (e, de 1947/48 em diante, também os vices): entram a fase final (jogos da RSSSF, com data e cidade; estádio, público, árbitro e gols das partidas com ficha na Wikipédia, quase sempre a final), as tabelas dos grupos e o campeão oficial (lista da RSSSF). A classificação final é o campeão em 1º e depois a fase alcançada. Sem campeonato em 1914/15-1918/19 e 1944/45-1946/47; sem campeão em 1903/04 e 1921/22. Desde 1963/64, a Bundesliga completa.
 
-**Total:** 20303 jogos, 63752 gols, 56842 gols com autor (ESPN), 30251 cartões, 194 clubes.
+**Total:** 20303 jogos, 63752 gols, 57523 gols com autor (ESPN), 30251 cartões, 194 clubes.
 
 **Fontes:**
 - engsoccerdata (GitHub jalapic/engsoccerdata, licença GPL >= 2): base dos jogos, 1963/64-2024/25;
@@ -117,9 +117,9 @@ Gerado por `python coleta/ger-1/importar.py`. Pacote em `data/coleta/ger-1/pacot
 | 1996/97 | engsoccerdata + ogol + football-data + RSSSF + Wikipédia | 18 | 306 (306) | 911 | 893 | 2 / 0 | Bayern de Munique | — |
 | 1997/98 | engsoccerdata + ogol + football-data + RSSSF + Wikipédia | 18 | 306 (306) | 883 | 860 | 2 / 0 | Kaiserslautern | — |
 | 1998/99 | engsoccerdata + ogol + football-data + RSSSF + Wikipédia | 18 | 306 (306) | 866 | 837 | 2 / 0 | Bayern de Munique | — |
-| 1999/00 | engsoccerdata + ogol + football-data + RSSSF + Wikipédia | 18 | 306 (306) | 885 | 494 | 2 / 0 | Bayern de Munique | Eintracht Frankfurt -2 pontos |
-| 2000/01 | engsoccerdata + ogol + football-data + RSSSF + Wikipédia | 18 | 306 (306) | 897 | 440 | 2 / 0 | Bayern de Munique | — |
-| 2001/02 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 893 | 884 | 2 / 0 | Borussia Dortmund | — |
+| 1999/00 | engsoccerdata + ogol + football-data + RSSSF + Wikipédia | 18 | 306 (306) | 885 | 776 | 2 / 0 | Bayern de Munique | Eintracht Frankfurt -2 pontos |
+| 2000/01 | engsoccerdata + ogol + football-data + RSSSF + Wikipédia | 18 | 306 (306) | 897 | 791 | 2 / 0 | Bayern de Munique | — |
+| 2001/02 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 893 | 889 | 2 / 0 | Borussia Dortmund | — |
 | 2002/03 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 821 | 821 | 2 / 0 | Bayern de Munique | — |
 | 2003/04 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 909 | 909 | 2 / 0 | Werder Bremen | Kaiserslautern -3 pontos |
 | 2004/05 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 890 | 890 | 2 / 0 | Bayern de Munique | — |
@@ -128,16 +128,16 @@ Gerado por `python coleta/ger-1/importar.py`. Pacote em `data/coleta/ger-1/pacot
 | 2007/08 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 860 | 859 | 2 / 0 | Bayern de Munique | — |
 | 2008/09 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 894 | 894 | 2 / 0 | Wolfsburg | — |
 | 2009/10 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 866 | 866 | 2 / 0 | Bayern de Munique | — |
-| 2010/11 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 894 | 882 | 2 / 0 | Borussia Dortmund | — |
-| 2011/12 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 875 | 845 | 2 / 0 | Borussia Dortmund | — |
-| 2012/13 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 898 | 889 | 2 / 0 | Bayern de Munique | — |
+| 2010/11 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 894 | 894 | 2 / 0 | Borussia Dortmund | — |
+| 2011/12 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 875 | 866 | 2 / 0 | Borussia Dortmund | — |
+| 2012/13 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 898 | 894 | 2 / 0 | Bayern de Munique | — |
 | 2013/14 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 967 | 967 | 2 / 0 | Bayern de Munique | — |
 | 2014/15 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 843 | 843 | 2 / 0 | Bayern de Munique | — |
 | 2015/16 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 866 | 866 | 2 / 0 | Bayern de Munique | — |
 | 2016/17 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 877 | 877 | 2 / 0 | Bayern de Munique | — |
 | 2017/18 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 855 | 855 | 2 / 0 | Bayern de Munique | — |
 | 2018/19 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 973 | 973 | 2 / 0 | Bayern de Munique | — |
-| 2019/20 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 982 | 973 | 2 / 0 | Bayern de Munique | — |
+| 2019/20 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 982 | 978 | 2 / 0 | Bayern de Munique | — |
 | 2020/21 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 928 | 928 | 2 / 0 | Bayern de Munique | — |
 | 2021/22 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 954 | 954 | 2 / 0 | Bayern de Munique | — |
 | 2022/23 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 971 | 971 | 2 / 0 | Bayern de Munique | — |

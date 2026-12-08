@@ -76,7 +76,7 @@ TRIBUNAL: dict[tuple, tuple] = {
     (1951, "Olympique Marseille", "Racing Club de France"): (
         0, 0, "v", "2-3 (abandonado aos 88 minutos, invasão de campo)",
         "vitória dada ao Racing com 0-0 (Wikipédia fr: \"gagné 0-0 sur tapis vert\"; transfermarkt: W.O.) (revisão FR-003)"),
-    (1955, "AS Nancy", "Olympique Marseille"): (
+    (1955, "FC Nancy (1935)", "Olympique Marseille"): (
         0, 0, "v", "2-4 (abandonado aos 87 minutos, invasão de campo)",
         "vitória dada ao Marseille com 0-0 (Wikipédia fr: \"gagné sur tapis vert par l'OM\"; transfermarkt: W.O.) (revisão "
         "FR-004)"),
@@ -137,6 +137,17 @@ IGNORAR_AJUSTE: dict[tuple, str] = {
     (1992, "Valenciennes FC"): "a Wikipédia en desconta 1 ponto para representar a derrota dos dois no tribunal",
     (1992, "Olympique Marseille"): "a Wikipédia en desconta 1 ponto para representar a derrota dos dois no tribunal",
 }
+# observação da linha na classificação final (ano, clube) -> texto: no lugar da nota da Wikipédia en
+OBS_CLASSIF: dict[tuple, str] = {
+    # RC4-017: a nota da Wikipédia en ("1 ponto a menos") é o jeito dela de mostrar a derrota dos dois no tribunal
+    (1992, "Olympique Marseille"): "Valenciennes x Marseille (20/05/1993) declarado perdido para os dois (caso VA-OM); sem "
+                                   "desconto de pontos",
+    (1992, "Valenciennes FC"): "Valenciennes x Marseille (20/05/1993) declarado perdido para os dois (caso VA-OM); sem "
+                               "desconto de pontos",
+    # FR-013 (decisão D-24 b): contado como o Lyon, com nota
+    (1945, "Olympique Lyon"): "Lyon OU (Lyon olympique universitaire); o Olympique Lyonnais nasceu em 1950 da seção de futebol "
+                              "do LOU e é contado como o mesmo clube",
+}
 # punição que só a RSSSF traz e que não se confirma: (ano, clube) -> motivo (revisão FR-010)
 NAO_PUNIR: dict[tuple, str] = {
     (2008, "Le Havre AC"): "a RSSSF dá 1 ponto a menos ao Le Havre; as Wikipédias fr e en dão 26 pontos, sem punição nem nota",
@@ -158,6 +169,8 @@ NOMES_ARTILHEIRO = {
     'Robert Furois "Mercier"': "Robert Mercier", 'Deszö Kronenberger "Koranyi"': "Désiré Koranyi",
     'Edouard Kargulewicz "Kargu"': "Édouard Kargu", 'Pedro Correia "Pauleta"': "Pauleta", "Alen Boksic": "Alen Bokšić",
     "Zlatan Ibrahimovic": "Zlatan Ibrahimović", "Vahid Halilhodzic": "Vahid Halilhodžić",
+    # RC4-016: nome usual (lista de artilheiros da Wikipédia fr)
+    '"Sonny" Anderson': "Sonny Anderson", 'Jozef "Pépi" Humpal': "Josef Humpal", "Anderson Luiz de Carvalho Nenê": "Nenê",
 }
 ARTILHEIROS_EXTRA = {   # (ano, jogador, clube) -> gols: artilheiros empatados que a RSSSF não lista
     (1979, "Delio Onnis", "AS Monaco"): 21, (1983, "Patrice Garande", "AJ Auxerre"): 21,
@@ -974,7 +987,7 @@ def main() -> None:
                 "derrotas": d_, "gols_pro": gp, "gols_contra": gc, "pontos": p + ajuste.get(c, 0), "ajuste_pontos": ajuste.get(c, 0),
                 "situacao": "campeao" if pos == 1 and not sem_titulo else "rebaixado" if c in rebaixados else None,
                 "fonte": fonte_ordem if c in ordem else "calculada (campanha nos grupos)",
-                "observacao": FUSOES.get((a, c)) or ADMINISTRATIVOS.get((a, c)) or
+                "observacao": FUSOES.get((a, c)) or ADMINISTRATIVOS.get((a, c)) or OBS_CLASSIF.get((a, c)) or
                 ((w and next((notas_wiki.traduzir(x["nota"] or x["hth"]) for x in w["times"] if x["clube"] == c), None)) or None)
                 if c in ordem else "não foi ao grupo final"})
 
@@ -1211,6 +1224,12 @@ def relatorio(linhas, ocorr, tab, mapa_ogol, mapa_espn, criterios) -> None:
         "clube é conhecido no Brasil (\"PSG\", \"Olympique de Marseille\", \"Lyon\", \"Saint-Étienne\"), cidade e país. O Monaco é "
         "de Mônaco (`MON`, em `paises.csv`). As grafias de época do engsoccerdata viram um clube só (Red Star; Racing Paris e "
         "Matra Racing; Montpellier La Paillade e Montpellier; Brest Armorique e Brest; Sedan; Valenciennes; Troyes; Cannes).",
+        "- Clubes da mesma cidade separados pela história (decisões do Guilherme): o Toulouse FC de 1937 (1ª divisão de 1946/47 "
+        "a 1966/67, fundido ao Red Star) não é o Toulouse FC de 1970 (D-24 a); o FC Nancy (1935-1965) não é a AS Nancy-Lorraine, "
+        "criada em 1967 (D-64 a); o SO Montpellier (1932-1963) fica separado do Montpellier HSC, que reivindica a história dele "
+        "(D-24 b).",
+        "- Contado como o mesmo clube, com nota (D-24 b): o Lyon OU de 1945/46 (Lyon olympique universitaire) é o Lyon; o "
+        "Olympique Lyonnais nasceu em 1950 da seção de futebol do LOU.",
         f"- ogol e ESPN são casados pelo código do clube, por votação jogo a jogo (mesma data e placar): {len(mapa_ogol)} códigos do "
         f"ogol e {len(mapa_espn)} da ESPN.",
         "- Os nomes de cada fonte, com os anos, estão em `nomes_fonte` do `clubes.csv`.",

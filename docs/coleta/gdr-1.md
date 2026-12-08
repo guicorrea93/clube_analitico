@@ -4,7 +4,7 @@ Gerado por `python coleta/gdr-1/importar.py`. Pacote em `data/coleta/gdr-1/pacot
 
 **Edições:** 44: o campeonato da zona soviética (1948 e 1949, mata-mata) e a DDR-Oberliga de 1949/50 a 1990/91 (ano civil de 1956 a 1960; a rodada de transição de 1955 sem título; a última, como NOFV-Oberliga).
 
-**Total:** 8062 jogos, 24270 gols, 52 clubes.
+**Total:** 8067 jogos, 24287 gols, 52 clubes.
 
 **Fontes:**
 - RSSSF (Andreas Werner e outros): página de cada temporada, com rodada, data e placar de cada jogo e a tabela final; lista de campeões e de artilheiros;
@@ -22,7 +22,7 @@ Gerado por `python coleta/gdr-1/importar.py`. Pacote em `data/coleta/gdr-1/pacot
 | 1950/51 | RSSSF + Wikipédia (en) | 18 | 306 | 1178 | 1 / 1 | Chemie Leipzig |
 | 1951/52 | RSSSF + Wikipédia (en) | 19 | 342 | 1233 | 1 / 1 | Hallescher FC |
 | 1952/53 | RSSSF + Wikipédia (en) | 17 | 272 | 885 | 2 / 0 | Dynamo Dresden |
-| 1953/54 | RSSSF + Wikipédia (en) | 15 | 210 | 676 | 0 / 2 | Rot-Weiß Erfurt |
+| 1953/54 | RSSSF + Wikipédia (en) | 15 | 210 | 676 | 1 / 1 | Rot-Weiß Erfurt |
 | 1954/55 | RSSSF + Wikipédia (en) | 14 | 182 | 613 | 2 / 0 | Rot-Weiß Erfurt |
 | 1955 | RSSSF + Wikipédia (en) | 14 | 91 | 323 | 2 / 0 | — (sem título) |
 | 1956 | RSSSF + Wikipédia (en) | 14 | 182 | 565 | 1 / 1 | Erzgebirge Aue |
@@ -73,17 +73,19 @@ Gerado por `python coleta/gdr-1/importar.py`. Pacote em `data/coleta/gdr-1/pacot
 
 ### 1949/50
 
-- tabela publicada (RSSSF) x jogos — Rot-Weiß Erfurt tabela [26, 14, 6, 6, 58, 30, 35] jogos [26, 14, 6, 6, 57, 30, 34]
+- Rot-Weiß Erfurt x Lokomotive Stendal: empate de 0-0 em campo; vitória dada ao Erfurt (a Wikipédia alemã conta 15 vitórias do Erfurt e 14 derrotas do Stendal)
+- tabela publicada (RSSSF) x jogos — Rot-Weiß Erfurt tabela [26, 14, 6, 6, 58, 30, 35] jogos [26, 15, 5, 6, 57, 30, 35]
 - tabela publicada (RSSSF) x jogos — Franz Mehring Marga tabela [26, 13, 5, 8, 49, 48, 31] jogos [26, 13, 5, 8, 49, 47, 31]
-- tabela publicada (RSSSF) x jogos — Lokomotive Stendal tabela [26, 7, 6, 13, 31, 45, 19] jogos [26, 7, 6, 13, 31, 45, 20]
-- tabela publicada (Wikipédia) x jogos — Rot-Weiß Erfurt tabela [26, 15, 5, 6, 58, 30, 35] jogos [26, 14, 6, 6, 57, 30, 34]
+- tabela publicada (RSSSF) x jogos — Lokomotive Stendal tabela [26, 7, 6, 13, 31, 45, 19] jogos [26, 7, 5, 14, 31, 45, 19]
+- tabela publicada (Wikipédia) x jogos — Rot-Weiß Erfurt tabela [26, 15, 5, 6, 58, 30, 35] jogos [26, 15, 5, 6, 57, 30, 35]
 - tabela publicada (Wikipédia) x jogos — Franz Mehring Marga tabela [26, 13, 5, 8, 49, 48, 31] jogos [26, 13, 5, 8, 49, 47, 31]
-- tabela publicada (Wikipédia) x jogos — Lokomotive Stendal tabela [26, 7, 5, 14, 31, 45, 19] jogos [26, 7, 6, 13, 31, 45, 20]
 - placar diferente na matriz da Wikipédia — Rot-Weiß Erfurt x Franz Mehring Marga: RSSSF 0-0; Wikipédia 1-0
+- SG Friedrichstadt: não caiu: o clube foi dissolvido depois da temporada (GDR1-007)
+- Desempate do rebaixamento: Stahl Altenburg 3-2 Motor Wismar (jogo extra pelo 12º lugar (empatados em pontos); o Motor Wismar caiu); fora da tabela
 
 ### 1950/51
 
-- tabela publicada (RSSSF) x jogos — Motor Dessau tabela [34, 14, 7, 13, 68, 62, 34] jogos [34, 14, 6, 14, 68, 62, 34]
+- tabela publicada (RSSSF) x jogos — Dessau 05 tabela [34, 14, 7, 13, 68, 62, 34] jogos [34, 14, 6, 14, 68, 62, 34]
 - tabela publicada (RSSSF) x jogos — Stahl Altenburg tabela [34, 11, 8, 15, 46, 61, 31] jogos [34, 12, 7, 15, 46, 61, 31]
 - placar diferente na matriz da Wikipédia — Chemie Leipzig x Stahl Thale: RSSSF 1-0; Wikipédia 2-1
 - placar diferente na matriz da Wikipédia — Chemie Leipzig x Rotation Babelsberg: RSSSF 2-1; Wikipédia 1-0
@@ -97,22 +99,23 @@ Gerado por `python coleta/gdr-1/importar.py`. Pacote em `data/coleta/gdr-1/pacot
 - placar diferente na matriz da Wikipédia — Hallescher FC x Rotation Babelsberg: RSSSF 2-3; Wikipédia 5-1
 - ... e mais 54 pares com placar diferente na matriz da Wikipédia
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo é saldo
+- Desempate do título: Rot-Weiß Erfurt 0-2 Chemie Leipzig (jogo extra pelo título (empatados em pontos)); fora da tabela
 
 ### 1951/52
 
 - a tabela final da RSSSF de 1951/52 não traz o 3º, o 4º e o 5º colocados: a ordem e a conferência ficam com a tabela da Wikipédia
 - tabela publicada (RSSSF) x jogos — a tabela tem 16 clubes; os jogos, 19
+- artilheiro empatado que a lista da RSSSF não traz: Kurt Weißenfels (Lokomotive Stendal), 27 (Wikipédia (de), Liste der Torschützenkönige der DDR-Oberliga (empatado com Rudolf Krause))
 
 ### 1952/53
 
-- sem ocorrências
+- Desempate do título: Dynamo Dresden 3-2 Erzgebirge Aue (jogo extra pelo título (empatados em pontos); 2-2 no tempo normal, 3-2 na prorrogação); fora da tabela
 
 ### 1953/54
 
-- tabela publicada (RSSSF) x jogos — Chemie Leipzig tabela [28, 15, 6, 7, 51, 37, 35] jogos [28, 15, 6, 7, 51, 37, 36]
-- tabela publicada (RSSSF) x jogos — Stahl Thale tabela [28, 3, 8, 17, 28, 59, 15] jogos [28, 3, 8, 17, 28, 59, 14]
-- tabela publicada (Wikipédia) x jogos — Chemie Leipzig tabela [28, 15, 5, 8, 51, 37, 35] jogos [28, 15, 6, 7, 51, 37, 36]
-- tabela publicada (Wikipédia) x jogos — Stahl Thale tabela [28, 4, 7, 17, 28, 59, 15] jogos [28, 3, 8, 17, 28, 59, 14]
+- Chemie Leipzig x Stahl Thale: empate de 0-0 em campo; vitória dada ao Stahl Thale (a Wikipédia alemã conta 4 vitórias do Thale e 8 derrotas do Chemie)
+- tabela publicada (RSSSF) x jogos — Chemie Leipzig tabela [28, 15, 6, 7, 51, 37, 35] jogos [28, 15, 5, 8, 51, 37, 35]
+- tabela publicada (RSSSF) x jogos — Stahl Thale tabela [28, 3, 8, 17, 28, 59, 15] jogos [28, 4, 7, 17, 28, 59, 15]
 
 ### 1954/55
 
@@ -263,6 +266,8 @@ Gerado por `python coleta/gdr-1/importar.py`. Pacote em `data/coleta/gdr-1/pacot
 ### 1983/84
 
 - placar diferente na matriz da Wikipédia — Carl Zeiss Jena x Hallescher FC: RSSSF 3-0; Wikipédia 2-0
+- Desempate do rebaixamento: Union Berlin 1-1 Chemie Leipzig (play-off do rebaixamento (empatados em pontos), ida; data não informada pela RSSSF); fora da tabela
+- Desempate do rebaixamento: Chemie Leipzig 2-1 Union Berlin (play-off do rebaixamento, volta; o Union Berlin caiu); fora da tabela
 
 ### 1984/85
 
@@ -298,6 +303,7 @@ Gerado por `python coleta/gdr-1/importar.py`. Pacote em `data/coleta/gdr-1/pacot
 ## Identidade dos clubes
 
 - Cadastro em `coleta/comum-europa/clubes_gdr.py`, pela linhagem do clube através das mudanças de nome e de cidade da RDA (Empor Lauter -> Hansa Rostock; SC Dynamo Berlin -> BFC Dynamo; KVP Leipzig -> Vorwärts Berlin -> Vorwärts Frankfurt/Oder; SC Lokomotive Leipzig -> 1. FC Lok -> VfB Leipzig). Os clubes que também jogaram a Bundesliga usam o nome do `ger-1` (Hansa Rostock, Union Berlin, Dynamo Dresden, Energie Cottbus, Carl Zeiss Jena, VfB Leipzig).
+- Decisões de 04/12/2026: SG Planitz (1948) no FSV Zwickau, como o Planitzer SC do `ger-1` (D-64 e); Waggonbau e Motor Dessau no Dessau 05 do `ger-1` (D-64 f; o SG Friedrichstadt fica à parte do Dresdner SC); o SC Lokomotive Leipzig de 1954-1963 no VfB Leipzig, e não no Chemie Leipzig, como a Wikipédia en (D-64 g; a Wikipédia alemã diz que os jogadores do Chemie foram para o SC Lokomotive em 1954).
 
 ## O que não deu para coletar
 

@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 124, de 1902/03 a 2025/26.
-- **Jogos:** 20303; **gols:** 63752; **gols com autor:** 56842 (89%); **cartões:** 30251; **jogos com estatísticas** (chutes, faltas, escanteios): 7649.
+- **Jogos:** 20303; **gols:** 63752; **gols com autor:** 57523 (90%); **cartões:** 30251; **jogos com estatísticas** (chutes, faltas, escanteios): 7649.
 - **Clubes:** 194; **artilheiros:** 63 temporadas com artilheiro (74 linhas, com empates).
 - **Classificação final:** 116 temporadas; **rodada a rodada:** 63 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2502 linhas, de 147 tabelas.
@@ -48,9 +48,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 2076 | 100% | 0% | 97% | 0% | 0% | 0% | 0% | 93% | 0.0 |
 | 1970s | 3060 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 95% | 0.0 |
 | 1980s | 3060 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 95% | 0.0 |
-| 1990s | 3134 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 93% | 0.0 |
-| 2000s | 3060 | 100% | 90% | 100% | 90% | 72% | 20% | 90% | 95% | 3.6 |
-| 2010s | 3060 | 100% | 100% | 100% | 100% | 97% | 0% | 100% | 99% | 3.8 |
+| 1990s | 3134 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 96% | 0.0 |
+| 2000s | 3060 | 100% | 90% | 100% | 90% | 72% | 20% | 90% | 99% | 3.6 |
+| 2010s | 3060 | 100% | 100% | 100% | 100% | 97% | 0% | 100% | 100% | 3.8 |
 | 2020s | 1836 | 100% | 100% | 100% | 100% | 84% | 0% | 100% | 100% | 4.0 |
 
 ## 5. Formato do campeonato ao longo do tempo
@@ -280,6 +280,7 @@ Registradas em `coleta/ger-1/importar.py`; cada uma também aparece no relatóri
 - **GRAFITE Edinaldo Batista Libânio:** Grafite
 - **Mario GÓMEZ García:** Mario Gómez
 - **Harry Edward Kane:** Harry Kane
+- **Dirk Jan Klaas Huntelaar:** Klaas-Jan Huntelaar
 
 ### Punições que nenhuma tabela usada traz (`PUNICOES`)
 

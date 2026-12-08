@@ -5,7 +5,7 @@ Chave: o nome de exibição no painel, o nome curto usado no Brasil e na Suíça
 (jogou o Campeonato Italiano), com o mesmo nome, de propósito. O Vaduz é de Liechtenstein (LIE).
 
 Identidade (27/11/2026): pelo alvo do link da Wikipédia em cada temporada (LINKS), seguindo os redirecionamentos. Pelos
-links, são o mesmo clube: Cantonal Neuchâtel (e o FC Neuchâtel dos primeiros anos) e Neuchâtel Xamax; Montriond e
+links, são o mesmo clube: Cantonal Neuchâtel e Neuchâtel Xamax (o FC Neuchâtel de 1898-1905 à parte: D-64 d); Montriond e
 Lausanne-Sport; FC Genf (FC Genève) e Urania Genève; Stella Fribourg e Fribourg; Concordia Yverdon e Yverdon-Sport; SC
 Zug, FC Zug e Zug 94; Floria Biel e Biel-Bienne; Etoile La Chaux-de-Fonds e Étoile-Sporting. O "American Wanderers" de
 1903/04 a Wikipédia liga ao Anglo-American Club (a RSSSF o chama de "AA Wanderers"): o mesmo clube nas duas temporadas.
@@ -40,7 +40,7 @@ CLUBES = {
     'Martigny-Sports': ['Martigny', 'SUI'], 'Mendrisio': ['Mendrisio', 'SUI'], 'Meyrin': ['Meyrin', 'SUI'],
     'Monthey': ['Monthey', 'SUI'], 'Montreux Narcisse': ['Montreux', 'SUI'], 'Montreux-Sports': ['Montreux', 'SUI'],
     'Forward Morges': ['Morges', 'SUI'], 'Moutier': ['Moutier', 'SUI'], 'Naters': ['Naters', 'SUI'],
-    'Neuchâtel Xamax': ['Neuchâtel', 'SUI'], 'Stade Nyonnais': ['Nyon', 'SUI'], 'Malley': ['Prilly', 'SUI'],
+    'Neuchâtel Xamax': ['Neuchâtel', 'SUI'], 'FC Neuchâtel': ['Neuchâtel', 'SUI'], 'Stade Nyonnais': ['Nyon', 'SUI'], 'Malley': ['Prilly', 'SUI'],
     'SV Schaffhausen': ['Schaffhausen', 'SUI'], 'Schaffhausen': ['Schaffhausen', 'SUI'], 'Ibach': ['Schwyz', 'SUI'],
     'Sion': ['Sion', 'SUI'], 'Solothurn': ['Solothurn', 'SUI'], 'Blue Stars St. Gallen': ['St. Gallen', 'SUI'],
     'Brühl St. Gallen': ['St. Gallen', 'SUI'], 'St. Gallen': ['St. Gallen', 'SUI'], 'Thun': ['Thun', 'SUI'],
@@ -128,7 +128,7 @@ PADROES = [
     (r"^(sportclub|fc|sc) veltheim", "Veltheim"), (r"winterthur", "Winterthur"), (r"red star", "Red Star Zürich"),
     (r"zurich|zuerich", "Zürich"), (r"etoile ?carouge|^carouge", "Étoile Carouge"), (r"etoile", "Étoile-Sporting"),
     (r"chaux|^lcf$", "La Chaux-de-Fonds"), (r"urania|^(fc )?geneve$|^fc genf$", "Urania Genève"),
-    (r"geneva united", "Geneva United"), (r"servette", "Servette"), (r"xamax|cantonal|^(fc )?neuchatel$", "Neuchâtel Xamax"),
+    (r"geneva united", "Geneva United"), (r"servette", "Servette"), (r"^(fc )?neuchatel$", "FC Neuchâtel"), (r"xamax|cantonal", "Neuchâtel Xamax"),
     (r"lausanne fc et cc", "Lausanne FC"), (r"racing", "Racing Lausanne"), (r"stade.lausanne|ouchy", "Stade Lausanne-Ouchy"),
     (r"montriond|lausanne", "Lausanne-Sport"), (r"montreux.narcisse", "Montreux Narcisse"), (r"montreux", "Montreux-Sports"),
     (r"biel|bienne", "Biel-Bienne"), (r"fribourg", "Fribourg"), (r"^fc yverdon$", "FC Yverdon"), (r"yverdon", "Yverdon-Sport"),
@@ -151,8 +151,13 @@ _PADROES = [(re.compile(p), c) for p, c in PADROES]
 _SIGLAS = {"fc", "sc", "bsc", "ac", "fcs", "ver", "vereinigte", "vereinigter", "club"}
 
 
-def link(alvo: str | None) -> str | None:
-    return LINKS.get((alvo or "").strip())
+def link(alvo: str | None, nome: str | None = None) -> str | None:
+    """Pelo alvo do link; no artigo do Xamax, o nome visível "FC Neuchâtel"/"Neuchâtel" é o clube de 1898-1905, que a
+    Wikipédia liga ao Xamax (D-64 d: clubes separados)."""
+    alvo = (alvo or "").strip()
+    if alvo == "Neuchâtel Xamax" and nome and re.match(r"^(fc )?neuchatel$", _normal(nome)):
+        return "FC Neuchâtel"
+    return LINKS.get(alvo)
 
 
 def esd(nome: str) -> str | None:

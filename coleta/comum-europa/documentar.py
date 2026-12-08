@@ -44,8 +44,10 @@ LIMITES: dict[str, list[str]] = {
     ],
     "ita-1": [
         "Autores dos gols e cartões antes de 2001/02: jogo a jogo (ficha do ogol).",
-        "Era antiga (1898 a 1928/29, IT-017, em antigo.py): 29 edições pela Wikipédia em italiano. 713 jogos vêm só do "
-        "Tabellone (sem data); 37 classificações de grupo diferem dos jogos (quase todas em 1 ou 2 gols, ou um jogo que o "
+        "Era antiga (1898 a 1928/29, IT-017, em antigo.py): 29 edições pela Wikipédia em italiano. 138 jogos sem data: "
+        "124 vêm só do Tabellone (matriz, sem data) e 14 têm a data em branco, \"???\" ou \"a tav.\" no calendário; em "
+        "1927/28 a Wikipédia dá \"11 dic.\" a duas rodadas seguidas do Grupo B (9 clubes com 2 jogos no dia); 36 classificações "
+        "de grupo diferem dos jogos (quase todas em 1 ou 2 gols, ou um jogo que o "
         "calendário não traz), listadas no relatório. A RSSSF (italhist98-25.html e ital24-29.html, em "
         "data/coleta/ita-1/rsssf-antigo/) só tem tabelas a partir de 1909/10; o próximo passo seria o Almanacco Illustrato.",
         "Era antiga: a classificação final de cada edição é montada (campeão do albo d'oro, depois a fase alcançada e a "
@@ -85,8 +87,17 @@ LIMITES: dict[str, list[str]] = {
     "sco-1": [
         "Autores dos gols e cartões antes da ESPN (2001/02): jogo a jogo (ficha do ogol).",
         "Rodada vazia até os anos 1930 em várias temporadas: não havia rodadas fixas (como no Inglês) e o ogol não traz.",
+        "Datas: o ogol grava o ano \"0000\" nos jogos antigos; o ano sai da temporada, e os 86 sem dia nem mês vêm do "
+        "fitbastats (2 de 1890/91 ficam sem data: Abercorn x Cowlairs e Cambuslang x Abercorn, clubes sem página lá).",
+        "Três placares em que duas fontes concordam contra outras duas (1891/92, 1924/25, 1938/39): fica o do ogol até um "
+        "jornal da época decidir (SCO1-007).",
+        "1938/39 (D-62): caem Queen's Park e Raith Rovers; St Johnstone, Ayr United, Albion Rovers e Arbroath só ficaram "
+        "fora da Divisão A na reorganização de 1946.",
     ],
     "ned-1": [
+        "Datas com 1 dia de diferença do transfermarkt (sábado x domingo) em 1975/76 (56 jogos), 1979/80 (cerca de 120), "
+        "1984/85 (95) e 1993/94 (83), com o mesmo placar: a base (engsoccerdata) concorda com o ogol ou com o "
+        "football-data; sem uma 3ª fonte (jornais da época, Delpher), ficam as da base (NED1-004).",
         "Era antiga (1888/89-1955/56, em antigo.py): de 1888/89 a 1896/97 e nas temporadas sem a fase final legível na "
         "RSSSF, só o campeão e a tabela da Eerste Klasse, sem jogos; os jogos da fase final vêm da matriz da RSSSF, sem data "
         "(datados só em 1954/55 e 1955/56). As ligas regionais ficam de fora.",
@@ -109,8 +120,14 @@ LIMITES: dict[str, list[str]] = {
         "Autores dos gols, público e estádio dos jogos da Oberliga: a RSSSF traz só o placar; fonte possível: as fichas "
         "do weltfussball.de ou o arquivo do jornal Neues Deutschland, jogo a jogo.",
         "1948 e 1949: só a fase final (mata-mata entre os campeões estaduais); os campeonatos estaduais ficam de fora.",
-        "Punições de pontos que só a tabela da RSSSF traz (1966/67, 1967/68, 1973/74, 1990/91): os pontos oficiais vão para "
-        "a classificação e a diferença para ajuste_pontos; o motivo de cada uma não está nas fontes.",
+        "Punições de pontos (1961/62 Erzgebirge Aue, 1967/68 Vorwärts Frankfurt/Oder, 1973/74 Stahl Riesa): só quando a "
+        "RSSSF e a Wikipédia concordam, ou com a fonte em PUNICOES (GDR1-002); o motivo de cada uma não está nas fontes.",
+        "Datas: 1949/50 sem datas (a RSSSF não dá) e a rodada 16 de 1971/72 sem a linha de data; as outras rodadas pela linha "
+        "de data da RSSSF, nunca com a data da rodada anterior (GDR1-001).",
+        "Jogos extras fora da tabela (GDR1-003): desempates de 1949/50 (12º lugar), 1950/51 e 1952/53 (título) e o play-off "
+        "do rebaixamento de 1983/84 (sem data na RSSSF).",
+        "Escudos: o ogol não tem a DDR-Oberliga num endereço achável; os escudos dos clubes da RDA ficam para o agente 1 "
+        "(páginas da Wikipédia; CL4-036).",
     ],
     "tur-1": [
         "Era antiga (antes de 1959, em antigo.py): os jogos do Şampiyonası de 1924 a 1935 e as matrizes da Millî Küme não "
@@ -154,9 +171,12 @@ LIMITES: dict[str, list[str]] = {
         "eslovaca da guerra.",
     ],
     "pol-1": [
-        "Sem datas e rodadas de 1921 a 1962 (só as matrizes de resultados da Wikipédia e da RSSSF, fora as fichas das finais "
-        "e do mata-mata de 1946); sem autores dos gols, cartões e público em toda a liga (sem ESPN; o football-data não traz "
-        "cartões da Polônia).",
+        "Sem datas de 1921 a 1926, 1946 e 1947 e sem rodadas até 1962 (só as matrizes de resultados da Wikipédia e da "
+        "RSSSF, fora as fichas das finais e do mata-mata de 1946); de 1927 em diante, data, hora e público do 90minut "
+        "(até 2005/06 a data dele vale sobre a do ogol: POL1-003, POL1-004). Sem autores dos gols e cartões em toda a liga "
+        "(sem ESPN; o football-data não traz cartões da Polônia).",
+        "Artilheiros de 1932, 1934, 1950 e 1981/82: a RSSSF e a Wikipédia polonesa divergem em 1 gol, sem 3ª fonte (o "
+        "90minut não tem a lista dessas temporadas); fica a RSSSF.",
         "Grupo final de 1926 sem os jogos em nenhuma fonte (RSSSF, Wikipédia em inglês e em polonês): fica a tabela publicada.",
         "9 temporadas antigas em que a matriz não fecha com as tabelas (que concordam entre si): a classificação fica com os "
         "números publicados.",
@@ -173,8 +193,10 @@ LIMITES: dict[str, list[str]] = {
     ],
     "den-1": [
         "Sem os jogos das ligas de Copenhague (até 1927), da liga de 1928/29 a 1939/40 e das séries da guerra: só as tabelas "
-        "(Wikipédia e RSSSF); o banco Haslund não é baixável em lote. 1928/29 só pela RSSSF (a Wikipédia não tem o artigo).",
-        "Sem datas e rodadas até 1990; autores dos gols e cartões só com a ESPN (desde 2006/07; quase sem lances de 2011/12 "
+        "(Wikipédia e RSSSF). 1928/29 só pela RSSSF (a Wikipédia não tem o artigo).",
+        "Sem datas até 1944/45 e sem rodadas até 1990; de 1945/46 a 1990, data (e público, nos primeiros anos) do "
+        "haslund.info quando o placar é o mesmo da matriz da Wikipédia (27 jogos sem data; em 1990 as linhas do AGF e do "
+        "B 1903 no haslund têm outros placares). Autores dos gols e cartões só com a ESPN (desde 2006/07; quase sem lances de 2011/12 "
         "a 2013/14) e, para os gols, com as páginas da RSSSF.",
         "Fora do escopo (decisão do Guilherme, 25/11/2026): Copenhague de 1889 a 1912, 1914/15 (suspenso), 1927/28 (sem "
         "campeão) e 2026/27 (em andamento).",
@@ -210,11 +232,16 @@ LIMITES: dict[str, list[str]] = {
 # decisões que a coleta tomou e entregou ao agente de revisão para conferir (não é pendência da coleta)
 REVISAO: dict[str, list[str]] = {
     "ita-1": [
-        "Era antiga: as 37 classificações de grupo que diferem dos jogos e a identidade dos clubes antigos (clubes_ita.py, "
+        "Era antiga: as 36 classificações de grupo que diferem dos jogos e a identidade dos clubes antigos (clubes_ita.py, "
         "_ANTIGOS).",
         "Era antiga (revisão de 03/12/2026): vice = o finalista derrotado quando a última fase do campeão é uma final (1901 "
         "Genoa, 1902 Milan, 1921/22 CCI Fortitudo, 1923/24 Savoia; RC4-004); mando invertido no jogo de volta do calendário "
         "da it.wiki (RC4-005); finais em tabela simples lidas (1921/22, 1923/24 a 1925/26).",
+        "Era antiga (revisão de 03/12/2026, 2ª parte): datas com \"&nbsp;\" e \"1° apr.\" lidas, cada data só pelas linhas do rowspan e "
+        "linhas de tabela escritas em várias linhas de texto juntadas (713 jogos sem data caem para 138; RC4-007); o calendário de um lado só (data, jogo, placar) é o jogo como escrito, sem inverter o mando (128 jogos de "
+        "1921/22 CCI, 1922/23 e 1924/25 voltam ao mando certo); 1912/13: os 6 jogos das seções que o regulamento manteve no "
+        "grupo final ficam uma vez só (RC4-006) e o \"Verona\" da tabela é o Hellas de 1907; 1909: fichas lidas antes do "
+        "calendário não duplicam o jogo; fases em português e na ordem das datas (RC4-008).",
     ],
     "sco-1": [
         "Temporadas em que as duas tabelas publicadas erram em clubes diferentes: o ogol fecha com uma delas em cada clube; "
@@ -229,6 +256,10 @@ REVISAO: dict[str, list[str]] = {
     "gdr-1": [
         "Identidade dos clubes (coleta/comum-europa/clubes_gdr.py), sobretudo Chemie Leipzig, e o título de 1952/53 (Dynamo "
         "Dresden, como a RSSSF); as 19 tabelas que diferem dos jogos.",
+        "Decisões de 04/12/2026: mudança de cidade imposta pelo regime = o mesmo clube (D-29 a e c: Empor Lauter/Hansa "
+        "Rostock, Vorwärts Leipzig/Berlim/Frankfurt); SG Planitz e Planitzer SC no FSV Zwickau (D-64 e); Waggonbau/Motor "
+        "Dessau no Dessau 05, e o SG Friedrichstadt à parte do Dresdner SC (D-64 f); o SC Lokomotive Leipzig (1954-1963) no "
+        "VfB Leipzig, e não no Chemie Leipzig, como a Wikipédia en (D-64 g; a alemã liga ao Chemie).",
     ],
     "gre-1": [
         "1959/60 a 1992/93: onde a matriz da RSSSF e a da Wikipédia discordam, ficou o placar que fecha com as duas tabelas "
@@ -275,9 +306,9 @@ REVISAO: dict[str, list[str]] = {
         "pênaltis não está nas fontes).",
     ],
     "den-1": [
-        "Identidade: KB, B 1903 e FC København separados (como a RSSSF); pelos links, Horsens fS = AC Horsens, Farum = "
-        "Nordsjælland, Haderslev = SønderjyskE, B 1901 = Nykøbing FC, Helsingør IF = FC Helsingør; em 1976 a matriz da "
-        "Wikipédia liga o Randers Freja ao Randers FC (fica o Freja, pela tabela); o BK Viktoria de 1928/29 sem cidade "
+        "Identidade: KB, B 1903 e FC København separados (como a RSSSF); pelos links, Farum = Nordsjælland; o clube de "
+        "base fica separado da 'overbygning' que o sucedeu (D-64 c): B 1901 e Nykøbing FC, Horsens fS e AC Horsens, "
+        "Haderslev FK e SønderjyskE, Helsingør IF e FC Helsingør; em 1976 a matriz da Wikipédia liga o Randers Freja ao Randers FC (fica o Freja, pela tabela); o BK Viktoria de 1928/29 sem cidade "
         "confirmada.",
         "Antes de 1945: ordem pela final e pelo mata-mata, depois pela tabela; números da tabela mais os do mata-mata.",
         "Superliga com grupos (1991/92-1994/95 e desde 2016/17): fase regular pelo primeiro encontro de cada par (o ogol não "
@@ -550,14 +581,22 @@ def ficha(slug: str) -> tuple[str, dict]:
     out.append("")
 
     # ---- 6. campeões e rebaixados
-    camp = Counter(e["campeao"] for e in ed if e["campeao"])
-    sem_campeao = [e["temporada"] for e in ed if not e["campeao"]]
+    # títulos só das edições oficiais (oficial vazio ou "sim"; TUR1-013), como o painel; as não oficiais à parte
+    camp = Counter(e["campeao"] for e in ed if e["campeao"] and e.get("oficial") != "não")
+    nao_oficiais = Counter(e["campeao"] for e in ed if e["campeao"] and e.get("oficial") == "não")
+    sem_campeao = [e["temporada"] for e in ed if not e["campeao"] and e.get("oficial") != "não"]
     reb = Counter(c["clube"] for c in clf if c["situacao"] == "rebaixado")
-    puni = [(c["temporada"], c["clube"], c["ajuste_pontos"]) for c in clf if c["ajuste_pontos"] not in ("", "0")]
+    # sem os pontos de partida dos play-offs e dos grupos finais (BEL1-006): só as punições
+    puni = [(c["temporada"], c["clube"], c["ajuste_pontos"]) for c in clf if c["ajuste_pontos"] not in ("", "0")
+            and ("punição" in (c.get("observacao") or "")
+                 or not re.match(r"pontos (do|da) |grupo final com metade", c.get("observacao") or ""))]
     out += ["## 6. Campeões, rebaixados e punições", "", "**Títulos:**", ""]
     out += [f"- {c}: {n}" for c, n in camp.most_common()]
     if sem_campeao:
         out += [f"- Sem campeão: {', '.join(sem_campeao)}"]
+    if nao_oficiais:
+        out += [f"- Vencedores das edições não oficiais (fora da contagem): "
+                + ", ".join(f"{c} {n}" for c, n in nao_oficiais.most_common())]
     out += ["", f"**Rebaixamentos:** {sum(reb.values())} no total; quem mais caiu: "
             + ", ".join(f"{c} ({n})" for c, n in reb.most_common(5)) + ".", "",
             "**Punições em pontos:**", ""]

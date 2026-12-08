@@ -20,7 +20,8 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 - engsoccerdata (GitHub jalapic/engsoccerdata, licença GPL >= 2): conferência de placar de 1994/95 a 2024/25;
 - football-data.co.uk: de 1994/95 em diante confere o placar; hora (2019/20+), árbitro e estatísticas por time;
 - ESPN (liga `sco.1`): hora, estádio, público, gols e cartões com minuto e jogador, nas temporadas que ela cobre;
-- Wikipédia (en): tabela final de cada temporada (ordem oficial e punições) e lista oficial de rebaixados.
+- Wikipédia (en): tabela final de cada temporada (ordem oficial e punições) e lista oficial de rebaixados;
+- fitbastats.com (resultados de cada clube por temporada): data dos jogos que o ogol tem sem o dia (1890/91 e 1894/95) e dos jogos em que o ogol põe um clube em 2 jogos no mesmo dia (SCO1-001, SCO1-002).
 
 **Regras da importação:** o placar é o do ogol; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). O mesmo par se enfrenta 2, 3 ou 4 vezes por temporada: as outras fontes são casadas pelo par e pela data mais próxima. Desde 2000/01 a liga se divide em dois grupos de 6 depois da 33ª rodada; na classificação rodada a rodada, o grupo de cima fica nas 6 primeiras posições a partir da 34ª. Gols da ESPN só entram quando a soma bate com o placar. Hora local (Reino Unido). Rebaixado = clube que não está na 1ª divisão na temporada seguinte; até 1920/21 não havia rebaixamento (os últimos pediam reeleição à liga). 2 pontos por vitória até 1993/94, 3 a partir de 1994/95.
 
@@ -39,7 +40,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Jogos | data | hora | rodada | estádio | público | árbitro | estatísticas | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1890s | 942 | 91% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1890s | 942 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1900s | 2160 | 100% | 0% | 57% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1910s | 3511 | 100% | 0% | 52% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1920s | 3964 | 100% | 0% | 77% | 0% | 0% | 0% | 0% | 0% | 0.0 |
@@ -160,7 +161,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Kilmarnock: 1
 - Dundee United: 1
 
-**Rebaixamentos:** 171 no total; quem mais caiu: Greenock Morton (10), Dunfermline (10), Falkirk (9), Dundee (9), St Johnstone (8).
+**Rebaixamentos:** 168 no total; quem mais caiu: Greenock Morton (10), Dunfermline (10), Falkirk (9), Dundee (9), Airdrieonians (8).
 
 **Punições em pontos:**
 
@@ -191,6 +192,15 @@ Registradas em `coleta/sco-1/importar.py`; cada uma também aparece no relatóri
 ### Fora da temporada seguinte sem ter sido rebaixado (`NAO_REBAIXADOS`)
 
 - **2011/12 · Rangers:** não caiu: a empresa do clube foi liquidada em 2012 e o Rangers recomeçou na Third Division em 2012/13 (rebaixado em campo só o Dunfermline; SCO1-004)
+- **1938/39 · St Johnstone:** não caiu: ficou fora da Divisão A na reorganização de 1946 (a liga parou de 1939/40 a 1945/46 pela guerra); em 1938/39 só o Queen's Park e o Raith Rovers caíram em campo (D-62, SCO1-005)
+- **1938/39 · Ayr United:** não caiu: ficou fora da Divisão A na reorganização de 1946 (a liga parou de 1939/40 a 1945/46 pela guerra); em 1938/39 só o Queen's Park e o Raith Rovers caíram em campo (D-62, SCO1-005)
+- **1938/39 · Albion Rovers:** não caiu: ficou fora da Divisão A na reorganização de 1946 (a liga parou de 1939/40 a 1945/46 pela guerra); em 1938/39 só o Queen's Park e o Raith Rovers caíram em campo (D-62, SCO1-005)
+- **1938/39 · Arbroath:** não caiu: ficou fora da Divisão A na reorganização de 1946 (a liga parou de 1939/40 a 1945/46 pela guerra); em 1938/39 só o Queen's Park e o Raith Rovers caíram em campo (D-62, SCO1-005)
+
+### Rebaixados que a regra geral não pega (`REBAIXADOS_EXTRA`)
+
+- **1938/39 · Queen's Park:** caiu para a 2ª divisão de 1939/40 (interrompida pela guerra); entrou na Divisão A na reorganização de 1946 (D-62, SCO1-005)
+- **1938/39 · Raith Rovers:** caiu para a 2ª divisão de 1939/40 (interrompida pela guerra); na reorganização de 1946 ficou na Divisão B (D-62, SCO1-005)
 
 ### Temporadas interrompidas (`INTERROMPIDAS`)
 
@@ -202,7 +212,13 @@ Registradas em `coleta/sco-1/importar.py`; cada uma também aparece no relatóri
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
-- **1915/16:** um jogo da temporada não foi disputado (379 de 380); as tabelas da RSSSF e da Wikipédia fecham com os 379
+- **1891/92:** Clyde x Abercorn (30/01/1892): 7-2 no ogol e na tabela da RSSSF; 7-3 no fitbastats e na tabela da Wikipédia (Clyde 63-62, Abercorn 45-59). Fica o 7-2 (SCO1-007)
+- **1924/25:** Queen's Park x St Mirren (30/08/1924): 2-2 no ogol e na tabela da Wikipédia; 2-1 no fitbastats e na tabela da RSSSF (St Mirren 18-4-16, 65-63, 40). Fica o 2-2 (SCO1-007) / o Airdrieonians tem 2 jogos em 07/03/1925 (com o Hearts e com o St Mirren): o ogol e o fitbastats dão a mesma data (SCO1-002)
+- **1890/91:** Abercorn x Cowlairs e Cambuslang x Abercorn sem data: o ogol não tem o dia, e o fitbastats não tem página desses clubes (SCO1-001)
+- **1916/17:** o Clyde tem 2 jogos em 14/04/1917 (com o St Mirren e com o Third Lanark), como nos anos da guerra: o ogol e o fitbastats dão a mesma data (SCO1-002)
+- **1923/24:** o Ayr United e o Falkirk têm 2 jogos cada em 05/04/1924 (Ayr x Falkirk; Celtic x Ayr; Hearts x Falkirk): o ogol e o fitbastats dão a mesma data (SCO1-002)
+- **1938/39:** St Johnstone x Queen of the South (25/01/1939): 3-1 no ogol e na tabela da Wikipédia; 3-0 no fitbastats e na tabela da RSSSF (QoS 69-64). Fica o 3-1 (SCO1-007)
+- **1915/16:** um jogo da temporada não foi disputado (379 de 380); as tabelas da RSSSF e da Wikipédia fecham com os 379 / o Celtic e o Motherwell têm 2 jogos em 15/04/1916 (Celtic x Raith Rovers, Motherwell x Ayr United e Motherwell x Celtic): é real, o Celtic jogou duas vezes no dia (revisão de 03/12, SCO1-002)
 - **1988/89:** a caixa de resumo da Wikipédia não lista rebaixados; o Hamilton Academical, último, não está em 1989/90
 - **1989/90:** a caixa de resumo da Wikipédia não lista rebaixados; o Dundee, último, não está em 1990/91
 - **1995/96:** o Partick Thistle perdeu o play-off de rebaixamento e caiu; a caixa da Wikipédia lista só o Falkirk
@@ -223,6 +239,9 @@ Registradas em `coleta/sco-1/importar.py`; cada uma também aparece no relatóri
 
 - Autores dos gols e cartões antes da ESPN (2001/02): jogo a jogo (ficha do ogol).
 - Rodada vazia até os anos 1930 em várias temporadas: não havia rodadas fixas (como no Inglês) e o ogol não traz.
+- Datas: o ogol grava o ano "0000" nos jogos antigos; o ano sai da temporada, e os 86 sem dia nem mês vêm do fitbastats (2 de 1890/91 ficam sem data: Abercorn x Cowlairs e Cambuslang x Abercorn, clubes sem página lá).
+- Três placares em que duas fontes concordam contra outras duas (1891/92, 1924/25, 1938/39): fica o do ogol até um jornal da época decidir (SCO1-007).
+- 1938/39 (D-62): caem Queen's Park e Raith Rovers; St Johnstone, Ayr United, Albion Rovers e Arbroath só ficaram fora da Divisão A na reorganização de 1946.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 

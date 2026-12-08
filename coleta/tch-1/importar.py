@@ -3,8 +3,8 @@
 Base dos jogos: a matriz de resultados da Wikipédia (en) de cada temporada, sem data nem rodada (o ogol, a ESPN e o
 football-data não têm esta liga). O clube sai do alvo do link da Wikipédia (clubes_tch.LINKS), que segue a linhagem
 através das trocas de nome. 1945/46: dois grupos (A e B) e a final de ida e volta entre os primeiros (RSSSF).
-Conferência: a tabela da Wikipédia (ordem oficial, punições) e a da RSSSF (tablest/tsjslhist.html), casada pela posição
-com a da Wikipédia. Campeões: RSSSF (tsjslchamp.html).
+Conferência: a tabela da Wikipédia (ordem oficial, punições) e a da RSSSF (tablest/tsjslhist.html), casada pelo nome e
+pelos números com a da Wikipédia (TCH1-001). Campeões: RSSSF (tsjslchamp.html). Artilheiros: Wikipédia tcheca (TCH1-002).
 
 Escopo (Guilherme, 25/11/2026): 1925 a 1992/93 com a liga do Protetorado (1938/39-1943/44); o outono de 1948 como edição
 não oficial. Ver coleta/tch-1/edicoes.py.
@@ -56,6 +56,20 @@ CAMPEOES_RSSSF = {
     "TJ Vítkovice": "Vítkovice",
 }
 EXPLICACOES: dict[int, list[str]] = {}
+
+# TCH1-002: artilheiros pela Wikipédia tcheca (artigo da liga, seção "Nejlepší střelci"); nome do clube na lista -> chave
+ARQ_ARTILHEIROS = DADOS / "wikipedia-cs" / "Fotbalová liga Československa.wiki"
+FONTE_ARTILHEIROS = "Wikipédia (cs): Fotbalová liga Československa, Nejlepší střelci"
+CLUBE_CS = {
+    "Slavia Praha": "Slavia Praga", "Sparta Praha": "Sparta Praga", "Viktoria Žižkov": "Viktoria Žižkov",
+    "SK Kladno": "Kladno", "Baník Kladno": "Kladno", "Bohemians Praha": "Bohemians 1905", "VŽKG Vítkovice": "Vítkovice",
+    "Vodotechna Teplice": "Teplice", "Sklo–Union Teplice": "Teplice", "Svit Gottwaldov": "Zlín", "TJ Gottwaldov": "Zlín",
+    "Baník Ostrava": "Baník Ostrava", "Slovan Bratislava": "Slovan Bratislava", "Dukla Praha": "Dukla Praga",
+    "Slovan Nitra": "Nitra", "Tatran Prešov": "Tatran Prešov", "ČH Bratislava": "Inter Bratislava",
+    "Inter Bratislava": "Inter Bratislava", "Inter ZŤS Bratislava": "Inter Bratislava", "Jednota Trenčín": "TTS Trenčín",
+    "Spartak Trnava": "Spartak Trnava", "Dukla Banská Bystrica": "Dukla Banská Bystrica",
+    "Lokomotiva Košice": "Lokomotíva Košice", "VSS Košice": "VSS Košice", "Zbrojovka Brno": "Zbrojovka Brno",
+}
 
 COMPETICAO = {
     "slug": "tch-1", "nome": "Campeonato Tchecoslovaco", "nome_curto": "Tchecoslovaco", "tipo": "liga", "nivel": 1,
@@ -118,6 +132,41 @@ def campeoes_rsssf() -> dict[str, str]:
     for arq in ("tsjslchamp.html",):
         for m in re.finditer(r"^(\d{4}(?:/\d{2})?)\s+(\S.*?)\s*(?:\[.*)?$", texto_rsssf(DADOS / "rsssf" / arq), re.M):
             res.setdefault(m.group(1), m.group(2).strip())
+    return res
+
+
+def artilheiros(clubes_de: dict[int, set], ocorr) -> list[dict]:
+    """TCH1-002: tabela 'Nejlepší střelci' da Wikipédia tcheca. O ano da lista é o do fim da temporada (1949-1956: o ano
+    civil); o outono de 1948 não aparece. Empates em uma linha: 'A a B' no jogador e 'X a Y' no clube."""
+    txt = ARQ_ARTILHEIROS.read_text(encoding="utf-8")
+    secao = txt.split("== Nejlepší střelci ==", 1)[1].split("\n==", 1)[0]
+    res = []
+    for linha in secao.split("\n|-"):
+        cels = [c.strip() for c in re.sub(r"^\s*\|", "", linha.strip()).split("||")]
+        if len(cels) != 4 or not re.match(r"^\[\[[^\]]*\|?\d{4}\]\]$", cels[0]):
+            continue
+        y = int(re.search(r"(\d{4})\]\]$", cels[0]).group(1))
+        a = y if 1949 <= y <= 1956 else 1924 if y == 1925 else y - 1
+        if a not in TEMPORADAS:
+            raise SystemExit(f"artilheiros: ano {y} da Wikipédia tcheca sem temporada")
+        jogadores = [x.strip() for x in re.findall(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", cels[1])]
+        nomes_clube = [x.strip() for x in re.split(r"\s+a\s+", cels[2])]
+        gols = int(re.sub(r"^.*\|", "", cels[3]).strip())
+        if len(nomes_clube) != len(jogadores):
+            nomes_clube = [nomes_clube[0]] * len(jogadores)
+        for jog, nc in zip(jogadores, nomes_clube):
+            c = CLUBE_CS.get(nc)
+            if c is None and " / " in nc:   # Kocsis 1932/33: Teplitzer FK / Bohemians Praha, dois clubes na temporada
+                ocorr[a].append(f"artilheiro {jog} por dois clubes na temporada ({nc}, Wikipédia tcheca): fica sem clube")
+            elif c is None:
+                raise SystemExit(f"artilheiros: clube da Wikipédia tcheca sem cadastro: {nc} ({y})")
+            elif c not in clubes_de[a]:
+                ocorr[a].append(f"artilheiro {jog}: o clube {c} (Wikipédia tcheca: {nc}) não jogou a temporada")
+            res.append({"temporada": temporada(a), "jogador": jog, "clube": clubes.exibicao(c) if c else None,
+                        "gols": gols, "fonte": FONTE_ARTILHEIROS})
+    sem = [temporada(a) for a in TEMPORADAS if a not in NAO_OFICIAL and temporada(a) not in {r["temporada"] for r in res}]
+    if sem:
+        raise SystemExit(f"artilheiros: temporadas sem artilheiro na Wikipédia tcheca: {sem}")
     return res
 
 
@@ -431,6 +480,7 @@ def main() -> None:
                      {"codigo": "CZE", "nome": "Tchéquia", "confederacao": "UEFA"},
                      {"codigo": "SVK", "nome": "Eslováquia", "confederacao": "UEFA"},
                      {"codigo": "UKR", "nome": "Ucrânia", "confederacao": "UEFA"}]
+    tab["artilheiros"] = artilheiros(clubes_de, ocorr)
     gravar(PACOTE, COMPETICAO, tab)
     relatorio(linhas_rel, ocorr, tab, criterios)
 
@@ -445,11 +495,13 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         f"**Edições:** {len(linhas)}, de 1925 a 1992/93, com a liga do Protetorado (1938/39-1943/44). O outono de 1948 é "
         "edição não oficial.", "",
         f"**Total:** {jogos} jogos, {gols} gols, {len(tab['clubes'])} clubes. Sem datas, rodadas, autores dos gols e cartões "
-        "(só a matriz de resultados).", "",
+        "(só a matriz de resultados); artilheiro de cada temporada pela Wikipédia tcheca.", "",
         "**Fontes:**",
         "- Wikipédia (en): matriz de resultados de cada temporada (base dos jogos), tabela final (ordem oficial, punições);",
-        "- RSSSF: tabelas finais (tsjslhist.html, casadas pela posição com as da Wikipédia), lista de campeões, final de "
-        "1945/46.", "",
+        "- RSSSF: tabelas finais (tsjslhist.html, casadas pelos números com as da Wikipédia), lista de campeões, final de "
+        "1945/46;",
+        "- Wikipédia (cs): artigo da liga, seção \"Nejlepší střelci\" (artilheiro e gols de cada temporada; não traz o "
+        "outono de 1948).", "",
         f"**Desempate:** o critério calculado que reproduz a ordem oficial (confronto direto em {cr['confronto']}, saldo em "
         f"{cr['saldo']}, média de gols em {cr['media']}).", "",
         "| Temporada | Clubes | Jogos | Gols | Tabelas ok / div. | Campeão | Punições |",

@@ -5,8 +5,8 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 44, de 1948 a 1990/91.
-- **Jogos:** 8062; **gols:** 24270; **gols com autor:** 0 (0%); **cartões:** 0; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
-- **Clubes:** 52; **artilheiros:** 42 temporadas com artilheiro (43 linhas, com empates).
+- **Jogos:** 8067; **gols:** 24287; **gols com autor:** 0 (0%); **cartões:** 0; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
+- **Clubes:** 52; **artilheiros:** 42 temporadas com artilheiro (44 linhas, com empates).
 - **Classificação final:** 44 temporadas; **rodada a rodada:** 42 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1199 linhas, de 84 tabelas.
 - **Observação da competição:** Campeonato da zona soviética (1948 e 1949, mata-mata) e DDR-Oberliga (1949/50 a 1990/91; a última temporada, já depois da reunificação, como NOFV-Oberliga). Ano civil de 1956 a 1960, depois da rodada de transição de 1955. A federação alemã (DFB) não conta esses títulos como alemães: competição à parte.
@@ -24,8 +24,8 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF, Wikipédia): 65 tabelas fecham com os jogos e 19 divergem (divergência sempre explicada no relatório).
-- Temporadas em que nenhuma tabela publicada fecha: 1948, 1949, 1949/50, 1953/54, 1961/62, 1973/74.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF, Wikipédia): 66 tabelas fecham com os jogos e 18 divergem (divergência sempre explicada no relatório).
+- Temporadas em que nenhuma tabela publicada fecha: 1948, 1949, 1949/50, 1961/62, 1973/74.
 - Temporadas com alguma tabela divergente: 1949/50, 1950/51, 1951/52, 1953/54, 1956, 1958, 1961/62, 1962/63, 1963/64, 1966/67, 1967/68, 1968/69, 1973/74, 1974/75, 1990/91.
 - Temporadas com número de jogos diferente do turno e returno completo: nenhuma.
 
@@ -35,11 +35,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Jogos | data | hora | rodada | estádio | público | árbitro | estatísticas | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1940s | 198 | 8% | 0% | 92% | 8% | 8% | 0% | 0% | 0% | 0.0 |
-| 1950s | 2131 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1940s | 199 | 9% | 0% | 91% | 8% | 8% | 0% | 0% | 0% | 0.0 |
+| 1950s | 2133 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 1911 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 1820 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 1820 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 1822 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 182 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 
 ## 5. Formato do campeonato ao longo do tempo
@@ -68,11 +68,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1948: Eliminatória (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico)
 - 1949: Eliminatória (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico)
+- 1949/50: Liga (liga, pontos_corridos); Desempate do rebaixamento (mata_mata, jogo_unico)
+- 1950/51: Liga (liga, pontos_corridos); Desempate do título (mata_mata, jogo_unico)
+- 1952/53: Liga (liga, pontos_corridos); Desempate do título (mata_mata, jogo_unico)
+- 1983/84: Liga (liga, pontos_corridos); Desempate do rebaixamento (mata_mata, ida_volta)
 
 **Critério de desempate** (o que reproduz a ordem oficial em cada temporada):
 
 - pontos, saldo de gols, gols pró: 40 temporadas
 - resultado: 6 temporadas
+- jogos-desempate, fora da tabela: 4 temporadas
 - pontos, média de gols: 1 temporadas
 - pontos, confronto direto, saldo de gols: 1 temporadas
 
@@ -98,14 +103,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Hansa Rostock: 1
 - Sem campeão: 1955
 
-**Rebaixamentos:** 87 no total; quem mais caiu: Union Berlin (6), Lokomotive Stendal (5), Hallescher FC (5), Hansa Rostock (5), Chemie Leipzig (5).
+**Rebaixamentos:** 86 no total; quem mais caiu: Union Berlin (6), Lokomotive Stendal (5), Hallescher FC (5), Hansa Rostock (5), Chemie Leipzig (5).
 
 **Punições em pontos:**
 
-- 1949/50: Rot-Weiß Erfurt 1
-- 1949/50: Lokomotive Stendal -1
-- 1953/54: Chemie Leipzig -1
-- 1953/54: Stahl Thale 1
 - 1961/62: Erzgebirge Aue -2
 - 1967/68: Vorwärts Frankfurt/Oder -2
 - 1973/74: Stahl Riesa -2
@@ -114,9 +115,18 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/gdr-1/importar.py`; cada uma também aparece no relatório, na temporada.
 
+### Fora da temporada seguinte sem ter sido rebaixado (`NAO_REBAIXADOS`)
+
+- **1949/50 · SG Friedrichstadt:** não caiu: o clube foi dissolvido depois da temporada (GDR1-007)
+
 ### Punições que nenhuma tabela usada traz (`PUNICOES`)
 
 - **1967/68 · Vorwärts Frankfurt/Oder:** Wikipédia alemã, DDR-Fußball-Oberliga 1967/68: "Abzug 2"
+
+### Jogos decididos fora de campo, com o placar oficial dado à mão (`DECIDIDOS`)
+
+- **1949/50 · Rot-Weiß Erfurt · Lokomotive Stendal:** [m] empate de 0-0 em campo; vitória dada ao Erfurt (a Wikipédia alemã conta 15 vitórias do Erfurt e 14 derrotas do Stendal)
+- **1953/54 · Chemie Leipzig · Stahl Thale:** [v] empate de 0-0 em campo; vitória dada ao Stahl Thale (a Wikipédia alemã conta 4 vitórias do Thale e 8 derrotas do Chemie)
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
@@ -139,11 +149,15 @@ Registradas em `coleta/gdr-1/importar.py`; cada uma também aparece no relatóri
 
 - Autores dos gols, público e estádio dos jogos da Oberliga: a RSSSF traz só o placar; fonte possível: as fichas do weltfussball.de ou o arquivo do jornal Neues Deutschland, jogo a jogo.
 - 1948 e 1949: só a fase final (mata-mata entre os campeões estaduais); os campeonatos estaduais ficam de fora.
-- Punições de pontos que só a tabela da RSSSF traz (1966/67, 1967/68, 1973/74, 1990/91): os pontos oficiais vão para a classificação e a diferença para ajuste_pontos; o motivo de cada uma não está nas fontes.
+- Punições de pontos (1961/62 Erzgebirge Aue, 1967/68 Vorwärts Frankfurt/Oder, 1973/74 Stahl Riesa): só quando a RSSSF e a Wikipédia concordam, ou com a fonte em PUNICOES (GDR1-002); o motivo de cada uma não está nas fontes.
+- Datas: 1949/50 sem datas (a RSSSF não dá) e a rodada 16 de 1971/72 sem a linha de data; as outras rodadas pela linha de data da RSSSF, nunca com a data da rodada anterior (GDR1-001).
+- Jogos extras fora da tabela (GDR1-003): desempates de 1949/50 (12º lugar), 1950/51 e 1952/53 (título) e o play-off do rebaixamento de 1983/84 (sem data na RSSSF).
+- Escudos: o ogol não tem a DDR-Oberliga num endereço achável; os escudos dos clubes da RDA ficam para o agente 1 (páginas da Wikipédia; CL4-036).
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 
 - Identidade dos clubes (coleta/comum-europa/clubes_gdr.py), sobretudo Chemie Leipzig, e o título de 1952/53 (Dynamo Dresden, como a RSSSF); as 19 tabelas que diferem dos jogos.
+- Decisões de 04/12/2026: mudança de cidade imposta pelo regime = o mesmo clube (D-29 a e c: Empor Lauter/Hansa Rostock, Vorwärts Leipzig/Berlim/Frankfurt); SG Planitz e Planitzer SC no FSV Zwickau (D-64 e); Waggonbau/Motor Dessau no Dessau 05, e o SG Friedrichstadt à parte do Dresdner SC (D-64 f); o SC Lokomotive Leipzig (1954-1963) no VfB Leipzig, e não no Chemie Leipzig, como a Wikipédia en (D-64 g; a alemã liga ao Chemie).
 
 ## 10. Arquivos
 

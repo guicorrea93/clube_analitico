@@ -2090,13 +2090,13 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2025/26,Liga,,18,Cremonese,Cremonese,38,8,10,20,32,57,34,https://en.wikipedia.org/wiki/2025–26_Serie_A
 2025/26,Liga,,19,Hellas Verona,Verona,38,3,12,23,25,61,21,https://en.wikipedia.org/wiki/2025–26_Serie_A
 2025/26,Liga,,20,Pisa,Pisa,38,2,12,24,26,71,18,https://en.wikipedia.org/wiki/2025–26_Serie_A
-1900,Eliminatórias piemontesa,,1,FC Torinese,FC Torinese,4,4,0,0,8,2,8,https://it.wikipedia.org/wiki/Campionato_Italiano_di_Football_1900
-1900,Eliminatórias piemontesa,,2,Juventus,Juventus,4,2,0,2,5,3,4,https://it.wikipedia.org/wiki/Campionato_Italiano_di_Football_1900
-1900,Eliminatórias piemontesa,,3,Ginnastica Torino,Ginnastica Torino,4,0,0,4,1,9,0,https://it.wikipedia.org/wiki/Campionato_Italiano_di_Football_1900
-1902,Eliminatórias piemontesa,,1,FC Torinese,FC Torinese,3,2,1,0,5,1,5,https://it.wikipedia.org/wiki/Campionato_Italiano_di_Football_1902
-1902,Eliminatórias piemontesa,,2,Juventus,Juventus,3,2,1,0,9,1,5,https://it.wikipedia.org/wiki/Campionato_Italiano_di_Football_1902
-1902,Eliminatórias piemontesa,,3,Audace Torino,Audace Torino,3,1,0,2,5,10,2,https://it.wikipedia.org/wiki/Campionato_Italiano_di_Football_1902
-1902,Eliminatórias piemontesa,,4,Ginnastica Torino,Ginnastica Torino,3,0,0,3,2,9,0,https://it.wikipedia.org/wiki/Campionato_Italiano_di_Football_1902
+1900,Eliminatórias piemontesas,,1,FC Torinese,FC Torinese,4,4,0,0,8,2,8,https://it.wikipedia.org/wiki/Campionato_Italiano_di_Football_1900
+1900,Eliminatórias piemontesas,,2,Juventus,Juventus,4,2,0,2,5,3,4,https://it.wikipedia.org/wiki/Campionato_Italiano_di_Football_1900
+1900,Eliminatórias piemontesas,,3,Ginnastica Torino,Ginnastica Torino,4,0,0,4,1,9,0,https://it.wikipedia.org/wiki/Campionato_Italiano_di_Football_1900
+1902,Eliminatórias piemontesas,,1,FC Torinese,FC Torinese,3,2,1,0,5,1,5,https://it.wikipedia.org/wiki/Campionato_Italiano_di_Football_1902
+1902,Eliminatórias piemontesas,,2,Juventus,Juventus,3,2,1,0,9,1,5,https://it.wikipedia.org/wiki/Campionato_Italiano_di_Football_1902
+1902,Eliminatórias piemontesas,,3,Audace Torino,Audace Torino,3,1,0,2,5,10,2,https://it.wikipedia.org/wiki/Campionato_Italiano_di_Football_1902
+1902,Eliminatórias piemontesas,,4,Ginnastica Torino,Ginnastica Torino,3,0,0,3,2,9,0,https://it.wikipedia.org/wiki/Campionato_Italiano_di_Football_1902
 1905,Grupo final,,1,Juventus,Juventus,4,2,2,0,9,3,6,https://it.wikipedia.org/wiki/Prima_Categoria_1905
 1905,Grupo final,,2,Genoa,Genoa,4,1,3,0,7,6,5,https://it.wikipedia.org/wiki/Prima_Categoria_1905
 1905,Grupo final,,3,US Milanese,US Milanese,4,0,1,3,5,12,1,https://it.wikipedia.org/wiki/Prima_Categoria_1905
@@ -2109,9 +2109,9 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1908,Grupo final,,1,Pro Vercelli,Pro Vercelli,4,2,2,0,4,2,6,https://it.wikipedia.org/wiki/Campionato_Italiano_di_Prima_Categoria_1908
 1908,Grupo final,,2,US Milanese,US Milanese,4,2,1,1,7,3,5,https://it.wikipedia.org/wiki/Campionato_Italiano_di_Prima_Categoria_1908
 1908,Grupo final,,3,Andrea Doria,Andrea Doria,4,0,1,3,4,10,1,https://it.wikipedia.org/wiki/Campionato_Italiano_di_Prima_Categoria_1908
-1909,Eliminatórias lombarda,,1,US Milanese,US Milanese,2,2,0,0,5,1,4,https://it.wikipedia.org/wiki/Campionato_Federale_di_Prima_Categoria_1909
-1909,Eliminatórias lombarda,,2,Milan,Milan,2,1,0,1,4,5,2,https://it.wikipedia.org/wiki/Campionato_Federale_di_Prima_Categoria_1909
-1909,Eliminatórias lombarda,,3,Inter,Inter de Milão,2,0,0,2,2,5,0,https://it.wikipedia.org/wiki/Campionato_Federale_di_Prima_Categoria_1909
+1909,Eliminatórias lombardas,,1,US Milanese,US Milanese,2,2,0,0,5,1,4,https://it.wikipedia.org/wiki/Campionato_Federale_di_Prima_Categoria_1909
+1909,Eliminatórias lombardas,,2,Milan,Milan,2,1,0,1,4,5,2,https://it.wikipedia.org/wiki/Campionato_Federale_di_Prima_Categoria_1909
+1909,Eliminatórias lombardas,,3,Inter,Inter de Milão,2,0,0,2,2,5,0,https://it.wikipedia.org/wiki/Campionato_Federale_di_Prima_Categoria_1909
 1909/10,Fase única,,1,Inter,Inter de Milão,16,12,1,3,55,26,25,https://it.wikipedia.org/wiki/Prima_Categoria_1909-1910
 1909/10,Fase única,,2,Pro Vercelli,Pro Vercelli,16,12,1,3,46,15,25,https://it.wikipedia.org/wiki/Prima_Categoria_1909-1910
 1909/10,Fase única,,3,Juventus,Juventus,16,8,2,6,29,20,18,https://it.wikipedia.org/wiki/Prima_Categoria_1909-1910
@@ -2165,7 +2165,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1912/13,Torneio do Norte,Seção lombardo-lígure,5,US Milanese,US Milanese,10,1,2,7,8,25,4,https://it.wikipedia.org/wiki/Prima_Categoria_1912-1913
 1912/13,Torneio do Norte,Seção lombardo-lígure,6,Racing Libertas,Racing Libertas,10,0,1,9,8,34,1,https://it.wikipedia.org/wiki/Prima_Categoria_1912-1913
 1912/13,Torneio do Norte,Seção vêneta-emiliana,1,Vicenza,Vicenza,10,7,2,1,32,10,16,https://it.wikipedia.org/wiki/Prima_Categoria_1912-1913
-1912/13,Torneio do Norte,Seção vêneta-emiliana,2,Verona,Verona,10,8,0,2,28,10,16,https://it.wikipedia.org/wiki/Prima_Categoria_1912-1913
+1912/13,Torneio do Norte,Seção vêneta-emiliana,2,Hellas (1907-1918),Hellas Verona (1907),10,8,0,2,28,10,16,https://it.wikipedia.org/wiki/Prima_Categoria_1912-1913
 1912/13,Torneio do Norte,Seção vêneta-emiliana,3,Venezia,Venezia,10,6,2,2,28,6,14,https://it.wikipedia.org/wiki/Prima_Categoria_1912-1913
 1912/13,Torneio do Norte,Seção vêneta-emiliana,4,Volontari Venezia,Volontari Venezia,10,3,2,5,19,29,8,https://it.wikipedia.org/wiki/Prima_Categoria_1912-1913
 1912/13,Torneio do Norte,Seção vêneta-emiliana,5,Bologna,Bologna,10,2,0,8,14,30,4,https://it.wikipedia.org/wiki/Prima_Categoria_1912-1913
@@ -2175,7 +2175,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1912/13,Torneio do Norte · Grupo final,,3,Milan,Milan,10,5,2,3,21,10,12,https://it.wikipedia.org/wiki/Prima_Categoria_1912-1913
 1912/13,Torneio do Norte · Grupo final,,4,Casale,Casale,10,4,3,3,22,13,11,https://it.wikipedia.org/wiki/Prima_Categoria_1912-1913
 1912/13,Torneio do Norte · Grupo final,,5,Vicenza,Vicenza,10,1,2,7,8,25,4,https://it.wikipedia.org/wiki/Prima_Categoria_1912-1913
-1912/13,Torneio do Norte · Grupo final,,6,Verona,Verona,10,1,0,9,7,39,2,https://it.wikipedia.org/wiki/Prima_Categoria_1912-1913
+1912/13,Torneio do Norte · Grupo final,,6,Hellas (1907-1918),Hellas Verona (1907),10,1,0,9,7,39,2,https://it.wikipedia.org/wiki/Prima_Categoria_1912-1913
 1912/13,Torneio do Centro-Sul,Seção toscana,1,Virtus Juventusque,Virtus Juventusque,6,4,1,2,11,8,9,https://it.wikipedia.org/wiki/Prima_Categoria_1912-1913
 1912/13,Torneio do Centro-Sul,Seção toscana,2,SPES Livorno,SPES Livorno,6,2,3,1,15,9,7,https://it.wikipedia.org/wiki/Prima_Categoria_1912-1913
 1912/13,Torneio do Centro-Sul,Seção toscana,3,Pisa,Pisa,6,1,2,3,6,6,4,https://it.wikipedia.org/wiki/Prima_Categoria_1912-1913
@@ -2287,10 +2287,10 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1914/15,Torneio principal · Semifinais nacionais,Grupo D,2,Andrea Doria,Andrea Doria,6,3,1,2,11,10,7,https://it.wikipedia.org/wiki/Prima_Categoria_1914-1915
 1914/15,Torneio principal · Semifinais nacionais,Grupo D,3,Vicenza,Vicenza,6,2,1,3,8,23,5,https://it.wikipedia.org/wiki/Prima_Categoria_1914-1915
 1914/15,Torneio principal · Semifinais nacionais,Grupo D,4,Juventus Italia,Juventus Italia,6,1,1,4,6,17,3,https://it.wikipedia.org/wiki/Prima_Categoria_1914-1915
-1914/15,Torneio principal · Grupo final Nord,,1,Genoa,Genoa,5,3,1,1,13,11,7,https://it.wikipedia.org/wiki/Prima_Categoria_1914-1915
-1914/15,Torneio principal · Grupo final Nord,,2,Torino,Torino,5,1,3,1,11,7,5,https://it.wikipedia.org/wiki/Prima_Categoria_1914-1915
-1914/15,Torneio principal · Grupo final Nord,,2,Inter,Inter de Milão,5,2,1,2,11,12,5,https://it.wikipedia.org/wiki/Prima_Categoria_1914-1915
-1914/15,Torneio principal · Grupo final Nord,,4,Milan,Milan,5,0,3,2,4,9,3,https://it.wikipedia.org/wiki/Prima_Categoria_1914-1915
+1914/15,Torneio principal · Grupo final do Norte,,1,Genoa,Genoa,5,3,1,1,13,11,7,https://it.wikipedia.org/wiki/Prima_Categoria_1914-1915
+1914/15,Torneio principal · Grupo final do Norte,,2,Torino,Torino,5,1,3,1,11,7,5,https://it.wikipedia.org/wiki/Prima_Categoria_1914-1915
+1914/15,Torneio principal · Grupo final do Norte,,2,Inter,Inter de Milão,5,2,1,2,11,12,5,https://it.wikipedia.org/wiki/Prima_Categoria_1914-1915
+1914/15,Torneio principal · Grupo final do Norte,,4,Milan,Milan,5,0,3,2,4,9,3,https://it.wikipedia.org/wiki/Prima_Categoria_1914-1915
 1914/15,Torneio do Centro-Sul,Seção toscana,1,Pisa,Pisa,12,9,2,1,40,11,20,https://it.wikipedia.org/wiki/Prima_Categoria_1914-1915
 1914/15,Torneio do Centro-Sul,Seção toscana,2,Lucchese,Lucchese,12,7,2,3,23,11,16,https://it.wikipedia.org/wiki/Prima_Categoria_1914-1915
 1914/15,Torneio do Centro-Sul,Seção toscana,3,Libertas Firenze,Libertas Firenze,12,6,3,3,28,21,15,https://it.wikipedia.org/wiki/Prima_Categoria_1914-1915
@@ -2735,10 +2735,10 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1923/24,Liga Norte,Grupo B,10,SPAL,SPAL,22,6,6,10,26,44,18,https://it.wikipedia.org/wiki/Prima_Divisione_1923-1924
 1923/24,Liga Norte,Grupo B,11,Spezia,Spezia,22,7,3,12,16,35,17,https://it.wikipedia.org/wiki/Prima_Divisione_1923-1924
 1923/24,Liga Norte,Grupo B,12,Novese,Novese,22,5,4,13,21,40,14,https://it.wikipedia.org/wiki/Prima_Divisione_1923-1924
-1923/24,Liga Norte · Eliminatórias interdivisionali,,1,Spezia,Spezia,6,4,2,0,10,3,10,https://it.wikipedia.org/wiki/Prima_Divisione_1923-1924
-1923/24,Liga Norte · Eliminatórias interdivisionali,,2,Novara,Novara,6,3,2,1,14,3,8,https://it.wikipedia.org/wiki/Prima_Divisione_1923-1924
-1923/24,Liga Norte · Eliminatórias interdivisionali,,3,Olympia Fiume,Olympia Fiume,6,2,1,3,7,11,5,https://it.wikipedia.org/wiki/Prima_Divisione_1923-1924
-1923/24,Liga Norte · Eliminatórias interdivisionali,,4,Sestrese,Sestrese,6,0,1,5,4,18,1,https://it.wikipedia.org/wiki/Prima_Divisione_1923-1924
+1923/24,Liga Norte · Eliminatórias interdivisionais,,1,Spezia,Spezia,6,4,2,0,10,3,10,https://it.wikipedia.org/wiki/Prima_Divisione_1923-1924
+1923/24,Liga Norte · Eliminatórias interdivisionais,,2,Novara,Novara,6,3,2,1,14,3,8,https://it.wikipedia.org/wiki/Prima_Divisione_1923-1924
+1923/24,Liga Norte · Eliminatórias interdivisionais,,3,Olympia Fiume,Olympia Fiume,6,2,1,3,7,11,5,https://it.wikipedia.org/wiki/Prima_Divisione_1923-1924
+1923/24,Liga Norte · Eliminatórias interdivisionais,,4,Sestrese,Sestrese,6,0,1,5,4,18,1,https://it.wikipedia.org/wiki/Prima_Divisione_1923-1924
 1923/24,Liga Sul · Grupos regionais de qualificação,Seção da Campânia,1,Savoia,Savoia,10,9,1,0,21,2,19,https://it.wikipedia.org/wiki/Prima_Divisione_1923-1924
 1923/24,Liga Sul · Grupos regionais de qualificação,Seção da Campânia,2,Internaples,Napoli,10,5,2,3,19,9,12,https://it.wikipedia.org/wiki/Prima_Divisione_1923-1924
 1923/24,Liga Sul · Grupos regionais de qualificação,Seção da Campânia,3,Cavese,Cavese,10,5,1,4,17,15,11,https://it.wikipedia.org/wiki/Prima_Divisione_1923-1924

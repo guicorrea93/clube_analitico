@@ -17,7 +17,7 @@ import csv
 import json
 from pathlib import Path
 
-from nomes_jogadores import nome_jogador
+from nomes_jogadores import nome_jogador, unificar
 
 CAMPOS = {
     "paises": "codigo,nome,confederacao",
@@ -47,6 +47,7 @@ def gravar(pasta: Path, competicao: dict, tabelas: dict[str, list[dict]]) -> Non
         raise SystemExit(f"{len(zeros)} partidas com o ano 0000 na data (ex.: {zeros[0].get('temporada')} "
                          f"{zeros[0].get('mandante')} x {zeros[0].get('visitante')}, {zeros[0].get('data')}): use "
                          f"ogol.data_ogol no importador")
+    troca = unificar(tabelas)   # uma grafia por jogador no clube (RC4-015)
     pasta.mkdir(parents=True, exist_ok=True)
     (pasta / "competicao.json").write_text(json.dumps(competicao, ensure_ascii=False, indent=1), encoding="utf-8")
     for nome, campos in CAMPOS.items():
@@ -58,7 +59,8 @@ def gravar(pasta: Path, competicao: dict, tabelas: dict[str, list[dict]]) -> Non
             w.writeheader()
             for l in linhas:
                 if nome in ("gols", "cartoes", "artilheiros") and l.get("jogador"):
-                    l = dict(l, jogador=nome_jogador(l["jogador"]))
+                    j = nome_jogador(l["jogador"])
+                    l = dict(l, jogador=troca.get((l.get("clube"), j), j))
                 if nome == "partidas" and "_derrota_dois" in l:   # derrota para os dois: gols vazios (plano de coleta, 2.2)
                     l = dict(l)
                     if l.pop("_derrota_dois"):

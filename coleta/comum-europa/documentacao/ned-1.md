@@ -233,9 +233,20 @@ Registradas em `coleta/ned-1/importar.py`; cada uma também aparece no relatóri
 
 - **2019/20:** cancelada em abril de 2020 pela pandemia de covid-19, depois de 25 ou 26 rodadas (232 de 306 jogos): sem campeão, sem rebaixamento e sem acesso; a classificação é a do momento da parada
 
+### Nomes de artilheiros acertados (`NOMES_ARTILHEIRO`)
+
+- **Jøorgensen:** Nicolai Jørgensen
+- **Kerkhoffs:** Pierre Kerkhofs
+- **Berghuis:** Steven Berghuis
+- **Dessers:** Cyriel Dessers
+
+### Posições fixadas por decisão de tribunal (`ORDEM_FIXA`)
+
+- **1957/58:** [['Elinkwijk', 'GVAV']] o GVAV perdeu o jogo extra (Elinkwijk 2-1) e caiu: fica abaixo do Elinkwijk (NED1-006)
+
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
-- **1957/58:** o título foi decidido num jogo extra (DOS e Ajax empatados em pontos), e o último lugar também (Elinkwijk 2-1 GVAV, em campo neutro): os jogos extras ficam de fora, como os play-offs; a ordem é a oficial (Wikipédia)
+- **1957/58:** o título foi decidido num jogo extra (DOS e SC Enschede empatados em pontos; DOS 1-0 na prorrogação), e o rebaixamento também (Elinkwijk 2-1 GVAV, em campo neutro; o GVAV caiu): os jogos extras ficam de fora, como os play-offs; a ordem é a oficial (Wikipédia), com o Elinkwijk à frente do GVAV, que perdeu o jogo extra (NED1-006)
 - **1959/60:** o título foi decidido num jogo extra (Ajax 5-1 Feyenoord, empatados em pontos): fica de fora, como os play-offs; a ordem é a oficial (Wikipédia)
 
 ### Edições sem título oficial (`SEM_TITULO`)
@@ -256,6 +267,7 @@ Registradas em `coleta/ned-1/importar.py`; cada uma também aparece no relatóri
 
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
+- Datas com 1 dia de diferença do transfermarkt (sábado x domingo) em 1975/76 (56 jogos), 1979/80 (cerca de 120), 1984/85 (95) e 1993/94 (83), com o mesmo placar: a base (engsoccerdata) concorda com o ogol ou com o football-data; sem uma 3ª fonte (jornais da época, Delpher), ficam as da base (NED1-004).
 - Era antiga (1888/89-1955/56, em antigo.py): de 1888/89 a 1896/97 e nas temporadas sem a fase final legível na RSSSF, só o campeão e a tabela da Eerste Klasse, sem jogos; os jogos da fase final vêm da matriz da RSSSF, sem data (datados só em 1954/55 e 1955/56). As ligas regionais ficam de fora.
 - Era antiga: tabelas da fase final que não fecham com os jogos por erro de digitação da RSSSF (1906/07, 1922/23, 1923/24); ficam anotadas no relatório.
 - Autores dos gols e cartões antes de 2001/02: jogo a jogo (ficha do ogol).

@@ -12,7 +12,8 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 - engsoccerdata (GitHub jalapic/engsoccerdata, licença GPL >= 2): conferência de placar de 1994/95 a 2024/25;
 - football-data.co.uk: de 1994/95 em diante confere o placar; hora (2019/20+), árbitro e estatísticas por time;
 - ESPN (liga `sco.1`): hora, estádio, público, gols e cartões com minuto e jogador, nas temporadas que ela cobre;
-- Wikipédia (en): tabela final de cada temporada (ordem oficial e punições) e lista oficial de rebaixados.
+- Wikipédia (en): tabela final de cada temporada (ordem oficial e punições) e lista oficial de rebaixados;
+- fitbastats.com (resultados de cada clube por temporada): data dos jogos que o ogol tem sem o dia (1890/91 e 1894/95) e dos jogos em que o ogol põe um clube em 2 jogos no mesmo dia (SCO1-001, SCO1-002).
 
 **Regras:** o placar é o do ogol; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). O mesmo par se enfrenta 2, 3 ou 4 vezes por temporada: as outras fontes são casadas pelo par e pela data mais próxima. Desde 2000/01 a liga se divide em dois grupos de 6 depois da 33ª rodada; na classificação rodada a rodada, o grupo de cima fica nas 6 primeiras posições a partir da 34ª. Gols da ESPN só entram quando a soma bate com o placar. Hora local (Reino Unido). Rebaixado = clube que não está na 1ª divisão na temporada seguinte; até 1920/21 não havia rebaixamento (os últimos pediam reeleição à liga). 2 pontos por vitória até 1993/94, 3 a partir de 1994/95.
 
@@ -154,6 +155,7 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 
 ### 1890/91
 
+- Abercorn x Cowlairs e Cambuslang x Abercorn sem data: o ogol não tem o dia, e o fitbastats não tem página desses clubes (SCO1-001)
 - tabela publicada x jogos (Wikipédia) — clubes diferentes: ['Renton']
 - a tabela da Wikipédia tem erro de digitação em alguma linha (gols ou V-E-D); a da RSSSF fecha com os jogos
 - a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: fica a ordem da RSSSF
@@ -163,10 +165,11 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 
 ### 1891/92
 
+- Clyde x Abercorn (30/01/1892): 7-2 no ogol e na tabela da RSSSF; 7-3 no fitbastats e na tabela da Wikipédia (Clyde 63-62, Abercorn 45-59). Fica o 7-2 (SCO1-007)
 - placar diferente na matriz da Wikipédia — Clyde x Abercorn: ogol 7-2; Wikipédia 7-3
 - placar diferente na matriz da Wikipédia — Renton x Dumbarton: ogol 1-2; Wikipédia 2-3
 - placar diferente na matriz da Wikipédia — St Mirren x Abercorn: ogol 0-3; Wikipédia 2-1
-- placar corrigido pela matriz da Wikipédia: Renton x Dumbarton (1891-11-15) de 1-2 para 2-3 — com ele, as tabelas publicadas fecham melhor (6 -> 2 linhas que não fecham)
+- placar corrigido pela matriz da Wikipédia: Renton x Dumbarton (1891-11-07) de 1-2 para 2-3 — com ele, as tabelas publicadas fecham melhor (6 -> 2 linhas que não fecham)
 - tabela publicada x jogos (Wikipédia) — Clyde tabela [22, 8, 4, 10, 63, 62, 20] jogos [22, 8, 4, 10, 63, 61, 20]
 - tabela publicada x jogos (Wikipédia) — Abercorn tabela [22, 6, 5, 11, 45, 59, 17] jogos [22, 6, 5, 11, 44, 59, 17]
 - a tabela da Wikipédia tem erro de digitação em alguma linha (gols ou V-E-D); a da RSSSF fecha com os jogos
@@ -193,7 +196,7 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 
 - ordem diferente entre RSSSF e Wikipédia em 2 posições (ex.: RSSSF Leith Athletic, Wikipédia Dumbarton); fica a da Wikipédia
 - Leith Athletic não está na temporada seguinte (não foi reeleito; ainda não havia rebaixamento)
-- 90 jogos sem rodada no ogol (ex.: Celtic x Leith Athletic)
+- 90 jogos sem rodada no ogol (ex.: Dundee x Celtic)
 
 ### 1895/96
 
@@ -346,7 +349,7 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 - placar diferente na matriz da Wikipédia — Celtic x Queen's Park: ogol 1-0; Wikipédia 1-1
 - placar diferente na matriz da Wikipédia — Clyde x Hamilton Academical: ogol 0-0; Wikipédia 2-1
 - placar diferente na matriz da Wikipédia — Queen's Park x Hibernian: ogol 3-5; Wikipédia 2-5
-- placar corrigido pela matriz da Wikipédia: Clyde x Hamilton Academical (1912-08-17) de 0-0 para 2-1 — com ele, as tabelas publicadas fecham melhor (5 -> 1 linhas que não fecham)
+- placar corrigido pela matriz da Wikipédia: Clyde x Hamilton Academical (1912-11-16) de 0-0 para 2-1 — com ele, as tabelas publicadas fecham melhor (5 -> 1 linhas que não fecham)
 - tabela publicada x jogos (RSSSF) — Queen's Park tabela [34, 5, 3, 26, 34, 87, 13] jogos [34, 5, 3, 26, 34, 88, 13]
 - a tabela da RSSSF tem erro de digitação em alguma linha (gols ou V-E-D); a da Wikipédia fecha com os jogos
 - ordem diferente entre RSSSF e Wikipédia em 5 posições (ex.: RSSSF Motherwell, Wikipédia Hibernian); fica a da Wikipédia
@@ -373,12 +376,14 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 ### 1915/16
 
 - um jogo da temporada não foi disputado (379 de 380); as tabelas da RSSSF e da Wikipédia fecham com os 379
+- o Celtic e o Motherwell têm 2 jogos em 15/04/1916 (Celtic x Raith Rovers, Motherwell x Ayr United e Motherwell x Celtic): é real, o Celtic jogou duas vezes no dia (revisão de 03/12, SCO1-002)
 - temporada com 379 jogos de 380 (jogos por par: {1: 379})
 - ordem diferente entre RSSSF e Wikipédia em 2 posições (ex.: RSSSF Partick Thistle, Wikipédia Hearts); fica a da Wikipédia
 - até 1920/21 não havia critério de desempate: clubes empatados em pontos dividiam a posição (o título ia para jogo extra); a ordem entre eles é a da tabela publicada
 
 ### 1916/17
 
+- o Clyde tem 2 jogos em 14/04/1917 (com o St Mirren e com o Third Lanark), como nos anos da guerra: o ogol e o fitbastats dão a mesma data (SCO1-002)
 - tabela publicada x jogos (RSSSF) — Hamilton Academical tabela [38, 13, 9, 16, 53, 73, 35] jogos [38, 13, 9, 16, 54, 73, 35]
 - tabela publicada x jogos (RSSSF) — Clyde tabela [38, 10, 14, 14, 41, 52, 34] jogos [38, 10, 14, 14, 41, 53, 34]
 - tabela publicada x jogos (RSSSF) — Hibernian tabela [38, 10, 10, 18, 57, 62, 30] jogos [38, 10, 10, 18, 57, 72, 30]
@@ -435,10 +440,12 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 
 ### 1923/24
 
-- sem ocorrências
+- o Ayr United e o Falkirk têm 2 jogos cada em 05/04/1924 (Ayr x Falkirk; Celtic x Ayr; Hearts x Falkirk): o ogol e o fitbastats dão a mesma data (SCO1-002)
 
 ### 1924/25
 
+- Queen's Park x St Mirren (30/08/1924): 2-2 no ogol e na tabela da Wikipédia; 2-1 no fitbastats e na tabela da RSSSF (St Mirren 18-4-16, 65-63, 40). Fica o 2-2 (SCO1-007)
+- o Airdrieonians tem 2 jogos em 07/03/1925 (com o Hearts e com o St Mirren): o ogol e o fitbastats dão a mesma data (SCO1-002)
 - placar diferente na matriz da Wikipédia — Hearts x Dundee: ogol 1-0; Wikipédia 1-1
 - placar diferente na matriz da Wikipédia — Queen's Park x St Mirren: ogol 2-2; Wikipédia 2-1
 - placar diferente na matriz da Wikipédia — St Mirren x St Johnstone: ogol 0-1; Wikipédia 1-0
@@ -526,10 +533,15 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 
 ### 1938/39
 
+- St Johnstone x Queen of the South (25/01/1939): 3-1 no ogol e na tabela da Wikipédia; 3-0 no fitbastats e na tabela da RSSSF (QoS 69-64). Fica o 3-1 (SCO1-007)
 - placar diferente na matriz da Wikipédia — St Johnstone x Queen of the South: ogol 3-1; Wikipédia 3-0
 - tabela publicada x jogos (RSSSF) — Queen of the South tabela [38, 17, 9, 12, 69, 64, 43] jogos [38, 17, 9, 12, 70, 64, 43]
 - tabela publicada x jogos (RSSSF) — St Johnstone tabela [38, 17, 6, 15, 85, 82, 40] jogos [38, 17, 6, 15, 85, 83, 40]
 - a tabela da RSSSF tem erro de digitação em alguma linha (gols ou V-E-D); a da Wikipédia fecha com os jogos
+- St Johnstone não está na temporada seguinte, mas não foi rebaixado: não caiu: ficou fora da Divisão A na reorganização de 1946 (a liga parou de 1939/40 a 1945/46 pela guerra); em 1938/39 só o Queen's Park e o Raith Rovers caíram em campo (D-62, SCO1-005)
+- Ayr United não está na temporada seguinte, mas não foi rebaixado: não caiu: ficou fora da Divisão A na reorganização de 1946 (a liga parou de 1939/40 a 1945/46 pela guerra); em 1938/39 só o Queen's Park e o Raith Rovers caíram em campo (D-62, SCO1-005)
+- Albion Rovers não está na temporada seguinte, mas não foi rebaixado: não caiu: ficou fora da Divisão A na reorganização de 1946 (a liga parou de 1939/40 a 1945/46 pela guerra); em 1938/39 só o Queen's Park e o Raith Rovers caíram em campo (D-62, SCO1-005)
+- Arbroath não está na temporada seguinte, mas não foi rebaixado: não caiu: ficou fora da Divisão A na reorganização de 1946 (a liga parou de 1939/40 a 1945/46 pela guerra); em 1938/39 só o Queen's Park e o Raith Rovers caíram em campo (D-62, SCO1-005)
 
 ### 1946/47
 
@@ -703,13 +715,13 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 - tabela publicada x jogos (Wikipédia) — Partick Thistle tabela [36, 14, 5, 17, 52, 62, 33] jogos [36, 14, 5, 17, 52, 64, 33]
 - a tabela da Wikipédia tem erro de digitação em alguma linha (gols ou V-E-D); a da RSSSF fecha com os jogos
 - a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: fica a ordem da RSSSF
-- 180 jogos sem rodada no ogol (ex.: Rangers x Hibernian)
+- 180 jogos sem rodada no ogol (ex.: Aberdeen x Rangers)
 
 ### 1978/79
 
 - placar diferente na matriz da Wikipédia — Dundee United x Celtic: ogol 1-0, 1-0; Wikipédia 1-0, 2-1
 - placar diferente na matriz da Wikipédia — Motherwell x Aberdeen: ogol 1-1, 3-1; Wikipédia 1-1, 1-1
-- placar corrigido pela matriz da Wikipédia: Dundee United x Celtic (1978-10-14) de 1-0 para 2-1 — com ele, as tabelas publicadas fecham melhor (8 -> 4 linhas que não fecham)
+- placar corrigido pela matriz da Wikipédia: Dundee United x Celtic (1979-04-11) de 1-0 para 2-1 — com ele, as tabelas publicadas fecham melhor (8 -> 4 linhas que não fecham)
 - placar corrigido pela matriz da Wikipédia: Motherwell x Aberdeen (1978-11-11) de 3-1 para 1-1 — com ele, as tabelas publicadas fecham melhor (4 -> 0 linhas que não fecham)
 - 38 jogos sem rodada no ogol (ex.: Dundee United x Hibernian)
 

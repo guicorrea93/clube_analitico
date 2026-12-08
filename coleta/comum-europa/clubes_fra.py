@@ -8,7 +8,8 @@ Red Star Olympique Audonien, Stade Red Star e Red Star FC; Racing Club de France
 e Montpellier HSC; Brest Armorique e Stade Brest; UA Sedan-Torcy e CS Sedan; US Valenciennes-Anzin e Valenciennes FC;
 ATAC e ESTAC Troyes; AS Cannes-Grasse e AS Cannes; Stade Français. O "RC Roubaix" do engsoccerdata de 1945 a 1955 é o CO
 Roubaix-Tourcoing (fusão de 1945). Ficam separados os clubes que só têm a cidade em
-comum (SO Montpellier e Montpellier; Olympique Lillois, SC Fives e Lille OSC; Troyes-Savinienne, Troyes AF e Troyes).
+comum (SO Montpellier e Montpellier; Olympique Lillois, SC Fives e Lille OSC; Troyes-Savinienne, Troyes AF e Troyes) e os
+clubes diferentes da mesma cidade com o mesmo nome em épocas diferentes (Toulouse FC de 1937, D-24 a; FC Nancy de 1935, D-64 a).
 
 ALIASES: outras grafias (engsoccerdata de outras épocas, RSSSF, football-data, ESPN, Wikipédia) -> chave. O ogol e a
 ESPN são casados pelo código do clube (votação jogo a jogo em importar.py), não por aqui.
@@ -93,6 +94,8 @@ CLUBES = {
     "Toulouse FC": ("Toulouse", "Toulouse", "FRA"),
     # o Toulouse FC de 1937, que se fundiu com o Red Star em 1967, é outro clube (revisão FR-012, decisão D-24 a)
     "Toulouse FC (1937)": ("Toulouse FC (1937)", "Toulouse", "FRA"),
+    # o FC Nancy (1935-1965, 1ª divisão até 1962/63) não é a AS Nancy-Lorraine, criada em 1967 (CL4-017, decisão D-64 a)
+    "FC Nancy (1935)": ("FC Nancy (1935)", "Nancy", "FRA"),
     "Tours FC": ("Tours", "Tours", "FRA"),
     "Troyes AF": ("Troyes AF", "Troyes", "FRA"),
     "US Boulogne": ("Boulogne", "Boulogne-sur-Mer", "FRA"),
@@ -144,6 +147,10 @@ POR_ANO: dict[str, list[tuple[int, int, str]]] = {
     # Toulouse FC de 1937 (1ª divisão de 1946/47 a 1966/67) x o de 1970 (revisão FR-012)
     **{n: [(1932, 1966, "Toulouse FC (1937)"), (1967, 9999, "Toulouse FC")] for n in ("Toulouse", "Toulouse FC", "TOULOUSE")},
     "Montpellier": [(1932, 1962, "Stade Olympique Montpellierain"), (1981, 9999, "Montpellier HSC")],
+    # FC Nancy (1935-1965) x AS Nancy-Lorraine (1967): o engsoccerdata e a Wikipédia chamam os dois de "AS Nancy" ou
+    # "Nancy" (CL4-017, decisão D-64 a)
+    **{n: [(1932, 1966, "FC Nancy (1935)"), (1967, 9999, "AS Nancy")] for n in ("AS Nancy", "Nancy", "NANCY")},
+    "FC Nancy": [(1932, 1966, "FC Nancy (1935)")],
     "Troyes": [(1954, 1960, "AS Troyes-Savinienne"), (1973, 1977, "Troyes AF"), (1999, 9999, "ESTAC Troyes")],
     "Nimes": [(1932, 1934, "SC Nimes"), (1950, 9999, "Nimes Olympique")],
     "Nîmes": [(1932, 1934, "SC Nimes"), (1950, 9999, "Nimes Olympique")],

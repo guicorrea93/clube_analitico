@@ -53,14 +53,16 @@ def primeira_divisao(t: str) -> str:
 
 
 def data(d: str, ano_ini: int) -> str | None:
-    """'[Nov 27 in Zürich]' -> '1898-11-27' (de julho a dezembro no ano de início, depois no seguinte)."""
+    """'[Nov 27 in Zürich]' -> '1898-11-27' (de agosto a dezembro no ano de início, depois no seguinte). Julho é do ano
+    seguinte: as temporadas até 1932/33 começam depois de agosto, e os jogos de julho são desempates do fim da temporada
+    (SUI1-002: 1918/19, 1925/26, 1931/32, 1932/33)."""
     m = re.match(r"(?:Replay\s+)?([A-Za-zé]+)\.?\s+(\d{1,2})(?:st|nd|rd|th)?\b", d.strip())
     if not m:
         return None
     mes = MESES.get(m.group(1).lower().rstrip("."))
     if not mes:
         return None
-    ano = ano_ini if mes >= 7 else ano_ini + 1
+    ano = ano_ini if mes >= 8 else ano_ini + 1
     return f"{ano}-{mes:02d}-{int(m.group(2)):02d}"
 
 
@@ -85,7 +87,9 @@ def jogos(trecho: str, ano_ini: int) -> list[dict]:
             continue
         m = DATA.match(l)
         if m:
-            dt = data(m.group("d"), ano_ini) or dt
+            novo = data(m.group("d"), ano_ini)
+            # "[X]": jogos sem data (SUI1-002: os W.O. do Centro em 1918/19); os outros colchetes são autores dos gols
+            dt = novo or (None if m.group("d").strip() in ("X", "?") else dt)
             continue
         if re.match(r"^\d+\.\s*\S", s) or re.search(r"\bxxx\b", l):
             continue
@@ -103,4 +107,8 @@ def jogos(trecho: str, ano_ini: int) -> list[dict]:
             continue
         if eh_titulo(s):
             secao = limpa_titulo(s)
+            # data no título ("Replay [April 14]", "2nd Replay [April 21]": SUI1-002, 1906/07)
+            md = re.search(r"\[([A-Za-zé]+\.?\s+\d{1,2})(?:st|nd|rd|th)?\b", s)
+            if md and data(md.group(1), ano_ini):
+                dt = data(md.group(1), ano_ini)
     return res

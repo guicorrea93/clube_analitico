@@ -13,7 +13,7 @@ Gerado por `python coleta/cyp-1/importar.py`. Pacote em `data/coleta/cyp-1/pacot
 
 **Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a oficial (Wikipédia; com grupos, o grupo do título, depois os outros). Pontos 2-1-0 até 1990/91 e 3-1-0 depois. Rebaixado = clube que não está na 1ª divisão na temporada seguinte (antes de uma temporada sem campeão, a marca da tabela).
 
-**Desempate:** o critério calculado que reproduz a ordem oficial (média de gols em 22 tabelas, saldo em 90, confronto direto em 16).
+**Desempate:** o critério calculado que reproduz a ordem oficial (média de gols em 22 tabelas, saldo em 91, confronto direto em 15).
 
 | Temporada | Clubes | Jogos | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Punições |
 |---|---|---|---|---|---|---|---|
@@ -39,38 +39,38 @@ Gerado por `python coleta/cyp-1/importar.py`. Pacote em `data/coleta/cyp-1/pacot
 | 1956/57 | 9 | 72 | 269 | 0 | 0 / 1 | Anorthosis | — |
 | 1957/58 | 10 | 85 | 305 | 0 | 0 / 2 | Anorthosis | — |
 | 1959/60 | 11 | 110 | 386 | 0 | 0 / 2 | Anorthosis | — |
-| 1960/61 | 13 | 156 | 621 | 0 | 2 / 0 | Omonia | — |
+| 1960/61 | 13 | 156 | 621 | 0 | 2 / 0 | Omonia Nicosia | — |
 | 1961/62 | 13 | 156 | 579 | 0 | 1 / 0 | Anorthosis | Olympiakos Nicosia -1 pontos |
 | 1962/63 | 12 | 132 | 512 | 0 | 2 / 0 | Anorthosis | Orfeas Nicosia -1 pontos |
 | 1964/65 | 11 | 110 | 431 | 0 | 2 / 0 | APOEL | — |
-| 1965/66 | 11 | 110 | 392 | 0 | 0 / 2 | Omonia | AEL Limassol -1 pontos |
+| 1965/66 | 11 | 110 | 392 | 0 | 0 / 2 | Omonia Nicosia | AEL Limassol -1 pontos |
 | 1966/67 | 12 | 132 | 553 | 0 | 0 / 2 | Olympiakos Nicosia | — |
 | 1967/68 | 12 | 132 | 536 | 0 | 2 / 0 | AEL Limassol | — |
 | 1968/69 | 12 | 132 | 387 | 0 | 2 / 0 | Olympiakos Nicosia | — |
 | 1969/70 | 12 | 132 | 309 | 0 | 2 / 0 | EPA Larnaca | Anorthosis -1 pontos; Apollon Limassol -1 pontos |
 | 1970/71 | 12 | 132 | 295 | 0 | 1 / 0 | Olympiakos Nicosia | — |
-| 1971/72 | 12 | 132 | 255 | 0 | 2 / 0 | Omonia | — |
+| 1971/72 | 12 | 132 | 255 | 0 | 2 / 0 | Omonia Nicosia | — |
 | 1972/73 | 14 | 182 | 358 | 0 | 1 / 0 | APOEL | — |
-| 1973/74 | 14 | 182 | 400 | 0 | 2 / 0 | Omonia | — |
-| 1974/75 | 14 | 182 | 510 | 0 | 2 / 0 | Omonia | — |
-| 1975/76 | 15 | 210 | 621 | 0 | 2 / 0 | Omonia | — |
-| 1976/77 | 16 | 240 | 679 | 0 | 2 / 0 | Omonia | — |
-| 1977/78 | 16 | 240 | 632 | 0 | 0 / 2 | Omonia | — |
-| 1978/79 | 16 | 240 | 548 | 0 | 0 / 2 | Omonia | — |
+| 1973/74 | 14 | 182 | 400 | 0 | 2 / 0 | Omonia Nicosia | — |
+| 1974/75 | 14 | 182 | 510 | 0 | 2 / 0 | Omonia Nicosia | — |
+| 1975/76 | 15 | 210 | 621 | 0 | 2 / 0 | Omonia Nicosia | — |
+| 1976/77 | 16 | 240 | 679 | 0 | 2 / 0 | Omonia Nicosia | — |
+| 1977/78 | 16 | 240 | 632 | 0 | 0 / 2 | Omonia Nicosia | — |
+| 1978/79 | 16 | 240 | 548 | 0 | 2 / 0 | Omonia Nicosia | — |
 | 1979/80 | 15 | 210 | 537 | 0 | 0 / 1 | APOEL | — |
-| 1980/81 | 14 | 182 | 450 | 0 | 0 / 1 | Omonia | — |
-| 1981/82 | 14 | 182 | 414 | 0 | 1 / 0 | Omonia | — |
-| 1982/83 | 14 | 182 | 442 | 0 | 0 / 1 | Omonia | — |
-| 1983/84 | 14 | 182 | 455 | 0 | 0 / 1 | Omonia | — |
-| 1984/85 | 14 | 182 | 464 | 0 | 1 / 0 | Omonia | — |
+| 1980/81 | 14 | 182 | 450 | 0 | 0 / 1 | Omonia Nicosia | — |
+| 1981/82 | 14 | 182 | 414 | 0 | 1 / 0 | Omonia Nicosia | — |
+| 1982/83 | 14 | 182 | 442 | 0 | 0 / 1 | Omonia Nicosia | — |
+| 1983/84 | 14 | 182 | 455 | 0 | 0 / 1 | Omonia Nicosia | — |
+| 1984/85 | 14 | 182 | 464 | 0 | 1 / 0 | Omonia Nicosia | — |
 | 1985/86 | 14 | 182 | 483 | 0 | 0 / 1 | APOEL | — |
-| 1986/87 | 16 | 240 | 678 | 0 | 0 / 1 | Omonia | — |
+| 1986/87 | 16 | 240 | 678 | 0 | 0 / 1 | Omonia Nicosia | — |
 | 1987/88 | 16 | 240 | 648 | 0 | 1 / 0 | Pezoporikos Larnaca | — |
-| 1988/89 | 15 | 210 | 598 | 0 | 1 / 0 | Omonia | — |
+| 1988/89 | 15 | 210 | 598 | 0 | 1 / 0 | Omonia Nicosia | — |
 | 1989/90 | 14 | 182 | 467 | 0 | 1 / 0 | APOEL | — |
 | 1990/91 | 14 | 182 | 501 | 0 | 1 / 0 | Apollon Limassol | APEP -4 pontos |
 | 1991/92 | 14 | 182 | 540 | 0 | 1 / 0 | APOEL | — |
-| 1992/93 | 14 | 182 | 612 | 0 | 1 / 0 | Omonia | — |
+| 1992/93 | 14 | 182 | 612 | 0 | 1 / 0 | Omonia Nicosia | — |
 | 1993/94 | 14 | 182 | 592 | 0 | 1 / 0 | Apollon Limassol | APEP -4 pontos |
 | 1994/95 | 12 | 198 | 617 | 0 | 1 / 0 | Anorthosis | — |
 | 1995/96 | 14 | 182 | 553 | 0 | 1 / 0 | APOEL | — |
@@ -78,16 +78,16 @@ Gerado por `python coleta/cyp-1/importar.py`. Pacote em `data/coleta/cyp-1/pacot
 | 1997/98 | 14 | 182 | 657 | 0 | 1 / 0 | Anorthosis | — |
 | 1998/99 | 14 | 182 | 731 | 0 | 1 / 0 | Anorthosis | — |
 | 1999/00 | 14 | 182 | 670 | 0 | 1 / 0 | Anorthosis | — |
-| 2000/01 | 14 | 182 | 646 | 0 | 1 / 0 | Omonia | — |
+| 2000/01 | 14 | 182 | 646 | 0 | 1 / 0 | Omonia Nicosia | — |
 | 2001/02 | 14 | 182 | 669 | 0 | 1 / 0 | APOEL | Alki Larnaca -3 pontos |
-| 2002/03 | 14 | 182 | 628 | 0 | 1 / 0 | Omonia | — |
+| 2002/03 | 14 | 182 | 628 | 0 | 1 / 0 | Omonia Nicosia | — |
 | 2003/04 | 14 | 182 | 592 | 0 | 1 / 0 | APOEL | — |
 | 2004/05 | 14 | 181 | 548 | 0 | 1 / 0 | Anorthosis | — |
 | 2005/06 | 14 | 182 | 603 | 0 | 1 / 0 | Apollon Limassol | — |
 | 2006/07 | 14 | 182 | 496 | 0 | 1 / 0 | APOEL | — |
 | 2007/08 | 14 | 218 | 591 | 0 | 4 / 0 | Anorthosis | — |
 | 2008/09 | 14 | 218 | 612 | 0 | 4 / 0 | APOEL | APOP Kinyras -6 pontos |
-| 2009/10 | 14 | 218 | 577 | 0 | 4 / 0 | Omonia | APEP -6 pontos |
+| 2009/10 | 14 | 218 | 577 | 0 | 4 / 0 | Omonia Nicosia | APEP -6 pontos |
 | 2010/11 | 14 | 218 | 569 | 0 | 4 / 0 | APOEL | — |
 | 2011/12 | 14 | 218 | 478 | 0 | 4 / 0 | AEL Limassol | — |
 | 2012/13 | 14 | 218 | 592 | 0 | 4 / 0 | APOEL | Olympiakos Nicosia -3 pontos; AEP Paphos -12 pontos |
@@ -97,12 +97,12 @@ Gerado por `python coleta/cyp-1/importar.py`. Pacote em `data/coleta/cyp-1/pacot
 | 2016/17 | 14 | 242 | 696 | 0 | 3 / 0 | APOEL | AEZ Zakakiou -6 pontos; Ermis Aradippou -6 pontos |
 | 2017/18 | 14 | 242 | 727 | 0 | 3 / 0 | APOEL | — |
 | 2018/19 | 12 | 192 | 534 | 0 | 3 / 0 | APOEL | Anorthosis -6 pontos; Pafos FC -6 pontos |
-| 2020/21 | 14 | 268 | 666 | 0 | 3 / 0 | Omonia | — |
+| 2020/21 | 14 | 268 | 666 | 0 | 3 / 0 | Omonia Nicosia | — |
 | 2021/22 | 12 | 192 | 456 | 0 | 3 / 0 | Apollon Limassol | — |
 | 2022/23 | 14 | 267 | 636 | 0 | 4 / 0 | Aris Limassol | — |
 | 2023/24 | 14 | 268 | 778 | 0 | 4 / 0 | APOEL | — |
 | 2024/25 | 14 | 240 | 635 | 0 | 4 / 0 | Pafos FC | — |
-| 2025/26 | 14 | 240 | 633 | 0 | 4 / 0 | Omonia | — |
+| 2025/26 | 14 | 240 | 633 | 0 | 4 / 0 | Omonia Nicosia | — |
 
 ## Conferência e ocorrências, temporada a temporada
 
@@ -263,7 +263,7 @@ Gerado por `python coleta/cyp-1/importar.py`. Pacote em `data/coleta/cyp-1/pacot
 
 - tabela da Wikipédia x jogos — Pezoporikos Larnaca tabela [18, 10, 4, 4, 45, 19, 24] jogos [18, 11, 3, 4, 51, 19, 25]
 - tabela da Wikipédia x jogos — APOEL tabela [18, 8, 7, 3, 37, 25, 23] jogos [18, 8, 6, 4, 37, 31, 22]
-- tabela da Wikipédia x jogos — Omonia tabela [18, 7, 3, 8, 29, 27, 17] jogos [18, 7, 3, 8, 30, 27, 17]
+- tabela da Wikipédia x jogos — Omonia Nicosia tabela [18, 7, 3, 8, 29, 27, 17] jogos [18, 7, 3, 8, 30, 27, 17]
 - tabela da Wikipédia x jogos — Anorthosis tabela [18, 6, 4, 8, 35, 31, 16] jogos [18, 7, 3, 8, 41, 29, 17]
 - tabela da Wikipédia x jogos — Olympiakos Nicosia tabela [18, 5, 1, 12, 24, 55, 11] jogos [18, 5, 0, 13, 22, 61, 10]
 - tabela da Wikipédia x jogos — Aris Limassol tabela [18, 1, 4, 13, 15, 51, 6] jogos [18, 1, 4, 13, 15, 52, 6]
@@ -274,7 +274,7 @@ Gerado por `python coleta/cyp-1/importar.py`. Pacote em `data/coleta/cyp-1/pacot
 
 - tabela da Wikipédia x jogos — AEL Limassol tabela [16, 9, 5, 2, 38, 17, 23] jogos [16, 9, 6, 1, 35, 15, 24]
 - tabela da Wikipédia x jogos — APOEL tabela [16, 9, 3, 4, 30, 16, 21] jogos [16, 8, 3, 5, 28, 18, 19]
-- tabela da Wikipédia x jogos — Omonia tabela [16, 7, 2, 7, 23, 26, 16] jogos [16, 7, 3, 6, 23, 21, 17]
+- tabela da Wikipédia x jogos — Omonia Nicosia tabela [16, 7, 2, 7, 23, 26, 16] jogos [16, 7, 3, 6, 23, 21, 17]
 - os jogos da matriz não fecham com as tabelas publicadas em 3 clubes: a classificação final fica com os números publicados (observação na linha)
 
 ### 1956/57
@@ -294,23 +294,23 @@ Gerado por `python coleta/cyp-1/importar.py`. Pacote em `data/coleta/cyp-1/pacot
 - tabela da RSSSF x jogos — Aris Limassol tabela [17, 5, 5, 7, 22, 32, 15] jogos [17, 5, 4, 8, 24, 35, 14]
 - tabela da RSSSF x jogos — Olympiakos Nicosia tabela [17, 1, 7, 9, 21, 35, 9] jogos [17, 1, 7, 9, 26, 38, 9]
 - os jogos da matriz não fecham com as tabelas publicadas em 4 clubes: a classificação final fica com os números publicados (observação na linha)
-- nenhum critério calculado reproduz a ordem oficial; o mais próximo (media) difere em 2 posições (ex.: ['Omonia', 'APOEL'])
+- nenhum critério calculado reproduz a ordem oficial; o mais próximo (media) difere em 2 posições (ex.: ['Omonia Nicosia', 'APOEL'])
 - 85 jogos para 10 clubes (esperados 90)
 
 ### 1959/60
 
-- tabela da Wikipédia x jogos — Omonia tabela [20, 13, 3, 4, 40, 20, 29] jogos [20, 14, 3, 3, 41, 19, 31]
+- tabela da Wikipédia x jogos — Omonia Nicosia tabela [20, 13, 3, 4, 40, 20, 29] jogos [20, 14, 3, 3, 41, 19, 31]
 - tabela da Wikipédia x jogos — AEL Limassol tabela [20, 6, 10, 4, 36, 36, 22] jogos [20, 7, 9, 4, 39, 37, 23] (a tabela da RSSSF fecha com os jogos)
 - tabela da Wikipédia x jogos — Apollon Limassol tabela [20, 5, 8, 7, 39, 42, 18] jogos [20, 5, 7, 8, 45, 42, 17]
 - tabela da Wikipédia x jogos — EPA Larnaca tabela [20, 5, 4, 11, 31, 50, 14] jogos [20, 6, 1, 13, 34, 60, 13]
 - tabela da Wikipédia x jogos — Aris Limassol tabela [20, 4, 4, 12, 27, 51, 12] jogos [20, 4, 3, 13, 27, 54, 11]
-- tabela da RSSSF x jogos — Omonia tabela [20, 13, 3, 4, 40, 20, 29] jogos [20, 14, 3, 3, 41, 19, 31]
+- tabela da RSSSF x jogos — Omonia Nicosia tabela [20, 13, 3, 4, 40, 20, 29] jogos [20, 14, 3, 3, 41, 19, 31]
 - tabela da RSSSF x jogos — Apollon Limassol tabela [20, 5, 8, 7, 39, 42, 18] jogos [20, 5, 7, 8, 45, 42, 17]
 - tabela da RSSSF x jogos — EPA Larnaca tabela [20, 5, 3, 12, 32, 53, 13] jogos [20, 6, 1, 13, 34, 60, 13]
 - tabela da RSSSF x jogos — Aris Limassol tabela [20, 4, 4, 12, 27, 51, 12] jogos [20, 4, 3, 13, 27, 54, 11]
 - ordem da RSSSF: a tabela dela fecha com os jogos em mais clubes que a da Wikipédia
 - os jogos da matriz não fecham com as tabelas publicadas em 3 clubes: a classificação final fica com os números publicados (observação na linha)
-- nenhum critério calculado reproduz a ordem oficial; o mais próximo (media) difere em 6 posições (ex.: ['Anorthosis', 'Omonia'])
+- nenhum critério calculado reproduz a ordem oficial; o mais próximo (media) difere em 6 posições (ex.: ['Anorthosis', 'Omonia Nicosia'])
 
 ### 1960/61
 
@@ -401,12 +401,7 @@ Gerado por `python coleta/cyp-1/importar.py`. Pacote em `data/coleta/cyp-1/pacot
 
 ### 1978/79
 
-- tabela da Wikipédia x jogos — APOEL tabela [30, 20, 4, 6, 54, 18, 44] jogos None
-- tabela da Wikipédia x jogos — Apollon Limassol tabela [30, 10, 10, 10, 25, 28, 30] jogos [60, 30, 14, 16, 79, 46, 74]
-- tabela da RSSSF x jogos — APOEL tabela [30, 20, 4, 6, 54, 18, 44] jogos None
-- tabela da RSSSF x jogos — Apollon Limassol tabela [30, 10, 10, 10, 25, 28, 30] jogos [60, 30, 14, 16, 79, 46, 74]
-- os jogos da matriz não fecham com as tabelas publicadas em 2 clubes: a classificação final fica com os números publicados (observação na linha)
-- nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 11 posições (ex.: ['Omonia', 'APOEL'])
+- sem ocorrências
 
 ### 1979/80
 
@@ -537,7 +532,7 @@ Gerado por `python coleta/cyp-1/importar.py`. Pacote em `data/coleta/cyp-1/pacot
 
 ### 2005/06
 
-- APEP x Omonia (2006-05-06): fica 0-5 pela matriz da Wikipédia; o ogol dá 0-3, que fecha pior com as tabelas
+- APEP x Omonia Nicosia (2006-05-06): fica 0-5 pela matriz da Wikipédia; o ogol dá 0-3, que fecha pior com as tabelas
 
 ### 2006/07
 
@@ -574,7 +569,7 @@ Gerado por `python coleta/cyp-1/importar.py`. Pacote em `data/coleta/cyp-1/pacot
 
 ### 2008/09
 
-- APOEL x Omonia: derrota para os dois (jogo da última rodada suspenso no intervalo pela violência das duas torcidas; a tabela da Wikipédia dá uma derrota a cada um, sem gols)
+- APOEL x Omonia Nicosia: derrota para os dois (jogo da última rodada suspenso no intervalo pela violência das duas torcidas; a tabela da Wikipédia dá uma derrota a cada um, sem gols)
 - Apollon Limassol x Doxa Katokopias (2008-12-07): fica 0-2, decidido fora de campo (nota da matriz da Wikipédia); o ogol dá 1-2
 - Apollon Limassol x APOP Kinyras (grupo intermediário): o ogol não tem o jogo; entra 3-2 pela matriz da Wikipédia, sem data
 - Apollon Limassol x Doxa Katokopias (grupo intermediário): o ogol não tem o jogo; entra 3-1 pela matriz da Wikipédia, sem data
@@ -660,7 +655,7 @@ Gerado por `python coleta/cyp-1/importar.py`. Pacote em `data/coleta/cyp-1/pacot
 
 ### 2021/22
 
-- Ethnikos Achna x Omonia (2022-04-20): SUSP no ogol; fica 0-0 pela matriz da Wikipédia
+- Ethnikos Achna x Omonia Nicosia (2022-04-20): SUSP no ogol; fica 0-0 pela matriz da Wikipédia
 
 ### 2022/23
 

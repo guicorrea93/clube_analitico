@@ -73,7 +73,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0012,Belenenses,Paulo Roma,75,,amarelo,ESPN
 2006-0012,Vitória de Setúbal,Martins de Jesus Gomes Janicio,87,,amarelo,ESPN
 2006-0012,Vitória de Setúbal,Luis Lourenco,90,,amarelo,ESPN
-2006-0013,Porto,Raul Meireles,73,,amarelo,ESPN
+2006-0013,Porto,Raúl Meireles,73,,amarelo,ESPN
 2006-0013,Estrela da Amadora,Pedro Viegas e Silva Gomes Rui Duarte,80,,amarelo,ESPN
 2006-0013,Estrela da Amadora,Tony,89,,amarelo,ESPN
 2006-0014,Paços de Ferreira,Stukas Guedes Luiz Carlos,32,,amarelo,ESPN
@@ -325,7 +325,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0055,Naval 1º de Maio,Jorge Pedro Santos,57,,amarelo,ESPN
 2006-0055,Braga,Soares Gomes Paulo Jorge,67,,amarelo,ESPN
 2006-0055,Naval 1º de Maio,Alves Junior Orestes,79,,amarelo,ESPN
-2006-0055,Braga,Andres Madrid,90,4,amarelo,ESPN
+2006-0055,Braga,Andrés Madrid,90,4,amarelo,ESPN
 2006-0056,Beira-Mar,Yohanna Buba,9,,amarelo,ESPN
 2006-0056,Sporting,Fernando Moreira Ferreira Abel,36,,amarelo,ESPN
 2006-0056,Beira-Mar,Ferreira Luciano Ratinho,40,,amarelo,ESPN
@@ -342,7 +342,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0059,Braga,Fernandes Mauricio,51,,vermelho,ESPN
 2006-0059,Marítimo,Alex Von Schwedler,68,,vermelho,ESPN
 2006-0059,Marítimo,Elias de Oliveira Rosa Kanu,76,,amarelo,ESPN
-2006-0059,Braga,Andres Madrid,86,,amarelo,ESPN
+2006-0059,Braga,Andrés Madrid,86,,amarelo,ESPN
 2006-0059,Marítimo,Moraes Pio Wenio,90,,amarelo,ESPN
 2006-0060,Belenenses,Pedro Pinheiro,25,,amarelo,ESPN
 2006-0060,Belenenses,Eduardo Fernando Pereira Dady,31,,amarelo,ESPN
@@ -569,7 +569,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0103,Porto,Paulo Assunção,18,,amarelo,ESPN
 2006-0103,Nacional da Madeira,Bruno Alexandre dos Santos Patacas,27,,amarelo,ESPN
 2006-0103,Nacional da Madeira,Carlos Chainho,42,,amarelo,ESPN
-2006-0103,Porto,Raul Meireles,44,,amarelo,ESPN
+2006-0103,Porto,Raúl Meireles,44,,amarelo,ESPN
 2006-0103,Nacional da Madeira,Basto Bruno,49,,amarelo,ESPN
 2006-0103,Porto,Bosingwa,54,,amarelo,ESPN
 2006-0103,Nacional da Madeira,Fernando Avalos,55,,amarelo,ESPN
@@ -637,7 +637,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0115,Braga,Frechaut,75,,amarelo,ESPN
 2006-0115,Nacional da Madeira,Fernando Avalos,90,3,amarelo,ESPN
 2006-0116,Porto,Bosingwa,14,,amarelo,ESPN
-2006-0116,Porto,Raul Meireles,45,,amarelo,ESPN
+2006-0116,Porto,Raúl Meireles,45,,amarelo,ESPN
 2006-0116,Desportivo das Aves,Pires Leandro,51,,amarelo,ESPN
 2006-0116,Desportivo das Aves,Ricardo Sergio Carvalho,73,,amarelo,ESPN
 2006-0116,Desportivo das Aves,da Silva Mercio,82,,amarelo,ESPN
@@ -845,7 +845,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0154,Benfica,Quim,90,2,amarelo,ESPN
 2006-0155,Braga,Carlos Cesinha,42,,amarelo,ESPN
 2006-0155,Braga,Fernandes Angelo Luis Filipe,46,,amarelo,ESPN
-2006-0155,Porto,Raul Meireles,67,,amarelo,ESPN
+2006-0155,Porto,Raúl Meireles,67,,amarelo,ESPN
 2006-0155,Braga,Santos Jorge Luiz,73,,amarelo,ESPN
 2006-0155,Porto,Paulo Assunção,81,,amarelo,ESPN
 2006-0155,Porto,Vieira Louzada Adriano,90,,amarelo,ESPN
@@ -934,7 +934,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0180,Porto,Bruno Alves,3,,amarelo,ESPN
 2006-0180,Porto,Luis Pereira de Sousa Jorginho,36,,amarelo,ESPN
 2006-0180,Benfica,Petit,53,,amarelo,ESPN
-2006-0180,Porto,Raul Meireles,57,,amarelo,ESPN
+2006-0180,Porto,Raúl Meireles,57,,amarelo,ESPN
 2006-0180,Porto,Lucho González,59,,amarelo,ESPN
 2006-0180,Benfica,Georgios Karagounis,85,,amarelo,ESPN
 2006-0180,Porto,Ricardo Quaresma,87,,amarelo,ESPN
@@ -1106,7 +1106,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0216,Braga,Carlos Cesinha,72,,amarelo,ESPN
 2006-0216,Braga,Alberto Rodríguez,80,,amarelo,ESPN
 2006-0216,Braga,Soares Gomes Paulo Jorge,83,,amarelo,ESPN
-2006-0216,Braga,Andres Madrid,88,,amarelo,ESPN
+2006-0216,Braga,Andrés Madrid,88,,amarelo,ESPN
 2006-0216,Académica,Vallado Roberto Brum,90,5,amarelo,ESPN
 2006-0217,Beira-Mar,Eduardo,14,,vermelho,ESPN
 2006-0217,Boavista,Miguel Helder Rosario,34,,amarelo,ESPN
@@ -1131,7 +1131,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0225,Belenenses,Batista Santana Nivaldo,90,2,amarelo,ESPN
 2006-0226,Boavista,Joao Lucas,27,,amarelo,ESPN
 2006-0226,Boavista,Emidio Ramalho Ricardo Silva,40,,amarelo,ESPN
-2006-0226,Braga,Andres Madrid,50,,vermelho,ESPN
+2006-0226,Braga,Andrés Madrid,50,,vermelho,ESPN
 2006-0226,Boavista,Faye Fary,85,,amarelo,ESPN
 2006-0226,Boavista,Faye Fary,87,,vermelho,ESPN
 2006-0227,Académica,Miguel Mota,6,,amarelo,ESPN
@@ -1271,7 +1271,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0017,Vitória de Guimarães,Henrique Sereno,71,,amarelo,ESPN
 2007-0018,Braga,Paulo Silva Cesar Peixoto,8,,amarelo,ESPN
 2007-0018,Estrela da Amadora,Pereira Nelson,22,,amarelo,ESPN
-2007-0018,Braga,Andres Madrid,43,,amarelo,ESPN
+2007-0018,Braga,Andrés Madrid,43,,amarelo,ESPN
 2007-0018,Braga,Soares Gomes Paulo Jorge,85,,amarelo,ESPN
 2007-0018,Estrela da Amadora,Garcia Borges Mateus,86,,amarelo,ESPN
 2007-0020,Marítimo,Ariza Makukula,3,,amarelo,ESPN
@@ -1305,7 +1305,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0024,Porto,Tarik Sektioui,31,,amarelo,ESPN
 2007-0024,União de Leiria,Hugo Miguel Encarnacao Pires Faria,66,,amarelo,ESPN
 2007-0024,União de Leiria,Gauccho Eder,76,,amarelo,ESPN
-2007-0024,União de Leiria,Joao Paulo,86,,amarelo,ESPN
+2007-0024,União de Leiria,João Paulo,86,,amarelo,ESPN
 2007-0024,Porto,Ricardo Quaresma,90,2,amarelo,ESPN
 2007-0025,Braga,Vanderson Valter Almeida Vandinho,39,,amarelo,ESPN
 2007-0025,Vitória de Setúbal,Nascimento Leite Matheus,43,,amarelo,ESPN
@@ -1314,7 +1314,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0025,Vitória de Setúbal,Faustino Auri,69,,amarelo,ESPN
 2007-0025,Braga,Manuel Vieira Joao Pinto,72,,vermelho,ESPN
 2007-0025,Braga,João Pereira,79,,amarelo,ESPN
-2007-0025,Braga,Andres Madrid,81,,amarelo,ESPN
+2007-0025,Braga,Andrés Madrid,81,,amarelo,ESPN
 2007-0025,Braga,Roland Linz,82,,amarelo,ESPN
 2007-0026,Benfica,Ángel Di María,31,,amarelo,ESPN
 2007-0026,Naval 1º de Maio,Joao Pedro dos Santos Goncalves China,37,,amarelo,ESPN
@@ -1385,12 +1385,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0045,Naval 1º de Maio,Alcantara Lopes Fabricio,66,,amarelo,ESPN
 2007-0046,Braga,Vanderson Valter Almeida Vandinho,28,,amarelo,ESPN
 2007-0046,Braga,Pawel Kieszek,32,,amarelo,ESPN
-2007-0046,Braga,Andres Madrid,52,,amarelo,ESPN
+2007-0046,Braga,Andrés Madrid,52,,amarelo,ESPN
 2007-0046,Braga,Luis Pereira de Sousa Jorginho,56,,amarelo,ESPN
 2007-0046,Vitória de Guimarães,Joao Paulo Silva Freitas Fajardo,76,,vermelho,ESPN
 2007-0046,Vitória de Guimarães,Silva Alves Luciano Amaral,90,2,amarelo,ESPN
 2007-0047,União de Leiria,Jorge Dias Assuncao Renato,53,,amarelo,ESPN
-2007-0047,União de Leiria,Joao Paulo,53,,amarelo,ESPN
+2007-0047,União de Leiria,João Paulo,53,,amarelo,ESPN
 2007-0047,Vitória de Setúbal,Nascimento Leite Matheus,56,,amarelo,ESPN
 2007-0047,União de Leiria,Buttenbender Prass Fernando,62,,amarelo,ESPN
 2007-0047,União de Leiria,Luis Miguel Assuncao Joaquim Alhandra,69,,amarelo,ESPN
@@ -1445,7 +1445,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0056,Estrela da Amadora,Pedro Viegas e Silva Gomes Rui Duarte,84,,amarelo,ESPN
 2007-0056,Paços de Ferreira,Filipe Anunciação,90,2,amarelo,ESPN
 2007-0057,União de Leiria,Nuno Filipe Rodrigues Laranjeiro,21,,amarelo,ESPN
-2007-0057,União de Leiria,Joao Paulo,47,,amarelo,ESPN
+2007-0057,União de Leiria,João Paulo,47,,amarelo,ESPN
 2007-0057,União de Leiria,Antonio Jesus Garcia Gonzalez Tonito,53,,amarelo,ESPN
 2007-0059,Nacional da Madeira,Bruno Alexandre dos Santos Patacas,4,,amarelo,ESPN
 2007-0059,Sporting,Simon Vukcevic,44,,amarelo,ESPN
@@ -1582,7 +1582,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0087,Porto,Paulo Assunção,35,,amarelo,ESPN
 2007-0087,Vitória de Setúbal,Martins de Jesus Gomes Janicio,56,,amarelo,ESPN
 2007-0087,Porto,Lucho González,68,,amarelo,ESPN
-2007-0087,Porto,Raul Meireles,84,,amarelo,ESPN
+2007-0087,Porto,Raúl Meireles,84,,amarelo,ESPN
 2007-0088,Vitória de Guimarães,Joao Paulo Silva Freitas Fajardo,25,,amarelo,ESPN
 2007-0088,Vitória de Guimarães,Conceicao Felipe Tigrao,34,,amarelo,ESPN
 2007-0088,Boavista,Mourtala Diakite,72,,amarelo,ESPN
@@ -1790,10 +1790,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0132,Vitória de Setúbal,Laranjeira Miguel Mendes Sandro,90,,amarelo,ESPN
 2007-0132,Vitória de Setúbal,Mejolaro Claudio Pitbull,90,2,amarelo,ESPN
 2007-0133,Naval 1º de Maio,Rodrigues Dos Santos Saulo,42,,amarelo,ESPN
-2007-0133,Naval 1º de Maio,Nicolas Godemeche,84,,amarelo,ESPN
+2007-0133,Naval 1º de Maio,Nicolas Godemèche,84,,amarelo,ESPN
 2007-0134,Sporting,Simon Vukcevic,13,,amarelo,ESPN
 2007-0134,Sporting,Bruno Pereirinha,49,,amarelo,ESPN
-2007-0134,Porto,Raul Meireles,50,,amarelo,ESPN
+2007-0134,Porto,Raúl Meireles,50,,amarelo,ESPN
 2007-0134,Porto,Bruno Alves,63,,amarelo,ESPN
 2007-0134,Porto,Santos Martins Silva Pedro Emanuel,65,,amarelo,ESPN
 2007-0134,Sporting,Antonio Leone,73,,amarelo,ESPN
@@ -1802,7 +1802,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0135,Académica,Miguel Mota,37,,amarelo,ESPN
 2007-0135,Académica,William Tiero,43,,amarelo,ESPN
 2007-0135,União de Leiria,Hugo Miguel Encarnacao Pires Faria,51,,amarelo,ESPN
-2007-0135,União de Leiria,Joao Paulo,76,,amarelo,ESPN
+2007-0135,União de Leiria,João Paulo,76,,amarelo,ESPN
 2007-0135,União de Leiria,Da Silva Nery Harison,82,,amarelo,ESPN
 2007-0135,Académica,Soares Cassama Ivanildo,88,,amarelo,ESPN
 2007-0135,Académica,Luis Bernardo Burgos Aguiar,90,3,amarelo,ESPN
@@ -1856,7 +1856,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0144,Vitória de Setúbal,Severino da Silva Robson,88,,amarelo,ESPN
 2007-0145,Marítimo,Djalma Campos,20,,amarelo,ESPN
 2007-0145,Porto,Lucho González,20,,amarelo,ESPN
-2007-0145,Porto,Raul Meireles,44,,amarelo,ESPN
+2007-0145,Porto,Raúl Meireles,44,,amarelo,ESPN
 2007-0145,Marítimo,Andre... Pinto,45,,amarelo,ESPN
 2007-0145,Marítimo,Djalma Campos,60,,vermelho,ESPN
 2007-0145,Porto,Przemyslaw Kazmierczak,75,,amarelo,ESPN
@@ -1884,7 +1884,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0151,Estrela da Amadora,Alexandre Gomes Pereira Nelson,56,,vermelho,ESPN
 2007-0152,Belenenses,Gabriel Gómez,4,,amarelo,ESPN
 2007-0152,Belenenses,Jorge Manuel Rebelo Fernandes Silas,43,,amarelo,ESPN
-2007-0152,União de Leiria,Joao Paulo,60,,amarelo,ESPN
+2007-0152,União de Leiria,João Paulo,60,,amarelo,ESPN
 2007-0152,Belenenses,Alves Moreira Candido Costa,66,,amarelo,ESPN
 2007-0152,União de Leiria,Modou Sougou,85,,amarelo,ESPN
 2007-0152,União de Leiria,Da Silva Nery Harison,90,,amarelo,ESPN
@@ -1925,7 +1925,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0162,Porto,Lucho González,28,,amarelo,ESPN
 2007-0162,Boavista,Mourtala Diakite,76,,vermelho,ESPN
 2007-0162,Boavista,Manuel da Graca Luis Loureiro,83,,amarelo,ESPN
-2007-0162,Porto,Raul Meireles,86,,amarelo,ESPN
+2007-0162,Porto,Raúl Meireles,86,,amarelo,ESPN
 2007-0162,Porto,Tarik Sektioui,90,,amarelo,ESPN
 2007-0162,Boavista,Yasser Abdulrahman Hussain,90,3,amarelo,ESPN
 2007-0163,Leixões,Filipe Oliveira,7,,amarelo,ESPN
@@ -2081,7 +2081,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0195,Estrela da Amadora,Fernandes Mauricio,57,,amarelo,ESPN
 2007-0195,Estrela da Amadora,Miguel Martins Hugo Carreira,77,,amarelo,ESPN
 2007-0195,Porto,Santos Martins Silva Pedro Emanuel,82,,amarelo,ESPN
-2007-0195,Porto,Raul Meireles,82,,amarelo,ESPN
+2007-0195,Porto,Raúl Meireles,82,,amarelo,ESPN
 2007-0196,Benfica,Conceicao Santos Edcarlos,24,,amarelo,ESPN
 2007-0196,Benfica,Kostas Katsouranis,26,,amarelo,ESPN
 2007-0196,Boavista,Mateus Galiano,39,,amarelo,ESPN
@@ -2169,7 +2169,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0212,Leixões,Alcantara Ballesteros Roberto,84,,amarelo,ESPN
 2007-0212,Estrela da Amadora,Garcia Borges Mateus,88,,amarelo,ESPN
 2007-0213,Paços de Ferreira,Ricardo Marques Pereira Monteiro Pedrinha,26,,amarelo,ESPN
-2007-0213,Naval 1º de Maio,Nicolas Godemeche,47,,amarelo,ESPN
+2007-0213,Naval 1º de Maio,Nicolas Godemèche,47,,amarelo,ESPN
 2007-0213,Naval 1º de Maio,Alexandre Pinto Dias Davide,59,,amarelo,ESPN
 2007-0213,Paços de Ferreira,Aderito Waldemar Dede,72,,amarelo,ESPN
 2007-0213,Naval 1º de Maio,Joao Pedro dos Santos Goncalves China,77,,amarelo,ESPN
@@ -2249,7 +2249,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0230,União de Leiria,Antoni Lukasiewicz,21,,amarelo,ESPN
 2007-0230,União de Leiria,Antoni Lukasiewicz,24,,vermelho,ESPN
 2007-0230,Marítimo,Ramires Joao Luiz,28,,amarelo,ESPN
-2007-0230,Marítimo,Joao Guilherme,44,,amarelo,ESPN
+2007-0230,Marítimo,João Guilherme,44,,amarelo,ESPN
 2007-0230,Marítimo,Ivanildo Da Silva Marcinho,54,,amarelo,ESPN
 2007-0230,União de Leiria,Serge Ngal,62,,amarelo,ESPN
 2007-0231,Sporting,Anderson Polga,9,,amarelo,ESPN
@@ -2308,7 +2308,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0005,Leixões,Paulo Tavares,77,,amarelo,ESPN
 2008-0005,Nacional da Madeira,Carlos Pita,84,,amarelo,ESPN
 2008-0005,Leixões,Vasco Fernandes,90,,amarelo,ESPN
-2008-0005,Nacional da Madeira,Luis Alberto,90,,amarelo,ESPN
+2008-0005,Nacional da Madeira,Luís Alberto,90,,amarelo,ESPN
 2008-0006,Marítimo,Paulo Jorge Alves,18,,amarelo,ESPN
 2008-0006,Marítimo,Serra de Oliveira Olberdam,45,,amarelo,ESPN
 2008-0006,Naval 1º de Maio,Alexandre Hauw,53,,amarelo,ESPN
@@ -2330,15 +2330,15 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0009,Paços de Ferreira,Tiago Valente,62,,amarelo,ESPN
 2008-0009,Belenenses,China,68,,amarelo,ESPN
 2008-0009,Belenenses,Gabriel,69,,amarelo,ESPN
-2008-0009,Paços de Ferreira,Ozeia,84,,amarelo,ESPN
+2008-0009,Paços de Ferreira,Ozéia,84,,amarelo,ESPN
 2008-0009,Belenenses,Cãndido Costa,87,,amarelo,ESPN
 2008-0009,Belenenses,Vinícius Pacheco,90,,amarelo,ESPN
 2008-0009,Belenenses,João Paulo,90,4,amarelo,ESPN
 2008-0009,Paços de Ferreira,Rui Miguel,90,4,amarelo,ESPN
 2008-0010,Benfica,Kostas Katsouranis,10,,amarelo,ESPN
-2008-0010,Porto,Cristian Sapunaru,17,,amarelo,ESPN
+2008-0010,Porto,Cristian Săpunaru,17,,amarelo,ESPN
 2008-0010,Porto,Fernando,20,,amarelo,ESPN
-2008-0010,Porto,Cristian Rodríguez,27,,amarelo,ESPN
+2008-0010,Porto,Cristián Rodríguez,27,,amarelo,ESPN
 2008-0010,Benfica,Óscar Cardozo,50,,amarelo,ESPN
 2008-0010,Benfica,Kostas Katsouranis,58,,vermelho,ESPN
 2008-0010,Porto,Lucho González,69,,amarelo,ESPN
@@ -2415,7 +2415,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0022,Rio Ave,António Livramento,28,,amarelo,ESPN
 2008-0022,Porto,Lucho González,47,,amarelo,ESPN
 2008-0022,Porto,Hulk,81,,amarelo,ESPN
-2008-0022,Porto,Cristian Rodríguez,89,,amarelo,ESPN
+2008-0022,Porto,Cristián Rodríguez,89,,amarelo,ESPN
 2008-0023,Benfica,Maxi Pereira,28,,amarelo,ESPN
 2008-0023,Paços de Ferreira,Tiago Valente,42,,amarelo,ESPN
 2008-0023,Benfica,Nuno Gomes,57,,amarelo,ESPN
@@ -2433,9 +2433,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0024,Nacional da Madeira,Nenê,78,,amarelo,ESPN
 2008-0024,Vitória de Guimarães,Luciano Amaral,87,,amarelo,ESPN
 2008-0025,Paços de Ferreira,Tiago Valente,32,,amarelo,ESPN
-2008-0025,Porto,Raul Meireles,49,,amarelo,ESPN
+2008-0025,Porto,Raúl Meireles,49,,amarelo,ESPN
 2008-0025,Paços de Ferreira,Josa,81,,amarelo,ESPN
-2008-0025,Paços de Ferreira,Ozeia,85,,amarelo,ESPN
+2008-0025,Paços de Ferreira,Ozéia,85,,amarelo,ESPN
 2008-0026,Sporting,Bruno Pereirinha,74,,amarelo,ESPN
 2008-0026,Benfica,Hassan Yebda,86,,amarelo,ESPN
 2008-0026,Sporting,Leandro Grimi,87,,amarelo,ESPN
@@ -2499,7 +2499,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0037,Sporting,Bruno Pereirinha,51,,amarelo,ESPN
 2008-0037,Porto,Tomás Costa,55,,amarelo,ESPN
 2008-0037,Sporting,Derlei Derlei,59,,amarelo,ESPN
-2008-0037,Porto,Cristian Sapunaru,59,,amarelo,ESPN
+2008-0037,Porto,Cristian Săpunaru,59,,amarelo,ESPN
 2008-0037,Sporting,Liédson,80,,amarelo,ESPN
 2008-0037,Porto,Lisandro López,89,,amarelo,ESPN
 2008-0038,Benfica,Kostas Katsouranis,60,,amarelo,ESPN
@@ -2539,7 +2539,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0043,Leixões,Joel,36,,amarelo,ESPN
 2008-0043,Porto,Lisandro López,37,,amarelo,ESPN
 2008-0043,Leixões,Beto,57,,amarelo,ESPN
-2008-0043,Porto,Cristian Sapunaru,63,,amarelo,ESPN
+2008-0043,Porto,Cristian Săpunaru,63,,amarelo,ESPN
 2008-0043,Leixões,Bruno Braga,76,,amarelo,ESPN
 2008-0043,Leixões,Elvis,77,,amarelo,ESPN
 2008-0043,Leixões,Beto,89,,amarelo,ESPN
@@ -2637,7 +2637,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0061,Vitória de Setúbal,da Silva Alves Elias,51,,amarelo,ESPN
 2008-0061,Vitória de Setúbal,Sandro,63,,amarelo,ESPN
 2008-0061,Vitória de Setúbal,Severino da Silva Robson,85,,amarelo,ESPN
-2008-0062,Nacional da Madeira,Luis Alberto,45,,amarelo,ESPN
+2008-0062,Nacional da Madeira,Luís Alberto,45,,amarelo,ESPN
 2008-0062,Nacional da Madeira,Felipe Lopes,45,,amarelo,ESPN
 2008-0062,Rio Ave,António Livramento,50,,amarelo,ESPN
 2008-0062,Nacional da Madeira,Junio Cesar Arcanjo Juninho,74,,amarelo,ESPN
@@ -2695,7 +2695,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0069,Nacional da Madeira,Bruno Alexandre dos Santos Patacas,90,,amarelo,ESPN
 2008-0069,Nacional da Madeira,Maicon,90,,amarelo,ESPN
 2008-0070,Paços de Ferreira,Pedrinha,14,,amarelo,ESPN
-2008-0070,Paços de Ferreira,Ozeia,15,,amarelo,ESPN
+2008-0070,Paços de Ferreira,Ozéia,15,,amarelo,ESPN
 2008-0070,Paços de Ferreira,Dédé ,41,,amarelo,ESPN
 2008-0070,Vitória de Guimarães,Moreno,57,,amarelo,ESPN
 2008-0070,Paços de Ferreira,Filipe Anunciação,68,,amarelo,ESPN
@@ -2793,7 +2793,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0085,Rio Ave,Miguel Lopes,44,,amarelo,ESPN
 2008-0085,Rio Ave,Andre Vilas Boas,53,,amarelo,ESPN
 2008-0085,Rio Ave,Edson Pereira,55,,amarelo,ESPN
-2008-0085,Naval 1º de Maio,Nicolas Godemeche,58,,amarelo,ESPN
+2008-0085,Naval 1º de Maio,Nicolas Godemèche,58,,amarelo,ESPN
 2008-0086,Trofense,Milton Do Ó,16,,amarelo,ESPN
 2008-0086,Braga,Moisés Moura Pinheiro,23,,amarelo,ESPN
 2008-0086,Trofense,Mércio,56,,amarelo,ESPN
@@ -2842,7 +2842,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0095,Porto,Hulk,54,,amarelo,ESPN
 2008-0095,Porto,Jorge Fucile,67,,amarelo,ESPN
 2008-0095,Marítimo,Babá,75,,amarelo,ESPN
-2008-0095,Porto,Cristian Rodríguez,79,,amarelo,ESPN
+2008-0095,Porto,Cristián Rodríguez,79,,amarelo,ESPN
 2008-0095,Marítimo,Vitor Cruz da Silva,80,,amarelo,ESPN
 2008-0095,Marítimo,Bruno Fernandes,90,,amarelo,ESPN
 2008-0095,Marítimo,Marcão,90,2,amarelo,ESPN
@@ -2855,7 +2855,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0096,Nacional da Madeira,Nenê,61,,amarelo,ESPN
 2008-0096,Nacional da Madeira,Cléber,72,,amarelo,ESPN
 2008-0096,Nacional da Madeira,Alonso,79,,vermelho,ESPN
-2008-0096,Nacional da Madeira,Luis Alberto,87,,amarelo,ESPN
+2008-0096,Nacional da Madeira,Luís Alberto,87,,amarelo,ESPN
 2008-0096,Benfica,Nuno Gomes,90,5,vermelho,ESPN
 2008-0097,Académica,Luiz Nunes Duarte,22,,amarelo,ESPN
 2008-0097,Leixões,Hugo Dos Santos Morais,50,,amarelo,ESPN
@@ -2884,7 +2884,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0102,Porto,Fernando,13,,amarelo,ESPN
 2008-0102,Nacional da Madeira,Felipe Lopes,23,,amarelo,ESPN
 2008-0102,Nacional da Madeira,Maicon,55,,amarelo,ESPN
-2008-0102,Porto,Raul Meireles,65,,amarelo,ESPN
+2008-0102,Porto,Raúl Meireles,65,,amarelo,ESPN
 2008-0102,Porto,Mariano González,86,,amarelo,ESPN
 2008-0102,Nacional da Madeira,Felipe Lopes,90,,vermelho,ESPN
 2008-0102,Porto,Nelson Fabian Benitez,90,3,amarelo,ESPN
@@ -2946,8 +2946,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0113,Belenenses,Mourtala Diakite,47,,amarelo,ESPN
 2008-0113,Benfica,David Suazo,50,,amarelo,ESPN
 2008-0113,Benfica,Kostas Katsouranis,52,,amarelo,ESPN
-2008-0113,Benfica,Miguel Vitor,59,,amarelo,ESPN
-2008-0113,Benfica,Miguel Vitor,82,,vermelho,ESPN
+2008-0113,Benfica,Miguel Vítor,59,,amarelo,ESPN
+2008-0113,Benfica,Miguel Vítor,82,,vermelho,ESPN
 2008-0113,Belenenses,Richard Porta,85,,amarelo,ESPN
 2008-0113,Belenenses,Tininho,90,,amarelo,ESPN
 2008-0114,Leixões,Brayan Angulo,44,,amarelo,ESPN
@@ -2955,7 +2955,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0114,Marítimo,Bruno Fernandes,59,,amarelo,ESPN
 2008-0114,Leixões,Hugo Dos Santos Morais,59,,amarelo,ESPN
 2008-0115,Braga,Wason Rentería,14,,amarelo,ESPN
-2008-0115,Porto,Raul Meireles,45,,amarelo,ESPN
+2008-0115,Porto,Raúl Meireles,45,,amarelo,ESPN
 2008-0115,Braga,Matheus,60,,amarelo,ESPN
 2008-0115,Porto,Hulk,60,,amarelo,ESPN
 2008-0115,Braga,Albert Ze Meyong,82,,amarelo,ESPN
@@ -2980,7 +2980,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0119,Vitória de Setúbal,R Chaves,14,,amarelo,ESPN
 2008-0119,Vitória de Setúbal,Bruno Ribeiro,16,,amarelo,ESPN
 2008-0119,Naval 1º de Maio,Daniel Lopes Cruz,26,,amarelo,ESPN
-2008-0119,Naval 1º de Maio,Nicolas Godemeche,30,,amarelo,ESPN
+2008-0119,Naval 1º de Maio,Nicolas Godemèche,30,,amarelo,ESPN
 2008-0119,Naval 1º de Maio,Alexandre Hauw,75,,amarelo,ESPN
 2008-0119,Vitória de Setúbal,Faustino Auri,90,,amarelo,ESPN
 2008-0120,Vitória de Guimarães,Moreno,15,,amarelo,ESPN
@@ -2998,7 +2998,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0124,Académica,Modou Sougou,89,,amarelo,ESPN
 2008-0125,Belenenses,Saulo,37,,amarelo,ESPN
 2008-0125,Porto,Jorge Fucile,39,,amarelo,ESPN
-2008-0125,Porto,Cristian Rodríguez,51,,amarelo,ESPN
+2008-0125,Porto,Cristián Rodríguez,51,,amarelo,ESPN
 2008-0125,Porto,Aly Cissokho,74,,amarelo,ESPN
 2008-0125,Belenenses,Mourtala Diakite,83,,amarelo,ESPN
 2008-0125,Porto,Jorge Fucile,88,,vermelho,ESPN
@@ -3046,7 +3046,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0137,Vitória de Guimarães,Grégory,45,1,amarelo,ESPN
 2008-0137,Vitória de Guimarães,João Alves,66,,amarelo,ESPN
 2008-0137,Vitória de Guimarães,Moreno,70,,amarelo,ESPN
-2008-0137,Nacional da Madeira,Luis Alberto,75,,amarelo,ESPN
+2008-0137,Nacional da Madeira,Luís Alberto,75,,amarelo,ESPN
 2008-0138,Sporting,Fábio Rochemback,62,,amarelo,ESPN
 2008-0138,Belenenses,Carciano de Jesus Acácio,80,,amarelo,ESPN
 2008-0138,Belenenses,Edson,87,,amarelo,ESPN
@@ -3081,7 +3081,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0144,Vitória de Setúbal,Laionel,86,,amarelo,ESPN
 2008-0144,Vitória de Setúbal,Nikola Milojević,88,,amarelo,ESPN
 2008-0144,Vitória de Setúbal,Hugo Miguel Fernandes Vieira,89,,amarelo,ESPN
-2008-0145,Porto,Cristian Sapunaru,47,,amarelo,ESPN
+2008-0145,Porto,Cristian Săpunaru,47,,amarelo,ESPN
 2008-0145,Paços de Ferreira,Ricardo,65,,amarelo,ESPN
 2008-0145,Porto,Lucho González,75,,amarelo,ESPN
 2008-0145,Paços de Ferreira,Dédé ,81,,amarelo,ESPN
@@ -3110,7 +3110,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0149,Nacional da Madeira,Nuno Pinto,86,,amarelo,ESPN
 2008-0150,Braga,Orlando Sá,57,,amarelo,ESPN
 2008-0150,Naval 1º de Maio,Daniel Lopes Cruz,68,,amarelo,ESPN
-2008-0150,Naval 1º de Maio,Nicolas Godemeche,69,,amarelo,ESPN
+2008-0150,Naval 1º de Maio,Nicolas Godemèche,69,,amarelo,ESPN
 2008-0150,Braga,Vandinho,70,,amarelo,ESPN
 2008-0150,Braga,Stélvio,88,,amarelo,ESPN
 2008-0151,Trofense,Charles Chad,39,,amarelo,ESPN
@@ -3123,7 +3123,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0152,Belenenses,Jorge Manuel Rebelo Fernandes Silas,73,,amarelo,ESPN
 2008-0152,Leixões,Diogo Valente,81,,amarelo,ESPN
 2008-0152,Leixões,Rúben Ribeiro,83,,amarelo,ESPN
-2008-0153,Benfica,Miguel Vitor,36,,amarelo,ESPN
+2008-0153,Benfica,Miguel Vítor,36,,amarelo,ESPN
 2008-0153,Benfica,Carlos Martins,37,,amarelo,ESPN
 2008-0153,Leixões,Jean Sony,71,,amarelo,ESPN
 2008-0153,Leixões,Chumbinho,85,,amarelo,ESPN
@@ -3139,7 +3139,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0156,Porto,Rolando,46,,amarelo,ESPN
 2008-0156,Sporting,Fábio Rochemback,62,,amarelo,ESPN
 2008-0156,Porto,Tomás Costa,80,,amarelo,ESPN
-2008-0156,Porto,Cristian Rodríguez,90,1,amarelo,ESPN
+2008-0156,Porto,Cristián Rodríguez,90,1,amarelo,ESPN
 2008-0156,Sporting,Tiago Ferreira,90,2,amarelo,ESPN
 2008-0157,Naval 1º de Maio,Bruno Amorim Lazaroni,27,,amarelo,ESPN
 2008-0157,Belenenses,Edson,54,,amarelo,ESPN
@@ -3223,7 +3223,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0176,Marítimo,José Aguiar,44,,amarelo,ESPN
 2008-0176,Marítimo,Briguel,44,,amarelo,ESPN
 2008-0176,Marítimo,Serra de Oliveira Olberdam,63,,amarelo,ESPN
-2008-0176,Nacional da Madeira,Luis Alberto,63,,amarelo,ESPN
+2008-0176,Nacional da Madeira,Luís Alberto,63,,amarelo,ESPN
 2008-0176,Marítimo,Márcio Goiano,68,,amarelo,ESPN
 2008-0176,Marítimo,Márcio Goiano,73,,vermelho,ESPN
 2008-0176,Marítimo,João Guilherme,78,,amarelo,ESPN
@@ -3241,7 +3241,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0178,Porto,Tomás Costa,62,,amarelo,ESPN
 2008-0178,Porto,Aly Cissokho,77,,amarelo,ESPN
 2008-0178,Vitória de Guimarães,Andrézinho,81,,amarelo,ESPN
-2008-0178,Porto,Raul Meireles,84,,amarelo,ESPN
+2008-0178,Porto,Raúl Meireles,84,,amarelo,ESPN
 2008-0179,Estrela da Amadora,Ney Santos,4,,amarelo,ESPN
 2008-0179,Benfica,Hassan Yebda,28,,amarelo,ESPN
 2008-0179,Estrela da Amadora,Jose Vidigal,33,,amarelo,ESPN
@@ -3296,14 +3296,14 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0189,Leixões,Elvis,52,,amarelo,ESPN
 2008-0189,Leixões,Vasco Fernandes,67,,amarelo,ESPN
 2008-0189,Leixões,Zé Manel,86,,amarelo,ESPN
-2008-0191,Naval 1º de Maio,Nicolas Godemeche,26,,amarelo,ESPN
+2008-0191,Naval 1º de Maio,Nicolas Godemèche,26,,amarelo,ESPN
 2008-0191,Sporting,Daniel Carriço,49,,amarelo,ESPN
 2008-0191,Sporting,Anderson Polga,60,,amarelo,ESPN
 2008-0191,Naval 1º de Maio,Marinho,74,,amarelo,ESPN
 2008-0192,Nacional da Madeira,Bruno Alexandre dos Santos Patacas,45,,amarelo,ESPN
 2008-0192,Nacional da Madeira,Leandro Salino,55,,amarelo,ESPN
 2008-0192,Trofense,Reguila,58,,amarelo,ESPN
-2008-0192,Nacional da Madeira,Luis Alberto,62,,amarelo,ESPN
+2008-0192,Nacional da Madeira,Luís Alberto,62,,amarelo,ESPN
 2008-0192,Trofense,Zamorano,76,,amarelo,ESPN
 2008-0192,Nacional da Madeira,Alonso,85,,amarelo,ESPN
 2008-0192,Trofense,Milton Do Ó,88,,amarelo,ESPN
@@ -3331,7 +3331,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0197,Belenenses,Wenderson Arruda Said Wender,86,,amarelo,ESPN
 2008-0197,Belenenses,Jorge Manuel Rebelo Fernandes Silas,90,3,amarelo,ESPN
 2008-0198,Rio Ave,Edson Pereira,31,,amarelo,ESPN
-2008-0198,Rio Ave,Wires José de Souza,44,,amarelo,ESPN
+2008-0198,Rio Ave,Wíres José de Souza,44,,amarelo,ESPN
 2008-0198,Trofense,Mércio,55,,amarelo,ESPN
 2008-0198,Rio Ave,Vítor Gomes,62,,amarelo,ESPN
 2008-0199,Vitória de Setúbal,da Silva Alves Elias,35,,amarelo,ESPN
@@ -3360,7 +3360,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0203,Nacional da Madeira,João Aurélio,88,,amarelo,ESPN
 2008-0203,Nacional da Madeira,Nenê,90,,amarelo,ESPN
 2008-0203,Nacional da Madeira,Rafael Bracali,90,,amarelo,ESPN
-2008-0204,Benfica,Miguel Vitor,43,,amarelo,ESPN
+2008-0204,Benfica,Miguel Vítor,43,,amarelo,ESPN
 2008-0204,Benfica,Rúben Amorim,66,,amarelo,ESPN
 2008-0204,Benfica,Ángel Di María,78,,amarelo,ESPN
 2008-0204,Marítimo,Paulo Jorge Alves,81,,amarelo,ESPN
@@ -3379,7 +3379,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0208,Académica,Rui Orlando Ribeiro Santos Neto,45,,amarelo,ESPN
 2008-0208,Paços de Ferreira,Rui Miguel,45,,amarelo,ESPN
 2008-0208,Paços de Ferreira,Kelly Berville,58,,amarelo,ESPN
-2008-0208,Paços de Ferreira,Ozeia,61,,amarelo,ESPN
+2008-0208,Paços de Ferreira,Ozéia,61,,amarelo,ESPN
 2008-0208,Paços de Ferreira,Filipe Anunciação,63,,amarelo,ESPN
 2008-0208,Académica,Carlos Miguel Mondim Saleiro,82,,amarelo,ESPN
 2008-0209,Braga,Paulo Gomes,16,,amarelo,ESPN
@@ -3397,7 +3397,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0211,Benfica,Carlos Martins,71,,amarelo,ESPN
 2008-0211,Benfica,Hassan Yebda,89,,amarelo,ESPN
 2008-0211,Nacional da Madeira,Miguel Fidalgo,90,,amarelo,ESPN
-2008-0211,Benfica,Miguel Vitor,90,,amarelo,ESPN
+2008-0211,Benfica,Miguel Vítor,90,,amarelo,ESPN
 2008-0212,Estrela da Amadora,Fernando Alexandre,9,,amarelo,ESPN
 2008-0212,Leixões,Brayan Angulo,43,,amarelo,ESPN
 2008-0212,Estrela da Amadora,Nuno Coelho,48,,amarelo,ESPN
@@ -3411,7 +3411,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0213,Marítimo,Joäo Luiz,75,,amarelo,ESPN
 2008-0214,Naval 1º de Maio,Marcelinho,51,,amarelo,ESPN
 2008-0214,Vitória de Guimarães,Nilson,82,,amarelo,ESPN
-2008-0215,Paços de Ferreira,Ozeia,11,,amarelo,ESPN
+2008-0215,Paços de Ferreira,Ozéia,11,,amarelo,ESPN
 2008-0215,Paços de Ferreira,Danielson,43,,amarelo,ESPN
 2008-0215,Paços de Ferreira,Filipe,45,,amarelo,ESPN
 2008-0215,Vitória de Setúbal,Paulo Roberto da Costa Regula,75,,amarelo,ESPN
@@ -3449,7 +3449,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0221,Naval 1º de Maio,Davide Dias,54,,amarelo,ESPN
 2008-0221,Estrela da Amadora,Anselmo,57,,amarelo,ESPN
 2008-0221,Naval 1º de Maio,Diego Angelo de Oliveira,66,,amarelo,ESPN
-2008-0221,Naval 1º de Maio,Nicolas Godemeche,77,,amarelo,ESPN
+2008-0221,Naval 1º de Maio,Nicolas Godemèche,77,,amarelo,ESPN
 2008-0221,Estrela da Amadora,Daniel Kabir Mustafa,88,,amarelo,ESPN
 2008-0222,Paços de Ferreira,Rui Miguel,27,,amarelo,ESPN
 2008-0222,Paços de Ferreira,Cristiano,82,,amarelo,ESPN
@@ -3460,7 +3460,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0223,Nacional da Madeira,Bruno Alexandre dos Santos Patacas,90,1,amarelo,ESPN
 2008-0223,Porto,Jorge Fucile,90,2,amarelo,ESPN
 2008-0223,Porto,Aly Cissokho,90,2,amarelo,ESPN
-2008-0223,Porto,Raul Meireles,90,2,amarelo,ESPN
+2008-0223,Porto,Raúl Meireles,90,2,amarelo,ESPN
 2008-0224,Belenenses,Gabriel,24,,amarelo,ESPN
 2008-0224,Belenenses,Cãndido Costa,58,,amarelo,ESPN
 2008-0224,Belenenses,José Salazar,62,,amarelo,ESPN
@@ -3473,7 +3473,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0226,Belenenses,Cãndido Costa,26,,amarelo,ESPN
 2008-0226,Belenenses,André Almeida,40,,amarelo,ESPN
 2008-0226,Rio Ave,Pedro Moutinho,54,,amarelo,ESPN
-2008-0226,Rio Ave,Wires José de Souza,75,,amarelo,ESPN
+2008-0226,Rio Ave,Wíres José de Souza,75,,amarelo,ESPN
 2008-0226,Rio Ave,Daniel Candeias,88,,amarelo,ESPN
 2008-0226,Rio Ave,Yazalde,88,,amarelo,ESPN
 2008-0226,Belenenses,Fernando Avalos,90,,amarelo,ESPN
@@ -3512,11 +3512,11 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0231,Benfica,Jonathan Urretaviscaya,79,,amarelo,ESPN
 2008-0231,Braga,Paulo Rosales,82,,amarelo,ESPN
 2008-0231,Braga,Wason Rentería,87,,amarelo,ESPN
-2008-0231,Benfica,Miguel Vitor,90,,amarelo,ESPN
+2008-0231,Benfica,Miguel Vítor,90,,amarelo,ESPN
 2008-0232,Paços de Ferreira,Filipe Anunciação,42,,amarelo,ESPN
 2008-0232,Paços de Ferreira,Bruno Conceição,78,,amarelo,ESPN
 2008-0233,Belenenses,Wenderson Arruda Said Wender,33,,amarelo,ESPN
-2008-0233,Belenenses,Pelé,39,,amarelo,ESPN
+2008-0233,Belenenses,Pelé ,39,,amarelo,ESPN
 2008-0233,Belenenses,Saulo,42,,vermelho,ESPN
 2008-0233,Benfica,Pablo Aimar,46,,amarelo,ESPN
 2008-0233,Benfica,Kostas Katsouranis,62,,amarelo,ESPN
@@ -3534,7 +3534,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0236,Trofense,Mércio,29,,amarelo,ESPN
 2008-0236,Trofense,Reguila,48,,amarelo,ESPN
 2008-0236,Paços de Ferreira,Filipe Anunciação,59,,amarelo,ESPN
-2008-0236,Paços de Ferreira,Ozeia,67,,amarelo,ESPN
+2008-0236,Paços de Ferreira,Ozéia,67,,amarelo,ESPN
 2008-0236,Trofense,Hélder Barbosa,80,,amarelo,ESPN
 2008-0236,Trofense,Milton Do Ó,81,,amarelo,ESPN
 2008-0237,Rio Ave,Vítor Gomes,38,,amarelo,ESPN
@@ -3548,7 +3548,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0240,Sporting,Derlei Derlei,26,,amarelo,ESPN
 2008-0240,Sporting,Bruno Pereirinha,43,,amarelo,ESPN
 2008-0240,Nacional da Madeira,Maicon,50,,amarelo,ESPN
-2008-0240,Nacional da Madeira,Luis Alberto,78,,amarelo,ESPN
+2008-0240,Nacional da Madeira,Luís Alberto,78,,amarelo,ESPN
 2008-0240,Sporting,Adrien Silva,80,,amarelo,ESPN
 2008-0240,Nacional da Madeira,Cléber,88,,amarelo,ESPN
 2008-0240,Nacional da Madeira,Felipe Lopes,90,,amarelo,ESPN
@@ -3577,7 +3577,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0005,Olhanense,Fernandes Carlos Alberto,28,,amarelo,ESPN
 2009-0005,Olhanense,Miguel Garcia,30,,amarelo,ESPN
 2009-0005,Naval 1º de Maio,Davide Dias,32,,amarelo,ESPN
-2009-0005,Naval 1º de Maio,Nicolas Godemeche,39,,amarelo,ESPN
+2009-0005,Naval 1º de Maio,Nicolas Godemèche,39,,amarelo,ESPN
 2009-0005,Olhanense,André Castro,51,,amarelo,ESPN
 2009-0005,Olhanense,Messi,59,,amarelo,ESPN
 2009-0005,Olhanense,Snadro,65,,amarelo,ESPN
@@ -3586,7 +3586,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0006,Porto,Hulk,56,,vermelho,ESPN
 2009-0006,Paços de Ferreira,William dos Santos,57,,amarelo,ESPN
 2009-0006,Porto,Mariano González,90,1,amarelo,ESPN
-2009-0007,Rio Ave,Wires José de Souza,30,,amarelo,ESPN
+2009-0007,Rio Ave,Wíres José de Souza,30,,amarelo,ESPN
 2009-0007,Rio Ave,R Chaves,57,,amarelo,ESPN
 2009-0007,Rio Ave,Bruno Gama,68,,amarelo,ESPN
 2009-0007,União de Leiria,Issouf Ouattara,78,,amarelo,ESPN
@@ -3624,8 +3624,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0012,Leixões,Diego,56,,amarelo,ESPN
 2009-0012,Leixões,Hugo Dos Santos Morais,72,,amarelo,ESPN
 2009-0012,Leixões,Nelson Fabian Benitez,90,1,amarelo,ESPN
-2009-0013,Porto,Raul Meireles,21,,amarelo,ESPN
-2009-0013,Porto,Raul Meireles,22,,amarelo,ESPN
+2009-0013,Porto,Raúl Meireles,21,,amarelo,ESPN
+2009-0013,Porto,Raúl Meireles,22,,amarelo,ESPN
 2009-0013,Nacional da Madeira,Clebao,40,,amarelo,ESPN
 2009-0013,Nacional da Madeira,Clebao,41,,amarelo,ESPN
 2009-0013,Nacional da Madeira,Cléber,64,,amarelo,ESPN
@@ -3660,8 +3660,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0020,Braga,Vandinho,68,,amarelo,ESPN
 2009-0021,Leixões,Cristián Trombetta,40,,amarelo,ESPN
 2009-0021,Rio Ave,Sílvio,45,1,amarelo,ESPN
-2009-0021,Rio Ave,Wires José de Souza,58,,amarelo,ESPN
-2009-0021,Rio Ave,Wires José de Souza,61,,vermelho,ESPN
+2009-0021,Rio Ave,Wíres José de Souza,58,,amarelo,ESPN
+2009-0021,Rio Ave,Wíres José de Souza,61,,vermelho,ESPN
 2009-0021,Leixões,Zé Manel,74,,amarelo,ESPN
 2009-0021,Rio Ave,Fabio Faria,75,,amarelo,ESPN
 2009-0021,Rio Ave,Miguel Morales,90,,amarelo,ESPN
@@ -3710,7 +3710,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0029,Marítimo,Briguel,47,,amarelo,ESPN
 2009-0029,Braga,Vandinho,60,,amarelo,ESPN
 2009-0029,Braga,Leone,64,,amarelo,ESPN
-2009-0029,Braga,Andres Madrid,67,,amarelo,ESPN
+2009-0029,Braga,Andrés Madrid,67,,amarelo,ESPN
 2009-0029,Braga,João Pereira,75,,amarelo,ESPN
 2009-0029,Marítimo,Babá,90,,amarelo,ESPN
 2009-0030,Olhanense,Fernandes Carlos Alberto,10,,vermelho,ESPN
@@ -3719,7 +3719,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0030,Olhanense,Tengarrinha,66,,amarelo,ESPN
 2009-0031,Sporting,André Marques,18,,amarelo,ESPN
 2009-0031,Sporting,Miguel Veloso,27,,amarelo,ESPN
-2009-0031,Paços de Ferreira,Ozeia,30,,amarelo,ESPN
+2009-0031,Paços de Ferreira,Ozéia,30,,amarelo,ESPN
 2009-0031,Sporting,Simon Vukcevic,30,,amarelo,ESPN
 2009-0031,Paços de Ferreira,Ricardo,36,,amarelo,ESPN
 2009-0031,Paços de Ferreira,Baiano,41,,amarelo,ESPN
@@ -3753,7 +3753,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0036,Académica,Rui Orlando Ribeiro Santos Neto,76,,amarelo,ESPN
 2009-0036,Belenenses,Tiago Gomes,80,,amarelo,ESPN
 2009-0037,Nacional da Madeira,Micael,42,,amarelo,ESPN
-2009-0037,Nacional da Madeira,Luis Alberto,45,,vermelho,ESPN
+2009-0037,Nacional da Madeira,Luís Alberto,45,,vermelho,ESPN
 2009-0037,Nacional da Madeira,Rafael Bracali,86,,amarelo,ESPN
 2009-0037,Marítimo,Roberto Sousa,90,3,amarelo,ESPN
 2009-0038,Vitória de Setúbal,Marco Zoro,37,,amarelo,ESPN
@@ -3763,7 +3763,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0038,Naval 1º de Maio,Carlos Rodrigues,54,,vermelho,ESPN
 2009-0038,Vitória de Setúbal,Hélder Barbosa,60,,amarelo,ESPN
 2009-0038,Naval 1º de Maio,Romuald Peiser,83,,amarelo,ESPN
-2009-0038,Naval 1º de Maio,Nicolas Godemeche,85,,amarelo,ESPN
+2009-0038,Naval 1º de Maio,Nicolas Godemèche,85,,amarelo,ESPN
 2009-0039,União de Leiria,Saidou Panandétiguiri,40,,amarelo,ESPN
 2009-0039,União de Leiria,Rainford Kalaba,73,,amarelo,ESPN
 2009-0039,União de Leiria,Mamadou Tall,79,,amarelo,ESPN
@@ -3795,7 +3795,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0043,Naval 1º de Maio,Daniel Lopes Cruz,73,,amarelo,ESPN
 2009-0043,Marítimo,Severino da Silva Robson,88,,amarelo,ESPN
 2009-0043,Marítimo,Emanuel Evaristo,89,,amarelo,ESPN
-2009-0044,Porto,Raul Meireles,13,,amarelo,ESPN
+2009-0044,Porto,Raúl Meireles,13,,amarelo,ESPN
 2009-0044,Sporting,Miguel Veloso,26,,amarelo,ESPN
 2009-0044,Sporting,Anderson Polga,33,,amarelo,ESPN
 2009-0044,Sporting,Abel Ferreira,36,,amarelo,ESPN
@@ -3825,7 +3825,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0049,Braga,João Pereira,34,,amarelo,ESPN
 2009-0049,Vitória de Setúbal,Luís Carlos,36,,vermelho,ESPN
 2009-0050,Naval 1º de Maio,José Mário Pinto dos Santos,36,,amarelo,ESPN
-2009-0050,Rio Ave,Wires José de Souza,38,,amarelo,ESPN
+2009-0050,Rio Ave,Wíres José de Souza,38,,amarelo,ESPN
 2009-0050,Rio Ave,Vítor Gomes,59,,amarelo,ESPN
 2009-0050,Rio Ave,Sílvio,72,,amarelo,ESPN
 2009-0050,Naval 1º de Maio,Carlos Rodrigues,78,,amarelo,ESPN
@@ -3853,7 +3853,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0054,Nacional da Madeira,Mateus Galiano,69,,amarelo,ESPN
 2009-0055,Paços de Ferreira,Jorginho,25,,amarelo,ESPN
 2009-0055,Benfica,Rúben Amorim,27,,amarelo,ESPN
-2009-0055,Paços de Ferreira,Ozeia,40,,amarelo,ESPN
+2009-0055,Paços de Ferreira,Ozéia,40,,amarelo,ESPN
 2009-0055,Paços de Ferreira,Cristiano,57,,amarelo,ESPN
 2009-0055,Benfica,Quim,70,,amarelo,ESPN
 2009-0056,Nacional da Madeira,Edgar Bruno da Silva,35,,amarelo,ESPN
@@ -3931,7 +3931,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0068,Vitória de Setúbal,Aurélien Collin,40,,amarelo,ESPN
 2009-0068,Vitória de Setúbal,Mamadou Djikiné,75,,amarelo,ESPN
 2009-0068,Nacional da Madeira,Anselmo,86,,amarelo,ESPN
-2009-0069,Rio Ave,Wires José de Souza,21,,amarelo,ESPN
+2009-0069,Rio Ave,Wíres José de Souza,21,,amarelo,ESPN
 2009-0069,Rio Ave,Andre Vilas Boas,31,,amarelo,ESPN
 2009-0069,Rio Ave,Sidnei,74,,amarelo,ESPN
 2009-0069,Olhanense,José Augusto,89,,amarelo,ESPN
@@ -3989,7 +3989,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0076,Nacional da Madeira,Clebao,85,,amarelo,ESPN
 2009-0077,Porto,Fernando,45,,amarelo,ESPN
 2009-0077,Marítimo,Roberto Sousa,56,,amarelo,ESPN
-2009-0077,Porto,Cristian Sapunaru,74,,amarelo,ESPN
+2009-0077,Porto,Cristian Săpunaru,74,,amarelo,ESPN
 2009-0077,Porto,Álvaro Pereira,76,,amarelo,ESPN
 2009-0077,Porto,Tomás Costa,85,,amarelo,ESPN
 2009-0077,Marítimo,Babá,90,,amarelo,ESPN
@@ -3998,7 +3998,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0078,Sporting,Daniel Carriço,65,,vermelho,ESPN
 2009-0079,Académica,Nuno Coelho,30,,amarelo,ESPN
 2009-0080,Naval 1º de Maio,Kévin Gomis,11,,amarelo,ESPN
-2009-0080,Naval 1º de Maio,Nicolas Godemeche,29,,amarelo,ESPN
+2009-0080,Naval 1º de Maio,Nicolas Godemèche,29,,amarelo,ESPN
 2009-0080,Benfica,Maxi Pereira,38,,amarelo,ESPN
 2009-0080,Naval 1º de Maio,Sekou Baradji,56,,amarelo,ESPN
 2009-0081,Vitória de Guimarães,Tiago Targino,10,,amarelo,ESPN
@@ -4020,7 +4020,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0084,Vitória de Setúbal,Ladji Keita,58,,amarelo,ESPN
 2009-0084,Vitória de Setúbal,Aurélien Collin,67,,amarelo,ESPN
 2009-0084,Académica,Willian Tiero,90,,amarelo,ESPN
-2009-0085,Belenenses,Pelé,28,,amarelo,ESPN
+2009-0085,Belenenses,Pelé ,28,,amarelo,ESPN
 2009-0085,Marítimo,Serra de Oliveira Olberdam,29,,amarelo,ESPN
 2009-0085,Marítimo,Djalma Campos,39,,amarelo,ESPN
 2009-0085,Marítimo,Peterson Peçanha,54,,vermelho,ESPN
@@ -4045,7 +4045,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0087,Porto,Beto,90,3,amarelo,ESPN
 2009-0088,Braga,João Pereira,7,,amarelo,ESPN
 2009-0088,União de Leiria,Issouf Ouattara,36,,amarelo,ESPN
-2009-0089,Porto,Raul Meireles,40,,amarelo,ESPN
+2009-0089,Porto,Raúl Meireles,40,,amarelo,ESPN
 2009-0089,Porto,Fernando,45,,amarelo,ESPN
 2009-0089,Vitória de Guimarães,Douglas,50,,amarelo,ESPN
 2009-0089,Vitória de Guimarães,Serginho,51,,amarelo,ESPN
@@ -4054,7 +4054,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0090,Braga,João Pereira,20,,amarelo,ESPN
 2009-0090,Leixões,Bruno Gallo,32,,amarelo,ESPN
 2009-0090,Leixões,Bruno Braga,37,,amarelo,ESPN
-2009-0090,Braga,Andres Madrid,38,,amarelo,ESPN
+2009-0090,Braga,Andrés Madrid,38,,amarelo,ESPN
 2009-0090,Leixões,Bruno Braga,52,,vermelho,ESPN
 2009-0090,Leixões,Pedro Seabra,72,,amarelo,ESPN
 2009-0091,Naval 1º de Maio,Mário Camora,36,,amarelo,ESPN
@@ -4077,7 +4077,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0094,Olhanense,Rui Duarte,86,,amarelo,ESPN
 2009-0095,Nacional da Madeira,Mateus Galiano,30,,amarelo,ESPN
 2009-0095,Nacional da Madeira,Nuno Pinto,31,,amarelo,ESPN
-2009-0095,Nacional da Madeira,Luis Alberto,41,,amarelo,ESPN
+2009-0095,Nacional da Madeira,Luís Alberto,41,,amarelo,ESPN
 2009-0095,União de Leiria,Ricardo da Costa Pateiro,63,,amarelo,ESPN
 2009-0095,União de Leiria,Mamadou Tall,73,,amarelo,ESPN
 2009-0095,União de Leiria,Bruno Miguel,73,,amarelo,ESPN
@@ -4089,7 +4089,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0096,Vitória de Setúbal,Marco Zoro,88,,amarelo,ESPN
 2009-0096,Vitória de Setúbal,Ladji Keita,90,,amarelo,ESPN
 2009-0097,Nacional da Madeira,Nuno Pinto,30,,amarelo,ESPN
-2009-0097,Paços de Ferreira,Ozeia,30,,amarelo,ESPN
+2009-0097,Paços de Ferreira,Ozéia,30,,amarelo,ESPN
 2009-0097,Paços de Ferreira,Danielson,33,,amarelo,ESPN
 2009-0097,Paços de Ferreira,Olimpio Leonel,44,,amarelo,ESPN
 2009-0097,Nacional da Madeira,Bruno Alexandre dos Santos Patacas,44,,amarelo,ESPN
@@ -4142,7 +4142,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0106,Sporting,Adrien Silva,52,,amarelo,ESPN
 2009-0106,Naval 1º de Maio,Alexandre Hauw,53,,amarelo,ESPN
 2009-0106,Sporting,Abel Ferreira,72,,amarelo,ESPN
-2009-0106,Naval 1º de Maio,Nicolas Godemeche,77,,amarelo,ESPN
+2009-0106,Naval 1º de Maio,Nicolas Godemèche,77,,amarelo,ESPN
 2009-0106,Naval 1º de Maio,Marinho,90,2,amarelo,ESPN
 2009-0107,Rio Ave,Sílvio,14,,amarelo,ESPN
 2009-0107,Vitória de Guimarães,Roberto,18,,amarelo,ESPN
@@ -4155,7 +4155,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0108,Benfica,Javier Saviola,44,,amarelo,ESPN
 2009-0108,Porto,Radamel Falcao,68,,amarelo,ESPN
 2009-0108,Porto,Fernando,80,,amarelo,ESPN
-2009-0108,Porto,Cristian Rodríguez,87,,amarelo,ESPN
+2009-0108,Porto,Cristián Rodríguez,87,,amarelo,ESPN
 2009-0108,Porto,Bruno Alves,87,,amarelo,ESPN
 2009-0108,Benfica,Maxi Pereira,87,,amarelo,ESPN
 2009-0109,Académica,Euripides Amoreirinha,24,,amarelo,ESPN
@@ -4213,7 +4213,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0119,União de Leiria,Andjelko Djuricic,66,,vermelho,ESPN
 2009-0119,Porto,Fernando,89,,amarelo,ESPN
 2009-0119,Porto,Fernando,90,1,vermelho,ESPN
-2009-0119,Porto,Raul Meireles,90,3,amarelo,ESPN
+2009-0119,Porto,Raúl Meireles,90,3,amarelo,ESPN
 2009-0120,Vitória de Setúbal,Paulo Roberto da Costa Regula,21,,amarelo,ESPN
 2009-0120,Vitória de Setúbal,André Pinto,43,,amarelo,ESPN
 2009-0120,Belenenses,Mano,64,,amarelo,ESPN
@@ -4229,10 +4229,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0121,Naval 1º de Maio,Mário Camora,86,,amarelo,ESPN
 2009-0122,Paços de Ferreira,Danielson,12,,amarelo,ESPN
 2009-0122,Paços de Ferreira,Pedrinha,59,,amarelo,ESPN
-2009-0122,Paços de Ferreira,Ozeia,60,,amarelo,ESPN
-2009-0122,Porto,Raul Meireles,78,,amarelo,ESPN
+2009-0122,Paços de Ferreira,Ozéia,60,,amarelo,ESPN
+2009-0122,Porto,Raúl Meireles,78,,amarelo,ESPN
 2009-0122,Paços de Ferreira,William,88,,amarelo,ESPN
-2009-0122,Paços de Ferreira,Ozeia,89,,vermelho,ESPN
+2009-0122,Paços de Ferreira,Ozéia,89,,vermelho,ESPN
 2009-0122,Paços de Ferreira,Cássio,90,,amarelo,ESPN
 2009-0122,Porto,Fredy Guarín,90,3,amarelo,ESPN
 2009-0122,Porto,Bruno Alves,90,4,amarelo,ESPN
@@ -4268,7 +4268,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0128,Rio Ave,Vítor Gomes,9,,amarelo,ESPN
 2009-0128,União de Leiria,Paulo Vinicius,38,,amarelo,ESPN
 2009-0128,União de Leiria,Ronny,64,,amarelo,ESPN
-2009-0128,Rio Ave,Wires José de Souza,71,,amarelo,ESPN
+2009-0128,Rio Ave,Wíres José de Souza,71,,amarelo,ESPN
 2009-0128,União de Leiria,Andjelko Djuricic,78,,amarelo,ESPN
 2009-0128,Rio Ave,José Azevedo,90,,amarelo,ESPN
 2009-0129,Sporting,Daniel Carriço,38,,amarelo,ESPN
@@ -4291,7 +4291,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0131,Nacional da Madeira,Nuno Pinto,52,,amarelo,ESPN
 2009-0131,Porto,Mariano González,55,,amarelo,ESPN
 2009-0131,Porto,Fernando,69,,amarelo,ESPN
-2009-0131,Nacional da Madeira,Luis Alberto,77,,amarelo,ESPN
+2009-0131,Nacional da Madeira,Luís Alberto,77,,amarelo,ESPN
 2009-0131,Nacional da Madeira,Bruno Alexandre dos Santos Patacas,78,,amarelo,ESPN
 2009-0132,Belenenses,Gabriel,32,,amarelo,ESPN
 2009-0132,Naval 1º de Maio,Bruno Amorim Lazaroni,38,,amarelo,ESPN
@@ -4310,7 +4310,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0135,Vitória de Setúbal,André Pinto,67,,amarelo,ESPN
 2009-0135,Vitória de Setúbal,André Pinto,73,,vermelho,ESPN
 2009-0135,Vitória de Setúbal,Ney Santos,75,,amarelo,ESPN
-2009-0135,Rio Ave,Wires José de Souza,83,,amarelo,ESPN
+2009-0135,Rio Ave,Wíres José de Souza,83,,amarelo,ESPN
 2009-0135,Rio Ave,José Azevedo,85,,amarelo,ESPN
 2009-0135,Rio Ave,Adriano,87,,amarelo,ESPN
 2009-0135,Vitória de Setúbal,Ney Santos,88,,vermelho,ESPN
@@ -4373,7 +4373,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0145,Belenenses,Lima,60,,amarelo,ESPN
 2009-0145,Braga,Wason Rentería,73,,amarelo,ESPN
 2009-0146,Sporting,Liédson,24,,amarelo,ESPN
-2009-0146,Paços de Ferreira,Ozeia,84,,amarelo,ESPN
+2009-0146,Paços de Ferreira,Ozéia,84,,amarelo,ESPN
 2009-0147,Belenenses,Barge,61,,amarelo,ESPN
 2009-0147,Belenenses,Bruno Vale,78,,vermelho,ESPN
 2009-0148,Leixões,Zé Manel,8,,amarelo,ESPN
@@ -4428,13 +4428,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0156,Vitória de Guimarães,Rui Miguel,67,,amarelo,ESPN
 2009-0156,Leixões,Nélson Lenho,84,,amarelo,ESPN
 2009-0157,Braga,Mossoró,7,,amarelo,ESPN
-2009-0157,Porto,Raul Meireles,39,,amarelo,ESPN
+2009-0157,Porto,Raúl Meireles,39,,amarelo,ESPN
 2009-0157,Porto,Jorge Fucile,54,,amarelo,ESPN
 2009-0157,Braga,Ricardo Rocha,54,,amarelo,ESPN
 2009-0157,Braga,Paulão,56,,amarelo,ESPN
 2009-0157,Braga,Filipe Oliveira,59,,amarelo,ESPN
 2009-0157,Braga,Rafael Bastos,85,,amarelo,ESPN
-2009-0158,Rio Ave,Wires José de Souza,3,,amarelo,ESPN
+2009-0158,Rio Ave,Wíres José de Souza,3,,amarelo,ESPN
 2009-0158,Rio Ave,Marcelo Gomes,42,,amarelo,ESPN
 2009-0158,Rio Ave,Fabio Faria,45,,amarelo,ESPN
 2009-0158,Paços de Ferreira,Baiano,48,,amarelo,ESPN
@@ -4469,8 +4469,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0163,Leixões,Nélson Lenho,36,,amarelo,ESPN
 2009-0163,Leixões,João Paulo,48,,amarelo,ESPN
 2009-0163,Benfica,Fábio Coentrão,61,,amarelo,ESPN
-2009-0164,Naval 1º de Maio,Nicolas Godemeche,62,,amarelo,ESPN
-2009-0164,Naval 1º de Maio,Nicolas Godemeche,89,,vermelho,ESPN
+2009-0164,Naval 1º de Maio,Nicolas Godemèche,62,,amarelo,ESPN
+2009-0164,Naval 1º de Maio,Nicolas Godemèche,89,,vermelho,ESPN
 2009-0165,Rio Ave,Andre Vilas Boas,48,,amarelo,ESPN
 2009-0165,Rio Ave,Nélson Oliveira,56,,amarelo,ESPN
 2009-0165,Académica,Emídio Rafael,72,,amarelo,ESPN
@@ -4536,7 +4536,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0175,Académica,Markus Berger,87,,amarelo,ESPN
 2009-0175,Académica,Markus Berger,90,,vermelho,ESPN
 2009-0175,Académica,Ricardo,90,,amarelo,ESPN
-2009-0176,Nacional da Madeira,Luis Alberto,90,,amarelo,ESPN
+2009-0176,Nacional da Madeira,Luís Alberto,90,,amarelo,ESPN
 2009-0176,Nacional da Madeira,Rafael Bracali,90,1,amarelo,ESPN
 2009-0176,Nacional da Madeira,Alex Bruno,90,1,amarelo,ESPN
 2009-0176,Vitória de Guimarães,Nuno Assis,90,1,amarelo,ESPN
@@ -4544,7 +4544,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0177,União de Leiria,José Jadílson dos Santos Silva,55,,amarelo,ESPN
 2009-0177,Naval 1º de Maio,Bruno Amorim Lazaroni,81,,amarelo,ESPN
 2009-0177,União de Leiria,Vjatseslav Zahovaiko,88,,amarelo,ESPN
-2009-0177,Naval 1º de Maio,Nicolas Godemeche,90,,amarelo,ESPN
+2009-0177,Naval 1º de Maio,Nicolas Godemèche,90,,amarelo,ESPN
 2009-0178,Porto,Bruno Alves,31,,amarelo,ESPN
 2009-0178,Académica,Modou Sougou,35,,amarelo,ESPN
 2009-0178,Académica,Willian Tiero,37,,amarelo,ESPN
@@ -4599,13 +4599,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0189,Leixões,Leonardo Augusto Gomes Aro,86,,amarelo,ESPN
 2009-0190,Olhanense,Delson Ferreira,36,,amarelo,ESPN
 2009-0190,Rio Ave,Fabio Faria,50,,amarelo,ESPN
-2009-0190,Rio Ave,Wires José de Souza,57,,amarelo,ESPN
+2009-0190,Rio Ave,Wíres José de Souza,57,,amarelo,ESPN
 2009-0190,Olhanense,Paulo Moreira Gonçalves,58,,amarelo,ESPN
 2009-0190,Olhanense,Paulo Moreira Gonçalves,86,,vermelho,ESPN
 2009-0190,Rio Ave,Andre Vilas Boas,90,,amarelo,ESPN
 2009-0192,Vitória de Setúbal,Sandro,6,,amarelo,ESPN
 2009-0192,Nacional da Madeira,Edgar Costa,26,,amarelo,ESPN
-2009-0192,Nacional da Madeira,Luis Alberto,43,,amarelo,ESPN
+2009-0192,Nacional da Madeira,Luís Alberto,43,,amarelo,ESPN
 2009-0192,Nacional da Madeira,Leandro Salino,66,,amarelo,ESPN
 2009-0192,Vitória de Setúbal,Hélder Barbosa,68,,amarelo,ESPN
 2009-0192,Vitória de Setúbal,Bruno Ribeiro,74,,amarelo,ESPN
@@ -4646,7 +4646,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0200,Naval 1º de Maio,Bruno Amorim Lazaroni,22,,amarelo,ESPN
 2009-0200,Benfica,Maxi Pereira,43,,amarelo,ESPN
 2009-0200,Benfica,Carlos Martins,90,2,amarelo,ESPN
-2009-0201,Naval 1º de Maio,Nicolas Godemeche,25,,amarelo,ESPN
+2009-0201,Naval 1º de Maio,Nicolas Godemèche,25,,amarelo,ESPN
 2009-0201,Naval 1º de Maio,Marinho,34,,amarelo,ESPN
 2009-0201,Nacional da Madeira,Cléber,40,,amarelo,ESPN
 2009-0202,Porto,Miguel Lopes,24,,amarelo,ESPN
@@ -4671,7 +4671,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0205,Belenenses,Cãndido Costa,45,,amarelo,ESPN
 2009-0205,Belenenses,André Almeida,58,,amarelo,ESPN
 2009-0205,Belenenses,Marcos António,73,,amarelo,ESPN
-2009-0205,Belenenses,Pelé,76,,vermelho,ESPN
+2009-0205,Belenenses,Pelé ,76,,vermelho,ESPN
 2009-0205,Belenenses,José Aguiar,76,,amarelo,ESPN
 2009-0205,Marítimo,Paulo Jorge Alves,77,,amarelo,ESPN
 2009-0206,Olhanense,Delson Ferreira,23,,amarelo,ESPN
@@ -4721,7 +4721,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0212,Benfica,Maxi Pereira,90,,amarelo,ESPN
 2009-0213,Belenenses,Mano,19,,amarelo,ESPN
 2009-0213,Rio Ave,Fabio Faria,24,,amarelo,ESPN
-2009-0213,Rio Ave,Wires José de Souza,61,,amarelo,ESPN
+2009-0213,Rio Ave,Wíres José de Souza,61,,amarelo,ESPN
 2009-0213,Belenenses,Pedro Silva Soares,63,,amarelo,ESPN
 2009-0213,Belenenses,José Salazar,76,,amarelo,ESPN
 2009-0214,Nacional da Madeira,Nuno Pinto,51,,amarelo,ESPN
@@ -4730,7 +4730,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0215,Vitória de Guimarães,Gustavo Lazzaretti,79,,amarelo,ESPN
 2009-0215,Vitória de Guimarães,Douglas,82,,amarelo,ESPN
 2009-0215,Porto,Álvaro Pereira,88,,amarelo,ESPN
-2009-0215,Porto,Raul Meireles,89,,amarelo,ESPN
+2009-0215,Porto,Raúl Meireles,89,,amarelo,ESPN
 2009-0216,Sporting,Matías Fernández,48,,amarelo,ESPN
 2009-0216,Vitória de Setúbal,Aurélien Collin,59,,amarelo,ESPN
 2009-0217,Marítimo,Mourtala Diakite,65,,amarelo,ESPN
@@ -4754,7 +4754,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0221,Paços de Ferreira,Filipe Anunciação,42,,amarelo,ESPN
 2009-0221,Paços de Ferreira,Ricardo,60,,amarelo,ESPN
 2009-0221,Nacional da Madeira,Juliano Fernandes,61,,amarelo,ESPN
-2009-0221,Nacional da Madeira,Luis Alberto,67,,amarelo,ESPN
+2009-0221,Nacional da Madeira,Luís Alberto,67,,amarelo,ESPN
 2009-0222,Braga,Ricardo Rocha,13,,amarelo,ESPN
 2009-0222,Braga,Filipe Oliveira,35,,amarelo,ESPN
 2009-0222,Naval 1º de Maio,Bruno Amorim Lazaroni,60,,amarelo,ESPN
@@ -4774,7 +4774,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0226,União de Leiria,Cássio,69,,amarelo,ESPN
 2009-0226,Belenenses,Lima,76,,amarelo,ESPN
 2009-0227,Paços de Ferreira,Maykon,24,,amarelo,ESPN
-2009-0227,Braga,Andres Madrid,26,,amarelo,ESPN
+2009-0227,Braga,Andrés Madrid,26,,amarelo,ESPN
 2009-0227,Paços de Ferreira,Ricardo,39,,amarelo,ESPN
 2009-0227,Paços de Ferreira,Bruno,48,,amarelo,ESPN
 2009-0227,Paços de Ferreira,Ricardo,90,1,vermelho,ESPN
@@ -4789,7 +4789,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0230,Benfica,Fábio Coentrão,12,,amarelo,ESPN
 2009-0230,Benfica,David Luiz,15,,amarelo,ESPN
 2009-0230,Benfica,Javi García,41,,amarelo,ESPN
-2009-0230,Porto,Raul Meireles,44,,amarelo,ESPN
+2009-0230,Porto,Raúl Meireles,44,,amarelo,ESPN
 2009-0230,Porto,Jorge Fucile,52,,vermelho,ESPN
 2009-0230,Benfica,Luisão,58,,amarelo,ESPN
 2009-0230,Benfica,Ramires,79,,amarelo,ESPN
@@ -4811,7 +4811,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0235,Vitória de Setúbal,Neca,45,,amarelo,ESPN
 2009-0235,Belenenses,Pedro Silva Soares,45,,amarelo,ESPN
 2009-0235,Vitória de Setúbal,Hélder Barbosa,84,,amarelo,ESPN
-2009-0236,Rio Ave,Wires José de Souza,11,,vermelho,ESPN
+2009-0236,Rio Ave,Wíres José de Souza,11,,vermelho,ESPN
 2009-0236,Rio Ave,Sílvio,24,,amarelo,ESPN
 2009-0236,Rio Ave,R Chaves,74,,amarelo,ESPN
 2009-0236,Benfica,Óscar Cardozo,79,,amarelo,ESPN
@@ -4891,7 +4891,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0006,Benfica,Carlos Martins,90,3,amarelo,ESPN
 2010-0006,Benfica,Carlos Martins,90,3,amarelo,ESPN
 2010-0007,Rio Ave,Ricardo Vaz,20,,amarelo,ESPN
-2010-0007,Nacional da Madeira,Luis Alberto,48,,amarelo,ESPN
+2010-0007,Nacional da Madeira,Luís Alberto,48,,amarelo,ESPN
 2010-0007,Nacional da Madeira,Orlando Sá,75,,amarelo,ESPN
 2010-0007,Nacional da Madeira,Dejan Skolnik,86,,amarelo,ESPN
 2010-0007,Nacional da Madeira,Bruno Amaro,89,,amarelo,ESPN
@@ -4908,8 +4908,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0009,Olhanense,Maurício,76,,amarelo,ESPN
 2010-0009,Académica,Pedrinho,87,,amarelo,ESPN
 2010-0009,Académica,Éder,90,3,amarelo,ESPN
-2010-0010,Nacional da Madeira,Rene Mihelic,38,,amarelo,ESPN
-2010-0010,Nacional da Madeira,Rene Mihelic,38,,amarelo,ESPN
+2010-0010,Nacional da Madeira,Rene Mihelič,38,,amarelo,ESPN
+2010-0010,Nacional da Madeira,Rene Mihelič,38,,amarelo,ESPN
 2010-0010,Benfica,Maxi Pereira,42,,amarelo,ESPN
 2010-0010,Benfica,Maxi Pereira,42,,amarelo,ESPN
 2010-0010,Benfica,Javi García,49,,amarelo,ESPN
@@ -4966,7 +4966,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0014,Sporting,Daniel Carriço,90,1,amarelo,ESPN
 2010-0015,União de Leiria,Paulo Gomes,28,,amarelo,ESPN
 2010-0015,União de Leiria,Rubén Brígido,71,,amarelo,ESPN
-2010-0015,União de Leiria,Carlao,84,,amarelo,ESPN
+2010-0015,União de Leiria,Carlão,84,,amarelo,ESPN
 2010-0015,Paços de Ferreira,André Leão,88,,amarelo,ESPN
 2010-0016,Rio Ave,Saulo,31,,amarelo,ESPN
 2010-0016,Vitória de Guimarães,Edson Sitta,61,,amarelo,ESPN
@@ -5002,7 +5002,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0021,União de Leiria,Diogo Amado,48,,amarelo,ESPN
 2010-0021,Olhanense,Maurício,51,,amarelo,ESPN
 2010-0021,Olhanense,Moretto,64,,amarelo,ESPN
-2010-0021,União de Leiria,Carlao,80,,amarelo,ESPN
+2010-0021,União de Leiria,Carlão,80,,amarelo,ESPN
 2010-0021,Olhanense,Djalmir,90,,amarelo,ESPN
 2010-0021,União de Leiria,Mamadou Tall,90,2,amarelo,ESPN
 2010-0022,Portimonense,Ricardo Pessoa,74,,amarelo,ESPN
@@ -5049,7 +5049,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0026,Porto,João Moutinho,56,,amarelo,ESPN
 2010-0026,Braga,Leandro Salino,72,,amarelo,ESPN
 2010-0026,Porto,Fernando Belluschi,81,,amarelo,ESPN
-2010-0026,Porto,Cristian Sapunaru,89,,amarelo,ESPN
+2010-0026,Porto,Cristian Săpunaru,89,,amarelo,ESPN
 2010-0027,Sporting,Daniel Carriço,11,,amarelo,ESPN
 2010-0027,Sporting,Daniel Carriço,11,,amarelo,ESPN
 2010-0027,Olhanense,Moretto,52,,amarelo,ESPN
@@ -5156,8 +5156,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0040,Nacional da Madeira,Danijel Stojanovic,60,,amarelo,ESPN
 2010-0040,Porto,João Moutinho,70,,amarelo,ESPN
 2010-0040,Porto,João Moutinho,70,,amarelo,ESPN
-2010-0040,Porto,Cristian Rodríguez,90,,amarelo,ESPN
-2010-0040,Porto,Cristian Rodríguez,90,1,amarelo,ESPN
+2010-0040,Porto,Cristián Rodríguez,90,,amarelo,ESPN
+2010-0040,Porto,Cristián Rodríguez,90,1,amarelo,ESPN
 2010-0041,Braga,Luis Aguiar,74,,amarelo,ESPN
 2010-0041,Braga,Luis Aguiar,75,,amarelo,ESPN
 2010-0041,Naval 1º de Maio,Rogério dos Santos Conceicão,78,,amarelo,ESPN
@@ -5244,10 +5244,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0052,Portimonense,Pedro Silva,20,,amarelo,ESPN
 2010-0052,Portimonense,João Paulo,51,,amarelo,ESPN
 2010-0052,Portimonense,Joao Di Fabio,52,,amarelo,ESPN
-2010-0052,Nacional da Madeira,Luis Alberto,69,,amarelo,ESPN
+2010-0052,Nacional da Madeira,Luís Alberto,69,,amarelo,ESPN
 2010-0052,Nacional da Madeira,Nuno Pinto,76,,amarelo,ESPN
 2010-0052,Portimonense,da Silva Alves Elias,85,,amarelo,ESPN
-2010-0052,Nacional da Madeira,Luis Alberto,90,,vermelho,ESPN
+2010-0052,Nacional da Madeira,Luís Alberto,90,,vermelho,ESPN
 2010-0053,Paços de Ferreira,Samuel,19,,amarelo,ESPN
 2010-0053,Paços de Ferreira,Mário Rondón,62,,amarelo,ESPN
 2010-0053,Naval 1º de Maio,Rogério dos Santos Conceicão,79,,amarelo,ESPN
@@ -5586,13 +5586,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0094,Nacional da Madeira,Danijel Stojanovic,72,,vermelho,ESPN
 2010-0094,Nacional da Madeira,Danijel Stojanovic,72,,vermelho,ESPN
 2010-0094,Braga,Leandro Salino,75,,vermelho,ESPN
-2010-0095,Rio Ave,Wires José de Souza,12,,amarelo,ESPN
+2010-0095,Rio Ave,Wíres José de Souza,12,,amarelo,ESPN
 2010-0095,Naval 1º de Maio,Rogério dos Santos Conceicão,36,,amarelo,ESPN
 2010-0095,Naval 1º de Maio,Joäo Real,49,,amarelo,ESPN
 2010-0095,Naval 1º de Maio,Junior Orestes,67,,amarelo,ESPN
 2010-0095,Rio Ave,Marcelo Gomes,79,,amarelo,ESPN
 2010-0095,Naval 1º de Maio,Alexandre Hauw,82,,vermelho,ESPN
-2010-0095,Naval 1º de Maio,Nicolas Godemeche,90,,vermelho,ESPN
+2010-0095,Naval 1º de Maio,Nicolas Godemèche,90,,vermelho,ESPN
 2010-0096,União de Leiria,Saidou Panandétiguiri,45,,amarelo,ESPN
 2010-0096,Portimonense,Joao Di Fabio,45,1,amarelo,ESPN
 2010-0096,União de Leiria,Diego Gaúcho,81,,amarelo,ESPN
@@ -5611,8 +5611,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0097,Olhanense,Adilson,69,,amarelo,ESPN
 2010-0097,Benfica,Maxi Pereira,85,,amarelo,ESPN
 2010-0097,Benfica,Maxi Pereira,85,,amarelo,ESPN
-2010-0098,União de Leiria,Carlao,8,,amarelo,ESPN
-2010-0098,União de Leiria,Carlao,9,,amarelo,ESPN
+2010-0098,União de Leiria,Carlão,8,,amarelo,ESPN
+2010-0098,União de Leiria,Carlão,9,,amarelo,ESPN
 2010-0098,Braga,Miguel Garcia,19,,vermelho,ESPN
 2010-0098,Braga,Miguel Garcia,20,,vermelho,ESPN
 2010-0098,Braga,Sílvio,22,,amarelo,ESPN
@@ -5643,7 +5643,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0101,Beira-Mar,André Marques,27,,amarelo,ESPN
 2010-0101,Beira-Mar,Rui Sampaio,64,,amarelo,ESPN
 2010-0101,Beira-Mar,Kanu,71,,amarelo,ESPN
-2010-0101,Rio Ave,Wires José de Souza,78,,amarelo,ESPN
+2010-0101,Rio Ave,Wíres José de Souza,78,,amarelo,ESPN
 2010-0101,Rio Ave,José Azevedo,87,,amarelo,ESPN
 2010-0102,Vitória de Setúbal,Aurélien Collin,42,,amarelo,ESPN
 2010-0102,Vitória de Setúbal,Aurélien Collin,44,,amarelo,ESPN
@@ -5707,7 +5707,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0109,Naval 1º de Maio,Giuliano Dias Amaral,13,,amarelo,ESPN
 2010-0109,Naval 1º de Maio,Carlos Rodrigues,24,,amarelo,ESPN
 2010-0109,Naval 1º de Maio,Joäo Real,28,,amarelo,ESPN
-2010-0109,Naval 1º de Maio,Nicolas Godemeche,37,,amarelo,ESPN
+2010-0109,Naval 1º de Maio,Nicolas Godemèche,37,,amarelo,ESPN
 2010-0109,União de Leiria,Paulo Vinicius,45,,amarelo,ESPN
 2010-0109,União de Leiria,Paulo Vinicius,49,,vermelho,ESPN
 2010-0109,Naval 1º de Maio,Kévin Gomis,59,,amarelo,ESPN
@@ -5771,8 +5771,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0114,Marítimo,Valentin Roberge,66,,amarelo,ESPN
 2010-0114,Marítimo,Rafael Miranda,67,,amarelo,ESPN
 2010-0114,Marítimo,Rafael Miranda,67,,amarelo,ESPN
-2010-0114,Porto,Cristian Sapunaru,69,,amarelo,ESPN
-2010-0114,Porto,Cristian Sapunaru,70,,amarelo,ESPN
+2010-0114,Porto,Cristian Săpunaru,69,,amarelo,ESPN
+2010-0114,Porto,Cristian Săpunaru,70,,amarelo,ESPN
 2010-0114,Porto,Fredy Guarín,76,,amarelo,ESPN
 2010-0115,Sporting,Alberto Zapater,15,,amarelo,ESPN
 2010-0115,Sporting,Alberto Zapater,16,,amarelo,ESPN
@@ -5843,7 +5843,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0124,Académica,Pape Sow,36,,vermelho,ESPN
 2010-0124,Benfica,Fábio Coentrão,90,,vermelho,ESPN
 2010-0124,Benfica,Fábio Coentrão,90,1,vermelho,ESPN
-2010-0125,Nacional da Madeira,Luis Alberto,26,,amarelo,ESPN
+2010-0125,Nacional da Madeira,Luís Alberto,26,,amarelo,ESPN
 2010-0125,Rio Ave,José Azevedo,64,,amarelo,ESPN
 2010-0125,Rio Ave,Marcelo Gomes,77,,amarelo,ESPN
 2010-0125,Nacional da Madeira,Felipe Lopes,86,,amarelo,ESPN
@@ -5879,8 +5879,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0129,Porto,Emídio Rafael,77,,amarelo,ESPN
 2010-0130,Benfica,Maxi Pereira,11,,amarelo,ESPN
 2010-0130,Benfica,Maxi Pereira,11,,amarelo,ESPN
-2010-0130,Nacional da Madeira,Luis Alberto,18,,amarelo,ESPN
-2010-0130,Nacional da Madeira,Luis Alberto,19,,amarelo,ESPN
+2010-0130,Nacional da Madeira,Luís Alberto,18,,amarelo,ESPN
+2010-0130,Nacional da Madeira,Luís Alberto,19,,amarelo,ESPN
 2010-0130,Nacional da Madeira,Diego Barcelos,32,,amarelo,ESPN
 2010-0130,Nacional da Madeira,Diego Barcelos,32,,amarelo,ESPN
 2010-0130,Nacional da Madeira,Dejan Skolnik,55,,amarelo,ESPN
@@ -5947,12 +5947,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0137,Porto,Fernando Belluschi,81,,amarelo,ESPN
 2010-0137,Nacional da Madeira,Junio Cesar Arcanjo Juninho,81,,amarelo,ESPN
 2010-0137,Porto,Fernando Belluschi,81,,amarelo,ESPN
-2010-0137,Nacional da Madeira,Luis Alberto,90,2,amarelo,ESPN
-2010-0137,Nacional da Madeira,Luis Alberto,90,3,amarelo,ESPN
+2010-0137,Nacional da Madeira,Luís Alberto,90,2,amarelo,ESPN
+2010-0137,Nacional da Madeira,Luís Alberto,90,3,amarelo,ESPN
 2010-0138,Sporting,Liédson,28,,amarelo,ESPN
 2010-0138,Sporting,Liédson,28,,amarelo,ESPN
-2010-0138,Naval 1º de Maio,Nicolas Godemeche,29,,amarelo,ESPN
-2010-0138,Naval 1º de Maio,Nicolas Godemeche,29,,amarelo,ESPN
+2010-0138,Naval 1º de Maio,Nicolas Godemèche,29,,amarelo,ESPN
+2010-0138,Naval 1º de Maio,Nicolas Godemèche,29,,amarelo,ESPN
 2010-0138,Naval 1º de Maio,Mário Camora,35,,amarelo,ESPN
 2010-0138,Naval 1º de Maio,Mário Camora,35,,amarelo,ESPN
 2010-0138,Sporting,Evaldo,43,,amarelo,ESPN
@@ -5978,13 +5978,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0141,Paços de Ferreira,André Leão,14,,amarelo,ESPN
 2010-0141,Paços de Ferreira,Bruno,40,,amarelo,ESPN
 2010-0141,Portimonense,Nilson,50,,amarelo,ESPN
-2010-0141,Paços de Ferreira,Ozeia,57,,amarelo,ESPN
+2010-0141,Paços de Ferreira,Ozéia,57,,amarelo,ESPN
 2010-0141,Portimonense,Daniel Candeias,58,,amarelo,ESPN
 2010-0141,Portimonense,da Silva Alves Elias,69,,amarelo,ESPN
 2010-0142,Rio Ave,Joao Victor,38,,amarelo,ESPN
 2010-0142,Rio Ave,Joao Victor,39,,amarelo,ESPN
-2010-0142,Porto,Cristian Sapunaru,41,,amarelo,ESPN
-2010-0142,Porto,Cristian Sapunaru,43,,amarelo,ESPN
+2010-0142,Porto,Cristian Săpunaru,41,,amarelo,ESPN
+2010-0142,Porto,Cristian Săpunaru,43,,amarelo,ESPN
 2010-0142,Rio Ave,Tiago Pinto,43,,amarelo,ESPN
 2010-0142,Rio Ave,Tiago Pinto,43,,amarelo,ESPN
 2010-0142,Porto,Micael,52,,amarelo,ESPN
@@ -6045,9 +6045,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0149,Braga,Vandinho,27,,amarelo,ESPN
 2010-0149,Porto,Jorge Fucile,27,,amarelo,ESPN
 2010-0149,Braga,Vandinho,28,,amarelo,ESPN
-2010-0149,Porto,Cristian Sapunaru,60,,amarelo,ESPN
+2010-0149,Porto,Cristian Săpunaru,60,,amarelo,ESPN
 2010-0149,Braga,Mossoró,60,,amarelo,ESPN
-2010-0149,Porto,Cristian Sapunaru,60,,amarelo,ESPN
+2010-0149,Porto,Cristian Săpunaru,60,,amarelo,ESPN
 2010-0149,Braga,Mossoró,60,,amarelo,ESPN
 2010-0149,Braga,Hélder Barbosa,62,,amarelo,ESPN
 2010-0149,Braga,Hélder Barbosa,63,,amarelo,ESPN
@@ -6065,9 +6065,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0150,Naval 1º de Maio,Marinho,38,,amarelo,ESPN
 2010-0150,Naval 1º de Maio,Kévin Gomis,49,,vermelho,ESPN
 2010-0150,Académica,Diogo Melo,59,,amarelo,ESPN
-2010-0150,Naval 1º de Maio,Nicolas Godemeche,85,,amarelo,ESPN
+2010-0150,Naval 1º de Maio,Nicolas Godemèche,85,,amarelo,ESPN
 2010-0151,Paços de Ferreira,David Simão,66,,amarelo,ESPN
-2010-0152,Rio Ave,Wires José de Souza,29,,amarelo,ESPN
+2010-0152,Rio Ave,Wíres José de Souza,29,,amarelo,ESPN
 2010-0152,Portimonense,André Pinto,47,,amarelo,ESPN
 2010-0152,Portimonense,Pedro Moreira,70,,amarelo,ESPN
 2010-0152,Portimonense,Patrick,87,,amarelo,ESPN
@@ -6097,8 +6097,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0156,Académica,Diogo Melo,90,1,vermelho,ESPN
 2010-0157,Braga,Guilherme,10,,amarelo,ESPN
 2010-0157,Braga,Guilherme,10,,amarelo,ESPN
-2010-0157,Paços de Ferreira,Ozeia,17,,amarelo,ESPN
-2010-0157,Paços de Ferreira,Ozeia,17,,amarelo,ESPN
+2010-0157,Paços de Ferreira,Ozéia,17,,amarelo,ESPN
+2010-0157,Paços de Ferreira,Ozéia,17,,amarelo,ESPN
 2010-0157,Paços de Ferreira,Olimpio Leonel,39,,amarelo,ESPN
 2010-0157,Paços de Ferreira,Olimpio Leonel,39,,amarelo,ESPN
 2010-0157,Paços de Ferreira,David Simão,47,,amarelo,ESPN
@@ -6184,7 +6184,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0166,Sporting,Marco Torsiglieri,45,,amarelo,ESPN
 2010-0166,Sporting,Marco Torsiglieri,45,,amarelo,ESPN
 2010-0166,Nacional da Madeira,Felipe Lopes,56,,amarelo,ESPN
-2010-0166,Nacional da Madeira,Luis Alberto,56,,amarelo,ESPN
+2010-0166,Nacional da Madeira,Luís Alberto,56,,amarelo,ESPN
 2010-0166,Nacional da Madeira,João Aurélio,62,,vermelho,ESPN
 2010-0166,Nacional da Madeira,Rafael Bracali,62,,amarelo,ESPN
 2010-0166,Nacional da Madeira,João Aurélio,62,,vermelho,ESPN
@@ -6196,7 +6196,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0166,Nacional da Madeira,Diego Barcelos,90,,amarelo,ESPN
 2010-0166,Nacional da Madeira,Diego Barcelos,90,2,amarelo,ESPN
 2010-0167,União de Leiria,Leandro Lima,29,,amarelo,ESPN
-2010-0167,Rio Ave,Wires José de Souza,36,,amarelo,ESPN
+2010-0167,Rio Ave,Wíres José de Souza,36,,amarelo,ESPN
 2010-0167,União de Leiria,João Silva,45,,amarelo,ESPN
 2010-0167,União de Leiria,Saidou Panandétiguiri,45,,amarelo,ESPN
 2010-0167,Rio Ave,Ricardo Vaz,63,,amarelo,ESPN
@@ -6251,7 +6251,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0172,Rio Ave,Jeferson,60,,amarelo,ESPN
 2010-0172,Rio Ave,Tiago Pinto,70,,amarelo,ESPN
 2010-0172,Marítimo,João Guilherme,80,,vermelho,ESPN
-2010-0172,Rio Ave,Wires José de Souza,82,,amarelo,ESPN
+2010-0172,Rio Ave,Wíres José de Souza,82,,amarelo,ESPN
 2010-0172,Rio Ave,Cícero Semedo,90,,amarelo,ESPN
 2010-0172,Marítimo,Edinho,90,,amarelo,ESPN
 2010-0173,Sporting,João Pereira,16,,amarelo,ESPN
@@ -6279,7 +6279,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0174,Olhanense,Nuno Piloto,72,,amarelo,ESPN
 2010-0174,Vitória de Setúbal,Claudio Mejolaro,83,,amarelo,ESPN
 2010-0174,Vitória de Setúbal,Ney Santos,87,,vermelho,ESPN
-2010-0175,Naval 1º de Maio,Nicolas Godemeche,14,,amarelo,ESPN
+2010-0175,Naval 1º de Maio,Nicolas Godemèche,14,,amarelo,ESPN
 2010-0175,Paços de Ferreira,Nuno Santos,17,,amarelo,ESPN
 2010-0175,Naval 1º de Maio,Mário Camora,32,,amarelo,ESPN
 2010-0175,Paços de Ferreira,Mário Rondón,33,,amarelo,ESPN
@@ -6295,7 +6295,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0177,Paços de Ferreira,André Leão,24,,amarelo,ESPN
 2010-0177,Paços de Ferreira,David Simão,72,,amarelo,ESPN
 2010-0177,Paços de Ferreira,Olimpio Leonel,78,,vermelho,ESPN
-2010-0177,Paços de Ferreira,Ozeia,89,,amarelo,ESPN
+2010-0177,Paços de Ferreira,Ozéia,89,,amarelo,ESPN
 2010-0177,Paços de Ferreira,Nélson Oliveira,90,3,amarelo,ESPN
 2010-0178,Sporting,Alberto Zapater,43,,amarelo,ESPN
 2010-0178,Sporting,Alberto Zapater,43,,amarelo,ESPN
@@ -6509,12 +6509,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0200,Paços de Ferreira,Olimpio Leonel,90,,amarelo,ESPN
 2010-0201,Nacional da Madeira,Mateus Galiano,24,,amarelo,ESPN
 2010-0201,Nacional da Madeira,Mateus Galiano,25,,amarelo,ESPN
-2010-0201,Nacional da Madeira,Luis Alberto,59,,amarelo,ESPN
-2010-0201,Nacional da Madeira,Luis Alberto,59,,amarelo,ESPN
+2010-0201,Nacional da Madeira,Luís Alberto,59,,amarelo,ESPN
+2010-0201,Nacional da Madeira,Luís Alberto,59,,amarelo,ESPN
 2010-0201,Marítimo,Luciano Amaral,66,,amarelo,ESPN
 2010-0201,Marítimo,Luciano Amaral,66,,amarelo,ESPN
-2010-0201,Nacional da Madeira,Rene Mihelic,85,,amarelo,ESPN
-2010-0201,Nacional da Madeira,Rene Mihelic,85,,amarelo,ESPN
+2010-0201,Nacional da Madeira,Rene Mihelič,85,,amarelo,ESPN
+2010-0201,Nacional da Madeira,Rene Mihelič,85,,amarelo,ESPN
 2010-0202,Sporting,Simon Vukcevic,44,,amarelo,ESPN
 2010-0202,Sporting,Simon Vukcevic,44,,amarelo,ESPN
 2010-0202,Académica,Luiz Nunes Duarte,50,,amarelo,ESPN
@@ -6536,12 +6536,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0205,Paços de Ferreira,André Leão,42,,amarelo,ESPN
 2010-0205,Rio Ave,Bruno Braga,45,,amarelo,ESPN
 2010-0205,Paços de Ferreira,Bura,49,,amarelo,ESPN
-2010-0205,Paços de Ferreira,Ozeia,73,,amarelo,ESPN
+2010-0205,Paços de Ferreira,Ozéia,73,,amarelo,ESPN
 2010-0205,Paços de Ferreira,Caetano,78,,amarelo,ESPN
 2010-0205,Rio Ave,Lionn,79,,amarelo,ESPN
 2010-0205,Rio Ave,Ricardo Vaz,87,,amarelo,ESPN
 2010-0205,Rio Ave,Tiago Pinto,90,,amarelo,ESPN
-2010-0206,Porto,Cristian Sapunaru,14,,amarelo,ESPN
+2010-0206,Porto,Cristian Săpunaru,14,,amarelo,ESPN
 2010-0206,Portimonense,Ricardo Pessoa,62,,amarelo,ESPN
 2010-0206,Portimonense,Daniel Candeias,77,,amarelo,ESPN
 2010-0206,Porto,Rolando,83,,amarelo,ESPN
@@ -6648,7 +6648,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0219,Rio Ave,Bruno Gama,37,,amarelo,ESPN
 2010-0219,Rio Ave,Jeferson,55,,amarelo,ESPN
 2010-0219,Beira-Mar,Leandro Martins,68,,amarelo,ESPN
-2010-0219,Rio Ave,Wires José de Souza,77,,amarelo,ESPN
+2010-0219,Rio Ave,Wíres José de Souza,77,,amarelo,ESPN
 2010-0219,Rio Ave,Alexandre Fabio Felicio,90,,amarelo,ESPN
 2010-0220,União de Leiria,Fabricio,4,,amarelo,ESPN
 2010-0220,União de Leiria,Fabricio,4,,amarelo,ESPN
@@ -6683,7 +6683,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0222,Nacional da Madeira,Nuno Pinto,72,,amarelo,ESPN
 2010-0222,Naval 1º de Maio,Kévin Gomis,74,,amarelo,ESPN
 2010-0222,Nacional da Madeira,Mateus Galiano,79,,amarelo,ESPN
-2010-0222,Nacional da Madeira,Luis Alberto,86,,amarelo,ESPN
+2010-0222,Nacional da Madeira,Luís Alberto,86,,amarelo,ESPN
 2010-0223,Benfica,Jardel,15,,amarelo,ESPN
 2010-0223,Benfica,Jardel,15,,amarelo,ESPN
 2010-0223,Benfica,Jardel,68,,vermelho,ESPN
@@ -6734,8 +6734,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0229,Rio Ave,Marcelo Gomes,33,,amarelo,ESPN
 2010-0229,Benfica,Maxi Pereira,37,,amarelo,ESPN
 2010-0229,Benfica,Maxi Pereira,38,,amarelo,ESPN
-2010-0229,Rio Ave,Wires José de Souza,44,,amarelo,ESPN
-2010-0229,Rio Ave,Wires José de Souza,45,,amarelo,ESPN
+2010-0229,Rio Ave,Wíres José de Souza,44,,amarelo,ESPN
+2010-0229,Rio Ave,Wíres José de Souza,45,,amarelo,ESPN
 2010-0229,Benfica,Airton,87,,amarelo,ESPN
 2010-0229,Benfica,Airton,88,,amarelo,ESPN
 2010-0229,Benfica,Javi García,89,,amarelo,ESPN
@@ -6789,7 +6789,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0238,Rio Ave,Vítor Gomes,65,,amarelo,ESPN
 2010-0238,Rio Ave,Éder Monteiro,80,,amarelo,ESPN
 2010-0239,Académica,Éder,28,,amarelo,ESPN
-2010-0239,Paços de Ferreira,Ozeia,35,,amarelo,ESPN
+2010-0239,Paços de Ferreira,Ozéia,35,,amarelo,ESPN
 2010-0239,Académica,Hélder Cabral,54,,amarelo,ESPN
 2010-0240,Portimonense,Pedro Silva,30,,amarelo,ESPN
 2010-0240,Vitória de Setúbal,Hugo Leal,38,,amarelo,ESPN
@@ -6797,8 +6797,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0240,Portimonense,Ricardo Nascimento,53,,amarelo,ESPN
 2010-0240,Portimonense,Ricardo Nascimento,86,,vermelho,ESPN
 2010-0240,Portimonense,Jorge Pires,89,,amarelo,ESPN
-2011-0001,Gil Vicente,Joáo Vilela,76,,amarelo,ESPN
-2011-0001,Gil Vicente,Joáo Vilela,76,,amarelo,ESPN
+2011-0001,Gil Vicente,João Vilela,76,,amarelo,ESPN
+2011-0001,Gil Vicente,João Vilela,76,,amarelo,ESPN
 2011-0001,Gil Vicente,Hugo Vieira,77,,amarelo,ESPN
 2011-0001,Gil Vicente,Hugo Vieira,77,,amarelo,ESPN
 2011-0002,Rio Ave,Tiago Pinto,60,,amarelo,ESPN
@@ -6876,7 +6876,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0010,Benfica,Javier Saviola,90,3,amarelo,ESPN
 2011-0010,Benfica,Javier Saviola,90,3,amarelo,ESPN
 2011-0011,Rio Ave,Éder Monteiro,53,,amarelo,ESPN
-2011-0011,Rio Ave,Wires José de Souza,80,,amarelo,ESPN
+2011-0011,Rio Ave,Wíres José de Souza,80,,amarelo,ESPN
 2011-0011,Académica,Abdoulaye Ba,90,,amarelo,ESPN
 2011-0012,Beira-Mar,Pedro Moreira,65,,amarelo,ESPN
 2011-0012,Beira-Mar,Pedro Moreira,65,,amarelo,ESPN
@@ -6899,8 +6899,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0014,União de Leiria,André Almeida,7,,amarelo,ESPN
 2011-0014,União de Leiria,Manuel Jose da Luz Correia,15,,amarelo,ESPN
 2011-0014,Paços de Ferreira,Filipe Anunciação,31,,amarelo,ESPN
-2011-0014,Paços de Ferreira,Ozeia,36,,amarelo,ESPN
-2011-0014,Paços de Ferreira,Ozeia,42,,vermelho,ESPN
+2011-0014,Paços de Ferreira,Ozéia,36,,amarelo,ESPN
+2011-0014,Paços de Ferreira,Ozéia,42,,vermelho,ESPN
 2011-0014,União de Leiria,Josiel Alves de Oliveira,43,,amarelo,ESPN
 2011-0014,Paços de Ferreira,Marcelo Tche,46,,amarelo,ESPN
 2011-0014,União de Leiria,Djaniny,50,,amarelo,ESPN
@@ -6984,10 +6984,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0022,Braga,Hugo Miguel Ferreira Viana,90,,amarelo,ESPN
 2011-0022,Braga,Paulo Vinicius,90,3,amarelo,ESPN
 2011-0022,Vitória de Setúbal,Jorge Gonçalves,90,3,amarelo,ESPN
-2011-0023,Nacional da Madeira,Luis Alberto,19,,amarelo,ESPN
+2011-0023,Nacional da Madeira,Luís Alberto,19,,amarelo,ESPN
 2011-0023,Vitória de Guimarães,Mahamadou N´Diaye,41,,amarelo,ESPN
 2011-0023,Vitória de Guimarães,Olimpio Leonel,45,1,amarelo,ESPN
-2011-0023,Nacional da Madeira,Rene Mihelic,63,,amarelo,ESPN
+2011-0023,Nacional da Madeira,Rene Mihelič,63,,amarelo,ESPN
 2011-0023,Nacional da Madeira,Ivan Todorovic,65,,amarelo,ESPN
 2011-0023,Vitória de Guimarães,Alex,67,,amarelo,ESPN
 2011-0023,Vitória de Guimarães,Edgar Bruno da Silva,73,,amarelo,ESPN
@@ -6998,7 +6998,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0025,Porto,Maicon,17,,amarelo,ESPN
 2011-0025,Vitória de Setúbal,Anderson,40,,amarelo,ESPN
 2011-0025,Vitória de Setúbal,Neca,44,,amarelo,ESPN
-2011-0025,Porto,Cristian Rodríguez,52,,amarelo,ESPN
+2011-0025,Porto,Cristián Rodríguez,52,,amarelo,ESPN
 2011-0025,Porto,Álvaro Pereira,54,,amarelo,ESPN
 2011-0026,Vitória de Guimarães,Bruno Teles,20,,amarelo,ESPN
 2011-0026,Vitória de Guimarães,João Paulo,35,,amarelo,ESPN
@@ -7070,7 +7070,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0034,Nacional da Madeira,Felipe Lopes,41,,amarelo,ESPN
 2011-0034,Nacional da Madeira,Ivan Todorovic,43,,amarelo,ESPN
 2011-0034,Nacional da Madeira,Elizeu Araújo de Melo Batista,64,,amarelo,ESPN
-2011-0034,Nacional da Madeira,Rene Mihelic,73,,amarelo,ESPN
+2011-0034,Nacional da Madeira,Rene Mihelič,73,,amarelo,ESPN
 2011-0034,Nacional da Madeira,Felipe Lopes,76,,vermelho,ESPN
 2011-0034,Nacional da Madeira,Marcelo Valverde,87,,amarelo,ESPN
 2011-0034,Paços de Ferreira,Manuel José,88,,vermelho,ESPN
@@ -7127,7 +7127,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0042,Nacional da Madeira,Luís Neto,45,1,amarelo,ESPN
 2011-0042,Braga,Quim,63,,amarelo,ESPN
 2011-0042,Nacional da Madeira,Mateus Galiano,66,,amarelo,ESPN
-2011-0042,Nacional da Madeira,Rene Mihelic,77,,amarelo,ESPN
+2011-0042,Nacional da Madeira,Rene Mihelič,77,,amarelo,ESPN
 2011-0043,Vitória de Setúbal,Hugo Leal,45,,amarelo,ESPN
 2011-0043,Vitória de Setúbal,José Aguiar,65,,amarelo,ESPN
 2011-0043,Sporting,Oguchi Onyewu,75,,amarelo,ESPN
@@ -7167,7 +7167,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0049,Vitória de Setúbal,José Salazar,16,,amarelo,ESPN
 2011-0049,Rio Ave,Marcelo Gomes,26,,amarelo,ESPN
 2011-0049,Vitória de Setúbal,Ricardo Silva,36,,amarelo,ESPN
-2011-0049,Rio Ave,Wires José de Souza,45,,amarelo,ESPN
+2011-0049,Rio Ave,Wíres José de Souza,45,,amarelo,ESPN
 2011-0049,Rio Ave,Tiago Pinto,70,,amarelo,ESPN
 2011-0049,Vitória de Setúbal,Bruno Amaro,71,,amarelo,ESPN
 2011-0049,Vitória de Setúbal,João Silva,75,,amarelo,ESPN
@@ -7271,7 +7271,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0069,Beira-Mar,Nuno Coelho,41,,amarelo,ESPN
 2011-0069,Beira-Mar,Joãozinho,70,,amarelo,ESPN
 2011-0069,Beira-Mar,Serginho,73,,amarelo,ESPN
-2011-0069,Nacional da Madeira,Luis Alberto,76,,amarelo,ESPN
+2011-0069,Nacional da Madeira,Luís Alberto,76,,amarelo,ESPN
 2011-0069,Beira-Mar,Nuno Coelho,77,,vermelho,ESPN
 2011-0069,Nacional da Madeira,Claudemir,85,,amarelo,ESPN
 2011-0070,Vitória de Setúbal,Neca,35,,amarelo,ESPN
@@ -7324,10 +7324,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0078,Rio Ave,Éder Monteiro,12,,vermelho,ESPN
 2011-0078,Nacional da Madeira,Diego Barcelos,17,,amarelo,ESPN
 2011-0078,Nacional da Madeira,Luís Neto,32,,amarelo,ESPN
-2011-0078,Nacional da Madeira,Luis Alberto,45,,amarelo,ESPN
+2011-0078,Nacional da Madeira,Luís Alberto,45,,amarelo,ESPN
 2011-0078,Nacional da Madeira,Claudemir,50,,amarelo,ESPN
 2011-0078,Nacional da Madeira,Nuno Pinto,61,,amarelo,ESPN
-2011-0078,Nacional da Madeira,Luis Alberto,78,,vermelho,ESPN
+2011-0078,Nacional da Madeira,Luís Alberto,78,,vermelho,ESPN
 2011-0079,Sporting,Tiago Ilori,10,,amarelo,ESPN
 2011-0079,União de Leiria,André Almeida,30,,amarelo,ESPN
 2011-0079,União de Leiria,Edson Silva,58,,amarelo,ESPN
@@ -7354,7 +7354,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0082,Benfica,Óscar Cardozo,63,,vermelho,ESPN
 2011-0082,Sporting,André Santos,84,,amarelo,ESPN
 2011-0082,Sporting,Stijn Schaars,87,,amarelo,ESPN
-2011-0083,Nacional da Madeira,Rene Mihelic,10,,amarelo,ESPN
+2011-0083,Nacional da Madeira,Rene Mihelič,10,,amarelo,ESPN
 2011-0083,Marítimo,Roberto Sousa,15,,amarelo,ESPN
 2011-0083,Marítimo,Rafael Miranda,19,,amarelo,ESPN
 2011-0083,Marítimo,Rúben Ferreira,45,,vermelho,ESPN
@@ -7460,7 +7460,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0101,CD Feirense,Cris,85,,amarelo,ESPN
 2011-0101,União de Leiria,Ivo Pinto,90,,amarelo,ESPN
 2011-0102,Nacional da Madeira,Marcelo Valverde,31,,amarelo,ESPN
-2011-0102,Nacional da Madeira,Rene Mihelic,36,,amarelo,ESPN
+2011-0102,Nacional da Madeira,Rene Mihelič,36,,amarelo,ESPN
 2011-0102,Nacional da Madeira,Zarko Tomasevic,61,,amarelo,ESPN
 2011-0102,Vitória de Setúbal,Igor,66,,amarelo,ESPN
 2011-0102,Vitória de Setúbal,Igor,75,,vermelho,ESPN
@@ -7759,7 +7759,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0150,Beira-Mar,Cássio Vargas Barbosa,90,4,amarelo,ESPN
 2011-0151,Vitória de Setúbal,Ney Santos,13,,amarelo,ESPN
 2011-0151,Vitória de Setúbal,Euripides Amoreirinha,22,,amarelo,ESPN
-2011-0151,Porto,Cristian Sapunaru,69,,amarelo,ESPN
+2011-0151,Porto,Cristian Săpunaru,69,,amarelo,ESPN
 2011-0151,Porto,Nicolás Otamendi,74,,amarelo,ESPN
 2011-0151,Vitória de Setúbal,Bruno Amaro,82,,amarelo,ESPN
 2011-0152,Benfica,Maxi Pereira,18,,amarelo,ESPN
@@ -7936,7 +7936,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0178,Nacional da Madeira,Fernando Marçal,42,,amarelo,ESPN
 2011-0178,Porto,Nicolás Otamendi,48,,amarelo,ESPN
 2011-0178,Nacional da Madeira,Diego Barcelos,60,,amarelo,ESPN
-2011-0178,Nacional da Madeira,Rene Mihelic,65,,amarelo,ESPN
+2011-0178,Nacional da Madeira,Rene Mihelič,65,,amarelo,ESPN
 2011-0178,Porto,Álvaro Pereira,73,,amarelo,ESPN
 2011-0178,Porto,Alex Sandro,79,,amarelo,ESPN
 2011-0179,Braga,Custódio,23,,amarelo,ESPN
@@ -8016,7 +8016,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0191,Académica,Reiner Ferreira Correa Gomes,87,,amarelo,ESPN
 2011-0191,Académica,Saulo,90,2,amarelo,ESPN
 2011-0192,Marítimo,Héldon,16,,amarelo,ESPN
-2011-0192,Gil Vicente,Joao Vilela,53,,amarelo,ESPN
+2011-0192,Gil Vicente,João Vilela,53,,amarelo,ESPN
 2011-0192,Gil Vicente,Luis Manuel Mendes Pereira,66,,amarelo,ESPN
 2011-0192,Gil Vicente,César Peixoto,71,,amarelo,ESPN
 2011-0192,Marítimo,Briguel,78,,amarelo,ESPN
@@ -8036,7 +8036,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0194,Braga,Douglas Ferreira,13,,amarelo,ESPN
 2011-0194,Benfica,Miguel Vítor,31,,amarelo,ESPN
 2011-0194,Benfica,Luisão,65,,amarelo,ESPN
-2011-0195,Porto,Cristian Sapunaru,25,,amarelo,ESPN
+2011-0195,Porto,Cristian Săpunaru,25,,amarelo,ESPN
 2011-0195,Porto,Nicolás Otamendi,42,,amarelo,ESPN
 2011-0195,Olhanense,Vasco Fernandes,44,,amarelo,ESPN
 2011-0195,Olhanense,Rui Duarte,74,,amarelo,ESPN
@@ -8078,7 +8078,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0203,Vitória de Setúbal,Euripides Amoreirinha,75,,amarelo,ESPN
 2011-0203,Vitória de Guimarães,Jean Barrientos,87,,amarelo,ESPN
 2011-0203,Vitória de Setúbal,Bruno Gallo,90,,amarelo,ESPN
-2011-0204,Porto,Cristian Sapunaru,24,,amarelo,ESPN
+2011-0204,Porto,Cristian Săpunaru,24,,amarelo,ESPN
 2011-0204,Porto,Steven Defour,35,,amarelo,ESPN
 2011-0204,Braga,Custódio,51,,amarelo,ESPN
 2011-0204,Porto,Álvaro Pereira,59,,amarelo,ESPN
@@ -8133,7 +8133,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0211,Porto,Steven Defour,41,,amarelo,ESPN
 2011-0211,Porto,João Moutinho,42,,amarelo,ESPN
 2011-0211,Porto,Lucho González,47,,amarelo,ESPN
-2011-0211,Porto,Cristian Sapunaru,52,,amarelo,ESPN
+2011-0211,Porto,Cristian Săpunaru,52,,amarelo,ESPN
 2011-0212,Vitória de Guimarães,Bruno Teles,19,,amarelo,ESPN
 2011-0212,União de Leiria,Maximilian Haas,25,,amarelo,ESPN
 2011-0212,Vitória de Guimarães,Alex,27,,amarelo,ESPN
@@ -8244,7 +8244,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0231,Paços de Ferreira,André Leão,44,,amarelo,ESPN
 2011-0231,Rio Ave,Tiago Pinto,64,,amarelo,ESPN
 2011-0231,Rio Ave,Tiago Pinto,88,,vermelho,ESPN
-2011-0232,Porto,Cristian Sapunaru,14,,amarelo,ESPN
+2011-0232,Porto,Cristian Săpunaru,14,,amarelo,ESPN
 2011-0232,Sporting,André Carrillo,16,,amarelo,ESPN
 2011-0232,Sporting,Oguchi Onyewu,20,,amarelo,ESPN
 2011-0232,Porto,João Moutinho,41,,amarelo,ESPN
@@ -8298,7 +8298,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0240,Vitória de Setúbal,Peter Suswam,73,,amarelo,ESPN
 2012-0001,Estoril,Tony Taylor,29,,amarelo,ESPN
 2012-0001,Estoril,João Coimbra,35,,amarelo,ESPN
-2012-0001,Estoril,Joao Pedro,35,,amarelo,ESPN
+2012-0001,Estoril,João Pedro,35,,amarelo,ESPN
 2012-0001,Olhanense,Ivanildo,53,,amarelo,ESPN
 2012-0001,Olhanense,Nuno Reis,78,,amarelo,ESPN
 2012-0001,Estoril,João Paulo,84,,amarelo,ESPN
@@ -8730,7 +8730,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0077,Nacional da Madeira,Moreno,70,,amarelo,ESPN
 2012-0077,Nacional da Madeira,Mateus Galiano,90,,amarelo,ESPN
 2012-0077,Nacional da Madeira,Vladan Giljen,90,,amarelo,ESPN
-2012-0077,Nacional da Madeira,Rene Mihelic,90,,amarelo,ESPN
+2012-0077,Nacional da Madeira,Rene Mihelič,90,,amarelo,ESPN
 2012-0078,Vitória de Setúbal,Jorge Luiz,38,,amarelo,ESPN
 2012-0078,Rio Ave,Joao Pataco Tomás,42,,amarelo,ESPN
 2012-0078,Vitória de Setúbal,Albert Ze Meyong,42,,amarelo,ESPN
@@ -9036,9 +9036,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0133,Gil Vicente,Andre Albino Carvalho Cunda,20,,amarelo,ESPN
 2012-0133,Gil Vicente,Sandro Cunha,43,,amarelo,ESPN
 2012-0133,Gil Vicente,Luís Martins,49,,amarelo,ESPN
-2012-0133,Gil Vicente,Joao Vilela,50,,amarelo,ESPN
+2012-0133,Gil Vicente,João Vilela,50,,amarelo,ESPN
 2012-0133,Gil Vicente,Luis Carlos,66,,amarelo,ESPN
-2012-0133,Gil Vicente,Joao Vilela,80,,vermelho,ESPN
+2012-0133,Gil Vicente,João Vilela,80,,vermelho,ESPN
 2012-0134,Nacional da Madeira,Mexer,5,,amarelo,ESPN
 2012-0134,Nacional da Madeira,Manuel da Costa,19,,amarelo,ESPN
 2012-0134,Nacional da Madeira,João Aurélio,27,,amarelo,ESPN
@@ -9055,7 +9055,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0135,Olhanense,Tiago Terroso,86,,amarelo,ESPN
 2012-0136,Paços de Ferreira,André Leão,24,,amarelo,ESPN
 2012-0136,Estoril,Carlos Eduardo,36,,amarelo,ESPN
-2012-0136,Estoril,Joao Pedro,37,,amarelo,ESPN
+2012-0136,Estoril,João Pedro,37,,amarelo,ESPN
 2012-0136,Paços de Ferreira,Tony,61,,amarelo,ESPN
 2012-0136,Estoril,Licá,66,,amarelo,ESPN
 2012-0136,Estoril,Carlitos,71,,amarelo,ESPN
@@ -9071,8 +9071,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0137,Vitória de Guimarães,Paulo Oliveira,71,,amarelo,ESPN
 2012-0137,Estoril,Steven Vitória,83,,vermelho,ESPN
 2012-0137,Estoril,Steven Vitória,83,,vermelho,ESPN
-2012-0137,Estoril,Joao Pedro,90,2,amarelo,ESPN
-2012-0137,Estoril,Joao Pedro,90,2,amarelo,ESPN
+2012-0137,Estoril,João Pedro,90,2,amarelo,ESPN
+2012-0137,Estoril,João Pedro,90,2,amarelo,ESPN
 2012-0138,Rio Ave,Filipe Augusto,15,,amarelo,ESPN
 2012-0138,Rio Ave,Diego Lopes,57,,amarelo,ESPN
 2012-0138,Rio Ave,Edimar,66,,amarelo,ESPN
@@ -9138,7 +9138,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0147,Académica,Hélder Cabral,90,7,vermelho,ESPN
 2012-0148,Marítimo,Suk Hyun-Jun,11,,amarelo,ESPN
 2012-0148,Estoril,Diogo Amado,16,,amarelo,ESPN
-2012-0148,Estoril,Joao Pedro,20,,amarelo,ESPN
+2012-0148,Estoril,João Pedro,20,,amarelo,ESPN
 2012-0148,Marítimo,Márcio Rosário,25,,amarelo,ESPN
 2012-0148,Estoril,Carlos Eduardo,51,,amarelo,ESPN
 2012-0148,Marítimo,Suk Hyun-Jun,54,,vermelho,ESPN
@@ -9579,7 +9579,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0230,Porto,Helton,90,3,amarelo,ESPN
 2012-0231,Gil Vicente,Claudio Rodrigo Siqueira,27,,amarelo,ESPN
 2012-0231,Gil Vicente,Paulo Arantes,35,,amarelo,ESPN
-2012-0231,Gil Vicente,Joao Vilela,64,,amarelo,ESPN
+2012-0231,Gil Vicente,João Vilela,64,,amarelo,ESPN
 2012-0231,Rio Ave,Edimar,68,,amarelo,ESPN
 2012-0231,Rio Ave,Wíres José de Souza,77,,amarelo,ESPN
 2012-0231,Gil Vicente,Claudio Rodrigo Siqueira,82,,vermelho,ESPN
@@ -9600,7 +9600,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0235,Gil Vicente,William Tiero,29,,amarelo,ESPN
 2012-0235,Estoril,Anderson Luis,36,,amarelo,ESPN
 2012-0235,Gil Vicente,Murta,65,,vermelho,ESPN
-2012-0235,Gil Vicente,Joao Vilela,71,,amarelo,ESPN
+2012-0235,Gil Vicente,João Vilela,71,,amarelo,ESPN
 2012-0235,Gil Vicente,Hugo Vieira,73,,amarelo,ESPN
 2012-0237,Marítimo,Leocísio Sami,15,,amarelo,ESPN
 2012-0237,Marítimo,Artur Moreira,45,,amarelo,ESPN
@@ -9648,7 +9648,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0006,Benfica,Artur Morães,45,,amarelo,ESPN
 2013-0006,Benfica,Luisão,50,,amarelo,ESPN
 2013-0006,Benfica,Maxi Pereira,74,,amarelo,ESPN
-2013-0007,Sporting,Mauricio,72,,amarelo,ESPN
+2013-0007,Sporting,Maurício,72,,amarelo,ESPN
 2013-0008,Vitória de Setúbal,Bruno da Silva Sabino,24,,amarelo,ESPN
 2013-0008,Vitória de Setúbal,Ramón Cardozo,37,,amarelo,ESPN
 2013-0008,Porto,Fernando,37,,amarelo,ESPN
@@ -9673,7 +9673,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0011,Estoril,Sebá,66,,amarelo,ESPN
 2013-0012,Gil Vicente,Paulinho,26,,amarelo,ESPN
 2013-0012,Gil Vicente,Bruno Moraes,26,,amarelo,ESPN
-2013-0012,Gil Vicente,Joao Vilela,78,,amarelo,ESPN
+2013-0012,Gil Vicente,João Vilela,78,,amarelo,ESPN
 2013-0013,Nacional da Madeira,Fernando Marçal,37,,amarelo,ESPN
 2013-0013,Vitória de Guimarães,André André,53,,amarelo,ESPN
 2013-0014,Marítimo,Márcio Rosário,39,,amarelo,ESPN
@@ -9761,7 +9761,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0029,Braga,Tomás Dabó,26,,amarelo,ESPN
 2013-0029,Estoril,João Pedro,36,,amarelo,ESPN
 2013-0029,Estoril,Yohan Tavares,53,,vermelho,ESPN
-2013-0029,Estoril,Joao Pedro,58,,amarelo,ESPN
+2013-0029,Estoril,João Pedro,58,,amarelo,ESPN
 2013-0029,Estoril,Gerso,64,,vermelho,ESPN
 2013-0029,Braga,Custódio,72,,amarelo,ESPN
 2013-0029,Estoril,Anderson Luis,73,,amarelo,ESPN
@@ -9790,7 +9790,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0034,Belenenses,Mourtala Diakite,90,,amarelo,ESPN
 2013-0034,Marítimo,Héldon,90,5,amarelo,ESPN
 2013-0035,Gil Vicente,César Peixoto,13,,amarelo,ESPN
-2013-0035,Gil Vicente,Joao Vilela,43,,amarelo,ESPN
+2013-0035,Gil Vicente,João Vilela,43,,amarelo,ESPN
 2013-0035,Olhanense,Jander,70,,amarelo,ESPN
 2013-0035,Olhanense,Mirko Bigazzi,87,,amarelo,ESPN
 2013-0036,Sporting,Jefferson,21,,amarelo,ESPN
@@ -9929,7 +9929,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0058,Olhanense,Jakub Vojtus,80,,amarelo,ESPN
 2013-0058,Olhanense,Federico Dionisi,83,,amarelo,ESPN
 2013-0058,Arouca,Nuno Coelho,90,2,amarelo,ESPN
-2013-0059,Gil Vicente,Joao Vilela,6,,amarelo,ESPN
+2013-0059,Gil Vicente,João Vilela,6,,amarelo,ESPN
 2013-0059,Gil Vicente,Avtandil Ebralidze,32,,amarelo,ESPN
 2013-0059,Rio Ave,Roderick Miranda,33,,amarelo,ESPN
 2013-0059,Rio Ave,Bruno Braga,56,,amarelo,ESPN
@@ -9954,7 +9954,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0062,Marítimo,Danilo Pereira,90,2,amarelo,ESPN
 2013-0063,Porto,Silvestre Varela,40,,amarelo,ESPN
 2013-0063,Sporting,Iván Piris,52,,amarelo,ESPN
-2013-0063,Sporting,Mauricio,82,,amarelo,ESPN
+2013-0063,Sporting,Maurício,82,,amarelo,ESPN
 2013-0063,Porto,Licá,82,,amarelo,ESPN
 2013-0064,Vitória de Guimarães,Chris Malonga,21,,amarelo,ESPN
 2013-0064,Paços de Ferreira,Grégory,32,,amarelo,ESPN
@@ -10038,7 +10038,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0077,Rio Ave,Sandro Lima,89,,amarelo,ESPN
 2013-0078,Sporting,William Carvalho,25,,amarelo,ESPN
 2013-0078,Vitória de Guimarães,Abdoulaye Ba,45,1,amarelo,ESPN
-2013-0078,Sporting,Mauricio,55,,amarelo,ESPN
+2013-0078,Sporting,Maurício,55,,amarelo,ESPN
 2013-0078,Vitória de Guimarães,Jean Barrientos,56,,amarelo,ESPN
 2013-0078,Sporting,Cédric,61,,amarelo,ESPN
 2013-0078,Vitória de Guimarães,André André,77,,amarelo,ESPN
@@ -10605,7 +10605,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0174,Porto,Eliaquim Mangala,85,,amarelo,ESPN
 2013-0175,Sporting,Marcos Rojo,40,,amarelo,ESPN
 2013-0175,Sporting,Islam Slimani,55,,amarelo,ESPN
-2013-0175,Sporting,Mauricio,57,,amarelo,ESPN
+2013-0175,Sporting,Maurício,57,,amarelo,ESPN
 2013-0175,Vitória de Setúbal,Adama François,90,3,amarelo,ESPN
 2013-0176,Vitória de Guimarães,Paulo Oliveira,37,,amarelo,ESPN
 2013-0176,Marítimo,Márcio Rosário,39,,amarelo,ESPN
@@ -10688,7 +10688,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0186,Sporting,Jefferson,43,,amarelo,ESPN
 2013-0186,Marítimo,Nuno Rocha,58,,amarelo,ESPN
 2013-0186,Sporting,Rui Patrício,76,,amarelo,ESPN
-2013-0186,Sporting,Mauricio,79,,amarelo,ESPN
+2013-0186,Sporting,Maurício,79,,amarelo,ESPN
 2013-0186,Sporting,Fredy Montero,84,,amarelo,ESPN
 2013-0186,Sporting,William Carvalho,90,1,amarelo,ESPN
 2013-0187,Vitória de Guimarães,André Santos,10,,amarelo,ESPN
@@ -10801,7 +10801,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0203,Sporting,André Carrillo,62,,amarelo,ESPN
 2013-0203,Sporting,Cédric,63,,amarelo,ESPN
 2013-0203,Paços de Ferreira,Filipe Anunciação,71,,vermelho,ESPN
-2013-0203,Sporting,Mauricio,88,,amarelo,ESPN
+2013-0203,Sporting,Maurício,88,,amarelo,ESPN
 2013-0203,Paços de Ferreira,Jean Michaël Seri,90,,amarelo,ESPN
 2013-0204,Gil Vicente,Alphousseyni Keita,67,,amarelo,ESPN
 2013-0205,Arouca,David Simão,66,,amarelo,ESPN
@@ -10862,7 +10862,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0212,Olhanense,Jean-Cristophe Coubronne,84,,vermelho,ESPN
 2013-0212,Olhanense,Per Kroldrup,90,,amarelo,ESPN
 2013-0213,Sporting,Adrien Silva,13,,amarelo,ESPN
-2013-0213,Sporting,Mauricio,61,,amarelo,ESPN
+2013-0213,Sporting,Maurício,61,,amarelo,ESPN
 2013-0213,Gil Vicente,Luís Martins,66,,amarelo,ESPN
 2013-0213,Sporting,Cédric,67,,amarelo,ESPN
 2013-0213,Gil Vicente,Gabriel Moura,78,,amarelo,ESPN
@@ -11191,7 +11191,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0030,Moreirense,André Simões,90,3,amarelo,ESPN
 2014-0031,Belenenses,João Meira,8,,amarelo,ESPN
 2014-0031,Belenenses,Matt Jones,23,,amarelo,ESPN
-2014-0031,Sporting,Mauricio,31,,amarelo,ESPN
+2014-0031,Sporting,Maurício,31,,amarelo,ESPN
 2014-0031,Belenenses,Miguel Rosa,44,,amarelo,ESPN
 2014-0031,Sporting,Jefferson,79,,amarelo,ESPN
 2014-0031,Sporting,Nani,89,,amarelo,ESPN
@@ -11300,7 +11300,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0045,Académica,Cristiano,90,1,amarelo,ESPN
 2014-0046,Sporting,Islam Slimani,11,,amarelo,ESPN
 2014-0046,Porto,Ricardo Quaresma,19,,amarelo,ESPN
-2014-0046,Sporting,Mauricio,23,,amarelo,ESPN
+2014-0046,Sporting,Maurício,23,,amarelo,ESPN
 2014-0046,Sporting,Cédric,44,,amarelo,ESPN
 2014-0046,Sporting,Nani,70,,amarelo,ESPN
 2014-0046,Porto,Cristian Tello,88,,amarelo,ESPN
@@ -11481,7 +11481,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0077,Académica,Fernando Alexandre,89,,amarelo,ESPN
 2014-0078,Gil Vicente,Jander,15,,amarelo,ESPN
 2014-0078,Gil Vicente,Manassé Enza-Yamissi,28,,amarelo,ESPN
-2014-0078,Gil Vicente,Joao Vilela,51,,amarelo,ESPN
+2014-0078,Gil Vicente,João Vilela,51,,amarelo,ESPN
 2014-0078,Arouca,Rui Sampaio,55,,amarelo,ESPN
 2014-0078,Arouca,Iván Balliu,82,,amarelo,ESPN
 2014-0078,Gil Vicente,Adriano Lopes,87,,amarelo,ESPN
@@ -11573,7 +11573,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0093,Braga,André Pinto,27,,amarelo,ESPN
 2014-0093,Penafiel,Joao Pedro,29,,amarelo,ESPN
 2014-0093,Penafiel,Pedro Ribeiro,89,,amarelo,ESPN
-2014-0094,Sporting,Mauricio,57,,amarelo,ESPN
+2014-0094,Sporting,Maurício,57,,amarelo,ESPN
 2014-0094,Sporting,Jefferson,68,,amarelo,ESPN
 2014-0094,Vitória de Setúbal,Paulo Tavares,82,,amarelo,ESPN
 2014-0095,Académica,Fernando Alexandre,19,,amarelo,ESPN
@@ -11755,7 +11755,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0121,Arouca,Roberto,90,2,amarelo,ESPN
 2014-0122,Benfica,Andreas Samaris,18,,amarelo,ESPN
 2014-0122,Gil Vicente,Jander,43,,amarelo,ESPN
-2014-0122,Gil Vicente,Joao Vilela,44,,amarelo,ESPN
+2014-0122,Gil Vicente,João Vilela,44,,amarelo,ESPN
 2014-0122,Benfica,César,71,,amarelo,ESPN
 2014-0122,Gil Vicente,Paulinho,72,,amarelo,ESPN
 2014-0122,Gil Vicente,Diogo Viana,79,,amarelo,ESPN
@@ -11811,7 +11811,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0130,Rio Ave,Koka,84,,amarelo,ESPN
 2014-0131,Sporting,Nani,5,,amarelo,ESPN
 2014-0131,Estoril,Mano,40,,amarelo,ESPN
-2014-0131,Sporting,Mauricio,42,,amarelo,ESPN
+2014-0131,Sporting,Maurício,42,,amarelo,ESPN
 2014-0131,Estoril,Rúben Fernandes,85,,amarelo,ESPN
 2014-0131,Sporting,Nani,90,2,vermelho,ESPN
 2014-0132,Arouca,David Simão,26,,amarelo,ESPN
@@ -11863,7 +11863,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0141,Sporting,Paulo Oliveira,15,,amarelo,ESPN
 2014-0141,Braga,André Pinto,27,,amarelo,ESPN
 2014-0141,Sporting,Adrien Silva,53,,amarelo,ESPN
-2014-0141,Sporting,Mauricio,78,,amarelo,ESPN
+2014-0141,Sporting,Maurício,78,,amarelo,ESPN
 2014-0141,Braga,Matheus,90,4,amarelo,ESPN
 2014-0142,Penafiel,David Mbala,18,,amarelo,ESPN
 2014-0142,Penafiel,Dani Coelho,32,,amarelo,ESPN
@@ -11891,8 +11891,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0145,Porto,Danilo,49,,amarelo,ESPN
 2014-0146,Académica,Richard Ofori,21,,amarelo,ESPN
 2014-0146,Vitória de Guimarães,Hernâni,81,,amarelo,ESPN
-2014-0147,Gil Vicente,Joao Vilela,8,,amarelo,ESPN
-2014-0147,Gil Vicente,Cadu,65,,amarelo,ESPN
+2014-0147,Gil Vicente,João Vilela,8,,amarelo,ESPN
+2014-0147,Gil Vicente,Cadú,65,,amarelo,ESPN
 2014-0148,Boavista,Idrissa Mandiang,28,,amarelo,ESPN
 2014-0148,Estoril,Afonso Taira,29,,amarelo,ESPN
 2014-0148,Estoril,Alex Kakuba,56,,amarelo,ESPN
@@ -12062,7 +12062,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0175,Marítimo,Bruno Gallo,71,,vermelho,ESPN
 2014-0175,Marítimo,Alex Soares,75,,amarelo,ESPN
 2014-0175,Gil Vicente,Ricardinho,89,,amarelo,ESPN
-2014-0175,Gil Vicente,Joao Vilela,90,1,amarelo,ESPN
+2014-0175,Gil Vicente,João Vilela,90,1,amarelo,ESPN
 2014-0175,Marítimo,Moussa Marega,90,4,amarelo,ESPN
 2014-0176,Paços de Ferreira,Nelson Pedroso,34,,amarelo,ESPN
 2014-0176,Penafiel,Tony,58,,amarelo,ESPN
@@ -12124,7 +12124,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0183,Gil Vicente,Rúben Ribeiro,74,,amarelo,ESPN
 2014-0183,Paços de Ferreira,Hélder Lopes,89,,amarelo,ESPN
 2014-0183,Paços de Ferreira,Paraíba,89,,amarelo,ESPN
-2014-0183,Gil Vicente,Joao Vilela,90,,amarelo,ESPN
+2014-0183,Gil Vicente,João Vilela,90,,amarelo,ESPN
 2014-0183,Gil Vicente,Gabriel Moura,90,3,amarelo,ESPN
 2014-0184,Boavista,Joao Dias,20,,amarelo,ESPN
 2014-0184,Académica,Mineiro,49,,amarelo,ESPN
@@ -12216,7 +12216,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0197,Sporting,Nani,55,,amarelo,ESPN
 2014-0197,Sporting,Tobias Figueiredo,70,,amarelo,ESPN
 2014-0197,Gil Vicente,Luís Silva,71,,amarelo,ESPN
-2014-0197,Gil Vicente,Cadu,79,,amarelo,ESPN
+2014-0197,Gil Vicente,Cadú,79,,amarelo,ESPN
 2014-0198,Porto,Ricardo Quaresma,45,,amarelo,ESPN
 2014-0198,Porto,Héctor Herrera,72,,amarelo,ESPN
 2014-0198,Boavista,Idrissa Mandiang,77,,amarelo,ESPN
@@ -12311,7 +12311,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0212,Estoril,Matias Cabera,67,,amarelo,ESPN
 2014-0212,Estoril,Kléber,69,,amarelo,ESPN
 2014-0212,Gil Vicente,Yazalde,74,,amarelo,ESPN
-2014-0212,Gil Vicente,Joao Vilela,78,,amarelo,ESPN
+2014-0212,Gil Vicente,João Vilela,78,,amarelo,ESPN
 2014-0212,Gil Vicente,Markus Berger,90,1,amarelo,ESPN
 2014-0213,Marítimo,Ebinho,31,,amarelo,ESPN
 2014-0213,Marítimo,Dyego Sousa,33,,amarelo,ESPN
@@ -12452,7 +12452,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0235,Académica,Rui Pedro,81,,amarelo,ESPN
 2014-0235,Académica,Nuno Piloto,90,1,amarelo,ESPN
 2014-0236,Gil Vicente,Diogo Viana,4,,amarelo,ESPN
-2014-0236,Gil Vicente,Cadu,21,,amarelo,ESPN
+2014-0236,Gil Vicente,Cadú,21,,amarelo,ESPN
 2014-0236,Braga,Luiz Carlos,28,,amarelo,ESPN
 2014-0236,Braga,Rafa Silva,33,,amarelo,ESPN
 2014-0236,Gil Vicente,Pécks,37,,amarelo,ESPN
@@ -12545,7 +12545,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0252,Estoril,Pawel Kieszek,90,4,amarelo,ESPN
 2014-0253,Braga,Micael,33,,amarelo,ESPN
 2014-0253,Vitória de Guimarães,Cafú,33,,amarelo,ESPN
-2014-0253,Vitória de Guimarães,Kanu,35,,amarelo,ESPN
+2014-0253,Vitória de Guimarães,Kanú,35,,amarelo,ESPN
 2014-0253,Braga,Djavan,52,,amarelo,ESPN
 2014-0253,Braga,Felipe Pardo,55,,amarelo,ESPN
 2014-0253,Vitória de Guimarães,Tómané,83,,amarelo,ESPN
@@ -12618,11 +12618,11 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0264,Marítimo,Fransérgio,72,,amarelo,ESPN
 2014-0265,Rio Ave,William Jebor,2,,amarelo,ESPN
 2014-0265,Rio Ave,Ederson,25,,amarelo,ESPN
-2014-0265,Vitória de Guimarães,Kanu,36,,amarelo,ESPN
+2014-0265,Vitória de Guimarães,Kanú,36,,amarelo,ESPN
 2014-0265,Rio Ave,Tarantini,45,,amarelo,ESPN
 2014-0265,Vitória de Guimarães,Bruno Gaspar,46,,amarelo,ESPN
 2014-0265,Vitória de Guimarães,Ricardo Valente,52,,amarelo,ESPN
-2014-0265,Vitória de Guimarães,Kanu,65,,vermelho,ESPN
+2014-0265,Vitória de Guimarães,Kanú,65,,vermelho,ESPN
 2014-0266,Paços de Ferreira,Fábio Cardoso,18,,amarelo,ESPN
 2014-0266,Arouca,Diego Galo,24,,amarelo,ESPN
 2014-0266,Paços de Ferreira,Andrézinho,74,,amarelo,ESPN
@@ -12667,7 +12667,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0271,Vitória de Guimarães,Josué,45,4,amarelo,ESPN
 2014-0271,Vitória de Guimarães,André André,46,,amarelo,ESPN
 2014-0271,Vitória de Guimarães,Moreno,52,,amarelo,ESPN
-2014-0272,Gil Vicente,Cadu,37,,amarelo,ESPN
+2014-0272,Gil Vicente,Cadú,37,,amarelo,ESPN
 2014-0272,Gil Vicente,Markus Berger,70,,amarelo,ESPN
 2014-0272,Benfica,Jardel,79,,amarelo,ESPN
 2014-0272,Benfica,Eliseu,87,,amarelo,ESPN
@@ -12724,7 +12724,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0286,Vitória de Setúbal,Paulo Tavares,52,,amarelo,ESPN
 2014-0286,Vitória de Setúbal,Pedro Queirós,78,,amarelo,ESPN
 2014-0286,Moreirense,Bolívia,86,,amarelo,ESPN
-2014-0287,Gil Vicente,Cadu,11,,amarelo,ESPN
+2014-0287,Gil Vicente,Cadú,11,,amarelo,ESPN
 2014-0287,Porto,Casemiro,25,,amarelo,ESPN
 2014-0287,Porto,Alex Sandro,45,,amarelo,ESPN
 2014-0287,Gil Vicente,Evaldo,55,,amarelo,ESPN
@@ -12761,7 +12761,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0293,Penafiel,Pedro Ribeiro,59,,amarelo,ESPN
 2014-0293,Penafiel,Romeu Ribeiro,70,,amarelo,ESPN
 2014-0293,Gil Vicente,Markus Berger,79,,amarelo,ESPN
-2014-0293,Gil Vicente,Joao Vilela,83,,amarelo,ESPN
+2014-0293,Gil Vicente,João Vilela,83,,amarelo,ESPN
 2014-0293,Gil Vicente,Simy,86,,amarelo,ESPN
 2014-0294,Sporting,Tobias Figueiredo,12,,amarelo,ESPN
 2014-0294,Braga,Luiz Carlos,23,,amarelo,ESPN
@@ -12820,7 +12820,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0304,Gil Vicente,Gabriel Moura,75,,vermelho,ESPN
 2014-0304,Gil Vicente,Markus Berger,78,,amarelo,ESPN
 2014-0304,Gil Vicente,Markus Berger,78,,vermelho,ESPN
-2014-0304,Gil Vicente,Cadu,90,3,amarelo,ESPN
+2014-0304,Gil Vicente,Cadú,90,3,amarelo,ESPN
 2014-0304,Belenenses,Pelé ,90,3,amarelo,ESPN
 2014-0305,Paços de Ferreira,Andrézinho,11,,amarelo,ESPN
 2014-0305,Nacional da Madeira,João Aurélio,60,,amarelo,ESPN
@@ -26163,7 +26163,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0027,Gil Vicente,Pedro Tiba,26,,amarelo,ESPN
 2023-0027,Gil Vicente,Zé Carlos,53,,amarelo,ESPN
 2023-0028,Vitória de Guimarães,Tiago Silva,17,,amarelo,ESPN
-2023-0028,Vitória de Guimarães,Joao Mendes,19,,vermelho,ESPN
+2023-0028,Vitória de Guimarães,João Mendes,19,,vermelho,ESPN
 2023-0028,Benfica,Alexander Bah,31,,amarelo,ESPN
 2023-0028,Vitória de Guimarães,Jota Silva,40,,amarelo,ESPN
 2023-0028,Benfica,Nicolás Otamendi,60,,amarelo,ESPN
@@ -26279,7 +26279,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0046,Arouca,Nino Galovic,64,,amarelo,ESPN
 2023-0046,Arouca,Rafa Mújica,77,,vermelho,ESPN
 2023-0046,Arouca,,90,5,vermelho,ESPN
-2023-0047,Vitória de Guimarães,Joao Mendes,36,,amarelo,ESPN
+2023-0047,Vitória de Guimarães,João Mendes,36,,amarelo,ESPN
 2023-0047,Casa Pia,Gaizka Larrazabal,57,,amarelo,ESPN
 2023-0047,Vitória de Guimarães,Manu Silva,63,,amarelo,ESPN
 2023-0047,Casa Pia,Vasco Fernandes,80,,amarelo,ESPN
@@ -26379,7 +26379,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0061,Moreirense,Madson,83,,amarelo,ESPN
 2023-0061,Moreirense,Wallison Luiz,85,,amarelo,ESPN
 2023-0062,Estoril,Volnei Feltes,11,,amarelo,ESPN
-2023-0062,Vitória de Guimarães,Joao Mendes,28,,amarelo,ESPN
+2023-0062,Vitória de Guimarães,João Mendes,28,,amarelo,ESPN
 2023-0062,Estoril,Jordan Holsgrove,40,,vermelho,ESPN
 2023-0062,Vitória de Guimarães,Manu Silva,53,,amarelo,ESPN
 2023-0062,Estoril,Mateus Fernandes,53,,amarelo,ESPN
@@ -27295,10 +27295,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0239,Porto,Evanilson,88,,amarelo,ESPN
 2023-0239,Porto,Francisco Conceição,89,,vermelho,ESPN
 2023-0239,Estoril,Wagner Pina,89,,amarelo,ESPN
-2023-0239,Porto,Otavio,90,1,amarelo,ESPN
+2023-0239,Porto,Otávio,90,1,amarelo,ESPN
 2023-0239,Porto,Pepe,90,1,amarelo,ESPN
 2023-0239,Estoril,Bernardo Vital,90,3,vermelho,ESPN
-2023-0240,Vitória de Guimarães,Joao Mendes,20,,amarelo,ESPN
+2023-0240,Vitória de Guimarães,João Mendes,20,,amarelo,ESPN
 2023-0240,Moreirense,Alan,35,,amarelo,ESPN
 2023-0240,Vitória de Guimarães,Ricardo Mangas,43,,amarelo,ESPN
 2023-0240,Vitória de Guimarães,Manu Silva,53,,amarelo,ESPN
@@ -27366,7 +27366,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0250,Porto,Joao Victor,62,,amarelo,ESPN
 2023-0250,Vitória de Guimarães,Manu Silva,63,,amarelo,ESPN
 2023-0250,Porto,Pepe,69,,vermelho,ESPN
-2023-0250,Vitória de Guimarães,Joao Mendes,72,,amarelo,ESPN
+2023-0250,Vitória de Guimarães,João Mendes,72,,amarelo,ESPN
 2023-0250,Vitória de Guimarães,Bruno Varela,75,,amarelo,ESPN
 2023-0250,Vitória de Guimarães,Nélson Oliveira,89,,amarelo,ESPN
 2023-0251,Estoril,Joao Basso,72,,amarelo,ESPN
@@ -27374,7 +27374,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0252,Gil Vicente,Maxime Dominguez,49,,amarelo,ESPN
 2023-0252,Gil Vicente,Kiko Pereira,52,,amarelo,ESPN
 2023-0253,Braga,Vítor Carvalho,86,,amarelo,ESPN
-2023-0254,Porto,Otavio,43,,amarelo,ESPN
+2023-0254,Porto,Otávio,43,,amarelo,ESPN
 2023-0254,Porto,Wendell,60,,amarelo,ESPN
 2023-0254,Famalicão,Zaydou Youssef,69,,amarelo,ESPN
 2023-0254,Famalicão,Jhonder Cádiz,83,,amarelo,ESPN
@@ -27587,7 +27587,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0296,Gil Vicente,Tidjany Touré,88,,amarelo,ESPN
 2023-0297,Boavista,Sebastián Pérez,24,,amarelo,ESPN
 2023-0297,Boavista,Pedro Malheiro,40,,amarelo,ESPN
-2023-0297,Porto,Otavio,45,1,amarelo,ESPN
+2023-0297,Porto,Otávio,45,1,amarelo,ESPN
 2023-0297,Boavista,Bruno Lourenco,45,3,amarelo,ESPN
 2023-0297,Boavista,Salvador,49,,amarelo,ESPN
 2023-0297,Boavista,Luís Santos,56,,amarelo,ESPN
@@ -27804,7 +27804,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2024-0032,Sporting,Geny Catamo,28,,amarelo,ESPN
 2024-0032,Porto,Alan Varela,30,,amarelo,ESPN
 2024-0032,Porto,Nico González,54,,amarelo,ESPN
-2024-0032,Porto,Otavio,69,,amarelo,ESPN
+2024-0032,Porto,Otávio,69,,amarelo,ESPN
 2024-0032,Porto,Danny Namaso,70,,amarelo,ESPN
 2024-0032,Porto,Stephen Eustáquio,90,2,amarelo,ESPN
 2024-0033,Gil Vicente,Sandro Cruz,42,,amarelo,ESPN
@@ -27903,7 +27903,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2024-0049,Estrela da Amadora,Danilo Veiga,64,,amarelo,ESPN
 2024-0049,Estrela da Amadora,Igor Jesus,79,,amarelo,ESPN
 2024-0050,Porto,Samu Aghehowa,26,,amarelo,ESPN
-2024-0050,Vitória de Guimarães,Joao Mendes,27,,amarelo,ESPN
+2024-0050,Vitória de Guimarães,João Mendes,27,,amarelo,ESPN
 2024-0050,Vitória de Guimarães,Bruno Varela,37,,amarelo,ESPN
 2024-0050,Vitória de Guimarães,Tiago Silva,37,,amarelo,ESPN
 2024-0050,Porto,Alan Varela,44,,amarelo,ESPN
@@ -28205,7 +28205,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2024-0105,Famalicão,Óscar Aranda,90,,amarelo,ESPN
 2024-0106,Porto,Gonçalo Borges,88,,amarelo,ESPN
 2024-0106,Porto,Vasco Sousa,90,6,amarelo,ESPN
-2024-0106,Porto,Otavio,90,8,amarelo,ESPN
+2024-0106,Porto,Otávio,90,8,amarelo,ESPN
 2024-0107,Gil Vicente,Tidjany Touré,56,,amarelo,ESPN
 2024-0107,Vitória de Guimarães,Manu Silva,63,,amarelo,ESPN
 2024-0107,Gil Vicente,Facundo Cáseres,75,,amarelo,ESPN
@@ -28367,7 +28367,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2024-0139,Porto,Martim Fernandes,41,,amarelo,ESPN
 2024-0139,Porto,Nehuén Pérez,41,,amarelo,ESPN
 2024-0139,Porto,Nico González,45,2,amarelo,ESPN
-2024-0139,Porto,Otavio,61,,amarelo,ESPN
+2024-0139,Porto,Otávio,61,,amarelo,ESPN
 2024-0139,Boavista,Rodrigo Abascal,81,,amarelo,ESPN
 2024-0140,Casa Pia,Gaizka Larrazabal,25,,amarelo,ESPN
 2024-0140,Braga,Robson Bambu,63,,amarelo,ESPN
@@ -28454,7 +28454,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2024-0153,Nacional da Madeira,Gustavo Garcia,45,6,amarelo,ESPN
 2024-0153,Nacional da Madeira,Djibril Soumaré,55,,amarelo,ESPN
 2024-0153,Porto,Stephen Eustáquio,56,,amarelo,ESPN
-2024-0153,Porto,Otavio,78,,amarelo,ESPN
+2024-0153,Porto,Otávio,78,,amarelo,ESPN
 2024-0153,Porto,Fabio Vieira,82,,amarelo,ESPN
 2024-0153,Porto,Nehuén Pérez,83,,amarelo,ESPN
 2024-0153,Porto,Gonçalo Borges,83,,amarelo,ESPN
@@ -28475,7 +28475,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2024-0158,Braga,Gabri Martínez,79,,amarelo,ESPN
 2024-0158,Estrela da Amadora,Leonel Bucca,84,,amarelo,ESPN
 2024-0158,Estrela da Amadora,Nilton,87,,amarelo,ESPN
-2024-0158,Estrela da Amadora,Manu,90,2,amarelo,ESPN
+2024-0158,Estrela da Amadora,Manú,90,2,amarelo,ESPN
 2024-0159,Porto,Fabio Vieira,24,,amarelo,ESPN
 2024-0159,Gil Vicente,Zé Carlos,25,,amarelo,ESPN
 2024-0159,Gil Vicente,Facundo Cáseres,27,,amarelo,ESPN
@@ -28589,7 +28589,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2024-0179,Moreirense,Pedro Santos,43,,amarelo,ESPN
 2024-0179,Braga,Ricardo Horta,90,5,amarelo,ESPN
 2024-0179,Moreirense,Jóbson Maracás,90,5,amarelo,ESPN
-2024-0180,Porto,Otavio,49,,amarelo,ESPN
+2024-0180,Porto,Otávio,49,,amarelo,ESPN
 2024-0180,Porto,Stephen Eustáquio,53,,amarelo,ESPN
 2024-0180,Porto,,55,,amarelo,ESPN
 2024-0180,Rio Ave,Martim Neto,61,,amarelo,ESPN
@@ -28756,7 +28756,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2024-0210,Casa Pia,Max Svensson,52,,amarelo,ESPN
 2024-0210,Casa Pia,Duplexe Tchamba,60,,amarelo,ESPN
 2024-0210,Casa Pia,Joao Goulart,73,,amarelo,ESPN
-2024-0210,Vitória de Guimarães,Joao Mendes,78,,amarelo,ESPN
+2024-0210,Vitória de Guimarães,João Mendes,78,,amarelo,ESPN
 2024-0210,Vitória de Guimarães,Nuno Santos,79,,amarelo,ESPN
 2024-0210,Casa Pia,Patrick Sequeira,79,,amarelo,ESPN
 2024-0210,Casa Pia,José Fonte,90,7,amarelo,ESPN
@@ -28804,7 +28804,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2024-0219,Porto,Martim Fernandes,15,,amarelo,ESPN
 2024-0219,Braga,João Moutinho,88,,amarelo,ESPN
 2024-0219,Braga,Tiago Sá,90,,vermelho,ESPN
-2024-0219,Porto,Otavio,90,1,amarelo,ESPN
+2024-0219,Porto,Otávio,90,1,amarelo,ESPN
 2024-0219,Braga,Chissumba,90,2,amarelo,ESPN
 2024-0220,Farense,Tomás Ribeiro,42,,amarelo,ESPN
 2024-0220,Estoril,André Lacximicant,85,,amarelo,ESPN
@@ -28979,7 +28979,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2024-0252,Sporting,Jerry St. Juste,90,6,amarelo,ESPN
 2024-0253,Vitória de Guimarães,Telmo Arcanjo,8,,amarelo,ESPN
 2024-0253,Vitória de Guimarães,Toni Borevkovic,10,,amarelo,ESPN
-2024-0253,Vitória de Guimarães,Joao Mendes,39,,amarelo,ESPN
+2024-0253,Vitória de Guimarães,João Mendes,39,,amarelo,ESPN
 2024-0253,Vitória de Guimarães,Vando Félix,46,,amarelo,ESPN
 2024-0253,Vitória de Guimarães,Tomás Händel,61,,amarelo,ESPN
 2024-0253,Vitória de Guimarães,Gustavo da Silva,78,,amarelo,ESPN
@@ -29296,7 +29296,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2024-0305,Nacional da Madeira,Gustavo Garcia,90,1,amarelo,ESPN
 2024-0306,Vitória de Guimarães,Toni Borevkovic,8,,amarelo,ESPN
 2024-0306,Sporting,Zeno Debast,10,,amarelo,ESPN
-2024-0306,Vitória de Guimarães,Joao Mendes,17,,amarelo,ESPN
+2024-0306,Vitória de Guimarães,João Mendes,17,,amarelo,ESPN
 2024-0306,Vitória de Guimarães,Nélson Oliveira,45,2,amarelo,ESPN
 2024-0306,Sporting,Geny Catamo,57,,amarelo,ESPN
 2024-0306,Vitória de Guimarães,Telmo Arcanjo,71,,amarelo,ESPN

@@ -10,8 +10,10 @@ Fontes (cada uma numa pasta de data/coleta/por-1/):
          lista de campeões (portchamp.html) e de artilheiros (porttops.html).
   wiki   Wikipédia em inglês: artigo de cada temporada (tabela final, punições), lista de campeões.
   espn   ESPN (liga por.1): hora, estádio, público, gols e cartões com minuto, nas temporadas que ela cobre.
+  fichas ogol: ficha dos jogos sem autor (lista do importador, fichas_pendentes.json).
+  tm     transfermarkt: ficha dos jogos que seguem sem autor (lista do importador, tm_pendentes.json; PT-019).
 
-Uso: python coleta/por-1/baixar.py ogol esd fd rsssf wiki espn
+Uso: python coleta/por-1/baixar.py ogol esd fd rsssf wiki espn (depois do importador: fichas tm)
 """
 from __future__ import annotations
 
@@ -149,6 +151,15 @@ def fichas() -> None:
     for oid in json.loads(arq.read_text(encoding="utf-8")):
         d = pegar(f"https://www.ogol.com.br/jogo.php?id={oid}", CACHE / "ogol-por-1" / "fichas" / f"{oid}.html", espera=2.0)
         print(f"ficha ogol {oid}: {len(d or b'')} bytes", flush=True)
+
+
+def tm() -> None:
+    """Ficha do transfermarkt dos jogos que seguem sem autor (PT-019), listados pelo importador em
+    data/coleta/por-1/tm_pendentes.json. Calendário e fichas em data/cache/tm-por-1/."""
+    import transfermarkt
+    arq = DADOS / "tm_pendentes.json"
+    if arq.exists():
+        transfermarkt.baixar(json.loads(arq.read_text(encoding="utf-8")), CACHE / "tm-por-1", "PO1", pegar)
 
 
 if __name__ == "__main__":

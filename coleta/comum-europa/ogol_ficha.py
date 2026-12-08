@@ -20,10 +20,8 @@ def gols(texto: str) -> list[tuple]:
         if not m:
             continue
         for nome, tempo in re.findall(r'<a [^>]*>([^<]+)</a>\s*<span class="time">([^<]*)</span>', m.group(1)):
-            for t in re.split(r",\s*", tempo.strip()):   # o mesmo jogador com mais de um gol: "12', 45'"
-                mm = re.match(r"(\d+)(?:\+(\d+))?'?\s*(\(.*?\))?", t.strip())
-                if not mm:
-                    continue
+            # o mesmo jogador com mais de um gol: "12', 45'" ou "44' 69'" (sem vírgula; PT-019: 2001/02 perdia esses gols)
+            for mm in re.finditer(r"(\d+)(?:\+(\d+))?'?\s*(\([^)]*\))?", tempo):
                 marca = (mm.group(3) or "").lower()
                 tipo = "contra" if "g.c" in marca else "penalti" if "g.p" in marca or "pen" in marca else "normal"
                 res.append((lado, html.unescape(nome).strip(), int(mm.group(1)), int(mm.group(2)) if mm.group(2) else None, tipo))

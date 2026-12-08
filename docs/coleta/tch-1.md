@@ -4,11 +4,12 @@ Gerado por `python coleta/tch-1/importar.py`. Pacote em `data/coleta/tch-1/pacot
 
 **Edições:** 68, de 1925 a 1992/93, com a liga do Protetorado (1938/39-1943/44). O outono de 1948 é edição não oficial.
 
-**Total:** 11792 jogos, 39183 gols, 66 clubes. Sem datas, rodadas, autores dos gols e cartões (só a matriz de resultados).
+**Total:** 11792 jogos, 39183 gols, 66 clubes. Sem datas, rodadas, autores dos gols e cartões (só a matriz de resultados); artilheiro de cada temporada pela Wikipédia tcheca.
 
 **Fontes:**
 - Wikipédia (en): matriz de resultados de cada temporada (base dos jogos), tabela final (ordem oficial, punições);
-- RSSSF: tabelas finais (tsjslhist.html, casadas pela posição com as da Wikipédia), lista de campeões, final de 1945/46.
+- RSSSF: tabelas finais (tsjslhist.html, casadas pelos números com as da Wikipédia), lista de campeões, final de 1945/46;
+- Wikipédia (cs): artigo da liga, seção "Nejlepší střelci" (artilheiro e gols de cada temporada; não traz o outono de 1948).
 
 **Desempate:** o critério calculado que reproduz a ordem oficial (confronto direto em 21, saldo em 41, média de gols em 7).
 
@@ -123,7 +124,7 @@ Gerado por `python coleta/tch-1/importar.py`. Pacote em `data/coleta/tch-1/pacot
 
 ### 1932/33
 
-- sem ocorrências
+- artilheiro Gejza Kocsis por dois clubes na temporada (Teplitzer FK / Bohemians Praha, Wikipédia tcheca): fica sem clube
 
 ### 1933/34
 

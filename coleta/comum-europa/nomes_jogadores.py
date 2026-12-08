@@ -4,8 +4,15 @@
 Os casos mais frequentes estão aqui, mais os da varredura de 24/11/2026 (o mesmo jogador com o nome de documento e o
 nome de jogo no mesmo clube e temporada). Os outros nomes de 3 palavras ou mais (cerca de 2 mil, quase todos nomes de
 verdade, como "Kevin De Bruyne") não têm referência para conferir um a um: a ESPN não dá o código do jogador.
+
+unificar() (revisão RC4-015): no mesmo clube, os nomes que só diferem por acento, hífen ou maiúscula (fontes diferentes)
+ficam com uma grafia só, a de mais letras acentuadas; DOIS_JOGADORES guarda as exceções (Pepe e Pepê no Porto).
 """
 from __future__ import annotations
+
+import re
+import unicodedata
+from collections import Counter, defaultdict
 
 
 # nome de jogador da ESPN em formato de documento (sobrenomes na frente) -> nome de jogo. Aplicado ao gravar o pacote
@@ -29,7 +36,7 @@ NOMES_JOGADORES = {
     "Mendez Ruben Navarro": "Rubén Navarro", "Mocelin Magno": "Magno Mocelin", "Alsocer Raul Molina": "Raúl Molina",
     "Bortolini Pimentel Savio": "Sávio", "Fernandez Manuel Gutierrez Victor": "Víctor Fernández", "Víctor -": "Víctor Fernández",
     "Ballesta Salva": "Salva Ballesta", "Salvador Ballesta Vialcho": "Salva Ballesta",
-    "Goncalves da Silva Ailton": "Ailton", "Silva do Nascimento Andre Luiz": "André Luiz", "Jeronimo Baretto Cacau": "Cacau",
+    "Goncalves da Silva Ailton": "Aílton", "Silva do Nascimento Andre Luiz": "André Luiz", "Jeronimo Baretto Cacau": "Cacau",
     "Eugen Anghel Ewerthon": "Ewerthon", "Duran Fernando Sanz": "Fernando Sanz", "Sanchez Alex Fernandez": "Álex Fernández",
     "Rodrigues Dos Santos Cristiano": "Cristiano", "Francisco Munoz Xisco": "Xisco",
     # Alemão (revisão DE-009: revisao/DE/nomes_espn.txt)
@@ -74,8 +81,43 @@ NOMES_JOGADORES = {
     'Stefan Kiessling': 'Stefan Kießling',
     'Stefan Kießling (artilheiro 2012': 'Stefan Kießling',
     '13)': 'Stefan Kießling',
+    # DE-009: o Léandro do Dortmund (2001-2004), irmão do Dedê (Wikipédia alemã "Leandro de Deus Santos"); o "Camara Do
+    # Amaralo Leandro" de 15/03/2003 fica como está (não deu para conferir se é o mesmo)
+    'De Deus Santos Leandro': 'Leandro',
+    # RC4-015: grafias erradas de uma fonte (a regra de acentos abaixo escolheria a errada)
+    'Frëdëric Da Rocha': 'Frédéric Da Rocha', 'Gõrts': 'Görts', 'WIndhausen': 'Windhausen',
+    'Marco Van Hoogdalem': 'Marco van Hoogdalem',
 }
+
+# RC4-015: no mesmo clube, nomes iguais a menos de acento, hífen ou maiúscula são o mesmo jogador em fontes diferentes
+# (ESPN sem acento, ogol e RSSSF com): fica a grafia com mais letras acentuadas e, no empate, a mais usada. Exceções:
+# dois jogadores diferentes com o nome quase igual no mesmo clube (clube, nome sem acento)
+DOIS_JOGADORES = {("Porto", "pepe"), ("Hamburgo", "scholl")}   # Pepe e Pepê; Schöll (1968) e Scholl (1994)
 
 
 def nome_jogador(nome: str | None) -> str | None:
     return NOMES_JOGADORES.get(nome, nome) if nome else nome
+
+
+def _sem_acento(nome: str) -> str:
+    s = unicodedata.normalize("NFKD", nome.replace("ß", "ss")).encode("ascii", "ignore").decode().lower()
+    return " ".join(s.replace("-", " ").split())
+
+
+def unificar(tabelas: dict) -> dict[tuple, str]:
+    """(clube, nome) -> grafia única do jogador no clube, pelos gols, cartões e artilheiros do pacote (RC4-015)."""
+    grupos: dict[tuple, Counter] = defaultdict(Counter)
+    for t in ("gols", "cartoes", "artilheiros"):
+        for l in tabelas.get(t) or []:
+            j = nome_jogador(l.get("jogador"))
+            if j and l.get("clube"):
+                grupos[(l["clube"], _sem_acento(j))][j] += 1
+    troca = {}
+    for (clube, chave), cont in grupos.items():
+        if len(cont) < 2 or (clube, chave) in DOIS_JOGADORES:
+            continue
+        # mais acentos; depois sem defeito de digitação (inicial minúscula, "CIncala"); depois a mais usada
+        alvo = max(cont, key=lambda n: (sum(not c.isascii() for c in n), -(n[:1].islower() + len(re.findall(r"[A-Z]{2}[a-z]", n))),
+                                        cont[n], n))
+        troca.update({(clube, n): alvo for n in cont if n != alvo})
+    return troca

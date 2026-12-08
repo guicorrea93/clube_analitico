@@ -83,7 +83,7 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 | 1990/91 | 16 | 240 | 578 | 0 / 2 | Zagłębie Lubin | — |
 | 1991/92 | 18 | 306 | 678 | 0 / 2 | Lech Poznań | — |
 | 1992/93 | 18 | 304 | 792 | 0 / 2 | Lech Poznań | — |
-| 1993/94 | 18 | 306 | 716 | 0 / 1 | Legia Varsóvia | Legia Varsóvia -3 pontos; ŁKS Łódź -3 pontos; Wisła Cracóvia -3 pontos |
+| 1993/94 | 18 | 306 | 716 | 0 / 2 | Legia Varsóvia | Legia Varsóvia -3 pontos; ŁKS Łódź -3 pontos; Wisła Cracóvia -3 pontos |
 | 1994/95 | 18 | 306 | 735 | 0 / 2 | Legia Varsóvia | — |
 | 1995/96 | 18 | 306 | 775 | 1 / 1 | Widzew Łódź | — |
 | 1996/97 | 18 | 306 | 764 | 2 / 0 | Widzew Łódź | — |
@@ -169,21 +169,30 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - tabela da RSSSF x jogos — Czarni Lwów tabela [26, 11, 2, 13, 45, 50, 24] jogos [26, 10, 4, 12, 45, 50, 24] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — TKS Toruń tabela [26, 10, 4, 12, 56, 86, 24] jogos [26, 11, 2, 13, 56, 86, 24]
 - os jogos da matriz não fecham com as tabelas publicadas, que concordam entre si, em 1 clubes: a classificação final fica com os números publicados (observação na linha)
+- 90minut: "Toruński KS" casado com TKS Toruń pelos jogos (24 placares iguais)
+- 90minut: "1.FC Katowice" casado com 1. FC Kattowitz pelos jogos (24 placares iguais)
+- 90minut: 177 de 182 jogos casados (data, hora e público); 177 datas do 90minut
 
 ### 1928
 
 - tabela da RSSSF x jogos — Warta Poznań tabela [28, 16, 8, 4, 83, 39, 40] jogos [28, 16, 8, 4, 63, 39, 40] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — ŁKS Łódź tabela [28, 10, 5, 13, 55, 57, 25] jogos [28, 10, 5, 13, 58, 57, 25] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — Ruch Chorzów tabela [28, 10, 5, 13, 43, 84, 25] jogos [28, 10, 5, 13, 43, 54, 25] (a tabela da Wikipédia fecha com os jogos)
+- 90minut: "1.FC Katowice" casado com 1. FC Kattowitz pelos jogos (26 placares iguais)
+- 90minut: "Toruński KS" casado com TKS Toruń pelos jogos (26 placares iguais)
+- 90minut: 204 de 210 jogos casados (data, hora e público); 204 datas do 90minut
 
 ### 1929
 
 - tabela da RSSSF x jogos — Garbarnia Cracóvia tabela [24, 13, 6, 5, 62, 43, 33] jogos [24, 13, 6, 5, 62, 43, 32] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — Cracovia tabela [24, 10, 8, 6, 50, 35, 28] jogos [24, 10, 8, 6, 60, 35, 28] (a tabela da Wikipédia fecha com os jogos)
+- 90minut: "1.FC Katowice" casado com 1. FC Kattowitz pelos jogos (24 placares iguais)
+- 90minut: 154 de 156 jogos casados (data, hora e público); 154 datas do 90minut
 
 ### 1930
 
 - tabela da RSSSF x jogos — Wisła Cracóvia tabela [22, 14, 4, 4, 52, 34, 32] jogos [22, 14, 4, 4, 53, 34, 32] (a tabela da Wikipédia fecha com os jogos)
+- 90minut: 126 de 132 jogos casados (data, hora e público); 126 datas do 90minut
 
 ### 1931
 
@@ -193,10 +202,12 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - tabela da RSSSF x jogos — Pogoń Lwów tabela [22, 11, 6, 5, 47, 33, 29] jogos [22, 11, 6, 5, 47, 33, 28] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — ŁKS Łódź tabela [22, 10, 4, 8, 48, 35, 24] jogos [22, 10, 4, 8, 48, 38, 24] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — Cracovia tabela [22, 6, 6, 10, 32, 52, 18] jogos [22, 6, 6, 10, 33, 52, 18] (a tabela da Wikipédia fecha com os jogos)
+- 90minut: 132 de 132 jogos casados (data, hora e público); 132 datas do 90minut
 
 ### 1932
 
-- sem ocorrências
+- 90minut: "WKS 22pp Siedlce" casado com Strzelec Siedlce pelos jogos (22 placares iguais)
+- 90minut: 132 de 132 jogos casados (data, hora e público); 132 datas do 90minut
 
 ### 1933
 
@@ -204,6 +215,8 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - tabela (Grupo Leste) da RSSSF x jogos — Pogoń Lwów tabela [10, 6, 3, 1, 19, 4, 15] jogos [10, 6, 3, 1, 19, 14, 15] (a tabela da Wikipédia fecha com os jogos)
 - tabela (Grupo Leste) da RSSSF x jogos — Strzelec Siedlce tabela [10, 1, 1, 8, 15, 20, 3] jogos [10, 1, 1, 8, 15, 29, 3] (a tabela da Wikipédia fecha com os jogos)
 - tabela (Grupo Oeste) da RSSSF x jogos — Warta Poznań tabela [10, 3, 0, 7, 15, 18, 6] jogos [10, 3, 0, 7, 15, 16, 6] (a tabela da Wikipédia fecha com os jogos)
+- 90minut: "22 Strzelec Siedlce" casado com Strzelec Siedlce pelos jogos (20 placares iguais)
+- 90minut: 119 de 120 jogos casados (data, hora e público); 119 datas do 90minut
 
 ### 1934
 
@@ -215,6 +228,8 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - tabela da RSSSF x jogos — ŁKS Łódź tabela [22, 10, 1, 10, 31, 45, 21] jogos [22, 10, 1, 11, 31, 40, 21]
 - tabela da RSSSF x jogos — Warszawianka tabela [22, 8, 1, 13, 26, 33, 17] jogos [22, 8, 1, 13, 26, 53, 17]
 - os jogos da matriz não fecham com as tabelas publicadas, que concordam entre si, em 1 clubes: a classificação final fica com os números publicados (observação na linha)
+- 90minut: "22 Strzelec Siedlce" casado com Strzelec Siedlce pelos jogos (22 placares iguais)
+- 90minut: 127 de 132 jogos casados (data, hora e público); 127 datas do 90minut
 
 ### 1935
 
@@ -228,11 +243,13 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - tabela da RSSSF x jogos — Polonia Varsóvia tabela [20, 3, 2, 15, 15, 57, 8] jogos [20, 3, 2, 15, 18, 57, 8]
 - os jogos da matriz não fecham com as tabelas publicadas, que concordam entre si, em 4 clubes: a classificação final fica com os números publicados (observação na linha)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (media) difere em 5 posições (ex.: ['Pogoń Lwów', 'Warta Poznań'])
+- 90minut: 109 de 110 jogos casados (data, hora e público); 109 datas do 90minut
 
 ### 1936
 
 - tabela da RSSSF x jogos — Śląsk Świętochłowice tabela [18, 4, 3, 11, 31, 40, 11] jogos [18, 4, 3, 11, 21, 40, 11] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — Legia Varsóvia tabela [18, 3, 2, 13, 34, 46, 8] jogos [18, 3, 2, 13, 24, 46, 8] (a tabela da Wikipédia fecha com os jogos)
+- 90minut: 90 de 90 jogos casados (data, hora e público); 90 datas do 90minut
 
 ### 1937
 
@@ -245,12 +262,14 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - tabela da RSSSF x jogos — Pogoń Lwów tabela [18, 6, 3, 7, 19, 23, 15] jogos [16, 6, 3, 7, 19, 23, 15] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — Warszawianka tabela [18, 6, 2, 8, 28, 44, 14] jogos [16, 6, 2, 8, 28, 44, 14] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — ŁKS Łódź tabela [18, 5, 2, 9, 30, 39, 12] jogos [16, 5, 2, 9, 30, 39, 12] (a tabela da Wikipédia fecha com os jogos)
+- 90minut: 70 de 72 jogos casados (data, hora e público); 70 datas do 90minut; nomes sem cadastro: Dąb Katowice
 
 ### 1938
 
 - tabela da Wikipédia x jogos — Polonia Varsóvia tabela [18, 9, 1, 8, 40, 35, 19] jogos [18, 9, 1, 8, 40, 38, 19]
 - tabela da RSSSF x jogos — Polonia Varsóvia tabela [18, 9, 1, 8, 40, 35, 19] jogos [18, 9, 1, 8, 40, 38, 19]
 - os jogos da matriz não fecham com as tabelas publicadas, que concordam entre si, em 1 clubes: a classificação final fica com os números publicados (observação na linha)
+- 90minut: 90 de 90 jogos casados (data, hora e público); 90 datas do 90minut
 
 ### 1946
 
@@ -264,25 +283,50 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 
 ### 1948
 
-- sem ocorrências
+- 90minut: "ZZK Poznań" casado com Lech Poznań pelos jogos (24 placares iguais)
+- 90minut: "Rymer-19 Rybnik" casado com Rymer Rybnik pelos jogos (24 placares iguais)
+- 90minut: 180 de 183 jogos casados (data, hora e público); 180 datas do 90minut
 
 ### 1949
 
 - tabela da Wikipédia x jogos — ŁKS Łódź tabela [22, 8, 6, 8, 43, 48, 22] jogos [22, 8, 6, 8, 49, 48, 22]
 - tabela da RSSSF x jogos — ŁKS Łódź tabela [22, 8, 6, 8, 43, 48, 22] jogos [22, 8, 6, 8, 49, 48, 22]
 - os jogos da matriz não fecham com as tabelas publicadas, que concordam entre si, em 1 clubes: a classificação final fica com os números publicados (observação na linha)
+- 90minut: "ŁKS-Włókniarz Łódź" casado com ŁKS Łódź pelos jogos (18 placares iguais)
+- 90minut: "Gwardia-Wisła Kraków" casado com Wisła Cracóvia pelos jogos (18 placares iguais)
+- 90minut: "Kolejarz Warszawa" casado com Polonia Varsóvia pelos jogos (18 placares iguais)
+- 90minut: 132 de 132 jogos casados (data, hora e público); 132 datas do 90minut
 
 ### 1950
 
 - Lech Poznań x Ruch Chorzów: fica 1-3 (RSSSF); a matriz da Wikipédia dá 1-2, que fecha pior com as tabelas
+- 90minut: "Kolejarz Warszawa" casado com Polonia Varsóvia pelos jogos (12 placares iguais)
+- 90minut: "Budowlani Chorzów" casado com AKS Chorzów pelos jogos (12 placares iguais)
+- 90minut: "Związkowiec Kraków" casado com Garbarnia Cracóvia pelos jogos (12 placares iguais)
+- 90minut: "Ogniwo Kraków" casado com Cracovia pelos jogos (12 placares iguais)
+- 90minut: "Związkowiec Poznań" casado com Warta Poznań pelos jogos (12 placares iguais)
+- 90minut: "ŁKS-Włókniarz Łódź" casado com ŁKS Łódź pelos jogos (12 placares iguais)
+- 90minut: 130 de 132 jogos casados (data, hora e público); 130 datas do 90minut
 
 ### 1951
 
-- sem ocorrências
+- 90minut: "Ogniwo Kraków" casado com Cracovia pelos jogos (12 placares iguais)
+- 90minut: "Włókniarz Łódź" casado com ŁKS Łódź pelos jogos (12 placares iguais)
+- 90minut: "Gwardia Szczecin" casado com Arkonia Szczecin pelos jogos (12 placares iguais)
+- 90minut: "Włókniarz Kraków" casado com Garbarnia Cracóvia pelos jogos (12 placares iguais)
+- 90minut: "Budowlani Chorzów" casado com AKS Chorzów pelos jogos (12 placares iguais)
+- 90minut: "Kolejarz Warszawa" casado com Polonia Varsóvia pelos jogos (12 placares iguais)
+- 90minut: 132 de 132 jogos casados (data, hora e público); 132 datas do 90minut
 
 ### 1952
 
-- sem ocorrências
+- 90minut: "OWKS Kraków" casado com Wawel Cracóvia pelos jogos (8 placares iguais)
+- 90minut: "Włókniarz Łódź" casado com ŁKS Łódź pelos jogos (8 placares iguais)
+- 90minut: "Ogniwo Kraków" casado com Cracovia pelos jogos (4 placares iguais)
+- 90minut: "Budowlani Gdańsk" casado com Lechia Gdańsk pelos jogos (4 placares iguais)
+- 90minut: "Kolejarz Warszawa" casado com Polonia Varsóvia pelos jogos (4 placares iguais)
+- 90minut: "Budowlani Chorzów" casado com AKS Chorzów pelos jogos (4 placares iguais)
+- 90minut: 60 de 62 jogos casados (data, hora e público); 60 datas do 90minut
 
 ### 1953
 
@@ -291,53 +335,74 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - tabela da RSSSF x jogos — Polonia Bytom tabela [22, 10, 3, 9, 33, 29, 23] jogos [22, 10, 3, 9, 33, 28, 23]
 - tabela da RSSSF x jogos — Lechia Gdańsk tabela [22, 2, 8, 12, 21, 35, 12] jogos [22, 2, 8, 12, 20, 35, 12]
 - os jogos da matriz não fecham com as tabelas publicadas, que concordam entre si, em 2 clubes: a classificação final fica com os números publicados (observação na linha)
+- 90minut: "Budowlani Gdańsk" casado com Lechia Gdańsk pelos jogos (14 placares iguais)
+- 90minut: "Ogniwo Kraków" casado com Cracovia pelos jogos (14 placares iguais)
+- 90minut: "Budowlani Opole" casado com Odra Opole pelos jogos (14 placares iguais)
+- 90minut: "Budowlani Chorzów" casado com AKS Chorzów pelos jogos (14 placares iguais)
+- 90minut: "OWKS Kraków" casado com Wawel Cracóvia pelos jogos (14 placares iguais)
+- 90minut: 132 de 132 jogos casados (data, hora e público); 132 datas do 90minut
 
 ### 1954
 
-- sem ocorrências
+- 90minut: "Ogniwo Kraków" casado com Cracovia pelos jogos (14 placares iguais)
+- 90minut: "Włókniarz Łódź" casado com ŁKS Łódź pelos jogos (14 placares iguais)
+- 90minut: "Gwardia Bydgoszcz" casado com Polonia Bydgoszcz pelos jogos (14 placares iguais)
+- 90minut: "Budowlani Chorzów" casado com AKS Chorzów pelos jogos (14 placares iguais)
+- 90minut: 110 de 110 jogos casados (data, hora e público); 110 datas do 90minut
 
 ### 1955
 
-- sem ocorrências
+- 90minut: "Włókniarz Łódź" casado com ŁKS Łódź pelos jogos (18 placares iguais)
+- 90minut: "Gwardia Bydgoszcz" casado com Polonia Bydgoszcz pelos jogos (18 placares iguais)
+- 90minut: "Sparta Bytom" casado com Polonia Bytom pelos jogos (18 placares iguais)
+- 90minut: 132 de 132 jogos casados (data, hora e público); 132 datas do 90minut
 
 ### 1956
 
 - tabela da Wikipédia x jogos — Zagłębie Sosnowiec tabela [22, 6, 5, 11, 35, 43, 17] jogos [22, 6, 5, 11, 32, 43, 17]
 - tabela da RSSSF x jogos — Zagłębie Sosnowiec tabela [22, 6, 5, 11, 35, 43, 17] jogos [22, 6, 5, 11, 32, 43, 17]
 - os jogos da matriz não fecham com as tabelas publicadas, que concordam entre si, em 1 clubes: a classificação final fica com os números publicados (observação na linha)
+- 90minut: "Budowlani Opole" casado com Odra Opole pelos jogos (22 placares iguais)
+- 90minut: 132 de 132 jogos casados (data, hora e público); 132 datas do 90minut
 
 ### 1957
 
 - tabela da Wikipédia x jogos — Zagłębie Sosnowiec tabela [22, 5, 10, 7, 38, 45, 20] jogos [22, 5, 10, 7, 28, 45, 20]
 - tabela da RSSSF x jogos — Zagłębie Sosnowiec tabela [22, 5, 10, 7, 38, 45, 20] jogos [22, 5, 10, 7, 28, 45, 20]
 - os jogos da matriz não fecham com as tabelas publicadas, que concordam entre si, em 1 clubes: a classificação final fica com os números publicados (observação na linha)
+- 90minut: "Budowlani Opole" casado com Odra Opole pelos jogos (22 placares iguais)
+- 90minut: 132 de 132 jogos casados (data, hora e público); 132 datas do 90minut
 
 ### 1958
 
 - tabela da Wikipédia x jogos — Wisła Cracóvia tabela [23, 8, 4, 11, 39, 50, 20] jogos [22, 8, 4, 10, 39, 50, 20]
 - tabela da RSSSF x jogos — Wisła Cracóvia tabela [22, 8, 4, 11, 39, 50, 20] jogos [22, 8, 4, 10, 39, 50, 20]
+- 90minut: "Budowlani Opole" casado com Odra Opole pelos jogos (22 placares iguais)
+- 90minut: 132 de 132 jogos casados (data, hora e público); 132 datas do 90minut
 
 ### 1959
 
-- sem ocorrências
+- 90minut: 132 de 132 jogos casados (data, hora e público); 132 datas do 90minut
 
 ### 1960
 
 - tabela da Wikipédia x jogos — Lechia Gdańsk tabela [22, 7, 4, 11, 25, 35, 18] jogos [22, 7, 4, 11, 29, 35, 18]
 - tabela da RSSSF x jogos — Lechia Gdańsk tabela [22, 7, 4, 11, 25, 35, 18] jogos [22, 7, 4, 11, 29, 35, 18]
 - os jogos da matriz não fecham com as tabelas publicadas, que concordam entre si, em 1 clubes: a classificação final fica com os números publicados (observação na linha)
+- 90minut: 132 de 132 jogos casados (data, hora e público); 132 datas do 90minut
 
 ### 1961
 
 - tabela da RSSSF x jogos — Polonia Bydgoszcz tabela [26, 8, 3, 15, 36, 71, 19] jogos [26, 8, 3, 15, 36, 69, 19] (a tabela da Wikipédia fecha com os jogos)
+- 90minut: 182 de 182 jogos casados (data, hora e público); 182 datas do 90minut
 
 ### 1962
 
-- sem ocorrências
+- 90minut: 84 de 98 jogos casados (data, hora e público); 84 datas do 90minut
 
 ### 1962/63
 
-- sem ocorrências
+- 90minut: 182 de 182 jogos casados (data, hora e público); 35 datas do 90minut
 
 ### 1963/64
 
@@ -345,6 +410,7 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - tabela da Wikipédia x jogos — Polonia Bytom tabela [26, 11, 5, 10, 39, 33, 27] jogos [26, 11, 5, 10, 40, 35, 27]
 - tabela da RSSSF x jogos — Górnik Zabrze tabela [26, 17, 6, 3, 57, 23, 38] jogos [26, 17, 6, 3, 59, 24, 40]
 - tabela da RSSSF x jogos — Polonia Bytom tabela [26, 11, 5, 10, 39, 33, 27] jogos [26, 11, 5, 10, 40, 35, 27]
+- 90minut: 182 de 182 jogos casados (data, hora e público); 60 datas do 90minut
 
 ### 1964/65
 
@@ -353,94 +419,108 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - Odra Opole x Śląsk Wrocław: o ogol não tem o jogo; entra 0-0 pela matriz da Wikipédia, sem data
 - Stal Rzeszów x Unia Racibórz: o ogol não tem o jogo; entra 5-0 pela matriz da Wikipédia, sem data
 - Pogoń Szczecin x Legia Varsóvia: o ogol não tem o jogo; entra 1-3 pela matriz da Wikipédia, sem data
+- 90minut: 182 de 182 jogos casados (data, hora e público); 79 datas do 90minut
 
 ### 1965/66
 
-- sem ocorrências
+- 90minut: 182 de 182 jogos casados (data, hora e público); 108 datas do 90minut
 
 ### 1966/67
 
-- sem ocorrências
+- 90minut: 182 de 182 jogos casados (data, hora e público); 141 datas do 90minut
 
 ### 1967/68
 
-- sem ocorrências
+- 90minut: 182 de 182 jogos casados (data, hora e público); 117 datas do 90minut
 
 ### 1968/69
 
 - tabela da Wikipédia x jogos — Polonia Bytom tabela [29, 8, 12, 9, 30, 23, 28] jogos [26, 8, 12, 6, 30, 23, 28]
 - tabela da RSSSF x jogos — Polonia Bytom tabela [26, 8, 12, 9, 30, 23, 28] jogos [26, 8, 12, 6, 30, 23, 28]
+- 90minut: 182 de 182 jogos casados (data, hora e público); 143 datas do 90minut
 
 ### 1969/70
 
 - placar diferente na matriz da Wikipédia — Szombierki Bytom x Legia Varsóvia: ogol 2-2; Wikipédia 3-2
+- 90minut: 182 de 182 jogos casados (data, hora e público); 110 datas do 90minut
 
 ### 1970/71
 
-- sem ocorrências
+- 90minut: 182 de 182 jogos casados (data, hora e público); 115 datas do 90minut
 
 ### 1971/72
 
-- sem ocorrências
+- 90minut: 182 de 182 jogos casados (data, hora e público); 95 datas do 90minut
 
 ### 1972/73
 
 - tabela da RSSSF x jogos — Legia Varsóvia tabela [26, 6, 11, 9, 29, 28, 26] jogos [26, 6, 11, 9, 29, 28, 23] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — Zagłębie Sosnowiec tabela [26, 8, 6, 12, 30, 31, 23] jogos [26, 8, 6, 12, 30, 31, 22] (a tabela da Wikipédia fecha com os jogos)
+- 90minut: 182 de 182 jogos casados (data, hora e público); 128 datas do 90minut
 
 ### 1973/74
 
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['ŁKS Łódź', 'ROW Rybnik'])
+- 90minut: 240 de 240 jogos casados (data, hora e público); 128 datas do 90minut
 
 ### 1974/75
 
 - tabela da RSSSF x jogos — Górnik Zabrze tabela [30, 7, 15, 8, 48, 46, 28] jogos [30, 7, 15, 8, 48, 46, 29] (a tabela da Wikipédia fecha com os jogos)
+- 90minut: 240 de 240 jogos casados (data, hora e público); 132 datas do 90minut
 
 ### 1975/76
 
-- sem ocorrências
+- 90minut: 240 de 240 jogos casados (data, hora e público); 115 datas do 90minut
 
 ### 1976/77
 
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Wisła Cracóvia', 'Szombierki Bytom'])
+- 90minut: 240 de 240 jogos casados (data, hora e público); 97 datas do 90minut
 
 ### 1977/78
 
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 8 posições (ex.: ['ŁKS Łódź', 'Legia Varsóvia'])
+- 90minut: 240 de 240 jogos casados (data, hora e público); 122 datas do 90minut
 
 ### 1978/79
 
 - tabela da RSSSF x jogos — Odra Opole tabela [30, 13, 6, 11, 42, 28, 34] jogos [30, 14, 6, 10, 42, 28, 34] (a tabela da Wikipédia fecha com os jogos)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['ŁKS Łódź', 'Wisła Cracóvia'])
+- 90minut: 240 de 240 jogos casados (data, hora e público); 112 datas do 90minut
 
 ### 1979/80
 
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Górnik Zabrze', 'ŁKS Łódź'])
+- 90minut: 240 de 240 jogos casados (data, hora e público); 76 datas do 90minut
 
 ### 1980/81
 
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 6 posições (ex.: ['Szombierki Bytom', 'Śląsk Wrocław'])
+- 90minut: 240 de 240 jogos casados (data, hora e público); 83 datas do 90minut
 
 ### 1981/82
 
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 4 posições (ex.: ['Widzew Łódź', 'Śląsk Wrocław'])
+- 90minut: 240 de 240 jogos casados (data, hora e público); 70 datas do 90minut
 
 ### 1982/83
 
-- sem ocorrências
+- 90minut: 240 de 240 jogos casados (data, hora e público); 91 datas do 90minut
 
 ### 1983/84
 
-- sem ocorrências
+- 90minut: 240 de 240 jogos casados (data, hora e público); 85 datas do 90minut
 
 ### 1984/85
 
 - tabela da RSSSF x jogos — Widzew Łódź tabela [30, 13, 12, 5, 34, 16, 39] jogos [30, 13, 12, 5, 34, 16, 38] (a tabela da Wikipédia fecha com os jogos)
+- 90minut: 240 de 240 jogos casados (data, hora e público); 91 datas do 90minut
 
 ### 1985/86
 
 - tabela da Wikipédia x jogos — Śląsk Wrocław tabela [30, 9, 11, 10, 39, 35, 29] jogos [30, 9, 11, 10, 39, 36, 29]
 - tabela da RSSSF x jogos — Śląsk Wrocław tabela [30, 9, 11, 10, 39, 35, 29] jogos [30, 9, 11, 10, 39, 36, 29]
+- 90minut: 238 de 240 jogos casados (data, hora e público); 79 datas do 90minut
 
 ### 1986/87
 
@@ -451,17 +531,21 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - tabela da Wikipédia x jogos — Ruch Chorzów tabela [29, 3, 14, 12, 16, 33, 18] jogos [30, 4, 14, 12, 18, 33, 20]
 - tabela da Wikipédia x jogos — Stal Mielec tabela [29, 5, 10, 14, 24, 44, 17] jogos [30, 6, 10, 14, 27, 45, 19]
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Olimpia Poznań', 'Polonia Bytom'])
+- 90minut: 237 de 240 jogos casados (data, hora e público); 79 datas do 90minut
 
 ### 1987/88
 
 - tabela da Wikipédia x jogos — Śląsk Wrocław tabela [30, 9, 11, 10, 32, 30, 29] jogos [30, 9, 11, 10, 31, 32, 29]
 - tabela da Wikipédia x jogos — Zagłębie Lubin tabela [30, 8, 10, 12, 23, 25, 26] jogos [30, 8, 11, 11, 23, 25, 26]
+- 90minut: 238 de 240 jogos casados (data, hora e público); 38 datas do 90minut
 
 ### 1988/89
 
 - tabela da Wikipédia x jogos — Śląsk Wrocław tabela [30, 7, 15, 8, 34, 35, 29] jogos [30, 7, 14, 9, 34, 35, 28]
 - tabela da Wikipédia x jogos — Pogoń Szczecin tabela [30, 6, 10, 14, 34, 50, 19] jogos [30, 7, 9, 14, 34, 50, 20]
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 3 posições (ex.: ['Śląsk Wrocław', 'Widzew Łódź'])
+- 90minut: "GKS Jastrzębie (Jastrzębie Zdrój)" casado com GKS Jastrzębie pelos jogos (30 placares iguais)
+- 90minut: 240 de 240 jogos casados (data, hora e público); 52 datas do 90minut
 
 ### 1989/90
 
@@ -469,6 +553,7 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - tabela da Wikipédia x jogos — Wisła Cracóvia tabela [30, 8, 12, 10, 32, 34, 31] jogos [30, 8, 12, 10, 32, 33, 31]
 - tabela da Wikipédia x jogos — Stal Mielec tabela [30, 8, 10, 12, 27, 37, 26] jogos [30, 8, 10, 12, 27, 38, 26]
 - tabela da Wikipédia x jogos — Jagiellonia Białystok tabela [29, 3, 13, 13, 19, 45, 13] jogos [30, 3, 13, 14, 19, 45, 13]
+- 90minut: 240 de 240 jogos casados (data, hora e público); 67 datas do 90minut
 
 ### 1990/91
 
@@ -479,11 +564,13 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - tabela da RSSSF x jogos — Igloopol Dębica tabela [30, 7, 12, 11, 29, 44, 26] jogos [30, 7, 12, 11, 29, 45, 26]
 - tabela da RSSSF x jogos — Ruch Chorzów tabela [30, 7, 11, 12, 25, 34, 25] jogos [30, 7, 11, 12, 25, 35, 25]
 - tabela da RSSSF x jogos — Zawisza Bydgoszcz tabela [30, 8, 8, 14, 27, 41, 23] jogos [30, 8, 7, 15, 27, 41, 23] (a tabela da Wikipédia fecha com os jogos)
+- 90minut: 240 de 240 jogos casados (data, hora e público); 56 datas do 90minut
 
 ### 1991/92
 
 - tabela da Wikipédia x jogos — Igloopol Dębica tabela [34, 2, 7, 25, 15, 76, 11] jogos [34, 2, 7, 25, 14, 76, 11]
 - tabela da RSSSF x jogos — Igloopol Dębica tabela [34, 2, 7, 25, 15, 76, 11] jogos [34, 2, 7, 25, 14, 76, 11]
+- 90minut: 306 de 306 jogos casados (data, hora e público); 72 datas do 90minut
 
 ### 1992/93
 
@@ -500,16 +587,22 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - tabela da RSSSF x jogos — Śląsk Wrocław tabela [34, 9, 5, 20, 33, 72, 23] jogos [34, 9, 5, 20, 33, 74, 23]
 - tabela da RSSSF x jogos — Olimpia Poznań tabela [34, 7, 7, 20, 28, 56, 21] jogos [33, 7, 7, 19, 27, 49, 21] (a tabela da Wikipédia fecha com os jogos)
 - 304 jogos para 18 clubes (esperados 306)
+- 90minut: 304 de 304 jogos casados (data, hora e público); 54 datas do 90minut
 
 ### 1993/94
 
 - tabela da Wikipédia x jogos — Widzew Łódź tabela [34, 12, 15, 7, 43, 34, 39] jogos [34, 12, 15, 7, 45, 33, 39]
 - tabela da Wikipédia x jogos — Hutnik Cracóvia tabela [34, 12, 13, 9, 34, 28, 37] jogos [34, 12, 13, 9, 33, 30, 37]
 - tabela da Wikipédia x jogos — Stal Stalowa Wola tabela [34, 8, 14, 12, 40, 47, 30] jogos [34, 8, 14, 12, 25, 37, 30]
-- tabela da Wikipédia x jogos — Zagłębie Lubin tabela [34, 9, 12, 13, 25, 37, 30] jogos [34, 9, 12, 13, 40, 47, 30]
-- tabela da Wikipédia x jogos — Siarka Tarnobrzeg tabela [34, 5, 9, 20, 28, 61, 19] jogos [34, 5, 9, 20, 25, 57, 19]
-- tabela da Wikipédia x jogos — Polonia Varsóvia tabela [34, 4, 11, 19, 25, 57, 19] jogos [34, 4, 11, 19, 28, 61, 19]
+- tabela da Wikipédia x jogos — Zagłębie Lubin tabela [34, 9, 12, 13, 25, 37, 30] jogos [34, 9, 12, 13, 40, 47, 30] (a tabela da RSSSF fecha com os jogos)
+- tabela da Wikipédia x jogos — Siarka Tarnobrzeg tabela [34, 5, 9, 20, 28, 61, 19] jogos [34, 5, 9, 20, 25, 57, 19] (a tabela da RSSSF fecha com os jogos)
+- tabela da Wikipédia x jogos — Polonia Varsóvia tabela [34, 4, 11, 19, 25, 57, 19] jogos [34, 4, 11, 19, 28, 61, 19] (a tabela da RSSSF fecha com os jogos)
+- tabela da RSSSF x jogos — Widzew Łódź tabela [34, 12, 15, 7, 43, 34, 38] jogos [34, 12, 15, 7, 45, 33, 39]
+- tabela da RSSSF x jogos — Hutnik Cracóvia tabela [34, 12, 13, 9, 34, 28, 37] jogos [34, 12, 13, 9, 33, 30, 37]
+- tabela da RSSSF x jogos — Stal Stalowa Wola tabela [34, 8, 14, 12, 26, 37, 30] jogos [34, 8, 14, 12, 25, 37, 30]
+- tabela da RSSSF x jogos — Warta Poznań tabela [34, 11, 8, 15, 30, 43, 30] jogos [34, 11, 8, 15, 32, 45, 30] (a tabela da Wikipédia fecha com os jogos)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 2 posições (ex.: ['Siarka Tarnobrzeg', 'Polonia Varsóvia'])
+- 90minut: 306 de 306 jogos casados (data, hora e público); 60 datas do 90minut
 
 ### 1994/95
 
@@ -519,10 +612,13 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - tabela da RSSSF x jogos — Wisła Płock tabela [34, 8, 14, 12, 35, 42, 30] jogos [34, 8, 14, 12, 35, 43, 30]
 - Sokół Pniewy não está na temporada seguinte, mas não caiu: mudou-se para Tychy (Sokół Tychy, hoje GKS Tychy, que ficou com a vaga em 1995/96)
 - Olimpia Poznań não está na temporada seguinte, mas não caiu: fundiu-se com o Lechia Gdańsk (Olimpia/Lechia Gdańsk, que ficou com a vaga em 1995/96)
+- 90minut: 306 de 306 jogos casados (data, hora e público); 52 datas do 90minut
 
 ### 1995/96
 
 - tabela da RSSSF x jogos — Zagłębie Lubin tabela [34, 11, 11, 12, 34, 35, 32] jogos [34, 11, 11, 12, 34, 35, 44] (a tabela da Wikipédia fecha com os jogos)
+- 90minut: "Lechia/Olimpia Gdańsk" casado com Olimpia-Lechia Gdańsk pelos jogos (34 placares iguais)
+- 90minut: 306 de 306 jogos casados (data, hora e público); 1 datas do 90minut
 
 ### 1996/97
 
@@ -537,14 +633,17 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - Zagłębie Lubin x GKS Tychy (1997-06-18): DA no ogol; fica 3-0 pela matriz da Wikipédia
 - GKS Tychy x ŁKS Łódź (1997-06-25): DA no ogol; fica 0-3 pela matriz da Wikipédia
 - Śląsk Wrocław x Zagłębie Lubin (1997-06-25): DA no ogol; fica 0-3 pela matriz da Wikipédia
+- 90minut: 306 de 306 jogos casados (data, hora e público); 5 datas do 90minut
 
 ### 1997/98
 
-- sem ocorrências
+- 90minut: "Dyskobolia Grodzisk Wielkopolski" casado com Dyskobolia pelos jogos (32 placares iguais)
+- 90minut: "KSZO Ostrowiec Świętokrzyski" casado com KSZO Ostrowiec pelos jogos (32 placares iguais)
+- 90minut: 306 de 306 jogos casados (data, hora e público); 1 datas do 90minut
 
 ### 1998/99
 
-- sem ocorrências
+- 90minut: 240 de 240 jogos casados (data, hora e público); 1 datas do 90minut
 
 ### 1999/00
 
@@ -557,16 +656,23 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - tabela da RSSSF x jogos — Wisła Płock tabela [30, 9, 7, 14, 35, 48, 34] jogos [30, 9, 7, 14, 35, 49, 34]
 - tabela da RSSSF x jogos — Pogoń Szczecin tabela [30, 8, 10, 12, 41, 53, 34] jogos [30, 8, 10, 12, 42, 53, 34]
 - tabela da RSSSF x jogos — ŁKS Łódź tabela [30, 7, 7, 16, 29, 42, 28] jogos [30, 7, 7, 16, 28, 42, 28]
+- 90minut: "Dyskobolia Grodzisk Wielkopolski" casado com Dyskobolia pelos jogos (30 placares iguais)
+- 90minut: 240 de 240 jogos casados (data, hora e público); 0 datas do 90minut
 
 ### 2000/01
 
 - tabela da Wikipédia x jogos — Ruch Chorzów tabela [30, 13, 5, 12, 50, 48, 44] jogos [30, 13, 5, 12, 50, 46, 44]
 - tabela da Wikipédia x jogos — Ruch Radzionków tabela [30, 9, 4, 17, 29, 51, 31] jogos [30, 9, 4, 17, 27, 51, 31]
+- 90minut: "Dyskobolia Grodzisk Wielkopolski" casado com Dyskobolia pelos jogos (30 placares iguais)
+- 90minut: 240 de 240 jogos casados (data, hora e público); 0 datas do 90minut
 
 ### 2001/02
 
 - nenhum critério calculado reproduz a ordem oficial (Grupo do título); o mais próximo (saldo) difere em 3 posições (ex.: ['Odra Wodzisław', 'GKS Katowice'])
 - nenhum critério calculado reproduz a ordem oficial (Grupo de rebaixamento); o mais próximo (confronto) difere em 2 posições (ex.: ['Śląsk Wrocław', 'Stomil Olsztyn'])
+- 90minut: "KSZO Ostrowiec Świętokrzyski" casado com KSZO Ostrowiec pelos jogos (26 placares iguais)
+- 90minut: "Dyskobolia Grodzisk Wielkopolski" casado com Dyskobolia pelos jogos (26 placares iguais)
+- 90minut: 224 de 224 jogos casados (data, hora e público); 0 datas do 90minut
 
 ### 2002/03
 
@@ -577,6 +683,10 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - tabela da Wikipédia x jogos — Legia Varsóvia tabela [30, 17, 9, 4, 61, 29, 60] jogos [30, 17, 9, 4, 59, 29, 60]
 - tabela da Wikipédia x jogos — Wisła Płock tabela [30, 10, 7, 13, 29, 38, 37] jogos [30, 10, 7, 13, 29, 36, 37]
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 2 posições (ex.: ['Widzew Łódź', 'Wisła Płock'])
+- 90minut: "KSZO Ostrowiec Świętokrzyski" casado com KSZO Ostrowiec pelos jogos (26 placares iguais)
+- 90minut: "Szczakowianka Jaworzno" casado com Szczakowianka pelos jogos (26 placares iguais)
+- 90minut: "Dyskobolia Grodzisk Wielkopolski" casado com Dyskobolia pelos jogos (26 placares iguais)
+- 90minut: 239 de 240 jogos casados (data, hora e público); 239 datas do 90minut
 
 ### 2003/04
 
@@ -587,10 +697,15 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - placar diferente na matriz da Wikipédia — Widzew Łódź x Polonia Varsóvia: ogol 1-1, 2-1; Wikipédia 1-1
 - tabela da Wikipédia x jogos — Dyskobolia tabela [26, 13, 7, 6, 59, 31, 46] jogos [26, 13, 7, 6, 57, 31, 46]
 - tabela da Wikipédia x jogos — Widzew Łódź tabela [26, 4, 7, 15, 25, 52, 19] jogos [26, 4, 7, 15, 25, 50, 19]
+- 90minut: "Świt Nowy Dwór Mazowiecki" casado com Świt Nowy Dwór pelos jogos (24 placares iguais)
+- 90minut: "Dyskobolia Grodzisk Wielkopolski" casado com Dyskobolia pelos jogos (23 placares iguais)
+- 90minut: 180 de 182 jogos casados (data, hora e público); 1 datas do 90minut
 
 ### 2004/05
 
 - GKS Katowice x Odra Wodzisław (2005-05-25): fica 0-3 pela matriz da Wikipédia; o ogol dá 1-1, que fecha pior com as tabelas
+- 90minut: "Dyskobolia Grodzisk Wielkopolski" casado com Dyskobolia pelos jogos (26 placares iguais)
+- 90minut: 182 de 182 jogos casados (data, hora e público); 12 datas do 90minut
 
 ### 2005/06
 
@@ -598,6 +713,8 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 13 posições (ex.: ['Zagłębie Lubin', 'Amica Wronki'])
 - Amica Wronki não está na temporada seguinte, mas não caiu: fundiu-se com o Lech Poznań depois da temporada (nota da tabela da Wikipédia)
 - rebaixados pela temporada seguinte ['Polonia Varsóvia']; marcados na tabela da Wikipédia ['Lech Poznań', 'Polonia Varsóvia']
+- 90minut: "Dyskobolia Grodzisk Wielkopolski" casado com Dyskobolia pelos jogos (30 placares iguais)
+- 90minut: 240 de 240 jogos casados (data, hora e público); 4 datas do 90minut
 
 ### 2006/07
 
@@ -611,6 +728,8 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - placar diferente na matriz da Wikipédia — Widzew Łódź x Górnik Łęczna: ogol 3-0; Wikipédia 1-0
 - placar diferente na matriz da Wikipédia — Widzew Łódź x Górnik Zabrze: ogol 2-1; Wikipédia 3-0
 - placar diferente na matriz da Wikipédia — Wisła Płock x Górnik Zabrze: ogol 1-3; Wikipédia 0-1
+- 90minut: "Dyskobolia Grodzisk Wielkopolski" casado com Dyskobolia pelos jogos (30 placares iguais)
+- 90minut: 240 de 240 jogos casados (data, hora e público); 0 datas do 90minut
 
 ### 2007/08
 
@@ -626,32 +745,38 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - placar diferente na matriz da Wikipédia — Zagłębie Sosnowiec x Widzew Łódź: ogol 0-0; Wikipédia 1-3
 - placar diferente na matriz da Wikipédia — Zagłębie Sosnowiec x Wisła Cracóvia: ogol 1-3; Wikipédia 0-0
 - Dyskobolia não está na temporada seguinte, mas não caiu: fundiu-se com a Polonia Varsóvia, que ficou com a vaga em 2008/09
+- 90minut: "Dyskobolia Grodzisk Wielkopolski" casado com Dyskobolia pelos jogos (30 placares iguais)
+- 90minut: 240 de 240 jogos casados (data, hora e público); 0 datas do 90minut
 
 ### 2008/09
 
 - Górnik Zabrze x Piast Gliwice: o ogol tem o par duas vezes com o mesmo mandante; a matriz da Wikipédia dá Piast Gliwice 1-0 Górnik Zabrze no returno; fica o ogol (a troca não fecha melhor)
 - placar diferente na matriz da Wikipédia — Górnik Zabrze x Piast Gliwice: ogol 0-1, 1-0; Wikipédia 1-0
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 9 posições (ex.: ['Jagiellonia Białystok', 'Ruch Chorzów'])
+- 90minut: 239 de 240 jogos casados (data, hora e público); 0 datas do 90minut
 
 ### 2009/10
 
-- sem ocorrências
+- 90minut: 240 de 240 jogos casados (data, hora e público); 0 datas do 90minut
 
 ### 2010/11
 
 - placar diferente na matriz da Wikipédia — Zagłębie Lubin x Wisła Cracóvia: ogol 0-3; Wikipédia 0-2
 - tabela da Wikipédia x jogos — Zagłębie Lubin tabela [30, 10, 9, 11, 31, 41, 39] jogos [30, 10, 9, 11, 31, 38, 39]
 - tabela da Wikipédia x jogos — Korona Kielce tabela [30, 10, 7, 13, 34, 49, 37] jogos [30, 10, 7, 13, 34, 48, 37]
+- 90minut: 240 de 240 jogos casados (data, hora e público); 0 datas do 90minut
 
 ### 2011/12
 
 - Polonia Varsóvia x Lechia Gdańsk: o ogol tem o par duas vezes com o mesmo mandante; a matriz da Wikipédia dá Lechia Gdańsk 1-3 Polonia Varsóvia no returno; fica o ogol (a troca não fecha melhor)
 - placar diferente na matriz da Wikipédia — Polonia Varsóvia x Lechia Gdańsk: ogol 1-0, 3-1; Wikipédia 1-0
 - placar diferente na matriz da Wikipédia — Polonia Varsóvia x Podbeskidzie: ogol 2-1; Wikipédia 2-2
+- 90minut: 239 de 240 jogos casados (data, hora e público); 0 datas do 90minut
 
 ### 2012/13
 
 - rebaixados pela temporada seguinte ['GKS Bełchatów', 'Polonia Varsóvia']; marcados na tabela da Wikipédia ['GKS Bełchatów']
+- 90minut: 240 de 240 jogos casados (data, hora e público); 0 datas do 90minut
 
 ### 2013/14
 
@@ -659,21 +784,25 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - Zagłębie Lubin x Widzew Łódź (2014-05-31): DA no ogol; fica 0-3 pela matriz da Wikipédia
 - nenhum critério calculado reproduz a ordem oficial (Grupo do título); o mais próximo (saldo) difere em 0 posições (ex.: [])
 - nenhum critério calculado reproduz a ordem oficial (Grupo de rebaixamento); o mais próximo (confronto) difere em 0 posições (ex.: [])
+- 90minut: 296 de 296 jogos casados (data, hora e público); 0 datas do 90minut
 
 ### 2014/15
 
 - nenhum critério calculado reproduz a ordem oficial (Grupo do título); o mais próximo (confronto) difere em 0 posições (ex.: [])
 - nenhum critério calculado reproduz a ordem oficial (Grupo de rebaixamento); o mais próximo (confronto) difere em 0 posições (ex.: [])
+- 90minut: 296 de 296 jogos casados (data, hora e público); 0 datas do 90minut
 
 ### 2015/16
 
 - nenhum critério calculado reproduz a ordem oficial (Grupo do título); o mais próximo (confronto) difere em 0 posições (ex.: [])
 - nenhum critério calculado reproduz a ordem oficial (Grupo de rebaixamento); o mais próximo (confronto) difere em 0 posições (ex.: [])
+- 90minut: 296 de 296 jogos casados (data, hora e público); 0 datas do 90minut
 
 ### 2016/17
 
 - nenhum critério calculado reproduz a ordem oficial (Grupo do título); o mais próximo (saldo) difere em 2 posições (ex.: ['Jagiellonia Białystok', 'Lech Poznań'])
 - nenhum critério calculado reproduz a ordem oficial (Grupo de rebaixamento); o mais próximo (confronto) difere em 2 posições (ex.: ['Arka Gdynia', 'Cracovia'])
+- 90minut: 296 de 296 jogos casados (data, hora e público); 0 datas do 90minut
 
 ### 2017/18
 
@@ -681,41 +810,46 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - Lech Poznań x Legia Varsóvia (2018-05-20): DA no ogol; fica 0-3 pela matriz da Wikipédia
 - nenhum critério calculado reproduz a ordem oficial (Grupo do título); o mais próximo (saldo) difere em 0 posições (ex.: [])
 - nenhum critério calculado reproduz a ordem oficial (Grupo de rebaixamento); o mais próximo (confronto) difere em 1 posições (ex.: ['Sandecja Nowy Sącz'])
+- 90minut: 296 de 296 jogos casados (data, hora e público); 0 datas do 90minut
 
 ### 2018/19
 
 - nenhum critério calculado reproduz a ordem oficial (Grupo do título); o mais próximo (confronto) difere em 2 posições (ex.: ['Cracovia', 'Jagiellonia Białystok'])
 - nenhum critério calculado reproduz a ordem oficial (Grupo de rebaixamento); o mais próximo (confronto) difere em 1 posições (ex.: ['Zagłębie Sosnowiec'])
+- 90minut: 296 de 296 jogos casados (data, hora e público); 0 datas do 90minut
 
 ### 2019/20
 
 - nenhum critério calculado reproduz a ordem oficial (Grupo do título); o mais próximo (confronto) difere em 0 posições (ex.: [])
 - nenhum critério calculado reproduz a ordem oficial (Grupo de rebaixamento); o mais próximo (confronto) difere em 5 posições (ex.: ['Górnik Zabrze', 'Raków Częstochowa'])
+- 90minut: 296 de 296 jogos casados (data, hora e público); 0 datas do 90minut
 
 ### 2020/21
 
-- sem ocorrências
+- 90minut: 240 de 240 jogos casados (data, hora e público); 0 datas do 90minut
 
 ### 2021/22
 
-- sem ocorrências
+- 90minut: 306 de 306 jogos casados (data, hora e público); 0 datas do 90minut
 
 ### 2022/23
 
 - Piast Gliwice x Lechia Gdańsk (2023-05-27): fica 3-0 pela matriz da Wikipédia (igual ao football-data); o ogol dá 0-1, que fecha pior com as tabelas
+- 90minut: 306 de 306 jogos casados (data, hora e público); 0 datas do 90minut
 
 ### 2023/24
 
-- sem ocorrências
+- 90minut: 306 de 306 jogos casados (data, hora e público); 0 datas do 90minut
 
 ### 2024/25
 
-- sem ocorrências
+- 90minut: 306 de 306 jogos casados (data, hora e público); 0 datas do 90minut
 
 ### 2025/26
 
 - Jagiellonia Białystok x Wisła Płock (2025-09-19): fica 1-2 pela matriz da Wikipédia (igual ao football-data); o ogol dá 1-0
 - Wisła Płock x Jagiellonia Białystok (2026-03-21): fica 0-1 pela matriz da Wikipédia (igual ao football-data); o ogol dá 2-1
+- 90minut: 306 de 306 jogos casados (data, hora e público); 0 datas do 90minut
 
 ## Identidade dos clubes
 
@@ -725,7 +859,8 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 
 ## O que não deu para coletar
 
-- **Datas e rodadas de 1921 a 1962** (só a matriz de resultados, exceto as fichas da Wikipédia e a final de 1952).
+- **Datas de 1921 a 1926, 1946 e 1947 e rodadas até 1962** (só a matriz de resultados, fora as fichas da Wikipédia e a final de 1952); de 1927 a 1962 as datas vêm do 90minut, menos os jogos que ele não tem ou com outro placar.
 - **Os jogos do grupo final de 1926:** nenhuma fonte traz (a Wikipédia polonesa só cita a vitória decisiva do Pogoń sobre a Polonia, 2-0, sem o mando); fica a tabela publicada.
-- **Autores dos gols, cartões, público, estádio e árbitro:** nenhuma fonte em lote cobre a Polônia (sem ESPN; o football-data não traz cartões da Polônia); só a ficha de cada jogo no ogol.
+- **Autores dos gols, cartões, estádio e árbitro:** nenhuma fonte em lote cobre a Polônia (sem ESPN; o football-data não traz cartões da Polônia); só a ficha de cada jogo no ogol. Público só onde o 90minut tem.
+- **Artilheiros de 1932, 1934, 1950 e 1981/82 (POL1-006):** a RSSSF e a Wikipédia polonesa divergem em 1 gol; o 90minut não tem a lista de artilheiros dessas temporadas (página vazia); fica a RSSSF.
 - **Jogos de acesso e rebaixamento contra clubes da 2ª divisão:** ficam de fora.

@@ -72,7 +72,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0024,Inter de Milão,Mohammed Kallon,75,,penalti,ESPN
 2001-0024,Venezia,Filippo Maniero,88,,normal,ESPN
 2001-0024,Inter de Milão,Adriano,90,,normal,ESPN
-2001-0026,Piacenza,Dario Hubner,37,,normal,ESPN
+2001-0026,Piacenza,Dario Hübner,37,,normal,ESPN
 2001-0026,Piacenza,Eusebio Di Francesco,50,,normal,ESPN
 2001-0027,Milan,Andriy Shevchenko,15,,normal,ESPN
 2001-0027,Milan,Filippo Inzaghi,54,,normal,ESPN
@@ -87,12 +87,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0032,Roma,Francesco Totti,10,,penalti,ESPN
 2001-0032,Roma,Christian Panucci,87,,normal,ESPN
 2001-0033,Atalanta,Cristiano Doni,27,,normal,ESPN
-2001-0034,Piacenza,Dario Hubner,11,,normal,ESPN
+2001-0034,Piacenza,Dario Hübner,11,,normal,ESPN
 2001-0034,Chievo,Eugenio Corini,15,,penalti,ESPN
 2001-0034,Chievo,Christian Manfredini,39,,normal,ESPN
 2001-0034,Chievo,Simone Perrotta,46,,normal,ESPN
 2001-0034,Chievo,Eugenio Corini,66,,normal,ESPN
-2001-0034,Piacenza,Dario Hubner,86,,normal,ESPN
+2001-0034,Piacenza,Dario Hübner,86,,normal,ESPN
 2001-0035,Parma,Hidetoshi Nakata,86,,normal,ESPN
 2001-0036,Inter de Milão,Mohammed Kallon,70,,penalti,ESPN
 2001-0037,Roma,Gabriel Batistuta,37,,normal,ESPN
@@ -115,12 +115,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0041,Lecce,Davor Vugrinec,43,,normal,ESPN
 2001-0041,Verona,Natale Gonnella,46,,normal,ESPN
 2001-0042,Inter de Milão,Grigorios Georgatos,24,,normal,ESPN
-2001-0044,Piacenza,Dario Hubner,8,,normal,ESPN
+2001-0044,Piacenza,Dario Hübner,8,,normal,ESPN
 2001-0044,Piacenza,Carmine Gautieri,20,,normal,ESPN
 2001-0044,Torino,Cristiano Lucarelli,58,,normal,ESPN
-2001-0044,Piacenza,Dario Hubner,87,,penalti,ESPN
+2001-0044,Piacenza,Dario Hübner,87,,penalti,ESPN
 2001-0045,Chievo,Simone Perrotta,18,,normal,ESPN
-2001-0045,Chievo,Luciano Siquera De Oliveira,23,,normal,ESPN
+2001-0045,Chievo,Luciano Siquera de Oliveira,23,,normal,ESPN
 2001-0045,Udinese,Jorge Samuel Caballero,38,,normal,ESPN
 2001-0047,Lazio,Claudio Lopez,41,,normal,ESPN
 2001-0047,Lazio,Fernando Couto,71,,normal,ESPN
@@ -133,8 +133,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0051,Torino,Marco Ferrante,70,,penalti,ESPN
 2001-0051,Torino,Ricardo Maspero,83,,normal,ESPN
 2001-0052,Parma,Marco Di Vaio,39,,normal,ESPN
-2001-0052,Piacenza,Dario Hubner,48,,normal,ESPN
-2001-0052,Piacenza,Dario Hubner,73,,normal,ESPN
+2001-0052,Piacenza,Dario Hübner,48,,normal,ESPN
+2001-0052,Piacenza,Dario Hübner,73,,normal,ESPN
 2001-0052,Parma,Martin Djetou,80,,normal,ESPN
 2001-0053,Lecce,Davor Vugrinec,2,,normal,ESPN
 2001-0053,Lecce,Guillermo Giacomazzi,11,,normal,ESPN
@@ -176,7 +176,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0068,Venezia,Filippo Maniero,85,,penalti,ESPN
 2001-0069,Chievo,Massimo Marazzina,31,,normal,ESPN
 2001-0069,Chievo,Christian Manfredini,48,,normal,ESPN
-2001-0069,Chievo,Luciano Siquera De Oliveira,83,,normal,ESPN
+2001-0069,Chievo,Luciano Siquera de Oliveira,83,,normal,ESPN
 2001-0070,Verona,Mario Frick,17,,normal,ESPN
 2001-0070,Verona,Adrian Mutu,44,,normal,ESPN
 2001-0070,Parma,Marco Di Vaio,56,,normal,ESPN
@@ -208,13 +208,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0079,Perugia,Zissis Vryzas,69,,normal,ESPN
 2001-0079,Parma,Marco Di Vaio,90,,normal,ESPN
 2001-0080,Udinese,David Di Michele,23,,normal,ESPN
-2001-0080,Piacenza,Dario Hubner,56,,penalti,ESPN
+2001-0080,Piacenza,Dario Hübner,56,,penalti,ESPN
 2001-0080,Udinese,Roberto Muzzi,58,,penalti,ESPN
 2001-0081,Torino,Cristiano Lucarelli,26,,normal,ESPN
 2001-0084,Brescia,Luca Toni,6,,normal,ESPN
 2001-0084,Perugia,Ferreira Ze Maria,18,,penalti,ESPN
 2001-0086,Atalanta,Fausto Rossi,29,,normal,ESPN
-2001-0087,Chievo,Luciano Siquera De Oliveira,33,,normal,ESPN
+2001-0087,Chievo,Luciano Siquera de Oliveira,33,,normal,ESPN
 2001-0087,Chievo,Eugenio Corini,37,,penalti,ESPN
 2001-0087,Verona,Massimo Oddo,40,,penalti,ESPN
 2001-0087,Verona,Salvatore Lanna,71,,contra,ESPN
@@ -243,7 +243,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0096,Inter de Milão,Mohammed Kallon,43,,normal,ESPN
 2001-0096,Inter de Milão,Christian Vieri,55,,penalti,ESPN
 2001-0097,Milan,Filippo Inzaghi,29,,normal,ESPN
-2001-0098,Piacenza,Dario Hubner,7,,penalti,ESPN
+2001-0098,Piacenza,Dario Hübner,7,,penalti,ESPN
 2001-0098,Atalanta,Cristiano Doni,55,,normal,ESPN
 2001-0098,Atalanta,Cristiano Doni,83,,normal,ESPN
 2001-0099,Verona,Adrian Mutu,11,,normal,ESPN
@@ -261,7 +261,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0101,Milan,Andriy Shevchenko,61,,normal,ESPN
 2001-0102,Piacenza,Paolo Poggi,1,,normal,ESPN
 2001-0102,Fiorentina,Mirco Benin,79,,normal,ESPN
-2001-0102,Piacenza,Dario Hubner,86,,normal,ESPN
+2001-0102,Piacenza,Dario Hübner,86,,normal,ESPN
 2001-0102,Piacenza,Francesco Statuto,88,,normal,ESPN
 2001-0103,Roma,Diego Fuser,90,,normal,ESPN
 2001-0104,Inter de Milão,Luigi Di Biagio,10,,normal,ESPN
@@ -281,8 +281,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0108,Udinese,Roberto Muzzi,24,,normal,ESPN
 2001-0108,Udinese,Roberto Muzzi,32,,penalti,ESPN
 2001-0108,Udinese,Martin Jorgensen,54,,normal,ESPN
-2001-0109,Piacenza,Dario Hubner,50,,normal,ESPN
-2001-0109,Piacenza,Dario Hubner,64,,normal,ESPN
+2001-0109,Piacenza,Dario Hübner,50,,normal,ESPN
+2001-0109,Piacenza,Dario Hübner,64,,normal,ESPN
 2001-0110,Milan,Andriy Shevchenko,24,,normal,ESPN
 2001-0110,Juventus,Alessandro Del Piero,47,,penalti,ESPN
 2001-0111,Perugia,Zissis Vryzas,45,,normal,ESPN
@@ -418,7 +418,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0158,Fiorentina,Adriano,90,,normal,ESPN
 2001-0159,Parma,Martin Djetou,55,,normal,ESPN
 2001-0159,Lecce,Davor Vugrinec,87,,normal,ESPN
-2001-0160,Piacenza,Dario Hubner,67,,normal,ESPN
+2001-0160,Piacenza,Dario Hübner,67,,normal,ESPN
 2001-0161,Torino,Cristiano Lucarelli,28,,penalti,ESPN
 2001-0161,Udinese,Vincenzo Iaquinta,45,,normal,ESPN
 2001-0161,Torino,Ricardo Maspero,71,,normal,ESPN
@@ -494,7 +494,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0187,Lazio,Dejan Stankovic,20,,normal,ESPN
 2001-0187,Milan,Dejan Stankovic,90,,contra,ESPN
 2001-0188,Chievo,Massimo Marazzina,31,,normal,ESPN
-2001-0188,Piacenza,Dario Hubner,45,,penalti,ESPN
+2001-0188,Piacenza,Dario Hübner,45,,penalti,ESPN
 2001-0188,Piacenza,Eusebio Di Francesco,63,,normal,ESPN
 2001-0188,Chievo,Federico Cossato,83,,normal,ESPN
 2001-0190,Udinese,Per Kroldrup,17,,normal,ESPN
@@ -508,7 +508,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0195,Bologna,Lamberto Zauli,74,,normal,ESPN
 2001-0195,Inter de Milão,Clarence Seedorf,89,,normal,ESPN
 2001-0196,Parma,Marco Di Vaio,62,,normal,ESPN
-2001-0197,Piacenza,Dario Hubner,73,,normal,ESPN
+2001-0197,Piacenza,Dario Hübner,73,,normal,ESPN
 2001-0197,Torino,Marco Ferrante,81,,normal,ESPN
 2001-0198,Lecce,Guillermo Giacomazzi,4,,normal,ESPN
 2001-0198,Verona,Mario Frick,52,,normal,ESPN
@@ -525,8 +525,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0204,Chievo,Nicola Legrottaglie,84,,normal,ESPN
 2001-0205,Torino,Gianluca Comotto,87,,normal,ESPN
 2001-0206,Piacenza,Carmine Gautieri,6,,normal,ESPN
-2001-0206,Piacenza,Dario Hubner,32,,normal,ESPN
-2001-0206,Piacenza,Dario Hubner,37,,normal,ESPN
+2001-0206,Piacenza,Dario Hübner,32,,normal,ESPN
+2001-0206,Piacenza,Dario Hübner,37,,normal,ESPN
 2001-0206,Piacenza,Eusebio Di Francesco,46,,normal,ESPN
 2001-0206,Piacenza,Eusebio Di Francesco,66,,normal,ESPN
 2001-0207,Bologna,Julio Cruz,11,,normal,ESPN
@@ -553,8 +553,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0215,Parma,Marco Di Vaio,29,,normal,ESPN
 2001-0215,Parma,Johan Micoud,43,,normal,ESPN
 2001-0215,Parma,Alain Boghossian,62,,normal,ESPN
-2001-0215,Piacenza,Dario Hubner,79,,normal,ESPN
-2001-0215,Piacenza,Dario Hubner,89,,penalti,ESPN
+2001-0215,Piacenza,Dario Hübner,79,,normal,ESPN
+2001-0215,Piacenza,Dario Hübner,89,,penalti,ESPN
 2001-0216,Juventus,David Trezeguet,10,,normal,ESPN
 2001-0216,Torino,Marco Ferrante,64,,normal,ESPN
 2001-0216,Torino,Benoit Cauet,80,,normal,ESPN
@@ -564,7 +564,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0218,Perugia,Zissis Vryzas,71,,normal,ESPN
 2001-0219,Brescia,Andrea Caracciolo,59,,normal,ESPN
 2001-0219,Piacenza,Vincenzo Sommese,61,,normal,ESPN
-2001-0219,Piacenza,Dario Hubner,68,,normal,ESPN
+2001-0219,Piacenza,Dario Hübner,68,,normal,ESPN
 2001-0219,Brescia,Andrea Caracciolo,69,,normal,ESPN
 2001-0221,Bologna,Lamberto Zauli,35,,normal,ESPN
 2001-0221,Juventus,David Trezeguet,36,,normal,ESPN
@@ -600,7 +600,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0231,Roma,Vincenzo Montella,64,,normal,ESPN
 2001-0231,Roma,Francesco Totti,72,,normal,ESPN
 2001-0232,Piacenza,Eusebio Di Francesco,31,,normal,ESPN
-2001-0232,Piacenza,Dario Hubner,85,,normal,ESPN
+2001-0232,Piacenza,Dario Hübner,85,,normal,ESPN
 2001-0233,Chievo,Bernardo Corradi,20,,normal,ESPN
 2001-0233,Torino,Marco Ferrante,36,,normal,ESPN
 2001-0233,Chievo,Bernardo Corradi,53,,normal,ESPN
@@ -691,7 +691,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0269,Parma,Hakan Sukur,75,,normal,ESPN
 2001-0270,Piacenza,Francesco Matuzalem,24,,normal,ESPN
 2001-0270,Piacenza,Sergio Volpi,40,,normal,ESPN
-2001-0270,Piacenza,Dario Hubner,45,,normal,ESPN
+2001-0270,Piacenza,Dario Hübner,45,,normal,ESPN
 2001-0271,Perugia,Davide Baiocco,36,,normal,ESPN
 2001-0271,Perugia,Fabio Bazzani,39,,normal,ESPN
 2001-0272,Lazio,Lucas Castroman,25,,normal,ESPN
@@ -713,7 +713,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0279,Lecce,Ernesto Javier Chevanton,26,,normal,ESPN
 2001-0279,Lecce,Ernesto Javier Chevanton,40,,normal,ESPN
 2001-0279,Chievo,Simone Perrotta,70,,normal,ESPN
-2001-0279,Chievo,Luciano Siquera De Oliveira,74,,normal,ESPN
+2001-0279,Chievo,Luciano Siquera de Oliveira,74,,normal,ESPN
 2001-0281,Perugia,Ferreira Ze Maria,51,,penalti,ESPN
 2001-0282,Brescia,Luca Toni,31,,normal,ESPN
 2001-0282,Brescia,Roberto Baggio,70,,normal,ESPN
@@ -788,8 +788,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0303,Parma,Marco Di Vaio,43,,penalti,ESPN
 2001-0303,Parma,Johan Micoud,79,,normal,ESPN
 2001-0304,Piacenza,Sergio Volpi,24,,normal,ESPN
-2001-0304,Piacenza,Dario Hubner,47,,penalti,ESPN
-2001-0304,Piacenza,Dario Hubner,84,,normal,ESPN
+2001-0304,Piacenza,Dario Hübner,47,,penalti,ESPN
+2001-0304,Piacenza,Dario Hübner,84,,normal,ESPN
 2001-0305,Roma,Antonio Cassano,68,,normal,ESPN
 2001-0306,Juventus,David Trezeguet,2,,normal,ESPN
 2001-0306,Juventus,Alessandro Del Piero,11,,normal,ESPN
@@ -806,7 +806,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0005,Perugia,Giovanni Tedesco,79,,normal,ESPN
 2002-0006,Brescia,Jonathan Bachini,67,,normal,ESPN
 2002-0006,Piacenza,Johnnier Montano,71,,normal,ESPN
-2002-0006,Piacenza,Dario Hubner,78,,normal,ESPN
+2002-0006,Piacenza,Dario Hübner,78,,normal,ESPN
 2002-0007,Juventus,Alessandro Del Piero,27,,penalti,ESPN
 2002-0007,Juventus,Alessandro Del Piero,34,,normal,ESPN
 2002-0007,Juventus,Salvatore Fresi,90,,normal,ESPN
@@ -834,7 +834,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0014,Brescia,Anthony Seric,87,,normal,ESPN
 2002-0015,Parma,Sabri Lamouchi,13,,normal,ESPN
 2002-0015,Parma,Adriano,46,,normal,ESPN
-2002-0016,Piacenza,Dario Hubner,27,,normal,ESPN
+2002-0016,Piacenza,Dario Hübner,27,,normal,ESPN
 2002-0016,Piacenza,Enzo Maresca,88,,normal,ESPN
 2002-0017,Inter de Milão,Christian Vieri,7,,normal,ESPN
 2002-0017,Reggina,Shunsuke Nakamura,88,,penalti,ESPN
@@ -1001,7 +1001,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0075,Torino,Marco Ferrante,80,,normal,ESPN
 2002-0075,Perugia,Ferreira Ze Maria,86,,penalti,ESPN
 2002-0076,Bologna,Giuseppe Signori,74,,penalti,ESPN
-2002-0077,Empoli,Antonio Busce,79,,normal,ESPN
+2002-0077,Empoli,Antonio Buscé,79,,normal,ESPN
 2002-0077,Empoli,Antonio Di Natale,90,,normal,ESPN
 2002-0078,Atalanta,Luigi Sala,41,,normal,ESPN
 2002-0078,Chievo,Federico Cossato,45,,normal,ESPN
@@ -1207,7 +1207,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0163,Roma,Marco Delvecchio,51,,normal,ESPN
 2002-0163,Roma,Antonio Cassano,72,,normal,ESPN
 2002-0164,Brescia,Stephen Appiah,6,,normal,ESPN
-2002-0164,Piacenza,Dario Hubner,17,,normal,ESPN
+2002-0164,Piacenza,Dario Hübner,17,,normal,ESPN
 2002-0164,Brescia,Roberto Baggio,32,,normal,ESPN
 2002-0164,Brescia,Luca Toni,46,,normal,ESPN
 2002-0164,Brescia,Igli Tare,87,,normal,ESPN
@@ -1231,7 +1231,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0171,Inter de Milão,Okan Buruk,57,,normal,ESPN
 2002-0172,Juventus,David Trezeguet,7,,penalti,ESPN
 2002-0173,Udinese,Marek Jankulovski,18,,normal,ESPN
-2002-0173,Piacenza,Dario Hubner,78,,normal,ESPN
+2002-0173,Piacenza,Dario Hübner,78,,normal,ESPN
 2002-0173,Udinese,Roberto Muzzi,84,,normal,ESPN
 2002-0174,Perugia,Fabrizio Miccoli,36,,normal,ESPN
 2002-0175,Atalanta,Alex Pinardi,28,,normal,ESPN
@@ -1262,7 +1262,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0186,Juventus,Marco Di Vaio,13,,normal,ESPN
 2002-0186,Juventus,Alessio Tacchinardi,29,,normal,ESPN
 2002-0186,Parma,Adrian Mutu,90,,normal,ESPN
-2002-0187,Piacenza,Dario Hubner,18,,penalti,ESPN
+2002-0187,Piacenza,Dario Hübner,18,,penalti,ESPN
 2002-0187,Piacenza,Enzo Maresca,39,,normal,ESPN
 2002-0187,Piacenza,Ciro De Cesare,61,,normal,ESPN
 2002-0187,Bologna,Claudio Bellucci,83,,normal,ESPN
@@ -1291,7 +1291,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0195,Inter de Milão,Gabriel Batistuta,63,,normal,ESPN
 2002-0195,Inter de Milão,Christian Vieri,65,,normal,ESPN
 2002-0195,Inter de Milão,Christian Vieri,67,,normal,ESPN
-2002-0195,Piacenza,Dario Hubner,89,,normal,ESPN
+2002-0195,Piacenza,Dario Hübner,89,,normal,ESPN
 2002-0197,Modena,Giuseppe Sculli,75,,normal,ESPN
 2002-0198,Udinese,Nestor Sensini,35,,normal,ESPN
 2002-0198,Roma,Vincenzo Montella,53,,normal,ESPN
@@ -1336,7 +1336,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0213,Empoli,Vince Grella,55,,normal,ESPN
 2002-0213,Empoli,Francesco Tavano,68,,normal,ESPN
 2002-0213,Empoli,Marco Borriello,81,,normal,ESPN
-2002-0213,Piacenza,Dario Hubner,89,,normal,ESPN
+2002-0213,Piacenza,Dario Hübner,89,,normal,ESPN
 2002-0214,Modena,Giuseppe Colucci,13,,normal,ESPN
 2002-0214,Perugia,Zissis Vryzas,31,,normal,ESPN
 2002-0215,Torino,Marco Ferrante,12,,penalti,ESPN
@@ -1360,7 +1360,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0224,Lazio,Bernardo Corradi,40,,normal,ESPN
 2002-0224,Lazio,Diego Pablo Simeone,70,,normal,ESPN
 2002-0224,Lazio,Lucas Castroman,84,,normal,ESPN
-2002-0225,Piacenza,Dario Hubner,41,,normal,ESPN
+2002-0225,Piacenza,Dario Hübner,41,,normal,ESPN
 2002-0225,Piacenza,Ciro De Cesare,88,,normal,ESPN
 2002-0226,Milan,Andriy Shevchenko,4,,normal,ESPN
 2002-0226,Juventus,Igor Tudor,9,,normal,ESPN
@@ -1427,7 +1427,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0248,Juventus,Gianluca Zambrotta,86,,normal,ESPN
 2002-0248,Juventus,Mauro Camoranesi,90,,normal,ESPN
 2002-0249,Chievo,Sasa Bjelanovic,8,,normal,ESPN
-2002-0249,Empoli,Antonio Busce,23,,normal,ESPN
+2002-0249,Empoli,Antonio Buscé,23,,normal,ESPN
 2002-0249,Empoli,Stefano Lucchini,61,,normal,ESPN
 2002-0251,Torino,Alessandro Conticchio,59,,normal,ESPN
 2002-0251,Piacenza,Enzo Maresca,60,,normal,ESPN
@@ -1474,7 +1474,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0268,Juventus,Alessandro Del Piero,86,,normal,ESPN
 2002-0269,Piacenza,Eusebio Di Francesco,5,,normal,ESPN
 2002-0269,Piacenza,Hugo Campagnaro,37,,normal,ESPN
-2002-0269,Piacenza,Dario Hubner,42,,normal,ESPN
+2002-0269,Piacenza,Dario Hübner,42,,normal,ESPN
 2002-0269,Perugia,Ferreira Ze Maria,50,,normal,ESPN
 2002-0269,Piacenza,Hugo Campagnaro,63,,normal,ESPN
 2002-0269,Piacenza,Claudio Ferrarese,80,,normal,ESPN
@@ -1517,8 +1517,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0286,Juventus,Marco Di Vaio,46,,normal,ESPN
 2002-0286,Perugia,Fabio Grosso,90,,normal,ESPN
 2002-0287,Reggina,David Di Michele,67,,normal,ESPN
-2002-0287,Piacenza,Dario Hubner,70,,normal,ESPN
-2002-0287,Piacenza,Dario Hubner,75,,normal,ESPN
+2002-0287,Piacenza,Dario Hübner,70,,normal,ESPN
+2002-0287,Piacenza,Dario Hübner,75,,normal,ESPN
 2002-0287,Reggina,Santos Batista Mozart,77,,normal,ESPN
 2002-0288,Modena,Diomansy Kamara,39,,normal,ESPN
 2002-0288,Udinese,David Pizarro,42,,penalti,ESPN
@@ -1539,7 +1539,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0294,Inter de Milão,Simone Pavan,28,,contra,ESPN
 2002-0294,Inter de Milão,Mohammed Kallon,36,,normal,ESPN
 2002-0295,Piacenza,Enzo Maresca,33,,normal,ESPN
-2002-0295,Piacenza,Dario Hubner,39,,normal,ESPN
+2002-0295,Piacenza,Dario Hübner,39,,normal,ESPN
 2002-0295,Parma,Alberto Gilardino,65,,normal,ESPN
 2002-0295,Parma,Adriano,70,,normal,ESPN
 2002-0295,Parma,Adrian Mutu,88,,normal,ESPN
@@ -1571,11 +1571,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0304,Chievo,Oliver Bierhoff,74,,normal,ESPN
 2002-0304,Chievo,Oliver Bierhoff,79,,normal,ESPN
 2002-0304,Juventus,Cristian Zenoni,87,,normal,ESPN
-2002-0305,Piacenza,Dario Hubner,7,,normal,ESPN
+2002-0305,Piacenza,Dario Hübner,7,,normal,ESPN
 2002-0305,Piacenza,Enzo Maresca,17,,penalti,ESPN
 2002-0305,Milan,Christian Brocchi,30,,penalti,ESPN
 2002-0305,Piacenza,Marco Marchionni,31,,normal,ESPN
-2002-0305,Piacenza,Dario Hubner,83,,normal,ESPN
+2002-0305,Piacenza,Dario Hübner,83,,normal,ESPN
 2002-0305,Milan,Christian Brocchi,90,,normal,ESPN
 2002-0306,Udinese,David Pizarro,66,,penalti,ESPN
 2002-0306,Udinese,Marek Jankulovski,82,,normal,ESPN
@@ -2089,7 +2089,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0198,Udinese,Dino Fava,58,,normal,ESPN
 2003-0198,Udinese,Marek Jankulovski,84,,normal,ESPN
 2003-0198,Udinese,David Pizarro,86,,normal,ESPN
-2003-0200,Empoli,Antonio Busce,22,,normal,ESPN
+2003-0200,Empoli,Antonio Buscé,22,,normal,ESPN
 2003-0200,Empoli,Sanchez Emilson Cribari,41,,normal,ESPN
 2003-0201,Perugia,Fabrizio Ravanelli,31,,normal,ESPN
 2003-0201,Bologna,Claudio Bellucci,61,,normal,ESPN
@@ -4109,7 +4109,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0293,Messina,Arturo Di Napoli,69,,normal,ESPN
 2005-0294,Chievo,Victor Obinna,4,,penalti,ESPN
 2005-0294,Siena,Paolo Foglio,28,,penalti,ESPN
-2005-0294,Chievo,Marco Malago,55,,normal,ESPN
+2005-0294,Chievo,Marco Malagò,55,,normal,ESPN
 2005-0294,Chievo,Matteo Brighi,67,,normal,ESPN
 2005-0294,Chievo,Amauri,81,,normal,ESPN
 2005-0295,Inter de Milão,Luis Figo,37,,normal,ESPN
@@ -4146,7 +4146,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0307,Reggina,Alessandro Lucarelli,7,,normal,ESPN
 2005-0307,Reggina,Giacomo Tedesco,20,,normal,ESPN
 2005-0308,Empoli,Francesco Tavano,39,,normal,ESPN
-2005-0308,Empoli,Antonio Busce,51,,normal,ESPN
+2005-0308,Empoli,Antonio Buscé,51,,normal,ESPN
 2005-0308,Livorno,Cristiano Lucarelli,87,,penalti,ESPN
 2005-0309,Lazio,Massimo Oddo,70,,normal,ESPN
 2005-0309,Lazio,Massimo Oddo,89,,penalti,ESPN
@@ -4199,8 +4199,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0326,Lecce,Gennaro Delvecchio,90,3,normal,ESPN
 2005-0327,Cagliari,David Suazo,44,,normal,ESPN
 2005-0327,Palermo FC,David Di Michele,90,4,normal,ESPN
-2005-0328,Empoli,Antonio Busce,29,,normal,ESPN
-2005-0328,Empoli,Antonio Busce,49,,normal,ESPN
+2005-0328,Empoli,Antonio Buscé,29,,normal,ESPN
+2005-0328,Empoli,Antonio Buscé,49,,normal,ESPN
 2005-0328,Sampdoria,Francesco Flachi,61,,penalti,ESPN
 2005-0329,Fiorentina,Luca Toni,47,,normal,ESPN
 2005-0329,Juventus,Alessandro Del Piero,62,,normal,ESPN
@@ -4344,7 +4344,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0380,Palermo FC,Denis Godeas,32,,normal,ESPN
 2006-0001,Inter de Milão,Esteban Cambiasso,11,,normal,ESPN
 2006-0001,Inter de Milão,Esteban Cambiasso,41,,normal,ESPN
-2006-0001,Inter de Milão,Zlatan Ibrahimovic,61,,normal,ESPN
+2006-0001,Inter de Milão,Zlatan Ibrahimović,61,,normal,ESPN
 2006-0001,Fiorentina,Luca Toni,69,,normal,ESPN
 2006-0001,Fiorentina,Luca Toni,79,,normal,ESPN
 2006-0002,Roma,Daniele De Rossi,45,,normal,ESPN
@@ -4505,7 +4505,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0076,Inter de Milão,Marc Pfertzel,2,,contra,ESPN
 2006-0076,Inter de Milão,Marco Materazzi,13,,normal,ESPN
 2006-0076,Livorno,Cristiano Lucarelli,70,,normal,ESPN
-2006-0076,Inter de Milão,Zlatan Ibrahimovic,71,,normal,ESPN
+2006-0076,Inter de Milão,Zlatan Ibrahimović,71,,normal,ESPN
 2006-0076,Inter de Milão,Julio Cruz,78,,normal,ESPN
 2006-0077,Reggina,Nicola Amoruso,33,,normal,ESPN
 2006-0077,Parma,Igor Budan,39,,normal,ESPN
@@ -4520,7 +4520,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0080,Palermo FC,David Di Michele,41,,penalti,ESPN
 2006-0081,Inter de Milão,Hernán Crespo,17,,normal,ESPN
 2006-0081,Inter de Milão,Dejan Stankovic,22,,normal,ESPN
-2006-0081,Inter de Milão,Zlatan Ibrahimovic,47,,normal,ESPN
+2006-0081,Inter de Milão,Zlatan Ibrahimović,47,,normal,ESPN
 2006-0081,Milan,Clarence Seedorf,50,,normal,ESPN
 2006-0081,Inter de Milão,Marco Materazzi,68,,normal,ESPN
 2006-0081,Milan,Alberto Gilardino,75,,normal,ESPN
@@ -4585,7 +4585,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0107,Lazio,Stefano Mauri,74,,normal,ESPN
 2006-0107,Lazio,Massimo Oddo,78,,falta,ESPN
 2006-0107,Lazio,Tommaso Rocchi,82,,normal,ESPN
-2006-0108,Inter de Milão,Zlatan Ibrahimovic,15,,normal,ESPN
+2006-0108,Inter de Milão,Zlatan Ibrahimović,15,,normal,ESPN
 2006-0108,Parma,Igor Budan,26,,normal,ESPN
 2006-0108,Inter de Milão,Julio Cruz,90,2,normal,ESPN
 2006-0109,Sampdoria,Emiliano Bonazzoli,19,,normal,ESPN
@@ -4646,7 +4646,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0129,Roma,Christian Panucci,44,,normal,ESPN
 2006-0129,Roma,Francesco Totti,74,,normal,ESPN
 2006-0129,Sampdoria,Francesco Flachi,90,2,penalti,ESPN
-2006-0130,Inter de Milão,Zlatan Ibrahimovic,7,,normal,ESPN
+2006-0130,Inter de Milão,Zlatan Ibrahimović,7,,normal,ESPN
 2006-0130,Palermo FC,Amauri,45,1,normal,ESPN
 2006-0130,Inter de Milão,Patrick Vieira,61,,normal,ESPN
 2006-0131,Atalanta,Riccardo Zampagna,20,,normal,ESPN
@@ -4684,7 +4684,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0146,Catania,Gionathan Spinesi,68,,normal,ESPN
 2006-0147,Fiorentina,Adrian Mutu,80,,normal,ESPN
 2006-0148,Inter de Milão,Hernán Crespo,61,,normal,ESPN
-2006-0148,Inter de Milão,Zlatan Ibrahimovic,78,,normal,ESPN
+2006-0148,Inter de Milão,Zlatan Ibrahimović,78,,normal,ESPN
 2006-0148,Inter de Milão,Walter Samuel,87,,normal,ESPN
 2006-0149,Lazio,Cristian Ledesma,44,,normal,ESPN
 2006-0149,Lazio,Massimo Oddo,52,,penalti,ESPN
@@ -4708,7 +4708,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0156,Torino,Alessandro Rosina,59,,penalti,ESPN
 2006-0156,Torino,Alessandro Rosina,90,1,normal,ESPN
 2006-0157,Inter de Milão,Marco Materazzi,49,,normal,ESPN
-2006-0157,Inter de Milão,Zlatan Ibrahimovic,59,,normal,ESPN
+2006-0157,Inter de Milão,Zlatan Ibrahimović,59,,normal,ESPN
 2006-0158,Chievo,Andrea Zanchetta,23,,penalti,ESPN
 2006-0158,Parma,Igor Budan,26,,normal,ESPN
 2006-0158,Parma,Daniele Dessena,58,,normal,ESPN
@@ -4782,7 +4782,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0180,Empoli,Davide Matteini,77,,normal,ESPN
 2006-0181,Inter de Milão,Adriano,24,,normal,ESPN
 2006-0181,Torino,Stefano Fiore,58,,normal,ESPN
-2006-0181,Inter de Milão,Zlatan Ibrahimovic,60,,normal,ESPN
+2006-0181,Inter de Milão,Zlatan Ibrahimović,60,,normal,ESPN
 2006-0181,Inter de Milão,Marco Materazzi,85,,penalti,ESPN
 2006-0182,Roma,Alessandro Mancini,39,,normal,ESPN
 2006-0182,Messina,Alessandro Parisi,90,1,penalti,ESPN
@@ -4819,7 +4819,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0196,Fiorentina,Luca Toni,5,,normal,ESPN
 2006-0196,Inter de Milão,Dejan Stankovic,19,,normal,ESPN
 2006-0196,Inter de Milão,Adriano,24,,normal,ESPN
-2006-0196,Inter de Milão,Zlatan Ibrahimovic,71,,normal,ESPN
+2006-0196,Inter de Milão,Zlatan Ibrahimović,71,,normal,ESPN
 2006-0198,Parma,Giuseppe Rossi,75,,normal,ESPN
 2006-0199,Udinese,Vincenzo Iaquinta,76,,normal,ESPN
 2006-0200,Catania,Fabio Caserta,52,,normal,ESPN
@@ -4845,7 +4845,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0207,Catania,Takayuki Morimoto,88,,normal,ESPN
 2006-0208,Reggina,Luca Vigiani,47,,normal,ESPN
 2006-0208,Reggina,Luca Vigiani,58,,normal,ESPN
-2006-0210,Inter de Milão,Zlatan Ibrahimovic,38,,normal,ESPN
+2006-0210,Inter de Milão,Zlatan Ibrahimović,38,,normal,ESPN
 2006-0210,Inter de Milão,Maicon,75,,normal,ESPN
 2006-0211,Palermo FC,Andrea Caracciolo,50,,normal,ESPN
 2006-0211,Catania,Fabio Caserta,59,,normal,ESPN
@@ -4914,7 +4914,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0240,Inter de Milão,Santiago Solari,49,,normal,ESPN
 2006-0240,Inter de Milão,Fabio Grosso,57,,normal,ESPN
 2006-0240,Catania,Gionathan Spinesi,65,,normal,ESPN
-2006-0240,Inter de Milão,Zlatan Ibrahimovic,67,,normal,ESPN
+2006-0240,Inter de Milão,Zlatan Ibrahimović,67,,normal,ESPN
 2006-0240,Catania,Giorgio Corona,74,,normal,ESPN
 2006-0240,Inter de Milão,Julio Cruz,78,,normal,ESPN
 2006-0241,Parma,Igor Budan,8,,normal,ESPN
@@ -4949,7 +4949,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0252,Milan,Clarence Seedorf,90,3,normal,ESPN
 2006-0253,Livorno,Cristiano Lucarelli,27,,falta,ESPN
 2006-0253,Inter de Milão,Julio Cruz,35,,normal,ESPN
-2006-0253,Inter de Milão,Zlatan Ibrahimovic,66,,normal,ESPN
+2006-0253,Inter de Milão,Zlatan Ibrahimović,66,,normal,ESPN
 2006-0254,Ascoli,Andrea Soncin,31,,normal,ESPN
 2006-0254,Roma,Christian Wilhelmsson,85,,normal,ESPN
 2006-0255,Messina,Christian Riganò,45,,normal,ESPN
@@ -4987,7 +4987,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0267,Livorno,Cristiano Lucarelli,90,2,falta,ESPN
 2006-0268,Milan,Ronaldo,40,,normal,ESPN
 2006-0268,Inter de Milão,Julio Cruz,54,,normal,ESPN
-2006-0268,Inter de Milão,Zlatan Ibrahimovic,75,,normal,ESPN
+2006-0268,Inter de Milão,Zlatan Ibrahimović,75,,normal,ESPN
 2006-0269,Reggina,Giacomo Tedesco,26,,normal,ESPN
 2006-0269,Lazio,Christian Manfredini,45,,normal,ESPN
 2006-0269,Lazio,Goran Pandev,45,1,normal,ESPN
@@ -5002,8 +5002,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0273,Torino,Alessandro Rosina,77,,penalti,ESPN
 2006-0273,Torino,Roberto Stellone,85,,normal,ESPN
 2006-0274,Milan,Massimo Ambrosini,40,,normal,ESPN
-2006-0276,Inter de Milão,Zlatan Ibrahimovic,65,,normal,ESPN
-2006-0276,Inter de Milão,Zlatan Ibrahimovic,73,,normal,ESPN
+2006-0276,Inter de Milão,Zlatan Ibrahimović,65,,normal,ESPN
+2006-0276,Inter de Milão,Zlatan Ibrahimović,73,,normal,ESPN
 2006-0276,Ascoli,Massimo Bonanni,90,3,penalti,ESPN
 2006-0277,Chievo,Matteo Brighi,50,,normal,ESPN
 2006-0277,Chievo,Erion Bogdani,55,,normal,ESPN
@@ -5319,8 +5319,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0009,Cagliari,Pasquale Foggia,59,,penalti,ESPN
 2007-0010,Roma,Philippe Mexes,3,,normal,ESPN
 2007-0010,Roma,Alberto Aquilani,27,,normal,ESPN
-2007-0011,Inter de Milão,Zlatan Ibrahimovic,14,,normal,ESPN
-2007-0011,Inter de Milão,Zlatan Ibrahimovic,83,,normal,ESPN
+2007-0011,Inter de Milão,Zlatan Ibrahimović,14,,normal,ESPN
+2007-0011,Inter de Milão,Zlatan Ibrahimović,83,,normal,ESPN
 2007-0012,Palermo FC,Leandro Rinaudo,10,,normal,ESPN
 2007-0012,Palermo FC,Fabrizio Miccoli,23,,falta,ESPN
 2007-0012,Palermo FC,Fabrizio Miccoli,37,,normal,ESPN
@@ -5372,9 +5372,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0032,Udinese,Antonio Di Natale,5,,normal,ESPN
 2007-0032,Udinese,Antonio Di Natale,62,,normal,ESPN
 2007-0033,Livorno,Daniele De Vezze,1,,normal,ESPN
-2007-0033,Inter de Milão,Zlatan Ibrahimovic,35,,normal,ESPN
+2007-0033,Inter de Milão,Zlatan Ibrahimović,35,,normal,ESPN
 2007-0033,Livorno,Massimo Loviso,62,,penalti,ESPN
-2007-0033,Inter de Milão,Zlatan Ibrahimovic,72,,penalti,ESPN
+2007-0033,Inter de Milão,Zlatan Ibrahimović,72,,penalti,ESPN
 2007-0034,Juventus,David Trezeguet,17,,normal,ESPN
 2007-0034,Roma,Francesco Totti,30,,normal,ESPN
 2007-0034,Roma,Francesco Totti,36,,normal,ESPN
@@ -5398,8 +5398,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0044,Udinese,Asamoah Gyan,51,,normal,ESPN
 2007-0044,Genoa,Marco Borriello,74,,penalti,ESPN
 2007-0044,Udinese,Giandomenico Mesto,77,,normal,ESPN
-2007-0045,Inter de Milão,Zlatan Ibrahimovic,23,,normal,ESPN
-2007-0045,Inter de Milão,Zlatan Ibrahimovic,49,,normal,ESPN
+2007-0045,Inter de Milão,Zlatan Ibrahimović,23,,normal,ESPN
+2007-0045,Inter de Milão,Zlatan Ibrahimović,49,,normal,ESPN
 2007-0045,Inter de Milão,Luis Figo,58,,normal,ESPN
 2007-0046,Juventus,Nicola Legrottaglie,48,,normal,ESPN
 2007-0046,Juventus,Hasan Salihamidzic,50,,normal,ESPN
@@ -5418,7 +5418,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0051,Fiorentina,Pablo Osvaldo,45,,normal,ESPN
 2007-0051,Fiorentina,Pablo Osvaldo,67,,normal,ESPN
 2007-0051,Fiorentina,Mario Santana,69,,normal,ESPN
-2007-0052,Inter de Milão,Zlatan Ibrahimovic,29,,penalti,ESPN
+2007-0052,Inter de Milão,Zlatan Ibrahimović,29,,penalti,ESPN
 2007-0052,Roma,Simone Perrotta,53,,normal,ESPN
 2007-0052,Inter de Milão,Hernán Crespo,57,,normal,ESPN
 2007-0052,Inter de Milão,Julio Cruz,60,,normal,ESPN
@@ -5630,7 +5630,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0137,Torino,Salvatore Lanna,55,,normal,ESPN
 2007-0138,Roma,Rodrigo Taddei,28,,normal,ESPN
 2007-0138,Roma,Rodrigo Taddei,36,,normal,ESPN
-2007-0139,Inter de Milão,Zlatan Ibrahimovic,22,,penalti,ESPN
+2007-0139,Inter de Milão,Zlatan Ibrahimović,22,,penalti,ESPN
 2007-0139,Inter de Milão,Maicon,33,,normal,ESPN
 2007-0139,Inter de Milão,David Suazo,55,,normal,ESPN
 2007-0140,Lazio,Tommaso Rocchi,8,,normal,ESPN
@@ -5648,7 +5648,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0144,Siena,Simone Loria,20,,normal,ESPN
 2007-0144,Siena,Mario Frick,24,,normal,ESPN
 2007-0144,Genoa,Luciano Figueroa,89,,normal,ESPN
-2007-0145,Inter de Milão,Zlatan Ibrahimovic,38,,penalti,ESPN
+2007-0145,Inter de Milão,Zlatan Ibrahimović,38,,penalti,ESPN
 2007-0145,Inter de Milão,Julio Cruz,50,,normal,ESPN
 2007-0145,Inter de Milão,Luis Jimenez,52,,normal,ESPN
 2007-0145,Inter de Milão,Iván Córdoba,76,,normal,ESPN
@@ -5720,10 +5720,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0170,Milan,Ronaldo,46,,normal,ESPN
 2007-0170,Milan,Kaká,68,,normal,ESPN
 2007-0170,Milan,Alexandre Pato,74,,normal,ESPN
-2007-0171,Inter de Milão,Zlatan Ibrahimovic,26,,penalti,ESPN
+2007-0171,Inter de Milão,Zlatan Ibrahimović,26,,penalti,ESPN
 2007-0171,Siena,Iván Córdoba,31,,contra,ESPN
 2007-0171,Inter de Milão,Esteban Cambiasso,45,1,normal,ESPN
-2007-0171,Inter de Milão,Zlatan Ibrahimovic,52,,normal,ESPN
+2007-0171,Inter de Milão,Zlatan Ibrahimović,52,,normal,ESPN
 2007-0171,Siena,Fernando Forestieri,90,2,normal,ESPN
 2007-0172,Atalanta,Ferreira Pinto,17,,normal,ESPN
 2007-0172,Roma,Francesco Totti,38,,normal,ESPN
@@ -5753,8 +5753,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0182,Inter de Milão,Esteban Cambiasso,30,,normal,ESPN
 2007-0182,Parma,Luca Cigarini,40,,normal,ESPN
 2007-0182,Parma,Andrea Gasbarroni,69,,falta,ESPN
-2007-0182,Inter de Milão,Zlatan Ibrahimovic,88,,penalti,ESPN
-2007-0182,Inter de Milão,Zlatan Ibrahimovic,90,3,normal,ESPN
+2007-0182,Inter de Milão,Zlatan Ibrahimović,88,,penalti,ESPN
+2007-0182,Inter de Milão,Zlatan Ibrahimović,90,3,normal,ESPN
 2007-0184,Reggina,Franco Brienza,67,,normal,ESPN
 2007-0184,Reggina,Francesco Cozza,80,,normal,ESPN
 2007-0185,Napoli,Marek Hamsik,5,,normal,ESPN
@@ -5800,7 +5800,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0204,Genoa,Danilo,13,,normal,ESPN
 2007-0204,Catania,Cesare Bovo,59,,contra,ESPN
 2007-0204,Genoa,Marco Borriello,71,,penalti,ESPN
-2007-0205,Inter de Milão,Zlatan Ibrahimovic,34,,penalti,ESPN
+2007-0205,Inter de Milão,Zlatan Ibrahimović,34,,penalti,ESPN
 2007-0206,Cagliari,Paolo Bianco,55,,normal,ESPN
 2007-0206,Juventus,Pavel Nedved,56,,normal,ESPN
 2007-0207,Lazio,Stefano Mauri,37,,normal,ESPN
@@ -5938,7 +5938,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0259,Sampdoria,Antonio Cassano,52,,normal,ESPN
 2007-0260,Udinese,Fabio Quagliarella,29,,normal,ESPN
 2007-0260,Udinese,Antonio Di Natale,32,,normal,ESPN
-2007-0261,Inter de Milão,Zlatan Ibrahimovic,14,,penalti,ESPN
+2007-0261,Inter de Milão,Zlatan Ibrahimović,14,,penalti,ESPN
 2007-0261,Inter de Milão,Nicolás Burdisso,34,,normal,ESPN
 2007-0262,Palermo FC,Fabio Simplicio,32,,normal,ESPN
 2007-0262,Udinese,Felipe,64,,normal,ESPN
@@ -6246,10 +6246,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0378,Lazio,Tommaso Rocchi,14,,normal,ESPN
 2007-0378,Lazio,Fabio Firmani,71,,normal,ESPN
 2007-0378,Napoli,Maurizio Domizzi,83,,normal,ESPN
-2007-0379,Inter de Milão,Zlatan Ibrahimovic,62,,normal,ESPN
-2007-0379,Inter de Milão,Zlatan Ibrahimovic,79,,normal,ESPN
+2007-0379,Inter de Milão,Zlatan Ibrahimović,62,,normal,ESPN
+2007-0379,Inter de Milão,Zlatan Ibrahimović,79,,normal,ESPN
 2007-0380,Fiorentina,Pablo Osvaldo,76,,normal,ESPN
-2008-0001,Inter de Milão,Zlatan Ibrahimovic,33,,normal,ESPN
+2008-0001,Inter de Milão,Zlatan Ibrahimović,33,,normal,ESPN
 2008-0001,Sampdoria,Gennaro Delvecchio,68,,normal,ESPN
 2008-0002,Udinese,Antonio Di Natale,9,,normal,ESPN
 2008-0002,Udinese,Antonio Di Natale,34,,normal,ESPN
@@ -6309,7 +6309,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0026,Chievo,Antonio Langella,51,,normal,ESPN
 2008-0027,Inter de Milão,Marco Pisano,24,,contra,ESPN
 2008-0027,Inter de Milão,Maicon,26,,normal,ESPN
-2008-0027,Inter de Milão,Zlatan Ibrahimovic,51,,normal,ESPN
+2008-0027,Inter de Milão,Zlatan Ibrahimović,51,,normal,ESPN
 2008-0027,Torino,Elvis Abbruscato,76,,normal,ESPN
 2008-0028,Siena,Daniele Ficagna,38,,normal,ESPN
 2008-0028,Lecce,Fabio Caserta,56,,normal,ESPN
@@ -6354,7 +6354,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0050,Udinese,Fabio Quagliarella,22,,normal,ESPN
 2008-0050,Udinese,Simone Pepe,29,,normal,ESPN
 2008-0050,Siena,Houssine Kharja,38,,normal,ESPN
-2008-0051,Inter de Milão,Zlatan Ibrahimovic,25,,normal,ESPN
+2008-0051,Inter de Milão,Zlatan Ibrahimović,25,,normal,ESPN
 2008-0051,Inter de Milão,Adriano,50,,penalti,ESPN
 2008-0051,Bologna,Vangelis Moras,56,,normal,ESPN
 2008-0052,Lecce,Simone Tiribocchi,26,,normal,ESPN
@@ -6389,8 +6389,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0063,Milan,Ronaldinho,55,,penalti,ESPN
 2008-0063,Milan,Ronaldinho,66,,normal,ESPN
 2008-0063,Milan,Filippo Inzaghi,90,,normal,ESPN
-2008-0064,Inter de Milão,Zlatan Ibrahimovic,5,,normal,ESPN
-2008-0064,Inter de Milão,Zlatan Ibrahimovic,47,,normal,ESPN
+2008-0064,Inter de Milão,Zlatan Ibrahimović,5,,normal,ESPN
+2008-0064,Inter de Milão,Zlatan Ibrahimović,47,,normal,ESPN
 2008-0064,Inter de Milão,Dejan Stankovic,54,,normal,ESPN
 2008-0064,Inter de Milão,Victor Obinna,56,,normal,ESPN
 2008-0065,Bologna,Sergio Volpi,5,,falta,ESPN
@@ -6499,8 +6499,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0110,Juventus,Vincenzo Iaquinta,85,,normal,ESPN
 2008-0110,Genoa,Diego Milito,89,,penalti,ESPN
 2008-0110,Juventus,Sokratis Papastathopoulos,90,2,contra,ESPN
-2008-0111,Inter de Milão,Zlatan Ibrahimovic,46,,normal,ESPN
-2008-0111,Inter de Milão,Zlatan Ibrahimovic,62,,falta,ESPN
+2008-0111,Inter de Milão,Zlatan Ibrahimović,46,,normal,ESPN
+2008-0111,Inter de Milão,Zlatan Ibrahimović,62,,falta,ESPN
 2008-0112,Milan,Kaká,15,,penalti,ESPN
 2008-0113,Siena,Abdelkader Ghezzal,22,,normal,ESPN
 2008-0113,Bologna,Marco Di Vaio,45,2,penalti,ESPN
@@ -6576,7 +6576,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0140,Roma,Jérémy Ménez,69,,normal,ESPN
 2008-0141,Inter de Milão,Walter Samuel,2,,normal,ESPN
 2008-0141,Inter de Milão,Mobido Diakité,45,4,contra,ESPN
-2008-0141,Inter de Milão,Zlatan Ibrahimovic,55,,normal,ESPN
+2008-0141,Inter de Milão,Zlatan Ibrahimović,55,,normal,ESPN
 2008-0142,Milan,Kaká,65,,normal,ESPN
 2008-0143,Atalanta,Jaime Valdés,20,,normal,ESPN
 2008-0143,Atalanta,Cristiano Doni,78,,normal,ESPN
@@ -6613,8 +6613,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0155,Inter de Milão,Dejan Stankovic,47,,normal,ESPN
 2008-0155,Chievo,Sergio Pellissier,51,,normal,ESPN
 2008-0155,Chievo,Simone Bentivoglio,65,,normal,ESPN
-2008-0155,Inter de Milão,Zlatan Ibrahimovic,79,,normal,ESPN
-2008-0155,Inter de Milão,Zlatan Ibrahimovic,88,,normal,ESPN
+2008-0155,Inter de Milão,Zlatan Ibrahimović,79,,normal,ESPN
+2008-0155,Inter de Milão,Zlatan Ibrahimović,88,,normal,ESPN
 2008-0156,Juventus,Alessandro Del Piero,16,,penalti,ESPN
 2008-0156,Milan,Alexandre Pato,31,,normal,ESPN
 2008-0156,Juventus,Giorgio Chiellini,34,,normal,ESPN
@@ -6659,7 +6659,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0170,Genoa,Bosko Jankovic,48,,normal,ESPN
 2008-0170,Genoa,Thiago Motta,84,,normal,ESPN
 2008-0171,Cagliari,Robert Acquafresca,65,,normal,ESPN
-2008-0171,Inter de Milão,Zlatan Ibrahimovic,77,,normal,ESPN
+2008-0171,Inter de Milão,Zlatan Ibrahimović,77,,normal,ESPN
 2008-0172,Lecce,Guillermo Giacomazzi,6,,normal,ESPN
 2008-0172,Fiorentina,Felipe Melo,24,,normal,ESPN
 2008-0172,Lecce,Josè Ignacio Castillo,28,,normal,ESPN
@@ -6690,7 +6690,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0183,Atalanta,Sergio Floccari,18,,normal,ESPN
 2008-0183,Atalanta,Cristiano Doni,28,,falta,ESPN
 2008-0183,Atalanta,Cristiano Doni,33,,normal,ESPN
-2008-0183,Inter de Milão,Zlatan Ibrahimovic,90,2,normal,ESPN
+2008-0183,Inter de Milão,Zlatan Ibrahimović,90,2,normal,ESPN
 2008-0184,Cagliari,Daniele Conti,4,,falta,ESPN
 2008-0184,Cagliari,Davide Biondini,20,,normal,ESPN
 2008-0185,Bologna,Marco Di Vaio,49,,normal,ESPN
@@ -6747,7 +6747,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0204,Bologna,Sergio Volpi,80,,falta,ESPN
 2008-0205,Cagliari,Robert Acquafresca,37,,normal,ESPN
 2008-0206,Inter de Milão,Dejan Stankovic,5,,normal,ESPN
-2008-0206,Inter de Milão,Zlatan Ibrahimovic,71,,normal,ESPN
+2008-0206,Inter de Milão,Zlatan Ibrahimović,71,,normal,ESPN
 2008-0207,Lecce,Giuseppe Vives,56,,normal,ESPN
 2008-0207,Chievo,Andrea Mantovani,88,,normal,ESPN
 2008-0208,Sampdoria,Gennaro Delvecchio,13,,normal,ESPN
@@ -6788,7 +6788,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0220,Fiorentina,Alberto Gilardino,90,3,normal,ESPN
 2008-0221,Reggina,Davide Di Gennaro,33,,normal,ESPN
 2008-0221,Milan,Kaká,67,,penalti,ESPN
-2008-0222,Inter de Milão,Zlatan Ibrahimovic,12,,normal,ESPN
+2008-0222,Inter de Milão,Zlatan Ibrahimović,12,,normal,ESPN
 2008-0222,Inter de Milão,Luis Figo,71,,normal,ESPN
 2008-0222,Inter de Milão,Dejan Stankovic,82,,normal,ESPN
 2008-0223,Fiorentina,Alberto Gilardino,90,,normal,ESPN
@@ -6874,7 +6874,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0260,Udinese,Giovanni Pasquale,90,4,normal,ESPN
 2008-0261,Udinese,Felipe,54,,normal,ESPN
 2008-0261,Roma,Mirko Vucinic,61,,normal,ESPN
-2008-0262,Inter de Milão,Zlatan Ibrahimovic,2,,normal,ESPN
+2008-0262,Inter de Milão,Zlatan Ibrahimović,2,,normal,ESPN
 2008-0262,Inter de Milão,Mario Balotelli,61,,normal,ESPN
 2008-0263,Juventus,Giorgio Chiellini,81,,normal,ESPN
 2008-0264,Milan,Filippo Inzaghi,7,,normal,ESPN
@@ -6906,8 +6906,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0273,Milan,Alexandre Pato,78,,normal,ESPN
 2008-0274,Atalanta,Sergio Floccari,46,,normal,ESPN
 2008-0274,Atalanta,Sergio Floccari,72,,normal,ESPN
-2008-0275,Inter de Milão,Zlatan Ibrahimovic,11,,normal,ESPN
-2008-0275,Inter de Milão,Zlatan Ibrahimovic,90,4,falta,ESPN
+2008-0275,Inter de Milão,Zlatan Ibrahimović,11,,normal,ESPN
+2008-0275,Inter de Milão,Zlatan Ibrahimović,90,4,falta,ESPN
 2008-0276,Chievo,Erion Bogdani,27,,normal,ESPN
 2008-0276,Chievo,Sergio Pellissier,28,,normal,ESPN
 2008-0276,Chievo,Sergio Pellissier,84,,normal,ESPN
@@ -6938,8 +6938,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0286,Genoa,Giuseppe Sculli,59,,normal,ESPN
 2008-0286,Genoa,Diego Milito,90,4,normal,ESPN
 2008-0287,Inter de Milão,Esteban Cambiasso,6,,normal,ESPN
-2008-0287,Inter de Milão,Zlatan Ibrahimovic,10,,penalti,ESPN
-2008-0287,Inter de Milão,Zlatan Ibrahimovic,58,,normal,ESPN
+2008-0287,Inter de Milão,Zlatan Ibrahimović,10,,penalti,ESPN
+2008-0287,Inter de Milão,Zlatan Ibrahimović,58,,normal,ESPN
 2008-0289,Sampdoria,Giampaolo Pazzini,8,,normal,ESPN
 2008-0289,Sampdoria,Paolo Sammarco,24,,normal,ESPN
 2008-0289,Torino,Rolando Bianchi,29,,normal,ESPN
@@ -6987,7 +6987,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0304,Juventus,Vincenzo Iaquinta,84,,normal,ESPN
 2008-0304,Genoa,Raffaele Palladino,88,,normal,ESPN
 2008-0305,Inter de Milão,Mario Balotelli,15,,normal,ESPN
-2008-0305,Inter de Milão,Zlatan Ibrahimovic,39,,penalti,ESPN
+2008-0305,Inter de Milão,Zlatan Ibrahimović,39,,penalti,ESPN
 2008-0305,Palermo FC,Edinson Cavani,73,,normal,ESPN
 2008-0305,Palermo FC,Davide Succi,76,,normal,ESPN
 2008-0306,Lazio,Goran Pandev,2,,normal,ESPN
@@ -7067,7 +7067,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0331,Reggina,Franco Brienza,40,,normal,ESPN
 2008-0331,Reggina,Édgar Barreto,46,,normal,ESPN
 2008-0331,Bologna,Vangelis Moras,87,,normal,ESPN
-2008-0332,Inter de Milão,Zlatan Ibrahimovic,58,,normal,ESPN
+2008-0332,Inter de Milão,Zlatan Ibrahimović,58,,normal,ESPN
 2008-0332,Inter de Milão,Sulley Muntari,70,,normal,ESPN
 2008-0333,Siena,Houssine Kharja,11,,normal,ESPN
 2008-0333,Siena,Massimo Maccarone,25,,normal,ESPN
@@ -7138,7 +7138,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0355,Chievo,Sergio Pellissier,85,,normal,ESPN
 2008-0356,Inter de Milão,Esteban Cambiasso,44,,normal,ESPN
 2008-0356,Inter de Milão,Mario Balotelli,52,,normal,ESPN
-2008-0356,Inter de Milão,Zlatan Ibrahimovic,76,,normal,ESPN
+2008-0356,Inter de Milão,Zlatan Ibrahimović,76,,normal,ESPN
 2008-0357,Atalanta,Luca Cigarini,2,,normal,ESPN
 2008-0357,Juventus,Vincenzo Iaquinta,26,,normal,ESPN
 2008-0357,Juventus,Cristiano Zanetti,36,,normal,ESPN
@@ -7164,7 +7164,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0364,Atalanta,Gianvito Plasmati,50,,normal,ESPN
 2008-0364,Atalanta,Gianvito Plasmati,67,,normal,ESPN
 2008-0364,Palermo FC,Fabrizio Miccoli,75,,normal,ESPN
-2008-0365,Inter de Milão,Zlatan Ibrahimovic,8,,normal,ESPN
+2008-0365,Inter de Milão,Zlatan Ibrahimović,8,,normal,ESPN
 2008-0365,Cagliari,Andrea Cossu,34,,normal,ESPN
 2008-0365,Cagliari,Robert Acquafresca,71,,normal,ESPN
 2008-0366,Napoli,Mariano Bogliacino,28,,normal,ESPN
@@ -7200,11 +7200,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0374,Genoa,Diego Milito,67,,normal,ESPN
 2008-0375,Inter de Milão,Sulley Muntari,6,,normal,ESPN
 2008-0375,Atalanta,Cristiano Doni,10,,normal,ESPN
-2008-0375,Inter de Milão,Zlatan Ibrahimovic,12,,normal,ESPN
+2008-0375,Inter de Milão,Zlatan Ibrahimović,12,,normal,ESPN
 2008-0375,Atalanta,Luca Cigarini,25,,normal,ESPN
 2008-0375,Atalanta,Cristiano Doni,53,,falta,ESPN
 2008-0375,Inter de Milão,Esteban Cambiasso,80,,normal,ESPN
-2008-0375,Inter de Milão,Zlatan Ibrahimovic,81,,normal,ESPN
+2008-0375,Inter de Milão,Zlatan Ibrahimović,81,,normal,ESPN
 2008-0376,Juventus,Vincenzo Iaquinta,3,,normal,ESPN
 2008-0376,Juventus,Vincenzo Iaquinta,59,,normal,ESPN
 2008-0377,Reggina,Cristhian Stuani,45,,penalti,ESPN
@@ -8303,7 +8303,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0036,Inter de Milão,Samuel Eto'o,50,,penalti,ESPN
 2010-0036,Inter de Milão,Samuel Eto'o,63,,penalti,ESPN
 2010-0036,Inter de Milão,Diego Milito,86,,normal,ESPN
-2010-0037,Milan,Zlatan Ibrahimovic,66,,normal,ESPN
+2010-0037,Milan,Zlatan Ibrahimović,66,,normal,ESPN
 2010-0037,Lazio,Sergio Floccari,81,,normal,ESPN
 2010-0038,Napoli,Paolo Cannavaro,9,,normal,ESPN
 2010-0038,Chievo,Sergio Pellissier,22,,normal,ESPN
@@ -8315,7 +8315,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0040,Palermo FC,Josip Ilicic,62,,normal,ESPN
 2010-0040,Palermo FC,Cesare Bovo,85,,falta,ESPN
 2010-0040,Juventus,Vincenzo Iaquinta,87,,normal,ESPN
-2010-0041,Milan,Zlatan Ibrahimovic,49,,normal,ESPN
+2010-0041,Milan,Zlatan Ibrahimović,49,,normal,ESPN
 2010-0042,Roma,Mirko Vucinic,90,1,normal,ESPN
 2010-0043,Cesena,Marco Parolo,48,,normal,ESPN
 2010-0043,Napoli,Ezequiel Lavezzi,72,,normal,ESPN
@@ -8400,12 +8400,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0079,Udinese,Antonio Di Natale,54,,penalti,ESPN
 2010-0079,Palermo FC,Mauricio Pinilla,83,,normal,ESPN
 2010-0080,Milan,Robinho,22,,normal,ESPN
-2010-0080,Milan,Zlatan Ibrahimovic,71,,normal,ESPN
+2010-0080,Milan,Zlatan Ibrahimović,71,,normal,ESPN
 2010-0080,Napoli,Ezequiel Lavezzi,78,,normal,ESPN
 2010-0081,Inter de Milão,Sulley Muntari,45,3,normal,ESPN
 2010-0082,Juventus,Fabio Quagliarella,24,,normal,ESPN
 2010-0082,Juventus,Alessandro Del Piero,65,,normal,ESPN
-2010-0082,Milan,Zlatan Ibrahimovic,82,,normal,ESPN
+2010-0082,Milan,Zlatan Ibrahimović,82,,normal,ESPN
 2010-0083,Roma,Nicolás Burdisso,62,,normal,ESPN
 2010-0083,Roma,Mirko Vucinic,76,,normal,ESPN
 2010-0084,Sampdoria,Giampaolo Pazzini,90,2,normal,ESPN
@@ -8439,7 +8439,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0101,Cesena,Marco Parolo,85,,normal,ESPN
 2010-0102,Milan,Alexandre Pato,19,,normal,ESPN
 2010-0102,Palermo FC,Armin Bacinovic,63,,normal,ESPN
-2010-0102,Milan,Zlatan Ibrahimovic,77,,penalti,ESPN
+2010-0102,Milan,Zlatan Ibrahimović,77,,penalti,ESPN
 2010-0102,Milan,Robinho,83,,normal,ESPN
 2010-0103,Roma,Fabio Simplicio,45,,normal,ESPN
 2010-0103,Roma,Marco Borriello,51,,normal,ESPN
@@ -8460,7 +8460,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0113,Parma,Antonio Candreva,33,,normal,ESPN
 2010-0114,Bologna,Marco Di Vaio,58,,normal,ESPN
 2010-0115,Genoa,Andrea Ranocchia,83,,normal,ESPN
-2010-0116,Milan,Zlatan Ibrahimovic,5,,penalti,ESPN
+2010-0116,Milan,Zlatan Ibrahimović,5,,penalti,ESPN
 2010-0117,Lazio,Mauro Zárate,15,,normal,ESPN
 2010-0117,Lazio,Sergio Floccari,61,,normal,ESPN
 2010-0119,Palermo FC,Javier Pastore,33,,normal,ESPN
@@ -8471,7 +8471,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0120,Udinese,Antonio Di Natale,24,,normal,ESPN
 2010-0120,Udinese,Antonio Di Natale,40,,normal,ESPN
 2010-0120,Udinese,Antonio Floro Flores,55,,normal,ESPN
-2010-0121,Milan,Zlatan Ibrahimovic,45,,normal,ESPN
+2010-0121,Milan,Zlatan Ibrahimović,45,,normal,ESPN
 2010-0122,Roma,Jérémy Ménez,24,,normal,ESPN
 2010-0122,Roma,Marco Borriello,56,,normal,ESPN
 2010-0123,Palermo FC,Josip Ilicic,11,,normal,ESPN
@@ -8532,7 +8532,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0140,Lazio,Hernanes,89,,falta,ESPN
 2010-0141,Milan,Kevin-Prince Boateng,4,,normal,ESPN
 2010-0141,Milan,Robinho,28,,normal,ESPN
-2010-0141,Milan,Zlatan Ibrahimovic,31,,normal,ESPN
+2010-0141,Milan,Zlatan Ibrahimović,31,,normal,ESPN
 2010-0142,Roma,Fabio Simplicio,26,,normal,ESPN
 2010-0142,Roma,Fabio Simplicio,44,,normal,ESPN
 2010-0142,Chievo,Davide Moscardelli,61,,normal,ESPN
@@ -8569,7 +8569,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0154,Roma,Juan,30,,normal,ESPN
 2010-0155,Milan,Kevin-Prince Boateng,9,,normal,ESPN
 2010-0155,Milan,Robinho,35,,normal,ESPN
-2010-0155,Milan,Zlatan Ibrahimovic,60,,normal,ESPN
+2010-0155,Milan,Zlatan Ibrahimović,60,,normal,ESPN
 2010-0156,Brescia,Nicolas Cordova,13,,falta,ESPN
 2010-0157,Cagliari,Nenê,11,,normal,ESPN
 2010-0157,Cagliari,Nenê,27,,normal,ESPN
@@ -8626,7 +8626,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0179,Milan,Medhi Benatia,78,,contra,ESPN
 2010-0179,Milan,Alexandre Pato,82,,normal,ESPN
 2010-0179,Udinese,Germán Denis,89,,normal,ESPN
-2010-0179,Milan,Zlatan Ibrahimovic,90,3,normal,ESPN
+2010-0179,Milan,Zlatan Ibrahimović,90,3,normal,ESPN
 2010-0180,Brescia,Alessandro Diamanti,30,,normal,ESPN
 2010-0180,Brescia,Nicolas Cordova,45,4,falta,ESPN
 2010-0180,Fiorentina,Alberto Gilardino,72,,normal,ESPN
@@ -8673,7 +8673,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0195,Bari,Gergely Rudolf,57,,normal,ESPN
 2010-0195,Juventus,Alberto Aquilani,79,,normal,ESPN
 2010-0196,Lazio,Libor Kozák,84,,normal,ESPN
-2010-0197,Milan,Zlatan Ibrahimovic,49,,normal,ESPN
+2010-0197,Milan,Zlatan Ibrahimović,49,,normal,ESPN
 2010-0197,Lecce,Rubén Olivera,82,,normal,ESPN
 2010-0198,Inter de Milão,Samuel Eto'o,14,,normal,ESPN
 2010-0198,Inter de Milão,Diego Milito,15,,normal,ESPN
@@ -8687,7 +8687,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0200,Parma,Sebastian Giovinco,62,,falta,ESPN
 2010-0201,Palermo FC,Cesare Bovo,86,,falta,ESPN
 2010-0202,Milan,Maximiliano Pellegrino,45,,contra,ESPN
-2010-0202,Milan,Zlatan Ibrahimovic,90,3,normal,ESPN
+2010-0202,Milan,Zlatan Ibrahimović,90,3,normal,ESPN
 2010-0203,Lecce,David Di Michele,29,,normal,ESPN
 2010-0203,Fiorentina,Alberto Gilardino,56,,normal,ESPN
 2010-0204,Napoli,Ezequiel Lavezzi,38,,normal,ESPN
@@ -8701,7 +8701,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0208,Udinese,Antonio Di Natale,25,,falta,ESPN
 2010-0208,Udinese,Maurizio Domizzi,69,,normal,ESPN
 2010-0209,Milan,Robinho,58,,normal,ESPN
-2010-0209,Milan,Zlatan Ibrahimovic,85,,normal,ESPN
+2010-0209,Milan,Zlatan Ibrahimović,85,,normal,ESPN
 2010-0210,Lazio,Libor Kozák,69,,penalti,ESPN
 2010-0210,Lazio,Libor Kozák,73,,normal,ESPN
 2010-0211,Chievo,Sergio Pellissier,45,1,normal,ESPN
@@ -8859,7 +8859,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0269,Udinese,Alexis Sánchez,42,,normal,ESPN
 2010-0269,Udinese,Alexis Sánchez,48,,normal,ESPN
 2010-0269,Udinese,Antonio Di Natale,60,,penalti,ESPN
-2010-0270,Milan,Zlatan Ibrahimovic,49,,penalti,ESPN
+2010-0270,Milan,Zlatan Ibrahimović,49,,penalti,ESPN
 2010-0270,Milan,Kevin-Prince Boateng,77,,normal,ESPN
 2010-0270,Milan,Alexandre Pato,79,,normal,ESPN
 2010-0271,Roma,Mirko Vucinic,32,,normal,ESPN
@@ -9167,7 +9167,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0379,Chievo,Nico Pulzetti,80,,normal,ESPN
 2011-0001,Lazio,Miroslav Klose,12,,normal,ESPN
 2011-0001,Lazio,Djibril Cissé,21,,normal,ESPN
-2011-0001,Milan,Zlatan Ibrahimovic,29,,normal,ESPN
+2011-0001,Milan,Zlatan Ibrahimović,29,,normal,ESPN
 2011-0001,Milan,Antonio Cassano,33,,normal,ESPN
 2011-0002,Napoli,Ezequiel Lavezzi,3,,normal,ESPN
 2011-0002,Cesena,Roberto Guana,24,,normal,ESPN
@@ -9337,7 +9337,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0072,Cesena,Antonio Candreva,45,2,penalti,ESPN
 2011-0073,Milan,Antonio Nocerino,30,,normal,ESPN
 2011-0073,Milan,Antonio Nocerino,32,,normal,ESPN
-2011-0073,Milan,Zlatan Ibrahimovic,73,,normal,ESPN
+2011-0073,Milan,Zlatan Ibrahimović,73,,normal,ESPN
 2011-0073,Parma,Sebastian Giovinco,78,,normal,ESPN
 2011-0073,Milan,Antonio Nocerino,90,1,normal,ESPN
 2011-0074,Inter de Milão,Wesley Sneijder,32,,normal,ESPN
@@ -9354,10 +9354,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0079,Napoli,Christian Maggio,44,,normal,ESPN
 2011-0080,Palermo FC,Mauricio Pinilla,28,,penalti,ESPN
 2011-0080,Palermo FC,Abel Hernández,77,,normal,ESPN
-2011-0081,Milan,Zlatan Ibrahimovic,17,,normal,ESPN
+2011-0081,Milan,Zlatan Ibrahimović,17,,normal,ESPN
 2011-0081,Roma,Nicolás Burdisso,28,,normal,ESPN
 2011-0081,Milan,Alessandro Nesta,30,,normal,ESPN
-2011-0081,Milan,Zlatan Ibrahimovic,78,,normal,ESPN
+2011-0081,Milan,Zlatan Ibrahimović,78,,normal,ESPN
 2011-0081,Roma,Bojan Krkic,87,,normal,ESPN
 2011-0082,Napoli,Edinson Cavani,1,,normal,ESPN
 2011-0082,Catania,Giovanni Marchese,25,,normal,ESPN
@@ -9428,9 +9428,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0114,Cesena,Adrian Mutu,70,,penalti,ESPN
 2011-0114,Cesena,Adrian Mutu,80,,normal,ESPN
 2011-0115,Milan,Thiago Silva,8,,normal,ESPN
-2011-0115,Milan,Zlatan Ibrahimovic,16,,normal,ESPN
+2011-0115,Milan,Zlatan Ibrahimović,16,,normal,ESPN
 2011-0115,Milan,Alexandre Pato,33,,normal,ESPN
-2011-0115,Milan,Zlatan Ibrahimovic,44,,penalti,ESPN
+2011-0115,Milan,Zlatan Ibrahimović,44,,penalti,ESPN
 2011-0116,Inter de Milão,Luc Castaignos,89,,normal,ESPN
 2011-0117,Bologna,Marco Di Vaio,75,,normal,ESPN
 2011-0117,Cagliari,Daniele Conti,81,,penalti,ESPN
@@ -9442,7 +9442,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0119,Napoli,Goran Pandev,68,,normal,ESPN
 2011-0119,Juventus,Marcelo Estigarribia,72,,normal,ESPN
 2011-0119,Juventus,Simone Pepe,79,,normal,ESPN
-2011-0120,Milan,Zlatan Ibrahimovic,56,,penalti,ESPN
+2011-0120,Milan,Zlatan Ibrahimović,56,,penalti,ESPN
 2011-0120,Milan,Antonio Nocerino,79,,normal,ESPN
 2011-0121,Udinese,Mauricio Isla,73,,normal,ESPN
 2011-0122,Napoli,Ezequiel Lavezzi,26,,normal,ESPN
@@ -9475,7 +9475,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0134,Atalanta,Simone Tiribocchi,71,,normal,ESPN
 2011-0135,Bologna,Marco Di Vaio,11,,normal,ESPN
 2011-0135,Milan,Clarence Seedorf,16,,normal,ESPN
-2011-0135,Milan,Zlatan Ibrahimovic,71,,penalti,ESPN
+2011-0135,Milan,Zlatan Ibrahimović,71,,penalti,ESPN
 2011-0135,Bologna,Alessandro Diamanti,73,,normal,ESPN
 2011-0137,Novara,Ivan Radovanovic,70,,normal,ESPN
 2011-0137,Napoli,Blerim Džemaili,84,,normal,ESPN
@@ -9486,7 +9486,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0139,Juventus,Giorgio Chiellini,61,,normal,ESPN
 2011-0140,Inter de Milão,Yuto Nagatomo,67,,normal,ESPN
 2011-0141,Milan,Antonio Nocerino,54,,normal,ESPN
-2011-0141,Milan,Zlatan Ibrahimovic,63,,penalti,ESPN
+2011-0141,Milan,Zlatan Ibrahimović,63,,penalti,ESPN
 2011-0142,Fiorentina,Alberto Gilardino,9,,normal,ESPN
 2011-0142,Atalanta,Andrea Masiello,81,,normal,ESPN
 2011-0142,Atalanta,Germán Denis,85,,normal,ESPN
@@ -9516,7 +9516,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0150,Napoli,Marek Hamsik,82,,normal,ESPN
 2011-0150,Roma,Fabio Simplicio,90,,normal,ESPN
 2011-0152,Milan,Francesco Pisano,4,,contra,ESPN
-2011-0152,Milan,Zlatan Ibrahimovic,60,,normal,ESPN
+2011-0152,Milan,Zlatan Ibrahimović,60,,normal,ESPN
 2011-0153,Cesena,Antonio Candreva,11,,normal,ESPN
 2011-0153,Atalanta,Germán Denis,17,,penalti,ESPN
 2011-0153,Atalanta,Guido Marilungo,18,,normal,ESPN
@@ -9557,7 +9557,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0162,Inter de Milão,Davide Faraoni,78,,normal,ESPN
 2011-0163,Roma,Francesco Totti,34,,penalti,ESPN
 2011-0163,Roma,Francesco Totti,78,,penalti,ESPN
-2011-0164,Milan,Zlatan Ibrahimovic,22,,penalti,ESPN
+2011-0164,Milan,Zlatan Ibrahimović,22,,penalti,ESPN
 2011-0164,Milan,Kevin-Prince Boateng,82,,normal,ESPN
 2011-0165,Bologna,Nicolò Cherubin,50,,normal,ESPN
 2011-0165,Bologna,Marco Di Vaio,90,1,normal,ESPN
@@ -9612,9 +9612,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0185,Lazio,Tommaso Rocchi,30,,normal,ESPN
 2011-0185,Inter de Milão,Diego Milito,44,,normal,ESPN
 2011-0185,Inter de Milão,Giampaolo Pazzini,63,,normal,ESPN
-2011-0186,Milan,Zlatan Ibrahimovic,57,,normal,ESPN
+2011-0186,Milan,Zlatan Ibrahimović,57,,normal,ESPN
 2011-0186,Milan,Robinho,73,,normal,ESPN
-2011-0186,Milan,Zlatan Ibrahimovic,90,,normal,ESPN
+2011-0186,Milan,Zlatan Ibrahimović,90,,normal,ESPN
 2011-0188,Genoa,Rodrigo Palacio,13,,normal,ESPN
 2011-0188,Palermo FC,Igor Budan,26,,normal,ESPN
 2011-0188,Palermo FC,Matías Silvestre,37,,normal,ESPN
@@ -9632,7 +9632,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0191,Udinese,Antonio Floro Flores,56,,normal,ESPN
 2011-0191,Juventus,Alessandro Matri,62,,normal,ESPN
 2011-0192,Atalanta,Marco Rossi,76,,contra,ESPN
-2011-0193,Milan,Zlatan Ibrahimovic,32,,normal,ESPN
+2011-0193,Milan,Zlatan Ibrahimović,32,,normal,ESPN
 2011-0193,Milan,Antonio Nocerino,39,,normal,ESPN
 2011-0193,Milan,Massimo Ambrosini,75,,normal,ESPN
 2011-0194,Fiorentina,Stevan Jovetic,4,,normal,ESPN
@@ -9777,9 +9777,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0247,Napoli,Ezequiel Lavezzi,59,,normal,ESPN
 2011-0248,Juventus,Paolo De Ceglie,18,,normal,ESPN
 2011-0248,Chievo,Boukary Dramé,76,,normal,ESPN
-2011-0249,Milan,Zlatan Ibrahimovic,21,,normal,ESPN
-2011-0249,Milan,Zlatan Ibrahimovic,31,,normal,ESPN
-2011-0249,Milan,Zlatan Ibrahimovic,35,,normal,ESPN
+2011-0249,Milan,Zlatan Ibrahimović,21,,normal,ESPN
+2011-0249,Milan,Zlatan Ibrahimović,31,,normal,ESPN
+2011-0249,Milan,Zlatan Ibrahimović,35,,normal,ESPN
 2011-0249,Milan,Thiago Silva,58,,normal,ESPN
 2011-0250,Siena,Erion Bogdani,40,,normal,ESPN
 2011-0250,Siena,Emanuele Calaiò,80,,normal,ESPN
@@ -9822,7 +9822,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0264,Siena,Franco Brienza,75,,normal,ESPN
 2011-0264,Siena,Erion Bogdani,81,,normal,ESPN
 2011-0265,Milan,Antonio Nocerino,7,,normal,ESPN
-2011-0265,Milan,Zlatan Ibrahimovic,64,,normal,ESPN
+2011-0265,Milan,Zlatan Ibrahimović,64,,normal,ESPN
 2011-0266,Atalanta,Thomas Manfredini,5,,normal,ESPN
 2011-0266,Parma,Gabriel Paletta,55,,normal,ESPN
 2011-0267,Catania,Francesco Lodi,58,,penalti,ESPN
@@ -9836,7 +9836,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0271,Juventus,Claudio Marchisio,54,,normal,ESPN
 2011-0271,Juventus,Andrea Pirlo,67,,normal,ESPN
 2011-0271,Juventus,Simone Padoin,72,,normal,ESPN
-2011-0272,Milan,Zlatan Ibrahimovic,17,,penalti,ESPN
+2011-0272,Milan,Zlatan Ibrahimović,17,,penalti,ESPN
 2011-0272,Milan,Urby Emanuelson,55,,normal,ESPN
 2011-0273,Novara,Marco Rigoni,72,,normal,ESPN
 2011-0273,Novara,Filippo Porcari,81,,normal,ESPN
@@ -9856,8 +9856,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0279,Napoli,Edinson Cavani,85,,normal,ESPN
 2011-0280,Roma,Pablo Osvaldo,3,,normal,ESPN
 2011-0281,Roma,Pablo Osvaldo,44,,normal,ESPN
-2011-0281,Milan,Zlatan Ibrahimovic,53,,penalti,ESPN
-2011-0281,Milan,Zlatan Ibrahimovic,83,,normal,ESPN
+2011-0281,Milan,Zlatan Ibrahimović,53,,penalti,ESPN
+2011-0281,Milan,Zlatan Ibrahimović,83,,normal,ESPN
 2011-0282,Palermo FC,Fabrizio Miccoli,31,,normal,ESPN
 2011-0282,Udinese,Gabriel Torje,84,,normal,ESPN
 2011-0283,Parma,Sergio Floccari,40,,normal,ESPN
@@ -9914,7 +9914,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0299,Juventus,Mirko Vucinic,53,,normal,ESPN
 2011-0299,Juventus,Arturo Vidal,75,,normal,ESPN
 2011-0299,Juventus,Fabio Quagliarella,83,,normal,ESPN
-2011-0302,Milan,Zlatan Ibrahimovic,31,,penalti,ESPN
+2011-0302,Milan,Zlatan Ibrahimović,31,,penalti,ESPN
 2011-0302,Fiorentina,Stevan Jovetic,47,,normal,ESPN
 2011-0302,Fiorentina,Amauri,89,,normal,ESPN
 2011-0303,Atalanta,Ezequiel Schelotto,9,,normal,ESPN
@@ -9982,7 +9982,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0325,Cesena,Vincenzo Rennella,28,,normal,ESPN
 2011-0325,Palermo FC,Matías Silvestre,45,2,normal,ESPN
 2011-0326,Bologna,Gastón Ramírez,26,,normal,ESPN
-2011-0326,Milan,Zlatan Ibrahimovic,90,,normal,ESPN
+2011-0326,Milan,Zlatan Ibrahimović,90,,normal,ESPN
 2011-0328,Siena,Franco Brienza,17,,falta,ESPN
 2011-0328,Siena,Mattia Destro,19,,normal,ESPN
 2011-0328,Siena,Franco Brienza,37,,normal,ESPN
@@ -10024,10 +10024,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0343,Catania,Nicola Legrottaglie,25,,normal,ESPN
 2011-0343,Palermo FC,Fabrizio Miccoli,47,,normal,ESPN
 2011-0344,Milan,Antonio Cassano,26,,normal,ESPN
-2011-0344,Milan,Zlatan Ibrahimovic,29,,normal,ESPN
+2011-0344,Milan,Zlatan Ibrahimović,29,,normal,ESPN
 2011-0344,Siena,Erion Bogdani,83,,normal,ESPN
 2011-0344,Milan,Antonio Nocerino,90,,normal,ESPN
-2011-0344,Milan,Zlatan Ibrahimovic,90,5,normal,ESPN
+2011-0344,Milan,Zlatan Ibrahimović,90,5,normal,ESPN
 2011-0345,Atalanta,Germán Denis,11,,normal,ESPN
 2011-0345,Atalanta,Giacomo Bonaventura,51,,normal,ESPN
 2011-0346,Bologna,Daniele Portanova,24,,normal,ESPN
@@ -10082,8 +10082,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0366,Juventus,Mirko Vucinic,6,,normal,ESPN
 2011-0366,Juventus,Michele Canini,74,,contra,ESPN
 2011-0367,Inter de Milão,Diego Milito,14,,normal,ESPN
-2011-0367,Milan,Zlatan Ibrahimovic,44,,penalti,ESPN
-2011-0367,Milan,Zlatan Ibrahimovic,46,,normal,ESPN
+2011-0367,Milan,Zlatan Ibrahimović,44,,penalti,ESPN
+2011-0367,Milan,Zlatan Ibrahimović,46,,normal,ESPN
 2011-0367,Inter de Milão,Diego Milito,52,,penalti,ESPN
 2011-0367,Inter de Milão,Diego Milito,79,,penalti,ESPN
 2011-0367,Inter de Milão,Maicon,87,,normal,ESPN
@@ -13203,7 +13203,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0011,Milan,Luiz Adriano,69,,normal,ESPN
 2015-0012,Sassuolo,Antonio Floro Flores,86,,normal,ESPN
 2015-0013,Roma,Miralem Pjanic,61,,falta,ESPN
-2015-0013,Roma,Edin Dzeko,79,,normal,ESPN
+2015-0013,Roma,Edin Džeko,79,,normal,ESPN
 2015-0013,Juventus,Paulo Dybala,87,,normal,ESPN
 2015-0014,Atalanta,Guglielmo Stendardo,21,,normal,ESPN
 2015-0014,Atalanta,Alejandro Gómez,69,,normal,ESPN
@@ -13451,7 +13451,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0110,Empoli,Riccardo Saponara,53,,falta,ESPN
 2015-0112,Bologna,Emanuele Giaccherini,6,,normal,ESPN
 2015-0112,Bologna,Godfred Donsah,14,,normal,ESPN
-2015-0113,Roma,Edin Dzeko,10,,penalti,ESPN
+2015-0113,Roma,Edin Džeko,10,,penalti,ESPN
 2015-0113,Roma,Gervinho,62,,normal,ESPN
 2015-0114,Empoli,Massimo Maccarone,19,,normal,ESPN
 2015-0114,Juventus,Mario Mandzukic,32,,normal,ESPN
@@ -13469,7 +13469,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0120,Palermo FC,Alberto Gilardino,71,,normal,ESPN
 2015-0121,Bologna,Adam Masina,14,,normal,ESPN
 2015-0121,Roma,Miralem Pjanic,52,,penalti,ESPN
-2015-0121,Roma,Edin Dzeko,72,,penalti,ESPN
+2015-0121,Roma,Edin Džeko,72,,penalti,ESPN
 2015-0121,Bologna,Mattia Destro,87,,penalti,ESPN
 2015-0122,Juventus,Paulo Dybala,65,,normal,ESPN
 2015-0123,Empoli,Marko Livaja,18,,normal,ESPN
@@ -13797,7 +13797,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0241,Lazio,Antonio Candreva,90,,penalti,ESPN
 2015-0242,Roma,Lucas Digne,56,,normal,ESPN
 2015-0242,Carpi,Kevin Lasagna,61,,normal,ESPN
-2015-0242,Roma,Edin Dzeko,84,,normal,ESPN
+2015-0242,Roma,Edin Džeko,84,,normal,ESPN
 2015-0242,Roma,Mohamed Salah,85,,normal,ESPN
 2015-0243,Chievo,Valter Birsa,29,,penalti,ESPN
 2015-0243,Sassuolo,Nicola Sansone,30,,normal,ESPN
@@ -13824,11 +13824,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0253,Inter de Milão,Miranda,57,,normal,ESPN
 2015-0253,Inter de Milão,Mauro Icardi,73,,normal,ESPN
 2015-0253,Sampdoria,Fabio Quagliarella,90,2,normal,ESPN
-2015-0254,Roma,Edin Dzeko,30,,normal,ESPN
+2015-0254,Roma,Edin Džeko,30,,normal,ESPN
 2015-0254,Roma,Seydou Keita,52,,normal,ESPN
 2015-0254,Roma,Mohamed Salah,60,,normal,ESPN
 2015-0254,Roma,Mohamed Salah,62,,normal,ESPN
-2015-0254,Roma,Edin Dzeko,89,,normal,ESPN
+2015-0254,Roma,Edin Džeko,89,,normal,ESPN
 2015-0255,Fiorentina,Matías Fernández,67,,normal,ESPN
 2015-0255,Fiorentina,Cristian Tello,81,,normal,ESPN
 2015-0255,Atalanta,Andrea Conti,84,,normal,ESPN
@@ -13906,7 +13906,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0288,Lazio,Miroslav Klose,67,,normal,ESPN
 2015-0288,Lazio,Miroslav Klose,90,5,normal,ESPN
 2015-0289,Napoli,Gonzalo Higuaín,22,,penalti,ESPN
-2015-0290,Roma,Edin Dzeko,14,,normal,ESPN
+2015-0290,Roma,Edin Džeko,14,,normal,ESPN
 2015-0290,Roma,Alessandro Florenzi,74,,normal,ESPN
 2015-0290,Udinese,Bruno Fernandes,85,,normal,ESPN
 2015-0291,Inter de Milão,Ivan Perisic,53,,normal,ESPN
@@ -13952,7 +13952,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0307,Torino,Christian Molina,55,,normal,ESPN
 2015-0307,Torino,Andrea Belotti,73,,penalti,ESPN
 2015-0308,Roma,Stephan El Shaarawy,15,,normal,ESPN
-2015-0308,Roma,Edin Dzeko,64,,normal,ESPN
+2015-0308,Roma,Edin Džeko,64,,normal,ESPN
 2015-0308,Lazio,Marco Parolo,75,,normal,ESPN
 2015-0308,Roma,Alessandro Florenzi,83,,normal,ESPN
 2015-0308,Roma,Diego Perotti,87,,normal,ESPN
@@ -14152,7 +14152,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0380,Udinese,Antonio Di Natale,79,,penalti,ESPN
 2016-0001,Roma,Diego Perotti,65,,penalti,ESPN
 2016-0001,Roma,Diego Perotti,75,,penalti,ESPN
-2016-0001,Roma,Edin Dzeko,82,,normal,ESPN
+2016-0001,Roma,Edin Džeko,82,,normal,ESPN
 2016-0001,Roma,Mohamed Salah,84,,normal,ESPN
 2016-0002,Juventus,Sami Khedira,37,,normal,ESPN
 2016-0002,Fiorentina,Nikola Kalinic,70,,normal,ESPN
@@ -14222,7 +14222,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0024,Roma,Mohamed Salah,8,,normal,ESPN
 2016-0024,Sampdoria,Luis Muriel,18,,normal,ESPN
 2016-0024,Sampdoria,Fabio Quagliarella,41,,normal,ESPN
-2016-0024,Roma,Edin Dzeko,61,,normal,ESPN
+2016-0024,Roma,Edin Džeko,61,,normal,ESPN
 2016-0024,Roma,Francesco Totti,90,3,penalti,ESPN
 2016-0025,Torino,Iago Falque,54,,falta,ESPN
 2016-0025,Atalanta,Andrea Masiello,56,,normal,ESPN
@@ -14264,8 +14264,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0040,Milan,M'Baye Niang,74,,penalti,ESPN
 2016-0041,Roma,Stephan El Shaarawy,26,,normal,ESPN
 2016-0041,Roma,Mohamed Salah,37,,normal,ESPN
-2016-0041,Roma,Edin Dzeko,48,,normal,ESPN
-2016-0041,Roma,Edin Dzeko,57,,normal,ESPN
+2016-0041,Roma,Edin Džeko,48,,normal,ESPN
+2016-0041,Roma,Edin Džeko,57,,normal,ESPN
 2016-0042,Palermo FC,Ilija Nestorovski,89,,normal,ESPN
 2016-0043,Bologna,Simone Verdi,45,,normal,ESPN
 2016-0043,Bologna,Mattia Destro,50,,normal,ESPN
@@ -14315,7 +14315,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0062,Milan,Carlos Bacca,69,,penalti,ESPN
 2016-0062,Milan,Manuel Locatelli,73,,normal,ESPN
 2016-0062,Milan,Gabriel Paletta,77,,normal,ESPN
-2016-0063,Roma,Edin Dzeko,5,,normal,ESPN
+2016-0063,Roma,Edin Džeko,5,,normal,ESPN
 2016-0063,Inter de Milão,Éver Banega,72,,normal,ESPN
 2016-0063,Roma,Mauro Icardi,76,,contra,ESPN
 2016-0064,Atalanta,Andrea Petagna,9,,normal,ESPN
@@ -14336,8 +14336,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0070,Juventus,Paulo Dybala,51,,penalti,ESPN
 2016-0071,Sampdoria,Hugo Campagnaro,12,,contra,ESPN
 2016-0071,Pescara,Hugo Campagnaro,23,,normal,ESPN
-2016-0072,Roma,Edin Dzeko,43,,normal,ESPN
-2016-0072,Roma,Edin Dzeko,54,,normal,ESPN
+2016-0072,Roma,Edin Džeko,43,,normal,ESPN
+2016-0072,Roma,Edin Džeko,54,,normal,ESPN
 2016-0072,Napoli,Kalidou Koulibaly,58,,normal,ESPN
 2016-0072,Roma,Mohamed Salah,85,,normal,ESPN
 2016-0074,Milan,Juraj Kucka,45,,normal,ESPN
@@ -14363,7 +14363,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0081,Sampdoria,Armando Izzo,47,,contra,ESPN
 2016-0082,Roma,Mohamed Salah,31,,normal,ESPN
 2016-0082,Roma,Leandro Paredes,51,,falta,ESPN
-2016-0082,Roma,Edin Dzeko,68,,normal,ESPN
+2016-0082,Roma,Edin Džeko,68,,normal,ESPN
 2016-0082,Palermo FC,Robin Quaison,80,,normal,ESPN
 2016-0082,Roma,Stephan El Shaarawy,82,,normal,ESPN
 2016-0083,Atalanta,Andrea Masiello,10,,normal,ESPN
@@ -14414,8 +14414,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0097,Napoli,Dries Mertens,51,,normal,ESPN
 2016-0097,Napoli,Vlad Chiriches,81,,normal,ESPN
 2016-0098,Sassuolo,Paolo Cannavaro,12,,normal,ESPN
-2016-0098,Roma,Edin Dzeko,57,,normal,ESPN
-2016-0098,Roma,Edin Dzeko,76,,penalti,ESPN
+2016-0098,Roma,Edin Džeko,57,,normal,ESPN
+2016-0098,Roma,Edin Džeko,76,,penalti,ESPN
 2016-0098,Roma,Radja Nainggolan,78,,normal,ESPN
 2016-0099,Palermo FC,Ilija Nestorovski,10,,normal,ESPN
 2016-0099,Udinese,Cyril Thereau,36,,normal,ESPN
@@ -14514,8 +14514,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0131,Torino,Iago Falque,35,,normal,ESPN
 2016-0131,Torino,Iago Falque,38,,normal,ESPN
 2016-0131,Chievo,Roberto Inglese,85,,normal,ESPN
-2016-0132,Roma,Edin Dzeko,7,,normal,ESPN
-2016-0132,Roma,Edin Dzeko,10,,normal,ESPN
+2016-0132,Roma,Edin Džeko,7,,normal,ESPN
+2016-0132,Roma,Edin Džeko,10,,normal,ESPN
 2016-0132,Pescara,Ledian Memushaj,60,,normal,ESPN
 2016-0132,Roma,Diego Perotti,71,,penalti,ESPN
 2016-0132,Pescara,Gianluca Caprari,74,,normal,ESPN
@@ -14635,7 +14635,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0173,Napoli,Manolo Gabbiadini,90,4,penalti,ESPN
 2016-0174,Chievo,Jonathan de Guzmán,37,,normal,ESPN
 2016-0174,Roma,Stephan El Shaarawy,45,1,falta,ESPN
-2016-0174,Roma,Edin Dzeko,52,,normal,ESPN
+2016-0174,Roma,Edin Džeko,52,,normal,ESPN
 2016-0174,Roma,Diego Perotti,90,3,penalti,ESPN
 2016-0175,Cagliari,Marco Sau,14,,normal,ESPN
 2016-0175,Sassuolo,Claud Adjapong,29,,normal,ESPN
@@ -14701,7 +14701,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0199,Fiorentina,Cristian Tello,18,,normal,ESPN
 2016-0199,Fiorentina,Khouma Babacar,52,,penalti,ESPN
 2016-0199,Fiorentina,Federico Chiesa,90,4,normal,ESPN
-2016-0200,Roma,Edin Dzeko,55,,normal,ESPN
+2016-0200,Roma,Edin Džeko,55,,normal,ESPN
 2016-0201,Atalanta,Alejandro Gómez,55,,penalti,ESPN
 2016-0202,Bologna,Blerim Džemaili,43,,normal,ESPN
 2016-0202,Bologna,Blerim Džemaili,83,,normal,ESPN
@@ -14738,7 +14738,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0213,Napoli,Dries Mertens,66,,normal,ESPN
 2016-0214,Roma,Bruno Peres,5,,normal,ESPN
 2016-0214,Sampdoria,Dennis Praet,21,,normal,ESPN
-2016-0214,Roma,Edin Dzeko,66,,normal,ESPN
+2016-0214,Roma,Edin Džeko,66,,normal,ESPN
 2016-0214,Sampdoria,Patrik Schick,71,,normal,ESPN
 2016-0214,Sampdoria,Luis Muriel,73,,falta,ESPN
 2016-0215,Juventus,Gonzalo Higuaín,9,,normal,ESPN
@@ -14775,10 +14775,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0226,Lazio,Ciro Immobile,69,,normal,ESPN
 2016-0226,Lazio,Marco Parolo,77,,normal,ESPN
 2016-0227,Palermo FC,Ilija Nestorovski,27,,normal,ESPN
-2016-0228,Roma,Edin Dzeko,39,,normal,ESPN
+2016-0228,Roma,Edin Džeko,39,,normal,ESPN
 2016-0228,Roma,Federico Fazio,58,,normal,ESPN
 2016-0228,Roma,Radja Nainggolan,75,,normal,ESPN
-2016-0228,Roma,Edin Dzeko,83,,normal,ESPN
+2016-0228,Roma,Edin Džeko,83,,normal,ESPN
 2016-0229,Milan,Mario Pasalic,89,,normal,ESPN
 2016-0230,Juventus,Mario Mandzukic,60,,normal,ESPN
 2016-0230,Juventus,Gonzalo Higuaín,74,,normal,ESPN
@@ -14790,7 +14790,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0233,Juventus,Gonzalo Higuaín,37,,normal,ESPN
 2016-0233,Juventus,Gonzalo Higuaín,47,,normal,ESPN
 2016-0234,Roma,Radja Nainggolan,40,,normal,ESPN
-2016-0234,Roma,Edin Dzeko,77,,normal,ESPN
+2016-0234,Roma,Edin Džeko,77,,normal,ESPN
 2016-0235,Inter de Milão,Éder,14,,normal,ESPN
 2016-0235,Inter de Milão,Antonio Candreva,54,,normal,ESPN
 2016-0236,Bologna,Blerim Džemaili,18,,normal,ESPN
@@ -14827,7 +14827,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0244,Milan,Juraj Kucka,16,,normal,ESPN
 2016-0244,Fiorentina,Nikola Kalinic,20,,normal,ESPN
 2016-0244,Milan,Gerard Deulofeu,31,,normal,ESPN
-2016-0245,Roma,Edin Dzeko,10,,normal,ESPN
+2016-0245,Roma,Edin Džeko,10,,normal,ESPN
 2016-0245,Roma,Mohamed Salah,17,,normal,ESPN
 2016-0245,Roma,Leandro Paredes,65,,normal,ESPN
 2016-0245,Torino,Maxi López,84,,normal,ESPN
@@ -14923,7 +14923,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0277,Napoli,Lorenzo Insigne,70,,normal,ESPN
 2016-0278,Bologna,Mattia Destro,58,,normal,ESPN
 2016-0279,Roma,Stephan El Shaarawy,22,,normal,ESPN
-2016-0279,Roma,Edin Dzeko,76,,normal,ESPN
+2016-0279,Roma,Edin Džeko,76,,normal,ESPN
 2016-0279,Roma,Bruno Peres,90,1,normal,ESPN
 2016-0280,Lazio,Ciro Immobile,56,,normal,ESPN
 2016-0280,Torino,Maxi López,72,,normal,ESPN
@@ -14937,7 +14937,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0283,Sassuolo,Grégoire Defrel,9,,normal,ESPN
 2016-0283,Roma,Leandro Paredes,16,,normal,ESPN
 2016-0283,Roma,Mohamed Salah,45,2,normal,ESPN
-2016-0283,Roma,Edin Dzeko,68,,normal,ESPN
+2016-0283,Roma,Edin Džeko,68,,normal,ESPN
 2016-0284,Atalanta,Alejandro Gómez,13,,normal,ESPN
 2016-0284,Atalanta,Alberto Grassi,69,,normal,ESPN
 2016-0284,Atalanta,Alejandro Gómez,90,3,normal,ESPN
@@ -14958,8 +14958,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0290,Udinese,Duván Zapata,60,,normal,ESPN
 2016-0290,Udinese,Rodrigo De Paul,68,,normal,ESPN
 2016-0290,Udinese,Jakub Jankto,80,,normal,ESPN
-2016-0291,Roma,Edin Dzeko,12,,normal,ESPN
-2016-0291,Roma,Edin Dzeko,56,,normal,ESPN
+2016-0291,Roma,Edin Džeko,12,,normal,ESPN
+2016-0291,Roma,Edin Džeko,56,,normal,ESPN
 2016-0292,Sassuolo,Domenico Berardi,26,,penalti,ESPN
 2016-0292,Lazio,Ciro Immobile,42,,normal,ESPN
 2016-0292,Lazio,Andrea Consigli,83,,contra,ESPN
@@ -14999,7 +14999,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0304,Milan,Gerard Deulofeu,70,,normal,ESPN
 2016-0305,Roma,Federico Fazio,25,,normal,ESPN
 2016-0305,Roma,Mohamed Salah,41,,normal,ESPN
-2016-0305,Roma,Edin Dzeko,75,,normal,ESPN
+2016-0305,Roma,Edin Džeko,75,,normal,ESPN
 2016-0306,Cagliari,Marco Borriello,19,,penalti,ESPN
 2016-0306,Torino,Adem Ljajic,33,,normal,ESPN
 2016-0306,Torino,Andrea Belotti,39,,normal,ESPN
@@ -15022,7 +15022,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0311,Fiorentina,Cristian Tello,64,,normal,ESPN
 2016-0311,Empoli,Manuel Pasqual,90,3,penalti,ESPN
 2016-0312,Atalanta,Jasmin Kurtic,22,,normal,ESPN
-2016-0312,Roma,Edin Dzeko,50,,normal,ESPN
+2016-0312,Roma,Edin Džeko,50,,normal,ESPN
 2016-0313,Cagliari,Marco Borriello,11,,normal,ESPN
 2016-0313,Cagliari,Marco Sau,15,,normal,ESPN
 2016-0313,Cagliari,João Pedro,40,,normal,ESPN
@@ -15126,8 +15126,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0342,Napoli,Dries Mertens,49,,normal,ESPN
 2016-0342,Napoli,Lorenzo Insigne,67,,normal,ESPN
 2016-0342,Cagliari,Diego Farias,90,2,normal,ESPN
-2016-0343,Roma,Edin Dzeko,8,,normal,ESPN
-2016-0343,Roma,Edin Dzeko,28,,normal,ESPN
+2016-0343,Roma,Edin Džeko,8,,normal,ESPN
+2016-0343,Roma,Edin Džeko,28,,normal,ESPN
 2016-0343,Milan,Mario Pasalic,76,,normal,ESPN
 2016-0343,Roma,Stephan El Shaarawy,78,,normal,ESPN
 2016-0343,Roma,Daniele De Rossi,87,,penalti,ESPN
@@ -15193,7 +15193,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0361,Roma,Mohamed Salah,42,,normal,ESPN
 2016-0361,Roma,Stephan El Shaarawy,58,,normal,ESPN
 2016-0361,Roma,Mohamed Salah,76,,normal,ESPN
-2016-0361,Roma,Edin Dzeko,83,,normal,ESPN
+2016-0361,Roma,Edin Džeko,83,,normal,ESPN
 2016-0361,Chievo,Roberto Inglese,86,,normal,ESPN
 2016-0362,Napoli,Kalidou Koulibaly,8,,normal,ESPN
 2016-0362,Napoli,Lorenzo Insigne,36,,normal,ESPN
@@ -15235,7 +15235,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0373,Fiorentina,Riccardo Saponara,66,,normal,ESPN
 2016-0373,Fiorentina,Matías Vecino,85,,normal,ESPN
 2016-0374,Genoa,Pietro Pellegri,3,,normal,ESPN
-2016-0374,Roma,Edin Dzeko,10,,normal,ESPN
+2016-0374,Roma,Edin Džeko,10,,normal,ESPN
 2016-0374,Roma,Daniele De Rossi,74,,normal,ESPN
 2016-0374,Genoa,Darko Lazovic,79,,normal,ESPN
 2016-0374,Roma,Diego Perotti,90,,normal,ESPN
@@ -15292,7 +15292,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0010,Chievo,Roberto Inglese,15,,normal,ESPN
 2017-0010,Udinese,Cyril Thereau,37,,normal,ESPN
 2017-0010,Chievo,Valter Birsa,54,,normal,ESPN
-2017-0011,Roma,Edin Dzeko,15,,normal,ESPN
+2017-0011,Roma,Edin Džeko,15,,normal,ESPN
 2017-0011,Inter de Milão,Mauro Icardi,67,,normal,ESPN
 2017-0011,Inter de Milão,Mauro Icardi,77,,normal,ESPN
 2017-0011,Inter de Milão,Matías Vecino,87,,normal,ESPN
@@ -15352,8 +15352,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0030,Bologna,Rodrigo Palacio,52,,normal,ESPN
 2017-0030,Fiorentina,Germán Pezzella,69,,normal,ESPN
 2017-0031,Roma,Radja Nainggolan,22,,normal,ESPN
-2017-0031,Roma,Edin Dzeko,33,,normal,ESPN
-2017-0031,Roma,Edin Dzeko,61,,normal,ESPN
+2017-0031,Roma,Edin Džeko,33,,normal,ESPN
+2017-0031,Roma,Edin Džeko,61,,normal,ESPN
 2017-0032,Inter de Milão,Milan Skriniar,82,,normal,ESPN
 2017-0032,Inter de Milão,Ivan Perisic,90,2,normal,ESPN
 2017-0033,Milan,Nikola Kalinic,22,,normal,ESPN
@@ -15392,9 +15392,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0042,Atalanta,Alejandro Gómez,63,,normal,ESPN
 2017-0042,Crotone,Marco Tumminello,70,,normal,ESPN
 2017-0042,Atalanta,Alejandro Gómez,74,,penalti,ESPN
-2017-0043,Roma,Edin Dzeko,22,,normal,ESPN
+2017-0043,Roma,Edin Džeko,22,,normal,ESPN
 2017-0043,Roma,Fabio Lucioni,35,,contra,ESPN
-2017-0043,Roma,Edin Dzeko,52,,normal,ESPN
+2017-0043,Roma,Edin Džeko,52,,normal,ESPN
 2017-0043,Roma,Lorenzo Venuti,74,,contra,ESPN
 2017-0044,Sassuolo,Alessandro Matri,59,,penalti,ESPN
 2017-0045,Genoa,Diego Laxalt,62,,normal,ESPN
@@ -15410,7 +15410,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0049,Udinese,Rodrigo De Paul,48,,penalti,ESPN
 2017-0049,Torino,Adem Ljajic,67,,normal,ESPN
 2017-0049,Udinese,Kevin Lasagna,75,,normal,ESPN
-2017-0050,Roma,Edin Dzeko,12,,normal,ESPN
+2017-0050,Roma,Edin Džeko,12,,normal,ESPN
 2017-0050,Roma,Stephan El Shaarawy,30,,normal,ESPN
 2017-0050,Roma,Stephan El Shaarawy,45,,normal,ESPN
 2017-0050,Udinese,Jens Stryger Larsen,90,,normal,ESPN
@@ -15441,7 +15441,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0061,Udinese,Maxi López,66,,penalti,ESPN
 2017-0061,Udinese,Maxi López,85,,normal,ESPN
 2017-0061,Udinese,Seko Fofana,90,5,penalti,ESPN
-2017-0062,Roma,Edin Dzeko,72,,normal,ESPN
+2017-0062,Roma,Edin Džeko,72,,normal,ESPN
 2017-0062,Roma,Alessandro Florenzi,77,,normal,ESPN
 2017-0063,Juventus,Federico Bernardeschi,21,,normal,ESPN
 2017-0063,Juventus,Gonzalo Higuaín,24,,normal,ESPN
@@ -15663,7 +15663,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0136,Fiorentina,Khouma Babacar,90,4,penalti,ESPN
 2017-0137,Napoli,Jorginho,33,,normal,ESPN
 2017-0138,Atalanta,Bryan Cristante,75,,normal,ESPN
-2017-0139,Roma,Edin Dzeko,19,,normal,ESPN
+2017-0139,Roma,Edin Džeko,19,,normal,ESPN
 2017-0139,Roma,Kevin Strootman,32,,normal,ESPN
 2017-0139,Roma,Lorenzo Pellegrini,53,,normal,ESPN
 2017-0139,SPAL,Federico Viviani,55,,normal,ESPN
@@ -15793,7 +15793,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0191,Milan,Leonardo Bonucci,54,,normal,ESPN
 2017-0192,Atalanta,Andreas Cornelius,14,,normal,ESPN
 2017-0192,Atalanta,Marten de Roon,19,,normal,ESPN
-2017-0192,Roma,Edin Dzeko,56,,normal,ESPN
+2017-0192,Roma,Edin Džeko,56,,normal,ESPN
 2017-0193,Sampdoria,Gianluca Caprari,45,1,normal,ESPN
 2017-0193,Benevento,Massimo Coda,69,,normal,ESPN
 2017-0193,Benevento,Massimo Coda,84,,falta,ESPN
@@ -15841,7 +15841,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0207,SPAL,Sergio Floccari,49,,normal,ESPN
 2017-0208,Juventus,Douglas Costa,16,,normal,ESPN
 2017-0209,Sampdoria,Fabio Quagliarella,45,2,penalti,ESPN
-2017-0209,Roma,Edin Dzeko,90,1,normal,ESPN
+2017-0209,Roma,Edin Džeko,90,1,normal,ESPN
 2017-0210,Lazio,Samir,22,,contra,ESPN
 2017-0210,Lazio,Nani,47,,normal,ESPN
 2017-0210,Lazio,Felipe Anderson,87,,normal,ESPN
@@ -15911,7 +15911,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0234,Napoli,Dries Mertens,73,,normal,ESPN
 2017-0235,Benevento,Guilherme,7,,normal,ESPN
 2017-0235,Roma,Federico Fazio,26,,normal,ESPN
-2017-0235,Roma,Edin Dzeko,59,,normal,ESPN
+2017-0235,Roma,Edin Džeko,59,,normal,ESPN
 2017-0235,Roma,Cengiz Ünder,62,,normal,ESPN
 2017-0235,Roma,Cengiz Ünder,75,,normal,ESPN
 2017-0235,Benevento,Enrico Brignola,76,,normal,ESPN
@@ -15976,8 +15976,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0261,SPAL,Alberto Grassi,48,,normal,ESPN
 2017-0262,Napoli,Lorenzo Insigne,6,,normal,ESPN
 2017-0262,Roma,Cengiz Ünder,7,,normal,ESPN
-2017-0262,Roma,Edin Dzeko,26,,normal,ESPN
-2017-0262,Roma,Edin Dzeko,73,,normal,ESPN
+2017-0262,Roma,Edin Džeko,26,,normal,ESPN
+2017-0262,Roma,Edin Džeko,73,,normal,ESPN
 2017-0262,Roma,Diego Perotti,79,,normal,ESPN
 2017-0262,Napoli,Dries Mertens,90,2,normal,ESPN
 2017-0263,Roma,Kostas Manolas,56,,normal,ESPN
@@ -16036,7 +16036,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0285,Atalanta,Andrea Petagna,68,,normal,ESPN
 2017-0285,Atalanta,Andrea Masiello,74,,normal,ESPN
 2017-0286,Bologna,Erick Pulgar,18,,normal,ESPN
-2017-0286,Roma,Edin Dzeko,76,,normal,ESPN
+2017-0286,Roma,Edin Džeko,76,,normal,ESPN
 2017-0287,Torino,Iago Falque,61,,normal,ESPN
 2017-0287,Torino,Adem Ljajic,65,,normal,ESPN
 2017-0287,Torino,Cristian Ansaldi,79,,normal,ESPN
@@ -16168,9 +16168,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0340,Genoa,Daniel Bessa,78,,normal,ESPN
 2017-0340,Genoa,Goran Pandev,90,3,normal,ESPN
 2017-0341,Roma,Patrik Schick,9,,normal,ESPN
-2017-0341,Roma,Edin Dzeko,40,,normal,ESPN
+2017-0341,Roma,Edin Džeko,40,,normal,ESPN
 2017-0341,Roma,Stephan El Shaarawy,65,,normal,ESPN
-2017-0341,Roma,Edin Dzeko,67,,normal,ESPN
+2017-0341,Roma,Edin Džeko,67,,normal,ESPN
 2017-0341,Chievo,Roberto Inglese,88,,normal,ESPN
 2017-0342,Juventus,Douglas Costa,13,,normal,ESPN
 2017-0342,Inter de Milão,Mauro Icardi,52,,normal,ESPN
@@ -16303,7 +16303,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0005,Udinese,Rodrigo De Paul,65,,penalti,ESPN
 2018-0005,Udinese,Seko Fofana,69,,normal,ESPN
 2018-0006,Sassuolo,Domenico Berardi,27,,penalti,ESPN
-2018-0007,Roma,Edin Dzeko,89,,normal,ESPN
+2018-0007,Roma,Edin Džeko,89,,normal,ESPN
 2018-0008,Atalanta,Alejandro Gómez,14,,normal,ESPN
 2018-0008,Atalanta,Hans Hateboer,48,,normal,ESPN
 2018-0008,Atalanta,Mario Pasalic,61,,normal,ESPN
@@ -16475,7 +16475,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0071,Cagliari,João Pedro,22,,normal,ESPN
 2018-0071,Cagliari,Leonardo Pavoletti,68,,normal,ESPN
 2018-0072,Roma,Steven N'Zonzi,36,,normal,ESPN
-2018-0072,Roma,Edin Dzeko,85,,normal,ESPN
+2018-0072,Roma,Edin Džeko,85,,normal,ESPN
 2018-0073,Juventus,Rodrigo Bentancur,33,,normal,ESPN
 2018-0073,Juventus,Cristiano Ronaldo,37,,normal,ESPN
 2018-0074,Milan,Gonzalo Higuaín,27,,normal,ESPN
@@ -16824,8 +16824,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0203,Sassuolo,Manuel Locatelli,9,,normal,ESPN
 2018-0203,Sassuolo,Khouma Babacar,45,4,penalti,ESPN
 2018-0203,Sassuolo,Alessandro Matri,87,,normal,ESPN
-2018-0204,Roma,Edin Dzeko,3,,normal,ESPN
-2018-0204,Roma,Edin Dzeko,33,,normal,ESPN
+2018-0204,Roma,Edin Džeko,3,,normal,ESPN
+2018-0204,Roma,Edin Džeko,33,,normal,ESPN
 2018-0204,Roma,Stephan El Shaarawy,40,,normal,ESPN
 2018-0204,Atalanta,Timothy Castagne,44,,normal,ESPN
 2018-0204,Atalanta,Rafael Tolói,59,,normal,ESPN
@@ -16878,7 +16878,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0220,Lazio,Felipe Caicedo,36,,normal,ESPN
 2018-0221,Lazio,Felipe Caicedo,42,,penalti,ESPN
 2018-0222,Roma,Stephan El Shaarawy,9,,normal,ESPN
-2018-0222,Roma,Edin Dzeko,18,,normal,ESPN
+2018-0222,Roma,Edin Džeko,18,,normal,ESPN
 2018-0222,Roma,Aleksandar Kolarov,51,,normal,ESPN
 2018-0224,Inter de Milão,Lautaro Martínez,79,,normal,ESPN
 2018-0225,Milan,Luca Ceppitelli,13,,contra,ESPN
@@ -16926,10 +16926,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0241,Milan,Franck Kessié,51,,normal,ESPN
 2018-0241,Milan,Samu Castillejo,67,,normal,ESPN
 2018-0242,Frosinone,Camillo Ciano,5,,normal,ESPN
-2018-0242,Roma,Edin Dzeko,30,,normal,ESPN
+2018-0242,Roma,Edin Džeko,30,,normal,ESPN
 2018-0242,Roma,Lorenzo Pellegrini,31,,normal,ESPN
 2018-0242,Frosinone,Andrea Pinamonti,80,,normal,ESPN
-2018-0242,Roma,Edin Dzeko,90,5,normal,ESPN
+2018-0242,Roma,Edin Džeko,90,5,normal,ESPN
 2018-0243,Torino,Armando Izzo,42,,normal,ESPN
 2018-0243,Torino,Iago Falque,46,,normal,ESPN
 2018-0244,Fiorentina,Stefan de Vrij,1,,contra,ESPN
@@ -17122,7 +17122,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0309,Bologna,Erick Pulgar,68,,penalti,ESPN
 2018-0309,Bologna,Mitchell Dijks,89,,normal,ESPN
 2018-0310,Milan,Franck Kessié,79,,penalti,ESPN
-2018-0311,Roma,Edin Dzeko,67,,normal,ESPN
+2018-0311,Roma,Edin Džeko,67,,normal,ESPN
 2018-0312,Juventus,Moise Kean,30,,normal,ESPN
 2018-0312,SPAL,Kevin Bonifazi,49,,normal,ESPN
 2018-0312,SPAL,Sergio Floccari,74,,normal,ESPN
@@ -17226,7 +17226,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0353,Lazio,Joaquín Correa,53,,normal,ESPN
 2018-0353,Cagliari,Leonardo Pavoletti,90,1,normal,ESPN
 2018-0354,Roma,Alessandro Florenzi,79,,normal,ESPN
-2018-0354,Roma,Edin Dzeko,90,2,normal,ESPN
+2018-0354,Roma,Edin Džeko,90,2,normal,ESPN
 2018-0355,Udinese,Stefano Okaka,11,,normal,ESPN
 2018-0355,Udinese,Samir,41,,normal,ESPN
 2018-0355,Udinese,Stefano Okaka,44,,normal,ESPN
@@ -17316,7 +17316,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0002,Juventus,Giorgio Chiellini,21,,normal,ESPN
 2019-0003,Roma,Cengiz Ünder,6,,normal,ESPN
 2019-0003,Genoa,Andrea Pinamonti,16,,normal,ESPN
-2019-0003,Roma,Edin Dzeko,30,,normal,ESPN
+2019-0003,Roma,Edin Džeko,30,,normal,ESPN
 2019-0003,Genoa,Domenico Criscito,43,,penalti,ESPN
 2019-0003,Roma,Aleksandar Kolarov,49,,falta,ESPN
 2019-0003,Genoa,Christian Kouamé,70,,normal,ESPN
@@ -17375,7 +17375,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0023,Napoli,Dries Mertens,13,,normal,ESPN
 2019-0023,Napoli,Dries Mertens,67,,normal,ESPN
 2019-0024,Roma,Bryan Cristante,12,,normal,ESPN
-2019-0024,Roma,Edin Dzeko,19,,normal,ESPN
+2019-0024,Roma,Edin Džeko,19,,normal,ESPN
 2019-0024,Roma,Henrikh Mkhitaryan,22,,normal,ESPN
 2019-0024,Roma,Justin Kluivert,33,,normal,ESPN
 2019-0024,Sassuolo,Domenico Berardi,53,,falta,ESPN
@@ -17417,7 +17417,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0035,Atalanta,Timothy Castagne,90,5,normal,ESPN
 2019-0036,Roma,Aleksandar Kolarov,49,,falta,ESPN
 2019-0036,Bologna,Nicola Sansone,54,,penalti,ESPN
-2019-0036,Roma,Edin Dzeko,90,4,normal,ESPN
+2019-0036,Roma,Edin Džeko,90,4,normal,ESPN
 2019-0037,Lazio,Ciro Immobile,8,,normal,ESPN
 2019-0037,Lazio,Adam Marusic,67,,normal,ESPN
 2019-0038,Sampdoria,Manolo Gabbiadini,56,,normal,ESPN
@@ -17471,7 +17471,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0057,Napoli,Dries Mertens,13,,normal,ESPN
 2019-0057,Napoli,Kostas Manolas,45,4,normal,ESPN
 2019-0057,Brescia,Mario Balotelli,67,,normal,ESPN
-2019-0058,Roma,Edin Dzeko,56,,normal,ESPN
+2019-0058,Roma,Edin Džeko,56,,normal,ESPN
 2019-0059,Udinese,Stefano Okaka,27,,normal,ESPN
 2019-0060,Parma,Dejan Kulusevski,2,,normal,ESPN
 2019-0060,Torino,Cristian Ansaldi,12,,normal,ESPN
@@ -17543,7 +17543,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0084,Lazio,Joaquín Correa,22,,normal,ESPN
 2019-0084,Fiorentina,Federico Chiesa,27,,normal,ESPN
 2019-0084,Lazio,Ciro Immobile,89,,normal,ESPN
-2019-0085,Roma,Edin Dzeko,38,,normal,ESPN
+2019-0085,Roma,Edin Džeko,38,,normal,ESPN
 2019-0085,Milan,Theo Hernández,55,,normal,ESPN
 2019-0085,Roma,Nicolò Zaniolo,59,,normal,ESPN
 2019-0086,Udinese,Stefano Okaka,11,,normal,ESPN
@@ -17655,7 +17655,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0122,Inter de Milão,Romelu Lukaku,55,,normal,ESPN
 2019-0123,Roma,Chris Smalling,49,,normal,ESPN
 2019-0123,Roma,Gianluca Mancini,57,,normal,ESPN
-2019-0123,Roma,Edin Dzeko,66,,normal,ESPN
+2019-0123,Roma,Edin Džeko,66,,normal,ESPN
 2019-0124,Parma,Dejan Kulusevski,17,,normal,ESPN
 2019-0124,Bologna,Rodrigo Palacio,40,,normal,ESPN
 2019-0124,Parma,Simone Iacoponi,71,,normal,ESPN
@@ -17766,7 +17766,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0161,Juventus,Paulo Dybala,19,,normal,ESPN
 2019-0161,Sampdoria,Gianluca Caprari,35,,normal,ESPN
 2019-0161,Juventus,Cristiano Ronaldo,45,,normal,ESPN
-2019-0162,Roma,Edin Dzeko,19,,normal,ESPN
+2019-0162,Roma,Edin Džeko,19,,normal,ESPN
 2019-0162,Roma,Aleksandar Kolarov,21,,falta,ESPN
 2019-0162,Fiorentina,Milan Badelj,34,,normal,ESPN
 2019-0162,Roma,Lorenzo Pellegrini,73,,normal,ESPN
@@ -17823,7 +17823,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0178,Inter de Milão,Lautaro Martínez,62,,normal,ESPN
 2019-0179,Udinese,Rodrigo De Paul,88,,normal,ESPN
 2019-0180,Milan,Rafael Leão,46,,normal,ESPN
-2019-0180,Milan,Zlatan Ibrahimovic,64,,normal,ESPN
+2019-0180,Milan,Zlatan Ibrahimović,64,,normal,ESPN
 2019-0181,Inter de Milão,Lautaro Martínez,4,,normal,ESPN
 2019-0181,Atalanta,Robin Gosens,75,,normal,ESPN
 2019-0182,Lazio,Ciro Immobile,82,,normal,ESPN
@@ -17871,7 +17871,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0196,Roma,Cengiz Ünder,5,,normal,ESPN
 2019-0196,Roma,Davide Biraschi,44,,contra,ESPN
 2019-0196,Genoa,Goran Pandev,45,,normal,ESPN
-2019-0196,Roma,Edin Dzeko,74,,normal,ESPN
+2019-0196,Roma,Edin Džeko,74,,normal,ESPN
 2019-0197,Juventus,Cristiano Ronaldo,43,,normal,ESPN
 2019-0197,Parma,Andreas Cornelius,55,,normal,ESPN
 2019-0197,Juventus,Cristiano Ronaldo,58,,normal,ESPN
@@ -17892,7 +17892,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0203,Atalanta,Josip Ilicic,54,,normal,ESPN
 2019-0203,Atalanta,Luis Muriel,86,,penalti,ESPN
 2019-0203,Atalanta,Luis Muriel,88,,normal,ESPN
-2019-0204,Roma,Edin Dzeko,26,,normal,ESPN
+2019-0204,Roma,Edin Džeko,26,,normal,ESPN
 2019-0204,Lazio,Francesco Acerbi,34,,normal,ESPN
 2019-0205,Verona,Pawel Dawidowicz,19,,normal,ESPN
 2019-0205,Verona,Matteo Pessina,34,,normal,ESPN
@@ -17914,7 +17914,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0212,Sassuolo,Francesco Caputo,7,,normal,ESPN
 2019-0212,Sassuolo,Francesco Caputo,16,,normal,ESPN
 2019-0212,Sassuolo,Filip Djuricic,26,,normal,ESPN
-2019-0212,Roma,Edin Dzeko,55,,normal,ESPN
+2019-0212,Roma,Edin Džeko,55,,normal,ESPN
 2019-0212,Roma,Jordan Veretout,73,,penalti,ESPN
 2019-0212,Sassuolo,Jérémie Boga,74,,normal,ESPN
 2019-0213,Verona,Davide Faraoni,13,,normal,ESPN
@@ -17963,7 +17963,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0225,Udinese,Rodrigo De Paul,90,2,normal,ESPN
 2019-0226,Genoa,Goran Pandev,43,,normal,ESPN
 2019-0227,Milan,Ante Rebic,40,,normal,ESPN
-2019-0227,Milan,Zlatan Ibrahimovic,45,1,normal,ESPN
+2019-0227,Milan,Zlatan Ibrahimović,45,1,normal,ESPN
 2019-0227,Inter de Milão,Marcelo Brozovic,51,,normal,ESPN
 2019-0227,Inter de Milão,Matías Vecino,53,,normal,ESPN
 2019-0227,Inter de Milão,Stefan de Vrij,70,,normal,ESPN
@@ -17977,7 +17977,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0230,Lecce,Gianluca Lapadula,61,,normal,ESPN
 2019-0230,Lecce,Marco Mancosu,82,,falta,ESPN
 2019-0230,Napoli,José Callejón,90,,normal,ESPN
-2019-0231,Roma,Edin Dzeko,45,,normal,ESPN
+2019-0231,Roma,Edin Džeko,45,,normal,ESPN
 2019-0231,Atalanta,José Palomino,50,,normal,ESPN
 2019-0231,Atalanta,Mario Pasalic,59,,normal,ESPN
 2019-0232,Genoa,Adama Soumaoro,28,,normal,ESPN
@@ -18012,7 +18012,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0244,SPAL,Andrea Petagna,69,,penalti,ESPN
 2019-0245,Roma,Cengiz Ünder,13,,normal,ESPN
 2019-0245,Roma,Henrikh Mkhitaryan,37,,normal,ESPN
-2019-0245,Roma,Edin Dzeko,69,,normal,ESPN
+2019-0245,Roma,Edin Džeko,69,,normal,ESPN
 2019-0245,Roma,Aleksandar Kolarov,80,,normal,ESPN
 2019-0246,Lazio,Adam Marusic,2,,normal,ESPN
 2019-0246,Lazio,Ciro Immobile,51,,normal,ESPN
@@ -18042,7 +18042,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0250,Atalanta,Ruslan Malinovskyi,90,1,normal,ESPN
 2019-0251,Genoa,Goran Pandev,7,,normal,ESPN
 2019-0251,Genoa,Francesco Cassata,41,,normal,ESPN
-2019-0251,Milan,Zlatan Ibrahimovic,77,,normal,ESPN
+2019-0251,Milan,Zlatan Ibrahimović,77,,normal,ESPN
 2019-0252,Juventus,Aaron Ramsey,54,,normal,ESPN
 2019-0252,Juventus,Paulo Dybala,67,,normal,ESPN
 2019-0253,SPAL,Andrea Petagna,71,,penalti,ESPN
@@ -18084,8 +18084,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0266,Cagliari,Giovanni Simeone,90,3,normal,ESPN
 2019-0267,Torino,Andrea Belotti,16,,normal,ESPN
 2019-0268,Sampdoria,Manolo Gabbiadini,11,,normal,ESPN
-2019-0268,Roma,Edin Dzeko,64,,normal,ESPN
-2019-0268,Roma,Edin Dzeko,85,,normal,ESPN
+2019-0268,Roma,Edin Džeko,64,,normal,ESPN
+2019-0268,Roma,Edin Džeko,85,,normal,ESPN
 2019-0269,Lazio,Marten de Roon,5,,contra,ESPN
 2019-0269,Lazio,Sergej Milinkovic-Savic,11,,normal,ESPN
 2019-0269,Atalanta,Robin Gosens,38,,normal,ESPN
@@ -18178,7 +18178,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0291,Juventus,Cristiano Ronaldo,61,,falta,ESPN
 2019-0291,Juventus,Koffi Djidji,87,,contra,ESPN
 2019-0292,Milan,Hakan Çalhanoglu,23,,normal,ESPN
-2019-0292,Milan,Zlatan Ibrahimovic,34,,penalti,ESPN
+2019-0292,Milan,Zlatan Ibrahimović,34,,penalti,ESPN
 2019-0292,Milan,Ante Rebic,59,,normal,ESPN
 2019-0293,Sassuolo,Francesco Caputo,5,,normal,ESPN
 2019-0293,Lecce,Fabio Lucioni,27,,normal,ESPN
@@ -18207,7 +18207,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0300,Genoa,Andrea Pinamonti,90,7,normal,ESPN
 2019-0301,Juventus,Adrien Rabiot,47,,normal,ESPN
 2019-0301,Juventus,Cristiano Ronaldo,53,,normal,ESPN
-2019-0301,Milan,Zlatan Ibrahimovic,62,,penalti,ESPN
+2019-0301,Milan,Zlatan Ibrahimović,62,,penalti,ESPN
 2019-0301,Milan,Franck Kessié,66,,normal,ESPN
 2019-0301,Milan,Rafael Leão,67,,normal,ESPN
 2019-0301,Milan,Ante Rebic,80,,normal,ESPN
@@ -18279,7 +18279,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0322,Milan,Alessio Romagnoli,59,,normal,ESPN
 2019-0322,Milan,Hakan Çalhanoglu,77,,normal,ESPN
 2019-0323,Roma,Jordan Veretout,10,,penalti,ESPN
-2019-0323,Roma,Edin Dzeko,45,4,normal,ESPN
+2019-0323,Roma,Edin Džeko,45,4,normal,ESPN
 2019-0323,Verona,Matteo Pessina,47,,normal,ESPN
 2019-0324,Napoli,Kostas Manolas,7,,normal,ESPN
 2019-0324,Bologna,Musa Barrow,80,,normal,ESPN
@@ -18337,9 +18337,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0340,Juventus,Cristiano Ronaldo,54,,normal,ESPN
 2019-0340,Lazio,Ciro Immobile,83,,penalti,ESPN
 2019-0341,Atalanta,Luis Muriel,62,,normal,ESPN
-2019-0342,Milan,Zlatan Ibrahimovic,19,,normal,ESPN
+2019-0342,Milan,Zlatan Ibrahimović,19,,normal,ESPN
 2019-0342,Sassuolo,Francesco Caputo,42,,penalti,ESPN
-2019-0342,Milan,Zlatan Ibrahimovic,45,2,normal,ESPN
+2019-0342,Milan,Zlatan Ibrahimović,45,2,normal,ESPN
 2019-0344,Parma,Gianluca Caprari,45,3,penalti,ESPN
 2019-0344,Napoli,Lorenzo Insigne,54,,penalti,ESPN
 2019-0344,Parma,Dejan Kulusevski,87,,penalti,ESPN
@@ -18410,9 +18410,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0365,Verona,Davide Faraoni,47,,normal,ESPN
 2019-0366,Lazio,Joaquín Correa,17,,normal,ESPN
 2019-0366,Lazio,Ciro Immobile,82,,normal,ESPN
-2019-0367,Milan,Zlatan Ibrahimovic,4,,normal,ESPN
+2019-0367,Milan,Zlatan Ibrahimović,4,,normal,ESPN
 2019-0367,Milan,Hakan Çalhanoglu,52,,normal,ESPN
-2019-0367,Milan,Zlatan Ibrahimovic,58,,normal,ESPN
+2019-0367,Milan,Zlatan Ibrahimović,58,,normal,ESPN
 2019-0367,Sampdoria,Kristoffer Askildsen,87,,normal,ESPN
 2019-0367,Milan,Rafael Leão,90,2,normal,ESPN
 2019-0368,Sassuolo,Hamed Traoré,26,,normal,ESPN
@@ -18421,7 +18421,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0368,Sassuolo,Giacomo Raspadori,74,,normal,ESPN
 2019-0368,Sassuolo,Francesco Caputo,77,,normal,ESPN
 2019-0369,Torino,Álex Berenguer,14,,normal,ESPN
-2019-0369,Roma,Edin Dzeko,16,,normal,ESPN
+2019-0369,Roma,Edin Džeko,16,,normal,ESPN
 2019-0369,Roma,Chris Smalling,23,,normal,ESPN
 2019-0369,Roma,Amadou Diawara,61,,penalti,ESPN
 2019-0369,Torino,Wilfried Singo,65,,normal,ESPN
@@ -18429,7 +18429,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0370,Lecce,Marco Mancosu,40,,penalti,ESPN
 2019-0370,Lecce,Gianluca Lapadula,81,,normal,ESPN
 2019-0371,Milan,Ragnar Klavan,10,,contra,ESPN
-2019-0371,Milan,Zlatan Ibrahimovic,55,,normal,ESPN
+2019-0371,Milan,Zlatan Ibrahimović,55,,normal,ESPN
 2019-0371,Milan,Samu Castillejo,57,,normal,ESPN
 2019-0372,Inter de Milão,Danilo D'Ambrosio,1,,normal,ESPN
 2019-0372,Inter de Milão,Ashley Young,20,,normal,ESPN
@@ -18473,8 +18473,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0005,Napoli,Lorenzo Insigne,77,,normal,ESPN
 2020-0006,Cagliari,Giovanni Simeone,77,,normal,ESPN
 2020-0006,Sassuolo,Mehdi Bourabia,87,,falta,ESPN
-2020-0007,Milan,Zlatan Ibrahimovic,35,,normal,ESPN
-2020-0007,Milan,Zlatan Ibrahimovic,51,,penalti,ESPN
+2020-0007,Milan,Zlatan Ibrahimović,35,,normal,ESPN
+2020-0007,Milan,Zlatan Ibrahimović,51,,penalti,ESPN
 2020-0008,Lazio,Manuel Lazzari,4,,normal,ESPN
 2020-0008,Lazio,Ciro Immobile,74,,normal,ESPN
 2020-0009,Fiorentina,Christian Kouamé,3,,normal,ESPN
@@ -18557,8 +18557,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0028,Parma,Jasmin Kurtic,1,,normal,ESPN
 2020-0029,Crotone,Simy,12,,penalti,ESPN
 2020-0029,Juventus,Álvaro Morata,21,,normal,ESPN
-2020-0030,Milan,Zlatan Ibrahimovic,13,,normal,ESPN
-2020-0030,Milan,Zlatan Ibrahimovic,16,,normal,ESPN
+2020-0030,Milan,Zlatan Ibrahimović,13,,normal,ESPN
+2020-0030,Milan,Zlatan Ibrahimović,16,,normal,ESPN
 2020-0030,Inter de Milão,Romelu Lukaku,29,,normal,ESPN
 2020-0031,Napoli,Hirving Lozano,23,,normal,ESPN
 2020-0031,Napoli,Hirving Lozano,27,,normal,ESPN
@@ -18570,10 +18570,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0032,Sampdoria,Mikkel Damsgaard,74,,normal,ESPN
 2020-0033,Benevento,Gianluca Caprari,5,,normal,ESPN
 2020-0033,Roma,Pedro,31,,normal,ESPN
-2020-0033,Roma,Edin Dzeko,35,,normal,ESPN
+2020-0033,Roma,Edin Džeko,35,,normal,ESPN
 2020-0033,Benevento,Gianluca Lapadula,55,,normal,ESPN
 2020-0033,Roma,Jordan Veretout,69,,penalti,ESPN
-2020-0033,Roma,Edin Dzeko,77,,normal,ESPN
+2020-0033,Roma,Edin Džeko,77,,normal,ESPN
 2020-0033,Roma,Carles Pérez,89,,normal,ESPN
 2020-0034,Bologna,Roberto Soriano,9,,normal,ESPN
 2020-0034,Sassuolo,Domenico Berardi,18,,normal,ESPN
@@ -18631,11 +18631,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0047,Spezia,Kevin Agudelo,31,,normal,ESPN
 2020-0047,Parma,Riccardo Gagliolo,34,,normal,ESPN
 2020-0047,Parma,Juraj Kucka,90,2,penalti,ESPN
-2020-0048,Milan,Zlatan Ibrahimovic,2,,normal,ESPN
-2020-0048,Roma,Edin Dzeko,14,,normal,ESPN
+2020-0048,Milan,Zlatan Ibrahimović,2,,normal,ESPN
+2020-0048,Roma,Edin Džeko,14,,normal,ESPN
 2020-0048,Milan,Alexis Saelemaekers,47,,normal,ESPN
 2020-0048,Roma,Jordan Veretout,71,,penalti,ESPN
-2020-0048,Milan,Zlatan Ibrahimovic,79,,penalti,ESPN
+2020-0048,Milan,Zlatan Ibrahimović,79,,penalti,ESPN
 2020-0048,Roma,Marash Kumbulla,84,,normal,ESPN
 2020-0049,Cagliari,João Pedro,15,,normal,ESPN
 2020-0049,Bologna,Musa Barrow,45,,normal,ESPN
@@ -18669,7 +18669,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0056,Lazio,Felipe Caicedo,90,8,normal,ESPN
 2020-0057,Milan,Franck Kessié,18,,normal,ESPN
 2020-0057,Udinese,Rodrigo De Paul,48,,penalti,ESPN
-2020-0057,Milan,Zlatan Ibrahimovic,83,,normal,ESPN
+2020-0057,Milan,Zlatan Ibrahimović,83,,normal,ESPN
 2020-0058,Verona,Antonín Barák,17,,normal,ESPN
 2020-0058,Benevento,Gianluca Lapadula,56,,normal,ESPN
 2020-0058,Verona,Antonín Barák,63,,normal,ESPN
@@ -18685,7 +18685,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0064,Verona,Antonín Barák,6,,normal,ESPN
 2020-0064,Verona,Davide Calabria,19,,contra,ESPN
 2020-0064,Milan,Giangiacomo Magnani,27,,contra,ESPN
-2020-0064,Milan,Zlatan Ibrahimovic,90,3,normal,ESPN
+2020-0064,Milan,Zlatan Ibrahimović,90,3,normal,ESPN
 2020-0065,Inter de Milão,Lautaro Martínez,58,,normal,ESPN
 2020-0065,Atalanta,Alexey Miranchuk,79,,normal,ESPN
 2020-0066,Napoli,Victor Osimhen,23,,normal,ESPN
@@ -18711,8 +18711,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0076,Inter de Milão,Romelu Lukaku,67,,normal,ESPN
 2020-0076,Inter de Milão,Romelu Lukaku,84,,penalti,ESPN
 2020-0076,Inter de Milão,Lautaro Martínez,90,,normal,ESPN
-2020-0077,Milan,Zlatan Ibrahimovic,20,,normal,ESPN
-2020-0077,Milan,Zlatan Ibrahimovic,54,,normal,ESPN
+2020-0077,Milan,Zlatan Ibrahimović,20,,normal,ESPN
+2020-0077,Milan,Zlatan Ibrahimović,54,,normal,ESPN
 2020-0077,Napoli,Dries Mertens,63,,normal,ESPN
 2020-0077,Milan,Jens Petter Hauge,90,5,normal,ESPN
 2020-0078,Sampdoria,Morten Thorsby,7,,normal,ESPN
@@ -18791,7 +18791,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0104,Atalanta,Ruslan Malinovskyi,55,,falta,ESPN
 2020-0104,Atalanta,Rafael Tolói,63,,normal,ESPN
 2020-0105,Roma,Andrea Poli,5,,contra,ESPN
-2020-0105,Roma,Edin Dzeko,10,,normal,ESPN
+2020-0105,Roma,Edin Džeko,10,,normal,ESPN
 2020-0105,Roma,Lorenzo Pellegrini,15,,normal,ESPN
 2020-0105,Bologna,Bryan Cristante,24,,contra,ESPN
 2020-0105,Roma,Jordan Veretout,35,,normal,ESPN
@@ -18839,7 +18839,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0121,Sampdoria,Jakub Jankto,36,,normal,ESPN
 2020-0121,Crotone,Simy,45,1,penalti,ESPN
 2020-0121,Sampdoria,Fabio Quagliarella,65,,normal,ESPN
-2020-0122,Roma,Edin Dzeko,3,,normal,ESPN
+2020-0122,Roma,Edin Džeko,3,,normal,ESPN
 2020-0122,Atalanta,Duván Zapata,59,,normal,ESPN
 2020-0122,Atalanta,Robin Gosens,70,,normal,ESPN
 2020-0122,Atalanta,Luis Muriel,72,,normal,ESPN
@@ -18871,7 +18871,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0131,Milan,Theo Hernández,90,2,normal,ESPN
 2020-0132,Roma,Jordan Veretout,11,,normal,ESPN
 2020-0132,Cagliari,João Pedro,59,,normal,ESPN
-2020-0132,Roma,Edin Dzeko,71,,normal,ESPN
+2020-0132,Roma,Edin Džeko,71,,normal,ESPN
 2020-0132,Roma,Gianluca Mancini,77,,normal,ESPN
 2020-0132,Cagliari,João Pedro,90,1,penalti,ESPN
 2020-0133,Atalanta,Luis Muriel,22,,penalti,ESPN
@@ -18893,7 +18893,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0137,Genoa,Domenico Criscito,73,,penalti,ESPN
 2020-0138,Benevento,Gianluca Caprari,9,,normal,ESPN
 2020-0138,Benevento,Gaetano Letizia,77,,normal,ESPN
-2020-0140,Roma,Edin Dzeko,72,,normal,ESPN
+2020-0140,Roma,Edin Džeko,72,,normal,ESPN
 2020-0141,Atalanta,Duván Zapata,11,,normal,ESPN
 2020-0141,Atalanta,Matteo Pessina,45,,normal,ESPN
 2020-0141,Atalanta,Duván Zapata,49,,normal,ESPN
@@ -19009,8 +19009,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0176,Napoli,Matteo Politano,89,,normal,ESPN
 2020-0177,Parma,Juraj Kucka,37,,normal,ESPN
 2020-0177,Sassuolo,Filip Djuricic,90,4,penalti,ESPN
-2020-0178,Milan,Zlatan Ibrahimovic,7,,penalti,ESPN
-2020-0178,Milan,Zlatan Ibrahimovic,52,,normal,ESPN
+2020-0178,Milan,Zlatan Ibrahimović,7,,penalti,ESPN
+2020-0178,Milan,Zlatan Ibrahimović,52,,normal,ESPN
 2020-0179,Udinese,Roberto Pereyra,1,,normal,ESPN
 2020-0179,Atalanta,Luis Muriel,44,,normal,ESPN
 2020-0180,Benevento,Nicolas Viola,32,,penalti,ESPN
@@ -19085,8 +19085,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0204,Sassuolo,Francesco Caputo,25,,normal,ESPN
 2020-0204,Spezia,Martin Erlic,39,,normal,ESPN
 2020-0204,Spezia,Emmanuel Gyasi,78,,normal,ESPN
-2020-0205,Milan,Zlatan Ibrahimovic,30,,normal,ESPN
-2020-0205,Milan,Zlatan Ibrahimovic,64,,normal,ESPN
+2020-0205,Milan,Zlatan Ibrahimović,30,,normal,ESPN
+2020-0205,Milan,Zlatan Ibrahimović,64,,normal,ESPN
 2020-0205,Milan,Ante Rebic,69,,normal,ESPN
 2020-0205,Milan,Ante Rebic,70,,normal,ESPN
 2020-0206,Benevento,Gianluca Caprari,55,,normal,ESPN
@@ -19279,7 +19279,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0271,Spezia,Roberto Piccoli,49,,normal,ESPN
 2020-0271,Spezia,Giulio Maggiore,80,,normal,ESPN
 2020-0271,Cagliari,Gastón Pereiro,83,,normal,ESPN
-2020-0272,Milan,Zlatan Ibrahimovic,9,,normal,ESPN
+2020-0272,Milan,Zlatan Ibrahimović,9,,normal,ESPN
 2020-0272,Fiorentina,Erick Pulgar,17,,falta,ESPN
 2020-0272,Fiorentina,Franck Ribéry,51,,normal,ESPN
 2020-0272,Milan,Brahim Díaz,57,,normal,ESPN
@@ -19696,7 +19696,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0023,Napoli,Matteo Politano,57,,normal,ESPN
 2021-0023,Napoli,Kalidou Koulibaly,85,,normal,ESPN
 2021-0024,Milan,Rafael Leão,45,,normal,ESPN
-2021-0024,Milan,Zlatan Ibrahimovic,66,,normal,ESPN
+2021-0024,Milan,Zlatan Ibrahimović,66,,normal,ESPN
 2021-0025,Roma,Bryan Cristante,37,,normal,ESPN
 2021-0025,Sassuolo,Filip Djuricic,57,,normal,ESPN
 2021-0025,Roma,Stephan El Shaarawy,90,1,normal,ESPN
@@ -19887,7 +19887,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0083,Bologna,Zlatan Ibrahimovic,49,,contra,ESPN
 2021-0083,Bologna,Musa Barrow,52,,normal,ESPN
 2021-0083,Milan,Ismaël Bennacer,84,,normal,ESPN
-2021-0083,Milan,Zlatan Ibrahimovic,90,,normal,ESPN
+2021-0083,Milan,Zlatan Ibrahimović,90,,normal,ESPN
 2021-0084,Empoli,Andrea Pinamonti,2,,normal,ESPN
 2021-0084,Empoli,Patrick Cutrone,11,,normal,ESPN
 2021-0084,Empoli,Stefan Strandberg,13,,contra,ESPN
@@ -19947,7 +19947,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0104,Fiorentina,Dusan Vlahovic,44,,penalti,ESPN
 2021-0104,Fiorentina,Dusan Vlahovic,62,,normal,ESPN
 2021-0104,Fiorentina,Dusan Vlahovic,74,,normal,ESPN
-2021-0105,Milan,Zlatan Ibrahimovic,25,,falta,ESPN
+2021-0105,Milan,Zlatan Ibrahimović,25,,falta,ESPN
 2021-0105,Milan,Franck Kessié,57,,penalti,ESPN
 2021-0105,Roma,Stephan El Shaarawy,90,3,normal,ESPN
 2021-0107,Inter de Milão,Joaquín Correa,60,,normal,ESPN
@@ -19990,8 +19990,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0121,Fiorentina,Alfred Duncan,15,,normal,ESPN
 2021-0121,Fiorentina,Riccardo Saponara,45,1,normal,ESPN
 2021-0121,Fiorentina,Dusan Vlahovic,60,,normal,ESPN
-2021-0121,Milan,Zlatan Ibrahimovic,62,,normal,ESPN
-2021-0121,Milan,Zlatan Ibrahimovic,67,,normal,ESPN
+2021-0121,Milan,Zlatan Ibrahimović,62,,normal,ESPN
+2021-0121,Milan,Zlatan Ibrahimović,67,,normal,ESPN
 2021-0121,Fiorentina,Dusan Vlahovic,85,,normal,ESPN
 2021-0121,Milan,Lorenzo Venuti,90,6,contra,ESPN
 2021-0122,Spezia,M'Bala Nzola,11,,normal,ESPN
@@ -20056,7 +20056,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0144,Juventus,Paulo Dybala,21,,normal,ESPN
 2021-0144,Juventus,Álvaro Morata,70,,normal,ESPN
 2021-0145,Bologna,Mattias Svanberg,35,,normal,ESPN
-2021-0146,Milan,Zlatan Ibrahimovic,10,,falta,ESPN
+2021-0146,Milan,Zlatan Ibrahimović,10,,falta,ESPN
 2021-0146,Milan,Junior Messias,45,1,normal,ESPN
 2021-0146,Milan,Junior Messias,61,,normal,ESPN
 2021-0147,Inter de Milão,Roberto Gagliardini,36,,normal,ESPN
@@ -20126,7 +20126,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0163,Fiorentina,Dusan Vlahovic,84,,normal,ESPN
 2021-0163,Fiorentina,Youssef Maleh,90,,normal,ESPN
 2021-0164,Udinese,Beto,17,,normal,ESPN
-2021-0164,Milan,Zlatan Ibrahimovic,90,2,normal,ESPN
+2021-0164,Milan,Zlatan Ibrahimović,90,2,normal,ESPN
 2021-0165,Verona,Giovanni Simeone,22,,normal,ESPN
 2021-0165,Atalanta,Alexey Miranchuk,37,,normal,ESPN
 2021-0165,Atalanta,Teun Koopmeiners,62,,normal,ESPN
@@ -20214,7 +20214,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0195,Verona,Gianluca Caprari,59,,normal,ESPN
 2021-0195,Verona,Gianluca Caprari,70,,normal,ESPN
 2021-0195,Spezia,Martin Erlic,85,,normal,ESPN
-2021-0196,Milan,Zlatan Ibrahimovic,2,,normal,ESPN
+2021-0196,Milan,Zlatan Ibrahimović,2,,normal,ESPN
 2021-0196,Milan,Theo Hernández,48,,normal,ESPN
 2021-0196,Milan,Theo Hernández,59,,penalti,ESPN
 2021-0197,Roma,Tammy Abraham,11,,normal,ESPN
@@ -21376,7 +21376,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0264,Salernitana,Boulaye Dia,64,,normal,ESPN
 2022-0264,Bologna,Charalampos Lykogiannis,73,,normal,ESPN
 2022-0265,Udinese,Roberto Pereyra,9,,normal,ESPN
-2022-0265,Milan,Zlatan Ibrahimovic,45,4,penalti,ESPN
+2022-0265,Milan,Zlatan Ibrahimović,45,4,penalti,ESPN
 2022-0265,Udinese,Beto,45,6,normal,ESPN
 2022-0265,Udinese,Kingsley Ehizibue,70,,normal,ESPN
 2022-0266,Fiorentina,Antonino Gallo,27,,contra,ESPN
@@ -24596,4 +24596,4 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1919-0008,Atalanta,E. Moretti,42,,normal,Wikipédia it
 1919-0008,Atalanta,Tirabassi,75,,normal,Wikipédia it
 1919-0009,Alessandrina,Lazoli II,75,,normal,Wikipédia it
-1920-0521,Pisa,Tornabuoni,47,,normal,Wikipédia it
+1920-0518,Pisa,Tornabuoni,47,,normal,Wikipédia it

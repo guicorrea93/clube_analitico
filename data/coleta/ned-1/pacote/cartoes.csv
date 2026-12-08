@@ -50,7 +50,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0022,Vitesse,Remco van der Schaaf,38,,amarelo,ESPN
 2001-0022,Vitesse,Bob Peeters,45,,amarelo,ESPN
 2001-0023,PSV,Mark van Bommel,6,,amarelo,ESPN
-2001-0023,PSV,Mateja Kezman,89,,amarelo,ESPN
+2001-0023,PSV,Mateja Kežman,89,,amarelo,ESPN
 2001-0025,Ajax,Hatem Trabelsi,41,,amarelo,ESPN
 2001-0025,Ajax,Hatem Trabelsi,69,,vermelho,ESPN
 2001-0025,Feyenoord,Jon Dahl Tomasson,87,,amarelo,ESPN
@@ -92,7 +92,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0037,De Graafschap,Peter van Vossen,85,,amarelo,ESPN
 2001-0038,PSV,Leon Hese,41,,amarelo,ESPN
 2001-0038,PSV,Kevin Hofland,45,,amarelo,ESPN
-2001-0038,NAC Breda,Csaba Feher,48,,amarelo,ESPN
+2001-0038,NAC Breda,Csaba Fehér,48,,amarelo,ESPN
 2001-0038,PSV,Johann Vogel,54,,amarelo,ESPN
 2001-0038,PSV,John de Jong,54,,amarelo,ESPN
 2001-0038,PSV,Arnold Bruggink,88,,amarelo,ESPN
@@ -140,7 +140,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0054,Vitesse,Tim Cornelisse,13,,amarelo,ESPN
 2001-0054,PSV,Yuri Nikiforov,31,,amarelo,ESPN
 2001-0054,Vitesse,Tijani Babangida,44,,amarelo,ESPN
-2001-0054,PSV,Mateja Kezman,68,,amarelo,ESPN
+2001-0054,PSV,Mateja Kežman,68,,amarelo,ESPN
 2001-0055,Willem II,Joris Mathijsen,3,,amarelo,ESPN
 2001-0055,AZ Alkmaar,Olaf Lindenbergh,15,,amarelo,ESPN
 2001-0055,Willem II,Joris Mathijsen,16,,vermelho,ESPN
@@ -172,7 +172,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0062,AZ Alkmaar,Jan Kromkamp,33,,amarelo,ESPN
 2001-0063,NAC Breda,Kofi Mensah,14,,amarelo,ESPN
 2001-0063,Roda JC,Sven Vandenbroeck,43,,amarelo,ESPN
-2001-0063,NAC Breda,Csaba Feher,66,,amarelo,ESPN
+2001-0063,NAC Breda,Csaba Fehér,66,,amarelo,ESPN
 2001-0064,RKC Waalwijk,Zeljko Petrovic,14,,amarelo,ESPN
 2001-0064,RKC Waalwijk,Michael Lamey,28,,amarelo,ESPN
 2001-0064,De Graafschap,Rene Bot,37,,amarelo,ESPN
@@ -242,7 +242,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0089,Fortuna Sittard,Colin Cramb,52,,vermelho,ESPN
 2001-0089,AZ Alkmaar,Reinier Robbemond,74,,amarelo,ESPN
 2001-0090,De Graafschap,Peter van Vossen,13,,vermelho,ESPN
-2001-0090,De Graafschap,Purrel Frankel,88,,amarelo,ESPN
+2001-0090,De Graafschap,Purrel Fränkel,88,,amarelo,ESPN
 2001-0091,RKC Waalwijk,Peter Van den Berg,17,,amarelo,ESPN
 2001-0091,RKC Waalwijk,Carlos van Wanrooy,58,,amarelo,ESPN
 2001-0091,RKC Waalwijk,Rogier Molhoek,63,,amarelo,ESPN
@@ -266,7 +266,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0100,Den Bosch,Fabian de Freitas,21,,amarelo,ESPN
 2001-0100,Den Bosch,Jan Michels,33,,amarelo,ESPN
 2001-0101,Sparta Rotterdam,Elbekay Bouchiba,40,,amarelo,ESPN
-2001-0101,PSV,Mateja Kezman,45,,amarelo,ESPN
+2001-0101,PSV,Mateja Kežman,45,,amarelo,ESPN
 2001-0101,PSV,John de Jong,63,,amarelo,ESPN
 2001-0101,PSV,Arnold Bruggink,71,,amarelo,ESPN
 2001-0101,PSV,Johann Vogel,85,,amarelo,ESPN
@@ -307,7 +307,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0116,Sparta Rotterdam,Nourdin Boukhari,81,,vermelho,ESPN
 2001-0118,Groningen,Mohammed Allach,14,,amarelo,ESPN
 2001-0118,Groningen,Joost Broerse,16,,amarelo,ESPN
-2001-0118,NAC Breda,Csaba Feher,33,,amarelo,ESPN
+2001-0118,NAC Breda,Csaba Fehér,33,,amarelo,ESPN
 2001-0119,Twente,Sander Boschker,49,,amarelo,ESPN
 2001-0119,Twente,Bjorn van der Doelen,72,,amarelo,ESPN
 2001-0119,Twente,Patrick Pothuizen,90,,amarelo,ESPN
@@ -365,7 +365,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0142,De Graafschap,Stefan Postma,29,,amarelo,ESPN
 2001-0142,Vitesse,Victor Sikora,72,,amarelo,ESPN
 2001-0142,De Graafschap,Marino Promes,72,,amarelo,ESPN
-2001-0142,De Graafschap,Purrel Frankel,76,,amarelo,ESPN
+2001-0142,De Graafschap,Purrel Fränkel,76,,amarelo,ESPN
 2001-0142,De Graafschap,Milan Berck Beelenkamp,81,,amarelo,ESPN
 2001-0143,Roda JC,Gregoor Van Dijk,64,,amarelo,ESPN
 2001-0145,Heerenveen,Anthony Lurling,75,,amarelo,ESPN
@@ -596,7 +596,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0227,Twente,Thijs Houwing,74,,amarelo,ESPN
 2001-0228,Ajax,Andy Van der Meyde,4,,amarelo,ESPN
 2001-0228,Ajax,Nikos Machlas,32,,amarelo,ESPN
-2001-0228,De Graafschap,Purrel Frankel,36,,amarelo,ESPN
+2001-0228,De Graafschap,Purrel Fränkel,36,,amarelo,ESPN
 2001-0228,De Graafschap,Rene Bot,39,,amarelo,ESPN
 2001-0228,De Graafschap,Ilja van Leerdam,54,,amarelo,ESPN
 2001-0229,AZ Alkmaar,Michael Buskermolen,20,,amarelo,ESPN
@@ -629,14 +629,14 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0240,Fortuna Sittard,Rolf Landerl,26,,amarelo,ESPN
 2001-0240,Utrecht,Dave van den Bergh,67,,amarelo,ESPN
 2001-0240,Fortuna Sittard,Marcel Akerboom,88,,amarelo,ESPN
-2001-0241,PSV,Mateja Kezman,72,,amarelo,ESPN
+2001-0241,PSV,Mateja Kežman,72,,amarelo,ESPN
 2001-0243,Willem II,Jos Van Nieuwstadt,58,,amarelo,ESPN
 2001-0244,NEC Nijmegen,Dennis de Nooijer,26,,amarelo,ESPN
 2001-0244,NEC Nijmegen,Mike Owusu,60,,amarelo,ESPN
 2001-0245,NAC Breda,Earnie Stewart,76,,amarelo,ESPN
 2001-0246,De Graafschap,Rene Bot,39,,amarelo,ESPN
 2001-0246,De Graafschap,Jan Vreman,42,,amarelo,ESPN
-2001-0246,De Graafschap,Purrel Frankel,85,,amarelo,ESPN
+2001-0246,De Graafschap,Purrel Fränkel,85,,amarelo,ESPN
 2001-0246,Utrecht,Paulus Roiha,87,,amarelo,ESPN
 2001-0246,Utrecht,Tom van Mol,90,,amarelo,ESPN
 2001-0247,Roda JC,Vincent Lachambre,14,,amarelo,ESPN
@@ -662,7 +662,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0251,AZ Alkmaar,Barry Van Galen,61,,vermelho,ESPN
 2001-0251,Twente,Chris Van der Weerden,72,,amarelo,ESPN
 2001-0251,AZ Alkmaar,Max Huiberts,89,,amarelo,ESPN
-2001-0252,NAC Breda,Csaba Feher,36,,amarelo,ESPN
+2001-0252,NAC Breda,Csaba Fehér,36,,amarelo,ESPN
 2001-0252,De Graafschap,Rene Bot,51,,amarelo,ESPN
 2001-0253,NEC Nijmegen,Frank Demouge,62,,amarelo,ESPN
 2001-0253,Fortuna Sittard,Dennis Gerritsen,70,,amarelo,ESPN
@@ -725,7 +725,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0273,Groningen,Arjen Robben,68,,amarelo,ESPN
 2001-0273,Vitesse,Louis Laros,88,,amarelo,ESPN
 2001-0274,PSV,Yuri Nikiforov,16,,amarelo,ESPN
-2001-0274,PSV,Mateja Kezman,36,,amarelo,ESPN
+2001-0274,PSV,Mateja Kežman,36,,amarelo,ESPN
 2001-0274,Feyenoord,Shinji Ono,39,,amarelo,ESPN
 2001-0274,Feyenoord,Patrick Paauwe,68,,amarelo,ESPN
 2001-0274,PSV,Andre Ooijer,70,,amarelo,ESPN
@@ -771,9 +771,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0291,Heerenveen,Gerard de Nooijer,35,,amarelo,ESPN
 2001-0291,Feyenoord,Shinji Ono,40,,vermelho,ESPN
 2001-0291,Heerenveen,Anthony Lurling,47,,amarelo,ESPN
-2001-0291,Heerenveen,Mika Vayrynen,52,,amarelo,ESPN
+2001-0291,Heerenveen,Mika Väyrynen,52,,amarelo,ESPN
 2001-0291,Heerenveen,Jesper Hakansson,70,,amarelo,ESPN
-2001-0292,De Graafschap,Purrel Frankel,6,,amarelo,ESPN
+2001-0292,De Graafschap,Purrel Fränkel,6,,amarelo,ESPN
 2001-0292,De Graafschap,Rody Turpijn,11,,amarelo,ESPN
 2001-0292,De Graafschap,Rene Bot,32,,amarelo,ESPN
 2001-0292,Groningen,Sander Van Gessel,61,,amarelo,ESPN
@@ -908,7 +908,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0050,PEC Zwolle,Ruud Kras,40,,amarelo,ESPN
 2002-0051,NAC Breda,Rob Penders,50,,amarelo,ESPN
 2002-0051,Ajax,Nourdin Boukhari,72,,amarelo,ESPN
-2002-0051,NAC Breda,Csaba Feher,75,,amarelo,ESPN
+2002-0051,NAC Breda,Csaba Fehér,75,,amarelo,ESPN
 2002-0051,Ajax,Tomas Galasek,80,,amarelo,ESPN
 2002-0051,Ajax,Johnny Heitinga,82,,amarelo,ESPN
 2002-0052,NEC Nijmegen,Jarda Simr,7,,amarelo,ESPN
@@ -993,7 +993,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0089,Roda JC,Kevin Van Dessel,90,,amarelo,ESPN
 2002-0092,Groningen,Melchior Schoenmakers,50,,amarelo,ESPN
 2002-0093,Heerenveen,Ronnie Venema,11,,amarelo,ESPN
-2002-0093,PSV,Mateja Kezman,49,,amarelo,ESPN
+2002-0093,PSV,Mateja Kežman,49,,amarelo,ESPN
 2002-0093,Heerenveen,Daniel Jensen,70,,amarelo,ESPN
 2002-0093,Heerenveen,Tieme Klompe,83,,vermelho,ESPN
 2002-0096,NEC Nijmegen,Mike Zonneveld,48,,amarelo,ESPN
@@ -1114,7 +1114,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0131,Roda JC,Ger Senden,90,,amarelo,ESPN
 2002-0131,Roda JC,Gregoor Van Dijk,90,,vermelho,ESPN
 2002-0132,Twente,Rahim Ouedraogo,63,,amarelo,ESPN
-2002-0133,PSV,Mateja Kezman,22,,amarelo,ESPN
+2002-0133,PSV,Mateja Kežman,22,,amarelo,ESPN
 2002-0133,PSV,Andre Ooijer,22,,amarelo,ESPN
 2002-0133,PSV,Theo Lucius,63,,amarelo,ESPN
 2002-0134,Roda JC,Roel Brouwers,45,,amarelo,ESPN
@@ -1167,7 +1167,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0155,Heerenveen,Daniel Jensen,44,,amarelo,ESPN
 2002-0155,NAC Breda,Mark Schenning,56,,amarelo,ESPN
 2002-0155,Heerenveen,Johan Hansma,63,,amarelo,ESPN
-2002-0155,Heerenveen,Mika Vayrynen,64,,amarelo,ESPN
+2002-0155,Heerenveen,Mika Väyrynen,64,,amarelo,ESPN
 2002-0155,NAC Breda,Kevin Bobson,77,,amarelo,ESPN
 2002-0155,Heerenveen,Arkadiusz Radomski,77,,amarelo,ESPN
 2002-0156,Twente,Jurgen Cavens,32,,amarelo,ESPN
@@ -1261,7 +1261,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0182,NAC Breda,Rick Versteeg,21,,amarelo,ESPN
 2002-0182,PSV,Andre Ooijer,57,,amarelo,ESPN
 2002-0182,PSV,Ernest Faber,74,,amarelo,ESPN
-2002-0182,NAC Breda,Csaba Feher,90,,amarelo,ESPN
+2002-0182,NAC Breda,Csaba Fehér,90,,amarelo,ESPN
 2002-0183,Roda JC,Kevin Van Dessel,51,,amarelo,ESPN
 2002-0183,Twente,Sjaak Polak,69,,vermelho,ESPN
 2002-0183,Roda JC,Fatih Sonkaya,73,,amarelo,ESPN
@@ -1324,7 +1324,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0201,Ajax,Tomas Galasek,37,,amarelo,ESPN
 2002-0202,NEC Nijmegen,Dejan Govedarica,31,,amarelo,ESPN
 2002-0202,PSV,Jan Vennegoor of Hesselink,69,,amarelo,ESPN
-2002-0202,PSV,Mateja Kezman,90,,amarelo,ESPN
+2002-0202,PSV,Mateja Kežman,90,,amarelo,ESPN
 2002-0203,Willem II,Nuelson Jair Wau,16,,amarelo,ESPN
 2002-0203,Twente,Ramon Zomer,50,,amarelo,ESPN
 2002-0204,RBC Roosendaal,Edwin De Graaf,9,,amarelo,ESPN
@@ -1414,8 +1414,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0233,AZ Alkmaar,Barry Opdam,80,,amarelo,ESPN
 2002-0234,Willem II,Nuelson Jair Wau,4,,amarelo,ESPN
 2002-0234,PSV,Mark van Bommel,33,,amarelo,ESPN
-2002-0234,PSV,Mateja Kezman,48,,amarelo,ESPN
-2002-0234,PSV,Mateja Kezman,68,,vermelho,ESPN
+2002-0234,PSV,Mateja Kežman,48,,amarelo,ESPN
+2002-0234,PSV,Mateja Kežman,68,,vermelho,ESPN
 2002-0234,Willem II,Kew Jaliens,85,,amarelo,ESPN
 2002-0236,Willem II,Chris Janssens,36,,amarelo,ESPN
 2002-0236,Utrecht,Stijn Vreven,44,,amarelo,ESPN
@@ -1470,7 +1470,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0263,AZ Alkmaar,Michael Lamey,60,,vermelho,ESPN
 2002-0263,AZ Alkmaar,Olaf Lindenbergh,83,,amarelo,ESPN
 2002-0263,AZ Alkmaar,Olaf Lindenbergh,90,,vermelho,ESPN
-2002-0264,NAC Breda,Csaba Feher,61,,amarelo,ESPN
+2002-0264,NAC Breda,Csaba Fehér,61,,amarelo,ESPN
 2002-0265,Willem II,Raymond Victoria,27,,amarelo,ESPN
 2002-0265,Heerenveen,Mika Nurmela,37,,amarelo,ESPN
 2002-0265,Heerenveen,Romano Denneboom,37,,amarelo,ESPN
@@ -1482,7 +1482,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0268,Feyenoord,Kees van Wonderen,37,,amarelo,ESPN
 2002-0268,Feyenoord,Thomas Buffel,90,,amarelo,ESPN
 2002-0269,PEC Zwolle,Michel Doesburg,29,,amarelo,ESPN
-2002-0270,Heerenveen,Mika Vayrynen,77,,amarelo,ESPN
+2002-0270,Heerenveen,Mika Väyrynen,77,,amarelo,ESPN
 2002-0271,Roda JC,Ivan Vicelich,77,,amarelo,ESPN
 2002-0271,RBC Roosendaal,David Nascimento,82,,amarelo,ESPN
 2002-0271,Roda JC,Tom Soetaers,86,,amarelo,ESPN
@@ -1507,7 +1507,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0280,Roda JC,Eric Addo,8,,amarelo,ESPN
 2002-0280,Roda JC,Eric Addo,87,,vermelho,ESPN
 2002-0281,PEC Zwolle,Albert Van der Haar,41,,amarelo,ESPN
-2002-0281,Heerenveen,Mika Vayrynen,52,,amarelo,ESPN
+2002-0281,Heerenveen,Mika Väyrynen,52,,amarelo,ESPN
 2002-0281,PEC Zwolle,Andre De Ridder,75,,amarelo,ESPN
 2002-0282,RBC Roosendaal,Ebrima Sillah,22,,amarelo,ESPN
 2002-0282,NEC Nijmegen,Jeffrey Leiwakabessy,49,,amarelo,ESPN
@@ -1612,12 +1612,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0011,Utrecht,Michael Lamey,30,,amarelo,ESPN
 2003-0011,ADO Den Haag,Jeffrey Van As,77,,amarelo,ESPN
 2003-0012,Feyenoord,Danko Lazovic,43,,amarelo,ESPN
-2003-0012,Heerenveen,Mika Vayrynen,45,,amarelo,ESPN
+2003-0012,Heerenveen,Mika Väyrynen,45,,amarelo,ESPN
 2003-0012,Feyenoord,Robin van Persie,70,,amarelo,ESPN
 2003-0012,Feyenoord,Peter Van den Berg,72,,amarelo,ESPN
 2003-0012,Feyenoord,Alfred Schreuder,80,,amarelo,ESPN
 2003-0013,Vitesse,Tim Cornelisse,24,,amarelo,ESPN
-2003-0013,NAC Breda,Csaba Feher,30,,amarelo,ESPN
+2003-0013,NAC Breda,Csaba Fehér,30,,amarelo,ESPN
 2003-0013,Vitesse,Emile Mbamba,35,,amarelo,ESPN
 2003-0013,Vitesse,Nicky Hofs,41,,amarelo,ESPN
 2003-0013,NAC Breda,Rob Penders,66,,amarelo,ESPN
@@ -1677,7 +1677,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0034,AZ Alkmaar,Peter Wijker,9,,amarelo,ESPN
 2003-0034,AZ Alkmaar,Peter Wijker,58,,amarelo,ESPN
 2003-0034,AZ Alkmaar,Peter Wijker,58,,vermelho,ESPN
-2003-0035,NAC Breda,Csaba Feher,28,,amarelo,ESPN
+2003-0035,NAC Breda,Csaba Fehér,28,,amarelo,ESPN
 2003-0035,Willem II,Raymond Victoria,30,,amarelo,ESPN
 2003-0035,Willem II,Youssef Mariana,71,,amarelo,ESPN
 2003-0035,NAC Breda,Ali Boussaboun,84,,amarelo,ESPN
@@ -1713,13 +1713,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0044,Utrecht,Hans Van der Haar,80,,amarelo,ESPN
 2003-0044,Groningen,Regillio Vrede,80,,amarelo,ESPN
 2003-0044,Utrecht,Patrick Zwaanswijk,90,,amarelo,ESPN
-2003-0045,NAC Breda,Csaba Feher,40,,amarelo,ESPN
+2003-0045,NAC Breda,Csaba Fehér,40,,amarelo,ESPN
 2003-0046,Twente,Georgi Gakhokidze,17,,amarelo,ESPN
 2003-0046,Twente,Patrick Pothuizen,30,,amarelo,ESPN
 2003-0047,AZ Alkmaar,Ali Elkhattabi,59,,amarelo,ESPN
 2003-0047,AZ Alkmaar,Olaf Lindenbergh,67,,amarelo,ESPN
 2003-0047,PSV,Lee Young-Pyo,85,,amarelo,ESPN
-2003-0047,PSV,Mateja Kezman,90,,amarelo,ESPN
+2003-0047,PSV,Mateja Kežman,90,,amarelo,ESPN
 2003-0047,PSV,Jürgen Colin,90,,amarelo,ESPN
 2003-0048,RBC Roosendaal,Robert Molenaar,1,,amarelo,ESPN
 2003-0048,RBC Roosendaal,Sammy Youssouf,84,,amarelo,ESPN
@@ -1743,7 +1743,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0055,Twente,Chris Van der Weerden,61,,amarelo,ESPN
 2003-0055,Vitesse,Michael Dingsdag,79,,amarelo,ESPN
 2003-0056,ADO Den Haag,Ferry Bodde,17,,amarelo,ESPN
-2003-0056,PSV,Mateja Kezman,28,,vermelho,ESPN
+2003-0056,PSV,Mateja Kežman,28,,vermelho,ESPN
 2003-0056,ADO Den Haag,Michael Ros,36,,amarelo,ESPN
 2003-0056,PSV,Kevin Hofland,73,,amarelo,ESPN
 2003-0057,NEC Nijmegen,Arjan Ebbinge,63,,amarelo,ESPN
@@ -1806,7 +1806,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0083,AZ Alkmaar,Tim De Cler,43,,amarelo,ESPN
 2003-0083,AZ Alkmaar,Tim De Cler,89,,vermelho,ESPN
 2003-0083,AZ Alkmaar,Barry Opdam,90,,amarelo,ESPN
-2003-0084,NAC Breda,Csaba Feher,65,,amarelo,ESPN
+2003-0084,NAC Breda,Csaba Fehér,65,,amarelo,ESPN
 2003-0085,NEC Nijmegen,Rob Wielaert,22,,amarelo,ESPN
 2003-0085,RBC Roosendaal,Danny Hesp,43,,amarelo,ESPN
 2003-0085,NEC Nijmegen,Arjan Ebbinge,53,,amarelo,ESPN
@@ -1941,7 +1941,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0130,Heerenveen,Jesper Hakansson,40,,amarelo,ESPN
 2003-0130,Heerenveen,Paul De Lange,41,,amarelo,ESPN
 2003-0130,RBC Roosendaal,Robert Molenaar,52,,amarelo,ESPN
-2003-0130,Heerenveen,Mika Vayrynen,80,,amarelo,ESPN
+2003-0130,Heerenveen,Mika Väyrynen,80,,amarelo,ESPN
 2003-0130,RBC Roosendaal,Bjorn Daelemans,88,,amarelo,ESPN
 2003-0131,Twente,Ramon Zomer,15,,amarelo,ESPN
 2003-0131,Twente,Rahim Ouedraogo,18,,amarelo,ESPN
@@ -2066,7 +2066,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0170,Heerenveen,Erik Edman,47,,amarelo,ESPN
 2003-0170,NAC Breda,Nourdin Boukhari,49,,amarelo,ESPN
 2003-0170,NAC Breda,Adnan Barakat,53,,amarelo,ESPN
-2003-0170,NAC Breda,Csaba Feher,55,,amarelo,ESPN
+2003-0170,NAC Breda,Csaba Fehér,55,,amarelo,ESPN
 2003-0170,Heerenveen,Arkadiusz Radomski,57,,amarelo,ESPN
 2003-0170,NAC Breda,Stefano Seedorf,57,,amarelo,ESPN
 2003-0170,Heerenveen,Erik Edman,82,,vermelho,ESPN
@@ -2075,7 +2075,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0172,PSV,Kevin Hofland,46,,amarelo,ESPN
 2003-0172,Ajax,Tomas Galasek,66,,amarelo,ESPN
 2003-0172,Ajax,Rafael van der Vaart,78,,amarelo,ESPN
-2003-0172,PSV,Mateja Kezman,84,,amarelo,ESPN
+2003-0172,PSV,Mateja Kežman,84,,amarelo,ESPN
 2003-0173,Groningen,Chris de Witte,86,,amarelo,ESPN
 2003-0175,Willem II,Jos Van Nieuwstadt,28,,amarelo,ESPN
 2003-0175,ADO Den Haag,Kofi Mensah,28,,amarelo,ESPN
@@ -2095,7 +2095,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0182,NAC Breda,Benny Kerstens,23,,amarelo,ESPN
 2003-0182,NAC Breda,Ali Boussaboun,45,,amarelo,ESPN
 2003-0182,Roda JC,Ivan Vicelich,87,,amarelo,ESPN
-2003-0183,PSV,Mateja Kezman,87,,amarelo,ESPN
+2003-0183,PSV,Mateja Kežman,87,,amarelo,ESPN
 2003-0183,PSV,Jan Vennegoor of Hesselink,89,,amarelo,ESPN
 2003-0184,RBC Roosendaal,Robert Molenaar,19,,amarelo,ESPN
 2003-0184,Vitesse,Aleksandar Rankovic,31,,amarelo,ESPN
@@ -2204,9 +2204,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0214,Feyenoord,Sebastian Pardo,11,,amarelo,ESPN
 2003-0214,Feyenoord,Anthony Lurling,19,,amarelo,ESPN
 2003-0214,Heerenveen,Marcel Seip,20,,amarelo,ESPN
-2003-0214,Heerenveen,Mika Vayrynen,23,,amarelo,ESPN
+2003-0214,Heerenveen,Mika Väyrynen,23,,amarelo,ESPN
 2003-0214,Feyenoord,Alfred Schreuder,61,,amarelo,ESPN
-2003-0215,PSV,Mateja Kezman,52,,amarelo,ESPN
+2003-0215,PSV,Mateja Kežman,52,,amarelo,ESPN
 2003-0215,Utrecht,Alje Schut,53,,amarelo,ESPN
 2003-0215,PSV,Remco van der Schaaf,67,,amarelo,ESPN
 2003-0215,PSV,Jürgen Colin,80,,amarelo,ESPN
@@ -2285,7 +2285,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0243,PSV,Otman Bakkal,13,,amarelo,ESPN
 2003-0243,Willem II,Danny Mathijssen,58,,amarelo,ESPN
 2003-0243,PSV,Kevin Hofland,64,,amarelo,ESPN
-2003-0243,PSV,Mateja Kezman,69,,amarelo,ESPN
+2003-0243,PSV,Mateja Kežman,69,,amarelo,ESPN
 2003-0243,PSV,Kasper Bogelund,72,,amarelo,ESPN
 2003-0243,PSV,Kevin Hofland,74,,vermelho,ESPN
 2003-0243,PSV,Jan Vennegoor of Hesselink,79,,amarelo,ESPN
@@ -2309,7 +2309,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0253,NEC Nijmegen,Patrick Ax,10,,amarelo,ESPN
 2003-0253,Roda JC,Roel Brouwers,32,,amarelo,ESPN
 2003-0253,NEC Nijmegen,Zico Tumba,45,,amarelo,ESPN
-2003-0253,Roda JC,Marco Van Hoogdalem,75,,amarelo,ESPN
+2003-0253,Roda JC,Marco van Hoogdalem,75,,amarelo,ESPN
 2003-0254,ADO Den Haag,Tommie Van der Leegte,61,,amarelo,ESPN
 2003-0254,RKC Waalwijk,Yuri Cornelisse,82,,amarelo,ESPN
 2003-0254,ADO Den Haag,Jan Paul Saeijs,82,,amarelo,ESPN
@@ -2335,7 +2335,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0263,ADO Den Haag,Kazuyuki Toda,63,,amarelo,ESPN
 2003-0263,Twente,Spira Grujic,63,,amarelo,ESPN
 2003-0263,ADO Den Haag,Daniel Rijaard,65,,amarelo,ESPN
-2003-0264,Heerenveen,Mika Vayrynen,35,,amarelo,ESPN
+2003-0264,Heerenveen,Mika Väyrynen,35,,amarelo,ESPN
 2003-0265,NEC Nijmegen,Rob Wielaert,78,,amarelo,ESPN
 2003-0266,Roda JC,Gregoor Van Dijk,71,,amarelo,ESPN
 2003-0266,Roda JC,Ger Senden,74,,amarelo,ESPN
@@ -2419,7 +2419,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0301,Groningen,Chris de Witte,85,,amarelo,ESPN
 2003-0302,RKC Waalwijk,Serginho Greene,34,,amarelo,ESPN
 2003-0303,Heerenveen,Said Bakkati,25,,amarelo,ESPN
-2003-0303,Heerenveen,Mika Vayrynen,37,,amarelo,ESPN
+2003-0303,Heerenveen,Mika Väyrynen,37,,amarelo,ESPN
 2003-0303,Twente,Mohammed Allach,51,,amarelo,ESPN
 2003-0304,Vitesse,Aleksandar Rankovic,34,,amarelo,ESPN
 2003-0304,Vitesse,Ruud Knol,50,,vermelho,ESPN
@@ -2467,7 +2467,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0012,Roda JC,Boldizsar Bodor,36,,amarelo,ESPN
 2004-0012,Roda JC,Gregoor Van Dijk,48,,amarelo,ESPN
 2004-0012,Heerenveen,Victor Sikora,52,,amarelo,ESPN
-2004-0012,Heerenveen,Mika Vayrynen,62,,amarelo,ESPN
+2004-0012,Heerenveen,Mika Väyrynen,62,,amarelo,ESPN
 2004-0012,Roda JC,Arouna Koné,68,,amarelo,ESPN
 2004-0014,Twente,Simon Cziommer,2,,amarelo,ESPN
 2004-0014,Twente,Ramon Zomer,29,,amarelo,ESPN
@@ -2901,7 +2901,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0148,RBC Roosendaal,Juan Viedma-Schenkhuizen,64,,amarelo,ESPN
 2004-0148,RBC Roosendaal,Damien Hertog,72,,amarelo,ESPN
 2004-0148,RBC Roosendaal,Azubuike Oliseh,90,,amarelo,ESPN
-2004-0149,Willem II,Frank Van der Struijk,55,,amarelo,ESPN
+2004-0149,Willem II,Frank van der Struijk,55,,amarelo,ESPN
 2004-0149,RKC Waalwijk,Michael Krohn-Dehli,56,,amarelo,ESPN
 2004-0149,Willem II,James Quinn,90,,amarelo,ESPN
 2004-0150,ADO Den Haag,Ferry Bodde,60,,amarelo,ESPN
@@ -3030,13 +3030,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0190,RBC Roosendaal,Danny Hesp,18,,amarelo,ESPN
 2004-0190,Willem II,Frank Van Mosselveld,53,,amarelo,ESPN
 2004-0190,Willem II,Raymond Victoria,85,,amarelo,ESPN
-2004-0190,Willem II,Frank Van der Struijk,90,,amarelo,ESPN
+2004-0190,Willem II,Frank van der Struijk,90,,amarelo,ESPN
 2004-0190,RBC Roosendaal,Elvis Hammond,90,,amarelo,ESPN
 2004-0191,NEC Nijmegen,Bjorn Van Der Doelen,49,,amarelo,ESPN
 2004-0191,NEC Nijmegen,Romano Denneboom,52,,amarelo,ESPN
 2004-0192,Roda JC,Ger Senden,22,,amarelo,ESPN
-2004-0192,Roda JC,Sekou Cisse,86,,amarelo,ESPN
-2004-0192,Roda JC,Sekou Cisse,88,,vermelho,ESPN
+2004-0192,Roda JC,Sekou Cissé,86,,amarelo,ESPN
+2004-0192,Roda JC,Sekou Cissé,88,,vermelho,ESPN
 2004-0192,Roda JC,Gregoor Van Dijk,88,,vermelho,ESPN
 2004-0192,AZ Alkmaar,Tim De Cler,88,,vermelho,ESPN
 2004-0193,Den Bosch,Kris Mampaey,89,,amarelo,ESPN
@@ -3081,7 +3081,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0209,RKC Waalwijk,Tieme Klompe,51,,amarelo,ESPN
 2004-0209,RKC Waalwijk,Rick Hoogendorp,71,,amarelo,ESPN
 2004-0210,Willem II,Jos Van Nieuwstadt,23,,amarelo,ESPN
-2004-0210,Willem II,Frank Van der Struijk,82,,vermelho,ESPN
+2004-0210,Willem II,Frank van der Struijk,82,,vermelho,ESPN
 2004-0211,De Graafschap,Ilja van Leerdam,15,,amarelo,ESPN
 2004-0211,NAC Breda,Anouar Diba,15,,amarelo,ESPN
 2004-0211,NAC Breda,Anthony Lurling,50,,amarelo,ESPN
@@ -3113,7 +3113,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0221,Utrecht,Dwight Tiendalli,44,,amarelo,ESPN
 2004-0221,Groningen,Paul Matthijs,51,,amarelo,ESPN
 2004-0221,Groningen,Mile Krstev,72,,amarelo,ESPN
-2004-0222,Heerenveen,Mika Vayrynen,5,,amarelo,ESPN
+2004-0222,Heerenveen,Mika Väyrynen,5,,amarelo,ESPN
 2004-0222,Heerenveen,Ugur Yildirim,54,,amarelo,ESPN
 2004-0222,ADO Den Haag,Jan Paul Saeijs,73,,amarelo,ESPN
 2004-0223,PSV,Alex,14,,amarelo,ESPN
@@ -3146,7 +3146,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0232,Heerenveen,Marcel Seip,39,,amarelo,ESPN
 2004-0232,Utrecht,Stefan Tanghe,44,,vermelho,ESPN
 2004-0232,Heerenveen,Georgios Samaras,52,,amarelo,ESPN
-2004-0232,Heerenveen,Mika Vayrynen,85,,amarelo,ESPN
+2004-0232,Heerenveen,Mika Väyrynen,85,,amarelo,ESPN
 2004-0233,Twente,Rahim Ouedraogo,7,,amarelo,ESPN
 2004-0233,Vitesse,Abubakari Yakubu,15,,amarelo,ESPN
 2004-0233,Twente,Jeroen Heubach,40,,amarelo,ESPN
@@ -3169,7 +3169,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0240,Den Bosch,Marcel Cas,42,,amarelo,ESPN
 2004-0241,NAC Breda,Ali Boussaboun,24,,amarelo,ESPN
 2004-0241,NAC Breda,Benny Kerstens,74,,amarelo,ESPN
-2004-0241,Roda JC,Sekou Cisse,77,,amarelo,ESPN
+2004-0241,Roda JC,Sekou Cissé,77,,amarelo,ESPN
 2004-0242,Willem II,Frank Van Mosselveld,32,,amarelo,ESPN
 2004-0242,Willem II,Jatto Ceesay,71,,amarelo,ESPN
 2004-0245,Twente,Dmitri Shoukov,12,,amarelo,ESPN
@@ -3188,7 +3188,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0249,NEC Nijmegen,Romano Denneboom,35,,amarelo,ESPN
 2004-0249,Vitesse,Theo Janssen,55,,amarelo,ESPN
 2004-0249,Vitesse,Lucien Dors,89,,amarelo,ESPN
-2004-0251,Feyenoord,Andre Bahia,13,,amarelo,ESPN
+2004-0251,Feyenoord,André Bahia,13,,amarelo,ESPN
 2004-0251,Feyenoord,Pascal Bosschaart,17,,vermelho,ESPN
 2004-0251,Feyenoord,Nicky Hofs,45,,amarelo,ESPN
 2004-0251,Feyenoord,Shinji Ono,53,,amarelo,ESPN
@@ -3204,7 +3204,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0255,Heerenveen,Lasse Nilsson,33,,amarelo,ESPN
 2004-0255,Heerenveen,Marcel Seip,40,,amarelo,ESPN
 2004-0255,Vitesse,Stijn Schaars,49,,amarelo,ESPN
-2004-0255,Heerenveen,Mika Vayrynen,55,,amarelo,ESPN
+2004-0255,Heerenveen,Mika Väyrynen,55,,amarelo,ESPN
 2004-0256,NAC Breda,Arne Slot,30,,amarelo,ESPN
 2004-0256,NAC Breda,Tamas Peto,40,,amarelo,ESPN
 2004-0257,Groningen,Stefano Seedorf,34,,amarelo,ESPN
@@ -3273,7 +3273,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0277,Feyenoord,Danko Lazovic,81,,vermelho,ESPN
 2004-0278,Vitesse,Michael Dingsdag,75,,amarelo,ESPN
 2004-0279,Willem II,Kevin Bobson,42,,amarelo,ESPN
-2004-0279,Willem II,Frank Van der Struijk,57,,amarelo,ESPN
+2004-0279,Willem II,Frank van der Struijk,57,,amarelo,ESPN
 2004-0279,ADO Den Haag,Jan Paul Saeijs,84,,amarelo,ESPN
 2004-0280,RBC Roosendaal,Donny de Groot,77,,amarelo,ESPN
 2004-0280,RBC Roosendaal,Elvis Hammond,89,,amarelo,ESPN
@@ -3339,7 +3339,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0005,RKC Waalwijk,Stephan Keller,63,,amarelo,ESPN
 2005-0005,RKC Waalwijk,Gianni Zuiverloon,70,,vermelho,ESPN
 2005-0005,RKC Waalwijk,David Triantafilidis,73,,amarelo,ESPN
-2005-0005,Willem II,Frank Van Der Struijk,77,,amarelo,ESPN
+2005-0005,Willem II,Frank van der Struijk,77,,amarelo,ESPN
 2005-0006,NAC Breda,Patrick Zwaanswijk,45,,amarelo,ESPN
 2005-0007,RBC Roosendaal,Paul De Lange,10,,amarelo,ESPN
 2005-0007,RBC Roosendaal,Jorge Concha Acuna,14,,amarelo,ESPN
@@ -3804,7 +3804,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0150,RKC Waalwijk,Rick Hoogendorp,55,,amarelo,ESPN
 2005-0151,ADO Den Haag,Alberto Saavedra Munoz,8,,amarelo,ESPN
 2005-0151,ADO Den Haag,Alberto Saavedra Munoz,38,,vermelho,ESPN
-2005-0151,Roda JC,Sekou Cisse,40,,amarelo,ESPN
+2005-0151,Roda JC,Sekou Cissé,40,,amarelo,ESPN
 2005-0151,ADO Den Haag,Michael Mols,40,,amarelo,ESPN
 2005-0151,ADO Den Haag,Tommie Van der Leegte,64,,amarelo,ESPN
 2005-0151,ADO Den Haag,Aleksandar Rankovic,81,,amarelo,ESPN
@@ -3928,7 +3928,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0185,PSV,Phillip Cocu,66,,amarelo,ESPN
 2005-0186,Utrecht,Sander Keller,7,,amarelo,ESPN
 2005-0186,Ajax,Johnny Heitinga,19,,amarelo,ESPN
-2005-0186,Utrecht,Tom Caluwe,21,,amarelo,ESPN
+2005-0186,Utrecht,Tom Caluwé,21,,amarelo,ESPN
 2005-0186,Utrecht,Hans Somers,21,,amarelo,ESPN
 2005-0186,Ajax,Angelos Charisteas,44,,amarelo,ESPN
 2005-0186,Utrecht,Joost Broerse,51,,amarelo,ESPN
@@ -3972,7 +3972,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0194,Roda JC,Gregoor Van Dijk,12,,amarelo,ESPN
 2005-0194,Roda JC,Jan Paul Saeijs,15,,amarelo,ESPN
 2005-0194,PSV,Jason Culina,19,,amarelo,ESPN
-2005-0194,Roda JC,Sekou Cisse,22,,amarelo,ESPN
+2005-0194,Roda JC,Sekou Cissé,22,,amarelo,ESPN
 2005-0194,Roda JC,Simon Cziommer,28,,amarelo,ESPN
 2005-0194,PSV,Theo Lucius,48,,amarelo,ESPN
 2005-0194,PSV,Ibrahim Afellay,59,,amarelo,ESPN
@@ -4007,7 +4007,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0204,NEC Nijmegen,Andrzej Niedzielan,39,,amarelo,ESPN
 2005-0204,Feyenoord,Pascal Bosschaart,42,,amarelo,ESPN
 2005-0204,NEC Nijmegen,Édgar Barreto,74,,amarelo,ESPN
-2005-0205,Roda JC,Sekou Cisse,37,,vermelho,ESPN
+2005-0205,Roda JC,Sekou Cissé,37,,vermelho,ESPN
 2005-0205,RKC Waalwijk,Ramon Van Haaren,39,,vermelho,ESPN
 2005-0205,RKC Waalwijk,Danny Mathijssen,39,,amarelo,ESPN
 2005-0205,Roda JC,Ken Leemans,71,,amarelo,ESPN
@@ -4074,7 +4074,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0228,ADO Den Haag,Eljero Elia,53,,amarelo,ESPN
 2005-0228,ADO Den Haag,Alberto Saavedra Munoz,80,,amarelo,ESPN
 2005-0229,Sparta Rotterdam,Ricky van den Bergh,58,,amarelo,ESPN
-2005-0229,Willem II,Frank Van Der Struijk,58,,amarelo,ESPN
+2005-0229,Willem II,Frank van der Struijk,58,,amarelo,ESPN
 2005-0229,Willem II,Jos Van Nieuwstadt,60,,amarelo,ESPN
 2005-0230,AZ Alkmaar,Kew Jaliens,43,,amarelo,ESPN
 2005-0230,AZ Alkmaar,Denny Landzaat,85,,amarelo,ESPN
@@ -4158,7 +4158,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0255,Heerenveen,Arnold Bruggink,37,,amarelo,ESPN
 2005-0256,Willem II,Nuelson Jair Wau,55,,amarelo,ESPN
 2005-0256,Heracles Almelo,Rob Maas,69,,amarelo,ESPN
-2005-0256,Willem II,Frank Van Der Struijk,90,1,vermelho,ESPN
+2005-0256,Willem II,Frank van der Struijk,90,1,vermelho,ESPN
 2005-0257,NEC Nijmegen,Jeffrey Leiwakabessy,25,,amarelo,ESPN
 2005-0257,NEC Nijmegen,David Jones,45,,amarelo,ESPN
 2005-0257,PSV,Phillip Cocu,56,,amarelo,ESPN
@@ -4232,7 +4232,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0278,Ajax,Juanfran,77,,vermelho,ESPN
 2005-0279,AZ Alkmaar,Pius Ikedia,48,,amarelo,ESPN
 2005-0280,Heerenveen,Michel Breuer,22,,amarelo,ESPN
-2005-0280,Feyenoord,Andre Bahia,32,,amarelo,ESPN
+2005-0280,Feyenoord,André Bahia,32,,amarelo,ESPN
 2005-0280,Heerenveen,Arnold Bruggink,67,,amarelo,ESPN
 2005-0281,NEC Nijmegen,Patrick Pothuizen,25,,amarelo,ESPN
 2005-0281,NEC Nijmegen,Jeffrey Leiwakabessy,83,,vermelho,ESPN
@@ -4310,7 +4310,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0005,Utrecht,Hans Somers,18,,amarelo,ESPN
 2006-0005,Willem II,Matthieu Assou-Ekotto,23,,amarelo,ESPN
 2006-0005,Utrecht,Joost Broerse,23,,amarelo,ESPN
-2006-0005,Utrecht,Cedric Van der Gun,40,,amarelo,ESPN
+2006-0005,Utrecht,Cedric van der Gun,40,,amarelo,ESPN
 2006-0005,Willem II,Nuelson Jair Wau,43,,amarelo,ESPN
 2006-0005,Willem II,Kevin Bobson,77,,amarelo,ESPN
 2006-0005,Utrecht,Gregoor Van Dijk,90,,amarelo,ESPN
@@ -4379,7 +4379,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0022,PSV,Edison Vicente Mendez Mendez,26,,amarelo,ESPN
 2006-0022,PSV,Ibrahim Afellay,36,,amarelo,ESPN
 2006-0022,Willem II,Ibrahim Kargbo,45,2,vermelho,ESPN
-2006-0023,Vitesse,Sebastien Sansoni,15,,amarelo,ESPN
+2006-0023,Vitesse,Sébastien Sansoni,15,,amarelo,ESPN
 2006-0023,Ajax,Johnny Heitinga,21,,amarelo,ESPN
 2006-0023,Vitesse,Ruud Knol,59,,vermelho,ESPN
 2006-0024,Groningen,Glen Salmon,42,,amarelo,ESPN
@@ -4517,7 +4517,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0059,Vitesse,Ruud Knol,12,,amarelo,ESPN
 2006-0059,Vitesse,Onur Kaya,15,,amarelo,ESPN
 2006-0059,Vitesse,Paul Verhaegh,56,,amarelo,ESPN
-2006-0059,Vitesse,Sebastien Sansoni,62,,amarelo,ESPN
+2006-0059,Vitesse,Sébastien Sansoni,62,,amarelo,ESPN
 2006-0059,Willem II,Jonathan Wilmet,81,,amarelo,ESPN
 2006-0059,Vitesse,Youssouf Hersi,90,2,amarelo,ESPN
 2006-0061,Heerenveen,Michael Bradley,16,,amarelo,ESPN
@@ -4562,7 +4562,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0070,Groningen,Antoine van der Linden,56,,amarelo,ESPN
 2006-0070,Groningen,Yevgeni Levchenko,75,,amarelo,ESPN
 2006-0070,Heerenveen,Michael Bradley,78,,amarelo,ESPN
-2006-0071,Vitesse,Sebastien Sansoni,30,,amarelo,ESPN
+2006-0071,Vitesse,Sébastien Sansoni,30,,amarelo,ESPN
 2006-0071,NEC Nijmegen,Édgar Barreto,78,,amarelo,ESPN
 2006-0071,Vitesse,Ruud Knol,88,,amarelo,ESPN
 2006-0072,ADO Den Haag,Goran Bunjevcevic,4,,amarelo,ESPN
@@ -4602,7 +4602,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0079,Utrecht,Ricky Kruys,54,,amarelo,ESPN
 2006-0079,NAC Breda,Anouar Diba,70,,amarelo,ESPN
 2006-0079,NAC Breda,Ronnie Stam,80,,amarelo,ESPN
-2006-0079,Utrecht,Tom Caluwe,81,,amarelo,ESPN
+2006-0079,Utrecht,Tom Caluwé,81,,amarelo,ESPN
 2006-0081,ADO Den Haag,Ferry Bodde,8,,amarelo,ESPN
 2006-0081,ADO Den Haag,Goran Bunjevcevic,40,,amarelo,ESPN
 2006-0081,Heracles Almelo,Robert Schilder,41,,amarelo,ESPN
@@ -4627,7 +4627,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0086,Groningen,Gibril Sankoh,43,,amarelo,ESPN
 2006-0086,Groningen,Erik Nevland,54,,amarelo,ESPN
 2006-0086,Groningen,Arnold Kruiswijk,64,,amarelo,ESPN
-2006-0087,Roda JC,Sekou Cisse,54,,amarelo,ESPN
+2006-0087,Roda JC,Sekou Cissé,54,,amarelo,ESPN
 2006-0087,Feyenoord,Timothy Derijck,77,,amarelo,ESPN
 2006-0087,Feyenoord,Dwight Tiendalli,90,1,amarelo,ESPN
 2006-0088,Willem II,Nuelson Jair Wau,80,,amarelo,ESPN
@@ -4653,7 +4653,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0096,Heracles Almelo,Rob Maas,81,,amarelo,ESPN
 2006-0097,RKC Waalwijk,Milano Koenders,40,,amarelo,ESPN
 2006-0097,AZ Alkmaar,Barry Opdam,70,,amarelo,ESPN
-2006-0098,Utrecht,Cedric Van der Gun,50,,amarelo,ESPN
+2006-0098,Utrecht,Cedric van der Gun,50,,amarelo,ESPN
 2006-0101,Excelsior Rotterdam,Sebastiaan Steur,67,,amarelo,ESPN
 2006-0101,Excelsior Rotterdam,Sebastiaan Steur,84,,vermelho,ESPN
 2006-0101,NEC Nijmegen,Édgar Barreto,90,,amarelo,ESPN
@@ -4697,7 +4697,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0114,Ajax,Tom De Mul,82,,amarelo,ESPN
 2006-0115,Groningen,Danny Holla,1,,amarelo,ESPN
 2006-0115,Groningen,Gibril Sankoh,40,,amarelo,ESPN
-2006-0115,Willem II,Frank Van Der Struijk,60,,amarelo,ESPN
+2006-0115,Willem II,Frank van der Struijk,60,,amarelo,ESPN
 2006-0115,Willem II,Ibrahim Kargbo,62,,amarelo,ESPN
 2006-0115,Willem II,Joe Keenan,67,,amarelo,ESPN
 2006-0115,Willem II,Thomas Baelum,68,,amarelo,ESPN
@@ -4916,7 +4916,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0179,Vitesse,Danko Lazovic,56,,amarelo,ESPN
 2006-0179,Heracles Almelo,Kwame Quansah,84,,amarelo,ESPN
 2006-0180,NAC Breda,Brian Pinas,26,,amarelo,ESPN
-2006-0180,Willem II,Frank Van Der Struijk,56,,amarelo,ESPN
+2006-0180,Willem II,Frank van der Struijk,56,,amarelo,ESPN
 2006-0180,NAC Breda,Patrick Zwaanswijk,88,,amarelo,ESPN
 2006-0181,ADO Den Haag,Stijn Vreven,34,,amarelo,ESPN
 2006-0181,AZ Alkmaar,David Mendes Da Silva,42,,amarelo,ESPN
@@ -4999,12 +4999,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0205,Ajax,Edgar Davids,50,,amarelo,ESPN
 2006-0206,Roda JC,Bas Sibum,49,,amarelo,ESPN
 2006-0206,Roda JC,Vincent Lachambre,55,,amarelo,ESPN
-2006-0206,Roda JC,Sekou Cisse,59,,amarelo,ESPN
+2006-0206,Roda JC,Sekou Cissé,59,,amarelo,ESPN
 2006-0206,Roda JC,Marcel De Jong,82,,amarelo,ESPN
 2006-0207,Vitesse,Theo Janssen,10,,amarelo,ESPN
 2006-0207,NEC Nijmegen,Édgar Barreto,40,,amarelo,ESPN
 2006-0207,NEC Nijmegen,Jonas Olsson,45,,amarelo,ESPN
-2006-0207,Vitesse,Sebastien Sansoni,57,,amarelo,ESPN
+2006-0207,Vitesse,Sébastien Sansoni,57,,amarelo,ESPN
 2006-0207,NEC Nijmegen,Ferne Snoyl,57,,amarelo,ESPN
 2006-0208,Groningen,Bruno Ramon Barone Silva,22,,amarelo,ESPN
 2006-0208,Groningen,Mark-Jan Fledderus,68,,amarelo,ESPN
@@ -5139,7 +5139,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0243,AZ Alkmaar,Shota Arveladze,30,,amarelo,ESPN
 2006-0243,Utrecht,Francis Dickoh,81,,amarelo,ESPN
 2006-0244,Utrecht,Ali Boussaboun,7,,vermelho,ESPN
-2006-0244,Roda JC,Sekou Cisse,13,,amarelo,ESPN
+2006-0244,Roda JC,Sekou Cissé,13,,amarelo,ESPN
 2006-0244,Utrecht,Loic Loval,18,,amarelo,ESPN
 2006-0244,Roda JC,Andres Oper,20,,amarelo,ESPN
 2006-0244,Utrecht,Joost Broerse,32,,amarelo,ESPN
@@ -5191,10 +5191,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0260,Ajax,Garcia de la Torre Gabri,59,,amarelo,ESPN
 2006-0260,Ajax,Urby Emanuelson,61,,amarelo,ESPN
 2006-0261,Utrecht,Erik Peters,7,,amarelo,ESPN
-2006-0261,Vitesse,Sebastien Sansoni,10,,amarelo,ESPN
+2006-0261,Vitesse,Sébastien Sansoni,10,,amarelo,ESPN
 2006-0261,Vitesse,Purrel Frankel,33,,amarelo,ESPN
 2006-0261,Vitesse,Anders Due,45,,amarelo,ESPN
-2006-0261,Utrecht,Tom Caluwe,60,,amarelo,ESPN
+2006-0261,Utrecht,Tom Caluwé,60,,amarelo,ESPN
 2006-0262,Groningen,Martijn Meerdink,12,,amarelo,ESPN
 2006-0262,Roda JC,Bas Sibum,28,,amarelo,ESPN
 2006-0262,Roda JC,Adil Ramzi,30,,amarelo,ESPN
@@ -5217,7 +5217,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0268,Heerenveen,Gonzalo García-García,57,,amarelo,ESPN
 2006-0269,Twente,Orlando Engelaar,36,,amarelo,ESPN
 2006-0269,Utrecht,Gregoor Van Dijk,36,,amarelo,ESPN
-2006-0269,Utrecht,Tom Caluwe,37,,amarelo,ESPN
+2006-0269,Utrecht,Tom Caluwé,37,,amarelo,ESPN
 2006-0269,Twente,Sharbel Touma,40,,vermelho,ESPN
 2006-0269,Utrecht,Tim Cornelisse,40,,amarelo,ESPN
 2006-0269,Utrecht,Robin Nelis,56,,amarelo,ESPN
@@ -5230,7 +5230,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0270,Feyenoord,Ron Vlaar,58,,amarelo,ESPN
 2006-0270,Feyenoord,Royston Drenthe,68,,amarelo,ESPN
 2006-0271,Sparta Rotterdam,Harald Wapenaar,3,,amarelo,ESPN
-2006-0271,Vitesse,Sebastien Sansoni,62,,amarelo,ESPN
+2006-0271,Vitesse,Sébastien Sansoni,62,,amarelo,ESPN
 2006-0272,ADO Den Haag,Said Bakkati,28,,amarelo,ESPN
 2006-0272,ADO Den Haag,Wesley Verhoek,82,,amarelo,ESPN
 2006-0273,PSV,Manuel da Costa,38,,amarelo,ESPN
@@ -5264,7 +5264,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0281,Utrecht,Francis Dickoh,72,,amarelo,ESPN
 2006-0281,Sparta Rotterdam,Danny Schenkel,88,,vermelho,ESPN
 2006-0282,ADO Den Haag,Angelo Martha,58,,amarelo,ESPN
-2006-0282,Roda JC,Sekou Cisse,63,,amarelo,ESPN
+2006-0282,Roda JC,Sekou Cissé,63,,amarelo,ESPN
 2006-0282,ADO Den Haag,Mark De Vries,84,,amarelo,ESPN
 2006-0282,ADO Den Haag,Wesley Verhoek,86,,amarelo,ESPN
 2006-0283,Excelsior Rotterdam,Sigourney Bandjar,47,,amarelo,ESPN
@@ -5300,7 +5300,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0294,Willem II,Jens Janse,54,,amarelo,ESPN
 2006-0294,Willem II,Cristiano,60,,amarelo,ESPN
 2006-0294,Willem II,Kristof Imschoot,67,,amarelo,ESPN
-2006-0294,Willem II,Frank Van Der Struijk,68,,amarelo,ESPN
+2006-0294,Willem II,Frank van der Struijk,68,,amarelo,ESPN
 2006-0294,RKC Waalwijk,Ricky van den Bergh,90,5,amarelo,ESPN
 2006-0295,Utrecht,Jean-Paul de Jong,14,,amarelo,ESPN
 2006-0295,Utrecht,Peter Kopteff,25,,amarelo,ESPN
@@ -5318,7 +5318,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0298,AZ Alkmaar,Simon Cziommer,54,,amarelo,ESPN
 2006-0298,Excelsior Rotterdam,Rene Van Dieren,75,,vermelho,ESPN
 2006-0300,Feyenoord,Danny Buijs,71,,amarelo,ESPN
-2006-0300,Feyenoord,Andre Bahia,75,,amarelo,ESPN
+2006-0300,Feyenoord,André Bahia,75,,amarelo,ESPN
 2006-0300,Feyenoord,Ron Vlaar,84,,amarelo,ESPN
 2006-0301,ADO Den Haag,Pascal Bosschaart,57,,amarelo,ESPN
 2006-0301,ADO Den Haag,Alberto Saavedra Munoz,70,,amarelo,ESPN
@@ -5430,7 +5430,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0032,PSV,Danko Lazovic,83,,amarelo,ESPN
 2007-0033,NEC Nijmegen,Rutger Worm,36,,amarelo,ESPN
 2007-0033,NEC Nijmegen,Jonas Olsson,61,,amarelo,ESPN
-2007-0033,NAC Breda,Csaba Feher,64,,amarelo,ESPN
+2007-0033,NAC Breda,Csaba Fehér,64,,amarelo,ESPN
 2007-0033,NEC Nijmegen,Youssef El Akchaoui,82,,amarelo,ESPN
 2007-0034,Roda JC,Anouar Hadouir,45,,amarelo,ESPN
 2007-0034,Roda JC,Jan Paul Saeijs,58,,amarelo,ESPN
@@ -5471,7 +5471,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0043,Utrecht,Francis Dickoh,31,,amarelo,ESPN
 2007-0043,Heerenveen,Michel Breuer,59,,amarelo,ESPN
 2007-0043,Utrecht,Guiseppe Rossini,90,1,amarelo,ESPN
-2007-0044,Feyenoord,Tim De Cler,26,,amarelo,ESPN
+2007-0044,Feyenoord,Tim de Cler,26,,amarelo,ESPN
 2007-0044,PSV,Jason Culina,28,,amarelo,ESPN
 2007-0044,Feyenoord,Theo Lucius,29,,amarelo,ESPN
 2007-0044,PSV,Edison Vicente Mendez Mendez,58,,amarelo,ESPN
@@ -5486,7 +5486,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0047,Sparta Rotterdam,Dele Adeleye,64,,amarelo,ESPN
 2007-0047,Sparta Rotterdam,Nourdin Boukhari,90,,amarelo,ESPN
 2007-0048,NAC Breda,Patrick Zwaanswijk,19,,amarelo,ESPN
-2007-0048,NAC Breda,Csaba Feher,57,,amarelo,ESPN
+2007-0048,NAC Breda,Csaba Fehér,57,,amarelo,ESPN
 2007-0048,PSV,Otman Bakkal,74,,amarelo,ESPN
 2007-0049,Roda JC,Jeanvion Yulu Matondo,23,,amarelo,ESPN
 2007-0049,Roda JC,Cheick Tioté,44,,amarelo,ESPN
@@ -5562,7 +5562,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0072,NAC Breda,Patrick Mtiliga,29,,amarelo,ESPN
 2007-0072,Willem II,Arjan Swinkels,35,,amarelo,ESPN
 2007-0072,NAC Breda,Rogier Molhoek,67,,amarelo,ESPN
-2007-0072,NAC Breda,Csaba Feher,70,,amarelo,ESPN
+2007-0072,NAC Breda,Csaba Fehér,70,,amarelo,ESPN
 2007-0072,Willem II,Steef Niewendaal,90,,amarelo,ESPN
 2007-0073,Vitesse,Abubakari Yakubu,53,,amarelo,ESPN
 2007-0074,Heracles Almelo,Emanuel Boakye,21,,amarelo,ESPN
@@ -5608,7 +5608,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0085,PSV,Edison Vicente Mendez Mendez,86,,vermelho,ESPN
 2007-0085,PSV,Carlos Salcido,90,,amarelo,ESPN
 2007-0086,Roda JC,Roland Lamah,30,,amarelo,ESPN
-2007-0086,Roda JC,Sekou Cisse,48,,amarelo,ESPN
+2007-0086,Roda JC,Sekou Cissé,48,,amarelo,ESPN
 2007-0086,Roda JC,Pa-Modou Kah,79,,amarelo,ESPN
 2007-0088,Vitesse,Gill Swerts,35,,amarelo,ESPN
 2007-0088,Groningen,Erik Nevland,41,,amarelo,ESPN
@@ -5625,7 +5625,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0090,Utrecht,Tim Cornelisse,58,,amarelo,ESPN
 2007-0090,Utrecht,Joost Broerse,70,,amarelo,ESPN
 2007-0090,Utrecht,Erik Pieters,77,,amarelo,ESPN
-2007-0090,NAC Breda,Csaba Feher,90,3,amarelo,ESPN
+2007-0090,NAC Breda,Csaba Fehér,90,3,amarelo,ESPN
 2007-0091,NEC Nijmegen,Peter Wisgerhof,51,,amarelo,ESPN
 2007-0091,Heracles Almelo,Mark Looms,67,,amarelo,ESPN
 2007-0092,Excelsior Rotterdam,Jos Van Nieuwstadt,90,,amarelo,ESPN
@@ -5638,7 +5638,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0094,VVV-Venlo,Samir El Gaaouiri,67,,vermelho,ESPN
 2007-0094,Sparta Rotterdam,Cees Toet,90,,vermelho,ESPN
 2007-0095,Utrecht,Ricky Kruys,26,,amarelo,ESPN
-2007-0095,Willem II,Frank Van Der Struijk,33,,amarelo,ESPN
+2007-0095,Willem II,Frank van der Struijk,33,,amarelo,ESPN
 2007-0095,Utrecht,Loic Loval,44,,amarelo,ESPN
 2007-0095,Willem II,Nuelson Jair Wau,56,,amarelo,ESPN
 2007-0095,Utrecht,Franck Grandel,64,,amarelo,ESPN
@@ -5680,7 +5680,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0106,Groningen,Yevgeni Levchenko,41,,amarelo,ESPN
 2007-0106,Groningen,Koen Van Der Laak,55,,amarelo,ESPN
 2007-0106,Groningen,Gibril Sankoh,65,,amarelo,ESPN
-2007-0106,Feyenoord,Tim De Cler,86,,amarelo,ESPN
+2007-0106,Feyenoord,Tim de Cler,86,,amarelo,ESPN
 2007-0107,Sparta Rotterdam,Dele Adeleye,8,,amarelo,ESPN
 2007-0107,Twente,Rob Wielaert,20,,amarelo,ESPN
 2007-0107,Twente,Eljero Elia,20,,amarelo,ESPN
@@ -5696,7 +5696,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0109,Sparta Rotterdam,Nathan Rutjes,67,,amarelo,ESPN
 2007-0109,Sparta Rotterdam,Nathan Rutjes,82,,vermelho,ESPN
 2007-0109,Sparta Rotterdam,Sjaak Polak,83,,amarelo,ESPN
-2007-0110,De Graafschap,Purrel Frankel,22,,amarelo,ESPN
+2007-0110,De Graafschap,Purrel Fränkel,22,,amarelo,ESPN
 2007-0110,PSV,Dirk Marcellis,24,,amarelo,ESPN
 2007-0110,De Graafschap,Donny de Groot,35,,amarelo,ESPN
 2007-0110,PSV,Danko Lazovic,75,,amarelo,ESPN
@@ -5719,7 +5719,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0118,Roda JC,Roland Lamah,45,,amarelo,ESPN
 2007-0118,PSV,Jason Culina,45,,amarelo,ESPN
 2007-0118,Roda JC,Pa-Modou Kah,84,,amarelo,ESPN
-2007-0121,Vitesse,Sebastien Sansoni,50,,amarelo,ESPN
+2007-0121,Vitesse,Sébastien Sansoni,50,,amarelo,ESPN
 2007-0121,Twente,Karim El Ahmadi,74,,amarelo,ESPN
 2007-0121,Vitesse,Jasar Takak,80,,amarelo,ESPN
 2007-0121,Twente,Edson Braafheid,90,2,amarelo,ESPN
@@ -5772,7 +5772,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0134,Willem II,Frank Demouge,32,,vermelho,ESPN
 2007-0134,Willem II,Ibrahim Kargbo,48,,amarelo,ESPN
 2007-0134,De Graafschap,Arnar Vidarsson,64,,amarelo,ESPN
-2007-0134,De Graafschap,Purrel Frankel,66,,amarelo,ESPN
+2007-0134,De Graafschap,Purrel Fränkel,66,,amarelo,ESPN
 2007-0135,Twente,Sander Boschker,20,,amarelo,ESPN
 2007-0135,Heerenveen,Brian Vandenbussche,33,,amarelo,ESPN
 2007-0135,Heerenveen,Gianni Zuiverloon,47,,amarelo,ESPN
@@ -5810,9 +5810,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0146,Willem II,Danny Mathijssen,88,,amarelo,ESPN
 2007-0147,NAC Breda,Kurt Elshot,28,,amarelo,ESPN
 2007-0147,Vitesse,Remco van der Schaaf,29,,amarelo,ESPN
-2007-0147,Vitesse,Sebastien Sansoni,46,,amarelo,ESPN
+2007-0147,Vitesse,Sébastien Sansoni,46,,amarelo,ESPN
 2007-0147,NAC Breda,Anthony Lurling,80,,amarelo,ESPN
-2007-0147,Vitesse,Sebastien Sansoni,90,,vermelho,ESPN
+2007-0147,Vitesse,Sébastien Sansoni,90,,vermelho,ESPN
 2007-0148,Heerenveen,Michel Breuer,61,,vermelho,ESPN
 2007-0148,Heerenveen,Michael Bradley,90,,amarelo,ESPN
 2007-0149,Excelsior Rotterdam,Sigourney Bandjar,31,,amarelo,ESPN
@@ -5843,7 +5843,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0154,NAC Breda,Tyrone Loran,85,,amarelo,ESPN
 2007-0155,De Graafschap,Leon Hese,15,,amarelo,ESPN
 2007-0155,Twente,Jeroen Heubach,39,,amarelo,ESPN
-2007-0155,De Graafschap,Purrel Frankel,55,,amarelo,ESPN
+2007-0155,De Graafschap,Purrel Fränkel,55,,amarelo,ESPN
 2007-0156,Ajax,Garcia de la Torre Gabri,45,,amarelo,ESPN
 2007-0156,Ajax,Klaas-Jan Huntelaar,49,,amarelo,ESPN
 2007-0156,Ajax,George Ogararu,75,,amarelo,ESPN
@@ -5860,7 +5860,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0159,NEC Nijmegen,Jhonny van Beukering,87,,amarelo,ESPN
 2007-0159,Twente,Orlando Engelaar,87,,amarelo,ESPN
 2007-0160,Feyenoord,Nicky Hofs,14,,amarelo,ESPN
-2007-0160,Feyenoord,Tim De Cler,59,,amarelo,ESPN
+2007-0160,Feyenoord,Tim de Cler,59,,amarelo,ESPN
 2007-0160,Feyenoord,Nicky Hofs,62,,vermelho,ESPN
 2007-0160,PSV,Balázs Dzsudzsák,64,,amarelo,ESPN
 2007-0160,PSV,Ibrahim Afellay,79,,amarelo,ESPN
@@ -5880,7 +5880,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0164,AZ Alkmaar,Kemy Agustien,54,,amarelo,ESPN
 2007-0164,Ajax,Jan Vertonghen,64,,amarelo,ESPN
 2007-0164,Ajax,Jürgen Colin,65,,amarelo,ESPN
-2007-0165,Vitesse,Sebastien Sansoni,83,,amarelo,ESPN
+2007-0165,Vitesse,Sébastien Sansoni,83,,amarelo,ESPN
 2007-0165,De Graafschap,Stephan Keller,85,,amarelo,ESPN
 2007-0167,Heerenveen,Calvin Jong-a-Pin,24,,amarelo,ESPN
 2007-0167,Utrecht,Robin Nelis,62,,amarelo,ESPN
@@ -5898,7 +5898,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0171,NAC Breda,Kurt Elshot,36,,amarelo,ESPN
 2007-0172,Roda JC,Pa-Modou Kah,3,,amarelo,ESPN
 2007-0172,Roda JC,Marcel Meeuwis,30,,amarelo,ESPN
-2007-0172,Roda JC,Sekou Cisse,55,,amarelo,ESPN
+2007-0172,Roda JC,Sekou Cissé,55,,amarelo,ESPN
 2007-0172,Utrecht,Lucian Sanmartean,62,,amarelo,ESPN
 2007-0172,Utrecht,Loic Loval,78,,amarelo,ESPN
 2007-0172,Roda JC,Marcel Meeuwis,85,,vermelho,ESPN
@@ -5947,7 +5947,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0186,Twente,Orlando Engelaar,43,,amarelo,ESPN
 2007-0186,Feyenoord,Giovanni van Bronckhorst,90,1,amarelo,ESPN
 2007-0187,Willem II,Christophe Gregoire,80,,amarelo,ESPN
-2007-0187,Willem II,Frank Van Der Struijk,82,,amarelo,ESPN
+2007-0187,Willem II,Frank van der Struijk,82,,amarelo,ESPN
 2007-0187,AZ Alkmaar,Barry Opdam,86,,vermelho,ESPN
 2007-0187,AZ Alkmaar,Graziano Pellè,90,2,amarelo,ESPN
 2007-0189,PSV,Ibrahim Afellay,10,,amarelo,ESPN
@@ -5995,7 +5995,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0202,Heracles Almelo,Ricky van den Bergh,90,,amarelo,ESPN
 2007-0203,Ajax,Rasmus Lindgren,13,,amarelo,ESPN
 2007-0203,Feyenoord,Kevin Hofland,23,,amarelo,ESPN
-2007-0203,Feyenoord,Andwele Slory,60,,amarelo,ESPN
+2007-0203,Feyenoord,Andwélé Slory,60,,amarelo,ESPN
 2007-0203,Feyenoord,Denny Landzaat,76,,amarelo,ESPN
 2007-0203,Ajax,Albert Luque,80,,amarelo,ESPN
 2007-0204,Groningen,Martijn Meerdink,25,,vermelho,ESPN
@@ -6022,7 +6022,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0209,De Graafschap,Leon Hese,45,3,amarelo,ESPN
 2007-0209,De Graafschap,Resit Schuurman,54,,amarelo,ESPN
 2007-0209,De Graafschap,Rene Bot,74,,amarelo,ESPN
-2007-0209,Feyenoord,Andwele Slory,90,1,amarelo,ESPN
+2007-0209,Feyenoord,Andwélé Slory,90,1,amarelo,ESPN
 2007-0210,NAC Breda,Rob Penders,18,,amarelo,ESPN
 2007-0210,NAC Breda,Kurt Elshot,22,,amarelo,ESPN
 2007-0210,Utrecht,Leroy George,40,,amarelo,ESPN
@@ -6072,10 +6072,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0223,Feyenoord,Serginho Greene,21,,amarelo,ESPN
 2007-0223,Vitesse,Jasar Takak,32,,amarelo,ESPN
 2007-0223,Vitesse,Theo Janssen,59,,amarelo,ESPN
-2007-0223,Vitesse,Sebastien Sansoni,72,,amarelo,ESPN
+2007-0223,Vitesse,Sébastien Sansoni,72,,amarelo,ESPN
 2007-0223,Vitesse,Remco van der Schaaf,73,,amarelo,ESPN
-2007-0223,Feyenoord,Andwele Slory,74,,amarelo,ESPN
-2007-0223,Feyenoord,Tim De Cler,90,,amarelo,ESPN
+2007-0223,Feyenoord,Andwélé Slory,74,,amarelo,ESPN
+2007-0223,Feyenoord,Tim de Cler,90,,amarelo,ESPN
 2007-0223,Vitesse,Paul Verhaegh,90,3,vermelho,ESPN
 2007-0224,AZ Alkmaar,Simon Poulsen,66,,amarelo,ESPN
 2007-0224,AZ Alkmaar,Graziano Pellè,89,,amarelo,ESPN
@@ -6106,7 +6106,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0229,Feyenoord,Kevin Hofland,78,,amarelo,ESPN
 2007-0229,Heracles Almelo,Gonzalo García,90,,amarelo,ESPN
 2007-0229,Heracles Almelo,Robbert Schilder,90,,amarelo,ESPN
-2007-0230,Vitesse,Sebastien Sansoni,9,,amarelo,ESPN
+2007-0230,Vitesse,Sébastien Sansoni,9,,amarelo,ESPN
 2007-0230,Roda JC,Jeanvion Yulu Matondo,11,,amarelo,ESPN
 2007-0231,Heerenveen,Brian Vandenbussche,23,,vermelho,ESPN
 2007-0231,NEC Nijmegen,Kevin Bobson,48,,amarelo,ESPN
@@ -6114,7 +6114,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0232,Ajax,Kenneth Perez,72,,amarelo,ESPN
 2007-0232,NAC Breda,Rob Penders,72,,amarelo,ESPN
 2007-0232,Ajax,Bruno Ramon Barone Silva,78,,amarelo,ESPN
-2007-0233,De Graafschap,Purrel Frankel,1,,amarelo,ESPN
+2007-0233,De Graafschap,Purrel Fränkel,1,,amarelo,ESPN
 2007-0233,De Graafschap,Jordy Buijs,12,,amarelo,ESPN
 2007-0233,De Graafschap,Rogier Meijer,16,,amarelo,ESPN
 2007-0233,De Graafschap,Michael Jansen,56,,amarelo,ESPN
@@ -6137,7 +6137,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0236,De Graafschap,Stephan Keller,85,,vermelho,ESPN
 2007-0237,Sparta Rotterdam,Jerold Promes,29,,amarelo,ESPN
 2007-0237,NAC Breda,Patrick Zwaanswijk,48,,amarelo,ESPN
-2007-0237,NAC Breda,Csaba Feher,66,,amarelo,ESPN
+2007-0237,NAC Breda,Csaba Fehér,66,,amarelo,ESPN
 2007-0238,AZ Alkmaar,Demy De Zeeuw,21,,amarelo,ESPN
 2007-0238,Roda JC,Pa-Modou Kah,25,,amarelo,ESPN
 2007-0238,AZ Alkmaar,Héctor Moreno,28,,amarelo,ESPN
@@ -6154,7 +6154,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0241,NEC Nijmegen,Muslu Nalbantoglu,45,,amarelo,ESPN
 2007-0241,Feyenoord,André Bahia,49,,amarelo,ESPN
 2007-0241,NEC Nijmegen,Gábor Babos,69,,amarelo,ESPN
-2007-0241,Feyenoord,Tim De Cler,83,,amarelo,ESPN
+2007-0241,Feyenoord,Tim de Cler,83,,amarelo,ESPN
 2007-0242,Groningen,Danny Holla,59,,amarelo,ESPN
 2007-0242,Heracles Almelo,Ragnar Klavan,70,,amarelo,ESPN
 2007-0242,Groningen,Mark-Jan Fledderus,80,,amarelo,ESPN
@@ -6245,12 +6245,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0269,VVV-Venlo,Mike Mampuya,36,,amarelo,ESPN
 2007-0269,VVV-Venlo,Karim Soltani,39,,amarelo,ESPN
 2007-0269,NEC Nijmegen,Bas Sibum,86,,amarelo,ESPN
-2007-0269,NEC Nijmegen,Krisztian Vadocz,89,,amarelo,ESPN
+2007-0269,NEC Nijmegen,Krisztián Vadócz,89,,amarelo,ESPN
 2007-0270,Willem II,Danny Mathijssen,15,,amarelo,ESPN
 2007-0270,Willem II,Christophe Gregoire,62,,amarelo,ESPN
 2007-0270,Heracles Almelo,Kwame Quansah,86,,amarelo,ESPN
 2007-0270,Heracles Almelo,Mark Looms,90,3,amarelo,ESPN
-2007-0271,De Graafschap,Purrel Frankel,23,,amarelo,ESPN
+2007-0271,De Graafschap,Purrel Fränkel,23,,amarelo,ESPN
 2007-0271,Groningen,Stefan Niljand,50,,amarelo,ESPN
 2007-0271,Groningen,Berry Powel,58,,amarelo,ESPN
 2007-0271,Groningen,Tom Hiariej,89,,amarelo,ESPN
@@ -6272,8 +6272,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0276,Vitesse,Claudemir,59,,amarelo,ESPN
 2007-0276,Vitesse,Mads Junker,83,,amarelo,ESPN
 2007-0276,Vitesse,Santi Kolk,84,,amarelo,ESPN
-2007-0277,Feyenoord,Tim De Cler,70,,amarelo,ESPN
-2007-0277,NAC Breda,Csaba Feher,80,,amarelo,ESPN
+2007-0277,Feyenoord,Tim de Cler,70,,amarelo,ESPN
+2007-0277,NAC Breda,Csaba Fehér,80,,amarelo,ESPN
 2007-0278,Sparta Rotterdam,Nathan Rutjes,18,,amarelo,ESPN
 2007-0278,Willem II,Arjan Swinkels,66,,amarelo,ESPN
 2007-0279,Utrecht,Gregoor Van Dijk,16,,amarelo,ESPN
@@ -6297,7 +6297,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0283,Heerenveen,Michael Dingsdag,43,,amarelo,ESPN
 2007-0283,Heerenveen,Michel Breuer,72,,amarelo,ESPN
 2007-0283,Heerenveen,Christian Grindheim,77,,amarelo,ESPN
-2007-0285,Utrecht,Cedric Van der Gun,32,,amarelo,ESPN
+2007-0285,Utrecht,Cedric van der Gun,32,,amarelo,ESPN
 2007-0285,Feyenoord,Giovanni van Bronckhorst,45,,amarelo,ESPN
 2007-0285,Feyenoord,André Bahia,53,,amarelo,ESPN
 2007-0285,Utrecht,Tim Cornelisse,87,,amarelo,ESPN
@@ -6317,7 +6317,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0288,VVV-Venlo,Peter Jungschlager,88,,amarelo,ESPN
 2007-0289,De Graafschap,Cerezo Fung A Wing,34,,amarelo,ESPN
 2007-0289,Utrecht,Leroy George,34,,amarelo,ESPN
-2007-0289,Utrecht,Cedric Van der Gun,38,,amarelo,ESPN
+2007-0289,Utrecht,Cedric van der Gun,38,,amarelo,ESPN
 2007-0289,Utrecht,Gregoor Van Dijk,42,,amarelo,ESPN
 2007-0289,Utrecht,Gregoor Van Dijk,90,,vermelho,ESPN
 2007-0290,Excelsior Rotterdam,Jos Van Nieuwstadt,87,,amarelo,ESPN
@@ -6366,10 +6366,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0303,Twente,Ramon Zomer,45,,amarelo,ESPN
 2007-0304,Utrecht,Hans Somers,14,,amarelo,ESPN
 2007-0305,De Graafschap,Cerezo Fung A Wing,72,,amarelo,ESPN
-2007-0306,Vitesse,Sebastien Sansoni,4,,amarelo,ESPN
+2007-0306,Vitesse,Sébastien Sansoni,4,,amarelo,ESPN
 2007-0306,Vitesse,Remco van der Schaaf,54,,amarelo,ESPN
 2007-0306,PSV,Jefferson Farfán,64,,amarelo,ESPN
-2007-0306,Vitesse,Sebastien Sansoni,77,,vermelho,ESPN
+2007-0306,Vitesse,Sébastien Sansoni,77,,vermelho,ESPN
 2008-0001,Vitesse,Frank van der Struijk,9,,amarelo,ESPN
 2008-0001,Vitesse,Abubakari Yakubu,12,,amarelo,ESPN
 2008-0001,Groningen,Koen Van de Laak,12,,amarelo,ESPN
@@ -6387,7 +6387,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0002,De Graafschap,Leon Hese,84,,amarelo,ESPN
 2008-0002,De Graafschap,Erik Heijblok,84,,amarelo,ESPN
 2008-0003,Twente,Eljero Elia,52,,amarelo,ESPN
-2008-0003,Roda JC,Jan-Paul Saeijs,68,,amarelo,ESPN
+2008-0003,Roda JC,Jan Paul Saeijs,68,,amarelo,ESPN
 2008-0003,Roda JC,Pa-Modou Kah,90,,amarelo,ESPN
 2008-0003,Twente,Blaise N'Kufo,90,,amarelo,ESPN
 2008-0004,Utrecht,Francis Dickoh,16,,amarelo,ESPN
@@ -6910,7 +6910,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0152,Heerenveen,Goran Popov,28,,amarelo,ESPN
 2008-0152,Heerenveen,Christian Grindheim,38,,amarelo,ESPN
 2008-0152,Heerenveen,Mika Väyrynen,56,,amarelo,ESPN
-2008-0153,Roda JC,Jan-Paul Saeijs,35,,amarelo,ESPN
+2008-0153,Roda JC,Jan Paul Saeijs,35,,amarelo,ESPN
 2008-0153,Utrecht,Alje Schut,55,,amarelo,ESPN
 2008-0153,Roda JC,Marcel De Jong,68,,amarelo,ESPN
 2008-0153,Roda JC,Ruud Vormer,69,,amarelo,ESPN
@@ -7945,7 +7945,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0110,NEC Nijmegen,Rutger Worm,90,1,amarelo,ESPN
 2009-0111,Roda JC,Marcel De Jong,16,,amarelo,ESPN
 2009-0111,Roda JC,Vincent Lachambre,39,,amarelo,ESPN
-2009-0111,Roda JC,Jan-Paul Saeijs,80,,amarelo,ESPN
+2009-0111,Roda JC,Jan Paul Saeijs,80,,amarelo,ESPN
 2009-0111,Roda JC,Arnaud Djoum,89,,amarelo,ESPN
 2009-0112,Vitesse,Rogier Molhoek,76,,amarelo,ESPN
 2009-0112,Vitesse,Dalibor Stevanovic,80,,amarelo,ESPN
@@ -8015,7 +8015,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0129,Heerenveen,Michal Papadopulos,42,,amarelo,ESPN
 2009-0129,RKC Waalwijk,Dustley Mulder,57,,amarelo,ESPN
 2009-0129,Heerenveen,Mika Väyrynen,90,,amarelo,ESPN
-2009-0130,Roda JC,Jan-Paul Saeijs,26,,amarelo,ESPN
+2009-0130,Roda JC,Jan Paul Saeijs,26,,amarelo,ESPN
 2009-0130,Roda JC,Anouar Hadouir,45,1,amarelo,ESPN
 2009-0131,Twente,Douglas,15,,amarelo,ESPN
 2009-0131,Willem II,Arjan Swinkels,70,,amarelo,ESPN
@@ -8108,7 +8108,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0152,Vitesse,Wiljan Pluim,48,,amarelo,ESPN
 2009-0152,Vitesse,Onur Kaya,69,,amarelo,ESPN
 2009-0152,Vitesse,Kevin van Diermen,83,,amarelo,ESPN
-2009-0153,Roda JC,Jan-Paul Saeijs,15,,amarelo,ESPN
+2009-0153,Roda JC,Jan Paul Saeijs,15,,amarelo,ESPN
 2009-0153,Roda JC,Eric Addo,20,,amarelo,ESPN
 2009-0153,Roda JC,Willem Janssen,32,,amarelo,ESPN
 2009-0154,VVV-Venlo,Micheal Timisela,26,,amarelo,ESPN
@@ -8223,7 +8223,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0177,Feyenoord,Jon Dahl Tomasson,11,,amarelo,ESPN
 2009-0177,Ajax,Eyong Enoh,59,,amarelo,ESPN
 2009-0178,Twente,Miroslav Stoch,25,,amarelo,ESPN
-2009-0178,Roda JC,Jan-Paul Saeijs,25,,amarelo,ESPN
+2009-0178,Roda JC,Jan Paul Saeijs,25,,amarelo,ESPN
 2009-0178,Twente,Peter Wisgerhof,35,,amarelo,ESPN
 2009-0178,Roda JC,Arnold Kruiswijk,37,,amarelo,ESPN
 2009-0178,Roda JC,Willem Janssen,62,,amarelo,ESPN
@@ -8241,7 +8241,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0182,Heerenveen,Michal Papadopulos,73,,amarelo,ESPN
 2009-0182,VVV-Venlo,Ruben Schaken,89,,amarelo,ESPN
 2009-0183,Roda JC,Davy De Fauw,53,,amarelo,ESPN
-2009-0183,Roda JC,Jan-Paul Saeijs,60,,amarelo,ESPN
+2009-0183,Roda JC,Jan Paul Saeijs,60,,amarelo,ESPN
 2009-0183,Roda JC,Davy De Fauw,67,,vermelho,ESPN
 2009-0183,Roda JC,Ruud Vormer,77,,amarelo,ESPN
 2009-0184,ADO Den Haag,Timothy Derijck,15,,amarelo,ESPN
@@ -8308,7 +8308,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0199,ADO Den Haag,Robert Zwinkels,66,,amarelo,ESPN
 2009-0199,Willem II,Frank Demouge,66,,amarelo,ESPN
 2009-0199,Willem II,Marciano Van Homoet,80,,amarelo,ESPN
-2009-0200,Roda JC,Jan-Paul Saeijs,21,,amarelo,ESPN
+2009-0200,Roda JC,Jan Paul Saeijs,21,,amarelo,ESPN
 2009-0200,Roda JC,Ruud Vormer,56,,amarelo,ESPN
 2009-0200,AZ Alkmaar,Jeremain Lens,65,,amarelo,ESPN
 2009-0201,Ajax,Gregory van der Wiel,24,,amarelo,ESPN
@@ -8520,7 +8520,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0263,Sparta Rotterdam,Dele Adeleye,38,,amarelo,ESPN
 2009-0264,RKC Waalwijk,Ruud Berger,12,,amarelo,ESPN
 2009-0264,RKC Waalwijk,Frank Van Mosselveld,37,,amarelo,ESPN
-2009-0264,Roda JC,Jan-Paul Saeijs,44,,amarelo,ESPN
+2009-0264,Roda JC,Jan Paul Saeijs,44,,amarelo,ESPN
 2009-0264,RKC Waalwijk,Jürgen Colin,49,,amarelo,ESPN
 2009-0264,RKC Waalwijk,Hans Mulder,85,,amarelo,ESPN
 2009-0265,Twente,Cheick Tioté,72,,amarelo,ESPN
@@ -17050,7 +17050,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0053,Groningen,Ajdin Hrustic,77,,vermelho,ESPN
 2018-0053,AZ Alkmaar,Albert Gudmundsson,77,,amarelo,ESPN
 2018-0053,AZ Alkmaar,Thomas Ouwejan,87,,amarelo,ESPN
-2018-0054,Ajax,Dusan Tadic,19,,amarelo,ESPN
+2018-0054,Ajax,Dušan Tadić,19,,amarelo,ESPN
 2018-0054,PSV,Hirving Lozano,20,,amarelo,ESPN
 2018-0054,PSV,Gastón Pereiro,27,,amarelo,ESPN
 2018-0054,PSV,Luuk de Jong,62,,amarelo,ESPN
@@ -17322,7 +17322,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0130,Ajax,Matthijs de Ligt,6,,amarelo,ESPN
 2018-0130,Ajax,Nicolás Tagliafico,25,,amarelo,ESPN
 2018-0130,PEC Zwolle,Mike van Duinen,45,1,amarelo,ESPN
-2018-0130,Ajax,Dusan Tadic,59,,amarelo,ESPN
+2018-0130,Ajax,Dušan Tadić,59,,amarelo,ESPN
 2018-0130,PEC Zwolle,Denis Genreau,68,,amarelo,ESPN
 2018-0131,Willem II,Freek Heerkens,39,,vermelho,ESPN
 2018-0131,Willem II,Donis Avdijaj,47,,amarelo,ESPN
@@ -17629,7 +17629,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0224,Feyenoord,Steven Berghuis,35,,amarelo,ESPN
 2018-0224,Vitesse,Matús Bero,63,,amarelo,ESPN
 2018-0225,PEC Zwolle,Vito van Crooij,25,,amarelo,ESPN
-2018-0225,Ajax,Dusan Tadic,86,,amarelo,ESPN
+2018-0225,Ajax,Dušan Tadić,86,,amarelo,ESPN
 2018-0225,PEC Zwolle,Thomas Lam,86,,amarelo,ESPN
 2018-0225,PEC Zwolle,Vito van Crooij,90,,vermelho,ESPN
 2018-0225,Ajax,Joël Veltman,90,2,amarelo,ESPN
@@ -17678,7 +17678,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0239,Fortuna Sittard,Clint Essers,90,1,amarelo,ESPN
 2018-0240,PSV,Michal Sadílek,54,,amarelo,ESPN
 2018-0240,Ajax,Noussair Mazraoui,57,,vermelho,ESPN
-2018-0240,Ajax,Dusan Tadic,68,,amarelo,ESPN
+2018-0240,Ajax,Dušan Tadić,68,,amarelo,ESPN
 2018-0240,PSV,Donyell Malen,73,,amarelo,ESPN
 2018-0240,Ajax,André Onana,90,2,amarelo,ESPN
 2018-0240,Ajax,David Neres,90,7,amarelo,ESPN
@@ -18512,7 +18512,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0185,Sparta Rotterdam,Mohamed Rayhi,87,,vermelho,ESPN
 2019-0185,Twente,Queensy Menig,90,3,amarelo,ESPN
 2019-0186,PSV,Daniel Schwaab,6,,amarelo,ESPN
-2019-0186,Ajax,Dusan Tadic,47,,amarelo,ESPN
+2019-0186,Ajax,Dušan Tadić,47,,amarelo,ESPN
 2019-0187,Fortuna Sittard,Wessel Dammers,29,,amarelo,ESPN
 2019-0187,Fortuna Sittard,Amadou Ciss,69,,amarelo,ESPN
 2019-0187,Heerenveen,Ricardo van Rhijn,69,,amarelo,ESPN
@@ -18880,7 +18880,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0068,Heerenveen,Jan Paul van Hecke,28,,amarelo,ESPN
 2020-0069,PSV,Pablo Rosario,40,,amarelo,ESPN
 2020-0069,Willem II,Derrick Köhn,63,,vermelho,ESPN
-2020-0070,Ajax,Dusan Tadic,65,,amarelo,ESPN
+2020-0070,Ajax,Dušan Tadić,65,,amarelo,ESPN
 2020-0071,Emmen,Felix Wiedwald,8,,amarelo,ESPN
 2020-0071,Emmen,Simon Tibbling,20,,amarelo,ESPN
 2020-0071,Vitesse,Riechedly Bazoer,29,,vermelho,ESPN
@@ -20143,7 +20143,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2021-0192,Groningen,Neraysho Kasanwirjo,90,,amarelo,ESPN
 2021-0193,Vitesse,Riechedly Bazoer,38,,amarelo,ESPN
 2021-0193,Vitesse,Alois Oroz,67,,amarelo,ESPN
-2021-0194,Ajax,Dusan Tadic,41,,amarelo,ESPN
+2021-0194,Ajax,Dušan Tadić,41,,amarelo,ESPN
 2021-0194,Twente,Daan Rots,54,,amarelo,ESPN
 2021-0195,AZ Alkmaar,Fredrik Midtsjo,15,,amarelo,ESPN
 2021-0196,NEC Nijmegen,Édgar Barreto,8,,amarelo,ESPN
@@ -20224,7 +20224,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2021-0219,Ajax,Lisandro Martínez,15,,amarelo,ESPN
 2021-0219,Ajax,Devyne Rensch,53,,amarelo,ESPN
 2021-0219,RKC Waalwijk,Vurnon Anita,90,3,amarelo,ESPN
-2021-0219,Ajax,Dusan Tadic,90,4,amarelo,ESPN
+2021-0219,Ajax,Dušan Tadić,90,4,amarelo,ESPN
 2021-0220,PEC Zwolle,Mees De Wit,42,,amarelo,ESPN
 2021-0220,Fortuna Sittard,Zian Flemming,82,,amarelo,ESPN
 2021-0220,PEC Zwolle,Gervane Kastaneer,83,,amarelo,ESPN
@@ -20496,7 +20496,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2022-0014,Cambuur,Roberts Uldrikis,31,,amarelo,ESPN
 2022-0014,Utrecht,Luuk Brouwers,47,,amarelo,ESPN
 2022-0014,Utrecht,Mark van der Maarel,86,,amarelo,ESPN
-2022-0015,Ajax,Dusan Tadic,30,,amarelo,ESPN
+2022-0015,Ajax,Dušan Tadić,30,,amarelo,ESPN
 2022-0016,Sparta Rotterdam,Arno Verschueren,36,,amarelo,ESPN
 2022-0016,AZ Alkmaar,Bruno Martins Indi,38,,amarelo,ESPN
 2022-0016,Sparta Rotterdam,Vito van Crooij,38,,amarelo,ESPN
@@ -20544,7 +20544,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2022-0032,Ajax,Jurriën Timber,35,,amarelo,ESPN
 2022-0032,Ajax,Devyne Rensch,36,,amarelo,ESPN
 2022-0032,Utrecht,Othmane Boussaid,54,,amarelo,ESPN
-2022-0032,Ajax,Dusan Tadic,70,,amarelo,ESPN
+2022-0032,Ajax,Dušan Tadić,70,,amarelo,ESPN
 2022-0032,Utrecht,Bas Dost,88,,amarelo,ESPN
 2022-0033,Volendam,Achraf Douiri,45,,amarelo,ESPN
 2022-0033,Volendam,Daryl van Mieghem,61,,amarelo,ESPN
@@ -20895,7 +20895,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2022-0136,Twente,Alfons Sampsted,13,,amarelo,ESPN
 2022-0136,Ajax,Devyne Rensch,35,,vermelho,ESPN
 2022-0136,Twente,Ricky van Wolfswinkel,45,6,amarelo,ESPN
-2022-0136,Ajax,Dusan Tadic,55,,amarelo,ESPN
+2022-0136,Ajax,Dušan Tadić,55,,amarelo,ESPN
 2022-0136,Twente,Ramiz Zerrouki,61,,amarelo,ESPN
 2022-0136,Twente,Christos Tzolis,73,,amarelo,ESPN
 2022-0137,AZ Alkmaar,Yukinari Sugawara,54,,amarelo,ESPN

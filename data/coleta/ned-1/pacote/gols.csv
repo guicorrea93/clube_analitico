@@ -5,7 +5,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0002,De Graafschap,Marino Promes,87,,normal,ESPN
 2001-0004,Groningen,Joost Broerse,6,,normal,ESPN
 2001-0004,Groningen,Hugo Alves Velame,58,,normal,ESPN
-2001-0004,PSV,Mateja Kezman,70,,penalti,ESPN
+2001-0004,PSV,Mateja Kežman,70,,penalti,ESPN
 2001-0004,PSV,Jan Vennegoor of Hesselink,88,,normal,ESPN
 2001-0005,NAC Breda,Glen Salmon,73,,normal,ESPN
 2001-0006,Roda JC,Marc Nygaard,79,,normal,ESPN
@@ -31,7 +31,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0012,Groningen,Melchior Schoenmakers,22,,normal,ESPN
 2001-0013,NEC Nijmegen,Georgi Hristov,30,,normal,ESPN
 2001-0014,Den Bosch,George Mourad,30,,normal,ESPN
-2001-0014,PSV,Mateja Kezman,45,,penalti,ESPN
+2001-0014,PSV,Mateja Kežman,45,,penalti,ESPN
 2001-0014,Den Bosch,Billy Maximiano,54,,normal,ESPN
 2001-0014,PSV,Arnold Bruggink,70,,normal,ESPN
 2001-0014,PSV,Mark van Bommel,84,,normal,ESPN
@@ -59,7 +59,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0023,Willem II,Mariano Bombarda,28,,normal,ESPN
 2001-0023,Willem II,Mariano Bombarda,51,,normal,ESPN
 2001-0023,Willem II,Danny Mathijssen,64,,normal,ESPN
-2001-0023,PSV,Mateja Kezman,70,,normal,ESPN
+2001-0023,PSV,Mateja Kežman,70,,normal,ESPN
 2001-0024,Den Bosch,Jan Michels,23,,normal,ESPN
 2001-0024,Den Bosch,Fred van der Hoorn,45,,normal,ESPN
 2001-0024,Den Bosch,George Mourad,47,,normal,ESPN
@@ -233,7 +233,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0089,AZ Alkmaar,Kenneth Perez,84,,normal,ESPN
 2001-0090,Heerenveen,Marcus Allback,18,,normal,ESPN
 2001-0091,PSV,Dennis Rommedahl,19,,normal,ESPN
-2001-0091,PSV,Mateja Kezman,81,,normal,ESPN
+2001-0091,PSV,Mateja Kežman,81,,normal,ESPN
 2001-0093,Ajax,Rafael van der Vaart,18,,normal,ESPN
 2001-0093,Willem II,Tom Caluwe,45,,normal,ESPN
 2001-0093,Ajax,John O'Brien,72,,normal,ESPN
@@ -260,7 +260,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0100,RKC Waalwijk,Jochen Janssen,58,,normal,ESPN
 2001-0100,Den Bosch,Fred van der Hoorn,72,,normal,ESPN
 2001-0100,Den Bosch,Mourad Mghizrat,85,,normal,ESPN
-2001-0101,PSV,Mateja Kezman,7,,normal,ESPN
+2001-0101,PSV,Mateja Kežman,7,,normal,ESPN
 2001-0101,Sparta Rotterdam,Aron Winter,17,,normal,ESPN
 2001-0101,Sparta Rotterdam,Danny Koevermans,59,,normal,ESPN
 2001-0102,De Graafschap,Martijn Meerdink,76,,normal,ESPN
@@ -317,14 +317,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0117,RKC Waalwijk,Jochen Janssen,40,,normal,ESPN
 2001-0117,RKC Waalwijk,Carlos van Wanrooy,54,,normal,ESPN
 2001-0117,Fortuna Sittard,Dennis Gerritsen,73,,normal,ESPN
-2001-0118,NAC Breda,Csaba Feher,15,,penalti,ESPN
+2001-0118,NAC Breda,Csaba Fehér,15,,penalti,ESPN
 2001-0118,NAC Breda,Mohammed Allach,38,,contra,ESPN
 2001-0118,NAC Breda,Tamas Peto,55,,normal,ESPN
 2001-0118,NAC Breda,Earnie Stewart,60,,normal,ESPN
 2001-0118,NAC Breda,Pacheco Sergio,70,,normal,ESPN
 2001-0120,Vitesse,Remco van der Schaaf,7,,normal,ESPN
 2001-0120,Vitesse,Victor Sikora,70,,normal,ESPN
-2001-0121,PSV,Mateja Kezman,7,,normal,ESPN
+2001-0121,PSV,Mateja Kežman,7,,normal,ESPN
 2001-0121,PSV,Theo Lucius,13,,normal,ESPN
 2001-0121,PSV,Dennis Rommedahl,80,,normal,ESPN
 2001-0121,Ajax,Andre Bergdolmo,87,,penalti,ESPN
@@ -361,11 +361,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0130,Sparta Rotterdam,Danny Koevermans,48,,normal,ESPN
 2001-0130,Sparta Rotterdam,Danny Koevermans,57,,normal,ESPN
 2001-0131,Utrecht,Yuri Nikiforov,4,,contra,ESPN
-2001-0131,PSV,Mateja Kezman,33,,normal,ESPN
+2001-0131,PSV,Mateja Kežman,33,,normal,ESPN
 2001-0131,Utrecht,Igor Gluscevic,50,,normal,ESPN
 2001-0131,Utrecht,Patrick Zwaanswijk,57,,normal,ESPN
 2001-0131,PSV,Jan Vennegoor of Hesselink,61,,normal,ESPN
-2001-0131,PSV,Mateja Kezman,79,,normal,ESPN
+2001-0131,PSV,Mateja Kežman,79,,normal,ESPN
 2001-0132,Groningen,Ali Boussaboun,15,,normal,ESPN
 2001-0132,De Graafschap,Peter van Vossen,72,,normal,ESPN
 2001-0132,Groningen,Mohammed Allach,84,,normal,ESPN
@@ -590,7 +590,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0209,Feyenoord,Brett Emerton,49,,normal,ESPN
 2001-0210,Ajax,Nikos Machlas,73,,normal,ESPN
 2001-0211,PSV,Jan Vennegoor of Hesselink,45,,normal,ESPN
-2001-0211,PSV,Mateja Kezman,73,,normal,ESPN
+2001-0211,PSV,Mateja Kežman,73,,normal,ESPN
 2001-0211,PSV,Jan Vennegoor of Hesselink,81,,normal,ESPN
 2001-0211,PSV,Jan Vennegoor of Hesselink,90,,normal,ESPN
 2001-0212,AZ Alkmaar,Kenneth Perez,8,,normal,ESPN
@@ -602,7 +602,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0213,Ajax,Wanderson,59,,normal,ESPN
 2001-0214,NAC Breda,Pacheco Sergio,34,,normal,ESPN
 2001-0214,AZ Alkmaar,Robin Nelis,61,,normal,ESPN
-2001-0214,NAC Breda,Csaba Feher,81,,penalti,ESPN
+2001-0214,NAC Breda,Csaba Fehér,81,,penalti,ESPN
 2001-0214,NAC Breda,Pacheco Sergio,90,,normal,ESPN
 2001-0215,Den Bosch,Bart Van den Eede,80,,penalti,ESPN
 2001-0216,Utrecht,Stefan Tanghe,13,,normal,ESPN
@@ -625,7 +625,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0224,Groningen,Jordi Hoogstrate,28,,normal,ESPN
 2001-0225,Heerenveen,Stefan Selakovic,48,,normal,ESPN
 2001-0225,Heerenveen,Anthony Lurling,54,,normal,ESPN
-2001-0226,PSV,Mateja Kezman,18,,normal,ESPN
+2001-0226,PSV,Mateja Kežman,18,,normal,ESPN
 2001-0226,PSV,Jan Vennegoor of Hesselink,28,,normal,ESPN
 2001-0226,PSV,Jan Vennegoor of Hesselink,38,,normal,ESPN
 2001-0226,PSV,Dennis Rommedahl,45,,normal,ESPN
@@ -685,7 +685,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0245,NAC Breda,Glen Salmon,51,,normal,ESPN
 2001-0245,Vitesse,Nicky Hofs,58,,normal,ESPN
 2001-0245,Vitesse,Matthew Amoah,62,,normal,ESPN
-2001-0245,NAC Breda,Csaba Feher,68,,penalti,ESPN
+2001-0245,NAC Breda,Csaba Fehér,68,,penalti,ESPN
 2001-0245,Vitesse,Nicky Hofs,78,,normal,ESPN
 2001-0247,Roda JC,Fredrik Berglund,79,,normal,ESPN
 2001-0247,Roda JC,Fredrik Berglund,88,,normal,ESPN
@@ -764,8 +764,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0272,NEC Nijmegen,Frank Demouge,55,,normal,ESPN
 2001-0272,NEC Nijmegen,Frank Demouge,73,,normal,ESPN
 2001-0273,Vitesse,Emile Mbamba,64,,normal,ESPN
-2001-0274,PSV,Mateja Kezman,45,,normal,ESPN
-2001-0274,PSV,Mateja Kezman,69,,normal,ESPN
+2001-0274,PSV,Mateja Kežman,45,,normal,ESPN
+2001-0274,PSV,Mateja Kežman,69,,normal,ESPN
 2001-0275,Utrecht,Igor Gluscevic,31,,normal,ESPN
 2001-0275,RKC Waalwijk,Yuri Cornelisse,53,,normal,ESPN
 2001-0275,Utrecht,Robert Roest,85,,normal,ESPN
@@ -794,8 +794,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0284,NEC Nijmegen,Bart Latuheru,90,,penalti,ESPN
 2001-0285,Heerenveen,Jesper Hakansson,48,,normal,ESPN
 2001-0285,Heerenveen,Jesper Hakansson,69,,normal,ESPN
-2001-0286,PSV,Mateja Kezman,10,,normal,ESPN
-2001-0286,PSV,Mateja Kezman,31,,normal,ESPN
+2001-0286,PSV,Mateja Kežman,10,,normal,ESPN
+2001-0286,PSV,Mateja Kežman,31,,normal,ESPN
 2001-0286,PSV,Mark van Bommel,36,,normal,ESPN
 2001-0286,PSV,Mark van Bommel,56,,normal,ESPN
 2001-0286,PSV,Arnold Bruggink,61,,normal,ESPN
@@ -823,7 +823,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0293,NAC Breda,Earnie Stewart,44,,normal,ESPN
 2001-0293,Fortuna Sittard,Rene Van Dieren,63,,normal,ESPN
 2001-0293,NAC Breda,Kevin Bobson,86,,normal,ESPN
-2001-0293,NAC Breda,Csaba Feher,88,,normal,ESPN
+2001-0293,NAC Breda,Csaba Fehér,88,,normal,ESPN
 2001-0294,PSV,Jan Vennegoor of Hesselink,30,,normal,ESPN
 2001-0294,PSV,Mark van Bommel,45,,normal,ESPN
 2001-0294,PSV,Adil Ramzi,52,,normal,ESPN
@@ -839,7 +839,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0298,De Graafschap,Martijn Meerdink,11,,normal,ESPN
 2001-0298,De Graafschap,Martijn Meerdink,32,,normal,ESPN
 2001-0298,PSV,Dennis Rommedahl,59,,normal,ESPN
-2001-0298,PSV,Mateja Kezman,65,,normal,ESPN
+2001-0298,PSV,Mateja Kežman,65,,normal,ESPN
 2001-0299,AZ Alkmaar,Jamal Dibi,74,,normal,ESPN
 2001-0302,Ajax,Ahmed Hossam Mido,25,,normal,ESPN
 2001-0302,Ajax,Andy Van der Meyde,45,,normal,ESPN
@@ -859,7 +859,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0003,PSV,Mark van Bommel,3,,normal,ESPN
 2002-0003,PSV,Arnold Bruggink,17,,normal,ESPN
 2002-0004,NAC Breda,Arne Slot,24,,normal,ESPN
-2002-0004,NAC Breda,Csaba Feher,51,,normal,ESPN
+2002-0004,NAC Breda,Csaba Fehér,51,,normal,ESPN
 2002-0004,Roda JC,Marc Nygaard,57,,normal,ESPN
 2002-0004,Roda JC,Kevin Van Dessel,85,,normal,ESPN
 2002-0005,Willem II,Tarik Sektioui,61,,normal,ESPN
@@ -915,8 +915,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0024,RBC Roosendaal,Nordin Wooter,37,,normal,ESPN
 2002-0024,RBC Roosendaal,Ebrima Sillah,65,,normal,ESPN
 2002-0025,PSV,Andre Ooijer,15,,normal,ESPN
-2002-0025,PSV,Mateja Kezman,37,,normal,ESPN
-2002-0025,PSV,Mateja Kezman,45,,normal,ESPN
+2002-0025,PSV,Mateja Kežman,37,,normal,ESPN
+2002-0025,PSV,Mateja Kežman,45,,normal,ESPN
 2002-0025,PSV,Jan Vennegoor of Hesselink,86,,normal,ESPN
 2002-0026,Feyenoord,Pierre Van Hooijdonk,12,,penalti,ESPN
 2002-0026,Feyenoord,Pierre Van Hooijdonk,15,,normal,ESPN
@@ -940,10 +940,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0030,Excelsior Rotterdam,Said Boutahar,73,,normal,ESPN
 2002-0031,NAC Breda,Orlando Engelaar,13,,normal,ESPN
 2002-0031,NAC Breda,Orlando Engelaar,22,,normal,ESPN
-2002-0032,PSV,Mateja Kezman,8,,normal,ESPN
+2002-0032,PSV,Mateja Kežman,8,,normal,ESPN
 2002-0032,PSV,Arnold Bruggink,53,,normal,ESPN
-2002-0032,PSV,Mateja Kezman,63,,normal,ESPN
-2002-0032,PSV,Mateja Kezman,74,,normal,ESPN
+2002-0032,PSV,Mateja Kežman,63,,normal,ESPN
+2002-0032,PSV,Mateja Kežman,74,,normal,ESPN
 2002-0033,Feyenoord,Shinji Ono,24,,normal,ESPN
 2002-0033,Twente,Scott Booth,25,,normal,ESPN
 2002-0033,Feyenoord,Thomas Buffel,40,,normal,ESPN
@@ -968,9 +968,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0038,NAC Breda,Earnie Stewart,79,,normal,ESPN
 2002-0039,Feyenoord,Pierre Van Hooijdonk,6,,normal,ESPN
 2002-0039,Feyenoord,Thomas Buffel,57,,normal,ESPN
-2002-0040,PSV,Mateja Kezman,10,,normal,ESPN
+2002-0040,PSV,Mateja Kežman,10,,normal,ESPN
 2002-0040,PEC Zwolle,Marino Promes,52,,normal,ESPN
-2002-0040,PSV,Mateja Kezman,67,,normal,ESPN
+2002-0040,PSV,Mateja Kežman,67,,normal,ESPN
 2002-0040,PSV,Jan Vennegoor of Hesselink,85,,normal,ESPN
 2002-0041,Ajax,Zlatan Ibrahimovic,56,,normal,ESPN
 2002-0041,Ajax,Tomas Galasek,66,,normal,ESPN
@@ -990,7 +990,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0047,PSV,Dennis Rommedahl,21,,normal,ESPN
 2002-0047,PSV,Rene Bot,29,,contra,ESPN
 2002-0047,PSV,Arjen Robben,34,,normal,ESPN
-2002-0047,PSV,Mateja Kezman,64,,normal,ESPN
+2002-0047,PSV,Mateja Kežman,64,,normal,ESPN
 2002-0048,Feyenoord,Thomas Buffel,28,,normal,ESPN
 2002-0048,RBC Roosendaal,David Nascimento,44,,normal,ESPN
 2002-0048,RBC Roosendaal,Geert Den Ouden,51,,normal,ESPN
@@ -1030,7 +1030,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0056,PEC Zwolle,Albert Van der Haar,31,,normal,ESPN
 2002-0057,Twente,Ellery Cairo,90,,normal,ESPN
 2002-0058,NAC Breda,Orlando Engelaar,31,,normal,ESPN
-2002-0058,PSV,Mateja Kezman,57,,normal,ESPN
+2002-0058,PSV,Mateja Kežman,57,,normal,ESPN
 2002-0058,NAC Breda,Orlando Engelaar,76,,normal,ESPN
 2002-0058,PSV,Dennis Rommedahl,90,,normal,ESPN
 2002-0059,Excelsior Rotterdam,Cecilio Lopes,17,,normal,ESPN
@@ -1079,7 +1079,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0071,Groningen,Martin Drent,86,,normal,ESPN
 2002-0071,Groningen,Glen Salmon,90,,normal,ESPN
 2002-0072,NAC Breda,Orlando Engelaar,23,,normal,ESPN
-2002-0072,NAC Breda,Csaba Feher,32,,normal,ESPN
+2002-0072,NAC Breda,Csaba Fehér,32,,normal,ESPN
 2002-0072,NAC Breda,Rob Penders,49,,normal,ESPN
 2002-0073,Roda JC,Edrissa Sonko,43,,normal,ESPN
 2002-0073,Roda JC,Pacheco Sergio,62,,penalti,ESPN
@@ -1092,12 +1092,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0076,Feyenoord,Anthony Lurling,47,,normal,ESPN
 2002-0076,Feyenoord,Chong-gug Song,51,,normal,ESPN
 2002-0076,Feyenoord,Anthony Lurling,63,,normal,ESPN
-2002-0077,Heerenveen,Mika Vayrynen,67,,normal,ESPN
-2002-0077,Heerenveen,Mika Vayrynen,88,,normal,ESPN
+2002-0077,Heerenveen,Mika Väyrynen,67,,normal,ESPN
+2002-0077,Heerenveen,Mika Väyrynen,88,,normal,ESPN
 2002-0078,PSV,Arnold Bruggink,2,,normal,ESPN
 2002-0078,PSV,Arnold Bruggink,37,,normal,ESPN
 2002-0078,PSV,Dennis Rommedahl,69,,normal,ESPN
-2002-0078,PSV,Mateja Kezman,70,,normal,ESPN
+2002-0078,PSV,Mateja Kežman,70,,normal,ESPN
 2002-0078,PSV,Arjen Robben,85,,normal,ESPN
 2002-0079,RKC Waalwijk,Rick Hoogendorp,57,,normal,ESPN
 2002-0079,Ajax,Maxwell,71,,normal,ESPN
@@ -1129,8 +1129,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0091,De Graafschap,Tim Bakens,47,,normal,ESPN
 2002-0091,Excelsior Rotterdam,Mounir El Hamdaoui,90,,normal,ESPN
 2002-0093,Heerenveen,Petter Hansson,51,,normal,ESPN
-2002-0093,PSV,Mateja Kezman,63,,normal,ESPN
-2002-0093,PSV,Mateja Kezman,78,,normal,ESPN
+2002-0093,PSV,Mateja Kežman,63,,normal,ESPN
+2002-0093,PSV,Mateja Kežman,78,,normal,ESPN
 2002-0093,PSV,Mark van Bommel,86,,normal,ESPN
 2002-0094,Vitesse,Evgeniy Levtsjenko,21,,penalti,ESPN
 2002-0094,Willem II,Chris Janssens,31,,normal,ESPN
@@ -1173,13 +1173,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0107,Utrecht,Stefan Tanghe,71,,normal,ESPN
 2002-0107,AZ Alkmaar,Martijn Meerdink,83,,normal,ESPN
 2002-0107,Utrecht,Dirk Kuyt,90,,normal,ESPN
-2002-0108,Heerenveen,Mika Vayrynen,37,,normal,ESPN
+2002-0108,Heerenveen,Mika Väyrynen,37,,normal,ESPN
 2002-0108,Heerenveen,Johan Hansma,41,,normal,ESPN
 2002-0108,Vitesse,Kalle Sone,83,,normal,ESPN
 2002-0109,Willem II,Dmitri Shoukov,25,,normal,ESPN
 2002-0109,Willem II,Mourad Mghizrat,81,,normal,ESPN
 2002-0109,Willem II,Jatto Ceesay,90,,normal,ESPN
-2002-0110,NAC Breda,Csaba Feher,19,,normal,ESPN
+2002-0110,NAC Breda,Csaba Fehér,19,,normal,ESPN
 2002-0110,NAC Breda,Ali Boussaboun,25,,normal,ESPN
 2002-0110,De Graafschap,Hans Van der Haar,62,,normal,ESPN
 2002-0110,De Graafschap,Peter van Vossen,86,,normal,ESPN
@@ -1187,7 +1187,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0111,Ajax,Andy Van der Meyde,6,,normal,ESPN
 2002-0111,Ajax,Tomas Galasek,38,,normal,ESPN
 2002-0111,Ajax,Andy Van der Meyde,76,,normal,ESPN
-2002-0112,PSV,Mateja Kezman,45,,normal,ESPN
+2002-0112,PSV,Mateja Kežman,45,,normal,ESPN
 2002-0112,PSV,Andre Ooijer,47,,normal,ESPN
 2002-0112,PSV,Dennis Rommedahl,54,,normal,ESPN
 2002-0113,RKC Waalwijk,Jason Oost,82,,normal,ESPN
@@ -1209,7 +1209,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0119,AZ Alkmaar,Jan Kromkamp,86,,normal,ESPN
 2002-0120,NAC Breda,Kevin Bobson,71,,normal,ESPN
 2002-0121,PSV,Jan Vennegoor of Hesselink,14,,normal,ESPN
-2002-0121,PSV,Mateja Kezman,45,,normal,ESPN
+2002-0121,PSV,Mateja Kežman,45,,normal,ESPN
 2002-0121,Willem II,Cedric Van der Gun,47,,normal,ESPN
 2002-0122,Ajax,Rafael van der Vaart,18,,normal,ESPN
 2002-0122,Twente,Sjaak Polak,42,,penalti,ESPN
@@ -1226,7 +1226,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0127,Ajax,Ahmed Hossam Mido,18,,normal,ESPN
 2002-0127,De Graafschap,Dave Zafarin,47,,normal,ESPN
 2002-0128,Feyenoord,Thomas Buffel,57,,normal,ESPN
-2002-0128,Heerenveen,Mika Vayrynen,63,,normal,ESPN
+2002-0128,Heerenveen,Mika Väyrynen,63,,normal,ESPN
 2002-0128,Heerenveen,Romano Denneboom,69,,normal,ESPN
 2002-0128,Heerenveen,Mika Nurmela,88,,normal,ESPN
 2002-0129,Willem II,James Quinn,21,,normal,ESPN
@@ -1238,10 +1238,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0131,RKC Waalwijk,Zeljko Petrovic,33,,normal,ESPN
 2002-0131,RKC Waalwijk,Jochen Janssen,56,,normal,ESPN
 2002-0131,Roda JC,Diego Jongen,71,,normal,ESPN
-2002-0133,PSV,Mateja Kezman,2,,normal,ESPN
+2002-0133,PSV,Mateja Kežman,2,,normal,ESPN
 2002-0133,PSV,Andre Ooijer,4,,normal,ESPN
 2002-0133,Utrecht,Dave van den Bergh,45,,normal,ESPN
-2002-0133,PSV,Mateja Kezman,67,,normal,ESPN
+2002-0133,PSV,Mateja Kežman,67,,normal,ESPN
 2002-0134,Roda JC,Cristiano,17,,normal,ESPN
 2002-0134,Roda JC,Ivan Vicelich,26,,normal,ESPN
 2002-0134,Groningen,Sander Van Gessel,43,,normal,ESPN
@@ -1256,7 +1256,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0137,NAC Breda,Orlando Engelaar,26,,normal,ESPN
 2002-0139,PSV,Arjen Robben,14,,normal,ESPN
 2002-0139,Ajax,Zlatan Ibrahimovic,27,,normal,ESPN
-2002-0139,PSV,Mateja Kezman,48,,normal,ESPN
+2002-0139,PSV,Mateja Kežman,48,,normal,ESPN
 2002-0139,Ajax,Andy Van der Meyde,55,,normal,ESPN
 2002-0139,PSV,Jan Vennegoor of Hesselink,57,,normal,ESPN
 2002-0139,PSV,Jan Vennegoor of Hesselink,79,,normal,ESPN
@@ -1293,12 +1293,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0151,Ajax,Zlatan Ibrahimovic,1,,normal,ESPN
 2002-0151,Ajax,Petri Pasanen,50,,normal,ESPN
 2002-0152,Feyenoord,Sebastian Pardo,6,,normal,ESPN
-2002-0152,NAC Breda,Csaba Feher,86,,normal,ESPN
+2002-0152,NAC Breda,Csaba Fehér,86,,normal,ESPN
 2002-0153,PSV,Arjen Robben,38,,normal,ESPN
-2002-0153,PSV,Mateja Kezman,52,,normal,ESPN
+2002-0153,PSV,Mateja Kežman,52,,normal,ESPN
 2002-0153,PSV,Georgi Gakhokidze,79,,normal,ESPN
 2002-0155,Heerenveen,Mika Nurmela,23,,normal,ESPN
-2002-0155,NAC Breda,Csaba Feher,40,,normal,ESPN
+2002-0155,NAC Breda,Csaba Fehér,40,,normal,ESPN
 2002-0156,Feyenoord,Bonaventure Kalou,9,,normal,ESPN
 2002-0156,Twente,Jurgen Cavens,39,,normal,ESPN
 2002-0156,Feyenoord,Bonaventure Kalou,68,,normal,ESPN
@@ -1345,10 +1345,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0171,Excelsior Rotterdam,Brett Holman,73,,normal,ESPN
 2002-0171,NAC Breda,Alfred Schreuder,77,,normal,ESPN
 2002-0172,PSV,Jan Vennegoor of Hesselink,1,,normal,ESPN
-2002-0172,PSV,Mateja Kezman,4,,normal,ESPN
-2002-0172,PSV,Mateja Kezman,9,,normal,ESPN
+2002-0172,PSV,Mateja Kežman,4,,normal,ESPN
+2002-0172,PSV,Mateja Kežman,9,,normal,ESPN
 2002-0172,PSV,Mark van Bommel,12,,normal,ESPN
-2002-0172,PSV,Mateja Kezman,25,,normal,ESPN
+2002-0172,PSV,Mateja Kežman,25,,normal,ESPN
 2002-0172,PSV,Arjen Robben,59,,normal,ESPN
 2002-0173,Willem II,Jatto Ceesay,21,,normal,ESPN
 2002-0173,Willem II,James Quinn,26,,normal,ESPN
@@ -1430,7 +1430,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0201,Ajax,Albert Van der Haar,33,,contra,ESPN
 2002-0201,Ajax,Rafael van der Vaart,58,,normal,ESPN
 2002-0201,Ajax,Zlatan Ibrahimovic,65,,normal,ESPN
-2002-0202,PSV,Mateja Kezman,32,,normal,ESPN
+2002-0202,PSV,Mateja Kežman,32,,normal,ESPN
 2002-0202,NEC Nijmegen,Resit Schuurman,53,,normal,ESPN
 2002-0202,PSV,Mark van Bommel,67,,normal,ESPN
 2002-0203,Twente,Sjaak Polak,8,,normal,ESPN
@@ -1492,8 +1492,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0222,RKC Waalwijk,Jochen Janssen,15,,normal,ESPN
 2002-0222,Twente,Thijs Houwing,42,,normal,ESPN
 2002-0222,Twente,Sjaak Polak,90,,normal,ESPN
-2002-0224,PSV,Mateja Kezman,10,,penalti,ESPN
-2002-0224,PSV,Mateja Kezman,88,,normal,ESPN
+2002-0224,PSV,Mateja Kežman,10,,penalti,ESPN
+2002-0224,PSV,Mateja Kežman,88,,normal,ESPN
 2002-0226,Ajax,Rafael van der Vaart,35,,normal,ESPN
 2002-0226,Ajax,Maxwell,38,,normal,ESPN
 2002-0226,Ajax,Andy Van der Meyde,45,,normal,ESPN
@@ -1514,10 +1514,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0234,PSV,Arjen Robben,55,,normal,ESPN
 2002-0234,Willem II,Tarik Sektioui,62,,normal,ESPN
 2002-0235,Roda JC,Yannis Anastasiou,4,,normal,ESPN
-2002-0235,PSV,Mateja Kezman,21,,normal,ESPN
+2002-0235,PSV,Mateja Kežman,21,,normal,ESPN
 2002-0235,Roda JC,Pacheo de Oliveira Sergio,23,,normal,ESPN
 2002-0235,PSV,Arjen Robben,42,,normal,ESPN
-2002-0235,PSV,Mateja Kezman,60,,normal,ESPN
+2002-0235,PSV,Mateja Kežman,60,,normal,ESPN
 2002-0236,Willem II,Denny Landzaat,30,,normal,ESPN
 2002-0236,Utrecht,Igor Gluscevic,85,,normal,ESPN
 2002-0237,AZ Alkmaar,Kenneth Perez,24,,normal,ESPN
@@ -1555,7 +1555,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0245,Ajax,Nourdin Boukhari,82,,normal,ESPN
 2002-0246,Excelsior Rotterdam,Said Boutahar,67,,normal,ESPN
 2002-0247,PSV,Jan Vennegoor of Hesselink,31,,normal,ESPN
-2002-0247,PSV,Mateja Kezman,66,,penalti,ESPN
+2002-0247,PSV,Mateja Kežman,66,,penalti,ESPN
 2002-0249,Willem II,Jatto Ceesay,4,,normal,ESPN
 2002-0249,Willem II,Kew Jaliens,22,,normal,ESPN
 2002-0249,Willem II,Dmitri Shoukov,50,,normal,ESPN
@@ -1569,12 +1569,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0252,Willem II,Tarik Sektioui,73,,normal,ESPN
 2002-0252,RKC Waalwijk,Eddy Putter,90,,normal,ESPN
 2002-0252,RKC Waalwijk,Rick Hoogendorp,90,,normal,ESPN
-2002-0253,PSV,Mateja Kezman,6,,normal,ESPN
-2002-0253,PSV,Mateja Kezman,15,,normal,ESPN
+2002-0253,PSV,Mateja Kežman,6,,normal,ESPN
+2002-0253,PSV,Mateja Kežman,15,,normal,ESPN
 2002-0253,PSV,Dennis Rommedahl,18,,normal,ESPN
 2002-0253,De Graafschap,Tim Bakens,25,,normal,ESPN
 2002-0253,PSV,Arjen Robben,59,,normal,ESPN
-2002-0253,PSV,Mateja Kezman,84,,normal,ESPN
+2002-0253,PSV,Mateja Kežman,84,,normal,ESPN
 2002-0253,PSV,Leandro De Bonfim,89,,normal,ESPN
 2002-0254,Heerenveen,Daniel Jensen,15,,normal,ESPN
 2002-0254,Vitesse,Bob Peeters,30,,normal,ESPN
@@ -1640,9 +1640,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0273,NAC Breda,Kevin Bobson,57,,normal,ESPN
 2002-0274,PSV,Mark van Bommel,32,,normal,ESPN
 2002-0274,PSV,Mark van Bommel,44,,normal,ESPN
-2002-0274,PSV,Mateja Kezman,45,,normal,ESPN
+2002-0274,PSV,Mateja Kežman,45,,normal,ESPN
 2002-0274,PSV,Mark van Bommel,47,,normal,ESPN
-2002-0274,PSV,Mateja Kezman,70,,normal,ESPN
+2002-0274,PSV,Mateja Kežman,70,,normal,ESPN
 2002-0274,PSV,Arjen Robben,85,,normal,ESPN
 2002-0274,PSV,Mark van Bommel,90,,normal,ESPN
 2002-0276,Vitesse,Matthew Amoah,39,,normal,ESPN
@@ -1683,7 +1683,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0285,Ajax,Nourdin Boukhari,89,,normal,ESPN
 2002-0286,Feyenoord,Pierre Van Hooijdonk,34,,penalti,ESPN
 2002-0286,Feyenoord,Pierre Van Hooijdonk,45,,normal,ESPN
-2002-0286,PSV,Mateja Kezman,54,,normal,ESPN
+2002-0286,PSV,Mateja Kežman,54,,normal,ESPN
 2002-0286,Feyenoord,Pierre Van Hooijdonk,64,,penalti,ESPN
 2002-0287,Groningen,Glen Salmon,87,,normal,ESPN
 2002-0288,NAC Breda,Orlando Engelaar,48,,normal,ESPN
@@ -1711,7 +1711,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0292,NAC Breda,Orlando Engelaar,53,,penalti,ESPN
 2002-0292,NAC Breda,Marcel Koning,90,,normal,ESPN
 2002-0294,PSV,Arnold Bruggink,3,,normal,ESPN
-2002-0294,PSV,Mateja Kezman,30,,penalti,ESPN
+2002-0294,PSV,Mateja Kežman,30,,penalti,ESPN
 2002-0295,Roda JC,Yuri Cornelisse,20,,contra,ESPN
 2002-0296,Ajax,Cristian Chivu,64,,penalti,ESPN
 2002-0296,Ajax,Rafael van der Vaart,83,,normal,ESPN
@@ -1744,10 +1744,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0305,Utrecht,Dirk Kuyt,83,,normal,ESPN
 2002-0306,Vitesse,Kew Jaliens,62,,contra,ESPN
 2002-0306,Vitesse,Matthew Amoah,90,,normal,ESPN
-2003-0001,PSV,Mateja Kezman,11,,normal,ESPN
+2003-0001,PSV,Mateja Kežman,11,,normal,ESPN
 2003-0001,Roda JC,Yannis Anastasiou,38,,penalti,ESPN
 2003-0001,Roda JC,Kevin Van Dessel,44,,normal,ESPN
-2003-0001,PSV,Mateja Kezman,55,,normal,ESPN
+2003-0001,PSV,Mateja Kežman,55,,normal,ESPN
 2003-0002,RKC Waalwijk,Iwan Redan,66,,normal,ESPN
 2003-0003,RBC Roosendaal,Ronildo Tininho,24,,normal,ESPN
 2003-0003,Twente,Sjaak Polak,53,,normal,ESPN
@@ -1775,8 +1775,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0014,Willem II,Tarik Sektioui,18,,normal,ESPN
 2003-0014,PSV,Dennis Rommedahl,32,,normal,ESPN
 2003-0014,PSV,Mark van Bommel,36,,normal,ESPN
-2003-0014,PSV,Mateja Kezman,39,,normal,ESPN
-2003-0014,PSV,Mateja Kezman,58,,normal,ESPN
+2003-0014,PSV,Mateja Kežman,39,,normal,ESPN
+2003-0014,PSV,Mateja Kežman,58,,normal,ESPN
 2003-0014,PSV,Park Ji-Sung,63,,normal,ESPN
 2003-0015,Ajax,Tom Soetaers,35,,normal,ESPN
 2003-0016,Roda JC,Cristiano,41,,normal,ESPN
@@ -1796,7 +1796,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0020,Willem II,Dmitri Shoukov,31,,normal,ESPN
 2003-0021,RBC Roosendaal,Sammy Youssouf,18,,normal,ESPN
 2003-0021,RBC Roosendaal,Bjorn Daelemans,89,,normal,ESPN
-2003-0022,PSV,Mateja Kezman,18,,normal,ESPN
+2003-0022,PSV,Mateja Kežman,18,,normal,ESPN
 2003-0022,PSV,Dennis Rommedahl,31,,normal,ESPN
 2003-0023,Ajax,Steven Pienaar,32,,normal,ESPN
 2003-0024,NAC Breda,Anouar Diba,23,,normal,ESPN
@@ -1816,7 +1816,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0029,Ajax,Wesley Sonck,62,,normal,ESPN
 2003-0029,RKC Waalwijk,Khalid Boulahrouz,64,,normal,ESPN
 2003-0030,Heerenveen,Petter Hansson,38,,normal,ESPN
-2003-0032,PSV,Mateja Kezman,16,,normal,ESPN
+2003-0032,PSV,Mateja Kežman,16,,normal,ESPN
 2003-0032,PSV,Mark van Bommel,72,,normal,ESPN
 2003-0032,Utrecht,Toshiya Fujita,90,,normal,ESPN
 2003-0033,Vitesse,Matthew Amoah,29,,normal,ESPN
@@ -1850,9 +1850,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0042,Willem II,Dmitri Shoukov,43,,normal,ESPN
 2003-0042,PEC Zwolle,Georgi Hristov,78,,normal,ESPN
 2003-0042,Willem II,Danny Mathijssen,89,,normal,ESPN
-2003-0043,PSV,Mateja Kezman,7,,normal,ESPN
+2003-0043,PSV,Mateja Kežman,7,,normal,ESPN
 2003-0043,Feyenoord,Thomas Buffel,19,,normal,ESPN
-2003-0043,PSV,Mateja Kezman,54,,normal,ESPN
+2003-0043,PSV,Mateja Kežman,54,,normal,ESPN
 2003-0043,PSV,Jan Vennegoor of Hesselink,73,,normal,ESPN
 2003-0044,Utrecht,Stefan Tanghe,2,,normal,ESPN
 2003-0044,Groningen,Glen Salmon,21,,normal,ESPN
@@ -1923,7 +1923,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0064,Ajax,Nicolae Mitea,78,,normal,ESPN
 2003-0064,Ajax,Hatem Trabelsi,85,,normal,ESPN
 2003-0065,PSV,Arjen Robben,40,,normal,ESPN
-2003-0065,PSV,Mateja Kezman,79,,normal,ESPN
+2003-0065,PSV,Mateja Kežman,79,,normal,ESPN
 2003-0067,RKC Waalwijk,Iwan Redan,11,,normal,ESPN
 2003-0067,Vitesse,Eldridge Rojer,77,,normal,ESPN
 2003-0067,Vitesse,Eldridge Rojer,82,,normal,ESPN
@@ -2054,8 +2054,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0103,NEC Nijmegen,Bjorn Van Der Doelen,4,,normal,ESPN
 2003-0103,NEC Nijmegen,Frank Demouge,8,,normal,ESPN
 2003-0103,PSV,John de Jong,14,,normal,ESPN
-2003-0103,PSV,Mateja Kezman,75,,normal,ESPN
-2003-0103,PSV,Mateja Kezman,79,,normal,ESPN
+2003-0103,PSV,Mateja Kežman,75,,normal,ESPN
+2003-0103,PSV,Mateja Kežman,79,,normal,ESPN
 2003-0104,NAC Breda,Nourdin Boukhari,28,,normal,ESPN
 2003-0104,NAC Breda,Henk Vos,90,,normal,ESPN
 2003-0105,Willem II,James Quinn,35,,normal,ESPN
@@ -2105,11 +2105,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0119,Groningen,Glen Salmon,84,,normal,ESPN
 2003-0120,NEC Nijmegen,Rob Wielaert,58,,penalti,ESPN
 2003-0120,RKC Waalwijk,Serginho Greene,88,,normal,ESPN
-2003-0121,PSV,Mateja Kezman,12,,normal,ESPN
+2003-0121,PSV,Mateja Kežman,12,,normal,ESPN
 2003-0121,PSV,Jan Vennegoor of Hesselink,20,,normal,ESPN
-2003-0121,PSV,Mateja Kezman,49,,normal,ESPN
-2003-0121,PSV,Mateja Kezman,55,,normal,ESPN
-2003-0121,PSV,Mateja Kezman,57,,normal,ESPN
+2003-0121,PSV,Mateja Kežman,49,,normal,ESPN
+2003-0121,PSV,Mateja Kežman,55,,normal,ESPN
+2003-0121,PSV,Mateja Kežman,57,,normal,ESPN
 2003-0121,PSV,Jan Vennegoor of Hesselink,68,,normal,ESPN
 2003-0121,PSV,John de Jong,76,,normal,ESPN
 2003-0122,Utrecht,Sander Keller,60,,normal,ESPN
@@ -2246,7 +2246,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0170,Heerenveen,Richard Knopper,38,,normal,ESPN
 2003-0170,Heerenveen,Gerald Sibon,41,,normal,ESPN
 2003-0170,NAC Breda,Anouar Diba,48,,normal,ESPN
-2003-0170,NAC Breda,Csaba Feher,73,,normal,ESPN
+2003-0170,NAC Breda,Csaba Fehér,73,,normal,ESPN
 2003-0170,NAC Breda,Henk Vos,82,,penalti,ESPN
 2003-0171,Twente,Blaise N'Kufo,63,,normal,ESPN
 2003-0171,Twente,Georgi Gakhokidze,87,,normal,ESPN
@@ -2274,7 +2274,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0180,Utrecht,Donny de Groot,90,,normal,ESPN
 2003-0181,Heerenveen,Marcel Seip,16,,normal,ESPN
 2003-0181,Willem II,Tom Caluwe,90,,normal,ESPN
-2003-0183,PSV,Mateja Kezman,90,,normal,ESPN
+2003-0183,PSV,Mateja Kežman,90,,normal,ESPN
 2003-0184,RBC Roosendaal,Edwin De Graaf,45,,normal,ESPN
 2003-0184,RBC Roosendaal,Danny Hesp,66,,normal,ESPN
 2003-0184,Vitesse,Paulo Rink,80,,penalti,ESPN
@@ -2295,7 +2295,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0190,AZ Alkmaar,Michael Buskermolen,52,,normal,ESPN
 2003-0190,RBC Roosendaal,Edwin De Graaf,54,,normal,ESPN
 2003-0191,PSV,Theo Lucius,45,,normal,ESPN
-2003-0191,Heerenveen,Mika Vayrynen,45,,normal,ESPN
+2003-0191,Heerenveen,Mika Väyrynen,45,,normal,ESPN
 2003-0191,PSV,Wilfred Bouma,75,,normal,ESPN
 2003-0191,Heerenveen,Richard Knopper,77,,normal,ESPN
 2003-0191,Heerenveen,Petter Hansson,87,,normal,ESPN
@@ -2310,18 +2310,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0195,NAC Breda,Henk Vos,64,,normal,ESPN
 2003-0195,NAC Breda,Nourdin Boukhari,83,,normal,ESPN
 2003-0196,ADO Den Haag,Cedric Van der Gun,19,,normal,ESPN
-2003-0197,Heerenveen,Mika Vayrynen,44,,normal,ESPN
+2003-0197,Heerenveen,Mika Väyrynen,44,,normal,ESPN
 2003-0197,Heerenveen,Richard Knopper,59,,normal,ESPN
-2003-0197,Heerenveen,Mika Vayrynen,74,,normal,ESPN
+2003-0197,Heerenveen,Mika Väyrynen,74,,normal,ESPN
 2003-0197,Heerenveen,Jesper Hakansson,83,,normal,ESPN
 2003-0197,Ajax,Petter Hansson,86,,contra,ESPN
-2003-0198,NAC Breda,Csaba Feher,34,,normal,ESPN
+2003-0198,NAC Breda,Csaba Fehér,34,,normal,ESPN
 2003-0198,Groningen,Chris de Witte,44,,normal,ESPN
 2003-0199,Vitesse,Ruud Knol,68,,normal,ESPN
 2003-0199,PEC Zwolle,Albert Van der Haar,88,,penalti,ESPN
 2003-0200,NEC Nijmegen,Youssouf Hersi,13,,normal,ESPN
 2003-0200,Heerenveen,Daniel Hestad,62,,normal,ESPN
-2003-0200,Heerenveen,Mika Vayrynen,77,,normal,ESPN
+2003-0200,Heerenveen,Mika Väyrynen,77,,normal,ESPN
 2003-0201,RBC Roosendaal,Edwin De Graaf,20,,normal,ESPN
 2003-0201,NAC Breda,Anouar Diba,56,,normal,ESPN
 2003-0202,Twente,Simon Cziommer,11,,normal,ESPN
@@ -2362,7 +2362,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0215,PSV,Wilfred Bouma,43,,normal,ESPN
 2003-0215,PSV,Mark van Bommel,45,,normal,ESPN
 2003-0215,PSV,Park Ji-Sung,86,,normal,ESPN
-2003-0215,PSV,Mateja Kezman,90,,normal,ESPN
+2003-0215,PSV,Mateja Kežman,90,,normal,ESPN
 2003-0217,NEC Nijmegen,Rob Wielaert,4,,normal,ESPN
 2003-0217,Twente,Adil Ramzi,13,,normal,ESPN
 2003-0217,NEC Nijmegen,Peter Wisgerhof,50,,normal,ESPN
@@ -2450,10 +2450,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0246,RBC Roosendaal,Edwin De Graaf,1,,normal,ESPN
 2003-0246,PEC Zwolle,Bert Zuurman,27,,normal,ESPN
 2003-0247,PSV,Jan Vennegoor of Hesselink,8,,normal,ESPN
-2003-0247,PSV,Mateja Kezman,53,,normal,ESPN
+2003-0247,PSV,Mateja Kežman,53,,normal,ESPN
 2003-0247,PSV,Park Ji-Sung,58,,normal,ESPN
-2003-0247,PSV,Mateja Kezman,83,,normal,ESPN
-2003-0248,Heerenveen,Mika Vayrynen,88,,normal,ESPN
+2003-0247,PSV,Mateja Kežman,83,,normal,ESPN
+2003-0248,Heerenveen,Mika Väyrynen,88,,normal,ESPN
 2003-0249,Twente,Adil Ramzi,54,,normal,ESPN
 2003-0249,Volendam,Maurice Buys,66,,penalti,ESPN
 2003-0249,Volendam,Dion Esajas,89,,normal,ESPN
@@ -2488,9 +2488,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0257,Willem II,Tom Caluwe,88,,normal,ESPN
 2003-0258,Ajax,Zlatan Ibrahimovic,68,,normal,ESPN
 2003-0258,Feyenoord,Dirk Kuyt,89,,normal,ESPN
-2003-0259,PSV,Mateja Kezman,6,,normal,ESPN
-2003-0259,PSV,Mateja Kezman,33,,normal,ESPN
-2003-0259,PSV,Mateja Kezman,55,,normal,ESPN
+2003-0259,PSV,Mateja Kežman,6,,normal,ESPN
+2003-0259,PSV,Mateja Kežman,33,,normal,ESPN
+2003-0259,PSV,Mateja Kežman,55,,normal,ESPN
 2003-0259,PSV,Jan Vennegoor of Hesselink,75,,normal,ESPN
 2003-0259,PSV,Johan Vonlanthen,90,,normal,ESPN
 2003-0260,RBC Roosendaal,Patrick Pothuizen,1,,contra,ESPN
@@ -2504,8 +2504,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0262,Vitesse,Matthew Amoah,79,,normal,ESPN
 2003-0263,ADO Den Haag,Roy Stroeve,18,,normal,ESPN
 2003-0264,PEC Zwolle,Bert Zuurman,45,,normal,ESPN
-2003-0265,PSV,Mateja Kezman,37,,penalti,ESPN
-2003-0265,PSV,Mateja Kezman,84,,normal,ESPN
+2003-0265,PSV,Mateja Kežman,37,,penalti,ESPN
+2003-0265,PSV,Mateja Kežman,84,,normal,ESPN
 2003-0265,PSV,Mark van Bommel,89,,normal,ESPN
 2003-0266,RKC Waalwijk,Said Boutahar,40,,normal,ESPN
 2003-0266,Roda JC,Mark Luijpers,90,,normal,ESPN
@@ -2532,7 +2532,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0272,AZ Alkmaar,Martijn Meerdink,60,,normal,ESPN
 2003-0272,AZ Alkmaar,Robin Nelis,65,,normal,ESPN
 2003-0274,PSV,Mark van Bommel,13,,normal,ESPN
-2003-0274,PSV,Mateja Kezman,22,,penalti,ESPN
+2003-0274,PSV,Mateja Kežman,22,,penalti,ESPN
 2003-0274,PSV,Dennis Rommedahl,88,,normal,ESPN
 2003-0275,Twente,Georgi Gakhokidze,55,,normal,ESPN
 2003-0275,Twente,Blaise N'Kufo,89,,normal,ESPN
@@ -2542,7 +2542,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0277,Groningen,Paul Matthijs,44,,normal,ESPN
 2003-0277,PEC Zwolle,Albert Van der Haar,70,,normal,ESPN
 2003-0277,PEC Zwolle,Mauro Almeida,85,,normal,ESPN
-2003-0278,NAC Breda,Csaba Feher,3,,normal,ESPN
+2003-0278,NAC Breda,Csaba Fehér,3,,normal,ESPN
 2003-0280,ADO Den Haag,Peter Hofstede,48,,normal,ESPN
 2003-0281,AZ Alkmaar,Martijn Meerdink,35,,normal,ESPN
 2003-0281,AZ Alkmaar,Denny Landzaat,39,,normal,ESPN
@@ -2570,15 +2570,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0288,PSV,Andre Ooijer,13,,normal,ESPN
 2003-0288,PSV,John de Jong,52,,normal,ESPN
 2003-0288,PSV,John de Jong,58,,normal,ESPN
-2003-0288,PSV,Mateja Kezman,60,,normal,ESPN
-2003-0288,PSV,Mateja Kezman,89,,normal,ESPN
+2003-0288,PSV,Mateja Kežman,60,,normal,ESPN
+2003-0288,PSV,Mateja Kežman,89,,normal,ESPN
 2003-0289,Ajax,Wesley Sneijder,10,,normal,ESPN
 2003-0289,Ajax,Zlatan Ibrahimovic,43,,normal,ESPN
 2003-0290,Heerenveen,Gerald Sibon,80,,normal,ESPN
 2003-0291,Volendam,Dion Esajas,44,,normal,ESPN
 2003-0291,NEC Nijmegen,Youssouf Hersi,58,,normal,ESPN
 2003-0293,PSV,Park Ji-Sung,30,,normal,ESPN
-2003-0293,PSV,Mateja Kezman,57,,normal,ESPN
+2003-0293,PSV,Mateja Kežman,57,,normal,ESPN
 2003-0293,ADO Den Haag,Romeo Castelen,63,,normal,ESPN
 2003-0293,ADO Den Haag,Roy Stroeve,75,,normal,ESPN
 2003-0293,PSV,Wilfred Bouma,83,,normal,ESPN
@@ -2605,9 +2605,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0299,PSV,Juha Reini,1,,contra,ESPN
 2003-0299,AZ Alkmaar,Martijn Meerdink,17,,normal,ESPN
 2003-0299,AZ Alkmaar,Barry Van Galen,50,,normal,ESPN
-2003-0299,PSV,Mateja Kezman,53,,normal,ESPN
-2003-0299,PSV,Mateja Kezman,81,,normal,ESPN
-2003-0299,PSV,Mateja Kezman,89,,normal,ESPN
+2003-0299,PSV,Mateja Kežman,53,,normal,ESPN
+2003-0299,PSV,Mateja Kežman,81,,normal,ESPN
+2003-0299,PSV,Mateja Kežman,89,,normal,ESPN
 2003-0300,Feyenoord,Danko Lazovic,2,,normal,ESPN
 2003-0300,Feyenoord,Danko Lazovic,9,,normal,ESPN
 2003-0300,Feyenoord,Dirk Kuyt,15,,normal,ESPN
@@ -2620,7 +2620,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0301,Groningen,Ignacio Tuhuteru,58,,normal,ESPN
 2003-0301,Roda JC,Gregoor Van Dijk,81,,normal,ESPN
 2003-0301,Groningen,Sander Van Gessel,85,,normal,ESPN
-2003-0302,NAC Breda,Csaba Feher,5,,normal,ESPN
+2003-0302,NAC Breda,Csaba Fehér,5,,normal,ESPN
 2003-0302,RKC Waalwijk,Steve Olfers,6,,normal,ESPN
 2003-0302,NAC Breda,Johan Elmander,25,,normal,ESPN
 2003-0302,RKC Waalwijk,Bernardo Vasconcelos,33,,normal,ESPN
@@ -2760,7 +2760,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0031,RBC Roosendaal,Adam Farouk,71,,normal,ESPN
 2004-0032,Willem II,Kevin Bobson,6,,normal,ESPN
 2004-0032,Willem II,Kevin Bobson,27,,normal,ESPN
-2004-0032,Roda JC,Sekou Cisse,52,,normal,ESPN
+2004-0032,Roda JC,Sekou Cissé,52,,normal,ESPN
 2004-0032,Willem II,Iwan Redan,64,,normal,ESPN
 2004-0033,Ajax,Wesley Sonck,7,,normal,ESPN
 2004-0033,Ajax,Steven Pienaar,13,,normal,ESPN
@@ -2864,7 +2864,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0065,PSV,Johan Vonlanthen,53,,normal,ESPN
 2004-0066,Ajax,Yannis Anastasiou,33,,normal,ESPN
 2004-0066,Heerenveen,Ugur Yildirim,52,,normal,ESPN
-2004-0066,Heerenveen,Mika Vayrynen,60,,normal,ESPN
+2004-0066,Heerenveen,Mika Väyrynen,60,,normal,ESPN
 2004-0066,Heerenveen,Stefan Selakovic,87,,normal,ESPN
 2004-0067,Den Bosch,Charlie van den Ouweland,5,,normal,ESPN
 2004-0067,Den Bosch,Berry Powel,74,,normal,ESPN
@@ -2913,7 +2913,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0080,Roda JC,Arouna Koné,47,,normal,ESPN
 2004-0080,Roda JC,Arouna Koné,64,,normal,ESPN
 2004-0080,Roda JC,Pacheco Sergio,69,,normal,ESPN
-2004-0080,Roda JC,Sekou Cisse,87,,normal,ESPN
+2004-0080,Roda JC,Sekou Cissé,87,,normal,ESPN
 2004-0081,Twente,Kim Christensen,83,,normal,ESPN
 2004-0082,Willem II,Anouar Hadouir,12,,normal,ESPN
 2004-0082,De Graafschap,Ruslan Valeev,51,,normal,ESPN
@@ -3076,7 +3076,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0135,Willem II,Tom Caluwe,31,,normal,ESPN
 2004-0135,Heerenveen,Klaas-Jan Huntelaar,67,,normal,ESPN
 2004-0135,Willem II,Jos Van Nieuwstadt,90,,normal,ESPN
-2004-0136,Heerenveen,Mika Vayrynen,66,,normal,ESPN
+2004-0136,Heerenveen,Mika Väyrynen,66,,normal,ESPN
 2004-0137,AZ Alkmaar,Martijn Meerdink,6,,normal,ESPN
 2004-0137,AZ Alkmaar,Karim Touzani,38,,contra,ESPN
 2004-0137,AZ Alkmaar,Kenneth Perez,59,,normal,ESPN
@@ -3121,7 +3121,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0152,Heerenveen,Daniel Hestad,17,,normal,ESPN
 2004-0152,NEC Nijmegen,Romano Denneboom,49,,normal,ESPN
 2004-0152,NEC Nijmegen,Romano Denneboom,75,,normal,ESPN
-2004-0152,Heerenveen,Mika Vayrynen,90,,normal,ESPN
+2004-0152,Heerenveen,Mika Väyrynen,90,,normal,ESPN
 2004-0153,Utrecht,Hans Van der Haar,54,,normal,ESPN
 2004-0154,NEC Nijmegen,Andrzej Niedzielan,23,,normal,ESPN
 2004-0154,AZ Alkmaar,Kenneth Perez,45,,normal,ESPN
@@ -3199,9 +3199,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0180,Vitesse,Michael Jansen,32,,normal,ESPN
 2004-0180,Vitesse,Matthew Amoah,83,,normal,ESPN
 2004-0183,Utrecht,Dwight Tiendalli,74,,normal,ESPN
-2004-0184,Heerenveen,Mika Vayrynen,15,,normal,ESPN
-2004-0184,Heerenveen,Mika Vayrynen,55,,normal,ESPN
-2004-0184,Roda JC,Sekou Cisse,62,,normal,ESPN
+2004-0184,Heerenveen,Mika Väyrynen,15,,normal,ESPN
+2004-0184,Heerenveen,Mika Väyrynen,55,,normal,ESPN
+2004-0184,Roda JC,Sekou Cissé,62,,normal,ESPN
 2004-0184,Heerenveen,Lasse Nilsson,78,,normal,ESPN
 2004-0184,Roda JC,Pa-Modou Kah,87,,normal,ESPN
 2004-0185,RKC Waalwijk,Robert Fuchs,7,,normal,ESPN
@@ -3312,10 +3312,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0221,Groningen,Erik Nevland,9,,normal,ESPN
 2004-0221,Utrecht,Tim Cornelisse,18,,normal,ESPN
 2004-0221,Groningen,Erik Nevland,42,,normal,ESPN
-2004-0222,Heerenveen,Mika Vayrynen,4,,normal,ESPN
+2004-0222,Heerenveen,Mika Väyrynen,4,,normal,ESPN
 2004-0222,Heerenveen,Arnold Bruggink,74,,penalti,ESPN
 2004-0223,PSV,Jefferson Farfán,44,,normal,ESPN
-2004-0224,Roda JC,Sekou Cisse,27,,normal,ESPN
+2004-0224,Roda JC,Sekou Cissé,27,,normal,ESPN
 2004-0224,Roda JC,Laszlo Bodnar,45,,normal,ESPN
 2004-0224,Roda JC,Diego Jongen,90,,normal,ESPN
 2004-0225,AZ Alkmaar,Kew Jaliens,44,,normal,ESPN
@@ -3397,7 +3397,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0249,NEC Nijmegen,Andrzej Niedzielan,32,,normal,ESPN
 2004-0250,RKC Waalwijk,Jason Oost,67,,normal,ESPN
 2004-0251,Den Bosch,Gijs Cales,18,,normal,ESPN
-2004-0251,Feyenoord,Andre Bahia,63,,normal,ESPN
+2004-0251,Feyenoord,André Bahia,63,,normal,ESPN
 2004-0251,Den Bosch,Koen Van de Laak,74,,normal,ESPN
 2004-0251,Den Bosch,Koen Van de Laak,78,,normal,ESPN
 2004-0251,Den Bosch,Steve Olfers,87,,normal,ESPN
@@ -3457,7 +3457,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0265,RKC Waalwijk,Thomas Vermaelen,32,,normal,ESPN
 2004-0265,RKC Waalwijk,Robert Fuchs,87,,normal,ESPN
 2004-0266,Ajax,Yannis Anastasiou,86,,normal,ESPN
-2004-0267,Feyenoord,Andre Bahia,35,,normal,ESPN
+2004-0267,Feyenoord,André Bahia,35,,normal,ESPN
 2004-0267,Feyenoord,Nicky Hofs,85,,normal,ESPN
 2004-0268,Willem II,Tom Caluwe,2,,normal,ESPN
 2004-0268,NAC Breda,Anthony Lurling,42,,normal,ESPN
@@ -3485,9 +3485,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0274,Groningen,Erik Nevland,86,,normal,ESPN
 2004-0276,NAC Breda,Ali Boussaboun,64,,normal,ESPN
 2004-0276,NAC Breda,Jürgen Colin,67,,normal,ESPN
-2004-0277,Heerenveen,Mika Vayrynen,15,,normal,ESPN
+2004-0277,Heerenveen,Mika Väyrynen,15,,normal,ESPN
 2004-0277,Feyenoord,Dirk Kuyt,37,,normal,ESPN
-2004-0277,Heerenveen,Mika Vayrynen,41,,normal,ESPN
+2004-0277,Heerenveen,Mika Väyrynen,41,,normal,ESPN
 2004-0277,Heerenveen,Petter Hansson,78,,normal,ESPN
 2004-0278,RKC Waalwijk,Rick Hoogendorp,24,,normal,ESPN
 2004-0278,Vitesse,Michael Dingsdag,36,,normal,ESPN
@@ -3510,13 +3510,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0284,ADO Den Haag,Geert Den Ouden,87,,normal,ESPN
 2004-0284,ADO Den Haag,Eljero Elia,89,,normal,ESPN
 2004-0285,Groningen,Erik Nevland,6,,normal,ESPN
-2004-0285,Roda JC,Sekou Cisse,37,,normal,ESPN
+2004-0285,Roda JC,Sekou Cissé,37,,normal,ESPN
 2004-0285,Roda JC,Pacheco Sergio,38,,normal,ESPN
 2004-0285,Roda JC,Arouna Koné,63,,normal,ESPN
 2004-0285,Groningen,Erik Nevland,64,,normal,ESPN
 2004-0285,Groningen,Martin Drent,66,,normal,ESPN
 2004-0285,Groningen,Erik Nevland,70,,normal,ESPN
-2004-0285,Roda JC,Sekou Cisse,81,,normal,ESPN
+2004-0285,Roda JC,Sekou Cissé,81,,normal,ESPN
 2004-0286,NEC Nijmegen,Bart Van den Eede,71,,penalti,ESPN
 2004-0286,NEC Nijmegen,Andrzej Niedzielan,86,,normal,ESPN
 2004-0287,PSV,Jan Vennegoor of Hesselink,2,,normal,ESPN
@@ -3548,7 +3548,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0292,PSV,Mark van Bommel,52,,normal,ESPN
 2004-0292,PSV,Ibrahim Afellay,71,,normal,ESPN
 2004-0293,RBC Roosendaal,Jesper Hakansson,24,,normal,ESPN
-2004-0293,Roda JC,Sekou Cisse,34,,normal,ESPN
+2004-0293,Roda JC,Sekou Cissé,34,,normal,ESPN
 2004-0293,RBC Roosendaal,Jesper Hakansson,76,,normal,ESPN
 2004-0293,RBC Roosendaal,Danny Guijt,90,,normal,ESPN
 2004-0294,RKC Waalwijk,Maarten Martens,61,,normal,ESPN
@@ -3702,7 +3702,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0040,AZ Alkmaar,Kenneth Perez,58,,normal,ESPN
 2005-0041,Heerenveen,Ugur Yildirim,12,,normal,ESPN
 2005-0041,Feyenoord,Dirk Kuyt,56,,normal,ESPN
-2005-0041,Feyenoord,Andre Bahia,67,,normal,ESPN
+2005-0041,Feyenoord,André Bahia,67,,normal,ESPN
 2005-0041,Feyenoord,Dirk Kuyt,73,,normal,ESPN
 2005-0041,Feyenoord,Patrick Paauwe,76,,normal,ESPN
 2005-0041,Feyenoord,Salomon Kalou,90,,penalti,ESPN
@@ -3808,7 +3808,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0075,Vitesse,Theo Janssen,88,,normal,ESPN
 2005-0076,Sparta Rotterdam,Davy De Fauw,7,,normal,ESPN
 2005-0076,Roda JC,Tom Zoontjes,31,,contra,ESPN
-2005-0076,Roda JC,Sekou Cisse,65,,normal,ESPN
+2005-0076,Roda JC,Sekou Cissé,65,,normal,ESPN
 2005-0076,Roda JC,Andres Oper,70,,normal,ESPN
 2005-0076,Sparta Rotterdam,Ivan Cvetkov,86,,normal,ESPN
 2005-0077,AZ Alkmaar,Tarik Sektioui,4,,normal,ESPN
@@ -3901,7 +3901,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0106,Heracles Almelo,Sota Hirayama,86,,normal,ESPN
 2005-0107,Feyenoord,Dirk Kuyt,25,,normal,ESPN
 2005-0107,Roda JC,Pacheco Sergio,28,,normal,ESPN
-2005-0107,Feyenoord,Andre Bahia,33,,normal,ESPN
+2005-0107,Feyenoord,André Bahia,33,,normal,ESPN
 2005-0107,Roda JC,Andres Oper,45,,normal,ESPN
 2005-0107,Feyenoord,Diego Biseswar,79,,normal,ESPN
 2005-0108,Heerenveen,Fernando Derveld,41,,normal,ESPN
@@ -4078,7 +4078,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0163,Roda JC,Ivan Vicelich,7,,normal,ESPN
 2005-0163,Roda JC,Gregoor Van Dijk,61,,normal,ESPN
 2005-0163,Roda JC,Andres Oper,76,,normal,ESPN
-2005-0163,Roda JC,Sekou Cisse,90,,normal,ESPN
+2005-0163,Roda JC,Sekou Cissé,90,,normal,ESPN
 2005-0164,RKC Waalwijk,Benjamin De Ceulaer,4,,normal,ESPN
 2005-0164,RBC Roosendaal,Bjorn Daelemans,76,,normal,ESPN
 2005-0165,Utrecht,Dave van den Bergh,22,,normal,ESPN
@@ -4089,7 +4089,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0166,NEC Nijmegen,Rob Wielaert,5,,normal,ESPN
 2005-0166,Ajax,Markus Rosenberg,12,,normal,ESPN
 2005-0167,PSV,Nebosja Gudelj,75,,contra,ESPN
-2005-0168,Feyenoord,Andre Bahia,28,,normal,ESPN
+2005-0168,Feyenoord,André Bahia,28,,normal,ESPN
 2005-0169,Willem II,Anouar Hadouir,8,,normal,ESPN
 2005-0169,Twente,Blaise N'Kufo,56,,penalti,ESPN
 2005-0170,AZ Alkmaar,Denny Landzaat,5,,normal,ESPN
@@ -4222,7 +4222,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0215,Groningen,Erik Nevland,43,,normal,ESPN
 2005-0215,RBC Roosendaal,Ebrima Sillar,53,,normal,ESPN
 2005-0215,Groningen,Yuri Cornelisse,78,,normal,ESPN
-2005-0216,Utrecht,Tom Caluwe,23,,normal,ESPN
+2005-0216,Utrecht,Tom Caluwé,23,,normal,ESPN
 2005-0216,NEC Nijmegen,Rutger Worm,50,,normal,ESPN
 2005-0217,Twente,Blaise N'Kufo,15,,normal,ESPN
 2005-0217,Twente,Kennedy Bakircioglu,43,,normal,ESPN
@@ -4440,7 +4440,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0290,Ajax,Angelos Charisteas,90,,normal,ESPN
 2005-0291,Groningen,Koen Van Der Laak,49,,normal,ESPN
 2005-0291,Groningen,Rasmus Lindgren,59,,normal,ESPN
-2005-0291,Utrecht,Tom Caluwe,73,,normal,ESPN
+2005-0291,Utrecht,Tom Caluwé,73,,normal,ESPN
 2005-0292,NAC Breda,Santiago Vitor Leonardo,4,,normal,ESPN
 2005-0292,NAC Breda,Ronnie Stam,30,,normal,ESPN
 2005-0292,Heracles Almelo,Gert-Jan Tamerus,45,2,normal,ESPN
@@ -4449,7 +4449,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0292,Heracles Almelo,Marc Hocher,90,1,normal,ESPN
 2005-0293,Roda JC,Cristiano,9,,normal,ESPN
 2005-0293,Roda JC,Cristiano,66,,normal,ESPN
-2005-0293,Roda JC,Sekou Cisse,90,4,normal,ESPN
+2005-0293,Roda JC,Sekou Cissé,90,4,normal,ESPN
 2005-0294,Feyenoord,Romeo Castelen,51,,normal,ESPN
 2005-0294,PSV,Phillip Cocu,70,,normal,ESPN
 2005-0295,RBC Roosendaal,Ebrima Sillar,51,,normal,ESPN
@@ -4491,12 +4491,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0302,Ajax,Nourdin Boukhari,50,,normal,ESPN
 2005-0302,Ajax,Klaas-Jan Huntelaar,87,,normal,ESPN
 2005-0302,RKC Waalwijk,Tim Peters,90,,normal,ESPN
-2005-0303,Roda JC,Sekou Cisse,27,,normal,ESPN
+2005-0303,Roda JC,Sekou Cissé,27,,normal,ESPN
 2005-0303,Roda JC,Simon Cziommer,38,,normal,ESPN
 2005-0303,Heracles Almelo,Stefan Tanghe,76,,normal,ESPN
 2005-0304,Groningen,Yuri Cornelisse,78,,normal,ESPN
 2005-0304,Twente,Guilherme Afonso,88,,normal,ESPN
-2005-0305,Utrecht,Tom Caluwe,1,,normal,ESPN
+2005-0305,Utrecht,Tom Caluwé,1,,normal,ESPN
 2005-0305,Willem II,Iwan Redan,17,,normal,ESPN
 2005-0305,Willem II,Zsombor Kerekes,49,,normal,ESPN
 2005-0305,Willem II,Iwan Redan,54,,normal,ESPN
@@ -4547,9 +4547,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0011,Heerenveen,Rob Friend,46,,normal,ESPN
 2006-0012,RKC Waalwijk,Vergilio Teixeira,3,,normal,ESPN
 2006-0012,Excelsior Rotterdam,Andwele Slory,53,,normal,ESPN
-2006-0013,Utrecht,Tom Caluwe,25,,normal,ESPN
+2006-0013,Utrecht,Tom Caluwé,25,,normal,ESPN
 2006-0013,Sparta Rotterdam,Yuri Rose,37,,normal,ESPN
-2006-0013,Utrecht,Tom Caluwe,45,,normal,ESPN
+2006-0013,Utrecht,Tom Caluwé,45,,normal,ESPN
 2006-0013,Sparta Rotterdam,Steve Olfers,84,,normal,ESPN
 2006-0014,AZ Alkmaar,Danny Koevermans,20,,normal,ESPN
 2006-0014,AZ Alkmaar,Stijn Schaars,57,,normal,ESPN
@@ -4680,7 +4680,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0058,AZ Alkmaar,Grétar Steinsson,55,,normal,ESPN
 2006-0058,AZ Alkmaar,Danny Koevermans,79,,normal,ESPN
 2006-0059,Vitesse,Onur Kaya,45,,normal,ESPN
-2006-0060,Utrecht,Cedric Van der Gun,45,,normal,ESPN
+2006-0060,Utrecht,Cedric van der Gun,45,,normal,ESPN
 2006-0061,Heracles Almelo,Everton Ramos da Silva,34,,penalti,ESPN
 2006-0062,Roda JC,Davy De Fauw,4,,normal,ESPN
 2006-0062,PSV,Jefferson Farfán,75,,normal,ESPN
@@ -4718,7 +4718,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0070,Groningen,Yevgeni Levchenko,82,,normal,ESPN
 2006-0071,NEC Nijmegen,Youssef El Akchaoui,90,2,penalti,ESPN
 2006-0072,Utrecht,Ricky Kruys,24,,normal,ESPN
-2006-0072,Utrecht,Cedric Van der Gun,37,,normal,ESPN
+2006-0072,Utrecht,Cedric van der Gun,37,,normal,ESPN
 2006-0074,Groningen,Erik Nevland,23,,normal,ESPN
 2006-0074,Excelsior Rotterdam,Guilliano Grot,45,,normal,ESPN
 2006-0074,Groningen,Erik Nevland,67,,normal,ESPN
@@ -4810,7 +4810,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0105,Twente,Sergio Zijler,90,,normal,ESPN
 2006-0106,Vitesse,Etienne Esajas,7,,normal,ESPN
 2006-0106,Vitesse,Onur Kaya,26,,normal,ESPN
-2006-0106,Vitesse,Sebastien Sansoni,49,,normal,ESPN
+2006-0106,Vitesse,Sébastien Sansoni,49,,normal,ESPN
 2006-0106,Utrecht,Peter Kopteff,71,,normal,ESPN
 2006-0106,Utrecht,Robin Nelis,76,,normal,ESPN
 2006-0106,Vitesse,Danko Lazovic,81,,penalti,ESPN
@@ -4864,7 +4864,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0120,Willem II,Kevin Bobson,5,,normal,ESPN
 2006-0120,Willem II,Kevin Bobson,30,,normal,ESPN
 2006-0120,RKC Waalwijk,Hans van de Haar,68,,normal,ESPN
-2006-0120,Willem II,Frank Van Der Struijk,89,,normal,ESPN
+2006-0120,Willem II,Frank van der Struijk,89,,normal,ESPN
 2006-0121,ADO Den Haag,Goran Bunjevcevic,3,,normal,ESPN
 2006-0121,Groningen,Goran Lovre,13,,normal,ESPN
 2006-0121,ADO Den Haag,Richard Knopper,27,,normal,ESPN
@@ -4920,8 +4920,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0134,Heerenveen,Rob Friend,79,,normal,ESPN
 2006-0134,Feyenoord,Jonathan de Guzmán,84,,normal,ESPN
 2006-0135,Utrecht,Sander Keller,4,,normal,ESPN
-2006-0135,Utrecht,Cedric Van der Gun,35,,normal,ESPN
-2006-0135,Utrecht,Cedric Van der Gun,52,,normal,ESPN
+2006-0135,Utrecht,Cedric van der Gun,35,,normal,ESPN
+2006-0135,Utrecht,Cedric van der Gun,52,,normal,ESPN
 2006-0136,Heerenveen,Niklas Tarvajarvi,87,,normal,ESPN
 2006-0137,PSV,Ibrahim Afellay,61,,normal,ESPN
 2006-0137,PSV,Arouna Koné,85,,normal,ESPN
@@ -4957,7 +4957,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0146,ADO Den Haag,Eljero Elia,8,,normal,ESPN
 2006-0146,ADO Den Haag,Santi Kolk,20,,normal,ESPN
 2006-0146,Willem II,Ibrahim Kargbo,53,,normal,ESPN
-2006-0147,Roda JC,Sekou Cisse,26,,normal,ESPN
+2006-0147,Roda JC,Sekou Cissé,26,,normal,ESPN
 2006-0147,Roda JC,Andres Oper,29,,normal,ESPN
 2006-0147,Vitesse,Danko Lazovic,38,,normal,ESPN
 2006-0147,Vitesse,Anduele Prijor,49,,normal,ESPN
@@ -4999,7 +4999,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0158,PSV,Timmy Simons,21,,normal,ESPN
 2006-0158,PSV,Diego Tardelli,71,,normal,ESPN
 2006-0160,RKC Waalwijk,Robert Fuchs,7,,normal,ESPN
-2006-0160,Utrecht,Tom Caluwe,25,,normal,ESPN
+2006-0160,Utrecht,Tom Caluwé,25,,normal,ESPN
 2006-0161,Roda JC,Dieter Van Tornhout,2,,normal,ESPN
 2006-0161,Roda JC,Dieter Van Tornhout,31,,normal,ESPN
 2006-0162,Ajax,Zdenek Grygera,4,,normal,ESPN
@@ -5063,7 +5063,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0184,Twente,Kennedy Bakircioglu,13,,normal,ESPN
 2006-0184,RKC Waalwijk,Ricky van den Bergh,26,,penalti,ESPN
 2006-0184,Twente,Orlando Engelaar,85,,normal,ESPN
-2006-0185,Roda JC,Sekou Cisse,26,,normal,ESPN
+2006-0185,Roda JC,Sekou Cissé,26,,normal,ESPN
 2006-0185,Willem II,Kevin Bobson,39,,normal,ESPN
 2006-0185,Roda JC,Kemy Agustien,55,,normal,ESPN
 2006-0186,Ajax,Johnny Heitinga,11,,normal,ESPN
@@ -5126,7 +5126,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0203,AZ Alkmaar,Julian Jenner,63,,normal,ESPN
 2006-0203,PSV,Phillip Cocu,65,,normal,ESPN
 2006-0203,AZ Alkmaar,Danny Koevermans,89,,normal,ESPN
-2006-0204,Utrecht,Tom Caluwe,17,,normal,ESPN
+2006-0204,Utrecht,Tom Caluwé,17,,normal,ESPN
 2006-0204,ADO Den Haag,Rick Hoogendorp,35,,normal,ESPN
 2006-0205,Ajax,Wesley Sneijder,20,,normal,ESPN
 2006-0205,Ajax,Wesley Sneijder,32,,normal,ESPN
@@ -5175,7 +5175,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0225,Heerenveen,Petter Hansson,67,,normal,ESPN
 2006-0226,Utrecht,Hans Somers,45,,normal,ESPN
 2006-0226,Utrecht,Guiseppe Rossini,48,,normal,ESPN
-2006-0226,Utrecht,Tom Caluwe,63,,normal,ESPN
+2006-0226,Utrecht,Tom Caluwé,63,,normal,ESPN
 2006-0227,PSV,Alex,85,,normal,ESPN
 2006-0228,Roda JC,Andres Oper,43,,normal,ESPN
 2006-0231,Feyenoord,Joonas Kolkka,19,,normal,ESPN
@@ -5207,7 +5207,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0238,Excelsior Rotterdam,Eldridge Rojer,84,,normal,ESPN
 2006-0238,Excelsior Rotterdam,Andwele Slory,86,,normal,ESPN
 2006-0240,Heerenveen,Lasse Nilsson,18,,normal,ESPN
-2006-0241,Roda JC,Sekou Cisse,57,,normal,ESPN
+2006-0241,Roda JC,Sekou Cissé,57,,normal,ESPN
 2006-0241,Feyenoord,Pierre Van Hooijdonk,84,,normal,ESPN
 2006-0242,Heracles Almelo,Rob Maas,36,,penalti,ESPN
 2006-0242,ADO Den Haag,Michael Mols,68,,normal,ESPN
@@ -5263,7 +5263,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0260,Ajax,Garcia de la Torre Gabri,73,,normal,ESPN
 2006-0260,Ajax,Kenneth Perez,89,,normal,ESPN
 2006-0261,Utrecht,Francis Dickoh,20,,normal,ESPN
-2006-0261,Utrecht,Tom Caluwe,51,,normal,ESPN
+2006-0261,Utrecht,Tom Caluwé,51,,normal,ESPN
 2006-0262,Groningen,Goran Lovre,37,,normal,ESPN
 2006-0263,AZ Alkmaar,Shota Arveladze,24,,normal,ESPN
 2006-0263,AZ Alkmaar,Julian Jenner,77,,normal,ESPN
@@ -5310,7 +5310,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0277,RKC Waalwijk,Ruud Berger,71,,normal,ESPN
 2006-0278,Heracles Almelo,Igor Gluscevic,8,,normal,ESPN
 2006-0278,Twente,Karim El Ahmadi,22,,normal,ESPN
-2006-0279,Utrecht,Tom Caluwe,14,,normal,ESPN
+2006-0279,Utrecht,Tom Caluwé,14,,normal,ESPN
 2006-0279,Utrecht,Hans Somers,29,,normal,ESPN
 2006-0279,Utrecht,Tim Cornelisse,66,,normal,ESPN
 2006-0280,Ajax,Kenneth Perez,18,,penalti,ESPN
@@ -5390,7 +5390,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0302,PSV,Jefferson Farfán,65,,normal,ESPN
 2006-0302,PSV,Phillip Cocu,77,,normal,ESPN
 2006-0303,Roda JC,Andres Oper,13,,normal,ESPN
-2006-0303,Roda JC,Sekou Cisse,40,,normal,ESPN
+2006-0303,Roda JC,Sekou Cissé,40,,normal,ESPN
 2006-0303,Roda JC,Eddy Bosnar,45,,contra,ESPN
 2006-0303,Roda JC,Kemy Agustien,53,,normal,ESPN
 2006-0303,Roda JC,Jamaique Vandamme,55,,normal,ESPN
@@ -5476,7 +5476,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0021,Heerenveen,Darryl Roberts,87,,contra,ESPN
 2007-0022,Heracles Almelo,Everton Ramos da Silva,50,,normal,ESPN
 2007-0022,NAC Breda,Joonas Kolkka,57,,normal,ESPN
-2007-0022,NAC Breda,Csaba Feher,63,,normal,ESPN
+2007-0022,NAC Breda,Csaba Fehér,63,,normal,ESPN
 2007-0022,NAC Breda,Matthew Amoah,81,,normal,ESPN
 2007-0022,NAC Breda,Matthew Amoah,88,,normal,ESPN
 2007-0024,Ajax,Luis Suárez,32,,normal,ESPN
@@ -5531,7 +5531,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0037,NAC Breda,Edwin De Graaf,88,,penalti,ESPN
 2007-0038,Sparta Rotterdam,Nourdin Boukhari,32,,normal,ESPN
 2007-0038,Heracles Almelo,Everton Ramos da Silva,63,,normal,ESPN
-2007-0039,De Graafschap,Purrel Frankel,68,,normal,ESPN
+2007-0039,De Graafschap,Purrel Fränkel,68,,normal,ESPN
 2007-0039,De Graafschap,Berry Powel,90,,normal,ESPN
 2007-0040,Willem II,Ibrahim Kargbo,45,,normal,ESPN
 2007-0041,Ajax,Klaas-Jan Huntelaar,33,,normal,ESPN
@@ -5709,7 +5709,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0098,Roda JC,Roland Lamah,23,,normal,ESPN
 2007-0098,Roda JC,Andres Oper,36,,normal,ESPN
 2007-0098,Roda JC,Andres Oper,51,,normal,ESPN
-2007-0098,Roda JC,Sekou Cisse,62,,normal,ESPN
+2007-0098,Roda JC,Sekou Cissé,62,,normal,ESPN
 2007-0099,Heerenveen,Michael Bradley,50,,normal,ESPN
 2007-0101,AZ Alkmaar,Ferreira da Silva Ari,25,,normal,ESPN
 2007-0101,AZ Alkmaar,Mousa Dembélé,44,,normal,ESPN
@@ -5753,12 +5753,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0112,Roda JC,Roland Lamah,45,,normal,ESPN
 2007-0112,Roda JC,Roland Lamah,46,,normal,ESPN
 2007-0112,Roda JC,Jan Paul Saeijs,69,,normal,ESPN
-2007-0112,Vitesse,Sebastien Sansoni,77,,normal,ESPN
+2007-0112,Vitesse,Sébastien Sansoni,77,,normal,ESPN
 2007-0112,Vitesse,Harrie Gommans,84,,normal,ESPN
 2007-0113,Willem II,Rydell Poepon,9,,normal,ESPN
 2007-0113,Willem II,Frank Demouge,29,,normal,ESPN
 2007-0113,Willem II,Said Boutahar,59,,normal,ESPN
-2007-0113,Willem II,Frank Van Der Struijk,78,,penalti,ESPN
+2007-0113,Willem II,Frank van der Struijk,78,,penalti,ESPN
 2007-0113,Willem II,Frank Demouge,80,,normal,ESPN
 2007-0113,Willem II,Rydell Poepon,88,,normal,ESPN
 2007-0114,NAC Breda,Jan Vertonghen,25,,contra,ESPN
@@ -5768,7 +5768,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0115,Feyenoord,Roy Makaay,1,,normal,ESPN
 2007-0115,Feyenoord,Roy Makaay,27,,normal,ESPN
 2007-0115,Feyenoord,Kevin Hofland,41,,normal,ESPN
-2007-0115,Feyenoord,Andwele Slory,67,,normal,ESPN
+2007-0115,Feyenoord,Andwélé Slory,67,,normal,ESPN
 2007-0115,Feyenoord,Giovanni van Bronckhorst,73,,normal,ESPN
 2007-0115,Feyenoord,Georginio Wijnaldum,74,,normal,ESPN
 2007-0116,Heerenveen,Jakob Poulsen,41,,normal,ESPN
@@ -5828,7 +5828,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0133,Vitesse,Santi Kolk,50,,normal,ESPN
 2007-0133,Vitesse,Harrie Gommans,88,,penalti,ESPN
 2007-0133,Vitesse,Santi Kolk,90,,normal,ESPN
-2007-0134,Willem II,Frank Van Der Struijk,19,,penalti,ESPN
+2007-0134,Willem II,Frank van der Struijk,19,,penalti,ESPN
 2007-0134,De Graafschap,Berry Powel,24,,normal,ESPN
 2007-0134,De Graafschap,Donny de Groot,35,,normal,ESPN
 2007-0135,Twente,Blaise N'Kufo,33,,penalti,ESPN
@@ -5847,7 +5847,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0139,Excelsior Rotterdam,Mitchell Pique,1,,normal,ESPN
 2007-0139,Excelsior Rotterdam,Geert Den Ouden,49,,normal,ESPN
 2007-0139,Ajax,Hedwiges Maduro,63,,normal,ESPN
-2007-0140,Feyenoord,Andwele Slory,48,,normal,ESPN
+2007-0140,Feyenoord,Andwélé Slory,48,,normal,ESPN
 2007-0140,Feyenoord,Jonathan de Guzmán,60,,normal,ESPN
 2007-0141,VVV-Venlo,Nordin Amrabat,54,,normal,ESPN
 2007-0141,VVV-Venlo,Nordin Amrabat,68,,normal,ESPN
@@ -5879,10 +5879,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0150,Groningen,Stefan Niljand,53,,normal,ESPN
 2007-0150,Groningen,Goran Lovre,81,,normal,ESPN
 2007-0151,AZ Alkmaar,Grétar Steinsson,71,,normal,ESPN
-2007-0152,Roda JC,Sekou Cisse,28,,normal,ESPN
+2007-0152,Roda JC,Sekou Cissé,28,,normal,ESPN
 2007-0152,Roda JC,Boldiszar Bodor,74,,normal,ESPN
 2007-0152,Excelsior Rotterdam,Johan Voskamp,86,,normal,ESPN
-2007-0153,Feyenoord,Andwele Slory,17,,normal,ESPN
+2007-0153,Feyenoord,Andwélé Slory,17,,normal,ESPN
 2007-0153,Heerenveen,Gerald Sibon,87,,normal,ESPN
 2007-0154,PSV,Danny Koevermans,45,,normal,ESPN
 2007-0154,PSV,Kenneth Perez,90,1,normal,ESPN
@@ -5992,10 +5992,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0186,Twente,Blaise N'Kufo,21,,penalti,ESPN
 2007-0186,Feyenoord,Luigi Bruins,39,,normal,ESPN
 2007-0186,Feyenoord,Roy Makaay,55,,normal,ESPN
-2007-0186,Feyenoord,Tim De Cler,62,,normal,ESPN
+2007-0186,Feyenoord,Tim de Cler,62,,normal,ESPN
 2007-0187,Willem II,Mohamed Messoudi,37,,normal,ESPN
 2007-0187,Willem II,Said Boutahar,62,,normal,ESPN
-2007-0187,Willem II,Frank Van Der Struijk,87,,normal,ESPN
+2007-0187,Willem II,Frank van der Struijk,87,,normal,ESPN
 2007-0188,Heerenveen,Michael Bradley,20,,normal,ESPN
 2007-0188,Heerenveen,Miralem Sulejmani,63,,normal,ESPN
 2007-0188,Heerenveen,Michael Bradley,80,,normal,ESPN
@@ -6047,7 +6047,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0204,Roda JC,Andres Oper,81,,normal,ESPN
 2007-0205,Sparta Rotterdam,Jerold Promes,45,,normal,ESPN
 2007-0205,Sparta Rotterdam,Yuri Rose,49,,normal,ESPN
-2007-0206,Utrecht,Cedric Van der Gun,4,,normal,ESPN
+2007-0206,Utrecht,Cedric van der Gun,4,,normal,ESPN
 2007-0206,Utrecht,Robin Nelis,56,,normal,ESPN
 2007-0207,NAC Breda,Ahmed Ammi,63,,normal,ESPN
 2007-0208,Heracles Almelo,Gonzalo García,73,,normal,ESPN
@@ -6144,7 +6144,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0236,De Graafschap,Niklas Tarvajarvi,3,,normal,ESPN
 2007-0236,Willem II,Ibrahim Kargbo,40,,normal,ESPN
 2007-0236,Willem II,Frank Demouge,58,,normal,ESPN
-2007-0237,NAC Breda,Csaba Feher,9,,normal,ESPN
+2007-0237,NAC Breda,Csaba Fehér,9,,normal,ESPN
 2007-0237,NAC Breda,Anthony Lurling,57,,normal,ESPN
 2007-0237,NAC Breda,Anthony Lurling,81,,normal,ESPN
 2007-0238,Roda JC,Willem Janssen,4,,normal,ESPN
@@ -6175,10 +6175,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0246,Heerenveen,Miralem Sulejmani,38,,normal,ESPN
 2007-0246,Heerenveen,Miralem Sulejmani,78,,normal,ESPN
 2007-0247,NEC Nijmegen,Brett Holman,33,,normal,ESPN
-2007-0247,NEC Nijmegen,Krisztian Vadocz,48,,normal,ESPN
+2007-0247,NEC Nijmegen,Krisztián Vadócz,48,,normal,ESPN
 2007-0247,De Graafschap,Niklas Tarvajarvi,60,,normal,ESPN
 2007-0247,NEC Nijmegen,Brett Holman,75,,normal,ESPN
-2007-0248,Willem II,Frank Van Der Struijk,37,,penalti,ESPN
+2007-0248,Willem II,Frank van der Struijk,37,,penalti,ESPN
 2007-0248,Groningen,Thomas Baelum,82,,contra,ESPN
 2007-0248,Groningen,Sepp De Roover,84,,normal,ESPN
 2007-0249,Sparta Rotterdam,Darryl Roberts,18,,normal,ESPN
@@ -6218,7 +6218,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0259,PSV,Jefferson Farfán,67,,normal,ESPN
 2007-0259,Roda JC,Marcel Meeuwis,90,,normal,ESPN
 2007-0260,AZ Alkmaar,Demy De Zeeuw,53,,normal,ESPN
-2007-0260,Utrecht,Cedric Van der Gun,62,,normal,ESPN
+2007-0260,Utrecht,Cedric van der Gun,62,,normal,ESPN
 2007-0260,Utrecht,Kevin Vandenbergh,84,,normal,ESPN
 2007-0260,AZ Alkmaar,Mounir El Hamdaoui,90,,normal,ESPN
 2007-0262,NAC Breda,Fouad Idabdelhay,3,,normal,ESPN
@@ -6307,11 +6307,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0288,AZ Alkmaar,Mounir El Hamdaoui,65,,normal,ESPN
 2007-0288,AZ Alkmaar,Mounir El Hamdaoui,73,,normal,ESPN
 2007-0289,De Graafschap,Will Johnson,72,,normal,ESPN
-2007-0289,Utrecht,Cedric Van der Gun,76,,normal,ESPN
+2007-0289,Utrecht,Cedric van der Gun,76,,normal,ESPN
 2007-0290,Excelsior Rotterdam,Kees Luyckx,60,,normal,ESPN
 2007-0290,AZ Alkmaar,Ryan Donk,69,,normal,ESPN
 2007-0291,NAC Breda,Edwin De Graaf,58,,normal,ESPN
-2007-0292,NEC Nijmegen,Krisztian Vadocz,22,,normal,ESPN
+2007-0292,NEC Nijmegen,Krisztián Vadócz,22,,normal,ESPN
 2007-0293,Twente,Blaise Nkufo,35,,normal,ESPN
 2007-0293,PSV,Jefferson Farfán,68,,normal,ESPN
 2007-0294,VVV-Venlo,Karim Soltani,21,,normal,ESPN
@@ -6592,7 +6592,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0084,NEC Nijmegen,Peter Wisgerhof,12,,normal,ESPN
 2008-0085,Willem II,Said Boutahar,28,,normal,ESPN
 2008-0085,Willem II,Said Boutahar,74,,normal,ESPN
-2008-0085,Roda JC,Jeanvion Yulu-Matondo,88,,normal,ESPN
+2008-0085,Roda JC,Jeanvion Yulu Matondo,88,,normal,ESPN
 2008-0086,Heerenveen,Bonaventure Kalou,86,,normal,ESPN
 2008-0087,AZ Alkmaar,Ari,36,,normal,ESPN
 2008-0087,AZ Alkmaar,Mounir El Hamdaoui,40,,normal,ESPN
@@ -6714,7 +6714,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0119,PSV,Otman Bakkal,57,,normal,ESPN
 2008-0119,PSV,Danko Lazovic,61,,normal,ESPN
 2008-0119,PSV,Danko Lazovic,69,,normal,ESPN
-2008-0120,Roda JC,Jeanvion Yulu-Matondo,32,,normal,ESPN
+2008-0120,Roda JC,Jeanvion Yulu Matondo,32,,normal,ESPN
 2008-0120,Roda JC,Willem Janssen,49,,normal,ESPN
 2008-0120,Roda JC,Anouar Hadouir,56,,normal,ESPN
 2008-0121,Twente,Kenneth Perez,22,,normal,ESPN
@@ -6773,7 +6773,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0138,Groningen,Marcus Berg,50,,penalti,ESPN
 2008-0138,Groningen,Marcus Berg,55,,normal,ESPN
 2008-0138,Groningen,Marcus Berg,60,,penalti,ESPN
-2008-0138,Roda JC,Jeanvion Yulu-Matondo,73,,normal,ESPN
+2008-0138,Roda JC,Jeanvion Yulu Matondo,73,,normal,ESPN
 2008-0138,Groningen,Ajilore Oluwafemi,87,,normal,ESPN
 2008-0139,Sparta Rotterdam,Erik Falkenburg,51,,normal,ESPN
 2008-0139,Heerenveen,Gerald Sibon,53,,normal,ESPN
@@ -7494,7 +7494,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0103,PSV,Balázs Dzsudzsák,64,,normal,ESPN
 2009-0104,Twente,Bryan Ruiz,34,,normal,ESPN
 2009-0104,Twente,Miroslav Stoch,40,,normal,ESPN
-2009-0104,Roda JC,Jeanvion Yulu-Matondo,56,,normal,ESPN
+2009-0104,Roda JC,Jeanvion Yulu Matondo,56,,normal,ESPN
 2009-0105,Ajax,Demy De Zeeuw,42,,normal,ESPN
 2009-0105,Ajax,Urby Emanuelson,47,,normal,ESPN
 2009-0105,Ajax,Gregory van der Wiel,58,,normal,ESPN
@@ -7549,7 +7549,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0119,RKC Waalwijk,Charlison Benschop,56,,normal,ESPN
 2009-0120,AZ Alkmaar,Jeremain Lens,3,,normal,ESPN
 2009-0120,Roda JC,Pa-Modou Kah,27,,normal,ESPN
-2009-0120,Roda JC,Jeanvion Yulu-Matondo,53,,normal,ESPN
+2009-0120,Roda JC,Jeanvion Yulu Matondo,53,,normal,ESPN
 2009-0120,AZ Alkmaar,Rasmus Elm,70,,normal,ESPN
 2009-0120,AZ Alkmaar,Jeremain Lens,75,,normal,ESPN
 2009-0120,AZ Alkmaar,Jonathas,80,,normal,ESPN
@@ -7702,7 +7702,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0165,Heracles Almelo,Sebastian Steur,85,,normal,ESPN
 2009-0166,NAC Breda,Leonardo,62,,normal,ESPN
 2009-0167,Roda JC,Willem Janssen,40,,normal,ESPN
-2009-0167,Roda JC,Jan-Paul Saeijs,50,,normal,ESPN
+2009-0167,Roda JC,Jan Paul Saeijs,50,,normal,ESPN
 2009-0168,Ajax,Gregory van der Wiel,63,,normal,ESPN
 2009-0171,Feyenoord,Patrick Paauwe,65,,contra,ESPN
 2009-0171,VVV-Venlo,Ferry de Regt,85,,normal,ESPN
@@ -7871,7 +7871,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0231,Twente,Kenneth Perez,69,,normal,ESPN
 2009-0232,Feyenoord,Sekou Cissé,14,,normal,ESPN
 2009-0232,Feyenoord,Sekou Cissé,60,,normal,ESPN
-2009-0232,Roda JC,Jeanvion Yulu-Matondo,62,,normal,ESPN
+2009-0232,Roda JC,Jeanvion Yulu Matondo,62,,normal,ESPN
 2009-0232,Feyenoord,Luigi Bruins,71,,normal,ESPN
 2009-0232,Feyenoord,Roy Makaay,82,,normal,ESPN
 2009-0232,Roda JC,Boldiszar Bodor,85,,normal,ESPN
@@ -8030,7 +8030,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0285,PSV,Stanislav Manolev,62,,normal,ESPN
 2009-0285,Heerenveen,Pawel Wojciechowski,66,,normal,ESPN
 2009-0286,Roda JC,Willem Janssen,3,,normal,ESPN
-2009-0286,Roda JC,Jan-Paul Saeijs,21,,normal,ESPN
+2009-0286,Roda JC,Jan Paul Saeijs,21,,normal,ESPN
 2009-0286,VVV-Venlo,Emenike Alex Nkume,23,,normal,ESPN
 2009-0286,VVV-Venlo,Gonzalo García-García,33,,normal,ESPN
 2009-0286,Roda JC,Mads Junker,64,,normal,ESPN
@@ -9228,7 +9228,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0054,Heracles Almelo,Glynor Plet,37,,normal,ESPN
 2011-0054,Utrecht,Nana Asare,54,,normal,ESPN
 2011-0055,ADO Den Haag,John Verhoek,20,,normal,ESPN
-2011-0055,ADO Den Haag,Gabor Horvath,40,,normal,ESPN
+2011-0055,ADO Den Haag,Gábor Horváth,40,,normal,ESPN
 2011-0056,Ajax,Miralem Sulejmani,10,,normal,ESPN
 2011-0056,Twente,Luuk de Jong,87,,normal,ESPN
 2011-0057,Heerenveen,Oussama Assaidi,29,,normal,ESPN
@@ -15691,7 +15691,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0013,NAC Breda,Mitchell Te Vrede,43,,normal,ESPN
 2018-0013,NAC Breda,Karol Mets,50,,normal,ESPN
 2018-0013,NAC Breda,Gianluca Nijholt,65,,normal,ESPN
-2018-0014,Ajax,Dusan Tadic,88,,penalti,ESPN
+2018-0014,Ajax,Dušan Tadić,88,,penalti,ESPN
 2018-0015,AZ Alkmaar,Myron Boadu,15,,normal,ESPN
 2018-0015,Emmen,Nick Bakker,17,,normal,ESPN
 2018-0015,AZ Alkmaar,Thomas Ouwejan,37,,normal,ESPN
@@ -15711,7 +15711,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0020,Ajax,Hakim Ziyech,8,,normal,ESPN
 2018-0020,Ajax,Klaas-Jan Huntelaar,38,,normal,ESPN
 2018-0020,Ajax,Klaas-Jan Huntelaar,59,,normal,ESPN
-2018-0020,Ajax,Dusan Tadic,71,,normal,ESPN
+2018-0020,Ajax,Dušan Tadić,71,,normal,ESPN
 2018-0020,Ajax,Glenn Bijl,86,,contra,ESPN
 2018-0021,Groningen,Michael Breij,44,,normal,ESPN
 2018-0022,Excelsior Rotterdam,Ali Messaoud,15,,normal,ESPN
@@ -15774,7 +15774,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0037,PSV,Gastón Pereiro,90,5,penalti,ESPN
 2018-0038,Ajax,Klaas-Jan Huntelaar,18,,penalti,ESPN
 2018-0038,Ajax,Klaas-Jan Huntelaar,66,,normal,ESPN
-2018-0038,Ajax,Dusan Tadic,76,,normal,ESPN
+2018-0038,Ajax,Dušan Tadić,76,,normal,ESPN
 2018-0039,VVV-Venlo,Tino Susic,6,,normal,ESPN
 2018-0039,VVV-Venlo,Danny Post,30,,normal,ESPN
 2018-0039,De Graafschap,Delano Burgzorg,89,,normal,ESPN
@@ -15875,7 +15875,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0069,Ajax,Kasper Dolberg,48,,normal,ESPN
 2018-0069,Ajax,Ricardo van Rhijn,52,,contra,ESPN
 2018-0069,Ajax,Hakim Ziyech,61,,normal,ESPN
-2018-0069,Ajax,Dusan Tadic,84,,normal,ESPN
+2018-0069,Ajax,Dušan Tadić,84,,normal,ESPN
 2018-0070,Emmen,Wessel Dammers,37,,contra,ESPN
 2018-0070,Emmen,Jafar Arias,65,,normal,ESPN
 2018-0070,Fortuna Sittard,Lisandro Semedo,70,,normal,ESPN
@@ -15892,7 +15892,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0073,Excelsior Rotterdam,Jurgen Mattheij,70,,normal,ESPN
 2018-0074,Ajax,Lasse Schöne,3,,normal,ESPN
 2018-0074,Ajax,Hakim Ziyech,42,,normal,ESPN
-2018-0074,Ajax,Dusan Tadic,52,,penalti,ESPN
+2018-0074,Ajax,Dušan Tadić,52,,penalti,ESPN
 2018-0074,Ajax,Kasper Dolberg,56,,normal,ESPN
 2018-0075,PSV,Gastón Pereiro,12,,normal,ESPN
 2018-0075,PSV,Luuk de Jong,29,,normal,ESPN
@@ -15942,7 +15942,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0087,Heerenveen,Sam Lammers,84,,normal,ESPN
 2018-0088,Ajax,Justin Bijlow,22,,contra,ESPN
 2018-0088,Ajax,Hakim Ziyech,41,,normal,ESPN
-2018-0088,Ajax,Dusan Tadic,80,,normal,ESPN
+2018-0088,Ajax,Dušan Tadić,80,,normal,ESPN
 2018-0089,Vitesse,Maikel van der Werff,12,,normal,ESPN
 2018-0089,Fortuna Sittard,André Vidigal,45,2,normal,ESPN
 2018-0089,Vitesse,Matús Bero,66,,normal,ESPN
@@ -16087,7 +16087,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0130,Ajax,Frenkie de Jong,32,,normal,ESPN
 2018-0130,PEC Zwolle,Lasse Schöne,44,,contra,ESPN
 2018-0130,Ajax,Lasse Schöne,69,,normal,ESPN
-2018-0130,Ajax,Dusan Tadic,89,,normal,ESPN
+2018-0130,Ajax,Dušan Tadić,89,,normal,ESPN
 2018-0131,Heerenveen,Nemanja Mihajlovic,15,,normal,ESPN
 2018-0131,Willem II,Atakan Akkaynak,17,,normal,ESPN
 2018-0131,Heerenveen,Ben Rienstra,41,,penalti,ESPN
@@ -16119,7 +16119,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0140,Vitesse,Martin Ødegaard,32,,normal,ESPN
 2018-0140,VVV-Venlo,Peniel Mlapa,76,,normal,ESPN
 2018-0140,Vitesse,Oussama Darfalou,80,,normal,ESPN
-2018-0141,Ajax,Dusan Tadic,18,,normal,ESPN
+2018-0141,Ajax,Dušan Tadić,18,,normal,ESPN
 2018-0141,Ajax,Noussair Mazraoui,25,,normal,ESPN
 2018-0141,Ajax,Hakim Ziyech,32,,normal,ESPN
 2018-0141,Ajax,Hakim Ziyech,62,,normal,ESPN
@@ -16163,7 +16163,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0152,Willem II,Aras Özbiliz,42,,normal,ESPN
 2018-0152,Willem II,Francisco Sol,55,,normal,ESPN
 2018-0153,Ajax,Kasper Dolberg,14,,normal,ESPN
-2018-0153,Ajax,Dusan Tadic,60,,penalti,ESPN
+2018-0153,Ajax,Dušan Tadić,60,,penalti,ESPN
 2018-0153,Utrecht,Nick Venema,74,,normal,ESPN
 2018-0153,Ajax,Frenkie de Jong,90,5,normal,ESPN
 2018-0154,Vitesse,Navarone Foor,6,,normal,ESPN
@@ -16187,9 +16187,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0158,Feyenoord,Robin van Persie,34,,normal,ESPN
 2018-0158,PEC Zwolle,Vito van Crooij,56,,normal,ESPN
 2018-0158,PEC Zwolle,Younes Namli,76,,normal,ESPN
-2018-0159,Ajax,Dusan Tadic,13,,normal,ESPN
+2018-0159,Ajax,Dušan Tadić,13,,normal,ESPN
 2018-0159,Heerenveen,Sam Lammers,14,,normal,ESPN
-2018-0159,Ajax,Dusan Tadic,16,,normal,ESPN
+2018-0159,Ajax,Dušan Tadić,16,,normal,ESPN
 2018-0159,Ajax,Pelle van Amersfoort,28,,contra,ESPN
 2018-0159,Heerenveen,Sam Lammers,51,,normal,ESPN
 2018-0159,Heerenveen,Mitchell van Bergen,56,,normal,ESPN
@@ -16245,7 +16245,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0173,AZ Alkmaar,Bjorn Johnsen,86,,normal,ESPN
 2018-0174,Ajax,Hakim Ziyech,35,,normal,ESPN
 2018-0174,Ajax,Kasper Dolberg,52,,normal,ESPN
-2018-0174,Ajax,Dusan Tadic,60,,normal,ESPN
+2018-0174,Ajax,Dušan Tadić,60,,normal,ESPN
 2018-0174,Ajax,David Neres,85,,normal,ESPN
 2018-0174,Ajax,Klaas-Jan Huntelaar,87,,normal,ESPN
 2018-0174,Ajax,Donny van de Beek,90,1,normal,ESPN
@@ -16322,10 +16322,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0194,Willem II,Alexander Isak,61,,normal,ESPN
 2018-0194,Vitesse,Max Clark,79,,normal,ESPN
 2018-0194,Willem II,Vangelis Pavlidis,83,,normal,ESPN
-2018-0195,Ajax,Dusan Tadic,38,,penalti,ESPN
+2018-0195,Ajax,Dušan Tadić,38,,penalti,ESPN
 2018-0195,Ajax,Kasper Dolberg,53,,normal,ESPN
 2018-0195,Ajax,Gervane Kastaneer,59,,contra,ESPN
-2018-0195,Ajax,Dusan Tadic,67,,normal,ESPN
+2018-0195,Ajax,Dušan Tadić,67,,normal,ESPN
 2018-0195,Ajax,Erik Palmer-Brown,71,,contra,ESPN
 2018-0196,Utrecht,Simon Gustafson,76,,penalti,ESPN
 2018-0197,Emmen,Michael de Leeuw,59,,normal,ESPN
@@ -16344,7 +16344,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0202,De Graafschap,Delano Burgzorg,80,,normal,ESPN
 2018-0204,ADO Den Haag,Abdenasser El Khayati,36,,normal,ESPN
 2018-0204,Ajax,Donny van de Beek,39,,normal,ESPN
-2018-0204,Ajax,Dusan Tadic,45,1,penalti,ESPN
+2018-0204,Ajax,Dušan Tadić,45,1,penalti,ESPN
 2018-0204,Ajax,Hakim Ziyech,74,,normal,ESPN
 2018-0204,Ajax,Kasper Dolberg,78,,normal,ESPN
 2018-0204,Ajax,Hakim Ziyech,83,,normal,ESPN
@@ -16405,15 +16405,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0220,De Graafschap,Bart Straalman,33,,normal,ESPN
 2018-0220,Willem II,Fernando Lewis,64,,normal,ESPN
 2018-0220,De Graafschap,Youssef El Jebli,70,,penalti,ESPN
-2018-0221,Ajax,Dusan Tadic,4,,normal,ESPN
+2018-0221,Ajax,Dušan Tadić,4,,normal,ESPN
 2018-0221,Ajax,David Neres,27,,normal,ESPN
 2018-0221,Ajax,David Neres,63,,normal,ESPN
-2018-0221,Ajax,Dusan Tadic,85,,normal,ESPN
+2018-0221,Ajax,Dušan Tadić,85,,normal,ESPN
 2018-0222,Heracles Almelo,Adrián Dalmau,17,,normal,ESPN
 2018-0222,Emmen,Sven Braken,85,,normal,ESPN
 2018-0224,Feyenoord,Orkun Kökçü,45,1,normal,ESPN
 2018-0224,Vitesse,Mohammed Dauda,47,,normal,ESPN
-2018-0225,Ajax,Dusan Tadic,32,,normal,ESPN
+2018-0225,Ajax,Dušan Tadić,32,,normal,ESPN
 2018-0225,PEC Zwolle,Vito van Crooij,79,,normal,ESPN
 2018-0225,Ajax,Daley Blind,85,,normal,ESPN
 2018-0226,Fortuna Sittard,Andrej Lukic,2,,contra,ESPN
@@ -16460,7 +16460,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0239,Willem II,Alexander Isak,61,,penalti,ESPN
 2018-0240,Ajax,Daniel Schwaab,21,,contra,ESPN
 2018-0240,PSV,Luuk de Jong,58,,normal,ESPN
-2018-0240,Ajax,Dusan Tadic,72,,penalti,ESPN
+2018-0240,Ajax,Dušan Tadić,72,,penalti,ESPN
 2018-0240,Ajax,David Neres,90,6,normal,ESPN
 2018-0241,VVV-Venlo,Peniel Mlapa,14,,normal,ESPN
 2018-0241,NAC Breda,Greg Leigh,66,,normal,ESPN
@@ -16547,10 +16547,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0263,AZ Alkmaar,Albert Gudmundsson,90,1,normal,ESPN
 2018-0263,ADO Den Haag,Sheraldo Becker,90,4,normal,ESPN
 2018-0264,Ajax,Klaas-Jan Huntelaar,10,,normal,ESPN
-2018-0264,Ajax,Dusan Tadic,37,,normal,ESPN
+2018-0264,Ajax,Dušan Tadić,37,,normal,ESPN
 2018-0264,Ajax,Klaas-Jan Huntelaar,40,,normal,ESPN
 2018-0264,Excelsior Rotterdam,Mounir El Hamdaoui,42,,normal,ESPN
-2018-0264,Ajax,Dusan Tadic,60,,penalti,ESPN
+2018-0264,Ajax,Dušan Tadić,60,,penalti,ESPN
 2018-0264,Ajax,Klaas-Jan Huntelaar,65,,normal,ESPN
 2018-0264,Ajax,Kasper Dolberg,75,,normal,ESPN
 2018-0264,Excelsior Rotterdam,Jeffry Fortes,89,,normal,ESPN
@@ -16598,10 +16598,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0280,Heracles Almelo,Brandley Kuwas,41,,normal,ESPN
 2018-0280,AZ Alkmaar,Albert Gudmundsson,66,,normal,ESPN
 2018-0281,Ajax,Hakim Ziyech,41,,normal,ESPN
-2018-0281,Ajax,Dusan Tadic,54,,penalti,ESPN
+2018-0281,Ajax,Dušan Tadić,54,,penalti,ESPN
 2018-0281,Ajax,Matthijs de Ligt,58,,normal,ESPN
 2018-0281,Vitesse,Navarone Foor,66,,normal,ESPN
-2018-0281,Ajax,Dusan Tadic,80,,penalti,ESPN
+2018-0281,Ajax,Dušan Tadić,80,,penalti,ESPN
 2018-0281,Vitesse,Oussama Darfalou,82,,normal,ESPN
 2018-0282,De Graafschap,Fabian Serrarens,12,,normal,ESPN
 2018-0283,Heerenveen,Michel Vlap,28,,normal,ESPN
@@ -16631,8 +16631,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0290,Utrecht,Othmane Boussaid,1,,normal,ESPN
 2018-0290,Ajax,Klaas-Jan Huntelaar,14,,normal,ESPN
 2018-0290,Ajax,Donny van de Beek,45,1,normal,ESPN
-2018-0290,Ajax,Dusan Tadic,75,,normal,ESPN
-2018-0290,Ajax,Dusan Tadic,80,,penalti,ESPN
+2018-0290,Ajax,Dušan Tadić,75,,normal,ESPN
+2018-0290,Ajax,Dušan Tadić,80,,penalti,ESPN
 2018-0291,ADO Den Haag,Erik Falkenburg,42,,normal,ESPN
 2018-0291,ADO Den Haag,Sheraldo Becker,58,,normal,ESPN
 2018-0292,Groningen,Paul Gladon,38,,normal,ESPN
@@ -16679,8 +16679,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0299,Ajax,Lasse Schöne,37,,normal,ESPN
 2018-0299,De Graafschap,Youssef El Jebli,40,,normal,ESPN
 2018-0299,Ajax,Nicolás Tagliafico,44,,normal,ESPN
-2018-0299,Ajax,Dusan Tadic,67,,penalti,ESPN
-2018-0299,Ajax,Dusan Tadic,87,,normal,ESPN
+2018-0299,Ajax,Dušan Tadić,67,,penalti,ESPN
+2018-0299,Ajax,Dušan Tadić,87,,normal,ESPN
 2018-0300,Emmen,Michael Chacon,27,,normal,ESPN
 2018-0301,Excelsior Rotterdam,Jeffry Fortes,21,,normal,ESPN
 2018-0301,AZ Alkmaar,Teun Koopmeiners,30,,normal,ESPN
@@ -16719,7 +16719,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0005,Vitesse,Matús Bero,13,,normal,ESPN
 2019-0005,Ajax,Donny van de Beek,30,,normal,ESPN
 2019-0005,Vitesse,Riechedly Bazoer,55,,normal,ESPN
-2019-0005,Ajax,Dusan Tadic,75,,normal,ESPN
+2019-0005,Ajax,Dušan Tadić,75,,normal,ESPN
 2019-0006,ADO Den Haag,Aaron Meijers,21,,normal,ESPN
 2019-0006,ADO Den Haag,Erik Falkenburg,25,,normal,ESPN
 2019-0006,Utrecht,Robert Zwinkels,36,,contra,ESPN
@@ -16745,7 +16745,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0010,Sparta Rotterdam,Lars Veldwijk,89,,normal,ESPN
 2019-0011,Ajax,Donny van de Beek,27,,normal,ESPN
 2019-0011,Ajax,Hakim Ziyech,47,,normal,ESPN
-2019-0011,Ajax,Dusan Tadic,66,,normal,ESPN
+2019-0011,Ajax,Dušan Tadić,66,,normal,ESPN
 2019-0011,Ajax,Klaas-Jan Huntelaar,80,,normal,ESPN
 2019-0011,Ajax,Klaas-Jan Huntelaar,88,,normal,ESPN
 2019-0012,Twente,Keito Nakamura,55,,normal,ESPN
@@ -16777,7 +16777,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0021,Emmen,Nikolai Laursen,4,,normal,ESPN
 2019-0021,Emmen,Glenn Bijl,41,,normal,ESPN
 2019-0022,Ajax,Hakim Ziyech,44,,normal,ESPN
-2019-0022,Ajax,Dusan Tadic,49,,penalti,ESPN
+2019-0022,Ajax,Dušan Tadić,49,,penalti,ESPN
 2019-0022,Ajax,Klaas-Jan Huntelaar,66,,normal,ESPN
 2019-0022,Ajax,David Neres,76,,normal,ESPN
 2019-0022,VVV-Venlo,Evert Linthorst,89,,normal,ESPN
@@ -16827,7 +16827,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0038,PSV,Kostas Mitroglou,78,,normal,ESPN
 2019-0039,Ajax,Quincy Promes,25,,normal,ESPN
 2019-0039,Ajax,Hakim Ziyech,31,,normal,ESPN
-2019-0039,Ajax,Dusan Tadic,58,,penalti,ESPN
+2019-0039,Ajax,Dušan Tadić,58,,penalti,ESPN
 2019-0039,Ajax,Hakim Ziyech,60,,normal,ESPN
 2019-0039,Sparta Rotterdam,Halil Dervisoglu,75,,normal,ESPN
 2019-0040,Twente,Aitor Cantalapiedra,22,,penalti,ESPN
@@ -16844,7 +16844,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0043,AZ Alkmaar,Myron Boadu,33,,normal,ESPN
 2019-0043,AZ Alkmaar,Oussama Idrissi,45,,normal,ESPN
 2019-0043,AZ Alkmaar,Teun Koopmeiners,81,,penalti,ESPN
-2019-0044,Ajax,Dusan Tadic,14,,normal,ESPN
+2019-0044,Ajax,Dušan Tadić,14,,normal,ESPN
 2019-0044,Heerenveen,Jens Odgaard,22,,normal,ESPN
 2019-0044,Ajax,Nicolás Tagliafico,45,2,normal,ESPN
 2019-0044,Ajax,Perr Schuurs,52,,normal,ESPN
@@ -16983,7 +16983,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0082,Heerenveen,Jens Odgaard,45,3,normal,ESPN
 2019-0082,AZ Alkmaar,Calvin Stengs,48,,normal,ESPN
 2019-0082,Heerenveen,Teun Koopmeiners,63,,contra,ESPN
-2019-0083,Ajax,Dusan Tadic,46,,normal,ESPN
+2019-0083,Ajax,Dušan Tadić,46,,normal,ESPN
 2019-0083,RKC Waalwijk,Saïd Bakari,63,,normal,ESPN
 2019-0083,Ajax,Quincy Promes,76,,normal,ESPN
 2019-0084,Willem II,Marios Vrousai,6,,normal,ESPN
@@ -17086,7 +17086,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0113,AZ Alkmaar,Myron Boadu,45,,normal,ESPN
 2019-0113,AZ Alkmaar,Calvin Stengs,58,,normal,ESPN
 2019-0114,Ajax,Donny van de Beek,14,,normal,ESPN
-2019-0114,Ajax,Dusan Tadic,24,,normal,ESPN
+2019-0114,Ajax,Dušan Tadić,24,,normal,ESPN
 2019-0114,Ajax,Donny van de Beek,40,,normal,ESPN
 2019-0114,Ajax,Lisandro Martínez,66,,normal,ESPN
 2019-0115,RKC Waalwijk,Darren Maatsen,14,,normal,ESPN
@@ -17217,7 +17217,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0159,Ajax,Donny van de Beek,23,,normal,ESPN
 2019-0159,Ajax,Jurgen Ekkelenkamp,37,,normal,ESPN
 2019-0159,Ajax,Ryan Gravenberch,39,,normal,ESPN
-2019-0159,Ajax,Dusan Tadic,48,,normal,ESPN
+2019-0159,Ajax,Dušan Tadić,48,,normal,ESPN
 2019-0159,Ajax,Lassina Traoré,63,,normal,ESPN
 2019-0159,ADO Den Haag,John Goossens,90,2,penalti,ESPN
 2019-0160,Groningen,Kaj Sierhuis,47,,normal,ESPN
@@ -17317,7 +17317,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0198,PSV,Cody Gakpo,83,,normal,ESPN
 2019-0200,Twente,Giorgi Aburjania,25,,normal,ESPN
 2019-0200,Twente,Queensy Menig,30,,normal,ESPN
-2019-0201,Ajax,Dusan Tadic,13,,penalti,ESPN
+2019-0201,Ajax,Dušan Tadić,13,,penalti,ESPN
 2019-0201,Ajax,Lassina Traoré,52,,normal,ESPN
 2019-0201,Ajax,Klaas-Jan Huntelaar,90,,normal,ESPN
 2019-0202,PEC Zwolle,Lennart Thy,5,,penalti,ESPN
@@ -17400,8 +17400,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0226,Emmen,Nikolai Laursen,49,,normal,ESPN
 2019-0226,Emmen,Marko Kolar,56,,normal,ESPN
 2019-0226,Emmen,Nikolai Laursen,74,,normal,ESPN
-2019-0227,Ajax,Dusan Tadic,57,,normal,ESPN
-2019-0227,Ajax,Dusan Tadic,60,,normal,ESPN
+2019-0227,Ajax,Dušan Tadić,57,,normal,ESPN
+2019-0227,Ajax,Dušan Tadić,60,,normal,ESPN
 2019-0227,Ajax,Quincy Promes,63,,normal,ESPN
 2019-0227,Heerenveen,Mitchell van Bergen,67,,normal,ESPN
 2019-0228,Vitesse,Jay-Roy Grot,70,,normal,ESPN
@@ -17456,7 +17456,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0013,Vitesse,Oussama Tannane,27,,falta,ESPN
 2020-0013,Vitesse,Armando Broja,82,,normal,ESPN
 2020-0014,Groningen,Shaquille Pinas,23,,contra,ESPN
-2020-0015,Ajax,Dusan Tadic,10,,normal,ESPN
+2020-0015,Ajax,Dušan Tadić,10,,normal,ESPN
 2020-0015,Ajax,Zakaria Labyad,34,,normal,ESPN
 2020-0015,Ajax,Lisandro Martínez,73,,normal,ESPN
 2020-0016,Twente,Václav Cerný,2,,normal,ESPN
@@ -17533,8 +17533,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0037,Twente,Danilo,62,,normal,ESPN
 2020-0038,Vitesse,Armando Broja,32,,normal,ESPN
 2020-0038,Vitesse,Armando Broja,71,,normal,ESPN
-2020-0039,Ajax,Dusan Tadic,4,,normal,ESPN
-2020-0039,Ajax,Dusan Tadic,28,,penalti,ESPN
+2020-0039,Ajax,Dušan Tadić,4,,normal,ESPN
+2020-0039,Ajax,Dušan Tadić,28,,penalti,ESPN
 2020-0039,Ajax,Mohammed Kudus,35,,normal,ESPN
 2020-0039,Heerenveen,Henk Veerman,66,,normal,ESPN
 2020-0039,Ajax,Davy Klaassen,72,,penalti,ESPN
@@ -17560,7 +17560,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0048,Ajax,Jurgen Ekkelenkamp,12,,normal,ESPN
 2020-0048,Ajax,Lassina Traoré,17,,normal,ESPN
 2020-0048,Ajax,Lassina Traoré,32,,normal,ESPN
-2020-0048,Ajax,Dusan Tadic,44,,normal,ESPN
+2020-0048,Ajax,Dušan Tadić,44,,normal,ESPN
 2020-0048,Ajax,Lassina Traoré,54,,normal,ESPN
 2020-0048,Ajax,Antony,55,,normal,ESPN
 2020-0048,Ajax,Jurgen Ekkelenkamp,57,,normal,ESPN
@@ -17591,7 +17591,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0054,Ajax,Davy Klaassen,32,,normal,ESPN
 2020-0054,Ajax,Davy Klaassen,45,,normal,ESPN
 2020-0054,Ajax,Brian Brobbey,74,,normal,ESPN
-2020-0054,Ajax,Dusan Tadic,86,,penalti,ESPN
+2020-0054,Ajax,Dušan Tadić,86,,penalti,ESPN
 2020-0054,Ajax,Quincy Promes,90,5,penalti,ESPN
 2020-0054,Fortuna Sittard,George Cox,90,6,normal,ESPN
 2020-0055,Groningen,Patrick Joosten,26,,normal,ESPN
@@ -17655,7 +17655,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0069,PSV,Mario Götze,22,,normal,ESPN
 2020-0069,PSV,Donyell Malen,82,,normal,ESPN
 2020-0070,Ajax,Davy Klaassen,62,,normal,ESPN
-2020-0070,Ajax,Dusan Tadic,71,,penalti,ESPN
+2020-0070,Ajax,Dušan Tadić,71,,penalti,ESPN
 2020-0070,Ajax,Quincy Promes,90,1,normal,ESPN
 2020-0071,Vitesse,Oussama Tannane,9,,penalti,ESPN
 2020-0071,Vitesse,Oussama Tannane,26,,normal,ESPN
@@ -17672,7 +17672,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0076,Ajax,Lassina Traoré,6,,normal,ESPN
 2020-0076,Ajax,David Neres,29,,normal,ESPN
 2020-0076,Ajax,Zakaria Labyad,36,,normal,ESPN
-2020-0076,Ajax,Dusan Tadic,57,,normal,ESPN
+2020-0076,Ajax,Dušan Tadić,57,,normal,ESPN
 2020-0076,Ajax,Zakaria Labyad,77,,normal,ESPN
 2020-0077,Fortuna Sittard,Zian Flemming,1,,normal,ESPN
 2020-0077,Feyenoord,Marcos Senesi,34,,normal,ESPN
@@ -17714,7 +17714,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0090,Emmen,Miguel Araujo,52,,normal,ESPN
 2020-0090,Sparta Rotterdam,Abdou Harroui,58,,normal,ESPN
 2020-0091,Twente,Queensy Menig,22,,normal,ESPN
-2020-0091,Ajax,Dusan Tadic,59,,penalti,ESPN
+2020-0091,Ajax,Dušan Tadić,59,,penalti,ESPN
 2020-0091,Twente,Queensy Menig,84,,normal,ESPN
 2020-0092,Fortuna Sittard,Lisandro Semedo,8,,normal,ESPN
 2020-0092,Fortuna Sittard,Sebastian Polter,29,,penalti,ESPN
@@ -17780,7 +17780,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0112,Twente,Danilo,27,,normal,ESPN
 2020-0112,Twente,Luka Ilic,63,,normal,ESPN
 2020-0112,VVV-Venlo,Evert Linthorst,70,,normal,ESPN
-2020-0113,Ajax,Dusan Tadic,20,,normal,ESPN
+2020-0113,Ajax,Dušan Tadić,20,,normal,ESPN
 2020-0113,Ajax,Klaas-Jan Huntelaar,22,,normal,ESPN
 2020-0113,Ajax,Zakaria Labyad,30,,normal,ESPN
 2020-0113,Ajax,Klaas-Jan Huntelaar,32,,normal,ESPN
@@ -17954,7 +17954,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0170,Ajax,Davy Klaassen,51,,normal,ESPN
 2020-0170,Willem II,Vangelis Pavlidis,62,,normal,ESPN
 2020-0170,Ajax,Brian Brobbey,83,,normal,ESPN
-2020-0170,Ajax,Dusan Tadic,87,,normal,ESPN
+2020-0170,Ajax,Dušan Tadić,87,,normal,ESPN
 2020-0172,Fortuna Sittard,Zian Flemming,33,,normal,ESPN
 2020-0172,Fortuna Sittard,Mats Seuntjens,58,,penalti,ESPN
 2020-0172,VVV-Venlo,Giorgos Giakoumakis,63,,normal,ESPN
@@ -18076,7 +18076,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0211,AZ Alkmaar,Teun Koopmeiners,76,,penalti,ESPN
 2020-0212,Groningen,Paulos Abraham,50,,normal,ESPN
 2020-0213,PSV,Eran Zahavi,39,,falta,ESPN
-2020-0213,Ajax,Dusan Tadic,90,2,penalti,ESPN
+2020-0213,Ajax,Dušan Tadić,90,2,penalti,ESPN
 2020-0214,Willem II,Ché Nunnely,67,,normal,ESPN
 2020-0214,Willem II,Mike Trésor,78,,penalti,ESPN
 2020-0215,Sparta Rotterdam,Laros Duarte,43,,normal,ESPN
@@ -18097,7 +18097,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0219,Willem II,Vangelis Pavlidis,81,,normal,ESPN
 2020-0220,Ajax,Ryan Gravenberch,5,,normal,ESPN
 2020-0220,Ajax,Sébastien Haller,54,,normal,ESPN
-2020-0220,Ajax,Dusan Tadic,77,,penalti,ESPN
+2020-0220,Ajax,Dušan Tadić,77,,penalti,ESPN
 2020-0220,Groningen,Ahmed El Messaoudi,84,,normal,ESPN
 2020-0221,PSV,Eran Zahavi,10,,normal,ESPN
 2020-0221,PSV,Eran Zahavi,27,,normal,ESPN
@@ -18150,7 +18150,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0239,Ajax,Devyne Rensch,11,,normal,ESPN
 2020-0239,Ajax,Brian Brobbey,21,,normal,ESPN
 2020-0239,Ajax,Edson Álvarez,32,,normal,ESPN
-2020-0239,Ajax,Dusan Tadic,44,,normal,ESPN
+2020-0239,Ajax,Dušan Tadić,44,,normal,ESPN
 2020-0239,Ajax,Davy Klaassen,50,,normal,ESPN
 2020-0240,Sparta Rotterdam,Lennart Thy,58,,normal,ESPN
 2020-0240,Heracles Almelo,Rai Vloet,90,3,normal,ESPN
@@ -18179,7 +18179,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0249,Feyenoord,Bryan Linssen,50,,normal,ESPN
 2020-0249,Feyenoord,Steven Berghuis,83,,normal,ESPN
 2020-0250,Heerenveen,Mitchell van Bergen,27,,normal,ESPN
-2020-0250,Ajax,Dusan Tadic,36,,penalti,ESPN
+2020-0250,Ajax,Dušan Tadić,36,,penalti,ESPN
 2020-0250,Ajax,Sébastien Haller,61,,normal,ESPN
 2020-0251,PSV,Donyell Malen,9,,normal,ESPN
 2020-0251,PSV,Denzel Dumfries,21,,normal,ESPN
@@ -18344,8 +18344,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0002,Ajax,Sébastien Haller,6,,normal,ESPN
 2021-0002,Ajax,Noussair Mazraoui,10,,normal,ESPN
 2021-0002,Ajax,Bart van Rooij,14,,contra,ESPN
-2021-0002,Ajax,Dusan Tadic,20,,normal,ESPN
-2021-0002,Ajax,Dusan Tadic,39,,normal,ESPN
+2021-0002,Ajax,Dušan Tadić,20,,normal,ESPN
+2021-0002,Ajax,Dušan Tadić,39,,normal,ESPN
 2021-0003,Twente,Ricky van Wolfswinkel,36,,normal,ESPN
 2021-0003,Fortuna Sittard,Mats Seuntjens,61,,normal,ESPN
 2021-0003,Fortuna Sittard,Toshio Lake,81,,normal,ESPN
@@ -18443,7 +18443,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0036,Ajax,Steven Berghuis,19,,normal,ESPN
 2021-0036,Ajax,Noussair Mazraoui,29,,normal,ESPN
 2021-0036,Ajax,David Neres,38,,normal,ESPN
-2021-0036,Ajax,Dusan Tadic,60,,normal,ESPN
+2021-0036,Ajax,Dušan Tadić,60,,normal,ESPN
 2021-0036,Ajax,Mohamed Daramy,64,,normal,ESPN
 2021-0036,Ajax,Sébastien Haller,67,,normal,ESPN
 2021-0036,Ajax,Danilo,76,,normal,ESPN
@@ -18473,7 +18473,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0043,Vitesse,Oussama Darfalou,62,,normal,ESPN
 2021-0044,Ajax,Steven Berghuis,11,,normal,ESPN
 2021-0044,Ajax,Noussair Mazraoui,27,,normal,ESPN
-2021-0044,Ajax,Dusan Tadic,38,,normal,ESPN
+2021-0044,Ajax,Dušan Tadić,38,,normal,ESPN
 2021-0044,Ajax,Mohammed Kudus,72,,normal,ESPN
 2021-0044,Ajax,Nicolás Tagliafico,77,,normal,ESPN
 2021-0045,Willem II,Kwasi Wriedt,52,,normal,ESPN
@@ -18600,7 +18600,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0084,Ajax,Sébastien Haller,56,,normal,ESPN
 2021-0084,Ajax,Antony,66,,normal,ESPN
 2021-0084,Ajax,Davy Klaassen,76,,normal,ESPN
-2021-0084,Ajax,Dusan Tadic,90,2,normal,ESPN
+2021-0084,Ajax,Dušan Tadić,90,2,normal,ESPN
 2021-0085,Cambuur,David Sambissa,23,,normal,ESPN
 2021-0085,Feyenoord,Bryan Linssen,25,,normal,ESPN
 2021-0085,Feyenoord,Fredrik Aursnes,45,,normal,ESPN
@@ -18703,7 +18703,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0119,Go Ahead Eagles,Boyd Lucassen,47,,normal,ESPN
 2021-0120,PSV,Carlos Vinícius,13,,normal,ESPN
 2021-0120,Heerenveen,Rami Al Hajj,73,,normal,ESPN
-2021-0121,Ajax,Dusan Tadic,36,,normal,ESPN
+2021-0121,Ajax,Dušan Tadić,36,,normal,ESPN
 2021-0123,Utrecht,Mats Knoester,90,3,contra,ESPN
 2021-0125,Heracles Almelo,Sinan Bakıs,15,,normal,ESPN
 2021-0125,Feyenoord,Luis Sinisterra,45,7,normal,ESPN
@@ -18792,7 +18792,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0150,Cambuur,Roberts Uldrikis,30,,normal,ESPN
 2021-0150,Heerenveen,Henk Veerman,83,,normal,ESPN
 2021-0151,Ajax,Marcos Senesi,44,,contra,ESPN
-2021-0151,Ajax,Dusan Tadic,81,,penalti,ESPN
+2021-0151,Ajax,Dušan Tadić,81,,penalti,ESPN
 2021-0152,NEC Nijmegen,Elayis Tavsan,29,,normal,ESPN
 2021-0152,NEC Nijmegen,Jordy Bruijn,37,,penalti,ESPN
 2021-0153,PSV,Yorbe Vertessen,34,,normal,ESPN
@@ -18970,7 +18970,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0219,Ajax,Sébastien Haller,37,,normal,ESPN
 2021-0219,RKC Waalwijk,Michiel Kramer,50,,normal,ESPN
 2021-0219,RKC Waalwijk,Richard van der Venne,57,,normal,ESPN
-2021-0219,Ajax,Dusan Tadic,90,,penalti,ESPN
+2021-0219,Ajax,Dušan Tadić,90,,penalti,ESPN
 2021-0220,PEC Zwolle,Oussama Darfalou,77,,normal,ESPN
 2021-0221,AZ Alkmaar,Jesper Karlsson,8,,normal,ESPN
 2021-0221,NEC Nijmegen,Rodrigo Guth,44,,normal,ESPN
@@ -18981,7 +18981,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0222,Heracles Almelo,Samuel Armenteros,69,,normal,ESPN
 2021-0222,PSV,Cody Gakpo,71,,normal,ESPN
 2021-0223,Twente,Robin Pröpper,63,,normal,ESPN
-2021-0224,Ajax,Dusan Tadic,3,,normal,ESPN
+2021-0224,Ajax,Dušan Tadić,3,,normal,ESPN
 2021-0224,Ajax,Sébastien Haller,40,,normal,ESPN
 2021-0224,Cambuur,Issa Kallon,48,,normal,ESPN
 2021-0224,Cambuur,Patrick Joosten,79,,normal,ESPN
@@ -19009,7 +19009,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0237,Feyenoord,Luis Sinisterra,8,,normal,ESPN
 2021-0237,Ajax,Sébastien Haller,24,,normal,ESPN
 2021-0237,Feyenoord,Guus Til,28,,normal,ESPN
-2021-0237,Ajax,Dusan Tadic,78,,falta,ESPN
+2021-0237,Ajax,Dušan Tadić,78,,falta,ESPN
 2021-0237,Ajax,Antony,86,,normal,ESPN
 2021-0238,PSV,Philipp Max,10,,normal,ESPN
 2021-0238,PSV,Ritsu Doan,39,,normal,ESPN
@@ -19035,7 +19035,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0243,Feyenoord,Bryan Linssen,90,2,normal,ESPN
 2021-0244,Groningen,Jørgen Strand Larsen,20,,normal,ESPN
 2021-0244,Ajax,Davy Klaassen,45,1,normal,ESPN
-2021-0244,Ajax,Dusan Tadic,45,7,penalti,ESPN
+2021-0244,Ajax,Dušan Tadić,45,7,penalti,ESPN
 2021-0244,Ajax,Steven Berghuis,90,1,normal,ESPN
 2021-0245,Utrecht,Quinten Timber,34,,normal,ESPN
 2021-0245,RKC Waalwijk,Michiel Kramer,90,2,normal,ESPN
@@ -19059,7 +19059,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0251,Go Ahead Eagles,Marc Cardona,81,,normal,ESPN
 2021-0252,Sparta Rotterdam,Joeri de Kamps,33,,normal,ESPN
 2021-0252,Ajax,Davy Klaassen,49,,normal,ESPN
-2021-0252,Ajax,Dusan Tadic,62,,penalti,ESPN
+2021-0252,Ajax,Dušan Tadić,62,,penalti,ESPN
 2021-0253,Twente,Virgil Misidjan,65,,normal,ESPN
 2021-0253,Twente,Dimitrios Limnios,75,,normal,ESPN
 2021-0254,Utrecht,Bart Ramselaar,5,,normal,ESPN
@@ -19100,7 +19100,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0269,Heracles Almelo,Nikolai Laursen,22,,normal,ESPN
 2021-0270,Willem II,Jizz Hornkamp,4,,normal,ESPN
 2021-0271,Utrecht,Tasos Douvikas,77,,normal,ESPN
-2021-0272,Ajax,Dusan Tadic,30,,normal,ESPN
+2021-0272,Ajax,Dušan Tadić,30,,normal,ESPN
 2021-0272,Ajax,Davy Klaassen,51,,normal,ESPN
 2021-0272,Ajax,Davy Klaassen,80,,normal,ESPN
 2021-0273,Heracles Almelo,Noah Fadiga,36,,normal,ESPN
@@ -19450,7 +19450,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0075,Emmen,Ole Romeny,51,,normal,ESPN
 2022-0075,Sparta Rotterdam,Bart Vriends,82,,normal,ESPN
 2022-0075,Sparta Rotterdam,Mario Engels,90,6,normal,ESPN
-2022-0076,Ajax,Dusan Tadic,17,,penalti,ESPN
+2022-0076,Ajax,Dušan Tadić,17,,penalti,ESPN
 2022-0076,Ajax,Calvin Bassey,39,,normal,ESPN
 2022-0076,Ajax,Brian Brobbey,64,,normal,ESPN
 2022-0076,Volendam,Lequincio Zeefuik,74,,normal,ESPN
@@ -19480,7 +19480,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0087,Ajax,Steven Berghuis,26,,normal,ESPN
 2022-0087,Ajax,Brian Brobbey,44,,normal,ESPN
 2022-0087,Ajax,Brian Brobbey,59,,normal,ESPN
-2022-0087,Ajax,Dusan Tadic,64,,normal,ESPN
+2022-0087,Ajax,Dušan Tadić,64,,normal,ESPN
 2022-0087,Ajax,Steven Bergwijn,75,,normal,ESPN
 2022-0087,Ajax,Mohammed Kudus,81,,normal,ESPN
 2022-0087,Excelsior Rotterdam,Nikolas Agrafiotis,90,,normal,ESPN
@@ -19571,7 +19571,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0114,Utrecht,Sander van de Streek,84,,normal,ESPN
 2022-0115,Feyenoord,Danilo,16,,normal,ESPN
 2022-0115,Feyenoord,Sebastian Szymanski,43,,normal,ESPN
-2022-0116,Ajax,Dusan Tadic,6,,normal,ESPN
+2022-0116,Ajax,Dušan Tadić,6,,normal,ESPN
 2022-0116,Vitesse,Million Manhoef,25,,normal,ESPN
 2022-0116,Vitesse,Million Manhoef,74,,normal,ESPN
 2022-0116,Ajax,Lorenzo Lucca,79,,normal,ESPN
@@ -19708,7 +19708,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0167,Cambuur,Mees Hoedemakers,31,,normal,ESPN
 2022-0167,Fortuna Sittard,Burak Yilmaz,75,,penalti,ESPN
 2022-0167,Fortuna Sittard,Iñigo Córdoba,84,,normal,ESPN
-2022-0168,Ajax,Dusan Tadic,15,,penalti,ESPN
+2022-0168,Ajax,Dušan Tadić,15,,penalti,ESPN
 2022-0168,Excelsior Rotterdam,Redouan El Yaakoubi,36,,normal,ESPN
 2022-0168,Ajax,Davy Klaassen,45,,normal,ESPN
 2022-0168,Ajax,Mohammed Kudus,61,,normal,ESPN
@@ -19731,7 +19731,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0175,Utrecht,Tasos Douvikas,69,,penalti,ESPN
 2022-0176,Volendam,Xavier Mbuyamba,62,,normal,ESPN
 2022-0176,AZ Alkmaar,Jens Odgaard,83,,normal,ESPN
-2022-0177,Ajax,Dusan Tadic,16,,normal,ESPN
+2022-0177,Ajax,Dušan Tadić,16,,normal,ESPN
 2022-0177,Ajax,Steven Berghuis,36,,normal,ESPN
 2022-0177,Ajax,Steven Berghuis,64,,normal,ESPN
 2022-0177,Ajax,Brian Brobbey,79,,normal,ESPN
@@ -19781,9 +19781,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0192,Emmen,Miguel Araujo,14,,normal,ESPN
 2022-0193,Volendam,Daryl van Mieghem,12,,normal,ESPN
 2022-0193,Volendam,Daryl van Mieghem,68,,normal,ESPN
-2022-0194,Ajax,Dusan Tadic,6,,normal,ESPN
+2022-0194,Ajax,Dušan Tadić,6,,normal,ESPN
 2022-0194,Ajax,Kenneth Taylor,27,,normal,ESPN
-2022-0194,Ajax,Dusan Tadic,64,,penalti,ESPN
+2022-0194,Ajax,Dušan Tadić,64,,penalti,ESPN
 2022-0194,Ajax,Mohammed Kudus,84,,falta,ESPN
 2022-0195,Cambuur,Bjorn Johnsen,1,,normal,ESPN
 2022-0195,Heerenveen,Osame Sahraoui,22,,normal,ESPN
@@ -19902,7 +19902,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0228,Go Ahead Eagles,Willum Thór Willumsson,90,4,normal,ESPN
 2022-0229,Feyenoord,Santiago Gimenez,5,,normal,ESPN
 2022-0229,Ajax,Edson Álvarez,17,,normal,ESPN
-2022-0229,Ajax,Dusan Tadic,37,,normal,ESPN
+2022-0229,Ajax,Dušan Tadić,37,,normal,ESPN
 2022-0229,Feyenoord,Sebastian Szymanski,52,,normal,ESPN
 2022-0229,Feyenoord,Lutsharel Geertruida,86,,normal,ESPN
 2022-0230,Excelsior Rotterdam,Kenzo Goudmijn,6,,normal,ESPN
@@ -19977,7 +19977,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0255,Ajax,Jorge Sánchez,22,,normal,ESPN
 2022-0255,Ajax,Steven Bergwijn,37,,normal,ESPN
 2022-0255,Emmen,Jeremy Antonisse,59,,normal,ESPN
-2022-0255,Ajax,Dusan Tadic,80,,normal,ESPN
+2022-0255,Ajax,Dušan Tadić,80,,normal,ESPN
 2022-0256,Feyenoord,Santiago Gimenez,17,,normal,ESPN
 2022-0256,Feyenoord,Sebastian Szymanski,51,,normal,ESPN
 2022-0256,Feyenoord,Calvin Mac-Intosch,64,,contra,ESPN
@@ -20128,7 +20128,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0302,Sparta Rotterdam,Vito van Crooij,89,,penalti,ESPN
 2022-0303,Heerenveen,Pawel Bochniewicz,43,,normal,ESPN
 2022-0303,Heerenveen,Ché Nunnely,79,,normal,ESPN
-2022-0304,Ajax,Dusan Tadic,31,,normal,ESPN
+2022-0304,Ajax,Dušan Tadić,31,,normal,ESPN
 2022-0304,Twente,Manfred Ugalde,46,,normal,ESPN
 2022-0304,Twente,Julio Pleguezuelo,51,,normal,ESPN
 2022-0304,Twente,Václav Cerný,75,,normal,ESPN

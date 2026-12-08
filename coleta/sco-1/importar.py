@@ -72,6 +72,17 @@ SEM_REBAIXAMENTO = set(range(1890, 1921))
 NAO_REBAIXADOS: dict[tuple, str] = {
     (2011, "Rangers"): "não caiu: a empresa do clube foi liquidada em 2012 e o Rangers recomeçou na Third Division em "
                        "2012/13 (rebaixado em campo só o Dunfermline; SCO1-004)",
+    (1938, "St Johnstone"): "não caiu: ficou fora da Divisão A na reorganização de 1946 (a liga parou de 1939/40 a 1945/46 pela guerra); em 1938/39 só o Queen's Park e o Raith Rovers caíram em campo (D-62, SCO1-005)",
+    (1938, "Ayr United"): "não caiu: ficou fora da Divisão A na reorganização de 1946 (a liga parou de 1939/40 a 1945/46 pela guerra); em 1938/39 só o Queen's Park e o Raith Rovers caíram em campo (D-62, SCO1-005)",
+    (1938, "Albion Rovers"): "não caiu: ficou fora da Divisão A na reorganização de 1946 (a liga parou de 1939/40 a 1945/46 pela guerra); em 1938/39 só o Queen's Park e o Raith Rovers caíram em campo (D-62, SCO1-005)",
+    (1938, "Arbroath"): "não caiu: ficou fora da Divisão A na reorganização de 1946 (a liga parou de 1939/40 a 1945/46 pela guerra); em 1938/39 só o Queen's Park e o Raith Rovers caíram em campo (D-62, SCO1-005)",
+}
+# rebaixado em campo que está na temporada seguinte da liga: (ano, clube) -> motivo
+REBAIXADOS_EXTRA: dict[tuple, str] = {
+    (1938, "Queen's Park"): "caiu para a 2ª divisão de 1939/40 (interrompida pela guerra); entrou na Divisão A na "
+                            "reorganização de 1946 (D-62, SCO1-005)",
+    (1938, "Raith Rovers"): "caiu para a 2ª divisão de 1939/40 (interrompida pela guerra); na reorganização de 1946 ficou "
+                            "na Divisão B (D-62, SCO1-005)",
 }
 
 # temporada interrompida: aceita menos jogos
@@ -84,7 +95,22 @@ TITULO_DIVIDIDO = {1890: ("Dumbarton", "Rangers")}
 # punição que só a tabela da RSSSF traz, aceita com outra fonte: (ano, clube) -> fonte
 PUNICOES: dict[tuple, str] = {}
 EXPLICACOES: dict[int, list[str]] = {
-    1915: ["um jogo da temporada não foi disputado (379 de 380); as tabelas da RSSSF e da Wikipédia fecham com os 379"],
+    # SCO1-007: duas fontes contra duas; fica o placar do ogol até um jornal da época decidir
+    1891: ["Clyde x Abercorn (30/01/1892): 7-2 no ogol e na tabela da RSSSF; 7-3 no fitbastats e na tabela da Wikipédia "
+           "(Clyde 63-62, Abercorn 45-59). Fica o 7-2 (SCO1-007)"],
+    1924: ["Queen's Park x St Mirren (30/08/1924): 2-2 no ogol e na tabela da Wikipédia; 2-1 no fitbastats e na tabela da "
+           "RSSSF (St Mirren 18-4-16, 65-63, 40). Fica o 2-2 (SCO1-007)",
+           "o Airdrieonians tem 2 jogos em 07/03/1925 (com o Hearts e com o St Mirren): o ogol e o fitbastats dão a mesma data (SCO1-002)"],
+    1890: ["Abercorn x Cowlairs e Cambuslang x Abercorn sem data: o ogol não tem o dia, e o fitbastats não tem página "
+           "desses clubes (SCO1-001)"],
+    1916: ["o Clyde tem 2 jogos em 14/04/1917 (com o St Mirren e com o Third Lanark), como nos anos da guerra: o ogol e o fitbastats dão a mesma data (SCO1-002)"],
+    1923: ["o Ayr United e o Falkirk têm 2 jogos cada em 05/04/1924 (Ayr x Falkirk; Celtic x Ayr; Hearts x Falkirk): "
+           "o ogol e o fitbastats dão a mesma data (SCO1-002)"],
+    1938: ["St Johnstone x Queen of the South (25/01/1939): 3-1 no ogol e na tabela da Wikipédia; 3-0 no fitbastats e na "
+           "tabela da RSSSF (QoS 69-64). Fica o 3-1 (SCO1-007)"],
+    1915: ["um jogo da temporada não foi disputado (379 de 380); as tabelas da RSSSF e da Wikipédia fecham com os 379",
+           "o Celtic e o Motherwell têm 2 jogos em 15/04/1916 (Celtic x Raith Rovers, Motherwell x Ayr United e Motherwell "
+           "x Celtic): é real, o Celtic jogou duas vezes no dia (revisão de 03/12, SCO1-002)"],
     1988: ["a caixa de resumo da Wikipédia não lista rebaixados; o Hamilton Academical, último, não está em 1989/90"],
     1989: ["a caixa de resumo da Wikipédia não lista rebaixados; o Dundee, último, não está em 1990/91"],
     1995: ["o Partick Thistle perdeu o play-off de rebaixamento e caiu; a caixa da Wikipédia lista só o Falkirk"],
@@ -170,7 +196,83 @@ def carregar_base() -> dict[int, list[dict]]:
     for (a, m, v), (d, gm, gv, r, motivo) in ACRESCIMOS.items():
         base[a].append({"data": d, "m": m, "v": v, "nm": m, "nv": v, "gm": gm, "gv": gv, "rodada": r, "fase": "Liga",
                         "grupo": None, "fonte": "football-data", "acrescimo": motivo})
+    for a, jogos in base.items():
+        datas_fitba(a, jogos)
     return base
+
+
+# SCO1-002: data do ogol errada, com a data certa no fitbastats (e no transfermarkt, em 2007/08):
+# (ano, mandante, visitante, data do ogol) -> data
+DATAS_CORRIGE = {
+    (1891, "Dumbarton", "Clyde", "1891-11-15"): "1891-11-14", (1891, "Abercorn", "Clyde", "1891-12-15"): "1891-12-26",
+    (1891, "Clyde", "Cambuslang", "1891-12-15"): "1891-12-19", (1894, "Celtic", "Leith Athletic", "1894-08-25"): "1895-03-16",
+    (1976, "Hibernian", "Hearts", "1976-10-26"): "1976-10-30", (1977, "Rangers", "Hibernian", "1977-03-20"): "1977-08-20",
+    (1979, "Partick Thistle", "Celtic", "1979-10-27"): "1979-10-06",
+    (1983, "Dundee", "Hearts", "1993-09-17"): "1983-09-17", (1983, "Hibernian", "St Mirren", "1993-09-17"): "1983-09-17",
+    (1983, "Rangers", "Aberdeen", "1993-09-17"): "1983-09-17",
+    (1983, "St Johnstone", "Dundee United", "1993-09-17"): "1983-09-17",
+    (1983, "Celtic", "Dundee United", "1984-04-12"): "1984-05-12", (1983, "Motherwell", "Hearts", "1984-04-12"): "1984-05-12",
+    (1983, "Dundee", "St Johnstone", "1984-04-12"): "1984-05-12", (1983, "Hibernian", "Rangers", "1984-04-12"): "1984-05-12",
+    (1983, "St Mirren", "Aberdeen", "1984-04-12"): "1984-05-12",
+    (2007, "St Mirren", "Rangers", "2007-08-11"): "2008-05-19",
+}
+# o mesmo, pelo código do jogo no ogol: jogos com o placar também errado no ogol (corrigido depois pela matriz), achados
+# no fitbastats pelo placar certo, num dia em que o clube tem outro jogo: dois Dundee United x Celtic em 14/10/1978 (o
+# outro, 2-1, foi em 11/04/1979); Renton 2-3 Dumbarton (07/11/1891); Clyde 2-1 Hamilton (16/11/1912)
+DATAS_CORRIGE_OGOL = {"5386029": "1979-04-11", "7444110": "1891-11-07", "2608897": "1912-11-16"}
+
+
+def fitba(a: int) -> dict[tuple, set[str]]:
+    """fitbastats (SCO1-001, SCO1-002): (mandante, visitante, gols, gols) -> datas, das páginas de resultados de cada
+    clube (o placar vem do lado do clube da página: "Away ... W 5-0" é 0-5 para o mandante)."""
+    arq = DADOS / "fitbastats" / f"sco1_{a}.json"
+    if not arq.exists():
+        return {}
+    res = defaultdict(set)
+    for x in json.loads(arq.read_text(encoding="utf-8")):
+        adv = clubes.esd(x["adversario"], a)
+        g = re.match(r"(\d+)-(\d+)", x["placar"])
+        if adv is None or not g or x["local"] not in ("Home", "Away") or "Cup" in x["competicao"]:   # sem a Copa da Liga
+            continue
+        g1, g2 = int(g.group(1)), int(g.group(2))
+        chave = (x["clube"], adv, g1, g2) if x["local"] == "Home" else (adv, x["clube"], g2, g1)
+        res[chave].add(x["data"])
+    return res
+
+
+def datas_fitba(a: int, jogos: list[dict]) -> None:
+    """Datas pelo fitbastats: a que o ogol não tem ("0000-00-00"), a do clube com 2 jogos no mesmo dia (quando a do
+    fitbastats desfaz o choque) e as de DATAS_CORRIGE."""
+    fb = fitba(a)
+    for j in jogos:
+        d = DATAS_CORRIGE_OGOL.get((j.get("ogol") or {}).get("id")) or DATAS_CORRIGE.get((a, j["m"], j["v"], j["data"]))
+        if d and d != j["data"]:
+            fonte = "transfermarkt" if a == 2007 else "fitbastats"
+            j["obs_data"], j["data"] = f"data do {fonte} (SCO1-002); o ogol dá {j['data']}", d
+            j["fonte_data"] = fonte
+    if not fb:
+        return
+    for j in jogos:
+        ds = fb.get((j["m"], j["v"], j["gm"], j["gv"]), set())
+        if j["data"] is None and len(ds) == 1:
+            j["data"] = next(iter(ds))
+            j["obs_data"], j["fonte_data"] = "data do fitbastats (o ogol não tem o dia; SCO1-001)", "fitbastats"
+    dia = Counter((c, j["data"]) for j in jogos if j["data"] for c in (j["m"], j["v"]))
+    for j in jogos:
+        if not j["data"] or max(dia[(j["m"], j["data"])], dia[(j["v"], j["data"])]) < 2:
+            continue
+        ds = fb.get((j["m"], j["v"], j["gm"], j["gv"]), set())
+        if len(ds) != 1 or j["data"] in ds:
+            continue
+        d = next(iter(ds))
+        if dia[(j["m"], d)] or dia[(j["v"], d)]:
+            continue
+        for c in (j["m"], j["v"]):
+            dia[(c, j["data"])] -= 1
+            dia[(c, d)] += 1
+        j["obs_data"], j["data"] = (f"data do fitbastats: o ogol dá {j['data']}, dia em que o clube tem outro jogo "
+                                    f"(SCO1-002)"), d
+        j["fonte_data"] = "fitbastats"
 
 
 def carregar_fd() -> dict[int, list]:
@@ -770,7 +872,7 @@ def main() -> None:
             for c in sorted(saem):
                 ocorr[a].append(f"{c} não está na temporada seguinte (não foi reeleito; ainda não havia rebaixamento)")
         else:
-            rebaixados = {c for c in saem if (a, c) not in NAO_REBAIXADOS}
+            rebaixados = {c for c in saem if (a, c) not in NAO_REBAIXADOS} | {c for (b_, c) in REBAIXADOS_EXTRA if b_ == a}
         for (b_, c), motivo in NAO_REBAIXADOS.items():
             if b_ == a:
                 ocorr[a].append(f"{c} não está na temporada seguinte, mas não foi rebaixado: {motivo}")
@@ -798,6 +900,7 @@ def main() -> None:
                 "observacao": ("título dividido (jogo de desempate 2-2)" if dividido and campeao_c else
                                "não foi reeleito para a temporada seguinte" if a in SEM_REBAIXAMENTO and c in saem else
                                NAO_REBAIXADOS[(a, c)] if (a, c) in NAO_REBAIXADOS else
+                               REBAIXADOS_EXTRA[(a, c)] if (a, c) in REBAIXADOS_EXTRA else
                                (w and next((notas_wiki.traduzir(x["hth"] or x["nota"]) for x in w["times"] if x["clube"] == c), None)) or None)})
 
         # ---- partidas, gols, cartões, estatísticas
@@ -819,6 +922,8 @@ def main() -> None:
             if e:
                 ids.append(f"espn:{e['id']}")
             fontes = [j["fonte"]] + (["football-data"] if x and j["fonte"] != "football-data" else []) + (["ESPN"] if e else [])
+            if j.get("fonte_data"):
+                fontes.append(f"{j['fonte_data']} (data)")
             obs = None
             if j.get("especial"):
                 obs = (f"vitória do {j[j['vencedor']]} dada fora de campo; o placar registrado ({j['campo']}) fica"
@@ -831,6 +936,8 @@ def main() -> None:
                 obs = f"placar corrigido: {j['corrigido']}"
             elif j.get("rodada_inferida"):
                 obs = "jogo da fase de grupos (depois da divisão); rodada pela ordem de jogos de cada clube"
+            if j.get("obs_data"):
+                obs = "; ".join(x_ for x_ in (obs, j["obs_data"]) if x_)
             tab["partidas"].append({
                 "id": pid, "temporada": T, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": j["data"],
                 "hora": hora, "mandante": clubes.exibicao(j["m"]), "visitante": clubes.exibicao(j["v"]),
@@ -990,7 +1097,9 @@ def relatorio(linhas, ocorr, tab, mapa_espn, criterios) -> None:
         "- engsoccerdata (GitHub jalapic/engsoccerdata, licença GPL >= 2): conferência de placar de 1994/95 a 2024/25;",
         "- football-data.co.uk: de 1994/95 em diante confere o placar; hora (2019/20+), árbitro e estatísticas por time;",
         "- ESPN (liga `sco.1`): hora, estádio, público, gols e cartões com minuto e jogador, nas temporadas que ela cobre;",
-        "- Wikipédia (en): tabela final de cada temporada (ordem oficial e punições) e lista oficial de rebaixados.", "",
+        "- Wikipédia (en): tabela final de cada temporada (ordem oficial e punições) e lista oficial de rebaixados;",
+        "- fitbastats.com (resultados de cada clube por temporada): data dos jogos que o ogol tem sem o dia (1890/91 e "
+        "1894/95) e dos jogos em que o ogol põe um clube em 2 jogos no mesmo dia (SCO1-001, SCO1-002).", "",
         "**Regras:** o placar é o do ogol; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols "
         "pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). O mesmo par se enfrenta 2, "
         "3 ou 4 vezes por temporada: as outras fontes são casadas pelo par e pela data mais próxima. Desde 2000/01 a liga se "

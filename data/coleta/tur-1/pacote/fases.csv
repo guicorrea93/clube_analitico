@@ -72,15 +72,15 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 2023/24,1,Liga,liga,,pontos_corridos,"pontos, confronto direto, saldo de gols, gols pró"
 2024/25,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
 2025/26,1,Liga,liga,,pontos_corridos,"pontos, confronto direto, saldo de gols, gols pró"
-1924 (Şampiyonası),1,First round,mata_mata,,jogo_unico,resultado
-1924 (Şampiyonası),2,First round · Resumed matches,mata_mata,,jogo_unico,resultado
+1924 (Şampiyonası),1,Primeira fase,mata_mata,,jogo_unico,resultado
+1924 (Şampiyonası),2,Primeira fase · jogos retomados,mata_mata,,jogo_unico,resultado
 1924 (Şampiyonası),3,Quartas de final,mata_mata,,jogo_unico,resultado
 1924 (Şampiyonası),4,Semifinal,mata_mata,,jogo_unico,resultado
 1924 (Şampiyonası),5,Disputa de 3º lugar,mata_mata,,jogo_unico,resultado
 1924 (Şampiyonası),6,Final,mata_mata,,jogo_unico,resultado
 1927 (Şampiyonası),1,Eliminatória prévia,mata_mata,,jogo_unico,resultado
-1927 (Şampiyonası),2,First round,mata_mata,,jogo_unico,resultado
-1927 (Şampiyonası),3,First round · Resumed match,mata_mata,,jogo_unico,resultado
+1927 (Şampiyonası),2,Primeira fase,mata_mata,,jogo_unico,resultado
+1927 (Şampiyonası),3,Primeira fase · jogos retomados,mata_mata,,jogo_unico,resultado
 1927 (Şampiyonası),4,Quartas de final,mata_mata,,jogo_unico,resultado
 1927 (Şampiyonası),5,Quartas de final · Desempate,mata_mata,,jogo_unico,resultado
 1927 (Şampiyonası),6,Semifinal,mata_mata,,jogo_unico,resultado
@@ -123,26 +123,26 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 1944 (Millî Küme),1,Liga,grupos,1,pontos_corridos,pontos
 1944 (Şampiyonası),1,Grupo final,grupos,1,pontos_corridos,pontos
 1945 (Millî Küme),1,Liga,grupos,1,pontos_corridos,pontos
-1945 (Şampiyonası),1,Qualification play-off · 1ª eliminatória,mata_mata,,jogo_unico,resultado
-1945 (Şampiyonası),2,Qualification play-off · Final,mata_mata,,jogo_unico,resultado
+1945 (Şampiyonası),1,Eliminatória · 1ª eliminatória,mata_mata,,jogo_unico,resultado
+1945 (Şampiyonası),2,Eliminatória · Final,mata_mata,,jogo_unico,resultado
 1945 (Şampiyonası),3,Grupo final,grupos,1,pontos_corridos,pontos
 1946 (Millî Küme),1,Liga,grupos,1,pontos_corridos,pontos
 1946 (Şampiyonası),1,Grupo final,grupos,1,pontos_corridos,pontos
 1947 (Millî Küme),1,Liga,grupos,1,pontos_corridos,pontos
 1947 (Şampiyonası),1,Grupo final,grupos,1,pontos_corridos,pontos
-1949 (Şampiyonası),1,Qualification play-off · First round,mata_mata,,jogo_unico,resultado
-1949 (Şampiyonası),2,Qualification play-off · Play-off final,mata_mata,,jogo_unico,resultado
+1949 (Şampiyonası),1,Eliminatória · Primeira fase,mata_mata,,jogo_unico,resultado
+1949 (Şampiyonası),2,Eliminatória · Final,mata_mata,,jogo_unico,resultado
 1949 (Şampiyonası),3,Grupo final,grupos,1,pontos_corridos,pontos
 1950 (Millî Küme),1,Liga,grupos,1,pontos_corridos,pontos
 1950 (Şampiyonası),1,Grupo final,grupos,1,pontos_corridos,pontos
-1951 (Şampiyonası),1,Qualification play-off · First round,mata_mata,,jogo_unico,resultado
-1951 (Şampiyonası),2,Qualification play-off · Semifinal,mata_mata,,jogo_unico,resultado
-1951 (Şampiyonası),3,Qualification play-off · Final,mata_mata,,jogo_unico,resultado
+1951 (Şampiyonası),1,Eliminatória · Primeira fase,mata_mata,,jogo_unico,resultado
+1951 (Şampiyonası),2,Eliminatória · Semifinal,mata_mata,,jogo_unico,resultado
+1951 (Şampiyonası),3,Eliminatória · Final,mata_mata,,jogo_unico,resultado
 1951 (Şampiyonası),4,Grupo final,grupos,1,pontos_corridos,pontos
 1956/57 (Federasyon Kupası),1,1ª eliminatória,grupos,2,jogo_unico,resultado
 1956/57 (Federasyon Kupası),2,2ª eliminatória,grupos,3,jogo_unico,resultado
 1956/57 (Federasyon Kupası),3,3ª eliminatória,grupos,3,jogo_unico,resultado
 1956/57 (Federasyon Kupası),4,Grupo final,grupos,1,pontos_corridos,pontos
-1957/58 (Federasyon Kupası),1,First round,grupos,2,jogo_unico,resultado
-1957/58 (Federasyon Kupası),2,Second round,grupos,3,jogo_unico,resultado
+1957/58 (Federasyon Kupası),1,Primeira fase,grupos,2,jogo_unico,resultado
+1957/58 (Federasyon Kupası),2,Segunda fase,grupos,3,jogo_unico,resultado
 1957/58 (Federasyon Kupası),3,Fase de grupos,grupos,2,jogo_unico,resultado

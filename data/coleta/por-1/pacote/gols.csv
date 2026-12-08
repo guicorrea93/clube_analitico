@@ -33,7 +33,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0014,Rio Ave,Armando,10,,normal,RSSSF
 1999-0015,Boavista,Emanuel,86,,normal,RSSSF
 1999-0017,União de Leiria,Derlei,67,,normal,RSSSF
-1999-0017,Estrela da Amadora,Gaucho,44,,normal,RSSSF
+1999-0017,Estrela da Amadora,Gaúcho,44,,normal,RSSSF
 1999-0018,Sporting,Ayew,53,,normal,RSSSF
 1999-0018,Sporting,Beto,79,,normal,RSSSF
 1999-0018,Vitória de Setúbal,Pedro Henriques,34,,normal,RSSSF
@@ -72,8 +72,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0029,Belenenses,Jose Carlos,84,,normal,RSSSF
 1999-0029,Belenenses,Seba,43,,normal,RSSSF
 1999-0029,Belenenses,Cabral,71,,normal,RSSSF
-1999-0029,Alverca,Caju,35,,normal,RSSSF
-1999-0029,Alverca,Caju,83,,normal,RSSSF
+1999-0029,Alverca,Cajú,35,,normal,RSSSF
+1999-0029,Alverca,Cajú,83,,normal,RSSSF
 1999-0030,Campomaiorense,Welington,49,,normal,ogol (ficha 736703)
 1999-0030,Campomaiorense,Rogério Matias,90,,normal,ogol (ficha 736703)
 1999-0030,Braga,Pedro Lavoura,5,,normal,ogol (ficha 736703)
@@ -83,6 +83,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0031,Marítimo,Sumudica,29,,normal,RSSSF
 1999-0031,Marítimo,Toedtli,56,,normal,RSSSF
 1999-0031,Marítimo,Jakanovic,90,,normal,RSSSF
+1999-0032,Salgueiros,Renato,33,,penalti,transfermarkt (ficha 2854893)
+1999-0032,Salgueiros,Manuel Ramos,88,,normal,transfermarkt (ficha 2854893)
 1999-0034,Vitória de Guimarães,Meira,50,,normal,RSSSF
 1999-0035,Benfica,Kandaurov,2,,penalti,RSSSF
 1999-0035,Benfica,Maniche,34,,normal,RSSSF
@@ -119,12 +121,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0053,Sporting,Alberto Acosta,86,,penalti,RSSSF
 1999-0054,Santa Clara,Clayton Cruz,3,,penalti,RSSSF
 1999-0054,Santa Clara,Clayton Cruz,7,,normal,RSSSF
-1999-0054,Vitória de Setúbal,Helio Sousa,44,,normal,RSSSF
+1999-0054,Vitória de Setúbal,Hélio Sousa,44,,normal,RSSSF
 1999-0055,Marítimo,Mariano Toedtli,15,,normal,RSSSF
 1999-0055,Marítimo,Mariano Toedtli,46,,normal,RSSSF
 1999-0056,Porto,Fuks Argel,44,,normal,RSSSF
 1999-0056,Porto,Nuno Capucho,44,,normal,RSSSF
-1999-0056,Porto,Mario Jardel,75,,penalti,RSSSF
+1999-0056,Porto,Mário Jardel,75,,penalti,RSSSF
 1999-0056,Porto,Deco Sousa,90,,normal,RSSSF
 1999-0056,União de Leiria,Rubens Junior,40,,contra,RSSSF
 1999-0056,União de Leiria,Emmanuel Duah,70,,normal,RSSSF
@@ -148,7 +150,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0062,Santa Clara,Bruno Patacas,30,,normal,RSSSF
 1999-0062,Santa Clara,Clayton Cruz,63,,normal,RSSSF
 1999-0063,Rio Ave,Chicabala Miranda,81,,normal,RSSSF
-1999-0063,Vitória de Setúbal,Helio Sousa,14,,normal,RSSSF
+1999-0063,Vitória de Setúbal,Hélio Sousa,14,,normal,RSSSF
 1999-0064,Vitória de Setúbal,Chiquinho Conde,12,,normal,RSSSF
 1999-0064,Farense,Everson,31,,normal,RSSSF
 1999-0065,Sporting,Ivaylo Iordanov,51,,normal,RSSSF
@@ -178,8 +180,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0074,Boavista,Jose Rogerio,48,,penalti,RSSSF
 1999-0074,Salgueiros,Edu Batista,62,,normal,RSSSF
 1999-0075,Porto,Carlos Chainho,5,,normal,RSSSF
-1999-0075,Porto,Mario Jardel,60,,normal,RSSSF
-1999-0075,Porto,Mario Jardel,90,,normal,RSSSF
+1999-0075,Porto,Mário Jardel,60,,normal,RSSSF
+1999-0075,Porto,Mário Jardel,90,,normal,RSSSF
 1999-0076,Alverca,Kikola Milinkovic,45,,penalti,RSSSF
 1999-0076,Alverca,Andersson Luiz,70,,normal,RSSSF
 1999-0076,Alverca,Andersson Luiz,74,,normal,RSSSF
@@ -189,7 +191,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0078,Marítimo,Mariano Toedtli,72,,normal,ogol (ficha 736655)
 1999-0078,Marítimo,Sumudica,83,,normal,ogol (ficha 736655)
 1999-0079,Gil Vicente,Petit Teixeira,15,,normal,RSSSF
-1999-0079,Gil Vicente,Sergio Lomba,46,,normal,RSSSF
+1999-0079,Gil Vicente,Sérgio Lomba,46,,normal,RSSSF
 1999-0079,Gil Vicente,Diocliciano Tavares,57,,normal,RSSSF
 1999-0079,Santa Clara,Clayton Cruz,84,,penalti,RSSSF
 1999-0080,Rio Ave,Peu Santos,52,,normal,RSSSF
@@ -214,11 +216,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0088,Braga,Toni Duarte,59,,normal,RSSSF
 1999-0089,Marítimo,Albertino Alves,21,,normal,RSSSF
 1999-0089,Marítimo,Rui Oscar,87,,normal,RSSSF
-1999-0089,Porto,Mario Jardel,54,,normal,RSSSF
+1999-0089,Porto,Mário Jardel,54,,normal,RSSSF
 1999-0090,Boavista,Whelliton Silva,75,,normal,RSSSF
 1999-0091,Boavista,Whelliton Silva,41,,penalti,RSSSF
 1999-0092,Porto,Nuno Capucho,4,,normal,RSSSF
-1999-0092,Porto,Mario Jardel,23,,normal,RSSSF
+1999-0092,Porto,Mário Jardel,23,,normal,RSSSF
 1999-0093,Santa Clara,George Paladini,89,,normal,RSSSF
 1999-0094,Sporting,Alberto Acosta,33,,normal,RSSSF
 1999-0095,Braga,Toni Duarte,57,,normal,RSSSF
@@ -233,13 +235,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0101,Sporting,Alberto Acosta,51,,normal,RSSSF
 1999-0101,Sporting,Alberto Acosta,59,,normal,RSSSF
 1999-0102,Gil Vicente,Guga Santos,55,,normal,RSSSF
-1999-0103,Porto,Mario Jardel,20,,normal,RSSSF
-1999-0103,Porto,Mario Jardel,56,,penalti,RSSSF
-1999-0103,Porto,Mario Jardel,60,,normal,RSSSF
-1999-0103,Porto,Ljubinko Drulovic,90,,normal,RSSSF
+1999-0103,Porto,Mário Jardel,20,,normal,RSSSF
+1999-0103,Porto,Mário Jardel,56,,penalti,RSSSF
+1999-0103,Porto,Mário Jardel,60,,normal,RSSSF
+1999-0103,Porto,Ljubinko Drulović,90,,normal,RSSSF
 1999-0104,Santa Clara,Clayton Cruz,74,,normal,RSSSF
 1999-0104,Braga,Odair Borges,35,,normal,RSSSF
-1999-0104,Braga,Elpidio Silva,81,,normal,RSSSF
+1999-0104,Braga,Elpídio Silva,81,,normal,RSSSF
 1999-0105,Vitória de Guimarães,Jairson Semedo,69,,normal,RSSSF
 1999-0105,Vitória de Guimarães,Brandao Dalsoto,86,,normal,RSSSF
 1999-0105,Rio Ave,Hugo Henrique,3,,normal,RSSSF
@@ -248,7 +250,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0107,Benfica,Maniche Ribeiro,70,,normal,RSSSF
 1999-0108,Boavista,Gilmar Estevan,20,,normal,RSSSF
 1999-0108,Boavista,Emanuel Braga,89,,normal,RSSSF
-1999-0109,Porto,Mario Jardel,63,,normal,RSSSF
+1999-0109,Porto,Mário Jardel,63,,normal,RSSSF
 1999-0110,Farense,Marinescu,56,,penalti,RSSSF
 1999-0112,Vitória de Guimarães,Brandao Dalsoto,90,,normal,RSSSF
 1999-0112,Sporting,Aldo Duscher,22,,normal,RSSSF
@@ -259,7 +261,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0114,Braga,Toni Duarte,3,,normal,RSSSF
 1999-0114,Braga,Odair Borges,70,,penalti,RSSSF
 1999-0114,Braga,Dibo,80,,normal,RSSSF
-1999-0115,Salgueiros,Basilio Almeida,78,,normal,RSSSF
+1999-0115,Salgueiros,Basílio Almeida,78,,normal,RSSSF
 1999-0116,Rio Ave,Peu Santos,22,,normal,RSSSF
 1999-0116,Rio Ave,Alercio Melo,28,,normal,RSSSF
 1999-0116,Rio Ave,Augusto Gama,81,,normal,RSSSF
@@ -289,9 +291,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0125,União de Leiria,Emmanuel Duah,26,,normal,RSSSF
 1999-0125,União de Leiria,Emmanuel Duah,83,,normal,RSSSF
 1999-0126,Vitória de Setúbal,Frechaut Ribeiro,79,,normal,RSSSF
-1999-0126,Porto,Mario Jardel,38,,normal,RSSSF
-1999-0126,Porto,Mario Jardel,59,,normal,RSSSF
-1999-0126,Porto,Mario Jardel,81,,penalti,RSSSF
+1999-0126,Porto,Mário Jardel,38,,normal,RSSSF
+1999-0126,Porto,Mário Jardel,59,,normal,RSSSF
+1999-0126,Porto,Mário Jardel,81,,penalti,RSSSF
 1999-0126,Porto,Rubens Junior,47,,normal,RSSSF
 1999-0127,Estrela da Amadora,Gaucho Gomes,89,,normal,RSSSF
 1999-0128,Sporting,Ayew Kwame,17,,normal,RSSSF
@@ -303,7 +305,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0129,Alverca,Milinkovic,55,,normal,RSSSF
 1999-0129,Alverca,Anderson,66,,normal,RSSSF
 1999-0129,Alverca,Capucho,76,,normal,RSSSF
-1999-0129,Alverca,Caju,81,,normal,RSSSF
+1999-0129,Alverca,Cajú,81,,normal,RSSSF
 1999-0129,Gil Vicente,Casquillah,65,,normal,RSSSF
 1999-0129,Gil Vicente,Guga,89,,normal,RSSSF
 1999-0130,Belenenses,Seba,18,,normal,RSSSF
@@ -314,22 +316,22 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0132,Rio Ave,Henrique,20,,normal,RSSSF
 1999-0132,Rio Ave,Coentrao,44,,normal,RSSSF
 1999-0132,Boavista,Whelliton,30,,normal,RSSSF
-1999-0133,União de Leiria,Leao,8,,contra,RSSSF
+1999-0133,União de Leiria,Leão,8,,contra,RSSSF
 1999-0133,Salgueiros,Basilio,40,,normal,RSSSF
 1999-0133,Salgueiros,Toni,64,,normal,RSSSF
 1999-0133,Salgueiros,Feher,68,,normal,RSSSF
 1999-0133,Salgueiros,Renato,74,,penalti,RSSSF
-1999-0134,Vitória de Guimarães,Brandao,40,,normal,RSSSF
+1999-0134,Vitória de Guimarães,Brandão,40,,normal,RSSSF
 1999-0134,Vitória de Guimarães,Riva,80,,normal,RSSSF
 1999-0134,Benfica,Nuno Gomes,5,,normal,RSSSF
 1999-0135,Porto,Jose Esquerdinha,7,,normal,RSSSF
-1999-0135,Porto,Mario Jardel,18,,normal,RSSSF
-1999-0135,Porto,Mario Jardel,42,,normal,RSSSF
-1999-0135,Porto,Mario Jardel,52,,normal,RSSSF
+1999-0135,Porto,Mário Jardel,18,,normal,RSSSF
+1999-0135,Porto,Mário Jardel,42,,normal,RSSSF
+1999-0135,Porto,Mário Jardel,52,,normal,RSSSF
 1999-0135,Porto,Nuno Capucho,36,,normal,RSSSF
 1999-0136,Vitória de Guimarães,Geraldo Junior,59,,normal,RSSSF
-1999-0137,Porto,Mario Jardel,80,,normal,RSSSF
-1999-0137,Porto,Mario Jardel,84,,normal,RSSSF
+1999-0137,Porto,Mário Jardel,80,,normal,RSSSF
+1999-0137,Porto,Mário Jardel,84,,normal,RSSSF
 1999-0138,Farense,Marinescu,24,,normal,RSSSF
 1999-0138,Farense,Carlos Costa,42,,normal,RSSSF
 1999-0138,Campomaiorense,Mickey Lopes,37,,normal,RSSSF
@@ -357,8 +359,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0152,Vitória de Guimarães,Fernando Meira,66,,normal,RSSSF
 1999-0152,Vitória de Guimarães,Brandao Dalsoto,69,,normal,RSSSF
 1999-0152,Santa Clara,George Paladini,29,,normal,RSSSF
-1999-0153,Porto,Mario Jardel,16,,normal,RSSSF
-1999-0153,Porto,Mario Jardel,69,,penalti,RSSSF
+1999-0153,Porto,Mário Jardel,16,,normal,RSSSF
+1999-0153,Porto,Mário Jardel,69,,penalti,RSSSF
 1999-0154,Belenenses,Joao Tuck,66,,penalti,RSSSF
 1999-0154,Estrela da Amadora,Gaucho Gomes,71,,normal,RSSSF
 1999-0155,Benfica,Nuno Gomes,66,,normal,RSSSF
@@ -373,9 +375,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0158,Vitória de Guimarães,Riva Silva,87,,normal,RSSSF
 1999-0159,Braga,Odair Borges,13,,normal,RSSSF
 1999-0159,Braga,Jose Barroso,82,,normal,RSSSF
-1999-0159,Braga,Tailson,85,,normal,RSSSF
+1999-0159,Braga,Taílson,85,,normal,RSSSF
 1999-0159,Alverca,Kikola Milinkovic,61,,penalti,RSSSF
-1999-0160,Salgueiros,Joao Pedro,77,,normal,RSSSF
+1999-0160,Salgueiros,João Pedro,77,,normal,RSSSF
 1999-0161,Porto,Alessandro Cambalhota,79,,normal,ogol (ficha 736570)
 1999-0162,União de Leiria,Leao Maia,2,,normal,RSSSF
 1999-0162,União de Leiria,Emmanuel Duah,57,,normal,RSSSF
@@ -393,7 +395,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0167,Belenenses,Rui Pataca,31,,normal,RSSSF
 1999-0168,Rio Ave,Artur Vicente,1,,normal,RSSSF
 1999-0168,Rio Ave,Jorge Casquilha,38,,normal,RSSSF
-1999-0169,Salgueiros,Basilio Almeida,17,,normal,RSSSF
+1999-0169,Salgueiros,Basílio Almeida,17,,normal,RSSSF
 1999-0169,Benfica,Karel Poborsky,64,,normal,RSSSF
 1999-0169,Benfica,Nuno Gomes,81,,normal,RSSSF
 1999-0171,Vitória de Setúbal,Maki,33,,normal,ogol (ficha 736560)
@@ -404,7 +406,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0173,Marítimo,Predrag Jokanovic,27,,penalti,RSSSF
 1999-0174,Porto,Nuno Capucho,26,,normal,RSSSF
 1999-0174,Porto,Carlos Chainho,55,,normal,RSSSF
-1999-0174,Porto,Mario Jardel,90,,normal,RSSSF
+1999-0174,Porto,Mário Jardel,90,,normal,RSSSF
 1999-0175,Sporting,Alberto Acosta,10,,normal,RSSSF
 1999-0175,Sporting,Alberto Acosta,74,,normal,RSSSF
 1999-0175,Sporting,Beto Severo,59,,normal,RSSSF
@@ -421,10 +423,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0184,Braga,Jose Tailson,22,,normal,RSSSF
 1999-0184,Braga,Odair Borges,58,,normal,RSSSF
 1999-0184,Braga,Luis Filipe,53,,normal,RSSSF
-1999-0184,Braga,Elpidio Silva,89,,normal,RSSSF
+1999-0184,Braga,Elpídio Silva,89,,normal,RSSSF
 1999-0184,Campomaiorense,Beke Santos,33,,normal,RSSSF
 1999-0186,Farense,Marinescu,18,,penalti,RSSSF
 1999-0187,Gil Vicente,Jorge Casquilha,23,,normal,RSSSF
+1999-0188,Rio Ave,Hugo Henrique,13,,normal,ogol (ficha 736543)
+1999-0188,Rio Ave,Hugo Henrique,54,,normal,ogol (ficha 736543)
+1999-0188,Porto,Domingos Paciência,82,,normal,ogol (ficha 736543)
+1999-0188,Porto,Domingos Paciência,90,,normal,ogol (ficha 736543)
 1999-0189,Vitória de Setúbal,Chiquinho Conde,84,,normal,RSSSF
 1999-0189,Benfica,Karel Poborsky,36,,normal,RSSSF
 1999-0189,Benfica,Maniche Ribeiro,86,,normal,RSSSF
@@ -445,8 +451,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0194,Farense,Hassan,8,,normal,RSSSF
 1999-0195,Marítimo,Toedtli,41,,normal,RSSSF
 1999-0195,Marítimo,Jorge Soares,87,,normal,RSSSF
-1999-0195,Estrela da Amadora,Gaucho,16,,normal,RSSSF
-1999-0195,Estrela da Amadora,Gaucho,23,,normal,RSSSF
+1999-0195,Estrela da Amadora,Gaúcho,16,,normal,RSSSF
+1999-0195,Estrela da Amadora,Gaúcho,23,,normal,RSSSF
 1999-0196,Salgueiros,Carlos Ferreira,77,,normal,RSSSF
 1999-0197,União de Leiria,Dinda,12,,normal,RSSSF
 1999-0197,União de Leiria,Derley,65,,normal,RSSSF
@@ -492,6 +498,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0212,Alverca,Hugo Costa,60,,normal,RSSSF
 1999-0213,Porto,Domingos,69,,normal,RSSSF
 1999-0214,Vitória de Guimarães,Brandão,78,,normal,RSSSF
+1999-0215,Vitória de Setúbal,Chiquinho Conde,17,,penalti,transfermarkt (ficha 2855075)
+1999-0215,Vitória de Setúbal,Chiquinho Conde,33,,normal,transfermarkt (ficha 2855075)
 1999-0216,Belenenses,Franklim,32,,normal,RSSSF
 1999-0216,Belenenses,Filgueira,67,,normal,RSSSF
 1999-0216,Campomaiorense,Constantino,5,,normal,RSSSF
@@ -499,7 +507,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0217,Sporting,Ayew Kwame,75,,normal,RSSSF
 1999-0217,Sporting,Cesar Prates,90,,normal,RSSSF
 1999-0218,Porto,Domingos Oliveira,57,,normal,RSSSF
-1999-0218,Porto,Mario Jardel,77,,normal,RSSSF
+1999-0218,Porto,Mário Jardel,77,,normal,RSSSF
 1999-0218,Vitória de Guimarães,Edmilson de Lucena,90,,normal,RSSSF
 1999-0219,Alverca,Kikola Milinkovic,5,,normal,RSSSF
 1999-0219,Marítimo,Carlos Mariano,90,,normal,RSSSF
@@ -517,7 +525,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0227,Boavista,Whelliton Silva,3,,normal,RSSSF
 1999-0227,Boavista,Whelliton Silva,90,,normal,RSSSF
 1999-0227,Boavista,Andre Macanga,65,,contra,RSSSF
-1999-0228,Sporting,Andre Cruz,17,,normal,RSSSF
+1999-0228,Sporting,André Cruz,17,,normal,RSSSF
 1999-0228,Sporting,Alberto Acosta,37,,normal,RSSSF
 1999-0229,Benfica,Sabry,4,,normal,RSSSF
 1999-0229,Benfica,Uribe,15,,penalti,RSSSF
@@ -544,8 +552,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0237,Braga,Odair,87,,normal,ogol (ficha 736494)
 1999-0237,Benfica,Abdel Sabry,45,,penalti,ogol (ficha 736494)
 1999-0237,Benfica,Nuno Gomes,53,,normal,ogol (ficha 736494)
-1999-0238,Porto,Mario Jardel,24,,normal,RSSSF
-1999-0238,Porto,Mario Jardel,44,,normal,RSSSF
+1999-0238,Porto,Mário Jardel,24,,normal,RSSSF
+1999-0238,Porto,Mário Jardel,44,,normal,RSSSF
 1999-0238,Porto,Nuno Capucho,57,,normal,RSSSF
 1999-0238,Marítimo,Ilian Iliev,11,,normal,RSSSF
 1999-0238,Marítimo,Toedtli Ramon,34,,normal,RSSSF
@@ -559,7 +567,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0242,Gil Vicente,Diocliciano Tavares,42,,normal,RSSSF
 1999-0242,Gil Vicente,Carlitos Cunha,90,,penalti,RSSSF
 1999-0244,Vitória de Setúbal,Jose Mamede,3,,normal,RSSSF
-1999-0244,Vitória de Setúbal,Helio Sousa,89,,penalti,RSSSF
+1999-0244,Vitória de Setúbal,Hélio Sousa,89,,penalti,RSSSF
 1999-0244,Boavista,Demetrios Montanini,82,,normal,RSSSF
 1999-0245,Benfica,Abdelsatar Sabry,68,,normal,RSSSF
 1999-0246,Santa Clara,Ricardo Sousa,30,,normal,RSSSF
@@ -571,7 +579,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0246,Alverca,Duda,90,,normal,RSSSF
 1999-0247,Estrela da Amadora,Raul Oliveira,77,,normal,RSSSF
 1999-0248,Marítimo,Ilia Iliev,72,,normal,RSSSF
-1999-0249,Salgueiros,Basilio Almeida,40,,normal,RSSSF
+1999-0249,Salgueiros,Basílio Almeida,40,,normal,RSSSF
 1999-0249,Braga,Jose Barroso,40,,normal,RSSSF
 1999-0250,Sporting,Alberto Acosta,56,,normal,RSSSF
 1999-0251,União de Leiria,Paulo Duarte,14,,normal,ogol (ficha 736480)
@@ -591,24 +599,24 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0256,Vitória de Setúbal,Maki,36,,normal,RSSSF
 1999-0257,Belenenses,Doda,38,,normal,RSSSF
 1999-0257,Marítimo,Pinto,69,,normal,RSSSF
-1999-0258,Braga,Tailson,40,,normal,RSSSF
+1999-0258,Braga,Taílson,40,,normal,RSSSF
 1999-0258,Braga,Odair,84,,normal,RSSSF
 1999-0258,Braga,Felipe,89,,normal,RSSSF
 1999-0258,Santa Clara,Sandro,43,,normal,RSSSF
 1999-0259,Gil Vicente,Lomba,60,,normal,RSSSF
 1999-0259,Gil Vicente,Tavares,77,,normal,RSSSF
-1999-0259,Estrela da Amadora,Gaucho,56,,normal,RSSSF
-1999-0259,Estrela da Amadora,Gaucho,62,,normal,RSSSF
+1999-0259,Estrela da Amadora,Gaúcho,56,,normal,RSSSF
+1999-0259,Estrela da Amadora,Gaúcho,62,,normal,RSSSF
 1999-0260,Porto,Rui Barros,26,,normal,RSSSF
 1999-0260,Porto,Jardel,74,,normal,RSSSF
 1999-0261,Boavista,Rogerio,22,,normal,RSSSF
 1999-0261,Boavista,Demitrious,89,,normal,RSSSF
-1999-0261,Farense,Ze-To,78,,normal,RSSSF
+1999-0261,Farense,Ze To,78,,normal,RSSSF
 1999-0262,Farense,Ze To,16,,normal,RSSSF
 1999-0262,Alverca,Ricardo Ramires,60,,normal,RSSSF
 1999-0262,Alverca,Duda,90,,normal,RSSSF
 1999-0263,Porto,Nuno Capucho,25,,normal,RSSSF
-1999-0263,Porto,Mario Jardel,61,,normal,RSSSF
+1999-0263,Porto,Mário Jardel,61,,normal,RSSSF
 1999-0264,Benfica,Joao Tomas,65,,normal,RSSSF
 1999-0264,Benfica,Maniche Ribeiro,68,,normal,RSSSF
 1999-0264,Belenenses,Fernando Mendes,22,,normal,RSSSF
@@ -618,8 +626,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0265,Gil Vicente,Petit Teixeira,20,,normal,RSSSF
 1999-0265,Gil Vicente,Fangueiro Soares,54,,normal,RSSSF
 1999-0265,Gil Vicente,Fangueiro Soares,81,,normal,RSSSF
-1999-0267,Salgueiros,Miki Feher,14,,normal,RSSSF
-1999-0267,Salgueiros,Joao Pedro,74,,normal,RSSSF
+1999-0267,Salgueiros,Miki Fehér,14,,normal,RSSSF
+1999-0267,Salgueiros,João Pedro,74,,normal,RSSSF
 1999-0267,Campomaiorense,Mickey Lopes,81,,normal,RSSSF
 1999-0268,Sporting,Alberto Acosta,11,,normal,RSSSF
 1999-0269,Braga,Odair Borges,19,,normal,RSSSF
@@ -636,24 +644,24 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0273,Estrela da Amadora,Jose Gilberto,60,,normal,RSSSF
 1999-0274,Belenenses,Seba Fernandes,52,,normal,RSSSF
 1999-0274,Belenenses,Luis Nunes,90,,normal,RSSSF
-1999-0274,Salgueiros,Miki Feher,85,,normal,RSSSF
+1999-0274,Salgueiros,Miki Fehér,85,,normal,RSSSF
 1999-0275,Boavista,Ewin Sanchez,38,,normal,RSSSF
 1999-0275,Boavista,Ewin Sanchez,87,,normal,RSSSF
 1999-0276,Braga,Jose Tailson,57,,normal,RSSSF
 1999-0277,Campomaiorense,Constantino,55,,normal,RSSSF
 1999-0278,Porto,Domingos Oliveira,1,,normal,RSSSF
-1999-0278,Porto,Mario Jardel,42,,normal,RSSSF
-1999-0278,Porto,Mario Jardel,51,,penalti,RSSSF
-1999-0278,Porto,Mario Jardel,86,,normal,RSSSF
+1999-0278,Porto,Mário Jardel,42,,normal,RSSSF
+1999-0278,Porto,Mário Jardel,51,,penalti,RSSSF
+1999-0278,Porto,Mário Jardel,86,,normal,RSSSF
 1999-0278,Vitória de Setúbal,Albert Mayong,55,,normal,RSSSF
-1999-0279,Vitória de Guimarães,Brandao,79,,normal,RSSSF
+1999-0279,Vitória de Guimarães,Brandão,79,,normal,RSSSF
 1999-0279,Marítimo,Iliev,2,,normal,RSSSF
 1999-0279,Marítimo,Lino,38,,normal,RSSSF
 1999-0279,Marítimo,Jorge,90,,normal,RSSSF
 1999-0280,Estrela da Amadora,Jose Leal,47,,normal,RSSSF
 1999-0280,Estrela da Amadora,Gilberto Ribeiro,50,,normal,RSSSF
 1999-0280,Estrela da Amadora,Raul Oliveira,88,,normal,RSSSF
-1999-0280,Braga,Elpidio Silva,4,,normal,RSSSF
+1999-0280,Braga,Elpídio Silva,4,,normal,RSSSF
 1999-0280,Braga,Pedro Lavoura,7,,normal,RSSSF
 1999-0280,Braga,Artur Jorge,62,,normal,RSSSF
 1999-0281,Boavista,Rogerio Fernandes,45,,normal,RSSSF
@@ -661,8 +669,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0282,Farense,Lucian Marinescu,5,,normal,RSSSF
 1999-0282,Farense,Lucian Marinescu,44,,normal,RSSSF
 1999-0282,Farense,Everson,84,,normal,RSSSF
-1999-0282,Porto,Mario Jardel,16,,normal,RSSSF
-1999-0282,Porto,Mario Jardel,26,,penalti,RSSSF
+1999-0282,Porto,Mário Jardel,16,,normal,RSSSF
+1999-0282,Porto,Mário Jardel,26,,penalti,RSSSF
 1999-0282,Porto,Ljubimko Drulovic,33,,normal,RSSSF
 1999-0283,Benfica,Karel Poborsky,6,,normal,RSSSF
 1999-0283,Benfica,Joao Pinto,37,,normal,RSSSF
@@ -681,7 +689,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0288,Campomaiorense,Hugo Cunha,15,,normal,RSSSF
 1999-0288,Campomaiorense,Paulo Poejo,29,,normal,RSSSF
 1999-0289,Vitória de Guimarães,Feijao,18,,normal,RSSSF
-1999-0289,Vitória de Guimarães,Brandao,86,,normal,RSSSF
+1999-0289,Vitória de Guimarães,Brandão,86,,normal,RSSSF
 1999-0289,Salgueiros,Ramos,68,,normal,RSSSF
 1999-0289,Salgueiros,Ramos,78,,normal,RSSSF
 1999-0290,Vitória de Setúbal,Carvalho,58,,normal,RSSSF
@@ -697,13 +705,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0295,Rio Ave,Gama,82,,normal,RSSSF
 1999-0296,Porto,Jardel,39,,normal,RSSSF
 1999-0296,Porto,Rebelo,70,,contra,RSSSF
-1999-0296,Estrela da Amadora,Gaucho,88,,normal,RSSSF
+1999-0296,Estrela da Amadora,Gaúcho,88,,normal,RSSSF
 1999-0297,União de Leiria,Derlei,16,,normal,RSSSF
 1999-0297,União de Leiria,Derlei,45,,normal,RSSSF
 1999-0297,União de Leiria,Dinda,41,,normal,RSSSF
 1999-0297,Santa Clara,Figueiredo,21,,penalti,RSSSF
 1999-0297,Santa Clara,Gamboa,46,,normal,RSSSF
-1999-0298,Benfica,Sergio Nunes,14,,normal,RSSSF
+1999-0298,Benfica,Sérgio Nunes,14,,normal,RSSSF
 1999-0298,Benfica,Sergiy Kandaurov,25,,normal,RSSSF
 1999-0298,Marítimo,Oliveira Pinto,77,,normal,RSSSF
 1999-0299,Boavista,Demetrios Montaninio,6,,normal,RSSSF
@@ -716,13 +724,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0301,Farense,Marco Nuno,61,,normal,RSSSF
 1999-0301,Farense,Nader Hassan,66,,normal,RSSSF
 1999-0301,Belenenses,Jose Carlos,59,,normal,RSSSF
-1999-0302,Gil Vicente,Jose Lemos,42,,normal,RSSSF
+1999-0302,Gil Vicente,José Lemos,42,,normal,RSSSF
 1999-0302,Gil Vicente,Carlitos Cunha,71,,normal,RSSSF
-1999-0302,Porto,Ljubinko Drulovic,63,,normal,RSSSF
+1999-0302,Porto,Ljubinko Drulović,63,,normal,RSSSF
 1999-0303,Rio Ave,Augusto Gama,59,,normal,RSSSF
 1999-0303,Rio Ave,Sergio China,68,,normal,RSSSF
-1999-0304,Sporting,Andre Cruz,48,,normal,RSSSF
-1999-0304,Sporting,Andre Cruz,89,,normal,RSSSF
+1999-0304,Sporting,André Cruz,48,,normal,RSSSF
+1999-0304,Sporting,André Cruz,89,,normal,RSSSF
 1999-0304,Sporting,Ayew Kwame,53,,normal,RSSSF
 1999-0304,Sporting,Aldo Duscher,76,,normal,RSSSF
 1999-0305,Santa Clara,Dimitry Prokopenko,61,,normal,RSSSF
@@ -732,27 +740,27 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0305,Vitória de Guimarães,Riva Silva,82,,penalti,RSSSF
 2000-0001,Beira-Mar,Oscar Morais,89,,penalti,RSSSF
 2000-0001,Beira-Mar,Ricardo Sousa,90,,normal,RSSSF
-2000-0001,Boavista,Elpidio Silva,39,,normal,RSSSF
+2000-0001,Boavista,Elpídio Silva,39,,normal,RSSSF
 2000-0001,Boavista,Jose Rogerio,55,,normal,RSSSF
 2000-0001,Boavista,Carlos Duda,58,,normal,RSSSF
 2000-0001,Boavista,Carlos Duda,78,,normal,RSSSF
-2000-0002,Braga,Miki Feher,70,,normal,RSSSF
+2000-0002,Braga,Miki Fehér,70,,normal,RSSSF
 2000-0003,Porto,Dmitri Alenitchev,22,,normal,RSSSF
 2000-0003,Porto,Jorge Costa,43,,normal,RSSSF
 2000-0005,Belenenses,Pedro Henriques,36,,normal,RSSSF
 2000-0006,Gil Vicente,Vitor Vieira,62,,normal,RSSSF
 2000-0006,Campomaiorense,Jorginho Santos,29,,normal,RSSSF
-2000-0007,Salgueiros,Joao Pedro,17,,normal,RSSSF
-2000-0008,Sporting,Joao Pinto,46,,normal,RSSSF
+2000-0007,Salgueiros,João Pedro,17,,normal,RSSSF
+2000-0008,Sporting,João Pinto,46,,normal,RSSSF
 2000-0009,União de Leiria,Jailton Dinda,19,,normal,RSSSF
 2000-0009,União de Leiria,Paulo Alves,87,,normal,RSSSF
 2000-0010,Braga,Mike Feher,72,,normal,RSSSF
 2000-0011,Campomaiorense,Jose Laelson,52,,normal,RSSSF
 2000-0011,Campomaiorense,Detinho Santos,63,,normal,RSSSF
 2000-0011,Salgueiros,Luis Pedrosa,2,,normal,RSSSF
-2000-0011,Salgueiros,Joao Pedro,10,,normal,RSSSF
-2000-0011,Salgueiros,Joao Pedro,27,,normal,RSSSF
-2000-0012,Vitória de Guimarães,Sergio Junior,79,,normal,RSSSF
+2000-0011,Salgueiros,João Pedro,10,,normal,RSSSF
+2000-0011,Salgueiros,João Pedro,27,,normal,RSSSF
+2000-0012,Vitória de Guimarães,Sérgio Júnior,79,,normal,RSSSF
 2000-0012,Sporting,Alberto Acosta,11,,normal,RSSSF
 2000-0012,Sporting,Alberto Acosta,24,,penalti,RSSSF
 2000-0012,Sporting,Alberto Acosta,44,,normal,RSSSF
@@ -768,7 +776,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0015,Farense,Pablo Zegarra,90,,normal,RSSSF
 2000-0016,Paços de Ferreira,Rafael Dias,3,,normal,RSSSF
 2000-0016,Paços de Ferreira,Alfredo Boia,58,,normal,RSSSF
-2000-0017,Boavista,Erwin Sanchez,50,,normal,RSSSF
+2000-0017,Boavista,Erwin Sánchez,50,,normal,RSSSF
 2000-0017,Boavista,Rui Oscar,58,,normal,RSSSF
 2000-0017,Boavista,Whelliton Silva,62,,normal,RSSSF
 2000-0017,Boavista,Renato Assuncao,62,,contra,RSSSF
@@ -823,14 +831,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0035,Braga,Miklos Feher,55,,normal,RSSSF
 2000-0036,Porto,Jesus Pena,22,,normal,RSSSF
 2000-0036,Porto,Jesus Pena,50,,normal,RSSSF
-2000-0036,Porto,Ljubinko Drulovic,36,,normal,RSSSF
+2000-0036,Porto,Ljubinko Drulović,36,,normal,RSSSF
 2000-0036,Porto,Juan Pizzi,89,,normal,RSSSF
 2000-0036,Porto,Juan Pizzi,90,,normal,RSSSF
 2000-0037,Salgueiros,Luis Pedrosa,37,,penalti,RSSSF
 2000-0037,Salgueiros,Luis Pedrosa,85,,normal,RSSSF
 2000-0037,Vitória de Guimarães,Carlos Lima,90,,normal,RSSSF
 2000-0038,Boavista,Duda,2,,normal,ogol (ficha 16829)
-2000-0039,Sporting,Sa Pinto,63,,normal,RSSSF
+2000-0039,Sporting,Sá Pinto,63,,normal,RSSSF
 2000-0039,Sporting,Alberto Acosta,85,,penalti,RSSSF
 2000-0041,Braga,Riva Silva,25,,normal,RSSSF
 2000-0041,Alverca,Nelson Verissimo 879 Porto           1-0 Maritimo [Jesus Pena,26,,normal,RSSSF
@@ -855,7 +863,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0048,Campomaiorense,Caceres Canete,22,,normal,RSSSF
 2000-0048,União de Leiria,Derley Silva,15,,normal,RSSSF
 2000-0049,Marítimo,Marius Sumudica,36,,normal,RSSSF
-2000-0049,Marítimo,Paulo Sergio,86,,normal,RSSSF
+2000-0049,Marítimo,Paulo Sérgio,86,,normal,RSSSF
 2000-0049,Beira-Mar,Marcelo Passos,85,,normal,RSSSF
 2000-0050,Paços de Ferreira,Rafael Dias,27,,normal,RSSSF
 2000-0050,Paços de Ferreira,Paulo Vida,38,,normal,RSSSF
@@ -866,7 +874,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0051,Sporting,Alberto Acosta,90,,normal,RSSSF
 2000-0052,Belenenses,Marcao Nangi,38,,normal,RSSSF
 2000-0052,Belenenses,Bezerra Verona,56,,normal,RSSSF
-2000-0052,Boavista,Erwin Sanchez,26,,normal,RSSSF
+2000-0052,Boavista,Erwin Sánchez,26,,normal,RSSSF
 2000-0052,Boavista,Erivan Lima,40,,normal,RSSSF
 2000-0053,Benfica,Joao Tomas,63,,normal,RSSSF
 2000-0053,Benfica,Pierre van Hooijdonk,78,,normal,RSSSF
@@ -874,8 +882,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0053,Braga,Artur Jorge,90,,normal,RSSSF
 2000-0054,Farense,Fernando Rios,90,,normal,RSSSF
 2000-0054,Porto,Jesus Pena,5,,normal,RSSSF
-2000-0054,Porto,Candido Costa,55,,normal,RSSSF
-2000-0054,Porto,Ljubinko Drulovic,90,,normal,RSSSF
+2000-0054,Porto,Cândido Costa,55,,normal,RSSSF
+2000-0054,Porto,Ljubinko Drulović,90,,normal,RSSSF
 2000-0055,Boavista,Jose Rogerio,47,,normal,RSSSF
 2000-0056,Braga,Barroso,11,,penalti,ogol (ficha 16888)
 2000-0056,Braga,Miki Fehér,67,,normal,ogol (ficha 16888)
@@ -886,7 +894,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0057,Desportivo das Aves,Andre Cruz,51,,contra,RSSSF
 2000-0057,Sporting,Dimas Teixeira,18,,normal,RSSSF
 2000-0057,Sporting,Dimas Teixeira,50,,normal,RSSSF
-2000-0057,Sporting,Sa Pinto,55,,normal,RSSSF
+2000-0057,Sporting,Sá Pinto,55,,normal,RSSSF
 2000-0057,Sporting,Alberto Acosta,65,,penalti,RSSSF
 2000-0058,União de Leiria,Emmanuel Duah,55,,normal,RSSSF
 2000-0059,Farense,Carlos Fernandes,22,,normal,RSSSF
@@ -914,7 +922,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0068,Braga,Edmilson Lucena,60,,normal,RSSSF
 2000-0069,Farense,Marco Nuno,54,,normal,RSSSF
 2000-0069,União de Leiria,Derley Silva,79,,normal,RSSSF
-2000-0070,Salgueiros,Basilio Almeida,23,,normal,RSSSF
+2000-0070,Salgueiros,Basílio Almeida,23,,normal,RSSSF
 2000-0070,Salgueiros,Ivan Litera,60,,normal,RSSSF
 2000-0071,Marítimo,Musa Shannon,68,,normal,RSSSF
 2000-0071,Marítimo,Frederico Lagorio,86,,normal,RSSSF
@@ -932,8 +940,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0079,União de Leiria,Derley Silva,78,,normal,RSSSF
 2000-0079,Vitória de Guimarães,Carlos Lima,43,,penalti,RSSSF
 2000-0080,Boavista,Duda Ventura,16,,normal,RSSSF
-2000-0080,Boavista,Erwin Sanchez,64,,normal,RSSSF
-2000-0080,Boavista,Elpidio Silva,87,,normal,RSSSF
+2000-0080,Boavista,Erwin Sánchez,64,,normal,RSSSF
+2000-0080,Boavista,Elpídio Silva,87,,normal,RSSSF
 2000-0080,Marítimo,Carlos Mariano,9,,normal,RSSSF
 2000-0081,Porto,Deco Sousa,33,,normal,RSSSF
 2000-0081,Porto,Deco Sousa,39,,normal,RSSSF
@@ -944,7 +952,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0082,Sporting,Luis Bilro,1,,contra,RSSSF
 2000-0082,Sporting,Pedro Barbosa,22,,normal,RSSSF
 2000-0082,Sporting,Pedro Barbosa,43,,normal,RSSSF
-2000-0082,Sporting,Andre Cruz,89,,normal,RSSSF
+2000-0082,Sporting,André Cruz,89,,normal,RSSSF
 2000-0083,Farense,Hassan Nader,20,,normal,RSSSF
 2000-0083,Farense,Ivan Djurdjevic,22,,normal,RSSSF
 2000-0083,Boavista,Pedro Santos,9,,normal,RSSSF
@@ -967,13 +975,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0089,Salgueiros,Paquito Martins,13,,normal,RSSSF
 2000-0089,Salgueiros,Paquito Martins,76,,normal,RSSSF
 2000-0089,Desportivo das Aves,Quinzinho Silva,7,,normal,RSSSF
-2000-0090,Vitória de Guimarães,Sergio Junior,33,,normal,RSSSF
-2000-0090,Vitória de Guimarães,Sergio Junior,52,,normal,RSSSF
+2000-0090,Vitória de Guimarães,Sérgio Júnior,33,,normal,RSSSF
+2000-0090,Vitória de Guimarães,Sérgio Júnior,52,,normal,RSSSF
 2000-0090,Vitória de Guimarães,Congo,58,,normal,RSSSF
 2000-0090,Vitória de Guimarães,Congo,65,,normal,RSSSF
 2000-0091,Belenenses,Arlindo Cafu,77,,normal,RSSSF
 2000-0092,Estrela da Amadora,Djalma Santos,71,,normal,RSSSF
-2000-0092,Sporting,Joao Pinto,39,,normal,RSSSF
+2000-0092,Sporting,João Pinto,39,,normal,RSSSF
 2000-0092,Sporting,Beto Severo,63,,normal,RSSSF
 2000-0093,Beira-Mar,Ricardo Sousa,74,,normal,RSSSF
 2000-0094,Benfica,Pierre van Hooijdonk,83,,penalti,RSSSF
@@ -987,10 +995,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0098,Porto,Nuno Capucho,10,,normal,RSSSF
 2000-0098,Porto,Jesus Pena,25,,normal,RSSSF
 2000-0098,Porto,Jesus Pena,55,,normal,RSSSF
-2000-0098,Porto,Ljubinko Drulovic,60,,normal,RSSSF
+2000-0098,Porto,Ljubinko Drulović,60,,normal,RSSSF
 2000-0098,Porto,Dmitri Alenitchev,65,,normal,RSSSF
-2000-0098,Salgueiros,Joao Pedro,54,,normal,RSSSF
-2000-0099,Boavista,Elpidio Silva,8,,normal,RSSSF
+2000-0098,Salgueiros,João Pedro,54,,normal,RSSSF
+2000-0099,Boavista,Elpídio Silva,8,,normal,RSSSF
 2000-0099,Boavista,Pedro Santos,25,,normal,RSSSF
 2000-0099,Boavista,Jorge Couto,31,,normal,RSSSF
 2000-0099,Boavista,Jorge Silva,83,,normal,RSSSF
@@ -1015,7 +1023,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0106,Marítimo,Ilian Iliev,24,,normal,RSSSF
 2000-0106,Paços de Ferreira,Rafael Dias,66,,normal,RSSSF
 2000-0107,Beira-Mar,Ricardo Sousa,78,,normal,RSSSF
-2000-0109,Belenenses,Marcao,44,,normal,RSSSF
+2000-0109,Belenenses,Marcão,44,,normal,RSSSF
 2000-0110,Beira-Mar,Rui Manuel,23,,normal,RSSSF
 2000-0111,Braga,Riva,18,,normal,RSSSF
 2000-0111,Braga,Jose Barroso,24,,normal,RSSSF
@@ -1040,11 +1048,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0116,Farense,Nader Hassan,60,,normal,RSSSF
 2000-0117,União de Leiria,Paulo Duarte,29,,normal,RSSSF
 2000-0117,União de Leiria,Derlei,79,,normal,RSSSF
-2000-0117,Salgueiros,Marco Claudio,7,,normal,RSSSF
+2000-0117,Salgueiros,Marco Cláudio,7,,normal,RSSSF
 2000-0118,Boavista,Whelliton Silva,13,,normal,RSSSF
 2000-0118,Boavista,Nuno Frechaut,90,,normal,RSSSF
 2000-0119,Sporting,Delfim Teixeira,51,,normal,RSSSF
-2000-0119,Sporting,Joao Pinto,77,,normal,RSSSF
+2000-0119,Sporting,João Pinto,77,,normal,RSSSF
 2000-0119,Belenenses,Nangi Marcao,90,,normal,RSSSF
 2000-0120,Paços de Ferreira,Everaldo Silva,84,,normal,RSSSF
 2000-0121,Alverca,Andre Macanga,44,,normal,RSSSF
@@ -1085,7 +1093,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0137,Porto,Antonio Folha,60,,normal,RSSSF
 2000-0137,Porto,Domingos Oliveira,73,,normal,RSSSF
 2000-0137,Estrela da Amadora,Gaucho Gomes,3,,normal,RSSSF
-2000-0138,Sporting,Andre Cruz,16,,normal,RSSSF
+2000-0138,Sporting,André Cruz,16,,normal,RSSSF
 2000-0138,Sporting,Rodrigo Fabri,38,,normal,RSSSF
 2000-0138,Campomaiorense,Miguel Vaz,89,,normal,RSSSF
 2000-0139,Beira-Mar,Jorge Gamboa,8,,normal,RSSSF
@@ -1096,12 +1104,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0140,Braga,Miklos Feher,54,,normal,RSSSF
 2000-0140,Braga,Riva Silva,79,,normal,RSSSF
 2000-0141,Desportivo das Aves,Abilio Novais,4,,normal,RSSSF
-2000-0141,Boavista,Erwin Sanchez,30,,normal,RSSSF
+2000-0141,Boavista,Erwin Sánchez,30,,normal,RSSSF
 2000-0141,Boavista,Armando Petit,48,,penalti,RSSSF
 2000-0142,Gil Vicente,Jorge Casquilha,33,,normal,RSSSF
 2000-0142,Gil Vicente,Jean Pierre,67,,normal,RSSSF
 2000-0142,Belenenses,Joao Brito,5,,normal,RSSSF
-2000-0143,Salgueiros,Basilio Almeida,54,,normal,RSSSF
+2000-0143,Salgueiros,Basílio Almeida,54,,normal,RSSSF
 2000-0143,Benfica,Carlos Marchena,60,,normal,RSSSF
 2000-0143,Benfica,Pierre van Hooijdonk,82,,normal,RSSSF
 2000-0144,Vitória de Guimarães,Manoel Filho,38,,penalti,RSSSF
@@ -1130,7 +1138,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0154,Estrela da Amadora,Daniel Kennedy,84,,penalti,RSSSF
 2000-0154,União de Leiria,Tiago Pereira,7,,normal,RSSSF
 2000-0154,União de Leiria,Derley Silva,82,,normal,RSSSF
-2000-0155,Boavista,Erwin Sanchez,64,,normal,RSSSF
+2000-0155,Boavista,Erwin Sánchez,64,,normal,RSSSF
 2000-0157,Belenenses,Marcao Nangi,5,,normal,RSSSF
 2000-0157,Belenenses,Marcao Nangi,79,,normal,RSSSF
 2000-0157,Belenenses,Luis Filgueira,15,,normal,RSSSF
@@ -1144,7 +1152,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0160,Farense,Marco Nuno,54,,normal,RSSSF
 2000-0160,Sporting,Pedro Barbosa,90,,normal,RSSSF
 2000-0161,Paços de Ferreira,Rafael Dias,1,,normal,RSSSF
-2000-0161,Salgueiros,Joao Pedro,20,,normal,RSSSF
+2000-0161,Salgueiros,João Pedro,20,,normal,RSSSF
 2000-0162,Marítimo,Quim Ferraz,43,,normal,RSSSF
 2000-0162,Marítimo,Ricardo Ramirez,56,,contra,RSSSF
 2000-0162,Alverca,Pedro Mantorras,84,,normal,RSSSF
@@ -1189,7 +1197,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0182,Alverca,Nikola Milinkovic,87,,normal,RSSSF
 2000-0182,Sporting,Robert Spehar,73,,normal,RSSSF
 2000-0183,Braga,Riva Silva,82,,normal,RSSSF
-2000-0184,Beira-Mar,Luis Manuel,60,,normal,RSSSF
+2000-0184,Beira-Mar,Luís Manuel,60,,normal,RSSSF
 2000-0185,Desportivo das Aves,Massoudu Naddah,37,,normal,RSSSF
 2000-0185,Marítimo,Marius Sumudica,4,,normal,RSSSF
 2000-0186,Gil Vicente,Abel Ferreira,41,,contra,RSSSF
@@ -1208,7 +1216,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0190,Estrela da Amadora,Renato,29,,normal,RSSSF
 2000-0191,Sporting,Cesar Prates,72,,normal,RSSSF
 2000-0191,Sporting,Alberto Acosta,81,,normal,RSSSF
-2000-0191,Sporting,Joao Pinto,87,,normal,RSSSF
+2000-0191,Sporting,João Pinto,87,,normal,RSSSF
 2000-0191,Gil Vicente,Andre Oliveira,85,,normal,RSSSF
 2000-0192,Alverca,Caju Neves,18,,normal,RSSSF
 2000-0192,Alverca,Ricardo Carvalho,22,,normal,RSSSF
@@ -1223,7 +1231,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0197,Salgueiros,João Pedro,88,,normal,ogol (ficha 17072)
 2000-0198,Boavista,Litos Magalhaes,5,,normal,RSSSF
 2000-0198,Boavista,Whelliton Silva,65,,normal,RSSSF
-2000-0199,Salgueiros,Basilio Almeida,15,,normal,RSSSF
+2000-0199,Salgueiros,Basílio Almeida,15,,normal,RSSSF
 2000-0199,Salgueiros,Luis Pedrosa,39,,normal,RSSSF
 2000-0199,Sporting,Edmilson Pimenta,4,,normal,RSSSF
 2000-0199,Sporting,Edmilson Pimenta,41,,normal,RSSSF
@@ -1234,7 +1242,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0200,Beira-Mar,Jorge Gamboa,56,,normal,RSSSF
 2000-0201,Braga,Luis Filipe,1,,normal,RSSSF
 2000-0201,Braga,Luis Filipe,84,,normal,RSSSF
-2000-0201,Braga,Ze Roberto,22,,normal,RSSSF
+2000-0201,Braga,Zé Roberto,22,,normal,RSSSF
 2000-0201,Benfica,Joao Tomas,9,,normal,RSSSF
 2000-0202,Vitória de Guimarães,Romano Sion,78,,normal,RSSSF
 2000-0202,Vitória de Guimarães,Fredrick Soderstrom,86,,normal,RSSSF
@@ -1268,17 +1276,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0212,Gil Vicente,Andre Oliveira,90,,normal,RSSSF
 2000-0212,Braga,Edmilson Lucena,43,,normal,RSSSF
 2000-0213,Marítimo,Ronaldo Marczinski,10,,normal,RSSSF
-2000-0213,Marítimo,Paulo Sergio,88,,normal,RSSSF
+2000-0213,Marítimo,Paulo Sérgio,88,,normal,RSSSF
 2000-0213,União de Leiria,Nuno Valente,26,,normal,RSSSF
 2000-0214,Sporting,Robert Spehar,22,,normal,RSSSF
 2000-0214,Sporting,Pedro Barbosa,72,,normal,RSSSF
 2000-0215,Vitória de Guimarães,Romano Sion,50,,normal,RSSSF
-2000-0215,Vitória de Guimarães,Rogerio Matias,68,,normal,RSSSF
+2000-0215,Vitória de Guimarães,Rogério Matias,68,,normal,RSSSF
 2000-0215,Porto,Rogerio Matias,18,,contra,RSSSF
 2000-0215,Porto,Jesus Pena,60,,normal,RSSSF
 2000-0216,Boavista,Litos Magalhaes,16,,normal,RSSSF
-2000-0216,Boavista,Erwin Sanchez,57,,penalti,RSSSF
-2000-0216,Boavista,Erwin Sanchez,67,,penalti,RSSSF
+2000-0216,Boavista,Erwin Sánchez,57,,penalti,RSSSF
+2000-0216,Boavista,Erwin Sánchez,67,,penalti,RSSSF
 2000-0216,Campomaiorense,Jose Laelson,62,,penalti,RSSSF
 2000-0217,Braga,Luis Filipe,59,,normal,RSSSF
 2000-0217,Braga,Edmilson Lucena,65,,normal,RSSSF
@@ -1298,18 +1306,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0223,União de Leiria,Jailton Dinda,61,,normal,RSSSF
 2000-0224,Porto,Deco Sousa,66,,normal,RSSSF
 2000-0224,Porto,Silvio Maric,89,,normal,RSSSF
-2000-0224,Sporting,Joao Pinto,77,,normal,RSSSF
+2000-0224,Sporting,João Pinto,77,,normal,RSSSF
 2000-0224,Sporting,Alberto Acosta,78,,normal,RSSSF
 2000-0225,Campomaiorense,Paulo Vida,65,,normal,RSSSF
 2000-0225,Benfica,Pierre van Hooijdonk,85,,normal,RSSSF
 2000-0226,Marítimo,Orlando Bakero,80,,normal,RSSSF
-2000-0226,Boavista,Erwin Sanchez,45,,normal,RSSSF
+2000-0226,Boavista,Erwin Sánchez,45,,normal,RSSSF
 2000-0227,Salgueiros,Luis Pedrosa,22,,normal,RSSSF
 2000-0227,Salgueiros,Mateus Bodunha,45,,normal,RSSSF
 2000-0227,Salgueiros,Mateus Bodunha,51,,normal,RSSSF
 2000-0227,Braga,Odair Borges,7,,normal,RSSSF
-2000-0227,Braga,Ze Roberto,27,,normal,RSSSF
-2000-0227,Braga,Ze Roberto,33,,normal,RSSSF
+2000-0227,Braga,Zé Roberto,27,,normal,RSSSF
+2000-0227,Braga,Zé Roberto,33,,normal,RSSSF
 2000-0227,Braga,Miklos Feher,90,,normal,RSSSF
 2000-0228,Alverca,Nelson Verissimo,7,,normal,RSSSF
 2000-0228,Porto,Nuno Capucho,15,,normal,RSSSF
@@ -1337,9 +1345,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0238,Benfica,Ronaldo Guiaro,26,,normal,RSSSF
 2000-0238,Benfica,Joao Tomas,48,,normal,RSSSF
 2000-0238,Benfica,Abdelsatar Sabry,65,,normal,RSSSF
-2000-0239,Boavista,Elpidio Silva,82,,normal,RSSSF
+2000-0239,Boavista,Elpídio Silva,82,,normal,RSSSF
 2000-0240,Salgueiros,Calo Morais,53,,normal,RSSSF
-2000-0240,Salgueiros,Joao Pedro,68,,normal,RSSSF
+2000-0240,Salgueiros,João Pedro,68,,normal,RSSSF
 2000-0240,Salgueiros,Fernando Nandinho,90,,normal,RSSSF
 2000-0241,Vitória de Guimarães,Carlos Fangueiro,23,,normal,RSSSF
 2000-0241,Vitória de Guimarães,Carlos Fangueiro,82,,penalti,RSSSF
@@ -1355,7 +1363,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0245,Paços de Ferreira,Carlos Carneiro,65,,normal,RSSSF
 2000-0246,Desportivo das Aves,Nuno Afonso,52,,normal,RSSSF
 2000-0246,Desportivo das Aves,Braima Injai,83,,normal,RSSSF
-2000-0246,Braga,Ze Roberto,24,,normal,RSSSF
+2000-0246,Braga,Zé Roberto,24,,normal,RSSSF
 2000-0247,Gil Vicente,Miguel Simao,50,,normal,RSSSF
 2000-0247,Gil Vicente,Paulo Cesar,82,,normal,RSSSF
 2000-0247,Gil Vicente,Andre Oliveira,89,,normal,RSSSF
@@ -1363,16 +1371,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0248,Belenenses,Nerival Verona,5,,normal,RSSSF
 2000-0248,Belenenses,Jesus Seba,84,,normal,RSSSF
 2000-0249,Porto,Clayton Cruz,45,,normal,RSSSF
-2000-0250,Sporting,Joao Pinto,22,,normal,RSSSF
+2000-0250,Sporting,João Pinto,22,,normal,RSSSF
 2000-0251,Vitória de Guimarães,Paulao Benevenuti,90,,normal,RSSSF
-2000-0251,Boavista,Elpidio Silva,10,,normal,RSSSF
+2000-0251,Boavista,Elpídio Silva,10,,normal,RSSSF
 2000-0251,Boavista,Carlos Duda,64,,normal,RSSSF
 2000-0252,Porto,Dmitri Alenitchev,84,,normal,RSSSF
 2000-0253,Braga,Edmilson Lucena,45,,normal,RSSSF
 2000-0253,Braga,Edmilson Lucena,77,,normal,RSSSF
-2000-0253,Braga,Ze Roberto,59,,normal,RSSSF
-2000-0253,Braga,Ze Roberto,89,,normal,RSSSF
+2000-0253,Braga,Zé Roberto,59,,normal,RSSSF
+2000-0253,Braga,Zé Roberto,89,,normal,RSSSF
 2000-0254,Boavista,Joaquim Martelinho,89,,normal,RSSSF
+2000-0255,Beira-Mar,Ricardo Sousa,44,,normal,ogol (ficha 16952)
+2000-0255,Beira-Mar,Ricardo Sousa,82,,normal,ogol (ficha 16952)
+2000-0255,Beira-Mar,Lobão,62,,penalti,ogol (ficha 16952)
+2000-0255,Salgueiros,Caló,28,,normal,ogol (ficha 16952)
+2000-0255,Salgueiros,Basílio Almeida,56,,normal,ogol (ficha 16952)
 2000-0256,Benfica,Abdelsatar Sabry,30,,normal,RSSSF
 2000-0257,Estrela da Amadora,Gaucho Gomes,5,,normal,RSSSF
 2000-0257,Alverca,Ricardo Ramirez,36,,normal,RSSSF
@@ -1382,8 +1395,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0258,Marítimo,Predrag Jokanovic,36,,normal,RSSSF
 2000-0259,Porto,Nuno Capucho,4,,normal,RSSSF
 2000-0259,Porto,Jorge Andrade,36,,normal,RSSSF
-2000-0259,Porto,Domingos Paciencia,87,,normal,RSSSF
-2000-0259,Porto,Domingos Paciencia,90,,normal,RSSSF
+2000-0259,Porto,Domingos Paciência,87,,normal,RSSSF
+2000-0259,Porto,Domingos Paciência,90,,normal,RSSSF
 2000-0260,União de Leiria,Luis Bilro,36,,penalti,RSSSF
 2000-0261,Belenenses,Neca Fernandes,46,,normal,RSSSF
 2000-0261,Belenenses,Neca Fernandes,54,,normal,RSSSF
@@ -1393,7 +1406,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0261,Farense,Patrick Silva,85,,penalti,RSSSF
 2000-0262,Alverca,Pedro Mantorras,69,,normal,RSSSF
 2000-0262,Boavista,Duda Ventura,20,,normal,RSSSF
-2000-0262,Boavista,Elpidio Silva,41,,normal,RSSSF
+2000-0262,Boavista,Elpídio Silva,41,,normal,RSSSF
 2000-0263,Vitória de Guimarães,Romano Sion,83,,normal,RSSSF
 2000-0263,Belenenses,Joao Tuck,12,,penalti,RSSSF
 2000-0264,Desportivo das Aves,Abilio Novais,26,,penalti,RSSSF
@@ -1414,7 +1427,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0268,Porto,Nuno Capucho,12,,normal,RSSSF
 2000-0268,Porto,Jesus Pena,90,,normal,RSSSF
 2000-0268,Braga,Edmilson Lucena,10,,normal,RSSSF
-2000-0268,Braga,Ze Roberto,60,,normal,RSSSF
+2000-0268,Braga,Zé Roberto,60,,normal,RSSSF
 2000-0269,Salgueiros,Carlos Ferreira,6,,normal,RSSSF
 2000-0269,União de Leiria,Emmanuel Duah,22,,normal,RSSSF
 2000-0269,União de Leiria,Emmanuel Duah,28,,normal,RSSSF
@@ -1432,7 +1445,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0273,Boavista,Nuno Frechaut,90,,normal,RSSSF
 2000-0274,Porto,Jesus Pena,47,,normal,RSSSF
 2000-0274,Porto,Jesus Pena,76,,normal,RSSSF
-2000-0274,Porto,Candido Costa,90,,normal,RSSSF
+2000-0274,Porto,Cândido Costa,90,,normal,RSSSF
 2000-0275,Belenenses,Guga Santos,4,,normal,RSSSF
 2000-0275,Sporting,Robert Spehar,90,,normal,RSSSF
 2000-0276,Campomaiorense,Jose Laelson,69,,normal,RSSSF
@@ -1462,19 +1475,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0285,Marítimo,Quim Ferraz,25,,normal,RSSSF
 2000-0285,Marítimo,Quim Ferraz,27,,normal,RSSSF
 2000-0286,Gil Vicente,Paulo Cesar,13,,normal,RSSSF
-2000-0286,Gil Vicente,Sergio Lomba,78,,normal,RSSSF
+2000-0286,Gil Vicente,Sérgio Lomba,78,,normal,RSSSF
 2000-0286,Gil Vicente,Pedro Pinheiro,87,,normal,RSSSF
 2000-0287,Salgueiros,Nuno Frechaut,51,,contra,RSSSF
 2000-0287,Boavista,Litos Magalhaes,21,,normal,RSSSF
-2000-0287,Boavista,Elpidio Silva,30,,normal,RSSSF
-2000-0287,Boavista,Elpidio Silva,61,,normal,RSSSF
-2000-0287,Boavista,Elpidio Silva,80,,penalti,RSSSF
+2000-0287,Boavista,Elpídio Silva,30,,normal,RSSSF
+2000-0287,Boavista,Elpídio Silva,61,,normal,RSSSF
+2000-0287,Boavista,Elpídio Silva,80,,penalti,RSSSF
 2000-0287,Boavista,Duda Ventura,44,,normal,RSSSF
 2000-0288,Vitória de Guimarães,Fredrick Soderstrom,24,,normal,RSSSF
 2000-0288,Vitória de Guimarães,Fredrick Soderstrom,26,,normal,RSSSF
 2000-0288,Vitória de Guimarães,Carlos Famgueiro,90,,penalti,RSSSF
-2000-0289,Boavista,Erwin Sanchez,23,,normal,RSSSF
-2000-0289,Boavista,Elpidio Silva,49,,normal,RSSSF
+2000-0289,Boavista,Erwin Sánchez,23,,normal,RSSSF
+2000-0289,Boavista,Elpídio Silva,49,,normal,RSSSF
 2000-0289,Boavista,Whelliton,65,,normal,RSSSF
 2000-0290,Marítimo,Quim Ferraz,37,,normal,RSSSF
 2000-0291,Belenenses,Marcao Nangi,85,,penalti,RSSSF
@@ -1482,10 +1495,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0291,Gil Vicente,Paulose Cesar,32,,normal,RSSSF
 2000-0291,Gil Vicente,Paulose Cesar,40,,normal,RSSSF
 2000-0292,Benfica,Rui Baiao,58,,normal,RSSSF
-2000-0292,Salgueiros,Joao Pedro,44,,normal,RSSSF
+2000-0292,Salgueiros,João Pedro,44,,normal,RSSSF
 2000-0293,Campomaiorense,Paulo Poejo,30,,normal,RSSSF
 2000-0294,Farense,Luis Cavaco,80,,normal,RSSSF
-2000-0295,Paços de Ferreira,Ze Manuel,48,,normal,RSSSF
+2000-0295,Paços de Ferreira,Zé Manuel,48,,normal,RSSSF
 2000-0295,Paços de Ferreira,Leonardo Ribeiro,62,,normal,RSSSF
 2000-0295,Alverca,Ivo Damas,50,,normal,RSSSF
 2000-0295,Alverca,Jose Antonio,81,,normal,RSSSF
@@ -1504,7 +1517,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0299,Estrela da Amadora,Cristovao Junior,8,,normal,RSSSF
 2000-0299,Estrela da Amadora,Antonio Semedo,14,,normal,RSSSF
 2000-0299,Estrela da Amadora,Gaucho Gomes,70,,normal,RSSSF
-2000-0300,Braga,Ze Roberto,24,,normal,RSSSF
+2000-0300,Braga,Zé Roberto,24,,normal,RSSSF
 2000-0300,Braga,Vitor Castanheira,32,,normal,RSSSF
 2000-0300,Braga,Abiodum,48,,normal,RSSSF
 2000-0300,União de Leiria,Derley Silva,42,,normal,RSSSF
@@ -1528,23 +1541,39 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0303,Porto,Deco Sousa,18,,normal,RSSSF
 2000-0303,Porto,Deco Sousa,44,,normal,RSSSF
 2000-0303,Porto,Ricardo Silva,59,,normal,RSSSF
-2000-0304,Salgueiros,Joao Pedro,25,,normal,RSSSF
+2000-0304,Salgueiros,João Pedro,25,,normal,RSSSF
 2000-0304,Salgueiros,Ahmed Ouattara,36,,normal,RSSSF
 2000-0305,Sporting,Pedro Barbosa,3,,normal,RSSSF
 2000-0306,Vitória de Guimarães,Romano Sion,50,,normal,RSSSF
+2001-0001,Boavista,Serginho Baiano,44,,normal,ogol (ficha 17637)
+2001-0001,Boavista,Serginho Baiano,69,,normal,ogol (ficha 17637)
+2001-0001,Boavista,Duda,83,,normal,ogol (ficha 17637)
 2001-0003,Varzim,Fumo,83,,normal,ogol (ficha 17852)
 2001-0003,Varzim,Paulo Cabral,90,6,contra,ogol (ficha 17852)
 2001-0003,Benfica,Zlatko Zahovic,15,,normal,ogol (ficha 17852)
 2001-0003,Benfica,Fernando Meira,47,,normal,ogol (ficha 17852)
+2001-0004,Paços de Ferreira,Leonardo,54,,normal,ogol (ficha 17734)
+2001-0004,Paços de Ferreira,Leonardo,57,,normal,ogol (ficha 17734)
+2001-0004,Paços de Ferreira,Leonardo,63,,normal,ogol (ficha 17734)
+2001-0004,Belenenses,Marcão,79,,normal,ogol (ficha 17734)
 2001-0005,Farense,Ferreira,27,,normal,ogol (ficha 17881)
 2001-0005,Farense,Cavaco,50,,normal,ogol (ficha 17881)
 2001-0006,Sporting,Marius Niculae,69,,normal,ogol (ficha 17612)
 2001-0007,Gil Vicente,Ricardo Fernandes,6,,normal,ogol (ficha 17757)
 2001-0007,Gil Vicente,Ricardo Nascimento,64,,normal,ogol (ficha 17757)
+2001-0008,Marítimo,Gaúcho,34,,normal,ogol (ficha 17707)
+2001-0008,Marítimo,Gaúcho,50,,normal,ogol (ficha 17707)
+2001-0008,Marítimo,Mitchell van der Gaag,44,,normal,ogol (ficha 17707)
+2001-0008,Vitória de Setúbal,Meyong,59,,normal,ogol (ficha 17707)
+2001-0009,Belenenses,Neca,17,,normal,ogol (ficha 17679)
+2001-0009,Belenenses,Neca,62,,normal,ogol (ficha 17679)
+2001-0009,Belenenses,Marcão,31,,normal,ogol (ficha 17679)
 2001-0010,Gil Vicente,Luís Loureiro,11,,normal,ogol (ficha 17807)
 2001-0010,Gil Vicente,Carlos Martins,35,,penalti,ogol (ficha 17807)
 2001-0010,Braga,Barroso,24,,normal,ogol (ficha 17807)
 2001-0011,Alverca,Cajú,22,,penalti,ogol (ficha 17907)
+2001-0012,Beira-Mar,Fary Faye,36,,normal,ogol (ficha 17786)
+2001-0012,Beira-Mar,Fary Faye,44,,normal,ogol (ficha 17786)
 2001-0013,Benfica,Tomo Sokota,54,,normal,ogol (ficha 17676)
 2001-0013,Benfica,Zlatko Zahovic,74,,normal,ogol (ficha 17676)
 2001-0014,Porto,Clayton,22,,normal,ogol (ficha 17646)
@@ -1556,7 +1585,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0015,União de Leiria,Emmanuel Duah,39,,normal,ogol (ficha 17725)
 2001-0015,Santa Clara,Toñito,44,,penalti,ogol (ficha 17725)
 2001-0015,Santa Clara,Brandão,83,,penalti,ogol (ficha 17725)
+2001-0016,Vitória de Setúbal,Hugo Henrique,47,,normal,ogol (ficha 17828)
+2001-0016,Vitória de Setúbal,Hugo Henrique,63,,normal,ogol (ficha 17828)
 2001-0017,Vitória de Guimarães,Cléber Lima,27,,normal,ogol (ficha 17891)
+2001-0018,Benfica,Pedro Mantorras,32,,normal,ogol (ficha 17673)
+2001-0018,Benfica,Pedro Mantorras,37,,normal,ogol (ficha 17673)
+2001-0018,Benfica,Pedro Mantorras,69,,normal,ogol (ficha 17673)
+2001-0018,Vitória de Setúbal,Marco Ferreira,21,,normal,ogol (ficha 17673)
+2001-0018,Vitória de Setúbal,Hugo Henrique,87,,normal,ogol (ficha 17673)
 2001-0020,Alverca,Cristian Zarate,83,,normal,ogol (ficha 17627)
 2001-0021,Boavista,Elpídio Silva,58,,normal,ogol (ficha 17631)
 2001-0021,Boavista,Duda,89,,normal,ogol (ficha 17631)
@@ -1564,15 +1600,34 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0022,Braga,Tiago,45,,normal,ogol (ficha 17779)
 2001-0022,Braga,Zé Roberto,47,,normal,ogol (ficha 17779)
 2001-0022,Braga,Castanheira,75,,normal,ogol (ficha 17779)
+2001-0023,Paços de Ferreira,Léo Oliveira,80,,normal,ogol (ficha 17736)
+2001-0023,União de Leiria,Derlei,44,,penalti,ogol (ficha 17736)
+2001-0023,União de Leiria,Derlei,83,,normal,ogol (ficha 17736)
 2001-0024,Varzim,Dimitry Prokopenko,3,,normal,ogol (ficha 17859)
 2001-0024,Beira-Mar,Fary Faye,42,,normal,ogol (ficha 17859)
 2001-0025,Marítimo,Bruno,16,,normal,ogol (ficha 17698)
 2001-0025,Porto,Deco,2,,normal,ogol (ficha 17698)
 2001-0025,Porto,Costinha,5,,normal,ogol (ficha 17698)
 2001-0025,Porto,Pena,53,,normal,ogol (ficha 17698)
+2001-0026,Salgueiros,João Pedro,89,,normal,ogol (ficha 17874)
+2001-0026,Vitória de Guimarães,Guga,28,,normal,ogol (ficha 17874)
+2001-0026,Vitória de Guimarães,Guga,80,,normal,ogol (ficha 17874)
+2001-0026,Vitória de Guimarães,Flamarion,47,,penalti,ogol (ficha 17874)
+2001-0027,Alverca,Tinaia,39,,normal,transfermarkt (ficha 2854039)
+2001-0027,Santa Clara,Iván Míner,73,,normal,transfermarkt (ficha 2854039)
+2001-0027,Santa Clara,Vítor Vieira,81,,normal,transfermarkt (ficha 2854039)
+2001-0028,Boavista,Alexandre Goulart,34,,normal,transfermarkt (ficha 2854255)
+2001-0028,Boavista,Alexandre Goulart,53,,normal,transfermarkt (ficha 2854255)
+2001-0028,Alverca,Cajú,77,,normal,transfermarkt (ficha 2854255)
 2001-0029,Marítimo,Quim Ferraz,81,,normal,ogol (ficha 17683)
 2001-0030,União de Leiria,Silas,63,,normal,ogol (ficha 17713)
 2001-0030,Sporting,Mário Jardel,46,,penalti,ogol (ficha 17713)
+2001-0031,Beira-Mar,Hugo Santos,44,,penalti,ogol (ficha 17784)
+2001-0031,Beira-Mar,Fary Faye,46,,normal,ogol (ficha 17784)
+2001-0031,Beira-Mar,Fary Faye,48,,normal,ogol (ficha 17784)
+2001-0031,Benfica,Pedro Mantorras,2,,normal,ogol (ficha 17784)
+2001-0031,Benfica,Ljubinko Drulović,27,,normal,ogol (ficha 17784)
+2001-0031,Benfica,Tomo Sokota,58,,normal,ogol (ficha 17784)
 2001-0032,Farense,Ferreira,89,,normal,ogol (ficha 17896)
 2001-0033,Gil Vicente,Douala,18,,normal,ogol (ficha 17805)
 2001-0033,Paços de Ferreira,Mauro,63,,normal,ogol (ficha 17805)
@@ -1585,18 +1640,58 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0036,Vitória de Guimarães,Cléber Lima,18,,normal,ogol (ficha 17755)
 2001-0036,Vitória de Guimarães,Romano Sion,84,,normal,ogol (ficha 17755)
 2001-0036,Braga,Zé Roberto,2,,normal,ogol (ficha 17755)
+2001-0037,Belenenses,Filgueira,17,,normal,transfermarkt (ficha 2854264)
+2001-0037,Belenenses,Filgueira,27,,normal,transfermarkt (ficha 2854264)
+2001-0037,Belenenses,Filgueira,41,,normal,transfermarkt (ficha 2854264)
+2001-0037,Varzim,Vinícius,66,,normal,transfermarkt (ficha 2854264)
+2001-0037,Belenenses,Neca,69,,normal,transfermarkt (ficha 2854264)
+2001-0037,Belenenses,Tuck,80,,penalti,transfermarkt (ficha 2854264)
 2001-0039,Boavista,Nuno Frechaut,62,,normal,ogol (ficha 17633)
+2001-0040,Marítimo,Bruno,2,,normal,ogol (ficha 17712)
+2001-0040,Marítimo,Mitchell van der Gaag,44,,normal,ogol (ficha 17712)
+2001-0040,Marítimo,Mitchell van der Gaag,55,,normal,ogol (ficha 17712)
+2001-0040,Marítimo,Paulo Sérgio,64,,normal,ogol (ficha 17712)
+2001-0040,Marítimo,Héber Arriola,84,,normal,ogol (ficha 17712)
 2001-0041,Paços de Ferreira,Leonardo,84,,normal,ogol (ficha 17745)
 2001-0041,Farense,Zé Nando,32,,contra,ogol (ficha 17745)
+2001-0042,Salgueiros,Basílio Almeida,85,,normal,transfermarkt (ficha 2854268)
 2001-0043,Santa Clara,Figueiredo,7,,normal,ogol (ficha 17840)
 2001-0043,Santa Clara,Glaedson,52,,normal,ogol (ficha 17840)
+2001-0044,Sporting,Marius Niculae,11,,normal,ogol (ficha 17621)
+2001-0044,Sporting,Marius Niculae,59,,normal,ogol (ficha 17621)
+2001-0044,Sporting,Mário Jardel,50,,penalti,ogol (ficha 17621)
+2001-0044,Gil Vicente,José Lemos,90,,normal,ogol (ficha 17621)
+2001-0045,Vitória de Setúbal,Ico,20,,normal,ogol (ficha 17825)
+2001-0045,Vitória de Setúbal,Marco Ferreira,31,,normal,ogol (ficha 17825)
+2001-0045,Vitória de Setúbal,Marco Ferreira,54,,normal,ogol (ficha 17825)
+2001-0045,Vitória de Setúbal,Jorginho,63,,normal,ogol (ficha 17825)
+2001-0045,Beira-Mar,Hugo Santos,66,,normal,ogol (ficha 17825)
+2001-0046,Braga,Zé Roberto,24,,normal,ogol (ficha 17776)
+2001-0046,Braga,Zé Roberto,49,,normal,ogol (ficha 17776)
+2001-0046,Braga,Miran,70,,normal,ogol (ficha 17776)
+2001-0046,Braga,Miran,88,,normal,ogol (ficha 17776)
+2001-0046,Braga,Barata,78,,normal,ogol (ficha 17776)
+2001-0046,Braga,Tito,81,,normal,ogol (ficha 17776)
+2001-0047,Boavista,Márcio Mexerica,13,,normal,ogol (ficha 17799)
+2001-0047,Boavista,Márcio Mexerica,18,,normal,ogol (ficha 17799)
+2001-0047,Boavista,Márcio Mexerica,37,,normal,ogol (ficha 17799)
 2001-0048,Porto,Hélder Postiga,57,,normal,ogol (ficha 17656)
 2001-0048,Porto,Pena,61,,normal,ogol (ficha 17656)
 2001-0048,Porto,Dmitri Alenichev,69,,normal,ogol (ficha 17656)
+2001-0049,Varzim,Vinícius,29,,normal,transfermarkt (ficha 2854276)
+2001-0049,Alverca,Quinzinho,31,,normal,transfermarkt (ficha 2854276)
+2001-0049,Alverca,Rui Borges,40,,normal,transfermarkt (ficha 2854276)
+2001-0049,Alverca,Anderson Luiz,68,,normal,transfermarkt (ficha 2854276)
+2001-0049,Alverca,Cajú,84,,normal,transfermarkt (ficha 2854276)
+2001-0049,Varzim,Mendonça,89,,normal,transfermarkt (ficha 2854276)
 2001-0050,Beira-Mar,Jorge Gamboa,11,,normal,ogol (ficha 17795)
 2001-0050,Salgueiros,Delson,3,,normal,ogol (ficha 17795)
 2001-0051,Belenenses,Marcão,67,,normal,ogol (ficha 17682)
 2001-0051,Benfica,Pedro Mantorras,52,,normal,ogol (ficha 17682)
+2001-0052,Sporting,Jardel,5,,penalti,transfermarkt (ficha 2854279)
+2001-0052,Farense,Carlos Costa,31,,normal,transfermarkt (ficha 2854279)
+2001-0052,Sporting,Jardel,88,,normal,transfermarkt (ficha 2854279)
+2001-0052,Sporting,Jardel,90,,normal,transfermarkt (ficha 2854279)
 2001-0053,União de Leiria,Emmanuel Duah,29,,normal,ogol (ficha 17718)
 2001-0053,União de Leiria,Freddy,83,,normal,ogol (ficha 17718)
 2001-0054,Vitória de Guimarães,Nuno Assis,82,,normal,ogol (ficha 17754)
@@ -1604,6 +1699,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0055,Belenenses,Neca,14,,normal,ogol (ficha 17819)
 2001-0056,Beira-Mar,Cristiano,20,,normal,ogol (ficha 17783)
 2001-0056,Beira-Mar,Luís Manuel,86,,normal,ogol (ficha 17783)
+2001-0058,Benfica,Júlio César,7,,normal,ogol (ficha 17678)
+2001-0058,Benfica,Júlio César,21,,normal,ogol (ficha 17678)
+2001-0058,Benfica,Ljubinko Drulović,82,,normal,ogol (ficha 17678)
+2001-0058,Alverca,Anderson Luiz,10,,normal,ogol (ficha 17678)
+2001-0058,Alverca,Anderson Luiz,86,,normal,ogol (ficha 17678)
 2001-0059,Boavista,Nuno Frechaut,63,,normal,ogol (ficha 17643)
 2001-0059,Farense,Ferreira,58,,normal,ogol (ficha 17643)
 2001-0060,Salgueiros,Telmo Silva,19,,contra,ogol (ficha 17879)
@@ -1611,6 +1711,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0060,Santa Clara,Brandão,89,,normal,ogol (ficha 17879)
 2001-0061,Varzim,Carlos Mariano,68,,normal,ogol (ficha 17855)
 2001-0061,Varzim,Mendonça,85,,normal,ogol (ficha 17855)
+2001-0062,Marítimo,Kenedy,16,,normal,transfermarkt (ficha 2854290)
+2001-0062,Marítimo,Joel Santos,45,,normal,transfermarkt (ficha 2854290)
+2001-0062,Gil Vicente,Sérgio Lomba,73,,normal,transfermarkt (ficha 2854290)
+2001-0063,Sporting,João Vieira Pinto,34,,normal,ogol (ficha 17618)
+2001-0063,Sporting,Marius Niculae,45,,normal,ogol (ficha 17618)
+2001-0063,Sporting,Beto,56,,normal,ogol (ficha 17618)
+2001-0063,Sporting,Mário Jardel,69,,normal,ogol (ficha 17618)
+2001-0063,Sporting,Mário Jardel,74,,normal,ogol (ficha 17618)
 2001-0064,Boavista,Gouveia,44,,normal,ogol (ficha 17833)
 2001-0064,Boavista,Erwin Sánchez,54,,normal,ogol (ficha 17833)
 2001-0065,Vitória de Guimarães,Fabrício Ceará,32,,normal,ogol (ficha 17748)
@@ -1631,6 +1739,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0071,Farense,Carlos Costa,89,,normal,ogol (ficha 17888)
 2001-0071,Marítimo,Kenedy,67,,normal,ogol (ficha 17888)
 2001-0072,Gil Vicente,Ricardo Nascimento,38,,normal,ogol (ficha 17811)
+2001-0073,Beira-Mar,Fary Faye,31,,normal,transfermarkt (ficha 2854299)
+2001-0073,Beira-Mar,Cristiano,42,,normal,transfermarkt (ficha 2854299)
+2001-0073,Beira-Mar,Fary Faye,48,,normal,transfermarkt (ficha 2854299)
+2001-0073,Beira-Mar,Fary Faye,59,,normal,transfermarkt (ficha 2854299)
+2001-0073,Belenenses,Zé Afonso,65,,normal,transfermarkt (ficha 2854299)
+2001-0073,Beira-Mar,Fary Faye,72,,normal,transfermarkt (ficha 2854299)
+2001-0074,Marítimo,Quim Ferraz,47,,normal,ogol (ficha 17703)
+2001-0074,Marítimo,Quim Ferraz,73,,normal,ogol (ficha 17703)
 2001-0075,Benfica,Mawete Júnior,50,,normal,ogol (ficha 17672)
 2001-0075,Benfica,Fernando Meira,79,,normal,ogol (ficha 17672)
 2001-0076,Boavista,Alexandre Goulart,14,,normal,ogol (ficha 17636)
@@ -1639,27 +1755,64 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0077,Porto,Pena,82,,normal,ogol (ficha 17648)
 2001-0077,Belenenses,Filgueira,36,,normal,ogol (ficha 17648)
 2001-0077,Belenenses,Zé Afonso,58,,normal,ogol (ficha 17648)
+2001-0078,Beira-Mar,Rui Dolores,62,,normal,ogol (ficha 17797)
+2001-0078,Beira-Mar,Fary Faye,68,,normal,ogol (ficha 17797)
+2001-0078,Beira-Mar,Marcelinho Barros,82,,normal,ogol (ficha 17797)
+2001-0078,Beira-Mar,Juninho Petrolina,87,,normal,ogol (ficha 17797)
+2001-0078,Beira-Mar,Demétrios,88,,normal,ogol (ficha 17797)
+2001-0078,Beira-Mar,Demétrios,90,,normal,ogol (ficha 17797)
+2001-0078,Alverca,Anderson Luiz,40,,normal,ogol (ficha 17797)
+2001-0078,Alverca,Gaspar,69,,normal,ogol (ficha 17797)
 2001-0079,Salgueiros,João Pedro,32,,normal,ogol (ficha 17873)
 2001-0079,Salgueiros,Marco Cláudio,40,,normal,ogol (ficha 17873)
 2001-0079,Salgueiros,Nandinho,70,,penalti,ogol (ficha 17873)
 2001-0079,Paços de Ferreira,Leonardo,56,,normal,ogol (ficha 17873)
 2001-0079,Paços de Ferreira,Zé Manuel,68,,normal,ogol (ficha 17873)
+2001-0080,Varzim,Vinícius,41,,normal,ogol (ficha 17864)
+2001-0080,Varzim,Vinícius,77,,normal,ogol (ficha 17864)
 2001-0081,Vitória de Setúbal,Hugo Henrique,19,,normal,ogol (ficha 17821)
 2001-0081,União de Leiria,Emmanuel Duah,24,,normal,ogol (ficha 17821)
+2001-0083,Benfica,Miguel,27,,normal,transfermarkt (ficha 2854310)
+2001-0083,Benfica,Simão,89,,normal,transfermarkt (ficha 2854310)
 2001-0084,Braga,Barata,23,,normal,ogol (ficha 17769)
+2001-0085,Sporting,Beto,22,,normal,ogol (ficha 17730)
+2001-0085,Sporting,Sá Pinto,30,,normal,ogol (ficha 17730)
+2001-0085,Sporting,Mário Jardel,43,,normal,ogol (ficha 17730)
+2001-0085,Sporting,Mário Jardel,44,,normal,ogol (ficha 17730)
+2001-0085,Sporting,Marius Niculae,53,,normal,ogol (ficha 17730)
+2001-0085,Sporting,Marius Niculae,60,,normal,ogol (ficha 17730)
+2001-0086,Vitória de Guimarães,Fangueiro,21,,penalti,ogol (ficha 17760)
+2001-0086,Vitória de Guimarães,Fangueiro,62,,penalti,ogol (ficha 17760)
+2001-0086,Vitória de Guimarães,Fangueiro,72,,normal,ogol (ficha 17760)
+2001-0086,Vitória de Guimarães,Fabrício Ceará,35,,normal,ogol (ficha 17760)
 2001-0087,Porto,Capucho,80,,normal,ogol (ficha 17902)
 2001-0088,Gil Vicente,Carlos Martins,16,,penalti,ogol (ficha 17809)
 2001-0088,Gil Vicente,Luís Loureiro,34,,normal,ogol (ficha 17809)
 2001-0088,Vitória de Setúbal,Rui Miguel,74,,normal,ogol (ficha 17809)
+2001-0089,União de Leiria,Derlei,25,,penalti,ogol (ficha 17722)
+2001-0089,União de Leiria,Jacques,65,,normal,ogol (ficha 17722)
+2001-0089,União de Leiria,Jacques,76,,normal,ogol (ficha 17722)
+2001-0089,União de Leiria,Silas,68,,normal,ogol (ficha 17722)
+2001-0089,Beira-Mar,Fary Faye,23,,normal,ogol (ficha 17722)
 2001-0090,Belenenses,Zé Afonso,81,,normal,ogol (ficha 17693)
 2001-0093,Vitória de Setúbal,Rui Miguel,17,,normal,ogol (ficha 17830)
 2001-0093,Vitória de Setúbal,Carlos Costa,78,,contra,ogol (ficha 17830)
+2001-0094,Gil Vicente,Paulo Alves,13,,normal,transfermarkt (ficha 2854321)
+2001-0094,Beira-Mar,Luís Manuel,23,,normal,transfermarkt (ficha 2854321)
+2001-0094,Gil Vicente,Paulo Alves,64,,normal,transfermarkt (ficha 2854321)
+2001-0094,Beira-Mar,Demétrios,87,,normal,transfermarkt (ficha 2854321)
 2001-0095,Belenenses,Marcão,48,,normal,ogol (ficha 17695)
 2001-0095,Alverca,Anderson Luiz,42,,normal,ogol (ficha 17695)
 2001-0096,Marítimo,Vítor Vieira,9,,contra,ogol (ficha 17708)
 2001-0097,Porto,Pena,55,,normal,ogol (ficha 17650)
 2001-0097,Porto,Deco,72,,normal,ogol (ficha 17650)
 2001-0097,União de Leiria,Silas,26,,normal,ogol (ficha 17650)
+2001-0098,Salgueiros,João Pedro,25,,normal,ogol (ficha 17866)
+2001-0098,Sporting,João Vieira Pinto,3,,normal,ogol (ficha 17866)
+2001-0098,Sporting,Mário Jardel,68,,normal,ogol (ficha 17866)
+2001-0098,Sporting,Mário Jardel,79,,penalti,ogol (ficha 17866)
+2001-0098,Sporting,Marius Niculae,76,,normal,ogol (ficha 17866)
+2001-0098,Sporting,Ricardo Quaresma,87,,normal,ogol (ficha 17866)
 2001-0099,Boavista,Elpídio Silva,29,,normal,ogol (ficha 17634)
 2001-0099,Boavista,Pedro,60,,contra,ogol (ficha 17634)
 2001-0099,Boavista,Serginho Baiano,71,,normal,ogol (ficha 17634)
@@ -1670,9 +1823,20 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0101,Salgueiros,Zé António,75,,contra,ogol (ficha 17915)
 2001-0102,Benfica,Pedro Mantorras,69,,normal,ogol (ficha 17767)
 2001-0103,Farense,Ferreira,5,,normal,ogol (ficha 17893)
+2001-0104,Gil Vicente,Manoel,77,,normal,ogol (ficha 17800)
+2001-0104,Gil Vicente,Carlos Martins,85,,penalti,ogol (ficha 17800)
+2001-0104,Porto,Deco,4,,normal,ogol (ficha 17800)
+2001-0104,Porto,Deco,29,,normal,ogol (ficha 17800)
+2001-0104,Porto,Clayton,42,,normal,ogol (ficha 17800)
+2001-0104,Porto,Capucho,64,,normal,ogol (ficha 17800)
+2001-0104,Porto,Costinha,90,,normal,ogol (ficha 17800)
 2001-0105,Paços de Ferreira,Carlos Carneiro,71,,normal,ogol (ficha 17735)
 2001-0105,Paços de Ferreira,Pedrinha,84,,penalti,ogol (ficha 17735)
 2001-0105,Marítimo,Kenedy,77,,normal,ogol (ficha 17735)
+2001-0106,Santa Clara,Vítor Vieira,14,,normal,transfermarkt (ficha 2854333)
+2001-0107,União de Leiria,Derlei,5,,penalti,ogol (ficha 17717)
+2001-0107,União de Leiria,Maciel,51,,normal,ogol (ficha 17717)
+2001-0107,União de Leiria,Maciel,81,,normal,ogol (ficha 17717)
 2001-0108,Sporting,João Vieira Pinto,22,,normal,ogol (ficha 17611)
 2001-0108,Sporting,Mário Jardel,64,,penalti,ogol (ficha 17611)
 2001-0109,Porto,Deco,11,,normal,ogol (ficha 17660)
@@ -1687,6 +1851,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0115,Benfica,Simão Sabrosa,20,,penalti,ogol (ficha 17674)
 2001-0115,Benfica,Pedro Mantorras,40,,normal,ogol (ficha 17674)
 2001-0115,Santa Clara,Rui Gregório,4,,normal,ogol (ficha 17674)
+2001-0116,Paços de Ferreira,Leonardo,14,,normal,ogol (ficha 17856)
+2001-0116,Paços de Ferreira,Leonardo,55,,normal,ogol (ficha 17856)
+2001-0116,Paços de Ferreira,Mauro,40,,normal,ogol (ficha 17856)
+2001-0118,Farense,Hassan Nader,50,,penalti,transfermarkt (ficha 2854345)
+2001-0118,Belenenses,Verona,60,,normal,transfermarkt (ficha 2854345)
+2001-0118,Farense,Hassan Nader,84,,normal,transfermarkt (ficha 2854345)
+2001-0118,Belenenses,César Peixoto,89,,normal,transfermarkt (ficha 2854345)
 2001-0119,Braga,Barroso,44,,normal,ogol (ficha 17773)
 2001-0119,Braga,Miran,67,,normal,ogol (ficha 17773)
 2001-0119,Braga,Barata,69,,normal,ogol (ficha 17773)
@@ -1699,25 +1870,73 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0121,Vitória de Guimarães,Nuno Assis,45,,normal,ogol (ficha 17749)
 2001-0122,Marítimo,André Neles,32,,normal,ogol (ficha 17632)
 2001-0123,Santa Clara,Telmo Silva,19,,normal,ogol (ficha 17844)
+2001-0124,Sporting,Ricardo Quaresma,1,,normal,ogol (ficha 17624)
+2001-0124,Sporting,Jardel,19,,normal,ogol (ficha 17624)
+2001-0124,Sporting,Jardel,28,,normal,ogol (ficha 17624)
+2001-0124,Sporting,João Vieira Pinto,42,,normal,ogol (ficha 17624)
+2001-0125,União de Leiria,Derlei,24,,penalti,ogol (ficha 17727)
+2001-0125,União de Leiria,Derlei,44,,normal,ogol (ficha 17727)
+2001-0125,União de Leiria,Derlei,48,,normal,ogol (ficha 17727)
+2001-0125,União de Leiria,Derlei,55,,normal,ogol (ficha 17727)
+2001-0125,União de Leiria,Maciel,37,,normal,ogol (ficha 17727)
+2001-0125,União de Leiria,Maciel,80,,normal,ogol (ficha 17727)
+2001-0125,União de Leiria,Jacques,74,,penalti,ogol (ficha 17727)
 2001-0126,Alverca,Ramires,39,,penalti,ogol (ficha 17916)
 2001-0127,Santa Clara,Iván Míner,75,,normal,ogol (ficha 17793)
+2001-0128,Belenenses,Marcão,8,,normal,ogol (ficha 17686)
+2001-0128,Belenenses,Marcão,37,,normal,ogol (ficha 17686)
+2001-0128,Vitória de Guimarães,Fangueiro,76,,normal,ogol (ficha 17686)
+2001-0129,Benfica,Simão Sabrosa,11,,penalti,ogol (ficha 17662)
+2001-0129,Benfica,Zlatko Zahovic,55,,normal,ogol (ficha 17662)
+2001-0129,Sporting,Jardel,85,,penalti,ogol (ficha 17662)
+2001-0129,Sporting,Jardel,87,,normal,ogol (ficha 17662)
+2001-0131,Marítimo,Danny,44,,normal,transfermarkt (ficha 2854359)
+2001-0131,Salgueiros,João Pedro,56,,normal,transfermarkt (ficha 2854359)
+2001-0131,Salgueiros,Ivan Litera,66,,penalti,transfermarkt (ficha 2854359)
 2001-0132,União de Leiria,Silas,20,,normal,ogol (ficha 17723)
 2001-0132,União de Leiria,Derlei,75,,normal,ogol (ficha 17723)
 2001-0132,Gil Vicente,Paulo Alves,78,,normal,ogol (ficha 17723)
 2001-0133,Boavista,Elpídio Silva,15,,normal,ogol (ficha 17850)
 2001-0133,Boavista,Martelinho,77,,normal,ogol (ficha 17850)
+2001-0134,Vitória de Setúbal,Hugo Henrique,88,,normal,ogol (ficha 17822)
+2001-0134,Paços de Ferreira,Zé Manuel,44,,normal,ogol (ficha 17822)
+2001-0134,Paços de Ferreira,Zé Manuel,54,,normal,ogol (ficha 17822)
+2001-0134,Paços de Ferreira,Leonardo,67,,normal,ogol (ficha 17822)
+2001-0135,Braga,Barata,11,,normal,ogol (ficha 17768)
+2001-0135,Braga,Barata,34,,normal,ogol (ficha 17768)
+2001-0135,Belenenses,Cafú,60,,normal,ogol (ficha 17768)
+2001-0135,Belenenses,Cafú,64,,normal,ogol (ficha 17768)
+2001-0135,Belenenses,Filgueira,89,,normal,ogol (ficha 17768)
 2001-0136,União de Leiria,Derlei,74,,normal,ogol (ficha 17889)
 2001-0137,Marítimo,André Neles,65,,penalti,ogol (ficha 17709)
 2001-0137,Varzim,Quim Berto,28,,normal,ogol (ficha 17709)
+2001-0139,Salgueiros,Ivan Litera,48,,normal,ogol (ficha 17877)
+2001-0139,Salgueiros,João Pedro,65,,normal,ogol (ficha 17877)
+2001-0139,Salgueiros,João Pedro,83,,normal,ogol (ficha 17877)
+2001-0140,Santa Clara,Toñito,18,,penalti,ogol (ficha 17834)
+2001-0140,Santa Clara,Toñito,56,,normal,ogol (ficha 17834)
+2001-0140,Porto,Hélder Postiga,64,,normal,ogol (ficha 17834)
 2001-0141,Sporting,Mário Jardel,90,,normal,ogol (ficha 17622)
 2001-0142,Vitória de Guimarães,Flamarion,11,,normal,ogol (ficha 17763)
 2001-0142,Vitória de Guimarães,Fangueiro,90,,normal,ogol (ficha 17763)
+2001-0143,Boavista,Silva,6,,normal,transfermarkt (ficha 2854371)
 2001-0144,Braga,Tiago,29,,normal,ogol (ficha 17909)
 2001-0144,Braga,Barata,48,,normal,ogol (ficha 17909)
 2001-0144,Braga,Castanheira,57,,normal,ogol (ficha 17909)
+2001-0145,Beira-Mar,Juninho Petrolina,59,,normal,ogol (ficha 17781)
+2001-0145,Sporting,André Cruz,30,,normal,ogol (ficha 17781)
+2001-0145,Sporting,André Cruz,80,,normal,ogol (ficha 17781)
+2001-0146,Marítimo,Gaúcho,9,,normal,transfermarkt (ficha 2854375)
+2001-0146,Benfica,Mantorras,25,,normal,transfermarkt (ficha 2854375)
 2001-0147,União de Leiria,Derlei,20,,normal,ogol (ficha 17720)
 2001-0147,União de Leiria,Jacques,73,,normal,ogol (ficha 17720)
 2001-0147,Vitória de Guimarães,Flamarion,90,,normal,ogol (ficha 17720)
+2001-0148,Belenenses,Hélio Sousa,46,,normal,transfermarkt (ficha 2854380)
+2001-0148,Santa Clara,Erwin Sánchez,78,,normal,transfermarkt (ficha 2854380)
+2001-0149,Gil Vicente,Douala,55,,normal,ogol (ficha 17813)
+2001-0149,Gil Vicente,Douala,86,,normal,ogol (ficha 17813)
+2001-0149,Gil Vicente,Ali El Omari,67,,normal,ogol (ficha 17813)
+2001-0149,Farense,Carlos Costa,25,,normal,ogol (ficha 17813)
 2001-0150,Porto,Deco,43,,normal,ogol (ficha 17651)
 2001-0152,Vitória de Setúbal,Hélio Sousa,46,,normal,ogol (ficha 17816)
 2001-0152,Boavista,Erwin Sánchez,78,,normal,ogol (ficha 17816)
@@ -1729,10 +1948,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0154,Benfica,Carlitos,61,,normal,ogol (ficha 17675)
 2001-0154,Varzim,Marco Freitas,9,,normal,ogol (ficha 17675)
 2001-0154,Varzim,Alexandre Margarido,44,,normal,ogol (ficha 17675)
+2001-0155,Farense,Ferreira,56,,normal,ogol (ficha 17898)
+2001-0155,Farense,Ferreira,75,,normal,ogol (ficha 17898)
+2001-0155,Salgueiros,Toy,15,,normal,ogol (ficha 17898)
 2001-0156,Porto,Jorge Andrade,6,,penalti,ogol (ficha 17645)
 2001-0156,Porto,Deco,73,,normal,ogol (ficha 17645)
 2001-0156,Sporting,Pedro Barbosa,33,,normal,ogol (ficha 17645)
 2001-0156,Sporting,Mário Jardel,35,,penalti,ogol (ficha 17645)
+2001-0157,Santa Clara,Toñito,43,,normal,transfermarkt (ficha 2854385)
+2001-0157,Alverca,Zeferino,80,,normal,transfermarkt (ficha 2854385)
+2001-0157,Alverca,Torrão,88,,normal,transfermarkt (ficha 2854385)
+2001-0157,Alverca,Rui Borges,89,,normal,transfermarkt (ficha 2854385)
 2001-0158,Belenenses,Verona,89,,normal,ogol (ficha 17685)
 2001-0158,Paços de Ferreira,Zé Nando,1,,normal,ogol (ficha 17685)
 2001-0158,Paços de Ferreira,Zé Manuel,44,,normal,ogol (ficha 17685)
@@ -1748,26 +1974,49 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0162,Vitória de Guimarães,Fangueiro,60,,normal,ogol (ficha 17762)
 2001-0162,Vitória de Guimarães,Romeu,86,,normal,ogol (ficha 17762)
 2001-0162,Farense,Flamarion,3,,contra,ogol (ficha 17762)
+2001-0163,Salgueiros,João Pedro,45,,normal,ogol (ficha 17869)
+2001-0163,Benfica,Júlio César,18,,normal,ogol (ficha 17869)
+2001-0163,Benfica,Edgaras Jankauskas,48,,normal,ogol (ficha 17869)
+2001-0163,Benfica,Edgaras Jankauskas,73,,normal,ogol (ficha 17869)
+2001-0163,Benfica,Simão Sabrosa,88,,normal,ogol (ficha 17869)
 2001-0164,Boavista,Petit,44,,normal,ogol (ficha 17629)
 2001-0164,Boavista,Martelinho,90,,normal,ogol (ficha 17629)
+2001-0165,Marítimo,Danny,10,,normal,ogol (ficha 17705)
+2001-0165,Marítimo,Gaúcho,39,,normal,ogol (ficha 17705)
+2001-0165,Marítimo,Gaúcho,89,,normal,ogol (ficha 17705)
+2001-0165,Beira-Mar,Lobão,52,,normal,ogol (ficha 17705)
 2001-0166,Paços de Ferreira,Gouveia,44,,normal,ogol (ficha 17746)
 2001-0166,Paços de Ferreira,Mauro,49,,normal,ogol (ficha 17746)
 2001-0166,Alverca,Quinzinho,80,,normal,ogol (ficha 17746)
 2001-0166,Alverca,Zeferino,89,,normal,ogol (ficha 17746)
 2001-0167,Santa Clara,Brandão,65,,normal,ogol (ficha 17838)
 2001-0167,União de Leiria,Derlei,89,,normal,ogol (ficha 17838)
+2001-0168,Sporting,Jardel,28,,normal,transfermarkt (ficha 2854396)
+2001-0168,Sporting,Jardel,82,,normal,transfermarkt (ficha 2854396)
 2001-0169,Varzim,Paulo Piedade,42,,normal,ogol (ficha 17861)
 2001-0169,Varzim,Vinícius,64,,normal,ogol (ficha 17861)
 2001-0169,Vitória de Setúbal,Rui Miguel,2,,normal,ogol (ficha 17861)
 2001-0170,Braga,Barata,5,,normal,ogol (ficha 17774)
+2001-0171,Alverca,Cajú,56,,normal,ogol (ficha 17900)
+2001-0171,Sporting,Mário Jardel,27,,normal,ogol (ficha 17900)
+2001-0171,Sporting,Mário Jardel,50,,normal,ogol (ficha 17900)
+2001-0171,Sporting,Mário Jardel,80,,penalti,ogol (ficha 17900)
 2001-0172,Porto,Briguel,20,,contra,ogol (ficha 17649)
 2001-0172,Porto,Hélder Postiga,43,,normal,ogol (ficha 17649)
 2001-0172,Marítimo,Alan,53,,normal,ogol (ficha 17649)
 2001-0173,Vitória de Guimarães,Rogério Matias,40,,normal,ogol (ficha 17761)
 2001-0173,Vitória de Guimarães,Romeu,41,,normal,ogol (ficha 17761)
 2001-0173,Vitória de Guimarães,Fabrício Ceará,73,,normal,ogol (ficha 17761)
+2001-0174,Beira-Mar,Rui Dolores,38,,normal,ogol (ficha 17794)
+2001-0174,Beira-Mar,Rui Dolores,65,,normal,ogol (ficha 17794)
+2001-0174,Beira-Mar,Luís Manuel,50,,normal,ogol (ficha 17794)
+2001-0174,Beira-Mar,Jorge Gamboa,56,,normal,ogol (ficha 17794)
 2001-0175,Boavista,Elpídio Silva,1,,normal,ogol (ficha 17680)
 2001-0175,Boavista,Alexandre Goulart,87,,normal,ogol (ficha 17680)
+2001-0176,Farense,Carlos Costa,32,,normal,ogol (ficha 17892)
+2001-0176,Farense,Ivan Djurdjevic,41,,normal,ogol (ficha 17892)
+2001-0176,Braga,Miran,63,,normal,ogol (ficha 17892)
+2001-0176,Braga,Miran,89,,normal,ogol (ficha 17892)
 2001-0177,Gil Vicente,Sérgio Nunes,85,,contra,ogol (ficha 17810)
 2001-0177,Santa Clara,Brandão,5,,normal,ogol (ficha 17810)
 2001-0177,Santa Clara,Toñito,20,,normal,ogol (ficha 17810)
@@ -1775,8 +2024,20 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0178,União de Leiria,Derlei,43,,penalti,ogol (ficha 17719)
 2001-0178,União de Leiria,Maciel,72,,normal,ogol (ficha 17719)
 2001-0178,Paços de Ferreira,Carlos Carneiro,88,,normal,ogol (ficha 17719)
+2001-0179,Benfica,Carlitos,20,,normal,transfermarkt (ficha 2854420)
+2001-0179,Vitória de Setúbal,Ico,57,,normal,transfermarkt (ficha 2854420)
 2001-0180,Boavista,Elpídio Silva,65,,normal,ogol (ficha 17644)
 2001-0180,Boavista,Erwin Sánchez,89,,normal,ogol (ficha 17644)
+2001-0182,Sporting,Mário Jardel,21,,normal,ogol (ficha 17616)
+2001-0182,Sporting,Mário Jardel,44,,penalti,ogol (ficha 17616)
+2001-0182,Sporting,Mário Jardel,87,,normal,ogol (ficha 17616)
+2001-0182,Sporting,Ricardo Quaresma,24,,normal,ogol (ficha 17616)
+2001-0182,União de Leiria,Silas,78,,normal,ogol (ficha 17616)
+2001-0183,Benfica,Simão Sabrosa,41,,normal,ogol (ficha 17671)
+2001-0183,Benfica,Edgaras Jankauskas,46,,normal,ogol (ficha 17671)
+2001-0183,Benfica,Edgaras Jankauskas,81,,normal,ogol (ficha 17671)
+2001-0183,Benfica,Pedro Mantorras,90,,normal,ogol (ficha 17671)
+2001-0183,Beira-Mar,Juninho Petrolina,6,,normal,ogol (ficha 17671)
 2001-0184,Belenenses,Verona,39,,normal,ogol (ficha 17700)
 2001-0184,Belenenses,Djalmir,79,,normal,ogol (ficha 17700)
 2001-0185,Paços de Ferreira,Pedrinha,23,,penalti,ogol (ficha 17740)
@@ -1786,6 +2047,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0187,Santa Clara,Glaedson,72,,normal,ogol (ficha 17847)
 2001-0187,Santa Clara,Gábor Vayer,87,,normal,ogol (ficha 17847)
 2001-0188,Porto,Deco,79,,penalti,ogol (ficha 17851)
+2001-0189,Vitória de Guimarães,Carlos Fangueiro,64,,normal,transfermarkt (ficha 2854430)
 2001-0190,Marítimo,Kenedy,53,,normal,ogol (ficha 17905)
 2001-0190,Marítimo,Richardson,80,,normal,ogol (ficha 17905)
 2001-0191,Beira-Mar,Rui Dolores,67,,normal,ogol (ficha 17792)
@@ -1804,12 +2066,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0197,Porto,Capucho,54,,normal,ogol (ficha 17647)
 2001-0197,Benfica,Simão Sabrosa,18,,normal,ogol (ficha 17647)
 2001-0197,Benfica,Pedro Mantorras,55,,normal,ogol (ficha 17647)
+2001-0199,Vitória de Setúbal,Hugo Henrique,89,,normal,ogol (ficha 17817)
+2001-0199,Porto,Rui André,18,,contra,ogol (ficha 17817)
+2001-0199,Porto,Costinha,79,,normal,ogol (ficha 17817)
+2001-0199,Porto,Hélder Postiga,88,,normal,ogol (ficha 17817)
+2001-0199,Porto,Hélder Postiga,90,,normal,ogol (ficha 17817)
 2001-0200,Benfica,Simão Sabrosa,40,,normal,ogol (ficha 17665)
 2001-0200,Benfica,Edgaras Jankauskas,90,6,normal,ogol (ficha 17665)
 2001-0200,Belenenses,Verona,43,,normal,ogol (ficha 17665)
 2001-0202,Salgueiros,João Pedro,89,,normal,ogol (ficha 17876)
 2001-0202,Beira-Mar,Bruno Ribeiro,74,,penalti,ogol (ficha 17876)
 2001-0203,Santa Clara,Toñito,55,,normal,ogol (ficha 17841)
+2001-0204,Sporting,João Pinto,35,,normal,transfermarkt (ficha 2854445)
 2001-0205,Varzim,Sérgio Carvalho,78,,normal,ogol (ficha 17865)
 2001-0206,Marítimo,Sabry,45,,penalti,ogol (ficha 17701)
 2001-0206,Marítimo,Richardson,85,,normal,ogol (ficha 17701)
@@ -1818,10 +2086,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0208,Farense,Carlos Costa,43,,penalti,ogol (ficha 17884)
 2001-0208,Boavista,Erwin Sánchez,71,,penalti,ogol (ficha 17884)
 2001-0208,Boavista,Rui Lima,76,,normal,ogol (ficha 17884)
+2001-0209,Porto,Benni McCarthy,42,,normal,ogol (ficha 17654)
+2001-0209,Porto,Carlos Paredes,81,,normal,ogol (ficha 17654)
+2001-0209,Beira-Mar,Cristiano,27,,normal,ogol (ficha 17654)
+2001-0209,Beira-Mar,Fary Faye,51,,normal,ogol (ficha 17654)
+2001-0209,Beira-Mar,Fary Faye,85,,normal,ogol (ficha 17654)
 2001-0210,Alverca,Cajú,79,,normal,ogol (ficha 17903)
 2001-0210,Benfica,Zlatko Zahovic,57,,normal,ogol (ficha 17903)
 2001-0210,Benfica,João Manuel Pinto,59,,normal,ogol (ficha 17903)
-2001-0210,Benfica,Ljubinko Drulovic,89,,normal,ogol (ficha 17903)
+2001-0210,Benfica,Ljubinko Drulović,89,,normal,ogol (ficha 17903)
 2001-0211,Gil Vicente,Paulo Alves,4,,normal,ogol (ficha 17803)
 2001-0211,Marítimo,Richardson,89,,normal,ogol (ficha 17803)
 2001-0212,Santa Clara,Gábor Vayer,76,,normal,ogol (ficha 17846)
@@ -1832,15 +2105,28 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0215,Braga,Idalécio,14,,normal,ogol (ficha 17771)
 2001-0216,União de Leiria,Maciel,38,,normal,ogol (ficha 17667)
 2001-0216,União de Leiria,Derlei,62,,normal,ogol (ficha 17667)
+2001-0217,Sporting,Mário Jardel,5,,penalti,ogol (ficha 17619)
+2001-0217,Sporting,Mário Jardel,6,,normal,ogol (ficha 17619)
+2001-0217,Braga,Ricardo Rocha,12,,normal,ogol (ficha 17619)
+2001-0217,Braga,Barata,42,,normal,ogol (ficha 17619)
 2001-0219,Marítimo,Gaúcho,71,,normal,ogol (ficha 17711)
 2001-0220,Paços de Ferreira,Pedrinha,7,,normal,ogol (ficha 17742)
 2001-0220,Paços de Ferreira,Mauro,67,,normal,ogol (ficha 17742)
 2001-0220,Santa Clara,Paiva,77,,normal,ogol (ficha 17742)
+2001-0221,Porto,Benni McCarthy,10,,normal,ogol (ficha 17868)
+2001-0221,Porto,Benni McCarthy,50,,normal,ogol (ficha 17868)
+2001-0221,Porto,Carlos Paredes,37,,normal,ogol (ficha 17868)
 2001-0222,Varzim,Dimitry Prokopenko,50,,normal,ogol (ficha 17860)
 2001-0222,Varzim,Quim Berto,66,,penalti,ogol (ficha 17860)
+2001-0223,Vitória de Setúbal,Hugo Henrique,88,,normal,ogol (ficha 17831)
+2001-0223,Vitória de Setúbal,Hugo Henrique,89,,penalti,ogol (ficha 17831)
+2001-0223,Alverca,Cajú,73,,penalti,ogol (ficha 17831)
 2001-0224,Belenenses,Luiz Filgueira,60,,normal,ogol (ficha 17785)
 2001-0224,Belenenses,Ricardo Sousa,87,,normal,ogol (ficha 17785)
 2001-0224,Belenenses,Cafú,89,,normal,ogol (ficha 17785)
+2001-0225,Belenenses,Verona,27,,normal,transfermarkt (ficha 2854466)
+2001-0225,Belenenses,César Peixoto,74,,normal,transfermarkt (ficha 2854466)
+2001-0225,Belenenses,Cafú,88,,normal,transfermarkt (ficha 2854466)
 2001-0226,Boavista,Duda,26,,normal,ogol (ficha 17765)
 2001-0226,Boavista,Artur Jorge,70,,contra,ogol (ficha 17765)
 2001-0227,Benfica,Argel,3,,normal,ogol (ficha 17801)
@@ -1865,15 +2151,45 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0234,Salgueiros,Edu,61,,normal,ogol (ficha 17870)
 2001-0234,Belenenses,César Peixoto,24,,normal,ogol (ficha 17870)
 2001-0234,Belenenses,Cafú,32,,normal,ogol (ficha 17870)
+2001-0235,Beira-Mar,Demétrios,71,,normal,ogol (ficha 17787)
+2001-0235,Beira-Mar,Demétrios,73,,penalti,ogol (ficha 17787)
+2001-0235,União de Leiria,Maciel,50,,normal,ogol (ficha 17787)
 2001-0236,Boavista,Serginho Baiano,9,,normal,ogol (ficha 17640)
 2001-0236,Boavista,Alexandre Goulart,89,,normal,ogol (ficha 17640)
+2001-0237,Marítimo,Gaúcho,22,,penalti,ogol (ficha 17704)
+2001-0237,Marítimo,Gaúcho,46,,normal,ogol (ficha 17704)
+2001-0237,Marítimo,Dinda,36,,normal,ogol (ficha 17704)
+2001-0237,Marítimo,Richardson,90,,normal,ogol (ficha 17704)
+2001-0237,Braga,Zé Roberto,61,,normal,ogol (ficha 17704)
+2001-0239,Sporting,Mário Jardel,14,,normal,ogol (ficha 17617)
+2001-0239,Sporting,Mário Jardel,48,,normal,ogol (ficha 17617)
+2001-0239,Sporting,Hugo Viana,73,,normal,ogol (ficha 17617)
+2001-0241,Vitória de Setúbal,Marco Ferreira,56,,normal,ogol (ficha 17826)
+2001-0241,Vitória de Setúbal,Marco Ferreira,59,,normal,ogol (ficha 17826)
+2001-0241,Vitória de Setúbal,Marco Ferreira,67,,normal,ogol (ficha 17826)
+2001-0241,Gil Vicente,Manoel,2,,normal,ogol (ficha 17826)
+2001-0241,Gil Vicente,Ivo Afonso,39,,normal,ogol (ficha 17826)
+2001-0242,Benfica,Simão Sabrosa,18,,normal,ogol (ficha 17677)
+2001-0242,Benfica,Simão Sabrosa,90,,normal,ogol (ficha 17677)
+2001-0242,Benfica,Tiago,49,,normal,ogol (ficha 17677)
+2001-0242,Benfica,Miguel,52,,normal,ogol (ficha 17677)
+2001-0242,Benfica,Ljubinko Drulović,76,,normal,ogol (ficha 17677)
 2001-0243,Gil Vicente,Carlos Martins,72,,penalti,ogol (ficha 17808)
 2001-0243,Gil Vicente,Paulo Alves,87,,normal,ogol (ficha 17808)
 2001-0243,Beira-Mar,César Filipe,26,,normal,ogol (ficha 17808)
 2001-0244,Sporting,João Vieira Pinto,19,,normal,ogol (ficha 17625)
 2001-0244,Sporting,Facundo Quiroga,66,,normal,ogol (ficha 17625)
+2001-0245,Vitória de Guimarães,Fangueiro,48,,normal,ogol (ficha 17750)
+2001-0245,Benfica,Miguel,34,,normal,ogol (ficha 17750)
+2001-0245,Benfica,Miguel,90,7,normal,ogol (ficha 17750)
+2001-0245,Benfica,Simão Sabrosa,70,,penalti,ogol (ficha 17750)
+2001-0245,Benfica,Zlatko Zahovic,77,,normal,ogol (ficha 17750)
 2001-0246,Braga,Riva,25,,normal,ogol (ficha 17777)
 2001-0246,Braga,Barroso,65,,normal,ogol (ficha 17777)
+2001-0247,Farense,Hassan Nader,14,,normal,ogol (ficha 17895)
+2001-0247,Farense,Carlos Costa,50,,normal,ogol (ficha 17895)
+2001-0247,Vitória de Setúbal,Hugo Henrique,44,,normal,ogol (ficha 17895)
+2001-0247,Vitória de Setúbal,Hugo Henrique,56,,penalti,ogol (ficha 17895)
 2001-0248,Boavista,Márcio Mixirica,15,,normal,ogol (ficha 17731)
 2001-0250,União de Leiria,Maciel,48,,normal,ogol (ficha 17715)
 2001-0250,Porto,Hélder Postiga,15,,normal,ogol (ficha 17715)
@@ -1887,6 +2203,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0256,Porto,Cândido Costa,67,,normal,ogol (ficha 17655)
 2001-0256,Porto,Hélder Postiga,86,,normal,ogol (ficha 17655)
 2001-0256,Gil Vicente,Ricardo Fernandes,50,,normal,ogol (ficha 17655)
+2001-0257,Alverca,Cajú,19,,penalti,transfermarkt (ficha 2854498)
+2001-0257,Salgueiros,João Pedro,29,,normal,transfermarkt (ficha 2854498)
+2001-0257,Salgueiros,Toy,40,,normal,transfermarkt (ficha 2854498)
 2001-0258,Varzim,Quim Berto,84,,normal,ogol (ficha 17862)
 2001-0259,Vitória de Setúbal,Marco Ferreira,65,,normal,ogol (ficha 17823)
 2001-0260,Belenenses,Cafú,89,,normal,ogol (ficha 17684)
@@ -1897,50 +2216,153 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0262,Boavista,Serginho Baiano,7,,normal,ogol (ficha 17642)
 2001-0262,Boavista,Martelinho,67,,normal,ogol (ficha 17642)
 2001-0262,Salgueiros,Mário Loja,56,,contra,ogol (ficha 17642)
+2001-0263,Porto,Clayton,12,,normal,ogol (ficha 17885)
+2001-0263,Porto,Clayton,50,,normal,ogol (ficha 17885)
+2001-0263,Porto,Dmitri Alenichev,63,,normal,ogol (ficha 17885)
 2001-0265,Gil Vicente,José Lemos,7,,normal,ogol (ficha 17802)
 2001-0265,Gil Vicente,Paulo Alves,17,,normal,ogol (ficha 17802)
 2001-0265,Gil Vicente,Manoel,56,,normal,ogol (ficha 17802)
 2001-0265,Belenenses,Ricardo Sousa,12,,normal,ogol (ficha 17802)
 2001-0265,Belenenses,César Peixoto,61,,penalti,ogol (ficha 17802)
+2001-0267,Sporting,João Vieira Pinto,20,,normal,ogol (ficha 17615)
+2001-0267,Sporting,Mário Jardel,25,,normal,ogol (ficha 17615)
+2001-0267,Sporting,Mário Jardel,89,,penalti,ogol (ficha 17615)
+2001-0267,Sporting,André Cruz,88,,normal,ogol (ficha 17615)
+2001-0268,União de Leiria,Derlei,14,,normal,ogol (ficha 17729)
+2001-0268,União de Leiria,Derlei,75,,normal,ogol (ficha 17729)
+2001-0268,Alverca,Nuno Valente,47,,contra,ogol (ficha 17729)
 2001-0270,Braga,Odair,29,,normal,ogol (ficha 17775)
 2001-0270,Vitória de Setúbal,Hugo Henrique,89,,penalti,ogol (ficha 17775)
+2001-0272,Porto,Benni McCarthy,12,,normal,ogol (ficha 17652)
+2001-0272,Porto,Benni McCarthy,21,,normal,ogol (ficha 17652)
+2001-0272,Porto,Deco,89,,normal,ogol (ficha 17652)
+2001-0273,Varzim,Gilmar,68,,normal,ogol (ficha 17849)
+2001-0273,Sporting,Mário Jardel,29,,normal,ogol (ficha 17849)
+2001-0273,Sporting,Mário Jardel,65,,penalti,ogol (ficha 17849)
+2001-0273,Sporting,João Vieira Pinto,59,,normal,ogol (ficha 17849)
 2001-0274,Alverca,Quinzinho,9,,normal,ogol (ficha 17911)
 2001-0274,Gil Vicente,Douala,32,,normal,ogol (ficha 17911)
 2001-0274,Gil Vicente,Paulo Alves,48,,normal,ogol (ficha 17911)
 2001-0274,Gil Vicente,Joca,56,,normal,ogol (ficha 17911)
 2001-0274,Gil Vicente,Ricardo Fernandes,88,,normal,ogol (ficha 17911)
+2001-0275,Beira-Mar,Fary Faye,8,,normal,ogol (ficha 17790)
+2001-0275,Beira-Mar,Fary Faye,27,,normal,ogol (ficha 17790)
+2001-0275,Beira-Mar,Lobão,36,,normal,ogol (ficha 17790)
+2001-0275,Beira-Mar,Geraldo Alves,71,,normal,ogol (ficha 17790)
+2001-0275,Braga,Barroso,6,,normal,ogol (ficha 17790)
+2001-0275,Braga,Barata,44,,normal,ogol (ficha 17790)
 2001-0276,Belenenses,César Peixoto,33,,normal,ogol (ficha 17694)
 2001-0276,Belenenses,Verona,57,,normal,ogol (ficha 17694)
 2001-0276,Belenenses,Neca,69,,normal,ogol (ficha 17694)
 2001-0276,Belenenses,Marcão,80,,normal,ogol (ficha 17694)
+2001-0277,Benfica,Anders Andersson,25,,normal,transfermarkt (ficha 2854516)
+2001-0277,Benfica,Miguel,43,,normal,transfermarkt (ficha 2854516)
+2001-0277,Benfica,Miguel,70,,normal,transfermarkt (ficha 2854516)
+2001-0277,Benfica,Edgaras Jankauskas,81,,normal,transfermarkt (ficha 2854516)
 2001-0278,União de Leiria,Derlei,67,,normal,ogol (ficha 17872)
 2001-0279,Vitória de Setúbal,Hugo Henrique,41,,normal,ogol (ficha 17827)
 2001-0279,Vitória de Setúbal,Sandro,75,,normal,ogol (ficha 17827)
 2001-0279,Vitória de Setúbal,Meyong,80,,normal,ogol (ficha 17827)
 2001-0279,Santa Clara,Sandro Barbosa,65,,normal,ogol (ficha 17827)
 2001-0279,Santa Clara,Figueiredo,84,,normal,ogol (ficha 17827)
+2001-0280,Belenenses,Marcão,9,,normal,transfermarkt (ficha 2854520)
+2001-0280,Vitória de Guimarães,André Macanga,37,,normal,transfermarkt (ficha 2854520)
+2001-0280,Vitória de Guimarães,Carlos Fangueiro,55,,penalti,transfermarkt (ficha 2854520)
+2001-0281,Boavista,Serginho Baiano,13,,normal,ogol (ficha 17641)
+2001-0281,Varzim,Vinícius,4,,normal,ogol (ficha 17641)
+2001-0281,Varzim,Vinícius,23,,penalti,ogol (ficha 17641)
+2001-0282,Porto,Benni McCarthy,33,,normal,ogol (ficha 17766)
+2001-0282,Porto,Benni McCarthy,39,,normal,ogol (ficha 17766)
+2001-0282,Porto,Benni McCarthy,74,,normal,ogol (ficha 17766)
+2001-0282,Porto,Hélder Postiga,89,,normal,ogol (ficha 17766)
 2001-0283,Farense,Hassan Nader,82,,normal,ogol (ficha 17899)
 2001-0283,Farense,Rodri,89,,normal,ogol (ficha 17899)
 2001-0283,Alverca,Ramires,15,,normal,ogol (ficha 17899)
 2001-0285,Paços de Ferreira,Carlos Carneiro,12,,normal,ogol (ficha 17741)
 2001-0287,Sporting,Mário Jardel,90,6,penalti,ogol (ficha 17613)
 2001-0287,Benfica,Edgaras Jankauskas,73,,normal,ogol (ficha 17613)
+2001-0288,Marítimo,Danny,28,,normal,ogol (ficha 17710)
+2001-0288,Marítimo,Danny,44,,normal,ogol (ficha 17710)
+2001-0288,Marítimo,Gaúcho,34,,penalti,ogol (ficha 17710)
+2001-0288,Marítimo,Gaúcho,89,,normal,ogol (ficha 17710)
 2001-0289,Belenenses,Verona,90,,normal,ogol (ficha 17687)
 2001-0289,Braga,Barata,68,,normal,ogol (ficha 17687)
+2001-0290,Porto,Benni McCarthy,37,,normal,ogol (ficha 17657)
+2001-0290,Porto,Benni McCarthy,60,,normal,ogol (ficha 17657)
+2001-0290,Porto,Benni McCarthy,74,,normal,ogol (ficha 17657)
+2001-0290,Porto,Deco,49,,normal,ogol (ficha 17657)
+2001-0290,Porto,Deco,53,,normal,ogol (ficha 17657)
+2001-0290,Santa Clara,Toñito,34,,normal,ogol (ficha 17657)
+2001-0290,Santa Clara,Iván Míner,45,,normal,ogol (ficha 17657)
+2001-0290,Santa Clara,Gábor Vayer,57,,normal,ogol (ficha 17657)
+2001-0291,Sporting,Jardel,31,,normal,transfermarkt (ficha 2854530)
+2001-0291,Vitória de Setúbal,Sandro Mendes,39,,normal,transfermarkt (ficha 2854530)
+2001-0291,Vitória de Setúbal,Hugo Henrique,41,,normal,transfermarkt (ficha 2854530)
+2001-0291,Sporting,Jardel,49,,normal,transfermarkt (ficha 2854530)
 2001-0292,Paços de Ferreira,Beto,36,,normal,ogol (ficha 17788)
 2001-0292,Paços de Ferreira,Zé Manuel,85,,normal,ogol (ficha 17788)
 2001-0293,Benfica,Argel,54,,normal,ogol (ficha 17663)
 2001-0293,Benfica,Pedro Mantorras,81,,normal,ogol (ficha 17663)
 2001-0293,Boavista,Erwin Sánchez,40,,normal,ogol (ficha 17663)
+2001-0294,Gil Vicente,José Lemos,27,,normal,ogol (ficha 17812)
+2001-0294,Gil Vicente,Paulo Alves,44,,normal,ogol (ficha 17812)
+2001-0294,Gil Vicente,Paulo Alves,46,,penalti,ogol (ficha 17812)
+2001-0294,Salgueiros,João Pedro,89,,penalti,ogol (ficha 17812)
+2001-0294,Salgueiros,João Pedro,90,,normal,ogol (ficha 17812)
+2001-0295,União de Leiria,Derlei,24,,normal,ogol (ficha 17728)
+2001-0295,União de Leiria,Jacques,42,,normal,ogol (ficha 17728)
+2001-0295,União de Leiria,Jacques,83,,normal,ogol (ficha 17728)
+2001-0295,União de Leiria,Maciel,57,,normal,ogol (ficha 17728)
+2001-0295,Farense,Ivan Djurdjevic,22,,normal,ogol (ficha 17728)
 2001-0296,Marítimo,Gaúcho,22,,normal,ogol (ficha 17854)
 2001-0297,Alverca,Quinzinho,20,,normal,ogol (ficha 17908)
 2001-0297,Alverca,Rui Borges,50,,normal,ogol (ficha 17908)
 2001-0297,Alverca,Miguel Vargas,85,,normal,ogol (ficha 17908)
 2001-0297,Vitória de Guimarães,Romeu,27,,normal,ogol (ficha 17908)
 2001-0297,Vitória de Guimarães,Hugo Cunha,77,,normal,ogol (ficha 17908)
+2001-0298,Boavista,Petit,25,,normal,transfermarkt (ficha 2854541)
+2001-0298,Vitória de Setúbal,Hugo Henrique,38,,normal,transfermarkt (ficha 2854541)
+2001-0298,Boavista,Frechaut,41,,normal,transfermarkt (ficha 2854541)
+2001-0298,Boavista,Alexandre Goulart,78,,normal,transfermarkt (ficha 2854541)
+2001-0298,Boavista,Martelinho,82,,normal,transfermarkt (ficha 2854541)
+2001-0299,Braga,Barata,23,,normal,ogol (ficha 17780)
+2001-0299,Braga,Barata,29,,normal,ogol (ficha 17780)
+2001-0299,Braga,Barata,32,,penalti,ogol (ficha 17780)
+2001-0299,Braga,Barata,67,,normal,ogol (ficha 17780)
+2001-0299,Braga,Barata,76,,normal,ogol (ficha 17780)
+2001-0299,Alverca,Manú,85,,normal,ogol (ficha 17780)
+2001-0299,Alverca,Blagojce Ruteski,86,,normal,ogol (ficha 17780)
+2001-0299,Alverca,Ramires,89,,normal,ogol (ficha 17780)
+2001-0300,Farense,Hassan Nader,38,,normal,ogol (ficha 17894)
+2001-0300,Farense,Hassan Nader,56,,penalti,ogol (ficha 17894)
+2001-0300,Farense,Carlos Costa,69,,normal,ogol (ficha 17894)
+2001-0300,Gil Vicente,Manoel,16,,normal,ogol (ficha 17894)
+2001-0300,Gil Vicente,Manoel,24,,normal,ogol (ficha 17894)
+2001-0301,Marítimo,Gaúcho,49,,normal,ogol (ficha 17699)
+2001-0301,Marítimo,Gaúcho,86,,penalti,ogol (ficha 17699)
+2001-0301,Marítimo,Kenedy,72,,normal,ogol (ficha 17699)
+2001-0301,Benfica,Pedro Mantorras,38,,normal,ogol (ficha 17699)
+2001-0301,Benfica,Pedro Mantorras,55,,normal,ogol (ficha 17699)
 2001-0302,Paços de Ferreira,Leonardo,45,,normal,ogol (ficha 17732)
 2001-0302,Porto,Deco,38,,normal,ogol (ficha 17732)
 2001-0302,Porto,Benni McCarthy,47,,normal,ogol (ficha 17732)
+2001-0303,Salgueiros,Marco Cláudio,13,,normal,transfermarkt (ficha 2854544)
+2001-0303,Varzim,Dmitriy Prokopenko,44,,normal,transfermarkt (ficha 2854544)
+2001-0303,Salgueiros,Toy,87,,normal,transfermarkt (ficha 2854544)
+2001-0304,Santa Clara,Figueiredo,26,,normal,ogol (ficha 17836)
+2001-0304,Santa Clara,Mauricio Hanuch,39,,normal,ogol (ficha 17836)
+2001-0304,Belenenses,Neca,55,,penalti,ogol (ficha 17836)
+2001-0304,Belenenses,Neca,66,,penalti,ogol (ficha 17836)
+2001-0304,Belenenses,Wilson,87,,normal,ogol (ficha 17836)
+2001-0305,Sporting,Mário Jardel,29,,normal,ogol (ficha 17620)
+2001-0305,Sporting,Mário Jardel,88,,normal,ogol (ficha 17620)
+2001-0305,Beira-Mar,Fary Faye,70,,penalti,ogol (ficha 17620)
+2001-0306,Vitória de Guimarães,Hugo Cunha,9,,normal,ogol (ficha 17753)
+2001-0306,Vitória de Guimarães,Fangueiro,24,,penalti,ogol (ficha 17753)
+2001-0306,União de Leiria,Éder Gaúcho,39,,normal,ogol (ficha 17753)
+2001-0306,União de Leiria,Jacques,57,,normal,ogol (ficha 17753)
+2001-0306,União de Leiria,Jacques,64,,normal,ogol (ficha 17753)
+2001-0306,União de Leiria,Jacques,79,,normal,ogol (ficha 17753)
 2002-0001,Vitória de Setúbal,Hugo Henrique,42,,penalti,RSSSF
 2002-0001,Boavista,Luiz Cláudio,31,,normal,RSSSF
 2002-0002,Sporting,Ricardo Quaresma,43,,normal,RSSSF
@@ -2062,7 +2484,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0047,Benfica,Petit,71,,normal,RSSSF
 2002-0047,Vitória de Setúbal,Jorginho,85,,normal,RSSSF
 2002-0048,União de Leiria,Silas,66,,normal,RSSSF
-2002-0049,Gil Vicente,Luis Loureiro,16,,normal,RSSSF
+2002-0049,Gil Vicente,Luís Loureiro,16,,normal,RSSSF
 2002-0049,Paços de Ferreira,João Armando,56,,normal,RSSSF
 2002-0050,Marítimo,Gaúcho,2,,normal,RSSSF
 2002-0050,Marítimo,Gaúcho,84,,normal,RSSSF
@@ -2119,7 +2541,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0070,Varzim,Rui Baião,55,,normal,RSSSF
 2002-0070,Varzim,Pepa,84,,normal,RSSSF
 2002-0071,Gil Vicente,Ali,11,,normal,RSSSF
-2002-0071,Gil Vicente,Luis Coentrão,30,,normal,RSSSF
+2002-0071,Gil Vicente,Luís Coentrão,30,,normal,RSSSF
 2002-0071,Gil Vicente,Casquilha,44,,normal,RSSSF
 2002-0072,Braga,Barroso,49,,normal,RSSSF
 2002-0072,Braga,Arrieta,61,,normal,RSSSF
@@ -2182,7 +2604,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0088,União de Leiria,Alhandra,45,,normal,RSSSF
 2002-0088,União de Leiria,Freddy,80,,normal,RSSSF
 2002-0088,Santa Clara,Ceará,44,,normal,RSSSF
-2002-0089,Gil Vicente,Luis Loureiro,8,,normal,RSSSF
+2002-0089,Gil Vicente,Luís Loureiro,8,,normal,RSSSF
 2002-0089,Gil Vicente,Gaspar,39,,normal,RSSSF
 2002-0089,Gil Vicente,Manoel,67,,normal,RSSSF
 2002-0089,Belenenses,Carlos Fernandes,14,,normal,RSSSF
@@ -2286,7 +2708,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0124,Marítimo,Joel Santos,65,,normal,RSSSF
 2002-0124,Gil Vicente,Nuno Amaro,47,,normal,RSSSF
 2002-0126,Beira-Mar,Ricardo Sousa,3,,normal,RSSSF
-2002-0126,Beira-Mar,Luis Manuel,31,,normal,RSSSF
+2002-0126,Beira-Mar,Luís Manuel,31,,normal,RSSSF
 2002-0126,Beira-Mar,Fary,82,,normal,RSSSF
 2002-0126,Boavista,Pedro Santos,15,,normal,RSSSF
 2002-0126,Boavista,Luiz Cláudio,51,,normal,RSSSF
@@ -2301,7 +2723,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0130,Braga,Paulo Jorge,9,,normal,RSSSF
 2002-0131,Gil Vicente,Paulo Alves,33,,normal,RSSSF
 2002-0131,Gil Vicente,Paulo Alves,69,,penalti,RSSSF
-2002-0131,Gil Vicente,Luis Loureiro,75,,normal,RSSSF
+2002-0131,Gil Vicente,Luís Loureiro,75,,normal,RSSSF
 2002-0131,Beira-Mar,Fary,44,,normal,RSSSF
 2002-0132,Moreirense,Armando,33,,normal,RSSSF
 2002-0132,Moreirense,Afonso Martins,63,,penalti,RSSSF
@@ -2322,7 +2744,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0140,Académica,Fredy,2,,normal,RSSSF
 2002-0140,Académica,Sérgio Carvalho,27,,contra,RSSSF
 2002-0140,Varzim,Sérgio Carvalho,80,,normal,RSSSF
-2002-0141,Moreirense,Vitor Pereira,41,,normal,RSSSF
+2002-0141,Moreirense,Vítor Pereira,41,,normal,RSSSF
 2002-0141,Moreirense,Demétrios,77,,normal,RSSSF
 2002-0141,Marítimo,Gaúcho,39,,normal,RSSSF
 2002-0141,Marítimo,Márcio Abreu,69,,normal,RSSSF
@@ -2344,7 +2766,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0150,Marítimo,Gaúcho,56,,normal,RSSSF
 2002-0150,Marítimo,Dinda,84,,normal,RSSSF
 2002-0151,Paços de Ferreira,Mário Sérgio,84,,normal,RSSSF
-2002-0151,Moreirense,Vitor Pereira,30,,normal,RSSSF
+2002-0151,Moreirense,Vítor Pereira,30,,normal,RSSSF
 2002-0154,Vitória de Guimarães,Rafael,48,,normal,RSSSF
 2002-0154,União de Leiria,Maciel,22,,normal,RSSSF
 2002-0154,União de Leiria,Renato,75,,normal,RSSSF
@@ -2417,7 +2839,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0183,Sporting,João Pinto,35,,normal,RSSSF
 2002-0184,Académica,Dário,7,,normal,RSSSF
 2002-0184,Académica,Dário,81,,normal,RSSSF
-2002-0185,Moreirense,Vitor Pereira,33,,normal,RSSSF
+2002-0185,Moreirense,Vítor Pereira,33,,normal,RSSSF
 2002-0185,Moreirense,Afonso Martins,93,,normal,RSSSF
 2002-0185,Braga,Abiodun,59,,normal,RSSSF
 2002-0185,Braga,Arrieta,84,,normal,RSSSF
@@ -2499,7 +2921,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0212,Gil Vicente,Rui Figueiredo,85,,normal,RSSSF
 2002-0212,Varzim,Gaspar,92,,contra,RSSSF
 2002-0213,Nacional da Madeira,Patacas,38,,normal,RSSSF
-2002-0213,Moreirense,Vitor Pereira,17,,normal,RSSSF
+2002-0213,Moreirense,Vítor Pereira,17,,normal,RSSSF
 2002-0214,Vitória de Guimarães,Fangueiro,26,,normal,RSSSF
 2002-0214,Paços de Ferreira,Renato Queirós,5,,normal,RSSSF
 2002-0214,Paços de Ferreira,Renato Queirós,44,,normal,RSSSF
@@ -2531,7 +2953,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0224,Nacional da Madeira,Rossato,12,,normal,RSSSF
 2002-0224,Nacional da Madeira,Adriano,22,,normal,RSSSF
 2002-0225,Vitória de Guimarães,Rafael,83,,normal,RSSSF
-2002-0226,Gil Vicente,Luis Coentrão,41,,normal,RSSSF
+2002-0226,Gil Vicente,Luís Coentrão,41,,normal,RSSSF
 2002-0227,Benfica,Simão,62,,penalti,RSSSF
 2002-0228,Beira-Mar,João Armando,4,,contra,RSSSF
 2002-0228,Beira-Mar,Fary,17,,normal,RSSSF
@@ -2770,7 +3192,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0012,Académica,Dário,6,,normal,RSSSF
 2003-0012,Académica,Dário,37,,normal,RSSSF
 2003-0013,Braga,Barroso,39,,penalti,RSSSF
-2003-0014,Estrela da Amadora,Julio César,76,,normal,RSSSF
+2003-0014,Estrela da Amadora,Júlio César,76,,normal,RSSSF
 2003-0014,Porto,McCarthy,62,,normal,RSSSF
 2003-0015,Paços de Ferreira,Rui Miguel,67,,normal,RSSSF
 2003-0016,Rio Ave,Junas,38,,normal,RSSSF
@@ -2838,7 +3260,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0041,Gil Vicente,Ferreira,51,,normal,RSSSF
 2003-0041,Gil Vicente,Paulo Alves,54,,normal,RSSSF
 2003-0041,Gil Vicente,Paulo Alves,61,,normal,RSSSF
-2003-0041,Gil Vicente,Luis Loureiro,91,,normal,RSSSF
+2003-0041,Gil Vicente,Luís Loureiro,91,,normal,RSSSF
 2003-0041,Estrela da Amadora,Júlio César,1,,normal,RSSSF
 2003-0042,União de Leiria,João Paulo,26,,normal,RSSSF
 2003-0042,União de Leiria,Laranjeiro,84,,normal,RSSSF
@@ -2868,7 +3290,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0054,Belenenses,Antchouet,43,,normal,RSSSF
 2003-0055,Marítimo,Marcelo Carioca,62,,normal,RSSSF
 2003-0055,Marítimo,Alan,96,,normal,RSSSF
-2003-0055,Sporting,Liedson,23,,normal,RSSSF
+2003-0055,Sporting,Liédson,23,,normal,RSSSF
 2003-0056,Moreirense,Manoel,70,,normal,RSSSF
 2003-0056,Benfica,Simão,26,,normal,RSSSF
 2003-0056,Benfica,Simão,55,,penalti,RSSSF
@@ -2920,8 +3342,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0070,União de Leiria,Douala,32,,normal,RSSSF
 2003-0070,Marítimo,Gaúcho,17,,normal,RSSSF
 2003-0070,Marítimo,Van der Gaag,84,,normal,RSSSF
-2003-0071,Sporting,Liedson,9,,normal,RSSSF
-2003-0071,Sporting,Liedson,73,,normal,RSSSF
+2003-0071,Sporting,Liédson,9,,normal,RSSSF
+2003-0071,Sporting,Liédson,73,,normal,RSSSF
 2003-0071,Sporting,João Pinto,45,,normal,RSSSF
 2003-0071,Beira-Mar,Sandro,25,,normal,RSSSF
 2003-0072,Braga,Wender,60,,normal,RSSSF
@@ -2929,7 +3351,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0073,Vitória de Guimarães,Guga,13,,normal,RSSSF
 2003-0074,Alverca,Torrão,8,,normal,RSSSF
 2003-0074,Sporting,Rochemback,29,,penalti,RSSSF
-2003-0074,Sporting,Liedson,53,,normal,RSSSF
+2003-0074,Sporting,Liédson,53,,normal,RSSSF
 2003-0075,Beira-Mar,Kingsley,33,,normal,RSSSF
 2003-0075,Beira-Mar,Sandro,67,,normal,RSSSF
 2003-0075,Beira-Mar,Juninho Petrolina,83,,normal,RSSSF
@@ -2945,7 +3367,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0078,Rio Ave,Junas,45,,normal,RSSSF
 2003-0078,Rio Ave,Jaime,49,,normal,RSSSF
 2003-0078,Rio Ave,Evandro,79,,normal,RSSSF
-2003-0078,Estrela da Amadora,Julio César,13,,normal,RSSSF
+2003-0078,Estrela da Amadora,Júlio César,13,,normal,RSSSF
 2003-0079,Porto,Alenitchev,77,,normal,RSSSF
 2003-0080,Académica,Tonel,6,,normal,RSSSF
 2003-0080,Benfica,Sokota,21,,normal,RSSSF
@@ -2963,6 +3385,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0087,Benfica,Simão,40,,normal,RSSSF
 2003-0087,Beira-Mar,Sandro,53,,normal,RSSSF
 2003-0087,Beira-Mar,Wijnhard,64,,normal,RSSSF
+2003-0088,União de Leiria,Gabriel,3,,normal,transfermarkt (ficha 2771713)
+2003-0088,União de Leiria,Paulo Gomes,28,,normal,transfermarkt (ficha 2771713)
+2003-0088,Alverca,Zeferino,46,,normal,transfermarkt (ficha 2771713)
 2003-0091,Boavista,Ricardo Sousa,69,,normal,RSSSF
 2003-0091,Boavista,Paulo Turra,72,,normal,RSSSF
 2003-0091,Nacional da Madeira,Paulo Sérgio,90,,normal,RSSSF
@@ -3029,8 +3454,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0113,Estrela da Amadora,Júlio César,35,,normal,RSSSF
 2003-0113,Sporting,Rochemback,16,,normal,RSSSF
 2003-0113,Sporting,Pedro Barbosa,40,,normal,RSSSF
-2003-0113,Sporting,Liedson,67,,normal,RSSSF
-2003-0113,Sporting,Liedson,89,,normal,RSSSF
+2003-0113,Sporting,Liédson,67,,normal,RSSSF
+2003-0113,Sporting,Liédson,89,,normal,RSSSF
 2003-0114,Gil Vicente,Casquilha,2,,normal,RSSSF
 2003-0114,Gil Vicente,Casquilha,45,,normal,RSSSF
 2003-0114,Gil Vicente,Edinho,30,,normal,RSSSF
@@ -3132,7 +3557,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0155,Porto,Maniche,14,,normal,RSSSF
 2003-0155,Porto,Maciel,21,,normal,RSSSF
 2003-0155,Porto,McCarthy,45,,normal,RSSSF
-2003-0156,Sporting,Liedson,42,,normal,RSSSF
+2003-0156,Sporting,Liédson,42,,normal,RSSSF
 2003-0156,Sporting,Pedro Barbosa,91,,normal,RSSSF
 2003-0158,Benfica,Sokota,18,,normal,RSSSF
 2003-0158,Benfica,Sokota,67,,normal,RSSSF
@@ -3152,7 +3577,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0164,Belenenses,Marco Paulo,30,,normal,RSSSF
 2003-0164,Sporting,Sá Pinto,33,,normal,RSSSF
 2003-0164,Sporting,João Pinto,67,,normal,RSSSF
-2003-0164,Sporting,Liedson,93,,normal,RSSSF
+2003-0164,Sporting,Liédson,93,,normal,RSSSF
 2003-0165,Porto,McCarthy,30,,normal,RSSSF
 2003-0165,Porto,McCarthy,45,,normal,RSSSF
 2003-0166,Académica,Marcelo,66,,normal,RSSSF
@@ -3315,7 +3740,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0233,Gil Vicente,Yuri,18,,normal,RSSSF
 2003-0233,Gil Vicente,Yuri,89,,normal,RSSSF
 2003-0234,Sporting,Carlos Martins,31,,normal,RSSSF
-2003-0234,Sporting,Liedson,89,,normal,RSSSF
+2003-0234,Sporting,Liédson,89,,normal,RSSSF
 2003-0235,Marítimo,Souza,63,,normal,RSSSF
 2003-0235,Vitória de Guimarães,Nuno Assis,22,,normal,RSSSF
 2003-0236,Rio Ave,Evandro,16,,normal,RSSSF
@@ -3335,7 +3760,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0243,Académica,Freddy,21,,normal,RSSSF
 2003-0243,Académica,Joeano,71,,normal,RSSSF
 2003-0244,Nacional da Madeira,Rossato,85,,normal,RSSSF
-2003-0245,Sporting,Liedson,88,,normal,RSSSF
+2003-0245,Sporting,Liédson,88,,normal,RSSSF
 2003-0246,Benfica,Sokota,7,,normal,RSSSF
 2003-0246,Benfica,Luisão,16,,normal,RSSSF
 2003-0247,Braga,Foley,86,,normal,RSSSF
@@ -3355,7 +3780,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0256,Braga,Henrique,75,,normal,RSSSF
 2003-0256,Braga,Henrique,85,,normal,RSSSF
 2003-0256,Sporting,Silva,11,,normal,RSSSF
-2003-0256,Sporting,Liedson,31,,normal,RSSSF
+2003-0256,Sporting,Liédson,31,,normal,RSSSF
 2003-0256,Sporting,Pedro Barbosa,67,,penalti,RSSSF
 2003-0257,Moreirense,Tito,28,,normal,RSSSF
 2003-0257,Moreirense,Lito,75,,normal,RSSSF
@@ -3381,9 +3806,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0264,Nacional da Madeira,Rossato,76,,normal,RSSSF
 2003-0264,Gil Vicente,Yuri,4,,normal,RSSSF
 2003-0265,Porto,Ricardo Carvalho,85,,normal,RSSSF
-2003-0266,Sporting,Liedson,33,,normal,RSSSF
-2003-0266,Sporting,Liedson,58,,normal,RSSSF
-2003-0266,Sporting,Liedson,82,,normal,RSSSF
+2003-0266,Sporting,Liédson,33,,normal,RSSSF
+2003-0266,Sporting,Liédson,58,,normal,RSSSF
+2003-0266,Sporting,Liédson,82,,normal,RSSSF
 2003-0266,Sporting,Niculae,78,,normal,RSSSF
 2003-0267,União de Leiria,Freddy,27,,normal,RSSSF
 2003-0267,União de Leiria,Renato,82,,normal,RSSSF
@@ -3394,7 +3819,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0269,Belenenses,Antchouet,13,,normal,RSSSF
 2003-0271,Boavista,Frechaut,83,,normal,RSSSF
 2003-0271,Boavista,Fary,88,,normal,RSSSF
-2003-0271,Sporting,Liedson,59,,normal,RSSSF
+2003-0271,Sporting,Liédson,59,,normal,RSSSF
 2003-0272,Benfica,Miguel,1,,normal,RSSSF
 2003-0272,Benfica,Sokota,24,,normal,RSSSF
 2003-0272,Benfica,Simão,30,,normal,RSSSF
@@ -3477,8 +3902,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0001,Belenenses,Antchouet,45,,normal,RSSSF
 2004-0001,Belenenses,Lourenço,63,,penalti,RSSSF
 2004-0002,Sporting,Marcos António,18,,contra,RSSSF
-2004-0002,Sporting,Liedson,26,,normal,RSSSF
-2004-0002,Sporting,Liedson,76,,normal,RSSSF
+2004-0002,Sporting,Liédson,26,,normal,RSSSF
+2004-0002,Sporting,Liédson,76,,normal,RSSSF
 2004-0002,Gil Vicente,Marcos António,74,,normal,RSSSF
 2004-0002,Gil Vicente,Fábio,80,,normal,RSSSF
 2004-0003,Beira-Mar,Alcaraz,63,,normal,RSSSF
@@ -3596,8 +4021,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0045,Marítimo,Bibishkov,95,,normal,RSSSF
 2004-0046,Braga,Bruno Tiago,61,,contra,RSSSF
 2004-0047,Estoril,João Paulo,51,,normal,RSSSF
-2004-0047,Sporting,Liedson,6,,normal,RSSSF
-2004-0047,Sporting,Liedson,19,,normal,RSSSF
+2004-0047,Sporting,Liédson,6,,normal,RSSSF
+2004-0047,Sporting,Liédson,19,,normal,RSSSF
 2004-0047,Sporting,Hugo Viana,62,,normal,RSSSF
 2004-0047,Sporting,Hugo Viana,84,,normal,RSSSF
 2004-0048,Marítimo,Wénio,47,,normal,RSSSF
@@ -3619,7 +4044,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0056,Vitória de Setúbal,Jorginho,24,,normal,RSSSF
 2004-0056,Vitória de Setúbal,Manuel José,52,,normal,RSSSF
 2004-0056,Vitória de Setúbal,Ricardo Chaves,77,,normal,RSSSF
-2004-0058,Sporting,Liedson,85,,normal,RSSSF
+2004-0058,Sporting,Liédson,85,,normal,RSSSF
 2004-0058,Sporting,Douala,86,,normal,RSSSF
 2004-0059,Académica,Paulo Adriano,23,,normal,RSSSF
 2004-0060,União de Leiria,Fábio Felício,50,,normal,RSSSF
@@ -3635,8 +4060,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0064,Nacional da Madeira,Adriano,94,,normal,RSSSF
 2004-0064,Porto,Diego,1,,normal,RSSSF
 2004-0064,Porto,McCarthy,51,,normal,RSSSF
-2004-0065,Sporting,Liedson,48,,normal,RSSSF
-2004-0065,Sporting,Liedson,88,,normal,RSSSF
+2004-0065,Sporting,Liédson,48,,normal,RSSSF
+2004-0065,Sporting,Liédson,88,,normal,RSSSF
 2004-0065,Sporting,Custódio,72,,normal,RSSSF
 2004-0066,Belenenses,Antchouet,15,,normal,RSSSF
 2004-0066,Boavista,André Barreto,7,,normal,RSSSF
@@ -3696,7 +4121,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0088,Sporting,Hugo Viana,43,,normal,RSSSF
 2004-0088,Sporting,Hugo Viana,44,,normal,RSSSF
 2004-0088,Sporting,Custódio,49,,normal,RSSSF
-2004-0088,Sporting,Liedson,81,,normal,RSSSF
+2004-0088,Sporting,Liédson,81,,normal,RSSSF
 2004-0088,Sporting,Pinilla,92,,normal,RSSSF
 2004-0088,Boavista,Flores,78,,normal,RSSSF
 2004-0090,Rio Ave,Evandro,45,,normal,RSSSF
@@ -3748,7 +4173,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0106,Sporting,Pinilla,8,,normal,RSSSF
 2004-0106,Sporting,Carlos Martins,21,,normal,RSSSF
 2004-0106,Sporting,Hugo Viana,65,,normal,RSSSF
-2004-0106,Sporting,Liedson,94,,normal,RSSSF
+2004-0106,Sporting,Liédson,94,,normal,RSSSF
 2004-0106,Moreirense,Afonso Martins,56,,normal,RSSSF
 2004-0107,União de Leiria,Fangueiro,13,,normal,RSSSF
 2004-0108,Porto,Jorge Costa,24,,normal,RSSSF
@@ -3759,8 +4184,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0111,Vitória de Guimarães,Nuno Assis,24,,normal,RSSSF
 2004-0112,Académica,Dário,51,,normal,RSSSF
 2004-0112,Académica,Luciano,57,,penalti,RSSSF
-2004-0112,Sporting,Liedson,19,,normal,RSSSF
-2004-0112,Sporting,Liedson,23,,normal,RSSSF
+2004-0112,Sporting,Liédson,19,,normal,RSSSF
+2004-0112,Sporting,Liédson,23,,normal,RSSSF
 2004-0112,Sporting,Rogério,75,,normal,RSSSF
 2004-0113,Penafiel,Clayton,59,,normal,RSSSF
 2004-0114,Gil Vicente,Braima,31,,normal,RSSSF
@@ -3811,7 +4236,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0134,Vitória de Guimarães,Silva,10,,normal,RSSSF
 2004-0134,Vitória de Guimarães,Silva,70,,normal,RSSSF
 2004-0134,Sporting,Beto,31,,normal,RSSSF
-2004-0134,Sporting,Liedson,44,,normal,RSSSF
+2004-0134,Sporting,Liédson,44,,normal,RSSSF
 2004-0134,Sporting,Carlos Martins,55,,normal,RSSSF
 2004-0134,Sporting,Carlos Martins,82,,normal,RSSSF
 2004-0135,Marítimo,Pena,13,,normal,RSSSF
@@ -3822,8 +4247,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0137,Boavista,Zé Manuel,28,,penalti,RSSSF
 2004-0137,Boavista,Diogo Valente,90,,normal,RSSSF
 2004-0137,Vitória de Guimarães,Alex,56,,normal,RSSSF
-2004-0138,Sporting,Liedson,22,,normal,RSSSF
-2004-0138,Sporting,Liedson,68,,normal,RSSSF
+2004-0138,Sporting,Liédson,22,,normal,RSSSF
+2004-0138,Sporting,Liédson,68,,normal,RSSSF
 2004-0138,Benfica,Nuno Gomes,26,,normal,RSSSF
 2004-0139,Beira-Mar,Paul Murray,43,,normal,ogol (ficha 86905)
 2004-0139,Braga,Wender,66,,normal,ogol (ficha 86905)
@@ -3847,7 +4272,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0151,Nacional da Madeira,Adriano,19,,normal,RSSSF
 2004-0151,Nacional da Madeira,Adriano,93,,normal,RSSSF
 2004-0151,Nacional da Madeira,Emerson,22,,normal,RSSSF
-2004-0151,Sporting,Liedson,61,,penalti,RSSSF
+2004-0151,Sporting,Liédson,61,,penalti,RSSSF
 2004-0151,Sporting,Custódio,63,,normal,RSSSF
 2004-0152,Rio Ave,Paulo César,18,,normal,RSSSF
 2004-0152,Rio Ave,Idalécio,47,,normal,RSSSF
@@ -3866,7 +4291,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0158,Vitória de Setúbal,Bruno Moraes,46,,normal,RSSSF
 2004-0159,Sporting,Sá Pinto,29,,normal,RSSSF
 2004-0159,Sporting,Sá Pinto,61,,normal,RSSSF
-2004-0159,Sporting,Liedson,77,,normal,RSSSF
+2004-0159,Sporting,Liédson,77,,normal,RSSSF
 2004-0161,Rio Ave,Franco,59,,normal,RSSSF
 2004-0161,Rio Ave,Ricardo Nascimento,85,,penalti,RSSSF
 2004-0161,Estoril,Arrieta,2,,penalti,RSSSF
@@ -3926,8 +4351,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0185,Marítimo,Silas,68,,normal,RSSSF
 2004-0185,Marítimo,Alan,75,,normal,RSSSF
 2004-0186,Moreirense,Orlando,75,,normal,RSSSF
-2004-0189,Sporting,Liedson,10,,normal,RSSSF
-2004-0189,Sporting,Liedson,41,,normal,RSSSF
+2004-0187,Penafiel,Roberto,3,,normal,transfermarkt (ficha 28840)
+2004-0187,Penafiel,Wesley,10,,normal,transfermarkt (ficha 28840)
+2004-0187,Penafiel,Ousmane N'Doye,90,,normal,transfermarkt (ficha 28840)
+2004-0189,Sporting,Liédson,10,,normal,RSSSF
+2004-0189,Sporting,Liédson,41,,normal,RSSSF
 2004-0189,Sporting,Sá Pinto,35,,penalti,RSSSF
 2004-0189,Sporting,Sá Pinto,42,,normal,RSSSF
 2004-0189,Sporting,Hugo Viana,53,,normal,RSSSF
@@ -3966,16 +4394,22 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0206,Benfica,Geovanni,75,,normal,RSSSF
 2004-0207,Sporting,Niculae,9,,normal,RSSSF
 2004-0207,Sporting,Rochemback,7,,normal,RSSSF
-2004-0207,Sporting,Liedson,86,,normal,RSSSF
-2004-0207,Sporting,Liedson,90,,penalti,RSSSF
+2004-0207,Sporting,Liédson,86,,normal,RSSSF
+2004-0207,Sporting,Liédson,90,,penalti,RSSSF
 2004-0208,Gil Vicente,Carlos Carneiro,64,,normal,RSSSF
 2004-0208,Vitória de Guimarães,Ednilson,37,,contra,RSSSF
 2004-0208,Vitória de Guimarães,Djurdjevic,44,,normal,RSSSF
 2004-0208,Vitória de Guimarães,Cléber,86,,normal,RSSSF
+2004-0209,Estoril,Dorival,16,,normal,transfermarkt (ficha 28864)
+2004-0209,Boavista,Hugo Almeida,26,,normal,transfermarkt (ficha 28864)
+2004-0209,Estoril,Ibón Arrieta,83,,normal,transfermarkt (ficha 28864)
+2004-0209,Boavista,Zé Manuel,84,,normal,transfermarkt (ficha 28864)
+2004-0209,Estoril,Ibón Arrieta,87,,normal,transfermarkt (ficha 28864)
+2004-0209,Boavista,Hélder Rosário,90,4,normal,transfermarkt (ficha 28864)
 2004-0210,Penafiel,Wesley,1,,normal,RSSSF
 2004-0210,Porto,Pedro Manuel,80,,normal,RSSSF
 2004-0210,Porto,McCarthy,93,,normal,RSSSF
-2004-0211,Belenenses,Pelé,59,,normal,RSSSF
+2004-0211,Belenenses,Pelé ,59,,normal,RSSSF
 2004-0212,Marítimo,Silas,90,,normal,RSSSF
 2004-0212,Académica,Marcel,11,,normal,RSSSF
 2004-0213,Benfica,Nuno Gomes,49,,normal,RSSSF
@@ -4031,10 +4465,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0233,União de Leiria,Ferreira,68,,normal,RSSSF
 2004-0233,Académica,Paulo Adriano,12,,normal,RSSSF
 2004-0233,Académica,Dário,16,,normal,RSSSF
-2004-0234,Sporting,Liedson,62,,penalti,RSSSF
+2004-0234,Sporting,Liédson,62,,penalti,RSSSF
 2004-0234,Sporting,Carlos Martins,94,,normal,RSSSF
-2004-0236,Sporting,Liedson,20,,normal,RSSSF
-2004-0236,Sporting,Liedson,70,,penalti,RSSSF
+2004-0236,Sporting,Liédson,20,,normal,RSSSF
+2004-0236,Sporting,Liédson,70,,penalti,RSSSF
 2004-0236,Sporting,Beto,29,,normal,RSSSF
 2004-0236,Sporting,Carlos Martins,82,,normal,RSSSF
 2004-0237,Académica,José Castro,7,,normal,RSSSF
@@ -4062,7 +4496,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0245,Boavista,Cadú,52,,normal,RSSSF
 2004-0246,Penafiel,Roberto,44,,normal,RSSSF
 2004-0247,Rio Ave,Miguelito,91,,normal,RSSSF
-2004-0248,Sporting,Liedson,85,,normal,RSSSF
+2004-0248,Sporting,Liédson,85,,normal,RSSSF
 2004-0249,Vitória de Guimarães,Marco Ferreira,70,,normal,RSSSF
 2004-0252,Braga,João Tomás,17,,normal,RSSSF
 2004-0253,Beira-Mar,Beto,75,,normal,RSSSF
@@ -4083,7 +4517,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0261,Moreirense,Fernando,68,,normal,RSSSF
 2004-0261,Sporting,Douala,32,,normal,RSSSF
 2004-0261,Sporting,Sá Pinto,72,,normal,RSSSF
-2004-0261,Sporting,Liedson,75,,normal,RSSSF
+2004-0261,Sporting,Liédson,75,,normal,RSSSF
 2004-0262,Belenenses,Paulo Sérgio,69,,normal,RSSSF
 2004-0263,Boavista,Hélder Rosário,13,,normal,RSSSF
 2004-0263,Moreirense,Lito,64,,normal,RSSSF
@@ -4133,7 +4567,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0289,Moreirense,Nei,87,,normal,RSSSF
 2004-0289,Moreirense,Eriverton,75,,normal,RSSSF
 2004-0290,Benfica,Luisão,83,,normal,RSSSF
-2004-0291,Braga,Cesinha,37,,normal,RSSSF
+2004-0291,Braga,Césinha,37,,normal,RSSSF
 2004-0291,Beira-Mar,Tanque Silva,4,,normal,RSSSF
 2004-0292,Gil Vicente,Nandinho,48,,normal,ogol (ficha 87054)
 2004-0293,Marítimo,Manduca,7,,normal,RSSSF
@@ -4159,7 +4593,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0301,Marítimo,Silas,89,,normal,RSSSF
 2004-0302,Moreirense,Eriverton,84,,normal,RSSSF
 2004-0302,Moreirense,Nei,86,,normal,RSSSF
-2004-0302,Braga,João Tomas,5,,normal,RSSSF
+2004-0302,Braga,João Tomás,5,,normal,RSSSF
 2004-0303,Penafiel,Wesley,8,,normal,RSSSF
 2004-0303,Gil Vicente,Carlos Carneiro,37,,normal,RSSSF
 2004-0303,Gil Vicente,Nandinho,53,,normal,RSSSF
@@ -4185,7 +4619,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0007,Porto,Ricardo Costa,57,,normal,RSSSF
 2005-0008,Naval 1º de Maio,Bruno Fogaça,62,,normal,RSSSF
 2005-0008,Naval 1º de Maio,Lito,74,,normal,RSSSF
-2005-0009,Braga,Cesinha,9,,normal,RSSSF
+2005-0009,Braga,Césinha,9,,normal,RSSSF
 2005-0010,Naval 1º de Maio,Bruno Fogaça,55,,normal,RSSSF
 2005-0010,Naval 1º de Maio,César Peixoto,85,,contra,RSSSF
 2005-0010,Porto,César Peixoto,45,,normal,RSSSF
@@ -4218,7 +4652,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0020,Porto,André,71,,normal,RSSSF
 2005-0020,Porto,Jader,44,,normal,RSSSF
 2005-0021,Sporting,Luís Loureiro,38,,normal,RSSSF
-2005-0021,Sporting,Liedson,75,,normal,RSSSF
+2005-0021,Sporting,Liédson,75,,normal,RSSSF
 2005-0021,Benfica,Simão,64,,normal,RSSSF
 2005-0022,Vitória de Setúbal,Fábio,55,,normal,RSSSF
 2005-0023,Boavista,Fary,26,,normal,RSSSF
@@ -4326,7 +4760,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0068,Gil Vicente,Gregory,50,,normal,RSSSF
 2005-0068,Gil Vicente,Carlos Carneiro,69,,normal,RSSSF
 2005-0068,Sporting,Douala,45,,normal,RSSSF
-2005-0068,Sporting,Liedson,91,,normal,RSSSF
+2005-0068,Sporting,Liédson,91,,normal,RSSSF
 2005-0069,Marítimo,Kanu,22,,normal,RSSSF
 2005-0069,Marítimo,Manduca,28,,normal,RSSSF
 2005-0069,Naval 1º de Maio,Gilmar,77,,normal,RSSSF
@@ -4341,7 +4775,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0075,Boavista,João Pinto,46,,normal,RSSSF
 2005-0075,Boavista,William Souza,55,,normal,RSSSF
 2005-0075,Sporting,Nani,21,,normal,RSSSF
-2005-0075,Sporting,Liedson,24,,normal,RSSSF
+2005-0075,Sporting,Liédson,24,,normal,RSSSF
 2005-0076,Nacional da Madeira,André Pinto,43,,normal,RSSSF
 2005-0076,Nacional da Madeira,Goulart,76,,normal,RSSSF
 2005-0077,Penafiel,Bruno Amaro,76,,normal,RSSSF
@@ -4377,7 +4811,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0090,Académica,Marcel,15,,normal,RSSSF
 2005-0091,Vitória de Guimarães,Benachour,38,,normal,RSSSF
 2005-0091,Vitória de Guimarães,Paulo Sérgio,55,,normal,RSSSF
-2005-0092,Braga,Cesinha,68,,normal,RSSSF
+2005-0092,Braga,Césinha,68,,normal,RSSSF
 2005-0092,Braga,Bevacqua,87,,normal,RSSSF
 2005-0092,Braga,Bevacqua,95,,normal,RSSSF
 2005-0092,Benfica,Anderson,20,,normal,RSSSF
@@ -4393,7 +4827,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0096,Vitória de Setúbal,Pedro Oliveira,71,,normal,RSSSF
 2005-0096,Vitória de Setúbal,Fábio,77,,normal,RSSSF
 2005-0096,Vitória de Setúbal,Fábio,82,,normal,RSSSF
-2005-0097,Sporting,Liedson,59,,normal,RSSSF
+2005-0097,Sporting,Liédson,59,,normal,RSSSF
 2005-0098,Nacional da Madeira,André Pinto,65,,normal,RSSSF
 2005-0098,Nacional da Madeira,Miguelito,90,,normal,RSSSF
 2005-0099,Marítimo,Manduca,38,,penalti,RSSSF
@@ -4456,7 +4890,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0131,Estrela da Amadora,Anselmo,45,,normal,RSSSF
 2005-0131,União de Leiria,Paulo César,11,,normal,RSSSF
 2005-0131,União de Leiria,Paulo César,30,,normal,RSSSF
-2005-0132,Marítimo,Rincon,70,,normal,RSSSF
+2005-0132,Marítimo,Rincón,70,,normal,RSSSF
 2005-0133,Porto,Lucho González,39,,normal,RSSSF
 2005-0133,Porto,Lucho González,45,,penalti,RSSSF
 2005-0133,Porto,Lisandro López,54,,normal,RSSSF
@@ -4464,8 +4898,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0134,Rio Ave,Zé Gomes,63,,normal,RSSSF
 2005-0135,Boavista,Cadú,34,,normal,RSSSF
 2005-0135,Vitória de Guimarães,Saganowski,50,,normal,RSSSF
-2005-0136,Sporting,Liedson,32,,normal,RSSSF
-2005-0136,Sporting,Liedson,54,,normal,RSSSF
+2005-0136,Sporting,Liédson,32,,normal,RSSSF
+2005-0136,Sporting,Liédson,54,,normal,RSSSF
 2005-0136,Sporting,Tonel,43,,normal,RSSSF
 2005-0137,Belenenses,Meyong,46,,normal,RSSSF
 2005-0138,Gil Vicente,Gouveia,49,,normal,RSSSF
@@ -4493,8 +4927,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0147,Braga,Wender,32,,normal,RSSSF
 2005-0147,Braga,Wender,79,,normal,RSSSF
 2005-0147,Braga,João Tomás,36,,normal,RSSSF
-2005-0147,Sporting,Liedson,69,,normal,RSSSF
-2005-0147,Sporting,Liedson,73,,normal,RSSSF
+2005-0147,Sporting,Liédson,69,,normal,RSSSF
+2005-0147,Sporting,Liédson,73,,normal,RSSSF
 2005-0148,Marítimo,Rincón,34,,normal,RSSSF
 2005-0148,Marítimo,Marcinho,45,,normal,RSSSF
 2005-0148,Académica,Joeano,15,,normal,RSSSF
@@ -4552,8 +4986,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0172,Boavista,Paulo Jorge,20,,normal,RSSSF
 2005-0173,Benfica,Simão,28,,penalti,RSSSF
 2005-0173,Sporting,Sá Pinto,65,,penalti,RSSSF
-2005-0173,Sporting,Liedson,74,,normal,RSSSF
-2005-0173,Sporting,Liedson,83,,normal,RSSSF
+2005-0173,Sporting,Liédson,74,,normal,RSSSF
+2005-0173,Sporting,Liédson,83,,normal,RSSSF
 2005-0174,Naval 1º de Maio,Lito,30,,normal,RSSSF
 2005-0174,Naval 1º de Maio,Fajardo,68,,normal,RSSSF
 2005-0175,Belenenses,Ahamada,20,,normal,RSSSF
@@ -4592,7 +5026,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0188,Vitória de Guimarães,Dário,45,,normal,RSSSF
 2005-0188,Vitória de Guimarães,Saganowski,61,,normal,RSSSF
 2005-0188,Belenenses,Romeu,43,,normal,RSSSF
-2005-0188,Belenenses,Ruben Amorim,64,,normal,RSSSF
+2005-0188,Belenenses,Rúben Amorim,64,,normal,RSSSF
 2005-0189,Porto,Lucho González,55,,normal,RSSSF
 2005-0189,Braga,João Tomás,88,,penalti,RSSSF
 2005-0190,Boavista,João Pinto,45,,normal,RSSSF
@@ -4626,7 +5060,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0201,Vitória de Guimarães,Neca,70,,normal,RSSSF
 2005-0202,Estrela da Amadora,Maurício,74,,normal,RSSSF
 2005-0202,Belenenses,Silas,35,,normal,RSSSF
-2005-0202,Belenenses,Ruben Amorim,38,,normal,RSSSF
+2005-0202,Belenenses,Rúben Amorim,38,,normal,RSSSF
 2005-0203,Gil Vicente,João Pedro,21,,normal,RSSSF
 2005-0203,Gil Vicente,Mateus,23,,normal,RSSSF
 2005-0203,Gil Vicente,Gregory,39,,normal,RSSSF
@@ -4634,7 +5068,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0203,Académica,Joeano,7,,normal,RSSSF
 2005-0203,Académica,Joeano,35,,penalti,RSSSF
 2005-0203,Académica,Joeano,72,,normal,RSSSF
-2005-0204,Braga,Cesinha,65,,normal,RSSSF
+2005-0204,Braga,Césinha,65,,normal,RSSSF
 2005-0205,Penafiel,Orahovac,45,,normal,RSSSF
 2005-0205,Nacional da Madeira,Goulart,11,,normal,RSSSF
 2005-0205,Nacional da Madeira,Chilikov,66,,normal,RSSSF
@@ -4643,7 +5077,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0207,Vitória de Setúbal,Carlitos,52,,normal,RSSSF
 2005-0208,Boavista,João Pinto,9,,normal,RSSSF
 2005-0209,Sporting,João Moutinho,2,,normal,RSSSF
-2005-0209,Sporting,Liedson,57,,normal,RSSSF
+2005-0209,Sporting,Liédson,57,,normal,RSSSF
 2005-0209,Sporting,Nani,90,,penalti,RSSSF
 2005-0210,Nacional da Madeira,Chilikov,37,,normal,RSSSF
 2005-0210,Vitória de Guimarães,Wesley,14,,normal,RSSSF
@@ -4740,7 +5174,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0254,Benfica,Miccoli,23,,normal,RSSSF
 2005-0254,Benfica,Karagounis,30,,normal,RSSSF
 2005-0255,Naval 1º de Maio,Fajardo,82,,normal,RSSSF
-2005-0256,Sporting,Liedson,80,,normal,RSSSF
+2005-0256,Sporting,Liédson,80,,normal,RSSSF
 2005-0257,Boavista,Paulo Jorge,10,,normal,RSSSF
 2005-0257,Marítimo,Zé Carlos,76,,normal,RSSSF
 2005-0258,Estrela da Amadora,Manú,68,,normal,RSSSF
@@ -4809,7 +5243,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0283,Nacional da Madeira,Ricardo Fernandes,88,,normal,RSSSF
 2005-0283,Benfica,Miccoli,47,,normal,RSSSF
 2005-0284,Paços de Ferreira,Edson,10,,normal,RSSSF
-2005-0284,Belenenses,Ruben Amorim,27,,normal,RSSSF
+2005-0284,Belenenses,Rúben Amorim,27,,normal,RSSSF
 2005-0286,União de Leiria,Fábio Felício,70,,normal,RSSSF
 2005-0286,Estrela da Amadora,Rui Duarte,43,,normal,RSSSF
 2005-0287,Marítimo,Zé Carlos,35,,normal,RSSSF
@@ -4831,7 +5265,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0296,Vitória de Guimarães,Antchouet,84,,normal,RSSSF
 2005-0297,Rio Ave,Milhazes,27,,normal,RSSSF
 2005-0297,Sporting,Nani,18,,normal,RSSSF
-2005-0297,Sporting,Liedson,21,,normal,RSSSF
+2005-0297,Sporting,Liédson,21,,normal,RSSSF
 2005-0297,Sporting,Danielson,57,,contra,RSSSF
 2005-0298,Boavista,Paulo Jorge,71,,normal,RSSSF
 2005-0298,Porto,Lisandro López,20,,normal,RSSSF
@@ -4887,7 +5321,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0012,Belenenses,Salazar Alves Jose Pedro,21,,normal,ESPN
 2006-0012,Belenenses,Paulo Roma,83,,normal,ESPN
 2006-0013,Porto,Pedro Viegas e Silva Gomes Rui Duarte,55,,contra,ESPN
-2006-0013,Porto,Raul Meireles,81,,normal,ESPN
+2006-0013,Porto,Raúl Meireles,81,,normal,ESPN
 2006-0013,Porto,Lucho González,88,,normal,ESPN
 2006-0014,Paços de Ferreira,Carlos Ronny,30,,normal,ESPN
 2006-0014,Paços de Ferreira,Carlos Ronny,62,,normal,ESPN
@@ -5198,7 +5632,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0147,Belenenses,Salazar Alves Jose Pedro,70,,normal,ESPN
 2006-0148,Porto,Lisandro López,18,,normal,ESPN
 2006-0148,Porto,Lucho González,70,,normal,ESPN
-2006-0148,Porto,Raul Meireles,74,,normal,ESPN
+2006-0148,Porto,Raúl Meireles,74,,normal,ESPN
 2006-0148,Porto,Alan,76,,normal,ESPN
 2006-0148,Porto,Vieira Louzada Adriano,87,,penalti,ESPN
 2006-0149,Nacional da Madeira,Clementino Diego,54,,normal,ESPN
@@ -5236,7 +5670,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0164,Paços de Ferreira,Alves Washington Regufe Geraldo,12,,normal,ESPN
 2006-0164,Paços de Ferreira,Moreira Nunes Renato Queiros,80,,normal,ESPN
 2006-0166,Porto,Vieira Louzada Adriano,18,,normal,ESPN
-2006-0166,Porto,Raul Meireles,27,,normal,ESPN
+2006-0166,Porto,Raúl Meireles,27,,normal,ESPN
 2006-0166,Marítimo,Darl Douglas,88,,normal,ESPN
 2006-0167,Vitória de Setúbal,Kevin Amuneke,12,,normal,ESPN
 2006-0167,Desportivo das Aves,Goncalves Paulo Sergio,24,,normal,ESPN
@@ -5430,7 +5864,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0008,Naval 1º de Maio,Junior Afonso Santos Paulao,89,,normal,ESPN
 2007-0009,Braga,Paulo Silva Cesar Peixoto,24,,penalti,ESPN
 2007-0009,Braga,Vanderson Valter Almeida Vandinho,57,,normal,ESPN
-2007-0011,União de Leiria,Joao Paulo,47,,normal,ESPN
+2007-0011,União de Leiria,João Paulo,47,,normal,ESPN
 2007-0011,Académica,Pinto Chaves Joeano,62,,penalti,ESPN
 2007-0012,Marítimo,Elias de Oliveira Rosa Kanu,2,,normal,ESPN
 2007-0012,Marítimo,Elias de Oliveira Rosa Kanu,20,,normal,ESPN
@@ -5440,7 +5874,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0013,Estrela da Amadora,Garcia Borges Mateus,61,,normal,ESPN
 2007-0014,Paços de Ferreira,Nobre de Jesus Edson,50,,normal,ESPN
 2007-0014,Leixões,Marco Cadete,75,,normal,ESPN
-2007-0015,Porto,Raul Meireles,54,,normal,ESPN
+2007-0015,Porto,Raúl Meireles,54,,normal,ESPN
 2007-0016,Nacional da Madeira,Marcelo Lopez Lipatin,8,,normal,ESPN
 2007-0016,Vitória de Setúbal,Sobrinho Paulo Roberto,19,,normal,ESPN
 2007-0017,Leixões,Paulo Machado,5,,normal,ESPN
@@ -5470,7 +5904,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0026,Benfica,Nuno Gomes,52,,normal,ESPN
 2007-0028,Porto,Lisandro López,56,,normal,ESPN
 2007-0029,Académica,Jorge Leal Rodrigues Helder Barbosa,86,,normal,ESPN
-2007-0030,União de Leiria,Joao Paulo,15,,normal,ESPN
+2007-0030,União de Leiria,João Paulo,15,,normal,ESPN
 2007-0030,Belenenses,do Nascimento Evandro Paulista,55,,normal,ESPN
 2007-0030,Belenenses,Hugo Silva,72,,normal,ESPN
 2007-0031,Sporting,Da Silva Muniz Liedson,8,,normal,ESPN
@@ -5521,7 +5955,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0056,Paços de Ferreira,Jose Emilio Furtado,76,,normal,ESPN
 2007-0056,Paços de Ferreira,Moreira Nunes Renato Queiros,78,,normal,ESPN
 2007-0056,Estrela da Amadora,Goncalves Cardoso Anselmo,87,,normal,ESPN
-2007-0057,União de Leiria,Joao Paulo,16,,normal,ESPN
+2007-0057,União de Leiria,João Paulo,16,,normal,ESPN
 2007-0057,Vitória de Guimarães,Miljan Mrdakovic,46,,normal,ESPN
 2007-0057,Vitória de Guimarães,Tiago Andre Coelho Lopes Rabiola,90,4,normal,ESPN
 2007-0060,Vitória de Setúbal,Faustino Auri,28,,normal,ESPN
@@ -5579,7 +6013,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0076,Braga,Roland Linz,63,,normal,ESPN
 2007-0076,Braga,Luis Pereira de Sousa Jorginho,65,,normal,ESPN
 2007-0077,Porto,Lisandro López,24,,normal,ESPN
-2007-0077,Porto,Raul Meireles,49,,normal,ESPN
+2007-0077,Porto,Raúl Meireles,49,,normal,ESPN
 2007-0077,Estrela da Amadora,Fernandes Mauricio,85,,normal,ESPN
 2007-0077,Estrela da Amadora,Garcia Borges Mateus,90,,penalti,ESPN
 2007-0078,Naval 1º de Maio,Oliveira Marcelinho,57,,normal,ESPN
@@ -5633,7 +6067,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0102,Vitória de Setúbal,da Silva Edinho,56,,normal,ESPN
 2007-0103,Leixões,Alcantara Ballesteros Roberto,3,,normal,ESPN
 2007-0103,Leixões,Diogo Valente,25,,normal,ESPN
-2007-0103,União de Leiria,Joao Paulo,90,,normal,ESPN
+2007-0103,União de Leiria,João Paulo,90,,normal,ESPN
 2007-0104,Marítimo,Bruno Franca Fogaca,60,,normal,ESPN
 2007-0104,Sporting,Quaresma Farias Edigle,71,,contra,ESPN
 2007-0104,Sporting,Simon Vukcevic,88,,normal,ESPN
@@ -5671,8 +6105,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0117,Marítimo,Grégory,22,,normal,ESPN
 2007-0118,Paços de Ferreira,Carlos Morais Tiago Valente,56,,normal,ESPN
 2007-0118,Paços de Ferreira,Wesley Lopes da Silva,67,,normal,ESPN
-2007-0118,União de Leiria,Joao Paulo,79,,normal,ESPN
-2007-0119,Porto,Raul Meireles,58,,normal,ESPN
+2007-0118,União de Leiria,João Paulo,79,,normal,ESPN
+2007-0119,Porto,Raúl Meireles,58,,normal,ESPN
 2007-0120,Belenenses,Evandro Roncatto,51,,normal,ESPN
 2007-0120,Nacional da Madeira,Marcelo Lopez Lipatin,63,,normal,ESPN
 2007-0121,Paços de Ferreira,Nobre de Jesus Edson,8,,normal,ESPN
@@ -5680,12 +6114,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0121,Paços de Ferreira,Wesley Lopes da Silva,33,,normal,ESPN
 2007-0121,Paços de Ferreira,Wesley Lopes da Silva,43,,normal,ESPN
 2007-0123,Porto,Lisandro López,4,,normal,ESPN
-2007-0123,Porto,Raul Meireles,17,,normal,ESPN
+2007-0123,Porto,Raúl Meireles,17,,normal,ESPN
 2007-0123,Porto,Lisandro López,81,,normal,ESPN
 2007-0123,Porto,Ernesto Antonio Farias,90,2,normal,ESPN
 2007-0124,Sporting,Antonio Leone,81,,normal,ESPN
 2007-0124,Académica,Milos Pavlovic,90,3,normal,ESPN
-2007-0126,União de Leiria,Joao Paulo,13,,normal,ESPN
+2007-0126,União de Leiria,João Paulo,13,,normal,ESPN
 2007-0126,Boavista,Anderson Da Silva Marcelao,59,,normal,ESPN
 2007-0126,Boavista,Jorge Ribeiro,76,,normal,ESPN
 2007-0126,Boavista,Faye Fary,85,,normal,ESPN
@@ -5702,8 +6136,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0133,Estrela da Amadora,Manuel Borges Vitor Moreno,90,,normal,ESPN
 2007-0134,Sporting,Simon Vukcevic,13,,normal,ESPN
 2007-0134,Sporting,Marat Izmailov,15,,normal,ESPN
-2007-0135,União de Leiria,Joao Paulo,24,,normal,ESPN
-2007-0135,União de Leiria,Joao Paulo,67,,normal,ESPN
+2007-0135,União de Leiria,João Paulo,24,,normal,ESPN
+2007-0135,União de Leiria,João Paulo,67,,normal,ESPN
 2007-0135,União de Leiria,Nuno Filipe Rodrigues Laranjeiro,88,,penalti,ESPN
 2007-0135,Académica,da Silva Bruno Edgar,89,,normal,ESPN
 2007-0136,Marítimo,Ariza Makukula,32,,normal,ESPN
@@ -6004,7 +6438,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0021,Trofense,Miguel Angelo Ferreira de Castro,24,,normal,ESPN
 2008-0021,Naval 1º de Maio,Alexandre Hauw,89,,normal,ESPN
 2008-0023,Benfica,Nuno Gomes,6,,normal,ESPN
-2008-0023,Paços de Ferreira,Ozeia,14,,normal,ESPN
+2008-0023,Paços de Ferreira,Ozéia,14,,normal,ESPN
 2008-0023,Benfica,Maxi Pereira,32,,normal,ESPN
 2008-0023,Benfica,Óscar Cardozo,44,,penalti,ESPN
 2008-0023,Paços de Ferreira,Rui Miguel,63,,normal,ESPN
@@ -6012,7 +6446,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0023,Paços de Ferreira,Mobido William,85,,normal,ESPN
 2008-0024,Nacional da Madeira,Nenê,28,,normal,ESPN
 2008-0024,Nacional da Madeira,Alonso,61,,penalti,ESPN
-2008-0025,Porto,Raul Meireles,14,,normal,ESPN
+2008-0025,Porto,Raúl Meireles,14,,normal,ESPN
 2008-0025,Porto,Hulk,73,,normal,ESPN
 2008-0026,Benfica,José Antonio Reyes,67,,normal,ESPN
 2008-0026,Benfica,Sidnei,72,,normal,ESPN
@@ -6057,7 +6491,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0044,Naval 1º de Maio,Marcelinho,82,,normal,ESPN
 2008-0044,Benfica,Óscar Cardozo,86,,normal,ESPN
 2008-0045,Rio Ave,Edson Pereira,75,,normal,ESPN
-2008-0045,Marítimo,Baba,87,,normal,ESPN
+2008-0045,Marítimo,Babá,87,,normal,ESPN
 2008-0046,Nacional da Madeira,Nenê,78,,penalti,ESPN
 2008-0048,Braga,Hugo Gomes,24,,contra,ESPN
 2008-0048,Braga,Albert Ze Meyong,44,,normal,ESPN
@@ -6078,7 +6512,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0055,Benfica,David Suazo,15,,normal,ESPN
 2008-0055,Benfica,Sidnei,18,,normal,ESPN
 2008-0055,Vitória de Guimarães,Douglas,40,,normal,ESPN
-2008-0056,Marítimo,Baba,1,,normal,ESPN
+2008-0056,Marítimo,Babá,1,,normal,ESPN
 2008-0056,Marítimo,Djalma Campos,45,1,normal,ESPN
 2008-0056,Marítimo,Márcio Goiano,61,,normal,ESPN
 2008-0056,Nacional da Madeira,Felipe Lopes,68,,normal,ESPN
@@ -6101,7 +6535,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0067,Sporting,Liédson,14,,normal,ESPN
 2008-0068,Benfica,Rúben Amorim,31,,normal,ESPN
 2008-0068,Benfica,Óscar Cardozo,48,,penalti,ESPN
-2008-0069,Nacional da Madeira,Luis Alberto,22,,normal,ESPN
+2008-0069,Nacional da Madeira,Luís Alberto,22,,normal,ESPN
 2008-0071,Vitória de Setúbal,Anderson do Ó,43,,normal,ogol (ficha 468599)
 2008-0071,Vitória de Setúbal,Elias,90,1,normal,ogol (ficha 468599)
 2008-0072,Leixões,Zé Manel,73,,normal,ESPN
@@ -6118,9 +6552,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0078,Benfica,Kostas Katsouranis,48,,normal,ESPN
 2008-0078,Benfica,David Suazo,59,,normal,ESPN
 2008-0078,Vitória de Setúbal,Anderson,90,2,normal,ESPN
-2008-0079,Porto,Cristian Rodríguez,24,,normal,ESPN
+2008-0079,Porto,Cristián Rodríguez,24,,normal,ESPN
 2008-0079,Académica,Cris,35,,normal,ESPN
-2008-0079,Porto,Raul Meireles,49,,normal,ESPN
+2008-0079,Porto,Raúl Meireles,49,,normal,ESPN
 2008-0080,Estrela da Amadora,Anselmo,5,,normal,ESPN
 2008-0080,Sporting,Marat Izmailov,8,,normal,ESPN
 2008-0080,Sporting,Liédson,50,,normal,ESPN
@@ -6148,10 +6582,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0087,Vitória de Guimarães,João Fajardo,88,,normal,ESPN
 2008-0088,Porto,Lisandro López,10,,normal,ESPN
 2008-0088,Estrela da Amadora,Vitor Moreno,28,,normal,ESPN
-2008-0088,Porto,Cristian Rodríguez,45,1,normal,ESPN
+2008-0088,Porto,Cristián Rodríguez,45,1,normal,ESPN
 2008-0088,Estrela da Amadora,Jose Vidigal,61,,normal,ESPN
 2008-0088,Porto,Hulk,63,,normal,ESPN
-2008-0088,Porto,Cristian Rodríguez,84,,normal,ESPN
+2008-0088,Porto,Cristián Rodríguez,84,,normal,ESPN
 2008-0090,Braga,Wason Rentería,75,,normal,ESPN
 2008-0092,Trofense,Eduardo de Souza,23,,normal,ESPN
 2008-0092,Trofense,Valdomiro Duarte de Macedo,45,,normal,ESPN
@@ -6178,7 +6612,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0101,Marítimo,Vitor Júnior,90,,normal,ESPN
 2008-0102,Nacional da Madeira,Edson Sitta,14,,normal,ESPN
 2008-0102,Porto,Hulk,51,,normal,ESPN
-2008-0102,Porto,Cristian Rodríguez,73,,normal,ESPN
+2008-0102,Porto,Cristián Rodríguez,73,,normal,ESPN
 2008-0102,Nacional da Madeira,Miguel Fidalgo,79,,normal,ESPN
 2008-0102,Porto,Lucho González,90,,penalti,ESPN
 2008-0102,Porto,Hulk,90,2,normal,ESPN
@@ -6198,7 +6632,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0110,Paços de Ferreira,André Pinto,64,,normal,ESPN
 2008-0110,Paços de Ferreira,Carlos Carneiro,80,,normal,ESPN
 2008-0112,Belenenses,Mourtala Diakite,55,,normal,ESPN
-2008-0115,Porto,Cristian Rodríguez,20,,normal,ESPN
+2008-0115,Porto,Cristián Rodríguez,20,,normal,ESPN
 2008-0115,Porto,Lisandro López,31,,normal,ESPN
 2008-0116,Estrela da Amadora,Silvestre Varela,44,,normal,ESPN
 2008-0116,Estrela da Amadora,Rui Varela,85,,normal,ESPN
@@ -6224,7 +6658,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0124,Académica,Lito,61,,normal,ESPN
 2008-0124,Estrela da Amadora,Rui Varela,70,,normal,ESPN
 2008-0125,Porto,Hulk,21,,normal,ESPN
-2008-0125,Porto,Cristian Rodríguez,22,,normal,ESPN
+2008-0125,Porto,Cristián Rodríguez,22,,normal,ESPN
 2008-0125,Belenenses,Saulo,34,,normal,ESPN
 2008-0125,Porto,Lucho González,86,,normal,ESPN
 2008-0126,Braga,Wason Rentería,6,,normal,ESPN
@@ -6303,7 +6737,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0154,Nacional da Madeira,Mateus Galiano,89,,normal,ESPN
 2008-0155,Paços de Ferreira,Leandro Martins,54,,normal,ESPN
 2008-0155,Paços de Ferreira,Rui Miguel,67,,normal,ESPN
-2008-0157,Naval 1º de Maio,Nicolas Godemeche,21,,normal,ESPN
+2008-0157,Naval 1º de Maio,Nicolas Godemèche,21,,normal,ESPN
 2008-0157,Belenenses,Wenderson Arruda Said Wender,45,,normal,ESPN
 2008-0157,Naval 1º de Maio,Gilmar Da Rocha,90,,normal,ESPN
 2008-0158,Marítimo,Severino da Silva Robson,17,,contra,ESPN
@@ -6319,7 +6753,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0161,Marítimo,Djalma Campos,90,,normal,ESPN
 2008-0162,Porto,Lucho González,23,,penalti,ESPN
 2008-0162,Porto,Hulk,49,,normal,ESPN
-2008-0162,Porto,Raul Meireles,66,,normal,ESPN
+2008-0162,Porto,Raúl Meireles,66,,normal,ESPN
 2008-0162,Porto,Ernesto Farías,76,,normal,ESPN
 2008-0162,Leixões,Diogo Valente,89,,normal,ESPN
 2008-0163,Sporting,Liédson,8,,normal,ESPN
@@ -6418,7 +6852,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0202,Sporting,Liédson,55,,normal,ESPN
 2008-0203,Nacional da Madeira,João Aurélio,36,,normal,ESPN
 2008-0203,Belenenses,Saulo,38,,normal,ESPN
-2008-0203,Nacional da Madeira,Luis Alberto,59,,normal,ESPN
+2008-0203,Nacional da Madeira,Luís Alberto,59,,normal,ESPN
 2008-0204,Benfica,David Luiz,29,,normal,ESPN
 2008-0204,Benfica,Óscar Cardozo,35,,normal,ESPN
 2008-0204,Benfica,Óscar Cardozo,38,,normal,ESPN
@@ -6440,7 +6874,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0212,Estrela da Amadora,Rui Varela,44,,normal,ESPN
 2008-0212,Leixões,Hugo Dos Santos Morais,80,,penalti,ESPN
 2008-0212,Estrela da Amadora,Nuno Coelho,88,,normal,ESPN
-2008-0213,Porto,Raul Meireles,3,,normal,ESPN
+2008-0213,Porto,Raúl Meireles,3,,normal,ESPN
 2008-0213,Porto,Rolando,64,,normal,ESPN
 2008-0213,Porto,Tomás Costa,83,,normal,ESPN
 2008-0214,Vitória de Guimarães,Nuno Assis,50,,normal,ESPN
@@ -6519,8 +6953,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0004,Benfica,Weldon Santos de Andrade,86,,normal,ESPN
 2009-0006,Paços de Ferreira,Jorge Fucile,12,,contra,ESPN
 2009-0006,Porto,Radamel Falcao,78,,normal,ESPN
-2009-0007,Rio Ave,Wires José de Souza,37,,penalti,ESPN
-2009-0007,União de Leiria,Carlao,72,,normal,ESPN
+2009-0007,Rio Ave,Wíres José de Souza,37,,penalti,ESPN
+2009-0007,União de Leiria,Carlão,72,,normal,ESPN
 2009-0010,Académica,Miguel Fidalgo,3,,normal,ESPN
 2009-0010,Paços de Ferreira,Pedrinha,44,,normal,ESPN
 2009-0011,Braga,Alan,12,,normal,ESPN
@@ -6576,7 +7010,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0030,Académica,Lito,28,,penalti,ESPN
 2009-0030,Olhanense,Toy,36,,normal,ESPN
 2009-0031,Sporting,Liédson,81,,normal,ESPN
-2009-0032,União de Leiria,Carlao,16,,normal,ESPN
+2009-0032,União de Leiria,Carlão,16,,normal,ESPN
 2009-0032,União de Leiria,Jorge Manuel Rebelo Fernandes Silas,58,,normal,ESPN
 2009-0032,União de Leiria,Saidou Panandétiguiri,63,,penalti,ESPN
 2009-0032,União de Leiria,Rainford Kalaba,90,,normal,ESPN
@@ -6613,7 +7047,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0044,Porto,Radamel Falcao,2,,normal,ESPN
 2009-0046,Paços de Ferreira,Maykon,8,,normal,ESPN
 2009-0047,Vitória de Guimarães,Nuno Assis,33,,normal,ESPN
-2009-0047,União de Leiria,Carlao,42,,normal,ESPN
+2009-0047,União de Leiria,Carlão,42,,normal,ESPN
 2009-0047,União de Leiria,Paulo Vinicius,53,,normal,ESPN
 2009-0047,Vitória de Guimarães,Roberto,79,,normal,ESPN
 2009-0048,Marítimo,Márcio Goiano,14,,normal,ESPN
@@ -6624,12 +7058,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0048,Académica,Modou Sougou,84,,normal,ESPN
 2009-0049,Braga,Ricardo Rocha,60,,normal,ESPN
 2009-0049,Braga,Hugo Miguel Ferreira Viana,90,,normal,ESPN
-2009-0050,Rio Ave,Wires José de Souza,37,,penalti,ESPN
+2009-0050,Rio Ave,Wíres José de Souza,37,,penalti,ESPN
 2009-0050,Naval 1º de Maio,Diego Angelo de Oliveira,41,,penalti,ESPN
 2009-0050,Naval 1º de Maio,Mehdi Kerrouche,56,,normal,ESPN
 2009-0050,Rio Ave,Sidnei,64,,normal,ESPN
 2009-0050,Naval 1º de Maio,Mehdi Kerrouche,85,,normal,ESPN
-2009-0051,União de Leiria,Carlao,20,,normal,ESPN
+2009-0051,União de Leiria,Carlão,20,,normal,ESPN
 2009-0051,Leixões,Leonardo Augusto Gomes Aro,29,,normal,ESPN
 2009-0051,União de Leiria,Nelson Fabian Benitez,69,,contra,ESPN
 2009-0051,Leixões,Zé Manel,72,,normal,ESPN
@@ -6646,7 +7080,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0056,Nacional da Madeira,Anselmo,27,,normal,ESPN
 2009-0058,Rio Ave,Joao Victor,9,,normal,ESPN
 2009-0058,Braga,Evaldo,31,,normal,ESPN
-2009-0059,União de Leiria,Carlao,15,,normal,ESPN
+2009-0059,União de Leiria,Carlão,15,,normal,ESPN
 2009-0059,União de Leiria,Cássio,23,,normal,ESPN
 2009-0060,Marítimo,Ozeia,38,,contra,ESPN
 2009-0060,Marítimo,Djalma Campos,44,,normal,ESPN
@@ -6721,7 +7155,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0089,Porto,Radamel Falcao,34,,normal,ESPN
 2009-0089,Vitória de Guimarães,Andrézinho,45,1,normal,ESPN
 2009-0089,Porto,Bruno Alves,66,,normal,ESPN
-2009-0089,Porto,Cristian Rodríguez,88,,normal,ESPN
+2009-0089,Porto,Cristián Rodríguez,88,,normal,ESPN
 2009-0090,Leixões,Moisés Moura Pinheiro,33,,contra,ESPN
 2009-0090,Braga,Alan,89,,normal,ESPN
 2009-0091,Naval 1º de Maio,Diego Angelo de Oliveira,26,,normal,ESPN
@@ -6824,7 +7258,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0131,Porto,Radamel Falcao,45,,normal,ESPN
 2009-0131,Porto,Radamel Falcao,62,,normal,ESPN
 2009-0131,Porto,Silvestre Varela,87,,normal,ESPN
-2009-0132,Naval 1º de Maio,Nicolas Godemeche,17,,normal,ESPN
+2009-0132,Naval 1º de Maio,Nicolas Godemèche,17,,normal,ESPN
 2009-0133,União de Leiria,Jorge Manuel Rebelo Fernandes Silas,61,,normal,ESPN
 2009-0133,União de Leiria,Vitor Moreno,90,,normal,ESPN
 2009-0134,Académica,Markus Berger,47,,normal,ESPN
@@ -6853,7 +7287,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0143,Rio Ave,Bruno Gama,71,,normal,ESPN
 2009-0143,Rio Ave,Bruno Gama,81,,normal,ESPN
 2009-0144,Vitória de Guimarães,Valdomiro Duarte de Macedo,22,,normal,ESPN
-2009-0144,Paços de Ferreira,Ozeia,25,,normal,ESPN
+2009-0144,Paços de Ferreira,Ozéia,25,,normal,ESPN
 2009-0144,Paços de Ferreira,Maykon,59,,normal,ESPN
 2009-0145,Braga,Ricardo Rocha,45,2,normal,ESPN
 2009-0145,Braga,Matheus,48,,normal,ESPN
@@ -6866,7 +7300,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0150,Marítimo,Djalma Campos,61,,normal,ESPN
 2009-0150,Braga,Luis Aguiar,81,,normal,ESPN
 2009-0151,Nacional da Madeira,Pedro Oldoni,55,,normal,ESPN
-2009-0151,Rio Ave,Wires José de Souza,59,,normal,ESPN
+2009-0151,Rio Ave,Wíres José de Souza,59,,normal,ESPN
 2009-0152,Vitória de Setúbal,Aurélien Collin,10,,normal,ESPN
 2009-0152,Vitória de Setúbal,Przemyslaw Kazmierczak,32,,normal,ESPN
 2009-0152,União de Leiria,Cássio,36,,normal,ESPN
@@ -6877,7 +7311,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0154,Nacional da Madeira,Felipe Lopes,75,,normal,ESPN
 2009-0156,Vitória de Guimarães,Valdomiro Duarte de Macedo,36,,normal,ESPN
 2009-0156,Vitória de Guimarães,Rui Miguel,87,,normal,ESPN
-2009-0157,Porto,Raul Meireles,15,,normal,ESPN
+2009-0157,Porto,Raúl Meireles,15,,normal,ESPN
 2009-0157,Porto,Álvaro Pereira,35,,normal,ESPN
 2009-0157,Porto,Radamel Falcao,37,,normal,ESPN
 2009-0157,Porto,Radamel Falcao,73,,normal,ESPN
@@ -6902,7 +7336,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0164,Marítimo,Kléber,12,,normal,ESPN
 2009-0164,Naval 1º de Maio,Alexandre Hauw,41,,normal,ESPN
 2009-0164,Naval 1º de Maio,Marinho,82,,normal,ESPN
-2009-0165,Rio Ave,Wires José de Souza,39,,normal,ESPN
+2009-0165,Rio Ave,Wíres José de Souza,39,,normal,ESPN
 2009-0166,Vitória de Setúbal,Ladji Keita,3,,normal,ESPN
 2009-0166,Paços de Ferreira,Pizzi,26,,normal,ESPN
 2009-0166,Paços de Ferreira,William,33,,penalti,ESPN
@@ -6917,7 +7351,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0168,Nacional da Madeira,João Aurélio,26,,normal,ESPN
 2009-0169,União de Leiria,Marco Soares,35,,penalti,ESPN
 2009-0169,Leixões,Zé Manel,69,,normal,ESPN
-2009-0169,União de Leiria,Carlao,82,,normal,ESPN
+2009-0169,União de Leiria,Carlão,82,,normal,ESPN
 2009-0170,Olhanense,Djalmir,13,,normal,ESPN
 2009-0170,Olhanense,Djalmir,17,,normal,ESPN
 2009-0170,Porto,Radamel Falcao,81,,normal,ESPN
@@ -6935,8 +7369,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0177,Naval 1º de Maio,Diego Angelo de Oliveira,56,,penalti,ESPN
 2009-0178,Académica,Modou Sougou,33,,penalti,ESPN
 2009-0178,Porto,Bruno Alves,37,,normal,ESPN
-2009-0178,Porto,Cristian Rodríguez,87,,normal,ESPN
-2009-0179,Braga,Andres Madrid,16,,normal,ESPN
+2009-0178,Porto,Cristián Rodríguez,87,,normal,ESPN
+2009-0179,Braga,Andrés Madrid,16,,normal,ESPN
 2009-0180,Leixões,João Paulo,25,,normal,ESPN
 2009-0180,Vitória de Setúbal,Sandro,41,,normal,ESPN
 2009-0180,Vitória de Setúbal,Ladji Keita,79,,normal,ESPN
@@ -6990,7 +7424,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0197,Olhanense,André Castro,90,,normal,ESPN
 2009-0199,Marítimo,Takahito Soma,1,,normal,ESPN
 2009-0199,Porto,Radamel Falcao,4,,normal,ESPN
-2009-0199,Porto,Raul Meireles,9,,normal,ESPN
+2009-0199,Porto,Raúl Meireles,9,,normal,ESPN
 2009-0199,Porto,Radamel Falcao,51,,normal,ESPN
 2009-0199,Porto,Hulk,78,,normal,ESPN
 2009-0200,Naval 1º de Maio,Fábio Júnior dos Santos,1,,normal,ESPN
@@ -7095,7 +7529,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0234,União de Leiria,Cássio,23,,normal,ESPN
 2009-0234,Porto,Fredy Guarín,60,,normal,ESPN
 2009-0234,Porto,Radamel Falcao,63,,normal,ESPN
-2009-0234,Porto,Cristian Rodríguez,82,,normal,ESPN
+2009-0234,Porto,Cristián Rodríguez,82,,normal,ESPN
 2009-0234,Porto,Radamel Falcao,87,,penalti,ESPN
 2009-0235,Vitória de Setúbal,Przemyslaw Kazmierczak,6,,penalti,ESPN
 2009-0235,Belenenses,Romario,78,,normal,ESPN
@@ -7119,7 +7553,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0001,Portimonense,Elias,55,,normal,ogol (ficha 1270474)
 2010-0002,Vitória de Setúbal,Jailson Alves dos Santos,59,,normal,ESPN
 2010-0003,Porto,Hulk,83,,penalti,ogol (ficha 1270476)
-2010-0004,Paços de Ferreira,Mario Rondón,59,,normal,ogol (ficha 1270475)
+2010-0004,Paços de Ferreira,Mário Rondón,59,,normal,ogol (ficha 1270475)
 2010-0006,Benfica,Franco Jara,61,,normal,ogol (ficha 1270479)
 2010-0006,Académica,Miguel Fidalgo,25,,normal,ogol (ficha 1270479)
 2010-0006,Académica,Laionel,90,2,normal,ogol (ficha 1270479)
@@ -7129,7 +7563,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0010,Nacional da Madeira,Luís Alberto,50,,normal,ogol (ficha 1270482)
 2010-0010,Nacional da Madeira,Orlando Sá,65,,normal,ogol (ficha 1270482)
 2010-0010,Benfica,Carlos Martins,90,5,normal,ogol (ficha 1270482)
-2010-0012,Naval 1º de Maio,Nicolas Godemeche,45,,normal,ESPN
+2010-0012,Naval 1º de Maio,Nicolas Godemèche,45,,normal,ESPN
+2010-0013,Porto,Radamel Falcao,26,,normal,ogol (ficha 1270486)
+2010-0013,Porto,Radamel Falcao,80,,normal,ogol (ficha 1270486)
+2010-0013,Porto,Fernando Belluschi,45,,normal,ogol (ficha 1270486)
 2010-0014,Sporting,Matías Fernández,88,,penalti,ogol (ficha 1270488)
 2010-0017,Benfica,Óscar Cardozo,3,,normal,ogol (ficha 1270496)
 2010-0017,Benfica,Luisão,44,,normal,ogol (ficha 1270496)
@@ -7147,8 +7584,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0022,Paços de Ferreira,Jorginho,49,,normal,ESPN
 2010-0022,Portimonense,André Pinto,55,,normal,ESPN
 2010-0022,Paços de Ferreira,Pizzi,75,,normal,ESPN
+2010-0023,Porto,Hulk,22,,normal,ogol (ficha 1270489)
+2010-0023,Porto,Hulk,65,,normal,ogol (ficha 1270489)
 2010-0024,Naval 1º de Maio,João Pedro,74,,normal,ogol (ficha 1270493)
-2010-0024,Sporting,Liedson,40,,normal,ogol (ficha 1270493)
+2010-0024,Sporting,Liédson,40,,normal,ogol (ficha 1270493)
 2010-0024,Sporting,Matías Fernández,59,,penalti,ogol (ficha 1270493)
 2010-0024,Sporting,Yannick Djaló,69,,normal,ogol (ficha 1270493)
 2010-0025,Vitória de Guimarães,Edgar Silva,17,,normal,ogol (ficha 1270499)
@@ -7176,6 +7615,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0034,Beira-Mar,Rui Sampaio,49,,normal,ogol (ficha 1270510)
 2010-0034,Marítimo,Babá Diawara,36,,normal,ogol (ficha 1270510)
 2010-0035,Vitória de Guimarães,Maranhão,72,,normal,ESPN
+2010-0036,Benfica,Óscar Cardozo,13,,normal,ogol (ficha 1270512)
+2010-0036,Benfica,Óscar Cardozo,50,,normal,ogol (ficha 1270512)
 2010-0038,Paços de Ferreira,Baiano,68,,normal,ogol (ficha 1270508)
 2010-0038,Paços de Ferreira,Javier Cohene,90,1,normal,ogol (ficha 1270508)
 2010-0038,Braga,Moisés,11,,normal,ogol (ficha 1270508)
@@ -7200,10 +7641,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0045,Portimonense,Louis Pena,52,,normal,ESPN
 2010-0046,Sporting,Carlos Saleiro,63,,normal,ogol (ficha 1270520)
 2010-0046,Nacional da Madeira,Danielson,79,,normal,ogol (ficha 1270520)
-2010-0047,União de Leiria,Carlao,90,,penalti,ESPN
+2010-0047,União de Leiria,Carlão,90,,penalti,ESPN
 2010-0048,Vitória de Setúbal,Cláudio Pitbull,34,,normal,ogol (ficha 1270513)
 2010-0049,Académica,Miguel Fidalgo,31,,normal,ESPN
-2010-0049,União de Leiria,Carlao,79,,normal,ESPN
+2010-0049,União de Leiria,Carlão,79,,normal,ESPN
 2010-0049,União de Leiria,Zhang Chengdong,88,,normal,ESPN
 2010-0050,Olhanense,Maurício,10,,normal,ESPN
 2010-0050,Olhanense,João Gonçalves,37,,normal,ESPN
@@ -7219,6 +7660,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0053,Paços de Ferreira,Nélson Oliveira,49,,normal,ESPN
 2010-0055,Beira-Mar,Renan Garcia,38,,normal,ogol (ficha 1270526)
 2010-0055,Sporting,João Pereira,40,,normal,ogol (ficha 1270526)
+2010-0056,Porto,Hulk,32,,normal,transfermarkt (ficha 1055223)
+2010-0056,Vitória de Guimarães,Faouzi Abdelghani,64,,normal,transfermarkt (ficha 1055223)
 2010-0057,Académica,Miguel Fidalgo,3,,normal,ESPN
 2010-0057,Académica,Markus Berger,16,,normal,ESPN
 2010-0057,Nacional da Madeira,Danielson,87,,normal,ESPN
@@ -7234,6 +7677,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0061,Marítimo,Valentin Roberge,71,,normal,ESPN
 2010-0062,Benfica,Javi García,49,,normal,ESPN
 2010-0063,Sporting,Abel Ferreira,89,,normal,ogol (ficha 1270536)
+2010-0064,Porto,Hulk,14,,normal,transfermarkt (ficha 1055231)
+2010-0064,Porto,Hulk,19,,normal,transfermarkt (ficha 1055231)
+2010-0064,Porto,Varela,37,,normal,transfermarkt (ficha 1055231)
+2010-0064,Porto,Radamel Falcao,50,,normal,transfermarkt (ficha 1055231)
+2010-0064,União de Leiria,Carlão,73,,penalti,transfermarkt (ficha 1055231)
+2010-0064,Porto,Radamel Falcao,75,,normal,transfermarkt (ficha 1055231)
 2010-0065,Benfica,Pablo Aimar,13,,normal,ogol (ficha 1270544)
 2010-0065,Benfica,Alan Kardec,64,,penalti,ogol (ficha 1270544)
 2010-0066,Porto,Silvestre Varela,43,,normal,ogol (ficha 1270541)
@@ -7247,7 +7696,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0070,Marítimo,Kléber,5,,normal,ESPN
 2010-0070,Olhanense,Yontcha,78,,normal,ESPN
 2010-0071,Sporting,Jaime Valdés,14,,normal,ESPN
-2010-0071,União de Leiria,Carlao,21,,normal,ESPN
+2010-0071,União de Leiria,Carlão,21,,normal,ESPN
 2010-0071,Sporting,Jaime Valdés,41,,normal,ESPN
 2010-0072,Vitória de Guimarães,Edgar Bruno da Silva,40,,penalti,ESPN
 2010-0072,Vitória de Guimarães,Maranhão,54,,normal,ESPN
@@ -7262,10 +7711,25 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0075,Académica,Hugo Dos Santos Morais,45,,normal,ESPN
 2010-0075,Portimonense,Renato Carlos Martins Júnior,65,,normal,ESPN
 2010-0075,Portimonense,Nilson,66,,normal,ESPN
-2010-0077,União de Leiria,Carlao,49,,normal,ESPN
+2010-0076,Braga,Meyong,75,,penalti,ogol (ficha 1270547)
+2010-0076,Braga,Lima,87,,normal,ogol (ficha 1270547)
+2010-0076,Beira-Mar,Leandro Tatu,23,,normal,ogol (ficha 1270547)
+2010-0076,Beira-Mar,Ronny,52,,normal,ogol (ficha 1270547)
+2010-0076,Beira-Mar,Ronny,68,,normal,ogol (ficha 1270547)
+2010-0077,União de Leiria,Carlão,49,,normal,ESPN
 2010-0077,Marítimo,Kléber,53,,normal,ESPN
 2010-0078,Naval 1º de Maio,Bolívia,3,,normal,ESPN
 2010-0078,Olhanense,Cadu,51,,normal,ESPN
+2010-0079,Porto,Varela,11,,normal,transfermarkt (ficha 1059805)
+2010-0079,Porto,Radamel Falcao,24,,normal,transfermarkt (ficha 1059805)
+2010-0079,Porto,Radamel Falcao,27,,normal,transfermarkt (ficha 1059805)
+2010-0079,Porto,Hulk,79,,penalti,transfermarkt (ficha 1059805)
+2010-0079,Porto,Hulk,90,,normal,transfermarkt (ficha 1059805)
+2010-0080,Sporting,Hélder Postiga,13,,normal,ogol (ficha 1270552)
+2010-0080,Sporting,Simon Vukcevic,29,,normal,ogol (ficha 1270552)
+2010-0080,Vitória de Guimarães,Tiago Targino,77,,normal,ogol (ficha 1270552)
+2010-0080,Vitória de Guimarães,Tiago Targino,78,,normal,ogol (ficha 1270552)
+2010-0080,Vitória de Guimarães,Bruno Teles,88,,normal,ogol (ficha 1270552)
 2010-0082,Sporting,Jaime Valdés,9,,penalti,ESPN
 2010-0082,Sporting,Simon Vukcevic,32,,normal,ESPN
 2010-0082,Académica,Miguel Fidalgo,47,,normal,ESPN
@@ -7291,14 +7755,22 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0091,Paços de Ferreira,André Leão,22,,normal,ESPN
 2010-0092,Sporting,Jaime Valdés,38,,normal,ESPN
 2010-0092,Porto,Radamel Falcao,58,,normal,ESPN
+2010-0093,Beira-Mar,Rui Varela,85,,normal,ogol (ficha 1270566)
+2010-0093,Benfica,Óscar Cardozo,45,,penalti,ogol (ficha 1270566)
+2010-0093,Benfica,Óscar Cardozo,59,,normal,ogol (ficha 1270566)
+2010-0093,Benfica,Javier Saviola,66,,normal,ogol (ficha 1270566)
 2010-0094,Braga,Lima,66,,normal,ESPN
 2010-0094,Braga,Lima,66,,normal,ESPN
 2010-0095,Rio Ave,Bruno Gama,37,,normal,ESPN
 2010-0096,Portimonense,Lito,2,,normal,ESPN
 2010-0096,União de Leiria,José Jadílson dos Santos Silva,55,,normal,ESPN
-2010-0096,União de Leiria,Carlao,79,,normal,ESPN
+2010-0096,União de Leiria,Carlão,79,,normal,ESPN
 2010-0097,Benfica,Óscar Cardozo,42,,normal,ogol (ficha 1270576)
 2010-0097,Benfica,Javier Saviola,80,,normal,ogol (ficha 1270576)
+2010-0098,União de Leiria,Carlão,19,,penalti,ogol (ficha 1270572)
+2010-0098,União de Leiria,Carlão,26,,normal,ogol (ficha 1270572)
+2010-0098,União de Leiria,Silas,88,,penalti,ogol (ficha 1270572)
+2010-0098,Braga,Matheus,7,,normal,ogol (ficha 1270572)
 2010-0099,Vitória de Guimarães,Edgar Bruno da Silva,37,,normal,ESPN
 2010-0099,Paços de Ferreira,Nélson Oliveira,79,,normal,ESPN
 2010-0100,Sporting,Hélder Postiga,23,,normal,ESPN
@@ -7327,14 +7799,24 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0106,Vitória de Guimarães,Bruno Pereirinha,70,,normal,ESPN
 2010-0106,Beira-Mar,Wilson Eduardo,83,,normal,ESPN
 2010-0106,Beira-Mar,Wilson Eduardo,88,,normal,ESPN
+2010-0107,Benfica,Pablo Aimar,5,,normal,transfermarkt (ficha 1066297)
+2010-0107,Benfica,Javier Saviola,8,,normal,transfermarkt (ficha 1066297)
+2010-0107,Rio Ave,João Tomás,43,,normal,transfermarkt (ficha 1066297)
+2010-0107,Benfica,Javier Saviola,52,,normal,transfermarkt (ficha 1066297)
+2010-0107,Benfica,Eduardo Salvio,62,,normal,transfermarkt (ficha 1066297)
+2010-0107,Rio Ave,João Tomás,71,,penalti,transfermarkt (ficha 1066297)
+2010-0107,Benfica,Eduardo Salvio,74,,normal,transfermarkt (ficha 1066297)
 2010-0108,Marítimo,Tchô,66,,penalti,ESPN
 2010-0108,Portimonense,Rafael Miranda,90,5,contra,ESPN
-2010-0109,União de Leiria,Carlao,15,,penalti,ESPN
+2010-0109,União de Leiria,Carlão,15,,penalti,ESPN
 2010-0109,União de Leiria,Zhang Chengdong,63,,normal,ESPN
 2010-0109,União de Leiria,Diogo Amado,89,,normal,ESPN
 2010-0111,Porto,Nicolás Otamendi,11,,normal,ogol (ficha 1270580)
 2010-0111,Porto,Hulk,90,,penalti,ogol (ficha 1270580)
 2010-0111,Porto,Walter,90,4,normal,ogol (ficha 1270580)
+2010-0112,Sporting,Yannick Djaló,20,,normal,ogol (ficha 1270577)
+2010-0112,Sporting,Yannick Djaló,57,,normal,ogol (ficha 1270577)
+2010-0112,Sporting,Abel Ferreira,38,,normal,ogol (ficha 1270577)
 2010-0113,Vitória de Setúbal,Claudio Mejolaro,15,,penalti,ESPN
 2010-0113,Portimonense,Lito,30,,normal,ESPN
 2010-0113,Portimonense,Jorge Pires,32,,normal,ESPN
@@ -7342,6 +7824,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0113,Vitória de Setúbal,Claudio Mejolaro,53,,penalti,ESPN
 2010-0113,Vitória de Setúbal,Henrique,76,,normal,ESPN
 2010-0113,Portimonense,Ricardo Pessoa,90,,penalti,ESPN
+2010-0114,Porto,Fredy Guarín,36,,normal,ogol (ficha 1270590)
+2010-0114,Porto,Fredy Guarín,73,,normal,ogol (ficha 1270590)
+2010-0114,Porto,Hulk,59,,normal,ogol (ficha 1270590)
+2010-0114,Porto,James Rodríguez,80,,normal,ogol (ficha 1270590)
+2010-0114,Marítimo,Babá Diawara,66,,normal,ogol (ficha 1270590)
 2010-0115,Sporting,Diogo Salomão,11,,normal,ogol (ficha 1270592)
 2010-0115,Sporting,Jaime Valdés,13,,normal,ogol (ficha 1270592)
 2010-0115,Braga,Paulo César,17,,normal,ogol (ficha 1270592)
@@ -7355,13 +7842,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0121,Braga,Hélder Barbosa,51,,normal,ESPN
 2010-0121,Braga,Lima,53,,normal,ESPN
 2010-0121,Braga,Alan,70,,normal,ESPN
-2010-0122,Sporting,Liedson,42,,normal,ogol (ficha 1270596)
+2010-0122,Sporting,Liédson,42,,normal,ogol (ficha 1270596)
 2010-0122,Sporting,Diogo Salomão,63,,normal,ogol (ficha 1270596)
 2010-0122,Paços de Ferreira,Samuel,28,,normal,ogol (ficha 1270596)
 2010-0122,Paços de Ferreira,Manuel José,45,,penalti,ogol (ficha 1270596)
 2010-0122,Paços de Ferreira,Pizzi,81,,normal,ogol (ficha 1270596)
 2010-0123,Vitória de Guimarães,Jorge Ribeiro,50,,normal,ESPN
+2010-0124,Benfica,Javier Saviola,18,,normal,transfermarkt (ficha 1072228)
 2010-0125,Nacional da Madeira,Diego Barcelos,72,,normal,ESPN
+2010-0126,Porto,Radamel Falcao,43,,normal,ogol (ficha 1270597)
+2010-0126,Porto,Hulk,44,,normal,ogol (ficha 1270597)
+2010-0126,Porto,Hulk,52,,normal,ogol (ficha 1270597)
+2010-0126,Naval 1º de Maio,Kévin Gomis,87,,penalti,ogol (ficha 1270597)
 2010-0127,Beira-Mar,Ronny Da Silva,15,,normal,ESPN
 2010-0127,Beira-Mar,Artur Moreira,74,,normal,ESPN
 2010-0127,Beira-Mar,Wang Gang,87,,normal,ESPN
@@ -7394,6 +7886,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0135,Vitória de Guimarães,Douglas,68,,normal,ESPN
 2010-0135,Rio Ave,Joao Victor,77,,normal,ESPN
 2010-0135,Vitória de Guimarães,Edgar Bruno da Silva,89,,penalti,ESPN
+2010-0136,Sporting,Alberto Zapater,44,,normal,ogol (ficha 1270608)
+2010-0136,Sporting,Alberto Zapater,67,,normal,ogol (ficha 1270608)
+2010-0136,Sporting,Liédson,76,,normal,ogol (ficha 1270608)
+2010-0137,Porto,Hulk,3,,normal,ogol (ficha 1270626)
+2010-0137,Porto,Hulk,32,,normal,ogol (ficha 1270626)
+2010-0137,Porto,James Rodríguez,44,,normal,ogol (ficha 1270626)
+2010-0138,Sporting,Liédson,32,,normal,ogol (ficha 1270613)
+2010-0138,Sporting,Liédson,89,,normal,ogol (ficha 1270613)
+2010-0138,Sporting,Hélder Postiga,59,,penalti,ogol (ficha 1270613)
+2010-0138,Naval 1º de Maio,Fábio Júnior,43,,penalti,ogol (ficha 1270613)
+2010-0138,Naval 1º de Maio,Michel Simplício,45,,normal,ogol (ficha 1270613)
+2010-0138,Naval 1º de Maio,Nicolas Godemèche,66,,normal,ogol (ficha 1270613)
 2010-0139,Braga,Hélder Barbosa,1,,normal,ESPN
 2010-0139,Marítimo,Babá,3,,normal,ESPN
 2010-0139,Braga,Custódio,68,,normal,ESPN
@@ -7417,6 +7921,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0148,Benfica,Sidnei,24,,normal,ogol (ficha 1270619)
 2010-0148,Benfica,Pablo Aimar,49,,normal,ogol (ficha 1270619)
 2010-0148,Benfica,Carlos Martins,90,3,normal,ogol (ficha 1270619)
+2010-0149,Porto,Nicolás Otamendi,45,,normal,ogol (ficha 1270622)
+2010-0149,Porto,Nicolás Otamendi,67,,normal,ogol (ficha 1270622)
 2010-0150,Naval 1º de Maio,Kévin Gomis,20,,penalti,ESPN
 2010-0150,Naval 1º de Maio,Michel Simplicio Rosseto,40,,normal,ESPN
 2010-0150,Académica,Modou Sougou,50,,penalti,ESPN
@@ -7484,12 +7990,26 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0187,Beira-Mar,Artur Moreira,45,,normal,ESPN
 2010-0187,Naval 1º de Maio,Manuel Jose da Luz Correia,80,,penalti,ESPN
 2010-0187,Naval 1º de Maio,Manuel Jose da Luz Correia,86,,penalti,ESPN
+2010-0188,Académica,David Addy,31,,normal,transfermarkt (ficha 1083784)
+2010-0188,Porto,Fredy Guarín,53,,normal,transfermarkt (ficha 1083784)
+2010-0188,Porto,Maicon,62,,normal,transfermarkt (ficha 1083784)
+2010-0188,Porto,Varela,73,,normal,transfermarkt (ficha 1083784)
 2010-0189,Vitória de Setúbal,Neca,6,,normal,ESPN
 2010-0189,Vitória de Setúbal,Jailson Alves dos Santos,79,,normal,ESPN
 2010-0189,Nacional da Madeira,Anselmo,90,5,normal,ESPN
 2010-0190,Braga,Hugo Viana,73,,normal,ogol (ficha 1270657)
+2010-0191,Paços de Ferreira,Lionel Carole,28,,contra,ogol (ficha 1270664)
+2010-0191,Benfica,Óscar Cardozo,5,,penalti,ogol (ficha 1270664)
+2010-0191,Benfica,Pablo Aimar,13,,normal,ogol (ficha 1270664)
+2010-0191,Benfica,Nico Gaitán,25,,normal,ogol (ficha 1270664)
+2010-0191,Benfica,Nuno Gomes,82,,normal,ogol (ficha 1270664)
+2010-0191,Benfica,Nuno Gomes,90,2,normal,ogol (ficha 1270664)
 2010-0192,Braga,Alan,12,,normal,ESPN
 2010-0192,Braga,Alan,90,,penalti,ESPN
+2010-0193,União de Leiria,João Silva,63,,normal,ogol (ficha 1270666)
+2010-0193,Marítimo,Kléber,38,,normal,ogol (ficha 1270666)
+2010-0193,Marítimo,Kléber,66,,normal,ogol (ficha 1270666)
+2010-0193,Marítimo,Djalma Campos,59,,normal,ogol (ficha 1270666)
 2010-0194,Académica,Laionel,58,,normal,ogol (ficha 1270671)
 2010-0195,Beira-Mar,Leandro Tatu,38,,normal,ogol (ficha 1270667)
 2010-0195,Braga,Jaime Simões,67,,contra,ogol (ficha 1270667)
@@ -7508,6 +8028,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0200,Nacional da Madeira,Edgar Costa,85,,normal,ESPN
 2010-0201,Marítimo,Djalma Campos,16,,normal,ogol (ficha 1270674)
 2010-0201,Nacional da Madeira,Diego Barcellos,47,,normal,ogol (ficha 1270674)
+2010-0202,Sporting,Yannick Djaló,32,,normal,transfermarkt (ficha 1091443)
+2010-0202,Sporting,Yannick Djaló,35,,normal,transfermarkt (ficha 1091443)
 2010-0203,Beira-Mar,Wilson Eduardo,60,,normal,ESPN
 2010-0204,Naval 1º de Maio,Bruno Moraes,22,,normal,ogol (ficha 1270680)
 2010-0204,Naval 1º de Maio,Marinho,83,,normal,ogol (ficha 1270680)
@@ -7529,6 +8051,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0207,Vitória de Setúbal,Claudio Mejolaro,75,,normal,ESPN
 2010-0207,Vitória de Setúbal,José Salazar,82,,normal,ESPN
 2010-0207,União de Leiria,Patrick,87,,normal,ESPN
+2010-0208,Braga,Paulão,61,,normal,transfermarkt (ficha 1091449)
+2010-0208,Braga,Ukra,63,,normal,transfermarkt (ficha 1091449)
+2010-0208,Braga,Alan,76,,normal,transfermarkt (ficha 1091449)
+2010-0208,Vitória de Guimarães,Edgar Bruno,90,5,penalti,transfermarkt (ficha 1091449)
 2010-0209,Académica,Miguel Fidalgo,38,,normal,ogol (ficha 1270681)
 2010-0209,Vitória de Setúbal,Cláudio Pitbull,81,,normal,ogol (ficha 1270681)
 2010-0211,Vitória de Guimarães,Rui Miguel,56,,normal,ESPN
@@ -7536,6 +8062,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0212,Benfica,Sidnei,53,,normal,ogol (ficha 1270686)
 2010-0212,Benfica,Franco Jara,70,,normal,ogol (ficha 1270686)
 2010-0212,Beira-Mar,Ishmael Yartey,90,4,normal,ogol (ficha 1270686)
+2010-0213,Porto,Radamel Falcao,26,,normal,ogol (ficha 1270688)
+2010-0213,Porto,Radamel Falcao,50,,normal,ogol (ficha 1270688)
+2010-0213,Porto,Walter,86,,normal,ogol (ficha 1270688)
+2010-0213,Sporting,André Santos,11,,normal,ogol (ficha 1270688)
+2010-0213,Sporting,Matías Fernández,88,,normal,ogol (ficha 1270688)
 2010-0214,Rio Ave,Milhazes,19,,normal,ESPN
 2010-0215,Portimonense,Pedro Silva,62,,normal,ESPN
 2010-0216,Nacional da Madeira,Luís Alberto,90,1,normal,ogol (ficha 1270683)
@@ -7560,6 +8091,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0224,Porto,Silvestre Varela,90,2,normal,ogol (ficha 1270694)
 2010-0226,Olhanense,Toy,52,,normal,ESPN
 2010-0227,Portimonense,Ivanildo,62,,normal,ESPN
+2010-0228,Porto,Radamel Falcao,7,,normal,ogol (ficha 1270700)
+2010-0228,Porto,Radamel Falcao,54,,normal,ogol (ficha 1270700)
+2010-0228,Porto,Hulk,42,,normal,ogol (ficha 1270700)
+2010-0228,Paços de Ferreira,Pizzi,48,,normal,ogol (ficha 1270700)
+2010-0228,Paços de Ferreira,Pizzi,59,,normal,ogol (ficha 1270700)
+2010-0228,Paços de Ferreira,Pizzi,87,,normal,ogol (ficha 1270700)
+2010-0229,Rio Ave,Braga,88,,normal,ogol (ficha 1270704)
+2010-0229,Benfica,Óscar Cardozo,7,,normal,ogol (ficha 1270704)
+2010-0229,Benfica,Óscar Cardozo,27,,normal,ogol (ficha 1270704)
 2010-0230,Vitória de Setúbal,Jailson Alves dos Santos,55,,normal,ESPN
 2010-0231,União de Leiria,João Silva,64,,normal,ESPN
 2010-0232,Vitória de Guimarães,Marcelo Toscano,88,,normal,ESPN
@@ -7582,7 +8122,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0238,Rio Ave,Joao Victor,62,,normal,ESPN
 2010-0238,Olhanense,Dady,79,,normal,ESPN
 2010-0239,Paços de Ferreira,Mário Rondón,22,,normal,ESPN
-2010-0239,Paços de Ferreira,Ozeia,24,,normal,ESPN
+2010-0239,Paços de Ferreira,Ozéia,24,,normal,ESPN
 2010-0239,Paços de Ferreira,Diogo Valente,26,,contra,ESPN
 2010-0239,Paços de Ferreira,Mário Rondón,33,,normal,ESPN
 2010-0239,Paços de Ferreira,Pizzi,43,,normal,ESPN
@@ -7604,6 +8144,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0008,União de Leiria,Bruno Moraes,26,,penalti,ogol (ficha 1730386)
 2011-0008,Académica,Danilo Cintra,77,,normal,ogol (ficha 1730386)
 2011-0008,Académica,Éder,80,,normal,ogol (ficha 1730386)
+2011-0009,Gil Vicente,João Vilela,2,,penalti,transfermarkt (ficha 1137678)
+2011-0009,Porto,Hulk,12,,penalti,transfermarkt (ficha 1137678)
+2011-0009,Porto,Cristian Săpunaru,16,,normal,transfermarkt (ficha 1137678)
+2011-0009,Porto,Hulk,50,,normal,transfermarkt (ficha 1137678)
 2011-0010,Benfica,Nolito,14,,normal,ogol (ficha 1730394)
 2011-0010,Benfica,Óscar Cardozo,75,,normal,ogol (ficha 1730394)
 2011-0010,Benfica,Bruno César,90,1,normal,ogol (ficha 1730394)
@@ -7621,6 +8165,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0016,Gil Vicente,André Cunha,69,,normal,ogol (ficha 1730406)
 2011-0016,Gil Vicente,Cláudio,87,,penalti,ogol (ficha 1730406)
 2011-0018,Olhanense,Éder Monteiro,35,,contra,ESPN
+2011-0019,Sporting,Marat Izmailov,37,,normal,transfermarkt (ficha 1139113)
+2011-0019,Marítimo,Rafael Miranda,49,,normal,transfermarkt (ficha 1139113)
+2011-0019,Marítimo,Sami,53,,normal,transfermarkt (ficha 1139113)
+2011-0019,Sporting,Jeffrén,75,,normal,transfermarkt (ficha 1139113)
+2011-0019,Marítimo,Babá,90,1,normal,transfermarkt (ficha 1139113)
 2011-0020,Beira-Mar,Artur,23,,normal,ogol (ficha 1730407)
 2011-0020,Beira-Mar,Cristiano,55,,normal,ogol (ficha 1730407)
 2011-0020,Beira-Mar,Nildo Petrolina,90,1,normal,ogol (ficha 1730407)
@@ -7645,6 +8194,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0026,Benfica,Óscar Cardozo,34,,penalti,ESPN
 2011-0026,Benfica,Óscar Cardozo,45,1,penalti,ESPN
 2011-0026,Vitória de Guimarães,Edgar Bruno da Silva,63,,normal,ESPN
+2011-0027,Paços de Ferreira,Michel,5,,normal,ogol (ficha 1730413)
+2011-0027,Paços de Ferreira,Michel,55,,normal,ogol (ficha 1730413)
+2011-0027,Sporting,Marat Izmailov,75,,normal,ogol (ficha 1730413)
+2011-0027,Sporting,Elias,78,,normal,ogol (ficha 1730413)
+2011-0027,Sporting,Ricky van Wolfswinkel,83,,normal,ogol (ficha 1730413)
 2011-0028,União de Leiria,José Schaffer,69,,normal,ESPN
 2011-0029,Braga,Nuno Gomes,62,,normal,ESPN
 2011-0029,Braga,Hélder Barbosa,73,,normal,ESPN
@@ -7730,7 +8284,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0061,Marítimo,Babá,1,,normal,ESPN
 2011-0062,Porto,Steven Defour,24,,normal,ESPN
 2011-0062,Porto,Walter,40,,normal,ESPN
-2011-0062,Porto,Cristian Sapunaru,66,,normal,ESPN
+2011-0062,Porto,Cristian Săpunaru,66,,normal,ESPN
 2011-0062,Porto,Kléber,90,,normal,ESPN
 2011-0062,Porto,Hulk,90,2,normal,ESPN
 2011-0063,Rio Ave,Vítor Gomes,45,,normal,ESPN
@@ -7799,6 +8353,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0087,Porto,Kléber,82,,normal,ESPN
 2011-0087,Braga,Lima,89,,penalti,ESPN
 2011-0087,Braga,Lima,90,2,normal,ESPN
+2011-0088,Vitória de Guimarães,Marcelo Toscano,53,,normal,ogol (ficha 1730471)
+2011-0088,Vitória de Guimarães,Marcelo Toscano,73,,normal,ogol (ficha 1730471)
+2011-0088,Vitória de Guimarães,Edgar Silva,68,,penalti,ogol (ficha 1730471)
 2011-0089,Braga,Alan,3,,normal,ESPN
 2011-0089,Braga,Lima,42,,penalti,ESPN
 2011-0089,Paços de Ferreira,Lorenzo Melgarejo,43,,normal,ESPN
@@ -7824,7 +8381,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0097,Benfica,Javier Saviola,45,,normal,ESPN
 2011-0097,Benfica,Ezequiel Garay,47,,normal,ESPN
 2011-0097,Benfica,Nolito,71,,normal,ESPN
-2011-0098,Porto,Cristian Rodríguez,80,,normal,ESPN
+2011-0098,Porto,Cristián Rodríguez,80,,normal,ESPN
 2011-0098,Porto,Briguel,83,,contra,ESPN
 2011-0099,Vitória de Guimarães,Nuno Assis,18,,normal,ESPN
 2011-0099,Gil Vicente,Mahamadou N'Diaye,44,,contra,ESPN
@@ -8136,10 +8693,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0217,Braga,Nuno Coelho,19,,normal,ESPN
 2011-0217,Olhanense,Caue Cecilio da Silva,57,,normal,ESPN
 2011-0217,Olhanense,Dady,75,,normal,ESPN
-2011-0218,Gil Vicente,Joao Vilela,15,,normal,ESPN
+2011-0218,Gil Vicente,João Vilela,15,,normal,ESPN
 2011-0218,Vitória de Guimarães,Richard Almeida,28,,contra,ESPN
 2011-0218,Gil Vicente,Rodrigo Galo,54,,normal,ESPN
-2011-0218,Gil Vicente,Joao Vilela,61,,normal,ESPN
+2011-0218,Gil Vicente,João Vilela,61,,normal,ESPN
 2011-0219,Porto,Hulk,16,,penalti,ESPN
 2011-0219,Porto,Hulk,89,,penalti,ESPN
 2011-0220,Beira-Mar,Artur Moreira,11,,penalti,ESPN
@@ -8584,7 +9141,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0132,Benfica,Enzo Pérez,5,,normal,ESPN
 2012-0132,Benfica,Lima,48,,normal,ESPN
 2012-0132,Benfica,Rodrigo,55,,normal,ESPN
-2012-0133,Gil Vicente,Joao Vilela,7,,penalti,ESPN
+2012-0133,Gil Vicente,João Vilela,7,,penalti,ESPN
 2012-0133,Gil Vicente,Luis Carlos,36,,normal,ESPN
 2012-0133,Marítimo,David Simão,50,,penalti,ESPN
 2012-0133,Gil Vicente,Hugo Vieira,72,,normal,ESPN
@@ -8852,7 +9409,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0230,Porto,Silvestre Varela,25,,normal,ESPN
 2012-0230,Porto,Kelvin,90,1,normal,ESPN
 2012-0231,Rio Ave,Alberto Rodríguez,23,,normal,ESPN
-2012-0231,Gil Vicente,Joao Vilela,66,,normal,ESPN
+2012-0231,Gil Vicente,João Vilela,66,,normal,ESPN
 2012-0231,Rio Ave,Koka,82,,penalti,ESPN
 2012-0232,Sporting,Diego Capel,73,,normal,ESPN
 2012-0233,Sporting,Adrien Silva,21,,penalti,ESPN
@@ -8891,6 +9448,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0006,Marítimo,Derley,45,1,penalti,ESPN
 2013-0006,Benfica,Rodrigo,51,,normal,ESPN
 2013-0006,Marítimo,Leocísio Sami,78,,normal,ESPN
+2013-0007,Sporting,Maurício,30,,normal,ogol (ficha 2838056)
+2013-0007,Sporting,Fredy Montero,38,,normal,ogol (ficha 2838056)
+2013-0007,Sporting,Fredy Montero,70,,normal,ogol (ficha 2838056)
+2013-0007,Sporting,Fredy Montero,86,,normal,ogol (ficha 2838056)
+2013-0007,Sporting,Wilson Eduardo,66,,normal,ogol (ficha 2838056)
+2013-0007,Arouca,Bruno Amaro,19,,normal,ogol (ficha 2838056)
 2013-0008,Vitória de Setúbal,Rafael Martins,14,,normal,ESPN
 2013-0008,Porto,Josué Pesqueira,49,,penalti,ESPN
 2013-0008,Porto,Juan Fernando Quintero,61,,normal,ESPN
@@ -8961,7 +9524,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0032,Vitória de Setúbal,Rafael Martins,90,1,normal,ESPN
 2013-0033,Braga,Aderlan Santos,9,,normal,ESPN
 2013-0034,Belenenses,João Pedro,8,,normal,ESPN
-2013-0035,Gil Vicente,Joao Vilela,30,,normal,ESPN
+2013-0035,Gil Vicente,João Vilela,30,,normal,ESPN
 2013-0035,Olhanense,Oumar Diakhité,90,,normal,ESPN
 2013-0036,Sporting,Wilson Eduardo,25,,normal,ESPN
 2013-0036,Rio Ave,Tarantini,72,,normal,ESPN
@@ -8995,7 +9558,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0048,Vitória de Setúbal,Rafael Martins,1,,normal,ESPN
 2013-0048,Gil Vicente,Bruno Moraes,5,,normal,ESPN
 2013-0048,Vitória de Setúbal,Paulo Tavares,24,,normal,ESPN
-2013-0048,Gil Vicente,Joao Vilela,59,,normal,ESPN
+2013-0048,Gil Vicente,João Vilela,59,,normal,ESPN
 2013-0049,Rio Ave,Reiner Ferreira Correa Gomes,80,,contra,ESPN
 2013-0050,Belenenses,Miguel Rosa,11,,normal,ESPN
 2013-0050,Belenenses,Miguel Rosa,64,,normal,ESPN
@@ -9011,7 +9574,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0053,Benfica,Óscar Cardozo,71,,normal,ESPN
 2013-0053,Estoril,Javier Balboa,73,,normal,ESPN
 2013-0054,Gil Vicente,Pécks,71,,normal,ESPN
-2013-0054,Gil Vicente,Joao Vilela,81,,normal,ESPN
+2013-0054,Gil Vicente,João Vilela,81,,normal,ESPN
 2013-0054,Paços de Ferreira,Tiago Carlos Morais Valente,90,3,normal,ESPN
 2013-0055,Nacional da Madeira,Mário Rondón,6,,normal,ESPN
 2013-0055,Nacional da Madeira,Djaniny,40,,normal,ESPN
@@ -9782,7 +10345,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0140,Arouca,Nuno Coelho,86,,normal,ESPN
 2014-0141,Sporting,Junya Tanaka,90,5,normal,ESPN
 2014-0142,Penafiel,Rabiola,45,,normal,ESPN
-2014-0142,Gil Vicente,Joao Vilela,54,,penalti,ESPN
+2014-0142,Gil Vicente,João Vilela,54,,penalti,ESPN
 2014-0142,Gil Vicente,Simy,73,,normal,ESPN
 2014-0143,Boavista,Leonardo Ferreira,3,,normal,ESPN
 2014-0143,Nacional da Madeira,Lucas João,38,,normal,ESPN
@@ -9854,7 +10417,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0168,Sporting,Fredy Montero,30,,normal,ESPN
 2014-0168,Sporting,André Carrillo,62,,normal,ESPN
 2014-0168,Sporting,Tobias Figueiredo,77,,normal,ESPN
-2014-0169,Gil Vicente,Joao Vilela,35,,normal,ESPN
+2014-0169,Gil Vicente,João Vilela,35,,normal,ESPN
 2014-0169,Vitória de Setúbal,Zequinha,83,,normal,ESPN
 2014-0170,Porto,Jackson Martínez,29,,normal,ESPN
 2014-0170,Porto,Ricardo Quaresma,40,,penalti,ESPN
@@ -9875,7 +10438,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0174,Braga,Micael,56,,normal,ESPN
 2014-0174,Braga,Pedro Santos,61,,normal,ESPN
 2014-0175,Marítimo,Ebinho,30,,normal,ESPN
-2014-0175,Gil Vicente,Joao Vilela,42,,penalti,ESPN
+2014-0175,Gil Vicente,João Vilela,42,,penalti,ESPN
 2014-0175,Gil Vicente,Simy,65,,normal,ESPN
 2014-0176,Penafiel,João Martins,61,,penalti,ESPN
 2014-0176,Paços de Ferreira,Cícero Semedo,88,,normal,ESPN
@@ -10014,7 +10577,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0233,Sporting,Adrien Silva,34,,penalti,ESPN
 2014-0233,Sporting,Islam Slimani,45,,normal,ESPN
 2014-0233,Sporting,Nani,75,,penalti,ESPN
-2014-0233,Vitória de Guimarães,Kanu,82,,normal,ESPN
+2014-0233,Vitória de Guimarães,Kanú,82,,normal,ESPN
 2014-0236,Braga,Zé Luís,4,,penalti,ESPN
 2014-0236,Braga,Zé Luís,15,,normal,ESPN
 2014-0237,Vitória de Guimarães,Moreno,56,,normal,ESPN
@@ -10084,7 +10647,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0262,Braga,Pedro Tiba,86,,normal,ESPN
 2014-0263,Académica,Rui Pedro,27,,penalti,ESPN
 2014-0263,Gil Vicente,Rúben Ribeiro,38,,penalti,ESPN
-2014-0263,Gil Vicente,Cadu,67,,penalti,ESPN
+2014-0263,Gil Vicente,Cadú,67,,penalti,ESPN
 2014-0264,Estoril,Fernandinho,76,,normal,ESPN
 2014-0264,Marítimo,Moussa Marega,85,,normal,ESPN
 2014-0265,Vitória de Guimarães,Jonathan Álvez,26,,penalti,ESPN
@@ -10161,7 +10724,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0292,Paços de Ferreira,Paraíba,60,,normal,ESPN
 2014-0292,Paços de Ferreira,Diogo Jota,75,,normal,ESPN
 2014-0293,Penafiel,Hélder Guedes,46,,normal,ESPN
-2014-0293,Gil Vicente,Joao Vilela,67,,normal,ESPN
+2014-0293,Gil Vicente,João Vilela,67,,normal,ESPN
 2014-0293,Penafiel,David Mbala,90,2,normal,ESPN
 2014-0294,Braga,Felipe Pardo,13,,penalti,ESPN
 2014-0294,Sporting,Adrien Silva,45,1,penalti,ESPN
@@ -15174,6 +15737,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0101,Arouca,Oday Dabbagh,11,,normal,ESPN
 2021-0101,Boavista,Petar Musa,54,,normal,ESPN
 2021-0101,Arouca,Antony,90,1,normal,ESPN
+2021-0102,Benfica,Eduardo Kau,1,,contra,ogol (ficha 8050359)
+2021-0102,Benfica,Haris Seferovic,14,,normal,ogol (ficha 8050359)
+2021-0102,Benfica,Haris Seferovic,39,,penalti,ogol (ficha 8050359)
+2021-0102,Benfica,Julian Weigl,27,,normal,ogol (ficha 8050359)
+2021-0102,Benfica,Darwin Núñez,32,,normal,ogol (ficha 8050359)
+2021-0102,Benfica,Darwin Núñez,36,,normal,ogol (ficha 8050359)
+2021-0102,Benfica,Darwin Núñez,45,,normal,ogol (ficha 8050359)
 2021-0103,Portimonense,Alexandre Penetra,23,,contra,ESPN
 2021-0103,Portimonense,Carlinhos,39,,normal,ESPN
 2021-0103,Portimonense,Aylton Boa Morte,70,,normal,ESPN
@@ -16142,11 +16712,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0172,Boavista,Yusupha Njie,4,,normal,ESPN
 2022-0172,Estoril,Tiago Araújo,49,,normal,ESPN
 2022-0172,Estoril,Tiago Gouveia,76,,normal,ESPN
-2022-0174,Arouca,Alan Ruiz,49,,normal,ogol (ficha 8745522)
+2022-0174,Arouca,Alan Ruíz,49,,normal,ogol (ficha 8745522)
+2022-0175,Vitória de Guimarães,Jota Silva,22,,normal,transfermarkt (ficha 3869209)
 2022-0176,Gil Vicente,Murilo Souza,51,,normal,ogol (ficha 8745526)
 2022-0177,Marítimo,Brayan Riascos,38,,normal,ogol (ficha 8745514)
 2022-0177,Braga,Simon Banza,40,,normal,ogol (ficha 8745514)
 2022-0177,Braga,Uros Racic,45,3,penalti,ogol (ficha 8745514)
+2022-0178,Porto,Matheus Uribe,60,,normal,transfermarkt (ficha 3869211)
+2022-0178,Porto,Pepê,90,4,normal,transfermarkt (ficha 3869211)
+2022-0178,Sporting,Youssef Chermiti,90,7,normal,transfermarkt (ficha 3869211)
 2022-0180,Rio Ave,André Pereira,65,,penalti,ESPN
 2022-0180,Rio Ave,Joao Graça,90,5,normal,ESPN
 2022-0181,Gil Vicente,Vítor Carvalho,55,,normal,ESPN
@@ -16554,7 +17128,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0023,Boavista,Pedro Malheiro,48,,normal,ESPN
 2023-0024,Sporting,Paulinho,52,,normal,ESPN
 2023-0025,Vitória de Guimarães,André Oliveira,59,,normal,ESPN
-2023-0025,Vitória de Guimarães,Joao Mendes,72,,normal,ESPN
+2023-0025,Vitória de Guimarães,João Mendes,72,,normal,ESPN
 2023-0026,Rio Ave,Costinha,52,,penalti,ESPN
 2023-0026,Porto,Galeno,90,1,penalti,ESPN
 2023-0026,Porto,Iván Marcano,90,4,normal,ESPN
@@ -16667,7 +17241,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0062,Estoril,Tiago Araújo,12,,normal,ESPN
 2023-0062,Estoril,Rodrigo Gomes,20,,normal,ESPN
 2023-0062,Vitória de Guimarães,André Oliveira,56,,normal,ESPN
-2023-0062,Vitória de Guimarães,Joao Mendes,69,,normal,ESPN
+2023-0062,Vitória de Guimarães,João Mendes,69,,normal,ESPN
 2023-0062,Vitória de Guimarães,Safira,90,3,penalti,ESPN
 2023-0063,Gil Vicente,Zé Carlos,61,,normal,ESPN
 2023-0063,Gil Vicente,Depú,78,,normal,ESPN
@@ -16684,8 +17258,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0066,Chaves,Hector Hernández,90,8,normal,ESPN
 2023-0067,Benfica,António Silva,90,3,normal,ESPN
 2023-0069,Estrela da Amadora,Ronaldo Tavares,90,3,normal,ESPN
-2023-0070,Vitória de Guimarães,Joao Mendes,1,,normal,ESPN
-2023-0070,Vitória de Guimarães,Joao Mendes,45,4,normal,ESPN
+2023-0070,Vitória de Guimarães,João Mendes,1,,normal,ESPN
+2023-0070,Vitória de Guimarães,João Mendes,45,4,normal,ESPN
 2023-0070,Famalicão,Otavio,63,,normal,ESPN
 2023-0070,Vitória de Guimarães,Bruno Gaspar,77,,normal,ESPN
 2023-0071,Porto,Evanilson,9,,normal,ESPN
@@ -16702,7 +17276,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0075,Braga,André Horta,82,,normal,ESPN
 2023-0075,Gil Vicente,Roan Wilson,89,,normal,ESPN
 2023-0076,Portimonense,Pedro Henrique,31,,normal,ESPN
-2023-0077,Vitória de Guimarães,Joao Mendes,3,,normal,ESPN
+2023-0077,Vitória de Guimarães,João Mendes,3,,normal,ESPN
 2023-0077,Vitória de Guimarães,Tomás Händel,43,,normal,ESPN
 2023-0077,Vitória de Guimarães,Jota Silva,45,2,normal,ESPN
 2023-0077,Vitória de Guimarães,André Oliveira,53,,normal,ESPN
@@ -16877,7 +17451,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0138,Benfica,Orkun Kökçü,47,,normal,ESPN
 2023-0138,Benfica,Petar Musa,85,,normal,ESPN
 2023-0139,Braga,Vítor Carvalho,53,,normal,ESPN
-2023-0139,Vitória de Guimarães,Joao Mendes,90,8,normal,ESPN
+2023-0139,Vitória de Guimarães,João Mendes,90,8,normal,ESPN
 2023-0140,Estrela da Amadora,André Luiz,7,,normal,ESPN
 2023-0140,Vizela,Samu,48,,normal,ESPN
 2023-0141,Farense,Vítor Goncalves,90,1,normal,ESPN
@@ -17085,7 +17659,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0208,Braga,Simon Banza,57,,penalti,ESPN
 2023-0208,Braga,Bruma,84,,normal,ESPN
 2023-0208,Braga,Roger Fernandes,90,3,normal,ESPN
-2023-0209,Vitória de Guimarães,Joao Mendes,8,,normal,ESPN
+2023-0209,Vitória de Guimarães,João Mendes,8,,normal,ESPN
 2023-0209,Vitória de Guimarães,Jota Silva,22,,normal,ESPN
 2023-0209,Vitória de Guimarães,Nélson Oliveira,42,,normal,ESPN
 2023-0209,Estoril,Alejandro Marqués,69,,penalti,ESPN
@@ -17447,7 +18021,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0040,Casa Pia,Nuno Moreira,81,,normal,ESPN
 2024-0041,Famalicão,Mario González,14,,normal,ESPN
 2024-0041,Gil Vicente,Felix Correia,49,,normal,ESPN
-2024-0042,Vitória de Guimarães,Joao Mendes,52,,normal,ESPN
+2024-0042,Vitória de Guimarães,João Mendes,52,,normal,ESPN
 2024-0042,Vitória de Guimarães,Tomás Ribeiro,59,,normal,ESPN
 2024-0043,Estoril,João Carvalho,19,,normal,ESPN
 2024-0044,Porto,Galeno,48,,penalti,ESPN
@@ -17719,7 +18293,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0145,Sporting,Viktor Gyökeres,14,,normal,ESPN
 2024-0145,Sporting,Viktor Gyökeres,57,,normal,ESPN
 2024-0145,Vitória de Guimarães,Kaio,69,,normal,ESPN
-2024-0145,Vitória de Guimarães,Joao Mendes,82,,normal,ESPN
+2024-0145,Vitória de Guimarães,João Mendes,82,,normal,ESPN
 2024-0145,Vitória de Guimarães,Dieu-Merci Michel,85,,normal,ESPN
 2024-0145,Sporting,Francisco Trincão,90,5,normal,ESPN
 2024-0146,Braga,Fran Navarro,17,,normal,ESPN
@@ -17788,7 +18362,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0168,Braga,Fran Navarro,69,,penalti,ESPN
 2024-0169,Estoril,João Carvalho,47,,normal,ESPN
 2024-0170,Santa Clara,Gabriel Silva,33,,normal,ESPN
-2024-0170,Porto,Otavio,76,,normal,ESPN
+2024-0170,Porto,Otávio,76,,normal,ESPN
 2024-0171,AVS,John Mercado,55,,normal,ESPN
 2024-0172,Famalicão,Václav Sejk,5,,normal,ESPN
 2024-0172,Famalicão,Gustavo Sá,56,,normal,ESPN
@@ -17818,7 +18392,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0180,Rio Ave,Clayton,37,,normal,ESPN
 2024-0180,Porto,Nehuén Pérez,51,,normal,ESPN
 2024-0180,Rio Ave,Ole Pohlmann,73,,normal,ESPN
-2024-0180,Porto,Otavio,76,,normal,ESPN
+2024-0180,Porto,Otávio,76,,normal,ESPN
 2024-0181,Sporting,Iván Fresneda,42,,normal,ESPN
 2024-0181,Porto,Danny Namaso,90,4,normal,ESPN
 2024-0182,Santa Clara,Ricardinho,51,,normal,ESPN
@@ -17979,7 +18553,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0245,Famalicão,Óscar Aranda,35,,penalti,ESPN
 2024-0245,Arouca,Henrique Araújo,71,,penalti,ESPN
 2024-0245,Famalicão,Mirko Topic,76,,normal,ESPN
-2024-0246,Vitória de Guimarães,Joao Mendes,4,,normal,ESPN
+2024-0246,Vitória de Guimarães,João Mendes,4,,normal,ESPN
 2024-0246,Vitória de Guimarães,Gustavo da Silva,89,,normal,ESPN
 2024-0247,Moreirense,Godfried Frimpong,48,,normal,ESPN
 2024-0248,Estrela da Amadora,Jovane Cabral,81,,normal,ESPN
@@ -18053,7 +18627,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0277,Moreirense,Yan Maranhão,63,,normal,ESPN
 2024-0277,Nacional da Madeira,Zé Vitor,80,,normal,ESPN
 2024-0278,Vitória de Guimarães,Theofanis Bakoulas,15,,contra,ESPN
-2024-0278,Vitória de Guimarães,Joao Mendes,31,,normal,ESPN
+2024-0278,Vitória de Guimarães,João Mendes,31,,normal,ESPN
 2024-0278,Vitória de Guimarães,Telmo Arcanjo,44,,normal,ESPN
 2024-0279,Estoril,Yanis Begraoui,21,,normal,ESPN
 2024-0279,Casa Pia,Cassiano,43,,penalti,ESPN

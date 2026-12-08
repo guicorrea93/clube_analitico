@@ -1,12 +1,13 @@
 """Cadastro dos clubes cipriotas (cyp-1).
 
-Chave: o nome de exibição no painel, o nome usado no Brasil ("APOEL", "Omonia", "Anorthosis", "AEL Limassol"). Nomes únicos
-no mundo, conferidos no banco e nos outros pacotes.
+Chave: o nome de exibição no painel, o nome usado no Brasil ("APOEL", "Anorthosis", "AEL Limassol"). Nomes únicos no
+mundo, conferidos no banco e nos outros pacotes; "Omonia Nicosia", como no gre-1 (CL4-014: era "Omonia", um cadastro à
+parte do mesmo clube).
 
 Identidade (27/11/2026): pelo alvo do link da Wikipédia em cada temporada (LINKS), seguindo os redirecionamentos. O AEK
 Larnaca (1994) fica separado do EPA e do Pezoporikos, que se fundiram nele (artigos próprios); o AEP Paphos (2000) fica
 separado do Evagoras e do APOP Paphos; o Lefkoşa Türk é o Çetinkaya (redirecionamento); o "Trast" de 1934/35 é o Enosis
-Neon Trust; o Omonia 29M fica separado do Omonia.
+Neon Trust; o Omonia 29M fica separado do Omonia Nicosia.
 
 Nas fontes sem link: OGOL (código do ogol -> chave, com OGOL_ATE quando o código cobre dois clubes) e PADROES (nome
 normalizado -> chave), para a RSSSF.
@@ -18,7 +19,7 @@ import unicodedata
 
 NIC, LIM, LAR, FAM, PAF = "Nicósia", "Limassol", "Larnaca", "Famagusta", "Pafos"
 CLUBES = {
-    "APOEL": (NIC, "CYP"), "Omonia": (NIC, "CYP"), "Olympiakos Nicosia": (NIC, "CYP"), "Çetinkaya": (NIC, "CYP"),
+    "APOEL": (NIC, "CYP"), "Omonia Nicosia": (NIC, "CYP"), "Olympiakos Nicosia": (NIC, "CYP"), "Çetinkaya": (NIC, "CYP"),
     "Enosis Neon Trust": (NIC, "CYP"), "AYMA Nicosia": (NIC, "CYP"), "Orfeas Nicosia": (NIC, "CYP"),
     "Keravnos Strovolou": ("Strovolos", "CYP"), "ENTHOI Lakatamia": ("Lakatamia", "CYP"), "PAEEK": ("Lakatamia", "CYP"),
     "Omonia 29M": (NIC, "CYP"), "Digenis Morphou": ("Morphou", "CYP"), "ASIL Lysi": ("Lysi", "CYP"),
@@ -36,7 +37,7 @@ CLUBES = {
 }
 
 LINKS = {
-    "AC Omonia": "Omonia", "AEK Kouklia": "AEK Kouklia", "AEK Kouklia F.C.": "AEK Kouklia", "AEK Larnaca FC": "AEK Larnaca",
+    "AC Omonia": "Omonia Nicosia", "AEK Kouklia": "AEK Kouklia", "AEK Kouklia F.C.": "AEK Kouklia", "AEK Larnaca FC": "AEK Larnaca",
     "AEK Larnaca": "AEK Larnaca", "AEK Larnaca F.C.": "AEK Larnaca", "AEL Limassol": "AEL Limassol",
     "AEL Limassol FC": "AEL Limassol", "AEP Paphos FC": "AEP Paphos", "AEP Paphos F.C.": "AEP Paphos",
     "AEZ Zakakiou": "AEZ Zakakiou", "APEP FC": "APEP", "APEP F.C.": "APEP", "APEP Limassol": "APEP", "APOEL FC": "APOEL",
@@ -72,7 +73,7 @@ OGOL = {
     "1842": "Apollon Limassol", "4268": "Aris Limassol", "11617": "Atromitos Yeroskipou", "7889": "Ayia Napa",
     "1852": "Doxa Katokopias", "1847": "Digenis Morphou", "5894": "ENTHOI Lakatamia", "1846": "Enosis Paralimni",
     "13720": "Ermis Aradippou", "1844": "Ethnikos Achna", "51643": "Ethnikos Assia", "56869": "Evagoras Paphos",
-    "64106": "Karmiotissa", "4269": "Nea Salamina", "1845": "Olympiakos Nicosia", "omonia": "Omonia",
+    "64106": "Karmiotissa", "4269": "Nea Salamina", "1845": "Olympiakos Nicosia", "omonia": "Omonia Nicosia",
     "256452": "Omonia 29M", "11616": "Omonia Aradippou", "1851": "Onisilos Sotira", "32407": "Othellos Athienou",
     "26426": "PAEEK", "95985": "Pafos FC", "105705": "Krasava ENY Ypsonas",
 }
@@ -80,7 +81,7 @@ OGOL = {
 OGOL_ATE = {"5892": ("2001/02", "APOP Paphos")}   # o APOP Paphos (até 2000) e o APOP Kinyras (desde 2003)
 
 PADROES: list[tuple[str, str]] = [
-    (r"apoel", "APOEL"), (r"omonia aradippou", "Omonia Aradippou"), (r"omonia 29|29is", "Omonia 29M"), (r"omonia", "Omonia"),
+    (r"apoel", "APOEL"), (r"omonia aradippou", "Omonia Aradippou"), (r"omonia 29|29is", "Omonia 29M"), (r"omonia", "Omonia Nicosia"),
     (r"anorthosis", "Anorthosis"), (r"^ael|ael limassol", "AEL Limassol"), (r"apollon", "Apollon Limassol"),
     (r"^aris", "Aris Limassol"), (r"aek larnaca", "AEK Larnaca"), (r"^epa", "EPA Larnaca"), (r"pezoporikos", "Pezoporikos Larnaca"),
     (r"olympiakos", "Olympiakos Nicosia"), (r"nea salami", "Nea Salamina"), (r"paralimni|^enp$", "Enosis Paralimni"),

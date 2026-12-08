@@ -87,7 +87,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1928/29,Grupos,Série 2,4,Fredericia,Fredericia BK,4,1,0,3,5,10,2,https://www.rsssf.org/tablesd/denhist.html
 1928/29,Grupos,Série 2,5,B 1909,B 1909,4,1,0,3,4,8,2,https://www.rsssf.org/tablesd/denhist.html
 1928/29,Grupos,Série 3,1,BK Frem,Frem,4,3,1,0,30,4,7,https://www.rsssf.org/tablesd/denhist.html
-1928/29,Grupos,Série 3,2,Horsens fS,AC Horsens,4,3,0,1,18,22,6,https://www.rsssf.org/tablesd/denhist.html
+1928/29,Grupos,Série 3,2,Horsens fS,Horsens fS,4,3,0,1,18,22,6,https://www.rsssf.org/tablesd/denhist.html
 1928/29,Grupos,Série 3,3,AaB,AaB,4,2,0,2,10,14,4,https://www.rsssf.org/tablesd/denhist.html
 1928/29,Grupos,Série 3,4,FIF Hillerød,Frederiksborg IF,4,0,2,2,6,9,2,https://www.rsssf.org/tablesd/denhist.html
 1928/29,Grupos,Série 3,5,Fremad Amager,Fremad Amager,4,0,1,3,7,22,1,https://www.rsssf.org/tablesd/denhist.html
@@ -95,7 +95,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1928/29,Grupos,Série 4,2,HIK,Hellerup,3,2,1,0,11,9,5,https://www.rsssf.org/tablesd/denhist.html
 1928/29,Grupos,Série 4,3,Korsør Boldklub,Korsør,4,1,2,1,9,13,4,https://www.rsssf.org/tablesd/denhist.html
 1928/29,Grupos,Série 4,4,B 1913,B 1913,4,2,0,2,7,11,4,https://www.rsssf.org/tablesd/denhist.html
-1928/29,Grupos,Série 4,5,B 1901,Nykøbing FC,4,0,1,3,5,14,1,https://www.rsssf.org/tablesd/denhist.html
+1928/29,Grupos,Série 4,5,B 1901,B 1901,4,0,1,3,5,14,1,https://www.rsssf.org/tablesd/denhist.html
 1928/29,Grupos,Série 5,1,AB,AB,4,4,0,0,24,1,8,https://www.rsssf.org/tablesd/denhist.html
 1928/29,Grupos,Série 5,2,Haslev,Haslev,4,2,0,2,10,7,4,https://www.rsssf.org/tablesd/denhist.html
 1928/29,Grupos,Série 5,3,Frem Saxkøbing,Frem Saxkøbing,4,2,0,2,7,16,4,https://www.rsssf.org/tablesd/denhist.html
@@ -111,9 +111,9 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1929/30,Liga,,3,Boldklubben 1903,B 1903,9,7,0,2,27,11,14,https://en.wikipedia.org/wiki/1929–30_Danish_Championship_League
 1929/30,Liga,,4,Kjøbenhavns Boldklub,KB,9,4,2,3,22,10,10,https://en.wikipedia.org/wiki/1929–30_Danish_Championship_League
 1929/30,Liga,,5,Akademisk Boldklub,AB,9,4,1,4,30,21,9,https://en.wikipedia.org/wiki/1929–30_Danish_Championship_League
-1929/30,Liga,,6,Horsens fS,AC Horsens,9,3,1,5,19,23,7,https://en.wikipedia.org/wiki/1929–30_Danish_Championship_League
+1929/30,Liga,,6,Horsens fS,Horsens fS,9,3,1,5,19,23,7,https://en.wikipedia.org/wiki/1929–30_Danish_Championship_League
 1929/30,Liga,,7,Aalborg Boldspilklub,AaB,9,2,2,5,19,34,6,https://en.wikipedia.org/wiki/1929–30_Danish_Championship_League
-1929/30,Liga,,8,B 1901,Nykøbing FC,9,3,0,6,15,46,6,https://en.wikipedia.org/wiki/1929–30_Danish_Championship_League
+1929/30,Liga,,8,B 1901,B 1901,9,3,0,6,15,46,6,https://en.wikipedia.org/wiki/1929–30_Danish_Championship_League
 1929/30,Liga,,9,Odense Boldklub,OB,9,1,2,6,17,33,4,https://en.wikipedia.org/wiki/1929–30_Danish_Championship_League
 1929/30,Liga,,10,Korsør Boldklub,Korsør,9,0,2,7,14,45,2,https://en.wikipedia.org/wiki/1929–30_Danish_Championship_League
 1930/31,Liga,,1,Boldklubben Frem,Frem,9,8,1,0,38,11,17,https://en.wikipedia.org/wiki/1930–31_Danish_Championship_League
@@ -124,8 +124,8 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1930/31,Liga,,6,Boldklubben 1903,B 1903,9,5,0,4,28,30,10,https://en.wikipedia.org/wiki/1930–31_Danish_Championship_League
 1930/31,Liga,,7,Aalborg Boldspilklub,AaB,9,3,0,6,26,46,6,https://en.wikipedia.org/wiki/1930–31_Danish_Championship_League
 1930/31,Liga,,8,Odense Boldklub,OB,9,3,0,6,17,41,6,https://en.wikipedia.org/wiki/1930–31_Danish_Championship_League
-1930/31,Liga,,9,Horsens fS,AC Horsens,9,1,1,7,16,40,3,https://en.wikipedia.org/wiki/1930–31_Danish_Championship_League
-1930/31,Liga,,10,B 1901,Nykøbing FC,9,0,1,8,13,37,1,https://en.wikipedia.org/wiki/1930–31_Danish_Championship_League
+1930/31,Liga,,9,Horsens fS,Horsens fS,9,1,1,7,16,40,3,https://en.wikipedia.org/wiki/1930–31_Danish_Championship_League
+1930/31,Liga,,10,B 1901,B 1901,9,0,1,8,13,37,1,https://en.wikipedia.org/wiki/1930–31_Danish_Championship_League
 1931/32,Liga,,1,Kjøbenhavns Boldklub,KB,9,9,0,0,30,7,18,https://en.wikipedia.org/wiki/1931–32_Danish_Championship_League
 1931/32,Liga,,2,Akademisk Boldklub,AB,9,7,1,1,36,14,15,https://en.wikipedia.org/wiki/1931–32_Danish_Championship_League
 1931/32,Liga,,3,Boldklubben af 1893,B.93,9,6,0,3,40,15,12,https://en.wikipedia.org/wiki/1931–32_Danish_Championship_League
@@ -135,7 +135,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1931/32,Liga,,7,Aarhus Gymnastikforening,AGF,9,2,1,6,18,31,5,https://en.wikipedia.org/wiki/1931–32_Danish_Championship_League
 1931/32,Liga,,8,Odense Boldklub,OB,9,2,0,7,18,38,4,https://en.wikipedia.org/wiki/1931–32_Danish_Championship_League
 1931/32,Liga,,9,Fremad Amager,Fremad Amager,9,1,1,7,16,35,3,https://en.wikipedia.org/wiki/1931–32_Danish_Championship_League
-1931/32,Liga,,10,Horsens fS,AC Horsens,9,1,1,7,11,49,3,https://en.wikipedia.org/wiki/1931–32_Danish_Championship_League
+1931/32,Liga,,10,Horsens fS,Horsens fS,9,1,1,7,11,49,3,https://en.wikipedia.org/wiki/1931–32_Danish_Championship_League
 1932/33,Liga,,1,Boldklubben Frem,Frem,9,8,0,1,27,8,16,https://en.wikipedia.org/wiki/1932–33_Danish_Championship_League
 1932/33,Liga,,2,Boldklubben 1903,B 1903,9,7,0,2,37,19,14,https://en.wikipedia.org/wiki/1932–33_Danish_Championship_League
 1932/33,Liga,,3,Aarhus Gymnastikforening,AGF,9,5,2,2,20,10,12,https://en.wikipedia.org/wiki/1932–33_Danish_Championship_League
@@ -163,7 +163,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1934/35,Liga,,5,Esbjerg fB,Esbjerg,9,5,0,4,18,19,10,https://en.wikipedia.org/wiki/1934–35_Danish_Championship_League
 1934/35,Liga,,6,Aarhus Gymnastikforening,AGF,9,4,1,4,33,23,9,https://en.wikipedia.org/wiki/1934–35_Danish_Championship_League
 1934/35,Liga,,7,Boldklubben 1903,B 1903,9,3,2,4,15,15,8,https://en.wikipedia.org/wiki/1934–35_Danish_Championship_League
-1934/35,Liga,,8,Helsingør IF,Helsingør,9,2,2,5,16,27,6,https://en.wikipedia.org/wiki/1934–35_Danish_Championship_League
+1934/35,Liga,,8,Helsingør IF,Helsingør IF,9,2,2,5,16,27,6,https://en.wikipedia.org/wiki/1934–35_Danish_Championship_League
 1934/35,Liga,,9,Aalborg Boldspilklub,AaB,9,2,1,6,17,21,5,https://en.wikipedia.org/wiki/1934–35_Danish_Championship_League
 1934/35,Liga,,10,Fremad Amager,Fremad Amager,9,1,2,6,7,39,4,https://en.wikipedia.org/wiki/1934–35_Danish_Championship_League
 1935/36,Liga,,1,Boldklubben Frem,Frem,9,7,1,1,36,15,15,https://en.wikipedia.org/wiki/1935–36_Danish_Championship_League
@@ -174,7 +174,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1935/36,Liga,,6,Kjøbenhavns Boldklub,KB,9,3,2,4,28,25,8,https://en.wikipedia.org/wiki/1935–36_Danish_Championship_League
 1935/36,Liga,,7,Boldklubben af 1893,B.93,9,3,2,4,18,23,8,https://en.wikipedia.org/wiki/1935–36_Danish_Championship_League
 1935/36,Liga,,8,Esbjerg fB,Esbjerg,9,2,2,5,17,22,6,https://en.wikipedia.org/wiki/1935–36_Danish_Championship_League
-1935/36,Liga,,9,Helsingør IF,Helsingør,9,2,2,5,12,28,6,https://en.wikipedia.org/wiki/1935–36_Danish_Championship_League
+1935/36,Liga,,9,Helsingør IF,Helsingør IF,9,2,2,5,12,28,6,https://en.wikipedia.org/wiki/1935–36_Danish_Championship_League
 1935/36,Liga,,10,Næstved BK,Næstved,9,1,1,7,9,30,3,https://en.wikipedia.org/wiki/1935–36_Danish_Championship_League
 1936/37,Liga,,1,Akademisk Boldklub,AB,18,12,4,2,61,25,28,https://en.wikipedia.org/wiki/1936–37_Danish_Championship_League
 1936/37,Liga,,2,Boldklubben Frem,Frem,18,11,4,3,49,24,26,https://en.wikipedia.org/wiki/1936–37_Danish_Championship_League
@@ -185,7 +185,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1936/37,Liga,,7,Aarhus Gymnastikforening,AGF,18,5,2,11,28,41,12,https://en.wikipedia.org/wiki/1936–37_Danish_Championship_League
 1936/37,Liga,,8,Esbjerg fB,Esbjerg,18,4,3,11,26,46,11,https://en.wikipedia.org/wiki/1936–37_Danish_Championship_League
 1936/37,Liga,,9,Hellerup IK,Hellerup,18,4,2,12,27,49,10,https://en.wikipedia.org/wiki/1936–37_Danish_Championship_League
-1936/37,Liga,,10,Helsingør IF,Helsingør,18,2,1,15,22,77,5,https://en.wikipedia.org/wiki/1936–37_Danish_Championship_League
+1936/37,Liga,,10,Helsingør IF,Helsingør IF,18,2,1,15,22,77,5,https://en.wikipedia.org/wiki/1936–37_Danish_Championship_League
 1937/38,Liga,,1,Boldklubben 1903,B 1903,18,12,3,3,52,21,27,https://en.wikipedia.org/wiki/1937–38_Danish_Championship_League
 1937/38,Liga,,2,Boldklubben Frem,Frem,18,12,3,3,50,21,27,https://en.wikipedia.org/wiki/1937–38_Danish_Championship_League
 1937/38,Liga,,3,Kjøbenhavns Boldklub,KB,18,9,4,5,35,29,22,https://en.wikipedia.org/wiki/1937–38_Danish_Championship_League
@@ -225,10 +225,10 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1940/41,Grupos,Série 1,7,AIA,AIA Aarhus,12,0,2,10,11,43,2,https://en.wikipedia.org/wiki/1940–41_Danish_War_Tournament
 1940/41,Grupos,Série 2,1,Østerbros Boldklub,Østerbro BK,12,10,0,2,57,22,20,https://en.wikipedia.org/wiki/1940–41_Danish_War_Tournament
 1940/41,Grupos,Série 2,2,KFUM,KFUM København,12,10,0,2,50,22,20,https://en.wikipedia.org/wiki/1940–41_Danish_War_Tournament
-1940/41,Grupos,Série 2,3,Helsingør IF,Helsingør,12,6,0,6,40,36,12,https://en.wikipedia.org/wiki/1940–41_Danish_War_Tournament
+1940/41,Grupos,Série 2,3,Helsingør IF,Helsingør IF,12,6,0,6,40,36,12,https://en.wikipedia.org/wiki/1940–41_Danish_War_Tournament
 1940/41,Grupos,Série 2,4,Nakskov,Nakskov,12,6,0,6,31,33,12,https://en.wikipedia.org/wiki/1940–41_Danish_War_Tournament
 1940/41,Grupos,Série 2,5,Boldklubben 1908,B 1908,12,4,0,8,22,39,8,https://en.wikipedia.org/wiki/1940–41_Danish_War_Tournament
-1940/41,Grupos,Série 2,6,B 1901,Nykøbing FC,12,3,0,9,27,39,6,https://en.wikipedia.org/wiki/1940–41_Danish_War_Tournament
+1940/41,Grupos,Série 2,6,B 1901,B 1901,12,3,0,9,27,39,6,https://en.wikipedia.org/wiki/1940–41_Danish_War_Tournament
 1940/41,Grupos,Série 2,7,Korsør Boldklub,Korsør,12,3,0,9,20,56,6,https://en.wikipedia.org/wiki/1940–41_Danish_War_Tournament
 1940/41,Grupos,Série 3,1,Boldklubben Frem,Frem,14,9,2,3,41,21,20,https://en.wikipedia.org/wiki/1940–41_Danish_War_Tournament
 1940/41,Grupos,Série 3,2,Boldklubben 1903,B 1903,14,8,2,4,43,30,18,https://en.wikipedia.org/wiki/1940–41_Danish_War_Tournament
@@ -250,8 +250,8 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1941/42,Grupos,Série 1,10,AIA,AIA Aarhus,18,4,2,12,34,56,10,https://en.wikipedia.org/wiki/1941–42_Danish_War_Tournament
 1941/42,Grupos,Série 2,1,Østerbros Boldklub,Østerbro BK,18,13,3,2,73,22,29,https://en.wikipedia.org/wiki/1941–42_Danish_War_Tournament
 1941/42,Grupos,Série 2,2,KFUM,KFUM København,18,11,5,2,60,30,27,https://en.wikipedia.org/wiki/1941–42_Danish_War_Tournament
-1941/42,Grupos,Série 2,3,B 1901,Nykøbing FC,18,11,3,4,42,35,25,https://en.wikipedia.org/wiki/1941–42_Danish_War_Tournament
-1941/42,Grupos,Série 2,4,Helsingør IF,Helsingør,18,11,2,5,89,34,24,https://en.wikipedia.org/wiki/1941–42_Danish_War_Tournament
+1941/42,Grupos,Série 2,3,B 1901,B 1901,18,11,3,4,42,35,25,https://en.wikipedia.org/wiki/1941–42_Danish_War_Tournament
+1941/42,Grupos,Série 2,4,Helsingør IF,Helsingør IF,18,11,2,5,89,34,24,https://en.wikipedia.org/wiki/1941–42_Danish_War_Tournament
 1941/42,Grupos,Série 2,5,Boldklubben 1908,B 1908,18,9,3,6,57,40,21,https://en.wikipedia.org/wiki/1941–42_Danish_War_Tournament
 1941/42,Grupos,Série 2,6,Slagelse B&I,Slagelse,18,8,2,8,53,63,18,https://en.wikipedia.org/wiki/1941–42_Danish_War_Tournament
 1941/42,Grupos,Série 2,7,Nakskov,Nakskov,18,5,5,8,35,42,15,https://en.wikipedia.org/wiki/1941–42_Danish_War_Tournament
@@ -281,9 +281,9 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1942/43,Grupos,Série 2,3,Nakskov,Nakskov,18,11,3,4,48,25,25,https://en.wikipedia.org/wiki/1942–43_Danish_War_Tournament
 1942/43,Grupos,Série 2,4,Boldklubben 1908,B 1908,18,9,3,6,40,29,21,https://en.wikipedia.org/wiki/1942–43_Danish_War_Tournament
 1942/43,Grupos,Série 2,5,Korsør Boldklub,Korsør,18,8,5,5,36,33,21,https://en.wikipedia.org/wiki/1942–43_Danish_War_Tournament
-1942/43,Grupos,Série 2,6,B 1901,Nykøbing FC,18,8,1,9,40,35,17,https://en.wikipedia.org/wiki/1942–43_Danish_War_Tournament
+1942/43,Grupos,Série 2,6,B 1901,B 1901,18,8,1,9,40,35,17,https://en.wikipedia.org/wiki/1942–43_Danish_War_Tournament
 1942/43,Grupos,Série 2,7,Slagelse B&I,Slagelse,18,7,2,9,49,57,16,https://en.wikipedia.org/wiki/1942–43_Danish_War_Tournament
-1942/43,Grupos,Série 2,8,Helsingør IF,Helsingør,18,6,3,9,38,45,15,https://en.wikipedia.org/wiki/1942–43_Danish_War_Tournament
+1942/43,Grupos,Série 2,8,Helsingør IF,Helsingør IF,18,6,3,9,38,45,15,https://en.wikipedia.org/wiki/1942–43_Danish_War_Tournament
 1942/43,Grupos,Série 2,9,Dragør Boldklub,Dragør,18,6,2,10,41,49,14,https://en.wikipedia.org/wiki/1942–43_Danish_War_Tournament
 1942/43,Grupos,Série 2,10,Toreby-Grænge BK,Toreby-Grænge,18,0,0,18,12,86,0,https://en.wikipedia.org/wiki/1942–43_Danish_War_Tournament
 1942/43,Grupos,Série 3,1,Akademisk Boldklub,AB,14,8,4,2,50,26,20,https://en.wikipedia.org/wiki/1942–43_Danish_War_Tournament
@@ -306,10 +306,10 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1943/44,Grupos,Série 1,10,Aalborg Chang,Aalborg Chang,18,6,1,11,31,44,13,https://en.wikipedia.org/wiki/1943–44_Danish_War_Tournament
 1943/44,Grupos,Série 2,1,KFUM,KFUM København,18,16,2,0,61,12,34,https://en.wikipedia.org/wiki/1943–44_Danish_War_Tournament
 1943/44,Grupos,Série 2,2,Slagelse B&I,Slagelse,18,10,4,4,47,38,24,https://en.wikipedia.org/wiki/1943–44_Danish_War_Tournament
-1943/44,Grupos,Série 2,3,Helsingør IF,Helsingør,18,9,5,4,45,32,23,https://en.wikipedia.org/wiki/1943–44_Danish_War_Tournament
+1943/44,Grupos,Série 2,3,Helsingør IF,Helsingør IF,18,9,5,4,45,32,23,https://en.wikipedia.org/wiki/1943–44_Danish_War_Tournament
 1943/44,Grupos,Série 2,4,Haslev,Haslev,18,10,0,8,53,45,20,https://en.wikipedia.org/wiki/1943–44_Danish_War_Tournament
 1943/44,Grupos,Série 2,5,Nakskov,Nakskov,18,7,3,8,31,44,17,https://en.wikipedia.org/wiki/1943–44_Danish_War_Tournament
-1943/44,Grupos,Série 2,6,B 1901,Nykøbing FC,18,7,1,10,40,45,15,https://en.wikipedia.org/wiki/1943–44_Danish_War_Tournament
+1943/44,Grupos,Série 2,6,B 1901,B 1901,18,7,1,10,40,45,15,https://en.wikipedia.org/wiki/1943–44_Danish_War_Tournament
 1943/44,Grupos,Série 2,7,Hellerup IK,Hellerup,18,5,4,9,33,28,14,https://en.wikipedia.org/wiki/1943–44_Danish_War_Tournament
 1943/44,Grupos,Série 2,8,Korsør Boldklub,Korsør,18,7,0,11,35,50,14,https://en.wikipedia.org/wiki/1943–44_Danish_War_Tournament
 1943/44,Grupos,Série 2,9,Dragør Boldklub,Dragør,18,5,1,12,33,55,11,https://en.wikipedia.org/wiki/1943–44_Danish_War_Tournament
@@ -333,10 +333,10 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1944/45,Grupos,"Série 1, Group 3",2,Boldklubben 1909,B 1909,4,2,0,2,6,7,4,https://en.wikipedia.org/wiki/1944–45_Danish_War_Tournament
 1944/45,Grupos,"Série 1, Group 3",3,Odense Boldklub,OB,4,2,0,2,9,14,4,https://en.wikipedia.org/wiki/1944–45_Danish_War_Tournament
 1944/45,Grupos,Série 2,1,Hellerup IK,Hellerup,18,13,1,4,52,29,27,https://en.wikipedia.org/wiki/1944–45_Danish_War_Tournament
-1944/45,Grupos,Série 2,2,Helsingør IF,Helsingør,18,11,3,4,62,28,25,https://en.wikipedia.org/wiki/1944–45_Danish_War_Tournament
+1944/45,Grupos,Série 2,2,Helsingør IF,Helsingør IF,18,11,3,4,62,28,25,https://en.wikipedia.org/wiki/1944–45_Danish_War_Tournament
 1944/45,Grupos,Série 2,3,Næstved IF,Næstved,18,10,5,3,58,36,25,https://en.wikipedia.org/wiki/1944–45_Danish_War_Tournament
 1944/45,Grupos,Série 2,4,Slagelse B&I,Slagelse,18,10,4,4,70,45,24,https://en.wikipedia.org/wiki/1944–45_Danish_War_Tournament
-1944/45,Grupos,Série 2,5,B 1901,Nykøbing FC,18,10,2,6,42,37,22,https://en.wikipedia.org/wiki/1944–45_Danish_War_Tournament
+1944/45,Grupos,Série 2,5,B 1901,B 1901,18,10,2,6,42,37,22,https://en.wikipedia.org/wiki/1944–45_Danish_War_Tournament
 1944/45,Grupos,Série 2,6,Dragør Boldklub,Dragør,18,5,5,8,40,55,15,https://en.wikipedia.org/wiki/1944–45_Danish_War_Tournament
 1944/45,Grupos,Série 2,7,Brønshøj BK,Brønshøj,18,7,0,11,43,51,14,https://en.wikipedia.org/wiki/1944–45_Danish_War_Tournament
 1944/45,Grupos,Série 2,8,Nakskov,Nakskov,18,5,0,13,44,64,10,https://en.wikipedia.org/wiki/1944–45_Danish_War_Tournament
@@ -718,7 +718,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1963,Liga,,5,Aarhus Gymnastikforening,AGF,22,10,3,9,45,40,23,https://en.wikipedia.org/wiki/1963_Danish_1st_Division
 1963,Liga,,6,Vejle Boldklub,Vejle,22,9,5,8,39,43,23,https://en.wikipedia.org/wiki/1963_Danish_1st_Division
 1963,Liga,,7,Kjøbenhavns Boldklub,KB,22,9,4,9,49,49,22,https://en.wikipedia.org/wiki/1963_Danish_1st_Division
-1963,Liga,,8,B 1901,Nykøbing FC,22,8,5,9,37,33,21,https://en.wikipedia.org/wiki/1963_Danish_1st_Division
+1963,Liga,,8,B 1901,B 1901,22,8,5,9,37,33,21,https://en.wikipedia.org/wiki/1963_Danish_1st_Division
 1963,Liga,,9,Akademisk Boldklub,AB,22,6,8,8,49,48,20,https://en.wikipedia.org/wiki/1963_Danish_1st_Division
 1963,Liga,,10,Brønshøj BK,Brønshøj,22,5,9,8,38,44,19,https://en.wikipedia.org/wiki/1963_Danish_1st_Division
 1963,Liga,,11,Aalborg Boldspilklub,AaB,22,7,4,11,30,46,18,https://en.wikipedia.org/wiki/1963_Danish_1st_Division
@@ -730,7 +730,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1963,Liga,,5,AGF,AGF,22,10,3,9,45,40,23,https://www.rsssf.org/tablesd/denhist.html
 1963,Liga,,6,Vejle B,Vejle,22,9,5,8,39,43,23,https://www.rsssf.org/tablesd/denhist.html
 1963,Liga,,7,KB,KB,22,9,4,9,49,49,22,https://www.rsssf.org/tablesd/denhist.html
-1963,Liga,,8,B 1901,Nykøbing FC,22,8,5,9,37,33,21,https://www.rsssf.org/tablesd/denhist.html
+1963,Liga,,8,B 1901,B 1901,22,8,5,9,37,33,21,https://www.rsssf.org/tablesd/denhist.html
 1963,Liga,,9,AB,AB,22,6,8,8,49,48,20,https://www.rsssf.org/tablesd/denhist.html
 1963,Liga,,10,Brønshøj Boldklub,Brønshøj,22,5,9,8,38,44,19,https://www.rsssf.org/tablesd/denhist.html
 1963,Liga,,11,AaB,AaB,22,7,4,11,30,46,18,https://www.rsssf.org/tablesd/denhist.html
@@ -741,7 +741,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1964,Liga,,4,Esbjerg fB,Esbjerg,22,11,6,5,48,30,28,https://en.wikipedia.org/wiki/1964_Danish_1st_Division
 1964,Liga,,5,Vejle BK,Vejle,22,10,5,7,35,32,25,https://en.wikipedia.org/wiki/1964_Danish_1st_Division
 1964,Liga,,6,B 1913,B 1913,22,9,5,8,42,42,23,https://en.wikipedia.org/wiki/1964_Danish_1st_Division
-1964,Liga,,7,B 1901,Nykøbing FC,22,8,3,11,42,47,19,https://en.wikipedia.org/wiki/1964_Danish_1st_Division
+1964,Liga,,7,B 1901,B 1901,22,8,3,11,42,47,19,https://en.wikipedia.org/wiki/1964_Danish_1st_Division
 1964,Liga,,8,B.93,B.93,22,6,6,10,34,40,18,https://en.wikipedia.org/wiki/1964_Danish_1st_Division
 1964,Liga,,9,BK Frem,Frem,22,6,6,10,29,35,18,https://en.wikipedia.org/wiki/1964_Danish_1st_Division
 1964,Liga,,10,B 1903,B 1903,22,6,6,10,36,48,18,https://en.wikipedia.org/wiki/1964_Danish_1st_Division
@@ -753,7 +753,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1964,Liga,,4,Esbjerg fB,Esbjerg,22,11,6,5,48,30,28,https://www.rsssf.org/tablesd/denhist.html
 1964,Liga,,5,Vejle B,Vejle,22,10,5,7,35,32,25,https://www.rsssf.org/tablesd/denhist.html
 1964,Liga,,6,B 1913,B 1913,22,9,5,8,42,42,23,https://www.rsssf.org/tablesd/denhist.html
-1964,Liga,,7,B 1901,Nykøbing FC,22,8,3,11,42,47,19,https://www.rsssf.org/tablesd/denhist.html
+1964,Liga,,7,B 1901,B 1901,22,8,3,11,42,47,19,https://www.rsssf.org/tablesd/denhist.html
 1964,Liga,,8,B 93,B.93,22,6,6,10,34,40,18,https://www.rsssf.org/tablesd/denhist.html
 1964,Liga,,9,BK Frem,Frem,22,6,6,10,29,35,18,https://www.rsssf.org/tablesd/denhist.html
 1964,Liga,,10,B 1903,B 1903,22,6,6,10,36,48,18,https://www.rsssf.org/tablesd/denhist.html
@@ -770,7 +770,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1965,Liga,,9,Boldklubben 1909,B 1909,22,9,2,11,36,46,20,https://en.wikipedia.org/wiki/1965_Danish_1st_Division
 1965,Liga,,10,Boldklubben 1913,B 1913,22,7,5,10,31,38,19,https://en.wikipedia.org/wiki/1965_Danish_1st_Division
 1965,Liga,,11,Boldklubben af 1893,B.93,22,4,3,15,21,56,11,https://en.wikipedia.org/wiki/1965_Danish_1st_Division
-1965,Liga,,12,B 1901,Nykøbing FC,22,2,4,16,24,59,8,https://en.wikipedia.org/wiki/1965_Danish_1st_Division
+1965,Liga,,12,B 1901,B 1901,22,2,4,16,24,59,8,https://en.wikipedia.org/wiki/1965_Danish_1st_Division
 1965,Liga,,1,Esbjerg fB,Esbjerg,22,12,7,3,53,24,31,https://www.rsssf.org/tablesd/denhist.html
 1965,Liga,,2,Vejle B,Vejle,22,13,4,5,54,28,30,https://www.rsssf.org/tablesd/denhist.html
 1965,Liga,,3,B 1903,B 1903,22,11,6,5,47,26,28,https://www.rsssf.org/tablesd/denhist.html
@@ -782,7 +782,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1965,Liga,,9,B 1909,B 1909,22,9,2,11,36,46,20,https://www.rsssf.org/tablesd/denhist.html
 1965,Liga,,10,B 1913,B 1913,22,7,5,10,31,38,19,https://www.rsssf.org/tablesd/denhist.html
 1965,Liga,,11,B 93,B.93,22,4,3,15,21,56,11,https://www.rsssf.org/tablesd/denhist.html
-1965,Liga,,12,B 1901,Nykøbing FC,22,2,4,16,24,59,8,https://www.rsssf.org/tablesd/denhist.html
+1965,Liga,,12,B 1901,B 1901,22,2,4,16,24,59,8,https://www.rsssf.org/tablesd/denhist.html
 1966,Liga,,1,Hvidovre IF,Hvidovre,22,11,9,2,40,16,31,https://en.wikipedia.org/wiki/1966_Danish_1st_Division
 1966,Liga,,2,Boldklubben Frem,Frem,22,11,5,6,33,22,27,https://en.wikipedia.org/wiki/1966_Danish_1st_Division
 1966,Liga,,3,Kjøbenhavns Boldklub,KB,22,10,5,7,40,32,25,https://en.wikipedia.org/wiki/1966_Danish_1st_Division
@@ -809,7 +809,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1966,Liga,,12,B 1913,B 1913,22,5,5,12,26,48,15,https://www.rsssf.org/tablesd/denhist.html
 1967,Liga,,1,Akademisk Boldklub,AB,22,14,3,5,42,28,31,https://en.wikipedia.org/wiki/1967_Danish_1st_Division
 1967,Liga,,2,Boldklubben Frem,Frem,22,12,5,5,43,24,29,https://en.wikipedia.org/wiki/1967_Danish_1st_Division
-1967,Liga,,3,Horsens fS,AC Horsens,22,11,6,5,36,44,28,https://en.wikipedia.org/wiki/1967_Danish_1st_Division
+1967,Liga,,3,Horsens fS,Horsens fS,22,11,6,5,36,44,28,https://en.wikipedia.org/wiki/1967_Danish_1st_Division
 1967,Liga,,4,Hvidovre IF,Hvidovre,22,9,9,4,32,18,27,https://en.wikipedia.org/wiki/1967_Danish_1st_Division
 1967,Liga,,5,Aalborg Boldspilklub,AaB,22,7,9,6,38,36,23,https://en.wikipedia.org/wiki/1967_Danish_1st_Division
 1967,Liga,,6,Esbjerg fB,Esbjerg,22,9,4,9,32,36,22,https://en.wikipedia.org/wiki/1967_Danish_1st_Division
@@ -821,7 +821,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1967,Liga,,12,Køge BK,Køge,22,4,6,12,30,43,14,https://en.wikipedia.org/wiki/1967_Danish_1st_Division
 1967,Liga,,1,AB,AB,22,14,3,5,42,28,31,https://www.rsssf.org/tablesd/denhist.html
 1967,Liga,,2,BK Frem,Frem,22,12,5,5,43,24,29,https://www.rsssf.org/tablesd/denhist.html
-1967,Liga,,3,Horsens fS,AC Horsens,22,11,6,5,36,44,28,https://www.rsssf.org/tablesd/denhist.html
+1967,Liga,,3,Horsens fS,Horsens fS,22,11,6,5,36,44,28,https://www.rsssf.org/tablesd/denhist.html
 1967,Liga,,4,Hvidovre IF,Hvidovre,22,9,9,4,32,18,27,https://www.rsssf.org/tablesd/denhist.html
 1967,Liga,,5,AaB,AaB,22,7,9,6,38,36,23,https://www.rsssf.org/tablesd/denhist.html
 1967,Liga,,6,Esbjerg fB,Esbjerg,22,9,4,9,32,36,22,https://www.rsssf.org/tablesd/denhist.html
@@ -840,7 +840,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1968,Liga,,7,Aalborg Boldspilklub,AaB,22,7,7,8,37,35,21,https://en.wikipedia.org/wiki/1968_Danish_1st_Division
 1968,Liga,,8,Hvidovre IF,Hvidovre,22,8,4,10,30,28,20,https://en.wikipedia.org/wiki/1968_Danish_1st_Division
 1968,Liga,,9,Akademisk Boldklub,AB,22,9,2,11,28,32,20,https://en.wikipedia.org/wiki/1968_Danish_1st_Division
-1968,Liga,,10,Horsens fS,AC Horsens,22,7,6,9,27,35,20,https://en.wikipedia.org/wiki/1968_Danish_1st_Division
+1968,Liga,,10,Horsens fS,Horsens fS,22,7,6,9,27,35,20,https://en.wikipedia.org/wiki/1968_Danish_1st_Division
 1968,Liga,,11,Odense Boldklub,OB,22,6,3,13,24,33,15,https://en.wikipedia.org/wiki/1968_Danish_1st_Division
 1968,Liga,,12,Aarhus Gymnastikforening,AGF,22,1,4,17,10,51,6,https://en.wikipedia.org/wiki/1968_Danish_1st_Division
 1968,Liga,,1,KB,KB,22,13,3,6,50,26,29,https://www.rsssf.org/tablesd/denhist.html
@@ -852,57 +852,57 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1968,Liga,,7,AaB,AaB,22,7,7,8,37,35,21,https://www.rsssf.org/tablesd/denhist.html
 1968,Liga,,8,Hvidovre IF,Hvidovre,22,8,4,10,30,28,20,https://www.rsssf.org/tablesd/denhist.html
 1968,Liga,,9,AB,AB,22,9,2,11,28,32,20,https://www.rsssf.org/tablesd/denhist.html
-1968,Liga,,10,Horsens fS,AC Horsens,22,7,6,9,27,35,20,https://www.rsssf.org/tablesd/denhist.html
+1968,Liga,,10,Horsens fS,Horsens fS,22,7,6,9,27,35,20,https://www.rsssf.org/tablesd/denhist.html
 1968,Liga,,11,OB,OB,22,6,3,13,24,33,15,https://www.rsssf.org/tablesd/denhist.html
 1968,Liga,,12,AGF,AGF,22,1,4,17,10,51,6,https://www.rsssf.org/tablesd/denhist.html
 1969,Liga,,1,Boldklubben 1903,B 1903,22,15,4,3,58,25,34,https://en.wikipedia.org/wiki/1969_Danish_1st_Division
 1969,Liga,,2,Kjøbenhavns Boldklub,KB,22,14,2,6,58,38,30,https://en.wikipedia.org/wiki/1969_Danish_1st_Division
 1969,Liga,,3,Aalborg Boldspilklub,AaB,22,12,5,5,52,26,29,https://en.wikipedia.org/wiki/1969_Danish_1st_Division
 1969,Liga,,4,Hvidovre IF,Hvidovre,22,11,4,7,35,34,26,https://en.wikipedia.org/wiki/1969_Danish_1st_Division
-1969,Liga,,5,Horsens fS,AC Horsens,22,9,6,7,39,36,24,https://en.wikipedia.org/wiki/1969_Danish_1st_Division
+1969,Liga,,5,Horsens fS,Horsens fS,22,9,6,7,39,36,24,https://en.wikipedia.org/wiki/1969_Danish_1st_Division
 1969,Liga,,6,Akademisk Boldklub,AB,22,9,5,8,32,36,23,https://en.wikipedia.org/wiki/1969_Danish_1st_Division
 1969,Liga,,7,Boldklubben 1913,B 1913,22,8,3,11,33,40,19,https://en.wikipedia.org/wiki/1969_Danish_1st_Division
 1969,Liga,,8,Vejle Boldklub,Vejle,22,6,5,11,33,42,17,https://en.wikipedia.org/wiki/1969_Danish_1st_Division
 1969,Liga,,9,Boldklubben Frem,Frem,22,5,7,10,33,45,17,https://en.wikipedia.org/wiki/1969_Danish_1st_Division
-1969,Liga,,10,B 1901,Nykøbing FC,22,7,3,12,30,50,17,https://en.wikipedia.org/wiki/1969_Danish_1st_Division
+1969,Liga,,10,B 1901,B 1901,22,7,3,12,30,50,17,https://en.wikipedia.org/wiki/1969_Danish_1st_Division
 1969,Liga,,11,Boldklubben 1909,B 1909,22,6,4,12,44,56,16,https://en.wikipedia.org/wiki/1969_Danish_1st_Division
 1969,Liga,,12,Esbjerg fB,Esbjerg,22,5,2,15,30,49,12,https://en.wikipedia.org/wiki/1969_Danish_1st_Division
 1969,Liga,,1,B 1903,B 1903,22,15,4,3,58,25,34,https://www.rsssf.org/tablesd/denhist.html
 1969,Liga,,2,KB,KB,22,14,2,6,58,38,30,https://www.rsssf.org/tablesd/denhist.html
 1969,Liga,,3,AaB,AaB,22,12,5,5,52,26,29,https://www.rsssf.org/tablesd/denhist.html
 1969,Liga,,4,Hvidovre IF,Hvidovre,22,11,4,7,35,34,26,https://www.rsssf.org/tablesd/denhist.html
-1969,Liga,,5,Horsens fS,AC Horsens,22,9,6,7,39,36,24,https://www.rsssf.org/tablesd/denhist.html
+1969,Liga,,5,Horsens fS,Horsens fS,22,9,6,7,39,36,24,https://www.rsssf.org/tablesd/denhist.html
 1969,Liga,,6,AB,AB,22,9,5,8,32,36,23,https://www.rsssf.org/tablesd/denhist.html
 1969,Liga,,7,B 1913,B 1913,22,8,3,11,33,40,19,https://www.rsssf.org/tablesd/denhist.html
 1969,Liga,,8,Vejle B,Vejle,22,6,5,11,33,42,17,https://www.rsssf.org/tablesd/denhist.html
 1969,Liga,,9,BK Frem,Frem,22,5,7,10,33,45,17,https://www.rsssf.org/tablesd/denhist.html
-1969,Liga,,10,B 1901,Nykøbing FC,22,7,3,12,30,50,17,https://www.rsssf.org/tablesd/denhist.html
+1969,Liga,,10,B 1901,B 1901,22,7,3,12,30,50,17,https://www.rsssf.org/tablesd/denhist.html
 1969,Liga,,11,B 1909,B 1909,22,6,4,12,44,56,16,https://www.rsssf.org/tablesd/denhist.html
 1969,Liga,,12,Esbjerg fB,Esbjerg,22,5,2,15,30,49,12,https://www.rsssf.org/tablesd/denhist.html
 1970,Liga,,1,Boldklubben 1903,B 1903,22,11,5,6,56,36,27,https://en.wikipedia.org/wiki/1970_Danish_1st_Division
 1970,Liga,,2,Akademisk Boldklub,AB,22,10,7,5,46,30,27,https://en.wikipedia.org/wiki/1970_Danish_1st_Division
 1970,Liga,,3,Hvidovre IF,Hvidovre,22,11,4,7,30,23,26,https://en.wikipedia.org/wiki/1970_Danish_1st_Division
 1970,Liga,,4,Vejle Boldklub,Vejle,22,10,3,9,45,39,23,https://en.wikipedia.org/wiki/1970_Danish_1st_Division
-1970,Liga,,5,B 1901,Nykøbing FC,22,8,7,7,31,35,23,https://en.wikipedia.org/wiki/1970_Danish_1st_Division
+1970,Liga,,5,B 1901,B 1901,22,8,7,7,31,35,23,https://en.wikipedia.org/wiki/1970_Danish_1st_Division
 1970,Liga,,6,Boldklubben Frem,Frem,22,8,6,8,32,35,22,https://en.wikipedia.org/wiki/1970_Danish_1st_Division
 1970,Liga,,7,Brønshøj BK,Brønshøj,22,8,6,8,28,35,22,https://en.wikipedia.org/wiki/1970_Danish_1st_Division
 1970,Liga,,8,Aalborg Boldspilklub,AaB,22,9,3,10,34,29,21,https://en.wikipedia.org/wiki/1970_Danish_1st_Division
 1970,Liga,,9,Randers Sportsklub Freja,Randers Freja,22,8,5,9,30,36,21,https://en.wikipedia.org/wiki/1970_Danish_1st_Division
 1970,Liga,,10,Kjøbenhavns Boldklub,KB,22,6,7,9,24,26,19,https://en.wikipedia.org/wiki/1970_Danish_1st_Division
 1970,Liga,,11,Boldklubben 1913,B 1913,22,6,6,10,24,37,18,https://en.wikipedia.org/wiki/1970_Danish_1st_Division
-1970,Liga,,12,Horsens fS,AC Horsens,22,4,7,11,20,39,15,https://en.wikipedia.org/wiki/1970_Danish_1st_Division
+1970,Liga,,12,Horsens fS,Horsens fS,22,4,7,11,20,39,15,https://en.wikipedia.org/wiki/1970_Danish_1st_Division
 1970,Liga,,1,B 1903,B 1903,22,11,5,6,56,36,27,https://www.rsssf.org/tablesd/denhist.html
 1970,Liga,,2,AB,AB,22,10,7,5,46,30,27,https://www.rsssf.org/tablesd/denhist.html
 1970,Liga,,3,Hvidovre IF,Hvidovre,22,11,4,7,30,23,26,https://www.rsssf.org/tablesd/denhist.html
 1970,Liga,,4,Vejle B,Vejle,22,10,3,9,45,39,23,https://www.rsssf.org/tablesd/denhist.html
-1970,Liga,,5,B 1901,Nykøbing FC,22,8,7,7,31,35,23,https://www.rsssf.org/tablesd/denhist.html
+1970,Liga,,5,B 1901,B 1901,22,8,7,7,31,35,23,https://www.rsssf.org/tablesd/denhist.html
 1970,Liga,,6,BK Frem,Frem,22,8,6,8,32,35,22,https://www.rsssf.org/tablesd/denhist.html
 1970,Liga,,7,Brønshøj Boldklub,Brønshøj,22,8,6,8,28,35,22,https://www.rsssf.org/tablesd/denhist.html
 1970,Liga,,8,AaB,AaB,22,9,3,10,34,29,21,https://www.rsssf.org/tablesd/denhist.html
 1970,Liga,,9,Randers Freja,Randers Freja,22,8,5,9,30,36,21,https://www.rsssf.org/tablesd/denhist.html
 1970,Liga,,10,KB,KB,22,6,7,9,24,26,19,https://www.rsssf.org/tablesd/denhist.html
 1970,Liga,,11,B 1913,B 1913,22,6,6,10,24,37,18,https://www.rsssf.org/tablesd/denhist.html
-1970,Liga,,12,Horsens fS,AC Horsens,22,4,7,11,20,39,15,https://www.rsssf.org/tablesd/denhist.html
+1970,Liga,,12,Horsens fS,Horsens fS,22,4,7,11,20,39,15,https://www.rsssf.org/tablesd/denhist.html
 1971,Liga,,1,Vejle Boldklub,Vejle,22,13,3,6,61,40,29,https://en.wikipedia.org/wiki/1971_Danish_1st_Division
 1971,Liga,,2,Hvidovre IF,Hvidovre,22,10,4,8,44,38,24,https://en.wikipedia.org/wiki/1971_Danish_1st_Division
 1971,Liga,,3,Boldklubben Frem,Frem,22,10,4,8,40,36,24,https://en.wikipedia.org/wiki/1971_Danish_1st_Division
@@ -911,7 +911,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1971,Liga,,6,Køge BK,Køge,22,9,5,8,44,47,23,https://en.wikipedia.org/wiki/1971_Danish_1st_Division
 1971,Liga,,7,Brønshøj BK,Brønshøj,22,10,2,10,43,52,22,https://en.wikipedia.org/wiki/1971_Danish_1st_Division
 1971,Liga,,8,Boldklubben 1903,B 1903,22,7,7,8,35,31,21,https://en.wikipedia.org/wiki/1971_Danish_1st_Division
-1971,Liga,,9,B 1901,Nykøbing FC,22,8,4,10,46,47,20,https://en.wikipedia.org/wiki/1971_Danish_1st_Division
+1971,Liga,,9,B 1901,B 1901,22,8,4,10,46,47,20,https://en.wikipedia.org/wiki/1971_Danish_1st_Division
 1971,Liga,,10,Boldklubben 1909,B 1909,22,6,7,9,39,40,19,https://en.wikipedia.org/wiki/1971_Danish_1st_Division
 1971,Liga,,11,Aalborg Boldspilklub,AaB,22,7,4,11,37,47,18,https://en.wikipedia.org/wiki/1971_Danish_1st_Division
 1971,Liga,,12,Akademisk Boldklub,AB,22,7,3,12,34,45,17,https://en.wikipedia.org/wiki/1971_Danish_1st_Division
@@ -923,14 +923,14 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1971,Liga,,6,Køge Boldklub,Køge,22,9,5,8,44,47,23,https://www.rsssf.org/tablesd/denhist.html
 1971,Liga,,7,Brønshøj Boldklub,Brønshøj,22,10,2,10,43,52,22,https://www.rsssf.org/tablesd/denhist.html
 1971,Liga,,8,B 1903,B 1903,22,7,7,8,35,31,21,https://www.rsssf.org/tablesd/denhist.html
-1971,Liga,,9,B 1901,Nykøbing FC,22,8,4,10,46,47,20,https://www.rsssf.org/tablesd/denhist.html
+1971,Liga,,9,B 1901,B 1901,22,8,4,10,46,47,20,https://www.rsssf.org/tablesd/denhist.html
 1971,Liga,,10,B 1909,B 1909,22,6,7,9,39,40,19,https://www.rsssf.org/tablesd/denhist.html
 1971,Liga,,11,AaB,AaB,22,7,4,11,37,47,18,https://www.rsssf.org/tablesd/denhist.html
 1971,Liga,,12,AB,AB,22,7,3,12,34,45,17,https://www.rsssf.org/tablesd/denhist.html
 1972,Liga,,1,Vejle Boldklub,Vejle,22,16,1,5,65,33,33,https://en.wikipedia.org/wiki/1972_Danish_1st_Division
 1972,Liga,,2,Boldklubben 1903,B 1903,22,11,5,6,43,32,27,https://en.wikipedia.org/wiki/1972_Danish_1st_Division
 1972,Liga,,3,Næstved IF,Næstved,22,9,8,5,43,41,26,https://en.wikipedia.org/wiki/1972_Danish_1st_Division
-1972,Liga,,4,B 1901,Nykøbing FC,22,11,1,10,52,39,23,https://en.wikipedia.org/wiki/1972_Danish_1st_Division
+1972,Liga,,4,B 1901,B 1901,22,11,1,10,52,39,23,https://en.wikipedia.org/wiki/1972_Danish_1st_Division
 1972,Liga,,5,Randers Sportsklub Freja,Randers Freja,22,10,3,9,39,35,23,https://en.wikipedia.org/wiki/1972_Danish_1st_Division
 1972,Liga,,6,Hvidovre IF,Hvidovre,22,10,2,10,33,31,22,https://en.wikipedia.org/wiki/1972_Danish_1st_Division
 1972,Liga,,7,Boldklubben Frem,Frem,22,9,3,10,45,47,21,https://en.wikipedia.org/wiki/1972_Danish_1st_Division
@@ -942,7 +942,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1972,Liga,,1,Vejle B,Vejle,22,16,1,5,65,33,33,https://www.rsssf.org/tablesd/denhist.html
 1972,Liga,,2,B 1903,B 1903,22,11,5,6,43,32,27,https://www.rsssf.org/tablesd/denhist.html
 1972,Liga,,3,Næstved IF,Næstved,22,9,8,5,43,41,26,https://www.rsssf.org/tablesd/denhist.html
-1972,Liga,,4,B 1901,Nykøbing FC,22,11,1,10,52,39,23,https://www.rsssf.org/tablesd/denhist.html
+1972,Liga,,4,B 1901,B 1901,22,11,1,10,52,39,23,https://www.rsssf.org/tablesd/denhist.html
 1972,Liga,,5,Randers Freja,Randers Freja,22,10,3,9,39,35,23,https://www.rsssf.org/tablesd/denhist.html
 1972,Liga,,6,Hvidovre IF,Hvidovre,22,10,2,10,33,31,22,https://www.rsssf.org/tablesd/denhist.html
 1972,Liga,,7,BK Frem,Frem,22,9,3,10,45,47,21,https://www.rsssf.org/tablesd/denhist.html
@@ -957,7 +957,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1973,Liga,,4,Vejle Boldklub,Vejle,22,10,3,9,40,31,23,https://en.wikipedia.org/wiki/1973_Danish_1st_Division
 1973,Liga,,5,Køge BK,Køge,22,10,3,9,29,28,23,https://en.wikipedia.org/wiki/1973_Danish_1st_Division
 1973,Liga,,6,Aalborg Boldspilklub,AaB,22,6,9,7,32,30,21,https://en.wikipedia.org/wiki/1973_Danish_1st_Division
-1973,Liga,,7,B 1901,Nykøbing FC,22,8,5,9,45,54,21,https://en.wikipedia.org/wiki/1973_Danish_1st_Division
+1973,Liga,,7,B 1901,B 1901,22,8,5,9,45,54,21,https://en.wikipedia.org/wiki/1973_Danish_1st_Division
 1973,Liga,,8,Næstved IF,Næstved,22,8,5,9,36,40,21,https://en.wikipedia.org/wiki/1973_Danish_1st_Division
 1973,Liga,,9,Boldklubben 1903,B 1903,22,6,8,8,25,28,20,https://en.wikipedia.org/wiki/1973_Danish_1st_Division
 1973,Liga,,10,Boldklubben Frem,Frem,22,6,8,8,38,45,20,https://en.wikipedia.org/wiki/1973_Danish_1st_Division
@@ -969,7 +969,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1973,Liga,,4,Vejle B,Vejle,22,10,3,9,40,31,23,https://www.rsssf.org/tablesd/denhist.html
 1973,Liga,,5,Køge Boldklub,Køge,22,10,3,9,29,28,23,https://www.rsssf.org/tablesd/denhist.html
 1973,Liga,,6,AaB,AaB,22,6,9,7,32,30,21,https://www.rsssf.org/tablesd/denhist.html
-1973,Liga,,7,B 1901,Nykøbing FC,22,8,5,9,45,54,21,https://www.rsssf.org/tablesd/denhist.html
+1973,Liga,,7,B 1901,B 1901,22,8,5,9,45,54,21,https://www.rsssf.org/tablesd/denhist.html
 1973,Liga,,8,Næstved IF,Næstved,22,8,5,9,36,40,21,https://www.rsssf.org/tablesd/denhist.html
 1973,Liga,,9,B 1903,B 1903,22,6,8,8,25,28,20,https://www.rsssf.org/tablesd/denhist.html
 1973,Liga,,10,BK Frem,Frem,22,6,8,8,38,45,20,https://www.rsssf.org/tablesd/denhist.html
@@ -979,7 +979,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1974,Liga,,2,Vejle Boldklub,Vejle,22,11,3,8,47,35,25,https://en.wikipedia.org/wiki/1974_Danish_1st_Division
 1974,Liga,,3,Boldklubben 1903,B 1903,22,9,6,7,37,28,24,https://en.wikipedia.org/wiki/1974_Danish_1st_Division
 1974,Liga,,4,Holbæk B&I,Holbæk,22,9,6,7,33,30,24,https://en.wikipedia.org/wiki/1974_Danish_1st_Division
-1974,Liga,,5,B 1901,Nykøbing FC,22,9,5,8,40,38,23,https://en.wikipedia.org/wiki/1974_Danish_1st_Division
+1974,Liga,,5,B 1901,B 1901,22,9,5,8,40,38,23,https://en.wikipedia.org/wiki/1974_Danish_1st_Division
 1974,Liga,,6,Randers Sportsklub Freja,Randers Freja,22,8,7,7,34,36,23,https://en.wikipedia.org/wiki/1974_Danish_1st_Division
 1974,Liga,,7,Boldklubben Frem,Frem,22,10,2,10,37,36,22,https://en.wikipedia.org/wiki/1974_Danish_1st_Division
 1974,Liga,,8,Næstved IF,Næstved,22,8,5,9,40,38,21,https://en.wikipedia.org/wiki/1974_Danish_1st_Division
@@ -991,7 +991,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1974,Liga,,2,Vejle B,Vejle,22,11,3,8,47,35,25,https://www.rsssf.org/tablesd/denhist.html
 1974,Liga,,3,B 1903,B 1903,22,9,6,7,37,28,24,https://www.rsssf.org/tablesd/denhist.html
 1974,Liga,,4,Holbæk BI,Holbæk,22,9,6,7,33,30,24,https://www.rsssf.org/tablesd/denhist.html
-1974,Liga,,5,B 1901,Nykøbing FC,22,9,5,8,40,38,23,https://www.rsssf.org/tablesd/denhist.html
+1974,Liga,,5,B 1901,B 1901,22,9,5,8,40,38,23,https://www.rsssf.org/tablesd/denhist.html
 1974,Liga,,6,Randers Freja,Randers Freja,22,8,7,7,34,36,23,https://www.rsssf.org/tablesd/denhist.html
 1974,Liga,,7,BK Frem,Frem,22,10,2,10,37,36,22,https://www.rsssf.org/tablesd/denhist.html
 1974,Liga,,8,Næstved IF,Næstved,22,8,5,9,40,38,21,https://www.rsssf.org/tablesd/denhist.html
@@ -1007,7 +1007,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1975,Liga,,6,Boldklubben 1903,B 1903,30,13,7,10,52,36,33,https://en.wikipedia.org/wiki/1975_Danish_1st_Division
 1975,Liga,,7,Aalborg Boldspilklub,AaB,30,14,5,11,63,49,33,https://en.wikipedia.org/wiki/1975_Danish_1st_Division
 1975,Liga,,8,Vanløse IF,Vanløse,30,13,7,10,49,54,33,https://en.wikipedia.org/wiki/1975_Danish_1st_Division
-1975,Liga,,9,B 1901,Nykøbing FC,30,12,6,12,43,55,30,https://en.wikipedia.org/wiki/1975_Danish_1st_Division
+1975,Liga,,9,B 1901,B 1901,30,12,6,12,43,55,30,https://en.wikipedia.org/wiki/1975_Danish_1st_Division
 1975,Liga,,10,Vejle Boldklub,Vejle,30,9,8,13,46,53,26,https://en.wikipedia.org/wiki/1975_Danish_1st_Division
 1975,Liga,,11,Boldklubben Frem,Frem,30,10,6,14,43,52,26,https://en.wikipedia.org/wiki/1975_Danish_1st_Division
 1975,Liga,,12,Randers Sportsklub Freja,Randers Freja,30,8,9,13,35,50,25,https://en.wikipedia.org/wiki/1975_Danish_1st_Division
@@ -1023,7 +1023,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1975,Liga,,6,B 1903,B 1903,30,13,7,10,52,36,33,https://www.rsssf.org/tablesd/denhist.html
 1975,Liga,,7,AaB,AaB,30,14,5,11,63,49,33,https://www.rsssf.org/tablesd/denhist.html
 1975,Liga,,8,Vanløse IF,Vanløse,30,13,7,10,49,54,33,https://www.rsssf.org/tablesd/denhist.html
-1975,Liga,,9,B 1901,Nykøbing FC,30,12,6,12,43,55,30,https://www.rsssf.org/tablesd/denhist.html
+1975,Liga,,9,B 1901,B 1901,30,12,6,12,43,55,30,https://www.rsssf.org/tablesd/denhist.html
 1975,Liga,,10,Vejle B,Vejle,30,9,8,13,46,53,26,https://www.rsssf.org/tablesd/denhist.html
 1975,Liga,,11,BK Frem,Frem,30,10,6,14,43,52,26,https://www.rsssf.org/tablesd/denhist.html
 1975,Liga,,12,Randers Freja,Randers Freja,30,8,9,13,35,50,25,https://www.rsssf.org/tablesd/denhist.html
@@ -1038,7 +1038,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1976,Liga,,5,Odense Boldklub,OB,30,15,6,9,52,43,36,https://en.wikipedia.org/wiki/1976_Danish_1st_Division
 1976,Liga,,6,Vejle Boldklub,Vejle,30,16,3,11,59,40,35,https://en.wikipedia.org/wiki/1976_Danish_1st_Division
 1976,Liga,,7,Holbæk B&I,Holbæk,30,14,7,9,38,33,35,https://en.wikipedia.org/wiki/1976_Danish_1st_Division
-1976,Liga,,8,B 1901,Nykøbing FC,30,13,6,11,52,51,32,https://en.wikipedia.org/wiki/1976_Danish_1st_Division
+1976,Liga,,8,B 1901,B 1901,30,13,6,11,52,51,32,https://en.wikipedia.org/wiki/1976_Danish_1st_Division
 1976,Liga,,9,Køge BK,Køge,30,9,12,9,38,38,30,https://en.wikipedia.org/wiki/1976_Danish_1st_Division
 1976,Liga,,10,Kastrup Boldklub,Kastrup,30,9,8,13,38,45,26,https://en.wikipedia.org/wiki/1976_Danish_1st_Division
 1976,Liga,,11,Esbjerg fB,Esbjerg,30,9,7,14,37,47,25,https://en.wikipedia.org/wiki/1976_Danish_1st_Division
@@ -1054,7 +1054,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1976,Liga,,5,OB,OB,30,15,6,9,52,43,36,https://www.rsssf.org/tablesd/denhist.html
 1976,Liga,,6,Vejle B,Vejle,30,16,3,11,59,40,35,https://www.rsssf.org/tablesd/denhist.html
 1976,Liga,,7,Holbæk BI,Holbæk,30,14,7,9,38,33,35,https://www.rsssf.org/tablesd/denhist.html
-1976,Liga,,8,B 1901,Nykøbing FC,30,13,6,11,52,51,32,https://www.rsssf.org/tablesd/denhist.html
+1976,Liga,,8,B 1901,B 1901,30,13,6,11,52,51,32,https://www.rsssf.org/tablesd/denhist.html
 1976,Liga,,9,Køge Boldklub,Køge,30,9,12,9,38,38,30,https://www.rsssf.org/tablesd/denhist.html
 1976,Liga,,10,Kastrup Boldklub,Kastrup,30,9,8,13,38,45,26,https://www.rsssf.org/tablesd/denhist.html
 1976,Liga,,11,Esbjerg fB,Esbjerg,30,9,7,14,37,47,25,https://www.rsssf.org/tablesd/denhist.html
@@ -1067,7 +1067,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1977,Liga,,2,Boldklubben 1903,B 1903,30,15,9,6,61,41,39,https://en.wikipedia.org/wiki/1977_Danish_1st_Division
 1977,Liga,,3,Esbjerg fB,Esbjerg,30,12,10,8,47,35,34,https://en.wikipedia.org/wiki/1977_Danish_1st_Division
 1977,Liga,,4,Vejle Boldklub,Vejle,30,13,8,9,57,46,34,https://en.wikipedia.org/wiki/1977_Danish_1st_Division
-1977,Liga,,5,B 1901,Nykøbing FC,30,12,10,8,51,42,34,https://en.wikipedia.org/wiki/1977_Danish_1st_Division
+1977,Liga,,5,B 1901,B 1901,30,12,10,8,51,42,34,https://en.wikipedia.org/wiki/1977_Danish_1st_Division
 1977,Liga,,6,Kastrup Boldklub,Kastrup,30,14,6,10,45,36,34,https://en.wikipedia.org/wiki/1977_Danish_1st_Division
 1977,Liga,,7,Kjøbenhavns Boldklub,KB,30,12,8,10,60,52,32,https://en.wikipedia.org/wiki/1977_Danish_1st_Division
 1977,Liga,,8,Køge BK,Køge,30,13,3,14,56,46,29,https://en.wikipedia.org/wiki/1977_Danish_1st_Division
@@ -1083,7 +1083,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1977,Liga,,2,B 1903,B 1903,30,15,9,6,61,41,39,https://www.rsssf.org/tablesd/denhist.html
 1977,Liga,,3,Esbjerg fB,Esbjerg,30,12,10,8,47,35,34,https://www.rsssf.org/tablesd/denhist.html
 1977,Liga,,4,Vejle B,Vejle,30,13,8,9,57,46,34,https://www.rsssf.org/tablesd/denhist.html
-1977,Liga,,5,B 1901,Nykøbing FC,30,12,10,8,51,42,34,https://www.rsssf.org/tablesd/denhist.html
+1977,Liga,,5,B 1901,B 1901,30,12,10,8,51,42,34,https://www.rsssf.org/tablesd/denhist.html
 1977,Liga,,6,Kastrup Boldklub,Kastrup,30,14,6,10,45,36,34,https://www.rsssf.org/tablesd/denhist.html
 1977,Liga,,7,KB,KB,30,12,8,10,60,52,32,https://www.rsssf.org/tablesd/denhist.html
 1977,Liga,,8,Køge Boldklub,Køge,30,13,3,14,56,46,29,https://www.rsssf.org/tablesd/denhist.html
@@ -1106,7 +1106,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1978,Liga,,9,IK Skovbakken,VSK Aarhus,30,10,8,12,47,49,28,https://en.wikipedia.org/wiki/1978_Danish_1st_Division
 1978,Liga,,10,Boldklubben Frem,Frem,30,10,8,12,30,34,28,https://en.wikipedia.org/wiki/1978_Danish_1st_Division
 1978,Liga,,11,Kastrup Boldklub,Kastrup,30,9,7,14,38,40,25,https://en.wikipedia.org/wiki/1978_Danish_1st_Division
-1978,Liga,,12,B 1901,Nykøbing FC,30,8,8,14,49,59,24,https://en.wikipedia.org/wiki/1978_Danish_1st_Division
+1978,Liga,,12,B 1901,B 1901,30,8,8,14,49,59,24,https://en.wikipedia.org/wiki/1978_Danish_1st_Division
 1978,Liga,,13,Næstved IF,Næstved,30,9,6,15,36,47,24,https://en.wikipedia.org/wiki/1978_Danish_1st_Division
 1978,Liga,,14,Frederikshavn fI,Frederikshavn,30,7,7,16,37,53,21,https://en.wikipedia.org/wiki/1978_Danish_1st_Division
 1978,Liga,,15,Køge BK,Køge,30,7,7,16,28,53,21,https://en.wikipedia.org/wiki/1978_Danish_1st_Division
@@ -1122,7 +1122,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1978,Liga,,9,Ik Skovbakken,VSK Aarhus,30,10,8,12,47,49,28,https://www.rsssf.org/tablesd/denhist.html
 1978,Liga,,10,BK Frem,Frem,30,10,8,12,30,34,28,https://www.rsssf.org/tablesd/denhist.html
 1978,Liga,,11,Kastrup Boldklub,Kastrup,30,9,7,14,38,40,25,https://www.rsssf.org/tablesd/denhist.html
-1978,Liga,,12,B 1901,Nykøbing FC,30,8,8,14,49,59,24,https://www.rsssf.org/tablesd/denhist.html
+1978,Liga,,12,B 1901,B 1901,30,8,8,14,49,59,24,https://www.rsssf.org/tablesd/denhist.html
 1978,Liga,,13,Næstved IF,Næstved,30,9,6,15,36,47,24,https://www.rsssf.org/tablesd/denhist.html
 1978,Liga,,14,Frederikshavn fI,Frederikshavn,30,7,7,16,37,53,21,https://www.rsssf.org/tablesd/denhist.html
 1978,Liga,,15,Køge Boldklub,Køge,30,7,7,16,28,53,21,https://www.rsssf.org/tablesd/denhist.html
@@ -1140,7 +1140,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1979,Liga,,11,Hvidovre IF,Hvidovre,30,9,9,12,43,57,27,https://en.wikipedia.org/wiki/1979_Danish_1st_Division
 1979,Liga,,12,Aalborg BK,AaB,30,10,6,14,42,45,26,https://en.wikipedia.org/wiki/1979_Danish_1st_Division
 1979,Liga,,13,B 93,B.93,30,8,8,14,30,45,24,https://en.wikipedia.org/wiki/1979_Danish_1st_Division
-1979,Liga,,14,B 1901,Nykøbing FC,30,5,10,15,45,59,20,https://en.wikipedia.org/wiki/1979_Danish_1st_Division
+1979,Liga,,14,B 1901,B 1901,30,5,10,15,45,59,20,https://en.wikipedia.org/wiki/1979_Danish_1st_Division
 1979,Liga,,15,IK Skovbakken,VSK Aarhus,30,4,11,15,30,61,19,https://en.wikipedia.org/wiki/1979_Danish_1st_Division
 1979,Liga,,16,Slagelse B&I,Slagelse,30,5,6,19,34,64,16,https://en.wikipedia.org/wiki/1979_Danish_1st_Division
 1979,Liga,,1,Esbjerg fB,Esbjerg,30,18,10,2,59,30,46,https://www.rsssf.org/tablesd/denhist.html
@@ -1156,7 +1156,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1979,Liga,,11,Hvidovre IF,Hvidovre,30,9,9,12,43,57,27,https://www.rsssf.org/tablesd/denhist.html
 1979,Liga,,12,AaB,AaB,30,10,6,14,42,45,26,https://www.rsssf.org/tablesd/denhist.html
 1979,Liga,,13,B 93,B.93,30,8,8,14,30,45,24,https://www.rsssf.org/tablesd/denhist.html
-1979,Liga,,14,B 1901,Nykøbing FC,30,5,10,15,45,59,20,https://www.rsssf.org/tablesd/denhist.html
+1979,Liga,,14,B 1901,B 1901,30,5,10,15,45,59,20,https://www.rsssf.org/tablesd/denhist.html
 1979,Liga,,15,Ik Skovbakken,VSK Aarhus,30,4,11,15,30,61,19,https://www.rsssf.org/tablesd/denhist.html
 1979,Liga,,16,Slagelse BI,Slagelse,30,5,6,19,34,64,16,https://www.rsssf.org/tablesd/denhist.html
 1980,Liga,,1,KB,KB,30,16,8,6,59,35,40,https://en.wikipedia.org/wiki/1980_Danish_1st_Division
@@ -1198,7 +1198,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1981,Liga,,5,Esbjerg fB,Esbjerg,30,13,10,7,46,38,36,https://en.wikipedia.org/wiki/1981_Danish_1st_Division
 1981,Liga,,6,Odense BK,OB,30,13,8,9,53,40,34,https://en.wikipedia.org/wiki/1981_Danish_1st_Division
 1981,Liga,,7,KB,KB,30,13,6,11,62,58,32,https://en.wikipedia.org/wiki/1981_Danish_1st_Division
-1981,Liga,,8,B 1901,Nykøbing FC,30,13,6,11,51,50,32,https://en.wikipedia.org/wiki/1981_Danish_1st_Division
+1981,Liga,,8,B 1901,B 1901,30,13,6,11,51,50,32,https://en.wikipedia.org/wiki/1981_Danish_1st_Division
 1981,Liga,,9,Vejle BK,Vejle,30,7,15,8,51,48,29,https://en.wikipedia.org/wiki/1981_Danish_1st_Division
 1981,Liga,,10,Køge BK,Køge,30,9,11,10,38,45,29,https://en.wikipedia.org/wiki/1981_Danish_1st_Division
 1981,Liga,,11,B 93,B.93,30,9,10,11,39,48,28,https://en.wikipedia.org/wiki/1981_Danish_1st_Division
@@ -1214,7 +1214,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1981,Liga,,5,Esbjerg fB,Esbjerg,30,13,10,7,46,38,36,https://www.rsssf.org/tablesd/denhist.html
 1981,Liga,,6,OB,OB,30,13,8,9,53,40,34,https://www.rsssf.org/tablesd/denhist.html
 1981,Liga,,7,KB,KB,30,13,6,11,62,58,32,https://www.rsssf.org/tablesd/denhist.html
-1981,Liga,,8,B 1901,Nykøbing FC,30,13,6,11,51,50,32,https://www.rsssf.org/tablesd/denhist.html
+1981,Liga,,8,B 1901,B 1901,30,13,6,11,51,50,32,https://www.rsssf.org/tablesd/denhist.html
 1981,Liga,,9,Vejle B,Vejle,30,7,15,8,51,48,29,https://www.rsssf.org/tablesd/denhist.html
 1981,Liga,,10,Køge Boldklub,Køge,30,9,11,10,38,45,29,https://www.rsssf.org/tablesd/denhist.html
 1981,Liga,,11,B 93,B.93,30,9,10,11,39,48,28,https://www.rsssf.org/tablesd/denhist.html
@@ -1236,7 +1236,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1982,Liga,,11,Esbjerg fB,Esbjerg,30,12,4,14,40,50,28,https://en.wikipedia.org/wiki/1982_Danish_1st_Division
 1982,Liga,,12,B 93,B.93,30,7,13,10,45,44,27,https://en.wikipedia.org/wiki/1982_Danish_1st_Division
 1982,Liga,,13,Ikast FS,Ikast,30,9,7,14,34,45,25,https://en.wikipedia.org/wiki/1982_Danish_1st_Division
-1982,Liga,,14,B 1901,Nykøbing FC,30,7,9,14,28,54,23,https://en.wikipedia.org/wiki/1982_Danish_1st_Division
+1982,Liga,,14,B 1901,B 1901,30,7,9,14,28,54,23,https://en.wikipedia.org/wiki/1982_Danish_1st_Division
 1982,Liga,,15,KB,KB,30,6,6,18,44,66,18,https://en.wikipedia.org/wiki/1982_Danish_1st_Division
 1982,Liga,,16,B 1909,B 1909,30,5,8,17,36,66,18,https://en.wikipedia.org/wiki/1982_Danish_1st_Division
 1982,Liga,,1,OB,OB,30,18,5,7,51,28,41,https://www.rsssf.org/tablesd/denhist.html
@@ -1252,7 +1252,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1982,Liga,,11,Esbjerg fB,Esbjerg,30,12,4,14,40,50,28,https://www.rsssf.org/tablesd/denhist.html
 1982,Liga,,12,B 93,B.93,30,7,13,10,45,44,27,https://www.rsssf.org/tablesd/denhist.html
 1982,Liga,,13,Ikast fS,Ikast,30,9,7,14,34,45,25,https://www.rsssf.org/tablesd/denhist.html
-1982,Liga,,14,B 1901,Nykøbing FC,30,7,9,14,28,54,23,https://www.rsssf.org/tablesd/denhist.html
+1982,Liga,,14,B 1901,B 1901,30,7,9,14,28,54,23,https://www.rsssf.org/tablesd/denhist.html
 1982,Liga,,15,KB,KB,30,6,6,18,44,66,18,https://www.rsssf.org/tablesd/denhist.html
 1982,Liga,,16,B 1909,B 1909,30,5,8,17,36,66,18,https://www.rsssf.org/tablesd/denhist.html
 1983,Liga,,1,Lyngby Boldklub,Lyngby,30,17,6,7,63,33,40,https://en.wikipedia.org/wiki/1983_Danish_1st_Division
@@ -1668,7 +1668,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2000/01,Liga,,9,Lyngby BK,Lyngby,33,12,8,13,40,53,44,https://en.wikipedia.org/wiki/2000–01_Danish_Superliga
 2000/01,Liga,,10,AB Copenhagen,AB,33,8,15,10,43,41,39,https://en.wikipedia.org/wiki/2000–01_Danish_Superliga
 2000/01,Liga,,11,Herfølge BK,Herfølge,33,7,9,17,41,65,30,https://en.wikipedia.org/wiki/2000–01_Danish_Superliga
-2000/01,Liga,,12,Haderslev FK/HFK Sønderjylland,SønderjyskE,33,1,8,24,30,88,11,https://en.wikipedia.org/wiki/2000–01_Danish_Superliga
+2000/01,Liga,,12,Haderslev FK/HFK Sønderjylland,Haderslev FK,33,1,8,24,30,88,11,https://en.wikipedia.org/wiki/2000–01_Danish_Superliga
 2001/02,Liga,,1,Brøndby IF,Brøndby,33,20,9,4,74,28,69,https://en.wikipedia.org/wiki/2001–02_Danish_Superliga
 2001/02,Liga,,2,FC København,Copenhague,33,20,9,4,62,25,69,https://en.wikipedia.org/wiki/2001–02_Danish_Superliga
 2001/02,Liga,,3,FC Midtjylland,Midtjylland,33,16,9,8,47,27,57,https://en.wikipedia.org/wiki/2001–02_Danish_Superliga

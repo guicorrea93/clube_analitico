@@ -80,7 +80,7 @@ NAO_REBAIXADOS: dict[tuple, str] = {
 }
 EXPLICACOES: dict[str, list[str]] = {}
 # derrota para os dois: temporada -> [(mandante, visitante, fase, motivo)]
-DERROTA_DOIS = {"2008/09": [("APOEL", "Omonia", "Grupo do título",
+DERROTA_DOIS = {"2008/09": [("APOEL", "Omonia Nicosia", "Grupo do título",
                              "jogo da última rodada suspenso no intervalo pela violência das duas torcidas; a tabela da "
                              "Wikipédia dá uma derrota a cada um, sem gols")]}
 
@@ -178,8 +178,11 @@ def ler_wiki(t: str) -> dict:
         jogos = []
         for (a, b), pl in g["jogos"].items():
             # o código da tabela vale para a matriz do mesmo artigo (1976: a matriz liga o Randers Freja ao Randers FC)
-            ma = tbl_cod.get(a) or ident(alvos.get(a) or cod.get(a), g["nomes"].get(a, a))
-            mb = tbl_cod.get(b) or ident(alvos.get(b) or cod.get(b), g["nomes"].get(b, b))
+            # o link da própria matriz primeiro: em 1978/79 "APL" é o APOEL na matriz e o Apollon na tabela (CL4-024)
+            ma = (ident(alvos[a], g["nomes"].get(a, a)) if a in alvos else
+                  tbl_cod.get(a) or ident(cod.get(a), g["nomes"].get(a, a)))
+            mb = (ident(alvos[b], g["nomes"].get(b, b)) if b in alvos else
+                  tbl_cod.get(b) or ident(cod.get(b), g["nomes"].get(b, b)))
             for gm, gv in pl:
                 n = notas.get((a, b), "")
                 k = tuple(n.split("_"))
@@ -460,7 +463,10 @@ def artilheiros(ocorr) -> list[dict]:
             t = m.group(1)
         if t not in TEMPORADAS:
             continue
-        nome = " ".join(w.capitalize() if w.isupper() and len(w) > 1 else w for w in m.group(2).split())
+        bruto = re.sub(r"\s*\(Group [AB]\)", "", m.group(2)).strip()   # 2020/21: o artilheiro de cada grupo (CYP1-005)
+        if bruto in NOMES_ARTILHEIRO:
+            bruto = NOMES_ARTILHEIRO[bruto]
+        nome = " ".join(w.capitalize() if w.isupper() and len(w) > 1 else w for w in bruto.split())
         nome = nome.replace(chr(0x93), '"').replace(chr(0x94), '"').replace('-"', ' "')   # aspas do Windows-1252
         if ", " in nome:   # "Tsiges, Takis" -> "Takis Tsiges"
             sobrenome, prenome = nome.split(", ", 1)
@@ -468,9 +474,25 @@ def artilheiros(ocorr) -> list[dict]:
         c = clubes.esd(m.group(3)) if "/" not in m.group(3) else None
         if c is None:
             ocorr[t].append(f"artilheiro sem um clube só na lista da RSSSF: {nome} ({m.group(3)})")
+        if any(x["temporada"] == t and x["jogador"] == nome for x in res):   # a página repete o bloco
+            continue
         res.append({"temporada": t, "jogador": nome, "clube": clubes.exibicao(c) if c else None, "gols": int(m.group(4)),
                     "fonte": "RSSSF (tablesc/cyptops.html)"})
+    # na temporada com os artilheiros por grupo, o artilheiro é quem fez mais gols (2020/21: Berat Sadik, 18; a Wikipédia)
+    for t in {x["temporada"] for x in res if x["temporada"] in ARTILHEIRO_POR_GRUPO}:
+        maior = max(x["gols"] for x in res if x["temporada"] == t)
+        res = [x for x in res if x["temporada"] != t or x["gols"] == maior]
+    for t, nome, clube, gols, fonte in ARTILHEIROS_EXTRAS:
+        res.append({"temporada": t, "jogador": nome, "clube": clube, "gols": gols, "fonte": fonte})
     return res
+
+
+# artilheiros: nome da lista da RSSSF que não segue "Sobrenome, Nome"; temporadas com o artilheiro de cada grupo; empatados
+# que a RSSSF não lista (CYP1-005, pelas Wikipédias das temporadas)
+NOMES_ARTILHEIRO = {"Jairo, Macedo da Silva": "Jairo", "Sadik, Berat": "Berat Sadik"}
+ARTILHEIRO_POR_GRUPO = {"2020/21"}
+ARTILHEIROS_EXTRAS = [("2023/24", "Andreas Katsantonis", "Karmiotissa", 19,
+                       "Wikipédia (en): 2023–24 Cypriot First Division (empatado com Marios Ilia)")]
 
 
 # ------------------------------------------------------------------ principal

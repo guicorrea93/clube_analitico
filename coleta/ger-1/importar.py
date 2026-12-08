@@ -32,11 +32,12 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-europa"))
 sys.path.insert(0, str(AQUI))
 import clubes_ger as clubes  # noqa: E402
-from edicoes import DADOS, RAIZ, TEMPORADAS, nome_oficial, rsssf_url, temporada, wiki_titulo  # noqa: E402
+from edicoes import CACHE, DADOS, RAIZ, TEMPORADAS, nome_oficial, rsssf_url, temporada, wiki_titulo  # noqa: E402
 from pacote import gravar  # noqa: E402
 import notas_wiki  # noqa: E402
 import ogol_ficha  # noqa: E402
 import rsssf_gols  # noqa: E402
+import transfermarkt  # noqa: E402
 from wiki_tabela import _fecha, _partes, limpar, tabelas as wiki_tabelas  # noqa: E402
 
 LONDRES = ZoneInfo("Europe/London")
@@ -86,6 +87,7 @@ NOMES_ARTILHEIRO = {
     "AÍLTON Gonçalves da Silva": "Aílton", "Márcio AMOROSO dos Santos": "Márcio Amoroso", "Giovane Élber de Souza": "Giovane Élber",
     "Thomas CHRISTIANSEN Tarín": "Thomas Christiansen", "Luca TONI Varchetta": "Luca Toni",
     "GRAFITE Edinaldo Batista Libânio": "Grafite", "Mario GÓMEZ García": "Mario Gómez", "Harry Edward Kane": "Harry Kane",
+    "Dirk Jan Klaas Huntelaar": "Klaas-Jan Huntelaar",   # RC4-016
 }
 
 # datas corrigidas (revisão DE-003): data/coleta/ger-1/correcoes/datas.csv (transfermarkt e RSSSF concordam). DE-004 (3
@@ -559,6 +561,7 @@ def main() -> None:
         DATAS[x["temporada"]].append(x)
     RELEGATION = relegation_de()
     pendentes = set()   # jogos com gols e sem autor: a ficha do ogol entra na próxima importação (baixar.py fichas)
+    tm_pendentes: list[dict] = []   # e, sem ela, a ficha do transfermarkt (baixar.py tm; DE-010)
     mapa_ogol = votar(base, ogol, "mandante_id", "visitante_id")
     mapa_espn = votar(base, espn, "mandante_id", "visitante_id")
 
@@ -934,6 +937,11 @@ def main() -> None:
                             lista, fonte_g = g_, f"ogol (ficha {o['id']})"
                     elif a >= 1999:
                         pendentes.add(o["id"])
+                if not lista and a >= 1999:   # DE-010: a ficha do transfermarkt (a do ogol vem incompleta)
+                    t_ = transfermarkt.ficha(CACHE / "tm-ger-1", a, j["data"], j["gm"], j["gv"], tm_pendentes,
+                                             clubes.exibicao(j["m"]), clubes.exibicao(j["v"]))
+                    if t_:
+                        lista, fonte_g = t_[1], f"transfermarkt (ficha {t_[0]})"
                 if lista:
                     for l_, n_, mi_, ac_, t_ in lista:
                         tab["gols"].append({"partida_id": pid, "clube": clubes.exibicao(j[l_]), "jogador": n_, "minuto": mi_,
@@ -1003,6 +1011,9 @@ def main() -> None:
     (DADOS / "fichas_pendentes.json").write_text(json.dumps(sorted(pendentes)), encoding="utf-8")
     if pendentes:
         print(f"{len(pendentes)} fichas do ogol a baixar: python coleta/ger-1/baixar.py fichas", flush=True)
+    (DADOS / "tm_pendentes.json").write_text(json.dumps(tm_pendentes, ensure_ascii=False), encoding="utf-8")
+    if tm_pendentes:
+        print(f"{len(tm_pendentes)} fichas do transfermarkt a baixar: python coleta/ger-1/baixar.py tm", flush=True)
 
     # ---- clubes
     for c, (exib, cidade, pais) in sorted(clubes.CLUBES.items()):

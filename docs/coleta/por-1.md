@@ -4,7 +4,7 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 
 **Edições:** 92, de 1934/35 a 2025/26: Campeonato da Liga (1934/35 a 1937/38, experimental; os títulos contam hoje entre os da 1ª divisão), Primeira Divisão (1938/39 a 1998/99) e Primeira Liga.
 
-**Total:** 20978 jogos, 59544 gols, 18958 gols com autor (ESPN), 30915 cartões, 73 clubes.
+**Total:** 20978 jogos, 59544 gols, 19532 gols com autor (ESPN), 30915 cartões, 73 clubes.
 
 **Fontes:**
 - ogol (zerozero): base dos jogos de todas as temporadas, com a rodada oficial; ficha dos jogos decididos fora de campo; calendários guardados em `data/cache/ogol-por-1/` para os escudos;
@@ -85,21 +85,21 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 | 1996/97 | ogol + engsoccerdata + football-data + RSSSF + Wikipédia | 18 | 306 | 760 | 0 | 2 / 0 | Porto | — |
 | 1997/98 | ogol + engsoccerdata + football-data + RSSSF + Wikipédia | 18 | 306 | 770 | 0 | 2 / 0 | Porto | — |
 | 1998/99 | ogol + engsoccerdata + football-data + RSSSF + Wikipédia | 18 | 306 | 810 | 0 | 1 / 1 | Porto | — |
-| 1999/00 | ogol + engsoccerdata + football-data + RSSSF + Wikipédia | 18 | 306 | 739 | 731 | 2 / 0 | Sporting | — |
-| 2000/01 | ogol + engsoccerdata + football-data + RSSSF + Wikipédia | 18 | 306 | 807 | 802 | 2 / 0 | Boavista | — |
-| 2001/02 | ogol + engsoccerdata + football-data + RSSSF + Wikipédia | 18 | 306 | 818 | 409 | 2 / 0 | Sporting | — |
+| 1999/00 | ogol + engsoccerdata + football-data + RSSSF + Wikipédia | 18 | 306 | 739 | 739 | 2 / 0 | Sporting | — |
+| 2000/01 | ogol + engsoccerdata + football-data + RSSSF + Wikipédia | 18 | 306 | 807 | 807 | 2 / 0 | Boavista | — |
+| 2001/02 | ogol + engsoccerdata + football-data + RSSSF + Wikipédia | 18 | 306 | 818 | 818 | 2 / 0 | Sporting | — |
 | 2002/03 | ogol + engsoccerdata + football-data + RSSSF + Wikipédia | 18 | 306 | 806 | 806 | 2 / 0 | Porto | — |
-| 2003/04 | ogol + engsoccerdata + football-data + RSSSF + Wikipédia | 18 | 306 | 729 | 726 | 2 / 0 | Porto | — |
-| 2004/05 | ogol + engsoccerdata + football-data + RSSSF + Wikipédia | 18 | 306 | 711 | 702 | 2 / 0 | Benfica | — |
+| 2003/04 | ogol + engsoccerdata + football-data + RSSSF + Wikipédia | 18 | 306 | 729 | 729 | 2 / 0 | Porto | — |
+| 2004/05 | ogol + engsoccerdata + football-data + RSSSF + Wikipédia | 18 | 306 | 711 | 711 | 2 / 0 | Benfica | — |
 | 2005/06 | ogol + engsoccerdata + football-data + RSSSF + Wikipédia | 18 | 306 | 681 | 681 | 2 / 0 | Porto | — |
 | 2006/07 | ogol + engsoccerdata + football-data + ESPN + RSSSF + Wikipédia | 16 | 240 | 554 | 554 | 2 / 0 | Porto | — |
 | 2007/08 | ogol + engsoccerdata + football-data + ESPN + RSSSF + Wikipédia | 16 | 240 | 553 | 550 | 0 / 2 | Porto | Belenenses -3 pontos; Porto +0 pontos; União de Leiria -3 pontos |
 | 2008/09 | ogol + engsoccerdata + football-data + ESPN + RSSSF + Wikipédia | 16 | 240 | 552 | 552 | 1 / 1 | Porto | — |
 | 2009/10 | ogol + engsoccerdata + football-data + ESPN + RSSSF + Wikipédia | 16 | 240 | 601 | 601 | 2 / 0 | Benfica | — |
-| 2010/11 | ogol + engsoccerdata + football-data + ESPN + RSSSF + Wikipédia | 16 | 240 | 584 | 478 | 2 / 0 | Porto | — |
-| 2011/12 | ogol + engsoccerdata + football-data + ESPN + RSSSF + Wikipédia | 16 | 240 | 634 | 617 | 2 / 0 | Porto | — |
+| 2010/11 | ogol + engsoccerdata + football-data + ESPN + RSSSF + Wikipédia | 16 | 240 | 584 | 584 | 2 / 0 | Porto | — |
+| 2011/12 | ogol + engsoccerdata + football-data + ESPN + RSSSF + Wikipédia | 16 | 240 | 634 | 634 | 2 / 0 | Porto | — |
 | 2012/13 | ogol + engsoccerdata + football-data + ESPN + RSSSF + Wikipédia | 16 | 240 | 667 | 667 | 2 / 0 | Porto | — |
-| 2013/14 | ogol + engsoccerdata + football-data + ESPN + RSSSF + Wikipédia | 16 | 240 | 569 | 563 | 2 / 0 | Benfica | — |
+| 2013/14 | ogol + engsoccerdata + football-data + ESPN + RSSSF + Wikipédia | 16 | 240 | 569 | 569 | 2 / 0 | Benfica | — |
 | 2014/15 | ogol + engsoccerdata + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 | 763 | 763 | 2 / 0 | Benfica | — |
 | 2015/16 | ogol + engsoccerdata + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 | 831 | 831 | 2 / 0 | Benfica | — |
 | 2016/17 | ogol + engsoccerdata + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 | 728 | 728 | 2 / 0 | Benfica | — |
@@ -107,8 +107,8 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 | 2018/19 | ogol + engsoccerdata + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 | 826 | 826 | 2 / 0 | Benfica | — |
 | 2019/20 | ogol + engsoccerdata + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 | 763 | 763 | 1 / 1 | Porto | — |
 | 2020/21 | ogol + engsoccerdata + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 | 739 | 739 | 2 / 0 | Sporting | — |
-| 2021/22 | ogol + engsoccerdata + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 | 807 | 800 | 2 / 0 | Porto | — |
-| 2022/23 | ogol + engsoccerdata + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 | 763 | 759 | 2 / 0 | Benfica | — |
+| 2021/22 | ogol + engsoccerdata + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 | 807 | 807 | 2 / 0 | Porto | — |
+| 2022/23 | ogol + engsoccerdata + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 | 763 | 763 | 2 / 0 | Benfica | — |
 | 2023/24 | ogol + engsoccerdata + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 | 877 | 877 | 2 / 0 | Sporting | — |
 | 2024/25 | ogol + engsoccerdata + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 | 786 | 786 | 2 / 0 | Sporting | — |
 | 2025/26 | ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 | 821 | 821 | 2 / 0 | Porto | — |

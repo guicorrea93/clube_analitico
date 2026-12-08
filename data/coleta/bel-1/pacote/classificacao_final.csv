@@ -17,25 +17,25 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1897/98,3,Léopold Club,8,2,4,2,17,23,8,0,,Wikipédia (ordem oficial),"números da tabela publicada (RSSSF); a soma dos jogos da matriz da Wikipédia dá 7 jogos, 2-3-2, 15-13 gols e 7 pontos"
 1897/98,4,Athletic & Running Club de Bruxelles,8,2,2,4,11,17,6,0,,Wikipédia (ordem oficial),"números da tabela publicada (RSSSF); a soma dos jogos da matriz da Wikipédia dá 8 jogos, 2-1-5, 11-36 gols e 5 pontos"
 1897/98,5,Antwerp,8,1,0,7,7,31,2,0,,Wikipédia (ordem oficial),"números da tabela publicada (RSSSF); a soma dos jogos da matriz da Wikipédia dá 7 jogos, 1-0-6, 7-29 gols e 2 pontos"
-1898/99,1,RFC Liège,10,10,0,0,28,8,20,0,campeao,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e do vice"
-1898/99,2,Club Brugge,2,0,0,2,3,6,0,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e do vice"
-1898/99,3,Racing Club de Bruxelles,8,4,0,4,27,24,8,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e do vice"
-1898/99,4,Cercle Brugge,0,0,0,0,0,0,0,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e do vice"
-1898/99,5,Léopold Club,8,3,1,4,17,16,7,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e do vice"
-1898/99,6,Racing Gent,0,0,0,0,0,0,0,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e do vice"
-1898/99,7,Athletic & Running Club de Bruxelles,8,3,1,4,13,29,7,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e do vice"
-1898/99,8,Kortrijk,0,0,0,0,0,0,0,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e do vice"
-1898/99,9,Antwerp,8,1,0,7,14,19,2,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e do vice"
-1899/00,1,Racing Club de Bruxelles,13,9,0,4,37,16,18,0,campeao,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e do vice"
-1899/00,2,Club Brugge,2,1,0,1,4,8,2,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e do vice"
-1899/00,3,Antwerp,11,6,2,3,15,15,14,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e do vice"
-1899/00,4,Cercle Brugge,0,0,0,0,0,0,0,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e do vice"
-1899/00,5,Athletic & Running Club de Bruxelles,10,5,2,3,12,14,12,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e do vice"
-1899/00,6,Racing Gent,0,0,0,0,0,0,0,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e do vice"
-1899/00,7,RFC Liège,10,5,1,4,14,20,11,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e do vice"
-1899/00,8,Kortrijk,0,0,0,0,0,0,0,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e do vice"
-1899/00,9,Léopold Club,10,4,1,5,18,16,9,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e do vice"
-1899/00,10,Skill FC de Bruxelles,10,0,0,10,3,16,0,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e do vice"
+1898/99,1,RFC Liège,10,10,0,0,28,8,20,0,campeao,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e do vice"
+1898/99,2,Club Brugge,2,0,0,2,3,6,0,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e do vice"
+1898/99,3,Racing Club de Bruxelles,8,4,0,4,27,24,8,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e do vice"
+1898/99,4,Cercle Brugge,0,0,0,0,0,0,0,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e do vice"
+1898/99,5,Léopold Club,8,3,1,4,17,16,7,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e do vice"
+1898/99,6,Racing Gent,0,0,0,0,0,0,0,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e do vice"
+1898/99,7,Athletic & Running Club de Bruxelles,8,3,1,4,13,29,7,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e do vice"
+1898/99,8,Kortrijk,0,0,0,0,0,0,0,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e do vice"
+1898/99,9,Antwerp,8,1,0,7,14,19,2,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e do vice"
+1899/00,1,Racing Club de Bruxelles,12,8,0,4,36,16,16,0,campeao,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e do vice"
+1899/00,2,Club Brugge,2,1,0,1,4,8,2,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e do vice"
+1899/00,3,Antwerp,10,6,2,2,15,14,14,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e do vice"
+1899/00,4,Cercle Brugge,0,0,0,0,0,0,0,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e do vice"
+1899/00,5,Athletic & Running Club de Bruxelles,10,5,2,3,12,14,12,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e do vice"
+1899/00,6,Racing Gent,0,0,0,0,0,0,0,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e do vice"
+1899/00,7,RFC Liège,10,5,1,4,14,20,11,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e do vice"
+1899/00,8,Kortrijk,0,0,0,0,0,0,0,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e do vice"
+1899/00,9,Léopold Club,10,4,1,5,18,16,9,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e do vice"
+1899/00,10,Skill FC de Bruxelles,10,0,0,10,3,16,0,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e do vice"
 1900/01,1,Racing Club de Bruxelles,16,10,6,0,44,11,26,0,campeao,Wikipédia (ordem oficial),"números da tabela publicada (RSSSF); a soma dos jogos da matriz da Wikipédia dá 16 jogos, 10-6-0, 54-11 gols e 26 pontos"
 1900/01,2,Beerschot VAC,16,11,3,2,47,21,25,0,,Wikipédia (ordem oficial),"números da tabela publicada (RSSSF); a soma dos jogos da matriz da Wikipédia dá 16 jogos, 11-3-2, 52-21 gols e 25 pontos"
 1900/01,3,Léopold Club,16,10,3,3,37,20,23,0,,Wikipédia (ordem oficial),"números da tabela publicada (RSSSF); a soma dos jogos da matriz da Wikipédia dá 16 jogos, 10-3-3, 42-20 gols e 23 pontos"
@@ -45,39 +45,39 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1900/01,7,CS Verviétois,16,6,0,10,19,43,12,0,,Wikipédia (ordem oficial),"números da tabela publicada (RSSSF); a soma dos jogos da matriz da Wikipédia dá 16 jogos, 6-0-10, 24-49 gols e 12 pontos"
 1900/01,8,Club Brugge,16,2,4,10,10,45,8,0,,Wikipédia (ordem oficial),"números da tabela publicada (RSSSF); a soma dos jogos da matriz da Wikipédia dá 16 jogos, 2-4-10, 15-45 gols e 8 pontos"
 1900/01,9,Cercle Brugge,16,1,4,11,16,44,6,0,,Wikipédia (ordem oficial),"números da tabela publicada (RSSSF); a soma dos jogos da matriz da Wikipédia dá 16 jogos, 1-4-11, 16-53 gols e 6 pontos"
-1901/02,1,Racing Club de Bruxelles,16,13,2,1,54,16,28,0,campeao,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1901/02,2,Léopold Club,15,9,1,5,41,25,19,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1901/02,3,Union Saint-Gilloise,14,9,0,5,25,16,18,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1901/02,4,Beerschot VAC,16,7,1,8,31,27,15,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1901/02,5,Antwerp,9,4,2,3,11,13,10,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1901/02,6,RFC Liège,8,3,1,4,13,21,7,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1901/02,7,Cercle Brugge,9,3,0,6,13,26,6,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1901/02,8,Athletic & Running Club de Bruxelles,8,3,0,5,15,22,6,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1901/02,9,Skill FC de Bruxelles,10,3,0,7,10,26,6,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1901/02,10,CS Verviétois,8,1,1,6,10,23,3,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1901/02,11,Club Brugge,7,1,0,6,6,14,2,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1902/03,1,Racing Club de Bruxelles,14,11,1,2,37,11,23,0,campeao,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1902/03,2,Union Saint-Gilloise,15,11,0,4,50,22,22,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1902/03,3,Beerschot VAC,14,7,4,3,30,24,18,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1902/03,4,Léopold Club,13,5,2,6,20,13,12,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1902/03,5,Cercle Brugge,7,2,0,5,9,21,4,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1902/03,6,Athletic & Running Club de Bruxelles,7,3,0,4,20,26,6,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1902/03,7,Antwerp,4,1,1,2,8,7,3,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1902/03,8,RFC Liège,7,3,0,4,16,25,6,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1902/03,9,Club Brugge,7,1,0,6,7,18,2,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1902/03,10,CS Verviétois,8,0,0,8,7,37,0,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1903/04,1,Union Saint-Gilloise,18,17,0,1,85,18,34,0,campeao,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1903/04,2,Racing Club de Bruxelles,14,7,3,4,44,22,17,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1903/04,3,Club Brugge,18,9,3,6,61,41,21,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1903/04,4,Léopold Club,14,4,4,6,26,36,12,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1903/04,5,Cercle Brugge,12,7,3,2,31,18,17,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1903/04,6,Daring Club de Bruxelles,8,3,2,3,17,26,8,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1903/04,7,Antwerp,12,5,1,6,23,32,11,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1903/04,8,RFC Liège,8,3,0,5,11,24,6,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1903/04,9,Olympia Club de Bruxelles,12,2,2,8,22,49,6,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1903/04,10,CS Verviétois,8,2,1,5,20,24,5,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1903/04,11,Beerschot VAC,11,2,1,8,21,47,5,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
-1903/04,12,Athletic & Running Club de Bruxelles,11,1,2,8,13,37,4,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais e de desempate; não há classificação oficial além do campeão e da ordem do torneio final"
+1901/02,1,Racing Club de Bruxelles,15,12,2,1,50,13,26,0,campeao,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1901/02,2,Léopold Club,14,9,1,4,38,21,19,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1901/02,3,Union Saint-Gilloise,14,9,0,5,25,16,18,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1901/02,4,Beerschot VAC,16,7,1,8,31,27,15,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1901/02,5,Antwerp,9,4,2,3,11,13,10,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1901/02,6,RFC Liège,8,3,1,4,13,21,7,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1901/02,7,Cercle Brugge,9,3,0,6,13,26,6,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1901/02,8,Athletic & Running Club de Bruxelles,8,3,0,5,15,22,6,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1901/02,9,Skill FC de Bruxelles,10,3,0,7,10,26,6,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1901/02,10,CS Verviétois,8,1,1,6,10,23,3,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1901/02,11,Club Brugge,7,1,0,6,6,14,2,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1902/03,1,Racing Club de Bruxelles,14,11,1,2,37,11,23,0,campeao,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1902/03,2,Union Saint-Gilloise,14,10,0,4,46,21,20,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1902/03,3,Beerschot VAC,13,7,4,2,29,20,18,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1902/03,4,Léopold Club,13,5,2,6,20,13,12,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1902/03,5,Cercle Brugge,7,2,0,5,9,21,4,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1902/03,6,Athletic & Running Club de Bruxelles,7,3,0,4,20,26,6,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1902/03,7,Antwerp,4,1,1,2,8,7,3,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1902/03,8,RFC Liège,7,3,0,4,16,25,6,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1902/03,9,Club Brugge,7,1,0,6,7,18,2,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1902/03,10,CS Verviétois,8,0,0,8,7,37,0,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1903/04,1,Union Saint-Gilloise,18,17,0,1,85,18,34,0,campeao,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1903/04,2,Racing Club de Bruxelles,14,7,3,4,44,22,17,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1903/04,3,Club Brugge,18,9,3,6,61,41,21,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1903/04,4,Léopold Club,14,4,4,6,26,36,12,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1903/04,5,Cercle Brugge,12,7,3,2,31,18,17,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1903/04,6,Daring Club de Bruxelles,8,3,2,3,17,26,8,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1903/04,7,Antwerp,12,5,1,6,23,32,11,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1903/04,8,RFC Liège,8,3,0,5,11,24,6,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1903/04,9,Olympia Club de Bruxelles,12,2,2,8,22,49,6,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1903/04,10,CS Verviétois,8,2,1,5,20,24,5,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1903/04,11,Beerschot VAC,11,2,1,8,21,47,5,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
+1903/04,12,Athletic & Running Club de Bruxelles,11,1,2,8,13,37,4,0,,RSSSF (torneio final ou final; depois a posição no grupo),"soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora); não há classificação oficial além do campeão e da ordem do torneio final"
 1904/05,1,Union Saint-Gilloise,20,17,1,2,83,12,35,0,campeao,Wikipédia (ordem oficial),
 1904/05,2,Racing Club de Bruxelles,20,13,4,3,76,25,30,0,,Wikipédia (ordem oficial),"números da tabela publicada (RSSSF); a soma dos jogos da matriz da Wikipédia dá 20 jogos, 13-4-3, 79-27 gols e 30 pontos"
 1904/05,3,Club Brugge,20,13,2,5,63,26,28,0,,Wikipédia (ordem oficial),"números da tabela publicada (RSSSF); a soma dos jogos da matriz da Wikipédia dá 20 jogos, 13-2-5, 62-24 gols e 28 pontos"
@@ -1598,8 +1598,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2007/08,16,Mons,34,7,12,15,37,45,33,0,,Wikipédia (ordem oficial),
 2007/08,17,Sint-Truiden,34,6,9,19,32,58,27,0,rebaixado,Wikipédia (ordem oficial),
 2007/08,18,FC Brussels,34,4,7,23,27,66,19,0,rebaixado,Wikipédia (ordem oficial),
-2008/09,1,Standard Liège,36,25,6,5,68,27,77,-4,campeao,Wikipédia (ordem oficial),título decidido em jogos-desempate
-2008/09,2,Anderlecht,36,24,6,6,76,32,77,-1,,Wikipédia (ordem oficial),título decidido em jogos-desempate
+2008/09,1,Standard Liège,34,24,5,5,66,26,77,0,campeao,Wikipédia (ordem oficial),título decidido em jogos-desempate
+2008/09,2,Anderlecht,34,24,5,5,75,30,77,0,,Wikipédia (ordem oficial),título decidido em jogos-desempate
 2008/09,3,Club Brugge,34,18,5,11,59,50,59,0,,Wikipédia (ordem oficial),
 2008/09,4,Gent,34,17,8,9,67,42,59,0,,Wikipédia (ordem oficial),
 2008/09,5,Zulte Waregem,34,16,7,11,55,36,55,0,,Wikipédia (ordem oficial),
@@ -1622,14 +1622,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2009/10,4,Sint-Truiden,40,15,10,15,47,50,34,-21,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 21 de partida (a metade dos pontos da fase regular) mais os do play-off
 2009/10,5,Kortrijk,38,15,10,13,48,43,33,-22,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 23 de partida (a metade dos pontos da fase regular) mais os do play-off
 2009/10,6,Zulte Waregem,38,12,12,14,46,55,28,-20,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 21 de partida (a metade dos pontos da fase regular) mais os do play-off
-2009/10,7,KV Mechelen,34,15,4,15,46,54,39,-10,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2009/10,8,Standard Liège,34,12,11,11,46,39,39,-8,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2009/10,9,Cercle Brugge,34,13,6,15,54,52,38,-7,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2009/10,10,Germinal Beerschot,34,10,10,14,36,55,35,-5,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2009/10,11,Genk,38,16,12,10,55,39,34,-26,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2009/10,12,Westerlo,36,11,10,15,42,48,32,-11,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2009/10,13,Charleroi,34,6,9,19,32,55,23,-4,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2009/10,14,Lokeren,34,6,6,22,34,68,18,-6,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
+2009/10,7,KV Mechelen,34,15,4,15,46,54,39,-10,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2009/10,8,Standard Liège,34,12,11,11,46,39,39,-8,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2009/10,9,Cercle Brugge,34,13,6,15,54,52,38,-7,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2009/10,10,Germinal Beerschot,34,10,10,14,36,55,35,-5,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2009/10,11,Genk,38,16,12,10,55,39,34,-26,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2009/10,12,Westerlo,36,11,10,15,42,48,32,-11,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2009/10,13,Charleroi,34,6,9,19,32,55,23,-4,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2009/10,14,Lokeren,34,6,6,22,34,68,18,-6,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
 2009/10,15,Roeselare,28,4,6,18,29,58,18,0,rebaixado,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
 2009/10,16,Excelsior Mouscron,0,0,0,0,0,0,0,0,rebaixado,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),saiu em dezembro de 2009 (falência); os jogos dele foram anulados
 2010/11,1,Genk,40,25,8,7,80,39,51,-32,campeao,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 32 de partida (a metade dos pontos da fase regular) mais os do play-off
@@ -1638,14 +1638,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2010/11,4,Club Brugge,40,20,9,11,73,41,43,-26,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 27 de partida (a metade dos pontos da fase regular) mais os do play-off
 2010/11,5,Gent,40,17,10,13,68,64,33,-28,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 29 de partida (a metade dos pontos da fase regular) mais os do play-off
 2010/11,6,Lokeren,40,14,14,12,52,53,31,-25,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 25 de partida (a metade dos pontos da fase regular) mais os do play-off
-2010/11,7,KV Mechelen,36,15,11,10,43,40,48,-8,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2010/11,8,Westerlo,38,15,12,11,62,48,41,-16,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2010/11,9,Cercle Brugge,38,13,10,15,40,44,39,-10,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2010/11,10,Kortrijk,36,11,8,17,38,47,38,-3,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2010/11,11,Zulte Waregem,36,10,13,13,45,51,33,-10,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2010/11,12,Sint-Truiden,36,9,8,19,26,58,29,-6,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2010/11,13,Germinal Beerschot,36,6,14,16,30,46,26,-6,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2010/11,14,Lierse,36,6,14,16,36,66,24,-8,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
+2010/11,7,KV Mechelen,36,15,11,10,43,40,48,-8,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2010/11,8,Westerlo,38,15,12,11,62,48,41,-16,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2010/11,9,Cercle Brugge,38,13,10,15,40,44,39,-10,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2010/11,10,Kortrijk,36,11,8,17,38,47,38,-3,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2010/11,11,Zulte Waregem,36,10,13,13,45,51,33,-10,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2010/11,12,Sint-Truiden,36,9,8,19,26,58,29,-6,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2010/11,13,Germinal Beerschot,36,6,14,16,30,46,26,-6,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2010/11,14,Lierse,36,6,14,16,36,66,24,-8,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
 2010/11,15,Eupen,34,7,9,18,37,58,10,-20,rebaixado,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off de rebaixamento: 3 de partida mais os do play-off
 2010/11,16,Charleroi,34,5,8,21,28,63,4,-19,rebaixado,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off de rebaixamento: 0 de partida mais os do play-off
 2011/12,1,Anderlecht,40,25,10,5,77,34,52,-33,campeao,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 34 de partida (a metade dos pontos da fase regular) mais os do play-off
@@ -1654,14 +1654,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2011/12,4,Gent,42,23,5,14,86,53,40,-34,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 28 de partida (a metade dos pontos da fase regular) mais os do play-off
 2011/12,5,Standard Liège,40,16,12,12,53,50,35,-25,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 26 de partida (a metade dos pontos da fase regular) mais os do play-off
 2011/12,6,Kortrijk,40,16,9,15,55,56,34,-23,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 23 de partida (a metade dos pontos da fase regular) mais os do play-off
-2011/12,7,Cercle Brugge,40,18,9,13,58,56,46,-17,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2011/12,8,Lokeren,36,12,14,10,57,51,44,-6,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2011/12,9,KV Mechelen,36,11,8,17,47,64,37,-4,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2011/12,10,Mons,38,12,11,15,60,63,36,-11,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2011/12,11,Germinal Beerschot,36,11,10,15,54,61,36,-7,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2011/12,12,Lierse,36,7,17,12,31,43,31,-7,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2011/12,13,Zulte Waregem,36,8,14,14,39,46,30,-8,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2011/12,14,OH Leuven,36,10,9,17,53,72,29,-10,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
+2011/12,7,Cercle Brugge,40,18,9,13,58,56,46,-17,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2011/12,8,Lokeren,36,12,14,10,57,51,44,-6,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2011/12,9,KV Mechelen,36,11,8,17,47,64,37,-4,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2011/12,10,Mons,38,12,11,15,60,63,36,-11,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2011/12,11,Germinal Beerschot,36,11,10,15,54,61,36,-7,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2011/12,12,Lierse,36,7,17,12,31,43,31,-7,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2011/12,13,Zulte Waregem,36,8,14,14,39,46,30,-8,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2011/12,14,OH Leuven,36,10,9,17,53,72,29,-10,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
 2011/12,15,Westerlo,34,8,5,21,41,65,12,-17,rebaixado,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off de rebaixamento: 3 de partida mais os do play-off
 2011/12,16,Sint-Truiden,34,4,10,20,38,73,3,-19,rebaixado,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off de rebaixamento: 0 de partida mais os do play-off
 2012/13,1,Anderlecht,40,24,10,6,85,38,49,-33,campeao,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 34 de partida (a metade dos pontos da fase regular) mais os do play-off
@@ -1670,14 +1670,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2012/13,4,Standard Liège,42,21,7,14,79,51,42,-28,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 25 de partida (a metade dos pontos da fase regular) mais os do play-off
 2012/13,5,Genk,40,18,13,9,74,52,40,-27,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 28 de partida (a metade dos pontos da fase regular) mais os do play-off
 2012/13,6,Lokeren,40,15,11,14,68,62,31,-25,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 26 de partida (a metade dos pontos da fase regular) mais os do play-off
-2012/13,7,Mons,36,16,6,14,55,61,44,-10,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2012/13,8,KV Mechelen,36,15,6,15,52,49,41,-10,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2012/13,9,Kortrijk,36,12,8,16,35,36,39,-5,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2012/13,10,OH Leuven,38,11,13,14,57,67,36,-10,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2012/13,11,Charleroi,36,11,8,17,35,52,34,-7,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2012/13,12,Gent,40,15,12,13,51,52,34,-23,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2012/13,13,Waasland-Beveren,36,8,11,17,31,56,30,-5,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2012/13,14,Lierse,36,6,12,18,33,61,26,-4,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
+2012/13,7,Mons,36,16,6,14,55,61,44,-10,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2012/13,8,KV Mechelen,36,15,6,15,52,49,41,-10,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2012/13,9,Kortrijk,36,12,8,16,35,36,39,-5,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2012/13,10,OH Leuven,38,11,13,14,57,67,36,-10,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2012/13,11,Charleroi,36,11,8,17,35,52,34,-7,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2012/13,12,Gent,40,15,12,13,51,52,34,-23,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2012/13,13,Waasland-Beveren,36,8,11,17,31,56,30,-5,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2012/13,14,Lierse,36,6,12,18,33,61,26,-4,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
 2012/13,15,Cercle Brugge,34,6,5,23,35,68,9,-14,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off de rebaixamento: 0 de partida mais os do play-off
 2012/13,16,Germinal Beerschot,34,7,5,22,34,66,6,-20,rebaixado,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off de rebaixamento: 3 de partida mais os do play-off
 2013/14,1,Anderlecht,40,25,4,11,78,37,51,-28,campeao,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 29 de partida (a metade dos pontos da fase regular) mais os do play-off
@@ -1686,14 +1686,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2013/14,4,Zulte Waregem,40,18,13,9,67,53,41,-26,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 27 de partida (a metade dos pontos da fase regular) mais os do play-off
 2013/14,5,Lokeren,40,17,8,15,62,56,34,-25,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 26 de partida (a metade dos pontos da fase regular) mais os do play-off
 2013/14,6,Genk,40,16,6,18,52,58,32,-22,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 23 de partida (a metade dos pontos da fase regular) mais os do play-off
-2013/14,7,Gent,36,15,9,12,50,43,44,-10,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2013/14,8,Kortrijk,38,14,12,12,62,53,39,-15,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2013/14,9,Oostende,38,13,11,14,39,51,34,-16,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2013/14,10,Charleroi,36,12,11,13,49,46,34,-13,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2013/14,11,Cercle Brugge,36,9,6,21,31,72,33,0,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2013/14,12,Lierse,36,11,5,20,41,65,32,-6,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2013/14,13,KV Mechelen,36,11,7,18,40,61,31,-9,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2013/14,14,Waasland-Beveren,36,7,14,15,35,46,31,-4,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
+2013/14,7,Gent,36,15,9,12,50,43,44,-10,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2013/14,8,Kortrijk,38,14,12,12,62,53,39,-15,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2013/14,9,Oostende,38,13,11,14,39,51,34,-16,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2013/14,10,Charleroi,36,12,11,13,49,46,34,-13,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2013/14,11,Cercle Brugge,36,9,6,21,31,72,33,0,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2013/14,12,Lierse,36,11,5,20,41,65,32,-6,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2013/14,13,KV Mechelen,36,11,7,18,40,61,31,-9,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2013/14,14,Waasland-Beveren,36,7,14,15,35,46,31,-4,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
 2013/14,15,OH Leuven,33,8,10,15,35,48,10,-24,rebaixado,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off de rebaixamento: 3 de partida mais os do play-off
 2013/14,16,Mons,33,6,5,22,30,58,1,-22,rebaixado,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off de rebaixamento: 0 de partida mais os do play-off
 2014/15,1,Gent,40,22,11,7,70,40,49,-28,campeao,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 29 de partida (a metade dos pontos da fase regular) mais os do play-off
@@ -1702,14 +1702,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2014/15,4,Standard Liège,40,20,6,14,63,52,40,-26,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 27 de partida (a metade dos pontos da fase regular) mais os do play-off
 2014/15,5,Charleroi,42,18,9,15,60,48,36,-27,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 25 de partida (a metade dos pontos da fase regular) mais os do play-off
 2014/15,6,Kortrijk,40,18,5,17,65,57,34,-25,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 26 de partida (a metade dos pontos da fase regular) mais os do play-off
-2014/15,7,Genk,36,18,10,8,52,35,49,-15,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2014/15,8,Lokeren,38,14,14,10,60,45,42,-14,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2014/15,9,KV Mechelen,40,17,12,11,57,48,41,-22,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2014/15,10,Oostende,36,13,5,18,46,64,38,-6,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2014/15,11,Westerlo,36,9,11,16,49,75,33,-5,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2014/15,12,Zulte Waregem,36,9,8,19,47,64,31,-4,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2014/15,13,Royal Excel Mouscron,36,10,6,20,41,59,26,-10,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2014/15,14,Waasland-Beveren,36,7,6,23,35,68,26,-1,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
+2014/15,7,Genk,36,18,10,8,52,35,49,-15,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2014/15,8,Lokeren,38,14,14,10,60,45,42,-14,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2014/15,9,KV Mechelen,40,17,12,11,57,48,41,-22,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2014/15,10,Oostende,36,13,5,18,46,64,38,-6,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2014/15,11,Westerlo,36,9,11,16,49,75,33,-5,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2014/15,12,Zulte Waregem,36,9,8,19,47,64,31,-4,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2014/15,13,Royal Excel Mouscron,36,10,6,20,41,59,26,-10,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2014/15,14,Waasland-Beveren,36,7,6,23,35,68,26,-1,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
 2014/15,15,Lierse,34,8,7,19,38,67,9,-22,rebaixado,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off de rebaixamento: 0 de partida mais os do play-off
 2014/15,16,Cercle Brugge,34,7,6,21,25,53,6,-21,rebaixado,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off de rebaixamento: 3 de partida mais os do play-off
 2015/16,1,Club Brugge,40,28,2,10,89,39,54,-32,campeao,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 32 de partida (a metade dos pontos da fase regular) mais os do play-off
@@ -1718,14 +1718,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2015/16,4,Genk,42,20,7,15,67,46,40,-27,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 24 de partida (a metade dos pontos da fase regular) mais os do play-off
 2015/16,5,Oostende,40,17,9,14,69,63,36,-24,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 25 de partida (a metade dos pontos da fase regular) mais os do play-off
 2015/16,6,Zulte Waregem,40,13,9,18,62,73,27,-21,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 22 de partida (a metade dos pontos da fase regular) mais os do play-off
-2015/16,7,Standard Liège,36,15,6,15,49,56,41,-10,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2015/16,8,Charleroi,40,16,11,13,55,51,39,-20,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2015/16,9,Kortrijk,38,14,11,13,45,43,39,-14,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2015/16,10,KV Mechelen,36,12,8,16,55,64,37,-7,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2015/16,11,Lokeren,36,11,12,13,47,47,34,-11,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2015/16,12,Waasland-Beveren,36,10,7,19,43,68,33,-4,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2015/16,13,Sint-Truiden,36,8,9,19,32,56,30,-3,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2015/16,14,Royal Excel Mouscron,36,8,11,17,44,59,30,-5,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
+2015/16,7,Standard Liège,36,15,6,15,49,56,41,-10,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2015/16,8,Charleroi,40,16,11,13,55,51,39,-20,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2015/16,9,Kortrijk,38,14,11,13,45,43,39,-14,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2015/16,10,KV Mechelen,36,12,8,16,55,64,37,-7,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2015/16,11,Lokeren,36,11,12,13,47,47,34,-11,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2015/16,12,Waasland-Beveren,36,10,7,19,43,68,33,-4,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2015/16,13,Sint-Truiden,36,8,9,19,32,56,30,-3,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2015/16,14,Royal Excel Mouscron,36,8,11,17,44,59,30,-5,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
 2015/16,15,Westerlo,30,7,9,14,35,59,30,0,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
 2015/16,16,OH Leuven,30,7,8,15,42,53,29,0,rebaixado,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
 2016/17,1,Anderlecht,40,24,10,6,81,36,52,-30,campeao,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 31 de partida (a metade dos pontos da fase regular) mais os do play-off
@@ -1734,15 +1734,15 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2016/17,4,Oostende,41,18,11,12,69,55,37,-28,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 25 de partida (a metade dos pontos da fase regular) mais os do play-off
 2016/17,5,Charleroi,40,15,14,11,44,42,35,-24,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos do play-off do título: 25 de partida (a metade dos pontos da fase regular) mais os do play-off; Charleroi x Standard Liège (04/12) parado aos 68 minutos por objetos e fogos das torcidas, com o Standard vencendo por 3-1; a federação manteve o placar e não deu ponto a nenhum dos dois"
 2016/17,6,Zulte Waregem,40,16,12,12,61,59,33,-27,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 27 de partida (a metade dos pontos da fase regular) mais os do play-off
-2016/17,7,KV Mechelen,40,19,7,14,48,52,48,-16,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2016/17,8,Genk,42,23,8,11,70,42,48,-29,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2016/17,9,Standard Liège,40,14,14,12,61,49,39,-17,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"Charleroi x Standard Liège (04/12) parado aos 68 minutos por objetos e fogos das torcidas, com o Standard vencendo por 3-1; a federação manteve o placar e não deu ponto a nenhum dos dois"
-2016/17,10,Kortrijk,40,11,10,19,53,77,31,-12,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2016/17,11,Lokeren,40,10,16,14,45,54,31,-15,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2016/17,12,Sint-Truiden,41,15,7,19,58,58,30,-22,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2016/17,13,Eupen,40,11,10,19,60,84,30,-13,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2016/17,14,Waasland-Beveren,40,12,9,19,45,62,30,-15,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2016/17,15,Royal Excel Mouscron,40,9,5,26,40,75,24,-8,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
+2016/17,7,KV Mechelen,40,19,7,14,48,52,48,-16,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2016/17,8,Genk,42,23,8,11,70,42,48,-29,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2016/17,9,Standard Liège,40,14,14,12,61,49,39,-17,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos; punição de -3 pontos; Charleroi x Standard Liège (04/12) parado aos 68 minutos por objetos e fogos das torcidas, com o Standard vencendo por 3-1; a federação manteve o placar e não deu ponto a nenhum dos dois"
+2016/17,10,Kortrijk,40,11,10,19,53,77,31,-12,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2016/17,11,Lokeren,40,10,16,14,45,54,31,-15,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2016/17,12,Sint-Truiden,41,15,7,19,58,58,30,-22,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2016/17,13,Eupen,40,11,10,19,60,84,30,-13,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2016/17,14,Waasland-Beveren,40,12,9,19,45,62,30,-15,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2016/17,15,Royal Excel Mouscron,40,9,5,26,40,75,24,-8,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
 2016/17,16,Westerlo,30,5,8,17,33,65,23,0,rebaixado,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
 2017/18,1,Club Brugge,40,23,10,7,85,45,46,-33,campeao,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 34 de partida (a metade dos pontos da fase regular) mais os do play-off
 2017/18,2,Standard Liège,40,17,14,9,63,50,43,-22,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 22 de partida (a metade dos pontos da fase regular) mais os do play-off
@@ -1750,15 +1750,15 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2017/18,4,Gent,40,18,10,12,53,35,39,-25,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 25 de partida (a metade dos pontos da fase regular) mais os do play-off
 2017/18,5,Genk,40,15,15,10,57,49,38,-22,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 22 de partida (a metade dos pontos da fase regular) mais os do play-off
 2017/18,6,Charleroi,40,15,14,11,55,52,34,-25,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 26 de partida (a metade dos pontos da fase regular) mais os do play-off
-2017/18,7,Kortrijk,40,18,7,15,60,51,42,-19,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2017/18,8,Antwerp,40,14,13,13,51,56,41,-14,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2017/18,9,Zulte Waregem,41,20,6,15,84,62,37,-29,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2017/18,10,Sint-Truiden,40,14,12,14,51,56,37,-17,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2017/18,11,Oostende,40,13,11,16,63,59,36,-14,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2017/18,12,Waasland-Beveren,40,11,10,19,62,74,35,-8,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2017/18,13,Lokeren,41,14,11,16,56,62,31,-22,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2017/18,14,Royal Excel Mouscron,40,12,8,20,58,75,30,-14,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2017/18,15,Eupen,40,8,11,21,51,78,27,-8,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
+2017/18,7,Kortrijk,40,18,7,15,60,51,42,-19,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2017/18,8,Antwerp,40,14,13,13,51,56,41,-14,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2017/18,9,Zulte Waregem,41,20,6,15,84,62,37,-29,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2017/18,10,Sint-Truiden,40,14,12,14,51,56,37,-17,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2017/18,11,Oostende,40,13,11,16,63,59,36,-14,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2017/18,12,Waasland-Beveren,40,11,10,19,62,74,35,-8,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2017/18,13,Lokeren,41,14,11,16,56,62,31,-22,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2017/18,14,Royal Excel Mouscron,40,12,8,20,58,75,30,-14,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2017/18,15,Eupen,40,8,11,21,51,78,27,-8,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
 2017/18,16,KV Mechelen,30,6,9,15,31,49,27,0,rebaixado,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
 2018/19,1,Genk,40,24,11,5,82,39,52,-31,campeao,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 32 de partida (a metade dos pontos da fase regular) mais os do play-off
 2018/19,2,Club Brugge,40,23,9,8,83,43,50,-28,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 28 de partida (a metade dos pontos da fase regular) mais os do play-off
@@ -1766,15 +1766,15 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2018/19,4,Antwerp,41,19,9,13,54,52,39,-27,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 25 de partida (a metade dos pontos da fase regular) mais os do play-off
 2018/19,5,Gent,40,18,6,16,63,60,35,-25,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 25 de partida (a metade dos pontos da fase regular) mais os do play-off
 2018/19,6,Anderlecht,40,16,9,15,57,53,32,-25,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 26 de partida (a metade dos pontos da fase regular) mais os do play-off
-2018/19,7,Sint-Truiden,40,16,16,8,63,49,47,-17,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2018/19,8,Kortrijk,41,20,7,14,71,56,43,-24,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2018/19,9,Charleroi,42,20,7,15,67,54,42,-25,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2018/19,10,Royal Excel Mouscron,40,13,9,18,52,55,40,-8,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2018/19,11,Zulte Waregem,40,11,13,16,71,82,33,-13,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2018/19,12,Eupen,40,13,4,23,43,72,32,-11,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2018/19,13,Cercle Brugge,40,9,8,23,51,89,28,-7,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2018/19,14,Oostende,40,9,12,19,41,67,27,-12,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2018/19,15,Waasland-Beveren,40,9,13,18,54,74,27,-13,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
+2018/19,7,Sint-Truiden,40,16,16,8,63,49,47,-17,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2018/19,8,Kortrijk,41,20,7,14,71,56,43,-24,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2018/19,9,Charleroi,42,20,7,15,67,54,42,-25,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2018/19,10,Royal Excel Mouscron,40,13,9,18,52,55,40,-8,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2018/19,11,Zulte Waregem,40,11,13,16,71,82,33,-13,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2018/19,12,Eupen,40,13,4,23,43,72,32,-11,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2018/19,13,Cercle Brugge,40,9,8,23,51,89,28,-7,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2018/19,14,Oostende,40,9,12,19,41,67,27,-12,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2018/19,15,Waasland-Beveren,40,9,13,18,54,74,27,-13,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
 2018/19,16,Lokeren,30,5,5,20,28,53,20,0,rebaixado,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
 2019/20,1,Club Brugge,29,21,7,1,58,14,70,0,campeao,Wikipédia (ordem oficial),
 2019/20,2,Gent,29,16,7,6,59,34,55,0,,Wikipédia (ordem oficial),
@@ -1796,10 +1796,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2020/21,2,Genk,40,21,9,10,82,53,44,-28,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 28 de partida (a metade dos pontos da fase regular) mais os do play-off
 2020/21,3,Antwerp,40,19,8,13,63,59,35,-30,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 30 de partida (a metade dos pontos da fase regular) mais os do play-off
 2020/21,4,Anderlecht,40,15,17,8,60,45,33,-29,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 29 de partida (a metade dos pontos da fase regular) mais os do play-off
-2020/21,5,Oostende,40,17,9,14,64,57,53,-7,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2020/21,6,Standard Liège,40,14,11,15,59,58,50,-3,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2020/21,7,Gent,40,18,8,14,68,48,49,-13,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2020/21,8,KV Mechelen,40,16,11,13,69,65,48,-11,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
+2020/21,5,Oostende,40,17,9,14,64,57,53,-7,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2020/21,6,Standard Liège,40,14,11,15,59,58,50,-3,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2020/21,7,Gent,40,18,8,14,68,48,49,-13,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2020/21,8,KV Mechelen,40,16,11,13,69,65,48,-11,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
 2020/21,9,Beerschot,34,14,5,15,58,64,47,0,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
 2020/21,10,Zulte Waregem,34,14,4,16,53,69,46,0,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
 2020/21,11,OH Leuven,34,12,9,13,54,59,45,0,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
@@ -1814,10 +1814,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2021/22,2,Union Saint-Gilloise,40,26,6,8,83,32,46,-38,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 39 de partida (a metade dos pontos da fase regular) mais os do play-off
 2021/22,3,Anderlecht,40,20,12,8,80,43,40,-32,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 32 de partida (a metade dos pontos da fase regular) mais os do play-off
 2021/22,4,Antwerp,40,20,7,13,58,48,36,-31,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 32 de partida (a metade dos pontos da fase regular) mais os do play-off
-2021/22,5,Gent,40,22,8,10,65,35,62,-12,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2021/22,6,Charleroi,40,17,10,13,65,58,54,-7,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2021/22,7,KV Mechelen,40,16,8,16,63,71,52,-4,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2021/22,8,Genk,40,18,8,14,76,55,51,-11,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
+2021/22,5,Gent,40,22,8,10,65,35,62,-12,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2021/22,6,Charleroi,40,17,10,13,65,58,54,-7,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2021/22,7,KV Mechelen,40,16,8,16,63,71,52,-4,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2021/22,8,Genk,40,18,8,14,76,55,51,-11,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
 2021/22,9,Sint-Truiden,34,15,6,13,42,40,51,0,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
 2021/22,10,Cercle Brugge,34,12,9,13,49,46,45,0,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
 2021/22,11,OH Leuven,34,10,11,13,47,58,41,0,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
@@ -1832,10 +1832,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2022/23,2,Genk,40,25,8,7,88,47,46,-37,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 38 de partida (a metade dos pontos da fase regular) mais os do play-off
 2022/23,3,Union Saint-Gilloise,40,25,8,7,78,49,46,-37,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 38 de partida (a metade dos pontos da fase regular) mais os do play-off
 2022/23,4,Club Brugge,40,18,11,11,71,48,36,-29,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 30 de partida (a metade dos pontos da fase regular) mais os do play-off
-2022/23,5,Gent,40,21,9,10,81,44,56,-16,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2022/23,6,Standard Liège,40,16,9,15,62,59,55,-2,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2022/23,7,Westerlo,40,15,10,15,71,68,51,-4,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2022/23,8,Cercle Brugge,40,16,13,11,63,55,50,-11,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
+2022/23,5,Gent,40,21,9,10,81,44,56,-16,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2022/23,6,Standard Liège,40,16,9,15,62,59,55,-2,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2022/23,7,Westerlo,40,15,10,15,71,68,51,-4,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2022/23,8,Cercle Brugge,40,16,13,11,63,55,50,-11,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
 2022/23,9,Charleroi,34,14,6,14,45,52,48,0,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
 2022/23,10,OH Leuven,34,13,9,12,56,48,48,0,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
 2022/23,11,Anderlecht,34,13,7,14,49,46,46,0,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
@@ -1852,12 +1852,12 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2023/24,4,Cercle Brugge,40,17,9,14,57,47,37,-23,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 24 de partida (a metade dos pontos da fase regular) mais os do play-off
 2023/24,5,Genk,41,16,12,13,59,49,37,-23,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 24 de partida (a metade dos pontos da fase regular) mais os do play-off
 2023/24,6,Antwerp,40,16,10,14,62,45,32,-26,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 26 de partida (a metade dos pontos da fase regular) mais os do play-off
-2023/24,7,Gent,41,21,11,9,81,48,47,-27,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2023/24,8,KV Mechelen,40,18,7,15,59,52,45,-16,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2023/24,9,Sint-Truiden,40,13,14,13,49,61,40,-13,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2023/24,10,Standard Liège,40,8,15,17,45,68,34,-5,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2023/24,11,Westerlo,40,9,12,19,59,74,30,-9,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2023/24,12,OH Leuven,40,11,11,18,46,59,29,-15,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
+2023/24,7,Gent,41,21,11,9,81,48,47,-27,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2023/24,8,KV Mechelen,40,18,7,15,59,52,45,-16,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2023/24,9,Sint-Truiden,40,13,14,13,49,61,40,-13,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2023/24,10,Standard Liège,40,8,15,17,45,68,34,-5,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2023/24,11,Westerlo,40,9,12,19,59,74,30,-9,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2023/24,12,OH Leuven,40,11,11,18,46,59,29,-15,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
 2023/24,13,Charleroi,36,12,9,15,37,52,45,0,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off de rebaixamento: 29 de partida mais os do play-off
 2023/24,14,Kortrijk,36,8,7,21,29,67,31,0,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off de rebaixamento: 24 de partida mais os do play-off
 2023/24,15,RWDM Brussels,36,7,9,20,39,76,30,0,rebaixado,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off de rebaixamento: 23 de partida mais os do play-off
@@ -1868,12 +1868,12 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2024/25,4,Anderlecht,40,18,7,15,62,40,36,-25,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 26 de partida (a metade dos pontos da fase regular) mais os do play-off
 2024/25,5,Antwerp,41,14,13,14,58,52,32,-23,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 23 de partida (a metade dos pontos da fase regular) mais os do play-off
 2024/25,6,Gent,40,12,12,16,45,65,26,-22,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 23 de partida (a metade dos pontos da fase regular) mais os do play-off
-2024/25,7,Standard Liège,40,10,16,14,27,43,39,-7,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2024/25,8,KV Mechelen,40,12,14,14,62,57,38,-12,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2024/25,9,Westerlo,40,13,12,15,69,65,37,-14,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2024/25,10,Charleroi,41,17,10,14,57,47,37,-24,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2024/25,11,OH Leuven,40,9,18,13,39,52,37,-8,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2024/25,12,Dender,40,11,12,17,53,72,32,-13,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
+2024/25,7,Standard Liège,40,10,16,14,27,43,39,-7,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2024/25,8,KV Mechelen,40,12,14,14,62,57,38,-12,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2024/25,9,Westerlo,40,13,12,15,69,65,37,-14,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2024/25,10,Charleroi,41,17,10,14,57,47,37,-24,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2024/25,11,OH Leuven,40,9,18,13,39,52,37,-8,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2024/25,12,Dender,40,11,12,17,53,72,32,-13,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
 2024/25,13,Sint-Truiden,36,10,11,15,50,66,41,0,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off de rebaixamento: 31 de partida mais os do play-off
 2024/25,14,Cercle Brugge,36,9,12,15,39,57,39,0,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off de rebaixamento: 32 de partida mais os do play-off
 2024/25,15,Kortrijk,36,10,7,19,40,63,37,0,rebaixado,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off de rebaixamento: 26 de partida mais os do play-off
@@ -1884,12 +1884,12 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2025/26,4,Anderlecht,40,15,10,15,59,62,33,-22,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 22 de partida (a metade dos pontos da fase regular) mais os do play-off
 2025/26,5,Gent,41,13,13,15,54,58,29,-23,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 23 de partida (a metade dos pontos da fase regular) mais os do play-off
 2025/26,6,KV Mechelen,40,13,12,15,48,61,29,-22,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 23 de partida (a metade dos pontos da fase regular) mais os do play-off
-2025/26,7,Genk,41,15,15,11,58,54,42,-18,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2025/26,8,Standard Liège,40,16,9,15,44,46,40,-17,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2025/26,9,Westerlo,40,14,10,16,50,57,39,-13,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2025/26,10,Antwerp,40,13,9,18,43,48,35,-13,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2025/26,11,Charleroi,40,14,9,17,50,50,34,-17,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
-2025/26,12,OH Leuven,40,10,10,20,41,60,34,-6,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
+2025/26,7,Genk,41,15,15,11,58,54,42,-18,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2025/26,8,Standard Liège,40,16,9,15,44,46,40,-17,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2025/26,9,Westerlo,40,14,10,16,50,57,39,-13,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2025/26,10,Antwerp,40,13,9,18,43,48,35,-13,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2025/26,11,Charleroi,40,14,9,17,50,50,34,-17,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
+2025/26,12,OH Leuven,40,10,10,20,41,60,34,-6,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos da fase regular; os jogos do play-off da Europa League contam nos números, não nos pontos"
 2025/26,13,Zulte Waregem,36,13,9,14,53,53,48,0,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off de rebaixamento: 32 de partida mais os do play-off
 2025/26,14,Cercle Brugge,36,10,11,15,53,58,41,0,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off de rebaixamento: 31 de partida mais os do play-off
 2025/26,15,RAAL La Louvière,36,7,13,16,35,50,34,0,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off de rebaixamento: 31 de partida mais os do play-off

@@ -52,7 +52,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0016,Stabæk,Christian Keller,56,,amarelo,ESPN
 2008-0016,Stabæk,Jon Inge Hoiland,75,,vermelho,ESPN
 2008-0016,Bodø/Glimt,Stig Johansen,86,,amarelo,ESPN
-2008-0016,Bodø/Glimt,Olav Rastad,90,,amarelo,ESPN
+2008-0016,Bodø/Glimt,Olav Råstad,90,,amarelo,ESPN
 2008-0017,Vålerenga,Freddy Dos Santos,44,,amarelo,ESPN
 2008-0017,Vålerenga,Martin Andresen,52,,amarelo,ESPN
 2008-0017,Lillestrøm,Vidar Riseth,52,,amarelo,ESPN
@@ -198,7 +198,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0061,Viking,Ragnvald Soma,73,,amarelo,ESPN
 2008-0061,Viking,Thomas Myhre,84,,vermelho,ESPN
 2008-0062,Lillestrøm,Simen Brenne,27,,amarelo,ESPN
-2008-0062,Lillestrøm,Pal Steffen Andresen,50,,amarelo,ESPN
+2008-0062,Lillestrøm,Pål Steffen Andresen,50,,amarelo,ESPN
 2008-0062,Lillestrøm,Tore Andreas Gundersen,71,,amarelo,ESPN
 2008-0062,Lillestrøm,Arild Sundgot,75,,amarelo,ESPN
 2008-0063,Brann,Eirik Bakke,10,,amarelo,ESPN
@@ -341,7 +341,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0105,Vålerenga,Lars Ivar Strand,68,,amarelo,ESPN
 2008-0106,Strømsgodset,Komlan Améwou,4,,amarelo,ESPN
 2008-0106,Strømsgodset,Joel Riddez,11,,amarelo,ESPN
-2008-0106,Lillestrøm,Pal Steffen Andresen,15,,amarelo,ESPN
+2008-0106,Lillestrøm,Pål Steffen Andresen,15,,amarelo,ESPN
 2008-0107,Bodø/Glimt,Runar Berg,86,,amarelo,ESPN
 2008-0108,Rosenborg,Kjell Rune Sellin,67,,amarelo,ESPN
 2008-0109,Lyn,Tommy Berntsen,62,,amarelo,ESPN
@@ -839,8 +839,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0124,Sandefjord,Erik Mjelde,26,,amarelo,ESPN
 2009-0124,Sandefjord,Admir Rascic,85,,amarelo,ESPN
 2009-0127,Brann,Kristjan Orn Sigurdsson,90,,amarelo,ESPN
-2009-0128,Start,Bard Borgersen,67,,amarelo,ESPN
-2009-0128,Start,Bard Borgersen,90,,vermelho,ESPN
+2009-0128,Start,Bård Borgersen,67,,amarelo,ESPN
+2009-0128,Start,Bård Borgersen,90,,vermelho,ESPN
 2009-0128,Start,Hunter Freeman,90,,amarelo,ESPN
 2009-0129,Sandefjord,Ebrima Sohna,16,,amarelo,ESPN
 2009-0129,Odd,Magnus Lekven,44,,amarelo,ESPN
@@ -852,7 +852,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0130,Aalesund,Daniel Arnefjord,49,,amarelo,ESPN
 2009-0130,Vålerenga,Erik Hagen,62,,amarelo,ESPN
 2009-0131,Bodø/Glimt,Thiago Martins,28,,amarelo,ESPN
-2009-0132,Stabæk,Inge Andre Olsen,43,,amarelo,ESPN
+2009-0132,Stabæk,Inge André Olsen,43,,amarelo,ESPN
 2009-0132,Stabæk,Henning Hauger,74,,amarelo,ESPN
 2009-0132,Lyn,Erling Knudtzon,78,,amarelo,ESPN
 2009-0133,Start,Kenneth Hoie,90,,amarelo,ESPN
@@ -975,7 +975,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0176,Vålerenga,Erik Hagen,82,,amarelo,ESPN
 2009-0176,Molde,Jose Roberto Mota,82,,amarelo,ESPN
 2009-0177,Aalesund,Peter Orry Larsen,67,,amarelo,ESPN
-2009-0177,Bodø/Glimt,Andre Hanssen,75,,amarelo,ESPN
+2009-0177,Bodø/Glimt,André Hanssen,75,,amarelo,ESPN
 2009-0177,Bodø/Glimt,Thiago Martins,79,,amarelo,ESPN
 2009-0178,Start,Bernt Hulsker,33,,amarelo,ESPN
 2009-0178,Start,Branislav Milicevic,45,,amarelo,ESPN
@@ -1051,7 +1051,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0201,Lillestrøm,Frode Kippe,71,,amarelo,ESPN
 2009-0201,Lillestrøm,Khaled Mouehli,73,,amarelo,ESPN
 2009-0201,Lillestrøm,Steinar Pedersen,90,,vermelho,ESPN
-2009-0202,Bodø/Glimt,Andre Hanssen,62,,amarelo,ESPN
+2009-0202,Bodø/Glimt,André Hanssen,62,,amarelo,ESPN
 2009-0202,Vålerenga,Kristofer Haestad,84,,amarelo,ESPN
 2009-0203,Lyn,Kasey Wehrman,29,,amarelo,ESPN
 2009-0203,Lyn,Rickard Nilsson,34,,amarelo,ESPN
@@ -1103,7 +1103,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0220,Lyn,Goran Van Den Burgt,38,,amarelo,ESPN
 2009-0220,Strømsgodset,Mohammed Keita,84,,amarelo,ESPN
 2009-0221,Sandefjord,Espen Nystuen,55,,vermelho,ESPN
-2009-0222,Start,Bard Borgersen,35,,amarelo,ESPN
+2009-0222,Start,Bård Borgersen,35,,amarelo,ESPN
 2009-0222,Start,Solomon Owello,74,,amarelo,ESPN
 2009-0223,Rosenborg,Roar Strand,46,,amarelo,ESPN
 2009-0224,Odd,John Anders Bjorkoy,37,,amarelo,ESPN
@@ -1131,7 +1131,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0230,Strømsgodset,Marcus Holmgren Pedersen,63,,amarelo,ESPN
 2009-0231,Start,Oladapo Olufemi,39,,amarelo,ESPN
 2009-0231,Start,Hunter Freeman,59,,amarelo,ESPN
-2009-0231,Start,Bard Borgersen,70,,amarelo,ESPN
+2009-0231,Start,Bård Borgersen,70,,amarelo,ESPN
 2009-0232,Sandefjord,Samuel Camazzola,31,,amarelo,ESPN
 2009-0232,Sandefjord,Ebrima Sohna,75,,amarelo,ESPN
 2009-0233,Aalesund,Daniel Arnefjord,70,,amarelo,ESPN
@@ -1198,7 +1198,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0017,Molde,Djilby Fall,10,,amarelo,ESPN
 2010-0017,Start,Rolf Daniel Vikstol,17,,amarelo,ESPN
 2010-0017,Start,Oladapo Olufemi,72,,amarelo,ESPN
-2010-0017,Start,Bard Borgersen,90,,amarelo,ESPN
+2010-0017,Start,Bård Borgersen,90,,amarelo,ESPN
 2010-0018,Aalesund,Daniel Arnefjord,79,,amarelo,ESPN
 2010-0019,Hønefoss,Madiou Konate,14,,amarelo,ESPN
 2010-0020,Haugesund,Chris Pozniak,2,,amarelo,ESPN
@@ -1247,7 +1247,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0033,Viking,Tommy Hoiland,81,,amarelo,ESPN
 2010-0034,Start,Rolf Daniel Vikstol,17,,amarelo,ESPN
 2010-0034,Brann,Eirik Bakke,42,,amarelo,ESPN
-2010-0034,Start,Bard Borgersen,75,,amarelo,ESPN
+2010-0034,Start,Bård Borgersen,75,,amarelo,ESPN
 2010-0034,Start,Oladapo Olufemi,90,,amarelo,ESPN
 2010-0035,Hønefoss,Kenneth Jensen,70,,amarelo,ESPN
 2010-0035,Hønefoss,Paul Obiefule,81,,amarelo,ESPN
@@ -1269,7 +1269,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0043,Brann,Erik Huseklepp,84,,amarelo,ESPN
 2010-0043,Brann,Birkir Saevarsson,90,1,amarelo,ESPN
 2010-0044,Odd,Magnus Lekven,61,,amarelo,ESPN
-2010-0044,Start,Bard Borgersen,90,,amarelo,ESPN
+2010-0044,Start,Bård Borgersen,90,,amarelo,ESPN
 2010-0046,Strømsgodset,Marcus Holmgren Pedersen,25,,amarelo,ESPN
 2010-0046,Strømsgodset,Ola Kamara,45,,amarelo,ESPN
 2010-0046,Molde,Thomas Holm,55,,amarelo,ESPN
@@ -1347,7 +1347,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0079,Aalesund,Ville Jalasto,45,,amarelo,ESPN
 2010-0079,Aalesund,Daniel Arnefjord,51,,amarelo,ESPN
 2010-0079,Aalesund,Jonathan Parr,90,,amarelo,ESPN
-2010-0080,Start,Bard Borgersen,28,,amarelo,ESPN
+2010-0080,Start,Bård Borgersen,28,,amarelo,ESPN
 2010-0080,Start,Hunter Freeman,42,,amarelo,ESPN
 2010-0082,Haugesund,Nikola Djurdjic,25,,amarelo,ESPN
 2010-0082,Rosenborg,Rade Prica,28,,amarelo,ESPN
@@ -1567,7 +1567,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0172,Odd,Peter Kovacs,90,3,amarelo,ESPN
 2010-0173,Strømsgodset,Alfred Sankoh,7,,amarelo,ESPN
 2010-0173,Sandefjord,Ebrima Sohna,19,,amarelo,ESPN
-2010-0173,Strømsgodset,Lars Christopher Vilsvik,64,,amarelo,ESPN
+2010-0173,Strømsgodset,Lars-Christopher Vilsvik,64,,amarelo,ESPN
 2010-0174,Lillestrøm,Nosa Igiebor,26,,amarelo,ESPN
 2010-0175,Start,Ole Martin Aarst,90,,amarelo,ESPN
 2010-0176,Brann,Rodolph Austin,31,,amarelo,ESPN
@@ -1759,7 +1759,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0138,Odd,Magnus Lekven,87,,amarelo,ESPN
 2011-0139,Strømsgodset,Alexander Aas,7,,amarelo,ESPN
 2011-0140,Sarpsborg 08,Stanley Ihugba,27,,amarelo,ESPN
-2011-0140,Lillestrøm,Pal Steffen Andresen,83,,amarelo,ESPN
+2011-0140,Lillestrøm,Pål Steffen Andresen,83,,amarelo,ESPN
 2011-0140,Lillestrøm,Stefan Magnusson,89,,amarelo,ESPN
 2011-0141,Molde,Magne Hoseth,19,,amarelo,ESPN
 2011-0141,Molde,Mattias Moström,44,,amarelo,ESPN
@@ -1851,7 +1851,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0178,Tromsø,M Sahlman,82,,amarelo,ESPN
 2011-0179,Sogndal,Mats Solheim,5,,amarelo,ESPN
 2011-0179,Viking,Erik Nevland,75,,amarelo,ESPN
-2011-0180,Start,Bard Borgersen,75,,amarelo,ESPN
+2011-0180,Start,Bård Borgersen,75,,amarelo,ESPN
 2011-0180,Start,Oladapo Olufemi,90,3,amarelo,ESPN
 2011-0181,Rosenborg,Jim Larsen,63,,amarelo,ESPN
 2011-0181,Rosenborg,Mushaga Bakenga,80,,amarelo,ESPN
@@ -1890,7 +1890,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0194,Sogndal,Ruben Holsaeter,58,,amarelo,ESPN
 2011-0194,Sogndal,Eirik Bakke,64,,amarelo,ESPN
 2011-0195,Strømsgodset,Glenn Andersen,24,,amarelo,ESPN
-2011-0195,Strømsgodset,Lars Christopher Vilsvik,39,,amarelo,ESPN
+2011-0195,Strømsgodset,Lars-Christopher Vilsvik,39,,amarelo,ESPN
 2011-0195,Odd,Havard Storbaek,66,,amarelo,ESPN
 2011-0195,Strømsgodset,Razak Nuhu,68,,amarelo,ESPN
 2011-0195,Strømsgodset,Anders Konradsen,90,1,vermelho,ESPN
@@ -1906,7 +1906,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0199,Viking,King Gyan Osei,41,,amarelo,ESPN
 2011-0199,Vålerenga,Fengor Ogude,58,,amarelo,ESPN
 2011-0199,Vålerenga,Kristofer Haestad,90,,amarelo,ESPN
-2011-0200,Lillestrøm,Pal Steffen Andresen,43,,amarelo,ESPN
+2011-0200,Lillestrøm,Pål Steffen Andresen,43,,amarelo,ESPN
 2011-0200,Lillestrøm,Paul Obiefule,49,,amarelo,ESPN
 2011-0200,Lillestrøm,Fredrik Gulbrandsen,72,,amarelo,ESPN
 2011-0201,Haugesund,Ugonna Anyora,31,,amarelo,ESPN
@@ -1976,7 +1976,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0224,Start,Espen Sogard,45,,amarelo,ESPN
 2011-0224,Fredrikstad,Simen Rafn,90,,amarelo,ESPN
 2011-0225,Lillestrøm,Mathis Bolly,26,,amarelo,ESPN
-2011-0225,Lillestrøm,Pal Steffen Andresen,26,,vermelho,ESPN
+2011-0225,Lillestrøm,Pål Steffen Andresen,26,,vermelho,ESPN
 2011-0225,Lillestrøm,Fredrik Gulbrandsen,53,,amarelo,ESPN
 2011-0225,Lillestrøm,Lars Kristian Eriksen,90,,vermelho,ESPN
 2011-0226,Fredrikstad,Joachim Thomassen,45,,amarelo,ESPN
@@ -2059,7 +2059,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0014,Sogndal,Henrik Furebotn,90,,amarelo,ESPN
 2012-0015,Viking,Valon Berisha,29,,amarelo,ESPN
 2012-0015,Odd,Paul Addo,70,,amarelo,ESPN
-2012-0016,Tromsø,Zdenek Ondrasek,62,,amarelo,ESPN
+2012-0016,Tromsø,Zdenek Ondrásek,62,,amarelo,ESPN
 2012-0016,Tromsø,Serigne Modou Mbodji,73,,amarelo,ESPN
 2012-0018,Molde,Emmanuel Ekpo,24,,amarelo,ESPN
 2012-0018,Brann,Lars Grorud,26,,amarelo,ESPN
@@ -2092,7 +2092,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0025,Fredrikstad,Mohammed Gueye,83,,amarelo,ESPN
 2012-0026,Odd,Simen Brenne,77,,amarelo,ESPN
 2012-0027,Brann,Christian Kalvenes,7,,amarelo,ESPN
-2012-0027,Strømsgodset,Peter Kovacs,31,,amarelo,ESPN
+2012-0027,Strømsgodset,Péter Kovács,31,,amarelo,ESPN
 2012-0027,Brann,Kim Ojo,35,,amarelo,ESPN
 2012-0028,Vålerenga,Marcus Holmgren Pedersen,33,,amarelo,ESPN
 2012-0028,Lillestrøm,Guy Toindouba,53,,amarelo,ESPN
@@ -2131,7 +2131,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0038,Sandnes Ulf,Harald Vindenes,90,,amarelo,ESPN
 2012-0039,Viking,Indridi Sigurdsson,39,,amarelo,ESPN
 2012-0039,Viking,Andre Danielsen,80,,amarelo,ESPN
-2012-0039,Strømsgodset,Peter Kovacs,84,,amarelo,ESPN
+2012-0039,Strømsgodset,Péter Kovács,84,,amarelo,ESPN
 2012-0041,Rosenborg,Rade Prica,20,,amarelo,ESPN
 2012-0041,Aalesund,Magnus Sylling Olsen,23,,amarelo,ESPN
 2012-0041,Aalesund,Enar Jääger,27,,amarelo,ESPN
@@ -2215,7 +2215,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0069,Hønefoss,Kristjan Orn Sigurdsson,50,,amarelo,ESPN
 2012-0069,Hønefoss,Steve Clark,68,,amarelo,ESPN
 2012-0069,Rosenborg,Ole Selnaes,90,5,amarelo,ESPN
-2012-0070,Strømsgodset,Lars Christopher Vilsvik,47,,amarelo,ESPN
+2012-0070,Strømsgodset,Lars-Christopher Vilsvik,47,,amarelo,ESPN
 2012-0070,Tromsø,Serigne Modou Mbodji,56,,amarelo,ESPN
 2012-0070,Tromsø,Saliou Ciss,80,,amarelo,ESPN
 2012-0070,Tromsø,Fredrik Bjorck,87,,amarelo,ESPN
@@ -2293,7 +2293,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0093,Vålerenga,Ahmed Suleiman,90,,amarelo,ESPN
 2012-0094,Aalesund,Daniel Arnefjord,79,,amarelo,ESPN
 2012-0095,Strømsgodset,Kim Andre Madsen,45,,amarelo,ESPN
-2012-0095,Strømsgodset,Peter Kovacs,76,,amarelo,ESPN
+2012-0095,Strømsgodset,Péter Kovács,76,,amarelo,ESPN
 2012-0096,Sogndal,Orjan Hopen,73,,amarelo,ESPN
 2012-0096,Fredrikstad,Tarik Elyounossi,89,,amarelo,ESPN
 2012-0097,Brann,Erik Mjelde,63,,amarelo,ESPN
@@ -2318,7 +2318,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0104,Hønefoss,Kevin Larsen,89,,amarelo,ESPN
 2012-0104,Brann,Zsolt Korcsmar,90,,amarelo,ESPN
 2012-0105,Sogndal,Tonny Brochmann,57,,amarelo,ESPN
-2012-0105,Tromsø,Zdenek Ondrasek,67,,amarelo,ESPN
+2012-0105,Tromsø,Zdenek Ondrásek,67,,amarelo,ESPN
 2012-0106,Viking,Andre Danielsen,60,,amarelo,ESPN
 2012-0106,Aalesund,Sander Post,68,,amarelo,ESPN
 2012-0107,Haugesund,Michael Haukas,57,,amarelo,ESPN
@@ -2364,7 +2364,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0124,Fredrikstad,Etzaz Hussain,85,,amarelo,ESPN
 2012-0125,Odd,Magnus Lekven,28,,amarelo,ESPN
 2012-0125,Strømsgodset,Mohammed Keita,30,,amarelo,ESPN
-2012-0125,Strømsgodset,Lars Christopher Vilsvik,53,,amarelo,ESPN
+2012-0125,Strømsgodset,Lars-Christopher Vilsvik,53,,amarelo,ESPN
 2012-0125,Strømsgodset,Mounir Hamoud,76,,amarelo,ESPN
 2012-0126,Stabæk,Adnan Haidar,15,,amarelo,ESPN
 2012-0126,Vålerenga,Mohammed Fellah,35,,amarelo,ESPN
@@ -2433,7 +2433,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0152,Brann,Birkir Saevarsson,82,,amarelo,ESPN
 2012-0152,Brann,Erik Mjelde,90,1,amarelo,ESPN
 2012-0153,Strømsgodset,Kim Andre Madsen,23,,amarelo,ESPN
-2012-0153,Strømsgodset,Peter Kovacs,31,,amarelo,ESPN
+2012-0153,Strømsgodset,Péter Kovács,31,,amarelo,ESPN
 2012-0153,Lillestrøm,Fredrik Stoor,58,,amarelo,ESPN
 2012-0153,Strømsgodset,Adam Larsen,69,,amarelo,ESPN
 2012-0153,Strømsgodset,Lars Saetra,87,,amarelo,ESPN
@@ -2496,7 +2496,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0179,Sandnes Ulf,Steinthor Thorsteinsson,59,,amarelo,ESPN
 2012-0180,Molde,Jo Inge Berget,77,,amarelo,ESPN
 2012-0181,Sogndal,Hannu Patronen,28,,amarelo,ESPN
-2012-0181,Tromsø,Zdenek Ondrasek,43,,amarelo,ESPN
+2012-0181,Tromsø,Zdenek Ondrásek,43,,amarelo,ESPN
 2012-0181,Sogndal,Taijo Teniste,88,,amarelo,ESPN
 2012-0181,Sogndal,Orjan Hopen,90,1,amarelo,ESPN
 2012-0182,Fredrikstad,Haitam Aleesami,72,,amarelo,ESPN
@@ -2583,13 +2583,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0222,Brann,Zsolt Korcsmar,59,,amarelo,ESPN
 2012-0223,Vålerenga,Kristofer Haestad,31,,amarelo,ESPN
 2012-0223,Sogndal,Orjan Hopen,90,1,amarelo,ESPN
-2012-0223,Vålerenga,Andre Muri,90,2,amarelo,ESPN
+2012-0223,Vålerenga,André Muri,90,2,amarelo,ESPN
 2012-0224,Tromsø,Benny Lekstrom,43,,amarelo,ESPN
 2012-0224,Tromsø,Hans Norbye,48,,amarelo,ESPN
 2012-0224,Tromsø,Serigne Modou Mbodji,62,,amarelo,ESPN
 2012-0224,Sandnes Ulf,M Bertolt,80,,amarelo,ESPN
 2012-0225,Brann,Demir ..,60,,amarelo,ESPN
-2012-0225,Brann,Jonas Gronner,70,,amarelo,ESPN
+2012-0225,Brann,Jonas Grönner,70,,amarelo,ESPN
 2012-0226,Haugesund,Trygve Nygaard,65,,amarelo,ESPN
 2012-0226,Haugesund,Alexander Söderlund,79,,amarelo,ESPN
 2012-0227,Hønefoss,Helge Haugen,2,,amarelo,ESPN
@@ -2643,7 +2643,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0239,Tromsø,Ole Martin Aarst,54,,amarelo,ESPN
 2012-0240,Viking,Trond Erik Bertelsen,12,,amarelo,ESPN
 2012-0240,Viking,Makhtar Thioune,20,,amarelo,ESPN
-2012-0240,Vålerenga,Andre Muri,42,,amarelo,ESPN
+2012-0240,Vålerenga,André Muri,42,,amarelo,ESPN
 2012-0240,Vålerenga,Diamanka,86,,amarelo,ESPN
 2013-0001,Viking,Johan Laedre Bjørdal,28,,amarelo,ESPN
 2013-0001,Molde,Magne Simonsen,38,,amarelo,ESPN
@@ -2691,7 +2691,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0016,Vålerenga,Diego Calvo,84,,amarelo,ESPN
 2013-0017,Molde,Joona Toivio,35,,amarelo,ESPN
 2013-0017,Brann,Stéphane Badji,61,,amarelo,ESPN
-2013-0018,Start,Gudmundur Kristjansson,9,,amarelo,ESPN
+2013-0018,Start,Gudmundur Kristjánsson,9,,amarelo,ESPN
 2013-0018,Start,Espen Hoff,51,,amarelo,ESPN
 2013-0018,Tromsø,Saliou Ciss,55,,amarelo,ESPN
 2013-0018,Start,Espen Borufssen,65,,amarelo,ESPN
@@ -2711,7 +2711,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0023,Strømsgodset,Abdisalam Ibrahim,21,,amarelo,ESPN
 2013-0023,Strømsgodset,Jorgen Horn,30,,amarelo,ESPN
 2013-0023,Sarpsborg 08,Martin Wiig,86,,amarelo,ESPN
-2013-0024,Start,Gudmundur Kristjansson,45,,amarelo,ESPN
+2013-0024,Start,Gudmundur Kristjánsson,45,,amarelo,ESPN
 2013-0024,Start,Jesper Mathisen,52,,amarelo,ESPN
 2013-0024,Start,Bismark Acosta,65,,amarelo,ESPN
 2013-0024,Rosenborg,Nickie Nielsen,65,,amarelo,ESPN
@@ -2755,7 +2755,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0038,Sarpsborg 08,Jérémy Berthod,23,,amarelo,ESPN
 2013-0038,Sarpsborg 08,Tom Breive,39,,vermelho,ESPN
 2013-0038,Sarpsborg 08,Asgeir Gunnar Asgeirsson,72,,amarelo,ESPN
-2013-0039,Strømsgodset,Peter Kovacs,13,,amarelo,ESPN
+2013-0039,Strømsgodset,Péter Kovács,13,,amarelo,ESPN
 2013-0039,Lillestrøm,Erik Mjelde,14,,amarelo,ESPN
 2013-0039,Strømsgodset,Adama Diomande,90,,amarelo,ESPN
 2013-0040,Haugesund,Eirik Maeland,53,,amarelo,ESPN
@@ -2780,7 +2780,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0046,Sarpsborg 08,Thorarinn Valdimarsson,45,1,amarelo,ESPN
 2013-0046,Hønefoss,Remond Mendy,63,,amarelo,ESPN
 2013-0046,Sarpsborg 08,Asgeir Gunnar Asgeirsson,80,,amarelo,ESPN
-2013-0047,Tromsø,Zdenek Ondrasek,34,,amarelo,ESPN
+2013-0047,Tromsø,Zdenek Ondrásek,34,,amarelo,ESPN
 2013-0047,Haugesund,Ugonna Anyora,53,,amarelo,ESPN
 2013-0047,Haugesund,Alexander Söderlund,82,,amarelo,ESPN
 2013-0047,Tromsø,Aleksander Prijovic,90,1,amarelo,ESPN
@@ -2795,14 +2795,14 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0053,Lillestrøm,Anders Ostli,33,,amarelo,ESPN
 2013-0054,Sogndal,Gustav Valsvik,11,,amarelo,ESPN
 2013-0054,Brann,Hassan El Fakiri,29,,amarelo,ESPN
-2013-0054,Brann,Jonas Gronner,40,,amarelo,ESPN
-2013-0054,Brann,Jonas Gronner,54,,vermelho,ESPN
+2013-0054,Brann,Jonas Grönner,40,,amarelo,ESPN
+2013-0054,Brann,Jonas Grönner,54,,vermelho,ESPN
 2013-0054,Brann,Fredrik Haugen,65,,amarelo,ESPN
 2013-0055,Strømsgodset,Mounir Hamoud,52,,amarelo,ESPN
-2013-0055,Strømsgodset,Peter Kovacs,63,,amarelo,ESPN
+2013-0055,Strømsgodset,Péter Kovács,63,,amarelo,ESPN
 2013-0056,Molde,Mattias Moström,5,,amarelo,ESPN
 2013-0056,Molde,Magne Hoseth,25,,amarelo,ESPN
-2013-0056,Start,Gudmundur Kristjansson,88,,amarelo,ESPN
+2013-0056,Start,Gudmundur Kristjánsson,88,,amarelo,ESPN
 2013-0057,Tromsø,Jaroslaw Fojut,36,,amarelo,ESPN
 2013-0059,Brann,Zsolt Korcsmar,17,,amarelo,ESPN
 2013-0059,Start,Glenn Andersen,32,,amarelo,ESPN
@@ -2816,7 +2816,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0060,Sogndal,Hannu Patronen,83,,vermelho,ESPN
 2013-0061,Aalesund,Hugues Wembangomo,34,,amarelo,ESPN
 2013-0061,Aalesund,Fredrik Carlsen,69,,amarelo,ESPN
-2013-0062,Strømsgodset,Lars Christopher Vilsvik,49,,amarelo,ESPN
+2013-0062,Strømsgodset,Lars-Christopher Vilsvik,49,,amarelo,ESPN
 2013-0062,Odd,Jone Samuelsen,89,,amarelo,ESPN
 2013-0063,Sarpsborg 08,Thorarinn Valdimarsson,42,,amarelo,ESPN
 2013-0064,Haugesund,David Myrestam,76,,amarelo,ESPN
@@ -2832,7 +2832,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0067,Odd,George White,72,,amarelo,ESPN
 2013-0067,Odd,Fredrik Berge,78,,amarelo,ESPN
 2013-0068,Viking,Indridi Sigurdsson,33,,amarelo,ESPN
-2013-0068,Start,Gudmundur Kristjansson,57,,amarelo,ESPN
+2013-0068,Start,Gudmundur Kristjánsson,57,,amarelo,ESPN
 2013-0068,Viking,Hakon Skogseid,80,,amarelo,ESPN
 2013-0069,Brann,Stéphane Badji,87,,amarelo,ESPN
 2013-0069,Strømsgodset,Jorgen Horn,87,,amarelo,ESPN
@@ -2891,7 +2891,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0094,Odd,Christer Kleiven,87,,amarelo,ESPN
 2013-0095,Start,Bismark Acosta,13,,amarelo,ESPN
 2013-0095,Sogndal,Azar Karadas,79,,amarelo,ESPN
-2013-0095,Start,Gudmundur Kristjansson,79,,amarelo,ESPN
+2013-0095,Start,Gudmundur Kristjánsson,79,,amarelo,ESPN
 2013-0096,Tromsø,Hans Norbye,43,,amarelo,ESPN
 2013-0098,Sarpsborg 08,Asgeir Gunnar Asgeirsson,21,,amarelo,ESPN
 2013-0098,Sarpsborg 08,Oyvind Hoas,40,,amarelo,ESPN
@@ -2934,7 +2934,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0113,Sogndal,Sidy Sagna,73,,vermelho,ESPN
 2013-0113,Sogndal,Azar Karadas,78,,amarelo,ESPN
 2013-0114,Strømsgodset,Kim Andre Madsen,71,,amarelo,ESPN
-2013-0114,Strømsgodset,Lars Christopher Vilsvik,85,,amarelo,ESPN
+2013-0114,Strømsgodset,Lars-Christopher Vilsvik,85,,amarelo,ESPN
 2013-0114,Haugesund,Eirik Maeland,86,,amarelo,ESPN
 2013-0115,Rosenborg,Stefan Strandberg,73,,amarelo,ESPN
 2013-0115,Rosenborg,Borek Dockal,90,3,amarelo,ESPN
@@ -2987,7 +2987,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0131,Rosenborg,John Chibuike,25,,amarelo,ESPN
 2013-0131,Brann,Birkir Saevarsson,58,,amarelo,ESPN
 2013-0131,Brann,Daniel Mojsov,83,,amarelo,ESPN
-2013-0132,Tromsø,Zdenek Ondrasek,48,,amarelo,ESPN
+2013-0132,Tromsø,Zdenek Ondrásek,48,,amarelo,ESPN
 2013-0133,Haugesund,Christian Gytkjaer,20,,amarelo,ESPN
 2013-0133,Sogndal,Malick Mane,23,,amarelo,ESPN
 2013-0133,Sogndal,Azar Karadas,49,,amarelo,ESPN
@@ -3019,7 +3019,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0143,Strømsgodset,Simen Brenne,18,,amarelo,ESPN
 2013-0143,Strømsgodset,Adam Larsen,31,,amarelo,ESPN
 2013-0143,Strømsgodset,Mohammed Keita,89,,amarelo,ESPN
-2013-0144,Tromsø,Zdenek Ondrasek,51,,amarelo,ESPN
+2013-0144,Tromsø,Zdenek Ondrásek,51,,amarelo,ESPN
 2013-0144,Vålerenga,Morten Berre,71,,amarelo,ESPN
 2013-0145,Brann,Piotr Leciejewski,54,,amarelo,ESPN
 2013-0145,Lillestrøm,Anders Ostli,56,,amarelo,ESPN
@@ -3136,7 +3136,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0179,Sogndal,Sidy Sagna,80,,amarelo,ESPN
 2013-0179,Lillestrøm,Erik Mjelde,88,,amarelo,ESPN
 2013-0180,Start,Rolf Daniel Vikstol,32,,amarelo,ESPN
-2013-0180,Start,Gudmundur Kristjansson,73,,amarelo,ESPN
+2013-0180,Start,Gudmundur Kristjánsson,73,,amarelo,ESPN
 2013-0181,Sarpsborg 08,Kjetil Berge,20,,amarelo,ESPN
 2013-0181,Sarpsborg 08,D Decamps,88,,amarelo,ESPN
 2013-0181,Sandnes Ulf,Marius Helle,89,,amarelo,ESPN
@@ -3198,7 +3198,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0209,Brann,Daniel Mojsov,84,,amarelo,ESPN
 2013-0209,Sarpsborg 08,Thorarinn Valdimarsson,85,,amarelo,ESPN
 2013-0210,Start,Espen Hoff,23,,amarelo,ESPN
-2013-0210,Start,Gudmundur Kristjansson,36,,amarelo,ESPN
+2013-0210,Start,Gudmundur Kristjánsson,36,,amarelo,ESPN
 2013-0210,Rosenborg,Tore Reginiussen,58,,amarelo,ESPN
 2013-0210,Start,Jesper Mathisen,75,,amarelo,ESPN
 2013-0210,Rosenborg,Mike Jensen,80,,amarelo,ESPN
@@ -3355,7 +3355,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0022,Sarpsborg 08,Franck Dja Djedje,27,,amarelo,ESPN
 2014-0022,Start,Rolf Daniel Vikstol,45,,amarelo,ESPN
 2014-0022,Start,Matthias Vilhjalmsson,52,,amarelo,ESPN
-2014-0022,Start,Gudmundur Kristjansson,70,,amarelo,ESPN
+2014-0022,Start,Gudmundur Kristjánsson,70,,amarelo,ESPN
 2014-0023,Molde,Vegard Forren,48,,amarelo,ESPN
 2014-0024,Aalesund,Daniel Arnefjord,44,,amarelo,ESPN
 2014-0024,Strømsgodset,Marius Hoibraten,60,,amarelo,ESPN
@@ -3388,7 +3388,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0037,Viking,Indridi Sigurdsson,56,,amarelo,ESPN
 2014-0037,Viking,Sverrir Ingason,77,,amarelo,ESPN
 2014-0037,Start,Markus Berger,90,3,amarelo,ESPN
-2014-0038,Strømsgodset,Lars Christopher Vilsvik,83,,amarelo,ESPN
+2014-0038,Strømsgodset,Lars-Christopher Vilsvik,83,,amarelo,ESPN
 2014-0039,Lillestrøm,Stian Ringstad,69,,amarelo,ESPN
 2014-0040,Sarpsborg 08,Gudmundor Thorarinsson,11,,amarelo,ESPN
 2014-0040,Vålerenga,Sivert Nilsen,23,,amarelo,ESPN
@@ -3442,7 +3442,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0058,Haugesund,David Myrestam,45,2,amarelo,ESPN
 2014-0058,Haugesund,Martin Björnbak,54,,amarelo,ESPN
 2014-0058,Bodø/Glimt,Brede Moe,90,4,amarelo,ESPN
-2014-0059,Strømsgodset,Lars Christopher Vilsvik,9,,amarelo,ESPN
+2014-0059,Strømsgodset,Lars-Christopher Vilsvik,9,,amarelo,ESPN
 2014-0059,Strømsgodset,Francisco Santos Da Silva Junior,36,,amarelo,ESPN
 2014-0059,Strømsgodset,Marius Hoibraten,54,,amarelo,ESPN
 2014-0059,Molde,Vegard Forren,90,1,amarelo,ESPN
@@ -3506,7 +3506,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0086,Sandnes Ulf,Diego Rubio,80,,amarelo,ESPN
 2014-0086,Sandnes Ulf,Diego Rubio,85,,vermelho,ESPN
 2014-0087,Start,Glenn Andersen,20,,amarelo,ESPN
-2014-0087,Start,Gudmundur Kristjansson,22,,amarelo,ESPN
+2014-0087,Start,Gudmundur Kristjánsson,22,,amarelo,ESPN
 2014-0087,Start,Bismark Acosta,64,,vermelho,ESPN
 2014-0087,Odd,Lars Kristian Eriksen,73,,amarelo,ESPN
 2014-0087,Start,Solomon Owello,76,,amarelo,ESPN
@@ -3552,7 +3552,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0102,Vålerenga,Daniel Fredheim Holm,53,,amarelo,ESPN
 2014-0103,Start,Espen Hoff,32,,amarelo,ESPN
 2014-0104,Stabæk,Anders Trondsen,15,,amarelo,ESPN
-2014-0106,Haugesund,Alexander Stolas,76,,amarelo,ESPN
+2014-0106,Haugesund,Alexander Stölas,76,,amarelo,ESPN
 2014-0106,Rosenborg,Ole Selnaes,90,3,amarelo,ESPN
 2014-0107,Bodø/Glimt,Vieux Sane,57,,amarelo,ESPN
 2014-0107,Sarpsborg 08,Ole Heieren Hansen,67,,amarelo,ESPN
@@ -3563,7 +3563,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0109,Start,Espen Borufssen,56,,amarelo,ESPN
 2014-0110,Sandnes Ulf,Anel Raskaj,38,,amarelo,ESPN
 2014-0110,Strømsgodset,Marius Hoibraten,45,,amarelo,ESPN
-2014-0111,Brann,Jonas Gronner,61,,amarelo,ESPN
+2014-0111,Brann,Jonas Grönner,61,,amarelo,ESPN
 2014-0112,Odd,Jarkko Hurme,29,,amarelo,ESPN
 2014-0112,Vålerenga,Morten Berre,58,,amarelo,ESPN
 2014-0112,Vålerenga,Niklas Gunnarsson,63,,amarelo,ESPN
@@ -3611,7 +3611,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0131,Bodø/Glimt,Dane Richards,61,,amarelo,ESPN
 2014-0131,Sarpsborg 08,Claes Jorgensen,87,,amarelo,ESPN
 2014-0132,Viking,Arild Østbø,78,,amarelo,ESPN
-2014-0133,Start,Gudmundur Kristjansson,48,,amarelo,ESPN
+2014-0133,Start,Gudmundur Kristjánsson,48,,amarelo,ESPN
 2014-0134,Molde,Mattias Moström,34,,amarelo,ESPN
 2014-0134,Molde,Harmeet Singh,41,,amarelo,ESPN
 2014-0134,Molde,Daniel Hestad,80,,amarelo,ESPN
@@ -3694,7 +3694,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0171,Odd,Jone Samuelsen,68,,amarelo,ESPN
 2014-0171,Sarpsborg 08,Jorge Alejandro Salazar,69,,amarelo,ESPN
 2014-0171,Sarpsborg 08,Tom Breive,70,,vermelho,ESPN
-2014-0172,Brann,Jonas Gronner,40,,amarelo,ESPN
+2014-0172,Brann,Jonas Grönner,40,,amarelo,ESPN
 2014-0172,Molde,Mattias Moström,80,,amarelo,ESPN
 2014-0173,Lillestrøm,Petter Vaagan Moen,62,,amarelo,ESPN
 2014-0173,Haugesund,Ugonna Anyora,62,,amarelo,ESPN
@@ -3708,7 +3708,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0176,Rosenborg,Riku Riski,90,4,amarelo,ESPN
 2014-0177,Rosenborg,Jonas Svensson,41,,amarelo,ESPN
 2014-0177,Rosenborg,Mike Jensen,57,,amarelo,ESPN
-2014-0179,Strømsgodset,Lars Christopher Vilsvik,35,,amarelo,ESPN
+2014-0179,Strømsgodset,Lars-Christopher Vilsvik,35,,amarelo,ESPN
 2014-0179,Brann,Kristoffer Barmen,84,,amarelo,ESPN
 2014-0180,Lillestrøm,Johan Andersson,44,,amarelo,ESPN
 2014-0180,Lillestrøm,Petter Vaagan Moen,74,,amarelo,ESPN
@@ -3848,7 +3848,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0228,Rosenborg,Mike Jensen,83,,amarelo,ESPN
 2014-0228,Rosenborg,Holmar Orn Eyjolesson,90,1,amarelo,ESPN
 2014-0229,Stabæk,Anders Trondsen,75,,amarelo,ESPN
-2014-0230,Start,Gudmundur Kristjansson,11,,amarelo,ESPN
+2014-0230,Start,Gudmundur Kristjánsson,11,,amarelo,ESPN
 2014-0230,Start,Kristoffer Ajer,32,,amarelo,ESPN
 2014-0230,Sandnes Ulf,Fredrik Midtsjo,53,,amarelo,ESPN
 2014-0231,Strømsgodset,Jorgen Horn,52,,amarelo,ESPN
@@ -3890,7 +3890,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0005,Sarpsborg 08,Andreas Nordvik,69,,amarelo,ESPN
 2015-0006,Strømsgodset,Jorgen Horn,16,,amarelo,ESPN
 2015-0006,Vålerenga,Simon Larsen,43,,amarelo,ESPN
-2015-0006,Strømsgodset,Lars Christopher Vilsvik,58,,amarelo,ESPN
+2015-0006,Strømsgodset,Lars-Christopher Vilsvik,58,,amarelo,ESPN
 2015-0006,Vålerenga,Daniel Braaten,83,,amarelo,ESPN
 2015-0006,Strømsgodset,Gustav Wikheim,84,,amarelo,ESPN
 2015-0007,Lillestrøm,Frode Kippe,47,,vermelho,ESPN
@@ -3910,7 +3910,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0013,Haugesund,Soren Christensen,29,,amarelo,ESPN
 2015-0014,Odd,Ardian Gashi,51,,amarelo,ESPN
 2015-0014,Stabæk,Giorgi Gorozia,62,,vermelho,ESPN
-2015-0015,Start,Gudmundur Kristjansson,76,,amarelo,ESPN
+2015-0015,Start,Gudmundur Kristjánsson,76,,amarelo,ESPN
 2015-0015,Start,Espen Borufssen,81,,amarelo,ESPN
 2015-0015,Sandefjord,Lars Herlofsen,87,,amarelo,ESPN
 2015-0015,Sandefjord,Kevin Larsen,90,6,amarelo,ESPN
@@ -3922,7 +3922,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0019,Strømsgodset,Martin Ronning Ovenstad,23,,amarelo,ESPN
 2015-0019,Strømsgodset,Mounir Hamoud,31,,amarelo,ESPN
 2015-0019,Rosenborg,Ole Selnaes,90,2,amarelo,ESPN
-2015-0019,Strømsgodset,Peter Kovacs,90,3,amarelo,ESPN
+2015-0019,Strømsgodset,Péter Kovács,90,3,amarelo,ESPN
 2015-0020,Bodø/Glimt,Trond Olsen,42,,amarelo,ESPN
 2015-0020,Bodø/Glimt,Vieux Sane,80,,amarelo,ESPN
 2015-0021,Aalesund,Sakari Mattila,48,,amarelo,ESPN
@@ -3972,7 +3972,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0035,Bodø/Glimt,Danny Cruzelio Cabezas Vera,79,,amarelo,ESPN
 2015-0036,Lillestrøm,Amahl Pellegrino,87,,amarelo,ESPN
 2015-0037,Start,Rolf Daniel Vikstol,23,,amarelo,ESPN
-2015-0037,Start,Gudmundur Kristjansson,24,,amarelo,ESPN
+2015-0037,Start,Gudmundur Kristjánsson,24,,amarelo,ESPN
 2015-0037,Rosenborg,Mikael Dorsin,35,,amarelo,ESPN
 2015-0037,Start,Robert Sandnes,48,,amarelo,ESPN
 2015-0037,Start,Robert Sandnes,62,,vermelho,ESPN
@@ -4000,12 +4000,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0046,Stabæk,Kamal Issah,65,,amarelo,ESPN
 2015-0046,Stabæk,Yassine El Ghanassy,79,,amarelo,ESPN
 2015-0047,Tromsø,Kent-Are Antonsen,50,,amarelo,ESPN
-2015-0047,Start,Gudmundur Kristjansson,90,5,amarelo,ESPN
+2015-0047,Start,Gudmundur Kristjánsson,90,5,amarelo,ESPN
 2015-0048,Molde,Mattias Moström,4,,amarelo,ESPN
 2015-0048,Molde,Joona Toivio,69,,amarelo,ESPN
 2015-0048,Viking,Makhtar Thioune,78,,amarelo,ESPN
 2015-0048,Molde,Harmeet Singh,87,,amarelo,ESPN
-2015-0049,Tromsø,Zdenek Ondrasek,43,,amarelo,ESPN
+2015-0049,Tromsø,Zdenek Ondrásek,43,,amarelo,ESPN
 2015-0049,Mjøndalen,Magnus Sylling Olsen,47,,amarelo,ESPN
 2015-0049,Tromsø,Remi Johansen,74,,amarelo,ESPN
 2015-0049,Tromsø,Magner Odegaard,89,,amarelo,ESPN
@@ -4071,7 +4071,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0073,Mjøndalen,Christian Gauseth,54,,amarelo,ESPN
 2015-0073,Molde,Tommy Hoiland,79,,amarelo,ESPN
 2015-0074,Strømsgodset,Bismark Boateng,44,,amarelo,ESPN
-2015-0074,Strømsgodset,Peter Kovacs,46,,amarelo,ESPN
+2015-0074,Strømsgodset,Péter Kovács,46,,amarelo,ESPN
 2015-0074,Haugesund,Vegard Skjerve,55,,amarelo,ESPN
 2015-0074,Strømsgodset,Gustav Wikheim,75,,amarelo,ESPN
 2015-0074,Haugesund,Soren Christensen,87,,amarelo,ESPN
@@ -4093,7 +4093,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0079,Sarpsborg 08,Claes Jorgensen,53,,amarelo,ESPN
 2015-0079,Sarpsborg 08,Duwayne Kerr,60,,amarelo,ESPN
 2015-0080,Odd,Thomas Grogaard,9,,amarelo,ESPN
-2015-0080,Tromsø,Zdenek Ondrasek,49,,amarelo,ESPN
+2015-0080,Tromsø,Zdenek Ondrásek,49,,amarelo,ESPN
 2015-0080,Odd,Espen Ruud,50,,amarelo,ESPN
 2015-0080,Tromsø,Remi Johansen,56,,amarelo,ESPN
 2015-0080,Odd,Olivier Occéan,68,,amarelo,ESPN
@@ -4144,7 +4144,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0094,Mjøndalen,Ulrik Arneberg,89,,amarelo,ESPN
 2015-0095,Bodø/Glimt,Papa Waigo,75,,amarelo,ESPN
 2015-0095,Bodø/Glimt,Kristian Brix,88,,amarelo,ESPN
-2015-0096,Strømsgodset,Lars Christopher Vilsvik,61,,amarelo,ESPN
+2015-0096,Strømsgodset,Lars-Christopher Vilsvik,61,,amarelo,ESPN
 2015-0096,Start,Michael Christensen,63,,amarelo,ESPN
 2015-0097,Start,Kristoffer Ajer,40,,amarelo,ESPN
 2015-0097,Start,Espen Hoff,53,,amarelo,ESPN
@@ -4166,12 +4166,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0102,Mjøndalen,Stian Aasmundsen,52,,amarelo,ESPN
 2015-0102,Mjøndalen,Stian Aasmundsen,68,,vermelho,ESPN
 2015-0102,Haugesund,Tor Arne Andreassen,83,,amarelo,ESPN
-2015-0102,Haugesund,Alexander Stolas,89,,amarelo,ESPN
+2015-0102,Haugesund,Alexander Stölas,89,,amarelo,ESPN
 2015-0103,Rosenborg,Hólmar Eyjólfsson,27,,amarelo,ESPN
 2015-0103,Rosenborg,Ole Selnaes,43,,amarelo,ESPN
 2015-0103,Rosenborg,Mike Jensen,43,,amarelo,ESPN
 2015-0103,Sarpsborg 08,Steffan Ernemann,72,,amarelo,ESPN
-2015-0104,Strømsgodset,Lars Christopher Vilsvik,60,,amarelo,ESPN
+2015-0104,Strømsgodset,Lars-Christopher Vilsvik,60,,amarelo,ESPN
 2015-0105,Molde,Vegard Forren,50,,amarelo,ESPN
 2015-0105,Rosenborg,Jorgen Skjelsvik,63,,amarelo,ESPN
 2015-0105,Molde,Tommy Hoiland,90,,amarelo,ESPN
@@ -4184,7 +4184,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0107,Aalesund,Mikael Dyrestam,19,,amarelo,ESPN
 2015-0107,Start,Rolf Daniel Vikstol,29,,amarelo,ESPN
 2015-0107,Aalesund,Aron Elis Thrandarson,69,,amarelo,ESPN
-2015-0107,Start,Gudmundur Kristjansson,83,,amarelo,ESPN
+2015-0107,Start,Gudmundur Kristjánsson,83,,amarelo,ESPN
 2015-0107,Aalesund,Mos,90,3,amarelo,ESPN
 2015-0108,Lillestrøm,Frode Kippe,25,,amarelo,ESPN
 2015-0108,Lillestrøm,Finnur Orri Margeirsson,85,,amarelo,ESPN
@@ -4215,7 +4215,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0118,Vålerenga,Alexander Mathisen,54,,amarelo,ESPN
 2015-0119,Sandefjord,Roger Risholt,40,,amarelo,ESPN
 2015-0119,Sandefjord,Thomas Juel-Nielsen,63,,amarelo,ESPN
-2015-0119,Tromsø,Zdenek Ondrasek,68,,amarelo,ESPN
+2015-0119,Tromsø,Zdenek Ondrásek,68,,amarelo,ESPN
 2015-0119,Tromsø,Christian Landu Landu,89,,amarelo,ESPN
 2015-0120,Strømsgodset,Bismark Boateng,45,1,vermelho,ESPN
 2015-0121,Molde,Fredrik Berge,33,,amarelo,ESPN
@@ -4269,7 +4269,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0138,Vålerenga,Herman Stengel,82,,amarelo,ESPN
 2015-0139,Start,Espen Borufssen,18,,amarelo,ESPN
 2015-0139,Start,Michael Christensen,63,,amarelo,ESPN
-2015-0140,Sandefjord,Christer Reppesgard Hansen,18,,amarelo,ESPN
+2015-0140,Sandefjord,Christer Reppesgård Hansen,18,,amarelo,ESPN
 2015-0140,Lillestrøm,Frode Kippe,86,,amarelo,ESPN
 2015-0140,Lillestrøm,Amahl Pellegrino,90,3,amarelo,ESPN
 2015-0141,Mjøndalen,Mads Gundersen,31,,amarelo,ESPN
@@ -4283,14 +4283,14 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0144,Mjøndalen,Ulrik Arneberg,20,,amarelo,ESPN
 2015-0144,Mjøndalen,Stian Aasmundsen,87,,amarelo,ESPN
 2015-0144,Mjøndalen,Magnus Sylling Olsen,90,2,amarelo,ESPN
-2015-0145,Tromsø,Zdenek Ondrasek,9,,amarelo,ESPN
+2015-0145,Tromsø,Zdenek Ondrásek,9,,amarelo,ESPN
 2015-0145,Vålerenga,Herman Stengel,27,,amarelo,ESPN
 2015-0145,Tromsø,Christian Landu Landu,75,,amarelo,ESPN
 2015-0145,Vålerenga,Melker Hallberg,90,2,amarelo,ESPN
 2015-0146,Sarpsborg 08,Habib Bellaid,10,,amarelo,ESPN
 2015-0147,Start,Espen Borufssen,45,1,amarelo,ESPN
 2015-0147,Bodø/Glimt,Vieux Sane,72,,amarelo,ESPN
-2015-0147,Start,Gudmundur Kristjansson,90,2,amarelo,ESPN
+2015-0147,Start,Gudmundur Kristjánsson,90,2,amarelo,ESPN
 2015-0148,Aalesund,Aron Elis Thrandarson,43,,amarelo,ESPN
 2015-0148,Aalesund,Oddbjørn Lie,44,,amarelo,ESPN
 2015-0148,Haugesund,Kristoffer Haraldseid,53,,amarelo,ESPN
@@ -4299,7 +4299,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0149,Lillestrøm,Malaury Martin,32,,amarelo,ESPN
 2015-0149,Lillestrøm,Simen Kind Mikalsen,81,,vermelho,ESPN
 2015-0150,Molde,Andreas Linde,72,,vermelho,ESPN
-2015-0151,Strømsgodset,Lars Christopher Vilsvik,42,,amarelo,ESPN
+2015-0151,Strømsgodset,Lars-Christopher Vilsvik,42,,amarelo,ESPN
 2015-0151,Strømsgodset,Gustav Wikheim,83,,amarelo,ESPN
 2015-0152,Strømsgodset,Bassel Jradi,38,,amarelo,ESPN
 2015-0152,Aalesund,Bjorn Helge Riise,48,,amarelo,ESPN
@@ -4328,7 +4328,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0160,Tromsø,Magner Odegaard,86,,amarelo,ESPN
 2015-0161,Sandefjord,Cheikou Dieng,33,,amarelo,ESPN
 2015-0161,Sandefjord,Erik Mjelde,62,,amarelo,ESPN
-2015-0161,Sandefjord,Christer Reppesgard Hansen,84,,amarelo,ESPN
+2015-0161,Sandefjord,Christer Reppesgård Hansen,84,,amarelo,ESPN
 2015-0161,Sandefjord,Pal Alexander Kirkevold,90,3,amarelo,ESPN
 2015-0162,Bodø/Glimt,Zarek Valentin,78,,amarelo,ESPN
 2015-0163,Viking,Steinthor Thorsteinsson,33,,amarelo,ESPN
@@ -4432,7 +4432,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0200,Aalesund,Bjorn Helge Riise,66,,amarelo,ESPN
 2015-0200,Aalesund,Henrik Bjørdal,69,,amarelo,ESPN
 2015-0200,Aalesund,Vebjorn Hoff,78,,amarelo,ESPN
-2015-0200,Tromsø,Zdenek Ondrasek,85,,amarelo,ESPN
+2015-0200,Tromsø,Zdenek Ondrásek,85,,amarelo,ESPN
 2015-0201,Vålerenga,Simon Larsen,44,,amarelo,ESPN
 2015-0202,Mjøndalen,Stian Aasmundsen,24,,amarelo,ESPN
 2015-0203,Sarpsborg 08,Peter Kovacs,30,,amarelo,ESPN
@@ -4465,7 +4465,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0215,Viking,Bjorn Sverrisson,77,,amarelo,ESPN
 2015-0215,Viking,Makhtar Thioune,86,,amarelo,ESPN
 2015-0216,Sarpsborg 08,Amin Askar,27,,amarelo,ESPN
-2015-0217,Start,Gudmundur Kristjansson,63,,amarelo,ESPN
+2015-0217,Start,Gudmundur Kristjánsson,63,,amarelo,ESPN
 2015-0218,Vålerenga,Ghayas Zahid,54,,amarelo,ESPN
 2015-0218,Haugesund,Yusuf Sad'eeq,59,,amarelo,ESPN
 2015-0218,Vålerenga,Daniel Braaten,84,,amarelo,ESPN
@@ -4596,7 +4596,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0030,Molde,Sander Svendsen,45,,amarelo,ESPN
 2016-0030,Molde,Mohamed Elyounoussi,54,,amarelo,ESPN
 2016-0030,Start,Chidiebere Nwakali,60,,amarelo,ESPN
-2016-0030,Start,Gudmundur Kristjansson,79,,amarelo,ESPN
+2016-0030,Start,Gudmundur Kristjánsson,79,,amarelo,ESPN
 2016-0031,Tromsø,Magner Odegaard,47,,amarelo,ESPN
 2016-0031,Strømsgodset,Bismark Boateng,74,,amarelo,ESPN
 2016-0031,Tromsø,Hans Norbye,77,,amarelo,ESPN
@@ -4622,7 +4622,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0037,Molde,Harmeet Singh,71,,amarelo,ESPN
 2016-0037,Molde,Eirik Hestad,86,,amarelo,ESPN
 2016-0037,Molde,Harmeet Singh,86,,vermelho,ESPN
-2016-0038,Start,Gudmundur Kristjansson,38,,amarelo,ESPN
+2016-0038,Start,Gudmundur Kristjánsson,38,,amarelo,ESPN
 2016-0038,Start,Robert Sandnes,89,,amarelo,ESPN
 2016-0038,Odd,Espen Ruud,89,,amarelo,ESPN
 2016-0039,Sarpsborg 08,Matti Nielsen,62,,amarelo,ESPN
@@ -4641,7 +4641,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0043,Stabæk,Sayouba Mandé,39,,amarelo,ESPN
 2016-0044,Brann,Deyver Vega,52,,amarelo,ESPN
 2016-0044,Brann,Bismark Acosta,56,,amarelo,ESPN
-2016-0044,Brann,Jonas Gronner,87,,amarelo,ESPN
+2016-0044,Brann,Jonas Grönner,87,,amarelo,ESPN
 2016-0045,Lillestrøm,Malaury Martin,7,,amarelo,ESPN
 2016-0045,Aalesund,Mikkel Kirkeskov,25,,amarelo,ESPN
 2016-0045,Aalesund,Adam Arnarson,37,,amarelo,ESPN
@@ -4713,7 +4713,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0067,Tromsø,Magner Odegaard,71,,amarelo,ESPN
 2016-0068,Aalesund,Fredrik Carlsen,40,,amarelo,ESPN
 2016-0068,Sogndal,Eirik Birkelund,47,,amarelo,ESPN
-2016-0069,Haugesund,Alexander Stolas,25,,amarelo,ESPN
+2016-0069,Haugesund,Alexander Stölas,25,,amarelo,ESPN
 2016-0069,Molde,Thomas Amang,44,,amarelo,ESPN
 2016-0069,Molde,Ethan Horvath,82,,vermelho,ESPN
 2016-0069,Molde,Vegard Forren,90,,amarelo,ESPN
@@ -4737,7 +4737,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0077,Aalesund,Edwin Gyasi,72,,amarelo,ESPN
 2016-0077,Sarpsborg 08,Tor Oyvind Hovda,83,,amarelo,ESPN
 2016-0078,Sogndal,Gilbert Koomson,90,4,amarelo,ESPN
-2016-0080,Start,Gudmundur Kristjansson,23,,amarelo,ESPN
+2016-0080,Start,Gudmundur Kristjánsson,23,,amarelo,ESPN
 2016-0080,Rosenborg,Jonas Svensson,71,,amarelo,ESPN
 2016-0080,Rosenborg,Christian Gytkjaer,75,,amarelo,ESPN
 2016-0081,Aalesund,Bjorn Helge Riise,61,,amarelo,ESPN
@@ -4754,7 +4754,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0086,Bodø/Glimt,Jens Petter Hauge,90,1,amarelo,ESPN
 2016-0087,Sogndal,Martin Ramsland,24,,amarelo,ESPN
 2016-0087,Sogndal,Jukka Raitala,72,,amarelo,ESPN
-2016-0088,Haugesund,Alexander Stolas,60,,amarelo,ESPN
+2016-0088,Haugesund,Alexander Stölas,60,,amarelo,ESPN
 2016-0088,Vålerenga,Ghayas Zahid,65,,amarelo,ESPN
 2016-0088,Vålerenga,Kjetil Waehler,67,,amarelo,ESPN
 2016-0088,Vålerenga,Enar Jääger,69,,amarelo,ESPN
@@ -4768,7 +4768,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0092,Aalesund,Vebjorn Hoff,85,,amarelo,ESPN
 2016-0092,Bodø/Glimt,Brede Moe,90,1,amarelo,ESPN
 2016-0092,Aalesund,Adam Arnarson,90,3,vermelho,ESPN
-2016-0093,Haugesund,Alexander Stolas,90,,amarelo,ESPN
+2016-0093,Haugesund,Alexander Stölas,90,,amarelo,ESPN
 2016-0094,Lillestrøm,Bassel Jradi,16,,amarelo,ESPN
 2016-0094,Lillestrøm,Innocent Bonke,28,,amarelo,ESPN
 2016-0094,Viking,Iven Austbo,76,,amarelo,ESPN
@@ -5323,7 +5323,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0042,Tromsø,Patrick Kpozo,47,,amarelo,ESPN
 2017-0043,Strømsgodset,Bassel Jradi,68,,amarelo,ESPN
 2017-0044,Vålerenga,Daniel Bernsten,61,,amarelo,ESPN
-2017-0044,Odd,Pape Pate Diouf,82,,amarelo,ESPN
+2017-0044,Odd,Pape Paté Diouf,82,,amarelo,ESPN
 2017-0045,Sandefjord,André Sodlund,9,,amarelo,ESPN
 2017-0045,Molde,Fredrik Brustad,90,2,amarelo,ESPN
 2017-0047,Stabæk,Luc Kassi,69,,amarelo,ESPN
@@ -5350,7 +5350,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0055,Stabæk,Alex Nimely,90,3,amarelo,ESPN
 2017-0056,Lillestrøm,Frode Kippe,60,,amarelo,ESPN
 2017-0056,Odd,Espen Ruud,85,,amarelo,ESPN
-2017-0056,Odd,Pape Pate Diouf,87,,amarelo,ESPN
+2017-0056,Odd,Pape Paté Diouf,87,,amarelo,ESPN
 2017-0056,Lillestrøm,Bajram Ajeti,88,,amarelo,ESPN
 2017-0057,Vålerenga,Magnus Lekven,41,,amarelo,ESPN
 2017-0057,Vålerenga,Herman Stengel,60,,amarelo,ESPN
@@ -5597,7 +5597,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0130,Aalesund,Edwin Gyasi,68,,amarelo,ESPN
 2017-0130,Aalesund,Kaj Ramsteijn,90,2,amarelo,ESPN
 2017-0132,Odd,Rafik Zekhnini,61,,amarelo,ESPN
-2017-0132,Odd,Pape Pate Diouf,71,,amarelo,ESPN
+2017-0132,Odd,Pape Paté Diouf,71,,amarelo,ESPN
 2017-0133,Tromsø,Ulrik Jenssen,5,,amarelo,ESPN
 2017-0133,Sandefjord,Abdoulaye Seck,20,,amarelo,ESPN
 2017-0133,Tromsø,Aron Sigurdarson,67,,amarelo,ESPN
@@ -6139,45 +6139,47 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0082,Kristiansund BK,Nikita Baranov,63,,amarelo,ESPN
 2018-0082,Kristiansund BK,Brent Lepistu,83,,amarelo,ESPN
 2018-0082,Strømsgodset,Tokmac Nguen,83,,amarelo,ESPN
-2018-0083,Ranheim,Aslak Witry,61,,amarelo,ESPN
-2018-0083,Ranheim,Mads Reginiussen,69,,amarelo,ESPN
-2018-0083,Ranheim,Michael Karlsen,74,,amarelo,ESPN
-2018-0083,Ranheim,Andreas Helmersen,84,,amarelo,ESPN
-2018-0083,Molde,Etzaz Hussain,85,,amarelo,ESPN
-2018-0085,Stabæk,Tobias Børkeeiet,31,,amarelo,ESPN
-2018-0085,Odd,Martin Broberg,36,,amarelo,ESPN
-2018-0085,Odd,Elbasan Rashani,75,,amarelo,ESPN
-2018-0085,Odd,Vegard Bergan,84,,amarelo,ESPN
-2018-0085,Odd,Bilal Njie,90,3,amarelo,ESPN
-2018-0085,Stabæk,Jeppe Moe,90,4,amarelo,ESPN
-2018-0086,Bodø/Glimt,Isidoro,45,1,amarelo,ESPN
-2018-0086,Bodø/Glimt,Jens Petter Hauge,67,,amarelo,ESPN
-2018-0086,Start,Damion Lowe,76,,amarelo,ESPN
-2018-0086,Bodø/Glimt,José Ángel,79,,amarelo,ESPN
-2018-0086,Start,Kristján Flóki Finnbogason,87,,amarelo,ESPN
-2018-0086,Bodø/Glimt,Philip Zinckernagel,90,4,amarelo,ESPN
-2018-0086,Start,Tobias Christensen,90,4,amarelo,ESPN
-2018-0086,Start,Jonas Deumeland,90,4,amarelo,ESPN
-2018-0086,Bodø/Glimt,Kristian Opseth,90,5,amarelo,ESPN
-2018-0087,Vålerenga,Chidera Ejuke,43,,amarelo,ESPN
-2018-0087,Vålerenga,Abdisalam Ibrahim,82,,amarelo,ESPN
-2018-0088,Vålerenga,Sam Johnson,62,,amarelo,ESPN
-2018-0088,Lillestrøm,Frode Kippe,87,,amarelo,ESPN
-2018-0088,Lillestrøm,Marius Amundsen,89,,amarelo,ESPN
-2018-0090,Tromsø,Magnar Odegaard,89,,amarelo,ESPN
-2018-0091,Start,Tobias Christensen,27,,amarelo,ESPN
-2018-0091,Start,Kristján Flóki Finnbogason,45,,amarelo,ESPN
-2018-0091,Molde,Etzaz Hussain,45,,amarelo,ESPN
-2018-0091,Molde,Daniel Chukwu Chima,90,,amarelo,ESPN
-2018-0091,Molde,Babacar Sarr,90,2,amarelo,ESPN
-2018-0092,Kristiansund BK,Amidou Diop,70,,amarelo,ESPN
-2018-0092,Kristiansund BK,Daouda Bamba,89,,amarelo,ESPN
-2018-0093,Brann,Steffen Skalevik,75,,amarelo,ESPN
-2018-0094,Sandefjord,Lars Grorud,46,,amarelo,ESPN
-2018-0094,Strømsgodset,Amahl Pellegrino,83,,amarelo,ESPN
-2018-0094,Strømsgodset,Tokmac Nguen,84,,amarelo,ESPN
-2018-0095,Stabæk,Vadim Demidov,43,,amarelo,ESPN
-2018-0095,Sarpsborg 08,Amin Askar,70,,amarelo,ESPN
+2018-0083,Lillestrøm,Frode Kippe,89,,amarelo,ESPN
+2018-0083,Brann,Azar Karadas,89,,amarelo,ESPN
+2018-0084,Ranheim,Aslak Witry,61,,amarelo,ESPN
+2018-0084,Ranheim,Mads Reginiussen,69,,amarelo,ESPN
+2018-0084,Ranheim,Michael Karlsen,74,,amarelo,ESPN
+2018-0084,Ranheim,Andreas Helmersen,84,,amarelo,ESPN
+2018-0084,Molde,Etzaz Hussain,85,,amarelo,ESPN
+2018-0086,Stabæk,Tobias Børkeeiet,31,,amarelo,ESPN
+2018-0086,Odd,Martin Broberg,36,,amarelo,ESPN
+2018-0086,Odd,Elbasan Rashani,75,,amarelo,ESPN
+2018-0086,Odd,Vegard Bergan,84,,amarelo,ESPN
+2018-0086,Odd,Bilal Njie,90,3,amarelo,ESPN
+2018-0086,Stabæk,Jeppe Moe,90,4,amarelo,ESPN
+2018-0087,Bodø/Glimt,Isidoro,45,1,amarelo,ESPN
+2018-0087,Bodø/Glimt,Jens Petter Hauge,67,,amarelo,ESPN
+2018-0087,Start,Damion Lowe,76,,amarelo,ESPN
+2018-0087,Bodø/Glimt,José Ángel,79,,amarelo,ESPN
+2018-0087,Start,Kristján Flóki Finnbogason,87,,amarelo,ESPN
+2018-0087,Bodø/Glimt,Philip Zinckernagel,90,4,amarelo,ESPN
+2018-0087,Start,Tobias Christensen,90,4,amarelo,ESPN
+2018-0087,Start,Jonas Deumeland,90,4,amarelo,ESPN
+2018-0087,Bodø/Glimt,Kristian Opseth,90,5,amarelo,ESPN
+2018-0088,Vålerenga,Chidera Ejuke,43,,amarelo,ESPN
+2018-0088,Vålerenga,Abdisalam Ibrahim,82,,amarelo,ESPN
+2018-0089,Vålerenga,Sam Johnson,62,,amarelo,ESPN
+2018-0089,Lillestrøm,Frode Kippe,87,,amarelo,ESPN
+2018-0089,Lillestrøm,Marius Amundsen,89,,amarelo,ESPN
+2018-0091,Tromsø,Magnar Odegaard,89,,amarelo,ESPN
+2018-0092,Start,Tobias Christensen,27,,amarelo,ESPN
+2018-0092,Start,Kristján Flóki Finnbogason,45,,amarelo,ESPN
+2018-0092,Molde,Etzaz Hussain,45,,amarelo,ESPN
+2018-0092,Molde,Daniel Chukwu Chima,90,,amarelo,ESPN
+2018-0092,Molde,Babacar Sarr,90,2,amarelo,ESPN
+2018-0093,Kristiansund BK,Amidou Diop,70,,amarelo,ESPN
+2018-0093,Kristiansund BK,Daouda Bamba,89,,amarelo,ESPN
+2018-0094,Brann,Steffen Skalevik,75,,amarelo,ESPN
+2018-0095,Sandefjord,Lars Grorud,46,,amarelo,ESPN
+2018-0095,Strømsgodset,Amahl Pellegrino,83,,amarelo,ESPN
+2018-0095,Strømsgodset,Tokmac Nguen,84,,amarelo,ESPN
+2018-0096,Stabæk,Vadim Demidov,43,,amarelo,ESPN
+2018-0096,Sarpsborg 08,Amin Askar,70,,amarelo,ESPN
 2018-0097,Molde,Etzaz Hussain,27,,amarelo,ESPN
 2018-0097,Kristiansund BK,Nikita Baranov,55,,amarelo,ESPN
 2018-0097,Kristiansund BK,Bent Sormo,76,,amarelo,ESPN

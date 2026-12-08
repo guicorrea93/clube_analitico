@@ -63,6 +63,22 @@ ORDEM_FASES = {"Liga": 0, "Grupos": 1, "Preliminar": 2, "Desempate da preliminar
                "Desempate da final": 9}
 # jogo decidido fora de campo ("DA" no ogol, sem placar) com o placar dado aqui: (temporada, mandante, visitante) -> ...
 DECIDIDOS: dict[tuple, tuple] = {}
+# resultado de mesa com os gols contados na tabela: (temporada, mandante, visitante, data) -> (vencedor, gols, gols, motivo);
+# o jogo fica 3-0 para o vencedor, com os gols da tabela em "campo" (NOR1-001)
+MESA: dict[tuple, tuple] = {
+    ("1996", "Vålerenga", "Kongsvinger", "1996-09-08"): (
+        "Kongsvinger", 0, 0, "1-1 em campo; o Vålerenga escalou um jogador irregular (Juro Kuvicek) e a federação deu a "
+        "vitória ao Kongsvinger, com o placar 0-0 nas tabelas (rsssf.no e Wikipédia norueguesa)"),
+}
+# data do ogol corrigida quando o rsssf.no e o transfermarkt concordam contra ele (NOR1-004): id -> data
+DATAS_OGOL = {"1195254": "1987-07-15", "1195255": "1987-07-15", "1195256": "1987-07-15", "1195258": "1987-07-15",
+              "1195259": "1987-07-15", "1193405": "1995-07-05", "5921888": "2018-05-21"}
+# ordem de clubes empatados em tudo: temporada -> (clubes na ordem, motivo) (NOR1-005)
+ORDEM_FIXA = {"1973": (["Mjøndalen", "Raufoss"], "empatados em pontos e gols; o confronto direto (1-0 e 0-0) e o rsssf.no "
+                                                 "põem o Mjøndalen em 8º; a Wikipédia, o Raufoss")}
+# jogos do ogol com o mando trocado, pelo código (NOR1-003: 1971, Fredrikstad x Hødd em 25/04 e Hødd x Fredrikstad em
+# 01/08, pelo rsssf.no)
+TROCA_MANDO = {"1197843", "1197888"}
 # clube que não está na temporada seguinte sem ter caído: (temporada, clube) -> motivo
 NAO_REBAIXADOS: dict[tuple, str] = {}
 EXPLICACOES: dict[str, list[str]] = {}
@@ -179,11 +195,16 @@ def carregar_ogol(t: str) -> list[dict]:
             continue
         m = clubes.ogol(o["mandante_id"], t) or clubes.esd(o["mandante"])
         v = clubes.ogol(o["visitante_id"], t) or clubes.esd(o["visitante"])
+        if str(o["id"]) in TROCA_MANDO:   # NOR1-003: o ogol troca o mando (rsssf.no)
+            m, v = v, m
+            o = dict(o, mandante=o["visitante"], visitante=o["mandante"], gols_mandante=o["gols_visitante"],
+                     gols_visitante=o["gols_mandante"])
         if m is None or v is None:
             raise SystemExit(f"{t}: clube do ogol sem cadastro: {o['mandante']} ({o['mandante_id']}) x "
                              f"{o['visitante']} ({o['visitante_id']})")
         r = re.match(r"^R(\d+)$", o["fase"] or "")
-        res.append({"data": o["data"], "hora": o.get("hora") or None, "m": m, "v": v, "nm": o["mandante"], "nv": o["visitante"],
+        res.append({"data": DATAS_OGOL.get(str(o["id"]), o["data"]), "hora": o.get("hora") or None, "m": m, "v": v,
+                    "nm": o["mandante"], "nv": o["visitante"],
                     "gm": o["gols_mandante"], "gv": o["gols_visitante"], "rodada": int(r.group(1)) if r else None,
                     "fonte": "ogol", "fonte_id": f"ogol:{o['id']}", "ogol": o, "fase": "Liga", "grupo": None,
                     "especial": None, "obs": None, "pen": None})
@@ -258,9 +279,10 @@ def calcular(jogos: list[dict], pts) -> dict[str, list[int]]:
     for j in jogos:
         if j["gm"] is None:
             continue
-        for c, gp, gc in ((j["m"], j["gm"], j["gv"]), (j["v"], j["gv"], j["gm"])):
+        cm, cv = j.get("campo") or (j["gm"], j["gv"])   # resultado de mesa: as tabelas contam os gols de campo
+        for c, gp, gc, gp_t, gc_t in ((j["m"], j["gm"], j["gv"], cm, cv), (j["v"], j["gv"], j["gm"], cv, cm)):
             x = t[c]
-            x[0] += 1; x[4] += gp; x[5] += gc
+            x[0] += 1; x[4] += gp_t; x[5] += gc_t
             k = 1 if gp > gc else 2 if gp == gc else 3
             x[k] += 1
             x[6] += pts[k - 1]
@@ -596,6 +618,14 @@ def main() -> None:
 
         if era_ogol:
             e0 = etapas[0]
+            for j in jogos:
+                mesa = MESA.get((t, j["m"], j["v"], j["data"]))
+                if mesa:
+                    venc, cm, cv, motivo = mesa
+                    j["gm"], j["gv"] = (3, 0) if venc == j["m"] else (0, 3)
+                    j["campo"] = (cm, cv)
+                    j["especial"], j["obs"] = "awd", f"resultado decidido fora de campo: {motivo}"
+                    ocorr[t].append(f"{j['m']} x {j['v']} ({j['data']}): fica {j['gm']}-{j['gv']} ({motivo})")
             # ---- decididos fora de campo (sem placar no ogol): placar da matriz da Wikipédia
             for j in jogos:
                 if j["gm"] is not None:
@@ -837,6 +867,13 @@ def main() -> None:
 
         # ---- classificação final
         ordem = est["ordem"] or [x["clube"] for x in etapas[0]["tb"]["ativos"]]
+        if t in ORDEM_FIXA:   # clubes reordenados nas posições que já ocupam
+            fixos, motivo = ORDEM_FIXA[t]
+            pos = sorted(ordem.index(c) for c in fixos)
+            ordem = list(ordem)
+            for i, c in zip(pos, fixos):
+                ordem[i] = c
+            ocorr[t].append(f"ordem de {', '.join(fixos)}: {motivo}")
         todos = [j for j in jogos if not j["fase"].startswith("Desempate")]
         if est["numeros"] == "publicados":   # Norgesserien: o grupo pela tabela, mais o mata-mata
             numeros = defaultdict(lambda: [0] * 8)

@@ -21,13 +21,13 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 **Regras da importação:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a oficial (Wikipédia; com grupos, o grupo do título, depois os outros). Pontos 2-1-0 até 1990/91 e 3-1-0 depois. Rebaixado = clube que não está na 1ª divisão na temporada seguinte (antes de uma temporada sem campeão, a marca da tabela).
 
-**Desempate:** o critério calculado que reproduz a ordem oficial (média de gols em 22 tabelas, saldo em 90, confronto direto em 16).
+**Desempate:** o critério calculado que reproduz a ordem oficial (média de gols em 22 tabelas, saldo em 91, confronto direto em 15).
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF, Wikipédia): 126 tabelas fecham com os jogos e 39 divergem (divergência sempre explicada no relatório).
-- Temporadas em que nenhuma tabela publicada fecha: 1935/36, 1936/37, 1937/38, 1938/39, 1940/41, 1944/45, 1947/48, 1948/49, 1952/53, 1954/55, 1955/56, 1956/57, 1957/58, 1959/60, 1965/66, 1966/67, 1977/78, 1978/79, 1979/80, 1980/81, 1982/83, 1983/84, 1985/86, 1986/87.
-- Temporadas com alguma tabela divergente: 1935/36, 1936/37, 1937/38, 1938/39, 1940/41, 1944/45, 1947/48, 1948/49, 1952/53, 1954/55, 1955/56, 1956/57, 1957/58, 1959/60, 1965/66, 1966/67, 1977/78, 1978/79, 1979/80, 1980/81, 1982/83, 1983/84, 1985/86, 1986/87.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF, Wikipédia): 128 tabelas fecham com os jogos e 37 divergem (divergência sempre explicada no relatório).
+- Temporadas em que nenhuma tabela publicada fecha: 1935/36, 1936/37, 1937/38, 1938/39, 1940/41, 1944/45, 1947/48, 1948/49, 1952/53, 1954/55, 1955/56, 1956/57, 1957/58, 1959/60, 1965/66, 1966/67, 1977/78, 1979/80, 1980/81, 1982/83, 1983/84, 1985/86, 1986/87.
+- Temporadas com alguma tabela divergente: 1935/36, 1936/37, 1937/38, 1938/39, 1940/41, 1944/45, 1947/48, 1948/49, 1952/53, 1954/55, 1955/56, 1956/57, 1957/58, 1959/60, 1965/66, 1966/67, 1977/78, 1979/80, 1980/81, 1982/83, 1983/84, 1985/86, 1986/87.
 - Temporadas com número de jogos diferente do turno e returno completo: nenhuma.
 
 ## 4. Cobertura de cada campo, por década
@@ -121,10 +121,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate** (o que reproduz a ordem oficial em cada temporada):
 
-- pontos, saldo de gols: 52 temporadas
+- pontos, saldo de gols: 53 temporadas
 - pontos, saldo de gols; pontos acumulados com a fase regular: 38 temporadas
 - pontos, média de gols (goal average): 22 temporadas
-- pontos, confronto direto, saldo de gols: 12 temporadas
+- pontos, confronto direto, saldo de gols: 11 temporadas
 - pontos, confronto direto, saldo de gols; pontos acumulados com a fase regular: 4 temporadas
 
 **Observações das edições** (formato, punições, casos especiais):
@@ -155,7 +155,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Títulos:**
 
 - APOEL: 29
-- Omonia: 22
+- Omonia Nicosia: 22
 - Anorthosis: 13
 - AEL Limassol: 6
 - Apollon Limassol: 4
@@ -214,6 +214,11 @@ Registradas em `coleta/cyp-1/importar.py`; cada uma também aparece no relatóri
 ### Temporadas com a ordem oficial da RSSSF (`ORDEM_RSSSF`)
 
 - **1938/39:** ordem da RSSSF: Pezoporikos 4º e Çetinkaya 5º, com os mesmos 5 pontos; a média de gols, regra da época, também põe o Pezoporikos na frente (0,75 a 0,67); a Wikipédia os inverte (CYP1-002)
+
+### Nomes de artilheiros acertados (`NOMES_ARTILHEIRO`)
+
+- **Jairo, Macedo da Silva:** Jairo
+- **Sadik, Berat:** Berat Sadik
 
 ## 8. O que não deu para coletar
 

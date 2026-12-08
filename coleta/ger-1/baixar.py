@@ -8,8 +8,10 @@ Fontes (cada uma numa pasta de data/coleta/ger-1/):
   wiki   Wikipédia em inglês: artigo de cada temporada (tabela final, punições), lista de campeões e de artilheiros.
   ogol   ogol: calendário de cada edição (rodada oficial e código de cada clube). Páginas em data/cache/ogol-ger-1/.
   espn   ESPN (liga ger.1), 2001/02 em diante: hora, estádio, público, gols e cartões com minuto.
+  fichas ogol: ficha dos jogos sem autor (lista do importador, fichas_pendentes.json; DE-010).
+  tm     transfermarkt: ficha dos jogos que seguem sem autor (lista do importador, tm_pendentes.json; DE-010).
 
-Uso: python coleta/ger-1/baixar.py esd fd rsssf wiki ogol espn
+Uso: python coleta/ger-1/baixar.py esd fd rsssf wiki ogol espn (depois do importador: fichas tm)
 """
 from __future__ import annotations
 
@@ -177,6 +179,15 @@ def fichas() -> None:
     for oid in json.loads(arq.read_text(encoding="utf-8")):
         d = pegar(f"https://www.ogol.com.br/jogo.php?id={oid}", CACHE / "ogol-ger-1" / "fichas" / f"{oid}.html", espera=2.0)
         print(f"ficha ogol {oid}: {len(d or b'')} bytes", flush=True)
+
+
+def tm() -> None:
+    """Ficha do transfermarkt dos jogos que seguem sem autor (DE-010), listados pelo importador em
+    data/coleta/ger-1/tm_pendentes.json. Calendário e fichas em data/cache/tm-ger-1/."""
+    import transfermarkt
+    arq = DADOS / "tm_pendentes.json"
+    if arq.exists():
+        transfermarkt.baixar(json.loads(arq.read_text(encoding="utf-8")), CACHE / "tm-ger-1", "L1", pegar)
 
 
 if __name__ == "__main__":

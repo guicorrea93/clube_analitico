@@ -55,6 +55,7 @@ Gerado por `python coleta/cze-1/importar.py`. Pacote em `data/coleta/cze-1/pacot
 
 ### 1993/94
 
+- Drnovice x Viktoria Plzeň (1993-10-09): resultado dado fora de campo: 0-3 (em campo, 3-0; RSSSF)
 - placar diferente na matriz da Wikipédia — Slavia Praga x Baník Ostrava: ogol 1-0; Wikipédia 1-1 (RSSSF = ogol)
 - 46 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
 
@@ -66,6 +67,7 @@ Gerado por `python coleta/cze-1/importar.py`. Pacote em `data/coleta/cze-1/pacot
 ### 1995/96
 
 - a matriz da Wikipédia dá Baník Ostrava 0-1 Viktoria Žižkov e 3-1 Dynamo České Budějovice; o ogol dá 2-2 e 0-1, e as tabelas da RSSSF e da Wikipédia fecham com o ogol: erro da matriz
+- Slavia Praga x Opava (1996-03-03): resultado dado fora de campo: 3-0 (o Opava não compareceu; RSSSF)
 - placar diferente na matriz da Wikipédia — Baník Ostrava x Viktoria Žižkov: ogol 2-2; Wikipédia 0-1 (RSSSF = ogol)
 - placar diferente na matriz da Wikipédia — Baník Ostrava x Dynamo České Budějovice: ogol 0-1; Wikipédia 3-1 (RSSSF = ogol)
 - 96 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
@@ -99,6 +101,7 @@ Gerado por `python coleta/cze-1/importar.py`. Pacote em `data/coleta/cze-1/pacot
 
 ### 2002/03
 
+- Bohemians 1905 x Sparta Praga (2003-05-18): resultado dado fora de campo: 0-3 (jogo abandonado com 1-2; RSSSF)
 - 66 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
 
 ### 2003/04
@@ -129,6 +132,7 @@ Gerado por `python coleta/cze-1/importar.py`. Pacote em `data/coleta/cze-1/pacot
 
 ### 2009/10
 
+- Bohemians 1905 x Bohemians Střížkov (2010-04-10): resultado dado fora de campo: 3-0 (o Bohemians Střížkov não compareceu; RSSSF)
 - tabela publicada x jogos (RSSSF) — Bohemians Střížkov tabela [30, 4, 4, 22, 27, 65, -4] jogos [30, 4, 4, 22, 27, 65, 1] (a tabela da Wikipédia fecha com os jogos)
 
 ### 2010/11

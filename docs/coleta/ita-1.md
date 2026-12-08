@@ -4,7 +4,7 @@ Gerado por `python coleta/ita-1/importar.py`. Pacote em `data/coleta/ita-1/pacot
 
 **Edições:** 124: as 29 de antes da Serie A (1898 a 1928/29, com grupos regionais e finais; em 1921/22 dois campeonatos, FIGC e CCI) e a Serie A de 1929/30 a 2025/26 (1945/46 foi a Divisione Nazionale). Sem 1915/16 a 1918/19 (Primeira Guerra) e 1943/44 e 1944/45 (Segunda Guerra).
 
-**Total:** 34780 jogos, 94426 gols, 24598 gols com autor (ESPN; na era antiga, as fichas da Wikipédia it), 43962 cartões, 191 clubes.
+**Total:** 34771 jogos, 94399 gols, 24598 gols com autor (ESPN; na era antiga, as fichas da Wikipédia it), 43962 cartões, 191 clubes.
 
 **Era antiga (1898 a 1928/29):** Wikipédia em italiano, artigo de cada edição — classificação de cada grupo, Calendario (jogos com data e rodada) ou Tabellone (sem data) e fichas das finais (estádio, público, árbitro, gols). Campeão pelo albo d'oro oficial (1915 dado ao Genoa depois da guerra; 1927 revogado do Torino). Ver `coleta/ita-1/antigo.py`.
 
@@ -33,11 +33,11 @@ Gerado por `python coleta/ita-1/importar.py`. Pacote em `data/coleta/ita-1/pacot
 | 1906 | Wikipédia it | 5 | 12 (0) | 31 | 0 | 0 / 0 | Milan | — |
 | 1907 | Wikipédia it | 6 | 12 (0) | 36 | 6 | 0 / 0 | Milan | — |
 | 1908 | Wikipédia it | 4 | 8 (0) | 19 | 0 | 0 / 0 | Pro Vercelli | — |
-| 1909 | Wikipédia it | 9 | 20 (0) | 77 | 0 | 0 / 1 | Pro Vercelli | — |
+| 1909 | Wikipédia it | 9 | 17 (0) | 66 | 0 | 1 / 0 | Pro Vercelli | — |
 | 1909/10 | Wikipédia it | 9 | 73 (0) | 306 | 0 | 0 / 1 | Inter de Milão | — |
 | 1910/11 | Wikipédia it | 13 | 86 (0) | 304 | 0 | 2 / 0 | Pro Vercelli | — |
 | 1911/12 | Wikipédia it | 15 | 106 (0) | 369 | 0 | 1 / 1 | Pro Vercelli | — |
-| 1912/13 | Wikipédia it | 35 | 177 (0) | 710 | 0 | 5 / 1 | Pro Vercelli | — |
+| 1912/13 | Wikipédia it | 34 | 171 (0) | 694 | 0 | 5 / 1 | Pro Vercelli | — |
 | 1913/14 | Wikipédia it | 45 | 376 (0) | 1580 | 1 | 6 / 0 | Casale | — |
 | 1914/15 | Wikipédia it | 50 | 321 (0) | 1363 | 0 | 12 / 2 | Genoa | — |
 | 1919/20 | Wikipédia it | 75 | 448 (0) | 1639 | 3 | 12 / 4 | Inter de Milão | — |
@@ -196,9 +196,6 @@ Gerado por `python coleta/ita-1/importar.py`. Pacote em `data/coleta/ita-1/pacot
 ### 1909
 
 - o Campionato Federale, que passou a valer o título; o Campionato Italiano do mesmo ano não é contado
-- classificação do Eliminatórias lombarda x jogos — US Milanese tabela [2, 2, 0, 0, 5, 1, 4] jogos [4, 4, 0, 0, 10, 2, 8]
-- classificação do Eliminatórias lombarda x jogos — Milan tabela [2, 1, 0, 1, 4, 5, 2] jogos [4, 2, 0, 2, 8, 10, 4]
-- classificação do Eliminatórias lombarda x jogos — Inter de Milão tabela [2, 0, 0, 2, 2, 5, 0] jogos [4, 0, 0, 4, 4, 10, 0]
 
 ### 1909/10
 
@@ -218,6 +215,7 @@ Gerado por `python coleta/ita-1/importar.py`. Pacote em `data/coleta/ita-1/pacot
 
 ### 1912/13
 
+- 6 jogos de fases anteriores que o regulamento manteve válidos na fase seguinte (a Wikipédia os repete no calendário dela): ficam uma vez só, na fase em que foram disputados, e contam na conferência das duas — Hellas Verona (1907) 4-1 Vicenza (Torneio do Norte · Grupo final); Vicenza 1-0 Hellas Verona (1907) (Torneio do Norte · Grupo final); Milan 4-0 Genoa (Torneio do Norte · Grupo final); Genoa 4-1 Milan (Torneio do Norte · Grupo final); Pro Vercelli 1-0 Casale (Torneio do Norte · Grupo final); Casale 0-0 Pro Vercelli (Torneio do Norte · Grupo final)
 - classificação do Torneio do Centro-Sul · Seção toscana x jogos — Virtus Juventusque tabela [6, 4, 1, 2, 11, 8, 9] jogos [6, 4, 1, 1, 11, 8, 9]
 
 ### 1913/14

@@ -626,8 +626,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,1,NAC Breda,13,0,1,0,0,1,2,3,meio
 1957/58,1,Fortuna '54,14,0,1,0,0,1,1,2,meio
 1957/58,1,Blauw-Wit Amsterdam,15,0,1,0,0,1,0,2,meio
-1957/58,1,Elinkwijk,16,0,1,0,0,1,1,4,rebaixamento
-1957/58,1,NOAD,17,0,1,0,0,1,0,3,meio
+1957/58,1,Elinkwijk,16,0,1,0,0,1,1,4,meio
+1957/58,1,NOAD,17,0,1,0,0,1,0,3,rebaixamento
 1957/58,1,MVV Maastricht,18,0,1,0,0,1,0,4,rebaixamento
 1957/58,2,Ajax,1,4,2,2,0,0,7,0,titulo
 1957/58,2,Sparta Rotterdam,2,4,2,2,0,0,7,2,meio
@@ -644,8 +644,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,2,BVV,13,1,2,0,1,1,3,4,meio
 1957/58,2,Feyenoord,14,1,2,0,1,1,6,8,meio
 1957/58,2,Fortuna '54,15,0,2,0,0,2,1,3,meio
-1957/58,2,PSV,16,0,2,0,0,2,5,8,rebaixamento
-1957/58,2,Blauw-Wit Amsterdam,17,0,2,0,0,2,1,4,meio
+1957/58,2,PSV,16,0,2,0,0,2,5,8,meio
+1957/58,2,Blauw-Wit Amsterdam,17,0,2,0,0,2,1,4,rebaixamento
 1957/58,2,Elinkwijk,18,0,2,0,0,2,3,10,rebaixamento
 1957/58,3,Sparta Rotterdam,1,6,3,3,0,0,10,3,titulo
 1957/58,3,ADO Den Haag,2,6,3,3,0,0,8,3,meio
@@ -662,8 +662,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,3,SC Enschede,13,2,3,1,0,2,5,8,meio
 1957/58,3,NAC Breda,14,2,3,1,0,2,4,7,meio
 1957/58,3,NOAD,15,2,3,1,0,2,4,7,meio
-1957/58,3,Elinkwijk,16,2,3,1,0,2,4,10,rebaixamento
-1957/58,3,Fortuna '54,17,0,3,0,0,3,2,6,meio
+1957/58,3,Elinkwijk,16,2,3,1,0,2,4,10,meio
+1957/58,3,Fortuna '54,17,0,3,0,0,3,2,6,rebaixamento
 1957/58,3,Blauw-Wit Amsterdam,18,0,3,0,0,3,2,7,rebaixamento
 1957/58,4,Sparta Rotterdam,1,8,4,4,0,0,15,4,titulo
 1957/58,4,ADO Den Haag,2,8,4,4,0,0,14,6,meio
@@ -680,8 +680,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,4,BVV,13,2,4,0,2,2,6,8,meio
 1957/58,4,VVV-Venlo,14,2,4,1,0,3,2,5,meio
 1957/58,4,NOAD,15,2,4,1,0,3,5,10,meio
-1957/58,4,Elinkwijk,16,2,4,1,0,3,4,11,rebaixamento
-1957/58,4,Fortuna '54,17,1,4,0,1,3,5,9,meio
+1957/58,4,Elinkwijk,16,2,4,1,0,3,4,11,meio
+1957/58,4,Fortuna '54,17,1,4,0,1,3,5,9,rebaixamento
 1957/58,4,Blauw-Wit Amsterdam,18,1,4,0,1,3,5,10,rebaixamento
 1957/58,5,Rapid JC Heerlen,1,9,5,4,1,0,13,6,titulo
 1957/58,5,Sparta Rotterdam,2,8,5,4,0,1,19,10,meio
@@ -698,8 +698,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,5,PSV,13,4,5,2,0,3,9,13,meio
 1957/58,5,Blauw-Wit Amsterdam,14,3,5,1,1,3,8,11,meio
 1957/58,5,Fortuna '54,15,3,5,1,1,3,7,10,meio
-1957/58,5,DWS Amsterdam,16,3,5,1,1,3,6,12,rebaixamento
-1957/58,5,NOAD,17,2,5,1,0,4,7,16,meio
+1957/58,5,DWS Amsterdam,16,3,5,1,1,3,6,12,meio
+1957/58,5,NOAD,17,2,5,1,0,4,7,16,rebaixamento
 1957/58,5,Elinkwijk,18,2,5,1,0,4,4,14,rebaixamento
 1957/58,6,Rapid JC Heerlen,1,11,6,5,1,0,15,7,titulo
 1957/58,6,ADO Den Haag,2,9,6,4,1,1,18,11,meio
@@ -716,8 +716,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,6,PSV,13,5,6,2,1,3,11,15,meio
 1957/58,6,VVV-Venlo,14,4,6,2,0,4,7,8,meio
 1957/58,6,DWS Amsterdam,15,4,6,1,2,3,9,15,meio
-1957/58,6,Blauw-Wit Amsterdam,16,3,6,1,1,4,9,13,rebaixamento
-1957/58,6,NOAD,17,3,6,1,1,4,9,18,meio
+1957/58,6,Blauw-Wit Amsterdam,16,3,6,1,1,4,9,13,meio
+1957/58,6,NOAD,17,3,6,1,1,4,9,18,rebaixamento
 1957/58,6,Elinkwijk,18,2,6,1,0,5,5,16,rebaixamento
 1957/58,7,ADO Den Haag,1,11,7,5,1,1,22,13,titulo
 1957/58,7,Rapid JC Heerlen,2,11,7,5,1,1,17,10,meio
@@ -734,8 +734,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,7,DWS Amsterdam,13,6,7,2,2,3,12,17,meio
 1957/58,7,Blauw-Wit Amsterdam,14,5,7,2,1,4,14,15,meio
 1957/58,7,Fortuna '54,15,5,7,2,1,4,9,13,meio
-1957/58,7,PSV,16,5,7,2,1,4,13,18,rebaixamento
-1957/58,7,NOAD,17,3,7,1,1,5,10,21,meio
+1957/58,7,PSV,16,5,7,2,1,4,13,18,meio
+1957/58,7,NOAD,17,3,7,1,1,5,10,21,rebaixamento
 1957/58,7,Elinkwijk,18,2,7,1,0,6,7,19,rebaixamento
 1957/58,8,ADO Den Haag,1,13,8,6,1,1,27,13,titulo
 1957/58,8,Rapid JC Heerlen,2,13,8,6,1,1,19,11,meio
@@ -752,8 +752,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,8,VVV-Venlo,13,6,8,3,0,5,11,12,meio
 1957/58,8,BVV,14,6,8,2,2,4,16,26,meio
 1957/58,8,Blauw-Wit Amsterdam,15,5,8,2,1,5,16,18,meio
-1957/58,8,PSV,16,5,8,2,1,5,15,21,rebaixamento
-1957/58,8,NOAD,17,5,8,2,1,5,12,22,meio
+1957/58,8,PSV,16,5,8,2,1,5,15,21,meio
+1957/58,8,NOAD,17,5,8,2,1,5,12,22,rebaixamento
 1957/58,8,Elinkwijk,18,2,8,1,0,7,8,21,rebaixamento
 1957/58,9,ADO Den Haag,1,13,9,6,1,2,29,16,titulo
 1957/58,9,DOS Utrecht,2,13,9,5,3,1,21,14,meio
@@ -770,8 +770,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,9,DWS Amsterdam,13,7,9,2,3,4,12,19,meio
 1957/58,9,NOAD,14,7,9,3,1,5,14,23,meio
 1957/58,9,BVV,15,7,9,2,3,4,17,27,meio
-1957/58,9,Blauw-Wit Amsterdam,16,6,9,2,2,5,16,18,rebaixamento
-1957/58,9,VVV-Venlo,17,6,9,3,0,6,12,14,meio
+1957/58,9,Blauw-Wit Amsterdam,16,6,9,2,2,5,16,18,meio
+1957/58,9,VVV-Venlo,17,6,9,3,0,6,12,14,rebaixamento
 1957/58,9,Elinkwijk,18,2,9,1,0,8,10,26,rebaixamento
 1957/58,10,ADO Den Haag,1,15,10,7,1,2,35,18,titulo
 1957/58,10,Rapid JC Heerlen,2,15,10,7,1,2,23,14,meio
@@ -788,8 +788,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,10,VVV-Venlo,13,8,10,4,0,6,16,14,meio
 1957/58,10,NAC Breda,14,8,10,4,0,6,14,22,meio
 1957/58,10,Blauw-Wit Amsterdam,15,7,10,2,3,5,16,18,meio
-1957/58,10,NOAD,16,7,10,3,1,6,15,26,rebaixamento
-1957/58,10,BVV,17,7,10,2,3,5,20,32,meio
+1957/58,10,NOAD,16,7,10,3,1,6,15,26,meio
+1957/58,10,BVV,17,7,10,2,3,5,20,32,rebaixamento
 1957/58,10,Elinkwijk,18,3,10,1,1,8,11,27,rebaixamento
 1957/58,11,ADO Den Haag,1,16,11,7,2,2,37,20,titulo
 1957/58,11,SC Enschede,2,15,11,6,3,2,26,15,meio
@@ -806,8 +806,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,11,Blauw-Wit Amsterdam,13,9,11,3,3,5,17,18,meio
 1957/58,11,DWS Amsterdam,14,9,11,3,3,5,16,23,meio
 1957/58,11,NAC Breda,15,8,11,4,0,7,15,28,meio
-1957/58,11,BVV,16,7,11,2,3,6,20,33,rebaixamento
-1957/58,11,NOAD,17,7,11,3,1,7,15,30,meio
+1957/58,11,BVV,16,7,11,2,3,6,20,33,meio
+1957/58,11,NOAD,17,7,11,3,1,7,15,30,rebaixamento
 1957/58,11,Elinkwijk,18,5,11,2,1,8,12,27,rebaixamento
 1957/58,12,ADO Den Haag,1,18,12,8,2,2,38,20,titulo
 1957/58,12,Rapid JC Heerlen,2,17,12,8,1,3,26,17,meio
@@ -824,8 +824,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,12,Blauw-Wit Amsterdam,13,9,12,3,3,6,17,19,meio
 1957/58,12,DWS Amsterdam,14,9,12,3,3,6,16,24,meio
 1957/58,12,BVV,15,9,12,3,3,6,24,33,meio
-1957/58,12,NOAD,16,9,12,4,1,7,16,30,rebaixamento
-1957/58,12,NAC Breda,17,8,12,4,0,8,16,31,meio
+1957/58,12,NOAD,16,9,12,4,1,7,16,30,meio
+1957/58,12,NAC Breda,17,8,12,4,0,8,16,31,rebaixamento
 1957/58,12,Elinkwijk,18,5,12,2,1,9,12,31,rebaixamento
 1957/58,13,ADO Den Haag,1,20,13,9,2,2,40,21,titulo
 1957/58,13,Ajax,2,17,13,8,1,4,27,14,meio
@@ -842,8 +842,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,13,DWS Amsterdam,13,10,13,3,4,6,17,25,meio
 1957/58,13,BVV,14,10,13,3,4,6,27,36,meio
 1957/58,13,NOAD,15,10,13,4,2,7,17,31,meio
-1957/58,13,Blauw-Wit Amsterdam,16,9,13,3,3,7,18,22,rebaixamento
-1957/58,13,NAC Breda,17,8,13,4,0,9,17,33,meio
+1957/58,13,Blauw-Wit Amsterdam,16,9,13,3,3,7,18,22,meio
+1957/58,13,NAC Breda,17,8,13,4,0,9,17,33,rebaixamento
 1957/58,13,Elinkwijk,18,7,13,3,1,9,14,32,rebaixamento
 1957/58,14,ADO Den Haag,1,20,14,9,2,3,40,22,titulo
 1957/58,14,Ajax,2,19,14,9,1,4,28,14,meio
@@ -860,8 +860,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,14,BVV,13,11,14,3,5,6,30,39,meio
 1957/58,14,NOAD,14,11,14,4,3,7,20,34,meio
 1957/58,14,DWS Amsterdam,15,10,14,3,4,7,18,28,meio
-1957/58,14,Blauw-Wit Amsterdam,16,9,14,3,3,8,20,25,rebaixamento
-1957/58,14,NAC Breda,17,9,14,4,1,9,20,36,meio
+1957/58,14,Blauw-Wit Amsterdam,16,9,14,3,3,8,20,25,meio
+1957/58,14,NAC Breda,17,9,14,4,1,9,20,36,rebaixamento
 1957/58,14,Elinkwijk,18,7,14,3,1,10,16,35,rebaixamento
 1957/58,15,SC Enschede,1,21,15,8,5,2,34,20,titulo
 1957/58,15,ADO Den Haag,2,20,15,9,2,4,42,26,meio
@@ -878,8 +878,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,15,DWS Amsterdam,13,12,15,4,4,7,22,29,meio
 1957/58,15,Blauw-Wit Amsterdam,14,11,15,4,3,8,26,28,meio
 1957/58,15,BVV,15,11,15,3,5,7,31,42,meio
-1957/58,15,NAC Breda,16,11,15,5,1,9,24,36,rebaixamento
-1957/58,15,NOAD,17,11,15,4,3,8,20,38,meio
+1957/58,15,NAC Breda,16,11,15,5,1,9,24,36,meio
+1957/58,15,NOAD,17,11,15,4,3,8,20,38,rebaixamento
 1957/58,15,Elinkwijk,18,7,15,3,1,11,17,39,rebaixamento
 1957/58,16,SC Enschede,1,23,16,9,5,2,36,20,titulo
 1957/58,16,Ajax,2,22,16,10,2,4,33,18,meio
@@ -896,8 +896,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,16,NOAD,13,13,16,5,3,8,23,39,meio
 1957/58,16,DWS Amsterdam,14,12,16,4,4,8,24,32,meio
 1957/58,16,Blauw-Wit Amsterdam,15,11,16,4,3,9,26,29,meio
-1957/58,16,BVV,16,11,16,3,5,8,33,45,rebaixamento
-1957/58,16,NAC Breda,17,11,16,5,1,10,25,39,meio
+1957/58,16,BVV,16,11,16,3,5,8,33,45,meio
+1957/58,16,NAC Breda,17,11,16,5,1,10,25,39,rebaixamento
 1957/58,16,Elinkwijk,18,9,16,4,1,11,20,40,rebaixamento
 1957/58,17,SC Enschede,1,25,17,10,5,2,40,23,titulo
 1957/58,17,ADO Den Haag,2,23,17,10,3,4,46,28,meio
@@ -914,8 +914,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,17,NOAD,13,14,17,5,4,8,24,40,meio
 1957/58,17,DWS Amsterdam,14,13,17,4,5,8,27,35,meio
 1957/58,17,NAC Breda,15,13,17,6,1,10,29,42,meio
-1957/58,17,Blauw-Wit Amsterdam,16,12,17,4,4,9,27,30,rebaixamento
-1957/58,17,BVV,17,12,17,3,6,8,36,48,meio
+1957/58,17,Blauw-Wit Amsterdam,16,12,17,4,4,9,27,30,meio
+1957/58,17,BVV,17,12,17,3,6,8,36,48,rebaixamento
 1957/58,17,Elinkwijk,18,10,17,4,2,11,21,41,rebaixamento
 1957/58,18,SC Enschede,1,26,18,10,6,2,41,24,titulo
 1957/58,18,ADO Den Haag,2,25,18,11,3,4,47,28,meio
@@ -932,8 +932,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,18,Blauw-Wit Amsterdam,13,14,18,5,4,9,31,31,meio
 1957/58,18,DWS Amsterdam,14,14,18,4,6,8,28,36,meio
 1957/58,18,NAC Breda,15,14,18,6,2,10,30,43,meio
-1957/58,18,NOAD,16,14,18,5,4,9,25,48,rebaixamento
-1957/58,18,BVV,17,12,18,3,6,9,37,52,meio
+1957/58,18,NOAD,16,14,18,5,4,9,25,48,meio
+1957/58,18,BVV,17,12,18,3,6,9,37,52,rebaixamento
 1957/58,18,Elinkwijk,18,10,18,4,2,12,21,42,rebaixamento
 1957/58,19,SC Enschede,1,27,19,10,7,2,41,24,titulo
 1957/58,19,ADO Den Haag,2,25,19,11,3,5,47,30,meio
@@ -950,8 +950,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,19,NAC Breda,13,16,19,7,2,10,34,45,meio
 1957/58,19,NOAD,14,16,19,6,4,9,26,48,meio
 1957/58,19,DWS Amsterdam,15,15,19,4,7,8,28,36,meio
-1957/58,19,Blauw-Wit Amsterdam,16,14,19,5,4,10,31,32,rebaixamento
-1957/58,19,BVV,17,12,19,3,6,10,39,56,meio
+1957/58,19,Blauw-Wit Amsterdam,16,14,19,5,4,10,31,32,meio
+1957/58,19,BVV,17,12,19,3,6,10,39,56,rebaixamento
 1957/58,19,Elinkwijk,18,11,19,4,3,12,24,45,rebaixamento
 1957/58,20,SC Enschede,1,29,20,11,7,2,46,26,titulo
 1957/58,20,Ajax,2,25,20,11,3,6,39,24,meio
@@ -968,8 +968,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,20,NOAD,13,18,20,7,4,9,30,48,meio
 1957/58,20,GVAV,14,17,20,6,5,9,34,43,meio
 1957/58,20,DWS Amsterdam,15,15,20,4,7,9,29,39,meio
-1957/58,20,Blauw-Wit Amsterdam,16,14,20,5,4,11,32,36,rebaixamento
-1957/58,20,BVV,17,14,20,4,6,10,41,57,meio
+1957/58,20,Blauw-Wit Amsterdam,16,14,20,5,4,11,32,36,meio
+1957/58,20,BVV,17,14,20,4,6,10,41,57,rebaixamento
 1957/58,20,Elinkwijk,18,11,20,4,3,13,26,50,rebaixamento
 1957/58,21,SC Enschede,1,29,21,11,7,3,47,29,titulo
 1957/58,21,ADO Den Haag,2,27,21,12,3,6,48,34,meio
@@ -986,8 +986,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,21,NOAD,13,18,21,7,4,10,32,51,meio
 1957/58,21,GVAV,14,17,21,6,5,10,35,47,meio
 1957/58,21,DWS Amsterdam,15,16,21,4,8,9,31,41,meio
-1957/58,21,Blauw-Wit Amsterdam,16,14,21,5,4,12,34,42,rebaixamento
-1957/58,21,BVV,17,14,21,4,6,11,43,61,meio
+1957/58,21,Blauw-Wit Amsterdam,16,14,21,5,4,12,34,42,meio
+1957/58,21,BVV,17,14,21,4,6,11,43,61,rebaixamento
 1957/58,21,Elinkwijk,18,12,21,4,4,13,29,53,rebaixamento
 1957/58,22,SC Enschede,1,31,22,12,7,3,50,29,titulo
 1957/58,22,DOS Utrecht,2,29,22,11,7,4,50,34,meio
@@ -1004,8 +1004,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,22,NOAD,13,18,22,7,4,11,32,54,meio
 1957/58,22,DWS Amsterdam,14,17,22,4,9,9,32,42,meio
 1957/58,22,GVAV,15,17,22,6,5,11,35,48,meio
-1957/58,22,Blauw-Wit Amsterdam,16,15,22,5,5,12,35,43,rebaixamento
-1957/58,22,BVV,17,14,22,4,6,12,44,64,meio
+1957/58,22,Blauw-Wit Amsterdam,16,15,22,5,5,12,35,43,meio
+1957/58,22,BVV,17,14,22,4,6,12,44,64,rebaixamento
 1957/58,22,Elinkwijk,18,13,22,4,5,13,30,54,rebaixamento
 1957/58,23,SC Enschede,1,32,23,12,8,3,51,30,titulo
 1957/58,23,DOS Utrecht,2,31,23,12,7,4,52,35,meio
@@ -1022,8 +1022,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,23,NOAD,13,20,23,8,4,11,35,55,meio
 1957/58,23,DWS Amsterdam,14,19,23,5,9,9,34,43,meio
 1957/58,23,Blauw-Wit Amsterdam,15,17,23,6,5,12,37,44,meio
-1957/58,23,GVAV,16,17,23,6,5,12,36,50,rebaixamento
-1957/58,23,Elinkwijk,17,15,23,5,5,13,32,55,meio
+1957/58,23,GVAV,16,17,23,6,5,12,36,50,meio
+1957/58,23,Elinkwijk,17,15,23,5,5,13,32,55,rebaixamento
 1957/58,23,BVV,18,14,23,4,6,13,45,66,rebaixamento
 1957/58,24,SC Enschede,1,32,24,12,8,4,51,37,titulo
 1957/58,24,DOS Utrecht,2,31,24,12,7,5,52,36,meio
@@ -1040,8 +1040,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,24,DWS Amsterdam,13,20,24,5,10,9,35,44,meio
 1957/58,24,NOAD,14,20,24,8,4,12,35,56,meio
 1957/58,24,Blauw-Wit Amsterdam,15,18,24,6,6,12,38,45,meio
-1957/58,24,GVAV,16,17,24,6,5,13,36,51,rebaixamento
-1957/58,24,BVV,17,16,24,5,6,13,46,66,meio
+1957/58,24,GVAV,16,17,24,6,5,13,36,51,meio
+1957/58,24,BVV,17,16,24,5,6,13,46,66,rebaixamento
 1957/58,24,Elinkwijk,18,16,24,5,6,13,34,57,rebaixamento
 1957/58,25,DOS Utrecht,1,33,25,13,7,5,54,37,titulo
 1957/58,25,SC Enschede,2,33,25,12,9,4,53,39,meio
@@ -1058,8 +1058,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,25,DWS Amsterdam,13,21,25,5,11,9,37,46,meio
 1957/58,25,NOAD,14,20,25,8,4,13,36,58,meio
 1957/58,25,GVAV,15,19,25,7,5,13,37,51,meio
-1957/58,25,Blauw-Wit Amsterdam,16,18,25,6,6,13,38,46,rebaixamento
-1957/58,25,Elinkwijk,17,18,25,6,6,13,36,58,meio
+1957/58,25,Blauw-Wit Amsterdam,16,18,25,6,6,13,38,46,meio
+1957/58,25,Elinkwijk,17,18,25,6,6,13,36,58,rebaixamento
 1957/58,25,BVV,18,16,25,5,6,14,48,69,rebaixamento
 1957/58,26,SC Enschede,1,35,26,13,9,4,57,39,titulo
 1957/58,26,Ajax,2,34,26,14,6,6,48,29,meio
@@ -1076,8 +1076,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,26,DWS Amsterdam,13,21,26,5,11,10,38,52,meio
 1957/58,26,NOAD,14,21,26,8,5,13,38,60,meio
 1957/58,26,GVAV,15,20,26,7,6,13,38,52,meio
-1957/58,26,Elinkwijk,16,20,26,7,6,13,37,58,rebaixamento
-1957/58,26,Blauw-Wit Amsterdam,17,19,26,6,7,13,40,48,meio
+1957/58,26,Elinkwijk,16,20,26,7,6,13,37,58,meio
+1957/58,26,Blauw-Wit Amsterdam,17,19,26,6,7,13,40,48,rebaixamento
 1957/58,26,BVV,18,16,26,5,6,15,48,73,rebaixamento
 1957/58,27,SC Enschede,1,37,27,14,9,4,59,40,titulo
 1957/58,27,Ajax,2,36,27,15,6,6,50,29,meio
@@ -1094,8 +1094,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,27,NOAD,13,23,27,9,5,13,40,60,meio
 1957/58,27,GVAV,14,21,27,7,7,13,38,52,meio
 1957/58,27,DWS Amsterdam,15,21,27,5,11,11,38,54,meio
-1957/58,27,Elinkwijk,16,21,27,7,7,13,39,60,rebaixamento
-1957/58,27,Blauw-Wit Amsterdam,17,20,27,6,8,13,40,48,meio
+1957/58,27,Elinkwijk,16,21,27,7,7,13,39,60,meio
+1957/58,27,Blauw-Wit Amsterdam,17,20,27,6,8,13,40,48,rebaixamento
 1957/58,27,BVV,18,16,27,5,6,16,49,78,rebaixamento
 1957/58,28,SC Enschede,1,39,28,15,9,4,62,42,titulo
 1957/58,28,DOS Utrecht,2,38,28,15,8,5,64,41,meio
@@ -1112,8 +1112,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,28,NOAD,13,24,28,9,6,13,41,61,meio
 1957/58,28,Elinkwijk,14,23,28,8,7,13,41,61,meio
 1957/58,28,GVAV,15,21,28,7,7,14,40,55,meio
-1957/58,28,DWS Amsterdam,16,21,28,5,11,12,39,56,rebaixamento
-1957/58,28,Blauw-Wit Amsterdam,17,20,28,6,8,14,41,51,meio
+1957/58,28,DWS Amsterdam,16,21,28,5,11,12,39,56,meio
+1957/58,28,Blauw-Wit Amsterdam,17,20,28,6,8,14,41,51,rebaixamento
 1957/58,28,BVV,18,16,28,5,6,17,50,81,rebaixamento
 1957/58,29,SC Enschede,1,41,29,16,9,4,64,42,titulo
 1957/58,29,Ajax,2,38,29,16,6,7,54,32,meio
@@ -1130,8 +1130,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,29,NOAD,13,26,29,10,6,13,43,62,meio
 1957/58,29,GVAV,14,23,29,8,7,14,47,56,meio
 1957/58,29,DWS Amsterdam,15,23,29,6,11,12,45,57,meio
-1957/58,29,Elinkwijk,16,23,29,8,7,14,41,62,rebaixamento
-1957/58,29,Blauw-Wit Amsterdam,17,22,29,7,8,14,44,53,meio
+1957/58,29,Elinkwijk,16,23,29,8,7,14,41,62,meio
+1957/58,29,Blauw-Wit Amsterdam,17,22,29,7,8,14,44,53,rebaixamento
 1957/58,29,BVV,18,18,29,6,6,17,51,81,rebaixamento
 1957/58,30,SC Enschede,1,43,30,17,9,4,66,42,titulo
 1957/58,30,Ajax,2,40,30,17,6,7,57,34,meio
@@ -1148,8 +1148,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,30,NOAD,13,26,30,10,6,14,43,64,meio
 1957/58,30,DWS Amsterdam,14,25,30,7,11,12,47,57,meio
 1957/58,30,Elinkwijk,15,25,30,9,7,14,43,63,meio
-1957/58,30,GVAV,16,23,30,8,7,15,49,59,rebaixamento
-1957/58,30,Blauw-Wit Amsterdam,17,22,30,7,8,15,45,56,meio
+1957/58,30,GVAV,16,23,30,8,7,15,49,59,meio
+1957/58,30,Blauw-Wit Amsterdam,17,22,30,7,8,15,45,56,rebaixamento
 1957/58,30,BVV,18,18,30,6,6,18,51,87,rebaixamento
 1957/58,31,SC Enschede,1,43,31,17,9,5,66,43,titulo
 1957/58,31,DOS Utrecht,2,42,31,17,8,6,72,46,meio
@@ -1166,8 +1166,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,31,NOAD,13,28,31,11,6,14,45,64,meio
 1957/58,31,DWS Amsterdam,14,26,31,7,12,12,48,58,meio
 1957/58,31,Elinkwijk,15,26,31,9,8,14,43,63,meio
-1957/58,31,GVAV,16,24,31,8,8,15,49,59,rebaixamento
-1957/58,31,Blauw-Wit Amsterdam,17,24,31,8,8,15,46,56,meio
+1957/58,31,GVAV,16,24,31,8,8,15,49,59,meio
+1957/58,31,Blauw-Wit Amsterdam,17,24,31,8,8,15,46,56,rebaixamento
 1957/58,31,BVV,18,18,31,6,6,19,51,89,rebaixamento
 1957/58,32,SC Enschede,1,45,32,18,9,5,70,46,titulo
 1957/58,32,DOS Utrecht,2,44,32,18,8,6,75,48,meio
@@ -1184,8 +1184,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,32,NOAD,13,28,32,11,6,15,47,68,meio
 1957/58,32,GVAV,14,26,32,9,8,15,52,61,meio
 1957/58,32,Blauw-Wit Amsterdam,15,26,32,9,8,15,49,58,meio
-1957/58,32,DWS Amsterdam,16,26,32,7,12,13,49,61,rebaixamento
-1957/58,32,Elinkwijk,17,26,32,9,8,15,45,66,meio
+1957/58,32,DWS Amsterdam,16,26,32,7,12,13,49,61,meio
+1957/58,32,Elinkwijk,17,26,32,9,8,15,45,66,rebaixamento
 1957/58,32,BVV,18,20,32,7,6,19,55,91,rebaixamento
 1957/58,33,DOS Utrecht,1,46,33,19,8,6,81,49,titulo
 1957/58,33,SC Enschede,2,45,33,18,9,6,71,48,meio
@@ -1202,8 +1202,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,33,GVAV,13,28,33,10,8,15,57,61,meio
 1957/58,33,Blauw-Wit Amsterdam,14,28,33,10,8,15,51,59,meio
 1957/58,33,DWS Amsterdam,15,28,33,8,12,13,51,62,meio
-1957/58,33,Elinkwijk,16,28,33,10,8,15,47,66,rebaixamento
-1957/58,33,NOAD,17,28,33,11,6,16,47,73,meio
+1957/58,33,Elinkwijk,16,28,33,10,8,15,47,66,meio
+1957/58,33,NOAD,17,28,33,11,6,16,47,73,rebaixamento
 1957/58,33,BVV,18,20,33,7,6,20,55,93,rebaixamento
 1957/58,34,DOS Utrecht,1,47,34,19,9,6,84,52,titulo
 1957/58,34,SC Enschede,2,47,34,19,9,6,75,48,meio
@@ -1220,8 +1220,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1957/58,34,Blauw-Wit Amsterdam,13,30,34,11,8,15,56,59,meio
 1957/58,34,DWS Amsterdam,14,30,34,9,12,13,54,63,meio
 1957/58,34,NOAD,15,29,34,11,7,16,50,76,meio
-1957/58,34,GVAV,16,28,34,10,8,16,58,63,rebaixamento
-1957/58,34,Elinkwijk,17,28,34,10,8,16,47,71,meio
+1957/58,34,GVAV,16,28,34,10,8,16,58,63,meio
+1957/58,34,Elinkwijk,17,28,34,10,8,16,47,71,rebaixamento
 1957/58,34,BVV,18,20,34,7,6,21,56,96,rebaixamento
 1958/59,1,Feyenoord,1,2,1,1,0,0,3,1,titulo
 1958/59,1,PSV,2,2,1,1,0,0,2,0,meio

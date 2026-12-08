@@ -6,10 +6,10 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 - **Edições:** 97, de 1924 (Şampiyonası) a 2025/26.
 - **Jogos:** 20971; **gols:** 54296; **gols com autor:** 13891 (26%); **cartões:** 23395; **jogos com estatísticas** (chutes, faltas, escanteios): 3057.
-- **Clubes:** 168; **artilheiros:** 68 temporadas com artilheiro (72 linhas, com empates).
+- **Clubes:** 168; **artilheiros:** 83 temporadas com artilheiro (91 linhas, com empates).
 - **Classificação final:** 97 temporadas; **rodada a rodada:** 66 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2181 linhas, de 148 tabelas.
-- **Observação da competição:** 1ª divisão turca desde a criação da liga nacional (1959): Millî Lig, 1. Lig (1963/64) e Süper Lig (2001/02). Em 1959, dois grupos e final; em 1962/63, dois grupos, grupo final e grupo de classificação; em 2011/12, fase regular e play-offs. Os campeonatos anteriores (Türkiye Futbol Şampiyonası, 1924-1951, e Millî Küme, 1937-1950) não são contados pela federação e ficam de fora.
+- **Observação da competição:** 1ª divisão turca desde a criação da liga nacional (1959): Millî Lig, 1. Lig (1963/64) e Süper Lig (2001/02). Em 1959, dois grupos e final; em 1962/63, dois grupos, grupo final e grupo de classificação; em 2011/12, fase regular e play-offs. Os campeonatos anteriores (Türkiye Futbol Şampiyonası, 1924-1951, Millî Küme, 1937-1950, e Federasyon Kupası, 1956/57-1957/58) estão no pacote como edições não oficiais: a federação conta como títulos só as Federasyon Kupası (decisão D-09) e a liga desde 1959.
 
 ## 2. Fontes e regras
 
@@ -138,8 +138,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1959: Grupos (grupos, pontos_corridos); Final (mata_mata, ida_volta)
 - 1962/63: Grupos (grupos, pontos_corridos); Grupo final (grupos, pontos_corridos); Grupo de classificação (grupos, pontos_corridos)
 - 2011/12: Fase regular (liga, pontos_corridos); Play-off do título (grupos, pontos_corridos); Play-off europeu (grupos, pontos_corridos)
-- 1924 (Şampiyonası): First round (mata_mata, jogo_unico); First round · Resumed matches (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Disputa de 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 1927 (Şampiyonası): Eliminatória prévia (mata_mata, jogo_unico); First round (mata_mata, jogo_unico); First round · Resumed match (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Quartas de final · Desempate (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Disputa de 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1924 (Şampiyonası): Primeira fase (mata_mata, jogo_unico); Primeira fase · jogos retomados (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Disputa de 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1927 (Şampiyonası): Eliminatória prévia (mata_mata, jogo_unico); Primeira fase (mata_mata, jogo_unico); Primeira fase · jogos retomados (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Quartas de final · Desempate (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Disputa de 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 1932 (Şampiyonası): Fase de grupos · 1ª eliminatória (grupos, jogo_unico); Fase de grupos · Final do grupo (grupos, jogo_unico); Fase de grupos · Semifinal (grupos, jogo_unico); Fase final · 1ª eliminatória (mata_mata, jogo_unico); Fase final · Semifinal (mata_mata, jogo_unico); Fase final · Final (mata_mata, jogo_unico)
 - 1933 (Şampiyonası): Fase de grupos · 1ª eliminatória (grupos, jogo_unico); Fase de grupos · Final do grupo (grupos, jogo_unico); Fase final · 1ª eliminatória (mata_mata, jogo_unico); Fase final · Semifinal (mata_mata, jogo_unico); Fase final · Final (mata_mata, jogo_unico)
 - 1934 (Şampiyonası): Fase de grupos · 1ª eliminatória (grupos, jogo_unico); Fase de grupos · Final do grupo (grupos, jogo_unico); Fase de grupos · Semifinal (grupos, jogo_unico); Fase final · 1ª eliminatória (mata_mata, jogo_unico); Fase final · Semifinal (mata_mata, jogo_unico); Fase final · Final (mata_mata, jogo_unico)
@@ -156,17 +156,17 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1944 (Millî Küme): Liga (grupos, pontos_corridos)
 - 1944 (Şampiyonası): Grupo final (grupos, pontos_corridos)
 - 1945 (Millî Küme): Liga (grupos, pontos_corridos)
-- 1945 (Şampiyonası): Qualification play-off · 1ª eliminatória (mata_mata, jogo_unico); Qualification play-off · Final (mata_mata, jogo_unico); Grupo final (grupos, pontos_corridos)
+- 1945 (Şampiyonası): Eliminatória · 1ª eliminatória (mata_mata, jogo_unico); Eliminatória · Final (mata_mata, jogo_unico); Grupo final (grupos, pontos_corridos)
 - 1946 (Millî Küme): Liga (grupos, pontos_corridos)
 - 1946 (Şampiyonası): Grupo final (grupos, pontos_corridos)
 - 1947 (Millî Küme): Liga (grupos, pontos_corridos)
 - 1947 (Şampiyonası): Grupo final (grupos, pontos_corridos)
-- 1949 (Şampiyonası): Qualification play-off · First round (mata_mata, jogo_unico); Qualification play-off · Play-off final (mata_mata, jogo_unico); Grupo final (grupos, pontos_corridos)
+- 1949 (Şampiyonası): Eliminatória · Primeira fase (mata_mata, jogo_unico); Eliminatória · Final (mata_mata, jogo_unico); Grupo final (grupos, pontos_corridos)
 - 1950 (Millî Küme): Liga (grupos, pontos_corridos)
 - 1950 (Şampiyonası): Grupo final (grupos, pontos_corridos)
-- 1951 (Şampiyonası): Qualification play-off · First round (mata_mata, jogo_unico); Qualification play-off · Semifinal (mata_mata, jogo_unico); Qualification play-off · Final (mata_mata, jogo_unico); Grupo final (grupos, pontos_corridos)
+- 1951 (Şampiyonası): Eliminatória · Primeira fase (mata_mata, jogo_unico); Eliminatória · Semifinal (mata_mata, jogo_unico); Eliminatória · Final (mata_mata, jogo_unico); Grupo final (grupos, pontos_corridos)
 - 1956/57 (Federasyon Kupası): 1ª eliminatória (grupos, jogo_unico); 2ª eliminatória (grupos, jogo_unico); 3ª eliminatória (grupos, jogo_unico); Grupo final (grupos, pontos_corridos)
-- 1957/58 (Federasyon Kupası): First round (grupos, jogo_unico); Second round (grupos, jogo_unico); Fase de grupos (grupos, jogo_unico)
+- 1957/58 (Federasyon Kupası): Primeira fase (grupos, jogo_unico); Segunda fase (grupos, jogo_unico); Fase de grupos (grupos, jogo_unico)
 
 **Critério de desempate** (o que reproduz a ordem oficial em cada temporada):
 
@@ -222,30 +222,18 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Títulos:**
 
-- Fenerbahçe: 28
-- Galatasaray: 27
-- Beşiktaş: 21
+- Galatasaray: 26
+- Fenerbahçe: 19
+- Beşiktaş: 16
 - Trabzonspor: 7
-- Harp Okulu: 3
-- Gençlerbirliği: 2
 - Bursaspor: 1
 - İstanbul Başakşehir: 1
-- Muhafızgücü: 1
-- İstanbulspor: 1
-- Güneş: 1
-- Eskişehir Demirspor: 1
-- Ankara Demirspor: 1
-- Ankaragücü: 1
-- Göztepe: 1
+- Vencedores das edições não oficiais (fora da contagem): Fenerbahçe 9, Beşiktaş 5, Harp Okulu 3, Gençlerbirliği 2, Muhafızgücü 1, İstanbulspor 1, Güneş 1, Galatasaray 1, Eskişehir Demirspor 1, Ankara Demirspor 1, Ankaragücü 1, Göztepe 1
 
 **Rebaixamentos:** 185 no total; quem mais caiu: Samsunspor (7), Kayseri Erciyesspor (7), Adana Demirspor (6), Karşıyaka (6), Ankaragücü (6).
 
 **Punições em pontos:**
 
-- 2011/12: Galatasaray -38
-- 2011/12: Fenerbahçe -34
-- 2011/12: Trabzonspor -28
-- 2011/12: Beşiktaş -27
 - 2011/12: Eskişehirspor -11
 - 2011/12: İstanbul Başakşehir -7
 - 2011/12: Sivasspor -4
@@ -270,8 +258,13 @@ Registradas em `coleta/tur-1/importar.py`; cada uma também aparece no relatóri
 - **196378:** [Gaziantepspor, Malatyaspor, 1, 0] o ogol dá 0-1; matriz da Wikipédia, football-data e engsoccerdata dão 1-0, e a tabela da Wikipédia fecha
 - **196380:** [Samsunspor, Diyarbakırspor, 1, 0] o ogol dá 0-1; matriz da Wikipédia, football-data e engsoccerdata dão 1-0, e a tabela da Wikipédia fecha
 
+### Gols de artilheiro corrigidos (`GOLS_ARTILHEIRO`)
+
+- **1998/99 · Hakan Şükür:** [19] Wikipédias inglesa e turca (a RSSSF dá 18); TUR1-009
+
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
+- **1963/64:** a federação deu derrota ao Karşıyaka no 4-0 contra o Kasımpaşa (23/05/1964), acusado de manipulação, e por isso ele caiu, com mais pontos que o Beykoz; depois o Danıştay (Conselho de Estado) devolveu a vitória, e o Karşıyaka voltou à 1ª divisão em 1966/67 (Wikipédia turca; TUR1-012)
 - **1959:** a matriz de resultados da Wikipédia de 1959 difere do ogol em 16 pares (parece ter mandos trocados); o ogol fecha com as tabelas dos grupos, menos 1 gol do Beşiktaş e 1 do Hacettepe na RSSSF
 - **1959/60:** o ogol e a matriz da Wikipédia concordam jogo a jogo; as tabelas da RSSSF e da Wikipédia (que a copia) têm 1 ou 2 gols a mais ou a menos em 6 clubes, sem mudar pontos nem posições
 - **1960/61:** a tabela da RSSSF de 1960/61 tem erros em 8 clubes (números de um clube em outro); a da Wikipédia fecha com os jogos, menos os gols contra do Feriköy e os gols do Altınordu (17-31 em vez de 31-53, erro de digitação), e dá a ordem
@@ -292,7 +285,7 @@ Registradas em `coleta/tur-1/importar.py`; cada uma também aparece no relatóri
 
 - **Jogos do grupo de classificação de 1962/63:** nem o ogol nem a Wikipédia têm; entra a tabela.
 - **Autores dos gols antes da ESPN:** nenhuma fonte em lote (ficha do ogol, jogo a jogo).
-- **Campeonatos anteriores a 1959** (Türkiye Futbol Şampiyonası e Millî Küme): fora do escopo; a federação não os conta.
+- **TUR1-007:** 2011/12 Trabzonspor x Gaziantepspor (10/02/2012) fica 4-1 (ogol, football-data, engsoccerdata); a matriz e a tabela da Wikipédia e o transfermarkt dão 4-0: falta a súmula da federação.
 
 ## 9. Pendências
 

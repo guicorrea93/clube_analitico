@@ -52,7 +52,14 @@ FASES_OGOL = {"Kirmizi Grup": ("Grupos", "Grupo Vermelho"), "Beyaz Grup": ("Grup
 # clube que não está na temporada seguinte sem ter caído: (ano, clube) -> motivo
 NAO_REBAIXADOS: dict[tuple, str] = {}
 # explicação de cada divergência que sobra entre fontes (vai para o relatório, antes das ocorrências da temporada)
+_KSK_1963 = ("a federação deu derrota ao Karşıyaka no 4-0 contra o Kasımpaşa (23/05/1964), acusado de manipulação, e por "
+             "isso ele caiu, com mais pontos que o Beykoz; depois o Danıştay (Conselho de Estado) devolveu a vitória, e o "
+             "Karşıyaka voltou à 1ª divisão em 1966/67 (Wikipédia turca; TUR1-012)")
+# observação na linha da classificação: (ano, clube) -> texto; e no jogo: (ano, mandante, visitante, data) -> texto
+OBS_CLUBE = {(1963, "Karşıyaka"): _KSK_1963}
+OBS_JOGO = {(1963, "Karşıyaka", "Kasımpaşa", "1964-05-23"): _KSK_1963}
 EXPLICACOES: dict[int, list[str]] = {
+    1963: [_KSK_1963],
     1958: ["a matriz de resultados da Wikipédia de 1959 difere do ogol em 16 pares (parece ter mandos trocados); o ogol fecha "
            "com as tabelas dos grupos, menos 1 gol do Beşiktaş e 1 do Hacettepe na RSSSF"],
     1959: ["o ogol e a matriz da Wikipédia concordam jogo a jogo; as tabelas da RSSSF e da Wikipédia (que a copia) têm 1 ou 2 "
@@ -100,6 +107,8 @@ DADOS_FORA = {(1988, "Samsunspor"): ("1989-01-01", "o ônibus do Samsunspor sofr
 IGNORAR_AJUSTE: set = set()
 # nome do artilheiro corrigido
 NOMES_ARTILHEIRO: dict[str, str] = {}
+# gols do artilheiro corrigidos: (temporada, jogador) -> (gols, motivo)
+GOLS_ARTILHEIRO = {("1998/99", "Hakan Şükür"): (19, "Wikipédias inglesa e turca (a RSSSF dá 18); TUR1-009")}
 
 COMPETICAO = {
     "slug": "tur-1", "nome": "Campeonato Turco", "nome_curto": "Turco", "tipo": "liga", "nivel": 1,
@@ -109,7 +118,8 @@ COMPETICAO = {
     "observacao": "1ª divisão turca desde a criação da liga nacional (1959): Millî Lig, 1. Lig (1963/64) e Süper Lig "
                   "(2001/02). Em 1959, dois grupos e final; em 1962/63, dois grupos, grupo final e grupo de classificação; "
                   "em 2011/12, fase regular e play-offs. Os campeonatos anteriores (Türkiye Futbol Şampiyonası, 1924-1951, "
-                  "e Millî Küme, 1937-1950) não são contados pela federação e ficam de fora.",
+                  "Millî Küme, 1937-1950, e Federasyon Kupası, 1956/57-1957/58) estão no pacote como edições não "
+                  "oficiais: a federação conta como títulos só as Federasyon Kupası (decisão D-09) e a liga desde 1959.",
 }
 
 
@@ -215,10 +225,16 @@ def carregar_ogol(a: int) -> list[dict]:
                              f"{o['visitante']} ({o['visitante_id']})")
         r = re.match(r"^R(\d+)$", o["fase"] or "")
         fase, grupo = ("Liga", None) if r else FASES_OGOL[o["fase"] or ""]
-        res.append({"data": o["data"], "m": m, "v": v, "nm": o["mandante"], "nv": o["visitante"], "gm": o["gols_mandante"],
-                    "gv": o["gols_visitante"], "rodada": int(r.group(1)) if r else None, "fonte": "ogol", "ogol": o,
-                    "fase": fase, "grupo": grupo})
+        res.append({"data": DATAS_OGOL.get(str(o["id"]), o["data"]), "m": m, "v": v, "nm": o["mandante"], "nv": o["visitante"],
+                    "gm": o["gols_mandante"], "gv": o["gols_visitante"], "rodada": int(r.group(1)) if r else None,
+                    "fonte": "ogol", "ogol": o, "fase": fase, "grupo": grupo})
     return res
+
+
+# data do ogol corrigida pelo transfermarkt, onde o ogol põe um clube com 2 jogos no mesmo dia: id -> data
+# (TUR1-005: 2011/12, rodada 15 no dia do jogo adiado da 14; TUR1-006: 2002/03, Denizlispor x Gaziantepspor)
+DATAS_OGOL = {"1899900": "2011-12-10", "1899899": "2011-12-11", "1899902": "2011-12-11", "1899903": "2011-12-11",
+              "1899904": "2011-12-11", "1899905": "2011-12-11", "1199594": "2003-02-02"}
 
 
 def carregar_fd() -> dict[int, list]:
@@ -754,7 +770,7 @@ def main() -> None:
                 "temporada": T, "posicao": pos, "clube": clubes.exibicao(c), "jogos": j_, "vitorias": v_, "empates": e_,
                 "derrotas": d_, "gols_pro": gp, "gols_contra": gc, "pontos": pts, "ajuste_pontos": pts - p,
                 "situacao": "campeao" if pos == 1 else "rebaixado" if c in rebaixados else None, "fonte": fonte_final,
-                "observacao": "; ".join(x for x in (obs, nota) if x) or None})
+                "observacao": "; ".join(x for x in (obs, nota, OBS_CLUBE.get((a, c))) if x) or None})
 
         # ---- partidas, gols, cartões, estatísticas
         gols_ano, autor_ano = gravar_partidas(a, jogos, tab, 1)
@@ -817,6 +833,13 @@ def main() -> None:
         tab["clubes"].append({"clube": clubes.exibicao(c), "regiao": None, "cidade": cidade, "pais": pais, "nomes_fonte": nf})
     tab["paises"] = [{"codigo": "TUR", "nome": "Turquia", "confederacao": "UEFA"}]
     tab["artilheiros"] = artilheiros(ocorr)
+    for x in tab["artilheiros"]:   # gols da lista da RSSSF contra duas outras fontes
+        if (x["temporada"], x["jogador"]) in GOLS_ARTILHEIRO:
+            gols, motivo = GOLS_ARTILHEIRO[(x["temporada"], x["jogador"])]
+            x["gols"], x["fonte"] = gols, x["fonte"] + f"; {gols} gols: {motivo}"
+    import antigo as _antigo   # era antiga: a lista da Wikipédia turca, onde a RSSSF não tem (TUR1-008)
+    ja = {x["temporada"] for x in tab["artilheiros"]}
+    tab["artilheiros"] += [x for x in _antigo.artilheiros_tr(ocorr) if x["temporada"] not in ja]
     gravar(PACOTE, COMPETICAO, tab)
     relatorio(linhas_rel, ocorr, tab, mapa_espn, criterios)
 
@@ -844,7 +867,8 @@ def gravar_partidas(a: int, jogos: list[dict], tab, _) -> tuple[int, int]:
             "gols_mandante": j["gm"], "gols_visitante": j["gv"], "penaltis_mandante": None, "penaltis_visitante": None,
             "resultado_especial": j.get("especial"), "estadio": (e or {}).get("estadio"), "cidade": (e or {}).get("cidade"),
             "publico": (e or {}).get("publico") or None, "fonte": " + ".join(fontes), "fonte_id": "|".join(ids),
-            "gols_texto": None, "observacao": j.get("obs"), "arbitro": (x or {}).get("Referee") or None})
+            "gols_texto": None, "observacao": j.get("obs") or OBS_JOGO.get((a, j["m"], j["v"], j["data"])),
+            "arbitro": (x or {}).get("Referee") or None})
         gols_ano += j["gm"] + j["gv"]
         if e and e["lances"] and not j.get("especial"):
             vistos_l = set()   # a ESPN repete lances (mesmo minuto, lado e jogador): repetidos saem
@@ -920,8 +944,8 @@ def relatorio(linhas, ocorr, tab, mapa_espn, criterios) -> None:
     out = [
         "# Campeonato Turco (1ª divisão) — coleta de dados", "",
         "Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacote/`.", "",
-        f"**Edições:** {len(linhas)}, de 1959 a 2025/26 (a liga nacional; os campeonatos anteriores a 1959 não são contados "
-        "pela federação e ficam de fora).", "",
+        f"**Edições:** {len(linhas)}: a liga nacional, de 1959 a 2025/26, e os campeonatos anteriores (Şampiyonası, Millî "
+        "Küme e Federasyon Kupası), que entram como edições não oficiais, salvo as Federasyon Kupası (D-09).", "",
         f"**Total:** {jogos} jogos, {gols} gols, {len(tab['gols'])} gols com autor (ESPN), {len(tab['cartoes'])} cartões, "
         f"{len(tab['clubes'])} clubes.", "",
         "**Fontes:**",
@@ -961,8 +985,8 @@ def relatorio(linhas, ocorr, tab, mapa_espn, criterios) -> None:
         "## O que não deu para coletar", "",
         "- **Jogos do grupo de classificação de 1962/63:** nem o ogol nem a Wikipédia têm; entra a tabela.",
         "- **Autores dos gols antes da ESPN:** nenhuma fonte em lote (ficha do ogol, jogo a jogo).",
-        "- **Campeonatos anteriores a 1959** (Türkiye Futbol Şampiyonası e Millî Küme): fora do escopo; a federação não os "
-        "conta.",
+        "- **TUR1-007:** 2011/12 Trabzonspor x Gaziantepspor (10/02/2012) fica 4-1 (ogol, football-data, engsoccerdata); a "
+        "matriz e a tabela da Wikipédia e o transfermarkt dão 4-0: falta a súmula da federação.",
     ]
     RELATORIO.parent.mkdir(parents=True, exist_ok=True)
     RELATORIO.write_text("\n".join(out) + "\n", encoding="utf-8")

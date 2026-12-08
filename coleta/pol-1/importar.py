@@ -27,6 +27,7 @@ import re
 import sys
 import unicodedata
 from collections import Counter, defaultdict
+from datetime import date
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
@@ -87,6 +88,10 @@ ESPEC_LIGA = {"1933": [("Grupos", "Grupo Leste"), ("Grupos", "Grupo Oeste"), ("G
               "1952": [("Grupos", "Grupo 1"), ("Grupos", "Grupo 2")],
               "1962": [("Grupos", "Grupo A"), ("Grupos", "Grupo B")]}
 # jogos que nenhuma matriz tem: temporada -> [(fase, grupo, data, mandante, visitante, gols, gols, observação)]
+# posição repetida: temporada -> {clube: posição}; o outro clube da mesma posição em POSICAO_DIVIDIDA_PAR (POL1-007:
+# bronze dividido em 1922 e 1923, pela lista de medalhistas da Wikipédia polonesa)
+POSICAO_DIVIDIDA = {"1922": {"ŁKS Łódź": 3}, "1923": {"Warta Poznań": 3}}
+POSICAO_DIVIDIDA_PAR = {"1922": 3, "1923": 3}
 EXTRAS = {"1952": [("Final", None, "1952-11-13", "Ruch Chorzów", "Polonia Bytom", 7, 0,
                     "final entre os primeiros dos grupos, 1º jogo; a RSSSF anota que um primeiro jogo (2-2) foi "
                     "interrompido aos 80 minutos pelas condições do campo"),
@@ -699,6 +704,77 @@ def artilheiros(hist: dict[str, str], ocorr) -> list[dict]:
     return res
 
 
+# ------------------------------------------------------------------ 90minut
+DATAS_90MINUT_ATE = "2005/06"   # até aqui a data do 90minut vale sobre a do ogol (POL1-003; o ogol põe o sábado da rodada)
+
+
+# POL1-002: nome de outro clube que o ogol mostra para o ŁKS Łódź de 1971/72 a 1985/86 (o LKS Nędza é outro clube);
+# fica fora dos nomes das fontes, para uma coleta futura não juntar os dois
+NOME_ERRADO_OGOL = {"LKS Nedza"}
+
+
+def aplicar_90minut(t: str, jogos: list[dict], ocorr: list[str], nomes) -> None:
+    """Data, hora e público do 90minut.pl (POL1-003, POL1-004), casados pelo par e pelo placar. A data entra onde o jogo
+    não tem (até 1962) e, até 2005/06, no lugar da do ogol."""
+    arq = DADOS / "90minut" / f"pol1_{t.replace('/', '-')}.json"
+    if not arq.exists():
+        return
+    m90 = json.loads(arq.read_text(encoding="utf-8"))
+    # nomes da época ("Kolejarz Warszawa", "Budowlani Chorzów") sem cadastro ou com um clube que não está na temporada:
+    # casados pelos jogos, entre os clubes da temporada que sobraram (o que tem mais placares iguais)
+    da_temporada = {c for j in jogos for c in (j["m"], j["v"])}
+    mapa = {n: clubes.esd(n) for x in m90 for n in (x["m"], x["v"])}
+    mapa = {n: (c if c in da_temporada else None) for n, c in mapa.items()}
+    placares = {(j["m"], j["v"], j["gm"], j["gv"]) for j in jogos}
+    for _ in range(3):
+        livres = da_temporada - set(mapa.values())
+        pontos_n = {}
+        for n in (n for n, c in mapa.items() if c is None):
+            conta = Counter()
+            for x in m90:
+                if n in (x["m"], x["v"]):
+                    outro = mapa.get(x["v"] if x["m"] == n else x["m"])
+                    for c in livres:
+                        par = (c, outro) if x["m"] == n else (outro, c)
+                        conta[c] += (*par, x["gm"], x["gv"]) in placares
+            if conta and conta.most_common(1)[0][1] >= 3 and list(conta.values()).count(conta.most_common(1)[0][1]) == 1:
+                pontos_n[n] = conta.most_common(1)[0]
+        for n, (c, k) in sorted(pontos_n.items(), key=lambda x: -x[1][1]):
+            if c in da_temporada - set(mapa.values()):
+                mapa[n] = c
+                ocorr.append(f"90minut: \"{n}\" casado com {clubes.exibicao(c)} pelos jogos ({k} placares iguais)")
+    idx, sem_nome = defaultdict(list), Counter()
+    for x in m90:
+        cm, cv = mapa[x["m"]], mapa[x["v"]]
+        for nome, c in ((x["m"], cm), (x["v"], cv)):
+            if c is None:
+                sem_nome[nome] += 1
+        if cm and cv:
+            idx[(cm, cv, x["gm"], x["gv"])].append(x)
+    casados = datas = 0
+    for j in jogos:
+        cand = idx.get((j["m"], j["v"], j["gm"], j["gv"]))
+        if not cand:
+            continue
+        x = cand.pop(0) if len(cand) == 1 or not j["data"] else min(
+            cand, key=lambda y: abs((date.fromisoformat(y["data"]) - date.fromisoformat(j["data"])).days) if y["data"] else 999)
+        if x in cand:
+            cand.remove(x)
+        casados += 1
+        nomes[j["m"]][f"90minut:{x['m']}"].add(t)
+        nomes[j["v"]][f"90minut:{x['v']}"].add(t)
+        j["hora"] = j.get("hora") or x["hora"]
+        j["publico"] = x["publico"]
+        if x["data"] and x["data"] != j["data"] and (not j["data"] or ano_inicio(t) <= ano_inicio(DATAS_90MINUT_ATE)):
+            if j["data"]:
+                j["obs"] = (j["obs"] + "; " if j["obs"] else "") + f"data do 90minut; o ogol dá {j['data']}"
+            j["data"] = x["data"]
+            datas += 1
+        j["fonte"] += " + 90minut"
+    ocorr.append(f"90minut: {casados} de {len(jogos)} jogos casados (data, hora e público); {datas} datas do 90minut"
+                 + (f"; nomes sem cadastro: {', '.join(sorted(sem_nome))}" if sem_nome else ""))
+
+
 # ------------------------------------------------------------------ principal
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
@@ -727,7 +803,8 @@ def main() -> None:
             og = carregar_ogol(t)
             for j in og:
                 for lado in ("m", "v"):
-                    nomes[j[lado]][f"ogol:{j['n' + lado]}"].add(t)
+                    if j["n" + lado] not in NOME_ERRADO_OGOL:
+                        nomes[j[lado]][f"ogol:{j['n' + lado]}"].add(t)
             est = liga_ogol(t, W, og, pts, ocorr[t])
             usadas = set()
             for e in est["etapas"]:
@@ -1062,12 +1139,18 @@ def main() -> None:
             if notas_tb.get(c):
                 obs.append(notas_tb[c])
             aj = ajuste_final.get(c, 0) + b
+            if c in POSICAO_DIVIDIDA.get(t, {}):   # POL1-007: 3º lugar dividido entre os segundos dos grupos
+                pos = POSICAO_DIVIDIDA[t][c]
+                obs.append("3º lugar dividido com o outro segundo de grupo (não houve jogo entre eles; Wikipédia polonesa)")
+            elif t in POSICAO_DIVIDIDA and pos == POSICAO_DIVIDIDA_PAR.get(t):
+                obs.append("3º lugar dividido com o outro segundo de grupo (não houve jogo entre eles; Wikipédia polonesa)")
             tab["classificacao_final"].append({
                 "temporada": t, "posicao": pos, "clube": clubes.exibicao(c), "jogos": j_, "vitorias": v_, "empates": e_,
                 "derrotas": d_, "gols_pro": gp, "gols_contra": gc, "pontos": p + aj, "ajuste_pontos": aj,
                 "situacao": "campeao" if c == campeao else "rebaixado" if c in rebaixados else None,
                 "fonte": est["fonte_ordem"], "observacao": "; ".join(obs) or None})
 
+        aplicar_90minut(t, jogos, ocorr[t], nomes)
         # ---- partidas
         if ano_inicio(t) < 1962 or t == "1962":
             ordem_fase = {f: k for k, f in enumerate(dict.fromkeys(j["fase"] for j in jogos))}
@@ -1078,13 +1161,14 @@ def main() -> None:
         rot_id = t.replace("/", "-")
         for i, j in enumerate(jogos, 1):
             for lado in ("m", "v"):
-                if j["fonte"] != "ogol":
+                if not j["fonte"].startswith("ogol"):   # "ogol + 90minut" também
                     nomes[j[lado]][f"{'rsssf' if 'RSSSF' in j['fonte'] else 'wikipedia'}:{j['n' + lado]}"].add(t)
             tab["partidas"].append({
                 "id": f"{rot_id}-{i:04d}", "temporada": t, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"],
                 "data": j["data"], "hora": j["hora"], "mandante": clubes.exibicao(j["m"]), "visitante": clubes.exibicao(j["v"]),
                 "gols_mandante": j["gm"], "gols_visitante": j["gv"], "penaltis_mandante": None, "penaltis_visitante": None,
-                "resultado_especial": j["especial"], "estadio": None, "cidade": None, "publico": None, "fonte": j["fonte"],
+                "resultado_especial": j["especial"], "estadio": None, "cidade": None, "publico": j.get("publico"),
+                "fonte": j["fonte"],
                 "fonte_id": j["fonte_id"], "gols_texto": None, "observacao": j["obs"], "arbitro": None,
                 "_derrota_dois": bool(j.get("dois"))})
             gols_ano += (j["gm"] or 0) + (j["gv"] or 0)
@@ -1219,11 +1303,15 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         "RSSSF o chama de Śmigły, clube fundado em 1933 da fusão do Strzelec com outros).",
         "- Os nomes de cada fonte, com as temporadas, estão em `nomes_fonte` do `clubes.csv`.", "",
         "## O que não deu para coletar", "",
-        "- **Datas e rodadas de 1921 a 1962** (só a matriz de resultados, exceto as fichas da Wikipédia e a final de 1952).",
+        "- **Datas de 1921 a 1926, 1946 e 1947 e rodadas até 1962** (só a matriz de resultados, fora as fichas da "
+        "Wikipédia e a final de 1952); de 1927 a 1962 as datas vêm do 90minut, menos os jogos que ele não tem ou com outro "
+        "placar.",
         "- **Os jogos do grupo final de 1926:** nenhuma fonte traz (a Wikipédia polonesa só cita a vitória decisiva do "
         "Pogoń sobre a Polonia, 2-0, sem o mando); fica a tabela publicada.",
-        "- **Autores dos gols, cartões, público, estádio e árbitro:** nenhuma fonte em lote cobre a Polônia (sem ESPN; o "
-        "football-data não traz cartões da Polônia); só a ficha de cada jogo no ogol.",
+        "- **Autores dos gols, cartões, estádio e árbitro:** nenhuma fonte em lote cobre a Polônia (sem ESPN; o "
+        "football-data não traz cartões da Polônia); só a ficha de cada jogo no ogol. Público só onde o 90minut tem.",
+        "- **Artilheiros de 1932, 1934, 1950 e 1981/82 (POL1-006):** a RSSSF e a Wikipédia polonesa divergem em 1 gol; o "
+        "90minut não tem a lista de artilheiros dessas temporadas (página vazia); fica a RSSSF.",
         "- **Jogos de acesso e rebaixamento contra clubes da 2ª divisão:** ficam de fora.",
     ]
     RELATORIO.parent.mkdir(parents=True, exist_ok=True)

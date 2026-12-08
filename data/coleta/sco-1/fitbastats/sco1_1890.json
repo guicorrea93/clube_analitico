@@ -1,0 +1,1262 @@
+[
+{
+"clube": "Celtic",
+"data": "1891-05-12",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 18)",
+"adversario": "Abercorn",
+"resultado": "W",
+"placar": "2-0",
+"url": "https://www.fitbastats.com/celtic/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Celtic",
+"data": "1891-05-05",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 17)",
+"adversario": "Vale of Leven",
+"resultado": "W",
+"placar": "9-1",
+"url": "https://www.fitbastats.com/celtic/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Celtic",
+"data": "1891-05-02",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 16)",
+"adversario": "Rangers",
+"resultado": "W",
+"placar": "2-1",
+"url": "https://www.fitbastats.com/celtic/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Celtic",
+"data": "1891-04-29",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 15)",
+"adversario": "Cowlairs",
+"resultado": "W",
+"placar": "5-0",
+"url": "https://www.fitbastats.com/celtic/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Celtic",
+"data": "1891-04-25",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 14)",
+"adversario": "Third Lanark",
+"resultado": "D",
+"placar": "1-1",
+"url": "https://www.fitbastats.com/celtic/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Celtic",
+"data": "1891-04-11",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 13)",
+"adversario": "Dumbarton",
+"resultado": "W",
+"placar": "1-0",
+"url": "https://www.fitbastats.com/celtic/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Celtic",
+"data": "1891-04-04",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 12)",
+"adversario": "St Mirren",
+"resultado": "L",
+"placar": "0-1",
+"url": "https://www.fitbastats.com/celtic/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Celtic",
+"data": "1891-03-21",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 11)",
+"adversario": "Rangers",
+"resultado": "D",
+"placar": "2-2",
+"url": "https://www.fitbastats.com/celtic/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Celtic",
+"data": "1891-03-14",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 10)",
+"adversario": "Cowlairs",
+"resultado": "W",
+"placar": "2-0",
+"url": "https://www.fitbastats.com/celtic/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Celtic",
+"data": "1891-03-07",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 9)",
+"adversario": "Cambuslang",
+"resultado": "L",
+"placar": "1-3",
+"url": "https://www.fitbastats.com/celtic/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Celtic",
+"data": "1891-02-28",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 8)",
+"adversario": "Heart of Midlothian",
+"resultado": "W",
+"placar": "1-0",
+"url": "https://www.fitbastats.com/celtic/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Celtic",
+"data": "1891-02-21",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 7)",
+"adversario": "Dumbarton",
+"resultado": "D",
+"placar": "2-2",
+"url": "https://www.fitbastats.com/celtic/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Celtic",
+"data": "1891-02-07",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 6)",
+"adversario": "St Mirren",
+"resultado": "W",
+"placar": "3-2",
+"url": "https://www.fitbastats.com/celtic/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Celtic",
+"data": "1891-01-24",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 5)",
+"adversario": "Vale of Leven",
+"resultado": "L",
+"placar": "1-3",
+"url": "https://www.fitbastats.com/celtic/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Celtic",
+"data": "1890-10-25",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 4)",
+"adversario": "Abercorn",
+"resultado": "W",
+"placar": "5-1",
+"url": "https://www.fitbastats.com/celtic/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Celtic",
+"data": "1890-09-13",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 3)",
+"adversario": "Third Lanark",
+"resultado": "L",
+"placar": "1-2",
+"url": "https://www.fitbastats.com/celtic/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Celtic",
+"data": "1890-08-30",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 2)",
+"adversario": "Cambuslang",
+"resultado": "W",
+"placar": "5-2",
+"url": "https://www.fitbastats.com/celtic/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Celtic",
+"data": "1890-08-23",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 1)",
+"adversario": "Heart of Midlothian",
+"resultado": "W",
+"placar": "5-0\r\n\r\n\r\n\r\n\r\nThis website and its content is copyright of Bobby Sinnet & Thomas Jamieson - © Bobby Sinnet & Thomas Jamieson\r\n\r\n. All rights reserved.\r\nAny redistribution or reproduction of part or all of the contents in any form is prohibited other than the following:\r\n\tyou may print or download to a local hard disk extracts for your personal and non-commercial use only\r\n\tyou may copy the content to individual third parties for their personal use, but only if you acknowledge the website as the source of the material\r\nYou may not, except with our express written permission, distribute or commercially exploit the content. Nor may you transmit it or store it in any other website or other form of electronic retrieval system.\r\n\r\n\r\n\r\n\tContact Us |\r\n\tSite Enquiries",
+"url": "https://www.fitbastats.com/celtic/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Dumbarton",
+"data": "1891-05-02",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 18)",
+"adversario": "St Mirren",
+"resultado": "W",
+"placar": "4-2",
+"url": "https://www.fitbastats.com/dumbarton/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Dumbarton",
+"data": "1891-04-25",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 17)",
+"adversario": "Rangers",
+"resultado": "L",
+"placar": "2-4",
+"url": "https://www.fitbastats.com/dumbarton/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Dumbarton",
+"data": "1891-04-20",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 16)",
+"adversario": "Heart of Midlothian",
+"resultado": "W",
+"placar": "4-0",
+"url": "https://www.fitbastats.com/dumbarton/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Dumbarton",
+"data": "1891-04-11",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 15)",
+"adversario": "Celtic",
+"resultado": "L",
+"placar": "0-1",
+"url": "https://www.fitbastats.com/dumbarton/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Dumbarton",
+"data": "1891-03-28",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 14)",
+"adversario": "Third Lanark",
+"resultado": "W",
+"placar": "5-1",
+"url": "https://www.fitbastats.com/dumbarton/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Dumbarton",
+"data": "1891-03-21",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 13)",
+"adversario": "Cambuslang",
+"resultado": "D",
+"placar": "2-2",
+"url": "https://www.fitbastats.com/dumbarton/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Dumbarton",
+"data": "1891-03-07",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 12)",
+"adversario": "St Mirren",
+"resultado": "W",
+"placar": "5-1",
+"url": "https://www.fitbastats.com/dumbarton/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Dumbarton",
+"data": "1891-02-28",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 11)",
+"adversario": "Vale of Leven",
+"resultado": "W",
+"placar": "4-0",
+"url": "https://www.fitbastats.com/dumbarton/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Dumbarton",
+"data": "1891-02-21",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 10)",
+"adversario": "Celtic",
+"resultado": "D",
+"placar": "2-2",
+"url": "https://www.fitbastats.com/dumbarton/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Dumbarton",
+"data": "1891-01-24",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 9)",
+"adversario": "Cambuslang",
+"resultado": "W",
+"placar": "5-0",
+"url": "https://www.fitbastats.com/dumbarton/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Dumbarton",
+"data": "1890-12-27",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 8)",
+"adversario": "Abercorn",
+"resultado": "W",
+"placar": "2-1",
+"url": "https://www.fitbastats.com/dumbarton/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Dumbarton",
+"data": "1890-10-25",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 7)",
+"adversario": "Cowlairs",
+"resultado": "W",
+"placar": "6-1",
+"url": "https://www.fitbastats.com/dumbarton/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Dumbarton",
+"data": "1890-10-11",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 6)",
+"adversario": "Abercorn",
+"resultado": "W",
+"placar": "5-1",
+"url": "https://www.fitbastats.com/dumbarton/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Dumbarton",
+"data": "1890-10-04",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 5)",
+"adversario": "Vale of Leven",
+"resultado": "W",
+"placar": "3-1",
+"url": "https://www.fitbastats.com/dumbarton/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Dumbarton",
+"data": "1890-09-13",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 4)",
+"adversario": "Rangers",
+"resultado": "W",
+"placar": "5-1",
+"url": "https://www.fitbastats.com/dumbarton/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Dumbarton",
+"data": "1890-08-30",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 3)",
+"adversario": "Heart of Midlothian",
+"resultado": "W",
+"placar": "3-1",
+"url": "https://www.fitbastats.com/dumbarton/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Dumbarton",
+"data": "1890-08-23",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 2)",
+"adversario": "Third Lanark",
+"resultado": "W",
+"placar": "3-1",
+"url": "https://www.fitbastats.com/dumbarton/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Dumbarton",
+"data": "1890-08-16",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 1)",
+"adversario": "Cowlairs",
+"resultado": "D",
+"placar": "1-1\r\n\r\n\r\n\r\n\r\nThis website and its content is copyright of Bobby Sinnet & Thomas Jamieson - © Bobby Sinnet & Thomas Jamieson\r\n\r\n. All rights reserved.\r\nAny redistribution or reproduction of part or all of the contents in any form is prohibited other than the following:\r\n\tyou may print or download to a local hard disk extracts for your personal and non-commercial use only\r\n\tyou may copy the content to individual third parties for their personal use, but only if you acknowledge the website as the source of the material\r\nYou may not, except with our express written permission, distribute or commercially exploit the content. Nor may you transmit it or store it in any other website or other form of electronic retrieval system.\r\n\r\n\r\n\r\n\tContact Us |\r\n\tSite Enquiries",
+"url": "https://www.fitbastats.com/dumbarton/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Hearts",
+"data": "1891-05-09",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 18)",
+"adversario": "Vale of Leven",
+"resultado": "W",
+"placar": "4-2",
+"url": "https://www.fitbastats.com/hearts/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Hearts",
+"data": "1891-05-02",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 17)",
+"adversario": "Cambuslang",
+"resultado": "L",
+"placar": "0-2",
+"url": "https://www.fitbastats.com/hearts/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Hearts",
+"data": "1891-04-25",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 16)",
+"adversario": "Abercorn",
+"resultado": "L",
+"placar": "0-1",
+"url": "https://www.fitbastats.com/hearts/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Hearts",
+"data": "1891-04-20",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 15)",
+"adversario": "Dumbarton",
+"resultado": "L",
+"placar": "0-4",
+"url": "https://www.fitbastats.com/hearts/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Hearts",
+"data": "1891-04-18",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 14)",
+"adversario": "Third Lanark",
+"resultado": "L",
+"placar": "0-4",
+"url": "https://www.fitbastats.com/hearts/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Hearts",
+"data": "1891-04-11",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 13)",
+"adversario": "St Mirren",
+"resultado": "L",
+"placar": "2-3",
+"url": "https://www.fitbastats.com/hearts/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Hearts",
+"data": "1891-03-28",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 12)",
+"adversario": "Abercorn",
+"resultado": "D",
+"placar": "1-1",
+"url": "https://www.fitbastats.com/hearts/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Hearts",
+"data": "1891-03-21",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 11)",
+"adversario": "Third Lanark",
+"resultado": "W",
+"placar": "4-1",
+"url": "https://www.fitbastats.com/hearts/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Hearts",
+"data": "1891-03-07",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 10)",
+"adversario": "Cowlairs",
+"resultado": "W",
+"placar": "2-1",
+"url": "https://www.fitbastats.com/hearts/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Hearts",
+"data": "1891-02-28",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 9)",
+"adversario": "Celtic",
+"resultado": "L",
+"placar": "0-1",
+"url": "https://www.fitbastats.com/hearts/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Hearts",
+"data": "1891-02-21",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 8)",
+"adversario": "St Mirren",
+"resultado": "W",
+"placar": "1-0",
+"url": "https://www.fitbastats.com/hearts/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Hearts",
+"data": "1891-02-14",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 7)",
+"adversario": "Cambuslang",
+"resultado": "D",
+"placar": "2-2",
+"url": "https://www.fitbastats.com/hearts/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Hearts",
+"data": "1891-01-24",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 6)",
+"adversario": "Rangers",
+"resultado": "L",
+"placar": "0-1",
+"url": "https://www.fitbastats.com/hearts/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Hearts",
+"data": "1890-10-25",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 5)",
+"adversario": "Vale of Leven",
+"resultado": "W",
+"placar": "8-1",
+"url": "https://www.fitbastats.com/hearts/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Hearts",
+"data": "1890-09-13",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 4)",
+"adversario": "Cowlairs",
+"resultado": "W",
+"placar": "4-0",
+"url": "https://www.fitbastats.com/hearts/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Hearts",
+"data": "1890-08-30",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 3)",
+"adversario": "Dumbarton",
+"resultado": "L",
+"placar": "1-3",
+"url": "https://www.fitbastats.com/hearts/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Hearts",
+"data": "1890-08-23",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 2)",
+"adversario": "Celtic",
+"resultado": "L",
+"placar": "0-5",
+"url": "https://www.fitbastats.com/hearts/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Hearts",
+"data": "1890-08-16",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 1)",
+"adversario": "Rangers",
+"resultado": "L",
+"placar": "2-5\r\n\r\n\r\n\r\n\r\nThis website and its content is copyright of Bobby Sinnet & Thomas Jamieson - © Bobby Sinnet & Thomas Jamieson\r\n\r\n. All rights reserved.\r\nAny redistribution or reproduction of part or all of the contents in any form is prohibited other than the following:\r\n\tyou may print or download to a local hard disk extracts for your personal and non-commercial use only\r\n\tyou may copy the content to individual third parties for their personal use, but only if you acknowledge the website as the source of the material\r\nYou may not, except with our express written permission, distribute or commercially exploit the content. Nor may you transmit it or store it in any other website or other form of electronic retrieval system.\r\n\r\n\r\n\r\n\tContact Us |\r\n\tSite Enquiries",
+"url": "https://www.fitbastats.com/hearts/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Rangers",
+"data": "1891-05-09",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 18)",
+"adversario": "Third Lanark",
+"resultado": "W",
+"placar": "4-1",
+"url": "https://www.fitbastats.com/rangers/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Rangers",
+"data": "1891-05-02",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 17)",
+"adversario": "Celtic",
+"resultado": "L",
+"placar": "1-2",
+"url": "https://www.fitbastats.com/rangers/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Rangers",
+"data": "1891-04-25",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 16)",
+"adversario": "Dumbarton",
+"resultado": "W",
+"placar": "4-2",
+"url": "https://www.fitbastats.com/rangers/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Rangers",
+"data": "1891-04-04",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 15)",
+"adversario": "Vale of Leven",
+"resultado": "W",
+"placar": "4-0",
+"url": "https://www.fitbastats.com/rangers/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Rangers",
+"data": "1891-03-28",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 14)",
+"adversario": "Cowlairs",
+"resultado": "W",
+"placar": "2-0",
+"url": "https://www.fitbastats.com/rangers/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Rangers",
+"data": "1891-03-21",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 13)",
+"adversario": "Celtic",
+"resultado": "D",
+"placar": "2-2",
+"url": "https://www.fitbastats.com/rangers/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Rangers",
+"data": "1891-03-14",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 12)",
+"adversario": "Abercorn",
+"resultado": "W",
+"placar": "2-0",
+"url": "https://www.fitbastats.com/rangers/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Rangers",
+"data": "1891-03-07",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 11)",
+"adversario": "Third Lanark",
+"resultado": "W",
+"placar": "4-0",
+"url": "https://www.fitbastats.com/rangers/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Rangers",
+"data": "1891-02-28",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 10)",
+"adversario": "St Mirren",
+"resultado": "W",
+"placar": "7-3",
+"url": "https://www.fitbastats.com/rangers/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Rangers",
+"data": "1891-02-21",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 9)",
+"adversario": "Cambuslang",
+"resultado": "W",
+"placar": "2-1",
+"url": "https://www.fitbastats.com/rangers/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Rangers",
+"data": "1891-02-07",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 8)",
+"adversario": "Abercorn",
+"resultado": "D",
+"placar": "1-1",
+"url": "https://www.fitbastats.com/rangers/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Rangers",
+"data": "1891-01-24",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 7)",
+"adversario": "Heart of Midlothian",
+"resultado": "W",
+"placar": "1-0",
+"url": "https://www.fitbastats.com/rangers/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Rangers",
+"data": "1891-01-17",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 6)",
+"adversario": "Vale of Leven",
+"resultado": "W",
+"placar": "3-1",
+"url": "https://www.fitbastats.com/rangers/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Rangers",
+"data": "1890-10-18",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 5)",
+"adversario": "Cowlairs",
+"resultado": "D",
+"placar": "1-1",
+"url": "https://www.fitbastats.com/rangers/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Rangers",
+"data": "1890-10-04",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 4)",
+"adversario": "St Mirren",
+"resultado": "W",
+"placar": "8-2",
+"url": "https://www.fitbastats.com/rangers/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Rangers",
+"data": "1890-09-13",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 3)",
+"adversario": "Dumbarton",
+"resultado": "L",
+"placar": "1-5",
+"url": "https://www.fitbastats.com/rangers/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Rangers",
+"data": "1890-08-23",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 2)",
+"adversario": "Cambuslang",
+"resultado": "W",
+"placar": "6-2",
+"url": "https://www.fitbastats.com/rangers/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Rangers",
+"data": "1890-08-16",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 1)",
+"adversario": "Heart of Midlothian",
+"resultado": "W",
+"placar": "5-2\r\n\r\n\r\n\r\n\r\nThis website and its content is copyright of Bobby Sinnet & Thomas Jamieson - © Bobby Sinnet & Thomas Jamieson\r\n\r\n. All rights reserved.\r\nAny redistribution or reproduction of part or all of the contents in any form is prohibited other than the following:\r\n\tyou may print or download to a local hard disk extracts for your personal and non-commercial use only\r\n\tyou may copy the content to individual third parties for their personal use, but only if you acknowledge the website as the source of the material\r\nYou may not, except with our express written permission, distribute or commercially exploit the content. Nor may you transmit it or store it in any other website or other form of electronic retrieval system.\r\n\r\n\r\n\r\n\tContact Us |\r\n\tSite Enquiries",
+"url": "https://www.fitbastats.com/rangers/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "St Mirren",
+"data": "1891-05-02",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 18)",
+"adversario": "Dumbarton",
+"resultado": "L",
+"placar": "2-4",
+"url": "https://www.fitbastats.com/stmirren/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "St Mirren",
+"data": "1891-04-25",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 17)",
+"adversario": "Cowlairs",
+"resultado": "L",
+"placar": "2-4",
+"url": "https://www.fitbastats.com/stmirren/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "St Mirren",
+"data": "1891-04-11",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 16)",
+"adversario": "Heart of Midlothian",
+"resultado": "W",
+"placar": "3-2",
+"url": "https://www.fitbastats.com/stmirren/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "St Mirren",
+"data": "1891-04-04",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 15)",
+"adversario": "Celtic",
+"resultado": "W",
+"placar": "1-0",
+"url": "https://www.fitbastats.com/stmirren/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "St Mirren",
+"data": "1891-03-28",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 14)",
+"adversario": "Cambuslang",
+"resultado": "L",
+"placar": "2-3",
+"url": "https://www.fitbastats.com/stmirren/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "St Mirren",
+"data": "1891-03-21",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 13)",
+"adversario": "Vale of Leven",
+"resultado": "L",
+"placar": "2-5",
+"url": "https://www.fitbastats.com/stmirren/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "St Mirren",
+"data": "1891-03-14",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 12)",
+"adversario": "Third Lanark",
+"resultado": "W",
+"placar": "3-2",
+"url": "https://www.fitbastats.com/stmirren/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "St Mirren",
+"data": "1891-03-07",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 11)",
+"adversario": "Dumbarton",
+"resultado": "L",
+"placar": "1-5",
+"url": "https://www.fitbastats.com/stmirren/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "St Mirren",
+"data": "1891-02-28",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 10)",
+"adversario": "Rangers",
+"resultado": "L",
+"placar": "3-7",
+"url": "https://www.fitbastats.com/stmirren/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "St Mirren",
+"data": "1891-02-21",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 9)",
+"adversario": "Heart of Midlothian",
+"resultado": "L",
+"placar": "0-1",
+"url": "https://www.fitbastats.com/stmirren/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "St Mirren",
+"data": "1891-02-07",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 8)",
+"adversario": "Celtic",
+"resultado": "L",
+"placar": "2-3",
+"url": "https://www.fitbastats.com/stmirren/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "St Mirren",
+"data": "1891-01-24",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 7)",
+"adversario": "Abercorn",
+"resultado": "L",
+"placar": "1-5",
+"url": "https://www.fitbastats.com/stmirren/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "St Mirren",
+"data": "1890-10-25",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 6)",
+"adversario": "Third Lanark",
+"resultado": "L",
+"placar": "3-5",
+"url": "https://www.fitbastats.com/stmirren/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "St Mirren",
+"data": "1890-10-11",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 5)",
+"adversario": "Vale of Leven",
+"resultado": "D",
+"placar": "1-1",
+"url": "https://www.fitbastats.com/stmirren/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "St Mirren",
+"data": "1890-10-04",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 4)",
+"adversario": "Rangers",
+"resultado": "L",
+"placar": "2-8",
+"url": "https://www.fitbastats.com/stmirren/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "St Mirren",
+"data": "1890-09-20",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 3)",
+"adversario": "Abercorn",
+"resultado": "W",
+"placar": "4-2",
+"url": "https://www.fitbastats.com/stmirren/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "St Mirren",
+"data": "1890-09-13",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 2)",
+"adversario": "Cambuslang",
+"resultado": "L",
+"placar": "2-3",
+"url": "https://www.fitbastats.com/stmirren/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "St Mirren",
+"data": "1890-08-30",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 1)",
+"adversario": "Cowlairs",
+"resultado": "W",
+"placar": "5-2\r\n\r\n\r\n\r\n\r\nThis website and its content is copyright of Bobby Sinnet & Thomas Jamieson - © Bobby Sinnet & Thomas Jamieson\r\n\r\n. All rights reserved.\r\nAny redistribution or reproduction of part or all of the contents in any form is prohibited other than the following:\r\n\tyou may print or download to a local hard disk extracts for your personal and non-commercial use only\r\n\tyou may copy the content to individual third parties for their personal use, but only if you acknowledge the website as the source of the material\r\nYou may not, except with our express written permission, distribute or commercially exploit the content. Nor may you transmit it or store it in any other website or other form of electronic retrieval system.\r\n\r\n\r\n\r\n\tContact Us |\r\n\tSite Enquiries",
+"url": "https://www.fitbastats.com/stmirren/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Third Lanark",
+"data": "1891-05-09",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 18)",
+"adversario": "Rangers",
+"resultado": "L",
+"placar": "1-4",
+"url": "https://www.fitbastats.com/thirdlanark/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Third Lanark",
+"data": "1891-05-06",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 17)",
+"adversario": "Cowlairs",
+"resultado": "W",
+"placar": "3-0",
+"url": "https://www.fitbastats.com/thirdlanark/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Third Lanark",
+"data": "1891-05-02",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 16)",
+"adversario": "Vale of Leven",
+"resultado": "W",
+"placar": "2-1",
+"url": "https://www.fitbastats.com/thirdlanark/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Third Lanark",
+"data": "1891-04-28",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 15)",
+"adversario": "Abercorn",
+"resultado": "W",
+"placar": "2-1",
+"url": "https://www.fitbastats.com/thirdlanark/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Third Lanark",
+"data": "1891-04-25",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 14)",
+"adversario": "Celtic",
+"resultado": "D",
+"placar": "1-1",
+"url": "https://www.fitbastats.com/thirdlanark/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Third Lanark",
+"data": "1891-04-18",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 13)",
+"adversario": "Heart of Midlothian",
+"resultado": "W",
+"placar": "4-0",
+"url": "https://www.fitbastats.com/thirdlanark/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Third Lanark",
+"data": "1891-04-11",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 12)",
+"adversario": "Cowlairs",
+"resultado": "D",
+"placar": "2-2",
+"url": "https://www.fitbastats.com/thirdlanark/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Third Lanark",
+"data": "1891-04-04",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 11)",
+"adversario": "Cambuslang",
+"resultado": "L",
+"placar": "1-2",
+"url": "https://www.fitbastats.com/thirdlanark/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Third Lanark",
+"data": "1891-03-28",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 10)",
+"adversario": "Dumbarton",
+"resultado": "L",
+"placar": "1-5",
+"url": "https://www.fitbastats.com/thirdlanark/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Third Lanark",
+"data": "1891-03-21",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 9)",
+"adversario": "Heart of Midlothian",
+"resultado": "L",
+"placar": "1-4",
+"url": "https://www.fitbastats.com/thirdlanark/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Third Lanark",
+"data": "1891-03-14",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 8)",
+"adversario": "St Mirren",
+"resultado": "L",
+"placar": "2-3",
+"url": "https://www.fitbastats.com/thirdlanark/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Third Lanark",
+"data": "1891-03-07",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 7)",
+"adversario": "Rangers",
+"resultado": "L",
+"placar": "0-4",
+"url": "https://www.fitbastats.com/thirdlanark/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Third Lanark",
+"data": "1891-02-28",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 6)",
+"adversario": "Cambuslang",
+"resultado": "D",
+"placar": "2-2",
+"url": "https://www.fitbastats.com/thirdlanark/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Third Lanark",
+"data": "1891-02-21",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 5)",
+"adversario": "Vale of Leven",
+"resultado": "W",
+"placar": "4-1",
+"url": "https://www.fitbastats.com/thirdlanark/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Third Lanark",
+"data": "1890-10-25",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 4)",
+"adversario": "St Mirren",
+"resultado": "W",
+"placar": "5-3",
+"url": "https://www.fitbastats.com/thirdlanark/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Third Lanark",
+"data": "1890-10-04",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 3)",
+"adversario": "Abercorn",
+"resultado": "W",
+"placar": "4-2",
+"url": "https://www.fitbastats.com/thirdlanark/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Third Lanark",
+"data": "1890-09-13",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 2)",
+"adversario": "Celtic",
+"resultado": "W",
+"placar": "2-1",
+"url": "https://www.fitbastats.com/thirdlanark/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Third Lanark",
+"data": "1890-08-23",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 1)",
+"adversario": "Dumbarton",
+"resultado": "L",
+"placar": "1-3\r\n\r\n\r\n\r\n\r\nThis website and its content is copyright of Bobby Sinnet & Thomas Jamieson - © Bobby Sinnet & Thomas Jamieson\r\n\r\n. All rights reserved.\r\nAny redistribution or reproduction of part or all of the contents in any form is prohibited other than the following:\r\n\tyou may print or download to a local hard disk extracts for your personal and non-commercial use only\r\n\tyou may copy the content to individual third parties for their personal use, but only if you acknowledge the website as the source of the material\r\nYou may not, except with our express written permission, distribute or commercially exploit the content. Nor may you transmit it or store it in any other website or other form of electronic retrieval system.\r\n\r\n\r\n\r\n\tContact Us |\r\n\tSite Enquiries",
+"url": "https://www.fitbastats.com/thirdlanark/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Vale of Leven",
+"data": "1891-05-09",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 18)",
+"adversario": "Heart of Midlothian",
+"resultado": "L",
+"placar": "2-4",
+"url": "https://www.fitbastats.com/valeofleven/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Vale of Leven",
+"data": "1891-05-05",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 17)",
+"adversario": "Celtic",
+"resultado": "L",
+"placar": "1-9",
+"url": "https://www.fitbastats.com/valeofleven/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Vale of Leven",
+"data": "1891-05-02",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 16)",
+"adversario": "Third Lanark",
+"resultado": "L",
+"placar": "1-2",
+"url": "https://www.fitbastats.com/valeofleven/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Vale of Leven",
+"data": "1891-04-25",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 15)",
+"adversario": "Cambuslang",
+"resultado": "W",
+"placar": "2-1",
+"url": "https://www.fitbastats.com/valeofleven/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Vale of Leven",
+"data": "1891-04-04",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 14)",
+"adversario": "Rangers",
+"resultado": "L",
+"placar": "0-4",
+"url": "https://www.fitbastats.com/valeofleven/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Vale of Leven",
+"data": "1891-03-21",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 13)",
+"adversario": "St Mirren",
+"resultado": "W",
+"placar": "5-2",
+"url": "https://www.fitbastats.com/valeofleven/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Vale of Leven",
+"data": "1891-03-07",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 12)",
+"adversario": "Abercorn",
+"resultado": "L",
+"placar": "0-6",
+"url": "https://www.fitbastats.com/valeofleven/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Vale of Leven",
+"data": "1891-02-28",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 11)",
+"adversario": "Dumbarton",
+"resultado": "L",
+"placar": "0-4",
+"url": "https://www.fitbastats.com/valeofleven/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Vale of Leven",
+"data": "1891-02-21",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 10)",
+"adversario": "Third Lanark",
+"resultado": "L",
+"placar": "1-4",
+"url": "https://www.fitbastats.com/valeofleven/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Vale of Leven",
+"data": "1891-02-07",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 9)",
+"adversario": "Cowlairs",
+"resultado": "W",
+"placar": "2-1",
+"url": "https://www.fitbastats.com/valeofleven/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Vale of Leven",
+"data": "1891-01-24",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 8)",
+"adversario": "Celtic",
+"resultado": "W",
+"placar": "3-1",
+"url": "https://www.fitbastats.com/valeofleven/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Vale of Leven",
+"data": "1891-01-17",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 7)",
+"adversario": "Rangers",
+"resultado": "L",
+"placar": "1-3",
+"url": "https://www.fitbastats.com/valeofleven/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Vale of Leven",
+"data": "1890-10-25",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 6)",
+"adversario": "Heart of Midlothian",
+"resultado": "L",
+"placar": "1-8",
+"url": "https://www.fitbastats.com/valeofleven/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Vale of Leven",
+"data": "1890-10-11",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 5)",
+"adversario": "St Mirren",
+"resultado": "D",
+"placar": "1-1",
+"url": "https://www.fitbastats.com/valeofleven/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Vale of Leven",
+"data": "1890-10-04",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 4)",
+"adversario": "Dumbarton",
+"resultado": "L",
+"placar": "1-3",
+"url": "https://www.fitbastats.com/valeofleven/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Vale of Leven",
+"data": "1890-08-30",
+"local": "Home",
+"competicao": "Scottish League (Scottish Football League / 3)",
+"adversario": "Abercorn",
+"resultado": "W",
+"placar": "2-1",
+"url": "https://www.fitbastats.com/valeofleven/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Vale of Leven",
+"data": "1890-08-23",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 2)",
+"adversario": "Cowlairs",
+"resultado": "L",
+"placar": "2-3",
+"url": "https://www.fitbastats.com/valeofleven/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+},
+{
+"clube": "Vale of Leven",
+"data": "1890-08-16",
+"local": "Away",
+"competicao": "Scottish League (Scottish Football League / 1)",
+"adversario": "Cambuslang",
+"resultado": "L",
+"placar": "2-8\r\n\r\n\r\n\r\n\r\nThis website and its content is copyright of Bobby Sinnet & Thomas Jamieson - © Bobby Sinnet & Thomas Jamieson\r\n\r\n. All rights reserved.\r\nAny redistribution or reproduction of part or all of the contents in any form is prohibited other than the following:\r\n\tyou may print or download to a local hard disk extracts for your personal and non-commercial use only\r\n\tyou may copy the content to individual third parties for their personal use, but only if you acknowledge the website as the source of the material\r\nYou may not, except with our express written permission, distribute or commercially exploit the content. Nor may you transmit it or store it in any other website or other form of electronic retrieval system.\r\n\r\n\r\n\r\n\tContact Us |\r\n\tSite Enquiries",
+"url": "https://www.fitbastats.com/valeofleven/team_results_season.php?from=103&to=103&competition=0&venue=0&opposition=0&type=0"
+}
+]

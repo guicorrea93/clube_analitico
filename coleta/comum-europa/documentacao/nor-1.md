@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 80, de 1937/38 a 2025.
-- **Jogos:** 12368; **gols:** 38461; **gols com autor:** 14830 (39%); **cartões:** 11950; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
+- **Jogos:** 12368; **gols:** 38464; **gols com autor:** 14832 (39%); **cartões:** 11952; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
 - **Clubes:** 128; **artilheiros:** 77 temporadas com artilheiro (83 linhas, com empates).
 - **Classificação final:** 80 temporadas; **rodada a rodada:** 64 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1693 linhas, de 107 tabelas.
@@ -156,7 +156,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/nor-1/importar.py`; cada uma também aparece no relatório, na temporada.
 
-- nenhuma
+### Posições fixadas por decisão de tribunal (`ORDEM_FIXA`)
+
+- **1973:** [['Mjøndalen', 'Raufoss']] empatados em pontos e gols; o confronto direto (1-0 e 0-0) e o rsssf.no põem o Mjøndalen em 8º; a Wikipédia, o Raufoss
 
 ## 8. O que não deu para coletar
 

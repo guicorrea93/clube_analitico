@@ -65,7 +65,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-07-0020,Nordsjælland,Morten Karlsen,68,,amarelo,ESPN
 2006-07-0020,Esbjerg,Njugo Demba-Nyren,73,,amarelo,ESPN
 2006-07-0020,Esbjerg,Flittie Onstad,79,,amarelo,ESPN
-2006-07-0020,Esbjerg,Andreas Klarstrom,88,,amarelo,ESPN
+2006-07-0020,Esbjerg,Andreas Klarström,88,,amarelo,ESPN
 2006-07-0021,Randers,Baye Djiby Fall,46,,amarelo,ESPN
 2006-07-0021,Randers,R Hansen,60,,amarelo,ESPN
 2006-07-0021,Randers,R Hansen,77,,vermelho,ESPN
@@ -109,14 +109,14 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-07-0034,Nordsjælland,Allan Olesen,33,,amarelo,ESPN
 2006-07-0035,Silkeborg,Thomas Raun,16,,amarelo,ESPN
 2006-07-0035,AC Horsens,Kasper Klausen,59,,amarelo,ESPN
-2006-07-0035,Silkeborg,Hordur Sveinsson,71,,amarelo,ESPN
+2006-07-0035,Silkeborg,Hördur Sveinsson,71,,amarelo,ESPN
 2006-07-0035,Silkeborg,Peter Degn,88,,amarelo,ESPN
 2006-07-0036,AC Horsens,Per Gade,15,,amarelo,ESPN
 2006-07-0036,OB,Johan Absalonsen,21,,amarelo,ESPN
 2006-07-0036,OB,Anders Møller Christensen,33,,amarelo,ESPN
 2006-07-0037,AaB,Kasper Risgaard,43,,amarelo,ESPN
 2006-07-0037,AaB,Rade Prica,52,,amarelo,ESPN
-2006-07-0037,AaB,Mattias Lindstrom,70,,amarelo,ESPN
+2006-07-0037,AaB,Mattias Lindström,70,,amarelo,ESPN
 2006-07-0037,AaB,Jimmy Nielsen,80,,amarelo,ESPN
 2006-07-0038,Randers,Karsten Johansen,13,,amarelo,ESPN
 2006-07-0038,Esbjerg,Anders Nohr,25,,amarelo,ESPN
@@ -124,13 +124,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-07-0038,Randers,Karsten Johansen,78,,vermelho,ESPN
 2006-07-0038,Randers,Soren Pedersen,78,,amarelo,ESPN
 2006-07-0039,Viborg,Thomas Tengstedt,42,,amarelo,ESPN
-2006-07-0040,AaB,Mattias Lindstrom,15,,amarelo,ESPN
+2006-07-0040,AaB,Mattias Lindström,15,,amarelo,ESPN
 2006-07-0040,Brøndby,Hannes Sigurdsson,40,,amarelo,ESPN
 2006-07-0041,Copenhague,Michael Silberbauer,27,,amarelo,ESPN
 2006-07-0041,Copenhague,Michael Gravgaard,69,,amarelo,ESPN
 2006-07-0041,Copenhague,Lars Jacobsen,71,,amarelo,ESPN
 2006-07-0041,Esbjerg,Anders Nohr,77,,amarelo,ESPN
-2006-07-0041,Esbjerg,Andreas Klarstrom,90,,amarelo,ESPN
+2006-07-0041,Esbjerg,Andreas Klarström,90,,amarelo,ESPN
 2006-07-0042,AC Horsens,Steffen Algreen,7,,amarelo,ESPN
 2006-07-0042,AC Horsens,Allan Sogaard,13,,amarelo,ESPN
 2006-07-0042,Nordsjælland,Morten Karlsen,13,,vermelho,ESPN
@@ -160,9 +160,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-07-0051,Viborg,Thomas Poulsen,75,,amarelo,ESPN
 2006-07-0051,Viborg,Thomas Poulsen,80,,vermelho,ESPN
 2006-07-0052,AC Horsens,Rasmus Marvits,39,,amarelo,ESPN
-2006-07-0052,AaB,Rasmus Wurtz,47,,amarelo,ESPN
+2006-07-0052,AaB,Rasmus Würtz,47,,amarelo,ESPN
 2006-07-0052,AC Horsens,Rawez Lawan,54,,amarelo,ESPN
-2006-07-0052,AaB,Lucas de Deus Santos Caca,71,,amarelo,ESPN
+2006-07-0052,AaB,Lucas de Deus Santos Caca,71,,amarelo,ESPN
 2006-07-0052,AaB,Allan Olesen,74,,amarelo,ESPN
 2006-07-0052,AC Horsens,Allan Sogaard,75,,amarelo,ESPN
 2006-07-0052,AaB,Michael Jakobsen,79,,amarelo,ESPN
@@ -210,7 +210,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-07-0066,Brøndby,Mads Jorgensen,69,,amarelo,ESPN
 2006-07-0067,AaB,Danny Califf,43,,amarelo,ESPN
 2006-07-0067,AaB,Fredrik Winsnes,45,,amarelo,ESPN
-2006-07-0067,AaB,Mattias Lindstrom,57,,amarelo,ESPN
+2006-07-0067,AaB,Mattias Lindström,57,,amarelo,ESPN
 2006-07-0067,Esbjerg,Kristian Flittie Onstad,77,,amarelo,ESPN
 2006-07-0067,AaB,Jeppe Curth,85,,amarelo,ESPN
 2006-07-0068,Silkeborg,Peter Degn,43,,amarelo,ESPN
@@ -251,8 +251,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-07-0077,Vejle,Dario Mijatovic,74,,amarelo,ESPN
 2006-07-0077,Vejle,Bora Zivkovic,79,,amarelo,ESPN
 2006-07-0077,Nordsjælland,Morten Karlsen,80,,amarelo,ESPN
-2006-07-0079,AaB,Mattias Lindstrom,10,,amarelo,ESPN
-2006-07-0079,AaB,Rasmus Wurtz,13,,amarelo,ESPN
+2006-07-0079,AaB,Mattias Lindström,10,,amarelo,ESPN
+2006-07-0079,AaB,Rasmus Würtz,13,,amarelo,ESPN
 2006-07-0079,Brøndby,Martin Retov,59,,amarelo,ESPN
 2006-07-0079,AaB,Fredrik Winsnes,61,,amarelo,ESPN
 2006-07-0079,Brøndby,Thomas Rytter,61,,amarelo,ESPN
@@ -262,9 +262,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-07-0082,Randers,Ralf Pedersen,64,,amarelo,ESPN
 2006-07-0083,Viborg,John Alvbage,60,,amarelo,ESPN
 2006-07-0084,Esbjerg,Anders Nohr,55,,amarelo,ESPN
-2006-07-0084,Esbjerg,Andreas Klarstrom,72,,amarelo,ESPN
+2006-07-0084,Esbjerg,Andreas Klarström,72,,amarelo,ESPN
 2006-07-0085,AaB,Michael Jakobsen,9,,amarelo,ESPN
-2006-07-0085,AaB,Mattias Lindstrom,28,,amarelo,ESPN
+2006-07-0085,AaB,Mattias Lindström,28,,amarelo,ESPN
 2006-07-0085,Silkeborg,Bjarni Olafur Eiriksson,41,,amarelo,ESPN
 2006-07-0085,Silkeborg,Jesper Nielsen,70,,amarelo,ESPN
 2006-07-0086,Copenhague,Tobias Linderoth,43,,amarelo,ESPN
@@ -280,7 +280,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-07-0088,OB,Chris Sorensen,90,,amarelo,ESPN
 2006-07-0090,Nordsjælland,Jukka Santala,26,,amarelo,ESPN
 2006-07-0090,AaB,Jeppe Curth,58,,amarelo,ESPN
-2006-07-0090,AaB,Rasmus Wurtz,68,,amarelo,ESPN
+2006-07-0090,AaB,Rasmus Würtz,68,,amarelo,ESPN
 2006-07-0090,AaB,Rade Prica,86,,amarelo,ESPN
 2006-07-0091,Brøndby,Stefan Schmidt,3,,amarelo,ESPN
 2006-07-0091,Copenhague,Tobias Linderoth,69,,amarelo,ESPN
@@ -375,7 +375,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-07-0125,OB,Johan Absalonsen,75,,amarelo,ESPN
 2006-07-0126,Silkeborg,Simon Nagel,20,,amarelo,ESPN
 2006-07-0126,Randers,Ralf Pedersen,79,,amarelo,ESPN
-2006-07-0127,AaB,Rasmus Wurtz,34,,amarelo,ESPN
+2006-07-0127,AaB,Rasmus Würtz,34,,amarelo,ESPN
 2006-07-0127,AaB,Rade Prica,45,,amarelo,ESPN
 2006-07-0127,AaB,Allan Olesen,47,,amarelo,ESPN
 2006-07-0127,Midtjylland,Kristian Bak Nielsen,79,,amarelo,ESPN
@@ -485,7 +485,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-07-0162,Copenhague,William Kvist,67,,amarelo,ESPN
 2006-07-0163,AaB,Allan Olesen,16,,amarelo,ESPN
 2006-07-0163,Copenhague,Michael Gravgaard,29,,amarelo,ESPN
-2006-07-0163,AaB,Rasmus Wurtz,35,,amarelo,ESPN
+2006-07-0163,AaB,Rasmus Würtz,35,,amarelo,ESPN
 2006-07-0163,AaB,Martin Pedersen,47,,amarelo,ESPN
 2006-07-0163,AaB,Siyabonga Nomvethe,66,,amarelo,ESPN
 2006-07-0163,AaB,Patrick Kristensen,81,,amarelo,ESPN
@@ -496,7 +496,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-07-0164,OB,Morten Fevang,37,,amarelo,ESPN
 2006-07-0164,OB,Morten Fevang,37,,vermelho,ESPN
 2006-07-0165,Randers,Jonas Damborg,30,,amarelo,ESPN
-2006-07-0165,Esbjerg,Andreas Klarstrom,49,,amarelo,ESPN
+2006-07-0165,Esbjerg,Andreas Klarström,49,,amarelo,ESPN
 2006-07-0165,Esbjerg,Fernando Derveld,61,,amarelo,ESPN
 2006-07-0165,Esbjerg,Martin Vingard,75,,amarelo,ESPN
 2006-07-0165,Randers,de Silveira Trindade Fabinho,86,,amarelo,ESPN
@@ -517,7 +517,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-07-0169,Nordsjælland,Bajram Fetai,35,,amarelo,ESPN
 2006-07-0169,Nordsjælland,Allan Olesen,51,,amarelo,ESPN
 2006-07-0169,Nordsjælland,Stephan Petersen,58,,amarelo,ESPN
-2006-07-0169,AaB,Jon Roi Jacobsen,88,,amarelo,ESPN
+2006-07-0169,AaB,Jón Rói Jacobsen,88,,amarelo,ESPN
 2006-07-0169,AaB,Patrick Kristensen,92,,amarelo,ESPN
 2006-07-0170,Copenhague,Ailton Jose Almeida,10,,amarelo,ESPN
 2006-07-0170,Copenhague,Tobias Linderoth,39,,amarelo,ESPN
@@ -662,7 +662,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-08-0060,Viborg,Thomas Tengstedt,45,,amarelo,ESPN
 2007-08-0060,Viborg,Thomas Frandsen,56,,amarelo,ESPN
 2007-08-0061,Copenhague,Rasmus Wurtz,26,,amarelo,ESPN
-2007-08-0061,Copenhague,Marcus Allback,51,,amarelo,ESPN
+2007-08-0061,Copenhague,Marcus Allbäck,51,,amarelo,ESPN
 2007-08-0062,Viborg,George Popkhadze,21,,amarelo,ESPN
 2007-08-0062,Viborg,Steffan Hojer,34,,amarelo,ESPN
 2007-08-0062,Viborg,Thomas Tengstedt,71,,amarelo,ESPN
@@ -699,7 +699,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-08-0072,AGF,Michael Lumb,42,,amarelo,ESPN
 2007-08-0072,AaB,Tomas Enevoldsen,77,,amarelo,ESPN
 2007-08-0073,AaB,Rade Prica,36,,amarelo,ESPN
-2007-08-0073,Copenhague,Marcus Allback,45,,amarelo,ESPN
+2007-08-0073,Copenhague,Marcus Allbäck,45,,amarelo,ESPN
 2007-08-0073,Copenhague,Hjalte Bo Norregaard,73,,amarelo,ESPN
 2007-08-0073,AaB,Danny Califf,87,,amarelo,ESPN
 2007-08-0073,AaB,Rade Prica,90,,vermelho,ESPN
@@ -711,7 +711,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-08-0077,AC Horsens,Soren Friis,45,,amarelo,ESPN
 2007-08-0077,OB,Morten Bisgaard,73,,amarelo,ESPN
 2007-08-0077,AC Horsens,Niels Lodberg,85,,amarelo,ESPN
-2007-08-0078,Esbjerg,Andreas Klarstrom,23,,amarelo,ESPN
+2007-08-0078,Esbjerg,Andreas Klarström,23,,amarelo,ESPN
 2007-08-0078,Midtjylland,Christopher Poulsen,25,,amarelo,ESPN
 2007-08-0078,Midtjylland,Maros Klimpl,33,,amarelo,ESPN
 2007-08-0079,AGF,Kári Árnason,23,,amarelo,ESPN
@@ -812,12 +812,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-08-0107,Nordsjælland,Henrik Kildentoft,37,,amarelo,ESPN
 2007-08-0107,OB,Mads Timm,61,,amarelo,ESPN
 2007-08-0107,OB,Anders Møller Christensen,66,,amarelo,ESPN
-2007-08-0108,Esbjerg,Andreas Klarstrom,44,,amarelo,ESPN
+2007-08-0108,Esbjerg,Andreas Klarström,44,,amarelo,ESPN
 2007-08-0108,Esbjerg,Njugo Demba-Nyren,51,,amarelo,ESPN
 2007-08-0108,AC Horsens,Janus Drachmann,54,,amarelo,ESPN
 2007-08-0108,AC Horsens,Niels Lodberg,63,,amarelo,ESPN
 2007-08-0108,Esbjerg,Soren Rieks,86,,amarelo,ESPN
-2007-08-0108,Esbjerg,Andreas Klarstrom,89,,vermelho,ESPN
+2007-08-0108,Esbjerg,Andreas Klarström,89,,vermelho,ESPN
 2007-08-0108,Esbjerg,Kristian Flittie Onstad,90,,amarelo,ESPN
 2007-08-0109,OB,Hans Henrik Andreasen,45,,amarelo,ESPN
 2007-08-0109,AaB,Danny Califf,48,,amarelo,ESPN
@@ -885,7 +885,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-08-0127,AC Horsens,Henrik Hansen,68,,amarelo,ESPN
 2007-08-0127,AC Horsens,Kenneth Emil Petersen,83,,amarelo,ESPN
 2007-08-0128,Esbjerg,Thiago Pinto Borges,87,,amarelo,ESPN
-2007-08-0128,Esbjerg,Mickael Murcy,90,,amarelo,ESPN
+2007-08-0128,Esbjerg,Mickaël Murcy,90,,amarelo,ESPN
 2007-08-0128,Esbjerg,Emanuel Ukpai,90,,amarelo,ESPN
 2007-08-0129,AaB,Danny Califf,12,,amarelo,ESPN
 2007-08-0129,AaB,Anders Due,44,,amarelo,ESPN
@@ -907,7 +907,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-08-0133,Brøndby,Thomas Rasmussen,59,,amarelo,ESPN
 2007-08-0135,Copenhague,Hjalte Bo Norregaard,69,,amarelo,ESPN
 2007-08-0135,Midtjylland,Dennis Flinta,75,,amarelo,ESPN
-2007-08-0135,Copenhague,Marcus Allback,85,,amarelo,ESPN
+2007-08-0135,Copenhague,Marcus Allbäck,85,,amarelo,ESPN
 2007-08-0135,Midtjylland,Kolja Afriyie,88,,amarelo,ESPN
 2007-08-0135,Copenhague,Libor Sionko,90,,amarelo,ESPN
 2007-08-0136,Lyngby,Rasmus Marvits,15,,amarelo,ESPN
@@ -1253,7 +1253,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-09-0046,Midtjylland,Adigun Taofeek Salami,7,,amarelo,ESPN
 2008-09-0046,Randers,Tidiane Sane,37,,amarelo,ESPN
 2008-09-0046,Midtjylland,Christopher Poulsen,90,,amarelo,ESPN
-2008-09-0047,Esbjerg,Andreas Klarstrom,48,,amarelo,ESPN
+2008-09-0047,Esbjerg,Andreas Klarström,48,,amarelo,ESPN
 2008-09-0047,Esbjerg,Jeppe Mehl,65,,amarelo,ESPN
 2008-09-0047,Brøndby,Stefan Gislason,71,,amarelo,ESPN
 2008-09-0048,Nordsjælland,Johnny Lundberg,14,,amarelo,ESPN
@@ -1311,7 +1311,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-09-0065,Randers,Lee Nguyen,63,,amarelo,ESPN
 2008-09-0066,Esbjerg,Soren Rieks,45,,amarelo,ESPN
 2008-09-0067,AaB,Michael Jakobsen,5,,amarelo,ESPN
-2008-09-0067,AaB,Lucas de Deus Santos Caca,63,,amarelo,ESPN
+2008-09-0067,AaB,Lucas de Deus Santos Caca,63,,amarelo,ESPN
 2008-09-0067,OB,Hans Henrik Andreasen,67,,amarelo,ESPN
 2008-09-0067,AaB,Michael Jakobsen,85,,vermelho,ESPN
 2008-09-0067,OB,Anders Møller Christensen,90,,amarelo,ESPN
@@ -1402,8 +1402,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-09-0100,SønderjyskE,Ken Ilso Larsen,45,,amarelo,ESPN
 2008-09-0100,SønderjyskE,Michael Stryger,73,,amarelo,ESPN
 2008-09-0100,Midtjylland,Mikkel Thygesen,75,,amarelo,ESPN
-2008-09-0101,Esbjerg,Andreas Klarstrom,61,,amarelo,ESPN
-2008-09-0101,Esbjerg,Andreas Klarstrom,61,,vermelho,ESPN
+2008-09-0101,Esbjerg,Andreas Klarström,61,,amarelo,ESPN
+2008-09-0101,Esbjerg,Andreas Klarström,61,,vermelho,ESPN
 2008-09-0101,Vejle,Alex Norlund,70,,amarelo,ESPN
 2008-09-0101,Esbjerg,Soren Rieks,77,,amarelo,ESPN
 2008-09-0101,Esbjerg,Andrew Ornoch,86,,amarelo,ESPN
@@ -1434,7 +1434,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-09-0110,AC Horsens,Mads Rieper,36,,amarelo,ESPN
 2008-09-0110,AC Horsens,Besart Berisha,59,,amarelo,ESPN
 2008-09-0110,AC Horsens,Anders Nohr,77,,amarelo,ESPN
-2008-09-0112,Esbjerg,Andreas Klarstrom,54,,amarelo,ESPN
+2008-09-0112,Esbjerg,Andreas Klarström,54,,amarelo,ESPN
 2008-09-0112,SønderjyskE,Solvi Ottesen,56,,amarelo,ESPN
 2008-09-0112,Esbjerg,Samel Sabanovic,57,,amarelo,ESPN
 2008-09-0112,Esbjerg,Nikolaj Hogh,71,,amarelo,ESPN
@@ -1526,7 +1526,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-09-0135,AaB,Michael Beauchamp,58,,amarelo,ESPN
 2008-09-0135,AaB,Thomas Augustinussen,90,,amarelo,ESPN
 2008-09-0136,OB,Hans Henrik Andreasen,13,,amarelo,ESPN
-2008-09-0136,Esbjerg,Andreas Klarstrom,26,,amarelo,ESPN
+2008-09-0136,Esbjerg,Andreas Klarström,26,,amarelo,ESPN
 2008-09-0136,Esbjerg,Jesper Jorgensen,51,,amarelo,ESPN
 2008-09-0136,OB,Arkadiusz Onyszko,90,,amarelo,ESPN
 2008-09-0137,Nordsjælland,Jose Luis Junior,24,,amarelo,ESPN
@@ -1764,16 +1764,16 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0017,AGF,Peter Graulund,90,,amarelo,ESPN
 2009-10-0019,HB Køge,Morten Nielsen,45,,amarelo,ESPN
 2009-10-0019,AGF,Michael Lumb,71,,amarelo,ESPN
-2009-10-0020,AaB,Rasmus Wurtz,39,,amarelo,ESPN
+2009-10-0020,AaB,Rasmus Würtz,39,,amarelo,ESPN
 2009-10-0020,Brøndby,Anders Randrup,78,,amarelo,ESPN
 2009-10-0021,OB,Njugo Demba-Nyren,48,,amarelo,ESPN
 2009-10-0021,OB,Eric Djemba-Djemba,72,,amarelo,ESPN
-2009-10-0021,Esbjerg,Andreas Klarstrom,90,,amarelo,ESPN
+2009-10-0021,Esbjerg,Andreas Klarström,90,,amarelo,ESPN
 2009-10-0022,Midtjylland,Danny Olsen,37,,amarelo,ESPN
 2009-10-0022,Midtjylland,Gheorghe Mihai Florescu,67,,amarelo,ESPN
 2009-10-0023,SønderjyskE,Anders Egholm,9,,amarelo,ESPN
 2009-10-0024,SønderjyskE,Anders Egholm,31,,amarelo,ESPN
-2009-10-0024,AaB,Rasmus Wurtz,73,,amarelo,ESPN
+2009-10-0024,AaB,Rasmus Würtz,73,,amarelo,ESPN
 2009-10-0025,AGF,Dan Thomassen,6,,amarelo,ESPN
 2009-10-0025,AGF,Kasper Poulsen,18,,amarelo,ESPN
 2009-10-0025,AGF,Jakob Poulsen,45,,amarelo,ESPN
@@ -1837,7 +1837,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0048,Randers,Issah Ahmed,51,,amarelo,ESPN
 2009-10-0048,AaB,Anders Due,59,,amarelo,ESPN
 2009-10-0048,AaB,Thomas Gaardsoe,87,,amarelo,ESPN
-2009-10-0049,AaB,Rasmus Wurtz,37,,amarelo,ESPN
+2009-10-0049,AaB,Rasmus Würtz,37,,amarelo,ESPN
 2009-10-0049,Silkeborg,Frank Hansen,63,,amarelo,ESPN
 2009-10-0049,Silkeborg,Rajko Lekic,71,,amarelo,ESPN
 2009-10-0050,Randers,Robert Azumanyan,28,,amarelo,ESPN
@@ -1846,7 +1846,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0051,OB,A Haland,44,,amarelo,ESPN
 2009-10-0051,HB Køge,Emmanuel Ake,46,,amarelo,ESPN
 2009-10-0051,HB Køge,Fabio Trinidade Da Silveira,69,,amarelo,ESPN
-2009-10-0052,Esbjerg,Andreas Klarstrom,32,,amarelo,ESPN
+2009-10-0052,Esbjerg,Andreas Klarström,32,,amarelo,ESPN
 2009-10-0052,Nordsjælland,Soren Christensen,62,,amarelo,ESPN
 2009-10-0053,SønderjyskE,Jesper Kjaerulff,28,,amarelo,ESPN
 2009-10-0053,Brøndby,Duncan,63,,amarelo,ESPN
@@ -1865,7 +1865,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0059,Silkeborg,Christian Holst,61,,amarelo,ESPN
 2009-10-0059,Silkeborg,Jim Larsen,86,,amarelo,ESPN
 2009-10-0060,AGF,Jerry Lucena,9,,amarelo,ESPN
-2009-10-0060,Esbjerg,Andreas Klarstrom,28,,amarelo,ESPN
+2009-10-0060,Esbjerg,Andreas Klarström,28,,amarelo,ESPN
 2009-10-0060,AGF,Nando Rafael,42,,amarelo,ESPN
 2009-10-0060,AGF,Frederik Krabbe,44,,amarelo,ESPN
 2009-10-0060,AGF,Frederik Krabbe,47,,amarelo,ESPN
@@ -1903,7 +1903,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0068,AaB,Anders Due,40,,amarelo,ESPN
 2009-10-0068,Randers,Jose Luis Junior,74,,vermelho,ESPN
 2009-10-0068,AaB,Anders Due,74,,vermelho,ESPN
-2009-10-0068,AaB,Rasmus Wurtz,82,,amarelo,ESPN
+2009-10-0068,AaB,Rasmus Würtz,82,,amarelo,ESPN
 2009-10-0070,HB Køge,Soren Nielsen,44,,amarelo,ESPN
 2009-10-0070,HB Køge,Sebastian Andersen,72,,amarelo,ESPN
 2009-10-0070,Copenhague,Atiba Hutchinson,89,,amarelo,ESPN
@@ -1936,7 +1936,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0081,Brøndby,Peter Madsen,90,,amarelo,ESPN
 2009-10-0083,HB Køge,Sebastian Andersen,46,,amarelo,ESPN
 2009-10-0083,HB Køge,Lasse Kronborg,72,,amarelo,ESPN
-2009-10-0084,AaB,Rasmus Wurtz,44,,amarelo,ESPN
+2009-10-0084,AaB,Rasmus Würtz,44,,amarelo,ESPN
 2009-10-0084,AaB,Kenneth Emil Petersen,54,,amarelo,ESPN
 2009-10-0084,AaB,Patrick Kristensen,86,,amarelo,ESPN
 2009-10-0085,AGF,Nando Rafael,85,,amarelo,ESPN
@@ -1998,7 +1998,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0107,Silkeborg,Steven Lustu,63,,amarelo,ESPN
 2009-10-0108,AGF,Jackson Moller,17,,amarelo,ESPN
 2009-10-0108,AGF,Jerry Lucena,29,,amarelo,ESPN
-2009-10-0108,Esbjerg,Andreas Klarstrom,63,,amarelo,ESPN
+2009-10-0108,Esbjerg,Andreas Klarström,63,,amarelo,ESPN
 2009-10-0108,AGF,Jackson Moller,73,,vermelho,ESPN
 2009-10-0109,OB,Anders Møller Christensen,4,,amarelo,ESPN
 2009-10-0109,Midtjylland,Rilwan Hassan,66,,amarelo,ESPN
@@ -2095,7 +2095,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0151,AGF,Anders Kure,84,,amarelo,ESPN
 2009-10-0152,Midtjylland,Leon Jessen,6,,amarelo,ESPN
 2009-10-0152,Midtjylland,Baba Collins,22,,vermelho,ESPN
-2009-10-0152,Esbjerg,Andreas Klarstrom,37,,amarelo,ESPN
+2009-10-0152,Esbjerg,Andreas Klarström,37,,amarelo,ESPN
 2009-10-0153,Brøndby,Mike Jensen,34,,amarelo,ESPN
 2009-10-0153,Brøndby,Remco van der Schaaf,65,,amarelo,ESPN
 2009-10-0153,OB,Hans Henrik Andreasen,84,,amarelo,ESPN
@@ -2107,7 +2107,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-10-0156,HB Køge,Henrik Toft,63,,amarelo,ESPN
 2009-10-0156,HB Køge,Quincy Antipas,74,,amarelo,ESPN
 2009-10-0157,AaB,Karim Zaza,54,,amarelo,ESPN
-2009-10-0157,AaB,Rasmus Wurtz,57,,amarelo,ESPN
+2009-10-0157,AaB,Rasmus Würtz,57,,amarelo,ESPN
 2009-10-0157,OB,Johan Absalonsen,71,,amarelo,ESPN
 2009-10-0157,AaB,Henrik Dalsgaard,89,,amarelo,ESPN
 2009-10-0157,OB,Johan Absalonsen,90,,vermelho,ESPN
@@ -2238,7 +2238,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0012,OB,Roy Carroll,90,,amarelo,ESPN
 2010-11-0013,AaB,Lasse Nielsen,58,,amarelo,ESPN
 2010-11-0013,Copenhague,Claudemir,66,,amarelo,ESPN
-2010-11-0013,AaB,Rasmus Wurtz,90,,amarelo,ESPN
+2010-11-0013,AaB,Rasmus Würtz,90,,amarelo,ESPN
 2010-11-0015,Brøndby,Mike Jensen,77,,amarelo,ESPN
 2010-11-0016,Nordsjælland,Nicolai Stokholm,4,,amarelo,ESPN
 2010-11-0016,Nordsjælland,Nickie Nielsen,41,,amarelo,ESPN
@@ -2276,7 +2276,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0029,AC Horsens,Nabil Aslam,17,,amarelo,ESPN
 2010-11-0029,Silkeborg,Martin Ørnskov,84,,amarelo,ESPN
 2010-11-0030,Midtjylland,Martin Albrechtsen,20,,vermelho,ESPN
-2010-11-0030,AaB,Rasmus Wurtz,47,,amarelo,ESPN
+2010-11-0030,AaB,Rasmus Würtz,47,,amarelo,ESPN
 2010-11-0030,AaB,Patrick Kristensen,77,,amarelo,ESPN
 2010-11-0030,AaB,Patrick Kristensen,77,,vermelho,ESPN
 2010-11-0030,AaB,Karim Zaza,81,,amarelo,ESPN
@@ -2314,7 +2314,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0044,OB,Kalilou Mohamed Traoré,79,,vermelho,ESPN
 2010-11-0045,AaB,Daniel Christensen,81,,amarelo,ESPN
 2010-11-0045,AaB,Kjetil Waehler,81,,amarelo,ESPN
-2010-11-0045,AaB,Rasmus Wurtz,90,,amarelo,ESPN
+2010-11-0045,AaB,Rasmus Würtz,90,,amarelo,ESPN
 2010-11-0045,AC Horsens,Morten Rasmussen,90,,vermelho,ESPN
 2010-11-0046,SønderjyskE,Jarl Andre Storbaek,31,,amarelo,ESPN
 2010-11-0046,SønderjyskE,Ólafur Skúlason,33,,amarelo,ESPN
@@ -2526,7 +2526,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0127,AC Horsens,Morten Rasmussen,33,,amarelo,ESPN
 2010-11-0127,AC Horsens,Macena Gilberto,71,,amarelo,ESPN
 2010-11-0129,AaB,Chris Rolfe,17,,amarelo,ESPN
-2010-11-0129,AaB,Rasmus Wurtz,59,,amarelo,ESPN
+2010-11-0129,AaB,Rasmus Würtz,59,,amarelo,ESPN
 2010-11-0129,Lyngby,Rune Pedersen,86,,amarelo,ESPN
 2010-11-0130,Nordsjælland,Enoch Adu,36,,amarelo,ESPN
 2010-11-0130,Nordsjælland,Daniel Jensen,69,,amarelo,ESPN
@@ -2576,7 +2576,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0147,AaB,Kjetil Waehler,65,,amarelo,ESPN
 2010-11-0147,Brøndby,Paul Jatta,66,,amarelo,ESPN
 2010-11-0147,Brøndby,Mikael Per Benny Nilsson,82,,amarelo,ESPN
-2010-11-0147,AaB,Rasmus Wurtz,89,,amarelo,ESPN
+2010-11-0147,AaB,Rasmus Würtz,89,,amarelo,ESPN
 2010-11-0147,Brøndby,Jan Kristiansen,90,,amarelo,ESPN
 2010-11-0147,AaB,Rodrigues Kayke,90,,amarelo,ESPN
 2010-11-0149,Lyngby,Anders Christiansen,12,,amarelo,ESPN
@@ -2587,7 +2587,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0150,OB,Eric Djemba-Djemba,90,,vermelho,ESPN
 2010-11-0151,Randers,Anders Egholm,35,,amarelo,ESPN
 2010-11-0151,Randers,Mikkel Beckmann,38,,amarelo,ESPN
-2010-11-0151,AaB,Rasmus Wurtz,44,,amarelo,ESPN
+2010-11-0151,AaB,Rasmus Würtz,44,,amarelo,ESPN
 2010-11-0152,SønderjyskE,Andrei Sidorenkov,37,,amarelo,ESPN
 2010-11-0152,Silkeborg,Jesper Bech,65,,vermelho,ESPN
 2010-11-0152,Silkeborg,Martin Svensson,67,,amarelo,ESPN
@@ -2653,7 +2653,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0175,OB,Bashkim Kadrii,47,,amarelo,ESPN
 2010-11-0175,OB,Bernard Mendy,82,,amarelo,ESPN
 2010-11-0175,OB,Kalilou Mohamed Traoré,85,,amarelo,ESPN
-2010-11-0176,AaB,Rasmus Wurtz,36,,amarelo,ESPN
+2010-11-0176,AaB,Rasmus Würtz,36,,amarelo,ESPN
 2010-11-0176,Esbjerg,Jesper Heide Lange,67,,amarelo,ESPN
 2010-11-0176,AaB,Michael Lumb,76,,amarelo,ESPN
 2010-11-0177,Midtjylland,Kasper Hansen,11,,amarelo,ESPN
@@ -2678,7 +2678,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0187,SønderjyskE,Henrik Bodker,41,,amarelo,ESPN
 2010-11-0187,SønderjyskE,Mustafa Kucukovic,90,,amarelo,ESPN
 2010-11-0187,AaB,Lasse Nielsen,90,,amarelo,ESPN
-2010-11-0187,AaB,Rasmus Wurtz,90,,amarelo,ESPN
+2010-11-0187,AaB,Rasmus Würtz,90,,amarelo,ESPN
 2010-11-0187,SønderjyskE,Ólafur Skúlason,90,,vermelho,ESPN
 2010-11-0188,Nordsjælland,Andreas Bjelland,57,,amarelo,ESPN
 2010-11-0188,Nordsjælland,Tobias Mikkelsen,64,,amarelo,ESPN
@@ -2746,7 +2746,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-15-0145,Midtjylland,Duncan,90,4,amarelo,ESPN
 2014-15-0146,AaB,Patrick Kristensen,54,,amarelo,ESPN
 2014-15-0146,Vestsjælland,Eggert Jonsson,63,,amarelo,ESPN
-2014-15-0146,AaB,Kasper Risgard,63,,amarelo,ESPN
+2014-15-0146,AaB,Kasper Risgård,63,,amarelo,ESPN
 2014-15-0146,AaB,Fred Boersting,67,,amarelo,ESPN
 2014-15-0146,AaB,Kenneth Emil Petersen,87,,amarelo,ESPN
 2014-15-0146,Vestsjælland,Michael Lumb,88,,amarelo,ESPN
@@ -2786,7 +2786,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-15-0154,Copenhague,Stephan Andersen,89,,amarelo,ESPN
 2014-15-0154,Copenhague,Brandur Hendriksson Olsen,90,2,vermelho,ESPN
 2014-15-0155,SønderjyskE,Niels Lodberg,45,1,amarelo,ESPN
-2014-15-0155,AaB,Rasmus Wurtz,70,,amarelo,ESPN
+2014-15-0155,AaB,Rasmus Würtz,70,,amarelo,ESPN
 2014-15-0155,SønderjyskE,Adama Guira,75,,amarelo,ESPN
 2014-15-0155,SønderjyskE,Soren Muusmann,89,,amarelo,ESPN
 2014-15-0156,Hobro,Mikkel Beckmann,15,,amarelo,ESPN
@@ -2797,7 +2797,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-15-0159,Esbjerg,Casper Nielsen,10,,amarelo,ESPN
 2014-15-0159,Copenhague,Steve De Ridder,15,,amarelo,ESPN
 2014-15-0159,Copenhague,Per Nilsson,23,,amarelo,ESPN
-2014-15-0159,Esbjerg,Robin Soder,64,,amarelo,ESPN
+2014-15-0159,Esbjerg,Robin Söder,64,,amarelo,ESPN
 2014-15-0159,Esbjerg,Michael Jakobsen,75,,amarelo,ESPN
 2014-15-0159,Esbjerg,Magnus Lekven,82,,amarelo,ESPN
 2014-15-0160,Brøndby,Ferhan Hasani,69,,amarelo,ESPN
@@ -2832,7 +2832,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-15-0168,Copenhague,Younes Felfel,90,3,amarelo,ESPN
 2014-15-0169,OB,Ari Freyr Skulason,23,,amarelo,ESPN
 2014-15-0169,OB,Mikkel Desler,27,,amarelo,ESPN
-2014-15-0169,AaB,Rasmus Wurtz,55,,amarelo,ESPN
+2014-15-0169,AaB,Rasmus Würtz,55,,amarelo,ESPN
 2014-15-0170,Vestsjælland,Jean-Claude Bozga,90,,amarelo,ESPN
 2014-15-0171,Copenhague,Daniel Amartey,13,,amarelo,ESPN
 2014-15-0171,Midtjylland,Tim Sparv,20,,amarelo,ESPN
@@ -2918,7 +2918,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0004,Hobro,Mads Jessen,37,,amarelo,ESPN
 2015-16-0004,OB,Ari Freyr Skulason,42,,amarelo,ESPN
 2015-16-0004,Hobro,Martin Mikkelsen,90,,amarelo,ESPN
-2015-16-0005,AaB,Rasmus Wurtz,37,,amarelo,ESPN
+2015-16-0005,AaB,Rasmus Würtz,37,,amarelo,ESPN
 2015-16-0005,Esbjerg,Ryan Laursen,71,,amarelo,ESPN
 2015-16-0005,AaB,Jacob Blabjerg,76,,amarelo,ESPN
 2015-16-0005,Esbjerg,Magnus Lekven,78,,amarelo,ESPN
@@ -3038,9 +3038,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0037,Viborg,Jonas Kamper,40,,amarelo,ESPN
 2015-16-0037,SønderjyskE,Marin Skender,86,,amarelo,ESPN
 2015-16-0037,Viborg,Alhaji Gero,90,4,amarelo,ESPN
-2015-16-0038,AaB,Rasmus Wurtz,2,,amarelo,ESPN
+2015-16-0038,AaB,Rasmus Würtz,2,,amarelo,ESPN
 2015-16-0038,Randers,Mandla Masango,41,,amarelo,ESPN
-2015-16-0038,AaB,Kasper Risgard,45,1,amarelo,ESPN
+2015-16-0038,AaB,Kasper Risgård,45,1,amarelo,ESPN
 2015-16-0038,AaB,Jacob Blabjerg,88,,amarelo,ESPN
 2015-16-0039,Hobro,Mathias Sorenson,41,,amarelo,ESPN
 2015-16-0039,Midtjylland,Filip Novak,58,,amarelo,ESPN
@@ -3085,7 +3085,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0051,Brøndby,Jesper Juelsgard,60,,amarelo,ESPN
 2015-16-0051,Brøndby,Daniel Agger,74,,amarelo,ESPN
 2015-16-0051,AaB,Rasmus Jonsson,79,,amarelo,ESPN
-2015-16-0052,Hobro,Pal Alexander Kirkevold,21,,amarelo,ESPN
+2015-16-0052,Hobro,Pål Alexander Kirkevold,21,,amarelo,ESPN
 2015-16-0052,Hobro,Martin Mikkelsen,73,,amarelo,ESPN
 2015-16-0052,Hobro,Tidiane Sane,88,,amarelo,ESPN
 2015-16-0052,Hobro,Kasper Poulsen,90,3,amarelo,ESPN
@@ -3105,7 +3105,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0055,OB,R Falk Jensen,30,,amarelo,ESPN
 2015-16-0055,SønderjyskE,Janus Drachmann,34,,amarelo,ESPN
 2015-16-0056,Viborg,Lukas Lerager,17,,amarelo,ESPN
-2015-16-0056,AaB,Kasper Risgard,90,4,amarelo,ESPN
+2015-16-0056,AaB,Kasper Risgård,90,4,amarelo,ESPN
 2015-16-0057,Brøndby,Ronnie Schwartz,5,,amarelo,ESPN
 2015-16-0057,Copenhague,Kasper Kusk,69,,amarelo,ESPN
 2015-16-0058,Nordsjælland,da Silva Ramon,30,,amarelo,ESPN
@@ -3145,8 +3145,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0071,Brøndby,Magnus Eriksson,46,,amarelo,ESPN
 2015-16-0071,Brøndby,Daniel Agger,57,,amarelo,ESPN
 2015-16-0071,Brøndby,Riza Durmisi,90,,amarelo,ESPN
-2015-16-0072,AaB,Rasmus Wurtz,23,,amarelo,ESPN
-2015-16-0072,AaB,Kasper Risgard,60,,amarelo,ESPN
+2015-16-0072,AaB,Rasmus Würtz,23,,amarelo,ESPN
+2015-16-0072,AaB,Kasper Risgård,60,,amarelo,ESPN
 2015-16-0072,AaB,Nicolai Larsen,90,2,amarelo,ESPN
 2015-16-0073,Hobro,Jonas Damborg,11,,amarelo,ESPN
 2015-16-0073,AGF,Alexander Andersen,48,,amarelo,ESPN
@@ -3198,13 +3198,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0094,Copenhague,Mathias Jørgensen,67,,amarelo,ESPN
 2015-16-0094,Viborg,Jeppe Gronning,70,,amarelo,ESPN
 2015-16-0094,Viborg,Jeppe Curth,85,,amarelo,ESPN
-2015-16-0095,Hobro,Pal Alexander Kirkevold,65,,amarelo,ESPN
+2015-16-0095,Hobro,Pål Alexander Kirkevold,65,,amarelo,ESPN
 2015-16-0095,Hobro,Tidiane Sane,67,,vermelho,ESPN
 2015-16-0095,Hobro,Mayron George,81,,amarelo,ESPN
-2015-16-0096,AaB,Rasmus Wurtz,16,,amarelo,ESPN
+2015-16-0096,AaB,Rasmus Würtz,16,,amarelo,ESPN
 2015-16-0096,Randers,Jonas Borring,62,,amarelo,ESPN
 2015-16-0096,Randers,Mads Agesen,77,,amarelo,ESPN
-2015-16-0096,AaB,Kasper Risgard,88,,amarelo,ESPN
+2015-16-0096,AaB,Kasper Risgård,88,,amarelo,ESPN
 2015-16-0096,Randers,Mikael Ishak,90,3,amarelo,ESPN
 2015-16-0097,AGF,Jens Jonsson,54,,amarelo,ESPN
 2015-16-0097,Viborg,Serge Deble,90,,amarelo,ESPN
@@ -3238,9 +3238,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0106,Brøndby,Ronnie Schwartz,25,,amarelo,ESPN
 2015-16-0106,Nordsjælland,Martin Vingard,53,,amarelo,ESPN
 2015-16-0107,AaB,Kenneth Emil Petersen,18,,amarelo,ESPN
-2015-16-0107,AaB,Kasper Risgard,58,,amarelo,ESPN
+2015-16-0107,AaB,Kasper Risgård,58,,amarelo,ESPN
 2015-16-0107,Viborg,Babajide Ogunbiyi,64,,amarelo,ESPN
-2015-16-0107,AaB,Rasmus Wurtz,82,,amarelo,ESPN
+2015-16-0107,AaB,Rasmus Würtz,82,,amarelo,ESPN
 2015-16-0108,AGF,Josip Elez,31,,amarelo,ESPN
 2015-16-0108,AGF,Daniel A. Pedersen,71,,amarelo,ESPN
 2015-16-0108,OB,Ari Freyr Skulason,80,,amarelo,ESPN
@@ -3270,7 +3270,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0113,AaB,Kasper Pedersen,37,,amarelo,ESPN
 2015-16-0113,AaB,Kenneth Emil Petersen,41,,amarelo,ESPN
 2015-16-0113,Midtjylland,Kristoffer Olsson,51,,amarelo,ESPN
-2015-16-0113,AaB,Rasmus Wurtz,89,,amarelo,ESPN
+2015-16-0113,AaB,Rasmus Würtz,89,,amarelo,ESPN
 2015-16-0114,Midtjylland,Patrick Banggaard,33,,amarelo,ESPN
 2015-16-0114,Midtjylland,Paul Onuachu,43,,amarelo,ESPN
 2015-16-0114,Copenhague,William Kvist,52,,amarelo,ESPN
@@ -3307,14 +3307,14 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0122,Viborg,Mathias Wichmann,81,,amarelo,ESPN
 2015-16-0123,Brøndby,Teemu Pukki,88,,amarelo,ESPN
 2015-16-0123,Randers,Erik Marxen,90,3,amarelo,ESPN
-2015-16-0124,AaB,Rasmus Wurtz,31,,amarelo,ESPN
-2015-16-0124,AaB,Kasper Risgard,65,,amarelo,ESPN
+2015-16-0124,AaB,Rasmus Würtz,31,,amarelo,ESPN
+2015-16-0124,AaB,Kasper Risgård,65,,amarelo,ESPN
 2015-16-0124,Copenhague,Andreas Cornelius,77,,amarelo,ESPN
 2015-16-0126,Hobro,Mads Justesen,38,,amarelo,ESPN
 2015-16-0126,Midtjylland,Václav Kadlec,65,,amarelo,ESPN
 2015-16-0127,AGF,Elmar Bjarnason,45,1,amarelo,ESPN
-2015-16-0127,AaB,Kasper Risgard,80,,amarelo,ESPN
-2015-16-0128,Hobro,Pal Alexander Kirkevold,33,,amarelo,ESPN
+2015-16-0127,AaB,Kasper Risgård,80,,amarelo,ESPN
+2015-16-0128,Hobro,Pål Alexander Kirkevold,33,,amarelo,ESPN
 2015-16-0128,Hobro,Babajide Ogunbiyi,37,,amarelo,ESPN
 2015-16-0128,Hobro,Jung-Bin Park,75,,amarelo,ESPN
 2015-16-0129,Esbjerg,Lasse Rise,63,,amarelo,ESPN
@@ -3367,7 +3367,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0145,Hobro,Anders Holvad,57,,amarelo,ESPN
 2015-16-0146,Randers,Joel Allansson,73,,amarelo,ESPN
 2015-16-0146,AGF,Josip Elez,84,,amarelo,ESPN
-2015-16-0147,AaB,Rasmus Wurtz,35,,amarelo,ESPN
+2015-16-0147,AaB,Rasmus Würtz,35,,amarelo,ESPN
 2015-16-0147,SønderjyskE,Janus Drachmann,72,,amarelo,ESPN
 2015-16-0147,AaB,Tomas Enevoldsen,84,,amarelo,ESPN
 2015-16-0148,Brøndby,Riza Durmisi,39,,amarelo,ESPN
@@ -3381,7 +3381,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0149,OB,Azer Busuladzic,59,,amarelo,ESPN
 2015-16-0149,Viborg,Lukas Lerager,61,,amarelo,ESPN
 2015-16-0150,Esbjerg,Jeppe Brinch,35,,amarelo,ESPN
-2015-16-0150,Esbjerg,Robin Soder,88,,amarelo,ESPN
+2015-16-0150,Esbjerg,Robin Söder,88,,amarelo,ESPN
 2015-16-0151,OB,Izunna Uzochukwu,39,,amarelo,ESPN
 2015-16-0151,Midtjylland,Andre Romer,41,,amarelo,ESPN
 2015-16-0151,Midtjylland,Tim Sparv,57,,amarelo,ESPN
@@ -3514,7 +3514,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0183,AaB,Gilli Ròlantsson Sorensen,45,1,amarelo,ESPN
 2015-16-0183,Esbjerg,Daniel Stenderup,49,,amarelo,ESPN
 2015-16-0183,AaB,Kasper Pedersen,77,,amarelo,ESPN
-2015-16-0183,AaB,Kasper Risgard,85,,amarelo,ESPN
+2015-16-0183,AaB,Kasper Risgård,85,,amarelo,ESPN
 2015-16-0183,AaB,Lukas Spalvis,90,1,vermelho,ESPN
 2015-16-0183,Esbjerg,Emille Lyng,90,1,vermelho,ESPN
 2015-16-0184,Hobro,Michael Christensen,21,,amarelo,ESPN
@@ -3613,7 +3613,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-17-0012,Midtjylland,Patrick Banggaard,75,,amarelo,ESPN
 2016-17-0012,Nordsjælland,Ramón,90,1,amarelo,ESPN
 2016-17-0012,Nordsjælland,Collins Tanor,90,4,amarelo,ESPN
-2016-17-0013,AaB,Rasmus Wurtz,84,,amarelo,ESPN
+2016-17-0013,AaB,Rasmus Würtz,84,,amarelo,ESPN
 2016-17-0013,AaB,Sebastian Gronning,90,2,amarelo,ESPN
 2016-17-0014,Brøndby,Andrew Hjulsager,38,,amarelo,ESPN
 2016-17-0014,Silkeborg,Emil Lyng,75,,amarelo,ESPN
@@ -3693,14 +3693,14 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-17-0034,OB,Jeppe Tverskov,42,,amarelo,ESPN
 2016-17-0034,Nordsjælland,Christian Kohler,52,,amarelo,ESPN
 2016-17-0035,Esbjerg,Jeppe Andersen,67,,amarelo,ESPN
-2016-17-0035,AaB,Rasmus Wurtz,82,,amarelo,ESPN
+2016-17-0035,AaB,Rasmus Würtz,82,,amarelo,ESPN
 2016-17-0035,Esbjerg,Bjorn Paulsen,90,5,amarelo,ESPN
 2016-17-0036,Lyngby,Jeppe Brandrup,30,,amarelo,ESPN
 2016-17-0036,AC Horsens,Fredrik Möller,51,,amarelo,ESPN
 2016-17-0036,AC Horsens,Fredrik Möller,52,,amarelo,ESPN
 2016-17-0037,Randers,Jonas Bager,45,,amarelo,ESPN
 2016-17-0037,Nordsjælland,Ramón,67,,amarelo,ESPN
-2016-17-0038,AaB,Rasmus Wurtz,67,,amarelo,ESPN
+2016-17-0038,AaB,Rasmus Würtz,67,,amarelo,ESPN
 2016-17-0038,AaB,Casper Sloth,85,,amarelo,ESPN
 2016-17-0038,AaB,Sebastian Gronning,90,4,amarelo,ESPN
 2016-17-0039,AGF,Dzhamaldin Khodzhanyiazov,15,,vermelho,ESPN
@@ -3809,7 +3809,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-17-0067,Randers,Marvin Pourie,37,,amarelo,ESPN
 2016-17-0067,Copenhague,William Kvist,44,,amarelo,ESPN
 2016-17-0068,AaB,Joakim Maehle,44,,amarelo,ESPN
-2016-17-0068,AaB,Rasmus Wurtz,90,4,amarelo,ESPN
+2016-17-0068,AaB,Rasmus Würtz,90,4,amarelo,ESPN
 2016-17-0069,Brøndby,Christian Jakobsen,48,,amarelo,ESPN
 2016-17-0069,Lyngby,Alexander Munksgaard,57,,amarelo,ESPN
 2016-17-0069,Brøndby,Hjörtur Hermannsson,70,,amarelo,ESPN
@@ -3869,7 +3869,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-17-0081,SønderjyskE,Nicolai Madsen,86,,amarelo,ESPN
 2016-17-0081,SønderjyskE,Simon Kroon,87,,amarelo,ESPN
 2016-17-0081,AaB,Frederik Børsting,88,,amarelo,ESPN
-2016-17-0081,AaB,Rasmus Wurtz,90,,amarelo,ESPN
+2016-17-0081,AaB,Rasmus Würtz,90,,amarelo,ESPN
 2016-17-0081,AaB,Kasper Risgård,90,5,amarelo,ESPN
 2016-17-0082,Brøndby,Hany Mukhtar,40,,amarelo,ESPN
 2016-17-0082,Brøndby,Frederik Holst,43,,amarelo,ESPN
@@ -3898,7 +3898,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-17-0088,AaB,Joakim Maehle,64,,amarelo,ESPN
 2016-17-0088,Midtjylland,Kristian Riis,86,,amarelo,ESPN
 2016-17-0088,Midtjylland,Kristian Riis,87,,amarelo,ESPN
-2016-17-0088,AaB,Rasmus Wurtz,89,,amarelo,ESPN
+2016-17-0088,AaB,Rasmus Würtz,89,,amarelo,ESPN
 2016-17-0089,Brøndby,Kamil Wilczek,33,,amarelo,ESPN
 2016-17-0089,Brøndby,Hany Mukhtar,34,,amarelo,ESPN
 2016-17-0089,Brøndby,Benedikt Röcker,38,,amarelo,ESPN
@@ -4056,7 +4056,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-17-0129,AaB,Kasper Risgård,58,,amarelo,ESPN
 2016-17-0129,AaB,Magnus Christensen,61,,amarelo,ESPN
 2016-17-0129,SønderjyskE,Pierre Kanstrup,71,,amarelo,ESPN
-2016-17-0129,AaB,Rasmus Wurtz,81,,amarelo,ESPN
+2016-17-0129,AaB,Rasmus Würtz,81,,amarelo,ESPN
 2016-17-0129,AaB,Jakob Ahlmann,90,4,amarelo,ESPN
 2016-17-0129,AaB,Jakob Ahlmann,90,5,amarelo,ESPN
 2016-17-0130,Nordsjælland,Mathias Jensen,71,,amarelo,ESPN
@@ -4084,7 +4084,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-17-0138,Nordsjælland,Pascal Gregor,57,,amarelo,ESPN
 2016-17-0138,OB,Rasmus Festersen,71,,amarelo,ESPN
 2016-17-0138,OB,Jacob Barrett Laursen,72,,amarelo,ESPN
-2016-17-0139,AaB,Rasmus Wurtz,39,,amarelo,ESPN
+2016-17-0139,AaB,Rasmus Würtz,39,,amarelo,ESPN
 2016-17-0139,Lyngby,Philip Rasmussen,45,,amarelo,ESPN
 2016-17-0139,AaB,Frederik Børsting,79,,amarelo,ESPN
 2016-17-0140,SønderjyskE,Marc Dal Hende,54,,amarelo,ESPN
@@ -4168,7 +4168,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-17-0156,OB,Jens Jakob Thomasen,82,,amarelo,ESPN
 2016-17-0156,AC Horsens,Bubacarr Sanneh,90,3,amarelo,ESPN
 2016-17-0156,OB,Izunna Uzochukwu,90,3,amarelo,ESPN
-2016-17-0157,AaB,Rasmus Wurtz,31,,amarelo,ESPN
+2016-17-0157,AaB,Rasmus Würtz,31,,amarelo,ESPN
 2016-17-0157,AaB,Marco Meilinger,38,,amarelo,ESPN
 2016-17-0157,AaB,Jakub Sylvestr,88,,amarelo,ESPN
 2016-17-0158,Copenhague,Peter Ankersen,43,,amarelo,ESPN
@@ -4220,7 +4220,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-17-0167,Randers,Mads Fenger,81,,amarelo,ESPN
 2016-17-0167,Randers,Mads Fenger,82,,amarelo,ESPN
 2016-17-0167,Silkeborg,Ibrahim Moro,90,2,amarelo,ESPN
-2016-17-0168,AaB,Rasmus Wurtz,22,,amarelo,ESPN
+2016-17-0168,AaB,Rasmus Würtz,22,,amarelo,ESPN
 2016-17-0168,OB,Joan Simun Edmundsson,38,,amarelo,ESPN
 2016-17-0170,AGF,Martin Spelmann,34,,amarelo,ESPN
 2016-17-0170,Randers,Viktor Lundberg,40,,amarelo,ESPN
@@ -4340,7 +4340,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-17-0191,Randers,Mads Agesen,64,,amarelo,ESPN
 2016-17-0191,Randers,Andreas Bruhn,82,,amarelo,ESPN
 2016-17-0192,AaB,Magnus Christensen,28,,amarelo,ESPN
-2016-17-0192,AaB,Rasmus Wurtz,35,,amarelo,ESPN
+2016-17-0192,AaB,Rasmus Würtz,35,,amarelo,ESPN
 2016-17-0193,Nordsjælland,Mads Pedersen,41,,amarelo,ESPN
 2016-17-0193,Nordsjælland,Marcus Ingvartsen,53,,amarelo,ESPN
 2016-17-0193,Copenhague,William Kvist,90,1,amarelo,ESPN
@@ -4570,7 +4570,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-17-0236,Copenhague,Federico Santander,78,,amarelo,ESPN
 2016-17-0236,Copenhague,Andreas Cornelius,90,4,amarelo,ESPN
 2016-17-0237,Randers,Erik Marxen,15,,amarelo,ESPN
-2016-17-0237,AaB,Rasmus Wurtz,17,,amarelo,ESPN
+2016-17-0237,AaB,Rasmus Würtz,17,,amarelo,ESPN
 2016-17-0237,AaB,Jakob Ahlmann,76,,amarelo,ESPN
 2016-17-0238,Brøndby,Gregor Sikosek,4,,vermelho,ESPN
 2016-17-0238,Brøndby,Frederik Ronnow,25,,amarelo,ESPN
@@ -4651,7 +4651,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-18-0002,AaB,Magnus Christensen,32,,amarelo,ESPN
 2017-18-0002,Copenhague,William Kvist,44,,amarelo,ESPN
 2017-18-0002,AaB,Kasper Risgård,44,,amarelo,ESPN
-2017-18-0002,AaB,Rasmus Wurtz,77,,amarelo,ESPN
+2017-18-0002,AaB,Rasmus Würtz,77,,amarelo,ESPN
 2017-18-0002,Copenhague,Benjamin Verbic,90,1,amarelo,ESPN
 2017-18-0003,SønderjyskE,Troels Klöve,32,,amarelo,ESPN
 2017-18-0003,Randers,Joel Allansson,54,,amarelo,ESPN
@@ -4795,11 +4795,11 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-18-0034,Brøndby,Kamil Wilczek,81,,amarelo,ESPN
 2017-18-0034,Randers,Joni Kauko,85,,amarelo,ESPN
 2017-18-0034,Brøndby,Simon Tibbling,90,2,amarelo,ESPN
-2017-18-0035,Hobro,Pal Alexander Kirkevold,11,,amarelo,ESPN
-2017-18-0035,Hobro,Pal Alexander Kirkevold,12,,amarelo,ESPN
+2017-18-0035,Hobro,Pål Alexander Kirkevold,11,,amarelo,ESPN
+2017-18-0035,Hobro,Pål Alexander Kirkevold,12,,amarelo,ESPN
 2017-18-0035,Hobro,Sebastian Gronning,89,,amarelo,ESPN
 2017-18-0035,AaB,Kristoffer Pallesen,90,2,amarelo,ESPN
-2017-18-0036,AaB,Rasmus Wurtz,12,,amarelo,ESPN
+2017-18-0036,AaB,Rasmus Würtz,12,,amarelo,ESPN
 2017-18-0036,AaB,Jakob Ahlmann,44,,amarelo,ESPN
 2017-18-0036,AC Horsens,Tobias Arndal,85,,amarelo,ESPN
 2017-18-0037,Silkeborg,Casper Sloth,29,,amarelo,ESPN
@@ -5037,7 +5037,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-18-0088,Brøndby,Johan Larsson,78,,amarelo,ESPN
 2017-18-0088,Helsingør,Patrick Olsen,88,,amarelo,ESPN
 2017-18-0089,Nordsjælland,Magnus Andersen,8,,amarelo,ESPN
-2017-18-0089,Hobro,Pal Alexander Kirkevold,11,,amarelo,ESPN
+2017-18-0089,Hobro,Pål Alexander Kirkevold,11,,amarelo,ESPN
 2017-18-0089,Nordsjælland,Andreas Skovgaard,35,,amarelo,ESPN
 2017-18-0089,Hobro,Yaw Amankwah,46,,amarelo,ESPN
 2017-18-0089,Nordsjælland,Nikolai Baden Frederiksen,70,,amarelo,ESPN
@@ -5084,8 +5084,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-18-0097,Hobro,Edgar Babayan,70,,amarelo,ESPN
 2017-18-0097,Hobro,Mathias Haarup,79,,amarelo,ESPN
 2017-18-0097,Hobro,Danny Olsen,85,,amarelo,ESPN
-2017-18-0097,Hobro,Pal Alexander Kirkevold,88,,amarelo,ESPN
-2017-18-0097,Hobro,Pal Alexander Kirkevold,89,,amarelo,ESPN
+2017-18-0097,Hobro,Pål Alexander Kirkevold,88,,amarelo,ESPN
+2017-18-0097,Hobro,Pål Alexander Kirkevold,89,,amarelo,ESPN
 2017-18-0098,Randers,Vladimir Rodic,47,,amarelo,ESPN
 2017-18-0098,Randers,Perry Kitchen,59,,amarelo,ESPN
 2017-18-0098,Randers,Perry Kitchen,63,,amarelo,ESPN
@@ -5235,7 +5235,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-18-0134,Midtjylland,Jakob Poulsen,87,,amarelo,ESPN
 2017-18-0135,Randers,Nicolai Poulsen,19,,amarelo,ESPN
 2017-18-0135,Copenhague,Jan Gregus,79,,amarelo,ESPN
-2017-18-0136,AaB,Rasmus Wurtz,7,,amarelo,ESPN
+2017-18-0136,AaB,Rasmus Würtz,7,,amarelo,ESPN
 2017-18-0136,Silkeborg,Simon Jakobsen,44,,amarelo,ESPN
 2017-18-0136,Silkeborg,Simon Jakobsen,45,,amarelo,ESPN
 2017-18-0136,AaB,Kasper Pedersen,77,,amarelo,ESPN
@@ -5278,7 +5278,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-18-0145,Copenhague,Robin Olsen,45,2,amarelo,ESPN
 2017-18-0145,Copenhague,Peter Ankersen,87,,amarelo,ESPN
 2017-18-0146,Hobro,Vito Hammershoy-Mistrati,19,,amarelo,ESPN
-2017-18-0146,Hobro,Pal Alexander Kirkevold,23,,amarelo,ESPN
+2017-18-0146,Hobro,Pål Alexander Kirkevold,23,,amarelo,ESPN
 2017-18-0146,Randers,Mads Agesen,55,,amarelo,ESPN
 2017-18-0146,Hobro,Rasmus Minor,71,,amarelo,ESPN
 2017-18-0146,Hobro,Rasmus Minor,72,,amarelo,ESPN
@@ -5350,7 +5350,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-18-0161,SønderjyskE,Mads Hviksom,90,4,amarelo,ESPN
 2017-18-0162,Hobro,Edgar Babayan,40,,amarelo,ESPN
 2017-18-0162,Lyngby,Oliver Lund,53,,amarelo,ESPN
-2017-18-0162,Hobro,Pal Alexander Kirkevold,59,,amarelo,ESPN
+2017-18-0162,Hobro,Pål Alexander Kirkevold,59,,amarelo,ESPN
 2017-18-0163,Copenhague,Viktor Fischer,64,,amarelo,ESPN
 2017-18-0163,Copenhague,Peter Ankersen,87,,amarelo,ESPN
 2017-18-0164,OB,Andre Romer,57,,amarelo,ESPN
@@ -5401,7 +5401,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-18-0175,Helsingør,Daniel Jorgensen,77,,amarelo,ESPN
 2017-18-0175,Copenhague,Viktor Fischer,90,,amarelo,ESPN
 2017-18-0176,AGF,Dino Mikanovic,29,,amarelo,ESPN
-2017-18-0176,AaB,Rasmus Wurtz,43,,amarelo,ESPN
+2017-18-0176,AaB,Rasmus Würtz,43,,amarelo,ESPN
 2017-18-0176,AaB,Jakob Ahlmann,90,,amarelo,ESPN
 2017-18-0177,Hobro,Edgar Babayan,65,,amarelo,ESPN
 2017-18-0177,Hobro,Jonas Damborg,70,,amarelo,ESPN
@@ -5456,8 +5456,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-18-0188,OB,Jeppe Tverskov,53,,amarelo,ESPN
 2017-18-0189,Midtjylland,Kian Hansen,70,,amarelo,ESPN
 2017-18-0189,Midtjylland,Frank Onyeka,80,,amarelo,ESPN
-2017-18-0190,AaB,Rasmus Wurtz,27,,amarelo,ESPN
-2017-18-0190,AaB,Rasmus Wurtz,28,,amarelo,ESPN
+2017-18-0190,AaB,Rasmus Würtz,27,,amarelo,ESPN
+2017-18-0190,AaB,Rasmus Würtz,28,,amarelo,ESPN
 2017-18-0190,Nordsjælland,Viktor Tranberg,41,,amarelo,ESPN
 2017-18-0190,Nordsjælland,Ernest Asante,54,,amarelo,ESPN
 2017-18-0190,AaB,Jannik Pohl,58,,amarelo,ESPN
@@ -5596,7 +5596,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-18-0221,AaB,Frederik Børsting,90,1,amarelo,ESPN
 2017-18-0222,OB,Kenneth Emil Petersen,57,,amarelo,ESPN
 2017-18-0222,SønderjyskE,Jeppe Simonsen,62,,amarelo,ESPN
-2017-18-0223,Hobro,Pal Alexander Kirkevold,41,,amarelo,ESPN
+2017-18-0223,Hobro,Pål Alexander Kirkevold,41,,amarelo,ESPN
 2017-18-0223,Helsingør,Johannsen Mathias,43,,amarelo,ESPN
 2017-18-0224,Silkeborg,Davit Skhirtladze,21,,amarelo,ESPN
 2017-18-0224,Silkeborg,Davit Skhirtladze,22,,amarelo,ESPN
@@ -5640,9 +5640,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-18-0233,AaB,Magnus Christensen,76,,amarelo,ESPN
 2017-18-0233,Copenhague,Zeca,84,,amarelo,ESPN
 2017-18-0233,Copenhague,Nicolai Boilesen,90,5,amarelo,ESPN
-2017-18-0234,Hobro,Pal Alexander Kirkevold,20,,amarelo,ESPN
+2017-18-0234,Hobro,Pål Alexander Kirkevold,20,,amarelo,ESPN
 2017-18-0234,SønderjyskE,Marcus Holmgren Pedersen,20,,amarelo,ESPN
-2017-18-0234,Hobro,Pal Alexander Kirkevold,21,,amarelo,ESPN
+2017-18-0234,Hobro,Pål Alexander Kirkevold,21,,amarelo,ESPN
 2017-18-0234,SønderjyskE,Marcus Holmgren Pedersen,21,,amarelo,ESPN
 2017-18-0234,SønderjyskE,Marcel Romer,42,,amarelo,ESPN
 2017-18-0234,SønderjyskE,Marcel Romer,43,,amarelo,ESPN
@@ -6158,7 +6158,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-19-0111,OB,Jacob Barrett Laursen,90,,amarelo,ESPN
 2018-19-0112,Randers,Marvin Egho,36,,amarelo,ESPN
 2018-19-0112,Nordsjælland,Ulrik Jenssen,51,,amarelo,ESPN
-2018-19-0113,AaB,Rasmus Wurtz,49,,amarelo,ESPN
+2018-19-0113,AaB,Rasmus Würtz,49,,amarelo,ESPN
 2018-19-0113,Vejle,Melker Hallberg,54,,amarelo,ESPN
 2018-19-0113,Vejle,Vladis-Emmerson Illoi-Aiiet,61,,amarelo,ESPN
 2018-19-0113,Vejle,Jacob Schoop,63,,amarelo,ESPN
@@ -6241,7 +6241,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-19-0129,AaB,Jakob Ahlmann,39,,amarelo,ESPN
 2018-19-0129,AaB,Jores Okore,45,1,vermelho,ESPN
 2018-19-0129,AC Horsens,Sammy Skytte,86,,amarelo,ESPN
-2018-19-0129,AaB,Rasmus Wurtz,86,,amarelo,ESPN
+2018-19-0129,AaB,Rasmus Würtz,86,,amarelo,ESPN
 2018-19-0129,AC Horsens,Mathias Nielsen,87,,amarelo,ESPN
 2018-19-0129,AaB,Frederik Børsting,90,1,amarelo,ESPN
 2018-19-0129,AC Horsens,Lasse Kryger,90,3,amarelo,ESPN
@@ -6307,7 +6307,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-19-0145,AC Horsens,Kasper Junker,23,,amarelo,ESPN
 2018-19-0145,AC Horsens,Thomas Kortegaard,47,,amarelo,ESPN
 2018-19-0145,Hobro,Mathias Haarup,82,,amarelo,ESPN
-2018-19-0145,Hobro,Pal Alexander Kirkevold,90,1,amarelo,ESPN
+2018-19-0145,Hobro,Pål Alexander Kirkevold,90,1,amarelo,ESPN
 2018-19-0146,Brøndby,Lasse Vigen Christensen,58,,amarelo,ESPN
 2018-19-0146,Nordsjælland,Victor Nelsson,84,,amarelo,ESPN
 2018-19-0147,Vendsyssel,Francisco Júnior,38,,amarelo,ESPN
@@ -6525,7 +6525,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-19-0204,AaB,Wessam Abou Ali,58,,amarelo,ESPN
 2018-19-0204,Vendsyssel,Alhaji Kamara,65,,amarelo,ESPN
 2018-19-0204,Vendsyssel,Tiémoko Konaté,89,,amarelo,ESPN
-2018-19-0204,AaB,Rasmus Wurtz,90,1,amarelo,ESPN
+2018-19-0204,AaB,Rasmus Würtz,90,1,amarelo,ESPN
 2018-19-0205,Vejle,Mads Lauritsen,9,,amarelo,ESPN
 2018-19-0205,Vejle,Melker Hallberg,25,,amarelo,ESPN
 2018-19-0205,AC Horsens,Hallur Hansson,28,,amarelo,ESPN
@@ -6549,7 +6549,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-19-0209,Nordsjælland,Mads Pedersen,62,,amarelo,ESPN
 2018-19-0209,Nordsjælland,Victor Nelsson,75,,amarelo,ESPN
 2018-19-0209,Nordsjælland,Andreas Skov Olsen,88,,amarelo,ESPN
-2018-19-0210,Hobro,Pal Alexander Kirkevold,22,,amarelo,ESPN
+2018-19-0210,Hobro,Pål Alexander Kirkevold,22,,amarelo,ESPN
 2018-19-0210,Randers,Nicolai Poulsen,31,,amarelo,ESPN
 2018-19-0210,Hobro,Jesper Pedersen,33,,amarelo,ESPN
 2018-19-0211,AC Horsens,Oliver Drost,15,,amarelo,ESPN
@@ -6925,7 +6925,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-20-0060,Esbjerg,Rodolph Austin,18,,amarelo,ESPN
 2019-20-0060,Esbjerg,Pyry Soiri,32,,amarelo,ESPN
 2019-20-0060,Esbjerg,Rodolph Austin,64,,vermelho,ESPN
-2019-20-0061,Hobro,Pal Alexander Kirkevold,41,,amarelo,ESPN
+2019-20-0061,Hobro,Pål Alexander Kirkevold,41,,amarelo,ESPN
 2019-20-0061,Hobro,Christian Cappis,43,,amarelo,ESPN
 2019-20-0061,Hobro,Edgar Babayan,90,6,amarelo,ESPN
 2019-20-0062,Midtjylland,Sory Kaba,83,,amarelo,ESPN
@@ -7447,7 +7447,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-20-0190,AC Horsens,Bjarke Jacobsen,90,2,amarelo,ESPN
 2019-20-0191,Randers,Simon Piesinger,27,,amarelo,ESPN
 2019-20-0191,Randers,Emil Riis Jakobsen,36,,amarelo,ESPN
-2019-20-0191,Hobro,Pal Alexander Kirkevold,45,2,amarelo,ESPN
+2019-20-0191,Hobro,Pål Alexander Kirkevold,45,2,amarelo,ESPN
 2019-20-0191,Hobro,Simon Jakobsen,50,,vermelho,ESPN
 2019-20-0191,Hobro,Emmanuel Sabbi,74,,amarelo,ESPN
 2019-20-0191,Hobro,Mikkel Pedersen,76,,amarelo,ESPN

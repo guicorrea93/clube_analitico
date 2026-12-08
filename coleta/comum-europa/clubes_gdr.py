@@ -10,11 +10,15 @@ Identidade pela linhagem do clube (como na Wikipédia), através das mudanças d
 - VfB Leipzig: SC Lokomotive Leipzig, SC Leipzig (1963), 1. FC Lokomotive Leipzig (1966), VfB Leipzig desde 1991 (o
   mesmo clube do ger-1);
 - Chemie Leipzig: ZSG Industrie Leipzig, BSG Chemie Leipzig (1950-1954 e de novo em 1963), FC Sachsen Leipzig (1990);
+  o SC Lokomotive Leipzig de 1954-1963 fica no VfB Leipzig (D-64 g: como a Wikipédia en e a maioria das fontes; a
+  Wikipédia alemã diz que os jogadores do Chemie foram para o SC Lokomotive em 1954);
 - Hallescher FC: Union Halle, Turbine Halle, SC Chemie Halle(-Leuna), Hallescher FC Chemie;
 - Rot-Weiß Erfurt: KWU Erfurt, Turbine Erfurt, SC Turbine Erfurt;
 - Chemnitzer FC: Chemie Karl-Marx-Stadt, SC Motor Karl-Marx-Stadt, SC Karl-Marx-Stadt, FC Karl-Marx-Stadt;
 - Erzgebirge Aue: Wismut Aue (SC Wismut Karl-Marx-Stadt de 1954 a 1963, mas jogando em Aue);
-- FSV Zwickau: Horch Zwickau, Motor Zwickau, Sachsenring Zwickau;
+- FSV Zwickau: SG Planitz (campeã de 1948; o Planitzer SC do ger-1 é o mesmo clube, D-64 e), Horch Zwickau, Motor
+  Zwickau, Sachsenring Zwickau;
+- Dessau 05: Waggonbau Dessau e Motor Dessau (D-64 f; o SG Friedrichstadt fica à parte do Dresdner SC);
 - Carl Zeiss Jena: Motor Jena, SC Motor Jena; 1. FC Magdeburg: SC Aufbau Magdeburg;
 - Einheit Dresden: Rotation Dresden (SC Einheit Dresden em 1954); Rotation Leipzig fica separado (entrou no SC Leipzig em
   1963, fusão).
@@ -47,7 +51,7 @@ CLUBES: dict[str, tuple[str, str | None, str]] = {
     "Aktivist Brieske-Senftenberg": ("Aktivist Brieske-Senftenberg", "Senftenberg", "GER"),
     "Franz Mehring Marga": ("Franz Mehring Marga", "Senftenberg", "GER"),
     "Rotation Babelsberg": ("Rotation Babelsberg", "Potsdam", "GER"), "Lokomotive Stendal": ("Lokomotive Stendal", "Stendal", "GER"),
-    "Motor Dessau": ("Motor Dessau", "Dessau", "GER"), "Stahl Altenburg": ("Stahl Altenburg", "Altenburg", "GER"),
+    "Stahl Altenburg": ("Stahl Altenburg", "Altenburg", "GER"),
     "Fortschritt Meerane": ("Fortschritt Meerane", "Meerane", "GER"), "Motor Gera": ("Motor Gera", "Gera", "GER"),
     "Wismut Gera": ("Wismut Gera", "Gera", "GER"), "Motor Wismar": ("Motor Wismar", "Wismar", "GER"),
     "Vorwärts Schwerin": ("Vorwärts Schwerin", "Schwerin", "GER"), "Stahl Thale": ("Stahl Thale", "Thale", "GER"),
@@ -101,7 +105,7 @@ NOMES: dict[str, str] = {
     "Märkische Volksstimme Babelsberg": "Rotation Babelsberg", "Rotation Babelsberg": "Rotation Babelsberg",
     "Hans Wendler Stendal": "Lokomotive Stendal", "Eintracht Hans Wendler Stendal": "Lokomotive Stendal",
     "Lokomotive Stendal": "Lokomotive Stendal",
-    "Waggonbau Dessau": "Motor Dessau", "Motor Dessau": "Motor Dessau",
+    "Waggonbau Dessau": "Dessau 05", "Motor Dessau": "Dessau 05",   # D-64 f: o Dessau 05 do cadastro alemão
     "Altenburg": "Stahl Altenburg", "Stahl Altenburg": "Stahl Altenburg",
     "Einheit Meerane": "Fortschritt Meerane", "Fortschritt Meerane": "Fortschritt Meerane",
     "Gera Süd": "Motor Gera", "Motor Gera": "Motor Gera", "Wismut Gera": "Wismut Gera",

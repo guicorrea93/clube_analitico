@@ -290,7 +290,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-07-0091,Zürich,Blerim Džemaili,45,,amarelo,ESPN
 2006-07-0091,Grasshopper,Wesley Lopes,67,,amarelo,ESPN
 2006-07-0091,Grasshopper,Yassin Mikari,77,,amarelo,ESPN
-2006-07-0091,Zürich,Marco Schonbachler,84,,amarelo,ESPN
+2006-07-0091,Zürich,Marco Schönbächler,84,,amarelo,ESPN
 2006-07-0092,St. Gallen,Alex Tachie-Mensah,47,,amarelo,ESPN
 2006-07-0092,Aarau,Admir Bilibani,60,,amarelo,ESPN
 2006-07-0092,St. Gallen,Marc Zellweger,62,,amarelo,ESPN
@@ -973,7 +973,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-08-0120,Zürich,Florian Stahel,55,,amarelo,ESPN
 2007-08-0120,Young Boys,Xavier Hochstrasser,59,,amarelo,ESPN
 2007-08-0120,Young Boys,Mario Raimondi,69,,amarelo,ESPN
-2007-08-0120,Zürich,Marco Schonbachler,90,,amarelo,ESPN
+2007-08-0120,Zürich,Marco Schönbächler,90,,amarelo,ESPN
 2007-08-0121,Young Boys,Aron Liechti,25,,amarelo,ESPN
 2007-08-0123,Neuchâtel Xamax,Steven Lang,15,,amarelo,ESPN
 2007-08-0123,Thun,Franz Burgmeier,31,,amarelo,ESPN
@@ -1121,7 +1121,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-08-0157,Zürich,Adan Vergara,40,,amarelo,ESPN
 2007-08-0157,Zürich,Heinz Barmettler,47,,amarelo,ESPN
 2007-08-0157,Zürich,Hannu Tihinen,60,,amarelo,ESPN
-2007-08-0157,Zürich,Marco Schonbachler,84,,amarelo,ESPN
+2007-08-0157,Zürich,Marco Schönbächler,84,,amarelo,ESPN
 2007-08-0158,Sion,Jocelin Ahoueya,0,,amarelo,ESPN
 2007-08-0158,Neuchâtel Xamax,Thierno Bah,18,,amarelo,ESPN
 2007-08-0158,Sion,Carlos Manuel Goncalves Alonso Kali,57,,amarelo,ESPN
@@ -1696,7 +1696,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-09-0111,Sion,Serey Dié,75,,amarelo,ESPN
 2008-09-0112,Luzern,Roland Schwegler,31,,amarelo,ESPN
 2008-09-0112,Luzern,Claudio Lustenberger,46,,amarelo,ESPN
-2008-09-0112,Zürich,Marco Schonbachler,55,,amarelo,ESPN
+2008-09-0112,Zürich,Marco Schönbächler,55,,amarelo,ESPN
 2008-09-0112,Zürich,Heinz Barmettler,71,,amarelo,ESPN
 2008-09-0113,Vaduz,Michele Polverino,15,,amarelo,ESPN
 2008-09-0113,Vaduz,Stefan Iten,57,,amarelo,ESPN
@@ -2898,7 +2898,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0012,Sion,Andris Vanins,81,,vermelho,ESPN
 2010-11-0012,Zürich,Amine Chermiti,84,,amarelo,ESPN
 2010-11-0013,St. Gallen,Adrian Winter,49,,amarelo,ESPN
-2010-11-0014,Neuchâtel Xamax,Geoffrey Treand,25,,amarelo,ESPN
+2010-11-0014,Neuchâtel Xamax,Geoffrey Tréand,25,,amarelo,ESPN
 2010-11-0014,Neuchâtel Xamax,Stephane Besle,35,,amarelo,ESPN
 2010-11-0014,Luzern,Tomislav Puljic,40,,amarelo,ESPN
 2010-11-0014,Neuchâtel Xamax,Stephane Besle,54,,vermelho,ESPN
@@ -3400,7 +3400,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0120,Thun,Ifet Taljevic,47,,amarelo,ESPN
 2010-11-0120,Thun,Markus Neumayr,69,,amarelo,ESPN
 2010-11-0120,Neuchâtel Xamax,Abdulla Ismaeel,85,,amarelo,ESPN
-2010-11-0120,Neuchâtel Xamax,Geoffrey Treand,87,,amarelo,ESPN
+2010-11-0120,Neuchâtel Xamax,Geoffrey Tréand,87,,amarelo,ESPN
 2010-11-0120,Neuchâtel Xamax,Paito,89,,amarelo,ESPN
 2010-11-0121,Zürich,Amine Chermiti,41,,amarelo,ESPN
 2010-11-0121,Neuchâtel Xamax,Gilles Binya,46,,amarelo,ESPN
@@ -3597,7 +3597,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0163,Bellinzona,conti,83,,amarelo,ESPN
 2010-11-0164,Neuchâtel Xamax,Stephane Besle,63,,amarelo,ESPN
 2010-11-0165,Zürich,Mathieu Beda,13,,amarelo,ESPN
-2010-11-0165,Zürich,Marco Schonbachler,33,,amarelo,ESPN
+2010-11-0165,Zürich,Marco Schönbächler,33,,amarelo,ESPN
 2010-11-0165,Basel,Xherdan Shaqiri,52,,amarelo,ESPN
 2010-11-0165,Basel,Benjamin Huggel,79,,amarelo,ESPN
 2010-11-0165,Basel,Behrang Safari,84,,amarelo,ESPN
@@ -3661,7 +3661,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0178,Neuchâtel Xamax,Jean-Francois Bedenik,15,,amarelo,ESPN
 2010-11-0178,Sion,Jonas Elmer,39,,amarelo,ESPN
 2010-11-0178,Sion,Didier Crettenand,60,,amarelo,ESPN
-2010-11-0178,Neuchâtel Xamax,Geoffrey Treand,84,,amarelo,ESPN
+2010-11-0178,Neuchâtel Xamax,Geoffrey Tréand,84,,amarelo,ESPN
 2010-11-0179,St. Gallen,Michael Lang,42,,amarelo,ESPN
 2010-11-0179,Young Boys,Alain Nef,43,,amarelo,ESPN
 2010-11-0179,St. Gallen,Jose Goncalves,90,,amarelo,ESPN
@@ -3690,9 +3690,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-14-0045,St. Gallen,Kristian Nushi,58,,amarelo,ESPN
 2013-14-0109,Young Boys,Milan Vilotic,34,,amarelo,ESPN
 2013-14-0124,Sion,Michael Perrier,76,,vermelho,ESPN
-2014-15-0069,St. Gallen,Daniele Russo,11,,amarelo,ESPN
+2014-15-0070,St. Gallen,Daniele Russo,11,,amarelo,ESPN
 2014-15-0129,Thun,Berat Sadik,45,,amarelo,ESPN
-2014-15-0141,Zürich,Cedric Brunner,19,,amarelo,ESPN
+2014-15-0141,Zürich,Cédric Brunner,19,,amarelo,ESPN
 2014-15-0141,Zürich,Mike Kleiber,60,,amarelo,ESPN
 2014-15-0141,Zürich,Avi Reikan,82,,amarelo,ESPN
 2014-15-0141,Aarau,Luca Radice,88,,amarelo,ESPN
@@ -3714,7 +3714,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-15-0144,Young Boys,Yuya Kubo,20,,amarelo,ESPN
 2014-15-0144,Young Boys,Scott Sutter,42,,amarelo,ESPN
 2014-15-0144,Grasshopper,Matteo Fedele,44,,amarelo,ESPN
-2014-15-0144,Grasshopper,Benjamin Luthi,51,,amarelo,ESPN
+2014-15-0144,Grasshopper,Benjamin Lüthi,51,,amarelo,ESPN
 2014-15-0144,Young Boys,Raphaël Nuzzolo,63,,amarelo,ESPN
 2014-15-0145,St. Gallen,Everton Luiz,9,,amarelo,ESPN
 2014-15-0145,St. Gallen,Mickael Facchinetti,42,,amarelo,ESPN
@@ -3739,7 +3739,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-15-0147,Grasshopper,Krisztian Vadocz,25,,amarelo,ESPN
 2014-15-0147,Grasshopper,Amir Abrashi,37,,amarelo,ESPN
 2014-15-0147,Thun,Thomas Reinmann,58,,amarelo,ESPN
-2014-15-0147,Grasshopper,Benjamin Luthi,84,,amarelo,ESPN
+2014-15-0147,Grasshopper,Benjamin Lüthi,84,,amarelo,ESPN
 2014-15-0148,Vaduz,Philipp Muntwiler,34,,amarelo,ESPN
 2014-15-0148,Vaduz,Mario Sara,45,,amarelo,ESPN
 2014-15-0149,Aarau,Marco Thaler,69,,amarelo,ESPN
@@ -3762,7 +3762,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-15-0155,Zürich,Nico Elvedi,37,,amarelo,ESPN
 2014-15-0155,Young Boys,Florent Hadergjonaj,42,,amarelo,ESPN
 2014-15-0155,Young Boys,Renato Steffen,57,,amarelo,ESPN
-2014-15-0155,Zürich,Cedric Brunner,64,,amarelo,ESPN
+2014-15-0155,Zürich,Cédric Brunner,64,,amarelo,ESPN
 2014-15-0155,Young Boys,Sekou Sanogo,65,,amarelo,ESPN
 2014-15-0155,Young Boys,Guillaume Hoarau,90,4,amarelo,ESPN
 2014-15-0156,Grasshopper,Gregory Wüthrich,29,,amarelo,ESPN
@@ -3895,7 +3895,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0004,Lugano,Zoran Josipovic,76,,vermelho,ESPN
 2015-16-0004,Lugano,Orlando Urbano,77,,amarelo,ESPN
 2015-16-0004,Lugano,Jonathan Sabbatini,90,3,amarelo,ESPN
-2015-16-0005,Grasshopper,Benjamin Luthi,90,,amarelo,ESPN
+2015-16-0005,Grasshopper,Benjamin Lüthi,90,,amarelo,ESPN
 2015-16-0005,Grasshopper,Alexandre Barthe,11,,amarelo,ESPN
 2015-16-0005,Thun,Gianluca Frontino,39,,amarelo,ESPN
 2015-16-0005,Thun,Marco Bürki,41,,amarelo,ESPN
@@ -4082,7 +4082,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0040,Zürich,Ivan Kecojevic,22,,amarelo,ESPN
 2015-16-0040,Thun,Marco Bürki,38,,amarelo,ESPN
 2015-16-0040,Thun,Enrico Schirinzi,63,,amarelo,ESPN
-2015-16-0040,Zürich,Cedric Brunner,65,,amarelo,ESPN
+2015-16-0040,Zürich,Cédric Brunner,65,,amarelo,ESPN
 2015-16-0040,Thun,Thomas Reinmann,83,,amarelo,ESPN
 2015-16-0041,Zürich,Gilles Yapi Yapo,18,,amarelo,ESPN
 2015-16-0041,Lugano,Mattia Bottani,29,,amarelo,ESPN
@@ -4142,7 +4142,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0054,Young Boys,Denis Zakaria,12,,amarelo,ESPN
 2015-16-0054,Young Boys,Renato Steffen,45,3,amarelo,ESPN
 2015-16-0054,Young Boys,Florent Hadergjonaj,74,,amarelo,ESPN
-2015-16-0054,Grasshopper,Benjamin Luthi,74,,amarelo,ESPN
+2015-16-0054,Grasshopper,Benjamin Lüthi,74,,amarelo,ESPN
 2015-16-0054,Grasshopper,Alban Pnishi,79,,amarelo,ESPN
 2015-16-0054,Grasshopper,Nikola Gjorgjev,90,2,amarelo,ESPN
 2015-16-0055,Basel,Michael Lang,49,,amarelo,ESPN
@@ -4152,7 +4152,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0056,Luzern,Hekuran Kryeziu,14,,amarelo,ESPN
 2015-16-0056,Luzern,Marco Schneuwly,53,,amarelo,ESPN
 2015-16-0056,Grasshopper,Alban Pnishi,53,,amarelo,ESPN
-2015-16-0056,Grasshopper,Mergim Brahimi,90,5,amarelo,ESPN
+2015-16-0056,Grasshopper,Mërgim Brahimi,90,5,amarelo,ESPN
 2015-16-0056,Luzern,Claudio Lustenberger,90,5,amarelo,ESPN
 2015-16-0057,Young Boys,Gregory Wüthrich,3,,amarelo,ESPN
 2015-16-0057,Vaduz,Simone Grippo,50,,amarelo,ESPN
@@ -4164,14 +4164,14 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0059,Sion,Xavier Kouassi,28,,amarelo,ESPN
 2015-16-0059,Basel,Manuel Akanji,56,,amarelo,ESPN
 2015-16-0059,Basel,Mohamed Elneny,67,,amarelo,ESPN
-2015-16-0059,Basel,Shkelzen Gashi,79,,amarelo,ESPN
+2015-16-0059,Basel,Shkëlzen Gashi,79,,amarelo,ESPN
 2015-16-0059,Sion,Ebenezer Assifuah,90,1,amarelo,ESPN
 2015-16-0059,Basel,Tomás Vaclík,90,2,amarelo,ESPN
 2015-16-0060,Thun,Andreas Wittwer,20,,amarelo,ESPN
 2015-16-0060,Zürich,Amine Chermiti,37,,vermelho,ESPN
 2015-16-0060,Zürich,Cabral ,50,,amarelo,ESPN
 2015-16-0060,Thun,Sandro Wieser,58,,amarelo,ESPN
-2015-16-0060,Zürich,Cedric Brunner,79,,amarelo,ESPN
+2015-16-0060,Zürich,Cédric Brunner,79,,amarelo,ESPN
 2015-16-0060,Zürich,Leandro Di Gregorio,88,,amarelo,ESPN
 2015-16-0063,Basel,Breel Embolo,17,,amarelo,ESPN
 2015-16-0063,Young Boys,Gregory Wüthrich,26,,amarelo,ESPN
@@ -4185,7 +4185,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0064,Sion,Léo Lacroix,27,,amarelo,ESPN
 2015-16-0064,Sion,Birama Ndoye,45,3,amarelo,ESPN
 2015-16-0064,Grasshopper,Marko Basic,52,,vermelho,ESPN
-2015-16-0064,Grasshopper,Benjamin Luthi,63,,vermelho,ESPN
+2015-16-0064,Grasshopper,Benjamin Lüthi,63,,vermelho,ESPN
 2015-16-0064,Grasshopper,Alexandre Barthe,85,,amarelo,ESPN
 2015-16-0064,Sion,Veroljub Salatic,87,,amarelo,ESPN
 2015-16-0065,Thun,Dennis Hediger,70,,amarelo,ESPN
@@ -4201,7 +4201,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0072,Zürich,Mario Gavranovic,35,,amarelo,ESPN
 2015-16-0072,Vaduz,Albion Avdijaj,55,,amarelo,ESPN
 2015-16-0072,Vaduz,Nick Niederhausen,56,,amarelo,ESPN
-2015-16-0072,Zürich,Cedric Brunner,65,,amarelo,ESPN
+2015-16-0072,Zürich,Cédric Brunner,65,,amarelo,ESPN
 2015-16-0072,Zürich,Christian Schneuwly,70,,amarelo,ESPN
 2015-16-0072,Vaduz,Albion Avdijaj,74,,vermelho,ESPN
 2015-16-0072,Vaduz,Moreno Costanzo,83,,amarelo,ESPN
@@ -4331,7 +4331,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0097,Vaduz,Levent Gulen,85,,amarelo,ESPN
 2015-16-0098,Grasshopper,Marko Basic,26,,amarelo,ESPN
 2015-16-0098,Basel,Marc Janko,31,,vermelho,ESPN
-2015-16-0098,Grasshopper,Benjamin Luthi,34,,amarelo,ESPN
+2015-16-0098,Grasshopper,Benjamin Lüthi,34,,amarelo,ESPN
 2015-16-0098,Basel,Matías Delgado,70,,amarelo,ESPN
 2015-16-0099,Luzern,Kaja Rogulj,13,,amarelo,ESPN
 2015-16-0099,Zürich,Frietas Vinicius,30,,amarelo,ESPN
@@ -4366,7 +4366,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0106,Young Boys,Steve von Bergen,22,,amarelo,ESPN
 2015-16-0106,Young Boys,Gregory Wüthrich,44,,amarelo,ESPN
 2015-16-0106,Zürich,Alexander Kerzhakov,59,,amarelo,ESPN
-2015-16-0106,Zürich,Cedric Brunner,60,,amarelo,ESPN
+2015-16-0106,Zürich,Cédric Brunner,60,,amarelo,ESPN
 2015-16-0106,Young Boys,Guillaume Hoarau,75,,amarelo,ESPN
 2015-16-0106,Young Boys,Yuya Kubo,86,,amarelo,ESPN
 2015-16-0107,St. Gallen,Martin Angha,74,,amarelo,ESPN
@@ -4381,7 +4381,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0109,Grasshopper,Munas Dabbur,90,,amarelo,ESPN
 2015-16-0109,Vaduz,Dejan Janjatovic,90,,vermelho,ESPN
 2015-16-0109,Vaduz,Diego Ciccone,90,2,amarelo,ESPN
-2015-16-0110,Zürich,Cedric Brunner,45,1,amarelo,ESPN
+2015-16-0110,Zürich,Cédric Brunner,45,1,amarelo,ESPN
 2015-16-0110,Zürich,Ivan Kecojevic,90,1,amarelo,ESPN
 2015-16-0111,Vaduz,Joel Untersee,54,,amarelo,ESPN
 2015-16-0111,Sion,Leo de Oliveira Clemente Itaperuna,72,,amarelo,ESPN
@@ -4407,7 +4407,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0117,Zürich,Anto Grgic,25,,amarelo,ESPN
 2015-16-0117,Zürich,Gilles Yapi Yapo,26,,amarelo,ESPN
 2015-16-0117,Zürich,Anto Grgic,32,,vermelho,ESPN
-2015-16-0117,Grasshopper,Benjamin Luthi,64,,amarelo,ESPN
+2015-16-0117,Grasshopper,Benjamin Lüthi,64,,amarelo,ESPN
 2015-16-0117,Grasshopper,Jan Bamert,69,,amarelo,ESPN
 2015-16-0118,Sion,Veroljub Salatic,39,,amarelo,ESPN
 2015-16-0118,Young Boys,Florent Hadergjonaj,55,,amarelo,ESPN
@@ -4435,7 +4435,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0124,Luzern,Jerome Thiesson,37,,amarelo,ESPN
 2015-16-0124,Vaduz,Buhler Mario,86,,amarelo,ESPN
 2015-16-0124,Luzern,Michael Frey,87,,amarelo,ESPN
-2015-16-0125,Zürich,Sangone Sarr,82,,amarelo,ESPN
+2015-16-0125,Zürich,Sangoné Sarr,82,,amarelo,ESPN
 2015-16-0126,Basel,Marc Janko,71,,amarelo,ESPN
 2015-16-0126,Young Boys,Florent Hadergjonaj,87,,amarelo,ESPN
 2015-16-0127,Sion,Vilmos Vanczák,29,,amarelo,ESPN
@@ -4457,7 +4457,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0131,Basel,Marek Suchy,13,,amarelo,ESPN
 2015-16-0131,Zürich,Oliver Buff,60,,amarelo,ESPN
 2015-16-0131,Basel,Breel Embolo,65,,amarelo,ESPN
-2015-16-0131,Zürich,Cedric Brunner,73,,amarelo,ESPN
+2015-16-0131,Zürich,Cédric Brunner,73,,amarelo,ESPN
 2015-16-0131,Basel,Behrang Safari,76,,vermelho,ESPN
 2015-16-0131,Zürich,Alain Nef,82,,amarelo,ESPN
 2015-16-0131,Zürich,Philipp Koch,90,5,amarelo,ESPN
@@ -4482,7 +4482,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0137,Zürich,Philipp Koch,36,,amarelo,ESPN
 2015-16-0137,Luzern,Nicolas Haas,43,,amarelo,ESPN
 2015-16-0137,Zürich,Ivan Kecojevic,86,,amarelo,ESPN
-2015-16-0137,Zürich,Cedric Brunner,90,4,amarelo,ESPN
+2015-16-0137,Zürich,Cédric Brunner,90,4,amarelo,ESPN
 2015-16-0138,Lugano,Antoine Rey,16,,amarelo,ESPN
 2015-16-0138,Thun,Kevin Bigler,17,,amarelo,ESPN
 2015-16-0138,Thun,Marco Bürki,28,,amarelo,ESPN
@@ -4504,7 +4504,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0141,Zürich,Burim Kukeli,15,,amarelo,ESPN
 2015-16-0141,Grasshopper,Philippe Senderos,45,1,amarelo,ESPN
 2015-16-0141,Grasshopper,Munas Dabbur,52,,amarelo,ESPN
-2015-16-0141,Zürich,Sangone Sarr,54,,amarelo,ESPN
+2015-16-0141,Zürich,Sangoné Sarr,54,,amarelo,ESPN
 2015-16-0142,Basel,Marek Suchy,38,,amarelo,ESPN
 2015-16-0142,Lugano,Niko Datkovic,52,,amarelo,ESPN
 2015-16-0142,Lugano,Frederic Veseli,73,,amarelo,ESPN
@@ -4555,7 +4555,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0154,Vaduz,Franz Burgmeier,90,1,amarelo,ESPN
 2015-16-0154,St. Gallen,Alain Wiss,90,1,amarelo,ESPN
 2015-16-0155,Zürich,Oliver Buff,6,,amarelo,ESPN
-2015-16-0155,Zürich,Cedric Brunner,43,,amarelo,ESPN
+2015-16-0155,Zürich,Cédric Brunner,43,,amarelo,ESPN
 2015-16-0156,St. Gallen,Mario Mutsch,24,,amarelo,ESPN
 2015-16-0156,Thun,Dennis Hediger,24,,amarelo,ESPN
 2015-16-0156,Thun,Dennis Hediger,25,,vermelho,ESPN
@@ -4566,8 +4566,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0157,Zürich,Alain Nef,77,,amarelo,ESPN
 2015-16-0158,Grasshopper,Florian Kamberi,16,,amarelo,ESPN
 2015-16-0158,Lugano,Mario Piccinocchi,42,,amarelo,ESPN
-2015-16-0158,Grasshopper,Mergim Brahimi,45,,amarelo,ESPN
-2015-16-0158,Grasshopper,Benjamin Luthi,50,,amarelo,ESPN
+2015-16-0158,Grasshopper,Mërgim Brahimi,45,,amarelo,ESPN
+2015-16-0158,Grasshopper,Benjamin Lüthi,50,,amarelo,ESPN
 2015-16-0159,Sion,Reto Ziegler,13,,amarelo,ESPN
 2015-16-0159,Sion,Moussa Konaté,18,,amarelo,ESPN
 2015-16-0159,Sion,Carlos Alberto Carlitos,32,,amarelo,ESPN
@@ -5634,7 +5634,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-18-0050,Lugano,Bálint Vécsei,7,,amarelo,ESPN
 2017-18-0050,Lugano,David da Costa,33,,amarelo,ESPN
 2017-18-0050,Zürich,Kevin Ruegg,34,,amarelo,ESPN
-2017-18-0051,Young Boys,Jean-Pierre Nsame,19,,amarelo,ESPN
+2017-18-0051,Young Boys,Jean-Pierre Nsamé,19,,amarelo,ESPN
 2017-18-0051,Young Boys,Kevin Mbabu,31,,amarelo,ESPN
 2017-18-0051,Lausanne-Sport,Andrea Maccoppi,45,1,amarelo,ESPN
 2017-18-0051,Lausanne-Sport,Alexandre Pasche,80,,amarelo,ESPN
@@ -6083,7 +6083,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-18-0147,Lugano,Jonathan Sabbatini,88,,vermelho,ESPN
 2017-18-0148,Young Boys,Kasim Nuhu,22,,amarelo,ESPN
 2017-18-0148,Thun,Marvin Spielmann,31,,amarelo,ESPN
-2017-18-0148,Young Boys,Jean-Pierre Nsame,65,,amarelo,ESPN
+2017-18-0148,Young Boys,Jean-Pierre Nsamé,65,,amarelo,ESPN
 2017-18-0149,Zürich,Toni Domgjoni,23,,amarelo,ESPN
 2017-18-0149,St. Gallen,Silvan Hefti,58,,amarelo,ESPN
 2017-18-0150,Luzern,Simon Grether,33,,amarelo,ESPN
@@ -6179,7 +6179,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-18-0168,Thun,Robin Huser,90,5,amarelo,ESPN
 2017-18-0169,Basel,Valentin Stocker,31,,amarelo,ESPN
 2017-18-0169,Young Boys,Loris Benito,78,,amarelo,ESPN
-2017-18-0169,Young Boys,Jean-Pierre Nsame,84,,amarelo,ESPN
+2017-18-0169,Young Boys,Jean-Pierre Nsamé,84,,amarelo,ESPN
 2017-18-0170,Lausanne-Sport,Joel Geissmann,44,,amarelo,ESPN
 2017-18-0170,Lugano,Jetmir Krasniqi,79,,amarelo,ESPN
 2017-18-0170,Lausanne-Sport,Andi Zeqiri,81,,amarelo,ESPN
@@ -6413,7 +6413,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-19-0040,Zürich,Andreas Maxsø,74,,amarelo,ESPN
 2018-19-0041,Grasshopper,Jean-Pierre Rhyner,85,,amarelo,ESPN
 2018-19-0042,Young Boys,Sandro Lauper,34,,amarelo,ESPN
-2018-19-0042,Young Boys,Jean-Pierre Nsame,39,,amarelo,ESPN
+2018-19-0042,Young Boys,Jean-Pierre Nsamé,39,,amarelo,ESPN
 2018-19-0042,Thun,Stefan Glarner,54,,amarelo,ESPN
 2018-19-0042,Young Boys,Sekou Sanogo,81,,amarelo,ESPN
 2018-19-0043,Lugano,Miroslav Covilo,19,,amarelo,ESPN
@@ -6462,7 +6462,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-19-0052,Zürich,Hekuran Kryeziu,73,,amarelo,ESPN
 2018-19-0052,Young Boys,Sandro Lauper,86,,amarelo,ESPN
 2018-19-0052,Young Boys,Steve von Bergen,90,1,amarelo,ESPN
-2018-19-0052,Young Boys,Jean-Pierre Nsame,90,4,amarelo,ESPN
+2018-19-0052,Young Boys,Jean-Pierre Nsamé,90,4,amarelo,ESPN
 2018-19-0053,Basel,Fabian Frei,42,,amarelo,ESPN
 2018-19-0053,Neuchâtel Xamax,Charles-André Doudin,58,,amarelo,ESPN
 2018-19-0053,Neuchâtel Xamax,Janick Kamber,74,,amarelo,ESPN
@@ -6484,7 +6484,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-19-0056,Grasshopper,Aleksandar Cvetkovic,66,,amarelo,ESPN
 2018-19-0056,Grasshopper,Cédric Zesiger,82,,amarelo,ESPN
 2018-19-0057,Sion,Bastien Toma,71,,amarelo,ESPN
-2018-19-0057,Young Boys,Jean-Pierre Nsame,75,,amarelo,ESPN
+2018-19-0057,Young Boys,Jean-Pierre Nsamé,75,,amarelo,ESPN
 2018-19-0058,Thun,Marvin Spielmann,25,,amarelo,ESPN
 2018-19-0058,Lugano,Jonathan Sabbatini,47,,amarelo,ESPN
 2018-19-0058,Lugano,Fulvio Sulmoni,72,,amarelo,ESPN
@@ -6822,7 +6822,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-19-0123,Young Boys,Michel Aebischer,32,,amarelo,ESPN
 2018-19-0123,Basel,Noah Okafor,35,,amarelo,ESPN
 2018-19-0123,Basel,Marek Suchy,38,,amarelo,ESPN
-2018-19-0123,Young Boys,Jean-Pierre Nsame,50,,amarelo,ESPN
+2018-19-0123,Young Boys,Jean-Pierre Nsamé,50,,amarelo,ESPN
 2018-19-0123,Young Boys,Ali Mohamed,76,,amarelo,ESPN
 2018-19-0123,Basel,Silvan Widmer,83,,amarelo,ESPN
 2018-19-0124,Thun,Marvin Spielmann,22,,amarelo,ESPN
@@ -6915,7 +6915,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-19-0145,Zürich,Assan Ceesay,28,,amarelo,ESPN
 2018-19-0145,Young Boys,Moumi Ngamaleu,61,,amarelo,ESPN
 2018-19-0145,Zürich,Andreas Maxsø,72,,amarelo,ESPN
-2018-19-0145,Young Boys,Jean-Pierre Nsame,82,,amarelo,ESPN
+2018-19-0145,Young Boys,Jean-Pierre Nsamé,82,,amarelo,ESPN
 2018-19-0146,Lugano,Domen Crnigoj,58,,amarelo,ESPN
 2018-19-0146,Zürich,Andris Vanins,84,,amarelo,ESPN
 2018-19-0146,Lugano,Carlinhos,84,,amarelo,ESPN
@@ -6932,7 +6932,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-19-0149,St. Gallen,Jordi Quintillá,82,,amarelo,ESPN
 2018-19-0149,St. Gallen,Dereck Kutesa,90,3,amarelo,ESPN
 2018-19-0149,Luzern,Oliver Custodio,90,4,amarelo,ESPN
-2018-19-0150,Young Boys,Jean-Pierre Nsame,38,,amarelo,ESPN
+2018-19-0150,Young Boys,Jean-Pierre Nsamé,38,,amarelo,ESPN
 2018-19-0150,Neuchâtel Xamax,Igor Djuric,38,,amarelo,ESPN
 2018-19-0150,Neuchâtel Xamax,Kemal Ademi,73,,amarelo,ESPN
 2018-19-0151,Luzern,David Zibung,51,,amarelo,ESPN
@@ -7297,7 +7297,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-20-0050,Young Boys,Nicolas Bürgy,39,,amarelo,ESPN
 2019-20-0050,Zürich,Pa Modou Jagne,44,,amarelo,ESPN
 2019-20-0050,Young Boys,Saidy Janko,45,,amarelo,ESPN
-2019-20-0050,Young Boys,Jean-Pierre Nsame,58,,amarelo,ESPN
+2019-20-0050,Young Boys,Jean-Pierre Nsamé,58,,amarelo,ESPN
 2019-20-0051,Thun,Kenan Fatkic,53,,amarelo,ESPN
 2019-20-0051,Thun,Miguel Castroman,71,,amarelo,ESPN
 2019-20-0052,Neuchâtel Xamax,Arbenit Xhemajli,36,,amarelo,ESPN
@@ -7372,7 +7372,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-20-0064,Lugano,Fabio Daprelá,90,4,amarelo,ESPN
 2019-20-0065,Servette,Gaël Ondoua,32,,amarelo,ESPN
 2019-20-0065,Young Boys,Gianluca Gaudino,35,,amarelo,ESPN
-2019-20-0065,Young Boys,Jean-Pierre Nsame,45,1,amarelo,ESPN
+2019-20-0065,Young Boys,Jean-Pierre Nsamé,45,1,amarelo,ESPN
 2019-20-0065,Servette,Thimoté Cognat,70,,amarelo,ESPN
 2019-20-0065,Young Boys,Cédric Zesiger,70,,amarelo,ESPN
 2019-20-0065,Servette,Ricardo Azevedo,81,,amarelo,ESPN
@@ -7412,7 +7412,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-20-0072,Luzern,Stefan Knezevic,68,,amarelo,ESPN
 2019-20-0072,Luzern,Silvan Sidler,90,3,amarelo,ESPN
 2019-20-0073,Young Boys,Cédric Zesiger,8,,amarelo,ESPN
-2019-20-0073,Young Boys,Jean-Pierre Nsame,54,,amarelo,ESPN
+2019-20-0073,Young Boys,Jean-Pierre Nsamé,54,,amarelo,ESPN
 2019-20-0073,Young Boys,Fabian Lustenberger,88,,amarelo,ESPN
 2019-20-0074,Neuchâtel Xamax,Arbenit Xhemajli,24,,amarelo,ESPN
 2019-20-0074,Neuchâtel Xamax,Andre Luis,36,,amarelo,ESPN
@@ -7563,7 +7563,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-20-0100,Sion,Anto Grgic,90,2,amarelo,ESPN
 2019-20-0100,Sion,Xavier Kouassi,90,7,vermelho,ESPN
 2019-20-0101,Sion,Bastien Toma,31,,amarelo,ESPN
-2019-20-0101,Young Boys,Jean-Pierre Nsame,31,,amarelo,ESPN
+2019-20-0101,Young Boys,Jean-Pierre Nsamé,31,,amarelo,ESPN
 2019-20-0101,Young Boys,Christopher Martins Pereira,41,,amarelo,ESPN
 2019-20-0101,Sion,Mickael Facchinetti,76,,amarelo,ESPN
 2019-20-0101,Young Boys,Moumi Ngamaleu,77,,amarelo,ESPN
@@ -7721,7 +7721,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-20-0131,Servette,Gaël Ondoua,24,,amarelo,ESPN
 2019-20-0131,Young Boys,Vincent Sierro,43,,amarelo,ESPN
 2019-20-0131,Young Boys,Jordan Lotomba,62,,amarelo,ESPN
-2019-20-0131,Young Boys,Jean-Pierre Nsame,71,,vermelho,ESPN
+2019-20-0131,Young Boys,Jean-Pierre Nsamé,71,,vermelho,ESPN
 2019-20-0131,Servette,Jeremy Frick,86,,vermelho,ESPN
 2019-20-0132,Basel,Omar Alderete,26,,amarelo,ESPN
 2019-20-0132,Lugano,Sandi Lovric,44,,amarelo,ESPN
@@ -7894,7 +7894,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-20-0164,Young Boys,Michel Aebischer,50,,amarelo,ESPN
 2019-20-0164,Neuchâtel Xamax,Raphaël Nuzzolo,59,,amarelo,ESPN
 2019-20-0164,Neuchâtel Xamax,Arbenit Xhemajli,71,,amarelo,ESPN
-2019-20-0164,Young Boys,Jean-Pierre Nsame,77,,amarelo,ESPN
+2019-20-0164,Young Boys,Jean-Pierre Nsamé,77,,amarelo,ESPN
 2019-20-0164,Young Boys,Christian Fassnacht,79,,amarelo,ESPN
 2019-20-0164,Young Boys,Jordan Lotomba,90,2,amarelo,ESPN
 2019-20-0165,Thun,Nikki Havenaar,22,,amarelo,ESPN
@@ -8088,7 +8088,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0022,Luzern,Àlex Carbonell,33,,amarelo,ESPN
 2020-21-0022,Luzern,Varol Salman Tasar,45,1,amarelo,ESPN
 2020-21-0022,Young Boys,Ali Mohamed,60,,amarelo,ESPN
-2020-21-0022,Young Boys,Jean-Pierre Nsame,85,,amarelo,ESPN
+2020-21-0022,Young Boys,Jean-Pierre Nsamé,85,,amarelo,ESPN
 2020-21-0023,Basel,Arthur Cabral,19,,amarelo,ESPN
 2020-21-0023,St. Gallen,Jordi Quintillá,35,,amarelo,ESPN
 2020-21-0023,St. Gallen,Basil Stillhart,63,,amarelo,ESPN
@@ -8229,7 +8229,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0053,Young Boys,Silvan Hefti,57,,amarelo,ESPN
 2020-21-0053,Young Boys,Christopher Martins Pereira,75,,amarelo,ESPN
 2020-21-0053,Young Boys,Cédric Zesiger,89,,amarelo,ESPN
-2020-21-0053,Young Boys,Jean-Pierre Nsame,90,3,amarelo,ESPN
+2020-21-0053,Young Boys,Jean-Pierre Nsamé,90,3,amarelo,ESPN
 2020-21-0054,Zürich,Ousmane Doumbia,22,,amarelo,ESPN
 2020-21-0054,Zürich,Nathan Cardoso,30,,amarelo,ESPN
 2020-21-0054,Luzern,Filip Ugrinic,61,,amarelo,ESPN
@@ -8316,7 +8316,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0072,Sion,Jean Ruiz,65,,amarelo,ESPN
 2020-21-0073,Young Boys,Ali Mohamed,32,,amarelo,ESPN
 2020-21-0073,Young Boys,Jordan Lefort,37,,amarelo,ESPN
-2020-21-0073,Young Boys,Jean-Pierre Nsame,39,,vermelho,ESPN
+2020-21-0073,Young Boys,Jean-Pierre Nsamé,39,,vermelho,ESPN
 2020-21-0073,Vaduz,Linus Obexer,56,,amarelo,ESPN
 2020-21-0073,Vaduz,Tunahan Cicek,72,,amarelo,ESPN
 2020-21-0073,Young Boys,Meschack Elia,76,,amarelo,ESPN
@@ -8490,7 +8490,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0109,Luzern,Marco Burch,10,,amarelo,ESPN
 2020-21-0109,Young Boys,Cédric Zesiger,52,,amarelo,ESPN
 2020-21-0109,Young Boys,Michel Aebischer,79,,amarelo,ESPN
-2020-21-0109,Young Boys,Jean-Pierre Nsame,89,,amarelo,ESPN
+2020-21-0109,Young Boys,Jean-Pierre Nsamé,89,,amarelo,ESPN
 2020-21-0109,Luzern,Stefan Knezevic,89,,amarelo,ESPN
 2020-21-0109,Luzern,Filip Ugrinic,90,,amarelo,ESPN
 2020-21-0110,Sion,Anto Grgic,19,,amarelo,ESPN
@@ -8560,7 +8560,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0123,Sion,Roberts Uldrikis,80,,amarelo,ESPN
 2020-21-0124,St. Gallen,Betim Fazliji,4,,amarelo,ESPN
 2020-21-0124,Young Boys,Cédric Zesiger,29,,amarelo,ESPN
-2020-21-0124,Young Boys,Jean-Pierre Nsame,31,,amarelo,ESPN
+2020-21-0124,Young Boys,Jean-Pierre Nsamé,31,,amarelo,ESPN
 2020-21-0124,St. Gallen,Victor Ruiz,36,,amarelo,ESPN
 2020-21-0124,St. Gallen,Lukas Görtler,63,,amarelo,ESPN
 2020-21-0124,Young Boys,Vincent Sierro,63,,amarelo,ESPN
@@ -8659,7 +8659,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0144,Lausanne-Sport,Hicham Mahou,84,,amarelo,ESPN
 2020-21-0144,Vaduz,Tunahan Cicek,86,,amarelo,ESPN
 2020-21-0144,Vaduz,Yago Gomes Do Nascimento,90,3,amarelo,ESPN
-2020-21-0145,Young Boys,Jean-Pierre Nsame,29,,amarelo,ESPN
+2020-21-0145,Young Boys,Jean-Pierre Nsamé,29,,amarelo,ESPN
 2020-21-0145,Lugano,Mijat Maric,75,,amarelo,ESPN
 2020-21-0145,Lugano,Christopher Lungoyi,90,1,amarelo,ESPN
 2020-21-0146,St. Gallen,Lukas Görtler,17,,amarelo,ESPN
@@ -9760,7 +9760,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2022-23-0009,Young Boys,Wilfried Kanga,29,,amarelo,ESPN
 2022-23-0009,Sion,Dimitri Cavaré,29,,amarelo,ESPN
 2022-23-0009,Young Boys,Lewin Blum,73,,amarelo,ESPN
-2022-23-0009,Young Boys,Jean-Pierre Nsame,82,,amarelo,ESPN
+2022-23-0009,Young Boys,Jean-Pierre Nsamé,82,,amarelo,ESPN
 2022-23-0010,Sion,Numa Lavanchy,31,,amarelo,ESPN
 2022-23-0010,Sion,Batata,36,,amarelo,ESPN
 2022-23-0010,Servette,Steve Rouiller,77,,amarelo,ESPN
@@ -9799,7 +9799,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2022-23-0015,Winterthur,Florian Kamberi,85,,amarelo,ESPN
 2022-23-0015,Servette,Jeremy Frick,86,,amarelo,ESPN
 2022-23-0016,Basel,Wouter Burger,16,,amarelo,ESPN
-2022-23-0016,Young Boys,Jean-Pierre Nsame,27,,amarelo,ESPN
+2022-23-0016,Young Boys,Jean-Pierre Nsamé,27,,amarelo,ESPN
 2022-23-0016,Basel,Marwin Hitz,63,,amarelo,ESPN
 2022-23-0016,Basel,Dan Ndoye,90,3,amarelo,ESPN
 2022-23-0017,Lugano,Zan Celar,45,1,amarelo,ESPN
@@ -10377,7 +10377,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2022-23-0126,Basel,Andy Diouf,78,,amarelo,ESPN
 2022-23-0127,Young Boys,Fabian Rieder,14,,amarelo,ESPN
 2022-23-0127,Servette,Alexis Antunes,34,,amarelo,ESPN
-2022-23-0127,Young Boys,Jean-Pierre Nsame,53,,amarelo,ESPN
+2022-23-0127,Young Boys,Jean-Pierre Nsamé,53,,amarelo,ESPN
 2022-23-0127,Servette,Boris Céspedes,56,,amarelo,ESPN
 2022-23-0127,Young Boys,Aurèle Amenda,67,,amarelo,ESPN
 2022-23-0127,Young Boys,Joel Monteiro,71,,amarelo,ESPN
@@ -10438,7 +10438,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2022-23-0135,Grasshopper,Bendegúz Bolla,81,,amarelo,ESPN
 2022-23-0137,Lugano,Kreshnik Hajrizi,42,,amarelo,ESPN
 2022-23-0137,Lugano,Roman Macek,90,2,amarelo,ESPN
-2022-23-0138,Young Boys,Jean-Pierre Nsame,32,,amarelo,ESPN
+2022-23-0138,Young Boys,Jean-Pierre Nsamé,32,,amarelo,ESPN
 2022-23-0138,Young Boys,Filip Ugrinic,51,,amarelo,ESPN
 2022-23-0138,Basel,Andy Diouf,57,,amarelo,ESPN
 2022-23-0138,Basel,Bradley Fink,90,,amarelo,ESPN

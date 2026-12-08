@@ -19,7 +19,8 @@ import html
 import re
 from pathlib import Path
 
-LINHA = re.compile(r"^\s*([a-z>^*])?\s*(\d+)\s+(\S.*?)\s+(\d+)\s+(-?\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)(?:\s+(.*))?$")
+# os pontos podem vir com "*" (punição; 1993/94: "LEGIA WARSZAWA        34 *48"; POL1-002)
+LINHA = re.compile(r"^\s*([a-z>^*])?\s*(\d+)\s+(\S.*?)\s+(\d+)\s+\*?(-?\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)(?:\s+(.*))?$")
 CELULA = re.compile(r"^(x|wo[+-]|-+|\d+[:-]\d+)$")   # "0-5" (com hífen) aparece em 1925
 AVULSO = re.compile(r"^\s*(\S.*?)\s+-\s+(\S.*?)\s+(\d+):(\d+)(?:\s*\(\d+:\d+\))?\s*(aet|a\.e\.t\.)?"
                     r"(?:\s+(\d+):(\d+)(?:\s*\(\d+:\d+\))?\s*(aet|a\.e\.t\.)?)?\s*(?:\(.*\))?\s*$", re.I)

@@ -75,7 +75,19 @@ GENERICOS = {"risultati", "calendario", "tabellone", "classifica finale", "class
              "formula", "stagione", "novità", "avvenimenti", "squadre", "capoliste solitarie", "classifica in divenire",
              "classifiche di rendimento", "rendimento andata-ritorno", "rendimento casa-trasferta", "primati stagionali",
              "marcatori", "classifica marcatori", "dettagli"}
-TRADUCAO = [(r"\bGironi\b", "Grupos"), (r"\bGirone\b", "Grupo"), (r"\bSemifinali\b", "Semifinais"),
+TRADUCAO = [  # RC4-008: os termos que ainda ficavam em italiano vêm primeiro
+            (r"\bPrimo turno cittadino\b", "1º turno municipal"), (r"\bPrimo turno\b", "1º turno"),
+            (r"\bSecondo turno\b", "2º turno"), (r"\bpre-campionato\b", "pré-campeonato"),
+            (r"\bEliminatoria\b", "Eliminatória"), (r"\bliguri\b", "lígures"), (r"\binterdivisionali\b", "interdivisionais"),
+            (r"\binterdivisionale\b", "interdivisional"), (r"\bretrocessione\b", "do rebaixamento"),
+            (r"\bammissione al girone finale?\b", "de acesso ao grupo final"), (r"\bper la salvezza\b", "contra o rebaixamento"),
+            (r"\bdella semifinale \(Ripetizione\)", "da semifinal (repetição)"), (r"\bprimo posto\b", "do primeiro lugar"),
+            (r"\bper il quinto posto\b", "pelo 5º lugar"), (r"\balla Divisione Nazionale\b", "para a Divisione Nazionale"),
+            (r"\bdell'Italia centrale\b", "da Itália Central"), (r"\bItalia centrale\b", "Itália Central"),
+            (r"\bpiemontesi\b", "piemontesas"), (r"\blombarde\b", "lombardas"),
+            (r"\bCampania\b", "Campânia"), (r"\bEmilia\b", "Emília"), (r"\bLazio\b", "Lácio"), (r"\bLiguria\b", "Ligúria"),
+            (r"\b(Girone finale|Finale|Semifinali) [Nn]ord\b", r"\1 do Norte"),
+            (r"\bGironi\b", "Grupos"), (r"\bGirone\b", "Grupo"), (r"\bSemifinali\b", "Semifinais"),
             (r"\bSemifinale\b", "Semifinal"), (r"\bFinali\b", "Finais"), (r"\bFinale\b", "Final"), (r"\bfinale\b", "final"),
             (r"\bFinalissima\b", "Final nacional"), (r"\bQualificazioni\b", "Eliminatórias"), (r"\bEliminatorie\b", "Eliminatórias"),
             (r"\bSezione\b", "Seção"), (r"\bTorneo\b", "Torneio"), (r"\bCampionati\b", "Campeonatos"),
@@ -91,7 +103,7 @@ TRADUCAO = [(r"\bGironi\b", "Grupos"), (r"\bGirone\b", "Grupo"), (r"\bSemifinali
             (r"\bcampana\b", "da Campânia"), (r"\bpugliese\b", "da Apúlia"), (r"\bsiciliana\b", "siciliana"),
             (r"\bmarchigiana\b", "das Marcas"), (r"\bemiliana\b", "emiliana"), (r"\bLega Nord\b", "Liga Norte"),
             (r"\bLega Sud\b", "Liga Sul"), (r"\bdi Lega\b", "da Liga"), (r"\bdell'Italia centrale\b", "da Itália Central"),
-            (r"\bItalia\b", "Itália")]
+            (r"\bItalia\b", "Itália"), (r"\bdi Liga\b", "da Liga"), (r"\bFinal Liga\b", "Final da Liga")]
 SIGLAS = {"fc", "us", "ac", "fbc", "sc", "ssc", "calcio", "foot", "ball", "club", "football", "cfc", "sg", "as", "ss", "gs"}
 
 
@@ -181,6 +193,13 @@ def separar(casa_fora: str, cands: list[str], todos: list[str], ano: int) -> tup
     return None
 
 
+def modelo_ano(modelo: str | None, ano: int) -> str | None:
+    """{{Calcio Verona}} até 1918 é o Hellas de 1907 (a tabela do grupo final de 1912/13 usa este modelo; RC4-006)."""
+    if modelo == "Verona" and ano <= 1918:
+        return "Hellas (1907-1918)"
+    return modelo
+
+
 def chave_modelo(modelo: str) -> str:
     c = clubes.MODELOS_IT.get(modelo)
     if c is None:
@@ -220,12 +239,14 @@ def calcular(jogos: list[dict]) -> dict[str, list[int]]:
 def edicao(artigo: str, T: str, a1: int, a2: int, tab, nomes, ocorr) -> tuple:
     texto = (PASTA / f"{artigo.replace(chr(39), '_')}.wiki").read_text(encoding="utf-8")
     url = URL + artigo.replace(" ", "_")
-    todos = sorted({m.strip() for m in re.findall(r"\{\{Calcio ([^|}]+)", texto)} & set(clubes.MODELOS_IT))
+    todos = sorted({modelo_ano(m.strip(), a1) for m in re.findall(r"\{\{Calcio ([^|}]+)", texto)} & set(clubes.MODELOS_IT))
     secs = [(caminho, corpo, *nome_fase(caminho)) for caminho, corpo in w.secoes(texto)]
     # 1ª passada: classificações (e os clubes de cada grupo, para reconhecer os nomes curtos do calendário)
     tabelas, cands_fg = [], defaultdict(set)
     for caminho, corpo, fase, grupo in secs:
         for cl in w.classifiche(corpo):
+            for x in cl:
+                x["modelo"] = modelo_ano(x["modelo"], a1)
             tabelas.append((fase, grupo, cl))
             cands_fg[(fase, grupo)] |= {x["modelo"] for x in cl if x["modelo"] in clubes.MODELOS_IT}
     # 2ª passada: jogos
@@ -277,6 +298,16 @@ def edicao(artigo: str, T: str, a1: int, a2: int, tab, nomes, ocorr) -> tuple:
                           "rodada": None, "fonte": "ficha", "nota": x["nota"], "detalhe": x})
             if (f_, g_) not in fases_ordem:
                 fases_ordem.append((f_, g_))
+    # ficha lida antes do calendário da mesma fase (1909, eliminatórias lombardas: as fichas vêm em "Risultati", antes do
+    # "Calendario"): o jogo é um só; fica o do calendário, com os detalhes da ficha
+    for f in [j for j in jogos if j["fonte"] == "ficha"]:
+        ja = next((j for j in jogos if j["fonte"] != "ficha" and j["detalhe"] is None and {j["m"], j["v"]} == {f["m"], f["v"]}
+                   and (j["data"] == f["data"] if j["data"] else (j["fase"], j["grupo"]) == (f["fase"], f["grupo"]))
+                   and (j["m"], j["gm"], j["gv"]) in ((f["m"], f["gm"], f["gv"]), (f["v"], f["gv"], f["gm"]))), None)
+        if ja:
+            ja["detalhe"] = f["detalhe"]
+            ja["data"] = ja["data"] or f["data"]
+            jogos.remove(f)
     # um grupo com "Calendario" e "Tabellone" fica com o calendário (que tem data)
     com_cal = {(j["fase"], j["grupo"]) for j in jogos if j["fonte"] == "cal"}
     jogos = [j for j in jogos if not (j["fonte"] == "tab" and (j["fase"], j["grupo"]) in com_cal)]
@@ -284,6 +315,24 @@ def edicao(artigo: str, T: str, a1: int, a2: int, tab, nomes, ocorr) -> tuple:
         j["m"], j["v"] = chave_modelo(j["m"]), chave_modelo(j["v"])
         nomes[j["m"]]["wikipedia-it"].add(a1)
         nomes[j["v"]]["wikipedia-it"].add(a1)
+    # RC4-006: em 1912/13 o regulamento manteve no grupo final os jogos já disputados nas seções entre os mesmos clubes, e
+    # a Wikipédia os repete no calendário do grupo final ("a puro spirito chiarificatore"). O jogo fica uma vez só, na fase
+    # em que foi disputado; a conferência do grupo final conta com ele ("repete")
+    vistos = {}
+    for j in jogos:
+        k = (j["m"], j["v"], j["gm"], j["gv"], j["data"])
+        o = vistos.get(k)
+        if j["data"] and o is not None and (o["fase"], o["grupo"]) != (j["fase"], j["grupo"]):
+            j["repete"] = o
+        else:
+            vistos.setdefault(k, j)
+    rep = [j for j in jogos if j.get("repete")]
+    if rep:
+        ocorr[T].append(f"{len(rep)} jogos de fases anteriores que o regulamento manteve válidos na fase seguinte (a Wikipédia "
+                        f"os repete no calendário dela): ficam uma vez só, na fase em que foram disputados, e contam na "
+                        f"conferência das duas — " + "; ".join(f"{clubes.exibicao(j['m'])} {j['gm']}-{j['gv']} "
+                                                             f"{clubes.exibicao(j['v'])} ({j['fase']})"
+                                                             for j in rep[:8]))
     if nao_jogados:
         ocorr[T].append(f"{len(nao_jogados)} jogos do calendário sem placar (não disputados): {'; '.join(nao_jogados[:8])}")
     if sem_par:
@@ -308,7 +357,7 @@ def montar(tab: dict, nomes: dict, ocorr: dict) -> list[tuple]:
             for x in linhas_cl:
                 pos_fase[(fase, grupo)].setdefault(x["clube"], x["posicao"] or 99)
                 nomes[x["clube"]]["wikipedia-it"].add(a1)
-            js = [j for j in jogos if (j["fase"], j["grupo"]) == (fase, grupo)]
+            js = [j for j in jogos if (j["fase"], j["grupo"]) == (fase, grupo)]   # com os jogos mantidos (RC4-006)
             calc = calcular(js)
             erro = []
             for x in linhas_cl:
@@ -329,9 +378,11 @@ def montar(tab: dict, nomes: dict, ocorr: dict) -> list[tuple]:
             else:
                 conferidas += 1
         # ---- classificação final: campeão; depois quem foi mais longe (mais fases), a posição na última e os pontos
+        fases_de = jogos
+        jogos = [j for j in jogos if not j.get("repete")]   # RC4-006: o jogo mantido conta uma vez só
         total = calcular(jogos)
         fases_clube: dict[str, list[tuple]] = defaultdict(list)
-        for j in jogos:
+        for j in fases_de:
             for c in (j["m"], j["v"]):
                 if (j["fase"], j["grupo"]) not in fases_clube[c]:
                     fases_clube[c].append((j["fase"], j["grupo"]))
@@ -396,7 +447,18 @@ def montar(tab: dict, nomes: dict, ocorr: dict) -> list[tuple]:
                                         "fonte": "Wikipédia it"})
                 autor += len(gl)
         # ---- edição, fases, conferência
+        # RC4-008: fases na ordem da competição, pela data do primeiro jogo; a fase sem data fica logo depois da que a
+        # antecede no artigo
         fases_unicas = list(dict.fromkeys(f for f, _ in fases_ordem))
+        inicio: dict[str, str] = {}
+        for j in jogos:
+            if j["data"]:
+                inicio[j["fase"]] = min(inicio.get(j["fase"], j["data"]), j["data"])
+        chave_f, ant = {}, ""
+        for f in fases_unicas:
+            ant = inicio.get(f, ant)
+            chave_f[f] = ant
+        fases_unicas.sort(key=lambda f: chave_f[f])
         for i, f in enumerate(fases_unicas, 1):
             gs = {g for f2, g in fases_ordem if f2 == f and g}
             n_j = [j for j in jogos if j["fase"] == f]

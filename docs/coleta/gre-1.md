@@ -192,7 +192,9 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 
 ### 1945/46
 
-- sem ocorrências
+- Aris Salônica x AEK Atenas: data 1946-06-23 pela Wikipédia grega (a ficha da inglesa dá 1946-06-16)
+- Aris Salônica x Olympiacos: data 1946-06-16 pela Wikipédia grega (a ficha da inglesa dá 1946-06-06)
+- AEK Atenas x Olympiacos: data 1946-06-06 pela Wikipédia grega (a ficha da inglesa dá 1946-06-02)
 
 ### 1946/47
 
@@ -310,6 +312,7 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 - OFI Creta x Apollon Smyrnis: fica 3-4 (matriz da Wikipédia), que fecha com as tabelas; a matriz da RSSSF dá 0-2
 - tabela da RSSSF x jogos — Proodeftiki tabela [22, 10, 3, 9, 32, 33] jogos [22, 9, 3, 10, 32, 33]
 - punição pela tabela da Wikipédia (que fecha com os jogos): Ethnikos Piraeus -2 pontos
+- ordem de Apollon Smyrnis, Iraklis, Ethnikos Piraeus: Wikipédia grega (a RSSSF dá 39 ao Apollon e o põe atrás do Ethnikos; os jogos dão 40; GRE1-007)
 
 ### 1958/59
 

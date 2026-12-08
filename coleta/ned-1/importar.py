@@ -22,6 +22,7 @@ import csv
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta
 from pathlib import Path
@@ -57,6 +58,15 @@ TRIBUNAL: dict[tuple, tuple] = {}
 
 # mando trocado na base: (ano, data, mandante da base, visitante da base) -> motivo
 INVERTIDOS: dict[tuple, str] = {}
+# data errada na base (engsoccerdata): (ano, mandante, visitante, data da base) -> (data, motivo) (NED1-003)
+DATAS_CORRIGE: dict[tuple, tuple] = {
+    (1969, "PSV", "Telstar", "1969-08-17"): ("1969-12-28", "datas trocadas na base com o Telstar x PSV; o ogol e o "
+                                                          "transfermarkt dão 28/12/1969 (rodada 19)"),
+    (1969, "Telstar", "PSV", "1969-12-28"): ("1969-08-17", "datas trocadas na base com o PSV x Telstar; o ogol e o "
+                                                          "transfermarkt dão 17/08/1969 (rodada 2)"),
+    (1979, "Twente", "PEC Zwolle", "1980-02-13"): ("1980-02-20", "a base e o ogol dão 13/02/1980, dia do PEC Zwolle x "
+                                                                "Willem II; o transfermarkt dá 20/02/1980"),
+}
 
 # jogo que falta na base: (ano, mandante, visitante) -> (data, gols, gols, vencedor dado no tribunal ou None, motivo)
 ACRESCIMOS: dict[tuple, tuple] = {}
@@ -80,10 +90,17 @@ NAO_REBAIXADOS: dict[tuple, str] = {
 }
 SEM_TITULO = {2019: "temporada cancelada (covid-19): a federação não deu o título"}
 
+# ordem entre clubes empatados decidida em jogo extra, contra a tabela publicada: ano -> (ordem, motivo); os clubes
+# trocam de lugar só entre as posições que já ocupam
+ORDEM_FIXA = {
+    1957: (["Elinkwijk", "GVAV"], "o GVAV perdeu o jogo extra (Elinkwijk 2-1) e caiu: fica abaixo do Elinkwijk (NED1-006)"),
+}
+
 # explicação de cada divergência que sobra entre fontes (vai para o relatório, antes das ocorrências da temporada)
 EXPLICACOES: dict[int, list[str]] = {
-    1957: ["o título foi decidido num jogo extra (DOS e Ajax empatados em pontos), e o último lugar também (Elinkwijk 2-1 "
-           "GVAV, em campo neutro): os jogos extras ficam de fora, como os play-offs; a ordem é a oficial (Wikipédia)"],
+    1957: ["o título foi decidido num jogo extra (DOS e SC Enschede empatados em pontos; DOS 1-0 na prorrogação), e o "
+           "rebaixamento também (Elinkwijk 2-1 GVAV, em campo neutro; o GVAV caiu): os jogos extras ficam de fora, como os "
+           "play-offs; a ordem é a oficial (Wikipédia), com o Elinkwijk à frente do GVAV, que perdeu o jogo extra (NED1-006)"],
     1959: ["o título foi decidido num jogo extra (Ajax 5-1 Feyenoord, empatados em pontos): fica de fora, como os play-offs; a "
            "ordem é a oficial (Wikipédia)"],
 }
@@ -139,6 +156,9 @@ def carregar_base() -> dict[int, list[dict]]:
         base[a].append({"data": d, "m": m, "v": v, "nm": m, "gm": gm, "gv": gv, "fase": "Liga", "grupo": None,
                         "fonte": "football-data", "acrescimo": motivo, "vencedor": venc, "especial": "awd" if venc else None,
                         "campo": f"{gm}-{gv}" if venc else None})
+    for (a, m, v, d), (nova, motivo) in DATAS_CORRIGE.items():
+        j = next(j for j in base[a] if (j["data"], j["m"], j["v"]) == (d, m, v))
+        j.update(data=nova, obs_data=f"data corrigida: {motivo}")
     for (a, d, m, v), motivo in INVERTIDOS.items():
         j = next(j for j in base[a] if (j["data"], j["m"], j["v"]) == (d, m, v))
         j.update(m=v, v=m, gm=j["gv"], gv=j["gm"], invertido=motivo)
@@ -737,6 +757,12 @@ def main() -> None:
         else:
             ordem = ordenar(ref, ajuste, "saldo", tab_jogos, pv)
             fonte_ordem = "calculada"
+        if a in ORDEM_FIXA:
+            fixa, motivo = ORDEM_FIXA[a]
+            pos = sorted(ordem.index(c) for c in fixa)
+            for p_, c in zip(pos, fixa):
+                ordem[p_] = c
+            ocorr[a].append(f"ordem corrigida: {', '.join(fixa)} ({motivo})")
         if rs and w and fonte_ordem.startswith("Wikipédia") and [x["clube"] for x in rs] != ordem:
             dif = [(r["clube"], c) for r, c in zip(rs, ordem) if r["clube"] != c]
             ocorr[a].append(f"ordem diferente entre RSSSF e Wikipédia em {len(dif)} posições (ex.: RSSSF {dif[0][0]}, Wikipédia "
@@ -834,7 +860,7 @@ def main() -> None:
                                "fica" if j.get("vencedor") else f"resultado dado no tribunal; em campo, {j['campo']}") if j.get("campo") else
                 "resultado decidido pela federação (no ogol: \"DA\", decisão administrativa)"
                 if o and o["resultado"] == "DA" else
-                "mando corrigido (a base e o ogol trazem o mando trocado)" if j.get("invertido") else None,
+                "mando corrigido (a base e o ogol trazem o mando trocado)" if j.get("invertido") else j.get("obs_data"),
                 "arbitro": (x or {}).get("Referee") or None})
             gols_ano += j["gm"] + j["gv"]
             if e and e["lances"]:
@@ -955,7 +981,52 @@ def artilheiros(ocorr) -> list[dict]:
             ocorr[ano].append(f"artilheiro com clube sem cadastro: {m.group(2)} ({m.group(3)})")
     for a in sorted(set(TEMPORADAS) - {int(x["temporada"][:4]) for x in res}):
         ocorr[a].append("artilheiro: a lista da RSSSF não traz esta temporada")
+    nomes_completos(res, ocorr)
     return res
+
+
+# grafia da RSSSF sem par na lista da Wikipédia (NED1-005; 2019/20 sem campeão, fora da lista)
+NOMES_ARTILHEIRO = {"Jøorgensen": "Nicolai Jørgensen", "Kerkhoffs": "Pierre Kerkhofs", "Berghuis": "Steven Berghuis",
+                    "Dessers": "Cyriel Dessers"}
+
+
+def nomes_completos(res: list[dict], ocorr) -> None:
+    """NED1-005: a RSSSF dá só o sobrenome ("Dillen") e escreve "ĳ" numa letra só; o nome completo vem da coluna de
+    artilheiros da lista de campeões da Wikipédia (en), casado pelo sobrenome, com o "ij" holandês (Johan Cruijff)."""
+    txt = (DADOS / "wikipedia" / "List of Dutch football champions.wiki").read_text(encoding="utf-8")
+    wk = defaultdict(list)
+    for linha in txt[txt.index("Top scorer(s)"):].split("\n|-")[1:]:
+        cels = [c.strip() for c in linha.split("\n|")[1:]]
+        a = re.search(r"\[\[[^|\]]*?(\d{4})[–-]\d{2}", cels[0]) if cels else None
+        if not a or len(cels) < 3:
+            continue
+        for parte in re.split(r"\s*/\s*|<br\s*/?>", cels[2]):
+            n = re.search(r"\{\{sortname\|([^|}]*)\|([^|}]*)", parte)
+            l = re.search(r"\[\[([^\]|]+)(?:\|([^\]]*))?\]\]", parte)
+            nome = f"{n.group(1)} {n.group(2)}" if n else (l.group(2) or l.group(1)) if l else None
+            if nome:
+                wk[int(a.group(1))].append(re.sub(r"\s*\([^)]*\)$", "", nome.strip()))
+    def chave(n: str) -> str:
+        n = n.replace("ø", "o").replace("Ø", "O")
+        n = unicodedata.normalize("NFKD", n).encode("ascii", "ignore").decode().lower().split()[-1]
+        return n.replace("ij", "y")
+    for r in res:
+        rs = r["jogador"].replace("ĳ", "ij").replace("Ĳ", "IJ")
+        if r["jogador"] in NOMES_ARTILHEIRO:
+            r["jogador"] = NOMES_ARTILHEIRO[r["jogador"]]
+            continue
+        a = int(r["temporada"][:4])
+        cand = [n for n in wk.get(a, []) if chave(n) == chave(rs)]
+        if len(cand) != 1:
+            r["jogador"] = rs
+            if wk.get(a):
+                ocorr[a].append(f"artilheiro sem o nome completo (a Wikipédia dá {', '.join(wk[a])}): {rs}")
+            continue
+        nome = cand[0]
+        if "ij" in rs.split()[-1].lower():   # o "ij" holandês da RSSSF no lugar do "y" (Cruyff -> Cruijff)
+            nome = nome[: nome.lower().rindex(nome.split()[-1].lower())] + rs.split()[-1]
+        r["jogador"] = nome
+        r["fonte"] += " + Wikipédia (en, nome completo)"
 
 
 def relatorio(linhas, ocorr, tab, mapa_ogol, mapa_espn, criterios) -> None:

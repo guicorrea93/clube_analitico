@@ -12,7 +12,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0005,Genk,Ivan Bosnjak,16,,normal,ESPN
 2006-0005,Zulte Waregem,Cédric Roussel,58,,normal,ESPN
 2006-0005,Genk,Hans Cornelis,68,,penalti,ESPN
-2006-0006,Germinal Beerschot,Francois Sterchele,26,,normal,ESPN
+2006-0006,Germinal Beerschot,François Sterchele,26,,normal,ESPN
 2006-0007,Lokeren,Serhiy Kovalenko,14,,contra,ESPN
 2006-0007,Standard Liège,Karel Geraerts,26,,normal,ESPN
 2006-0007,Lokeren,Kilian Overmeire,43,,normal,ESPN
@@ -90,8 +90,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0037,Charleroi,Izzet Akgul,90,,normal,ESPN
 2006-0039,Anderlecht,Bart Goor,47,,normal,ESPN
 2006-0039,Excelsior Mouscron,Adnan Custovic,90,,normal,ESPN
-2006-0040,Germinal Beerschot,Francois Sterchele,54,,normal,ESPN
-2006-0040,Germinal Beerschot,Francois Sterchele,56,,normal,ESPN
+2006-0040,Germinal Beerschot,François Sterchele,54,,normal,ESPN
+2006-0040,Germinal Beerschot,François Sterchele,56,,normal,ESPN
 2006-0040,FC Brussels,Steve Colpaert,87,,normal,ESPN
 2006-0041,Standard Liège,Karel Geraerts,4,,normal,ESPN
 2006-0041,Standard Liège,Ricardo Sa Pinto,7,,normal,ESPN
@@ -246,7 +246,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0102,Club Brugge,Bosko Balaban,84,,normal,ESPN
 2006-0103,Lokeren,Goran Maznov,3,,normal,ESPN
 2006-0103,Excelsior Mouscron,Geoffray Toyes,74,,normal,ESPN
-2006-0104,Germinal Beerschot,Francois Sterchele,29,,normal,ESPN
+2006-0104,Germinal Beerschot,François Sterchele,29,,normal,ESPN
 2006-0104,Zulte Waregem,Wouter Van Den Driessche,46,,normal,ESPN
 2006-0105,KSK Beveren,Kante Seydou Badjan,66,,penalti,ESPN
 2006-0106,Roeselare,Sanharib Malki,68,,normal,ESPN
@@ -264,7 +264,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0111,Gent,Randall Corrales Azofeifa,65,,normal,ESPN
 2006-0112,Lierse,Mustapha Jarju,23,,normal,ESPN
 2006-0112,Lierse,Marko Andic,56,,penalti,ESPN
-2006-0112,Germinal Beerschot,Francois Sterchele,70,,normal,ESPN
+2006-0112,Germinal Beerschot,François Sterchele,70,,normal,ESPN
 2006-0112,Germinal Beerschot,Daniel Cruz,79,,normal,ESPN
 2006-0112,Germinal Beerschot,Bjorn De Wilde,89,,normal,ESPN
 2006-0113,Roeselare,Sebastien Dufoor,32,,normal,ESPN
@@ -308,8 +308,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0127,Anderlecht,Mbark Boussoufa,5,,normal,ESPN
 2006-0127,KSK Beveren,Mahamadou Dissa,89,,normal,ESPN
 2006-0128,Cercle Brugge,Sergiy Serebrennikov,11,,normal,ESPN
-2006-0128,Germinal Beerschot,Francois Sterchele,58,,normal,ESPN
-2006-0128,Germinal Beerschot,Francois Sterchele,84,,normal,ESPN
+2006-0128,Germinal Beerschot,François Sterchele,58,,normal,ESPN
+2006-0128,Germinal Beerschot,François Sterchele,84,,normal,ESPN
 2006-0129,Charleroi,Sebastien Chabaud,44,,normal,ESPN
 2006-0129,Charleroi,Dante,53,,normal,ESPN
 2006-0130,Genk,Tom Soetaers,46,,normal,ESPN
@@ -369,7 +369,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0149,Sint-Truiden,Peter Delorge,10,,normal,ESPN
 2006-0149,KSK Beveren,Mahamadou Dissa,73,,normal,ESPN
 2006-0150,Lierse,Kristoff Snelders,90,,normal,ESPN
-2006-0151,Germinal Beerschot,Francois Sterchele,57,,normal,ESPN
+2006-0151,Germinal Beerschot,François Sterchele,57,,normal,ESPN
 2006-0151,Roeselare,Koen De Vleeschauwer,58,,normal,ESPN
 2006-0152,Cercle Brugge,Frederik Boi,63,,normal,ESPN
 2006-0153,Zulte Waregem,Tim Matthys,23,,normal,ESPN
@@ -411,7 +411,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0170,Westerlo,Patrick Ogunsoto,76,,normal,ESPN
 2006-0171,Anderlecht,Mohamed Tchite,43,,normal,ESPN
 2006-0171,Anderlecht,Mohamed Tchite,60,,normal,ESPN
-2006-0171,Germinal Beerschot,Francois Sterchele,72,,normal,ESPN
+2006-0171,Germinal Beerschot,François Sterchele,72,,normal,ESPN
 2006-0171,Anderlecht,Marcin Wasilewski,81,,normal,ESPN
 2006-0172,Club Brugge,Bosko Balaban,69,,normal,ESPN
 2006-0172,Club Brugge,Bosko Balaban,89,,normal,ESPN
@@ -466,7 +466,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0193,Lokeren,Joao Carlos Pinto,80,,normal,ESPN
 2006-0193,KSK Beveren,Mahamadou Dissa,88,,normal,ESPN
 2006-0194,Charleroi,Tim Smoulders,56,,normal,ESPN
-2006-0194,Charleroi,Jeremy Perbet,61,,normal,ESPN
+2006-0194,Charleroi,Jérémy Perbet,61,,normal,ESPN
 2006-0194,Roeselare,Sami Allagui,77,,normal,ESPN
 2006-0194,Charleroi,Izzet Akgul,86,,normal,ESPN
 2006-0195,Westerlo,Patrick Ogunsoto,77,,normal,ESPN
@@ -499,7 +499,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0204,Cercle Brugge,Stijn De Smet,58,,normal,ESPN
 2006-0204,Cercle Brugge,Frederik Boi,76,,normal,ESPN
 2006-0205,Westerlo,Jef Delen,50,,normal,ESPN
-2006-0205,Germinal Beerschot,Francois Sterchele,58,,normal,ESPN
+2006-0205,Germinal Beerschot,François Sterchele,58,,normal,ESPN
 2006-0206,Lokeren,Gregory Dufer,41,,normal,ESPN
 2006-0206,Anderlecht,Nicolás Alejandro Frutos,90,,normal,ESPN
 2006-0207,Zulte Waregem,Tony Sergeant,43,,normal,ESPN
@@ -527,8 +527,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0214,Excelsior Mouscron,Geoffray Toyes,28,,normal,ESPN
 2006-0215,Westerlo,Dieter Dekelver,23,,normal,ESPN
 2006-0215,FC Brussels,Christ Bruno,73,,normal,ESPN
-2006-0216,Germinal Beerschot,Francois Sterchele,35,,normal,ESPN
-2006-0216,Germinal Beerschot,Francois Sterchele,58,,normal,ESPN
+2006-0216,Germinal Beerschot,François Sterchele,35,,normal,ESPN
+2006-0216,Germinal Beerschot,François Sterchele,58,,normal,ESPN
 2006-0216,Germinal Beerschot,Didier Dheedene,69,,normal,ESPN
 2006-0216,Germinal Beerschot,Jurgen Cavens,85,,normal,ESPN
 2006-0217,Charleroi,Joseph Akpala,63,,normal,ESPN
@@ -549,7 +549,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0225,Genk,Goran Ljubojevic,73,,normal,ESPN
 2006-0226,Lokeren,Marcel Mbayo,49,,normal,ESPN
 2006-0226,Lokeren,Aboubacar Camara,60,,normal,ESPN
-2006-0226,Germinal Beerschot,Francois Sterchele,73,,normal,ESPN
+2006-0226,Germinal Beerschot,François Sterchele,73,,normal,ESPN
 2006-0228,Club Brugge,Bosko Balaban,40,,normal,ESPN
 2006-0228,Club Brugge,Koen Daerden,55,,normal,ESPN
 2006-0228,Club Brugge,Koen Daerden,68,,normal,ESPN
@@ -572,11 +572,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0236,Roeselare,Wagneau Eloi,59,,normal,ESPN
 2006-0236,Cercle Brugge,Bram Vandenbussche,89,,normal,ESPN
 2006-0237,Charleroi,Izzet Akgul,3,,normal,ESPN
-2006-0237,Charleroi,Jeremy Perbet,21,,penalti,ESPN
-2006-0237,Charleroi,Jeremy Perbet,24,,normal,ESPN
+2006-0237,Charleroi,Jérémy Perbet,21,,penalti,ESPN
+2006-0237,Charleroi,Jérémy Perbet,24,,normal,ESPN
 2006-0237,Germinal Beerschot,Daniel Cruz,41,,normal,ESPN
-2006-0237,Germinal Beerschot,Francois Sterchele,44,,normal,ESPN
-2006-0237,Germinal Beerschot,Francois Sterchele,76,,normal,ESPN
+2006-0237,Germinal Beerschot,François Sterchele,44,,normal,ESPN
+2006-0237,Germinal Beerschot,François Sterchele,76,,normal,ESPN
 2006-0239,Lokeren,Runar Kristinsson,1,,normal,ESPN
 2006-0239,Westerlo,Patrick Ogunsoto,81,,normal,ESPN
 2006-0241,Mons,Mohammed Brahami,33,,penalti,ESPN
@@ -625,9 +625,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0257,Excelsior Mouscron,Demba Ba,59,,normal,ESPN
 2006-0257,Lokeren,Patiyo Tambwe,84,,normal,ESPN
 2006-0258,Standard Liège,Igor de Camargo,44,,normal,ESPN
-2006-0259,Germinal Beerschot,Francois Sterchele,58,,penalti,ESPN
+2006-0259,Germinal Beerschot,François Sterchele,58,,penalti,ESPN
 2006-0259,Germinal Beerschot,Karel D'Haene,74,,contra,ESPN
-2006-0260,Charleroi,Jeremy Perbet,72,,normal,ESPN
+2006-0260,Charleroi,Jérémy Perbet,72,,normal,ESPN
 2006-0260,Club Brugge,Jeanvion Yulu Matondo,90,,normal,ESPN
 2006-0261,Gent,Adekanmi Olufade,34,,normal,ESPN
 2006-0261,Gent,Dominic Foley,44,,normal,ESPN
@@ -2419,7 +2419,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0040,Kortrijk,Leon Benko,12,,normal,ESPN
 2009-0040,Kortrijk,Christian Benteke,75,,normal,ESPN
 2009-0041,Genk,Thomas Buffel,20,,normal,ESPN
-2009-0041,Club Brugge,Ivan Perisic,45,,normal,ESPN
+2009-0041,Club Brugge,Ivan Perišić,45,,normal,ESPN
 2009-0042,Germinal Beerschot,Bavon Tshibuabua,12,,normal,ESPN
 2009-0042,Lokeren,Dawid Janczyk,20,,normal,ESPN
 2009-0042,Germinal Beerschot,Faris Haroun,51,,normal,ESPN
@@ -2442,7 +2442,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0048,Anderlecht,Ondrej Mazuch,31,,normal,ESPN
 2009-0048,Gent,M'Baye Leye,34,,normal,ESPN
 2009-0049,Westerlo,Oleksandr Yakovenko,4,,normal,ESPN
-2009-0049,Club Brugge,Ivan Perisic,13,,normal,ESPN
+2009-0049,Club Brugge,Ivan Perišić,13,,normal,ESPN
 2009-0049,Club Brugge,Joseph Akpala,27,,normal,ESPN
 2009-0049,Club Brugge,Ronald Vargas,49,,normal,ESPN
 2009-0049,Club Brugge,Rostand Dorge Kouemaha,90,,normal,ESPN
@@ -2541,7 +2541,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0082,Zulte Waregem,Kevin Roelandts,43,,normal,ESPN
 2009-0083,Anderlecht,Romelu Lukaku,11,,normal,ESPN
 2009-0083,Anderlecht,Mbark Boussoufa,57,,normal,ESPN
-2009-0084,Club Brugge,Ivan Perisic,37,,normal,ESPN
+2009-0084,Club Brugge,Ivan Perišić,37,,normal,ESPN
 2009-0084,Club Brugge,Ronald Vargas,39,,normal,ESPN
 2009-0084,Roeselare,Bjarni Geir Vidarsson,52,,penalti,ESPN
 2009-0084,Club Brugge,Rostand Dorge Kouemaha,66,,normal,ESPN
@@ -2668,7 +2668,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0140,Zulte Waregem,Franck Berrier,54,,normal,ESPN
 2009-0141,KV Mechelen,Aloys Nong,78,,normal,ESPN
 2009-0142,Club Brugge,Nabil Dirar,10,,normal,ESPN
-2009-0142,Club Brugge,Ivan Perisic,23,,normal,ESPN
+2009-0142,Club Brugge,Ivan Perišić,23,,normal,ESPN
 2009-0142,Kortrijk,Christian Benteke,31,,normal,ESPN
 2009-0142,Club Brugge,Rostand Dorge Kouemaha,65,,normal,ESPN
 2009-0142,Club Brugge,Karel Geraerts,68,,normal,ESPN
@@ -2830,7 +2830,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0205,Genk,Marvin Ogunjimi,89,,normal,ESPN
 2009-0206,Club Brugge,Mohamed Dahmane,17,,normal,ESPN
 2009-0206,Germinal Beerschot,Tomislav Mikulic,42,,normal,ESPN
-2009-0206,Club Brugge,Ivan Perisic,59,,normal,ESPN
+2009-0206,Club Brugge,Ivan Perišić,59,,normal,ESPN
 2009-0206,Club Brugge,Rostand Dorge Kouemaha,70,,normal,ESPN
 2009-0206,Club Brugge,Joseph Akpala,77,,normal,ESPN
 2009-0208,Anderlecht,Romelu Lukaku,3,,normal,ESPN
@@ -2861,8 +2861,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0009,Standard Liège,Mehdi Gonzalez,36,,normal,ESPN
 2010-0009,Standard Liège,Mehdi Gonzalez,69,,normal,ESPN
 2010-0009,Standard Liège,Sébastien Pocognoli,86,,normal,ESPN
-2010-0011,Club Brugge,Ivan Perisic,10,,normal,ESPN
-2010-0011,Club Brugge,Ivan Perisic,15,,normal,ESPN
+2010-0011,Club Brugge,Ivan Perišić,10,,normal,ESPN
+2010-0011,Club Brugge,Ivan Perišić,15,,normal,ESPN
 2010-0011,Club Brugge,Vadis Odjidja-Ofoe,21,,normal,ESPN
 2010-0011,Sint-Truiden,Wim Mennes,27,,normal,ESPN
 2010-0011,Club Brugge,Jonathan Blondel,34,,normal,ESPN
@@ -2967,7 +2967,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0054,Anderlecht,Romelu Lukaku,27,,normal,ESPN
 2010-0054,Anderlecht,Jonathan Legear,43,,normal,ESPN
 2010-0054,Anderlecht,Mbark Boussoufa,85,,normal,ESPN
-2010-0055,Club Brugge,Ivan Perisic,45,,normal,ESPN
+2010-0055,Club Brugge,Ivan Perišić,45,,normal,ESPN
 2010-0055,Club Brugge,Vadis Odjidja-Ofoe,49,,normal,ESPN
 2010-0055,Club Brugge,Ronald Vargas,56,,normal,ESPN
 2010-0055,Club Brugge,Ronald Vargas,60,,normal,ESPN
@@ -3213,17 +3213,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0137,Gent,Soumahoro Yaya,73,,normal,ESPN
 2010-0138,Sint-Truiden,Wim Mennes,62,,normal,ESPN
 2010-0139,Westerlo,Dieter Dekelver,9,,normal,ESPN
-2010-0139,Club Brugge,Ivan Perisic,18,,normal,ESPN
+2010-0139,Club Brugge,Ivan Perišić,18,,normal,ESPN
 2010-0139,Club Brugge,Vadis Odjidja-Ofoe,21,,normal,ESPN
 2010-0139,Westerlo,Dieter Dekelver,28,,normal,ESPN
 2010-0139,Westerlo,Lens Annab,30,,normal,ESPN
 2010-0139,Club Brugge,Nabil Dirar,40,,normal,ESPN
-2010-0139,Club Brugge,Ivan Perisic,74,,normal,ESPN
+2010-0139,Club Brugge,Ivan Perišić,74,,normal,ESPN
 2010-0140,Genk,Marvin Ogunjimi,68,,normal,ESPN
 2010-0141,Anderlecht,Marcin Wasilewski,42,,normal,ESPN
 2010-0141,Zulte Waregem,Rémi Maréval,60,,normal,ESPN
 2010-0141,Anderlecht,Romelu Lukaku,88,,normal,ESPN
-2010-0142,Club Brugge,Ivan Perisic,5,,normal,ESPN
+2010-0142,Club Brugge,Ivan Perišić,5,,normal,ESPN
 2010-0143,Zulte Waregem,Habib Habibou,30,,normal,ESPN
 2010-0143,Cercle Brugge,Nuno Reis,52,,normal,ESPN
 2010-0143,Zulte Waregem,Habib Habibou,59,,normal,ESPN
@@ -3261,13 +3261,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0155,Anderlecht,Pablo Chavarría,86,,normal,ESPN
 2010-0155,Anderlecht,Mbark Boussoufa,89,,normal,ESPN
 2010-0156,Cercle Brugge,Reynaldo,34,,normal,ESPN
-2010-0157,Club Brugge,Ivan Perisic,24,,normal,ESPN
+2010-0157,Club Brugge,Ivan Perišić,24,,normal,ESPN
 2010-0157,Club Brugge,Rostand Dorge Kouemaha,33,,normal,ESPN
-2010-0158,Club Brugge,Ivan Perisic,1,,normal,ESPN
-2010-0158,Club Brugge,Ivan Perisic,23,,normal,ESPN
-2010-0158,Club Brugge,Ivan Perisic,53,,normal,ESPN
+2010-0158,Club Brugge,Ivan Perišić,1,,normal,ESPN
+2010-0158,Club Brugge,Ivan Perišić,23,,normal,ESPN
+2010-0158,Club Brugge,Ivan Perišić,53,,normal,ESPN
 2010-0158,Club Brugge,Nabil Dirar,85,,normal,ESPN
-2010-0158,Club Brugge,Ivan Perisic,87,,normal,ESPN
+2010-0158,Club Brugge,Ivan Perišić,87,,normal,ESPN
 2010-0160,Anderlecht,Guillaume Gillet,13,,normal,ESPN
 2010-0160,Anderlecht,Rami Gershon,67,,contra,ESPN
 2010-0161,Lierse,Peter Kovacs,59,,normal,ESPN
@@ -3283,7 +3283,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0163,Zulte Waregem,Moussa Traore,90,,normal,ESPN
 2010-0164,KV Mechelen,Seth De Witte,77,,normal,ESPN
 2010-0166,Club Brugge,Wilfred Dalmat,23,,normal,ESPN
-2010-0166,Club Brugge,Ivan Perisic,24,,normal,ESPN
+2010-0166,Club Brugge,Ivan Perišić,24,,normal,ESPN
 2010-0166,Club Brugge,Ronald Vargas,38,,normal,ESPN
 2010-0166,Club Brugge,Ronald Vargas,51,,normal,ESPN
 2010-0166,Eupen,Colin Coosemans,90,,contra,ESPN
@@ -3375,7 +3375,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0205,Lokeren,Donovan Deekman,76,,normal,ESPN
 2010-0205,Lokeren,Donovan Deekman,90,,normal,ESPN
 2010-0206,Charleroi,Dudu Biton,35,,normal,ESPN
-2010-0207,Club Brugge,Ivan Perisic,27,,normal,ESPN
+2010-0207,Club Brugge,Ivan Perišić,27,,normal,ESPN
 2010-0207,Club Brugge,Joseph Akpala,52,,normal,ESPN
 2010-0207,Lokeren,Alfred Finnbogason,81,,normal,ESPN
 2010-0209,Genk,Elyaniv Barda,60,,normal,ESPN
@@ -3413,16 +3413,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0222,Sint-Truiden,Gregory Dufer,60,,normal,ESPN
 2010-0223,Eupen,Pablo Chavarría,2,,normal,ESPN
 2010-0223,Lierse,Lance Davids,54,,normal,ESPN
-2010-0224,Club Brugge,Ivan Perisic,68,,normal,ESPN
+2010-0224,Club Brugge,Ivan Perišić,68,,normal,ESPN
 2010-0224,Club Brugge,Joseph Akpala,75,,normal,ESPN
 2010-0224,Standard Liège,Mohamed Tchite,86,,normal,ESPN
 2010-0224,Standard Liège,Mehdi Gonzalez,90,,normal,ESPN
 2010-0225,Standard Liège,Jelle Van Damme,17,,normal,ESPN
 2010-0225,Standard Liège,Mohamed Tchite,33,,penalti,ESPN
-2010-0226,Club Brugge,Ivan Perisic,32,,normal,ESPN
+2010-0226,Club Brugge,Ivan Perišić,32,,normal,ESPN
 2010-0226,Club Brugge,Jonathan Blondel,51,,normal,ESPN
 2010-0226,Club Brugge,Joseph Akpala,57,,normal,ESPN
-2010-0226,Club Brugge,Ivan Perisic,61,,normal,ESPN
+2010-0226,Club Brugge,Ivan Perišić,61,,normal,ESPN
 2010-0226,Kortrijk,Davy De Beule,68,,normal,ESPN
 2010-0227,Anderlecht,Romelu Lukaku,38,,normal,ESPN
 2010-0227,Eupen,Jose Espinal,82,,normal,ESPN
@@ -3612,7 +3612,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0052,Oostende,Saviour Godwin,87,,normal,ESPN
 2015-0053,Gent,Benito Raman,45,,penalti,ESPN
 2015-0053,Zulte Waregem,M'Baye Leye,74,,normal,ESPN
-2015-0055,Charleroi,Jeremy Perbet,47,,normal,ESPN
+2015-0055,Charleroi,Jérémy Perbet,47,,normal,ESPN
 2015-0055,Sint-Truiden,Rob Schoofs,86,,normal,ESPN
 2015-0056,Lokeren,Mijat Maric,87,,normal,ESPN
 2015-0057,Genk,Yoni Buyens,15,,normal,ESPN
@@ -3632,7 +3632,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0061,Sint-Truiden,Yohan Boli,27,,normal,ESPN
 2015-0061,Sint-Truiden,Miguel Ruben Fernandes,72,,normal,ESPN
 2015-0062,Anderlecht,Stefano Okaka,59,,normal,ESPN
-2015-0062,Charleroi,Jeremy Perbet,77,,penalti,ESPN
+2015-0062,Charleroi,Jérémy Perbet,77,,penalti,ESPN
 2015-0063,Club Brugge,Tuur Dierckx,40,,normal,ESPN
 2015-0063,Club Brugge,Laurent Jans,43,,contra,ESPN
 2015-0063,Club Brugge,Tuur Dierckx,46,,normal,ESPN
@@ -3650,7 +3650,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0065,Zulte Waregem,M'Baye Leye,49,,penalti,ESPN
 2015-0065,Zulte Waregem,Onur Kaya,52,,normal,ESPN
 2015-0065,Westerlo,Nils Schouterden,66,,normal,ESPN
-2015-0066,Charleroi,Jeremy Perbet,67,,normal,ESPN
+2015-0066,Charleroi,Jérémy Perbet,67,,normal,ESPN
 2015-0067,Royal Excel Mouscron,Noe Dussene,5,,normal,ESPN
 2015-0067,Oostende,Noe Dussene,41,,contra,ESPN
 2015-0067,Royal Excel Mouscron,Nikola Aksentijevic,53,,normal,ESPN
@@ -3735,7 +3735,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0094,Anderlecht,Dennis Praet,57,,normal,ESPN
 2015-0094,Club Brugge,Abdoulay Diaby,67,,normal,ESPN
 2015-0095,Standard Liège,Dino Arslanagic,24,,normal,ESPN
-2015-0095,Charleroi,Jeremy Perbet,36,,normal,ESPN
+2015-0095,Charleroi,Jérémy Perbet,36,,normal,ESPN
 2015-0095,Charleroi,Amara Baby,60,,normal,ESPN
 2015-0095,Standard Liège,Jelle Van Damme,87,,normal,ESPN
 2015-0095,Standard Liège,Renaud Emond,89,,normal,ESPN
@@ -3759,7 +3759,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0101,Standard Liège,Anthony Knockaert,5,,normal,ESPN
 2015-0101,Standard Liège,Mohamed Yattara,23,,normal,ESPN
 2015-0101,KV Mechelen,Milos Kosanovic,90,2,normal,ESPN
-2015-0102,Charleroi,Jeremy Perbet,86,,normal,ESPN
+2015-0102,Charleroi,Jérémy Perbet,86,,normal,ESPN
 2015-0103,Zulte Waregem,M'Baye Leye,10,,normal,ESPN
 2015-0103,Zulte Waregem,Christophe Lepoint,34,,normal,ESPN
 2015-0103,Zulte Waregem,Steve De Ridder,80,,normal,ESPN
@@ -3770,7 +3770,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0113,Royal Excel Mouscron,Luigi Vaccaro,83,,normal,ESPN
 2015-0114,Kortrijk,Nebosja Pavlovic,30,,normal,ESPN
 2015-0115,Lokeren,Marko Miric,69,,normal,ESPN
-2015-0115,Sint-Truiden,William Dutoit,90,3,normal,ESPN
+2015-0115,Sint-Truiden,William Dutoît,90,3,normal,ESPN
 2015-0116,Oostende,Kevin Vandendriessche,23,,normal,ESPN
 2015-0116,Oostende,Knowledge Musona,38,,normal,ESPN
 2015-0116,Oostende,Cyriac,58,,normal,ESPN
@@ -3779,10 +3779,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0117,Waasland-Beveren,Steeven Langil,64,,normal,ESPN
 2015-0117,Waasland-Beveren,Zinho Gano,88,,normal,ESPN
 2015-0118,Club Brugge,Jelle Vossen,75,,normal,ESPN
-2015-0119,Charleroi,Jeremy Perbet,23,,normal,ESPN
+2015-0119,Charleroi,Jérémy Perbet,23,,normal,ESPN
 2015-0119,Charleroi,Lasse Nielsen,27,,contra,ESPN
 2015-0119,Gent,Kenny Saief,28,,normal,ESPN
-2015-0119,Charleroi,Jeremy Perbet,61,,normal,ESPN
+2015-0119,Charleroi,Jérémy Perbet,61,,normal,ESPN
 2015-0120,Standard Liège,Jonathan Legear,4,,normal,ESPN
 2015-0121,Gent,Kalifa Coulibaly,4,,normal,ESPN
 2015-0121,Gent,Brecht Dejaegere,23,,normal,ESPN
@@ -3790,7 +3790,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0121,Gent,Sven Kums,68,,penalti,ESPN
 2015-0121,Gent,Sven Kums,77,,normal,ESPN
 2015-0122,Club Brugge,Jelle Vossen,38,,normal,ESPN
-2015-0122,Club Brugge,Jose Izquierdo,43,,normal,ESPN
+2015-0122,Club Brugge,José Izquierdo,43,,normal,ESPN
 2015-0122,Club Brugge,Ruud Vormer,44,,normal,ESPN
 2015-0123,Genk,Neeskens Kebano,13,,normal,ESPN
 2015-0123,Genk,Leon Bailey,25,,normal,ESPN
@@ -3855,7 +3855,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0142,Lokeren,Coelho Jaja,86,,normal,ESPN
 2015-0142,Lokeren,Ayanda Patosi,90,1,normal,ESPN
 2015-0144,Charleroi,Dorian Dessoleil,52,,normal,ESPN
-2015-0144,Charleroi,Jeremy Perbet,56,,normal,ESPN
+2015-0144,Charleroi,Jérémy Perbet,56,,normal,ESPN
 2015-0144,OH Leuven,Jordan Remacle,69,,normal,ESPN
 2015-0145,KV Mechelen,Sofiane Hanni,8,,normal,ESPN
 2015-0145,Lokeren,Mijat Maric,14,,normal,ESPN
@@ -3898,13 +3898,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0158,Oostende,Knowledge Musona,31,,normal,ESPN
 2015-0158,Oostende,Knowledge Musona,50,,normal,ESPN
 2015-0158,Oostende,Fernando Matos,66,,normal,ESPN
-2015-0159,Charleroi,Jeremy Perbet,21,,normal,ESPN
+2015-0159,Charleroi,Jérémy Perbet,21,,normal,ESPN
 2015-0160,Lokeren,Sergiy Bolbat,78,,normal,ESPN
 2015-0160,Anderlecht,Guillaume Gillet,90,2,normal,ESPN
 2015-0161,Charleroi,David Pollet,67,,normal,ESPN
 2015-0162,KV Mechelen,Sofiane Hanni,56,,normal,ESPN
 2015-0162,KV Mechelen,Tim Matthys,62,,normal,ESPN
-2015-0163,Club Brugge,Jose Izquierdo,20,,normal,ESPN
+2015-0163,Club Brugge,José Izquierdo,20,,normal,ESPN
 2015-0163,Kortrijk,Zarko Tomasevic,27,,normal,ESPN
 2015-0163,Club Brugge,Hans Vanaken,64,,normal,ESPN
 2015-0163,Club Brugge,Abdoulay Diaby,81,,normal,ESPN
@@ -3961,7 +3961,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0181,OH Leuven,Yohan Croizet,45,,normal,ESPN
 2015-0181,OH Leuven,Thomas Azevedo,74,,normal,ESPN
 2015-0181,Zulte Waregem,Abdou Diallo,90,1,normal,ESPN
-2015-0182,Charleroi,Jeremy Perbet,2,,normal,ESPN
+2015-0182,Charleroi,Jérémy Perbet,2,,normal,ESPN
 2015-0182,Anderlecht,Amara Baby,3,,contra,ESPN
 2015-0182,Anderlecht,Stefano Okaka,54,,normal,ESPN
 2015-0183,Gent,Laurent Depoitre,49,,normal,ESPN
@@ -3993,7 +3993,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0192,Oostende,Cyriac,45,2,penalti,ESPN
 2015-0192,Oostende,Knowledge Musona,54,,normal,ESPN
 2015-0192,Royal Excel Mouscron,Noe Dussene,58,,normal,ESPN
-2015-0192,Royal Excel Mouscron,Valentin Viola,63,,normal,ESPN
+2015-0192,Royal Excel Mouscron,Valentín Viola,63,,normal,ESPN
 2015-0192,Oostende,Jordan Lukaku,82,,normal,ESPN
 2015-0192,Royal Excel Mouscron,Filip Markovic,88,,normal,ESPN
 2015-0193,KV Mechelen,Mats Rits,11,,normal,ESPN
@@ -4044,7 +4044,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0207,KV Mechelen,Glenn Claes,90,2,normal,ESPN
 2015-0208,Westerlo,Benjamin De Ceulaer,53,,normal,ESPN
 2015-0208,Westerlo,Frédéric Gounongbé,56,,penalti,ESPN
-2015-0209,Club Brugge,Jose Izquierdo,15,,normal,ESPN
+2015-0209,Club Brugge,José Izquierdo,15,,normal,ESPN
 2015-0209,Club Brugge,Hans Vanaken,25,,normal,ESPN
 2015-0209,Club Brugge,Abdoulay Diaby,36,,normal,ESPN
 2015-0209,Club Brugge,Hans Vanaken,71,,normal,ESPN
@@ -4099,7 +4099,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0222,Anderlecht,Dodi Lukébakio,74,,normal,ESPN
 2015-0223,Charleroi,Enes Saglik,26,,penalti,ESPN
 2015-0223,Waasland-Beveren,Thibault Moulin,48,,penalti,ESPN
-2015-0223,Charleroi,Jeremy Perbet,62,,normal,ESPN
+2015-0223,Charleroi,Jérémy Perbet,62,,normal,ESPN
 2015-0223,Waasland-Beveren,Livio Nabab,72,,normal,ESPN
 2015-0223,Waasland-Beveren,Thibault Moulin,90,2,penalti,ESPN
 2015-0224,Club Brugge,Thomas Meunier,15,,normal,ESPN
@@ -4110,13 +4110,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0225,OH Leuven,Leandro Trossard,52,,normal,ESPN
 2015-0225,Gent,Mbark Boussoufa,68,,normal,ESPN
 2015-0226,Club Brugge,Timmy Simons,12,,penalti,ESPN
-2015-0226,Club Brugge,Jose Izquierdo,75,,normal,ESPN
+2015-0226,Club Brugge,José Izquierdo,75,,normal,ESPN
 2015-0226,Club Brugge,Jelle Vossen,85,,normal,ESPN
 2015-0227,Kortrijk,Xavier Mercier,34,,normal,ESPN
 2015-0228,Lokeren,Mijat Maric,4,,normal,ESPN
 2015-0228,Westerlo,Frédéric Gounongbé,42,,penalti,ESPN
 2015-0228,Lokeren,Ayanda Patosi,70,,normal,ESPN
-2015-0229,Charleroi,Jeremy Perbet,62,,normal,ESPN
+2015-0229,Charleroi,Jérémy Perbet,62,,normal,ESPN
 2015-0229,Oostende,Cyriac,77,,normal,ESPN
 2015-0229,Oostende,Cyriac,83,,penalti,ESPN
 2015-0230,Royal Excel Mouscron,David Hubert,4,,normal,ESPN
@@ -4128,7 +4128,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0233,Anderlecht,Stefano Okaka,6,,normal,ESPN
 2015-0233,Anderlecht,Frank Acheampong,49,,normal,ESPN
 2015-0233,Anderlecht,Serigne Modou Mbodji,60,,normal,ESPN
-2015-0234,Charleroi,Jeremy Perbet,49,,normal,ESPN
+2015-0234,Charleroi,Jérémy Perbet,49,,normal,ESPN
 2015-0234,Gent,Brecht Dejaegere,55,,normal,ESPN
 2015-0235,Genk,Mbwana Samatta,24,,normal,ESPN
 2015-0235,Genk,Leon Bailey,39,,normal,ESPN
@@ -11346,7 +11346,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0058,RAAL La Louvière,Jerry Afriyie,16,,normal,ESPN
 2025-0058,RAAL La Louvière,Jerry Afriyie,27,,normal,ESPN
 2025-0059,Club Brugge,Brandon Mechele,45,,normal,ESPN
-2025-0059,Club Brugge,Nicolo Tresoldi,59,,normal,ESPN
+2025-0059,Club Brugge,Nicolò Tresoldi,59,,normal,ESPN
 2025-0060,Union Saint-Gilloise,Promise David,10,,normal,ESPN
 2025-0060,Genk,Junya Ito,56,,normal,ESPN
 2025-0060,Union Saint-Gilloise,Rob Schoofs,90,4,normal,ESPN
@@ -11355,12 +11355,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0063,Anderlecht,Mario Stroeykens,68,,normal,ESPN
 2025-0064,Westerlo,Josimar Alcócer,1,,normal,ESPN
 2025-0064,Westerlo,Nacho Ferri,45,2,normal,ESPN
-2025-0064,Club Brugge,Nicolo Tresoldi,45,4,normal,ESPN
+2025-0064,Club Brugge,Nicolò Tresoldi,45,4,normal,ESPN
 2025-0064,Club Brugge,Carlos Forbs,49,,normal,ESPN
 2025-0064,Club Brugge,Joaquin Seys,55,,normal,ESPN
 2025-0064,Westerlo,Nacho Ferri,61,,normal,ESPN
 2025-0064,Westerlo,Issai Sakamoto,68,,normal,ESPN
-2025-0064,Club Brugge,Nicolo Tresoldi,86,,normal,ESPN
+2025-0064,Club Brugge,Nicolò Tresoldi,86,,normal,ESPN
 2025-0064,Club Brugge,Emin Bayram,90,2,contra,ESPN
 2025-0064,Westerlo,Emin Bayram,90,8,normal,ESPN
 2025-0065,Anderlecht,Luis Vázquez,55,,normal,ESPN
@@ -11446,7 +11446,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0098,KV Mechelen,Mathis Servais,20,,normal,ESPN
 2025-0098,Anderlecht,Mihajlo Cvetkovic,25,,normal,ESPN
 2025-0098,Anderlecht,Nilson Angulo,60,,normal,ESPN
-2025-0099,Club Brugge,Nicolo Tresoldi,17,,normal,ESPN
+2025-0099,Club Brugge,Nicolò Tresoldi,17,,normal,ESPN
 2025-0099,Club Brugge,Christos Tzolis,29,,normal,ESPN
 2025-0099,Dender,Mohamed Berte,90,1,normal,ESPN
 2025-0100,Union Saint-Gilloise,Kevin Rodríguez,38,,normal,ESPN
@@ -11572,7 +11572,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0149,Anderlecht,Tristan Degreef,87,,normal,ESPN
 2025-0150,Club Brugge,Romeo Vermant,21,,normal,ESPN
 2025-0150,Gent,Maksim Paskotši,52,,normal,ESPN
-2025-0150,Club Brugge,Nicolo Tresoldi,86,,normal,ESPN
+2025-0150,Club Brugge,Nicolò Tresoldi,86,,normal,ESPN
 2025-0151,Cercle Brugge,Pieter Gerkens,7,,normal,ESPN
 2025-0151,Cercle Brugge,Pieter Gerkens,19,,normal,ESPN
 2025-0152,Sint-Truiden,Rein Van Helden,8,,normal,ESPN
@@ -11629,7 +11629,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0170,Zulte Waregem,Anosike Ementa,40,,normal,ESPN
 2025-0170,Club Brugge,Brandon Mechele,46,,normal,ESPN
 2025-0170,Club Brugge,Aleksandar Stankovic,60,,normal,ESPN
-2025-0170,Club Brugge,Nicolo Tresoldi,78,,normal,ESPN
+2025-0170,Club Brugge,Nicolò Tresoldi,78,,normal,ESPN
 2025-0170,Zulte Waregem,Joseph Opoku,80,,normal,ESPN
 2025-0172,RAAL La Louvière,Pape Fall,59,,normal,ESPN
 2025-0172,Sint-Truiden,Shogo Taniguchi,63,,normal,ESPN
@@ -11675,7 +11675,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0187,Gent,Hyllarion,54,,normal,ESPN
 2025-0187,OH Leuven,Youssef Maziz,70,,normal,ESPN
 2025-0188,Zulte Waregem,Stavros Gavriel,81,,normal,ESPN
-2025-0189,Club Brugge,Nicolo Tresoldi,34,,normal,ESPN
+2025-0189,Club Brugge,Nicolò Tresoldi,34,,normal,ESPN
 2025-0189,Club Brugge,David Bates,45,,contra,ESPN
 2025-0189,Club Brugge,Joel Ordóñez,45,2,normal,ESPN
 2025-0190,Genk,Yira Sor,68,,normal,ESPN
@@ -11704,7 +11704,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0196,Union Saint-Gilloise,Guilherme Smith,76,,normal,ESPN
 2025-0198,Westerlo,Allahyar Sayyad,16,,normal,ESPN
 2025-0198,Westerlo,Bryan Reynolds,64,,normal,ESPN
-2025-0199,Club Brugge,Nicolo Tresoldi,51,,normal,ESPN
+2025-0199,Club Brugge,Nicolò Tresoldi,51,,normal,ESPN
 2025-0199,Club Brugge,Carlos Forbs,54,,normal,ESPN
 2025-0199,Cercle Brugge,Názinho,71,,normal,ESPN
 2025-0200,Zulte Waregem,Joseph Opoku,18,,normal,ESPN
@@ -11715,7 +11715,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0201,Cercle Brugge,Dante Vanzeir,45,1,normal,ESPN
 2025-0202,Club Brugge,Bjorn Meijer,53,,normal,ESPN
 2025-0202,OH Leuven,Chukwubuikem Ikwuemesi,55,,normal,ESPN
-2025-0202,Club Brugge,Nicolo Tresoldi,61,,normal,ESPN
+2025-0202,Club Brugge,Nicolò Tresoldi,61,,normal,ESPN
 2025-0203,Dender,Noah Mbamba,1,,normal,ESPN
 2025-0203,Sint-Truiden,Ilias Sebaoui,24,,normal,ESPN
 2025-0203,Sint-Truiden,Ryotaro Ito,34,,normal,ESPN
@@ -11765,9 +11765,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0220,Union Saint-Gilloise,Besfort Zeneli,52,,normal,ESPN
 2025-0220,Genk,Daan Heymans,68,,penalti,ESPN
 2025-0221,Anderlecht,Nathan De Cat,36,,normal,ESPN
-2025-0221,Club Brugge,Nicolo Tresoldi,42,,normal,ESPN
+2025-0221,Club Brugge,Nicolò Tresoldi,42,,normal,ESPN
 2025-0221,Anderlecht,Tristan Degreef,53,,normal,ESPN
-2025-0221,Club Brugge,Nicolo Tresoldi,85,,normal,ESPN
+2025-0221,Club Brugge,Nicolò Tresoldi,85,,normal,ESPN
 2025-0222,Gent,Max Dean,31,,penalti,ESPN
 2025-0222,Gent,Leo Da Silva Lopes,45,2,normal,ESPN
 2025-0222,KV Mechelen,Myron van Brederode,69,,normal,ESPN
@@ -11783,7 +11783,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0227,Union Saint-Gilloise,Mateo Biondic,59,,normal,ESPN
 2025-0227,Union Saint-Gilloise,Kevin Rodríguez,80,,normal,ESPN
 2025-0228,Club Brugge,Christos Tzolis,6,,normal,ESPN
-2025-0228,Club Brugge,Nicolo Tresoldi,35,,normal,ESPN
+2025-0228,Club Brugge,Nicolò Tresoldi,35,,normal,ESPN
 2025-0228,Westerlo,Seiji Kimura,64,,normal,ESPN
 2025-0229,Antwerp,Anthony Valencia,79,,normal,ESPN
 2025-0229,Standard Liège,Tobias Mohr,90,,normal,ESPN
@@ -11798,7 +11798,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0233,Cercle Brugge,Pieter Gerkens,28,,normal,ESPN
 2025-0233,Cercle Brugge,Emmanuel Kakou,35,,normal,ESPN
 2025-0233,Anderlecht,Thorgan Hazard,90,1,normal,ESPN
-2025-0234,Club Brugge,Nicolo Tresoldi,2,,normal,ESPN
+2025-0234,Club Brugge,Nicolò Tresoldi,2,,normal,ESPN
 2025-0234,Club Brugge,Kyriani Sabbe,22,,normal,ESPN
 2025-0234,Club Brugge,Kyriani Sabbe,37,,normal,ESPN
 2025-0234,KV Mechelen,Benito Raman,55,,normal,ESPN
@@ -11898,7 +11898,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0268,KV Mechelen,Mory Konaté,10,,normal,ESPN
 2025-0268,Club Brugge,Aleksandar Stankovic,46,,normal,ESPN
 2025-0268,Club Brugge,Carlos Forbs,56,,normal,ESPN
-2025-0268,Club Brugge,Nicolo Tresoldi,60,,normal,ESPN
+2025-0268,Club Brugge,Nicolò Tresoldi,60,,normal,ESPN
 2025-0268,Club Brugge,Hans Vanaken,78,,normal,ESPN
 2025-0268,Club Brugge,Christos Tzolis,90,5,penalti,ESPN
 2025-0270,Sint-Truiden,Keisuke Goto,75,,normal,ESPN
@@ -11971,7 +11971,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0289,Dender,Bryan Goncalves,25,,penalti,ESPN
 2025-0289,Zulte Waregem,Marley Aké,41,,normal,ESPN
 2025-0289,Zulte Waregem,Bryan Goncalves,45,2,contra,ESPN
-2025-0290,Club Brugge,Nicolo Tresoldi,13,,normal,ESPN
+2025-0290,Club Brugge,Nicolò Tresoldi,13,,normal,ESPN
 2025-0290,Club Brugge,Carlos Forbs,52,,normal,ESPN
 2025-0291,Charleroi,Yassine Titraoui,41,,normal,ESPN
 2025-0292,Genk,Aaron Bibout,64,,normal,ESPN
@@ -12008,7 +12008,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0304,Anderlecht,Adriano Bertaccini,90,2,normal,ESPN
 2025-0306,Club Brugge,Christos Tzolis,17,,normal,ESPN
 2025-0306,KV Mechelen,Myron van Brederode,49,,normal,ESPN
-2025-0306,Club Brugge,Nicolo Tresoldi,51,,normal,ESPN
+2025-0306,Club Brugge,Nicolò Tresoldi,51,,normal,ESPN
 2025-0306,KV Mechelen,Dani van den Heuvel,87,,contra,ESPN
 2025-0307,Antwerp,Rein Van Helden,45,2,normal,ESPN
 2025-0307,Antwerp,Modibo Fofana,69,,normal,ESPN
@@ -12017,9 +12017,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0309,Charleroi,Jakob Romsaas,75,,normal,ESPN
 2025-0309,Charleroi,Antoine Bernier,86,,normal,ESPN
 2025-0310,Club Brugge,Carlos Forbs,21,,normal,ESPN
-2025-0310,Club Brugge,Nicolo Tresoldi,33,,normal,ESPN
-2025-0310,Club Brugge,Nicolo Tresoldi,41,,normal,ESPN
-2025-0310,Club Brugge,Nicolo Tresoldi,53,,normal,ESPN
+2025-0310,Club Brugge,Nicolò Tresoldi,33,,normal,ESPN
+2025-0310,Club Brugge,Nicolò Tresoldi,41,,normal,ESPN
+2025-0310,Club Brugge,Nicolò Tresoldi,53,,normal,ESPN
 2025-0310,Club Brugge,Christos Tzolis,79,,normal,ESPN
 2025-0311,Sint-Truiden,Arbnor Muja,24,,normal,ESPN
 2025-0311,Sint-Truiden,Taiga Hata,45,3,normal,ESPN

@@ -1,9 +1,9 @@
 temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,zona
 1949/50,1,Motor Gera,1,2,1,1,0,0,5,1,titulo
-1949/50,1,SG Friedrichstadt,2,2,1,1,0,0,4,1,rebaixamento
+1949/50,1,SG Friedrichstadt,2,2,1,1,0,0,4,1,meio
 1949/50,1,Rot-Weiß Erfurt,3,2,1,1,0,0,3,0,meio
 1949/50,1,FSV Zwickau,4,2,1,1,0,0,2,0,meio
-1949/50,1,Motor Dessau,5,2,1,1,0,0,2,1,meio
+1949/50,1,Dessau 05,5,2,1,1,0,0,2,1,meio
 1949/50,1,Motor Wismar,6,2,1,1,0,0,1,0,rebaixamento
 1949/50,1,Lokomotive Stendal,7,2,1,1,0,0,1,0,meio
 1949/50,1,Chemie Leipzig,8,0,1,0,0,1,1,2,meio
@@ -14,7 +14,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1949/50,1,Fortschritt Meerane,13,0,1,0,0,1,0,3,rebaixamento
 1949/50,1,Vorwärts Schwerin,14,0,1,0,0,1,1,5,rebaixamento
 1949/50,2,FSV Zwickau,1,4,2,2,0,0,6,2,titulo
-1949/50,2,Motor Dessau,2,4,2,2,0,0,5,2,rebaixamento
+1949/50,2,Dessau 05,2,4,2,2,0,0,5,2,meio
 1949/50,2,Motor Gera,3,3,2,1,1,0,6,2,meio
 1949/50,2,Rot-Weiß Erfurt,4,3,2,1,1,0,4,1,meio
 1949/50,2,Lokomotive Stendal,5,3,2,1,1,0,3,2,meio
@@ -28,7 +28,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1949/50,2,Hallescher FC,13,0,2,0,0,2,1,6,rebaixamento
 1949/50,2,Vorwärts Schwerin,14,0,2,0,0,2,3,9,rebaixamento
 1949/50,3,FSV Zwickau,1,6,3,3,0,0,9,2,titulo
-1949/50,3,Motor Dessau,2,6,3,3,0,0,8,3,rebaixamento
+1949/50,3,Dessau 05,2,6,3,3,0,0,8,3,meio
 1949/50,3,Franz Mehring Marga,3,4,3,2,0,1,9,4,meio
 1949/50,3,Motor Gera,4,4,3,1,2,0,8,4,meio
 1949/50,3,Rot-Weiß Erfurt,5,4,3,1,2,0,5,2,meio
@@ -41,8 +41,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1949/50,3,Vorwärts Schwerin,12,2,3,1,0,2,4,9,meio
 1949/50,3,Stahl Altenburg,13,1,3,0,1,2,3,7,rebaixamento
 1949/50,3,Hallescher FC,14,1,3,0,1,2,3,8,rebaixamento
-1949/50,4,Motor Dessau,1,8,4,4,0,0,11,4,titulo
-1949/50,4,Franz Mehring Marga,2,6,4,3,0,1,13,7,rebaixamento
+1949/50,4,Dessau 05,1,8,4,4,0,0,11,4,titulo
+1949/50,4,Franz Mehring Marga,2,6,4,3,0,1,13,7,meio
 1949/50,4,Rot-Weiß Erfurt,3,6,4,2,2,0,8,2,meio
 1949/50,4,FSV Zwickau,4,6,4,3,0,1,9,4,meio
 1949/50,4,Chemie Leipzig,5,5,4,2,1,1,6,4,meio
@@ -55,8 +55,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1949/50,4,Motor Wismar,12,2,4,1,0,3,2,7,meio
 1949/50,4,Hallescher FC,13,1,4,0,1,3,6,12,rebaixamento
 1949/50,4,Stahl Altenburg,14,1,4,0,1,3,4,10,rebaixamento
-1949/50,5,Motor Dessau,1,10,5,5,0,0,14,5,titulo
-1949/50,5,FSV Zwickau,2,8,5,4,0,1,11,5,rebaixamento
+1949/50,5,Dessau 05,1,10,5,5,0,0,14,5,titulo
+1949/50,5,FSV Zwickau,2,8,5,4,0,1,11,5,meio
 1949/50,5,Franz Mehring Marga,3,7,5,3,1,1,15,9,meio
 1949/50,5,Rot-Weiß Erfurt,4,6,5,2,2,1,9,4,meio
 1949/50,5,SG Friedrichstadt,5,6,5,3,0,2,11,8,meio
@@ -69,8 +69,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1949/50,5,Vorwärts Schwerin,12,3,5,1,1,3,5,12,meio
 1949/50,5,Motor Wismar,13,2,5,1,0,4,3,9,rebaixamento
 1949/50,5,Hallescher FC,14,1,5,0,1,4,7,14,rebaixamento
-1949/50,6,Motor Dessau,1,12,6,6,0,0,17,5,titulo
-1949/50,6,FSV Zwickau,2,10,6,5,0,1,17,5,rebaixamento
+1949/50,6,Dessau 05,1,12,6,6,0,0,17,5,titulo
+1949/50,6,FSV Zwickau,2,10,6,5,0,1,17,5,meio
 1949/50,6,SG Friedrichstadt,3,8,6,4,0,2,22,8,meio
 1949/50,6,Franz Mehring Marga,4,8,6,3,2,1,16,10,meio
 1949/50,6,Rot-Weiß Erfurt,5,7,6,2,3,1,10,5,meio
@@ -83,8 +83,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1949/50,6,Vorwärts Schwerin,12,3,6,1,1,4,5,16,meio
 1949/50,6,Hallescher FC,13,2,6,0,2,4,10,17,rebaixamento
 1949/50,6,Motor Wismar,14,2,6,1,0,5,3,20,rebaixamento
-1949/50,7,Motor Dessau,1,14,7,7,0,0,22,7,titulo
-1949/50,7,FSV Zwickau,2,12,7,6,0,1,20,6,rebaixamento
+1949/50,7,Dessau 05,1,14,7,7,0,0,22,7,titulo
+1949/50,7,FSV Zwickau,2,12,7,6,0,1,20,6,meio
 1949/50,7,SG Friedrichstadt,3,10,7,5,0,2,23,8,meio
 1949/50,7,Franz Mehring Marga,4,9,7,3,3,1,17,11,meio
 1949/50,7,Chemie Leipzig,5,8,7,3,2,2,12,9,meio
@@ -98,7 +98,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1949/50,7,Vorwärts Schwerin,13,3,7,1,1,5,6,18,rebaixamento
 1949/50,7,Motor Wismar,14,2,7,1,0,6,4,23,rebaixamento
 1949/50,8,FSV Zwickau,1,14,8,7,0,1,21,6,titulo
-1949/50,8,Motor Dessau,2,14,8,7,0,1,22,11,rebaixamento
+1949/50,8,Dessau 05,2,14,8,7,0,1,22,11,meio
 1949/50,8,SG Friedrichstadt,3,12,8,6,0,2,29,9,meio
 1949/50,8,Franz Mehring Marga,4,10,8,3,4,1,19,13,meio
 1949/50,8,Chemie Leipzig,5,10,8,4,2,2,15,11,meio
@@ -111,8 +111,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1949/50,8,Hallescher FC,12,4,8,0,4,4,12,19,meio
 1949/50,8,Vorwärts Schwerin,13,4,8,1,2,5,7,19,rebaixamento
 1949/50,8,Motor Wismar,14,2,8,1,0,7,6,26,rebaixamento
-1949/50,9,Motor Dessau,1,16,9,8,0,1,23,11,titulo
-1949/50,9,SG Friedrichstadt,2,14,9,7,0,2,33,9,rebaixamento
+1949/50,9,Dessau 05,1,16,9,8,0,1,23,11,titulo
+1949/50,9,SG Friedrichstadt,2,14,9,7,0,2,33,9,meio
 1949/50,9,FSV Zwickau,3,14,9,7,0,2,21,7,meio
 1949/50,9,Rot-Weiß Erfurt,4,11,9,4,3,2,20,8,meio
 1949/50,9,Franz Mehring Marga,5,10,9,3,4,2,20,16,meio
@@ -125,8 +125,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1949/50,9,Lokomotive Stendal,12,5,9,1,3,5,7,22,meio
 1949/50,9,Vorwärts Schwerin,13,4,9,1,2,6,9,25,rebaixamento
 1949/50,9,Motor Wismar,14,3,9,1,1,7,7,27,rebaixamento
-1949/50,10,Motor Dessau,1,18,10,9,0,1,26,12,titulo
-1949/50,10,SG Friedrichstadt,2,16,10,8,0,2,45,11,rebaixamento
+1949/50,10,Dessau 05,1,18,10,9,0,1,26,12,titulo
+1949/50,10,SG Friedrichstadt,2,16,10,8,0,2,45,11,meio
 1949/50,10,FSV Zwickau,3,16,10,8,0,2,26,9,meio
 1949/50,10,Chemie Leipzig,4,12,10,5,2,3,19,13,meio
 1949/50,10,Rot-Weiß Erfurt,5,11,10,4,3,3,22,13,meio
@@ -140,7 +140,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1949/50,10,Vorwärts Schwerin,13,5,10,1,3,6,10,26,rebaixamento
 1949/50,10,Motor Wismar,14,3,10,1,1,8,9,31,rebaixamento
 1949/50,11,SG Friedrichstadt,1,18,11,9,0,2,49,11,titulo
-1949/50,11,Motor Dessau,2,18,11,9,0,2,26,16,rebaixamento
+1949/50,11,Dessau 05,2,18,11,9,0,2,26,16,meio
 1949/50,11,FSV Zwickau,3,16,11,8,0,3,27,11,meio
 1949/50,11,Rot-Weiß Erfurt,4,13,11,5,3,3,26,13,meio
 1949/50,11,Franz Mehring Marga,5,12,11,4,4,3,24,21,meio
@@ -154,9 +154,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1949/50,11,Vorwärts Schwerin,13,5,11,1,3,7,11,28,rebaixamento
 1949/50,11,Motor Wismar,14,3,11,1,1,9,11,34,rebaixamento
 1949/50,12,SG Friedrichstadt,1,20,12,10,0,2,51,11,titulo
-1949/50,12,FSV Zwickau,2,18,12,9,0,3,31,13,rebaixamento
-1949/50,12,Motor Dessau,3,18,12,9,0,3,26,17,meio
-1949/50,12,Rot-Weiß Erfurt,4,14,12,5,4,3,26,13,meio
+1949/50,12,FSV Zwickau,2,18,12,9,0,3,31,13,meio
+1949/50,12,Dessau 05,3,18,12,9,0,3,26,17,meio
+1949/50,12,Rot-Weiß Erfurt,4,15,12,6,3,3,26,13,meio
 1949/50,12,Franz Mehring Marga,5,14,12,5,4,3,25,21,meio
 1949/50,12,Chemie Leipzig,6,12,12,5,2,5,19,18,rebaixamento
 1949/50,12,Hallescher FC,7,12,12,4,4,4,21,22,meio
@@ -164,13 +164,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1949/50,12,Fortschritt Meerane,9,11,12,4,3,5,12,19,meio
 1949/50,12,Motor Gera,10,9,12,2,5,5,19,23,meio
 1949/50,12,Stahl Altenburg,11,9,12,3,3,6,18,26,meio
-1949/50,12,Lokomotive Stendal,12,9,12,2,5,5,12,24,meio
+1949/50,12,Lokomotive Stendal,12,8,12,2,4,6,12,24,meio
 1949/50,12,Vorwärts Schwerin,13,5,12,1,3,8,11,30,rebaixamento
 1949/50,12,Motor Wismar,14,5,12,2,1,9,13,34,rebaixamento
 1949/50,13,SG Friedrichstadt,1,20,13,10,0,3,51,12,titulo
-1949/50,13,FSV Zwickau,2,20,13,10,0,3,32,13,rebaixamento
-1949/50,13,Motor Dessau,3,20,13,10,0,3,28,18,meio
-1949/50,13,Rot-Weiß Erfurt,4,16,13,6,4,3,31,16,meio
+1949/50,13,FSV Zwickau,2,20,13,10,0,3,32,13,meio
+1949/50,13,Dessau 05,3,20,13,10,0,3,28,18,meio
+1949/50,13,Rot-Weiß Erfurt,4,17,13,7,3,3,31,16,meio
 1949/50,13,Franz Mehring Marga,5,16,13,6,4,3,27,22,meio
 1949/50,13,Chemie Leipzig,6,14,13,6,2,5,20,18,rebaixamento
 1949/50,13,Rotation Babelsberg,7,14,13,6,2,5,20,32,meio
@@ -178,13 +178,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1949/50,13,Fortschritt Meerane,9,11,13,4,3,6,13,21,meio
 1949/50,13,Motor Gera,10,9,13,2,5,6,20,25,meio
 1949/50,13,Stahl Altenburg,11,9,13,3,3,7,18,27,meio
-1949/50,13,Lokomotive Stendal,12,9,13,2,5,6,13,26,meio
+1949/50,13,Lokomotive Stendal,12,8,13,2,4,7,13,26,meio
 1949/50,13,Motor Wismar,13,7,13,3,1,9,15,35,rebaixamento
 1949/50,13,Vorwärts Schwerin,14,5,13,1,3,9,12,32,rebaixamento
 1949/50,14,SG Friedrichstadt,1,22,14,11,0,3,52,12,titulo
-1949/50,14,FSV Zwickau,2,22,14,11,0,3,35,13,rebaixamento
-1949/50,14,Motor Dessau,3,22,14,11,0,3,31,19,meio
-1949/50,14,Rot-Weiß Erfurt,4,18,14,7,4,3,34,16,meio
+1949/50,14,FSV Zwickau,2,22,14,11,0,3,35,13,meio
+1949/50,14,Dessau 05,3,22,14,11,0,3,31,19,meio
+1949/50,14,Rot-Weiß Erfurt,4,19,14,8,3,3,34,16,meio
 1949/50,14,Franz Mehring Marga,5,16,14,6,4,4,27,25,meio
 1949/50,14,Rotation Babelsberg,6,16,14,7,2,5,22,33,rebaixamento
 1949/50,14,Chemie Leipzig,7,14,14,6,2,6,21,21,meio
@@ -192,13 +192,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1949/50,14,Motor Gera,9,11,14,3,5,6,21,25,meio
 1949/50,14,Stahl Altenburg,10,11,14,4,3,7,19,27,meio
 1949/50,14,Fortschritt Meerane,11,11,14,4,3,7,13,24,meio
-1949/50,14,Lokomotive Stendal,12,9,14,2,5,7,13,27,meio
+1949/50,14,Lokomotive Stendal,12,8,14,2,4,8,13,27,meio
 1949/50,14,Motor Wismar,13,7,14,3,1,10,16,37,rebaixamento
 1949/50,14,Vorwärts Schwerin,14,5,14,1,3,10,12,33,rebaixamento
 1949/50,15,SG Friedrichstadt,1,24,15,12,0,3,56,15,titulo
-1949/50,15,FSV Zwickau,2,24,15,12,0,3,42,14,rebaixamento
-1949/50,15,Motor Dessau,3,23,15,11,1,3,33,21,meio
-1949/50,15,Rot-Weiß Erfurt,4,20,15,8,4,3,36,16,meio
+1949/50,15,FSV Zwickau,2,24,15,12,0,3,42,14,meio
+1949/50,15,Dessau 05,3,23,15,11,1,3,33,21,meio
+1949/50,15,Rot-Weiß Erfurt,4,21,15,9,3,3,36,16,meio
 1949/50,15,Franz Mehring Marga,5,18,15,7,4,4,30,27,meio
 1949/50,15,Rotation Babelsberg,6,16,15,7,2,6,22,36,rebaixamento
 1949/50,15,Chemie Leipzig,7,15,15,6,3,6,21,21,meio
@@ -206,13 +206,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1949/50,15,Motor Gera,9,11,15,3,5,7,21,27,meio
 1949/50,15,Stahl Altenburg,10,11,15,4,3,8,21,30,meio
 1949/50,15,Fortschritt Meerane,11,11,15,4,3,8,16,28,meio
-1949/50,15,Lokomotive Stendal,12,10,15,2,6,7,13,27,meio
+1949/50,15,Lokomotive Stendal,12,9,15,2,5,8,13,27,meio
 1949/50,15,Motor Wismar,13,8,15,3,2,10,18,39,rebaixamento
 1949/50,15,Vorwärts Schwerin,14,5,15,1,3,11,13,40,rebaixamento
 1949/50,16,SG Friedrichstadt,1,26,16,13,0,3,64,15,titulo
-1949/50,16,FSV Zwickau,2,26,16,13,0,3,44,14,rebaixamento
-1949/50,16,Motor Dessau,3,25,16,12,1,3,38,22,meio
-1949/50,16,Rot-Weiß Erfurt,4,22,16,9,4,3,38,17,meio
+1949/50,16,FSV Zwickau,2,26,16,13,0,3,44,14,meio
+1949/50,16,Dessau 05,3,25,16,12,1,3,38,22,meio
+1949/50,16,Rot-Weiß Erfurt,4,23,16,10,3,3,38,17,meio
 1949/50,16,Franz Mehring Marga,5,18,16,7,4,5,30,35,meio
 1949/50,16,Chemie Leipzig,6,17,16,7,3,6,24,23,rebaixamento
 1949/50,16,Hallescher FC,7,16,16,6,4,6,33,29,meio
@@ -221,12 +221,12 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1949/50,16,Motor Gera,10,11,16,3,5,8,22,33,meio
 1949/50,16,Fortschritt Meerane,11,11,16,4,3,9,18,31,meio
 1949/50,16,Motor Wismar,12,10,16,4,2,10,24,39,meio
-1949/50,16,Lokomotive Stendal,13,10,16,2,6,8,13,29,rebaixamento
+1949/50,16,Lokomotive Stendal,13,9,16,2,5,9,13,29,rebaixamento
 1949/50,16,Vorwärts Schwerin,14,5,16,1,3,12,13,46,rebaixamento
 1949/50,17,SG Friedrichstadt,1,28,17,14,0,3,69,16,titulo
-1949/50,17,FSV Zwickau,2,28,17,14,0,3,48,17,rebaixamento
-1949/50,17,Motor Dessau,3,26,17,12,2,3,40,24,meio
-1949/50,17,Rot-Weiß Erfurt,4,22,17,9,4,4,39,19,meio
+1949/50,17,FSV Zwickau,2,28,17,14,0,3,48,17,meio
+1949/50,17,Dessau 05,3,26,17,12,2,3,40,24,meio
+1949/50,17,Rot-Weiß Erfurt,4,23,17,10,3,4,39,19,meio
 1949/50,17,Franz Mehring Marga,5,20,17,8,4,5,31,35,meio
 1949/50,17,Chemie Leipzig,6,17,17,7,3,7,27,27,rebaixamento
 1949/50,17,Hallescher FC,7,16,17,6,4,7,33,30,meio
@@ -235,12 +235,12 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1949/50,17,Stahl Altenburg,10,12,17,4,4,9,24,34,meio
 1949/50,17,Motor Wismar,11,12,17,5,2,10,26,40,meio
 1949/50,17,Motor Gera,12,11,17,3,5,9,23,38,meio
-1949/50,17,Lokomotive Stendal,13,10,17,2,6,9,14,31,rebaixamento
+1949/50,17,Lokomotive Stendal,13,9,17,2,5,10,14,31,rebaixamento
 1949/50,17,Vorwärts Schwerin,14,7,17,2,3,12,18,48,rebaixamento
 1949/50,18,FSV Zwickau,1,30,18,15,0,3,51,17,titulo
-1949/50,18,SG Friedrichstadt,2,29,18,14,1,3,70,17,rebaixamento
-1949/50,18,Motor Dessau,3,28,18,13,2,3,50,24,meio
-1949/50,18,Rot-Weiß Erfurt,4,24,18,10,4,4,44,19,meio
+1949/50,18,SG Friedrichstadt,2,29,18,14,1,3,70,17,meio
+1949/50,18,Dessau 05,3,28,18,13,2,3,50,24,meio
+1949/50,18,Rot-Weiß Erfurt,4,25,18,11,3,4,44,19,meio
 1949/50,18,Franz Mehring Marga,5,22,18,9,4,5,33,36,meio
 1949/50,18,Hallescher FC,6,18,18,7,4,7,34,30,rebaixamento
 1949/50,18,Chemie Leipzig,7,18,18,7,4,7,28,28,meio
@@ -249,12 +249,12 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1949/50,18,Fortschritt Meerane,10,13,18,5,3,10,20,33,meio
 1949/50,18,Motor Wismar,11,13,18,5,3,10,27,41,meio
 1949/50,18,Motor Gera,12,11,18,3,5,10,23,41,meio
-1949/50,18,Lokomotive Stendal,13,10,18,2,6,10,15,33,rebaixamento
+1949/50,18,Lokomotive Stendal,13,9,18,2,5,11,15,33,rebaixamento
 1949/50,18,Vorwärts Schwerin,14,7,18,2,3,13,18,58,rebaixamento
 1949/50,19,SG Friedrichstadt,1,31,19,15,1,3,74,18,titulo
-1949/50,19,FSV Zwickau,2,31,19,15,1,3,52,18,rebaixamento
-1949/50,19,Motor Dessau,3,28,19,13,2,4,51,26,meio
-1949/50,19,Rot-Weiß Erfurt,4,26,19,11,4,4,44,19,meio
+1949/50,19,FSV Zwickau,2,31,19,15,1,3,52,18,meio
+1949/50,19,Dessau 05,3,28,19,13,2,4,51,26,meio
+1949/50,19,Rot-Weiß Erfurt,4,27,19,12,3,4,44,19,meio
 1949/50,19,Franz Mehring Marga,5,22,19,9,4,6,33,36,meio
 1949/50,19,Hallescher FC,6,20,19,8,4,7,36,31,rebaixamento
 1949/50,19,Chemie Leipzig,7,20,19,8,4,7,32,29,meio
@@ -262,13 +262,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1949/50,19,Fortschritt Meerane,9,15,19,6,3,10,24,34,meio
 1949/50,19,Stahl Altenburg,10,13,19,4,5,10,26,37,meio
 1949/50,19,Motor Wismar,11,13,19,5,3,11,28,45,meio
-1949/50,19,Lokomotive Stendal,12,12,19,3,6,10,17,34,meio
+1949/50,19,Lokomotive Stendal,12,11,19,3,5,11,17,34,meio
 1949/50,19,Motor Gera,13,11,19,3,5,11,24,45,rebaixamento
 1949/50,19,Vorwärts Schwerin,14,7,19,2,3,14,19,62,rebaixamento
 1949/50,20,FSV Zwickau,1,33,20,16,1,3,55,18,titulo
-1949/50,20,SG Friedrichstadt,2,32,20,15,2,3,74,18,rebaixamento
-1949/50,20,Motor Dessau,3,29,20,13,3,4,52,27,meio
-1949/50,20,Rot-Weiß Erfurt,4,27,20,11,5,4,44,19,meio
+1949/50,20,SG Friedrichstadt,2,32,20,15,2,3,74,18,meio
+1949/50,20,Dessau 05,3,29,20,13,3,4,52,27,meio
+1949/50,20,Rot-Weiß Erfurt,4,28,20,12,4,4,44,19,meio
 1949/50,20,Franz Mehring Marga,5,24,20,10,4,6,38,37,meio
 1949/50,20,Hallescher FC,6,22,20,9,4,7,39,31,rebaixamento
 1949/50,20,Chemie Leipzig,7,20,20,8,4,8,33,32,meio
@@ -276,13 +276,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1949/50,20,Fortschritt Meerane,9,15,20,6,3,11,25,39,meio
 1949/50,20,Stahl Altenburg,10,13,20,4,5,11,26,42,meio
 1949/50,20,Motor Wismar,11,13,20,5,3,12,28,48,meio
-1949/50,20,Lokomotive Stendal,12,12,20,3,6,11,17,37,meio
-1949/50,20,Motor Gera,13,12,20,3,6,11,25,46,rebaixamento
+1949/50,20,Motor Gera,12,12,20,3,6,11,25,46,meio
+1949/50,20,Lokomotive Stendal,13,11,20,3,5,12,17,37,rebaixamento
 1949/50,20,Vorwärts Schwerin,14,9,20,3,3,14,24,62,rebaixamento
 1949/50,21,FSV Zwickau,1,35,21,17,1,3,56,18,titulo
-1949/50,21,SG Friedrichstadt,2,34,21,16,2,3,77,19,rebaixamento
-1949/50,21,Motor Dessau,3,31,21,14,3,4,54,27,meio
-1949/50,21,Rot-Weiß Erfurt,4,27,21,11,5,5,44,21,meio
+1949/50,21,SG Friedrichstadt,2,34,21,16,2,3,77,19,meio
+1949/50,21,Dessau 05,3,31,21,14,3,4,54,27,meio
+1949/50,21,Rot-Weiß Erfurt,4,28,21,12,4,5,44,21,meio
 1949/50,21,Franz Mehring Marga,5,26,21,11,4,6,40,38,meio
 1949/50,21,Hallescher FC,6,24,21,10,4,7,45,31,rebaixamento
 1949/50,21,Chemie Leipzig,7,21,21,8,5,8,35,34,meio
@@ -291,12 +291,12 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1949/50,21,Motor Wismar,10,14,21,5,4,12,30,50,meio
 1949/50,21,Stahl Altenburg,11,13,21,4,5,12,26,43,meio
 1949/50,21,Motor Gera,12,12,21,3,6,12,26,48,meio
-1949/50,21,Lokomotive Stendal,13,12,21,3,6,12,18,40,rebaixamento
+1949/50,21,Lokomotive Stendal,13,11,21,3,5,13,18,40,rebaixamento
 1949/50,21,Vorwärts Schwerin,14,9,21,3,3,15,24,68,rebaixamento
 1949/50,22,FSV Zwickau,1,37,22,18,1,3,58,18,titulo
-1949/50,22,SG Friedrichstadt,2,34,22,16,2,4,77,21,rebaixamento
-1949/50,22,Motor Dessau,3,31,22,14,3,5,54,29,meio
-1949/50,22,Rot-Weiß Erfurt,4,29,22,12,5,5,49,23,meio
+1949/50,22,SG Friedrichstadt,2,34,22,16,2,4,77,21,meio
+1949/50,22,Dessau 05,3,31,22,14,3,5,54,29,meio
+1949/50,22,Rot-Weiß Erfurt,4,30,22,13,4,5,49,23,meio
 1949/50,22,Franz Mehring Marga,5,28,22,12,4,6,44,41,meio
 1949/50,22,Hallescher FC,6,26,22,11,4,7,47,32,rebaixamento
 1949/50,22,Chemie Leipzig,7,21,22,8,5,9,36,36,meio
@@ -304,27 +304,27 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1949/50,22,Rotation Babelsberg,9,19,22,8,3,11,35,61,meio
 1949/50,22,Stahl Altenburg,10,15,22,5,5,12,28,43,meio
 1949/50,22,Motor Wismar,11,14,22,5,4,13,31,52,meio
-1949/50,22,Lokomotive Stendal,12,14,22,4,6,12,20,41,meio
+1949/50,22,Lokomotive Stendal,12,13,22,4,5,13,20,41,meio
 1949/50,22,Motor Gera,13,12,22,3,6,13,27,50,rebaixamento
 1949/50,22,Vorwärts Schwerin,14,9,22,3,3,16,26,73,rebaixamento
 1949/50,23,FSV Zwickau,1,37,23,18,1,4,60,21,titulo
-1949/50,23,SG Friedrichstadt,2,35,23,16,3,4,78,22,rebaixamento
-1949/50,23,Motor Dessau,3,33,23,15,3,5,57,31,meio
-1949/50,23,Rot-Weiß Erfurt,4,31,23,13,5,5,52,25,meio
+1949/50,23,SG Friedrichstadt,2,35,23,16,3,4,78,22,meio
+1949/50,23,Dessau 05,3,33,23,15,3,5,57,31,meio
+1949/50,23,Rot-Weiß Erfurt,4,32,23,14,4,5,52,25,meio
 1949/50,23,Hallescher FC,5,28,23,12,4,7,49,32,meio
 1949/50,23,Franz Mehring Marga,6,28,23,12,4,7,46,44,rebaixamento
 1949/50,23,Chemie Leipzig,7,21,23,8,5,10,37,38,meio
 1949/50,23,Fortschritt Meerane,8,21,23,9,3,11,34,44,meio
 1949/50,23,Rotation Babelsberg,9,20,23,8,4,11,36,62,meio
-1949/50,23,Lokomotive Stendal,10,16,23,5,6,12,22,41,meio
-1949/50,23,Stahl Altenburg,11,15,23,5,5,13,29,46,meio
+1949/50,23,Stahl Altenburg,10,15,23,5,5,13,29,46,meio
+1949/50,23,Lokomotive Stendal,11,15,23,5,5,13,22,41,meio
 1949/50,23,Motor Gera,12,14,23,4,6,13,29,51,meio
 1949/50,23,Motor Wismar,13,14,23,5,4,14,31,54,rebaixamento
 1949/50,23,Vorwärts Schwerin,14,9,23,3,3,17,26,75,rebaixamento
 1949/50,24,SG Friedrichstadt,1,37,24,17,3,4,81,24,titulo
-1949/50,24,FSV Zwickau,2,37,24,18,1,5,60,25,rebaixamento
-1949/50,24,Rot-Weiß Erfurt,3,33,24,14,5,5,55,25,meio
-1949/50,24,Motor Dessau,4,33,24,15,3,6,59,34,meio
+1949/50,24,FSV Zwickau,2,37,24,18,1,5,60,25,meio
+1949/50,24,Rot-Weiß Erfurt,3,34,24,15,4,5,55,25,meio
+1949/50,24,Dessau 05,4,33,24,15,3,6,59,34,meio
 1949/50,24,Hallescher FC,5,30,24,13,4,7,53,32,meio
 1949/50,24,Franz Mehring Marga,6,28,24,12,4,8,46,46,rebaixamento
 1949/50,24,Rotation Babelsberg,7,22,24,9,4,11,39,63,meio
@@ -332,33 +332,33 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1949/50,24,Fortschritt Meerane,9,21,24,9,3,12,36,48,meio
 1949/50,24,Motor Wismar,10,16,24,6,4,14,33,54,meio
 1949/50,24,Motor Gera,11,16,24,5,6,13,31,52,meio
-1949/50,24,Lokomotive Stendal,12,16,24,5,6,13,23,44,meio
-1949/50,24,Stahl Altenburg,13,15,24,5,5,14,30,48,rebaixamento
+1949/50,24,Stahl Altenburg,12,15,24,5,5,14,30,48,meio
+1949/50,24,Lokomotive Stendal,13,15,24,5,5,14,23,44,rebaixamento
 1949/50,24,Vorwärts Schwerin,14,11,24,4,3,17,30,77,rebaixamento
 1949/50,25,SG Friedrichstadt,1,39,25,18,3,4,86,24,titulo
-1949/50,25,FSV Zwickau,2,39,25,19,1,5,64,26,rebaixamento
-1949/50,25,Motor Dessau,3,35,25,16,3,6,63,35,meio
-1949/50,25,Rot-Weiß Erfurt,4,33,25,14,5,6,55,28,meio
+1949/50,25,FSV Zwickau,2,39,25,19,1,5,64,26,meio
+1949/50,25,Dessau 05,3,35,25,16,3,6,63,35,meio
+1949/50,25,Rot-Weiß Erfurt,4,34,25,15,4,6,55,28,meio
 1949/50,25,Hallescher FC,5,30,25,13,4,8,54,36,meio
 1949/50,25,Franz Mehring Marga,6,29,25,12,5,8,47,47,rebaixamento
 1949/50,25,Rotation Babelsberg,7,24,25,10,4,11,41,64,meio
 1949/50,25,Chemie Leipzig,8,22,25,8,6,11,38,42,meio
 1949/50,25,Fortschritt Meerane,9,21,25,9,3,13,37,52,meio
-1949/50,25,Lokomotive Stendal,10,18,25,6,6,13,26,44,meio
+1949/50,25,Lokomotive Stendal,10,17,25,6,5,14,26,44,meio
 1949/50,25,Motor Wismar,11,17,25,6,5,14,34,55,meio
 1949/50,25,Motor Gera,12,17,25,5,7,13,32,53,meio
 1949/50,25,Stahl Altenburg,13,15,25,5,5,15,31,50,rebaixamento
 1949/50,25,Vorwärts Schwerin,14,11,25,4,3,18,30,82,rebaixamento
 1949/50,26,FSV Zwickau,1,41,26,20,1,5,69,27,titulo
-1949/50,26,SG Friedrichstadt,2,39,26,18,3,5,87,29,rebaixamento
-1949/50,26,Motor Dessau,3,37,26,17,3,6,67,36,meio
-1949/50,26,Rot-Weiß Erfurt,4,34,26,14,6,6,57,30,meio
+1949/50,26,SG Friedrichstadt,2,39,26,18,3,5,87,29,meio
+1949/50,26,Dessau 05,3,37,26,17,3,6,67,36,meio
+1949/50,26,Rot-Weiß Erfurt,4,35,26,15,5,6,57,30,meio
 1949/50,26,Hallescher FC,5,31,26,13,5,8,56,38,meio
 1949/50,26,Franz Mehring Marga,6,31,26,13,5,8,49,47,rebaixamento
 1949/50,26,Rotation Babelsberg,7,24,26,10,4,12,42,66,meio
 1949/50,26,Chemie Leipzig,8,22,26,8,6,12,38,45,meio
 1949/50,26,Fortschritt Meerane,9,21,26,9,3,14,38,56,meio
-1949/50,26,Lokomotive Stendal,10,20,26,7,6,13,31,45,meio
+1949/50,26,Lokomotive Stendal,10,19,26,7,5,14,31,45,meio
 1949/50,26,Motor Gera,11,19,26,6,7,13,34,54,meio
 1949/50,26,Stahl Altenburg,12,17,26,6,5,15,34,50,meio
 1949/50,26,Motor Wismar,13,17,26,6,5,15,35,60,rebaixamento
@@ -375,7 +375,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,1,Union Berlin,10,1,1,0,1,0,1,1,meio
 1950/51,1,Rot-Weiß Erfurt,11,1,1,0,1,0,0,0,meio
 1950/51,1,Turbine Weimar,12,1,1,0,1,0,0,0,meio
-1950/51,1,Motor Dessau,13,0,1,0,0,1,0,0,meio
+1950/51,1,Dessau 05,13,0,1,0,0,1,0,0,meio
 1950/51,1,Motor Gera,14,0,1,0,0,1,0,1,meio
 1950/51,1,Lokomotive Stendal,15,0,1,0,0,1,0,2,meio
 1950/51,1,VfB Pankow,16,0,1,0,0,1,0,2,rebaixamento
@@ -388,7 +388,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,2,Rotation Babelsberg,5,3,2,1,1,0,10,1,meio
 1950/51,2,Union Berlin,6,3,2,1,1,0,4,2,meio
 1950/51,2,FSV Zwickau,7,3,2,1,1,0,2,1,meio
-1950/51,2,Motor Dessau,8,2,2,1,0,1,3,1,meio
+1950/51,2,Dessau 05,8,2,2,1,0,1,3,1,meio
 1950/51,2,Dynamo Dresden,9,2,2,1,0,1,3,2,meio
 1950/51,2,Rot-Weiß Erfurt,10,2,2,0,2,0,1,1,meio
 1950/51,2,Motor Gera,11,1,2,0,1,1,1,2,meio
@@ -406,7 +406,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,3,FSV Zwickau,5,5,3,2,1,0,5,1,meio
 1950/51,3,Rot-Weiß Erfurt,6,4,3,1,2,0,5,1,meio
 1950/51,3,Stahl Altenburg,7,4,3,2,0,1,8,6,meio
-1950/51,3,Motor Dessau,8,3,3,1,1,1,4,2,meio
+1950/51,3,Dessau 05,8,3,3,1,1,1,4,2,meio
 1950/51,3,Motor Gera,9,3,3,1,1,1,2,2,meio
 1950/51,3,Union Berlin,10,3,3,1,1,1,4,6,meio
 1950/51,3,Hallescher FC,11,3,3,1,1,1,5,9,meio
@@ -428,7 +428,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,4,Motor Gera,9,4,4,1,2,1,3,3,meio
 1950/51,4,Hallescher FC,10,4,4,1,2,1,6,10,meio
 1950/51,4,Lokomotive Stendal,11,3,4,1,1,2,6,6,meio
-1950/51,4,Motor Dessau,12,3,4,1,1,2,5,5,meio
+1950/51,4,Dessau 05,12,3,4,1,1,2,5,5,meio
 1950/51,4,Fortschritt Meerane,13,3,4,1,1,2,8,12,meio
 1950/51,4,Dynamo Dresden,14,2,4,1,0,3,5,6,meio
 1950/51,4,SG Lichtenberg 47,15,2,4,1,0,3,5,13,meio
@@ -447,7 +447,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,5,Motor Gera,10,5,5,1,3,1,4,4,meio
 1950/51,5,Hallescher FC,11,4,5,1,2,2,8,13,meio
 1950/51,5,Dynamo Dresden,12,3,5,1,1,3,5,6,meio
-1950/51,5,Motor Dessau,13,3,5,1,1,3,7,9,meio
+1950/51,5,Dessau 05,13,3,5,1,1,3,7,9,meio
 1950/51,5,Fortschritt Meerane,14,3,5,1,1,3,8,13,meio
 1950/51,5,Turbine Weimar,15,3,5,1,1,3,2,9,meio
 1950/51,5,SG Lichtenberg 47,16,3,5,1,1,3,8,16,rebaixamento
@@ -463,7 +463,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,6,Lokomotive Stendal,8,6,6,2,2,2,12,8,meio
 1950/51,6,Stahl Altenburg,9,6,6,2,2,2,11,11,meio
 1950/51,6,Motor Gera,10,6,6,1,4,1,6,6,meio
-1950/51,6,Motor Dessau,11,5,6,2,1,3,11,10,meio
+1950/51,6,Dessau 05,11,5,6,2,1,3,11,10,meio
 1950/51,6,Dynamo Dresden,12,5,6,2,1,3,6,6,meio
 1950/51,6,Hallescher FC,13,5,6,1,3,2,8,13,meio
 1950/51,6,Turbine Weimar,14,5,6,2,1,3,4,10,meio
@@ -484,7 +484,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,7,Hallescher FC,11,7,7,2,3,2,11,13,meio
 1950/51,7,Lokomotive Stendal,12,6,7,2,2,3,15,12,meio
 1950/51,7,Fortschritt Meerane,13,6,7,2,2,3,12,15,meio
-1950/51,7,Motor Dessau,14,5,7,2,1,4,11,13,meio
+1950/51,7,Dessau 05,14,5,7,2,1,4,11,13,meio
 1950/51,7,Turbine Weimar,15,5,7,2,1,4,4,12,meio
 1950/51,7,SG Lichtenberg 47,16,4,7,1,2,4,8,20,rebaixamento
 1950/51,7,Einheit Dresden,17,2,7,0,2,5,6,16,rebaixamento
@@ -503,7 +503,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,8,Fortschritt Meerane,12,7,8,2,3,3,13,16,meio
 1950/51,8,Lokomotive Stendal,13,6,8,2,2,4,18,16,meio
 1950/51,8,SG Lichtenberg 47,14,6,8,2,2,4,9,20,meio
-1950/51,8,Motor Dessau,15,5,8,2,1,5,13,16,meio
+1950/51,8,Dessau 05,15,5,8,2,1,5,13,16,meio
 1950/51,8,Turbine Weimar,16,5,8,2,1,5,4,13,rebaixamento
 1950/51,8,Einheit Dresden,17,2,8,0,2,6,6,17,rebaixamento
 1950/51,8,VfB Pankow,18,0,8,0,0,8,6,33,meio
@@ -521,7 +521,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,9,Lokomotive Stendal,12,8,9,3,2,4,19,16,meio
 1950/51,9,Fortschritt Meerane,13,7,9,2,3,4,13,20,meio
 1950/51,9,SG Lichtenberg 47,14,6,9,2,2,5,9,21,meio
-1950/51,9,Motor Dessau,15,5,9,2,1,6,14,18,meio
+1950/51,9,Dessau 05,15,5,9,2,1,6,14,18,meio
 1950/51,9,Turbine Weimar,16,5,9,2,1,6,6,16,rebaixamento
 1950/51,9,Einheit Dresden,17,4,9,1,2,6,9,19,rebaixamento
 1950/51,9,VfB Pankow,18,0,9,0,0,9,8,36,meio
@@ -539,7 +539,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,10,Fortschritt Meerane,12,9,10,3,3,4,16,20,meio
 1950/51,10,Lokomotive Stendal,13,8,10,3,2,5,20,20,meio
 1950/51,10,SG Lichtenberg 47,14,7,10,2,3,5,10,22,meio
-1950/51,10,Motor Dessau,15,6,10,2,2,6,17,21,meio
+1950/51,10,Dessau 05,15,6,10,2,2,6,17,21,meio
 1950/51,10,Einheit Dresden,16,6,10,2,2,6,12,19,rebaixamento
 1950/51,10,Turbine Weimar,17,5,9,2,1,6,6,16,rebaixamento
 1950/51,10,VfB Pankow,18,0,10,0,0,10,8,39,meio
@@ -555,7 +555,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,11,Fortschritt Meerane,10,11,11,4,3,4,17,20,meio
 1950/51,11,Stahl Altenburg,11,10,10,3,4,3,16,15,meio
 1950/51,11,Motor Gera,12,9,11,2,5,4,11,17,meio
-1950/51,11,Motor Dessau,13,8,11,3,2,6,21,22,meio
+1950/51,11,Dessau 05,13,8,11,3,2,6,21,22,meio
 1950/51,11,Lokomotive Stendal,14,8,11,3,2,6,21,24,meio
 1950/51,11,Einheit Dresden,15,8,11,3,2,6,16,20,meio
 1950/51,11,SG Lichtenberg 47,16,7,11,2,3,6,13,27,rebaixamento
@@ -576,7 +576,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,12,Einheit Dresden,13,9,12,3,3,6,19,23,meio
 1950/51,12,SG Lichtenberg 47,14,9,12,3,3,6,15,27,meio
 1950/51,12,Lokomotive Stendal,15,8,11,3,2,6,21,24,meio
-1950/51,12,Motor Dessau,16,8,12,3,2,7,21,24,rebaixamento
+1950/51,12,Dessau 05,16,8,12,3,2,7,21,24,rebaixamento
 1950/51,12,Turbine Weimar,17,6,11,2,2,7,8,19,rebaixamento
 1950/51,12,VfB Pankow,18,0,12,0,0,12,8,46,meio
 1950/51,13,Rot-Weiß Erfurt,1,21,13,9,3,1,30,10,titulo
@@ -592,7 +592,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,13,Fortschritt Meerane,11,11,12,4,3,5,18,23,meio
 1950/51,13,Motor Gera,12,11,12,3,5,4,12,17,meio
 1950/51,13,SG Lichtenberg 47,13,11,13,4,3,6,20,31,meio
-1950/51,13,Motor Dessau,14,10,13,4,2,7,24,24,meio
+1950/51,13,Dessau 05,14,10,13,4,2,7,24,24,meio
 1950/51,13,Lokomotive Stendal,15,10,12,4,2,6,24,26,meio
 1950/51,13,Einheit Dresden,16,10,13,3,4,6,20,24,rebaixamento
 1950/51,13,Turbine Weimar,17,6,12,2,2,8,8,22,rebaixamento
@@ -612,7 +612,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,14,Einheit Dresden,13,12,14,4,4,6,23,25,meio
 1950/51,14,Stahl Altenburg,14,11,13,3,5,5,18,21,meio
 1950/51,14,Motor Gera,15,11,13,3,5,5,13,19,meio
-1950/51,14,Motor Dessau,16,10,14,4,2,8,25,27,rebaixamento
+1950/51,14,Dessau 05,16,10,14,4,2,8,25,27,rebaixamento
 1950/51,14,Turbine Weimar,17,8,13,3,2,8,11,23,rebaixamento
 1950/51,14,VfB Pankow,18,2,14,1,0,13,12,50,meio
 1950/51,15,FSV Zwickau,1,22,14,10,2,2,38,15,titulo
@@ -630,7 +630,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,15,Einheit Dresden,13,12,14,4,4,6,23,25,meio
 1950/51,15,Motor Gera,14,12,14,3,6,5,14,20,meio
 1950/51,15,Stahl Altenburg,15,11,14,3,5,6,19,24,meio
-1950/51,15,Motor Dessau,16,10,15,4,2,9,26,31,rebaixamento
+1950/51,15,Dessau 05,16,10,15,4,2,9,26,31,rebaixamento
 1950/51,15,Turbine Weimar,17,10,14,4,2,8,17,23,rebaixamento
 1950/51,15,VfB Pankow,18,2,15,1,0,14,13,58,meio
 1950/51,16,FSV Zwickau,1,23,15,10,3,2,39,16,titulo
@@ -648,7 +648,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,16,Einheit Dresden,13,13,15,4,5,6,24,26,meio
 1950/51,16,Stahl Altenburg,14,13,15,4,5,6,21,25,meio
 1950/51,16,SG Lichtenberg 47,15,13,16,5,3,8,25,40,meio
-1950/51,16,Motor Dessau,16,12,16,5,2,9,28,32,rebaixamento
+1950/51,16,Dessau 05,16,12,16,5,2,9,28,32,rebaixamento
 1950/51,16,Turbine Weimar,17,10,15,4,2,9,17,31,rebaixamento
 1950/51,16,VfB Pankow,18,2,16,1,0,15,14,62,meio
 1950/51,17,FSV Zwickau,1,24,16,10,4,2,41,18,titulo
@@ -666,7 +666,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,17,Fortschritt Meerane,13,15,16,6,3,7,25,29,meio
 1950/51,17,SG Lichtenberg 47,14,14,17,5,4,8,27,42,meio
 1950/51,17,Stahl Altenburg,15,13,16,4,5,7,22,27,meio
-1950/51,17,Motor Dessau,16,12,16,5,2,9,28,32,rebaixamento
+1950/51,17,Dessau 05,16,12,16,5,2,9,28,32,rebaixamento
 1950/51,17,Turbine Weimar,17,12,16,5,2,9,21,33,rebaixamento
 1950/51,17,VfB Pankow,18,2,17,1,0,16,15,70,meio
 1950/51,18,FSV Zwickau,1,26,17,11,4,2,49,19,titulo
@@ -683,7 +683,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,18,Einheit Dresden,12,15,17,5,5,7,26,29,meio
 1950/51,18,Fortschritt Meerane,13,15,17,6,3,8,27,34,meio
 1950/51,18,SG Lichtenberg 47,14,14,17,5,4,8,27,42,meio
-1950/51,18,Motor Dessau,15,13,17,5,3,9,33,37,meio
+1950/51,18,Dessau 05,15,13,17,5,3,9,33,37,meio
 1950/51,18,Stahl Altenburg,16,13,17,4,5,8,23,32,rebaixamento
 1950/51,18,Turbine Weimar,17,13,17,5,3,9,22,34,rebaixamento
 1950/51,18,VfB Pankow,18,2,17,1,0,16,15,70,meio
@@ -699,7 +699,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,19,Union Berlin,10,18,18,7,4,7,29,36,meio
 1950/51,19,Lokomotive Stendal,11,16,18,7,2,9,41,41,meio
 1950/51,19,Fortschritt Meerane,12,16,18,6,4,8,29,36,meio
-1950/51,19,Motor Dessau,13,15,18,6,3,9,37,37,meio
+1950/51,19,Dessau 05,13,15,18,6,3,9,37,37,meio
 1950/51,19,Einheit Dresden,14,15,18,5,5,8,28,32,meio
 1950/51,19,SG Lichtenberg 47,15,14,18,5,4,9,29,45,meio
 1950/51,19,Stahl Altenburg,16,13,18,4,5,9,23,36,rebaixamento
@@ -718,7 +718,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,20,Union Berlin,11,18,19,7,4,8,29,39,meio
 1950/51,20,Einheit Dresden,12,17,19,6,5,8,35,35,meio
 1950/51,20,Fortschritt Meerane,13,16,19,6,4,9,29,41,meio
-1950/51,20,Motor Dessau,14,15,19,6,3,10,40,44,meio
+1950/51,20,Dessau 05,14,15,19,6,3,10,40,44,meio
 1950/51,20,Stahl Altenburg,15,15,19,5,5,9,25,36,meio
 1950/51,20,SG Lichtenberg 47,16,14,19,5,4,10,29,47,rebaixamento
 1950/51,20,Turbine Weimar,17,13,19,5,3,11,22,38,rebaixamento
@@ -736,7 +736,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,21,Union Berlin,11,18,20,7,4,9,29,41,meio
 1950/51,21,Einheit Dresden,12,17,20,6,5,9,35,36,meio
 1950/51,21,Stahl Altenburg,13,17,20,6,5,9,29,38,meio
-1950/51,21,Motor Dessau,14,16,20,6,4,10,41,45,meio
+1950/51,21,Dessau 05,14,16,20,6,4,10,41,45,meio
 1950/51,21,Fortschritt Meerane,15,16,20,6,4,10,31,44,meio
 1950/51,21,SG Lichtenberg 47,16,14,20,5,4,11,31,51,rebaixamento
 1950/51,21,Turbine Weimar,17,13,20,5,3,12,24,41,rebaixamento
@@ -754,7 +754,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,22,Einheit Dresden,11,19,21,7,5,9,42,38,meio
 1950/51,22,Stahl Altenburg,12,19,21,7,5,9,30,38,meio
 1950/51,22,Union Berlin,13,18,21,7,4,10,29,42,meio
-1950/51,22,Motor Dessau,14,16,21,6,4,11,43,48,meio
+1950/51,22,Dessau 05,14,16,21,6,4,11,43,48,meio
 1950/51,22,Fortschritt Meerane,15,16,21,6,4,11,33,51,meio
 1950/51,22,SG Lichtenberg 47,16,15,21,5,5,11,32,52,rebaixamento
 1950/51,22,Turbine Weimar,17,13,21,5,3,13,25,47,rebaixamento
@@ -772,7 +772,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,23,Einheit Dresden,11,19,22,7,5,10,45,43,meio
 1950/51,23,Stahl Altenburg,12,19,22,7,5,10,31,40,meio
 1950/51,23,Union Berlin,13,19,22,7,5,10,30,43,meio
-1950/51,23,Motor Dessau,14,18,22,7,4,11,46,48,meio
+1950/51,23,Dessau 05,14,18,22,7,4,11,46,48,meio
 1950/51,23,Fortschritt Meerane,15,16,22,6,4,12,34,53,meio
 1950/51,23,Turbine Weimar,16,15,22,6,3,13,29,49,rebaixamento
 1950/51,23,SG Lichtenberg 47,17,15,22,5,5,12,36,58,rebaixamento
@@ -790,7 +790,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,24,Lokomotive Stendal,11,21,23,9,3,11,54,51,meio
 1950/51,24,Stahl Altenburg,12,21,23,8,5,10,33,41,meio
 1950/51,24,Union Berlin,13,19,23,7,5,11,30,47,meio
-1950/51,24,Motor Dessau,14,18,23,7,4,12,47,51,meio
+1950/51,24,Dessau 05,14,18,23,7,4,12,47,51,meio
 1950/51,24,Fortschritt Meerane,15,18,23,7,4,12,38,56,meio
 1950/51,24,Turbine Weimar,16,15,23,6,3,14,29,52,rebaixamento
 1950/51,24,SG Lichtenberg 47,17,15,23,5,5,13,37,64,rebaixamento
@@ -807,7 +807,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,25,Einheit Dresden,10,21,24,8,5,11,50,45,meio
 1950/51,25,Lokomotive Stendal,11,21,24,9,3,12,55,55,meio
 1950/51,25,Stahl Altenburg,12,21,24,8,5,11,34,44,meio
-1950/51,25,Motor Dessau,13,20,24,8,4,12,49,52,meio
+1950/51,25,Dessau 05,13,20,24,8,4,12,49,52,meio
 1950/51,25,Fortschritt Meerane,14,20,24,8,4,12,45,56,meio
 1950/51,25,Union Berlin,15,19,24,7,5,12,33,52,meio
 1950/51,25,Turbine Weimar,16,17,24,7,3,14,32,53,rebaixamento
@@ -824,7 +824,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,26,Rotation Babelsberg,9,25,25,11,3,11,70,64,meio
 1950/51,26,Einheit Dresden,10,23,25,9,5,11,53,45,meio
 1950/51,26,Stahl Altenburg,11,23,25,9,5,11,35,44,meio
-1950/51,26,Motor Dessau,12,22,25,9,4,12,51,53,meio
+1950/51,26,Dessau 05,12,22,25,9,4,12,51,53,meio
 1950/51,26,Lokomotive Stendal,13,21,25,9,3,13,56,57,meio
 1950/51,26,Fortschritt Meerane,14,20,25,8,4,13,45,57,meio
 1950/51,26,Union Berlin,15,19,25,7,5,13,33,54,meio
@@ -840,7 +840,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,27,Hallescher FC,7,30,26,12,6,8,64,42,meio
 1950/51,27,Rotation Babelsberg,8,27,26,12,3,11,74,66,meio
 1950/51,27,Motor Gera,9,25,26,8,9,9,49,44,meio
-1950/51,27,Motor Dessau,10,24,26,10,4,12,54,54,meio
+1950/51,27,Dessau 05,10,24,26,10,4,12,54,54,meio
 1950/51,27,Einheit Dresden,11,23,26,9,5,12,53,48,meio
 1950/51,27,Lokomotive Stendal,12,23,26,10,3,13,59,59,meio
 1950/51,27,Stahl Altenburg,13,23,26,9,5,12,36,50,meio
@@ -857,7 +857,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,28,Stahl Thale,6,33,27,15,3,9,66,53,meio
 1950/51,28,Hallescher FC,7,30,27,12,6,9,64,45,meio
 1950/51,28,Rotation Babelsberg,8,29,27,13,3,11,76,67,meio
-1950/51,28,Motor Dessau,9,26,27,11,4,12,55,54,meio
+1950/51,28,Dessau 05,9,26,27,11,4,12,55,54,meio
 1950/51,28,Einheit Dresden,10,25,27,10,5,12,58,49,meio
 1950/51,28,Motor Gera,11,25,27,8,9,10,50,46,meio
 1950/51,28,Lokomotive Stendal,12,24,27,10,4,13,59,59,meio
@@ -875,7 +875,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,29,Stahl Thale,6,33,28,15,3,10,68,56,meio
 1950/51,29,Rotation Babelsberg,7,31,28,14,3,11,78,67,meio
 1950/51,29,Hallescher FC,8,30,27,12,6,9,64,45,meio
-1950/51,29,Motor Dessau,9,27,28,11,5,12,56,55,meio
+1950/51,29,Dessau 05,9,27,28,11,5,12,56,55,meio
 1950/51,29,Motor Gera,10,26,28,8,10,10,51,47,meio
 1950/51,29,Lokomotive Stendal,11,26,28,11,4,13,61,60,meio
 1950/51,29,Einheit Dresden,12,25,28,10,5,13,59,51,meio
@@ -893,7 +893,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,30,Stahl Thale,6,34,29,15,4,10,69,57,meio
 1950/51,30,Rotation Babelsberg,7,33,29,15,3,11,83,67,meio
 1950/51,30,Hallescher FC,8,30,28,12,6,10,64,46,meio
-1950/51,30,Motor Dessau,9,29,29,12,5,12,59,55,meio
+1950/51,30,Dessau 05,9,29,29,12,5,12,59,55,meio
 1950/51,30,Einheit Dresden,10,26,29,10,6,13,60,52,meio
 1950/51,30,Lokomotive Stendal,11,26,28,11,4,13,61,60,meio
 1950/51,30,Motor Gera,12,26,29,8,10,11,51,52,meio
@@ -911,7 +911,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,31,Stahl Thale,6,36,30,16,4,10,73,59,meio
 1950/51,31,Rotation Babelsberg,7,35,30,16,3,11,86,67,meio
 1950/51,31,Hallescher FC,8,32,29,13,6,10,67,48,meio
-1950/51,31,Motor Dessau,9,29,30,12,5,13,59,57,meio
+1950/51,31,Dessau 05,9,29,30,12,5,13,59,57,meio
 1950/51,31,Lokomotive Stendal,10,28,29,12,4,13,68,61,meio
 1950/51,31,Einheit Dresden,11,26,30,10,6,14,62,55,meio
 1950/51,31,Motor Gera,12,26,29,8,10,11,51,52,meio
@@ -929,7 +929,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,32,Rotation Babelsberg,6,37,31,17,3,11,89,69,meio
 1950/51,32,Dynamo Dresden,7,36,30,14,8,8,63,34,meio
 1950/51,32,Hallescher FC,8,33,30,13,7,10,67,48,meio
-1950/51,32,Motor Dessau,9,30,31,12,6,13,60,58,meio
+1950/51,32,Dessau 05,9,30,31,12,6,13,60,58,meio
 1950/51,32,Lokomotive Stendal,10,28,30,12,4,14,68,62,meio
 1950/51,32,Stahl Altenburg,11,28,30,11,6,13,43,56,meio
 1950/51,32,Fortschritt Meerane,12,27,30,10,7,13,56,64,meio
@@ -947,7 +947,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,33,Dynamo Dresden,6,37,31,14,9,8,65,36,meio
 1950/51,33,Rotation Babelsberg,7,37,31,17,3,11,89,69,meio
 1950/51,33,Hallescher FC,8,35,31,14,7,10,70,48,meio
-1950/51,33,Motor Dessau,9,32,32,13,6,13,61,58,meio
+1950/51,33,Dessau 05,9,32,32,13,6,13,61,58,meio
 1950/51,33,Lokomotive Stendal,10,29,31,12,5,14,70,64,meio
 1950/51,33,Fortschritt Meerane,11,29,31,11,7,13,59,65,meio
 1950/51,33,Stahl Altenburg,12,28,31,11,6,14,43,59,meio
@@ -965,7 +965,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,34,Stahl Thale,6,38,32,17,4,11,79,60,meio
 1950/51,34,Rotation Babelsberg,7,37,32,17,3,12,90,71,meio
 1950/51,34,Hallescher FC,8,36,32,14,8,10,71,49,meio
-1950/51,34,Motor Dessau,9,32,33,13,6,14,62,62,meio
+1950/51,34,Dessau 05,9,32,33,13,6,14,62,62,meio
 1950/51,34,Fortschritt Meerane,10,31,32,12,7,13,64,66,meio
 1950/51,34,Stahl Altenburg,11,30,32,12,6,14,46,60,meio
 1950/51,34,Lokomotive Stendal,12,29,32,12,5,15,71,67,meio
@@ -983,7 +983,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,35,Rotation Babelsberg,6,39,33,18,3,12,95,72,meio
 1950/51,35,Hallescher FC,7,38,33,15,8,10,72,49,meio
 1950/51,35,Stahl Thale,8,38,33,17,4,12,82,65,meio
-1950/51,35,Motor Dessau,9,32,33,13,6,14,62,62,meio
+1950/51,35,Dessau 05,9,32,33,13,6,14,62,62,meio
 1950/51,35,Fortschritt Meerane,10,31,33,12,7,14,65,71,meio
 1950/51,35,Einheit Dresden,11,30,33,12,6,15,64,57,meio
 1950/51,35,Stahl Altenburg,12,30,33,12,6,15,46,61,meio
@@ -1001,7 +1001,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,36,Hallescher FC,6,40,34,16,8,10,74,50,meio
 1950/51,36,Rotation Babelsberg,7,39,34,18,3,13,95,78,meio
 1950/51,36,Stahl Thale,8,39,34,17,5,12,82,65,meio
-1950/51,36,Motor Dessau,9,34,34,14,6,14,68,62,meio
+1950/51,36,Dessau 05,9,34,34,14,6,14,68,62,meio
 1950/51,36,Fortschritt Meerane,10,32,34,12,8,14,65,71,meio
 1950/51,36,Stahl Altenburg,11,31,34,12,7,15,46,61,meio
 1950/51,36,Einheit Dresden,12,30,34,12,6,16,64,61,meio
@@ -1011,7 +1011,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950/51,36,Turbine Weimar,16,26,34,10,6,18,45,71,rebaixamento
 1950/51,36,SG Lichtenberg 47,17,20,34,6,8,20,49,96,rebaixamento
 1950/51,36,VfB Pankow,18,7,34,2,3,29,29,131,meio
-1951/52,1,Motor Dessau,1,2,1,1,0,0,9,0,titulo
+1951/52,1,Dessau 05,1,2,1,1,0,0,9,0,titulo
 1951/52,1,Chemie Leipzig,2,2,1,1,0,0,7,1,meio
 1951/52,1,Dynamo Dresden,3,2,1,1,0,0,6,1,meio
 1951/52,1,Rot-Weiß Erfurt,4,2,1,1,0,0,5,1,meio
@@ -1029,7 +1029,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,1,Vorwärts Frankfurt/Oder,16,0,1,0,0,1,1,6,rebaixamento
 1951/52,1,Motor Wismar,17,0,1,0,0,1,1,7,rebaixamento
 1951/52,1,VfB Pankow,18,0,1,0,0,1,0,9,rebaixamento
-1951/52,2,Motor Dessau,1,4,2,2,0,0,11,1,titulo
+1951/52,2,Dessau 05,1,4,2,2,0,0,11,1,titulo
 1951/52,2,Dynamo Dresden,2,4,2,2,0,0,9,2,meio
 1951/52,2,Erzgebirge Aue,3,4,2,2,0,0,6,3,meio
 1951/52,2,FSV Zwickau,4,3,2,1,1,0,6,2,meio
@@ -1049,7 +1049,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,2,Stahl Altenburg,18,0,2,0,0,2,1,6,rebaixamento
 1951/52,2,Aktivist Brieske-Senftenberg,19,0,2,0,0,2,2,8,rebaixamento
 1951/52,3,Dynamo Dresden,1,6,3,3,0,0,11,2,titulo
-1951/52,3,Motor Dessau,2,5,3,2,1,0,13,3,meio
+1951/52,3,Dessau 05,2,5,3,2,1,0,13,3,meio
 1951/52,3,Chemie Leipzig,3,4,2,2,0,0,10,1,meio
 1951/52,3,Rot-Weiß Erfurt,4,4,3,2,0,1,9,5,meio
 1951/52,3,Stahl Thale,5,4,3,2,0,1,8,4,meio
@@ -1071,7 +1071,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,4,Rot-Weiß Erfurt,2,6,4,3,0,1,13,5,meio
 1951/52,4,Einheit Dresden,3,6,3,3,0,0,9,3,meio
 1951/52,4,Hallescher FC,4,6,4,2,2,0,8,4,meio
-1951/52,4,Motor Dessau,5,5,4,2,1,1,14,5,meio
+1951/52,4,Dessau 05,5,5,4,2,1,1,14,5,meio
 1951/52,4,Chemie Leipzig,6,5,3,2,1,0,11,2,meio
 1951/52,4,FSV Zwickau,7,5,4,2,1,1,7,4,meio
 1951/52,4,Erzgebirge Aue,8,4,3,2,0,1,8,6,meio
@@ -1090,7 +1090,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,5,Einheit Dresden,2,8,4,4,0,0,11,3,meio
 1951/52,5,Dynamo Dresden,3,7,5,3,1,1,13,6,meio
 1951/52,5,Hallescher FC,4,7,5,2,3,0,8,4,meio
-1951/52,5,Motor Dessau,5,6,5,2,2,1,14,5,meio
+1951/52,5,Dessau 05,5,6,5,2,2,1,14,5,meio
 1951/52,5,Erzgebirge Aue,6,6,4,3,0,1,12,7,meio
 1951/52,5,FSV Zwickau,7,6,5,2,2,1,8,5,meio
 1951/52,5,Lokomotive Stendal,8,6,5,3,0,2,12,12,meio
@@ -1113,7 +1113,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,6,Union Berlin,6,8,6,3,2,1,7,6,meio
 1951/52,6,Chemie Leipzig,7,7,5,3,1,1,15,9,meio
 1951/52,6,FSV Zwickau,8,7,6,2,3,1,9,6,meio
-1951/52,6,Motor Dessau,9,6,6,2,2,2,15,7,meio
+1951/52,6,Dessau 05,9,6,6,2,2,2,15,7,meio
 1951/52,6,Erzgebirge Aue,10,6,5,3,0,2,14,11,meio
 1951/52,6,Rotation Babelsberg,11,5,6,2,1,3,11,9,meio
 1951/52,6,Stahl Altenburg,12,5,6,2,1,3,10,13,meio
@@ -1134,7 +1134,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,7,FSV Zwickau,8,8,7,2,4,1,10,7,meio
 1951/52,7,Union Berlin,9,8,7,3,2,2,7,9,meio
 1951/52,7,Rotation Babelsberg,10,7,7,3,1,3,14,9,meio
-1951/52,7,Motor Dessau,11,6,7,2,2,3,15,8,meio
+1951/52,7,Dessau 05,11,6,7,2,2,3,15,8,meio
 1951/52,7,Stahl Thale,12,6,6,3,0,3,9,10,meio
 1951/52,7,Stahl Altenburg,13,5,7,2,1,4,10,16,meio
 1951/52,7,Motor Wismar,14,5,7,2,1,4,6,15,meio
@@ -1153,7 +1153,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,8,Erzgebirge Aue,8,8,7,4,0,3,18,13,meio
 1951/52,8,Stahl Thale,9,8,7,4,0,3,10,10,meio
 1951/52,8,Union Berlin,10,8,8,3,2,3,7,11,meio
-1951/52,8,Motor Dessau,11,7,8,2,3,3,16,9,meio
+1951/52,8,Dessau 05,11,7,8,2,3,3,16,9,meio
 1951/52,8,Rotation Babelsberg,12,7,8,3,1,4,14,11,meio
 1951/52,8,Motor Wismar,13,7,8,3,1,4,9,15,meio
 1951/52,8,Stahl Altenburg,14,5,7,2,1,4,10,16,meio
@@ -1170,7 +1170,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,9,Dynamo Dresden,6,11,9,5,1,3,21,10,meio
 1951/52,9,Stahl Thale,7,10,8,5,0,3,12,10,meio
 1951/52,9,Union Berlin,8,10,9,4,2,3,12,12,meio
-1951/52,9,Motor Dessau,9,9,9,3,3,3,18,10,meio
+1951/52,9,Dessau 05,9,9,9,3,3,3,18,10,meio
 1951/52,9,Erzgebirge Aue,10,9,8,4,1,3,19,14,meio
 1951/52,9,Chemie Leipzig,11,9,8,3,3,2,18,16,meio
 1951/52,9,Rotation Babelsberg,12,7,9,3,1,5,15,13,meio
@@ -1191,7 +1191,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,10,Chemie Leipzig,8,11,9,4,3,2,21,16,meio
 1951/52,10,Union Berlin,9,11,10,4,3,3,13,13,meio
 1951/52,10,Stahl Thale,10,10,9,5,0,4,12,13,meio
-1951/52,10,Motor Dessau,11,9,10,3,3,4,18,13,meio
+1951/52,10,Dessau 05,11,9,10,3,3,4,18,13,meio
 1951/52,10,Rotation Babelsberg,12,9,10,4,1,5,16,13,meio
 1951/52,10,Motor Gera,13,8,9,2,4,3,13,18,meio
 1951/52,10,Motor Wismar,14,7,10,3,1,6,11,19,meio
@@ -1211,7 +1211,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,11,Chemie Leipzig,9,11,10,4,3,3,21,17,meio
 1951/52,11,Rotation Babelsberg,10,11,11,5,1,5,18,14,meio
 1951/52,11,Stahl Thale,11,11,10,5,1,4,14,15,meio
-1951/52,11,Motor Dessau,12,9,11,3,3,5,19,16,meio
+1951/52,11,Dessau 05,12,9,11,3,3,5,19,16,meio
 1951/52,11,Motor Gera,13,9,10,2,5,3,15,20,meio
 1951/52,11,Motor Wismar,14,7,10,3,1,6,11,19,meio
 1951/52,11,Stahl Altenburg,15,7,10,3,1,6,15,24,meio
@@ -1229,7 +1229,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,12,Dynamo Dresden,8,13,11,6,1,4,24,17,meio
 1951/52,12,Chemie Leipzig,9,13,11,5,3,3,23,18,meio
 1951/52,12,Stahl Thale,10,12,11,5,2,4,15,16,meio
-1951/52,12,Motor Dessau,11,11,12,4,3,5,22,16,meio
+1951/52,12,Dessau 05,11,11,12,4,3,5,22,16,meio
 1951/52,12,Rotation Babelsberg,12,11,12,5,1,6,18,15,meio
 1951/52,12,Motor Gera,13,9,11,2,5,4,16,22,meio
 1951/52,12,Aktivist Brieske-Senftenberg,14,8,11,3,2,6,12,19,meio
@@ -1246,7 +1246,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,13,Union Berlin,6,16,13,6,4,3,20,16,meio
 1951/52,13,Erzgebirge Aue,7,14,12,6,2,4,35,21,meio
 1951/52,13,Dynamo Dresden,8,14,12,6,2,4,25,18,meio
-1951/52,13,Motor Dessau,9,13,13,5,3,5,25,18,meio
+1951/52,13,Dessau 05,9,13,13,5,3,5,25,18,meio
 1951/52,13,Chemie Leipzig,10,13,12,5,3,4,25,21,meio
 1951/52,13,Stahl Thale,11,12,12,5,2,5,15,18,meio
 1951/52,13,Rotation Babelsberg,12,11,12,5,1,6,18,15,meio
@@ -1266,7 +1266,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,14,Union Berlin,7,16,14,6,4,4,22,19,meio
 1951/52,14,Erzgebirge Aue,8,15,13,6,3,4,37,23,meio
 1951/52,14,Chemie Leipzig,9,15,13,6,3,4,26,21,meio
-1951/52,14,Motor Dessau,10,13,14,5,3,6,26,20,meio
+1951/52,14,Dessau 05,10,13,14,5,3,6,26,20,meio
 1951/52,14,Rotation Babelsberg,11,12,13,5,2,6,20,17,meio
 1951/52,14,Stahl Thale,12,12,13,5,2,6,18,22,meio
 1951/52,14,Motor Gera,13,11,13,3,5,5,18,27,meio
@@ -1285,7 +1285,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,15,Erzgebirge Aue,7,17,14,7,3,4,38,23,meio
 1951/52,15,Chemie Leipzig,8,17,14,7,3,4,34,22,meio
 1951/52,15,Union Berlin,9,16,14,6,4,4,22,19,meio
-1951/52,15,Motor Dessau,10,15,15,6,3,6,30,21,meio
+1951/52,15,Dessau 05,10,15,15,6,3,6,30,21,meio
 1951/52,15,Stahl Thale,11,14,14,6,2,6,20,23,meio
 1951/52,15,Rotation Babelsberg,12,12,14,5,2,7,20,18,meio
 1951/52,15,Vorwärts Frankfurt/Oder,13,11,14,3,5,6,23,26,meio
@@ -1303,7 +1303,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,16,Erzgebirge Aue,6,19,15,8,3,4,40,23,meio
 1951/52,16,Lokomotive Stendal,7,19,15,9,1,5,30,26,meio
 1951/52,16,Chemie Leipzig,8,18,15,7,4,4,35,23,meio
-1951/52,16,Motor Dessau,9,17,16,7,3,6,31,21,meio
+1951/52,16,Dessau 05,9,17,16,7,3,6,31,21,meio
 1951/52,16,Union Berlin,10,16,15,6,4,5,22,25,meio
 1951/52,16,Stahl Thale,11,15,15,6,3,6,22,25,meio
 1951/52,16,Rotation Babelsberg,12,14,15,6,2,7,22,18,meio
@@ -1323,7 +1323,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,17,Lokomotive Stendal,7,20,16,9,2,5,32,28,meio
 1951/52,17,Erzgebirge Aue,8,19,16,8,3,5,41,25,meio
 1951/52,17,Union Berlin,9,18,16,7,4,5,24,26,meio
-1951/52,17,Motor Dessau,10,17,16,7,3,6,31,21,meio
+1951/52,17,Dessau 05,10,17,16,7,3,6,31,21,meio
 1951/52,17,Rotation Babelsberg,11,16,16,7,2,7,24,19,meio
 1951/52,17,Stahl Thale,12,15,16,6,3,7,23,27,meio
 1951/52,17,Motor Gera,13,14,16,4,6,6,23,32,meio
@@ -1343,7 +1343,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,18,Lokomotive Stendal,8,20,17,9,2,6,33,32,meio
 1951/52,18,Union Berlin,9,19,17,7,5,5,24,26,meio
 1951/52,18,Rotation Babelsberg,10,18,17,8,2,7,26,19,meio
-1951/52,18,Motor Dessau,11,17,17,7,3,7,31,25,meio
+1951/52,18,Dessau 05,11,17,17,7,3,7,31,25,meio
 1951/52,18,Stahl Thale,12,16,17,6,4,7,24,28,meio
 1951/52,18,Aktivist Brieske-Senftenberg,13,14,17,5,4,8,29,30,meio
 1951/52,18,Motor Gera,14,14,17,4,6,7,23,34,meio
@@ -1362,7 +1362,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,19,Lokomotive Stendal,8,22,18,10,2,6,36,34,meio
 1951/52,19,Union Berlin,9,21,18,8,5,5,25,26,meio
 1951/52,19,Rotation Babelsberg,10,20,18,9,2,7,28,20,meio
-1951/52,19,Motor Dessau,11,17,18,7,3,8,33,28,meio
+1951/52,19,Dessau 05,11,17,18,7,3,8,33,28,meio
 1951/52,19,Stahl Thale,12,16,18,6,4,8,24,29,meio
 1951/52,19,Vorwärts Frankfurt/Oder,13,15,18,4,7,7,30,33,meio
 1951/52,19,Motor Gera,14,15,18,4,7,7,25,36,meio
@@ -1381,7 +1381,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,20,Dynamo Dresden,8,23,19,10,3,6,38,31,meio
 1951/52,20,Union Berlin,9,23,19,9,5,5,27,27,meio
 1951/52,20,Rotation Babelsberg,10,22,19,10,2,7,31,22,meio
-1951/52,20,Motor Dessau,11,19,19,8,3,8,34,28,meio
+1951/52,20,Dessau 05,11,19,19,8,3,8,34,28,meio
 1951/52,20,Vorwärts Frankfurt/Oder,12,17,19,5,7,7,35,34,meio
 1951/52,20,Aktivist Brieske-Senftenberg,13,16,19,6,4,9,33,38,meio
 1951/52,20,Stahl Thale,14,16,19,6,4,9,24,30,meio
@@ -1400,7 +1400,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,21,Rot-Weiß Erfurt,8,23,20,9,5,6,33,24,meio
 1951/52,21,Union Berlin,9,23,20,9,5,6,28,29,meio
 1951/52,21,Rotation Babelsberg,10,22,20,10,2,8,33,25,meio
-1951/52,21,Motor Dessau,11,19,20,8,3,9,35,30,meio
+1951/52,21,Dessau 05,11,19,20,8,3,9,35,30,meio
 1951/52,21,Vorwärts Frankfurt/Oder,12,19,20,6,7,7,37,34,meio
 1951/52,21,Aktivist Brieske-Senftenberg,13,18,20,7,4,9,39,40,meio
 1951/52,21,Stahl Thale,14,18,20,7,4,9,26,31,meio
@@ -1420,7 +1420,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,22,Rotation Babelsberg,9,24,21,11,2,8,36,26,meio
 1951/52,22,Union Berlin,10,23,21,9,5,7,29,31,meio
 1951/52,22,Stahl Thale,11,20,21,8,4,9,29,33,meio
-1951/52,22,Motor Dessau,12,19,21,8,3,10,36,33,meio
+1951/52,22,Dessau 05,12,19,21,8,3,10,36,33,meio
 1951/52,22,Vorwärts Frankfurt/Oder,13,19,21,6,7,8,38,36,meio
 1951/52,22,Aktivist Brieske-Senftenberg,14,18,20,7,4,9,39,40,meio
 1951/52,22,Motor Gera,15,18,21,5,8,8,30,40,meio
@@ -1439,7 +1439,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,23,Rot-Weiß Erfurt,9,25,22,10,5,7,35,29,meio
 1951/52,23,Union Berlin,10,23,22,9,5,8,29,33,meio
 1951/52,23,Stahl Thale,11,22,22,9,4,9,34,33,meio
-1951/52,23,Motor Dessau,12,20,22,8,4,10,37,34,meio
+1951/52,23,Dessau 05,12,20,22,8,4,10,37,34,meio
 1951/52,23,Aktivist Brieske-Senftenberg,13,20,21,8,4,9,41,41,meio
 1951/52,23,Motor Gera,14,20,22,6,8,8,31,40,meio
 1951/52,23,Vorwärts Frankfurt/Oder,15,19,22,6,7,9,38,38,meio
@@ -1459,7 +1459,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,24,Union Berlin,10,25,23,10,5,8,34,35,meio
 1951/52,24,Aktivist Brieske-Senftenberg,11,22,22,9,4,9,45,42,meio
 1951/52,24,Stahl Thale,12,22,23,9,4,10,34,36,meio
-1951/52,24,Motor Dessau,13,21,23,8,5,10,39,36,meio
+1951/52,24,Dessau 05,13,21,23,8,5,10,39,36,meio
 1951/52,24,Motor Gera,14,20,23,6,8,9,33,47,meio
 1951/52,24,Vorwärts Frankfurt/Oder,15,19,23,6,7,10,40,41,meio
 1951/52,24,Motor Wismar,16,16,23,7,2,14,34,49,rebaixamento
@@ -1477,7 +1477,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,25,Lokomotive Stendal,9,27,24,12,3,9,48,45,meio
 1951/52,25,Union Berlin,10,25,24,10,5,9,35,40,meio
 1951/52,25,Aktivist Brieske-Senftenberg,11,24,23,10,4,9,47,43,meio
-1951/52,25,Motor Dessau,12,23,24,9,5,10,44,38,meio
+1951/52,25,Dessau 05,12,23,24,9,5,10,44,38,meio
 1951/52,25,Stahl Thale,13,22,23,9,4,10,34,36,meio
 1951/52,25,Vorwärts Frankfurt/Oder,14,21,24,7,7,10,45,42,meio
 1951/52,25,Motor Gera,15,20,24,6,8,10,33,49,meio
@@ -1495,7 +1495,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,26,Lokomotive Stendal,8,29,25,13,3,9,52,46,meio
 1951/52,26,Rotation Babelsberg,9,28,25,13,2,10,44,37,meio
 1951/52,26,Union Berlin,10,27,25,11,5,9,41,42,meio
-1951/52,26,Motor Dessau,11,25,25,10,5,10,48,41,meio
+1951/52,26,Dessau 05,11,25,25,10,5,10,48,41,meio
 1951/52,26,Aktivist Brieske-Senftenberg,12,25,24,10,5,9,48,44,meio
 1951/52,26,Stahl Thale,13,23,24,9,5,10,35,37,meio
 1951/52,26,Vorwärts Frankfurt/Oder,14,21,25,7,7,11,46,46,meio
@@ -1513,7 +1513,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,27,Rotation Babelsberg,7,30,26,14,2,10,47,39,meio
 1951/52,27,Rot-Weiß Erfurt,8,29,26,12,5,9,45,34,meio
 1951/52,27,Lokomotive Stendal,9,29,26,13,3,10,54,49,meio
-1951/52,27,Motor Dessau,10,27,26,11,5,10,49,41,meio
+1951/52,27,Dessau 05,10,27,26,11,5,10,49,41,meio
 1951/52,27,Union Berlin,11,27,26,11,5,10,41,46,meio
 1951/52,27,Aktivist Brieske-Senftenberg,12,25,25,10,5,10,48,46,meio
 1951/52,27,Stahl Thale,13,24,25,9,6,10,36,38,meio
@@ -1533,7 +1533,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,28,Rot-Weiß Erfurt,8,31,27,13,5,9,47,35,meio
 1951/52,28,Lokomotive Stendal,9,31,27,14,3,10,57,51,meio
 1951/52,28,Aktivist Brieske-Senftenberg,10,27,26,11,5,10,53,49,meio
-1951/52,28,Motor Dessau,11,27,27,11,5,11,49,46,meio
+1951/52,28,Dessau 05,11,27,27,11,5,11,49,46,meio
 1951/52,28,Union Berlin,12,27,27,11,5,11,41,50,meio
 1951/52,28,Stahl Thale,13,24,26,9,6,11,38,41,meio
 1951/52,28,Motor Gera,14,22,26,7,8,11,35,51,meio
@@ -1552,7 +1552,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,29,Rotation Babelsberg,8,33,28,15,3,10,56,43,meio
 1951/52,29,Lokomotive Stendal,9,33,28,15,3,10,62,53,meio
 1951/52,29,Aktivist Brieske-Senftenberg,10,27,27,11,5,11,54,53,meio
-1951/52,29,Motor Dessau,11,27,28,11,5,12,51,51,meio
+1951/52,29,Dessau 05,11,27,28,11,5,12,51,51,meio
 1951/52,29,Union Berlin,12,27,28,11,5,12,43,55,meio
 1951/52,29,Stahl Thale,13,26,27,10,6,11,41,42,meio
 1951/52,29,Motor Gera,14,24,27,8,8,11,40,53,meio
@@ -1571,7 +1571,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,30,Rotation Babelsberg,8,33,29,15,3,11,56,44,meio
 1951/52,30,Lokomotive Stendal,9,33,29,15,3,11,64,56,meio
 1951/52,30,Aktivist Brieske-Senftenberg,10,29,28,12,5,11,55,53,meio
-1951/52,30,Motor Dessau,11,29,29,12,5,12,53,52,meio
+1951/52,30,Dessau 05,11,29,29,12,5,12,53,52,meio
 1951/52,30,Union Berlin,12,27,29,11,5,13,44,57,meio
 1951/52,30,Stahl Thale,13,26,28,10,6,12,42,44,meio
 1951/52,30,Motor Gera,14,26,28,9,8,11,42,54,meio
@@ -1589,7 +1589,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,31,Rotation Babelsberg,7,34,30,15,4,11,59,47,meio
 1951/52,31,Erzgebirge Aue,8,33,29,13,7,9,64,49,meio
 1951/52,31,Lokomotive Stendal,9,33,30,15,3,12,66,60,meio
-1951/52,31,Motor Dessau,10,31,30,13,5,12,57,54,meio
+1951/52,31,Dessau 05,10,31,30,13,5,12,57,54,meio
 1951/52,31,Aktivist Brieske-Senftenberg,11,30,29,12,6,11,58,56,meio
 1951/52,31,Stahl Thale,12,28,29,11,6,12,43,44,meio
 1951/52,31,Union Berlin,13,28,30,11,6,13,45,58,meio
@@ -1609,7 +1609,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,32,Rotation Babelsberg,8,34,30,15,4,11,59,47,meio
 1951/52,32,Lokomotive Stendal,9,33,31,15,3,13,66,62,meio
 1951/52,32,Aktivist Brieske-Senftenberg,10,32,30,13,6,11,61,58,meio
-1951/52,32,Motor Dessau,11,32,31,13,6,12,59,56,meio
+1951/52,32,Dessau 05,11,32,31,13,6,12,59,56,meio
 1951/52,32,Union Berlin,12,30,31,12,6,13,46,58,meio
 1951/52,32,Stahl Thale,13,28,30,11,6,13,44,48,meio
 1951/52,32,Motor Gera,14,28,30,10,8,12,49,59,meio
@@ -1628,7 +1628,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,33,Rot-Weiß Erfurt,8,35,32,15,5,12,50,39,meio
 1951/52,33,Lokomotive Stendal,9,35,32,16,3,13,67,62,meio
 1951/52,33,Aktivist Brieske-Senftenberg,10,32,31,13,6,12,61,63,meio
-1951/52,33,Motor Dessau,11,32,32,13,6,13,59,61,meio
+1951/52,33,Dessau 05,11,32,32,13,6,13,59,61,meio
 1951/52,33,Union Berlin,12,30,32,12,6,14,46,60,meio
 1951/52,33,Stahl Thale,13,28,31,11,6,14,44,50,meio
 1951/52,33,Motor Gera,14,28,31,10,8,13,51,62,meio
@@ -1647,7 +1647,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,34,Erzgebirge Aue,8,36,32,14,8,10,68,55,meio
 1951/52,34,Lokomotive Stendal,9,35,33,16,3,14,67,64,meio
 1951/52,34,Aktivist Brieske-Senftenberg,10,34,32,14,6,12,64,64,meio
-1951/52,34,Motor Dessau,11,32,33,13,6,14,59,64,meio
+1951/52,34,Dessau 05,11,32,33,13,6,14,59,64,meio
 1951/52,34,Stahl Thale,12,30,32,12,6,14,47,50,meio
 1951/52,34,Union Berlin,13,30,32,12,6,14,46,60,meio
 1951/52,34,Motor Gera,14,28,32,10,8,14,51,66,meio
@@ -1666,7 +1666,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,35,Erzgebirge Aue,8,36,33,14,8,11,70,59,meio
 1951/52,35,Lokomotive Stendal,9,35,33,16,3,14,67,64,meio
 1951/52,35,Aktivist Brieske-Senftenberg,10,34,33,14,6,13,65,66,meio
-1951/52,35,Motor Dessau,11,32,34,13,6,15,59,65,meio
+1951/52,35,Dessau 05,11,32,34,13,6,15,59,65,meio
 1951/52,35,Union Berlin,12,32,33,13,6,14,48,61,meio
 1951/52,35,Stahl Thale,13,31,33,12,7,14,47,50,meio
 1951/52,35,Vorwärts Frankfurt/Oder,14,28,33,10,8,15,54,56,meio
@@ -1686,7 +1686,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,36,Aktivist Brieske-Senftenberg,9,36,34,15,6,13,67,66,meio
 1951/52,36,Lokomotive Stendal,10,35,34,16,3,15,67,66,meio
 1951/52,36,Union Berlin,11,33,34,13,7,14,49,62,meio
-1951/52,36,Motor Dessau,12,32,34,13,6,15,59,65,meio
+1951/52,36,Dessau 05,12,32,34,13,6,15,59,65,meio
 1951/52,36,Stahl Thale,13,31,34,12,7,15,48,53,meio
 1951/52,36,Motor Gera,14,30,34,11,8,15,54,69,meio
 1951/52,36,Vorwärts Frankfurt/Oder,15,28,34,10,8,16,55,58,meio
@@ -1704,7 +1704,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,37,Erzgebirge Aue,8,38,35,14,10,11,72,61,meio
 1951/52,37,Lokomotive Stendal,9,36,35,16,4,15,68,67,meio
 1951/52,37,Aktivist Brieske-Senftenberg,10,36,35,15,6,14,68,73,meio
-1951/52,37,Motor Dessau,11,34,35,14,6,15,66,66,meio
+1951/52,37,Dessau 05,11,34,35,14,6,15,66,66,meio
 1951/52,37,Union Berlin,12,33,35,13,7,15,50,64,meio
 1951/52,37,Stahl Thale,13,31,35,12,7,16,50,56,meio
 1951/52,37,Motor Gera,14,30,35,11,8,16,56,72,meio
@@ -1724,7 +1724,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,38,Aktivist Brieske-Senftenberg,9,38,36,16,6,14,72,74,meio
 1951/52,38,Lokomotive Stendal,10,37,36,16,5,15,70,69,meio
 1951/52,38,Union Berlin,11,35,36,14,7,15,53,66,meio
-1951/52,38,Motor Dessau,12,34,36,14,6,16,67,69,meio
+1951/52,38,Dessau 05,12,34,36,14,6,16,67,69,meio
 1951/52,38,Stahl Thale,13,31,36,12,7,17,52,59,meio
 1951/52,38,Motor Gera,14,31,36,11,9,16,56,72,meio
 1951/52,38,Vorwärts Frankfurt/Oder,15,30,36,10,10,16,57,60,meio
@@ -1734,8 +1734,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951/52,38,VfB Pankow,19,16,36,5,6,25,38,94,rebaixamento
 1952/53,1,Aktivist Brieske-Senftenberg,1,2,1,1,0,0,6,1,titulo
 1952/53,1,Lokomotive Stendal,2,2,1,1,0,0,3,0,meio
-1952/53,1,Erzgebirge Aue,3,2,1,1,0,0,3,1,meio
-1952/53,1,Dynamo Dresden,4,2,1,1,0,0,3,1,meio
+1952/53,1,Dynamo Dresden,3,2,1,1,0,0,3,1,meio
+1952/53,1,Erzgebirge Aue,4,2,1,1,0,0,3,1,meio
 1952/53,1,Einheit Dresden,5,2,1,1,0,0,2,0,meio
 1952/53,1,Stahl Thale,6,2,1,1,0,0,3,2,meio
 1952/53,1,Vorwärts Frankfurt/Oder,7,2,1,1,0,0,2,1,meio
@@ -1743,8 +1743,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,1,Hallescher FC,9,0,1,0,0,1,2,3,meio
 1952/53,1,FSV Zwickau,10,0,1,0,0,1,1,2,meio
 1952/53,1,Chemie Leipzig,11,0,1,0,0,1,1,2,meio
-1952/53,1,Rot-Weiß Erfurt,12,0,1,0,0,1,1,3,meio
-1952/53,1,Motor Dessau,13,0,1,0,0,1,1,3,meio
+1952/53,1,Dessau 05,12,0,1,0,0,1,1,3,meio
+1952/53,1,Rot-Weiß Erfurt,13,0,1,0,0,1,1,3,meio
 1952/53,1,Hansa Rostock,14,0,1,0,0,1,0,2,rebaixamento
 1952/53,1,Union Berlin,15,0,1,0,0,1,0,3,rebaixamento
 1952/53,1,Rotation Babelsberg,16,0,1,0,0,1,1,6,rebaixamento
@@ -1763,7 +1763,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,2,Chemie Leipzig,13,1,2,0,1,1,3,4,meio
 1952/53,2,Hansa Rostock,14,1,2,0,1,1,2,4,rebaixamento
 1952/53,2,Carl Zeiss Jena,15,0,1,0,0,1,0,2,rebaixamento
-1952/53,2,Motor Dessau,16,0,2,0,0,2,1,6,rebaixamento
+1952/53,2,Dessau 05,16,0,2,0,0,2,1,6,rebaixamento
 1952/53,2,Rotation Babelsberg,17,0,2,0,0,2,3,10,rebaixamento
 1952/53,3,Dynamo Dresden,1,5,3,2,1,0,8,3,titulo
 1952/53,3,Aktivist Brieske-Senftenberg,2,4,2,2,0,0,8,1,meio
@@ -1779,7 +1779,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,3,Rot-Weiß Erfurt,12,2,3,1,0,2,6,7,meio
 1952/53,3,Hallescher FC,13,2,3,1,0,2,5,6,meio
 1952/53,3,Union Berlin,14,2,3,1,0,2,4,5,rebaixamento
-1952/53,3,Motor Dessau,15,2,3,1,0,2,3,7,rebaixamento
+1952/53,3,Dessau 05,15,2,3,1,0,2,3,7,rebaixamento
 1952/53,3,Carl Zeiss Jena,16,0,2,0,0,2,0,8,rebaixamento
 1952/53,3,Rotation Babelsberg,17,0,3,0,0,3,3,12,rebaixamento
 1952/53,4,Dynamo Dresden,1,6,4,2,2,0,8,3,titulo
@@ -1795,7 +1795,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,4,Vorwärts Frankfurt/Oder,11,4,4,2,0,2,7,8,meio
 1952/53,4,Stahl Thale,12,4,4,1,2,1,5,6,meio
 1952/53,4,Wismut Gera,13,3,3,1,1,1,3,3,meio
-1952/53,4,Motor Dessau,14,3,4,1,1,2,4,8,rebaixamento
+1952/53,4,Dessau 05,14,3,4,1,1,2,4,8,rebaixamento
 1952/53,4,Union Berlin,15,2,4,1,0,3,6,8,rebaixamento
 1952/53,4,Carl Zeiss Jena,16,0,3,0,0,3,1,10,rebaixamento
 1952/53,4,Rotation Babelsberg,17,0,4,0,0,4,4,14,rebaixamento
@@ -1813,7 +1813,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,5,Rot-Weiß Erfurt,12,4,5,2,0,3,9,10,meio
 1952/53,5,Vorwärts Frankfurt/Oder,13,4,5,2,0,3,9,13,meio
 1952/53,5,Wismut Gera,14,3,4,1,1,2,4,5,rebaixamento
-1952/53,5,Motor Dessau,15,3,5,1,1,3,4,9,rebaixamento
+1952/53,5,Dessau 05,15,3,5,1,1,3,4,9,rebaixamento
 1952/53,5,Rotation Babelsberg,16,2,5,1,0,4,6,15,rebaixamento
 1952/53,5,Carl Zeiss Jena,17,0,4,0,0,4,2,12,rebaixamento
 1952/53,6,Chemie Leipzig,1,9,6,4,1,1,16,8,titulo
@@ -1830,7 +1830,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,6,FSV Zwickau,12,4,5,1,2,2,6,6,meio
 1952/53,6,Union Berlin,13,4,6,2,0,4,9,11,meio
 1952/53,6,Wismut Gera,14,3,5,1,1,3,4,8,rebaixamento
-1952/53,6,Motor Dessau,15,3,6,1,1,4,4,13,rebaixamento
+1952/53,6,Dessau 05,15,3,6,1,1,4,4,13,rebaixamento
 1952/53,6,Carl Zeiss Jena,16,2,5,1,0,4,6,12,rebaixamento
 1952/53,6,Rotation Babelsberg,17,2,6,1,0,5,8,19,rebaixamento
 1952/53,7,Chemie Leipzig,1,11,7,5,1,1,19,9,titulo
@@ -1847,7 +1847,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,7,FSV Zwickau,12,6,6,2,2,2,7,6,meio
 1952/53,7,Wismut Gera,13,5,6,2,1,3,6,9,meio
 1952/53,7,Union Berlin,14,4,7,2,0,5,9,12,rebaixamento
-1952/53,7,Motor Dessau,15,3,7,1,1,5,4,14,rebaixamento
+1952/53,7,Dessau 05,15,3,7,1,1,5,4,14,rebaixamento
 1952/53,7,Carl Zeiss Jena,16,2,6,1,0,5,7,14,rebaixamento
 1952/53,7,Rotation Babelsberg,17,2,7,1,0,6,8,22,rebaixamento
 1952/53,8,Lokomotive Stendal,1,12,7,6,0,1,18,9,titulo
@@ -1865,7 +1865,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,8,FSV Zwickau,13,6,7,2,2,3,8,9,meio
 1952/53,8,Wismut Gera,14,5,7,2,1,4,6,12,rebaixamento
 1952/53,8,Rotation Babelsberg,15,4,8,2,0,6,13,22,rebaixamento
-1952/53,8,Motor Dessau,16,3,8,1,1,6,4,19,rebaixamento
+1952/53,8,Dessau 05,16,3,8,1,1,6,4,19,rebaixamento
 1952/53,8,Carl Zeiss Jena,17,2,7,1,0,6,7,15,rebaixamento
 1952/53,9,Lokomotive Stendal,1,13,8,6,1,1,19,10,titulo
 1952/53,9,Erzgebirge Aue,2,13,8,6,1,1,16,8,meio
@@ -1882,7 +1882,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,9,Union Berlin,13,6,9,3,0,6,12,13,meio
 1952/53,9,Wismut Gera,14,5,8,2,1,5,7,14,rebaixamento
 1952/53,9,Rotation Babelsberg,15,5,9,2,1,6,15,24,rebaixamento
-1952/53,9,Motor Dessau,16,4,9,1,2,6,5,20,rebaixamento
+1952/53,9,Dessau 05,16,4,9,1,2,6,5,20,rebaixamento
 1952/53,9,Carl Zeiss Jena,17,2,8,1,0,7,8,18,rebaixamento
 1952/53,10,Lokomotive Stendal,1,15,9,7,1,1,21,10,titulo
 1952/53,10,Erzgebirge Aue,2,14,9,6,2,1,17,9,meio
@@ -1899,7 +1899,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,10,Hallescher FC,13,7,9,3,1,5,13,16,meio
 1952/53,10,Rotation Babelsberg,14,5,10,2,1,7,15,27,rebaixamento
 1952/53,10,Wismut Gera,15,5,9,2,1,6,9,23,rebaixamento
-1952/53,10,Motor Dessau,16,4,10,1,2,7,5,23,rebaixamento
+1952/53,10,Dessau 05,16,4,10,1,2,7,5,23,rebaixamento
 1952/53,10,Carl Zeiss Jena,17,2,9,1,0,8,8,20,rebaixamento
 1952/53,11,Lokomotive Stendal,1,16,10,7,2,1,22,11,titulo
 1952/53,11,Erzgebirge Aue,2,16,10,7,2,1,19,10,meio
@@ -1915,7 +1915,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,11,Union Berlin,12,9,11,4,1,6,17,16,meio
 1952/53,11,Hallescher FC,13,8,10,3,2,5,13,16,meio
 1952/53,11,Rotation Babelsberg,14,7,11,3,1,7,20,27,rebaixamento
-1952/53,11,Motor Dessau,15,6,11,2,2,7,11,26,rebaixamento
+1952/53,11,Dessau 05,15,6,11,2,2,7,11,26,rebaixamento
 1952/53,11,Wismut Gera,16,5,10,2,1,7,9,24,rebaixamento
 1952/53,11,Carl Zeiss Jena,17,3,10,1,1,8,8,20,rebaixamento
 1952/53,12,Lokomotive Stendal,1,16,11,7,2,2,22,13,titulo
@@ -1933,7 +1933,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,12,Hallescher FC,13,8,11,3,2,6,13,19,meio
 1952/53,12,Rotation Babelsberg,14,8,12,3,2,7,21,28,rebaixamento
 1952/53,12,Wismut Gera,15,7,11,3,1,7,11,25,rebaixamento
-1952/53,12,Motor Dessau,16,6,11,2,2,7,11,26,rebaixamento
+1952/53,12,Dessau 05,16,6,11,2,2,7,11,26,rebaixamento
 1952/53,12,Carl Zeiss Jena,17,5,11,2,1,8,9,20,rebaixamento
 1952/53,13,Lokomotive Stendal,1,18,12,8,2,2,25,14,titulo
 1952/53,13,Erzgebirge Aue,2,16,12,7,2,3,22,16,meio
@@ -1949,7 +1949,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,13,Union Berlin,12,12,13,5,2,6,22,20,meio
 1952/53,13,Rotation Babelsberg,13,10,13,4,2,7,25,28,meio
 1952/53,13,Hallescher FC,14,10,12,4,2,6,17,20,rebaixamento
-1952/53,13,Motor Dessau,15,7,12,2,3,7,11,26,rebaixamento
+1952/53,13,Dessau 05,15,7,12,2,3,7,11,26,rebaixamento
 1952/53,13,Wismut Gera,16,7,12,3,1,8,12,28,rebaixamento
 1952/53,13,Carl Zeiss Jena,17,5,12,2,1,9,9,24,rebaixamento
 1952/53,14,Lokomotive Stendal,1,18,13,8,2,3,27,17,titulo
@@ -1966,7 +1966,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,14,Vorwärts Frankfurt/Oder,12,13,13,5,3,5,21,25,meio
 1952/53,14,Rotation Babelsberg,13,12,14,5,2,7,28,30,meio
 1952/53,14,Hallescher FC,14,10,13,4,2,7,17,21,rebaixamento
-1952/53,14,Motor Dessau,15,8,13,2,4,7,12,27,rebaixamento
+1952/53,14,Dessau 05,15,8,13,2,4,7,12,27,rebaixamento
 1952/53,14,Wismut Gera,16,8,13,3,2,8,13,29,rebaixamento
 1952/53,14,Carl Zeiss Jena,17,7,13,3,1,9,13,24,rebaixamento
 1952/53,15,Erzgebirge Aue,1,19,14,8,3,3,27,17,titulo
@@ -1985,7 +1985,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,15,Hallescher FC,14,11,14,4,3,7,17,21,rebaixamento
 1952/53,15,Carl Zeiss Jena,15,9,14,4,1,9,15,25,rebaixamento
 1952/53,15,Wismut Gera,16,8,14,3,2,9,13,30,rebaixamento
-1952/53,15,Motor Dessau,17,8,14,2,4,8,13,32,rebaixamento
+1952/53,15,Dessau 05,17,8,14,2,4,8,13,32,rebaixamento
 1952/53,16,Lokomotive Stendal,1,20,15,9,2,4,30,19,titulo
 1952/53,16,Erzgebirge Aue,2,19,15,8,3,4,27,19,meio
 1952/53,16,Stahl Thale,3,19,15,6,7,2,22,16,meio
@@ -2002,7 +2002,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,16,Hallescher FC,14,11,15,4,3,8,19,24,rebaixamento
 1952/53,16,Wismut Gera,15,10,15,4,2,9,16,32,rebaixamento
 1952/53,16,Carl Zeiss Jena,16,9,15,4,1,10,15,31,rebaixamento
-1952/53,16,Motor Dessau,17,8,15,2,4,9,15,35,rebaixamento
+1952/53,16,Dessau 05,17,8,15,2,4,9,15,35,rebaixamento
 1952/53,17,Erzgebirge Aue,1,21,16,9,3,4,28,19,titulo
 1952/53,17,Lokomotive Stendal,2,20,16,9,2,5,32,22,meio
 1952/53,17,Einheit Dresden,3,20,16,9,2,5,34,27,meio
@@ -2019,7 +2019,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,17,Hallescher FC,14,13,16,5,3,8,20,24,rebaixamento
 1952/53,17,Wismut Gera,15,10,16,4,2,10,16,35,rebaixamento
 1952/53,17,Carl Zeiss Jena,16,9,16,4,1,11,15,32,rebaixamento
-1952/53,17,Motor Dessau,17,8,16,2,4,10,16,37,rebaixamento
+1952/53,17,Dessau 05,17,8,16,2,4,10,16,37,rebaixamento
 1952/53,18,Erzgebirge Aue,1,23,17,10,3,4,29,19,titulo
 1952/53,18,FSV Zwickau,2,22,17,10,2,5,28,19,meio
 1952/53,18,Einheit Dresden,3,21,17,9,3,5,36,29,meio
@@ -2036,7 +2036,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,18,Hallescher FC,14,15,17,6,3,8,23,24,rebaixamento
 1952/53,18,Wismut Gera,15,10,17,4,2,11,16,38,rebaixamento
 1952/53,18,Carl Zeiss Jena,16,9,16,4,1,11,15,32,rebaixamento
-1952/53,18,Motor Dessau,17,8,17,2,4,11,16,39,rebaixamento
+1952/53,18,Dessau 05,17,8,17,2,4,11,16,39,rebaixamento
 1952/53,19,Erzgebirge Aue,1,26,19,11,4,4,32,20,titulo
 1952/53,19,FSV Zwickau,2,24,19,11,2,6,30,22,meio
 1952/53,19,Stahl Thale,3,23,19,8,7,4,27,22,meio
@@ -2051,7 +2051,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,19,Rotation Babelsberg,12,18,19,7,4,8,40,37,meio
 1952/53,19,Hallescher FC,13,17,19,7,3,9,29,27,meio
 1952/53,19,Union Berlin,14,17,19,7,3,9,27,28,rebaixamento
-1952/53,19,Motor Dessau,15,12,19,4,4,11,22,40,rebaixamento
+1952/53,19,Dessau 05,15,12,19,4,4,11,22,40,rebaixamento
 1952/53,19,Wismut Gera,16,10,18,4,2,12,16,39,rebaixamento
 1952/53,19,Carl Zeiss Jena,17,9,18,4,1,13,16,36,rebaixamento
 1952/53,21,Erzgebirge Aue,1,28,20,12,4,4,34,20,titulo
@@ -2068,7 +2068,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,21,Hallescher FC,12,19,20,8,3,9,31,28,meio
 1952/53,21,Vorwärts Frankfurt/Oder,13,19,20,8,3,9,32,36,meio
 1952/53,21,Union Berlin,14,17,20,7,3,10,28,32,rebaixamento
-1952/53,21,Motor Dessau,15,14,20,5,4,11,26,41,rebaixamento
+1952/53,21,Dessau 05,15,14,20,5,4,11,26,41,rebaixamento
 1952/53,21,Wismut Gera,16,10,19,4,2,13,17,41,rebaixamento
 1952/53,21,Carl Zeiss Jena,17,9,19,4,1,14,16,38,rebaixamento
 1952/53,22,Erzgebirge Aue,1,28,21,12,4,5,37,25,titulo
@@ -2085,7 +2085,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,22,Vorwärts Frankfurt/Oder,12,20,21,8,4,9,33,37,meio
 1952/53,22,Hallescher FC,13,19,21,8,3,10,32,30,meio
 1952/53,22,Union Berlin,14,19,21,8,3,10,32,32,rebaixamento
-1952/53,22,Motor Dessau,15,16,21,6,4,11,28,42,rebaixamento
+1952/53,22,Dessau 05,15,16,21,6,4,11,28,42,rebaixamento
 1952/53,22,Wismut Gera,16,10,20,4,2,14,17,43,rebaixamento
 1952/53,22,Carl Zeiss Jena,17,9,20,4,1,15,16,41,rebaixamento
 1952/53,23,Erzgebirge Aue,1,28,21,12,4,5,37,25,titulo
@@ -2102,7 +2102,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,23,Union Berlin,12,21,22,9,3,10,33,32,meio
 1952/53,23,Vorwärts Frankfurt/Oder,13,20,22,8,4,10,33,38,meio
 1952/53,23,Hallescher FC,14,19,22,8,3,11,34,33,rebaixamento
-1952/53,23,Motor Dessau,15,18,22,7,4,11,30,42,rebaixamento
+1952/53,23,Dessau 05,15,18,22,7,4,11,30,42,rebaixamento
 1952/53,23,Wismut Gera,16,10,21,4,2,15,18,46,rebaixamento
 1952/53,23,Carl Zeiss Jena,17,9,21,4,1,16,16,43,rebaixamento
 1952/53,24,Chemie Leipzig,1,28,23,11,6,6,42,32,titulo
@@ -2119,7 +2119,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,24,Hansa Rostock,12,23,23,9,5,9,41,44,meio
 1952/53,24,Vorwärts Frankfurt/Oder,13,22,23,9,4,10,37,40,meio
 1952/53,24,Hallescher FC,14,20,23,8,4,11,36,35,rebaixamento
-1952/53,24,Motor Dessau,15,20,23,8,4,11,34,42,rebaixamento
+1952/53,24,Dessau 05,15,20,23,8,4,11,34,42,rebaixamento
 1952/53,24,Carl Zeiss Jena,16,11,22,5,1,16,17,43,rebaixamento
 1952/53,24,Wismut Gera,17,10,22,4,2,16,18,47,rebaixamento
 1952/53,25,Chemie Leipzig,1,30,24,12,6,6,45,33,titulo
@@ -2134,7 +2134,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,25,Rotation Babelsberg,10,24,24,10,4,10,48,46,meio
 1952/53,25,Union Berlin,11,23,24,10,3,11,36,35,meio
 1952/53,25,Lokomotive Stendal,12,23,23,10,3,10,39,42,meio
-1952/53,25,Motor Dessau,13,22,24,9,4,11,42,43,meio
+1952/53,25,Dessau 05,13,22,24,9,4,11,42,43,meio
 1952/53,25,Vorwärts Frankfurt/Oder,14,22,24,9,4,11,38,42,rebaixamento
 1952/53,25,Hallescher FC,15,20,24,8,4,12,37,37,rebaixamento
 1952/53,25,Wismut Gera,16,12,23,5,2,16,21,48,rebaixamento
@@ -2151,7 +2151,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,26,Hansa Rostock,10,25,25,10,5,10,45,50,meio
 1952/53,26,Rotation Babelsberg,11,24,25,10,4,11,48,47,meio
 1952/53,26,Lokomotive Stendal,12,24,24,10,4,10,42,45,meio
-1952/53,26,Motor Dessau,13,23,25,9,5,11,44,45,meio
+1952/53,26,Dessau 05,13,23,25,9,5,11,44,45,meio
 1952/53,26,Hallescher FC,14,22,25,9,4,12,42,38,rebaixamento
 1952/53,26,Vorwärts Frankfurt/Oder,15,22,25,9,4,12,39,47,rebaixamento
 1952/53,26,Carl Zeiss Jena,16,13,24,6,1,17,22,50,rebaixamento
@@ -2165,7 +2165,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,27,Rot-Weiß Erfurt,7,27,26,11,5,10,46,40,meio
 1952/53,27,Union Berlin,8,27,26,12,3,11,40,35,meio
 1952/53,27,Stahl Thale,9,27,25,10,7,8,35,37,meio
-1952/53,27,Motor Dessau,10,25,26,10,5,11,51,47,meio
+1952/53,27,Dessau 05,10,25,26,10,5,11,51,47,meio
 1952/53,27,Lokomotive Stendal,11,25,25,10,5,10,45,48,meio
 1952/53,27,Hansa Rostock,12,25,26,10,5,11,45,51,meio
 1952/53,27,Rotation Babelsberg,13,24,26,10,4,12,50,51,meio
@@ -2181,7 +2181,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,28,Einheit Dresden,6,29,26,12,5,9,53,42,meio
 1952/53,28,Stahl Thale,7,29,26,11,7,8,39,39,meio
 1952/53,28,Rot-Weiß Erfurt,8,28,27,11,6,10,47,41,meio
-1952/53,28,Motor Dessau,9,27,27,11,5,11,54,49,meio
+1952/53,28,Dessau 05,9,27,27,11,5,11,54,49,meio
 1952/53,28,Union Berlin,10,27,27,12,3,12,40,36,meio
 1952/53,28,Lokomotive Stendal,11,26,26,10,6,10,46,49,meio
 1952/53,28,Hansa Rostock,12,26,27,10,6,11,46,52,meio
@@ -2199,7 +2199,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,29,Einheit Dresden,7,30,27,12,6,9,56,45,meio
 1952/53,29,Rot-Weiß Erfurt,8,30,28,12,6,10,49,42,meio
 1952/53,29,Lokomotive Stendal,9,28,27,11,6,10,51,50,meio
-1952/53,29,Motor Dessau,10,27,27,11,5,11,54,49,meio
+1952/53,29,Dessau 05,10,27,27,11,5,11,54,49,meio
 1952/53,29,Union Berlin,11,27,28,12,3,13,42,39,meio
 1952/53,29,Rotation Babelsberg,12,27,28,11,5,12,54,54,meio
 1952/53,29,Hansa Rostock,13,26,28,10,6,12,47,57,meio
@@ -2216,7 +2216,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,30,Stahl Thale,7,32,28,12,8,8,41,40,meio
 1952/53,30,Einheit Dresden,8,30,28,12,6,10,58,48,meio
 1952/53,30,Lokomotive Stendal,9,30,28,12,6,10,54,50,meio
-1952/53,30,Motor Dessau,10,29,28,12,5,11,56,50,meio
+1952/53,30,Dessau 05,10,29,28,12,5,11,56,50,meio
 1952/53,30,Hansa Rostock,11,28,29,11,6,12,49,57,meio
 1952/53,30,Union Berlin,12,27,29,12,3,14,45,43,meio
 1952/53,30,Rotation Babelsberg,13,27,29,11,5,13,54,57,meio
@@ -2232,7 +2232,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,31,Aktivist Brieske-Senftenberg,6,33,29,13,7,9,51,43,meio
 1952/53,31,Einheit Dresden,7,32,29,13,6,10,62,49,meio
 1952/53,31,Chemie Leipzig,8,32,29,13,6,10,53,47,meio
-1952/53,31,Motor Dessau,9,31,29,13,5,11,57,50,meio
+1952/53,31,Dessau 05,9,31,29,13,5,11,57,50,meio
 1952/53,31,Lokomotive Stendal,10,30,29,12,6,11,54,51,meio
 1952/53,31,Rotation Babelsberg,11,29,30,12,5,13,55,57,meio
 1952/53,31,Hansa Rostock,12,28,29,11,6,12,49,57,meio
@@ -2246,7 +2246,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,32,Stahl Thale,3,36,30,14,8,8,45,41,meio
 1952/53,32,Dynamo Dresden,4,34,30,13,8,9,46,32,meio
 1952/53,32,Rot-Weiß Erfurt,5,34,30,14,6,10,51,42,meio
-1952/53,32,Motor Dessau,6,33,30,14,5,11,63,52,meio
+1952/53,32,Dessau 05,6,33,30,14,5,11,63,52,meio
 1952/53,32,Aktivist Brieske-Senftenberg,7,33,30,13,7,10,53,49,meio
 1952/53,32,Einheit Dresden,8,32,30,13,6,11,62,54,meio
 1952/53,32,Chemie Leipzig,9,32,30,13,6,11,54,50,meio
@@ -2262,7 +2262,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,33,FSV Zwickau,2,36,31,16,4,11,52,41,meio
 1952/53,33,Erzgebirge Aue,3,36,31,15,6,10,55,48,meio
 1952/53,33,Stahl Thale,4,36,31,14,8,9,45,45,meio
-1952/53,33,Motor Dessau,5,35,31,15,5,11,66,54,meio
+1952/53,33,Dessau 05,5,35,31,15,5,11,66,54,meio
 1952/53,33,Einheit Dresden,6,34,31,14,6,11,64,55,meio
 1952/53,33,Rot-Weiß Erfurt,7,34,31,14,6,11,51,43,meio
 1952/53,33,Chemie Leipzig,8,34,31,14,6,11,55,50,meio
@@ -2280,7 +2280,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1952/53,34,FSV Zwickau,3,37,32,16,5,11,54,43,meio
 1952/53,34,Einheit Dresden,4,36,32,15,6,11,65,55,meio
 1952/53,34,Stahl Thale,5,36,32,14,8,10,45,47,meio
-1952/53,34,Motor Dessau,6,35,32,15,5,12,66,55,meio
+1952/53,34,Dessau 05,6,35,32,15,5,12,66,55,meio
 1952/53,34,Rot-Weiß Erfurt,7,34,32,14,6,12,51,44,meio
 1952/53,34,Chemie Leipzig,8,34,32,14,6,12,55,51,meio
 1952/53,34,Aktivist Brieske-Senftenberg,9,34,32,13,8,11,55,52,meio
@@ -2296,10 +2296,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953/54,1,Chemie Leipzig,2,2,1,1,0,0,3,1,meio
 1953/54,1,FSV Zwickau,3,2,1,1,0,0,2,1,meio
 1953/54,1,Lokomotive Stendal,4,2,1,1,0,0,2,1,meio
-1953/54,1,Einheit Dresden,5,1,1,0,1,0,1,1,meio
-1953/54,1,Aktivist Brieske-Senftenberg,6,1,1,0,1,0,1,1,meio
-1953/54,1,Motor Dessau,7,1,1,0,1,0,1,1,meio
-1953/54,1,Hallescher FC,8,1,1,0,1,0,1,1,meio
+1953/54,1,Dessau 05,5,1,1,0,1,0,1,1,meio
+1953/54,1,Hallescher FC,6,1,1,0,1,0,1,1,meio
+1953/54,1,Einheit Dresden,7,1,1,0,1,0,1,1,meio
+1953/54,1,Aktivist Brieske-Senftenberg,8,1,1,0,1,0,1,1,meio
 1953/54,1,Stahl Thale,9,1,1,0,1,0,1,1,meio
 1953/54,1,Hansa Rostock,10,1,1,0,1,0,1,1,meio
 1953/54,1,Einheit Ost Leipzig,11,0,1,0,0,1,1,2,meio
@@ -2316,7 +2316,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953/54,2,Fortschritt Meerane,8,2,2,1,0,1,5,6,meio
 1953/54,2,Einheit Dresden,9,1,1,0,1,0,1,1,meio
 1953/54,2,Hallescher FC,10,1,2,0,1,1,2,3,meio
-1953/54,2,Motor Dessau,11,1,2,0,1,1,1,4,meio
+1953/54,2,Dessau 05,11,1,2,0,1,1,1,4,meio
 1953/54,2,Stahl Thale,12,1,2,0,1,1,1,5,meio
 1953/54,2,Einheit Ost Leipzig,13,0,2,0,0,2,2,4,rebaixamento
 1953/54,2,Dynamo Dresden,14,0,1,0,0,1,2,4,rebaixamento
@@ -2327,7 +2327,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953/54,3,FSV Zwickau,4,5,3,2,1,0,5,3,meio
 1953/54,3,Rot-Weiß Erfurt,5,4,3,2,0,1,5,3,meio
 1953/54,3,Aktivist Brieske-Senftenberg,6,3,3,1,1,1,5,4,meio
-1953/54,3,Motor Dessau,7,3,3,1,1,1,4,5,meio
+1953/54,3,Dessau 05,7,3,3,1,1,1,4,5,meio
 1953/54,3,Einheit Dresden,8,2,2,0,2,0,2,2,meio
 1953/54,3,Fortschritt Meerane,9,2,2,1,0,1,5,6,meio
 1953/54,3,Dynamo Dresden,10,2,2,1,0,1,5,6,meio
@@ -2345,7 +2345,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953/54,4,Rot-Weiß Erfurt,7,4,4,2,0,2,6,6,meio
 1953/54,4,Hansa Rostock,8,4,4,1,2,1,6,6,meio
 1953/54,4,Fortschritt Meerane,9,3,3,1,1,1,6,7,meio
-1953/54,4,Motor Dessau,10,3,4,1,1,2,6,9,meio
+1953/54,4,Dessau 05,10,3,4,1,1,2,6,9,meio
 1953/54,4,Hallescher FC,11,3,4,1,1,2,3,6,meio
 1953/54,4,Dynamo Dresden,12,2,3,1,0,2,5,7,meio
 1953/54,4,Stahl Thale,13,2,3,0,2,1,2,6,rebaixamento
@@ -2354,31 +2354,31 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953/54,5,Erzgebirge Aue,1,8,5,4,0,1,12,4,titulo
 1953/54,5,Aktivist Brieske-Senftenberg,2,7,5,3,1,1,11,7,meio
 1953/54,5,Hansa Rostock,3,6,5,2,2,1,11,6,meio
-1953/54,5,Chemie Leipzig,4,6,5,2,2,1,8,5,meio
-1953/54,5,Rot-Weiß Erfurt,5,6,5,3,0,2,7,6,meio
-1953/54,5,FSV Zwickau,6,6,5,2,2,1,7,10,meio
+1953/54,5,Rot-Weiß Erfurt,4,6,5,3,0,2,7,6,meio
+1953/54,5,FSV Zwickau,5,6,5,2,2,1,7,10,meio
+1953/54,5,Chemie Leipzig,6,5,5,2,1,2,8,5,meio
 1953/54,5,Fortschritt Meerane,7,5,4,2,1,1,8,7,meio
 1953/54,5,Lokomotive Stendal,8,5,5,2,1,2,7,7,meio
 1953/54,5,Einheit Dresden,9,4,4,1,2,1,5,4,meio
 1953/54,5,Dynamo Dresden,10,4,4,2,0,2,7,7,meio
-1953/54,5,Motor Dessau,11,3,5,1,1,3,8,12,meio
-1953/54,5,Rotation Babelsberg,12,3,5,1,1,3,6,10,meio
-1953/54,5,Hallescher FC,13,3,5,1,1,3,3,8,rebaixamento
-1953/54,5,Stahl Thale,14,3,4,0,3,1,2,6,rebaixamento
+1953/54,5,Stahl Thale,11,4,4,1,2,1,2,6,meio
+1953/54,5,Dessau 05,12,3,5,1,1,3,8,12,meio
+1953/54,5,Rotation Babelsberg,13,3,5,1,1,3,6,10,rebaixamento
+1953/54,5,Hallescher FC,14,3,5,1,1,3,3,8,rebaixamento
 1953/54,5,Einheit Ost Leipzig,15,1,4,0,1,3,5,8,rebaixamento
 1953/54,6,Aktivist Brieske-Senftenberg,1,9,6,4,1,1,14,7,titulo
 1953/54,6,Hansa Rostock,2,8,6,3,2,1,13,6,meio
 1953/54,6,Erzgebirge Aue,3,8,6,4,0,2,12,6,meio
 1953/54,6,Rot-Weiß Erfurt,4,7,6,3,1,2,9,8,meio
-1953/54,6,Chemie Leipzig,5,6,5,2,2,1,8,5,meio
-1953/54,6,Fortschritt Meerane,6,6,5,2,2,1,9,8,meio
-1953/54,6,Lokomotive Stendal,7,6,6,2,2,2,8,8,meio
-1953/54,6,FSV Zwickau,8,6,6,2,2,2,7,13,meio
+1953/54,6,Fortschritt Meerane,5,6,5,2,2,1,9,8,meio
+1953/54,6,Lokomotive Stendal,6,6,6,2,2,2,8,8,meio
+1953/54,6,FSV Zwickau,7,6,6,2,2,2,7,13,meio
+1953/54,6,Chemie Leipzig,8,5,5,2,1,2,8,5,meio
 1953/54,6,Einheit Dresden,9,5,5,1,3,1,7,6,meio
 1953/54,6,Rotation Babelsberg,10,5,6,2,1,3,11,13,meio
-1953/54,6,Dynamo Dresden,11,4,5,2,0,3,10,12,meio
-1953/54,6,Motor Dessau,12,4,6,1,2,3,10,14,meio
-1953/54,6,Stahl Thale,13,4,5,0,4,1,4,8,rebaixamento
+1953/54,6,Stahl Thale,11,5,5,1,3,1,4,8,meio
+1953/54,6,Dynamo Dresden,12,4,5,2,0,3,10,12,meio
+1953/54,6,Dessau 05,13,4,6,1,2,3,10,14,rebaixamento
 1953/54,6,Einheit Ost Leipzig,14,3,5,1,1,3,6,8,rebaixamento
 1953/54,6,Hallescher FC,15,3,6,1,1,4,3,9,rebaixamento
 1953/54,7,Erzgebirge Aue,1,10,7,5,0,2,15,7,titulo
@@ -2387,14 +2387,14 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953/54,7,Rot-Weiß Erfurt,4,9,7,4,1,2,12,8,meio
 1953/54,7,Einheit Dresden,5,7,6,2,3,1,8,6,meio
 1953/54,7,Fortschritt Meerane,6,7,6,2,3,1,10,9,meio
-1953/54,7,Chemie Leipzig,7,6,6,2,2,2,8,8,meio
-1953/54,7,Rotation Babelsberg,8,6,7,2,2,3,12,14,meio
-1953/54,7,Lokomotive Stendal,9,6,7,2,2,3,8,10,meio
-1953/54,7,FSV Zwickau,10,6,7,2,2,3,7,14,meio
-1953/54,7,Einheit Ost Leipzig,11,5,6,2,1,3,8,8,meio
-1953/54,7,Dynamo Dresden,12,5,6,2,1,3,10,12,meio
-1953/54,7,Motor Dessau,13,5,7,1,3,3,10,14,rebaixamento
-1953/54,7,Stahl Thale,14,5,6,0,5,1,4,8,rebaixamento
+1953/54,7,Rotation Babelsberg,7,6,7,2,2,3,12,14,meio
+1953/54,7,Lokomotive Stendal,8,6,7,2,2,3,8,10,meio
+1953/54,7,FSV Zwickau,9,6,7,2,2,3,7,14,meio
+1953/54,7,Stahl Thale,10,6,6,1,4,1,4,8,meio
+1953/54,7,Chemie Leipzig,11,5,6,2,1,3,8,8,meio
+1953/54,7,Einheit Ost Leipzig,12,5,6,2,1,3,8,8,meio
+1953/54,7,Dynamo Dresden,13,5,6,2,1,3,10,12,rebaixamento
+1953/54,7,Dessau 05,14,5,7,1,3,3,10,14,rebaixamento
 1953/54,7,Hallescher FC,15,3,6,1,1,4,3,9,rebaixamento
 1953/54,8,Erzgebirge Aue,1,12,8,6,0,2,16,7,titulo
 1953/54,8,Hansa Rostock,2,10,8,3,4,1,13,6,meio
@@ -2405,11 +2405,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953/54,8,FSV Zwickau,7,8,8,3,2,3,9,15,meio
 1953/54,8,Einheit Dresden,8,7,7,2,3,2,8,7,meio
 1953/54,8,Dynamo Dresden,9,7,7,3,1,3,15,15,meio
-1953/54,8,Chemie Leipzig,10,7,7,2,3,2,9,9,meio
-1953/54,8,Motor Dessau,11,6,8,1,4,3,11,15,meio
+1953/54,8,Chemie Leipzig,10,6,7,2,2,3,9,9,meio
+1953/54,8,Dessau 05,11,6,8,1,4,3,11,15,meio
 1953/54,8,Lokomotive Stendal,12,6,8,2,2,4,8,11,meio
-1953/54,8,Einheit Ost Leipzig,13,5,7,2,1,4,10,12,rebaixamento
-1953/54,8,Stahl Thale,14,5,7,0,5,2,5,10,rebaixamento
+1953/54,8,Stahl Thale,13,6,7,1,4,2,5,10,rebaixamento
+1953/54,8,Einheit Ost Leipzig,14,5,7,2,1,4,10,12,rebaixamento
 1953/54,8,Hallescher FC,15,5,7,2,1,4,4,9,rebaixamento
 1953/54,9,Erzgebirge Aue,1,14,9,7,0,2,19,7,titulo
 1953/54,9,Hansa Rostock,2,12,9,4,4,1,17,8,meio
@@ -2420,12 +2420,12 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953/54,9,Dynamo Dresden,7,8,8,3,2,3,16,16,meio
 1953/54,9,Fortschritt Meerane,8,8,8,2,4,2,11,11,meio
 1953/54,9,Rotation Babelsberg,9,8,9,3,2,4,17,18,meio
-1953/54,9,Chemie Leipzig,10,7,8,2,3,3,10,13,meio
-1953/54,9,Hallescher FC,11,7,8,3,1,4,6,10,meio
+1953/54,9,Hallescher FC,10,7,8,3,1,4,6,10,meio
+1953/54,9,Chemie Leipzig,11,6,8,2,2,4,10,13,meio
 1953/54,9,Lokomotive Stendal,12,6,8,2,2,4,8,11,meio
-1953/54,9,Motor Dessau,13,6,9,1,4,4,13,20,rebaixamento
-1953/54,9,Einheit Ost Leipzig,14,5,8,2,1,5,12,16,rebaixamento
-1953/54,9,Stahl Thale,15,5,8,0,5,3,5,13,rebaixamento
+1953/54,9,Dessau 05,13,6,9,1,4,4,13,20,rebaixamento
+1953/54,9,Stahl Thale,14,6,8,1,4,3,5,13,rebaixamento
+1953/54,9,Einheit Ost Leipzig,15,5,8,2,1,5,12,16,rebaixamento
 1953/54,10,Hansa Rostock,1,14,10,5,4,1,18,8,titulo
 1953/54,10,Erzgebirge Aue,2,14,10,7,0,3,21,10,meio
 1953/54,10,Rot-Weiß Erfurt,3,13,9,6,1,2,22,12,meio
@@ -2434,11 +2434,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953/54,10,FSV Zwickau,6,10,10,4,2,4,15,21,meio
 1953/54,10,Einheit Dresden,7,9,9,2,5,2,10,9,meio
 1953/54,10,Fortschritt Meerane,8,9,9,2,5,2,12,12,meio
-1953/54,10,Chemie Leipzig,9,9,9,3,3,3,13,15,meio
+1953/54,10,Chemie Leipzig,9,8,9,3,2,4,13,15,meio
 1953/54,10,Dynamo Dresden,10,8,9,3,2,4,16,19,meio
-1953/54,10,Stahl Thale,11,7,9,1,5,3,8,13,meio
+1953/54,10,Stahl Thale,11,8,9,2,4,3,8,13,meio
 1953/54,10,Hallescher FC,12,7,9,3,1,5,6,11,meio
-1953/54,10,Motor Dessau,13,6,9,1,4,4,13,20,rebaixamento
+1953/54,10,Dessau 05,13,6,9,1,4,4,13,20,rebaixamento
 1953/54,10,Lokomotive Stendal,14,6,9,2,2,5,8,13,rebaixamento
 1953/54,10,Einheit Ost Leipzig,15,5,9,2,1,6,13,18,rebaixamento
 1953/54,11,Erzgebirge Aue,1,16,11,8,0,3,24,12,titulo
@@ -2447,49 +2447,49 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953/54,11,Aktivist Brieske-Senftenberg,4,13,11,6,1,4,22,18,meio
 1953/54,11,Einheit Dresden,5,11,10,3,5,2,13,9,meio
 1953/54,11,Fortschritt Meerane,6,11,10,3,5,2,17,13,meio
-1953/54,11,Chemie Leipzig,7,11,10,4,3,3,16,15,meio
+1953/54,11,Chemie Leipzig,7,10,10,4,2,4,16,15,meio
 1953/54,11,Rotation Babelsberg,8,10,10,4,2,4,19,18,meio
 1953/54,11,FSV Zwickau,9,10,11,4,2,5,15,24,meio
 1953/54,11,Hallescher FC,10,9,10,4,1,5,7,11,meio
-1953/54,11,Motor Dessau,11,8,10,2,4,4,16,20,meio
+1953/54,11,Dessau 05,11,8,10,2,4,4,16,20,meio
 1953/54,11,Dynamo Dresden,12,8,10,3,2,5,16,22,meio
 1953/54,11,Lokomotive Stendal,13,8,10,3,2,5,9,13,rebaixamento
-1953/54,11,Stahl Thale,14,7,10,1,5,4,9,18,rebaixamento
+1953/54,11,Stahl Thale,14,8,10,2,4,4,9,18,rebaixamento
 1953/54,11,Einheit Ost Leipzig,15,5,10,2,1,7,13,21,rebaixamento
 1953/54,12,Erzgebirge Aue,1,17,12,8,1,3,25,13,titulo
 1953/54,12,Hansa Rostock,2,15,12,5,5,2,20,11,meio
 1953/54,12,Rot-Weiß Erfurt,3,15,11,7,1,3,25,15,meio
 1953/54,12,Aktivist Brieske-Senftenberg,4,14,12,6,2,4,25,21,meio
 1953/54,12,Einheit Dresden,5,13,11,4,5,2,14,9,meio
-1953/54,12,Chemie Leipzig,6,13,11,5,3,3,18,15,meio
+1953/54,12,Chemie Leipzig,6,12,11,5,2,4,18,15,meio
 1953/54,12,Fortschritt Meerane,7,11,11,3,5,3,17,15,meio
 1953/54,12,Rotation Babelsberg,8,11,11,4,3,4,21,20,meio
 1953/54,12,FSV Zwickau,9,10,11,4,2,5,15,24,meio
-1953/54,12,Motor Dessau,10,9,11,2,5,4,17,21,meio
+1953/54,12,Dessau 05,10,9,11,2,5,4,17,21,meio
 1953/54,12,Lokomotive Stendal,11,9,11,3,3,5,12,16,meio
 1953/54,12,Hallescher FC,12,9,11,4,1,6,7,12,meio
 1953/54,12,Dynamo Dresden,13,8,11,3,2,6,16,23,rebaixamento
-1953/54,12,Einheit Ost Leipzig,14,7,11,3,1,7,17,23,rebaixamento
-1953/54,12,Stahl Thale,15,7,11,1,5,5,11,22,rebaixamento
+1953/54,12,Stahl Thale,14,8,11,2,4,5,11,22,rebaixamento
+1953/54,12,Einheit Ost Leipzig,15,7,11,3,1,7,17,23,rebaixamento
 1953/54,13,Erzgebirge Aue,1,17,13,8,1,4,26,15,titulo
 1953/54,13,Rot-Weiß Erfurt,2,16,12,7,2,3,25,15,meio
 1953/54,13,Hansa Rostock,3,15,12,5,5,2,20,11,meio
-1953/54,13,Chemie Leipzig,4,15,12,6,3,3,23,16,meio
-1953/54,13,Aktivist Brieske-Senftenberg,5,15,13,6,3,4,26,22,meio
-1953/54,13,Einheit Dresden,6,14,12,4,6,2,16,11,meio
+1953/54,13,Aktivist Brieske-Senftenberg,4,15,13,6,3,4,26,22,meio
+1953/54,13,Einheit Dresden,5,14,12,4,6,2,16,11,meio
+1953/54,13,Chemie Leipzig,6,14,12,6,2,4,23,16,meio
 1953/54,13,Fortschritt Meerane,7,12,12,3,6,3,17,15,meio
 1953/54,13,Rotation Babelsberg,8,12,12,4,4,4,22,21,meio
 1953/54,13,FSV Zwickau,9,12,12,5,2,5,17,25,meio
 1953/54,13,Hallescher FC,10,11,12,5,1,6,9,12,meio
 1953/54,13,Dynamo Dresden,11,10,12,4,2,6,20,23,meio
 1953/54,13,Lokomotive Stendal,12,10,12,3,4,5,14,18,meio
-1953/54,13,Motor Dessau,13,9,12,2,5,5,17,25,rebaixamento
-1953/54,13,Einheit Ost Leipzig,14,7,12,3,1,8,18,28,rebaixamento
-1953/54,13,Stahl Thale,15,7,12,1,5,6,11,24,rebaixamento
+1953/54,13,Dessau 05,13,9,12,2,5,5,17,25,rebaixamento
+1953/54,13,Stahl Thale,14,8,12,2,4,6,11,24,rebaixamento
+1953/54,13,Einheit Ost Leipzig,15,7,12,3,1,8,18,28,rebaixamento
 1953/54,14,Erzgebirge Aue,1,17,13,8,1,4,26,15,titulo
 1953/54,14,Rot-Weiß Erfurt,2,17,13,7,3,3,28,18,meio
-1953/54,14,Chemie Leipzig,3,17,13,7,3,3,24,16,meio
-1953/54,14,Hansa Rostock,4,16,13,5,6,2,21,12,meio
+1953/54,14,Hansa Rostock,3,16,13,5,6,2,21,12,meio
+1953/54,14,Chemie Leipzig,4,16,13,7,2,4,24,16,meio
 1953/54,14,Einheit Dresden,5,16,13,5,6,2,18,12,meio
 1953/54,14,Aktivist Brieske-Senftenberg,6,16,14,6,4,4,27,23,meio
 1953/54,14,Dynamo Dresden,7,12,13,5,2,6,24,23,meio
@@ -2497,15 +2497,15 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953/54,14,Fortschritt Meerane,9,12,13,3,6,4,17,17,meio
 1953/54,14,Lokomotive Stendal,10,12,13,4,4,5,17,18,meio
 1953/54,14,FSV Zwickau,11,12,13,5,2,6,17,29,meio
-1953/54,14,Motor Dessau,12,11,13,3,5,5,19,25,meio
+1953/54,14,Dessau 05,12,11,13,3,5,5,19,25,meio
 1953/54,14,Hallescher FC,13,11,13,5,1,7,9,13,rebaixamento
 1953/54,14,Einheit Ost Leipzig,14,8,13,3,2,8,21,31,rebaixamento
-1953/54,14,Stahl Thale,15,7,13,1,5,7,11,27,rebaixamento
+1953/54,14,Stahl Thale,15,8,13,2,4,7,11,27,rebaixamento
 1953/54,15,Rot-Weiß Erfurt,1,18,14,7,4,3,29,19,titulo
-1953/54,15,Chemie Leipzig,2,18,14,7,4,3,26,18,meio
-1953/54,15,Hansa Rostock,3,17,14,5,7,2,22,13,meio
-1953/54,15,Erzgebirge Aue,4,17,14,8,1,5,27,17,meio
-1953/54,15,Einheit Dresden,5,17,14,5,7,2,19,13,meio
+1953/54,15,Hansa Rostock,2,17,14,5,7,2,22,13,meio
+1953/54,15,Erzgebirge Aue,3,17,14,8,1,5,27,17,meio
+1953/54,15,Einheit Dresden,4,17,14,5,7,2,19,13,meio
+1953/54,15,Chemie Leipzig,5,17,14,7,3,4,26,18,meio
 1953/54,15,Aktivist Brieske-Senftenberg,6,16,14,6,4,4,27,23,meio
 1953/54,15,Fortschritt Meerane,7,14,14,4,6,4,21,18,meio
 1953/54,15,Dynamo Dresden,8,14,14,6,2,6,26,24,meio
@@ -2513,14 +2513,14 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953/54,15,Lokomotive Stendal,10,13,14,4,5,5,19,20,meio
 1953/54,15,Hallescher FC,11,12,14,5,2,7,10,14,meio
 1953/54,15,FSV Zwickau,12,12,14,5,2,7,18,33,meio
-1953/54,15,Motor Dessau,13,11,14,3,5,6,19,28,rebaixamento
+1953/54,15,Dessau 05,13,11,14,3,5,6,19,28,rebaixamento
 1953/54,15,Einheit Ost Leipzig,14,10,14,4,2,8,24,31,rebaixamento
-1953/54,15,Stahl Thale,15,7,14,1,5,8,12,29,rebaixamento
+1953/54,15,Stahl Thale,15,8,14,2,4,8,12,29,rebaixamento
 1953/54,16,Rot-Weiß Erfurt,1,20,15,8,4,3,32,19,titulo
 1953/54,16,Hansa Rostock,2,19,15,6,7,2,27,14,meio
 1953/54,16,Einheit Dresden,3,19,15,6,7,2,23,13,meio
 1953/54,16,Erzgebirge Aue,4,18,15,8,2,5,30,20,meio
-1953/54,16,Chemie Leipzig,5,18,15,7,4,4,26,20,meio
+1953/54,16,Chemie Leipzig,5,17,15,7,3,5,26,20,meio
 1953/54,16,Rotation Babelsberg,6,16,15,6,4,5,27,24,meio
 1953/54,16,Aktivist Brieske-Senftenberg,7,16,15,6,4,5,27,27,meio
 1953/54,16,Fortschritt Meerane,8,15,15,4,7,4,24,21,meio
@@ -2528,26 +2528,26 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953/54,16,FSV Zwickau,10,14,15,6,2,7,19,33,meio
 1953/54,16,Lokomotive Stendal,11,13,15,4,5,6,19,23,meio
 1953/54,16,Hallescher FC,12,13,15,5,3,7,11,15,meio
-1953/54,16,Motor Dessau,13,12,15,3,6,6,20,29,rebaixamento
+1953/54,16,Dessau 05,13,12,15,3,6,6,20,29,rebaixamento
 1953/54,16,Einheit Ost Leipzig,14,10,15,4,2,9,24,32,rebaixamento
-1953/54,16,Stahl Thale,15,7,15,1,5,9,13,34,rebaixamento
+1953/54,16,Stahl Thale,15,8,15,2,4,9,13,34,rebaixamento
 1953/54,17,Rot-Weiß Erfurt,1,22,16,9,4,3,35,21,titulo
 1953/54,17,Erzgebirge Aue,2,20,16,9,2,5,36,22,meio
-1953/54,17,Chemie Leipzig,3,20,16,8,4,4,28,20,meio
-1953/54,17,Einheit Dresden,4,19,15,6,7,2,23,13,meio
-1953/54,17,Hansa Rostock,5,19,16,6,7,3,27,16,meio
+1953/54,17,Einheit Dresden,3,19,15,6,7,2,23,13,meio
+1953/54,17,Hansa Rostock,4,19,16,6,7,3,27,16,meio
+1953/54,17,Chemie Leipzig,5,19,16,8,3,5,28,20,meio
 1953/54,17,Fortschritt Meerane,6,17,16,5,7,4,27,22,meio
 1953/54,17,Aktivist Brieske-Senftenberg,7,17,16,6,5,5,27,27,meio
 1953/54,17,Rotation Babelsberg,8,16,16,6,4,6,29,27,meio
 1953/54,17,Hallescher FC,9,15,16,6,3,7,13,16,meio
 1953/54,17,Dynamo Dresden,10,14,15,6,2,7,27,27,meio
-1953/54,17,Motor Dessau,11,14,16,4,6,6,23,31,meio
+1953/54,17,Dessau 05,11,14,16,4,6,6,23,31,meio
 1953/54,17,FSV Zwickau,12,14,16,6,2,8,20,35,meio
 1953/54,17,Lokomotive Stendal,13,13,16,4,5,7,21,26,rebaixamento
 1953/54,17,Einheit Ost Leipzig,14,10,16,4,2,10,26,38,rebaixamento
-1953/54,17,Stahl Thale,15,8,16,1,6,9,13,34,rebaixamento
+1953/54,17,Stahl Thale,15,9,16,2,5,9,13,34,rebaixamento
 1953/54,18,Rot-Weiß Erfurt,1,24,17,10,4,3,39,22,titulo
-1953/54,18,Chemie Leipzig,2,21,17,8,5,4,28,20,meio
+1953/54,18,Chemie Leipzig,2,20,17,8,4,5,28,20,meio
 1953/54,18,Erzgebirge Aue,3,20,17,9,2,6,37,27,meio
 1953/54,18,Einheit Dresden,4,19,16,6,7,3,26,17,meio
 1953/54,18,Hansa Rostock,5,19,17,6,7,4,28,20,meio
@@ -2556,14 +2556,14 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953/54,18,Rotation Babelsberg,8,17,17,6,5,6,30,28,meio
 1953/54,18,Hallescher FC,9,17,17,7,3,7,18,17,meio
 1953/54,18,Dynamo Dresden,10,16,16,7,2,7,30,29,meio
-1953/54,18,Motor Dessau,11,15,17,4,7,6,24,32,meio
+1953/54,18,Dessau 05,11,15,17,4,7,6,24,32,meio
 1953/54,18,FSV Zwickau,12,15,17,6,3,8,21,36,meio
 1953/54,18,Lokomotive Stendal,13,14,17,4,6,7,22,27,rebaixamento
-1953/54,18,Einheit Ost Leipzig,14,10,17,4,2,11,28,41,rebaixamento
-1953/54,18,Stahl Thale,15,10,17,2,6,9,17,37,rebaixamento
+1953/54,18,Stahl Thale,14,11,17,3,5,9,17,37,rebaixamento
+1953/54,18,Einheit Ost Leipzig,15,10,17,4,2,11,28,41,rebaixamento
 1953/54,19,Rot-Weiß Erfurt,1,26,18,11,4,3,41,23,titulo
-1953/54,19,Chemie Leipzig,2,23,18,9,5,4,30,20,meio
-1953/54,19,Erzgebirge Aue,3,22,18,10,2,6,41,27,meio
+1953/54,19,Erzgebirge Aue,2,22,18,10,2,6,41,27,meio
+1953/54,19,Chemie Leipzig,3,22,18,9,4,5,30,20,meio
 1953/54,19,Einheit Dresden,4,19,17,6,7,4,26,19,meio
 1953/54,19,Hansa Rostock,5,19,18,6,7,5,29,22,meio
 1953/54,19,Dynamo Dresden,6,18,17,8,2,7,33,29,meio
@@ -2571,13 +2571,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953/54,19,Aktivist Brieske-Senftenberg,8,18,18,6,6,6,28,29,meio
 1953/54,19,Fortschritt Meerane,9,17,17,5,7,5,28,24,meio
 1953/54,19,Hallescher FC,10,17,18,7,3,8,18,20,meio
-1953/54,19,Motor Dessau,11,17,18,5,7,6,26,33,meio
+1953/54,19,Dessau 05,11,17,18,5,7,6,26,33,meio
 1953/54,19,FSV Zwickau,12,16,18,6,4,8,23,38,meio
 1953/54,19,Lokomotive Stendal,13,14,18,4,6,8,22,31,rebaixamento
 1953/54,19,Einheit Ost Leipzig,14,12,18,5,2,11,30,42,rebaixamento
-1953/54,19,Stahl Thale,15,10,17,2,6,9,17,37,rebaixamento
+1953/54,19,Stahl Thale,15,11,17,3,5,9,17,37,rebaixamento
 1953/54,20,Rot-Weiß Erfurt,1,28,19,12,4,3,43,23,titulo
-1953/54,20,Chemie Leipzig,2,25,19,10,5,4,32,21,meio
+1953/54,20,Chemie Leipzig,2,24,19,10,4,5,32,21,meio
 1953/54,20,Erzgebirge Aue,3,22,19,10,2,7,41,29,meio
 1953/54,20,Hansa Rostock,4,21,19,7,7,5,31,23,meio
 1953/54,20,Rotation Babelsberg,5,20,19,7,6,6,34,30,meio
@@ -2586,13 +2586,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953/54,20,Dynamo Dresden,8,19,18,8,3,7,36,32,meio
 1953/54,20,Hallescher FC,9,19,19,8,3,8,20,20,meio
 1953/54,20,Fortschritt Meerane,10,17,18,5,7,6,28,26,meio
-1953/54,20,Motor Dessau,11,17,19,5,7,7,28,38,meio
+1953/54,20,Dessau 05,11,17,19,5,7,7,28,38,meio
 1953/54,20,FSV Zwickau,12,16,19,6,4,9,24,40,meio
 1953/54,20,Lokomotive Stendal,13,15,19,4,7,8,25,34,rebaixamento
 1953/54,20,Einheit Ost Leipzig,14,12,18,5,2,11,30,42,rebaixamento
-1953/54,20,Stahl Thale,15,10,18,2,6,10,18,39,rebaixamento
+1953/54,20,Stahl Thale,15,11,18,3,5,10,18,39,rebaixamento
 1953/54,21,Rot-Weiß Erfurt,1,28,20,12,4,4,46,28,titulo
-1953/54,21,Chemie Leipzig,2,25,19,10,5,4,32,21,meio
+1953/54,21,Chemie Leipzig,2,24,19,10,4,5,32,21,meio
 1953/54,21,Erzgebirge Aue,3,23,20,10,3,7,41,29,meio
 1953/54,21,Hansa Rostock,4,22,20,7,8,5,31,23,meio
 1953/54,21,Rotation Babelsberg,5,21,20,7,7,6,34,30,meio
@@ -2600,14 +2600,14 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953/54,21,Dynamo Dresden,7,20,19,8,4,7,36,32,meio
 1953/54,21,Aktivist Brieske-Senftenberg,8,20,20,7,6,7,33,32,meio
 1953/54,21,Einheit Dresden,9,19,19,6,7,6,26,23,meio
-1953/54,21,Motor Dessau,10,19,20,6,7,7,30,38,meio
+1953/54,21,Dessau 05,10,19,20,6,7,7,30,38,meio
 1953/54,21,FSV Zwickau,11,18,20,7,4,9,25,40,meio
 1953/54,21,Fortschritt Meerane,12,17,19,5,7,7,29,28,meio
 1953/54,21,Lokomotive Stendal,13,17,20,5,7,8,27,35,rebaixamento
-1953/54,21,Einheit Ost Leipzig,14,12,19,5,2,12,30,43,rebaixamento
-1953/54,21,Stahl Thale,15,12,19,3,6,10,23,42,rebaixamento
+1953/54,21,Stahl Thale,14,13,19,4,5,10,23,42,rebaixamento
+1953/54,21,Einheit Ost Leipzig,15,12,19,5,2,12,30,43,rebaixamento
 1953/54,22,Rot-Weiß Erfurt,1,28,21,12,4,5,46,30,titulo
-1953/54,22,Chemie Leipzig,2,27,20,11,5,4,34,21,meio
+1953/54,22,Chemie Leipzig,2,26,20,11,4,5,34,21,meio
 1953/54,22,Erzgebirge Aue,3,23,21,10,3,8,43,32,meio
 1953/54,22,Rotation Babelsberg,4,23,21,8,7,6,38,33,meio
 1953/54,22,Hansa Rostock,5,22,21,7,8,6,32,25,meio
@@ -2615,13 +2615,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953/54,22,Aktivist Brieske-Senftenberg,7,22,21,8,6,7,36,34,meio
 1953/54,22,Hallescher FC,8,21,20,9,3,8,21,20,meio
 1953/54,22,Einheit Dresden,9,20,20,6,8,6,28,25,meio
-1953/54,22,Motor Dessau,10,20,21,6,8,7,30,38,meio
+1953/54,22,Dessau 05,10,20,21,6,8,7,30,38,meio
 1953/54,22,FSV Zwickau,11,19,21,7,5,9,27,42,meio
 1953/54,22,Lokomotive Stendal,12,18,21,5,8,8,28,36,meio
 1953/54,22,Fortschritt Meerane,13,17,20,5,7,8,32,32,rebaixamento
-1953/54,22,Einheit Ost Leipzig,14,13,20,5,3,12,31,44,rebaixamento
-1953/54,22,Stahl Thale,15,13,20,3,7,10,23,42,rebaixamento
-1953/54,23,Chemie Leipzig,1,29,21,12,5,4,38,23,titulo
+1953/54,22,Stahl Thale,14,14,20,4,6,10,23,42,rebaixamento
+1953/54,22,Einheit Ost Leipzig,15,13,20,5,3,12,31,44,rebaixamento
+1953/54,23,Chemie Leipzig,1,28,21,12,4,5,38,23,titulo
 1953/54,23,Rot-Weiß Erfurt,2,28,21,12,4,5,46,30,meio
 1953/54,23,Erzgebirge Aue,3,25,22,11,3,8,48,35,meio
 1953/54,23,Dynamo Dresden,4,24,21,10,4,7,39,33,meio
@@ -2631,12 +2631,12 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953/54,23,Aktivist Brieske-Senftenberg,8,22,22,8,6,8,36,35,meio
 1953/54,23,FSV Zwickau,9,21,22,8,5,9,28,42,meio
 1953/54,23,Einheit Dresden,10,20,21,6,8,7,31,30,meio
-1953/54,23,Motor Dessau,11,20,22,6,8,8,32,42,meio
+1953/54,23,Dessau 05,11,20,22,6,8,8,32,42,meio
 1953/54,23,Fortschritt Meerane,12,19,21,6,7,8,35,33,meio
 1953/54,23,Lokomotive Stendal,13,18,22,5,8,9,28,38,rebaixamento
 1953/54,23,Einheit Ost Leipzig,14,15,21,6,3,12,34,46,rebaixamento
-1953/54,23,Stahl Thale,15,13,21,3,7,11,23,43,rebaixamento
-1953/54,24,Chemie Leipzig,1,31,22,13,5,4,41,25,titulo
+1953/54,23,Stahl Thale,15,14,21,4,6,11,23,43,rebaixamento
+1953/54,24,Chemie Leipzig,1,30,22,13,4,5,41,25,titulo
 1953/54,24,Rot-Weiß Erfurt,2,30,22,13,4,5,48,31,meio
 1953/54,24,Erzgebirge Aue,3,27,23,12,3,8,49,35,meio
 1953/54,24,Rotation Babelsberg,4,25,23,9,7,7,43,37,meio
@@ -2646,13 +2646,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953/54,24,Hallescher FC,8,23,22,10,3,9,24,23,meio
 1953/54,24,Einheit Dresden,9,22,22,7,8,7,34,30,meio
 1953/54,24,FSV Zwickau,10,21,23,8,5,10,30,45,meio
-1953/54,24,Motor Dessau,11,20,23,6,8,9,33,44,meio
+1953/54,24,Dessau 05,11,20,23,6,8,9,33,44,meio
 1953/54,24,Fortschritt Meerane,12,19,22,6,7,9,37,37,meio
 1953/54,24,Lokomotive Stendal,13,18,22,5,8,9,28,38,rebaixamento
 1953/54,24,Einheit Ost Leipzig,14,15,22,6,3,13,34,50,rebaixamento
-1953/54,24,Stahl Thale,15,13,22,3,7,12,23,44,rebaixamento
+1953/54,24,Stahl Thale,15,14,22,4,6,12,23,44,rebaixamento
 1953/54,25,Rot-Weiß Erfurt,1,32,23,14,4,5,51,31,titulo
-1953/54,25,Chemie Leipzig,2,31,23,13,5,5,42,27,meio
+1953/54,25,Chemie Leipzig,2,30,23,13,4,6,42,27,meio
 1953/54,25,Erzgebirge Aue,3,29,24,13,3,8,51,36,meio
 1953/54,25,Rotation Babelsberg,4,26,24,9,8,7,44,38,meio
 1953/54,25,Dynamo Dresden,5,26,23,11,4,8,41,36,meio
@@ -2662,12 +2662,12 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953/54,25,Einheit Dresden,9,22,23,7,8,8,35,32,meio
 1953/54,25,Fortschritt Meerane,10,21,23,7,7,9,39,38,meio
 1953/54,25,FSV Zwickau,11,21,24,8,5,11,30,48,meio
-1953/54,25,Motor Dessau,12,20,23,6,8,9,33,44,meio
+1953/54,25,Dessau 05,12,20,23,6,8,9,33,44,meio
 1953/54,25,Lokomotive Stendal,13,19,23,5,9,9,29,39,rebaixamento
 1953/54,25,Einheit Ost Leipzig,14,17,23,7,3,13,36,51,rebaixamento
-1953/54,25,Stahl Thale,15,13,23,3,7,13,23,46,rebaixamento
+1953/54,25,Stahl Thale,15,14,23,4,6,13,23,46,rebaixamento
 1953/54,26,Rot-Weiß Erfurt,1,34,24,15,4,5,53,31,titulo
-1953/54,26,Chemie Leipzig,2,31,24,13,5,6,44,30,meio
+1953/54,26,Chemie Leipzig,2,30,24,13,4,7,44,30,meio
 1953/54,26,Erzgebirge Aue,3,29,25,13,3,9,51,38,meio
 1953/54,26,Dynamo Dresden,4,28,24,12,4,8,44,38,meio
 1953/54,26,Hansa Rostock,5,26,25,8,10,7,40,31,meio
@@ -2678,12 +2678,12 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953/54,26,FSV Zwickau,10,23,25,9,5,11,34,49,meio
 1953/54,26,Fortschritt Meerane,11,22,24,7,8,9,40,39,meio
 1953/54,26,Lokomotive Stendal,12,20,24,5,10,9,31,41,meio
-1953/54,26,Motor Dessau,13,20,24,6,8,10,34,48,rebaixamento
+1953/54,26,Dessau 05,13,20,24,6,8,10,34,48,rebaixamento
 1953/54,26,Einheit Ost Leipzig,14,18,24,7,4,13,38,53,rebaixamento
-1953/54,26,Stahl Thale,15,14,24,3,8,13,24,47,rebaixamento
+1953/54,26,Stahl Thale,15,15,24,4,7,13,24,47,rebaixamento
 1953/54,27,Rot-Weiß Erfurt,1,34,25,15,4,6,55,35,titulo
 1953/54,27,Erzgebirge Aue,2,31,26,14,3,9,55,38,meio
-1953/54,27,Chemie Leipzig,3,31,25,13,5,7,45,33,meio
+1953/54,27,Chemie Leipzig,3,30,25,13,4,8,45,33,meio
 1953/54,27,Dynamo Dresden,4,30,25,13,4,8,48,40,meio
 1953/54,27,Rotation Babelsberg,5,28,25,10,8,7,49,38,meio
 1953/54,27,Aktivist Brieske-Senftenberg,6,27,26,10,7,9,45,42,meio
@@ -2694,11 +2694,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953/54,27,FSV Zwickau,11,23,25,9,5,11,34,49,meio
 1953/54,27,Einheit Ost Leipzig,12,20,25,8,4,13,41,55,meio
 1953/54,27,Lokomotive Stendal,13,20,25,5,10,10,32,43,rebaixamento
-1953/54,27,Motor Dessau,14,20,25,6,8,11,34,52,rebaixamento
-1953/54,27,Stahl Thale,15,14,25,3,8,14,26,50,rebaixamento
+1953/54,27,Dessau 05,14,20,25,6,8,11,34,52,rebaixamento
+1953/54,27,Stahl Thale,15,15,25,4,7,14,26,50,rebaixamento
 1953/54,28,Rot-Weiß Erfurt,1,36,26,16,4,6,57,36,titulo
 1953/54,28,Erzgebirge Aue,2,33,27,15,3,9,58,40,meio
-1953/54,28,Chemie Leipzig,3,33,26,14,5,7,47,34,meio
+1953/54,28,Chemie Leipzig,3,32,26,14,4,8,47,34,meio
 1953/54,28,Dynamo Dresden,4,30,26,13,4,9,49,43,meio
 1953/54,28,Aktivist Brieske-Senftenberg,5,29,27,11,7,9,48,43,meio
 1953/54,28,Rotation Babelsberg,6,28,26,10,8,8,50,41,meio
@@ -2707,12 +2707,12 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953/54,28,Hansa Rostock,9,26,26,8,10,8,40,36,meio
 1953/54,28,Fortschritt Meerane,10,24,26,8,8,10,44,42,meio
 1953/54,28,FSV Zwickau,11,23,26,9,5,12,36,52,meio
-1953/54,28,Motor Dessau,12,22,26,7,8,11,37,53,meio
+1953/54,28,Dessau 05,12,22,26,7,8,11,37,53,meio
 1953/54,28,Einheit Ost Leipzig,13,20,26,8,4,14,42,57,rebaixamento
 1953/54,28,Lokomotive Stendal,14,20,26,5,10,11,32,47,rebaixamento
-1953/54,28,Stahl Thale,15,14,26,3,8,15,26,51,rebaixamento
+1953/54,28,Stahl Thale,15,15,26,4,7,15,26,51,rebaixamento
 1953/54,29,Rot-Weiß Erfurt,1,37,27,16,5,6,57,36,titulo
-1953/54,29,Chemie Leipzig,2,35,27,15,5,7,49,35,meio
+1953/54,29,Chemie Leipzig,2,34,27,15,4,8,49,35,meio
 1953/54,29,Erzgebirge Aue,3,33,27,15,3,9,58,40,meio
 1953/54,29,Dynamo Dresden,4,32,27,14,4,9,52,43,meio
 1953/54,29,Rotation Babelsberg,5,30,27,11,8,8,54,43,meio
@@ -2721,13 +2721,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953/54,29,Hansa Rostock,8,27,27,8,11,8,40,36,meio
 1953/54,29,Einheit Dresden,9,26,27,8,10,9,44,39,meio
 1953/54,29,Fortschritt Meerane,10,25,27,8,9,10,45,43,meio
-1953/54,29,Motor Dessau,11,23,27,7,9,11,38,54,meio
+1953/54,29,Dessau 05,11,23,27,7,9,11,38,54,meio
 1953/54,29,FSV Zwickau,12,23,27,9,5,13,36,55,meio
 1953/54,29,Lokomotive Stendal,13,22,27,6,10,11,36,49,rebaixamento
 1953/54,29,Einheit Ost Leipzig,14,21,27,8,5,14,42,57,rebaixamento
-1953/54,29,Stahl Thale,15,14,27,3,8,16,28,55,rebaixamento
+1953/54,29,Stahl Thale,15,15,27,4,7,16,28,55,rebaixamento
 1953/54,30,Rot-Weiß Erfurt,1,39,28,17,5,6,58,36,titulo
-1953/54,30,Chemie Leipzig,2,36,28,15,6,7,51,37,meio
+1953/54,30,Chemie Leipzig,2,35,28,15,5,8,51,37,meio
 1953/54,30,Dynamo Dresden,3,34,28,15,4,9,54,44,meio
 1953/54,30,Erzgebirge Aue,4,33,28,15,3,10,59,42,meio
 1953/54,30,Rotation Babelsberg,5,32,28,12,8,8,58,43,meio
@@ -2739,8 +2739,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953/54,30,FSV Zwickau,11,25,28,10,5,13,39,56,meio
 1953/54,30,Einheit Ost Leipzig,12,23,28,9,5,14,43,57,meio
 1953/54,30,Lokomotive Stendal,13,23,28,6,11,11,38,51,rebaixamento
-1953/54,30,Motor Dessau,14,23,28,7,9,12,38,55,rebaixamento
-1953/54,30,Stahl Thale,15,14,28,3,8,17,28,59,rebaixamento
+1953/54,30,Dessau 05,14,23,28,7,9,12,38,55,rebaixamento
+1953/54,30,Stahl Thale,15,15,28,4,7,17,28,59,rebaixamento
 1954/55,1,Erzgebirge Aue,1,2,1,1,0,0,3,0,titulo
 1954/55,1,BFC Dynamo,2,2,1,1,0,0,2,0,meio
 1954/55,1,Hallescher FC,3,2,1,1,0,0,2,0,meio

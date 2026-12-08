@@ -453,8 +453,9 @@ Gerado por `python coleta/ned-1/importar.py`. Pacote em `data/coleta/ned-1/pacot
 
 ### 1957/58
 
-- o título foi decidido num jogo extra (DOS e Ajax empatados em pontos), e o último lugar também (Elinkwijk 2-1 GVAV, em campo neutro): os jogos extras ficam de fora, como os play-offs; a ordem é a oficial (Wikipédia)
-- ordem diferente entre RSSSF e Wikipédia em 2 posições (ex.: RSSSF Elinkwijk, Wikipédia GVAV); fica a da Wikipédia
+- o título foi decidido num jogo extra (DOS e SC Enschede empatados em pontos; DOS 1-0 na prorrogação), e o rebaixamento também (Elinkwijk 2-1 GVAV, em campo neutro; o GVAV caiu): os jogos extras ficam de fora, como os play-offs; a ordem é a oficial (Wikipédia), com o Elinkwijk à frente do GVAV, que perdeu o jogo extra (NED1-006)
+- ordem corrigida: Elinkwijk, GVAV (o GVAV perdeu o jogo extra (Elinkwijk 2-1) e caiu: fica abaixo do Elinkwijk (NED1-006))
+- nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Elinkwijk', 'GVAV'])
 
 ### 1958/59
 
@@ -505,7 +506,7 @@ Gerado por `python coleta/ned-1/importar.py`. Pacote em `data/coleta/ned-1/pacot
 ### 1969/70
 
 - placar corrigido: Sparta Rotterdam x ADO Den Haag de 1-3 para 1-2 — a base traz 1-3; o ogol e a matriz da RSSSF trazem 1-2, e as tabelas da RSSSF e da Wikipédia só fecham com 1-2
-- data diferente no ogol em 17 jogos (ex.: PSV x Telstar: base 1969-08-17, ogol 1969-12-28); fica a da base
+- data diferente no ogol em 15 jogos (ex.: SVV Schiedam x PSV: base 1969-08-24, ogol 1969-08-23); fica a da base
 - DOS Utrecht não está na temporada seguinte, mas não foi rebaixado: fundiu-se com o Elinkwijk e o Velox no FC Utrecht (1970), que ficou com o lugar na Eredivisie
 
 ### 1970/71
@@ -546,7 +547,7 @@ Gerado por `python coleta/ned-1/importar.py`. Pacote em `data/coleta/ned-1/pacot
 
 ### 1979/80
 
-- data diferente no ogol em 1 jogos (ex.: Go Ahead Eagles x ADO Den Haag: base 1979-12-16, ogol 1980-02-13); fica a da base
+- data diferente no ogol em 2 jogos (ex.: Go Ahead Eagles x ADO Den Haag: base 1979-12-16, ogol 1980-02-13); fica a da base
 
 ### 1980/81
 

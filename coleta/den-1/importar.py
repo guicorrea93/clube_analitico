@@ -13,7 +13,9 @@ Eras e bases de jogos:
   1995/96) e o football-data (desde 2012/13). Gols e cartões da ESPN (desde 2006/07), casada pela data e pelo placar;
   autores dos gols da RSSSF onde a ESPN não tem (quando a conta fecha).
 Tabelas publicadas: Wikipédia (ordem oficial, punições) e RSSSF (denhist.html, 1927-1998). Campeões: RSSSF (denchamp.html);
-artilheiros: RSSSF (dentops.html).
+artilheiros: RSSSF (dentops.html), completada e com a grafia dos nomes pela da.wikipedia (Topscorere i
+Danmarksturneringen i fodbold; DEN1-002, DEN1-003). Datas e público de 1945/46 a 1990: haslund.info (DEN1-004), quando o
+placar é o mesmo da matriz da Wikipédia.
 
 Pontos: 2-1-0 até 1994/95, 3-1-0 depois. De 1991/92 a 1994/95, o grupo final começa com metade dos pontos do outono (em
 `ajuste_pontos`).
@@ -25,6 +27,7 @@ Uso: python coleta/den-1/importar.py
 from __future__ import annotations
 
 import csv
+import html as html_m
 import json
 import re
 import sys
@@ -75,6 +78,58 @@ CORRIGE_OGOL = {
 }
 # temporadas em que o ogol não tem jogos que o football-data tem (os grupos de classificação de 2016/17)
 COMPLETA_FD = {"2016/17"}
+# D-64 c (Guilherme, 04/12/2026; DEN1-006): o clube de base fica separado da "overbygning" que o sucedeu. Chave do
+# cadastro -> [(última temporada do clube de base, chave do clube de base)]
+EPOCAS = {
+    "Nykøbing FC": [("9999", "B 1901")],          # Nykøbing FC: fusão de B 1901 e B 1921 em 2013; na 1ª divisão só o B 1901
+    "AC Horsens": [("1993/94", "Horsens fS")],    # AC Horsens: overbygning de 1994 (Horsens fS e FC Horsens)
+    "SønderjyskE": [("2003/04", "Haderslev FK")],  # SønderjyskE: overbygning de 2004 (Haderslev FK e outros)
+    "Helsingør": [("2004/05", "Helsingør IF")],   # FC Helsingør: Elite 3000, overbygning de 2005
+}
+
+
+def nova(c: str, t: str) -> str:
+    """Chave do clube na temporada t (EPOCAS)."""
+    for ate, chave in EPOCAS.get(c, []):
+        if t <= ate:
+            return chave
+    return c
+
+
+def separar_por_epoca(tab, nomes) -> None:
+    """Troca o clube pela chave da época em todas as tabelas do pacote e nos nomes das fontes (EPOCAS)."""
+    exib = {clubes.exibicao(c): c for c in EPOCAS}
+    temporada_de = {p["id"]: p["temporada"] for p in tab["partidas"]}
+    for nome_tab, linhas in tab.items():
+        for x in linhas:
+            t = x.get("temporada") or temporada_de.get(x.get("partida_id"))
+            if not t:
+                continue
+            for campo in ("clube", "mandante", "visitante", "campeao", "vice", "co_campeao"):
+                if x.get(campo) in exib:
+                    x[campo] = clubes.exibicao(nova(exib[x[campo]], t))
+    for c in EPOCAS:
+        for fonte, ts in list(nomes.get(c, {}).items()):
+            for t in list(ts):
+                if nova(c, t) != c:
+                    nomes[nova(c, t)][fonte].add(t)
+                    ts.discard(t)
+            if not ts:
+                del nomes[c][fonte]
+        if c in nomes and not nomes[c]:
+            del nomes[c]
+
+
+# jogo anulado pela DBU, com os 2 pontos dados a um clube e os gols fora das tabelas oficiais (DEN1-001; haslund.info "UHT",
+# Wikipédia dinamarquesa e RSSSF): (temporada, mandante, visitante, na matriz) -> (vencedor, motivo). A matriz da Wikipédia
+# traz um placar que não existiu; o jogo fica com os gols vazios
+ANULADOS = {
+    ("1951/52", "AB", "Skovshoved"): ("AB", "o AB 3-3 Skovshoved de 26/08/1951 foi anulado (jogador irregular do Skovshoved)"),
+    ("1951/52", "Skovshoved", "B 1903"): ("B 1903", "o Skovshoved 2-2 B 1903 de 29/08/1951 foi anulado (jogador irregular do "
+                                                    "Skovshoved)"),
+    ("1965", "B 1913", "B 1909"): ("B 1913", "o B 1909 2-1 B 1913 de 29/04/1965 foi anulado (jogador irregular, John "
+                                             "Danielsen)"),
+}
 DECIDIDOS = {
     ("2002/03", "Silkeborg", "AB"): (3, 0, "3-1 no campo; dado como 3-0 porque o AB escalou um jogador irregular (Lennart "
                                            "Lynge Larsen) (RSSSF)"),
@@ -84,7 +139,11 @@ DECIDIDOS = {
                                                "irregular (nota da Wikipédia; a ESPN e as tabelas dão 0-3)"),
 }
 NAO_REBAIXADOS = {("1991/92", "B 1903"): "fundiu-se com o KB e formou o FC København em 1992"}
-EXPLICACOES: dict[str, list[str]] = {}
+EXPLICACOES: dict[str, list[str]] = {
+    "1990": ["haslund.info (DEN1-004): as linhas do AGF e do B 1903 (jogos em casa) têm outros placares; com elas o B 1903 "
+             "faria 8 V, 10 E, 8 D, 32-32, e a tabela oficial, que bate com a matriz da Wikipédia, é 10 V, 11 E, 5 D, 44-27. "
+             "Esses 26 jogos ficam sem data (a data do haslund só entra com o mesmo placar)"],
+}
 
 COMPETICAO = {
     "slug": "den-1", "nome": "Campeonato Dinamarquês", "nome_curto": "Dinamarquês", "tipo": "liga", "nivel": 1,
@@ -281,6 +340,13 @@ def calcular(jogos: list[dict], pts) -> dict[str, list[int]]:
     """J V E D GP GC Pts Extra (o ponto a mais do vencedor nos pênaltis de 1987)."""
     t = defaultdict(lambda: [0] * 8)
     for j in jogos:
+        if j.get("vencedor_mesa"):   # anulado, vitória dada fora de campo, sem gols na tabela (DEN1-001)
+            for c in (j["m"], j["v"]):
+                t[c][0] += 1
+                k = 1 if c == j["vencedor_mesa"] else 3
+                t[c][k] += 1
+                t[c][6] += pts[k - 1]
+            continue
         if j["gm"] is None:
             continue
         for c, gp, gc in ((j["m"], j["gm"], j["gv"]), (j["v"], j["gv"], j["gm"])):
@@ -518,10 +584,82 @@ def liga_wiki(t: str, W: dict, pts, ocorr: list[str]) -> dict:
                        "grupo": None, "rodada": None, "data": None, "hora": None, "fonte": "Wikipédia (matriz)",
                        "fonte_id": None, "especial": None, "pen": None,
                        "obs": (f"nota da matriz da Wikipédia: {j['nota']}" if j["nota"] else None)})
+    for j in js:
+        an = ANULADOS.get((t, j["m"], j["v"]))
+        if an:
+            j["vencedor_mesa"], j["gm"], j["gv"], j["especial"] = an[0], None, None, "awd"
+            j["obs"] = f"jogo anulado; vitória dada ao {an[0]} fora de campo, sem gols na tabela: {an[1]}"
+            ocorr.append(f"{j['m']} x {j['v']}: {j['obs']}")
+    datadas = datas_haslund(t, js, ocorr)
     e = {"fase": "Liga", "grupo": None, "tb": tb, "rs": None, "jogos": js, "base": [], "sem_jogos": False}
     turnos = "três turnos" if t == "1956/57" else "turno e returno"
-    return {"etapas": [e], "jogos": js, "ordem": None, "formato": f"pontos corridos ({turnos}); sem datas (só a matriz de "
-            "resultados)", "fonte_ordem": "Wikipédia (ordem oficial)", "numeros": None, "ogol": False}
+    datas = ("datas do haslund.info" if datadas == len(js) else
+             f"datas do haslund.info em {datadas} de {len(js)} jogos" if datadas else "sem datas (só a matriz de resultados)")
+    return {"etapas": [e], "jogos": js, "ordem": None, "formato": f"pontos corridos ({turnos}); {datas}",
+            "fonte_ordem": "Wikipédia (ordem oficial)", "numeros": None, "ogol": False}
+
+
+def ler_haslund(t: str) -> dict[tuple[str, str], list[tuple]]:
+    """haslund.info (DEN1-004): matriz "Hold" com "30.05<hr>2 - 1<hr>9900" em cada célula (data, placar do mandante, que é
+    a linha, e público); as colunas seguem a ordem das linhas. Ano: o da temporada, ou nas de dois anos o 1º de julho em diante."""
+    arq = DADOS / "haslund" / f"{t.replace('/', '-')}.html"
+    if not arq.exists():
+        return {}
+    linhas = []
+    for tr in re.split(r"<tr[^>]*>", arq.read_text(encoding="utf-8")):
+        if "<hr size=1" not in tr:
+            continue
+        cels = [c for c in re.split(r"<td[^>]*>", tr)[1:]]
+        if len(cels) < 3:
+            continue
+        nome = html_m.unescape(re.sub(r"<[^>]+>", "", cels[0])).strip()
+        linhas.append((nome, cels[1:]))
+    res = defaultdict(list)
+    a1 = int(t[:4])
+    for nome, cels in linhas:
+        for i, c in enumerate(cels[:len(linhas)]):
+            if i >= len(linhas) or linhas[i][0] == nome:
+                continue
+            # um jogo ou mais por célula (1956/57 teve três turnos): data ("12-10" uma vez), placar e público opcionais
+            for d in re.finditer(r"(?:^|>)\s*(\d{1,2})[.-](\d{1,2})\s*(?=<hr)(?:<hr[^>]*>\s*(?:(\d+)\s*-\s*(\d+))?)?"
+                                 r"(?:\s*<hr[^>]*>\s*(\d+)(?![.\d-]))?", c):
+                mes = int(d.group(2))
+                ano = (a1 if mes >= 7 else a1 + 1) if "/" in t else a1
+                gm, gv, pub = (int(x) if x else None for x in d.group(3, 4, 5))
+                res[(nome, linhas[i][0])].append((f"{ano}-{mes:02d}-{int(d.group(1)):02d}", gm, gv, pub or None))
+    return res
+
+
+def datas_haslund(t: str, js: list[dict], ocorr: list[str]) -> int:
+    """Data de cada jogo da matriz da Wikipédia pelo haslund.info, quando o placar é o mesmo (os anulados do
+    DEN1-001, sem placar no haslund, levam a data também). Devolve quantos jogos ficaram com data."""
+    h = ler_haslund(t)
+    if not h:
+        return 0
+    por_chave = defaultdict(list)
+    for (m, v), xs in h.items():
+        cm, cv = (CLUBE_DA.get(x) or clubes.esd(x) for x in (m, v))
+        if cm is None or cv is None:
+            ocorr.append(f"haslund.info: clube fora do cadastro ({m} x {v}); jogo sem data")
+            continue
+        por_chave[(nova(cm, t), nova(cv, t))].extend(xs)
+    n, difs = 0, []
+    for j in js:
+        xs = por_chave.get((nova(j["m"], t), nova(j["v"], t)), [])
+        x = next((x for x in xs if (x[1], x[2]) == (j["gm"], j["gv"])), None)
+        if x is None and j.get("vencedor_mesa") and len(xs) == 1:
+            x = xs[0]
+        if x is None:
+            difs.append(f"{j['m']} x {j['v']} {j['gm']}-{j['gv']} (haslund: "
+                        + (", ".join(f"{y[1]}-{y[2]} em {y[0]}" for y in xs) or "sem o jogo") + ")")
+            continue
+        xs.remove(x)
+        j["data"], j["publico"] = x[0], x[3]
+        j["fonte"] += " + haslund.info (data)"
+        n += 1
+    if difs:
+        ocorr.append(f"haslund.info: {len(difs)} jogo(s) sem data (placar diferente ou ausente): " + "; ".join(difs))
+    return n
 
 
 def separar(jogos: list[dict], so: set) -> tuple[list[dict], list[dict]]:
@@ -614,12 +752,124 @@ def artilheiros(ocorr) -> list[dict]:
         if t not in TEMPORADAS:
             continue
         nome = " ".join(w.capitalize() if w.isupper() and len(w) > 1 else w for w in m.group(2).split())
-        c = clubes.esd(m.group(3)) if "/" not in m.group(3) else None
+        # DEN1-002: a RSSSF escreve o clube com a cidade ("Frem Kobenhavn", "B 1909 Odense"); a cidade casava com o clube
+        # da cidade (Copenhague, OB)
+        nome_c = m.group(3) if m.group(3) == "FC Kobenhavn" else re.sub(r"\s+(Kobenhavn|Odense|Nykobing)$", "", m.group(3))
+        c = clubes.esd(nome_c) if "/" not in nome_c else None
         if c is None:
             ocorr[t].append(f"artilheiro sem um clube só na lista da RSSSF: {nome} ({m.group(3)})")
         res.append({"temporada": t, "jogador": nome, "clube": clubes.exibicao(c) if c else None, "gols": int(m.group(4)),
                     "fonte": "RSSSF (tablesd/dentops.html)"})
+    juntar_artilheiros_da(res, ocorr)
     return res
+
+
+FONTE_DA = "Wikipédia (da), Topscorere i Danmarksturneringen i fodbold"
+CLUBE_DA = {"ØB": "Østerbro BK", "Østerbro Boldklub": "Østerbro BK", "Vejen SF": "Vejen", "Boldklubben Frem": "Frem",
+            "Skovshoved Idrætsforening": "Skovshoved", "Boldklubben 1903": "B 1903", "B1909": "B 1909",
+            # nomes curtos do haslund.info
+            "AIA": "AIA Aarhus", "B1901": "B 1901", "Herning": "Herning Fremad", "KFUM": "KFUM København",
+            "Skovbakken": "VSK Aarhus", "Horsens": "Horsens fS"}
+# o mesmo jogador com outra grafia na da.wikipedia (RSSSF: "Jorgen L. Sorensen", "Mogens Haastrup")
+NOME_DA = {"Jørgen Leschly": "Jørgen Leschly Sørensen", "Mogens Hastrup": "Mogens Haastrup"}
+
+
+def artilheiros_da(ocorr) -> dict[str, list[dict]]:
+    """da.wikipedia, "Topscorere i Danmarksturneringen i fodbold": tabela com rowspan (empates numa célula só de gols)."""
+    txt = (DADOS / "wikipedia-da" / "Topscorere_i_Danmarksturneringen_i_fodbold.wiki").read_text(encoding="utf-8")
+    res = defaultdict(list)
+    for tabela in re.findall(r"\{\|.*?\n\|\}", txt, flags=re.S):
+        pend = {}   # coluna -> [valor, linhas que ainda faltam]
+        for linha in tabela.split("\n|-")[1:]:
+            cels = [c for c in linha.split("\n|")[1:]]
+            if not cels or linha.lstrip().startswith("!"):
+                continue
+            full = []
+            for col in range(4):
+                if pend.get(col, [None, 0])[1] > 0:
+                    pend[col][1] -= 1
+                    full.append(pend[col][0])
+                    continue
+                if not cels:
+                    break
+                c = cels.pop(0).strip()
+                attr, sep, val = c.partition("|")
+                if sep and "=" in attr and "[[" not in attr and "{{" not in attr:
+                    c = val.strip()
+                    rs = re.search(r"rowspan=\"?(\d+)", attr)
+                    if rs:
+                        pend[col] = [c, int(rs.group(1)) - 1]
+                full.append(c)
+            if len(full) < 4:
+                continue
+            ano, jog, clu, gols = full
+            a = re.search(r"\[\[[^|\]]*?(\d{4})(?:-(\d{2}))?\b", ano)
+            g = re.match(r"\d+", gols)
+            if not a or not g:
+                continue
+            t = f"{a.group(1)}/{a.group(2)}" if a.group(2) else a.group(1)
+            # empatados que perderam no critério de minutos ficam em nota: "[[Kasper Dalgas]] scorede også 22 mål"
+            for n, gn in re.findall(r"\[\[([^\]|]+)(?:\|[^\]]*)?\]\] scorede også (\d+) mål", jog):
+                res[t].append({"jogador": n.strip(), "clube": None, "gols": int(gn)})
+            jog = re.sub(r"\{\{efn\|.*", "", jog)
+            jog = re.sub(r"\{\{[^}]*\}\}", "", jog)
+            lj = re.search(r"\[\[([^\]|]+)(?:\|([^\]]*))?\]\]", jog)
+            jogador = ((lj.group(2) or lj.group(1)) if lj else jog).strip()
+            jogador = NOME_DA.get(jogador, jogador)
+            clube = None
+            for alvo, vis in re.findall(r"\[\[([^\]|]+)(?:\|([^\]]*))?\]\]", clu)[:1]:
+                alvo, vis = alvo.strip(), (vis or alvo).strip()
+                clube = (CLUBE_DA.get(vis) or CLUBE_DA.get(alvo) or clubes.esd(vis) or clubes.link(alvo)
+                         or clubes.esd(alvo))
+                if clube is None:
+                    ocorr[t].append(f"artilheiro da da.wikipedia sem clube no cadastro: {jogador} ({vis})")
+            res[t].append({"jogador": jogador, "clube": clube, "gols": int(g.group(0))})
+    return res
+
+
+def juntar_artilheiros_da(res: list[dict], ocorr) -> None:
+    """DEN1-002, DEN1-003: a da.wikipedia completa as temporadas que a RSSSF não tem e dá a grafia dos nomes (ø, æ, å);
+    onde as duas divergem fica a RSSSF, com a ocorrência (a decisão espera uma 3ª fonte)."""
+    da = artilheiros_da(ocorr)
+    def chave(n: str) -> tuple[str, str]:
+        p = clubes._normal(n).split()
+        return (p[0][:1], p[-1]) if p else ("", "")
+    tem = {x["temporada"] for x in res}
+    for t, lst in da.items():
+        if t not in TEMPORADAS:
+            continue
+        if t not in tem:
+            if t in GUERRA:
+                # torneios da guerra (1940/41 a 1944/45): a lista dá o artilheiro de cada grupo; fica o maior
+                ocorr[t].append("artilheiros dos grupos na da.wikipedia: "
+                                + ", ".join(f"{x['jogador']} {x['gols']}" for x in lst) + "; fica o maior")
+                lst = [x for x in lst if x["gols"] == max(y["gols"] for y in lst)]
+            for x in lst:
+                res.append({"temporada": t, "jogador": x["jogador"], "clube": clubes.exibicao(x["clube"]) if x["clube"] else None,
+                            "gols": x["gols"], "fonte": FONTE_DA})
+            ocorr[t].append(f"artilharia só na da.wikipedia (a RSSSF não tem a temporada): "
+                            + ", ".join(f"{x['jogador']} {x['gols']}" for x in lst))
+            continue
+        usados = set()
+        for r in (r for r in res if r["temporada"] == t):
+            par = next((i for i, x in enumerate(lst) if i not in usados and chave(x["jogador"]) == chave(r["jogador"])), None)
+            if par is None:
+                ocorr[t].append(f"artilheiro só na RSSSF (a da.wikipedia não tem): {r['jogador']} {r['gols']}")
+                continue
+            usados.add(par)
+            x = lst[par]
+            r["jogador"] = x["jogador"]
+            r["fonte"] += f" + {FONTE_DA}"
+            if x["gols"] != r["gols"]:
+                ocorr[t].append(f"gols do artilheiro {r['jogador']}: RSSSF {r['gols']}, da.wikipedia {x['gols']} (fica a RSSSF)")
+            cx = clubes.exibicao(x["clube"]) if x["clube"] else None
+            if r["clube"] is None and cx:
+                r["clube"] = cx
+            elif cx and cx != r["clube"]:
+                ocorr[t].append(f"clube do artilheiro {r['jogador']}: RSSSF {r['clube']}, da.wikipedia {cx} (fica a RSSSF)")
+        for i, x in enumerate(lst):
+            if i not in usados:
+                ocorr[t].append(f"artilheiro só na da.wikipedia (a RSSSF não tem): {x['jogador']} {x['gols']}")
 
 
 # ------------------------------------------------------------------ principal
@@ -1062,9 +1312,9 @@ def main() -> None:
                 "penaltis_mandante": j["pen"][0] if j.get("pen") else None,
                 "penaltis_visitante": j["pen"][1] if j.get("pen") else None,
                 "resultado_especial": j["especial"], "estadio": (e or {}).get("estadio"), "cidade": (e or {}).get("cidade"),
-                "publico": (e or {}).get("publico") or None, "fonte": " + ".join(fontes), "fonte_id": "|".join(ids) or None,
+                "publico": (e or {}).get("publico") or j.get("publico"), "fonte": " + ".join(fontes), "fonte_id": "|".join(ids) or None,
                 "gols_texto": None, "observacao": obs, "arbitro": None})
-            gols_ano += j["gm"] + j["gv"]
+            gols_ano += (j["gm"] or 0) + (j["gv"] or 0)
             lado_de = {"home": j["m"], "away": j["v"]}
             if e and e["lances"] and not j["especial"]:
                 vistos = set()
@@ -1162,12 +1412,13 @@ def main() -> None:
         print(f"{t}: {len(jogos)} jogos, {len(ordem)} clubes, tabelas {conferidas} ok / {divergentes} div, autores {autor_ano}, "
               f"campeão {clubes.exibicao(campeao)}", flush=True)
 
+    tab["artilheiros"] = artilheiros(ocorr)
+    separar_por_epoca(tab, nomes)
     for c, (cidade, pais) in sorted(clubes.CLUBES.items()):
         if c in nomes:
             tab["clubes"].append({"clube": clubes.exibicao(c), "regiao": None, "cidade": cidade, "pais": pais,
                                   "nomes_fonte": "|".join(f"{k}:{faixa(v)}" for k, v in sorted(nomes[c].items()))})
     tab["paises"] = [{"codigo": "DEN", "nome": "Dinamarca", "confederacao": "UEFA"}]
-    tab["artilheiros"] = artilheiros(ocorr)
     gravar(PACOTE, COMPETICAO, tab)
     relatorio(linhas_rel, ocorr, tab, criterios, mapa_espn)
 
@@ -1185,9 +1436,12 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "**Fontes:**",
         "- Wikipédia (en): tabelas, matriz de resultados (base dos jogos de 1945/46 a 1990), mata-mata da "
         "Landsfodboldturneringen e do torneio da guerra;",
+        "- haslund.info: data (e o público, quando tem) dos jogos de 1945/46 a 1990, pela matriz de cada temporada, só "
+        "quando o placar é o mesmo da Wikipédia;",
         "- ogol (zerozero): base dos jogos desde 1991, com data, hora e rodada; calendários em `data/cache/ogol-den-1/`;",
         "- RSSSF: tabelas de 1927 a 1998 (denhist.html; a única fonte de 1928/29), página de cada temporada desde 1995/96, "
         "lista de campeões e de artilheiros;",
+        "- Wikipédia (da), Topscorere i Danmarksturneringen i fodbold: artilheiros que faltam na RSSSF e a grafia dos nomes;",
         "- football-data: placar e hora desde 2012/13;",
         f"- ESPN (liga `den.1`): estádio, público, gols e cartões desde 2006/07 ({len(mapa_espn)} clubes casados por votação).",
         "",
@@ -1208,14 +1462,16 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
     out += [
         "## Identidade dos clubes", "",
         "- Cadastro em `coleta/comum-europa/clubes_den.py`, pela linhagem do clube (o alvo do link da Wikipédia, seguindo os "
-        "redirecionamentos). Pelos links, são o mesmo clube: Horsens fS e AC Horsens; Farum BK e FC Nordsjælland; Haderslev "
-        "FK e SønderjyskE; B 1901 e Nykøbing FC; Helsingør IF e FC Helsingør. KB, B 1903 e FC København (a fusão de 1992) "
+        "redirecionamentos). Pelos links, Farum BK e FC Nordsjælland são o mesmo clube. O clube de base fica separado da "
+        "'overbygning' que o sucedeu (D-64 c, DEN1-006; EPOCAS): B 1901 (até 1982) e Nykøbing FC; Horsens fS (até 1970) e "
+        "AC Horsens; Haderslev FK (2000/01) e SønderjyskE; Helsingør IF (até 1944/45) e FC Helsingør. KB, B 1903 e FC København (a fusão de 1992) "
         "ficam separados, como na lista de campeões da RSSSF.",
         "- Os nomes de cada fonte, com as temporadas, estão em `nomes_fonte` do `clubes.csv`.", "",
         "## O que não deu para coletar", "",
         "- **Jogos das ligas de Copenhague (até 1927), da liga de 1928/29 a 1939/40 e das séries da guerra:** nenhuma fonte "
-        "em lote traz (só as tabelas); o banco Haslund não é baixável em lote.",
-        "- **Datas e rodadas até 1990** (só as matrizes e as listas do mata-mata).",
+        "em lote traz (só as tabelas).",
+        "- **Datas até 1944/45 e rodadas até 1990** (só as matrizes e as listas do mata-mata); de 1945/46 a 1990, 27 jogos "
+        "sem data (o haslund.info dá outro placar ou não tem o jogo).",
         "- **Autores dos gols e cartões** antes da ESPN (2006/07), fora as páginas da RSSSF.",
         "- **Jogos de acesso e rebaixamento contra clubes da 2ª divisão:** ficam de fora.",
     ]

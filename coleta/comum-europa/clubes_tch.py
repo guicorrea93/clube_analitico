@@ -8,6 +8,8 @@ Identidade: pelo alvo do link da Wikipédia em cada temporada (LINKS), que segue
 nome da era comunista (Sparta = Bratrství Sparta = Spartak Praha Sokolovo; Slavia = Dynamo Praha; Dukla = ATK = ÚDA;
 Slovan Bratislava = ŠK = NV Bratislava; Bohemians = AFK Vršovice = Spartak Praha Stalingrad...). Os poucos links que
 apontam para um artigo errado ou repetido (redirecionamentos, "FK Dukla Prague" em 1980/81) estão em LINKS também.
+
+O Deutscher FC Prag tem o nome "DFC Praga", o mesmo do `clubes_ger` (vice alemão de 1902/03): um cadastro só (CL4-015).
 """
 from __future__ import annotations
 
@@ -16,7 +18,7 @@ import clubes_cze
 CLUBES = dict(clubes_cze.CLUBES)
 CLUBES.update({
     # tchecos que não jogaram a liga tcheca
-    "DFC Prag": ("Praga", "CZE"), "ČAFC Vinohrady": ("Praga", "CZE"), "Čechie Karlín": ("Praga", "CZE"),
+    "DFC Praga": ("Praga", "CZE"), "ČAFC Vinohrady": ("Praga", "CZE"), "Čechie Karlín": ("Praga", "CZE"),
     "SK Libeň": ("Praga", "CZE"), "Nuselský SK": ("Praga", "CZE"), "Meteor Praga VIII": ("Praga", "CZE"),
     "Slavoj Žižkov": ("Praga", "CZE"), "Čechie VIII": ("Praga", "CZE"), "Teplitzer FK": ("Teplice", "CZE"),
     "SK Náchod": ("Náchod", "CZE"), "SK Plzeň": ("Plzeň", "CZE"), "SK Prostějov": ("Prostějov", "CZE"),
@@ -55,7 +57,7 @@ LINKS = {
     "FC Hradec Králové": "Hradec Králové", "FK Jablonec": "Jablonec", "FK Hvězda Cheb": "Union Cheb",
     "SK Sigma Olomouc": "Sigma Olomouc", "SK Dynamo České Budějovice": "Dynamo České Budějovice",
     "SK České Budějovice": "Dynamo České Budějovice",
-    "DFC Prag": "DFC Prag", "ČAFC Prague": "ČAFC Vinohrady", "ČAFC Vinohrady": "ČAFC Vinohrady",
+    "DFC Prag": "DFC Praga", "ČAFC Prague": "ČAFC Vinohrady", "ČAFC Vinohrady": "ČAFC Vinohrady",
     "Čechie Karlín": "Čechie Karlín", "SK Libeň": "SK Libeň", "Nuselský SK": "Nuselský SK",
     "FK Meteor Prague VIII": "Meteor Praga VIII", "SK Slavoj Žižkov": "Slavoj Žižkov", "SK Čechie VIII": "Čechie VIII",
     "Teplitzer FK": "Teplitzer FK", "SK Náchod": "SK Náchod", "FK Náchod": "SK Náchod", "SK Plzeň": "SK Plzeň",

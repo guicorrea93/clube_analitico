@@ -2,7 +2,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1925,Liga,,1,Slavia Prague,Slavia Praga,9,7,1,1,38,10,15,https://en.wikipedia.org/wiki/1925_Czechoslovak_First_League
 1925,Liga,,2,Sparta Prague,Sparta Praga,9,7,1,1,28,8,15,https://en.wikipedia.org/wiki/1925_Czechoslovak_First_League
 1925,Liga,,3,Viktoria Žižkov,Viktoria Žižkov,9,4,3,2,21,16,11,https://en.wikipedia.org/wiki/1925_Czechoslovak_First_League
-1925,Liga,,4,DFC Prag,DFC Prag,9,4,2,3,20,12,10,https://en.wikipedia.org/wiki/1925_Czechoslovak_First_League
+1925,Liga,,4,DFC Prag,DFC Praga,9,4,2,3,20,12,10,https://en.wikipedia.org/wiki/1925_Czechoslovak_First_League
 1925,Liga,,5,ČAFC Vinohrady,ČAFC Vinohrady,9,4,1,4,7,17,9,https://en.wikipedia.org/wiki/1925_Czechoslovak_First_League
 1925,Liga,,6,Čechie Karlín,Čechie Karlín,9,2,4,3,13,19,8,https://en.wikipedia.org/wiki/1925_Czechoslovak_First_League
 1925,Liga,,7,SK Libeň,SK Libeň,9,3,1,5,20,32,7,https://en.wikipedia.org/wiki/1925_Czechoslovak_First_League
@@ -12,7 +12,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1925,Liga,,1,SK Slavia,Slavia Praga,9,7,1,1,38,10,15,https://www.rsssf.org/tablest/tsjslhist.html
 1925,Liga,,2,AC Sparta,Sparta Praga,9,7,1,1,28,8,15,https://www.rsssf.org/tablest/tsjslhist.html
 1925,Liga,,3,SK Viktoria Zizkov,Viktoria Žižkov,9,4,3,2,21,16,11,https://www.rsssf.org/tablest/tsjslhist.html
-1925,Liga,,4,DFC Praha,DFC Prag,9,4,2,3,20,12,10,https://www.rsssf.org/tablest/tsjslhist.html
+1925,Liga,,4,DFC Praha,DFC Praga,9,4,2,3,20,12,10,https://www.rsssf.org/tablest/tsjslhist.html
 1925,Liga,,5,CAFC Vinohrady,ČAFC Vinohrady,9,4,1,4,7,17,9,https://www.rsssf.org/tablest/tsjslhist.html
 1925,Liga,,6,Cechie Karlin,Čechie Karlín,9,2,4,3,13,19,8,https://www.rsssf.org/tablest/tsjslhist.html
 1925,Liga,,7,SK Liben,SK Libeň,9,3,1,5,20,32,7,https://www.rsssf.org/tablest/tsjslhist.html
@@ -183,7 +183,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1934/35,Liga,,4,Viktoria Plzeň,Viktoria Plzeň,22,11,3,8,39,32,25,https://en.wikipedia.org/wiki/1934–35_Czechoslovak_First_League
 1934/35,Liga,,5,SK Kladno,Kladno,22,11,1,10,48,50,23,https://en.wikipedia.org/wiki/1934–35_Czechoslovak_First_League
 1934/35,Liga,,6,SK Prostějov,SK Prostějov,22,8,7,7,45,48,23,https://en.wikipedia.org/wiki/1934–35_Czechoslovak_First_League
-1934/35,Liga,,7,DFC Prag,DFC Prag,22,8,4,10,40,47,20,https://en.wikipedia.org/wiki/1934–35_Czechoslovak_First_League
+1934/35,Liga,,7,DFC Prag,DFC Praga,22,8,4,10,40,47,20,https://en.wikipedia.org/wiki/1934–35_Czechoslovak_First_League
 1934/35,Liga,,8,Teplitzer FK,Teplitzer FK,22,7,3,12,35,50,17,https://en.wikipedia.org/wiki/1934–35_Czechoslovak_First_League
 1934/35,Liga,,9,SK Plzeň,SK Plzeň,22,6,4,12,39,49,16,https://en.wikipedia.org/wiki/1934–35_Czechoslovak_First_League
 1934/35,Liga,,10,AFK Kolín,AFK Kolín,22,7,2,13,34,54,16,https://en.wikipedia.org/wiki/1934–35_Czechoslovak_First_League
@@ -195,7 +195,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1934/35,Liga,,4,Viktoria Plzen,Viktoria Plzeň,22,11,3,8,39,32,25,https://www.rsssf.org/tablest/tsjslhist.html
 1934/35,Liga,,5,SK Kladno,Kladno,22,11,1,10,48,50,23,https://www.rsssf.org/tablest/tsjslhist.html
 1934/35,Liga,,6,SK Prostejov,SK Prostějov,22,8,7,7,45,48,23,https://www.rsssf.org/tablest/tsjslhist.html
-1934/35,Liga,,7,DFC Praha,DFC Prag,22,8,4,10,40,47,20,https://www.rsssf.org/tablest/tsjslhist.html
+1934/35,Liga,,7,DFC Praha,DFC Praga,22,8,4,10,40,47,20,https://www.rsssf.org/tablest/tsjslhist.html
 1934/35,Liga,,8,Teplitzer FK,Teplitzer FK,22,7,3,12,35,50,17,https://www.rsssf.org/tablest/tsjslhist.html
 1934/35,Liga,,9,SK Plzen,SK Plzeň,22,6,4,12,39,49,16,https://www.rsssf.org/tablest/tsjslhist.html
 1934/35,Liga,,10,AFK Kolin,AFK Kolín,22,7,2,13,34,54,16,https://www.rsssf.org/tablest/tsjslhist.html
@@ -211,7 +211,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1935/36,Liga,,8,Viktoria Plzeň,Viktoria Plzeň,26,9,6,11,52,54,24,https://en.wikipedia.org/wiki/1935–36_Czechoslovak_First_League
 1935/36,Liga,,9,SK Kladno,Kladno,26,7,7,12,59,80,21,https://en.wikipedia.org/wiki/1935–36_Czechoslovak_First_League
 1935/36,Liga,,10,Moravská Slavia Brno,Moravská Slavia Brno,26,7,7,12,42,60,21,https://en.wikipedia.org/wiki/1935–36_Czechoslovak_First_League
-1935/36,Liga,,11,DFC Prag,DFC Prag,26,7,6,13,30,57,20,https://en.wikipedia.org/wiki/1935–36_Czechoslovak_First_League
+1935/36,Liga,,11,DFC Prag,DFC Praga,26,7,6,13,30,57,20,https://en.wikipedia.org/wiki/1935–36_Czechoslovak_First_League
 1935/36,Liga,,12,Teplitzer FK,Teplitzer FK,26,7,4,15,49,65,18,https://en.wikipedia.org/wiki/1935–36_Czechoslovak_First_League
 1935/36,Liga,,13,AFK Kolín,AFK Kolín,26,4,8,14,44,82,16,https://en.wikipedia.org/wiki/1935–36_Czechoslovak_First_League
 1935/36,Liga,,14,DSV Saaz Žatec,DSV Saaz,26,5,4,17,34,92,14,https://en.wikipedia.org/wiki/1935–36_Czechoslovak_First_League
@@ -225,7 +225,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1935/36,Liga,,8,Viktoria Plzen,Viktoria Plzeň,26,9,6,11,52,54,24,https://www.rsssf.org/tablest/tsjslhist.html
 1935/36,Liga,,9,SK Kladno,Kladno,26,7,7,12,59,80,21,https://www.rsssf.org/tablest/tsjslhist.html
 1935/36,Liga,,10,SK Moravska Slavia Brno,Moravská Slavia Brno,26,7,7,12,42,60,21,https://www.rsssf.org/tablest/tsjslhist.html
-1935/36,Liga,,11,DFC Praha,DFC Prag,26,7,6,13,30,57,20,https://www.rsssf.org/tablest/tsjslhist.html
+1935/36,Liga,,11,DFC Praha,DFC Praga,26,7,6,13,30,57,20,https://www.rsssf.org/tablest/tsjslhist.html
 1935/36,Liga,,12,Teplitzer FK,Teplitzer FK,26,7,4,15,49,65,18,https://www.rsssf.org/tablest/tsjslhist.html
 1935/36,Liga,,13,AFK Kolin,AFK Kolín,26,4,8,14,44,82,16,https://www.rsssf.org/tablest/tsjslhist.html
 1935/36,Liga,,14,DSV Saaz Zatec,DSV Saaz,26,5,4,17,34,92,14,https://www.rsssf.org/tablest/tsjslhist.html

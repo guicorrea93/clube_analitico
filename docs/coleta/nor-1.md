@@ -4,7 +4,7 @@ Gerado por `python coleta/nor-1/importar.py`. Pacote em `data/coleta/nor-1/pacot
 
 **Edições:** 80, de 1937/38 a 2025: os 79 títulos de liga que a federação reconhece (Norgesserien, Hovedserien, 1. divisjon, Tippeligaen e Eliteserien).
 
-**Total:** 12368 jogos, 38461 gols, 14830 gols com autor, 11950 cartões, 128 clubes.
+**Total:** 12368 jogos, 38464 gols, 14832 gols com autor, 11952 cartões, 128 clubes.
 
 **Fontes:**
 - Wikipédia (en): tabela de cada fase (ordem oficial, punições), matriz de resultados (base dos jogos de 1948/49 a 1960/61, conferência depois), mata-mata da Norgesserien e finais da Hovedserien;
@@ -70,7 +70,7 @@ Gerado por `python coleta/nor-1/importar.py`. Pacote em `data/coleta/nor-1/pacot
 | 1993 | 12 | 132 | 423 | 0 | 1 / 0 | Rosenborg | — |
 | 1994 | 12 | 132 | 430 | 0 | 1 / 0 | Rosenborg | — |
 | 1995 | 14 | 182 | 679 | 0 | 1 / 0 | Rosenborg | Vålerenga -2 pontos |
-| 1996 | 14 | 182 | 638 | 0 | 0 / 1 | Rosenborg | — |
+| 1996 | 14 | 182 | 641 | 0 | 0 / 1 | Rosenborg | — |
 | 1997 | 14 | 182 | 599 | 0 | 1 / 0 | Rosenborg | — |
 | 1998 | 14 | 182 | 671 | 0 | 1 / 0 | Rosenborg | — |
 | 1999 | 14 | 182 | 697 | 253 | 2 / 0 | Rosenborg | — |
@@ -92,7 +92,7 @@ Gerado por `python coleta/nor-1/importar.py`. Pacote em `data/coleta/nor-1/pacot
 | 2015 | 16 | 240 | 774 | 736 | 2 / 0 | Rosenborg | Lillestrøm -1 pontos |
 | 2016 | 16 | 240 | 653 | 627 | 2 / 0 | Rosenborg | — |
 | 2017 | 16 | 240 | 682 | 682 | 2 / 0 | Rosenborg | — |
-| 2018 | 16 | 240 | 672 | 666 | 2 / 0 | Rosenborg | — |
+| 2018 | 16 | 240 | 672 | 668 | 2 / 0 | Rosenborg | — |
 | 2019 | 16 | 240 | 699 | 699 | 2 / 0 | Molde | — |
 | 2020 | 16 | 240 | 758 | 758 | 2 / 0 | Bodø/Glimt | — |
 | 2021 | 16 | 240 | 732 | 732 | 2 / 0 | Bodø/Glimt | — |
@@ -217,6 +217,7 @@ Gerado por `python coleta/nor-1/importar.py`. Pacote em `data/coleta/nor-1/pacot
 ### 1973
 
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Raufoss', 'Mjøndalen'])
+- ordem de Mjøndalen, Raufoss: empatados em pontos e gols; o confronto direto (1-0 e 0-0) e o rsssf.no põem o Mjøndalen em 8º; a Wikipédia, o Raufoss
 
 ### 1974
 
@@ -313,11 +314,15 @@ Gerado por `python coleta/nor-1/importar.py`. Pacote em `data/coleta/nor-1/pacot
 
 ### 1996
 
+- Vålerenga x Kongsvinger (1996-09-08): fica 0-3 (1-1 em campo; o Vålerenga escalou um jogador irregular (Juro Kuvicek) e a federação deu a vitória ao Kongsvinger, com o placar 0-0 nas tabelas (rsssf.no e Wikipédia norueguesa))
 - placar diferente na matriz da Wikipédia — Molde x Lillestrøm: ogol 0-0; Wikipédia 2-0
 - placar diferente na matriz da Wikipédia — Molde x Kongsvinger: ogol 2-0; Wikipédia 0-0
 - placar diferente na matriz da Wikipédia — Strømsgodset x Tromsø: ogol 5-2; Wikipédia 2-2
 - placar diferente na matriz da Wikipédia — Strømsgodset x Vålerenga: ogol 2-2; Wikipédia 5-2
+- placar diferente na matriz da Wikipédia — Vålerenga x Kongsvinger: ogol 0-3; Wikipédia 0-0
 - tabela da Wikipédia x jogos — Lillestrøm tabela [26, 13, 7, 6, 54, 36, 46] jogos [26, 13, 7, 6, 54, 33, 46]
+- tabela da Wikipédia x jogos — Kongsvinger tabela [26, 9, 7, 10, 38, 48, 34] jogos [26, 10, 6, 10, 38, 48, 36]
+- tabela da Wikipédia x jogos — Vålerenga tabela [26, 6, 10, 10, 30, 40, 28] jogos [26, 6, 9, 11, 30, 40, 27]
 
 ### 1997
 

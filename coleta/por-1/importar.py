@@ -30,11 +30,12 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-europa"))
 sys.path.insert(0, str(AQUI))
 import clubes_por as clubes  # noqa: E402
-from edicoes import DADOS, RAIZ, TEMPORADAS, nome_oficial, rsssf_url, temporada, wiki_titulo  # noqa: E402
+from edicoes import CACHE, DADOS, RAIZ, TEMPORADAS, nome_oficial, rsssf_url, temporada, wiki_titulo  # noqa: E402
 from pacote import gravar  # noqa: E402
 import notas_wiki  # noqa: E402
 import ogol_ficha  # noqa: E402
 import rsssf_gols  # noqa: E402
+import transfermarkt  # noqa: E402
 from rsssf_por import ler as ler_hist  # noqa: E402
 from wiki_tabela import limpar, tabelas as wiki_tabelas  # noqa: E402
 
@@ -131,6 +132,18 @@ OBS_CLASSIF: dict[tuple, str] = {
 CORRECOES_DIR = DADOS / "correcoes"
 DATAS: dict[str, list] = {}
 # artilheiro com o número errado na lista da RSSSF: (ano, jogador) -> (gols, motivo) (revisão PT-012)
+# artilheiros: nome usual no lugar do nome completo e do apelido entre aspas da RSSSF (revisão RC4-016; Bola de Prata na
+# Wikipédia pt)
+NOMES_ARTILHEIRO = {
+    'Artur de Sousa "Pinga"': "Pinga", 'José Monteiro "Costuras"': "Costuras", "Slavkoo Kordnya": "Slavko Kodrnja",
+    'Júlio Silva "Julinho"': "Julinho", 'Lucas Fonseca "Matateu"': "Matateu", "Edmur Ribeiro": "Edmur",
+    "Azumir Veríssimo": "Azumir", "Eusébio Ferreira": "Eusébio", "Hector Yazalde": "Héctor Yazalde", "Tamagnini Nené": "Nené",
+    'Paulo Bacinello "Paulinho Cascavel"': "Paulinho Cascavel", "Vata Garcia": "Vata", 'Richard Owubokiri "Ricky"': "Ricky",
+    'Renivaldo Jesus "Pena"': "Pena", 'Benedict "Benny" McCarthy': "Benni McCarthy", "Liedson Muniz": "Liédson",
+    'Anderson Miguel da Silva "Nene"': "Nenê", 'Givanildo Vieira de Souza "Hulk"': "Hulk",
+    'Rodrigo José dos Santos "Lima"': "Lima", "Jonas Gonçalves Oliveira": "Jonas", "Carlos Vinicius": "Carlos Vinícius",
+    'Luis Miguel Afonso "Pizzi"': "Pizzi", 'Pedro Gonçalves "Pote"': "Pedro Gonçalves",
+}
 GOLS_ARTILHEIRO = {(2018, "Haris Seferovic"): (23, "a RSSSF dá 33 (erro de digitação); a Bola de Prata, a Wikipédia pt e os "
                                                    "gols da ESPN dão 23")}
 FICHAS = RAIZ / "data" / "cache" / "ogol-por-1" / "fichas"
@@ -472,6 +485,7 @@ def main() -> None:
     for x in ler_csv(CORRECOES_DIR / "datas.csv"):
         DATAS.setdefault(x["temporada"], []).append(x)
     pendentes = set()
+    tm_pendentes: list[dict] = []   # jogos sem autor em nenhuma fonte: a ficha do transfermarkt (PT-019)
     mapa_espn = votar(base, espn, "mandante_id", "visitante_id")
     prox_2026 = {clubes.ogol(o[k]) for o in json.loads((DADOS / "ogol" / f"por1_{TEMPORADAS[-1] + 1}.json").read_text(encoding="utf-8"))
                  for k in ("mandante_id", "visitante_id")}
@@ -838,6 +852,11 @@ def main() -> None:
                             lista, fonte_g = g_, f"ogol (ficha {o['id']})"
                     else:
                         pendentes.add(o["id"])
+                if not lista:   # PT-019: a ficha do transfermarkt (2001/02 e 2010/11 tinham fichas do ogol incompletas)
+                    t_ = transfermarkt.ficha(CACHE / "tm-por-1", a, j["data"], j["gm"], j["gv"], tm_pendentes,
+                                            clubes.exibicao(j["m"]), clubes.exibicao(j["v"]))
+                    if t_:
+                        lista, fonte_g = t_[1], f"transfermarkt (ficha {t_[0]})"
                 if lista:
                     for l_, n_, mi_, ac_, t_ in lista:
                         tab["gols"].append({"partida_id": pid, "clube": clubes.exibicao(j[l_]), "jogador": n_, "minuto": mi_,
@@ -899,6 +918,9 @@ def main() -> None:
               f"critério {criterio}{'' if criterios[a][1] else ' (aprox.)'}, campeão {clubes.exibicao(campeao)}", flush=True)
 
     (DADOS / "fichas_pendentes.json").write_text(json.dumps(sorted(pendentes)), encoding="utf-8")
+    (DADOS / "tm_pendentes.json").write_text(json.dumps(tm_pendentes, ensure_ascii=False), encoding="utf-8")
+    if tm_pendentes:
+        print(f"{len(tm_pendentes)} fichas do transfermarkt a baixar: python coleta/por-1/baixar.py tm", flush=True)
     if pendentes:
         print(f"{len(pendentes)} fichas do ogol a baixar: python coleta/por-1/baixar.py fichas", flush=True)
 
@@ -950,6 +972,7 @@ def artilheiros(ocorr) -> list[dict]:
         if not x or ano not in TEMPORADAS:
             continue
         nome, clube_txt, gols = x.group(1).strip().rstrip("\x96–- ").strip(), x.group(2).strip(), int(x.group(3))   # PT-013
+        nome = NOMES_ARTILHEIRO.get(nome, nome)   # RC4-016
         c = clubes.esd(clube_txt, ano)
         fonte_a = "RSSSF (tablesp/porttops.html)"
         if (ano, nome) in GOLS_ARTILHEIRO:

@@ -6,9 +6,12 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 1949,2,Quartas de final,mata_mata,,jogo_unico,resultado
 1949,3,Semifinal,mata_mata,,jogo_unico,resultado
 1949/50,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1949/50,2,Desempate do rebaixamento,mata_mata,,jogo_unico,"jogos-desempate, fora da tabela"
 1950/51,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1950/51,2,Desempate do título,mata_mata,,jogo_unico,"jogos-desempate, fora da tabela"
 1951/52,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
 1952/53,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1952/53,2,Desempate do título,mata_mata,,jogo_unico,"jogos-desempate, fora da tabela"
 1953/54,1,Liga,liga,,pontos_corridos,"pontos, média de gols"
 1954/55,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
 1955,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
@@ -40,6 +43,7 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 1981/82,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
 1982/83,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
 1983/84,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1983/84,2,Desempate do rebaixamento,mata_mata,,ida_volta,"jogos-desempate, fora da tabela"
 1984/85,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
 1985/86,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
 1986/87,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"

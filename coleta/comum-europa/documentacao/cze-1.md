@@ -51,7 +51,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Pontos por vitória:**
 
-- 1993/94 a 2025/26: 3
+- 1993/94: 2
+- 1994/95 a 2025/26: 3
 
 **Nome oficial:**
 
@@ -109,6 +110,10 @@ Registradas em `coleta/cze-1/importar.py`; cada uma também aparece no relatóri
 ### Placares corrigidos (`CORRECOES`)
 
 - **2015/16 · FK Dukla Praga · Slovan Liberec:** [2, 0] o ogol dá 1-0; a matriz da Wikipédia, a página da RSSSF e as tabelas da RSSSF e da Wikipédia dão 2-0
+- **1993/94 · Drnovice · Viktoria Plzeň:** [0, 3, awd] resultado dado fora de campo: 0-3 (em campo, 3-0; RSSSF)
+- **1995/96 · Slavia Praga · Opava:** [3, 0, awd] resultado dado fora de campo: 3-0 (o Opava não compareceu; RSSSF)
+- **2002/03 · Bohemians 1905 · Sparta Praga:** [0, 3, awd] resultado dado fora de campo: 0-3 (jogo abandonado com 1-2; RSSSF)
+- **2009/10 · Bohemians 1905 · Bohemians Střížkov:** [3, 0, awd] resultado dado fora de campo: 3-0 (o Bohemians Střížkov não compareceu; RSSSF)
 
 ### Jogos decididos fora de campo, com o placar oficial dado à mão (`DECIDIDOS`)
 

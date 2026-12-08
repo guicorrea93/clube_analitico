@@ -2,7 +2,7 @@
 
 Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacote/`.
 
-**Edições:** 97, de 1959 a 2025/26 (a liga nacional; os campeonatos anteriores a 1959 não são contados pela federação e ficam de fora).
+**Edições:** 97: a liga nacional, de 1959 a 2025/26, e os campeonatos anteriores (Şampiyonası, Millî Küme e Federasyon Kupası), que entram como edições não oficiais, salvo as Federasyon Kupası (D-09).
 
 **Total:** 20971 jogos, 54296 gols, 13891 gols com autor (ESPN), 23395 cartões, 168 clubes.
 
@@ -204,6 +204,7 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 - tabela (Wikipédia) x jogos — Uçaksavar tabela [14, 5, 5, 4, 24, 30] jogos [14, 5, 2, 7, 24, 30]
 - tabela (Wikipédia) x jogos — Altınordu tabela [14, 3, 1, 10, 16, 28] jogos [14, 3, 1, 10, 14, 33]
 - tabela (Wikipédia) x jogos — Karşıyaka tabela [14, 1, 4, 9, 14, 33] jogos [14, 1, 4, 9, 13, 41]
+- ordem da RSSSF: a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha
 
 ### 1945 (Şampiyonası)
 
@@ -394,6 +395,7 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 
 ### 1963/64
 
+- a federação deu derrota ao Karşıyaka no 4-0 contra o Kasımpaşa (23/05/1964), acusado de manipulação, e por isso ele caiu, com mais pontos que o Beykoz; depois o Danıştay (Conselho de Estado) devolveu a vitória, e o Karşıyaka voltou à 1ª divisão em 1966/67 (Wikipédia turca; TUR1-012)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Beykoz', 'Karşıyaka'])
 
 ### 1964/65
@@ -821,4 +823,4 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 
 - **Jogos do grupo de classificação de 1962/63:** nem o ogol nem a Wikipédia têm; entra a tabela.
 - **Autores dos gols antes da ESPN:** nenhuma fonte em lote (ficha do ogol, jogo a jogo).
-- **Campeonatos anteriores a 1959** (Türkiye Futbol Şampiyonası e Millî Küme): fora do escopo; a federação não os conta.
+- **TUR1-007:** 2011/12 Trabzonspor x Gaziantepspor (10/02/2012) fica 4-1 (ogol, football-data, engsoccerdata); a matriz e a tabela da Wikipédia e o transfermarkt dão 4-0: falta a súmula da federação.

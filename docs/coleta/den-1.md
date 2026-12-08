@@ -4,12 +4,14 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 
 **Edições:** 112, de 1912/13 a 2025/26: os 112 títulos que a federação reconhece.
 
-**Total:** 14016 jogos, 42946 gols, 11661 gols com autor, 12026 cartões, 72 clubes.
+**Total:** 14016 jogos, 42941 gols, 11648 gols com autor, 12026 cartões, 75 clubes.
 
 **Fontes:**
 - Wikipédia (en): tabelas, matriz de resultados (base dos jogos de 1945/46 a 1990), mata-mata da Landsfodboldturneringen e do torneio da guerra;
+- haslund.info: data (e o público, quando tem) dos jogos de 1945/46 a 1990, pela matriz de cada temporada, só quando o placar é o mesmo da Wikipédia;
 - ogol (zerozero): base dos jogos desde 1991, com data, hora e rodada; calendários em `data/cache/ogol-den-1/`;
 - RSSSF: tabelas de 1927 a 1998 (denhist.html; a única fonte de 1928/29), página de cada temporada desde 1995/96, lista de campeões e de artilheiros;
+- Wikipédia (da), Topscorere i Danmarksturneringen i fodbold: artilheiros que faltam na RSSSF e a grafia dos nomes;
 - football-data: placar e hora desde 2012/13;
 - ESPN (liga `den.1`): estádio, público, gols e cartões desde 2006/07 (25 clubes casados por votação).
 
@@ -56,7 +58,7 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 | 1948/49 | 10 | 90 | 341 | 0 | 2 / 0 | KB | — |
 | 1949/50 | 10 | 90 | 300 | 0 | 2 / 0 | KB | — |
 | 1950/51 | 10 | 90 | 268 | 0 | 2 / 0 | AB | — |
-| 1951/52 | 10 | 90 | 301 | 0 | 0 / 2 | AB | — |
+| 1951/52 | 10 | 90 | 299 | 0 | 2 / 0 | AB | — |
 | 1952/53 | 10 | 90 | 350 | 0 | 2 / 0 | KB | — |
 | 1953/54 | 10 | 90 | 303 | 0 | 2 / 0 | Køge | — |
 | 1954/55 | 10 | 90 | 320 | 0 | 2 / 0 | AGF | — |
@@ -69,7 +71,7 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 | 1962 | 12 | 132 | 483 | 0 | 2 / 0 | Esbjerg | — |
 | 1963 | 12 | 132 | 526 | 0 | 2 / 0 | Esbjerg | — |
 | 1964 | 12 | 132 | 484 | 0 | 2 / 0 | B 1909 | — |
-| 1965 | 12 | 132 | 434 | 0 | 0 / 2 | Esbjerg | — |
+| 1965 | 12 | 132 | 431 | 0 | 2 / 0 | Esbjerg | — |
 | 1966 | 12 | 132 | 434 | 0 | 2 / 0 | Hvidovre | — |
 | 1967 | 12 | 132 | 425 | 0 | 2 / 0 | AB | — |
 | 1968 | 12 | 132 | 397 | 0 | 2 / 0 | KB | — |
@@ -105,7 +107,7 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 | 1997/98 | 12 | 198 | 662 | 0 | 2 / 0 | Brøndby | — |
 | 1998/99 | 12 | 198 | 626 | 0 | 1 / 0 | AaB | — |
 | 1999/00 | 12 | 198 | 573 | 0 | 2 / 0 | Herfølge | — |
-| 2000/01 | 12 | 198 | 589 | 275 | 1 / 0 | Copenhague | — |
+| 2000/01 | 12 | 198 | 589 | 262 | 1 / 0 | Copenhague | — |
 | 2001/02 | 12 | 198 | 573 | 531 | 2 / 0 | Brøndby | — |
 | 2002/03 | 12 | 198 | 620 | 548 | 2 / 0 | Copenhague | — |
 | 2003/04 | 12 | 198 | 600 | 409 | 2 / 0 | Copenhague | AB -9 pontos |
@@ -204,23 +206,23 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 
 ### 1931/32
 
-- sem ocorrências
+- artilharia só na da.wikipedia (a RSSSF não tem a temporada): Wilhelm Nielsen 19
 
 ### 1932/33
 
-- sem ocorrências
+- artilharia só na da.wikipedia (a RSSSF não tem a temporada): Søren Andersen 11
 
 ### 1933/34
 
-- sem ocorrências
+- artilharia só na da.wikipedia (a RSSSF não tem a temporada): Kaj Andersen 19
 
 ### 1934/35
 
-- sem ocorrências
+- artilharia só na da.wikipedia (a RSSSF não tem a temporada): Kaj Nielsen 18
 
 ### 1935/36
 
-- sem ocorrências
+- artilharia só na da.wikipedia (a RSSSF não tem a temporada): Pauli Jørgensen 17
 
 ### 1936/37
 
@@ -240,23 +242,28 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 
 ### 1940/41
 
-- sem ocorrências
+- artilheiros dos grupos na da.wikipedia: Egon Knudsen 17, Helge Bronée 25, Frede Jensen 19; fica o maior
+- artilharia só na da.wikipedia (a RSSSF não tem a temporada): Helge Bronée 25
 
 ### 1941/42
 
-- sem ocorrências
+- artilheiros dos grupos na da.wikipedia: Gerhard Pedersen 24, Helge Bronée 31, Johannes Pløger 15; fica o maior
+- artilharia só na da.wikipedia (a RSSSF não tem a temporada): Helge Bronée 31
 
 ### 1942/43
 
-- sem ocorrências
+- artilheiros dos grupos na da.wikipedia: Jørgen Leschly Sørensen 17, Harry Jacobsen 16, Christian Jensen 16, Hilmar Staalgaard 15, Georg Dahlfeldt 15; fica o maior
+- artilharia só na da.wikipedia (a RSSSF não tem a temporada): Jørgen Leschly Sørensen 17
 
 ### 1943/44
 
-- sem ocorrências
+- artilheiros dos grupos na da.wikipedia: Harry Jensen 15, Holger Seebach 15, Knud V. Rasmussen 23, Helmuth Nielsen 19; fica o maior
+- artilharia só na da.wikipedia (a RSSSF não tem a temporada): Knud V. Rasmussen 23
 
 ### 1944/45
 
-- sem ocorrências
+- artilheiros dos grupos na da.wikipedia: Svend Harder 12, Harry Jacobsen 24, Karl Aage Hansen 17; fica o maior
+- artilharia só na da.wikipedia (a RSSSF não tem a temporada): Harry Jacobsen 24
 
 ### 1945/46
 
@@ -284,12 +291,8 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 
 ### 1951/52
 
-- tabela da Wikipédia x jogos — AB tabela [18, 11, 4, 3, 40, 21, 26] jogos [18, 11, 4, 3, 41, 21, 26]
-- tabela da Wikipédia x jogos — Skovshoved tabela [18, 7, 4, 7, 36, 34, 18] jogos [18, 7, 4, 7, 36, 36, 18]
-- tabela da Wikipédia x jogos — B 1903 tabela [18, 6, 4, 8, 26, 34, 16] jogos [18, 6, 4, 8, 27, 34, 16]
-- tabela da RSSSF x jogos — AB tabela [18, 11, 4, 3, 40, 21, 26] jogos [18, 11, 4, 3, 41, 21, 26]
-- tabela da RSSSF x jogos — Skovshoved tabela [18, 7, 4, 7, 36, 34, 18] jogos [18, 7, 4, 7, 36, 36, 18]
-- tabela da RSSSF x jogos — B 1903 tabela [18, 6, 4, 8, 26, 34, 16] jogos [18, 6, 4, 8, 27, 34, 16]
+- AB x Skovshoved: jogo anulado; vitória dada ao AB fora de campo, sem gols na tabela: o AB 3-3 Skovshoved de 26/08/1951 foi anulado (jogador irregular do Skovshoved)
+- Skovshoved x B 1903: jogo anulado; vitória dada ao B 1903 fora de campo, sem gols na tabela: o Skovshoved 2-2 B 1903 de 29/08/1951 foi anulado (jogador irregular do Skovshoved)
 
 ### 1952/53
 
@@ -297,7 +300,7 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 
 ### 1953/54
 
-- sem ocorrências
+- artilharia só na da.wikipedia (a RSSSF não tem a temporada): Jens-Carl Kristensen 12
 
 ### 1954/55
 
@@ -309,11 +312,13 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 
 ### 1956/57
 
+- haslund.info: 1 jogo(s) sem data (placar diferente ou ausente): AIA Aarhus x Frem 1-3 (haslund: sem o jogo)
 - tabela da Wikipédia x jogos — Frem tabela [27, 13, 6, 8, 61, 44, 32] jogos [28, 14, 6, 8, 64, 45, 34]
 - tabela da Wikipédia x jogos — KB tabela [27, 9, 9, 9, 40, 48, 27] jogos [26, 8, 9, 9, 37, 47, 25]
 - tabela da RSSSF x jogos — Frem tabela [27, 13, 6, 8, 61, 44, 32] jogos [28, 14, 6, 8, 64, 45, 34]
 - tabela da RSSSF x jogos — KB tabela [27, 9, 9, 9, 40, 48, 27] jogos [26, 8, 9, 9, 37, 47, 25]
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 2 posições (ex.: ['KB', 'Esbjerg'])
+- gols do artilheiro Søren Andersen: RSSSF 27, da.wikipedia 26 (fica a RSSSF)
 
 ### 1958
 
@@ -345,10 +350,7 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 
 ### 1965
 
-- tabela da Wikipédia x jogos — B 1909 tabela [22, 9, 2, 11, 36, 46, 20] jogos [22, 9, 2, 11, 37, 48, 20]
-- tabela da Wikipédia x jogos — B 1913 tabela [22, 7, 5, 10, 31, 38, 19] jogos [22, 7, 5, 10, 33, 39, 19]
-- tabela da RSSSF x jogos — B 1909 tabela [22, 9, 2, 11, 36, 46, 20] jogos [22, 9, 2, 11, 37, 48, 20]
-- tabela da RSSSF x jogos — B 1913 tabela [22, 7, 5, 10, 31, 38, 19] jogos [22, 7, 5, 10, 33, 39, 19]
+- B 1913 x B 1909: jogo anulado; vitória dada ao B 1913 fora de campo, sem gols na tabela: o B 1909 2-1 B 1913 de 29/04/1965 foi anulado (jogador irregular, John Danielsen)
 
 ### 1966
 
@@ -372,11 +374,11 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 
 ### 1971
 
-- artilheiro sem um clube só na lista da RSSSF: John Nielsen (B 1901 Nykobing)
+- sem ocorrências
 
 ### 1972
 
-- artilheiro sem um clube só na lista da RSSSF: John Nielsen (B 1901 Nykobing)
+- sem ocorrências
 
 ### 1973
 
@@ -451,7 +453,8 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 
 ### 1990
 
-- sem ocorrências
+- haslund.info (DEN1-004): as linhas do AGF e do B 1903 (jogos em casa) têm outros placares; com elas o B 1903 faria 8 V, 10 E, 8 D, 32-32, e a tabela oficial, que bate com a matriz da Wikipédia, é 10 V, 11 E, 5 D, 44-27. Esses 26 jogos ficam sem data (a data do haslund só entra com o mesmo placar)
+- haslund.info: 26 jogo(s) sem data (placar diferente ou ausente): B 1903 x Brøndby 1-3 (haslund: 3-1 em 1990-04-22); B 1903 x Ikast 2-2 (haslund: 0-3 em 1990-04-01); B 1903 x Silkeborg 2-0 (haslund: 0-0 em 1990-06-04); B 1903 x Frem 1-1 (haslund: 0-1 em 1990-09-30); B 1903 x Lyngby 2-0 (haslund: 1-1 em 1990-05-06); B 1903 x AGF 1-1 (haslund: 0-2 em 1990-11-11); B 1903 x OB 2-0 (haslund: 0-3 em 1990-08-26); B 1903 x Vejle 0-0 (haslund: 3-2 em 1990-09-09); B 1903 x AaB 1-0 (haslund: 2-1 em 1990-10-14); B 1903 x Næstved 2-0 (haslund: 0-0 em 1990-08-05); B 1903 x Herfølge 2-1 (haslund: 2-0 em 1990-05-20); B 1903 x KB 3-3 (haslund: 2-0 em 1990-10-28); B 1903 x Viborg 7-0 (haslund: 3-1 em 1990-09-16); AGF x Brøndby 1-2 (haslund: 4-0 em 1990-08-26); AGF x B 1903 1-4 (haslund: 2-2 em 1990-04-16); AGF x Ikast 1-1 (haslund: 2-0 em 1990-09-16); AGF x Silkeborg 3-1 (haslund: 0-0 em 1990-10-14); AGF x Frem 1-1 (haslund: 1-2 em 1990-04-01); AGF x Lyngby 1-3 (haslund: 1-1 em 1990-09-09); AGF x OB 0-0 (haslund: 1-0 em 1990-05-06); AGF x Vejle 1-0 (haslund: 0-0 em 1990-05-20); AGF x AaB 0-2 (haslund: 1-0 em 1990-08-05); AGF x Næstved 0-0 (haslund: 1-1 em 1990-09-30); AGF x Herfølge 4-0 (haslund: 1-1 em 1990-10-28); AGF x KB 1-0 (haslund: 0-0 em 1990-06-04); AGF x Viborg 2-0 (haslund: 2-2 em 1990-11-04)
 
 ### 1991
 
@@ -470,7 +473,7 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 
 ### 1993/94
 
-- sem ocorrências
+- clube do artilheiro Søren Frederiksen: RSSSF Silkeborg, da.wikipedia Viborg (fica a RSSSF)
 
 ### 1994/95
 
@@ -535,6 +538,8 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 - RSSSF — Copenhague x OB: ogol 2-4, 2-2, RSSSF 3-1
 - RSSSF — AaB x Brøndby: ogol 1-1, RSSSF 2-1
 - RSSSF — OB x Copenhague: ogol 0-4, RSSSF 2-4
+- artilheiro só na RSSSF (a da.wikipedia não tem): Mwape Miti 19
+- artilheiro só na RSSSF (a da.wikipedia não tem): Steffen Hojer 19
 
 ### 2004/05
 
@@ -550,6 +555,7 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 - Esbjerg x Silkeborg (2007-04-22): fica 0-3 (1-2 no campo; dado como 0-3 porque o Esbjerg escalou um jogador irregular (nota da Wikipédia; a ESPN e as tabelas dão 0-3))
 - tabela da Wikipédia x jogos — OB tabela [33, 17, 7, 9, 45, 36, 58] jogos [33, 17, 7, 9, 46, 36, 58] (a tabela da RSSSF fecha com os jogos)
 - tabela da Wikipédia x jogos — Nordsjælland tabela [33, 16, 9, 8, 68, 40, 57] jogos [33, 16, 9, 8, 67, 39, 57] (a tabela da RSSSF fecha com os jogos)
+- artilheiro só na da.wikipedia (a RSSSF não tem): Morten Nordstrand 19
 
 ### 2007/08
 
@@ -582,6 +588,7 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 
 - Esbjerg x Randers (2014-04-17): DA no ogol; fica 0-3 pela matriz da Wikipédia
 - Viborg x AGF (2014-04-27): DA no ogol; fica 0-3 pela matriz da Wikipédia
+- gols do artilheiro Thomas Dalgaard: RSSSF 18, da.wikipedia 17 (fica a RSSSF)
 
 ### 2014/15
 
@@ -657,12 +664,12 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 
 ## Identidade dos clubes
 
-- Cadastro em `coleta/comum-europa/clubes_den.py`, pela linhagem do clube (o alvo do link da Wikipédia, seguindo os redirecionamentos). Pelos links, são o mesmo clube: Horsens fS e AC Horsens; Farum BK e FC Nordsjælland; Haderslev FK e SønderjyskE; B 1901 e Nykøbing FC; Helsingør IF e FC Helsingør. KB, B 1903 e FC København (a fusão de 1992) ficam separados, como na lista de campeões da RSSSF.
+- Cadastro em `coleta/comum-europa/clubes_den.py`, pela linhagem do clube (o alvo do link da Wikipédia, seguindo os redirecionamentos). Pelos links, Farum BK e FC Nordsjælland são o mesmo clube. O clube de base fica separado da 'overbygning' que o sucedeu (D-64 c, DEN1-006; EPOCAS): B 1901 (até 1982) e Nykøbing FC; Horsens fS (até 1970) e AC Horsens; Haderslev FK (2000/01) e SønderjyskE; Helsingør IF (até 1944/45) e FC Helsingør. KB, B 1903 e FC København (a fusão de 1992) ficam separados, como na lista de campeões da RSSSF.
 - Os nomes de cada fonte, com as temporadas, estão em `nomes_fonte` do `clubes.csv`.
 
 ## O que não deu para coletar
 
-- **Jogos das ligas de Copenhague (até 1927), da liga de 1928/29 a 1939/40 e das séries da guerra:** nenhuma fonte em lote traz (só as tabelas); o banco Haslund não é baixável em lote.
-- **Datas e rodadas até 1990** (só as matrizes e as listas do mata-mata).
+- **Jogos das ligas de Copenhague (até 1927), da liga de 1928/29 a 1939/40 e das séries da guerra:** nenhuma fonte em lote traz (só as tabelas).
+- **Datas até 1944/45 e rodadas até 1990** (só as matrizes e as listas do mata-mata); de 1945/46 a 1990, 27 jogos sem data (o haslund.info dá outro placar ou não tem o jogo).
 - **Autores dos gols e cartões** antes da ESPN (2006/07), fora as páginas da RSSSF.
 - **Jogos de acesso e rebaixamento contra clubes da 2ª divisão:** ficam de fora.
