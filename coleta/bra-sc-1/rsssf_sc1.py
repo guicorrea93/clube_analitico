@@ -228,6 +228,9 @@ def _sc1976(t: str) -> str:
 
 rsssf.CORRECOES.setdefault(pagina_rsssf("1976"), []).append(
     (_sc1976, None, "2ª fase e final em duas colunas; a 1ª final cancelada e a nova final (BRASC1-004)"))
+rsssf.CORRECOES[pagina_rsssf("1976")].append(
+    (r"Juventus \n\((RSU|JGA)\)", r"Juventus (\1)", "o sufixo do Juventus quebrado na linha de baixo (Avaí 0-0 Juventus (RSU), "
+                                                   "Avaí 2-0 Juventus (JGA), Internacional 0-0 Juventus (RSU); CL4-022)"))
 
 
 for _t in TEMPORADAS:

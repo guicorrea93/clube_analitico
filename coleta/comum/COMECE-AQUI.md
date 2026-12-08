@@ -151,7 +151,7 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
    corrigir primeiro. Feitos em 04/12 os blocos "Antes da próxima coleta" e "Errado no ar" (registro no fim de
    `docs/coleta/pedidos.md`); de 04/12 a 08/12 os estaduais do plano, do Carioca ao Mineiro (registro "Correções da
    revisão de 03/12 — coleta Brasil, estaduais" no fim de `pedidos.md`; o que espera o Guilherme ou a 3ª fonte está no
-   item 3 dele). Próximo: CL4-022 (cidade dos clubes sem cidade, pelo cabeçalho das páginas), Paulista, A2 e Série C;
+   item 3 dele). CL4-022 feito em 08/12 (registro "CL4-022" no fim de `pedidos.md`). Próximo: Paulista, A2 e Série C;
    D-60 e D-63 no fim. O Potiguar (`bra-rn-1`, 15º do RNF) só depois, com pesquisa e escopo antes.
    **Escopo do Amazonense, aprovado pelo Guilherme em 02/12:**
    - 1914 a 2026, 110 edições (a conta da RSSSF Brasil e da Federação Amazonense, pela Wikipédia). O campeão bate entre a
@@ -627,6 +627,12 @@ herdada do jogo de cima).
 - **Troca de nome de exibição** (só com o ok do Guilherme; 04/12, nomes com a cidade por extenso): `MANUAL_NOVO` do
   `clubes_*.py` com "troca de nome com o ok do Guilherme" no motivo, e o mesmo nome no cadastro comum
   (`clubes_ogol.json`, que não troca nome sozinho). O banco só muda na recarga (o código fica).
+- **Cidade dos clubes só da RSSSF (CL4-022):** `data/coleta/comum/cidades_rsssf.csv` (código, clube, coleta, cidade, anos,
+  fonte), lido pelo `registro.py` como parte do `FICHA_COMUM` (a lista à mão vale antes). Os clubes novos dos
+  `clubes_*.py` também pegam a cidade do `FICHA_COMUM` (antes só os que já estavam no cadastro). Num estado novo: ler o
+  cabeçalho de participantes ("Nome (Cidade)" ou "Nome -- Cidade") só nos anos em que o clube jogou, e o mesmo nome curto
+  com cidades diferentes é clube diferente (`NOME_ANO` para "rs:Nome (Cidade)"; o nome inteiro dá o código e a cidade).
+  Linha da página quebrada no meio do sufixo ("Juventus \n(RSU)", Catarinense 1976) perde o jogo: `rsssf.CORRECOES`.
 - **Na pesquisa de um estado novo:** conferir a página da RSSSF que repete outro ano (Alagoano 1984 = 1983, Paraense
   1971 = 1970) e a que traz a 2ª divisão junto (Gaúcho 1986-1987, "Second Level").
 

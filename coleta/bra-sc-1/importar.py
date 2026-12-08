@@ -187,6 +187,24 @@ NOME_ANO: dict[tuple[str, str], tuple[str, str]] = {
     ("1973", "Juventus"): ("rs:Juventus de Rio do Sul", "Juventus, de Rio do Sul, vice de 1973 (Wikipédia: \"sob o nome de Juventus Atlético Clube\"; BRASC1-003)"),
     **_anos("rs:Brasil de Tijucas", "Brasil Futebol Clube, de Tijucas (página de 1930)", (1930,), "Brasil"),
     **_anos("237309", "o Atlético Catarinense de Criciúma (2020)", range(2020, 2027), "Atlético Catarinense"),
+    # clubes de cidades diferentes que o nome curto juntava (CL4-022; cabeçalho de participantes de cada página)
+    **_anos("rs:Atlético Catarinense de Florianópolis", "Clube Atlético Catarinense, de Florianópolis (páginas de 1931 e 1935)",
+            (1931, 1935), "Atlético"),
+    **_anos("3122", "Clube Atlético Alto Vale, de Rio do Sul (\"Atlético (Alto Vale)\" em 1997, \"Clube Atlético ALTO VALE (Rio "
+            "do Sul)\" em 1999; o Alto Vale na página de 1998; 1995 na mesma sequência)", (1995, 1997, 1998, 1999), "Atlético"),
+    **_anos("rs:Juventus (Porto União)", "Juventus Futebol Clube, de Porto União (página de 1949)", (1949,), "Juventus (PU)",
+            "Juventus"),
+    **_anos("rs:Juventus de Rio do Sul", "Juventus Atlético Clube, de Rio do Sul (páginas de 1957, 1969, 1971, 1972 e 1985)",
+            (1957, 1970, 1971, 1972, 1975, 1985), "Juventus"),
+    **_anos("4237", "Grêmio Esportivo Juventus, de Jaraguá do Sul (páginas de 1979, 1980 e 1991 a 1994; 1995 na mesma "
+            "sequência)", (1979, 1980, 1991, 1992, 1993, 1994, 1995), "Juventus"),
+    **_anos("rs:Operário (Joinville)", "Clube Atlético Operário, de Joinville, campeão de 1956 (\"Champion: Operário (Joinville)\")",
+            (1956,), "Operário"),
+    **_anos("rs:Atlético Operário", "Atlético Operário, de Criciúma (1954: \"Feroviário 1-1 Atlético Operário\"; 1967: \"4º) "
+            "Atlético Operário (Criciúma)\")", (1954, 1967), "Operário"),
+    **_anos("rs:Operário (Criciúma)", "Operário Futebol Clube, de Criciúma (página de 1969: \"OPERÁRIO Futebol Clube -- "
+            "Criciúma\"), não o Atlético Operário", (1969,), "Operário"),
+    **_anos("rs:União (Timbó)", "Desportiva União, de Timbó (página de 1966); o União de 1953 é o de Ibirama", (1966,), "União"),
 }
 NOME_ANO.update(NOME_ANO_SEPARADOS)
 _NOME_ANO_NORMA = {(a, clubes_sc1.norm(n)): v for (a, n), v in NOME_ANO.items()}

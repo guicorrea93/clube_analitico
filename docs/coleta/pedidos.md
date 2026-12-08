@@ -1847,3 +1847,31 @@ com a cidade por extenso.
    edicoes.csv do Gaúcho ganhou a coluna `oficial` (1918 = "não"), como o do Paranaense.
 6. **Próximo:** CL4-022 (cidade dos clubes sem cidade, pelo cabeçalho das páginas), Paulista, A2 e Série C; D-60 e
    D-63 no fim; depois o Potiguar.
+
+## CL4-022 — cidade dos clubes sem cidade nos estaduais — 08/12/2026
+
+Para o agente 1 e o agente de revisão. Plano `docs/revisao/plano-coleta-brasil.md`, item 6 e "Estaduais (todos)".
+
+1. **Cidade pelo cabeçalho das páginas:** `data/coleta/comum/cidades_rsssf.csv` (262 clubes: código, clube, coleta, cidade,
+   anos, fonte), lido pelo `coleta/comum/registro.py` junto com o `FICHA_COMUM`. Clubes sem cidade nos pacotes: de 434
+   para 159 (os que sobram são de páginas antigas sem lista de participantes). Ficaram de fora de propósito: "Maceió?"
+   (Nordeste, Santa Cruz-AL, Vasco da Gama-AL), Iguatu 1996 (a página dá "Iguaçu") e Nacional de Curitiba (a página dá
+   "Equipe da Polícia Militar").
+2. **Furo corrigido:** a cidade do `FICHA_COMUM` não chegava ao `clubes.csv` dos clubes novos (só dos que já estavam no
+   cadastro): os 18 `clubes_*.py` agora a usam. Ex.: "15 de Novembro (Dom Pedrito)", "Botafogo de Buriti Alegre".
+3. **Clubes de cidades diferentes que o nome curto juntava (separados):**
+   - Catarinense: Juventus (o "Juventus-SC" some) = Juventus Jaraguá (4237) em 1979-1980 e 1991-1995, Juventus de Rio
+     do Sul em 1957, 1970-1972, 1975 e 1985, e o clube novo "Juventus (Porto União)" em 1949; Atlético-SC (São
+     Francisco do Sul) perde 1931 e 1935 para o "Atlético Catarinense de Florianópolis" e 1995-1999 para o Atlético Alto
+     Vale (3122); Operário-SC (Mafra) perde 1954 e 1967 para o Atlético Operário e ganha os clubes novos "Operário
+     (Joinville)" (1956, campeão) e "Operário (Criciúma)" (1969); União-SC (Ibirama) e o clube novo "União (Timbó)"
+     (1966). 1976: a quebra de linha "Juventus \n(RSU)" tirava 9 jogos; voltaram (8.737 jogos).
+   - Paranaense: o Guarany de 1938 é o clube novo "Guarany (Rebouças)"; o Guarani-PR fica com Ponta Grossa.
+4. **Não feitos:** Guarani-PR 1961, 1963 e 1964 (dois ou três Guaranis no mesmo ano; o `NOME_ANO` separa por ano, não por
+   jogo); Independente-PR (Mandaguari em 1961, Mandaguaçu em 1962: espera 3ª fonte); Atlético-SC 1969 (Joaçaba ou Rio do
+   Sul); Catarinense 1976 com 13 a 22 jogos por clube no "1º Turno" (a rever).
+5. **Pedidos ao agente 1:** recarregar o Paranaense, o Catarinense e as outras coletas Brasil (cidades). Clubes novos:
+   "Guarany (Rebouças)", "Juventus (Porto União)", "Operário (Joinville)", "Operário (Criciúma)", "União (Timbó)". Some:
+   "Juventus-SC" (os jogos vão para "Juventus Jaraguá", "Juventus de Rio do Sul" e "Juventus (Porto União)").
+6. **Conferência:** as 18 coletas reimportadas e com o teste de carga OK; Catarinense 102 edições e 8.737 jogos.
+7. **Próximo:** Paulista, A2 e Série C do plano; D-60 e D-63 no fim; o Potiguar depois.

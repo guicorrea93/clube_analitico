@@ -29,7 +29,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1932 | RSSSF | 4 | 4 (0) | 30 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1933 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1934 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1935 | RSSSF | 9 | 9 (0) | 43 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1935 | RSSSF | 8 | 9 (0) | 43 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1936 | RSSSF | 9 | 8 (0) | 38 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1937 | RSSSF | 6 | 13 (0) | 79 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1938 | RSSSF | 2 | 1 (0) | 2 | 0 | 0 / 0 | CIP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -49,7 +49,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1953 | RSSSF | 5 | 8 (0) | 49 | 0 | 0 / 0 | Carlos Renaux | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1954 | RSSSF | 10 | 14 (0) | 84 | 0 | 0 / 0 | Caxias-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1955 | RSSSF | 2 | 3 (0) | 10 | 0 | 0 / 0 | Caxias-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1956 | RSSSF | 5 | 4 (0) | 12 | 0 | 0 / 0 | Operário-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1956 | RSSSF | 5 | 4 (0) | 12 | 0 | 0 / 0 | Operário (Joinville) | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1957 | RSSSF | 8 | 17 (0) | 68 | 0 | 0 / 0 | Hercílio Luz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1958 | RSSSF | 6 | 11 (0) | 49 | 0 | 0 / 0 | Hercílio Luz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1959 | RSSSF | 14 | 30 (0) | 113 | 0 | 0 / 0 | Paula Ramos-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -69,7 +69,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1973 | RSSSF | 10 | 134 (0) | 276 | 0 | 2 / 2 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 | RSSSF | 7 | 17 (0) | 35 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1975 | RSSSF | 13 | 213 (0) | 498 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1976 | RSSSF | 15 | 143 (0) | 286 | 0 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1976 | RSSSF | 14 | 152 (0) | 301 | 0 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1977 | RSSSF | 20 | 373 (0) | 839 | 0 | 9 / 5 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1978 | RSSSF | 17 | 347 (0) | 671 | 653 | 6 / 12 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1979 | RSSSF | 14 | 47 (0) | 100 | 0 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -91,7 +91,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1995 | RSSSF | 20 | 290 (0) | 804 | 0 | 6 / 2 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 10 | 105 (0) | 267 | 0 | 2 / 4 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 10 | 108 (0) | 312 | 0 | 1 / 2 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1998 | RSSSF | 11 | 115 (0) | 282 | 2 | 1 / 3 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1998 | RSSSF | 10 | 115 (0) | 282 | 2 | 2 / 2 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF | 12 | 163 (0) | 526 | 0 | 3 / 3 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 12 | 138 (0) | 400 | 0 | 2 / 3 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 13 | 162 (104) | 489 | 0 | 1 / 4 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -186,10 +186,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1931
 
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Atlético
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Caxias
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Lauro Müller
-- Atlético — clube que o ogol não tem; entra só pela RSSSF
 - Caxias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Caxias-SC)
 - Lauro Müller — clube que o ogol não tem; entra só pela RSSSF
 - vice pela Wikipédia: Caxias-SC (Futebol Nacional (Caxias) e Wikipédia (Caxias); o 2º da tabela é o Atlético-SC)
@@ -211,14 +209,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1935
 
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Atlético
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Combinado de Laguna
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Iris
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Tamandaré
-- Atlético — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Atlético-SC)
 - Combinado de Laguna — clube que o ogol não tem; entra só pela RSSSF
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
@@ -263,7 +259,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Atlético
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CIP
-- Atlético — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Atlético-SC)
+- Atlético — clube que o ogol não tem; entra só pela RSSSF
 - CIP — clube que o ogol não tem; entra só pela RSSSF
 
 ### 1939
@@ -361,12 +357,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Atlético (SF)
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ipiranga
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Juventus (PU)
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Olímpico
 - Atlético (SF) — clube que o ogol não tem; entra só pela RSSSF
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
 - Ipiranga — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ipiranga-SC)
-- Juventus (PU) — clube que o ogol não tem; entra só pela RSSSF
 - Olímpico — clube que o ogol não tem; entra só pela RSSSF
 
 ### 1950
@@ -425,7 +419,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ferroviário
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Henrique Lage
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Operário
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Paysandu
 - Baependi — clube que o ogol não tem; entra só pela RSSSF
 - Carlos Renaux — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Carlos Renaux)
@@ -434,7 +427,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-SC)
 - Henrique Lage — clube que o ogol não tem; entra só pela RSSSF
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
-- Operário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Operário-SC)
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Cruzeiro-SC x Ferroviário-SC 1955-02-06 -> 1955-02-13, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 
@@ -448,12 +440,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): América
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Carlos Renaux
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Operário
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Paysandu
 - América — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (América-SC)
 - Carlos Renaux — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Carlos Renaux)
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
-- Operário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Operário-SC)
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
 
 ### 1957
@@ -463,7 +453,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Baependi
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Carlos Renaux
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Juventus
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Sadia
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ypiranga
 - Acaraí — clube que o ogol não tem; entra só pela RSSSF
@@ -471,7 +460,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Baependi — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Baependi)
 - Carlos Renaux — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Carlos Renaux)
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
-- Juventus — clube que o ogol não tem; entra só pela RSSSF
 - Sadia — clube que o ogol não tem; entra só pela RSSSF
 - Ypiranga — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ypiranga-SC)
 - 7 datas corrigidas (datas_corrigidas.csv; ex.: Sadia x Carlos Renaux 1957-03-16 -> 1958-03-16, Futebol Nacional (a fase final de 1957 foi em 1958; a página não traz o ano; BRASC1-006))
@@ -727,7 +715,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Perdigão
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Próspera
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Sadia
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): União
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vasco da Gama
 - Almirante Barroso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Almirante Barroso)
 - América — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (América-SC)
@@ -748,7 +735,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Perdigão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Perdigão)
 - Próspera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
 - Sadia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sadia)
-- União — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (União-SC)
 - Vasco da Gama — clube que o ogol não tem; entra só pela RSSSF
 - campeão pela lista oficial, Perdigão; o 1º pela soma dos jogos da última fase é Metropol (desempate, jogo extra ou pontos tirados fora de campo)
 
@@ -759,7 +745,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Comercial
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guarani
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Metropol
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Operário
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Perdigão
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Próspera
 - Almirante Barroso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Almirante Barroso)
@@ -767,7 +752,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Comercial — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Comercial-SC)
 - Guarani — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarani-SC)
 - Metropol — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Metropol)
-- Operário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Operário-SC)
 - Perdigão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Perdigão)
 - Próspera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
 - vencedor da final pelos jogos (Guarani-SC) diferente do campeão oficial (Metropol); fica o oficial
@@ -805,7 +789,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Metropol
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Operário
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Próspera
 - Almirante Barroso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Almirante Barroso)
 - Atlético — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Atlético-SC)
@@ -813,7 +796,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
 - Metropol — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Metropol)
-- Operário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Operário-SC)
 - Próspera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
 - vice de VICES_MANUAIS (América-SC) não está nos jogos; ninguém leva "vice" na classificação
 
@@ -827,7 +809,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guarani
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Juventus
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Olímpico
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Paysandu
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Próspera
@@ -839,7 +820,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
 - Guarani — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarani-SC)
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
-- Juventus — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Juventus-SC)
 - Olímpico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Olímpico-SC)
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
 - Próspera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
@@ -855,7 +835,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ferroviário
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Juventus
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Paysandu
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Próspera
 - Almirante Barroso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Almirante Barroso)
@@ -865,7 +844,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-SC)
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
-- Juventus — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Juventus-SC)
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
 - Próspera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
 - campeão pela lista oficial, América-SC; o 1º pela soma dos jogos da última fase é ? (desempate, jogo extra ou pontos tirados fora de campo)
@@ -880,14 +858,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Caxias
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Juventus
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Paysandu
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Próspera
 - América — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (América-SC)
 - Caxias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Caxias-SC)
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
-- Juventus — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Juventus-SC)
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
 - Próspera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
 - vice pela Wikipédia: Avaí (Futebol Nacional (Avaí) e Wikipédia (Avaí); o 2º da tabela é o América-SC)
@@ -935,7 +911,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guarani
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Juventus
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Próspera
 - América — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (América-SC)
@@ -945,7 +920,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
 - Guarani — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarani-SC)
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
-- Juventus — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Juventus-SC)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Próspera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
 
@@ -957,7 +931,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guarani
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Joinville
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Juventus
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Palmitos
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Paysandu
@@ -967,7 +940,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
 - Guarani — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarani-SC)
 - Joinville — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
-- Juventus — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Juventus-SC)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Palmitos — clube que o ogol não tem; entra só pela RSSSF
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
@@ -1090,9 +1062,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): FIGUEIRENSE
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): JOINVILLE
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): JUVENTUS
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Joinville
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Juventus
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): PAYSANDU
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Paysandu
@@ -1106,9 +1076,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - FIGUEIRENSE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
 - JOINVILLE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
-- JUVENTUS — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Juventus-SC)
 - Joinville — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
-- Juventus — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Juventus-SC)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - PAYSANDU — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
@@ -1121,7 +1089,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Criciúma
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): FIGUEIRENSE
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): JOINVILLE
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): JUVENTUS
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): MARCILIO DIAS
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): PAYSANDU
 - CHAPECOENSE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Chapecoense)
@@ -1129,7 +1096,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Criciúma — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Criciúma)
 - FIGUEIRENSE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
 - JOINVILLE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
-- JUVENTUS — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Juventus-SC)
 - MARCILIO DIAS — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - PAYSANDU — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
 
@@ -1261,7 +1227,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Joinville
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Juventus
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Paysandu
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Próspera
@@ -1271,7 +1236,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
 - Joinville — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
-- Juventus — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Juventus-SC)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
 - Próspera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
@@ -1486,7 +1450,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Joinville
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Juventus
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
 - Araranguá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Araranguá)
 - Brusque — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Brusque)
@@ -1496,7 +1459,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
 - Joinville — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
-- Juventus — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Juventus-SC)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 
 ### 1992
@@ -1508,7 +1470,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Criciúma
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Joinville
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Juventus
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Tubarão
 - Araranguá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Araranguá)
@@ -1518,7 +1479,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Criciúma — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Criciúma)
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
 - Joinville — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
-- Juventus — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Juventus-SC)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Tubarão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tubarão FC)
 - vencedor da final pelos jogos (Criciúma) diferente do campeão oficial (Brusque); fica o oficial
@@ -1533,7 +1493,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Criciúma
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Joinville
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Juventus
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Tubarão
 - Araranguá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Araranguá)
@@ -1543,7 +1502,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Criciúma — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Criciúma)
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
 - Joinville — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
-- Juventus — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Juventus-SC)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Tubarão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tubarão FC)
 
@@ -1561,7 +1519,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hermann Aichinger
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Joinville
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Juventus
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Tubarão
 - Araranguá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Araranguá)
@@ -1572,7 +1529,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
 - Hermann Aichinger — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hermann Aichinger)
 - Joinville — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
-- Juventus — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Juventus-SC)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Tubarão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tubarão FC)
 
@@ -1585,17 +1541,16 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / -: Tubarão FC tabela [14, 4, 6, 4, 18, 21] jogos [34, 11, 10, 13, 40, 49] — a tabela conta 14 jogos e as fontes trazem 34
 - tabela publicada x jogos — 2º Turno / -: Avaí tabela [14, 4, 3, 7, 28, 28] jogos [28, 10, 6, 12, 45, 44] — a tabela conta 14 jogos e as fontes trazem 28
 - tabela publicada x jogos — 2º Turno / -: Joinville tabela [14, 3, 6, 5, 17, 22] jogos [30, 10, 8, 12, 36, 43] — a tabela conta 14 jogos e as fontes trazem 30
-- tabela publicada x jogos — 2º Turno / -: Atlético-SC tabela [14, 1, 4, 9, 9, 32] jogos [30, 7, 9, 14, 35, 63] — a tabela conta 14 jogos e as fontes trazem 30
+- tabela publicada x jogos — 2º Turno / -: Atlético Alto Vale tabela [14, 1, 4, 9, 9, 32] jogos [30, 7, 9, 14, 35, 63] — a tabela conta 14 jogos e as fontes trazem 30
 - tabela publicada x jogos — 2º Turno / -: Figueirense tabela [14, 8, 5, 1, 21, 10] jogos [38, 15, 14, 9, 47, 38] — a tabela conta 14 jogos e as fontes trazem 38
 - tabela publicada x jogos — 2º Turno / -: Blumenau tabela [14, 7, 2, 5, 22, 17] jogos [36, 9, 12, 15, 42, 52] — a tabela conta 14 jogos e as fontes trazem 36
 - tabela publicada x jogos — 2º Turno / -: Araranguá tabela [14, 5, 7, 2, 16, 12] jogos [28, 9, 12, 7, 31, 27] — a tabela conta 14 jogos e as fontes trazem 28
-- tabela publicada x jogos — 2º Turno / -: Juventus-SC tabela [14, 4, 5, 5, 14, 16] jogos [28, 5, 9, 14, 29, 44] — a tabela conta 14 jogos e as fontes trazem 28
+- tabela publicada x jogos — 2º Turno / -: Juventus Jaraguá tabela [14, 4, 5, 5, 14, 16] jogos [28, 5, 9, 14, 29, 44] — a tabela conta 14 jogos e as fontes trazem 28
 - tabela publicada x jogos — 2º Turno / -: Brusque tabela [14, 4, 4, 6, 18, 16] jogos [20, 9, 5, 6, 44, 23] — a tabela conta 14 jogos e as fontes trazem 20
 - tabela publicada x jogos — 2º Turno / -: Hercílio Luz tabela [14, 3, 6, 5, 16, 21] jogos [28, 7, 14, 7, 40, 40] — a tabela conta 14 jogos e as fontes trazem 28
 - tabela publicada x jogos — 2º Turno / -: Internacional-SC tabela [14, 4, 2, 8, 16, 22] jogos [28, 8, 5, 15, 35, 46] — a tabela conta 14 jogos e as fontes trazem 28
 - tabela publicada x jogos — 2º Turno / -: Caçadorense tabela [14, 2, 7, 5, 9, 18] jogos [28, 4, 14, 10, 24, 39] — a tabela conta 14 jogos e as fontes trazem 28
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Araranguá
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Atlético
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Brusque
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Chapecoense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Concórdia
@@ -1604,13 +1559,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Imbituba
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Joinville
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Juventus
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Sombrio
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Tubarão
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Tupy
 - Araranguá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Araranguá)
-- Atlético — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Atlético-SC)
 - Brusque — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Brusque)
 - Chapecoense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Chapecoense)
 - Concórdia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Concórdia)
@@ -1619,7 +1572,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
 - Imbituba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Imbituba)
 - Joinville — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
-- Juventus — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Juventus-SC)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Sombrio — clube que o ogol não tem; entra só pela RSSSF
 - Tubarão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tubarão FC)
@@ -1667,8 +1619,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Total Table both Phases / -: Chapecoense tabela [18, 9, 5, 4, 33, 22] jogos [22, 11, 6, 5, 42, 29] — a tabela conta 18 jogos e as fontes trazem 22
 - tabela publicada x jogos — Total Table both Phases / -: Avaí tabela [18, 9, 2, 7, 30, 27] jogos [22, 10, 5, 7, 34, 30] — a tabela conta 18 jogos e as fontes trazem 22
 - tabela publicada x jogos — Total Table both Phases / -: Blumenau tabela [18, 6, 4, 8, 18, 25] jogos [20, 6, 6, 8, 18, 25] — a tabela conta 18 jogos e as fontes trazem 20
-- tabela publicada x jogos — Total Table both Phases / -: Atlético-SC tabela [18, 4, 6, 8, 18, 30] jogos [20, 4, 6, 10, 21, 36] — a tabela conta 18 jogos e as fontes trazem 20
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Atlético
+- tabela publicada x jogos — Total Table both Phases / -: Atlético Alto Vale tabela [18, 4, 6, 8, 18, 30] jogos [20, 4, 6, 10, 21, 36] — a tabela conta 18 jogos e as fontes trazem 20
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Chapecoense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Criciúma
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
@@ -1676,7 +1627,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Joinville
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Tubarão
-- Atlético — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Atlético-SC)
 - Chapecoense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Chapecoense)
 - Criciúma — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Criciúma)
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
@@ -1687,17 +1637,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1998
 
-- tabela publicada x jogos — Segunda fase / -: Atlético-SC tabela [9, 1, 5, 3, 10, 12] jogos [5, 0, 3, 2, 6, 9] — a tabela conta 9 jogos e as fontes trazem 5
 - tabela publicada x jogos — Fase final / -: Criciúma tabela [18, 10, 5, 3, 30, 15] jogos [32, 17, 10, 5, 53, 30] — a tabela conta 18 jogos e as fontes trazem 32
 - tabela publicada x jogos — Fase final / -: Tubarão FC tabela [18, 9, 7, 2, 30, 18] jogos [32, 13, 13, 6, 47, 34] — a tabela conta 18 jogos e as fontes trazem 32
 - tabela publicada x jogos — Fase final / -: Avaí tabela [18, 8, 6, 4, 25, 16] jogos [31, 12, 9, 10, 37, 32] — a tabela conta 18 jogos e as fontes trazem 31
 - tabela publicada x jogos — Fase final / -: Brusque tabela [18, 8, 5, 5, 23, 15] jogos [26, 10, 7, 9, 32, 28] — a tabela conta 18 jogos e as fontes trazem 26
 - tabela publicada x jogos — Fase final / -: Chapecoense tabela [18, 8, 3, 7, 19, 26] jogos [19, 8, 3, 8, 20, 28] — a tabela conta 18 jogos e as fontes trazem 19
-- tabela publicada x jogos — Fase final / -: Atlético-SC tabela [18, 5, 6, 7, 21, 25] jogos [14, 4, 4, 6, 17, 22] — a tabela conta 18 jogos e as fontes trazem 14
 - tabela publicada x jogos — Fase final / -: Criciúma tabela [6, 4, 2, 0, 15, 9] jogos [11, 5, 5, 1, 17, 12] — a tabela conta 6 jogos e as fontes trazem 11
 - tabela publicada x jogos — Fase final / -: Tubarão FC tabela [6, 2, 4, 0, 9, 6] jogos [11, 3, 6, 2, 14, 10] — a tabela conta 6 jogos e as fontes trazem 11
 - tabela publicada x jogos — Fase final / -: Avaí tabela [6, 0, 2, 4, 3, 9] jogos [10, 2, 3, 5, 7, 13] — a tabela conta 6 jogos e as fontes trazem 10
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Atletico
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Atletico Alto Vale
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Brusque
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Chapecoense
@@ -1706,7 +1653,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Joinville
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Marcilio Dias
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Tubarao
-- Atletico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Atlético-SC)
 - Atletico Alto Vale — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Atlético Alto Vale)
 - Brusque — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Brusque)
 - Chapecoense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Chapecoense)
@@ -1730,8 +1676,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Criciúma win second phase, / -: Chapecoense tabela [22, 10, 4, 8, 32, 32] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — Criciúma win second phase, / -: Tubarão FC tabela [22, 8, 5, 9, 30, 27] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — Criciúma win second phase, / -: Avaí/Kindermann tabela [22, 7, 6, 9, 32, 40] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Criciúma win second phase, / -: Atlético-SC tabela [22, 5, 6, 11, 26, 35] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Atlético
+- tabela publicada x jogos — Criciúma win second phase, / -: Atlético Alto Vale tabela [22, 5, 6, 11, 26, 35] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Botafogo
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Brusque
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CRICIÚMA
@@ -1745,7 +1690,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Kindermann
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Lages
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Tubarão
-- Atlético — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Atlético-SC)
 - Botafogo — clube que o ogol não tem; entra só pela RSSSF
 - Brusque — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Brusque)
 - CRICIÚMA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Criciúma)

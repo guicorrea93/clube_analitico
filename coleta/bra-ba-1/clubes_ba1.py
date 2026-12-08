@@ -222,7 +222,7 @@ def exibicao() -> dict[str, dict]:
                       for n in usados[chave(base)] if n != i}
         unico = (len(usados[chave(base)]) == 1 or i in MANUAL_NOVO or separar_uf(base)[1] or ufs_outros <= {uf})
         nome = base if unico else f"{base}-{uf}"
-        saida[i] = {"clube": nome, "uf": uf, "cidade": f.get("cidade"), "no_banco": False, "nome_completo": f.get("nome_completo")}
+        saida[i] = {"clube": nome, "uf": uf, "cidade": registro.FICHA_COMUM.get(i, ({}, ""))[0].get("cidade") or f.get("cidade"), "no_banco": False, "nome_completo": f.get("nome_completo")}
     return saida
 
 

@@ -6,7 +6,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 - **Edições:** 113, de 1915 a 2026.
 - **Jogos:** 14228; **gols:** 40789; **gols com autor:** 2410 (6%); **cartões:** 0.
-- **Clubes:** 141; **artilheiros:** 112 temporadas com artilheiro (133 linhas, com empates).
+- **Clubes:** 142; **artilheiros:** 112 temporadas com artilheiro (133 linhas, com empates).
 - **Classificação final:** 113 temporadas; **rodada a rodada:** 27 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 3476 linhas.
 - **No banco (`db/futebol.db`):** sim (113 edições, 14229 jogos).
@@ -389,6 +389,8 @@ Registradas nos módulos de `coleta/bra-pr-1/`; cada uma também aparece no rela
 - **1959, 1960, 1961, 2000 · Portuguesa:** [3407] Associação Atlética Portuguesa de Londrina (páginas de 1959 e 2000)
 - **1981, 1982, 1995 · União:** [109140] União, de Francisco Beltrão (página de 1981)
 - **2000 · Prudentópolis:** [255266] Prudentópolis EC (1968); o Prudentópolis FC do ogol é de 2007
+- **1938 · Guarany:** [rs:Guarany (Rebouças)] Guarany Futebol Clube, de Rebouças (página de 1938)
+- **1938 · Guarani:** [rs:Guarany (Rebouças)] Guarany Futebol Clube, de Rebouças (página de 1938)
 
 ### Grafias erradas da página (texto escaneado) (`rsssf_pr1.GRAFIAS`)
 
@@ -546,6 +548,7 @@ Registradas nos módulos de `coleta/bra-pr-1/`; cada uma também aparece no rela
 
 ## 9. Pendências e próximos passos
 
+- CL4-022 (08/12): Guarani-PR é o de Ponta Grossa; em 1961, 1963 e 1964 a página tem dois ou três Guaranis (Ponta Grossa, Bandeirante, Arapoti) e os jogos do mesmo ano não se separam pelo nome (NOME_ANO é por ano); o de 1938 é o Guarany de Rebouças (clube próprio). Independente-PR: a página dá Mandaguari (1961) e Mandaguaçu (1962), fica sem cidade até uma 3ª fonte.
 - 2002 Supercampeonato: edição não oficial (coluna oficial = "não"), com os clubes da Copa Sul-Minas; o Athletico conta o título, mas a lista oficial da FPF não foi achada. 1980: título dividido (Colorado e Cascavel, co_campeao).
 - De 1915 a 2000 o ogol não tem os jogos (só 1965 e 1967): a identidade dos clubes vem dos nomes (importar.NOME_CODIGO e NOME_ANO). "Paraná" (Paraná SC até 1926, Paraná EC de Londrina em 1968-1969, Paraná Clube de 1990), "Cascavel" (Cascavel FC em 1971-1972, Cascavel EC de 1980 a 2000, Cascavel CR de 2003), "Maringá" (Grêmio Maringá até 1996, Maringá FC 1995 em 1997-1998, Maringá FC de 2010), "Toledo", "Foz do Iguaçu", "Arapongas", "Cianorte" (CAFE até 2001) e "Nacional" mudam de clube conforme a época.
 - Identidade a revisar: o EC Água Verde (39780: Savóia, Savóia Água Verde, EC Brasil e Água Verde, 1916-1971) e o EC Pinheiros (17224, 1972-1989) são a mesma linhagem (RSSSF, prcamp.htm), mas o ogol, o cadastro comum e o banco os separam; o pacote segue o cadastro. O Palestra Itália leva os nomes da II Guerra (Paranaense 1942, Comercial 1943-1945, Palmeiras 1946-1949). Cambaraense (1952-1962) e Cambará (1963-1965) ficam separados.

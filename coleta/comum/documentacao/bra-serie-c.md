@@ -157,7 +157,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** 79 no total; quem mais teve: ABC (4), Ferroviária-SP (3), Botafogo-SP (3), Paysandu (3), Sampaio Corrêa (3), Londrina (3), Gama (2), Mogi Mirim (2).
 
-**Rebaixamentos:** 71 no total; quem mais teve: Sampaio Corrêa (2), Confiança (2), Campinense (2), Brasil de Pelotas (2), Salgueiro (2), Tupi (2), Treze (2), América-RN (2).
+**Rebaixamentos:** 43 no total; quem mais teve: Campinense (2), Brasil de Pelotas (2), Ferroviário-CE (2), Alecrim (1), Juventude (1), Gama (1), São Raimundo-PA (1), Marília (1).
 
 **Punições em pontos:**
 

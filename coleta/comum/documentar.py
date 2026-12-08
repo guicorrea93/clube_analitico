@@ -104,6 +104,10 @@ PENDENCIAS: dict[str, list[str]] = {
         "páginas quase não trazem (cerca de 12% dos gols). Cartões: só jogo a jogo, pela ficha do ogol.",
     ],
     "bra-pr-1": [
+        "CL4-022 (08/12): Guarani-PR é o de Ponta Grossa; em 1961, 1963 e 1964 a página tem dois ou três Guaranis (Ponta "
+        "Grossa, Bandeirante, Arapoti) e os jogos do mesmo ano não se separam pelo nome (NOME_ANO é por ano); o de 1938 é o "
+        "Guarany de Rebouças (clube próprio). Independente-PR: a página dá Mandaguari (1961) e Mandaguaçu (1962), fica sem "
+        "cidade até uma 3ª fonte.",
         "2002 Supercampeonato: edição não oficial (coluna oficial = \"não\"), com os clubes da Copa Sul-Minas; o Athletico "
         "conta o título, mas a lista oficial da FPF não foi achada. 1980: título dividido (Colorado e Cascavel, co_campeao).",
         "De 1915 a 2000 o ogol não tem os jogos (só 1965 e 1967): a identidade dos clubes vem dos nomes (importar.NOME_CODIGO "
@@ -149,6 +153,9 @@ PENDENCIAS: dict[str, list[str]] = {
         "no relatório (99, contra 180 que batem). Autores dos gols: 13%. Cartões: só jogo a jogo, pela ficha do ogol.",
     ],
     "bra-sc-1": [
+        "CL4-022 (08/12): o Atlético de 1969 (um jogo, contra o Metropol) pode ser o de Joaçaba ou o de Rio do Sul (a página "
+        "lista os dois) e fica no Atlético-SC, de São Francisco do Sul. 1976: o \"1º Turno\" do pacote tem de 13 a 22 jogos "
+        "por clube; a rever.",
         "7 edições sem jogos (1925, 1926, 1928, 1933, 1934, 1943, 1945): a página só traz participantes, campeão e um ou outro "
         "jogo solto; entram com o pódio (importar.PODIO_SEM_JOGOS). 1933 não terminou: sem campeão nem vice. Muitas edições "
         "antigas (até os anos 1970) só trazem a fase estadual e as decisões de zona; 1980 só traz da 1ª fase os jogos do "

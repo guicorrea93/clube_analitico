@@ -246,6 +246,9 @@ NOME_ANO: dict[tuple[str, str], tuple[str, str]] = {
             "Portuguesa"),
     **_anos("109140", "União, de Francisco Beltrão (página de 1981)", (1981, 1982, 1995), "União"),
     **_anos("255266", "Prudentópolis EC (1968); o Prudentópolis FC do ogol é de 2007", (2000,), "Prudentópolis"),
+    # o Guarany de 1938 é o da Liga Esportiva Sul Paranaense, de Rebouças ("Liga Esportiva Sul Paranaense-Guarany Futebol
+    # Clube (Rebouças)"), não o Guarani de Ponta Grossa (CL4-022)
+    **_anos("rs:Guarany (Rebouças)", "Guarany Futebol Clube, de Rebouças (página de 1938)", (1938,), "Guarany", "Guarani"),
 }
 NOME_ANO.update(NOME_ANO_SEPARADOS)
 _NOME_ANO_NORMA = {(a, clubes_pr1.norm(n)): v for (a, n), v in NOME_ANO.items()}

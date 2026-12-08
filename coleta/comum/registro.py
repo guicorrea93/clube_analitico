@@ -68,6 +68,13 @@ FICHA_COMUM: dict[str, tuple[dict, str]] = {
     "3493": ({"uf": "SC", "cidade": "Tijucas"}, "Tiradentes EC, de Tijucas: a ficha do ogol não traz a UF e escreve a cidade "
                                                "\"Tijucas - Santa Catarina\""),
 }
+# cidade dos clubes que estavam sem cidade, pelo cabeçalho de participantes das páginas da RSSSF Brasil (CL4-022):
+# data/coleta/comum/cidades_rsssf.csv (código, clube, coleta, cidade, anos, fonte); a lista acima vale antes
+CIDADES_RSSSF = ARQUIVO.parent / "cidades_rsssf.csv"
+if CIDADES_RSSSF.exists():
+    import csv
+    for _r in csv.DictReader(open(CIDADES_RSSSF, encoding="utf-8")):
+        FICHA_COMUM.setdefault(_r["codigo"], ({"cidade": _r["cidade"]}, f"{_r['fonte']}, {_r['coleta']} {_r['anos']}"))
 
 
 def corrigir_ficha(f: dict) -> dict:

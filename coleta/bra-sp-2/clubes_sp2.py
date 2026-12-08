@@ -259,7 +259,7 @@ def exibicao() -> dict[str, dict]:
         tomados_aqui = {s["clube"] for k, s in saida.items() if k != i}
         if i not in MANUAL_NOVO and (nome in banco() or nome in {r["clube"] for k, r in reg.items() if k != i} or nome in tomados_aqui):
             nome = f"{base} ({f.get('cidade')})" if f.get("cidade") else f"{base}-{uf}"
-        saida[i] = {"clube": nome, "uf": uf, "cidade": f.get("cidade"), "no_banco": False, "nome_completo": f.get("nome_completo")}
+        saida[i] = {"clube": nome, "uf": uf, "cidade": registro.FICHA_COMUM.get(i, ({}, ""))[0].get("cidade") or f.get("cidade"), "no_banco": False, "nome_completo": f.get("nome_completo")}
     return saida
 
 

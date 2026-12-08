@@ -4,9 +4,9 @@ ABC-MT,MT,,BRA,rsssf:ABC:1947-1948
 Academia-MT,MT,Rondonópolis,BRA,ogol:Academia-MT:2022-2025|rsssf:Academia:2022-2023
 Americano-MT,MT,,BRA,rsssf:Americano:1936-1953
 Araguaia,MT,Alto Araguaia,BRA,ogol:Araguaia:2008-2016|rsssf:Araguaia:1999-2016
-Arsenal-MT,MT,,BRA,rsssf:Arsenal:2002
-Atlético Sorriso,MT,,BRA,rsssf:Atlético Sorriso:2004
-Atlético-MT,MT,,BRA,rsssf:Atlético:1949-1987
+Arsenal-MT,MT,Sorriso,BRA,rsssf:Arsenal:2002
+Atlético Sorriso,MT,Sorriso,BRA,rsssf:Atlético Sorriso:2004
+Atlético-MT,MT,Cuiabá,BRA,rsssf:Atlético:1949-1987
 Ação,MT,Santo Antonio de Leverger,BRA,ogol:Ação:2008-2022|rsssf:Ação:2008-2022
 Barra do Garças,MT,Barra do Garças,BRA,ogol:Barra:2003-2012|rsssf:Barra do Garças:1978-2012
 Berga,MT,Cuiabá,BRA,ogol:Berga:2005|rsssf:Berga:2000-2005
@@ -21,22 +21,22 @@ Comércio-MT,MT,,BRA,rsssf:Comércio:1936-1938
 Cuiabá,MT,Cuiabá,BRA,ogol:Cuiabá:2003-2026|rsssf:Cuiabá:2003-2026
 Cáceres,MT,Cáceres,BRA,ogol:Cáceres:2009-2010|rsssf:Cáceres:1977-2010
 Destemido,MT,,BRA,rsssf:Destemido:1936-1937
-Diamantinense,MT,,BRA,rsssf:Diamantinense:1991
+Diamantinense,MT,Diamantino,BRA,rsssf:Diamantinense:1991
 Diamantino,MT,,BRA,rsssf:Diamantino:1999-2002
 Dom Bosco-MT,MT,Cuiabá,BRA,ogol:Dom Bosco:2003-2024|rsssf:Dom Bosco:1936-2023
 EC Operário-MT,MT,Várzea Grande,BRA,rsssf:Operário:1996-2003
 EC Primavera-MT,MT,Primavera do Leste,BRA,ogol:EC Primavera:2008-2011|rsssf:Primavera:2008-2011
 Estado Novo,MT,,BRA,rsssf:Estado Novo:1942-1943
-Estrela d'Oeste,MT,,BRA,rsssf:Estrela d'Oeste:1979
+Estrela d'Oeste,MT,Cáceres,BRA,rsssf:Estrela d'Oeste:1979
 Flórida,MT,,BRA,rsssf:Flórida:1996
-Gabirobense,MT,,BRA,rsssf:Gabirobense:1991
+Gabirobense,MT,Alto Araguaia,BRA,rsssf:Gabirobense:1991
 Grêmio Jaciara,MT,Jaciara,BRA,ogol:Grêmio Jaciara:2003-2009|rsssf:Grêmio Jaciara:1988-2009
-Humaitá-MT,MT,,BRA,rsssf:Humaitá:1980
-Independente-MT,MT,,BRA,rsssf:Independente:1990
+Humaitá-MT,MT,Cáceres,BRA,rsssf:Humaitá:1980
+Independente-MT,MT,Poxoréu,BRA,rsssf:Independente:1990
 Industriária,MS,Campo Grande,BRA,rsssf:Industriária:1977
 Juara,MT,Juara,BRA,ogol:Juara:2019|rsssf:Juara:2019
 Juventude-MT,MT,Primavera do Leste,BRA,ogol:Juventude-MT:2002-2007|rsssf:Juventude:1991-2007
-Litrão,MT,,BRA,rsssf:Litrão:1990
+Litrão,MT,Tangará da Serra,BRA,rsssf:Litrão:1990
 Luverdense,MT,Lucas do Rio Verde,BRA,ogol:Luverdense:2004-2026|rsssf:Luverdense:2004-2026
 Mato Grosso,MT,,BRA,rsssf:Mato Grosso:1999
 Mato Grosso EC,MT,Cuiabá,BRA,ogol:Mato Grosso EC:2013-2014|ogol:Palmeiras-MT:2008-2012|rsssf:Mato Grosso:2013-2014|rsssf:Palmeiras:1952-2012
@@ -51,7 +51,7 @@ Operário-MT,MT,Várzea Grande,BRA,ogol:Operário-MT:2003-2019|ogol:Várzea Gran
 Parecis,MT,Campo Novo do Parecis,BRA,ogol:Parecis:2004-2008|rsssf:Parecis:2004-2008
 Paulistano-MT,MT,,BRA,rsssf:Paulistano:1936-1950
 Primavera AC,MT,Primavera do Leste,BRA,ogol:Primavera AC:2024-2026|rsssf:Primavera:2026
-Real-MT,MT,,BRA,rsssf:Real:1990
+Real-MT,MT,Colíder,BRA,rsssf:Real:1990
 Rondonópolis,MT,Rondonopólis,BRA,ogol:Rondonópolis:2008-2015|rsssf:REC:2008-2011|rsssf:Rondonópolis:2009-2015
 SEI,MS,Campo Grande,BRA,rsssf:SEI:1976
 Santa Cruz-MT,MT,Barra dos Bugres,BRA,ogol:Santa Cruz-MT:2002-2006|rsssf:Santa Cruz:2001-2006
@@ -65,7 +65,7 @@ Tipográfica,MT,,BRA,rsssf:Tipográfica:1936-1937
 Tremendão,MT,,BRA,rsssf:Tremendão:1983
 Tubarão-MT,MT,,BRA,rsssf:Tubarão:1988
 Ubiratan,MS,Dourados,BRA,rsssf:Ubiratan:1974-1976
-União Garimpeira,MT,,BRA,rsssf:União Garimpeira:1990-1995
+União Garimpeira,MT,Nortelândia,BRA,rsssf:União Garimpeira:1990-1995
 União de Vera,MT,,BRA,rsssf:União de Vera:1994
 União-MT,MT,Rondonópolis,BRA,ogol:União Rondonópolis:2002-2026|rsssf:União:1974-2026
 Vila Aurora,MT,Rondonópolis,BRA,ogol:Vila Aurora:2003-2013|rsssf:Vila Aurora:1990-2013
