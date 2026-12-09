@@ -94,7 +94,22 @@ Aceitas também as recomendações das decisões da coleta CONCACAF:
 - **D-65 a, b e c:** Toronto Metros-Croatia e Toronto Blizzard juntos; ASL com os nomes de época "New York Giants (1923)"
   e "New York Nationals"; Honduras: Progreso = Honduras Progreso.
 
-Continuam esperando resposta: D-28, D-29 e, D-32 c, D-34, D-38, D-39, D-44 a D-46, D-57 b, D-60, D-61, D-63 e D-66.
+Aceitas também as recomendações das decisões da coleta África:
+- **D-57 b:** A. Nigéria 1995: vice Gombe United, com a nota "tabela antes do fim".
+- **D-61:** Tunísia: C (a Wikipédia fr só onde ela cita fonte, kawarji.com e RSSSF); Argélia: B (os 16 jogos de 1974/75 e
+  1975/76, com a fonte escrita e aviso no `formato`); Marrocos 1973/74: a fr só para o vice e a tabela, com aviso.
+- **D-28:** A. Sudão 2026: o Al-Hilal fica com o título (decisão do comitê de recursos, nov/2026); trocar só se o CAS mudar.
+- **D-44:** A. Sudão: lista da RSSSF, com aviso de que a contagem local é outra; 1988 com nota (as Wikipédias dão
+  Al-Mourada).
+- **D-45:** B. Mali: 1993/94 para o Stade Malien (edição só com o campeão) se a página da FIFA confirmar ao abrir;
+  1990/91 sem campeão.
+- **D-29 e:** B. África do Sul: como está (troca só de nome na mesma cidade = mesmo clube; troca de cidade no meio da
+  temporada fica no clube daquela temporada, com nota).
+- **D-46:** A. Marrocos colonial: RSSSF (1919/20 US Marocaine; 1942/43 abandonado).
+- **D-66 a, b e c:** Racing Club Marocain = Racing Casablanca; as quatro correções de África do Sul e Camarões; Angola:
+  juntar ASA, Sporting de Luanda e Benfica do Huambo às linhagens de antes de 1975, Benfica do Lubango separado.
+
+Continuam esperando resposta: D-32 c, D-34, D-38, D-39, D-60, D-63 e D-66 d a f.
 
 ## ERRADO NO AR (03/12/2026)
 
@@ -347,8 +362,8 @@ D-55 a (Bolívia 1968) e D-66 d (Lae FC, decidido em 24/11).
 |---|---|---|---|
 | D-26 | Argentino 2ª | 1970: Morón ou Ferro campeão? | A: Ferro, vice Almirante Brown (**respondida 04/12: A**) |
 | D-27 | Gaúcho | 1918: os 3 honoríficos contam título? | B: edição não oficial, sem título (**respondida 04/12: B**) |
-| D-28 | Sudanês | 2026: Al-Hilal até o CAS decidir? | A: manter o Al-Hilal |
-| D-29 | Várias | Mudança de cidade, compra de vaga, fusão: mesmo clube? | Regra nova + casos (ver partes) (**respondida 04/12: a, b, c, d, f, g, h e i: recomendação**) |
+| D-28 | Sudanês | 2026: Al-Hilal até o CAS decidir? | A: manter o Al-Hilal (**respondida 09/12: A**) |
+| D-29 | Várias | Mudança de cidade, compra de vaga, fusão: mesmo clube? | Regra nova + casos (ver partes) (**respondida 04 e 09/12: recomendação em todas**) |
 | D-30 | Várias | Edições de 2026 já terminadas | A: entram já (D-01) (**respondida 04/12: A**) |
 | D-31 | Várias | Edição sem campeão mostra vice? | A: não; só a nota (**respondida 04/12: A**) |
 | D-32 | México, Grécia, Samoa | Ordem final x tabela de uma fase | seguir a D-02 (**respondida 04/12: a: B; b: A**) |
@@ -363,9 +378,9 @@ D-55 a (Bolívia 1968) e D-66 d (Lae FC, decidido em 24/11).
 | D-41 | Trinidad e Tobago | 1982-1983: ASL Sports ou Defence Force? | B: Defence Force (**respondida 09/12: B**) |
 | D-42 | Haiti | 1996: Aigle Noir ou Racing Gonaïves? | A: Aigle Noir, com nota (**respondida 09/12: A**) |
 | D-43 | El Salvador | Clausura 2020: campeão? | A: sem campeão (**respondida 09/12: A**) |
-| D-44 | Sudanês | Anos 1960-1970 e 1988: que lista? | A: RSSSF, com aviso |
-| D-45 | Malinês | 1993/94 e 1990/91: título? | B: 1993/94 Stade Malien (se a FIFA confirmar) |
-| D-46 | Marroquino | 1919/20 e 1942/43 | A: RSSSF |
+| D-44 | Sudanês | Anos 1960-1970 e 1988: que lista? | A: RSSSF, com aviso (**respondida 09/12: A**) |
+| D-45 | Malinês | 1993/94 e 1990/91: título? | B: 1993/94 Stade Malien (se a FIFA confirmar) (**respondida 09/12: B**) |
+| D-46 | Marroquino | 1919/20 e 1942/43 | A: RSSSF (**respondida 09/12: A**) |
 | D-47 | Venezuelano | Adecuación 2015 conta título? | B: com aviso, sem título (**respondida 04/12: B**) |
 | D-48 | Colombiano 2ª | 2025: um ou dois campeões? | A: 2025-I e 2025-II (**respondida 04/12: A**) |
 | D-49 | Argentino 2ª | 2014: Colón e Unión campeões? | B: sem campeão (**respondida 04/12: B**) |
@@ -376,16 +391,16 @@ D-55 a (Bolívia 1968) e D-66 d (Lae FC, decidido em 24/11).
 | D-54 | Boliviano | 1977-1999: vice = finalista ou "subcampeón"? | A: finalista (**respondida 04/12: A**) |
 | D-55 | Boliviano | Vices de 1968 e 1963 | a: Litoral; b: Municipal (**respondida 04/12: a A, b B**) |
 | D-56 | Estaduais | 5 vices em dúvida (CE, GO, PA, AL) | ver partes (**respondida 04/12: recomendação em todas**) |
-| D-57 | Várias | 3 vices em dúvida (COL2, NGA, Copa VEN) | ver partes (**respondida 04/12: a e c: recomendação**) |
+| D-57 | Várias | 3 vices em dúvida (COL2, NGA, Copa VEN) | ver partes (**respondida 04/12: recomendação em todas**) |
 | D-58 | Alagoano | 1984 com jogos copiados de 1983 | A: tirar os copiados (**respondida 04/12: A**) |
 | D-59 | Estaduais | W.O. com placar 3-0 | A: sem gols (D-15) (**respondida 04/12: A**) |
 | D-60 | Estaduais | Completar pelo Futebol Nacional? | A: sim, depois das correções |
-| D-61 | Norte da África | Wikipédia fr para buracos? | C Tunísia; B Argélia |
+| D-61 | Norte da África | Wikipédia fr para buracos? | C Tunísia; B Argélia (**respondida 09/12: recomendação**) |
 | D-62 | Escocês | Rebaixados de 1938/39 | B: Queen's Park e Raith (**respondida 04/12: B**) |
 | D-63 | Brasil | Identidade de clubes (3 casos) | ver partes |
 | D-64 | Europa | Identidade de clubes (7 casos) | ver partes (**respondida 04/12: recomendação em todas**) |
 | D-65 | Américas | Identidade de clubes (4 casos) | ver partes (**respondida 04/12: recomendação em todas**) |
-| D-66 | África e Oceania | Identidade de clubes (6 casos) | ver partes |
+| D-66 | África e Oceania | Identidade de clubes (6 casos) | ver partes (**respondida 09/12: a a c: recomendação**) |
 
 ### As pendências que você já tinha listado
 

@@ -217,5 +217,19 @@ Depois reimporte as ligas afetadas.
 
 URGENTE (errado no ar): Marrocos 1972/73 e 1973/74 (MAR1-001, 002); Argélia 1999/00 e 2019/20 (ALG1-001, 002); Egito 1977/78 e 1993/94 (EGY1-002, 003); Nigéria, 3 títulos faltando (NGA1-001); Gana 1969 e 1970 (GHA1-001).
 
-O resto pode esperar. Decisões que tocam você: D-28 (Sudão 2026), D-44, D-45, D-61 e as da tabela "Numeração das decisões" do plano. Ao terminar cada bloco, rode as varreduras e escreva os ids corrigidos no seu arquivo de pedidos em docs/coleta/.
+Decisões que já valiam (docs/revisao/decisoes-guilherme.md, "Respostas do Guilherme (04/12/2026)"):
+- D-31: A. Edição sem campeão não tem vice nem pódio, só a nota. O painel já trata (agente 1); no seu pacote, não grave vice em edição abandonada ou sem título (Egito, Tunísia, Angola, RD Congo, Gana, Nigéria).
+- D-29 a: regra nova de identidade (vale para todas as coletas): mudança de cidade do mesmo clube = mesmo clube, com a cidade de cada época na observação; compra de vaga ou de franquia que cria time novo, e refundação = outro clube; troca só de nome ou de sociedade na mesma cidade = mesmo clube; fusão = continuação quando o clube resultante assume a história de um dos dois, senão clube novo. O item 2.2 do docs/coleta/plano-de-coleta.md ainda diz que toda mudança de cidade gera outro clube; vale a D-29 a.
+Decisões respondidas em 09/12 ("Respostas do Guilherme (09/12/2026)"), ids liberados:
+- D-57 b: A. Nigéria 1995: vice Gombe United, com a nota "tabela antes do fim" (NGA1-001).
+- D-61: Tunísia: Wikipédia fr só onde ela cita fonte (kawarji.com e RSSSF) (TUN1-002); Argélia: os 16 jogos de 1974/75 e 1975/76 pela fr, com a fonte escrita e aviso no formato (ALG1-003); Marrocos 1973/74: a fr só para o vice e a tabela, com aviso (MAR1-002).
+- D-28: A. Sudão 2026: o Al-Hilal fica com o título; troque só se o CAS mudar (SDN1-001). Confira o CAS de tempos em tempos.
+- D-44: A. Sudão: lista da RSSSF, com aviso de que a contagem local é outra; 1988 com nota (as Wikipédias dão Al-Mourada) (SDN1-003).
+- D-45: B. Mali: 1993/94 para o Stade Malien (edição só com o campeão), se a página da FIFA confirmar ao abrir; 1990/91 sem campeão (MLI1-003).
+- D-29 e: B. África do Sul: como está (troca de cidade no meio da temporada fica no clube daquela temporada, com nota).
+- D-46: A. Marrocos colonial: RSSSF, 1919/20 US Marocaine e 1942/43 abandonado (MAR1-004).
+- D-66 a: Racing Club Marocain = Racing Casablanca (MAR1-005). D-66 b: Highlands Park (1959) separado do (1990) e do Welkom Eagles 1993; Fairway Stars = Free State Stars; PUBS 1990 = Rangers renomeado; Botafogo de Buéa e de Douala são dois (RSA1-002 a 004, CMR1-001). D-66 c: Angola: juntar Desportivo da TAAG = ASA, Diabos Verdes = Leões de Luanda = Sporting de Luanda, Estrela Vermelha = Mambroa = Benfica do Huambo; Desportivo da Chela e Benfica do Lubango ficam separados (ANG1-003 a 006).
+Nenhum id seu espera decisão agora. No plano, a tabela "Numeração das decisões" traduz os ids do revisor (D-AFA-xx, D-AFB-xx, D-AFC-xx) para estes números.
+
+O resto pode esperar: siga o plano de cima para baixo. Ao terminar cada bloco, rode as varreduras e escreva os ids corrigidos no seu arquivo de pedidos em docs/coleta/.
 ```
