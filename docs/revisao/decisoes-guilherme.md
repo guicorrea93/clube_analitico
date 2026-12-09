@@ -109,7 +109,14 @@ Aceitas também as recomendações das decisões da coleta África:
 - **D-66 a, b e c:** Racing Club Marocain = Racing Casablanca; as quatro correções de África do Sul e Camarões; Angola:
   juntar ASA, Sporting de Luanda e Benfica do Huambo às linhagens de antes de 1975, Benfica do Lubango separado.
 
-Continuam esperando resposta: D-32 c, D-34, D-38, D-39, D-60, D-63 e D-66 d a f.
+Aceitas também as recomendações das decisões da coleta Oceania:
+- **D-32 c:** B. Samoa 2024: a tabela é a soma de todas as fases (critério do título).
+- **D-66 d:** B. Papua-Nova Guiné: o "Lae FC" de 2014 é o Lae City; o vice de 2014 passa ao Lae City, com observação. Muda a
+  decisão de 24/11 pela prova nova (ogol "Lae City Dwellers FC"; Wikipédia en "formal successor of Lae F.C.").
+- **D-66 e:** A. Nova Zelândia: Tauranga City United = Tauranga City; Takapuna City = Takapuna.
+- **D-66 f:** A. Papua-Nova Guiné: Admiralty Palaiau e Admiralty Island separados até achar fonte; a coleta pesquisa.
+
+Continuam esperando resposta: D-34, D-38 e D-39 (agente 1) e D-60 e D-63 (coleta Brasil, para o fim do plano).
 
 ## ERRADO NO AR (03/12/2026)
 
@@ -366,7 +373,7 @@ D-55 a (Bolívia 1968) e D-66 d (Lae FC, decidido em 24/11).
 | D-29 | Várias | Mudança de cidade, compra de vaga, fusão: mesmo clube? | Regra nova + casos (ver partes) (**respondida 04 e 09/12: recomendação em todas**) |
 | D-30 | Várias | Edições de 2026 já terminadas | A: entram já (D-01) (**respondida 04/12: A**) |
 | D-31 | Várias | Edição sem campeão mostra vice? | A: não; só a nota (**respondida 04/12: A**) |
-| D-32 | México, Grécia, Samoa | Ordem final x tabela de uma fase | seguir a D-02 (**respondida 04/12: a: B; b: A**) |
+| D-32 | México, Grécia, Samoa | Ordem final x tabela de uma fase | seguir a D-02 (**respondida 04/12: a: B; b: A; c: B**) |
 | D-33 | MLS | Artilheiro com ou sem playoffs? | A: fase regular (**respondida 09/12: A**) |
 | D-34 | Escudos | Clube separado com escudo do sucessor? | sem escudo; buscar o da época dos famosos |
 | D-35 | Todas | Nome único sem acento e caixa? | A: comparar sem acento (**respondida 04/12: A**) |
@@ -400,7 +407,7 @@ D-55 a (Bolívia 1968) e D-66 d (Lae FC, decidido em 24/11).
 | D-63 | Brasil | Identidade de clubes (3 casos) | ver partes |
 | D-64 | Europa | Identidade de clubes (7 casos) | ver partes (**respondida 04/12: recomendação em todas**) |
 | D-65 | Américas | Identidade de clubes (4 casos) | ver partes (**respondida 04/12: recomendação em todas**) |
-| D-66 | África e Oceania | Identidade de clubes (6 casos) | ver partes (**respondida 09/12: a a c: recomendação**) |
+| D-66 | África e Oceania | Identidade de clubes (6 casos) | ver partes (**respondida 09/12: recomendação em todas**) |
 
 ### As pendências que você já tinha listado
 

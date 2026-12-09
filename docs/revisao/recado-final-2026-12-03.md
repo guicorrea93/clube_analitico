@@ -197,7 +197,17 @@ PODE SEGUIR, mas antes da asa-1 faça o bloco "Antes da próxima coleta" do plan
 
 URGENTE (errado no ar): Nova Caledônia 1998, sem a final (NCL1-001; o defeito é do ler.linhas() da ncl-1).
 
-O resto pode esperar. Decisões que tocam você: as da tabela "Numeração das decisões" do plano (Lae FC, Tauranga/Takapuna, Admiralty, Samoa 2024). Ao terminar, rode as varreduras e escreva os ids corrigidos no seu arquivo de pedidos em docs/coleta/.
+Decisões que já valiam (docs/revisao/decisoes-guilherme.md, "Respostas do Guilherme (04/12/2026)"):
+- D-31: A. Edição sem campeão não tem vice nem pódio, só a nota.
+- D-29 a: regra nova de identidade (vale para todas as coletas): mudança de cidade do mesmo clube = mesmo clube, com a cidade de cada época na observação; compra de vaga ou de franquia que cria time novo, e refundação = outro clube; troca só de nome ou de sociedade na mesma cidade = mesmo clube; fusão = continuação quando o clube resultante assume a história de um dos dois, senão clube novo. O item 2.2 do docs/coleta/plano-de-coleta.md ainda diz que toda mudança de cidade gera outro clube; vale a D-29 a.
+Decisões respondidas em 09/12 ("Respostas do Guilherme (09/12/2026)"), ids liberados:
+- D-32 c: B. Samoa 2024: a tabela é a soma de todas as fases, que é o critério do título (SAM1-002).
+- D-66 d: B. Papua-Nova Guiné: o "Lae FC" de 2014 é o Lae City; o vice de 2014 passa ao Lae City, com observação. Muda a decisão de 24/11, pela prova nova (ogol "Lae City Dwellers FC"; Wikipédia en "formal successor of Lae F.C.") (PNG1-002).
+- D-66 e: A. Nova Zelândia: Tauranga City United = Tauranga City; Takapuna City = Takapuna (NZL1-001, NZL1-002).
+- D-66 f: A. Papua-Nova Guiné: Admiralty Palaiau e Admiralty Island separados até achar fonte; pesquise e anote o que achar (PNG1-003).
+Nenhum id seu espera decisão agora. No plano, OCE-D1, D2 e D3 = D-66 d, e e f; OCE-D6 = D-32 c.
+
+O resto pode esperar: siga o plano de cima para baixo. Ao terminar, rode as varreduras e escreva os ids corrigidos no seu arquivo de pedidos em docs/coleta/.
 ```
 
 ---
