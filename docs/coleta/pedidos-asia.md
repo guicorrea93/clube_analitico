@@ -255,3 +255,25 @@ Irã; os que sobram já existiam e ficam para os blocos de cada liga (Arábia 19
 
 **Ao agente 1:** recarregar `ksa-1`, `uae-1`, `irn-1` e `kor-1`. O aviso "1989/90 é esperado" do `avisos-do-painel.md`
 pode sair (UAE1-003).
+
+## Correções da revisão de 03/12 — bloco Emirados (`uae-1`) — 09/12/2026
+
+Plano: `docs/revisao/plano-coleta-asia.md`. Corrigidos (correção com a prova em `coleta/uae-1/explicacoes.py`, novo):
+
+- **UAE1-004:** 2022/23 Al-Wasl x Al-Nasr de Dubai (17/02/2023) passa a `awd` 3-0, "2-0 em campo" na observação
+  (comissão disciplinar, Emirates 24|7, 22/02/2023). Na classificação, Al-Wasl 53-32 e Al-Nasr 27-43 (a tabela da
+  Wikipédia en); o `tabelas_publicadas.csv` continua com o 52-32 e o 27-42 da RSSSF. Pontos e posições não mudam.
+- **UAE1-005:** 2010/11 Ittihad Kalba 1-2 Al-Nasr de Dubai (transfermarkt; o ogol dá 1-3). A tabela da RSSSF fecha e a
+  divergência de 2010/11 saiu do relatório.
+- **Sem id (erro meu do bloco anterior, 7dd2abb3):** o formato de 8 edições (2012/13, 2013/14, 2016/17 e 2019/20 a
+  2024/25) saía "pontos corridos, 1 clubes" (ou 2, 4, 28: o número de datas trocadas). Corrigido: "14 clubes".
+  `num_clubes` estava certo.
+
+- **Sem id (achado da varredura):** os grupos de 2003/04 gravados "Grupo 1"/"Grupo 2" viravam "Grupo Grupo 1" no
+  painel; agora "1" e "2", como nas outras ligas.
+
+Teste de carga OK (`uae-1: 53 edições, 4581 jogos, 23 clubes novos`). Varreduras (`revisao/tela/varredura.py` e
+`datas_repetidas.py` no banco de teste): sobram só as 21 edições sem jogos com a classificação (esperado: só há a tabela);
+o "Grupo Grupo" saiu; nenhum clube com 2 jogos no mesmo dia.
+
+**Ao agente 1:** recarregar `uae-1` (mudaram o formato de 8 edições, os 2 jogos e os grupos de 2003/04).

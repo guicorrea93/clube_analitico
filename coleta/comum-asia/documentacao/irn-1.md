@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 6754 (6753 com placar); **gols:** 14958; **gols com autor:** 2287 (15%); **cartões:** 0.
 - **Clubes:** 108; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 44 edições; **tabelas publicadas guardadas para conferência:** 737 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 8703b7f1.
+- **No banco:** ainda não; **último commit do pacote:** 7dd2abb3.
 - **Observação da competição:** Local League (1970/71-1971/72), Takht Jamshid Cup (1973/74-1978/79), Qods League (1989/90), Azadegan League (1991/92-2000/01) e Iran Pro League (Persian Gulf Pro League; 2001/02 em diante)
 
 ## 2. Edições, fontes e regras

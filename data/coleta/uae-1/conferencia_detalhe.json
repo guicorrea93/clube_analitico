@@ -353,10 +353,7 @@
 },
 {
 "temporada": "2010/11",
-"difs": [
-"tabela, Al-Nasr de Dubai: RSSSF {'jogos': 22, 'vitorias': 10, 'empates': 5, 'derrotas': 7, 'gols_pro': 34, 'gols_contra': 30, 'pontos': 35}, jogos {'jogos': 22, 'vitorias': 10, 'empates': 5, 'derrotas': 7, 'gols_pro': 35, 'gols_contra': 30, 'pontos': 35}",
-"tabela, Ittihad Kalba: RSSSF {'jogos': 22, 'vitorias': 6, 'empates': 2, 'derrotas': 14, 'gols_pro': 39, 'gols_contra': 56, 'pontos': 20}, jogos {'jogos': 22, 'vitorias': 6, 'empates': 2, 'derrotas': 14, 'gols_pro': 39, 'gols_contra': 57, 'pontos': 20}"
-],
+"difs": [],
 "obs": [],
 "conf": {},
 "fonte_jogos": "ogol",
@@ -384,7 +381,7 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 1 clubes"
+"formato": "pontos corridos, 14 clubes"
 },
 {
 "temporada": "2013/14",
@@ -400,7 +397,7 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 1 clubes"
+"formato": "pontos corridos, 14 clubes"
 },
 {
 "temporada": "2014/15",
@@ -441,7 +438,7 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 2 clubes"
+"formato": "pontos corridos, 14 clubes"
 },
 {
 "temporada": "2017/18",
@@ -484,7 +481,7 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 1 clubes (jogos incompletos)"
+"formato": "pontos corridos, 14 clubes (jogos incompletos)"
 },
 {
 "temporada": "2020/21",
@@ -513,7 +510,7 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 1 clubes"
+"formato": "pontos corridos, 14 clubes"
 },
 {
 "temporada": "2022/23",
@@ -523,12 +520,12 @@
 ],
 "conf": {
 "RSSSF": [
-182,
+181,
 0
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 1 clubes"
+"formato": "pontos corridos, 14 clubes"
 },
 {
 "temporada": "2023/24",
@@ -543,7 +540,7 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 28 clubes"
+"formato": "pontos corridos, 14 clubes"
 },
 {
 "temporada": "2024/25",
@@ -558,7 +555,7 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 4 clubes"
+"formato": "pontos corridos, 14 clubes"
 },
 {
 "temporada": "2025/26",

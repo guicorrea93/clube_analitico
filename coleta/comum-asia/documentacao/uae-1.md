@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 4581 (4581 com placar); **gols:** 14679; **gols com autor:** 3158 (22%); **cartões:** 0.
 - **Clubes:** 23; **artilheiros:** 5 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 52 edições; **tabelas publicadas guardadas para conferência:** 522 linhas.
-- **No banco:** ainda não; **último commit do pacote:** fedf051f.
+- **No banco:** ainda não; **último commit do pacote:** 7dd2abb3.
 - **Observação da competição:** UAE Football League (1973/74-2007/08) e UAE Pro League (2008/09 em diante); 1973/74 declarado oficial em 2001
 
 ## 2. Edições, fontes e regras
@@ -31,8 +31,8 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 29.
-- **Edições com alguma tabela divergente** (2; motivo no relatório, na edição): 1998/99, 2010/11.
+- **Edições em que todas as tabelas fecham com os jogos:** 30.
+- **Edições com alguma tabela divergente** (1; motivo no relatório, na edição): 1998/99.
 - **Edições sem tabela para conferir** (22): 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1990/91, 1991/92, 1992/93, 1994/95, 1995/96, 1996/97, 2003/04.
 - **Edições com menos jogos que o esperado:** 1989/90 (1 de 182), 1993/94 (91 de 90), 2004/05 (160 de 182), 2005/06 (133 de 132), 2019/20 (133 de 182).
 
@@ -117,17 +117,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2004/05: pontos corridos, 14 clubes (jogos incompletos)
 - 2005/06: pontos corridos, 12 clubes; desempate do título
 - 2006/07 a 2011/12: pontos corridos, 12 clubes
-- 2012/13 a 2013/14: pontos corridos, 1 clubes
-- 2014/15 a 2015/16: pontos corridos, 14 clubes
-- 2016/17: pontos corridos, 2 clubes
+- 2012/13 a 2016/17: pontos corridos, 14 clubes
 - 2017/18: pontos corridos, 12 clubes
 - 2018/19: pontos corridos, 14 clubes
-- 2019/20: pontos corridos, 1 clubes (jogos incompletos)
-- 2020/21: pontos corridos, 14 clubes
-- 2021/22 a 2022/23: pontos corridos, 1 clubes
-- 2023/24: pontos corridos, 28 clubes
-- 2024/25: pontos corridos, 4 clubes
-- 2025/26: pontos corridos, 14 clubes
+- 2019/20: pontos corridos, 14 clubes (jogos incompletos)
+- 2020/21 a 2025/26: pontos corridos, 14 clubes
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -253,6 +247,19 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/uae-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
+### Linhas da tabela da RSSSF que não fecham com os jogos (e a prova) (`TABELA_RSSSF`, 2)
+
+- **2023 · Al-Wasl:** [gp = 53] a RSSSF conta o 2-0 de campo contra o Al-Nasr de Dubai; com o 3-0 dado, 53 gols pró, como na tabela da Wikipédia en (UAE1-004)
+- **2023 · Al-Nasr de Dubai:** [gc = 43] a RSSSF conta o 2-0 de campo contra o Al-Wasl; com o 3-0 dado, 43 gols contra, como na tabela da Wikipédia en (UAE1-004)
+
+### Jogos decididos fora de campo (placar oficial; o de campo no gols_texto) (`AWD`, 1)
+
+- **2023 · Al-Wasl · Al-Nasr de Dubai:** [gm = 3, gv = 0, campo = (2, 0)] a comissão disciplinar deu 3-0 ao Al-Wasl porque o Al-Nasr violou a regra de substituições (Emirates 24|7, 22/02/2023); pontos e posições não mudam (UAE1-004)
+
+### Jogos do ogol corrigidos (com a prova) (`OGOL_CORRIGE`, 1)
+
+- **2011 · Ittihad Kalba · Al-Nasr de Dubai:** [gm = 1, gv = 2] o ogol dá 1-3; o transfermarkt (gesamtspielplan UAE1 2010) dá 1-2 e com ele a tabela da RSSSF fecha: Al-Nasr 34-30, Kalba 39-56 (UAE1-005)
+
 ### Identidade dos clubes
 
 Regras em `coleta/uae-1/clubes_uae.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
@@ -317,6 +324,7 @@ Código em `coleta/uae-1/`:
 | `baixar_wikipedia.py` | Baixa da Wikipédia em inglês a página da liga dos Emirados ("UAE Pro League": lista de campeões e vices de 1973/74 em |
 | `campeoes_wiki.py` | Campeão e vice de cada temporada da liga dos Emirados pela Wikipédia em inglês (página "UAE Pro League", seção "List of |
 | `clubes_uae.py` | Identidade dos clubes da liga dos Emirados: cada grafia de cada fonte (RSSSF, ogol, Wikipédia) aponta para um clube. |
+| `explicacoes.py` | Correções e casos especiais da liga dos Emirados, com a prova de cada um (revisão de 03/12/2026). |
 | `fontes.py` | Jogos e tabelas de cada fonte da liga dos Emirados, já com o nome de exibição dos clubes (clubes_uae.py). |
 | `importar.py` | Monta o pacote do Campeonato dos Emirados Árabes Unidos (uae-1) em data/coleta/uae-1/pacote/ e o relatório |
 | `ler_rsssf.py` | Lê as páginas da RSSSF dos Emirados (data/coleta/uae-1/rsssf/uaeNN.html e uaeNNNN.html, uma por temporada; o nome |

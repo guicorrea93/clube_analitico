@@ -10,6 +10,8 @@ docs/coleta/uae-1.md.
 - Classificação: a tabela da RSSSF, com o campeão e o vice da lista oficial em cima (1997/98: a 2ª fase e depois a 1ª;
   2003/04: o grupo final e os playoffs de classificação). Os números são os da tabela da RSSSF.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; RSSSF x ogol nos placares.
+- Correções com a prova (revisão de 03/12/2026) em explicacoes.py: placar do ogol, jogo decidido fora de campo que a
+  RSSSF não marca e a linha da tabela que muda com ele.
 
 Uso: python coleta/uae-1/importar.py [fim ...]   (fim = ano em que a temporada termina)
 """
@@ -25,6 +27,7 @@ from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
+import explicacoes as E  # noqa: E402
 import fontes as F  # noqa: E402
 sys.path.insert(0, str(AQUI.parent / "comum-asia"))
 import transfermarkt as TM  # noqa: E402
@@ -95,6 +98,13 @@ def edicao(of: dict) -> dict:
         tabs = tabs[:1]
     if fim == 2012:
         tabs = tabs[:1]
+    for t in tabs:
+        for x in t:
+            cor = E.TABELA_RSSSF.get((fim, x["clube"]))
+            if cor:   # tabelas_publicadas fica com o número da RSSSF
+                x["publicada"] = dict(x)
+                x.update({k: v for k, v in cor.items() if k != "motivo"})
+                x["obs_cor"] = cor["motivo"]
     base = [x for t in tabs for x in t]
     pv = pontos_vitoria(base)
     r["pv"] = pv
@@ -140,12 +150,23 @@ def edicao(of: dict) -> dict:
                 grupos[x["clube"]] = g
         for j in liga:
             if j["fase"] == "Primeira fase":
-                j["grupo"] = f"Grupo {grupos.get(j['mandante'], '')}"
+                j["grupo"] = grupos.get(j["mandante"], "")   # o painel escreve "Grupo 1"
     # jogo decidido fora de campo na RSSSF ("awd"): vale o placar dado, também sobre o ogol
     for x in (x for x in liga_r if x["awd"]):
         alvo = next((j for j in liga if (j["mandante"], j["visitante"]) == (x["mandante"], x["visitante"])), None)
         if alvo is not None and alvo is not x:
             alvo.update(gm=x["gm"], gv=x["gv"], awd=True, campo=x["campo"])
+    # placares corrigidos e jogos decididos fora de campo que a RSSSF não marca (explicacoes.py)
+    for j in liga:
+        par = (fim, j["mandante"], j["visitante"])
+        if par in E.OGOL_CORRIGE:
+            cor = E.OGOL_CORRIGE[par]
+            j.update(gm=cor["gm"], gv=cor["gv"], corrigido=True)
+            j["obs"].append(f"placar corrigido: {cor['motivo']}")
+        elif par in E.AWD:
+            cor = E.AWD[par]
+            j.update(gm=cor["gm"], gv=cor["gv"], awd=True, campo=cor["campo"], corrigido=True)
+            j["obs"].append(cor["motivo"])
     # onde o ogol e a RSSSF discordam, fica o placar que fecha a tabela da RSSSF
     tab0 = {x["clube"]: x for x in (tabs[0] if tabs else []) if x.get("v") is not None}
     if r["fonte_jogos"] == "ogol" and liga_r and tab0 and pv:
@@ -158,7 +179,7 @@ def edicao(of: dict) -> dict:
         base_err = erros()
         for j in liga:
             x = idx.get((j["mandante"], j["visitante"]))
-            if x and j["fonte"] == "ogol" and not j.get("awd") and (x["gm"], x["gv"]) != (j["gm"], j["gv"]):
+            if x and j["fonte"] == "ogol" and not j.get("awd") and not j.get("corrigido") and (x["gm"], x["gv"]) != (j["gm"], j["gv"]):
                 antes = (j["gm"], j["gv"])
                 j["gm"], j["gv"] = x["gm"], x["gv"]
                 novo = erros()
@@ -185,15 +206,15 @@ def edicao(of: dict) -> dict:
                 j["obs"].append(f"data do {fonte} (o ogol dá {j['data']})")
                 j["data"] = nova
                 trocadas[fonte] += 1
-        for fonte, n in trocadas.items():
-            r["obs"].append(f"{n} data(s) do {fonte} no lugar das do ogol (dia seguinte nos jogos da noite)")
+        for fonte, qtd in trocadas.items():
+            r["obs"].append(f"{qtd} data(s) do {fonte} no lugar das do ogol (dia seguinte nos jogos da noite)")
     # placares RSSSF x ogol
     if r["fonte_jogos"] == "ogol" and liga_r:
         idx = {(x["mandante"], x["visitante"]): x for x in liga_r}
         ok = 0
         for j in liga:
             x = idx.get((j["mandante"], j["visitante"]))
-            if x and j["fonte"] == "ogol":
+            if x and j["fonte"] == "ogol" and not j.get("corrigido"):   # corrigido (CORRIGE): a obs do jogo explica
                 if (x["gm"], x["gv"]) == (j["gm"], j["gv"]):
                     ok += 1
                 else:
@@ -293,9 +314,10 @@ def classificacao(fim: int, of: dict, tabs: list, liga: list, pv: int | None, r:
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
                     "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"], "ajuste_pontos": ajuste,
                     "situacao": sit, "fonte": "RSSSF" + (" (com o campeão e o vice oficiais em cima)" if camp else ""),
-                    "observacao": ""})
+                    "observacao": x.get("obs_cor", "")})
     for t in tabs:
         for x in t:
+            x = x.get("publicada", x)
             pub.append({"fase": "Liga", "grupo": "", "posicao": x["pos"], "nome_fonte": x["nome"], "clube": x["clube"],
                         "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"], "gols_pro": x["gp"],
                         "gols_contra": x["gc"], "pontos": x["pontos"], "fonte": f"RSSSF (uae{fim}: {x['secao'][:40]})"})

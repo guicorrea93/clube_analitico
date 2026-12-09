@@ -162,7 +162,9 @@ posição publicada). Os slugs dos países novos são propostas (códigos FIFA);
 `baixar_wikipedia.py`, `ler_rsssf.py` com o "bloco" de cada jogo, `fontes.py`, `clubes_uae.py`, `campeoes_wiki.py` com o
 "rowspan" da tabela da Wikipédia, `importar.py`, `relatorio.py`). Casos: 1993/94 pela tabela de confrontos; 1997/98 em
 duas fases com bônus; 2003/04 em grupos e playoffs de classificação; desempates do título; `awd` da RSSSF sobre o ogol;
-placar divergente: fica o que fecha a tabela da RSSSF.
+placar divergente: fica o que fecha a tabela da RSSSF. Correções com prova (revisão de 03/12) no `explicacoes.py`:
+`OGOL_CORRIGE` (placar), `AWD` (jogo dado que a RSSSF não marca) e `TABELA_RSSSF` (gols da tabela que mudam com o placar
+dado; o `tabelas_publicadas.csv` fica com o número da RSSSF).
 
 **Coreia do Sul (`kor-1`): escopo decidido pelo agente em 24/11** (o Guilherme pediu que o agente pesquisasse e decidisse):
 - **K League (1ª divisão profissional) de 1983 a 2025.** A liga semiprofissional (1964-2002) fica de fora: torneio de uma
@@ -262,6 +264,11 @@ Sul é `coleta/ven-1/`. Copie para `coleta/<slug>/` e troque o `sys.path` para `
   sem data (KSA1-002); linha de tabela sem posição (empate) herda a posição; tabelas "J V E D Pts" e "NN points" existem.
 - **ogol grava o dia seguinte nos jogos da noite** (e às vezes o ano errado, Irã 2006/07): a data do jogo vem do
   transfermarkt quando houver (`transfermarkt.py`).
+- **Jogo dado fora de campo sem "awd" na RSSSF** (UAE1-004): a RSSSF às vezes conta o placar de campo, na lista e na
+  tabela; procure "disciplinary"/"awarded" na imprensa e na Wikipédia en, e não use o "uncontested" do transfermarkt sem
+  conferir o lado (veio trocado).
+- **Variável de laço com nome curto**: no `importar.py` dos Emirados, `for fonte, n in ...` apagou o `n` (número de
+  clubes) e o formato de 8 edições saiu "pontos corridos, 1 clubes" (corrigido em 09/12). Use nomes que não se repetem.
 - **Páginas em UTF-16** (um caractere nulo entre as letras; começam com `ÿþ`): `jap92.html`, `jap94.html` e outras.
   A Bolívia já teve isso: `linhas()` tem de tirar os nulos (ou decodificar como `utf-16`).
 - **JSL (1965-1991/92):** tabela final + tabela de confrontos (`Cross-Table`, mandante na linha, "x" na diagonal), sem
