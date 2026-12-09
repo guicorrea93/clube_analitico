@@ -41,7 +41,7 @@ CLUBES_COPA: dict[str, tuple[str, str]] = {
     "Atlético Vinotinto": SEM, "Baños Ciudad de Fuego": ("Baños", "Tungurahua"), "Deportivo Coca": ("El Coca", "Orellana"),
     "Deportivo Ibarra": ("Ibarra", "Imbabura"), "Ecuagenera": SEM, "Folke Anderson": ("Esmeraldas", "Esmeraldas"),
     "Grupo 7": SEM, "Huaquillas": ("Huaquillas", "El Oro"), "Junior (Equador)": SEM, "La Castellana": SEM,
-    "La Paz (Equador)": SEM, "La Troncal": ("La Troncal", "Cañar"), "Liga de Cuenca": ("Cuenca", "Azuay"),
+    "La Paz (Equador)": SEM, "La Troncal": ("La Troncal", "Cañar"),
     "Liga de Macas": ("Macas", "Morona Santiago"), "Loja City": ("Loja", "Loja"), "Luz Valdivia": SEM,
     "Miguel Iturralde": SEM, "Montúfar": ("San Gabriel", "Carchi"), "Municipal de La Troncal": ("La Troncal", "Cañar"),
     "Naranja Mekánica": SEM, "Panamericana": SEM, "Río Aguarico": ("", "Sucumbíos"), "Río Babahoyo": ("Babahoyo", "Los Ríos"),
@@ -73,7 +73,8 @@ REGRAS_COPA: list[tuple[str, str]] = [
     (r"deportivo coca", "Deportivo Coca"), (r"deportivo ibarra", "Deportivo Ibarra"), (r"ecuagenera", "Ecuagenera"),
     (r"folke anderson", "Folke Anderson"), (r"grupo 7", "Grupo 7"), (r"huaquillas", "Huaquillas"), (r"junior", "Junior (Equador)"),
     (r"la castellana", "La Castellana"), (r"la paz", "La Paz (Equador)"), (r"la troncal", "La Troncal"),
-    (r"liga de cuenca", "Liga de Cuenca"), (r"liga de macas", "Liga de Macas"),
+    # ECUCOPA-002: a Liga Deportiva de Cuenca é a antiga LDU de Cuenca
+    (r"liga de cuenca", "LDU de Cuenca"), (r"liga de macas", "Liga de Macas"),
     (r"loja city", "Loja City"), (r"luz valdivia", "Luz Valdivia"), (r"miguel iturralde", "Miguel Iturralde"),
     (r"montufar", "Montúfar"), (r"municipal de la troncal", "Municipal de La Troncal"), (r"naranja mekanica", "Naranja Mekánica"),
     (r"panamericana", "Panamericana"), (r"rio aguarico", "Río Aguarico"), (r"rio babahoyo", "Río Babahoyo"),

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 6108 (6064 com placar); **gols:** 15608; **gols com autor:** 7607 (49%); **cartões:** 0.
 - **Clubes:** 69; **artilheiros:** 17 edições com artilheiro (21 linhas, com empates).
 - **Classificação final:** 57 edições; **tabelas publicadas guardadas para conferência:** 798 linhas.
-- **No banco:** ainda não; **último commit do pacote:** c2307357.
+- **No banco:** ainda não; **último commit do pacote:** ea329d18.
 - **Observação da competição:** 2ª divisão uruguaia de 1903 a 2025, com o torneio de cada época: Segunda División (1903-1914, com times reservas), Divisional Intermedia (1915-1931 e 1936-1941), Primera División da Liga Uruguaya de Football Amateur (1932-1934) e Primera "B" / Segunda División Profesional (1942 em diante). Antes de 1942 só o campeão; de 1942 em diante, jogos de 1942-1956, 1960, 1965, 1969, 1970, 1983-1998, 2005, 2006 e 2009/10-2025; os outros anos com o campeão (e a tabela, quando há).
 
 ## 2. Edições, fontes e regras

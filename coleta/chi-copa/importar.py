@@ -212,9 +212,18 @@ EDICOES += [
        [(r"^North", GRU)] + KO, trocas=HIFEN,
        obs="Torneo Apertura; a RSSSF só traz as tabelas dos grupos e um jogo da final (a lista de finais dá 0-1, 2-0 e 3-0)"),
 ]
+# CHICOPA-003 (08/12/2026): a RSSSF marca "[X on pen ?]" sem o placar; a Wikipédia em espanhol dá os pênaltis
+_PEN_WIKI = {
+    1988: ([(r"\[U\.E\. on pen \?\]", "[3-5 pen]")],
+           "quartas Unión Española x Fernández Vial (1-0 e 0-1): pênaltis 5-3 para a Unión Española (Wikipédia em espanhol)"),
+    1989: ([(r"\[Univ\. Católica on pen \?\]", "[3-4 pen]"), (r"\[O'Higgins on pen \?\]", "[4-3 pen]")],
+           "quartas: Universidad Católica (3-0 e 0-3, pênaltis 4-3) e O'Higgins (0-0 e 0-0, pênaltis 4-3) pela Wikipédia em "
+           "espanhol"),
+}
 for _a in (1987, 1988, 1989):
+    _tr, _ob = _PEN_WIKI.get(_a, ([], ""))
     EDICOES.append(ed(str(_a), _a, _a, [_secao(f"chile{_a % 100}", rf"^Copa Chile {_a}", r"^Liguilla Pre-Libertadores")],
-                      [(r"^Group Stage", GRU)] + KO))
+                      [(r"^Group Stage", GRU)] + KO, trocas=_tr, obs=_ob))
 EDICOES += [
     ed("1990", 1990, 1990, [_secao("chile90", r"^Points System", r"^Segunda División")], [(r"^Round 1$", GRU)] + KO, trocas=SIGLA,
        obs="fase de grupos em pontos corridos (os 16 da 1ª divisão) e final"),
@@ -226,7 +235,9 @@ EDICOES += [
        [(r"^First Stage", GRU), (r"^SECOND STAGE", GR2)] + KO, trocas=SIGLA,
        grupos_clubes={GRU: _grupos("chile93", r"^GROUP 1 ", r"^SECOND STAGE", 1993),
                       GR2: _grupos("chile93", r"^GROUP 1 ", r"^\* Qualify to Semifinals", 1993, depois=r"^SECOND STAGE")}),
-    ed("1994", 1994, 1994, [_secao("chile94", r"^Copa Chile 1994", r"^Second Level")], [(r"^Round 1$", GRU)] + KO, trocas=SIGLA),
+    ed("1994", 1994, 1994, [_secao("chile94", r"^Copa Chile 1994", r"^Second Level")], [(r"^Round 1$", GRU)] + KO, trocas=SIGLA,
+       obs="final Colo Colo 1-1 O'Higgins: pênaltis 3-2, como as Wikipédias em espanhol e em inglês e a Don Balón (por "
+           "historiadecolocolo.com); a RSSSF (chilecuphist) dá 4-2 (CHICOPA-004)"),
     ed("1995", 1995, 1995, [_secao("chile95", r"^Cup 1995", r"^Second Level")],
        [(r"^Primera División:", GRU), (r"^Second Round:", P2)] + KO, trocas=SIGLA,
        grupos_clubes={GRU: _grupos("chile95", r"^Final Tables:", r"^Round 1$", 1995)}),
@@ -241,7 +252,11 @@ EDICOES += [
        [(r"^Preliminary Round", PRE), (r"^First Phase", P1), (r"^Second Phase", P2), (r"^Third Phase", P3)] + KO),
     ed("2009", 2009, 2009, [_moderna("chile09", "Copa Chile 2009")],
        [(r"^Preliminary Round", PRE), (r"^First Phase", P1), (r"^Second Phase", P2), (r"^Third Round", P3),
-        (r"^Fourth Round", P4), (r"^Fifth Round", P5)] + KO),
+        (r"^Fourth Round", P4), (r"^Fifth Round", P5)] + KO,
+       # CHICOPA-003: Colchagua x Unión La Calera (restante do jogo, 19/08): o "4-5pen" está na linha de baixo, com os autores
+       trocas=[(r"\[remaining 14', in Santiago,\s*$", "[remaining 14', in Santiago, closed doors, 4-5pen]")],
+       obs="Colchagua 1-1 Unión La Calera (quarta fase): pênaltis 4-5, como a Wikipédia em espanhol; Ñuñoa x Deportes Santa "
+           "Cruz (segunda fase): a RSSSF dá 1-1 e 1-1, a Wikipédia 1-1 e 0-1 (fica a RSSSF, sem 3ª fonte)"),
 ]
 _p, _a10, _b10 = _moderna("chile2010", "Copa Chile")
 _m10 = next(i for i in range(_a10, _b10) if linhas("chile2010")[i].strip().startswith("- 14 Primera B"))
@@ -253,7 +268,11 @@ EDICOES += [
        [(r"^First Phase", PRE), (r"^Second Phase", "Primeira fase preliminar"), (r"^Third Phase", "Segunda fase preliminar")]
        + RODADAS + KO),
     ed("2012/13", 2012, 2013, [_moderna("chile2013", "Copa Chile 2012/13")], [(r"^First Phase", P1), (r"^Group Stage", GRU)] + KO,
-       anos_leitura=(2012, 2012)),
+       anos_leitura=(2012, 2012), ordem_fases=[P1, GRU],
+       # CHICOPA-003: a volta da semifinal (0-0, 17/04/2013) foi decidida nos pênaltis, 5-4 para a U. de Chile (Wikipédia es)
+       trocas=[(r"^(Universidad de Chile\s+0-0\s+Unión Española)\s*$", r"\1   (5-4 pen)")],
+       obs="semifinal U. de Chile x Unión Española (0-0 e 0-0): pênaltis 5-4 para a U. de Chile pela Wikipédia em espanhol "
+           "(a RSSSF não dá o placar)"),
     ed("2013/14", 2013, 2014, [_moderna("chile2014", "Copa Chile 2013/14")], [(r"^Group Stage", GRU)] + KO,
        extras=_grupos_wiki("2013-14", 2013), obs=_GRUPOS_WIKI),
     ed("2014/15", 2014, 2015, [_moderna("chile2015", "Copa Chile 2014/15")], [(r"^Group Stage", GRU), (r"^Round 2", OIT)] + KO,

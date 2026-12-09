@@ -15,7 +15,7 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/ecu-c
 **Observações por edição:**
 
 - 1970: torneio de 3 clubes em janeiro de 1970 (vaga na Recopa Sudamericana de Clubes), Barcelona x Everest não disputado; conta como edição pela Wikipédia
-- 2018/19: duas fases preliminares com clubes da Segunda Categoría e amadores
+- 2018/19: duas fases preliminares com clubes da Segunda Categoría e amadores (nov-dez/2018); dos dezesseis-avos à final, de abril a novembro de 2019
 - 2022: semifinal em grupo de 4 (pontos corridos)
 - 2024: das oitavas em diante pela RSSSF; primeira e segunda fase e dezesseis-avos pela Wikipédia em espanhol
 - 2025: das oitavas em diante pela RSSSF; primeira e segunda fase e dezesseis-avos pela Wikipédia em espanhol

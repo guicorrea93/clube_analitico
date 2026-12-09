@@ -111,11 +111,32 @@ EDICOES = [
     EdicaoCopa("1956-57", 1956, 1957, "Copa Colombia 1956-57", [], fases=F_ANTIGA,
                obs="cancelada: o torneio final de 6 clubes nunca foi jogado (sem campeão); " + _AVISO.split(";")[0]),
 ]
+# placares e pênaltis da RSSSF corrigidos pela Wikipédia em espanhol e pela ESPN, que concordam (COLCOPA-001, COLCOPA-002):
+# {ano: ([(regex da linha, troca)], observação da edição)}
+_CORRIGE_RSSSF = {
+    2008: ([(r"^(Atl\. Junior\s+3-2 Envigado FC)\s*$", r"\1   [5-6 pen]")],
+           "Junior x Envigado (segunda fase, 0-1 e 3-2): pênaltis 6-5 para o Envigado, pela Wikipédia em espanhol"),
+    2014: ([(r"^(Deportes Tolima\s+)2-0( Independiente Medellín)\s*$", r"\g<1>4-2\2")],
+           "Deportes Tolima 4-2 Independiente Medellín (oitavas, volta): a RSSSF dá 2-0; a Wikipédia em espanhol e a ESPN, 4-2"),
+    2015: ([(r"^(Independiente Medellín\s+)1-2( Envigado FC)\s*$", r"\g<1>2-1\2")],
+           "Independiente Medellín 2-1 Envigado (oitavas, volta): a RSSSF dá 1-2; a Wikipédia em espanhol e a ESPN, 2-1"),
+    2016: ([(r"^(Envigado FC\s+)0-2( Patriotas)\s*$", r"\g<1>0-1\2")],
+           "Envigado 0-1 Patriotas (oitavas): a RSSSF dá 0-2; a Wikipédia em espanhol e a ESPN, 0-1"),
+    2017: ([(r"^(Alianza Petrolera\s+)2-4( Millonarios)\s*$", r"\g<1>2-2\2")],
+           "Alianza Petrolera 2-2 Millonarios (oitavas): a RSSSF dá 2-4; a Wikipédia em espanhol e a ESPN, 2-2"),
+    2018: ([(r"^(Deportes Quindio\s+)3-1( Bogotá FC)\s*$", r"\g<1>3-0\2")],
+           "Deportes Quindío 3-0 Bogotá FC (fase I): a RSSSF dá 3-1; a Wikipédia em espanhol e a ESPN, 3-0"),
+    2021: ([(r"^(Jaguares\s+)2-0( 0-2 Barranquilla)", r"\g<1>3-0\2")],
+           "Jaguares 3-0 Barranquilla FC (fase III, ida): a RSSSF dá 2-0; a Wikipédia em espanhol e a ESPN, 3-0 (o Jaguares passa "
+           "por 3-2 no agregado)"),
+}
 for _a in range(2008, 2026):
     _f = F_2008 if _a <= 2010 else F_2018 if _a == 2018 else F_2020 if 2020 <= _a <= 2023 else F_GRUPOS
+    _tr, _ob = _CORRIGE_RSSSF.get(_a, ([], ""))
     EDICOES.append(EdicaoCopa(str(_a), _a, _a + (1 if _a == 2020 else 0), f"Copa Colombia {_a}", [_trecho(_a)], fases=_f,
-                              extras=_extras(_a), fase_padrao="Fase de grupos" if _a <= 2010 else "",
-                              obs="final em fevereiro de 2021 (a RSSSF a chama de 2020/21)" if _a == 2020 else ""))
+                              extras=_extras(_a), fase_padrao="Fase de grupos" if _a <= 2010 else "", trocas=_tr,
+                              obs="; ".join(x for x in ("final em fevereiro de 2021 (a RSSSF a chama de 2020/21)" if _a == 2020
+                                                        else "", _ob) if x)))
 
 COMPETICAO = {
     "slug": SLUG, "nome": "Copa Colombia", "nome_curto": "Copa Colombia", "tipo": "copa", "nivel": None, "pais": "COL",

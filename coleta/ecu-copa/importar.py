@@ -69,7 +69,10 @@ EDICOES = [
                obs="torneio de 3 clubes em janeiro de 1970 (vaga na Recopa Sudamericana de Clubes), Barcelona x Everest não "
                    "disputado; conta como edição pela Wikipédia", fase_padrao="Fase única", pontos=True, datas=False),
     EdicaoCopa("2018/19", 2018, 2019, "Copa Ecuador 2018-19", [_trecho("ecua2019")],
-               obs="duas fases preliminares com clubes da Segunda Categoría e amadores"),
+               # ECUCOPA-001: a fase final começa em abril de 2019 (dez/2018 -> abr: o leitor não virava o ano com 4 meses)
+               trocas=[(r"^\[Apr 24\]\s*$", "[Apr 24, 2019]")],
+               obs="duas fases preliminares com clubes da Segunda Categoría e amadores (nov-dez/2018); dos dezesseis-avos à "
+                   "final, de abril a novembro de 2019"),
     EdicaoCopa("2022", 2022, 2022, "Copa Ecuador 2022", [_trecho("ecua2022")], obs="semifinal em grupo de 4 (pontos corridos)"),
     EdicaoCopa("2024", 2024, 2024, "Copa Ecuador 2024", [_trecho("ecua2024")], extras=_wiki(2024),
                obs="das oitavas em diante pela RSSSF; primeira e segunda fase e dezesseis-avos pela Wikipédia em espanhol"),

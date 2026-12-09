@@ -108,18 +108,33 @@ EDICOES = [
                anos_leitura=(1970, 1970),
                obs="inacabada: a final de volta (San Lorenzo x Vélez Sarsfield) nunca foi jogada; sem campeão"),
 ]
+# ARGCOPA-001 (08/12/2026): placares da RSSSF corrigidos pela Wikipédia em espanhol e pela ESPN, que concordam:
+# {página: ([(regex da linha, troca)], observação da edição)}
+_CORRIGE_RSSSF = {
+    "arg2014": ([(r"^(San Lorenzo de Almagro\s+)1-0(\s+Defensa y Justicia)", r"\g<1>1-2\2")],
+                "San Lorenzo 1-2 Defensa y Justicia (oitavas): a RSSSF dá 1-0, mas o Defensa segue nas quartas; a Wikipédia em "
+                "espanhol e a ESPN dão 1-2"),
+    "arg2019": ([(r"^(CA Patronato dlJC\s+\[2\] )1-2( \s*\[1\] CS Dock Sud)", r"\g<1>1-1\2")],
+                "Patronato 1-1 Dock Sud, pênaltis 2-1 (32-avos): a RSSSF dá 1-2 com os pênaltis; a Wikipédia em espanhol e a "
+                "ESPN dão 1-1"),
+    "arg2022": ([(r"^(AA Argentinos Juniors\s+)0- 2(\s+CSyD Defensa y Justicia)", r"\g<1>0- 1\2")],
+                "Argentinos Juniors 0-1 Defensa y Justicia (16-avos): a RSSSF dá 0-2; a Wikipédia em espanhol e a ESPN, 0-1"),
+}
 for _p, (_a, _ob) in {"arg2012": (2011, ""), "arg2013": (2012, "a fase final da RSSSF começa com uma fase preliminar e "
                                                          "os 24-avos de final"),
                       "arg2014": (2013, "a fase final da RSSSF começa com duas rodadas antes dos 16-avos de final"),
                       "arg2015": (2014, ""), "arg2016": (2015, ""), "arg2017": (2016, ""), "arg2018": (2017, ""),
                       "arg2019": (2018, ""), "arg2020": (2019, "jogada de fevereiro de 2020 a dezembro de 2021 (parada pela "
                                                               "pandemia); não houve edição de 2021")}.items():
+    _tr, _cor = _CORRIGE_RSSSF.get(_p, ([], ""))
     EDICOES.append(EdicaoCopa(f"{_a}/{(_a + 1) % 100:02d}", _a, _a + 1 if _a != 2019 else 2021,
                               f"Copa Argentina {_a}-{(_a + 1) % 100:02d}", [_trecho(_p)], fases=F_PAG.get(_p, F_ROUND),
-                              obs="; ".join(o for o in (_SO_FINAL, _ob) if o),
+                              obs="; ".join(o for o in (_SO_FINAL, _ob, _cor) if o), trocas=_tr,
                               anos_leitura=(2019, 2020) if _a == 2019 else None))
 for _a in (2022, 2023, 2024, 2025):
-    EDICOES.append(EdicaoCopa(str(_a), _a, _a, f"Copa Argentina {_a}", [_trecho(f"arg{_a}")], fases=F_ROUND, obs=_SO_FINAL))
+    _tr, _cor = _CORRIGE_RSSSF.get(f"arg{_a}", ([], ""))
+    EDICOES.append(EdicaoCopa(str(_a), _a, _a, f"Copa Argentina {_a}", [_trecho(f"arg{_a}")], fases=F_ROUND, trocas=_tr,
+                              obs="; ".join(o for o in (_SO_FINAL, _cor) if o)))
 
 COMPETICAO = {
     "slug": SLUG, "nome": "Copa Argentina", "nome_curto": "Copa Argentina", "tipo": "copa", "nivel": None, "pais": "ARG",

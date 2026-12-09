@@ -25,7 +25,7 @@ CLUBES_COPA: dict[str, tuple[str, str]] = {
     "22 de Setiembre de Encarnación": ("Encarnación", "Itapúa"), "24 de Junio": SEM,
     "24 de Setiembre de Valle Pucú": ("Areguá", "Central"), "29 de Setiembre": SEM, "3 de Mayo": SEM, "3 de Noviembre": SEM,
     "4 de Mayo": SEM, "5 de Octubre de Santa Elena": SEM, "8 de Setiembre": SEM, "Aquidabán": SEM, "Athletic Club (Paraguai)": SEM,
-    "Athletic FBC": SEM, "Atlético 13 de Junio": SEM, "Atlético 3 de Febrero": SEM, "Atlético Amambay": SEM,
+    "Athletic FBC": SEM, "Atlético 13 de Junio": SEM, "3 de Febrero de Asunción": ("Asunción", "Asunción"), "Atlético Amambay": SEM,
     "Atlético Juventud": SEM, "Atlético Mil Palos": SEM, "Atlético Trébol": SEM, "Atyrá FC": ("Atyrá", "Cordillera"),
     "Benjamín Aceval": ("Benjamín Aceval", "Presidente Hayes"), "Club Oriental (Paraguai)": SEM, "Coronel Martínez": SEM,
     "Cristóbal Colón de J. Augusto Saldívar": ("J. Augusto Saldívar", "Central"), "Cristóbal Colón de Ñemby": ("Ñemby", "Central"),
@@ -54,7 +54,11 @@ REGRAS_COPA: list[tuple[str, str]] = [
     (r"3 de mayo", "3 de Mayo"), (r"3 de novi?embre", "3 de Noviembre"), (r"4 de mayo", "4 de Mayo"),
     (r"5 de octubre( santa elena)?", "5 de Octubre de Santa Elena"), (r"8 de setiembre", "8 de Setiembre"),
     (r"aquidaban", "Aquidabán"), (r"athletic club", "Athletic Club (Paraguai)"), (r"athletic fbc", "Athletic FBC"),
-    (r"atletico 13 de jun[iu]o", "Atlético 13 de Junio"), (r"atletico 3 de febrero", "Atlético 3 de Febrero"),
+    # PARCOPA-003 (08/12/2026): o "Atlético 3 de Febrero" de 2024 é o Club Atlético 3 de Febrero, de Ciudad del Este (o da
+    # par-1); o "3 de Febrero FBC" de 2021 é outro, o da Primera B (Ricardo Brugada, Asunción), que perdeu de 0-6 do Sol de
+    # América na mesma rodada em que o de Ciudad del Este ganhou do Nanawa
+    (r"atletico 13 de jun[iu]o", "Atlético 13 de Junio"), (r"atletico 3 de febrero", "3 de Febrero"),
+    (r"3 de febrero fbc", "3 de Febrero de Asunción"),
     (r"atletico amambay", "Atlético Amambay"), (r"atletico juventud", "Atlético Juventud"), (r"atletico mil palos", "Atlético Mil Palos"),
     (r"atletico trebol", "Atlético Trébol"), (r"atyra", "Atyrá FC"), (r"benjamin aceval", "Benjamín Aceval"),
     (r"(club )?oriental", "Club Oriental (Paraguai)"), (r"coronel martinez", "Coronel Martínez"),

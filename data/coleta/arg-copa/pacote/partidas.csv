@@ -309,7 +309,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0039,2013/14,Oitavas de final,,,2014-08-19,15:00,Instituto,Estudiantes de Buenos Aires,0,1,,,,Julio Humberto Grondona,Buenos Aires,,RSSSF,rsssf:arg2014:1292 espn:405353,,at Arsenal
 2013-14-0040,2013/14,Oitavas de final,,,2014-08-20,20:30,River Plate,Colón,0,0,4,2,,Juan Gilberto Funes,San Luis,,RSSSF,rsssf:arg2014:1294 espn:405352,,at Provincial Juan Gilberto Funes
 2013-14-0041,2013/14,Oitavas de final,,,2014-09-09,17:00,Atlético Rafaela,Talleres,2,1,,,,Estadio Juan Pablo Francia,San Francisco,,RSSSF,rsssf:arg2014:1296 espn:405350,,at Sportivo Belgrano
-2013-14-0042,2013/14,Oitavas de final,,,2014-09-17,,San Lorenzo,Defensa y Justicia,1,0,,,,,,,RSSSF,rsssf:arg2014:1298,,at Racing Club
+2013-14-0042,2013/14,Oitavas de final,,,2014-09-17,19:00,San Lorenzo,Defensa y Justicia,1,2,,,,Presidente Perón (Cilindro de Avellaneda),Buenos Aires,,RSSSF,rsssf:arg2014:1298 espn:405348,,at Racing Club
 2013-14-0043,2013/14,Oitavas de final,,,2014-09-18,18:15,Racing Club,Argentinos Juniors,0,1,,,,Tomás Adolfo Ducó,Buenos Aires,,RSSSF,rsssf:arg2014:1300 espn:405346,,at Huracán (Buenos Aires)
 2013-14-0044,2013/14,Oitavas de final,,,2014-09-24,15:00,Rosario Central,Tigre,1,0,,,,Monumental Presidente Perón,Córdoba,,RSSSF,rsssf:arg2014:1302 espn:405351,,at Instituto
 2013-14-0045,2013/14,Oitavas de final,,,2014-09-25,16:00,Huracán,Banfield,2,2,3,2,,Diego Armando Maradona,Buenos Aires,,RSSSF,rsssf:arg2014:1304 espn:405349,,at Argentinos Juniors
@@ -581,7 +581,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0006,2018/19,Trinta-e-dois-avos de final,,,2019-03-06,21:35,San Martín de Tucumán,Agropecuario,2,2,5,4,,Padre Ernesto Martearena,Salta,,RSSSF,rsssf:arg2019:799 espn:536579,,"Padre Ernesto Martearena, Salta, A"
 2018-19-0007,2018/19,Trinta-e-dois-avos de final,,,2019-03-07,20:10,Vélez Sarsfield,Real Pilar,0,1,,,,Alfredo Beranger,"Temperley, Pcia. de Buenos Aires",,RSSSF,rsssf:arg2019:801 espn:536604,,"Alfredo Martín Beranger, Turdera, B"
 2018-19-0008,2018/19,Trinta-e-dois-avos de final,,,2019-03-07,17:10,Almagro,Atlético Rafaela,1,1,4,2,,Estadio Centenario Ciudad de Quilmes,"Quilmes, Buenos Aires",,RSSSF,rsssf:arg2019:802 espn:536584,,"Centenario Ciudad de Quilmes, Quilmes, B"
-2018-19-0009,2018/19,Trinta-e-dois-avos de final,,,2019-03-13,,Patronato,Sportivo Dock Sud,1,2,2,1,,,,,RSSSF,rsssf:arg2019:804,,"Nuevo Monumental, Rafaela, S"
+2018-19-0009,2018/19,Trinta-e-dois-avos de final,,,2019-03-13,17:10,Patronato,Sportivo Dock Sud,1,1,2,1,,Nuevo Monumental,Rafaela,,RSSSF,rsssf:arg2019:804 espn:536593,,"Nuevo Monumental, Rafaela, S"
 2018-19-0010,2018/19,Trinta-e-dois-avos de final,,,2019-03-19,18:10,Aldosivi,Gimnasia de Mendoza,0,1,,,,Alfredo Beranger,"Temperley, Pcia. de Buenos Aires",,RSSSF,rsssf:arg2019:806 espn:536598,,"Alfredo Martín Beranger, Turdera, B"
 2018-19-0011,2018/19,Trinta-e-dois-avos de final,,,2019-03-20,18:10,San Martín de San Juan,Villa Dálmine,1,0,,,,Juan Carmelo Zerillo (El Bosque),La Plata,,RSSSF,rsssf:arg2019:808 espn:536608,,"Juan Carmelo Zerillo, La Plata, B"
 2018-19-0012,2018/19,Trinta-e-dois-avos de final,,,2019-03-20,20:10,Atlético Tucumán,Platense,1,0,,,,Padre Ernesto Martearena,Salta,,RSSSF,rsssf:arg2019:809 espn:536603,,"Padre Ernesto Martearena, Salta, A"
@@ -739,7 +739,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0038,2022,Dezesseis-avos de final,,,2022-06-22,18:00,Patronato,Colón,1,1,3,2,,Marcelo Bielsa,Rosario,,RSSSF,rsssf:arg2022:1177 espn:638434,,"Marcelo Alberto Bielsa, Rosario, S"
 2022-0039,2022,Dezesseis-avos de final,,,2022-06-23,20:05,Atlético Tucumán,Independiente,0,1,,,,23 de Agosto,San Salvador de Jujuy,,RSSSF,rsssf:arg2022:1179 espn:638436,,"23 de Agosto, San Salvador de Jujuy, Y"
 2022-0040,2022,Dezesseis-avos de final,,,2022-06-29,18:05,Gimnasia La Plata,Flandria,2,0,,,,Nuevo Monumental,Rafaela,,RSSSF,rsssf:arg2022:1181 espn:641102,,"Nuevo Monumental, Rafaela, S"
-2022-0041,2022,Dezesseis-avos de final,,,2022-07-06,,Argentinos Juniors,Defensa y Justicia,0,2,,,,,,,RSSSF,rsssf:arg2022:1183,,"Juan Carmelo Zerillo, La Plata, B"
+2022-0041,2022,Dezesseis-avos de final,,,2022-07-06,17:00,Argentinos Juniors,Defensa y Justicia,0,1,,,,Juan Carmelo Zerillo (El Bosque),La Plata,,RSSSF,rsssf:arg2022:1183 espn:645356,,"Juan Carmelo Zerillo, La Plata, B"
 2022-0042,2022,Dezesseis-avos de final,,,2022-07-12,21:10,Banfield,Unión,2,1,,,,Estadio Único de San Nicolás,Buenos Aires,,RSSSF,rsssf:arg2022:1185 espn:645606,,"Único San Nicolás, San Nicolás de los Arroyos, B"
 2022-0043,2022,Dezesseis-avos de final,,,2022-07-13,21:30,Barracas Central,River Plate,0,3,,,,Estadio Único Madre de Ciudades,Santiago del Estero,,RSSSF,rsssf:arg2022:1187 espn:645608,,"Parque La Pedrera, Villa Mercedes, D"
 2022-0044,2022,Dezesseis-avos de final,,,2022-07-13,16:00,Belgrano,Estudiantes,1,0,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2022:1188 espn:645607,,"15 de Abril, Santa Fe, S"

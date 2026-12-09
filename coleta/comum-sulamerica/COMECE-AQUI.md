@@ -141,11 +141,17 @@ correção de cada um está no `docs/revisao/achados.csv`, depois de "SUGESTÃO:
   junta os três Leones do Equador (ok 08/12). Esperam: arg-2 2026
   (final do reducido em 12 e 19/12) e col-2 2026 (temporada fechou em 08/12). Próximo: ecu-1, par-1, uru-1, per-1 e as
   copas.
-- **08/12: Equatoriano, Paraguaio, Uruguaio e Peruano, feito, sem commit.** Ids no fim de `pedidos-sulamerica.md`.
+- **08/12: Equatoriano, Paraguaio, Uruguaio e Peruano, no GitHub (ea329d18).** Ids no fim de `pedidos-sulamerica.md`.
   Novos no `rsssf_sul.py`: `_DATA_LOCAL` (data com o local antes, "[Cusco, Apr 11]", no título ou em linha própria) e a
   fase nova zera a rodada (mata-mata sem rodada herdada). par-1: `_estadio` com uma grafia por estádio (`_ESTADIO_IGUAL`).
   per-1: `PONTOS_ES` (pontos da es por clube, 2022) e `ranking_liga` devolve os números da linha (pontos de 1912). uru-1:
   CORRIGE aceita "data". Próximo: as copas.
+- **09/12: Copas, feito, sem commit.** Ids no fim de `pedidos-sulamerica.md`. Novos no `copa_rsssf.py`: pênaltis da
+  nota ("4-5pen") nas colunas, vencedor nos pênaltis sem placar na observação, `ordem_fases` na edição, classificação pelas
+  tabelas publicadas (somadas) nas edições sem jogos. Correções de placar pelas `trocas` da edição, com a fonte na
+  observação (`_CORRIGE_RSSSF` na col-copa e na arg-copa; `_PEN_WIKI` na chi-copa). Abertos: datas da Wikipédia nas
+  edições modernas da chi-copa e da ven-copa (páginas por baixar). Com isso o plano da revisão de 03/12 está feito, fora
+  os que pedem 3ª fonte, os que esperam 2026 (arg-2, col-2) e os do agente 1.
 
 **Vale acima de tudo: `docs/coleta/plano-de-coleta.md` (Guilherme, 25/11).** Fases: 1) 1ªs divisões; 2) copas
 nacionais; 3) 2ªs divisões; 4) o resto (3ª divisão e abaixo, supercopa e copa da liga, regionais). Sempre na ordem do

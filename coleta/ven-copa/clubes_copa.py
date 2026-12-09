@@ -40,10 +40,14 @@ CLUBES_COPA: dict[str, tuple[str, str]] = {
     "Unión Liga Municipal": SEM, "Yaracuy FC": ("", "Yaracuy"),
     # fase de grupos de 2024 (Wikipédia em espanhol)
     "Academia Rey": SEM, "Deportivo Miranda": ("", "Miranda"), "Héroes de Falcón": ("", "Falcón"),
+    # CL4-025 (08/12/2026): times de divisões de baixo, não o Universidad Central (Caracas) nem o Aragua FC: na RSSSF jogam a
+    # 2ª divisão (venez07, venez09-2012) com UCV La Victoria, La Victoria e Los Cachimbos. Cidade não confirmada
+    "UCV Aragua": ("", "Aragua"), "UA Aragua": ("", "Aragua"),
 }
 _T = 9999
 # (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano); casa o nome inteiro
 REGRAS_COPA: list[tuple[str, str, int, int]] = [
+    (r"ucv aragua", "UCV Aragua", 0, _T), (r"ua aragua", "UA Aragua", 0, _T),   # CL4-025: antes caíam no UCV e no Aragua FC
     # clubes do ven-1 em grafias que as regras dele não pegam
     (r"estudiantes", "Loyola", 1942, 1944),   # "Estudiantes [aka Loyola SC]" (RSSSF, venez43)
     (r"canarias", "Unión Deportiva Canarias", 0, _T), (r"unversidad de los andes", "Universidad de Los Andes", 0, _T),

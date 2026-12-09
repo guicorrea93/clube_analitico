@@ -62,6 +62,8 @@ class EdicaoCopa:
     campeao_tabela: bool = False         # a última fase é de pontos (quadrangular final, Copa Chile 1982): campeão e vice
     # pela classificação, sem tornar as outras fases de pontos (o que `pontos` faz)
     anos_leitura: tuple[int, int] | None = None   # (ano_ini, ano_fim) para datar os jogos, quando diferem da edição
+    ordem_fases: list = field(default_factory=list)   # fases desta edição na ordem em que foram jogadas, quando diferem da
+    # ordem de importância da copa (Copa Chile 2012/13: a 1ª fase, em junho, antes da fase de grupos; CHICOPA-005)
     # (Copa Argentina 2019/20: começa em fev/2020 e vira para 2021 pelo "Dec -> Jan"; com ano_fim 2021 o fev iria para 2021)
 
 
@@ -334,7 +336,10 @@ def importar(copa: Copa, relatorio: Path) -> None:
             nomes_fonte[v][f"rsssf:{x.visitante}"].append(ed.ano_inicio)
             wo = _wo(x)
             gm, gv = (wo[0], wo[1]) if wo else (x.gm, x.gv)
-            jogos.append({"x": x, "m": m, "v": v, "gm": gm, "gv": gv, "pm": x.pen_m, "pv": x.pen_v,
+            pm_, pv_ = x.pen_m, x.pen_v
+            if pm_ is None and (mp := re.search(r"(\d{1,2})\s*-\s*(\d{1,2})\s*pen", x.nota or "")):   # "closed doors, 4-5pen"
+                pm_, pv_ = int(mp.group(1)), int(mp.group(2))
+            jogos.append({"x": x, "m": m, "v": v, "gm": gm, "gv": gv, "pm": pm_, "pv": pv_,
                           "esp": "wo" if wo else ("" if x.gm is not None else (x.especial or "n/p")),
                           "obs": wo[2] if wo else "", "fase": x.fase or padrao, "grupo": x.grupo or ""})
             if not ed.datas:
@@ -367,7 +372,8 @@ def importar(copa: Copa, relatorio: Path) -> None:
         fase_tab = {t.fase or padrao for t in tabs}
         fases_pontos: set[str] = set()   # a rodada só vale nelas (no mata-mata, o "Round 3" herdado não é rodada)
         # fases dos jogos e das tabelas (a 1ª fase de 2022 da Copa Paraguay só tem as tabelas das zonas)
-        fases = sorted({j["fase"] for j in jogos} | fase_tab, key=lambda f: (ordem_fase.get(f, 0), min(
+        ordem_ed = {f: k for k, f in enumerate(ed.ordem_fases)}
+        fases = sorted({j["fase"] for j in jogos} | fase_tab, key=lambda f: (ordem_ed.get(f, len(ordem_ed)), ordem_fase.get(f, 0), min(
             [j["x"].linha for j in jogos if j["fase"] == f] + [t.linha for t in tabs if (t.fase or padrao) == f])))
         for k, f in enumerate(fases, 1):
             js = [j for j in jogos if j["fase"] == f]
@@ -407,7 +413,15 @@ def importar(copa: Copa, relatorio: Path) -> None:
                     for g in gs:
                         L["gols"].append([pid, lado, g["jogador"], g["minuto"], g["acrescimo"], g["tipo"], "RSSSF"])
                         autor_ed += 1
-            obs = [j["obs"]] + ([x.nota] if x.nota and not j["obs"] and not re.search(r"\bpen\b", x.nota) else []) + j.get("obs_espn", [])
+            obs = [j["obs"]] + ([x.nota] if x.nota and not j["obs"] and not re.search(r"\bpen\b|\dpen", x.nota) else []) + \
+                j.get("obs_espn", [])
+            # vencedor nos pênaltis sem o placar ("(Colo Colo on pen)", "[U.E. on pen ?]", "(Everton pen)"; CHICOPA-003)
+            if j["pm"] is None and (mv := re.search(r"([A-Za-zÀ-ÿ.'’ -]*?[A-Za-zÀ-ÿ.])\s+(?:on\s+)?pen(?:alties)?\b\s*(\?)?",
+                                                   x.nota or "")):
+                w_ = mv.group(1).strip()
+                w_ = c_ if (c_ := copa.clube(w_, ed.ano_inicio)) in (j["m"], j["v"]) else w_   # nome do cadastro ("Green Cross" = Temuco)
+                obs.append(f"vencedor nos pênaltis: {w_}{' (com dúvida na fonte)' if mv.group(2) else ''}; "
+                           f"a fonte não dá o placar")
             fonte, fonte_id = _fonte(x.texto)
             hora = estadio = cidade = publico = None
             if j.get("espn"):
@@ -446,6 +460,27 @@ def importar(copa: Copa, relatorio: Path) -> None:
                     fase_pts[c][2] += a_
         linhas = sorted(clubes, key=lambda c: (-alcance[c], *(-x for x in fase_pts[c]), -camp[c][6], -camp[c][1],
                                                -(camp[c][4] - camp[c][5]), -camp[c][4], c))
+        # VENCOPA-003 (08/12/2026): edição só com tabelas (nenhum jogo com placar na fonte): a classificação é a das tabelas
+        # publicadas; ordem: fase mais alta primeiro e, nos grupos da mesma fase, os 1ºs, depois os 2ºs...; números: a soma
+        # das tabelas de cada fase (D-02), cada tabela uma vez (a página pode repetir a mesma)
+        da_tabela: dict[str, dict] = {}
+        if tabs and not any(j["gm"] is not None for j in jogos):
+            nivel_t = lambda t: fases.index(t.fase or padrao) if (t.fase or padrao) in fases else 0
+            cand = []
+            for t in tabs:
+                for k, r in enumerate(t.linhas):
+                    c = copa.clube(r["nome"], ed.ano_inicio) if r.get("nome") else None
+                    if c:
+                        cand.append(((-nivel_t(t), r.get("pos") or k + 1, -(r.get("pts") or 0)), c, r, (t.fase or padrao, t.grupo)))
+            somadas: set = set()
+            for _, c, r, tb_ in sorted(cand, key=lambda x: x[0]):
+                if (c, tb_) in somadas:
+                    continue
+                somadas.add((c, tb_))
+                soma_ = da_tabela.setdefault(c, {x: 0 for x in ("j", "v", "e", "d", "gp", "gc", "pts")})
+                for x in soma_:
+                    soma_[x] = None if soma_[x] is None or r.get(x) is None else soma_[x] + r[x]
+            linhas = list(da_tabela)
         if campeao is None and (ed.pontos or ed.campeao_tabela) and not final:   # pontos corridos ou quadrangular final
             campeao, vice = (linhas + [None, None])[:2]
         for c, nome in ((vice, ed.vice_fonte), (campeao, ed.campeao_fonte)):
@@ -464,9 +499,12 @@ def importar(copa: Copa, relatorio: Path) -> None:
                 linhas.insert(pos, c)
         for k, c in enumerate(linhas, 1):
             r = camp[c]
+            fonte_cl = "calculada (fase alcançada, pontos, vitórias, saldo, gols pró)"
+            if c in da_tabela:
+                r = [da_tabela[c].get(x) for x in ("j", "v", "e", "d", "gp", "gc", "pts")]
+                fonte_cl = "RSSSF (tabelas publicadas; a fonte não traz os jogos)"
             L["classificacao_final"].append([ed.temporada, k, c, r[0], r[1], r[2], r[3], r[4], r[5], r[6], 0,
-                                             "campeao" if c == campeao else "vice" if c == vice else "",
-                                             "calculada (fase alcançada, pontos, vitórias, saldo, gols pró)", ""])
+                                             "campeao" if c == campeao else "vice" if c == vice else "", fonte_cl, ""])
         # tabelas publicadas (fases de grupos)
         for t in tabs:
             for r in t.linhas:

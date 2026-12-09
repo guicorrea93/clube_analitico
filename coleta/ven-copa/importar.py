@@ -87,7 +87,8 @@ CAMPEOES = {
     "1962": ("Deportivo Italia", "Canarias"), "1963": ("Canarias", "La Salle"), "1964": ("Tiquire Flores", "Canarias"),
     "1965": ("Valencia", "Lara"), "1966": ("Deportivo Galicia", "Canarias"), "1967": ("Deportivo Galicia", "Deportivo Portugués"),
     "1968": ("Canarias", "Lara"), "1969": ("Deportivo Galicia", "Canarias"), "1970": ("Deportivo Italia", "Deportivo Galicia"),
-    "1971": ("Estudiantes de Mérida", "Anzoátegui"), "1972": ("Deportivo Portugués", "Estudiantes de Mérida"),
+    "1971": ("Estudiantes de Mérida", "Canarias"),   # D-57 c: vice UD Canarias pela tabela da RSSSF (a Wikipédia dá o Anzoátegui)
+    "1972": ("Deportivo Portugués", "Estudiantes de Mérida"),
     "1973": ("Portuguesa", "Estudiantes de Mérida"), "1975": ("Estudiantes de Mérida", "Deportivo San Cristóbal"),
     "1976": ("Portuguesa", "Deportivo Italia"), "1977": ("Portuguesa", "Valencia"), "1978": ("Valencia", "Universidad de Los Andes"),
     "1979": ("Deportivo Galicia", "Deportivo Lara (1978)"), "1980": ("Atlético Zamora", "Valencia"),
@@ -155,7 +156,8 @@ EDICOES += [
            "da RSSSF; a Wikipédia em espanhol dá o Deportivo Italia com os mesmos placares (decisão C3 do Guilherme, 24/11/2026: "
            "fica o Galicia)"),
     ed("1971", 1971, 1971, [_secao("venez71", "Copa Venezuela 1971")], [(r"^First Stage", GRU), (r"^Cuadrangular Final", FFIN)] + KO,
-       obs=_TABELA),
+       obs="a RSSSF só traz as tabelas; campeão da Wikipédia e vice UD Canarias, 2º do cuadrangular final na tabela da RSSSF e "
+           "na lista de campeões dela (as Wikipédias dão o Anzoátegui FC; D-57 c, 04/12/2026)"),
     ed("1972", 1972, 1972, [_secao("venez72", "Copa Valencia")], KO, fase_padrao=GRU, obs="Copa Valencia; " + _TABELA),
     ed("1973", 1973, 1973, [_secao("venez73", "Copa Venezuela 1973")], [(r"^Group Stage", GRU)] + KO),
     ed("1975", 1975, 1975, [_secao("venez75", "Copa Venezuela 1975")], KO, fase_padrao=GRU, obs=_TABELA),

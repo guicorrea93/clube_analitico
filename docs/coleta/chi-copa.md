@@ -36,7 +36,7 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/chi-c
 | 2009 | 115 | Fase preliminar, Primeira fase, Segunda fase, Terceira fase, Quarta fase, Quinta fase, Oitavas de final, Quartas de final, Semifinal, Final | Unión San Felipe | Deportes Iquique | Unión San Felipe | 118 de 340 |
 | 2010 | 138 | Primeira fase preliminar, Segunda fase preliminar, Primeira fase, Segunda fase, Oitavas de final, Quartas de final, Semifinal, Final | Deportes Iquique | Deportes Concepción | Deportes Iquique | 437 de 557 |
 | 2011 | 117 | Fase preliminar, Primeira fase preliminar, Segunda fase preliminar, Primeira fase, Segunda fase, Quartas de final, Semifinal, Final | Universidad Católica | Magallanes | Universidad Católica | 169 de 348 |
-| 2012/13 | 153 | Fase de grupos, Primeira fase, Oitavas de final, Quartas de final, Semifinal, Final | Universidad de Chile | Universidad Católica | Universidad de Chile | 0 de 513 |
+| 2012/13 | 153 | Primeira fase, Fase de grupos, Oitavas de final, Quartas de final, Semifinal, Final | Universidad de Chile | Universidad Católica | Universidad de Chile | 0 de 513 |
 | 2013/14 | 125 | Fase de grupos, Oitavas de final, Quartas de final, Semifinal, Final | Deportes Iquique | Huachipato | Deportes Iquique | 0 de 310 |
 | 2014/15 | 125 | Fase de grupos, Oitavas de final, Quartas de final, Semifinal, Final | Universidad de Concepción | Palestino | Universidad de Concepción | 5 de 355 |
 | 2015 | 125 | Fase de grupos, Oitavas de final, Quartas de final, Semifinal, Final | Universidad de Chile | Colo Colo | Universidad de Chile | 0 de 377 |
@@ -66,10 +66,15 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/chi-c
 - 1984: Copa Polla Gol; a RSSSF só traz a tabela dos grupos (jogos e pontos) e o mata-mata
 - 1985: Copa Polla Gol; a RSSSF só traz os grupos (sem jogos) e o mata-mata
 - 1986: Torneo Apertura; a RSSSF só traz as tabelas dos grupos e um jogo da final (a lista de finais dá 0-1, 2-0 e 3-0)
+- 1988: quartas Unión Española x Fernández Vial (1-0 e 0-1): pênaltis 5-3 para a Unión Española (Wikipédia em espanhol)
+- 1989: quartas: Universidad Católica (3-0 e 0-3, pênaltis 4-3) e O'Higgins (0-0 e 0-0, pênaltis 4-3) pela Wikipédia em espanhol
 - 1990: fase de grupos em pontos corridos (os 16 da 1ª divisão) e final
+- 1994: final Colo Colo 1-1 O'Higgins: pênaltis 3-2, como as Wikipédias em espanhol e em inglês e a Don Balón (por historiadecolocolo.com); a RSSSF (chilecuphist) dá 4-2 (CHICOPA-004)
 - 1996: as quartas de final vêm sem título na página (depois das tabelas da 2ª divisão)
 - 1998: sem os clubes da Primera B, que se recusaram a jogar
 - 2000: Copa Carranza; os vencedores dos grupos jogam o mata-mata do "Torneo de Apertura"
+- 2009: Colchagua 1-1 Unión La Calera (quarta fase): pênaltis 4-5, como a Wikipédia em espanhol; Ñuñoa x Deportes Santa Cruz (segunda fase): a RSSSF dá 1-1 e 1-1, a Wikipédia 1-1 e 0-1 (fica a RSSSF, sem 3ª fonte)
+- 2012/13: semifinal U. de Chile x Unión Española (0-0 e 0-0): pênaltis 5-4 para a U. de Chile pela Wikipédia em espanhol (a RSSSF não dá o placar)
 - 2013/14: jogos dos grupos pela Wikipédia em espanhol (a RSSSF só traz as tabelas, que conferem com eles); mata-mata pela RSSSF
 - 2014/15: jogos dos grupos pela Wikipédia em espanhol (a RSSSF só traz as tabelas, que conferem com eles); mata-mata pela RSSSF
 - 2015: jogos dos grupos pela Wikipédia em espanhol (a RSSSF só traz as tabelas, que conferem com eles); mata-mata pela RSSSF

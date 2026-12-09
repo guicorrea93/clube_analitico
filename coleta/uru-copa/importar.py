@@ -64,7 +64,13 @@ EDICOES = [
     EdicaoCopa("2024", 2024, 2024, "Copa AUF Uruguay 2024", [("uru2024", _inicio("uru2024"), None)],
                obs="32 clubes: 16 profissionais, 6 amadores da AUF e 10 do interior (OFI); sem prorrogação"),
     EdicaoCopa("2025", 2025, 2025, "Copa AUF Uruguay 2025", [("uru2025", _inicio("uru2025"), None)],
-               obs="32 clubes: 16 profissionais, 6 amadores da AUF e 10 do interior (OFI); sem prorrogação"),
+               # URUCOPA-001 (09/12/2026): dois placares da RSSSF corrigidos pela AUF (historico-temporadas/36/12), que
+               # concorda com a Wikipédia em espanhol
+               trocas=[(r"^(Huracán\s+)0-3( Nacional)\s*$", r"\g<1>1-2\2"),
+                       (r"^(Defensor Sporting\s+)1-0( Central Español)\s*$", r"\g<1>2-0\2")],
+               obs="32 clubes: 16 profissionais, 6 amadores da AUF e 10 do interior (OFI); sem prorrogação; Huracán 1-2 "
+                   "Nacional (1ª fase) e Defensor Sporting 2-0 Central Español (quartas) pela AUF e pela Wikipédia em "
+                   "espanhol (a RSSSF dá 0-3 e 1-0)"),
 ]
 
 COMPETICAO = {

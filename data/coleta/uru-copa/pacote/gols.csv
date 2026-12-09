@@ -488,9 +488,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0009,Plaza Colonia,Juan Pablo Hernández De León,90,,normal,RSSSF
 2025-0010,Universitario de Salto,Octavio Valentín Pintos Suárez,67,,normal,RSSSF
 2025-0010,Universitario de Salto,Pablo Daniel Sotelo Balderrín,83,,normal,RSSSF
-2025-0011,Nacional,Osinachi Christian Ebere,14,,normal,RSSSF
-2025-0011,Nacional,Exequiel Mereles De La Quintana,67,,normal,RSSSF
-2025-0011,Nacional,Nicolás Horacio López Rodríguez,77,,normal,RSSSF
 2025-0012,Bella Vista,Andy Joel Díaz Paredes,53,,penalti,RSSSF
 2025-0013,San Carlos (OFI),Yhojan Gary Díaz Sequeira,27,,normal,RSSSF
 2025-0013,Tacuarembó,Jhonatan Alexis Piegas Núñez,24,,normal,RSSSF
@@ -532,6 +529,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0026,Racing de Montevideo,Felipe Cairús Arabeity,84,,normal,RSSSF
 2025-0026,Universitario de Salto,George Edzon Dos Santos Umpiérrez,40,,normal,RSSSF
 2025-0027,Plaza Colonia,Hebert Alexander Vergara Larrosa,88,,normal,RSSSF
+2025-0028,Defensor Sporting,Diego Fernando Abreu Firenze,37,,normal,RSSSF
+2025-0028,Defensor Sporting,Alexander Nicolás Machado Ayçaguer,69,,normal,RSSSF
 2025-0029,Peñarol,Douglas Matías Arezo Martínez,48,,normal,RSSSF
 2025-0029,Peñarol,Maximiliano Joaquín Silvera Cabo,61,,normal,RSSSF
 2025-0030,Plaza Colonia,Esteban Santiago Da Silva Tabárez,3,,normal,RSSSF

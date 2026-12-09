@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 38497 (38141 com placar); **gols:** 107681; **gols com autor:** 24354 (23%); **cartões:** 42381.
 - **Clubes:** 205; **artilheiros:** 23 edições com artilheiro (25 linhas, com empates).
 - **Classificação final:** 114 edições; **tabelas publicadas guardadas para conferência:** 2910 linhas.
-- **No banco:** sim; **último commit do pacote:** c2307357.
+- **No banco:** sim; **último commit do pacote:** ea329d18.
 - **Observação da competição:** 2ª divisão argentina de 1899 a 2025, com o nome de cada época: Segunda División (1899-1910), Intermedia (1911-1926), Primera División B (1927-1932), Segunda División (1933-1948), Primera B (1949-1985), Nacional B (1986/87-1995/96), Primera B Nacional (1996/97-2018/19) e Primera Nacional (2019/20 em diante). Uma edição por título (lista de campeões da RSSSF): ligas rivais em 1912-1914, 1919-1926 e 1934; dois campeonatos em 1976; duas zonas em 2014. Times reservas campeões ou participantes entram como clube à parte ("<clube> (reservas)"). A AFA conta a história da Primera Nacional desde 1986/87; a Primera B antiga seguiu como Primera B Metropolitana (hoje a 3ª divisão).
 
 ## 2. Edições, fontes e regras

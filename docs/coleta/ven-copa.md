@@ -33,7 +33,7 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/ven-c
 | 1968 | 3 | Fase de grupos, Final | Unión Deportiva Canarias | Lara FC | Canarias | 0 de 7 |
 | 1969 | 1 | Fase de grupos, Final | Deportivo Galicia | Unión Deportiva Canarias | Deportivo Galicia | 3 de 3 |
 | 1970 | 2 | Fase de grupos, Final | Deportivo Galicia | Deportivo Italia | Deportivo Italia (DIVERGE) | 0 de 4 |
-| 1971 | 0 | Fase de grupos, Fase final (pontos corridos) | Estudiantes de Mérida | Anzoátegui FC (1967) | Estudiantes de Mérida | 0 de 0 |
+| 1971 | 0 | Fase de grupos, Fase final (pontos corridos) | Estudiantes de Mérida | Unión Deportiva Canarias | Estudiantes de Mérida | 0 de 0 |
 | 1972 | 0 | Fase de grupos | Deportivo Portugués | Estudiantes de Mérida | Deportivo Portugués | 0 de 0 |
 | 1973 | 2 | Fase de grupos, Final | Portuguesa FC | Estudiantes de Mérida | Portuguesa | 0 de 9 |
 | 1975 | 0 | Fase de grupos | Estudiantes de Mérida | Deportivo Táchira | Estudiantes de Mérida | 0 de 0 |
@@ -94,7 +94,7 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/ven-c
 - 1967: Copa Cuatricentenario; triangular final em pontos corridos
 - 1968: a RSSSF chama de 1968/69 (final e dois desempates em janeiro de 1969, decidida no último)
 - 1970: campeão Deportivo Galicia pelos jogos da final da RSSSF (2-0 e 1-1, de jornais de Caracas) e pela lista de campeões da RSSSF; a Wikipédia em espanhol dá o Deportivo Italia com os mesmos placares (decisão C3 do Guilherme, 24/11/2026: fica o Galicia)
-- 1971: a RSSSF só traz a tabela (pontos corridos); campeão e vice da Wikipédia
+- 1971: a RSSSF só traz as tabelas; campeão da Wikipédia e vice UD Canarias, 2º do cuadrangular final na tabela da RSSSF e na lista de campeões dela (as Wikipédias dão o Anzoátegui FC; D-57 c, 04/12/2026)
 - 1972: Copa Valencia; a RSSSF só traz a tabela (pontos corridos); campeão e vice da Wikipédia
 - 1975: a RSSSF só traz a tabela (pontos corridos); campeão e vice da Wikipédia
 - 1983: Copa Bicentenario; a RSSSF só traz a tabela (pontos corridos); campeão e vice da Wikipédia

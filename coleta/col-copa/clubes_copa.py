@@ -23,7 +23,7 @@ CLUBES_COPA: dict[str, tuple[str, str]] = {
     "Academia FC": ("Bogotá", "Bogotá D.C."), "Atlético de la Sabana": ("Sincelejo", "Sucre"),
     "Atlético FC de Cali": ("Cali", VALLE), "Bajo Cauca FC": ("Caucasia", "Antioquia"),
     "Barranquilla FC": ("Barranquilla", "Atlántico"), "Boca Juniors de Cali (refundado)": ("Cali", VALLE),
-    "Bogotá FC": ("Bogotá", "Bogotá D.C."), "Córdoba FC": ("Montería", "Córdoba"), "Depor FC": SEM,
+    "Bogotá FC": ("Bogotá", "Bogotá D.C."), "Córdoba FC": ("Montería", "Córdoba"),
     # COL2-004 (08/12/2026): cidade da ficha da Wikipédia es (clubes que mudaram de sede). Expreso Rojo: Cartagena (2003-2004),
     # Sincelejo, Fusagasugá, Zipaquirá, Soacha, Facatativá e Girardot, refundado como Tigres FC em 2016; Real Cundinamarca:
     # Soacha (2023), Bogotá (2024-2025), Mosquera (2026); Real Santander: Floridablanca e Bucaramanga, San Andrés (2019),
@@ -39,7 +39,7 @@ REGRAS_COPA: list[tuple[str, str]] = [
     (r"academia( fc)?", "Academia FC"), (r"atl(etico)? de la sabana", "Atlético de la Sabana"),
     (r"atletico( fc| f c| cali| de cali)?", "Atlético FC de Cali"), (r"bajo cauca fc", "Bajo Cauca FC"),
     (r"barranquilla( fc| f c)?", "Barranquilla FC"), (r"boca juniors( de cali)?", "Boca Juniors de Cali (refundado)"),
-    (r"bogota( fc| f c)?", "Bogotá FC"), (r"cordoba fc", "Córdoba FC"), (r"depor( fc| f c)?", "Depor FC"),
+    (r"bogota( fc| f c)?", "Bogotá FC"), (r"cordoba fc", "Córdoba FC"), (r"depor( fc| f c| aguablanca)?", "Atlético FC de Cali"),   # D-65 d (COLCOPA-003): o Depor FC é o Atlético FC
     (r"dep(ortes)? palmira", "Deportes Palmira"), (r"expreso( rojo)?", "Expreso Rojo"), (r"girardot fc", "Girardot FC"),
     (r"internacional", "Internacional de Palmira"), (r"juventud( soacha)?", "Juventud Soacha"), (r"once manizales", "Once Manizales"),
     (r"orsomarso( sc)?", "Orsomarso"), (r"pacifico( fc)?", "Pacífico de Buenaventura"), (r"real cundinamarca", "Real Cundinamarca"),

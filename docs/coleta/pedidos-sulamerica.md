@@ -1783,3 +1783,58 @@ clube novo: 9 de Octubre de Manta (Manta, Manabí).
 
 **Para o agente 1:** recarregar as 20 competições da América do Sul (rodadas do mata-mata vazias); na per-1, 1987 e 1988
 têm fases novas e 4 jogos a menos em 1988.
+
+## Correções da revisão de 03/12 — Copas (resto do plano) — 09/12/2026
+
+**Comum (`copa_rsssf.py`), vale para as 7 copas:**
+- Pênaltis escritos na nota ("closed doors, 4-5pen") entram nas colunas de pênaltis.
+- Vencedor nos pênaltis sem o placar ("(Colo Colo on pen)", "[U.E. on pen ?]"): vai para a observação, com o nome do
+  cadastro ("vencedor nos pênaltis: X; a fonte não dá o placar"); antes a nota se perdia (89 jogos na chi-copa, 4
+  na ven-copa e 1 na col-copa).
+- `ordem_fases` na edição: fases na ordem em que foram jogadas, quando diferem da ordem de importância.
+- VENCOPA-003: edição só com tabelas (sem jogos na fonte): a classificação é a das tabelas publicadas, fase mais alta
+  primeiro, com os números somados das fases (D-02); campeão e vice da lista em cima (55 linhas novas na ven-copa).
+
+**Copa Chile (`chi-copa`):**
+- CHICOPA-003: pênaltis pela Wikipédia es: 2012/13 semifinal (5-4 U. de Chile), 1988 quartas (5-3 Unión Española),
+  1989 quartas (4-3 U. Católica; 4-3 O'Higgins), 2009 quarta fase (4-5, Unión La Calera). Os três de 2011 são de fase de
+  pontos (não precisam de desempate). 1975 (Everton x Unión Calera) segue só com o vencedor da nota.
+- CHICOPA-005: 2012/13 com a Primeira fase antes da Fase de grupos.
+- CHICOPA-004: 1994 fica 3-2 (Wikipédias es e en, Don Balón); a RSSSF dá 4-2, anotado.
+- Ñuñoa x Deportes Santa Cruz (2009): RSSSF 1-1 e 1-1, Wikipédia 1-1 e 0-1; fica a RSSSF, anotado (sem 3ª fonte).
+
+**Copa Venezuela (`ven-copa`):**
+- CL4-025: "UCV Aragua" e "UA Aragua" com cadastros próprios (eram juntados ao Universidad Central e ao Aragua FC); 8 jogos.
+- VENCOPA-002 (D-57 c): vice de 1971 UD Canarias, com a nota (as Wikipédias dão o Anzoátegui).
+- VENCOPA-003: ver acima (1959, 1963, 1971, 1972, 1975, 1983, 1993 com a tabela completa).
+
+**Copa Colombia (`col-copa`):**
+- COLCOPA-001: 5 placares pela Wikipédia es e pela ESPN (2014 Tolima 4-2 Medellín, 2015 Medellín 2-1 Envigado, 2016
+  Envigado 0-1 Patriotas, 2017 Alianza 2-2 Millonarios, 2018 Quindío 3-0 Bogotá FC); e 2021 Jaguares 3-0 Barranquilla FC
+  (RSSSF 2-0; o Jaguares passa por 3-2).
+- COLCOPA-002: 2008 Junior x Envigado, pênaltis 5-6 (Envigado passa). 2011 Águilas Doradas x Real Santander já estava
+  como a Wikipédia (as duas datas em 13/07 e os pênaltis 2-4).
+- COLCOPA-003 (D-65 d): Depor FC junto com o Atlético FC de Cali (78 jogos).
+- COLCOPA-004: a volta da final de 2017 já estava em 08/11.
+
+**Copa Ecuador (`ecu-copa`):**
+- ECUCOPA-001: 2018/19, dos dezesseis-avos à final em 2019 (62 datas).
+- ECUCOPA-002: "Liga de Cuenca" = LDU de Cuenca.
+
+**Copa Paraguay (`par-copa`):**
+- PARCOPA-003: "Atlético 3 de Febrero" (2024) = 3 de Febrero (Ciudad del Este); o "3 de Febrero FBC" de 2021 é outro
+  clube (o da Primera B, de Asunción): cadastro novo "3 de Febrero de Asunción".
+
+**Copa Argentina (`arg-copa`):**
+- ARGCOPA-001: 3 placares pela Wikipédia es e pela ESPN (2013/14 San Lorenzo 1-2 Defensa y Justicia; 2018/19 Patronato
+  1-1 Dock Sud, pênaltis 2-1; 2022 Argentinos 0-1 Defensa y Justicia).
+
+**Copa AUF Uruguay (`uru-copa`):**
+- URUCOPA-001: 2025 Huracán 1-2 Nacional e Defensor Sporting 2-0 Central Español pela AUF (3ª fonte:
+  auf.org.uy/historico-temporadas/36/12), que concorda com a Wikipédia es (a RSSSF dá 0-3 e 1-0).
+
+**Abertos:** CHICOPA-002 e VENCOPA-001 (datas da Wikipédia es nas edições modernas: as páginas ainda não estão baixadas;
+786 jogos sem data na ven-copa e 1.467 na chi-copa, a maioria de edições antigas sem data na fonte).
+
+**Para o agente 1:** recarregar chi-copa, ven-copa, col-copa, ecu-copa, par-copa, arg-copa e uru-copa; clubes novos "UCV Aragua",
+"UA Aragua" e "3 de Febrero de Asunción"; "Depor FC" sai (vira Atlético FC de Cali) e "Liga de Cuenca" vira LDU de Cuenca.

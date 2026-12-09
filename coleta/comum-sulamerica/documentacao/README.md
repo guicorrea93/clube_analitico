@@ -6,18 +6,18 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 | Competição | Edições | Sem jogos | Jogos | Gols c/ autor | Cartões | Clubes | Edições ok / div. | No banco | Commit | Achados abertos | Ficha |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Campeonato Argentino | 197 (1891–2026 Apertura) | 1 | 43691 | 37015 | 41343 | 173 | 143 / 50 | sim | 92fc5919 | 10 | [arg-1](arg-1.md) |
-| Campeonato Uruguaio | 126 (1900–2025) | 45 | 12456 | 19085 | 9481 | 84 | 59 / 22 | não | 545ad864 | 6 | [uru-1](uru-1.md) |
-| Campeonato Chileno | 109 (1933–2025) | 0 | 22586 | 21278 | 26621 | 53 | 76 / 32 | não | b9cdb42f | 13 | [chi-1](chi-1.md) |
-| Campeonato Colombiano | 101 (1948–2025 Finalización) | 6 | 23536 | 22905 | 40533 | 42 | 51 / 41 | não | b9cdb42f | 14 | [col-1](col-1.md) |
-| Campeonato Paraguaio | 134 (1906–2026 Apertura) | 76 | 7823 | 15853 | 14271 | 50 | 45 / 5 | não | 545ad864 | 5 | [par-1](par-1.md) |
-| Campeonato Peruano | 109 (1912–2025) | 18 | 17314 | 23573 | 21067 | 167 | 52 / 38 | não | e71b7f4e | 9 | [per-1](per-1.md) |
-| Campeonato Equatoriano | 68 (1957–2025) | 0 | 14175 | 9900 | 15883 | 63 | 47 / 21 | não | e71b7f4e | 6 | [ecu-1](ecu-1.md) |
-| Campeonato Boliviano | 94 (1950–2025) | 22 | 8563 | 21225 | 5255 | 77 | 42 / 10 | sim | 92fc5919 | 12 | [bol-1](bol-1.md) |
-| Campeonato Venezuelano | 106 (1921–2025) | 25 | 13580 | 6816 | 6748 | 108 | 47 / 24 | não | 92fc5919 | 10 | [ven-1](ven-1.md) |
-| Segunda Divisão Argentina | 142 (1899–2025) | 28 | 38497 | 24354 | 42381 | 205 | 41 / 65 | sim | c2307357 | 15 | [arg-2](arg-2.md) |
-| Segunda Divisão Colombiana | 38 (1991–2025-II) | 2 | 8260 | 614 | 0 | 89 | 18 / 17 | não | c2307357 | 4 | [col-2](col-2.md) |
-| Segunda Divisão Uruguaia | 119 (1903–2025) | 67 | 6108 | 7607 | 0 | 69 | 39 / 13 | não | c2307357 | 5 | [uru-2](uru-2.md) |
+| Campeonato Argentino | 197 (1891–2026 Apertura) | 1 | 43691 | 37015 | 41343 | 173 | 143 / 50 | sim | ea329d18 | 10 | [arg-1](arg-1.md) |
+| Campeonato Uruguaio | 126 (1900–2025) | 45 | 12456 | 19085 | 9481 | 84 | 59 / 22 | não | ea329d18 | 6 | [uru-1](uru-1.md) |
+| Campeonato Chileno | 109 (1933–2025) | 0 | 22586 | 21278 | 26621 | 53 | 76 / 32 | não | ea329d18 | 13 | [chi-1](chi-1.md) |
+| Campeonato Colombiano | 101 (1948–2025 Finalización) | 6 | 23536 | 22905 | 40533 | 42 | 51 / 41 | não | ea329d18 | 14 | [col-1](col-1.md) |
+| Campeonato Paraguaio | 134 (1906–2026 Apertura) | 76 | 7823 | 15853 | 14271 | 50 | 45 / 5 | não | ea329d18 | 5 | [par-1](par-1.md) |
+| Campeonato Peruano | 109 (1912–2025) | 18 | 17314 | 23573 | 21067 | 167 | 52 / 38 | não | ea329d18 | 9 | [per-1](per-1.md) |
+| Campeonato Equatoriano | 68 (1957–2025) | 0 | 14175 | 9900 | 15883 | 63 | 47 / 21 | não | ea329d18 | 6 | [ecu-1](ecu-1.md) |
+| Campeonato Boliviano | 94 (1950–2025) | 22 | 8563 | 21225 | 5255 | 77 | 42 / 10 | sim | ea329d18 | 12 | [bol-1](bol-1.md) |
+| Campeonato Venezuelano | 106 (1921–2025) | 25 | 13580 | 6816 | 6748 | 108 | 47 / 24 | não | ea329d18 | 10 | [ven-1](ven-1.md) |
+| Segunda Divisão Argentina | 142 (1899–2025) | 28 | 38497 | 24354 | 42381 | 205 | 41 / 65 | sim | ea329d18 | 15 | [arg-2](arg-2.md) |
+| Segunda Divisão Colombiana | 38 (1991–2025-II) | 2 | 8260 | 614 | 0 | 89 | 18 / 17 | não | ea329d18 | 4 | [col-2](col-2.md) |
+| Segunda Divisão Uruguaia | 119 (1903–2025) | 67 | 6108 | 7607 | 0 | 69 | 39 / 13 | não | ea329d18 | 5 | [uru-2](uru-2.md) |
 | Segunda Divisão Equatoriana | 76 (1967 Costa–2026) | 44 | 5403 | 0 | 0 | 88 | 14 / 14 | não | c2307357 | 7 | [ecu-2](ecu-2.md) |
 
 ## Pendências de todas as competições
