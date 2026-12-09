@@ -149,7 +149,7 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 
 ### 1935/36
 
-- Valenciennes 0-1 Marseille e Marseille 2-2 Valenciennes: a Wikipédia fr dá o mando ou o placar ao contrário (2-2 e 1-0). Fica a base; conferir num jornal da época (revisão FR-017)
+- Valenciennes 0-1 Marseille e Marseille 2-2 Valenciennes: a Wikipédia fr dá o mando ou o placar ao contrário (2-2 e 1-0; o pari-et-gagne.com também; as tabelas não decidem). Fica a base; conferir num jornal da época (revisão FR-017)
 - o engsoccerdata traz clubes que não estavam na 1ª divisão nesta temporada (a RSSSF e a Wikipédia têm outros)
 - a base não fecha nesta temporada (0 jogos): montada pelo calendário do ogol (240 jogos), com 0 jogos da base
 - 240 jogos só no ogol, que entram com o placar do ogol: Olympique Marseille 2-0 Olympique Ales (1935-07-01); FC Sete 1-1 Valenciennes FC (1935-07-01); Racing Club de France 2-1 Valenciennes FC (1935-07-01); Olympique Marseille 1-4 Red Star FC (1935-07-01); Olympique Lillois Lille 0-0 Stade Rennes (1935-08-01); FC Sochaux 0-0 SC Fives Lille (1935-08-01) ...
@@ -166,7 +166,7 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 
 ### 1937/38
 
-- Excelsior 4-0 Valenciennes e Valenciennes 1-1 Excelsior: a Wikipédia fr dá 5-0 e 1-0, que fecham com as tabelas das Wikipédias fr e en; conferir num jornal da época antes de mudar (revisão FR-017)
+- Excelsior 4-0 Valenciennes e Valenciennes 1-1 Excelsior (ogol e RSSSF, matriz e tabela): a Wikipédia fr e o pari-et-gagne.com dão 5-0 e 1-0, que fecham com as tabelas das Wikipédias fr e en. Fontes divididas; fica a base; conferir num jornal da época (revisão FR-017)
 - a RSSSF chama de "AMIENS" o clube que o ogol e a Wikipédia dão como Antibes (os resultados são os mesmos)
 - o ogol não tem a data de mais da metade dos jogos (traz 01/07/1937): ficam sem data
 - a tabela da Wikipédia erra gols, vitórias ou empates de alguns clubes; a da RSSSF fecha com os jogos e dá a ordem
@@ -189,7 +189,7 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 
 ### 1945/46
 
-- Bordeaux 0-3 Sète e Sète 2-4 Bordeaux: a Wikipédia fr dá Bordeaux 4-2 e Sète 3-0. Fica a base; conferir num jornal da época (revisão FR-017)
+- Bordeaux 0-3 Sète e Sète 2-4 Bordeaux: a Wikipédia fr e o pari-et-gagne.com dão Bordeaux 4-2 e Sète 3-0 (as tabelas não decidem: os totais são os mesmos). Fica a base; conferir num jornal da época (revisão FR-017)
 - Red Star x Cannes: a base traz 1-1 e o ogol 0-0. A tabela da RSSSF e a da Wikipédia fecham com 0-0, mas a nota da RSSSF diz "possibly Red Star - Cannes 1-1; off. goal averages 63-60 (RS) resp. 52-56 (C)", que é o 1-1 da base. Fica a base
 - placar diferente no ogol — Red Star FC x AS Cannes (1946-05-26): base 1-1, ogol 0-0
 - tabela publicada x jogos (RSSSF) — AS Cannes tabela [34, 12, 10, 12, 51, 55, 34] jogos [34, 12, 10, 12, 52, 56, 34]
@@ -261,7 +261,7 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 
 ### 1950/51
 
-- Toulouse 0-2 Lille e Lille 1-2 Toulouse: a Wikipédia fr e a RSSSF dão Lille 2-0 e Toulouse 2-1. Fica a base (o ogol e o transfermarkt também); conferir num jornal da época (revisão FR-017)
+- Toulouse 0-2 Lille e Lille 1-2 Toulouse: a Wikipédia fr, a RSSSF e o pari-et-gagne.com dão Lille 2-0 e Toulouse 2-1. Fica a base (o ogol e o transfermarkt também); conferir num jornal da época (revisão FR-017)
 - 4 datas corrigidas: o transfermarkt e o ogol concordam contra a base (lista em data/coleta/fra-1/correcoes/datas.csv)
 - placar diferente na matriz da RSSSF — Lille OSC x Toulouse FC (1937): base 1-2, RSSSF 2-0
 - placar diferente na matriz da RSSSF — Toulouse FC (1937) x Lille OSC: base 0-2, RSSSF 2-1

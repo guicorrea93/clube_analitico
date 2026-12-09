@@ -75,8 +75,8 @@ EXPLICACOES: dict[int, list[str]] = {
     1988: ["a RSSSF separa o Samsunspor em duas linhas: os 18 jogos disputados e os 18 dados por 0-3 depois do acidente; os "
            "jogos e a Wikipédia somam os 36"],
     2002: ["İstanbulspor: 1 gol contra a mais na tabela da Wikipédia (o ogol e a matriz concordam)"],
-    2011: ["Trabzonspor x Gaziantepspor (10/02/2012): a matriz e a tabela da Wikipédia dão 4-0; o ogol, o football-data e o "
-           "engsoccerdata, 4-1: fica 4-1"],
+    2011: ["Trabzonspor x Gaziantepspor (10/02/2012): fica 4-0, o placar da súmula da federação e da tabela oficial "
+           "(revisão TUR1-007)"],
     2016: ["Adanaspor x Kasımpaşa (30/01/2017): a matriz e a tabela da Wikipédia dão 3-0; o ogol, o football-data e o "
            "engsoccerdata, 2-0: fica 2-0"],
 }
@@ -95,7 +95,15 @@ CORRECOES: dict[str, tuple] = {
                                                      "1-0, e a tabela da Wikipédia fecha"),
     "196380": ("Samsunspor", "Diyarbakırspor", 1, 0, "o ogol dá 0-1; matriz da Wikipédia, football-data e engsoccerdata dão "
                                                      "1-0, e a tabela da Wikipédia fecha"),
+    # TUR1-007 (Guilherme, 09/12/2026: o resultado oficial)
+    "1900001": ("Trabzonspor", "Gaziantepspor", 4, 0, "4-0 na súmula da federação (tff.org, jogo 1228, macId=99076) e na "
+                                                      "tabela oficial, como a matriz e a tabela da Wikipédia e o transfermarkt; "
+                                                      "o ogol, o football-data e o engsoccerdata dão 4-1, e a lista de gols da "
+                                                      "própria súmula e a da ESPN trazem um gol do Gaziantepspor (Marek Sapara, "
+                                                      "69'), que não entra no placar oficial"),
 }
+# gol da ESPN que fica fora do placar oficial: id do ogol -> {(lado, jogador)}
+GOLS_FORA = {"1900001": {("away", "Marek Sapara")}}   # TUR1-007
 # jogos dados pela federação a partir de uma data, com placar no ogol: (ano, clube) -> (data, motivo)
 DADOS_FORA = {(1988, "Samsunspor"): ("1989-01-01", "o ônibus do Samsunspor sofreu um acidente grave em 20/01/1989 e o "
                                                    "clube não pôde jogar o resto da temporada: os 18 jogos que faltavam "
@@ -875,7 +883,8 @@ def gravar_partidas(a: int, jogos: list[dict], tab, _) -> tuple[int, int]:
             lances = [l for l in e["lances"] if not ((k_ := (l["tipo"], l["minuto"], l["lado"], tuple(l["jogadores"] or ()),
                                                              l["gol"], l["amarelo"], l["vermelho"])) in vistos_l
                                                      or vistos_l.add(k_))]
-            gl = [l for l in lances if l["gol"]]
+            gl = [l for l in lances if l["gol"] and (l["lado"], (l["jogadores"] or [None])[0])
+                  not in GOLS_FORA.get((j.get("ogol") or {}).get("id"), ())]
             if len(gl) > j["gm"] + j["gv"]:   # repetidos com 1 minuto de diferença
                 gl2 = []
                 for l in gl:
@@ -985,8 +994,6 @@ def relatorio(linhas, ocorr, tab, mapa_espn, criterios) -> None:
         "## O que não deu para coletar", "",
         "- **Jogos do grupo de classificação de 1962/63:** nem o ogol nem a Wikipédia têm; entra a tabela.",
         "- **Autores dos gols antes da ESPN:** nenhuma fonte em lote (ficha do ogol, jogo a jogo).",
-        "- **TUR1-007:** 2011/12 Trabzonspor x Gaziantepspor (10/02/2012) fica 4-1 (ogol, football-data, engsoccerdata); a "
-        "matriz e a tabela da Wikipédia e o transfermarkt dão 4-0: falta a súmula da federação.",
     ]
     RELATORIO.parent.mkdir(parents=True, exist_ok=True)
     RELATORIO.write_text("\n".join(out) + "\n", encoding="utf-8")

@@ -765,6 +765,18 @@ def liga_ogol(t: str, W: dict, jogos: list[dict], ocorr: list[str]) -> dict:
 
 
 # ------------------------------------------------------------------ artilheiros
+# SUI1-006: a lista da RSSSF (zwittops) erra por 1 gol nestas temporadas; as listas das Wikipédias alemã ("Liste der
+# Fussball-Torschützenkönige (Schweiz)") e francesa ("Meilleurs buteurs du championnat de Suisse de football") concordam
+# entre si. Temporada -> (gols, clube ou None, nome ou None). Em 2018/19 e 2022/23 a francesa confirma a RSSSF (24 e 21)
+WIKI_ART = "Wikipédias de e fr (listas de artilheiros)"
+CORRIGE_ARTILHEIRO = {
+    "1936/37": (23, None, None), "1939/40": (22, None, None), "1941/42": (23, None, None), "1943/44": (23, None, None),
+    "1944/45": (26, None, None), "1946/47": (19, None, None), "1953/54": (29, None, None),
+    "1955/56": (33, None, "Branislav Vukosavljević"), "1956/57": (29, None, None), "1958/59": (24, None, None),
+    "1959/60": (25, None, None), "1977/78": (21, "FC Lausanne-Sport", None), "1981/82": (23, None, None),
+}
+
+
 def artilheiros(ocorr) -> list[dict]:
     """zwittops.html, seção "Palmares", sobrenome antes do nome: "  1933/34\tKielholz Leopold\t\t40  Servette FC"; empate
     na linha seguinte, sem a temporada. Nos últimos anos o nome vem nas duas ordens: ARTILHEIROS_NOME corrige."""
@@ -790,8 +802,17 @@ def artilheiros(ocorr) -> list[dict]:
         c = clubes.esd(m.group(4))
         if c is None:
             ocorr[t].append(f"artilheiro sem clube no cadastro, na lista da RSSSF: {nome} ({m.group(4)})")
-        res.append({"temporada": t, "jogador": nome, "clube": clubes.exibicao(c) if c else None, "gols": int(m.group(3)),
-                    "fonte": "RSSSF (tablesz/zwittops.html)"})
+        gols, fonte = int(m.group(3)), "RSSSF (tablesz/zwittops.html)"
+        if t in CORRIGE_ARTILHEIRO:   # SUI1-006
+            g2, clube2, nome2 = CORRIGE_ARTILHEIRO[t]
+            muda = [f"{gols} gols"] + ([m.group(4).strip()] if clube2 else [])
+            gols, fonte = g2, f"{WIKI_ART}; a RSSSF dá {', '.join(muda)}"
+            if clube2:
+                c = clubes.esd(clube2)
+            nome = nome2 or nome
+            ocorr[t].append(f"artilheiro {nome}: {gols} gols pelas {WIKI_ART} (a RSSSF dá {', '.join(muda)}) (revisão SUI1-006)")
+        res.append({"temporada": t, "jogador": nome, "clube": clubes.exibicao(c) if c else None, "gols": gols,
+                    "fonte": fonte})
     return res
 
 

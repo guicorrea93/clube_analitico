@@ -15,7 +15,7 @@ Regras de trabalho, ordem das pendências e como fazer uma liga nova: `coleta/co
 | Campeonato Holandês | 138 (1888/89–2025/26) | 21878 | 23019 | 24431 | 93 | 191 / 3 | 0 | [ned-1](ned-1.md) |
 | Campeonato Escocês | 129 (1890/91–2025/26) | 33076 | 14565 | 19812 | 46 | 197 / 60 | 0 | [sco-1](sco-1.md) |
 | Campeonato Belga | 123 (1895/96–2025/26) | 28712 | 12031 | 18167 | 81 | 185 / 83 | 0 | [bel-1](bel-1.md) |
-| Campeonato Turco | 97 (1924 (Şampiyonası)–2025/26) | 20971 | 13891 | 23395 | 168 | 128 / 29 | 0 | [tur-1](tur-1.md) |
+| Campeonato Turco | 97 (1924 (Şampiyonası)–2025/26) | 20971 | 13890 | 23395 | 168 | 129 / 28 | 0 | [tur-1](tur-1.md) |
 | Campeonato da Alemanha Oriental | 44 (1948–1990/91) | 8067 | 0 | 0 | 52 | 66 / 18 | 0 | [gdr-1](gdr-1.md) |
 | Campeonato Grego | 90 (1927/28–2025/26) | 18689 | 8900 | 20025 | 69 | 164 / 31 | 0 | [gre-1](gre-1.md) |
 | Campeonato Tcheco | 33 (1993/94–2025/26) | 8234 | 7121 | 0 | 35 | 75 / 1 | 0 | [cze-1](cze-1.md) |
@@ -48,7 +48,7 @@ Nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 - **fra-1:** Autores dos gols e cartões antes de 2001/02: jogo a jogo (ficha do ogol).
 - **fra-1:** Datas dos 356 jogos dos anos 1930 que nenhuma fonte tem.
 - **fra-1:** Revisão FR-009: 99 jogos (1948/49-1998/99) em que o transfermarkt e o ogol diferem da base por 1 ou 2 dias; só os 41 de 3 dias ou mais foram corrigidos. Os outros só com o jornal (L'Équipe na Gallica), jogo a jogo.
-- **fra-1:** Revisão FR-017: 4 pares de jogos em que a Wikipédia fr dá outro mando ou placar (1935/36, 1937/38, 1945/46, 1950/51); fica a base, que fecha com as tabelas (anotado em EXPLICACOES). Só o jornal da época decidiria.
+- **fra-1:** Revisão FR-017: 4 pares de jogos em que a Wikipédia fr e o pari-et-gagne.com dão outro mando ou placar (1935/36, 1937/38, 1945/46, 1950/51); fontes divididas (em 1937/38 o ogol e a RSSSF ficam com a base); fica a base (anotado em EXPLICACOES). Só o jornal da época decidiria.
 - **fra-1:** Revisão FR-005: a vitória do Marseille sobre o Bordeaux em 27/10/1946 (0-0 no tribunal) vem das tabelas das Wikipédias e fecha com elas; só o L'Équipe de 28/10/1946 decidiria.
 - **fra-1:** Árbitro: os arquivos do football-data da França não trazem (revisão FR-022); seria jogo a jogo pelo transfermarkt.
 - **por-1:** Autores dos gols: RSSSF (1999/00-2005/06, onde a soma fecha), ficha do ogol (2001/02, que a RSSSF não traz, e os jogos em que a ESPN falta ou não fecha) e ESPN (2006/07+). Antes de 1999/00, nenhuma fonte em lote. Sem autor ficam 103 jogos de 2001/02 e 27 de 2010/11 (a ficha do ogol também não fecha).

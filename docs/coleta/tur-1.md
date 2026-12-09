@@ -4,7 +4,7 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 
 **Edições:** 97: a liga nacional, de 1959 a 2025/26, e os campeonatos anteriores (Şampiyonası, Millî Küme e Federasyon Kupası), que entram como edições não oficiais, salvo as Federasyon Kupası (D-09).
 
-**Total:** 20971 jogos, 54296 gols, 13891 gols com autor (ESPN), 23395 cartões, 168 clubes.
+**Total:** 20971 jogos, 54295 gols, 13890 gols com autor (ESPN), 23395 cartões, 168 clubes.
 
 **Fontes:**
 - ogol (zerozero): base dos jogos, com data e rodada; o clube pelo código do ogol (os nomes do calendário não são confiáveis nas temporadas antigas); calendários em `data/cache/ogol-tur-1/` para os escudos;
@@ -101,7 +101,7 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 | 2008/09 | ogol + engsoccerdata + football-data + ESPN + Wikipédia | 18 | 306 | 787 | 772 | 1 / 0 | Beşiktaş | — |
 | 2009/10 | ogol + engsoccerdata + football-data + ESPN + Wikipédia | 18 | 306 | 764 | 651 | 1 / 0 | Bursaspor | — |
 | 2010/11 | ogol + engsoccerdata + football-data + ESPN + Wikipédia | 18 | 306 | 838 | 825 | 1 / 0 | Fenerbahçe | — |
-| 2011/12 | ogol + engsoccerdata + football-data + ESPN + Wikipédia | 18 | 330 | 860 | 56 | 2 / 1 | Galatasaray | — |
+| 2011/12 | ogol + engsoccerdata + football-data + ESPN + Wikipédia | 18 | 330 | 859 | 55 | 3 / 0 | Galatasaray | — |
 | 2012/13 | ogol + engsoccerdata + football-data + ESPN + Wikipédia | 18 | 306 | 817 | 15 | 1 / 0 | Galatasaray | — |
 | 2013/14 | ogol + engsoccerdata + football-data + ESPN + Wikipédia | 18 | 306 | 809 | 1 | 1 / 0 | Fenerbahçe | — |
 | 2014/15 | ogol + engsoccerdata + football-data + ESPN + Wikipédia | 18 | 306 | 873 | 187 | 1 / 0 | Galatasaray | — |
@@ -683,7 +683,8 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 
 ### 2011/12
 
-- Trabzonspor x Gaziantepspor (10/02/2012): a matriz e a tabela da Wikipédia dão 4-0; o ogol, o football-data e o engsoccerdata, 4-1: fica 4-1
+- Trabzonspor x Gaziantepspor (10/02/2012): fica 4-0, o placar da súmula da federação e da tabela oficial (revisão TUR1-007)
+- Trabzonspor x Gaziantepspor (2012-02-10): placar corrigido para 4-0 (4-0 na súmula da federação (tff.org, jogo 1228, macId=99076) e na tabela oficial, como a matriz e a tabela da Wikipédia e o transfermarkt; o ogol, o football-data e o engsoccerdata dão 4-1, e a lista de gols da própria súmula e a da ESPN trazem um gol do Gaziantepspor (Marek Sapara, 69'), que não entra no placar oficial)
 - placar diferente na matriz da Wikipédia — Ankaragücü x Karabükspor: ogol 2-1; Wikipédia 1-5, 2-1; engsoccerdata 2-1; football-data 2-1
 - placar diferente na matriz da Wikipédia — Ankaragücü x Orduspor: ogol 0-2; Wikipédia 0-2, 0-3; engsoccerdata 0-2; football-data 0-2
 - placar diferente na matriz da Wikipédia — Ankaragücü x Samsunspor: ogol 0-3; Wikipédia 0-3, 1-0; engsoccerdata 0-3; football-data 0-3
@@ -699,7 +700,9 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 - placar diferente na matriz da Wikipédia — Karabükspor x Ankaragücü: ogol 3-2; Wikipédia 3-1, 3-2; engsoccerdata 3-2; football-data 3-2
 - placar diferente na matriz da Wikipédia — Karabükspor x Orduspor: ogol 1-2; Wikipédia 1-2, 2-4; engsoccerdata 1-2; football-data 1-2
 - placar diferente na matriz da Wikipédia — Karabükspor x Samsunspor: ogol 2-1; Wikipédia 1-1, 2-1; engsoccerdata 2-1; football-data 2-1
-- ... e mais 11 pares com placar diferente na matriz da Wikipédia
+- ... e mais 10 pares com placar diferente na matriz da Wikipédia
+- placar diferente no engsoccerdata — Trabzonspor x Gaziantepspor (2012-02-10): ogol 4-0, engsoccerdata 4-1
+- placar diferente no football-data — Trabzonspor x Gaziantepspor (2012-02-10): ogol 4-0, football-data 4-1
 - placar diferente na ESPN — Eskişehirspor x Beşiktaş (2011-09-10): ogol 2-1, ESPN 1-1
 - placar diferente na ESPN — Samsunspor x Gençlerbirliği (2011-09-10): ogol 3-2, ESPN 3-0
 - placar diferente na ESPN — Ankaragücü x Mersin İdmanyurdu (2011-09-10): ogol 1-2, ESPN 0-0
@@ -717,8 +720,7 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 - placar diferente na ESPN — Fenerbahçe x Manisaspor (2011-09-20): ogol 1-1, ESPN 1-0
 - placar diferente na ESPN — İstanbul Başakşehir x Orduspor (2011-09-20): ogol 1-1, ESPN 0-1
 - placar diferente na ESPN — İstanbul Başakşehir x Karabükspor (2012-02-09): ogol 2-2, ESPN 1-2
-- tabela publicada (Wikipédia) x jogos — Trabzonspor tabela [34, 15, 11, 8, 60, 39, 56] jogos [34, 15, 11, 8, 60, 40, 56]
-- tabela publicada (Wikipédia) x jogos — Gaziantepspor tabela [34, 13, 9, 12, 39, 33, 48] jogos [34, 13, 9, 12, 40, 33, 48]
+- placar diferente na ESPN — Trabzonspor x Gaziantepspor (2012-02-10): ogol 4-0, ESPN 4-1
 
 ### 2012/13
 
@@ -823,4 +825,3 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 
 - **Jogos do grupo de classificação de 1962/63:** nem o ogol nem a Wikipédia têm; entra a tabela.
 - **Autores dos gols antes da ESPN:** nenhuma fonte em lote (ficha do ogol, jogo a jogo).
-- **TUR1-007:** 2011/12 Trabzonspor x Gaziantepspor (10/02/2012) fica 4-1 (ogol, football-data, engsoccerdata); a matriz e a tabela da Wikipédia e o transfermarkt dão 4-0: falta a súmula da federação.

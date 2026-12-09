@@ -2071,3 +2071,23 @@ Para o agente 1 (banco e painel) e o agente de revisão. Plano: `docs/revisao/pl
 7. **Onde a revisão deve olhar primeiro:** a regra de grafia de jogador (falsos pares como Pepe e Pepê); os autores
    vindos do transfermarkt (por-1: 146 gols); as datas novas do ita-1 antigo; o mando de 1921/22 CCI no ita-1.
 8. **Próxima tarefa:** com o ok do Guilherme, commit e push; depois a Hungria (escopo antes).
+
+## Complemento — pendências da revisão com fontes novas — 09/12/2026
+
+Para o agente 1 e o agente de revisão. Dos 10 ids que ficaram em "O que não deu" no recado de 08/12:
+
+1. **Corrigidos:**
+   - **TUR1-007:** Trabzonspor 4-0 Gaziantepspor (10/02/2012), pela súmula da federação (tff.org, macId=99076) e pela
+     tabela oficial (decisão do Guilherme, 09/12: o resultado oficial). A lista de gols da súmula e a da ESPN trazem um gol
+     do Sapara (69'), que fica só na observação; os 4 gols do Trabzonspor ficam com autor;
+   - **POL1-006:** 1934 Wilimowski 34, 1950 Anioła 21, 1981/82 Kapica 15 (bloco da temporada na RSSSF, polhist, e
+     Wikipédia pl, contra a lista poltops); 1932 (16) estava certo;
+   - **SUI1-006:** 13 temporadas pelas listas das Wikipédias de e fr, que concordam entre si; 1977/78 Künzli pelo
+     Lausanne-Sport; "Branislav Vukosavljević"; 2018/19 e 2022/23 ficam (a fr confirma a RSSSF).
+2. **Conferidos, sem mudança (o pacote estava certo):** NOR1-006 (rsssf.no: 1982 dividido, 2012 14 cada, 2014 25),
+   CZE1-004 (eurofotbal.cz: 29 e 18).
+3. **Fonte nova, sem mudança:** FR-017: o pari-et-gagne.com dá os placares da Wikipédia fr; em 1937/38 o ogol e a RSSSF
+   (matriz e tabela) dão os da base: fontes divididas, só o jornal decide.
+4. **Seguem abertos:** SUI1-004 e PT-010 (a RSSSF não tem as páginas; o worldfootball.net passou a cobrar; os arquivos de
+   jornal recusaram a conexão), FR-009 (sem fonte de datas jogo a jogo), PT-020 (volume: milhares de fichas).
+5. **Pedido ao banco:** recarregar tur-1, sui-1 e pol-1 (fra-1 só mudou texto). Teste de carga: as 4 "-> OK".

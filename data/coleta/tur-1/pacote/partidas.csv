@@ -15345,7 +15345,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0224,2011/12,Fase regular,,25,2012-02-06,20:00,Karabükspor,Samsunspor,2,1,,,,Yenisehir Stadium,,,ogol + football-data + ESPN,ogol:1899991|espn:337021,,,
 2011-0225,2011/12,Fase regular,,24,2012-02-09,16:00,İstanbul Başakşehir,Karabükspor,2,2,,,,Ataturk Olympic Stadium,,,ogol + football-data + ESPN,ogol:1899987|espn:338663,,,
 2011-0226,2011/12,Fase regular,,26,2012-02-09,18:00,Sivasspor,Beşiktaş,1,1,,,,Sivas 4 Eylul Stadium,,,ogol + football-data + ESPN,ogol:1900004|espn:337503,,,
-2011-0227,2011/12,Fase regular,,26,2012-02-10,20:00,Trabzonspor,Gaziantepspor,4,1,,,,H. Avni Aker Stadium,,,ogol + football-data + ESPN,ogol:1900001|espn:337502,,,
+2011-0227,2011/12,Fase regular,,26,2012-02-10,20:00,Trabzonspor,Gaziantepspor,4,0,,,,H. Avni Aker Stadium,,,ogol + football-data + ESPN,ogol:1900001|espn:337502,,"placar corrigido: 4-0 na súmula da federação (tff.org, jogo 1228, macId=99076) e na tabela oficial, como a matriz e a tabela da Wikipédia e o transfermarkt; o ogol, o football-data e o engsoccerdata dão 4-1, e a lista de gols da própria súmula e a da ESPN trazem um gol do Gaziantepspor (Marek Sapara, 69'), que não entra no placar oficial",
 2011-0228,2011/12,Fase regular,,26,2012-02-11,19:00,Galatasaray,Kayserispor,1,0,,,,Turk Telekom Arena,,,ogol + football-data + ESPN,ogol:1899997|espn:337501,,,
 2011-0229,2011/12,Fase regular,,26,2012-02-11,16:00,Gençlerbirliği,Mersin İdmanyurdu,1,2,,,,19 Mayis Stadium,,,ogol + football-data + ESPN,ogol:1899998|espn:337500,,,
 2011-0230,2011/12,Fase regular,,26,2012-02-12,19:00,Karabükspor,Fenerbahçe,2,1,,,,Yenisehir Stadium,,,ogol + football-data + ESPN,ogol:1900003|espn:337507,,,

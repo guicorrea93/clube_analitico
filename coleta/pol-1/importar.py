@@ -666,6 +666,11 @@ def _nome(s: str) -> str:
     return " ".join("-".join(p.capitalize() if p.isupper() and len(p) > 1 else p for p in w.split("-")) for w in s.split())
 
 
+# POL1-006: a lista de artilheiros da RSSSF (poltops) erra por 1 gol; o bloco da temporada na própria RSSSF (polhist) e a
+# página da temporada na Wikipédia polonesa concordam. (temporada, jogador) -> gols
+CORRIGE_ARTILHEIRO = {("1934", "Ernest Wilimowski"): 34, ("1950", "Teodor Anioła"): 21, ("1981/82", "Grzegorz Kapica"): 15}
+
+
 def artilheiros(hist: dict[str, str], ocorr) -> list[dict]:
     """poltops.html: "1922 - Waclaw KUCHAR (Pogon Lwow) - 21", empates em linhas de continuação; o ano depois de 1962 é o
     do fim da temporada. A grafia com acentos vem do bloco da temporada em polhist.html, quando ele traz o nome."""
@@ -699,8 +704,15 @@ def artilheiros(hist: dict[str, str], ocorr) -> list[dict]:
             c = clubes.esd(clube_txt)
             if c is None:
                 ocorr[t].append(f"artilheiro com clube sem cadastro na lista da RSSSF: {nome} ({clube_txt})")
-            res.append({"temporada": t, "jogador": nome, "clube": clubes.exibicao(c) if c else None, "gols": int(g.group(1)),
-                        "fonte": "RSSSF (tablesp/poltops.html" + ("; só a fase final)" if t in ("1946", "1947") else ")")})
+            gols = int(g.group(1))
+            fonte = "RSSSF (tablesp/poltops.html" + ("; só a fase final)" if t in ("1946", "1947") else ")")
+            if (t, nome) in CORRIGE_ARTILHEIRO:   # POL1-006
+                gols = CORRIGE_ARTILHEIRO[(t, nome)]
+                fonte = f"RSSSF (tablesp/polhist.html) e Wikipédia pl (temporada); a lista poltops dá {g.group(1)}"
+                ocorr[t].append(f"artilheiro {nome}: {gols} gols pela RSSSF (polhist) e pela Wikipédia pl; a lista poltops "
+                                f"dá {g.group(1)} (revisão POL1-006)")
+            res.append({"temporada": t, "jogador": nome, "clube": clubes.exibicao(c) if c else None, "gols": gols,
+                        "fonte": fonte})
     return res
 
 
@@ -1310,8 +1322,6 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         "Pogoń sobre a Polonia, 2-0, sem o mando); fica a tabela publicada.",
         "- **Autores dos gols, cartões, estádio e árbitro:** nenhuma fonte em lote cobre a Polônia (sem ESPN; o "
         "football-data não traz cartões da Polônia); só a ficha de cada jogo no ogol. Público só onde o 90minut tem.",
-        "- **Artilheiros de 1932, 1934, 1950 e 1981/82 (POL1-006):** a RSSSF e a Wikipédia polonesa divergem em 1 gol; o "
-        "90minut não tem a lista de artilheiros dessas temporadas (página vazia); fica a RSSSF.",
         "- **Jogos de acesso e rebaixamento contra clubes da 2ª divisão:** ficam de fora.",
     ]
     RELATORIO.parent.mkdir(parents=True, exist_ok=True)

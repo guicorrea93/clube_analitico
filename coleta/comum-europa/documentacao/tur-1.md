@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 97, de 1924 (Şampiyonası) a 2025/26.
-- **Jogos:** 20971; **gols:** 54296; **gols com autor:** 13891 (26%); **cartões:** 23395; **jogos com estatísticas** (chutes, faltas, escanteios): 3057.
+- **Jogos:** 20971; **gols:** 54295; **gols com autor:** 13890 (26%); **cartões:** 23395; **jogos com estatísticas** (chutes, faltas, escanteios): 3057.
 - **Clubes:** 168; **artilheiros:** 83 temporadas com artilheiro (91 linhas, com empates).
 - **Classificação final:** 97 temporadas; **rodada a rodada:** 66 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2181 linhas, de 148 tabelas.
@@ -27,9 +27,9 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF, Wikipédia): 128 tabelas fecham com os jogos e 29 divergem (divergência sempre explicada no relatório).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF, Wikipédia): 129 tabelas fecham com os jogos e 28 divergem (divergência sempre explicada no relatório).
 - Temporadas em que nenhuma tabela publicada fecha: 1959/60, 1960/61, 1965/66, 1977/78, 2002/03, 2016/17, 1924 (Şampiyonası), 1927 (Şampiyonası), 1932 (Şampiyonası), 1933 (Şampiyonası), 1934 (Şampiyonası), 1935 (Şampiyonası), 1938 (Millî Küme), 1939 (Millî Küme), 1940 (Şampiyonası), 1941 (Şampiyonası), 1946 (Şampiyonası), 1956/57 (Federasyon Kupası).
-- Temporadas com alguma tabela divergente: 1959, 1959/60, 1960/61, 1962/63, 1965/66, 1977/78, 1988/89, 2002/03, 2011/12, 2016/17, 1938 (Millî Küme), 1939 (Millî Küme), 1940 (Millî Küme), 1945 (Millî Küme), 1946 (Millî Küme), 1946 (Şampiyonası), 1947 (Millî Küme), 1956/57 (Federasyon Kupası).
+- Temporadas com alguma tabela divergente: 1959, 1959/60, 1960/61, 1962/63, 1965/66, 1977/78, 1988/89, 2002/03, 2016/17, 1938 (Millî Küme), 1939 (Millî Küme), 1940 (Millî Küme), 1945 (Millî Küme), 1946 (Millî Küme), 1946 (Şampiyonası), 1947 (Millî Küme), 1956/57 (Federasyon Kupası).
 - Temporadas com número de jogos diferente do turno e returno completo: 2011/12 (330 de 306).
 
 ## 4. Cobertura de cada campo, por década
@@ -257,6 +257,7 @@ Registradas em `coleta/tur-1/importar.py`; cada uma também aparece no relatóri
 - **196346:** [Trabzonspor, Diyarbakırspor, 3, 0] o ogol dá 2-1; matriz da Wikipédia, football-data e engsoccerdata dão 3-0, e a tabela da Wikipédia fecha
 - **196378:** [Gaziantepspor, Malatyaspor, 1, 0] o ogol dá 0-1; matriz da Wikipédia, football-data e engsoccerdata dão 1-0, e a tabela da Wikipédia fecha
 - **196380:** [Samsunspor, Diyarbakırspor, 1, 0] o ogol dá 0-1; matriz da Wikipédia, football-data e engsoccerdata dão 1-0, e a tabela da Wikipédia fecha
+- **1900001:** [Trabzonspor, Gaziantepspor, 4, 0] 4-0 na súmula da federação (tff.org, jogo 1228, macId=99076) e na tabela oficial, como a matriz e a tabela da Wikipédia e o transfermarkt; o ogol, o football-data e o engsoccerdata dão 4-1, e a lista de gols da própria súmula e a da ESPN trazem um gol do Gaziantepspor (Marek Sapara, 69'), que não entra no placar oficial
 
 ### Gols de artilheiro corrigidos (`GOLS_ARTILHEIRO`)
 
@@ -273,7 +274,7 @@ Registradas em `coleta/tur-1/importar.py`; cada uma também aparece no relatóri
 - **1977/78:** Samsunspor e Mersin İdmanyurdu: 1 gol de diferença nas tabelas (o ogol e a matriz concordam)
 - **1988/89:** a RSSSF separa o Samsunspor em duas linhas: os 18 jogos disputados e os 18 dados por 0-3 depois do acidente; os jogos e a Wikipédia somam os 36
 - **2002/03:** İstanbulspor: 1 gol contra a mais na tabela da Wikipédia (o ogol e a matriz concordam)
-- **2011/12:** Trabzonspor x Gaziantepspor (10/02/2012): a matriz e a tabela da Wikipédia dão 4-0; o ogol, o football-data e o engsoccerdata, 4-1: fica 4-1
+- **2011/12:** Trabzonspor x Gaziantepspor (10/02/2012): fica 4-0, o placar da súmula da federação e da tabela oficial (revisão TUR1-007)
 - **2016/17:** Adanaspor x Kasımpaşa (30/01/2017): a matriz e a tabela da Wikipédia dão 3-0; o ogol, o football-data e o engsoccerdata, 2-0: fica 2-0
 
 ### Jogos dados pela federação (o ogol traz o placar; marcados awd) (`DADOS_FORA`)
@@ -285,7 +286,6 @@ Registradas em `coleta/tur-1/importar.py`; cada uma também aparece no relatóri
 
 - **Jogos do grupo de classificação de 1962/63:** nem o ogol nem a Wikipédia têm; entra a tabela.
 - **Autores dos gols antes da ESPN:** nenhuma fonte em lote (ficha do ogol, jogo a jogo).
-- **TUR1-007:** 2011/12 Trabzonspor x Gaziantepspor (10/02/2012) fica 4-1 (ogol, football-data, engsoccerdata); a matriz e a tabela da Wikipédia e o transfermarkt dão 4-0: falta a súmula da federação.
 
 ## 9. Pendências
 

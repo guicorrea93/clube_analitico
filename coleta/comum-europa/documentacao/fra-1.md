@@ -243,8 +243,8 @@ Registradas em `coleta/fra-1/importar.py`; cada uma também aparece no relatóri
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
-- **1937/38:** Excelsior 4-0 Valenciennes e Valenciennes 1-1 Excelsior: a Wikipédia fr dá 5-0 e 1-0, que fecham com as tabelas das Wikipédias fr e en; conferir num jornal da época antes de mudar (revisão FR-017) / a RSSSF chama de "AMIENS" o clube que o ogol e a Wikipédia dão como Antibes (os resultados são os mesmos) / o ogol não tem a data de mais da metade dos jogos (traz 01/07/1937): ficam sem data / a tabela da Wikipédia erra gols, vitórias ou empates de alguns clubes; a da RSSSF fecha com os jogos e dá a ordem
-- **1945/46:** Bordeaux 0-3 Sète e Sète 2-4 Bordeaux: a Wikipédia fr dá Bordeaux 4-2 e Sète 3-0. Fica a base; conferir num jornal da época (revisão FR-017) / Red Star x Cannes: a base traz 1-1 e o ogol 0-0. A tabela da RSSSF e a da Wikipédia fecham com 0-0, mas a nota da RSSSF diz "possibly Red Star - Cannes 1-1; off. goal averages 63-60 (RS) resp. 52-56 (C)", que é o 1-1 da base. Fica a base
+- **1937/38:** Excelsior 4-0 Valenciennes e Valenciennes 1-1 Excelsior (ogol e RSSSF, matriz e tabela): a Wikipédia fr e o pari-et-gagne.com dão 5-0 e 1-0, que fecham com as tabelas das Wikipédias fr e en. Fontes divididas; fica a base; conferir num jornal da época (revisão FR-017) / a RSSSF chama de "AMIENS" o clube que o ogol e a Wikipédia dão como Antibes (os resultados são os mesmos) / o ogol não tem a data de mais da metade dos jogos (traz 01/07/1937): ficam sem data / a tabela da Wikipédia erra gols, vitórias ou empates de alguns clubes; a da RSSSF fecha com os jogos e dá a ordem
+- **1945/46:** Bordeaux 0-3 Sète e Sète 2-4 Bordeaux: a Wikipédia fr e o pari-et-gagne.com dão Bordeaux 4-2 e Sète 3-0 (as tabelas não decidem: os totais são os mesmos). Fica a base; conferir num jornal da época (revisão FR-017) / Red Star x Cannes: a base traz 1-1 e o ogol 0-0. A tabela da RSSSF e a da Wikipédia fecham com 0-0, mas a nota da RSSSF diz "possibly Red Star - Cannes 1-1; off. goal averages 63-60 (RS) resp. 52-56 (C)", que é o 1-1 da base. Fica a base
 - **1946/47:** a tabela da RSSSF dá ao CO Roubaix-Tourcoing 11 derrotas (os números não somam 38 jogos; são 9)
 - **1951/52:** a tabela da RSSSF conta Marseille x Racing (0-0, vitória do Racing no tribunal) como empate; a da Wikipédia conta a vitória e fecha com os jogos
 - **1953/54:** a tabela da Wikipédia erra gols, vitórias ou empates de alguns clubes; a da RSSSF fecha com os jogos e dá a ordem
@@ -260,8 +260,8 @@ Registradas em `coleta/fra-1/importar.py`; cada uma também aparece no relatóri
 - **1992/93:** o título foi tirado do Marseille (suborno no jogo com o Valenciennes) e ninguém foi declarado campeão / Valenciennes x Marseille (20/05/1993, o jogo do caso VA-OM): 0-1 em campo; declarado perdido para os dois, com 0-0 (Wikipédia fr; revisão FR-006) / a tabela da Wikipédia en conta esse jogo como empate e desconta 1 ponto de cada um; a da RSSSF dá ao Valenciennes 57 gols sofridos (os jogos, 56)
 - **2008/09:** Le Havre: a RSSSF dá 1 ponto a menos; as Wikipédias fr e en dão 26 pontos, sem punição nem nota. Fica sem punição (revisão FR-010)
 - **1958/59:** Sochaux 4-3 Rennes (24/05/1959): a base, o ogol, o transfermarkt e a Wikipédia fr (grade e tabela) dão 4-3; só a RSSSF e a tabela da Wikipédia en dão 2-1. Fica o 4-3 (revisão FR-008)
-- **1935/36:** Valenciennes 0-1 Marseille e Marseille 2-2 Valenciennes: a Wikipédia fr dá o mando ou o placar ao contrário (2-2 e 1-0). Fica a base; conferir num jornal da época (revisão FR-017)
-- **1950/51:** Toulouse 0-2 Lille e Lille 1-2 Toulouse: a Wikipédia fr e a RSSSF dão Lille 2-0 e Toulouse 2-1. Fica a base (o ogol e o transfermarkt também); conferir num jornal da época (revisão FR-017)
+- **1935/36:** Valenciennes 0-1 Marseille e Marseille 2-2 Valenciennes: a Wikipédia fr dá o mando ou o placar ao contrário (2-2 e 1-0; o pari-et-gagne.com também; as tabelas não decidem). Fica a base; conferir num jornal da época (revisão FR-017)
+- **1950/51:** Toulouse 0-2 Lille e Lille 1-2 Toulouse: a Wikipédia fr, a RSSSF e o pari-et-gagne.com dão Lille 2-0 e Toulouse 2-1. Fica a base (o ogol e o transfermarkt também); conferir num jornal da época (revisão FR-017)
 
 ## 8. O que não deu para coletar
 
@@ -280,7 +280,7 @@ Registradas em `coleta/fra-1/importar.py`; cada uma também aparece no relatóri
 - Autores dos gols e cartões antes de 2001/02: jogo a jogo (ficha do ogol).
 - Datas dos 356 jogos dos anos 1930 que nenhuma fonte tem.
 - Revisão FR-009: 99 jogos (1948/49-1998/99) em que o transfermarkt e o ogol diferem da base por 1 ou 2 dias; só os 41 de 3 dias ou mais foram corrigidos. Os outros só com o jornal (L'Équipe na Gallica), jogo a jogo.
-- Revisão FR-017: 4 pares de jogos em que a Wikipédia fr dá outro mando ou placar (1935/36, 1937/38, 1945/46, 1950/51); fica a base, que fecha com as tabelas (anotado em EXPLICACOES). Só o jornal da época decidiria.
+- Revisão FR-017: 4 pares de jogos em que a Wikipédia fr e o pari-et-gagne.com dão outro mando ou placar (1935/36, 1937/38, 1945/46, 1950/51); fontes divididas (em 1937/38 o ogol e a RSSSF ficam com a base); fica a base (anotado em EXPLICACOES). Só o jornal da época decidiria.
 - Revisão FR-005: a vitória do Marseille sobre o Bordeaux em 27/10/1946 (0-0 no tribunal) vem das tabelas das Wikipédias e fecha com elas; só o L'Équipe de 28/10/1946 decidiria.
 - Árbitro: os arquivos do football-data da França não trazem (revisão FR-022); seria jogo a jogo pelo transfermarkt.
 

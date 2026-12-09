@@ -324,7 +324,6 @@ Registradas em `coleta/pol-1/importar.py`; cada uma também aparece no relatóri
 - **Datas de 1921 a 1926, 1946 e 1947 e rodadas até 1962** (só a matriz de resultados, fora as fichas da Wikipédia e a final de 1952); de 1927 a 1962 as datas vêm do 90minut, menos os jogos que ele não tem ou com outro placar.
 - **Os jogos do grupo final de 1926:** nenhuma fonte traz (a Wikipédia polonesa só cita a vitória decisiva do Pogoń sobre a Polonia, 2-0, sem o mando); fica a tabela publicada.
 - **Autores dos gols, cartões, estádio e árbitro:** nenhuma fonte em lote cobre a Polônia (sem ESPN; o football-data não traz cartões da Polônia); só a ficha de cada jogo no ogol. Público só onde o 90minut tem.
-- **Artilheiros de 1932, 1934, 1950 e 1981/82 (POL1-006):** a RSSSF e a Wikipédia polonesa divergem em 1 gol; o 90minut não tem a lista de artilheiros dessas temporadas (página vazia); fica a RSSSF.
 - **Jogos de acesso e rebaixamento contra clubes da 2ª divisão:** ficam de fora.
 
 ## 9. Pendências

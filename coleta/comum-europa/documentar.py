@@ -69,8 +69,9 @@ LIMITES: dict[str, list[str]] = {
         "Datas dos 356 jogos dos anos 1930 que nenhuma fonte tem.",
         "Revisão FR-009: 99 jogos (1948/49-1998/99) em que o transfermarkt e o ogol diferem da base por 1 ou 2 dias; só os 41 de "
         "3 dias ou mais foram corrigidos. Os outros só com o jornal (L'Équipe na Gallica), jogo a jogo.",
-        "Revisão FR-017: 4 pares de jogos em que a Wikipédia fr dá outro mando ou placar (1935/36, 1937/38, 1945/46, 1950/51); "
-        "fica a base, que fecha com as tabelas (anotado em EXPLICACOES). Só o jornal da época decidiria.",
+        "Revisão FR-017: 4 pares de jogos em que a Wikipédia fr e o pari-et-gagne.com dão outro mando ou placar (1935/36, "
+        "1937/38, 1945/46, 1950/51); fontes divididas (em 1937/38 o ogol e a RSSSF ficam com a base); fica a base (anotado em "
+        "EXPLICACOES). Só o jornal da época decidiria.",
         "Revisão FR-005: a vitória do Marseille sobre o Bordeaux em 27/10/1946 (0-0 no tribunal) vem das tabelas das Wikipédias "
         "e fecha com elas; só o L'Équipe de 28/10/1946 decidiria.",
         "Árbitro: os arquivos do football-data da França não trazem (revisão FR-022); seria jogo a jogo pelo transfermarkt.",

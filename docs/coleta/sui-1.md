@@ -588,6 +588,7 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - placar diferente na matriz da Wikipédia — Luzern x Young Fellows Juventus: ogol 2-5; Wikipédia 2-4
 - placar diferente na matriz da Wikipédia — Servette x FC Bern: ogol 2-2; Wikipédia 3-1
 - placar diferente na matriz da Wikipédia — Young Fellows Juventus x Luzern: ogol 4-2; Wikipédia 5-2
+- artilheiro Alessandro Frigerio: 23 gols pelas Wikipédias de e fr (listas de artilheiros) (a RSSSF dá 22 gols) (revisão SUI1-006)
 
 ### 1937/38
 
@@ -609,6 +610,7 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - placar diferente na matriz da Wikipédia — Luzern x St. Gallen: ogol 5-0; Wikipédia 5-2
 - placar diferente na matriz da Wikipédia — Lugano x Young Boys: ogol 4-1; Wikipédia 5-1
 - placar diferente na matriz da Wikipédia — Young Fellows Juventus x Young Boys: ogol 0-1; Wikipédia 1-1
+- artilheiro Georges Aeby: 22 gols pelas Wikipédias de e fr (listas de artilheiros) (a RSSSF dá 23 gols) (revisão SUI1-006)
 
 ### 1940/41
 
@@ -624,6 +626,7 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - placar diferente na matriz da Wikipédia — Young Fellows Juventus x La Chaux-de-Fonds: ogol 2-3; Wikipédia 4-1
 - placar diferente na matriz da Wikipédia — Zürich x Grasshopper: ogol 2-2; Wikipédia 0-8
 - placar diferente na matriz da Wikipédia — Zürich x Young Fellows Juventus: ogol 1-4; Wikipédia 4-1
+- artilheiro Alessandro Frigerio: 23 gols pelas Wikipédias de e fr (listas de artilheiros) (a RSSSF dá 25 gols) (revisão SUI1-006)
 
 ### 1942/43
 
@@ -644,10 +647,12 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - placar diferente na matriz da Wikipédia — Luzern x Biel-Bienne: ogol 0-3; Wikipédia 3-0
 - placar diferente na matriz da Wikipédia — Servette x Luzern: ogol 2-0; Wikipédia 2-1
 - placar diferente na matriz da Wikipédia — Young Fellows Juventus x La Chaux-de-Fonds: ogol 1-1; Wikipédia 2-1
+- artilheiro Erich Andres: 23 gols pelas Wikipédias de e fr (listas de artilheiros) (a RSSSF dá 24 gols) (revisão SUI1-006)
 
 ### 1944/45
 
 - placar diferente na matriz da Wikipédia — Young Fellows Juventus x Lausanne-Sport: ogol 2-1; Wikipédia 1-0
+- artilheiro Hans-Peter Friedländer: 26 gols pelas Wikipédias de e fr (listas de artilheiros) (a RSSSF dá 25 gols) (revisão SUI1-006)
 
 ### 1945/46
 
@@ -656,7 +661,7 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 
 ### 1946/47
 
-- sem ocorrências
+- artilheiro Lauro Amadò: 19 gols pelas Wikipédias de e fr (listas de artilheiros) (a RSSSF dá 18 gols) (revisão SUI1-006)
 
 ### 1947/48
 
@@ -708,6 +713,7 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - placar diferente na matriz da Wikipédia — Young Boys x Servette: ogol 0-0; Wikipédia 2-2
 - placar diferente na matriz da Wikipédia — Young Boys x Zürich: ogol 2-2; Wikipédia 5-0
 - placar diferente na matriz da Wikipédia — Zürich x Young Boys: ogol 0-5; Wikipédia 2-2
+- artilheiro Josef Hügi II: 29 gols pelas Wikipédias de e fr (listas de artilheiros) (a RSSSF dá 30 gols) (revisão SUI1-006)
 
 ### 1954/55
 
@@ -719,7 +725,7 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 
 ### 1955/56
 
-- sem ocorrências
+- artilheiro Branislav Vukosavljević: 33 gols pelas Wikipédias de e fr (listas de artilheiros) (a RSSSF dá 32 gols) (revisão SUI1-006)
 
 ### 1956/57
 
@@ -727,6 +733,7 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - placar diferente na matriz da Wikipédia — Bellinzona x Schaffhausen: ogol 2-1; Wikipédia 2-0
 - placar diferente na matriz da Wikipédia — Young Fellows Juventus x Zürich: ogol 0-2, 2-1; Wikipédia 0-2
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (media) difere em 2 posições (ex.: ['Young Fellows Juventus', 'Zürich'])
+- artilheiro Adrien Kauer: 29 gols pelas Wikipédias de e fr (listas de artilheiros) (a RSSSF dá 30 gols) (revisão SUI1-006)
 
 ### 1957/58
 
@@ -735,7 +742,7 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 
 ### 1958/59
 
-- sem ocorrências
+- artilheiro Eugen Meier: 24 gols pelas Wikipédias de e fr (listas de artilheiros) (a RSSSF dá 23 gols) (revisão SUI1-006)
 
 ### 1959/60
 
@@ -744,6 +751,7 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - placar diferente na matriz da Wikipédia — Servette x Lugano: ogol 2-0; Wikipédia 4-2
 - placar diferente na matriz da Wikipédia — Young Boys x Biel-Bienne: ogol 3-1; Wikipédia 3-2
 - placar diferente na matriz da Wikipédia — Young Boys x Chiasso: ogol 3-2; Wikipédia 3-1
+- artilheiro Willy Schneider: 25 gols pelas Wikipédias de e fr (listas de artilheiros) (a RSSSF dá 26 gols) (revisão SUI1-006)
 
 ### 1960/61
 
@@ -841,7 +849,7 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 
 ### 1977/78
 
-- sem ocorrências
+- artilheiro Fritz Künzli: 21 gols pelas Wikipédias de e fr (listas de artilheiros) (a RSSSF dá 20 gols, FC Zürich) (revisão SUI1-006)
 
 ### 1978/79
 
@@ -868,6 +876,7 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 ### 1981/82
 
 - placar diferente na matriz da Wikipédia — Nordstern Basel x Bellinzona: ogol 1-1; Wikipédia 1-2
+- artilheiro Claudio Sulser: 23 gols pelas Wikipédias de e fr (listas de artilheiros) (a RSSSF dá 22 gols) (revisão SUI1-006)
 
 ### 1982/83
 

@@ -184,11 +184,13 @@ GRUPOS_1932 = 1932   # 1932/33: grupos A e B (10 clubes cada) e final entre os p
 WIKI_ERRA = "a tabela da Wikipédia erra gols, vitórias ou empates de alguns clubes; a da RSSSF fecha com os jogos e dá a ordem"
 RSSSF_ERRA = "a tabela da RSSSF tem erro de digitação em um clube (gols ou V-E-D que não somam); a da Wikipédia fecha com os jogos"
 EXPLICACOES: dict[int, list[str]] = {
-    1937: ["Excelsior 4-0 Valenciennes e Valenciennes 1-1 Excelsior: a Wikipédia fr dá 5-0 e 1-0, que fecham com as tabelas das "
-           "Wikipédias fr e en; conferir num jornal da época antes de mudar (revisão FR-017)",
+    1937: ["Excelsior 4-0 Valenciennes e Valenciennes 1-1 Excelsior (ogol e RSSSF, matriz e tabela): a Wikipédia fr e o "
+           "pari-et-gagne.com dão 5-0 e 1-0, que fecham com as tabelas das Wikipédias fr e en. Fontes divididas; fica a base; "
+           "conferir num jornal da época (revisão FR-017)",
            "a RSSSF chama de \"AMIENS\" o clube que o ogol e a Wikipédia dão como Antibes (os resultados são os mesmos)",
            "o ogol não tem a data de mais da metade dos jogos (traz 01/07/1937): ficam sem data", WIKI_ERRA],
-    1945: ["Bordeaux 0-3 Sète e Sète 2-4 Bordeaux: a Wikipédia fr dá Bordeaux 4-2 e Sète 3-0. Fica a base; conferir num jornal "
+    1945: ["Bordeaux 0-3 Sète e Sète 2-4 Bordeaux: a Wikipédia fr e o pari-et-gagne.com dão Bordeaux 4-2 e Sète 3-0 (as tabelas "
+           "não decidem: os totais são os mesmos). Fica a base; conferir num jornal "
            "da época (revisão FR-017)",
            "Red Star x Cannes: a base traz 1-1 e o ogol 0-0. A tabela da RSSSF e a da Wikipédia fecham com 0-0, mas a nota da "
            "RSSSF diz \"possibly Red Star - Cannes 1-1; off. goal averages 63-60 (RS) resp. 52-56 (C)\", que é o 1-1 da base. "
@@ -214,8 +216,8 @@ EXPLICACOES: dict[int, list[str]] = {
     1958: ["Sochaux 4-3 Rennes (24/05/1959): a base, o ogol, o transfermarkt e a Wikipédia fr (grade e tabela) dão 4-3; só a "
            "RSSSF e a tabela da Wikipédia en dão 2-1. Fica o 4-3 (revisão FR-008)"],
     1935: ["Valenciennes 0-1 Marseille e Marseille 2-2 Valenciennes: a Wikipédia fr dá o mando ou o placar ao contrário (2-2 e "
-           "1-0). Fica a base; conferir num jornal da época (revisão FR-017)"],
-    1950: ["Toulouse 0-2 Lille e Lille 1-2 Toulouse: a Wikipédia fr e a RSSSF dão Lille 2-0 e Toulouse 2-1. Fica a base (o ogol e "
+           "1-0; o pari-et-gagne.com também; as tabelas não decidem). Fica a base; conferir num jornal da época (revisão FR-017)"],
+    1950: ["Toulouse 0-2 Lille e Lille 1-2 Toulouse: a Wikipédia fr, a RSSSF e o pari-et-gagne.com dão Lille 2-0 e Toulouse 2-1. Fica a base (o ogol e "
            "o transfermarkt também); conferir num jornal da época (revisão FR-017)"],
 }
 

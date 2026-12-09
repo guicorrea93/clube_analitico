@@ -230,6 +230,7 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - os jogos da matriz não fecham com as tabelas publicadas, que concordam entre si, em 1 clubes: a classificação final fica com os números publicados (observação na linha)
 - 90minut: "22 Strzelec Siedlce" casado com Strzelec Siedlce pelos jogos (22 placares iguais)
 - 90minut: 127 de 132 jogos casados (data, hora e público); 127 datas do 90minut
+- artilheiro Ernest Wilimowski: 34 gols pela RSSSF (polhist) e pela Wikipédia pl; a lista poltops dá 33 (revisão POL1-006)
 
 ### 1935
 
@@ -307,6 +308,7 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - 90minut: "Związkowiec Poznań" casado com Warta Poznań pelos jogos (12 placares iguais)
 - 90minut: "ŁKS-Włókniarz Łódź" casado com ŁKS Łódź pelos jogos (12 placares iguais)
 - 90minut: 130 de 132 jogos casados (data, hora e público); 130 datas do 90minut
+- artilheiro Teodor Anioła: 21 gols pela RSSSF (polhist) e pela Wikipédia pl; a lista poltops dá 20 (revisão POL1-006)
 
 ### 1951
 
@@ -502,6 +504,7 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 4 posições (ex.: ['Widzew Łódź', 'Śląsk Wrocław'])
 - 90minut: 240 de 240 jogos casados (data, hora e público); 70 datas do 90minut
+- artilheiro Grzegorz Kapica: 15 gols pela RSSSF (polhist) e pela Wikipédia pl; a lista poltops dá 16 (revisão POL1-006)
 
 ### 1982/83
 
@@ -862,5 +865,4 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - **Datas de 1921 a 1926, 1946 e 1947 e rodadas até 1962** (só a matriz de resultados, fora as fichas da Wikipédia e a final de 1952); de 1927 a 1962 as datas vêm do 90minut, menos os jogos que ele não tem ou com outro placar.
 - **Os jogos do grupo final de 1926:** nenhuma fonte traz (a Wikipédia polonesa só cita a vitória decisiva do Pogoń sobre a Polonia, 2-0, sem o mando); fica a tabela publicada.
 - **Autores dos gols, cartões, estádio e árbitro:** nenhuma fonte em lote cobre a Polônia (sem ESPN; o football-data não traz cartões da Polônia); só a ficha de cada jogo no ogol. Público só onde o 90minut tem.
-- **Artilheiros de 1932, 1934, 1950 e 1981/82 (POL1-006):** a RSSSF e a Wikipédia polonesa divergem em 1 gol; o 90minut não tem a lista de artilheiros dessas temporadas (página vazia); fica a RSSSF.
 - **Jogos de acesso e rebaixamento contra clubes da 2ª divisão:** ficam de fora.
