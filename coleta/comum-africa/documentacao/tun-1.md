@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 109, de 1907 a 2025/26; 56 sem jogos.
-- **Jogos:** 8092 (8079 com placar); **gols:** 17062; **gols com autor:** 771 (5%); **cartões:** 0.
+- **Jogos:** 8092 (8079 com placar); **gols:** 17062; **gols com autor:** 780 (5%); **cartões:** 0.
 - **Clubes:** 74; **artilheiros:** 71 edições com artilheiro (82 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 1118 linhas.
-- **No banco:** sim; **último commit do pacote:** 786998de.
+- **No banco:** ainda não; **último commit do pacote:** 786998de.
 - **Observação da competição:** 1ª divisão tunisiana (hoje Ligue Professionnelle 1) de 1907 a 2025/26, com a era colonial (campeonato da USFSA até 1920/21 e da Liga da Tunísia de 1921/22 a 1954/55), que a contagem oficial inclui. Sem as temporadas sem competição; 1951/52 (abandonado) entra sem campeão. Pontos 3-2-1 até 1985/86, 4-2-1 de 1986/87 a 1991/92, 2-1-0 de 1992/93 a 1994/95 e 3-1-0 desde 1995/96.
 
 ## 2. Edições, fontes e regras
@@ -59,10 +59,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1900s | 2 | 4 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1900s | 2 | 4 | 50% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1910s | 5 | 2 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1920s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 1930s | 9 | 5 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1930s | 9 | 5 | 80% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 7 | 4 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 10 | 5 | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 10 | 182 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
@@ -529,6 +529,11 @@ ano_inicio da temporada.
 - Autores dos gols quase só em 2004/05 e 2010/11 (a RSSSF da Tunísia quase não traz) e nenhum cartão. Fonte que resolveria: o ogol jogo a jogo (2005/06 em diante).
 - Identidade a conferir: Railway Sports de Sfax (colonial) = Sfax Railways Sports; US Ferryville = USM Bourguiba; Olympique Tunis = US Musulmane Olympique; "ES" de 1949/50 lido como Espérance de Tunis.
 - 1909/10: a Wikipédia dá um título ao Racing Club de Tunis; a RSSSF diz que não houve campeonato (ficou de fora).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tun-1.md`):
+
+- TUN1-001 (media) C datas (ano errado) — 2001/02, 2007/08, 2010/11, 2011/12, 2012/13, 2018/19, 2019/20, 2020/21, 2022/23, 2024/25: transfermarkt: 2010/11 106 de 182 jogos só com o ano diferente, 2020/21 132 de 156, 2024/25 118 de 210; nas temporadas sem o defeito as datas batem (2005/06 181 de 182, 2015/16 238 de 240) | SUGESTÃO: acerto de ano pelo 
+- TUN1-002 (baixa) C jogos (cobertura: fonte nova) — 1955/56, 1956/57, 1962/63, 1981/82, 1983/84, 1984/85, 1985/86, 1986/87: A Wikipédia fr de cada temporada tem a tabela de confrontos completa (1.306 placares; cita kawarji.com e a RSSSF); onde o pacote tem jogos, a mesma tabela bate (1987/88 a 1995/96: 1.635 de 1.638 iguais) | SUGESTÃO: impor
 
 ## 10. Arquivos e comandos
 

@@ -67,3 +67,11 @@ EXPLICACOES: dict[str, list[str]] = {
     "2025/26": ["dois placares da lista da RSSSF corrigidos pelo ogol (as tabelas da RSSSF e da Wikipédia só fecham com "
                 "eles)"],
 }
+
+# vice pela regra de desempate da federação, não pela ordem da tabela da RSSSF (ALG1-001, ALG1-002)
+EXPLICACOES.setdefault("1999/00", []).append(
+    "MO Constantine e MC Oran terminaram com 38 pontos; o 2º é do MO Constantine pelo confronto direto (MC Oran 0-2 MO "
+    "Constantine e 0-0), como as Wikipédias en e fr. A tabela da RSSSF põe o MC Oran em 2º.")
+EXPLICACOES.setdefault("2019/20", []).append(
+    "A classificação é pela média de pontos por jogo, como a federação fechou a temporada parada pela Covid-19 (os clubes "
+    "têm de 20 a 22 jogos): MC Alger 2º (1,76) e ES Sétif 3º (1,68), como a Wikipédia en.")

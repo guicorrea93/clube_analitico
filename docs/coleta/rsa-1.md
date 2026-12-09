@@ -35,18 +35,18 @@ Gerado por `python coleta/rsa-1/importar.py`. Pacote em `data/coleta/rsa-1/pacot
 | 1989 | 18 | 0 (0) | 0 | 0 | 0 / 0 | Kaizer Chiefs | sem jogos (só a tabela final) |
 | 1990 | 17 | 0 (0) | 0 | 0 | 0 / 0 | Mamelodi Sundowns | sem jogos (só a tabela final) |
 | 1991 | 24 | 0 (0) | 0 | 0 | 0 / 0 | Kaizer Chiefs | sem jogos (só a tabela final) |
-| 1992 | 22 | 202 (202) | 487 | 2 | 0 / 0 | Kaizer Chiefs | jogos incompletos (só os resultados que a página traz) |
-| 1993 | 20 | 173 (173) | 377 | 2 | 0 / 0 | Mamelodi Sundowns | jogos incompletos (só os resultados que a página traz) |
+| 1992 | 22 | 202 (202) | 487 | 0 | 0 / 0 | Kaizer Chiefs | jogos incompletos (só os resultados que a página traz) |
+| 1993 | 20 | 173 (173) | 377 | 0 | 0 / 0 | Mamelodi Sundowns | jogos incompletos (só os resultados que a página traz) |
 | 1994 | 18 | 0 (0) | 0 | 0 | 0 / 0 | Orlando Pirates | sem jogos (só a tabela final) |
 | 1995 | 17 | 0 (0) | 0 | 0 | 0 / 0 | Cape Town Spurs | sem jogos (só a tabela final) |
 | 1996/97 | 18 | 226 (226) | 490 | 0 | 0 / 0 | Manning Rangers | jogos incompletos (só os resultados que a página traz) |
 | 1997/98 | 18 | 306 (306) | 736 | 0 | 1 / 0 | Mamelodi Sundowns | pontos corridos |
 | 1998/99 | 18 | 306 (306) | 782 | 0 | 1 / 0 | Mamelodi Sundowns | pontos corridos |
 | 1999/00 | 18 | 306 (306) | 822 | 0 | 0 / 1 | Mamelodi Sundowns | pontos corridos |
-| 2000/01 | 18 | 309 (309) | 725 | 1 | 1 / 0 | Orlando Pirates | pontos corridos |
+| 2000/01 | 18 | 309 (309) | 725 | 0 | 1 / 0 | Orlando Pirates | pontos corridos |
 | 2001/02 | 18 | 306 (306) | 754 | 0 | 1 / 0 | Santos (África do Sul) | pontos corridos |
-| 2002/03 | 16 | 240 (240) | 581 | 469 | 1 / 0 | Orlando Pirates | pontos corridos |
-| 2003/04 | 16 | 240 (240) | 566 | 448 | 1 / 0 | Kaizer Chiefs | pontos corridos |
+| 2002/03 | 16 | 240 (240) | 581 | 460 | 1 / 0 | Orlando Pirates | pontos corridos |
+| 2003/04 | 16 | 240 (240) | 566 | 437 | 1 / 0 | Kaizer Chiefs | pontos corridos |
 | 2004/05 | 16 | 240 (240) | 574 | 483 | 1 / 0 | Kaizer Chiefs | pontos corridos |
 | 2005/06 | 16 | 243 (243) | 549 | 547 | 1 / 0 | Mamelodi Sundowns | pontos corridos |
 | 2006/07 | 16 | 243 (243) | 524 | 510 | 1 / 0 | Mamelodi Sundowns | pontos corridos |
@@ -239,7 +239,6 @@ Gerado por `python coleta/rsa-1/importar.py`. Pacote em `data/coleta/rsa-1/pacot
 ### 2006/07
 
 - ogol: 239 jogos casados (edição 1459 do ogol, 239 jogos)
-- data diferente no ogol — Wits University x Bloemfontein Celtic: RSSSF 2006-10-25, ogol 2006-11-03; fica a da RSSSF
 - abandonado/suspenso, sem valer — Maritzburg United SuperSport United (2006-09-16): abandoned at half-time
 - abandonado/suspenso, sem valer — Wits University Bloemfontein Celtic (2006-10-20): abandoned at 2-1 at 57'
 - abandonado/suspenso, sem valer — Orlando Pirates Black Leopards (2007-01-17): abandoned at 0-0 in 1st
@@ -248,14 +247,12 @@ Gerado por `python coleta/rsa-1/importar.py`. Pacote em `data/coleta/rsa-1/pacot
 
 - o Benoni Premier United mudou de nome para Thanda Royal Zulu no meio da temporada: é um clube só
 - ogol: 240 jogos casados (edição 1657 do ogol, 240 jogos)
-- data diferente no ogol — Thanda Royal Zulu x Mamelodi Sundowns: RSSSF 2007-09-23, ogol 2007-09-30; fica a da RSSSF
 - placar diferente no ogol — AmaZulu x Black Leopards (2008-03-01): RSSSF 2-0, ogol 3-0; fica o da RSSSF
 - abandonado/suspenso, sem valer — Mamelodi Sundowns Jomo Cosmos (2007-11-23): abandoned due to hail
 
 ### 2008/09
 
 - ogol: 239 jogos casados (edição 4371 do ogol, 240 jogos)
-- data diferente no ogol — Thanda Royal Zulu x AmaZulu: RSSSF 2009-01-31, ogol 2009-02-04; fica a da RSSSF
 - placar diferente no ogol — Moroka Swallows x Platinum Stars (2009-03-15): RSSSF 1-2, ogol 0-0; fica o da RSSSF
 - abandonado/suspenso, sem valer — Platinum Stars Santos (África do Sul) (2008-11-05): abandoned at 0-0 in 25' due
 - abandonado/suspenso, sem valer — Platinum Stars Golden Arrows (2009-01-31): abandoned in 13' due
@@ -305,7 +302,7 @@ Gerado por `python coleta/rsa-1/importar.py`. Pacote em `data/coleta/rsa-1/pacot
 
 ### 2017/18
 
-- ogol: 239 jogos casados (edição 112598 do ogol, 240 jogos)
+- ogol: 240 jogos casados (edição 112598 do ogol, 240 jogos)
 - data diferente no ogol — SuperSport United x Mamelodi Sundowns: RSSSF 2017-08-29, ogol 2017-08-19; fica a da RSSSF
 - data diferente no ogol — Polokwane City x Baroka: RSSSF 2017-08-29, ogol 2017-08-19; fica a da RSSSF
 - data diferente no ogol — AmaZulu x Free State Stars: RSSSF 2017-08-29, ogol 2017-08-19; fica a da RSSSF
@@ -324,7 +321,7 @@ Gerado por `python coleta/rsa-1/importar.py`. Pacote em `data/coleta/rsa-1/pacot
 
 ### 2019/20
 
-- ogol: 186 jogos casados (edição 135804 do ogol, 240 jogos)
+- ogol: 240 jogos casados (edição 135804 do ogol, 240 jogos)
 
 ### 2020/21
 

@@ -166,7 +166,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0078,ES Zarzis,Charles M’baye,25,,normal,RSSSF
 2004-05-0079,Olympique Béja,Hamdi Ouerhani,12,,normal,RSSSF
 2004-05-0080,Espérance de Tunis,Hamdi Harbaoui,54,,normal,RSSSF
-2004-05-0080,Espérance de Tunis,Kamel Zaïem 90+pen,,,normal,RSSSF
+2004-05-0080,Espérance de Tunis,Kamel Zaïem,90,,penalti,RSSSF
 2004-05-0080,US Monastir,Jerry Adriano,49,,normal,RSSSF
 2004-05-0081,CA Bizertin,Faouzi Khelifa,5,,penalti,RSSSF
 2004-05-0081,CA Bizertin,Neji Bacha,44,,normal,RSSSF
@@ -182,12 +182,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0084,Club Africain,Achraf Khalfaoui,43,,normal,RSSSF
 2004-05-0086,US Monastir,Z. Khélifa,90,,normal,RSSSF
 2004-05-0086,CA Bizertin,Anis Azek,83,,normal,RSSSF
-2004-05-0087,AS Marsa,Youssef Mouehbi 90+,,,normal,RSSSF
+2004-05-0087,AS Marsa,Youssef Mouehbi,90,,normal,RSSSF
 2004-05-0088,EOG Kram,Zadi,85,,normal,RSSSF
 2004-05-0088,Étoile du Sahel,Zoubeir Beya,34,,normal,RSSSF
 2004-05-0089,CS Sfaxien,Wissem Abdi,26,,penalti,RSSSF
 2004-05-0089,CS Sfaxien,Haïkel Guemamdia,43,,normal,RSSSF
-2004-05-0090,Espérance de Tunis,Ali Zitouni 45+,,,normal,RSSSF
+2004-05-0090,Espérance de Tunis,Ali Zitouni,45,,normal,RSSSF
 2004-05-0091,Club Africain,Mohamed Selliti,10,,penalti,RSSSF
 2004-05-0091,Club Africain,Mohamed Selliti,54,,normal,RSSSF
 2004-05-0091,CS Hammam-Lif,Sylla,84,,normal,RSSSF
@@ -261,7 +261,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0127,CA Bizertin,Zied Laaroussi,1,,normal,RSSSF
 2004-05-0132,CS Hammam-Lif,Anis Ben Chouikha,83,,normal,RSSSF
 2004-05-0132,Étoile du Sahel,Zoubeir Baya,80,,penalti,RSSSF
-2004-05-0132,Étoile du Sahel,90+ pen,,,normal,RSSSF
+2004-05-0132,Étoile du Sahel,Zoubeir Baya,90,,penalti,RSSSF
 2004-05-0133,Espérance de Tunis,Marcos Dos Santos,45,,normal,RSSSF
 2004-05-0133,Espérance de Tunis,Marcos Dos Santos,58,,normal,RSSSF
 2004-05-0133,Espérance de Tunis,Moïn Chaâbani,56,,normal,RSSSF
@@ -298,7 +298,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0144,EGS Gafsa,El Achkam Lachkham,42,,normal,RSSSF
 2004-05-0145,Club Africain,Khaled Mouelhi,21,,penalti,RSSSF
 2004-05-0145,Club Africain,Pape Touré,76,,normal,RSSSF
-2004-05-0145,Club Africain,Maher Ameur 90+,,,normal,RSSSF
+2004-05-0145,Club Africain,Maher Ameur,90,,normal,RSSSF
 2004-05-0147,Espérance de Tunis,Kamel Zaïem,44,,penalti,RSSSF
 2004-05-0147,Espérance de Tunis,Arbi Jabeur,59,,normal,RSSSF
 2004-05-0147,Espérance de Tunis,Marcos Dos Santos,66,,normal,RSSSF
@@ -332,7 +332,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0161,Espérance de Tunis,Hamdi Kasdaoui,45,,normal,RSSSF
 2004-05-0161,Espérance de Tunis,Moïn Chaabani,87,,normal,RSSSF
 2004-05-0162,CS Hammam-Lif,Ali Ben Chouikha,38,,normal,RSSSF
-2004-05-0162,CS Hammam-Lif,Tahar Sbaï 90+,,,normal,RSSSF
+2004-05-0162,CS Hammam-Lif,Tahar Sbaï,90,,normal,RSSSF
 2004-05-0164,CA Bizertin,Anis Azek,44,,contra,RSSSF
 2004-05-0164,CA Bizertin,Houssem Béjaoui,49,,normal,RSSSF
 2004-05-0164,CA Bizertin,Bilel Gountassi,56,,normal,RSSSF
@@ -353,7 +353,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0174,CS Sfaxien,Zoubeïr Essafi,5,,normal,RSSSF
 2004-05-0175,Stade Tunisien,Tarek Ziadi,1,,normal,RSSSF
 2004-05-0175,Stade Tunisien,Tarek Ziadi,35,,penalti,RSSSF
-2004-05-0175,Stade Tunisien,Belgacem Touniche 90+,,,normal,RSSSF
+2004-05-0175,Stade Tunisien,Belgacem Touniche,90,,normal,RSSSF
 2004-05-0175,AS Marsa,Abdelkerim Bouguerra,36,,normal,RSSSF
 2004-05-0175,AS Marsa,Youssef Mouihbi,32,,normal,RSSSF
 2004-05-0176,EGS Gafsa,Jihed Zarrouk,50,,penalti,RSSSF
@@ -365,8 +365,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0179,Étoile du Sahel,Aymen Bouchhioua,16,,normal,RSSSF
 2004-05-0180,CS Sfaxien,Papa Malik,6,,normal,RSSSF
 2004-05-0180,CS Sfaxien,Haïkel Guemamedia,29,,normal,RSSSF
-2004-05-0180,CS Sfaxien,Koissy Blaise 45+,,,normal,RSSSF
-2004-05-0180,CS Sfaxien,Zoubeir Essafi 90+,,,normal,RSSSF
+2004-05-0180,CS Sfaxien,Koissy Blaise,45,,normal,RSSSF
+2004-05-0180,CS Sfaxien,Zoubeir Essafi,90,,normal,RSSSF
 2004-05-0181,Espérance de Tunis,Ramzi Ben Younès,8,,normal,RSSSF
 2004-05-0181,Espérance de Tunis,Kamel Zaïem,11,,normal,RSSSF
 2004-05-0181,Espérance de Tunis,Slama Kasdaoui,18,,normal,RSSSF
@@ -406,7 +406,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0005,AS Marsa,Slim Jedaïed,15,,normal,RSSSF
 2010-11-0007,Stade Tunisien,Akram Maâtouk,60,,normal,RSSSF
 2010-11-0007,Stade Tunisien,Aymen Ayari,54,,normal,RSSSF
-2010-11-0007,AS Gabès,Aymen Jouini Mnafeg 90+pen,,,normal,RSSSF
+2010-11-0007,AS Gabès,Aymen Jouini Mnafeg,90,,penalti,RSSSF
 2010-11-0008,Club Africain,Oussama Sallemi,63,,normal,RSSSF
 2010-11-0008,Club Africain,Karim Aouadhi,68,,normal,RSSSF
 2010-11-0010,Étoile du Sahel,Aymen Abdelnour,13,,normal,RSSSF
@@ -419,7 +419,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0016,CS Sfaxien,Kamel Zaïem,80,,penalti,RSSSF
 2010-11-0017,Espérance de Tunis,Michael Eneramo,23,,normal,RSSSF
 2010-11-0018,Étoile du Sahel,Ahmed Akaichi,6,,normal,RSSSF
-2010-11-0019,AS Gabès,Aymen Jouini Mnafeg 90+,,,normal,RSSSF
+2010-11-0019,AS Gabès,Aymen Jouini Mnafeg,90,,normal,RSSSF
 2010-11-0020,JS Kairouan,Slema Kasdaoui,52,,normal,RSSSF
 2010-11-0022,Club Africain,Youssef Mouihbi,22,,penalti,RSSSF
 2010-11-0022,Club Africain,Oussama Sallemi,53,,normal,RSSSF
@@ -471,14 +471,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0053,Olympique Béja,Nabil Missaoui,87,,normal,RSSSF
 2010-11-0053,Olympique Béja,Hamdi Abdi,38,,normal,RSSSF
 2010-11-0053,Club Africain,Zouheir Dhaouadi,60,,normal,RSSSF
-2010-11-0053,Club Africain,Anis Matar Bacha 90+,,,contra,RSSSF
+2010-11-0053,Club Africain,Anis Matar Bacha,90,,contra,RSSSF
 2010-11-0054,Étoile du Sahel,Danilo Petrolli Bueno,17,,penalti,RSSSF
 2010-11-0054,Étoile du Sahel,Ahmed Akaichi,23,,normal,RSSSF
 2010-11-0054,Étoile du Sahel,Aymen Abdelnour,49,,normal,RSSSF
 2010-11-0055,Espérance de Tunis,Mohamed Bachtobji,17,,normal,RSSSF
 2010-11-0055,Espérance de Tunis,Walid Hicheri,53,,normal,RSSSF
 2010-11-0055,Espérance de Tunis,Guy Roger Toindouba,65,,normal,RSSSF
-2010-11-0055,Espérance de Tunis,Oussema Darragi 90+,,,normal,RSSSF
+2010-11-0055,Espérance de Tunis,Oussema Darragi,90,,normal,RSSSF
 2010-11-0056,CS Sfaxien,Chadi Hammami,17,,normal,RSSSF
 2010-11-0056,Stade Tunisien,Marouane Tej,66,,normal,RSSSF
 2010-11-0057,CS Hammam-Lif,Eric Asamoah Fripong,57,,normal,RSSSF
@@ -524,17 +524,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0074,Olympique Béja,Nabil Missaoui,52,,normal,RSSSF
 2010-11-0074,EGS Gafsa,Mohamed Laâbidi,45,,normal,RSSSF
 2010-11-0074,EGS Gafsa,Mohamed Laâbidi,80,,penalti,RSSSF
-2010-11-0075,Étoile du Sahel,Aymen Abdelnour 90+,,,normal,RSSSF
+2010-11-0075,Étoile du Sahel,Aymen Abdelnour,90,,normal,RSSSF
 2010-11-0076,JS Kairouan,Saifallah Mahjoubi,50,,normal,RSSSF
 2010-11-0076,JS Kairouan,Slema Kasdaoui,74,,normal,RSSSF
-2010-11-0076,CS Sfaxien,Maman Youssoufu 90+,,,normal,RSSSF
+2010-11-0076,CS Sfaxien,Maman Youssoufu,90,,normal,RSSSF
 2010-11-0077,Club Africain,Wissem Ben Yahia,32,,normal,RSSSF
 2010-11-0077,Club Africain,Karim Aouadhi,38,,normal,RSSSF
 2010-11-0077,Stade Tunisien,Akram Maâtouk,20,,normal,RSSSF
 2010-11-0078,ES Hammam-Sousse,Slim Ben Belgacem,78,,normal,RSSSF
 2010-11-0079,Espérance de Tunis,Mohamed Ali Ben Hamouda,57,,normal,RSSSF
 2010-11-0079,Espérance de Tunis,Guy Roger Toindouba,88,,normal,RSSSF
-2010-11-0079,AS Marsa,Amine Ltaief 90+pen,,,normal,RSSSF
+2010-11-0079,AS Marsa,Amine Ltaief,90,,penalti,RSSSF
 2010-11-0080,Stade Tunisien,Radhouane Ben Ouanès,12,,normal,RSSSF
 2010-11-0080,Stade Tunisien,Radhouane Ben Ouanès,45,,normal,RSSSF
 2010-11-0080,Stade Tunisien,Iheb Msakni,50,,normal,RSSSF
@@ -545,7 +545,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0083,EGS Gafsa,Amir Omrani,4,,normal,RSSSF
 2010-11-0083,EGS Gafsa,Amir Dridi,45,,normal,RSSSF
 2010-11-0083,EGS Gafsa,Amir Dridi,80,,normal,RSSSF
-2010-11-0083,EGS Gafsa,Bilel Gontassi 90+,,,normal,RSSSF
+2010-11-0083,EGS Gafsa,Bilel Gontassi,90,,normal,RSSSF
 2010-11-0083,Club Africain,Youssef Mouihbi,21,,normal,RSSSF
 2010-11-0083,Club Africain,Youssef Mouihbi,72,,normal,RSSSF
 2010-11-0083,Club Africain,Youssef Mouihbi,84,,penalti,RSSSF
@@ -561,16 +561,20 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0089,Olympique Béja,Rodrigo,1,,normal,RSSSF
 2010-11-0089,Stade Tunisien,Amir Hadj Massoud,30,,normal,RSSSF
 2010-11-0090,Étoile du Sahel,Ahmed Akaichi,11,,normal,RSSSF
-2010-11-0091,Club Africain,Khaled Melliti 90+pen,,,normal,RSSSF
+2010-11-0091,Club Africain,Khaled Melliti,90,,penalti,RSSSF
 2010-11-0091,ES Zarzis,Mohamed Ali Slema,62,,normal,RSSSF
 2010-11-0091,ES Zarzis,Sadek Ourimi,83,,normal,RSSSF
 2010-11-0092,CS Hammam-Lif,Anis Ben Chouikha,14,,penalti,RSSSF
 2010-11-0092,CS Hammam-Lif,Amine Kamoun,87,,normal,RSSSF
-2010-11-0092,CS Hammam-Lif,Alaeddine Dridi 90+,,,normal,RSSSF
+2010-11-0092,CS Hammam-Lif,Alaeddine Dridi,90,,normal,RSSSF
 2010-11-0092,EGS Gafsa,Ayoub Kramti,71,,normal,RSSSF
 2010-11-0093,AS Gabès,Aymen Charni,18,,normal,RSSSF
 2010-11-0093,AS Gabès,Amine Aouichaoui,46,,normal,RSSSF
 2010-11-0093,AS Gabès,Amine Aouichaoui,84,,normal,RSSSF
+2010-11-0094,Club Africain,Zouheir Dhaouadi,69,,normal,RSSSF
+2010-11-0094,Club Africain,Zouheir Dhaouadi,90,,normal,RSSSF
+2010-11-0094,CA Bizertin,Wajdi Jabbari,81,,penalti,RSSSF
+2010-11-0094,CA Bizertin,Mohamed Ali Mhadhebi,90,,normal,RSSSF
 2010-11-0095,AS Marsa,Slim Bacha,42,,normal,RSSSF
 2010-11-0095,AS Marsa,Slim Mahjbi,56,,penalti,RSSSF
 2010-11-0095,AS Marsa,Mohamed Touati,63,,normal,RSSSF
@@ -596,14 +600,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0105,ES Zarzis,Chaker Rguiî,29,,normal,RSSSF
 2010-11-0106,Stade Tunisien,Iheb Msakni,73,,penalti,RSSSF
 2010-11-0107,AS Marsa,Bilel Ben Messoud,66,,penalti,RSSSF
-2010-11-0107,AS Marsa,Amine Ltaief 90+,,,normal,RSSSF
+2010-11-0107,AS Marsa,Amine Ltaief,90,,normal,RSSSF
 2010-11-0107,AS Gabès,Amine Aouichaoui,12,,normal,RSSSF
 2010-11-0108,CS Hammam-Lif,Anis Ben Chouikha,5,,penalti,RSSSF
 2010-11-0110,EGS Gafsa,Abdelkader Dhaou,57,,normal,RSSSF
-2010-11-0110,Étoile du Sahel,Danilo Petrolli Bueno 45+,,,normal,RSSSF
+2010-11-0110,Étoile du Sahel,Danilo Petrolli Bueno,45,,normal,RSSSF
 2010-11-0111,ES Zarzis,Mohamed Ali Slema,40,,normal,RSSSF
 2010-11-0111,Espérance de Tunis,Youssef Msakni,27,,normal,RSSSF
 2010-11-0111,Espérance de Tunis,Oussema Darragi,29,,normal,RSSSF
+2010-11-0113,ES Hammam-Sousse,Slim Ben Belgacem,70,,normal,RSSSF
+2010-11-0113,Club Africain,Ezechiel Ndouasel,23,,normal,RSSSF
+2010-11-0113,Club Africain,Ezechiel Ndouasel,45,,normal,RSSSF
+2010-11-0113,Club Africain,Aymen Soltani,58,,normal,RSSSF
+2010-11-0113,Club Africain,Youssef Mouihbi,72,,normal,RSSSF
 2010-11-0114,Olympique Béja,Fakhreddine Galbi,9,,normal,RSSSF
 2010-11-0114,Olympique Béja,Nabil Missaoui,53,,penalti,RSSSF
 2010-11-0114,Étoile du Sahel,Ahmed Akaichi,16,,normal,RSSSF
@@ -630,7 +639,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0122,JS Kairouan,Saifallah Mahjoubi,10,,normal,RSSSF
 2010-11-0122,JS Kairouan,Borhène Ghannem,27,,normal,RSSSF
 2010-11-0122,JS Kairouan,Skander Cheikh,47,,normal,RSSSF
-2010-11-0122,JS Kairouan,Slema Kasdaoui 90+pen,,,normal,RSSSF
+2010-11-0122,JS Kairouan,Slema Kasdaoui,90,,penalti,RSSSF
 2010-11-0123,AS Marsa,Bilel Ben Messoud,27,,penalti,RSSSF
 2010-11-0124,Espérance de Tunis,Khalil Chemmam,52,,normal,RSSSF
 2010-11-0124,Olympique Béja,Nidhal Nefzi,12,,penalti,RSSSF
@@ -649,13 +658,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0132,Espérance de Tunis,Youssef Msakni,81,,normal,RSSSF
 2010-11-0133,JS Kairouan,Saifallah Mahjoubi,70,,normal,RSSSF
 2010-11-0133,Étoile du Sahel,Adel Chedli,30,,normal,RSSSF
-2010-11-0133,Étoile du Sahel,Seif Ghezel 90+,,,normal,RSSSF
+2010-11-0133,Étoile du Sahel,Seif Ghezel,90,,normal,RSSSF
 2010-11-0134,CS Sfaxien,Ali Maâloul,41,,normal,RSSSF
 2010-11-0134,CS Sfaxien,Hamza Younès,75,,normal,RSSSF
 2010-11-0134,AS Gabès,Anis Boucharbia,39,,penalti,RSSSF
 2010-11-0135,ES Zarzis,Malek Bhar,63,,normal,RSSSF
 2010-11-0135,CA Bizertin,Wajdi Jabbari,86,,normal,RSSSF
-2010-11-0135,CA Bizertin,Mohamed Slama 90+,,,normal,RSSSF
+2010-11-0135,CA Bizertin,Mohamed Slama,90,,normal,RSSSF
 2010-11-0136,Olympique Béja,Saber Mhamedi,53,,penalti,RSSSF
 2010-11-0137,EGS Gafsa,Ayoub Kramti,24,,normal,RSSSF
 2010-11-0137,EGS Gafsa,Ayoub Kramti,63,,normal,RSSSF
@@ -679,7 +688,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0141,ES Zarzis,Mohamed Ali Slema,86,,normal,RSSSF
 2010-11-0141,CS Hammam-Lif,Hamadi Jebali,49,,normal,RSSSF
 2010-11-0143,CA Bizertin,Mohamed Slama,66,,penalti,RSSSF
-2010-11-0143,CA Bizertin,Haithem Ben Salem 90+,,,normal,RSSSF
+2010-11-0143,CA Bizertin,Haithem Ben Salem,90,,normal,RSSSF
 2010-11-0144,Espérance de Tunis,Oussema Darragi,7,,penalti,RSSSF
 2010-11-0145,AS Marsa,Bilel Ben Massoud,19,,penalti,RSSSF
 2010-11-0145,AS Marsa,Amine Ltaief,53,,normal,RSSSF
@@ -720,8 +729,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0163,Stade Tunisien,Iheb Msakni,75,,penalti,RSSSF
 2010-11-0163,Club Africain,Oussama Sallemi,52,,penalti,RSSSF
 2010-11-0164,AS Marsa,Bilel Ben Messoud,38,,normal,RSSSF
-2010-11-0164,AS Marsa,Didier Liberé 90+,,,normal,RSSSF
-2010-11-0164,AS Marsa,Amine Ltaief 90+,,,normal,RSSSF
+2010-11-0164,AS Marsa,Didier Liberé,90,,normal,RSSSF
+2010-11-0164,AS Marsa,Amine Ltaief,90,,normal,RSSSF
 2010-11-0165,EGS Gafsa,Amir Omrani,57,,normal,RSSSF
 2010-11-0165,EGS Gafsa,Ayoub Kramti,89,,normal,RSSSF
 2010-11-0165,Olympique Béja,Adama Traoré,23,,normal,RSSSF

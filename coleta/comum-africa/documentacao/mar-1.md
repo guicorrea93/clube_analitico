@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 110, de 1915/16 a 2025/26; 41 sem jogos.
-- **Jogos:** 11736 (11702 com placar); **gols:** 25105; **gols com autor:** 18 (0%); **cartões:** 0.
+- **Jogos:** 11736 (11702 com placar); **gols:** 25105; **gols com autor:** 13 (0%); **cartões:** 0.
 - **Clubes:** 100; **artilheiros:** 69 edições com artilheiro (77 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 1161 linhas.
-- **No banco:** sim; **último commit do pacote:** 786998de.
+- **No banco:** ainda não; **último commit do pacote:** 786998de.
 - **Observação da competição:** 1ª divisão marroquina (hoje Botola Pro) de 1915/16 a 2025/26, com a era colonial (campeonato da USFSA e, desde 1922/23, da Liga do Marrocos), que a federação marroquina conta no palmarès. Sem 1955/56 (sem competição) e sem a "Ligue libre" (1946-1956, liga paralela dos clubes marroquinos); 1942/43 (abandonado) entra sem campeão. Pontos 3-2-1 (vitória, empate, derrota) até 1994/95.
 
 ## 2. Edições, fontes e regras
@@ -63,9 +63,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1910s | 5 | 9 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1920s | 10 | 17 | 71% | 0% | 71% | 0% | 0% | 0% | 0% | 0.0 |
-| 1930s | 10 | 431 | 97% | 0% | 94% | 0% | 0% | 0% | 0% | 0.0 |
-| 1940s | 10 | 536 | 94% | 0% | 84% | 0% | 0% | 0% | 0% | 0.0 |
+| 1920s | 10 | 17 | 94% | 0% | 71% | 0% | 0% | 0% | 0% | 0.0 |
+| 1930s | 10 | 431 | 100% | 0% | 94% | 0% | 0% | 0% | 0% | 0.0 |
+| 1940s | 10 | 536 | 97% | 0% | 84% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 9 | 803 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 10 | 1638 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
@@ -117,9 +117,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1967/68: 18 clubes
 - 1968/69 a 1969/70: 16 clubes
 - 1970/71: 2 clubes
-- 1971/72 a 1972/73: 16 clubes
-- 1973/74: 2 clubes
-- 1974/75 a 1978/79: 16 clubes
+- 1971/72 a 1978/79: 16 clubes
 - 1979/80: 15 clubes
 - 1980/81: 20 clubes
 - 1981/82: 2 clubes
@@ -173,7 +171,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1968/69 a 1969/70: sem jogos (só a tabela final)
 - 1970/71: sem jogos (só o campeão e o vice)
 - 1971/72 a 1972/73: sem jogos (só a tabela final)
-- 1973/74: sem jogos (só o campeão e o vice)
+- 1973/74: sem jogos (só a tabela final, da Wikipédia fr)
 - 1974/75 a 1979/80: sem jogos (só a tabela final)
 - 1980/81: pontos corridos
 - 1981/82: sem jogos (só o campeão e o vice)
@@ -206,7 +204,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - RSSSF: 85 edições
 - calculada com os jogos que a página traz: 12 edições
-- lista de campeões da RSSSF: 12 edições
+- lista de campeões da RSSSF: 11 edições
+- Wikipédia fr: 1 edições
 
 **Observações das edições:**
 
@@ -259,7 +258,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1970/71: a RSSSF não tem página deste ano e o ogol não tem os jogos: só o campeão e o vice da lista; pontos 3-2-1 (vitória, empate, derrota)
 - 1971/72: a RSSSF traz só a tabela final, e o ogol não tem os jogos deste ano; pontos 3-2-1 (vitória, empate, derrota)
 - 1972/73: a RSSSF traz só a tabela final, e o ogol não tem os jogos deste ano; pontos 3-2-1 (vitória, empate, derrota)
-- 1973/74: a RSSSF não tem página deste ano e o ogol não tem os jogos: só o campeão e o vice da lista; pontos 3-2-1 (vitória, empate, derrota)
+- 1973/74: classificação e vice da Wikipédia fr (a RSSSF não tem a tabela; a lista da RSSSF dá o FUS Rabat vice, que é o 10º na tabela da fr); fonte liberada pelo Guilherme só para esta edição; pontos 3-2-1 (vitória, empate, derrota)
 - 1974/75: a RSSSF traz só a tabela final, e o ogol não tem os jogos deste ano; pontos 3-2-1 (vitória, empate, derrota)
 - 1975/76: a RSSSF traz só a tabela final, e o ogol não tem os jogos deste ano; pontos 3-2-1 (vitória, empate, derrota)
 - 1976/77: a RSSSF traz só a tabela final, e o ogol não tem os jogos deste ano; pontos 3-2-1 (vitória, empate, derrota)
@@ -379,8 +378,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1969/70 | FAR Rabat | US Sidi Kacem |
 | 1970/71 | RS Settat | FAR Rabat |
 | 1971/72 | Racing Casablanca | Wydad Casablanca |
-| 1972/73 | KAC Kénitra | FUS Rabat |
-| 1973/74 | Raja Béni Mellal | FUS Rabat |
+| 1972/73 | KAC Kénitra | MAS Fès |
+| 1973/74 | Raja Béni Mellal | Raja Casablanca |
 | 1974/75 | MC Oujda | MAS Fès |
 | 1975/76 | Wydad Casablanca | DH El Jadida |
 | 1976/77 | Wydad Casablanca | MC Oujda |
@@ -434,7 +433,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | RS Berkane | FAR Rabat |
 | 2025/26 | MAS Fès | RS Berkane |
 
-**Rebaixados marcados na classificação:** 143 em 66 edições (só onde a tabela publicada marca a queda); quem mais caiu: Moghreb Tétouan (9), Chabab Mohammédia (7), CODM Meknès (6), Raja Béni Mellal (6), Kawkab Marrakech (6).
+**Rebaixados marcados na classificação:** 145 em 67 edições (só onde a tabela publicada marca a queda); quem mais caiu: Moghreb Tétouan (9), Chabab Mohammédia (7), CODM Meknès (6), Raja Béni Mellal (6), Kawkab Marrakech (6).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -451,6 +450,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1954/55: AS Tanger-Fès -6
 - 1954/55: Chabab Mohammédia -6
 - 1972/73: MAS Fès -1
+- 1973/74: DH El Jadida -1
+- 1973/74: Wydad Casablanca -1
 - 1974/75: MC Oujda -1
 - 1976/77: US Sidi Kacem -1
 - 1978/79: Raja Casablanca -1
@@ -470,7 +471,7 @@ Registradas em `coleta/mar-1/explicacoes.py`; cada uma também aparece no relat�
 
 - **maro95 · 20:** «Credit Agricole Rabat30» → «Credit Agricole Rabat 30»: nome grudado no número: a linha não era lida e a tabela se partia em duas
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 16)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 17)
 
 - **1933/34:** dois jogos da página não têm placar ("drw", empate sem placar conhecido: Racing Casablanca x SA Marrakech na 6ª rodada e ASPTT Casablanca x Roches Noires na 12ª) e ficam de fora, como no ven-1; por isso esses quatro clubes têm um jogo e um empate a menos que a tabela
 - **1954/55:** a tabela é a publicada na época, que a própria RSSSF diz estar "cheia de absurdos" (as linhas não fecham com o sistema 3-2-1); entra como está, só como classificação
@@ -488,6 +489,7 @@ Registradas em `coleta/mar-1/explicacoes.py`; cada uma também aparece no relat�
 - **1967/68:** a tabela de confrontos e a tabela final da página não concordam em alguns resultados (vitórias, empates e derrotas diferentes com os mesmos gols, o que indica pontos dados fora de campo ou erro de digitação numa das duas); não há terceira fonte para esses anos (os artigos da Wikipédia são só esboços). Os jogos são os da tabela de confrontos; a classificação é a tabela publicada
 - **1980/81:** a tabela de confrontos e a tabela final da página não concordam em alguns resultados (vitórias, empates e derrotas diferentes com os mesmos gols, o que indica pontos dados fora de campo ou erro de digitação numa das duas); não há terceira fonte para esses anos (os artigos da Wikipédia são só esboços). Os jogos são os da tabela de confrontos; a classificação é a tabela publicada
 - **1989/90:** a tabela de confrontos e a tabela final da página não concordam em alguns resultados (vitórias, empates e derrotas diferentes com os mesmos gols, o que indica pontos dados fora de campo ou erro de digitação numa das duas); não há terceira fonte para esses anos (os artigos da Wikipédia são só esboços). Os jogos são os da tabela de confrontos; a classificação é a tabela publicada
+- **1919/20:** A Wikipédia dá o USD Meknès; fica a RSSSF (US Marocaine), pela decisão D-46 do Guilherme (09/12/2026).
 
 ### Identidade dos clubes
 
@@ -531,6 +533,16 @@ ano_inicio da temporada.
 - Autores dos gols quase nenhum (a RSSSF do Marrocos não traz) e nenhum cartão. Fonte que resolveria: o ogol jogo a jogo (2004/05 em diante).
 - Identidade a conferir: Racing Casablanca (colonial) = Racing AC = ADM Casablanca (como a RSSSF conta); AS Salé = SA Salé = Sporting Salé; JS Massira = Forces Auxiliaires (a página de 1994/95 diz que o clube mudou para El Ayoun); "ASM" (1957/58) sem nome completo; "US Casablanca" = USA Casablanca.
 - 1946/47: campeão USA Casablanca (página da temporada e Wikipédia); a lista de campeões da RSSSF põe a US Marocaine (erro da lista; avisar a RSSSF?).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/mar-1.md`):
+
+- MAR1-001 (alta) A vice / B classificação — 1972/73: RSSSF maro73 (tabela final): 2.MAS Fès 65 [-1], ..., 7.FUS Rabat 61; Wikipédia fr 1972-73: 2º Maghreb de Fès 65, 7º FUS 61. Só a LISTA de campeões da RSSSF diz FUS Rabat | SUGESTÃO: vice MAS Fès e a classificação na orde
+- MAR1-002 (alta) A vice — 1973/74: Wikipédia en (lista de campeões: vice Raja CA) e Wikipédia fr 1973-74 (infobox 'deuxième = Raja CA' e tabela: 1.Raja de Beni Mellal 66, 2.Raja CA 63, ..., 10.FUS 59). Só a lista da RSSSF diz FUS Rabat (a mesma lista erra
+- MAR1-003 (media) C datas (ano errado) — 1931/32, 1934/35, 1938/39, 1943/44, 1944/45, 2002/03, 2003/04, 2005/06 a 2008/09, 2013/14, 2017/18 a 2019/20, 2021/22, 2023/24: Mesmo defeito do egy-1 (leitor avança o ano no jogo adiado); as temporadas da amostra do transfermarkt sem o defeito batem (2010/11 193 de 210 datas iguais; 2024/25 207 de 210) | SUGESTÃO: acerto de ano pelo mês (_acerta
+- MAR1-004 (media) A campeões da era colonial (divergência entre fontes) — 1919/20, 1942/43 (e 1923/24, 1925/26): Wikipédia en (lista) e fr (Palmarès par saison e Bilan par club): 1919/20 USD Meknès e 1942/43 US Marocaine campeã (a US Marocaine tem 15 títulos nos dois casos: a fr conta 1943 e não 1920); a fr por temporada ainda dá 1
+- MAR1-005 (media) E identidade de clube — 1915/16, 1916/17, 1922/23: Wikipédia fr 'Racing AC': 'fondé en 1915 sous le nom de Racing Club Marocain' (noms précédents: Racing Club Marocain, Racing Avant-garde...); a tabela fr por temporada liga 'Racing CM' ao artigo Racing AC | SUGESTÃO: dec
+- MAR1-006 (baixa) C data do desempate — 1946/47: RSSSF maro47: 'Championship Playoff [May 25] USA Casablanca 3-0 ASPTT Casablanca' | SUGESTÃO: data 1947-05-25; fonte: https://www.rsssf.org/tablesm/maro47.html; mexer em: coleta/mar-1/explicacoes.py CORRIGE (data)
+- MAR1-007 (baixa) B ordem da classificação — 2000/01: A própria RSSSF maro01 tem essa ordem; Wikipédia fr 2000-01: 8º FAR 37, 9º Ittihad Khémisset 35 | SUGESTÃO: 8º FAR Rabat, 9º IZ Khémisset; fonte: https://fr.wikipedia.org/wiki/Championnat_du_Maroc_de_football_2000-2001; 
 
 ## 10. Arquivos e comandos
 

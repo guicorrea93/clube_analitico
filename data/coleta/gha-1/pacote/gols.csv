@@ -1,5 +1,4 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
-2002-0014,Hearts of Oak,later,,,normal,RSSSF
 2004-05-0003,King Faisal Babes,Abubakari Yahuza,,,normal,RSSSF
 2004-05-0003,King Faisal Babes,Abubakari Yahuza,,,normal,RSSSF
 2004-05-0005,Hearts of Oak,Emmanuel Osei Kuffour,,,normal,RSSSF
@@ -42,7 +41,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0025,Asante Kotoko,Shillah Alhassan,86,,normal,RSSSF
 2004-05-0030,Heart of Lions,Taju Bini,36,,normal,RSSSF
 2004-05-0030,Heart of Lions,Siba Ali Tahiru,80,,penalti,RSSSF
-2004-05-0030,Power FC,"""Alan Shearer""",48,,normal,RSSSF
+2004-05-0030,Power FC,Alan Shearer,48,,normal,RSSSF
 2004-05-0033,Hearts of Oak,Prince Tagoe,23,,normal,RSSSF
 2004-05-0033,Hearts of Oak,Prince Tagoe,51,,normal,RSSSF
 2004-05-0033,Hearts of Oak,Eric Nyarko,,,normal,RSSSF
@@ -149,7 +148,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0024,Zaytuna United,Eric Amoako Agyemang,39,,normal,RSSSF
 2007-08-0024,Swedru All Blacks,Obed Owusu,65,,normal,RSSSF
 2007-08-0024,Swedru All Blacks,Ishmael Antwi,75,,normal,RSSSF
-2008-09-0151,Ashanti Gold,May 18] Emmanuel Clottey,,,normal,RSSSF
 2009-10-0002,Ashanti Gold,Albert Asamoah,23,,penalti,RSSSF
 2009-10-0003,Eleven Wise,Sam Ayew-Yeboah,65,,normal,RSSSF
 2009-10-0003,Wa All Stars,Stephen Aidoo,44,,contra,RSSSF
@@ -181,9 +179,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0032,Ashanti Gold,Aminu Mohammed,25,,normal,RSSSF
 2009-10-0034,Ashanti Gold,Addoquaye Addo,41,,normal,RSSSF
 2009-10-0034,Ashanti Gold,Theophilus Anobah,51,,normal,RSSSF
-2009-10-0035,Hasaacas,Joe Agyeman Jnr 1-1,,,normal,RSSSF
-2009-10-0035,Hasaacas,Prince Antwi 2-1,,,normal,RSSSF
-2009-10-0035,Hasaacas,Prince Antwi 2-1,75,,normal,RSSSF
+2009-10-0035,Hasaacas,Joe Agyeman Jnr,,,normal,RSSSF
+2009-10-0035,Hasaacas,Prince Antwi,,,normal,RSSSF
+2009-10-0035,Hasaacas,Prince Antwi,75,,normal,RSSSF
 2009-10-0035,Kessben,Bismark Idan,1,,normal,RSSSF
 2009-10-0035,Kessben,Bismark Idan,80,,normal,RSSSF
 2009-10-0035,Kessben,James Boadu,50,,normal,RSSSF
@@ -202,10 +200,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0048,Great Olympics,Emmanuel Lartey,80,,normal,RSSSF
 2009-10-0050,Hasaacas,Francis Larbi,70,,normal,RSSSF
 2009-10-0053,King Faisal Babes,Ofosu Micky,12,,penalti,RSSSF
-2009-10-0053,Wa All Stars,Nathaniel Asamoah 1-1,,,normal,RSSSF
+2009-10-0053,Wa All Stars,Nathaniel Asamoah,,,normal,RSSSF
 2009-10-0053,Wa All Stars,Daniel Bomfa,90,,normal,RSSSF
 2009-10-0054,Liberty Professionals,Kevin Kwaku Kouadio,45,,normal,RSSSF
-2009-10-0054,Liberty Professionals,Francis Moton 2-0,,,normal,RSSSF
+2009-10-0054,Liberty Professionals,Francis Moton,,,normal,RSSSF
 2009-10-0058,Great Olympics,Latif Mohammed,90,,normal,RSSSF
 2009-10-0059,Eleven Wise,John Antwi,17,,normal,RSSSF
 2009-10-0059,Eleven Wise,John Antwi,25,,normal,RSSSF
@@ -221,13 +219,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0063,Wa All Stars,Nathaniel Asamoah,75,,normal,RSSSF
 2009-10-0064,Kessben,Edmund Owusu Peprah,,,normal,RSSSF
 2009-10-0064,Kessben,Bismark Idan,,,normal,RSSSF
-2009-10-0093,Kessben,Bismark Ian 1-0,,,normal,RSSSF
-2009-10-0093,Kessben,Daniel Coleman 2-0,,,contra,RSSSF
+2009-10-0093,Kessben,Bismark Ian,,,normal,RSSSF
+2009-10-0093,Kessben,Daniel Coleman,,,contra,RSSSF
 2009-10-0094,Asante Kotoko,Daniel Nii Adjei,92,,normal,RSSSF
 2009-10-0095,Liberty Professionals,Latifu Salifu,36,,normal,RSSSF
 2009-10-0095,Heart of Lions,Gilbert Fiamenyo,91,,normal,RSSSF
 2009-10-0096,Great Olympics,Mohammed Latif,67,,normal,RSSSF
-2009-10-0096,Great Olympics,Bilal Mohammed 2-0,,,normal,RSSSF
+2009-10-0096,Great Olympics,Bilal Mohammed,,,normal,RSSSF
 2009-10-0100,Hasaacas,David Annas,75,,normal,RSSSF
 2009-10-0100,Ashanti Gold,Adoquaye Addo,13,,normal,RSSSF
 2009-10-0100,Ashanti Gold,Mohammed Aminu,40,,normal,RSSSF

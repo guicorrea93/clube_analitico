@@ -135,3 +135,22 @@ if __name__ == "__main__":
     for temp in sys.argv[1:]:
         for tb in tabelas(temp):
             print(temp, len(tb), [(r["nome"], r["j"], r["gp"], r["gc"], r["pts"]) for r in tb][:4])
+
+
+def tabela_fr(nome: str) -> list[dict]:
+    """Tabela "Classement final" de um artigo de temporada da Wikipédia fr (data/coleta/mar-1/wikipedia/fr_<nome>.txt),
+    no modelo "Foot classement" (posição, clube, pontos, J, V, N, D, GP, GC): [{pos, nome, j, v, e, d, gp, gc, pts,
+    obs}]; "↓" vira "Relegated". Só onde o Guilherme liberou a fr (D-61: 1973/74, o vice e a tabela)."""
+    arq = arquivo("x").parent / f"fr_{nome}.txt"
+    t = arq.read_text(encoding="utf-8") if arq.exists() else ""
+    saida = []
+    for m in re.finditer(r"\{\{Foot classement\s*\|\s*(\d+)\s*\|(.*?)\}\}\s*\n", t):
+        cels = [c.strip() for c in re.split(r"\|(?![^\[]*\]\])", m.group(2))]
+        nums = [int(c) for c in cels[1:9] if re.fullmatch(r"\d+", c)]
+        if len(nums) < 7:
+            continue
+        pts, j, v, e, d, gp, gc = nums[:7]
+        saida.append({"pos": int(m.group(1)), "nome": _limpa(re.sub(r"\'\'\'.*", "", cels[0])), "j": j, "v": v, "e": e,
+                      "d": d, "gp": gp, "gc": gc, "pts": pts,
+                      "obs": "Relegated" if "↓" in cels[0] or "relégué" in m.group(2) else ""})
+    return saida

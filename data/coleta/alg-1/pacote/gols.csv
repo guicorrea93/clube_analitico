@@ -9,17 +9,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1963-64-0430,Hamra Annaba,Tadjat,60,,normal,RSSSF
 1963-64-0430,Hamra Annaba,Ramdane,63,,normal,RSSSF
 1963-64-0432,Hamra Annaba,Boulfoul,25,,normal,RSSSF
-1987-88-0023,USM Aïn Beïda,later,,,normal,RSSSF
-1987-88-0080,USM El Harrach,later,,,normal,RSSSF
-1987-88-0116,USM El Harrach,later,,,normal,RSSSF
-1988-89-0087,MC Alger,Later,,,normal,RSSSF
 1997-98-0001,CA Batna,Guechir,24,,normal,RSSSF
 1997-98-0001,CA Batna,Saker,58,,normal,RSSSF
 1997-98-0004,WA Tlemcen,Tal,7,,normal,RSSSF
 1997-98-0004,WA Tlemcen,Dahlab,45,,normal,RSSSF
 1997-98-0009,WA Tlemcen,Laouni,8,,normal,RSSSF
 1997-98-0009,WA Tlemcen,Laouni,18,,normal,RSSSF
-1997-98-0010,CR Belouizdad,Fetahine 2 pen,,,normal,RSSSF
+1997-98-0010,CR Belouizdad,Fetahine,2,,penalti,RSSSF
 1997-98-0010,CR Belouizdad,Badji,57,,normal,RSSSF
 1997-98-0012,USM El Harrach,Bencheikha,75,,normal,RSSSF
 1997-98-0013,USM Alger,Zouani,66,,normal,RSSSF
@@ -45,7 +41,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1997-98-0027,CR Belouizdad,Ali Moussa,79,,normal,RSSSF
 1997-98-0027,CR Belouizdad,Badji,66,,normal,RSSSF
 1997-98-0027,CR Belouizdad,Badji,84,,normal,RSSSF
-1997-98-0027,CR Belouizdad,Slatni 85 pen,,,normal,RSSSF
+1997-98-0027,CR Belouizdad,Slatni,85,,penalti,RSSSF
 1997-98-0028,USM El Harrach,Boutaleb,12,,normal,RSSSF
 1997-98-0028,MC Oran,Messabih,71,,normal,RSSSF
 1997-98-0029,ES Sétif,Tribeche,22,,normal,RSSSF
@@ -53,21 +49,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1997-98-0030,USM Alger,Ait Belkacem,1,,normal,RSSSF
 1997-98-0030,USM Alger,Zekri,52,,normal,RSSSF
 1997-98-0030,USM Alger,Ghoul,59,,normal,RSSSF
-1997-98-0030,WA Boufarik,Hassab 71 pen,,,normal,RSSSF
+1997-98-0030,WA Boufarik,Hassab,71,,penalti,RSSSF
 1997-98-0030,WA Boufarik,Saib,87,,normal,RSSSF
 1997-98-0031,AS Aïn M'lila,Bacha,21,,normal,RSSSF
 1997-98-0031,JS Kabylie,Ghazi,80,,normal,RSSSF
-1997-98-0032,MC Alger,Sellou 15 pen,,,normal,RSSSF
+1997-98-0032,MC Alger,Sellou,15,,penalti,RSSSF
 1997-98-0033,CS Constantine,Traoré,20,,normal,RSSSF
 1997-98-0033,CS Constantine,Bourahli,78,,normal,RSSSF
 1997-98-0034,MO Constantine,Houhou,51,,normal,RSSSF
 1997-98-0034,WA Tlemcen,Aidara,89,,normal,RSSSF
 1997-98-0035,MC Oran,Boukessassa,90,,normal,RSSSF
-1997-98-0036,US Chaouia,Fenazi 60 pen,,,normal,RSSSF
+1997-98-0036,US Chaouia,Fenazi,60,,penalti,RSSSF
 1997-98-0036,US Chaouia,Boussaada,70,,normal,RSSSF
 1997-98-0036,USM El Harrach,Fekid,32,,normal,RSSSF
 1997-98-0036,USM El Harrach,Rahem,87,,normal,RSSSF
-1997-98-0037,WA Boufarik,Saib 49 pen,,,normal,RSSSF
+1997-98-0037,WA Boufarik,Saib,49,,penalti,RSSSF
 1997-98-0037,ES Sétif,Achacha,89,,normal,RSSSF
 1997-98-0039,ES Mostaganem,Khiaf,26,,normal,RSSSF
 1997-98-0039,AS Aïn M'lila,Bacha,4,,normal,RSSSF
@@ -80,8 +76,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1997-98-0043,MC Oran,Benzerga,80,,normal,RSSSF
 1997-98-0044,USM El Harrach,Azzizane,40,,normal,RSSSF
 1997-98-0044,CR Belouizdad,Galloul,70,,normal,RSSSF
-1997-98-0045,USM Blida,Zane,36,,normal,RSSSF
-1997-98-0045,WA Boufarik,Medjahed 71o.g,,,normal,RSSSF
 1997-98-0046,ES Sétif,Rahmouni,46,,normal,RSSSF
 1997-98-0046,ES Sétif,Mehdaoui,87,,normal,RSSSF
 1997-98-0047,USM Alger,Khouni,7,,normal,RSSSF
@@ -144,12 +138,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1997-98-0075,MC Oran,Meziane,62,,normal,RSSSF
 1997-98-0076,WA Tlemcen,Brahmi,2,,normal,RSSSF
 1997-98-0078,USM Alger,Abacha,70,,normal,RSSSF
-1997-98-0078,USM Blida,Zeghdoud 32,,,contra,RSSSF
+1997-98-0078,USM Blida,Zeghdoud,32,,contra,RSSSF
 1997-98-0079,AS Aïn M'lila,Bacha,16,,normal,RSSSF
 1997-98-0079,WA Boufarik,Zouali,71,,normal,RSSSF
 1997-98-0080,ES Mostaganem,Djender,30,,normal,RSSSF
 1997-98-0080,ES Mostaganem,Djender,82,,normal,RSSSF
-1997-98-0080,JS Kabylie,Halles 92 pen,,,normal,RSSSF
+1997-98-0080,JS Kabylie,Halles,92,,penalti,RSSSF
 1997-98-0087,ES Mostaganem,Nechad,5,,contra,RSSSF
 1997-98-0087,ES Mostaganem,Belhocine,50,,normal,RSSSF
 1997-98-0087,ES Mostaganem,Merakchi,58,,normal,RSSSF
@@ -191,7 +185,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1997-98-0111,ES Sétif,Belhamel,25,,normal,RSSSF
 1997-98-0112,USM Alger,Zouani,10,,normal,RSSSF
 1997-98-0116,USM El Harrach,Diab,69,,normal,RSSSF
-1997-98-0116,USM El Harrach,Boutaleb 73,,,penalti,RSSSF
+1997-98-0116,USM El Harrach,Boutaleb,73,,penalti,RSSSF
 1997-98-0116,USM El Harrach,Benchikha,80,,normal,RSSSF
 1997-98-0116,USM Alger,Zouani,36,,normal,RSSSF
 1997-98-0116,USM Alger,Manga,65,,normal,RSSSF
@@ -204,7 +198,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-99-0004,JSM Béjaïa,Amaouche Yacine,66,,normal,RSSSF
 1998-99-0004,JSM Béjaïa,Amaouche Yacine,75,,normal,RSSSF
 1998-99-0004,USM Annaba,Fenides,79,,normal,RSSSF
-1998-99-0004,USM Annaba,Slatni 93 pen,,,normal,RSSSF
+1998-99-0004,USM Annaba,Slatni,93,,penalti,RSSSF
 1998-99-0005,JSM Tébessa,Houame,10,,normal,RSSSF
 1998-99-0005,JS Kabylie,Farid,44,,normal,RSSSF
 1998-99-0006,US Chaouia,Chambit,34,,normal,RSSSF
@@ -237,9 +231,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-99-0017,USM El Harrach,Hamid Berguiga,25,,normal,RSSSF
 1998-99-0017,USM El Harrach,Azzizane,36,,normal,RSSSF
 1998-99-0017,USM El Harrach,Azzizane,48,,normal,RSSSF
-1998-99-0018,JS Kabylie,Ait Tahar 35},,,normal,RSSSF
-1998-99-0018,JS Kabylie,Nazef,62,,normal,RSSSF
-1998-99-0018,JS Kabylie,Ghazi,65,,normal,RSSSF
 1998-99-0019,MO Constantine,Berrahou,18,,normal,RSSSF
 1998-99-0019,MO Constantine,Sahraoui,36,,normal,RSSSF
 1998-99-0021,USM Annaba,Torchi,50,,normal,RSSSF
@@ -327,8 +318,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-99-0073,ES Sétif,Bourahli,7,,normal,RSSSF
 1998-99-0073,ES Sétif,Houari,91,,normal,RSSSF
 1998-99-0074,JSM Béjaïa,Boudehouche,75,,normal,RSSSF
-1998-99-0075,JS Kabylie,Boubrit,75,,normal,RSSSF
-1998-99-0075,JS Kabylie,Ghazi 86}},,,normal,RSSSF
 1998-99-0076,NA Hussein Dey,Alliche,71,,normal,RSSSF
 1998-99-0076,USM El Harrach,Azzizane,19,,normal,RSSSF
 1998-99-0076,USM El Harrach,Rahim,45,,normal,RSSSF
@@ -779,7 +768,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-99-0328,ES Sour El Ghozlane,Hamdi,11,,normal,RSSSF
 1998-99-0329,AS Aïn M'lila,Achouri,47,,normal,RSSSF
 1998-99-0329,AS Aïn M'lila,Ababssa,69,,normal,RSSSF
-1998-99-0329,USM El Harrach,Azzizane 11 pen,,,normal,RSSSF
+1998-99-0329,USM El Harrach,Azzizane,11,,penalti,RSSSF
 1998-99-0330,MC Alger,Rahmouni,44,,normal,RSSSF
 1998-99-0330,MC Alger,Meraga,75,,normal,RSSSF
 1998-99-0331,CR Belouizdad,Settara,28,,normal,RSSSF
@@ -808,8 +797,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-99-0338,ES Sétif,Mehdaoui,13,,normal,RSSSF
 1998-99-0338,ES Sétif,Kamli,19,,normal,RSSSF
 1998-99-0338,ES Sétif,Bourahli,45,,normal,RSSSF
-1998-99-0338,ES Sétif,Madhoui 64 pen,,,normal,RSSSF
-1998-99-0338,JSM Béjaïa,Khellaf 43 pen,,,normal,RSSSF
+1998-99-0338,ES Sétif,Madhoui,64,,penalti,RSSSF
+1998-99-0338,JSM Béjaïa,Khellaf,43,,penalti,RSSSF
 1998-99-0339,AS Aïn M'lila,Bouchaachoua,7,,normal,RSSSF
 1998-99-0340,JS Kabylie,Nazef,53,,normal,RSSSF
 1998-99-0341,CA Batna,Aribi,31,,normal,RSSSF
@@ -823,7 +812,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-99-0346,USM Blida,Zouani B,30,,normal,RSSSF
 1998-99-0346,JSM Tiaret,Aït Mouloud,11,,normal,RSSSF
 1998-99-0348,USM Alger,Manga,52,,normal,RSSSF
-1998-99-0348,CR Belouizdad,Bakhti 33 pen,,,normal,RSSSF
+1998-99-0348,CR Belouizdad,Bakhti,33,,penalti,RSSSF
 1998-99-0349,WA Boufarik,Bouzidi,71,,normal,RSSSF
 1998-99-0349,MC Oran,Boumene,4,,normal,RSSSF
 1998-99-0349,MC Oran,Gaid,15,,normal,RSSSF
@@ -838,16 +827,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-99-0354,CS Constantine,Medjoudj,85,,normal,RSSSF
 1998-99-0356,US Chaouia,Sahnoun,44,,normal,RSSSF
 1998-99-0356,US Chaouia,Sahnoun,47,,normal,RSSSF
-1998-99-0356,US Chaouia,Abdennabi 45 pen,,,normal,RSSSF
+1998-99-0356,US Chaouia,Abdennabi,45,,penalti,RSSSF
 1998-99-0356,US Chaouia,Boudchicha,50,,normal,RSSSF
 1998-99-0356,US Chaouia,Ghomri,61,,normal,RSSSF
 1998-99-0356,ES Sour El Ghozlane,Saad,77,,normal,RSSSF
 1998-99-0356,ES Sour El Ghozlane,Benkacemi,83,,normal,RSSSF
 1998-99-0357,NA Hussein Dey,Dziri,22,,normal,RSSSF
 1998-99-0357,NA Hussein Dey,Alliche,67,,normal,RSSSF
-1998-99-0358,MC Oran,Acimi 25 pen,,,normal,RSSSF
+1998-99-0358,MC Oran,Acimi,25,,penalti,RSSSF
 1998-99-0359,CR Belouizdad,Bakhti,3,,normal,RSSSF
-1998-99-0359,CR Belouizdad,87 pen,,,normal,RSSSF
+1998-99-0359,CR Belouizdad,Bakhti,87,,penalti,RSSSF
 1998-99-0360,GC Mascara,Yessad,17,,normal,RSSSF
 1998-99-0360,GC Mascara,Benfatta,43,,normal,RSSSF
 1998-99-0363,MC Alger,Lazizi,35,,normal,RSSSF
@@ -1238,11 +1227,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-01-0122,JSM Béjaïa,Driouèche,15,,contra,RSSSF
 2000-01-0122,JS Kabylie,Abaci,26,,normal,RSSSF
 2000-01-0123,USM El Harrach,Rahim,29,,normal,RSSSF
-2000-01-0123,USM El Harrach,Berguiga 92 pen,,,normal,RSSSF
-2000-01-0123,ASM Oran,Belatoui 32 pen,,,normal,RSSSF
-2000-01-0124,WA Tlemcen,Dahleb 74 pen,,,normal,RSSSF
+2000-01-0123,USM El Harrach,Berguiga,92,,penalti,RSSSF
+2000-01-0123,ASM Oran,Belatoui,32,,penalti,RSSSF
+2000-01-0124,WA Tlemcen,Dahleb,74,,penalti,RSSSF
 2000-01-0124,WA Tlemcen,Boudjakdji,90,,normal,RSSSF
-2000-01-0124,CS Constantine,Arama 84 pen,,,normal,RSSSF
+2000-01-0124,CS Constantine,Arama,84,,penalti,RSSSF
 2000-01-0125,USM Blida,Zouani,42,,normal,RSSSF
 2000-01-0125,USM Blida,Kherkhache,74,,normal,RSSSF
 2000-01-0126,MC Alger,Bouras,36,,normal,RSSSF
@@ -1258,8 +1247,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-01-0129,MC Alger,Bouras,48,,normal,RSSSF
 2000-01-0129,MC Alger,Messaoudi,84,,normal,RSSSF
 2000-01-0130,JS Kabylie,Abaci,34,,normal,RSSSF
-2000-01-0131,USM Annaba,Slatni 83 pen,,,normal,RSSSF
-2000-01-0131,MC Oran,Haddou 46 pen,,,normal,RSSSF
+2000-01-0131,USM Annaba,Slatni,83,,penalti,RSSSF
+2000-01-0131,MC Oran,Haddou,46,,penalti,RSSSF
 2000-01-0131,MC Oran,Gaïd,59,,normal,RSSSF
 2000-01-0132,ASM Oran,Belatoui,68,,normal,RSSSF
 2000-01-0132,USM Blida,Piracala,85,,normal,RSSSF
@@ -1272,7 +1261,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-01-0136,USM Alger,Doghmani,62,,normal,RSSSF
 2000-01-0136,USM Alger,Maouche,88,,normal,RSSSF
 2000-01-0136,WA Tlemcen,Aïdara,15,,normal,RSSSF
-2000-01-0137,JSM Béjaïa,Farès 36 pen,,,normal,RSSSF
+2000-01-0137,JSM Béjaïa,Farès,36,,penalti,RSSSF
 2000-01-0137,USM Alger,Maouche,25,,normal,RSSSF
 2000-01-0139,USM Blida,Zouani,88,,normal,RSSSF
 2000-01-0140,MC Oran,Mecheri,5,,normal,RSSSF
@@ -1297,7 +1286,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-01-0149,MC Alger,Bouacida,56,,normal,RSSSF
 2000-01-0149,MC Alger,Benzerga,60,,normal,RSSSF
 2000-01-0149,MC Alger,Azizane,90,,normal,RSSSF
-2000-01-0153,USM Blida,Galoul 92 pen,,,normal,RSSSF
+2000-01-0153,USM Blida,Galoul,92,,penalti,RSSSF
 2000-01-0153,USM Alger,Achiou,65,,normal,RSSSF
 2000-01-0153,USM Alger,Dziei,88,,normal,RSSSF
 2000-01-0154,MC Oran,Amrane,1,,normal,RSSSF
@@ -1322,7 +1311,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-01-0162,MO Constantine,Bounaas,59,,normal,RSSSF
 2000-01-0163,JS Kabylie,Raho,10,,normal,RSSSF
 2000-01-0163,JS Kabylie,Bendahmane,41,,normal,RSSSF
-2000-01-0163,JS Kabylie,Moussouni 60 pen,,,normal,RSSSF
+2000-01-0163,JS Kabylie,Moussouni,60,,penalti,RSSSF
 2000-01-0163,JS Kabylie,Dob M,89,,normal,RSSSF
 2000-01-0163,MC Alger,Merakchi,70,,normal,RSSSF
 2000-01-0164,ASM Oran,Deham,51,,normal,RSSSF
@@ -1344,7 +1333,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-01-0170,WA Tlemcen,Daoued,66,,normal,RSSSF
 2000-01-0171,CA Batna,M'barek,60,,normal,RSSSF
 2000-01-0172,MO Constantine,Kerboua,1,,normal,RSSSF
-2000-01-0173,MC Alger,Benzerga 43 pen,,,normal,RSSSF
+2000-01-0173,MC Alger,Benzerga,43,,penalti,RSSSF
 2000-01-0173,MC Alger,Benali,48,,normal,RSSSF
 2000-01-0174,ES Sétif,Fellahi,3,,normal,RSSSF
 2000-01-0174,ES Sétif,Fellahi,23,,normal,RSSSF
@@ -1354,7 +1343,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-01-0175,AS Aïn M'lila,Makani,61,,normal,RSSSF
 2000-01-0175,USM El Harrach,Rahim,70,,normal,RSSSF
 2000-01-0176,USM Blida,Zouani,40,,normal,RSSSF
-2000-01-0176,USM Blida,Gualoul 92 pen,,,normal,RSSSF
+2000-01-0176,USM Blida,Gualoul,92,,penalti,RSSSF
 2000-01-0177,USM Alger,Amirat,66,,normal,RSSSF
 2000-01-0177,MC Alger,Bouras,89,,normal,RSSSF
 2000-01-0179,JS Kabylie,Bendahmane,24,,normal,RSSSF
@@ -1376,14 +1365,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-01-0185,USM Alger,Abacha,89,,normal,RSSSF
 2000-01-0187,MC Alger,Messaoudi,60,,normal,RSSSF
 2000-01-0188,MO Constantine,Bensalah,62,,normal,RSSSF
-2000-01-0189,MC Oran,Haddou 45 pen,,,normal,RSSSF
+2000-01-0189,MC Oran,Haddou,45,,penalti,RSSSF
 2000-01-0191,CR Belouizdad,Ali Moussa,7,,normal,RSSSF
 2000-01-0193,CR Belouizdad,Talis,4,,normal,RSSSF
 2000-01-0193,CR Belouizdad,Boukessssa,75,,normal,RSSSF
 2000-01-0194,USM El Harrach,Hadj Moussa,32,,normal,RSSSF
 2000-01-0195,USM Alger,Djahnine,47,,normal,RSSSF
 2000-01-0195,USM Alger,Djahnine,79,,normal,RSSSF
-2000-01-0195,ES Sétif,Bourahli 85 pen,,,normal,RSSSF
+2000-01-0195,ES Sétif,Bourahli,85,,penalti,RSSSF
 2000-01-0196,WA Tlemcen,Kherris,63,,normal,RSSSF
 2000-01-0196,WA Tlemcen,Daoud,88,,normal,RSSSF
 2000-01-0197,JSM Béjaïa,Nasri,4,,normal,RSSSF
@@ -1394,7 +1383,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-01-0198,USM Blida,Ait Mokhtar,40,,normal,RSSSF
 2000-01-0198,USM Blida,Drali,44,,normal,RSSSF
 2000-01-0198,USM Blida,Badache,48,,normal,RSSSF
-2000-01-0198,MC Oran,Bouhelil 79 pen,,,normal,RSSSF
+2000-01-0198,MC Oran,Bouhelil,79,,penalti,RSSSF
 2000-01-0199,ASM Oran,Hamzi,17,,normal,RSSSF
 2000-01-0199,ASM Oran,Hamzi,67,,normal,RSSSF
 2000-01-0199,ASM Oran,Belatoui,37,,normal,RSSSF
@@ -1424,20 +1413,20 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-01-0210,ASM Oran,Hamzi,34,,normal,RSSSF
 2000-01-0211,AS Aïn M'lila,Ghanem,43,,normal,RSSSF
 2000-01-0211,AS Aïn M'lila,Bacha,53,,normal,RSSSF
-2000-01-0211,JS Kabylie,Moussouni 86 pen,,,normal,RSSSF
+2000-01-0211,JS Kabylie,Moussouni,86,,penalti,RSSSF
 2000-01-0212,WA Tlemcen,Meziani,78,,normal,RSSSF
 2000-01-0212,CR Belouizdad,Ali Moussa,17,,normal,RSSSF
 2000-01-0212,CR Belouizdad,Ali Moussa,53,,normal,RSSSF
 2000-01-0212,CR Belouizdad,Mezouar,44,,normal,RSSSF
-2000-01-0213,JSM Béjaïa,Djilani 24 pen,,,normal,RSSSF
-2000-01-0213,JSM Béjaïa,70 pen,,,normal,RSSSF
-2000-01-0213,ES Sétif,Bourahli 31 pen,,,normal,RSSSF
+2000-01-0213,JSM Béjaïa,Djilani,24,,penalti,RSSSF
+2000-01-0213,JSM Béjaïa,Djilani,70,,penalti,RSSSF
+2000-01-0213,ES Sétif,Bourahli,31,,penalti,RSSSF
 2000-01-0214,USM El Harrach,Berguiga,90,,normal,RSSSF
 2000-01-0214,CA Batna,Sanou,77,,normal,RSSSF
 2000-01-0215,USM Blida,Kherkhache,7,,normal,RSSSF
 2000-01-0215,USM Blida,Kherkhache,92,,normal,RSSSF
-2000-01-0215,USM Blida,Zouani 94 pen,,,normal,RSSSF
-2000-01-0218,USM Annaba,Bougandoura 16 pen,,,normal,RSSSF
+2000-01-0215,USM Blida,Zouani,94,,penalti,RSSSF
+2000-01-0218,USM Annaba,Bougandoura,16,,penalti,RSSSF
 2000-01-0218,USM Annaba,Bahloul,45,,normal,RSSSF
 2000-01-0218,USM Annaba,Djabelkhedr,90,,normal,RSSSF
 2000-01-0218,WA Tlemcen,Meziani,84,,normal,RSSSF
@@ -1448,7 +1437,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-01-0222,CA Batna,Mehelel,52,,normal,RSSSF
 2000-01-0222,CA Batna,Aribi,60,,normal,RSSSF
 2000-01-0222,USM Blida,Aoun Seghir,84,,normal,RSSSF
-2000-01-0223,MC Alger,Dob F. 61 pen,,,normal,RSSSF
+2000-01-0223,MC Alger,Dob F.,61,,penalti,RSSSF
 2000-01-0224,MO Constantine,Bensalah,37,,normal,RSSSF
 2000-01-0224,AS Aïn M'lila,Achouri,24,,normal,RSSSF
 2000-01-0224,AS Aïn M'lila,Bacha,65,,normal,RSSSF
@@ -1457,7 +1446,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-01-0227,AS Aïn M'lila,Belgharbi,73,,normal,RSSSF
 2000-01-0227,AS Aïn M'lila,Soualmia,79,,normal,RSSSF
 2000-01-0228,USM El Harrach,Karoum,85,,normal,RSSSF
-2000-01-0228,CR Belouizdad,Boukessssa 68 pen,,,normal,RSSSF
+2000-01-0228,CR Belouizdad,Boukessssa,68,,penalti,RSSSF
 2000-01-0228,CR Belouizdad,Boutaleb,78,,normal,RSSSF
 2000-01-0229,USM Blida,Kherkhache,3,,normal,RSSSF
 2000-01-0229,USM Blida,Badache,24,,normal,RSSSF
@@ -1573,7 +1562,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0068,CR Belouizdad,Mezouar,25,,normal,RSSSF
 2001-02-0070,USM Annaba,Zouaghi,5,,normal,RSSSF
 2001-02-0071,MC Alger,Bouras,36,,normal,RSSSF
-2001-02-0071,MC Alger,Faisca 85p,,,normal,RSSSF
+2001-02-0071,MC Alger,Faisca,85,,penalti,RSSSF
 2001-02-0071,USM Blida,Kherckhache,62,,normal,RSSSF
 2001-02-0072,ASM Oran,Deham,39,,normal,RSSSF
 2001-02-0073,USM Blida,Diss,21,,normal,RSSSF
@@ -1588,7 +1577,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0079,CA Batna,Sanou,42,,normal,RSSSF
 2001-02-0081,RC Kouba,Bouferma,1,,normal,RSSSF
 2001-02-0081,RC Kouba,Bouferma,31,,normal,RSSSF
-2001-02-0082,ES Sétif,Fellahi 58p,,,normal,RSSSF
+2001-02-0082,ES Sétif,Fellahi,58,,penalti,RSSSF
 2001-02-0083,USM Alger,Bourahli,60,,normal,RSSSF
 2001-02-0084,MC Alger,Slatni,25,,normal,RSSSF
 2001-02-0084,MC Alger,Dob Fodil,57,,normal,RSSSF
@@ -1596,7 +1585,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0084,AS Aïn M'lila,Benidir,37,,normal,RSSSF
 2001-02-0087,MO Constantine,Benrabah,47,,normal,RSSSF
 2001-02-0087,MO Constantine,Aissoug,71,,normal,RSSSF
-2001-02-0090,CR Belouizdad,Boukessassa 30p,,,normal,RSSSF
+2001-02-0090,CR Belouizdad,Boukessassa,30,,penalti,RSSSF
 2001-02-0090,CR Belouizdad,Chenoufi,55,,normal,RSSSF
 2001-02-0090,USM Annaba,Bensaïd,46,,normal,RSSSF
 2001-02-0091,WA Tlemcen,Merrakchi,66,,normal,RSSSF
@@ -1605,11 +1594,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0092,JS Kabylie,Zafour,70,,normal,RSSSF
 2001-02-0092,JS Kabylie,Bendahmane,85,,normal,RSSSF
 2001-02-0092,CA Bordj Bou Arréridj,Ighranaïssi,49,,normal,RSSSF
-2001-02-0093,AS Aïn M'lila,Bakha 65p,,,normal,RSSSF
+2001-02-0093,AS Aïn M'lila,Bakha,65,,penalti,RSSSF
 2001-02-0093,AS Aïn M'lila,Bacha,93,,normal,RSSSF
 2001-02-0093,RC Kouba,Bouferma,1,,normal,RSSSF
 2001-02-0093,RC Kouba,Bouferma,78,,normal,RSSSF
-2001-02-0093,RC Kouba,Khelfouni 46p,,,normal,RSSSF
+2001-02-0093,RC Kouba,Khelfouni,46,,penalti,RSSSF
 2001-02-0093,RC Kouba,Benssaïd,64,,normal,RSSSF
 2001-02-0093,RC Kouba,Mesbah,90,,normal,RSSSF
 2001-02-0094,USM Blida,Baddache,47,,normal,RSSSF
@@ -1634,7 +1623,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0105,WA Tlemcen,Merrakchi,67,,normal,RSSSF
 2001-02-0106,MC Alger,Dob,39,,normal,RSSSF
 2001-02-0107,MC Oran,El Aouni,62,,normal,RSSSF
-2001-02-0107,MC Oran,Acimi 91p,,,normal,RSSSF
+2001-02-0107,MC Oran,Acimi,91,,penalti,RSSSF
 2001-02-0107,CA Bordj Bou Arréridj,Haddad,22,,normal,RSSSF
 2001-02-0108,AS Aïn M'lila,Bacha,50,,normal,RSSSF
 2001-02-0110,USM Blida,Bakir But,2,,normal,RSSSF
@@ -1643,7 +1632,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0110,USM Blida,Kherkhache,93,,normal,RSSSF
 2001-02-0110,USM Blida,Aït Mokhtar,86,,normal,RSSSF
 2001-02-0110,USM Annaba,Amrane,81,,normal,RSSSF
-2001-02-0111,CR Belouizdad,Selmi 35p,,,normal,RSSSF
+2001-02-0111,CR Belouizdad,Selmi,35,,penalti,RSSSF
 2001-02-0111,USM Alger,Meftah,79,,normal,RSSSF
 2001-02-0112,JS Kabylie,Bezzaz,20,,normal,RSSSF
 2001-02-0112,JS Kabylie,Bezzaz,56,,normal,RSSSF
@@ -1657,12 +1646,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0118,ASM Oran,Deham,32,,normal,RSSSF
 2001-02-0119,USM Alger,Hadj Adlane,34,,normal,RSSSF
 2001-02-0119,USM Alger,Hadj Adlane,58,,normal,RSSSF
-2001-02-0119,JSM Béjaïa,Mouza 89p,,,normal,RSSSF
+2001-02-0119,JSM Béjaïa,Mouza,89,,penalti,RSSSF
 2001-02-0120,CA Batna,Sanou,40,,normal,RSSSF
 2001-02-0121,CA Batna,Ouattara,60,,normal,RSSSF
 2001-02-0121,CA Batna,Aribi,87,,normal,RSSSF
 2001-02-0121,RC Kouba,Boukedjane,72,,normal,RSSSF
-2001-02-0122,CA Bordj Bou Arréridj,Haddad 32p,,,normal,RSSSF
+2001-02-0122,CA Bordj Bou Arréridj,Haddad,32,,penalti,RSSSF
 2001-02-0123,MO Constantine,Edgar Loué,85,,normal,RSSSF
 2001-02-0124,USM Annaba,Boudar,75,,normal,RSSSF
 2001-02-0124,USM Annaba,Ouichaoui,83,,normal,RSSSF
@@ -1671,14 +1660,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0125,CR Belouizdad,Settara,42,,normal,RSSSF
 2001-02-0125,CR Belouizdad,Settara,83,,normal,RSSSF
 2001-02-0125,CR Belouizdad,Talis,89,,normal,RSSSF
-2001-02-0125,JSM Béjaïa,Djilani 43p,,,normal,RSSSF
+2001-02-0125,JSM Béjaïa,Djilani,43,,penalti,RSSSF
 2001-02-0125,JSM Béjaïa,Rahim,48,,normal,RSSSF
 2001-02-0126,ES Sétif,Fellahi,62,,normal,RSSSF
 2001-02-0127,USM Alger,Benchergui,1,,normal,RSSSF
 2001-02-0128,ASM Oran,Bendida,47,,normal,RSSSF
 2001-02-0128,JS Kabylie,Bahloul,45,,normal,RSSSF
 2001-02-0128,JS Kabylie,Bahloul,58,,normal,RSSSF
-2001-02-0129,JSM Béjaïa,Mouza 74p,,,normal,RSSSF
+2001-02-0129,JSM Béjaïa,Mouza,74,,penalti,RSSSF
 2001-02-0130,RC Kouba,Boukedjane,95,,normal,RSSSF
 2001-02-0130,CA Bordj Bou Arréridj,Issoufou,63,,normal,RSSSF
 2001-02-0132,USM Blida,Badache,40,,normal,RSSSF
@@ -1688,23 +1677,23 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0132,CR Belouizdad,Ali Moussa,75,,normal,RSSSF
 2001-02-0132,CR Belouizdad,Bakhti,31,,normal,RSSSF
 2001-02-0133,WA Tlemcen,Merrakchi,23,,normal,RSSSF
-2001-02-0133,WA Tlemcen,Aïdara 43p,,,normal,RSSSF
+2001-02-0133,WA Tlemcen,Aïdara,43,,penalti,RSSSF
 2001-02-0133,WA Tlemcen,Meziani,60,,normal,RSSSF
 2001-02-0133,ES Sétif,Fellahi,44,,normal,RSSSF
 2001-02-0133,ES Sétif,Bougherrara,64,,contra,RSSSF
 2001-02-0134,MC Oran,Gaïd,52,,normal,RSSSF
 2001-02-0135,AS Aïn M'lila,Mafaz,53,,normal,RSSSF
-2001-02-0136,JS Kabylie,Bendahmane 28p,,,normal,RSSSF
+2001-02-0136,JS Kabylie,Bendahmane,28,,penalti,RSSSF
 2001-02-0136,JS Kabylie,Bezzaz,70,,normal,RSSSF
 2001-02-0136,USM Alger,Benchergui,75,,normal,RSSSF
 2001-02-0137,MO Constantine,Benrabah,71,,normal,RSSSF
 2001-02-0138,ES Sétif,Fortas,57,,normal,RSSSF
-2001-02-0139,USM Annaba,Ouichaoui 42p,,,normal,RSSSF
+2001-02-0139,USM Annaba,Ouichaoui,42,,penalti,RSSSF
 2001-02-0140,MC Oran,Chaïb,75,,normal,RSSSF
 2001-02-0141,CR Belouizdad,Boudjakdji,35,,normal,RSSSF
 2001-02-0141,CR Belouizdad,Badji,47,,normal,RSSSF
 2001-02-0141,JS Kabylie,Bahloul,85,,normal,RSSSF
-2001-02-0143,CA Batna,Bouaârara 52p,,,normal,RSSSF
+2001-02-0143,CA Batna,Bouaârara,52,,penalti,RSSSF
 2001-02-0143,CA Batna,Guidouh,56,,normal,RSSSF
 2001-02-0143,CA Bordj Bou Arréridj,Achacha,29,,normal,RSSSF
 2001-02-0144,USM Alger,Benchergui,45,,normal,RSSSF
@@ -1718,7 +1707,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0147,WA Tlemcen,Daoud S,68,,normal,RSSSF
 2001-02-0147,ASM Oran,Deham,38,,normal,RSSSF
 2001-02-0148,MC Oran,Begga,30,,normal,RSSSF
-2001-02-0148,MC Oran,Haddou 79p,,,normal,RSSSF
+2001-02-0148,MC Oran,Haddou,79,,penalti,RSSSF
 2001-02-0149,CR Belouizdad,Boukessassa,83,,normal,RSSSF
 2001-02-0152,MO Constantine,Azzizène,31,,normal,RSSSF
 2001-02-0154,ASM Oran,Deham,69,,normal,RSSSF
@@ -1733,7 +1722,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0160,MC Oran,Gaïd,86,,normal,RSSSF
 2001-02-0161,RC Kouba,Benhamlat,45,,normal,RSSSF
 2001-02-0162,JSM Béjaïa,Benamara,79,,normal,RSSSF
-2001-02-0163,AS Aïn M'lila,Izzaoui 52p,,,normal,RSSSF
+2001-02-0163,AS Aïn M'lila,Izzaoui,52,,penalti,RSSSF
 2001-02-0164,CA Bordj Bou Arréridj,Ighrainaissi,22,,normal,RSSSF
 2001-02-0164,CA Bordj Bou Arréridj,Khessrani,25,,normal,RSSSF
 2001-02-0164,CA Bordj Bou Arréridj,Haddad,44,,normal,RSSSF
@@ -1812,7 +1801,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0206,ES Sétif,Zorgane,81,,normal,RSSSF
 2001-02-0207,USM Alger,Bourahli,22,,normal,RSSSF
 2001-02-0207,USM Alger,Dziri,93,,normal,RSSSF
-2001-02-0207,USM Annaba,Ouichaoui 63] result stood,,,normal,RSSSF
+2001-02-0207,USM Annaba,result stood,,,normal,RSSSF
 2001-02-0208,CA Batna,Tarèche,35,,normal,RSSSF
 2001-02-0209,RC Kouba,Zmit,21,,normal,RSSSF
 2001-02-0209,RC Kouba,Djerradi,45,,normal,RSSSF
@@ -1910,8 +1899,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0015,RC Kouba,Habib,13,,normal,RSSSF
 2002-03-0015,CA Batna,Belakhdar,42,,normal,RSSSF
 2002-03-0016,USM Alger,Aribi,7,,normal,RSSSF
-2002-03-0016,USM Alger,Ouichaoui 17p,,,normal,RSSSF
-2002-03-0016,USM Alger,Bourahli 44p,,,normal,RSSSF
+2002-03-0016,USM Alger,Ouichaoui,17,,penalti,RSSSF
+2002-03-0016,USM Alger,Bourahli,44,,penalti,RSSSF
 2002-03-0016,USM Alger,Ammour,46,,normal,RSSSF
 2002-03-0018,ASO Chlef,Koula,70,,normal,RSSSF
 2002-03-0019,WA Tlemcen,Tounkob,19,,normal,RSSSF
@@ -1920,8 +1909,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0019,MC Oran,Bouabdellah Daoud,55,,normal,RSSSF
 2002-03-0020,USM Annaba,Amaouche,52,,normal,RSSSF
 2002-03-0020,USM Annaba,Athmani,85,,normal,RSSSF
-2002-03-0023,MO Constantine,Azizane,52,,normal,RSSSF
-2002-03-0023,JS Kabylie,Dob M.40,,,normal,RSSSF
 2002-03-0024,USM Alger,Ammour,50,,normal,RSSSF
 2002-03-0025,USM Alger,Ouichaoui,10,,normal,RSSSF
 2002-03-0025,USM Alger,Ammour,36,,normal,RSSSF
@@ -1929,7 +1916,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0025,ASO Chlef,Tahraoui,55,,normal,RSSSF
 2002-03-0027,USM Blida,Badache,11,,normal,RSSSF
 2002-03-0027,USM Blida,Mahdaoui,85,,normal,RSSSF
-2002-03-0028,JSM Béjaïa,Djilani 8 pen,,,normal,RSSSF
+2002-03-0028,JSM Béjaïa,Djilani,8,,penalti,RSSSF
 2002-03-0029,JS Kabylie,Bendahmane,8,,normal,RSSSF
 2002-03-0029,JS Kabylie,Bendahmane,25,,normal,RSSSF
 2002-03-0029,JS Kabylie,Dob M,51,,normal,RSSSF
@@ -1941,7 +1928,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0030,CR Belouizdad,Ali Moussa,70,,normal,RSSSF
 2002-03-0031,MC Oran,Bouabdallah,55,,normal,RSSSF
 2002-03-0031,USM Annaba,Amaouche S,35,,normal,RSSSF
-2002-03-0032,RC Kouba,Bouferma 25 pen,,,normal,RSSSF
+2002-03-0032,RC Kouba,Bouferma,25,,penalti,RSSSF
 2002-03-0033,ES Sétif,Mekhalfi,7,,normal,RSSSF
 2002-03-0034,ASO Chlef,Tahraoui,72,,normal,RSSSF
 2002-03-0035,MO Constantine,Griche,46,,normal,RSSSF
@@ -1954,7 +1941,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0037,ASM Oran,Zerrouki,7,,normal,RSSSF
 2002-03-0037,CA Bordj Bou Arréridj,Kheddara,18,,normal,RSSSF
 2002-03-0038,CR Belouizdad,Selmi,18,,normal,RSSSF
-2002-03-0038,CR Belouizdad,Boukessassa 42 pen,,,normal,RSSSF
+2002-03-0038,CR Belouizdad,Boukessassa,42,,penalti,RSSSF
 2002-03-0038,USM Blida,Badache,34,,normal,RSSSF
 2002-03-0039,NA Hussein Dey,Yacef,45,,normal,RSSSF
 2002-03-0039,NA Hussein Dey,Bentayeb,78,,normal,RSSSF
@@ -1973,7 +1960,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0048,JS Kabylie,Bendahmane,50,,normal,RSSSF
 2002-03-0050,ES Sétif,Khaled,44,,normal,RSSSF
 2002-03-0050,ES Sétif,Fellahi,80,,normal,RSSSF
-2002-03-0050,CA Batna,Bouarara 73p,,,normal,RSSSF
+2002-03-0050,CA Batna,Bouarara,73,,penalti,RSSSF
 2002-03-0052,MO Constantine,Azzizène,70,,normal,RSSSF
 2002-03-0054,MC Oran,Haddou,7,,penalti,RSSSF
 2002-03-0054,MC Oran,Mustapha Goual,36,,normal,RSSSF
@@ -2015,7 +2002,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0069,WA Tlemcen,Hamidi,38,,normal,RSSSF
 2002-03-0070,USM Annaba,Djebelkheir,34,,normal,RSSSF
 2002-03-0070,USM Annaba,Djebelkheir,90,2,normal,RSSSF
-2002-03-0070,USM Annaba,Benabdelkader 44p,,,normal,RSSSF
+2002-03-0070,USM Annaba,Benabdelkader,44,,penalti,RSSSF
 2002-03-0070,ASO Chlef,Zaoui,69,,normal,RSSSF
 2002-03-0071,CA Batna,Frioua,75,,normal,RSSSF
 2002-03-0072,CR Belouizdad,Boudjekdji,45,,normal,RSSSF
@@ -2037,17 +2024,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0081,NA Hussein Dey,Bendebka,22,,normal,RSSSF
 2002-03-0081,ASO Chlef,Chaoui,17,,normal,RSSSF
 2002-03-0082,ES Sétif,Fellahi,67,,normal,RSSSF
-2002-03-0082,ES Sétif,70 pen,,,normal,RSSSF
+2002-03-0082,ES Sétif,Fellahi,70,,penalti,RSSSF
 2002-03-0082,ES Sétif,Achacha,73,,normal,RSSSF
 2002-03-0082,ES Sétif,Guenifi,78,,normal,RSSSF
-2002-03-0083,USM Blida,Galoul 15 pen,,,normal,RSSSF
-2002-03-0083,USM Blida,Amrouche Rezki 50 pen,,,normal,RSSSF
+2002-03-0083,USM Blida,Galoul,15,,penalti,RSSSF
+2002-03-0083,USM Blida,Amrouche Rezki,50,,penalti,RSSSF
 2002-03-0083,MC Oran,Meçabih,60,,normal,RSSSF
 2002-03-0084,JSM Béjaïa,Boulanceur,50,,normal,RSSSF
 2002-03-0084,JSM Béjaïa,Boulanceur,83,,normal,RSSSF
 2002-03-0085,JS Kabylie,Amaouche Yacine,85,,normal,RSSSF
 2002-03-0086,USM Annaba,Amaouche Samir,5,,normal,RSSSF
-2002-03-0087,ASM Oran,Benayada 10 pen,,,normal,RSSSF
+2002-03-0087,ASM Oran,Benayada,10,,penalti,RSSSF
 2002-03-0087,ASM Oran,Berrane,29,,normal,RSSSF
 2002-03-0088,CR Belouizdad,Ali Moussa,35,,normal,RSSSF
 2002-03-0089,USM Alger,Deghiche,56,,normal,RSSSF
@@ -2058,13 +2045,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0091,ES Sétif,Tercha,75,,normal,RSSSF
 2002-03-0092,WA Tlemcen,Kherbouche,86,,normal,RSSSF
 2002-03-0092,NA Hussein Dey,Bendebka,81,,normal,RSSSF
-2002-03-0094,USM Annaba,Amrane 40 pen,,,normal,RSSSF
+2002-03-0094,USM Annaba,Amrane,40,,penalti,RSSSF
 2002-03-0094,USM Annaba,Athmani,61,,normal,RSSSF
 2002-03-0095,MC Oran,Meçabih,32,,normal,RSSSF
 2002-03-0095,MC Oran,Bouabdallah Daoued,73,,normal,RSSSF
 2002-03-0096,RC Kouba,Zmit,50,,normal,RSSSF
 2002-03-0096,RC Kouba,Khelfouni,90,1,normal,RSSSF
-2002-03-0096,JS Kabylie,Belkaid 52 pen,,,normal,RSSSF
+2002-03-0096,JS Kabylie,Belkaid,52,,penalti,RSSSF
 2002-03-0097,NA Hussein Dey,Loukili,45,1,normal,RSSSF
 2002-03-0097,NA Hussein Dey,Loukili,55,,normal,RSSSF
 2002-03-0097,NA Hussein Dey,Yacef,68,,normal,RSSSF
@@ -2081,13 +2068,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0105,USM Alger,Bourahli,68,,normal,RSSSF
 2002-03-0105,USM Alger,Bourahli,72,,normal,RSSSF
 2002-03-0105,USM Alger,Bourahli,86,,normal,RSSSF
-2002-03-0107,ASO Chlef,Ouachem 25 pen,,,normal,RSSSF
+2002-03-0107,ASO Chlef,Ouachem,25,,penalti,RSSSF
 2002-03-0107,ASO Chlef,Abbou,30,,normal,RSSSF
 2002-03-0107,ASO Chlef,Djillali,37,,normal,RSSSF
 2002-03-0107,ASO Chlef,Chaoui,51,,normal,RSSSF
 2002-03-0109,MO Constantine,Azizane,32,,normal,RSSSF
 2002-03-0109,ES Sétif,Fellahi,85,,normal,RSSSF
-2002-03-0112,RC Kouba,Boussouar 60 pen,,,normal,RSSSF
+2002-03-0112,RC Kouba,Boussouar,60,,penalti,RSSSF
 2002-03-0112,MC Oran,Acimi,81,,normal,RSSSF
 2002-03-0113,NA Hussein Dey,Gana,72,,normal,RSSSF
 2002-03-0114,ES Sétif,Fellahi,66,,normal,RSSSF
@@ -2107,13 +2094,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0121,USM Alger,Ammour,63,,normal,RSSSF
 2002-03-0123,CA Bordj Bou Arréridj,Houari,37,,normal,RSSSF
 2002-03-0124,JSM Béjaïa,Naceri,57,,normal,RSSSF
-2002-03-0125,USM Blida,Galoul 28 pen,,,normal,RSSSF
+2002-03-0125,USM Blida,Galoul,28,,penalti,RSSSF
 2002-03-0125,USM Blida,Maouche,35,,normal,RSSSF
 2002-03-0126,ES Sétif,Fellahi,2,,normal,RSSSF
 2002-03-0127,NA Hussein Dey,Loukili,2,,normal,RSSSF
-2002-03-0127,NA Hussein Dey,Moussouni 71 pen,,,normal,RSSSF
+2002-03-0127,NA Hussein Dey,Moussouni,71,,penalti,RSSSF
 2002-03-0127,CR Belouizdad,Boudjakdji,35,,normal,RSSSF
-2002-03-0128,JS Kabylie,Belkaid 83 pen,,,normal,RSSSF
+2002-03-0128,JS Kabylie,Belkaid,83,,penalti,RSSSF
 2002-03-0128,JS Kabylie,Ghazi,90,,normal,RSSSF
 2002-03-0128,WA Tlemcen,Hachemi,28,,normal,RSSSF
 2002-03-0130,NA Hussein Dey,Alliche,86,,normal,RSSSF
@@ -2122,7 +2109,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0133,WA Tlemcen,Hachemi,72,,normal,RSSSF
 2002-03-0134,ASO Chlef,Djillali,11,,normal,RSSSF
 2002-03-0134,MC Oran,Meçabih,8,,normal,RSSSF
-2002-03-0135,CA Batna,Barka 48] revoked,,,normal,RSSSF
+2002-03-0135,CA Batna,revoked,,,normal,RSSSF
 2002-03-0138,RC Kouba,Bougueche,10,,normal,RSSSF
 2002-03-0138,RC Kouba,Khelfouni,35,,normal,RSSSF
 2002-03-0138,RC Kouba,Bouferma,84,,normal,RSSSF
@@ -2136,20 +2123,20 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0143,JS Kabylie,Ghazi,22,,normal,RSSSF
 2002-03-0143,JS Kabylie,Saib,81,,normal,RSSSF
 2002-03-0143,MO Constantine,Kherkhache,18,,normal,RSSSF
-2002-03-0144,USM Alger,Ouichaoui 3 pen,,,normal,RSSSF
-2002-03-0144,USM Alger,Ouichaoui 3 pen,42,,normal,RSSSF
+2002-03-0144,USM Alger,Ouichaoui,3,,penalti,RSSSF
+2002-03-0144,USM Alger,Ouichaoui,42,,normal,RSSSF
 2002-03-0144,USM Alger,Ammour,22,,normal,RSSSF
 2002-03-0145,ASO Chlef,Abbou,49,,normal,RSSSF
 2002-03-0145,ASO Chlef,Zaoui,75,,normal,RSSSF
 2002-03-0145,USM Alger,Bourahli,23,,normal,RSSSF
-2002-03-0146,MO Constantine,Azizane 81 pen,,,normal,RSSSF
+2002-03-0146,MO Constantine,Azizane,81,,penalti,RSSSF
 2002-03-0147,ES Sétif,Laameche,15,,normal,RSSSF
 2002-03-0147,ES Sétif,Fellahi,25,,normal,RSSSF
-2002-03-0147,USM Blida,Galoul 42 pen,,,normal,RSSSF
+2002-03-0147,USM Blida,Galoul,42,,penalti,RSSSF
 2002-03-0148,NA Hussein Dey,Yacef,76,,normal,RSSSF
 2002-03-0148,JSM Béjaïa,Keita,84,,normal,RSSSF
 2002-03-0149,ASM Oran,Balegh,90,3,normal,RSSSF
-2002-03-0149,JS Kabylie,Belkaid 32 pen,,,normal,RSSSF
+2002-03-0149,JS Kabylie,Belkaid,32,,penalti,RSSSF
 2002-03-0150,CR Belouizdad,Talis,7,,normal,RSSSF
 2002-03-0150,CR Belouizdad,Slatni,45,,normal,RSSSF
 2002-03-0151,USM Annaba,Abaci,16,,normal,RSSSF
@@ -2159,7 +2146,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0153,JS Kabylie,Belkaid,90,3,normal,RSSSF
 2002-03-0153,NA Hussein Dey,Moussouni,53,,normal,RSSSF
 2002-03-0156,USM Alger,Aribi,1,,normal,RSSSF
-2002-03-0156,USM Alger,Ouichaoui 62 pen,,,normal,RSSSF
+2002-03-0156,USM Alger,Ouichaoui,62,,penalti,RSSSF
 2002-03-0156,USM Alger,Bourahli,78,,normal,RSSSF
 2002-03-0157,MC Oran,Gaid,10,,normal,RSSSF
 2002-03-0157,MC Oran,Meçabih,14,,normal,RSSSF
@@ -2170,7 +2157,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0158,RC Kouba,Bouferma,49,,normal,RSSSF
 2002-03-0158,USM Annaba,Bensaid,56,,normal,RSSSF
 2002-03-0159,CA Bordj Bou Arréridj,Yontcha,42,,normal,RSSSF
-2002-03-0160,USM Blida,Galoul 57 pen,,,normal,RSSSF
+2002-03-0160,USM Blida,Galoul,57,,penalti,RSSSF
 2002-03-0161,USM Annaba,Boutabia,68,,normal,RSSSF
 2002-03-0161,USM Alger,Bourahli,45,,normal,RSSSF
 2002-03-0162,WA Tlemcen,Hachemi,2,,normal,RSSSF
@@ -2204,10 +2191,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0177,USM Alger,Dziri,34,,normal,RSSSF
 2002-03-0178,USM Annaba,Bensaid,90,2,normal,RSSSF
 2002-03-0179,MO Constantine,Kherkhache,13,,normal,RSSSF
-2002-03-0179,MO Constantine,Azizane 70 pen,,,normal,RSSSF
+2002-03-0179,MO Constantine,Azizane,70,,penalti,RSSSF
 2002-03-0179,MO Constantine,Kherkhache,88,,normal,RSSSF
-2002-03-0181,JSM Béjaïa,Djilani 84 pen,,,normal,RSSSF
-2002-03-0181,JS Kabylie,Belkaid 19 pen,,,normal,RSSSF
+2002-03-0181,JSM Béjaïa,Djilani,84,,penalti,RSSSF
+2002-03-0181,JS Kabylie,Belkaid,19,,penalti,RSSSF
 2002-03-0181,JS Kabylie,Ghazi,26,,normal,RSSSF
 2002-03-0182,USM Blida,Badache,17,,normal,RSSSF
 2002-03-0182,USM Blida,Badache,80,,normal,RSSSF
@@ -2220,7 +2207,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0187,USM Alger,Ouichaoui,37,,normal,RSSSF
 2002-03-0187,USM Alger,Ouichaoui,80,,normal,RSSSF
 2002-03-0187,USM Alger,Dziri,67,,normal,RSSSF
-2002-03-0188,CA Bordj Bou Arréridj,Yontcha 79 pen,,,normal,RSSSF
+2002-03-0188,CA Bordj Bou Arréridj,Yontcha,79,,penalti,RSSSF
 2002-03-0189,WA Tlemcen,Koudou,52,,normal,RSSSF
 2002-03-0189,WA Tlemcen,El Aouni,78,,normal,RSSSF
 2002-03-0191,CA Batna,Benrabah,44,,normal,RSSSF
@@ -2233,20 +2220,20 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0198,CA Bordj Bou Arréridj,Khesrani,65,,normal,RSSSF
 2002-03-0199,JSM Béjaïa,Benaceur,56,,normal,RSSSF
 2002-03-0200,USM Blida,Galoul,46,,normal,RSSSF
-2002-03-0200,RC Kouba,Khelfouni 67 pen,,,normal,RSSSF
+2002-03-0200,RC Kouba,Khelfouni,67,,penalti,RSSSF
 2002-03-0201,ASO Chlef,Kerrache,86,,normal,RSSSF
 2002-03-0202,CA Bordj Bou Arréridj,Djaref,48,,normal,RSSSF
 2002-03-0202,CA Bordj Bou Arréridj,Houari,67,,normal,RSSSF
 2002-03-0203,MC Oran,Daoud S,40,,normal,RSSSF
 2002-03-0203,USM Blida,Amrouche,88,,normal,RSSSF
 2002-03-0204,WA Tlemcen,Aidara,21,,normal,RSSSF
-2002-03-0204,WA Tlemcen,Hachemi 45 pen,,,normal,RSSSF
+2002-03-0204,WA Tlemcen,Hachemi,45,,penalti,RSSSF
 2002-03-0204,WA Tlemcen,Koudou,57,,normal,RSSSF
 2002-03-0205,USM Alger,Ammour,45,,normal,RSSSF
 2002-03-0206,MO Constantine,Kouyaté,5,,normal,RSSSF
 2002-03-0206,MO Constantine,Bourahli,42,,normal,RSSSF
 2002-03-0206,MO Constantine,Kherchache,72,,normal,RSSSF
-2002-03-0206,USM Annaba,Djabelkheir 90 pen,,,normal,RSSSF
+2002-03-0206,USM Annaba,Djabelkheir,90,,penalti,RSSSF
 2002-03-0207,RC Kouba,Bougueche,52,,normal,RSSSF
 2002-03-0207,RC Kouba,Boussouar,84,,normal,RSSSF
 2002-03-0208,CA Batna,Zouaghi,3,,normal,RSSSF
@@ -2276,12 +2263,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0219,USM Blida,Badache,34,,normal,RSSSF
 2002-03-0220,CA Batna,Messai,55,,normal,RSSSF
 2002-03-0221,JS Kabylie,Saib,76,,normal,RSSSF
-2002-03-0222,RC Kouba,Khelfouni,6,,normal,RSSSF
-2002-03-0222,RC Kouba,Boukedjane,38,,normal,RSSSF
-2002-03-0222,RC Kouba,Zmit,65,,normal,RSSSF
-2002-03-0222,CA Bordj Bou Arréridj,Yontcha,20,,normal,RSSSF
-2002-03-0222,CA Bordj Bou Arréridj,75 epn,,,normal,RSSSF
-2002-03-0222,CA Bordj Bou Arréridj,Khellaf,51,,normal,RSSSF
 2002-03-0223,USM Alger,Ouichaoui,21,,normal,RSSSF
 2002-03-0223,USM Alger,Ouichaoui,33,,normal,RSSSF
 2002-03-0223,USM Alger,Ouichaoui,41,,normal,RSSSF
@@ -2806,9 +2787,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0006,ES Sétif,El Yacine Derradj,60,,normal,RSSSF
 2004-05-0006,USM Annaba,Adel El Hadi,43,,normal,RSSSF
 2004-05-0006,USM Annaba,Yacine Hamadou,65,,normal,RSSSF
-2004-05-0007,GC Mascara,Ali Zouggach,82,,normal,RSSSF
-2004-05-0007,MC Alger,Noureddine Deham,45,,normal,RSSSF
-2004-05-0007,MC Alger,Karim Chaouch (77',,,normal,RSSSF
 2004-05-0008,WA Tlemcen,Yacine Boulaïncer,45,,penalti,RSSSF
 2004-05-0009,OMR El Annasser,Ishak Ali Moussa,74,,penalti,RSSSF
 2004-05-0010,CS Constantine,Abdelouahid Chouieb,73,,normal,RSSSF
@@ -3041,9 +3019,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0119,WA Tlemcen,Ismaïl Benyamina,60,,normal,RSSSF
 2004-05-0120,MC Oran,Toufik Chaïb,77,,normal,RSSSF
 2004-05-0120,CR Belouizdad,Chaouki Mabrouk Chache,48,,normal,RSSSF
-2004-05-0121,OMR El Annasser,Djelloul Ouhala,25,,normal,RSSSF
-2004-05-0121,OMR El Annasser,Nabil Hemani,45,,normal,RSSSF
-2004-05-0121,OMR El Annasser,57] result stood,,,normal,RSSSF
 2004-05-0123,CA Bordj Bou Arréridj,Stephane Philippe Nankop,44,,normal,RSSSF
 2004-05-0123,CA Bordj Bou Arréridj,Brahim Boutine,77,,normal,RSSSF
 2004-05-0124,JS Kabylie,Hamid Berguigua,26,,normal,RSSSF
@@ -3282,9 +3257,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0227,USM Blida,Zoubir Zmit,51,,normal,RSSSF
 2004-05-0227,USM Blida,Hadj Bouguèche,66,,normal,RSSSF
 2004-05-0228,CS Constantine,Fouad Sedrati,26,,normal,RSSSF
-2004-05-0228,CS Constantine,Hafid Zerdia 90+,,,normal,RSSSF
+2004-05-0228,CS Constantine,Hafid Zerdia,90,,normal,RSSSF
 2004-05-0228,ASO Chlef,Farid Chaklane,42,,normal,RSSSF
-2004-05-0228,ASO Chlef,Mohamed Zaouche 90+,,,normal,RSSSF
+2004-05-0228,ASO Chlef,Mohamed Zaouche,90,,normal,RSSSF
 2004-05-0229,CA Bordj Bou Arréridj,Farid Belayadhi,25,,normal,RSSSF
 2004-05-0230,JS Kabylie,Hamid Berguigua,35,,normal,RSSSF
 2004-05-0230,JS Kabylie,Anwar M'ed Boudjakdji,85,,normal,RSSSF
@@ -3300,6 +3275,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0234,USM Alger,Michael Eneramo,39,,normal,RSSSF
 2004-05-0234,USM Alger,Michael Eneramo,63,,normal,RSSSF
 2004-05-0234,OMR El Annasser,Nabil Hemani,39,,normal,RSSSF
+2004-05-0235,NA Hussein Dey,Samir Alliche,11,,normal,RSSSF
+2004-05-0235,NA Hussein Dey,Samir Alliche,18,,normal,RSSSF
+2004-05-0235,NA Hussein Dey,Samir Alliche,45,,normal,RSSSF
+2004-05-0235,NA Hussein Dey,Samir Alliche,45,,normal,RSSSF
+2004-05-0235,NA Hussein Dey,Toufik Kabri,85,,normal,RSSSF
 2004-05-0236,USM Blida,Farid Touil,17,,normal,RSSSF
 2004-05-0236,USM Blida,Farid Touil,87,,normal,RSSSF
 2004-05-0236,USM Blida,Zoubir Zmit,70,,normal,RSSSF
@@ -3614,11 +3594,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0144,MC Alger,Bougache,61,,normal,RSSSF
 2005-06-0144,MC Alger,Badache,92,,penalti,RSSSF
 2005-06-0145,JS Kabylie,Berguiga,83,,normal,RSSSF
-2005-06-0146,USM Annaba,Athmani,7,,normal,RSSSF
-2005-06-0146,USM Annaba,Athmani,40,,normal,RSSSF
-2005-06-0146,USM Annaba,Bensaid,48,,normal,RSSSF
-2005-06-0146,USM Annaba,Ali Boudar,76,,normal,RSSSF
-2005-06-0146,CS Constantine,Djabelkheir34,,,normal,RSSSF
 2005-06-0147,CA Bordj Bou Arréridj,Derbal,54,,normal,RSSSF
 2005-06-0148,ASO Chlef,Meguas,89,,normal,RSSSF
 2005-06-0149,WA Tlemcen,Benmoussa,74,,penalti,RSSSF
@@ -3717,7 +3692,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0197,ASO Chlef,Ali Hadji,38,,normal,RSSSF
 2005-06-0197,ASO Chlef,Balbone,41,,normal,RSSSF
 2005-06-0197,CS Constantine,Djabelkheir,49,,normal,RSSSF
-2005-06-0198,MC Oran,Khedis 20,,,contra,RSSSF
+2005-06-0198,MC Oran,Khedis,20,,contra,RSSSF
 2005-06-0198,MC Oran,Mezouar,37,,normal,RSSSF
 2005-06-0198,MC Oran,Berradja,63,,normal,RSSSF
 2005-06-0198,MC Oran,Benkrama,90,,normal,RSSSF
@@ -3784,8 +3759,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0223,CA Batna,Soltani,34,,normal,RSSSF
 2005-06-0223,CA Batna,Soualah,74,,normal,RSSSF
 2005-06-0223,WA Tlemcen,Taleb,52,,normal,RSSSF
-2005-06-0224,CS Constantine,Derrahi 37epn,,,normal,RSSSF
-2005-06-0224,CS Constantine,Fodhili,45,,penalti,RSSSF
 2005-06-0226,CS Constantine,Medjoudj,12,,penalti,RSSSF
 2005-06-0226,CS Constantine,Djabelkheir,85,,normal,RSSSF
 2005-06-0227,MC Oran,Daoued,10,,normal,RSSSF

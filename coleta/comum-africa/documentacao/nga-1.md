@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 55, de 1972 a 2025/26; 26 sem jogos.
-- **Jogos:** 8906 (8834 com placar); **gols:** 17820; **gols com autor:** 73 (0%); **cartões:** 0.
+- **Jogos:** 8905 (8833 com placar); **gols:** 17816; **gols com autor:** 73 (0%); **cartões:** 0.
 - **Clubes:** 82; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 54 edições; **tabelas publicadas guardadas para conferência:** 801 linhas.
-- **No banco:** sim; **último commit do pacote:** bc5287a6.
+- **Classificação final:** 55 edições; **tabelas publicadas guardadas para conferência:** 802 linhas.
+- **No banco:** ainda não; **último commit do pacote:** bc5287a6.
 - **Observação da competição:** 1ª divisão nigeriana (hoje Nigeria Premier Football League) desde a criação da liga nacional, de 1972 a 2025/26. Sem a Amachree Gold Cup de 1971 (torneio anterior à liga). 2018 e 2019/20 abandonados, sem campeão. Pontos 2-1-0 (vitória, empate, derrota) até 1989; de 1990 a 1994, 3 por vitória, 2 por empate com gols e 1 por empate sem gols; 3-1-0 desde 1995.
 
 ## 2. Edições, fontes e regras
@@ -61,7 +61,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1970s | 8 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 10 | 302 | 92% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 301 | 92% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 11 | 3082 | 100% | 0% | 100% | 0% | 0% | 0% | 1% | 0.0 |
 | 2010s | 10 | 3417 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 2105 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
@@ -73,17 +73,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Número de clubes:**
 
 - 1972: 8 clubes
-- 1973 a 1984: 1 clubes
-- 1985: 0 clubes
-- 1986 a 1988: 1 clubes
+- 1973 a 1988: 1 clubes
 - 1989: 14 clubes
 - 1990: 1 clubes
 - 1991 a 1993: 16 clubes
 - 1994: 17 clubes
-- 1995: 15 clubes
-- 1996 a 1997: 18 clubes
-- 1998: 20 clubes
-- 1999: 18 clubes
+- 1995: 16 clubes
+- 1996 a 1999: 18 clubes
 - 2000 a 2001: 17 clubes
 - 2002 a 2004: 18 clubes
 - 2005 a 2018: 20 clubes
@@ -134,7 +130,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
 - RSSSF: 38 edições
-- lista de campeões da RSSSF: 16 edições
+- lista de campeões da RSSSF: 17 edições
 
 **Observações das edições:**
 
@@ -176,14 +172,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - Enugu Rangers: 9
 - Enyimba: 9
+- Shooting Stars: 5
 - Heartland: 5
 - Kano Pillars: 4
-- Shooting Stars: 3
 - Dolphin: 3
 - Bendel Insurance: 2
 - Julius Berger: 2
 - Mighty Jets: 1
 - Racca Rovers: 1
+- New Nigerian Bank: 1
 - Leventis United: 1
 - Stationery Stores: 1
 - BCC Lions: 1
@@ -195,7 +192,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Akwa United: 1
 - Rivers United: 1
 - Remo Stars: 1
-- Sem campeão: 1985, 1995, 1998, 2018, 2019/20
+- Sem campeão: 2018, 2019/20
 
 **Campeão e vice de cada edição:**
 
@@ -214,7 +211,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1982 | Enugu Rangers | — |
 | 1983 | Shooting Stars | — |
 | 1984 | Enugu Rangers | — |
-| 1985 | — | — |
+| 1985 | New Nigerian Bank | — |
 | 1986 | Leventis United | — |
 | 1987 | Heartland | — |
 | 1988 | Heartland | — |
@@ -224,10 +221,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1992 | Stationery Stores | Shooting Stars |
 | 1993 | Heartland | Bendel Insurance |
 | 1994 | BCC Lions | Shooting Stars |
-| 1995 | — | — |
+| 1995 | Shooting Stars | Gombe United |
 | 1996 | Udoji United | Jasper United |
 | 1997 | Dolphin | Jasper United |
-| 1998 | — | — |
+| 1998 | Shooting Stars | Kwara United |
 | 1999 | Lobi Stars | Heartland |
 | 2000 | Julius Berger | Katsina United |
 | 2001 | Enyimba | Enugu Rangers |
@@ -339,8 +336,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/nga-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 7)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 8)
 
+- **nig95 · 19:** «Shooting Stars                  28  14   6   6» → «Shooting Stars                  26  14   6   6»: 14 + 6 + 6 dá 26 jogos, e os 48 pontos (14 x 3 + 6) também: o 28 é erro de digitação (a linha do campeão não era lida, NGA1-001)
 - **nig92 · 29:** «30 7 11 14» → «30 7 11 12»: Bendel United: 7+11+14 não dá 30 jogos; 33 pontos fecham com 7 vitórias e 11 empates, logo 12 derrotas
 - **nig94 · 22:** «32  13  12   6» → «32  13  12   7»: Berger: 13+12+6 não dá 32 jogos; 58 pontos fecham com 13 vitórias e 12 empates, logo 7 derrotas
 - **nig96 · 24:** «34  15   5  15» → «34  15   5  14»: Nationale: 15+5+15 não dá 34 jogos; 50 pontos fecham com 15 vitórias e 5 empates, logo 14 derrotas
@@ -349,8 +347,10 @@ Registradas em `coleta/nga-1/explicacoes.py`; cada uma também aparece no relat�
 - **nig02 · 128:** «Rounds 6-9 missing» → «Rounds 6 to 9 missing»: nota ("rodadas 6 a 9 faltam"), não é jogo
 - **nig09 · 646:** «following a 13-0 win» → «following a 13 to 0 win»: nota sobre a temporada anterior, não é jogo
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 10)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 12)
 
+- **2010/11 · ogol:1539136:** [data = 2010-12-22] o ogol dá dezembro de 2009 para a 8ª rodada de 2010/11, que começou em novembro de 2010 (NGA1-004)
+- **2010/11 · ogol:1539137:** [data = 2010-12-23] o ogol dá dezembro de 2009 para a 8ª rodada de 2010/11, que começou em novembro de 2010 (NGA1-004)
 - **2005 · nig05:323:** [anulado] a rodada 20 de julho foi anulada e jogada de novo em novembro ("Replay Round 20"); vale o jogo de novembro
 - **2005 · nig05:324:** [anulado] a rodada 20 de julho foi anulada e jogada de novo em novembro ("Replay Round 20"); vale o jogo de novembro
 - **2005 · nig05:325:** [anulado] a rodada 20 de julho foi anulada e jogada de novo em novembro ("Replay Round 20"); vale o jogo de novembro
@@ -367,8 +367,9 @@ Registradas em `coleta/nga-1/explicacoes.py`; cada uma também aparece no relat�
 - **2016 · nig2016:43:** campanha do clube expulso até a expulsão ("record at expulsion"), não é tabela da edição
 - **2016 · nig2016:636:** campanha do clube expulso até a expulsão (repetida no fim da página)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 10)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 11)
 
+- **1995:** A página só traz a tabela "just before end of season" (Shooting Stars 1º, BCC Lions 2º). O vice é o Gombe United, pela decisão D-57 b do Guilherme (09/12/2026), com a nota de que a tabela é de antes do fim.
 - **2009/10:** os jogos vêm do ogol e não fecham com a tabela da RSSSF (que a Wikipédia confirma) em vários clubes: o ogol deve trazer o placar de campo de jogos que a liga decidiu de outro jeito; nenhum placar foi mudado e a classificação é a tabela publicada
 - **2010/11:** os jogos vêm do ogol e não fecham com a tabela da RSSSF (que a Wikipédia confirma) em vários clubes: o ogol deve trazer o placar de campo de jogos que a liga decidiu de outro jeito; nenhum placar foi mudado e a classificação é a tabela publicada
 - **2011/12:** os jogos vêm do ogol e não fecham com a tabela da RSSSF (que a Wikipédia confirma) em vários clubes: o ogol deve trazer o placar de campo de jogos que a liga decidiu de outro jeito; nenhum placar foi mudado e a classificação é a tabela publicada
@@ -418,6 +419,13 @@ ano_inicio da temporada.
 - Autores dos gols quase nenhum; artilheiros, nenhum. Fonte que resolveria: o ogol jogo a jogo (2008/09 em diante).
 - Identidade a conferir: Heartland = Iwuanyanwu Nationale; Dolphin = Eagle Cement; Ifeanyi Ubah = Gabros International; ABS = Bukola Babes; NITEL Vasco = P&T Vasco da Gama; o "Akwa Star..." do ogol de 2011/12 = Akwa United.
 
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/nga-1.md`):
+
+- NGA1-001 (alta) A campeões (títulos que faltam) — 1985; 1995; 1998: RSSSF nigchamp: '1985 New Nigeria Bank (Benin City)', '1995 3SC Shooting Stars (Ibadan)', '1998 3SC Shooting Stars (Ibadan)'; Wikipédia en (Nigeria Premier Football League, 'Champions by season'): 1985 New Nigeria Bank (
+- NGA1-002 (media) B classificação / C jogos (jogo de outra divisão) — 1998: RSSSF nig98 linhas 255-257: 'Second Division Playoff Final: Kwara Stars FC (Ilorin) 3-1 Wikki Tourists (Bauchi)'; a tabela final ('reported by African Soccer') tem 18 clubes; os dois foram promovidos para 1999. | SUGESTÃ
+- NGA1-003 (media) A método (campeão em duas fontes) — todas (e tan-1, ang-1, cod-1, sdn-1, mli-1): data/coleta/<slug>/pacote/conferencia.csv (observação 'campeão X (RSSSF: X; Wikipédia: -)'); coleta/<slug>/wiki_tabelas.py campeoes() devolve {} ('sem lista de campeões da Wikipédia'). Há listas: Wikipédia en 'Nigeria Pr
+- NGA1-004 (baixa) C datas (ano errado, ogol) — 2010/11: ogol 1539136 e 1539137 gravados com o ano anterior; a rodada 8 inteira é de 22-23/12/2010 (ogol 1539135, 1539138...). | SUGESTÃO: 2010-12-22 e 2010-12-23; fonte: data/coleta/nga-1/ogol (ids 1539135-1539143) ; mexer em: c
+
 ## 10. Arquivos e comandos
 
 Código em `coleta/nga-1/`:
@@ -436,7 +444,7 @@ Código em `coleta/nga-1/`:
 | `ler_rsssf.py` | Lê os jogos de cada edição: trechos das páginas da RSSSF (data/coleta/nga-1/rsssf/) com o leitor comum (rsssf_africa), |
 | `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
-| `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/nga-1/wikipedia/en_<temporada>.txt). A lista de campeões e a de artilheiros ficam vazias: o artigo da |
+| `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/nga-1/wikipedia/en_<temporada>.txt). A lista de campeões vem do artigo da liga (2ª fonte do campeão); a de artilheiros fica vazia. |
 
 - Fontes baixadas: `data/coleta/nga-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-nga-1/`.
 - Pacote: `data/coleta/nga-1/pacote/`; relatório: `docs/coleta/nga-1.md`.

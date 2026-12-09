@@ -107,7 +107,7 @@ Gerado por `python coleta/tun-1/importar.py`. Pacote em `data/coleta/tun-1/pacot
 | 2007/08 | 14 | 186 (186) | 374 | 2 | 1 / 0 | Club Africain | pontos corridos |
 | 2008/09 | 14 | 182 (182) | 358 | 0 | 1 / 0 | Espérance de Tunis | pontos corridos |
 | 2009/10 | 14 | 182 (182) | 416 | 0 | 1 / 0 | Espérance de Tunis | pontos corridos |
-| 2010/11 | 14 | 182 (182) | 402 | 376 | 1 / 0 | Espérance de Tunis | pontos corridos |
+| 2010/11 | 14 | 182 (182) | 402 | 385 | 1 / 0 | Espérance de Tunis | pontos corridos |
 | 2011/12 | 16 | 240 (240) | 560 | 0 | 1 / 0 | Espérance de Tunis | pontos corridos |
 | 2012/13 | 16 | 130 (130) | 276 | 0 | 3 / 0 | CS Sfaxien | 2 grupos + jogos de classificação + fase final |
 | 2013/14 | 16 | 240 (240) | 440 | 0 | 1 / 0 | Espérance de Tunis | pontos corridos |
@@ -560,13 +560,14 @@ Gerado por `python coleta/tun-1/importar.py`. Pacote em `data/coleta/tun-1/pacot
 
 ### 2007/08
 
-- ogol: 74 jogos casados (edição 2103 do ogol, 182 jogos)
+- ogol: 182 jogos casados (edição 2103 do ogol, 182 jogos)
 - placar diferente no ogol — Espérance de Tunis x CA Bizertin (2007-12-02): RSSSF 1-2, ogol 0-2; fica o da RSSSF
+- placar diferente no ogol — CA Bizertin x Jendouba Sport (2008-05-22): RSSSF 2-0, ogol 1-0; fica o da RSSSF
 - abandonado/suspenso, sem valer — Espérance de Tunis Stade Gabésien (2007-10-13): abandoned at 1-0 in 24' due to rain
 - abandonado/suspenso, sem valer — CS Hammam-Lif CA Bizertin (2007-10-13): abandoned at 0-0 in 48' due to rain
 - abandonado/suspenso, sem valer — AS Marsa EGS Gafsa (2007-10-13): abandoned at 1-1 in 34' due to rain
-- decidido fora de campo — CS Sfaxien Espérance de Tunis (2009-12-29): awarded 0-2; abandoned at 0-2 in 85',
-- abandonado/suspenso, sem valer — Olympique Béja ES Zarzis (2009-12-30): abandoned at 0-0 in 19' due to rain
+- decidido fora de campo — CS Sfaxien Espérance de Tunis (2007-12-29): awarded 0-2; abandoned at 0-2 in 85',
+- abandonado/suspenso, sem valer — Olympique Béja ES Zarzis (2007-12-30): abandoned at 0-0 in 19' due to rain
 
 ### 2008/09
 
@@ -583,20 +584,24 @@ Gerado por `python coleta/tun-1/importar.py`. Pacote em `data/coleta/tun-1/pacot
 
 ### 2010/11
 
-- ogol: 70 jogos casados (edição 15782 do ogol, 182 jogos)
-- decidido fora de campo — AS Marsa Stade Tunisien (2012-06-29): awarded 0-2; actual score 1-1
+- ogol: 161 jogos casados (edição 15782 do ogol, 182 jogos)
+- placar diferente no ogol — Olympique Béja x AS Marsa (2011-04-17): RSSSF 2-1, ogol 2-0; fica o da RSSSF
+- data diferente no ogol — ES Zarzis x Stade Tunisien: RSSSF 2011-05-12, ogol 2011-05-08; fica a da RSSSF
+- decidido fora de campo — AS Marsa Stade Tunisien (2011-06-29): awarded 0-2; actual score 1-1
 
 ### 2011/12
 
-- ogol: 8 jogos casados (edição 33960 do ogol, 240 jogos)
-- decidido fora de campo — Club Africain AS Gabès (2013-05-23): awarded 0-2
-- decidido fora de campo — Stade Tunisien Club Africain (2013-06-03): awarded 2-0
+- ogol: 240 jogos casados (edição 33960 do ogol, 240 jogos)
+- placar diferente no ogol — Olympique Béja x EGS Gafsa (2012-09-23): RSSSF 1-0, ogol 0-0; fica o da RSSSF
+- decidido fora de campo — Club Africain AS Gabès (2012-05-23): awarded 0-2
+- decidido fora de campo — Stade Tunisien Club Africain (2012-06-03): awarded 2-0
 
 ### 2012/13
 
-- ogol: 56 jogos casados (edição 54917 do ogol, 125 jogos)
+- ogol: 123 jogos casados (edição 54917 do ogol, 125 jogos)
+- data diferente no ogol — Stade Gabésien x CS Sfaxien: RSSSF 2013-03-03, ogol 2013-03-13; fica a da RSSSF
 - decidido fora de campo — Club Africain Olympique du Kef (2013-04-14): awarded 2-0, forfait Kef
-- decidido fora de campo — Stade Gabésien CS Sfaxien (2014-03-03): awarded 0-2; abandoned at 2-1 in 75'
+- decidido fora de campo — Stade Gabésien CS Sfaxien (2013-03-03): awarded 0-2; abandoned at 2-1 in 75'
 
 ### 2013/14
 
@@ -615,8 +620,6 @@ Gerado por `python coleta/tun-1/importar.py`. Pacote em `data/coleta/tun-1/pacot
 
 - ogol: 240 jogos casados (edição 88961 do ogol, 240 jogos)
 - placar diferente no ogol — ES Métlaoui x Étoile du Sahel (2015-09-16): RSSSF 2-0, ogol 1-0; fica o da RSSSF
-- data diferente no ogol — Stade Gabésien x EO Sidi Bouzid: RSSSF 2016-05-15, ogol 2016-05-25; fica a da RSSSF
-- data diferente no ogol — Espérance de Tunis x Étoile du Sahel: RSSSF 2016-05-15, ogol 2016-05-25; fica a da RSSSF
 - decidido fora de campo — CA Bizertin JS Kairouan (2015-10-16): awarded 2-0, originally 1-1; Kairouan used
 - decidido fora de campo — EO Sidi Bouzid Espérance de Tunis (2015-12-16): awarded 0-2; abandoned at 0-2
 - decidido fora de campo — AS Kasserine AS Marsa (2016-05-08): awarded 0-2; originally 3-1; AS Kasserine
@@ -644,43 +647,43 @@ Gerado por `python coleta/tun-1/importar.py`. Pacote em `data/coleta/tun-1/pacot
 
 ### 2018/19
 
-- ogol: 77 jogos casados (edição 125633 do ogol, 182 jogos)
+- ogol: 182 jogos casados (edição 125633 do ogol, 182 jogos)
 - decidido fora de campo — US Monastir ES Métlaoui (2018-11-25): awarded 0-2; abandoned at 0-1 in 45'
-- decidido fora de campo — Stade Gabésien US Ben Guerdane (2020-05-18): awarded 0-2, abandoned at 1-0 in 85' after
-- decidido fora de campo — Stade Tunisien Étoile du Sahel (2020-05-30): awarded 0-2; abandoned at 0-1 in 42' due
+- decidido fora de campo — Stade Gabésien US Ben Guerdane (2019-05-18): awarded 0-2, abandoned at 1-0 in 85' after
+- decidido fora de campo — Stade Tunisien Étoile du Sahel (2019-05-30): awarded 0-2; abandoned at 0-1 in 42' due
 
 ### 2019/20
 
-- ogol: 28 jogos casados (edição 136688 do ogol, 182 jogos)
+- ogol: 119 jogos casados (edição 136688 do ogol, 182 jogos)
 
 ### 2020/21
 
-- ogol: 26 jogos casados (edição 148901 do ogol, 180 jogos)
+- ogol: 178 jogos casados (edição 148901 do ogol, 180 jogos)
 
 ### 2021/22
 
-- ogol: 154 jogos casados (edição 159276 do ogol, 156 jogos)
+- ogol: 156 jogos casados (edição 159276 do ogol, 156 jogos)
 
 ### 2022/23
 
-- ogol: 32 jogos casados (edição 168524 do ogol, 198 jogos)
-- decidido fora de campo — Stade Tunisien Étoile du Sahel (2024-02-02): awarded 0-2; abandoned at 0-1 in 69' due
-- decidido fora de campo — US Ben Guerdane CS Sfaxien (2024-04-16): awarded 2-0; originally 1-2, Sfaxien
-- decidido fora de campo — Olympique Béja Club Africain (2024-05-31): awarded 0-2; abandoned at 0-0
+- ogol: 196 jogos casados (edição 168524 do ogol, 198 jogos)
+- placar diferente no ogol — ES Métlaoui x CA Bizertin (2023-05-14): RSSSF 0-0, ogol 0-2; fica o da RSSSF
+- decidido fora de campo — Stade Tunisien Étoile du Sahel (2023-02-02): awarded 0-2; abandoned at 0-1 in 69' due
+- decidido fora de campo — US Ben Guerdane CS Sfaxien (2023-04-16): awarded 2-0; originally 1-2, Sfaxien
+- decidido fora de campo — Olympique Béja Club Africain (2023-05-31): awarded 0-2; abandoned at 0-0
 
 ### 2023/24
 
 - ogol: 171 jogos casados (edição 176513 do ogol, 171 jogos)
 - data diferente no ogol — US Monastir x CS Sfaxien: RSSSF 2024-05-31, ogol 2024-05-26; fica a da RSSSF
-- data diferente no ogol — AS Solimane x AS Marsa: RSSSF 2024-06-14, ogol 2024-06-19; fica a da RSSSF
 
 ### 2024/25
 
-- ogol: 103 jogos casados (edição 189100 do ogol, 240 jogos)
+- ogol: 240 jogos casados (edição 189100 do ogol, 240 jogos)
 - decidido fora de campo — US Ben Guerdane Club Africain (2024-08-31): awarded 0-2, originally 2-2
 - decidido fora de campo — ES Zarzis Stade Tunisien (2024-09-01): awarded 2-0, originally 1-1
 - anulado — EGS Gafsa 1-1 Étoile du Sahel (2024-12-29): annulled; temporarily awarded 0-2
-- decidido fora de campo — EGS Gafsa CS Sfaxien (2024-02-12): awarded 0-2, originally 0-1
+- decidido fora de campo — EGS Gafsa CS Sfaxien (2025-02-12): awarded 0-2, originally 0-1
 
 ### 2025/26
 

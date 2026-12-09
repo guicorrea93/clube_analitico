@@ -6,19 +6,19 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 | Competição | Edições | Sem jogos | Jogos | Gols c/ autor | Cartões | Clubes | Edições ok / div. | No banco | Commit | Achados abertos | Ficha |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Campeonato Egípcio | 73 (1948/49–2025/26) | 13 | 11574 | 3068 | 0 | 74 | 42 / 12 | sim | 06635c89 | 0 | [egy-1](egy-1.md) |
-| Campeonato Marroquino | 110 (1915/16–2025/26) | 41 | 11736 | 18 | 0 | 100 | 35 / 20 | sim | 786998de | 0 | [mar-1](mar-1.md) |
-| Campeonato Tunisiano | 109 (1907–2025/26) | 56 | 8092 | 771 | 0 | 74 | 34 / 10 | sim | 786998de | 0 | [tun-1](tun-1.md) |
-| Campeonato Argelino | 64 (1962/63–2025/26) | 0 | 15210 | 3829 | 0 | 81 | 22 / 39 | sim | b09bbaa5 | 0 | [alg-1](alg-1.md) |
-| Campeonato Sul-Africano | 55 (1971–2025/26) | 22 | 8108 | 4721 | 0 | 89 | 28 / 1 | sim | b7555945 | 0 | [rsa-1](rsa-1.md) |
-| Campeonato Nigeriano | 55 (1972–2025/26) | 26 | 8906 | 73 | 0 | 82 | 13 / 8 | sim | bc5287a6 | 0 | [nga-1](nga-1.md) |
-| Campeonato Ganês | 65 (1958–2025/26) | 39 | 6069 | 294 | 0 | 137 | 20 / 4 | sim | cd02564c | 0 | [gha-1](gha-1.md) |
-| Campeonato Camaronês | 66 (1961–2026) | 37 | 6804 | 1138 | 0 | 85 | 22 / 3 | sim | e7f2bfa8 | 0 | [cmr-1](cmr-1.md) |
-| Campeonato Tanzaniano | 62 (1965–2025/26) | 32 | 5929 | 1299 | 0 | 82 | 21 / 1 | sim | a22036fc | 0 | [tan-1](tan-1.md) |
-| Campeonato Angolano | 48 (1979–2025/26) | 17 | 6488 | 440 | 0 | 93 | 27 / 3 | sim | ce3dedc8 | 0 | [ang-1](ang-1.md) |
-| Campeonato da RD Congo | 63 (1964–2025/26) | 21 | 4451 | 640 | 0 | 126 | 19 / 10 | sim | ce3dedc8 | 0 | [cod-1](cod-1.md) |
-| Campeonato Sudanês | 61 (1962–2026) | 35 | 4497 | 21 | 0 | 53 | 24 / 0 | sim | c5fe5c56 | 0 | [sdn-1](sdn-1.md) |
-| Campeonato Maliano | 56 (1966–2025/26) | 32 | 4554 | 445 | 0 | 52 | 19 / 2 | não | — | 0 | [mli-1](mli-1.md) |
+| Campeonato Egípcio | 73 (1948/49–2025/26) | 13 | 11574 | 3068 | 0 | 74 | 42 / 12 | não | 06635c89 | 6 | [egy-1](egy-1.md) |
+| Campeonato Marroquino | 110 (1915/16–2025/26) | 41 | 11736 | 13 | 0 | 100 | 35 / 20 | não | 786998de | 7 | [mar-1](mar-1.md) |
+| Campeonato Tunisiano | 109 (1907–2025/26) | 56 | 8092 | 780 | 0 | 74 | 34 / 10 | não | 786998de | 2 | [tun-1](tun-1.md) |
+| Campeonato Argelino | 64 (1962/63–2025/26) | 0 | 15210 | 3802 | 0 | 81 | 22 / 39 | sim | b09bbaa5 | 4 | [alg-1](alg-1.md) |
+| Campeonato Sul-Africano | 55 (1971–2025/26) | 22 | 8108 | 4696 | 0 | 89 | 28 / 1 | não | b7555945 | 7 | [rsa-1](rsa-1.md) |
+| Campeonato Nigeriano | 55 (1972–2025/26) | 26 | 8905 | 73 | 0 | 82 | 13 / 8 | não | bc5287a6 | 4 | [nga-1](nga-1.md) |
+| Campeonato Ganês | 65 (1958–2025/26) | 39 | 6069 | 292 | 0 | 137 | 20 / 4 | não | cd02564c | 1 | [gha-1](gha-1.md) |
+| Campeonato Camaronês | 66 (1961–2026) | 37 | 6804 | 1136 | 0 | 85 | 22 / 3 | não | e7f2bfa8 | 3 | [cmr-1](cmr-1.md) |
+| Campeonato Tanzaniano | 62 (1965–2025/26) | 32 | 5929 | 1282 | 0 | 82 | 21 / 1 | não | a22036fc | 3 | [tan-1](tan-1.md) |
+| Campeonato Angolano | 48 (1979–2025/26) | 17 | 6488 | 424 | 0 | 93 | 27 / 3 | sim | ce3dedc8 | 9 | [ang-1](ang-1.md) |
+| Campeonato da RD Congo | 63 (1964–2025/26) | 21 | 4451 | 630 | 0 | 126 | 19 / 10 | não | ce3dedc8 | 7 | [cod-1](cod-1.md) |
+| Campeonato Sudanês | 61 (1962–2026) | 35 | 4497 | 21 | 0 | 53 | 24 / 0 | não | c5fe5c56 | 6 | [sdn-1](sdn-1.md) |
+| Campeonato Maliano | 56 (1966–2025/26) | 32 | 4554 | 440 | 0 | 52 | 19 / 2 | não | 372a5ace | 3 | [mli-1](mli-1.md) |
 
 ## Pendências de todas as competições
 

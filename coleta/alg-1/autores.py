@@ -50,17 +50,18 @@ def _lado(lado: str) -> list[dict] | None:
     ultimo: dict | None = None
     for item in _partes(lado):
         item = item.strip(" .;")
+        item = re.sub(r"^(\d{1,3})\s*\(\d\s*pen\)$", r"\1 pen", item)   # "Biscotte 24, 37, 41 (2 pen)": gol de pênalti
         # páginas uruguaias: pênalti e gol contra grudados no minuto ("Cabrera 77pen", "Álvez 31og", "Carboni 14pen, 73pen")
         suf = None
-        if (ms := re.fullmatch(r"(\d{1,3}(?:\+\d)?)(pen|og)", item)) and ultimo:
+        if (ms := re.fullmatch(r"(\d{1,3}(?:\+\d?)?)\s*(pen|og)\.?", item, re.I)) and ultimo:   # ("67 pen", "51Pen")
             g = dict(ultimo)
             g["minuto"], g["acrescimo"] = _minuto(ms.group(1))
-            g["tipo"] = "penalti" if ms.group(2) == "pen" else "contra"
+            g["tipo"] = "penalti" if ms.group(2).lower() == "pen" else "contra"
             gols.append(g)
             continue
         if ms := re.search(r"\s(\d{1,3}(?:\+\d)?)(pen|og)$", item):
             item, suf = f"{item[:ms.start()]} {ms.group(1)}", ms.group(2)
-        if re.fullmatch(r"\d{1,3}(\+\d)?['m]?", item) and ultimo:   # "Pizzuti 35, 56": outro gol do mesmo jogador
+        if re.fullmatch(r"\d{1,3}(\+\d?)?['m]?", item) and ultimo:   # "Pizzuti 35, 56": outro gol do mesmo jogador
             g = dict(ultimo)
             g["minuto"], g["acrescimo"] = _minuto(item)
             gols.append(g)
@@ -87,6 +88,14 @@ def _lado(lado: str) -> list[dict] | None:
             pens = qtd if qtd == 1 else max(pens, 1)
             item = re.sub(r"\((pen|p|pk|penalty)\.?\)", "", item, flags=re.I)
         nome = re.sub(r"\s+", " ", item).strip(" .-()")
+        limpo = _limpa_jogador(nome)
+        if limpo is None:
+            return None
+        nome, m2, a2, p2 = limpo
+        if m2 is not None and minuto is None:
+            minuto, acr = m2, a2
+        if p2 and pens == 0:
+            pens = qtd
         if not nome or not re.search(r"[A-Za-zÀ-ÿ]{2}", nome) or len(nome) > 40:
             return None
         for k in range(qtd):
@@ -95,6 +104,36 @@ def _lado(lado: str) -> list[dict] | None:
             gols.append(g)
         ultimo = {"jogador": nome, "tipo": "contra" if tipo == "contra" else "normal"}
     return gols
+
+
+def _limpa_jogador(nome: str) -> tuple[str, int | None, int | None, bool] | None:
+    """Nome do jogador sem o que a página cola nele: minuto e pênalti com espaço ("Regan Noble 90+1 pen", "Ricardo Katza
+    43 pen"), placar parcial ("Prince Antwi 2-1"), data de cabeçalho ("May 18] Emmanuel Clottey"), aspas de apelido.
+    (nome, minuto, acréscimo, pênalti); None quando não é nome (nota, "later", "?", "NB", "red card", só números): o jogo
+    fica sem autores em vez de ganhar um autor falso."""
+    nome = nome.replace("\xa0", " ").strip().strip('"“”').rstrip(" .]").strip()
+    nome = re.sub(r"\s*\((?:\d(?:st|nd|rd|th) half|[^)]*\?)\)?", "", nome)   # "(2nd half)", "(Bobatu?)": nota do nome
+    pen = False
+    if (mp := re.search(r"\s*\((\d) ?pen\)$|\s+\(?(pen|p)\)?\.?$", nome, re.I)):   # "41 (2 pen)", "Love pen"
+        pen, nome = True, nome[:mp.start()].strip()
+    nome = re.sub(r"\(\s*(?=\d+\s*$)", " ", nome)   # "(81" sem o fecha-parêntese
+    if "]" in nome:
+        antes, depois = nome.rsplit("]", 1)
+        if not re.fullmatch(r"\s*\[?[A-Za-z]{3,9}\.?\s*\d{1,2}\s*", antes):
+            return None
+        nome = depois.strip()
+    if re.search(r"\b(later|NB|N\.B|red card|yellow|sent off|ineligible|invasion|abandon|awarded|missed)\b|[;?\[\]:]", nome,
+                 re.I):
+        return None
+    nome = re.sub(r"\s+\d{1,2}-\d{1,2}$", "", nome)
+    minuto = acr = None
+    m = re.search(r"\s+(\d{1,3})(?:\+(\d{1,2})?)?\s*(?:'|’|min\b|m\b)?\s*(pen|pe|pk|p)?\.?$", nome, re.I)
+    if m:
+        minuto, acr, pen = int(m.group(1)), int(m.group(2)) if m.group(2) else None, pen or bool(m.group(3))
+        nome = nome[:m.start()].strip()
+    if not re.search(r"[A-Za-zÀ-ÿ]{2}", nome) or re.search(r"\d", nome):
+        return None
+    return nome, minuto, acr, pen
 
 
 def _minuto(s: str) -> tuple[int | None, int | None]:

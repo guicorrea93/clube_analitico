@@ -27,7 +27,7 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 | 1982 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Enugu Rangers | sem jogos (só o campeão) |
 | 1983 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Shooting Stars | sem jogos (só o campeão) |
 | 1984 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Enugu Rangers | sem jogos (só o campeão) |
-| 1985 | 0 | 0 (0) | 0 | 0 | 0 / 0 | — | sem jogos (só o campeão) |
+| 1985 | 1 | 0 (0) | 0 | 0 | 0 / 0 | New Nigerian Bank | sem jogos (só o campeão) |
 | 1986 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Leventis United | sem jogos (só o campeão) |
 | 1987 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Heartland | sem jogos (só o campeão) |
 | 1988 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Heartland | sem jogos (só o campeão) |
@@ -37,10 +37,10 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 | 1992 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Stationery Stores | sem jogos (só a tabela final) |
 | 1993 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Heartland | sem jogos (só a tabela final) |
 | 1994 | 17 | 0 (0) | 0 | 0 | 0 / 0 | BCC Lions | sem jogos (só a tabela final) |
-| 1995 | 15 | 0 (0) | 0 | 0 | 0 / 0 | — | sem jogos (só a tabela final) |
+| 1995 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Shooting Stars | sem jogos (só a tabela final) |
 | 1996 | 18 | 0 (0) | 0 | 0 | 0 / 0 | Udoji United | sem jogos (só a tabela final) |
 | 1997 | 18 | 0 (0) | 0 | 0 | 0 / 0 | Dolphin | sem jogos (só a tabela final) |
-| 1998 | 20 | 116 (116) | 250 | 0 | 0 / 0 | — | jogos incompletos (só os resultados que a página traz) |
+| 1998 | 18 | 115 (115) | 246 | 0 | 0 / 0 | Shooting Stars | jogos incompletos (só os resultados que a página traz) |
 | 1999 | 18 | 186 (186) | 341 | 0 | 0 / 0 | Lobi Stars | jogos incompletos (só os resultados que a página traz) |
 | 2000 | 17 | 210 (210) | 393 | 4 | 0 / 0 | Julius Berger | jogos incompletos (só os resultados que a página traz) |
 | 2001 | 17 | 251 (251) | 488 | 0 | 0 / 0 | Enyimba | jogos incompletos (só os resultados que a página traz) |
@@ -127,7 +127,6 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 ### 1985
 
 - a RSSSF só traz o campeão
-- clube da lista de campeões da RSSSF não reconhecido: New Nigeria Bank
 
 ### 1986
 
@@ -167,8 +166,8 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 
 ### 1995
 
+- A página só traz a tabela "just before end of season" (Shooting Stars 1º, BCC Lions 2º). O vice é o Gombe United, pela decisão D-57 b do Guilherme (09/12/2026), com a nota de que a tabela é de antes do fim.
 - a RSSSF só traz a tabela final
-- clube da lista de campeões da RSSSF não reconhecido: 3SC Shooting Stars
 
 ### 1996
 
@@ -181,7 +180,6 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 ### 1998
 
 - jogos incompletos (só os resultados que a página traz)
-- clube da lista de campeões da RSSSF não reconhecido: 3SC Shooting Stars
 
 ### 1999
 
@@ -209,7 +207,7 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 - decidido fora de campo — Jasper United Enyimba (2001-05-06): awarded 0-3 (inferred); abandoned at 0-1
 - W.O./pontos para o mandante — Plateau United Ifeanyi Ubah (2001-06-02): bt
 - decidido fora de campo — Ifeanyi Ubah Katsina United (2001-06-10): awarded 3-0; Katsina dns
-- W.O./pontos para o mandante — Plateau United Jasper United (2001-06-17): bt
+- W.O./pontos para o mandante — Plateau United Jasper United (2001-12-05): bt
 
 ### 2002
 
@@ -279,7 +277,7 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 
 - decidido fora de campo — Niger Tornadoes Kwara United (2007-04-28): awarded 0-3; abandoned at 1-2 in 80'
 - abandonado/suspenso, sem valer — Akwa United Enyimba (2007-03-25): abandoned at 2-1 due to crowd trouble,
-- abandonado/suspenso, sem valer — Akwa United Enyimba (2007-03-25): abandoned after 30' due to torrential rain May 14, replay; jogo repetido (o primeiro foi suspenso)
+- abandonado/suspenso, sem valer — Akwa United Enyimba (2007-05-13): abandoned after 30' due to torrential rain; jogo repetido (o primeiro foi suspenso)
 - decidido fora de campo — Enyimba El-Kanemi Warriors (2007-05-16): awarded 3-0, El-Kanemi dns
 
 ### 2007/08
@@ -294,11 +292,11 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 - abandonado/suspenso, sem valer — Gombe United Jigawa Golden Stars (2008-04-09): abandoned at 1-0; replay
 - decidido fora de campo — Heartland Bendel Insurance (2008-03-12): awarded 3-0, originally 1-0
 - decidido fora de campo — Sunshine Stars Sharks (2008-04-05): awarded 3-0; originally 0-0,
-- decidido fora de campo — Kwara United Niger Tornadoes (2008-04-19): awarded 3-0, Tornadoes walked May 15]                                          off at 1-1; later replay ordered
+- decidido fora de campo — Kwara United Niger Tornadoes (2008-04-19): awarded 3-0, Tornadoes walked
 
 ### 2008/09
 
-- ogol: 368 jogos casados (edição 4392 do ogol, 380 jogos)
+- ogol: 367 jogos casados (edição 4392 do ogol, 380 jogos)
 - data diferente no ogol — Warri Wolves x Kano Pillars: RSSSF 2009-05-13, ogol 2009-05-07; fica a da RSSSF
 - decidido fora de campo — Nasarawa United Bayelsa United (2008-12-14): awarded 0-3; abandoned at
 - decidido fora de campo — Lobi Stars Enugu Rangers (2009-02-15): awarded 3-0, originally 1-1;
@@ -350,6 +348,8 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 - provável jogo da diferença: Niger Tornadoes 0-0 Kaduna United (2011-02-26, ogol:1539240); com 1-0 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
 - provável jogo da diferença: Kaduna United 3-1 Niger Tornadoes (2011-07-05, ogol:1539434); com 3-2 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
 - provável jogo da diferença: Kaduna United 2-0 Zamfara United (2011-07-03, ogol:1539362); com 2-1 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
+- corrigido — Dolphin x Kwara United (2010-12-22): o ogol dá dezembro de 2009 para a 8ª rodada de 2010/11, que começou em novembro de 2010 (NGA1-004)
+- corrigido — JUTH x Heartland (2010-12-23): o ogol dá dezembro de 2009 para a 8ª rodada de 2010/11, que começou em novembro de 2010 (NGA1-004)
 
 ### 2011/12
 
@@ -510,7 +510,7 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 
 ### 2016
 
-- ogol: 357 jogos casados (edição 95931 do ogol, 380 jogos)
+- ogol: 360 jogos casados (edição 95931 do ogol, 380 jogos)
 - jogos do Giwa anulados: Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados
 - tabela nig2016:43 fora da conferência: campanha do clube expulso até a expulsão ("record at expulsion"), não é tabela da edição
 - tabela nig2016:636 fora da conferência: campanha do clube expulso até a expulsão (repetida no fim da página)
@@ -527,7 +527,7 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 - abandonado/suspenso, sem valer — Abia Warriors Lobi Stars (2016-04-10): abandoned at 1-0 in 35' due to heavy rain
 - anulado — Plateau United 2-0 Giwa (2016-04-10): annulled; Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados
 - anulado — Giwa Enugu Rangers (2016-04-17): abandoned at 0-1 in 74' due to; Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados
-- anulado — Giwa 0-1 Enugu Rangers (2016-04-27): annulled; remaining 16'; Giwa failed to show; Jun 22]                                             originally result at abandonment Apr 17 stood; jogo repetido (o primeiro foi suspenso); Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados
+- anulado — Giwa 0-1 Enugu Rangers (2016-04-27): annulled; remaining 16'; Giwa failed to show;; jogo repetido (o primeiro foi suspenso); Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados
 - anulado — Warri Wolves 2-0 Giwa (2016-04-24): annulled; Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados
 - anulado — Giwa Wikki Tourists (2016-05-01): awarded 0-3; later annulled; Giwa failed; Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados
 - anulado — Abia Warriors 1-0 Giwa (2016-05-07): annulled; Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados

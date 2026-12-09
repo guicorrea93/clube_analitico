@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 56, de 1966 a 2025/26; 32 sem jogos.
-- **Jogos:** 4554 (4412 com placar); **gols:** 9569; **gols com autor:** 445 (5%); **cartões:** 0.
+- **Jogos:** 4554 (4412 com placar); **gols:** 9569; **gols com autor:** 440 (5%); **cartões:** 0.
 - **Clubes:** 52; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 55 edições; **tabelas publicadas guardadas para conferência:** 387 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 372a5ace.
 - **Observação da competição:** Campeonato nacional do Mali de 1966 a 2025/26, como a lista de campeões da RSSSF: de 1966 a 1980 entre os clubes de Bamako; desde 1980/81, o Championnat National (Ligue 1 desde 2021/22). 1990/91 (golpe de Estado) e 2017 (abandonado) sem campeão; 1977, 1978, 1993/94 e 2018 sem campeonato.
 
 ## 2. Edições, fontes e regras
@@ -326,6 +326,12 @@ ano_inicio da temporada.
 - 2009/10: a tabela conta 2 gols sofridos por clube nas derrotas dadas aos dois da rodada 14 (o pacote não tem esses gols) e um Police x ASKO sem placar. 2023/24: um placar (AFE x Black Stars) que só a tabela indica.
 - Autores dos gols só em parte de 2007/08 a 2009/10; artilheiros e cartões, nenhum. O ogol só tem jogos das temporadas mais recentes (conferência).
 
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/mli-1.md`):
+
+- MLI1-002 (media) C datas (ano errado) — 1999/00; 2007/08; 2013/14; 2014/15: RSSSF mali2000, mali08, mali2014 e mali2015 (rodadas em ordem; jogos do fim da temporada) | SUGESTÃO: esses meses no ano de fim (2000, 2008, 2014, 2015); fonte: https://www.rsssf.org/tablesm/mali2014.html ; mexer em: o a
+- MLI1-003 (alta) A títulos de 1990/91 e 1993/94 — 1990/91; 1993/94: Prova nova: a FIFA (FIFA+, 'The path of Stade Malien to the Ligue 1 Pro Orange 2024/25 title', vista pelo resultado de busca; a página deu 503) chama o título de 2024/25 de 24º do Stade Malien, empatado com o Djoliba (24
+- MLI1-004 (baixa) D artilheiros — 2002/03; 2007; 2008/09; 2021/22: A RSSSF tem 'Topscorer' em mali03, mali07, mali09 e mali2022 | SUGESTÃO: preencher artilheiros.csv onde a fonte tem; fonte: https://www.rsssf.org/tablesm/mali2022.html ; mexer em: coleta/mli-1/importar.py
+
 ## 10. Arquivos e comandos
 
 Código em `coleta/mli-1/`:
@@ -344,7 +350,7 @@ Código em `coleta/mli-1/`:
 | `ler_rsssf.py` | Lê os jogos de cada edição: trechos das páginas da RSSSF (data/coleta/mli-1/rsssf/) com o leitor comum (rsssf_africa), |
 | `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
-| `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/mli-1/wikipedia/en_<temporada>.txt). A lista de campeões e a de artilheiros ficam vazias: o artigo da |
+| `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/mli-1/wikipedia/en_<temporada>.txt). A lista de campeões vem do artigo da liga (2ª fonte do campeão); a de artilheiros fica vazia. |
 
 - Fontes baixadas: `data/coleta/mli-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-mli-1/`.
 - Pacote: `data/coleta/mli-1/pacote/`; relatório: `docs/coleta/mli-1.md`.

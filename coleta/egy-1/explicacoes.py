@@ -31,7 +31,12 @@ EXTRAS: dict[str, list[dict]] = {
                  "fonte_id": "egy94: tabela final",
                  "obs": "jogo do returno que falta no ogol (o da 6ª rodada também foi 1-1); o placar sai da tabela"}],
 }
-CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {}
+CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
+    ("egy94", 27): ("13.Marrekh       26  2 14  9", "13.Marrekh       26  3 14  9",
+                    "a linha soma 25 jogos e não era lida; com 3 vitórias fecha os 26 jogos e os 20 pontos (2 por vitória "
+                    "em 1993/94), como os jogos do ogol e a tabela da Wikipédia em inglês (a fr diz 2-14-10, que dá 18 "
+                    "pontos) (EGY1-003)"),
+}
 CORRIGE: dict[tuple[str, str], dict] = {
     ("1948/49", "egy49:43"): {"data": None, "motivo": "desempate do 2º lugar sem data na página (a data lida era a da "
                                                       "rodada de cima)"},

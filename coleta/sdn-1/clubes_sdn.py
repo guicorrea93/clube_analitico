@@ -35,7 +35,7 @@ KAS = ("Kassala", "Kassala")
 _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("Al-Hilal de Omdurman II", r"(al )?hilal (ii( omdurman)?|om ii)$", OMD, 1900, 2100),
     ("Al-Merreikh II", r"(al )?m[ei]rr?[ei]+kh (ii( omdurman)?|om ii)$", OMD, 1900, 2100),
-    ("Al-Hilal de Port Sudan", r"(al )?hilal( al sahel)?( p| ps| port sudan)$|(al )?hilal al sahel$", PS, 1900, 2100),
+    ("Al-Hilal de Port Sudan", r"(al )?hilal( al sahel)?( p| ps| port so?ud[ao]n)$|(al )?hilal al sahel$", PS, 1900, 2100),
     ("Al-Hilal de Kaduqli", r"(al )?hilal (kd|kaduqli)$", ("Kaduqli", "Cordofão do Sul"), 1900, 2100),
     ("Al-Hilal de Kaduqli", r"(al )?hilal k$", ("Kaduqli", "Cordofão do Sul"), 2008, 2016),
     ("Al-Hilal de Karima", r"(al )?hilal (ka|karima)$", ("Karima", "Norte"), 1900, 2100),
@@ -63,7 +63,7 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("Al-Amir de Cartum", r"(al )?amir( khartoum)?$", KHA, 1900, 2100),
     ("Al-Fajr de El Obeid", r"(al )?fajr( obayed)?$", ("El Obeid", "Cordofão do Norte"), 1900, 2100),
     ("Al-Falah de Atbara", r"(al )?falah( atbara)?$", ATB, 1900, 2100),
-    ("Al-Mawrada", r"(al )?mawrada( omdurman)?$", OMD, 1900, 2100),
+    ("Al-Mawrada", r"(al )?m[ao][wu]?rada( sc)?( omdurman)?$", OMD, 1900, 2100),
     ("Al-Merghani", r"(al )?m[ei]rghani( kass?ala)?$", KAS, 1900, 2100),
     ("Al-Nil de Shendi", r"(al )?nil shandi$", ("Shendi", "Nilo"), 1900, 2100),
     ("Al-Nil de Shendi", r"(al )?nil$", ("Shendi", "Nilo"), 2016, 2016),

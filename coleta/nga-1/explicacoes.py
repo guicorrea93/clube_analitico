@@ -13,6 +13,9 @@ EXTRAS: dict[str, list[dict]] = {}
 # linhas da tabela em que vitórias + empates + derrotas não dão o número de jogos (a linha não era lida); os pontos (3 por
 # vitória, 2 por empate com gols e 1 por empate sem gols) dizem qual número está errado
 CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
+    ("nig95", 19): ("Shooting Stars                  28  14   6   6", "Shooting Stars                  26  14   6   6",
+                    "14 + 6 + 6 dá 26 jogos, e os 48 pontos (14 x 3 + 6) também: o 28 é erro de digitação (a linha do "
+                    "campeão não era lida, NGA1-001)"),
     ("nig92", 29): ("30 7 11 14", "30 7 11 12", "Bendel United: 7+11+14 não dá 30 jogos; 33 pontos fecham com 7 vitórias e "
                     "11 empates, logo 12 derrotas"),
     ("nig94", 22): ("32  13  12   6", "32  13  12   7", "Berger: 13+12+6 não dá 32 jogos; 58 pontos fecham com 13 vitórias "
@@ -28,6 +31,9 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
 }
 _R2005 = "a rodada 20 de julho foi anulada e jogada de novo em novembro (\"Replay Round 20\"); vale o jogo de novembro"
 CORRIGE: dict[tuple[str, str], dict] = {
+    **{("2010/11", f"ogol:{i}"): {"data": d, "motivo": "o ogol dá dezembro de 2009 para a 8ª rodada de 2010/11, que "
+                                                    "começou em novembro de 2010 (NGA1-004)"}
+       for i, d in ((1539136, "2010-12-22"), (1539137, "2010-12-23"))},
     **{("2005", f"nig05:{n}"): {"esp": "anulado", "motivo": _R2005} for n in (323, 324, 325, 326, 327, 329, 330)},
     ("2005", "nig05:448"): {"esp": "abd", "nota": "abandonado com 1-1 (os oficiais foram ameaçados com uma arma); o 0-2 dado "
                                                   "ao Sharks foi revogado e o jogo, repetido em 16/11 (0-4)",
@@ -51,6 +57,8 @@ _OGOL = ("os jogos vêm do ogol e não fecham com a tabela da RSSSF (que a Wikip
 _PUNICAO = ("punição de 3 pontos e 3 gols (\"3 points and 3 goals deducted\"): a tabela desconta os gols, os jogos não; a "
             "classificação é a tabela publicada")
 EXPLICACOES: dict[str, list[str]] = {
+    "1995": ["A página só traz a tabela \"just before end of season\" (Shooting Stars 1º, BCC Lions 2º). O vice é o "
+             "Gombe United, pela decisão D-57 b do Guilherme (09/12/2026), com a nota de que a tabela é de antes do fim."],
     **{t: [_OGOL] for t in ("2009/10", "2010/11", "2011/12")},
     "2005": ["a rodada 20 de julho foi anulada e jogada de novo em novembro; Gateway x Sharks de setembro (0-2 dado e depois "
              "revogado) foi repetido em novembro"],

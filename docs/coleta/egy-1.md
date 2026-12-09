@@ -36,9 +36,9 @@ Gerado por `python coleta/egy-1/importar.py`. Pacote em `data/coleta/egy-1/pacot
 | 1972/73 | 12 | 132 (132) | 216 | 0 | 1 / 0 | Ghazl El-Mahalla | pontos corridos |
 | 1973/74 | 0 | 0 (0) | 0 | 0 | 0 / 0 | — | temporada não terminada |
 | 1974/75 | 18 | 306 (306) | 628 | 0 | 0 / 1 | Al-Ahly | pontos corridos |
-| 1975/76 | 23 | 2 (2) | 5 | 0 | 0 / 0 | Al-Ahly | jogos incompletos (só a final entre os vencedores dos grupos) |
+| 1975/76 | 24 | 2 (2) | 5 | 0 | 0 / 0 | Al-Ahly | jogos incompletos (só a final entre os vencedores dos grupos) |
 | 1976/77 | 15 | 210 (210) | 375 | 0 | 1 / 0 | Al-Ahly | pontos corridos |
-| 1977/78 | 14 | 182 (182) | 306 | 0 | 1 / 1 | Zamalek | pontos corridos |
+| 1977/78 | 14 | 182 (182) | 306 | 0 | 0 / 1 | Zamalek | pontos corridos |
 | 1978/79 | 12 | 132 (132) | 224 | 0 | 1 / 0 | Al-Ahly | pontos corridos |
 | 1979/80 | 16 | 240 (240) | 408 | 0 | 0 / 1 | Al-Ahly | pontos corridos |
 | 1980/81 | 14 | 182 (182) | 322 | 0 | 0 / 1 | Al-Ahly | pontos corridos |
@@ -54,7 +54,7 @@ Gerado por `python coleta/egy-1/importar.py`. Pacote em `data/coleta/egy-1/pacot
 | 1990/91 | 18 | 307 (307) | 497 | 0 | 1 / 0 | Ismaily | pontos corridos + desempate |
 | 1991/92 | 14 | 182 (182) | 286 | 0 | 0 / 1 | Zamalek | pontos corridos |
 | 1992/93 | 14 | 181 (182) | 336 | 0 | 0 / 1 | Zamalek | pontos corridos |
-| 1993/94 | 14 | 183 (183) | 334 | 0 | 2 / 0 | Al-Ahly | pontos corridos + desempate |
+| 1993/94 | 14 | 183 (183) | 334 | 0 | 1 / 0 | Al-Ahly | pontos corridos + desempate |
 | 1994/95 | 14 | 182 (182) | 321 | 0 | 0 / 1 | Al-Ahly | pontos corridos |
 | 1995/96 | 16 | 240 (240) | 447 | 0 | 1 / 0 | Al-Ahly | pontos corridos |
 | 1996/97 | 16 | 240 (240) | 556 | 0 | 0 / 1 | Al-Ahly | pontos corridos |
@@ -222,6 +222,8 @@ Gerado por `python coleta/egy-1/importar.py`. Pacote em `data/coleta/egy-1/pacot
 - tabela publicada x jogos — egy78:14: Zamalek tabela [26, 18, 5, 3, 41, 7] jogos [26, 17, 6, 3, 40, 7] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — egy78:14: Al-Ittihad de Alexandria tabela [26, 9, 10, 7, 18, 19] jogos [26, 9, 10, 7, 19, 20] — a tabela da Wikipédia fecha com os jogos: erro de digitação da tabela da RSSSF (a classificação usa os números dos jogos)
 - tabela publicada x jogos — egy78:14: Suez tabela [26, 10, 7, 9, 19, 20] jogos [26, 10, 7, 9, 20, 21] — a tabela da Wikipédia fecha com os jogos: erro de digitação da tabela da RSSSF (a classificação usa os números dos jogos)
+- tabela publicada x jogos — egy78:14: Factory 36 tabela [26, 3, 9, 14, 12, 26] jogos [26, 3, 10, 13, 12, 25] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- provável jogo da diferença: Factory 36 0-0 Zamalek (1978-02-19, ogol:11801665); com 0-1 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
 
 ### 1978/79
 
@@ -357,28 +359,34 @@ Gerado por `python coleta/egy-1/importar.py`. Pacote em `data/coleta/egy-1/pacot
 
 ### 1999/00
 
-- ogol: 90 jogos casados (edição 37343 do ogol, 182 jogos)
+- ogol: 181 jogos casados (edição 37343 do ogol, 182 jogos)
 - data diferente no ogol — El-Mansoura x Goldy: RSSSF 1999-12-07, ogol 1999-12-17; fica a da RSSSF
+- data diferente no ogol — Zamalek x El-Sharkia: RSSSF 2000-06-18, ogol 2000-06-22; fica a da RSSSF
+- data diferente no ogol — Suez x Al-Ahly: RSSSF 2000-06-18, ogol 2000-06-22; fica a da RSSSF
+- data diferente no ogol — Al-Masry x Ismaily: RSSSF 2000-06-18, ogol 2000-06-22; fica a da RSSSF
+- data diferente no ogol — Dina Farms x El-Mansoura: RSSSF 2000-06-18, ogol 2000-06-22; fica a da RSSSF
+- data diferente no ogol — Goldy x Al-Mokawloon Al-Arab: RSSSF 2000-06-18, ogol 2000-06-22; fica a da RSSSF
+- data diferente no ogol — El-Qanah x Aluminium: RSSSF 2000-06-18, ogol 2000-06-22; fica a da RSSSF
+- data diferente no ogol — El-Koroum x Al-Ittihad de Alexandria: RSSSF 2000-06-18, ogol 2000-06-22; fica a da RSSSF
 
 ### 2000/01
 
 - ogol: 146 jogos casados (edição 37342 do ogol, 182 jogos)
-- data diferente no ogol — Ismaily x Dina Farms: RSSSF 2000-11-02, ogol 2000-10-29; fica a da RSSSF
 - data diferente no ogol — Ismaily x Al-Ittihad de Alexandria: RSSSF 2000-12-04, ogol 2000-12-11; fica a da RSSSF
 
 ### 2001/02
 
-- ogol: 51 jogos casados (edição 37341 do ogol, 182 jogos)
+- ogol: 162 jogos casados (edição 37341 do ogol, 182 jogos)
 
 ### 2002/03
 
-- ogol: 55 jogos casados (edição 37340 do ogol, 182 jogos)
+- ogol: 181 jogos casados (edição 37340 do ogol, 182 jogos)
 - data diferente no ogol — Ismaily x Aswan: RSSSF 2002-10-04, ogol 2002-09-27; fica a da RSSSF
 - data diferente no ogol — Al-Ahly x El-Mansoura: RSSSF 2002-09-27, ogol 2002-10-04; fica a da RSSSF
 
 ### 2003/04
 
-- ogol: 181 jogos casados (edição 37339 do ogol, 182 jogos)
+- ogol: 182 jogos casados (edição 37339 do ogol, 182 jogos)
 - data diferente no ogol — Baladiyat El-Mahalla x Zamalek: RSSSF 2004-05-11, ogol 2004-05-07; fica a da RSSSF
 
 ### 2004/05
@@ -395,7 +403,7 @@ Gerado por `python coleta/egy-1/importar.py`. Pacote em `data/coleta/egy-1/pacot
 
 ### 2005/06
 
-- ogol: 66 jogos casados (edição 37338 do ogol, 182 jogos)
+- ogol: 155 jogos casados (edição 37338 do ogol, 182 jogos)
 - placar diferente no ogol — ENPPI x Aluminium (2005-08-30): RSSSF 2-1, ogol 3-0; fica o da RSSSF
 
 ### 2006/07
@@ -404,7 +412,7 @@ Gerado por `python coleta/egy-1/importar.py`. Pacote em `data/coleta/egy-1/pacot
 
 ### 2007/08
 
-- ogol: 237 jogos casados (edição 1643 do ogol, 240 jogos)
+- ogol: 238 jogos casados (edição 1643 do ogol, 240 jogos)
 - placar diferente no ogol — Aluminium x Suez Cement (2007-08-25): RSSSF 2-2, ogol 0-0; fica o da RSSSF
 - placar diferente no ogol — Baladiyat El-Mahalla x Telecom Egypt (2007-09-14): RSSSF 0-2, ogol 1-2; fica o da RSSSF
 - data diferente no ogol — Telecom Egypt x Al-Mokawloon Al-Arab: RSSSF 2007-12-07, ogol 2007-12-12; fica a da RSSSF
@@ -413,7 +421,8 @@ Gerado por `python coleta/egy-1/importar.py`. Pacote em `data/coleta/egy-1/pacot
 
 ### 2008/09
 
-- ogol: 39 jogos casados (edição 2387 do ogol, 241 jogos)
+- ogol: 239 jogos casados (edição 2387 do ogol, 241 jogos)
+- placar diferente no ogol — Al-Ittihad de Alexandria x Olympic Club (2009-03-14): RSSSF 4-0, ogol 3-0; fica o da RSSSF
 
 ### 2009/10
 
@@ -455,41 +464,49 @@ Gerado por `python coleta/egy-1/importar.py`. Pacote em `data/coleta/egy-1/pacot
 
 ### 2013/14
 
-- ogol: 110 jogos casados (edição 66069 do ogol, 227 jogos)
-- decidido fora de campo — Zamalek Haras El-Hodoud (2015-01-19): awarded 0-2; originally 1-1 but Zamalek had
+- ogol: 227 jogos casados (edição 66069 do ogol, 227 jogos)
+- decidido fora de campo — Zamalek Haras El-Hodoud (2014-01-19): awarded 0-2; originally 1-1 but Zamalek had
 
 ### 2014/15
 
-- ogol: 101 jogos casados (edição 74103 do ogol, 380 jogos)
-- decidido fora de campo — Al-Mokawloon Al-Arab Al-Nasr do Cairo (2016-07-01): awarded 2-0, Nasr dns
+- ogol: 379 jogos casados (edição 74103 do ogol, 380 jogos)
+- decidido fora de campo — Al-Mokawloon Al-Arab Al-Nasr do Cairo (2015-07-01): awarded 2-0, Nasr dns
 
 ### 2015/16
 
-- ogol: 46 jogos casados (edição 91537 do ogol, 306 jogos)
+- ogol: 306 jogos casados (edição 91537 do ogol, 306 jogos)
 
 ### 2016/17
 
-- ogol: 44 jogos casados (edição 99784 do ogol, 306 jogos)
-- decidido fora de campo — Zamalek Misr Lel Makkasa (2018-04-16): awarded 0-2, Zamalek forfeited
+- ogol: 306 jogos casados (edição 99784 do ogol, 306 jogos)
+- decidido fora de campo — Zamalek Misr Lel Makkasa (2017-04-16): awarded 0-2, Zamalek forfeited
 
 ### 2017/18
 
-- ogol: 52 jogos casados (edição 114792 do ogol, 306 jogos)
+- ogol: 299 jogos casados (edição 114792 do ogol, 306 jogos)
+- data diferente no ogol — Al-Raja x ENPPI: RSSSF 2018-02-09, ogol 2018-02-14; fica a da RSSSF
+- data diferente no ogol — Al-Masry x Smouha: RSSSF 2018-04-25, ogol 2018-04-29; fica a da RSSSF
+- data diferente no ogol — ENPPI x Tanta: RSSSF 2018-04-25, ogol 2018-04-29; fica a da RSSSF
 
 ### 2018/19
 
-- ogol: 80 jogos casados (edição 125798 do ogol, 306 jogos)
+- ogol: 297 jogos casados (edição 125798 do ogol, 306 jogos)
+- data diferente no ogol — El-Dakhleya x Haras El-Hodoud: RSSSF 2019-01-14, ogol 2019-01-05; fica a da RSSSF
 
 ### 2019/20
 
-- ogol: 35 jogos casados (edição 137806 do ogol, 306 jogos)
+- ogol: 198 jogos casados (edição 137806 do ogol, 306 jogos)
 - data diferente no ogol — ENPPI x El-Gaish: RSSSF 2019-09-26, ogol 2019-10-01; fica a da RSSSF
 - data diferente no ogol — Haras El-Hodoud x Wadi Degla: RSSSF 2019-09-26, ogol 2019-10-01; fica a da RSSSF
+- data diferente no ogol — Al-Mokawloon Al-Arab x El-Gouna: RSSSF 2019-11-29, ogol 2019-11-19; fica a da RSSSF
+- data diferente no ogol — ZED x Wadi Degla: RSSSF 2019-11-26, ogol 2019-11-19; fica a da RSSSF
+- data diferente no ogol — Al-Masry x Pyramids: RSSSF 2019-12-21, ogol 2019-12-29; fica a da RSSSF
+- data diferente no ogol — Al-Ittihad de Alexandria x Aswan: RSSSF 2020-02-08, ogol 2020-02-15; fica a da RSSSF
 - decidido fora de campo — Al-Ahly Zamalek (2020-02-24): awarded 2-0, Zamalek forfeited
 
 ### 2020/21
 
-- ogol: 27 jogos casados (edição 149691 do ogol, 306 jogos)
+- ogol: 305 jogos casados (edição 149691 do ogol, 306 jogos)
 
 ### 2021/22
 
@@ -501,16 +518,18 @@ Gerado por `python coleta/egy-1/importar.py`. Pacote em `data/coleta/egy-1/pacot
 
 ### 2023/24
 
-- ogol: 56 jogos casados (edição 177684 do ogol, 306 jogos)
-- corrigido — Smouha x Pyramids (2025-06-28): Pyramids x Smouha (28/6/2025) foi interrompido aos 50' com 1-1 (incêndio no estádio) e completado em 2/7: fica só a linha da continuação, com o placar final
-- corrigido — Smouha x Pyramids (2025-07-02): a página escreve o jogo em duas linhas (interrupção e continuação)
-- decidido fora de campo — Al-Ahly Zamalek (2025-06-25): awarded 2-0, Zamalek forfeited
+- ogol: 306 jogos casados (edição 177684 do ogol, 306 jogos)
+- corrigido — Smouha x Pyramids (2024-06-28): Pyramids x Smouha (28/6/2025) foi interrompido aos 50' com 1-1 (incêndio no estádio) e completado em 2/7: fica só a linha da continuação, com o placar final
+- corrigido — Smouha x Pyramids (2024-07-02): a página escreve o jogo em duas linhas (interrupção e continuação)
+- decidido fora de campo — Al-Ahly Zamalek (2024-06-25): awarded 2-0, Zamalek forfeited
 
 ### 2024/25
 
-- ogol: 45 jogos casados (edição 192143 do ogol, 225 jogos)
-- decidido fora de campo — Modern Sport Ismaily (2026-01-01): awarded 0-3; originally 0-0
-- decidido fora de campo — Zamalek Al-Ahly (2026-03-11): awarded 3-0, Ahly dns
+- ogol: 225 jogos casados (edição 192143 do ogol, 225 jogos)
+- data diferente no ogol — Al-Ahly x Al-Masry: RSSSF 2025-05-03, ogol 2025-05-08; fica a da RSSSF
+- data diferente no ogol — Ceramica Cleopatra x Zamalek: RSSSF 2025-05-03, ogol 2025-05-09; fica a da RSSSF
+- decidido fora de campo — Modern Sport Ismaily (2025-01-01): awarded 0-3; originally 0-0
+- decidido fora de campo — Zamalek Al-Ahly (2025-03-11): awarded 3-0, Ahly dns
 
 ### 2025/26
 

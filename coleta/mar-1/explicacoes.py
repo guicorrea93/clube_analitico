@@ -38,3 +38,6 @@ _MATRIZ_DIF = ("a tabela de confrontos e a tabela final da página não concorda
 for _t in ("1956/57", "1957/58", "1958/59", "1959/60", "1960/61", "1961/62", "1962/63", "1963/64", "1965/66", "1966/67", "1967/68",
            "1980/81", "1989/90"):
     EXPLICACOES.setdefault(_t, []).append(_MATRIZ_DIF)
+
+# divergências de campeão com a lista da Wikipédia (2ª fonte, NGA1-003): fica a RSSSF
+EXPLICACOES.setdefault('1919/20', []).append('A Wikipédia dá o USD Meknès; fica a RSSSF (US Marocaine), pela decisão D-46 do Guilherme (09/12/2026).')

@@ -7,8 +7,8 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Edições:** 73, de 1948/49 a 2025/26; 13 sem jogos.
 - **Jogos:** 11574 (11573 com placar); **gols:** 24475; **gols com autor:** 3068 (13%); **cartões:** 0.
 - **Clubes:** 74; **artilheiros:** 58 edições com artilheiro (58 linhas, com empates).
-- **Classificação final:** 70 edições; **tabelas publicadas guardadas para conferência:** 1079 linhas.
-- **No banco:** sim; **último commit do pacote:** 06635c89.
+- **Classificação final:** 70 edições; **tabelas publicadas guardadas para conferência:** 1083 linhas.
+- **No banco:** ainda não; **último commit do pacote:** 06635c89.
 - **Observação da competição:** 1ª divisão egípcia (Egyptian Premier League) de 1948/49, a primeira liga nacional, a 2025/26. Sem as temporadas não disputadas (1951/52 e 1967/68 a 1970/71); as não terminadas (1954/55, 1971/72, 1973/74, 1989/90, 2011/12 e 2012/13) entram sem campeão. Sem a Copa do Egito, a Liga do Cairo e o campeonato da U.I.S.S.E. (1913-1914), que a federação não reconhece.
 
 ## 2. Edições, fontes e regras
@@ -92,7 +92,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1972/73: 12 clubes
 - 1973/74: 0 clubes
 - 1974/75: 18 clubes
-- 1975/76: 23 clubes
+- 1975/76: 24 clubes
 - 1976/77: 15 clubes
 - 1977/78: 14 clubes
 - 1978/79: 12 clubes
@@ -304,7 +304,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Al-Ahly | Pyramids |
 | 2025/26 | Zamalek | Pyramids |
 
-**Rebaixados marcados na classificação:** 130 em 43 edições (só onde a tabela publicada marca a queda); quem mais caiu: Tanta (6), El-Koroum (6), Tersana (6), El-Mansoura (6), El-Minya (5).
+**Rebaixados marcados na classificação:** 134 em 43 edições (só onde a tabela publicada marca a queda); quem mais caiu: Tanta (6), El-Koroum (6), Tersana (6), El-Mansoura (6), El-Minya (5).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -320,6 +320,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 ## 7. Correções e decisões (com o motivo)
 
 Registradas em `coleta/egy-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
+
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 1)
+
+- **egy94 · 27:** «13.Marrekh       26  2 14  9» → «13.Marrekh       26  3 14  9»: a linha soma 25 jogos e não era lida; com 3 vitórias fecha os 26 jogos e os 20 pontos (2 por vitória em 1993/94), como os jogos do ogol e a tabela da Wikipédia em inglês (a fr diz 2-14-10, que dá 18 pontos) (EGY1-003)
 
 ### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 8)
 
@@ -400,6 +404,15 @@ ano_inicio da temporada.
 - Autores dos gols só onde a RSSSF traz (1998/99 a 2006/07, nem sempre a temporada inteira); de 2007/08 em diante a página não tem autores e a ESPN não cobre a liga. Fonte que resolveria: o ogol jogo a jogo (página de cada partida).
 - Divergências entre a tabela da RSSSF e os jogos do ogol sem terceira fonte (1979/80, 1980/81) e as que a Wikipédia confirma a tabela (1977/78 Zamalek, 1991/92 Damanhour 0-0 Zamalek = 1-2?, 2010/11): o jogo provável está no relatório; nenhum placar foi mudado.
 - Identidade a conferir: o "Sohag Railways" de 2000/01 e o "Sohag" de 2001/02 entraram como um clube só; o Al-Shourta de 1975/76 entrou como Ittihad El-Shorta; o "Suez Club" do ogol é o Ittihad Suez só em 1965/66.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/egy-1.md`):
+
+- EGY1-001 (media) C datas (ano errado) — 1999/00, 2001/02, 2002/03, 2005/06, 2007/08, 2008/09, 2013/14 a 2020/21, 2023/24, 2024/25: RSSSF egy2016: rodadas de out/2015 em diante, com '[Jan 5]', '[Feb 3]' (adiados) antes de '[Dec 6]' (o leitor passa o ano de novo); transfermarkt (calendário completo): 2015/16 258 de 306 jogos só com o ano diferente, 20
+- EGY1-002 (alta) B classificação / rebaixamento — 1977/78: RSSSF egy78: '13.Factory 36  26 3 9 14 12-26 15 Relegated' e '14.Gut Belbais 26 3 3 20 14-47 9 Relegated'; Wikipédia fr 1977-78 igual (13º Factory 36 15 p, 14º Gut Belbais) | SUGESTÃO: 13º Factory 36 (26 3 9 14 12-26 15,
+- EGY1-003 (alta) B classificação / rebaixamento — 1993/94: RSSSF egy94: '13.Marrekh 26 2 14 9 19-28 20 Relegated' (a linha soma 25 jogos e não é lida), '14.Mansoura ... 18 Relegated'; Wikipédia fr 1993-94: 13º Al-Mareekh 2-14-10 19-28 20 p | SUGESTÃO: 13º El-Merreikh de Port Sai
+- EGY1-005 (media) D artilheiros (co-artilheiros perdidos) — 1948/49, 1976/77, 1993/94, 1994/95, 2008/09, 2010/11: Wikipédia en, lista de artilheiros (rowspan=2: a 2ª linha só tem jogador e clube) e Wikipédia fr (Palmarès, dois artilheiros nessas edições) | SUGESTÃO: incluir o 2º artilheiro nas 6 edições; fonte: https://en.wikipedia.
+- EGY1-007 (baixa) C jogos (texto de nota no campo de autores) — 2013/14: RSSSF egy2014 linha 340 (nota do resultado dado) | SUGESTÃO: gols_texto vazio; a nota inteira na observação; fonte: https://www.rsssf.org/tablese/egy2014.html; mexer em: coleta/egy-1/explicacoes.py CORRIGE (nota) ou ler_
+- EGY1-008 (baixa) C placares (amostra transfermarkt) — 2000/01, 2010/11, 2015/16, 2020/21: transfermarkt gesamtspielplan EGY1 | SUGESTÃO: conferir as 13 linhas com uma 3ª fonte (ogol, página do jogo) antes de mudar; parte pode ser mando trocado; mexer em: coleta/egy-1/explicacoes.py CORRIGE
 
 ## 10. Arquivos e comandos
 

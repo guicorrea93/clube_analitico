@@ -99,16 +99,19 @@ Gerado por `python coleta/sdn-1/importar.py`. Pacote em `data/coleta/sdn-1/pacot
 
 - A lista de campeões da Wikipédia em inglês ("Championship history", sem vice) começa em 1965 e diverge da RSSSF nos anos 1960 e 1970 (um ano deslocada em 1967 a 1969; 1971, 1975 e 1978 cancelados; 1973 do Al-Hilal). Fica a RSSSF, que dá o campeão e o vice de cada ano (escopo aprovado).
 - a RSSSF só traz o campeão (e o vice, quando a lista o dá)
+- campeão diferente na Wikipédia: Al-Mawrada (RSSSF: Al-Hilal de Omdurman)
 
 ### 1968
 
 - A lista de campeões da Wikipédia em inglês ("Championship history", sem vice) começa em 1965 e diverge da RSSSF nos anos 1960 e 1970 (um ano deslocada em 1967 a 1969; 1971, 1975 e 1978 cancelados; 1973 do Al-Hilal). Fica a RSSSF, que dá o campeão e o vice de cada ano (escopo aprovado).
 - a RSSSF só traz o campeão (e o vice, quando a lista o dá)
+- campeão diferente na Wikipédia: Burri (RSSSF: Al-Mawrada)
 
 ### 1969
 
 - A lista de campeões da Wikipédia em inglês ("Championship history", sem vice) começa em 1965 e diverge da RSSSF nos anos 1960 e 1970 (um ano deslocada em 1967 a 1969; 1971, 1975 e 1978 cancelados; 1973 do Al-Hilal). Fica a RSSSF, que dá o campeão e o vice de cada ano (escopo aprovado).
 - a RSSSF só traz o campeão (e o vice, quando a lista o dá)
+- campeão diferente na Wikipédia: Al-Hilal de Omdurman (RSSSF: Burri)
 
 ### 1970
 
@@ -127,6 +130,7 @@ Gerado por `python coleta/sdn-1/importar.py`. Pacote em `data/coleta/sdn-1/pacot
 
 - A lista de campeões da Wikipédia em inglês ("Championship history", sem vice) começa em 1965 e diverge da RSSSF nos anos 1960 e 1970 (um ano deslocada em 1967 a 1969; 1971, 1975 e 1978 cancelados; 1973 do Al-Hilal). Fica a RSSSF, que dá o campeão e o vice de cada ano (escopo aprovado).
 - a RSSSF só traz o campeão (e o vice, quando a lista o dá)
+- campeão diferente na Wikipédia: Al-Hilal de Omdurman (RSSSF: Al-Merreikh)
 
 ### 1974 (1)
 
@@ -182,6 +186,7 @@ Gerado por `python coleta/sdn-1/importar.py`. Pacote em `data/coleta/sdn-1/pacot
 
 - A Wikipédia dá o Al-Mawrada campeão; a RSSSF dá o Al-Hilal de Omdurman, com o Al-Merreikh vice. Fica a RSSSF.
 - a RSSSF só traz o campeão (e o vice, quando a lista o dá)
+- campeão diferente na Wikipédia: Al-Mawrada (RSSSF: Al-Hilal de Omdurman)
 
 ### 1989
 
@@ -300,7 +305,7 @@ Gerado por `python coleta/sdn-1/importar.py`. Pacote em `data/coleta/sdn-1/pacot
 - anulado — Al-Merreikh 2-0 Al-Amal de Atbara (2015-03-09): annulled
 - decidido fora de campo — Al-Merreikh Al-Amal de Atbara (2015-10-20): awarded 2-0, Amal forfeited
 - decidido fora de campo — Al-Amal de Atbara Al-Merreikh (2015-10-27): awarded 0-2, Amal forfeited
-- decidido fora de campo — Al-Hilal de Kaduqli Al-Merreikh (2015-08-27): awarded 0-2, originally 0-0; Hilal Aug 31]                           used suspended player
+- decidido fora de campo — Al-Hilal de Kaduqli Al-Merreikh (2015-08-27): awarded 0-2, originally 0-0; Hilal
 - decidido fora de campo — Al-Hilal de Al-Fasher Al-Hilal de Omdurman (2015-11-05): awarded 2-0, Hilal (Om.) forfeited
 - decidido fora de campo — Al-Merghani Al-Ahli de Shendi (2015-10-21): awarded 0-2, Merghani forfeited
 - decidido fora de campo — Al-Hilal de Omdurman Al-Merreikh de Al-Fasher (2015-10-27): awarded 0-2, Hilal forfeited
@@ -343,12 +348,12 @@ Gerado por `python coleta/sdn-1/importar.py`. Pacote em `data/coleta/sdn-1/pacot
 
 ### 2020/21
 
-- ogol: 235 jogos casados (edição 164769 do ogol, 240 jogos)
+- ogol: 240 jogos casados (edição 164769 do ogol, 240 jogos)
 - decidido fora de campo — Al-Hilal de Kaduqli Hay Al-Wadi (2021-01-01): awarded 0-2; originally 0-0; Hilal Kd
 - decidido fora de campo — Hay Al-Arab Al-Hilal de Port Sudan (2021-02-03): awarded 2-0; originally 2-2
 - decidido fora de campo — Tuti Al-Hilal de Omdurman (2021-08-12): awarded 0-2; originally 2-2, Tuti fielded ineligible player
-- decidido fora de campo — Al-Merreikh de Al-Fasher Al-Merreikh (2020-09-24): awarded 0-2, Merreikh Fa forfeited
-- decidido fora de campo — Al-Hilal de Kaduqli Al-Hilal de Omdurman (2020-09-24): awarded 0-2, Hilal Kd forfeited
+- decidido fora de campo — Al-Merreikh de Al-Fasher Al-Merreikh (2021-09-24): awarded 0-2, Merreikh Fa forfeited
+- decidido fora de campo — Al-Hilal de Kaduqli Al-Hilal de Omdurman (2021-09-24): awarded 0-2, Hilal Kd forfeited
 
 ### 2022
 
@@ -380,10 +385,10 @@ Gerado por `python coleta/sdn-1/importar.py`. Pacote em `data/coleta/sdn-1/pacot
 - não jogado — Al-Hilal de Al-Manaqil Wad Nobawi (2025-01-11): annulled; Wad Nobawi forfeited
 - não jogado — Wad Nobawi Al-Shorta Al-Qadarif (2025-01-14): annulled; Wad Nobawi forfeited
 - não jogado — Al-Hilal de Port Sudan Wad Nobawi (2025-01-18): annulled; Wad Nobawi forfeited
-- decidido fora de campo — Al-Rabta de Kosti Al-Merreikh de El Obeid (2025-01-27): awarded 0-3; originally 1-0; Rabta Jan 28]                           fielded suspended player
+- decidido fora de campo — Al-Rabta de Kosti Al-Merreikh de El Obeid (2025-01-27): awarded 0-3; originally 1-0; Rabta
 - decidido fora de campo — Al-Merreikh de Nyala Al-Zamala (2025-02-04): awarded 0-3; originally 1-1; Nyala
 - decidido fora de campo — Al-Ahli de Wad Medani Al-Ahli de Cartum (2025-01-16): awarded 2-0, Ahli Khartoum dns
-- decidido fora de campo — Al-Merreikh de El Obeid Al-Merreikh (s/d): awarded 0-3; originally 1-1, Merreikh Obayed fielded
+- decidido fora de campo — Al-Merreikh de El Obeid Al-Merreikh (2025-07-07): awarded 0-3; originally 1-1, Merreikh Obayed fielded
 
 ### 2026
 

@@ -32,7 +32,7 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("Asante Kotoko", r"(asante )?kotoko|^asante$", KUM, 1958, 2100),
     ("Hearts of Oak", r"(accra )?hearts( of oak)?( sc| sporting club)?$", ACC, 1958, 2100),
     ("Ashanti Gold", r"(obuasi )?(ashanti ?gold|goldfields|ashgold)( sc| sporting club)?$", ("Obuasi", "Ashanti"), 1958, 2100),
-    ("Great Olympics", r"(great )?olympics$", ACC, 1958, 2100),
+    ("Great Olympics", r"(accra )?(great )?olympics$", ACC, 1958, 2100),
     ("Hasaacas", r"(sekondi )?hasaacas$", SEK, 1958, 2100),
     ("Eleven Wise", r"(eleven|xi) wise$", SEK, 1958, 2100),
     ("Ebusua Dwarfs", r"(mysterious|cape coast ebusua|ebusua)? ?dwarfs$", ("Cape Coast", "Central"), 1958, 2100),

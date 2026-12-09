@@ -32,7 +32,7 @@ RELATORIO = RAIZ / "docs" / "coleta" / f"{SLUG}.md"
 # parênteses ou colchetes) ou outra divisão
 FIM_PADRAO = (r"^(?![\d\s])(?:[^\[(]*\b(Cup|Cups|Super Four|Super ?8|Charity|Shield)\b|"
               r"Division (One|Two|1|2)\b|Nationwide League|Nigeria National League|Nigerian Amateur|Second Level|"
-              r"Participants 2nd level|Third Level|Promotion Playoff|Topscorers?\b|Top ?scorers|list of champions|"
+              r"Participants 2nd level|Third Level|Promotion Playoff|Second Division Playoff|Topscorers?\b|Top ?scorers|list of champions|"
               r"About this document)")
 
 

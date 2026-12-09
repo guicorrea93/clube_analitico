@@ -1,5 +1,4 @@
-"""Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/mli-1/wikipedia/en_<temporada>.txt). A lista de campeões e a de artilheiros ficam vazias: o artigo da
-liga não tem uma lista que sirva.
+"""Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/mli-1/wikipedia/en_<temporada>.txt). A lista de campeões vem do artigo da liga (2ª fonte do campeão); a de artilheiros fica vazia.
 
 É a terceira fonte quando a tabela da RSSSF e a soma dos jogos não fecham: os artigos dos anos antigos tiram a tabela do
 site do Dr. Tarek Said (drtareksaid.net), um dos autores das páginas da RSSSF, em versão mais nova. Lê dois formatos:
@@ -102,10 +101,22 @@ def _linhas(nome: str) -> list[list[str]]:
     return saida
 
 
+# lista de campeões do artigo da liga ("Malian Première Division", seção "Previous winners"): 2ª fonte do campeão
+_LISTA = ("liga", r"Previous winners")
+# rótulo da Wikipédia -> temporada do pacote, quando as regras de wikipedia.casar_temporadas não bastam
+TEMPORADA_WIKI: dict[str, str] = {}
+
+
 def campeoes() -> dict[str, tuple[str, str]]:
-    """Sem lista de campeões da Wikipédia no Mali: o campeão é o da RSSSF e o
-    vice o 2º da tabela."""
-    return {}
+    """Lista de campeões do artigo da liga na Wikipédia em inglês (Malian Première Division): temporada do pacote -> (campeão, vice)
+    como na Wikipédia ("" quando não houve). O importar confere com o campeão da RSSSF."""
+    from edicoes import EDICOES
+    from wikipedia import casar_temporadas, lista_campeoes
+    arq = arquivo(_LISTA[0])
+    if not arq.exists():
+        return {}
+    return casar_temporadas(lista_campeoes(arq.read_text(encoding="utf-8"), _LISTA[1]), [e.temporada for e in EDICOES],
+                            TEMPORADA_WIKI)
 
 
 def artilheiros() -> dict[str, list[tuple[str, str, int]]]:

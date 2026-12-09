@@ -600,3 +600,48 @@ Para o agente 1 (banco e painel) e o agente de revisão.
    1993/94; 2009/10 (gols das derrotas para os dois e um jogo sem placar); 2023/24 (um placar que só a tabela indica);
    o "CESFA" de 2000/01 (clube desconhecido; jogo fora).
 8. **Próxima competição:** `civ-1` (Costa do Marfim), depois da decisão do Guilherme sobre o escopo.
+
+## Correções da revisão de 03/12 — blocos "Antes da próxima coleta" e "Errado no ar" — 09/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão. Plano: `docs/revisao/plano-coleta-africa.md`.
+
+**Pedido ao banco:** recarregar as 13 ligas (`egy-1`, `mar-1`, `tun-1`, `alg-1`, `rsa-1`, `nga-1`, `gha-1`, `cmr-1`,
+`tan-1`, `ang-1`, `cod-1`, `sdn-1`, `mli-1`). Teste de carga das 13 juntas numa cópia do banco: todas "-> OK" (a Nigéria
+tem 1 jogo a menos: o playoff da 2ª divisão de 1998 saiu).
+
+**Ids corrigidos:**
+- Ano da data pela janela da temporada (`rsssf_africa.acerta_anos`, com a edição inteira): EGY1-001, MAR1-003, TUN1-001,
+  ANG1-001 (Angola 1979 vai até 1980), SDN1-004 (Sudão 2000 vai até 2001; 2020/21 com o clássico em 2021-09-26),
+  MLI1-002, RSA1-001 (retomada de 2019/20 em ago-set/2020), NGA1-004 (2 datas do ogol em 2009), COD1-005.
+- Data com texto e rótulo antes da data (`data_com_texto`, `rotulo_com_data`; o cabeçalho vem antes da nota do jogo de
+  cima): RSA1-009, TAN1-001, ANG1-002. Conferido por amostra: 2.416 cabeçalhos certos em Angola, 2.580 na Tanzânia e 2.698
+  na África do Sul.
+- Autores com lixo (`autores._limpa_jogador` nas 13 ligas): RSA1-008, EGY1-007. Nenhum autor com lixo nas 13.
+- Campeão em duas fontes (`wiki_tabelas.campeoes()` nas 9 ligas que não tinham; o `importar.py` para com campeão não
+  reconhecido): NGA1-003. Divergências que ficam, com explicação no relatório de cada liga: Tanzânia 1984–2002 (a
+  Wikipédia dá o campeão da Union League, fora do escopo), RD Congo 1987 e 1994 (a RSSSF traz as finais), Marrocos 1919/20
+  (D-46), Sudão anos 1960-70 e 1988 (já anotados). A África do Sul antes de 1996/97 não tem lista na Wikipédia en.
+- Vice e tabela da página (`podio()` nas 12 ligas): MAR1-001 (1972/73 vice MAS Fès).
+- Nome de clube com número na tabela: EGY1-002 (1977/78 Factory 36 13º, rebaixado).
+- Errado no ar: MAR1-002 (1973/74 vice Raja Casablanca e tabela da Wikipédia fr, pela D-61, com aviso no formato e na
+  observação), ALG1-001 (2019/20 pela média de pontos, vice MC Alger), ALG1-002 (1999/00 vice MO Constantine pelo confronto
+  direto), GHA1-001 (1969 e 1970 com a Upper League na frente; vice de 1969 Susu Biribi), NGA1-001 (1985 New Nigerian
+  Bank; 1995 e 1998 Shooting Stars; vice de 1995 Gombe United pela D-57 b, com a nota "tabela antes do fim"), NGA1-002
+  (1998 com 18 clubes), EGY1-003 (1993/94 El-Merreikh 13º e rebaixado; o erro da RSSSF é nas vitórias, 3-14-9 dá os 20
+  pontos de 2 por vitória, como os jogos e a Wikipédia en).
+- D-31: nenhuma edição sem campeão tem vice no pacote das 13 ligas.
+
+**Varreduras** (cópia do banco com as 13 ligas; a base é a mesma conta com os pacotes que estavam no GitHub):
+- `revisao/tela/varredura.py`: 945 -> 756 achados. "Clube com 2 jogos no mesmo dia" 510 -> 321; "jogo repetido" 39 -> 8.
+  Subiram "pódio x final" e "classificação x final" (3 -> 16): a varredura toma a última fase pela data, e agora os
+  desempates do rebaixamento e os jogos de 3º lugar caem depois do fim da temporada, como devem. "Fase fora de ordem"
+  (8 -> 13): a ordem em que a página lista as fases; os casos da RD Congo entram no COD1-003/004.
+- `revisao/tela/datas_repetidas.py`: 115 -> 66 edições.
+- `revisao/AFA/datas_fora.py`: sobram 4 temporadas que acabaram mesmo depois de agosto (Argélia 1991/92 e 1992/93 e
+  Tunísia 2011/12 em setembro, com as datas do ogol; Tunísia 2021/22, o "16th Place Playoff" de outubro de 2022). Datas
+  impossíveis da Argélia (ALG1-005) ficam para o bloco da Argélia.
+- `revisao/AFC/datas_antes_r1.py`: 23, todos da RD Congo 2005/06 (COD1-003, bloco da RD Congo).
+- Sudão 2025: o "[Jul 13, in Berber]" do SDN1-004 é da rodada 4; o Al-Hilal 0-0 Al-Ahli de Wad Medani é da rodada 3, em
+  10/07, como está no pacote. Não é erro.
+
+**Próximo:** as ligas, de cima para baixo no plano (Marrocos, Argélia, Egito, ...).

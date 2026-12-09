@@ -41,6 +41,9 @@ def linhas(pagina: str) -> tuple[str, ...]:
     # nome de clube com apóstrofo perto do fim ("Razja'h", "Ala'ab"): o leitor comum recusa a linha (protege de "58' Kempes")
     # e o jogo some; sem o apóstrofo, a linha é lida (2013/14, 2014/15 e 2017/18 perdiam 10 a 38 jogos)
     ls = [l.replace("Razja'h", "Razjah").replace("Ala'ab", "Alaab") for l in ls]
+    # nome de clube com número ("13.Factory 36   26 3 9 14 12-26 15"): o leitor comum toma o 36 pelos jogos e a linha da
+    # tabela não é lida (1977/78: o Factory 36 sumia da tabela e não caía, EGY1-002); vira o número por extenso
+    ls = [re.sub(r"\bFactory 36\b", "Factory Thirty-Six", l) for l in ls]
     # cidade entre colchetes logo depois do nome, na tabela ("8.Al Qanat [Suez]  26 7 9 10 ..."): o leitor comum não lê a
     # linha e a tabela se parte em duas (1991/92 a 1995/96); vira parênteses, como nas outras páginas
     ls = [re.sub(r"^(\s*\d+\.\S.*?)\s\[([A-Z][A-Za-z ]+)\](\s+\d)", r"\1 (\2)\3", l) for l in ls]
@@ -111,6 +114,22 @@ def _trecho(pagina: str, ini: int, fim: int | None) -> tuple[list[str], int, int
     return [""] * ini + _sem_resultados(list(ls[ini:fim])), ini, fim   # mantém o número da linha da página
 
 
+# temporadas com rótulo de duas metades jogadas inteiras num ano só
+ANO_UNICO: dict[str, int] = {}
+# (mês, dia) do começo da temporada, quando a 1ª rodada não diz
+INICIO_TEMPORADA: dict[str, tuple[int, int]] = {}
+
+
+def _acerta_anos(jogos: list, e: Edicao) -> None:
+    """Ano de cada data pela janela da temporada (rsssf_africa.acerta_anos: do começo da temporada até dezembro, o ano
+    de início; antes, o de fim), com os jogos da edição inteira. ANO_UNICO: temporada de duas metades jogada inteira num
+    ano só; INICIO_TEMPORADA: (mês, dia) do começo, quando a 1ª rodada não diz (retomada depois de parada longa)."""
+    if e.temporada in ANO_UNICO:
+        rsssf_africa.acerta_anos(jogos, ANO_UNICO[e.temporada], ANO_UNICO[e.temporada])
+    else:
+        rsssf_africa.acerta_anos(jogos, e.ano_inicio, e.ano_fim, INICIO_TEMPORADA.get(e.temporada))
+
+
 def ler(e: Edicao) -> tuple[list[rsssf_africa.Jogo], list[rsssf_africa.Tabela]]:
     jogos, tabelas = [], []
     if e.ogol is not None:
@@ -125,6 +144,8 @@ def ler(e: Edicao) -> tuple[list[rsssf_africa.Jogo], list[rsssf_africa.Tabela]]:
     for pagina, ini, fim in e.tabelas:   # página que só tem a tabela final (os jogos vêm do ogol, ou não há)
         trecho, ini, fim = _trecho(pagina, ini, fim)
         tabelas += rsssf_africa.ler(trecho, e.ano_inicio, e.ano_fim, fases=e.fases + FASES)[1]
+    # ano das datas pela janela da temporada, com a edição inteira (a fase final não define o começo)
+    _acerta_anos([x for x in jogos if not x.texto.startswith("ogol")], e)
     return jogos, tabelas
 
 

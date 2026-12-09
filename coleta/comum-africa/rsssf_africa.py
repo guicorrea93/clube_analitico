@@ -15,6 +15,8 @@ Uso como biblioteca:
 from __future__ import annotations
 
 import html
+from collections import Counter
+from datetime import date, timedelta
 import re
 import unicodedata
 from dataclasses import dataclass, field
@@ -156,6 +158,39 @@ def _linha_de_data(l: str) -> bool:
     return not resto.strip()
 
 
+# só nome de mês, inteiro ou abreviado ("12 Smith", "Mayuka 12" e "Marcus 12" não são data)
+_MES_RX = (r"(?:january|february|march|april|june|july|august|september|october|november|december|enero|sept|"
+           r"jan|feb|fev|mar|apr|abr|may|mai|jun|jul|aug|ago|sep|set|oct|out|nov|dec|dez|dic|ene)\.?(?![a-z])")
+_DATA_NO_COMECO = re.compile(rf"^\s*(?:(?:mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?,?\s*)?(?:\d{{1,2}}\s*(?:de\s+)?{_MES_RX}(?![a-z])|"
+                             rf"{_MES_RX}\s*\d{{1,2}}\b)", re.I)
+_SEM_DATA = re.compile(r"^\[\s*(?:\?|date\s*\?|date unknown|unknown|no date|n/a)\s*\]$", re.I)
+_ROTULO_DATA = re.compile(r"^(?P<rot>[^\[\]]{1,70}?)\s*\[(?P<dentro>[^\]]*)\]\s*$")
+
+
+def data_com_texto(l: str) -> tuple[int, int, int | None] | None:
+    """Cabeçalho de data com texto depois da data ("[Mar 26, Lukala]", "[Jun 30 (postponed ...)]", "[May 14, replay]",
+    "[May 9; inferred]"): a data do começo; None se a linha não é isso."""
+    s = l.strip()
+    # (o cabeçalho pode continuar na linha de baixo: "[Jun 30 (postponed from Jun 29 due to bad", sem o "]")
+    if not s.startswith("[") or s.count("[") != 1 or ("]" in s and not s.endswith("]")):
+        return None
+    dentro = s[1:].rstrip("]")
+    if not _DATA_NO_COMECO.match(dentro):
+        return None
+    return achar_data(dentro)
+
+
+def rotulo_com_data(l: str) -> tuple[str, tuple[int, int, int | None]] | None:
+    """Rótulo com a data entre colchetes ("First leg [Mar 2]", "Final [Mar 23, Estádio ...]", "Intermediate Half-Round 2
+    [Apr 4]", "Third Place Match [Sep 3, ...]"): (rótulo, data); None se não é isso (jogo, nota)."""
+    m = _ROTULO_DATA.match(l.strip())
+    if not m or re.match(r"(NB|Note|N\.B\.)\b", m.group("rot")) or re.search(r"\d\s*-\s*\d|\b(awd|w/o|n/p|bt|lt)\b", m.group("rot")) \
+            or not _DATA_NO_COMECO.match(m.group("dentro")):
+        return None
+    md = achar_data(m.group("dentro"))
+    return (m.group("rot").strip(), md) if md else None
+
+
 _GRUPO = re.compile(r"^\s*(?:\d\.\d\.\s*)?(?:Table\s*[-–]?\s*)?(?:(?P<inter>Inter\s*-?\s*(?:group|zonal|zone)s?\b.*|Group [A-Z] vs\.? Group [A-Z].*|Interzonal.*)"
                     r"|(?:Group|Grupo|Zona|Zone|Serie)\s+(?P<g>[A-Z0-9]{1,2}|Even|Odd|Par|Impar|Norte|Sur|North|South)\b[^:\[]{0,25}?)"
                     r"(?:\s*(?P<gdata>\[[^\]]*\]))?\s*:?\s*$", re.I)   # "Group B [Sep 18]": a data vale para os jogos de baixo (tun-1)
@@ -268,7 +303,9 @@ def _jogo_base(s: str) -> dict | None:
 def _autores(l: str) -> str | None:
     """Linha de autores logo abaixo do jogo: "  [Stagnaro, Soria; Gaslini]" ou "  Stagnaro 10, Soria 30; Gaslini 50"."""
     s = l.strip()
-    if s.startswith("[") and re.search(r"[A-Za-zÀ-ÿ]{2}", s) and not _linha_de_data(s):
+    # (linha que começa com data, "[May 30] to pitch invasion ...", "[Oct 25] ineligible player", é nota, não autor)
+    if s.startswith("[") and re.search(r"[A-Za-zÀ-ÿ]{2}", s) and not _linha_de_data(s) and \
+            not _DATA_NO_COMECO.match(s[1:]):
         return s.strip("[] ")
     return None
 
@@ -321,7 +358,8 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         if tab is not None and re.match(r"^[-=_\s]+$", s):
             continue   # traço dentro da tabela
         tab = None
-        if ult_jogo is not None and s.startswith("[") and (i - ult_l) <= 2:
+        # (cabeçalho de data logo abaixo dos autores, "[Oct 28, replay of match Sep 16]", é data do jogo de baixo, não nota)
+        if ult_jogo is not None and s.startswith("[") and (i - ult_l) <= 2 and not data_com_texto(s):
             if _NOTA_KW.search(s):
                 ult_jogo.nota = (ult_jogo.nota + " " + s.strip("[] ")).strip()
                 ult_l = i
@@ -365,6 +403,17 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             md = achar_data(s)
             data = fixa_data(md) if md else data
             continue
+        if _SEM_DATA.match(s):   # "[?]", "[date?]": os jogos de baixo ficam sem data (não herdam a anterior)
+            data = None
+            continue
+        if (md := data_com_texto(s)):   # "[Mar 26, Lukala]", "[May 14, replay]"
+            data = fixa_data(md)
+            continue
+        if (rd := rotulo_com_data(s)) and not _jogo(l):   # "First leg [Mar 2]": a data vale para os jogos de baixo
+            data = fixa_data(rd[1])
+            if len(s) < 100:
+                secao = rd[0]
+            continue
         j = _jogo(l)
         if j:
             d = fixa_data(j["data"]) if j["data"] else data
@@ -383,6 +432,99 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         oficial(j)
     _continuados(jogos)
     return [j for j in jogos if j.especial != "duplicado"], tabelas
+
+
+def _dia_do_ano(mes: int, dia: int) -> int:
+    return date(2001, mes, min(dia, 28 if mes == 2 else 31 if mes in (1, 3, 5, 7, 8, 10, 12) else 30)).timetuple().tm_yday
+
+
+def inicio_da_temporada(jogos: list[Jogo]) -> tuple[int, int] | None:
+    """(mês, dia) do começo da temporada: a data mais cedo da primeira rodada da primeira fase, no mês em que a rodada se
+    concentra (ou no anterior: rodada que começa no fim de agosto e termina em setembro). Jogo adiado da 1ª rodada, jogado
+    meses depois, não conta. Sem rodada: a primeira data da página."""
+    datados = [x for x in jogos if x.data]
+    if not datados:
+        return None
+    fase0 = datados[0].fase
+    rods = [x.rodada for x in datados if x.rodada and x.fase == fase0]
+    cand = [x for x in datados if x.fase == fase0 and x.rodada == min(rods)] if rods else datados[:1]
+    meses = Counter(int(x.data[5:7]) for x in cand)
+    m = meses.most_common(1)[0][0]
+    perto = [x for x in cand if (m - int(x.data[5:7])) % 12 <= 1]
+    x0 = min(perto, key=lambda x: ((int(x.data[5:7]) - m + 1) % 12, int(x.data[8:10])))
+    return int(x0.data[5:7]), int(x0.data[8:10])
+
+
+def acerta_anos(jogos: list[Jogo], ano_inicio: int, ano_fim: int, inicio: tuple[int, int] | None = None,
+                folga: int = 20) -> None:
+    """Ano de cada data pela janela da temporada (as páginas só dão dia e mês, e o ler() passava o ano de novo quando um
+    jogo adiado aparece fora de ordem). Temporada de um ano só: esse ano. Temporada que cruza o ano: do começo da
+    temporada (inicio_da_temporada, menos `folga` dias) até 31/12 é o ano de início; antes disso, o ano de fim; nunca além
+    de ano_fim. Toda a edição de uma vez (a fase final não define o começo)."""
+    datados = [x for x in jogos if x.data]
+    if not datados:
+        return
+    if ano_inicio == ano_fim:
+        for x in datados:
+            x.data = f"{ano_inicio:04d}{x.data[4:]}"
+        return
+    ini = inicio or _melhor_inicio(datados, inicio_da_temporada(datados), folga)
+    if ini[0] <= 6:   # começo entre janeiro e junho: o grosso da temporada é do ano de fim (Egito 2012/13); jogo de julho
+        fase0 = datados[0].fase   # a dezembro da 1ª fase é de antes da 1ª rodada datada, no ano de início (Marrocos
+        for x in datados:         # 1943/44); nas fases seguintes, julho em diante é o fim da temporada (RD Congo 2006/07)
+            antes = x.fase == fase0 and int(x.data[5:7]) >= 7
+            x.data = f"{(ano_inicio if antes else ano_fim):04d}{x.data[4:]}"
+        return
+    corte = max(1, _dia_do_ano(*ini) - folga)
+    for x in datados:
+        d = _dia_do_ano(int(x.data[5:7]), int(x.data[8:10]))
+        x.data = f"{(ano_inicio if d >= corte else ano_fim):04d}{x.data[4:]}"
+    # fase de depois da temporada (desempate, fase final, jogos de classificação) com data bem antes do fim da 1ª fase: é do
+    # ano de fim, no mesmo mês do começo da temporada seguinte ("16th Place Playoff [Oct 8]" de 2021/22, depois de maio)
+    fase0 = datados[0].fase
+    fim0 = max((x.data for x in datados if x.fase == fase0), default="")
+    for x in datados:
+        if x.fase != fase0 and x.fase.startswith(_DEPOIS) and x.data[:4] == f"{ano_inicio:04d}" and fim0 and \
+                date.fromisoformat(_dia_valido(x.data)) < date.fromisoformat(_dia_valido(fim0)) - timedelta(days=60):
+            x.data = f"{ano_fim:04d}{x.data[4:]}"
+
+
+_DEPOIS = ("Desempate", "Jogos de classificação", "Fase final", "Final", "Semifinal", "Grupo do rebaixamento",
+           "Disputa do 3º lugar")
+
+
+def _dia_valido(d: str) -> str:
+    """Data ISO com o dia que existe (a página às vezes dá 31/11 ou 29/02 fora de ano bissexto): só para comparar."""
+    a, m, dia = int(d[:4]), int(d[5:7]), int(d[8:10])
+    while dia > 28:
+        try:
+            return date(a, m, dia).isoformat()
+        except ValueError:
+            dia -= 1
+    return date(a, m, dia).isoformat()
+
+
+def _melhor_inicio(datados: list[Jogo], estimado: tuple[int, int], folga: int) -> tuple[int, int]:
+    """Começo da temporada que deixa as rodadas em ordem no tempo: para cada corte possível (o estimado pela 1ª rodada e
+    o dia 1 de cada mês), conta as rodadas cuja data mediana fica antes da rodada anterior; fica o corte com menos
+    inversões (no empate, o estimado). Resolve página em que a 1ª rodada não tem data."""
+    fase0 = datados[0].fase
+    datados = [x for x in datados if x.fase == fase0]   # a numeração das rodadas recomeça em cada fase
+    rods = sorted({x.rodada for x in datados if x.rodada})
+    if len(rods) < 3 or rods[0] <= 1:   # a 1ª rodada tem data: o estimado vale
+        return estimado
+
+    def custo(c: tuple[int, int]) -> int:
+        corte = max(1, _dia_do_ano(*c) - folga)
+        med = {}
+        for r in rods:
+            ks = sorted((0 if (d := _dia_do_ano(int(x.data[5:7]), int(x.data[8:10]))) >= corte else 1, d)
+                        for x in datados if x.rodada == r)
+            med[r] = ks[len(ks) // 2]
+        return sum(1 for a, b in zip(rods, rods[1:]) if med[b] < med[a])
+
+    cands = [estimado] + [(m, 1) for m in range(1, 13)]
+    return min(cands, key=lambda c: (custo(c), c != estimado))
 
 
 def _continuados(jogos: list[Jogo]) -> None:

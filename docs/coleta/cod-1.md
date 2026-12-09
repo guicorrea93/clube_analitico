@@ -52,24 +52,24 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 | 1999 | 6 | 5 (5) | 12 | 0 | 0 / 0 | DC Motema Pembe | jogos incompletos (parte da qualificação e o playoff final) |
 | 2000 | 10 | 26 (26) | 48 | 0 | 2 / 0 | TP Mazembe | 3 grupos + fase final |
 | 2001 | 10 | 36 (36) | 42 | 0 | 0 / 0 | TP Mazembe | jogos incompletos (a 1ª fase só com os resultados conhecidos) |
-| 2002 | 6 | 30 (30) | 79 | 1 | 0 / 1 | FC Saint-Eloi Lupopo | fase final |
+| 2002 | 6 | 30 (30) | 79 | 0 | 0 / 1 | FC Saint-Eloi Lupopo | fase final |
 | 2003 | 10 | 48 (48) | 114 | 18 | 3 / 1 | AS Vita Club | pontos corridos |
 | 2004 | 14 | 51 (51) | 157 | 94 | 8 / 1 | DC Motema Pembe | pontos corridos + mata-mata + fase final |
 | 2005 | 20 | 56 (56) | 143 | 77 | 5 / 0 | DC Motema Pembe | pontos corridos + mata-mata + fase final |
-| 2005/06 | 21 | 72 (72) | 192 | 58 | 0 / 0 | TP Mazembe | pontos corridos + mata-mata |
+| 2005/06 | 21 | 72 (72) | 192 | 53 | 0 / 0 | TP Mazembe | pontos corridos + mata-mata |
 | 2006/07 | 20 | 73 (73) | 165 | 102 | 6 / 0 | TP Mazembe | pontos corridos + mata-mata + fase final |
-| 2007/08 | 26 | 114 (114) | 295 | 137 | 7 / 0 | DC Motema Pembe | pontos corridos + mata-mata + fase final |
-| 2008/09 | 29 | 90 (90) | 238 | 37 | 8 / 0 | TP Mazembe | 6 grupos + jogos de classificação + fase final + mata-mata |
+| 2007/08 | 26 | 114 (114) | 295 | 134 | 7 / 0 | DC Motema Pembe | pontos corridos + mata-mata + fase final |
+| 2008/09 | 29 | 90 (90) | 238 | 41 | 8 / 0 | TP Mazembe | 6 grupos + jogos de classificação + fase final + mata-mata |
 | 2010 | 25 | 109 (109) | 281 | 106 | 9 / 0 | AS Vita Club | 2 grupos + fase final |
 | 2011 | 14 | 80 (80) | 180 | 0 | 3 / 1 | TP Mazembe | pontos corridos + fase final |
-| 2012 | 14 | 182 (182) | 378 | 3 | 1 / 0 | TP Mazembe | pontos corridos |
+| 2012 | 14 | 182 (182) | 378 | 0 | 1 / 0 | TP Mazembe | pontos corridos |
 | 2013 | 14 | 92 (92) | 234 | 0 | 0 / 1 | TP Mazembe | pontos corridos |
 | 2013/14 | 16 | 124 (124) | 280 | 0 | 3 / 0 | TP Mazembe | 2 grupos + fase final |
 | 2014/15 | 20 | 135 (135) | 273 | 0 | 3 / 0 | AS Vita Club | 2 grupos + fase final |
-| 2015/16 | 28 | 286 (286) | 612 | 1 | 2 / 2 | TP Mazembe | pontos corridos + fase final |
+| 2015/16 | 28 | 286 (286) | 612 | 0 | 2 / 2 | TP Mazembe | pontos corridos + fase final |
 | 2016/17 | 28 | 293 (293) | 649 | 0 | 4 / 0 | TP Mazembe | pontos corridos + fase final |
 | 2017/18 | 28 | 360 (360) | 802 | 0 | 2 / 2 | AS Vita Club | pontos corridos + fase final |
-| 2018/19 | 16 | 240 (240) | 546 | 1 | 1 / 0 | TP Mazembe | pontos corridos |
+| 2018/19 | 16 | 240 (240) | 546 | 0 | 1 / 0 | TP Mazembe | pontos corridos |
 | 2019/20 | 16 | 177 (177) | 412 | 0 | 1 / 0 | TP Mazembe | pontos corridos |
 | 2020/21 | 16 | 241 (241) | 487 | 0 | 1 / 0 | AS Vita Club | pontos corridos |
 | 2021/22 | 20 | 191 (191) | 399 | 0 | 1 / 0 | TP Mazembe | pontos corridos |
@@ -177,7 +177,9 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 
 ### 1987
 
+- A Wikipédia dá o TP Mazembe campeão; a RSSSF traz a final, DC Motema Pembe 1-0 e 4-0 TP Mazembe. Fica a RSSSF.
 - a RSSSF só traz o campeão (e o vice e o placar da final, na lista de campeões)
+- campeão diferente na Wikipédia: TP Mazembe (RSSSF: DC Motema Pembe)
 
 ### 1988
 
@@ -205,7 +207,8 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 
 ### 1994
 
-- sem ocorrências
+- A Wikipédia dá o DC Motema Pembe campeão; a RSSSF traz a final, AS Vita Club 1-2 e 4-2 SM Sanga Balende. Fica a RSSSF.
+- campeão diferente na Wikipédia: DC Motema Pembe (RSSSF: AS Vita Club)
 
 ### 1995
 
@@ -230,11 +233,11 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 ### 2000
 
 - decidido fora de campo — AS Veti Club DC Motema Pembe (2000-06-27): awarded 0-2, originally 1-0
-- decidido fora de campo — DC Motema Pembe AS Veti Club (2000-07-23): awarded 2-0
+- decidido fora de campo — DC Motema Pembe AS Veti Club (s/d): awarded 2-0
 - decidido fora de campo — TP Mazembe Racing Club de Kinshasa (2000) (2000-08-06): awarded 2-0, Raci withdrew
 - decidido fora de campo — DC Motema Pembe Racing Club de Kinshasa (2000) (2000-08-13): awarded 2-0, Raci withdrew
-- W.O./pontos para o mandante — SC Utexafrica US Tshinkunku (2000-08-13): bt
-- decidido fora de campo — FC Saint-Eloi Lupopo SM Sanga Balende (2000-07-02): awarded 0-2
+- W.O./pontos para o mandante — SC Utexafrica US Tshinkunku (s/d): bt
+- decidido fora de campo — FC Saint-Eloi Lupopo SM Sanga Balende (s/d): awarded 0-2
 - decidido fora de campo — TP Mazembe DC Motema Pembe (s/d): awarded 2-0; abd at 0-0 when DCMP
 
 ### 2001
@@ -264,12 +267,12 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 
 - tabela publicada x jogos — zaire02:54: TP Mazembe tabela [10, 7, 2, 1, 27, 5] jogos [10, 7, 2, 1, 25, 5] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
 - tabela publicada x jogos — zaire02:54: AS Saint-Luc tabela [10, 2, 2, 6, 3, 17] jogos [10, 2, 2, 6, 3, 15] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
-- provável jogo da diferença: AS Saint-Luc 0-1 TP Mazembe (2002-06-24, zaire02:68); com 0-3 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
+- provável jogo da diferença: AS Saint-Luc 0-1 TP Mazembe (2002-06-26, zaire02:68); com 0-3 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
 - provável jogo da diferença: TP Mazembe 2-0 AS Saint-Luc (2002-10-26, zaire02:129); com 4-0 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
 - W.O./pontos para o visitante — AS Makinku AS Saint-Luc (2002-06-16): lt
 - decidido fora de campo — AS Saint-Luc SC Cilu (2002-07-10): awarded 0-2 on Jul 25, originally drawn
-- W.O./pontos para o mandante — SC Cilu AS Makinku (2002-07-10): bt
-- W.O./pontos para o visitante — AS Makinku FC Saint-Eloi Lupopo (2002-07-21): lt
+- W.O./pontos para o mandante — SC Cilu AS Makinku (2002-07-14): bt
+- W.O./pontos para o visitante — AS Makinku FC Saint-Eloi Lupopo (2002-07-28): lt
 - decidido fora de campo — AS Saint-Luc AS Makinku (2002-08-11): awarded 0-2 due to suspension St. Luc
 - decidido fora de campo — AS Saint-Luc FC Saint-Eloi Lupopo (2002-08-18): awarded 0-2 due to suspension St. Luc
 - W.O./pontos para o mandante — FC Saint-Eloi Lupopo SC Cilu (2002-09-01): bt
@@ -289,10 +292,10 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 - decidido fora de campo — SC Cilu FC Saint-Eloi Lupopo (2003-09-21): awarded 3-0; originally 1-1; at the end of the
 - decidido fora de campo — TS Malekesa AS Saint-Luc (2003-09-21): at Kinshasa; awarded 0-3; originally 2-3;
 - decidido fora de campo — TS Malekesa SC Cilu (2003-09-28): awarded 0-3; originally 2-1; Malekesa
-- decidido fora de campo — OC Bukavu Dawa AS Saint-Luc (2003-09-28): awarded 3-0; St Luc did not show
+- decidido fora de campo — OC Bukavu Dawa AS Saint-Luc (2003-10-01): awarded 3-0; St Luc did not show
 - decidido fora de campo — FC Saint-Eloi Lupopo AS Saint-Luc (2003-10-26): awarded 3-0, St Luc suspended; jogo repetido (o primeiro foi suspenso)
 - decidido fora de campo — TS Malekesa AS Vita Club (2003-10-12): awarded 0-3; originally 0-1; Malekesa
-- decidido fora de campo — AS Saint-Luc SC Cilu (2003-10-12): awarded 0-3
+- decidido fora de campo — AS Saint-Luc SC Cilu (2003-10-19): awarded 0-3
 - decidido fora de campo — AS Saint-Luc AS Vita Club (2003-11-09): awarded 0-3
 - W.O./pontos para o mandante — FC Saint-Eloi Lupopo TS Malekesa (2003-11-14): awarded?]  [bt
 - W.O./pontos para o mandante — AS Saint-Luc TS Malekesa (2003-11-16): awarded?]  [bt
@@ -312,7 +315,7 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 
 ### 2005/06
 
-- decidido fora de campo — FC Saint-Eloi Lupopo AS Bakolo Mboka (2006-01-10): awarded 3-0; Bakolo Mboka dns
+- decidido fora de campo — FC Saint-Eloi Lupopo AS Bakolo Mboka (2006-01-15): awarded 3-0; Bakolo Mboka dns
 - decidido fora de campo — FC Saint-Eloi Lupopo DC Virunga (2006-03-24): awarded 3-0, Virunga dns
 
 ### 2006/07
@@ -331,8 +334,8 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 - decidido fora de campo — AS New Soger AS Maniema Union (2008-08-06): awarded 3-0, Maniema dns
 - decidido fora de campo — TP Mazembe AS Maniema Union (2008-08-12): awarded 3-0, Maniema suspended
 - decidido fora de campo — DC Motema Pembe AS Maniema Union (2008-08-24): awarded 3-0, Maniema suspended
-- decidido fora de campo — SC Cilu DC Motema Pembe (2007-09-21): awarded 0-3; abandoned at 0-1
-- decidido fora de campo — AS Maniema Union AS Veti Club (2007-09-28): awarded 3-0; Veti dns because
+- decidido fora de campo — SC Cilu DC Motema Pembe (2008-09-21): awarded 0-3; abandoned at 0-1
+- decidido fora de campo — AS Maniema Union AS Veti Club (2008-09-28): awarded 3-0; Veti dns because
 
 ### 2008/09
 
@@ -357,8 +360,8 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 - não jogado — TP CIOD TS Malekesa (2010-01-31)
 - não jogado — DC Virunga TP CIOD (2010-02-02)
 - não jogado — TP CIOD OC Muungano (2010-02-04)
-- abandonado/suspenso, sem valer — AS Kabasha AS Nika (2010-02-06): abandoned at 0-1 due to rain Feb 7, replay
-- decidido fora de campo — AS Kabasha AS Nika (2010-02-06): awarded 0-3, Kabasha dns; jogo repetido (o primeiro foi suspenso)
+- abandonado/suspenso, sem valer — AS Kabasha AS Nika (2010-02-06): abandoned at 0-1 due to rain
+- decidido fora de campo — AS Kabasha AS Nika (2010-02-07): awarded 0-3, Kabasha dns; jogo repetido (o primeiro foi suspenso)
 - decidido fora de campo — AS Nika AS Vita Club (2010-04-09): awarded 0-3, originally 0-0;
 - decidido fora de campo — AS Nika TS Malekesa (2010-04-18): awarded 3-0, originally 0-0;
 - decidido fora de campo — AS Vita Club TS Malekesa (2010-05-23): awarded 3-0; abandoned at 3-0
@@ -374,7 +377,7 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 - decidido fora de campo — DC Motema Pembe TS Malekesa (2011-09-22): awarded 3-0, Malekesa suspended due to
 - decidido fora de campo — AS Vita Club TS Malekesa (2011-09-14): awarded 3-0, Malekesa dns
 - decidido fora de campo — Racing Club Kinshasa TS Malekesa (2011-09-24): awarded 3-0, Malekesa suspended due to
-- decidido fora de campo — FC Saint-Eloi Lupopo AS Vita Club (2011-09-24): awarded 0-2; abandoned at 0-0 in 52' due to
+- decidido fora de campo — FC Saint-Eloi Lupopo AS Vita Club (2011-10-12): awarded 0-2; abandoned at 0-0 in 52' due to
 
 ### 2012
 
@@ -445,7 +448,7 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 - corrigido — TP Molunge x TC Elima (2013-03-31): "awarded 0-3 against both, originally 2-2": derrota para os dois (o leitor tinha lido vitória do TC Elima)
 - corrigido — None x None (2013-06-26): nota sobre resultados dados lida como jogo ("TC Elima had all 13 matches awarded 0-3 losses against them")
 - decidido fora de campo — DC Motema Pembe TP Molunge (2013-03-20): awarded 3-0, originally 0-0; Molunge
-- decidido fora de campo — TC Elima AS Vita Club (2013-03-20): awarded 0-3; originally 0-1
+- decidido fora de campo — TC Elima AS Vita Club (2013-03-21): awarded 0-3; originally 0-1
 - decidido fora de campo — AS Vita Club TP Molunge (2013-03-23): awarded 3-0, originally 2-0; Molunge
 - decidido fora de campo — TC Elima DC Motema Pembe (2013-03-23): awarded 0-3; originally 1-1
 - decidido fora de campo — TP Molunge TC Elima (2013-03-31): derrota dada aos dois; 2-2 em campo
@@ -479,7 +482,7 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 
 - linha lida como jogo e descartada (clube não reconhecido): zaire2014:141 «Apr 15) and had both awarded x losses against them»
 - decidido fora de campo — AS Dauphin Noir FC MK Etanchéité (2014-04-07): awarded 3-0; MK Etanchéité dns
-- decidido fora de campo — AS Nika AS Dauphin Noir (2014-02-22): awarded 0-3; originally 1-0, Feb 23]                                         Nika fielded suspended player
+- decidido fora de campo — AS Nika AS Dauphin Noir (2014-02-22): awarded 0-3; originally 1-0,
 - decidido fora de campo — CS Don Bosco FC MK Etanchéité (2014-04-15): awarded 3-0, MK Etanchéité suspended
 - decidido fora de campo — AS Nika CS Don Bosco (2014-03-18): awarded 0-3; abandoned at 0-1
 - decidido fora de campo — FC Saint-Eloi Lupopo CS Makiso (2014-04-05): awarded 3-0, Makiso dns
@@ -551,12 +554,12 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 - decidido fora de campo — OC Muungano DC Motema Pembe (2016-03-05): awarded 0-3; originally 2-0; Muungano fielded
 - decidido fora de campo — DC Motema Pembe AS Dauphin Noir (2016-03-10): awarded 0-3; originally 0-0, DCMP
 - decidido fora de campo — TP Mazembe DC Motema Pembe (2016-05-01): awarded 3-0; originally 0-0; DCMP fielded
-- decidido fora de campo — DC Motema Pembe SM Sanga Balende (2016-03-31): awarded 0-3; originally 2-2; DCMP fielded Apr 1]                                          suspended player (Blaise Lelo Mbele)
+- decidido fora de campo — DC Motema Pembe SM Sanga Balende (2016-03-31): awarded 0-3; originally 2-2; DCMP fielded
 - decidido fora de campo — AS Dauphin Noir SM Sanga Balende (2016-04-14): awarded 0-3; originally 1-0; Dauphin Noir
 - abandonado/suspenso, sem valer — DC Motema Pembe OC Muungano (2016-05-07): abandoned at 0-0 in 6' due to heavy rain
 - decidido fora de campo — DC Motema Pembe TP Mazembe (2016-06-22): awarded 0-3; abandoned at 1-3 in 90' due
 - decidido fora de campo — FC Saint-Eloi Lupopo AS Vita Club (2016-06-01): awarded 0-3; originally 1-0; Lupopo fielded
-- decidido fora de campo — TP Mazembe OC Muungano (2016-06-01): awarded 3-0; Muungano suspended due to
+- decidido fora de campo — TP Mazembe OC Muungano (2016-06-25): awarded 3-0; Muungano suspended due to
 - decidido fora de campo — OC Muungano SM Sanga Balende (2016-06-12): awarded 0-3; abandoned at 0-0 in 15' when
 - decidido fora de campo — FC Saint-Eloi Lupopo OC Muungano (2016-06-28): awarded 3-0; Muungano dns
 - decidido fora de campo — OC Muungano AS Vita Club (2016-06-19): awarded 0-3; Muungano suspended due to
@@ -566,11 +569,11 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 - decidido fora de campo — AS Nika AS Dauphin Noir (2016-09-27): awarded 0-3; originally 1-2; annulled
 - decidido fora de campo — OC Muungano CS Makiso (2016-09-29): awarded 3-0, Makiso dns
 - decidido fora de campo — OC Bukavu Dawa AC Capaco (2016-09-29): awarded 3-0, Capaco dns; annulled
-- decidido fora de campo — AC Capaco OC Muungano (2016-10-01): awarded 0-3; originally 0-1; Oct 2]                                          Capaco failed to pay fees; annulled
-- decidido fora de campo — DC Virunga AS Nika (2016-10-01): awarded 3-0, Nika dns; annulled]
+- decidido fora de campo — AC Capaco OC Muungano (2016-10-01): awarded 0-3; originally 0-1;
+- decidido fora de campo — DC Virunga AS Nika (2016-10-02): awarded 3-0, Nika dns; annulled]
 - decidido fora de campo — CS Makiso AS Dauphin Noir (2016-10-03): awarded 0-3; originally 1-2;
-- decidido fora de campo — AS Dauphin Noir AC Capaco (2016-10-08): awarded 3-0; originally 2-1; Oct 9]                                          Capaco failed to pay fees; annulled
-- decidido fora de campo — CS Makiso AS Nika (2016-10-08): awarded 0-3 against both; Nika dns; Oct 10]                                         Makiso failed to pay fees; annulled
+- decidido fora de campo — AS Dauphin Noir AC Capaco (2016-10-08): awarded 3-0; originally 2-1;
+- decidido fora de campo — CS Makiso AS Nika (2016-10-09): awarded 0-3 against both; Nika dns;
 - anulado — AC Capaco 1-1 CS Makiso (2016-10-16): annulled
 - decidido fora de campo — OC Bukavu Dawa AS Nika (2016-10-16): awarded 3-0, Nika dns; annulled
 - decidido fora de campo — CS Makiso AC Nkoy Bilombe (2016-10-23): awarded 3-0, Nkoy Bilombe dns
@@ -602,7 +605,7 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 - decidido fora de campo — AS Simba TP Mazembe (2016-11-02): in Lubumbashi; awarded 0-3; originally 2-1, Simba fielded
 - decidido fora de campo — TP Mazembe AS Simba (2016-12-09): awarded 3-0; abandoned at 1-0 in 4' after Simba were
 - decidido fora de campo — AS Simba JS Groupe Bazano (2017-03-09): awarded 3-0, Bazano suspended following no show Mar 1
-- decidido fora de campo — FC Océan Pacifique JS Groupe Bazano (2017-02-26): awarded 3-0, Bazano dns
+- decidido fora de campo — FC Océan Pacifique JS Groupe Bazano (2017-03-01): awarded 3-0, Bazano dns
 - decidido fora de campo — AC Dibumba JS Groupe Bazano (2017-03-05): awarded 3-0, Bazano suspended following no show Mar 1
 - abandonado/suspenso, sem valer — AS Vita Club FC Renaissance du Congo (2017-04-23): abandoned at 1-1 in 72' due to rain
 - decidido fora de campo — DC Motema Pembe FC Renaissance du Congo (2017-05-08): awarded 3-0; Renaissance "fans" had stolen three
@@ -647,7 +650,7 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 - decidido fora de campo — FC Renaissance du Congo FC MK Etanchéité (2017-11-12): awarded 0-3; originally 1-0, Renaissance
 - não jogado — Shark XI FC Nord Sport (2017-11-15): awarded 0-3
 - decidido fora de campo — AC Rangers FC Renaissance du Congo (2017-11-22): awarded 3-0; originally 0-2, Renaissance
-- não jogado — AS Dragons Shark XI (2017-11-22): awarded 3-0
+- não jogado — AS Dragons Shark XI (2017-11-23): awarded 3-0
 - decidido fora de campo — FC Renaissance du Congo TP Molunge (2017-11-18): awarded 0-3; originally 2-0, Renaissance
 - não jogado — Shark XI FC MK Etanchéité (2017-11-26): awarded 0-3
 - não jogado — AC Rangers Shark XI (2017-12-02): awarded 3-0
@@ -665,7 +668,7 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 - decidido fora de campo — TP Mazembe FC Saint-Eloi Lupopo (2018-02-11): awarded 3-0; abandoned at 1-0 in 79' due to pitch
 - decidido fora de campo — AS Maniema Union AS Dauphin Noir (2018-05-08): awarded 3-0, Dauphin Noir dns
 - abandonado/suspenso, sem valer — AS Dauphin Noir AS Vita Club (2018-04-11): abandoned at 0-4 at half-time due to
-- abandonado/suspenso, sem valer — SM Sanga Balende TP Mazembe (2018-04-11): abandoned at 0-0 at half-time due to
+- abandonado/suspenso, sem valer — SM Sanga Balende TP Mazembe (2018-04-12): abandoned at 0-0 at half-time due to
 - decidido fora de campo — FC Mont Bleu AC Rangers (2018-05-13): awarded 3-0, Rangers dns
 - decidido fora de campo — AS Maniema Union SM Sanga Balende (2018-04-30): awarded 0-3; abandoned at 0-1 in 90+2' due
 - decidido fora de campo — CS Don Bosco AS Dauphin Noir (2018-04-07): awarded 3-0, Dauphin Noir dns
@@ -679,7 +682,7 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 
 ### 2018/19
 
-- ogol: 237 jogos casados (edição 135654 do ogol, 240 jogos)
+- ogol: 238 jogos casados (edição 135654 do ogol, 240 jogos)
 - placar diferente no ogol — TP Mazembe x DC Motema Pembe (2019-02-17): RSSSF 4-1, ogol 2-0; fica o da RSSSF
 - W.O./pontos para o mandante — FC Mont Bleu AC Rangers (2019-01-04): possibly awarded]  [bt
 - decidido fora de campo — FC Renaissance du Congo AS Vita Club (2018-12-08): awarded 0-3, Renaissance dns
@@ -752,7 +755,7 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 - abandonado/suspenso, sem valer — Lubumbashi Sport FC Saint-Eloi Lupopo (2020-12-12): abandoned at 0-0 in 30' due to heavy rain
 - decidido fora de campo — FC Saint-Eloi Lupopo AS Simba (2021-05-14): awarded 3-0, Simba dns
 - decidido fora de campo — TP Mazembe AS Vita Club (2021-05-16): awarded 0-3; originally 3-1,
-- decidido fora de campo — AS Dauphin Noir TP Mazembe (2021-05-20): awarded 0-3; originally 2-0, Dauphin May 21]                                         Noir suspended for failure to play debts
+- decidido fora de campo — AS Dauphin Noir TP Mazembe (2021-05-20): awarded 0-3; originally 2-0, Dauphin
 - decidido fora de campo — AS Maniema Union DC Motema Pembe (2021-06-25): awarded 3-0, DCMP showed with 6 players
 - decidido fora de campo — AS Dauphin Noir AC Rangers (2021-06-26): awarded 3-0, Rangers forfeited
 
@@ -789,8 +792,6 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 - tabela publicada x jogos — zaire2024:227: AC Kuya Sport tabela [18, 4, 4, 10, 11, 26] jogos [18, 5, 4, 9, 14, 23] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
 - corrigido — None x None (2023-11-05): nota sobre resultados dados lida como jogo
 - corrigido — None x None (2024-01-24): nota sobre resultados dados lida como jogo
-- data diferente no ogol — AS Maniema Union x AC Rangers: RSSSF 2023-09-03, ogol 2023-09-10; fica a da RSSSF
-- data diferente no ogol — AS Vita Club x AS Dauphin Noir: RSSSF 2023-09-03, ogol 2023-09-10; fica a da RSSSF
 - placar diferente no ogol — FC Saint-Eloi Lupopo x JS Groupe Bazano (2023-12-03): RSSSF 3-0, ogol 0-0; fica o da RSSSF
 - placar diferente no ogol — FC Saint-Eloi Lupopo x US Panda B52 (2023-12-14): RSSSF 1-0, ogol 1-6; fica o da RSSSF
 - placar diferente no ogol — CS Don Bosco x AS Simba (2023-12-16): RSSSF 0-2, ogol 0-0; fica o da RSSSF
@@ -815,8 +816,8 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 - decidido fora de campo — OC Renaissance du Congo AC Rangers (2023-08-24): awarded 3-0, Rangers forfeited
 - decidido fora de campo — DC Motema Pembe AC Kuya Sport (2023-08-24): awarded 0-3 against both, both forfeited
 - decidido fora de campo — DC Motema Pembe Les Aigles du Congo (2023-09-03): awarded 0-3; originally 1-0, DCMP used
-- decidido fora de campo — Céleste FC DC Motema Pembe (2023-09-03): awarded 3-0; originally 1-3, DCMP used
-- decidido fora de campo — AS Maniema Union AC Rangers (2023-09-03): awarded 3-0, Rangers forfeited
+- decidido fora de campo — Céleste FC DC Motema Pembe (2023-09-08): awarded 3-0; originally 1-3, DCMP used
+- decidido fora de campo — AS Maniema Union AC Rangers (2023-09-10): awarded 3-0, Rangers forfeited
 - decidido fora de campo — OC Renaissance du Congo DC Motema Pembe (2023-09-17): awarded 3-0; originally 1-1, DCMP used
 - decidido fora de campo — AS Maniema Union Etoile du Kivu (2023-10-19): awarded 3-0, Etoile du Kivu dns
 - decidido fora de campo — AS Dauphin Noir AC Kuya Sport (2023-10-29): awarded 3-0, Kuya forfeited
@@ -933,8 +934,8 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 - decidido fora de campo — CS Manika FC Saint-Eloi Lupopo (2025-10-30): awarded 3-0; originally 0-1, Lupopo fielded
 - decidido fora de campo — TP Mazembe SM Sanga Balende (2025-11-07): awarded 3-0, Sanga Balende dns
 - decidido fora de campo — US Tshinkunku FC Tanganyika (2025-11-15): awarded 3-0, Tanganyika had requested postponement,
-- decidido fora de campo — FC Tanganyika Blessing FC (2025-12-08): awarded 3-0; originally 0-0, Blessing Dec 10]                                         fielded suspended player
-- decidido fora de campo — AS Simba JS Groupe Bazano (2025-12-08): awarded 3-0, Bazano dns
+- decidido fora de campo — FC Tanganyika Blessing FC (2025-12-08): awarded 3-0; originally 0-0, Blessing
+- decidido fora de campo — AS Simba JS Groupe Bazano (2025-12-10): awarded 3-0, Bazano dns
 - decidido fora de campo — CS Don Bosco US Tshinkunku (2025-12-31): awarded 3-0, Tshinkunku dns
 - decidido fora de campo — FC Tanganyika US Panda B52 (2026-01-19): awarded 3-0, Panda forfeited
 - decidido fora de campo — AS Simba FC Tanganyika (2026-02-19): awarded 0-3; originally 2-2, match was stopped
@@ -946,10 +947,10 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 - decidido fora de campo — AS New Soger TP Mazembe (2026-04-15): awarded 0-3, New Soger showed with 5 players
 - decidido fora de campo — CS Don Bosco FC Saint-Eloi Lupopo (2026-04-15): awarded 3-0, Lupopo forfeited
 - decidido fora de campo — AF Anges Verts OC Bukavu Dawa (2025-10-22): awarded 3-0, Bukavu Dawa forfeited
-- decidido fora de campo — Les Aigles du Congo FC MK Etanchéité (2025-10-22): awarded 3-0; originally 1-2, MK Etanchéité Oct 23]                                         fielded suspended player
-- não jogado — AC Rangers AS Martin Pêcheur (2025-10-22): annulled; Martin Pêcheur forfeited
-- decidido fora de campo — AS Vita Club Etoile du Kivu (2025-10-22): awarded 3-0; originally 3-0
-- decidido fora de campo — Céleste FC FC Renaissance du Congo (2025-10-22): awarded 3-0, FC Renaissance forfeited
+- decidido fora de campo — Les Aigles du Congo FC MK Etanchéité (2025-10-22): awarded 3-0; originally 1-2, MK Etanchéité
+- não jogado — AC Rangers AS Martin Pêcheur (2025-10-23): annulled; Martin Pêcheur forfeited
+- decidido fora de campo — AS Vita Club Etoile du Kivu (2025-10-23): awarded 3-0; originally 3-0
+- decidido fora de campo — Céleste FC FC Renaissance du Congo (2025-10-23): awarded 3-0, FC Renaissance forfeited
 - abandonado/suspenso, sem valer — AS Dauphin Noir OC Renaissance du Congo (2025-10-25): abandoned at 1-0 in 61'
 - decidido fora de campo — Etoile du Kivu AF Anges Verts (2025-10-26): awarded 0-3; originally 3-2
 - decidido fora de campo — OC Bukavu Dawa DC Motema Pembe (2025-10-26): awarded 0-3, Bukavu Dawa forfeited

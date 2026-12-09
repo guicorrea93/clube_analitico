@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 48, de 1979 a 2025/26; 17 sem jogos.
-- **Jogos:** 6488 (6398 com placar); **gols:** 13984; **gols com autor:** 440 (3%); **cartões:** 0.
+- **Jogos:** 6488 (6398 com placar); **gols:** 13984; **gols com autor:** 424 (3%); **cartões:** 0.
 - **Clubes:** 93; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 48 edições; **tabelas publicadas guardadas para conferência:** 710 linhas.
 - **No banco:** sim; **último commit do pacote:** ce3dedc8.
@@ -59,7 +59,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 1 | 126 | 100% | 0% | 100% | 0% | 0% | 0% | 3% | 0.0 |
 | 1980s | 10 | 182 | 23% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 374 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 1821 | 100% | 0% | 100% | 0% | 0% | 0% | 11% | 0.0 |
+| 2000s | 10 | 1821 | 100% | 0% | 100% | 0% | 0% | 0% | 10% | 0.0 |
 | 2010s | 11 | 2577 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 1408 | 100% | 0% | 100% | 2% | 0% | 0% | 0% | 0.0 |
 
@@ -289,6 +289,18 @@ ano_inicio da temporada.
 - Autores dos gols só em poucos anos (2001, 2005 e alguns jogos de outros); artilheiros e cartões, nenhum. Fonte que resolveria: o ogol jogo a jogo (1999 em diante).
 - Identidade a conferir: Atlético do Namibe = Desportivo Sonangol do Namibe = Atlético Petróleos do Namibe; Santa Rita do Namibe = GD Welwitschia; "Progresso" sozinho como o do Sambizanga; Bravos do Maqui = Onze Bravos.
 
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ang-1.md`):
+
+- ANG1-001 (media) C datas (temporada que cruza o ano) — 1979: RSSSF ango79: 'Started on Dec 8 1979. Ended on Mar 23 1980'; semifinais 'First leg [Mar 2]', 'Second leg [Mar 9]', 'Replay match [Mar 16]', 'Final [Mar 23, Estádio Nacional da Cidadela]' | SUGESTÃO: jan-fev = 1980; fase 
+- ANG1-002 (media) C datas (cabeçalho com texto; jogos refeitos) — 2008; 2022/23; 2010; 2023/24; 2024/25: RSSSF ango08 e ango2023 (cabeçalhos citados) | SUGESTÃO: data do cabeçalho (2008-06-30; 2023-03-21); jogo refeito com a data do ogol (ogol:1187493, 9830436, 10480035) quando for outra; fonte: https://www.rsssf.org/tables
+- ANG1-003 (media) E identidade (Desportivo da TAAG = ASA) — 1979-1991; 1992-2018: RSSSF ango79, nota (6): 'Born as Atlético Sport Aviação, later renamed Desportivo da TAAG and in 1992 renamed again as Atlético Sport Aviação (aka ASA)'; a Wikipédia pt (Girabola, títulos por edição) põe 'Sport Aviação' 
+- ANG1-004 (media) E identidade (Diabos Verdes = Leões de Luanda = Sporting de Luanda) — 1979-1980; 1981-1986; 1994-1995: RSSSF ango79, nota (7): 'Born as Sporting Clube de Luanda, in 1975 renamed Diabos Verdes, later Leões de Luanda and in 1990 renamed again as Sporting Clube de Luanda'; a lista de participantes diz 'Diabos Verdes (7) Luan
+- ANG1-005 (media) E identidade (Estrela Vermelha = Mambroa = Benfica do Huambo) — 1979; 1980-1988; 1989-1997: RSSSF ango79, nota (8): 'Born as Sport Nova Lisboa e Benfica, in 1975 renamed Estrela Vermelha do Huambo, later renamed Mambroa SC and in 1990 renamed to Sport Huambo e Benfica'; a Wikipédia pt dá 'Benfica de Nova Lisboa
+- ANG1-006 (media) E identidade (Desportivo da Chela = Benfica do Lubango) — 1979-1987; 2001-2014: RSSSF ango79, nota (4): 'Clube Desportivo da Chela ... later Benfica Petróleos do Lubango (aka Benfica do Lubango)' (a nota diz que nasceu como 'Benfica de Nova Lisboa', o que contradiz a nota (8); o pacote já guarda 'Sp
+- ANG1-007 (baixa) E cidade errada — 1979: RSSSF ango79 (lista de participantes): Vitória Atlético Clube, Kuito (Bié); Luta Sport Clube, Cabinda; Diabos Negros, N'dalatando (Kwanza Norte); 14 de Abril, Luena (Moxico); Ministério da Construção e Habitação do Uíge,
+- ANG1-008 (baixa) D artilheiros — 1979-2025/26: A Wikipédia pt (Girabola, 'Títulos por edição') traz o artilheiro e os gols de todas as edições de 1979 a 2025/26; a RSSSF tem 'Topscorer' em 40 páginas. Amostra: 1979 João Machado 18, 1980 Carlos Alves 29, 1999 Isaac 16
+- ANG1-009 (baixa) B ordem entre empatados — 1994: Wikipédia pt (Girabola, títulos por edição): 3º Independente de Tômbua | SUGESTÃO: confirmar o critério de desempate de 1994 (D-19: regulamento da época); sem prova, fica a RSSSF; fonte: https://pt.wikipedia.org/wiki/Gir
+
 ## 10. Arquivos e comandos
 
 Código em `coleta/ang-1/`:
@@ -307,7 +319,7 @@ Código em `coleta/ang-1/`:
 | `ler_rsssf.py` | Lê os jogos de cada edição: trechos das páginas da RSSSF (data/coleta/ang-1/rsssf/) com o leitor comum (rsssf_africa), |
 | `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
-| `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/ang-1/wikipedia/en_<temporada>.txt). A lista de campeões e a de artilheiros ficam vazias: o artigo da |
+| `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/ang-1/wikipedia/en_<temporada>.txt). A lista de campeões vem do artigo da liga (2ª fonte do campeão); a de artilheiros fica vazia. |
 
 - Fontes baixadas: `data/coleta/ang-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-ang-1/`.
 - Pacote: `data/coleta/ang-1/pacote/`; relatório: `docs/coleta/ang-1.md`.

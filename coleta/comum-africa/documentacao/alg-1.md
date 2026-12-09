@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 64, de 1962/63 a 2025/26; 0 sem jogos.
-- **Jogos:** 15210 (15196 com placar); **gols:** 33855; **gols com autor:** 3829 (11%); **cartões:** 0.
+- **Jogos:** 15210 (15196 com placar); **gols:** 33855; **gols com autor:** 3802 (11%); **cartões:** 0.
 - **Clubes:** 81; **artilheiros:** 58 edições com artilheiro (65 linhas, com empates).
 - **Classificação final:** 64 edições; **tabelas publicadas guardadas para conferência:** 1033 linhas.
 - **No banco:** sim; **último commit do pacote:** b09bbaa5.
@@ -221,7 +221,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1996/97 | CS Constantine | MC Oran |
 | 1997/98 | USM El Harrach | USM Alger |
 | 1998/99 | MC Alger | JS Kabylie |
-| 1999/00 | CR Belouizdad | MC Oran |
+| 1999/00 | CR Belouizdad | MO Constantine |
 | 2000/01 | CR Belouizdad | USM Alger |
 | 2001/02 | USM Alger | JS Kabylie |
 | 2002/03 | USM Alger | USM Blida |
@@ -241,7 +241,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2016/17 | ES Sétif | MC Alger |
 | 2017/18 | CS Constantine | JS Saoura |
 | 2018/19 | USM Alger | JS Kabylie |
-| 2019/20 | CR Belouizdad | ES Sétif |
+| 2019/20 | CR Belouizdad | MC Alger |
 | 2020/21 | CR Belouizdad | ES Sétif |
 | 2021/22 | CR Belouizdad | JS Kabylie |
 | 2022/23 | CR Belouizdad | CS Constantine |
@@ -332,7 +332,7 @@ Registradas em `coleta/alg-1/explicacoes.py`; cada uma também aparece no relat�
 - **2025/26 · alg2026:93:** [gm = 0, gv = 1] Olympique Akbou 0-1 MC Alger (ogol; as tabelas da RSSSF e da Wikipédia só fecham assim); a lista da RSSSF dá 1-0
 - **2025/26 · alg2026:310:** [gm = 2, gv = 0] CS Constantine 2-0 ES Sétif (ogol; as tabelas da RSSSF e da Wikipédia só fecham assim); a lista da RSSSF dá 1-0
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 47)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 49)
 
 - **1964/65:** a lista de jogos da página não fecha com a tabela final da mesma página em alguns clubes (placar ou resultado trocado, jogo repetido ou faltando); o ogol (desde 1985/86) repete os placares da RSSSF e a tabela da Wikipédia quase sempre confirma a da RSSSF: nenhum placar foi mudado, a classificação é a tabela publicada e o relatório aponta o jogo provável
 - **1965/66:** a lista de jogos da página não fecha com a tabela final da mesma página em alguns clubes (placar ou resultado trocado, jogo repetido ou faltando); o ogol (desde 1985/86) repete os placares da RSSSF e a tabela da Wikipédia quase sempre confirma a da RSSSF: nenhum placar foi mudado, a classificação é a tabela publicada e o relatório aponta o jogo provável
@@ -381,6 +381,8 @@ Registradas em `coleta/alg-1/explicacoes.py`; cada uma também aparece no relat�
 - **2009/10:** CA Bordj Bou Arréridj x MC Alger (14/08/2009): abandonado aos 72' com 1-0 e "awarded loss to both" (derrota dada aos dois); a tabela da RSSSF conta derrota para os dois, a da Wikipédia a vitória do CA Bordj Bou Arréridj; o jogo fica sem placar e a classificação é a tabela publicada
 - **2020/21:** a tabela da RSSSF, a da Wikipédia e os jogos não fecham entre si em três clubes; nenhum placar foi mudado
 - **2025/26:** dois placares da lista da RSSSF corrigidos pelo ogol (as tabelas da RSSSF e da Wikipédia só fecham com eles)
+- **1999/00:** MO Constantine e MC Oran terminaram com 38 pontos; o 2º é do MO Constantine pelo confronto direto (MC Oran 0-2 MO Constantine e 0-0), como as Wikipédias en e fr. A tabela da RSSSF põe o MC Oran em 2º.
+- **2019/20:** A classificação é pela média de pontos por jogo, como a federação fechou a temporada parada pela Covid-19 (os clubes têm de 20 a 22 jogos): MC Alger 2º (1,76) e ES Sétif 3º (1,68), como a Wikipédia en.
 
 ### Identidade dos clubes
 
@@ -427,6 +429,13 @@ ano_inicio da temporada.
 - 1962/63 e 1963/64: ligas regionais incompletas (1962/63 sem a 1ª fase; 1963/64 só os resultados conhecidos, grupo Leste de Constantine sem números).
 - 2009/10: CA Bordj Bou Arréridj x MC Alger com "derrota para os dois" (o formato do pacote não representa; jogo sem placar).
 - Identidade a conferir: DNC Alger = OC Alger = CS DNC Alger = JH Djazaïr (nome de exibição "DNC Alger"); WKF Collo = Entente Collo; o USM Annaba até 1979 é o Hamra Annaba; "US Constantine" de 1996/97 = US Chaouia; MB Rouissat = Olympique Rouissat (2025/26).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/alg-1.md`):
+
+- ALG1-001 (alta) A vice / B classificação — 2019/20: A federação fechou a temporada pela média de pontos por jogo (a observação do pacote diz isso): Wikipédia en 2019-20 (team2=MCA; Liga dos Campeões 2020-21: CR Belouizdad e MC Alger; Copa das Confederações: ES Sétif e JS 
+- ALG1-002 (alta) A vice / B classificação — 1999/00: Wikipédia en (lista de campeões: vice MO Constantine; tabela da temporada: team2=MOC), Wikipédia fr (Bilan par année: dauphin MO Constantine; artigo 1999-2000: 2º MOC); confronto direto do MOC (MC Oran 0-2 MO Constantine
+- ALG1-003 (media) C jogos das rodadas copiadas — 1974/75, 1975/76: Wikipédia fr (tabela de confrontos 'Foot résultat' de cada temporada) traz os 16 placares: 1974/75 CR Belouizdad 8-2 USM Sétif, ES Sétif 0-1 MO Constantine, JS Kabylie 0-1 WA Boufarik, MC Alger 5-1 USM Bel-Abbès, MC Oran
+- ALG1-005 (baixa) C datas impossíveis / repetidas — 1963/64, 2010/11, 1965/66: RSSSF alg64/alg2011 (dia escrito '[Nov 31]') e alg66 ('Round 3 [Oct 3]', 'Round 4 [Oct 3]', 'Round 5 [Oct 3]': erro de digitação da página) | SUGESTÃO: 1963-11-31 e 2010-11-31 -> conferir no ogol/jornal (provável 30/11 o
 
 ## 10. Arquivos e comandos
 

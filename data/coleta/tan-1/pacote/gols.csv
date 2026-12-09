@@ -1,11 +1,5 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
-2001-0081,KJ44 Karume Rangers,later,,,normal,RSSSF
 2001-0099,Maji Maji,date unknown,,,normal,RSSSF
-2002-0121,Reli Morogoro,date?,,,normal,RSSSF
-2003-0019,Tanzania Prisons,date?,,,normal,RSSSF
-2003-0090,Twiga Sports,date?,,,normal,RSSSF
-2003-0116,Young Africans,Nov,17,,normal,RSSSF
-2003-0116,Young Africans,inferred,,,normal,RSSSF
 2004-0001,Young Africans,Saidi Maulidi,17,,normal,RSSSF
 2004-0001,Tanzania Prisons,Dominick Meshack,66,,normal,RSSSF
 2004-0003,Polisi Dodoma,Ngaza Paul,61,,normal,RSSSF
@@ -93,7 +87,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0141,Simba,Boniface Pawasa,40,,penalti,RSSSF
 2004-0141,Simba,Athumani Machupa,68,,normal,RSSSF
 2004-0141,Tukuyu Stars,Hassan Kibakuli,13,,normal,RSSSF
-2004-0146,Maji Maji,dates?,,,normal,RSSSF
 2004-0154,Kahama United,Hemedi Matobango,70,,penalti,RSSSF
 2004-0160,Polisi Dodoma,Doto Ligamba,73,,normal,RSSSF
 2004-0160,Polisi Dodoma,Doto Ligamba,75,,normal,RSSSF
@@ -101,7 +94,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0164,Arusha FC,Salum Kitula,37,,normal,RSSSF
 2004-0164,Arusha FC,Salum Kitula,45,,normal,RSSSF
 2004-0164,Arusha FC,Shabaan Bakari,81,,normal,RSSSF
-2004-0164,Arusha FC,Chesido Mathew 4-1,,,normal,RSSSF
+2004-0164,Arusha FC,Chesido Mathew,,,normal,RSSSF
 2004-0164,Maji Maji,Steven Mapunda,23,,normal,RSSSF
 2004-0164,Maji Maji,Steven Mapunda,98,,normal,RSSSF
 2005-0002,Young Africans,Abuu Ramadhani,,,normal,RSSSF
@@ -118,7 +111,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0006,Mtibwa Sugar,Omari Matu,,,normal,RSSSF
 2005-0006,Mtibwa Sugar,Omari Matu,,,normal,RSSSF
 2005-0006,Mtibwa Sugar,Omari Matu,,,normal,RSSSF
-2005-0007,Maji Maji,Sadat Luambano (Ruvu Kiwaga?,89,,normal,RSSSF
+2005-0007,Maji Maji,Sadat Luambano,89,,normal,RSSSF
 2005-0007,Mtibwa Sugar,Omari Matuta,20,,normal,RSSSF
 2005-0008,Bandari,Ali Manzi,,,normal,RSSSF
 2005-0010,Twiga Sports,Japhet Mamboleo,90,,normal,RSSSF
@@ -157,7 +150,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0051,Kagera Sugar,Maiko Katende,24,,normal,RSSSF
 2005-0051,Kagera Sugar,Maiko Katende,68,,normal,RSSSF
 2005-0051,Kagera Sugar,Amri Kumba,74,,normal,RSSSF
-2005-0054,Mtibwa Sugar,Moja Liseki 1-0,,,normal,RSSSF
+2005-0054,Mtibwa Sugar,Moja Liseki,,,normal,RSSSF
 2005-0054,Kagera Sugar,Michael Katende,50,,normal,RSSSF
 2005-0054,Kagera Sugar,Michael Katende,90,,normal,RSSSF
 2005-0060,Moro United,Nsajigwa Job,30,,normal,RSSSF
@@ -165,7 +158,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0073,Moro United,Pitchhou Kongo,16,,normal,RSSSF
 2005-0074,Kagera Sugar,Sudi Ahadi,56,,normal,RSSSF
 2005-0074,JKT Tanzania,John Magongo,1,,normal,RSSSF
-2005-0074,JKT Tanzania,Revocatus Marwa 0-2,,,normal,RSSSF
+2005-0074,JKT Tanzania,Revocatus Marwa,,,normal,RSSSF
 2005-0076,Kagera Sugar,Shingwe Mussa,67,,normal,RSSSF
 2005-0078,Moro United,Aziz Hunter,,,normal,RSSSF
 2005-0080,Polisi Dodoma,Sadick Bigambo,67,,normal,RSSSF
@@ -184,7 +177,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0087,Simba,Athumani Machupa,84,,normal,RSSSF
 2005-0088,Kagera Sugar,Kalande Godfrey,50,,normal,RSSSF
 2005-0088,Kagera Sugar,James Lugoe,89,,normal,RSSSF
-2005-0089,Mtibwa Sugar,Mecky Maxime 1-2,,,normal,RSSSF
+2005-0089,Mtibwa Sugar,Mecky Maxime,,,normal,RSSSF
 2005-0089,Tanzania Prisons,Oswald Morris,31,,normal,RSSSF
 2005-0089,Tanzania Prisons,Victor Kilowoko,48,,normal,RSSSF
 2005-0090,Young Africans,Mohamed Bank,34,,normal,RSSSF
@@ -229,8 +222,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0117,Tanzania Prisons,Suma Ado,15,,normal,RSSSF
 2005-0117,Tanzania Prisons,Suma Ado,89,,normal,RSSSF
 2005-0117,Bandari,Sospeter Lunyungu,32,,normal,RSSSF
-2005-0118,JKT Tanzania,Gerald Mwanjela,22,,normal,RSSSF
-2005-0118,JKT Tanzania,John Mrindoko 76 date?,,,normal,RSSSF
 2005-0121,Young Africans,Said Maulid,82,,normal,RSSSF
 2005-0121,Polisi Dodoma,Julius Mjarubi,43,,normal,RSSSF
 2005-0123,Kagera Sugar,Sudi Ahadi,39,,normal,RSSSF
@@ -242,7 +233,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0130,Twiga Sports,Paul Ngalyoma,38,,normal,RSSSF
 2005-0131,Maji Maji,Rashid Loswa,,,normal,RSSSF
 2005-0132,Moro United,Pitchou Kongo,22,,normal,RSSSF
-2005-0132,Simba,Boniface Pawasa 1-1,,,penalti,RSSSF
+2005-0132,Simba,Boniface Pawasa,,,penalti,RSSSF
 2005-0133,Young Africans,Abuu Ramadhani,44,,normal,RSSSF
 2005-0133,Young Africans,Omary Kapilima,76,,normal,RSSSF
 2005-0133,Young Africans,Deo Lucas,85,,normal,RSSSF
@@ -254,6 +245,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0140,Kagera Sugar,Vincent Barnabas,79,,normal,RSSSF
 2005-0146,Young Africans,Salum Athuman,,,normal,RSSSF
 2005-0146,Young Africans,Gula Joshua,69,,normal,RSSSF
+2005-0148,Ashanti United,Mussa Kipawa,57,,normal,RSSSF
+2005-0148,Ashanti United,Gaudence Mwaikinda,77,,normal,RSSSF
+2005-0148,Moro United,Oscar Kadenge,52,,normal,RSSSF
 2005-0150,Arusha FC,Omar Mrope,90,,normal,RSSSF
 2005-0150,Moro United,Pitchou Kongo,37,,normal,RSSSF
 2005-0155,JKT Tanzania,Kessy Mapande,50,,normal,RSSSF
@@ -291,10 +285,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0185,Bandari,Sammy Kessy,71,,normal,RSSSF
 2005-0185,Simba,Nico Nyagawa,47,,normal,RSSSF
 2005-0185,Simba,Huranu Moshi,66,,normal,RSSSF
-2005-0186,Young Africans,Gulla Joshua,2,,normal,RSSSF
-2005-0186,Young Africans,Gulla Joshua,28,,normal,RSSSF
-2005-0186,Young Africans,Deo Lucas,7,,normal,RSSSF
-2005-0186,Ashanti United,Adam Popa 66 inferred results Oct 20-22,,,normal,RSSSF
 2005-0190,Simba,Yahaya Akilimali,4,,normal,RSSSF
 2005-0190,Simba,Yahaya Akilimali,63,,normal,RSSSF
 2005-0190,Simba,Musa 'Mgosi' Hassan,36,,normal,RSSSF
@@ -316,9 +306,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0195,Mtibwa Sugar,Victor Bundala,83,,normal,RSSSF
 2005-0195,Arusha FC,Diego Magai,73,,normal,RSSSF
 2005-0195,Arusha FC,Mnenge Suluja,88,,normal,RSSSF
-2006-0016,Young Africans,Mar 13?,,,normal,RSSSF
 2006-0080,Arusha FC,Benjamin Haule,89,,normal,RSSSF
-2006-0099,Polisi Dodoma,Jul 9?,,,normal,RSSSF
 2006-0101,Twiga Sports,tba,,,normal,RSSSF
 2007-0002,Polisi Morogoro,James Thobias,87,,normal,RSSSF
 2007-0003,Young Africans,Abubakar Twaha Ntiro,12,,normal,RSSSF
@@ -372,13 +360,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0037,Mtibwa Sugar,Said Mkopi,63,,normal,RSSSF
 2007-0040,Mtibwa Sugar,Kudra Omary,89,,normal,RSSSF
 2007-0041,Kagera Sugar,David Charles,65,,normal,RSSSF
-2007-0045,Mtibwa Sugar,Abdallah Juma,37,,normal,RSSSF
-2007-0045,Mtibwa Sugar,Salum Sued 90+,,,normal,RSSSF
-2007-0045,Young Africans,Thomas Morris,23,,normal,RSSSF
-2007-0045,Young Africans,Thomas Morris,27,,penalti,RSSSF
-2007-0045,Young Africans,Mrisho Ngasa ~90,,,normal,RSSSF
 2007-0048,Young Africans,Amri Kiemba,35,,normal,RSSSF
-2007-0048,Young Africans,Thomas Morris (or Fred Felix Minziro?,90,,normal,RSSSF
+2007-0048,Young Africans,Thomas Morris,90,,normal,RSSSF
 2007-0048,Mtibwa Sugar,Godfrey Mhando,49,,normal,RSSSF
 2007-0049,Mtibwa Sugar,Ibrahim Mwaipopo,43,,normal,RSSSF
 2007-0049,Mtibwa Sugar,Victor Haule,45,,normal,RSSSF
@@ -398,8 +381,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0056,Simba,Mussa Hassan Mgosi,1,,normal,RSSSF
 2007-0056,Simba,Danny Mrwanda,45,,penalti,RSSSF
 2007-0056,Simba,George Owino,58,,normal,RSSSF
-2007-0057,Young Africans,Said Maulid,56,,normal,RSSSF
-2007-0057,Simba,Moses Odhiambo 2pen penalties:,,,normal,RSSSF
 2007-08-0001,Ashanti United,Hashim Kaongo,51,,normal,RSSSF
 2007-08-0005,Polisi Dodoma,Dotto Ligamba,,,normal,RSSSF
 2007-08-0005,JKT Tanzania,Godfrey Haule,,,normal,RSSSF
@@ -486,17 +467,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0066,Kagera Sugar,Vincent Barnabas,36,,normal,RSSSF
 2007-08-0069,Mtibwa Sugar,Victor Bundala,1,,normal,RSSSF
 2007-08-0071,Kagera Sugar,Vicent Barnabas,76,,normal,RSSSF
-2007-08-0071,Manyema Rangers,Shila Mjema 0-1,,,normal,RSSSF
+2007-08-0071,Manyema Rangers,Shila Mjema,,,normal,RSSSF
 2007-08-0073,Ashanti United,Patrick Mrope,51,,normal,RSSSF
 2007-08-0073,Polisi Dodoma,Mgaza Mhina,15,,normal,RSSSF
 2007-08-0074,Toto Africans,Philipo Arando,45,,normal,RSSSF
 2007-08-0074,Toto Africans,Philipo Arando,59,,normal,RSSSF
 2007-08-0074,Toto Africans,Said Kokoo,57,,contra,RSSSF
 2007-08-0074,Simba,Joseph Kaniki,79,,normal,RSSSF
-2007-08-0074,Simba,Haruna Moshi 90+,,,normal,RSSSF
+2007-08-0074,Simba,Haruna Moshi,90,,normal,RSSSF
 2007-08-0075,Young Africans,Maurice Sunguti,13,,normal,RSSSF
 2007-08-0076,Mtibwa Sugar,Kiggi Makassy,22,,normal,RSSSF
-2007-08-0076,Mtibwa Sugar,Salum Swedi (or Mecky Mexime?,83,,normal,RSSSF
+2007-08-0076,Mtibwa Sugar,Salum Swedi,83,,normal,RSSSF
 2007-08-0077,Moro United,Jumanne Ahmed,57,,normal,RSSSF
 2007-08-0077,Tanzania Prisons,Shaaban Mtupa,37,,normal,RSSSF
 2007-08-0078,Simba,Haruna Moshi,46,,normal,RSSSF
@@ -534,6 +515,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0099,Simba,Athumani Machupa,5,,normal,RSSSF
 2007-08-0099,Simba,Mohammed Banka,70,,normal,RSSSF
 2007-08-0099,Simba,Ulimboka Mwakingwe,87,,normal,RSSSF
+2007-08-0100,Young Africans,Maurice Sunguti,45,,normal,RSSSF
+2007-08-0100,Young Africans,Abuu Ramadhani,58,,normal,RSSSF
+2007-08-0100,Young Africans,Jerry Tegete,78,,normal,RSSSF
+2007-08-0100,Young Africans,Jerry Tegete,90,,normal,RSSSF
 2007-08-0101,JKT Tanzania,Hussein Bunu,3,,normal,RSSSF
 2007-08-0101,JKT Tanzania,Amos Migisa,58,,normal,RSSSF
 2007-08-0101,Kagera Sugar,Michael Katende,78,,normal,RSSSF
@@ -654,7 +639,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0001,Simba,Mussa Hassan 'Mgosi',33,,normal,RSSSF
 2008-09-0001,Simba,Ramadhan Chombo,80,,normal,RSSSF
 2008-09-0001,Villa Squad,Chesido Mathew,78,,normal,RSSSF
-2008-09-0002,Kagera Sugar,Paul Ngwai (Ngalioma?,28,,normal,RSSSF
+2008-09-0002,Kagera Sugar,Paul Ngwai,28,,normal,RSSSF
 2008-09-0002,Kagera Sugar,Paul Kabange,77,,normal,RSSSF
 2008-09-0006,Young Africans,Ben Mwalala,32,,normal,RSSSF
 2008-09-0006,Young Africans,Boniface Ambani,36,,normal,RSSSF
@@ -662,7 +647,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0006,Young Africans,Athumani Iddi,57,,normal,RSSSF
 2008-09-0007,Polisi Morogoro,Nicolas Kabipe,45,,normal,RSSSF
 2008-09-0007,Simba,Mussa Hassan 'Mgosi',15,,normal,RSSSF
-2008-09-0007,Simba,Orji Obinha 90+,,,normal,RSSSF
+2008-09-0007,Simba,Orji Obinha,90,,normal,RSSSF
 2008-09-0008,Young Africans,Boniface Ambani,9,,penalti,RSSSF
 2008-09-0008,Young Africans,Ben Mwalala,41,,normal,RSSSF
 2008-09-0008,JKT Tanzania,Bakari Kondo,40,,normal,RSSSF
@@ -671,11 +656,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0010,Tanzania Prisons,Oswald Morris,85,,normal,RSSSF
 2008-09-0012,Azam,Yahaya Tumbo,59,,normal,RSSSF
 2008-09-0013,Azam,Yahaya Tumbo,28,,normal,RSSSF
-2008-09-0013,JKT Tanzania,Bakari Kondo 0-1,,,normal,RSSSF
-2008-09-0013,JKT Tanzania,Sostenes Manyasi 1-2,,,normal,RSSSF
+2008-09-0013,JKT Tanzania,Bakari Kondo,,,normal,RSSSF
+2008-09-0013,JKT Tanzania,Sostenes Manyasi,,,normal,RSSSF
 2008-09-0014,Kagera Sugar,Justus Orlando,,,normal,RSSSF
 2008-09-0015,Polisi Dodoma,Mgaza Mhina,51,,normal,RSSSF
 2008-09-0015,Moro United,Hassan Bwaza,20,,normal,RSSSF
+2008-09-0016,Polisi Morogoro,Mokili Rambo,19,,normal,RSSSF
+2008-09-0016,Villa Squad,Martine Lupapi,74,,normal,RSSSF
 2008-09-0017,Young Africans,Boniface Ambani,10,,normal,RSSSF
 2008-09-0018,Tanzania Prisons,Henry Mwalugala,70,,normal,RSSSF
 2008-09-0023,JKT Tanzania,Hussein Bunu,1,,normal,RSSSF
@@ -695,12 +682,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0027,Young Africans,Shamte Ally,22,,normal,RSSSF
 2008-09-0028,JKT Tanzania,Bakari Kondo,2,,normal,RSSSF
 2008-09-0028,JKT Tanzania,Lucas Simon,38,,normal,RSSSF
-2008-09-0028,JKT Tanzania,Hussein Bunu 3-0,,,normal,RSSSF
+2008-09-0028,JKT Tanzania,Hussein Bunu,,,normal,RSSSF
 2008-09-0028,Kagera Sugar,Shija Mkina,83,,normal,RSSSF
 2008-09-0029,Moro United,Selemani Kibuta,,,normal,RSSSF
 2008-09-0029,Moro United,Selemani Kibuta,,,normal,RSSSF
 2008-09-0029,Tanzania Prisons,Fred Chudu,28,,normal,RSSSF
-2008-09-0029,Tanzania Prisons,Yona Ndabila 0-2,,,normal,RSSSF
+2008-09-0029,Tanzania Prisons,Yona Ndabila,,,normal,RSSSF
 2008-09-0030,Azam,Salum Aboubakar,6,,normal,RSSSF
 2008-09-0030,Azam,John Boko,38,,normal,RSSSF
 2008-09-0033,Young Africans,Bernard Mwalala,16,,normal,RSSSF
@@ -735,10 +722,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0062,Tanzania Prisons,Oswald Morris,29,,normal,RSSSF
 2008-09-0066,Azam,Said Sued,15,,normal,RSSSF
 2008-09-0069,JKT Tanzania,Bakari Kondo,68,,normal,RSSSF
-2008-09-0070,Moro United,Kudra Omar,48,,normal,RSSSF
-2008-09-0070,Moro United,Faustine Lukoo,87,,normal,RSSSF
-2008-09-0070,Azam,Jamal Mnyate,36,,normal,RSSSF
-2008-09-0070,Azam,Ibrahim Mwaipopo ~40,,,normal,RSSSF
 2008-09-0071,Simba,Musa Hassan,22,,normal,RSSSF
 2008-09-0071,Simba,Ulimboka Mwakingwe,55,,normal,RSSSF
 2008-09-0072,Young Africans,Athumani Idd,76,,normal,RSSSF
@@ -770,10 +753,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0116,Moro United,Nizar Khalfan,28,,normal,RSSSF
 2008-09-0116,Moro United,Amri Kiemba,52,,normal,RSSSF
 2008-09-0126,Simba,Ramadhan Chombo,23,,normal,RSSSF
-2008-09-0126,Simba,Haruna Moshi 2-1,,,normal,RSSSF
+2008-09-0126,Simba,Haruna Moshi,,,normal,RSSSF
 2008-09-0126,Young Africans,Ben Mwalala,48,,normal,RSSSF
 2008-09-0126,Young Africans,Jerry Tegete,90,,normal,RSSSF
-2008-09-0129,Simba,Haruna Moshi (or Mohamed Kijuso?,70,,normal,RSSSF
+2008-09-0129,Simba,Haruna Moshi,70,,normal,RSSSF
 2008-09-0129,Simba,Mohamed Kijuso,82,,normal,RSSSF
 2008-09-0131,JKT Tanzania,Hussein Bunu,4,,normal,RSSSF
 2008-09-0133,Toto Africans,Toto Hussein Swedi,51,,normal,RSSSF
@@ -814,12 +797,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0029,Toto Africans,Maulid Hanin,41,,normal,RSSSF
 2009-10-0030,Azam,Yahya Tumbo,20,,normal,RSSSF
 2009-10-0030,Azam,John Bocco,62,,normal,RSSSF
-2009-10-0030,Azam,Said Sued 3-0,,,normal,RSSSF
+2009-10-0030,Azam,Said Sued,,,normal,RSSSF
 2009-10-0031,African Lyon,Yusuf Soka,51,,normal,RSSSF
 2009-10-0031,African Lyon,Mbwana Samata,79,,normal,RSSSF
 2009-10-0031,Manyema Rangers,Ali Mohamed,60,,normal,RSSSF
 2009-10-0032,Simba,Danny Mrwanda,23,,normal,RSSSF
-2009-10-0032,Simba,Joseph Owino 2-1,,,normal,RSSSF
+2009-10-0032,Simba,Joseph Owino,,,normal,RSSSF
 2009-10-0032,Moro United,Yana Ndabila,57,,normal,RSSSF
 2009-10-0035,Young Africans,Mrisho Ngasa,26,,normal,RSSSF
 2009-10-0035,Young Africans,Jerry Tegete,55,,normal,RSSSF
@@ -853,9 +836,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0065,Simba,David Naftal,86,,normal,RSSSF
 2009-10-0065,Mtibwa Sugar,Yusuf Mgwao,57,,normal,RSSSF
 2009-10-0067,Young Africans,Jerryson Tegete,43,,normal,RSSSF
-2009-10-0067,Young Africans,Mrisho Ngassa 90+,,,normal,RSSSF
-2009-10-0068,Simba,"Musa Hassan ""Mgosi""",39,,normal,RSSSF
-2009-10-0068,Simba,"Musa Hassan ""Mgosi""",72,,normal,RSSSF
+2009-10-0067,Young Africans,Mrisho Ngassa,90,,normal,RSSSF
+2009-10-0068,Simba,"Musa Hassan ""Mgosi",39,,normal,RSSSF
+2009-10-0068,Simba,"Musa Hassan ""Mgosi",72,,normal,RSSSF
 2009-10-0069,Azam,Said Swedi,49,,normal,RSSSF
 2009-10-0069,Kagera Sugar,Said Dilunga,89,,normal,RSSSF
 2009-10-0070,Moro United,Thomas Ulimwengu,69,,normal,RSSSF
@@ -868,8 +851,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0072,Mtibwa Sugar,Masoud Ally,64,,normal,RSSSF
 2009-10-0072,Mtibwa Sugar,Omari Matuta,54,,normal,RSSSF
 2009-10-0072,Mtibwa Sugar,Adam Mgwao,84,,normal,RSSSF
-2009-10-0073,Simba,"Musa Hassan ""Mgosi""",3,,normal,RSSSF
-2009-10-0073,Simba,"Musa Hassan ""Mgosi""",57,,normal,RSSSF
+2009-10-0073,Simba,"Musa Hassan ""Mgosi",3,,normal,RSSSF
+2009-10-0073,Simba,"Musa Hassan ""Mgosi",57,,normal,RSSSF
 2009-10-0073,Simba,Nico Nyagawa,16,,normal,RSSSF
 2009-10-0073,Tanzania Prisons,Misango Migae,62,,normal,RSSSF
 2009-10-0074,African Lyon,Mbwana Samatta,,,normal,RSSSF
@@ -877,17 +860,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0075,Young Africans,Mrisho Ngassa,4,,normal,RSSSF
 2009-10-0075,Young Africans,Mrisho Ngassa,27,,normal,RSSSF
 2009-10-0075,Young Africans,Mrisho Ngassa,51,,normal,RSSSF
-2009-10-0081,Simba,"Musa Hassan ""Mgosi""",50,,normal,RSSSF
+2009-10-0081,Simba,"Musa Hassan ""Mgosi",50,,normal,RSSSF
 2009-10-0081,Simba,Ramadhan Chombo,54,,normal,RSSSF
 2009-10-0085,Young Africans,Mrisho Ngassa,1,,normal,RSSSF
-2009-10-0087,Kagera Sugar,Themi Felix 1-1,,,penalti,RSSSF
+2009-10-0087,Kagera Sugar,Themi Felix,,,penalti,RSSSF
 2009-10-0087,Simba,Emmanuel Okwi,56,,normal,RSSSF
 2009-10-0091,Young Africans,Boniface Ambani,15,,normal,RSSSF
 2009-10-0091,Young Africans,Steven Bengo,82,,normal,RSSSF
 2009-10-0091,Young Africans,Geoffrey Bonny,90,,normal,RSSSF
 2009-10-0091,Mtibwa Sugar,Masoud Ally,30,,normal,RSSSF
 2009-10-0092,Simba,Ulimboka Mwakingwe,62,,normal,RSSSF
-2009-10-0092,Simba,"Musa Hassan ""Mgosi""",71,,normal,RSSSF
+2009-10-0092,Simba,"Musa Hassan ""Mgosi",71,,normal,RSSSF
 2009-10-0095,African Lyon,Idrissa Rajab,80,,normal,RSSSF
 2009-10-0097,JKT Tanzania,Abdallah Bunu,66,,normal,RSSSF
 2009-10-0097,Azam,John Bocco,58,,normal,RSSSF
@@ -903,10 +886,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0102,Simba,Emmanuel Okwi,,,normal,RSSSF
 2009-10-0102,Simba,Juma Jabu,,,normal,RSSSF
 2009-10-0105,African Lyon,Robert Ssentongo,5,,normal,RSSSF
-2009-10-0105,Simba,"Musa Hassan ""Mgosi""",81,,normal,RSSSF
+2009-10-0105,Simba,"Musa Hassan ""Mgosi",81,,normal,RSSSF
 2009-10-0109,Manyema Rangers,Sunday Peter,35,,normal,RSSSF
 2009-10-0109,Manyema Rangers,Benedict Ngasa,36,,normal,RSSSF
-2009-10-0109,Maji Maji,Selemani Kibuta 90+pen,,,normal,RSSSF
+2009-10-0109,Maji Maji,Selemani Kibuta,90,,penalti,RSSSF
 2009-10-0118,Simba,Mike Barasa,8,,normal,RSSSF
 2009-10-0118,Simba,Mike Barasa,62,,normal,RSSSF
 2009-10-0119,Young Africans,Mrisho Ngasa,,,normal,RSSSF
@@ -922,7 +905,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0126,Simba,Uhuru Suleiman,3,,normal,RSSSF
 2009-10-0126,Simba,Musa Hassan 'Mgosi',53,,normal,RSSSF
 2009-10-0126,Simba,Musa Hassan 'Mgosi',73,,normal,RSSSF
-2009-10-0126,Simba,Hilary Echesa 90+,,,normal,RSSSF
+2009-10-0126,Simba,Hilary Echesa,90,,normal,RSSSF
 2010-11-0001,Azam,John Bocco,35,,normal,RSSSF
 2010-11-0001,Azam,John Bocco,55,,normal,RSSSF
 2010-11-0003,Mtibwa Sugar,Zuberi Katwila,,,normal,RSSSF
@@ -951,7 +934,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0052,Simba,Rashidi Gumbo,16,,normal,RSSSF
 2010-11-0052,Simba,Emmanuel Okwi,44,,normal,RSSSF
 2010-11-0055,Young Africans,Jerryson Tegete,75,,normal,RSSSF
-2010-11-0055,African Lyon,Idrissa Rashid 1-1,,,normal,RSSSF
+2010-11-0055,African Lyon,Idrissa Rashid,,,normal,RSSSF
 2010-11-0056,Mtibwa Sugar,Said Rashid,,,normal,RSSSF
 2010-11-0056,Mtibwa Sugar,Ali Mohamed,,,normal,RSSSF
 2010-11-0056,Mtibwa Sugar,Juma Abdi,,,normal,RSSSF
@@ -961,13 +944,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0066,Young Africans,Nurdin Bakari,26,,normal,RSSSF
 2010-11-0066,Young Africans,Nurdin Bakari,46,,normal,RSSSF
 2010-11-0072,Simba,Ali Ahmed Shiboli,86,,normal,RSSSF
-2010-11-0094,Toto Africans,Tete Kang'anga 1-0,,,normal,RSSSF
+2010-11-0094,Toto Africans,Tete Kang'anga,,,normal,RSSSF
 2010-11-0094,Toto Africans,Mohamed Soud,90,,normal,RSSSF
 2010-11-0094,Simba,Rashid Gumbo,63,,normal,RSSSF
 2010-11-0094,Simba,Mbwana Samata,71,,normal,RSSSF
 2010-11-0096,Young Africans,David Mwape,7,,normal,RSSSF
 2010-11-0100,Azam,Ibrahim Mwaipopo,42,,normal,RSSSF
-2010-11-0100,Azam,Stanley Nkomola 0-2,,,contra,RSSSF
+2010-11-0100,Azam,Stanley Nkomola,,,contra,RSSSF
 2010-11-0102,Young Africans,Jerry Tegete,,,normal,RSSSF
 2010-11-0103,Toto Africans,Tete Kanganga,47,,normal,RSSSF
 2010-11-0103,Mtibwa Sugar,Vicent Salamba,43,,normal,RSSSF
@@ -998,7 +981,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0022,Young Africans,Mukoko Tonombe,72,,normal,RSSSF
 2020-21-0025,Simba,Clatous Chama,9,,normal,RSSSF
 2020-21-0025,Simba,Clatous Chama,29,,normal,RSSSF
-2020-21-0025,Simba,Meddie Kagere 3-0,,,normal,RSSSF
+2020-21-0025,Simba,Meddie Kagere,,,normal,RSSSF
 2020-21-0025,Simba,Chris Mugalu,85,,normal,RSSSF
 2020-21-0028,Kagera Sugar,Yusuph Mhilu,,,normal,RSSSF
 2020-21-0031,Azam,Prince Dube,89,,normal,RSSSF
@@ -1014,19 +997,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0043,Simba,Medie Kagere,3,,normal,RSSSF
 2020-21-0043,Simba,Medie Kagere,40,,normal,RSSSF
 2020-21-0043,Simba,Chris Mugalu,6,,normal,RSSSF
-2020-21-0043,Simba,Luis Miquissone 0-4,,,normal,RSSSF
+2020-21-0043,Simba,Luis Miquissone,,,normal,RSSSF
 2020-21-0044,Azam,Prince Dube,6,,normal,RSSSF
 2020-21-0044,Azam,Prince Dube,87,,normal,RSSSF
-2020-21-0044,Azam,Aubrey Chirwa 2-1,,,normal,RSSSF
+2020-21-0044,Azam,Aubrey Chirwa,,,normal,RSSSF
 2020-21-0044,Azam,Richard Djodi,51,,normal,RSSSF
 2020-21-0044,Kagera Sugar,David Luhende,33,,normal,RSSSF
-2020-21-0044,Kagera Sugar,Yusuph Mhilu 2-2,,,normal,RSSSF
+2020-21-0044,Kagera Sugar,Yusuph Mhilu,,,normal,RSSSF
 2020-21-0051,Azam,Obrey Chirwa,27,,normal,RSSSF
 2020-21-0051,Azam,Obrey Chirwa,63,,normal,RSSSF
 2020-21-0051,Azam,Prince Dube,61,,normal,RSSSF
 2020-21-0053,Tanzania Prisons,Samson Mbangula,48,,normal,RSSSF
 2020-21-0054,Young Africans,Mukoko Tonombe,70,,normal,RSSSF
-2020-21-0063,Young Africans,Michael Sarpong 1-0,,,penalti,RSSSF
+2020-21-0063,Young Africans,Michael Sarpong,,,penalti,RSSSF
 2020-21-0063,Simba,Joash Onyango,86,,normal,RSSSF
 2020-21-0069,KMC,Kabunda Yanga,27,,normal,RSSSF
 2020-21-0069,Young Africans,Tuisila Kisinda,41,,penalti,RSSSF
@@ -1188,20 +1171,20 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0286,Simba,Rally Bwalya,31,,normal,RSSSF
 2020-21-0286,Simba,Luis Miquissone,35,,normal,RSSSF
 2020-21-0286,Simba,John Bocco,47,,normal,RSSSF
-2020-21-0286,Simba,Clatous Chama 4-1,,,normal,RSSSF
-2020-21-0286,Mbeya City,Pastory Athanas 3-1,,,normal,RSSSF
+2020-21-0286,Simba,Clatous Chama,,,normal,RSSSF
+2020-21-0286,Mbeya City,Pastory Athanas,,,normal,RSSSF
 2021-22-0001,Mbeya Kwanza,Salum Chuku,49,,normal,RSSSF
 2021-22-0002,Coastal Union,Hance Masoud,89,,normal,RSSSF
 2021-22-0002,Azam,Daniel Amoah,50,,normal,RSSSF
 2021-22-0003,Namungo,Shiza Kichuya,13,,normal,RSSSF
-2021-22-0003,Namungo,Tariq Seif 2-0,,,normal,RSSSF
+2021-22-0003,Namungo,Tariq Seif,,,normal,RSSSF
 2021-22-0004,Dodoma Jiji,Cleophance Mkandala,33,,normal,RSSSF
 2021-22-0006,Mbeya City,Peter Mapunda,92,,normal,RSSSF
 2021-22-0007,Polisi Tanzania,Vitalis Mayanga,3,,normal,RSSSF
 2021-22-0007,Polisi Tanzania,Vitalis Mayanga,20,,normal,RSSSF
 2021-22-0008,Young Africans,Feisal Salum,24,,normal,RSSSF
-2021-22-0018,Geita Gold,Daniel Lyanga 1-0,,,normal,RSSSF
-2021-22-0018,Mtibwa Sugar,Boban Zirintusa 1-1,,,normal,RSSSF
+2021-22-0018,Geita Gold,Daniel Lyanga,,,normal,RSSSF
+2021-22-0018,Mtibwa Sugar,Boban Zirintusa,,,normal,RSSSF
 2021-22-0020,Ruvu Shooting,Sadat Mohamed,60,,normal,RSSSF
 2021-22-0021,Young Africans,Fiston Mayele,4,,normal,RSSSF
 2021-22-0021,Young Africans,Feisal Salum,11,,normal,RSSSF
@@ -1245,17 +1228,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-23-0216,Young Africans,Clement Mzize,21,,normal,RSSSF
 2023-24-0002,JKT Tanzania,Martin Kigi,43,,normal,RSSSF
 2023-24-0010,Namungo,Fabrice Ngoy,80,,penalti,RSSSF
-2023-24-0010,KMC,Rashid Chambo 0-1,,,normal,RSSSF
+2023-24-0010,KMC,Rashid Chambo,,,normal,RSSSF
 2023-24-0019,Dodoma Jiji,Emanuel Martin,38,,normal,RSSSF
-2023-24-0019,Mtibwa Sugar,Abdul Hilary 0-1,,,normal,RSSSF
+2023-24-0019,Mtibwa Sugar,Abdul Hilary,,,normal,RSSSF
 2023-24-0020,Mashujaa,Omary Kindamba,18,,normal,RSSSF
-2023-24-0020,Mashujaa,Adam 2-0,,,normal,RSSSF
+2023-24-0020,Mashujaa,Adam,,,normal,RSSSF
 2023-24-0022,Kagera Sugar,Dissan Galiwango,,,normal,RSSSF
 2023-24-0023,Young Africans,Mudathir Yahya,87,,normal,RSSSF
 2023-24-0024,Simba,Jean Baleke,7,,normal,RSSSF
 2023-24-0024,Simba,Jean Baleke,11,,normal,RSSSF
 2023-24-0024,Simba,Jean Baleke,40,,penalti,RSSSF
-2024-25-0002,Mashujaa,Mgore 33',,,contra,RSSSF
+2024-25-0002,Mashujaa,Mgore,33,,contra,RSSSF
 2024-25-0003,KenGold,Ibrahim,79,,normal,RSSSF
 2024-25-0003,Singida Black Stars,Keyekeh,40,,normal,RSSSF
 2024-25-0003,Singida Black Stars,Rupia,62,,normal,RSSSF
@@ -1274,14 +1257,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-25-0012,Simba,Mukwala,44,,normal,RSSSF
 2024-25-0012,Simba,Ahoua,57,,normal,RSSSF
 2024-25-0012,Simba,Mashaka,80,,normal,RSSSF
-2024-25-0013,Namungo,Shabani 60',,,penalti,RSSSF
-2024-25-0013,Tabora United,Makambo 73',,,penalti,RSSSF
+2024-25-0013,Namungo,Shabani,60,,penalti,RSSSF
+2024-25-0013,Tabora United,Makambo,73,,penalti,RSSSF
 2024-25-0013,Tabora United,Chuku,90,2,normal,RSSSF
 2024-25-0014,Azam,Nado,19,,normal,RSSSF
 2024-25-0014,Azam,Mwaikenda,55,,normal,RSSSF
 2024-25-0014,Azam,Saadun,60,,normal,RSSSF
 2024-25-0014,Azam,Chilambo,67,,normal,RSSSF
-2024-25-0017,Tabora United,Shedrack 32',,,penalti,RSSSF
+2024-25-0017,Tabora United,Shedrack,32,,penalti,RSSSF
 2024-25-0018,Singida Fountain Gate,Abdallah,45,,normal,RSSSF
 2024-25-0018,Singida Fountain Gate,Mwalimu,57,,normal,RSSSF
 2024-25-0018,KenGold,Ibrahim,8,,normal,RSSSF

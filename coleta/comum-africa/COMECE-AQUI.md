@@ -167,8 +167,10 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
 11. `sdn-1`: commit c5fe5c56, no GitHub (02/12). O título de 2026 depende do CAS (pendência no `documentar.py`).
 12. `mli-1`: pacote pronto (02/12; teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push
     com o ok do Guilherme.
-13. Próxima liga: `civ-1` (Costa do Marfim, o primeiro país da lista acima que falta). Antes, mandar ao Guilherme o
-    escopo.
+13. **Coleta parada (09/12):** plano da revisão de 03/12 (`docs/revisao/plano-coleta-africa.md`). Blocos "Antes da
+    próxima coleta" e "Errado no ar" feitos em 09/12 (registro no fim de `docs/coleta/pedidos-africa.md`); falta seguir
+    as ligas de cima para baixo no plano. Depois, `civ-1` (Costa do Marfim): escopo proposto em 09/12 (1960 a 2025/26, 67
+    edições, RSSSF = Wikipédia), sem resposta do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -181,7 +183,7 @@ Copiado de `coleta/comum-sulamerica/` em 23/11/2026. Não importe código da pas
 | `baixar.py` | `pegar(url, destino, espera)`: download educado, com cache |
 | `espn.py` | URL do placar diário e `resumir(evento)` |
 | `ogol.py` | calendário de uma edição do ogol (`calendario(id, cache, prefixo)`) |
-| `wikipedia.py` | wikitexto pela API |
+| `wikipedia.py` | wikitexto pela API; `lista_campeoes(texto, secao)` (tabela de campeões do artigo da liga, com rowspan) e `casar_temporadas` (rótulo da Wikipédia -> temporada do pacote) |
 | `documentar.py` | gera `documentacao/` (ponha a liga em `LIGAS`, `PAIS` e `PENDENCIAS`) |
 | `testar_carga.py` | teste de carga numa cópia do banco: `python coleta/comum-africa/testar_carga.py <slug> <scratchpad>` |
 
@@ -200,6 +202,27 @@ tem jogos, ogol onde ela só tem a tabela"). Módulos:
 | `outras_fontes.py` | casa os jogos da RSSSF com o ogol (rodada, data, nome do clube no ogol) |
 | `importar.py` | monta o pacote e o relatório; a classificação é a tabela publicada (ou as de `TABELAS_CLASS`, emendadas) |
 | `ver.py` | jogos entre dois clubes numa edição, com a linha da página |
+
+**Regras que valem para todas as ligas (revisão de 03/12, aplicadas em 09/12 nas 13 ligas; use na liga nova):**
+- **Ano da data:** `rsssf_africa.acerta_anos` (chamado pelo `_acerta_anos` do `ler_rsssf.py` no fim do `ler()`, com a
+  edição inteira): do começo da temporada (1ª rodada, menos 20 dias) a dezembro, ano de início; antes, ano de fim; nunca
+  além do ano de fim. Sem data na 1ª rodada, o começo é o corte que deixa as rodadas em ordem. Começo entre janeiro e
+  junho: a temporada é do ano de fim. Fase de depois da temporada (desempate, fase final) bem antes do fim da 1ª fase vai
+  para o ano de fim. Exceções por liga no `ler_rsssf.py`: `ANO_UNICO`, `INICIO_TEMPORADA`, `ANO_FIM_DATAS` (rótulo de um
+  ano que terminou no seguinte: Sudão 2000, Angola 1979) e `RETOMADA` (África do Sul 2019/20, Covid).
+- **Data com texto:** `rsssf_africa.data_com_texto` ("[Mar 26, Lukala]", "[Oct 28, replay of match Sep 16]", cabeçalho
+  que continua na linha de baixo) e `rotulo_com_data` ("First leg [Mar 2]", "Final [Mar 23, ...]"); "[?]" deixa os jogos
+  sem data. O cabeçalho de data vem antes da nota do jogo de cima.
+- **Autores:** `autores._limpa_jogador` separa minuto, acréscimo e pênalti ("90+1 pen", "51Pen", "41 (2 pen)") e anula o
+  jogo quando o "autor" é nota ("later", "?", "NB", "red card", data colada): melhor sem autor que com autor falso.
+- **Campeão em duas fontes:** `wiki_tabelas.campeoes()` lê a lista do artigo da liga (`_LISTA`: arquivo e seção;
+  `TEMPORADA_WIKI` para rótulo que as regras não casam). O `importar.py` **para** quando o campeão da lista da RSSSF não é
+  reconhecido e põe no log "campeão diferente na Wikipédia" ou "campeão da Wikipédia não reconhecido": toda divergência
+  que fica vai para `EXPLICACOES`.
+- **Vice:** o `podio()` não move o vice da lista para 2º quando a tabela publicada (de pelo menos um turno) dá outro 2º;
+  avisa no log. Ordem pela regra da federação (média, confronto direto) vai em `ORDEM_FINAL`.
+- **Nome com número na tabela** ("Factory 36"): o `linhas()` troca por extenso antes do leitor (a linha não era lida).
+- **Edição sem campeão** (D-31): sem vice e sem pódio, só a nota.
 
 **Pontos por empate e por derrota** (recado do agente 1, 24/11): o `edicoes.csv` tem `pontos_empate` e `pontos_derrota`
 logo depois de `pontos_vitoria`; preencha só quando não são 1 e 0 (`Edicao.pontos` dá os três; o `importar.py` deixa

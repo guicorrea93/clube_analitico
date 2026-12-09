@@ -33,3 +33,7 @@ EXPLICACOES: dict[str, list[str]] = {
     "2020/21": ["O CAS anulou em 8/10/2021 os três resultados dados contra o AS Vita Club (3-0 para os adversários): vale "
                 "o placar de campo, e a classificação é a tabela final depois da decisão (o Vita campeão, invicto)."],
 }
+
+# divergências de campeão com a lista da Wikipédia (2ª fonte, NGA1-003): fica a RSSSF
+EXPLICACOES.setdefault('1987', []).append('A Wikipédia dá o TP Mazembe campeão; a RSSSF traz a final, DC Motema Pembe 1-0 e 4-0 TP Mazembe. Fica a RSSSF.')
+EXPLICACOES.setdefault('1994', []).append('A Wikipédia dá o DC Motema Pembe campeão; a RSSSF traz a final, AS Vita Club 1-2 e 4-2 SM Sanga Balende. Fica a RSSSF.')

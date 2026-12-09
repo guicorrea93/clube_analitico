@@ -56,13 +56,13 @@ Gerado por `python coleta/gha-1/importar.py`. Pacote em `data/coleta/gha-1/pacot
 | 1999 | 16 | 241 (241) | 525 | 0 | 0 / 1 | Hearts of Oak | pontos corridos |
 | 2000 | 16 | 240 (240) | 528 | 0 | 0 / 1 | Hearts of Oak | pontos corridos |
 | 2001 | 16 | 240 (240) | 490 | 0 | 1 / 0 | Hearts of Oak | pontos corridos |
-| 2002 | 16 | 240 (240) | 514 | 1 | 1 / 0 | Hearts of Oak | pontos corridos |
+| 2002 | 16 | 240 (240) | 514 | 0 | 1 / 0 | Hearts of Oak | pontos corridos |
 | 2003 | 16 | 241 (241) | 474 | 0 | 1 / 0 | Asante Kotoko | pontos corridos |
 | 2004/05 | 16 | 117 (117) | 255 | 62 | 2 / 0 | Hearts of Oak | 2 grupos + jogos de classificação + desempate + mata-mata |
 | 2005 | 16 | 240 (240) | 500 | 52 | 1 / 0 | Asante Kotoko | pontos corridos |
 | 2006/07 | 16 | 97 (97) | 185 | 0 | 0 / 0 | Hearts of Oak | jogos incompletos (só os resultados que a página traz) |
 | 2007/08 | 16 | 241 (241) | 556 | 35 | 1 / 0 | Asante Kotoko | pontos corridos |
-| 2008/09 | 16 | 240 (240) | 501 | 1 | 1 / 0 | Hearts of Oak | pontos corridos |
+| 2008/09 | 16 | 240 (240) | 501 | 0 | 1 / 0 | Hearts of Oak | pontos corridos |
 | 2009/10 | 16 | 240 (240) | 519 | 143 | 1 / 0 | Aduana Stars | pontos corridos |
 | 2010/11 | 16 | 240 (240) | 434 | 0 | 0 / 1 | Berekum Chelsea | pontos corridos |
 | 2011/12 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Asante Kotoko | sem jogos (só a tabela final) |
@@ -320,7 +320,7 @@ Gerado por `python coleta/gha-1/importar.py`. Pacote em `data/coleta/gha-1/pacot
 - jogos incompletos (só os resultados que a página traz)
 - decidido fora de campo — King Faisal Babes Tano Bofoakwa (2006-08-20): awarded 0-3; originally 1-0;
 - não jogado — Tema Youth Hearts of Oak (2006-10-21): awarded 3-0, Hearts of Oak dns;
-- decidido fora de campo — Feyenoord Academy Tano Bofoakwa (2006-10-21): awarded 3-0, originally 0-0
+- decidido fora de campo — Feyenoord Academy Tano Bofoakwa (2006-10-22): awarded 3-0, originally 0-0
 
 ### 2007/08
 

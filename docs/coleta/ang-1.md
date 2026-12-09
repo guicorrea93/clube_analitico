@@ -14,7 +14,7 @@ Gerado por `python coleta/ang-1/importar.py`. Pacote em `data/coleta/ang-1/pacot
 
 | Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Formato |
 |---|---|---|---|---|---|---|---|
-| 1979 | 24 | 126 (126) | 430 | 14 | 4 / 0 | 1º de Agosto | 4 grupos + fase final + mata-mata |
+| 1979 | 24 | 126 (126) | 430 | 13 | 4 / 0 | 1º de Agosto | 4 grupos + fase final + mata-mata |
 | 1980 | 14 | 182 (182) | 545 | 0 | 0 / 1 | 1º de Agosto | pontos corridos |
 | 1981 | 14 | 0 (0) | 0 | 0 | 0 / 0 | 1º de Agosto | sem jogos (só a tabela final) |
 | 1982 | 13 | 0 (0) | 0 | 0 | 0 / 0 | Petro de Luanda | sem jogos (só a tabela final) |
@@ -33,14 +33,14 @@ Gerado por `python coleta/ang-1/importar.py`. Pacote em `data/coleta/ang-1/pacot
 | 1995 | 14 | 0 (0) | 0 | 0 | 0 / 0 | Petro de Luanda | sem jogos (só a tabela final) |
 | 1996 | 13 | 0 (0) | 0 | 0 | 0 / 0 | 1º de Agosto | sem jogos (só a tabela final) |
 | 1997 | 14 | 0 (0) | 0 | 0 | 0 / 0 | Petro de Luanda | sem jogos (só a tabela final) |
-| 1998 | 16 | 163 (163) | 332 | 1 | 0 / 0 | 1º de Agosto | jogos incompletos (só os resultados que a página traz) |
-| 1999 | 15 | 211 (211) | 438 | 2 | 1 / 0 | 1º de Agosto | pontos corridos |
+| 1998 | 16 | 163 (163) | 332 | 0 | 0 / 0 | 1º de Agosto | jogos incompletos (só os resultados que a página traz) |
+| 1999 | 15 | 211 (211) | 438 | 0 | 1 / 0 | 1º de Agosto | pontos corridos |
 | 2000 | 14 | 182 (182) | 444 | 0 | 0 / 1 | Petro de Luanda | pontos corridos |
 | 2001 | 14 | 182 (182) | 410 | 128 | 1 / 0 | Petro de Luanda | pontos corridos |
 | 2002 | 14 | 182 (182) | 374 | 0 | 1 / 0 | ASA de Luanda | pontos corridos |
 | 2003 | 14 | 182 (182) | 369 | 0 | 1 / 0 | ASA de Luanda | pontos corridos |
 | 2004 | 14 | 182 (182) | 396 | 0 | 1 / 0 | ASA de Luanda | pontos corridos |
-| 2005 | 14 | 182 (182) | 355 | 283 | 1 / 0 | Sagrada Esperança | pontos corridos |
+| 2005 | 14 | 182 (182) | 355 | 271 | 1 / 0 | Sagrada Esperança | pontos corridos |
 | 2006 | 14 | 182 (182) | 340 | 0 | 1 / 0 | 1º de Agosto | pontos corridos |
 | 2007 | 14 | 183 (183) | 372 | 0 | 1 / 1 | Interclube | pontos corridos |
 | 2008 | 14 | 182 (182) | 368 | 0 | 1 / 0 | Petro de Luanda | pontos corridos |
@@ -67,7 +67,7 @@ Gerado por `python coleta/ang-1/importar.py`. Pacote em `data/coleta/ang-1/pacot
 
 ### 1979
 
-- não jogado — FC Cabinda Construção e Habitação (1979-02-03): cancelled
+- não jogado — FC Cabinda Construção e Habitação (1980-02-03): cancelled
 
 ### 1980
 
@@ -435,7 +435,7 @@ Gerado por `python coleta/ang-1/importar.py`. Pacote em `data/coleta/ang-1/pacot
 
 ### 2020/21
 
-- ogol: 234 jogos casados (edição 149664 do ogol, 240 jogos)
+- ogol: 236 jogos casados (edição 149664 do ogol, 240 jogos)
 - data diferente no ogol — Académica do Lobito x Sporting de Cabinda: RSSSF 2021-02-20, ogol 2021-02-24; fica a da RSSSF
 - decidido fora de campo — Cuando Cubango Ferrovia do Huambo (2020-12-27): awarded 3-0; originally 1-1,
 - decidido fora de campo — Desportivo da Huíla Ferrovia do Huambo (2021-01-03): awarded 3-0; originally 2-2,
@@ -480,7 +480,7 @@ Gerado por `python coleta/ang-1/importar.py`. Pacote em `data/coleta/ang-1/pacot
 
 ### 2022/23
 
-- ogol: 217 jogos casados (edição 167578 do ogol, 240 jogos)
+- ogol: 218 jogos casados (edição 167578 do ogol, 240 jogos)
 - jogos do Cuando Cubango anulados: o Cuando Cubango desistiu; todos os seus resultados foram anulados
 - tabela ango2023:68 fora da conferência: linha da campanha anulada de um clube que desistiu ou foi excluído (não conta na classificação)
 - tabela ango2023:318 fora da conferência: linha da campanha anulada de um clube que desistiu ou foi excluído (não conta na classificação)
@@ -532,7 +532,7 @@ Gerado por `python coleta/ang-1/importar.py`. Pacote em `data/coleta/ang-1/pacot
 - abandonado/suspenso, sem valer — Recreativo do Libolo Desportivo da Lunda Sul (2025-10-04): abandoned at 1-0 in 54' due to heavy rain
 - abandonado/suspenso, sem valer — Desportivo da Huíla São Salvador (2025-11-02): abandoned at 2-0 in 77' due to heavy rain
 - decidido fora de campo — Guelson Desportivo da Huíla (2026-01-30): awarded 0-3; not played due to stage construction
-- abandonado/suspenso, sem valer — Desportivo da Lunda Sul Sagrada Esperança (2026-01-30): at Dundo; abandoned at 1-0 in 69' due to heavy rain
+- abandonado/suspenso, sem valer — Desportivo da Lunda Sul Sagrada Esperança (2026-01-31): at Dundo; abandoned at 1-0 in 69' due to heavy rain
 - decidido fora de campo — 1º de Agosto Petro de Luanda (2026-03-22): awarded 0-3; Primeiro de Agosto dns
 - decidido fora de campo — Desportivo da Lunda Sul Desportivo da Huíla (2026-05-11): awarded 3-0; Desp. Huíla dns; at Dundo
 

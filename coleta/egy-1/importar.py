@@ -94,6 +94,18 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     campeao = clube(camp_txt, e.ano_inicio) if camp_txt else None
     if not campeao and camp_txt:
         log.append(f"campeão da lista da RSSSF não reconhecido: {camp_txt}")
+    # campeão com nome reconhecido (senão a edição ficava "sem campeão" sem aviso, NGA1-001) e conferido com a 2ª fonte,
+    # a lista de campeões da Wikipédia (WIKI): divergência e nome não reconhecido vão para o log
+    if camp_txt and not campeao:
+        raise SystemExit(f"{e.temporada}: campeão da lista da RSSSF não reconhecido: {camp_txt!r} (falta regra no clubes_*.py)")
+    wcamp = WIKI.get(e.temporada) or ""
+    wcamp = wcamp if isinstance(wcamp, str) else wcamp[0]   # (no egy-1 a lista é só o nome)
+    if wcamp and campeao:
+        wc = clube(wcamp, e.ano_inicio)
+        if wc is None:
+            log.append(f"campeão da Wikipédia não reconhecido: {wcamp} (RSSSF: {campeao})")
+        elif wc != campeao:
+            log.append(f"campeão diferente na Wikipédia: {wc} (RSSSF: {campeao})")
     wk = wiki_por_clube(e)
     final = classificacao(e, p, calc, nivel, campeao, clubes, difs, wk)
     return {"e": e, "p": p, "difs": difs, "log": log, "clubes": clubes, "campeao": campeao, "camp_txt": camp_txt,

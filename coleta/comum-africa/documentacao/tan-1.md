@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 62, de 1965 a 2025/26; 32 sem jogos.
-- **Jogos:** 5929 (5817 com placar); **gols:** 12332; **gols com autor:** 1299 (11%); **cartões:** 0.
+- **Jogos:** 5929 (5816 com placar); **gols:** 12330; **gols com autor:** 1282 (10%); **cartões:** 0.
 - **Clubes:** 82; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 62 edições; **tabelas publicadas guardadas para conferência:** 592 linhas.
-- **No banco:** sim; **último commit do pacote:** a22036fc.
+- **No banco:** ainda não; **último commit do pacote:** a22036fc.
 - **Observação da competição:** 1ª divisão tanzaniana: a liga do continente (hoje Ligi Kuu Tanzania Bara) de 1965 a 2025/26, com o campeão do continente em todos os anos (a lista que a federação e os clubes contam); sem a Union League de 1982 a 2003 (com Zanzibar) e sem a liga de Dar es Salaam (1921 a 1964). Pontos 2-1-0 (vitória, empate, derrota) até 1995 e 3-1-0 desde 1995/96.
 
 ## 2. Edições, fontes e regras
@@ -63,7 +63,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 122 | 0% | 0% | 54% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 236 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 11 | 1708 | 95% | 0% | 95% | 0% | 0% | 0% | 26% | 0.0 |
+| 2000s | 11 | 1708 | 95% | 0% | 95% | 0% | 0% | 0% | 25% | 0.0 |
 | 2010s | 10 | 2346 | 100% | 0% | 100% | 0% | 0% | 0% | 1% | 0.0 |
 | 2020s | 6 | 1517 | 100% | 0% | 100% | 0% | 0% | 0% | 9% | 0.0 |
 
@@ -309,6 +309,20 @@ Registradas em `coleta/tan-1/explicacoes.py`; cada uma também aparece no relat�
 - **2005 · tanz05:454:** tabela do meio da temporada (a final vem depois)
 - **2005 · tanz05:461:** tabela do meio da temporada (a final vem depois)
 
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 11)
+
+- **1984:** A lista de campeões da Wikipédia (Tanzanian Premier League) dá, de 1984 a 2002, o campeão da Union League (com os clubes de Zanzibar), que a RSSSF lista na 1ª coluna e que ficou fora do escopo; o pacote é a liga do continente (2ª coluna da RSSSF).
+- **1985:** A lista de campeões da Wikipédia (Tanzanian Premier League) dá, de 1984 a 2002, o campeão da Union League (com os clubes de Zanzibar), que a RSSSF lista na 1ª coluna e que ficou fora do escopo; o pacote é a liga do continente (2ª coluna da RSSSF).
+- **1988:** A lista de campeões da Wikipédia (Tanzanian Premier League) dá, de 1984 a 2002, o campeão da Union League (com os clubes de Zanzibar), que a RSSSF lista na 1ª coluna e que ficou fora do escopo; o pacote é a liga do continente (2ª coluna da RSSSF).
+- **1989:** A lista de campeões da Wikipédia (Tanzanian Premier League) dá, de 1984 a 2002, o campeão da Union League (com os clubes de Zanzibar), que a RSSSF lista na 1ª coluna e que ficou fora do escopo; o pacote é a liga do continente (2ª coluna da RSSSF).
+- **1990:** A lista de campeões da Wikipédia (Tanzanian Premier League) dá, de 1984 a 2002, o campeão da Union League (com os clubes de Zanzibar), que a RSSSF lista na 1ª coluna e que ficou fora do escopo; o pacote é a liga do continente (2ª coluna da RSSSF).
+- **1992:** A lista de campeões da Wikipédia (Tanzanian Premier League) dá, de 1984 a 2002, o campeão da Union League (com os clubes de Zanzibar), que a RSSSF lista na 1ª coluna e que ficou fora do escopo; o pacote é a liga do continente (2ª coluna da RSSSF).
+- **1993:** A lista de campeões da Wikipédia (Tanzanian Premier League) dá, de 1984 a 2002, o campeão da Union League (com os clubes de Zanzibar), que a RSSSF lista na 1ª coluna e que ficou fora do escopo; o pacote é a liga do continente (2ª coluna da RSSSF).
+- **1998:** A lista de campeões da Wikipédia (Tanzanian Premier League) dá, de 1984 a 2002, o campeão da Union League (com os clubes de Zanzibar), que a RSSSF lista na 1ª coluna e que ficou fora do escopo; o pacote é a liga do continente (2ª coluna da RSSSF).
+- **1999:** A lista de campeões da Wikipédia (Tanzanian Premier League) dá, de 1984 a 2002, o campeão da Union League (com os clubes de Zanzibar), que a RSSSF lista na 1ª coluna e que ficou fora do escopo; o pacote é a liga do continente (2ª coluna da RSSSF).
+- **2000:** A lista de campeões da Wikipédia (Tanzanian Premier League) dá, de 1984 a 2002, o campeão da Union League (com os clubes de Zanzibar), que a RSSSF lista na 1ª coluna e que ficou fora do escopo; o pacote é a liga do continente (2ª coluna da RSSSF).
+- **2002:** A lista de campeões da Wikipédia (Tanzanian Premier League) dá, de 1984 a 2002, o campeão da Union League (com os clubes de Zanzibar), que a RSSSF lista na 1ª coluna e que ficou fora do escopo; o pacote é a liga do continente (2ª coluna da RSSSF).
+
 ### Identidade dos clubes
 
 Regras em `coleta/tan-1/clubes_tan.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
@@ -356,6 +370,12 @@ ano_inicio da temporada.
 - Autores dos gols só em parte (2004 a 2010/11 e alguns anos depois de 2020); artilheiros e cartões, nenhum. Fonte que resolveria: o ogol jogo a jogo (2007/08 em diante).
 - Identidade a conferir: Moro United = Kajumulo = Sigara (a RSSSF registra as trocas de nome, mas o clube parece ter mudado de cidade); JKT Tanzania = JKT Ruvu; Kahama United = KJ82 Rangers; Pamba = Pamba Jiji; Singida Fountain Gate = Singida Big Stars; o Singida Black Stars ficou separado do Ihefu.
 
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tan-1.md`):
+
+- TAN1-001 (media) C datas (cabeçalho com texto) — 2001; 2003; 2004; 2005; 2007: RSSSF tanz01/tanz03/tanz04/tanz05/tanz07 (os cabeçalhos citados) | SUGESTÃO: cada jogo com a data do seu cabeçalho (final de 2007: 2007-07-08); fonte: https://www.rsssf.org/tablest/tanz07.html ; mexer em: coleta/comum-af
+- TAN1-002 (media) B/C grupos e rodadas da 1ª fase — 2001: RSSSF tanz01: as rodadas seguem 'Round N' com 'Group A'/'Group B' dentro de cada uma; a tabela publicada tem 11 clubes no A e 12 no B | SUGESTÃO: grupo pelo clube (GRUPO_PELA_TABELA, como no tun-1 e no mli-1) e a rodada 
+- TAN1-003 (baixa) D artilheiros — 2002-2005; 2007/08; 2008/09: As páginas da RSSSF tanz02, tanz03, tanz04, tanz05, tanz08 e tanz09 trazem 'Topscorer'; a Wikipédia fr tem a lista (1997, 2004 a 2023/24) | SUGESTÃO: preencher artilheiros.csv onde a fonte tem; fonte: https://www.rsssf.o
+
 ## 10. Arquivos e comandos
 
 Código em `coleta/tan-1/`:
@@ -374,7 +394,7 @@ Código em `coleta/tan-1/`:
 | `ler_rsssf.py` | Lê os jogos de cada edição: trechos das páginas da RSSSF (data/coleta/tan-1/rsssf/) com o leitor comum (rsssf_africa), |
 | `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
-| `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/tan-1/wikipedia/en_<temporada>.txt). A lista de campeões e a de artilheiros ficam vazias: o artigo da |
+| `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/tan-1/wikipedia/en_<temporada>.txt). A lista de campeões vem do artigo da liga (2ª fonte do campeão); a de artilheiros fica vazia. |
 
 - Fontes baixadas: `data/coleta/tan-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-tan-1/`.
 - Pacote: `data/coleta/tan-1/pacote/`; relatório: `docs/coleta/tan-1.md`.

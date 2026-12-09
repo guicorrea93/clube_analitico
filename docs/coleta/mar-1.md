@@ -71,7 +71,7 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 | 1970/71 | 2 | 0 (0) | 0 | 0 | 0 / 0 | RS Settat | sem jogos (só o campeão e o vice) |
 | 1971/72 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Racing Casablanca | sem jogos (só a tabela final) |
 | 1972/73 | 16 | 0 (0) | 0 | 0 | 0 / 0 | KAC Kénitra | sem jogos (só a tabela final) |
-| 1973/74 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Raja Béni Mellal | sem jogos (só o campeão e o vice) |
+| 1973/74 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Raja Béni Mellal | sem jogos (só a tabela final, da Wikipédia fr) |
 | 1974/75 | 16 | 0 (0) | 0 | 0 | 0 / 0 | MC Oujda | sem jogos (só a tabela final) |
 | 1975/76 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Wydad Casablanca | sem jogos (só a tabela final) |
 | 1976/77 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Wydad Casablanca | sem jogos (só a tabela final) |
@@ -100,8 +100,8 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 | 1999/00 | 16 | 241 (241) | 426 | 0 | 0 / 1 | Raja Casablanca | pontos corridos |
 | 2000/01 | 16 | 240 (240) | 411 | 0 | 1 / 0 | Raja Casablanca | pontos corridos |
 | 2001/02 | 16 | 240 (240) | 435 | 0 | 1 / 0 | Hassania Agadir | pontos corridos |
-| 2002/03 | 16 | 240 (240) | 398 | 1 | 1 / 0 | Hassania Agadir | pontos corridos |
-| 2003/04 | 16 | 240 (240) | 376 | 16 | 0 / 1 | Raja Casablanca | pontos corridos |
+| 2002/03 | 16 | 240 (240) | 398 | 0 | 1 / 0 | Hassania Agadir | pontos corridos |
+| 2003/04 | 16 | 240 (240) | 376 | 12 | 0 / 1 | Raja Casablanca | pontos corridos |
 | 2004/05 | 16 | 240 (240) | 386 | 0 | 1 / 0 | FAR Rabat | pontos corridos |
 | 2005/06 | 16 | 240 (240) | 417 | 0 | 1 / 0 | Wydad Casablanca | pontos corridos |
 | 2006/07 | 16 | 240 (240) | 403 | 0 | 1 / 0 | OC Khouribga | pontos corridos |
@@ -134,7 +134,7 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 ### 1916/17
 
 - jogos incompletos (só os resultados conhecidos e a final)
-- W.O./pontos para o mandante — US Marocaine Rabat FC (1917-03-15): bt
+- W.O./pontos para o mandante — US Marocaine Rabat FC (1917-04-25): bt
 
 ### 1917/18
 
@@ -146,7 +146,9 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 
 ### 1919/20
 
+- A Wikipédia dá o USD Meknès; fica a RSSSF (US Marocaine), pela decisão D-46 do Guilherme (09/12/2026).
 - sem jogos: a RSSSF não tem página deste ano (só o campeão da lista)
+- campeão diferente na Wikipédia: USD Meknès (RSSSF: US Marocaine)
 
 ### 1920/21
 
@@ -159,8 +161,8 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 ### 1922/23
 
 - jogos incompletos (ligas regionais sem jogos; só as semifinais e a final)
-- W.O./pontos para o mandante — Racing Club Marocain AS Marrakech (s/d): bt
-- W.O./pontos para o mandante — Olympique Marocain Meknès Sports (s/d): bt
+- W.O./pontos para o mandante — Racing Club Marocain AS Marrakech (1923-03-11): bt
+- W.O./pontos para o mandante — Olympique Marocain Meknès Sports (1923-03-11): bt
 
 ### 1923/24
 
@@ -190,12 +192,12 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 ### 1929/30
 
 - jogos incompletos (ligas regionais com poucos jogos; o mata-mata final completo)
-- W.O./pontos para o mandante — Stade Marocain ASPTT Fès (1930-03-02): bt
+- W.O./pontos para o mandante — Stade Marocain ASPTT Fès (1930-03-09): bt
 
 ### 1930/31
 
 - jogos incompletos (só o mata-mata final)
-- W.O./pontos para o mandante — Stade Marocain US Marocaine (s/d): bt
+- W.O./pontos para o mandante — Stade Marocain US Marocaine (1931-05-24): bt
 
 ### 1931/32
 
@@ -265,12 +267,12 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 ### 1943/44
 
 - jogos incompletos (quatro ligas regionais com os resultados conhecidos e o mata-mata nacional)
-- decidido fora de campo — SC Taza AS Casablanca (1945-01-23): awarded 0-3; originally 2-0
+- decidido fora de campo — SC Taza AS Casablanca (1944-05-07): awarded 0-3; originally 2-0
 
 ### 1944/45
 
 - jogos incompletos (quatro ligas regionais com os resultados conhecidos e o mata-mata nacional)
-- decidido fora de campo — Racing Casablanca US Marocaine (1946-04-08): USM forfeited
+- decidido fora de campo — Racing Casablanca US Marocaine (1945-06-03): USM forfeited
 
 ### 1945/46
 
@@ -465,10 +467,12 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 ### 1972/73
 
 - a RSSSF traz só a tabela final, e o ogol não tem os jogos deste ano
+- vice da lista da RSSSF (FUS Rabat) não é o 2º da tabela publicada (MAS Fès): fica a ordem da tabela
 
 ### 1973/74
 
-- a RSSSF não tem página deste ano e o ogol não tem os jogos: só o campeão e o vice da lista
+- classificação e vice da Wikipédia fr (a RSSSF não tem a tabela; a lista da RSSSF dá o FUS Rabat vice, que é o 10º na tabela da fr); fonte liberada pelo Guilherme só para esta edição
+- vice da lista da RSSSF (FUS Rabat) não é o 2º da tabela publicada (Raja Casablanca): fica a ordem da tabela
 
 ### 1974/75
 
@@ -615,7 +619,7 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 
 - tabela publicada x jogos — maro04:15: Raja Casablanca tabela [30, 15, 11, 4, 36, 18] jogos [30, 14, 12, 4, 36, 18] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — maro04:15: RS Settat tabela [30, 6, 9, 15, 15, 28] jogos [30, 6, 10, 14, 15, 28] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- decidido fora de campo — Raja Casablanca RS Settat (2004-10-26): awarded 0-0 win to Raja; RS Settat
+- decidido fora de campo — Raja Casablanca RS Settat (2003-10-26): awarded 0-0 win to Raja; RS Settat
 
 ### 2004/05
 
@@ -625,13 +629,15 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 
 ### 2005/06
 
-- ogol: 104 jogos casados (edição 30252 do ogol, 239 jogos)
+- ogol: 236 jogos casados (edição 30252 do ogol, 239 jogos)
 - placar diferente no ogol — IZ Khémisset x Union Touarga (2005-09-04): RSSSF 1-0, ogol 1-1; fica o da RSSSF
-- decidido fora de campo — Union Touarga IZ Khémisset (2007-02-08): awarded 0-2; US Touarga dns;
+- placar diferente no ogol — Olympic Safi x Raja Casablanca (2006-05-28): RSSSF 3-2, ogol 0-0; fica o da RSSSF
+- placar diferente no ogol — Olympic Safi x Union Touarga (2006-06-07): RSSSF 0-1, ogol 1-0; fica o da RSSSF
+- decidido fora de campo — Union Touarga IZ Khémisset (2006-02-08): awarded 0-2; US Touarga dns;
 
 ### 2006/07
 
-- ogol: 80 jogos casados (edição 1460 do ogol, 240 jogos)
+- ogol: 239 jogos casados (edição 1460 do ogol, 240 jogos)
 - data diferente no ogol — IZ Khémisset x OC Khouribga: RSSSF 2006-10-18, ogol 2006-10-08; fica a da RSSSF
 - data diferente no ogol — MC Oujda x Hassania Agadir: RSSSF 2006-10-29, ogol 2006-10-22; fica a da RSSSF
 - data diferente no ogol — DH El Jadida x IR Tanger: RSSSF 2006-10-29, ogol 2006-10-22; fica a da RSSSF
@@ -642,11 +648,13 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 
 ### 2007/08
 
-- ogol: 39 jogos casados (edição 1656 do ogol, 240 jogos)
+- ogol: 231 jogos casados (edição 1656 do ogol, 240 jogos)
+- data diferente no ogol — FUS Rabat x MC Oujda: RSSSF 2008-04-12, ogol 2008-04-06; fica a da RSSSF
+- data diferente no ogol — Hassania Agadir x Raja Casablanca: RSSSF 2008-04-13, ogol 2008-04-06; fica a da RSSSF
 
 ### 2008/09
 
-- ogol: 112 jogos casados (edição 3763 do ogol, 240 jogos)
+- ogol: 240 jogos casados (edição 3763 do ogol, 240 jogos)
 - tabela publicada x jogos — maro09:54: Raja Casablanca tabela [30, 17, 10, 3, 44, 17] jogos [30, 18, 9, 3, 45, 17] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — maro09:54: Moghreb Tétouan tabela [30, 11, 8, 11, 29, 28] jogos [30, 10, 9, 11, 30, 30] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — maro09:54: MAS Fès tabela [30, 10, 10, 10, 28, 27] jogos [30, 10, 11, 9, 30, 28] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
@@ -654,11 +662,15 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 - tabela publicada x jogos — maro09:54: IZ Khémisset tabela [30, 7, 12, 11, 22, 29] jogos [30, 7, 12, 11, 20, 27] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — maro09:54: MC Oujda tabela [30, 7, 7, 16, 21, 37] jogos [30, 7, 6, 17, 21, 38] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - provável jogo da diferença: Raja Casablanca 1-0 MC Oujda (2008-11-02, maro09:175); com 0-0 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
-- provável jogo da diferença: MC Oujda 0-1 Raja Casablanca (2010-03-22, maro09:372); com 0-0 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
-- provável jogo da diferença: MAS Fès 2-2 Moghreb Tétouan (2010-03-22, maro09:371); com 0-1 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
+- provável jogo da diferença: MC Oujda 0-1 Raja Casablanca (2009-03-22, maro09:372); com 0-0 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
+- provável jogo da diferença: MAS Fès 2-2 Moghreb Tétouan (2009-03-22, maro09:371); com 0-1 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
 - provável jogo da diferença: JS Massira 1-1 IZ Khémisset (2008-11-01, maro09:172); com 3-3 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
-- provável jogo da diferença: IZ Khémisset 0-0 JS Massira (2010-03-22, maro09:370); com 2-2 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
+- provável jogo da diferença: IZ Khémisset 0-0 JS Massira (2009-03-22, maro09:370); com 2-2 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
 - data diferente no ogol — Hassania Agadir x Olympic Safi: RSSSF 2008-11-16, ogol 2008-11-23; fica a da RSSSF
+- placar diferente no ogol — MC Oujda x Raja Casablanca (2009-03-22): RSSSF 0-1, ogol 0-0; fica o da RSSSF
+- placar diferente no ogol — IZ Khémisset x JS Massira (2009-03-22): RSSSF 0-0, ogol 2-2; fica o da RSSSF
+- placar diferente no ogol — MAS Fès x Moghreb Tétouan (2009-03-22): RSSSF 2-2, ogol 0-1; fica o da RSSSF
+- data diferente no ogol — IZ Khémisset x DH El Jadida: RSSSF 2009-05-10, ogol 2009-05-02; fica a da RSSSF
 - decidido fora de campo — Wydad Casablanca OC Khouribga (2008-09-28): awarded 0-1, originally 1-0
 - decidido fora de campo — JS Massira DH El Jadida (2008-11-09): awarded 0-1; JS El Massira
 
@@ -689,11 +701,11 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 
 ### 2013/14
 
-- ogol: 96 jogos casados (edição 62291 do ogol, 240 jogos)
+- ogol: 240 jogos casados (edição 62291 do ogol, 240 jogos)
 - placar diferente no ogol — MAS Fès x Kawkab Marrakech (2013-11-08): RSSSF 1-1, ogol 2-1; fica o da RSSSF
 - decidido fora de campo — DH El Jadida Chabab Rif Hoceima (2013-12-02): awarded 3-0; originally 2-1, CRA
 - decidido fora de campo — OC Khouribga FUS Rabat (2013-12-08): awarded 0-3; originally 1-1, OCK
-- decidido fora de campo — Wydad Fès OC Khouribga (2015-03-07): awarded 3-0
+- decidido fora de campo — Wydad Fès OC Khouribga (2014-03-07): awarded 3-0
 
 ### 2014/15
 
@@ -713,17 +725,33 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 
 ### 2017/18
 
-- ogol: 56 jogos casados (edição 113007 do ogol, 240 jogos)
+- ogol: 240 jogos casados (edição 113007 do ogol, 240 jogos)
 - data diferente no ogol — Rapide Oued Zem x Moghreb Tétouan: RSSSF 2017-10-01, ogol 2017-09-27; fica a da RSSSF
+- data diferente no ogol — Hassania Agadir x Moghreb Tétouan: RSSSF 2017-12-31, ogol 2018-01-04; fica a da RSSSF
+- data diferente no ogol — CA Khénifra x Wydad Casablanca: RSSSF 2017-12-31, ogol 2018-01-04; fica a da RSSSF
+- data diferente no ogol — FUS Rabat x Rapide Oued Zem: RSSSF 2017-12-30, ogol 2018-01-04; fica a da RSSSF
+- data diferente no ogol — OC Khouribga x FAR Rabat: RSSSF 2017-12-30, ogol 2018-01-04; fica a da RSSSF
+- placar diferente no ogol — Kawkab Marrakech x RS Berkane (2017-12-30): RSSSF 0-2, ogol 0-3; fica o da RSSSF
+- data diferente no ogol — Kawkab Marrakech x RS Berkane: RSSSF 2017-12-30, ogol 2018-01-04; fica a da RSSSF
+- data diferente no ogol — Raja Casablanca x Racing Casablanca: RSSSF 2017-12-30, ogol 2018-01-04; fica a da RSSSF
+- data diferente no ogol — Olympic Safi x DH El Jadida: RSSSF 2017-12-31, ogol 2018-01-04; fica a da RSSSF
+- data diferente no ogol — IR Tanger x Chabab Rif Hoceima: RSSSF 2017-12-30, ogol 2018-01-04; fica a da RSSSF
 
 ### 2018/19
 
-- ogol: 31 jogos casados (edição 125379 do ogol, 240 jogos)
+- ogol: 239 jogos casados (edição 125379 do ogol, 240 jogos)
 
 ### 2019/20
 
-- ogol: 65 jogos casados (edição 136713 do ogol, 240 jogos)
-- abandonado/suspenso, sem valer — DH El Jadida Moghreb Tétouan (2021-08-26): abandoned at 0-0 due to bad weather
+- ogol: 180 jogos casados (edição 136713 do ogol, 240 jogos)
+- data diferente no ogol — Wydad Casablanca x DH El Jadida: RSSSF 2020-02-15, ogol 2020-02-22; fica a da RSSSF
+- data diferente no ogol — IR Tanger x FUS Rabat: RSSSF 2020-02-14, ogol 2020-02-22; fica a da RSSSF
+- data diferente no ogol — MC Oujda x Rapide Oued Zem: RSSSF 2020-02-14, ogol 2020-02-22; fica a da RSSSF
+- data diferente no ogol — RS Berkane x Hassania Agadir: RSSSF 2020-02-15, ogol 2020-02-22; fica a da RSSSF
+- data diferente no ogol — OC Khouribga x Olympic Safi: RSSSF 2020-02-18, ogol 2020-02-22; fica a da RSSSF
+- data diferente no ogol — FAR Rabat x Moghreb Tétouan: RSSSF 2020-02-16, ogol 2020-02-22; fica a da RSSSF
+- data diferente no ogol — RCA Zemamra x CAY Berrechid: RSSSF 2020-02-16, ogol 2020-02-22; fica a da RSSSF
+- abandonado/suspenso, sem valer — DH El Jadida Moghreb Tétouan (2019-08-26): abandoned at 0-0 due to bad weather
 
 ### 2020/21
 
@@ -732,7 +760,7 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 
 ### 2021/22
 
-- ogol: 112 jogos casados (edição 157844 do ogol, 240 jogos)
+- ogol: 238 jogos casados (edição 157844 do ogol, 240 jogos)
 
 ### 2022/23
 
@@ -740,7 +768,7 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 
 ### 2023/24
 
-- ogol: 96 jogos casados (edição 176811 do ogol, 240 jogos)
+- ogol: 239 jogos casados (edição 176811 do ogol, 240 jogos)
 
 ### 2024/25
 

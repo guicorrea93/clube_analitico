@@ -50,15 +50,15 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 | 1998 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Young Africans | sem jogos (só a tabela final) |
 | 1999 | 16 | 236 (236) | 503 | 0 | 1 / 0 | Mtibwa Sugar | pontos corridos |
 | 2000 | 20 | 133 (133) | 305 | 0 | 0 / 0 | Mtibwa Sugar | jogos incompletos (três jogos dos grupos sem resultado na página) |
-| 2001 | 24 | 273 (273) | 600 | 2 | 0 / 0 | Simba | jogos incompletos (faltam resultados da 1ª fase) |
-| 2002 | 24 | 148 (148) | 302 | 1 | 0 / 0 | Young Africans | jogos incompletos (faltam resultados da 1ª fase e três do "Super 8") |
-| 2003 | 24 | 127 (127) | 242 | 4 | 0 / 0 | Simba | jogos incompletos (faltam resultados da 1ª fase e gols do "Super Eight") |
-| 2004 | 20 | 165 (165) | 229 | 98 | 0 / 0 | Simba | jogos incompletos (faltam resultados da 1ª fase e do "Super Eight") |
-| 2005 | 16 | 195 (195) | 421 | 212 | 0 / 0 | Young Africans | jogos incompletos (só os resultados que a página traz) |
-| 2006 | 16 | 161 (161) | 375 | 4 | 0 / 0 | Young Africans | jogos incompletos (só os resultados que a página traz) |
-| 2007 | 13 | 57 (57) | 121 | 80 | 5 / 0 | Simba | 3 grupos + fase final + mata-mata |
-| 2007/08 | 14 | 183 (183) | 345 | 249 | 1 / 0 | Young Africans | pontos corridos |
-| 2008/09 | 12 | 134 (134) | 318 | 128 | 1 / 0 | Young Africans | pontos corridos |
+| 2001 | 24 | 273 (273) | 600 | 1 | 0 / 0 | Simba | jogos incompletos (faltam resultados da 1ª fase) |
+| 2002 | 24 | 148 (148) | 300 | 0 | 0 / 0 | Young Africans | jogos incompletos (faltam resultados da 1ª fase e três do "Super 8") |
+| 2003 | 24 | 127 (127) | 242 | 0 | 0 / 0 | Simba | jogos incompletos (faltam resultados da 1ª fase e gols do "Super Eight") |
+| 2004 | 20 | 165 (165) | 229 | 97 | 0 / 0 | Simba | jogos incompletos (faltam resultados da 1ª fase e do "Super Eight") |
+| 2005 | 16 | 195 (195) | 421 | 209 | 0 / 0 | Young Africans | jogos incompletos (só os resultados que a página traz) |
+| 2006 | 16 | 161 (161) | 375 | 2 | 0 / 0 | Young Africans | jogos incompletos (só os resultados que a página traz) |
+| 2007 | 13 | 57 (57) | 121 | 73 | 5 / 0 | Simba | 3 grupos + fase final + mata-mata |
+| 2007/08 | 14 | 183 (183) | 345 | 253 | 1 / 0 | Young Africans | pontos corridos |
+| 2008/09 | 12 | 134 (134) | 318 | 126 | 1 / 0 | Young Africans | pontos corridos |
 | 2009/10 | 12 | 132 (132) | 307 | 146 | 1 / 0 | Simba | pontos corridos |
 | 2010/11 | 12 | 132 (132) | 274 | 66 | 1 / 0 | Young Africans | pontos corridos |
 | 2011/12 | 14 | 182 (182) | 411 | 0 | 0 / 1 | Simba | pontos corridos |
@@ -157,11 +157,14 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 
 ### 1984
 
-- sem ocorrências
+- A lista de campeões da Wikipédia (Tanzanian Premier League) dá, de 1984 a 2002, o campeão da Union League (com os clubes de Zanzibar), que a RSSSF lista na 1ª coluna e que ficou fora do escopo; o pacote é a liga do continente (2ª coluna da RSSSF).
+- campeão da Wikipédia não reconhecido: KMKM FC (RSSSF: Simba)
 
 ### 1985
 
+- A lista de campeões da Wikipédia (Tanzanian Premier League) dá, de 1984 a 2002, o campeão da Union League (com os clubes de Zanzibar), que a RSSSF lista na 1ª coluna e que ficou fora do escopo; o pacote é a liga do continente (2ª coluna da RSSSF).
 - a RSSSF só traz a tabela final
+- campeão diferente na Wikipédia: Tukuyu Stars (RSSSF: Young Africans)
 
 ### 1986
 
@@ -173,15 +176,21 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 
 ### 1988
 
+- A lista de campeões da Wikipédia (Tanzanian Premier League) dá, de 1984 a 2002, o campeão da Union League (com os clubes de Zanzibar), que a RSSSF lista na 1ª coluna e que ficou fora do escopo; o pacote é a liga do continente (2ª coluna da RSSSF).
 - jogos incompletos (só os resultados que a página traz)
+- campeão diferente na Wikipédia: African Sports (RSSSF: Coastal Union)
 
 ### 1989
 
+- A lista de campeões da Wikipédia (Tanzanian Premier League) dá, de 1984 a 2002, o campeão da Union League (com os clubes de Zanzibar), que a RSSSF lista na 1ª coluna e que ficou fora do escopo; o pacote é a liga do continente (2ª coluna da RSSSF).
 - a RSSSF só traz a tabela final
+- campeão da Wikipédia não reconhecido: Malindi (RSSSF: Young Africans)
 
 ### 1990
 
+- A lista de campeões da Wikipédia (Tanzanian Premier League) dá, de 1984 a 2002, o campeão da Union League (com os clubes de Zanzibar), que a RSSSF lista na 1ª coluna e que ficou fora do escopo; o pacote é a liga do continente (2ª coluna da RSSSF).
 - a RSSSF só traz o campeão do continente
+- campeão diferente na Wikipédia: Pamba (RSSSF: Simba)
 
 ### 1991
 
@@ -189,11 +198,15 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 
 ### 1992
 
+- A lista de campeões da Wikipédia (Tanzanian Premier League) dá, de 1984 a 2002, o campeão da Union League (com os clubes de Zanzibar), que a RSSSF lista na 1ª coluna e que ficou fora do escopo; o pacote é a liga do continente (2ª coluna da RSSSF).
 - a RSSSF só traz o campeão
+- campeão da Wikipédia não reconhecido: Malindi (RSSSF: Young Africans)
 
 ### 1993
 
+- A lista de campeões da Wikipédia (Tanzanian Premier League) dá, de 1984 a 2002, o campeão da Union League (com os clubes de Zanzibar), que a RSSSF lista na 1ª coluna e que ficou fora do escopo; o pacote é a liga do continente (2ª coluna da RSSSF).
 - a RSSSF só traz o campeão
+- campeão diferente na Wikipédia: Simba (RSSSF: Young Africans)
 
 ### 1994
 
@@ -213,12 +226,16 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 
 ### 1998
 
+- A lista de campeões da Wikipédia (Tanzanian Premier League) dá, de 1984 a 2002, o campeão da Union League (com os clubes de Zanzibar), que a RSSSF lista na 1ª coluna e que ficou fora do escopo; o pacote é a liga do continente (2ª coluna da RSSSF).
 - a RSSSF só traz a tabela final
+- campeão diferente na Wikipédia: Maji Maji (RSSSF: Young Africans)
 
 ### 1999
 
+- A lista de campeões da Wikipédia (Tanzanian Premier League) dá, de 1984 a 2002, o campeão da Union League (com os clubes de Zanzibar), que a RSSSF lista na 1ª coluna e que ficou fora do escopo; o pacote é a liga do continente (2ª coluna da RSSSF).
 - corrigido — Young Africans x Pamba (1999-04-14): a nota diz que o jogo ainda podia ser dado ao Young Africans ("may yet be awarded 2-0"), mas a tabela conta o 1-1 de campo
 - corrigido — Tanzania Prisons x Kariakoo (1999-09-11): "abandoned in 78' at 2-0; awarded 2-0": não é abandono sem valer; a tabela conta o jogo
+- campeão diferente na Wikipédia: Tanzania Prisons (RSSSF: Mtibwa Sugar)
 - decidido fora de campo — Arusha FC Milambo (1999-03-06): awarded 2-0, abd 75'
 - decidido fora de campo — Kagera Stars Milambo (1999-03-31): awarded 2-0, Milambo dns
 - decidido fora de campo — Milambo Mtibwa Sugar (1999-04-03): awarded 0-2, Milambo dns
@@ -251,9 +268,11 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 
 ### 2000
 
+- A lista de campeões da Wikipédia (Tanzanian Premier League) dá, de 1984 a 2002, o campeão da Union League (com os clubes de Zanzibar), que a RSSSF lista na 1ª coluna e que ficou fora do escopo; o pacote é a liga do continente (2ª coluna da RSSSF).
 - jogos incompletos (três jogos dos grupos sem resultado na página)
 - corrigido — Tukuyu Stars x Maji Maji (None): "Tukuyu-Majimaji abandoned at 2-1 in 89', awarded 2-0"
 - corrigido — Mji Mpwapwa x Mtibwa Sugar (None): "Mji vs Mtibwa awarded 0-2, Mji dns"
+- campeão diferente na Wikipédia: Young Africans (RSSSF: Mtibwa Sugar)
 - decidido fora de campo — Mtibwa Sugar Kagera Stars (2000-07-22): awarded 2-0; Kagera dns
 - decidido fora de campo — Kagera Stars Tanzania Prisons (2000-08-05): awarded 0-2, Kagera dns
 - decidido fora de campo — Tanzania Prisons Mtibwa Sugar (2000-08-10): awarded 0-2
@@ -284,8 +303,8 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 - anulado — Kariakoo Kagera Stars (2001-04-04): Kagera dns, awarded 2-0 - annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
 - anulado — KJ977 Meru Warriors Kagera Stars (2001-04-07): Kagera dns, awarded 2-0 - annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
 - decidido fora de campo — KJ44 Karume Rangers Milambo (2001-04-07): awarded 2-0
-- decidido fora de campo — Coastal Union Arusha FC (2001-04-29): awarded 2-0, originally 1-2
-- anulado — Young Africans 5-1 Kagera Stars (2001-04-29): annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
+- decidido fora de campo — Coastal Union Arusha FC (2001-04-28): awarded 2-0, originally 1-2
+- anulado — Young Africans 5-1 Kagera Stars (2001-04-28): annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
 - decidido fora de campo — Bandari Milambo (2001-05-05): Milambo dns, awd 2-0
 - anulado — Reli Morogoro Kagera Stars (2001-05-07): Kagera dns, awarded 2-0 - annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
 - abandonado/suspenso, sem valer — Arusha FC KJ44 Karume Rangers (2001-05-07)
@@ -306,8 +325,10 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 
 ### 2002
 
+- A lista de campeões da Wikipédia (Tanzanian Premier League) dá, de 1984 a 2002, o campeão da Union League (com os clubes de Zanzibar), que a RSSSF lista na 1ª coluna e que ficou fora do escopo; o pacote é a liga do continente (2ª coluna da RSSSF).
 - jogos incompletos (faltam resultados da 1ª fase e três do "Super 8")
-- W.O./pontos para o visitante — KJ977 Meru Warriors Polisi Morogoro (2002-04-27): by 1 goal]  [lt
+- campeão diferente na Wikipédia: Simba (RSSSF: Young Africans)
+- W.O./pontos para o visitante — KJ977 Meru Warriors Polisi Morogoro (2002-05-19): by 1 goal]  [lt
 - W.O./pontos para o mandante — Polisi Morogoro Bandari (2002-05-08): by 1 goal]  [bt
 - W.O./pontos para o mandante — Arusha FC Nazareth (2002-05-08): bt
 - W.O./pontos para o mandante — Mji Mpwapwa Kariakoo (2002-05-08): by 1 goal]  [bt
@@ -317,7 +338,7 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 - W.O./pontos para o mandante — KJ977 Meru Warriors CDA Dodoma (2002-06-07): by 1 goal]  [bt
 - W.O./pontos para o mandante — Nazareth Kariakoo (2002-06-07): bt
 - decidido fora de campo — Tukuyu Stars Coastal Union (2002-06-10): awarded 2-0, Coastal U. dns
-- decidido fora de campo — Bandari Polisi Morogoro (2002-06-15): abd in 88' due to referee attack by Jun 16]                               Police players, awarded 2-0 to Bandari?
+- decidido fora de campo — Bandari Polisi Morogoro (2002-06-15): abd in 88' due to referee attack by
 - decidido fora de campo — Kahama United KJ44 Karume Rangers (2002-06-23): awarded 2-0, KJ44 dns
 - W.O./pontos para o mandante — Reli Morogoro Kahama United (2002-09-21): bt
 
@@ -331,8 +352,8 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 - decidido fora de campo — Reli Morogoro Kahama United (2003-07-06): awarded 0-2, Reli disbanded
 - decidido fora de campo — Polisi Mara Twiga Sports (2003-07-10): awarded 0-2, Police Mara dns
 - não jogado — JKT Tanzania Reli Morogoro (2003-07-12): Reli disbanded
-- não jogado — Young Africans Pallsons (2003-07-13): Pallsons dns as match moved from Arusha to Jul 14]                            Dodoma at short notice, replay Aug 2
-- decidido fora de campo — Kahama United Moro United (2003-07-13): awarded 2-0, Moro withdrew at 1-1 in 81'
+- não jogado — Young Africans Pallsons (2003-07-13): Pallsons dns as match moved from Arusha to
+- decidido fora de campo — Kahama United Moro United (2003-07-14): awarded 2-0, Moro withdrew at 1-1 in 81'
 - W.O./pontos para o visitante — Polisi Kagera Young Africans (2003-07-17): lt
 - W.O./pontos para o mandante — Mji Mpwapwa Arusha FC (2003-07-19): bt
 - W.O./pontos para o mandante — Pallsons Vijana (2003-07-19): bt
@@ -347,7 +368,7 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 - W.O./pontos para o mandante — Pallsons Twiga Sports (2003-11-02): probably awarded 2-0]  [bt
 - W.O./pontos para o mandante — Mtibwa Sugar Pallsons (2003-11-02): bt
 - W.O./pontos para o visitante — Pallsons Arusha FC (2003-11-02): lt
-- W.O./pontos para o visitante — Kahama United Arusha FC (2003-11-06): lt
+- W.O./pontos para o visitante — Kahama United Arusha FC (2003-11-17): lt
 - W.O./pontos para o visitante — Kahama United Pallsons (2003-11-20): lt
 - W.O./pontos para o mandante — Simba Twiga Sports (2003-11-22): bt
 
@@ -396,7 +417,7 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 - anulado — Reli Kigoma 1-0 KJ44 Karume Rangers (2004-05-31): annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
 - anulado — Moro United Pallsons (2004-06-13): o Pallsons desistiu em 3/6; a campanha foi anulada
 - anulado — Mji Mpwapwa Kariakoo (2004-06-16): o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
-- anulado — Reli Kigoma Bandari (2004-06-05): Reli dns; o Reli foi desclassificado em 5/7; a campanha foi anulada
+- anulado — Reli Kigoma Bandari (2004-06-06): Reli dns; o Reli foi desclassificado em 5/7; a campanha foi anulada
 - anulado — Mtibwa Sugar Pallsons (2004-06-19): o Pallsons desistiu em 3/6; a campanha foi anulada
 - anulado — Simba Kariakoo (2004-06-20): in Shinyanga; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
 - anulado — Tanzania Prisons Reli Kigoma (2004-06-30): o Reli foi desclassificado em 5/7; a campanha foi anulada

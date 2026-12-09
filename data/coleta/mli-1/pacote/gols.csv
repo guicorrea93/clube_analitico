@@ -1,5 +1,4 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
-2000-01-0006,AS Nianan,played later,,,normal,RSSSF
 2007-08-0001,Centre Salif Keita,Mahamadou Sow,7,,normal,RSSSF
 2007-08-0001,Centre Salif Keita,Mahamane Abdramane Traoré,10,,normal,RSSSF
 2007-08-0002,CO Bamako,Mahamadou Kébé,39,,normal,RSSSF
@@ -26,12 +25,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0035,Stade Malien,Karim Sogoba,15,,normal,RSSSF
 2007-08-0035,Stade Malien,Moctar Ouédraogo,70,,normal,RSSSF
 2007-08-0035,Stade Malien,Drissa Coulibaly,90,2,normal,RSSSF
-2007-08-0038,Centre Salif Keita,Mamadou Diawara 1-0,,,normal,RSSSF
-2007-08-0038,Centre Salif Keita,Idrissa N. L. Traoré 2-0,,,normal,RSSSF
-2007-08-0038,USFAS,Mohamed Mariko 2-1,,,normal,RSSSF
+2007-08-0038,Centre Salif Keita,Mamadou Diawara,,,normal,RSSSF
+2007-08-0038,Centre Salif Keita,Idrissa N. L. Traoré,,,normal,RSSSF
+2007-08-0038,USFAS,Mohamed Mariko,,,normal,RSSSF
 2007-08-0039,CO Bamako,Moussa Tigana,5,,normal,RSSSF
 2007-08-0039,AS Bamako,Mamadou Koumaré,30,,normal,RSSSF
-2007-08-0039,AS Bamako,Boubacar Sissoko 90+,,,normal,RSSSF
+2007-08-0039,AS Bamako,Boubacar Sissoko,90,,normal,RSSSF
 2007-08-0042,AS Réal,Yacouba Diarra,43,,normal,RSSSF
 2007-08-0043,USFAS,Lassine Koné,7,,normal,RSSSF
 2007-08-0043,USFAS,Ousmane Goïta,62,,normal,RSSSF
@@ -322,7 +321,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0165,Stade Malien de Sikasso,Siaka Coulibaly,90,2,normal,RSSSF
 2008-09-0169,Centre Salif Keita,Aly Thiam,55,,normal,RSSSF
 2008-09-0181,CO Bamako,Boubacar Dembélé,3,,normal,RSSSF
-2008-09-0181,CO Bamako,Ismaïla Diarra 3-2,,,normal,RSSSF
+2008-09-0181,CO Bamako,Ismaïla Diarra,,,normal,RSSSF
 2008-09-0181,Djoliba AC,Karim Sogoba,10,,normal,RSSSF
 2008-09-0181,Djoliba AC,Janvier Abouta,29,,normal,RSSSF
 2008-09-0181,Djoliba AC,Ousmana Cissé,44,,normal,RSSSF
@@ -349,7 +348,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0010,AS Korofina,Moussa Koné,56,,normal,RSSSF
 2009-10-0011,Djoliba AC,Dramane Traoré,15,,normal,RSSSF
 2009-10-0012,Onze Créateurs,Boubacar Bamba,66,,normal,RSSSF
-2009-10-0012,Centre Salif Keita,Idrissa Laïco Traoré 90+pen,,,normal,RSSSF
+2009-10-0012,Centre Salif Keita,Idrissa Laïco Traoré,90,,penalti,RSSSF
 2009-10-0015,Jeanne d'Arc FC,Adama Gakou,53,,normal,RSSSF
 2009-10-0017,Djoliba AC,Lassine Diarra,31,,normal,RSSSF
 2009-10-0017,Djoliba AC,Lassine Diarra,47,,normal,RSSSF
@@ -394,8 +393,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0075,AS Police,Claude Traoré,5,,normal,RSSSF
 2009-10-0075,CO Bamako,Moussa Tigana,15,,normal,RSSSF
 2009-10-0075,CO Bamako,Amadou Diamouténé,22,,normal,RSSSF
-2009-10-0076,Djoliba AC,Stéphane N Gonlébé,19,,normal,RSSSF
-2009-10-0076,Djoliba AC,Moussa Diop 70 date?,,,normal,RSSSF
 2009-10-0083,CO Bamako,Moussa Tigana,10,,normal,RSSSF
 2009-10-0084,Onze Créateurs,Adama Traoré,25,,normal,RSSSF
 2009-10-0084,Djoliba AC,Karim Sogoba,81,,normal,RSSSF
@@ -424,8 +421,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0123,Onze Créateurs,Yacouba Diarra,17,,normal,RSSSF
 2009-10-0123,CS Duguwolofila,Souleymane Diallo,29,,normal,RSSSF
 2009-10-0123,CS Duguwolofila,Souleymane Diallo,38,,normal,RSSSF
-2009-10-0145,Centre Salif Keita,Jul 9?,,,normal,RSSSF
-2009-10-0170,Djoliba AC,Jul 26?,,,normal,RSSSF
 2009-10-0179,CO Bamako,Moussa Tigana,9,,normal,RSSSF
 2009-10-0179,CO Bamako,Sidy M. Keita,34,,normal,RSSSF
 2009-10-0179,Stade Malien,Boubacar Dembélé,61,,normal,RSSSF

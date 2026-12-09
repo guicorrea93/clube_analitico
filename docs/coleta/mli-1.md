@@ -46,7 +46,7 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 | 1997/98 | 4 | 0 (0) | 0 | 0 | 0 / 0 | Djoliba AC | sem jogos (só a classificação incompleta) |
 | 1998/99 | 12 | 53 (53) | 115 | 0 | 0 / 0 | Djoliba AC | jogos incompletos (parte sem placar ou sem resultado) |
 | 1999/00 | 12 | 98 (98) | 181 | 0 | 0 / 0 | Stade Malien | jogos incompletos (parte sem placar ou sem resultado) |
-| 2000/01 | 14 | 116 (116) | 237 | 1 | 0 / 0 | Stade Malien | jogos incompletos (faltam as rodadas 2 a 4 e parte dos resultados) |
+| 2000/01 | 14 | 116 (116) | 237 | 0 | 0 / 0 | Stade Malien | jogos incompletos (faltam as rodadas 2 a 4 e parte dos resultados) |
 | 2002 | 14 | 182 (182) | 519 | 0 | 1 / 0 | Stade Malien | pontos corridos |
 | 2002/03 | 14 | 183 (183) | 427 | 0 | 1 / 0 | Stade Malien | pontos corridos |
 | 2004 | 14 | 182 (182) | 466 | 0 | 1 / 0 | Djoliba AC | pontos corridos |
@@ -55,7 +55,7 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 | 2007 | 14 | 182 (182) | 387 | 0 | 1 / 0 | Stade Malien | pontos corridos |
 | 2007/08 | 14 | 182 (182) | 373 | 127 | 1 / 0 | Djoliba AC | pontos corridos |
 | 2008/09 | 14 | 182 (182) | 421 | 199 | 1 / 0 | Djoliba AC | pontos corridos |
-| 2009/10 | 14 | 181 (182) | 390 | 107 | 0 / 1 | Stade Malien | pontos corridos |
+| 2009/10 | 14 | 181 (182) | 390 | 103 | 0 / 1 | Stade Malien | pontos corridos |
 | 2010/11 | 14 | 0 (0) | 0 | 0 | 0 / 0 | Stade Malien | sem jogos (só a tabela final) |
 | 2011/12 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Djoliba AC | sem jogos (só a tabela final) |
 | 2012/13 | 16 | 240 (240) | 516 | 0 | 1 / 0 | Stade Malien | pontos corridos |
@@ -230,9 +230,9 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 - W.O./pontos para o visitante — AS Réal Djoliba AC (s/d): lt
 - W.O./pontos para o mandante — Stade Malien AS Mandé (s/d): bt
 - W.O./pontos para o visitante — Etoile Filante CO Bamako (s/d): lt
-- W.O./pontos para o visitante — AS Sigui AS Nianan (1999-08-06): lt
-- W.O./pontos para o mandante — AS Mandé Centre Salif Keita (1999-08-20): bt
-- W.O./pontos para o mandante — AS Commune II CO Bamako (1999-08-20): bt
+- W.O./pontos para o visitante — AS Sigui AS Nianan (2000-08-06): lt
+- W.O./pontos para o mandante — AS Mandé Centre Salif Keita (2000-08-20): bt
+- W.O./pontos para o mandante — AS Commune II CO Bamako (2000-08-20): bt
 
 ### 2000/01
 
@@ -291,7 +291,7 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 - decidido fora de campo — Djoliba AC Débo Club (2005-03-11): awarded 0-1; originally 3-1;
 - decidido fora de campo — Djoliba AC AS Nianan (2005-03-15): awarded 0-2; originally 3-2;
 - abandonado/suspenso, sem valer — USFAS AS Commune II (2005-04-03): abandoned at 1-0 in 45' due to darkness
-- W.O./pontos para o visitante — Débo Club AS Sigui (2005-08-08)
+- W.O./pontos para o visitante — Débo Club AS Sigui (2005-09-04)
 - não jogado — AS Mandé AS Réal (2005-08-11): rained off
 - não jogado — Centre Salif Keita AS Bamako (2005-08-16): rained off
 
@@ -324,7 +324,7 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 ### 2009/10
 
 - Na rodada 14 só o Onze Créateurs, o USFAS e o Djoliba não boicotaram: os outros cinco jogos foram dados como derrota para os dois ("awarded 0-2 losses against both clubs"). A tabela conta os 2 gols sofridos de cada lado; o pacote, sem placar, não conta gols nesses jogos (as linhas de gols sofridos dos dez clubes ficam com 2 a menos). O AS Police x ASKO da rodada 21 está como "drw" (empate sem placar) e fica de fora.
-- ogol: 178 jogos casados (edição 13090 do ogol, 182 jogos)
+- ogol: 179 jogos casados (edição 13090 do ogol, 182 jogos)
 - tabela publicada x jogos — mali2010:26: Stade Malien tabela [26, 20, 1, 5, 48, 17] jogos [26, 20, 1, 5, 48, 15] — a Wikipédia traz [26, 20, 2, 4, 48, 17]
 - tabela publicada x jogos — mali2010:26: Centre Salif Keita tabela [26, 14, 4, 8, 31, 21] jogos [26, 14, 4, 8, 31, 19] — a Wikipédia traz [26, 14, 5, 7, 31, 21]
 - tabela publicada x jogos — mali2010:26: CO Bamako tabela [26, 12, 3, 11, 33, 29] jogos [26, 12, 3, 11, 33, 27] — a Wikipédia traz [26, 12, 4, 10, 33, 29]
@@ -336,9 +336,9 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 - tabela publicada x jogos — mali2010:26: AS Bakaridjan tabela [26, 6, 7, 13, 25, 31] jogos [26, 6, 7, 13, 25, 29] — a Wikipédia traz [26, 6, 8, 12, 25, 31]
 - tabela publicada x jogos — mali2010:26: AS Sigui tabela [26, 5, 6, 15, 19, 45] jogos [26, 5, 6, 15, 19, 43] — a Wikipédia traz [26, 5, 7, 14, 19, 45]
 - tabela publicada x jogos — mali2010:26: Stade Malien de Sikasso tabela [26, 5, 5, 16, 21, 45] jogos [26, 5, 5, 16, 21, 43] — a Wikipédia traz [26, 5, 6, 15, 21, 45]
-- corrigido — AS Réal x AS Bakaridjan (None): "awarded 0-2 against both" ("5 matches in round 14 were awarded 0-2 losses against both clubs"): derrota para os dois (o leitor tinha lido vitória do visitante)
-- corrigido — Jeanne d'Arc FC x AS Police (None): "awarded 0-2 against both" ("5 matches in round 14 were awarded 0-2 losses against both clubs"): derrota para os dois (o leitor tinha lido vitória do visitante)
-- corrigido — Stade Malien de Sikasso x Centre Salif Keita (None): "awarded 0-2 against both" ("5 matches in round 14 were awarded 0-2 losses against both clubs"): derrota para os dois (o leitor tinha lido vitória do visitante)
+- corrigido — AS Réal x AS Bakaridjan (2010-03-28): "awarded 0-2 against both" ("5 matches in round 14 were awarded 0-2 losses against both clubs"): derrota para os dois (o leitor tinha lido vitória do visitante)
+- corrigido — Jeanne d'Arc FC x AS Police (2010-03-29): "awarded 0-2 against both" ("5 matches in round 14 were awarded 0-2 losses against both clubs"): derrota para os dois (o leitor tinha lido vitória do visitante)
+- corrigido — Stade Malien de Sikasso x Centre Salif Keita (2010-03-29): "awarded 0-2 against both" ("5 matches in round 14 were awarded 0-2 losses against both clubs"): derrota para os dois (o leitor tinha lido vitória do visitante)
 - corrigido — Stade Malien x CS Duguwolofila (2010-03-30): "awarded 0-2 against both" ("5 matches in round 14 were awarded 0-2 losses against both clubs"): derrota para os dois (o leitor tinha lido vitória do visitante)
 - corrigido — AS Sigui x CO Bamako (2010-03-30): "awarded 0-2 against both" ("5 matches in round 14 were awarded 0-2 losses against both clubs"): derrota para os dois (o leitor tinha lido vitória do visitante)
 - linha lida como jogo e descartada (clube não reconhecido): mali2010:45 «5 matches in round 14 were awarded x losses against both clubs»
@@ -354,6 +354,10 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 - data diferente no ogol — Stade Malien de Sikasso x AS Korofina: RSSSF 2010-03-14, ogol 2010-03-06; fica a da RSSSF
 - data diferente no ogol — Jeanne d'Arc FC x CS Duguwolofila: RSSSF 2010-03-14, ogol 2010-03-06; fica a da RSSSF
 - placar diferente no ogol — Centre Salif Keita x AS Sigui (2010-03-07): RSSSF 2-1, ogol 1-0; fica o da RSSSF
+- data diferente no ogol — AS Réal x AS Bakaridjan: RSSSF 2010-03-28, ogol 2010-03-21; fica a da RSSSF
+- data diferente no ogol — Onze Créateurs x AS Korofina: RSSSF 2010-03-28, ogol 2010-03-21; fica a da RSSSF
+- data diferente no ogol — Stade Malien de Sikasso x Centre Salif Keita: RSSSF 2010-03-29, ogol 2010-03-22; fica a da RSSSF
+- data diferente no ogol — Jeanne d'Arc FC x AS Police: RSSSF 2010-03-29, ogol 2010-03-22; fica a da RSSSF
 - data diferente no ogol — Stade Malien x CS Duguwolofila: RSSSF 2010-03-30, ogol 2010-03-24; fica a da RSSSF
 - data diferente no ogol — USFAS x Djoliba AC: RSSSF 2010-03-30, ogol 2010-03-24; fica a da RSSSF
 - placar diferente no ogol — Onze Créateurs x Jeanne d'Arc FC (2010-06-12): RSSSF 2-1, ogol 1-2; fica o da RSSSF
@@ -361,10 +365,10 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 - decidido fora de campo — AS Bakaridjan AS Réal (2009-12-13): awarded 0-2, originally 1-0
 - decidido fora de campo — AS Sigui CS Duguwolofila (2009-12-20): awarded 2-0, originally 0-0
 - decidido fora de campo — AS Korofina Stade Malien (2010-03-16): awarded 0-2, originally 1-0
-- decidido fora de campo — AS Réal AS Bakaridjan (s/d): derrota dada aos dois
-- decidido fora de campo — Onze Créateurs AS Korofina (s/d): awarded 2-0, ASKO dns
-- decidido fora de campo — Jeanne d'Arc FC AS Police (s/d): derrota dada aos dois
-- decidido fora de campo — Stade Malien de Sikasso Centre Salif Keita (s/d): derrota dada aos dois
+- decidido fora de campo — AS Réal AS Bakaridjan (2010-03-28): derrota dada aos dois
+- decidido fora de campo — Onze Créateurs AS Korofina (2010-03-28): awarded 2-0, ASKO dns
+- decidido fora de campo — Jeanne d'Arc FC AS Police (2010-03-29): derrota dada aos dois
+- decidido fora de campo — Stade Malien de Sikasso Centre Salif Keita (2010-03-29): derrota dada aos dois
 - decidido fora de campo — Stade Malien CS Duguwolofila (2010-03-30): derrota dada aos dois
 - decidido fora de campo — AS Sigui CO Bamako (2010-03-30): derrota dada aos dois
 - decidido fora de campo — Onze Créateurs Stade Malien de Sikasso (2010-07-18): awarded 2-0, originally 0-1
@@ -473,7 +477,7 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 
 ### 2019/20
 
-- ogol: 231 jogos casados (edição 160472 do ogol, 248 jogos)
+- ogol: 237 jogos casados (edição 160472 do ogol, 248 jogos)
 - decidido fora de campo — US Bougouni AS Olympique de Messira (2020-01-11): awarded 0-1; originally 1-1
 - decidido fora de campo — Djoliba AC Lafia Club (2020-02-16): awarded 3-0, Lafia forfeited
 - decidido fora de campo — AS Bakaridjan AS Bamako (2019-08-22): awarded 1-0, AS Bamako forfeited
@@ -483,12 +487,12 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 - decidido fora de campo — AS Avenir de Tombouctou AS Nianan (2019-08-22): awarded 0-1, Avenir forfeited
 - decidido fora de campo — CO Bamako USC Kita (2019-08-22): awarded 0-1, COB forfeited
 - decidido fora de campo — Onze Créateurs Centre Salif Keita (2019-08-23): awarded 1-0, CSK forfeited
-- não jogado — AS Avenir de Tombouctou Mamahira AC (2019-09-05): both clubs withdrew
-- não jogado — AS Bamako Centre Salif Keita (2019-09-05): both clubs withdrew
-- não jogado — Centre Salif Keita Mamahira AC (2019-09-08): both clubs withdrew
-- não jogado — AS Avenir de Tombouctou AS Bamako (2019-09-08): both clubs withdrew
-- não jogado — Mamahira AC AS Bamako (2019-09-11): both clubs withdrew
-- não jogado — AS Avenir de Tombouctou Centre Salif Keita (2019-09-11): both clubs withdrew
+- não jogado — AS Avenir de Tombouctou Mamahira AC (2020-09-05): both clubs withdrew
+- não jogado — AS Bamako Centre Salif Keita (2020-09-05): both clubs withdrew
+- não jogado — Centre Salif Keita Mamahira AC (2020-09-08): both clubs withdrew
+- não jogado — AS Avenir de Tombouctou AS Bamako (2020-09-08): both clubs withdrew
+- não jogado — Mamahira AC AS Bamako (2020-09-11): both clubs withdrew
+- não jogado — AS Avenir de Tombouctou Centre Salif Keita (2020-09-11): both clubs withdrew
 
 ### 2021
 

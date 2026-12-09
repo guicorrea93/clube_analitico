@@ -60,13 +60,13 @@ Gerado por `python coleta/cmr-1/importar.py`. Pacote em `data/coleta/cmr-1/pacot
 | 2004 | 18 | 260 (260) | 538 | 528 | 4 / 0 | Coton Sport | 2 grupos + grupos do título e do rebaixamento |
 | 2005 | 18 | 308 (308) | 630 | 602 | 1 / 0 | Coton Sport | pontos corridos |
 | 2006 | 16 | 241 (241) | 476 | 0 | 1 / 0 | Coton Sport | pontos corridos |
-| 2007 | 18 | 306 (306) | 605 | 1 | 1 / 0 | Coton Sport | pontos corridos |
+| 2007 | 18 | 306 (306) | 605 | 0 | 1 / 0 | Coton Sport | pontos corridos |
 | 2007/08 | 16 | 241 (241) | 415 | 0 | 1 / 0 | Coton Sport | pontos corridos |
 | 2008/09 | 14 | 182 (182) | 376 | 0 | 1 / 0 | Tiko United | pontos corridos |
 | 2009/10 | 14 | 183 (183) | 381 | 0 | 1 / 0 | Coton Sport | pontos corridos |
 | 2010/11 | 14 | 125 (125) | 252 | 0 | 0 / 0 | Coton Sport | jogos incompletos (sem os jogos do Union e do Caïman Douala, que o ogol não separa) |
 | 2011/12 | 14 | 182 (182) | 372 | 0 | 1 / 0 | Union Douala | pontos corridos |
-| 2013 | 14 | 182 (182) | 345 | 1 | 1 / 0 | Coton Sport | pontos corridos |
+| 2013 | 14 | 182 (182) | 345 | 0 | 1 / 0 | Coton Sport | pontos corridos |
 | 2014 | 19 | 342 (342) | 685 | 0 | 0 / 1 | Coton Sport | pontos corridos |
 | 2015 | 18 | 309 (309) | 560 | 0 | 0 / 1 | Coton Sport | pontos corridos |
 | 2016 | 18 | 307 (307) | 560 | 0 | 1 / 0 | UMS de Loum | pontos corridos |
@@ -316,7 +316,7 @@ Gerado por `python coleta/cmr-1/importar.py`. Pacote em `data/coleta/cmr-1/pacot
 ### 2004
 
 - abandonado/suspenso, sem valer — Espérance Guider Renaissance Ngoumou (2004-06-24): abandoned at 30' due to rain
-- decidido fora de campo — Sable Batié Union Douala (2004-08-11): awarded 0-3; Sable dns and have Aug 15]                             3 points deducted
+- decidido fora de campo — Sable Batié Union Douala (2004-08-11): awarded 0-3; Sable dns and have
 - abandonado/suspenso, sem valer — Tonnerre Yaoundé Bamboutos Mbouda (2004-10-06): abandoned at 0-1 in 80' due to poor
 - decidido fora de campo — Coton Sport Canon Yaoundé (2004-11-04): awarded 3-0; abandoned at 0-0 in 79'
 - abandonado/suspenso, sem valer — PWD Bamenda Mount Cameroon (2004-09-05): abandoned at 0-0 at half time due to rain
@@ -538,7 +538,6 @@ Gerado por `python coleta/cmr-1/importar.py`. Pacote em `data/coleta/cmr-1/pacot
 
 - A liga da LFPC ("Ligue 2020/21") parou na 1ª rodada, em 4/11/2020, quando a FECAFOOT proibiu a LFPC de organizá-la (só Panthère 0-2 Coton Sport foi jogado). A edição é a "Ligue 2021", da FECAFOOT.
 - ogol: 184 jogos casados (edição 159596 do ogol, 205 jogos)
-- data diferente no ogol — AS Fortuna x Fovu Baham: RSSSF 2021-09-23, ogol 2021-09-29; fica a da RSSSF
 - não jogado — Colombe Sportive New Star Douala (2021-03-06): award of 3-0 revoked
 - não jogado — YOSA Bamenda Tonnerre Yaoundé (2021-03-09): award of 3-0 revoked
 - decidido fora de campo — YOSA Bamenda New Star Douala (2021-04-21): awarded 3-0, New Star forfeited; New Star 3 points deducted
@@ -547,18 +546,9 @@ Gerado por `python coleta/cmr-1/importar.py`. Pacote em `data/coleta/cmr-1/pacot
 
 ### 2022
 
-- ogol: 283 jogos casados (edição 163453 do ogol, 293 jogos)
-- data diferente no ogol — Djiko FC x YOSA Bamenda: RSSSF 2022-04-02, ogol 2022-04-08; fica a da RSSSF
-- data diferente no ogol — Les Astres x AS Fortuna: RSSSF 2022-04-02, ogol 2022-04-08; fica a da RSSSF
-- data diferente no ogol — Fauve Azur x Racing Bafoussam: RSSSF 2022-04-02, ogol 2022-04-08; fica a da RSSSF
+- ogol: 291 jogos casados (edição 163453 do ogol, 293 jogos)
 - placar diferente no ogol — Avion du Nkam x Renaissance Ngoumou (2022-04-13): RSSSF 0-0, ogol 1-1; fica o da RSSSF
 - placar diferente no ogol — Ofta Kribi x Dragon Yaoundé (2022-06-08): RSSSF 1-4, ogol 2-4; fica o da RSSSF
-- data diferente no ogol — Racing Bafoussam x Fauve Azur: RSSSF 2022-06-08, ogol 2022-06-14; fica a da RSSSF
-- data diferente no ogol — AS Fortuna x Les Astres: RSSSF 2022-06-08, ogol 2022-06-14; fica a da RSSSF
-- data diferente no ogol — YOSA Bamenda x Djiko FC: RSSSF 2022-06-08, ogol 2022-06-14; fica a da RSSSF
-- data diferente no ogol — YOSA Bamenda x Colombe Sportive: RSSSF 2022-06-08, ogol 2022-06-17; fica a da RSSSF
-- data diferente no ogol — Racing Bafoussam x Panthère du Ndé: RSSSF 2022-06-08, ogol 2022-06-17; fica a da RSSSF
-- data diferente no ogol — Les Astres x Union Douala: RSSSF 2022-06-08, ogol 2022-06-17; fica a da RSSSF
 - decidido fora de campo — Tonnerre Yaoundé Union Douala (2022-03-20): awarded 0-3, Tonnerre dns
 - decidido fora de campo — New Star Douala UMS de Loum (2022-04-20): awarded 0-3
 
@@ -576,7 +566,7 @@ Gerado por `python coleta/cmr-1/importar.py`. Pacote em `data/coleta/cmr-1/pacot
 - corrigido — Victoria United x YOSA Bamenda (2024-02-27): vitória dada ao Victoria United sem gols ("awarded 0-0 win"); a tabela conta a vitória e nenhum gol
 - placar diferente no ogol — Les Astres x AS Fortuna (2023-12-23): RSSSF 1-2, ogol 0-1; fica o da RSSSF
 - não jogado — Avion du Nkam UMS de Loum (2023-10-05): not played due to license problems UMS
-- decidido fora de campo — Victoria United APEJES Academy (2023-10-21): awarded 0-3, Victoria United dns; Victoria Oct 22]                             also had 3 points deducted
+- decidido fora de campo — Victoria United APEJES Academy (2023-10-21): awarded 0-3, Victoria United dns; Victoria
 - decidido fora de campo — Victoria United UMS de Loum (2023-11-12): awarded 0-2, originally 2-2, Victoria fielded
 - decidido fora de campo — Victoria United Avion du Nkam (2024-02-18): awarded 1-0; originally 1-1, Avion fielded
 - W.O./pontos para o visitante — UMS de Loum Victoria United (2024-02-22): vitória dada ao Victoria United sem gols; em campo, 1-0 para o UMS de Loum

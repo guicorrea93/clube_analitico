@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 55, de 1971 a 2025/26; 22 sem jogos.
-- **Jogos:** 8108 (8057 com placar); **gols:** 18432; **gols com autor:** 4721 (26%); **cartões:** 0.
+- **Jogos:** 8108 (8057 com placar); **gols:** 18432; **gols com autor:** 4696 (25%); **cartões:** 0.
 - **Clubes:** 89; **artilheiros:** 5 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 55 edições; **tabelas publicadas guardadas para conferência:** 878 linhas.
-- **No banco:** sim; **último commit do pacote:** b7555945.
+- **No banco:** ainda não; **último commit do pacote:** b7555945.
 - **Observação da competição:** 1ª divisão sul-africana na linha que a RSSSF e a imprensa contam: NPSL (1971 a 1984), NSL (1985 a 1995) e Premier Soccer League (desde 1996/97). Sem as ligas separadas por raça do apartheid (NFL dos brancos, SASL/FPL), a NPSL paralela depois de 1985 e o torneio de transição de 1996. Pontos 2-1-0 (vitória, empate, derrota) até 1994 e 3-1-0 desde 1995.
 
 ## 2. Edições, fontes e regras
@@ -329,6 +329,16 @@ ano_inicio da temporada.
 - Autores dos gols só onde a RSSSF traz; artilheiros de poucas temporadas (contagem dos gols com autor). Fonte que resolveria: o ogol jogo a jogo (2005/06 em diante).
 - Identidade a conferir: Cape Town Spurs = Ajax Cape Town (fusão de 1999 e volta ao nome em 2020); SuperSport United = Pretoria City = Albany City; Free State Stars = Qwa Qwa Stars = Score Stars; Highlands Park (1959) = Welkom Eagles (1993); Durban Bush Bucks (até 1987) x Bush Bucks de Umtata (desde 1988); Mpumalanga Black Aces = Witbank Aces = Total Aces.
 
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/rsa-1.md`):
+
+- RSA1-001 (media) C datas (ano errado na retomada da Covid) — 2019/20: Transfermarkt (gesamtspielplan SFA1 2019): 240 de 240 placares iguais, 54 datas um ano depois (Sundowns 0:0 Pirates em 11/08/2020). Causa: a página zaf2020 só dá dia e mês, e o ano sai pela ordem dos meses. | SUGESTÃO: j
+- RSA1-002 (media) E identidade (três clubes num cadastro) — 1978-1982; 1991-1993: Wikipédia en 'Highlands Park F.C. (1959)': existiu de 1959 a fev/1983 (a franquia foi vendida a Jomo Sono, que formou o Jomo Cosmos). 'Highlands Park F.C. (1990)': clube novo de 1990, na NSL em 1991; comprado pelo PE Bla
+- RSA1-003 (media) E identidade (mesmo clube em dois cadastros) — 1991; 1992: RSSSF zaf90: 'Qwa Qwa Stars apparently also known as Fairway Stars'; Wikipédia en 'Free State Stars F.C.': 'Formerly known as Makwane Computer Stars, Fairway Stars and Qwa Qwa Stars'. | SUGESTÃO (decisão D-AFB-02): junta
+- RSA1-004 (media) E identidade (troca de nome ligada ao clube errado) — 1990: RSSSF zaf89, depois da tabela: 'Rangers changed name to PUBS'. | SUGESTÃO (decisão D-AFB-02): PUBS 1990 no cadastro do Rangers (África do Sul) (mesmo clube com outro nome); fonte: https://www.rsssf.org/tablesz/zaf89.html
+- RSA1-005 (baixa) C jogos (mando invertido) — 2008/09: Transfermarkt SFA1 2008: 'Platinum Stars FC 2:1 Moroka Swallows' (2º turno) e 'Moroka Swallows 0:0 Platinum Stars' (1º); a RSSSF zaf09 linha 524 repete o mando. | SUGESTÃO: Platinum Stars 2-1 Moroka Swallows em 15/03/200
+- RSA1-006 (baixa) B classificação (clube excluído) — 2024/25: RSSSF zaf2025: Royal AM excluído e resultados anulados (a coleta aplicou ANULA_CLUBE); a tabela final tem 15 clubes. | SUGESTÃO: tirar o Royal AM da classificação ou marcar situação 'excluído' com a observação 'excluído 
+- RSA1-007 (baixa) C rodada — 2003/04; 2005/06 (e 2001/02, 2002/03, 2004/05, 2006/07): As páginas zaf04 e zaf06 numeram as rodadas num formato que o leitor não pega (a rodada fica parada). | SUGESTÃO: rodada pelo ogol (já guardado, 2005/06 em diante) ou pela ordem das linhas de rodada da página; fonte: dat
+
 ## 10. Arquivos e comandos
 
 Código em `coleta/rsa-1/`:
@@ -347,7 +357,7 @@ Código em `coleta/rsa-1/`:
 | `ler_rsssf.py` | Lê os jogos de cada edição: trechos das páginas da RSSSF (data/coleta/rsa-1/rsssf/) com o leitor comum (rsssf_africa), |
 | `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
-| `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/rsa-1/wikipedia/en_<temporada>.txt). A lista de campeões e a de artilheiros ficam vazias: o artigo da |
+| `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/rsa-1/wikipedia/en_<temporada>.txt). A lista de campeões vem do artigo da liga (2ª fonte do campeão); a de artilheiros fica vazia. |
 
 - Fontes baixadas: `data/coleta/rsa-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-rsa-1/`.
 - Pacote: `data/coleta/rsa-1/pacote/`; relatório: `docs/coleta/rsa-1.md`.

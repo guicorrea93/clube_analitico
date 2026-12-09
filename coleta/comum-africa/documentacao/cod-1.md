@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 63, de 1964 a 2025/26; 21 sem jogos.
-- **Jogos:** 4451 (4291 com placar); **gols:** 9978; **gols com autor:** 640 (6%); **cartões:** 0.
+- **Jogos:** 4451 (4291 com placar); **gols:** 9978; **gols com autor:** 630 (6%); **cartões:** 0.
 - **Clubes:** 126; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 602 linhas.
-- **No banco:** sim; **último commit do pacote:** ce3dedc8.
+- **No banco:** ainda não; **último commit do pacote:** ce3dedc8.
 - **Observação da competição:** Campeonato nacional da RD Congo (ex-Zaire) de 1964 a 2025/26, como a lista de campeões da RSSSF: a Coupe du Congo/Zaïre entre os campeões regionais (1964 a 1989 e 1992 a 1997) e a liga nacional (LINAFOOT: 1990, 1991 e 1998 em diante). 1969, 1970 e 2022/23 sem campeão. Pontos 2-1-0 (vitória, empate, derrota) até 1994 e 3-1-0 desde 1995.
 
 ## 2. Edições, fontes e regras
@@ -62,10 +62,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1960s | 6 | 51 | 2% | 0% | 61% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 10 | 13 | 0% | 0% | 0% | 0% | 0% | 0% | 14% | 0.0 |
-| 1980s | 10 | 14 | 21% | 0% | 0% | 0% | 0% | 0% | 3% | 0.0 |
-| 1990s | 10 | 39 | 21% | 0% | 31% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 596 | 99% | 0% | 39% | 0% | 0% | 0% | 36% | 0.0 |
+| 1970s | 10 | 13 | 15% | 0% | 0% | 0% | 0% | 0% | 14% | 0.0 |
+| 1980s | 10 | 14 | 57% | 0% | 0% | 0% | 0% | 0% | 3% | 0.0 |
+| 1990s | 10 | 39 | 28% | 0% | 31% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 596 | 98% | 0% | 39% | 0% | 0% | 0% | 35% | 0.0 |
 | 2010s | 11 | 2078 | 99% | 0% | 99% | 0% | 0% | 0% | 2% | 0.0 |
 | 2020s | 6 | 1660 | 100% | 0% | 32% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -344,10 +344,12 @@ Registradas em `coleta/cod-1/explicacoes.py`; cada uma também aparece no relat�
 - **2020/21 · zaire2021:455:** tabela de 30/06/2021, antes de o CAS anular os três resultados dados contra o AS Vita Club (8/10/2021)
 - **2020/21 · zaire2021:507:** tabela publicada pela LINAFOOT em junho de 2022, que a RSSSF aponta como errada
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 2)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 4)
 
 - **2013:** O TC Elima perdeu no tribunal os 13 jogos ("had all 13 matches awarded 0-3 losses against them"); um deles foi derrota dada aos dois (TP Molunge x TC Elima). As linhas do OC Muungano e do DC Virunga não fecham com os jogos contra o Elima (a página não diz o motivo).
 - **2020/21:** O CAS anulou em 8/10/2021 os três resultados dados contra o AS Vita Club (3-0 para os adversários): vale o placar de campo, e a classificação é a tabela final depois da decisão (o Vita campeão, invicto).
+- **1987:** A Wikipédia dá o TP Mazembe campeão; a RSSSF traz a final, DC Motema Pembe 1-0 e 4-0 TP Mazembe. Fica a RSSSF.
+- **1994:** A Wikipédia dá o DC Motema Pembe campeão; a RSSSF traz a final, AS Vita Club 1-2 e 4-2 SM Sanga Balende. Fica a RSSSF.
 
 ### Identidade dos clubes
 
@@ -391,6 +393,16 @@ ano_inicio da temporada.
 - Autores dos gols em poucos jogos; artilheiros e cartões, nenhum. O ogol só tem jogos de 2017/18 em diante.
 - Identidade a conferir: TP Mazembe = TP Englebert; DC Motema Pembe = CS Imana; AS Dragons = AS Bilima; US Tshinkunku = Union Saint-Gilloise; Tshipepele = FC Renaissance de Kananga; FC Tshisekedi Kasalu = FC Tshikas; o FC e o OC Renaissance du Congo separados.
 
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/cod-1.md`):
+
+- COD1-001 (media) B/F grupos da 1ª fase ('DE') — 2015/16; 2016/17; 2017/18: RSSSF zaire2016: 'zone de développement Est | zone de développement Ouest | zone de développement Centre-Sud', cada uma com a sua tabela (8, 10 e 10 clubes) | SUGESTÃO: grupo = nome da zona ('Est', 'Ouest', 'Centre-Sud')
+- COD1-002 (media) B/F fase 'Final' que é a eliminatória regional — 1998: RSSSF zaire98: 'Final Regional Qualification Tournament' (poules de Kinshasa, Bas-Congo, Lubumbashi...), antes do 'Quarterfinal Stage' | SUGESTÃO: fase 'Eliminatórias' (ordem 1), antes da 'Fase final'; fonte: https://www
+- COD1-003 (media) B/C estrutura e datas — 2005/06: RSSSF zaire06: 'Group A (Kinshasa)', 'Group B (stade de la Kenya, Lubumbashi)', 'Group C (...)', 'Group 4 (...)', 'LINAFOOT Final Tournament 2006' (rodadas 1 a 10, de 30/04 a 16/09/2006); '[Mar 26, Lukala]' e '[Apr 5, Ki
+- COD1-004 (media) B fases juntadas — 2010: RSSSF zaire2010: índice 'Qualifying Phase | Second Group Phase | Final Phase' | SUGESTÃO: 'Eliminatórias' (qualifying), 'Segunda fase' (grupos A e B) e 'Fase final'; fonte: https://www.rsssf.org/tablesz/zaire2010.html ; 
+- COD1-005 (media) C datas (ano errado; cabeçalho com texto) — 1972/73; 1984; 2001; 2004; 2006/07; 2007/08; 2008/09: RSSSF zaire07, zaire08, zaire72, zaire84, zaire01, zaire04 e zaire09 (cabeçalhos citados) | SUGESTÃO: datas do cabeçalho; setembro na metade de fim da temporada (2007, 2008); fonte: https://www.rsssf.org/tablesz/zaire09.
+- COD1-007 (baixa) A vice (cidade do clube) — 1971: Wikipédia fr (Coupe du Congo, palmarès): '1971 AS Vita Club 2-2 / 2-0 FC Renaissance (Kisangani)' | SUGESTÃO: procurar uma terceira fonte antes de mexer; se for o de Kisangani, é outro clube; fonte: https://fr.wikipedia.
+- COD1-009 (baixa) D artilheiros — 2000-2014/15: A RSSSF tem 'Topscorer' em 9 páginas (zaire00 a zaire09); a Wikipédia fr tem a lista de artilheiros de 2000 a 2014/15 (ex.: 2005 Tresor Mputu 22; 2012 Mbwana Samatta 23) | SUGESTÃO: preencher artilheiros.csv; fonte: http
+
 ## 10. Arquivos e comandos
 
 Código em `coleta/cod-1/`:
@@ -409,7 +421,7 @@ Código em `coleta/cod-1/`:
 | `ler_rsssf.py` | Lê os jogos de cada edição: trechos das páginas da RSSSF (data/coleta/cod-1/rsssf/) com o leitor comum (rsssf_africa), |
 | `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
-| `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/cod-1/wikipedia/en_<temporada>.txt). A lista de campeões e a de artilheiros ficam vazias: o artigo da |
+| `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/cod-1/wikipedia/en_<temporada>.txt). A lista de campeões vem do artigo da liga (2ª fonte do campeão); a de artilheiros fica vazia. |
 
 - Fontes baixadas: `data/coleta/cod-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-cod-1/`.
 - Pacote: `data/coleta/cod-1/pacote/`; relatório: `docs/coleta/cod-1.md`.

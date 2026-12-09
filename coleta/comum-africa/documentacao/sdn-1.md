@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 4497 (4490 com placar); **gols:** 10162; **gols com autor:** 21 (0%); **cartões:** 0.
 - **Clubes:** 53; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 61 edições; **tabelas publicadas guardadas para conferência:** 461 linhas.
-- **No banco:** sim; **último commit do pacote:** c5fe5c56.
+- **No banco:** ainda não; **último commit do pacote:** c5fe5c56.
 - **Observação da competição:** Campeonato nacional do Sudão de 1962 a 2026, como a lista de campeões da RSSSF: o playoff entre os campeões provinciais (o "Shield") até o início dos anos 1990 e a liga nacional depois. Dois campeonatos em 1974; 2022/23 abandonado, sem campeão; sem a "Super league" de 2024 (não oficial). Pontos 3-1-0 em todas as tabelas (desde 1994).
 
 ## 2. Edições, fontes e regras
@@ -343,6 +343,15 @@ ano_inicio da temporada.
 - Autores dos gols só em 21 gols de 2009; artilheiros e cartões, nenhum. O ogol só tem jogos de 2008 a 2010, 2017 e 2018 em diante.
 - Identidade a conferir: Hay Al-Arab "(Omdurman)" nas tabelas de 2008 a 2011 (tratado como o de Port Sudan); Al-Nil de Hasahisa = Al-Nil de Wad Medani; Al-Khartoum = Khartoum-3; "Ahli" sozinho em 2006 = Al-Ahli de Atbara.
 
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/sdn-1.md`):
+
+- SDN1-001 (alta) A campeão 2026 (CAS) — 2026: O comitê de recursos da federação anulou em 09-10/11/2026 a decisão de julho que dava o jogo (2-0) e o título ao Al-Merreikh; o Al-Merreikh anunciou recurso ao CAS (Africa Soccer, 11/11/2026). A RSSSF parou em julho (Al-
+- SDN1-002 (media) A vice faltando — 1965: RSSSF soedchamp: '1965 Al-Hilal (Omdurman) | Al-Shati (Atbara)' | SUGESTÃO: vice 'Al-Shati de Atbara' (clube novo, Atbara); fonte: https://www.rsssf.org/tabless/soedchamp.html ; mexer em: coleta/sdn-1/clubes_sdn.py (CLUB
+- SDN1-003 (alta) A campeões dos anos 1960-1970 e 1988 — 1962; 1964-1975; 1977; 1978; 1988: As Wikipédias en, fr e ar divergem da RSSSF e entre si: fr = Al-Hilal 1965, 1966, 1969, 1973; Mourada 1967 e 1988; Burri 1968; 1971, 1975, 1976 e 1978-1980 anulados; ar = Al-Hilal 1965, 1967, 1970; 1966 e 1975-1977 sem c
+- SDN1-004 (media) C datas (ano errado; cabeçalho com texto) — 2000; 2020/21; 2025: RSSSF soed00 e soed2021 (rodadas em ordem; os jogos são do ano seguinte) e soed2025 | SUGESTÃO: jan-fev de 2000 -> 2001; set/2020 -> set/2021; 2025-07-13; fonte: https://www.rsssf.org/tabless/soed2021.html ; mexer em: o 
+- SDN1-005 (media) C placar em dúvida — 2009: Wikipédia en (2009 Sudan Premier League, matriz) dá 1-0 e 3-0; o ogol também dá 1-0 no primeiro (relatório da coleta). A tabela da RSSSF fecha com os placares do pacote; os outros 115 dos 117 jogos da matriz batem | SUGE
+- SDN1-006 (baixa) F nome da edição — 1962-1998: O Sudão usa árabe e inglês; a RSSSF fala em 'Shield' | SUGESTÃO: 'Sudan Championship (Shield)' ou 'Campeonato Sudanês (Shield)'; fonte: https://www.rsssf.org/tabless/soedchamp.html ; mexer em: coleta/sdn-1/edicoes.py (no
+
 ## 10. Arquivos e comandos
 
 Código em `coleta/sdn-1/`:
@@ -361,7 +370,7 @@ Código em `coleta/sdn-1/`:
 | `ler_rsssf.py` | Lê os jogos de cada edição: trechos das páginas da RSSSF (data/coleta/sdn-1/rsssf/) com o leitor comum (rsssf_africa), |
 | `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
-| `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/sdn-1/wikipedia/en_<temporada>.txt). A lista de campeões e a de artilheiros ficam vazias: o artigo da |
+| `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/sdn-1/wikipedia/en_<temporada>.txt). A lista de campeões vem do artigo da liga (2ª fonte do campeão); a de artilheiros fica vazia. |
 
 - Fontes baixadas: `data/coleta/sdn-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-sdn-1/`.
 - Pacote: `data/coleta/sdn-1/pacote/`; relatório: `docs/coleta/sdn-1.md`.

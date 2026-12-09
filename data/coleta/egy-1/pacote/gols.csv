@@ -184,7 +184,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-00-0066,Al-Ahly,Sayyed Abdulhafiz,6,,normal,RSSSF
 1999-00-0066,Al-Ahly,Mohamed Farouq,21,,normal,RSSSF
 1999-00-0066,Al-Ahly,Mohamed Goudah,37,,normal,RSSSF
-1999-00-0066,Suez,Ahmed Abdulzaher 90',,,contra,RSSSF
+1999-00-0066,Suez,Ahmed Abdulzaher,90,,contra,RSSSF
 1999-00-0068,El-Mansoura,Walid Abdullatif,52,,normal,RSSSF
 1999-00-0068,El-Mansoura,Walid Abdullatif,57,,normal,RSSSF
 1999-00-0068,El-Mansoura,one scorer missing,,,normal,RSSSF
@@ -467,9 +467,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-01-0039,Al-Ahly,Ali Maher,26,,normal,RSSSF
 2000-01-0039,Al-Ahly,Ibrahim Saeed,61,,normal,RSSSF
 2000-01-0039,Goldy,Abou Al-Aynain Shahata,20,,normal,RSSSF
-2000-01-0040,Zamalek,Tareq Al-Saeed 75 Oct 29?,,,normal,RSSSF
+2000-01-0040,Zamalek,Tareq Al-Saeed,75,,normal,RSSSF
 2000-01-0041,Ismaily,Mamadou Keita,33,,normal,RSSSF
-2000-01-0041,Ismaily,John Ottaka 92 Oct 30?,,,normal,RSSSF
+2000-01-0041,Ismaily,John Ottaka,92,,normal,RSSSF
 2000-01-0042,Al-Mokawloon Al-Arab,Ahmed Fekri Al-Saghir,17,,normal,RSSSF
 2000-01-0042,Al-Mokawloon Al-Arab,Saeed Saad,45,,normal,RSSSF
 2000-01-0042,Al-Mokawloon Al-Arab,Ali Ashour,72,,normal,RSSSF
@@ -579,7 +579,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-01-0097,Zamalek,Tareq Al-Saeed,81,,normal,RSSSF
 2000-01-0098,Al-Mokawloon Al-Arab,Mohamed Adel,11,,normal,RSSSF
 2000-01-0098,Al-Mokawloon Al-Arab,Ahmed Radwan,58,,contra,RSSSF
-2000-01-0098,El-Qanah,Cherno Mansaray (81,,,normal,RSSSF
+2000-01-0098,El-Qanah,Cherno Mansaray,81,,normal,RSSSF
 2000-01-0099,Tersana,Emmanuel Ijik,76,,normal,RSSSF
 2000-01-0099,Zamalek,Ibrahim Hassan,18,,normal,RSSSF
 2000-01-0099,Zamalek,Oussama Nabih,56,,normal,RSSSF
@@ -857,7 +857,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0038,Al-Ittihad de Alexandria,Ayman Khalil,2,,penalti,RSSSF
 2001-02-0039,Goldy,Amrou Al-Dali,5,,normal,RSSSF
 2001-02-0039,Goldy,Amrou Al-Dali,61,,normal,RSSSF
-2001-02-0039,Ghazl El-Suez,Islam Fathi 54'pen,,,normal,RSSSF
+2001-02-0039,Ghazl El-Suez,Islam Fathi,54,,penalti,RSSSF
 2001-02-0040,Baladiyat El-Mahalla,Peter Soul,5,,normal,RSSSF
 2001-02-0040,Baladiyat El-Mahalla,Akram Abdulmajid,45,,normal,RSSSF
 2001-02-0040,El-Qanah,Ahmed Al-Agouz,25,,normal,RSSSF
@@ -920,7 +920,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0067,Zamalek,Walid Salah Abdullatif,89,,normal,RSSSF
 2001-02-0067,El-Qanah,Hassan Moussa,15,,normal,RSSSF
 2001-02-0068,Goldy,Hani Younes,64,,normal,RSSSF
-2001-02-0068,Baladiyat El-Mahalla,Mohamed Gamal 13 Dec 10?,,,normal,RSSSF
+2001-02-0068,Baladiyat El-Mahalla,Mohamed Gamal,13,,normal,RSSSF
 2001-02-0069,El-Mansoura,Yasser Farouq,31,,normal,RSSSF
 2001-02-0069,Al-Mokawloon Al-Arab,Mohamed Abdulaziz,66,,normal,RSSSF
 2001-02-0070,Ismaily,Amro Fahim,4,,normal,RSSSF
@@ -1127,7 +1127,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0155,Ismaily,Amrou Fahim,42,,normal,RSSSF
 2001-02-0155,Ismaily,Islam Al-Shater,63,,penalti,RSSSF
 2001-02-0155,Ismaily,Atiyya Saber,90,,penalti,RSSSF
-2001-02-0156,El-Qanah,Mohamed Abdulrahman 8pen],,,normal,RSSSF
+2001-02-0156,El-Qanah,Mohamed Abdulrahman,8,,penalti,RSSSF
 2001-02-0157,Al-Ittihad de Alexandria,Mohamed Ibrahim,61,,normal,RSSSF
 2001-02-0159,Baladiyat El-Mahalla,Akram Abdulmajid,54,,normal,RSSSF
 2001-02-0159,Goldy,Amrou Abdou,90,,normal,RSSSF
@@ -1326,7 +1326,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0013,ENPPI,Mohamed Thabet Saroukh,69,,normal,RSSSF
 2003-04-0013,Ismaily,Mohamed Muhsin Abou-Greyshah,61,,normal,RSSSF
 2003-04-0014,Al-Ahly,Ahmed Belal,,,normal,RSSSF
-2003-04-0014,Al-Ahly,"Wael Reyadh ""Shitos""",,,normal,RSSSF
+2003-04-0014,Al-Ahly,"Wael Reyadh ""Shitos",,,normal,RSSSF
 2003-04-0014,Baladiyat El-Mahalla,Akram Abdel Maguid,,,normal,RSSSF
 2003-04-0015,Tersana,Haytham Farouq,84,,penalti,RSSSF
 2003-04-0015,Ghazl El-Mahalla,Muhsin Hindawi,55,,normal,RSSSF
@@ -1447,7 +1447,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0061,Ghazl El-Mahalla,Hossam El-Sherbini,,,normal,RSSSF
 2003-04-0062,Al-Ittihad de Alexandria,Mohamed Sharaf,,,normal,RSSSF
 2003-04-0062,Al-Ittihad de Alexandria,Cherno Mensaria,,,normal,RSSSF
-2003-04-0062,El-Qanah,"Mohamed Morgan ""Samara""",,,normal,RSSSF
+2003-04-0062,El-Qanah,"Mohamed Morgan ""Samara",,,normal,RSSSF
 2003-04-0063,Zamalek,Gamal Hamza,,,normal,RSSSF
 2003-04-0064,Ghazl El-Mahalla,Abdel Latif El-Doumany,,,normal,RSSSF
 2003-04-0065,Al-Ahly,Mohamed Fadl,,,normal,RSSSF
@@ -1469,7 +1469,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0074,Al-Ahly,Ahmed Aboumessalem,,,normal,RSSSF
 2003-04-0075,Baladiyat El-Mahalla,Ahmed Farghali,,,normal,RSSSF
 2003-04-0075,Baladiyat El-Mahalla,Moustafa Marei,,,normal,RSSSF
-2003-04-0075,El-Koroum,"Mohamed Abdel Rahman ""Henkesh""",,,normal,RSSSF
+2003-04-0075,El-Koroum,"Mohamed Abdel Rahman ""Henkesh",,,normal,RSSSF
 2003-04-0076,Ismaily,Youssef Gamal,,,normal,RSSSF
 2003-04-0076,Ismaily,Omar Gamal,,,normal,RSSSF
 2003-04-0076,Aswan,Ahmed Eid Abdel Malek,,,normal,RSSSF
@@ -1497,7 +1497,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0086,ENPPI,Foad Salama,,,normal,RSSSF
 2003-04-0086,ENPPI,Adel Fathi,,,normal,RSSSF
 2003-04-0086,El-Koroum,Ekrami Yousry,,,normal,RSSSF
-2003-04-0086,El-Koroum,"Mohamed Abdel Rahman ""Henkesh""",,,normal,RSSSF
+2003-04-0086,El-Koroum,"Mohamed Abdel Rahman ""Henkesh",,,normal,RSSSF
 2003-04-0087,Al-Ittihad de Alexandria,Cherno Mensaria,,,normal,RSSSF
 2003-04-0088,Al-Masry,Moustafa Gaafar,,,normal,RSSSF
 2003-04-0089,Baladiyat El-Mahalla,Ahmed Farghali,,,normal,RSSSF
@@ -1511,7 +1511,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0093,Al-Masry,Alaa Ibrahim,,,normal,RSSSF
 2003-04-0093,Al-Masry,Walid Aboul Ela,,,normal,RSSSF
 2003-04-0094,ENPPI,Hani Abdullah,,,normal,RSSSF
-2003-04-0095,Al-Ittihad de Alexandria,"Samir Ibrahim ""Kamouna""",,,normal,RSSSF
+2003-04-0095,Al-Ittihad de Alexandria,"Samir Ibrahim ""Kamouna",,,normal,RSSSF
 2003-04-0096,Baladiyat El-Mahalla,Yasser Ali,,,normal,RSSSF
 2003-04-0097,Haras El-Hodoud,Hesham Hanafi,,,normal,RSSSF
 2003-04-0097,Haras El-Hodoud,Ahmed Ayoub,,,normal,RSSSF
@@ -1580,7 +1580,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0128,Baladiyat El-Mahalla,Mohamed Gamal,,,normal,RSSSF
 2003-04-0128,Baladiyat El-Mahalla,Tamer Abdel Hakim,,,normal,RSSSF
 2003-04-0128,Haras El-Hodoud,Mohamed Farouk,,,normal,RSSSF
-2003-04-0129,El-Koroum,"Mohamed Abdel Rahman ""Henkesh""",,,normal,RSSSF
+2003-04-0129,El-Koroum,"Mohamed Abdel Rahman ""Henkesh",,,normal,RSSSF
 2003-04-0129,El-Mansoura,Sameh Eidaros,,,normal,RSSSF
 2003-04-0129,El-Mansoura,Hassan Badr,,,normal,RSSSF
 2003-04-0130,Ismaily,Mohamed Mohsen Abougreisha,,,normal,RSSSF
@@ -1618,7 +1618,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0142,ENPPI,Hani Abdullah,,,normal,RSSSF
 2003-04-0142,ENPPI,Mohamed Abdel Wahab,,,normal,RSSSF
 2003-04-0142,Haras El-Hodoud,Abdel Hamid Bassiouny,,,normal,RSSSF
-2003-04-0143,El-Koroum,"Mohamed Abdel Rahman ""Henkesh""",,,normal,RSSSF
+2003-04-0143,El-Koroum,"Mohamed Abdel Rahman ""Henkesh",,,normal,RSSSF
 2003-04-0143,El-Koroum,Ahmed Abdel Zaher,,,normal,RSSSF
 2003-04-0144,Al-Masry,Ahmed Hafez,,,normal,RSSSF
 2003-04-0144,Al-Ittihad de Alexandria,Mohamed Fadl,,,penalti,RSSSF
@@ -1629,19 +1629,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0146,Ismaily,Mohamed Mohsen Abougreisha,,,normal,RSSSF
 2003-04-0146,Ismaily,Mohamed Hommos,,,normal,RSSSF
 2003-04-0146,El-Mansoura,Ibrahim El-Arabi,,,normal,RSSSF
-2003-04-0146,El-Mansoura,"""Ahmed Said""",,,contra,RSSSF
+2003-04-0146,El-Mansoura,Ahmed Said,,,contra,RSSSF
 2003-04-0147,Zamalek,Abdel Halim Ali,17,,normal,RSSSF
 2003-04-0147,Zamalek,Abdel Halim Ali,27,,normal,RSSSF
 2003-04-0147,Zamalek,Hossam Hassan,30,,penalti,RSSSF
 2003-04-0149,El-Koroum,Ahmed Abdel Zaher,,,normal,RSSSF
 2003-04-0149,El-Koroum,Said Melode,,,normal,RSSSF
-2003-04-0149,El-Koroum,"Mohamed Abdel Fattah ""Henkesh""",,,normal,RSSSF
+2003-04-0149,El-Koroum,"Mohamed Abdel Fattah ""Henkesh",,,normal,RSSSF
 2003-04-0149,Aswan,Osama Ragab,,,normal,RSSSF
 2003-04-0149,Aswan,Harbi Tawfik,,,normal,RSSSF
 2003-04-0149,Aswan,Ahmed Eid Abdel Malek,,,normal,RSSSF
 2003-04-0150,Haras El-Hodoud,Samir El-Mahdi,,,normal,RSSSF
 2003-04-0150,Haras El-Hodoud,Samuel Tyra,,,normal,RSSSF
-2003-04-0150,Al-Masry,"Salah Amin ""Maradona""",,,normal,RSSSF
+2003-04-0150,Al-Masry,"Salah Amin ""Maradona",,,normal,RSSSF
 2003-04-0150,Al-Masry,Alaa Ibrahim,,,normal,RSSSF
 2003-04-0151,Al-Ittihad de Alexandria,Mohamed Fadl,,,normal,RSSSF
 2003-04-0153,Tersana,Ahmed Zaghloul,,,normal,RSSSF
@@ -1657,7 +1657,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0156,Zamalek,Wael El-Quabbani,,,normal,RSSSF
 2003-04-0157,Al-Ahly,Mohamed Aboutraika,,,normal,RSSSF
 2003-04-0157,Al-Ahly,Mohamed Aboutraika,,,normal,RSSSF
-2003-04-0157,Al-Ahly,"Mohamed Abd Rabbou ""Felix""",,,normal,RSSSF
+2003-04-0157,Al-Ahly,"Mohamed Abd Rabbou ""Felix",,,normal,RSSSF
 2003-04-0158,Baladiyat El-Mahalla,Tamer Abdel Hakim,,,normal,RSSSF
 2003-04-0158,Tersana,Hossam Mabrouk,,,normal,RSSSF
 2003-04-0159,Ismaily,Mohamed Hommos,,,normal,RSSSF
@@ -1674,8 +1674,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0165,Tersana,Hani Hassan,,,normal,RSSSF
 2003-04-0165,Al-Ahly,Mohamed Aboutraika,,,normal,RSSSF
 2003-04-0165,Al-Ahly,Mohamed Aboutraika,,,normal,RSSSF
-2003-04-0165,Al-Ahly,"Wael Reyadh ""Sheetos""",,,normal,RSSSF
-2003-04-0165,Al-Ahly,"Wael Reyadh ""Sheetos""",,,normal,RSSSF
+2003-04-0165,Al-Ahly,"Wael Reyadh ""Sheetos",,,normal,RSSSF
+2003-04-0165,Al-Ahly,"Wael Reyadh ""Sheetos",,,normal,RSSSF
 2003-04-0166,El-Koroum,Said Molode,,,normal,RSSSF
 2003-04-0166,El-Koroum,Ahmed Abdel Zaher,,,normal,RSSSF
 2003-04-0166,Baladiyat El-Mahalla,Ahyme Farghali,,,normal,RSSSF
@@ -1734,7 +1734,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0001,Zamalek,Abdel Halim Ali,80,,normal,RSSSF
 2004-05-0001,Ghazl El-Mahalla,Ikrami Abdel Aziz,45,2,normal,RSSSF
 2004-05-0002,Al-Ahly,Emad Motaeb,11,,contra,RSSSF
-2004-05-0002,Al-Ahly,"""Mohamed Islam""",13,,normal,RSSSF
+2004-05-0002,Al-Ahly,Mohamed Islam,13,,normal,RSSSF
 2004-05-0002,Al-Ahly,Osama Hosni,32,,normal,RSSSF
 2004-05-0004,Baladiyat El-Mahalla,Alaa Khalifa,25,,normal,RSSSF
 2004-05-0004,Baladiyat El-Mahalla,Farag Shalabi,77,,normal,RSSSF
@@ -1788,7 +1788,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0024,Ghazl El-Mahalla,Ashraf Sheeha,72,,normal,RSSSF
 2004-05-0025,Ismaily,Ahmed Fathi,9,,normal,RSSSF
 2004-05-0025,Ismaily,Hosni Abd Rabbou,21,,normal,RSSSF
-2004-05-0025,Al-Masry,"""Richard Justin""",76,,contra,RSSSF
+2004-05-0025,Al-Masry,Richard Justin,76,,contra,RSSSF
 2004-05-0026,Haras El-Hodoud,Abdel Hamid Bassiouny,12,,normal,RSSSF
 2004-05-0026,Haras El-Hodoud,Hesham Hanafi,26,,normal,RSSSF
 2004-05-0026,Haras El-Hodoud,Hesham Hanafi,45,,normal,RSSSF
@@ -1881,7 +1881,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0062,El-Gaish,Gomaa Mashhour,55,,penalti,RSSSF
 2004-05-0062,El-Gaish,Abdel Nasser Mohamed,83,,normal,RSSSF
 2004-05-0062,Ismaily,Hosni Abd Rabbou,43,,normal,RSSSF
-2004-05-0063,ENPPI,"Mohamed Thabet ""Saroukh""",3,,normal,RSSSF
+2004-05-0063,ENPPI,"Mohamed Thabet ""Saroukh",3,,normal,RSSSF
 2004-05-0063,Al-Ahly,Emad El-Nahhas,10,,normal,RSSSF
 2004-05-0063,Al-Ahly,Osama Hosni,83,,penalti,RSSSF
 2004-05-0064,ENPPI,Hani Abdullah,29,,normal,RSSSF
@@ -1897,7 +1897,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0069,Ismaily,Solimano Igipi,62,,normal,RSSSF
 2004-05-0069,Ismaily,Mohamed Mohsen Abougreisha,83,,normal,RSSSF
 2004-05-0069,Haras El-Hodoud,Abdel Hamid Bassiouny,51,,normal,RSSSF
-2004-05-0069,Haras El-Hodoud,Ateya Saber 90+pen,,,normal,RSSSF
+2004-05-0069,Haras El-Hodoud,Ateya Saber,90,,penalti,RSSSF
 2004-05-0070,Al-Ahly,Mohamed Barakat,83,,normal,RSSSF
 2004-05-0071,Haras El-Hodoud,Ahmed Eid Abdel Malek,46,,normal,RSSSF
 2004-05-0071,Al-Ahly,Mohamed Shawki,6,,normal,RSSSF
@@ -1973,7 +1973,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0103,Al-Masry,Salue Koblah,8,,normal,RSSSF
 2004-05-0103,Al-Masry,Hossam Hassan,44,,normal,RSSSF
 2004-05-0103,Al-Masry,Hossam Hassan,81,,penalti,RSSSF
-2004-05-0103,Al-Masry,"Samir Ibrahim ""Kamouna""",75,,normal,RSSSF
+2004-05-0103,Al-Masry,"Samir Ibrahim ""Kamouna",75,,normal,RSSSF
 2004-05-0104,Baladiyat El-Mahalla,Ahmed Farghali,41,,normal,RSSSF
 2004-05-0104,ENPPI,Magdi Abdel Aaty,75,,normal,RSSSF
 2004-05-0105,Assiut Cement,Reda Ragab,72,,normal,RSSSF
@@ -1999,7 +1999,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0115,Suez Cement,Mohamed Sallam,77,,normal,RSSSF
 2004-05-0116,Assiut Cement,Walid El-Sayed,67,,normal,RSSSF
 2004-05-0116,Assiut Cement,Mohamed Mahmoud,85,,normal,RSSSF
-2004-05-0116,ENPPI,"Ahmed Salah ""Hamada Shannah""",43,,normal,RSSSF
+2004-05-0116,ENPPI,"Ahmed Salah ""Hamada Shannah",43,,normal,RSSSF
 2004-05-0116,ENPPI,Hani Abdullah,59,,normal,RSSSF
 2004-05-0117,Tersana,Hani Hassan,40,,normal,RSSSF
 2004-05-0119,Zamalek,Gamal Hamza,23,,normal,RSSSF
@@ -2030,16 +2030,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0130,Assiut Cement,Emad Osman,68,,normal,RSSSF
 2004-05-0130,Haras El-Hodoud,Abdel Hamid Bassiouny,25,,normal,RSSSF
 2004-05-0130,Haras El-Hodoud,Ahmed Abdel Ghani,66,,penalti,RSSSF
-2004-05-0131,ENPPI,"Mohamed Thabet ""Saroukh""",54,,normal,RSSSF
+2004-05-0131,ENPPI,"Mohamed Thabet ""Saroukh",54,,normal,RSSSF
 2004-05-0131,ENPPI,Hani Abdullah,71,,normal,RSSSF
-2004-05-0131,ENPPI,"Ahmed Salah ""Hamada Shannah""",76,,normal,RSSSF
+2004-05-0131,ENPPI,"Ahmed Salah ""Hamada Shannah",76,,normal,RSSSF
 2004-05-0133,Zamalek,Medhat Abdel Hady,31,,normal,RSSSF
 2004-05-0134,Ghazl El-Mahalla,Hossam Abdel Al,19,,normal,RSSSF
 2004-05-0134,Ghazl El-Mahalla,Mahmoud Sobhi,55,,normal,RSSSF
 2004-05-0134,Ghazl El-Mahalla,Reda Metwali,82,,normal,RSSSF
 2004-05-0134,El-Gaish,Abdel Naser Mohamed,64,,normal,RSSSF
 2004-05-0135,Ismaily,Mohamed Mohsen Abougreisha,68,,normal,RSSSF
-2004-05-0135,Ismaily,"Mohamed Soliman ""Hommos""",90,4,normal,RSSSF
+2004-05-0135,Ismaily,"Mohamed Soliman ""Hommos",90,4,normal,RSSSF
 2004-05-0136,Suez Cement,Hamada El-Sayed,50,,normal,RSSSF
 2004-05-0136,Suez Cement,Amr Serri,83,,normal,RSSSF
 2004-05-0137,Al-Masry,Salah Maradona,40,,normal,RSSSF
@@ -2064,7 +2064,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0143,El-Gaish,Mohamed Eid,43,,normal,RSSSF
 2004-05-0143,Haras El-Hodoud,Abdel Salam Nagah,18,,normal,RSSSF
 2004-05-0143,Haras El-Hodoud,Samuel Tyra,34,,normal,RSSSF
-2004-05-0144,ENPPI,"Ahmed Salah ""Hamada Shannah""",72,,normal,RSSSF
+2004-05-0144,ENPPI,"Ahmed Salah ""Hamada Shannah",72,,normal,RSSSF
 2004-05-0145,Assiut Cement,Hassan Awwad,81,,normal,RSSSF
 2004-05-0145,Al-Ahly,Emad Moteab,24,,normal,RSSSF
 2004-05-0145,Al-Ahly,Khaled Bebo,63,,normal,RSSSF
@@ -2135,7 +2135,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0175,Al-Masry,Hossam Hassan,70,,normal,RSSSF
 2004-05-0176,Al-Ahly,Emad El-Nahhas,45,,normal,RSSSF
 2004-05-0176,Al-Ahly,Osama Hosni,46,,normal,RSSSF
-2004-05-0176,Ghazl El-Mahalla,"""Wael Gomaa""",45,2,contra,RSSSF
+2004-05-0176,Ghazl El-Mahalla,Wael Gomaa,45,2,contra,RSSSF
 2004-05-0178,Tersana,Mohamed Ateya,89,,normal,RSSSF
 2004-05-0178,Haras El-Hodoud,Ahmed Abdel Ghani,32,,normal,RSSSF
 2004-05-0178,Haras El-Hodoud,Abdel Hamid Bassiouny,90,7,normal,RSSSF
@@ -2232,8 +2232,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0040,Haras El-Hodoud,Amr El-Dali,15,,normal,RSSSF
 2005-06-0040,Haras El-Hodoud,Hesham Hanafi,68,,normal,RSSSF
 2005-06-0042,Zamalek,Moustafa Gaafar,6,,normal,RSSSF
-2005-06-0042,Zamalek,"El-Motaz Bellah Mohamed ""Eano""",27,,normal,RSSSF
-2005-06-0042,Ismaily,"Mohamed Abd Rabbou ""Felix""",22,,normal,RSSSF
+2005-06-0042,Zamalek,"El-Motaz Bellah Mohamed ""Eano",27,,normal,RSSSF
+2005-06-0042,Ismaily,"Mohamed Abd Rabbou ""Felix",22,,normal,RSSSF
 2005-06-0043,Zamalek,Ibrahim Said,67,,normal,RSSSF
 2005-06-0043,Zamalek,Moustafa Gaafar,79,,normal,RSSSF
 2005-06-0043,Zamalek,Edson Rolando Silva Sousa,90,3,normal,RSSSF
@@ -2300,8 +2300,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0068,Ghazl El-Mahalla,Reda Metwali,75,,penalti,RSSSF
 2005-06-0069,Al-Mokawloon Al-Arab,Mohamed Ouda,90,,normal,RSSSF
 2005-06-0069,Al-Ahly,Mohamed Aboutraika,1,,normal,RSSSF
-2005-06-0069,Al-Ahly,51Pen,,,normal,RSSSF
-2005-06-0069,Al-Ahly,51Pen,56,,normal,RSSSF
+2005-06-0069,Al-Ahly,Mohamed Aboutraika,51,,penalti,RSSSF
+2005-06-0069,Al-Ahly,Mohamed Aboutraika,56,,normal,RSSSF
 2005-06-0070,Ismaily,El-Moatasem Salem,5,,normal,RSSSF
 2005-06-0070,Ismaily,El-Moatasem Salem,64,,normal,RSSSF
 2005-06-0070,Ismaily,Omar Gamal,38,,normal,RSSSF
@@ -2392,7 +2392,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0107,Assiut Cement,Gamal Abdel Elah,87,,normal,RSSSF
 2005-06-0108,Al-Masry,Hossam Hassan,73,,penalti,RSSSF
 2005-06-0108,Al-Masry,Mohamed Zikry,86,,normal,RSSSF
-2005-06-0109,Zamalek,"El-Motaz Bellah Mohamed ""Eano""",60,,normal,RSSSF
+2005-06-0109,Zamalek,"El-Motaz Bellah Mohamed ""Eano",60,,normal,RSSSF
 2005-06-0111,ENPPI,Osama Hassan,52,,normal,RSSSF
 2005-06-0111,ENPPI,Abdel Hamid Hassan,64,,normal,RSSSF
 2005-06-0111,ENPPI,Hani Abdullah,67,,normal,RSSSF
@@ -2413,7 +2413,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0118,Al-Ahly,Mohamed Abdel Wahab,32,,normal,RSSSF
 2005-06-0119,Ismaily,Youssef Gamal,89,,normal,RSSSF
 2005-06-0119,Ismaily,Youssef Gamal,90,2,normal,RSSSF
-2005-06-0120,Zamalek,"El-Motaz Bellah Mohamed ""Eano""",36,,normal,RSSSF
+2005-06-0120,Zamalek,"El-Motaz Bellah Mohamed ""Eano",36,,normal,RSSSF
 2005-06-0121,Al-Masry,Hossam Hassan,12,,normal,RSSSF
 2005-06-0121,Al-Masry,Salah Maradona,58,,normal,RSSSF
 2005-06-0121,Al-Masry,Salah Maradona,75,,normal,RSSSF
@@ -2678,7 +2678,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0051,Al-Ahly,Emad Moteab,18,,normal,RSSSF
 2006-07-0051,Tersana,Ashraf Sheeha,85,,normal,RSSSF
 2006-07-0052,Al-Ittihad de Alexandria,Hesham Hanafi,10,,normal,RSSSF
-2006-07-0052,Al-Ittihad de Alexandria,"Mohamed Nagui ""Geddo""",73,,normal,RSSSF
+2006-07-0052,Al-Ittihad de Alexandria,"Mohamed Nagui ""Geddo",73,,normal,RSSSF
 2006-07-0052,Al-Ittihad de Alexandria,Mohamed Farouk,32,,normal,RSSSF
 2006-07-0052,Al-Ittihad de Alexandria,Mohamed Farouk,87,,normal,RSSSF
 2006-07-0053,Tanta,Mohamed El-Hady,85,,normal,RSSSF
@@ -2840,7 +2840,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0120,Ismaily,Mohamed Fadl,83,,normal,RSSSF
 2006-07-0121,ENPPI,Abdullah Ragab,61,,normal,RSSSF
 2006-07-0121,Olympic Club,Sherif Omar,77,,normal,RSSSF
-2006-07-0121,Olympic Club,"Mahmoud El-Attar ""Jackson""",88,,normal,RSSSF
+2006-07-0121,Olympic Club,"Mahmoud El-Attar ""Jackson",88,,normal,RSSSF
 2006-07-0122,Al-Masry,Osama Azab,41,,normal,RSSSF
 2006-07-0122,Ismaily,Mohamed Fadl,22,,normal,RSSSF
 2006-07-0124,Petrojet,Alaa Ibrahim,48,,normal,RSSSF
@@ -2848,7 +2848,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0125,Tersana,Medhat Ramadan,45,,normal,RSSSF
 2006-07-0125,Tersana,Ahed Abdel Maguid,71,,normal,RSSSF
 2006-07-0125,Tersana,Hossam Hassan,80,,normal,RSSSF
-2006-07-0126,Al-Ahly,"Ahmed Hassan ""Estakoza""",70,,normal,RSSSF
+2006-07-0126,Al-Ahly,"Ahmed Hassan ""Estakoza",70,,normal,RSSSF
 2006-07-0127,Haras El-Hodoud,hmed Abdel Ghani,19,,normal,RSSSF
 2006-07-0133,Suez Cement,Abdel Salam Nagah,89,,contra,RSSSF
 2006-07-0133,Haras El-Hodoud,Mahmoud Abdel Hamid,15,,normal,RSSSF
@@ -2902,7 +2902,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0156,Al-Ahly,Flavio Amado,81,,normal,RSSSF
 2006-07-0158,Asyut Petroleum,Sami Abouzsaid,71,,normal,RSSSF
 2006-07-0158,Asyut Petroleum,Ahmed Zahran,80,,penalti,RSSSF
-2006-07-0159,ENPPI,"Celcio Halelio Abdul ""Mano""",90,5,penalti,RSSSF
+2006-07-0159,ENPPI,"Celcio Halelio Abdul ""Mano",90,5,penalti,RSSSF
 2006-07-0160,Zamalek,Amr Zaki,90,8,penalti,RSSSF
 2006-07-0163,Haras El-Hodoud,Ahmed Eid Abdel Malek,42,,normal,RSSSF
 2006-07-0164,Suez Cement,Ahmed Omran,25,,normal,RSSSF
@@ -2934,13 +2934,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0182,Al-Ahly,Flavio Amado,82,,normal,RSSSF
 2006-07-0183,Haras El-Hodoud,Amr El-Dali,72,,normal,RSSSF
 2006-07-0183,ENPPI,Ibrahim El-Shayeb,40,,normal,RSSSF
-2006-07-0183,ENPPI,"Celcio Halelio Abdul ""Mano""",80,,normal,RSSSF
-2006-07-0184,Zamalek,"Mahmoud Abdel Razek ""Shikabala""",23,,normal,RSSSF
+2006-07-0183,ENPPI,"Celcio Halelio Abdul ""Mano",80,,normal,RSSSF
+2006-07-0184,Zamalek,"Mahmoud Abdel Razek ""Shikabala",23,,normal,RSSSF
 2006-07-0184,Zamalek,Gamal Hamza,90,,normal,RSSSF
 2006-07-0185,El-Gaish,Anwar Masoud,62,,normal,RSSSF
 2006-07-0185,Suez Cement,Ahmed Shohdi,41,,normal,RSSSF
 2006-07-0187,Tanta,Ramadan Ragab,16,,penalti,RSSSF
-2006-07-0187,Tanta,"Mohamed Abdel Fattah ""Eto""",76,,normal,RSSSF
+2006-07-0187,Tanta,"Mohamed Abdel Fattah ""Eto",76,,normal,RSSSF
 2006-07-0187,Ismaily,Walid Salah Abdel Latif,52,,normal,RSSSF
 2006-07-0188,Zamalek,Moustafa Gaafar,33,,normal,RSSSF
 2006-07-0188,Zamalek,Gamal Hamza,74,,normal,RSSSF
@@ -2948,7 +2948,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0188,Zamalek,Alaa Abdel Ghani,78,,normal,RSSSF
 2006-07-0188,Al-Mokawloon Al-Arab,Popa Mensoah,55,,normal,RSSSF
 2006-07-0188,Al-Mokawloon Al-Arab,Popa Mensoah,80,,normal,RSSSF
-2006-07-0189,Olympic Club,"Ahmed Said ""Bougie""",25,,normal,RSSSF
+2006-07-0189,Olympic Club,"Ahmed Said ""Bougie",25,,normal,RSSSF
 2006-07-0189,Olympic Club,Ibrahim Helali,65,,normal,RSSSF
 2006-07-0189,Asyut Petroleum,Sami Abouzaid,14,,normal,RSSSF
 2006-07-0190,Tersana,Hossam Hassan,57,,normal,RSSSF
@@ -2986,13 +2986,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0207,Zamalek,Alaa Abdel Ghani,35,,normal,RSSSF
 2006-07-0207,Zamalek,Mahmoud Mahmoud,90,1,normal,RSSSF
 2006-07-0207,Zamalek,Abdel Halim Ali,90,4,normal,RSSSF
-2006-07-0207,Suez Cement,Ahmed El-Bakry 23'pen,,,normal,RSSSF
+2006-07-0207,Suez Cement,Ahmed El-Bakry,23,,penalti,RSSSF
 2006-07-0209,Suez Cement,Reda Ragab,33,,normal,RSSSF
 2006-07-0209,Ismaily,Mohamed Hommos,16,,normal,RSSSF
 2006-07-0209,Ismaily,Abdullah El-Shahhat,41,,normal,RSSSF
 2006-07-0209,Ismaily,Mohamed Fadl,87,,normal,RSSSF
-2006-07-0210,Zamalek,"Mahmoud Abdel Razek ""Shikabala""",4,,normal,RSSSF
-2006-07-0210,Zamalek,"Mahmoud Abdel Razek ""Shikabala""",62,,normal,RSSSF
+2006-07-0210,Zamalek,"Mahmoud Abdel Razek ""Shikabala",4,,normal,RSSSF
+2006-07-0210,Zamalek,"Mahmoud Abdel Razek ""Shikabala",62,,normal,RSSSF
 2006-07-0210,Zamalek,Abdel Halim Ali,51,,normal,RSSSF
 2006-07-0211,Al-Mokawloon Al-Arab,Popa Mensoah,70,,normal,RSSSF
 2006-07-0213,Al-Ittihad de Alexandria,Mohamed Nagui Geddo,45,,normal,RSSSF
@@ -3021,7 +3021,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0220,Al-Ahly,Ahmed Seddeek,79,,normal,RSSSF
 2006-07-0221,Zamalek,Hazem Emam,28,,normal,RSSSF
 2006-07-0222,Tanta,Ramadan Ragab,47,,normal,RSSSF
-2006-07-0222,Tanta,"Mohamed Abdel Fattah ""Eto'o""",53,,normal,RSSSF
+2006-07-0222,Tanta,"Mohamed Abdel Fattah ""Eto'o",53,,normal,RSSSF
 2006-07-0222,Tanta,Shaaban Abdel Wahed,90,,normal,RSSSF
 2006-07-0222,Suez Cement,Ahmed El-Bakry,71,,normal,RSSSF
 2006-07-0224,Al-Mokawloon Al-Arab,Ihab El-Masry,78,,normal,RSSSF

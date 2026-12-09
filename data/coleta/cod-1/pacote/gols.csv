@@ -4,7 +4,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1971-0002,AS Vita Club,Gary Ngassebe,,,normal,RSSSF
 1971-0002,AS Vita Club,Jean Kembo uba Kembo,,,normal,RSSSF
 1988-0001,AS Vita Club,Mongwale,62,,penalti,RSSSF
-2002-0003,TP Mazembe,Jun 30?,,,normal,RSSSF
 2003-0019,AS Vita Club,Belingo «Somo trop»,29,,normal,RSSSF
 2003-0019,AS Vita Club,Belingo «Somo trop»,47,,normal,RSSSF
 2003-0019,AS Vita Club,Belingo «Somo trop»,74,,normal,RSSSF
@@ -47,7 +46,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0010,TS Malekesa,Baonga,49,,penalti,RSSSF
 2004-0010,DC Motema Pembe,Mbala Biscotte,24,,normal,RSSSF
 2004-0010,DC Motema Pembe,Mbala Biscotte,37,,normal,RSSSF
-2004-0010,DC Motema Pembe,41 (2 pen,,,normal,RSSSF
+2004-0010,DC Motema Pembe,Mbala Biscotte,41,,penalti,RSSSF
 2004-0011,OC Bukavu Dawa,Nyandwi,23,,normal,RSSSF
 2004-0011,OC Bukavu Dawa,Kasongo,51,,normal,RSSSF
 2004-0011,OC Bukavu Dawa,Mutarambika,90,,normal,RSSSF
@@ -60,7 +59,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0015,AS Vita Club,Blaise Lelo,,,normal,RSSSF
 2004-0017,AS Vita Club,Alain Kaluyitukadioko,16,,normal,RSSSF
 2004-0017,AS Vita Club,Junior Eale,81,,normal,RSSSF
-2004-0019,AS Vita Club,Nsumbu (2nd half,,,normal,RSSSF
+2004-0019,AS Vita Club,Nsumbu,,,normal,RSSSF
 2004-0019,SC Cilu,Lusadisu,25,,normal,RSSSF
 2004-0025,SC Cilu,Lusadisu,8,,normal,RSSSF
 2004-0025,SC Cilu,Zamena,18,,normal,RSSSF
@@ -99,14 +98,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0044,TP Mazembe,Loso,27,,normal,RSSSF
 2004-0044,DC Motema Pembe,Monzwa,23,,normal,RSSSF
 2004-0044,DC Motema Pembe,Monzwa,35,,normal,RSSSF
-2004-0044,DC Motema Pembe,Mbala Mbuta Biscotte (2nd half,,,normal,RSSSF
+2004-0044,DC Motema Pembe,Mbala Mbuta Biscotte,,,normal,RSSSF
 2004-0045,FC Saint-Eloi Lupopo,Mukengeke,48,,normal,RSSSF
 2004-0046,TP Mazembe,Kabangu,10,,normal,RSSSF
 2004-0046,TP Mazembe,Mputu Trésor,36,,normal,RSSSF
 2004-0046,TP Mazembe,M'Vete,84,,normal,RSSSF
 2004-0046,AS Vita Club,Eale,67,,normal,RSSSF
 2004-0047,DC Motema Pembe,Illongo Saddam,70,,normal,RSSSF
-2004-0047,DC Motema Pembe,Mbala Mbuta Biscotte 90+,,,normal,RSSSF
+2004-0047,DC Motema Pembe,Mbala Mbuta Biscotte,90,,normal,RSSSF
 2004-0047,FC Saint-Eloi Lupopo,Tshiama,11,,normal,RSSSF
 2004-0048,AS Vita Club,Yeye Lenkebe,43,,normal,RSSSF
 2004-0048,AS Vita Club,Junior Eale,80,,normal,RSSSF
@@ -145,7 +144,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0008,TP Mazembe,Trésor Mputu Mabi,,,normal,RSSSF
 2005-0008,TP Mazembe,Monzua Botukayiyo 'Nzombo',,,normal,RSSSF
 2005-0011,DC Motema Pembe,Selenge,22,,normal,RSSSF
-2005-0011,US Tshinkunku,Kadima (Bobatu?,67,,normal,RSSSF
+2005-0011,US Tshinkunku,Kadima,67,,normal,RSSSF
 2005-0013,SC Cilu,Mayome,35,,normal,RSSSF
 2005-0014,IC Onatra,Kadima,18,,normal,RSSSF
 2005-0014,IC Onatra,Kadima,70,,normal,RSSSF
@@ -154,7 +153,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0027,DC Motema Pembe,Jean-Jacques Yemwenyi Ngidi,15,,normal,RSSSF
 2005-0027,DC Motema Pembe,Jean-Jacques Yemwenyi Ngidi,31,,normal,RSSSF
 2005-0027,AS Vita Club,Batshi Anelka,8,,normal,RSSSF
-2005-0028,FC Saint-Eloi Lupopo,Junior Eale 78 (or 56?,,,normal,RSSSF
+2005-0028,FC Saint-Eloi Lupopo,Junior Eale,78,,normal,RSSSF
 2005-0030,DC Motema Pembe,Mvete,17,,normal,RSSSF
 2005-0030,DC Motema Pembe,Mvete,79,,normal,RSSSF
 2005-0030,DC Motema Pembe,Yemweni,28,,normal,RSSSF
@@ -222,26 +221,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0009,SC Inter,Tshongo,11,,normal,RSSSF
 2005-06-0009,SC Inter,Tshongo,56,,normal,RSSSF
 2005-06-0011,SC Inter,Tshongo,23,,normal,RSSSF
-2005-06-0013,AC Mbilingos,? (1st half,,,normal,RSSSF
-2005-06-0013,TP Mazembe,Mbokani,20,,normal,RSSSF
-2005-06-0013,TP Mazembe,Mbokani,60,,normal,RSSSF
-2005-06-0013,TP Mazembe,Ilunga Mukadi,34,,normal,RSSSF
-2005-06-0013,TP Mazembe,Ilunga Mukadi,58,,normal,RSSSF
-2005-06-0013,TP Mazembe,Ilunga Mukadi,68,,normal,RSSSF
-2005-06-0013,TP Mazembe,Ghislain Mvete,,,normal,RSSSF
 2005-06-0016,TP Mazembe,Trésor Salakiaku,,,normal,RSSSF
 2005-06-0016,TP Mazembe,Trésor Salakiaku,,,normal,RSSSF
 2005-06-0016,TP Mazembe,Mvete,,,normal,RSSSF
 2005-06-0016,TP Mazembe,Besala Bokungu,,,normal,RSSSF
 2005-06-0016,TP Mazembe,Ilunga,,,normal,RSSSF
 2005-06-0016,TP Mazembe,Landu,,,normal,RSSSF
-2005-06-0017,OC Bukavu Dawa,Madiamungo 61 pen,,,normal,RSSSF
+2005-06-0017,OC Bukavu Dawa,Madiamungo,61,,penalti,RSSSF
 2005-06-0018,OC Bukavu Dawa,Bruno Kandi,5,,normal,RSSSF
 2005-06-0018,OC Bukavu Dawa,Bruno Kandi,90,,normal,RSSSF
 2005-06-0018,OC Bukavu Dawa,Epoma,82,,normal,RSSSF
 2005-06-0018,OC Bukavu Dawa,Maliamugu,84,,penalti,RSSSF
 2005-06-0020,DC Motema Pembe,Ebengo,52,,normal,RSSSF
 2005-06-0020,DC Motema Pembe,Bokunku,86,,normal,RSSSF
+2005-06-0022,SC Cilu,Tshiabola,2,,normal,RSSSF
+2005-06-0022,SC Cilu,Fusu,70,,normal,RSSSF
 2005-06-0055,SC Cilu,Botale Bosendu,87,,normal,RSSSF
 2005-06-0055,AS Dragons,Ziba Germain,2,,normal,RSSSF
 2005-06-0057,SC Inter,Tshongo,12,,normal,RSSSF
@@ -317,7 +311,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0047,AS Vita Club,Kakoko Kumba,17,,normal,RSSSF
 2006-07-0047,AS Vita Club,Kabengele,57,,normal,RSSSF
 2006-07-0047,DC Virunga,Kaka Masudi,4,,normal,RSSSF
-2006-07-0048,AS Kabasha,Tshizungu Bahati (Ajiti?,82,,normal,RSSSF
+2006-07-0048,AS Kabasha,Tshizungu Bahati,82,,normal,RSSSF
 2006-07-0048,TP Mazembe,Trésor Mputu Mabi,14,,normal,RSSSF
 2006-07-0048,TP Mazembe,Alain Kaluyitukadioko,71,,normal,RSSSF
 2006-07-0049,TP Mazembe,Alain Kaluyitukadioko,4,,normal,RSSSF
@@ -325,9 +319,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0051,SC Cilu,Luyeye,11,,normal,RSSSF
 2006-07-0052,DC Virunga,Kasereka Kandje,57,,normal,RSSSF
 2006-07-0052,DC Motema Pembe,Ebengo Ruddy,44,,normal,RSSSF
-2006-07-0054,TP Mazembe,"""Patou"" Kabangu Mulota",29,,normal,RSSSF
-2006-07-0054,TP Mazembe,"""Patou"" Kabangu Mulota",47,,normal,RSSSF
-2006-07-0054,TP Mazembe,"""Patou"" Kabangu Mulota",81,,normal,RSSSF
+2006-07-0054,TP Mazembe,"Patou"" Kabangu Mulota",29,,normal,RSSSF
+2006-07-0054,TP Mazembe,"Patou"" Kabangu Mulota",47,,normal,RSSSF
+2006-07-0054,TP Mazembe,"Patou"" Kabangu Mulota",81,,normal,RSSSF
 2006-07-0054,TP Mazembe,Mulekelayi Nkaku,84,,normal,RSSSF
 2006-07-0054,AS Vita Club,Mpele Mpele,88,,normal,RSSSF
 2006-07-0055,AS Vita Club,Bukasa wa Bukasa,77,,normal,RSSSF
@@ -339,20 +333,20 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0057,TP Mazembe,Trésor Mputu Mabi,47,,normal,RSSSF
 2006-07-0057,TP Mazembe,Alain Kaluyitukadioko,90,,normal,RSSSF
 2006-07-0058,TP Mazembe,Lusadisu,18,,normal,RSSSF
-2006-07-0059,DC Motema Pembe,"Kalobo Mukendi ""Nitendo""",78,,normal,RSSSF
+2006-07-0059,DC Motema Pembe,"Kalobo Mukendi ""Nitendo",78,,normal,RSSSF
 2006-07-0063,TP Mazembe,Janvier Bessala Bokungu,42,,normal,RSSSF
 2006-07-0064,DC Virunga,Assani Badjoko,49,,normal,RSSSF
 2006-07-0064,DC Virunga,Gemba Kolo,55,,normal,RSSSF
 2006-07-0064,AS Vita Club,Mpele-Mpele,32,,normal,RSSSF
-2006-07-0065,TP Mazembe,"""Patou"" Kabangu Mulota",29,,normal,RSSSF
+2006-07-0065,TP Mazembe,"Patou"" Kabangu Mulota",29,,normal,RSSSF
 2006-07-0065,TP Mazembe,Trésor Mputu Mabi,55,,normal,RSSSF
-2006-07-0065,TP Mazembe,Lisadisu 90+,,,normal,RSSSF
+2006-07-0065,TP Mazembe,Lisadisu,90,,normal,RSSSF
 2006-07-0068,AS Vita Club,Reagan Mufuku,41,,penalti,RSSSF
-2006-07-0068,TP Mazembe,"""Patou"" Kabangu Mulota",31,,normal,RSSSF
+2006-07-0068,TP Mazembe,"Patou"" Kabangu Mulota",31,,normal,RSSSF
 2006-07-0068,TP Mazembe,Odon Kayembe Lufulwabo,83,,normal,RSSSF
 2006-07-0071,DC Motema Pembe,Ebunga,82,,normal,RSSSF
-2006-07-0072,TP Mazembe,"""Patou"" Kabangu Mulota",18,,normal,RSSSF
-2006-07-0072,TP Mazembe,"""Patou"" Kabangu Mulota",26,,normal,RSSSF
+2006-07-0072,TP Mazembe,"Patou"" Kabangu Mulota",18,,normal,RSSSF
+2006-07-0072,TP Mazembe,"Patou"" Kabangu Mulota",26,,normal,RSSSF
 2006-07-0072,TP Mazembe,Bedy Mbenza,28,,normal,RSSSF
 2007-08-0002,AS Dragons,Lomboto,32,,normal,RSSSF
 2007-08-0002,AS Dragons,Kwenge,44,,normal,RSSSF
@@ -360,7 +354,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0002,AS Dragons,Sala,87,,normal,RSSSF
 2007-08-0012,AS Dragons,Ngoy Mukendi,42,,normal,RSSSF
 2007-08-0023,DC Motema Pembe,Bokungu Ndjoli,13,,normal,RSSSF
-2007-08-0023,DC Motema Pembe,Kalobo Nitendo 90+12,,,normal,RSSSF
+2007-08-0023,DC Motema Pembe,Kalobo Nitendo,90,12,normal,RSSSF
 2007-08-0023,AS Maniema Union,Djuma,49,,normal,RSSSF
 2007-08-0023,AS Maniema Union,Kalume Banga,56,,normal,RSSSF
 2007-08-0024,FC Makila Mabe,Musenga,27,,normal,RSSSF
@@ -396,29 +390,26 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0053,FC Saint-Eloi Lupopo,Kabamba,43,,normal,RSSSF
 2007-08-0053,TS Malekesa,Likunde,56,,normal,RSSSF
 2007-08-0059,AS Vita Club,Tychique Ntela Kalema (aka Guylor Ntela,54,,normal,RSSSF
-2007-08-0060,TP Mazembe,"Ghislain Mvete Luyeye ""King""",25,,normal,RSSSF
+2007-08-0060,TP Mazembe,"Ghislain Mvete Luyeye ""King",25,,normal,RSSSF
 2007-08-0060,FC Saint-Eloi Lupopo,Katalayi Mzee,70,,normal,RSSSF
 2007-08-0061,SC Cilu,Tamundele,24,,normal,RSSSF
 2007-08-0061,SC Cilu,Luyeye Simon,55,,normal,RSSSF
 2007-08-0063,DC Motema Pembe,Ziba Germain,27,,normal,RSSSF
 2007-08-0065,AS Vita Club,Lofo Bongeli Serge,62,,normal,RSSSF
-2007-08-0066,TP Mazembe,"Ghislain Mvete Luyeye ""King""",9,,normal,RSSSF
-2007-08-0066,TP Mazembe,"Ghislain Mvete Luyeye ""King""",64,,normal,RSSSF
+2007-08-0066,TP Mazembe,"Ghislain Mvete Luyeye ""King",9,,normal,RSSSF
+2007-08-0066,TP Mazembe,"Ghislain Mvete Luyeye ""King",64,,normal,RSSSF
 2007-08-0066,TP Mazembe,Alain Kaluyitukadioko,77,,normal,RSSSF
 2007-08-0067,AS Vita Club,Ilonga,71,,normal,RSSSF
-2007-08-0068,AS Maniema Union,Embele,4,,normal,RSSSF
-2007-08-0068,TP Mazembe,Alain Kaluyitukadioko ~45,,,normal,RSSSF
-2007-08-0068,TP Mazembe,Kasongo Ngandu ~70,,,normal,RSSSF
 2007-08-0070,AS New Soger,Kayembe,,,normal,RSSSF
 2007-08-0070,AS New Soger,Bananga,,,normal,RSSSF
 2007-08-0070,AS Veti Club,Nsimba,,,normal,RSSSF
-2007-08-0071,AS New Soger,Matadi 45+,,,normal,RSSSF
+2007-08-0071,AS New Soger,Matadi,45,,normal,RSSSF
 2007-08-0071,AS Vita Club,Sunda Pululu,24,,normal,RSSSF
 2007-08-0073,DC Motema Pembe,Jean-Jacques Yemwenyi Ngidi,40,,normal,RSSSF
 2007-08-0074,AS Veti Club,Kingongo,11,,normal,RSSSF
 2007-08-0074,AS Veti Club,Bongo,42,,normal,RSSSF
 2007-08-0074,TP Mazembe,Coco Manoki,73,,normal,RSSSF
-2007-08-0075,FC Saint-Eloi Lupopo,Mosengo (Samake?,17,,normal,RSSSF
+2007-08-0075,FC Saint-Eloi Lupopo,Mosengo,17,,normal,RSSSF
 2007-08-0075,AS Vita Club,Thierry Kasereka,27,,normal,RSSSF
 2007-08-0076,DC Motema Pembe,Yemwenyi Ngidi Jean-Jacques,41,,penalti,RSSSF
 2007-08-0076,DC Motema Pembe,Bokungu Ndjoli,51,,normal,RSSSF
@@ -430,7 +421,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0080,TP Mazembe,Kasongo Ngandu,72,,normal,RSSSF
 2007-08-0081,AS Vita Club,Serge Lofo Bongeli Senge,38,,penalti,RSSSF
 2007-08-0081,AS Vita Club,Serge Lofo Bongeli Senge,48,,normal,RSSSF
-2007-08-0081,AS Veti Club,Batungana (Mbumba Konde?,86,,penalti,RSSSF
+2007-08-0081,AS Veti Club,Batungana,86,,penalti,RSSSF
 2007-08-0082,SC Cilu,Ikuku Kiri,26,,normal,RSSSF
 2007-08-0083,AS New Soger,Matadi,32,,normal,RSSSF
 2007-08-0083,SC Cilu,Tamundele,1,,normal,RSSSF
@@ -447,7 +438,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0088,DC Motema Pembe,Bokungu Ndjoli,65,,normal,RSSSF
 2007-08-0088,DC Motema Pembe,Kabengele,33,,normal,RSSSF
 2007-08-0088,DC Motema Pembe,Ebunga,51,,normal,RSSSF
-2007-08-0088,DC Motema Pembe,Sungura 90+,,,normal,RSSSF
+2007-08-0088,DC Motema Pembe,Sungura,90,,normal,RSSSF
 2007-08-0089,SC Cilu,Tamundele,86,,normal,RSSSF
 2007-08-0092,SC Cilu,Luyeye,61,,normal,RSSSF
 2007-08-0092,SC Cilu,Luyeye,62,,normal,RSSSF
@@ -457,10 +448,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0093,FC Saint-Eloi Lupopo,Bindu Wansididi,75,,normal,RSSSF
 2007-08-0093,DC Motema Pembe,Bokungu Ndjoli,6,,normal,RSSSF
 2007-08-0093,DC Motema Pembe,Bokungu Ndjoli,83,,normal,RSSSF
-2007-08-0094,AS Veti Club,Kingongo 1-0,,,penalti,RSSSF
+2007-08-0094,AS Veti Club,Kingongo,,,penalti,RSSSF
 2007-08-0094,AS Veti Club,Kunde,90,3,normal,RSSSF
-2007-08-0094,AS Vita Club,Serge Lofo Bongeli Senge 1-1,,,penalti,RSSSF
-2007-08-0094,AS Vita Club,Serge Lofo Bongeli Senge 1-1,82,,normal,RSSSF
+2007-08-0094,AS Vita Club,Serge Lofo Bongeli Senge,,,penalti,RSSSF
+2007-08-0094,AS Vita Club,Serge Lofo Bongeli Senge,82,,normal,RSSSF
 2007-08-0094,AS Vita Club,Elanga,90,1,normal,RSSSF
 2007-08-0096,AS New Soger,Bangala,88,,normal,RSSSF
 2007-08-0096,DC Motema Pembe,Francis Kabengele,6,,normal,RSSSF
@@ -474,7 +465,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0102,AS Vita Club,Mpele-Mpele,77,,normal,RSSSF
 2007-08-0102,AS Vita Club,Serge Lofo Bongeli,82,,normal,RSSSF
 2007-08-0102,SC Cilu,Robert Mbinja,9,,normal,RSSSF
-2007-08-0106,DC Motema Pembe,Léopold Baniack (Kabundi?,37,,contra,RSSSF
+2007-08-0106,DC Motema Pembe,Léopold Baniack,37,,contra,RSSSF
 2007-08-0106,DC Motema Pembe,Bokungu Ndjoli,66,,normal,RSSSF
 2007-08-0106,DC Motema Pembe,Dikasa,71,,normal,RSSSF
 2007-08-0106,TP Mazembe,Trésor Mputu Mabi,30,,normal,RSSSF
@@ -501,7 +492,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0064,AS New Soger,Kakoko,77,,normal,RSSSF
 2008-09-0065,DC Motema Pembe,Kitoti,18,,normal,RSSSF
 2008-09-0066,AS Vita Club,Patrick Etshimi,54,,normal,RSSSF
-2008-09-0066,AS Vita Club,Serge Lofo Bongeli 2-1,,,normal,RSSSF
+2008-09-0066,AS Vita Club,Serge Lofo Bongeli,,,normal,RSSSF
 2008-09-0066,SM Sanga Balende,Bakatupanda,56,,normal,RSSSF
 2008-09-0067,DC Motema Pembe,Mondonge,42,,normal,RSSSF
 2008-09-0067,DC Motema Pembe,Mondonge,55,,normal,RSSSF
@@ -521,6 +512,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0084,FC Saint-Eloi Lupopo,Tamundele,65,,normal,RSSSF
 2008-09-0086,AS Vita Club,Yves Diba Ilunga,5,,normal,RSSSF
 2008-09-0086,FC Saint-Eloi Lupopo,Charly Ntombo,19,,normal,RSSSF
+2008-09-0087,TP Mazembe,Patou Kabangu,37,,normal,RSSSF
+2008-09-0087,TP Mazembe,Alain Kaluyitukadioko,52,,normal,RSSSF
+2008-09-0087,DC Motema Pembe,Asumani Kalulika,9,,normal,RSSSF
+2008-09-0087,DC Motema Pembe,Eale Koko Eale,34,,normal,RSSSF
 2008-09-0089,FC Saint-Eloi Lupopo,Tamundele,32,,normal,RSSSF
 2008-09-0089,TP Mazembe,Patou Kabangu Mulota,38,,normal,RSSSF
 2008-09-0089,TP Mazembe,Patou Kabangu Mulota,52,,normal,RSSSF
@@ -634,8 +629,3 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0108,AS Vita Club,Alfred Mfongang,71,,normal,RSSSF
 2010-0108,AS Vita Club,Ebunga Simbi,54,,normal,RSSSF
 2010-0108,AS Vita Club,Emmanuel Ngudikama,60,,normal,RSSSF
-2012-0069,TP Mazembe,date?,,,normal,RSSSF
-2012-0076,AS Vita Club,date?,,,normal,RSSSF
-2012-0097,AS Vita Club,date?,,,normal,RSSSF
-2015-16-0039,AS Nika,date?,,,normal,RSSSF
-2018-19-0095,AS Nyuki,date?,,,normal,RSSSF

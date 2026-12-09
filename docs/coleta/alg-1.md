@@ -39,8 +39,8 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 | 1984/85 | 21 | 380 (380) | 754 | 0 | 0 / 1 | JS Kabylie | pontos corridos |
 | 1985/86 | 20 | 379 (380) | 782 | 0 | 0 / 1 | JS Kabylie | pontos corridos |
 | 1986/87 | 20 | 380 (380) | 717 | 0 | 0 / 1 | ES Sétif | pontos corridos |
-| 1987/88 | 18 | 306 (306) | 563 | 3 | 0 / 1 | MC Oran | pontos corridos |
-| 1988/89 | 16 | 238 (240) | 480 | 1 | 0 / 1 | JS Kabylie | pontos corridos |
+| 1987/88 | 18 | 306 (306) | 563 | 0 | 0 / 1 | MC Oran | pontos corridos |
+| 1988/89 | 16 | 238 (240) | 480 | 0 | 0 / 1 | JS Kabylie | pontos corridos |
 | 1989/90 | 16 | 240 (240) | 457 | 0 | 0 / 1 | JS Kabylie | pontos corridos |
 | 1990/91 | 16 | 239 (240) | 498 | 0 | 0 / 1 | MO Constantine | pontos corridos |
 | 1991/92 | 16 | 240 (240) | 509 | 0 | 0 / 1 | MC Oran | pontos corridos |
@@ -49,15 +49,15 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 | 1994/95 | 16 | 240 (240) | 506 | 0 | 0 / 1 | JS Kabylie | pontos corridos |
 | 1995/96 | 16 | 240 (240) | 502 | 0 | 0 / 1 | USM Alger | pontos corridos |
 | 1996/97 | 16 | 240 (240) | 562 | 0 | 0 / 1 | CS Constantine | pontos corridos |
-| 1997/98 | 16 | 116 (116) | 220 | 182 | 0 / 2 | USM El Harrach | 2 grupos + desempate + jogos de classificação + mata-mata |
-| 1998/99 | 28 | 365 (365) | 751 | 659 | 0 / 2 | MC Alger | 2 grupos + mata-mata |
+| 1997/98 | 16 | 116 (116) | 220 | 180 | 0 / 2 | USM El Harrach | 2 grupos + desempate + jogos de classificação + mata-mata |
+| 1998/99 | 28 | 365 (365) | 751 | 654 | 0 / 2 | MC Alger | 2 grupos + mata-mata |
 | 1999/00 | 12 | 132 (132) | 316 | 120 | 1 / 0 | CR Belouizdad | pontos corridos |
 | 2000/01 | 16 | 240 (240) | 553 | 501 | 0 / 1 | CR Belouizdad | pontos corridos |
 | 2001/02 | 17 | 240 (240) | 516 | 409 | 0 / 1 | USM Alger | pontos corridos |
-| 2002/03 | 16 | 240 (240) | 479 | 439 | 1 / 0 | USM Alger | pontos corridos |
+| 2002/03 | 16 | 240 (240) | 479 | 431 | 1 / 0 | USM Alger | pontos corridos |
 | 2003/04 | 16 | 240 (240) | 506 | 470 | 1 / 0 | JS Kabylie | pontos corridos |
-| 2004/05 | 16 | 241 (241) | 542 | 525 | 1 / 0 | USM Alger | pontos corridos |
-| 2005/06 | 16 | 240 (240) | 520 | 510 | 1 / 0 | JS Kabylie | pontos corridos |
+| 2004/05 | 16 | 241 (241) | 542 | 524 | 1 / 0 | USM Alger | pontos corridos |
+| 2005/06 | 16 | 240 (240) | 520 | 503 | 1 / 0 | JS Kabylie | pontos corridos |
 | 2006/07 | 16 | 240 (240) | 480 | 0 | 1 / 0 | ES Sétif | pontos corridos |
 | 2007/08 | 16 | 240 (240) | 492 | 0 | 1 / 0 | JS Kabylie | pontos corridos |
 | 2008/09 | 17 | 272 (272) | 567 | 0 | 1 / 0 | ES Sétif | pontos corridos |
@@ -621,7 +621,7 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 ### 1991/92
 
 - a lista de jogos da página não fecha com a tabela final da mesma página em alguns clubes (placar ou resultado trocado, jogo repetido ou faltando); o ogol (desde 1985/86) repete os placares da RSSSF e a tabela da Wikipédia quase sempre confirma a da RSSSF: nenhum placar foi mudado, a classificação é a tabela publicada e o relatório aponta o jogo provável
-- ogol: 199 jogos casados (edição 27426 do ogol, 240 jogos)
+- ogol: 231 jogos casados (edição 27426 do ogol, 240 jogos)
 - tabela publicada x jogos — alg92:26: MC Oran tabela [30, 16, 7, 7, 55, 33] jogos [30, 16, 7, 7, 55, 34] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — alg92:26: USM El Harrach tabela [30, 12, 11, 7, 29, 20] jogos [30, 12, 11, 7, 26, 19] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — alg92:26: WA Tlemcen tabela [30, 15, 5, 10, 34, 26] jogos [30, 14, 6, 10, 36, 26] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
@@ -636,6 +636,12 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 - tabela publicada x jogos — alg92:26: ES Guelma tabela [30, 8, 6, 16, 26, 40] jogos [30, 8, 6, 16, 26, 44] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — alg92:26: USM Bel-Abbès tabela [30, 7, 8, 15, 26, 45] jogos [30, 9, 7, 14, 27, 42] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — alg92:26: JSM Tiaret tabela [30, 7, 6, 17, 18, 47] jogos [30, 7, 7, 16, 19, 44] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- data diferente no ogol — ES Guelma x USM Bel-Abbès: RSSSF 1992-09-26, ogol 1992-09-21; fica a da RSSSF
+- data diferente no ogol — MO Constantine x JSM Tiaret: RSSSF 1992-09-26, ogol 1992-09-21; fica a da RSSSF
+- data diferente no ogol — MC Oran x WA Tlemcen: RSSSF 1992-09-26, ogol 1992-09-21; fica a da RSSSF
+- data diferente no ogol — MC Alger x ES Sétif: RSSSF 1992-09-26, ogol 1992-09-21; fica a da RSSSF
+- data diferente no ogol — JS Bordj Ménaïel x CR Belouizdad: RSSSF 1992-09-26, ogol 1992-09-21; fica a da RSSSF
+- data diferente no ogol — NA Hussein Dey x JS Kabylie: RSSSF 1992-09-26, ogol 1992-09-21; fica a da RSSSF
 - decidido fora de campo — WA Tlemcen NA Hussein Dey (1991-11-11): awarded 3-0; originally 1-0
 - decidido fora de campo — JS Kabylie WA Tlemcen (1991-11-21): awarded 0-3 because of ineligible player JSK, originally 1-0
 - decidido fora de campo — ES Sétif JSM Tiaret (1992-06-18): awarded 3-0; originally 1-0
@@ -643,7 +649,7 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 ### 1992/93
 
 - a lista de jogos da página não fecha com a tabela final da mesma página em alguns clubes (placar ou resultado trocado, jogo repetido ou faltando); o ogol (desde 1985/86) repete os placares da RSSSF e a tabela da Wikipédia quase sempre confirma a da RSSSF: nenhum placar foi mudado, a classificação é a tabela publicada e o relatório aponta o jogo provável
-- ogol: 192 jogos casados (edição 27425 do ogol, 240 jogos)
+- ogol: 216 jogos casados (edição 27425 do ogol, 240 jogos)
 - tabela publicada x jogos — alg93:22: MC Oran tabela [30, 15, 8, 7, 43, 27] jogos [30, 14, 9, 7, 43, 31] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — alg93:22: NA Hussein Dey tabela [30, 13, 11, 6, 34, 21] jogos [30, 12, 12, 6, 32, 22] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — alg93:22: JS Kabylie tabela [30, 12, 13, 5, 37, 17] jogos [30, 12, 12, 6, 36, 17] — a tabela da Wikipédia fecha com os jogos: erro de digitação da tabela da RSSSF (a classificação usa os números dos jogos)
@@ -724,7 +730,7 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 - a lista de jogos da página não fecha com a tabela final da mesma página em alguns clubes (placar ou resultado trocado, jogo repetido ou faltando); o ogol (desde 1985/86) repete os placares da RSSSF e a tabela da Wikipédia quase sempre confirma a da RSSSF: nenhum placar foi mudado, a classificação é a tabela publicada e o relatório aponta o jogo provável
 - ninguém caiu: os desempates de rebaixamento não valeram, porque a 1ª divisão de 1998/99 passou a dois grupos de 14
 - ninguém caiu: a 1ª divisão de 1998/99 passou a dois grupos de 14 (os desempates de rebaixamento não valeram)
-- ogol: 113 jogos casados (edição 27421 do ogol, 115 jogos)
+- ogol: 115 jogos casados (edição 27421 do ogol, 115 jogos)
 - tabela publicada x jogos — alg98:32: CS Constantine tabela [14, 7, 4, 3, 16, 11] jogos [13, 7, 4, 2, 16, 8] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — alg98:32: MC Oran tabela [14, 5, 3, 6, 20, 19] jogos [14, 5, 3, 6, 17, 20] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — alg98:32: CA Batna tabela [14, 4, 6, 4, 14, 14] jogos [14, 4, 6, 4, 13, 11] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
@@ -738,7 +744,7 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 - decidido fora de campo — US Chaouia CA Batna (1998-05-14): awarded 0-3 because of ineligible player USC,
 - abandonado/suspenso, sem valer — USM El Harrach CS Constantine (1998-06-11): awarded 3-0, abandoned in 80' at 1-0
 - abandonado/suspenso, sem valer — USM Blida JS Kabylie (1998-06-11): awarded 3-0 abandoned in 33' at 1-1: Zane 16'; Kherroubi 13'
-- não jogado — CS Constantine JS Kabylie (1998-06-11)
+- não jogado — CS Constantine JS Kabylie (1998-06-22)
 
 ### 1998/99
 
@@ -761,6 +767,7 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 
 ### 1999/00
 
+- MO Constantine e MC Oran terminaram com 38 pontos; o 2º é do MO Constantine pelo confronto direto (MC Oran 0-2 MO Constantine e 0-0), como as Wikipédias en e fr. A tabela da RSSSF põe o MC Oran em 2º.
 - ogol: 132 jogos casados (edição 27419 do ogol, 132 jogos)
 - decidido fora de campo — CR Belouizdad CA Batna (2000-05-04): awarded 3-0
 
@@ -803,7 +810,7 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 
 ### 2004/05
 
-- ogol: 237 jogos casados (edição 1101 do ogol, 240 jogos)
+- ogol: 238 jogos casados (edição 1101 do ogol, 240 jogos)
 - data diferente no ogol — MC Alger x USM Annaba: RSSSF 2004-11-18, ogol 2004-11-25; fica a da RSSSF
 - placar diferente no ogol — NA Hussein Dey x USM Alger (2005-06-02): RSSSF 1-2, ogol 0-1; fica o da RSSSF
 - placar diferente no ogol — MC Alger x MC Oran (2005-06-02): RSSSF 2-1, ogol 1-0; fica o da RSSSF
@@ -832,7 +839,7 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 
 ### 2008/09
 
-- ogol: 255 jogos casados (edição 2391 do ogol, 272 jogos)
+- ogol: 258 jogos casados (edição 2391 do ogol, 272 jogos)
 - data diferente no ogol — RC Kouba x USM El Harrach: RSSSF 2009-01-19, ogol 2009-01-09; fica a da RSSSF
 - data diferente no ogol — USM Blida x RC Kouba: RSSSF 2009-05-14, ogol 2009-05-08; fica a da RSSSF
 - data diferente no ogol — JSM Béjaïa x USM Alger: RSSSF 2009-05-14, ogol 2009-05-08; fica a da RSSSF
@@ -907,6 +914,7 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 
 ### 2019/20
 
+- A classificação é pela média de pontos por jogo, como a federação fechou a temporada parada pela Covid-19 (os clubes têm de 20 a 22 jogos): MC Alger 2º (1,76) e ES Sétif 3º (1,68), como a Wikipédia en.
 - temporada interrompida (Covid-19)
 - parada em 15/03/2020 pela Covid-19; a federação declarou o CR Belouizdad campeão pela média de pontos por jogo, sem rebaixamento
 - ogol: 172 jogos casados (edição 138491 do ogol, 240 jogos)

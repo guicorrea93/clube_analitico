@@ -46,7 +46,9 @@ TABELAS_CLASS: dict[str, list[str]] = {
     "2006": ["nig06:420"], "2007": ["nig07:407"], "2019": ["nig2019:536"], "2023": ["nig2023:455"],
 }
 # ordem final decidida fora das tabelas: a lista inteira, ou só o topo (os outros clubes vêm depois, na ordem calculada)
-ORDEM_FINAL: dict[str, list[str]] = {}
+ORDEM_FINAL: dict[str, list[str]] = {
+    "1995": ["Shooting Stars", "Gombe United"],   # tabela de antes do fim; vice pela D-57 b (NGA1-001)
+}
 # rebaixamento que a tabela não diz (ou diz errado)
 SITUACAO_FIXA: dict[str, dict[str, str]] = {
     # notas da página: "Rovers, ACB relegated. Stores demoted on technical grounds" (1993); "Concord and NEPA relegated" (1996)
@@ -103,6 +105,18 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     for txt, c in ((camp_txt, campeao), (vice_txt, vice)):
         if txt and not c:
             log.append(f"clube da lista de campeões da RSSSF não reconhecido: {txt}")
+    # campeão com nome reconhecido (senão a edição ficava "sem campeão" sem aviso, NGA1-001) e conferido com a 2ª fonte,
+    # a lista de campeões da Wikipédia (WIKI): divergência e nome não reconhecido vão para o log
+    if camp_txt and not campeao:
+        raise SystemExit(f"{e.temporada}: campeão da lista da RSSSF não reconhecido: {camp_txt!r} (falta regra no clubes_*.py)")
+    wcamp = WIKI.get(e.temporada) or ""
+    wcamp = wcamp if isinstance(wcamp, str) else wcamp[0]   # (no egy-1 a lista é só o nome)
+    if wcamp and campeao:
+        wc = clube(wcamp, e.ano_inicio)
+        if wc is None:
+            log.append(f"campeão da Wikipédia não reconhecido: {wcamp} (RSSSF: {campeao})")
+        elif wc != campeao:
+            log.append(f"campeão diferente na Wikipédia: {wc} (RSSSF: {campeao})")
     wk = wiki_por_clube(e)
     final = classificacao(e, p, calc, nivel, campeao, vice, clubes, difs, wk, log)
     return {"e": e, "p": p, "difs": difs, "log": log, "clubes": clubes, "campeao": campeao, "camp_txt": camp_txt,
@@ -191,6 +205,16 @@ def podio(linhas: list[dict], campeao: str | None, vice: str | None, log: list[s
         if not c:
             continue
         r = next((r for r in linhas if r["clube"] == c), None)
+        # vice da lista que a tabela publicada põe em outro lugar (média de pontos, confronto direto, lista que resume
+        # errado): fica a ordem da tabela, com aviso (MAR1-001); só a classificação calculada cede à lista
+        resto = [x for x in linhas if x["clube"] != campeao]
+        if pos == 1 and r is not None and resto and resto[0] is not r and r.get("pts") is not None and \
+                resto[0].get("pts") is not None and not str(r.get("fonte", "")).startswith("calculada") and \
+                not str(resto[0].get("fonte", "")).startswith("calculada") and \
+                min(r.get("j") or 0, resto[0].get("j") or 0) >= len(linhas) - 1:   # tabela de pelo menos um turno
+            log.append(f"vice da lista da RSSSF ({c}) não é o 2º da tabela publicada ({resto[0]['clube']}): fica a "
+                       "ordem da tabela")
+            continue
         if r is None:
             r = {"clube": c, **vazio, "fonte": "lista de campeões da RSSSF (nigchamp.html)"}
         else:

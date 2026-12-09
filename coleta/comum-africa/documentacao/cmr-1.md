@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 66, de 1961 a 2026; 37 sem jogos.
-- **Jogos:** 6804 (6751 com placar); **gols:** 13633; **gols com autor:** 1138 (8%); **cartões:** 0.
+- **Jogos:** 6804 (6751 com placar); **gols:** 13633; **gols com autor:** 1136 (8%); **cartões:** 0.
 - **Clubes:** 85; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 66 edições; **tabelas publicadas guardadas para conferência:** 675 linhas.
-- **No banco:** sim; **último commit do pacote:** e7f2bfa8.
+- **No banco:** ainda não; **último commit do pacote:** e7f2bfa8.
 - **Observação da competição:** 1ª divisão camaronesa (hoje Elite One) de 1961 a 2026, como a lista de campeões da RSSSF, sem o campeonato territorial da era colonial e sem as ligas do Camarões anglófono até 1972. Pontos 2-1-0 (vitória, empate, derrota) até 1987/88 e de 1991 a 1994; 3-1-0 em 1988/89, 1989/90 e desde 1995.
 
 ## 2. Edições, fontes e regras
@@ -463,6 +463,12 @@ ano_inicio da temporada.
 - Autores dos gols só em 2004 e 2005; artilheiros só desses dois anos; cartões, nenhum. Fonte que resolveria: o ogol jogo a jogo (2005 em diante, fora 2013 a 2016).
 - Identidade a conferir: os dois Aigle Royal ("Aigle" sozinho até 2004 = o do Moungo, de Nkongsamba; de 2005 a 2023 = o da Menoua, de Dschang; 2024/25 = o do Moungo); PWD Bamenda x PWD Kumba; Unisport du Haut-Nkam = Unisport de Bafang.
 
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/cmr-1.md`):
+
+- CMR1-001 (media) E identidade (dois clubes num cadastro) — 2004; 2015; 2016: RSSSF kam04: '5.Botafogo de Buéa'; kam2015/kam2016: 'Botafogo FC (Douala)'; kam2014 traz os dois na mesma página ('Botafogo (Buéa) 1-3 Les Astres' e 'Botafogo FC (Douala) 1-1 Douala Foot Academy'). | SUGESTÃO (decisão D-
+- CMR1-002 (baixa) A vices que faltam — 1975/76; 1976/77: RSSSF kamchamp: '1975/76 Union Sportive (Douala) [runners-up: Racing Club (Bafoussam)]', '1976/77 Canon (Yaoundé) [runners-up: Caïman (Douala)]'. | SUGESTÃO: vice Racing Bafoussam (1975/76) e Caïman Douala (1976/77); fon
+- CMR1-003 (baixa) F fases (disputa do 3º lugar) — 2020/21; 2022: RSSSF kam2021/kam2022: 'Third Place Match' depois das semifinais. | SUGESTÃO: fase 'Disputa do 3º lugar', tipo mata_mata, jogo único, ordem entre a semifinal e a final; fonte: https://www.rsssf.org/tablesk/kam2021.html ;
+
 ## 10. Arquivos e comandos
 
 Código em `coleta/cmr-1/`:
@@ -481,7 +487,7 @@ Código em `coleta/cmr-1/`:
 | `ler_rsssf.py` | Lê os jogos de cada edição: trechos das páginas da RSSSF (data/coleta/cmr-1/rsssf/) com o leitor comum (rsssf_africa), |
 | `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
-| `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/cmr-1/wikipedia/en_<temporada>.txt). A lista de campeões e a de artilheiros ficam vazias: o artigo da |
+| `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/cmr-1/wikipedia/en_<temporada>.txt). A lista de campeões vem do artigo da liga (2ª fonte do campeão); a de artilheiros fica vazia. |
 
 - Fontes baixadas: `data/coleta/cmr-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-cmr-1/`.
 - Pacote: `data/coleta/cmr-1/pacote/`; relatório: `docs/coleta/cmr-1.md`.

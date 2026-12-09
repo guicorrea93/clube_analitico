@@ -73,29 +73,27 @@ def secao(ls: tuple[str, ...]) -> tuple[int, int | None]:
     return (cab[-1] + 1 if cab else 0), None
 
 
+# temporadas com rótulo de duas metades jogadas inteiras num ano só
+ANO_UNICO: dict[str, int] = {}
+# (mês, dia) do começo da temporada, quando a 1ª rodada não diz
+INICIO_TEMPORADA: dict[str, tuple[int, int]] = {}
+# retomada depois de parada longa nos mesmos meses do começo da temporada: jogo de julho a setembro a partir desta rodada
+# é do ano de fim (2019/20: parada em março de 2020 pela Covid-19, retomada em agosto de 2020; RSA1-001)
+RETOMADA: dict[str, int] = {"2019/20": 13}   # (as rodadas 1 a 12 vão de agosto a novembro de 2019)
+
+
 def _acerta_anos(jogos: list, e: Edicao) -> None:
-    """Ano de cada data pelo mês: o leitor comum avança o ano de novo quando um jogo adiado de novembro aparece depois de
-    janeiro. Temporada no ano civil (até 1995): o próprio ano. Setembro a dezembro: ano de início; janeiro a junho: ano
-    de fim; julho e agosto: ano de fim só depois de jogos de maio ou junho (temporada que acabou tarde), senão o de
-    início."""
-    viu_fim = False
-    if e.ano_inicio == e.ano_fim:
-        for x in jogos:
-            if x.data:
-                x.data = f"{e.ano_inicio:04d}{x.data[4:]}"
-        return
-    for x in jogos:
-        if not x.data:
-            continue
-        mes = int(x.data[5:7])
-        if mes >= 9:
-            ano = e.ano_inicio
-        elif mes <= 6:
-            ano = e.ano_fim
-            viu_fim = viu_fim or mes >= 5
-        else:
-            ano = e.ano_fim if viu_fim else e.ano_inicio
-        x.data = f"{ano:04d}{x.data[4:]}"
+    """Ano de cada data pela janela da temporada (rsssf_africa.acerta_anos: do começo da temporada até dezembro, o ano
+    de início; antes, o de fim), com os jogos da edição inteira. ANO_UNICO: temporada de duas metades jogada inteira num
+    ano só; INICIO_TEMPORADA: (mês, dia) do começo, quando a 1ª rodada não diz (retomada depois de parada longa)."""
+    if e.temporada in ANO_UNICO:
+        rsssf_africa.acerta_anos(jogos, ANO_UNICO[e.temporada], ANO_UNICO[e.temporada])
+    else:
+        rsssf_africa.acerta_anos(jogos, e.ano_inicio, e.ano_fim, INICIO_TEMPORADA.get(e.temporada))
+        if e.temporada in RETOMADA:
+            for x in jogos:
+                if x.data and x.rodada and x.rodada >= RETOMADA[e.temporada] and 7 <= int(x.data[5:7]) <= 9:
+                    x.data = f"{e.ano_fim:04d}{x.data[4:]}"
 
 
 def fim_padrao(ls: tuple[str, ...], ini: int) -> int:
@@ -149,7 +147,6 @@ def ler(e: Edicao) -> tuple[list[rsssf_africa.Jogo], list[rsssf_africa.Tabela]]:
     for pagina, ini, fim in e.trechos:
         trecho, ini, fim = _trecho(pagina, ini, fim)
         j, t = rsssf_africa.ler(trecho, e.ano_inicio, e.ano_fim, fases=e.fases + FASES)
-        _acerta_anos(j, e)
         for x in j:
             x.texto = f"{pagina}:{x.linha}"
             if e.temporada in GRUPO_PELA_TABELA and x.fase == "":
@@ -161,6 +158,8 @@ def ler(e: Edicao) -> tuple[list[rsssf_africa.Jogo], list[rsssf_africa.Tabela]]:
         tabelas += rsssf_africa.ler(trecho, e.ano_inicio, e.ano_fim, fases=e.fases + FASES)[1]
     if e.matriz:
         jogos += matriz(e.matriz, tabelas)
+    # ano das datas pela janela da temporada, com a edição inteira (a fase final não define o começo)
+    _acerta_anos([x for x in jogos if not x.texto.startswith("ogol")], e)
     return jogos, tabelas
 
 

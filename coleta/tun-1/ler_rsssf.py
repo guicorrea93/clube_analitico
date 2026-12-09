@@ -113,6 +113,22 @@ def _trecho(pagina: str, ini: int, fim: int | None) -> tuple[list[str], int, int
 GRUPO_PELA_TABELA = {"2021/22", "2022/23", "2023/24"}
 
 
+# temporadas com rótulo de duas metades jogadas inteiras num ano só
+ANO_UNICO: dict[str, int] = {}
+# (mês, dia) do começo da temporada, quando a 1ª rodada não diz
+INICIO_TEMPORADA: dict[str, tuple[int, int]] = {}
+
+
+def _acerta_anos(jogos: list, e: Edicao) -> None:
+    """Ano de cada data pela janela da temporada (rsssf_africa.acerta_anos: do começo da temporada até dezembro, o ano
+    de início; antes, o de fim), com os jogos da edição inteira. ANO_UNICO: temporada de duas metades jogada inteira num
+    ano só; INICIO_TEMPORADA: (mês, dia) do começo, quando a 1ª rodada não diz (retomada depois de parada longa)."""
+    if e.temporada in ANO_UNICO:
+        rsssf_africa.acerta_anos(jogos, ANO_UNICO[e.temporada], ANO_UNICO[e.temporada])
+    else:
+        rsssf_africa.acerta_anos(jogos, e.ano_inicio, e.ano_fim, INICIO_TEMPORADA.get(e.temporada))
+
+
 def ler(e: Edicao) -> tuple[list[rsssf_africa.Jogo], list[rsssf_africa.Tabela]]:
     jogos, tabelas = [], []
     if e.ogol is not None:
@@ -136,6 +152,8 @@ def ler(e: Edicao) -> tuple[list[rsssf_africa.Jogo], list[rsssf_africa.Tabela]]:
             tabelas.append(t)
     if e.matriz:
         jogos += matriz(e.matriz, tabelas)
+    # ano das datas pela janela da temporada, com a edição inteira (a fase final não define o começo)
+    _acerta_anos([x for x in jogos if not x.texto.startswith("ogol")], e)
     return jogos, tabelas
 
 

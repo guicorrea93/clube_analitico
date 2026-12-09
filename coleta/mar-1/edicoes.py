@@ -196,3 +196,8 @@ _POR["1959/60"].fases = [(r"^Championship Playoff", "Desempate do título")]
 _POR["1993/94"].tabelas = []
 _POR["1993/94"].parcial = ("maro94", 13, 31)
 _POR["1993/94"].obs = "a RSSSF traz só a classificação, com os pontos (jogos, vitórias e gols só de alguns clubes)"
+
+# 1973/74: a RSSSF não tem a tabela e a lista dá o FUS Rabat vice; a Wikipédia fr (tabela e vice Raja Casablanca) entra
+# só aqui, pela decisão D-61 do Guilherme (09/12/2026), com aviso (MAR1-002)
+_POR["1973/74"].obs = ("classificação e vice da Wikipédia fr (a RSSSF não tem a tabela; a lista da RSSSF dá o FUS Rabat "
+                       "vice, que é o 10º na tabela da fr); fonte liberada pelo Guilherme só para esta edição")

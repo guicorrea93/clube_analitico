@@ -95,6 +95,18 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     for txt, c in ((camp_txt, campeao), (vice_txt, vice)):
         if txt and not c:
             log.append(f"clube da lista de campeões da RSSSF não reconhecido: {txt}")
+    # campeão com nome reconhecido (senão a edição ficava "sem campeão" sem aviso, NGA1-001) e conferido com a 2ª fonte,
+    # a lista de campeões da Wikipédia (WIKI): divergência e nome não reconhecido vão para o log
+    if camp_txt and not campeao:
+        raise SystemExit(f"{e.temporada}: campeão da lista da RSSSF não reconhecido: {camp_txt!r} (falta regra no clubes_*.py)")
+    wcamp = WIKI.get(e.temporada) or ""
+    wcamp = wcamp if isinstance(wcamp, str) else wcamp[0]   # (no egy-1 a lista é só o nome)
+    if wcamp and campeao:
+        wc = clube(wcamp, e.ano_inicio)
+        if wc is None:
+            log.append(f"campeão da Wikipédia não reconhecido: {wcamp} (RSSSF: {campeao})")
+        elif wc != campeao:
+            log.append(f"campeão diferente na Wikipédia: {wc} (RSSSF: {campeao})")
     wk = wiki_por_clube(e)
     final = classificacao(e, p, calc, nivel, campeao, vice, clubes, difs, wk, log)
     return {"e": e, "p": p, "difs": difs, "log": log, "clubes": clubes, "campeao": campeao, "camp_txt": camp_txt,
@@ -106,6 +118,24 @@ def pontos_de(e: Edicao, v: int, emp: int, d: int) -> int:
     return v * pv + emp * pe + d * pd
 
 
+# temporada sem tabela na RSSSF cuja classificação vem da Wikipédia fr (decisão D-61 do Guilherme, 09/12/2026: só onde
+# liberada, com aviso): temporada -> artigo (data/coleta/mar-1/wikipedia/fr_<artigo>.txt)
+CLASS_FR: dict[str, str] = {"1973/74": "1973-74"}
+
+
+def fr_class(e: Edicao, campeao: str | None, vice: str | None, log: list[str]) -> list[dict]:
+    """Classificação pela tabela do artigo da Wikipédia fr (CLASS_FR), com a fonte escrita em cada linha."""
+    linhas = []
+    for r in wiki_tabelas.tabela_fr(CLASS_FR[e.temporada]):
+        c = clube(r["nome"], e.ano_inicio)
+        if not c:
+            raise SystemExit(f"{e.temporada}: clube da tabela da Wikipédia fr não reconhecido: {r['nome']!r}")
+        linhas.append({"clube": c, "j": r["j"], "v": r["v"], "e": r["e"], "d": r["d"], "gp": r["gp"], "gc": r["gc"],
+                       "pts": r["pts"], "ajuste": r["pts"] - pontos_de(e, r["v"], r["e"], r["d"]), "obs": r["obs"],
+                       "fonte": f"Wikipédia fr (Championnat du Maroc de football {e.ano_inicio}-{e.ano_fim})"})
+    return podio(linhas, campeao, vice, log)
+
+
 def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | None, vice: str | None, clubes: list[str],
                   difs: list, wk: dict, log: list[str]) -> list[dict]:
     """Classificação final pela tabela publicada (ordem oficial, pontos com punições): a que traz todos os clubes; ou as
@@ -115,6 +145,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     vezes jogos e pontos), ela é a classificação. O campeão da lista oficial fica em 1º e o vice (desde 1956/57) em 2º."""
     if e.parcial:
         return parcial_class(e, campeao, vice, log)
+    if e.temporada in CLASS_FR:
+        return fr_class(e, campeao, vice, log)
     tabs = [tb for tb in p["tabelas"] if not tb.get("acumulada") and not tb.get("parcial") and not tb.get("desempate")]
     por_id = {f"{tb['fonte']}:{tb['t'].linha}": tb for tb in tabs}
     partes: list[dict] = []
@@ -179,6 +211,16 @@ def podio(linhas: list[dict], campeao: str | None, vice: str | None, log: list[s
         if not c:
             continue
         r = next((r for r in linhas if r["clube"] == c), None)
+        # vice da lista que a tabela publicada põe em outro lugar (média de pontos, confronto direto, lista que resume
+        # errado): fica a ordem da tabela, com aviso (MAR1-001); só a classificação calculada cede à lista
+        resto = [x for x in linhas if x["clube"] != campeao]
+        if pos == 1 and r is not None and resto and resto[0] is not r and r.get("pts") is not None and \
+                resto[0].get("pts") is not None and not str(r.get("fonte", "")).startswith("calculada") and \
+                not str(resto[0].get("fonte", "")).startswith("calculada") and \
+                min(r.get("j") or 0, resto[0].get("j") or 0) >= len(linhas) - 1:   # tabela de pelo menos um turno
+            log.append(f"vice da lista da RSSSF ({c}) não é o 2º da tabela publicada ({resto[0]['clube']}): fica a "
+                       "ordem da tabela")
+            continue
         if r is None:
             r = {"clube": c, **vazio, "fonte": "lista de campeões da RSSSF (marochamp.html)"}
         else:
@@ -372,7 +414,8 @@ def gravar(eds: list[dict]) -> None:
         if e.cancelada:
             formato_ = "temporada não terminada" + (f" ({e.incompleta})" if e.incompleta else "")
         elif e.sem_jogos:
-            formato_ = ("sem jogos (só a tabela final)" if e.tabelas else "sem jogos (só a classificação incompleta)"
+            formato_ = ("sem jogos (só a tabela final, da Wikipédia fr)" if e.temporada in CLASS_FR else
+                        "sem jogos (só a tabela final)" if e.tabelas else "sem jogos (só a classificação incompleta)"
                         if e.parcial else "sem jogos (só o campeão)" if not e.ano_inicio >= 1956 else "sem jogos (só o campeão e o vice)")
         else:
             formato_ = e.incompleta or formato(ordem_f, L["fases"], e.temporada)
