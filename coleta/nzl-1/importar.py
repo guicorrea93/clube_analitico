@@ -240,8 +240,12 @@ def gravar(eds: list[dict]) -> None:
         for n, j in enumerate(jogos, 1):
             pid = f"{tid(e.temporada)}-{n:04d}"
             gm, gv, esp, obs = placar_oficial(j)
-            if j.nota and not re.fullmatch(r"\s*(at |aet|\d)", j.nota):
-                obs.append(j.nota)
+            if j.prorrogacao or re.search(r"\baet\b", j.nota or "", re.I):   # "[aet]" (revisão de 03/12, NZL1-004)
+                obs.insert(0, "após prorrogação")
+            # "aet, 3-2 pen" -> "3-2 pen"; "(aet)" -> ""
+            nota = re.sub(r"^\(\s*\)$", "", re.sub(r"\baet\b\s*[,;]?\s*", "", j.nota or "", flags=re.I).strip())
+            if nota and not re.fullmatch(r"\s*(at |aet|\d)", nota):
+                obs.append(nota)
             if j.correcao:
                 obs.append(f"corrigido: {j.correcao}")
             sep = autores.gols(j.gols_texto, j.gm, j.gv, j.pagina) if j.gols_texto and not esp else None

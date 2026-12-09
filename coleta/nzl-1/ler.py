@@ -320,16 +320,36 @@ def _wiki_regional(e: Edicao) -> list[J]:
     """Ligas regionais de 2022-2025 pela matriz de resultados da Wikipédia (a RSSSF só tem as tabelas). Sem data nem rodada."""
     if not any(f == "Fase regional" for _, _, _, f, _ in e.trechos) or e.ano_inicio < 2022:
         return []
+    import json
     import wikipedia_nz
+    from clubes_nzl import clube
     from explicacoes import WIKI_FORA
+    # data pelo calendário do ogol já baixado: o mesmo mandante, visitante e placar, só quando esse jogo é único no ogol
+    # (revisão de 03/12, NZL1-003: antes os jogos da matriz ficavam sem data)
+    # (só antes da fase nacional, que começa no primeiro jogo entre clubes de regiões diferentes: em 2022 o ogol só tem a
+    # fase nacional, onde dois pares regionais se repetem com o mesmo placar)
+    blocos = wikipedia_nz.resultados(e.temporada)
+    regiao = {clube(n, e.ano_inicio): r for b in blocos for k, r in _REGIAO_WIKI.items() if b["secao"].startswith(k)
+              for jg in b["jogos"] for n in jg[:2]}   # só as ligas regionais (o bloco "Results table" é a fase nacional)
+    arq = PASTA_DADOS / "ogol" / f"{e.temporada.replace('/', '-')}.json"
+    todos = [x for x in (json.loads(arq.read_text(encoding="utf-8")) if arq.exists() else []) if x["gols_mandante"] is not None]
+    inter = [x["data"] for x in todos if (rs := {regiao.get(clube(x["mandante"], e.ano_inicio)),
+                                                 regiao.get(clube(x["visitante"], e.ano_inicio))}) and None not in rs and len(rs) == 2]
+    corte = min(inter) if inter else "9999"
+    ogol: dict[tuple, list[str]] = {}
+    for x in todos:
+        if x["data"] < corte:
+            k = (clube(x["mandante"], e.ano_inicio), clube(x["visitante"], e.ano_inicio), x["gols_mandante"], x["gols_visitante"])
+            ogol.setdefault(k, []).append(x["data"])
     out = []
-    for b in wikipedia_nz.resultados(e.temporada):
+    for b in blocos:
         reg = next((v for k, v in _REGIAO_WIKI.items() if b["secao"].startswith(k)), None)
         if reg is None or (e.temporada, reg) in WIKI_FORA:
             continue
         for k, (a, c, gm, gv, cel) in enumerate(b["jogos"]):
-            out.append(J("wikipedia", k, "Fase regional", reg, a, c, gm, gv, nota=cel if re.search(r"[a-zA-Z]", cel) else "",
-                         origem="wikipedia"))
+            datas = ogol.get((clube(a, e.ano_inicio), clube(c, e.ano_inicio), gm, gv), [])
+            out.append(J("wikipedia", k, "Fase regional", reg, a, c, gm, gv, data=datas[0] if len(datas) == 1 else None,
+                         nota=cel if re.search(r"[a-zA-Z]", cel) else "", origem="wikipedia"))
     return out
 
 

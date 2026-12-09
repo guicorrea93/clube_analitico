@@ -148,8 +148,9 @@ _DATA_TITULO = re.compile(r"\[\s*((?:[A-Za-z]{3,9}\.?\s+\d{1,2}|\d{1,2}\s+[A-Za-
 
 
 def _linha_de_data(l: str) -> bool:
-    """Linha que é só data: "[Apr 5, Sun]", "Apr 5", "(5/4)", "Sunday, April 5"."""
-    s = l.strip().strip("[]():").strip()
+    """Linha que é só data: "[Apr 5, Sun]", "Apr 5", "(5/4)", "Sunday, April 5"; também a data aproximada "[May 18?]"
+    (revisão de 03/12, FIJ1-002: antes o "?" sobrava e o jogo de baixo herdava a data do anterior)."""
+    s = l.strip().strip("[]():").strip().rstrip("?").strip()
     if not s or len(s) > 40:
         return False
     if not achar_data(s):
@@ -301,6 +302,7 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
     secao, fase, grupo = "", "", ""
     rodada: int | None = None
     data: str | None = None
+    data_aprox = False   # a data em vigor veio de "[May 18?]"
     ano = ano_ini
     ultimo_mes: int | None = None
     tab: Tabela | None = None
@@ -312,8 +314,8 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         mes, dia, a = md
         if a:
             ano = a
-        elif ultimo_mes is not None and ultimo_mes >= 10 and mes <= 3 and ano < ano_fim + 1:
-            ano += 1   # virada de ano (dezembro -> janeiro)
+        elif ultimo_mes is not None and ultimo_mes >= 10 and mes <= 3 and ano < ano_fim:
+            ano += 1   # virada de ano (dezembro -> janeiro), nunca além de ano_fim (revisão de 03/12, aviso do JAM1-006)
         elif ultimo_mes is None and ano_fim > ano_ini and mes <= 6 and not a:
             ano = ano_fim   # temporada que cruza o ano e começa a página já no ano seguinte
         ultimo_mes = mes
@@ -371,6 +373,7 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         if len(s) < 70 and not s.startswith(("[", "NB", "(")) and not _jogo(l) and \
                 (mt := _DATA_TITULO.search(s)) and (md := achar_data(mt.group(1))):
             data = fixa_data(md)
+            data_aprox = False
         mg = _GRUPO.match(s)
         if mg:
             grupo = "Interzonal" if mg.group("inter") else mg.group("g").upper()
@@ -389,16 +392,21 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                 fase = ""
             md = achar_data(resto)
             data = fixa_data(md) if md else None
+            data_aprox = False
             # "Round 1: 16 Aug  Atlanta 3-3 Boca" (jogo na mesma linha) não acontece; segue
             continue
         if _linha_de_data(s):
             md = achar_data(s)
             data = fixa_data(md) if md else data
+            data_aprox = bool(md) and s.rstrip("]): ").endswith("?")
             continue
         j = _jogo(l)
         if j:
             d = fixa_data(j["data"]) if j["data"] else data
-            ult_jogo = Jogo(i, j["a"], j["b"], j["gm"], j["gv"], rodada, d, secao, fase, grupo, j["especial"], j["nota"], j["local"],
+            nota = j["nota"]
+            if data_aprox and not j["data"] and d:
+                nota = (nota + "; " if nota else "") + "data aproximada (RSSSF)"
+            ult_jogo = Jogo(i, j["a"], j["b"], j["gm"], j["gv"], rodada, d, secao, fase, grupo, j["especial"], nota, j["local"],
                             pen_m=j["pen_m"], pen_v=j["pen_v"], prorrogacao=j["prorrogacao"], texto=s)
             jogos.append(ult_jogo)
             ult_l = i

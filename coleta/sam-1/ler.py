@@ -101,6 +101,19 @@ def linhas(pagina: str) -> tuple[str, ...]:
         if m and "[" in ls[k - 1] and not ls[k - 1].rstrip().endswith("]"):
             ls[k - 1] = ls[k - 1].rstrip() + " " + m.group(2)
             ls[k] = m.group(1)
+    # clube excluído no meio da liga, com os jogos valendo, vem no fim da tabela sem posição ("  -.Central United FC 11 2 0
+    # 9 20-44 6"): ganha a posição seguinte e a marca "[excluído]" (antes o leitor comum pulava a linha e o clube sumia da
+    # classificação; revisão de 03/12, SAM1-001)
+    ult_pos = None
+    for k, l in enumerate(ls):
+        if not l.strip():
+            ult_pos = None
+        elif (m := re.match(r"^\s*(\d{1,2})\.(?=\S)", l)) and rsssf_oce.linha_tabela(l):
+            ult_pos = int(m.group(1))
+        elif (m := re.match(r"^(\s*)-\.(?=\S)", l)) and ult_pos is not None and \
+                rsssf_oce.linha_tabela(f"{m.group(1)}{ult_pos + 1}." + l[m.end():]):
+            ult_pos += 1
+            ls[k] = f"{m.group(1)}{ult_pos}." + l[m.end():].rstrip() + "  [excluído]"
     for (pg, n), (antes, depois, _motivo) in CONSERTA_TEXTO.items():
         if pg == pagina:
             assert antes in ls[n], f"{pagina}:{n} mudou: {ls[n]!r}"

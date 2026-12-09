@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 ## 1. O que temos
 
 - **Edições:** 76, de 1950 a 2026; 40 sem jogos.
-- **Jogos:** 2472 (2467 com placar); **gols:** 9956; **gols com autor:** 188 (2%); **cartões:** 0.
+- **Jogos:** 2473 (2467 com placar); **gols:** 9960; **gols com autor:** 188 (2%); **cartões:** 0.
 - **Clubes:** 63; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 76 edições; **tabelas publicadas guardadas para conferência:** 296 linhas.
-- **No banco:** sim; **último commit do pacote:** be5a77d6.
+- **No banco:** ainda não; **último commit do pacote:** be5a77d6.
 - **Observação da competição:** 1ª divisão da Nova Caledônia de 1950 a 2026, uma edição por título, como na lista de campeões da RSSSF: campeonato territorial entre os campeões regionais (até 2001), liga da Grande Terre e playoff nacional com o campeão das ilhas (2002-2011) e Super Ligue (2012 em diante). Sem campeão em 1955 e 2024 (fora). Até 1996 quase só o campeão; jogos desde 1999 (e a final em parte dos anos antes). Pontuação de 4 pontos por vitória, 2 por empate e 1 por derrota; a classificação traz os pontos oficiais.
 
 ## 2. Edições, fontes e regras
@@ -56,8 +56,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 1 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 3 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 6 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 16 | 62% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 11 | 740 | 98% | 0% | 94% | 0% | 0% | 0% | 5% | 0.0 |
+| 1990s | 10 | 17 | 59% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 11 | 740 | 99% | 0% | 94% | 0% | 0% | 0% | 5% | 0.0 |
 | 2010s | 10 | 1142 | 100% | 0% | 100% | 0% | 0% | 0% | 1% | 0.0 |
 | 2020s | 6 | 564 | 100% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -417,11 +417,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/ncl-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 3)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 6)
 
 - **newcal03 · 194:** ({'gv': 9}, 'a página traz Olympique 1-0 AS Magenta, mas a tabela da mesma página dá vitória do Magenta e 9 gols a mais para ele (e sofridos pelo Olympique): só este jogo explica (o outro entre os dois foi 3-0 para o Magenta); placar provável 1-9')
 - **newcal08 · 49:** ({'especial': 'wo_v', 'gm': 1, 'gv': 1, 'gols_contam': True}, 'vitória dada ao Kirikitr (o Mont-Dore escalou jogador suspenso); em campo, 1-1, e a tabela conta esses gols')
 - **newcal2011 · 139:** ({'especial': 'wo_m', 'gm': 0, 'gv': 4}, 'vitória dada ao Hienghène sem gols ("awarded 0-0 win"); em campo, 0-4')
+- **newcal01 · 54:** ({'especial': 'anulado'}, 'abandonado na prorrogação por falta de luz ("abd in extra time due to poor light"); o replay de 03/11 vale')
+- **newcal01 · 57:** ({'data': '2001-11-03'}, 'replay da volta da semifinal, em Koné ("Second Leg Replay [Koné, Nov 3]"); antes ficava com a data do jogo abandonado')
+- **newcal01 · 60:** ({'data': '2001-11-18'}, 'data aproximada da final ("[Stade Numa-Daly, Nouméa, Nov 18?]"; o leitor não acha a data depois do estádio)')
 
 ### Tabelas da página que não são da edição (`TABELAS_FORA`, 1)
 
@@ -466,6 +469,11 @@ Uso: clube(nome, ano) -> nome de exibição (ou None). ano = ano de início da t
 - 1963 e 1964: Club Sportif Militaire pela RSSSF atual; a versão antiga (USC, JS Vallée du Tir), copiada pela Wikipédia e pelo ogol, fica registrada. Um jornal da época (La France Australe) resolveria de vez.
 - Identidades com evidência parcial: Entente Gélima, Wé-Luécilla, AS Auteuil x FC Auteuil (separados).
 - Jogos sem placar ("bt", "drw", "lt") em 2004/05, 2013 e 2015; ligas das províncias e torneio das ilhas fora.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ncl-1.md`):
+
+- NCL1-001 (alta) C jogos / B classificação (final) — 1998: RSSSF newcal98: "Semifinals: AS Poum 0-1 3-1 Wé-Luecilla; JS Traput 4-0 0-1 JS Baco / Final: AS Poum 4-2 JS Traput"; Wikipédia fr igual ("1998 : AS Poum 4-2 JS Traput"). Causa: ler.linhas() desdobra "ida e volta na mesma
+- NCL1-002 (media) C jogos (abandonado e repetido) — 2001: RSSSF newcal01: "Baco 1-1 Poya [abd in extra time due to poor light] / Second Leg Replay [Koné, Nov 3]: Baco 3-2 Poya" | SUGESTÃO: jogo abandonado com resultado_especial "n/p" (sem placar, motivo na observação, como o Ta
 
 ## 10. Arquivos e comandos
 

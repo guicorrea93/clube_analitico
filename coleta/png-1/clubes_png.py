@@ -4,6 +4,9 @@ Decisões aprovadas pelo Guilherme em 24/11/2026, depois de pesquisa a fundo (RS
 - "Lae City": o Lae City Dwellers fundado em 2014 (na NSL desde 2015), rebatizado Toti City em 2018 e Lae City em 2019/20 é
   um clube só, o dos 7 títulos (2015, 2015/16, 2017, 2018, 2019, 2019/20, 2022); o "Lae City Dwellers" que aparece desde
   2022, ao lado do Lae City, é outro clube (fundado em 2021);
+- o "Lae FC" de 2014 (vice) é o Lae City (decisão D-66 d do Guilherme, 09/12/2026, que muda a de 24/11, pela prova nova: o ogol
+  chama o time de 2014 de "Lae City Dwellers FC", com os mesmos 12 jogos, e a Wikipédia en diz que o Lae City é o "formal
+  successor of Lae F.C."; revisão de 03/12, PNG1-002);
 - "Hekari United": PRK Souths United (2006), Hekari Souths United (2007/08-2009/10), Hekari United, PNG Hekari (2026);
 - "Gulf Komara": Erema FC (2015/16) e PRK Gulf Komara (2019, 2019/20);
 - "Madang FC": Madang Flying Fox (2006), Madang Fox / Madang Niupetro Fox (2007/08-2010/11), Madang FC, Madang United (2026);
@@ -18,11 +21,17 @@ Decisões aprovadas pelo Guilherme em 24/11/2026, depois de pesquisa a fundo (RS
   2015/16, Huawei PS United em 2017); "Buang" (Prima Buang em 2017); "Morobe Wawens" (FC Morobe Wawens, Agmark FC Morobe
   Wawens); "Oro FC" (NC Civil Works Oro em 2013; "Oro" sozinho é o clube do México); "Tavur" (West New Britain Tavur em 2013); "Lahi" (Lahi Snax em 2019);
   "Greengold" (NBPOL Greengold Liners em 2019); "Rabaul Radazz"; "FC Kutubu"; "NCD" (National Capital District FC);
-- separados: Lae FC (2014), Morobe Wawens, Besta PNG United, Besta Madang Fighters ("Madang Besta" na RSSSF, 2007/08), Gigira Laitepo United (2015/16, zona
+- separados: Morobe Wawens, Besta PNG United, Besta Madang Fighters ("Madang Besta" na RSSSF, 2007/08), Gigira Laitepo United (2015/16, zona
   sul: franquia nova "com nome parecido", Gigira Amoana em 2017; Wikipédia), Admiralty Palaiau (2014-2015/16) e Admiralty Island (2024-2026), Goroka Gosiha (2015/16) e Goroka FC (2022), Mount Hagen FC (2019) e
   Hagen FC (2022), Markham FC (2019) e Radza FC (Markham, 2022), Aporro Mai (Kutubu, 2019) e FC Kutubu (2019/20); Blue Kumuls
   (Mount Hagen, 2019; não confundir com o Blue Kumuls de Lae, hoje Morobe United) e Ape Aporo (2022: fusão dele com o Aporro Mai);
 - "Central United Port Moresby": o Central United de 2019 (a NZ tem o Central United de Auckland).
+- Admiralty Palaiau (2014-2015/16) e Admiralty Island (2024-2026) seguem separados (decisão D-66 f do Guilherme, 09/12/2026:
+  até achar fonte; revisão de 03/12, PNG1-003). Pesquisa de 09/12: as fontes tratam os dois como o mesmo clube de Manus, que
+  voltou: The National (26/06/2024): "Admiralty FC, returning to the national league", "last competed in the then National
+  Soccer League in 2015"; Wikipédia en: um artigo só ("Admiralty F.C. (Papua New Guinea)", fundado em 2013, dono a Admiralty
+  Peliau Limited, do governo provincial; a PSL 2024 diz "After a nine-year absence, Admiralty Islands return"); ogol: um
+  cadastro só (97876) para 2015, 2015/16 e 2026. Nenhuma fonte fala em clube novo. Levado ao Guilherme para juntar.
 
 Uso: clube(nome, ano) -> nome de exibição (ou None).
 """
@@ -44,7 +53,7 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Welgris Highlanders": ("Mount Hagen", WHI), "Morobe United": ("Lae", MOR), "Rapatona": (POM, NCD),
     "University Inter": (POM, NCD), "Eastern Stars": ("Alotau", "Milne Bay"), "Nabasa United": ("Madang", MAD),
     "Sepik": ("Wewak", "East Sepik"), "Tukoko University": ("Lae", MOR), "Besta PNG United": ("Lae", MOR), "Petro Souths": ("Mendi", SHI), "Bulolo United": ("Bulolo", MOR),
-    "FC Port Moresby": (POM, NCD), "Oro FC": (POM, "Oro"), "Tavur": ("Kimbe", "West New Britain"), "Lae FC": ("Lae", MOR),
+    "FC Port Moresby": (POM, NCD), "Oro FC": (POM, "Oro"), "Tavur": ("Kimbe", "West New Britain"),
     "Admiralty Palaiau": (POM, "Manus"), "Lae City": ("Lae", MOR), "PS United": (POM, NCD), "Gulf Komara": ("Kerema", "Gulf"),
     "Gigira Laitepo United": (POM, CEN), "Goroka Gosiha": ("Goroka", EHI), "Buang": ("Mount Hagen", WHI),
     "Vitis Yamaros": (POM, NCD), "Morobe Wawens": ("Lae", MOR), "FC Momase": ("", MOR),
@@ -85,7 +94,7 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"^(huawei )?eastern stars$", "Eastern Stars", 2008, 2100),
     (r"^(nc civil works )?oro( fc)?$", "Oro FC", 2013, 2100),
     (r"^(west new britain )?tavur$", "Tavur", 2013, 2100),
-    (r"^lae$", "Lae FC", 2014, 2014),
+    (r"^lae$", "Lae City", 2014, 2014),   # o "Lae FC" de 2014 (D-66 d)
     (r"^lae city dwellers$|^toti city$|^lae city$", "Lae City", 2014, 2020),
     (r"^lae city dwellers$", "Lae City Dwellers", 2021, 2100),
     (r"^lae city$", "Lae City", 2021, 2100),

@@ -38,7 +38,8 @@ PENDENCIAS: dict[str, list[str]] = {
         "Ligas regionais de 2023-2025 com divergências entre as fontes (Wikipédia, ogol e RSSSF): explicadas na conferência; "
         "a Central League 2025 tem 89 dos 90 jogos.",
         "Artilheiros: não coletados (a RSSSF lista só em algumas temporadas; a Wikipédia tem nas temporadas recentes).",
-        "Datas: sem data em 1970-1995 (matrizes) e nas ligas regionais de 2022-2024 (matriz da Wikipédia).",
+        "Datas: sem data em 1970-1995 (matrizes), nas ligas regionais de 2022-2024 (matriz da Wikipédia) e em 30 jogos "
+        "regionais de 2025 (o ogol não tem); a final de 1994 sem data (nenhuma fonte achada).",
     ],
     "tah-1": [
         "1948-1967 e 1972-1998 só com o campeão (e o vice em 8 anos): nenhuma fonte aberta tem jogos ou tabelas.",
@@ -69,6 +70,9 @@ PENDENCIAS: dict[str, list[str]] = {
         "(2017-2018) não entram: podem virar competições à parte.",
         "Autores dos gols em poucas temporadas (a RSSSF quase não traz); artilheiros, cartões, estádio e público não coletados.",
         "Cidade desconhecida de alguns clubes regionais de 2019 e 2022 (fica só a província).",
+        "2014: o replay de Admiralty Palaiau x Lae City (1-2) vem da Wikipédia en e do ogol, sem data.",
+        "Admiralty Palaiau (2014-2015/16) e Admiralty Island (2024-2026) separados até decisão: as fontes achadas em 09/12 "
+        "apontam o mesmo clube (ver coleta/png-1/clubes_png.py).",
     ],
     "sol-1": [
         "2000-2002 só com o campeão; 2004 só com a final (W.O.); 2011/12 só a tabela final; 2012/13 não houve.",

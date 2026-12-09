@@ -20,6 +20,14 @@ MATRIZ_NOME: dict[str, str] = {
 
 CORRIGE: dict[tuple, tuple[dict, str] | None] = {
     ("nz01", 322): None,   # "Final [8 Sep, 2:45 pm]": título lido como jogo (a hora parece placar)
+    # finais com a data na página num formato que o leitor não pega (revisão de 03/12, NZL1-004)
+    ("nz93", 224): ({"data": "1993-10-17"}, "data da final na linha de cima (\"Oct 17, McKinlay Park, Auckland\")"),
+    ("nz96", 273): ({"data": "1996-05-19"}, "data da final no aviso de cima (\"Next week - Sunday 19 May 1996\")"),
+    ("nz98", 230): ({"data": "1998-04-18"}, "a página não dá a data; ultimatenzsoccer (\"1998 Grand Final\", Jeremy Ruane): "
+                    "\"Grand Final at Park Island on April 18\" (a de 1994 não está em nenhuma fonte achada)"),
+    ("nz97", 406): ({"data": "1997-04-06"}, "data da final no título (\"6 April 1997 - Grand Final\")"),
+    ("nz01", 326): ({"data": "2001-09-08"}, "data da final no título (\"Final [8 Sep, 2:45 pm]\")"),
+    ("nz03", 349): ({"data": "2003-06-15"}, "data da final na linha de cima (\"(June 15, 14:00, North Harbour Stadium...)\")"),
     ("nz00", 137): ({"visitante": "Miramar"}, "a página põe \"Metro 0-4 Manawatu\", mas os quatro autores (Patrick, George, "
                     "Longley, Bernard) são do Miramar Rangers, e assim Manawatu e Miramar ficam com os 18 jogos da tabela"),
     ("nz97", 224): ({"gv": 0}, "Napier City Rovers 3-2 Waitakere City na página, sem autor dos gols do Waitakere; a tabela da "

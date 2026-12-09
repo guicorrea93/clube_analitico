@@ -10,7 +10,12 @@ from __future__ import annotations
 CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {}
 
 CORRIGE: dict[tuple, tuple[dict, str] | None] = {
-    ("tahiti71", 159): ({"especial": "anulado"}, "resultado não homologado por erro do árbitro; o jogo foi repetido (0-6)"),
+    ("tahiti71", 159): ({"especial": "anulado", "gols_texto": ""},
+                        "resultado não homologado por erro do árbitro; o jogo foi repetido (0-6)"),
+    # o "[Jul 3 or 4]" de cima do replay era lido como autores do jogo anulado e o replay ficava com a data dele (revisão de
+    # 03/12, TAH1-001)
+    ("tahiti71", 161): ({"data": "1971-07-03", "nota": "replay; jogado em 3 ou 4/07 (RSSSF)"},
+                        "data do replay na linha de cima (\"[Jul 3 or 4]\"); antes ficava com a do jogo anulado"),
     ("tahiti2022", 99): ({"especial": "derrota_ambos"}, "a federação deu derrota aos dois clubes (\"awarded 0-0 loss to both\"); "
                          "em campo, 3-0"),
 }

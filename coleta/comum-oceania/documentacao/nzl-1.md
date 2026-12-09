@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 - **Edições:** 55, de 1970 a 2025; 0 sem jogos.
 - **Jogos:** 7480 (7478 com placar); **gols:** 26352; **gols com autor:** 2888 (11%); **cartões:** 0.
-- **Clubes:** 101; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Clubes:** 99; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 55 edições; **tabelas publicadas guardadas para conferência:** 792 linhas.
-- **No banco:** sim; **último commit do pacote:** be5a77d6.
+- **No banco:** ainda não; **último commit do pacote:** be5a77d6.
 - **Observação da competição:** 1ª divisão da Nova Zelândia de 1970 a 2025, uma edição por título, como na lista de campeões nacionais da RSSSF: National Soccer League (1970-1992, pontos corridos), Superclub (1993-1995: ligas regionais, fase nacional e mata-mata), Summer Soccer League (1996-1997/98), North e South Island League com final (1999), National League (2000-2003), NZFC/Premiership (2004/05 a 2020/21, liga e mata-mata) e National League (2022-2025: ligas regionais, fase nacional e final). Desde 1993 o campeão é o da final; 2004 e 2021 não tiveram campeão. Sem jogos só a fase nacional de 1994.
 
 ## 2. Edições, fontes e regras
@@ -58,10 +58,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1970s | 10 | 992 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 1470 | 0% | 0% | 5% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 1933 | 26% | 0% | 28% | 0% | 0% | 0% | 8% | 0.0 |
+| 1990s | 10 | 1933 | 27% | 0% | 28% | 0% | 0% | 0% | 8% | 0.0 |
 | 2000s | 10 | 846 | 100% | 0% | 96% | 0% | 0% | 0% | 80% | 0.0 |
 | 2010s | 10 | 740 | 100% | 0% | 95% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 5 | 1499 | 29% | 0% | 28% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 5 | 1499 | 36% | 0% | 28% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na Oceania: nenhuma fonte em lote tem.
 
@@ -309,9 +309,15 @@ Registradas em `coleta/nzl-1/explicacoes.py`; cada uma também aparece no relat�
 
 - **nz89 · 35:** «4-0*2-1» → «3-0 2-1»: Christchurch United x Manurewa: a matriz traz 4-0 com a nota "other sources give Christchurch vs Manurewa as 3-0"; a tabela da página (e a da Wikipédia) conta 3-0 (o asterisco colado também impedia a leitura da matriz)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 8)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 14)
 
 - **nz01 · 322:** None
+- **nz93 · 224:** ({'data': '1993-10-17'}, 'data da final na linha de cima ("Oct 17, McKinlay Park, Auckland")')
+- **nz96 · 273:** ({'data': '1996-05-19'}, 'data da final no aviso de cima ("Next week - Sunday 19 May 1996")')
+- **nz98 · 230:** ({'data': '1998-04-18'}, 'a página não dá a data; ultimatenzsoccer ("1998 Grand Final", Jeremy Ruane): "Grand Final at Park Island on April 18" (a de 1994 não está em nenhuma fonte achada)')
+- **nz97 · 406:** ({'data': '1997-04-06'}, 'data da final no título ("6 April 1997 - Grand Final")')
+- **nz01 · 326:** ({'data': '2001-09-08'}, 'data da final no título ("Final [8 Sep, 2:45 pm]")')
+- **nz03 · 349:** ({'data': '2003-06-15'}, 'data da final na linha de cima ("(June 15, 14:00, North Harbour Stadium...)")')
 - **nz00 · 137:** ({'visitante': 'Miramar'}, 'a página põe "Metro 0-4 Manawatu", mas os quatro autores (Patrick, George, Longley, Bernard) são do Miramar Rangers, e assim Manawatu e Miramar ficam com os 18 jogos da tabela')
 - **nz97 · 224:** ({'gv': 0}, 'Napier City Rovers 3-2 Waitakere City na página, sem autor dos gols do Waitakere; a tabela da mesma página conta 3-0 (gols do Waitakere e sofridos do Napier 2 a menos)')
 - **nz78 · 34 · Hamilton · Woolston:** ({'gm': 2}, 'a matriz traz Hamilton 3-3 Woolston, mas a tabela da página (igual à da Wikipédia) dá derrota do Hamilton e vitória do Woolston, com um gol a menos do Hamilton: 2-3 (o outro jogo entre os dois, 0-3, não explica a diferença)')
@@ -362,6 +368,9 @@ Decisões (critério: o mesmo clube com outro nome é um clube só; fusão ou fr
 - o time reserva do Wellington Phoenix ("Wellington Phoenix", "Wellington Phoenix U-20") é "Wellington Phoenix Reserves", e
   o do Auckland FC (2025) é "Auckland FC Reserves" (os times principais jogam a A-League, com o agente da Ásia);
 - Wanderers SC (2013/14 e 2014/15) é o time sub-20 da federação.
+- Tauranga City United (2001-2003) é o Tauranga City (fundado em 1964, Tauranga City United de 2000 a 2017) e Takapuna City
+  (1981) é o Takapuna (fundado como Takapuna City AFC em 1964): troca só de nome, na mesma cidade (Wikipédia en; decisão D-66 e
+  do Guilherme, 09/12/2026; revisão de 03/12, NZL1-001 e NZL1-002).
 
 Uso: clube(nome, ano) -> nome de exibição (ou None). ano = ano de início da temporada.
 ```
@@ -379,7 +388,14 @@ Uso: clube(nome, ano) -> nome de exibição (ou None). ano = ano de início da t
 - Autores dos gols só de 1993-2007/08 (parte); de 2008/09 em diante só a página de cada jogo do ogol tem (não baixada).
 - Ligas regionais de 2023-2025 com divergências entre as fontes (Wikipédia, ogol e RSSSF): explicadas na conferência; a Central League 2025 tem 89 dos 90 jogos.
 - Artilheiros: não coletados (a RSSSF lista só em algumas temporadas; a Wikipédia tem nas temporadas recentes).
-- Datas: sem data em 1970-1995 (matrizes) e nas ligas regionais de 2022-2024 (matriz da Wikipédia).
+- Datas: sem data em 1970-1995 (matrizes), nas ligas regionais de 2022-2024 (matriz da Wikipédia) e em 30 jogos regionais de 2025 (o ogol não tem); a final de 1994 sem data (nenhuma fonte achada).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/nzl-1.md`):
+
+- NZL1-001 (media) E clube duplicado — 2001-2003; 2024-2025: Wikipédia en "Tauranga City AFC": fundado em 1964, chamou-se Tauranga City United de 2000 a 2017 e voltou a Tauranga City AFC; mesmo clube, mesma cidade (plano 2.2: troca de nome na mesma cidade = mesmo clube) | SUGESTÃO
+- NZL1-002 (media) E clube duplicado — 1981; 2022-2023: Wikipédia en "Takapuna AFC": "founded as Takapuna City AFC in 1964... entered the New Zealand National Soccer League for the first time in 1981"; mesmo clube | SUGESTÃO: um clube só ("Takapuna"); fonte: https://en.wikipe
+- NZL1-003 (baixa) C datas (falta) — 2025: O calendário do ogol que a coleta já baixou (data/coleta/nzl-1/ogol/2025.json) tem 102 desses jogos com o mesmo mando e placar, com data (e 2 de 2022) | SUGESTÃO: pôr a data do ogol quando mandante, visitante e placar ba
+- NZL1-004 (baixa) C finais (data e prorrogação) — 1993, 1994, 1996, 1996/97, 1997/98, 2001, 2003; 1993, 2012/13, 2015/16, 2024: RSSSF nz93/nz94/nz97/nz01/nz03 só dão o estádio; Wikipédia fr (palmarès) marca "a.p." em 1993, 2012/13 e 2015/16; RSSSF nz2024 e Wikipédia en 2024 "[aet]" | SUGESTÃO: observação "após prorrogação" nessas 4 finais; datas 
 
 ## 10. Arquivos e comandos
 

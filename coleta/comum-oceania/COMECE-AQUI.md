@@ -31,18 +31,18 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 
 | Competição | Edições | Jogos | Clubes | Commit do pacote | No banco |
 |---|---|---|---|---|---|
-| `nzl-1` Neozelandês | 55 (1970–2025) | 7.480 | 101 | d7a6379 | não |
+| `nzl-1` Neozelandês | 55 (1970–2025) | 7.480 | 99 | d7a6379 | não |
 | `tah-1` Taitiano | 79 (1948–2025/26; 31 com jogos) | 2.647 | 35 | 82549d6 | não |
-| `ncl-1` Neocaledônio | 76 (1950–2026, sem 1955 e 2024; 36 com jogos) | 2.472 | 63 | 8f154e1 | não |
-| `fij-1` Fijiano | 50 (1977–2026; 28 com jogos) | 2.177 | 17 | 8fa059a | não |
-| `png-1` Papua-Nova-Guineense | 19 (2006–2026, sem 2021) | 1.336 | 78 | 60aaa017 | não |
+| `ncl-1` Neocaledônio | 76 (1950–2026, sem 1955 e 2024; 36 com jogos) | 2.473 | 63 | 8f154e1 | não |
+| `fij-1` Fijiano | 50 (1977–2026; 28 com jogos) | 2.175 | 17 | 8fa059a | não |
+| `png-1` Papua-Nova-Guineense | 19 (2006–2026, sem 2021) | 1.337 | 77 | 60aaa017 | não |
 | `sol-1` Salomonense | 25 (2000–2025, sem 2012/13; 21 com jogos) | 1.464 | 62 | "Campeonato Salomonense (sol-1)", no GitHub | não |
 | `van-1` Vanuatuense | 16 (2010–2026, sem 2017 e 2022; duas em 2023) | 259 | 78 | "Campeonato Vanuatuense (van-1)" | não |
 | `cok-1` Cookense | 53 (1950–2026; 1950-1991 não oficiais; 28 com jogos) | 817 | 11 | "Campeonato Cookense (cok-1)" | não |
 | `sam-1` Samoano | 36 (1979–2026, sem 1986-96; 23 com jogos) | 1451 | 41 | "Campeonato Samoano (sam-1)" | não |
 
 Números de gols, conferência e cobertura: `coleta/comum-oceania/documentacao/` (gerada por `documentar.py`). Detalhe edição a
-edição: `docs/coleta/nzl-1.md`.
+edição: `docs/coleta/nzl-1.md`. Números de 09/12, depois das correções da revisão de 03/12 (item 12 abaixo).
 
 ## 3. De onde continuar
 
@@ -98,6 +98,13 @@ Depois da fase 1 inteira: fase 2 (copas nacionais, `<pais>-copa`) na mesma ordem
    recado no fim de `docs/coleta/pedidos-oceania.md`. **Próxima: Samoa Americana (`asa-1`)**, com pesquisa a fundo e escopo
    antes.
 11. Depois, na ordem do ranking (tabela acima): `tga-1`; Tuvalu e Kiribati só no fim.
+12. **09/12 — correções da revisão de 03/12** (plano em `docs/revisao/plano-coleta-oceania.md`, 14 ids; o Guilherme mandou
+   fazer o bloco "Antes da próxima coleta" antes da `asa-1` e seguir o plano de cima para baixo): todos tratados; as 9 ligas
+   reimportadas (mesmos jogos, salvo os ids) e testadas; varreduras da revisão rodadas nos bancos de teste (389 -> 361
+   alertas); ids e o que ficou aberto no fim de `docs/coleta/pedidos-oceania.md`. Os pacotes publicados de 6 ligas eram de
+   uma versão anterior do leitor comum: a reimportação trouxe as datas de título e os autores em duas linhas que o commit
+   "correções do plano único" já tinha no código. **Esperando o Guilherme:** juntar Admiralty Palaiau e Admiralty Island
+   (as fontes dizem que é o mesmo clube; D-66 f mandou separar até achar fonte). Depois: `asa-1` (escopo antes).
 
 ### Decisões do Guilherme (23/11)
 
@@ -127,7 +134,8 @@ Depois da fase 1 inteira: fase 2 (copas nacionais, `<pais>-copa`) na mesma ordem
   Premier League" rebelde de 2017-2018 fora; Lae City Dwellers (2014) = Toti City = "Lae City" (os 7 títulos), e o "Lae City
   Dwellers" de 2021 é outro clube; o Hekari aparece como "Hekari United" (PRK Souths, Hekari Souths, PNG Hekari no histórico);
   Gulf Komara = Erema; Morobe United = Gigira Laitepo = Welgris Morobe United; Madang FC = Madang Flying Fox; Rapatona = CMSS
-  Rapatona Tigers; Morobe Wawens, Lae FC e Besta PNG United separados; "Central United Port Moresby" (homônimo da NZ).
+  Rapatona Tigers; Morobe Wawens e Besta PNG United separados; "Central United Port Moresby" (homônimo da NZ). O "Lae FC"
+  de 2014 é o Lae City (D-66 d, 09/12/2026, muda a decisão de 24/11 pela prova nova do ogol e da Wikipédia).
   Na coleta (pesquisa na Wikipédia, mesma linha das decisões): Morobe United vem do Tuguba Laitepo Blue Kumuls (2006) e do
   Morobe Kumuls (2007/08); o "Gigira Laitepo United" de 2015/16 (zona sul) é outra franquia; Southern Strikers = Port Moresby
   Strikers; o "Besta PNG FA Under-20" (2009/10, 2010/11) é o Besta PNG United; "Madang Besta" (2007/08) = Besta Madang
@@ -264,6 +272,15 @@ módulos de cada competição está em `coleta/comum-sulamerica/COMECE-AQUI.md`,
   de resultados às vezes erradas ou incompletas (2023-2025): confira com a tabela da RSSSF antes de usar.
 - **ogol**: o calendário de uma edição pode juntar ligas regionais e fase nacional (NZ 2025): separe pelos clubes de cada
   grupo e pela data do primeiro jogo entre regiões.
+- **Revisão de 03/12 (09/12), vale para todas as ligas:**
+  - data com "?" ("[May 18?]") era descartada e o jogo de baixo herdava a data do anterior (o "?" ia até para os autores):
+    o leitor comum aceita e põe "data aproximada (RSSSF)" na observação; o ano da data não passa de `ano_fim`;
+  - "ida e volta numa linha" desdobrada em `ler.linhas` (ncl-1, sam-1) empurra as linhas de baixo: os trechos de
+    `edicoes.py` e as chaves de `CONSERTA_TEXTO`/`CORRIGE` usam a numeração já desdobrada (Nova Caledônia 1998 perdia a final);
+  - clube excluído no fim da tabela com "-." (Samoa): `ler.linhas` numera e marca "[excluído]", o importador põe a nota;
+  - jogo que a página não tem (replay de PNG 2014): `explicacoes.JOGOS_FORA_DA_PAGINA`, com fonte e motivo; a tabela da
+    página corrigida pelo `CONSERTA_TEXTO`;
+  - antes de comparar, confira se o pacote publicado foi gerado pelo código atual (reimporte com o código do commit).
 - **Fiji (24/11):**
   - os times da liga são as associações dos distritos ("Ba", "Nadi"...); a página traz junto copas, campeonato de clubes e
     ligas locais: `edicoes._trecho` acha o começo (o 1º título seguido de tabela ou rodada; o índice do topo repete os

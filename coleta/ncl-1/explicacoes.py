@@ -17,6 +17,13 @@ CORRIGE: dict[tuple, tuple[dict, str] | None] = {
                        "vitória dada ao Kirikitr (o Mont-Dore escalou jogador suspenso); em campo, 1-1, e a tabela conta esses gols"),
     ("newcal2011", 139): ({"especial": "wo_m", "gm": 0, "gv": 4}, "vitória dada ao Hienghène sem gols (\"awarded 0-0 win\"); "
                           "em campo, 0-4"),
+    # 2001, volta da semifinal Baco x Poya: abandonada e jogada de novo (revisão de 03/12, NCL1-002)
+    ("newcal01", 54): ({"especial": "anulado"}, "abandonado na prorrogação por falta de luz (\"abd in extra time due to poor "
+                       "light\"); o replay de 03/11 vale"),
+    ("newcal01", 57): ({"data": "2001-11-03"}, "replay da volta da semifinal, em Koné (\"Second Leg Replay [Koné, Nov 3]\"); "
+                       "antes ficava com a data do jogo abandonado"),
+    ("newcal01", 60): ({"data": "2001-11-18"}, "data aproximada da final (\"[Stade Numa-Daly, Nouméa, Nov 18?]\"; o leitor não "
+                       "acha a data depois do estádio)"),
 }
 
 TABELAS_FORA: dict[tuple[str, int], str] = {

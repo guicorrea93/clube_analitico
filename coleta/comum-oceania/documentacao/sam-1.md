@@ -7,8 +7,8 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Edições:** 36, de 1979 a 2026; 13 sem jogos.
 - **Jogos:** 1451 (1440 com placar); **gols:** 7306; **gols com autor:** 23 (0%); **cartões:** 0.
 - **Clubes:** 41; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 36 edições; **tabelas publicadas guardadas para conferência:** 243 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **Classificação final:** 36 edições; **tabelas publicadas guardadas para conferência:** 249 linhas.
+- **No banco:** ainda não; **último commit do pacote:** 50978005.
 - **Observação da competição:** 1ª divisão de Samoa: a Samoa National League (a liga de Upolu, a ilha da capital; Upolu Premier League desde 2014/15), de 1979 a 2026, uma edição por título, como na lista de campeões da RSSSF (1986-1996 sem campeão conhecido). Até 2008 quase só o campeão ou parte dos jogos; jogos completos em 2004, 2009/10, 2010/11 e de 2018 em diante.
 
 ## 2. Edições, fontes e regras
@@ -40,7 +40,7 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 11.
 - **Edições com alguma tabela divergente** (1; motivo no relatório, na edição): 2009/10.
 - **Edições sem tabela para conferir** (24): 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2005, 2006, 2007, 2008, 2011/12, 2012/13, 2013/14, 2014/15, 2016, 2017.
-- **Edições com menos jogos que o esperado:** 2009/10 (103 de 100), 2018 (121 de 115), 2024 (93 de 76).
+- **Edições com menos jogos que o esperado:** 2009/10 (103 de 111).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -116,16 +116,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2006: só o campeão (sem jogos nem tabela)
 - 2007: jogos incompletos: pontos corridos + final; 3 pontos por vitória, 1 por empate e 0 por derrota
 - 2008: jogos incompletos: pontos corridos; 3 pontos por vitória, 1 por empate e 0 por derrota
-- 2009/10 a 2010/11: pontos corridos (10 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota
+- 2009/10: pontos corridos (12 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota
+- 2010/11: pontos corridos (10 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota
 - 2011/12: só o campeão (sem jogos nem tabela)
 - 2012/13: só a tabela final (sem jogos); 3 pontos por vitória
 - 2013/14: só o campeão (sem jogos nem tabela)
 - 2014/15 a 2017: jogos incompletos: pontos corridos (12 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota
-- 2018: pontos corridos (11 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota
-- 2019: pontos corridos (12 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota
+- 2018 a 2019: pontos corridos (12 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota
 - 2020: fase regular (12 clubes) + quartas de final + semifinais + 3º lugar + final; 3 pontos por vitória, 1 por empate e 0 por derrota
 - 2021 a 2023: pontos corridos (12 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota
-- 2024: fase regular (9 clubes) + fase de grupos (8 clubes) + semifinais + final; 3 pontos por vitória, 1 por empate e 0 por derrota
+- 2024: fase regular (12 clubes) + fase de grupos (8 clubes) + semifinais + final; 3 pontos por vitória, 1 por empate e 0 por derrota
 - 2025: fase regular (12 clubes) + grupo do título (8 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota
 - 2026: pontos corridos (10 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota
 
@@ -295,6 +295,11 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 - 2005: o Tuanaimoto Breeze tratado como o Lepea (decisão do Guilherme; a RSSSF de 2005 tem dúvida e o ogol separa).
 - 2026: a Wikipédia em espanhol dá o Lupe ole Soaga; vale a RSSSF (Vaipuna).
 - Cidade (vila) desconhecida de vários clubes; autores dos gols só em 2004; artilheiros, cartões, estádio e público não coletados.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/sam-1.md`):
+
+- SAM1-001 (media) B classificação (excluídos) — 2009/10; 2018; 2024: RSSSF lista todos no fim da tabela com "-.": samoa2010 "Central United 11 2 0 9 20-44 6", "USP 11 0 1 10 12-42 1"; samoa2018 "Vaimoso 11 0 0 11 6-75 0 Relegated"; samoa2025 "Kiwi 11 5 0 6 21-20 15 Excluded", "Sogi 11 4 0
+- SAM1-002 (media) B classificação (critério 2024) — 2024: RSSSF samoa2025: "Vaipuna reportedly overall champions based on aggregate table of all stages"; somando fase regular e grupos do Top-8: Vaipuna 46 pts (saldo +114), Vaivase-Tai 46 (+67), Lupe 39 | SUGESTÃO: classificação
 
 ## 10. Arquivos e comandos
 

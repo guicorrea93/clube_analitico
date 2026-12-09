@@ -330,3 +330,56 @@ Pedido: recarregar `nzl-1`, `tah-1`, `ncl-1`, `fij-1`, `png-1` e `sol-1` no pró
 7. **Onde a revisão deve olhar primeiro:** 2005 (Tuanaimoto Breeze = Lepea); 2024 (campeão pela tabela somada x final);
    2026 (a Wikipédia em espanhol dá o Lupe ole Soaga); o Titavi e o sub-20 de 2000; a ordem dos eliminados em 2020 e 2024.
 8. **Próxima competição:** Samoa Americana (`asa-1`), pela ordem do ranking FIFA, com pesquisa a fundo e escopo antes.
+
+## Correções da revisão de 03/12 — plano inteiro (`plano-coleta-oceania.md`, 14 ids) — 09/12/2026
+
+**Antes da próxima coleta (leitor comum, as 9 ligas):**
+- FIJ1-002: data com "?" ("[May 18?]") agora vale, com "data aproximada (RSSSF)" na observação: 57 jogos em 7 ligas
+  (tah-1 24, fij-1 14, ncl-1 6, sol-1 6, cok-1 5, png-1 1, van-1 1); o "?" que ia para os autores saiu (17 jogos).
+- Ano pela janela da temporada: a virada de ano não passa de `ano_fim`. Conferido: nenhum jogo fora de
+  `ano_inicio..ano_fim`, salvo a decisão de Vanuatu 2016, jogada de fato em 17/02/2017 (a página diz "[Feb 17, 2017]").
+- SAM1-001: excluídos no fim da tabela com a nota "excluído no meio da liga (os jogos valeram)": 2009/10 Central United e
+  USP, 2018 Vaimoso, 2024 Kiwi, Sogi e Faleasi'u; o formato passou a contar 12 clubes nessas edições.
+
+**Errado no ar:**
+- NCL1-001: Nova Caledônia 1998 com a final AS Poum 4-2 JS Traput; a volta Baco 1-0 Traput voltou para a semifinal; JS
+  Baco e Wé-Luécilla "eliminado: semifinal".
+
+**Resto do plano:**
+- NCL1-002: 2001, volta da semifinal Baco x Poya abandonada vira "n/p" (com o motivo); o replay Baco 3-2 Poya em
+  03/11/2001; e a final de 2001 ganhou a data aproximada (18/11, "Nov 18?" depois do estádio).
+- SAM1-002 (D-32 c): Samoa 2024, classificação = tabela somada de todas as fases (fase regular, grupos do Top-8 e
+  mata-mata; empate nos pênaltis = empate): Vaipuna 48, Vaivase-Tai 47, Lupe ole Soaga 43 (o vice continua o Lupe,
+  finalista); excluídos no fim.
+- PNG1-001: 2014, replay Admiralty Palaiau 1-2 Lae City (sem data; placar pela diferença entre a tabela da Wikipédia en e a
+  da RSSSF, igual ao ogol); o abandonado de 05/04 fica "abd"; a tabela da fase regular com 12 jogos para os dois (Lae City
+  7-1-4 20-18 22, Admiralty 2-4-6 16-26 10) e a conferência de 2014 sem divergência.
+- PNG1-002 (D-66 d): o "Lae FC" de 2014 é o Lae City; vice de 2014 = Lae City, com a nota na edição (77 clubes).
+- PNG1-003 (D-66 f): seguem separados. Pesquisa de 09/12: as fontes dizem que é o mesmo clube, que voltou em 2024 (The
+  National, 26/06/2024: "Admiralty FC, returning to the national league", "last competed in the then National Soccer League
+  in 2015"; Wikipédia en: um artigo só, fundado em 2013; ogol: um cadastro só, 97876); nenhuma fala em clube novo. Anotado em
+  `coleta/png-1/clubes_png.py`. **Pergunta ao Guilherme: juntar?**
+- FIJ1-001: Fiji 2004, os 2 jogos repetidos de 19/09 (fiji04:249 e :250) saíram (2.175 jogos).
+- NZL1-001 e NZL1-002 (D-66 e): Tauranga City United = Tauranga City; Takapuna City = Takapuna (99 clubes).
+- NZL1-003: Northern League 2025 com a data do ogol quando mandante, visitante e placar batem e o jogo é único antes da fase
+  nacional: 102 jogos (ficam 30 sem data). Os 2 de 2022 que a revisão contava eram da fase nacional (mesmo par e placar):
+  ficam sem data.
+- NZL1-004: datas das finais de 1993, 1996, 1996/97, 2001 e 2003 (estavam na página em formato que o leitor não pegava) e de
+  1997/98 (18/04/1998, ultimatenzsoccer); "após prorrogação" na observação de todo jogo com "[aet]" (15, entre eles as finais
+  de 1993, 2012/13, 2015/16 e 2024). Aberto: a final de 1994 sem data (nenhuma fonte achada).
+- TAH1-001: Taiti 1971, replay Manu-Ura 0-6 Punaruu em 03/07/1971 ("3 ou 4/07 (RSSSF)"); o "Jul 3 or 4" saiu dos autores
+  do jogo anulado.
+
+**Também nesta reimportação:** os pacotes publicados de nzl-1, tah-1, ncl-1, fij-1, png-1 e sol-1 eram de uma versão
+anterior do leitor comum; com o código já commitado, ganharam datas de título ("Final [Sep 8]", "Moved Match [Apr 16]"; ncl-1
+51 jogos a menos sem data, tah-1 10) e os autores em duas linhas (png-1 +38 gols com autor, sol-1 +7). Os mesmos jogos.
+
+**Varreduras** (`revisao/tela/varredura.py` e `datas_repetidas.py`, copiadas para as 9 ligas e rodadas no banco de teste de
+cada uma, porque o `db/futebol.db` de hoje não tem a Oceania): 389 -> 361 alertas (saem os jogos repetidos de fij, ncl e tah,
+os "pódio x final" da NZ e parte dos "2 jogos no mesmo dia"). Três novos, explicados: Samoa 2024 "classificação x final" e
+"semifinalista fora do top 4" (efeito da D-32 c: a tabela somada põe o Vaivase-Tai em 2º e o Fa'atoia em 5º); Taiti 2005/06
+Tefana com 2 jogos em 03/06/2006 (a página dá "[Jun 3]" e "[Jun 3?]"). Datas repetidas: 21 edições.
+
+**Para o agente 1:** recarregar as 9 ligas (nzl-1, tah-1, ncl-1, fij-1, png-1, sol-1, van-1, cok-1, sam-1); clubes que somem:
+"Takapuna City", "Tauranga City United" e "Lae FC" (PNG); fonte nova numa partida: "Wikipédia (en) + ogol" (png-1 2014).
+Escudos (NZL1-005, SOL1-001, VAN1-001, SAM1-004) são do agente 1.

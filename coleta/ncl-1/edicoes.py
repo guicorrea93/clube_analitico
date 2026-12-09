@@ -67,7 +67,9 @@ _PAGINAS: dict[str, tuple] = {
     "1984": ([("newcal84", 14, 18, FINAL, "")], None),
     "1985": ([("newcal85", 15, 19, ELIM, ""), ("newcal85", 19, 23, SEMI, ""), ("newcal85", 23, 27, FINAL, "")], None),
     "1997": ([("newcal97", 19, 22, SEMI, ""), ("newcal97", 22, 26, FINAL, "")], None, "", _PARCIAL),
-    "1998": ([("newcal98", 15, 19, SEMI, ""), ("newcal98", 19, 22, FINAL, "")], None),
+    # 1998: linhas já com a ida e volta desdobrada (ler.linhas põe uma linha a mais por jogo; antes a "Final" pegava a volta
+    # da semifinal e cortava a final; revisão de 03/12, NCL1-001)
+    "1998": ([("newcal98", 15, 21, SEMI, ""), ("newcal98", 21, 23, FINAL, "")], None),
     "1999": ([("newcal99", 99, 115, QUARTAS, ""), ("newcal99", 115, 125, SEMI, ""), ("newcal99", 125, 129, FINAL, "")], _421),
     "2000": ([("newcal00", 20, 34, QUARTAS, ""), ("newcal00", 34, 46, SEMI, ""), ("newcal00", 46, 50, FINAL, "")], _421),
     "2001": ([("newcal01", 33, 46, QUARTAS, ""), ("newcal01", 46, 59, SEMI, ""), ("newcal01", 59, 63, FINAL, "")], _421),

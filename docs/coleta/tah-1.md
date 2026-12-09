@@ -18,6 +18,7 @@ Gerado por `python coleta/tah-1/importar.py`. Pacote em `data/coleta/tah-1/pacot
 ## Correções e decisões
 
 - `tahiti71 / 159`: resultado não homologado por erro do árbitro; o jogo foi repetido (0-6).
+- `tahiti71 / 161`: data do replay na linha de cima ("[Jul 3 or 4]"); antes ficava com a do jogo anulado.
 - `tahiti2022 / 99`: a federação deu derrota aos dois clubes ("awarded 0-0 loss to both"); em campo, 3-0.
 - Jogos anulados e repetidos: a página lista os dois; o anulado entra como não disputado (`n/p`), com o placar na observação.
 

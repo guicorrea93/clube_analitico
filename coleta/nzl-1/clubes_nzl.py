@@ -18,6 +18,9 @@ Decisões (critério: o mesmo clube com outro nome é um clube só; fusão ou fr
 - o time reserva do Wellington Phoenix ("Wellington Phoenix", "Wellington Phoenix U-20") é "Wellington Phoenix Reserves", e
   o do Auckland FC (2025) é "Auckland FC Reserves" (os times principais jogam a A-League, com o agente da Ásia);
 - Wanderers SC (2013/14 e 2014/15) é o time sub-20 da federação.
+- Tauranga City United (2001-2003) é o Tauranga City (fundado em 1964, Tauranga City United de 2000 a 2017) e Takapuna City
+  (1981) é o Takapuna (fundado como Takapuna City AFC em 1964): troca só de nome, na mesma cidade (Wikipédia en; decisão D-66 e
+  do Guilherme, 09/12/2026; revisão de 03/12, NZL1-001 e NZL1-002).
 
 Uso: clube(nome, ano) -> nome de exibição (ou None). ano = ano de início da temporada.
 """
@@ -105,10 +108,8 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Southland": ("Invercargill", "Southland"),
     "Stop Out": ("Lower Hutt", "Wellington"),
     "Takapuna": ("Auckland", "Auckland"),
-    "Takapuna City": ("Auckland", "Auckland"),
     "Tasman United": ("Nelson", "Nelson"),
     "Tauranga City": ("Tauranga", "Bay of Plenty"),
-    "Tauranga City United": ("Tauranga", "Bay of Plenty"),
     "Tawa": ("Wellington", "Wellington"),
     "Team Otago": ("Dunedin", "Otago"),
     "Team Wellington": ("Wellington", "Wellington"),
@@ -177,8 +178,8 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"^northern( hearts)?$", "Northern Hearts", 1999, 1999),
     (r"^(otago|otago united|southern united)$", "Southern United", 2004, 2100),
     (r"^porirua (utd|united)$", "Porirua United", 1970, 2100),
-    (r"^takapuna$", "Takapuna", 2000, 2100),
-    (r"^taurana$|^tauranga( city( united)?)?$", "Tauranga City United", 2001, 2003),
+    (r"^takapuna( city)?$", "Takapuna", 1970, 2100),   # Takapuna City AFC (1981) = Takapuna AFC (D-66 e)
+    (r"^taurana$|^tauranga( city( united)?)?$", "Tauranga City", 2001, 2003),   # Tauranga City United (2000-2017) (D-66 e)
     (r"^tauranga city( utd| united)?$", "Tauranga City", 2004, 2100),
     (r"^team otago$", "Team Otago", 1990, 2003),
     (r"^(team )?wellington$", "Team Wellington", 2004, 2100),

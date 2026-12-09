@@ -12,6 +12,9 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {}
 CORRIGE: dict[tuple, tuple[dict, str] | None] = {
     # 2000: a página não sabe o adversário ("Tavua/Lautoka" = Tavua ou Lautoka): os três jogos ficam de fora
     ("fiji00", 56): None, ("fiji00", 57): None, ("fiji00", 167): None, ("fiji00", 168): None,
+    # 2004: a página repete no fim da rodada 20 os dois jogos de 19/09 que já estão na rodada 10 (adiados para essa data): mesmo
+    # jogo, mesmo mando, mesmo dia; fica o da rodada 10 (revisão de 03/12, FIJ1-001)
+    ("fiji04", 249): None, ("fiji04", 250): None,
     ("fiji09", 134): ({"gm_of": None, "gv_of": None, "especial": ""}, "a página traz Tavua 1-1 Labasa \"possibly awarded 2-0\"; a "
                       "tabela conta o empate"),
     ("fiji2010", 228): ({"gm_of": None, "gv_of": None, "especial": ""}, "Lautoka 1-1 Rewa: dado 2-0 ao Lautoka em 11/03/2011 e "

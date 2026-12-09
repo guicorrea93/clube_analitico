@@ -374,7 +374,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0029,2015/16,Fase regular,,8,2015-10-10,,Real Kakamora,Malaita Kingz,1,5,,,,,,,RSSSF,rsssf:solom2016:105|ogol:4898107,,
 2015-16-0030,2015/16,Fase regular,,8,2015-10-11,,West Honiara,Marist,1,1,,,,,,,RSSSF,rsssf:solom2016:107|ogol:4898108,,
 2015-16-0031,2015/16,Fase regular,,8,2015-10-11,,FC Guadalcanal,KOSSA,0,2,,,,,,,RSSSF,rsssf:solom2016:108|ogol:4898109,,
-2015-16-0032,2015/16,Fase regular,,8,2015-10-11,,Solomon Warriors,Koloale,8,0,,,,,,,RSSSF,rsssf:solom2016:110,,
+2015-16-0032,2015/16,Fase regular,,8,2015-10-21,,Solomon Warriors,Koloale,8,0,,,,,,,RSSSF,rsssf:solom2016:110,,data aproximada (RSSSF)
 2015-16-0033,2015/16,Fase regular,,9,2015-10-17,,Solomon Warriors,Real Kakamora,5,1,,,,,,,RSSSF,rsssf:solom2016:115|ogol:4898111,,
 2015-16-0034,2015/16,Fase regular,,9,2015-10-17,,Koloale,West Honiara,2,0,,,,,,,RSSSF,rsssf:solom2016:116|ogol:4898112,,
 2015-16-0035,2015/16,Fase regular,,9,2015-10-18,,Malaita Kingz,FC Guadalcanal,6,1,,,,,,,RSSSF,rsssf:solom2016:118|ogol:4898113,,
@@ -431,8 +431,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0004,2016,Fase única,,1,2016-08-07,,FC Guadalcanal,Malaita Kingz,0,3,,,,,,,RSSSF,rsssf:solom2017:43,,
 2016-0005,2016,Fase única,,2,2016-08-13,,Solomon Warriors,Real Kakamora,5,0,,,,,,,RSSSF,rsssf:solom2017:48,,
 2016-0006,2016,Fase única,,2,2016-08-13,,Marist,FC Guadalcanal,11,1,,,,,,,RSSSF,rsssf:solom2017:49,,
-2016-0007,2016,Fase única,,2,2016-08-13,,Malaita Kingz,West Honiara,7,0,,,,,,,RSSSF,rsssf:solom2017:51,,
-2016-0008,2016,Fase única,,2,2016-08-13,,Western United,Koloale,11,1,,,,,,,RSSSF,rsssf:solom2017:53,,
+2016-0007,2016,Fase única,,2,2016-08-17,,Malaita Kingz,West Honiara,7,0,,,,,,,RSSSF,rsssf:solom2017:51,,data aproximada (RSSSF)
+2016-0008,2016,Fase única,,2,2016-09-14,,Western United,Koloale,11,1,,,,,,,RSSSF,rsssf:solom2017:53,,data aproximada (RSSSF)
 2016-0009,2016,Fase única,,3,2016-08-20,,Marist,Solomon Warriors,1,0,,,,,,,RSSSF,rsssf:solom2017:58,,
 2016-0010,2016,Fase única,,3,2016-08-20,,KOSSA,Western United,0,0,,,,,,,RSSSF,rsssf:solom2017:59,,
 2016-0011,2016,Fase única,,3,2016-08-21,,Koloale,Real Kakamora,4,3,,,,,,,RSSSF,rsssf:solom2017:61,,
@@ -457,7 +457,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0030,2016,Fase única,,8,2016-09-24,,Malaita Kingz,Koloale,0,0,,,,,,,RSSSF,rsssf:solom2017:104,,
 2016-0031,2016,Fase única,,8,2016-09-25,,Marist,Western United,2,2,,,,,,,RSSSF,rsssf:solom2017:106,,
 2016-0032,2016,Fase única,,8,2016-09-25,,Solomon Warriors,FC Guadalcanal,3,0,,,,,,,RSSSF,rsssf:solom2017:107,,
-2016-0033,2016,Fase única,,9,,,Malaita Kingz,Solomon Warriors,3,1,,,,,,,RSSSF,rsssf:solom2017:112,,
+2016-0033,2016,Fase única,,9,2016-09-14,,Malaita Kingz,Solomon Warriors,3,1,,,,,,,RSSSF,rsssf:solom2017:112,,data aproximada (RSSSF)
 2016-0034,2016,Fase única,,9,2016-10-01,,West Honiara,Koloale,2,3,,,,,,,RSSSF,rsssf:solom2017:114,,
 2016-0035,2016,Fase única,,9,2016-10-01,,KOSSA,Marist,0,2,,,,,,,RSSSF,rsssf:solom2017:115,,
 2016-0036,2016,Fase única,,9,2016-10-01,,Western United,Real Kakamora,6,2,,,,,,,RSSSF,rsssf:solom2017:116,,
@@ -471,7 +471,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0044,2016,Fase única,,11,2016-10-23,,Malaita Kingz,Koloale,1,0,,,,,,,RSSSF,rsssf:solom2017:146,,
 2016-0045,2016,Fase única,,12,2016-10-12,,KOSSA,FC Guadalcanal,2,1,,,,,,,RSSSF,rsssf:solom2017:151,,
 2016-0046,2016,Fase única,,12,2016-10-26,,Real Kakamora,West Honiara,7,1,,,,,,,RSSSF,rsssf:solom2017:153,,
-2016-0047,2016,Fase única,,12,2016-10-26,,Koloale,Solomon Warriors,0,4,,,,,,,RSSSF,rsssf:solom2017:155,,
+2016-0047,2016,Fase única,,12,2016-11-15,,Koloale,Solomon Warriors,0,4,,,,,,,RSSSF,rsssf:solom2017:155,,data aproximada (RSSSF)
 2016-0048,2016,Fase única,,12,2016-12-01,,Malaita Kingz,Western United,1,4,,,,,,,RSSSF,rsssf:solom2017:157,,
 2016-0049,2016,Fase única,,13,2016-11-19,,Real Kakamora,Malaita Kingz,0,2,,,,,,,RSSSF,rsssf:solom2017:162,,
 2016-0050,2016,Fase única,,13,2016-11-19,,Marist,West Honiara,2,1,,,,,,,RSSSF,rsssf:solom2017:163,,
@@ -481,7 +481,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0054,2016,Fase única,,14,2016-11-26,,Western United,Solomon Warriors,1,1,,,,,,,RSSSF,rsssf:solom2017:172,,
 2016-0055,2016,Fase única,,14,2016-12-04,,KOSSA,Koloale,3,0,,,awd,,,,RSSSF,rsssf:solom2017:174,,jogo não disputado: placar dado pela federação
 2016-0056,2016,Fase única,,14,2016-12-08,,Marist,Malaita Kingz,3,1,,,,,,,RSSSF,rsssf:solom2017:176,,
-2016-0057,2016,Fase única,,15,,,Malaita Kingz,FC Guadalcanal,2,0,,,,,,,RSSSF,rsssf:solom2017:181,,
+2016-0057,2016,Fase única,,15,2016-11-15,,Malaita Kingz,FC Guadalcanal,2,0,,,,,,,RSSSF,rsssf:solom2017:181,,data aproximada (RSSSF)
 2016-0058,2016,Fase única,,15,2016-11-30,,KOSSA,Real Kakamora,4,2,,,,,,,RSSSF,rsssf:solom2017:183,,
 2016-0059,2016,Fase única,,15,2016-12-07,,West Honiara,Solomon Warriors,3,13,,,,,,,RSSSF,rsssf:solom2017:185,,
 2016-0060,2016,Fase única,,15,2016-12-08,,Koloale,Marist,0,3,,,awd,,,,RSSSF,rsssf:solom2017:187,,jogo não disputado: placar dado pela federação

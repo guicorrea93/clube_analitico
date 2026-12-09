@@ -60,6 +60,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2009/10,8,Togafuafua,20,5,1,14,37,80,16,,,"RSSSF (samoa2010, linha 22)",
 2009/10,9,Moata'a,20,4,3,13,24,42,15,,,"RSSSF (samoa2010, linha 22)",
 2009/10,10,Lepea,20,5,0,15,28,65,15,,,"RSSSF (samoa2010, linha 22)",
+2009/10,11,Central United (Samoa),11,2,0,9,20,44,6,,,"RSSSF (samoa2010, linha 22)",excluído no meio da liga (os jogos valeram)
+2009/10,12,USP,11,0,1,10,12,42,1,,,"RSSSF (samoa2010, linha 22)",excluído no meio da liga (os jogos valeram)
 2010/11,1,Kiwi,18,15,3,0,61,13,48,,campeao,"RSSSF (samoa2011, linha 24)",
 2010/11,2,Moaula United,18,14,1,3,102,40,43,,vice,"RSSSF (samoa2011, linha 24)",
 2010/11,3,Adidas,18,10,3,5,59,40,33,,,"RSSSF (samoa2011, linha 24)",
@@ -130,6 +132,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2018,9,Moata'a,21,6,1,14,37,82,19,,,"RSSSF (samoa2018, linha 29)",
 2018,10,Togafuafua,21,5,1,15,44,106,16,,,"RSSSF (samoa2018, linha 29)",
 2018,11,Adidas,21,1,1,19,14,137,4,,,"RSSSF (samoa2018, linha 29)",
+2018,12,Vaimoso,11,0,0,11,6,75,0,,,"RSSSF (samoa2018, linha 29)",excluído no meio da liga (os jogos valeram)
 2019,1,Lupe ole Soaga,16,14,0,2,96,15,42,,campeao,"RSSSF (samoa2019, linha 24)",
 2019,2,Kiwi,16,13,1,2,45,15,40,,vice,"RSSSF (samoa2019, linha 24)",
 2019,3,Vaipuna,16,11,2,3,61,19,35,,,"RSSSF (samoa2019, linha 24)",
@@ -190,15 +193,18 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2023,10,Lotopa,22,4,1,17,21,94,13,,,"RSSSF (samoa2024, linha 24)",
 2023,11,Togafuafua,21,1,2,18,18,81,5,,,"RSSSF (samoa2024, linha 24)",
 2023,12,Alamagoto,21,0,0,21,4,138,0,,,"RSSSF (samoa2024, linha 24)",
-2024,1,Vaipuna,11,9,1,1,71,3,28,,campeao,"RSSSF (samoa2025, linha 26)",campanha na fase regular
-2024,2,Lupe ole Soaga,11,8,2,1,48,10,26,,vice,"RSSSF (samoa2025, linha 26)",campanha na fase regular
-2024,3,Vaivase-Tai,11,11,0,0,63,6,33,,,"RSSSF (samoa2025, linha 26)",campanha na fase regular
-2024,4,Fa'atoia United,11,3,4,4,23,25,13,,,"RSSSF (samoa2025, linha 26)",campanha na fase regular
-2024,5,Vaitele-Uta,11,6,1,4,28,29,19,,,"RSSSF (samoa2025, linha 26)",campanha na fase regular
-2024,6,Lepea,11,5,1,5,45,24,16,,,"RSSSF (samoa2025, linha 26)",campanha na fase regular
-2024,7,Moata'a,11,4,1,6,25,40,13,,,"RSSSF (samoa2025, linha 26)",campanha na fase regular
-2024,8,Brothers United,11,3,1,7,17,103,10,,,"RSSSF (samoa2025, linha 26)",campanha na fase regular
-2024,9,Lotopa,11,2,0,9,10,57,6,,,"RSSSF (samoa2025, linha 26)",campanha na fase regular
+2024,1,Vaipuna,19,15,3,1,120,6,48,,campeao,"RSSSF (samoa2025, tabelas e jogos somados)","tabela somada de todas as fases (fase regular, grupos do Top-8 e mata-mata), o critério do título"
+2024,2,Vaivase-Tai,18,15,2,1,78,11,47,,,"RSSSF (samoa2025, tabelas e jogos somados)","tabela somada de todas as fases (fase regular, grupos do Top-8 e mata-mata), o critério do título"
+2024,3,Lupe ole Soaga,19,13,4,2,68,20,43,,vice,"RSSSF (samoa2025, tabelas e jogos somados)","tabela somada de todas as fases (fase regular, grupos do Top-8 e mata-mata), o critério do título"
+2024,4,Vaitele-Uta,17,8,2,7,40,49,26,,,"RSSSF (samoa2025, tabelas e jogos somados)","tabela somada de todas as fases (fase regular, grupos do Top-8 e mata-mata), o critério do título"
+2024,5,Fa'atoia United,18,6,5,7,42,41,23,,,"RSSSF (samoa2025, tabelas e jogos somados)","tabela somada de todas as fases (fase regular, grupos do Top-8 e mata-mata), o critério do título"
+2024,6,Lepea,17,6,3,8,59,31,21,,,"RSSSF (samoa2025, tabelas e jogos somados)","tabela somada de todas as fases (fase regular, grupos do Top-8 e mata-mata), o critério do título"
+2024,7,Moata'a,17,5,1,11,34,73,16,,,"RSSSF (samoa2025, tabelas e jogos somados)","tabela somada de todas as fases (fase regular, grupos do Top-8 e mata-mata), o critério do título"
+2024,8,Brothers United,17,3,1,13,19,149,10,,,"RSSSF (samoa2025, tabelas e jogos somados)","tabela somada de todas as fases (fase regular, grupos do Top-8 e mata-mata), o critério do título"
+2024,9,Lotopa,11,2,0,9,10,57,6,,,"RSSSF (samoa2025, tabelas e jogos somados)","tabela somada de todas as fases (fase regular, grupos do Top-8 e mata-mata), o critério do título"
+2024,10,Kiwi,11,5,0,6,21,20,15,,,"RSSSF (samoa2025, tabelas e jogos somados)","excluído no meio da liga (os jogos valeram); tabela somada de todas as fases (fase regular, grupos do Top-8 e mata-mata), o critério do título"
+2024,11,Sogi,11,4,0,7,16,21,12,,,"RSSSF (samoa2025, tabelas e jogos somados)","excluído no meio da liga (os jogos valeram); tabela somada de todas as fases (fase regular, grupos do Top-8 e mata-mata), o critério do título"
+2024,12,Faleasi'u,11,0,1,10,5,34,1,,,"RSSSF (samoa2025, tabelas e jogos somados)","excluído no meio da liga (os jogos valeram); tabela somada de todas as fases (fase regular, grupos do Top-8 e mata-mata), o critério do título"
 2025,1,Vaipuna,7,7,0,0,19,5,21,,campeao,"RSSSF (samoa2025a, linha 196)",campanha na grupo do título
 2025,2,Lupe ole Soaga,7,6,0,1,25,6,18,,vice,"RSSSF (samoa2025a, linha 196)",campanha na grupo do título
 2025,3,Vaivase-Tai,7,5,0,2,14,8,15,,,"RSSSF (samoa2025a, linha 196)",campanha na grupo do título

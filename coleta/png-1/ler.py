@@ -149,7 +149,7 @@ _TAB_PARCIAL = re.compile(r"halfway|top of table|half-way|after round|\(\w{3} \d
 
 
 def ler(e: Edicao) -> tuple[list[J], list[T]]:
-    from explicacoes import CORRIGE, TABELAS_FORA
+    from explicacoes import CORRIGE, JOGOS_FORA_DA_PAGINA, TABELAS_FORA
     jogos: list[J] = []
     tabelas: list[T] = []
     for pg, ini, fim, fase, grupo in e.trechos:
@@ -189,6 +189,8 @@ def ler(e: Edicao) -> tuple[list[J], list[T]]:
                 j.grupo = grupo_de.get(clube(j.mandante, e.ano_inicio), j.grupo)
     if not e.trechos:
         jogos += final_lista(e)
+    for fase, m, v, gm, gv, data, fonte, fonte_id, motivo in JOGOS_FORA_DA_PAGINA.get(e.temporada, []):
+        jogos.append(J(fonte_id, 0, fase, "", m, v, gm, gv, data=data, origem=fonte, correcao=motivo, nome_m=m, nome_v=v))
     saida = []
     for j in jogos:
         c = CORRIGE.get((j.pagina, j.linha, j.mandante, j.visitante), CORRIGE.get((j.pagina, j.linha), ...))

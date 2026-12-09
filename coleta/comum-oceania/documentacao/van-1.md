@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 259 (259 com placar); **gols:** 1230; **gols com autor:** 57 (5%); **cartões:** 0.
 - **Clubes:** 78; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 16 edições; **tabelas publicadas guardadas para conferência:** 119 linhas.
-- **No banco:** sim; **último commit do pacote:** ee9a12f0.
+- **No banco:** ainda não; **último commit do pacote:** ee9a12f0.
 - **Observação da competição:** 1ª divisão de Vanuatu desde 2010: o campeonato nacional de clubes (National Soccer League, National Super League, VFF Champions League), uma edição por título, como na lista de campeões da RSSSF. Torneio curto (grupos e mata-mata quase sempre) com os clubes de Port Vila e das províncias; não houve em 2017 nem em 2022 e houve dois em 2023. A liga de Port Vila (desde 1975) não entra aqui.
 
 ## 2. Edições, fontes e regras
@@ -50,7 +50,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2010s | 9 | 149 | 99% | 0% | 57% | 0% | 0% | 0% | 8% | 0.0 |
+| 2010s | 9 | 149 | 100% | 0% | 57% | 0% | 0% | 0% | 8% | 0.0 |
 | 2020s | 7 | 110 | 100% | 0% | 44% | 0% | 0% | 0% | 1% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na Oceania: nenhuma fonte em lote tem.

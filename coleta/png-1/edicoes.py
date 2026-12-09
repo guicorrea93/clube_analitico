@@ -67,7 +67,8 @@ _ED: list[tuple] = [
     ("2011/12", 2011, 2012, _mm("png2012", (20, 39), 39, 46, 49, 56), ""),
     ("2013", 2013, 2013, _mm("png2012a", (20, 166), 166, 176, 180, 190), ""),
     ("2014", 2014, 2014, _mm("png2014", (20, 137), 137, 148, 151, 160),
-     "a final foi abandonada aos 70' com 3-0 para o Hekari United (violência da torcida); o título ficou com o Hekari"),
+     "a final foi abandonada aos 70' com 3-0 para o Hekari United (violência da torcida); o título ficou com o Hekari; o vice, "
+     "Lae City, jogou 2014 como \"Lae FC\" (decisão D-66 d)"),
     ("2015", 2015, 2015, _mm("png2015", (20, 153), 153, 159, 162, 169), ""),
     ("2015/16", 2015, 2016, [("png2016", 24, 104, REGIONAL, "Northern Zone"), ("png2016", 104, 195, REGIONAL, "Southern Zone"),
                              ("png2016", 195, 238, TITULO, ""), ("png2016", 238, 247, FINAL, "")],

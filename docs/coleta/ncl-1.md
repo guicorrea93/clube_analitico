@@ -4,7 +4,7 @@ Gerado por `python coleta/ncl-1/importar.py`. Pacote em `data/coleta/ncl-1/pacot
 
 ## Resumo
 
-- 76 edições (1950 a 2026; sem 1955 e 2024), 36 com jogos; 2472 jogos, 9956 gols, 188 com autor.
+- 76 edições (1950 a 2026; sem 1955 e 2024), 36 com jogos; 2473 jogos, 9960 gols, 188 com autor.
 - Escopo aprovado pelo Guilherme em 24/11/2026, depois de pesquisa a fundo (docstring de `coleta/ncl-1/edicoes.py` e de `coleta/ncl-1/clubes_ncl.py`):
   - 2024 fica de fora: a Super Ligue parou nos distúrbios de maio de 2024 e a federação encerrou as competições em 12/08 sem declarar campeão (o AS Tiga Sport, líder, só foi indicado à Liga dos Campeões da OFC);
   - 1963 e 1964: Club Sportif Militaire, como a RSSSF atual (corrigida no fim de 2025 por recorte de jornal da época); a versão antiga da RSSSF, copiada pela Wikipédia e pelo ogol, dava USC (1963) e JS Vallée du Tir (1964, que ganhou a copa naquele ano);
@@ -23,6 +23,9 @@ Gerado por `python coleta/ncl-1/importar.py`. Pacote em `data/coleta/ncl-1/pacot
 - `newcal03 / 194`: a página traz Olympique 1-0 AS Magenta, mas a tabela da mesma página dá vitória do Magenta e 9 gols a mais para ele (e sofridos pelo Olympique): só este jogo explica (o outro entre os dois foi 3-0 para o Magenta); placar provável 1-9.
 - `newcal08 / 49`: vitória dada ao Kirikitr (o Mont-Dore escalou jogador suspenso); em campo, 1-1, e a tabela conta esses gols.
 - `newcal2011 / 139`: vitória dada ao Hienghène sem gols ("awarded 0-0 win"); em campo, 0-4.
+- `newcal01 / 54`: abandonado na prorrogação por falta de luz ("abd in extra time due to poor light"); o replay de 03/11 vale.
+- `newcal01 / 57`: replay da volta da semifinal, em Koné ("Second Leg Replay [Koné, Nov 3]"); antes ficava com a data do jogo abandonado.
+- `newcal01 / 60`: data aproximada da final ("[Stade Numa-Daly, Nouméa, Nov 18?]"; o leitor não acha a data depois do estádio).
 - tabela `newcal09`, linha 68, fora da conferência: tabela do playoff com os resultados de campo (antes da decisão da comissão que deu o jogo ao Lössi).
 
 ## Divergências que ficam (erro ou falta na própria página)
@@ -83,10 +86,10 @@ Gerado por `python coleta/ncl-1/importar.py`. Pacote em `data/coleta/ncl-1/pacot
 | 1995 | só o campeão (sem jogos nem tabela) | 0 | 0 | 0 | 0 | JS Baco | JS Traput | só o campeão na lista da RSSSF |
 | 1996 | só o campeão (sem jogos nem tabela) | 0 | 0 | 0 | 0 | JS Traput | JS Baco | só o campeão na lista da RSSSF |
 | 1997 | jogos incompletos: final | 1 | 1 | 3 | 0 | JS Baco | CA Saint-Louis | a página da RSSSF traz só parte dos jogos do mata-mata |
-| 1998 | semifinais + final | 4 | 4 | 10 | 0 | AS Poum | JS Traput |  |
+| 1998 | semifinais + final | 5 | 5 | 16 | 0 | AS Poum | JS Traput |  |
 | 1999 | quartas de final + semifinais + final; 4 pontos por vitória, 2 por empate e 1 por derrota | 11 | 11 | 36 | 0 | Gaïtcha FC | AS Auteuil |  |
 | 2000 | quartas de final + semifinais + final; 4 pontos por vitória, 2 por empate e 1 por derrota | 13 | 13 | 35 | 0 | JS Baco | JS Traput |  |
-| 2001 | quartas de final + semifinais + final; 4 pontos por vitória, 2 por empate e 1 por derrota | 12 | 12 | 32 | 0 | JS Baco | AS Mont-Dore |  |
+| 2001 | quartas de final + semifinais + final; 4 pontos por vitória, 2 por empate e 1 por derrota | 12 | 12 | 30 | 0 | JS Baco | AS Mont-Dore |  |
 | 2002 | liga da Grande Terre (8 clubes) + semifinais + final; 4 pontos por vitória, 2 por empate e 1 por derrota | 61 | 61 | 224 | 0 | AS Mont-Dore | JS Baco |  |
 | 2002/03 | liga da Grande Terre (10 clubes) + semifinais + final; 4 pontos por vitória, 2 por empate e 1 por derrota | 92 | 92 | 368 | 0 | AS Magenta | JS Baco |  |
 | 2003/04 | liga da Grande Terre (10 clubes) + semifinais + final; 4 pontos por vitória, 2 por empate e 1 por derrota | 95 | 95 | 389 | 0 | AS Magenta | AS Mont-Dore |  |

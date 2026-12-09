@@ -4,7 +4,7 @@ Gerado por `python coleta/fij-1/importar.py`. Pacote em `data/coleta/fij-1/pacot
 
 ## Resumo
 
-- 50 edições (1977 a 2026), 28 com jogos; 2177 jogos, 6722 gols, 194 com autor.
+- 50 edições (1977 a 2026), 28 com jogos; 2175 jogos, 6719 gols, 194 com autor.
 - Escopo aprovado pelo Guilherme em 24/11/2026, depois de pesquisa a fundo (docstrings de `coleta/fij-1/edicoes.py` e `coleta/fij-1/clubes_fij.py`):
   - a 1ª divisão é a liga dos distritos (desde 1977); ficam de fora o Inter-District Championship, o National Club Championship, a Club Franchise League (2004/05-2006), as copas, a 2ª divisão e as repescagens;
   - 2003 = Ba (os Olympians, 1º na tabela, ganharam um jogo no tribunal; o Ba recorreu à justiça, a final de desempate nunca foi jogada e a federação deu o título ao Ba em 2006); 2010 = Ba (o título dado ao Lautoka no tribunal foi revogado);
@@ -23,6 +23,8 @@ Gerado por `python coleta/fij-1/importar.py`. Pacote em `data/coleta/fij-1/pacot
 - `fiji00 / 57`: descartado (adversário incerto na página).
 - `fiji00 / 167`: descartado (adversário incerto na página).
 - `fiji00 / 168`: descartado (adversário incerto na página).
+- `fiji04 / 249`: descartado (adversário incerto na página).
+- `fiji04 / 250`: descartado (adversário incerto na página).
 - `fiji09 / 134`: a página traz Tavua 1-1 Labasa "possibly awarded 2-0"; a tabela conta o empate.
 - `fiji2010 / 228`: Lautoka 1-1 Rewa: dado 2-0 ao Lautoka em 11/03/2011 e revogado em 10/07/2011 (o título voltou ao Ba); vale o 1-1, que é o que a tabela conta.
 - tabela `fiji2025`, linha 128, fora da conferência: tabela do meio da temporada ("Hakfway Table", com erro de digitação).
@@ -63,7 +65,7 @@ Gerado por `python coleta/fij-1/importar.py`. Pacote em `data/coleta/fij-1/pacot
 | 2001 | jogos incompletos: pontos corridos (11 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 108 | 108 | 334 | 1 | Ba FC | Fiji Olympians | a página da RSSSF traz só parte dos jogos (a tabela é a publicada) |
 | 2002 | jogos incompletos: pontos corridos (11 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 104 | 104 | 280 | 0 | Ba FC | Lautoka | a página da RSSSF traz só parte dos jogos (a tabela é a publicada) |
 | 2003 | jogos incompletos: pontos corridos (11 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 61 | 61 | 184 | 16 | Ba FC | Fiji Olympians | a página da RSSSF traz só parte dos jogos (a tabela é a publicada) |
-| 2004 | jogos incompletos: pontos corridos (10 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 83 | 83 | 232 | 8 | Ba FC | Lautoka | a página da RSSSF traz só parte dos jogos (a tabela é a publicada) |
+| 2004 | jogos incompletos: pontos corridos (10 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 81 | 81 | 229 | 8 | Ba FC | Lautoka | a página da RSSSF traz só parte dos jogos (a tabela é a publicada) |
 | 2005 | fase de grupos (10 clubes) + grupo do título (6 clubes) + grupo do rebaixamento (4 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 79 | 81 | 215 | 1 | Ba FC | Navua | grupos, depois o Super 6 (título) e o Pepsi 4 (rebaixamento) |
 | 2006 | pontos corridos (11 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 109 | 109 | 365 | 0 | Ba FC | Nadi |  |
 | 2007 | fase regular (10 clubes) + grupo do título (6 clubes) + grupo do rebaixamento (4 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 87 | 87 | 282 | 40 | Labasa | Lautoka |  |

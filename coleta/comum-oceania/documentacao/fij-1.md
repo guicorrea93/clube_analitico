@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 ## 1. O que temos
 
 - **Edições:** 50, de 1977 a 2026; 22 sem jogos.
-- **Jogos:** 2177 (2172 com placar); **gols:** 6722; **gols com autor:** 194 (3%); **cartões:** 0.
+- **Jogos:** 2175 (2170 com placar); **gols:** 6719; **gols com autor:** 194 (3%); **cartões:** 0.
 - **Clubes:** 17; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 50 edições; **tabelas publicadas guardadas para conferência:** 390 linhas.
-- **No banco:** sim; **último commit do pacote:** be5a77d6.
+- **No banco:** ainda não; **último commit do pacote:** be5a77d6.
 - **Observação da competição:** 1ª divisão de Fiji de 1977 a 2026: a liga das associações dos distritos (National Football League, hoje Fiji Premier League), uma edição por ano, como na lista de campeões da RSSSF. Até 1997 quase só o campeão ou a tabela final; jogos de 1998 em diante (parte deles até 2004; 2011 e 2012 só a tabela). Seleções de base de Fiji jogaram a liga em vários anos (Fiji Olympians, Fiji U-20).
 
 ## 2. Edições, fontes e regras
@@ -53,7 +53,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 3 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 10 | 74 | 93% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 895 | 99% | 0% | 80% | 1% | 0% | 0% | 5% | 0.0 |
+| 2000s | 10 | 893 | 99% | 0% | 80% | 1% | 0% | 0% | 5% | 0.0 |
 | 2010s | 10 | 646 | 100% | 0% | 39% | 0% | 0% | 0% | 2% | 0.0 |
 | 2020s | 7 | 562 | 100% | 0% | 100% | 2% | 0% | 0% | 0% | 0.0 |
 
@@ -256,12 +256,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/fij-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 6)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 8)
 
 - **fiji00 · 56:** None
 - **fiji00 · 57:** None
 - **fiji00 · 167:** None
 - **fiji00 · 168:** None
+- **fiji04 · 249:** None
+- **fiji04 · 250:** None
 - **fiji09 · 134:** ({'gm_of': None, 'gv_of': None, 'especial': ''}, 'a página traz Tavua 1-1 Labasa "possibly awarded 2-0"; a tabela conta o empate')
 - **fiji2010 · 228:** ({'gm_of': None, 'gv_of': None, 'especial': ''}, 'Lautoka 1-1 Rewa: dado 2-0 ao Lautoka em 11/03/2011 e revogado em 10/07/2011 (o título voltou ao Ba); vale o 1-1, que é o que a tabela conta')
 
@@ -306,6 +308,10 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 - 1998-2004 com parte dos jogos (as tabelas da página são as publicadas, algumas "based on known results"); 2011 e 2012 só a tabela na RSSSF.
 - Tabelas com erro de digitação na própria página (vitórias + empates + derrotas diferente de jogos) entram com nota.
 - Autores dos gols só em parte de 2001-2010; artilheiros, cartões, estádio e público não coletados.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/fij-1.md`):
+
+- FIJ1-001 (media) C jogos (repetidos) — 2004: RSSSF fiji04 (linhas 124-128 e 247-250): a página repete os dois jogos de 19/09 no fim da rodada 10 (adiados) e da rodada 20; o mesmo jogo, mesmo mando, mesmo dia | SUGESTÃO: manter um só de cada (o da rodada 10, adiado 
 
 ## 10. Arquivos e comandos
 

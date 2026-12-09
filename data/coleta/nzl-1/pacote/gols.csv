@@ -868,7 +868,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0003,Napier City Rovers,Jimmy Cudd,2,,normal,RSSSF
 2001-0003,Napier City Rovers,Andy Rennie,44,,normal,RSSSF
 2001-0003,Napier City Rovers,Leon Birnie,55,,normal,RSSSF
-2001-0004,Tauranga City United,Dion Bartoss,89,,penalti,RSSSF
+2001-0004,Tauranga City,Dion Bartoss,89,,penalti,RSSSF
 2001-0004,Dunedin Technical,Marc McGregor,7,,normal,RSSSF
 2001-0004,Dunedin Technical,Aaron Burgess,59,,normal,RSSSF
 2001-0005,Waitakere City,Hoani Edwards,28,,normal,RSSSF
@@ -879,7 +879,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0006,Central United,Miro Major,71,,normal,RSSSF
 2001-0006,Central United,Campbell Banks,66,,normal,RSSSF
 2001-0006,Napier City Rovers,Scott Pilcher,81,,normal,RSSSF
-2001-0007,Tauranga City United,Justin Creighton,50,,normal,RSSSF
+2001-0007,Tauranga City,Justin Creighton,50,,normal,RSSSF
 2001-0008,Dunedin Technical,Marc McGregor,7,,normal,RSSSF
 2001-0008,Dunedin Technical,Aaron Burgess,75,,normal,RSSSF
 2001-0008,Miramar Rangers,Graeme Little,24,,normal,RSSSF
@@ -903,8 +903,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0013,Manawatu AFC,Isacc Duker,48,,normal,RSSSF
 2001-0013,Manawatu AFC,Mark Teser,54,,normal,RSSSF
 2001-0013,Manawatu AFC,Ian Robinson,86,,normal,RSSSF
-2001-0014,Tauranga City United,Kevin Manville,12,,normal,RSSSF
-2001-0014,Tauranga City United,Kevin Manville,71,,normal,RSSSF
+2001-0014,Tauranga City,Kevin Manville,12,,normal,RSSSF
+2001-0014,Tauranga City,Kevin Manville,71,,normal,RSSSF
 2001-0014,Central United,Stephen Mack,48,,normal,RSSSF
 2001-0014,Central United,Brian Hawke,52,,normal,RSSSF
 2001-0014,Central United,Miro Major,66,,normal,RSSSF
@@ -921,9 +921,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0017,Dunedin Technical,Aaron Burgess,53,,normal,RSSSF
 2001-0018,Miramar Rangers,Graeme Little,70,,normal,RSSSF
 2001-0018,Central United,Campbell Banks,42,,normal,RSSSF
-2001-0019,Tauranga City United,Kevin Manville,13,,normal,RSSSF
-2001-0019,Tauranga City United,Andrew Dixon,59,,normal,RSSSF
-2001-0019,Tauranga City United,Justin Creighton,78,,normal,RSSSF
+2001-0019,Tauranga City,Kevin Manville,13,,normal,RSSSF
+2001-0019,Tauranga City,Andrew Dixon,59,,normal,RSSSF
+2001-0019,Tauranga City,Justin Creighton,78,,normal,RSSSF
 2001-0019,Napier City Rovers,Jimmy Cudd,12,,normal,RSSSF
 2001-0019,Napier City Rovers,Jonathon Taylor,23,,normal,RSSSF
 2001-0019,Napier City Rovers,Leon Birnie,51,,normal,RSSSF
@@ -967,10 +967,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0030,Mount Wellington,Heath McCormack,36,,normal,RSSSF
 2001-0030,Napier City Rovers,Paul Halford,70,,normal,RSSSF
 2001-0030,Napier City Rovers,Martin Akers,76,,normal,RSSSF
-2001-0031,Tauranga City United,Dion Bartosh,3,,normal,RSSSF
-2001-0031,Tauranga City United,Dion Bartosh,16,,normal,RSSSF
-2001-0031,Tauranga City United,Dion Bartosh,51,,normal,RSSSF
-2001-0031,Tauranga City United,Shane Boyle,83,,normal,RSSSF
+2001-0031,Tauranga City,Dion Bartosh,3,,normal,RSSSF
+2001-0031,Tauranga City,Dion Bartosh,16,,normal,RSSSF
+2001-0031,Tauranga City,Dion Bartosh,51,,normal,RSSSF
+2001-0031,Tauranga City,Shane Boyle,83,,normal,RSSSF
 2001-0032,Waitakere City,Ryan Dawkins,24,,normal,RSSSF
 2001-0032,Waitakere City,Tim Stevens,47,,normal,RSSSF
 2001-0032,Miramar Rangers,Adam Birch,19,,normal,RSSSF
@@ -991,10 +991,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0036,Napier City Rovers,Chris McIvor,78,,normal,RSSSF
 2001-0036,Miramar Rangers,Graeme Little,37,,normal,RSSSF
 2001-0036,Miramar Rangers,Michael McGinlay,85,,normal,RSSSF
-2001-0037,Tauranga City United,Tony Valentine,4,,normal,RSSSF
-2001-0037,Tauranga City United,Dion Bartosh,40,,normal,RSSSF
-2001-0037,Tauranga City United,Dion Bartosh,85,,normal,RSSSF
-2001-0037,Tauranga City United,Adams Rains,80,,normal,RSSSF
+2001-0037,Tauranga City,Tony Valentine,4,,normal,RSSSF
+2001-0037,Tauranga City,Dion Bartosh,40,,normal,RSSSF
+2001-0037,Tauranga City,Dion Bartosh,85,,normal,RSSSF
+2001-0037,Tauranga City,Adams Rains,80,,normal,RSSSF
 2001-0037,Waitakere City,Thomas Edge,19,,normal,RSSSF
 2001-0037,Waitakere City,Thomas Edge,33,,normal,RSSSF
 2001-0037,Waitakere City,Thomas Edge,87,,normal,RSSSF
@@ -1014,7 +1014,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0039,Napier City Rovers,Martin Akers,59,,normal,RSSSF
 2001-0040,Manawatu AFC,Ian Robinson,16,,normal,RSSSF
 2001-0040,Manawatu AFC,Isacc Duker,87,,normal,RSSSF
-2001-0040,Tauranga City United,Dion Bartosh,48,,normal,RSSSF
+2001-0040,Tauranga City,Dion Bartosh,48,,normal,RSSSF
 2001-0041,Miramar Rangers,Tariq Imam,42,,normal,RSSSF
 2001-0041,Miramar Rangers,Tariq Imam,84,,normal,RSSSF
 2001-0041,Miramar Rangers,Tariq Imam,90,,normal,RSSSF
@@ -1033,7 +1033,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0044,Dunedin Technical,Aaron Burgess,87,,normal,RSSSF
 2001-0045,Napier City Rovers,Martin Akers,80,,normal,RSSSF
 2001-0045,Central United,Miro Major,37,,normal,RSSSF
-2001-0046,Tauranga City United,Andrew Dixon,30,,normal,RSSSF
+2001-0046,Tauranga City,Andrew Dixon,30,,normal,RSSSF
 2001-0047,Waitakere City,Chris Gage,30,,normal,RSSSF
 2001-0047,Waitakere City,Chris Gage,45,,normal,RSSSF
 2001-0047,Waitakere City,Neil Jones,48,,normal,RSSSF
@@ -1044,8 +1044,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0048,Central United,Daniel Aliaga,47,,normal,RSSSF
 2001-0048,Central United,Campbell Banks,52,,normal,RSSSF
 2001-0048,Central United,Glen Eie,89,,normal,RSSSF
-2001-0048,Tauranga City United,Dion Bartosh,25,,penalti,RSSSF
-2001-0048,Tauranga City United,Dion Bartosh,61,,normal,RSSSF
+2001-0048,Tauranga City,Dion Bartosh,25,,penalti,RSSSF
+2001-0048,Tauranga City,Dion Bartosh,61,,normal,RSSSF
 2001-0049,Christchurch City,Stuart Taylor,3,,normal,RSSSF
 2001-0049,Christchurch City,Danny Haligan,69,,normal,RSSSF
 2001-0049,Metro FC,Willy Osbourne,39,,normal,RSSSF
@@ -1076,10 +1076,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0056,Mount Wellington,Kara Waetford,90,,penalti,RSSSF
 2001-0057,Napier City Rovers,Paul Halford,25,,normal,RSSSF
 2001-0057,Napier City Rovers,Leon Birnie,86,,normal,RSSSF
-2001-0057,Tauranga City United,Dion Bartosh,5,,normal,RSSSF
-2001-0057,Tauranga City United,Tony Lochhead,23,,normal,RSSSF
-2001-0057,Tauranga City United,Andrew Dixon,35,,normal,RSSSF
-2001-0057,Tauranga City United,,81,,contra,RSSSF
+2001-0057,Tauranga City,Dion Bartosh,5,,normal,RSSSF
+2001-0057,Tauranga City,Tony Lochhead,23,,normal,RSSSF
+2001-0057,Tauranga City,Andrew Dixon,35,,normal,RSSSF
+2001-0057,Tauranga City,,81,,contra,RSSSF
 2001-0058,Manawatu AFC,Isacc Duker,71,,normal,RSSSF
 2001-0059,Napier City Rovers,Chris McIvor,5,,normal,RSSSF
 2001-0059,Napier City Rovers,Martin Akers,10,,normal,RSSSF
@@ -1092,10 +1092,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0060,Christchurch City,Brent Fisher,6,,normal,RSSSF
 2001-0060,Christchurch City,Brent Fisher,64,,normal,RSSSF
 2001-0060,Christchurch City,Dave Tregenza,88,,normal,RSSSF
-2001-0061,Tauranga City United,Andrew Dixon,3,,normal,RSSSF
-2001-0061,Tauranga City United,Tony Lochhead,23,,normal,RSSSF
-2001-0061,Tauranga City United,Dion Bartosh,59,,normal,RSSSF
-2001-0061,Tauranga City United,Dion Bartosh,66,,normal,RSSSF
+2001-0061,Tauranga City,Andrew Dixon,3,,normal,RSSSF
+2001-0061,Tauranga City,Tony Lochhead,23,,normal,RSSSF
+2001-0061,Tauranga City,Dion Bartosh,59,,normal,RSSSF
+2001-0061,Tauranga City,Dion Bartosh,66,,normal,RSSSF
 2001-0061,Mount Wellington,James Patterson,67,,normal,RSSSF
 2001-0062,Waitakere City,Bronson Keeler,83,,normal,RSSSF
 2001-0062,Central United,Bruce Hill,24,,normal,RSSSF
@@ -1138,8 +1138,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0072,Dunedin Technical,Marc McGregor,61,,normal,RSSSF
 2001-0072,Dunedin Technical,Phil Kelly,84,,normal,RSSSF
 2001-0072,Christchurch City,Ben Sigmund,88,,normal,RSSSF
-2001-0073,Tauranga City United,Brett Deary,29,,normal,RSSSF
-2001-0073,Tauranga City United,Brett Deary,61,,normal,RSSSF
+2001-0073,Tauranga City,Brett Deary,29,,normal,RSSSF
+2001-0073,Tauranga City,Brett Deary,61,,normal,RSSSF
 2001-0074,Miramar Rangers,Graeme Little,60,,normal,RSSSF
 2001-0074,Miramar Rangers,David Batty,88,,normal,RSSSF
 2001-0074,Waitakere City,Neil Jones,16,,normal,RSSSF
@@ -1177,8 +1177,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0080,Waitakere City,Nik Viljoen,88,,normal,RSSSF
 2001-0080,Waitakere City,Nicki Farac,69,,normal,RSSSF
 2001-0080,Waitakere City,Paul Hobson,83,,normal,RSSSF
-2001-0080,Tauranga City United,Paul Probert,17,,normal,RSSSF
-2001-0080,Tauranga City United,Tony Valentine,59,,normal,RSSSF
+2001-0080,Tauranga City,Paul Probert,17,,normal,RSSSF
+2001-0080,Tauranga City,Tony Valentine,59,,normal,RSSSF
 2001-0081,Christchurch City,Ben Hall,31,,normal,RSSSF
 2001-0081,Central United,Campbell Banks,20,,normal,RSSSF
 2001-0081,Central United,Campbell Banks,59,,normal,RSSSF
@@ -1188,7 +1188,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0083,Napier City Rovers,Perry Cotton,15,,normal,RSSSF
 2001-0083,Napier City Rovers,Jimmy Cudd,60,,normal,RSSSF
 2001-0083,Napier City Rovers,Chris McIvor,84,,normal,RSSSF
-2001-0084,Tauranga City United,Andrew Dixon,79,,normal,RSSSF
+2001-0084,Tauranga City,Andrew Dixon,79,,normal,RSSSF
 2001-0084,Manawatu AFC,Shane Cunniliffe,57,,normal,RSSSF
 2001-0084,Manawatu AFC,Ian Robinson,67,,normal,RSSSF
 2001-0085,Waitakere City,Thomas Edge,2,,normal,RSSSF
@@ -1208,7 +1208,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0088,Dunedin Technical,Blair Scoullar,5,,normal,RSSSF
 2001-0088,Dunedin Technical,Aaron Burgess,21,,normal,RSSSF
 2001-0088,Dunedin Technical,Jonathon Smith,33,,normal,RSSSF
-2001-0088,Tauranga City United,Brett Deary,85,,normal,RSSSF
+2001-0088,Tauranga City,Brett Deary,85,,normal,RSSSF
 2001-0089,Manawatu AFC,Shane Cunniliffe,32,,normal,RSSSF
 2001-0089,Manawatu AFC,Shane Cunniliffe,51,,normal,RSSSF
 2001-0089,Miramar Rangers,Graham Little,12,,normal,RSSSF
@@ -1240,7 +1240,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0002,Waitakere City,Nicki Farac,6,,normal,RSSSF
 2002-0002,Central United,Miro Major,47,,normal,RSSSF
 2002-0002,Central United,Aaron Silva,68,,normal,RSSSF
-2002-0003,Tauranga City United,Garry Board,67,,normal,RSSSF
+2002-0003,Tauranga City,Garry Board,67,,normal,RSSSF
 2002-0004,Miramar Rangers,Geoff Brown,8,,normal,RSSSF
 2002-0004,Miramar Rangers,Graeme Little,15,,normal,RSSSF
 2002-0004,Miramar Rangers,Graeme Little,50,,normal,RSSSF
@@ -1284,9 +1284,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0016,Mount Wellington,Stu Roberts,36,,normal,RSSSF
 2002-0017,Napier City Rovers,Shane Smeltz,45,,normal,RSSSF
 2002-0017,Napier City Rovers,Chris McIvor,58,,normal,RSSSF
-2002-0018,Tauranga City United,Justin Creighton,17,,normal,RSSSF
-2002-0018,Tauranga City United,Kevin Manville,57,,normal,RSSSF
-2002-0018,Tauranga City United,Kevin Manville,66,,normal,RSSSF
+2002-0018,Tauranga City,Justin Creighton,17,,normal,RSSSF
+2002-0018,Tauranga City,Kevin Manville,57,,normal,RSSSF
+2002-0018,Tauranga City,Kevin Manville,66,,normal,RSSSF
 2002-0019,Miramar Rangers,Nic Longley,17,,normal,RSSSF
 2002-0019,Miramar Rangers,Graham Little,41,,normal,RSSSF
 2002-0019,Miramar Rangers,Graham Little,71,,normal,RSSSF
@@ -1296,7 +1296,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0019,Miramar Rangers,David Batty,88,,normal,RSSSF
 2002-0020,Manawatu AFC,Ian Robinson,14,,normal,RSSSF
 2002-0021,Napier City Rovers,Leon Birnie,71,,normal,RSSSF
-2002-0021,Tauranga City United,Justin Creighton,14,,normal,RSSSF
+2002-0021,Tauranga City,Justin Creighton,14,,normal,RSSSF
 2002-0022,Manawatu AFC,Ian Robinson,17,,normal,RSSSF
 2002-0022,Manawatu AFC,Isaac Duker,37,,normal,RSSSF
 2002-0023,Miramar Rangers,Mark Beldham,28,,normal,RSSSF
@@ -1344,8 +1344,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0035,Central United,Daniel Aliaga,83,,penalti,RSSSF
 2002-0036,Central United,Daniel Mortenson,79,,normal,RSSSF
 2002-0036,Dunedin Technical,Justin Flaws,65,,normal,RSSSF
-2002-0037,Tauranga City United,Brett Deary,81,,normal,RSSSF
-2002-0037,Tauranga City United,Andrew Dixon,90,,normal,RSSSF
+2002-0037,Tauranga City,Brett Deary,81,,normal,RSSSF
+2002-0037,Tauranga City,Andrew Dixon,90,,normal,RSSSF
 2002-0037,Mount Wellington,Paul Bunbury,3,,normal,RSSSF
 2002-0037,Mount Wellington,Paul Bunbury,38,,normal,RSSSF
 2002-0037,Mount Wellington,Paul Bunbury,41,,normal,RSSSF
@@ -1372,22 +1372,22 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0042,Central United,Bruce Hill,88,,normal,RSSSF
 2002-0043,Manawatu AFC,Sanjay Singh,74,,normal,RSSSF
 2002-0043,Manawatu AFC,Isaac Duker,79,,normal,RSSSF
-2002-0043,Tauranga City United,Brett Derry,14,,normal,RSSSF
-2002-0043,Tauranga City United,Garry Board,33,,normal,RSSSF
-2002-0043,Tauranga City United,Justin Creighton,75,,normal,RSSSF
+2002-0043,Tauranga City,Brett Derry,14,,normal,RSSSF
+2002-0043,Tauranga City,Garry Board,33,,normal,RSSSF
+2002-0043,Tauranga City,Justin Creighton,75,,normal,RSSSF
 2002-0044,North Shore United,Nick Hyde,60,,normal,RSSSF
 2002-0044,Miramar Rangers,Jon Harahap,73,,normal,RSSSF
 2002-0045,Mount Wellington,Paul Bunbury,86,,normal,RSSSF
 2002-0045,Waitakere City,Geoff Gray,44,,normal,RSSSF
 2002-0046,Canterbury United,Ian Bell,76,,normal,RSSSF
 2002-0046,North Shore United,Mark Beldham,59,,normal,RSSSF
-2002-0047,Tauranga City United,Jeremy Fields,14,,normal,RSSSF
-2002-0047,Tauranga City United,Jeremy Fields,66,,normal,RSSSF
-2002-0047,Tauranga City United,Garry Board,22,,normal,RSSSF
-2002-0047,Tauranga City United,Garry Board,75,,normal,RSSSF
-2002-0047,Tauranga City United,Geoff Rickard,27,,normal,RSSSF
-2002-0047,Tauranga City United,Zuhayr Khan,88,,normal,RSSSF
-2002-0047,Tauranga City United,Scott Pilcher,90,,normal,RSSSF
+2002-0047,Tauranga City,Jeremy Fields,14,,normal,RSSSF
+2002-0047,Tauranga City,Jeremy Fields,66,,normal,RSSSF
+2002-0047,Tauranga City,Garry Board,22,,normal,RSSSF
+2002-0047,Tauranga City,Garry Board,75,,normal,RSSSF
+2002-0047,Tauranga City,Geoff Rickard,27,,normal,RSSSF
+2002-0047,Tauranga City,Zuhayr Khan,88,,normal,RSSSF
+2002-0047,Tauranga City,Scott Pilcher,90,,normal,RSSSF
 2002-0048,Dunedin Technical,Jonathon Smith,80,,normal,RSSSF
 2002-0048,Dunedin Technical,Chris Greville,85,,normal,RSSSF
 2002-0048,Mount Wellington,Paul Bunbury,23,,normal,RSSSF
@@ -1410,9 +1410,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0052,Miramar Rangers,Geoff Brown,73,,normal,RSSSF
 2002-0052,Miramar Rangers,Geoff Brown,75,,normal,RSSSF
 2002-0053,North Shore United,Nick Hyde,70,,normal,RSSSF
-2002-0054,Tauranga City United,Brett Derry,17,,normal,RSSSF
-2002-0054,Tauranga City United,Jeremy Fields,37,,normal,RSSSF
-2002-0054,Tauranga City United,Scott Pilcher,65,,normal,RSSSF
+2002-0054,Tauranga City,Brett Derry,17,,normal,RSSSF
+2002-0054,Tauranga City,Jeremy Fields,37,,normal,RSSSF
+2002-0054,Tauranga City,Scott Pilcher,65,,normal,RSSSF
 2002-0054,Napier City Rovers,Perry Cotton,46,,normal,RSSSF
 2002-0054,Napier City Rovers,Shane Smeltz,48,,penalti,RSSSF
 2002-0054,Napier City Rovers,Shane Smeltz,83,,normal,RSSSF
@@ -1426,8 +1426,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0056,Miramar Rangers,Graeme Little,31,,normal,RSSSF
 2002-0056,Miramar Rangers,Rupert Ryan,52,,normal,RSSSF
 2002-0057,Napier City Rovers,Shane Smeltz,75,,normal,RSSSF
-2002-0058,Tauranga City United,Brett Derry,44,,normal,RSSSF
-2002-0058,Tauranga City United,Brett Derry,58,,normal,RSSSF
+2002-0058,Tauranga City,Brett Derry,44,,normal,RSSSF
+2002-0058,Tauranga City,Brett Derry,58,,normal,RSSSF
 2002-0059,Mount Wellington,Kara Waetford,3,,normal,RSSSF
 2002-0059,Mount Wellington,Marc Hicks,58,,normal,RSSSF
 2002-0059,Manawatu AFC,Ian Sandbrook,15,,normal,RSSSF
@@ -1443,8 +1443,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0063,Manawatu AFC,Ian Robinson,75,,penalti,RSSSF
 2002-0064,North Shore United,Chris Mooney,67,,normal,RSSSF
 2002-0064,North Shore United,Mark Beldham,77,,normal,RSSSF
-2002-0065,Tauranga City United,Jeremy Fields,3,,normal,RSSSF
-2002-0065,Tauranga City United,Jeremy Fields,11,,normal,RSSSF
+2002-0065,Tauranga City,Jeremy Fields,3,,normal,RSSSF
+2002-0065,Tauranga City,Jeremy Fields,11,,normal,RSSSF
 2002-0066,Dunedin Technical,Jonathon Smith,65,,normal,RSSSF
 2002-0066,Dunedin Technical,Jonathon Smith,80,,normal,RSSSF
 2002-0067,Miramar Rangers,Rupert Ryan,1,,normal,RSSSF
@@ -1461,18 +1461,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0069,Mount Wellington,Aaron Root,44,,normal,RSSSF
 2002-0069,Mount Wellington,Stuart Hogg,78,,normal,RSSSF
 2002-0069,Central United,Glen Eie,84,,normal,RSSSF
-2002-0070,Tauranga City United,Jeremy Fields,41,,normal,RSSSF
-2002-0070,Tauranga City United,Garry Board,60,,normal,RSSSF
-2002-0070,Tauranga City United,Garry Board,85,,normal,RSSSF
+2002-0070,Tauranga City,Jeremy Fields,41,,normal,RSSSF
+2002-0070,Tauranga City,Garry Board,60,,normal,RSSSF
+2002-0070,Tauranga City,Garry Board,85,,normal,RSSSF
 2002-0071,Central United,Daniel Koprivic,68,,normal,RSSSF
 2002-0071,Central United,James Patterson,92,,normal,RSSSF
 2002-0071,North Shore United,Chris Mooney,39,,normal,RSSSF
 2002-0072,Manawatu AFC,Jamie How,41,,normal,RSSSF
 2002-0072,Manawatu AFC,Jamie How,54,,normal,RSSSF
 2002-0072,Canterbury United,Schaffer,80,,normal,RSSSF
-2002-0073,Tauranga City United,Garry Board,3,,normal,RSSSF
-2002-0073,Tauranga City United,Brett Derry,7,,normal,RSSSF
-2002-0073,Tauranga City United,Paul Caton,12,,normal,RSSSF
+2002-0073,Tauranga City,Garry Board,3,,normal,RSSSF
+2002-0073,Tauranga City,Brett Derry,7,,normal,RSSSF
+2002-0073,Tauranga City,Paul Caton,12,,normal,RSSSF
 2002-0073,Miramar Rangers,Graeme Little,36,,normal,RSSSF
 2002-0073,Miramar Rangers,Graeme Little,44,,normal,RSSSF
 2002-0074,Mount Wellington,Paul Bunbury,66,,normal,RSSSF
@@ -1500,7 +1500,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0079,North Shore United,Neil Sykes,92,,normal,RSSSF
 2002-0079,Manawatu AFC,Tristan McCormick,74,,normal,RSSSF
 2002-0080,Mount Wellington,Andy Griffiths,6,,normal,RSSSF
-2002-0080,Tauranga City United,Scott Pilcher,40,,normal,RSSSF
+2002-0080,Tauranga City,Scott Pilcher,40,,normal,RSSSF
 2002-0082,Manawatu AFC,Mark Tesar,15,,normal,RSSSF
 2002-0082,Manawatu AFC,Dalin Wilson,48,,normal,RSSSF
 2002-0082,Manawatu AFC,Tristan McCormick,62,,normal,RSSSF
@@ -1535,11 +1535,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0088,Miramar Rangers,Tim Butterfield,31,,normal,RSSSF
 2002-0088,Miramar Rangers,Graeme Little,65,,normal,RSSSF
 2002-0088,North Shore United,Tim Stevens,51,,normal,RSSSF
-2002-0089,Tauranga City United,Justin Creighton,5,,normal,RSSSF
-2002-0089,Tauranga City United,Justin Creighton,68,,normal,RSSSF
-2002-0089,Tauranga City United,Alistair Frost,9,,normal,RSSSF
-2002-0089,Tauranga City United,Scott Pilcher,19,,normal,RSSSF
-2002-0089,Tauranga City United,Craig Flowerday,66,,penalti,RSSSF
+2002-0089,Tauranga City,Justin Creighton,5,,normal,RSSSF
+2002-0089,Tauranga City,Justin Creighton,68,,normal,RSSSF
+2002-0089,Tauranga City,Alistair Frost,9,,normal,RSSSF
+2002-0089,Tauranga City,Scott Pilcher,19,,normal,RSSSF
+2002-0089,Tauranga City,Craig Flowerday,66,,penalti,RSSSF
 2002-0090,Waitakere City,Julius Kolk,76,,normal,RSSSF
 2002-0090,Mount Wellington,Stuart Hogg,31,,normal,RSSSF
 2002-0090,Mount Wellington,Stuart Hogg,65,,normal,RSSSF
@@ -1547,21 +1547,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0091,Miramar Rangers,Rupert Ryan,5,,normal,RSSSF
 2002-0091,Miramar Rangers,Graeme Little,25,,normal,RSSSF
 2002-0091,Miramar Rangers,Simon George,65,,normal,RSSSF
-2002-0092,Tauranga City United,Brett Derry,109,,normal,RSSSF
+2002-0092,Tauranga City,Brett Derry,109,,normal,RSSSF
 2002-0093,Napier City Rovers,Shane Smeltz,52,,normal,RSSSF
 2002-0093,Napier City Rovers,Shane Smeltz,57,,normal,RSSSF
 2002-0093,Napier City Rovers,Shane Smeltz,85,,normal,RSSSF
 2002-0093,Napier City Rovers,Shane Smeltz,92,,normal,RSSSF
 2002-0093,Napier City Rovers,Leon Birnie,60,,normal,RSSSF
-2002-0093,Tauranga City United,Scott Pilcher,34,,normal,RSSSF
-2002-0093,Tauranga City United,Scott Pilcher,70,,normal,RSSSF
-2002-0093,Tauranga City United,Brett Derry,50,,normal,RSSSF
+2002-0093,Tauranga City,Scott Pilcher,34,,normal,RSSSF
+2002-0093,Tauranga City,Scott Pilcher,70,,normal,RSSSF
+2002-0093,Tauranga City,Brett Derry,50,,normal,RSSSF
 2002-0094,Miramar Rangers,Graham Little,27,,normal,RSSSF
 2002-0094,Miramar Rangers,Simon George,37,,normal,RSSSF
 2002-0094,Miramar Rangers,Kevin Thompson,79,,normal,RSSSF
 2002-0094,Napier City Rovers,David Gearey,76,,normal,RSSSF
-2003-0001,Tauranga City United,Jeremy Field,7,,normal,RSSSF
-2003-0001,Tauranga City United,Nathan Fry,85,,normal,RSSSF
+2003-0001,Tauranga City,Jeremy Field,7,,normal,RSSSF
+2003-0001,Tauranga City,Nathan Fry,85,,normal,RSSSF
 2003-0002,Manawatu AFC,Ian Robinson,55,,penalti,RSSSF
 2003-0002,Manawatu AFC,Peter Halsted,56,,normal,RSSSF
 2003-0003,Caversham,Jez Jones,89,,normal,RSSSF
@@ -1613,7 +1613,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0016,Central United,Darren Fellowes,2,,normal,RSSSF
 2003-0016,Central United,Daniel Aliaga,89,,normal,RSSSF
 2003-0016,Manawatu AFC,Raji Ananda,19,,normal,RSSSF
-2003-0017,Tauranga City United,Garry Board,33,,normal,RSSSF
+2003-0017,Tauranga City,Garry Board,33,,normal,RSSSF
 2003-0017,East Auckland,Stuart Hogg,77,,normal,RSSSF
 2003-0017,East Auckland,Andy Griffiths,88,,normal,RSSSF
 2003-0018,Canterbury United,Blair Scadden,16,,normal,RSSSF
@@ -1635,7 +1635,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0022,Napier City Rovers,Jimmy Cudd,31,,normal,RSSSF
 2003-0022,Napier City Rovers,Chris McIvor,62,,normal,RSSSF
 2003-0023,Caversham,Ian Mandry,7,,normal,RSSSF
-2003-0023,Tauranga City United,Kevin Manville,73,,normal,RSSSF
+2003-0023,Tauranga City,Kevin Manville,73,,normal,RSSSF
 2003-0024,East Auckland,Stuart Hogg,17,,normal,RSSSF
 2003-0024,Miramar Rangers,Rupert Ryan,13,,normal,RSSSF
 2003-0024,Miramar Rangers,Graeme Little,14,,normal,RSSSF
@@ -1682,8 +1682,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0034,Miramar Rangers,Geoff Brown,74,,normal,RSSSF
 2003-0034,Caversham,Manus Sweeney,30,,normal,RSSSF
 2003-0034,Caversham,Craig Thornton,88,,normal,RSSSF
-2003-0035,Tauranga City United,Shane Cunliffe,10,,normal,RSSSF
-2003-0035,Tauranga City United,Geoff Rickard,84,,normal,RSSSF
+2003-0035,Tauranga City,Shane Cunliffe,10,,normal,RSSSF
+2003-0035,Tauranga City,Geoff Rickard,84,,normal,RSSSF
 2003-0035,Manawatu AFC,Adam Cowan,37,,normal,RSSSF
 2003-0035,Manawatu AFC,Raji Ananda,67,,normal,RSSSF
 2003-0036,Central United,Daniel Koprivic,29,,normal,RSSSF
@@ -1693,16 +1693,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0036,Miramar Rangers,Tim Butterfield,58,,penalti,RSSSF
 2003-0037,Napier City Rovers,Brad Scott,49,,normal,RSSSF
 2003-0037,Napier City Rovers,David Geary,72,,normal,RSSSF
-2003-0037,Tauranga City United,Alistair Frost,34,,normal,RSSSF
+2003-0037,Tauranga City,Alistair Frost,34,,normal,RSSSF
 2003-0038,Dunedin Technical,Craig Smith,50,,normal,RSSSF
 2003-0038,Dunedin Technical,Phil Kelly,70,,normal,RSSSF
 2003-0038,Dunedin Technical,Chris Greville,85,,normal,RSSSF
 2003-0038,Caversham,Frank Haggarty,7,,normal,RSSSF
 2003-0038,Caversham,Andy Essler,22,,normal,RSSSF
 2003-0039,East Auckland,Kasper Burholtz,68,,normal,RSSSF
-2003-0041,Tauranga City United,Shane Cunliffe,1,,normal,RSSSF
-2003-0041,Tauranga City United,Jeremy Field,4,,normal,RSSSF
-2003-0041,Tauranga City United,Nathan Fry,29,,normal,RSSSF
+2003-0041,Tauranga City,Shane Cunliffe,1,,normal,RSSSF
+2003-0041,Tauranga City,Jeremy Field,4,,normal,RSSSF
+2003-0041,Tauranga City,Nathan Fry,29,,normal,RSSSF
 2003-0041,North Shore United,Tim Stevens,25,,penalti,RSSSF
 2003-0041,North Shore United,Davis Haule,89,,normal,RSSSF
 2003-0042,Canterbury United,Blair Scadden,69,,normal,RSSSF
@@ -1806,9 +1806,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0073,Miramar Rangers,Graeme Little,47,,normal,RSSSF
 2003-0073,North Shore United,Tim Stevens,15,,normal,RSSSF
 2003-0073,North Shore United,Davis Haule,80,,normal,RSSSF
-2003-0074,Tauranga City United,Garry Board,6,,normal,RSSSF
-2003-0074,Tauranga City United,Mark Laurie,41,,normal,RSSSF
-2003-0074,Tauranga City United,Brett Derry,85,,normal,RSSSF
+2003-0074,Tauranga City,Garry Board,6,,normal,RSSSF
+2003-0074,Tauranga City,Mark Laurie,41,,normal,RSSSF
+2003-0074,Tauranga City,Brett Derry,85,,normal,RSSSF
 2003-0074,Central United,Miro Major,19,,normal,RSSSF
 2003-0074,Central United,Darren Fellowes,28,,normal,RSSSF
 2003-0075,Miramar Rangers,Tariq Imam,8,,normal,RSSSF
@@ -1819,7 +1819,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0076,Central United,Daniel Aliaga,78,,normal,RSSSF
 2003-0077,Manawatu AFC,Shane Boyle,44,,normal,RSSSF
 2003-0077,Manawatu AFC,Peter Halstead,78,,normal,RSSSF
-2003-0077,Tauranga City United,Brett Derry,32,,normal,RSSSF
+2003-0077,Tauranga City,Brett Derry,32,,normal,RSSSF
 2003-0078,Napier City Rovers,Dean Johnston,47,,normal,RSSSF
 2003-0078,Napier City Rovers,Dean Johnston,53,,normal,RSSSF
 2003-0078,Napier City Rovers,Chris McIvor,64,,normal,RSSSF
@@ -1829,9 +1829,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0079,North Shore United,Paul Seaman,17,,normal,RSSSF
 2003-0079,Dunedin Technical,Orume Lionga,62,,normal,RSSSF
 2003-0079,Dunedin Technical,Orume Lionga,90,1,normal,RSSSF
-2003-0080,Tauranga City United,,1,,contra,RSSSF
-2003-0080,Tauranga City United,Paul Probert,10,,normal,RSSSF
-2003-0080,Tauranga City United,Shane Cunliffe,59,,normal,RSSSF
+2003-0080,Tauranga City,,1,,contra,RSSSF
+2003-0080,Tauranga City,Paul Probert,10,,normal,RSSSF
+2003-0080,Tauranga City,Shane Cunliffe,59,,normal,RSSSF
 2003-0080,Canterbury United,Glenn Squire,35,,normal,RSSSF
 2003-0080,Canterbury United,Halim Geor,43,,normal,RSSSF
 2003-0081,Canterbury United,Blair Scadden,20,,normal,RSSSF
@@ -1849,8 +1849,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0084,Miramar Rangers,Simon George,25,,normal,RSSSF
 2003-0084,Miramar Rangers,Rupert Ryan,87,,normal,RSSSF
 2003-0084,Central United,Jeff Campbell,15,,normal,RSSSF
-2003-0085,Tauranga City United,Garry Board,53,,normal,RSSSF
-2003-0085,Tauranga City United,Shane Cunliffe,63,,normal,RSSSF
+2003-0085,Tauranga City,Garry Board,53,,normal,RSSSF
+2003-0085,Tauranga City,Shane Cunliffe,63,,normal,RSSSF
 2003-0085,Napier City Rovers,Jonathon Taylor,15,,normal,RSSSF
 2003-0085,Napier City Rovers,Perry Cotton,67,,penalti,RSSSF
 2003-0085,Napier City Rovers,Antony Lyons,86,,normal,RSSSF
@@ -1871,7 +1871,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0090,North Shore United,Davis Haule,33,,normal,RSSSF
 2003-0090,North Shore United,Davis Haule,38,,penalti,RSSSF
 2003-0090,North Shore United,Davis Haule,87,,penalti,RSSSF
-2003-0090,Tauranga City United,Garry Board,5,,normal,RSSSF
+2003-0090,Tauranga City,Garry Board,5,,normal,RSSSF
 2003-0091,East Auckland,Nick Viljoen,6,,normal,RSSSF
 2003-0091,East Auckland,Joe Waugh,33,,normal,RSSSF
 2003-0092,Central United,Jeff Campbell,39,,normal,RSSSF

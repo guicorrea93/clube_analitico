@@ -94,7 +94,8 @@ def montar(e: Edicao, cps: dict, wcp: dict) -> dict:
         cand = [x for x in og.get((j.mandante, j.visitante), []) if (x["gols_mandante"], x["gols_visitante"]) == (j.gm, j.gv)]
         if len(cand) == 1:
             j.ogol_id = cand[0]["id"]
-            j.data = j.data or cand[0]["data"]
+            if j.origem in ("rodadas", "ogol"):   # o jogo de fora da página (replay) leva a data do abandonado no ogol
+                j.data = j.data or cand[0]["data"]
     fin = [j for j in jogos if j.fase == FINAL]
     if not d["vice"] and fin:
         d["vice"] = fin[-1].visitante if fin[-1].mandante == d["campeao"] else fin[-1].mandante
@@ -300,10 +301,12 @@ def gravar(eds: list[dict]) -> None:
                     for jog, mi, ac, tipo in lado:
                         go_l.append([pid, clube_gol, jog, mi if mi is not None else "", ac or "", tipo, "RSSSF"])
                 n_autor += gm + gv
-            fid = f"rsssf:{j.pagina}:{j.linha}" + (f"|ogol:{j.ogol_id}" if getattr(j, "ogol_id", None) else "")
+            fid = (j.pagina if j.origem not in ("rodadas", "ogol") else f"rsssf:{j.pagina}:{j.linha}") + \
+                (f"|ogol:{j.ogol_id}" if getattr(j, "ogol_id", None) else "")
             pa_l.append([pid, e.temporada, j.fase, j.grupo, j.rodada or "", j.data or "", "", j.mandante, j.visitante,
                          "" if gm is None else gm, "" if gv is None else gv, "" if j.pen_m is None else j.pen_m,
-                         "" if j.pen_v is None else j.pen_v, esp, j.local or "", "", "", "RSSSF", fid,
+                         "" if j.pen_v is None else j.pen_v, esp, j.local or "", "", "",
+                         j.origem if j.origem not in ("rodadas", "ogol") else "RSSSF", fid,
                          j.gols_texto if j.gols_texto and not sep else "", "; ".join(obs)])
         d["n_gols"], d["n_autor"] = n_gols, n_autor
         for k, f in enumerate(d["fases"], 1):

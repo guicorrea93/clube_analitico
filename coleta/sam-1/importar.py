@@ -135,11 +135,61 @@ def _junta(tabs: list) -> list:
     return out
 
 
+# Edições em que o título é da tabela somada de todas as fases (RSSSF samoa2025: "Vaipuna reportedly overall champions based
+# on aggregate table of all stages"): a classificação é essa soma (tabelas publicadas da fase regular e dos grupos, mais os
+# jogos do mata-mata, empate nos pênaltis = empate); os excluídos no fim. Decisão D-32 c do Guilherme, 09/12/2026 (revisão de
+# 03/12, SAM1-002). O vice da edição continua o finalista.
+SOMADA = {"2024"}
+
+
+def tabela_somada(d: dict) -> list[dict]:
+    e = d["e"]
+    pv, pe, pd = e.pontos
+    soma: dict[str, dict] = {}
+    excl: set[str] = set()
+    vistas = set()
+    tabs = _junta([t for t in d["tabelas"] if t.linhas])
+    for f in (LIGA, GRUPOS):
+        for tb in [tb for tb in tabs if tb.fase == f]:
+            chave_tb = (f, tuple((r["clube"], r["j"], r["pts"]) for r in tb.linhas))
+            if chave_tb in vistas:
+                continue   # a mesma tabela repetida na página
+            vistas.add(chave_tb)
+            for r in tb.linhas:
+                s = soma.setdefault(r["clube"], dict.fromkeys(("j", "v", "e", "d", "gp", "gc", "pts"), 0))
+                for k in s:
+                    s[k] += r[k]
+                if "[excluído]" in (r.get("obs") or ""):
+                    excl.add(r["clube"])
+    for j in d["jogos"]:
+        if j.fase in (LIGA, GRUPOS) or j.gm is None or j.especial in ("anulado", "abd"):
+            continue
+        for c, a, b in ((j.mandante, j.gm, j.gv), (j.visitante, j.gv, j.gm)):
+            s = soma[c]
+            r = "v" if a > b else "e" if a == b else "d"
+            s["j"] += 1
+            s[r] += 1
+            s["gp"] += a
+            s["gc"] += b
+            s["pts"] += {"v": pv, "e": pe, "d": pd}[r]
+    ordem = sorted(soma, key=lambda c: (c in excl, -soma[c]["pts"], -(soma[c]["gp"] - soma[c]["gc"]), -soma[c]["gp"]))
+    out = []
+    for k, c in enumerate(ordem, 1):
+        obs = "tabela somada de todas as fases (fase regular, grupos do Top-8 e mata-mata), o critério do título"
+        if c in excl:
+            obs = "excluído no meio da liga (os jogos valeram); " + obs
+        out.append({"clube": c, **soma[c], "obs": obs, "fonte": "RSSSF (samoa2025, tabelas e jogos somados)", "pos": k,
+                    "ajuste": soma[c]["pts"] - (pv * soma[c]["v"] + pe * soma[c]["e"] + pd * soma[c]["d"])})
+    return out
+
+
 def classificacao(d: dict) -> list[dict]:
     """Campeão, vice e 3º; depois o playoff do título (ordem oficial), os eliminados do mata-mata (da fase mais alta para a
     mais baixa) e as tabelas da fase única, de grupos ou da Grande Terre (com o grupo do rebaixamento à frente da fase
     regular para quem jogou os dois). Edição só com o campeão: campeão (e vice e 3º, quando a lista dá)."""
     e = d["e"]
+    if e.temporada in SOMADA:
+        return tabela_somada(d)
     linhas_c: list[dict] = []
     vistos: set[str] = set()
 
@@ -156,7 +206,10 @@ def classificacao(d: dict) -> list[dict]:
     for f in (GRUPOS, REGIONAL, LIGA, REBAIX, UNICA, TITULO):   # a última tabela que traz o clube dá a campanha
         for t in [t for t in tabs if t.fase == f]:
             for r in t.linhas:
-                linha_de[r["clube"]] = (r, f"RSSSF ({t.pagina}, linha {t.linha})", f"campanha na {f.lower()}" if f != UNICA else "")
+                obs = f"campanha na {f.lower()}" if f != UNICA else ""
+                if "[excluído]" in (r.get("obs") or ""):   # SAM1-001: excluído no meio da liga, jogos valendo
+                    obs = "; ".join(x for x in ("excluído no meio da liga (os jogos valeram)", obs) if x)
+                linha_de[r["clube"]] = (r, f"RSSSF ({t.pagina}, linha {t.linha})", obs)
     for c in (d["campeao"], d.get("co_campeao"), d["vice"], d["terceiro"]):
         add(c, *linha_de.get(c, (None, "", "")))
     for t in [t for t in tabs if t.fase == TITULO][-1:]:

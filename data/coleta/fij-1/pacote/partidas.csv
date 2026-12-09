@@ -45,14 +45,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0014,1999,Fase única,,2,1999-04-25,,Nadi,Navua,3,0,,,,,,,RSSSF,rsssf:fiji99:59,,
 1999-0015,1999,Fase única,,2,1999-05-15,,Nadi,Fiji Olympians,1,0,,,,,,,RSSSF,rsssf:fiji99:64,,
 1999-0016,1999,Fase única,,2,1999-05-15,,Suva,Navua,2,0,,,,,,,RSSSF,rsssf:fiji99:65,,
-1999-0017,1999,Fase única,,2,1999-05-15,,Ba FC,Lautoka,2,0,,,,,,,RSSSF,rsssf:fiji99:66,May 18?,
-1999-0018,1999,Fase única,,2,1999-05-15,,Fiji Olympians,Ba FC,1,1,,,,,,,RSSSF,rsssf:fiji99:69,,
-1999-0019,1999,Fase única,,2,1999-05-15,,Labasa,Nadi,2,2,,,,,,,RSSSF,rsssf:fiji99:70,,
-1999-0020,1999,Fase única,,2,1999-05-15,,Navua,Nasinu,1,0,,,,,,,RSSSF,rsssf:fiji99:71,Jul 3?,
-1999-0021,1999,Fase única,,2,1999-05-15,,Nasinu,Suva,0,0,,,,,,,RSSSF,rsssf:fiji99:74,,
-1999-0022,1999,Fase única,,2,1999-05-15,,Labasa,Navua,2,2,,,,,,,RSSSF,rsssf:fiji99:75,,
-1999-0023,1999,Fase única,,2,1999-05-15,,Ba FC,Tavua,3,1,,,,,,,RSSSF,rsssf:fiji99:76,,
-1999-0024,1999,Fase única,,2,1999-05-15,,Fiji Olympians,Lautoka,1,1,,,,,,,RSSSF,rsssf:fiji99:77,,
+1999-0017,1999,Fase única,,2,1999-05-15,,Ba FC,Lautoka,2,0,,,,,,,RSSSF,rsssf:fiji99:66,,
+1999-0018,1999,Fase única,,2,1999-05-18,,Fiji Olympians,Ba FC,1,1,,,,,,,RSSSF,rsssf:fiji99:69,,data aproximada (RSSSF)
+1999-0019,1999,Fase única,,2,1999-05-18,,Labasa,Nadi,2,2,,,,,,,RSSSF,rsssf:fiji99:70,,data aproximada (RSSSF)
+1999-0020,1999,Fase única,,2,1999-05-18,,Navua,Nasinu,1,0,,,,,,,RSSSF,rsssf:fiji99:71,,data aproximada (RSSSF)
+1999-0021,1999,Fase única,,2,1999-07-03,,Nasinu,Suva,0,0,,,,,,,RSSSF,rsssf:fiji99:74,,data aproximada (RSSSF)
+1999-0022,1999,Fase única,,2,1999-07-03,,Labasa,Navua,2,2,,,,,,,RSSSF,rsssf:fiji99:75,,data aproximada (RSSSF)
+1999-0023,1999,Fase única,,2,1999-07-03,,Ba FC,Tavua,3,1,,,,,,,RSSSF,rsssf:fiji99:76,,data aproximada (RSSSF)
+1999-0024,1999,Fase única,,2,1999-07-03,,Fiji Olympians,Lautoka,1,1,,,,,,,RSSSF,rsssf:fiji99:77,,data aproximada (RSSSF)
 1999-0025,1999,Fase única,,2,1999-07-10,,Nadi,Suva,2,0,,,,,,,RSSSF,rsssf:fiji99:81,,
 1999-0026,1999,Fase única,,2,1999-07-10,,Nasinu,Ba FC,1,1,,,,,,,RSSSF,rsssf:fiji99:82,,
 1999-0027,1999,Fase única,,2,1999-07-10,,Navua,Tavua,3,1,,,,,,,RSSSF,rsssf:fiji99:83,,
@@ -229,8 +229,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0067,2001,Fase única,,9,2001-08-04,,Fiji Olympians,Nadroga,5,1,,,,,,,RSSSF,rsssf:fiji01:160,,
 2001-0068,2001,Fase única,,9,2001-08-05,,Ba FC,Rewa,4,2,,,,,,,RSSSF,rsssf:fiji01:162,,
 2001-0069,2001,Fase única,,9,2001-08-05,,Navua,Nadi,1,0,,,,,,,RSSSF,rsssf:fiji01:163,,
-2001-0070,2001,Fase única,,9,2001-08-11,,Ba FC,Nadroga,1,0,,,,,,,RSSSF,rsssf:fiji01:166,Aug 4???,corrected from 0-1
-2001-0071,2001,Fase única,,9,2001-08-11,,Navua,Ba FC,0,1,,,,,,,RSSSF,rsssf:fiji01:169,,corrected from 0-0
+2001-0070,2001,Fase única,,9,2001-08-11,,Ba FC,Nadroga,1,0,,,,,,,RSSSF,rsssf:fiji01:166,,corrected from 0-1
+2001-0071,2001,Fase única,,9,2001-08-04,,Navua,Ba FC,0,1,,,,,,,RSSSF,rsssf:fiji01:169,,corrected from 0-0; data aproximada (RSSSF)
 2001-0072,2001,Fase única,,9,2001-08-31,,Suva,Nasinu,2,1,,,,,,,RSSSF,rsssf:fiji01:172,,
 2001-0073,2001,Fase única,,9,2001-09-01,,Tavua,Ba FC,1,1,,,,,,,RSSSF,rsssf:fiji01:174,,
 2001-0074,2001,Fase única,,9,2001-09-01,,Rewa,Nadroga,2,2,,,,,,,RSSSF,rsssf:fiji01:175,,
@@ -508,14 +508,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0073,2004,Fase única,,20,2004-09-04,,Nasinu,Nadroga,1,1,,,,,,,RSSSF,rsssf:fiji04:242,,
 2004-0074,2004,Fase única,,20,2004-09-11,,Ba FC,Labasa,,,,,awd,,,,RSSSF,rsssf:fiji04:245,,
 2004-0075,2004,Fase única,,20,2004-09-11,,Nadroga,Nasinu,1,0,,,,,,,RSSSF,rsssf:fiji04:246,,
-2004-0076,2004,Fase única,,20,2004-09-19,,Tavua,Lautoka,0,1,,,,,,,RSSSF,rsssf:fiji04:249,,
-2004-0077,2004,Fase única,,20,2004-09-19,,Nadroga,Nadi,0,2,,,,,,,RSSSF,rsssf:fiji04:250,,
-2004-0078,2004,Fase única,,20,2004-09-22,,Nasinu,Ba FC,0,4,,,,,,,RSSSF,rsssf:fiji04:270,,also reported 0-2
-2004-0079,2004,Fase única,,20,2004-09-24,,Ba FC,Lautoka,3,1,,,,,,,RSSSF,rsssf:fiji04:273,,
-2004-0080,2004,Fase única,,20,2004-09-25,,Nadi,Labasa,1,0,,,,,,,RSSSF,rsssf:fiji04:275,,
-2004-0081,2004,Fase única,,20,2004-09-25,,Suva,Nadroga,1,0,,,,,,,RSSSF,rsssf:fiji04:276,,
-2004-0082,2004,Fase única,,20,2004-09-25,,Navua,Rewa,1,0,,,,,,,RSSSF,rsssf:fiji04:277,,
-2004-0083,2004,Fase única,,20,2004-09-29,,Lautoka,Nadi,2,1,,,,,,,RSSSF,rsssf:fiji04:282,,
+2004-0076,2004,Fase única,,20,2004-09-22,,Nasinu,Ba FC,0,4,,,,,,,RSSSF,rsssf:fiji04:270,,also reported 0-2
+2004-0077,2004,Fase única,,20,2004-09-24,,Ba FC,Lautoka,3,1,,,,,,,RSSSF,rsssf:fiji04:273,,
+2004-0078,2004,Fase única,,20,2004-09-25,,Nadi,Labasa,1,0,,,,,,,RSSSF,rsssf:fiji04:275,,
+2004-0079,2004,Fase única,,20,2004-09-25,,Suva,Nadroga,1,0,,,,,,,RSSSF,rsssf:fiji04:276,,
+2004-0080,2004,Fase única,,20,2004-09-25,,Navua,Rewa,1,0,,,,,,,RSSSF,rsssf:fiji04:277,,
+2004-0081,2004,Fase única,,20,2004-09-29,,Lautoka,Nadi,2,1,,,,,,,RSSSF,rsssf:fiji04:282,,
 2005-0001,2005,Fase de grupos,,1,2005-03-11,,Lautoka,Nadi,0,0,,,,,,,RSSSF,rsssf:fiji05:136,,
 2005-0002,2005,Fase de grupos,,1,2005-03-12,,Nadi,Nasinu,0,4,,,,,,,RSSSF,rsssf:fiji05:138,,
 2005-0003,2005,Fase de grupos,2,1,2005-03-12,,Ba FC,Navua,3,2,,,,,,,RSSSF,rsssf:fiji05:139,,
@@ -567,11 +565,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0049,2005,Grupo do título,,4,2005-08-19,,Ba FC,Rewa,6,2,,,,,,,RSSSF,rsssf:fiji05:274,,
 2005-0050,2005,Grupo do título,,4,2005-08-19,,Navua,Nasinu,3,1,,,,,,,RSSSF,rsssf:fiji05:275,,
 2005-0051,2005,Grupo do título,,4,2005-08-19,,Lautoka,Tavua,1,1,,,,,,,RSSSF,rsssf:fiji05:276,,
-2005-0052,2005,Grupo do título,,5,,,Rewa,Tavua,1,1,,,,,,,RSSSF,rsssf:fiji05:280,,
+2005-0052,2005,Grupo do título,,5,2005-08-26,,Rewa,Tavua,1,1,,,,,,,RSSSF,rsssf:fiji05:280,,data aproximada (RSSSF)
 2005-0053,2005,Grupo do título,,5,2005-08-27,,Lautoka,Nasinu,3,1,,,,,,,RSSSF,rsssf:fiji05:282,,
 2005-0054,2005,Grupo do título,,5,2005-08-28,,Ba FC,Navua,3,2,,,,,,,RSSSF,rsssf:fiji05:284,,
-2005-0055,2005,Grupo do título,,6,2005-09-02,,Tavua,Navua,0,5,,,,,,,RSSSF,rsssf:fiji05:288,Sep 3?,
-2005-0056,2005,Grupo do título,,6,2005-09-02,,Nasinu,Ba FC,0,3,,,,,,,RSSSF,rsssf:fiji05:290,,
+2005-0055,2005,Grupo do título,,6,2005-09-02,,Tavua,Navua,0,5,,,,,,,RSSSF,rsssf:fiji05:288,,
+2005-0056,2005,Grupo do título,,6,2005-09-03,,Nasinu,Ba FC,0,3,,,,,,,RSSSF,rsssf:fiji05:290,,data aproximada (RSSSF)
 2005-0057,2005,Grupo do título,,6,2005-09-04,,Lautoka,Rewa,1,2,,,,,,,RSSSF,rsssf:fiji05:292,,
 2005-0058,2005,Grupo do título,,7,2005-09-10,,Nasinu,Tavua,1,2,,,,,,,RSSSF,rsssf:fiji05:296,,
 2005-0059,2005,Grupo do título,,7,2005-09-11,,Ba FC,Lautoka,11,4,,,,,,,RSSSF,rsssf:fiji05:299,,pitch conditions]
@@ -579,14 +577,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0061,2005,Grupo do título,,8,2005-09-17,,Tavua,Ba FC,0,0,,,,,,,RSSSF,rsssf:fiji05:305,,protest Ba
 2005-0062,2005,Grupo do título,,8,2005-09-17,,Navua,Lautoka,1,0,,,,,,,RSSSF,rsssf:fiji05:306,,
 2005-0063,2005,Grupo do título,,8,2005-09-18,,Rewa,Nasinu,1,3,,,,,,,RSSSF,rsssf:fiji05:308,,awarded to Rewa?
-2005-0064,2005,Grupo do título,,9,2005-09-23,,Nasinu,Navua,0,1,,,,,,,RSSSF,rsssf:fiji05:312,Sep 24?,
-2005-0065,2005,Grupo do título,,9,2005-09-23,,Tavua,Lautoka,1,2,,,,,,,RSSSF,rsssf:fiji05:314,,
+2005-0064,2005,Grupo do título,,9,2005-09-23,,Nasinu,Navua,0,1,,,,,,,RSSSF,rsssf:fiji05:312,,
+2005-0065,2005,Grupo do título,,9,2005-09-24,,Tavua,Lautoka,1,2,,,,,,,RSSSF,rsssf:fiji05:314,,data aproximada (RSSSF)
 2005-0066,2005,Grupo do título,,9,2005-09-25,,Rewa,Ba FC,1,0,,,,,,,RSSSF,rsssf:fiji05:316,,
 2005-0067,2005,Grupo do título,,10,2005-10-01,,Navua,Ba FC,0,1,,,,,,,RSSSF,rsssf:fiji05:320,,
 2005-0068,2005,Grupo do título,,10,2005-10-23,,Tavua,Rewa,0,1,,,,,,,RSSSF,rsssf:fiji05:323,,
 2005-0069,2005,Grupo do título,,10,2005-11-12,,Lautoka,Nasinu,1,1,,,,,,,RSSSF,rsssf:fiji05:325,,
 2005-0070,2005,Grupo do rebaixamento,,1,2005-07-03,,Labasa,Nadi,1,1,,,,,,,RSSSF,rsssf:fiji05:354,,
-2005-0071,2005,Grupo do rebaixamento,,2,,,Labasa,Suva,1,1,,,,,,,RSSSF,rsssf:fiji05:359,,
+2005-0071,2005,Grupo do rebaixamento,,2,2005-08-06,,Labasa,Suva,1,1,,,,,,,RSSSF,rsssf:fiji05:359,,data aproximada (RSSSF)
 2005-0072,2005,Grupo do rebaixamento,,3,2005-08-20,,Suva,Nadi,1,2,,,,,,,RSSSF,rsssf:fiji05:364,,
 2005-0073,2005,Grupo do rebaixamento,,3,2005-08-20,,Labasa,Nadroga,2,0,,,,,,,RSSSF,rsssf:fiji05:365,,
 2005-0074,2005,Grupo do rebaixamento,,4,2005-08-27,,Nadi,Labasa,0,1,,,,,,,RSSSF,rsssf:fiji05:369,,
@@ -628,8 +626,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0031,2006,Fase única,,7,2006-04-08,,Nadroga,Nadi,2,3,,,,,,,RSSSF,rsssf:fiji06:136,,
 2006-0032,2006,Fase única,,7,2006-04-08,,Tavua,Lautoka,0,3,,,,,,,RSSSF,rsssf:fiji06:137,,
 2006-0033,2006,Fase única,,7,2006-04-08,,Fiji Olympians,Navua,1,3,,,,,,,RSSSF,rsssf:fiji06:138,,
-2006-0034,2006,Fase única,,7,2006-04-09,,Nasinu,Ba FC,0,1,,,,,,,RSSSF,rsssf:fiji06:140,Sep 8-10?,
-2006-0035,2006,Fase única,,7,2006-04-09,,Rewa,Labasa,1,0,,,,,,,RSSSF,rsssf:fiji06:142,,
+2006-0034,2006,Fase única,,7,2006-04-09,,Nasinu,Ba FC,0,1,,,,,,,RSSSF,rsssf:fiji06:140,,
+2006-0035,2006,Fase única,,7,2006-09-08,,Rewa,Labasa,1,0,,,,,,,RSSSF,rsssf:fiji06:142,,data aproximada (RSSSF)
 2006-0036,2006,Fase única,,8,2006-04-22,,Ba FC,Rewa,1,2,,,,,,,RSSSF,rsssf:fiji06:147,,
 2006-0037,2006,Fase única,,8,2006-04-22,,Fiji Olympians,Nadroga,3,0,,,,,,,RSSSF,rsssf:fiji06:148,,
 2006-0038,2006,Fase única,,8,2006-04-23,,Suva,Tavua,2,1,,,,,,,RSSSF,rsssf:fiji06:150,,
@@ -655,7 +653,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0058,2006,Fase única,,12,2006-06-11,,Nadi,Labasa,2,1,,,,,,,RSSSF,rsssf:fiji06:195,,
 2006-0059,2006,Fase única,,12,2006-06-11,,Suva,Rewa,1,1,,,,,,,RSSSF,rsssf:fiji06:196,,
 2006-0060,2006,Fase única,,12,2006-06-11,,Tavua,Nasinu,2,0,,,,,,,RSSSF,rsssf:fiji06:197,,
-2006-0061,2006,Fase única,,13,,,Rewa,Nadroga,2,0,,,,,,,RSSSF,rsssf:fiji06:202,,
+2006-0061,2006,Fase única,,13,2006-06-16,,Rewa,Nadroga,2,0,,,,,,,RSSSF,rsssf:fiji06:202,,data aproximada (RSSSF)
 2006-0062,2006,Fase única,,13,2006-06-17,,Ba FC,Tavua,4,0,,,,,,,RSSSF,rsssf:fiji06:204,,
 2006-0063,2006,Fase única,,13,2006-06-17,,Nadi,Suva,3,0,,,,,,,RSSSF,rsssf:fiji06:205,,
 2006-0064,2006,Fase única,,13,2006-06-29,,Fiji Olympians,Lautoka,1,1,,,,,,,RSSSF,rsssf:fiji06:207,,
