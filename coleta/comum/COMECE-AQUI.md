@@ -151,8 +151,9 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
    corrigir primeiro. Feitos em 04/12 os blocos "Antes da próxima coleta" e "Errado no ar" (registro no fim de
    `docs/coleta/pedidos.md`); de 04/12 a 08/12 os estaduais do plano, do Carioca ao Mineiro (registro "Correções da
    revisão de 03/12 — coleta Brasil, estaduais" no fim de `pedidos.md`; o que espera o Guilherme ou a 3ª fonte está no
-   item 3 dele). CL4-022 feito em 08/12 (registro "CL4-022" no fim de `pedidos.md`). Paulista do plano feito em 09/12
-   (registro no fim de `pedidos.md`). Próximo: A2 e Série C; D-60 e D-63 no fim. O Potiguar (`bra-rn-1`, 15º do RNF) só depois, com pesquisa e escopo antes.
+   item 3 dele). CL4-022 feito em 08/12 (registro "CL4-022" no fim de `pedidos.md`). Paulista, A2 e Série C do plano feitos em 09/12
+   (registros no fim de `pedidos.md`). Próximo: Copa do Brasil e todas as coletas (RC4-001, CB-005, QC-007); D-60 e D-63
+   no fim. O Potiguar (`bra-rn-1`, 15º do RNF) só depois, com pesquisa e escopo antes.
    **Escopo do Amazonense, aprovado pelo Guilherme em 02/12:**
    - 1914 a 2026, 110 edições (a conta da RSSSF Brasil e da Federação Amazonense, pela Wikipédia). O campeão bate entre a
      RSSSF e a Wikipédia em todos os anos.

@@ -22,8 +22,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF; Wikipédia em 1965 e 1990): 133 tabelas fecham com os jogos e 32 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1954, 1979, 1985, 1986, 1988, 1996, 1997, 1998, 1999, 2001, 2004, 2005, 2007, 2008, 2018, 2025.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF; Wikipédia em 1965 e 1990): 135 tabelas fecham com os jogos e 30 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1954, 1979, 1985, 1986, 1988, 1996, 1997, 1998, 1999, 2001, 2005, 2007, 2008, 2018, 2025.
 - Temporadas sem tabela para conferir: 1947, 1950, 1951, 1952, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1980, 1981, 1982, 1983, 1984, 1987, 1989, 1991, 1992, 1993, 1994, 2014, 2022, 2023, 2024, 2026.
 - Temporadas com menos jogos do que o ogol: nenhuma.
 
@@ -161,7 +161,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2001: pontos corridos
 - 2002: pontos corridos + mata-mata
 - 2003: 2 grupos + mata-mata
-- 2004: 4 grupos + pontos corridos
+- 2004: 2 grupos + pontos corridos
 - 2005 a 2006: 2 grupos + mata-mata
 - 2007 a 2009: pontos corridos + 2 grupos + mata-mata
 - 2010: pontos corridos + 2 grupos
@@ -172,7 +172,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2016 a 2025: pontos corridos + mata-mata
 - 2026: 2 grupos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Final (42); Primeira fase (35); Segunda fase (33); Semifinal (21); Fase final (18); Quartas de final (6); Fase única (3); Terceira fase (2); Torneio de rebaixamento (2); Primeira fase - Desempate (1); Mata-mata (1); Quarta fase (1); 1º Turno (1); 2º Turno (1); 3º Turno (1); Primeira fase - Semifinal (1); Primeira fase - Final (1).
+**Fases que aparecem** (número de temporadas): Final (42); Primeira fase (35); Segunda fase (34); Semifinal (21); Fase final (18); Quartas de final (6); Fase única (3); Terceira fase (2); Torneio de rebaixamento (2); Primeira fase - Desempate (1); Mata-mata (1); Quarta fase (1); 1º Turno (1); 2º Turno (1); 3º Turno (1); Primeira fase - Semifinal (1); Primeira fase - Final (1).
 
 **Observações das edições:**
 
@@ -630,7 +630,7 @@ Registradas nos módulos de `coleta/bra-sp-2/`; cada uma também aparece no rela
 - **sp2001l2.htm:** letras trocadas por "�" na página; placar com travessão; tabela com os empates abertos pela regra dos pênaltis; Nacional 0-1 Ituano (03/03/2001), como o ogol: só esse placar fecha com a tabela publicada (achado A2-017)
 - **sp2002l2.htm:** letras trocadas por "�" na página; placar com travessão
 - **sp2003l2.htm:** letras trocadas por "�" na página; placar com travessão
-- **sp2004l2.htm:** letras trocadas por "�" na página; placar com travessão
+- **sp2004l2.htm:** letras trocadas por "�" na página; placar com travessão; a 1ª fase sem título na página (A2-018); a 2ª fase sem título na página (A2-018)
 - **sp2005l2.htm:** letras trocadas por "�" na página; placar com travessão
 - **sp2006l2.htm:** letras trocadas por "�" na página; placar com travessão; jogo interrompido e completado no dia seguinte: um jogo só, 0-1 (achado A2-013)
 - **sp2007l2.htm:** letras trocadas por "�" na página; placar com travessão
@@ -665,6 +665,7 @@ Registradas nos módulos de `coleta/bra-sp-2/`; cada uma também aparece no rela
 
 ## 9. Pendências e próximos passos
 
+- Revisão de 03/12, feita em 09/12: A2-018 (2004 com a 2ª fase, Grupos 3 e 4; 3º Taquaritinga, 4º Flamengo), A2-024 (empate de posição e pontos na página: a ordem da página, não a alfabética; 1954 Botafogo 4º, 1966 Ponte Preta 4º; muda a ordem de empatados em umas 25 edições antigas), RC4-013 (3 notas em português, observacao.TRADUCOES), A2-009 (o pacote já não tem os acessos; sai do site com o RC4-014 do Paulista). Ficam: 1993 (a página dá o 3º dividido entre vários; a pt dá União Barbarense e Francana), 2010 e 2012 (o pacote ordena os semifinalistas eliminados pelos pontos; a pt põe primeiro o de menos pontos).
 - Plano da revisão concluído em 24/11 (ERRADO NO AR, A2-001 e as partes A, B e C); detalhes em docs/coleta/pedidos.md.
 - 1967-1984: só os jogos que a Wikipédia traz (finais e fases finais); os jogos dos campeões nas páginas da RSSSF de 1968, 1969, 1971, 1976, 1980 e 1984 ainda não entraram. Clubes novos a conferir pela revisão: Vasco da Gama (1969) e Americana (1976), os dois de Americana; Presidente Prudente FC (1974).
 - Datas que a própria página dá impossíveis (1985, 1986, 1987 e 1988, A2-027): sem 2ª fonte; ficam anotadas.

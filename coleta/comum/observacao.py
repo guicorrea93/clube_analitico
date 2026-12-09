@@ -57,6 +57,10 @@ TRADUCOES: list[tuple[str, str]] = [
     (r"awarded (\d+-\d+), originally (\d+-\d+)", r"resultado \1 dado no tribunal (o jogo terminou \2)"),
     (r"points awarded to (.+)", r"pontos dados ao \1"),
     (r"match interrupted at (\d+) minutes", r"jogo interrompido aos \1 min"),
+    (r"interrupted at (\d+) minutes", r"interrompido aos \1 min"),
+    # "orginally" (sic) e o "Round 3" de outra linha colado na nota (A2 1985; RC4-013)
+    (r"victory awarded to (.+?), or(?:i)?ginally (\d+-\d+), (.+?) used an (?:Round \d+ )?ineligible player",
+     r"vitória dada ao \1 no tribunal (o jogo terminou \2; o \3 escalou jogador irregular)"),
     (r"match suspended", "jogo suspenso"),
     (r"suspended at (\d+)'", r"suspenso aos \1 min"),
     (r"result apparently stood", "resultado aparentemente mantido"),

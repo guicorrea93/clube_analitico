@@ -63,7 +63,7 @@ Brasiliense,DF,Taguatinga,BRA,ogol:Brasiliense:2001-2013|rsssf:Brasiliense:2001-
 Brasília EC,DF,Brasília,BRA,bola:Brasília:1987-2000|ogol:Brasília:1995-1997|rsssf:Brasília:1995|rsssf:Brasília(DF):1997
 Brusque,SC,Brusque,BRA,ogol:Brusque:1988-2026|rsssf:Brusque:1988|rsssf:Brusque-SC:2020-2023|rsssf:Brusque/SC:2025
 CENE,MS,Campo Grande,BRA,ogol:CENE:2001-2007|rsssf:CENE:2002-2007|rsssf:Nova Esperança:2001
-CEOV Operário,MT,Várzea Grande,BRA,ogol:CEOV Operário:1994-1995|rsssf:OPERARIO(MT):1995|rsssf:Operário-MT:1994-1995
+CEOV Operário,MT,Várzea Grande,BRA,bola:Operário-MT:1987|ogol:CEOV Operário:1994-1995|rsssf:OPERARIO(MT):1995|rsssf:Operário-MT:1994-1995
 CFA,RO,Porto Velho,BRA,ogol:CFA:2003|rsssf:CFA:2003
 CFZ-RJ,RJ,Rio de Janeiro,BRA,ogol:CFZ-RJ:1998|rsssf:CFZ do Rio:1998
 CRAC,GO,Catalão,BRA,ogol:CRAC:2004-2014|rsssf:C.r.a.c.-GO:2013|rsssf:CRAC:2004-2007|rsssf:CRAC-GO:2014
@@ -243,7 +243,7 @@ Oeste,SP,Osasco,BRA,ogol:Oeste:2012-2021|rsssf:Oeste:2012-2021
 Olaria,RJ,Rio de Janeiro,BRA,bola:Olaria:2000|ogol:Olaria:1981-2003|rsssf:Olaria:1981-2003
 Olímpia,SP,Olímpia,BRA,bola:Olímpia:2000
 Operário-MS,MS,Campo Grande,BRA,bola:Operário:1987|bola:Operário-MS:1987-2000|ogol:Operário-MS:1994-2008|rsssf:Operário:1996-2008|rsssf:Operário(MS):1997|rsssf:Operário-MS:1994
-Operário-MT,MT,Várzea Grande,BRA,bola:Operário-MT:1987|ogol:Operário-MT:2006|rsssf:Operário:2006
+Operário-MT,MT,Várzea Grande,BRA,ogol:Operário-MT:2006|rsssf:Operário:2006
 Operário-PR,PR,Ponta Grossa,BRA,ogol:Operário Ferroviário:1992-2023|rsssf:Operário-PR:1992-2023|rsssf:Operário/PR:2018
 Palmas,TO,Palmas,BRA,ogol:Palmas:1997-2008|rsssf:Palmas:1998-2008|rsssf:Palmas(TO):1997
 Palmeiras Nordeste,BA,Feira de Santana,BRA,ogol:Palmeiras Nordeste:2002|rsssf:Palmeiras:2002

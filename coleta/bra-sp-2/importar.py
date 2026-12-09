@@ -1603,8 +1603,10 @@ def classificacao_antiga(ano: str, tbs: list, rs_c: dict, wk_c: dict, log: list[
     def chave(c):
         tb, r = ultima(c)
         abandonou = r.get("nota") == "abandoned"
+        # posição dividida na página (1954 Botafogo e Araçatuba em 4º, 1966 Ponte Preta e Paulista): vale a ordem em que a
+        # página lista, não a alfabética (como no Paulista, EMPATE_PELA_TABELA; A2-024)
         return (c != campeao, c != vice, -alcance[c], podio_rank.get(c, 9), abandonou, -ORDEM_ANTIGA.get(tb.fase, 0),
-                r["pos"] or 99, -(r["pts"] or 0), nome(c))
+                r["pos"] or 99, -(r["pts"] or 0), tb.linhas.index(r) if r in tb.linhas else 99, nome(c))
     ordem = sorted(ids, key=chave)
     so_ordem = ult[0].fase == "Classificação final"
     uma_tabela = len(tbs) == 1

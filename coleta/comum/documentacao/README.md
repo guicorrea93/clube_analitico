@@ -6,11 +6,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 | Competição | Temporadas | Jogos | Gols c/ autor | Cartões | Clubes | Tabelas ok / div. | No banco | Pendências | Ficha |
 |---|---|---|---|---|---|---|---|---|---|
-| Campeonato Brasileiro Série C | 39 (1981–2026) | 8705 | 6051 | 0 | 379 | 417 / 31 | não | 2 | [bra-serie-c](bra-serie-c.md) |
+| Campeonato Brasileiro Série C | 39 (1981–2026) | 8705 | 6051 | 0 | 379 | 417 / 31 | não | 3 | [bra-serie-c](bra-serie-c.md) |
 | Campeonato Brasileiro Série D | 18 (2009–2026) | 6032 | 11227 | 0 | 333 | 429 / 6 | não | 2 | [bra-serie-d](bra-serie-d.md) |
 | Copa do Brasil | 37 (1989–2025) | 4010 | 5764 | 0 | 399 | 61 / 0 | sim (37 edições, 4010 jogos) | 4 | [bra-copa-do-brasil](bra-copa-do-brasil.md) |
 | Campeonato Paulista | 135 (1902–2026) | 21849 | 6405 | 0 | 112 | 222 / 120 | não | 4 | [bra-sp-1](bra-sp-1.md) |
-| Campeonato Paulista Série A2 | 80 (1947–2026) | 9214 | 4526 | 0 | 184 | 133 / 32 | não | 4 | [bra-sp-2](bra-sp-2.md) |
+| Campeonato Paulista Série A2 | 80 (1947–2026) | 9214 | 4526 | 0 | 184 | 135 / 30 | não | 5 | [bra-sp-2](bra-sp-2.md) |
 | Campeonato Carioca | 129 (1906–2026) | 14054 | 3383 | 0 | 84 | 229 / 119 | sim (129 edições, 14125 jogos) | 3 | [bra-rj-1](bra-rj-1.md) |
 | Campeonato Mineiro | 113 (1915–2026) | 11516 | 24318 | 0 | 96 | 281 / 200 | sim (113 edições, 11518 jogos) | 4 | [bra-mg-1](bra-mg-1.md) |
 | Campeonato Gaúcho | 107 (1918–2026) | 12626 | 3843 | 0 | 119 | 208 / 142 | não | 5 | [bra-rs-1](bra-rs-1.md) |
@@ -29,6 +29,7 @@ Fora das fichas: `bra-serie-a-artilheiros` (artilheiros oficiais da Série A, 19
 
 ## Pendências de todas as competições
 
+- **bra-serie-c:** Revisão de 03/12, feita em 09/12: RC4-012 (o Operário de Várzea Grande do Módulo Branco de 1987 é o CEOV, MANUAL_BOLA). Ficam: RC4-011 (Mixto 0x0 Sobradinho em 25/10/1987, fora de ordem no Bola: observação no jogo até uma 2ª fonte), QC-012 (16 placares, só com 4ª fonte), SC-016 (3 jogos de 1992 e 1994, D-13: o jornal) e CL-028 (pacote certo; o banco sai na recarga do agente 1).
 - **bra-serie-c:** Achados da revisão SC-001 a SC-023 e CL-002/CL-004/CL-005/CL-012: tratados (docs/coleta/pedidos.md, partes 2 e 4, edições de 2026 e identidade). A revisão ainda não reconferiu (docs/revisao/achados.csv segue com 'aberto').
 - **bra-serie-c:** Autores dos gols antes de 2012 e cartões: só jogo a jogo, pela ficha do ogol (~8 mil pedidos, ~3 h). Prioridade baixa (cartões, mais baixa ainda), decisão do Guilherme (20/11/2026).
 - **bra-serie-d:** Achados da revisão SD-001 a SD-021: tratados (docs/coleta/pedidos.md, parte 3, parte 4 e edições de 2026). A revisão ainda não reconferiu.
@@ -41,6 +42,7 @@ Fora das fichas: `bra-serie-a-artilheiros` (artilheiros oficiais da Série A, 19
 - **bra-sp-1:** Revisão de 03/12, feita em 09/12: RC4-014 (clube da A2 só da repescagem fora da classificação), RC4-009 (fases de nível 0 na ordem da data), SP-003 (3º dividido na RSSSF em 1927 LAF, 1928 LAF e 1930: vale a ordem da página, EMPATE_PELA_TABELA), SP-018 (1929 LAF: três "0 x WO" e um placar pelo FN), SP-021 (7 datas pelo FN), SP-024 (artilheiros de 1927 APEA, 1928 LAF e 1936 LPF pelo FN).
 - **bra-sp-1:** Ficam como estão, com o motivo: 3º lugar de 1917 (a RSSSF dá o Corinthians, como o pacote; a pt, o Santos), 1954 (Santos 34 x São Paulo 33; só a pt dá o São Paulo) e 1959 (empate sem tabela publicada); 1971 pelo saldo (a Portuguesa, +12, é 4ª; a ordem da pt, Santos 4º, só sai com menos derrotas, sem o regulamento); 1929 LAF: o Paulista 1-0 SC Internacional (14/07) está na página e não na tabela dela, e o Independência tem 2 pontos a mais na tabela; 1929 LAF artilheiro: a sptops.htm dá Friedenreich 29, o FN dá 29 em 1928 LAF e 16 (Friedenreich e Nabor) em 1929; 36 casos de clube com dois jogos no mesmo dia em que o FN tem o mesmo dia (sem 2ª fonte).
 - **bra-sp-1:** Autores dos gols e cartões nos anos sem RSSSF com autores: jogo a jogo, pela ficha do ogol (prioridade baixa).
+- **bra-sp-2:** Revisão de 03/12, feita em 09/12: A2-018 (2004 com a 2ª fase, Grupos 3 e 4; 3º Taquaritinga, 4º Flamengo), A2-024 (empate de posição e pontos na página: a ordem da página, não a alfabética; 1954 Botafogo 4º, 1966 Ponte Preta 4º; muda a ordem de empatados em umas 25 edições antigas), RC4-013 (3 notas em português, observacao.TRADUCOES), A2-009 (o pacote já não tem os acessos; sai do site com o RC4-014 do Paulista). Ficam: 1993 (a página dá o 3º dividido entre vários; a pt dá União Barbarense e Francana), 2010 e 2012 (o pacote ordena os semifinalistas eliminados pelos pontos; a pt põe primeiro o de menos pontos).
 - **bra-sp-2:** Plano da revisão concluído em 24/11 (ERRADO NO AR, A2-001 e as partes A, B e C); detalhes em docs/coleta/pedidos.md.
 - **bra-sp-2:** 1967-1984: só os jogos que a Wikipédia traz (finais e fases finais); os jogos dos campeões nas páginas da RSSSF de 1968, 1969, 1971, 1976, 1980 e 1984 ainda não entraram. Clubes novos a conferir pela revisão: Vasco da Gama (1969) e Americana (1976), os dois de Americana; Presidente Prudente FC (1974).
 - **bra-sp-2:** Datas que a própria página dá impossíveis (1985, 1986, 1987 e 1988, A2-027): sem 2ª fonte; ficam anotadas.

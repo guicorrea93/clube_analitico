@@ -1904,3 +1904,28 @@ Para o agente 1 e o agente de revisão. Plano `docs/revisao/plano-coleta-brasil.
    em 1928 e 16 em 1929, Friedenreich e Nabor).
 8. **Conferência:** Paulista 135 edições, 21.849 jogos; A2 rodada de novo, sem mudança; teste de carga OK. **Pedido ao
    agente 1:** recarregar o Paulista. **Próximo:** A2 (A2-018, A2-024, RC4-013) e Série C.
+
+## Paulista A2 (`bra-sp-2`) e Série C (`bra-serie-c`) — revisão de 03/12 — 09/12/2026
+
+Para o agente 1 e o agente de revisão. Plano `docs/revisao/plano-coleta-brasil.md`, seções "Paulista A2" e "Série C".
+
+1. **A2-018:** 2004 com a 2ª fase (a página não dá o nome das fases: `rsssf_sp2.CORRECOES` põe "First Phase" antes do
+   Grupo 1 e "Second Phase" antes do Grupo 3): 1ª fase Grupos 1 e 2 (56 jogos cada), 2ª fase Grupos 3 e 4 (12 cada), fase
+   final; 3º Taquaritinga, 4º Flamengo-SP.
+2. **A2-024:** empate de posição e pontos na tabela da página: vale a ordem em que a página lista, não a alfabética (como
+   no Paulista): 1954 Botafogo 4º e Araçatuba 5º, 1966 Ponte Preta 4º e Paulista 5º. Muda a ordem de clubes empatados
+   em umas 25 edições antigas (1947-1993). 1987, 2004, 2006, 2007 e 2009 já batem com a pt. Ficam: 1993 (a página dá o
+   3º dividido entre vários), 2010 e 2012 (o pacote ordena os semifinalistas eliminados pelos pontos; a pt põe primeiro o
+   de menos pontos, sem critério dito).
+3. **RC4-013:** `coleta/comum/observacao.py` (TRADUCOES): "interrupted at N minutes" e "victory awarded to X, originally
+   N-N, Y used an ineligible player" (com o "orginally" e o "Round 3" colado da página): as 3 notas da A2 em português
+   (e as duas outras de 1985 do mesmo formato).
+4. **A2-009:** o pacote já não tem os quatro acessos; sai do site com a recarga do Paulista (RC4-014).
+5. **RC4-012:** Série C 1987 Branco: o Operário de Várzea Grande é o CEOV Operário (36613; `MANUAL_BOLA`), não o
+   "Operário-MT" de 2002.
+6. **RC4-011:** Mixto 0x0 Sobradinho (25/10/1987), fora de ordem no Bola: fica a data, com observação no jogo
+   (`OBS_BOLA`), até uma 2ª fonte.
+7. **Ficam:** QC-012 (16 placares, só com 4ª fonte), SC-016 (D-13: o jornal), CL-028 (o banco sai na recarga).
+8. **Conferência:** as 18 coletas reimportadas e com o teste de carga OK (o `observacao.py` é comum; só a A2 e a Série C
+   mudaram). **Pedido ao agente 1:** recarregar a A2 e a Série C. **Próximo:** Copa do Brasil e todas as coletas
+   (RC4-001, CB-005, QC-007); D-60 e D-63 no fim; o Potiguar depois.

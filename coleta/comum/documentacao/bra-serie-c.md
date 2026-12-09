@@ -356,6 +356,7 @@ Registradas nos módulos de `coleta/bra-serie-c/`; cada uma também aparece no r
 
 ## 9. Pendências e próximos passos
 
+- Revisão de 03/12, feita em 09/12: RC4-012 (o Operário de Várzea Grande do Módulo Branco de 1987 é o CEOV, MANUAL_BOLA). Ficam: RC4-011 (Mixto 0x0 Sobradinho em 25/10/1987, fora de ordem no Bola: observação no jogo até uma 2ª fonte), QC-012 (16 placares, só com 4ª fonte), SC-016 (3 jogos de 1992 e 1994, D-13: o jornal) e CL-028 (pacote certo; o banco sai na recarga do agente 1).
 - Achados da revisão SC-001 a SC-023 e CL-002/CL-004/CL-005/CL-012: tratados (docs/coleta/pedidos.md, partes 2 e 4, edições de 2026 e identidade). A revisão ainda não reconferiu (docs/revisao/achados.csv segue com 'aberto').
 - Autores dos gols antes de 2012 e cartões: só jogo a jogo, pela ficha do ogol (~8 mil pedidos, ~3 h). Prioridade baixa (cartões, mais baixa ainda), decisão do Guilherme (20/11/2026).
 

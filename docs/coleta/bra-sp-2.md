@@ -109,7 +109,7 @@ O Oeste aparece com a cidade de hoje (Osasco); até 2016 o clube era de Itápoli
 | 2001 | RSSSF + ogol | 16 | 240 (240) | 774 | 0 | 0 / 2 | Paulista | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 16 | 126 (126) | 401 | 0 | 2 / 0 | Marília | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 16 | 118 (118) | 345 | 0 | 4 / 0 | Oeste | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2004 | RSSSF + ogol | 16 | 148 (148) | 419 | 0 | 3 / 2 | Inter de Limeira | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF + ogol | 16 | 148 (148) | 419 | 0 | 5 / 0 | Inter de Limeira | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 20 | 205 (205) | 561 | 0 | 3 / 1 | Juventus-SP | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 20 | 205 (205) | 644 | 0 | 4 / 0 | Barueri | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 20 | 216 (216) | 602 | 0 | 3 / 1 | Portuguesa | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
@@ -767,14 +767,7 @@ O Oeste aparece com a cidade de hoje (Osasco); até 2016 o clube era de Itápoli
 
 ### 2004
 
-- tabela publicada x jogos — Primeira fase / Grupo 3: Taubaté tabela [6, 2, 3, 1, 7, 6] jogos [8, 4, 3, 1, 14, 6] — a tabela conta 6 jogos e as fontes trazem 8
-- tabela publicada x jogos — Primeira fase / Grupo 3: Taquaritinga tabela [6, 2, 3, 1, 7, 6] jogos [8, 2, 3, 3, 7, 9] — a tabela conta 6 jogos e as fontes trazem 8
-- tabela publicada x jogos — Primeira fase / Grupo 3: Nacional-SP tabela [6, 2, 2, 2, 9, 7] jogos [8, 2, 2, 4, 9, 14] — a tabela conta 6 jogos e as fontes trazem 8
-- tabela publicada x jogos — Primeira fase / Grupo 3: Francana tabela [6, 1, 2, 3, 6, 10] jogos [8, 3, 2, 3, 9, 10] — a tabela conta 6 jogos e as fontes trazem 8
-- tabela publicada x jogos — Primeira fase / Grupo 4: Flamengo-SP tabela [6, 4, 1, 1, 10, 7] jogos [8, 5, 2, 1, 12, 8] — a tabela conta 6 jogos e as fontes trazem 8
-- tabela publicada x jogos — Primeira fase / Grupo 4: Inter de Limeira tabela [6, 2, 3, 1, 7, 6] jogos [8, 2, 4, 2, 8, 8] — a tabela conta 6 jogos e as fontes trazem 8
-- tabela publicada x jogos — Primeira fase / Grupo 4: Botafogo-SP tabela [6, 1, 3, 2, 11, 11] jogos [8, 2, 3, 3, 13, 13] — a tabela conta 6 jogos e as fontes trazem 8
-- tabela publicada x jogos — Primeira fase / Grupo 4: Bandeirante-SP tabela [6, 0, 3, 3, 12, 16] jogos [8, 1, 3, 4, 14, 18] — a tabela conta 6 jogos e as fontes trazem 8
+- sem ocorrências
 
 ### 2005
 

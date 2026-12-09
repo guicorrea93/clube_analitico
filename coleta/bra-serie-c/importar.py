@@ -1014,6 +1014,15 @@ MANUAL_BOLA: dict[tuple[str, str], tuple[str, str]] = {
     ("Comercial", "SP"): ("3202", "Comercial de Ribeirão Preto"),
     ("Internacional", "RS"): ("3292", "Internacional de Santa Maria (\"Internacional-SM\" nos jogos); o de Porto Alegre jogou o "
                                       "Módulo Azul, o principal"),
+    # 1987 Branco ("OPERÁRIO (Várzea Grande/MT)"): em 1987 só existia o CEOV; o Operário FC Ltda (\"Operário-MT\") é de 2002
+    # (CL-007). Só o Módulo Branco de 1987 tem o Operário de MT no Bola; outra edição que o tenha precisa rever (RC4-012)
+    ("Operário", "MT"): ("36613", "CEOV Operário, de Várzea Grande (o único Operário de Várzea Grande em 1987; CL-007, RC4-012)"),
+}
+# observação num jogo do Bola: (temporada, data, mandante, visitante como no Bola) -> nota (RC4-011)
+OBS_BOLA: dict[tuple[str, str, str, str], str] = {
+    ("1987 Branco", "1987-10-25", "Mixto", "Sobradinho"):
+        "data a conferir: o Bola n@ Área põe o jogo (25/10/1987) fora de ordem, entre os de 08/11 e 12/11, e o Sobradinho "
+        "tem outro jogo em 25/10 (Operário-MS 4x0 Sobradinho); falta uma 2ª fonte (RC4-011)",
 }
 # campeão pela página do Bola ("O campeão do Módulo ...") -> conferido com o calculado pelos jogos
 CAMPEAO_BOLA = {"1987 Azul": "Americano-RJ", "1987 Branco": "Operário-MS", "2000": "J.Malucelli"}
@@ -1058,6 +1067,7 @@ def montar_bola(t: str, log: list[str]) -> dict:
     for p in part:
         codigo[id(p)] = _clube_bola(p["nome"], p["uf"], p["cidade"], log)
     faltam: list[str] = []
+    usados_obs: set = set()
     nomes_bola: dict[str, set] = defaultdict(set)   # código -> nomes que o Bola usa (clubes.csv, nomes_fonte)
     vivos: set[str] = set()   # clubes da fase anterior (desempata nome sem UF nas fases seguintes: "Operário", "Botafogo")
     partidas: list[Partida] = []
@@ -1090,9 +1100,16 @@ def montar_bola(t: str, log: list[str]) -> dict:
                         j["gv"], hora=j["hora"], pen_m=j.get("pen_m"), pen_v=j.get("pen_v"), estadio=j["local"],
                         publico=j["publico"], fonte="Bola n@ Área", fonte_id=f"bola:{pg}", gols_texto=j["gols_texto"],
                         obs=j["nota"])
+            nota = OBS_BOLA.get((t, j["data"], j["mandante"], j["visitante"]))
+            if nota:
+                usados_obs.add((t, j["data"], j["mandante"], j["visitante"]))
+                q.obs = "; ".join(x for x in (q.obs, nota) if x)
             partidas.append(q)
     if faltam:
         raise ValueError(f"{t}: nomes dos jogos sem participante único: " + " | ".join(sorted(set(faltam))[:20]))
+    sobram = [k for k in OBS_BOLA if k[0] == t and k not in usados_obs]
+    if sobram:
+        raise ValueError(f"{t}: OBS_BOLA sem jogo correspondente: {sobram}")
     clubes_c.CODIGOS_EXTRA.update(x for q in partidas for x in (q.mandante, q.visitante))
     clubes_c.fichas.cache_clear()
     clubes_c.exibicao.cache_clear()

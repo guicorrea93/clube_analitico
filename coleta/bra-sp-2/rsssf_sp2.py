@@ -230,6 +230,14 @@ for _a in range(1947, 2026):   # antes das outras correções
 
 
 
+# 2004: a página não dá o nome das fases; os Grupos 1 e 2 (8 clubes, 14 rodadas) são a 1ª fase e os Grupos 3 e 4 (4 clubes,
+# 6 rodadas) a 2ª fase, como na Wikipédia (A2-018)
+rsssf.CORRECOES.setdefault("sp2004l2.htm", []).extend([
+    (r"(?m)^([ \t]*)Group 1[ \t]*$", r"\1First Phase\n\n\1Group 1", "a 1ª fase sem título na página (A2-018)"),
+    (r"(?m)^([ \t]*)Group 3[ \t]*$", r"\1Second Phase\n\n\1Group 3", "a 2ª fase sem título na página (A2-018)"),
+])
+
+
 def _tabela_2001(t: str) -> str:
     """2001: a tabela traz os empates abertos ("18  6/ 1/ 0  6": empates e as duas colunas da regra dos pênaltis); fica o
     total de empates (jogos - vitórias - derrotas), no desenho que o leitor comum entende (achado A2-011)."""

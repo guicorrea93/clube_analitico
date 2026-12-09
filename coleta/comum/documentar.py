@@ -33,6 +33,10 @@ COMPETICOES = ["bra-serie-c", "bra-serie-d", "bra-copa-do-brasil", "bra-sp-1", "
 # o que falta em cada competição (manter à mão; a ordem geral está em COMECE-AQUI.md)
 PENDENCIAS: dict[str, list[str]] = {
     "bra-serie-c": [
+        "Revisão de 03/12, feita em 09/12: RC4-012 (o Operário de Várzea Grande do Módulo Branco de 1987 é o CEOV, "
+        "MANUAL_BOLA). Ficam: RC4-011 (Mixto 0x0 Sobradinho em 25/10/1987, fora de ordem no Bola: observação no jogo até "
+        "uma 2ª fonte), QC-012 (16 placares, só com 4ª fonte), SC-016 (3 jogos de 1992 e 1994, D-13: o jornal) e CL-028 "
+        "(pacote certo; o banco sai na recarga do agente 1).",
         "Achados da revisão SC-001 a SC-023 e CL-002/CL-004/CL-005/CL-012: tratados (docs/coleta/pedidos.md, partes 2 e 4, "
         "edições de 2026 e identidade). A revisão ainda não reconferiu (docs/revisao/achados.csv segue com 'aberto').",
         "Autores dos gols antes de 2012 e cartões: só jogo a jogo, pela ficha do ogol (~8 mil pedidos, ~3 h). Prioridade "
@@ -67,6 +71,12 @@ PENDENCIAS: dict[str, list[str]] = {
         "Autores dos gols e cartões nos anos sem RSSSF com autores: jogo a jogo, pela ficha do ogol (prioridade baixa).",
     ],
     "bra-sp-2": [
+        "Revisão de 03/12, feita em 09/12: A2-018 (2004 com a 2ª fase, Grupos 3 e 4; 3º Taquaritinga, 4º Flamengo), A2-024 "
+        "(empate de posição e pontos na página: a ordem da página, não a alfabética; 1954 Botafogo 4º, 1966 Ponte Preta 4º; "
+        "muda a ordem de empatados em umas 25 edições antigas), RC4-013 (3 notas em português, observacao.TRADUCOES), "
+        "A2-009 (o pacote já não tem os acessos; sai do site com o RC4-014 do Paulista). Ficam: 1993 (a página dá o 3º "
+        "dividido entre vários; a pt dá União Barbarense e Francana), 2010 e 2012 (o pacote ordena os semifinalistas "
+        "eliminados pelos pontos; a pt põe primeiro o de menos pontos).",
         "Plano da revisão concluído em 24/11 (ERRADO NO AR, A2-001 e as partes A, B e C); detalhes em docs/coleta/pedidos.md.",
         "1967-1984: só os jogos que a Wikipédia traz (finais e fases finais); os jogos dos campeões nas páginas da RSSSF "
         "de 1968, 1969, 1971, 1976, 1980 e 1984 ainda não entraram. Clubes novos a conferir pela revisão: Vasco da Gama (1969) "
