@@ -1,0 +1,2450 @@
+[
+{
+"data": "2008-08-04",
+"m": "Saipa FC",
+"v": "Piroozi FC",
+"rodada": 1,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-08-05",
+"m": "PAS Hamedan",
+"v": "Sepahan FC",
+"rodada": 1,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-08-05",
+"m": "Malavan Bandar Anzali",
+"v": "Rah Ahan FC",
+"rodada": 1,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-08-05",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Foolad FC",
+"rodada": 1,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-08-05",
+"m": "Payam Mashhad",
+"v": "Bargh Shiraz FC",
+"rodada": 1,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-08-05",
+"m": "Sabaye Qom",
+"v": "Paykan FC",
+"rodada": 1,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-08-05",
+"m": "Zob Ahan Esfahan",
+"v": "Mes Kerman",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-08-05",
+"m": "Esteghlal FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 1,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-08-05",
+"m": "Esteghlal Ahvaz",
+"v": "Pegah Gilan FC",
+"rodada": 1,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-08-09",
+"m": "Pegah Gilan FC",
+"v": "Esteghlal FC",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-08-09",
+"m": "Aboomoslem Khorasan",
+"v": "Sabaye Qom",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-08-09",
+"m": "Bargh Shiraz FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 2,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2008-08-09",
+"m": "Mes Kerman",
+"v": "Esteghlal Ahvaz",
+"rodada": 2,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2008-08-09",
+"m": "Paykan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 2,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-08-09",
+"m": "Rah Ahan FC",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 2,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-08-09",
+"m": "Piroozi FC",
+"v": "PAS Hamedan",
+"rodada": 2,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2008-11-03",
+"m": "Foolad FC",
+"v": "Saipa FC",
+"rodada": 2,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-11-03",
+"m": "Sepahan FC",
+"v": "Payam Mashhad",
+"rodada": 2,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2008-08-17",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Mes Kerman",
+"rodada": 3,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-08-17",
+"m": "PAS Hamedan",
+"v": "Aboomoslem Khorasan",
+"rodada": 3,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-08-17",
+"m": "Payam Mashhad",
+"v": "Foolad FC",
+"rodada": 3,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-08-17",
+"m": "Saipa FC",
+"v": "Paykan FC",
+"rodada": 3,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-08-17",
+"m": "Zob Ahan Esfahan",
+"v": "Pegah Gilan FC",
+"rodada": 3,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-08-17",
+"m": "Malavan Bandar Anzali",
+"v": "Piroozi FC",
+"rodada": 3,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-08-17",
+"m": "Esteghlal Ahvaz",
+"v": "Rah Ahan FC",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-08-17",
+"m": "Esteghlal FC",
+"v": "Sepahan FC",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-08-18",
+"m": "Sabaye Qom",
+"v": "Bargh Shiraz FC",
+"rodada": 3,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-08-24",
+"m": "Mes Kerman",
+"v": "Esteghlal FC",
+"rodada": 4,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-08-24",
+"m": "Aboomoslem Khorasan",
+"v": "Esteghlal Ahvaz",
+"rodada": 4,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-08-24",
+"m": "Bargh Shiraz FC",
+"v": "PAS Hamedan",
+"rodada": 4,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-08-24",
+"m": "Paykan FC",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 4,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-08-24",
+"m": "Pegah Gilan FC",
+"v": "Payam Mashhad",
+"rodada": 4,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-08-24",
+"m": "Rah Ahan FC",
+"v": "Saipa FC",
+"rodada": 4,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-08-24",
+"m": "Sepahan FC",
+"v": "Sabaye Qom",
+"rodada": 4,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-08-24",
+"m": "Foolad FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 4,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-08-24",
+"m": "Piroozi FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 4,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-10-17",
+"m": "Paykan FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 5,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-10-17",
+"m": "PAS Hamedan",
+"v": "Rah Ahan FC",
+"rodada": 5,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-10-17",
+"m": "Payam Mashhad",
+"v": "Esteghlal Ahvaz",
+"rodada": 5,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-10-17",
+"m": "Malavan Bandar Anzali",
+"v": "Mes Kerman",
+"rodada": 5,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-10-17",
+"m": "Zob Ahan Esfahan",
+"v": "Sabaye Qom",
+"rodada": 5,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-10-17",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Pegah Gilan FC",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-10-17",
+"m": "Esteghlal FC",
+"v": "Bargh Shiraz FC",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-10-18",
+"m": "Saipa FC",
+"v": "Sepahan FC",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-10-18",
+"m": "Foolad FC",
+"v": "Piroozi FC",
+"rodada": 5,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2008-09-11",
+"m": "Bargh Shiraz FC",
+"v": "Foolad FC",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-09-11",
+"m": "Pegah Gilan FC",
+"v": "Saipa FC",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-09-11",
+"m": "Piroozi FC",
+"v": "Mes Kerman",
+"rodada": 6,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-09-12",
+"m": "Aboomoslem Khorasan",
+"v": "Zob Ahan Esfahan",
+"rodada": 6,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2008-09-12",
+"m": "Esteghlal Ahvaz",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-09-12",
+"m": "PAS Hamedan",
+"v": "Payam Mashhad",
+"rodada": 6,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-09-12",
+"m": "Rah Ahan FC",
+"v": "Paykan FC",
+"rodada": 6,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2008-09-12",
+"m": "Sabaye Qom",
+"v": "Esteghlal FC",
+"rodada": 6,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2008-09-12",
+"m": "Sepahan FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-09-16",
+"m": "Payam Mashhad",
+"v": "Piroozi FC",
+"rodada": 7,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-09-18",
+"m": "Foolad FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 7,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-09-18",
+"m": "Mes Kerman",
+"v": "PAS Hamedan",
+"rodada": 7,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-09-18",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Sabaye Qom",
+"rodada": 7,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-09-18",
+"m": "Paykan FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 7,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2008-09-18",
+"m": "Zob Ahan Esfahan",
+"v": "Sepahan FC",
+"rodada": 7,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-09-18",
+"m": "Esteghlal FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 7,
+"gm": 6,
+"gv": 0
+},
+{
+"data": "2008-09-18",
+"m": "Pegah Gilan FC",
+"v": "Rah Ahan FC",
+"rodada": 7,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-11-21",
+"m": "Saipa FC",
+"v": "Bargh Shiraz FC",
+"rodada": 7,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-09-25",
+"m": "Bargh Shiraz FC",
+"v": "Mes Kerman",
+"rodada": 8,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2008-09-25",
+"m": "Esteghlal Ahvaz",
+"v": "Paykan FC",
+"rodada": 8,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2008-09-25",
+"m": "PAS Hamedan",
+"v": "Zob Ahan Esfahan",
+"rodada": 8,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-09-25",
+"m": "Piroozi FC",
+"v": "Pegah Gilan FC",
+"rodada": 8,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-09-25",
+"m": "Sabaye Qom",
+"v": "Payam Mashhad",
+"rodada": 8,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-09-25",
+"m": "Sepahan FC",
+"v": "Foolad FC",
+"rodada": 8,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-09-25",
+"m": "Aboomoslem Khorasan",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 8,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-09-27",
+"m": "Esteghlal FC",
+"v": "Rah Ahan FC",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-09-28",
+"m": "Malavan Bandar Anzali",
+"v": "Saipa FC",
+"rodada": 8,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-10-02",
+"m": "Payam Mashhad",
+"v": "Paykan FC",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-10-02",
+"m": "Foolad FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 9,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2008-10-02",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Bargh Shiraz FC",
+"rodada": 9,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-10-02",
+"m": "Pegah Gilan FC",
+"v": "Sabaye Qom",
+"rodada": 9,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-10-03",
+"m": "Piroozi FC",
+"v": "Esteghlal FC",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-10-03",
+"m": "Mes Kerman",
+"v": "Aboomoslem Khorasan",
+"rodada": 9,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2008-10-03",
+"m": "PAS Hamedan",
+"v": "Malavan Bandar Anzali",
+"rodada": 9,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-10-03",
+"m": "Rah Ahan FC",
+"v": "Sepahan FC",
+"rodada": 9,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-10-03",
+"m": "Zob Ahan Esfahan",
+"v": "Saipa FC",
+"rodada": 9,
+"gm": 6,
+"gv": 3
+},
+{
+"data": "2008-10-07",
+"m": "Bargh Shiraz FC",
+"v": "Sepahan FC",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-10-07",
+"m": "Esteghlal FC",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 10,
+"gm": 5,
+"gv": 2
+},
+{
+"data": "2008-10-07",
+"m": "Foolad FC",
+"v": "Mes Kerman",
+"rodada": 10,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-10-07",
+"m": "Malavan Bandar Anzali",
+"v": "Payam Mashhad",
+"rodada": 10,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-10-07",
+"m": "Paykan FC",
+"v": "Pegah Gilan FC",
+"rodada": 10,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-10-07",
+"m": "Sabaye Qom",
+"v": "Esteghlal Ahvaz",
+"rodada": 10,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-10-07",
+"m": "Saipa FC",
+"v": "PAS Hamedan",
+"rodada": 10,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2008-10-07",
+"m": "Zob Ahan Esfahan",
+"v": "Rah Ahan FC",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-10-08",
+"m": "Aboomoslem Khorasan",
+"v": "Piroozi FC",
+"rodada": 10,
+"gm": 4,
+"gv": 3
+},
+{
+"data": "2008-10-21",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Zob Ahan Esfahan",
+"rodada": 11,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2008-10-21",
+"m": "PAS Hamedan",
+"v": "Esteghlal FC",
+"rodada": 11,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2008-10-21",
+"m": "Payam Mashhad",
+"v": "Aboomoslem Khorasan",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-10-21",
+"m": "Rah Ahan FC",
+"v": "Sabaye Qom",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-10-21",
+"m": "Esteghlal Ahvaz",
+"v": "Malavan Bandar Anzali",
+"rodada": 11,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2008-10-22",
+"m": "Mes Kerman",
+"v": "Saipa FC",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-10-22",
+"m": "Pegah Gilan FC",
+"v": "Foolad FC",
+"rodada": 11,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-10-22",
+"m": "Sepahan FC",
+"v": "Paykan FC",
+"rodada": 11,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2008-10-22",
+"m": "Piroozi FC",
+"v": "Bargh Shiraz FC",
+"rodada": 11,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2008-10-26",
+"m": "Aboomoslem Khorasan",
+"v": "Pegah Gilan FC",
+"rodada": 12,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2008-10-26",
+"m": "Mes Kerman",
+"v": "Payam Mashhad",
+"rodada": 12,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2008-10-26",
+"m": "Saipa FC",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 12,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2008-10-26",
+"m": "Zob Ahan Esfahan",
+"v": "Esteghlal Ahvaz",
+"rodada": 12,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-10-26",
+"m": "Foolad FC",
+"v": "PAS Hamedan",
+"rodada": 12,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2008-10-26",
+"m": "Piroozi FC",
+"v": "Sepahan FC",
+"rodada": 12,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2008-10-26",
+"m": "Bargh Shiraz FC",
+"v": "Rah Ahan FC",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-10-27",
+"m": "Esteghlal FC",
+"v": "Paykan FC",
+"rodada": 12,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2008-11-25",
+"m": "Malavan Bandar Anzali",
+"v": "Sabaye Qom",
+"rodada": 12,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-10-30",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Piroozi FC",
+"rodada": 13,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-10-30",
+"m": "Payam Mashhad",
+"v": "Saipa FC",
+"rodada": 13,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2008-10-30",
+"m": "Sabaye Qom",
+"v": "Foolad FC",
+"rodada": 13,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-10-30",
+"m": "Sepahan FC",
+"v": "Mes Kerman",
+"rodada": 13,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-10-31",
+"m": "Esteghlal Ahvaz",
+"v": "PAS Hamedan",
+"rodada": 13,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-10-31",
+"m": "Paykan FC",
+"v": "Bargh Shiraz FC",
+"rodada": 13,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-10-31",
+"m": "Pegah Gilan FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 13,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-10-31",
+"m": "Rah Ahan FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 13,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2008-10-31",
+"m": "Esteghlal FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 13,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-11-06",
+"m": "Malavan Bandar Anzali",
+"v": "Esteghlal FC",
+"rodada": 14,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-11-06",
+"m": "Piroozi FC",
+"v": "Sabaye Qom",
+"rodada": 14,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-11-07",
+"m": "Bargh Shiraz FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 14,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-11-07",
+"m": "Foolad FC",
+"v": "Paykan FC",
+"rodada": 14,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-11-07",
+"m": "Mes Kerman",
+"v": "Rah Ahan FC",
+"rodada": 14,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-11-07",
+"m": "PAS Hamedan",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 14,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-11-07",
+"m": "Payam Mashhad",
+"v": "Zob Ahan Esfahan",
+"rodada": 14,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2008-11-07",
+"m": "Saipa FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 14,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2008-11-07",
+"m": "Sepahan FC",
+"v": "Pegah Gilan FC",
+"rodada": 14,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-11-21",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Malavan Bandar Anzali",
+"rodada": 15,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-11-21",
+"m": "Esteghlal Ahvaz",
+"v": "Sepahan FC",
+"rodada": 15,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2008-11-21",
+"m": "Pegah Gilan FC",
+"v": "Mes Kerman",
+"rodada": 15,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-11-21",
+"m": "Rah Ahan FC",
+"v": "Payam Mashhad",
+"rodada": 15,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-11-21",
+"m": "Sabaye Qom",
+"v": "PAS Hamedan",
+"rodada": 15,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2008-11-21",
+"m": "Esteghlal FC",
+"v": "Foolad FC",
+"rodada": 15,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-11-22",
+"m": "Paykan FC",
+"v": "Piroozi FC",
+"rodada": 15,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-11-25",
+"m": "Aboomoslem Khorasan",
+"v": "Saipa FC",
+"rodada": 15,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-11-25",
+"m": "Zob Ahan Esfahan",
+"v": "Bargh Shiraz FC",
+"rodada": 15,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-11-25",
+"m": "Foolad FC",
+"v": "Rah Ahan FC",
+"rodada": 16,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2008-11-26",
+"m": "PAS Hamedan",
+"v": "Paykan FC",
+"rodada": 16,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-11-26",
+"m": "Piroozi FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 16,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-11-29",
+"m": "Bargh Shiraz FC",
+"v": "Pegah Gilan FC",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-11-29",
+"m": "Payam Mashhad",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 16,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-11-29",
+"m": "Malavan Bandar Anzali",
+"v": "Zob Ahan Esfahan",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-11-29",
+"m": "Sepahan FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 16,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-11-29",
+"m": "Saipa FC",
+"v": "Esteghlal FC",
+"rodada": 16,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2008-11-30",
+"m": "Mes Kerman",
+"v": "Sabaye Qom",
+"rodada": 16,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2008-12-03",
+"m": "Aboomoslem Khorasan",
+"v": "Malavan Bandar Anzali",
+"rodada": 17,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-12-03",
+"m": "Esteghlal FC",
+"v": "Payam Mashhad",
+"rodada": 17,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2008-12-04",
+"m": "Pegah Gilan FC",
+"v": "PAS Hamedan",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-12-04",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Sepahan FC",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-12-04",
+"m": "Esteghlal Ahvaz",
+"v": "Bargh Shiraz FC",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-12-04",
+"m": "Paykan FC",
+"v": "Mes Kerman",
+"rodada": 17,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-12-04",
+"m": "Sabaye Qom",
+"v": "Saipa FC",
+"rodada": 17,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-12-04",
+"m": "Zob Ahan Esfahan",
+"v": "Foolad FC",
+"rodada": 17,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-12-04",
+"m": "Rah Ahan FC",
+"v": "Piroozi FC",
+"rodada": 17,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-12-07",
+"m": "Aboomoslem Khorasan",
+"v": "Esteghlal FC",
+"rodada": 18,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2008-12-08",
+"m": "Mes Kerman",
+"v": "Zob Ahan Esfahan",
+"rodada": 18,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-12-08",
+"m": "Foolad FC",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 18,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-12-08",
+"m": "Paykan FC",
+"v": "Sabaye Qom",
+"rodada": 18,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-12-08",
+"m": "Pegah Gilan FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 18,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2008-12-08",
+"m": "Rah Ahan FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 18,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-12-08",
+"m": "Sepahan FC",
+"v": "PAS Hamedan",
+"rodada": 18,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-12-09",
+"m": "Piroozi FC",
+"v": "Saipa FC",
+"rodada": 18,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-03-08",
+"m": "Bargh Shiraz FC",
+"v": "Payam Mashhad",
+"rodada": 18,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-12-12",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Rah Ahan FC",
+"rodada": 19,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2008-12-12",
+"m": "Payam Mashhad",
+"v": "Sepahan FC",
+"rodada": 19,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-12-12",
+"m": "Esteghlal Ahvaz",
+"v": "Mes Kerman",
+"rodada": 19,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-12-12",
+"m": "Malavan Bandar Anzali",
+"v": "Bargh Shiraz FC",
+"rodada": 19,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-12-12",
+"m": "Sabaye Qom",
+"v": "Aboomoslem Khorasan",
+"rodada": 19,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-12-12",
+"m": "Zob Ahan Esfahan",
+"v": "Paykan FC",
+"rodada": 19,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-12-12",
+"m": "Esteghlal FC",
+"v": "Pegah Gilan FC",
+"rodada": 19,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2008-12-13",
+"m": "Saipa FC",
+"v": "Foolad FC",
+"rodada": 19,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2008-12-13",
+"m": "PAS Hamedan",
+"v": "Piroozi FC",
+"rodada": 19,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2008-12-29",
+"m": "Aboomoslem Khorasan",
+"v": "PAS Hamedan",
+"rodada": 20,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-12-29",
+"m": "Foolad FC",
+"v": "Payam Mashhad",
+"rodada": 20,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2008-12-29",
+"m": "Rah Ahan FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 20,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-12-30",
+"m": "Sepahan FC",
+"v": "Esteghlal FC",
+"rodada": 20,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-12-30",
+"m": "Bargh Shiraz FC",
+"v": "Sabaye Qom",
+"rodada": 20,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-12-30",
+"m": "Mes Kerman",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 20,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-12-30",
+"m": "Paykan FC",
+"v": "Saipa FC",
+"rodada": 20,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2008-12-30",
+"m": "Piroozi FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 20,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2009-01-11",
+"m": "Pegah Gilan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 20,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-01-03",
+"m": "Zob Ahan Esfahan",
+"v": "Piroozi FC",
+"rodada": 21,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2009-01-03",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Paykan FC",
+"rodada": 21,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2009-01-03",
+"m": "Payam Mashhad",
+"v": "Pegah Gilan FC",
+"rodada": 21,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2009-01-03",
+"m": "Malavan Bandar Anzali",
+"v": "Foolad FC",
+"rodada": 21,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2009-01-03",
+"m": "PAS Hamedan",
+"v": "Bargh Shiraz FC",
+"rodada": 21,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-01-03",
+"m": "Sabaye Qom",
+"v": "Sepahan FC",
+"rodada": 21,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-01-03",
+"m": "Saipa FC",
+"v": "Rah Ahan FC",
+"rodada": 21,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-01-03",
+"m": "Esteghlal FC",
+"v": "Mes Kerman",
+"rodada": 21,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-01-04",
+"m": "Esteghlal Ahvaz",
+"v": "Aboomoslem Khorasan",
+"rodada": 21,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2009-01-16",
+"m": "Aboomoslem Khorasan",
+"v": "Paykan FC",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-01-16",
+"m": "Esteghlal Ahvaz",
+"v": "Payam Mashhad",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-01-16",
+"m": "Mes Kerman",
+"v": "Malavan Bandar Anzali",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-01-16",
+"m": "Pegah Gilan FC",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-01-16",
+"m": "Rah Ahan FC",
+"v": "PAS Hamedan",
+"rodada": 22,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-01-16",
+"m": "Sabaye Qom",
+"v": "Zob Ahan Esfahan",
+"rodada": 22,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-01-16",
+"m": "Sepahan FC",
+"v": "Saipa FC",
+"rodada": 22,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-01-16",
+"m": "Piroozi FC",
+"v": "Foolad FC",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-01-17",
+"m": "Bargh Shiraz FC",
+"v": "Esteghlal FC",
+"rodada": 22,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2009-01-22",
+"m": "Malavan Bandar Anzali",
+"v": "Sepahan FC",
+"rodada": 23,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-01-22",
+"m": "Mes Kerman",
+"v": "Piroozi FC",
+"rodada": 23,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-01-22",
+"m": "Saipa FC",
+"v": "Pegah Gilan FC",
+"rodada": 23,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2009-01-23",
+"m": "Foolad FC",
+"v": "Bargh Shiraz FC",
+"rodada": 23,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2009-01-23",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Esteghlal Ahvaz",
+"rodada": 23,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-01-23",
+"m": "Payam Mashhad",
+"v": "PAS Hamedan",
+"rodada": 23,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2009-01-23",
+"m": "Paykan FC",
+"v": "Rah Ahan FC",
+"rodada": 23,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2009-01-23",
+"m": "Zob Ahan Esfahan",
+"v": "Aboomoslem Khorasan",
+"rodada": 23,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2009-01-23",
+"m": "Esteghlal FC",
+"v": "Sabaye Qom",
+"rodada": 23,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-01-30",
+"m": "Aboomoslem Khorasan",
+"v": "Foolad FC",
+"rodada": 24,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2009-01-30",
+"m": "Malavan Bandar Anzali",
+"v": "Paykan FC",
+"rodada": 24,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-01-30",
+"m": "Rah Ahan FC",
+"v": "Pegah Gilan FC",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-01-31",
+"m": "Esteghlal Ahvaz",
+"v": "Esteghlal FC",
+"rodada": 24,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2009-01-31",
+"m": "Bargh Shiraz FC",
+"v": "Saipa FC",
+"rodada": 24,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2009-01-31",
+"m": "PAS Hamedan",
+"v": "Mes Kerman",
+"rodada": 24,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-01-31",
+"m": "Sabaye Qom",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 24,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-01-31",
+"m": "Sepahan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 24,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2009-01-31",
+"m": "Piroozi FC",
+"v": "Payam Mashhad",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-02-04",
+"m": "Pegah Gilan FC",
+"v": "Piroozi FC",
+"rodada": 25,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2009-02-04",
+"m": "Foolad FC",
+"v": "Sepahan FC",
+"rodada": 25,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2009-02-04",
+"m": "Mes Kerman",
+"v": "Bargh Shiraz FC",
+"rodada": 25,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-02-04",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Aboomoslem Khorasan",
+"rodada": 25,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-02-04",
+"m": "Payam Mashhad",
+"v": "Sabaye Qom",
+"rodada": 25,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-02-04",
+"m": "Paykan FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 25,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-02-04",
+"m": "Saipa FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 25,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-02-04",
+"m": "Zob Ahan Esfahan",
+"v": "PAS Hamedan",
+"rodada": 25,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-02-04",
+"m": "Rah Ahan FC",
+"v": "Esteghlal FC",
+"rodada": 25,
+"gm": 1,
+"gv": 5
+},
+{
+"data": "2009-02-12",
+"m": "Bargh Shiraz FC",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 26,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2009-02-12",
+"m": "Esteghlal Ahvaz",
+"v": "Foolad FC",
+"rodada": 26,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2009-02-12",
+"m": "Malavan Bandar Anzali",
+"v": "PAS Hamedan",
+"rodada": 26,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-02-12",
+"m": "Paykan FC",
+"v": "Payam Mashhad",
+"rodada": 26,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-02-13",
+"m": "Esteghlal FC",
+"v": "Piroozi FC",
+"rodada": 26,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-02-13",
+"m": "Aboomoslem Khorasan",
+"v": "Mes Kerman",
+"rodada": 26,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-02-13",
+"m": "Sabaye Qom",
+"v": "Pegah Gilan FC",
+"rodada": 26,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2009-02-13",
+"m": "Saipa FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 26,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-02-13",
+"m": "Sepahan FC",
+"v": "Rah Ahan FC",
+"rodada": 26,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-02-17",
+"m": "Sepahan FC",
+"v": "Bargh Shiraz FC",
+"rodada": 27,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-02-17",
+"m": "Piroozi FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 27,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-02-18",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Esteghlal FC",
+"rodada": 27,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2009-02-18",
+"m": "Esteghlal Ahvaz",
+"v": "Sabaye Qom",
+"rodada": 27,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-02-18",
+"m": "Mes Kerman",
+"v": "Foolad FC",
+"rodada": 27,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2009-02-18",
+"m": "PAS Hamedan",
+"v": "Saipa FC",
+"rodada": 27,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-02-18",
+"m": "Payam Mashhad",
+"v": "Malavan Bandar Anzali",
+"rodada": 27,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-02-18",
+"m": "Pegah Gilan FC",
+"v": "Paykan FC",
+"rodada": 27,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-02-18",
+"m": "Rah Ahan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 27,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2009-02-21",
+"m": "Bargh Shiraz FC",
+"v": "Piroozi FC",
+"rodada": 28,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-02-22",
+"m": "Malavan Bandar Anzali",
+"v": "Esteghlal Ahvaz",
+"rodada": 28,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-02-22",
+"m": "Aboomoslem Khorasan",
+"v": "Payam Mashhad",
+"rodada": 28,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-02-22",
+"m": "Foolad FC",
+"v": "Pegah Gilan FC",
+"rodada": 28,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2009-02-22",
+"m": "Paykan FC",
+"v": "Sepahan FC",
+"rodada": 28,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2009-02-22",
+"m": "Sabaye Qom",
+"v": "Rah Ahan FC",
+"rodada": 28,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-02-22",
+"m": "Saipa FC",
+"v": "Mes Kerman",
+"rodada": 28,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-02-22",
+"m": "Zob Ahan Esfahan",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 28,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2009-02-22",
+"m": "Esteghlal FC",
+"v": "PAS Hamedan",
+"rodada": 28,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-02-27",
+"m": "Esteghlal Ahvaz",
+"v": "Zob Ahan Esfahan",
+"rodada": 29,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2009-02-27",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Saipa FC",
+"rodada": 29,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-02-27",
+"m": "PAS Hamedan",
+"v": "Foolad FC",
+"rodada": 29,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-02-27",
+"m": "Payam Mashhad",
+"v": "Mes Kerman",
+"rodada": 29,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2009-02-27",
+"m": "Pegah Gilan FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 29,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-02-27",
+"m": "Rah Ahan FC",
+"v": "Bargh Shiraz FC",
+"rodada": 29,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2009-02-27",
+"m": "Sabaye Qom",
+"v": "Malavan Bandar Anzali",
+"rodada": 29,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2009-02-27",
+"m": "Sepahan FC",
+"v": "Piroozi FC",
+"rodada": 29,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-02-28",
+"m": "Paykan FC",
+"v": "Esteghlal FC",
+"rodada": 29,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-03-03",
+"m": "Foolad FC",
+"v": "Sabaye Qom",
+"rodada": 30,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2009-03-03",
+"m": "Piroozi FC",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 30,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2009-03-04",
+"m": "Malavan Bandar Anzali",
+"v": "Pegah Gilan FC",
+"rodada": 30,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-03-04",
+"m": "Mes Kerman",
+"v": "Sepahan FC",
+"rodada": 30,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-03-04",
+"m": "PAS Hamedan",
+"v": "Esteghlal Ahvaz",
+"rodada": 30,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2009-03-04",
+"m": "Saipa FC",
+"v": "Payam Mashhad",
+"rodada": 30,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2009-03-04",
+"m": "Aboomoslem Khorasan",
+"v": "Rah Ahan FC",
+"rodada": 30,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-03-04",
+"m": "Bargh Shiraz FC",
+"v": "Paykan FC",
+"rodada": 30,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2009-03-04",
+"m": "Zob Ahan Esfahan",
+"v": "Esteghlal FC",
+"rodada": 30,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-04-03",
+"m": "Sabaye Qom",
+"v": "Piroozi FC",
+"rodada": 31,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-04-03",
+"m": "Aboomoslem Khorasan",
+"v": "Bargh Shiraz FC",
+"rodada": 31,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-04-03",
+"m": "Moghavemat Shahid Sepasi",
+"v": "PAS Hamedan",
+"rodada": 31,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2009-04-03",
+"m": "Esteghlal Ahvaz",
+"v": "Saipa FC",
+"rodada": 31,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2009-04-03",
+"m": "Paykan FC",
+"v": "Foolad FC",
+"rodada": 31,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2009-04-03",
+"m": "Pegah Gilan FC",
+"v": "Sepahan FC",
+"rodada": 31,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-04-03",
+"m": "Rah Ahan FC",
+"v": "Mes Kerman",
+"rodada": 31,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2009-04-03",
+"m": "Zob Ahan Esfahan",
+"v": "Payam Mashhad",
+"rodada": 31,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-04-03",
+"m": "Esteghlal FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 31,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2009-04-12",
+"m": "Bargh Shiraz FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 32,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2009-04-12",
+"m": "Foolad FC",
+"v": "Esteghlal FC",
+"rodada": 32,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-04-12",
+"m": "Malavan Bandar Anzali",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 32,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-04-12",
+"m": "Mes Kerman",
+"v": "Pegah Gilan FC",
+"rodada": 32,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-04-12",
+"m": "PAS Hamedan",
+"v": "Sabaye Qom",
+"rodada": 32,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-04-12",
+"m": "Payam Mashhad",
+"v": "Rah Ahan FC",
+"rodada": 32,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-04-12",
+"m": "Saipa FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 32,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-04-12",
+"m": "Sepahan FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 32,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-04-12",
+"m": "Piroozi FC",
+"v": "Paykan FC",
+"rodada": 32,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-04-16",
+"m": "Aboomoslem Khorasan",
+"v": "Sepahan FC",
+"rodada": 33,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2009-04-16",
+"m": "Esteghlal Ahvaz",
+"v": "Piroozi FC",
+"rodada": 33,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-04-16",
+"m": "Esteghlal FC",
+"v": "Saipa FC",
+"rodada": 33,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-04-16",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Payam Mashhad",
+"rodada": 33,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2009-04-16",
+"m": "Paykan FC",
+"v": "PAS Hamedan",
+"rodada": 33,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-04-16",
+"m": "Pegah Gilan FC",
+"v": "Bargh Shiraz FC",
+"rodada": 33,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2009-04-16",
+"m": "Rah Ahan FC",
+"v": "Foolad FC",
+"rodada": 33,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-04-16",
+"m": "Sabaye Qom",
+"v": "Mes Kerman",
+"rodada": 33,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2009-04-16",
+"m": "Zob Ahan Esfahan",
+"v": "Malavan Bandar Anzali",
+"rodada": 33,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2009-04-26",
+"m": "Piroozi FC",
+"v": "Rah Ahan FC",
+"rodada": 34,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-04-26",
+"m": "Bargh Shiraz FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 34,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2009-04-26",
+"m": "Foolad FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 34,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2009-04-26",
+"m": "Malavan Bandar Anzali",
+"v": "Aboomoslem Khorasan",
+"rodada": 34,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-04-26",
+"m": "Mes Kerman",
+"v": "Paykan FC",
+"rodada": 34,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2009-04-26",
+"m": "PAS Hamedan",
+"v": "Pegah Gilan FC",
+"rodada": 34,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2009-04-26",
+"m": "Payam Mashhad",
+"v": "Esteghlal FC",
+"rodada": 34,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2009-04-26",
+"m": "Saipa FC",
+"v": "Sabaye Qom",
+"rodada": 34,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2009-04-26",
+"m": "Sepahan FC",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 34,
+"gm": 0,
+"gv": 0
+}
+]

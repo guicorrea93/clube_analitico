@@ -21,11 +21,14 @@ import json
 import re
 import sys
 from collections import Counter, defaultdict
+from datetime import date
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
+sys.path.insert(0, str(AQUI.parent / "comum-asia"))
+import transfermarkt as TM  # noqa: E402
 from campeoes_wiki import lista  # noqa: E402
 from clubes_irn import CLUBES, clube  # noqa: E402
 from explicacoes import AWD, TABELA_RSSSF  # noqa: E402
@@ -191,6 +194,32 @@ def edicao(of: dict) -> dict:
                         r["obs"].append(f"{j['mandante']} x {j['visitante']}: placar da RSSSF (o ogol dá {antes[0]}-{antes[1]})")
                     else:
                         j["gm"], j["gv"] = antes
+    # data do transfermarkt nos jogos do ogol (o ogol grava o dia seguinte nos jogos da noite; revisão de 03/12/2026,
+    # IRN1-002 e UAE1-006): vale quando o par aparece uma vez na página e a data fica a até 3 dias da do ogol (ou a do
+    # ogol cai fora da temporada, como em 2006/07, com o ano errado); sem o
+    # transfermarkt, a da RSSSF quando difere de 1 dia (onde ela tem data por jogo, bate com o transfermarkt)
+    if r["fonte_jogos"] == "ogol":
+        tm = TM.datas("irn-1", fim, liga)
+        por_par = {(x["mandante"], x["visitante"]): x for x in rj}
+        trocadas = Counter()
+        for j in liga:
+            if j["fonte"] != "ogol" or not j["data"]:
+                continue
+            fora = not (f"{fim - 1}-07-01" <= j["data"] <= f"{fim}-08-31")
+            nova, fonte = tm.get((j["mandante"], j["visitante"])), "transfermarkt"
+            if nova and not fora and abs((date.fromisoformat(nova) - date.fromisoformat(j["data"])).days) > 3:
+                nova = None   # outro jogo do mesmo par (adiado, mando trocado): fica a do ogol
+            x = por_par.get((j["mandante"], j["visitante"]))
+            if nova is None and x and x["data"]:
+                dias = abs((date.fromisoformat(x["data"]) - date.fromisoformat(j["data"])).days)
+                if dias == 1 or (fora and dias <= 366):
+                    nova, fonte = x["data"], "RSSSF"
+            if nova and nova != j["data"]:
+                j["obs"].append(f"data do {fonte} (o ogol dá {j['data']})")
+                j["data"] = nova
+                trocadas[fonte] += 1
+        for fonte, n in trocadas.items():
+            r["obs"].append(f"{n} data(s) do {fonte} no lugar das do ogol (dia seguinte nos jogos da noite)")
     # placares RSSSF x ogol (nas temporadas em que as duas têm os jogos)
     if rj and og and fim not in F.MATA_MATA:
         outro = {(x["mandante"], x["visitante"]): x for x in (rj if r["fonte_jogos"] == "ogol" else og)}

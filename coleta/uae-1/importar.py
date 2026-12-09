@@ -20,11 +20,14 @@ import json
 import re
 import sys
 from collections import Counter, defaultdict
+from datetime import date
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
+sys.path.insert(0, str(AQUI.parent / "comum-asia"))
+import transfermarkt as TM  # noqa: E402
 from campeoes_wiki import lista  # noqa: E402
 from clubes_uae import CLUBES, clube  # noqa: E402
 
@@ -165,6 +168,25 @@ def edicao(of: dict) -> dict:
                     r["obs"].append(f"{j['mandante']} x {j['visitante']}: placar da RSSSF (o ogol dá {antes[0]}-{antes[1]})")
                 else:
                     j["gm"], j["gv"] = antes
+    # data do transfermarkt nos jogos do ogol (o ogol grava o dia seguinte nos jogos da noite; revisão de 03/12/2026,
+    # IRN1-002 e UAE1-006): vale quando o par aparece uma vez na página e a data fica a até 3 dias da do ogol (ou a do
+    # ogol cai fora da temporada, como em 2006/07, com o ano errado)
+    if r["fonte_jogos"] == "ogol":
+        tm = TM.datas("uae-1", fim, liga)
+        trocadas = Counter()
+        for j in liga:
+            if j["fonte"] != "ogol" or not j["data"]:
+                continue
+            fora = not (f"{fim - 1}-07-01" <= j["data"] <= f"{fim}-08-31")
+            nova, fonte = tm.get((j["mandante"], j["visitante"])), "transfermarkt"
+            if nova and not fora and abs((date.fromisoformat(nova) - date.fromisoformat(j["data"])).days) > 3:
+                nova = None   # outro jogo do mesmo par (adiado, mando trocado): fica a do ogol
+            if nova and nova != j["data"]:
+                j["obs"].append(f"data do {fonte} (o ogol dá {j['data']})")
+                j["data"] = nova
+                trocadas[fonte] += 1
+        for fonte, n in trocadas.items():
+            r["obs"].append(f"{n} data(s) do {fonte} no lugar das do ogol (dia seguinte nos jogos da noite)")
     # placares RSSSF x ogol
     if r["fonte_jogos"] == "ogol" and liga_r:
         idx = {(x["mandante"], x["visitante"]): x for x in liga_r}
@@ -285,6 +307,8 @@ def formato(fim: int, n: int, r: dict) -> str:
         return "duas fases de pontos corridos (10 clubes e depois 8, com bônus)"
     if fim == 2004:
         return "dois grupos de 6, grupo final de 4 e playoffs de classificação"
+    if fim == 1983:
+        return "pontos corridos (sem jogos; a RSSSF só dá os 2 primeiros da tabela)"
     s = f"pontos corridos, {n} clubes" if n else "só campeão e vice"
     if not r["jogos"] and n:
         s += " (sem jogos: só a tabela final)"
@@ -314,7 +338,7 @@ def main() -> None:
         of, fim, tp = r["of"], r["fim"], r["of"]["temporada"]
         ed_l.append({"temporada": tp, "ano_inicio": fim - 1, "ano_fim": fim,
                      "nome_oficial": f"{'UAE Pro League' if fim >= 2009 else 'UAE Football League'} {tp}",
-                     "num_clubes": len(r["clf"]) if r["pub"] else "", "pontos_vitoria": r["pv"] or "", "formato": r["formato"],
+                     "num_clubes": len(r["clf"]) if r["pub"] and fim != 1983 else "", "pontos_vitoria": r["pv"] or "", "formato": r["formato"],
                      "campeao": of["campeao"] or "", "vice": of["vice"] or "",
                      "fontes": "lista de campeões (Wikipédia e RSSSF)" + (f"; jogos: {r['fonte_jogos']}" if r["jogos"] else "") +
                                ("; tabela: RSSSF" if r["pub"] else ""),

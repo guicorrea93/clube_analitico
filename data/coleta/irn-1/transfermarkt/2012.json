@@ -1,0 +1,2450 @@
+[
+{
+"data": "2012-07-19",
+"m": "Fajr Sepasi Shiraz",
+"v": "Zob Ahan Esfahan",
+"rodada": 1,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2012-07-19",
+"m": "Sanat Naft FC",
+"v": "Persepolis FC",
+"rodada": 1,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-07-19",
+"m": "Sabaye Qom",
+"v": "Paykan FC",
+"rodada": 1,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2012-07-19",
+"m": "Naft Tehran",
+"v": "Rah Ahan FC",
+"rodada": 1,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-07-19",
+"m": "Gahar Zagros",
+"v": "Malavan Bandar Anzali",
+"rodada": 1,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-07-20",
+"m": "Tractor Sazi FC",
+"v": "Saipa FC",
+"rodada": 1,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-07-20",
+"m": "Sepahan FC",
+"v": "Mes Kerman",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-07-20",
+"m": "Damash Gilan FC",
+"v": "Foolad FC",
+"rodada": 1,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-07-20",
+"m": "Esteghlal FC",
+"v": "Aluminium Hormozgan",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-07-24",
+"m": "Rah Ahan FC",
+"v": "Gahar Zagros",
+"rodada": 2,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2012-07-24",
+"m": "Persepolis FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 2,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2012-07-25",
+"m": "Foolad FC",
+"v": "Sepahan FC",
+"rodada": 2,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2012-07-25",
+"m": "Aluminium Hormozgan",
+"v": "Damash Gilan FC",
+"rodada": 2,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-07-25",
+"m": "Mes Kerman",
+"v": "Naft Tehran",
+"rodada": 2,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-07-25",
+"m": "Paykan FC",
+"v": "Tractor Sazi FC",
+"rodada": 2,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-07-25",
+"m": "Malavan Bandar Anzali",
+"v": "Sanat Naft FC",
+"rodada": 2,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2012-07-25",
+"m": "Zob Ahan Esfahan",
+"v": "Sabaye Qom",
+"rodada": 2,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2012-07-25",
+"m": "Saipa FC",
+"v": "Esteghlal FC",
+"rodada": 2,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-07-30",
+"m": "Sabaye Qom",
+"v": "Malavan Bandar Anzali",
+"rodada": 3,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2012-07-30",
+"m": "Gahar Zagros",
+"v": "Persepolis FC",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-07-31",
+"m": "Foolad FC",
+"v": "Saipa FC",
+"rodada": 3,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-07-31",
+"m": "Damash Gilan FC",
+"v": "Paykan FC",
+"rodada": 3,
+"gm": 5,
+"gv": 3
+},
+{
+"data": "2012-07-31",
+"m": "Fajr Sepasi Shiraz",
+"v": "Sanat Naft FC",
+"rodada": 3,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-07-31",
+"m": "Tractor Sazi FC",
+"v": "Mes Kerman",
+"rodada": 3,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-07-31",
+"m": "Naft Tehran",
+"v": "Aluminium Hormozgan",
+"rodada": 3,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-07-31",
+"m": "Sepahan FC",
+"v": "Rah Ahan FC",
+"rodada": 3,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2012-07-31",
+"m": "Esteghlal FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-08-05",
+"m": "Persepolis FC",
+"v": "Sabaye Qom",
+"rodada": 4,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2012-08-06",
+"m": "Aluminium Hormozgan",
+"v": "Foolad FC",
+"rodada": 4,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-08-06",
+"m": "Sanat Naft FC",
+"v": "Naft Tehran",
+"rodada": 4,
+"gm": 2,
+"gv": 6
+},
+{
+"data": "2012-08-06",
+"m": "Saipa FC",
+"v": "Damash Gilan FC",
+"rodada": 4,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-08-06",
+"m": "Rah Ahan FC",
+"v": "Tractor Sazi FC",
+"rodada": 4,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-08-06",
+"m": "Paykan FC",
+"v": "Gahar Zagros",
+"rodada": 4,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2012-08-06",
+"m": "Malavan Bandar Anzali",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 4,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-08-06",
+"m": "Zob Ahan Esfahan",
+"v": "Sepahan FC",
+"rodada": 4,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2012-08-06",
+"m": "Mes Kerman",
+"v": "Esteghlal FC",
+"rodada": 4,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-08-17",
+"m": "Foolad FC",
+"v": "Mes Kerman",
+"rodada": 5,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-08-17",
+"m": "Aluminium Hormozgan",
+"v": "Rah Ahan FC",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-08-17",
+"m": "Sabaye Qom",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-08-17",
+"m": "Naft Tehran",
+"v": "Paykan FC",
+"rodada": 5,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2012-08-18",
+"m": "Sepahan FC",
+"v": "Saipa FC",
+"rodada": 5,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2012-08-19",
+"m": "Damash Gilan FC",
+"v": "Persepolis FC",
+"rodada": 5,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-08-19",
+"m": "Gahar Zagros",
+"v": "Zob Ahan Esfahan",
+"rodada": 5,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-08-19",
+"m": "Tractor Sazi FC",
+"v": "Sanat Naft FC",
+"rodada": 5,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2012-08-19",
+"m": "Esteghlal FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-08-23",
+"m": "Rah Ahan FC",
+"v": "Foolad FC",
+"rodada": 6,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-08-23",
+"m": "Saipa FC",
+"v": "Aluminium Hormozgan",
+"rodada": 6,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-08-23",
+"m": "Paykan FC",
+"v": "Sepahan FC",
+"rodada": 6,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-08-24",
+"m": "Mes Kerman",
+"v": "Damash Gilan FC",
+"rodada": 6,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-08-24",
+"m": "Fajr Sepasi Shiraz",
+"v": "Gahar Zagros",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-08-24",
+"m": "Zob Ahan Esfahan",
+"v": "Tractor Sazi FC",
+"rodada": 6,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2012-08-24",
+"m": "Persepolis FC",
+"v": "Esteghlal FC",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-08-24",
+"m": "Malavan Bandar Anzali",
+"v": "Naft Tehran",
+"rodada": 6,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2012-08-24",
+"m": "Sanat Naft FC",
+"v": "Sabaye Qom",
+"rodada": 6,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-08-28",
+"m": "Saipa FC",
+"v": "Rah Ahan FC",
+"rodada": 7,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-08-29",
+"m": "Damash Gilan FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 7,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-08-29",
+"m": "Naft Tehran",
+"v": "Zob Ahan Esfahan",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-08-29",
+"m": "Sepahan FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-08-29",
+"m": "Gahar Zagros",
+"v": "Sanat Naft FC",
+"rodada": 7,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2012-08-29",
+"m": "Tractor Sazi FC",
+"v": "Sabaye Qom",
+"rodada": 7,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-08-29",
+"m": "Aluminium Hormozgan",
+"v": "Mes Kerman",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-08-29",
+"m": "Foolad FC",
+"v": "Persepolis FC",
+"rodada": 7,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-11-22",
+"m": "Esteghlal FC",
+"v": "Paykan FC",
+"rodada": 7,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-09-14",
+"m": "Paykan FC",
+"v": "Aluminium Hormozgan",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-09-14",
+"m": "Mes Kerman",
+"v": "Saipa FC",
+"rodada": 8,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2012-09-14",
+"m": "Sanat Naft FC",
+"v": "Sepahan FC",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-09-15",
+"m": "Zob Ahan Esfahan",
+"v": "Foolad FC",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-09-15",
+"m": "Fajr Sepasi Shiraz",
+"v": "Damash Gilan FC",
+"rodada": 8,
+"gm": 6,
+"gv": 1
+},
+{
+"data": "2012-09-15",
+"m": "Sabaye Qom",
+"v": "Gahar Zagros",
+"rodada": 8,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-09-15",
+"m": "Malavan Bandar Anzali",
+"v": "Tractor Sazi FC",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-09-15",
+"m": "Rah Ahan FC",
+"v": "Esteghlal FC",
+"rodada": 8,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2012-09-16",
+"m": "Persepolis FC",
+"v": "Naft Tehran",
+"rodada": 8,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-09-21",
+"m": "Damash Gilan FC",
+"v": "Rah Ahan FC",
+"rodada": 9,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-09-21",
+"m": "Tractor Sazi FC",
+"v": "Gahar Zagros",
+"rodada": 9,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2012-09-21",
+"m": "Saipa FC",
+"v": "Paykan FC",
+"rodada": 9,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-09-21",
+"m": "Mes Kerman",
+"v": "Zob Ahan Esfahan",
+"rodada": 9,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-09-21",
+"m": "Aluminium Hormozgan",
+"v": "Sanat Naft FC",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-09-21",
+"m": "Esteghlal FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 9,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-09-21",
+"m": "Foolad FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 9,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-09-23",
+"m": "Naft Tehran",
+"v": "Sabaye Qom",
+"rodada": 9,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-09-23",
+"m": "Sepahan FC",
+"v": "Persepolis FC",
+"rodada": 9,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-09-26",
+"m": "Paykan FC",
+"v": "Foolad FC",
+"rodada": 10,
+"gm": 0,
+"gv": 5
+},
+{
+"data": "2012-09-26",
+"m": "Gahar Zagros",
+"v": "Naft Tehran",
+"rodada": 10,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-09-26",
+"m": "Fajr Sepasi Shiraz",
+"v": "Tractor Sazi FC",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-09-26",
+"m": "Zob Ahan Esfahan",
+"v": "Saipa FC",
+"rodada": 10,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2012-09-26",
+"m": "Sabaye Qom",
+"v": "Damash Gilan FC",
+"rodada": 10,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2012-09-26",
+"m": "Sanat Naft FC",
+"v": "Esteghlal FC",
+"rodada": 10,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2012-09-27",
+"m": "Malavan Bandar Anzali",
+"v": "Sepahan FC",
+"rodada": 10,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2012-09-27",
+"m": "Persepolis FC",
+"v": "Aluminium Hormozgan",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-11-22",
+"m": "Rah Ahan FC",
+"v": "Mes Kerman",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-09-30",
+"m": "Esteghlal FC",
+"v": "Sabaye Qom",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-10-01",
+"m": "Damash Gilan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 11,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-10-01",
+"m": "Naft Tehran",
+"v": "Tractor Sazi FC",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-10-01",
+"m": "Mes Kerman",
+"v": "Malavan Bandar Anzali",
+"rodada": 11,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2012-10-01",
+"m": "Aluminium Hormozgan",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 11,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2012-10-01",
+"m": "Foolad FC",
+"v": "Sanat Naft FC",
+"rodada": 11,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2012-10-02",
+"m": "Saipa FC",
+"v": "Persepolis FC",
+"rodada": 11,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-10-05",
+"m": "Rah Ahan FC",
+"v": "Paykan FC",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-11-22",
+"m": "Sepahan FC",
+"v": "Gahar Zagros",
+"rodada": 11,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-10-19",
+"m": "Fajr Sepasi Shiraz",
+"v": "Naft Tehran",
+"rodada": 12,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-10-19",
+"m": "Sabaye Qom",
+"v": "Sepahan FC",
+"rodada": 12,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-10-19",
+"m": "Sanat Naft FC",
+"v": "Damash Gilan FC",
+"rodada": 12,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-10-19",
+"m": "Gahar Zagros",
+"v": "Foolad FC",
+"rodada": 12,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-10-20",
+"m": "Paykan FC",
+"v": "Mes Kerman",
+"rodada": 12,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-10-20",
+"m": "Tractor Sazi FC",
+"v": "Esteghlal FC",
+"rodada": 12,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-10-20",
+"m": "Malavan Bandar Anzali",
+"v": "Saipa FC",
+"rodada": 12,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-10-20",
+"m": "Zob Ahan Esfahan",
+"v": "Aluminium Hormozgan",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-10-21",
+"m": "Persepolis FC",
+"v": "Rah Ahan FC",
+"rodada": 12,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-10-25",
+"m": "Paykan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 13,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2012-10-25",
+"m": "Damash Gilan FC",
+"v": "Gahar Zagros",
+"rodada": 13,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-10-25",
+"m": "Sepahan FC",
+"v": "Tractor Sazi FC",
+"rodada": 13,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2012-10-25",
+"m": "Esteghlal FC",
+"v": "Naft Tehran",
+"rodada": 13,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-10-26",
+"m": "Mes Kerman",
+"v": "Persepolis FC",
+"rodada": 13,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-10-26",
+"m": "Rah Ahan FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 13,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-10-26",
+"m": "Saipa FC",
+"v": "Sanat Naft FC",
+"rodada": 13,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-10-26",
+"m": "Aluminium Hormozgan",
+"v": "Sabaye Qom",
+"rodada": 13,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-10-26",
+"m": "Foolad FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 13,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-10-29",
+"m": "Gahar Zagros",
+"v": "Esteghlal FC",
+"rodada": 14,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2012-10-30",
+"m": "Naft Tehran",
+"v": "Sepahan FC",
+"rodada": 14,
+"gm": 3,
+"gv": 4
+},
+{
+"data": "2012-10-30",
+"m": "Tractor Sazi FC",
+"v": "Damash Gilan FC",
+"rodada": 14,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2012-10-31",
+"m": "Fajr Sepasi Shiraz",
+"v": "Saipa FC",
+"rodada": 14,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-10-31",
+"m": "Sabaye Qom",
+"v": "Foolad FC",
+"rodada": 14,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-10-31",
+"m": "Malavan Bandar Anzali",
+"v": "Aluminium Hormozgan",
+"rodada": 14,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-10-31",
+"m": "Zob Ahan Esfahan",
+"v": "Rah Ahan FC",
+"rodada": 14,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-10-31",
+"m": "Sanat Naft FC",
+"v": "Mes Kerman",
+"rodada": 14,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-10-31",
+"m": "Persepolis FC",
+"v": "Paykan FC",
+"rodada": 14,
+"gm": 6,
+"gv": 0
+},
+{
+"data": "2012-11-17",
+"m": "Mes Kerman",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-11-17",
+"m": "Rah Ahan FC",
+"v": "Sanat Naft FC",
+"rodada": 15,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-11-17",
+"m": "Paykan FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-11-17",
+"m": "Aluminium Hormozgan",
+"v": "Gahar Zagros",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-11-18",
+"m": "Damash Gilan FC",
+"v": "Naft Tehran",
+"rodada": 15,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-11-18",
+"m": "Saipa FC",
+"v": "Sabaye Qom",
+"rodada": 15,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-11-18",
+"m": "Sepahan FC",
+"v": "Esteghlal FC",
+"rodada": 15,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-11-18",
+"m": "Foolad FC",
+"v": "Tractor Sazi FC",
+"rodada": 15,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2012-11-19",
+"m": "Persepolis FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 15,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2012-11-28",
+"m": "Tractor Sazi FC",
+"v": "Aluminium Hormozgan",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-11-28",
+"m": "Fajr Sepasi Shiraz",
+"v": "Paykan FC",
+"rodada": 16,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-11-28",
+"m": "Gahar Zagros",
+"v": "Mes Kerman",
+"rodada": 16,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-11-28",
+"m": "Malavan Bandar Anzali",
+"v": "Persepolis FC",
+"rodada": 16,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2012-11-28",
+"m": "Sabaye Qom",
+"v": "Rah Ahan FC",
+"rodada": 16,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-11-28",
+"m": "Sanat Naft FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-11-28",
+"m": "Naft Tehran",
+"v": "Saipa FC",
+"rodada": 16,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-11-28",
+"m": "Sepahan FC",
+"v": "Damash Gilan FC",
+"rodada": 16,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2012-11-28",
+"m": "Esteghlal FC",
+"v": "Foolad FC",
+"rodada": 16,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2012-12-03",
+"m": "Aluminium Hormozgan",
+"v": "Sepahan FC",
+"rodada": 17,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-12-03",
+"m": "Mes Kerman",
+"v": "Sabaye Qom",
+"rodada": 17,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-12-03",
+"m": "Saipa FC",
+"v": "Gahar Zagros",
+"rodada": 17,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2012-12-03",
+"m": "Foolad FC",
+"v": "Naft Tehran",
+"rodada": 17,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2012-12-03",
+"m": "Paykan FC",
+"v": "Sanat Naft FC",
+"rodada": 17,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-12-03",
+"m": "Rah Ahan FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-12-03",
+"m": "Zob Ahan Esfahan",
+"v": "Malavan Bandar Anzali",
+"rodada": 17,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2012-12-03",
+"m": "Persepolis FC",
+"v": "Tractor Sazi FC",
+"rodada": 17,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-12-04",
+"m": "Damash Gilan FC",
+"v": "Esteghlal FC",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-12-25",
+"m": "Foolad FC",
+"v": "Damash Gilan FC",
+"rodada": 18,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2012-12-25",
+"m": "Malavan Bandar Anzali",
+"v": "Gahar Zagros",
+"rodada": 18,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-12-25",
+"m": "Paykan FC",
+"v": "Sabaye Qom",
+"rodada": 18,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2012-12-25",
+"m": "Zob Ahan Esfahan",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 18,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-12-25",
+"m": "Mes Kerman",
+"v": "Sepahan FC",
+"rodada": 18,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-12-25",
+"m": "Rah Ahan FC",
+"v": "Naft Tehran",
+"rodada": 18,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-12-25",
+"m": "Persepolis FC",
+"v": "Sanat Naft FC",
+"rodada": 18,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2012-12-26",
+"m": "Saipa FC",
+"v": "Tractor Sazi FC",
+"rodada": 18,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2012-12-26",
+"m": "Aluminium Hormozgan",
+"v": "Esteghlal FC",
+"rodada": 18,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2012-12-30",
+"m": "Fajr Sepasi Shiraz",
+"v": "Persepolis FC",
+"rodada": 19,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2012-12-30",
+"m": "Sabaye Qom",
+"v": "Zob Ahan Esfahan",
+"rodada": 19,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-12-30",
+"m": "Gahar Zagros",
+"v": "Rah Ahan FC",
+"rodada": 19,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-12-30",
+"m": "Sepahan FC",
+"v": "Foolad FC",
+"rodada": 19,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-12-30",
+"m": "Sanat Naft FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 19,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-12-31",
+"m": "Damash Gilan FC",
+"v": "Aluminium Hormozgan",
+"rodada": 19,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2012-12-31",
+"m": "Naft Tehran",
+"v": "Mes Kerman",
+"rodada": 19,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-12-31",
+"m": "Tractor Sazi FC",
+"v": "Paykan FC",
+"rodada": 19,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-12-31",
+"m": "Esteghlal FC",
+"v": "Saipa FC",
+"rodada": 19,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2013-01-04",
+"m": "Malavan Bandar Anzali",
+"v": "Sabaye Qom",
+"rodada": 20,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2013-01-04",
+"m": "Sanat Naft FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 20,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-01-05",
+"m": "Saipa FC",
+"v": "Foolad FC",
+"rodada": 20,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-01-05",
+"m": "Aluminium Hormozgan",
+"v": "Naft Tehran",
+"rodada": 20,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-01-05",
+"m": "Mes Kerman",
+"v": "Tractor Sazi FC",
+"rodada": 20,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2013-01-05",
+"m": "Zob Ahan Esfahan",
+"v": "Esteghlal FC",
+"rodada": 20,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-02-03",
+"m": "Paykan FC",
+"v": "Damash Gilan FC",
+"rodada": 20,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2013-02-13",
+"m": "Rah Ahan FC",
+"v": "Sepahan FC",
+"rodada": 20,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2013-02-13",
+"m": "Persepolis FC",
+"v": "Gahar Zagros",
+"rodada": 20,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2013-01-13",
+"m": "Gahar Zagros",
+"v": "Paykan FC",
+"rodada": 21,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2013-01-13",
+"m": "Sabaye Qom",
+"v": "Persepolis FC",
+"rodada": 21,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-01-13",
+"m": "Damash Gilan FC",
+"v": "Saipa FC",
+"rodada": 21,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-01-13",
+"m": "Foolad FC",
+"v": "Aluminium Hormozgan",
+"rodada": 21,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2013-01-13",
+"m": "Naft Tehran",
+"v": "Sanat Naft FC",
+"rodada": 21,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2013-01-13",
+"m": "Tractor Sazi FC",
+"v": "Rah Ahan FC",
+"rodada": 21,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2013-01-13",
+"m": "Fajr Sepasi Shiraz",
+"v": "Malavan Bandar Anzali",
+"rodada": 21,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2013-01-13",
+"m": "Sepahan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 21,
+"gm": 4,
+"gv": 3
+},
+{
+"data": "2013-01-14",
+"m": "Esteghlal FC",
+"v": "Mes Kerman",
+"rodada": 21,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2013-01-18",
+"m": "Fajr Sepasi Shiraz",
+"v": "Sabaye Qom",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-01-18",
+"m": "Persepolis FC",
+"v": "Damash Gilan FC",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2013-01-18",
+"m": "Rah Ahan FC",
+"v": "Aluminium Hormozgan",
+"rodada": 22,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2013-01-18",
+"m": "Zob Ahan Esfahan",
+"v": "Gahar Zagros",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2013-01-18",
+"m": "Paykan FC",
+"v": "Naft Tehran",
+"rodada": 22,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2013-01-18",
+"m": "Saipa FC",
+"v": "Sepahan FC",
+"rodada": 22,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2013-01-18",
+"m": "Sanat Naft FC",
+"v": "Tractor Sazi FC",
+"rodada": 22,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2013-01-19",
+"m": "Mes Kerman",
+"v": "Foolad FC",
+"rodada": 22,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-01-19",
+"m": "Malavan Bandar Anzali",
+"v": "Esteghlal FC",
+"rodada": 22,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-01-24",
+"m": "Gahar Zagros",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 23,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2013-01-24",
+"m": "Aluminium Hormozgan",
+"v": "Saipa FC",
+"rodada": 23,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2013-01-24",
+"m": "Sabaye Qom",
+"v": "Sanat Naft FC",
+"rodada": 23,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2013-01-24",
+"m": "Sepahan FC",
+"v": "Paykan FC",
+"rodada": 23,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2013-01-24",
+"m": "Tractor Sazi FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 23,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-01-25",
+"m": "Esteghlal FC",
+"v": "Persepolis FC",
+"rodada": 23,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-01-25",
+"m": "Damash Gilan FC",
+"v": "Mes Kerman",
+"rodada": 23,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2013-01-25",
+"m": "Foolad FC",
+"v": "Rah Ahan FC",
+"rodada": 23,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2013-01-25",
+"m": "Naft Tehran",
+"v": "Malavan Bandar Anzali",
+"rodada": 23,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2013-01-29",
+"m": "Fajr Sepasi Shiraz",
+"v": "Sepahan FC",
+"rodada": 24,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-01-29",
+"m": "Malavan Bandar Anzali",
+"v": "Damash Gilan FC",
+"rodada": 24,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2013-01-29",
+"m": "Mes Kerman",
+"v": "Aluminium Hormozgan",
+"rodada": 24,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-01-29",
+"m": "Rah Ahan FC",
+"v": "Saipa FC",
+"rodada": 24,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-01-29",
+"m": "Sanat Naft FC",
+"v": "Gahar Zagros",
+"rodada": 24,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-01-29",
+"m": "Sabaye Qom",
+"v": "Tractor Sazi FC",
+"rodada": 24,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-01-29",
+"m": "Zob Ahan Esfahan",
+"v": "Naft Tehran",
+"rodada": 24,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2013-01-29",
+"m": "Paykan FC",
+"v": "Esteghlal FC",
+"rodada": 24,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2013-01-30",
+"m": "Persepolis FC",
+"v": "Foolad FC",
+"rodada": 24,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-02-03",
+"m": "Gahar Zagros",
+"v": "Sabaye Qom",
+"rodada": 25,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-02-08",
+"m": "Sepahan FC",
+"v": "Sanat Naft FC",
+"rodada": 25,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2013-02-08",
+"m": "Foolad FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 25,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2013-02-08",
+"m": "Tractor Sazi FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 25,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2013-02-08",
+"m": "Esteghlal FC",
+"v": "Rah Ahan FC",
+"rodada": 25,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2013-02-09",
+"m": "Naft Tehran",
+"v": "Persepolis FC",
+"rodada": 25,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-02-09",
+"m": "Damash Gilan FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 25,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2013-02-09",
+"m": "Saipa FC",
+"v": "Mes Kerman",
+"rodada": 25,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-02-09",
+"m": "Aluminium Hormozgan",
+"v": "Paykan FC",
+"rodada": 25,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2013-02-15",
+"m": "Fajr Sepasi Shiraz",
+"v": "Esteghlal FC",
+"rodada": 26,
+"gm": 0,
+"gv": 5
+},
+{
+"data": "2013-02-15",
+"m": "Malavan Bandar Anzali",
+"v": "Foolad FC",
+"rodada": 26,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2013-02-15",
+"m": "Paykan FC",
+"v": "Saipa FC",
+"rodada": 26,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2013-02-15",
+"m": "Sanat Naft FC",
+"v": "Aluminium Hormozgan",
+"rodada": 26,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2013-02-15",
+"m": "Zob Ahan Esfahan",
+"v": "Mes Kerman",
+"rodada": 26,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2013-02-17",
+"m": "Gahar Zagros",
+"v": "Tractor Sazi FC",
+"rodada": 26,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2013-02-17",
+"m": "Rah Ahan FC",
+"v": "Damash Gilan FC",
+"rodada": 26,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2013-02-17",
+"m": "Persepolis FC",
+"v": "Sepahan FC",
+"rodada": 26,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2013-02-19",
+"m": "Sabaye Qom",
+"v": "Naft Tehran",
+"rodada": 26,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2013-02-21",
+"m": "Tractor Sazi FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 27,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2013-02-21",
+"m": "Sepahan FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 27,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2013-02-21",
+"m": "Esteghlal FC",
+"v": "Sanat Naft FC",
+"rodada": 27,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2013-02-22",
+"m": "Aluminium Hormozgan",
+"v": "Persepolis FC",
+"rodada": 27,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-02-22",
+"m": "Foolad FC",
+"v": "Paykan FC",
+"rodada": 27,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2013-02-22",
+"m": "Saipa FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 27,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-02-23",
+"m": "Mes Kerman",
+"v": "Rah Ahan FC",
+"rodada": 27,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2013-02-23",
+"m": "Damash Gilan FC",
+"v": "Sabaye Qom",
+"rodada": 27,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-02-23",
+"m": "Naft Tehran",
+"v": "Gahar Zagros",
+"rodada": 27,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-02-28",
+"m": "Persepolis FC",
+"v": "Saipa FC",
+"rodada": 28,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2013-03-01",
+"m": "Paykan FC",
+"v": "Rah Ahan FC",
+"rodada": 28,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2013-03-02",
+"m": "Sanat Naft FC",
+"v": "Foolad FC",
+"rodada": 28,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2013-03-02",
+"m": "Fajr Sepasi Shiraz",
+"v": "Aluminium Hormozgan",
+"rodada": 28,
+"gm": 6,
+"gv": 0
+},
+{
+"data": "2013-03-02",
+"m": "Malavan Bandar Anzali",
+"v": "Mes Kerman",
+"rodada": 28,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-03-02",
+"m": "Zob Ahan Esfahan",
+"v": "Damash Gilan FC",
+"rodada": 28,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2013-03-04",
+"m": "Gahar Zagros",
+"v": "Sepahan FC",
+"rodada": 28,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2013-03-04",
+"m": "Tractor Sazi FC",
+"v": "Naft Tehran",
+"rodada": 28,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2013-03-04",
+"m": "Sabaye Qom",
+"v": "Esteghlal FC",
+"rodada": 28,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-03-07",
+"m": "Foolad FC",
+"v": "Gahar Zagros",
+"rodada": 29,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2013-03-08",
+"m": "Damash Gilan FC",
+"v": "Sanat Naft FC",
+"rodada": 29,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2013-03-08",
+"m": "Sepahan FC",
+"v": "Sabaye Qom",
+"rodada": 29,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2013-03-08",
+"m": "Mes Kerman",
+"v": "Paykan FC",
+"rodada": 29,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-03-08",
+"m": "Saipa FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 29,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2013-03-08",
+"m": "Esteghlal FC",
+"v": "Tractor Sazi FC",
+"rodada": 29,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2013-03-10",
+"m": "Naft Tehran",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 29,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2013-03-10",
+"m": "Aluminium Hormozgan",
+"v": "Zob Ahan Esfahan",
+"rodada": 29,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-03-10",
+"m": "Rah Ahan FC",
+"v": "Persepolis FC",
+"rodada": 29,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2013-03-15",
+"m": "Fajr Sepasi Shiraz",
+"v": "Foolad FC",
+"rodada": 30,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-03-15",
+"m": "Malavan Bandar Anzali",
+"v": "Rah Ahan FC",
+"rodada": 30,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-03-16",
+"m": "Persepolis FC",
+"v": "Mes Kerman",
+"rodada": 30,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2013-03-17",
+"m": "Gahar Zagros",
+"v": "Damash Gilan FC",
+"rodada": 30,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2013-03-17",
+"m": "Sabaye Qom",
+"v": "Aluminium Hormozgan",
+"rodada": 30,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2013-03-17",
+"m": "Sanat Naft FC",
+"v": "Saipa FC",
+"rodada": 30,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2013-03-17",
+"m": "Zob Ahan Esfahan",
+"v": "Paykan FC",
+"rodada": 30,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2013-03-18",
+"m": "Naft Tehran",
+"v": "Esteghlal FC",
+"rodada": 30,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-03-18",
+"m": "Tractor Sazi FC",
+"v": "Sepahan FC",
+"rodada": 30,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2013-03-28",
+"m": "Damash Gilan FC",
+"v": "Tractor Sazi FC",
+"rodada": 31,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2013-03-29",
+"m": "Foolad FC",
+"v": "Sabaye Qom",
+"rodada": 31,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2013-03-31",
+"m": "Paykan FC",
+"v": "Persepolis FC",
+"rodada": 31,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2013-04-05",
+"m": "Saipa FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 31,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2013-04-05",
+"m": "Mes Kerman",
+"v": "Sanat Naft FC",
+"rodada": 31,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2013-04-05",
+"m": "Aluminium Hormozgan",
+"v": "Malavan Bandar Anzali",
+"rodada": 31,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2013-04-05",
+"m": "Rah Ahan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 31,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-04-06",
+"m": "Sepahan FC",
+"v": "Naft Tehran",
+"rodada": 31,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2013-04-12",
+"m": "Esteghlal FC",
+"v": "Gahar Zagros",
+"rodada": 31,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2013-04-12",
+"m": "Fajr Sepasi Shiraz",
+"v": "Mes Kerman",
+"rodada": 32,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-04-12",
+"m": "Zob Ahan Esfahan",
+"v": "Persepolis FC",
+"rodada": 32,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-04-12",
+"m": "Naft Tehran",
+"v": "Damash Gilan FC",
+"rodada": 32,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2013-04-12",
+"m": "Sabaye Qom",
+"v": "Saipa FC",
+"rodada": 32,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2013-04-12",
+"m": "Malavan Bandar Anzali",
+"v": "Paykan FC",
+"rodada": 32,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-04-12",
+"m": "Sanat Naft FC",
+"v": "Rah Ahan FC",
+"rodada": 32,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2013-04-15",
+"m": "Gahar Zagros",
+"v": "Aluminium Hormozgan",
+"rodada": 32,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2013-04-16",
+"m": "Esteghlal FC",
+"v": "Sepahan FC",
+"rodada": 32,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-04-16",
+"m": "Tractor Sazi FC",
+"v": "Foolad FC",
+"rodada": 32,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-04-19",
+"m": "Damash Gilan FC",
+"v": "Sepahan FC",
+"rodada": 33,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2013-04-29",
+"m": "Persepolis FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 33,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2013-05-05",
+"m": "Aluminium Hormozgan",
+"v": "Tractor Sazi FC",
+"rodada": 33,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2013-05-05",
+"m": "Foolad FC",
+"v": "Esteghlal FC",
+"rodada": 33,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2013-05-05",
+"m": "Mes Kerman",
+"v": "Gahar Zagros",
+"rodada": 33,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2013-05-05",
+"m": "Paykan FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 33,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2013-05-05",
+"m": "Rah Ahan FC",
+"v": "Sabaye Qom",
+"rodada": 33,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2013-05-05",
+"m": "Saipa FC",
+"v": "Naft Tehran",
+"rodada": 33,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2013-05-05",
+"m": "Zob Ahan Esfahan",
+"v": "Sanat Naft FC",
+"rodada": 33,
+"gm": 6,
+"gv": 0
+},
+{
+"data": "2013-05-10",
+"m": "Fajr Sepasi Shiraz",
+"v": "Rah Ahan FC",
+"rodada": 34,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2013-05-10",
+"m": "Gahar Zagros",
+"v": "Saipa FC",
+"rodada": 34,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2013-05-10",
+"m": "Malavan Bandar Anzali",
+"v": "Zob Ahan Esfahan",
+"rodada": 34,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2013-05-10",
+"m": "Naft Tehran",
+"v": "Foolad FC",
+"rodada": 34,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2013-05-10",
+"m": "Sabaye Qom",
+"v": "Mes Kerman",
+"rodada": 34,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2013-05-10",
+"m": "Sanat Naft FC",
+"v": "Paykan FC",
+"rodada": 34,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2013-05-10",
+"m": "Sepahan FC",
+"v": "Aluminium Hormozgan",
+"rodada": 34,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2013-05-10",
+"m": "Tractor Sazi FC",
+"v": "Persepolis FC",
+"rodada": 34,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2013-05-10",
+"m": "Esteghlal FC",
+"v": "Damash Gilan FC",
+"rodada": 34,
+"gm": 1,
+"gv": 2
+}
+]

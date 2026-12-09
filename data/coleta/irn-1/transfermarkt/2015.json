@@ -1,0 +1,1922 @@
+[
+{
+"data": "2015-07-30",
+"m": "Siah Jamegan Khorasan  FC",
+"v": "Esteghlal FC",
+"rodada": 1,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2015-07-30",
+"m": "Sepahan FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-07-30",
+"m": "Sabaye Qom",
+"v": "Esteghlal Ahvaz",
+"rodada": 1,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2015-07-30",
+"m": "Saipa FC",
+"v": "Gostaresh Foolad FC",
+"rodada": 1,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2015-07-31",
+"m": "Tractor Sazi FC",
+"v": "Naft Tehran",
+"rodada": 1,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2015-07-31",
+"m": "Malavan Bandar Anzali",
+"v": "Zob Ahan Esfahan",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-07-31",
+"m": "Foolad FC",
+"v": "Rah Ahan Crystal",
+"rodada": 1,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2015-07-31",
+"m": "Persepolis FC",
+"v": "Padideh Khorasan FC",
+"rodada": 1,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2015-08-06",
+"m": "Padideh Khorasan FC",
+"v": "Foolad FC",
+"rodada": 2,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-08-06",
+"m": "Rah Ahan Crystal",
+"v": "Saipa FC",
+"rodada": 2,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2015-08-06",
+"m": "Naft Tehran",
+"v": "Sabaye Qom",
+"rodada": 2,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-08-06",
+"m": "Esteghlal Khuzestan",
+"v": "Persepolis FC",
+"rodada": 2,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2015-08-07",
+"m": "Gostaresh Foolad FC",
+"v": "Tractor Sazi FC",
+"rodada": 2,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2015-08-07",
+"m": "Esteghlal Ahvaz",
+"v": "Siah Jamegan Khorasan  FC",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-08-07",
+"m": "Esteghlal FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 2,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2015-08-07",
+"m": "Zob Ahan Esfahan",
+"v": "Sepahan FC",
+"rodada": 2,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-08-13",
+"m": "Siah Jamegan Khorasan  FC",
+"v": "Naft Tehran",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-08-13",
+"m": "Malavan Bandar Anzali",
+"v": "Esteghlal Ahvaz",
+"rodada": 3,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2015-08-13",
+"m": "Sabaye Qom",
+"v": "Gostaresh Foolad FC",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-08-13",
+"m": "Sepahan FC",
+"v": "Persepolis FC",
+"rodada": 3,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2015-08-14",
+"m": "Tractor Sazi FC",
+"v": "Rah Ahan Crystal",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-08-14",
+"m": "Foolad FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 3,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2015-08-14",
+"m": "Esteghlal FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 3,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2015-08-14",
+"m": "Saipa FC",
+"v": "Padideh Khorasan FC",
+"rodada": 3,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2015-08-19",
+"m": "Naft Tehran",
+"v": "Malavan Bandar Anzali",
+"rodada": 4,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2015-08-20",
+"m": "Gostaresh Foolad FC",
+"v": "Siah Jamegan Khorasan  FC",
+"rodada": 4,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-08-20",
+"m": "Sepahan FC",
+"v": "Foolad FC",
+"rodada": 4,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-08-20",
+"m": "Esteghlal Khuzestan",
+"v": "Saipa FC",
+"rodada": 4,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-08-20",
+"m": "Persepolis FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 4,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2015-08-21",
+"m": "Padideh Khorasan FC",
+"v": "Tractor Sazi FC",
+"rodada": 4,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-08-21",
+"m": "Rah Ahan Crystal",
+"v": "Sabaye Qom",
+"rodada": 4,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2015-08-21",
+"m": "Esteghlal Ahvaz",
+"v": "Esteghlal FC",
+"rodada": 4,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2015-08-25",
+"m": "Malavan Bandar Anzali",
+"v": "Gostaresh Foolad FC",
+"rodada": 5,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-08-25",
+"m": "Saipa FC",
+"v": "Sepahan FC",
+"rodada": 5,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2015-08-25",
+"m": "Foolad FC",
+"v": "Persepolis FC",
+"rodada": 5,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2015-08-26",
+"m": "Siah Jamegan Khorasan  FC",
+"v": "Rah Ahan Crystal",
+"rodada": 5,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-08-26",
+"m": "Tractor Sazi FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 5,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2015-08-26",
+"m": "Zob Ahan Esfahan",
+"v": "Esteghlal Ahvaz",
+"rodada": 5,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2015-08-26",
+"m": "Sabaye Qom",
+"v": "Padideh Khorasan FC",
+"rodada": 5,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-09-21",
+"m": "Esteghlal FC",
+"v": "Naft Tehran",
+"rodada": 5,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2015-09-14",
+"m": "Esteghlal Khuzestan",
+"v": "Sabaye Qom",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-09-15",
+"m": "Padideh Khorasan FC",
+"v": "Siah Jamegan Khorasan  FC",
+"rodada": 6,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-09-15",
+"m": "Gostaresh Foolad FC",
+"v": "Esteghlal FC",
+"rodada": 6,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2015-09-15",
+"m": "Sepahan FC",
+"v": "Tractor Sazi FC",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2015-09-15",
+"m": "Rah Ahan Crystal",
+"v": "Malavan Bandar Anzali",
+"rodada": 6,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-09-15",
+"m": "Foolad FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 6,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2015-09-16",
+"m": "Persepolis FC",
+"v": "Saipa FC",
+"rodada": 6,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2015-12-23",
+"m": "Naft Tehran",
+"v": "Esteghlal Ahvaz",
+"rodada": 6,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-09-24",
+"m": "Siah Jamegan Khorasan  FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 7,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-09-24",
+"m": "Saipa FC",
+"v": "Foolad FC",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-09-24",
+"m": "Sabaye Qom",
+"v": "Sepahan FC",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-09-25",
+"m": "Tractor Sazi FC",
+"v": "Persepolis FC",
+"rodada": 7,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-09-25",
+"m": "Malavan Bandar Anzali",
+"v": "Padideh Khorasan FC",
+"rodada": 7,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2015-09-25",
+"m": "Esteghlal FC",
+"v": "Rah Ahan Crystal",
+"rodada": 7,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2015-09-26",
+"m": "Zob Ahan Esfahan",
+"v": "Naft Tehran",
+"rodada": 7,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2015-09-26",
+"m": "Esteghlal Ahvaz",
+"v": "Gostaresh Foolad FC",
+"rodada": 7,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2015-10-15",
+"m": "Esteghlal Khuzestan",
+"v": "Malavan Bandar Anzali",
+"rodada": 8,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2015-10-16",
+"m": "Padideh Khorasan FC",
+"v": "Esteghlal FC",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-10-16",
+"m": "Rah Ahan Crystal",
+"v": "Esteghlal Ahvaz",
+"rodada": 8,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2015-10-16",
+"m": "Gostaresh Foolad FC",
+"v": "Naft Tehran",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-10-16",
+"m": "Saipa FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 8,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-10-16",
+"m": "Sepahan FC",
+"v": "Siah Jamegan Khorasan  FC",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-10-16",
+"m": "Foolad FC",
+"v": "Tractor Sazi FC",
+"rodada": 8,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2015-10-16",
+"m": "Persepolis FC",
+"v": "Sabaye Qom",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-10-20",
+"m": "Siah Jamegan Khorasan  FC",
+"v": "Persepolis FC",
+"rodada": 9,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2015-10-20",
+"m": "Malavan Bandar Anzali",
+"v": "Sepahan FC",
+"rodada": 9,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2015-10-20",
+"m": "Tractor Sazi FC",
+"v": "Saipa FC",
+"rodada": 9,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2015-10-21",
+"m": "Esteghlal FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-10-21",
+"m": "Sabaye Qom",
+"v": "Foolad FC",
+"rodada": 9,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2015-10-21",
+"m": "Zob Ahan Esfahan",
+"v": "Gostaresh Foolad FC",
+"rodada": 9,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2015-10-21",
+"m": "Naft Tehran",
+"v": "Rah Ahan Crystal",
+"rodada": 9,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2015-10-21",
+"m": "Esteghlal Ahvaz",
+"v": "Padideh Khorasan FC",
+"rodada": 9,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2015-10-26",
+"m": "Sepahan FC",
+"v": "Esteghlal FC",
+"rodada": 10,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2015-10-26",
+"m": "Esteghlal Khuzestan",
+"v": "Esteghlal Ahvaz",
+"rodada": 10,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2015-10-26",
+"m": "Persepolis FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 10,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2015-10-27",
+"m": "Padideh Khorasan FC",
+"v": "Naft Tehran",
+"rodada": 10,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2015-10-27",
+"m": "Saipa FC",
+"v": "Sabaye Qom",
+"rodada": 10,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2015-10-27",
+"m": "Rah Ahan Crystal",
+"v": "Gostaresh Foolad FC",
+"rodada": 10,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2015-10-27",
+"m": "Tractor Sazi FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 10,
+"gm": 4,
+"gv": 4
+},
+{
+"data": "2015-10-27",
+"m": "Foolad FC",
+"v": "Siah Jamegan Khorasan  FC",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-10-30",
+"m": "Esteghlal FC",
+"v": "Persepolis FC",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-10-31",
+"m": "Gostaresh Foolad FC",
+"v": "Padideh Khorasan FC",
+"rodada": 11,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2015-10-31",
+"m": "Siah Jamegan Khorasan  FC",
+"v": "Saipa FC",
+"rodada": 11,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2015-10-31",
+"m": "Sabaye Qom",
+"v": "Tractor Sazi FC",
+"rodada": 11,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2015-10-31",
+"m": "Naft Tehran",
+"v": "Esteghlal Khuzestan",
+"rodada": 11,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2015-10-31",
+"m": "Malavan Bandar Anzali",
+"v": "Foolad FC",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-10-31",
+"m": "Zob Ahan Esfahan",
+"v": "Rah Ahan Crystal",
+"rodada": 11,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2015-10-31",
+"m": "Esteghlal Ahvaz",
+"v": "Sepahan FC",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-11-19",
+"m": "Esteghlal Khuzestan",
+"v": "Gostaresh Foolad FC",
+"rodada": 12,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-11-20",
+"m": "Padideh Khorasan FC",
+"v": "Rah Ahan Crystal",
+"rodada": 12,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-11-20",
+"m": "Sepahan FC",
+"v": "Naft Tehran",
+"rodada": 12,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2015-11-20",
+"m": "Sabaye Qom",
+"v": "Zob Ahan Esfahan",
+"rodada": 12,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2015-11-20",
+"m": "Tractor Sazi FC",
+"v": "Siah Jamegan Khorasan  FC",
+"rodada": 12,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2015-11-20",
+"m": "Saipa FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 12,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2015-11-20",
+"m": "Foolad FC",
+"v": "Esteghlal FC",
+"rodada": 12,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2015-11-21",
+"m": "Persepolis FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 12,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-11-29",
+"m": "Siah Jamegan Khorasan  FC",
+"v": "Sabaye Qom",
+"rodada": 13,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2015-11-29",
+"m": "Gostaresh Foolad FC",
+"v": "Sepahan FC",
+"rodada": 13,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-11-29",
+"m": "Rah Ahan Crystal",
+"v": "Esteghlal Khuzestan",
+"rodada": 13,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-11-29",
+"m": "Naft Tehran",
+"v": "Persepolis FC",
+"rodada": 13,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-11-30",
+"m": "Malavan Bandar Anzali",
+"v": "Tractor Sazi FC",
+"rodada": 13,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-11-30",
+"m": "Zob Ahan Esfahan",
+"v": "Padideh Khorasan FC",
+"rodada": 13,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2015-11-30",
+"m": "Esteghlal Ahvaz",
+"v": "Foolad FC",
+"rodada": 13,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2015-11-30",
+"m": "Esteghlal FC",
+"v": "Saipa FC",
+"rodada": 13,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-12-13",
+"m": "Foolad FC",
+"v": "Naft Tehran",
+"rodada": 14,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2015-12-13",
+"m": "Tractor Sazi FC",
+"v": "Esteghlal FC",
+"rodada": 14,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2015-12-13",
+"m": "Saipa FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 14,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2015-12-13",
+"m": "Sepahan FC",
+"v": "Rah Ahan Crystal",
+"rodada": 14,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2015-12-13",
+"m": "Sabaye Qom",
+"v": "Malavan Bandar Anzali",
+"rodada": 14,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-12-14",
+"m": "Siah Jamegan Khorasan  FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 14,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-12-14",
+"m": "Esteghlal Khuzestan",
+"v": "Padideh Khorasan FC",
+"rodada": 14,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2015-12-14",
+"m": "Persepolis FC",
+"v": "Gostaresh Foolad FC",
+"rodada": 14,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-12-17",
+"m": "Naft Tehran",
+"v": "Saipa FC",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-12-17",
+"m": "Esteghlal Ahvaz",
+"v": "Tractor Sazi FC",
+"rodada": 15,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2015-12-17",
+"m": "Esteghlal FC",
+"v": "Sabaye Qom",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-12-18",
+"m": "Padideh Khorasan FC",
+"v": "Sepahan FC",
+"rodada": 15,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-12-18",
+"m": "Gostaresh Foolad FC",
+"v": "Foolad FC",
+"rodada": 15,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-12-18",
+"m": "Zob Ahan Esfahan",
+"v": "Esteghlal Khuzestan",
+"rodada": 15,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-12-18",
+"m": "Rah Ahan Crystal",
+"v": "Persepolis FC",
+"rodada": 15,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2015-12-18",
+"m": "Malavan Bandar Anzali",
+"v": "Siah Jamegan Khorasan  FC",
+"rodada": 15,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2015-12-26",
+"m": "Padideh Khorasan FC",
+"v": "Persepolis FC",
+"rodada": 16,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2015-12-26",
+"m": "Rah Ahan Crystal",
+"v": "Foolad FC",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-12-26",
+"m": "Zob Ahan Esfahan",
+"v": "Malavan Bandar Anzali",
+"rodada": 16,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-12-26",
+"m": "Esteghlal Khuzestan",
+"v": "Sepahan FC",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-12-27",
+"m": "Gostaresh Foolad FC",
+"v": "Saipa FC",
+"rodada": 16,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-12-27",
+"m": "Esteghlal Ahvaz",
+"v": "Sabaye Qom",
+"rodada": 16,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2015-12-28",
+"m": "Naft Tehran",
+"v": "Tractor Sazi FC",
+"rodada": 16,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-12-28",
+"m": "Esteghlal FC",
+"v": "Siah Jamegan Khorasan  FC",
+"rodada": 16,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2015-12-31",
+"m": "Saipa FC",
+"v": "Rah Ahan Crystal",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-12-31",
+"m": "Foolad FC",
+"v": "Padideh Khorasan FC",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-12-31",
+"m": "Sepahan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 17,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-12-31",
+"m": "Persepolis FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 17,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2016-01-01",
+"m": "Malavan Bandar Anzali",
+"v": "Esteghlal FC",
+"rodada": 17,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2016-01-01",
+"m": "Siah Jamegan Khorasan  FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 17,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2016-01-01",
+"m": "Tractor Sazi FC",
+"v": "Gostaresh Foolad FC",
+"rodada": 17,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2016-01-01",
+"m": "Sabaye Qom",
+"v": "Naft Tehran",
+"rodada": 17,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2016-01-28",
+"m": "Esteghlal Ahvaz",
+"v": "Malavan Bandar Anzali",
+"rodada": 18,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2016-01-29",
+"m": "Rah Ahan Crystal",
+"v": "Tractor Sazi FC",
+"rodada": 18,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2016-01-29",
+"m": "Naft Tehran",
+"v": "Siah Jamegan Khorasan  FC",
+"rodada": 18,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2016-01-29",
+"m": "Esteghlal Khuzestan",
+"v": "Foolad FC",
+"rodada": 18,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2016-02-01",
+"m": "Gostaresh Foolad FC",
+"v": "Sabaye Qom",
+"rodada": 18,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2016-02-02",
+"m": "Zob Ahan Esfahan",
+"v": "Esteghlal FC",
+"rodada": 18,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2016-02-02",
+"m": "Padideh Khorasan FC",
+"v": "Saipa FC",
+"rodada": 18,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2016-02-02",
+"m": "Persepolis FC",
+"v": "Sepahan FC",
+"rodada": 18,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2016-02-03",
+"m": "Malavan Bandar Anzali",
+"v": "Naft Tehran",
+"rodada": 19,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2016-02-07",
+"m": "Siah Jamegan Khorasan  FC",
+"v": "Gostaresh Foolad FC",
+"rodada": 19,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2016-02-07",
+"m": "Tractor Sazi FC",
+"v": "Padideh Khorasan FC",
+"rodada": 19,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2016-02-07",
+"m": "Zob Ahan Esfahan",
+"v": "Persepolis FC",
+"rodada": 19,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2016-02-07",
+"m": "Saipa FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 19,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2016-02-07",
+"m": "Foolad FC",
+"v": "Sepahan FC",
+"rodada": 19,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2016-02-07",
+"m": "Sabaye Qom",
+"v": "Rah Ahan Crystal",
+"rodada": 19,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2016-02-07",
+"m": "Esteghlal FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 19,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2016-02-12",
+"m": "Esteghlal Khuzestan",
+"v": "Tractor Sazi FC",
+"rodada": 20,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2016-02-12",
+"m": "Sepahan FC",
+"v": "Saipa FC",
+"rodada": 20,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2016-02-12",
+"m": "Padideh Khorasan FC",
+"v": "Sabaye Qom",
+"rodada": 20,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2016-02-12",
+"m": "Persepolis FC",
+"v": "Foolad FC",
+"rodada": 20,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2016-02-13",
+"m": "Esteghlal Ahvaz",
+"v": "Zob Ahan Esfahan",
+"rodada": 20,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2016-02-13",
+"m": "Rah Ahan Crystal",
+"v": "Siah Jamegan Khorasan  FC",
+"rodada": 20,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2016-02-13",
+"m": "Gostaresh Foolad FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 20,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2016-02-14",
+"m": "Naft Tehran",
+"v": "Esteghlal FC",
+"rodada": 20,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2016-02-18",
+"m": "Tractor Sazi FC",
+"v": "Sepahan FC",
+"rodada": 21,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2016-02-18",
+"m": "Saipa FC",
+"v": "Persepolis FC",
+"rodada": 21,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2016-02-18",
+"m": "Zob Ahan Esfahan",
+"v": "Foolad FC",
+"rodada": 21,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2016-02-19",
+"m": "Siah Jamegan Khorasan  FC",
+"v": "Padideh Khorasan FC",
+"rodada": 21,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2016-02-19",
+"m": "Esteghlal Ahvaz",
+"v": "Naft Tehran",
+"rodada": 21,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2016-02-19",
+"m": "Malavan Bandar Anzali",
+"v": "Rah Ahan Crystal",
+"rodada": 21,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2016-02-19",
+"m": "Esteghlal FC",
+"v": "Gostaresh Foolad FC",
+"rodada": 21,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2016-02-19",
+"m": "Sabaye Qom",
+"v": "Esteghlal Khuzestan",
+"rodada": 21,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2016-03-03",
+"m": "Esteghlal Khuzestan",
+"v": "Siah Jamegan Khorasan  FC",
+"rodada": 22,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2016-03-04",
+"m": "Rah Ahan Crystal",
+"v": "Esteghlal FC",
+"rodada": 22,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2016-03-04",
+"m": "Foolad FC",
+"v": "Saipa FC",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2016-03-04",
+"m": "Padideh Khorasan FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2016-03-05",
+"m": "Gostaresh Foolad FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 22,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2016-03-06",
+"m": "Naft Tehran",
+"v": "Zob Ahan Esfahan",
+"rodada": 22,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2016-03-06",
+"m": "Persepolis FC",
+"v": "Tractor Sazi FC",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2016-03-06",
+"m": "Sepahan FC",
+"v": "Sabaye Qom",
+"rodada": 22,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2016-03-10",
+"m": "Siah Jamegan Khorasan  FC",
+"v": "Sepahan FC",
+"rodada": 23,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2016-03-10",
+"m": "Tractor Sazi FC",
+"v": "Foolad FC",
+"rodada": 23,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2016-03-10",
+"m": "Naft Tehran",
+"v": "Gostaresh Foolad FC",
+"rodada": 23,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2016-03-10",
+"m": "Malavan Bandar Anzali",
+"v": "Esteghlal Khuzestan",
+"rodada": 23,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2016-03-10",
+"m": "Zob Ahan Esfahan",
+"v": "Saipa FC",
+"rodada": 23,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2016-03-10",
+"m": "Esteghlal FC",
+"v": "Padideh Khorasan FC",
+"rodada": 23,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2016-03-11",
+"m": "Sabaye Qom",
+"v": "Persepolis FC",
+"rodada": 23,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2016-03-11",
+"m": "Esteghlal Ahvaz",
+"v": "Rah Ahan Crystal",
+"rodada": 23,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2016-03-31",
+"m": "Gostaresh Foolad FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 24,
+"gm": 4,
+"gv": 3
+},
+{
+"data": "2016-03-31",
+"m": "Saipa FC",
+"v": "Tractor Sazi FC",
+"rodada": 24,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2016-03-31",
+"m": "Sepahan FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 24,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2016-04-02",
+"m": "Foolad FC",
+"v": "Sabaye Qom",
+"rodada": 24,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2016-04-03",
+"m": "Padideh Khorasan FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 24,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2016-04-03",
+"m": "Persepolis FC",
+"v": "Siah Jamegan Khorasan  FC",
+"rodada": 24,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2016-04-03",
+"m": "Rah Ahan Crystal",
+"v": "Naft Tehran",
+"rodada": 24,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2016-04-03",
+"m": "Esteghlal Khuzestan",
+"v": "Esteghlal FC",
+"rodada": 24,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2016-04-08",
+"m": "Gostaresh Foolad FC",
+"v": "Rah Ahan Crystal",
+"rodada": 25,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2016-04-08",
+"m": "Siah Jamegan Khorasan  FC",
+"v": "Foolad FC",
+"rodada": 25,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2016-04-08",
+"m": "Esteghlal Ahvaz",
+"v": "Esteghlal Khuzestan",
+"rodada": 25,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2016-04-08",
+"m": "Sabaye Qom",
+"v": "Saipa FC",
+"rodada": 25,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2016-04-09",
+"m": "Malavan Bandar Anzali",
+"v": "Persepolis FC",
+"rodada": 25,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2016-04-09",
+"m": "Naft Tehran",
+"v": "Padideh Khorasan FC",
+"rodada": 25,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2016-04-10",
+"m": "Zob Ahan Esfahan",
+"v": "Tractor Sazi FC",
+"rodada": 25,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2016-04-10",
+"m": "Esteghlal FC",
+"v": "Sepahan FC",
+"rodada": 25,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2016-04-14",
+"m": "Rah Ahan Crystal",
+"v": "Zob Ahan Esfahan",
+"rodada": 26,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2016-04-14",
+"m": "Sepahan FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 26,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2016-04-14",
+"m": "Padideh Khorasan FC",
+"v": "Gostaresh Foolad FC",
+"rodada": 26,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2016-04-14",
+"m": "Tractor Sazi FC",
+"v": "Sabaye Qom",
+"rodada": 26,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2016-04-14",
+"m": "Saipa FC",
+"v": "Siah Jamegan Khorasan  FC",
+"rodada": 26,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2016-04-14",
+"m": "Esteghlal Khuzestan",
+"v": "Naft Tehran",
+"rodada": 26,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2016-04-15",
+"m": "Persepolis FC",
+"v": "Esteghlal FC",
+"rodada": 26,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2016-04-16",
+"m": "Foolad FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 26,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2016-04-22",
+"m": "Rah Ahan Crystal",
+"v": "Padideh Khorasan FC",
+"rodada": 27,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2016-04-22",
+"m": "Malavan Bandar Anzali",
+"v": "Saipa FC",
+"rodada": 27,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2016-04-22",
+"m": "Gostaresh Foolad FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 27,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2016-04-22",
+"m": "Esteghlal Ahvaz",
+"v": "Persepolis FC",
+"rodada": 27,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2016-04-22",
+"m": "Esteghlal FC",
+"v": "Foolad FC",
+"rodada": 27,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2016-04-24",
+"m": "Naft Tehran",
+"v": "Sepahan FC",
+"rodada": 27,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2016-04-24",
+"m": "Siah Jamegan Khorasan  FC",
+"v": "Tractor Sazi FC",
+"rodada": 27,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2016-04-24",
+"m": "Zob Ahan Esfahan",
+"v": "Sabaye Qom",
+"rodada": 27,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2016-04-28",
+"m": "Saipa FC",
+"v": "Esteghlal FC",
+"rodada": 28,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2016-04-28",
+"m": "Tractor Sazi FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 28,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2016-04-28",
+"m": "Sabaye Qom",
+"v": "Siah Jamegan Khorasan  FC",
+"rodada": 28,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2016-04-28",
+"m": "Esteghlal Khuzestan",
+"v": "Rah Ahan Crystal",
+"rodada": 28,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2016-04-28",
+"m": "Sepahan FC",
+"v": "Gostaresh Foolad FC",
+"rodada": 28,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2016-04-28",
+"m": "Padideh Khorasan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 28,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2016-04-28",
+"m": "Persepolis FC",
+"v": "Naft Tehran",
+"rodada": 28,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2016-04-30",
+"m": "Foolad FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 28,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2016-05-08",
+"m": "Gostaresh Foolad FC",
+"v": "Persepolis FC",
+"rodada": 29,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2016-05-08",
+"m": "Zob Ahan Esfahan",
+"v": "Siah Jamegan Khorasan  FC",
+"rodada": 29,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2016-05-08",
+"m": "Rah Ahan Crystal",
+"v": "Sepahan FC",
+"rodada": 29,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2016-05-08",
+"m": "Malavan Bandar Anzali",
+"v": "Sabaye Qom",
+"rodada": 29,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2016-05-08",
+"m": "Esteghlal Ahvaz",
+"v": "Saipa FC",
+"rodada": 29,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2016-05-08",
+"m": "Naft Tehran",
+"v": "Foolad FC",
+"rodada": 29,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2016-05-08",
+"m": "Padideh Khorasan FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 29,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2016-05-08",
+"m": "Esteghlal FC",
+"v": "Tractor Sazi FC",
+"rodada": 29,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2016-05-13",
+"m": "Sabaye Qom",
+"v": "Esteghlal FC",
+"rodada": 30,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2016-05-13",
+"m": "Siah Jamegan Khorasan  FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 30,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2016-05-13",
+"m": "Sepahan FC",
+"v": "Padideh Khorasan FC",
+"rodada": 30,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2016-05-13",
+"m": "Saipa FC",
+"v": "Naft Tehran",
+"rodada": 30,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2016-05-13",
+"m": "Foolad FC",
+"v": "Gostaresh Foolad FC",
+"rodada": 30,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2016-05-13",
+"m": "Esteghlal Khuzestan",
+"v": "Zob Ahan Esfahan",
+"rodada": 30,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2016-05-13",
+"m": "Tractor Sazi FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 30,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2016-05-13",
+"m": "Persepolis FC",
+"v": "Rah Ahan Crystal",
+"rodada": 30,
+"gm": 2,
+"gv": 1
+}
+]

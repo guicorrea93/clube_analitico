@@ -1,0 +1,1434 @@
+[
+{
+"data": "2014-08-13",
+"m": "Al-Shoulla FC",
+"v": "Al-Hilal SFC",
+"rodada": 1,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2014-08-13",
+"m": "Al-Ittihad Club",
+"v": "Al-Fateh SC",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-08-15",
+"m": "Al-Orobah FC",
+"v": "Al-Taawoun FC",
+"rodada": 1,
+"gm": 4,
+"gv": 3
+},
+{
+"data": "2014-08-15",
+"m": "Al-Faisaly FC",
+"v": "Al-Raed SFC",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-08-15",
+"m": "Al-Nassr FC",
+"v": "Najran SC",
+"rodada": 1,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2014-08-16",
+"m": "Al-Shabab FC",
+"v": "Al-Khaleej FC",
+"rodada": 1,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-08-16",
+"m": "Al-Ahli SFC",
+"v": "Hajer Club",
+"rodada": 1,
+"gm": 6,
+"gv": 1
+},
+{
+"data": "2014-08-08",
+"m": "Al-Ittihad Club",
+"v": "Al-Faisaly FC",
+"rodada": 2,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-08-08",
+"m": "Al-Hilal SFC",
+"v": "Al-Orobah FC",
+"rodada": 2,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2014-08-22",
+"m": "Al-Khaleej FC",
+"v": "Al-Shoulla FC",
+"rodada": 2,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-08-22",
+"m": "Hajer Club",
+"v": "Al-Taawoun FC",
+"rodada": 2,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-08-23",
+"m": "Al-Fateh SC",
+"v": "Al-Shabab FC",
+"rodada": 2,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2014-08-23",
+"m": "Najran SC",
+"v": "Al-Ahli SFC",
+"rodada": 2,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-08-23",
+"m": "Al-Raed SFC",
+"v": "Al-Nassr FC",
+"rodada": 2,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-08-29",
+"m": "Al-Fateh SC",
+"v": "Al-Faisaly FC",
+"rodada": 3,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-08-29",
+"m": "Al-Shabab FC",
+"v": "Hajer Club",
+"rodada": 3,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-08-30",
+"m": "Al-Orobah FC",
+"v": "Al-Raed SFC",
+"rodada": 3,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-08-30",
+"m": "Al-Taawoun FC",
+"v": "Najran SC",
+"rodada": 3,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-08-30",
+"m": "Al-Khaleej FC",
+"v": "Al-Nassr FC",
+"rodada": 3,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-08-31",
+"m": "Al-Shoulla FC",
+"v": "Al-Ittihad Club",
+"rodada": 3,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2014-08-31",
+"m": "Al-Hilal SFC",
+"v": "Al-Ahli SFC",
+"rodada": 3,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-09-11",
+"m": "Al-Faisaly FC",
+"v": "Hajer Club",
+"rodada": 4,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-09-11",
+"m": "Al-Raed SFC",
+"v": "Al-Taawoun FC",
+"rodada": 4,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-09-12",
+"m": "Al-Hilal SFC",
+"v": "Najran SC",
+"rodada": 4,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-09-12",
+"m": "Al-Shabab FC",
+"v": "Al-Shoulla FC",
+"rodada": 4,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-09-12",
+"m": "Al-Ittihad Club",
+"v": "Al-Orobah FC",
+"rodada": 4,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-09-13",
+"m": "Al-Nassr FC",
+"v": "Al-Fateh SC",
+"rodada": 4,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2014-09-13",
+"m": "Al-Ahli SFC",
+"v": "Al-Khaleej FC",
+"rodada": 4,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-09-17",
+"m": "Hajer Club",
+"v": "Al-Raed SFC",
+"rodada": 5,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-09-17",
+"m": "Al-Orobah FC",
+"v": "Al-Faisaly FC",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-09-17",
+"m": "Al-Ahli SFC",
+"v": "Al-Shabab FC",
+"rodada": 5,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-09-18",
+"m": "Al-Shoulla FC",
+"v": "Al-Nassr FC",
+"rodada": 5,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-09-18",
+"m": "Al-Taawoun FC",
+"v": "Al-Fateh SC",
+"rodada": 5,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-09-19",
+"m": "Najran SC",
+"v": "Al-Ittihad Club",
+"rodada": 5,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-09-19",
+"m": "Al-Hilal SFC",
+"v": "Al-Khaleej FC",
+"rodada": 5,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2014-09-24",
+"m": "Al-Fateh SC",
+"v": "Al-Hilal SFC",
+"rodada": 6,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-09-26",
+"m": "Al-Raed SFC",
+"v": "Al-Ittihad Club",
+"rodada": 6,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-09-27",
+"m": "Al-Shoulla FC",
+"v": "Al-Ahli SFC",
+"rodada": 6,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2014-09-27",
+"m": "Al-Faisaly FC",
+"v": "Al-Taawoun FC",
+"rodada": 6,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2014-09-27",
+"m": "Al-Shabab FC",
+"v": "Najran SC",
+"rodada": 6,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-09-28",
+"m": "Al-Khaleej FC",
+"v": "Hajer Club",
+"rodada": 6,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2014-09-28",
+"m": "Al-Nassr FC",
+"v": "Al-Orobah FC",
+"rodada": 6,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-10-16",
+"m": "Hajer Club",
+"v": "Al-Orobah FC",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-10-16",
+"m": "Najran SC",
+"v": "Al-Faisaly FC",
+"rodada": 7,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-10-16",
+"m": "Al-Taawoun FC",
+"v": "Al-Shoulla FC",
+"rodada": 7,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2014-10-17",
+"m": "Al-Fateh SC",
+"v": "Al-Raed SFC",
+"rodada": 7,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2014-10-17",
+"m": "Al-Ittihad Club",
+"v": "Al-Khaleej FC",
+"rodada": 7,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-10-17",
+"m": "Al-Hilal SFC",
+"v": "Al-Shabab FC",
+"rodada": 7,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-10-18",
+"m": "Al-Ahli SFC",
+"v": "Al-Nassr FC",
+"rodada": 7,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-10-24",
+"m": "Hajer Club",
+"v": "Najran SC",
+"rodada": 8,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2014-10-24",
+"m": "Al-Orobah FC",
+"v": "Al-Khaleej FC",
+"rodada": 8,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2014-10-24",
+"m": "Al-Faisaly FC",
+"v": "Al-Shabab FC",
+"rodada": 8,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2014-10-25",
+"m": "Al-Shoulla FC",
+"v": "Al-Fateh SC",
+"rodada": 8,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-10-25",
+"m": "Al-Raed SFC",
+"v": "Al-Ahli SFC",
+"rodada": 8,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2014-10-25",
+"m": "Al-Nassr FC",
+"v": "Al-Ittihad Club",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-12-09",
+"m": "Al-Hilal SFC",
+"v": "Al-Taawoun FC",
+"rodada": 8,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2014-10-30",
+"m": "Al-Khaleej FC",
+"v": "Al-Fateh SC",
+"rodada": 9,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2014-10-30",
+"m": "Al-Ahli SFC",
+"v": "Al-Orobah FC",
+"rodada": 9,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-10-30",
+"m": "Al-Shabab FC",
+"v": "Al-Raed SFC",
+"rodada": 9,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-10-30",
+"m": "Al-Taawoun FC",
+"v": "Al-Nassr FC",
+"rodada": 9,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-10-31",
+"m": "Najran SC",
+"v": "Al-Shoulla FC",
+"rodada": 9,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2014-10-31",
+"m": "Al-Ittihad Club",
+"v": "Hajer Club",
+"rodada": 9,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-01-28",
+"m": "Al-Faisaly FC",
+"v": "Al-Hilal SFC",
+"rodada": 9,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2014-11-29",
+"m": "Al-Fateh SC",
+"v": "Najran SC",
+"rodada": 10,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-11-29",
+"m": "Al-Shoulla FC",
+"v": "Al-Orobah FC",
+"rodada": 10,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-11-29",
+"m": "Al-Raed SFC",
+"v": "Al-Khaleej FC",
+"rodada": 10,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-11-30",
+"m": "Al-Ahli SFC",
+"v": "Al-Faisaly FC",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-11-30",
+"m": "Al-Shabab FC",
+"v": "Al-Taawoun FC",
+"rodada": 10,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-11-30",
+"m": "Hajer Club",
+"v": "Al-Nassr FC",
+"rodada": 10,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2014-12-01",
+"m": "Al-Ittihad Club",
+"v": "Al-Hilal SFC",
+"rodada": 10,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-12-04",
+"m": "Al-Khaleej FC",
+"v": "Najran SC",
+"rodada": 11,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-12-04",
+"m": "Al-Shoulla FC",
+"v": "Hajer Club",
+"rodada": 11,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2014-12-04",
+"m": "Al-Fateh SC",
+"v": "Al-Ahli SFC",
+"rodada": 11,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-12-04",
+"m": "Al-Nassr FC",
+"v": "Al-Faisaly FC",
+"rodada": 11,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-12-05",
+"m": "Al-Taawoun FC",
+"v": "Al-Ittihad Club",
+"rodada": 11,
+"gm": 4,
+"gv": 3
+},
+{
+"data": "2014-12-05",
+"m": "Al-Orobah FC",
+"v": "Al-Shabab FC",
+"rodada": 11,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-12-05",
+"m": "Al-Hilal SFC",
+"v": "Al-Raed SFC",
+"rodada": 11,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2014-12-12",
+"m": "Hajer Club",
+"v": "Al-Fateh SC",
+"rodada": 12,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-12-12",
+"m": "Al-Faisaly FC",
+"v": "Al-Khaleej FC",
+"rodada": 12,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-12-12",
+"m": "Al-Taawoun FC",
+"v": "Al-Ahli SFC",
+"rodada": 12,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2014-12-12",
+"m": "Al-Ittihad Club",
+"v": "Al-Shabab FC",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-12-13",
+"m": "Al-Raed SFC",
+"v": "Al-Shoulla FC",
+"rodada": 12,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-12-13",
+"m": "Najran SC",
+"v": "Al-Orobah FC",
+"rodada": 12,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-12-13",
+"m": "Al-Nassr FC",
+"v": "Al-Hilal SFC",
+"rodada": 12,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-12-19",
+"m": "Al-Shabab FC",
+"v": "Al-Nassr FC",
+"rodada": 13,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2014-12-19",
+"m": "Al-Faisaly FC",
+"v": "Al-Shoulla FC",
+"rodada": 13,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-12-19",
+"m": "Hajer Club",
+"v": "Al-Hilal SFC",
+"rodada": 13,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-12-19",
+"m": "Al-Ahli SFC",
+"v": "Al-Ittihad Club",
+"rodada": 13,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-12-20",
+"m": "Al-Khaleej FC",
+"v": "Al-Taawoun FC",
+"rodada": 13,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2014-12-20",
+"m": "Al-Orobah FC",
+"v": "Al-Fateh SC",
+"rodada": 13,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-12-21",
+"m": "Al-Raed SFC",
+"v": "Najran SC",
+"rodada": 13,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2015-02-05",
+"m": "Najran SC",
+"v": "Al-Nassr FC",
+"rodada": 14,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2015-02-05",
+"m": "Hajer Club",
+"v": "Al-Ahli SFC",
+"rodada": 14,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2015-02-05",
+"m": "Al-Khaleej FC",
+"v": "Al-Shabab FC",
+"rodada": 14,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-02-06",
+"m": "Al-Fateh SC",
+"v": "Al-Ittihad Club",
+"rodada": 14,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2015-02-06",
+"m": "Al-Hilal SFC",
+"v": "Al-Shoulla FC",
+"rodada": 14,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2015-02-07",
+"m": "Al-Raed SFC",
+"v": "Al-Faisaly FC",
+"rodada": 14,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2015-02-08",
+"m": "Al-Taawoun FC",
+"v": "Al-Orobah FC",
+"rodada": 14,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-02-12",
+"m": "Al-Faisaly FC",
+"v": "Al-Ittihad Club",
+"rodada": 15,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2015-02-12",
+"m": "Al-Taawoun FC",
+"v": "Hajer Club",
+"rodada": 15,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2015-02-12",
+"m": "Al-Shabab FC",
+"v": "Al-Fateh SC",
+"rodada": 15,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2015-02-14",
+"m": "Al-Shoulla FC",
+"v": "Al-Khaleej FC",
+"rodada": 15,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-02-14",
+"m": "Al-Nassr FC",
+"v": "Al-Raed SFC",
+"rodada": 15,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2015-02-17",
+"m": "Al-Orobah FC",
+"v": "Al-Hilal SFC",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-03-11",
+"m": "Al-Ahli SFC",
+"v": "Najran SC",
+"rodada": 15,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2015-02-19",
+"m": "Najran SC",
+"v": "Al-Taawoun FC",
+"rodada": 16,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-02-19",
+"m": "Hajer Club",
+"v": "Al-Shabab FC",
+"rodada": 16,
+"gm": 4,
+"gv": 4
+},
+{
+"data": "2015-02-20",
+"m": "Al-Faisaly FC",
+"v": "Al-Fateh SC",
+"rodada": 16,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2015-02-20",
+"m": "Al-Nassr FC",
+"v": "Al-Khaleej FC",
+"rodada": 16,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2015-02-20",
+"m": "Al-Ittihad Club",
+"v": "Al-Shoulla FC",
+"rodada": 16,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2015-02-21",
+"m": "Al-Ahli SFC",
+"v": "Al-Hilal SFC",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-02-27",
+"m": "Al-Orobah FC",
+"v": "Al-Ittihad Club",
+"rodada": 17,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-02-28",
+"m": "Al-Shoulla FC",
+"v": "Al-Shabab FC",
+"rodada": 17,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2015-02-28",
+"m": "Najran SC",
+"v": "Al-Hilal SFC",
+"rodada": 17,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2015-02-28",
+"m": "Al-Khaleej FC",
+"v": "Al-Ahli SFC",
+"rodada": 17,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-02-28",
+"m": "Al-Fateh SC",
+"v": "Al-Nassr FC",
+"rodada": 17,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-02-28",
+"m": "Al-Taawoun FC",
+"v": "Al-Raed SFC",
+"rodada": 17,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2015-03-01",
+"m": "Hajer Club",
+"v": "Al-Faisaly FC",
+"rodada": 17,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2015-03-06",
+"m": "Al-Raed SFC",
+"v": "Hajer Club",
+"rodada": 18,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2015-03-06",
+"m": "Al-Faisaly FC",
+"v": "Al-Orobah FC",
+"rodada": 18,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2015-03-06",
+"m": "Al-Ittihad Club",
+"v": "Najran SC",
+"rodada": 18,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2015-03-07",
+"m": "Al-Fateh SC",
+"v": "Al-Taawoun FC",
+"rodada": 18,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2015-03-07",
+"m": "Al-Khaleej FC",
+"v": "Al-Hilal SFC",
+"rodada": 18,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-03-07",
+"m": "Al-Nassr FC",
+"v": "Al-Shoulla FC",
+"rodada": 18,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2015-03-07",
+"m": "Al-Shabab FC",
+"v": "Al-Ahli SFC",
+"rodada": 18,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2015-03-13",
+"m": "Al-Orobah FC",
+"v": "Al-Nassr FC",
+"rodada": 19,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2015-03-13",
+"m": "Al-Taawoun FC",
+"v": "Al-Faisaly FC",
+"rodada": 19,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-03-13",
+"m": "Al-Hilal SFC",
+"v": "Al-Fateh SC",
+"rodada": 19,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2015-03-14",
+"m": "Najran SC",
+"v": "Al-Shabab FC",
+"rodada": 19,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2015-03-14",
+"m": "Al-Ahli SFC",
+"v": "Al-Shoulla FC",
+"rodada": 19,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2015-03-15",
+"m": "Hajer Club",
+"v": "Al-Khaleej FC",
+"rodada": 19,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-03-15",
+"m": "Al-Ittihad Club",
+"v": "Al-Raed SFC",
+"rodada": 19,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2015-03-21",
+"m": "Al-Orobah FC",
+"v": "Hajer Club",
+"rodada": 20,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2015-03-21",
+"m": "Al-Khaleej FC",
+"v": "Al-Ittihad Club",
+"rodada": 20,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-03-21",
+"m": "Al-Raed SFC",
+"v": "Al-Fateh SC",
+"rodada": 20,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2015-03-22",
+"m": "Al-Shoulla FC",
+"v": "Al-Taawoun FC",
+"rodada": 20,
+"gm": 4,
+"gv": 3
+},
+{
+"data": "2015-03-22",
+"m": "Al-Faisaly FC",
+"v": "Najran SC",
+"rodada": 20,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-03-22",
+"m": "Al-Shabab FC",
+"v": "Al-Hilal SFC",
+"rodada": 20,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-03-22",
+"m": "Al-Nassr FC",
+"v": "Al-Ahli SFC",
+"rodada": 20,
+"gm": 3,
+"gv": 4
+},
+{
+"data": "2015-04-03",
+"m": "Al-Shabab FC",
+"v": "Al-Faisaly FC",
+"rodada": 21,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2015-04-03",
+"m": "Al-Ahli SFC",
+"v": "Al-Raed SFC",
+"rodada": 21,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-04-04",
+"m": "Al-Fateh SC",
+"v": "Al-Shoulla FC",
+"rodada": 21,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2015-04-04",
+"m": "Al-Khaleej FC",
+"v": "Al-Orobah FC",
+"rodada": 21,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2015-04-04",
+"m": "Al-Taawoun FC",
+"v": "Al-Hilal SFC",
+"rodada": 21,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-04-04",
+"m": "Al-Ittihad Club",
+"v": "Al-Nassr FC",
+"rodada": 21,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2015-05-18",
+"m": "Najran SC",
+"v": "Hajer Club",
+"rodada": 21,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2015-04-09",
+"m": "Hajer Club",
+"v": "Al-Ittihad Club",
+"rodada": 22,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-04-10",
+"m": "Al-Shoulla FC",
+"v": "Najran SC",
+"rodada": 22,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2015-04-11",
+"m": "Al-Fateh SC",
+"v": "Al-Khaleej FC",
+"rodada": 22,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2015-04-11",
+"m": "Al-Nassr FC",
+"v": "Al-Taawoun FC",
+"rodada": 22,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2015-04-11",
+"m": "Al-Raed SFC",
+"v": "Al-Shabab FC",
+"rodada": 22,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2015-04-11",
+"m": "Al-Orobah FC",
+"v": "Al-Ahli SFC",
+"rodada": 22,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2015-04-11",
+"m": "Al-Hilal SFC",
+"v": "Al-Faisaly FC",
+"rodada": 22,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2015-04-17",
+"m": "Al-Nassr FC",
+"v": "Hajer Club",
+"rodada": 23,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2015-04-17",
+"m": "Al-Taawoun FC",
+"v": "Al-Shabab FC",
+"rodada": 23,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-04-17",
+"m": "Al-Hilal SFC",
+"v": "Al-Ittihad Club",
+"rodada": 23,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2015-04-18",
+"m": "Al-Khaleej FC",
+"v": "Al-Raed SFC",
+"rodada": 23,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2015-04-18",
+"m": "Najran SC",
+"v": "Al-Fateh SC",
+"rodada": 23,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-04-18",
+"m": "Al-Orobah FC",
+"v": "Al-Shoulla FC",
+"rodada": 23,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2015-04-18",
+"m": "Al-Faisaly FC",
+"v": "Al-Ahli SFC",
+"rodada": 23,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2015-04-25",
+"m": "Hajer Club",
+"v": "Al-Shoulla FC",
+"rodada": 24,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2015-04-25",
+"m": "Najran SC",
+"v": "Al-Khaleej FC",
+"rodada": 24,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2015-04-26",
+"m": "Al-Shabab FC",
+"v": "Al-Orobah FC",
+"rodada": 24,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2015-04-26",
+"m": "Al-Faisaly FC",
+"v": "Al-Nassr FC",
+"rodada": 24,
+"gm": 1,
+"gv": 5
+},
+{
+"data": "2015-04-26",
+"m": "Al-Raed SFC",
+"v": "Al-Hilal SFC",
+"rodada": 24,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-04-27",
+"m": "Al-Ittihad Club",
+"v": "Al-Taawoun FC",
+"rodada": 24,
+"gm": 4,
+"gv": 3
+},
+{
+"data": "2015-04-28",
+"m": "Al-Ahli SFC",
+"v": "Al-Fateh SC",
+"rodada": 24,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2015-05-10",
+"m": "Al-Khaleej FC",
+"v": "Al-Faisaly FC",
+"rodada": 25,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2015-05-10",
+"m": "Al-Fateh SC",
+"v": "Hajer Club",
+"rodada": 25,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2015-05-10",
+"m": "Al-Ahli SFC",
+"v": "Al-Taawoun FC",
+"rodada": 25,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2015-05-10",
+"m": "Al-Orobah FC",
+"v": "Najran SC",
+"rodada": 25,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-05-10",
+"m": "Al-Shoulla FC",
+"v": "Al-Raed SFC",
+"rodada": 25,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2015-05-10",
+"m": "Al-Hilal SFC",
+"v": "Al-Nassr FC",
+"rodada": 25,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-05-10",
+"m": "Al-Shabab FC",
+"v": "Al-Ittihad Club",
+"rodada": 25,
+"gm": 3,
+"gv": 4
+},
+{
+"data": "2015-05-15",
+"m": "Al-Fateh SC",
+"v": "Al-Orobah FC",
+"rodada": 26,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-05-15",
+"m": "Al-Taawoun FC",
+"v": "Al-Khaleej FC",
+"rodada": 26,
+"gm": 4,
+"gv": 4
+},
+{
+"data": "2015-05-15",
+"m": "Al-Hilal SFC",
+"v": "Hajer Club",
+"rodada": 26,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2015-05-15",
+"m": "Al-Nassr FC",
+"v": "Al-Shabab FC",
+"rodada": 26,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2015-05-15",
+"m": "Al-Ittihad Club",
+"v": "Al-Ahli SFC",
+"rodada": 26,
+"gm": 1,
+"gv": 1
+}
+]

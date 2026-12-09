@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 ## 1. O que temos
 
 - **Edições:** 44, de 1970/71 a 2025/26; 11 sem jogos.
-- **Jogos:** 6754 (6753 com placar); **gols:** 14958; **gols com autor:** 2278 (15%); **cartões:** 0.
+- **Jogos:** 6754 (6753 com placar); **gols:** 14958; **gols com autor:** 2287 (15%); **cartões:** 0.
 - **Clubes:** 108; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 44 edições; **tabelas publicadas guardadas para conferência:** 737 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 8703b7f1.
 - **Observação da competição:** Local League (1970/71-1971/72), Takht Jamshid Cup (1973/74-1978/79), Qods League (1989/90), Azadegan League (1991/92-2000/01) e Iran Pro League (Persian Gulf Pro League; 2001/02 em diante)
 
 ## 2. Edições, fontes e regras
@@ -44,7 +44,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1970s | 8 | 28 | 0% | 0% | 0% | 0% | 0% | 0% | 3% | 0.0 |
 | 1980s | 1 | 5 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 9 | 429 | 100% | 0% | 98% | 0% | 0% | 11% | 14% | 0.0 |
+| 1990s | 9 | 429 | 99% | 0% | 98% | 0% | 0% | 11% | 14% | 0.0 |
 | 2000s | 10 | 2316 | 100% | 0% | 100% | 0% | 0% | 4% | 39% | 0.0 |
 | 2010s | 10 | 2598 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 1378 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
@@ -135,19 +135,23 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1994/95: 2 grupos de 12, semifinais de ida e volta e final; a semifinal Persepolis x Esteghlal (ida) foi abandonada em 2-2 aos 80' por invasão de campo e dada ao Esteghlal por 3-0; na tabela da RSSSF o Zob Ahan e o Nassaji não têm vitórias, empates e derrotas; classificação: campeão, vice e semifinalistas pelo mata-mata, os demais pela posição no grupo e pelos pontos; os números são os da fase de grupos
 - 1998/99: a RSSSF traz a tabela oficial e outra calculada dos resultados conhecidos (5 clubes marcados com diferença); fica a oficial; A RSSSF publica a tabela oficial e avisa que ela não fecha com os resultados ("* indicates discrepancy with results"): Persepolis, Pas Tehran, Aboomoslem, Tractor, Zob Ahan e Malavan diferem por 1 a 3 gols. Fica a oficial na classificação; os jogos são os da página.
 - 2005/06: Zob Ahan: -1 ponto(s) na tabela da RSSSF (punição ou bônus)
-- 2006/07: Pas Tehran: -1 ponto(s) na tabela da RSSSF (punição ou bônus)
-- 2007/08: Persepolis: -6 ponto(s) na tabela da RSSSF (punição ou bônus); Sepahan: -3 ponto(s) na tabela da RSSSF (punição ou bônus)
-- 2008/09: Pas Hamedan x Mes Kerman: placar da RSSSF (o ogol dá 0-0); Esteghlal Ahvaz x Foolad: placar da RSSSF (o ogol dá 1-1); Damash Gilan x Aboomoslem: placar da RSSSF (o ogol dá 0-0); Mes Kerman x Damash Gilan: placar da RSSSF (o ogol dá 0-0); Esteghlal Ahvaz x Mes Kerman: placar da RSSSF (o ogol dá 2-0)
-- 2009/10: Steel Azin x Esteghlal Ahvaz: placar da RSSSF (o ogol dá 1-1)
-- 2010/11: Sem os jogos na RSSSF (só a tabela), os jogos do ogol deixam 4 clubes com 1 gol de diferença (Zob Ahan, Shahrdari Tabriz, Naft Tehran e Paykan): dois placares do ogol devem ter 1 gol trocado; sem outra fonte, ficam os do ogol.
+- 2006/07: 69 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite); Pas Tehran: -1 ponto(s) na tabela da RSSSF (punição ou bônus)
+- 2007/08: 207 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite); Persepolis: -6 ponto(s) na tabela da RSSSF (punição ou bônus); Sepahan: -3 ponto(s) na tabela da RSSSF (punição ou bônus)
+- 2008/09: Pas Hamedan x Mes Kerman: placar da RSSSF (o ogol dá 0-0); Esteghlal Ahvaz x Foolad: placar da RSSSF (o ogol dá 1-1); Damash Gilan x Aboomoslem: placar da RSSSF (o ogol dá 0-0); Mes Kerman x Damash Gilan: placar da RSSSF (o ogol dá 0-0); Esteghlal Ahvaz x Mes Kerman: placar da RSSSF (o ogol dá 2-0); 74 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
+- 2009/10: Steel Azin x Esteghlal Ahvaz: placar da RSSSF (o ogol dá 1-1); 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
+- 2010/11: Sem os jogos na RSSSF (só a tabela), os jogos do ogol deixam 4 clubes com 1 gol de diferença (Zob Ahan, Shahrdari Tabriz, Naft Tehran e Paykan): dois placares do ogol devem ter 1 gol trocado; sem outra fonte, ficam os do ogol.; 7 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
 - 2011/12: Sem os jogos na RSSSF (só a tabela), os jogos do ogol deixam Damash Gilan e Persepolis com 1 gol de diferença (um placar entre os dois, ou com um terceiro, deve ter 1 gol trocado); sem outra fonte, ficam os do ogol.
-- 2013/14: Mes Kerman x Rah Ahan: placar da RSSSF (o ogol dá 2-1); Persepolis: -1 ponto(s) na tabela da RSSSF (punição ou bônus); Esteghlal: -1 ponto(s) na tabela da RSSSF (punição ou bônus); Tractor: -1 ponto(s) na tabela da RSSSF (punição ou bônus); Malavan: -1 ponto(s) na tabela da RSSSF (punição ou bônus); Damash Gilan: -1 ponto(s) na tabela da RSSSF (punição ou bônus)
-- 2017/18: Shahr Khodro: -6 ponto(s) na tabela da RSSSF (punição ou bônus)
+- 2012/13: 13 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
+- 2013/14: Mes Kerman x Rah Ahan: placar da RSSSF (o ogol dá 2-1); 31 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite); Persepolis: -1 ponto(s) na tabela da RSSSF (punição ou bônus); Esteghlal: -1 ponto(s) na tabela da RSSSF (punição ou bônus); Tractor: -1 ponto(s) na tabela da RSSSF (punição ou bônus); Malavan: -1 ponto(s) na tabela da RSSSF (punição ou bônus); Damash Gilan: -1 ponto(s) na tabela da RSSSF (punição ou bônus)
+- 2014/15: 8 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
+- 2015/16: 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
+- 2017/18: 28 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite); Shahr Khodro: -6 ponto(s) na tabela da RSSSF (punição ou bônus)
 - 2018/19: Machine Sazi x Persepolis: placar da RSSSF (o ogol dá 0-3); Esteghlal Khuzestan: -6 ponto(s) na tabela da RSSSF (punição ou bônus)
 - 2019/20: 1 jogo(s) sem placar no ogol entraram pela RSSSF
-- 2020/21: 2 jogo(s) sem placar no ogol entraram pela RSSSF
-- 2021/22: 2 jogo(s) sem placar no ogol entraram pela RSSSF; Persepolis x Mes Rafsanjan: placar da RSSSF (o ogol dá 2-1)
-- 2025/26: temporada não concluída (sem campeão); temporada abandonada pela guerra de 2026 (ataques americanos e israelenses; lista oficial: não concluída); jogos e tabela até a parada, sem campeão; Na tabela da RSSSF na parada, Esteghlal (29-16, 11 vitórias e 8 empates) e Malavan (13-21, 7 empates e 7 derrotas) fecham só se o Esteghlal x Malavan de 10/12/2025 (1-1 no ogol) tiver sido dado por 3-0 ao Esteghlal, como o Tractor x Malavan; nenhuma fonte acessível diz isso, e fica o 1-1 do ogol.; 22 jogos marcados para depois da parada (adiados no ogol) não foram jogados
+- 2020/21: 2 jogo(s) sem placar no ogol entraram pela RSSSF; 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
+- 2021/22: 2 jogo(s) sem placar no ogol entraram pela RSSSF; Persepolis x Mes Rafsanjan: placar da RSSSF (o ogol dá 2-1); 3 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
+- 2022/23: 2 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
+- 2025/26: temporada não concluída (sem campeão); temporada abandonada pela guerra de 2026 (ataques americanos e israelenses; lista oficial: não concluída); jogos e tabela até a parada, sem campeão; Na tabela da RSSSF na parada, Esteghlal (29-16, 11 vitórias e 8 empates) e Malavan (13-21, 7 empates e 7 derrotas) fecham só se o Esteghlal x Malavan de 10/12/2025 (1-1 no ogol) tiver sido dado por 3-0 ao Esteghlal, como o Tractor x Malavan; nenhuma fonte acessível diz isso, e fica o 1-1 do ogol.; 22 jogos marcados para depois da parada (adiados no ogol) não foram jogados; 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
@@ -311,6 +315,17 @@ sem regra é erro (de propósito).
 - 2010/11 e 2011/12: a RSSSF não tem os jogos, e os do ogol deixam 4 e 2 clubes com 1 gol de diferença na tabela; 1998/99: a tabela oficial não fecha com os resultados (a própria RSSSF avisa). 2025/26: o Esteghlal x Malavan (1-1 no ogol) parece ter sido dado por 3-0 (a tabela na parada só fecha assim), sem fonte.
 - Autores dos gols só onde a RSSSF tem (1999/00 a 2005/06, completos em 2001/02, 2004/05 e 2005/06; 2002/03 com 11%); 2006/07 em diante sem autores nem cartões; público só em 1999/00 e 2000/01. Fonte que resolveria: o site da liga (iranleague.ir), o Varzesh3 ou o FBref.
 - Identidade a confirmar com o Guilherme: o Paykan de 2008-2012 (Qazvin) e o de Qods (2013 em diante) ficam um clube só com o de Tehran (mesmo nome e dono; a regra pede outro clube na mudança de cidade); Foolad ≠ Jonoob Ahvaz e Damash Gilan ≠ Esteghlal Rasht pela vaga (os artigos da Wikipédia divergem entre si).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/irn-1.md`):
+
+- IRN1-001 (media) C datas (leitor da RSSSF) — 2004/05; 2005/06; 2008/09: Mesmo defeito do KSA1-001 no leitor do Irã: '[Janmaleki 32, ...]' -> 'Jan 32', '[Robert Markosi 52]' -> 'Mar 52', '[Latif Janami 31, ...]' -> 'Jan 31' (7 linhas em iran02, iran05, iran06 e iran08). Transfermarkt: a R13 d
+- IRN1-002 (media) C datas (ogol) — 2006/07; 2007/08; 2008/09; 2012/13; 2013/14; 2017/18; 2018/19: Onde a RSSSF tem data, ela concorda com o transfermarkt: 2007/08 R1 Esteghlal 3-2 Esteghlal Ahvaz em 17/08/2007 (banco 16/08); 2008/09 R1 em 05/08/2008 (banco 04/08); 2018/19 R9 em 18-20/10/2018 (banco: rodada 8). | SUGE
+- IRN1-003 (media) C jogos decididos fora de campo — 2025/26: Transfermarkt (ficha do jogo): 'Esteghlal FC - Malavan 3:0 (uncontested)' e 'Chadormalu SC - Gol Gohar 0:3 (uncontested)'. O 3-0 fecha a tabela da RSSSF na parada (a coleta já suspeitava); o 0-3 do Chadormalou não está n
+- IRN1-004 (baixa) C jogo abandonado — 2006/07: RSSSF iran07.html: 'Fajr-Sepasi abd Paas [abandoned at 0-2 in second half]' e '0-3 Paas [apparently awarded]'; o transfermarkt dá 0-2 (placar da parada). | SUGESTÃO: resultado_especial 'awd', placar 0-3, 'abandonado com 
+- IRN1-005 (media) C jogos (mando e placar do ogol) — 2010/11; 2018/19: 2018/19: RSSSF e transfermarkt: Sanat Naft 2-1 Tractor em 20/10/2018. 2010/11: transfermarkt Shahrdari Tabriz 2-4 Paykan (fecha 2 dos 4 clubes com 1 gol de diferença da tabela da RSSSF: Shahrdari Tabriz e Paykan) e o man
+- IRN1-006 (media) B classificação (fase regional) — 1970/71; 1971/72: Diagnóstico do aviso: ERRO DO PACOTE (classificação parcial), não limite da fonte nem caso do painel: a fase regional é parte do campeonato (não é desempate nem repescagem, plano 2.2) e as tabelas estão em tabelas_public
+- IRN1-007 (baixa) E nome de clube — 1989/90; 1999/00; 1971/72: 'Sha. Sari' é abreviação (Shahin? Shahrdari? de Sari); o clube de Noshahr escreve-se 'Irsotter' (ایرسوتر); '(anos 1970)' é descrição, não nome. | SUGESTÃO: identificar 'Sha. Sari' pela tabela da Qods League 1989/90 na Wi
+- IRN1-008 (baixa) E identidade (Paykan) — 2008/09 a 2025/26: Wikipédia en (Paykan F.C.): mudou para Qazvin em 2008, voltou a Tehran (Takhti) e foi para Qods em 2013; mesmo dono (Iran Khodro), mesmo nome, história contada como um clube. O plano 2.2 diz que mudança de cidade gera ou
 
 ## 10. Arquivos e comandos
 

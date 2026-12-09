@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 12190 (12190 com placar); **gols:** 34082; **gols com autor:** 27554 (81%); **cartões:** 31272.
 - **Clubes:** 40; **artilheiros:** 60 edições com artilheiro (69 linhas, com empates).
 - **Classificação final:** 60 edições; **tabelas publicadas guardadas para conferência:** 1038 linhas.
-- **No banco:** sim; **último commit do pacote:** 71d50064.
+- **No banco:** ainda não; **último commit do pacote:** 71d50064.
 - **Observação da competição:** Japan Soccer League (JSL, amadora, 1965 a 1991/92) e J.League/J1 (1993 em diante); 1992 sem liga
 
 ## 2. Edições, fontes e regras
@@ -340,6 +340,11 @@ REGRAS: (regex sobre a chave do nome, nome de exibição). A chave é o nome em 
 - 1977 a 1979: os empates foram decididos nos pênaltis e a página não diz quem ganhou cada disputa.
 - J1: a J.League não marca os gols de pênalti (ficam como 'normal') nem dá o nome de quem fez gol contra.
 - Artilheiro de 1986/87: a lista de campeões da Wikipédia dá 17 gols a Toshio Matsuura (NKK), a RSSSF dá 14; ficou o da Wikipédia. Fonte que resolveria: o livro oficial da JSL.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/jpn-1.md`):
+
+- JPN1-001 (media) B classificação (JSL) — 1980; 1981: Wikipédia ja, 年間順位 (cita o livro oficial 日本サッカーリーグ全史): 1980 フジタ 33-19, 古河 26-21; 1981 日立 GP 22, マツダ GC 27; o próprio 全史 (p. 259) dá a média de 2,92 gols em 1980 (263/90) e 2,38 em 1981 (214/90), que só fecham com a tabel
+- JPN1-003 (baixa) A edições (2026) — 2026 (J1 百年構想リーグ): A Wikipédia ja (J1リーグ, tabela de resultados) põe o 'J1特別' (J1百年構想リーグ, 2026) na lista de campeões da J1: Vissel Kobe campeão, Kashima vice, Cerezo 3º. O torneio terminou. | SUGESTÃO: decisão do Guilherme (D-ASI-02): entra
 
 ## 10. Arquivos e comandos
 

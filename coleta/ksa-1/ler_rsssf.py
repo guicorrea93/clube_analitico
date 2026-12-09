@@ -16,10 +16,14 @@ Uso como biblioteca: pagina(fim) -> {"tabelas": [...], "jogos": [...]}; para ver
 """
 from __future__ import annotations
 
+import datetime
 import html
 import re
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "comum-asia"))
+from datas_rsssf import ano_na_temporada, mes_dia  # noqa: E402
 
 AQUI = Path(__file__).resolve().parent
 PASTA = AQUI.parent.parent / "data" / "coleta" / "ksa-1" / "rsssf"
@@ -46,14 +50,19 @@ def texto(fim: int) -> str:
     return ""
 
 
+_ULTIMA: list = [None]   # a última data lida na página (zerada em pagina())
+
+
 def _data(s: str, fim: int) -> str | None:
-    m = re.search(r"\[(?:[A-Za-z]+,?\s+)?([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2})\b[^\]]*\]", s)
-    if not m or m.group(1).lower() not in MESES:
+    """Data entre colchetes ("[Oct 24]"); só com o nome do mês inteiro ou abreviado (datas_rsssf.py: "[Junior 6" é autor)."""
+    md = mes_dia(s)
+    if not md:
         return None
-    mes = MESES[m.group(1).lower()]
-    ano = fim - 1 if mes >= 8 else fim   # temporada de agosto a julho (há finais em julho)
-    a = re.search(r"\b(19\d\d|20\d\d)\b", s[m.start():m.end()])
-    return f"{a.group(1) if a else ano}-{mes:02d}-{int(m.group(2)):02d}"
+    mes, dia, ano_escrito = md
+    ano = ano_escrito or ano_na_temporada(mes, dia, fim, _ULTIMA[0])   # pela ordem da página (datas_rsssf.py)
+    d = datetime.date(ano, mes, dia)
+    _ULTIMA[0] = max(_ULTIMA[0] or d, d)
+    return d.isoformat()
 
 
 def autores(texto_: str, gm: int, gv: int) -> tuple[list, list] | None:
@@ -95,6 +104,7 @@ def autores(texto_: str, gm: int, gv: int) -> tuple[list, list] | None:
 
 
 def pagina(fim: int) -> dict:
+    _ULTIMA[0] = None
     linhas = texto(fim).split("\n")
     tabelas, jogos = [], []
     secao, data, fora, viu_liga = "", None, False, False
@@ -172,6 +182,8 @@ def pagina(fim: int) -> dict:
             continue
         if len(s) < 70 and not re.search(r"\d+\s*-\s*\d+", s) and not s.startswith(("NB", "(", "*", "-")):
             secao = s
+            if re.match(r"(?i)^(round|week|matchday|third place|semi|quarter|final\b|first leg|second leg|playoff)", s):
+                data = None   # seção nova sem data não herda a da anterior (KSA1-002)
             if FORA_DA_LIGA.search(s) and viu_liga:   # nota antes da liga ("... Saudi First Division") não conta
                 fora = True
             elif re.match(r"(?i)^(round|playoff|semi|final|championship|regular|group|saudi league|professional league|"

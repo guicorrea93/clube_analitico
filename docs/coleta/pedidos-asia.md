@@ -222,3 +222,36 @@ pela `docs/revisao/achados.csv` (`quem_corrige` = `coleta-asia`).
    classificação dos anos de mata-mata; `clubes_irn.py` (Paykan, Rasht, Ahvaz, Saba, Pas Hamedan, Aluminium por ano); os
    placares RSSSF x ogol de 2005/06, 2008/09 e 2018/19; o artilheiro de 2004/05 ("Enayati", só o sobrenome na RSSSF).
 8. **Próxima competição:** Catar (`qat-1`), depois das decisões de escopo do Guilherme.
+
+## Correções da revisão de 03/12 — blocos "Antes da próxima coleta" e "Errado no ar" — 09/12/2026
+
+Plano: `docs/revisao/plano-coleta-asia.md`. Corrigidos (correção completa de cada id em `docs/revisao/achados.csv`):
+
+- **KSA1-001, IRN1-001** (`_data()` lendo autor como data): função comum `coleta/comum-asia/datas_rsssf.py`, que aceita
+  só o nome do mês inteiro ou abreviado sem letra colada e valida o dia com `datetime`; usada nos leitores da RSSSF de
+  `ksa-1`, `uae-1`, `irn-1` e `kor-1`. Saíram as datas impossíveis (1981-03-74, 2003-03-65, 2003-03-80, 2005-01-32,
+  2006-03-52) e voltaram os autores das linhas lidas como data (Arábia 7.296 -> 7.344 gols com autor; Irã 2.278 -> 2.287).
+- **KSA1-002** (data herdada): o leitor zera a data ao abrir rodada ou mata-mata sem data (`ksa-1`, `uae-1`, `irn-1`);
+  3º lugar de 1996/97 em 04/06/1997 (Wikipédia ar, `DATA_RSSSF` no `explicacoes.py`). As rodadas 19, 21 e 22 de 1997/98
+  ficam sem data.
+- **Ano pela janela da temporada** (aviso, sem id): o ano da data sem ano sai da ordem da página
+  (`datas_rsssf.ano_na_temporada`), não mais de uma janela fixa agosto-julho; errava o Irã de 2012/13 a 2019/20 (temporadas
+  que começam em julho e 2019/20, que acabou em agosto). O `rsssf_asia.py` (com o `ano < ano_fim + 1`) não é usado por
+  nenhuma liga da Ásia.
+- **UAE1-001, UAE1-002, UAE1-003** (errado no ar): leitor da `uae-1` com os padrões "J V E D Pts" sem gols (1985/86, 10
+  clubes), "NN points" (1982/83: Al-Wasl 1º, Sharjah 2º, tabela parcial, `num_clubes` vazio) e a linha sem posição
+  (empate; 1989/90 com 14 clubes e o Al-Shabab de Dubai, campeão, em 1º). O desempate do título continua fora da tabela.
+- **KSA1-005, IRN1-002, UAE1-006** (datas do ogol): páginas do transfermarkt (gesamtspielplan, do cache da revisão) em
+  `data/cache/tm-<slug>/`, extraídas para `data/coleta/<slug>/transfermarkt/<ano>.json` por
+  `coleta/comum-asia/transfermarkt.py`. Nos jogos do ogol vale a data do transfermarkt quando o par aparece uma vez e a
+  data fica a até 3 dias (Irã: 446 datas, inclusive as de 2006/07, com o ano errado no ogol; Emirados: 39, as 28 de 2023/24 do UAE1-006).
+  Sem o transfermarkt, no Irã valeria a da RSSSF quando difere de 1 dia (nenhum caso hoje). Arábia: as 4 datas do KSA1-005 e data vazia nos
+  jogos duplicados sem 2ª fonte (2001/02 Al-Nassr, 2004/05 Al-Ansar e Ohod).
+
+Reimportados e comparados com os pacotes de antes (mesmos jogos, placares e clubes; só datas, autores e, na `uae-1`, as 3
+tabelas): `ksa-1`, `uae-1`, `irn-1` e `kor-1`. Teste de carga OK nas quatro. Varreduras (`revisao/tela/varredura.py` e
+`datas_repetidas.py` nos bancos de teste): clube com 2 jogos no mesmo dia caiu de 32 para 2 na Arábia e de 9 para 7 no
+Irã; os que sobram já existiam e ficam para os blocos de cada liga (Arábia 1997/98, Irã 2004/05 e 2018/19).
+
+**Ao agente 1:** recarregar `ksa-1`, `uae-1`, `irn-1` e `kor-1`. O aviso "1989/90 é esperado" do `avisos-do-painel.md`
+pode sair (UAE1-003).

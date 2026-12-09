@@ -1,0 +1,1058 @@
+[
+{
+"data": "2017-09-15",
+"m": "Emirates Club",
+"v": "Al-Dhafra FC",
+"rodada": 1,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2017-09-15",
+"m": "Al-Jazira Club",
+"v": "Ajman Club",
+"rodada": 1,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-09-15",
+"m": "Sharjah FC",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 1,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-09-16",
+"m": "Shabab Al-Ahli Club",
+"v": "Hatta Club",
+"rodada": 1,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2017-09-16",
+"m": "Al-Wahda FC",
+"v": "Dibba Al-Fujairah Club",
+"rodada": 1,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2017-09-16",
+"m": "Al-Ain FC",
+"v": "Al-Wasl SC",
+"rodada": 1,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-09-21",
+"m": "Al-Dhafra FC",
+"v": "Sharjah FC",
+"rodada": 2,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-09-21",
+"m": "Al-Wasl SC",
+"v": "Emirates Club",
+"rodada": 2,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2017-09-22",
+"m": "Dibba Al-Fujairah Club",
+"v": "Al-Jazira Club",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-09-22",
+"m": "Al-Nasr SC (UAE)",
+"v": "Al-Wahda FC",
+"rodada": 2,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-09-23",
+"m": "Hatta Club",
+"v": "Al-Ain FC",
+"rodada": 2,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2017-09-23",
+"m": "Ajman Club",
+"v": "Shabab Al-Ahli Club",
+"rodada": 2,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2017-09-29",
+"m": "Emirates Club",
+"v": "Hatta Club",
+"rodada": 3,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2017-09-29",
+"m": "Al-Wahda FC",
+"v": "Al-Dhafra FC",
+"rodada": 3,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2017-09-29",
+"m": "Al-Ain FC",
+"v": "Shabab Al-Ahli Club",
+"rodada": 3,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-09-30",
+"m": "Dibba Al-Fujairah Club",
+"v": "Ajman Club",
+"rodada": 3,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-09-30",
+"m": "Sharjah FC",
+"v": "Al-Wasl SC",
+"rodada": 3,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-09-30",
+"m": "Al-Jazira Club",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 3,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2017-10-13",
+"m": "Hatta Club",
+"v": "Sharjah FC",
+"rodada": 4,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2017-10-13",
+"m": "Al-Dhafra FC",
+"v": "Al-Jazira Club",
+"rodada": 4,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-10-13",
+"m": "Al-Wasl SC",
+"v": "Al-Wahda FC",
+"rodada": 4,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-10-14",
+"m": "Ajman Club",
+"v": "Al-Ain FC",
+"rodada": 4,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2017-10-14",
+"m": "Al-Nasr SC (UAE)",
+"v": "Dibba Al-Fujairah Club",
+"rodada": 4,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2017-10-14",
+"m": "Shabab Al-Ahli Club",
+"v": "Emirates Club",
+"rodada": 4,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2017-10-19",
+"m": "Dibba Al-Fujairah Club",
+"v": "Al-Dhafra FC",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-10-19",
+"m": "Al-Wahda FC",
+"v": "Hatta Club",
+"rodada": 5,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2017-10-20",
+"m": "Al-Nasr SC (UAE)",
+"v": "Ajman Club",
+"rodada": 5,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-10-20",
+"m": "Al-Jazira Club",
+"v": "Al-Wasl SC",
+"rodada": 5,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-10-21",
+"m": "Emirates Club",
+"v": "Al-Ain FC",
+"rodada": 5,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2017-10-21",
+"m": "Sharjah FC",
+"v": "Shabab Al-Ahli Club",
+"rodada": 5,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-10-26",
+"m": "Hatta Club",
+"v": "Al-Jazira Club",
+"rodada": 6,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2017-10-26",
+"m": "Al-Wasl SC",
+"v": "Dibba Al-Fujairah Club",
+"rodada": 6,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2017-10-27",
+"m": "Al-Dhafra FC",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 6,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-10-27",
+"m": "Shabab Al-Ahli Club",
+"v": "Al-Wahda FC",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-10-28",
+"m": "Ajman Club",
+"v": "Emirates Club",
+"rodada": 6,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2017-10-28",
+"m": "Al-Ain FC",
+"v": "Sharjah FC",
+"rodada": 6,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2017-11-02",
+"m": "Dibba Al-Fujairah Club",
+"v": "Hatta Club",
+"rodada": 7,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-11-02",
+"m": "Al-Nasr SC (UAE)",
+"v": "Al-Wasl SC",
+"rodada": 7,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2017-11-03",
+"m": "Sharjah FC",
+"v": "Emirates Club",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-11-03",
+"m": "Al-Jazira Club",
+"v": "Shabab Al-Ahli Club",
+"rodada": 7,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-11-04",
+"m": "Al-Dhafra FC",
+"v": "Ajman Club",
+"rodada": 7,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-11-04",
+"m": "Al-Wahda FC",
+"v": "Al-Ain FC",
+"rodada": 7,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-11-17",
+"m": "Hatta Club",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 8,
+"gm": 1,
+"gv": 5
+},
+{
+"data": "2017-11-17",
+"m": "Ajman Club",
+"v": "Sharjah FC",
+"rodada": 8,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-11-17",
+"m": "Al-Wasl SC",
+"v": "Al-Dhafra FC",
+"rodada": 8,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-11-18",
+"m": "Emirates Club",
+"v": "Al-Wahda FC",
+"rodada": 8,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2017-11-18",
+"m": "Shabab Al-Ahli Club",
+"v": "Dibba Al-Fujairah Club",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-11-18",
+"m": "Al-Ain FC",
+"v": "Al-Jazira Club",
+"rodada": 8,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-11-23",
+"m": "Dibba Al-Fujairah Club",
+"v": "Al-Ain FC",
+"rodada": 9,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-11-23",
+"m": "Al-Wasl SC",
+"v": "Ajman Club",
+"rodada": 9,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-11-23",
+"m": "Al-Wahda FC",
+"v": "Sharjah FC",
+"rodada": 9,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-11-24",
+"m": "Al-Jazira Club",
+"v": "Emirates Club",
+"rodada": 9,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2017-11-24",
+"m": "Al-Dhafra FC",
+"v": "Hatta Club",
+"rodada": 9,
+"gm": 2,
+"gv": 5
+},
+{
+"data": "2017-11-24",
+"m": "Al-Nasr SC (UAE)",
+"v": "Shabab Al-Ahli Club",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-11-30",
+"m": "Ajman Club",
+"v": "Al-Wahda FC",
+"rodada": 10,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-11-30",
+"m": "Hatta Club",
+"v": "Al-Wasl SC",
+"rodada": 10,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-11-30",
+"m": "Sharjah FC",
+"v": "Al-Jazira Club",
+"rodada": 10,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-12-01",
+"m": "Emirates Club",
+"v": "Dibba Al-Fujairah Club",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-12-01",
+"m": "Shabab Al-Ahli Club",
+"v": "Al-Dhafra FC",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-12-01",
+"m": "Al-Ain FC",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 10,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-12-07",
+"m": "Ajman Club",
+"v": "Hatta Club",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-12-07",
+"m": "Al-Nasr SC (UAE)",
+"v": "Emirates Club",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-12-08",
+"m": "Dibba Al-Fujairah Club",
+"v": "Sharjah FC",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-12-08",
+"m": "Al-Dhafra FC",
+"v": "Al-Ain FC",
+"rodada": 11,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-12-08",
+"m": "Al-Wasl SC",
+"v": "Shabab Al-Ahli Club",
+"rodada": 11,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2018-01-08",
+"m": "Al-Jazira Club",
+"v": "Al-Wahda FC",
+"rodada": 11,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2018-01-11",
+"m": "Hatta Club",
+"v": "Shabab Al-Ahli Club",
+"rodada": 12,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-01-11",
+"m": "Al-Dhafra FC",
+"v": "Emirates Club",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2018-01-11",
+"m": "Al-Nasr SC (UAE)",
+"v": "Sharjah FC",
+"rodada": 12,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2018-01-12",
+"m": "Dibba Al-Fujairah Club",
+"v": "Al-Wahda FC",
+"rodada": 12,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2018-01-12",
+"m": "Ajman Club",
+"v": "Al-Jazira Club",
+"rodada": 12,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-01-12",
+"m": "Al-Wasl SC",
+"v": "Al-Ain FC",
+"rodada": 12,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2018-01-21",
+"m": "Al-Ain FC",
+"v": "Hatta Club",
+"rodada": 13,
+"gm": 6,
+"gv": 2
+},
+{
+"data": "2018-01-21",
+"m": "Shabab Al-Ahli Club",
+"v": "Ajman Club",
+"rodada": 13,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2018-01-22",
+"m": "Sharjah FC",
+"v": "Al-Dhafra FC",
+"rodada": 13,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2018-01-22",
+"m": "Emirates Club",
+"v": "Al-Wasl SC",
+"rodada": 13,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2018-01-24",
+"m": "Al-Jazira Club",
+"v": "Dibba Al-Fujairah Club",
+"rodada": 13,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2018-01-24",
+"m": "Al-Wahda FC",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 13,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2018-01-26",
+"m": "Hatta Club",
+"v": "Emirates Club",
+"rodada": 14,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2018-01-26",
+"m": "Shabab Al-Ahli Club",
+"v": "Al-Ain FC",
+"rodada": 14,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-01-28",
+"m": "Al-Dhafra FC",
+"v": "Al-Wahda FC",
+"rodada": 14,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-01-28",
+"m": "Al-Wasl SC",
+"v": "Sharjah FC",
+"rodada": 14,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2018-01-29",
+"m": "Ajman Club",
+"v": "Dibba Al-Fujairah Club",
+"rodada": 14,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2018-01-29",
+"m": "Al-Nasr SC (UAE)",
+"v": "Al-Jazira Club",
+"rodada": 14,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2018-02-02",
+"m": "Emirates Club",
+"v": "Shabab Al-Ahli Club",
+"rodada": 15,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2018-02-02",
+"m": "Sharjah FC",
+"v": "Hatta Club",
+"rodada": 15,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2018-02-02",
+"m": "Al-Wahda FC",
+"v": "Al-Wasl SC",
+"rodada": 15,
+"gm": 4,
+"gv": 3
+},
+{
+"data": "2018-02-03",
+"m": "Dibba Al-Fujairah Club",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 15,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2018-02-03",
+"m": "Al-Ain FC",
+"v": "Ajman Club",
+"rodada": 15,
+"gm": 7,
+"gv": 0
+},
+{
+"data": "2018-02-03",
+"m": "Al-Jazira Club",
+"v": "Al-Dhafra FC",
+"rodada": 15,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2018-02-07",
+"m": "Hatta Club",
+"v": "Al-Wahda FC",
+"rodada": 16,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2018-02-07",
+"m": "Al-Wasl SC",
+"v": "Al-Jazira Club",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-02-08",
+"m": "Al-Dhafra FC",
+"v": "Dibba Al-Fujairah Club",
+"rodada": 16,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2018-02-08",
+"m": "Al-Ain FC",
+"v": "Emirates Club",
+"rodada": 16,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2018-02-09",
+"m": "Ajman Club",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 16,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2018-02-09",
+"m": "Shabab Al-Ahli Club",
+"v": "Sharjah FC",
+"rodada": 16,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2018-02-23",
+"m": "Al-Jazira Club",
+"v": "Hatta Club",
+"rodada": 17,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2018-02-23",
+"m": "Al-Nasr SC (UAE)",
+"v": "Al-Dhafra FC",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2018-02-23",
+"m": "Al-Wahda FC",
+"v": "Shabab Al-Ahli Club",
+"rodada": 17,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-02-24",
+"m": "Emirates Club",
+"v": "Ajman Club",
+"rodada": 17,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-02-24",
+"m": "Dibba Al-Fujairah Club",
+"v": "Al-Wasl SC",
+"rodada": 17,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2018-02-24",
+"m": "Sharjah FC",
+"v": "Al-Ain FC",
+"rodada": 17,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2018-02-28",
+"m": "Shabab Al-Ahli Club",
+"v": "Al-Jazira Club",
+"rodada": 18,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2018-02-28",
+"m": "Al-Wasl SC",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 18,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2018-03-01",
+"m": "Ajman Club",
+"v": "Al-Dhafra FC",
+"rodada": 18,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2018-03-01",
+"m": "Al-Ain FC",
+"v": "Al-Wahda FC",
+"rodada": 18,
+"gm": 6,
+"gv": 2
+},
+{
+"data": "2018-03-02",
+"m": "Hatta Club",
+"v": "Dibba Al-Fujairah Club",
+"rodada": 18,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2018-03-02",
+"m": "Emirates Club",
+"v": "Sharjah FC",
+"rodada": 18,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-03-16",
+"m": "Dibba Al-Fujairah Club",
+"v": "Shabab Al-Ahli Club",
+"rodada": 19,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2018-03-16",
+"m": "Al-Nasr SC (UAE)",
+"v": "Hatta Club",
+"rodada": 19,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2018-03-16",
+"m": "Al-Wahda FC",
+"v": "Emirates Club",
+"rodada": 19,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2018-03-17",
+"m": "Sharjah FC",
+"v": "Ajman Club",
+"rodada": 19,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2018-03-17",
+"m": "Al-Dhafra FC",
+"v": "Al-Wasl SC",
+"rodada": 19,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2018-03-17",
+"m": "Al-Jazira Club",
+"v": "Al-Ain FC",
+"rodada": 19,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2018-04-06",
+"m": "Hatta Club",
+"v": "Al-Dhafra FC",
+"rodada": 20,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2018-04-06",
+"m": "Al-Ain FC",
+"v": "Dibba Al-Fujairah Club",
+"rodada": 20,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2018-04-06",
+"m": "Shabab Al-Ahli Club",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 20,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-04-07",
+"m": "Emirates Club",
+"v": "Al-Jazira Club",
+"rodada": 20,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2018-04-07",
+"m": "Sharjah FC",
+"v": "Al-Wahda FC",
+"rodada": 20,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2018-04-07",
+"m": "Ajman Club",
+"v": "Al-Wasl SC",
+"rodada": 20,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2018-04-20",
+"m": "Al-Wasl SC",
+"v": "Hatta Club",
+"rodada": 21,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2018-04-20",
+"m": "Dibba Al-Fujairah Club",
+"v": "Emirates Club",
+"rodada": 21,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2018-04-20",
+"m": "Al-Dhafra FC",
+"v": "Shabab Al-Ahli Club",
+"rodada": 21,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2018-04-21",
+"m": "Al-Wahda FC",
+"v": "Ajman Club",
+"rodada": 21,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2018-04-21",
+"m": "Al-Nasr SC (UAE)",
+"v": "Al-Ain FC",
+"rodada": 21,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2018-04-21",
+"m": "Al-Jazira Club",
+"v": "Sharjah FC",
+"rodada": 21,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2018-04-28",
+"m": "Hatta Club",
+"v": "Ajman Club",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2018-04-28",
+"m": "Sharjah FC",
+"v": "Dibba Al-Fujairah Club",
+"rodada": 22,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2018-04-29",
+"m": "Emirates Club",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 22,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2018-04-29",
+"m": "Al-Ain FC",
+"v": "Al-Dhafra FC",
+"rodada": 22,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2018-04-29",
+"m": "Shabab Al-Ahli Club",
+"v": "Al-Wasl SC",
+"rodada": 22,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2018-04-29",
+"m": "Al-Wahda FC",
+"v": "Al-Jazira Club",
+"rodada": 22,
+"gm": 4,
+"gv": 1
+}
+]

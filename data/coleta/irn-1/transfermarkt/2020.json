@@ -1,0 +1,1922 @@
+[
+{
+"data": "2020-11-06",
+"m": "Zob Ahan Esfahan",
+"v": "Foolad FC",
+"rodada": 1,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2020-11-06",
+"m": "Saipa FC",
+"v": "Persepolis FC",
+"rodada": 1,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-11-06",
+"m": "Aluminium Arak FC",
+"v": "FC Nassaji Mazandaran",
+"rodada": 1,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2020-11-06",
+"m": "Tractor FC",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 1,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-11-07",
+"m": "Shahr Khodrou FC",
+"v": "Machine Sazi Tabriz",
+"rodada": 1,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2020-11-07",
+"m": "Gol Gohar Sirjan FC",
+"v": "Sepahan FC",
+"rodada": 1,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2020-11-07",
+"m": "Esteghlal FC",
+"v": "Mes Rafsanjan",
+"rodada": 1,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2020-11-17",
+"m": "Sanat Naft FC",
+"v": "Paykan FC",
+"rodada": 1,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2020-11-19",
+"m": "FC Nassaji Mazandaran",
+"v": "Tractor FC",
+"rodada": 2,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-11-19",
+"m": "Sepahan FC",
+"v": "Aluminium Arak FC",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-11-19",
+"m": "Naft Masjed Soleyman FC",
+"v": "Saipa FC",
+"rodada": 2,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-11-20",
+"m": "Mes Rafsanjan",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 2,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2020-11-20",
+"m": "Machine Sazi Tabriz",
+"v": "Zob Ahan Esfahan",
+"rodada": 2,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-11-20",
+"m": "Foolad FC",
+"v": "Esteghlal FC",
+"rodada": 2,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2020-11-21",
+"m": "Persepolis FC",
+"v": "Sanat Naft FC",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-11-22",
+"m": "Paykan FC",
+"v": "Shahr Khodrou FC",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-11-25",
+"m": "Gol Gohar Sirjan FC",
+"v": "Foolad FC",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-11-25",
+"m": "Esteghlal FC",
+"v": "Machine Sazi Tabriz",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-11-25",
+"m": "Saipa FC",
+"v": "FC Nassaji Mazandaran",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-11-25",
+"m": "Aluminium Arak FC",
+"v": "Mes Rafsanjan",
+"rodada": 3,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-11-26",
+"m": "Shahr Khodrou FC",
+"v": "Sanat Naft FC",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-11-26",
+"m": "Tractor FC",
+"v": "Sepahan FC",
+"rodada": 3,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2020-11-26",
+"m": "Zob Ahan Esfahan",
+"v": "Paykan FC",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-11-26",
+"m": "Naft Masjed Soleyman FC",
+"v": "Persepolis FC",
+"rodada": 3,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-11-30",
+"m": "Persepolis FC",
+"v": "Shahr Khodrou FC",
+"rodada": 4,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2020-11-30",
+"m": "Machine Sazi Tabriz",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 4,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2020-11-30",
+"m": "Foolad FC",
+"v": "Aluminium Arak FC",
+"rodada": 4,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-12-01",
+"m": "FC Nassaji Mazandaran",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 4,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-12-01",
+"m": "Paykan FC",
+"v": "Esteghlal FC",
+"rodada": 4,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-12-01",
+"m": "Sepahan FC",
+"v": "Saipa FC",
+"rodada": 4,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-12-01",
+"m": "Sanat Naft FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 4,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-12-02",
+"m": "Mes Rafsanjan",
+"v": "Tractor FC",
+"rodada": 4,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2020-12-06",
+"m": "Naft Masjed Soleyman FC",
+"v": "Sepahan FC",
+"rodada": 5,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2020-12-06",
+"m": "Zob Ahan Esfahan",
+"v": "Shahr Khodrou FC",
+"rodada": 5,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2020-12-07",
+"m": "Tractor FC",
+"v": "Foolad FC",
+"rodada": 5,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-12-07",
+"m": "Saipa FC",
+"v": "Mes Rafsanjan",
+"rodada": 5,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-12-07",
+"m": "Gol Gohar Sirjan FC",
+"v": "Paykan FC",
+"rodada": 5,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2020-12-07",
+"m": "Aluminium Arak FC",
+"v": "Machine Sazi Tabriz",
+"rodada": 5,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2020-12-07",
+"m": "Esteghlal FC",
+"v": "Sanat Naft FC",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-12-25",
+"m": "FC Nassaji Mazandaran",
+"v": "Persepolis FC",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-12-11",
+"m": "Sepahan FC",
+"v": "FC Nassaji Mazandaran",
+"rodada": 6,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2020-12-12",
+"m": "Paykan FC",
+"v": "Aluminium Arak FC",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-12-12",
+"m": "Mes Rafsanjan",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 6,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2020-12-12",
+"m": "Foolad FC",
+"v": "Saipa FC",
+"rodada": 6,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2020-12-12",
+"m": "Sanat Naft FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 6,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2020-12-13",
+"m": "Machine Sazi Tabriz",
+"v": "Tractor FC",
+"rodada": 6,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2020-12-13",
+"m": "Shahr Khodrou FC",
+"v": "Esteghlal FC",
+"rodada": 6,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2020-12-31",
+"m": "Persepolis FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-12-17",
+"m": "FC Nassaji Mazandaran",
+"v": "Mes Rafsanjan",
+"rodada": 7,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2020-12-17",
+"m": "Aluminium Arak FC",
+"v": "Sanat Naft FC",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-12-18",
+"m": "Zob Ahan Esfahan",
+"v": "Esteghlal FC",
+"rodada": 7,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-12-18",
+"m": "Gol Gohar Sirjan FC",
+"v": "Shahr Khodrou FC",
+"rodada": 7,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2020-12-18",
+"m": "Saipa FC",
+"v": "Machine Sazi Tabriz",
+"rodada": 7,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-12-18",
+"m": "Tractor FC",
+"v": "Paykan FC",
+"rodada": 7,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2020-12-18",
+"m": "Naft Masjed Soleyman FC",
+"v": "Foolad FC",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-01-05",
+"m": "Persepolis FC",
+"v": "Sepahan FC",
+"rodada": 7,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-12-22",
+"m": "Mes Rafsanjan",
+"v": "Sepahan FC",
+"rodada": 8,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2020-12-23",
+"m": "Paykan FC",
+"v": "Saipa FC",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-12-23",
+"m": "Shahr Khodrou FC",
+"v": "Aluminium Arak FC",
+"rodada": 8,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2020-12-24",
+"m": "Zob Ahan Esfahan",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-12-24",
+"m": "Sanat Naft FC",
+"v": "Tractor FC",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2020-12-25",
+"m": "Machine Sazi Tabriz",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 8,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2020-12-30",
+"m": "Foolad FC",
+"v": "FC Nassaji Mazandaran",
+"rodada": 8,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-01-11",
+"m": "Esteghlal FC",
+"v": "Persepolis FC",
+"rodada": 8,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2020-12-29",
+"m": "Saipa FC",
+"v": "Sanat Naft FC",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-12-30",
+"m": "Naft Masjed Soleyman FC",
+"v": "Paykan FC",
+"rodada": 9,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2020-12-30",
+"m": "Gol Gohar Sirjan FC",
+"v": "Esteghlal FC",
+"rodada": 9,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2020-12-30",
+"m": "Tractor FC",
+"v": "Shahr Khodrou FC",
+"rodada": 9,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-01-10",
+"m": "Sepahan FC",
+"v": "Foolad FC",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-01-10",
+"m": "Aluminium Arak FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 9,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2021-01-15",
+"m": "FC Nassaji Mazandaran",
+"v": "Machine Sazi Tabriz",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-02-09",
+"m": "Persepolis FC",
+"v": "Mes Rafsanjan",
+"rodada": 9,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-12-29",
+"m": "Machine Sazi Tabriz",
+"v": "Sepahan FC",
+"rodada": 10,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2021-01-04",
+"m": "Shahr Khodrou FC",
+"v": "Saipa FC",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-01-04",
+"m": "Sanat Naft FC",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 10,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2021-01-04",
+"m": "Esteghlal FC",
+"v": "Aluminium Arak FC",
+"rodada": 10,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2021-01-04",
+"m": "Foolad FC",
+"v": "Mes Rafsanjan",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-01-05",
+"m": "Paykan FC",
+"v": "FC Nassaji Mazandaran",
+"rodada": 10,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2021-01-05",
+"m": "Zob Ahan Esfahan",
+"v": "Tractor FC",
+"rodada": 10,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2021-02-19",
+"m": "Gol Gohar Sirjan FC",
+"v": "Persepolis FC",
+"rodada": 10,
+"gm": 0,
+"gv": 5
+},
+{
+"data": "2021-01-10",
+"m": "Mes Rafsanjan",
+"v": "Machine Sazi Tabriz",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-01-10",
+"m": "FC Nassaji Mazandaran",
+"v": "Sanat Naft FC",
+"rodada": 11,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-01-12",
+"m": "Naft Masjed Soleyman FC",
+"v": "Shahr Khodrou FC",
+"rodada": 11,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2021-01-15",
+"m": "Sepahan FC",
+"v": "Paykan FC",
+"rodada": 11,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2021-01-15",
+"m": "Aluminium Arak FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 11,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-01-15",
+"m": "Saipa FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 11,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2021-01-18",
+"m": "Tractor FC",
+"v": "Esteghlal FC",
+"rodada": 11,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2021-01-18",
+"m": "Persepolis FC",
+"v": "Foolad FC",
+"rodada": 11,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2021-01-20",
+"m": "Paykan FC",
+"v": "Mes Rafsanjan",
+"rodada": 12,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2021-01-20",
+"m": "Shahr Khodrou FC",
+"v": "FC Nassaji Mazandaran",
+"rodada": 12,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-01-20",
+"m": "Zob Ahan Esfahan",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 12,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-01-23",
+"m": "Gol Gohar Sirjan FC",
+"v": "Tractor FC",
+"rodada": 12,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2021-01-23",
+"m": "Esteghlal FC",
+"v": "Saipa FC",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-01-25",
+"m": "Machine Sazi Tabriz",
+"v": "Foolad FC",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-01-25",
+"m": "Aluminium Arak FC",
+"v": "Persepolis FC",
+"rodada": 12,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2021-01-25",
+"m": "Sanat Naft FC",
+"v": "Sepahan FC",
+"rodada": 12,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2021-01-29",
+"m": "FC Nassaji Mazandaran",
+"v": "Zob Ahan Esfahan",
+"rodada": 13,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2021-01-29",
+"m": "Naft Masjed Soleyman FC",
+"v": "Esteghlal FC",
+"rodada": 13,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-01-29",
+"m": "Saipa FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 13,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-01-30",
+"m": "Tractor FC",
+"v": "Aluminium Arak FC",
+"rodada": 13,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-01-30",
+"m": "Mes Rafsanjan",
+"v": "Sanat Naft FC",
+"rodada": 13,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-01-30",
+"m": "Persepolis FC",
+"v": "Machine Sazi Tabriz",
+"rodada": 13,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2021-01-30",
+"m": "Sepahan FC",
+"v": "Shahr Khodrou FC",
+"rodada": 13,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2021-01-30",
+"m": "Foolad FC",
+"v": "Paykan FC",
+"rodada": 13,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-02-04",
+"m": "Tractor FC",
+"v": "Persepolis FC",
+"rodada": 14,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-02-04",
+"m": "Shahr Khodrou FC",
+"v": "Mes Rafsanjan",
+"rodada": 14,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-02-05",
+"m": "Paykan FC",
+"v": "Machine Sazi Tabriz",
+"rodada": 14,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2021-02-05",
+"m": "Aluminium Arak FC",
+"v": "Saipa FC",
+"rodada": 14,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-02-05",
+"m": "Zob Ahan Esfahan",
+"v": "Sepahan FC",
+"rodada": 14,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2021-02-05",
+"m": "Gol Gohar Sirjan FC",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 14,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-02-05",
+"m": "Sanat Naft FC",
+"v": "Foolad FC",
+"rodada": 14,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-02-05",
+"m": "Esteghlal FC",
+"v": "FC Nassaji Mazandaran",
+"rodada": 14,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-02-13",
+"m": "Machine Sazi Tabriz",
+"v": "Sanat Naft FC",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-02-13",
+"m": "Naft Masjed Soleyman FC",
+"v": "Aluminium Arak FC",
+"rodada": 15,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2021-02-13",
+"m": "FC Nassaji Mazandaran",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 15,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2021-02-13",
+"m": "Foolad FC",
+"v": "Shahr Khodrou FC",
+"rodada": 15,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2021-02-13",
+"m": "Sepahan FC",
+"v": "Esteghlal FC",
+"rodada": 15,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2021-02-14",
+"m": "Mes Rafsanjan",
+"v": "Zob Ahan Esfahan",
+"rodada": 15,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2021-02-14",
+"m": "Saipa FC",
+"v": "Tractor FC",
+"rodada": 15,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2021-02-14",
+"m": "Persepolis FC",
+"v": "Paykan FC",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-03-01",
+"m": "Naft Masjed Soleyman FC",
+"v": "Tractor FC",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-03-01",
+"m": "Mes Rafsanjan",
+"v": "Esteghlal FC",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-03-01",
+"m": "Machine Sazi Tabriz",
+"v": "Shahr Khodrou FC",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-03-01",
+"m": "FC Nassaji Mazandaran",
+"v": "Aluminium Arak FC",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-03-01",
+"m": "Paykan FC",
+"v": "Sanat Naft FC",
+"rodada": 16,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2021-03-01",
+"m": "Sepahan FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 16,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-03-01",
+"m": "Persepolis FC",
+"v": "Saipa FC",
+"rodada": 16,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-03-01",
+"m": "Foolad FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 16,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-03-06",
+"m": "Gol Gohar Sirjan FC",
+"v": "Mes Rafsanjan",
+"rodada": 17,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-03-06",
+"m": "Saipa FC",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 17,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-03-06",
+"m": "Shahr Khodrou FC",
+"v": "Paykan FC",
+"rodada": 17,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2021-03-06",
+"m": "Sanat Naft FC",
+"v": "Persepolis FC",
+"rodada": 17,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-03-06",
+"m": "Tractor FC",
+"v": "FC Nassaji Mazandaran",
+"rodada": 17,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2021-03-06",
+"m": "Aluminium Arak FC",
+"v": "Sepahan FC",
+"rodada": 17,
+"gm": 1,
+"gv": 6
+},
+{
+"data": "2021-03-06",
+"m": "Zob Ahan Esfahan",
+"v": "Machine Sazi Tabriz",
+"rodada": 17,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2021-03-06",
+"m": "Esteghlal FC",
+"v": "Foolad FC",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-03-17",
+"m": "Machine Sazi Tabriz",
+"v": "Esteghlal FC",
+"rodada": 18,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2021-03-17",
+"m": "Paykan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 18,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-03-17",
+"m": "FC Nassaji Mazandaran",
+"v": "Saipa FC",
+"rodada": 18,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-03-18",
+"m": "Mes Rafsanjan",
+"v": "Aluminium Arak FC",
+"rodada": 18,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-03-18",
+"m": "Persepolis FC",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 18,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2021-03-18",
+"m": "Sepahan FC",
+"v": "Tractor FC",
+"rodada": 18,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2021-03-18",
+"m": "Sanat Naft FC",
+"v": "Shahr Khodrou FC",
+"rodada": 18,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-05-08",
+"m": "Foolad FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 18,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-04-01",
+"m": "Aluminium Arak FC",
+"v": "Foolad FC",
+"rodada": 19,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-04-03",
+"m": "Shahr Khodrou FC",
+"v": "Persepolis FC",
+"rodada": 19,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-04-03",
+"m": "Tractor FC",
+"v": "Mes Rafsanjan",
+"rodada": 19,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-04-03",
+"m": "Naft Masjed Soleyman FC",
+"v": "FC Nassaji Mazandaran",
+"rodada": 19,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2021-04-03",
+"m": "Zob Ahan Esfahan",
+"v": "Sanat Naft FC",
+"rodada": 19,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-04-03",
+"m": "Esteghlal FC",
+"v": "Paykan FC",
+"rodada": 19,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-04-05",
+"m": "Saipa FC",
+"v": "Sepahan FC",
+"rodada": 19,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-04-05",
+"m": "Gol Gohar Sirjan FC",
+"v": "Machine Sazi Tabriz",
+"rodada": 19,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2021-04-08",
+"m": "Persepolis FC",
+"v": "FC Nassaji Mazandaran",
+"rodada": 20,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2021-04-11",
+"m": "Mes Rafsanjan",
+"v": "Saipa FC",
+"rodada": 20,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-04-11",
+"m": "Machine Sazi Tabriz",
+"v": "Aluminium Arak FC",
+"rodada": 20,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-04-12",
+"m": "Paykan FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 20,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2021-04-12",
+"m": "Sepahan FC",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 20,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-04-15",
+"m": "Shahr Khodrou FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 20,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-05-24",
+"m": "Foolad FC",
+"v": "Tractor FC",
+"rodada": 20,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-05-24",
+"m": "Sanat Naft FC",
+"v": "Esteghlal FC",
+"rodada": 20,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-04-22",
+"m": "FC Nassaji Mazandaran",
+"v": "Sepahan FC",
+"rodada": 21,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-04-22",
+"m": "Aluminium Arak FC",
+"v": "Paykan FC",
+"rodada": 21,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-04-22",
+"m": "Naft Masjed Soleyman FC",
+"v": "Mes Rafsanjan",
+"rodada": 21,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-04-23",
+"m": "Gol Gohar Sirjan FC",
+"v": "Sanat Naft FC",
+"rodada": 21,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-05-24",
+"m": "Zob Ahan Esfahan",
+"v": "Persepolis FC",
+"rodada": 21,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2021-05-29",
+"m": "Tractor FC",
+"v": "Machine Sazi Tabriz",
+"rodada": 21,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2021-05-29",
+"m": "Saipa FC",
+"v": "Foolad FC",
+"rodada": 21,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2021-06-21",
+"m": "Esteghlal FC",
+"v": "Shahr Khodrou FC",
+"rodada": 21,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2021-05-08",
+"m": "Mes Rafsanjan",
+"v": "FC Nassaji Mazandaran",
+"rodada": 22,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-05-08",
+"m": "Sanat Naft FC",
+"v": "Aluminium Arak FC",
+"rodada": 22,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-05-08",
+"m": "Machine Sazi Tabriz",
+"v": "Saipa FC",
+"rodada": 22,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2021-05-09",
+"m": "Sepahan FC",
+"v": "Persepolis FC",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-05-09",
+"m": "Paykan FC",
+"v": "Tractor FC",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-05-09",
+"m": "Esteghlal FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 22,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2021-05-20",
+"m": "Shahr Khodrou FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-06-22",
+"m": "Foolad FC",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 22,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2021-05-14",
+"m": "Gol Gohar Sirjan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 23,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-05-14",
+"m": "Aluminium Arak FC",
+"v": "Shahr Khodrou FC",
+"rodada": 23,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-05-14",
+"m": "FC Nassaji Mazandaran",
+"v": "Foolad FC",
+"rodada": 23,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-05-14",
+"m": "Tractor FC",
+"v": "Sanat Naft FC",
+"rodada": 23,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-05-14",
+"m": "Persepolis FC",
+"v": "Esteghlal FC",
+"rodada": 23,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-05-16",
+"m": "Sepahan FC",
+"v": "Mes Rafsanjan",
+"rodada": 23,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2021-05-16",
+"m": "Saipa FC",
+"v": "Paykan FC",
+"rodada": 23,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2021-05-16",
+"m": "Naft Masjed Soleyman FC",
+"v": "Machine Sazi Tabriz",
+"rodada": 23,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-06-25",
+"m": "Machine Sazi Tabriz",
+"v": "FC Nassaji Mazandaran",
+"rodada": 24,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2021-06-25",
+"m": "Mes Rafsanjan",
+"v": "Persepolis FC",
+"rodada": 24,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-06-25",
+"m": "Zob Ahan Esfahan",
+"v": "Aluminium Arak FC",
+"rodada": 24,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-06-25",
+"m": "Sanat Naft FC",
+"v": "Saipa FC",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-06-25",
+"m": "Esteghlal FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 24,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2021-06-26",
+"m": "Shahr Khodrou FC",
+"v": "Tractor FC",
+"rodada": 24,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2021-06-27",
+"m": "Paykan FC",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 24,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-06-27",
+"m": "Foolad FC",
+"v": "Sepahan FC",
+"rodada": 24,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-06-30",
+"m": "Tractor FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 25,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-06-30",
+"m": "Saipa FC",
+"v": "Shahr Khodrou FC",
+"rodada": 25,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2021-06-30",
+"m": "Persepolis FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 25,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2021-07-01",
+"m": "FC Nassaji Mazandaran",
+"v": "Paykan FC",
+"rodada": 25,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-07-01",
+"m": "Aluminium Arak FC",
+"v": "Esteghlal FC",
+"rodada": 25,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-07-01",
+"m": "Mes Rafsanjan",
+"v": "Foolad FC",
+"rodada": 25,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2021-07-01",
+"m": "Naft Masjed Soleyman FC",
+"v": "Sanat Naft FC",
+"rodada": 25,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2021-07-01",
+"m": "Sepahan FC",
+"v": "Machine Sazi Tabriz",
+"rodada": 25,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-07-05",
+"m": "Zob Ahan Esfahan",
+"v": "Saipa FC",
+"rodada": 26,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-07-06",
+"m": "Machine Sazi Tabriz",
+"v": "Mes Rafsanjan",
+"rodada": 26,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2021-07-06",
+"m": "Gol Gohar Sirjan FC",
+"v": "Aluminium Arak FC",
+"rodada": 26,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2021-07-06",
+"m": "Esteghlal FC",
+"v": "Tractor FC",
+"rodada": 26,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2021-07-06",
+"m": "Paykan FC",
+"v": "Sepahan FC",
+"rodada": 26,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-07-06",
+"m": "Shahr Khodrou FC",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 26,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-07-06",
+"m": "Sanat Naft FC",
+"v": "FC Nassaji Mazandaran",
+"rodada": 26,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-07-06",
+"m": "Foolad FC",
+"v": "Persepolis FC",
+"rodada": 26,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-07-10",
+"m": "Saipa FC",
+"v": "Esteghlal FC",
+"rodada": 27,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2021-07-10",
+"m": "Tractor FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 27,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-07-10",
+"m": "Sepahan FC",
+"v": "Sanat Naft FC",
+"rodada": 27,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2021-07-10",
+"m": "Persepolis FC",
+"v": "Aluminium Arak FC",
+"rodada": 27,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2021-07-10",
+"m": "Foolad FC",
+"v": "Machine Sazi Tabriz",
+"rodada": 27,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-07-13",
+"m": "Mes Rafsanjan",
+"v": "Paykan FC",
+"rodada": 27,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-07-13",
+"m": "FC Nassaji Mazandaran",
+"v": "Shahr Khodrou FC",
+"rodada": 27,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-07-13",
+"m": "Naft Masjed Soleyman FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 27,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2021-07-20",
+"m": "Gol Gohar Sirjan FC",
+"v": "Saipa FC",
+"rodada": 28,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-07-20",
+"m": "Esteghlal FC",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 28,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-07-20",
+"m": "Zob Ahan Esfahan",
+"v": "FC Nassaji Mazandaran",
+"rodada": 28,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2021-07-20",
+"m": "Aluminium Arak FC",
+"v": "Tractor FC",
+"rodada": 28,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2021-07-20",
+"m": "Sanat Naft FC",
+"v": "Mes Rafsanjan",
+"rodada": 28,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-07-20",
+"m": "Machine Sazi Tabriz",
+"v": "Persepolis FC",
+"rodada": 28,
+"gm": 0,
+"gv": 5
+},
+{
+"data": "2021-07-20",
+"m": "Shahr Khodrou FC",
+"v": "Sepahan FC",
+"rodada": 28,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-07-20",
+"m": "Paykan FC",
+"v": "Foolad FC",
+"rodada": 28,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-07-25",
+"m": "Persepolis FC",
+"v": "Tractor FC",
+"rodada": 29,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2021-07-25",
+"m": "Mes Rafsanjan",
+"v": "Shahr Khodrou FC",
+"rodada": 29,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2021-07-25",
+"m": "Naft Masjed Soleyman FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 29,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2021-07-25",
+"m": "Sepahan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 29,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2021-07-25",
+"m": "Saipa FC",
+"v": "Aluminium Arak FC",
+"rodada": 29,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-07-25",
+"m": "Machine Sazi Tabriz",
+"v": "Paykan FC",
+"rodada": 29,
+"gm": 0,
+"gv": 5
+},
+{
+"data": "2021-07-25",
+"m": "Foolad FC",
+"v": "Sanat Naft FC",
+"rodada": 29,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2021-07-25",
+"m": "FC Nassaji Mazandaran",
+"v": "Esteghlal FC",
+"rodada": 29,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2021-07-30",
+"m": "Aluminium Arak FC",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 30,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-07-30",
+"m": "Sanat Naft FC",
+"v": "Machine Sazi Tabriz",
+"rodada": 30,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2021-07-30",
+"m": "Gol Gohar Sirjan FC",
+"v": "FC Nassaji Mazandaran",
+"rodada": 30,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2021-07-30",
+"m": "Shahr Khodrou FC",
+"v": "Foolad FC",
+"rodada": 30,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-07-30",
+"m": "Esteghlal FC",
+"v": "Sepahan FC",
+"rodada": 30,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2021-07-30",
+"m": "Tractor FC",
+"v": "Saipa FC",
+"rodada": 30,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2021-07-30",
+"m": "Zob Ahan Esfahan",
+"v": "Mes Rafsanjan",
+"rodada": 30,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-07-30",
+"m": "Paykan FC",
+"v": "Persepolis FC",
+"rodada": 30,
+"gm": 0,
+"gv": 2
+}
+]

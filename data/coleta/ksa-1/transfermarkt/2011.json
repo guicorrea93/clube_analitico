@@ -1,0 +1,1458 @@
+[
+{
+"data": "2011-09-09",
+"m": "Al-Ittihad Club",
+"v": "Al-Taawoun FC",
+"rodada": 1,
+"gm": 5,
+"gv": 3
+},
+{
+"data": "2011-09-09",
+"m": "Al-Qadisiyah",
+"v": "Al-Ettifaq FC",
+"rodada": 1,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2011-09-09",
+"m": "Al-Fateh SC",
+"v": "Najran SC",
+"rodada": 1,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2011-09-10",
+"m": "Al-Nassr FC",
+"v": "Al-Raed SFC",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2011-09-10",
+"m": "Al-Ansar FC",
+"v": "Al-Ahli SFC",
+"rodada": 1,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2011-09-10",
+"m": "Hajer Club",
+"v": "Al-Hilal SFC",
+"rodada": 1,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2011-09-10",
+"m": "Al-Faisaly FC",
+"v": "Al-Shabab FC",
+"rodada": 1,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2011-09-15",
+"m": "Al-Hilal SFC",
+"v": "Al-Shabab FC",
+"rodada": 2,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2011-09-15",
+"m": "Al-Taawoun FC",
+"v": "Hajer Club",
+"rodada": 2,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2011-09-15",
+"m": "Najran SC",
+"v": "Al-Ettifaq FC",
+"rodada": 2,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2011-09-16",
+"m": "Al-Ahli SFC",
+"v": "Al-Nassr FC",
+"rodada": 2,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2011-09-16",
+"m": "Al-Raed SFC",
+"v": "Al-Faisaly FC",
+"rodada": 2,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2011-09-16",
+"m": "Al-Ansar FC",
+"v": "Al-Qadisiyah",
+"rodada": 2,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2011-11-22",
+"m": "Al-Ittihad Club",
+"v": "Al-Fateh SC",
+"rodada": 2,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2011-09-20",
+"m": "Al-Ettifaq FC",
+"v": "Al-Ittihad Club",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2011-09-22",
+"m": "Al-Shabab FC",
+"v": "Al-Qadisiyah",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2011-09-22",
+"m": "Al-Faisaly FC",
+"v": "Al-Nassr FC",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2011-09-22",
+"m": "Al-Fateh SC",
+"v": "Al-Raed SFC",
+"rodada": 3,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2011-09-23",
+"m": "Al-Ahli SFC",
+"v": "Najran SC",
+"rodada": 3,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2011-09-23",
+"m": "Al-Taawoun FC",
+"v": "Al-Hilal SFC",
+"rodada": 3,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2011-09-23",
+"m": "Hajer Club",
+"v": "Al-Ansar FC",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2011-09-29",
+"m": "Al-Hilal SFC",
+"v": "Al-Ahli SFC",
+"rodada": 4,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2011-09-29",
+"m": "Al-Ettifaq FC",
+"v": "Hajer Club",
+"rodada": 4,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2011-09-29",
+"m": "Al-Raed SFC",
+"v": "Al-Shabab FC",
+"rodada": 4,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2011-09-30",
+"m": "Al-Nassr FC",
+"v": "Al-Fateh SC",
+"rodada": 4,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2011-09-30",
+"m": "Najran SC",
+"v": "Al-Faisaly FC",
+"rodada": 4,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2011-09-30",
+"m": "Al-Qadisiyah",
+"v": "Al-Taawoun FC",
+"rodada": 4,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2011-10-02",
+"m": "Al-Ittihad Club",
+"v": "Al-Ansar FC",
+"rodada": 4,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2011-10-14",
+"m": "Al-Ansar FC",
+"v": "Al-Ettifaq FC",
+"rodada": 5,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2011-10-14",
+"m": "Al-Raed SFC",
+"v": "Najran SC",
+"rodada": 5,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2011-10-14",
+"m": "Al-Fateh SC",
+"v": "Al-Qadisiyah",
+"rodada": 5,
+"gm": 1,
+"gv": 6
+},
+{
+"data": "2011-10-14",
+"m": "Al-Shabab FC",
+"v": "Al-Ittihad Club",
+"rodada": 5,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2011-10-15",
+"m": "Al-Ahli SFC",
+"v": "Al-Taawoun FC",
+"rodada": 5,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2011-10-15",
+"m": "Al-Faisaly FC",
+"v": "Al-Hilal SFC",
+"rodada": 5,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2011-10-15",
+"m": "Hajer Club",
+"v": "Al-Nassr FC",
+"rodada": 5,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2011-10-20",
+"m": "Najran SC",
+"v": "Al-Shabab FC",
+"rodada": 6,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2011-10-20",
+"m": "Hajer Club",
+"v": "Al-Faisaly FC",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2011-10-20",
+"m": "Al-Qadisiyah",
+"v": "Al-Hilal SFC",
+"rodada": 6,
+"gm": 4,
+"gv": 5
+},
+{
+"data": "2011-10-21",
+"m": "Al-Nassr FC",
+"v": "Al-Ettifaq FC",
+"rodada": 6,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2011-10-21",
+"m": "Al-Taawoun FC",
+"v": "Al-Ansar FC",
+"rodada": 6,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2011-10-21",
+"m": "Al-Fateh SC",
+"v": "Al-Ahli SFC",
+"rodada": 6,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2012-01-08",
+"m": "Al-Ittihad Club",
+"v": "Al-Raed SFC",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2011-10-28",
+"m": "Al-Shabab FC",
+"v": "Al-Taawoun FC",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2011-10-28",
+"m": "Al-Ettifaq FC",
+"v": "Al-Fateh SC",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2011-10-28",
+"m": "Al-Raed SFC",
+"v": "Hajer Club",
+"rodada": 7,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2011-12-25",
+"m": "Al-Ansar FC",
+"v": "Al-Nassr FC",
+"rodada": 7,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2011-12-25",
+"m": "Najran SC",
+"v": "Al-Qadisiyah",
+"rodada": 7,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2011-12-25",
+"m": "Al-Faisaly FC",
+"v": "Al-Ahli SFC",
+"rodada": 7,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2011-12-26",
+"m": "Al-Hilal SFC",
+"v": "Al-Ittihad Club",
+"rodada": 7,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2011-11-01",
+"m": "Al-Hilal SFC",
+"v": "Al-Raed SFC",
+"rodada": 8,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2011-11-01",
+"m": "Al-Ahli SFC",
+"v": "Al-Ettifaq FC",
+"rodada": 8,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2011-11-01",
+"m": "Hajer Club",
+"v": "Al-Fateh SC",
+"rodada": 8,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2011-11-02",
+"m": "Al-Shabab FC",
+"v": "Al-Nassr FC",
+"rodada": 8,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2011-11-02",
+"m": "Al-Taawoun FC",
+"v": "Najran SC",
+"rodada": 8,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2011-11-02",
+"m": "Al-Faisaly FC",
+"v": "Al-Ansar FC",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2011-11-02",
+"m": "Al-Qadisiyah",
+"v": "Al-Ittihad Club",
+"rodada": 8,
+"gm": 0,
+"gv": 8
+},
+{
+"data": "2011-11-18",
+"m": "Al-Ettifaq FC",
+"v": "Al-Taawoun FC",
+"rodada": 9,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2011-11-18",
+"m": "Al-Raed SFC",
+"v": "Al-Qadisiyah",
+"rodada": 9,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2011-11-18",
+"m": "Al-Ittihad Club",
+"v": "Al-Faisaly FC",
+"rodada": 9,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2011-11-18",
+"m": "Al-Fateh SC",
+"v": "Al-Shabab FC",
+"rodada": 9,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2011-11-19",
+"m": "Al-Nassr FC",
+"v": "Najran SC",
+"rodada": 9,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2011-11-19",
+"m": "Al-Ansar FC",
+"v": "Al-Hilal SFC",
+"rodada": 9,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2011-11-19",
+"m": "Hajer Club",
+"v": "Al-Ahli SFC",
+"rodada": 9,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2011-11-24",
+"m": "Al-Nassr FC",
+"v": "Al-Hilal SFC",
+"rodada": 10,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2011-11-24",
+"m": "Al-Ettifaq FC",
+"v": "Al-Raed SFC",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2011-11-25",
+"m": "Al-Shabab FC",
+"v": "Hajer Club",
+"rodada": 10,
+"gm": 6,
+"gv": 1
+},
+{
+"data": "2011-11-25",
+"m": "Al-Ahli SFC",
+"v": "Al-Qadisiyah",
+"rodada": 10,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2011-11-25",
+"m": "Al-Faisaly FC",
+"v": "Al-Taawoun FC",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2011-11-26",
+"m": "Najran SC",
+"v": "Al-Ittihad Club",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2011-11-26",
+"m": "Al-Fateh SC",
+"v": "Al-Ansar FC",
+"rodada": 10,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2011-11-30",
+"m": "Al-Shabab FC",
+"v": "Al-Ettifaq FC",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2011-11-30",
+"m": "Al-Qadisiyah",
+"v": "Al-Faisaly FC",
+"rodada": 11,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2011-12-01",
+"m": "Al-Taawoun FC",
+"v": "Al-Nassr FC",
+"rodada": 11,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2011-12-01",
+"m": "Al-Ittihad Club",
+"v": "Al-Ahli SFC",
+"rodada": 11,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2011-12-02",
+"m": "Al-Hilal SFC",
+"v": "Al-Fateh SC",
+"rodada": 11,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2011-12-02",
+"m": "Al-Raed SFC",
+"v": "Al-Ansar FC",
+"rodada": 11,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2011-12-02",
+"m": "Najran SC",
+"v": "Hajer Club",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2011-12-08",
+"m": "Al-Nassr FC",
+"v": "Al-Ittihad Club",
+"rodada": 12,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2011-12-08",
+"m": "Al-Ansar FC",
+"v": "Al-Shabab FC",
+"rodada": 12,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2011-12-08",
+"m": "Al-Ahli SFC",
+"v": "Al-Raed SFC",
+"rodada": 12,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2011-12-09",
+"m": "Al-Hilal SFC",
+"v": "Najran SC",
+"rodada": 12,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2011-12-09",
+"m": "Al-Faisaly FC",
+"v": "Al-Ettifaq FC",
+"rodada": 12,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2011-12-09",
+"m": "Al-Taawoun FC",
+"v": "Al-Fateh SC",
+"rodada": 12,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2011-12-09",
+"m": "Hajer Club",
+"v": "Al-Qadisiyah",
+"rodada": 12,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2011-12-15",
+"m": "Al-Fateh SC",
+"v": "Al-Faisaly FC",
+"rodada": 13,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2011-12-15",
+"m": "Najran SC",
+"v": "Al-Ansar FC",
+"rodada": 13,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2011-12-15",
+"m": "Al-Ettifaq FC",
+"v": "Al-Hilal SFC",
+"rodada": 13,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2011-12-16",
+"m": "Al-Shabab FC",
+"v": "Al-Ahli SFC",
+"rodada": 13,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2011-12-16",
+"m": "Al-Raed SFC",
+"v": "Al-Taawoun FC",
+"rodada": 13,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2011-12-16",
+"m": "Al-Ittihad Club",
+"v": "Hajer Club",
+"rodada": 13,
+"gm": 7,
+"gv": 0
+},
+{
+"data": "2011-12-16",
+"m": "Al-Qadisiyah",
+"v": "Al-Nassr FC",
+"rodada": 13,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2011-12-29",
+"m": "Al-Ettifaq FC",
+"v": "Al-Qadisiyah",
+"rodada": 14,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2011-12-29",
+"m": "Al-Ahli SFC",
+"v": "Al-Ansar FC",
+"rodada": 14,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2011-12-30",
+"m": "Al-Shabab FC",
+"v": "Al-Faisaly FC",
+"rodada": 14,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2011-12-30",
+"m": "Al-Raed SFC",
+"v": "Al-Nassr FC",
+"rodada": 14,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2011-12-30",
+"m": "Najran SC",
+"v": "Al-Fateh SC",
+"rodada": 14,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2011-12-31",
+"m": "Al-Hilal SFC",
+"v": "Hajer Club",
+"rodada": 14,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2011-12-31",
+"m": "Al-Taawoun FC",
+"v": "Al-Ittihad Club",
+"rodada": 14,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-01-04",
+"m": "Al-Shabab FC",
+"v": "Al-Hilal SFC",
+"rodada": 15,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-01-04",
+"m": "Al-Fateh SC",
+"v": "Al-Ittihad Club",
+"rodada": 15,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2012-01-04",
+"m": "Al-Faisaly FC",
+"v": "Al-Raed SFC",
+"rodada": 15,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-01-04",
+"m": "Al-Qadisiyah",
+"v": "Al-Ansar FC",
+"rodada": 15,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-01-05",
+"m": "Hajer Club",
+"v": "Al-Taawoun FC",
+"rodada": 15,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-01-05",
+"m": "Al-Nassr FC",
+"v": "Al-Ahli SFC",
+"rodada": 15,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2012-01-05",
+"m": "Al-Ettifaq FC",
+"v": "Najran SC",
+"rodada": 15,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2012-01-11",
+"m": "Al-Hilal SFC",
+"v": "Al-Taawoun FC",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-01-11",
+"m": "Al-Ansar FC",
+"v": "Hajer Club",
+"rodada": 16,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2012-01-11",
+"m": "Najran SC",
+"v": "Al-Ahli SFC",
+"rodada": 16,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2012-01-12",
+"m": "Al-Nassr FC",
+"v": "Al-Faisaly FC",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-01-12",
+"m": "Al-Raed SFC",
+"v": "Al-Fateh SC",
+"rodada": 16,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2012-01-12",
+"m": "Al-Ittihad Club",
+"v": "Al-Ettifaq FC",
+"rodada": 16,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-01-12",
+"m": "Al-Qadisiyah",
+"v": "Al-Shabab FC",
+"rodada": 16,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2012-01-18",
+"m": "Al-Shabab FC",
+"v": "Al-Raed SFC",
+"rodada": 17,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2012-01-18",
+"m": "Al-Ansar FC",
+"v": "Al-Ittihad Club",
+"rodada": 17,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2012-01-18",
+"m": "Al-Fateh SC",
+"v": "Al-Nassr FC",
+"rodada": 17,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-01-19",
+"m": "Al-Faisaly FC",
+"v": "Najran SC",
+"rodada": 17,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2012-01-19",
+"m": "Al-Taawoun FC",
+"v": "Al-Qadisiyah",
+"rodada": 17,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2012-01-19",
+"m": "Hajer Club",
+"v": "Al-Ettifaq FC",
+"rodada": 17,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-01-19",
+"m": "Al-Ahli SFC",
+"v": "Al-Hilal SFC",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-02-01",
+"m": "Al-Nassr FC",
+"v": "Hajer Club",
+"rodada": 18,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-02-01",
+"m": "Al-Ettifaq FC",
+"v": "Al-Ansar FC",
+"rodada": 18,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-02-01",
+"m": "Najran SC",
+"v": "Al-Raed SFC",
+"rodada": 18,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2012-02-02",
+"m": "Al-Hilal SFC",
+"v": "Al-Faisaly FC",
+"rodada": 18,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-02-02",
+"m": "Al-Taawoun FC",
+"v": "Al-Ahli SFC",
+"rodada": 18,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2012-02-02",
+"m": "Al-Ittihad Club",
+"v": "Al-Shabab FC",
+"rodada": 18,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2012-02-02",
+"m": "Al-Qadisiyah",
+"v": "Al-Fateh SC",
+"rodada": 18,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2012-02-06",
+"m": "Al-Hilal SFC",
+"v": "Al-Qadisiyah",
+"rodada": 19,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2012-02-06",
+"m": "Al-Ettifaq FC",
+"v": "Al-Nassr FC",
+"rodada": 19,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-02-07",
+"m": "Al-Raed SFC",
+"v": "Al-Ittihad Club",
+"rodada": 19,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-02-07",
+"m": "Al-Faisaly FC",
+"v": "Hajer Club",
+"rodada": 19,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2012-02-07",
+"m": "Al-Shabab FC",
+"v": "Najran SC",
+"rodada": 19,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2012-02-07",
+"m": "Al-Ahli SFC",
+"v": "Al-Fateh SC",
+"rodada": 19,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2012-02-09",
+"m": "Al-Ansar FC",
+"v": "Al-Taawoun FC",
+"rodada": 19,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-02-13",
+"m": "Al-Ahli SFC",
+"v": "Al-Faisaly FC",
+"rodada": 20,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-02-13",
+"m": "Hajer Club",
+"v": "Al-Raed SFC",
+"rodada": 20,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2012-02-13",
+"m": "Al-Qadisiyah",
+"v": "Najran SC",
+"rodada": 20,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2012-02-14",
+"m": "Al-Nassr FC",
+"v": "Al-Ansar FC",
+"rodada": 20,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2012-02-14",
+"m": "Al-Taawoun FC",
+"v": "Al-Shabab FC",
+"rodada": 20,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2012-02-14",
+"m": "Al-Ittihad Club",
+"v": "Al-Hilal SFC",
+"rodada": 20,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2012-02-27",
+"m": "Al-Fateh SC",
+"v": "Al-Ettifaq FC",
+"rodada": 20,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-03-02",
+"m": "Al-Ansar FC",
+"v": "Al-Faisaly FC",
+"rodada": 21,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-03-03",
+"m": "Najran SC",
+"v": "Al-Taawoun FC",
+"rodada": 21,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-03-03",
+"m": "Al-Fateh SC",
+"v": "Hajer Club",
+"rodada": 21,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-03-08",
+"m": "Al-Nassr FC",
+"v": "Al-Shabab FC",
+"rodada": 21,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2012-03-11",
+"m": "Al-Ittihad Club",
+"v": "Al-Qadisiyah",
+"rodada": 21,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-03-12",
+"m": "Al-Raed SFC",
+"v": "Al-Hilal SFC",
+"rodada": 21,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-03-12",
+"m": "Al-Ettifaq FC",
+"v": "Al-Ahli SFC",
+"rodada": 21,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2012-03-15",
+"m": "Najran SC",
+"v": "Al-Nassr FC",
+"rodada": 22,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-03-15",
+"m": "Al-Shabab FC",
+"v": "Al-Fateh SC",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-03-15",
+"m": "Al-Faisaly FC",
+"v": "Al-Ittihad Club",
+"rodada": 22,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-03-16",
+"m": "Al-Ahli SFC",
+"v": "Hajer Club",
+"rodada": 22,
+"gm": 4,
+"gv": 3
+},
+{
+"data": "2012-03-16",
+"m": "Al-Taawoun FC",
+"v": "Al-Ettifaq FC",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-03-16",
+"m": "Al-Hilal SFC",
+"v": "Al-Ansar FC",
+"rodada": 22,
+"gm": 6,
+"gv": 1
+},
+{
+"data": "2012-03-17",
+"m": "Al-Qadisiyah",
+"v": "Al-Raed SFC",
+"rodada": 22,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-03-23",
+"m": "Al-Taawoun FC",
+"v": "Al-Faisaly FC",
+"rodada": 23,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2012-03-23",
+"m": "Hajer Club",
+"v": "Al-Shabab FC",
+"rodada": 23,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-03-25",
+"m": "Al-Hilal SFC",
+"v": "Al-Nassr FC",
+"rodada": 23,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-03-25",
+"m": "Al-Ittihad Club",
+"v": "Najran SC",
+"rodada": 23,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2012-03-25",
+"m": "Al-Qadisiyah",
+"v": "Al-Ahli SFC",
+"rodada": 23,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2012-04-04",
+"m": "Al-Ansar FC",
+"v": "Al-Fateh SC",
+"rodada": 23,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-04-18",
+"m": "Al-Raed SFC",
+"v": "Al-Ettifaq FC",
+"rodada": 23,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2012-03-29",
+"m": "Al-Ettifaq FC",
+"v": "Al-Shabab FC",
+"rodada": 24,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-03-29",
+"m": "Al-Ahli SFC",
+"v": "Al-Ittihad Club",
+"rodada": 24,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-03-29",
+"m": "Al-Fateh SC",
+"v": "Al-Hilal SFC",
+"rodada": 24,
+"gm": 0,
+"gv": 5
+},
+{
+"data": "2012-03-31",
+"m": "Hajer Club",
+"v": "Najran SC",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-03-31",
+"m": "Al-Ansar FC",
+"v": "Al-Raed SFC",
+"rodada": 24,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-03-31",
+"m": "Al-Nassr FC",
+"v": "Al-Taawoun FC",
+"rodada": 24,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2012-04-01",
+"m": "Al-Faisaly FC",
+"v": "Al-Qadisiyah",
+"rodada": 24,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2012-04-08",
+"m": "Al-Shabab FC",
+"v": "Al-Ansar FC",
+"rodada": 25,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2012-04-08",
+"m": "Al-Ettifaq FC",
+"v": "Al-Faisaly FC",
+"rodada": 25,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2012-04-08",
+"m": "Najran SC",
+"v": "Al-Hilal SFC",
+"rodada": 25,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2012-04-08",
+"m": "Al-Raed SFC",
+"v": "Al-Ahli SFC",
+"rodada": 25,
+"gm": 1,
+"gv": 5
+},
+{
+"data": "2012-04-08",
+"m": "Al-Ittihad Club",
+"v": "Al-Nassr FC",
+"rodada": 25,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-04-08",
+"m": "Al-Qadisiyah",
+"v": "Hajer Club",
+"rodada": 25,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-04-08",
+"m": "Al-Fateh SC",
+"v": "Al-Taawoun FC",
+"rodada": 25,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-04-13",
+"m": "Al-Nassr FC",
+"v": "Al-Qadisiyah",
+"rodada": 26,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2012-04-13",
+"m": "Al-Taawoun FC",
+"v": "Al-Raed SFC",
+"rodada": 26,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2012-04-13",
+"m": "Hajer Club",
+"v": "Al-Ittihad Club",
+"rodada": 26,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-04-14",
+"m": "Al-Hilal SFC",
+"v": "Al-Ettifaq FC",
+"rodada": 26,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2012-04-14",
+"m": "Al-Ahli SFC",
+"v": "Al-Shabab FC",
+"rodada": 26,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-04-18",
+"m": "Al-Ansar FC",
+"v": "Najran SC",
+"rodada": 26,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2012-04-18",
+"m": "Al-Faisaly FC",
+"v": "Al-Fateh SC",
+"rodada": 26,
+"gm": 1,
+"gv": 0
+}
+]

@@ -1,0 +1,2450 @@
+[
+{
+"data": "2007-08-16",
+"m": "Paykan FC",
+"v": "Bargh Shiraz FC",
+"rodada": 1,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2007-08-16",
+"m": "Sanat Naft FC",
+"v": "Piroozi FC",
+"rodada": 1,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2007-08-17",
+"m": "Aboomoslem Khorasan",
+"v": "Saba Battery FC",
+"rodada": 1,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-08-17",
+"m": "Esteghlal FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 1,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2007-08-17",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Shirin Faraz Kermanshah",
+"rodada": 1,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2007-08-17",
+"m": "Zob Ahan Esfahan",
+"v": "Malavan Bandar Anzali",
+"rodada": 1,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2007-08-17",
+"m": "PAS Hamedan",
+"v": "Mes Kerman",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2007-08-17",
+"m": "Pegah Gilan FC",
+"v": "Sepahan FC",
+"rodada": 1,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2007-08-17",
+"m": "Rah Ahan FC",
+"v": "Saipa FC",
+"rodada": 1,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2007-08-23",
+"m": "Malavan Bandar Anzali",
+"v": "Esteghlal FC",
+"rodada": 2,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-08-23",
+"m": "Saba Battery FC",
+"v": "Paykan FC",
+"rodada": 2,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-08-24",
+"m": "Bargh Shiraz FC",
+"v": "Rah Ahan FC",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2007-08-24",
+"m": "Esteghlal Ahvaz",
+"v": "Sanat Naft FC",
+"rodada": 2,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2007-08-24",
+"m": "Piroozi FC",
+"v": "Pegah Gilan FC",
+"rodada": 2,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2007-08-24",
+"m": "Saipa FC",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 2,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2007-08-24",
+"m": "Shirin Faraz Kermanshah",
+"v": "PAS Hamedan",
+"rodada": 2,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-08-24",
+"m": "Mes Kerman",
+"v": "Zob Ahan Esfahan",
+"rodada": 2,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-08-24",
+"m": "Sepahan FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 2,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-08-29",
+"m": "Aboomoslem Khorasan",
+"v": "Piroozi FC",
+"rodada": 3,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2007-08-29",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Bargh Shiraz FC",
+"rodada": 3,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-08-29",
+"m": "Paykan FC",
+"v": "Sepahan FC",
+"rodada": 3,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2007-08-31",
+"m": "Esteghlal Ahvaz",
+"v": "Malavan Bandar Anzali",
+"rodada": 3,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2007-08-31",
+"m": "PAS Hamedan",
+"v": "Saipa FC",
+"rodada": 3,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2007-08-31",
+"m": "Pegah Gilan FC",
+"v": "Sanat Naft FC",
+"rodada": 3,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-08-31",
+"m": "Rah Ahan FC",
+"v": "Saba Battery FC",
+"rodada": 3,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-08-31",
+"m": "Zob Ahan Esfahan",
+"v": "Shirin Faraz Kermanshah",
+"rodada": 3,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-08-31",
+"m": "Esteghlal FC",
+"v": "Mes Kerman",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-09-06",
+"m": "Saba Battery FC",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 4,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2007-09-06",
+"m": "Shirin Faraz Kermanshah",
+"v": "Esteghlal FC",
+"rodada": 4,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2007-09-06",
+"m": "Sepahan FC",
+"v": "Rah Ahan FC",
+"rodada": 4,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2007-09-07",
+"m": "Bargh Shiraz FC",
+"v": "PAS Hamedan",
+"rodada": 4,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-09-07",
+"m": "Pegah Gilan FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 4,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2007-09-07",
+"m": "Piroozi FC",
+"v": "Paykan FC",
+"rodada": 4,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-09-07",
+"m": "Sanat Naft FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 4,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2007-09-07",
+"m": "Mes Kerman",
+"v": "Esteghlal Ahvaz",
+"rodada": 4,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-09-07",
+"m": "Saipa FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 4,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-09-14",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Sepahan FC",
+"rodada": 5,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2007-09-14",
+"m": "Aboomoslem Khorasan",
+"v": "Sanat Naft FC",
+"rodada": 5,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-09-14",
+"m": "Esteghlal Ahvaz",
+"v": "Shirin Faraz Kermanshah",
+"rodada": 5,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2007-09-14",
+"m": "Esteghlal FC",
+"v": "Saipa FC",
+"rodada": 5,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2007-09-14",
+"m": "Malavan Bandar Anzali",
+"v": "Mes Kerman",
+"rodada": 5,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2007-09-14",
+"m": "PAS Hamedan",
+"v": "Saba Battery FC",
+"rodada": 5,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-09-14",
+"m": "Paykan FC",
+"v": "Pegah Gilan FC",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-09-14",
+"m": "Zob Ahan Esfahan",
+"v": "Bargh Shiraz FC",
+"rodada": 5,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-09-16",
+"m": "Rah Ahan FC",
+"v": "Piroozi FC",
+"rodada": 5,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2007-09-20",
+"m": "Bargh Shiraz FC",
+"v": "Esteghlal FC",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-09-20",
+"m": "Saba Battery FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 6,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2007-09-21",
+"m": "Aboomoslem Khorasan",
+"v": "Paykan FC",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2007-09-21",
+"m": "Pegah Gilan FC",
+"v": "Rah Ahan FC",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2007-09-21",
+"m": "Saipa FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-09-21",
+"m": "Sanat Naft FC",
+"v": "Mes Kerman",
+"rodada": 6,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2007-09-21",
+"m": "Shirin Faraz Kermanshah",
+"v": "Malavan Bandar Anzali",
+"rodada": 6,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-09-21",
+"m": "Piroozi FC",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 6,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2007-11-23",
+"m": "Sepahan FC",
+"v": "PAS Hamedan",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2007-09-27",
+"m": "PAS Hamedan",
+"v": "Piroozi FC",
+"rodada": 7,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2007-09-28",
+"m": "Esteghlal Ahvaz",
+"v": "Bargh Shiraz FC",
+"rodada": 7,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2007-09-28",
+"m": "Esteghlal FC",
+"v": "Saba Battery FC",
+"rodada": 7,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-09-28",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Pegah Gilan FC",
+"rodada": 7,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2007-09-28",
+"m": "Malavan Bandar Anzali",
+"v": "Saipa FC",
+"rodada": 7,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2007-09-28",
+"m": "Mes Kerman",
+"v": "Shirin Faraz Kermanshah",
+"rodada": 7,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2007-09-28",
+"m": "Paykan FC",
+"v": "Sanat Naft FC",
+"rodada": 7,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2007-09-28",
+"m": "Rah Ahan FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 7,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2007-12-16",
+"m": "Zob Ahan Esfahan",
+"v": "Sepahan FC",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2007-10-05",
+"m": "Aboomoslem Khorasan",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 8,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2007-10-05",
+"m": "Bargh Shiraz FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 8,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2007-10-05",
+"m": "Paykan FC",
+"v": "Rah Ahan FC",
+"rodada": 8,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2007-10-05",
+"m": "Pegah Gilan FC",
+"v": "PAS Hamedan",
+"rodada": 8,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2007-10-05",
+"m": "Piroozi FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-10-05",
+"m": "Saba Battery FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 8,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2007-10-05",
+"m": "Sanat Naft FC",
+"v": "Shirin Faraz Kermanshah",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-10-07",
+"m": "Sepahan FC",
+"v": "Esteghlal FC",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-10-23",
+"m": "Saipa FC",
+"v": "Mes Kerman",
+"rodada": 8,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2007-10-13",
+"m": "Esteghlal Ahvaz",
+"v": "Sepahan FC",
+"rodada": 9,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2007-10-13",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Paykan FC",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-10-13",
+"m": "Malavan Bandar Anzali",
+"v": "Saba Battery FC",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-10-13",
+"m": "Mes Kerman",
+"v": "Bargh Shiraz FC",
+"rodada": 9,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2007-10-13",
+"m": "PAS Hamedan",
+"v": "Aboomoslem Khorasan",
+"rodada": 9,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2007-10-13",
+"m": "Shirin Faraz Kermanshah",
+"v": "Saipa FC",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-10-13",
+"m": "Zob Ahan Esfahan",
+"v": "Pegah Gilan FC",
+"rodada": 9,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2007-10-14",
+"m": "Rah Ahan FC",
+"v": "Sanat Naft FC",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-10-14",
+"m": "Esteghlal FC",
+"v": "Piroozi FC",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-10-18",
+"m": "Paykan FC",
+"v": "PAS Hamedan",
+"rodada": 10,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-10-18",
+"m": "Saba Battery FC",
+"v": "Mes Kerman",
+"rodada": 10,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-10-18",
+"m": "Sepahan FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 10,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2007-10-19",
+"m": "Aboomoslem Khorasan",
+"v": "Zob Ahan Esfahan",
+"rodada": 10,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2007-10-19",
+"m": "Bargh Shiraz FC",
+"v": "Shirin Faraz Kermanshah",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2007-10-19",
+"m": "Pegah Gilan FC",
+"v": "Esteghlal FC",
+"rodada": 10,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-10-19",
+"m": "Piroozi FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 10,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2007-10-19",
+"m": "Rah Ahan FC",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-10-19",
+"m": "Sanat Naft FC",
+"v": "Saipa FC",
+"rodada": 10,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2007-10-25",
+"m": "Esteghlal Ahvaz",
+"v": "Pegah Gilan FC",
+"rodada": 11,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2007-10-25",
+"m": "Malavan Bandar Anzali",
+"v": "Piroozi FC",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-10-26",
+"m": "Esteghlal FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-10-26",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Sanat Naft FC",
+"rodada": 11,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2007-10-26",
+"m": "PAS Hamedan",
+"v": "Rah Ahan FC",
+"rodada": 11,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2007-10-26",
+"m": "Shirin Faraz Kermanshah",
+"v": "Saba Battery FC",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-10-26",
+"m": "Zob Ahan Esfahan",
+"v": "Paykan FC",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2007-10-28",
+"m": "Saipa FC",
+"v": "Bargh Shiraz FC",
+"rodada": 11,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-12-21",
+"m": "Mes Kerman",
+"v": "Sepahan FC",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-10-31",
+"m": "Paykan FC",
+"v": "Esteghlal FC",
+"rodada": 12,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2007-11-01",
+"m": "Sepahan FC",
+"v": "Shirin Faraz Kermanshah",
+"rodada": 12,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2007-11-02",
+"m": "Aboomoslem Khorasan",
+"v": "Esteghlal Ahvaz",
+"rodada": 12,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-11-02",
+"m": "Moghavemat Shahid Sepasi",
+"v": "PAS Hamedan",
+"rodada": 12,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-11-02",
+"m": "Pegah Gilan FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 12,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2007-11-02",
+"m": "Piroozi FC",
+"v": "Mes Kerman",
+"rodada": 12,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2007-11-02",
+"m": "Rah Ahan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 12,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-11-02",
+"m": "Saba Battery FC",
+"v": "Saipa FC",
+"rodada": 12,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-11-02",
+"m": "Sanat Naft FC",
+"v": "Bargh Shiraz FC",
+"rodada": 12,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2007-11-08",
+"m": "Bargh Shiraz FC",
+"v": "Saba Battery FC",
+"rodada": 13,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-11-08",
+"m": "Esteghlal Ahvaz",
+"v": "Paykan FC",
+"rodada": 13,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2007-11-08",
+"m": "Shirin Faraz Kermanshah",
+"v": "Piroozi FC",
+"rodada": 13,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2007-11-09",
+"m": "Esteghlal FC",
+"v": "Rah Ahan FC",
+"rodada": 13,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-11-09",
+"m": "Malavan Bandar Anzali",
+"v": "Aboomoslem Khorasan",
+"rodada": 13,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-11-09",
+"m": "Mes Kerman",
+"v": "Pegah Gilan FC",
+"rodada": 13,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2007-11-09",
+"m": "PAS Hamedan",
+"v": "Sanat Naft FC",
+"rodada": 13,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2007-11-09",
+"m": "Zob Ahan Esfahan",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 13,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2007-12-26",
+"m": "Saipa FC",
+"v": "Sepahan FC",
+"rodada": 13,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2007-11-15",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Esteghlal FC",
+"rodada": 14,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2007-11-15",
+"m": "Paykan FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 14,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-11-16",
+"m": "Aboomoslem Khorasan",
+"v": "Mes Kerman",
+"rodada": 14,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-11-16",
+"m": "PAS Hamedan",
+"v": "Zob Ahan Esfahan",
+"rodada": 14,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-11-16",
+"m": "Pegah Gilan FC",
+"v": "Shirin Faraz Kermanshah",
+"rodada": 14,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2007-11-16",
+"m": "Piroozi FC",
+"v": "Saipa FC",
+"rodada": 14,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2007-11-16",
+"m": "Sanat Naft FC",
+"v": "Saba Battery FC",
+"rodada": 14,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2007-11-16",
+"m": "Rah Ahan FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 14,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2007-11-19",
+"m": "Sepahan FC",
+"v": "Bargh Shiraz FC",
+"rodada": 14,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2007-11-27",
+"m": "Saba Battery FC",
+"v": "Sepahan FC",
+"rodada": 15,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-11-27",
+"m": "Zob Ahan Esfahan",
+"v": "Sanat Naft FC",
+"rodada": 15,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-11-29",
+"m": "Bargh Shiraz FC",
+"v": "Piroozi FC",
+"rodada": 15,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-11-30",
+"m": "Esteghlal Ahvaz",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 15,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2007-11-30",
+"m": "Esteghlal FC",
+"v": "PAS Hamedan",
+"rodada": 15,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-11-30",
+"m": "Malavan Bandar Anzali",
+"v": "Rah Ahan FC",
+"rodada": 15,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-11-30",
+"m": "Mes Kerman",
+"v": "Paykan FC",
+"rodada": 15,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2007-11-30",
+"m": "Saipa FC",
+"v": "Pegah Gilan FC",
+"rodada": 15,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2007-11-30",
+"m": "Shirin Faraz Kermanshah",
+"v": "Aboomoslem Khorasan",
+"rodada": 15,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2007-12-01",
+"m": "Sanat Naft FC",
+"v": "Sepahan FC",
+"rodada": 16,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2007-12-07",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Malavan Bandar Anzali",
+"rodada": 16,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-12-07",
+"m": "Rah Ahan FC",
+"v": "Mes Kerman",
+"rodada": 16,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2007-12-07",
+"m": "Aboomoslem Khorasan",
+"v": "Saipa FC",
+"rodada": 16,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2007-12-07",
+"m": "Pegah Gilan FC",
+"v": "Bargh Shiraz FC",
+"rodada": 16,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2007-12-07",
+"m": "Piroozi FC",
+"v": "Saba Battery FC",
+"rodada": 16,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2007-12-07",
+"m": "Zob Ahan Esfahan",
+"v": "Esteghlal FC",
+"rodada": 16,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-12-07",
+"m": "Paykan FC",
+"v": "Shirin Faraz Kermanshah",
+"rodada": 16,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2007-12-07",
+"m": "PAS Hamedan",
+"v": "Esteghlal Ahvaz",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-12-13",
+"m": "Mes Kerman",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 17,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2007-12-13",
+"m": "Saba Battery FC",
+"v": "Pegah Gilan FC",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2007-12-14",
+"m": "Bargh Shiraz FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2007-12-14",
+"m": "Esteghlal FC",
+"v": "Sanat Naft FC",
+"rodada": 17,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2007-12-14",
+"m": "Saipa FC",
+"v": "Paykan FC",
+"rodada": 17,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2007-12-14",
+"m": "Shirin Faraz Kermanshah",
+"v": "Rah Ahan FC",
+"rodada": 17,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-12-17",
+"m": "Malavan Bandar Anzali",
+"v": "PAS Hamedan",
+"rodada": 17,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2007-12-28",
+"m": "Esteghlal Ahvaz",
+"v": "Zob Ahan Esfahan",
+"rodada": 17,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-12-31",
+"m": "Sepahan FC",
+"v": "Piroozi FC",
+"rodada": 17,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-01-22",
+"m": "Bargh Shiraz FC",
+"v": "Paykan FC",
+"rodada": 18,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-01-22",
+"m": "Esteghlal Ahvaz",
+"v": "Esteghlal FC",
+"rodada": 18,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-01-22",
+"m": "Mes Kerman",
+"v": "PAS Hamedan",
+"rodada": 18,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-01-22",
+"m": "Piroozi FC",
+"v": "Sanat Naft FC",
+"rodada": 18,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-01-22",
+"m": "Saba Battery FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 18,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-01-22",
+"m": "Saipa FC",
+"v": "Rah Ahan FC",
+"rodada": 18,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-01-22",
+"m": "Sepahan FC",
+"v": "Pegah Gilan FC",
+"rodada": 18,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2008-01-22",
+"m": "Shirin Faraz Kermanshah",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 18,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-02-19",
+"m": "Malavan Bandar Anzali",
+"v": "Zob Ahan Esfahan",
+"rodada": 18,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-01-27",
+"m": "Aboomoslem Khorasan",
+"v": "Sepahan FC",
+"rodada": 19,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-01-27",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Saipa FC",
+"rodada": 19,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-01-27",
+"m": "PAS Hamedan",
+"v": "Shirin Faraz Kermanshah",
+"rodada": 19,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-01-27",
+"m": "Paykan FC",
+"v": "Saba Battery FC",
+"rodada": 19,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-01-27",
+"m": "Pegah Gilan FC",
+"v": "Piroozi FC",
+"rodada": 19,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-01-27",
+"m": "Rah Ahan FC",
+"v": "Bargh Shiraz FC",
+"rodada": 19,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-01-27",
+"m": "Sanat Naft FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 19,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2008-01-27",
+"m": "Zob Ahan Esfahan",
+"v": "Mes Kerman",
+"rodada": 19,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-03-11",
+"m": "Esteghlal FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 19,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-02-08",
+"m": "Bargh Shiraz FC",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 20,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-02-08",
+"m": "Malavan Bandar Anzali",
+"v": "Esteghlal Ahvaz",
+"rodada": 20,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2008-02-08",
+"m": "Saba Battery FC",
+"v": "Rah Ahan FC",
+"rodada": 20,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-02-08",
+"m": "Saipa FC",
+"v": "PAS Hamedan",
+"rodada": 20,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-02-08",
+"m": "Sanat Naft FC",
+"v": "Pegah Gilan FC",
+"rodada": 20,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-02-08",
+"m": "Shirin Faraz Kermanshah",
+"v": "Zob Ahan Esfahan",
+"rodada": 20,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-02-10",
+"m": "Mes Kerman",
+"v": "Esteghlal FC",
+"rodada": 20,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-02-10",
+"m": "Piroozi FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 20,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2008-02-10",
+"m": "Sepahan FC",
+"v": "Paykan FC",
+"rodada": 20,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-02-15",
+"m": "Aboomoslem Khorasan",
+"v": "Pegah Gilan FC",
+"rodada": 21,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2008-02-15",
+"m": "Esteghlal Ahvaz",
+"v": "Mes Kerman",
+"rodada": 21,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-02-15",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Saba Battery FC",
+"rodada": 21,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2008-02-15",
+"m": "Malavan Bandar Anzali",
+"v": "Sanat Naft FC",
+"rodada": 21,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-02-15",
+"m": "Paykan FC",
+"v": "Piroozi FC",
+"rodada": 21,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-02-15",
+"m": "Rah Ahan FC",
+"v": "Sepahan FC",
+"rodada": 21,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-02-15",
+"m": "Zob Ahan Esfahan",
+"v": "Saipa FC",
+"rodada": 21,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-02-17",
+"m": "Esteghlal FC",
+"v": "Shirin Faraz Kermanshah",
+"rodada": 21,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-03-29",
+"m": "PAS Hamedan",
+"v": "Bargh Shiraz FC",
+"rodada": 21,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2008-02-20",
+"m": "Piroozi FC",
+"v": "Rah Ahan FC",
+"rodada": 22,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-02-22",
+"m": "Pegah Gilan FC",
+"v": "Paykan FC",
+"rodada": 22,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-02-22",
+"m": "Saba Battery FC",
+"v": "PAS Hamedan",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-02-22",
+"m": "Saipa FC",
+"v": "Esteghlal FC",
+"rodada": 22,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-02-22",
+"m": "Sanat Naft FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 22,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-02-22",
+"m": "Sepahan FC",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 22,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-02-22",
+"m": "Shirin Faraz Kermanshah",
+"v": "Esteghlal Ahvaz",
+"rodada": 22,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2008-02-24",
+"m": "Bargh Shiraz FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 22,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-02-24",
+"m": "Mes Kerman",
+"v": "Malavan Bandar Anzali",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-02-29",
+"m": "Esteghlal Ahvaz",
+"v": "Saipa FC",
+"rodada": 23,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-02-29",
+"m": "Esteghlal FC",
+"v": "Bargh Shiraz FC",
+"rodada": 23,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2008-02-29",
+"m": "Malavan Bandar Anzali",
+"v": "Shirin Faraz Kermanshah",
+"rodada": 23,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-02-29",
+"m": "Mes Kerman",
+"v": "Sanat Naft FC",
+"rodada": 23,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-02-29",
+"m": "Paykan FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 23,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-02-29",
+"m": "Rah Ahan FC",
+"v": "Pegah Gilan FC",
+"rodada": 23,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-02-29",
+"m": "Zob Ahan Esfahan",
+"v": "Saba Battery FC",
+"rodada": 23,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-03-02",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Piroozi FC",
+"rodada": 23,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2008-03-02",
+"m": "PAS Hamedan",
+"v": "Sepahan FC",
+"rodada": 23,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2008-03-05",
+"m": "Aboomoslem Khorasan",
+"v": "Rah Ahan FC",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-03-05",
+"m": "Bargh Shiraz FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 24,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-03-05",
+"m": "Saba Battery FC",
+"v": "Esteghlal FC",
+"rodada": 24,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-03-05",
+"m": "Saipa FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 24,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-03-05",
+"m": "Sanat Naft FC",
+"v": "Paykan FC",
+"rodada": 24,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-03-05",
+"m": "Sepahan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 24,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-03-09",
+"m": "Piroozi FC",
+"v": "PAS Hamedan",
+"rodada": 24,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-03-09",
+"m": "Shirin Faraz Kermanshah",
+"v": "Mes Kerman",
+"rodada": 24,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2008-03-10",
+"m": "Pegah Gilan FC",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 24,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-03-11",
+"m": "Rah Ahan FC",
+"v": "Paykan FC",
+"rodada": 25,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2008-03-17",
+"m": "Esteghlal Ahvaz",
+"v": "Saba Battery FC",
+"rodada": 25,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2008-03-17",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Aboomoslem Khorasan",
+"rodada": 25,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-03-17",
+"m": "Malavan Bandar Anzali",
+"v": "Bargh Shiraz FC",
+"rodada": 25,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-03-17",
+"m": "PAS Hamedan",
+"v": "Pegah Gilan FC",
+"rodada": 25,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2008-03-17",
+"m": "Shirin Faraz Kermanshah",
+"v": "Sanat Naft FC",
+"rodada": 25,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-03-29",
+"m": "Esteghlal FC",
+"v": "Sepahan FC",
+"rodada": 25,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-03-29",
+"m": "Mes Kerman",
+"v": "Saipa FC",
+"rodada": 25,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-03-29",
+"m": "Zob Ahan Esfahan",
+"v": "Piroozi FC",
+"rodada": 25,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-04-03",
+"m": "Paykan FC",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 26,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2008-04-03",
+"m": "Pegah Gilan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 26,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-04-03",
+"m": "Saba Battery FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 26,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2008-04-03",
+"m": "Saipa FC",
+"v": "Shirin Faraz Kermanshah",
+"rodada": 26,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2008-04-03",
+"m": "Sanat Naft FC",
+"v": "Rah Ahan FC",
+"rodada": 26,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2008-04-03",
+"m": "Sepahan FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 26,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-04-03",
+"m": "Piroozi FC",
+"v": "Esteghlal FC",
+"rodada": 26,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-04-04",
+"m": "Aboomoslem Khorasan",
+"v": "PAS Hamedan",
+"rodada": 26,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-04-04",
+"m": "Bargh Shiraz FC",
+"v": "Mes Kerman",
+"rodada": 26,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-04-11",
+"m": "Esteghlal Ahvaz",
+"v": "Piroozi FC",
+"rodada": 27,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2008-04-11",
+"m": "Esteghlal FC",
+"v": "Pegah Gilan FC",
+"rodada": 27,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2008-04-11",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Rah Ahan FC",
+"rodada": 27,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-04-11",
+"m": "Mes Kerman",
+"v": "Saba Battery FC",
+"rodada": 27,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-04-11",
+"m": "PAS Hamedan",
+"v": "Paykan FC",
+"rodada": 27,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2008-04-11",
+"m": "Shirin Faraz Kermanshah",
+"v": "Bargh Shiraz FC",
+"rodada": 27,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-04-11",
+"m": "Zob Ahan Esfahan",
+"v": "Aboomoslem Khorasan",
+"rodada": 27,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-04-13",
+"m": "Malavan Bandar Anzali",
+"v": "Sepahan FC",
+"rodada": 27,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-04-13",
+"m": "Saipa FC",
+"v": "Sanat Naft FC",
+"rodada": 27,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2008-04-18",
+"m": "Aboomoslem Khorasan",
+"v": "Esteghlal FC",
+"rodada": 28,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-04-18",
+"m": "Bargh Shiraz FC",
+"v": "Saipa FC",
+"rodada": 28,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-04-18",
+"m": "Paykan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 28,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-04-18",
+"m": "Pegah Gilan FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 28,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-04-18",
+"m": "Piroozi FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 28,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-04-18",
+"m": "Rah Ahan FC",
+"v": "PAS Hamedan",
+"rodada": 28,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-04-18",
+"m": "Saba Battery FC",
+"v": "Shirin Faraz Kermanshah",
+"rodada": 28,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-04-18",
+"m": "Sanat Naft FC",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 28,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-04-18",
+"m": "Sepahan FC",
+"v": "Mes Kerman",
+"rodada": 28,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-04-24",
+"m": "Bargh Shiraz FC",
+"v": "Sanat Naft FC",
+"rodada": 29,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2008-04-24",
+"m": "Esteghlal Ahvaz",
+"v": "Aboomoslem Khorasan",
+"rodada": 29,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-04-24",
+"m": "Malavan Bandar Anzali",
+"v": "Pegah Gilan FC",
+"rodada": 29,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-04-24",
+"m": "Mes Kerman",
+"v": "Piroozi FC",
+"rodada": 29,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-04-24",
+"m": "PAS Hamedan",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 29,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-04-27",
+"m": "Esteghlal FC",
+"v": "Paykan FC",
+"rodada": 29,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-04-27",
+"m": "Saipa FC",
+"v": "Saba Battery FC",
+"rodada": 29,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-04-27",
+"m": "Shirin Faraz Kermanshah",
+"v": "Sepahan FC",
+"rodada": 29,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2008-04-27",
+"m": "Zob Ahan Esfahan",
+"v": "Rah Ahan FC",
+"rodada": 29,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-04-30",
+"m": "Sepahan FC",
+"v": "Saipa FC",
+"rodada": 30,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-04-30",
+"m": "Saba Battery FC",
+"v": "Bargh Shiraz FC",
+"rodada": 30,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-04-30",
+"m": "Piroozi FC",
+"v": "Shirin Faraz Kermanshah",
+"rodada": 30,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2008-05-01",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Zob Ahan Esfahan",
+"rodada": 30,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2008-05-01",
+"m": "Paykan FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 30,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-05-01",
+"m": "Pegah Gilan FC",
+"v": "Mes Kerman",
+"rodada": 30,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-05-01",
+"m": "Aboomoslem Khorasan",
+"v": "Malavan Bandar Anzali",
+"rodada": 30,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-05-02",
+"m": "Sanat Naft FC",
+"v": "PAS Hamedan",
+"rodada": 30,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-05-02",
+"m": "Rah Ahan FC",
+"v": "Esteghlal FC",
+"rodada": 30,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2008-05-03",
+"m": "Bargh Shiraz FC",
+"v": "Sepahan FC",
+"rodada": 31,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2008-05-03",
+"m": "Saipa FC",
+"v": "Piroozi FC",
+"rodada": 31,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-05-05",
+"m": "Esteghlal Ahvaz",
+"v": "Rah Ahan FC",
+"rodada": 31,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2008-05-05",
+"m": "Esteghlal FC",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 31,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-05-05",
+"m": "Malavan Bandar Anzali",
+"v": "Paykan FC",
+"rodada": 31,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-05-05",
+"m": "Mes Kerman",
+"v": "Aboomoslem Khorasan",
+"rodada": 31,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-05-05",
+"m": "Saba Battery FC",
+"v": "Sanat Naft FC",
+"rodada": 31,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2008-05-05",
+"m": "Shirin Faraz Kermanshah",
+"v": "Pegah Gilan FC",
+"rodada": 31,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2008-05-05",
+"m": "Zob Ahan Esfahan",
+"v": "PAS Hamedan",
+"rodada": 31,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-05-11",
+"m": "Aboomoslem Khorasan",
+"v": "Shirin Faraz Kermanshah",
+"rodada": 32,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-05-11",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Esteghlal Ahvaz",
+"rodada": 32,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-05-11",
+"m": "PAS Hamedan",
+"v": "Esteghlal FC",
+"rodada": 32,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-05-11",
+"m": "Paykan FC",
+"v": "Mes Kerman",
+"rodada": 32,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-05-11",
+"m": "Pegah Gilan FC",
+"v": "Saipa FC",
+"rodada": 32,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-05-11",
+"m": "Piroozi FC",
+"v": "Bargh Shiraz FC",
+"rodada": 32,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-05-11",
+"m": "Rah Ahan FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 32,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-05-11",
+"m": "Sanat Naft FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 32,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-05-11",
+"m": "Sepahan FC",
+"v": "Saba Battery FC",
+"rodada": 32,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-05-14",
+"m": "Bargh Shiraz FC",
+"v": "Pegah Gilan FC",
+"rodada": 33,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-05-14",
+"m": "Esteghlal Ahvaz",
+"v": "PAS Hamedan",
+"rodada": 33,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-05-14",
+"m": "Esteghlal FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 33,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-05-14",
+"m": "Malavan Bandar Anzali",
+"v": "Moghavemat Shahid Sepasi",
+"rodada": 33,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-05-14",
+"m": "Mes Kerman",
+"v": "Rah Ahan FC",
+"rodada": 33,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-05-14",
+"m": "Saba Battery FC",
+"v": "Piroozi FC",
+"rodada": 33,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2008-05-14",
+"m": "Saipa FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 33,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-05-14",
+"m": "Sepahan FC",
+"v": "Sanat Naft FC",
+"rodada": 33,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-05-14",
+"m": "Shirin Faraz Kermanshah",
+"v": "Paykan FC",
+"rodada": 33,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2008-05-17",
+"m": "Aboomoslem Khorasan",
+"v": "Bargh Shiraz FC",
+"rodada": 34,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-05-17",
+"m": "Moghavemat Shahid Sepasi",
+"v": "Mes Kerman",
+"rodada": 34,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2008-05-17",
+"m": "PAS Hamedan",
+"v": "Malavan Bandar Anzali",
+"rodada": 34,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-05-17",
+"m": "Paykan FC",
+"v": "Saipa FC",
+"rodada": 34,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-05-17",
+"m": "Pegah Gilan FC",
+"v": "Saba Battery FC",
+"rodada": 34,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-05-17",
+"m": "Piroozi FC",
+"v": "Sepahan FC",
+"rodada": 34,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-05-17",
+"m": "Rah Ahan FC",
+"v": "Shirin Faraz Kermanshah",
+"rodada": 34,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2008-05-17",
+"m": "Sanat Naft FC",
+"v": "Esteghlal FC",
+"rodada": 34,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-05-17",
+"m": "Zob Ahan Esfahan",
+"v": "Esteghlal Ahvaz",
+"rodada": 34,
+"gm": 4,
+"gv": 2
+}
+]

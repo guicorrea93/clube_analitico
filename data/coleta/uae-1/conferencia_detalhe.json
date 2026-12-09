@@ -77,7 +77,7 @@
 "obs": [],
 "conf": {},
 "fonte_jogos": "nenhuma",
-"formato": "pontos corridos, 1 clubes (sem jogos: só a tabela final)"
+"formato": "pontos corridos (sem jogos; a RSSSF só dá os 2 primeiros da tabela)"
 },
 {
 "temporada": "1983/84",
@@ -101,7 +101,7 @@
 "obs": [],
 "conf": {},
 "fonte_jogos": "nenhuma",
-"formato": "pontos corridos, 8 clubes (sem jogos: só a tabela final)"
+"formato": "pontos corridos, 10 clubes (sem jogos: só a tabela final)"
 },
 {
 "temporada": "1986/87",
@@ -135,7 +135,7 @@
 "obs": [],
 "conf": {},
 "fonte_jogos": "nenhuma",
-"formato": "pontos corridos, 13 clubes (jogos incompletos); desempate do título"
+"formato": "pontos corridos, 14 clubes (jogos incompletos); desempate do título"
 },
 {
 "temporada": "1990/91",
@@ -374,7 +374,8 @@
 "temporada": "2012/13",
 "difs": [],
 "obs": [
-"1 jogo(s) que faltam no ogol entraram pela RSSSF"
+"1 jogo(s) que faltam no ogol entraram pela RSSSF",
+"1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)"
 ],
 "conf": {
 "RSSSF": [
@@ -383,13 +384,14 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 14 clubes"
+"formato": "pontos corridos, 1 clubes"
 },
 {
 "temporada": "2013/14",
 "difs": [],
 "obs": [
-"1 jogo(s) que faltam no ogol entraram pela RSSSF"
+"1 jogo(s) que faltam no ogol entraram pela RSSSF",
+"1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)"
 ],
 "conf": {
 "RSSSF": [
@@ -398,7 +400,7 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 14 clubes"
+"formato": "pontos corridos, 1 clubes"
 },
 {
 "temporada": "2014/15",
@@ -429,7 +431,9 @@
 {
 "temporada": "2016/17",
 "difs": [],
-"obs": [],
+"obs": [
+"2 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)"
+],
 "conf": {
 "RSSSF": [
 182,
@@ -437,7 +441,7 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 14 clubes"
+"formato": "pontos corridos, 2 clubes"
 },
 {
 "temporada": "2017/18",
@@ -470,7 +474,8 @@
 "difs": [],
 "obs": [
 "temporada abandonada pela covid (lista oficial: cancelada); jogos e tabela até a parada, sem campeão",
-"0 jogo(s) que faltam no ogol entraram pela RSSSF"
+"0 jogo(s) que faltam no ogol entraram pela RSSSF",
+"1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)"
 ],
 "conf": {
 "RSSSF": [
@@ -479,7 +484,7 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 14 clubes (jogos incompletos)"
+"formato": "pontos corridos, 1 clubes (jogos incompletos)"
 },
 {
 "temporada": "2020/21",
@@ -498,7 +503,8 @@
 "temporada": "2021/22",
 "difs": [],
 "obs": [
-"1 jogo(s) que faltam no ogol entraram pela RSSSF"
+"1 jogo(s) que faltam no ogol entraram pela RSSSF",
+"1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)"
 ],
 "conf": {
 "RSSSF": [
@@ -507,12 +513,14 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 14 clubes"
+"formato": "pontos corridos, 1 clubes"
 },
 {
 "temporada": "2022/23",
 "difs": [],
-"obs": [],
+"obs": [
+"1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)"
+],
 "conf": {
 "RSSSF": [
 182,
@@ -520,12 +528,14 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 14 clubes"
+"formato": "pontos corridos, 1 clubes"
 },
 {
 "temporada": "2023/24",
 "difs": [],
-"obs": [],
+"obs": [
+"28 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)"
+],
 "conf": {
 "RSSSF": [
 182,
@@ -533,12 +543,14 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 14 clubes"
+"formato": "pontos corridos, 28 clubes"
 },
 {
 "temporada": "2024/25",
 "difs": [],
-"obs": [],
+"obs": [
+"4 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)"
+],
 "conf": {
 "RSSSF": [
 182,
@@ -546,7 +558,7 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 14 clubes"
+"formato": "pontos corridos, 4 clubes"
 },
 {
 "temporada": "2025/26",

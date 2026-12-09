@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 ## 1. O que temos
 
 - **Edições:** 69, de 1957/58 a 2025/26; 12 sem jogos.
-- **Jogos:** 5965 (5965 com placar); **gols:** 17178; **gols com autor:** 7296 (42%); **cartões:** 4801.
-- **Clubes:** 43; **artilheiros:** 14 edições com artilheiro (14 linhas, com empates).
+- **Jogos:** 5965 (5965 com placar); **gols:** 17178; **gols com autor:** 7344 (43%); **cartões:** 4801.
+- **Clubes:** 43; **artilheiros:** 15 edições com artilheiro (15 linhas, com empates).
 - **Classificação final:** 66 edições; **tabelas publicadas guardadas para conferência:** 670 linhas.
-- **No banco:** sim; **último commit do pacote:** 204e7d6d.
+- **No banco:** ainda não; **último commit do pacote:** 204e7d6d.
 - **Observação da competição:** His Majesty's League (1957/58-1973/74, mata-mata), Liga de Classificação (1974/75), Premier League (1975/76-2006/07) e Pro League (2007/08 em diante), como o relatório oficial da federação (2025)
 
 ## 2. Edições, fontes e regras
@@ -62,8 +62,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1950s | 3 | 3 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 10 | 6 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 189 | 98% | 0% | 96% | 0% | 0% | 0% | 16% | 0.0 |
-| 1980s | 10 | 406 | 99% | 0% | 99% | 0% | 0% | 0% | 94% | 0.0 |
-| 1990s | 10 | 444 | 96% | 0% | 89% | 0% | 0% | 0% | 57% | 0.0 |
+| 1980s | 10 | 406 | 99% | 0% | 99% | 0% | 0% | 0% | 96% | 0.0 |
+| 1990s | 10 | 444 | 92% | 0% | 89% | 0% | 0% | 0% | 57% | 0.0 |
 | 2000s | 10 | 1343 | 100% | 0% | 98% | 0% | 0% | 0% | 55% | 0.0 |
 | 2010s | 10 | 1936 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 1638 | 100% | 71% | 100% | 71% | 0% | 70% | 71% | 2.9 |
@@ -272,10 +272,24 @@ Registradas em `coleta/ksa-1/explicacoes.py`; cada uma também aparece no relat�
 
 - **2002:** A página da RSSSF não tem o jogo adiado Al-Ettifaq 2-1 Al-Shabab (05/04/2002, no ogol) e a tabela dela conta 21 jogos para os dois clubes; com o jogo, os dois fecham com 22.
 
-### Jogos do ogol corrigidos (com a prova) (`OGOL_CORRIGE`, 2)
+### Jogos do ogol corrigidos (com a prova) (`OGOL_CORRIGE`, 9)
 
+- **2271954:** [data = 2012-11-17] o ogol põe o jogo em 28/09/2012, dia em que o Al-Ettifaq teria dois jogos; o transfermarkt (gesamtspielplan SA1 2012) dá o jogo adiado para 17/11/2012 (KSA1-005)
+- **2271987:** [data = 2012-11-17] o ogol põe o jogo em 28/09/2012, dia em que o Al-Ettifaq teria dois jogos; o transfermarkt (gesamtspielplan SA1 2012) dá o jogo adiado para 17/11/2012 (KSA1-005)
+- **2271996:** [data = 2012-11-26] o ogol põe o jogo em 28/09/2012, dia em que o Al-Ettifaq teria dois jogos; o transfermarkt (gesamtspielplan SA1 2012) dá o jogo adiado para 26/11/2012 (KSA1-005)
+- **11209338:** [data = ] o ogol põe dois jogos do Al-Ansar de Medina em 06/01/2005; nenhuma segunda fonte (o transfermarkt não cobre o ano) diz qual data é a certa: data vazia (revisão de 03/12/2026, KSA1-005)
+- **11209386:** [data = ] o ogol põe dois jogos do Al-Ansar de Medina em 06/01/2005; nenhuma segunda fonte (o transfermarkt não cobre o ano) diz qual data é a certa: data vazia (revisão de 03/12/2026, KSA1-005)
+- **11209279:** [data = ] o ogol põe dois jogos do Ohod em 29/05/2005; nenhuma segunda fonte (o transfermarkt não cobre o ano) diz qual data é a certa: data vazia (revisão de 03/12/2026, KSA1-005)
+- **11209375:** [data = ] o ogol põe dois jogos do Ohod em 29/05/2005; nenhuma segunda fonte (o transfermarkt não cobre o ano) diz qual data é a certa: data vazia (revisão de 03/12/2026, KSA1-005)
 - **1898735:** [mandante = Hajer] o ogol dá Al-Hilal 1-0 Najran em 31/03/2012 (rodada 24), mas o Al-Hilal já jogou na rodada (Al-Fateh 0-5 Al-Hilal), recebe o Najran outra vez em 09/12/2011 e falta o Hajer x Najran: é Hajer 1-0 Najran (Wikipédia, 2011–12 Saudi Professional League: HJR_NAJ 1–0); com isso a tabela da RSSSF fecha
 - **1415575:** [gm = 0, gv = 3] o ogol dá Najran 3-0 Al-Taawoun em 04/03/2011; a Wikipédia (2010–11 Saudi Professional League: NAJ_TWN 0–3) e a tabela da RSSSF dão 0-3
+
+### Datas que a página da RSSSF não tem (com a fonte) (`DATA_RSSSF`, 4)
+
+- **2001 · Liga · Al-Ettifaq · Al-Nassr:** [data = 2001-02-18] a página sau01 deixa o jogo da rodada 13 no dia do Al-Nassr x Al-Ettifaq da rodada 2 (04/02/2001); o transfermarkt (gesamtspielplan SA1 2000) dá 18/02/2001 (KSA1-005)
+- **2002 · Primeira fase · Al-Nassr · Al-Ahli de Jeddah:** [data = ] a página sau02 põe dois jogos do Al-Nassr em 10/04/2002 (um de cada fase); sem segunda fonte, data vazia (KSA1-005)
+- **2002 · Segunda fase · Al-Ittihad · Al-Nassr:** [data = ] a página sau02 põe dois jogos do Al-Nassr em 10/04/2002 (um de cada fase); sem segunda fonte, data vazia (KSA1-005)
+- **1997 · Disputa do 3º lugar · Al-Nassr · Al-Shabab:** [data = 1997-06-04] a página sau97 não dá a data do 3º lugar (o leitor herdava 30/05, a da semifinal); a Wikipédia ar (الدوري السعودي الممتاز 1996–97) dá 04/06/1997 (revisão de 03/12/2026, KSA1-002)
 
 ### Identidade dos clubes
 
@@ -318,6 +332,16 @@ CLUBES: nome de exibição -> (cidade, província). REGRAS: (regex sobre a grafi
 - Autores dos gols só onde a RSSSF tem (1974/75-2005/06, com falhas: 1997/98 sem nenhum, 2003/04 66%) e a ESPN (2022/23-2025/26, 98-100%); 2006/07-2021/22 sem autores nem cartões. Fonte que resolveria: as súmulas do site da Saudi Pro League ou o FBref/Transfermarkt.
 - Placares diferentes entre a RSSSF e o ogol em uns 2 a 8 jogos por ano (listados em cada edição); ficou a fonte dos jogos do ano, conferida com a tabela da RSSSF. 1997/98, 2003/04, 2011/12: diferenças de 1 gol entre os jogos e a tabela da RSSSF.
 - Datas: 36 jogos sem data (finais antigas e playoffs da RSSSF sem data).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ksa-1.md`):
+
+- KSA1-001 (media) C datas (leitor da RSSSF) — 1980/81; 1982/83; 1983/84; 1986/87; 2000/01; 2001/02; 2002/03; 2003/04; 2004/05: O _data() do leitor lê linha de autores como data quando o 1º ou 2º nome começa por sigla de mês: '[Junior 6, Fahad Al-Mehallel 15, 92pen]' -> 6 de junho; '[Faysal Marzooq 80]' -> 'Mar 80'; '[Marcelo 74; ...]' -> 'Mar 74
+- KSA1-002 (media) C datas (rodada sem data) — 1996/97; 1997/98: Na RSSSF (sau98.html) as rodadas 19, 21 e 22 não têm data no título (alguns jogos têm a data no fim da linha); em sau97.html o 'Third Place Match' não tem data. A Wikipédia ar (الدوري السعودي الممتاز 1996–97) dá 04/06/19
+- KSA1-003 (media) C placares (ogol) — 2009/10; 2011/12; 2018/19: 2009/10: RSSSF e transfermarkt dão 0-2, 2-1 e 2-1 (com eles a tabela da RSSSF fecha: Al-Hilal 18-2-2, 56-18). 2011/12: transfermarkt 2-1 (fecha a tabela da RSSSF: Al-Taawoun 28 GP, Al-Ansar 60 GC). 2018/19: tabela de res
+- KSA1-004 (media) C placar — 2002/03: A própria linha de autores da RSSSF tem 2 gols do Al-Raed (Saoud Al-Saeedan 62pen, Modi N'Gay 83); ogol e transfermarkt dão 6-2. | SUGESTÃO: placar 6-2 e os 8 autores; conferir a tabela da RSSSF (Al-Raed +1 GP, Al-Nassr 
+- KSA1-005 (media) C datas (ogol/RSSSF) — 2000/01; 2001/02; 2004/05; 2012/13: Transfermarkt: os 3 jogos de 2012/13 foram adiados para 17/11/2012 (Ettifaq x Nassr, Fateh x Ittihad) e 26/11/2012 (Ahli x Ettifaq); 2000/01: Ettifaq 0-2 Nassr em 18/02/2001. Os outros casos não estão no transfermarkt (c
+- KSA1-006 (media) C jogos (finais que faltam) — 1994/95; 1995/96: Wikipédia ar (páginas da temporada, seção المربع الذهبي): 1994/95 semis 01/06/1995 Al-Hilal 1-0 Al-Riyadh (prorrogação, gol aos 113') e 02/06 Al-Ettifaq 1-2 Al-Nassr; 3º lugar 07/06 Al-Ettifaq 0-4 Al-Riyadh; final 09/06/
+- KSA1-007 (baixa) C placares (playoff) — 1996/97: Wikipédia ar (الدوري السعودي الممتاز 1996–97): Al-Hilal 3-1 Al-Nassr (30/05); 3º lugar Al-Nassr 1-0 Al-Shabab (04/06); final Al-Hilal 0-2 Al-Ittihad (06/06, campo neutro). Sem terceira fonte; o campeão não muda. | SUGEST
 
 ## 10. Arquivos e comandos
 

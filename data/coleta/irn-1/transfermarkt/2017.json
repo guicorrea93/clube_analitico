@@ -1,0 +1,1922 @@
+[
+{
+"data": "2017-07-27",
+"m": "Siah Jamegan Khorasan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 1,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-07-27",
+"m": "Esteghlal Khuzestan",
+"v": "Tractor Sazi FC",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-07-27",
+"m": "Naft Novin Tehran",
+"v": "Sepidrood Rasht FC",
+"rodada": 1,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-07-27",
+"m": "Persepolis FC",
+"v": "Foolad FC",
+"rodada": 1,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-07-28",
+"m": "Gostaresh Foolad FC",
+"v": "Pars Jonoubi Jam",
+"rodada": 1,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2017-07-28",
+"m": "Sepahan FC",
+"v": "Saipa FC",
+"rodada": 1,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-07-28",
+"m": "Paykan FC",
+"v": "Padideh Khorasan FC",
+"rodada": 1,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-07-28",
+"m": "Sanat Naft FC",
+"v": "Esteghlal FC",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-08-03",
+"m": "Tractor Sazi FC",
+"v": "Persepolis FC",
+"rodada": 2,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-08-03",
+"m": "Saipa FC",
+"v": "Sanat Naft FC",
+"rodada": 2,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2017-08-03",
+"m": "Foolad FC",
+"v": "Naft Novin Tehran",
+"rodada": 2,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-08-03",
+"m": "Sepidrood Rasht FC",
+"v": "Siah Jamegan Khorasan FC",
+"rodada": 2,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-08-04",
+"m": "Padideh Khorasan FC",
+"v": "Sepahan FC",
+"rodada": 2,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2017-08-04",
+"m": "Zob Ahan Esfahan",
+"v": "Gostaresh Foolad FC",
+"rodada": 2,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-08-04",
+"m": "Esteghlal FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 2,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-08-04",
+"m": "Pars Jonoubi Jam",
+"v": "Paykan FC",
+"rodada": 2,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2017-08-10",
+"m": "Gostaresh Foolad FC",
+"v": "Sepidrood Rasht FC",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-08-10",
+"m": "Esteghlal Khuzestan",
+"v": "Saipa FC",
+"rodada": 3,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-08-10",
+"m": "Naft Novin Tehran",
+"v": "Persepolis FC",
+"rodada": 3,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2017-08-11",
+"m": "Siah Jamegan Khorasan FC",
+"v": "Foolad FC",
+"rodada": 3,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-08-11",
+"m": "Paykan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 3,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-08-11",
+"m": "Sepahan FC",
+"v": "Pars Jonoubi Jam",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-08-11",
+"m": "Esteghlal FC",
+"v": "Tractor Sazi FC",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-08-11",
+"m": "Sanat Naft FC",
+"v": "Padideh Khorasan FC",
+"rodada": 3,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-08-16",
+"m": "Persepolis FC",
+"v": "Siah Jamegan Khorasan FC",
+"rodada": 4,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-08-17",
+"m": "Tractor Sazi FC",
+"v": "Naft Novin Tehran",
+"rodada": 4,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-08-17",
+"m": "Zob Ahan Esfahan",
+"v": "Sepahan FC",
+"rodada": 4,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2017-08-17",
+"m": "Saipa FC",
+"v": "Esteghlal FC",
+"rodada": 4,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-08-17",
+"m": "Pars Jonoubi Jam",
+"v": "Sanat Naft FC",
+"rodada": 4,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-08-18",
+"m": "Padideh Khorasan FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 4,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-08-18",
+"m": "Sepidrood Rasht FC",
+"v": "Paykan FC",
+"rodada": 4,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-08-18",
+"m": "Foolad FC",
+"v": "Gostaresh Foolad FC",
+"rodada": 4,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-08-22",
+"m": "Esteghlal FC",
+"v": "Padideh Khorasan FC",
+"rodada": 5,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2017-08-22",
+"m": "Sepahan FC",
+"v": "Sepidrood Rasht FC",
+"rodada": 5,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-08-22",
+"m": "Saipa FC",
+"v": "Tractor Sazi FC",
+"rodada": 5,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2017-08-22",
+"m": "Sanat Naft FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 5,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-08-24",
+"m": "Siah Jamegan Khorasan FC",
+"v": "Naft Novin Tehran",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-08-24",
+"m": "Paykan FC",
+"v": "Foolad FC",
+"rodada": 5,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-08-24",
+"m": "Esteghlal Khuzestan",
+"v": "Pars Jonoubi Jam",
+"rodada": 5,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-08-25",
+"m": "Gostaresh Foolad FC",
+"v": "Persepolis FC",
+"rodada": 5,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2017-09-14",
+"m": "Sepidrood Rasht FC",
+"v": "Sanat Naft FC",
+"rodada": 6,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-09-14",
+"m": "Naft Novin Tehran",
+"v": "Gostaresh Foolad FC",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-09-14",
+"m": "Foolad FC",
+"v": "Sepahan FC",
+"rodada": 6,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-09-15",
+"m": "Padideh Khorasan FC",
+"v": "Saipa FC",
+"rodada": 6,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-09-15",
+"m": "Tractor Sazi FC",
+"v": "Siah Jamegan Khorasan FC",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-09-15",
+"m": "Zob Ahan Esfahan",
+"v": "Esteghlal Khuzestan",
+"rodada": 6,
+"gm": 6,
+"gv": 0
+},
+{
+"data": "2017-09-15",
+"m": "Pars Jonoubi Jam",
+"v": "Esteghlal FC",
+"rodada": 6,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-09-17",
+"m": "Persepolis FC",
+"v": "Paykan FC",
+"rodada": 6,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-09-20",
+"m": "Esteghlal FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 7,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-09-21",
+"m": "Siah Jamegan Khorasan FC",
+"v": "Gostaresh Foolad FC",
+"rodada": 7,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-09-21",
+"m": "Esteghlal Khuzestan",
+"v": "Sepidrood Rasht FC",
+"rodada": 7,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-09-21",
+"m": "Sepahan FC",
+"v": "Persepolis FC",
+"rodada": 7,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-09-22",
+"m": "Tractor Sazi FC",
+"v": "Padideh Khorasan FC",
+"rodada": 7,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-09-22",
+"m": "Paykan FC",
+"v": "Naft Novin Tehran",
+"rodada": 7,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2017-09-22",
+"m": "Saipa FC",
+"v": "Pars Jonoubi Jam",
+"rodada": 7,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-09-22",
+"m": "Sanat Naft FC",
+"v": "Foolad FC",
+"rodada": 7,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-09-26",
+"m": "Sepidrood Rasht FC",
+"v": "Esteghlal FC",
+"rodada": 8,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-09-26",
+"m": "Zob Ahan Esfahan",
+"v": "Saipa FC",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-09-26",
+"m": "Foolad FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-09-26",
+"m": "Naft Novin Tehran",
+"v": "Sepahan FC",
+"rodada": 8,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-09-28",
+"m": "Gostaresh Foolad FC",
+"v": "Tractor Sazi FC",
+"rodada": 8,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-09-28",
+"m": "Siah Jamegan Khorasan FC",
+"v": "Paykan FC",
+"rodada": 8,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2017-09-28",
+"m": "Pars Jonoubi Jam",
+"v": "Padideh Khorasan FC",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-12-11",
+"m": "Persepolis FC",
+"v": "Sanat Naft FC",
+"rodada": 8,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-10-12",
+"m": "Paykan FC",
+"v": "Gostaresh Foolad FC",
+"rodada": 9,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-10-12",
+"m": "Esteghlal Khuzestan",
+"v": "Persepolis FC",
+"rodada": 9,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2017-10-13",
+"m": "Sepahan FC",
+"v": "Siah Jamegan Khorasan FC",
+"rodada": 9,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-10-13",
+"m": "Tractor Sazi FC",
+"v": "Pars Jonoubi Jam",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-10-13",
+"m": "Padideh Khorasan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 9,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-10-13",
+"m": "Saipa FC",
+"v": "Sepidrood Rasht FC",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-10-13",
+"m": "Esteghlal FC",
+"v": "Foolad FC",
+"rodada": 9,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-10-13",
+"m": "Sanat Naft FC",
+"v": "Naft Novin Tehran",
+"rodada": 9,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-10-17",
+"m": "Naft Novin Tehran",
+"v": "Esteghlal Khuzestan",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-10-19",
+"m": "Gostaresh Foolad FC",
+"v": "Sepahan FC",
+"rodada": 10,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-10-19",
+"m": "Paykan FC",
+"v": "Tractor Sazi FC",
+"rodada": 10,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-10-19",
+"m": "Sepidrood Rasht FC",
+"v": "Padideh Khorasan FC",
+"rodada": 10,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-10-19",
+"m": "Siah Jamegan Khorasan FC",
+"v": "Sanat Naft FC",
+"rodada": 10,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-10-19",
+"m": "Foolad FC",
+"v": "Saipa FC",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-10-20",
+"m": "Zob Ahan Esfahan",
+"v": "Pars Jonoubi Jam",
+"rodada": 10,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2017-10-26",
+"m": "Persepolis FC",
+"v": "Esteghlal FC",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-10-31",
+"m": "Padideh Khorasan FC",
+"v": "Foolad FC",
+"rodada": 11,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-10-31",
+"m": "Saipa FC",
+"v": "Persepolis FC",
+"rodada": 11,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2017-10-31",
+"m": "Tractor Sazi FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 11,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-10-31",
+"m": "Sepahan FC",
+"v": "Paykan FC",
+"rodada": 11,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-10-31",
+"m": "Esteghlal FC",
+"v": "Naft Novin Tehran",
+"rodada": 11,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-11-02",
+"m": "Pars Jonoubi Jam",
+"v": "Sepidrood Rasht FC",
+"rodada": 11,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2017-11-02",
+"m": "Esteghlal Khuzestan",
+"v": "Siah Jamegan Khorasan FC",
+"rodada": 11,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-11-03",
+"m": "Sanat Naft FC",
+"v": "Gostaresh Foolad FC",
+"rodada": 11,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-11-15",
+"m": "Gostaresh Foolad FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 12,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-11-15",
+"m": "Paykan FC",
+"v": "Sanat Naft FC",
+"rodada": 12,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-11-20",
+"m": "Sepidrood Rasht FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 12,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-11-20",
+"m": "Siah Jamegan Khorasan FC",
+"v": "Esteghlal FC",
+"rodada": 12,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-11-20",
+"m": "Sepahan FC",
+"v": "Tractor Sazi FC",
+"rodada": 12,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-11-20",
+"m": "Naft Novin Tehran",
+"v": "Saipa FC",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-11-20",
+"m": "Foolad FC",
+"v": "Pars Jonoubi Jam",
+"rodada": 12,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-11-20",
+"m": "Persepolis FC",
+"v": "Padideh Khorasan FC",
+"rodada": 12,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-11-24",
+"m": "Padideh Khorasan FC",
+"v": "Naft Novin Tehran",
+"rodada": 13,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2017-11-24",
+"m": "Sanat Naft FC",
+"v": "Sepahan FC",
+"rodada": 13,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2017-11-24",
+"m": "Esteghlal Khuzestan",
+"v": "Paykan FC",
+"rodada": 13,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-11-25",
+"m": "Tractor Sazi FC",
+"v": "Sepidrood Rasht FC",
+"rodada": 13,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-11-25",
+"m": "Pars Jonoubi Jam",
+"v": "Persepolis FC",
+"rodada": 13,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-11-25",
+"m": "Zob Ahan Esfahan",
+"v": "Foolad FC",
+"rodada": 13,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-11-25",
+"m": "Saipa FC",
+"v": "Siah Jamegan Khorasan FC",
+"rodada": 13,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-11-25",
+"m": "Esteghlal FC",
+"v": "Gostaresh Foolad FC",
+"rodada": 13,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-11-30",
+"m": "Gostaresh Foolad FC",
+"v": "Saipa FC",
+"rodada": 14,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2017-11-30",
+"m": "Paykan FC",
+"v": "Esteghlal FC",
+"rodada": 14,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-11-30",
+"m": "Foolad FC",
+"v": "Sepidrood Rasht FC",
+"rodada": 14,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-11-30",
+"m": "Sepahan FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 14,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-12-01",
+"m": "Siah Jamegan Khorasan FC",
+"v": "Padideh Khorasan FC",
+"rodada": 14,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2017-12-01",
+"m": "Naft Novin Tehran",
+"v": "Pars Jonoubi Jam",
+"rodada": 14,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-12-01",
+"m": "Persepolis FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 14,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2017-12-01",
+"m": "Sanat Naft FC",
+"v": "Tractor Sazi FC",
+"rodada": 14,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-12-05",
+"m": "Saipa FC",
+"v": "Paykan FC",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-12-05",
+"m": "Esteghlal Khuzestan",
+"v": "Sanat Naft FC",
+"rodada": 15,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-12-05",
+"m": "Pars Jonoubi Jam",
+"v": "Siah Jamegan Khorasan FC",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-12-06",
+"m": "Tractor Sazi FC",
+"v": "Foolad FC",
+"rodada": 15,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-12-06",
+"m": "Padideh Khorasan FC",
+"v": "Gostaresh Foolad FC",
+"rodada": 15,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2017-12-06",
+"m": "Sepidrood Rasht FC",
+"v": "Persepolis FC",
+"rodada": 15,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-12-06",
+"m": "Zob Ahan Esfahan",
+"v": "Naft Novin Tehran",
+"rodada": 15,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-12-06",
+"m": "Esteghlal FC",
+"v": "Sepahan FC",
+"rodada": 15,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-12-22",
+"m": "Padideh Khorasan FC",
+"v": "Paykan FC",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-12-22",
+"m": "Zob Ahan Esfahan",
+"v": "Siah Jamegan Khorasan FC",
+"rodada": 16,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-12-22",
+"m": "Sepidrood Rasht FC",
+"v": "Naft Novin Tehran",
+"rodada": 16,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2017-12-22",
+"m": "Saipa FC",
+"v": "Sepahan FC",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-12-24",
+"m": "Foolad FC",
+"v": "Persepolis FC",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-12-24",
+"m": "Tractor Sazi FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 16,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-12-24",
+"m": "Esteghlal FC",
+"v": "Sanat Naft FC",
+"rodada": 16,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2017-12-24",
+"m": "Pars Jonoubi Jam",
+"v": "Gostaresh Foolad FC",
+"rodada": 16,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2017-12-28",
+"m": "Esteghlal Khuzestan",
+"v": "Esteghlal FC",
+"rodada": 17,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2017-12-29",
+"m": "Gostaresh Foolad FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 17,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-12-29",
+"m": "Persepolis FC",
+"v": "Tractor Sazi FC",
+"rodada": 17,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-12-29",
+"m": "Siah Jamegan Khorasan FC",
+"v": "Sepidrood Rasht FC",
+"rodada": 17,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-12-29",
+"m": "Naft Novin Tehran",
+"v": "Foolad FC",
+"rodada": 17,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-12-29",
+"m": "Paykan FC",
+"v": "Pars Jonoubi Jam",
+"rodada": 17,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-12-29",
+"m": "Sepahan FC",
+"v": "Padideh Khorasan FC",
+"rodada": 17,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2017-12-29",
+"m": "Sanat Naft FC",
+"v": "Saipa FC",
+"rodada": 17,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2018-01-04",
+"m": "Foolad FC",
+"v": "Siah Jamegan Khorasan FC",
+"rodada": 18,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-01-04",
+"m": "Pars Jonoubi Jam",
+"v": "Sepahan FC",
+"rodada": 18,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-01-05",
+"m": "Tractor Sazi FC",
+"v": "Esteghlal FC",
+"rodada": 18,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-01-05",
+"m": "Padideh Khorasan FC",
+"v": "Sanat Naft FC",
+"rodada": 18,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2018-01-05",
+"m": "Zob Ahan Esfahan",
+"v": "Paykan FC",
+"rodada": 18,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2018-01-05",
+"m": "Sepidrood Rasht FC",
+"v": "Gostaresh Foolad FC",
+"rodada": 18,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2018-01-05",
+"m": "Saipa FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 18,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2018-01-05",
+"m": "Persepolis FC",
+"v": "Naft Novin Tehran",
+"rodada": 18,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-01-11",
+"m": "Esteghlal Khuzestan",
+"v": "Padideh Khorasan FC",
+"rodada": 19,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2018-01-11",
+"m": "Naft Novin Tehran",
+"v": "Tractor Sazi FC",
+"rodada": 19,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2018-01-11",
+"m": "Paykan FC",
+"v": "Sepidrood Rasht FC",
+"rodada": 19,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-01-12",
+"m": "Gostaresh Foolad FC",
+"v": "Foolad FC",
+"rodada": 19,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-01-12",
+"m": "Siah Jamegan Khorasan FC",
+"v": "Persepolis FC",
+"rodada": 19,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2018-01-12",
+"m": "Sepahan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 19,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2018-01-12",
+"m": "Esteghlal FC",
+"v": "Saipa FC",
+"rodada": 19,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-01-12",
+"m": "Sanat Naft FC",
+"v": "Pars Jonoubi Jam",
+"rodada": 19,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-01-18",
+"m": "Tractor Sazi FC",
+"v": "Saipa FC",
+"rodada": 20,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2018-01-18",
+"m": "Zob Ahan Esfahan",
+"v": "Sanat Naft FC",
+"rodada": 20,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2018-01-18",
+"m": "Pars Jonoubi Jam",
+"v": "Esteghlal Khuzestan",
+"rodada": 20,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-01-18",
+"m": "Persepolis FC",
+"v": "Gostaresh Foolad FC",
+"rodada": 20,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-01-19",
+"m": "Naft Novin Tehran",
+"v": "Siah Jamegan Khorasan FC",
+"rodada": 20,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2018-01-19",
+"m": "Padideh Khorasan FC",
+"v": "Esteghlal FC",
+"rodada": 20,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-01-19",
+"m": "Sepidrood Rasht FC",
+"v": "Sepahan FC",
+"rodada": 20,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2018-02-15",
+"m": "Foolad FC",
+"v": "Paykan FC",
+"rodada": 20,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2018-01-24",
+"m": "Esteghlal Khuzestan",
+"v": "Zob Ahan Esfahan",
+"rodada": 21,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2018-01-25",
+"m": "Gostaresh Foolad FC",
+"v": "Naft Novin Tehran",
+"rodada": 21,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-01-25",
+"m": "Esteghlal FC",
+"v": "Pars Jonoubi Jam",
+"rodada": 21,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2018-01-25",
+"m": "Saipa FC",
+"v": "Padideh Khorasan FC",
+"rodada": 21,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2018-01-25",
+"m": "Sanat Naft FC",
+"v": "Sepidrood Rasht FC",
+"rodada": 21,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2018-01-26",
+"m": "Siah Jamegan Khorasan FC",
+"v": "Tractor Sazi FC",
+"rodada": 21,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-01-26",
+"m": "Sepahan FC",
+"v": "Foolad FC",
+"rodada": 21,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2018-01-26",
+"m": "Paykan FC",
+"v": "Persepolis FC",
+"rodada": 21,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2018-02-01",
+"m": "Gostaresh Foolad FC",
+"v": "Siah Jamegan Khorasan FC",
+"rodada": 22,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-02-01",
+"m": "Naft Novin Tehran",
+"v": "Paykan FC",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-02-02",
+"m": "Padideh Khorasan FC",
+"v": "Tractor Sazi FC",
+"rodada": 22,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2018-02-02",
+"m": "Sepidrood Rasht FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-02-02",
+"m": "Persepolis FC",
+"v": "Sepahan FC",
+"rodada": 22,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2018-02-02",
+"m": "Pars Jonoubi Jam",
+"v": "Saipa FC",
+"rodada": 22,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-02-03",
+"m": "Foolad FC",
+"v": "Sanat Naft FC",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-02-04",
+"m": "Zob Ahan Esfahan",
+"v": "Esteghlal FC",
+"rodada": 22,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2018-02-07",
+"m": "Tractor Sazi FC",
+"v": "Gostaresh Foolad FC",
+"rodada": 23,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2018-02-07",
+"m": "Sanat Naft FC",
+"v": "Persepolis FC",
+"rodada": 23,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2018-02-08",
+"m": "Esteghlal FC",
+"v": "Sepidrood Rasht FC",
+"rodada": 23,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2018-02-08",
+"m": "Saipa FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 23,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2018-02-09",
+"m": "Padideh Khorasan FC",
+"v": "Pars Jonoubi Jam",
+"rodada": 23,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2018-02-09",
+"m": "Esteghlal Khuzestan",
+"v": "Foolad FC",
+"rodada": 23,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-02-09",
+"m": "Paykan FC",
+"v": "Siah Jamegan Khorasan FC",
+"rodada": 23,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2018-02-09",
+"m": "Sepahan FC",
+"v": "Naft Novin Tehran",
+"rodada": 23,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-02-23",
+"m": "Gostaresh Foolad FC",
+"v": "Paykan FC",
+"rodada": 24,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2018-02-23",
+"m": "Sepidrood Rasht FC",
+"v": "Saipa FC",
+"rodada": 24,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2018-02-23",
+"m": "Siah Jamegan Khorasan FC",
+"v": "Sepahan FC",
+"rodada": 24,
+"gm": 0,
+"gv": 5
+},
+{
+"data": "2018-02-23",
+"m": "Naft Novin Tehran",
+"v": "Sanat Naft FC",
+"rodada": 24,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-02-24",
+"m": "Pars Jonoubi Jam",
+"v": "Tractor Sazi FC",
+"rodada": 24,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-02-24",
+"m": "Zob Ahan Esfahan",
+"v": "Padideh Khorasan FC",
+"rodada": 24,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2018-02-24",
+"m": "Foolad FC",
+"v": "Esteghlal FC",
+"rodada": 24,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2018-02-24",
+"m": "Persepolis FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2018-03-01",
+"m": "Pars Jonoubi Jam",
+"v": "Zob Ahan Esfahan",
+"rodada": 25,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-03-01",
+"m": "Tractor Sazi FC",
+"v": "Paykan FC",
+"rodada": 25,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2018-03-01",
+"m": "Esteghlal FC",
+"v": "Persepolis FC",
+"rodada": 25,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2018-03-02",
+"m": "Padideh Khorasan FC",
+"v": "Sepidrood Rasht FC",
+"rodada": 25,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2018-03-02",
+"m": "Saipa FC",
+"v": "Foolad FC",
+"rodada": 25,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2018-03-02",
+"m": "Sepahan FC",
+"v": "Gostaresh Foolad FC",
+"rodada": 25,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2018-03-02",
+"m": "Sanat Naft FC",
+"v": "Siah Jamegan Khorasan FC",
+"rodada": 25,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2018-03-03",
+"m": "Esteghlal Khuzestan",
+"v": "Naft Novin Tehran",
+"rodada": 25,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2018-03-29",
+"m": "Gostaresh Foolad FC",
+"v": "Sanat Naft FC",
+"rodada": 26,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-03-29",
+"m": "Naft Novin Tehran",
+"v": "Esteghlal FC",
+"rodada": 26,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2018-03-29",
+"m": "Persepolis FC",
+"v": "Saipa FC",
+"rodada": 26,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2018-03-30",
+"m": "Siah Jamegan Khorasan FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 26,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2018-03-30",
+"m": "Sepidrood Rasht FC",
+"v": "Pars Jonoubi Jam",
+"rodada": 26,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2018-03-30",
+"m": "Zob Ahan Esfahan",
+"v": "Tractor Sazi FC",
+"rodada": 26,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2018-03-31",
+"m": "Paykan FC",
+"v": "Sepahan FC",
+"rodada": 26,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2018-03-31",
+"m": "Foolad FC",
+"v": "Padideh Khorasan FC",
+"rodada": 26,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2018-04-05",
+"m": "Sanat Naft FC",
+"v": "Paykan FC",
+"rodada": 27,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2018-04-06",
+"m": "Esteghlal Khuzestan",
+"v": "Gostaresh Foolad FC",
+"rodada": 27,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2018-04-06",
+"m": "Saipa FC",
+"v": "Naft Novin Tehran",
+"rodada": 27,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2018-04-06",
+"m": "Esteghlal FC",
+"v": "Siah Jamegan Khorasan FC",
+"rodada": 27,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2018-04-06",
+"m": "Pars Jonoubi Jam",
+"v": "Foolad FC",
+"rodada": 27,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-04-07",
+"m": "Padideh Khorasan FC",
+"v": "Persepolis FC",
+"rodada": 27,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2018-04-07",
+"m": "Zob Ahan Esfahan",
+"v": "Sepidrood Rasht FC",
+"rodada": 27,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2018-04-07",
+"m": "Tractor Sazi FC",
+"v": "Sepahan FC",
+"rodada": 27,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-04-11",
+"m": "Gostaresh Foolad FC",
+"v": "Esteghlal FC",
+"rodada": 28,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-04-11",
+"m": "Persepolis FC",
+"v": "Pars Jonoubi Jam",
+"rodada": 28,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-04-12",
+"m": "Foolad FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 28,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-04-13",
+"m": "Siah Jamegan Khorasan FC",
+"v": "Saipa FC",
+"rodada": 28,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2018-04-13",
+"m": "Naft Novin Tehran",
+"v": "Padideh Khorasan FC",
+"rodada": 28,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2018-04-13",
+"m": "Paykan FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 28,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-04-13",
+"m": "Sepahan FC",
+"v": "Sanat Naft FC",
+"rodada": 28,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-04-13",
+"m": "Sepidrood Rasht FC",
+"v": "Tractor Sazi FC",
+"rodada": 28,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2018-04-22",
+"m": "Esteghlal FC",
+"v": "Paykan FC",
+"rodada": 29,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2018-04-22",
+"m": "Esteghlal Khuzestan",
+"v": "Sepahan FC",
+"rodada": 29,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2018-04-22",
+"m": "Padideh Khorasan FC",
+"v": "Siah Jamegan Khorasan FC",
+"rodada": 29,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2018-04-22",
+"m": "Pars Jonoubi Jam",
+"v": "Naft Novin Tehran",
+"rodada": 29,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2018-04-22",
+"m": "Saipa FC",
+"v": "Gostaresh Foolad FC",
+"rodada": 29,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-04-22",
+"m": "Sepidrood Rasht FC",
+"v": "Foolad FC",
+"rodada": 29,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-04-22",
+"m": "Tractor Sazi FC",
+"v": "Sanat Naft FC",
+"rodada": 29,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-04-22",
+"m": "Zob Ahan Esfahan",
+"v": "Persepolis FC",
+"rodada": 29,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2018-04-27",
+"m": "Foolad FC",
+"v": "Tractor Sazi FC",
+"rodada": 30,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2018-04-27",
+"m": "Gostaresh Foolad FC",
+"v": "Padideh Khorasan FC",
+"rodada": 30,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-04-27",
+"m": "Siah Jamegan Khorasan FC",
+"v": "Pars Jonoubi Jam",
+"rodada": 30,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2018-04-27",
+"m": "Naft Novin Tehran",
+"v": "Zob Ahan Esfahan",
+"rodada": 30,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2018-04-27",
+"m": "Paykan FC",
+"v": "Saipa FC",
+"rodada": 30,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2018-04-27",
+"m": "Sepahan FC",
+"v": "Esteghlal FC",
+"rodada": 30,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2018-04-27",
+"m": "Sanat Naft FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 30,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2018-04-27",
+"m": "Persepolis FC",
+"v": "Sepidrood Rasht FC",
+"rodada": 30,
+"gm": 3,
+"gv": 0
+}
+]

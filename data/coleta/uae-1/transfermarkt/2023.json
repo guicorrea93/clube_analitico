@@ -1,0 +1,1458 @@
+[
+{
+"data": "2023-08-18",
+"m": "Khor Fakkan SSC",
+"v": "Hatta Club",
+"rodada": 1,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-08-18",
+"m": "Kalba FC",
+"v": "Sharjah FC",
+"rodada": 1,
+"gm": 3,
+"gv": 4
+},
+{
+"data": "2023-08-18",
+"m": "Al-Wasl SC",
+"v": "Emirates Club",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-08-18",
+"m": "Al-Ain FC",
+"v": "FC Baniyas",
+"rodada": 1,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2023-08-18",
+"m": "Ajman Club",
+"v": "Shabab Al-Ahli Club",
+"rodada": 1,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2023-08-18",
+"m": "Al-Wahda FC",
+"v": "Al-Bataeh CSC",
+"rodada": 1,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-08-19",
+"m": "Al-Nasr SC (UAE)",
+"v": "Al-Jazira Club",
+"rodada": 1,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2023-08-25",
+"m": "Hatta Club",
+"v": "Al-Ain FC",
+"rodada": 2,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2023-08-25",
+"m": "Emirates Club",
+"v": "Ajman Club",
+"rodada": 2,
+"gm": 4,
+"gv": 4
+},
+{
+"data": "2023-08-25",
+"m": "Al-Bataeh CSC",
+"v": "Kalba FC",
+"rodada": 2,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2023-08-25",
+"m": "Al-Jazira Club",
+"v": "Al-Wahda FC",
+"rodada": 2,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-08-25",
+"m": "FC Baniyas",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 2,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2023-08-27",
+"m": "Shabab Al-Ahli Club",
+"v": "Khor Fakkan SSC",
+"rodada": 2,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-08-27",
+"m": "Sharjah FC",
+"v": "Al-Wasl SC",
+"rodada": 2,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2023-09-22",
+"m": "Khor Fakkan SSC",
+"v": "Emirates Club",
+"rodada": 3,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2023-09-22",
+"m": "Al-Nasr SC (UAE)",
+"v": "Sharjah FC",
+"rodada": 3,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-09-22",
+"m": "Al-Ain FC",
+"v": "Ajman Club",
+"rodada": 3,
+"gm": 6,
+"gv": 0
+},
+{
+"data": "2023-09-22",
+"m": "Kalba FC",
+"v": "Al-Jazira Club",
+"rodada": 3,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2023-09-22",
+"m": "Al-Wahda FC",
+"v": "Hatta Club",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-09-22",
+"m": "Al-Wasl SC",
+"v": "FC Baniyas",
+"rodada": 3,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2023-09-24",
+"m": "Al-Bataeh CSC",
+"v": "Shabab Al-Ahli Club",
+"rodada": 3,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2023-09-28",
+"m": "Shabab Al-Ahli Club",
+"v": "Al-Wahda FC",
+"rodada": 4,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2023-09-28",
+"m": "FC Baniyas",
+"v": "Emirates Club",
+"rodada": 4,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2023-09-28",
+"m": "Khor Fakkan SSC",
+"v": "Al-Wasl SC",
+"rodada": 4,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2023-09-28",
+"m": "Hatta Club",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 4,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2023-09-28",
+"m": "Ajman Club",
+"v": "Kalba FC",
+"rodada": 4,
+"gm": 3,
+"gv": 5
+},
+{
+"data": "2023-09-28",
+"m": "Sharjah FC",
+"v": "Al-Ain FC",
+"rodada": 4,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2023-09-28",
+"m": "Al-Jazira Club",
+"v": "Al-Bataeh CSC",
+"rodada": 4,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2023-10-06",
+"m": "FC Baniyas",
+"v": "Al-Wahda FC",
+"rodada": 5,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-10-06",
+"m": "Kalba FC",
+"v": "Hatta Club",
+"rodada": 5,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-10-06",
+"m": "Al-Wasl SC",
+"v": "Ajman Club",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-10-06",
+"m": "Emirates Club",
+"v": "Sharjah FC",
+"rodada": 5,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2023-10-06",
+"m": "Al-Jazira Club",
+"v": "Shabab Al-Ahli Club",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-10-06",
+"m": "Al-Nasr SC (UAE)",
+"v": "Al-Ain FC",
+"rodada": 5,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-10-06",
+"m": "Al-Bataeh CSC",
+"v": "Khor Fakkan SSC",
+"rodada": 5,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2023-10-26",
+"m": "Hatta Club",
+"v": "Al-Wasl SC",
+"rodada": 6,
+"gm": 0,
+"gv": 5
+},
+{
+"data": "2023-10-27",
+"m": "Al-Wahda FC",
+"v": "Kalba FC",
+"rodada": 6,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-10-27",
+"m": "Al-Bataeh CSC",
+"v": "Ajman Club",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-10-27",
+"m": "Al-Ain FC",
+"v": "Emirates Club",
+"rodada": 6,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2023-10-27",
+"m": "Shabab Al-Ahli Club",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 6,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2023-10-27",
+"m": "Khor Fakkan SSC",
+"v": "Al-Jazira Club",
+"rodada": 6,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2023-10-28",
+"m": "Sharjah FC",
+"v": "FC Baniyas",
+"rodada": 6,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2023-11-02",
+"m": "Al-Jazira Club",
+"v": "Sharjah FC",
+"rodada": 7,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-11-02",
+"m": "Al-Wasl SC",
+"v": "Al-Ain FC",
+"rodada": 7,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2023-11-03",
+"m": "Al-Nasr SC (UAE)",
+"v": "Al-Bataeh CSC",
+"rodada": 7,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2023-11-03",
+"m": "Emirates Club",
+"v": "Hatta Club",
+"rodada": 7,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2023-11-03",
+"m": "Kalba FC",
+"v": "Shabab Al-Ahli Club",
+"rodada": 7,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2023-11-04",
+"m": "FC Baniyas",
+"v": "Khor Fakkan SSC",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-11-04",
+"m": "Ajman Club",
+"v": "Al-Wahda FC",
+"rodada": 7,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-11-23",
+"m": "Al-Bataeh CSC",
+"v": "Sharjah FC",
+"rodada": 8,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2023-11-25",
+"m": "Hatta Club",
+"v": "FC Baniyas",
+"rodada": 8,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-11-25",
+"m": "Al-Wahda FC",
+"v": "Emirates Club",
+"rodada": 8,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2023-11-25",
+"m": "Al-Jazira Club",
+"v": "Al-Wasl SC",
+"rodada": 8,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2023-11-26",
+"m": "Kalba FC",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 8,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2023-11-26",
+"m": "Khor Fakkan SSC",
+"v": "Ajman Club",
+"rodada": 8,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-11-26",
+"m": "Shabab Al-Ahli Club",
+"v": "Al-Ain FC",
+"rodada": 8,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2023-12-01",
+"m": "Ajman Club",
+"v": "Hatta Club",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-12-01",
+"m": "Emirates Club",
+"v": "Kalba FC",
+"rodada": 9,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2023-12-01",
+"m": "Al-Nasr SC (UAE)",
+"v": "Al-Wahda FC",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-12-02",
+"m": "Al-Wasl SC",
+"v": "Al-Bataeh CSC",
+"rodada": 9,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2023-12-02",
+"m": "FC Baniyas",
+"v": "Al-Jazira Club",
+"rodada": 9,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2023-12-20",
+"m": "Al-Ain FC",
+"v": "Khor Fakkan SSC",
+"rodada": 9,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2023-12-20",
+"m": "Sharjah FC",
+"v": "Shabab Al-Ahli Club",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-12-08",
+"m": "Al-Jazira Club",
+"v": "Ajman Club",
+"rodada": 10,
+"gm": 1,
+"gv": 5
+},
+{
+"data": "2023-12-08",
+"m": "Al-Bataeh CSC",
+"v": "FC Baniyas",
+"rodada": 10,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-12-08",
+"m": "Shabab Al-Ahli Club",
+"v": "Emirates Club",
+"rodada": 10,
+"gm": 7,
+"gv": 0
+},
+{
+"data": "2023-12-08",
+"m": "Al-Wahda FC",
+"v": "Al-Wasl SC",
+"rodada": 10,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2023-12-09",
+"m": "Khor Fakkan SSC",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 10,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2023-12-09",
+"m": "Hatta Club",
+"v": "Sharjah FC",
+"rodada": 10,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2023-12-09",
+"m": "Kalba FC",
+"v": "Al-Ain FC",
+"rodada": 10,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2023-12-15",
+"m": "Hatta Club",
+"v": "Al-Bataeh CSC",
+"rodada": 11,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2023-12-15",
+"m": "Emirates Club",
+"v": "Al-Jazira Club",
+"rodada": 11,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-12-15",
+"m": "FC Baniyas",
+"v": "Shabab Al-Ahli Club",
+"rodada": 11,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-12-15",
+"m": "Sharjah FC",
+"v": "Khor Fakkan SSC",
+"rodada": 11,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2023-12-16",
+"m": "Al-Wasl SC",
+"v": "Kalba FC",
+"rodada": 11,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-12-16",
+"m": "Ajman Club",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 11,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2023-12-16",
+"m": "Al-Ain FC",
+"v": "Al-Wahda FC",
+"rodada": 11,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2023-12-23",
+"m": "Al-Jazira Club",
+"v": "Hatta Club",
+"rodada": 12,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2023-12-23",
+"m": "Al-Nasr SC (UAE)",
+"v": "Emirates Club",
+"rodada": 12,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-12-23",
+"m": "FC Baniyas",
+"v": "Kalba FC",
+"rodada": 12,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-12-24",
+"m": "Sharjah FC",
+"v": "Ajman Club",
+"rodada": 12,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-12-24",
+"m": "Al-Bataeh CSC",
+"v": "Al-Ain FC",
+"rodada": 12,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2023-12-24",
+"m": "Khor Fakkan SSC",
+"v": "Al-Wahda FC",
+"rodada": 12,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2023-12-24",
+"m": "Shabab Al-Ahli Club",
+"v": "Al-Wasl SC",
+"rodada": 12,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2024-02-16",
+"m": "Al-Wahda FC",
+"v": "Sharjah FC",
+"rodada": 13,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2024-02-16",
+"m": "Al-Wasl SC",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 13,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2024-02-16",
+"m": "Kalba FC",
+"v": "Khor Fakkan SSC",
+"rodada": 13,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2024-04-11",
+"m": "Al-Ain FC",
+"v": "Al-Jazira Club",
+"rodada": 13,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2024-05-29",
+"m": "Ajman Club",
+"v": "FC Baniyas",
+"rodada": 13,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2024-05-29",
+"m": "Emirates Club",
+"v": "Al-Bataeh CSC",
+"rodada": 13,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2024-05-29",
+"m": "Hatta Club",
+"v": "Shabab Al-Ahli Club",
+"rodada": 13,
+"gm": 2,
+"gv": 5
+},
+{
+"data": "2024-02-24",
+"m": "Hatta Club",
+"v": "Khor Fakkan SSC",
+"rodada": 14,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2024-02-24",
+"m": "Emirates Club",
+"v": "Al-Wasl SC",
+"rodada": 14,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2024-02-24",
+"m": "Al-Jazira Club",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 14,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2024-02-24",
+"m": "Sharjah FC",
+"v": "Kalba FC",
+"rodada": 14,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2024-02-25",
+"m": "Shabab Al-Ahli Club",
+"v": "Ajman Club",
+"rodada": 14,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2024-02-25",
+"m": "Al-Bataeh CSC",
+"v": "Al-Wahda FC",
+"rodada": 14,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2024-02-25",
+"m": "FC Baniyas",
+"v": "Al-Ain FC",
+"rodada": 14,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2024-02-29",
+"m": "Al-Ain FC",
+"v": "Hatta Club",
+"rodada": 15,
+"gm": 5,
+"gv": 3
+},
+{
+"data": "2024-02-29",
+"m": "Kalba FC",
+"v": "Al-Bataeh CSC",
+"rodada": 15,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2024-03-01",
+"m": "Khor Fakkan SSC",
+"v": "Shabab Al-Ahli Club",
+"rodada": 15,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2024-03-01",
+"m": "Ajman Club",
+"v": "Emirates Club",
+"rodada": 15,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2024-03-01",
+"m": "Al-Wasl SC",
+"v": "Sharjah FC",
+"rodada": 15,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2024-03-02",
+"m": "Al-Nasr SC (UAE)",
+"v": "FC Baniyas",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2024-03-02",
+"m": "Al-Wahda FC",
+"v": "Al-Jazira Club",
+"rodada": 15,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2024-03-13",
+"m": "Emirates Club",
+"v": "Khor Fakkan SSC",
+"rodada": 16,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2024-03-13",
+"m": "Hatta Club",
+"v": "Al-Wahda FC",
+"rodada": 16,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2024-03-13",
+"m": "FC Baniyas",
+"v": "Al-Wasl SC",
+"rodada": 16,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2024-03-14",
+"m": "Shabab Al-Ahli Club",
+"v": "Al-Bataeh CSC",
+"rodada": 16,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2024-03-14",
+"m": "Sharjah FC",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 16,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2024-03-14",
+"m": "Al-Jazira Club",
+"v": "Kalba FC",
+"rodada": 16,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2024-03-15",
+"m": "Ajman Club",
+"v": "Al-Ain FC",
+"rodada": 16,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2024-03-28",
+"m": "Emirates Club",
+"v": "FC Baniyas",
+"rodada": 17,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2024-03-28",
+"m": "Al-Nasr SC (UAE)",
+"v": "Hatta Club",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2024-03-29",
+"m": "Al-Wahda FC",
+"v": "Shabab Al-Ahli Club",
+"rodada": 17,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2024-03-29",
+"m": "Kalba FC",
+"v": "Ajman Club",
+"rodada": 17,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2024-03-30",
+"m": "Al-Ain FC",
+"v": "Sharjah FC",
+"rodada": 17,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2024-03-30",
+"m": "Al-Wasl SC",
+"v": "Khor Fakkan SSC",
+"rodada": 17,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2024-03-30",
+"m": "Al-Bataeh CSC",
+"v": "Al-Jazira Club",
+"rodada": 17,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2024-04-06",
+"m": "Al-Wahda FC",
+"v": "FC Baniyas",
+"rodada": 18,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2024-04-06",
+"m": "Khor Fakkan SSC",
+"v": "Al-Bataeh CSC",
+"rodada": 18,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2024-04-06",
+"m": "Hatta Club",
+"v": "Kalba FC",
+"rodada": 18,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2024-04-07",
+"m": "Shabab Al-Ahli Club",
+"v": "Al-Jazira Club",
+"rodada": 18,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2024-04-07",
+"m": "Al-Ain FC",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 18,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2024-04-08",
+"m": "Sharjah FC",
+"v": "Emirates Club",
+"rodada": 18,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2024-04-08",
+"m": "Ajman Club",
+"v": "Al-Wasl SC",
+"rodada": 18,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2024-04-15",
+"m": "Al-Wasl SC",
+"v": "Hatta Club",
+"rodada": 19,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2024-04-15",
+"m": "Kalba FC",
+"v": "Al-Wahda FC",
+"rodada": 19,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2024-04-17",
+"m": "Al-Nasr SC (UAE)",
+"v": "Shabab Al-Ahli Club",
+"rodada": 19,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2024-05-10",
+"m": "Al-Jazira Club",
+"v": "Khor Fakkan SSC",
+"rodada": 19,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2024-05-10",
+"m": "Ajman Club",
+"v": "Al-Bataeh CSC",
+"rodada": 19,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2024-05-10",
+"m": "FC Baniyas",
+"v": "Sharjah FC",
+"rodada": 19,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2024-06-05",
+"m": "Emirates Club",
+"v": "Al-Ain FC",
+"rodada": 19,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2024-04-20",
+"m": "Hatta Club",
+"v": "Emirates Club",
+"rodada": 20,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2024-04-20",
+"m": "Al-Wahda FC",
+"v": "Ajman Club",
+"rodada": 20,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2024-04-21",
+"m": "Khor Fakkan SSC",
+"v": "FC Baniyas",
+"rodada": 20,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2024-04-21",
+"m": "Al-Bataeh CSC",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 20,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2024-04-21",
+"m": "Shabab Al-Ahli Club",
+"v": "Kalba FC",
+"rodada": 20,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2024-04-21",
+"m": "Sharjah FC",
+"v": "Al-Jazira Club",
+"rodada": 20,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2024-05-29",
+"m": "Al-Ain FC",
+"v": "Al-Wasl SC",
+"rodada": 20,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2024-04-26",
+"m": "Al-Nasr SC (UAE)",
+"v": "Kalba FC",
+"rodada": 21,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2024-04-26",
+"m": "FC Baniyas",
+"v": "Hatta Club",
+"rodada": 21,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2024-04-26",
+"m": "Emirates Club",
+"v": "Al-Wahda FC",
+"rodada": 21,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2024-04-26",
+"m": "Al-Wasl SC",
+"v": "Al-Jazira Club",
+"rodada": 21,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2024-04-27",
+"m": "Ajman Club",
+"v": "Khor Fakkan SSC",
+"rodada": 21,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2024-04-27",
+"m": "Sharjah FC",
+"v": "Al-Bataeh CSC",
+"rodada": 21,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2024-04-27",
+"m": "Al-Ain FC",
+"v": "Shabab Al-Ahli Club",
+"rodada": 21,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2024-05-05",
+"m": "Hatta Club",
+"v": "Ajman Club",
+"rodada": 22,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2024-05-05",
+"m": "Al-Jazira Club",
+"v": "FC Baniyas",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2024-05-06",
+"m": "Al-Bataeh CSC",
+"v": "Al-Wasl SC",
+"rodada": 22,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2024-05-06",
+"m": "Kalba FC",
+"v": "Emirates Club",
+"rodada": 22,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2024-05-06",
+"m": "Shabab Al-Ahli Club",
+"v": "Sharjah FC",
+"rodada": 22,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2024-05-07",
+"m": "Khor Fakkan SSC",
+"v": "Al-Ain FC",
+"rodada": 22,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2024-05-07",
+"m": "Al-Wahda FC",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2024-05-13",
+"m": "Emirates Club",
+"v": "Shabab Al-Ahli Club",
+"rodada": 23,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2024-05-13",
+"m": "Al-Nasr SC (UAE)",
+"v": "Khor Fakkan SSC",
+"rodada": 23,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2024-05-13",
+"m": "Al-Wasl SC",
+"v": "Al-Wahda FC",
+"rodada": 23,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2024-05-14",
+"m": "Sharjah FC",
+"v": "Hatta Club",
+"rodada": 23,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2024-05-14",
+"m": "Ajman Club",
+"v": "Al-Jazira Club",
+"rodada": 23,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2024-05-15",
+"m": "FC Baniyas",
+"v": "Al-Bataeh CSC",
+"rodada": 23,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2024-05-16",
+"m": "Al-Ain FC",
+"v": "Kalba FC",
+"rodada": 23,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2024-05-20",
+"m": "Khor Fakkan SSC",
+"v": "Sharjah FC",
+"rodada": 24,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2024-05-20",
+"m": "Al-Jazira Club",
+"v": "Emirates Club",
+"rodada": 24,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2024-05-20",
+"m": "Al-Wahda FC",
+"v": "Al-Ain FC",
+"rodada": 24,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2024-05-20",
+"m": "Al-Bataeh CSC",
+"v": "Hatta Club",
+"rodada": 24,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2024-05-21",
+"m": "Al-Nasr SC (UAE)",
+"v": "Ajman Club",
+"rodada": 24,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2024-05-21",
+"m": "Shabab Al-Ahli Club",
+"v": "FC Baniyas",
+"rodada": 24,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2024-05-21",
+"m": "Kalba FC",
+"v": "Al-Wasl SC",
+"rodada": 24,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2024-05-24",
+"m": "Hatta Club",
+"v": "Al-Jazira Club",
+"rodada": 25,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2024-05-24",
+"m": "Ajman Club",
+"v": "Sharjah FC",
+"rodada": 25,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2024-05-24",
+"m": "Al-Wahda FC",
+"v": "Khor Fakkan SSC",
+"rodada": 25,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2024-05-24",
+"m": "Emirates Club",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 25,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2024-05-25",
+"m": "Kalba FC",
+"v": "FC Baniyas",
+"rodada": 25,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2024-05-26",
+"m": "Al-Wasl SC",
+"v": "Shabab Al-Ahli Club",
+"rodada": 25,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2024-06-07",
+"m": "Al-Ain FC",
+"v": "Al-Bataeh CSC",
+"rodada": 25,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2024-06-01",
+"m": "Al-Bataeh CSC",
+"v": "Emirates Club",
+"rodada": 26,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2024-06-01",
+"m": "Khor Fakkan SSC",
+"v": "Kalba FC",
+"rodada": 26,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2024-06-01",
+"m": "FC Baniyas",
+"v": "Ajman Club",
+"rodada": 26,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2024-06-01",
+"m": "Sharjah FC",
+"v": "Al-Wahda FC",
+"rodada": 26,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2024-06-02",
+"m": "Al-Jazira Club",
+"v": "Al-Ain FC",
+"rodada": 26,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2024-06-02",
+"m": "Shabab Al-Ahli Club",
+"v": "Hatta Club",
+"rodada": 26,
+"gm": 10,
+"gv": 0
+},
+{
+"data": "2024-06-02",
+"m": "Al-Nasr SC (UAE)",
+"v": "Al-Wasl SC",
+"rodada": 26,
+"gm": 0,
+"gv": 2
+}
+]

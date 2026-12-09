@@ -123,6 +123,7 @@ DICIONARIOS = {
     "OBS_CLASSIFICACAO": "Saídas da liga que não foram rebaixamento comum",
     "AWD": "Jogos decididos fora de campo (placar oficial; o de campo no gols_texto)",
     "OGOL_CORRIGE": "Jogos do ogol corrigidos (com a prova)",
+    "DATA_RSSSF": "Datas que a página da RSSSF não tem (com a fonte)",
 }
 
 CAMPOS_COBERTURA = [("data", "data"), ("hora", "hora"), ("rodada", "rodada"), ("estadio", "estádio"), ("cidade", "cidade"),

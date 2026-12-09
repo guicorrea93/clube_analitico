@@ -18,6 +18,9 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "comum-asia"))
+from datas_rsssf import DIA_SEMANA_RX, MES_RX  # noqa: E402
+
 AQUI = Path(__file__).resolve().parent
 PASTA = AQUI.parent.parent / "data" / "coleta" / "kor-1" / "rsssf"
 MESES = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
@@ -68,16 +71,17 @@ def jogos(ano: int) -> list[dict]:
         if m:
             data = f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
         else:
-            m = re.match(r"^\[?(?:[A-Za-z]+,?\s+)?([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2})(?:,\s*(\d{4}))?\]?\s*$", s) or \
-                re.search(r"\[([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2})(?:,\s*(\d{4}))?\]\s*$", s)
-            if m and m.group(1).lower() in MESES:
-                data = f"{m.group(3) or ano}-{MESES[m.group(1).lower()]:02d}-{int(m.group(2)):02d}"
+            # só o nome do mês inteiro ou abreviado (datas_rsssf.py): "[Junior 6" é autor, não data
+            m = re.match(rf"(?i)^\[?{DIA_SEMANA_RX}{MES_RX}(?![a-z])\.?\s+(\d{{1,2}})(?:,\s*(\d{{4}}))?\]?\s*$", s) or \
+                re.search(rf"(?i)\[{MES_RX}(?![a-z])\.?\s+(\d{{1,2}})(?:,\s*(\d{{4}}))?\]\s*$", s)
+            if m and 1 <= int(m.group(2)) <= 31:
+                data = f"{m.group(3) or ano}-{MESES[m.group(1).lower()[:3]]:02d}-{int(m.group(2)):02d}"
         j = JOGO.match(linha)
         if j and not re.match(r"^\s*\d+\.", linha):
             aut, k = "", i + 1
             prox = linhas[k].strip() if k < len(linhas) else ""
-            data_ = re.match(r"^\[(?:[A-Za-z]+,?\s+)?([A-Za-z]{3})[a-z]*\.?\s+\d{1,2}\b", prox)
-            if prox.startswith("[") and not (data_ and data_.group(1).lower() in MESES):   # os autores na linha de baixo
+            data_ = re.match(rf"(?i)^\[{DIA_SEMANA_RX}{MES_RX}(?![a-z])\.?\s+\d{{1,2}}\b", prox)
+            if prox.startswith("[") and not data_:   # os autores na linha de baixo
                 aut = linhas[k].strip()
                 while "]" not in aut and k + 1 < len(linhas):
                     k += 1

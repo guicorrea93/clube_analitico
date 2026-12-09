@@ -1,0 +1,1458 @@
+[
+{
+"data": "2002-10-17",
+"m": "Esteghlal FC",
+"v": "PAS Tehran",
+"rodada": 1,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2002-10-18",
+"m": "Paykan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 1,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2002-10-18",
+"m": "Malavan Bandar Anzali",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 1,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2002-10-18",
+"m": "Saipa FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 1,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2002-10-18",
+"m": "Sepahan FC",
+"v": "Sanat Naft FC",
+"rodada": 1,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2002-10-18",
+"m": "Bargh Shiraz FC",
+"v": "Piroozi FC",
+"rodada": 1,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2002-10-18",
+"m": "Foolad FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 1,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2002-10-24",
+"m": "PAS Tehran",
+"v": "Malavan Bandar Anzali",
+"rodada": 2,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2002-10-25",
+"m": "Esteghlal Ahvaz",
+"v": "Bargh Shiraz FC",
+"rodada": 2,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2002-10-25",
+"m": "Aboomoslem Khorasan",
+"v": "Sepahan FC",
+"rodada": 2,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2002-10-25",
+"m": "Zob Ahan Esfahan",
+"v": "Saipa FC",
+"rodada": 2,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2002-10-25",
+"m": "Piroozi FC",
+"v": "Paykan FC",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2002-10-25",
+"m": "Fajr Sepasi Shiraz",
+"v": "Foolad FC",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2002-10-30",
+"m": "Sanat Naft FC",
+"v": "Esteghlal FC",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2002-10-31",
+"m": "Paykan FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2002-11-01",
+"m": "Zob Ahan Esfahan",
+"v": "Aboomoslem Khorasan",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2002-11-01",
+"m": "Bargh Shiraz FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 3,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2002-11-01",
+"m": "Foolad FC",
+"v": "PAS Tehran",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2002-11-01",
+"m": "Saipa FC",
+"v": "Piroozi FC",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2002-11-03",
+"m": "Malavan Bandar Anzali",
+"v": "Sanat Naft FC",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2002-11-03",
+"m": "Esteghlal FC",
+"v": "Sepahan FC",
+"rodada": 3,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2002-11-05",
+"m": "Fajr Sepasi Shiraz",
+"v": "Paykan FC",
+"rodada": 4,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2002-11-05",
+"m": "Piroozi FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 4,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2002-11-05",
+"m": "PAS Tehran",
+"v": "Bargh Shiraz FC",
+"rodada": 4,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2002-11-05",
+"m": "Esteghlal Ahvaz",
+"v": "Saipa FC",
+"rodada": 4,
+"gm": 2,
+"gv": 5
+},
+{
+"data": "2002-11-08",
+"m": "Sepahan FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 4,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2002-11-08",
+"m": "Aboomoslem Khorasan",
+"v": "Esteghlal FC",
+"rodada": 4,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2002-11-08",
+"m": "Sanat Naft FC",
+"v": "Foolad FC",
+"rodada": 4,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2002-11-21",
+"m": "Saipa FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 5,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2002-11-21",
+"m": "Aboomoslem Khorasan",
+"v": "Piroozi FC",
+"rodada": 5,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2002-11-22",
+"m": "Bargh Shiraz FC",
+"v": "Sanat Naft FC",
+"rodada": 5,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2002-11-22",
+"m": "Zob Ahan Esfahan",
+"v": "Esteghlal Ahvaz",
+"rodada": 5,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2002-11-22",
+"m": "Paykan FC",
+"v": "PAS Tehran",
+"rodada": 5,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2002-11-22",
+"m": "Foolad FC",
+"v": "Sepahan FC",
+"rodada": 5,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2002-12-03",
+"m": "Esteghlal FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 5,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2002-12-06",
+"m": "Sanat Naft FC",
+"v": "Paykan FC",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2002-12-06",
+"m": "Sepahan FC",
+"v": "Bargh Shiraz FC",
+"rodada": 6,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2002-12-06",
+"m": "Fajr Sepasi Shiraz",
+"v": "Zob Ahan Esfahan",
+"rodada": 6,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2002-12-06",
+"m": "PAS Tehran",
+"v": "Saipa FC",
+"rodada": 6,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2002-12-06",
+"m": "Esteghlal Ahvaz",
+"v": "Piroozi FC",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2002-12-08",
+"m": "Malavan Bandar Anzali",
+"v": "Aboomoslem Khorasan",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2002-12-08",
+"m": "Esteghlal FC",
+"v": "Foolad FC",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2002-12-12",
+"m": "Saipa FC",
+"v": "Sanat Naft FC",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2002-12-12",
+"m": "Paykan FC",
+"v": "Sepahan FC",
+"rodada": 7,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2002-12-13",
+"m": "Aboomoslem Khorasan",
+"v": "Esteghlal Ahvaz",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2002-12-13",
+"m": "Zob Ahan Esfahan",
+"v": "PAS Tehran",
+"rodada": 7,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2002-12-13",
+"m": "Piroozi FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 7,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2002-12-13",
+"m": "Foolad FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 7,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2002-12-14",
+"m": "Bargh Shiraz FC",
+"v": "Esteghlal FC",
+"rodada": 7,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2002-12-19",
+"m": "PAS Tehran",
+"v": "Piroozi FC",
+"rodada": 8,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2002-12-20",
+"m": "Sanat Naft FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 8,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2002-12-20",
+"m": "Fajr Sepasi Shiraz",
+"v": "Esteghlal Ahvaz",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2002-12-20",
+"m": "Esteghlal FC",
+"v": "Paykan FC",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2002-12-20",
+"m": "Malavan Bandar Anzali",
+"v": "Bargh Shiraz FC",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2002-12-20",
+"m": "Sepahan FC",
+"v": "Saipa FC",
+"rodada": 8,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2002-12-20",
+"m": "Foolad FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2002-12-26",
+"m": "Saipa FC",
+"v": "Esteghlal FC",
+"rodada": 9,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2002-12-27",
+"m": "Paykan FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 9,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2002-12-27",
+"m": "Zob Ahan Esfahan",
+"v": "Sepahan FC",
+"rodada": 9,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2002-12-27",
+"m": "Esteghlal Ahvaz",
+"v": "PAS Tehran",
+"rodada": 9,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2002-12-27",
+"m": "Aboomoslem Khorasan",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 9,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2002-12-27",
+"m": "Piroozi FC",
+"v": "Sanat Naft FC",
+"rodada": 9,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2002-12-27",
+"m": "Bargh Shiraz FC",
+"v": "Foolad FC",
+"rodada": 9,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2003-01-02",
+"m": "Sepahan FC",
+"v": "Piroozi FC",
+"rodada": 10,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2003-01-02",
+"m": "PAS Tehran",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 10,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2003-01-03",
+"m": "Bargh Shiraz FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 10,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2003-01-03",
+"m": "Sanat Naft FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2003-01-03",
+"m": "Esteghlal FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 10,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2003-01-03",
+"m": "Malavan Bandar Anzali",
+"v": "Saipa FC",
+"rodada": 10,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2003-01-03",
+"m": "Foolad FC",
+"v": "Paykan FC",
+"rodada": 10,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2003-01-09",
+"m": "Aboomoslem Khorasan",
+"v": "PAS Tehran",
+"rodada": 11,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2003-01-09",
+"m": "Fajr Sepasi Shiraz",
+"v": "Sanat Naft FC",
+"rodada": 11,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2003-01-09",
+"m": "Paykan FC",
+"v": "Bargh Shiraz FC",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2003-01-09",
+"m": "Zob Ahan Esfahan",
+"v": "Malavan Bandar Anzali",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2003-01-09",
+"m": "Esteghlal Ahvaz",
+"v": "Sepahan FC",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2003-01-09",
+"m": "Saipa FC",
+"v": "Foolad FC",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2003-01-10",
+"m": "Piroozi FC",
+"v": "Esteghlal FC",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2003-01-16",
+"m": "Malavan Bandar Anzali",
+"v": "Piroozi FC",
+"rodada": 12,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2003-01-17",
+"m": "Paykan FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 12,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2003-01-17",
+"m": "Sanat Naft FC",
+"v": "PAS Tehran",
+"rodada": 12,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2003-01-17",
+"m": "Bargh Shiraz FC",
+"v": "Saipa FC",
+"rodada": 12,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2003-01-17",
+"m": "Sepahan FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 12,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2003-01-17",
+"m": "Foolad FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2003-01-18",
+"m": "Esteghlal FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 12,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2003-01-23",
+"m": "Saipa FC",
+"v": "Paykan FC",
+"rodada": 13,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2003-01-23",
+"m": "PAS Tehran",
+"v": "Sepahan FC",
+"rodada": 13,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2003-01-23",
+"m": "Piroozi FC",
+"v": "Foolad FC",
+"rodada": 13,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2003-01-24",
+"m": "Aboomoslem Khorasan",
+"v": "Sanat Naft FC",
+"rodada": 13,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2003-01-24",
+"m": "Zob Ahan Esfahan",
+"v": "Bargh Shiraz FC",
+"rodada": 13,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2003-01-24",
+"m": "Fajr Sepasi Shiraz",
+"v": "Esteghlal FC",
+"rodada": 13,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2003-01-24",
+"m": "Esteghlal Ahvaz",
+"v": "Malavan Bandar Anzali",
+"rodada": 13,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2003-02-12",
+"m": "PAS Tehran",
+"v": "Esteghlal FC",
+"rodada": 14,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2003-02-12",
+"m": "Zob Ahan Esfahan",
+"v": "Paykan FC",
+"rodada": 14,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2003-02-12",
+"m": "Aboomoslem Khorasan",
+"v": "Saipa FC",
+"rodada": 14,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2003-02-12",
+"m": "Sanat Naft FC",
+"v": "Sepahan FC",
+"rodada": 14,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2003-02-12",
+"m": "Fajr Sepasi Shiraz",
+"v": "Malavan Bandar Anzali",
+"rodada": 14,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2003-02-12",
+"m": "Esteghlal Ahvaz",
+"v": "Foolad FC",
+"rodada": 14,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2003-02-14",
+"m": "Piroozi FC",
+"v": "Bargh Shiraz FC",
+"rodada": 14,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2003-02-20",
+"m": "Foolad FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 15,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2003-02-21",
+"m": "Bargh Shiraz FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 15,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2003-02-21",
+"m": "Saipa FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 15,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2003-02-21",
+"m": "Esteghlal FC",
+"v": "Sanat Naft FC",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2003-02-21",
+"m": "Sepahan FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 15,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2003-02-23",
+"m": "Malavan Bandar Anzali",
+"v": "PAS Tehran",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2003-02-23",
+"m": "Paykan FC",
+"v": "Piroozi FC",
+"rodada": 15,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2003-03-07",
+"m": "Aboomoslem Khorasan",
+"v": "Zob Ahan Esfahan",
+"rodada": 16,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2003-03-07",
+"m": "Sanat Naft FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 16,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2003-03-07",
+"m": "Esteghlal Ahvaz",
+"v": "Paykan FC",
+"rodada": 16,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2003-03-07",
+"m": "Fajr Sepasi Shiraz",
+"v": "Bargh Shiraz FC",
+"rodada": 16,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2003-03-16",
+"m": "PAS Tehran",
+"v": "Foolad FC",
+"rodada": 16,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2003-04-11",
+"m": "Piroozi FC",
+"v": "Saipa FC",
+"rodada": 16,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2003-04-25",
+"m": "Sepahan FC",
+"v": "Esteghlal FC",
+"rodada": 16,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2003-03-17",
+"m": "Paykan FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2003-03-17",
+"m": "Bargh Shiraz FC",
+"v": "PAS Tehran",
+"rodada": 17,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2003-03-17",
+"m": "Saipa FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 17,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2003-03-17",
+"m": "Malavan Bandar Anzali",
+"v": "Sepahan FC",
+"rodada": 17,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2003-03-17",
+"m": "Foolad FC",
+"v": "Sanat Naft FC",
+"rodada": 17,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2003-04-29",
+"m": "Esteghlal FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 17,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2003-05-16",
+"m": "Zob Ahan Esfahan",
+"v": "Piroozi FC",
+"rodada": 17,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2003-04-06",
+"m": "PAS Tehran",
+"v": "Paykan FC",
+"rodada": 18,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2003-04-06",
+"m": "Sanat Naft FC",
+"v": "Bargh Shiraz FC",
+"rodada": 18,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2003-04-06",
+"m": "Esteghlal Ahvaz",
+"v": "Zob Ahan Esfahan",
+"rodada": 18,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2003-04-06",
+"m": "Fajr Sepasi Shiraz",
+"v": "Saipa FC",
+"rodada": 18,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2003-04-06",
+"m": "Piroozi FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 18,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2003-04-06",
+"m": "Sepahan FC",
+"v": "Foolad FC",
+"rodada": 18,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2003-04-07",
+"m": "Malavan Bandar Anzali",
+"v": "Esteghlal FC",
+"rodada": 18,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2003-04-14",
+"m": "Aboomoslem Khorasan",
+"v": "Malavan Bandar Anzali",
+"rodada": 19,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2003-04-14",
+"m": "Paykan FC",
+"v": "Sanat Naft FC",
+"rodada": 19,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2003-04-14",
+"m": "Bargh Shiraz FC",
+"v": "Sepahan FC",
+"rodada": 19,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2003-04-14",
+"m": "Zob Ahan Esfahan",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 19,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2003-04-14",
+"m": "Foolad FC",
+"v": "Esteghlal FC",
+"rodada": 19,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2003-04-15",
+"m": "Saipa FC",
+"v": "PAS Tehran",
+"rodada": 19,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2003-04-15",
+"m": "Piroozi FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 19,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2003-04-20",
+"m": "Esteghlal FC",
+"v": "Bargh Shiraz FC",
+"rodada": 20,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2003-04-24",
+"m": "Esteghlal Ahvaz",
+"v": "Aboomoslem Khorasan",
+"rodada": 20,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2003-04-24",
+"m": "Fajr Sepasi Shiraz",
+"v": "Piroozi FC",
+"rodada": 20,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2003-04-24",
+"m": "Malavan Bandar Anzali",
+"v": "Foolad FC",
+"rodada": 20,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2003-04-25",
+"m": "Sanat Naft FC",
+"v": "Saipa FC",
+"rodada": 20,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2003-04-28",
+"m": "PAS Tehran",
+"v": "Zob Ahan Esfahan",
+"rodada": 20,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2003-04-29",
+"m": "Sepahan FC",
+"v": "Paykan FC",
+"rodada": 20,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2003-05-06",
+"m": "Paykan FC",
+"v": "Esteghlal FC",
+"rodada": 21,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2003-05-07",
+"m": "Zob Ahan Esfahan",
+"v": "Sanat Naft FC",
+"rodada": 21,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2003-05-07",
+"m": "Piroozi FC",
+"v": "PAS Tehran",
+"rodada": 21,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2003-05-07",
+"m": "Bargh Shiraz FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 21,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2003-05-07",
+"m": "Esteghlal Ahvaz",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 21,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2003-05-07",
+"m": "Saipa FC",
+"v": "Sepahan FC",
+"rodada": 21,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2003-05-07",
+"m": "Aboomoslem Khorasan",
+"v": "Foolad FC",
+"rodada": 21,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2003-05-11",
+"m": "Malavan Bandar Anzali",
+"v": "Paykan FC",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2003-05-11",
+"m": "Foolad FC",
+"v": "Bargh Shiraz FC",
+"rodada": 22,
+"gm": 2,
+"gv": 5
+},
+{
+"data": "2003-05-11",
+"m": "Fajr Sepasi Shiraz",
+"v": "Aboomoslem Khorasan",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2003-05-11",
+"m": "Esteghlal FC",
+"v": "Saipa FC",
+"rodada": 22,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2003-05-11",
+"m": "PAS Tehran",
+"v": "Esteghlal Ahvaz",
+"rodada": 22,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2003-05-11",
+"m": "Sepahan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 22,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2003-05-12",
+"m": "Sanat Naft FC",
+"v": "Piroozi FC",
+"rodada": 22,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2003-05-19",
+"m": "Paykan FC",
+"v": "Foolad FC",
+"rodada": 23,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2003-05-19",
+"m": "Aboomoslem Khorasan",
+"v": "Bargh Shiraz FC",
+"rodada": 23,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2003-05-19",
+"m": "Esteghlal Ahvaz",
+"v": "Sanat Naft FC",
+"rodada": 23,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2003-05-20",
+"m": "Zob Ahan Esfahan",
+"v": "Esteghlal FC",
+"rodada": 23,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2003-05-21",
+"m": "Fajr Sepasi Shiraz",
+"v": "PAS Tehran",
+"rodada": 23,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2003-05-21",
+"m": "Saipa FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 23,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2003-05-21",
+"m": "Piroozi FC",
+"v": "Sepahan FC",
+"rodada": 23,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2003-05-25",
+"m": "PAS Tehran",
+"v": "Aboomoslem Khorasan",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2003-05-25",
+"m": "Sanat Naft FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 24,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2003-05-25",
+"m": "Bargh Shiraz FC",
+"v": "Paykan FC",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2003-05-25",
+"m": "Foolad FC",
+"v": "Saipa FC",
+"rodada": 24,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2003-05-25",
+"m": "Malavan Bandar Anzali",
+"v": "Zob Ahan Esfahan",
+"rodada": 24,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2003-05-25",
+"m": "Sepahan FC",
+"v": "Esteghlal Ahvaz",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2003-06-13",
+"m": "Esteghlal FC",
+"v": "Piroozi FC",
+"rodada": 24,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2003-06-16",
+"m": "Zob Ahan Esfahan",
+"v": "Foolad FC",
+"rodada": 25,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2003-06-16",
+"m": "Fajr Sepasi Shiraz",
+"v": "Sepahan FC",
+"rodada": 25,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2003-06-17",
+"m": "Saipa FC",
+"v": "Bargh Shiraz FC",
+"rodada": 25,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2003-06-17",
+"m": "Aboomoslem Khorasan",
+"v": "Paykan FC",
+"rodada": 25,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2003-06-17",
+"m": "PAS Tehran",
+"v": "Sanat Naft FC",
+"rodada": 25,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2003-06-17",
+"m": "Piroozi FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 25,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2003-06-17",
+"m": "Esteghlal Ahvaz",
+"v": "Esteghlal FC",
+"rodada": 25,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2003-06-22",
+"m": "Sepahan FC",
+"v": "PAS Tehran",
+"rodada": 26,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2003-06-22",
+"m": "Foolad FC",
+"v": "Piroozi FC",
+"rodada": 26,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2003-06-22",
+"m": "Sanat Naft FC",
+"v": "Aboomoslem Khorasan",
+"rodada": 26,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2003-06-22",
+"m": "Paykan FC",
+"v": "Saipa FC",
+"rodada": 26,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2003-06-22",
+"m": "Bargh Shiraz FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 26,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2003-06-22",
+"m": "Esteghlal FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 26,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2003-06-22",
+"m": "Malavan Bandar Anzali",
+"v": "Esteghlal Ahvaz",
+"rodada": 26,
+"gm": 0,
+"gv": 0
+}
+]

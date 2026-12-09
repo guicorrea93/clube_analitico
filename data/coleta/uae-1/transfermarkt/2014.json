@@ -1,0 +1,1458 @@
+[
+{
+"data": "2014-09-15",
+"m": "Al-Fujairah SC",
+"v": "Emirates Club",
+"rodada": 1,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-09-15",
+"m": "Al-Wasl SC",
+"v": "Al-Dhafra FC",
+"rodada": 1,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2014-09-15",
+"m": "FC Baniyas",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 1,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-09-15",
+"m": "Ajman Club",
+"v": "Al-Jazira Club",
+"rodada": 1,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2014-09-16",
+"m": "Sharjah FC",
+"v": "Al-Ahli Dubai Club (- 2017)",
+"rodada": 1,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-09-16",
+"m": "Al-Wahda FC",
+"v": "Al-Ittihad Kalba SC",
+"rodada": 1,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2014-12-22",
+"m": "Al-Shabab Al-Arabi Club (1958 - 2017)",
+"v": "Al-Ain FC",
+"rodada": 1,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-09-20",
+"m": "Al-Dhafra FC",
+"v": "Ajman Club",
+"rodada": 2,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-09-20",
+"m": "Al-Ain FC",
+"v": "Al-Wasl SC",
+"rodada": 2,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-09-20",
+"m": "Al-Jazira Club",
+"v": "Al-Fujairah SC",
+"rodada": 2,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2014-09-21",
+"m": "Emirates Club",
+"v": "Al-Wahda FC",
+"rodada": 2,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-09-21",
+"m": "Al-Nasr SC (UAE)",
+"v": "Sharjah FC",
+"rodada": 2,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2014-09-21",
+"m": "Al-Ittihad Kalba SC",
+"v": "FC Baniyas",
+"rodada": 2,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-09-21",
+"m": "Al-Ahli Dubai Club (- 2017)",
+"v": "Al-Shabab Al-Arabi Club (1958 - 2017)",
+"rodada": 2,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2014-09-24",
+"m": "Ajman Club",
+"v": "Al-Ain FC",
+"rodada": 3,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2014-09-25",
+"m": "Al-Fujairah SC",
+"v": "Al-Dhafra FC",
+"rodada": 3,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-09-25",
+"m": "Al-Jazira Club",
+"v": "Emirates Club",
+"rodada": 3,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2014-09-26",
+"m": "Sharjah FC",
+"v": "Al-Ittihad Kalba SC",
+"rodada": 3,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2014-09-26",
+"m": "Al-Shabab Al-Arabi Club (1958 - 2017)",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 3,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-09-26",
+"m": "FC Baniyas",
+"v": "Al-Wahda FC",
+"rodada": 3,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-09-26",
+"m": "Al-Wasl SC",
+"v": "Al-Ahli Dubai Club (- 2017)",
+"rodada": 3,
+"gm": 1,
+"gv": 5
+},
+{
+"data": "2014-09-29",
+"m": "Al-Ahli Dubai Club (- 2017)",
+"v": "Ajman Club",
+"rodada": 4,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-09-29",
+"m": "Al-Dhafra FC",
+"v": "Al-Jazira Club",
+"rodada": 4,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2014-09-30",
+"m": "Al-Ittihad Kalba SC",
+"v": "Al-Shabab Al-Arabi Club (1958 - 2017)",
+"rodada": 4,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2014-09-30",
+"m": "Al-Wahda FC",
+"v": "Sharjah FC",
+"rodada": 4,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-09-30",
+"m": "Al-Nasr SC (UAE)",
+"v": "Al-Wasl SC",
+"rodada": 4,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-09-30",
+"m": "Emirates Club",
+"v": "FC Baniyas",
+"rodada": 4,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2015-02-28",
+"m": "Al-Ain FC",
+"v": "Al-Fujairah SC",
+"rodada": 4,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2014-10-05",
+"m": "Al-Wasl SC",
+"v": "Al-Ittihad Kalba SC",
+"rodada": 5,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-10-05",
+"m": "Ajman Club",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 5,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2014-10-05",
+"m": "Al-Dhafra FC",
+"v": "Emirates Club",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-10-05",
+"m": "Sharjah FC",
+"v": "FC Baniyas",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-10-05",
+"m": "Al-Shabab Al-Arabi Club (1958 - 2017)",
+"v": "Al-Wahda FC",
+"rodada": 5,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-10-05",
+"m": "Al-Fujairah SC",
+"v": "Al-Ahli Dubai Club (- 2017)",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-10-05",
+"m": "Al-Jazira Club",
+"v": "Al-Ain FC",
+"rodada": 5,
+"gm": 4,
+"gv": 3
+},
+{
+"data": "2014-10-17",
+"m": "Emirates Club",
+"v": "Sharjah FC",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-10-17",
+"m": "Al-Nasr SC (UAE)",
+"v": "Al-Fujairah SC",
+"rodada": 6,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2014-10-17",
+"m": "FC Baniyas",
+"v": "Al-Shabab Al-Arabi Club (1958 - 2017)",
+"rodada": 6,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-10-17",
+"m": "Al-Ain FC",
+"v": "Al-Dhafra FC",
+"rodada": 6,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2014-10-18",
+"m": "Al-Ittihad Kalba SC",
+"v": "Ajman Club",
+"rodada": 6,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2014-10-18",
+"m": "Al-Wahda FC",
+"v": "Al-Wasl SC",
+"rodada": 6,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2014-10-18",
+"m": "Al-Ahli Dubai Club (- 2017)",
+"v": "Al-Jazira Club",
+"rodada": 6,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2014-10-22",
+"m": "Al-Fujairah SC",
+"v": "Al-Ittihad Kalba SC",
+"rodada": 7,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-10-22",
+"m": "Al-Shabab Al-Arabi Club (1958 - 2017)",
+"v": "Sharjah FC",
+"rodada": 7,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2014-10-22",
+"m": "Al-Ain FC",
+"v": "Emirates Club",
+"rodada": 7,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-10-23",
+"m": "Al-Wasl SC",
+"v": "FC Baniyas",
+"rodada": 7,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-10-23",
+"m": "Ajman Club",
+"v": "Al-Wahda FC",
+"rodada": 7,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2014-10-23",
+"m": "Al-Dhafra FC",
+"v": "Al-Ahli Dubai Club (- 2017)",
+"rodada": 7,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2014-10-23",
+"m": "Al-Jazira Club",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 7,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2014-10-27",
+"m": "Al-Wahda FC",
+"v": "Al-Fujairah SC",
+"rodada": 8,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-10-27",
+"m": "Emirates Club",
+"v": "Al-Shabab Al-Arabi Club (1958 - 2017)",
+"rodada": 8,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2014-10-27",
+"m": "Al-Ahli Dubai Club (- 2017)",
+"v": "Al-Ain FC",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-10-28",
+"m": "Al-Nasr SC (UAE)",
+"v": "Al-Dhafra FC",
+"rodada": 8,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-10-28",
+"m": "FC Baniyas",
+"v": "Ajman Club",
+"rodada": 8,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2014-10-28",
+"m": "Sharjah FC",
+"v": "Al-Wasl SC",
+"rodada": 8,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-10-28",
+"m": "Al-Ittihad Kalba SC",
+"v": "Al-Jazira Club",
+"rodada": 8,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2014-11-29",
+"m": "Ajman Club",
+"v": "Sharjah FC",
+"rodada": 9,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2014-11-29",
+"m": "Al-Wasl SC",
+"v": "Al-Shabab Al-Arabi Club (1958 - 2017)",
+"rodada": 9,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2014-11-29",
+"m": "Al-Dhafra FC",
+"v": "Al-Ittihad Kalba SC",
+"rodada": 9,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2014-11-30",
+"m": "Al-Fujairah SC",
+"v": "FC Baniyas",
+"rodada": 9,
+"gm": 0,
+"gv": 7
+},
+{
+"data": "2014-11-30",
+"m": "Al-Ain FC",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-11-30",
+"m": "Al-Jazira Club",
+"v": "Al-Wahda FC",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-11-30",
+"m": "Al-Ahli Dubai Club (- 2017)",
+"v": "Emirates Club",
+"rodada": 9,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-12-04",
+"m": "Sharjah FC",
+"v": "Al-Fujairah SC",
+"rodada": 10,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2014-12-04",
+"m": "Al-Wahda FC",
+"v": "Al-Dhafra FC",
+"rodada": 10,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-12-04",
+"m": "Al-Shabab Al-Arabi Club (1958 - 2017)",
+"v": "Ajman Club",
+"rodada": 10,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-12-05",
+"m": "Emirates Club",
+"v": "Al-Wasl SC",
+"rodada": 10,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2014-12-05",
+"m": "FC Baniyas",
+"v": "Al-Jazira Club",
+"rodada": 10,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2014-12-05",
+"m": "Al-Ittihad Kalba SC",
+"v": "Al-Ain FC",
+"rodada": 10,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2014-12-05",
+"m": "Al-Nasr SC (UAE)",
+"v": "Al-Ahli Dubai Club (- 2017)",
+"rodada": 10,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-12-09",
+"m": "Al-Fujairah SC",
+"v": "Al-Shabab Al-Arabi Club (1958 - 2017)",
+"rodada": 11,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2014-12-09",
+"m": "Ajman Club",
+"v": "Al-Wasl SC",
+"rodada": 11,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-12-09",
+"m": "Al-Dhafra FC",
+"v": "FC Baniyas",
+"rodada": 11,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2014-12-10",
+"m": "Al-Ahli Dubai Club (- 2017)",
+"v": "Al-Ittihad Kalba SC",
+"rodada": 11,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-12-10",
+"m": "Al-Jazira Club",
+"v": "Sharjah FC",
+"rodada": 11,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-12-10",
+"m": "Al-Nasr SC (UAE)",
+"v": "Emirates Club",
+"rodada": 11,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2014-12-10",
+"m": "Al-Ain FC",
+"v": "Al-Wahda FC",
+"rodada": 11,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2014-12-14",
+"m": "Al-Wasl SC",
+"v": "Al-Fujairah SC",
+"rodada": 12,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2014-12-14",
+"m": "FC Baniyas",
+"v": "Al-Ain FC",
+"rodada": 12,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2014-12-14",
+"m": "Sharjah FC",
+"v": "Al-Dhafra FC",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-12-14",
+"m": "Al-Shabab Al-Arabi Club (1958 - 2017)",
+"v": "Al-Jazira Club",
+"rodada": 12,
+"gm": 3,
+"gv": 4
+},
+{
+"data": "2014-12-15",
+"m": "Al-Ittihad Kalba SC",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 12,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-12-15",
+"m": "Al-Wahda FC",
+"v": "Al-Ahli Dubai Club (- 2017)",
+"rodada": 12,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-12-15",
+"m": "Emirates Club",
+"v": "Ajman Club",
+"rodada": 12,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2014-12-18",
+"m": "Al-Dhafra FC",
+"v": "Al-Shabab Al-Arabi Club (1958 - 2017)",
+"rodada": 13,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-12-18",
+"m": "Al-Ain FC",
+"v": "Sharjah FC",
+"rodada": 13,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2014-12-19",
+"m": "Emirates Club",
+"v": "Al-Ittihad Kalba SC",
+"rodada": 13,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-12-19",
+"m": "Al-Jazira Club",
+"v": "Al-Wasl SC",
+"rodada": 13,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2014-12-20",
+"m": "Al-Fujairah SC",
+"v": "Ajman Club",
+"rodada": 13,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-12-20",
+"m": "Al-Ahli Dubai Club (- 2017)",
+"v": "FC Baniyas",
+"rodada": 13,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-12-20",
+"m": "Al-Nasr SC (UAE)",
+"v": "Al-Wahda FC",
+"rodada": 13,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2015-02-04",
+"m": "Al-Ittihad Kalba SC",
+"v": "Al-Wahda FC",
+"rodada": 14,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-02-04",
+"m": "Emirates Club",
+"v": "Al-Fujairah SC",
+"rodada": 14,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2015-02-04",
+"m": "Al-Dhafra FC",
+"v": "Al-Wasl SC",
+"rodada": 14,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2015-02-04",
+"m": "Al-Nasr SC (UAE)",
+"v": "FC Baniyas",
+"rodada": 14,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2015-02-04",
+"m": "Al-Ahli Dubai Club (- 2017)",
+"v": "Sharjah FC",
+"rodada": 14,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2015-02-04",
+"m": "Al-Ain FC",
+"v": "Al-Shabab Al-Arabi Club (1958 - 2017)",
+"rodada": 14,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2015-02-04",
+"m": "Al-Jazira Club",
+"v": "Ajman Club",
+"rodada": 14,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2015-02-08",
+"m": "Al-Fujairah SC",
+"v": "Al-Jazira Club",
+"rodada": 15,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2015-02-08",
+"m": "FC Baniyas",
+"v": "Al-Ittihad Kalba SC",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-02-08",
+"m": "Al-Wahda FC",
+"v": "Emirates Club",
+"rodada": 15,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2015-02-08",
+"m": "Al-Shabab Al-Arabi Club (1958 - 2017)",
+"v": "Al-Ahli Dubai Club (- 2017)",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-02-08",
+"m": "Sharjah FC",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 15,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2015-02-09",
+"m": "Ajman Club",
+"v": "Al-Dhafra FC",
+"rodada": 15,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-02-09",
+"m": "Al-Wasl SC",
+"v": "Al-Ain FC",
+"rodada": 15,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-02-12",
+"m": "Emirates Club",
+"v": "Al-Jazira Club",
+"rodada": 16,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2015-02-12",
+"m": "Al-Wahda FC",
+"v": "FC Baniyas",
+"rodada": 16,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2015-02-12",
+"m": "Al-Nasr SC (UAE)",
+"v": "Al-Shabab Al-Arabi Club (1958 - 2017)",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-02-13",
+"m": "Al-Ahli Dubai Club (- 2017)",
+"v": "Al-Wasl SC",
+"rodada": 16,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2015-02-13",
+"m": "Al-Ain FC",
+"v": "Ajman Club",
+"rodada": 16,
+"gm": 7,
+"gv": 1
+},
+{
+"data": "2015-02-14",
+"m": "Al-Dhafra FC",
+"v": "Al-Fujairah SC",
+"rodada": 16,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2015-02-14",
+"m": "Al-Ittihad Kalba SC",
+"v": "Sharjah FC",
+"rodada": 16,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2015-02-19",
+"m": "Al-Fujairah SC",
+"v": "Al-Ain FC",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-02-19",
+"m": "Ajman Club",
+"v": "Al-Ahli Dubai Club (- 2017)",
+"rodada": 17,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2015-02-20",
+"m": "FC Baniyas",
+"v": "Emirates Club",
+"rodada": 17,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2015-02-20",
+"m": "Al-Wasl SC",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 17,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2015-02-21",
+"m": "Al-Shabab Al-Arabi Club (1958 - 2017)",
+"v": "Al-Ittihad Kalba SC",
+"rodada": 17,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2015-02-21",
+"m": "Al-Jazira Club",
+"v": "Al-Dhafra FC",
+"rodada": 17,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2015-02-21",
+"m": "Sharjah FC",
+"v": "Al-Wahda FC",
+"rodada": 17,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2015-03-07",
+"m": "Emirates Club",
+"v": "Al-Dhafra FC",
+"rodada": 18,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2015-03-07",
+"m": "Al-Nasr SC (UAE)",
+"v": "Ajman Club",
+"rodada": 18,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-03-07",
+"m": "FC Baniyas",
+"v": "Sharjah FC",
+"rodada": 18,
+"gm": 2,
+"gv": 5
+},
+{
+"data": "2015-03-07",
+"m": "Al-Ittihad Kalba SC",
+"v": "Al-Wasl SC",
+"rodada": 18,
+"gm": 1,
+"gv": 6
+},
+{
+"data": "2015-03-08",
+"m": "Al-Wahda FC",
+"v": "Al-Shabab Al-Arabi Club (1958 - 2017)",
+"rodada": 18,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-03-08",
+"m": "Al-Ahli Dubai Club (- 2017)",
+"v": "Al-Fujairah SC",
+"rodada": 18,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2015-03-08",
+"m": "Al-Ain FC",
+"v": "Al-Jazira Club",
+"rodada": 18,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2015-03-12",
+"m": "Ajman Club",
+"v": "Al-Ittihad Kalba SC",
+"rodada": 19,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-03-12",
+"m": "Al-Wasl SC",
+"v": "Al-Wahda FC",
+"rodada": 19,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2015-03-12",
+"m": "Al-Jazira Club",
+"v": "Al-Ahli Dubai Club (- 2017)",
+"rodada": 19,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2015-03-13",
+"m": "Sharjah FC",
+"v": "Emirates Club",
+"rodada": 19,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-03-13",
+"m": "Al-Dhafra FC",
+"v": "Al-Ain FC",
+"rodada": 19,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-03-13",
+"m": "Al-Shabab Al-Arabi Club (1958 - 2017)",
+"v": "FC Baniyas",
+"rodada": 19,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-03-13",
+"m": "Al-Fujairah SC",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 19,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-03-21",
+"m": "Al-Ittihad Kalba SC",
+"v": "Al-Fujairah SC",
+"rodada": 20,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2015-03-21",
+"m": "Sharjah FC",
+"v": "Al-Shabab Al-Arabi Club (1958 - 2017)",
+"rodada": 20,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2015-03-21",
+"m": "FC Baniyas",
+"v": "Al-Wasl SC",
+"rodada": 20,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2015-03-22",
+"m": "Al-Ahli Dubai Club (- 2017)",
+"v": "Al-Dhafra FC",
+"rodada": 20,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-03-22",
+"m": "Al-Wahda FC",
+"v": "Ajman Club",
+"rodada": 20,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2015-03-22",
+"m": "Emirates Club",
+"v": "Al-Ain FC",
+"rodada": 20,
+"gm": 1,
+"gv": 5
+},
+{
+"data": "2015-03-22",
+"m": "Al-Nasr SC (UAE)",
+"v": "Al-Jazira Club",
+"rodada": 20,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2015-04-02",
+"m": "Al-Ain FC",
+"v": "Al-Ahli Dubai Club (- 2017)",
+"rodada": 21,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-04-02",
+"m": "Al-Shabab Al-Arabi Club (1958 - 2017)",
+"v": "Emirates Club",
+"rodada": 21,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2015-04-03",
+"m": "Al-Fujairah SC",
+"v": "Al-Wahda FC",
+"rodada": 21,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-04-03",
+"m": "Al-Jazira Club",
+"v": "Al-Ittihad Kalba SC",
+"rodada": 21,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2015-04-03",
+"m": "Al-Dhafra FC",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 21,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2015-04-03",
+"m": "Ajman Club",
+"v": "FC Baniyas",
+"rodada": 21,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2015-04-03",
+"m": "Al-Wasl SC",
+"v": "Sharjah FC",
+"rodada": 21,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2015-04-11",
+"m": "Al-Ittihad Kalba SC",
+"v": "Al-Dhafra FC",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-04-11",
+"m": "Sharjah FC",
+"v": "Ajman Club",
+"rodada": 22,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2015-04-11",
+"m": "Al-Nasr SC (UAE)",
+"v": "Al-Ain FC",
+"rodada": 22,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2015-04-12",
+"m": "Al-Shabab Al-Arabi Club (1958 - 2017)",
+"v": "Al-Wasl SC",
+"rodada": 22,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2015-04-12",
+"m": "FC Baniyas",
+"v": "Al-Fujairah SC",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-04-12",
+"m": "Al-Wahda FC",
+"v": "Al-Jazira Club",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-04-12",
+"m": "Emirates Club",
+"v": "Al-Ahli Dubai Club (- 2017)",
+"rodada": 22,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-04-16",
+"m": "Al-Ain FC",
+"v": "Al-Ittihad Kalba SC",
+"rodada": 23,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2015-04-16",
+"m": "Al-Dhafra FC",
+"v": "Al-Wahda FC",
+"rodada": 23,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2015-04-16",
+"m": "Al-Ahli Dubai Club (- 2017)",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 23,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2015-04-17",
+"m": "Al-Fujairah SC",
+"v": "Sharjah FC",
+"rodada": 23,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2015-04-17",
+"m": "Ajman Club",
+"v": "Al-Shabab Al-Arabi Club (1958 - 2017)",
+"rodada": 23,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2015-04-17",
+"m": "Al-Jazira Club",
+"v": "FC Baniyas",
+"rodada": 23,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2015-04-17",
+"m": "Al-Wasl SC",
+"v": "Emirates Club",
+"rodada": 23,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2015-04-26",
+"m": "Al-Ittihad Kalba SC",
+"v": "Al-Ahli Dubai Club (- 2017)",
+"rodada": 24,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2015-04-26",
+"m": "Al-Shabab Al-Arabi Club (1958 - 2017)",
+"v": "Al-Fujairah SC",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-04-26",
+"m": "Al-Wasl SC",
+"v": "Ajman Club",
+"rodada": 24,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2015-04-26",
+"m": "FC Baniyas",
+"v": "Al-Dhafra FC",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-04-27",
+"m": "Sharjah FC",
+"v": "Al-Jazira Club",
+"rodada": 24,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2015-04-27",
+"m": "Al-Wahda FC",
+"v": "Al-Ain FC",
+"rodada": 24,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2015-04-27",
+"m": "Emirates Club",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 24,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2015-05-01",
+"m": "Al-Nasr SC (UAE)",
+"v": "Al-Ittihad Kalba SC",
+"rodada": 25,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2015-05-01",
+"m": "Al-Ain FC",
+"v": "FC Baniyas",
+"rodada": 25,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2015-05-01",
+"m": "Al-Ahli Dubai Club (- 2017)",
+"v": "Al-Wahda FC",
+"rodada": 25,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-05-01",
+"m": "Al-Jazira Club",
+"v": "Al-Shabab Al-Arabi Club (1958 - 2017)",
+"rodada": 25,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2015-05-02",
+"m": "Al-Dhafra FC",
+"v": "Sharjah FC",
+"rodada": 25,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2015-05-02",
+"m": "Al-Fujairah SC",
+"v": "Al-Wasl SC",
+"rodada": 25,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2015-05-02",
+"m": "Ajman Club",
+"v": "Emirates Club",
+"rodada": 25,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2015-05-08",
+"m": "Ajman Club",
+"v": "Al-Fujairah SC",
+"rodada": 26,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2015-05-08",
+"m": "Al-Ittihad Kalba SC",
+"v": "Emirates Club",
+"rodada": 26,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2015-05-09",
+"m": "Sharjah FC",
+"v": "Al-Ain FC",
+"rodada": 26,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-05-10",
+"m": "Al-Shabab Al-Arabi Club (1958 - 2017)",
+"v": "Al-Dhafra FC",
+"rodada": 26,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2015-05-10",
+"m": "Al-Wasl SC",
+"v": "Al-Jazira Club",
+"rodada": 26,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2015-05-10",
+"m": "Al-Wahda FC",
+"v": "Al-Nasr SC (UAE)",
+"rodada": 26,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2015-05-10",
+"m": "FC Baniyas",
+"v": "Al-Ahli Dubai Club (- 2017)",
+"rodada": 26,
+"gm": 1,
+"gv": 0
+}
+]

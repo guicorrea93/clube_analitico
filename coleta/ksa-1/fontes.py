@@ -23,7 +23,7 @@ sys.path.insert(0, str(AQUI))
 import ler_rsssf  # noqa: E402
 from clubes_ksa import clube  # noqa: E402
 from edicoes import fase_playoff  # noqa: E402
-from explicacoes import OGOL_CORRIGE  # noqa: E402
+from explicacoes import DATA_RSSSF, OGOL_CORRIGE  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "ksa-1"
 
@@ -55,11 +55,21 @@ def _jogo(j: dict, fonte: str, fase: str, fim: int) -> dict:
             "awd": j.get("awd", False), "campo": j.get("campo")}
 
 
+def _data_rsssf(jogos: list[dict], fim: int) -> list[dict]:
+    """Datas que a página não tem ou tem errada (explicacoes.DATA_RSSSF)."""
+    for j in jogos:
+        d = DATA_RSSSF.get((fim, j["fase"], j["mandante"], j["visitante"]))
+        if d:
+            j["data"] = d["data"] or None
+            j["obs"].append(("data fora da RSSSF: " if d["data"] else "sem data: ") + d["motivo"])
+    return jogos
+
+
 def rsssf_liga(fim: int) -> list[dict]:
     p = ler_rsssf.pagina(fim)
-    return [_jogo(j, "RSSSF", "Liga", fim) for j in p["jogos"] if not j["fora"] and fase_playoff(j["secao"]) is None
-            and not re.search(r"(?i)relegation|promotion|play-?off|\d{2}\s", j["secao"]) or
-            (not j["fora"] and re.match(r"(?i)round|group", j["secao"]))]
+    return _data_rsssf([_jogo(j, "RSSSF", "Liga", fim) for j in p["jogos"] if not j["fora"] and fase_playoff(j["secao"]) is None
+                        and not re.search(r"(?i)relegation|promotion|play-?off|\d{2}\s", j["secao"]) or
+                        (not j["fora"] and re.match(r"(?i)round|group", j["secao"]))], fim)
 
 
 def rsssf_playoff(fim: int) -> list[dict]:
@@ -71,6 +81,7 @@ def rsssf_playoff(fim: int) -> list[dict]:
         f = fase_playoff(j["secao"])
         if f:
             saida.append(_jogo(j, "RSSSF", f, fim))
+    _data_rsssf(saida, fim)
     # pênaltis anotados nas duas pernas de um confronto de ida e volta: valem só na 2ª
     por_par = {}
     for j in saida:
@@ -132,7 +143,8 @@ def ogol(fim: int) -> list[dict]:
             continue
         cor = OGOL_CORRIGE.get(str(o["id"]), {})
         o = dict(o, mandante=cor.get("mandante", o["mandante"]), visitante=cor.get("visitante", o["visitante"]),
-                 gols_mandante=cor.get("gm", o["gols_mandante"]), gols_visitante=cor.get("gv", o["gols_visitante"]))
+                 gols_mandante=cor.get("gm", o["gols_mandante"]), gols_visitante=cor.get("gv", o["gols_visitante"]),
+                 data=cor["data"] or None if "data" in cor else o["data"])
         saida.append({"mandante": _c(o["mandante"]), "visitante": _c(o["visitante"]), "gm": o["gols_mandante"],
                       "gv": o["gols_visitante"], "pm": None, "pv": None, "prorrogacao": False, "gol_de_ouro": False,
                       "data": o["data"], "hora": None, "rodada": o.get("rodada"), "fase": "Liga", "grupo": "",

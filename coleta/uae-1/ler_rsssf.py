@@ -17,10 +17,14 @@ Uso como biblioteca: pagina(fim) -> {"tabelas": [...], "jogos": [...]}; para ver
 """
 from __future__ import annotations
 
+import datetime
 import html
 import re
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "comum-asia"))
+from datas_rsssf import ano_na_temporada, mes_dia  # noqa: E402
 
 AQUI = Path(__file__).resolve().parent
 PASTA = AQUI.parent.parent / "data" / "coleta" / "uae-1" / "rsssf"
@@ -33,6 +37,12 @@ TABELA = re.compile(rf"^\s*(\d+)\.\s*({NOME_T})#?\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+
 # tabelas incompletas dos anos 1977-1986: só jogos e pontos ("1.Al-Ahli  18   29  Champions") ou só a ordem
 TABELA_CURTA = re.compile(rf"^\s*(\d+)\.\s*({NOME_T})\s+(\d+)\s{{3,}}(\d+)\s*(\D.*)?$")
 TABELA_ORDEM = re.compile(rf"^\s*(\d+)\.\s*({NOME_T})\s*$")
+# 1985/86: sem gols (" 1.Al Nasr             18  12  3  3    27")
+TABELA_SEM_GOLS = re.compile(rf"^\s*(\d+)\.\s*({NOME_T})\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s{{2,}}(\d+)\s*(\D.*)?$")
+# 1982/83: só os pontos (" 1.Al-Wasl                                  25 points")
+TABELA_PONTOS = re.compile(rf"^\s*(\d+)\.\s*({NOME_T})\s+(\d+)\s+points?\b\s*(.*)$")
+# 1989/90: linha sem a posição, empatada com a de cima ("   Al Shabab           26  17  6  3  48-25  40  ...")
+TABELA_SEM_POS = re.compile(rf"^\s{{2,}}({NOME_T})\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s*-\s*(\d+)\s+(\d+)\s*(.*)$")
 FORA_DA_LIGA = re.compile(r"(?i)\bcup\b|division\s*[12]|first division|second division|super cup|champions cup|"
                           r"federation|olympic|youth|reserve|friendl|crown prince|kings? cup|golden cup")
 
@@ -47,14 +57,19 @@ def texto(fim: int) -> str:
     return ""
 
 
+_ULTIMA: list = [None]   # a última data lida na página (zerada em pagina())
+
+
 def _data(s: str, fim: int) -> str | None:
-    m = re.search(r"\[(?:[A-Za-z]+,?\s+)?([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2})\b[^\]]*\]", s)
-    if not m or m.group(1).lower() not in MESES:
+    """Data entre colchetes ("[Oct 24]"); só com o nome do mês inteiro ou abreviado (datas_rsssf.py: "[Junior 6" é autor)."""
+    md = mes_dia(s)
+    if not md:
         return None
-    mes = MESES[m.group(1).lower()]
-    ano = fim - 1 if mes >= 8 else fim   # temporada de agosto a julho (há finais em julho)
-    a = re.search(r"\b(19\d\d|20\d\d)\b", s[m.start():m.end()])
-    return f"{a.group(1) if a else ano}-{mes:02d}-{int(m.group(2)):02d}"
+    mes, dia, ano_escrito = md
+    ano = ano_escrito or ano_na_temporada(mes, dia, fim, _ULTIMA[0])   # pela ordem da página (datas_rsssf.py)
+    d = datetime.date(ano, mes, dia)
+    _ULTIMA[0] = max(_ULTIMA[0] or d, d)
+    return d.isoformat()
 
 
 def autores(texto_: str, gm: int, gv: int) -> tuple[list, list] | None:
@@ -96,6 +111,7 @@ def autores(texto_: str, gm: int, gv: int) -> tuple[list, list] | None:
 
 
 def pagina(fim: int) -> dict:
+    _ULTIMA[0] = None
     linhas = texto(fim).split("\n")
     tabelas, jogos = [], []
     secao, data, fora, viu_liga = "", None, False, False
@@ -109,6 +125,24 @@ def pagina(fim: int) -> dict:
             continue
         artilheiros = re.search(r"(?i)scorer", secao)
         t = None if artilheiros else TABELA.match(linha)
+        sp = None if t or artilheiros or not tabelas else TABELA_SEM_POS.match(linha)
+        if sp and tabelas[-1]["secao"] == secao:   # empatado com a linha de cima: herda a posição (1989/90, UAE1-003)
+            tabelas.append({"secao": secao, "bloco": bloco, "pos": tabelas[-1]["pos"], "sem_pos": True,
+                            "nome": sp.group(1).strip(), "jogos": int(sp.group(2)), "v": int(sp.group(3)),
+                            "e": int(sp.group(4)), "d": int(sp.group(5)), "gp": int(sp.group(6)), "gc": int(sp.group(7)),
+                            "pontos": int(sp.group(8)), "obs": sp.group(9).strip(), "fora": fora})
+            continue
+        tg = None if t or artilheiros else TABELA_SEM_GOLS.match(linha) or TABELA_PONTOS.match(linha)
+        if tg:   # 1985/86: J V E D Pts, sem gols (UAE1-001); 1982/83: "1.Al-Wasl  25 points" (UAE1-002)
+            sem_gols = tg.re is TABELA_SEM_GOLS
+            tabelas.append({"secao": secao, "bloco": bloco, "pos": int(tg.group(1)), "nome": tg.group(2).strip(),
+                            "jogos": int(tg.group(3)) if sem_gols else None,
+                            "v": int(tg.group(4)) if sem_gols else None, "e": int(tg.group(5)) if sem_gols else None,
+                            "d": int(tg.group(6)) if sem_gols else None, "gp": None, "gc": None,
+                            "pontos": int(tg.group(7)) if sem_gols else int(tg.group(3)),
+                            "obs": ((tg.group(8) if sem_gols else tg.group(4)) or "").strip(), "fora": fora})
+            viu_liga = viu_liga or not fora
+            continue
         tc = None if t or artilheiros else TABELA_CURTA.match(linha) or TABELA_ORDEM.match(linha)
         if tc:
             curta = tc.re is TABELA_CURTA
@@ -174,6 +208,8 @@ def pagina(fim: int) -> dict:
             continue
         if len(s) < 70 and not re.search(r"\d+\s*-\s*\d+", s) and not s.startswith(("NB", "(", "*", "-", "="))                 and (s[:1].isupper() or s[:1].isdigit()):   # fora sublinhado ("=====") e continuação de nota
             secao = s
+            if re.match(r"(?i)^(round|week|matchday|third place|semi|quarter|final\b|first leg|second leg|playoff)", s):
+                data = None   # seção nova sem data não herda a da anterior (KSA1-002)
             if not re.match(r"(?i)^(round|week|first legs?|second legs?|final table|tables?|group \d|group [ab])", s):
                 bloco = s
             if FORA_DA_LIGA.search(s) and viu_liga:   # nota antes da liga ("... Saudi First Division") não conta

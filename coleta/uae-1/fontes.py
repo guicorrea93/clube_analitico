@@ -88,7 +88,7 @@ def rsssf_tabelas(fim: int) -> list[list[dict]]:
     for x in ler_rsssf.pagina(fim)["tabelas"]:
         if x["fora"]:
             continue
-        if x["pos"] == 1 or not tabs:
+        if (x["pos"] == 1 and not x.get("sem_pos")) or not tabs:   # a linha empatada sem posição fica na mesma tabela
             tabs.append([])
         tabs[-1].append(dict(x, clube=_c(x["nome"])))
     saida, vistas = [], set()

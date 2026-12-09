@@ -1,0 +1,1426 @@
+[
+{
+"data": "2025-08-18",
+"m": "Zob Ahan Esfahan",
+"v": "Paykan FC",
+"rodada": 1,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2025-08-18",
+"m": "Gol Gohar Sirjan FC",
+"v": "Aluminium Arak FC",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2025-08-18",
+"m": "Persepolis FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 1,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2025-08-18",
+"m": "Kheybar Khorramabad FC",
+"v": "Mes Rafsanjan",
+"rodada": 1,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2025-08-19",
+"m": "Tractor FC",
+"v": "Esteghlal FC",
+"rodada": 1,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2025-08-19",
+"m": "Chadormalu SC",
+"v": "Foolad FC",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2025-08-19",
+"m": "Esteghlal Khuzestan",
+"v": "Shams Azar Qazvin",
+"rodada": 1,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2025-08-19",
+"m": "Malavan Bandar Anzali",
+"v": "Sepahan FC",
+"rodada": 1,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2025-08-25",
+"m": "Paykan FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 2,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2025-08-25",
+"m": "Aluminium Arak FC",
+"v": "Kheybar Khorramabad FC",
+"rodada": 2,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2025-08-25",
+"m": "Sepahan FC",
+"v": "Persepolis FC",
+"rodada": 2,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2025-08-26",
+"m": "Mes Rafsanjan",
+"v": "Tractor FC",
+"rodada": 2,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-08-26",
+"m": "Shams Azar Qazvin",
+"v": "Chadormalu SC",
+"rodada": 2,
+"gm": 4,
+"gv": 4
+},
+{
+"data": "2025-08-26",
+"m": "Fajr Sepasi Shiraz",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2025-08-26",
+"m": "Esteghlal FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 2,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2025-08-26",
+"m": "Foolad FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 2,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2025-09-12",
+"m": "Tractor FC",
+"v": "Aluminium Arak FC",
+"rodada": 3,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2025-09-12",
+"m": "Kheybar Khorramabad FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2025-09-12",
+"m": "Esteghlal Khuzestan",
+"v": "Esteghlal FC",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2025-09-12",
+"m": "Gol Gohar Sirjan FC",
+"v": "Sepahan FC",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2025-09-13",
+"m": "Chadormalu SC",
+"v": "Malavan Bandar Anzali",
+"rodada": 3,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-09-13",
+"m": "Shams Azar Qazvin",
+"v": "Paykan FC",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2025-09-13",
+"m": "Zob Ahan Esfahan",
+"v": "Mes Rafsanjan",
+"rodada": 3,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2025-09-13",
+"m": "Persepolis FC",
+"v": "Foolad FC",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2025-09-19",
+"m": "Mes Rafsanjan",
+"v": "Shams Azar Qazvin",
+"rodada": 4,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-09-19",
+"m": "Aluminium Arak FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 4,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2025-09-19",
+"m": "Chadormalu SC",
+"v": "Persepolis FC",
+"rodada": 4,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-09-19",
+"m": "Fajr Sepasi Shiraz",
+"v": "Zob Ahan Esfahan",
+"rodada": 4,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2025-09-19",
+"m": "Malavan Bandar Anzali",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 4,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2025-09-19",
+"m": "Foolad FC",
+"v": "Kheybar Khorramabad FC",
+"rodada": 4,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2025-09-21",
+"m": "Esteghlal FC",
+"v": "Paykan FC",
+"rodada": 4,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2025-09-21",
+"m": "Sepahan FC",
+"v": "Tractor FC",
+"rodada": 4,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2025-09-25",
+"m": "Tractor FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 5,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-09-25",
+"m": "Persepolis FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 5,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-09-26",
+"m": "Gol Gohar Sirjan FC",
+"v": "Foolad FC",
+"rodada": 5,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-09-26",
+"m": "Kheybar Khorramabad FC",
+"v": "Sepahan FC",
+"rodada": 5,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2025-09-26",
+"m": "Zob Ahan Esfahan",
+"v": "Aluminium Arak FC",
+"rodada": 5,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2025-09-26",
+"m": "Shams Azar Qazvin",
+"v": "Esteghlal FC",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2025-09-26",
+"m": "Esteghlal Khuzestan",
+"v": "Mes Rafsanjan",
+"rodada": 5,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2025-09-27",
+"m": "Paykan FC",
+"v": "Chadormalu SC",
+"rodada": 5,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-10-02",
+"m": "Fajr Sepasi Shiraz",
+"v": "Esteghlal Khuzestan",
+"rodada": 6,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2025-10-03",
+"m": "Malavan Bandar Anzali",
+"v": "Kheybar Khorramabad FC",
+"rodada": 6,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2025-10-03",
+"m": "Mes Rafsanjan",
+"v": "Paykan FC",
+"rodada": 6,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2025-10-03",
+"m": "Aluminium Arak FC",
+"v": "Shams Azar Qazvin",
+"rodada": 6,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2025-10-03",
+"m": "Persepolis FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2025-10-04",
+"m": "Sepahan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-10-04",
+"m": "Foolad FC",
+"v": "Tractor FC",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-10-05",
+"m": "Chadormalu SC",
+"v": "Esteghlal FC",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2025-10-17",
+"m": "Gol Gohar Sirjan FC",
+"v": "Chadormalu SC",
+"rodada": 7,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2025-10-17",
+"m": "Esteghlal FC",
+"v": "Mes Rafsanjan",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2025-10-17",
+"m": "Esteghlal Khuzestan",
+"v": "Sepahan FC",
+"rodada": 7,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2025-10-18",
+"m": "Paykan FC",
+"v": "Aluminium Arak FC",
+"rodada": 7,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2025-10-18",
+"m": "Zob Ahan Esfahan",
+"v": "Foolad FC",
+"rodada": 7,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2025-10-18",
+"m": "Shams Azar Qazvin",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 7,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2025-10-18",
+"m": "Kheybar Khorramabad FC",
+"v": "Persepolis FC",
+"rodada": 7,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2025-12-30",
+"m": "Tractor FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 7,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2025-10-24",
+"m": "Chadormalu SC",
+"v": "Kheybar Khorramabad FC",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2025-10-24",
+"m": "Malavan Bandar Anzali",
+"v": "Esteghlal Khuzestan",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2025-10-24",
+"m": "Persepolis FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 8,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2025-10-24",
+"m": "Aluminium Arak FC",
+"v": "Mes Rafsanjan",
+"rodada": 8,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-10-24",
+"m": "Foolad FC",
+"v": "Shams Azar Qazvin",
+"rodada": 8,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2025-10-25",
+"m": "Gol Gohar Sirjan FC",
+"v": "Tractor FC",
+"rodada": 8,
+"gm": 0,
+"gv": 5
+},
+{
+"data": "2025-10-26",
+"m": "Fajr Sepasi Shiraz",
+"v": "Esteghlal FC",
+"rodada": 8,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2025-10-26",
+"m": "Sepahan FC",
+"v": "Paykan FC",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2025-10-30",
+"m": "Tractor FC",
+"v": "Persepolis FC",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2025-10-31",
+"m": "Zob Ahan Esfahan",
+"v": "Malavan Bandar Anzali",
+"rodada": 9,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-10-31",
+"m": "Mes Rafsanjan",
+"v": "Chadormalu SC",
+"rodada": 9,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2025-10-31",
+"m": "Esteghlal FC",
+"v": "Aluminium Arak FC",
+"rodada": 9,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2025-10-31",
+"m": "Kheybar Khorramabad FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 9,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-10-31",
+"m": "Esteghlal Khuzestan",
+"v": "Foolad FC",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2025-10-31",
+"m": "Shams Azar Qazvin",
+"v": "Sepahan FC",
+"rodada": 9,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2025-11-01",
+"m": "Paykan FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 9,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2025-11-06",
+"m": "Malavan Bandar Anzali",
+"v": "Shams Azar Qazvin",
+"rodada": 10,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-11-06",
+"m": "Gol Gohar Sirjan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 10,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2025-11-07",
+"m": "Chadormalu SC",
+"v": "Aluminium Arak FC",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2025-11-07",
+"m": "Persepolis FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 10,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2025-11-07",
+"m": "Fajr Sepasi Shiraz",
+"v": "Mes Rafsanjan",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2025-11-07",
+"m": "Foolad FC",
+"v": "Paykan FC",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2025-11-08",
+"m": "Kheybar Khorramabad FC",
+"v": "Tractor FC",
+"rodada": 10,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2026-01-01",
+"m": "Sepahan FC",
+"v": "Esteghlal FC",
+"rodada": 10,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2025-11-28",
+"m": "Paykan FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2025-11-28",
+"m": "Shams Azar Qazvin",
+"v": "Persepolis FC",
+"rodada": 11,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2025-11-28",
+"m": "Zob Ahan Esfahan",
+"v": "Kheybar Khorramabad FC",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2025-11-28",
+"m": "Esteghlal Khuzestan",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 11,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2025-11-29",
+"m": "Tractor FC",
+"v": "Chadormalu SC",
+"rodada": 11,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2025-11-29",
+"m": "Aluminium Arak FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2025-11-30",
+"m": "Esteghlal FC",
+"v": "Foolad FC",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2025-11-30",
+"m": "Mes Rafsanjan",
+"v": "Sepahan FC",
+"rodada": 11,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2025-12-04",
+"m": "Kheybar Khorramabad FC",
+"v": "Shams Azar Qazvin",
+"rodada": 12,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-12-04",
+"m": "Chadormalu SC",
+"v": "Zob Ahan Esfahan",
+"rodada": 12,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-12-04",
+"m": "Gol Gohar Sirjan FC",
+"v": "Paykan FC",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2025-12-04",
+"m": "Tractor FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 12,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-12-05",
+"m": "Persepolis FC",
+"v": "Esteghlal FC",
+"rodada": 12,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-12-05",
+"m": "Foolad FC",
+"v": "Aluminium Arak FC",
+"rodada": 12,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-12-05",
+"m": "Sepahan FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 12,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2025-12-05",
+"m": "Malavan Bandar Anzali",
+"v": "Mes Rafsanjan",
+"rodada": 12,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2025-12-09",
+"m": "Shams Azar Qazvin",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 13,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2025-12-09",
+"m": "Zob Ahan Esfahan",
+"v": "Tractor FC",
+"rodada": 13,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-12-09",
+"m": "Paykan FC",
+"v": "Persepolis FC",
+"rodada": 13,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2025-12-09",
+"m": "Esteghlal Khuzestan",
+"v": "Kheybar Khorramabad FC",
+"rodada": 13,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2025-12-10",
+"m": "Fajr Sepasi Shiraz",
+"v": "Chadormalu SC",
+"rodada": 13,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2025-12-10",
+"m": "Aluminium Arak FC",
+"v": "Sepahan FC",
+"rodada": 13,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2025-12-10",
+"m": "Mes Rafsanjan",
+"v": "Foolad FC",
+"rodada": 13,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-12-10",
+"m": "Esteghlal FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 13,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2025-12-14",
+"m": "Tractor FC",
+"v": "Paykan FC",
+"rodada": 14,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2025-12-14",
+"m": "Persepolis FC",
+"v": "Aluminium Arak FC",
+"rodada": 14,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2025-12-15",
+"m": "Malavan Bandar Anzali",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 14,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2025-12-15",
+"m": "Chadormalu SC",
+"v": "Esteghlal Khuzestan",
+"rodada": 14,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2025-12-15",
+"m": "Gol Gohar Sirjan FC",
+"v": "Mes Rafsanjan",
+"rodada": 14,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2025-12-15",
+"m": "Kheybar Khorramabad FC",
+"v": "Esteghlal FC",
+"rodada": 14,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2025-12-15",
+"m": "Foolad FC",
+"v": "Sepahan FC",
+"rodada": 14,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2025-12-17",
+"m": "Zob Ahan Esfahan",
+"v": "Shams Azar Qazvin",
+"rodada": 14,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-12-25",
+"m": "Esteghlal Khuzestan",
+"v": "Zob Ahan Esfahan",
+"rodada": 15,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2025-12-26",
+"m": "Aluminium Arak FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 15,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2025-12-26",
+"m": "Shams Azar Qazvin",
+"v": "Tractor FC",
+"rodada": 15,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-12-26",
+"m": "Mes Rafsanjan",
+"v": "Persepolis FC",
+"rodada": 15,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2025-12-26",
+"m": "Fajr Sepasi Shiraz",
+"v": "Foolad FC",
+"rodada": 15,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2025-12-27",
+"m": "Paykan FC",
+"v": "Kheybar Khorramabad FC",
+"rodada": 15,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-12-27",
+"m": "Sepahan FC",
+"v": "Chadormalu SC",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2025-12-28",
+"m": "Esteghlal FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 15,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2026-01-16",
+"m": "Paykan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 16,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2026-01-16",
+"m": "Foolad FC",
+"v": "Chadormalu SC",
+"rodada": 16,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2026-01-17",
+"m": "Sepahan FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 16,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2026-01-17",
+"m": "Mes Rafsanjan",
+"v": "Kheybar Khorramabad FC",
+"rodada": 16,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2026-01-18",
+"m": "Shams Azar Qazvin",
+"v": "Esteghlal Khuzestan",
+"rodada": 16,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2026-01-18",
+"m": "Aluminium Arak FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 16,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2026-01-18",
+"m": "Fajr Sepasi Shiraz",
+"v": "Persepolis FC",
+"rodada": 16,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2026-01-18",
+"m": "Esteghlal FC",
+"v": "Tractor FC",
+"rodada": 16,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2026-01-22",
+"m": "Kheybar Khorramabad FC",
+"v": "Aluminium Arak FC",
+"rodada": 17,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2026-01-22",
+"m": "Tractor FC",
+"v": "Mes Rafsanjan",
+"rodada": 17,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2026-01-22",
+"m": "Malavan Bandar Anzali",
+"v": "Foolad FC",
+"rodada": 17,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2026-01-23",
+"m": "Persepolis FC",
+"v": "Sepahan FC",
+"rodada": 17,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2026-01-23",
+"m": "Esteghlal Khuzestan",
+"v": "Paykan FC",
+"rodada": 17,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2026-01-23",
+"m": "Gol Gohar Sirjan FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 17,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2026-01-23",
+"m": "Chadormalu SC",
+"v": "Shams Azar Qazvin",
+"rodada": 17,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2026-01-23",
+"m": "Zob Ahan Esfahan",
+"v": "Esteghlal FC",
+"rodada": 17,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2026-01-27",
+"m": "Aluminium Arak FC",
+"v": "Tractor FC",
+"rodada": 18,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2026-01-27",
+"m": "Esteghlal FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 18,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-01-28",
+"m": "Mes Rafsanjan",
+"v": "Zob Ahan Esfahan",
+"rodada": 18,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2026-01-28",
+"m": "Paykan FC",
+"v": "Shams Azar Qazvin",
+"rodada": 18,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2026-01-28",
+"m": "Fajr Sepasi Shiraz",
+"v": "Kheybar Khorramabad FC",
+"rodada": 18,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2026-01-28",
+"m": "Foolad FC",
+"v": "Persepolis FC",
+"rodada": 18,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2026-01-28",
+"m": "Sepahan FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 18,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2026-01-29",
+"m": "Malavan Bandar Anzali",
+"v": "Chadormalu SC",
+"rodada": 18,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-02-01",
+"m": "Shams Azar Qazvin",
+"v": "Mes Rafsanjan",
+"rodada": 19,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2026-02-01",
+"m": "Esteghlal Khuzestan",
+"v": "Aluminium Arak FC",
+"rodada": 19,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2026-02-01",
+"m": "Tractor FC",
+"v": "Sepahan FC",
+"rodada": 19,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-02-01",
+"m": "Paykan FC",
+"v": "Esteghlal FC",
+"rodada": 19,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-02-02",
+"m": "Zob Ahan Esfahan",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 19,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2026-02-02",
+"m": "Kheybar Khorramabad FC",
+"v": "Foolad FC",
+"rodada": 19,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2026-02-03",
+"m": "Gol Gohar Sirjan FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 19,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-02-03",
+"m": "Persepolis FC",
+"v": "Chadormalu SC",
+"rodada": 19,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-02-05",
+"m": "Esteghlal FC",
+"v": "Shams Azar Qazvin",
+"rodada": 20,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2026-02-06",
+"m": "Fajr Sepasi Shiraz",
+"v": "Tractor FC",
+"rodada": 20,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2026-02-06",
+"m": "Sepahan FC",
+"v": "Kheybar Khorramabad FC",
+"rodada": 20,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-02-07",
+"m": "Aluminium Arak FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 20,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-02-07",
+"m": "Mes Rafsanjan",
+"v": "Esteghlal Khuzestan",
+"rodada": 20,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2026-02-08",
+"m": "Chadormalu SC",
+"v": "Paykan FC",
+"rodada": 20,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2026-02-08",
+"m": "Malavan Bandar Anzali",
+"v": "Persepolis FC",
+"rodada": 20,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-02-08",
+"m": "Foolad FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 20,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2026-02-13",
+"m": "Shams Azar Qazvin",
+"v": "Aluminium Arak FC",
+"rodada": 21,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2026-02-13",
+"m": "Esteghlal Khuzestan",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 21,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-02-14",
+"m": "Paykan FC",
+"v": "Mes Rafsanjan",
+"rodada": 21,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2026-02-14",
+"m": "Kheybar Khorramabad FC",
+"v": "Malavan Bandar Anzali",
+"rodada": 21,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-02-14",
+"m": "Gol Gohar Sirjan FC",
+"v": "Persepolis FC",
+"rodada": 21,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2026-02-20",
+"m": "Chadormalu SC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 22,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2026-02-20",
+"m": "Fajr Sepasi Shiraz",
+"v": "Shams Azar Qazvin",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-02-20",
+"m": "Persepolis FC",
+"v": "Kheybar Khorramabad FC",
+"rodada": 22,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2026-02-20",
+"m": "Aluminium Arak FC",
+"v": "Paykan FC",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2026-02-21",
+"m": "Foolad FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 22,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2026-02-22",
+"m": "Malavan Bandar Anzali",
+"v": "Tractor FC",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2026-02-22",
+"m": "Mes Rafsanjan",
+"v": "Esteghlal FC",
+"rodada": 22,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2026-02-23",
+"m": "Sepahan FC",
+"v": "Esteghlal Khuzestan",
+"rodada": 22,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2026-02-26",
+"m": "Tractor FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 23,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-02-27",
+"m": "Kheybar Khorramabad FC",
+"v": "Chadormalu SC",
+"rodada": 23,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2026-02-27",
+"m": "Shams Azar Qazvin",
+"v": "Foolad FC",
+"rodada": 23,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2026-02-27",
+"m": "Paykan FC",
+"v": "Sepahan FC",
+"rodada": 23,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2026-02-27",
+"m": "Esteghlal FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 23,
+"gm": 2,
+"gv": 1
+}
+]

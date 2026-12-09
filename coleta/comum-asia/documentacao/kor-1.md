@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 7163 (7161 com placar); **gols:** 18111; **gols com autor:** 17984 (99%); **cartões:** 24627.
 - **Clubes:** 25; **artilheiros:** 43 edições com artilheiro (43 linhas, com empates).
 - **Classificação final:** 43 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** sim; **último commit do pacote:** e04507f1.
+- **No banco:** ainda não; **último commit do pacote:** e04507f1.
 - **Observação da competição:** K League (1983-2012) e K League 1 (2013 em diante)
 
 ## 2. Edições, fontes e regras
@@ -325,6 +325,11 @@ CLUBES: código -> (nome de exibição, cidade, província). Código que falta a
 - 958 jogos de antes de 2013 sem rodada (o portal não dá; a rodada sai da ordem dos jogos de cada clube quando os dois batem); classificacao_rodada só de 2013 em diante.
 - Estádios: nome traduzido por regra do hangul do portal (cidade + tipo: 월드컵 World Cup Stadium, 종합 Sports Complex...); cidade dos jogos em branco. O Sangmu de 1985 fica sem cidade (time do Exército, sem sede).
 - 2026: entra quando acabar (em 24/11 faltavam 12 jogos).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/kor-1.md`):
+
+- KOR1-001 (baixa) D artilheiros (nome) — 2007; 2008; 2018; 2020; 2025: A lista de artilheiros da Wikipédia que o próprio pacote cita (coluna fonte, 'lá:') dá o nome de jogo: Caboré, Dudu, Marcão, Júnior Negrão, Pablo Sabbag. | SUGESTÃO: pôr os nomes de jogo em NOME_DE_JOGO (까보레 -> Caboré, 두
+- KOR1-002 (baixa) A edições (2026) — 2026: A Wikipédia ko (K리그1, quadro de títulos) já dá o FC Seoul campeão de 2026; o transfermarkt tem 222 dos 228 jogos até 29/11/2026. | SUGESTÃO: coletar 2026 assim que a última rodada acabar (portal oficial, como 2025); font
 
 ## 10. Arquivos e comandos
 

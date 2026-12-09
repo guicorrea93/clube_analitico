@@ -47,7 +47,7 @@ playoff. Correções do ogol com prova em `coleta/ksa-1/explicacoes.py`.
 **Edições com jogos incompletos:** 1976/77 (a RSSSF tem 55 dos 56: o 56º é o awd Al-Ittihad x Al-Ahli, que entra; ver
 a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 
-**Resumo:** 5965 jogos, 7296 gols com autor, 4801 cartões.
+**Resumo:** 5965 jogos, 7344 gols com autor, 4801 cartões.
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -74,13 +74,13 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 | 1977/78 | 10 | 0 | 0 | 0 | nenhuma (só a tabela) | Al-Ahli de Jeddah | Al-Nassr |
 | 1978/79 | 10 | 0 | 0 | 0 | nenhuma (só a tabela) | Al-Hilal | Al-Nassr |
 | 1979/80 | 10 | 0 | 0 | 0 | nenhuma (só a tabela) | Al-Nassr | Al-Hilal |
-| 1980/81 | 10 | 90 | 281 | 239 | RSSSF | Al-Nassr | Al-Hilal |
+| 1980/81 | 10 | 90 | 281 | 259 | RSSSF | Al-Nassr | Al-Hilal |
 | 1981/82 | 20 | 4 | 8 | 0 | nenhuma (só a tabela) | Al-Ittihad | Al-Shabab |
-| 1982/83 | 10 | 90 | 218 | 215 | RSSSF | Al-Ettifaq | Al-Hilal |
-| 1983/84 | 10 | 90 | 221 | 212 | RSSSF | Al-Ahli de Jeddah | Al-Ittihad |
+| 1982/83 | 10 | 90 | 218 | 216 | RSSSF | Al-Ettifaq | Al-Hilal |
+| 1983/84 | 10 | 90 | 221 | 215 | RSSSF | Al-Ahli de Jeddah | Al-Ittihad |
 | 1984/85 | 12 | 0 | 0 | 0 | nenhuma (só a tabela) | Al-Hilal | Al-Shabab |
 | 1985/86 | 12 | 0 | 0 | 0 | nenhuma (só a tabela) | Al-Hilal | Al-Ittihad |
-| 1986/87 | 12 | 132 | 309 | 305 | RSSSF | Al-Ettifaq | Al-Hilal |
+| 1986/87 | 12 | 132 | 309 | 307 | RSSSF | Al-Ettifaq | Al-Hilal |
 | 1987/88 | 12 | 0 | 0 | 0 | nenhuma (só a tabela) | Al-Hilal | Al-Ettifaq |
 | 1988/89 | 12 | 0 | 0 | 0 | nenhuma (só a tabela) | Al-Nassr | Al-Shabab |
 | 1989/90 | 12 | 0 | 0 | 0 | nenhuma (só a tabela) | Al-Hilal | Al-Ahli de Jeddah |
@@ -94,11 +94,11 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 | 1997/98 | 12 | 138 | 407 | 0 | RSSSF | Al-Hilal | Al-Shabab |
 | 1998/99 | 12 | 137 | 390 | 361 | RSSSF | Al-Ittihad | Al-Ahli de Jeddah |
 | 1999/00 | 12 | 137 | 408 | 362 | RSSSF | Al-Ittihad | Al-Ahli de Jeddah |
-| 2000/01 | 12 | 137 | 353 | 332 | RSSSF | Al-Ittihad | Al-Nassr |
-| 2001/02 | 12 | 135 | 416 | 400 | ogol | Al-Hilal | Al-Ittihad |
-| 2002/03 | 12 | 135 | 411 | 387 | RSSSF | Al-Ittihad | Al-Ahli de Jeddah |
-| 2003/04 | 12 | 135 | 403 | 266 | ogol | Al-Shabab | Al-Ittihad |
-| 2004/05 | 12 | 135 | 415 | 363 | ogol | Al-Hilal | Al-Shabab |
+| 2000/01 | 12 | 137 | 353 | 341 | RSSSF | Al-Ittihad | Al-Nassr |
+| 2001/02 | 12 | 135 | 416 | 405 | ogol | Al-Hilal | Al-Ittihad |
+| 2002/03 | 12 | 135 | 411 | 391 | RSSSF | Al-Ittihad | Al-Ahli de Jeddah |
+| 2003/04 | 12 | 135 | 403 | 269 | ogol | Al-Shabab | Al-Ittihad |
+| 2004/05 | 12 | 135 | 415 | 364 | ogol | Al-Hilal | Al-Shabab |
 | 2005/06 | 12 | 135 | 406 | 387 | RSSSF | Al-Shabab | Al-Hilal |
 | 2006/07 | 12 | 135 | 400 | 0 | ogol | Al-Ittihad | Al-Hilal |
 | 2007/08 | 12 | 132 | 352 | 0 | ogol | Al-Hilal | Al-Ittihad |
@@ -123,6 +123,13 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 
 ## Correções do ogol
 
+- jogo 2271954 do ogol: o ogol põe o jogo em 28/09/2012, dia em que o Al-Ettifaq teria dois jogos; o transfermarkt (gesamtspielplan SA1 2012) dá o jogo adiado para 17/11/2012 (KSA1-005).
+- jogo 2271987 do ogol: o ogol põe o jogo em 28/09/2012, dia em que o Al-Ettifaq teria dois jogos; o transfermarkt (gesamtspielplan SA1 2012) dá o jogo adiado para 17/11/2012 (KSA1-005).
+- jogo 2271996 do ogol: o ogol põe o jogo em 28/09/2012, dia em que o Al-Ettifaq teria dois jogos; o transfermarkt (gesamtspielplan SA1 2012) dá o jogo adiado para 26/11/2012 (KSA1-005).
+- jogo 11209338 do ogol: o ogol põe dois jogos do Al-Ansar de Medina em 06/01/2005; nenhuma segunda fonte (o transfermarkt não cobre o ano) diz qual data é a certa: data vazia (revisão de 03/12/2026, KSA1-005).
+- jogo 11209386 do ogol: o ogol põe dois jogos do Al-Ansar de Medina em 06/01/2005; nenhuma segunda fonte (o transfermarkt não cobre o ano) diz qual data é a certa: data vazia (revisão de 03/12/2026, KSA1-005).
+- jogo 11209279 do ogol: o ogol põe dois jogos do Ohod em 29/05/2005; nenhuma segunda fonte (o transfermarkt não cobre o ano) diz qual data é a certa: data vazia (revisão de 03/12/2026, KSA1-005).
+- jogo 11209375 do ogol: o ogol põe dois jogos do Ohod em 29/05/2005; nenhuma segunda fonte (o transfermarkt não cobre o ano) diz qual data é a certa: data vazia (revisão de 03/12/2026, KSA1-005).
 - jogo 1898735 do ogol: o ogol dá Al-Hilal 1-0 Najran em 31/03/2012 (rodada 24), mas o Al-Hilal já jogou na rodada (Al-Fateh 0-5 Al-Hilal), recebe o Najran outra vez em 09/12/2011 e falta o Hajer x Najran: é Hajer 1-0 Najran (Wikipédia, 2011–12 Saudi Professional League: HJR_NAJ 1–0); com isso a tabela da RSSSF fecha.
 - jogo 1415575 do ogol: o ogol dá Najran 3-0 Al-Taawoun em 04/03/2011; a Wikipédia (2010–11 Saudi Professional League: NAJ_TWN 0–3) e a tabela da RSSSF dão 0-3.
 
@@ -263,13 +270,13 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
-- Artilheiro: Majed Abdullah (Al-Nassr), 14 (soma dos gols com autor (215 de 218)).
+- Artilheiro: Majed Abdullah (Al-Nassr), 14 (soma dos gols com autor (216 de 218)).
 
 ### 1983/84
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
-- Artilheiro: Hussam Abo Dawood (Al-Ahli de Jeddah), 12 (soma dos gols com autor (212 de 221)).
+- Artilheiro: Hussam Abo Dawood (Al-Ahli de Jeddah), 12 (soma dos gols com autor (215 de 221)).
 
 ### 1984/85
 
@@ -285,7 +292,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF.
-- Artilheiro: Mohammed Al-Suwayed (Al-Ittihad), 17 (soma dos gols com autor (305 de 309)).
+- Artilheiro: Mohammed Al-Suwayed (Al-Ittihad), 17 (soma dos gols com autor (307 de 309)).
 
 ### 1987/88
 
@@ -360,7 +367,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - Al-Wehda de Meca: -1 ponto(s) na tabela da RSSSF (punição ou bônus).
 - Al-Tai: -1 ponto(s) na tabela da RSSSF (punição ou bônus).
 - ogol: 126 placares iguais, 6 diferentes.
-- Diferenças: 1999-12-02 Al-Nassr 2-1 Al-Wehda de Meca (ogol 1-2); 2000-01-13 Al-Ettifaq 1-2 Al-Riyadh (ogol 0-2); 2000-04-04 Al-Tai 1-1 Al-Hilal (ogol 0-1); 2000-03-05 Al-Hilal 2-0 Al-Najma de Unaizah (ogol 2-1); tabela, Al-Wehda de Meca: RSSSF {'jogos': 22, 'vitorias': 6, 'empates': 5, 'derrotas': 11, 'gols_pro': 31, 'gols_contra': 58, 'pontos': 23}, jogos {'jogos': 22, 'vitorias': 6, 'empates': 4, 'derrotas': 12, 'gols_pro': 31, 'gols_contra': 58, 'pontos': 22}.
+- Diferenças: 2000-12-02 Al-Nassr 2-1 Al-Wehda de Meca (ogol 1-2); 2000-01-13 Al-Ettifaq 1-2 Al-Riyadh (ogol 0-2); 2000-04-04 Al-Tai 1-1 Al-Hilal (ogol 0-1); 2000-03-05 Al-Hilal 2-0 Al-Najma de Unaizah (ogol 2-1); tabela, Al-Wehda de Meca: RSSSF {'jogos': 22, 'vitorias': 6, 'empates': 5, 'derrotas': 11, 'gols_pro': 31, 'gols_contra': 58, 'pontos': 23}, jogos {'jogos': 22, 'vitorias': 6, 'empates': 4, 'derrotas': 12, 'gols_pro': 31, 'gols_contra': 58, 'pontos': 22}.
 - Artilheiro: Hamza Idriss Falatah (Al-Ittihad), 33 (RSSSF (sau2000, artilheiros)).
 
 ### 2000/01
@@ -369,7 +376,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - Jogos: RSSSF.
 - Al-Hilal: -3 ponto(s) na tabela da RSSSF (punição ou bônus).
 - ogol: 127 placares iguais, 5 diferentes.
-- Diferenças: 2000-11-07 Al-Qadsiah de Khobar 0-3 Sadous (ogol 2-2); 2001-02-22 Al-Ahli de Jeddah 1-1 Al-Ittihad (ogol 3-1); 2001-04-05 Al-Ittihad 1-3 Al-Ahli de Jeddah (ogol 1-1).
+- Diferenças: 2001-11-07 Al-Qadsiah de Khobar 0-3 Sadous (ogol 2-2); 2001-02-22 Al-Ahli de Jeddah 1-1 Al-Ittihad (ogol 3-1); 2001-04-05 Al-Ittihad 1-3 Al-Ahli de Jeddah (ogol 1-1).
 - Artilheiro: Paulo Da Silva (Al-Ettifaq), 13 (RSSSF (sau2001, artilheiros)).
 
 ### 2001/02
@@ -386,6 +393,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - Jogos: RSSSF.
 - ogol: 130 placares iguais, 2 diferentes.
 - Diferenças: 2003-01-10 Al-Nassr 6-1 Al-Raed (ogol 6-2); 2003-01-23 Al-Tai 0-0 Al-Raed (ogol 1-1).
+- Artilheiro: Carlos Tenorio (Al-Nassr), 13 (soma dos gols com autor (391 de 411)).
 
 ### 2003/04
 
@@ -403,7 +411,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - Formato: pontos corridos, 12 clubes; playoff do título entre os 4 primeiros.
 - Jogos: RSSSF.
 - ogol: 130 placares iguais, 2 diferentes.
-- Diferenças: 2005-11-12 Al-Hazem 3-7 Al-Ittihad (ogol 2-0); 2006-03-04 Al-Qadsiah de Khobar 2-0 Abha (ogol 2-1).
+- Diferenças: 2006-11-12 Al-Hazem 3-7 Al-Ittihad (ogol 2-0); 2006-03-04 Al-Qadsiah de Khobar 2-0 Abha (ogol 2-1).
 - Artilheiro: Eissa Al-Mahyani (Al-Wehda de Meca), 17 (soma dos gols com autor (387 de 406)).
 
 ### 2006/07

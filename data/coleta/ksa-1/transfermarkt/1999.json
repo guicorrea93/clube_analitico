@@ -1,0 +1,410 @@
+[
+{
+"data": "1999-10-13",
+"m": "Al-Wehda FC",
+"v": "Al-Hilal SFC",
+"rodada": 1,
+"gm": 0,
+"gv": 5
+},
+{
+"data": "1999-10-13",
+"m": "Al-Ahli SFC",
+"v": "Sdoos Club",
+"rodada": 1,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "1999-10-20",
+"m": "Al-Ettifaq FC",
+"v": "Al-Nassr FC",
+"rodada": 2,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "1999-10-22",
+"m": "Al-Hilal SFC",
+"v": "Al-Tai FC",
+"rodada": 2,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "1999-11-15",
+"m": "Al-Shabab FC",
+"v": "Al-Riyadh SC",
+"rodada": 2,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "1999-10-28",
+"m": "Al-Shabab FC",
+"v": "Al-Nassr FC",
+"rodada": 3,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "1999-10-28",
+"m": "Al-Ettifaq FC",
+"v": "Al-Hilal SFC",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "1999-10-30",
+"m": "Al-Ittihad Club",
+"v": "Al-Wehda FC",
+"rodada": 3,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "1999-11-04",
+"m": "Al-Ahli SFC",
+"v": "Al-Nassr FC",
+"rodada": 4,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "1999-11-05",
+"m": "Al-Shabab FC",
+"v": "Al-Hilal SFC",
+"rodada": 4,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "1999-12-27",
+"m": "Al-Hilal SFC",
+"v": "Al-Ahli SFC",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "1999-12-29",
+"m": "Al-Riyadh SC",
+"v": "Al-Ittihad Club",
+"rodada": 6,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "1999-11-25",
+"m": "Al-Wehda FC",
+"v": "Al-Ahli SFC",
+"rodada": 7,
+"gm": 1,
+"gv": 5
+},
+{
+"data": "1999-12-26",
+"m": "Al-Ittihad Club",
+"v": "Al-Ettifaq FC",
+"rodada": 7,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "1999-12-01",
+"m": "Al-Shabab FC",
+"v": "Al-Ettifaq FC",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "1999-12-24",
+"m": "Al-Hilal SFC",
+"v": "Al-Riyadh SC",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2000-03-05",
+"m": "Al-Nassr FC",
+"v": "Al-Ittihad Club",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "1999-12-08",
+"m": "Al-Hilal SFC",
+"v": "Al-Nassr FC",
+"rodada": 9,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "1999-12-09",
+"m": "Al-Ittihad Club",
+"v": "Al-Shabab FC",
+"rodada": 9,
+"gm": 3,
+"gv": 5
+},
+{
+"data": "1999-12-12",
+"m": "Al-Ittihad Club",
+"v": "Al-Hilal SFC",
+"rodada": 10,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "1999-12-13",
+"m": "Al-Ahli SFC",
+"v": "Al-Shabab FC",
+"rodada": 10,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "1999-12-16",
+"m": "Al-Raed SFC",
+"v": "Al-Hilal SFC",
+"rodada": 11,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "1999-12-23",
+"m": "Al-Ittihad Club",
+"v": "Al-Ahli SFC",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2000-01-13",
+"m": "Al-Hilal SFC",
+"v": "Al-Wehda FC",
+"rodada": 12,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2000-01-14",
+"m": "Al-Raed SFC",
+"v": "Al-Ittihad Club",
+"rodada": 12,
+"gm": 0,
+"gv": 5
+},
+{
+"data": "2000-01-14",
+"m": "Sdoos Club",
+"v": "Al-Ahli SFC",
+"rodada": 12,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2000-01-20",
+"m": "Al-Riyadh SC",
+"v": "Al-Shabab FC",
+"rodada": 13,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2000-01-20",
+"m": "Al-Nassr FC",
+"v": "Al-Ettifaq FC",
+"rodada": 13,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2000-04-04",
+"m": "Al-Tai FC",
+"v": "Al-Hilal SFC",
+"rodada": 13,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2000-01-28",
+"m": "Al-Shabab FC",
+"v": "Al-Nassr FC",
+"rodada": 14,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2000-02-05",
+"m": "Al-Riyadh SC",
+"v": "Al-Ahli SFC",
+"rodada": 14,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2000-03-12",
+"m": "Al-Hilal SFC",
+"v": "Al-Ettifaq FC",
+"rodada": 14,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2000-03-27",
+"m": "Al-Wehda FC",
+"v": "Al-Ittihad Club",
+"rodada": 14,
+"gm": 0,
+"gv": 8
+},
+{
+"data": "2000-01-31",
+"m": "Al-Raed SFC",
+"v": "Al-Ettifaq FC",
+"rodada": 15,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2000-01-31",
+"m": "Al-Nassr FC",
+"v": "Al-Ahli SFC",
+"rodada": 15,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2000-03-21",
+"m": "Al-Hilal SFC",
+"v": "Al-Shabab FC",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2000-02-04",
+"m": "Sdoos Club",
+"v": "Al-Nassr FC",
+"rodada": 16,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2000-02-04",
+"m": "Al-Wehda FC",
+"v": "Al-Ettifaq FC",
+"rodada": 16,
+"gm": 4,
+"gv": 3
+},
+{
+"data": "2000-03-26",
+"m": "Al-Ahli SFC",
+"v": "Al-Hilal SFC",
+"rodada": 16,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2000-02-10",
+"m": "Al-Ittihad Club",
+"v": "Al-Riyadh SC",
+"rodada": 17,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2000-04-04",
+"m": "Al-Ahli SFC",
+"v": "Al-Wehda FC",
+"rodada": 18,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2000-02-21",
+"m": "Al-Ittihad Club",
+"v": "Al-Nassr FC",
+"rodada": 19,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2000-02-21",
+"m": "Al-Riyadh SC",
+"v": "Al-Hilal SFC",
+"rodada": 19,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2000-02-24",
+"m": "Al-Shabab FC",
+"v": "Al-Ittihad Club",
+"rodada": 20,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2000-02-25",
+"m": "Al-Nassr FC",
+"v": "Al-Hilal SFC",
+"rodada": 20,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2000-03-01",
+"m": "Al-Hilal SFC",
+"v": "Al-Ittihad Club",
+"rodada": 21,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2000-03-01",
+"m": "Al-Ettifaq FC",
+"v": "Sdoos Club",
+"rodada": 21,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2000-03-08",
+"m": "Al-Hilal SFC",
+"v": "Al-Raed SFC",
+"rodada": 22,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2000-03-08",
+"m": "Al-Ahli SFC",
+"v": "Al-Ittihad Club",
+"rodada": 22,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2000-03-08",
+"m": "Sdoos Club",
+"v": "Al-Shabab FC",
+"rodada": 22,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2000-03-08",
+"m": "Al-Nassr FC",
+"v": "Al-Wehda FC",
+"rodada": 22,
+"gm": 1,
+"gv": 2
+}
+]

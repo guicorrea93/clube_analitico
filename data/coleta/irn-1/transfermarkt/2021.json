@@ -1,0 +1,1922 @@
+[
+{
+"data": "2021-10-19",
+"m": "FC Nassaji Mazandaran",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-10-19",
+"m": "Paykan FC",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 1,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-10-19",
+"m": "Shahr Khodrou FC",
+"v": "Aluminium Arak FC",
+"rodada": 1,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-10-19",
+"m": "Sepahan FC",
+"v": "Mes Rafsanjan",
+"rodada": 1,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2021-10-20",
+"m": "Gol Gohar Sirjan FC",
+"v": "Tractor FC",
+"rodada": 1,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2021-10-20",
+"m": "Sanat Naft FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 1,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-10-20",
+"m": "Esteghlal FC",
+"v": "Havadar SC",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-10-22",
+"m": "Foolad FC",
+"v": "Persepolis FC",
+"rodada": 1,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2021-10-24",
+"m": "Naft Masjed Soleyman FC",
+"v": "Sepahan FC",
+"rodada": 2,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2021-10-24",
+"m": "Mes Rafsanjan",
+"v": "Shahr Khodrou FC",
+"rodada": 2,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2021-10-25",
+"m": "Havadar SC",
+"v": "Paykan FC",
+"rodada": 2,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2021-10-25",
+"m": "Zob Ahan Esfahan",
+"v": "Esteghlal FC",
+"rodada": 2,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2021-10-25",
+"m": "Fajr Sepasi Shiraz",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 2,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-10-25",
+"m": "Tractor FC",
+"v": "Sanat Naft FC",
+"rodada": 2,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2021-10-27",
+"m": "Aluminium Arak FC",
+"v": "Foolad FC",
+"rodada": 2,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2021-10-27",
+"m": "Persepolis FC",
+"v": "FC Nassaji Mazandaran",
+"rodada": 2,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2021-10-30",
+"m": "Shahr Khodrou FC",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 3,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-10-30",
+"m": "Esteghlal FC",
+"v": "Tractor FC",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-10-30",
+"m": "Sanat Naft FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 3,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2021-10-30",
+"m": "Sepahan FC",
+"v": "Havadar SC",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-11-01",
+"m": "Aluminium Arak FC",
+"v": "Persepolis FC",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-11-01",
+"m": "Foolad FC",
+"v": "Mes Rafsanjan",
+"rodada": 3,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2021-11-01",
+"m": "Gol Gohar Sirjan FC",
+"v": "FC Nassaji Mazandaran",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-11-12",
+"m": "Paykan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-11-05",
+"m": "Havadar SC",
+"v": "Shahr Khodrou FC",
+"rodada": 4,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2021-11-05",
+"m": "Tractor FC",
+"v": "Paykan FC",
+"rodada": 4,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2021-11-05",
+"m": "Fajr Sepasi Shiraz",
+"v": "Esteghlal FC",
+"rodada": 4,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-11-05",
+"m": "Zob Ahan Esfahan",
+"v": "Sepahan FC",
+"rodada": 4,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-11-06",
+"m": "Mes Rafsanjan",
+"v": "Aluminium Arak FC",
+"rodada": 4,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-11-06",
+"m": "FC Nassaji Mazandaran",
+"v": "Sanat Naft FC",
+"rodada": 4,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2021-11-06",
+"m": "Persepolis FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 4,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-11-06",
+"m": "Naft Masjed Soleyman FC",
+"v": "Foolad FC",
+"rodada": 4,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-11-18",
+"m": "Aluminium Arak FC",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 5,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2021-11-18",
+"m": "Shahr Khodrou FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 5,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2021-11-18",
+"m": "Sanat Naft FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 5,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-11-19",
+"m": "Paykan FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 5,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-11-19",
+"m": "Mes Rafsanjan",
+"v": "Persepolis FC",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-11-19",
+"m": "Foolad FC",
+"v": "Havadar SC",
+"rodada": 5,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-11-19",
+"m": "Sepahan FC",
+"v": "Tractor FC",
+"rodada": 5,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-11-19",
+"m": "Esteghlal FC",
+"v": "FC Nassaji Mazandaran",
+"rodada": 5,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-11-24",
+"m": "Tractor FC",
+"v": "Shahr Khodrou FC",
+"rodada": 6,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-11-24",
+"m": "FC Nassaji Mazandaran",
+"v": "Paykan FC",
+"rodada": 6,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2021-11-24",
+"m": "Fajr Sepasi Shiraz",
+"v": "Sepahan FC",
+"rodada": 6,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2021-11-24",
+"m": "Havadar SC",
+"v": "Aluminium Arak FC",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-11-24",
+"m": "Gol Gohar Sirjan FC",
+"v": "Esteghlal FC",
+"rodada": 6,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2021-11-24",
+"m": "Zob Ahan Esfahan",
+"v": "Foolad FC",
+"rodada": 6,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-11-24",
+"m": "Naft Masjed Soleyman FC",
+"v": "Mes Rafsanjan",
+"rodada": 6,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-11-24",
+"m": "Persepolis FC",
+"v": "Sanat Naft FC",
+"rodada": 6,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-11-29",
+"m": "Paykan FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 7,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2021-11-29",
+"m": "Sanat Naft FC",
+"v": "Esteghlal FC",
+"rodada": 7,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-11-29",
+"m": "Sepahan FC",
+"v": "FC Nassaji Mazandaran",
+"rodada": 7,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2021-11-29",
+"m": "Mes Rafsanjan",
+"v": "Havadar SC",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-11-29",
+"m": "Persepolis FC",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-11-30",
+"m": "Shahr Khodrou FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 7,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-11-30",
+"m": "Aluminium Arak FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 7,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-11-30",
+"m": "Foolad FC",
+"v": "Tractor FC",
+"rodada": 7,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-12-04",
+"m": "Gol Gohar Sirjan FC",
+"v": "Sepahan FC",
+"rodada": 8,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2021-12-04",
+"m": "Havadar SC",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 8,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-12-04",
+"m": "Sanat Naft FC",
+"v": "Paykan FC",
+"rodada": 8,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-12-04",
+"m": "Esteghlal FC",
+"v": "Persepolis FC",
+"rodada": 8,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-12-05",
+"m": "FC Nassaji Mazandaran",
+"v": "Shahr Khodrou FC",
+"rodada": 8,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2021-12-05",
+"m": "Zob Ahan Esfahan",
+"v": "Mes Rafsanjan",
+"rodada": 8,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2021-12-05",
+"m": "Fajr Sepasi Shiraz",
+"v": "Foolad FC",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-12-05",
+"m": "Tractor FC",
+"v": "Aluminium Arak FC",
+"rodada": 8,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2021-12-09",
+"m": "Sepahan FC",
+"v": "Sanat Naft FC",
+"rodada": 9,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-12-09",
+"m": "Paykan FC",
+"v": "Esteghlal FC",
+"rodada": 9,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2021-12-09",
+"m": "Persepolis FC",
+"v": "Havadar SC",
+"rodada": 9,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2021-12-10",
+"m": "Naft Masjed Soleyman FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-12-10",
+"m": "Shahr Khodrou FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 9,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2021-12-10",
+"m": "Mes Rafsanjan",
+"v": "Tractor FC",
+"rodada": 9,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2021-12-10",
+"m": "Aluminium Arak FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 9,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-12-10",
+"m": "Foolad FC",
+"v": "FC Nassaji Mazandaran",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-12-14",
+"m": "Esteghlal FC",
+"v": "Sepahan FC",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-12-15",
+"m": "Tractor FC",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 10,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2021-12-15",
+"m": "Zob Ahan Esfahan",
+"v": "Havadar SC",
+"rodada": 10,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-12-15",
+"m": "Gol Gohar Sirjan FC",
+"v": "Foolad FC",
+"rodada": 10,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-12-15",
+"m": "Paykan FC",
+"v": "Persepolis FC",
+"rodada": 10,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2021-12-15",
+"m": "Fajr Sepasi Shiraz",
+"v": "Mes Rafsanjan",
+"rodada": 10,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-12-15",
+"m": "FC Nassaji Mazandaran",
+"v": "Aluminium Arak FC",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-12-15",
+"m": "Sanat Naft FC",
+"v": "Shahr Khodrou FC",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-12-24",
+"m": "Aluminium Arak FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 11,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-12-24",
+"m": "Havadar SC",
+"v": "Tractor FC",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-12-24",
+"m": "Shahr Khodrou FC",
+"v": "Esteghlal FC",
+"rodada": 11,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2021-12-24",
+"m": "Naft Masjed Soleyman FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 11,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2021-12-24",
+"m": "Mes Rafsanjan",
+"v": "FC Nassaji Mazandaran",
+"rodada": 11,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2021-12-24",
+"m": "Sepahan FC",
+"v": "Paykan FC",
+"rodada": 11,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2021-12-24",
+"m": "Persepolis FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 11,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2021-12-24",
+"m": "Foolad FC",
+"v": "Sanat Naft FC",
+"rodada": 11,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-12-29",
+"m": "FC Nassaji Mazandaran",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 12,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-12-29",
+"m": "Paykan FC",
+"v": "Shahr Khodrou FC",
+"rodada": 12,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2021-12-29",
+"m": "Tractor FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-12-29",
+"m": "Gol Gohar Sirjan FC",
+"v": "Mes Rafsanjan",
+"rodada": 12,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2021-12-29",
+"m": "Fajr Sepasi Shiraz",
+"v": "Havadar SC",
+"rodada": 12,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2021-12-29",
+"m": "Sepahan FC",
+"v": "Persepolis FC",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2021-12-29",
+"m": "Esteghlal FC",
+"v": "Foolad FC",
+"rodada": 12,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2021-12-29",
+"m": "Sanat Naft FC",
+"v": "Aluminium Arak FC",
+"rodada": 12,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2022-01-03",
+"m": "Mes Rafsanjan",
+"v": "Sanat Naft FC",
+"rodada": 13,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2022-01-03",
+"m": "Shahr Khodrou FC",
+"v": "Sepahan FC",
+"rodada": 13,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2022-01-03",
+"m": "Naft Masjed Soleyman FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 13,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2022-01-03",
+"m": "Havadar SC",
+"v": "FC Nassaji Mazandaran",
+"rodada": 13,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-01-03",
+"m": "Aluminium Arak FC",
+"v": "Esteghlal FC",
+"rodada": 13,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-01-03",
+"m": "Zob Ahan Esfahan",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 13,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-01-03",
+"m": "Persepolis FC",
+"v": "Tractor FC",
+"rodada": 13,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-01-03",
+"m": "Foolad FC",
+"v": "Paykan FC",
+"rodada": 13,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-01-08",
+"m": "FC Nassaji Mazandaran",
+"v": "Zob Ahan Esfahan",
+"rodada": 14,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-01-08",
+"m": "Fajr Sepasi Shiraz",
+"v": "Tractor FC",
+"rodada": 14,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-01-08",
+"m": "Shahr Khodrou FC",
+"v": "Persepolis FC",
+"rodada": 14,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-01-08",
+"m": "Paykan FC",
+"v": "Aluminium Arak FC",
+"rodada": 14,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-01-08",
+"m": "Gol Gohar Sirjan FC",
+"v": "Havadar SC",
+"rodada": 14,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-01-08",
+"m": "Esteghlal FC",
+"v": "Mes Rafsanjan",
+"rodada": 14,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2022-01-08",
+"m": "Sepahan FC",
+"v": "Foolad FC",
+"rodada": 14,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-01-08",
+"m": "Sanat Naft FC",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 14,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-01-13",
+"m": "Mes Rafsanjan",
+"v": "Paykan FC",
+"rodada": 15,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-01-13",
+"m": "Zob Ahan Esfahan",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 15,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-01-13",
+"m": "Naft Masjed Soleyman FC",
+"v": "Esteghlal FC",
+"rodada": 15,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2022-01-13",
+"m": "Tractor FC",
+"v": "FC Nassaji Mazandaran",
+"rodada": 15,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-01-13",
+"m": "Havadar SC",
+"v": "Sanat Naft FC",
+"rodada": 15,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-01-13",
+"m": "Aluminium Arak FC",
+"v": "Sepahan FC",
+"rodada": 15,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-01-13",
+"m": "Foolad FC",
+"v": "Shahr Khodrou FC",
+"rodada": 15,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-01-13",
+"m": "Persepolis FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-01-22",
+"m": "Mes Rafsanjan",
+"v": "Sepahan FC",
+"rodada": 16,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2022-01-22",
+"m": "Persepolis FC",
+"v": "Foolad FC",
+"rodada": 16,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-01-23",
+"m": "Tractor FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 16,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-01-23",
+"m": "Zob Ahan Esfahan",
+"v": "Sanat Naft FC",
+"rodada": 16,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-01-23",
+"m": "Aluminium Arak FC",
+"v": "Shahr Khodrou FC",
+"rodada": 16,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2022-01-23",
+"m": "Naft Masjed Soleyman FC",
+"v": "Paykan FC",
+"rodada": 16,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-01-24",
+"m": "Fajr Sepasi Shiraz",
+"v": "FC Nassaji Mazandaran",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-02-04",
+"m": "Havadar SC",
+"v": "Esteghlal FC",
+"rodada": 16,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-02-12",
+"m": "Sepahan FC",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 17,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2022-02-12",
+"m": "Shahr Khodrou FC",
+"v": "Mes Rafsanjan",
+"rodada": 17,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2022-02-12",
+"m": "Sanat Naft FC",
+"v": "Tractor FC",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-02-13",
+"m": "Gol Gohar Sirjan FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 17,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-02-13",
+"m": "Paykan FC",
+"v": "Havadar SC",
+"rodada": 17,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-02-13",
+"m": "Foolad FC",
+"v": "Aluminium Arak FC",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-02-13",
+"m": "FC Nassaji Mazandaran",
+"v": "Persepolis FC",
+"rodada": 17,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2022-02-13",
+"m": "Esteghlal FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-02-18",
+"m": "Fajr Sepasi Shiraz",
+"v": "Sanat Naft FC",
+"rodada": 18,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-02-18",
+"m": "Naft Masjed Soleyman FC",
+"v": "Shahr Khodrou FC",
+"rodada": 18,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-02-18",
+"m": "Havadar SC",
+"v": "Sepahan FC",
+"rodada": 18,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-02-18",
+"m": "Mes Rafsanjan",
+"v": "Foolad FC",
+"rodada": 18,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-02-18",
+"m": "Zob Ahan Esfahan",
+"v": "Paykan FC",
+"rodada": 18,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2022-02-18",
+"m": "FC Nassaji Mazandaran",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 18,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-02-18",
+"m": "Tractor FC",
+"v": "Esteghlal FC",
+"rodada": 18,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-02-18",
+"m": "Persepolis FC",
+"v": "Aluminium Arak FC",
+"rodada": 18,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-02-23",
+"m": "Shahr Khodrou FC",
+"v": "Havadar SC",
+"rodada": 19,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-02-23",
+"m": "Paykan FC",
+"v": "Tractor FC",
+"rodada": 19,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-02-23",
+"m": "Sanat Naft FC",
+"v": "FC Nassaji Mazandaran",
+"rodada": 19,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-02-23",
+"m": "Sepahan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 19,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-02-23",
+"m": "Aluminium Arak FC",
+"v": "Mes Rafsanjan",
+"rodada": 19,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-02-23",
+"m": "Foolad FC",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 19,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-02-23",
+"m": "Gol Gohar Sirjan FC",
+"v": "Persepolis FC",
+"rodada": 19,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-02-23",
+"m": "Esteghlal FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 19,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-02-28",
+"m": "Tractor FC",
+"v": "Sepahan FC",
+"rodada": 20,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2022-02-28",
+"m": "Naft Masjed Soleyman FC",
+"v": "Aluminium Arak FC",
+"rodada": 20,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-02-28",
+"m": "Havadar SC",
+"v": "Foolad FC",
+"rodada": 20,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-02-28",
+"m": "Fajr Sepasi Shiraz",
+"v": "Paykan FC",
+"rodada": 20,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-02-28",
+"m": "Gol Gohar Sirjan FC",
+"v": "Sanat Naft FC",
+"rodada": 20,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-02-28",
+"m": "Zob Ahan Esfahan",
+"v": "Shahr Khodrou FC",
+"rodada": 20,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-02-28",
+"m": "FC Nassaji Mazandaran",
+"v": "Esteghlal FC",
+"rodada": 20,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-02-28",
+"m": "Persepolis FC",
+"v": "Mes Rafsanjan",
+"rodada": 20,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2022-03-06",
+"m": "Shahr Khodrou FC",
+"v": "Tractor FC",
+"rodada": 21,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-03-06",
+"m": "Mes Rafsanjan",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 21,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-03-06",
+"m": "Paykan FC",
+"v": "FC Nassaji Mazandaran",
+"rodada": 21,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-03-06",
+"m": "Aluminium Arak FC",
+"v": "Havadar SC",
+"rodada": 21,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-03-06",
+"m": "Foolad FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 21,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-03-06",
+"m": "Esteghlal FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 21,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-03-06",
+"m": "Sepahan FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 21,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-03-06",
+"m": "Sanat Naft FC",
+"v": "Persepolis FC",
+"rodada": 21,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-03-11",
+"m": "Zob Ahan Esfahan",
+"v": "Aluminium Arak FC",
+"rodada": 22,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2022-03-11",
+"m": "Gol Gohar Sirjan FC",
+"v": "Paykan FC",
+"rodada": 22,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-03-11",
+"m": "FC Nassaji Mazandaran",
+"v": "Sepahan FC",
+"rodada": 22,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2022-03-11",
+"m": "Naft Masjed Soleyman FC",
+"v": "Persepolis FC",
+"rodada": 22,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-03-11",
+"m": "Esteghlal FC",
+"v": "Sanat Naft FC",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-03-12",
+"m": "Havadar SC",
+"v": "Mes Rafsanjan",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-03-12",
+"m": "Tractor FC",
+"v": "Foolad FC",
+"rodada": 22,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-03-12",
+"m": "Fajr Sepasi Shiraz",
+"v": "Shahr Khodrou FC",
+"rodada": 22,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-03-17",
+"m": "Aluminium Arak FC",
+"v": "Tractor FC",
+"rodada": 23,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-03-17",
+"m": "Foolad FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 23,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-03-17",
+"m": "Sepahan FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 23,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-03-17",
+"m": "Persepolis FC",
+"v": "Esteghlal FC",
+"rodada": 23,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-03-18",
+"m": "Naft Masjed Soleyman FC",
+"v": "Havadar SC",
+"rodada": 23,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-03-18",
+"m": "Shahr Khodrou FC",
+"v": "FC Nassaji Mazandaran",
+"rodada": 23,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-03-18",
+"m": "Mes Rafsanjan",
+"v": "Zob Ahan Esfahan",
+"rodada": 23,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-03-18",
+"m": "Paykan FC",
+"v": "Sanat Naft FC",
+"rodada": 23,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-04-01",
+"m": "FC Nassaji Mazandaran",
+"v": "Foolad FC",
+"rodada": 24,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2022-04-01",
+"m": "Sanat Naft FC",
+"v": "Sepahan FC",
+"rodada": 24,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2022-04-03",
+"m": "Fajr Sepasi Shiraz",
+"v": "Aluminium Arak FC",
+"rodada": 24,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-04-03",
+"m": "Tractor FC",
+"v": "Mes Rafsanjan",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-04-04",
+"m": "Havadar SC",
+"v": "Persepolis FC",
+"rodada": 24,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-04-05",
+"m": "Gol Gohar Sirjan FC",
+"v": "Shahr Khodrou FC",
+"rodada": 24,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2022-04-05",
+"m": "Zob Ahan Esfahan",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 24,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-04-05",
+"m": "Esteghlal FC",
+"v": "Paykan FC",
+"rodada": 24,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-05-03",
+"m": "Mes Rafsanjan",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 25,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-05-03",
+"m": "Naft Masjed Soleyman FC",
+"v": "Tractor FC",
+"rodada": 25,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-05-04",
+"m": "Shahr Khodrou FC",
+"v": "Sanat Naft FC",
+"rodada": 25,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-05-04",
+"m": "Sepahan FC",
+"v": "Esteghlal FC",
+"rodada": 25,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-05-04",
+"m": "Havadar SC",
+"v": "Zob Ahan Esfahan",
+"rodada": 25,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-05-04",
+"m": "Aluminium Arak FC",
+"v": "FC Nassaji Mazandaran",
+"rodada": 25,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-05-04",
+"m": "Foolad FC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 25,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-05-04",
+"m": "Persepolis FC",
+"v": "Paykan FC",
+"rodada": 25,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-05-09",
+"m": "Tractor FC",
+"v": "Havadar SC",
+"rodada": 26,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2022-05-09",
+"m": "Fajr Sepasi Shiraz",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 26,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-05-09",
+"m": "Zob Ahan Esfahan",
+"v": "Persepolis FC",
+"rodada": 26,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-05-09",
+"m": "FC Nassaji Mazandaran",
+"v": "Mes Rafsanjan",
+"rodada": 26,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2022-05-09",
+"m": "Gol Gohar Sirjan FC",
+"v": "Aluminium Arak FC",
+"rodada": 26,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-05-09",
+"m": "Esteghlal FC",
+"v": "Shahr Khodrou FC",
+"rodada": 26,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-05-09",
+"m": "Sanat Naft FC",
+"v": "Foolad FC",
+"rodada": 26,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-05-09",
+"m": "Paykan FC",
+"v": "Sepahan FC",
+"rodada": 26,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-05-14",
+"m": "Havadar SC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 27,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-05-14",
+"m": "Naft Masjed Soleyman FC",
+"v": "FC Nassaji Mazandaran",
+"rodada": 27,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-05-14",
+"m": "Aluminium Arak FC",
+"v": "Sanat Naft FC",
+"rodada": 27,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-05-14",
+"m": "Mes Rafsanjan",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 27,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-05-14",
+"m": "Zob Ahan Esfahan",
+"v": "Tractor FC",
+"rodada": 27,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-05-14",
+"m": "Foolad FC",
+"v": "Esteghlal FC",
+"rodada": 27,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-05-14",
+"m": "Shahr Khodrou FC",
+"v": "Paykan FC",
+"rodada": 27,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-05-14",
+"m": "Persepolis FC",
+"v": "Sepahan FC",
+"rodada": 27,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-05-19",
+"m": "Paykan FC",
+"v": "Foolad FC",
+"rodada": 28,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-05-19",
+"m": "Tractor FC",
+"v": "Persepolis FC",
+"rodada": 28,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2022-05-19",
+"m": "Sepahan FC",
+"v": "Shahr Khodrou FC",
+"rodada": 28,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2022-05-19",
+"m": "FC Nassaji Mazandaran",
+"v": "Havadar SC",
+"rodada": 28,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-05-19",
+"m": "Gol Gohar Sirjan FC",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 28,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-05-19",
+"m": "Fajr Sepasi Shiraz",
+"v": "Zob Ahan Esfahan",
+"rodada": 28,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-05-19",
+"m": "Sanat Naft FC",
+"v": "Mes Rafsanjan",
+"rodada": 28,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2022-05-19",
+"m": "Esteghlal FC",
+"v": "Aluminium Arak FC",
+"rodada": 28,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-05-24",
+"m": "Naft Masjed Soleyman FC",
+"v": "Sanat Naft FC",
+"rodada": 29,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2022-05-24",
+"m": "Zob Ahan Esfahan",
+"v": "FC Nassaji Mazandaran",
+"rodada": 29,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-05-24",
+"m": "Tractor FC",
+"v": "Fajr Sepasi Shiraz",
+"rodada": 29,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-05-24",
+"m": "Mes Rafsanjan",
+"v": "Esteghlal FC",
+"rodada": 29,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2022-05-24",
+"m": "Aluminium Arak FC",
+"v": "Paykan FC",
+"rodada": 29,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-05-24",
+"m": "Havadar SC",
+"v": "Gol Gohar Sirjan FC",
+"rodada": 29,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2022-05-29",
+"m": "Foolad FC",
+"v": "Sepahan FC",
+"rodada": 29,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2022-05-29",
+"m": "Persepolis FC",
+"v": "Shahr Khodrou FC",
+"rodada": 29,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-05-30",
+"m": "Paykan FC",
+"v": "Mes Rafsanjan",
+"rodada": 30,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-05-30",
+"m": "Esteghlal FC",
+"v": "Naft Masjed Soleyman FC",
+"rodada": 30,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-05-31",
+"m": "FC Nassaji Mazandaran",
+"v": "Tractor FC",
+"rodada": 30,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2022-06-02",
+"m": "Shahr Khodrou FC",
+"v": "Foolad FC",
+"rodada": 30,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-06-02",
+"m": "Gol Gohar Sirjan FC",
+"v": "Zob Ahan Esfahan",
+"rodada": 30,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2022-06-02",
+"m": "Fajr Sepasi Shiraz",
+"v": "Persepolis FC",
+"rodada": 30,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-06-02",
+"m": "Sepahan FC",
+"v": "Aluminium Arak FC",
+"rodada": 30,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-06-02",
+"m": "Sanat Naft FC",
+"v": "Havadar SC",
+"rodada": 30,
+"gm": 3,
+"gv": 0
+}
+]

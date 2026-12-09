@@ -242,6 +242,7 @@
 "temporada": "2006/07",
 "difs": [],
 "obs": [
+"69 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)",
 "Pas Tehran: -1 ponto(s) na tabela da RSSSF (punição ou bônus)"
 ],
 "conf": {
@@ -257,6 +258,7 @@
 "temporada": "2007/08",
 "difs": [],
 "obs": [
+"207 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)",
 "Persepolis: -6 ponto(s) na tabela da RSSSF (punição ou bônus)",
 "Sepahan: -3 ponto(s) na tabela da RSSSF (punição ou bônus)"
 ],
@@ -277,7 +279,8 @@
 "Esteghlal Ahvaz x Foolad: placar da RSSSF (o ogol dá 1-1)",
 "Damash Gilan x Aboomoslem: placar da RSSSF (o ogol dá 0-0)",
 "Mes Kerman x Damash Gilan: placar da RSSSF (o ogol dá 0-0)",
-"Esteghlal Ahvaz x Mes Kerman: placar da RSSSF (o ogol dá 2-0)"
+"Esteghlal Ahvaz x Mes Kerman: placar da RSSSF (o ogol dá 2-0)",
+"74 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)"
 ],
 "conf": {
 "RSSSF": [
@@ -292,7 +295,8 @@
 "temporada": "2009/10",
 "difs": [],
 "obs": [
-"Steel Azin x Esteghlal Ahvaz: placar da RSSSF (o ogol dá 1-1)"
+"Steel Azin x Esteghlal Ahvaz: placar da RSSSF (o ogol dá 1-1)",
+"1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)"
 ],
 "conf": {
 "RSSSF": [
@@ -312,7 +316,8 @@
 "tabela, Paykan: RSSSF {'jogos': 34, 'vitorias': 9, 'empates': 6, 'derrotas': 19, 'gols_pro': 38, 'gols_contra': 60}, jogos {'jogos': 34, 'vitorias': 9, 'empates': 6, 'derrotas': 19, 'gols_pro': 37, 'gols_contra': 60}"
 ],
 "obs": [
-"Sem os jogos na RSSSF (só a tabela), os jogos do ogol deixam 4 clubes com 1 gol de diferença (Zob Ahan, Shahrdari Tabriz, Naft Tehran e Paykan): dois placares do ogol devem ter 1 gol trocado; sem outra fonte, ficam os do ogol."
+"Sem os jogos na RSSSF (só a tabela), os jogos do ogol deixam 4 clubes com 1 gol de diferença (Zob Ahan, Shahrdari Tabriz, Naft Tehran e Paykan): dois placares do ogol devem ter 1 gol trocado; sem outra fonte, ficam os do ogol.",
+"7 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)"
 ],
 "conf": {},
 "fonte_jogos": "ogol",
@@ -334,7 +339,9 @@
 {
 "temporada": "2012/13",
 "difs": [],
-"obs": [],
+"obs": [
+"13 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)"
+],
 "conf": {
 "RSSSF": [
 306,
@@ -349,6 +356,7 @@
 "difs": [],
 "obs": [
 "Mes Kerman x Rah Ahan: placar da RSSSF (o ogol dá 2-1)",
+"31 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)",
 "Persepolis: -1 ponto(s) na tabela da RSSSF (punição ou bônus)",
 "Esteghlal: -1 ponto(s) na tabela da RSSSF (punição ou bônus)",
 "Tractor: -1 ponto(s) na tabela da RSSSF (punição ou bônus)",
@@ -367,7 +375,9 @@
 {
 "temporada": "2014/15",
 "difs": [],
-"obs": [],
+"obs": [
+"8 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)"
+],
 "conf": {
 "RSSSF": [
 240,
@@ -380,7 +390,9 @@
 {
 "temporada": "2015/16",
 "difs": [],
-"obs": [],
+"obs": [
+"1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)"
+],
 "conf": {
 "RSSSF": [
 240,
@@ -407,6 +419,7 @@
 "temporada": "2017/18",
 "difs": [],
 "obs": [
+"28 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)",
 "Shahr Khodro: -6 ponto(s) na tabela da RSSSF (punição ou bônus)"
 ],
 "conf": {
@@ -455,7 +468,8 @@
 "temporada": "2020/21",
 "difs": [],
 "obs": [
-"2 jogo(s) sem placar no ogol entraram pela RSSSF"
+"2 jogo(s) sem placar no ogol entraram pela RSSSF",
+"1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)"
 ],
 "conf": {
 "RSSSF": [
@@ -471,7 +485,8 @@
 "difs": [],
 "obs": [
 "2 jogo(s) sem placar no ogol entraram pela RSSSF",
-"Persepolis x Mes Rafsanjan: placar da RSSSF (o ogol dá 2-1)"
+"Persepolis x Mes Rafsanjan: placar da RSSSF (o ogol dá 2-1)",
+"3 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)"
 ],
 "conf": {
 "RSSSF": [
@@ -485,7 +500,9 @@
 {
 "temporada": "2022/23",
 "difs": [],
-"obs": [],
+"obs": [
+"2 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)"
+],
 "conf": {
 "RSSSF": [
 240,
@@ -530,7 +547,8 @@
 "obs": [
 "temporada abandonada pela guerra de 2026 (ataques americanos e israelenses; lista oficial: não concluída); jogos e tabela até a parada, sem campeão",
 "Na tabela da RSSSF na parada, Esteghlal (29-16, 11 vitórias e 8 empates) e Malavan (13-21, 7 empates e 7 derrotas) fecham só se o Esteghlal x Malavan de 10/12/2025 (1-1 no ogol) tiver sido dado por 3-0 ao Esteghlal, como o Tractor x Malavan; nenhuma fonte acessível diz isso, e fica o 1-1 do ogol.",
-"22 jogos marcados para depois da parada (adiados no ogol) não foram jogados"
+"22 jogos marcados para depois da parada (adiados no ogol) não foram jogados",
+"1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)"
 ],
 "conf": {},
 "fonte_jogos": "ogol",

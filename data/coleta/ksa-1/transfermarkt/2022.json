@@ -1,0 +1,1922 @@
+[
+{
+"data": "2022-08-25",
+"m": "Al-Fayha FC",
+"v": "Damac FC",
+"rodada": 1,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-08-25",
+"m": "Al-Khaleej FC",
+"v": "Al-Hilal SFC",
+"rodada": 1,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2022-08-26",
+"m": "Al-Ettifaq FC",
+"v": "Al-Tai FC",
+"rodada": 1,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-08-26",
+"m": "Al-Adalah FC",
+"v": "Al-Ittihad Club",
+"rodada": 1,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2022-08-26",
+"m": "Al-Shabab FC",
+"v": "Al-Batin FC",
+"rodada": 1,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2022-08-27",
+"m": "Al-Fateh SC",
+"v": "Al-Taawoun FC",
+"rodada": 1,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2022-08-27",
+"m": "Abha Club",
+"v": "Al-Raed SFC",
+"rodada": 1,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-08-27",
+"m": "Al-Nassr FC",
+"v": "Al-Wehda FC",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-08-31",
+"m": "Al-Batin FC",
+"v": "Al-Fateh SC",
+"rodada": 2,
+"gm": 0,
+"gv": 5
+},
+{
+"data": "2022-08-31",
+"m": "Al-Hilal SFC",
+"v": "Al-Fayha FC",
+"rodada": 2,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-09-01",
+"m": "Al-Raed SFC",
+"v": "Al-Wehda FC",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-09-01",
+"m": "Abha Club",
+"v": "Al-Shabab FC",
+"rodada": 2,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2022-09-02",
+"m": "Al-Tai FC",
+"v": "Al-Adalah FC",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-09-02",
+"m": "Damac FC",
+"v": "Al-Khaleej FC",
+"rodada": 2,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-09-03",
+"m": "Al-Taawoun FC",
+"v": "Al-Nassr FC",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-09-03",
+"m": "Al-Ittihad Club",
+"v": "Al-Ettifaq FC",
+"rodada": 2,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-09-04",
+"m": "Al-Fateh SC",
+"v": "Al-Hilal SFC",
+"rodada": 3,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-09-08",
+"m": "Al-Khaleej FC",
+"v": "Al-Adalah FC",
+"rodada": 3,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-09-08",
+"m": "Al-Wehda FC",
+"v": "Abha Club",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-09-08",
+"m": "Al-Shabab FC",
+"v": "Al-Tai FC",
+"rodada": 3,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2022-09-09",
+"m": "Al-Ettifaq FC",
+"v": "Al-Batin FC",
+"rodada": 3,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2022-09-09",
+"m": "Al-Raed SFC",
+"v": "Al-Ittihad Club",
+"rodada": 3,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-09-10",
+"m": "Al-Fayha FC",
+"v": "Al-Taawoun FC",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-09-10",
+"m": "Al-Nassr FC",
+"v": "Damac FC",
+"rodada": 3,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-09-14",
+"m": "Al-Tai FC",
+"v": "Al-Fateh SC",
+"rodada": 4,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-09-14",
+"m": "Al-Adalah FC",
+"v": "Al-Shabab FC",
+"rodada": 4,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-09-15",
+"m": "Al-Batin FC",
+"v": "Al-Nassr FC",
+"rodada": 4,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2022-09-15",
+"m": "Al-Ettifaq FC",
+"v": "Al-Raed SFC",
+"rodada": 4,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-09-15",
+"m": "Al-Ittihad Club",
+"v": "Al-Khaleej FC",
+"rodada": 4,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-09-16",
+"m": "Al-Taawoun FC",
+"v": "Damac FC",
+"rodada": 4,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-09-16",
+"m": "Abha Club",
+"v": "Al-Fayha FC",
+"rodada": 4,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-09-16",
+"m": "Al-Hilal SFC",
+"v": "Al-Wehda FC",
+"rodada": 4,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2022-10-01",
+"m": "Al-Raed SFC",
+"v": "Al-Adalah FC",
+"rodada": 5,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-10-01",
+"m": "Damac FC",
+"v": "Al-Tai FC",
+"rodada": 5,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-10-01",
+"m": "Al-Khaleej FC",
+"v": "Al-Batin FC",
+"rodada": 5,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-10-01",
+"m": "Al-Wehda FC",
+"v": "Al-Ettifaq FC",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-10-02",
+"m": "Al-Fayha FC",
+"v": "Al-Shabab FC",
+"rodada": 5,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-10-02",
+"m": "Al-Hilal SFC",
+"v": "Al-Taawoun FC",
+"rodada": 5,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-10-02",
+"m": "Al-Fateh SC",
+"v": "Abha Club",
+"rodada": 5,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2022-10-02",
+"m": "Al-Nassr FC",
+"v": "Al-Ittihad Club",
+"rodada": 5,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-10-06",
+"m": "Al-Taawoun FC",
+"v": "Al-Wehda FC",
+"rodada": 6,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-10-06",
+"m": "Al-Tai FC",
+"v": "Al-Khaleej FC",
+"rodada": 6,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2022-10-06",
+"m": "Al-Batin FC",
+"v": "Damac FC",
+"rodada": 6,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2022-10-06",
+"m": "Al-Ettifaq FC",
+"v": "Al-Hilal SFC",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-10-06",
+"m": "Al-Shabab FC",
+"v": "Al-Raed SFC",
+"rodada": 6,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-10-07",
+"m": "Abha Club",
+"v": "Al-Nassr FC",
+"rodada": 6,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2022-10-07",
+"m": "Al-Adalah FC",
+"v": "Al-Fayha FC",
+"rodada": 6,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-10-07",
+"m": "Al-Ittihad Club",
+"v": "Al-Fateh SC",
+"rodada": 6,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2022-10-10",
+"m": "Al-Raed SFC",
+"v": "Al-Tai FC",
+"rodada": 7,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2022-10-10",
+"m": "Al-Wehda FC",
+"v": "Al-Batin FC",
+"rodada": 7,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-10-10",
+"m": "Al-Hilal SFC",
+"v": "Al-Shabab FC",
+"rodada": 7,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-10-11",
+"m": "Al-Taawoun FC",
+"v": "Abha Club",
+"rodada": 7,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2022-10-11",
+"m": "Damac FC",
+"v": "Al-Ittihad Club",
+"rodada": 7,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-10-11",
+"m": "Al-Fayha FC",
+"v": "Al-Ettifaq FC",
+"rodada": 7,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2022-10-11",
+"m": "Al-Khaleej FC",
+"v": "Al-Fateh SC",
+"rodada": 7,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-10-11",
+"m": "Al-Nassr FC",
+"v": "Al-Adalah FC",
+"rodada": 7,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2022-10-15",
+"m": "Al-Tai FC",
+"v": "Al-Hilal SFC",
+"rodada": 8,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2022-10-15",
+"m": "Al-Fateh SC",
+"v": "Al-Raed SFC",
+"rodada": 8,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-10-15",
+"m": "Al-Shabab FC",
+"v": "Al-Khaleej FC",
+"rodada": 8,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2022-10-16",
+"m": "Al-Batin FC",
+"v": "Abha Club",
+"rodada": 8,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2022-10-16",
+"m": "Al-Nassr FC",
+"v": "Al-Fayha FC",
+"rodada": 8,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2022-10-16",
+"m": "Al-Ettifaq FC",
+"v": "Al-Taawoun FC",
+"rodada": 8,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-10-16",
+"m": "Al-Adalah FC",
+"v": "Damac FC",
+"rodada": 8,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2022-10-16",
+"m": "Al-Ittihad Club",
+"v": "Al-Wehda FC",
+"rodada": 8,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-12-15",
+"m": "Al-Khaleej FC",
+"v": "Al-Fayha FC",
+"rodada": 9,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-12-15",
+"m": "Damac FC",
+"v": "Al-Ettifaq FC",
+"rodada": 9,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-12-15",
+"m": "Al-Taawoun FC",
+"v": "Al-Adalah FC",
+"rodada": 9,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2022-12-16",
+"m": "Abha Club",
+"v": "Al-Tai FC",
+"rodada": 9,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-12-16",
+"m": "Al-Raed SFC",
+"v": "Al-Nassr FC",
+"rodada": 9,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2022-12-16",
+"m": "Al-Hilal SFC",
+"v": "Al-Batin FC",
+"rodada": 9,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2023-01-09",
+"m": "Al-Shabab FC",
+"v": "Al-Ittihad Club",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-01-27",
+"m": "Al-Wehda FC",
+"v": "Al-Fateh SC",
+"rodada": 9,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2022-12-25",
+"m": "Damac FC",
+"v": "Al-Wehda FC",
+"rodada": 10,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-12-25",
+"m": "Al-Adalah FC",
+"v": "Abha Club",
+"rodada": 10,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2022-12-25",
+"m": "Al-Ettifaq FC",
+"v": "Al-Khaleej FC",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-12-26",
+"m": "Al-Batin FC",
+"v": "Al-Raed SFC",
+"rodada": 10,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-12-26",
+"m": "Al-Fateh SC",
+"v": "Al-Shabab FC",
+"rodada": 10,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2022-12-26",
+"m": "Al-Ittihad Club",
+"v": "Al-Taawoun FC",
+"rodada": 10,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2022-12-26",
+"m": "Al-Fayha FC",
+"v": "Al-Tai FC",
+"rodada": 10,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-12-26",
+"m": "Al-Nassr FC",
+"v": "Al-Hilal SFC",
+"rodada": 10,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2022-12-30",
+"m": "Al-Fateh SC",
+"v": "Al-Fayha FC",
+"rodada": 11,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2022-12-30",
+"m": "Al-Wehda FC",
+"v": "Al-Adalah FC",
+"rodada": 11,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-12-30",
+"m": "Al-Shabab FC",
+"v": "Al-Ettifaq FC",
+"rodada": 11,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2022-12-31",
+"m": "Abha Club",
+"v": "Al-Ittihad Club",
+"rodada": 11,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-12-31",
+"m": "Al-Tai FC",
+"v": "Al-Batin FC",
+"rodada": 11,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2022-12-31",
+"m": "Al-Raed SFC",
+"v": "Al-Taawoun FC",
+"rodada": 11,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2022-12-31",
+"m": "Al-Khaleej FC",
+"v": "Al-Nassr FC",
+"rodada": 11,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-12-31",
+"m": "Al-Hilal SFC",
+"v": "Damac FC",
+"rodada": 11,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2023-01-05",
+"m": "Damac FC",
+"v": "Al-Raed SFC",
+"rodada": 12,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-01-05",
+"m": "Al-Wehda FC",
+"v": "Al-Shabab FC",
+"rodada": 12,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-01-05",
+"m": "Al-Ittihad Club",
+"v": "Al-Hilal SFC",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-01-06",
+"m": "Al-Taawoun FC",
+"v": "Al-Khaleej FC",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-01-06",
+"m": "Al-Adalah FC",
+"v": "Al-Fateh SC",
+"rodada": 12,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-01-06",
+"m": "Al-Nassr FC",
+"v": "Al-Tai FC",
+"rodada": 12,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-01-07",
+"m": "Al-Fayha FC",
+"v": "Al-Batin FC",
+"rodada": 12,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2023-01-07",
+"m": "Al-Ettifaq FC",
+"v": "Abha Club",
+"rodada": 12,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-01-12",
+"m": "Al-Fateh SC",
+"v": "Al-Ettifaq FC",
+"rodada": 13,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-01-12",
+"m": "Al-Tai FC",
+"v": "Al-Taawoun FC",
+"rodada": 13,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2023-01-13",
+"m": "Abha Club",
+"v": "Damac FC",
+"rodada": 13,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-01-13",
+"m": "Al-Khaleej FC",
+"v": "Al-Wehda FC",
+"rodada": 13,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2023-01-14",
+"m": "Al-Batin FC",
+"v": "Al-Ittihad Club",
+"rodada": 13,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-01-14",
+"m": "Al-Raed SFC",
+"v": "Al-Fayha FC",
+"rodada": 13,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2023-01-14",
+"m": "Al-Shabab FC",
+"v": "Al-Nassr FC",
+"rodada": 13,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2023-01-15",
+"m": "Al-Hilal SFC",
+"v": "Al-Adalah FC",
+"rodada": 13,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-01-19",
+"m": "Al-Adalah FC",
+"v": "Al-Batin FC",
+"rodada": 14,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-01-19",
+"m": "Al-Ittihad Club",
+"v": "Al-Fayha FC",
+"rodada": 14,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2023-01-20",
+"m": "Al-Khaleej FC",
+"v": "Al-Raed SFC",
+"rodada": 14,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2023-01-20",
+"m": "Damac FC",
+"v": "Al-Fateh SC",
+"rodada": 14,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2023-01-20",
+"m": "Al-Taawoun FC",
+"v": "Al-Shabab FC",
+"rodada": 14,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-01-21",
+"m": "Al-Wehda FC",
+"v": "Al-Tai FC",
+"rodada": 14,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-01-22",
+"m": "Al-Hilal SFC",
+"v": "Abha Club",
+"rodada": 14,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-01-22",
+"m": "Al-Nassr FC",
+"v": "Al-Ettifaq FC",
+"rodada": 14,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-01-10",
+"m": "Al-Raed SFC",
+"v": "Al-Hilal SFC",
+"rodada": 15,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-02-02",
+"m": "Abha Club",
+"v": "Al-Khaleej FC",
+"rodada": 15,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-02-02",
+"m": "Al-Batin FC",
+"v": "Al-Taawoun FC",
+"rodada": 15,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-02-02",
+"m": "Al-Shabab FC",
+"v": "Damac FC",
+"rodada": 15,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-02-03",
+"m": "Al-Fateh SC",
+"v": "Al-Nassr FC",
+"rodada": 15,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2023-02-03",
+"m": "Al-Ettifaq FC",
+"v": "Al-Adalah FC",
+"rodada": 15,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2023-02-04",
+"m": "Al-Tai FC",
+"v": "Al-Ittihad Club",
+"rodada": 15,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-02-04",
+"m": "Al-Fayha FC",
+"v": "Al-Wehda FC",
+"rodada": 15,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-02-09",
+"m": "Al-Batin FC",
+"v": "Al-Shabab FC",
+"rodada": 16,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2023-02-09",
+"m": "Al-Taawoun FC",
+"v": "Al-Fateh SC",
+"rodada": 16,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-02-09",
+"m": "Al-Wehda FC",
+"v": "Al-Nassr FC",
+"rodada": 16,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2023-02-10",
+"m": "Al-Tai FC",
+"v": "Al-Ettifaq FC",
+"rodada": 16,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-02-10",
+"m": "Al-Raed SFC",
+"v": "Abha Club",
+"rodada": 16,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2023-02-10",
+"m": "Damac FC",
+"v": "Al-Fayha FC",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-02-10",
+"m": "Al-Ittihad Club",
+"v": "Al-Adalah FC",
+"rodada": 16,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2023-04-01",
+"m": "Al-Hilal SFC",
+"v": "Al-Khaleej FC",
+"rodada": 16,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-02-14",
+"m": "Al-Shabab FC",
+"v": "Abha Club",
+"rodada": 17,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-02-16",
+"m": "Al-Adalah FC",
+"v": "Al-Tai FC",
+"rodada": 17,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2023-02-16",
+"m": "Al-Ettifaq FC",
+"v": "Al-Ittihad Club",
+"rodada": 17,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2023-02-17",
+"m": "Al-Nassr FC",
+"v": "Al-Taawoun FC",
+"rodada": 17,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-02-17",
+"m": "Al-Wehda FC",
+"v": "Al-Raed SFC",
+"rodada": 17,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2023-02-18",
+"m": "Al-Fateh SC",
+"v": "Al-Batin FC",
+"rodada": 17,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-02-18",
+"m": "Al-Khaleej FC",
+"v": "Damac FC",
+"rodada": 17,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-04-04",
+"m": "Al-Fayha FC",
+"v": "Al-Hilal SFC",
+"rodada": 17,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2023-01-27",
+"m": "Al-Tai FC",
+"v": "Al-Shabab FC",
+"rodada": 18,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-02-23",
+"m": "Al-Taawoun FC",
+"v": "Al-Fayha FC",
+"rodada": 18,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-02-23",
+"m": "Al-Ittihad Club",
+"v": "Al-Raed SFC",
+"rodada": 18,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2023-02-24",
+"m": "Abha Club",
+"v": "Al-Wehda FC",
+"rodada": 18,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-02-24",
+"m": "Al-Adalah FC",
+"v": "Al-Khaleej FC",
+"rodada": 18,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-02-25",
+"m": "Al-Batin FC",
+"v": "Al-Ettifaq FC",
+"rodada": 18,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-02-25",
+"m": "Damac FC",
+"v": "Al-Nassr FC",
+"rodada": 18,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2023-03-06",
+"m": "Al-Hilal SFC",
+"v": "Al-Fateh SC",
+"rodada": 18,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-03-02",
+"m": "Al-Fateh SC",
+"v": "Al-Tai FC",
+"rodada": 19,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2023-03-02",
+"m": "Al-Fayha FC",
+"v": "Abha Club",
+"rodada": 19,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-03-02",
+"m": "Al-Wehda FC",
+"v": "Al-Hilal SFC",
+"rodada": 19,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2023-03-03",
+"m": "Al-Raed SFC",
+"v": "Al-Ettifaq FC",
+"rodada": 19,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-03-03",
+"m": "Al-Khaleej FC",
+"v": "Al-Ittihad Club",
+"rodada": 19,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2023-03-03",
+"m": "Al-Nassr FC",
+"v": "Al-Batin FC",
+"rodada": 19,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2023-03-04",
+"m": "Damac FC",
+"v": "Al-Taawoun FC",
+"rodada": 19,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-03-04",
+"m": "Al-Shabab FC",
+"v": "Al-Adalah FC",
+"rodada": 19,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-03-09",
+"m": "Al-Batin FC",
+"v": "Al-Khaleej FC",
+"rodada": 20,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-03-09",
+"m": "Al-Ettifaq FC",
+"v": "Al-Wehda FC",
+"rodada": 20,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-03-09",
+"m": "Al-Ittihad Club",
+"v": "Al-Nassr FC",
+"rodada": 20,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-03-09",
+"m": "Al-Shabab FC",
+"v": "Al-Fayha FC",
+"rodada": 20,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2023-03-10",
+"m": "Abha Club",
+"v": "Al-Fateh SC",
+"rodada": 20,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2023-03-10",
+"m": "Al-Taawoun FC",
+"v": "Al-Hilal SFC",
+"rodada": 20,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2023-03-11",
+"m": "Al-Tai FC",
+"v": "Damac FC",
+"rodada": 20,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2023-03-11",
+"m": "Al-Adalah FC",
+"v": "Al-Raed SFC",
+"rodada": 20,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2023-03-16",
+"m": "Al-Khaleej FC",
+"v": "Al-Tai FC",
+"rodada": 21,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2023-03-17",
+"m": "Damac FC",
+"v": "Al-Batin FC",
+"rodada": 21,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-03-17",
+"m": "Al-Fayha FC",
+"v": "Al-Adalah FC",
+"rodada": 21,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-03-17",
+"m": "Al-Wehda FC",
+"v": "Al-Taawoun FC",
+"rodada": 21,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-03-18",
+"m": "Al-Fateh SC",
+"v": "Al-Ittihad Club",
+"rodada": 21,
+"gm": 1,
+"gv": 5
+},
+{
+"data": "2023-03-18",
+"m": "Al-Raed SFC",
+"v": "Al-Shabab FC",
+"rodada": 21,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2023-03-18",
+"m": "Al-Nassr FC",
+"v": "Abha Club",
+"rodada": 21,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-03-18",
+"m": "Al-Hilal SFC",
+"v": "Al-Ettifaq FC",
+"rodada": 21,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2023-04-04",
+"m": "Al-Ittihad Club",
+"v": "Damac FC",
+"rodada": 22,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2023-04-04",
+"m": "Al-Adalah FC",
+"v": "Al-Nassr FC",
+"rodada": 22,
+"gm": 0,
+"gv": 5
+},
+{
+"data": "2023-04-05",
+"m": "Al-Batin FC",
+"v": "Al-Wehda FC",
+"rodada": 22,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-04-05",
+"m": "Abha Club",
+"v": "Al-Taawoun FC",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-04-05",
+"m": "Al-Tai FC",
+"v": "Al-Raed SFC",
+"rodada": 22,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2023-04-06",
+"m": "Al-Fateh SC",
+"v": "Al-Khaleej FC",
+"rodada": 22,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-04-07",
+"m": "Al-Shabab FC",
+"v": "Al-Hilal SFC",
+"rodada": 22,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2023-04-14",
+"m": "Al-Ettifaq FC",
+"v": "Al-Fayha FC",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-04-09",
+"m": "Al-Taawoun FC",
+"v": "Al-Ettifaq FC",
+"rodada": 23,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-04-09",
+"m": "Al-Fayha FC",
+"v": "Al-Nassr FC",
+"rodada": 23,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2023-04-09",
+"m": "Abha Club",
+"v": "Al-Batin FC",
+"rodada": 23,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2023-04-09",
+"m": "Al-Wehda FC",
+"v": "Al-Ittihad Club",
+"rodada": 23,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-04-10",
+"m": "Damac FC",
+"v": "Al-Adalah FC",
+"rodada": 23,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2023-04-10",
+"m": "Al-Raed SFC",
+"v": "Al-Fateh SC",
+"rodada": 23,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2023-04-10",
+"m": "Al-Hilal SFC",
+"v": "Al-Tai FC",
+"rodada": 23,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2023-04-11",
+"m": "Al-Khaleej FC",
+"v": "Al-Shabab FC",
+"rodada": 23,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2023-04-14",
+"m": "Al-Batin FC",
+"v": "Al-Hilal SFC",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-04-27",
+"m": "Al-Adalah FC",
+"v": "Al-Taawoun FC",
+"rodada": 24,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-04-27",
+"m": "Al-Tai FC",
+"v": "Abha Club",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-04-27",
+"m": "Al-Ittihad Club",
+"v": "Al-Shabab FC",
+"rodada": 24,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-04-28",
+"m": "Al-Ettifaq FC",
+"v": "Damac FC",
+"rodada": 24,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-04-28",
+"m": "Al-Fateh SC",
+"v": "Al-Wehda FC",
+"rodada": 24,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-04-28",
+"m": "Al-Fayha FC",
+"v": "Al-Khaleej FC",
+"rodada": 24,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2023-04-28",
+"m": "Al-Nassr FC",
+"v": "Al-Raed SFC",
+"rodada": 24,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2023-04-18",
+"m": "Al-Hilal SFC",
+"v": "Al-Nassr FC",
+"rodada": 25,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-05-02",
+"m": "Abha Club",
+"v": "Al-Adalah FC",
+"rodada": 25,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-05-02",
+"m": "Al-Raed SFC",
+"v": "Al-Batin FC",
+"rodada": 25,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2023-05-02",
+"m": "Al-Khaleej FC",
+"v": "Al-Ettifaq FC",
+"rodada": 25,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-05-02",
+"m": "Al-Tai FC",
+"v": "Al-Fayha FC",
+"rodada": 25,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-05-03",
+"m": "Al-Taawoun FC",
+"v": "Al-Ittihad Club",
+"rodada": 25,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-05-03",
+"m": "Al-Shabab FC",
+"v": "Al-Fateh SC",
+"rodada": 25,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-05-03",
+"m": "Al-Wehda FC",
+"v": "Damac FC",
+"rodada": 25,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2023-05-08",
+"m": "Al-Adalah FC",
+"v": "Al-Wehda FC",
+"rodada": 26,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-05-08",
+"m": "Al-Nassr FC",
+"v": "Al-Khaleej FC",
+"rodada": 26,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-05-08",
+"m": "Al-Ittihad Club",
+"v": "Abha Club",
+"rodada": 26,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2023-05-09",
+"m": "Al-Fayha FC",
+"v": "Al-Fateh SC",
+"rodada": 26,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2023-05-09",
+"m": "Al-Taawoun FC",
+"v": "Al-Raed SFC",
+"rodada": 26,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-05-10",
+"m": "Al-Batin FC",
+"v": "Al-Tai FC",
+"rodada": 26,
+"gm": 4,
+"gv": 3
+},
+{
+"data": "2023-05-14",
+"m": "Al-Ettifaq FC",
+"v": "Al-Shabab FC",
+"rodada": 26,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-05-19",
+"m": "Damac FC",
+"v": "Al-Hilal SFC",
+"rodada": 26,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-05-15",
+"m": "Al-Batin FC",
+"v": "Al-Fayha FC",
+"rodada": 27,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2023-05-15",
+"m": "Al-Raed SFC",
+"v": "Damac FC",
+"rodada": 27,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2023-05-15",
+"m": "Al-Khaleej FC",
+"v": "Al-Taawoun FC",
+"rodada": 27,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2023-05-15",
+"m": "Al-Fateh SC",
+"v": "Al-Adalah FC",
+"rodada": 27,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2023-05-16",
+"m": "Al-Tai FC",
+"v": "Al-Nassr FC",
+"rodada": 27,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2023-05-16",
+"m": "Al-Hilal SFC",
+"v": "Al-Ittihad Club",
+"rodada": 27,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2023-05-18",
+"m": "Abha Club",
+"v": "Al-Ettifaq FC",
+"rodada": 27,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-05-18",
+"m": "Al-Shabab FC",
+"v": "Al-Wehda FC",
+"rodada": 27,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-05-22",
+"m": "Al-Ettifaq FC",
+"v": "Al-Fateh SC",
+"rodada": 28,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2023-05-22",
+"m": "Damac FC",
+"v": "Abha Club",
+"rodada": 28,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-05-22",
+"m": "Al-Fayha FC",
+"v": "Al-Raed SFC",
+"rodada": 28,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-05-22",
+"m": "Al-Taawoun FC",
+"v": "Al-Tai FC",
+"rodada": 28,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-05-22",
+"m": "Al-Wehda FC",
+"v": "Al-Khaleej FC",
+"rodada": 28,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2023-05-23",
+"m": "Al-Adalah FC",
+"v": "Al-Hilal SFC",
+"rodada": 28,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-05-23",
+"m": "Al-Ittihad Club",
+"v": "Al-Batin FC",
+"rodada": 28,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-05-23",
+"m": "Al-Nassr FC",
+"v": "Al-Shabab FC",
+"rodada": 28,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2023-05-27",
+"m": "Al-Batin FC",
+"v": "Al-Adalah FC",
+"rodada": 29,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2023-05-27",
+"m": "Al-Ettifaq FC",
+"v": "Al-Nassr FC",
+"rodada": 29,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-05-27",
+"m": "Abha Club",
+"v": "Al-Hilal SFC",
+"rodada": 29,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2023-05-27",
+"m": "Al-Fateh SC",
+"v": "Damac FC",
+"rodada": 29,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-05-27",
+"m": "Al-Raed SFC",
+"v": "Al-Khaleej FC",
+"rodada": 29,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2023-05-27",
+"m": "Al-Tai FC",
+"v": "Al-Wehda FC",
+"rodada": 29,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-05-27",
+"m": "Al-Shabab FC",
+"v": "Al-Taawoun FC",
+"rodada": 29,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2023-05-27",
+"m": "Al-Fayha FC",
+"v": "Al-Ittihad Club",
+"rodada": 29,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2023-05-31",
+"m": "Al-Taawoun FC",
+"v": "Al-Batin FC",
+"rodada": 30,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2023-05-31",
+"m": "Al-Wehda FC",
+"v": "Al-Fayha FC",
+"rodada": 30,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-05-31",
+"m": "Al-Adalah FC",
+"v": "Al-Ettifaq FC",
+"rodada": 30,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2023-05-31",
+"m": "Al-Khaleej FC",
+"v": "Abha Club",
+"rodada": 30,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2023-05-31",
+"m": "Damac FC",
+"v": "Al-Shabab FC",
+"rodada": 30,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2023-05-31",
+"m": "Al-Ittihad Club",
+"v": "Al-Tai FC",
+"rodada": 30,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-05-31",
+"m": "Al-Hilal SFC",
+"v": "Al-Raed SFC",
+"rodada": 30,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2023-05-31",
+"m": "Al-Nassr FC",
+"v": "Al-Fateh SC",
+"rodada": 30,
+"gm": 3,
+"gv": 0
+}
+]

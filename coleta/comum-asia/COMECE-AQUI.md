@@ -5,7 +5,7 @@ primeiro o plano único `docs/coleta/plano-de-coleta.md`** (25/11/2026: ordem da
 deste arquivo). Leia também o guia geral `docs/agentes-internacionais-COMECE-AQUI.md`, com o formato do pacote, as pastas de cada agente e as
 regras de identidade dos clubes. Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 02/12/2026 (irn-1 pronto, esperando o ok do commit e do push; próxima qat-1, escopo antes).
+Última atualização: 02/12/2026 (irn-1 no GitHub, 8703b7f1; qat-1 com escopo aprovado, coleta em andamento).
 
 **Documentação completa:** `coleta/comum-asia/documentacao/`, gerada por `python coleta/comum-asia/documentar.py` a partir
 dos pacotes, do código e dos relatórios (uma ficha por competição e o índice `README.md`). Rode depois de toda
@@ -71,8 +71,8 @@ Foto de 25/11/2026, fixa (não muda depois). Depois da fase 1, a fase 2 (copas) 
 | 2 | Japão | 111,174 | `jpn-1` | pronto (71d5006), no banco |
 | 3 | Coreia do Sul | 79,237 | `kor-1` | pronto (e04507f), no banco |
 | 4 | Emirados Árabes Unidos | 76,831 | `uae-1` | pronto (fedf051f), no GitHub |
-| 5 | Irã | 64,050 | `irn-1` | pronto (02/12), espera o ok do commit |
-| 6 | Catar | 62,552 | `qat-1` | |
+| 5 | Irã | 64,050 | `irn-1` | pronto (8703b7f1), no GitHub |
+| 6 | Catar | 62,552 | `qat-1` | **em andamento** (escopo aprovado 02/12) |
 | 7 | Tailândia | 56,197 | `tha-1` | |
 | 8 | Malásia | 45,642 | `mas-1` | |
 | 9 | Austrália | 46,078 | `aus-1` | (ao chegar: cidade nos australianos que colidem com as Ilhas Salomão, plano 2.2) |
@@ -124,8 +124,8 @@ posição publicada). Os slugs dos países novos são propostas (códigos FIFA);
 2. **Emirados Árabes Unidos (`uae-1`): pronto**, no GitHub (fedf051f, 02/12). Recado no fim de
    `docs/coleta/pedidos-asia.md`. Fontes: RSSSF em `tablesu/` (`uaechamp.html`, `uaeNN.html`), ogol "liga-emiradense"
    (código 496; as edições vêm da página "temporada-a-temporada", sem seletor), Wikipédia.
-3. **Irã (`irn-1`): pronto em 02/12**, teste de carga OK (44 edições, 6.754 jogos, 108 clubes), esperando o ok do
-   Guilherme (commit e push juntos). Recado no fim de `docs/coleta/pedidos-asia.md`. Fontes: RSSSF em `tablesi/`
+3. **Irã (`irn-1`): pronto**, no GitHub (8703b7f1, 02/12), teste de carga OK (44 edições, 6.754 jogos, 108 clubes).
+   Aberto: o Guilherme ainda não confirmou o Paykan de Qazvin/Qods como um clube só. Recado no fim de `docs/coleta/pedidos-asia.md`. Fontes: RSSSF em `tablesi/`
    (`iranchamp.html` e uma página por temporada; nos anos 1990 o nome não segue o ano: `iran91` = 1991/92 ... `iran94` =
    1994/95, ver `ARQUIVO` no `ler_rsssf.py`; 1970/71 em `iran70`), ogol "liga-iraniana" (código 501), Wikipédia (lista de
    campeões, 1970/71, 1989/90 e os artigos dos clubes em `data/coleta/irn-1/wikipedia/clubes/`). A ESPN não tem a liga.
@@ -140,6 +140,13 @@ posição publicada). Os slugs dos países novos são propostas (códigos FIFA);
    - o ogol erra o nome do Naft Masjed Soleyman em 2019/20 e 2020/21 (`OGOL_CORRIGE`) e deixa sem placar os jogos dados
      fora de campo (a RSSSF completa; o Tractor x Malavan de 2025/26 entra pelo `AWD` do `explicacoes.py`);
    - a troca de placar ogol -> RSSSF é feita em várias passadas (o erro de um clube se compensa entre dois jogos).
+
+4. **Catar (`qat-1`): escopo aprovado em 02/12** (seção 7); coleta em andamento. Fontes: RSSSF em `tablesq/`
+   (`qatchamp.html`, só campeões; páginas `qatNN.html`/`qatNNNN.html` de 1979/80, 1983/84, 1984/85, 1991/92, 1993/94 e
+   de 1995/96 a 2025/26, com jogos de 1998/99 a 2009/10 e de 2012/13 a 2024/25), ogol "liga-catari" (edições no seletor
+   da página "temporada-a-temporada"; jogos de 2008/09 a 2025/26, 132 a 182 por ano), Wikipédia ("Qatar Stars League";
+   os artigos de temporada antigos não têm tabela nem vice). A ESPN não tem a liga. **Onde parou (02/12):**
+   `coleta/qat-1/baixar_rsssf.py` e `baixar_ogol.py` rodados; falta tudo do leitor em diante (receita do Irã).
 
 **Como a Arábia Saudita foi feita (`coleta/ksa-1/`), bom modelo para liga só com RSSSF + ogol + ESPN:**
 
@@ -203,6 +210,8 @@ Copiado de `coleta/comum-sulamerica/` em 23/11/2026.
 | `ogol.py`, `wikipedia.py` | calendário do ogol; wikitexto pela API |
 | `documentar.py` | gera `documentacao/` (listas `LIGAS`, `PAIS`, `PENDENCIAS` no começo) |
 | `testar_carga.py` | teste de carga numa cópia do banco |
+| `datas_rsssf.py` | data entre colchetes da RSSSF (`mes_dia`: só o nome do mês inteiro ou abreviado, validado; "[Junior 6" é autor) e o ano pela ordem da página (`ano_na_temporada`); usada pelos `ler_rsssf.py` de `ksa-1`, `uae-1`, `irn-1` e `kor-1` (revisão de 03/12, KSA1-001) |
+| `transfermarkt.py` | datas do transfermarkt (gesamtspielplan): `python coleta/comum-asia/transfermarkt.py <slug>` extrai `data/cache/tm-<slug>/*.html` para `data/coleta/<slug>/transfermarkt/<ano>.json`; `datas(slug, fim, jogos)` liga os nomes por votos e dá a data de cada par (IRN1-002, UAE1-006) |
 
 **Teste de carga** antes de todo commit:
 
@@ -248,6 +257,11 @@ Sul é `coleta/ven-1/`. Copie para `coleta/<slug>/` e troque o `sys.path` para `
 ## 6. Armadilhas já encontradas
 
 **RSSSF**
+- **Data lida dos autores e ano errado** (revisão de 03/12): "[Junior 6, ...]" virava 6 de junho e a janela fixa
+  agosto-julho errava as temporadas que começam em julho. Use `datas_rsssf.py`; zere a data ao abrir rodada ou mata-mata
+  sem data (KSA1-002); linha de tabela sem posição (empate) herda a posição; tabelas "J V E D Pts" e "NN points" existem.
+- **ogol grava o dia seguinte nos jogos da noite** (e às vezes o ano errado, Irã 2006/07): a data do jogo vem do
+  transfermarkt quando houver (`transfermarkt.py`).
 - **Páginas em UTF-16** (um caractere nulo entre as letras; começam com `ÿþ`): `jap92.html`, `jap94.html` e outras.
   A Bolívia já teve isso: `linhas()` tem de tirar os nulos (ou decodificar como `utf-16`).
 - **JSL (1965-1991/92):** tabela final + tabela de confrontos (`Cross-Table`, mandante na linha, "x" na diagonal), sem
@@ -318,6 +332,10 @@ Edit e confira com `grep -c $'\x08'`.
 - 24/11, Coreia: o Guilherme pediu que o agente pesquisasse e decidisse o escopo ("faça uma pesquisa mais a fundo para
   julgar o que é necessário"). Decidido: K League 1983-2025 (sem a semiprofissional), clube por código do portal (os
   Sangmu separados), campeão oficial, divisão em grupos numa fase só, 2026 quando acabar (seção 3).
+- 02/12, Catar: **desde 1963/64**: as 9 temporadas de 1963/64 a 1971/72 (não oficiais pela RSSSF e pela Wikipédia)
+  entram com `oficial` = "não" e só o campeão; 1974/75 sem campeonato (sem edição). Al-Duhail = Lekhwiya = Al-Shorta
+  (1938; Lekhwiya em 2009, Al-Duhail em 2017 com o El Jaish, que fica separado), como o clube e a Wikipédia contam.
+  Trocas de nome: Al-Esteqlal = Qatar SC (1981); Al-Ittihad = Al-Gharafa (2004).
 - 02/12, Irã: **1970/71 a 2025/26** (42 títulos, como a RSSSF e a Wikipédia): Local League (1970/71, 1971/72), Takht
   Jamshid (1973/74-1977/78), Qods (1989/90), Azadegan (1991/92-2000/01), Pro League (2001/02 em diante); 1978/79
   (revolução) e 2025/26 (guerra de 2026, jogos até a parada) sem campeão; 1972/73, 1979-89 e 1990/91 sem campeonato

@@ -7,7 +7,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Edições:** 53, de 1973/74 a 2025/26; 21 sem jogos.
 - **Jogos:** 4581 (4581 com placar); **gols:** 14679; **gols com autor:** 3158 (22%); **cartões:** 0.
 - **Clubes:** 23; **artilheiros:** 5 edições com artilheiro (5 linhas, com empates).
-- **Classificação final:** 52 edições; **tabelas publicadas guardadas para conferência:** 518 linhas.
+- **Classificação final:** 52 edições; **tabelas publicadas guardadas para conferência:** 522 linhas.
 - **No banco:** ainda não; **último commit do pacote:** fedf051f.
 - **Observação da competição:** UAE Football League (1973/74-2007/08) e UAE Pro League (2008/09 em diante); 1973/74 declarado oficial em 2001
 
@@ -34,7 +34,7 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 29.
 - **Edições com alguma tabela divergente** (2; motivo no relatório, na edição): 1998/99, 2010/11.
 - **Edições sem tabela para conferir** (22): 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1990/91, 1991/92, 1992/93, 1994/95, 1995/96, 1996/97, 2003/04.
-- **Edições com menos jogos que o esperado:** 1989/90 (1 de 156), 1993/94 (91 de 90), 2004/05 (160 de 182), 2005/06 (133 de 132), 2019/20 (133 de 182).
+- **Edições com menos jogos que o esperado:** 1989/90 (1 de 182), 1993/94 (91 de 90), 2004/05 (160 de 182), 2005/06 (133 de 132), 2019/20 (133 de 182).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -57,14 +57,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1973/74: 3 clubes
 - 1974/75: 6 clubes
-- 1975/76 a 1981/82:  clubes
-- 1982/83: 1 clubes
+- 1975/76 a 1982/83:  clubes
 - 1983/84: 9 clubes
 - 1984/85:  clubes
-- 1985/86: 8 clubes
+- 1985/86: 10 clubes
 - 1986/87:  clubes
 - 1987/88 a 1988/89: 12 clubes
-- 1989/90: 13 clubes
+- 1989/90: 14 clubes
 - 1990/91:  clubes
 - 1991/92: 16 clubes
 - 1992/93: 12 clubes
@@ -81,7 +80,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1973/74 a 1974/75: 2
 - 1975/76 a 1982/83: 
 - 1983/84: 2
-- 1984/85 a 1986/87: 
+- 1984/85: 
+- 1985/86: 2
+- 1986/87: 
 - 1987/88: 3
 - 1988/89 a 1989/90: 2
 - 1990/91: 
@@ -98,13 +99,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1973/74: pontos corridos, 3 clubes
 - 1974/75: pontos corridos, 6 clubes (sem jogos: só a tabela final)
 - 1975/76 a 1981/82: só campeão e vice
-- 1982/83: pontos corridos, 1 clubes (sem jogos: só a tabela final)
+- 1982/83: pontos corridos (sem jogos; a RSSSF só dá os 2 primeiros da tabela)
 - 1983/84: pontos corridos, 9 clubes (sem jogos: só a tabela final)
 - 1984/85: só campeão e vice
-- 1985/86: pontos corridos, 8 clubes (sem jogos: só a tabela final)
+- 1985/86: pontos corridos, 10 clubes (sem jogos: só a tabela final)
 - 1986/87: só campeão e vice
 - 1987/88 a 1988/89: pontos corridos, 12 clubes (sem jogos: só a tabela final)
-- 1989/90: pontos corridos, 13 clubes (jogos incompletos); desempate do título
+- 1989/90: pontos corridos, 14 clubes (jogos incompletos); desempate do título
 - 1990/91: só campeão e vice
 - 1991/92: pontos corridos, 16 clubes (sem jogos: só a tabela final)
 - 1992/93: pontos corridos, 12 clubes (sem jogos: só a tabela final)
@@ -116,11 +117,17 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2004/05: pontos corridos, 14 clubes (jogos incompletos)
 - 2005/06: pontos corridos, 12 clubes; desempate do título
 - 2006/07 a 2011/12: pontos corridos, 12 clubes
-- 2012/13 a 2016/17: pontos corridos, 14 clubes
+- 2012/13 a 2013/14: pontos corridos, 1 clubes
+- 2014/15 a 2015/16: pontos corridos, 14 clubes
+- 2016/17: pontos corridos, 2 clubes
 - 2017/18: pontos corridos, 12 clubes
 - 2018/19: pontos corridos, 14 clubes
-- 2019/20: pontos corridos, 14 clubes (jogos incompletos)
-- 2020/21 a 2025/26: pontos corridos, 14 clubes
+- 2019/20: pontos corridos, 1 clubes (jogos incompletos)
+- 2020/21: pontos corridos, 14 clubes
+- 2021/22 a 2022/23: pontos corridos, 1 clubes
+- 2023/24: pontos corridos, 28 clubes
+- 2024/25: pontos corridos, 4 clubes
+- 2025/26: pontos corridos, 14 clubes
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -148,10 +155,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2007/08: Hatta x Al-Dhafra: placar da RSSSF (o ogol dá 2-1)
 - 2008/09: Al-Shabab de Dubai x Al-Wasl: placar da RSSSF (o ogol dá 3-2)
 - 2009/10: Emirates Club x Al-Wasl: placar da RSSSF (o ogol dá 4-0)
-- 2012/13: 1 jogo(s) que faltam no ogol entraram pela RSSSF
-- 2013/14: 1 jogo(s) que faltam no ogol entraram pela RSSSF
+- 2012/13: 1 jogo(s) que faltam no ogol entraram pela RSSSF; 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
+- 2013/14: 1 jogo(s) que faltam no ogol entraram pela RSSSF; 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
+- 2016/17: 2 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
 - 2019/20: temporada cancelada (sem campeão)
-- 2021/22: 1 jogo(s) que faltam no ogol entraram pela RSSSF
+- 2021/22: 1 jogo(s) que faltam no ogol entraram pela RSSSF; 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
+- 2022/23: 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
+- 2023/24: 28 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
+- 2024/25: 4 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
@@ -285,6 +296,15 @@ minúsculas) -> nome. Grafia sem regra é erro (de propósito).
 - 2004/05: a RSSSF tem 160 dos 182 jogos (o ogol não tem o ano); a tabela não é conferida.
 - Autores dos gols só onde a RSSSF tem (1997/98-2005/06); sem cartões, estádio e público (a ESPN não tem a liga). Fonte que resolveria: o site da UAE Pro League (uaeproleague.ae) ou o FBref.
 - Diferenças de 1 gol entre os jogos e a tabela da RSSSF em 1998/99 e 2010/11; placares do ogol que não batem com a RSSSF em 2008/09 e 2009/10 (a tabela fecha com o ogol): listados em cada edição.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/uae-1.md`):
+
+- UAE1-001 (alta) B classificação — 1985/86: RSSSF uae86.html (formato J V E D Pts, sem gols): 1 Al Nasr 18 12-3-3 27; 2 Al Wasl 18 12-1-5 25; 3 Sharjah 18 8-7-3 23; 4 Al Ahly Dubai 18 9-4-5 22; 5 Al Wahda 18 8-4-6 20; 6 Al Shabab 18 6-6-6 18; 7 Al Shaab 18 4-5-9 1
+- UAE1-002 (alta) B classificação — 1982/83: RSSSF uae83.html ('Top Final Table'): '1.Al-Wasl 25 points', '2.Sharjah'. A linha do Al-Wasl ('25 points') não casa com nenhum padrão e cai. Lado do pacote do PN4-002. | SUGESTÃO: 1 Al-Wasl (25 pontos), 2 Sharjah, como t
+- UAE1-003 (alta) B classificação — 1989/90: RSSSF uae90.html: 14 clubes; a 2ª linha, sem número de posição por empate em 1º ('   Al Shabab 26 17 6 3 48-25 40 Championship Playoff'), é ignorada pelo leitor (o padrão exige 'N.'). Campeão pelo desempate Al Shabab 2-1
+- UAE1-004 (media) C jogo decidido fora de campo — 2022/23: A comissão disciplinar da UAE Pro League deu 3-0 ao Al-Wasl (o Al-Nasr violou a regra de substituições; Emirates 24|7, 22/02/2023); a tabela da Wikipédia en conta 53-32 e 27-43. O transfermarkt registra '0:3 (uncontested
+- UAE1-005 (media) C placar (ogol) — 2010/11: Transfermarkt: Ittihad Kalba 1-2 Al-Nasr; com ele a tabela da RSSSF fecha (Al-Nasr 34-30, Kalba 39-56). | SUGESTÃO: OGOL_CORRIGE 1-2 e tirar a divergência de 2010/11; fonte: https://www.transfermarkt.com/uae-pro-league/g
+- UAE1-006 (baixa) C datas (ogol) — 2023/24: Jogos noturnos (20h no Golfo): o ogol grava o dia seguinte (armadilha já conhecida na revisão). | SUGESTÃO: data do transfermarkt nesses 28 jogos (lista em SCRATCH/ASI/tm_uae-1.txt); fonte: https://www.transfermarkt.com/
 
 ## 10. Arquivos e comandos
 

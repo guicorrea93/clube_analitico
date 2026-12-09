@@ -1,0 +1,1458 @@
+[
+{
+"data": "2017-08-10",
+"m": "Al-Fateh SC",
+"v": "Al-Taawoun FC",
+"rodada": 1,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2017-08-10",
+"m": "Al-Hilal SFC",
+"v": "Al-Fayha FC",
+"rodada": 1,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-08-11",
+"m": "Al-Qadsiah FC",
+"v": "Al-Raed SFC",
+"rodada": 1,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-08-11",
+"m": "Al-Ittihad Club",
+"v": "Al-Batin FC",
+"rodada": 1,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2017-08-11",
+"m": "Al-Ettifaq FC",
+"v": "Al-Ahli SFC",
+"rodada": 1,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-08-12",
+"m": "Al-Shabab FC",
+"v": "Ohod Club",
+"rodada": 1,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-08-12",
+"m": "Al-Faisaly FC",
+"v": "Al-Nassr FC",
+"rodada": 1,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2017-08-15",
+"m": "Al-Taawoun FC",
+"v": "Al-Hilal SFC",
+"rodada": 2,
+"gm": 3,
+"gv": 4
+},
+{
+"data": "2017-08-17",
+"m": "Al-Raed SFC",
+"v": "Al-Faisaly FC",
+"rodada": 2,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2017-08-17",
+"m": "Al-Ahli SFC",
+"v": "Al-Fateh SC",
+"rodada": 2,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2017-08-18",
+"m": "Al-Batin FC",
+"v": "Ohod Club",
+"rodada": 2,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-08-18",
+"m": "Al-Nassr FC",
+"v": "Al-Ettifaq FC",
+"rodada": 2,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-08-19",
+"m": "Al-Shabab FC",
+"v": "Al-Qadsiah FC",
+"rodada": 2,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2017-08-19",
+"m": "Al-Fayha FC",
+"v": "Al-Ittihad Club",
+"rodada": 2,
+"gm": 2,
+"gv": 5
+},
+{
+"data": "2017-09-14",
+"m": "Al-Ettifaq FC",
+"v": "Al-Qadsiah FC",
+"rodada": 3,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-09-15",
+"m": "Al-Fateh SC",
+"v": "Al-Raed SFC",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-09-15",
+"m": "Al-Shabab FC",
+"v": "Al-Batin FC",
+"rodada": 3,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-09-15",
+"m": "Al-Faisaly FC",
+"v": "Al-Ittihad Club",
+"rodada": 3,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-09-16",
+"m": "Al-Fayha FC",
+"v": "Al-Taawoun FC",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-09-16",
+"m": "Al-Hilal SFC",
+"v": "Ohod Club",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-09-17",
+"m": "Al-Ahli SFC",
+"v": "Al-Nassr FC",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-09-21",
+"m": "Al-Ittihad Club",
+"v": "Al-Hilal SFC",
+"rodada": 4,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-09-22",
+"m": "Al-Batin FC",
+"v": "Al-Ahli SFC",
+"rodada": 4,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-09-22",
+"m": "Ohod Club",
+"v": "Al-Fateh SC",
+"rodada": 4,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2017-09-22",
+"m": "Al-Nassr FC",
+"v": "Al-Fayha FC",
+"rodada": 4,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-09-23",
+"m": "Al-Ettifaq FC",
+"v": "Al-Shabab FC",
+"rodada": 4,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2017-09-23",
+"m": "Al-Qadsiah FC",
+"v": "Al-Faisaly FC",
+"rodada": 4,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-09-23",
+"m": "Al-Raed SFC",
+"v": "Al-Taawoun FC",
+"rodada": 4,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-09-28",
+"m": "Al-Batin FC",
+"v": "Al-Fateh SC",
+"rodada": 5,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-09-28",
+"m": "Al-Taawoun FC",
+"v": "Al-Ittihad Club",
+"rodada": 5,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-09-29",
+"m": "Al-Fayha FC",
+"v": "Ohod Club",
+"rodada": 5,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-09-29",
+"m": "Al-Shabab FC",
+"v": "Al-Nassr FC",
+"rodada": 5,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-09-30",
+"m": "Al-Faisaly FC",
+"v": "Al-Ettifaq FC",
+"rodada": 5,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-09-30",
+"m": "Al-Hilal SFC",
+"v": "Al-Qadsiah FC",
+"rodada": 5,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-09-30",
+"m": "Al-Ahli SFC",
+"v": "Al-Raed SFC",
+"rodada": 5,
+"gm": 5,
+"gv": 3
+},
+{
+"data": "2017-10-13",
+"m": "Al-Fateh SC",
+"v": "Al-Qadsiah FC",
+"rodada": 6,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-10-13",
+"m": "Al-Ittihad Club",
+"v": "Ohod Club",
+"rodada": 6,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-10-14",
+"m": "Al-Ettifaq FC",
+"v": "Al-Batin FC",
+"rodada": 6,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2017-10-14",
+"m": "Al-Shabab FC",
+"v": "Al-Ahli SFC",
+"rodada": 6,
+"gm": 2,
+"gv": 5
+},
+{
+"data": "2017-10-14",
+"m": "Al-Faisaly FC",
+"v": "Al-Fayha FC",
+"rodada": 6,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-10-15",
+"m": "Al-Nassr FC",
+"v": "Al-Taawoun FC",
+"rodada": 6,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-12-05",
+"m": "Al-Raed SFC",
+"v": "Al-Hilal SFC",
+"rodada": 6,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2017-10-19",
+"m": "Al-Qadsiah FC",
+"v": "Al-Fayha FC",
+"rodada": 7,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-10-19",
+"m": "Al-Raed SFC",
+"v": "Al-Shabab FC",
+"rodada": 7,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-10-19",
+"m": "Ohod Club",
+"v": "Al-Nassr FC",
+"rodada": 7,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-10-20",
+"m": "Al-Fateh SC",
+"v": "Al-Ettifaq FC",
+"rodada": 7,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-10-20",
+"m": "Al-Taawoun FC",
+"v": "Al-Faisaly FC",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-10-21",
+"m": "Al-Hilal SFC",
+"v": "Al-Batin FC",
+"rodada": 7,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-10-21",
+"m": "Al-Ahli SFC",
+"v": "Al-Ittihad Club",
+"rodada": 7,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-10-25",
+"m": "Al-Fayha FC",
+"v": "Al-Ettifaq FC",
+"rodada": 8,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-10-25",
+"m": "Al-Ittihad Club",
+"v": "Al-Qadsiah FC",
+"rodada": 8,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-10-26",
+"m": "Al-Batin FC",
+"v": "Al-Raed SFC",
+"rodada": 8,
+"gm": 1,
+"gv": 5
+},
+{
+"data": "2017-10-26",
+"m": "Al-Nassr FC",
+"v": "Al-Hilal SFC",
+"rodada": 8,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-10-26",
+"m": "Al-Faisaly FC",
+"v": "Al-Ahli SFC",
+"rodada": 8,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-10-27",
+"m": "Al-Shabab FC",
+"v": "Al-Fateh SC",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-10-27",
+"m": "Al-Taawoun FC",
+"v": "Ohod Club",
+"rodada": 8,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2017-10-31",
+"m": "Al-Ettifaq FC",
+"v": "Al-Raed SFC",
+"rodada": 9,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-10-31",
+"m": "Al-Ahli SFC",
+"v": "Al-Fayha FC",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-11-01",
+"m": "Al-Qadsiah FC",
+"v": "Al-Taawoun FC",
+"rodada": 9,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-11-01",
+"m": "Al-Fateh SC",
+"v": "Al-Ittihad Club",
+"rodada": 9,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-11-01",
+"m": "Al-Hilal SFC",
+"v": "Al-Shabab FC",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-11-04",
+"m": "Ohod Club",
+"v": "Al-Faisaly FC",
+"rodada": 9,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2017-12-04",
+"m": "Al-Batin FC",
+"v": "Al-Nassr FC",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-11-16",
+"m": "Al-Qadsiah FC",
+"v": "Al-Batin FC",
+"rodada": 10,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-11-16",
+"m": "Ohod Club",
+"v": "Al-Ettifaq FC",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-11-17",
+"m": "Al-Ittihad Club",
+"v": "Al-Shabab FC",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-11-17",
+"m": "Al-Raed SFC",
+"v": "Al-Nassr FC",
+"rodada": 10,
+"gm": 0,
+"gv": 5
+},
+{
+"data": "2017-11-18",
+"m": "Al-Fayha FC",
+"v": "Al-Fateh SC",
+"rodada": 10,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2017-11-19",
+"m": "Al-Taawoun FC",
+"v": "Al-Ahli SFC",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-01-01",
+"m": "Al-Faisaly FC",
+"v": "Al-Hilal SFC",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-11-23",
+"m": "Al-Fayha FC",
+"v": "Al-Shabab FC",
+"rodada": 11,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2017-11-23",
+"m": "Al-Raed SFC",
+"v": "Ohod Club",
+"rodada": 11,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-11-23",
+"m": "Al-Nassr FC",
+"v": "Al-Ittihad Club",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-11-24",
+"m": "Al-Ahli SFC",
+"v": "Al-Qadsiah FC",
+"rodada": 11,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-11-25",
+"m": "Al-Batin FC",
+"v": "Al-Taawoun FC",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-11-25",
+"m": "Al-Fateh SC",
+"v": "Al-Faisaly FC",
+"rodada": 11,
+"gm": 0,
+"gv": 5
+},
+{
+"data": "2018-01-08",
+"m": "Al-Hilal SFC",
+"v": "Al-Ettifaq FC",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-11-29",
+"m": "Al-Raed SFC",
+"v": "Al-Fayha FC",
+"rodada": 12,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-11-29",
+"m": "Al-Nassr FC",
+"v": "Al-Fateh SC",
+"rodada": 12,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2017-11-30",
+"m": "Al-Shabab FC",
+"v": "Al-Taawoun FC",
+"rodada": 12,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-11-30",
+"m": "Al-Faisaly FC",
+"v": "Al-Batin FC",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-11-30",
+"m": "Al-Ettifaq FC",
+"v": "Al-Ittihad Club",
+"rodada": 12,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-12-01",
+"m": "Ohod Club",
+"v": "Al-Qadsiah FC",
+"rodada": 12,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-12-01",
+"m": "Al-Hilal SFC",
+"v": "Al-Ahli SFC",
+"rodada": 12,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-12-08",
+"m": "Al-Shabab FC",
+"v": "Al-Faisaly FC",
+"rodada": 13,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-12-09",
+"m": "Al-Fayha FC",
+"v": "Al-Batin FC",
+"rodada": 13,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-12-09",
+"m": "Al-Ittihad Club",
+"v": "Al-Raed SFC",
+"rodada": 13,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-12-09",
+"m": "Al-Qadsiah FC",
+"v": "Al-Nassr FC",
+"rodada": 13,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2017-12-10",
+"m": "Al-Taawoun FC",
+"v": "Al-Ettifaq FC",
+"rodada": 13,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2017-12-10",
+"m": "Al-Fateh SC",
+"v": "Al-Hilal SFC",
+"rodada": 13,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-12-10",
+"m": "Ohod Club",
+"v": "Al-Ahli SFC",
+"rodada": 13,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-12-14",
+"m": "Al-Raed SFC",
+"v": "Al-Qadsiah FC",
+"rodada": 14,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-12-14",
+"m": "Al-Nassr FC",
+"v": "Al-Faisaly FC",
+"rodada": 14,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-12-15",
+"m": "Ohod Club",
+"v": "Al-Shabab FC",
+"rodada": 14,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2017-12-15",
+"m": "Al-Ahli SFC",
+"v": "Al-Ettifaq FC",
+"rodada": 14,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2017-12-16",
+"m": "Al-Taawoun FC",
+"v": "Al-Fateh SC",
+"rodada": 14,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-12-16",
+"m": "Al-Batin FC",
+"v": "Al-Ittihad Club",
+"rodada": 14,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-12-17",
+"m": "Al-Fayha FC",
+"v": "Al-Hilal SFC",
+"rodada": 14,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-12-21",
+"m": "Al-Faisaly FC",
+"v": "Al-Raed SFC",
+"rodada": 15,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-12-21",
+"m": "Al-Qadsiah FC",
+"v": "Al-Shabab FC",
+"rodada": 15,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-12-22",
+"m": "Ohod Club",
+"v": "Al-Batin FC",
+"rodada": 15,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-12-22",
+"m": "Al-Ettifaq FC",
+"v": "Al-Nassr FC",
+"rodada": 15,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2017-12-23",
+"m": "Al-Fateh SC",
+"v": "Al-Ahli SFC",
+"rodada": 15,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2017-12-24",
+"m": "Al-Hilal SFC",
+"v": "Al-Taawoun FC",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-12-24",
+"m": "Al-Ittihad Club",
+"v": "Al-Fayha FC",
+"rodada": 15,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-12-27",
+"m": "Al-Batin FC",
+"v": "Al-Shabab FC",
+"rodada": 16,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-12-28",
+"m": "Al-Raed SFC",
+"v": "Al-Fateh SC",
+"rodada": 16,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-12-28",
+"m": "Ohod Club",
+"v": "Al-Hilal SFC",
+"rodada": 16,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2017-12-28",
+"m": "Al-Ittihad Club",
+"v": "Al-Faisaly FC",
+"rodada": 16,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2017-12-29",
+"m": "Al-Taawoun FC",
+"v": "Al-Fayha FC",
+"rodada": 16,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2017-12-29",
+"m": "Al-Nassr FC",
+"v": "Al-Ahli SFC",
+"rodada": 16,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2018-02-21",
+"m": "Al-Qadsiah FC",
+"v": "Al-Ettifaq FC",
+"rodada": 16,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2018-01-11",
+"m": "Al-Fateh SC",
+"v": "Ohod Club",
+"rodada": 17,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-01-11",
+"m": "Al-Fayha FC",
+"v": "Al-Nassr FC",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2018-01-12",
+"m": "Al-Taawoun FC",
+"v": "Al-Raed SFC",
+"rodada": 17,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2018-01-12",
+"m": "Al-Ahli SFC",
+"v": "Al-Batin FC",
+"rodada": 17,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2018-01-13",
+"m": "Al-Faisaly FC",
+"v": "Al-Qadsiah FC",
+"rodada": 17,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2018-01-13",
+"m": "Al-Hilal SFC",
+"v": "Al-Ittihad Club",
+"rodada": 17,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-01-14",
+"m": "Al-Shabab FC",
+"v": "Al-Ettifaq FC",
+"rodada": 17,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2018-03-05",
+"m": "Al-Ittihad Club",
+"v": "Al-Taawoun FC",
+"rodada": 18,
+"gm": 2,
+"gv": 5
+},
+{
+"data": "2018-03-06",
+"m": "Al-Ettifaq FC",
+"v": "Al-Faisaly FC",
+"rodada": 18,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-03-06",
+"m": "Al-Fateh SC",
+"v": "Al-Batin FC",
+"rodada": 18,
+"gm": 5,
+"gv": 2
+},
+{
+"data": "2018-03-06",
+"m": "Ohod Club",
+"v": "Al-Fayha FC",
+"rodada": 18,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2018-03-07",
+"m": "Al-Nassr FC",
+"v": "Al-Shabab FC",
+"rodada": 18,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2018-03-16",
+"m": "Al-Raed SFC",
+"v": "Al-Ahli SFC",
+"rodada": 18,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2018-03-16",
+"m": "Al-Qadsiah FC",
+"v": "Al-Hilal SFC",
+"rodada": 18,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2018-01-29",
+"m": "Al-Qadsiah FC",
+"v": "Al-Fateh SC",
+"rodada": 19,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2018-01-29",
+"m": "Al-Batin FC",
+"v": "Al-Ettifaq FC",
+"rodada": 19,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-01-29",
+"m": "Al-Fayha FC",
+"v": "Al-Faisaly FC",
+"rodada": 19,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2018-01-30",
+"m": "Ohod Club",
+"v": "Al-Ittihad Club",
+"rodada": 19,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2018-01-30",
+"m": "Al-Taawoun FC",
+"v": "Al-Nassr FC",
+"rodada": 19,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2018-01-30",
+"m": "Al-Hilal SFC",
+"v": "Al-Raed SFC",
+"rodada": 19,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2018-01-30",
+"m": "Al-Ahli SFC",
+"v": "Al-Shabab FC",
+"rodada": 19,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2018-02-03",
+"m": "Al-Faisaly FC",
+"v": "Al-Taawoun FC",
+"rodada": 20,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2018-02-03",
+"m": "Al-Ettifaq FC",
+"v": "Al-Fateh SC",
+"rodada": 20,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2018-02-03",
+"m": "Al-Nassr FC",
+"v": "Ohod Club",
+"rodada": 20,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2018-02-04",
+"m": "Al-Fayha FC",
+"v": "Al-Qadsiah FC",
+"rodada": 20,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2018-02-04",
+"m": "Al-Batin FC",
+"v": "Al-Hilal SFC",
+"rodada": 20,
+"gm": 1,
+"gv": 5
+},
+{
+"data": "2018-02-04",
+"m": "Al-Shabab FC",
+"v": "Al-Raed SFC",
+"rodada": 20,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-02-04",
+"m": "Al-Ittihad Club",
+"v": "Al-Ahli SFC",
+"rodada": 20,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-02-08",
+"m": "Al-Ahli SFC",
+"v": "Al-Faisaly FC",
+"rodada": 21,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2018-02-08",
+"m": "Al-Hilal SFC",
+"v": "Al-Nassr FC",
+"rodada": 21,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2018-02-09",
+"m": "Al-Raed SFC",
+"v": "Al-Batin FC",
+"rodada": 21,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2018-02-09",
+"m": "Ohod Club",
+"v": "Al-Taawoun FC",
+"rodada": 21,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2018-02-09",
+"m": "Al-Qadsiah FC",
+"v": "Al-Ittihad Club",
+"rodada": 21,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-02-10",
+"m": "Al-Fateh SC",
+"v": "Al-Shabab FC",
+"rodada": 21,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2018-02-10",
+"m": "Al-Ettifaq FC",
+"v": "Al-Fayha FC",
+"rodada": 21,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-02-15",
+"m": "Al-Taawoun FC",
+"v": "Al-Qadsiah FC",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-02-15",
+"m": "Al-Nassr FC",
+"v": "Al-Batin FC",
+"rodada": 22,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2018-02-16",
+"m": "Al-Raed SFC",
+"v": "Al-Ettifaq FC",
+"rodada": 22,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2018-02-16",
+"m": "Al-Fayha FC",
+"v": "Al-Ahli SFC",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-02-16",
+"m": "Al-Shabab FC",
+"v": "Al-Hilal SFC",
+"rodada": 22,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2018-02-17",
+"m": "Al-Faisaly FC",
+"v": "Ohod Club",
+"rodada": 22,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2018-02-17",
+"m": "Al-Ittihad Club",
+"v": "Al-Fateh SC",
+"rodada": 22,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-03-01",
+"m": "Al-Fateh SC",
+"v": "Al-Fayha FC",
+"rodada": 23,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2018-03-01",
+"m": "Al-Ahli SFC",
+"v": "Al-Taawoun FC",
+"rodada": 23,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2018-03-01",
+"m": "Al-Shabab FC",
+"v": "Al-Ittihad Club",
+"rodada": 23,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2018-03-02",
+"m": "Al-Ettifaq FC",
+"v": "Ohod Club",
+"rodada": 23,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2018-03-02",
+"m": "Al-Batin FC",
+"v": "Al-Qadsiah FC",
+"rodada": 23,
+"gm": 3,
+"gv": 4
+},
+{
+"data": "2018-03-02",
+"m": "Al-Hilal SFC",
+"v": "Al-Faisaly FC",
+"rodada": 23,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2018-03-03",
+"m": "Al-Nassr FC",
+"v": "Al-Raed SFC",
+"rodada": 23,
+"gm": 4,
+"gv": 3
+},
+{
+"data": "2018-03-09",
+"m": "Ohod Club",
+"v": "Al-Raed SFC",
+"rodada": 24,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2018-03-09",
+"m": "Al-Qadsiah FC",
+"v": "Al-Ahli SFC",
+"rodada": 24,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2018-03-09",
+"m": "Al-Ettifaq FC",
+"v": "Al-Hilal SFC",
+"rodada": 24,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2018-03-10",
+"m": "Al-Faisaly FC",
+"v": "Al-Fateh SC",
+"rodada": 24,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2018-03-10",
+"m": "Al-Taawoun FC",
+"v": "Al-Batin FC",
+"rodada": 24,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2018-03-10",
+"m": "Al-Shabab FC",
+"v": "Al-Fayha FC",
+"rodada": 24,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-03-10",
+"m": "Al-Ittihad Club",
+"v": "Al-Nassr FC",
+"rodada": 24,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2018-04-06",
+"m": "Al-Fayha FC",
+"v": "Al-Raed SFC",
+"rodada": 25,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2018-04-06",
+"m": "Al-Qadsiah FC",
+"v": "Ohod Club",
+"rodada": 25,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2018-04-06",
+"m": "Al-Taawoun FC",
+"v": "Al-Shabab FC",
+"rodada": 25,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2018-04-06",
+"m": "Al-Ittihad Club",
+"v": "Al-Ettifaq FC",
+"rodada": 25,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2018-04-07",
+"m": "Al-Fateh SC",
+"v": "Al-Nassr FC",
+"rodada": 25,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-04-07",
+"m": "Al-Batin FC",
+"v": "Al-Faisaly FC",
+"rodada": 25,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2018-04-07",
+"m": "Al-Ahli SFC",
+"v": "Al-Hilal SFC",
+"rodada": 25,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2018-04-12",
+"m": "Al-Ettifaq FC",
+"v": "Al-Taawoun FC",
+"rodada": 26,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2018-04-12",
+"m": "Al-Nassr FC",
+"v": "Al-Qadsiah FC",
+"rodada": 26,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2018-04-12",
+"m": "Al-Faisaly FC",
+"v": "Al-Shabab FC",
+"rodada": 26,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2018-04-12",
+"m": "Al-Batin FC",
+"v": "Al-Fayha FC",
+"rodada": 26,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2018-04-12",
+"m": "Al-Raed SFC",
+"v": "Al-Ittihad Club",
+"rodada": 26,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2018-04-12",
+"m": "Al-Hilal SFC",
+"v": "Al-Fateh SC",
+"rodada": 26,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2018-04-12",
+"m": "Al-Ahli SFC",
+"v": "Ohod Club",
+"rodada": 26,
+"gm": 1,
+"gv": 0
+}
+]

@@ -48,14 +48,14 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 | 1979/80 |  | 0 | 0 | 0 | nenhuma | Shabab Al-Ahli | Al-Shaab |
 | 1980/81 |  | 0 | 0 | 0 | nenhuma | Al-Ain | Al-Nasr de Dubai |
 | 1981/82 |  | 0 | 0 | 0 | nenhuma | Al-Wasl | Al-Ain |
-| 1982/83 | 1 | 0 | 0 | 0 | nenhuma | Al-Wasl | Sharjah |
+| 1982/83 |  | 0 | 0 | 0 | nenhuma | Al-Wasl | Sharjah |
 | 1983/84 | 9 | 0 | 0 | 0 | nenhuma | Al-Ain | Al-Wasl |
 | 1984/85 |  | 0 | 0 | 0 | nenhuma | Al-Wasl | Al-Shaab |
-| 1985/86 | 8 | 0 | 0 | 0 | nenhuma | Al-Nasr de Dubai | Al-Wasl |
+| 1985/86 | 10 | 0 | 0 | 0 | nenhuma | Al-Nasr de Dubai | Al-Wasl |
 | 1986/87 |  | 0 | 0 | 0 | nenhuma | Sharjah | Al-Wasl |
 | 1987/88 | 12 | 0 | 0 | 0 | nenhuma | Al-Wasl | Sharjah |
 | 1988/89 | 12 | 0 | 0 | 0 | nenhuma | Sharjah | Al-Wasl |
-| 1989/90 | 13 | 1 | 3 | 0 | nenhuma | Al-Shabab de Dubai | Al-Wasl |
+| 1989/90 | 14 | 1 | 3 | 0 | nenhuma | Al-Shabab de Dubai | Al-Wasl |
 | 1990/91 |  | 0 | 0 | 0 | nenhuma | — | — |
 | 1991/92 | 16 | 0 | 0 | 0 | nenhuma | Al-Wasl | Sharjah |
 | 1992/93 | 12 | 0 | 0 | 0 | nenhuma | Al-Ain | Al-Wasl |
@@ -142,7 +142,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 
 ### 1982/83
 
-- Formato: pontos corridos, 1 clubes (sem jogos: só a tabela final).
+- Formato: pontos corridos (sem jogos; a RSSSF só dá os 2 primeiros da tabela).
 - Jogos: nenhuma.
 
 ### 1983/84
@@ -157,7 +157,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 
 ### 1985/86
 
-- Formato: pontos corridos, 8 clubes (sem jogos: só a tabela final).
+- Formato: pontos corridos, 10 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
 
 ### 1986/87
@@ -178,7 +178,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 
 ### 1989/90
 
-- Formato: pontos corridos, 13 clubes (jogos incompletos); desempate do título.
+- Formato: pontos corridos, 14 clubes (jogos incompletos); desempate do título.
 - Jogos: nenhuma.
 
 ### 1990/91
@@ -321,16 +321,18 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 
 ### 2012/13
 
-- Formato: pontos corridos, 14 clubes.
+- Formato: pontos corridos, 1 clubes.
 - Jogos: ogol.
 - 1 jogo(s) que faltam no ogol entraram pela RSSSF.
+- 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
 - RSSSF: 181 placares iguais, 0 diferentes.
 
 ### 2013/14
 
-- Formato: pontos corridos, 14 clubes.
+- Formato: pontos corridos, 1 clubes.
 - Jogos: ogol.
 - 1 jogo(s) que faltam no ogol entraram pela RSSSF.
+- 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
 - RSSSF: 181 placares iguais, 0 diferentes.
 
 ### 2014/15
@@ -347,8 +349,9 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 
 ### 2016/17
 
-- Formato: pontos corridos, 14 clubes.
+- Formato: pontos corridos, 2 clubes.
 - Jogos: ogol.
+- 2 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
 - RSSSF: 182 placares iguais, 0 diferentes.
 
 ### 2017/18
@@ -365,10 +368,11 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 
 ### 2019/20
 
-- Formato: pontos corridos, 14 clubes (jogos incompletos).
+- Formato: pontos corridos, 1 clubes (jogos incompletos).
 - Jogos: ogol.
 - temporada abandonada pela covid (lista oficial: cancelada); jogos e tabela até a parada, sem campeão.
 - 0 jogo(s) que faltam no ogol entraram pela RSSSF.
+- 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
 - RSSSF: 133 placares iguais, 0 diferentes.
 
 ### 2020/21
@@ -379,27 +383,31 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 
 ### 2021/22
 
-- Formato: pontos corridos, 14 clubes.
+- Formato: pontos corridos, 1 clubes.
 - Jogos: ogol.
 - 1 jogo(s) que faltam no ogol entraram pela RSSSF.
+- 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
 - RSSSF: 181 placares iguais, 0 diferentes.
 
 ### 2022/23
 
-- Formato: pontos corridos, 14 clubes.
+- Formato: pontos corridos, 1 clubes.
 - Jogos: ogol.
+- 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
 - RSSSF: 182 placares iguais, 0 diferentes.
 
 ### 2023/24
 
-- Formato: pontos corridos, 14 clubes.
+- Formato: pontos corridos, 28 clubes.
 - Jogos: ogol.
+- 28 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
 - RSSSF: 182 placares iguais, 0 diferentes.
 
 ### 2024/25
 
-- Formato: pontos corridos, 14 clubes.
+- Formato: pontos corridos, 4 clubes.
 - Jogos: ogol.
+- 4 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
 - RSSSF: 182 placares iguais, 0 diferentes.
 
 ### 2025/26
