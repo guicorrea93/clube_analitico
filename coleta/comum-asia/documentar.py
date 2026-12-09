@@ -72,7 +72,6 @@ PENDENCIAS: dict[str, list[str]] = {
         "tabela; o ogol só tem jogos de 1999/00 em diante); 1977/78-1981/82 com tabela só de jogos e pontos, 1985/86 só a "
         "ordem. Fonte que resolveria: os jornais da época (Arab News, citado pela RSSSF) ou o arquivo antigo do Kooora (o site "
         "mudou e não mostra mais os anos antigos).",
-        "Finais do playoff que a RSSSF não tem: 1994/95 e 1995/96 (campeão e vice da lista oficial).",
         "Autores dos gols só onde a RSSSF tem (1974/75-2005/06, com falhas: 1997/98 sem nenhum, 2003/04 66%) e a ESPN "
         "(2022/23-2025/26, 98-100%); 2006/07-2021/22 sem autores nem cartões. Fonte que resolveria: as súmulas do site da "
         "Saudi Pro League ou o FBref/Transfermarkt.",
@@ -124,6 +123,7 @@ DICIONARIOS = {
     "AWD": "Jogos decididos fora de campo (placar oficial; o de campo no gols_texto)",
     "OGOL_CORRIGE": "Jogos do ogol corrigidos (com a prova)",
     "DATA_RSSSF": "Datas que a página da RSSSF não tem (com a fonte)",
+    "RSSSF_CORRIGE": "Jogos da RSSSF corrigidos ou com divergência sem terceira fonte (com a prova)",
 }
 
 CAMPOS_COBERTURA = [("data", "data"), ("hora", "hora"), ("rodada", "rodada"), ("estadio", "estádio"), ("cidade", "cidade"),

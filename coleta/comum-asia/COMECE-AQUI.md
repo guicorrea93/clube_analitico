@@ -155,7 +155,7 @@ posição publicada). Os slugs dos países novos são propostas (códigos FIFA);
 | `baixar_rsssf.py`, `baixar_ogol.py`, `baixar_espn.py`, `baixar_wikipedia.py` | fontes (RSSSF `sauNN.html` e `saucuphist.html`; ogol `liga-saudita` 1999/00+; ESPN `ksa.1` 2022/23+; Wikipédia `Saudi_Pro_League`) |
 | `ler_rsssf.py` | página da RSSSF: tabelas (completa, só jogos e pontos, só ordem), jogos (com ida e volta numa linha e `awd`), autores, seções (separa as copas) |
 | `fontes.py` | jogos e tabelas de cada fonte já com o nome do clube; tira a tabela do meio do campeonato e as repetidas; aplica `OGOL_CORRIGE` |
-| `clubes_ksa.py`, `campeoes_wiki.py`, `edicoes.py`, `explicacoes.py` | clubes; lista oficial de campeões (69 temporadas); eras e fases do playoff; correções com prova |
+| `clubes_ksa.py`, `campeoes_wiki.py`, `edicoes.py`, `explicacoes.py` | clubes; lista oficial de campeões (69 temporadas); eras e fases do playoff; correções com prova (`OGOL_CORRIGE`, `DATA_RSSSF`, `RSSSF_CORRIGE` com placar, prorrogação ou só a divergência, `EXTRAS` com as finais de 1994/95 e 1995/96 da Wikipédia ar, `TABELA_RSSSF`) |
 | `importar.py`, `relatorio.py` | pacote, conferência (tabela da RSSSF, RSSSF x ogol, ESPN) e relatório |
 
 **Como os Emirados foram feitos (`coleta/uae-1/`):** mesma receita da Arábia Saudita (`baixar_rsssf.py`, `baixar_ogol.py`,

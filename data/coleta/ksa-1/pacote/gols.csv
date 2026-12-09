@@ -1088,6 +1088,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0002,Al-Riyadh,Kadi,100,,normal,RSSSF
 1994-0002,Al-Shabab,Al-Houti,66,,normal,RSSSF
 1994-0003,Al-Nassr,Al-Zehir,59,,contra,RSSSF
+1996-0006,Al-Ahli de Jeddah,Khaled Qahwaji,35,,normal,Wikipédia
+1996-0006,Al-Hilal,Sami Al-Jaber,37,,normal,Wikipédia
+1996-0006,Al-Hilal,Sami Al-Jaber,85,,normal,Wikipédia
 1997-0001,Al-Shabab,S.Sroor,40,,normal,RSSSF
 1997-0001,Al-Shabab,F Anwar,42,,normal,RSSSF
 1997-0001,Al-Ittihad,A.Bahja,1,,normal,RSSSF
@@ -2764,6 +2767,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0062,Al-Ahli de Jeddah,Walid Al-Jizani,87,,normal,RSSSF
 2003-0063,Al-Riyadh,Omar Traoré,62,,normal,RSSSF
 2003-0063,Al-Tai,Celsio Costa,48,,penalti,RSSSF
+2003-0064,Al-Nassr,Julio César Balivieso,12,,normal,RSSSF
+2003-0064,Al-Nassr,Julio César Balivieso,33,,normal,RSSSF
+2003-0064,Al-Nassr,Carlos Tenorio,21,,normal,RSSSF
+2003-0064,Al-Nassr,Rock Buskapa,43,,normal,RSSSF
+2003-0064,Al-Nassr,Rock Buskapa,77,,normal,RSSSF
+2003-0064,Al-Nassr,Badr Al-Haqbani,61,,normal,RSSSF
+2003-0064,Al-Raed,Saoud Al-Saeedan,62,,penalti,RSSSF
+2003-0064,Al-Raed,Modi N'Gay,83,,normal,RSSSF
 2003-0065,Al-Ettifaq,Ali Al-Matroud,14,,normal,RSSSF
 2003-0065,Al-Ettifaq,Saad Al-Abboud,39,,normal,RSSSF
 2003-0065,Al-Ettifaq,Saleh Bashir,61,,normal,RSSSF

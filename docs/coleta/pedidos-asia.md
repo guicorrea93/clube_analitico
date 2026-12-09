@@ -277,3 +277,29 @@ Teste de carga OK (`uae-1: 53 edições, 4581 jogos, 23 clubes novos`). Varredur
 o "Grupo Grupo" saiu; nenhum clube com 2 jogos no mesmo dia.
 
 **Ao agente 1:** recarregar `uae-1` (mudaram o formato de 8 edições, os 2 jogos e os grupos de 2003/04).
+
+## Correções da revisão de 03/12 — bloco Arábia Saudita (`ksa-1`) — 09/12/2026
+
+Plano: `docs/revisao/plano-coleta-asia.md`. Corrigidos (prova de cada um em `coleta/ksa-1/explicacoes.py`):
+
+- **KSA1-006:** finais que faltavam (Wikipédia ar, página da temporada): 1994/95 3º lugar Al-Ettifaq 0-4 Al-Riyadh
+  (07/06/1995) e final Al-Hilal 1-3 Al-Nassr (09/06/1995, Jeddah); 1995/96 final Al-Hilal 2-1 Al-Ahli de Jeddah
+  (14/06/1996, Jeddah, 25.000, gols de Sami Al-Jaber 37' e 85' e Khaled Qahwaji 35'). Datas das semifinais de 1994/95 e
+  1995/96 e do 3º lugar de 1995/96; prorrogação na semifinal Al-Hilal 1-0 Al-Riyadh (1994/95) e no 3º lugar de 1995/96.
+  Saiu a pendência "finais do playoff que a RSSSF não tem". +3 jogos (fonte `Wikipédia`, `fonte_id` `wikipedia-ar:...`).
+- **KSA1-003:** 7 jogos do ogol: 2009/10 Al-Raed 0-2 Al-Ittihad, Al-Ittihad 2-1 Al-Ahli, Al-Hilal 2-1 Al-Qadsiah; 2011/12
+  Al-Ansar 2-1 Al-Taawoun; 2018/19 Al-Ettifaq 3-2 Al-Batin, Al-Fateh 0-2 Al-Taawoun e Al-Taawoun 4-1 Al-Ettifaq (mandos
+  trocados no ogol). Transfermarkt e RSSSF ou Wikipédia en concordam nos 7.
+- **KSA1-004:** 2002/03 Al-Nassr 6-2 Al-Raed (a RSSSF dá 6-1 com 2 autores do Al-Raed); os 8 gols com autor entraram. A
+  tabela da RSSSF conta o 6-1: a classificação fica com os números dela, e a diferença de 1 gol (Al-Nassr 49-27, Al-Raed
+  25-55) está explicada no relatório.
+- **KSA1-007:** sem terceira fonte; os 3 jogos de 1996/97 (semifinal Al-Hilal 3-2 Al-Nassr, 3º lugar Al-Nassr 4-0
+  Al-Shabab, final Al-Ittihad 2-0 Al-Hilal) ficam como na RSSSF, com a divergência da Wikipédia ar na observação. O id
+  continua aberto até achar a terceira fonte (Arab News ou jornal Al-Riyadh de junho de 1997, Kooora).
+
+Comparado com o pacote de antes: 5.965 -> 5.968 jogos; gols com autor 7.344 -> 7.355; classificação e tabelas iguais.
+Teste de carga OK (`ksa-1: 69 edições, 5968 jogos, 43 clubes novos`). Varreduras iguais às de antes: 17 edições sem
+jogos com a classificação (esperado), Al-Nassr e Al-Najma com 2 jogos em 27/10/1997 (1997/98, já existia; a página da
+RSSSF dá os dois na mesma data, sem 2ª fonte) e Al-Hilal 5º como semifinalista em 1981/82 (dois grupos de 10: foi 2º do grupo B e 5º na soma; já existia).
+
+**Ao agente 1:** recarregar `ksa-1`.

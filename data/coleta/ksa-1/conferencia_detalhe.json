@@ -347,9 +347,7 @@
 {
 "temporada": "1994/95",
 "difs": [],
-"obs": [
-"a RSSSF não tem o jogo da final; campeão e vice da lista oficial"
-],
+"obs": [],
 "conf": {},
 "gols_dif": [],
 "fonte_jogos": "nenhuma (só a tabela)",
@@ -358,9 +356,7 @@
 {
 "temporada": "1995/96",
 "difs": [],
-"obs": [
-"a RSSSF não tem o jogo da final; campeão e vice da lista oficial"
-],
+"obs": [],
 "conf": {},
 "gols_dif": [],
 "fonte_jogos": "nenhuma (só a tabela)",
@@ -462,14 +458,15 @@
 {
 "temporada": "2002/03",
 "difs": [
-"2003-01-10 Al-Nassr 6-1 Al-Raed (ogol 6-2)",
-"2003-01-23 Al-Tai 0-0 Al-Raed (ogol 1-1)"
+"2003-01-23 Al-Tai 0-0 Al-Raed (ogol 1-1)",
+"tabela, Al-Nassr: RSSSF {'jogos': 22, 'vitorias': 12, 'empates': 6, 'derrotas': 4, 'gols_pro': 49, 'gols_contra': 26, 'pontos': 42}, jogos {'jogos': 22, 'vitorias': 12, 'empates': 6, 'derrotas': 4, 'gols_pro': 49, 'gols_contra': 27, 'pontos': 42}",
+"tabela, Al-Raed: RSSSF {'jogos': 22, 'vitorias': 3, 'empates': 4, 'derrotas': 15, 'gols_pro': 24, 'gols_contra': 55, 'pontos': 13}, jogos {'jogos': 22, 'vitorias': 3, 'empates': 4, 'derrotas': 15, 'gols_pro': 25, 'gols_contra': 55, 'pontos': 13}"
 ],
 "obs": [],
 "conf": {
 "ogol": [
-130,
-2
+131,
+1
 ]
 },
 "gols_dif": [],
@@ -566,21 +563,12 @@
 },
 {
 "temporada": "2009/10",
-"difs": [
-"2009-08-22 Al-Raed 0-1 Al-Ittihad (RSSSF 0-2)",
-"2009-12-05 Al-Ittihad 2-0 Al-Ahli de Jeddah (RSSSF 2-1)",
-"2009-12-15 Al-Hilal 1-1 Al-Qadsiah de Khobar (RSSSF 2-1)",
-"tabela, Al-Hilal: RSSSF {'jogos': 22, 'vitorias': 18, 'empates': 2, 'derrotas': 2, 'gols_pro': 56, 'gols_contra': 18, 'pontos': 56}, jogos {'jogos': 22, 'vitorias': 17, 'empates': 3, 'derrotas': 2, 'gols_pro': 55, 'gols_contra': 18, 'pontos': 54}",
-"tabela, Al-Ittihad: RSSSF {'jogos': 22, 'vitorias': 14, 'empates': 3, 'derrotas': 5, 'gols_pro': 46, 'gols_contra': 30, 'pontos': 45}, jogos {'jogos': 22, 'vitorias': 14, 'empates': 3, 'derrotas': 5, 'gols_pro': 45, 'gols_contra': 29, 'pontos': 45}",
-"tabela, Al-Ahli de Jeddah: RSSSF {'jogos': 22, 'vitorias': 7, 'empates': 7, 'derrotas': 8, 'gols_pro': 28, 'gols_contra': 29, 'pontos': 28}, jogos {'jogos': 22, 'vitorias': 7, 'empates': 7, 'derrotas': 8, 'gols_pro': 27, 'gols_contra': 29, 'pontos': 28}",
-"tabela, Al-Qadsiah de Khobar: RSSSF {'jogos': 22, 'vitorias': 5, 'empates': 5, 'derrotas': 12, 'gols_pro': 20, 'gols_contra': 40, 'pontos': 20}, jogos {'jogos': 22, 'vitorias': 5, 'empates': 6, 'derrotas': 11, 'gols_pro': 20, 'gols_contra': 39, 'pontos': 21}",
-"tabela, Al-Raed: RSSSF {'jogos': 22, 'vitorias': 3, 'empates': 7, 'derrotas': 12, 'gols_pro': 18, 'gols_contra': 35, 'pontos': 16}, jogos {'jogos': 22, 'vitorias': 3, 'empates': 7, 'derrotas': 12, 'gols_pro': 18, 'gols_contra': 34, 'pontos': 16}"
-],
+"difs": [],
 "obs": [],
 "conf": {
 "RSSSF": [
-129,
-3
+132,
+0
 ]
 },
 "gols_dif": [],
@@ -601,10 +589,7 @@
 },
 {
 "temporada": "2011/12",
-"difs": [
-"tabela, Al-Taawoun: RSSSF {'jogos': 26, 'vitorias': 4, 'empates': 7, 'derrotas': 15, 'gols_pro': 28, 'gols_contra': 52, 'pontos': 19}, jogos {'jogos': 26, 'vitorias': 4, 'empates': 7, 'derrotas': 15, 'gols_pro': 27, 'gols_contra': 52, 'pontos': 19}",
-"tabela, Al-Ansar de Medina: RSSSF {'jogos': 26, 'vitorias': 3, 'empates': 1, 'derrotas': 22, 'gols_pro': 19, 'gols_contra': 60, 'pontos': 10}, jogos {'jogos': 26, 'vitorias': 3, 'empates': 1, 'derrotas': 22, 'gols_pro': 19, 'gols_contra': 59, 'pontos': 10}"
-],
+"difs": [],
 "obs": [],
 "conf": {},
 "gols_dif": [],
@@ -701,18 +686,13 @@
 "temporada": "2018/19",
 "difs": [
 "2018-08-30 Al-Hazem 0-0 Al-Wehda de Meca (RSSSF 1-1)",
-"2018-09-13 Al-Ettifaq 2-3 Al-Batin (RSSSF 3-2)",
-"2018-12-01 Al-Taawoun 2-0 Al-Fateh (RSSSF 1-1)",
-"2019-01-28 Al-Wehda de Meca 1-1 Al-Hazem (RSSSF 0-0)",
-"2019-02-28 Al-Ettifaq 1-4 Al-Taawoun (RSSSF 2-4)",
-"tabela, Al-Ettifaq: RSSSF {'jogos': 30, 'vitorias': 8, 'empates': 9, 'derrotas': 13, 'gols_pro': 40, 'gols_contra': 55, 'pontos': 33}, jogos {'jogos': 30, 'vitorias': 7, 'empates': 9, 'derrotas': 14, 'gols_pro': 39, 'gols_contra': 56, 'pontos': 30}",
-"tabela, Al-Batin: RSSSF {'jogos': 30, 'vitorias': 7, 'empates': 4, 'derrotas': 19, 'gols_pro': 29, 'gols_contra': 53, 'pontos': 25}, jogos {'jogos': 30, 'vitorias': 8, 'empates': 4, 'derrotas': 18, 'gols_pro': 30, 'gols_contra': 52, 'pontos': 28}"
+"2019-01-28 Al-Wehda de Meca 1-1 Al-Hazem (RSSSF 0-0)"
 ],
 "obs": [],
 "conf": {
 "RSSSF": [
-234,
-6
+237,
+3
 ]
 },
 "gols_dif": [],

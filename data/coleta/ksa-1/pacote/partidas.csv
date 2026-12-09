@@ -622,19 +622,22 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1994-0001,1993/94,Semifinal,,,,,Al-Hilal,Al-Nassr,0,1,,,,,,,RSSSF,sau1994,,
 1994-0002,1993/94,Semifinal,,,,,Al-Riyadh,Al-Shabab,3,1,,,,,,,RSSSF,sau1994,,prorrogação
 1994-0003,1993/94,Final,,,,,Al-Nassr,Al-Riyadh,1,0,,,,,,,RSSSF,sau1994,,
-1995-0001,1994/95,Semifinal,,,,,Al-Hilal,Al-Riyadh,1,0,,,,,,,RSSSF,sau1995,,
-1995-0002,1994/95,Semifinal,,,,,Al-Ettifaq,Al-Nassr,1,2,,,,,,,RSSSF,sau1995,,
-1996-0001,1995/96,Semifinal,,,,,Al-Hilal,Al-Ittihad,1,0,,,,,,,RSSSF,sau1996,,jogo de ida
-1996-0002,1995/96,Semifinal,,,,,Al-Ittihad,Al-Hilal,1,1,,,,,,,RSSSF,sau1996,,jogo de volta
-1996-0003,1995/96,Semifinal,,,,,Al-Nassr,Al-Ahli de Jeddah,1,3,,,,,,,RSSSF,sau1996,,jogo de ida
-1996-0004,1995/96,Semifinal,,,,,Al-Ahli de Jeddah,Al-Nassr,1,2,,,,,,,RSSSF,sau1996,,jogo de volta
-1996-0005,1995/96,Disputa do 3º lugar,,,,,Al-Ittihad,Al-Nassr,2,1,,,,,,,RSSSF,sau1996,,
+1995-0001,1994/95,Semifinal,,,1995-06-01,,Al-Hilal,Al-Riyadh,1,0,,,,,,,RSSSF,sau1995,,"data fora da RSSSF: a página sau95 não dá a data; a Wikipédia ar (الدوري السعودي الممتاز 1994–95) dá 01/06/1995, com o mesmo placar (KSA1-006); prorrogação, que a RSSSF não marca: a Wikipédia ar dá o gol aos 113' (KSA1-006)"
+1995-0002,1994/95,Semifinal,,,1995-06-02,,Al-Ettifaq,Al-Nassr,1,2,,,,,,,RSSSF,sau1995,,"data fora da RSSSF: a página sau95 não dá a data; a Wikipédia ar (الدوري السعودي الممتاز 1994–95) dá 02/06/1995, com o mesmo placar (KSA1-006)"
+1995-0003,1994/95,Disputa do 3º lugar,,,1995-06-07,,Al-Ettifaq,Al-Riyadh,0,4,,,,Estádio Príncipe Mohammed bin Fahd,Dammam,,Wikipédia,wikipedia-ar:1994–95,,"a RSSSF não tem o jogo; Wikipédia ar (الدوري السعودي الممتاز 1994–95, seção المربع الذهبي)"
+1995-0004,1994/95,Final,,,1995-06-09,,Al-Hilal,Al-Nassr,1,3,,,,Estádio Príncipe Abdullah Al-Faisal,Jeddah,,Wikipédia,wikipedia-ar:1994–95,,"a RSSSF não tem o jogo; Wikipédia ar (الدوري السعودي الممتاز 1994–95, seção المربع الذهبي)"
+1996-0001,1995/96,Semifinal,,,1996-05-16,,Al-Hilal,Al-Ittihad,1,0,,,,,,,RSSSF,sau1996,,"data fora da RSSSF: a página sau96 não dá a data; a Wikipédia ar (الدوري السعودي الممتاز 1995–96) dá 16/05/1996, com o mesmo placar (KSA1-006); jogo de ida"
+1996-0002,1995/96,Semifinal,,,1996-05-17,,Al-Nassr,Al-Ahli de Jeddah,1,3,,,,,,,RSSSF,sau1996,,"data fora da RSSSF: a página sau96 não dá a data; a Wikipédia ar (الدوري السعودي الممتاز 1995–96) dá 17/05/1996, com o mesmo placar (KSA1-006); jogo de ida"
+1996-0003,1995/96,Semifinal,,,1996-05-30,,Al-Ittihad,Al-Hilal,1,1,,,,,,,RSSSF,sau1996,,"data fora da RSSSF: a página sau96 não dá a data; a Wikipédia ar (الدوري السعودي الممتاز 1995–96) dá 30/05/1996, com o mesmo placar (KSA1-006); jogo de volta"
+1996-0004,1995/96,Semifinal,,,1996-05-31,,Al-Ahli de Jeddah,Al-Nassr,1,2,,,,,,,RSSSF,sau1996,,"data fora da RSSSF: a página sau96 não dá a data; a Wikipédia ar (الدوري السعودي الممتاز 1995–96) dá 31/05/1996, com o mesmo placar (KSA1-006); jogo de volta"
+1996-0005,1995/96,Disputa do 3º lugar,,,1996-06-11,,Al-Ittihad,Al-Nassr,2,1,,,,,,,RSSSF,sau1996,,"data fora da RSSSF: a página sau96 não dá a data; a Wikipédia ar (الدوري السعودي الممتاز 1995–96) dá 11/06/1996, com o mesmo placar (KSA1-006); prorrogação, que a RSSSF não marca, pela Wikipédia ar (KSA1-006)"
+1996-0006,1995/96,Final,,,1996-06-14,,Al-Hilal,Al-Ahli de Jeddah,2,1,,,,Estádio Príncipe Abdullah Al-Faisal,Jeddah,25000,Wikipédia,wikipedia-ar:1995–96,,"a RSSSF não tem o jogo; Wikipédia ar (الدوري السعودي الممتاز 1995–96, seção المربع الذهبي)"
 1997-0001,1996/97,Semifinal,,,1997-05-22,,Al-Shabab,Al-Ittihad,2,4,,,,,,,RSSSF,sau1997,,
 1997-0002,1996/97,Semifinal,,,1997-05-23,,Al-Nassr,Al-Hilal,2,2,,,,,,,RSSSF,sau1997,,
 1997-0003,1996/97,Semifinal,,,1997-05-29,,Al-Ittihad,Al-Shabab,2,2,,,,,,,RSSSF,sau1997,,
-1997-0004,1996/97,Semifinal,,,1997-05-30,,Al-Hilal,Al-Nassr,3,2,,,,,,,RSSSF,sau1997,,
-1997-0005,1996/97,Disputa do 3º lugar,,,1997-06-04,,Al-Nassr,Al-Shabab,4,0,,,,,,,RSSSF,sau1997,,"data fora da RSSSF: a página sau97 não dá a data do 3º lugar (o leitor herdava 30/05, a da semifinal); a Wikipédia ar (الدوري السعودي الممتاز 1996–97) dá 04/06/1997 (revisão de 03/12/2026, KSA1-002)"
-1997-0006,1996/97,Final,,,1997-06-06,,Al-Ittihad,Al-Hilal,2,0,,,,,,,RSSSF,sau1997,,
+1997-0004,1996/97,Semifinal,,,1997-05-30,,Al-Hilal,Al-Nassr,3,2,,,,,,,RSSSF,sau1997,,divergência: a Wikipédia ar (الدوري السعودي الممتاز 1996–97) dá 3-1; fica o 3-2 da RSSSF até uma terceira fonte (KSA1-007)
+1997-0005,1996/97,Disputa do 3º lugar,,,1997-06-04,,Al-Nassr,Al-Shabab,4,0,,,,,,,RSSSF,sau1997,,"data fora da RSSSF: a página sau97 não dá a data do 3º lugar (o leitor herdava 30/05, a da semifinal); a Wikipédia ar (الدوري السعودي الممتاز 1996–97) dá 04/06/1997 (revisão de 03/12/2026, KSA1-002); divergência: a Wikipédia ar dá 1-0; fica o 4-0 da RSSSF até uma terceira fonte (KSA1-007)"
+1997-0006,1996/97,Final,,,1997-06-06,,Al-Ittihad,Al-Hilal,2,0,,,,,,,RSSSF,sau1997,,"divergência: a Wikipédia ar dá Al-Hilal 0-2 Al-Ittihad, em campo neutro; fica o mando da RSSSF até uma terceira fonte (KSA1-007)"
 1998-0001,1997/98,Liga,,19,,,Al-Hilal,Al-Wehda de Meca,0,1,,,,,,,RSSSF,sau1998,,
 1998-0002,1997/98,Liga,,19,,,Al-Ahli de Jeddah,Al-Ittihad,1,0,,,,,,,RSSSF,sau1998,,
 1998-0003,1997/98,Liga,,19,,,Al-Ettifaq,Al-Nassr,2,0,,,,,,,RSSSF,sau1998,,
@@ -1382,7 +1385,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0061,2002/03,Liga,,11,2003-01-08,,Al-Shabab,Al-Shoulla,4,2,,,,,,,RSSSF,sau2003,,
 2003-0062,2002/03,Liga,,11,2003-01-08,,Al-Qadsiah de Khobar,Al-Ahli de Jeddah,3,2,,,,,,,RSSSF,sau2003,,
 2003-0063,2002/03,Liga,,11,2003-01-09,,Al-Riyadh,Al-Tai,1,1,,,,,,,RSSSF,sau2003,,
-2003-0064,2002/03,Liga,,11,2003-01-10,,Al-Nassr,Al-Raed,6,1,,,,,,,RSSSF,sau2003,"Julio César Balivieso 12, 33, Carlos Tenorio 21, Rock Buskapa 43, 77, Badr Al-Haqbani 61; Saoud Al-Saeedan 62pen, Modi N'Gay 83",
+2003-0064,2002/03,Liga,,11,2003-01-10,,Al-Nassr,Al-Raed,6,2,,,,,,,RSSSF,sau2003,,"corrigido: a página sau03 dá 6-1, mas a própria linha de autores tem 2 gols do Al-Raed (Saoud Al-Saeedan 62pen, Modi N'Gay 83); o ogol e o transfermarkt dão 6-2 (KSA1-004)"
 2003-0065,2002/03,Liga,,11,2003-01-10,,Al-Ettifaq,Al-Najma de Unaizah,4,2,,,,,,,RSSSF,sau2003,,
 2003-0066,2002/03,Liga,,11,2003-01-11,,Al-Ittihad,Al-Hilal,1,1,,,,,,,RSSSF,sau2003,,
 2003-0067,2002/03,Liga,,12,2003-01-15,,Al-Nassr,Al-Tai,4,1,,,,,,,RSSSF,sau2003,,
@@ -2263,7 +2266,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0003,2009/10,Liga,,1,2009-08-19,,Al-Qadsiah de Khobar,Al-Hilal,1,2,,,,,,,ogol,ogol:915933,,
 2010-0004,2009/10,Liga,,1,2009-08-19,,Al-Wehda de Meca,Al-Ettifaq,2,2,,,,,,,ogol,ogol:915934,,
 2010-0005,2009/10,Liga,,1,2009-08-19,,Najran,Al-Shabab,1,3,,,,,,,ogol,ogol:915935,,
-2010-0006,2009/10,Liga,,3,2009-08-22,,Al-Raed,Al-Ittihad,0,1,,,,,,,ogol,ogol:915942,,
+2010-0006,2009/10,Liga,,3,2009-08-22,,Al-Raed,Al-Ittihad,0,2,,,,,,,ogol,ogol:915942,,corrigido: o ogol dá Al-Raed 0-1 Al-Ittihad em 22/08/2009; a RSSSF e o transfermarkt dão 0-2 e com ele a tabela da RSSSF fecha (KSA1-003)
 2010-0007,2009/10,Liga,,2,2009-08-25,,Al-Ettifaq,Al-Nassr,1,1,,,,,,,ogol,ogol:915936,,
 2010-0008,2009/10,Liga,,2,2009-08-25,,Al-Shabab,Al-Wehda de Meca,2,2,,,,,,,ogol,ogol:915937,,
 2010-0009,2009/10,Liga,,2,2009-08-26,,Al-Hilal,Najran,5,0,,,,,,,ogol,ogol:915939,,
@@ -2311,7 +2314,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0051,2009/10,Liga,,10,2009-12-04,,Al-Nassr,Al-Fateh,3,1,,,,,,,ogol,ogol:915988,,
 2010-0052,2009/10,Liga,,10,2009-12-04,,Al-Wehda de Meca,Al-Raed,4,1,,,,,,,ogol,ogol:915989,,
 2010-0053,2009/10,Liga,,10,2009-12-05,,Al-Qadsiah de Khobar,Al-Ettifaq,1,1,,,,,,,ogol,ogol:915985,,
-2010-0054,2009/10,Liga,,10,2009-12-05,,Al-Ittihad,Al-Ahli de Jeddah,2,0,,,,,,,ogol,ogol:915987,,
+2010-0054,2009/10,Liga,,10,2009-12-05,,Al-Ittihad,Al-Ahli de Jeddah,2,1,,,,,,,ogol,ogol:915987,,corrigido: o ogol dá Al-Ittihad 2-0 Al-Ahli em 05/12/2009; a RSSSF e o transfermarkt dão 2-1 e com ele a tabela da RSSSF fecha (KSA1-003)
 2010-0055,2009/10,Liga,,11,2009-12-09,,Al-Raed,Al-Nassr,0,0,,,,,,,ogol,ogol:915990,,
 2010-0056,2009/10,Liga,,11,2009-12-09,,Al-Qadsiah de Khobar,Al-Shabab,0,3,,,,,,,ogol,ogol:915991,,
 2010-0057,2009/10,Liga,,11,2009-12-09,,Al-Hazem,Al-Wehda de Meca,1,2,,,,,,,ogol,ogol:915992,,
@@ -2321,7 +2324,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0061,2009/10,Liga,,12,2009-12-15,,Al-Raed,Al-Ahli de Jeddah,1,2,,,,,,,ogol,ogol:915996,,
 2010-0062,2009/10,Liga,,12,2009-12-15,,Al-Ittihad,Al-Fateh,1,1,,,,,,,ogol,ogol:915997,,
 2010-0063,2009/10,Liga,,12,2009-12-15,,Al-Hazem,Al-Nassr,2,2,,,,,,,ogol,ogol:915998,,
-2010-0064,2009/10,Liga,,12,2009-12-15,,Al-Hilal,Al-Qadsiah de Khobar,1,1,,,,,,,ogol,ogol:915999,,
+2010-0064,2009/10,Liga,,12,2009-12-15,,Al-Hilal,Al-Qadsiah de Khobar,2,1,,,,,,,ogol,ogol:915999,,"corrigido: o ogol dá Al-Hilal 1-1 Al-Qadsiah em 15/12/2009; a RSSSF e o transfermarkt dão 2-1 e com ele a tabela da RSSSF fecha (Al-Hilal 18-2-2, 56-18) (KSA1-003)"
 2010-0065,2009/10,Liga,,12,2009-12-16,,Al-Ettifaq,Al-Wehda de Meca,1,3,,,,,,,ogol,ogol:916000,,
 2010-0066,2009/10,Liga,,12,2009-12-16,,Al-Shabab,Najran,1,0,,,,,,,ogol,ogol:916001,,
 2010-0067,2009/10,Liga,,13,2009-12-19,,Al-Ahli de Jeddah,Al-Hazem,2,1,,,,,,,ogol,ogol:916004,,
@@ -2704,7 +2707,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-0130,2011/12,Liga,,19,2012-02-07,,Al-Raed,Al-Ittihad,2,0,,,,,,,ogol,ogol:1898701,,
 2012-0131,2011/12,Liga,,19,2012-02-07,,Al-Ahli de Jeddah,Al-Fateh,3,3,,,,,,,ogol,ogol:1898704,,
 2012-0132,2011/12,Liga,,19,2012-02-07,,Al-Shabab,Najran,4,0,,,,,,,ogol,ogol:1898705,,
-2012-0133,2011/12,Liga,,19,2012-02-09,,Al-Ansar de Medina,Al-Taawoun,2,0,,,,,,,ogol,ogol:1898702,,
+2012-0133,2011/12,Liga,,19,2012-02-09,,Al-Ansar de Medina,Al-Taawoun,2,1,,,,,,,ogol,ogol:1898702,,"corrigido: o ogol dá Al-Ansar 2-0 Al-Taawoun em 09/02/2012; o transfermarkt dá 2-1 e com ele a tabela da RSSSF fecha (Al-Taawoun 28 gols pró, Al-Ansar 60 contra) (KSA1-003)"
 2012-0134,2011/12,Liga,,20,2012-02-13,,Al-Ahli de Jeddah,Al-Faisaly de Harmah,2,0,,,,,,,ogol,ogol:1898707,,
 2012-0135,2011/12,Liga,,20,2012-02-13,,Hajer,Al-Raed,0,2,,,,,,,ogol,ogol:1898708,,
 2012-0136,2011/12,Liga,,20,2012-02-13,,Al-Qadsiah de Khobar,Najran,0,2,,,,,,,ogol,ogol:1898709,,
@@ -3854,7 +3857,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0006,2018/19,Liga,,1,2018-08-31,,Al-Hilal,Al-Fayha,1,0,,,,,,,ogol,ogol:6165195,,
 2019-0007,2018/19,Liga,,1,2018-08-31,,Al-Faisaly de Harmah,Al-Batin,2,2,,,,,,,ogol,ogol:6165196,,
 2019-0008,2018/19,Liga,,1,2018-09-01,,Al-Ahli de Jeddah,Al-Taawoun,1,1,,,,,,,ogol,ogol:6165197,,
-2019-0009,2018/19,Liga,,2,2018-09-13,,Al-Ettifaq,Al-Batin,2,3,,,,,,,ogol,ogol:6165199,,
+2019-0009,2018/19,Liga,,2,2018-09-13,,Al-Ettifaq,Al-Batin,3,2,,,,,,,ogol,ogol:6165199,,corrigido: o ogol dá Al-Ettifaq 2-3 Al-Batin em 13/09/2018; a tabela de resultados da Wikipédia en (2018–19 Saudi Professional League) e o transfermarkt dão 3-2 (KSA1-003)
 2019-0010,2018/19,Liga,,2,2018-09-13,,Al-Fateh,Al-Wehda de Meca,0,0,,,,,,,ogol,ogol:6165198,,
 2019-0011,2018/19,Liga,,2,2018-09-13,,Al-Hazem,Al-Taawoun,1,1,,,,,,,ogol,ogol:6165200,,
 2019-0012,2018/19,Liga,,2,2018-09-14,,Al-Nassr,Al-Faisaly de Harmah,2,1,,,,,,,ogol,ogol:6165201,,
@@ -3928,7 +3931,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0080,2018/19,Liga,,11,2018-11-29,,Al-Shabab,Al-Ettifaq,2,2,,,,,,,ogol,ogol:6165270,,
 2019-0081,2018/19,Liga,,11,2018-11-30,,Al-Qadsiah de Khobar,Al-Faisaly de Harmah,1,1,,,,,,,ogol,ogol:6165274,,
 2019-0082,2018/19,Liga,,11,2018-11-30,,Al-Ahli de Jeddah,Al-Fayha,1,1,,,,,,,ogol,ogol:6165275,,
-2019-0083,2018/19,Liga,,11,2018-12-01,,Al-Taawoun,Al-Fateh,2,0,,,,,,,ogol,ogol:6165272,,
+2019-0083,2018/19,Liga,,11,2018-12-01,,Al-Fateh,Al-Taawoun,0,2,,,,,,,ogol,ogol:6165272,,"corrigido: o ogol dá Al-Taawoun 2-0 Al-Fateh em 01/12/2018, com o Al-Taawoun mandante duas vezes; a Wikipédia en e o transfermarkt dão Al-Fateh 0-2 Al-Taawoun (KSA1-003)"
 2019-0084,2018/19,Liga,,11,2018-12-01,,Al-Batin,Al-Raed,1,3,,,,,,,ogol,ogol:6165276,,
 2019-0085,2018/19,Liga,,11,2018-12-02,,Al-Nassr,Al-Wehda de Meca,1,2,,,,,,,ogol,ogol:6165277,,
 2019-0086,2018/19,Liga,,24,2018-12-02,,Al-Ittihad,Al-Hazem,2,2,,,,,,,ogol,ogol:6165380,,
@@ -4014,7 +4017,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0166,2018/19,Liga,,21,2019-02-23,,Al-Wehda de Meca,Ohod,4,1,,,,,,,ogol,ogol:6165356,,
 2019-0167,2018/19,Liga,,21,2019-02-23,,Al-Ittihad,Al-Hilal,0,2,,,,,,,ogol,ogol:6165357,,
 2019-0168,2018/19,Liga,,21,2019-02-23,,Al-Nassr,Al-Fayha,1,0,,,,,,,ogol,ogol:6165355,,
-2019-0169,2018/19,Liga,,22,2019-02-28,,Al-Ettifaq,Al-Taawoun,1,4,,,,,,,ogol,ogol:6165358,,
+2019-0169,2018/19,Liga,,22,2019-02-28,,Al-Taawoun,Al-Ettifaq,4,1,,,,,,,ogol,ogol:6165358,,"corrigido: o ogol dá Al-Ettifaq 1-4 Al-Taawoun em 28/02/2019, com o Al-Ettifaq mandante duas vezes; a Wikipédia en e o transfermarkt dão Al-Taawoun 4-1 Al-Ettifaq (KSA1-003)"
 2019-0170,2018/19,Liga,,22,2019-02-28,,Ohod,Al-Fateh,0,0,,,,,,,ogol,ogol:6165363,,
 2019-0171,2018/19,Liga,,22,2019-02-28,,Al-Shabab,Al-Nassr,0,1,,,,,,,ogol,ogol:6165364,,
 2019-0172,2018/19,Liga,,22,2019-03-01,,Al-Raed,Al-Qadsiah de Khobar,0,0,,,,,,,ogol,ogol:6165360,,

@@ -27,6 +27,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
+from explicacoes import EXTRAS  # noqa: E402
 from campeoes_wiki import lista  # noqa: E402
 from clubes_ksa import CLUBES, clube  # noqa: E402
 from edicoes import GRUPOS, nome_oficial  # noqa: E402
@@ -202,6 +203,14 @@ def edicao(of: dict, finais_copa: list[dict], usadas: set) -> dict:
     for j in playoff:
         a, txt = autores_rsssf(j)
         j["gols"], j["gols_texto"] = a, (txt if not a else "")
+    for x in EXTRAS.get(fim, []):   # finais que a página da RSSSF não tem (explicacoes.EXTRAS)
+        playoff.append({"mandante": x["mandante"], "visitante": x["visitante"], "gm": x["gm"], "gv": x["gv"], "pm": None,
+                        "pv": None, "prorrogacao": False, "gol_de_ouro": False, "data": x["data"], "hora": None,
+                        "rodada": None, "fase": x["fase"], "grupo": "", "estadio": x["estadio"], "cidade": x["cidade"],
+                        "publico": x["publico"], "fonte": "Wikipédia", "fonte_id": x["fonte_id"], "autores": "",
+                        "obs_fonte": "", "perna": None, "secao": "", "cartoes": [], "obs": [x["obs"]], "gols_texto": "",
+                        "gols": [{"clube": c, "jogador": n, "minuto": mi, "acrescimo": None, "tipo": "normal",
+                                  "fonte": "Wikipédia"} for c, n, mi in sorted(x["gols"], key=lambda g: g[2])]})
     jogos = liga + playoff
     # ESPN (2022/23 em diante); jogo da liga que o ogol não tem entra pela ESPN
     esp = F.espn(fim)
@@ -407,7 +416,7 @@ def main() -> None:
         for n, j in enumerate(jogos, 1):
             pid = f"{fim}-{n:04d}"
             obs = list(j["obs"])
-            if j["prorrogacao"]:
+            if j["prorrogacao"] and not any(o.startswith("prorrogação") for o in obs):
                 obs.append("prorrogação" + (" com gol de ouro" if j["gol_de_ouro"] else ""))
             if j["pm"] is not None:
                 obs.append(f"{j['mandante'] if j['pm'] > j['pv'] else j['visitante']} venceu nos pênaltis por "
@@ -418,7 +427,7 @@ def main() -> None:
                          "data": j["data"], "hora": j["hora"], "mandante": j["mandante"], "visitante": j["visitante"],
                          "gols_mandante": j["gm"], "gols_visitante": j["gv"], "penaltis_mandante": j["pm"],
                          "penaltis_visitante": j["pv"], "resultado_especial": "awd" if j.get("awd") else "",
-                         "estadio": j["estadio"], "cidade": "",
+                         "estadio": j["estadio"], "cidade": j.get("cidade", ""),
                          "publico": j["publico"], "fonte": j["fonte"], "fonte_id": j["fonte_id"],
                          "gols_texto": j.get("gols_texto", ""), "observacao": "; ".join(obs)})
             usados |= {j["mandante"], j["visitante"]}

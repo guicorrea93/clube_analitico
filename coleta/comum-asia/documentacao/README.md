@@ -8,8 +8,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Campeonato Japonês | 60 (1965–2025) | 0 | 12190 | 27554 | 31272 | 40 | 57 / 3 | não | 71d50064 | 2 | [jpn-1](jpn-1.md) |
 | Campeonato Sul-Coreano | 43 (1983–2025) | 0 | 7163 | 17984 | 24627 | 25 | 37 / 6 | não | e04507f1 | 2 | [kor-1](kor-1.md) |
-| Campeonato Saudita | 69 (1957/58–2025/26) | 12 | 5965 | 7344 | 4801 | 43 | 35 / 8 | não | 7dd2abb3 | 7 | [ksa-1](ksa-1.md) |
-| Campeonato dos Emirados Árabes Unidos | 53 (1973/74–2025/26) | 21 | 4581 | 3158 | 0 | 23 | 30 / 1 | não | 7dd2abb3 | 6 | [uae-1](uae-1.md) |
+| Campeonato Saudita | 69 (1957/58–2025/26) | 12 | 5968 | 7355 | 4801 | 43 | 37 / 6 | não | 7dd2abb3 | 7 | [ksa-1](ksa-1.md) |
+| Campeonato dos Emirados Árabes Unidos | 53 (1973/74–2025/26) | 21 | 4581 | 3158 | 0 | 23 | 30 / 1 | não | acad6911 | 6 | [uae-1](uae-1.md) |
 | Campeonato Iraniano | 44 (1970/71–2025/26) | 11 | 6754 | 2287 | 0 | 108 | 24 / 4 | não | 7dd2abb3 | 8 | [irn-1](irn-1.md) |
 
 ## Pendências de todas as competições
@@ -29,7 +29,6 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **kor-1:** 2026: entra quando acabar (em 24/11 faltavam 12 jogos).
 - **ksa-1:** 1957/58 a 1973/74 (His Majesty's League): só campeão, vice e, quando a RSSSF tem o mesmo par, o jogo da final da Copa do Rei; sem os outros jogos nem a data. 1968/69 sem a final (o par oficial não está na lista da RSSSF). Fonte que resolveria: o relatório oficial da federação (2025), que não está publicado em detalhe.
 - **ksa-1:** Sem os jogos da fase de liga em 1977/78-1979/80, 1981/82, 1984/85, 1985/86 e 1987/88-1996/97 (a RSSSF só tem a tabela; o ogol só tem jogos de 1999/00 em diante); 1977/78-1981/82 com tabela só de jogos e pontos, 1985/86 só a ordem. Fonte que resolveria: os jornais da época (Arab News, citado pela RSSSF) ou o arquivo antigo do Kooora (o site mudou e não mostra mais os anos antigos).
-- **ksa-1:** Finais do playoff que a RSSSF não tem: 1994/95 e 1995/96 (campeão e vice da lista oficial).
 - **ksa-1:** Autores dos gols só onde a RSSSF tem (1974/75-2005/06, com falhas: 1997/98 sem nenhum, 2003/04 66%) e a ESPN (2022/23-2025/26, 98-100%); 2006/07-2021/22 sem autores nem cartões. Fonte que resolveria: as súmulas do site da Saudi Pro League ou o FBref/Transfermarkt.
 - **ksa-1:** Placares diferentes entre a RSSSF e o ogol em uns 2 a 8 jogos por ano (listados em cada edição); ficou a fonte dos jogos do ano, conferida com a tabela da RSSSF. 1997/98, 2003/04, 2011/12: diferenças de 1 gol entre os jogos e a tabela da RSSSF.
 - **ksa-1:** Datas: 36 jogos sem data (finais antigas e playoffs da RSSSF sem data).

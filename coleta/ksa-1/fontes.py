@@ -23,7 +23,7 @@ sys.path.insert(0, str(AQUI))
 import ler_rsssf  # noqa: E402
 from clubes_ksa import clube  # noqa: E402
 from edicoes import fase_playoff  # noqa: E402
-from explicacoes import DATA_RSSSF, OGOL_CORRIGE  # noqa: E402
+from explicacoes import DATA_RSSSF, OGOL_CORRIGE, RSSSF_CORRIGE  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "ksa-1"
 
@@ -56,12 +56,19 @@ def _jogo(j: dict, fonte: str, fase: str, fim: int) -> dict:
 
 
 def _data_rsssf(jogos: list[dict], fim: int) -> list[dict]:
-    """Datas que a página não tem ou tem errada (explicacoes.DATA_RSSSF)."""
+    """Datas que a página não tem ou tem errada (explicacoes.DATA_RSSSF) e placares corrigidos ou com divergência
+    (explicacoes.RSSSF_CORRIGE)."""
     for j in jogos:
-        d = DATA_RSSSF.get((fim, j["fase"], j["mandante"], j["visitante"]))
+        chave = (fim, j["fase"], j["mandante"], j["visitante"])
+        d = DATA_RSSSF.get(chave)
         if d:
             j["data"] = d["data"] or None
             j["obs"].append(("data fora da RSSSF: " if d["data"] else "sem data: ") + d["motivo"])
+        c = RSSSF_CORRIGE.get(chave)
+        if c:
+            muda = {k: v for k, v in c.items() if k in ("gm", "gv", "prorrogacao")}
+            j.update(muda)
+            j["obs"].append(("corrigido: " if "gm" in muda else "divergência: " if not muda else "") + c["motivo"])
     return jogos
 
 

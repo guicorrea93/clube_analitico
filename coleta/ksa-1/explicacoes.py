@@ -4,10 +4,21 @@
   resultados do artigo da temporada na Wikipédia em inglês e a tabela final da RSSSF, que fecham com a correção.
 - DATA_RSSSF: datas que a página da RSSSF não tem: chave (ano em que a temporada termina, fase, mandante, visitante) ->
   {"data", "motivo"}.
+- RSSSF_CORRIGE: jogos da página da RSSSF com erro ou com divergência sem terceira fonte, mesma chave -> {"gm", "gv",
+  "prorrogacao" (todos opcionais), "motivo"}; sem campo a mudar, só a observação com a divergência.
+- EXTRAS: jogos que a página da RSSSF não tem (finais do playoff), por ano em que a temporada termina, com a fonte.
 """
 from __future__ import annotations
 
 OGOL_CORRIGE = {
+    # placares e mandos (revisão de 03/12/2026, KSA1-003); o transfermarkt (gesamtspielplan SA1) concorda nos 7
+    "915942": {"gm": 0, "gv": 2, "motivo": "o ogol dá Al-Raed 0-1 Al-Ittihad em 22/08/2009; a RSSSF e o transfermarkt dão 0-2 e com ele a tabela da RSSSF fecha (KSA1-003)"},
+    "915987": {"gm": 2, "gv": 1, "motivo": "o ogol dá Al-Ittihad 2-0 Al-Ahli em 05/12/2009; a RSSSF e o transfermarkt dão 2-1 e com ele a tabela da RSSSF fecha (KSA1-003)"},
+    "915999": {"gm": 2, "gv": 1, "motivo": "o ogol dá Al-Hilal 1-1 Al-Qadsiah em 15/12/2009; a RSSSF e o transfermarkt dão 2-1 e com ele a tabela da RSSSF fecha (Al-Hilal 18-2-2, 56-18) (KSA1-003)"},
+    "1898702": {"gm": 2, "gv": 1, "motivo": "o ogol dá Al-Ansar 2-0 Al-Taawoun em 09/02/2012; o transfermarkt dá 2-1 e com ele a tabela da RSSSF fecha (Al-Taawoun 28 gols pró, Al-Ansar 60 contra) (KSA1-003)"},
+    "6165199": {"gm": 3, "gv": 2, "motivo": "o ogol dá Al-Ettifaq 2-3 Al-Batin em 13/09/2018; a tabela de resultados da Wikipédia en (2018–19 Saudi Professional League) e o transfermarkt dão 3-2 (KSA1-003)"},
+    "6165272": {"mandante": "Al-Fateh", "visitante": "Al-Taawoun", "gm": 0, "gv": 2, "motivo": "o ogol dá Al-Taawoun 2-0 Al-Fateh em 01/12/2018, com o Al-Taawoun mandante duas vezes; a Wikipédia en e o transfermarkt dão Al-Fateh 0-2 Al-Taawoun (KSA1-003)"},
+    "6165358": {"mandante": "Al-Taawoun", "visitante": "Al-Ettifaq", "gm": 4, "gv": 1, "motivo": "o ogol dá Al-Ettifaq 1-4 Al-Taawoun em 28/02/2019, com o Al-Ettifaq mandante duas vezes; a Wikipédia en e o transfermarkt dão Al-Taawoun 4-1 Al-Ettifaq (KSA1-003)"},
     # datas (revisão de 03/12/2026, KSA1-005)
     "2271954": {"data": "2012-11-17", "motivo": "o ogol põe o jogo em 28/09/2012, dia em que o Al-Ettifaq teria dois jogos; o transfermarkt (gesamtspielplan SA1 2012) dá o jogo adiado para 17/11/2012 (KSA1-005)"},
     "2271987": {"data": "2012-11-17", "motivo": "o ogol põe o jogo em 28/09/2012, dia em que o Al-Ettifaq teria dois jogos; o transfermarkt (gesamtspielplan SA1 2012) dá o jogo adiado para 17/11/2012 (KSA1-005)"},
@@ -29,6 +40,9 @@ OGOL_CORRIGE = {
 TABELA_RSSSF = {
     2002: "A página da RSSSF não tem o jogo adiado Al-Ettifaq 2-1 Al-Shabab (05/04/2002, no ogol) e a tabela dela conta 21 "
           "jogos para os dois clubes; com o jogo, os dois fecham com 22.",
+    2003: "A tabela da RSSSF conta o Al-Nassr 6-1 Al-Raed da página (erro de digitação: a linha de autores, o ogol e o "
+          "transfermarkt dão 6-2); com o 6-2, Al-Nassr 49-27 e Al-Raed 25-55. A classificação fica com os números da "
+          "RSSSF (KSA1-004).",
 }
 
 DATA_RSSSF = {
@@ -46,4 +60,57 @@ DATA_RSSSF = {
         "data": "1997-06-04",
         "motivo": "a página sau97 não dá a data do 3º lugar (o leitor herdava 30/05, a da semifinal); a Wikipédia ar "
                   "(الدوري السعودي الممتاز 1996–97) dá 04/06/1997 (revisão de 03/12/2026, KSA1-002)"},
+}
+# semifinais de 1994/95 e 1995/96 e 3º lugar de 1995/96: a página não dá a data; a Wikipédia ar (página da temporada,
+# seção المربع الذهبي) dá a data e o placar, igual ao da RSSSF (revisão de 03/12/2026, KSA1-006)
+for _fim, _fase, _m, _v, _d in ((1995, "Semifinal", "Al-Hilal", "Al-Riyadh", "1995-06-01"),
+                                (1995, "Semifinal", "Al-Ettifaq", "Al-Nassr", "1995-06-02"),
+                                (1996, "Semifinal", "Al-Hilal", "Al-Ittihad", "1996-05-16"),
+                                (1996, "Semifinal", "Al-Nassr", "Al-Ahli de Jeddah", "1996-05-17"),
+                                (1996, "Semifinal", "Al-Ittihad", "Al-Hilal", "1996-05-30"),
+                                (1996, "Semifinal", "Al-Ahli de Jeddah", "Al-Nassr", "1996-05-31"),
+                                (1996, "Disputa do 3º lugar", "Al-Ittihad", "Al-Nassr", "1996-06-11")):
+    DATA_RSSSF[(_fim, _fase, _m, _v)] = {
+        "data": _d, "motivo": f"a página sau{str(_fim)[2:]} não dá a data; a Wikipédia ar (الدوري السعودي الممتاز {_fim - 1}–"
+                              f"{str(_fim)[2:]}) dá {_d[8:]}/{_d[5:7]}/{_fim}, com o mesmo placar (KSA1-006)"}
+
+RSSSF_CORRIGE = {
+    (2003, "Liga", "Al-Nassr", "Al-Raed"): {
+        "gm": 6, "gv": 2,
+        "motivo": "a página sau03 dá 6-1, mas a própria linha de autores tem 2 gols do Al-Raed (Saoud Al-Saeedan 62pen, Modi "
+                  "N'Gay 83); o ogol e o transfermarkt dão 6-2 (KSA1-004)"},
+    (1995, "Semifinal", "Al-Hilal", "Al-Riyadh"): {
+        "prorrogacao": True,
+        "motivo": "prorrogação, que a RSSSF não marca: a Wikipédia ar dá o gol aos 113' (KSA1-006)"},
+    (1996, "Disputa do 3º lugar", "Al-Ittihad", "Al-Nassr"): {
+        "prorrogacao": True, "motivo": "prorrogação, que a RSSSF não marca, pela Wikipédia ar (KSA1-006)"},
+    # 1996/97: a Wikipédia ar diverge da RSSSF; sem terceira fonte (Arab News, jornal Al-Riyadh, Kooora), fica a RSSSF
+    # com a divergência na observação; o campeão não muda (KSA1-007)
+    (1997, "Semifinal", "Al-Hilal", "Al-Nassr"): {
+        "motivo": "a Wikipédia ar (الدوري السعودي الممتاز 1996–97) dá 3-1; fica o 3-2 da RSSSF até uma terceira fonte (KSA1-007)"},
+    (1997, "Disputa do 3º lugar", "Al-Nassr", "Al-Shabab"): {
+        "motivo": "a Wikipédia ar dá 1-0; fica o 4-0 da RSSSF até uma terceira fonte (KSA1-007)"},
+    (1997, "Final", "Al-Ittihad", "Al-Hilal"): {
+        "motivo": "a Wikipédia ar dá Al-Hilal 0-2 Al-Ittihad, em campo neutro; fica o mando da RSSSF até uma terceira fonte "
+                  "(KSA1-007)"},
+}
+
+# finais do playoff que a página da RSSSF não tem (revisão de 03/12/2026, KSA1-006): Wikipédia ar, página da temporada
+_WIKI_AR = "Wikipédia ar (الدوري السعودي الممتاز {}, seção المربع الذهبي)"
+EXTRAS = {
+    1995: [
+        {"fase": "Disputa do 3º lugar", "data": "1995-06-07", "mandante": "Al-Ettifaq", "visitante": "Al-Riyadh", "gm": 0,
+         "gv": 4, "estadio": "Estádio Príncipe Mohammed bin Fahd", "cidade": "Dammam", "publico": None, "gols": [],
+         "fonte_id": "wikipedia-ar:1994–95", "obs": "a RSSSF não tem o jogo; " + _WIKI_AR.format("1994–95")},
+        {"fase": "Final", "data": "1995-06-09", "mandante": "Al-Hilal", "visitante": "Al-Nassr", "gm": 1, "gv": 3,
+         "estadio": "Estádio Príncipe Abdullah Al-Faisal", "cidade": "Jeddah", "publico": None, "gols": [],
+         "fonte_id": "wikipedia-ar:1994–95", "obs": "a RSSSF não tem o jogo; " + _WIKI_AR.format("1994–95")},
+    ],
+    1996: [
+        {"fase": "Final", "data": "1996-06-14", "mandante": "Al-Hilal", "visitante": "Al-Ahli de Jeddah", "gm": 2, "gv": 1,
+         "estadio": "Estádio Príncipe Abdullah Al-Faisal", "cidade": "Jeddah", "publico": 25000,
+         "gols": [("Al-Ahli de Jeddah", "Khaled Qahwaji", 35), ("Al-Hilal", "Sami Al-Jaber", 37),
+                  ("Al-Hilal", "Sami Al-Jaber", 85)],
+         "fonte_id": "wikipedia-ar:1995–96", "obs": "a RSSSF não tem o jogo; " + _WIKI_AR.format("1995–96")},
+    ],
 }

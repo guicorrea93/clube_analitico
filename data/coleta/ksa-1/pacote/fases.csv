@@ -47,9 +47,12 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 1993/94,3,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
 1994/95,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
 1994/95,2,Semifinal,mata_mata,,jogo_unico,prorrogação e pênaltis
+1994/95,3,Disputa do 3º lugar,mata_mata,,jogo_unico,prorrogação e pênaltis
+1994/95,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
 1995/96,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
 1995/96,2,Semifinal,mata_mata,,ida_volta,"gols no agregado, pênaltis"
 1995/96,3,Disputa do 3º lugar,mata_mata,,jogo_unico,prorrogação e pênaltis
+1995/96,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
 1996/97,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
 1996/97,2,Semifinal,mata_mata,,ida_volta,"gols no agregado, pênaltis"
 1996/97,3,Disputa do 3º lugar,mata_mata,,jogo_unico,prorrogação e pênaltis

@@ -47,7 +47,7 @@ playoff. Correções do ogol com prova em `coleta/ksa-1/explicacoes.py`.
 **Edições com jogos incompletos:** 1976/77 (a RSSSF tem 55 dos 56: o 56º é o awd Al-Ittihad x Al-Ahli, que entra; ver
 a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 
-**Resumo:** 5965 jogos, 7344 gols com autor, 4801 cartões.
+**Resumo:** 5968 jogos, 7355 gols com autor, 4801 cartões.
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -88,24 +88,24 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 | 1991/92 | 12 | 5 | 9 | 2 | nenhuma (só a tabela) | Al-Shabab | Al-Ettifaq |
 | 1992/93 | 12 | 5 | 11 | 0 | nenhuma (só a tabela) | Al-Shabab | Al-Hilal |
 | 1993/94 | 12 | 3 | 6 | 6 | nenhuma (só a tabela) | Al-Nassr | Al-Riyadh |
-| 1994/95 | 12 | 2 | 4 | 0 | nenhuma (só a tabela) | Al-Nassr | Al-Hilal |
-| 1995/96 | 12 | 5 | 13 | 0 | nenhuma (só a tabela) | Al-Hilal | Al-Ahli de Jeddah |
+| 1994/95 | 12 | 4 | 12 | 0 | nenhuma (só a tabela) | Al-Nassr | Al-Hilal |
+| 1995/96 | 12 | 6 | 16 | 3 | nenhuma (só a tabela) | Al-Hilal | Al-Ahli de Jeddah |
 | 1996/97 | 12 | 6 | 25 | 10 | RSSSF incompleta (6 jogos): fora | Al-Ittihad | Al-Hilal |
 | 1997/98 | 12 | 138 | 407 | 0 | RSSSF | Al-Hilal | Al-Shabab |
 | 1998/99 | 12 | 137 | 390 | 361 | RSSSF | Al-Ittihad | Al-Ahli de Jeddah |
 | 1999/00 | 12 | 137 | 408 | 362 | RSSSF | Al-Ittihad | Al-Ahli de Jeddah |
 | 2000/01 | 12 | 137 | 353 | 341 | RSSSF | Al-Ittihad | Al-Nassr |
 | 2001/02 | 12 | 135 | 416 | 405 | ogol | Al-Hilal | Al-Ittihad |
-| 2002/03 | 12 | 135 | 411 | 391 | RSSSF | Al-Ittihad | Al-Ahli de Jeddah |
+| 2002/03 | 12 | 135 | 412 | 399 | RSSSF | Al-Ittihad | Al-Ahli de Jeddah |
 | 2003/04 | 12 | 135 | 403 | 269 | ogol | Al-Shabab | Al-Ittihad |
 | 2004/05 | 12 | 135 | 415 | 364 | ogol | Al-Hilal | Al-Shabab |
 | 2005/06 | 12 | 135 | 406 | 387 | RSSSF | Al-Shabab | Al-Hilal |
 | 2006/07 | 12 | 135 | 400 | 0 | ogol | Al-Ittihad | Al-Hilal |
 | 2007/08 | 12 | 132 | 352 | 0 | ogol | Al-Hilal | Al-Ittihad |
 | 2008/09 | 12 | 132 | 364 | 0 | ogol | Al-Ittihad | Al-Hilal |
-| 2009/10 | 12 | 132 | 374 | 0 | ogol | Al-Hilal | Al-Ittihad |
+| 2009/10 | 12 | 132 | 377 | 0 | ogol | Al-Hilal | Al-Ittihad |
 | 2010/11 | 14 | 182 | 534 | 0 | ogol | Al-Hilal | Al-Ittihad |
-| 2011/12 | 14 | 182 | 536 | 0 | ogol | Al-Shabab | Al-Ahli de Jeddah |
+| 2011/12 | 14 | 182 | 537 | 0 | ogol | Al-Shabab | Al-Ahli de Jeddah |
 | 2012/13 | 14 | 182 | 531 | 0 | ogol | Al-Fateh | Al-Hilal |
 | 2013/14 | 14 | 182 | 515 | 0 | ogol | Al-Nassr | Al-Hilal |
 | 2014/15 | 14 | 182 | 528 | 0 | ogol | Al-Nassr | Al-Ahli de Jeddah |
@@ -123,6 +123,13 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 
 ## Correções do ogol
 
+- jogo 915942 do ogol: o ogol dá Al-Raed 0-1 Al-Ittihad em 22/08/2009; a RSSSF e o transfermarkt dão 0-2 e com ele a tabela da RSSSF fecha (KSA1-003).
+- jogo 915987 do ogol: o ogol dá Al-Ittihad 2-0 Al-Ahli em 05/12/2009; a RSSSF e o transfermarkt dão 2-1 e com ele a tabela da RSSSF fecha (KSA1-003).
+- jogo 915999 do ogol: o ogol dá Al-Hilal 1-1 Al-Qadsiah em 15/12/2009; a RSSSF e o transfermarkt dão 2-1 e com ele a tabela da RSSSF fecha (Al-Hilal 18-2-2, 56-18) (KSA1-003).
+- jogo 1898702 do ogol: o ogol dá Al-Ansar 2-0 Al-Taawoun em 09/02/2012; o transfermarkt dá 2-1 e com ele a tabela da RSSSF fecha (Al-Taawoun 28 gols pró, Al-Ansar 60 contra) (KSA1-003).
+- jogo 6165199 do ogol: o ogol dá Al-Ettifaq 2-3 Al-Batin em 13/09/2018; a tabela de resultados da Wikipédia en (2018–19 Saudi Professional League) e o transfermarkt dão 3-2 (KSA1-003).
+- jogo 6165272 do ogol: o ogol dá Al-Taawoun 2-0 Al-Fateh em 01/12/2018, com o Al-Taawoun mandante duas vezes; a Wikipédia en e o transfermarkt dão Al-Fateh 0-2 Al-Taawoun (KSA1-003).
+- jogo 6165358 do ogol: o ogol dá Al-Ettifaq 1-4 Al-Taawoun em 28/02/2019, com o Al-Ettifaq mandante duas vezes; a Wikipédia en e o transfermarkt dão Al-Taawoun 4-1 Al-Ettifaq (KSA1-003).
 - jogo 2271954 do ogol: o ogol põe o jogo em 28/09/2012, dia em que o Al-Ettifaq teria dois jogos; o transfermarkt (gesamtspielplan SA1 2012) dá o jogo adiado para 17/11/2012 (KSA1-005).
 - jogo 2271987 do ogol: o ogol põe o jogo em 28/09/2012, dia em que o Al-Ettifaq teria dois jogos; o transfermarkt (gesamtspielplan SA1 2012) dá o jogo adiado para 17/11/2012 (KSA1-005).
 - jogo 2271996 do ogol: o ogol põe o jogo em 28/09/2012, dia em que o Al-Ettifaq teria dois jogos; o transfermarkt (gesamtspielplan SA1 2012) dá o jogo adiado para 26/11/2012 (KSA1-005).
@@ -334,13 +341,11 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 
 - Formato: pontos corridos, 12 clubes; playoff do título entre os 4 primeiros.
 - Jogos: nenhuma (só a tabela).
-- a RSSSF não tem o jogo da final; campeão e vice da lista oficial.
 
 ### 1995/96
 
 - Formato: pontos corridos, 12 clubes; playoff do título entre os 4 primeiros.
 - Jogos: nenhuma (só a tabela).
-- a RSSSF não tem o jogo da final; campeão e vice da lista oficial.
 - Artilheiro: A Da Silva (Al-Ahli de Jeddah), 12 (RSSSF (sau1996, artilheiros)).
 
 ### 1996/97
@@ -391,9 +396,9 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 
 - Formato: pontos corridos, 12 clubes; playoff do título entre os 4 primeiros.
 - Jogos: RSSSF.
-- ogol: 130 placares iguais, 2 diferentes.
-- Diferenças: 2003-01-10 Al-Nassr 6-1 Al-Raed (ogol 6-2); 2003-01-23 Al-Tai 0-0 Al-Raed (ogol 1-1).
-- Artilheiro: Carlos Tenorio (Al-Nassr), 13 (soma dos gols com autor (391 de 411)).
+- ogol: 131 placares iguais, 1 diferentes.
+- Diferenças: 2003-01-23 Al-Tai 0-0 Al-Raed (ogol 1-1); tabela, Al-Nassr: RSSSF {'jogos': 22, 'vitorias': 12, 'empates': 6, 'derrotas': 4, 'gols_pro': 49, 'gols_contra': 26, 'pontos': 42}, jogos {'jogos': 22, 'vitorias': 12, 'empates': 6, 'derrotas': 4, 'gols_pro': 49, 'gols_contra': 27, 'pontos': 42}; tabela, Al-Raed: RSSSF {'jogos': 22, 'vitorias': 3, 'empates': 4, 'derrotas': 15, 'gols_pro': 24, 'gols_contra': 55, 'pontos': 13}, jogos {'jogos': 22, 'vitorias': 3, 'empates': 4, 'derrotas': 15, 'gols_pro': 25, 'gols_contra': 55, 'pontos': 13}. A tabela da RSSSF conta o Al-Nassr 6-1 Al-Raed da página (erro de digitação: a linha de autores, o ogol e o transfermarkt dão 6-2); com o 6-2, Al-Nassr 49-27 e Al-Raed 25-55. A classificação fica com os números da RSSSF (KSA1-004).
+- Artilheiro: Carlos Tenorio (Al-Nassr), 14 (soma dos gols com autor (399 de 412)).
 
 ### 2003/04
 
@@ -437,8 +442,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
-- RSSSF: 129 placares iguais, 3 diferentes.
-- Diferenças: 2009-08-22 Al-Raed 0-1 Al-Ittihad (RSSSF 0-2); 2009-12-05 Al-Ittihad 2-0 Al-Ahli de Jeddah (RSSSF 2-1); 2009-12-15 Al-Hilal 1-1 Al-Qadsiah de Khobar (RSSSF 2-1); tabela, Al-Hilal: RSSSF {'jogos': 22, 'vitorias': 18, 'empates': 2, 'derrotas': 2, 'gols_pro': 56, 'gols_contra': 18, 'pontos': 56}, jogos {'jogos': 22, 'vitorias': 17, 'empates': 3, 'derrotas': 2, 'gols_pro': 55, 'gols_contra': 18, 'pontos': 54}; tabela, Al-Ittihad: RSSSF {'jogos': 22, 'vitorias': 14, 'empates': 3, 'derrotas': 5, 'gols_pro': 46, 'gols_contra': 30, 'pontos': 45}, jogos {'jogos': 22, 'vitorias': 14, 'empates': 3, 'derrotas': 5, 'gols_pro': 45, 'gols_contra': 29, 'pontos': 45}; tabela, Al-Ahli de Jeddah: RSSSF {'jogos': 22, 'vitorias': 7, 'empates': 7, 'derrotas': 8, 'gols_pro': 28, 'gols_contra': 29, 'pontos': 28}, jogos {'jogos': 22, 'vitorias': 7, 'empates': 7, 'derrotas': 8, 'gols_pro': 27, 'gols_contra': 29, 'pontos': 28}; tabela, Al-Qadsiah de Khobar: RSSSF {'jogos': 22, 'vitorias': 5, 'empates': 5, 'derrotas': 12, 'gols_pro': 20, 'gols_contra': 40, 'pontos': 20}, jogos {'jogos': 22, 'vitorias': 5, 'empates': 6, 'derrotas': 11, 'gols_pro': 20, 'gols_contra': 39, 'pontos': 21}; tabela, Al-Raed: RSSSF {'jogos': 22, 'vitorias': 3, 'empates': 7, 'derrotas': 12, 'gols_pro': 18, 'gols_contra': 35, 'pontos': 16}, jogos {'jogos': 22, 'vitorias': 3, 'empates': 7, 'derrotas': 12, 'gols_pro': 18, 'gols_contra': 34, 'pontos': 16}.
+- RSSSF: 132 placares iguais, 0 diferentes.
 
 ### 2010/11
 
@@ -451,7 +455,6 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
-- Diferenças: tabela, Al-Taawoun: RSSSF {'jogos': 26, 'vitorias': 4, 'empates': 7, 'derrotas': 15, 'gols_pro': 28, 'gols_contra': 52, 'pontos': 19}, jogos {'jogos': 26, 'vitorias': 4, 'empates': 7, 'derrotas': 15, 'gols_pro': 27, 'gols_contra': 52, 'pontos': 19}; tabela, Al-Ansar de Medina: RSSSF {'jogos': 26, 'vitorias': 3, 'empates': 1, 'derrotas': 22, 'gols_pro': 19, 'gols_contra': 60, 'pontos': 10}, jogos {'jogos': 26, 'vitorias': 3, 'empates': 1, 'derrotas': 22, 'gols_pro': 19, 'gols_contra': 59, 'pontos': 10}.
 
 ### 2012/13
 
@@ -494,8 +497,8 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
-- RSSSF: 234 placares iguais, 6 diferentes.
-- Diferenças: 2018-08-30 Al-Hazem 0-0 Al-Wehda de Meca (RSSSF 1-1); 2018-09-13 Al-Ettifaq 2-3 Al-Batin (RSSSF 3-2); 2018-12-01 Al-Taawoun 2-0 Al-Fateh (RSSSF 1-1); 2019-01-28 Al-Wehda de Meca 1-1 Al-Hazem (RSSSF 0-0); 2019-02-28 Al-Ettifaq 1-4 Al-Taawoun (RSSSF 2-4); tabela, Al-Ettifaq: RSSSF {'jogos': 30, 'vitorias': 8, 'empates': 9, 'derrotas': 13, 'gols_pro': 40, 'gols_contra': 55, 'pontos': 33}, jogos {'jogos': 30, 'vitorias': 7, 'empates': 9, 'derrotas': 14, 'gols_pro': 39, 'gols_contra': 56, 'pontos': 30}; tabela, Al-Batin: RSSSF {'jogos': 30, 'vitorias': 7, 'empates': 4, 'derrotas': 19, 'gols_pro': 29, 'gols_contra': 53, 'pontos': 25}, jogos {'jogos': 30, 'vitorias': 8, 'empates': 4, 'derrotas': 18, 'gols_pro': 30, 'gols_contra': 52, 'pontos': 28}.
+- RSSSF: 237 placares iguais, 3 diferentes.
+- Diferenças: 2018-08-30 Al-Hazem 0-0 Al-Wehda de Meca (RSSSF 1-1); 2019-01-28 Al-Wehda de Meca 1-1 Al-Hazem (RSSSF 0-0).
 
 ### 2019/20
 
