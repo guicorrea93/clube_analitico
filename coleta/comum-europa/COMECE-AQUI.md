@@ -228,7 +228,7 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    | 15 | Chipre | **pronta** `cyp-1` (27/11) |
    | 16 | Suíça | **pronta** `sui-1` (02/12) |
    | 17 | Áustria | **pronta** `aut-1` (02/12) |
-   | 18 | Hungria |  |
+   | 18 | Hungria | **pronta** `hun-1` (09/12) |
    | 19 | Croácia |  |
    | 20 | Suécia |  |
    | 21 | Escócia | **pronta** `sco-1` |
@@ -303,7 +303,17 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    (interrompido) e 2026/27 (em andamento); de 1985/86 a 1992/93, o grupo intermediário com clubes da 2ª divisão. Pronta
    em 02/12/2026.
 
-   **Próxima: a Hungria** (rank 18). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
+   **Hungria (`hun-1`), escopo aprovado pelo Guilherme em 09/12/2026:** de 1901 a 2025/26, os 124 títulos da lista da
+   RSSSF (hongchamp.html; os campeonatos da guerra de 1916/17 a 1918/19 contam). Ficam de fora 1914 e 1915 (não
+   oficiais), 1944 e 1956 (abandonados) e 2026/27 (em andamento). Temporadas de ano civil: 1901 a 1905, 1945, 1950 a 1957
+   e 1963 a 1970 (1949/50 e 1950 são dois títulos, como 1970 e 1970/71). Era amadora (1901 a 1925/26): a liga de
+   Budapeste é a base; a fase nacional contra os campeões do interior (as disputadas: 1908/09, 1922/23 a 1925/26) entra como fase extra; os
+   campeonatos regionais ficam de fora. Pronta em 09/12/2026: 124 edições, 23.938 jogos, 115 clubes;
+   base na matriz da Wikipédia até 1999/00 (o ogol só tem jogos desde 2000/01) e em 2000/01-2001/02 (fases que o ogol
+   não separa, com as datas dele); ogol desde 2002/03; sem ESPN e football-data (sem autores e cartões); tabelas da
+   RSSSF por década (honghist1900 a honghist1980) e por temporada desde 1992/93; W.O. "+:-" da matriz = 3-0 sem gols.
+
+   **Próxima: a Croácia** (rank 19). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
 
    **Correções do plano (seção 3 e regras da seção 2.2), feitas em 25/11/2026:**
    - colunas `pontos_empate` e `pontos_derrota` preenchidas no 3-2-1 da Grécia (até 1972/73 e na era antiga) e da Turquia

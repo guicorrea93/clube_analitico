@@ -615,6 +615,16 @@ MANUAL: dict[str, str | None] = {
     "Xanthi was punished with -7 points for the case of co-ownership and -5 points for not announcing the change in the "
     "shareholder structure of football club by the Primary Single Member Disciplinary body of the organization":
         "Xanthi: 7 pontos a menos por dono em comum com outro clube e 5 por não comunicar a mudança dos acionistas",
+    # Hungria (hun-1)
+    "FC Sopron couldn't finish the 2007–08 season, because of bankruptcy. All remaining matches will be counted as won for "
+    "their opponents":
+        "o Sopron não terminou a temporada 2007/08 (falência); os jogos que faltavam contaram como vitória dos adversários",
+    "6 points deducted for not paying a transfer fee": "6 pontos a menos por não pagar uma transferência",
+    "Deducted 1 points": "1 ponto a menos", "Deducted 3 points": "3 pontos a menos", "Deducted 15 points": "15 pontos a menos",
+    "Dunaújváros deducted 1 point": "Dunaújváros: 1 ponto a menos",
+    "Vasas were deducted 2 points due unauthorized play of Haris Mehmedagić":
+        "Vasas: 2 pontos a menos por escalar Haris Mehmedagić sem condição de jogo",
+    "Újpest were deducted three points due to federation decision": "Újpest: 3 pontos a menos por decisão da federação",
 }
 
 

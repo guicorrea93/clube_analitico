@@ -1,0 +1,295 @@
+{{Infobox football league season
+  | season             = 1945
+  | competition        = [[Nemzeti Bajnokság I]]
+  | winners            = [[Újpest FC]]
+  | prevseason = [[1944 Nemzeti Bajnokság I|1944]]
+  | nextseason = [[1945–46 Nemzeti Bajnokság I|1945–46]]
+}}
+
+Final standings of the Hungarian League 1945 Spring season. With an average attendance of 9,636, Ferencváros recorded the highest average home league attendance.<ref>{{Cite web | title=Historical attendances | url=https://www.european-football-statistics.co.uk/attn/archive/hun/avehun45.htm | access-date=2026-09-10 | website=www.european-football-statistics.co.uk}}</ref>
+
+==Final standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|sortable_table=y
+|winpoints=2|use_goal_ratio=y
+
+|team1=UTE|name_UTE=[[Újpest FC|Újpesti TE]]
+|team2=FTC|name_FTC=[[Ferencvárosi TC|FTC]]
+|team3=CSE|name_CSE=[[Csepel SC|Csepel]]
+|team4=HON|name_HON=[[Budapest Honvéd FC|Kispest]]
+|team5=VAS|name_VAS=[[Vasas SC]]
+|team6=MTK|name_MTK=[[MTK Hungária FC|MTK]]
+|team7=ERZ|name_ERZ=[[Erzsébeti Spartacus MTK LE|Erzsébeti MTK]]
+|team8=BUD|name_BUD=[[Gamma FC|Budai Barátság]]
+|team9=ZUG|name_ZUG=[[Zuglói SE|Zuglói MADISZ]]
+|team10=BMS|name_BMS=[[Budapesti MÁVAG SK]]
+|team11=GAN|name_GAN=[[Ganz-MÁVAG SE]]
+|team12=NEM|name_NEM=[[Nemzeti SC|Nemzeti]]
+
+|win_UTE=18|draw_UTE=1|loss_UTE=3|gf_UTE=125|ga_UTE=27
+|win_FTC=16|draw_FTC=2|loss_FTC=4|gf_FTC=87|ga_FTC=18
+|win_CSE=15|draw_CSE=2|loss_CSE=5|gf_CSE=91|ga_CSE=41
+|win_HON=14|draw_HON=2|loss_HON=6|gf_HON=74|ga_HON=55
+|win_VAS=10|draw_VAS=7|loss_VAS=5|gf_VAS=69|ga_VAS=38
+|win_MTK=11|draw_MTK=3|loss_MTK=8|gf_MTK=53|ga_MTK=51
+|win_ERZ=10|draw_ERZ=1|loss_ERZ=11|gf_ERZ=54|ga_ERZ=48
+|win_BUD=9|draw_BUD=2|loss_BUD=11|gf_BUD=47|ga_BUD=58
+|win_ZUG=7|draw_ZUG=4|loss_ZUG=11|gf_ZUG=55|ga_ZUG=64
+|win_BMS=4|draw_BMS=1|loss_BMS=17|gf_BMS=29|ga_BMS=82
+|win_GAN=2|draw_GAN=2|loss_GAN=18|gf_GAN=26|ga_GAN=123
+|win_NEM=2|draw_NEM=1|loss_NEM=19|gf_NEM=16|ga_NEM=121
+
+|col_C=#90EE90|text_C=Champions
+|result1=C
+|col_R=#FFCCCC|text_R=Relegated to [[NB II]]
+|result10=R|result11=R|result12=R
+|update=complete|source=[https://www.rsssf.org/tablesh/honghist1940.html rsssf.com]
+}}
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=BUD|team2=CSE|team3=ERZ|team4=FTC|team5=GAN
+|team6=KIS|team7=MÁV|team8=MTK|team9=NEM|team10=ÚJP
+|team11=VAS|team12=ZUG
+
+|name_ÚJP=[[Újpest FC|Újpest]]
+|match_ÚJP_FTC=3–2
+|match_ÚJP_CSE=10–1
+|match_ÚJP_KIS=1–3
+|match_ÚJP_VAS=3–2
+|match_ÚJP_MTK=4–0
+|match_ÚJP_ERZ=1–0
+|match_ÚJP_BUD=1–2
+|match_ÚJP_ZUG=7–1
+|match_ÚJP_MÁV=12–3
+|match_ÚJP_GAN=13–2
+|match_ÚJP_NEM=16–0
+
+|name_FTC=[[Ferencvárosi TC|Ferencváros]]
+|match_FTC_ÚJP=1–0
+|match_FTC_CSE=2–1
+|match_FTC_KIS=1–3
+|match_FTC_VAS=2–2
+|match_FTC_MTK=4–0
+|match_FTC_ERZ=2–0
+|match_FTC_BUD=5–1
+|match_FTC_ZUG=8–1
+|match_FTC_MÁV=3–0
+|match_FTC_GAN=11–0
+|match_FTC_NEM=9–0
+
+|name_CSE=[[Csepel SC|Csepel]]
+|match_CSE_ÚJP=2–3
+|match_CSE_FTC=2–2
+|match_CSE_KIS=1–5
+|match_CSE_VAS=3–1
+|match_CSE_MTK=0–2
+|match_CSE_ERZ=6–2
+|match_CSE_BUD=4–2
+|match_CSE_ZUG=6–2
+|match_CSE_MÁV=8–0
+|match_CSE_GAN=3–1
+|match_CSE_NEM=2–0
+
+|name_KIS=[[Budapest Honvéd FC|Kispest]]
+|match_KIS_ÚJP=0–8
+|match_KIS_FTC=0–7
+|match_KIS_CSE=0–13
+|match_KIS_VAS=2–3
+|match_KIS_MTK=6–0
+|match_KIS_ERZ=2–0
+|match_KIS_BUD=3–3
+|match_KIS_ZUG=5–4
+|match_KIS_MÁV=5–0
+|match_KIS_GAN=3–0
+|match_KIS_NEM=2–2
+
+|name_VAS=[[Vasas SC|Vasas]]
+|match_VAS_ÚJP=1–1
+|match_VAS_FTC=2–1
+|match_VAS_CSE=2–2
+|match_VAS_KIS=2–4
+|match_VAS_MTK=3–3
+|match_VAS_ERZ=3–1
+|match_VAS_BUD=0–1
+|match_VAS_ZUG=2–2
+|match_VAS_MÁV=1–1
+|match_VAS_GAN=9–0
+|match_VAS_NEM=6–0
+
+|name_MTK=[[MTK Hungária FC|MTK Budapest]]
+|match_MTK_ÚJP=1–3
+|match_MTK_FTC=1–0
+|match_MTK_CSE=2–3
+|match_MTK_KIS=1–3
+|match_MTK_VAS=2–5
+|match_MTK_ERZ=3–1
+|match_MTK_BUD=2–4
+|match_MTK_ZUG=1–1
+|match_MTK_MÁV=4–3
+|match_MTK_GAN=1–1
+|match_MTK_NEM=2–1
+
+|name_ERZ=[[Erzsébeti Spartacus MTK LE|Erzsébeti]]
+|match_ERZ_ÚJP=0–7
+|match_ERZ_FTC=0–2
+|match_ERZ_CSE=3–6
+|match_ERZ_KIS=+:-
+|match_ERZ_VAS=4–2
+|match_ERZ_MTK=2–7
+|match_ERZ_BUD=5–1
+|match_ERZ_ZUG=3–0
+|match_ERZ_MÁV=3–0
+|match_ERZ_GAN=4–2
+|match_ERZ_NEM=3–0
+
+|name_BUD=[[Gamma FC|Budai Barátság]]
+|match_BUD_ÚJP=3–4
+|match_BUD_FTC=0–1
+|match_BUD_CSE=0–4
+|match_BUD_KIS=2–6
+|match_BUD_VAS=2–4
+|match_BUD_MTK=3–4
+|match_BUD_ERZ=0–7
+|match_BUD_ZUG=1–3
+|match_BUD_MÁV=5–0
+|match_BUD_GAN=2–2
+|match_BUD_NEM=+:-
+
+|name_ZUG=[[Zuglói SE|Zuglói MaDISz]]
+|match_ZUG_ÚJP=3–5
+|match_ZUG_FTC=2–6
+|match_ZUG_CSE=1–2
+|match_ZUG_KIS=5–2
+|match_ZUG_VAS=2–2
+|match_ZUG_MTK=3–4
+|match_ZUG_ERZ=0–0
+|match_ZUG_BUD=1–4
+|match_ZUG_MÁV=3–1
+|match_ZUG_GAN=6–0
+|match_ZUG_NEM=4–0
+
+|name_MÁV=[[Budapesti MÁVAG SK|Budapesti MÁVAG]]
+|match_MÁV_ÚJP=0–7
+|match_MÁV_FTC=0–5
+|match_MÁV_CSE=0–2
+|match_MÁV_KIS=1–4
+|match_MÁV_VAS=1–8
+|match_MÁV_MTK=0–5
+|match_MÁV_ERZ=2–1
+|match_MÁV_BUD=0–1
+|match_MÁV_ZUG=2–1
+|match_MÁV_GAN=0–1
+|match_MÁV_NEM=1–2
+
+|name_GAN=[[Ganz-MÁVAG SE|Ganz-MÁVAG]]
+|match_GAN_ÚJP=0–9
+|match_GAN_FTC=0–3
+|match_GAN_CSE=1–10
+|match_GAN_KIS=0–9
+|match_GAN_VAS=1–7
+|match_GAN_MTK=1–3
+|match_GAN_ERZ=1–6
+|match_GAN_BUD=2–5
+|match_GAN_ZUG=1–5
+|match_GAN_MÁV=1–7
+|match_GAN_NEM=3–5
+
+|name_NEM=[[Nemzeti SC|Nemzeti]]
+|match_NEM_ÚJP=0–7
+|match_NEM_FTC=0–10
+|match_NEM_CSE=0–10
+|match_NEM_KIS=1–7
+|match_NEM_VAS=0–2
+|match_NEM_MTK=0–5
+|match_NEM_ERZ=1–9
+|match_NEM_BUD=0–5
+|match_NEM_ZUG=2–5
+|match_NEM_MÁV=0–7
+|match_NEM_GAN=2–6
+
+|match_ERZ_KIS_note=The match was settled with a goalless win. 
+|match_BUD_NEM_note=ERZ_KIS
+
+|update=complete|source=[https://www.rsssf.org/tablesh/honghist1940.html rsssf.com]
+}}
+
+==Statistical leaders==
+
+===Top goalscorers===
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Scorer
+!Club
+!Goals
+|-
+!rowspan="1"|1
+|align=left|{{flagicon|Kingdom of Hungary}} [[Gyula Zsengellér]]
+|align=left|[[Újpest FC|Újpesti TE]]
+|36
+|-
+!rowspan="2"|2
+|align=left|{{flagicon|Kingdom of Hungary}} [[Mihály Keszthelyi]]
+|align=left|[[Csepel SC]]
+|35
+|-
+|align=left|{{flagicon|Kingdom of Hungary}} [[Ferenc Szusza]]
+|align=left|[[Újpest FC|Újpesti TE]]
+|35
+|-
+!rowspan="1"|4
+|align=left|{{flagicon|Kingdom of Hungary}} [[István Mike]]
+|align=left|[[Ferencvárosi TC]]
+|28
+|-
+!rowspan="1"|5
+|align=left|{{flagicon|Kingdom of Hungary}} [[József Mészáros]] 
+|align=left|[[Budapest Honvéd FC|Kispest AC]]
+|23
+|-
+!rowspan="2"|6
+|align=left|{{flagicon|Kingdom of Hungary}} [[Rudolf Illovszky]]
+|align=left|[[Vasas SC]]
+|19
+|-
+|align=left|{{flagicon|Kingdom of Hungary}} [[László Kubala]]
+|align=left|[[Ferencvárosi TC]]
+|19
+|-
+!rowspan="1"|8
+|align=left|{{flagicon|Kingdom of Hungary}} [[Lajos Várnai]]
+|align=left|[[Újpest FC|Újpesti TE]]
+|17
+|-
+!rowspan="1"|9
+|align=left|{{flagicon|Kingdom of Hungary}} [[György Sárosi]]
+|align=left|[[Ferencvárosi TC]]
+|16
+|-
+!rowspan="1"|10
+|align=left|{{flagicon|Kingdom of Hungary}} [[Jenő Bosánszky]] 
+|align=left|[[MTK Budapest FC|MTK Budapest]]
+|14
+|-
+|}
+
+== References ==
+{{Reflist}}
+
+==External links==
+* [https://www.rsssf.org/tablesh/honghist1940.html IFFHS link]
+
+{{Borsodi Liga}}
+{{1944–45 in European football (UEFA)}}
+
+{{Portal bar|Association football|Hungary}}
+
+{{DEFAULTSORT:1945 Nemzeti Bajnoksag I}}
+[[Category:Nemzeti Bajnokság I seasons]]
+[[Category:1945–46 in European association football leagues|Hun]]
+[[Category:1945–46 in Hungarian football]]
+[[Category:1944–45 in European association football leagues|Hun]]
+[[Category:1944–45 in Hungarian football]]

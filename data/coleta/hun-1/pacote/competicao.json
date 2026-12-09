@@ -1,0 +1,16 @@
+{
+ "slug": "hun-1",
+ "nome": "Campeonato Húngaro",
+ "nome_curto": "Húngaro",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "HUN",
+ "pais_nome": "Hungria",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Húngaro",
+ "menu_painel": "Hungria · 1ª divisão",
+ "do_painel": "do Campeonato Húngaro",
+ "o_painel": "o Campeonato Húngaro",
+ "observacao": "Os 124 títulos que a federação (MLSZ) reconhece, desde 1901: o campeonato de Budapeste até 1925/26 (com as finais contra os campeões do interior), a liga profissional desde 1926/27 e a Nemzeti Bajnokság I desde 1935/36, com os campeonatos da guerra (1916/17 a 1918/19) e os de ano civil (1945, 1950 a 1957, 1963 a 1970). Não inclui 1914, 1915 (não oficiais), 1944 e 1956 (abandonados)."
+}

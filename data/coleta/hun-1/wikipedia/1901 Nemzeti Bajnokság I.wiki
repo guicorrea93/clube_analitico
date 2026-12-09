@@ -1,0 +1,108 @@
+{{Infobox football league season
+| image            = 
+| competition      = [[Nemzeti Bajnokság I]]
+| country          = {{flag|Hungary}}
+| season           = 1901
+| winners          = [[Budapesti TC]]
+| relegated        = 
+| continentalcup1  = 
+| continentalcup1 qualifiers = 
+| continentalcup2  = 
+| continentalcup2 qualifiers = 
+| matches          = 
+| total goals      = 
+| league topscorer = 
+| biggest home win = 
+| biggest away win = 
+| highest scoring  = 
+| longest wins     = 
+| longest unbeaten = 
+| longest winless  = 
+| longest losses   = 
+| prevseason = 
+| nextseason = [[1902 Nemzeti Bajnokság I|1902]]
+}}
+Final standings of the 1901 Hungarian League season. This was the first football championship held in Hungary, and only Budapest based teams participated.
+
+==Final standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Result
+|sortable_table=y
+|winpoints=2|use_goal_ratio=y
+
+|team1=BTC|name_BTC=[[Budapesti TC]]
+|team2=MAG|name_MAG=[[Magyar Úszó Egylet]]
+|team3=FER|name_FER=[[Ferencvárosi TC]]
+|team4=MŰE|name_MŰE=[[Műegyetemi AFC]]
+|team5=BSC|name_BSC=[[Budapesti SC]]
+
+|win_BTC=8|draw_BTC=0|loss_BTC=0|gf_BTC=37|ga_BTC=5
+|win_MAG=5|draw_MAG=0|loss_MAG=3|gf_MAG=17|ga_MAG=20
+|win_FER=3|draw_FER=1|loss_FER=4|gf_FER=20|ga_FER=28
+|win_MŰE=2|draw_MŰE=1|loss_MŰE=5|gf_MŰE=11|ga_MŰE=8
+|win_BSC=1|draw_BSC=0|loss_BSC=7|gf_BSC=7|ga_BSC=31
+
+|col_C=#90EE90|text_C=Champions
+|result1=C
+|col_WD=#FFCCCC|text_WD=Withdrew after four matches
+|result4=WD
+|update=complete|source=[https://www.rsssf.org/tablesh/honghist1900.html rsssf.com]
+}}
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=BSC|team2=BTC|team3=FTC|team4=MÚE|team5=MGY
+
+|name_BTC=[[Budapesti TC]]
+|match_BTC_MÚE=7–0
+|match_BTC_FTC=8–0
+|match_BTC_MGY=5–2
+|match_BTC_BSC=4–0
+
+|name_MÚE=[[Magyar Úszó Egylet|Magyar ÚE]]
+|match_MÚE_BTC=0–3
+|match_MÚE_FTC=3–2
+|match_MÚE_MGY=+:-
+|match_MÚE_BSC=4–0
+
+|name_FTC=[[Ferencvárosi TC|Ferencváros]]
+|match_FTC_BTC=3–5
+|match_FTC_MÚE=3–5
+|match_FTC_MGY=2–2
+|match_FTC_BSC=5–1
+
+|name_MGY=[[Műegyetemi AFC|Műegyetem]]
+|match_MGY_BTC=-:+
+|match_MGY_MÚE=3–1
+|match_MGY_FTC=-:+
+|match_MGY_BSC=4–0
+
+|name_BSC=[[Budapesti SC]]
+|match_BSC_BTC=0–5
+|match_BSC_MÚE=2–4
+|match_BSC_FTC=4–5
+|match_BSC_MGY=+:-
+
+|match_MÚE_MGY_note=The games were each evaluated with 0:0 and wins for the opponents of Műegyetem. 
+|match_MGY_BTC_note=MÚE_MGY
+|match_MGY_FTC_note=MÚE_MGY
+|match_BSC_MGY_note=MÚE_MGY
+
+|update=complete|source=[https://www.rsssf.org/tablesh/honghist1900.html rsssf.com]
+}}
+
+==External links==
+* [https://www.rsssf.org/tablesh/honghist1900.html IFFHS link]
+
+{{Borsodi Liga}}
+{{1900–01 in European football (UEFA)}}
+{{1901–02 in European football (UEFA)}}
+
+{{Portal bar|Association football|Hungary}}
+
+{{DEFAULTSORT:1901 Nemzeti Bajnoksag I}}
+[[Category:Nemzeti Bajnokság I seasons]]
+[[Category:1901 in Hungarian football]]
+[[Category:1901–02 in European association football leagues|Hun]]
+[[Category:1902–03 in European association football leagues|Hun]]

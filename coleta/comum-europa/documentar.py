@@ -24,7 +24,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS = ["eng-1", "esp-1", "ita-1", "ger-1", "fra-1", "por-1", "ned-1", "sco-1", "bel-1", "tur-1", "gdr-1", "gre-1", "cze-1", "tch-1", "pol-1", "nor-1", "den-1", "cyp-1", "sui-1", "aut-1"]
+LIGAS = ["eng-1", "esp-1", "ita-1", "ger-1", "fra-1", "por-1", "ned-1", "sco-1", "bel-1", "tur-1", "gdr-1", "gre-1", "cze-1", "tch-1", "pol-1", "nor-1", "den-1", "cyp-1", "sui-1", "aut-1", "hun-1"]
 
 # o que falta em cada liga (manter à mão; a ordem geral está em COMECE-AQUI.md). Rodada de 24/11/2026: nada em aberto na
 # coleta; o que sobrou ou é limite de fonte (LIMITES, fechado) ou está com o agente de revisão (REVISAO)
@@ -228,6 +228,17 @@ LIMITES: dict[str, list[str]] = {
         "Fora do escopo (decisão do Guilherme, 02/12/2026): 1944/45 (interrompido, sem campeão) e, de 1985/86 a 1992/93, o "
         "grupo intermediário com clubes da 2ª divisão (fica só o grupo do título e a 1ª fase).",
     ],
+    "hun-1": [
+        "Sem autores dos gols e cartões (a ESPN e o football-data não têm a liga) e sem datas antes de 2000/01 (o ogol só "
+        "tem os jogos desde então; a RSSSF e a Wikipédia só têm a matriz). Fonte possível: magyarfutball.hu, jogo a jogo.",
+        "Em algumas temporadas antigas a matriz (a mesma na Wikipédia e na RSSSF) não fecha com as tabelas, que concordam "
+        "entre si, por um gol: fica a matriz nos jogos e os números publicados na classificação (observação na linha).",
+        "Fase nacional da era amadora (1908/09, 1922/23 a 1925/26) pela RSSSF, sem data e sem mando.",
+        "Rebaixados sem a marca da Wikipédia (Postás 1905, Phöbus 1938/39, Dorog e Soroksár 1946/47, Vörös Meteor 1973/74, "
+        "SZEOL 1976/77, Gázszer 1998/99): a confirmar se foi fusão ou retirada.",
+        "Fora do escopo (decisão do Guilherme, 09/12/2026): 1914 e 1915 (não oficiais), 1944 e 1956 (abandonados), os "
+        "campeonatos regionais do interior antes de 1926 e 2026/27 (em andamento).",
+    ],
 }
 
 # decisões que a coleta tomou e entregou ao agente de revisão para conferir (não é pendência da coleta)
@@ -348,6 +359,19 @@ REVISAO: dict[str, list[str]] = {
         "2011/12: o Xamax, excluído depois de 18 rodadas, fica sem números na classificação, mas os jogos dele contam para os "
         "adversários (como a tabela da Wikipédia).",
         "W.O. da RSSSF (\"awd 3-0\") com a direção que fecha com a tabela do grupo quando a nota é ambígua (1905/06).",
+    ],
+    "hun-1": [
+        "Identidade pelos links da Wikipédia, com três exceções: o artigo do Dunaújváros PASE (1998) usado para o clube de "
+        "1952 (Dunaferr) em 1969, 1977/78 e de 1998/99 a 2002/03; o \"MOGÜRT\" de 1947/48 ligado à fábrica Ikarus na matriz "
+        "(fica o FőTAXI da tabela); \"FC Nagykanizsa\" e \"Nagykanizsai Olajbányász\" num cadastro (o mesmo time em 1994/95). "
+        "Clubes das regiões anexadas (1938-1944) com o país de hoje; o Kassai AC é o VSS Košice do tch-1.",
+        "W.O. (\"+:-\" na matriz da Wikipédia): 3-0 para o vencedor, sem gols nas tabelas. Placar invertido na matriz só "
+        "quando os dois clubes passam a fechar com as duas tabelas (2 jogos).",
+        "2000/01 e 2001/02: base na matriz da Wikipédia (o ogol não separa as fases), com as datas do ogol pelo par e o "
+        "placar; 1945/46 e 1970: fases pelas tabelas da Wikipédia (grupos, grupo do título e de rebaixamento, confrontos de "
+        "colocação de 1970).",
+        "Era amadora: a fase nacional entra inteira em 1924/25 e 1925/26 (o torneio com os campeões regionais), com os "
+        "clubes do interior no fim da classificação.",
     ],
     "tur-1": [
         "Kayseri: o Kayserispor de 1966 a 2004 está como Kayseri Erciyesspor (troca de nomes de 2004, como na Wikipédia); o "

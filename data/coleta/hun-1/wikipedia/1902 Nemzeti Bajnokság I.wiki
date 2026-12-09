@@ -1,0 +1,111 @@
+{{Infobox football league season
+| image      = 
+| competition                = [[Nemzeti Bajnokság I]]
+| country                    = {{flag|Hungary}}
+| season                     = 1902
+| winners                    = [[Budapesti TC]]
+| relegated                  = 
+| continentalcup1            = 
+| continentalcup1 qualifiers = 
+| continentalcup2            = 
+| continentalcup2 qualifiers = 
+| matches                    = 
+| total goals                = 
+| league topscorer           = 
+| biggest home win           = 
+| biggest away win           = 
+| highest scoring            = 
+| longest wins               = 
+| longest unbeaten           = 
+| longest winless            = 
+| longest losses             = 
+| prevseason                 = [[1901 Nemzeti Bajnokság I|1901]]
+| nextseason                 = [[1903 Nemzeti Bajnokság I|1903]]
+}}
+Statistics of [[Hungarian National Championship I|Nemzeti Bajnokság I]] for the 1902 season.
+
+==Overview==
+It was contested by 5 teams, and [[Budapesti TC]] won the championship.
+
+==League standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|sortable_table=y
+|winpoints=2|use_goal_ratio=y
+
+|team1=BTC|name_BTC=[[Budapesti TC]]
+|team2=FER|name_FER=[[Ferencvárosi TC]]
+|team3=B33|name_B33=[[33 FC]]
+|team4=BSC|name_BSC=[[Budapesti SC]]
+|team5=MAG|name_MAG=[[Magyar Úszó Egylet]]
+
+|win_BTC=7|draw_BTC=1|loss_BTC=0|gf_BTC=31|ga_BTC=4
+|win_FER=4|draw_FER=1|loss_FER=3|gf_FER=14|ga_FER=13
+|win_B33=3|draw_B33=3|loss_B33=2|gf_B33=11|ga_B33=12
+|win_BSC=2|draw_BSC=0|loss_BSC=6|gf_BSC=4|ga_BSC=33
+|win_MAG=1|draw_MAG=1|loss_MAG=6|gf_MAG=7|ga_MAG=8
+
+|col_C=#90EE90|text_C=Champions
+|result1=C
+|col_R=#FFCCCC|text_R=Relegated to [[NB II]]
+|result4=R
+|update=complete|source=[https://www.rsssf.org/tablesh/honghist.html rsssf.com]
+}}
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=33F|team2=BSC|team3=BTC|team4=FTC|team5=MÚE
+
+|name_BTC=[[Budapesti TC]]
+|match_BTC_FTC=5–1
+|match_BTC_33F=2–0
+|match_BTC_BSC=10–0
+|match_BTC_MÚE=2–0
+
+|name_FTC=[[Ferencvárosi TC|Ferencváros]]
+|match_FTC_BTC=0–2
+|match_FTC_33F=3–3
+|match_FTC_BSC=3–0
+|match_FTC_MÚE=+:-
+
+|name_33F=[[33 FC]]
+|match_33F_BTC=2–2
+|match_33F_FTC=2–1
+|match_33F_BSC=2–0
+|match_33F_MÚE=1–1
+
+|name_BSC=[[Budapesti SC]]
+|match_BSC_BTC=1–8
+|match_BSC_FTC=0–4
+|match_BSC_33F=3–1
+|match_BSC_MÚE=+:-
+
+|name_MÚE=[[Magyar Úszó Egylet|Magyar ÚE]]
+|match_MÚE_BTC=-:+
+|match_MÚE_FTC=1–2
+|match_MÚE_33F=-:+
+|match_MÚE_BSC=5–0
+
+|match_FTC_MÚE_note=The matches were each rated 0:0 and victories for the opponents of Magyar ÚE. 
+|match_BSC_MÚE_note=FTC_MÚE
+|match_MÚE_BTC_note=FTC_MÚE
+|match_MÚE_33F_note=FTC_MÚE
+
+|update=complete|source=[https://www.rsssf.org/tablesh/honghist1900.html rsssf.com]
+}}
+
+==References==
+*[https://www.rsssf.org/tablesh/honghist.html Hungary - List of final tables (RSSSF)]
+
+{{Borsodi Liga}}
+{{1901–02 in European football (UEFA)}}
+{{1902–03 in European football (UEFA)}}
+
+{{Portal bar|Association football|Hungary}}
+
+{{DEFAULTSORT:1902 Nemzeti Bajnoksag I}}
+[[Category:Nemzeti Bajnokság I seasons]]
+[[Category:1902 in Hungarian football]]
+[[Category:1901–02 in European association football leagues|Hun]]
+[[Category:1902–03 in European association football leagues|Hun]]

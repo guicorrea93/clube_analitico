@@ -26,6 +26,7 @@ Regras de trabalho, ordem das pendências e como fazer uma liga nova: `coleta/co
 | Campeonato Cipriota | 86 (1934/35–2025/26) | 13465 | 231 | 0 | 46 | 128 / 37 | 0 | [cyp-1](cyp-1.md) |
 | Campeonato Suíço | 127 (1898/99–2025/26) | 21965 | 8232 | 12960 | 66 | 261 / 63 | 0 | [sui-1](sui-1.md) |
 | Campeonato Austríaco | 114 (1911/12–2025/26) | 18673 | 8349 | 12751 | 81 | 239 / 13 | 0 | [aut-1](aut-1.md) |
+| Campeonato Húngaro | 124 (1901–2025/26) | 23938 | 0 | 0 | 115 | 185 / 61 | 0 | [hun-1](hun-1.md) |
 
 ## Pendências de todas as ligas
 
@@ -111,6 +112,11 @@ Nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 - **aut-1:** De 1911/12 a 1915/16 e de 1938/39 a 1942/43, alguns jogos foram decididos fora de campo com o placar de campo valendo para os gols das tabelas: o jogo fica 3-0 para o vencedor (como o ogol registra), com o placar de campo na observação.
 - **aut-1:** Datas: o ogol erra o ano em alguns jogos antigos (corrigidos pela RSSSF); cerca de 280 datas do ogol diferem da RSSSF em dias (a RSSSF às vezes dá a data da rodada) e ficam as do ogol, à espera de uma 3ª fonte.
 - **aut-1:** Fora do escopo (decisão do Guilherme, 02/12/2026): 1944/45 (interrompido, sem campeão) e, de 1985/86 a 1992/93, o grupo intermediário com clubes da 2ª divisão (fica só o grupo do título e a 1ª fase).
+- **hun-1:** Sem autores dos gols e cartões (a ESPN e o football-data não têm a liga) e sem datas antes de 2000/01 (o ogol só tem os jogos desde então; a RSSSF e a Wikipédia só têm a matriz). Fonte possível: magyarfutball.hu, jogo a jogo.
+- **hun-1:** Em algumas temporadas antigas a matriz (a mesma na Wikipédia e na RSSSF) não fecha com as tabelas, que concordam entre si, por um gol: fica a matriz nos jogos e os números publicados na classificação (observação na linha).
+- **hun-1:** Fase nacional da era amadora (1908/09, 1922/23 a 1925/26) pela RSSSF, sem data e sem mando.
+- **hun-1:** Rebaixados sem a marca da Wikipédia (Postás 1905, Phöbus 1938/39, Dorog e Soroksár 1946/47, Vörös Meteor 1973/74, SZEOL 1976/77, Gázszer 1998/99): a confirmar se foi fusão ou retirada.
+- **hun-1:** Fora do escopo (decisão do Guilherme, 09/12/2026): 1914 e 1915 (não oficiais), 1944 e 1956 (abandonados), os campeonatos regionais do interior antes de 1926 e 2026/27 (em andamento).
 
 ## Com o agente de revisão
 
@@ -155,6 +161,10 @@ Decisões da coleta que a revisão confere.
 - **aut-1:** Clubes que o ogol junta num código e a Wikipédia separa (Innsbruck, Klagenfurt, Linz, Nicholson/FC Wien, Reichsbahn/Ostbahn): o importador escolhe o membro que está nas tabelas da temporada (FAMILIAS).
 - **aut-1:** W.O. de mesa com o placar de campo nas tabelas (1911/12 a 1915/16, 1938/39 a 1942/43): fica o 3-0, e o cálculo das tabelas usa os gols de campo (MESA e a regra do 3-0 do ogol). Os demais W.O. pelas notas "awd" da RSSSF, com a nota na observação. O 3-0 do ogol que fecha com as tabelas e difere da matriz da Wikipédia é placar de campo (a matriz troca o mando nesses jogos).
 - **aut-1:** 1935/36: Austria x Libertas não disputado, derrota por 0-0 para os dois; 1941/42: os jogos do Sturm, que desistiu, anulados; 1980/81: a tabela da Wikipédia dá 49 gols sofridos ao Sport-Club (são 69; a soma não fecha).
+- **hun-1:** Identidade pelos links da Wikipédia, com três exceções: o artigo do Dunaújváros PASE (1998) usado para o clube de 1952 (Dunaferr) em 1969, 1977/78 e de 1998/99 a 2002/03; o "MOGÜRT" de 1947/48 ligado à fábrica Ikarus na matriz (fica o FőTAXI da tabela); "FC Nagykanizsa" e "Nagykanizsai Olajbányász" num cadastro (o mesmo time em 1994/95). Clubes das regiões anexadas (1938-1944) com o país de hoje; o Kassai AC é o VSS Košice do tch-1.
+- **hun-1:** W.O. ("+:-" na matriz da Wikipédia): 3-0 para o vencedor, sem gols nas tabelas. Placar invertido na matriz só quando os dois clubes passam a fechar com as duas tabelas (2 jogos).
+- **hun-1:** 2000/01 e 2001/02: base na matriz da Wikipédia (o ogol não separa as fases), com as datas do ogol pelo par e o placar; 1945/46 e 1970: fases pelas tabelas da Wikipédia (grupos, grupo do título e de rebaixamento, confrontos de colocação de 1970).
+- **hun-1:** Era amadora: a fase nacional entra inteira em 1924/25 e 1925/26 (o torneio com os campeões regionais), com os clubes do interior no fim da classificação.
 
 ## Próximas ligas
 

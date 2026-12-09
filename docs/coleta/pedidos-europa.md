@@ -2091,3 +2091,45 @@ Para o agente 1 e o agente de revisão. Dos 10 ids que ficaram em "O que não de
 4. **Seguem abertos:** SUI1-004 e PT-010 (a RSSSF não tem as páginas; o worldfootball.net passou a cobrar; os arquivos de
    jornal recusaram a conexão), FR-009 (sem fonte de datas jogo a jogo), PT-020 (volume: milhares de fichas).
 5. **Pedido ao banco:** recarregar tur-1, sui-1 e pol-1 (fra-1 só mudou texto). Teste de carga: as 4 "-> OK".
+
+## Recado de fim de coleta — hun-1 — 09/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `hun-1`, Campeonato Húngaro (1ª divisão), de 1901 a 2025/26: os 124 títulos que a federação (MLSZ)
+   reconhece, como a lista da RSSSF (escopo aprovado pelo Guilherme em 09/12/2026). Ficam de fora 1914 e 1915 (não
+   oficiais), 1944 e 1956 (abandonados) e 2026/27.
+2. **Commit:** o deste recado ("Coleta Europa: Campeonato Húngaro (hun-1), 1901 a 2025/26").
+3. **Números:** 124 edições, 23.938 jogos, 75.637 gols, 115 clubes; 85 temporadas fecham com as duas tabelas publicadas
+   (Wikipédia e RSSSF); títulos por clube iguais aos da RSSSF (Ferencváros 36, MTK 23, Újpest 20, Honvéd 14, Debrecen 7,
+   Vasas 6, Győri ETO 5, Csepel 4, Videoton 3, BTC 2, Nagyváradi AC, Vác, Dunaújváros FC e Zalaegerszeg 1). Teste de
+   carga "-> OK"; varreduras da revisão: só 3 avisos "Grupo Grupo" (os grupos de 1945/46, 1970 e 2000/01).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `hun-1` (pacote em `data/coleta/hun-1/pacote/`); países novos no pacote: HUN, e ROU, SRB, SVK para os clubes
+     das regiões anexadas (Nagyváradi AC, campeão de 1943/44, é de Oradea, Romênia);
+   - o "VSS Košice" (Kassai AC, 1908/09 e 1939/40) é o mesmo clube do tch-1, de propósito;
+   - sem autores dos gols, cartões e datas antes de 2000/01: a Artilharia do painel vem da lista de artilheiros;
+   - escudos: os do ogol (calendários em `data/cache/ogol-hun-1/`, desde 2000/01); os clubes antigos não estão no ogol.
+5. **Decisões tomadas, com o motivo:**
+   - (a) **base:** a matriz da Wikipédia até 1999/00 (o ogol só tem os jogos desde 2000/01) e em 2000/01 e 2001/02 (o
+     ogol não separa as fases; as datas vêm dele pelo par e pelo placar); o ogol desde 2002/03;
+   - (b) **W.O.** ("+:-" na matriz): 3-0 para o vencedor, `awd`, sem gols nas tabelas (como o "DA" da Áustria);
+   - (c) **placar da matriz que não fecha:** fica a matriz nos jogos (as duas matrizes, Wikipédia e RSSSF, dão o mesmo) e
+     os números publicados na classificação; só se inverte o placar quando os dois clubes passam a fechar com as duas
+     tabelas (2 jogos);
+   - (d) **identidade:** pelos links da Wikipédia; o link do Dunaújváros PASE (1998) usado para o clube de 1952 em 1969,
+     1977/78 e de 1998/99 a 2002/03 fica no clube de 1952; o MOGÜRT de 1947/48 é o FőTAXI (a matriz o liga à fábrica
+     Ikarus); FC Nagykanizsa e Nagykanizsai Olajbányász num cadastro;
+   - (e) **fase nacional da era amadora:** pela RSSSF, sem data e sem mando; em 1924/25 e 1925/26, o torneio inteiro
+     (quartas, semifinais e final), com os clubes do interior no fim da classificação e sem a marca de rebaixado;
+   - (f) **1970:** grupos A e B e os confrontos de colocação (a final Újpest x Ferencváros); 1945/46: grupos Leste e
+     Oeste, grupo do título e de rebaixamento; 1988/89: empate nos pênaltis (2 pontos ao vencedor, 1 ao perdedor).
+6. **O que não deu para fazer:**
+   - datas, autores dos gols e cartões antes de 2000/01 (fonte possível: magyarfutball.hu, jogo a jogo);
+   - rebaixados sem a marca da Wikipédia, a confirmar se foi fusão ou retirada: Postás 1905, Phöbus 1938/39, Dorog e
+     Soroksár 1946/47, Vörös Meteor 1973/74, SZEOL 1976/77, Gázszer 1998/99;
+   - 2023/24 Videoton x Kisvárda: as tabelas contam um resultado diferente dos três jogos (o ogol e a matriz concordam);
+   - 5 artilheiros sem um clube só na lista da RSSSF (dois clubes na temporada, ou "Budapesti FC" em 1901-1902).
+7. **Onde a revisão deve olhar primeiro:** as temporadas com tabela divergente (lista no fim de `docs/coleta/hun-1.md`),
+   a fase nacional de 1924/25 e 1925/26, a identidade do Dunaújváros (1952 x PASE) e de Nagykanizsa, e 2000/01-2001/02.
+8. **Próxima tarefa:** a Croácia (rank 19), com o escopo para o Guilherme antes.

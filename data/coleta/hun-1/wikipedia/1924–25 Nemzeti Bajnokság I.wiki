@@ -1,0 +1,257 @@
+{{Infobox football league season
+| competition        = Nemzeti_Bajnokság_I
+| logo               = 
+| image              = 
+| pixels             = <!-- width of image in pixels (px) -->
+| alt                = 
+| caption            = 
+| season             = 1924–25
+| winners            = [[MTK Hungária FC]]
+| relegated          = [[Zuglói AC|VII. Kerületi SC]]<br>[[Budapesti TC]]
+| continentalcup1    = 
+| continentalcup1qualifiers = 
+| continentalcup2    = 
+| continentalcup2qualifiers = 
+| matches            = 132
+| total goals        = 348
+| average goals      = 
+| best player        = 
+| league topscorer   = 
+| best goalkeeper    = 
+| biggest home win   = 
+| biggest away win   = 
+| highest scoring    = 
+| longest wins       = 
+| longest unbeaten   = 
+| longest winless    = 
+| longest losses     = 
+| highest attendance = 
+| lowest attendance  = 
+| attendance         = 
+| average attendance = 
+| prevseason = [[1923–24 Nemzeti Bajnokság I|1923–24]]
+| nextseason = [[1925–26 Nemzeti Bajnokság I|1925–26]]
+| updated    = 
+}}
+
+Statistics of [[Hungarian National Championship I|Nemzeti Bajnokság I]] for the 1924–25 season.
+
+== Overview ==
+It was contested by 12 teams, and [[MTK Hungária FC]] won the championship.
+
+== League standings ==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=R
+|sortable_table=y
+|winpoints=2|use_goal_ratio=y
+
+|team1=MTK|name_MTK=[[MTK Budapest FC]]
+|team2=FER|name_FER=[[Ferencvárosi TC]]
+|team3=VAS|name_VAS=[[Vasas SC]]
+|team4=III|name_III=[[III. Kerületi TUE]]
+|team5=UTE|name_UTE=[[Újpest FC]]
+|team6=NEM|name_NEM=[[Nemzeti SC]]
+|team7=VÍV|name_VÍV=[[Vívó és Atlétikai Club]]
+|team8=KIS|name_KIS=[[Budapest Honvéd FC|Kispest AC]]
+|team9=BDE|name_BDE=[[Budapesti EAC]]
+|team10=TÖR|name_TÖR=[[Törekvés SE]]
+|team11=VII|name_VII=[[Zuglói AC|VII. Kerületi SC]]
+|team12=BDT|name_BDT=[[Budapesti TC]]
+
+|win_MTK=18|draw_MTK=2|loss_MTK=2|gf_MTK=65|ga_MTK=16
+|win_FER=11|draw_FER=8|loss_FER=3|gf_FER=37|ga_FER=24
+|win_VAS=10|draw_VAS=7|loss_VAS=5|gf_VAS=38|ga_VAS=25
+|win_III=7|draw_III=9|loss_III=6|gf_III=24|ga_III=25
+|win_UTE=7|draw_UTE=8|loss_UTE=7|gf_UTE=29|ga_UTE=18
+|win_NEM=8|draw_NEM=6|loss_NEM=8|gf_NEM=29|ga_NEM=32
+|win_VÍV=7|draw_VÍV=8|loss_VÍV=7|gf_VÍV=19|ga_VÍV=23
+|win_KIS=6|draw_KIS=7|loss_KIS=9|gf_KIS=20|ga_KIS=28
+|win_BDE=7|draw_BDE=4|loss_BDE=11|gf_BDE=21|ga_BDE=45
+|win_TÖR=4|draw_TÖR=8|loss_TÖR=10|gf_TÖR=30|ga_TÖR=34
+|win_VII=4|draw_VII=7|loss_VII=11|gf_VII=23|ga_VII=42
+|win_BDT=3|draw_BDT=6|loss_BDT=13|gf_BDT=13|ga_BDT=36
+
+|col_R=#FFCCCC|text_R=
+|result11=R|result12=R
+|update=complete|source=[https://www.rsssf.org/tablesh/honghist.html rsssf.com]
+}}
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=III|team2=VII|team3=BEAC|team4=BTC|team5=FTC
+|team6=KIS|team7=MTK|team8=NEM|team9=TÖR|team10=ÚJP
+|team11=VAS|team12=VIV
+
+|name_MTK=[[MTK Budapest FC|MTK Budapest]]
+|match_MTK_FTC=11–2
+|match_MTK_VAS=1–0
+|match_MTK_III=2–1
+|match_MTK_ÚJP=1–0
+|match_MTK_NEM=6–2
+|match_MTK_VIV=1–0
+|match_MTK_KIS=2–0
+|match_MTK_BEAC=0–0
+|match_MTK_TÖR=5–1
+|match_MTK_VII=5–1
+|match_MTK_BTC=2–1
+
+|name_FTC=[[Ferencvárosi TC|Ferencváros]]
+|match_FTC_MTK=2–1
+|match_FTC_VAS=1–1
+|match_FTC_III=3–0
+|match_FTC_ÚJP=1–1
+|match_FTC_NEM=2–2
+|match_FTC_VIV=2–0
+|match_FTC_KIS=2–0
+|match_FTC_BEAC=5–0
+|match_FTC_TÖR=1–1
+|match_FTC_VII=3–0
+|match_FTC_BTC=2–0
+
+|name_VAS=[[Vasas SC|Vasas]]
+|match_VAS_MTK=1–2
+|match_VAS_FTC=0–2
+|match_VAS_III=0–0
+|match_VAS_ÚJP=0–3
+|match_VAS_NEM=2–1
+|match_VAS_VIV=2–2
+|match_VAS_KIS=2–1
+|match_VAS_BEAC=3–0
+|match_VAS_TÖR=2–1
+|match_VAS_VII=3–0
+|match_VAS_BTC=3–3
+
+|name_III=[[III. Kerületi TUE|III. Kerület]]
+|match_III_MTK=0–3
+|match_III_FTC=1–1
+|match_III_VAS=1–2
+|match_III_ÚJP=1–0
+|match_III_NEM=2–0
+|match_III_VIV=0–0
+|match_III_KIS=0–2
+|match_III_BEAC=1–0
+|match_III_TÖR=1–1
+|match_III_VII=1–1
+|match_III_BTC=1–1
+
+|name_ÚJP=[[Újpest FC|Újpest]]
+|match_ÚJP_MTK=1–0
+|match_ÚJP_FTC=1–2
+|match_ÚJP_VAS=1–1
+|match_ÚJP_III=1–1
+|match_ÚJP_NEM=1–2
+|match_ÚJP_VIV=0–2
+|match_ÚJP_KIS=1–1
+|match_ÚJP_BEAC=4–0
+|match_ÚJP_TÖR=1–1
+|match_ÚJP_VII=0–2
+|match_ÚJP_BTC=0–0
+
+|name_NEM=[[Nemzeti SC|Nemzeti]]
+|match_NEM_MTK=1–2
+|match_NEM_FTC=0–0
+|match_NEM_VAS=1–2
+|match_NEM_III=2–2
+|match_NEM_ÚJP=0–6
+|match_NEM_VIV=0–0
+|match_NEM_KIS=1–1
+|match_NEM_BEAC=6–2
+|match_NEM_TÖR=1–0
+|match_NEM_VII=2–0
+|match_NEM_BTC=2–1
+
+|name_VIV=[[Vívó és Atlétikai Club|Vivó]]
+|match_VIV_MTK=1–3
+|match_VIV_FTC=0–0
+|match_VIV_VAS=2–1
+|match_VIV_III=0–3
+|match_VIV_ÚJP=0–3
+|match_VIV_NEM=2–0
+|match_VIV_KIS=1–1
+|match_VIV_BEAC=1–1
+|match_VIV_TÖR=2–1
+|match_VIV_VII=2–1
+|match_VIV_BTC=1–0
+
+|name_KIS=[[Budapest Honvéd FC|Kispest]]
+|match_KIS_MTK=0–4
+|match_KIS_FTC=0–1
+|match_KIS_VAS=1–1
+|match_KIS_III=0–3
+|match_KIS_ÚJP=0–0
+|match_KIS_NEM=0–2
+|match_KIS_VIV=0–1
+|match_KIS_BEAC=2–0
+|match_KIS_TÖR=3–1
+|match_KIS_VII=1–0
+|match_KIS_BTC=1–1
+
+|name_BEAC=[[Budapesti EAC]]
+|match_BEAC_MTK=0–2
+|match_BEAC_FTC=1–0
+|match_BEAC_VAS=2–4
+|match_BEAC_III=5–0
+|match_BEAC_ÚJP=1–0
+|match_BEAC_NEM=0–1
+|match_BEAC_VIV=1–0
+|match_BEAC_KIS=3–2
+|match_BEAC_TÖR=0–9
+|match_BEAC_VII=0–2
+|match_BEAC_BTC=0–0
+
+|name_TÖR=[[Törekvés SE|Törekvés]]
+|match_TÖR_MTK=2–2
+|match_TÖR_FTC=0–2
+|match_TÖR_VAS=0–2
+|match_TÖR_III=0–1
+|match_TÖR_ÚJP=1–3
+|match_TÖR_NEM=0–0
+|match_TÖR_VIV=0–0
+|match_TÖR_KIS=1–2
+|match_TÖR_BEAC=1–1
+|match_TÖR_VII=3–2
+|match_TÖR_BTC=3–1
+
+|name_VII=[[Zuglói AC|VII. Kerület]]
+|match_VII_MTK=0–7
+|match_VII_FTC=3–3
+|match_VII_VAS=0–0
+|match_VII_III=1–1
+|match_VII_ÚJP=1–1
+|match_VII_NEM=0–3
+|match_VII_VIV=2–2
+|match_VII_KIS=1–1
+|match_VII_BEAC=2–3
+|match_VII_TÖR=0–1
+|match_VII_BTC=1–0
+
+|name_BTC=[[Budapesti TC]]
+|match_BTC_MTK=0–3
+|match_BTC_FTC=1–0
+|match_BTC_VAS=0–6
+|match_BTC_III=0–3
+|match_BTC_ÚJP=0–1
+|match_BTC_NEM=1–0
+|match_BTC_VIV=1–0
+|match_BTC_KIS=0–1
+|match_BTC_BEAC=0–1
+|match_BTC_TÖR=2–2
+|match_BTC_VII=0–3
+
+|update=complete|source=[https://www.rsssf.org/tablesh/honghist1920.html rsssf.com]
+}}
+
+== References ==
+* [https://www.rsssf.org/tablesh/honghist.html Hungary - List of final tables (RSSSF)]
+
+{{Borsodi Liga}}
+{{1924–25 in Hungarian football}}
+{{1924–25 in European football (UEFA)}}
+
+{{Portal bar|Association football|Hungary}}
+
+{{DEFAULTSORT:1924-25 Nemzeti Bajnoksag I}}
+[[Category:Nemzeti Bajnokság I seasons]]
+[[Category:1924–25 in European association football leagues|Hun]]
+[[Category:1924–25 in Hungarian football]]
