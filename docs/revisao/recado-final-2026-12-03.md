@@ -136,7 +136,22 @@ PARE antes da nca-1. Os 3 revisores acharam os mesmos defeitos no código comum,
 - situacao(): vice só com campeão; classificação pela fase alcançada e pela tabela acumulada (D-02); rebaixado não é quem só foi à repescagem;
 - guardar os calendários do ogol de cada liga (sem eles não há escudo).
 
-URGENTE (errado no ar): Guatemala com 37 vices errados (GUA1-001, 002); Costa Rica (CRC1-001 a 004); El Salvador (SLV1-001, espera a D-43; SLV1-002); EUA (USA1-001, 002); México (MEX1-001); Canadá (CAN1-001, 002); Trinidad e Tobago (TRI1-001 a 005); Curaçao (CUW1-001, 002); Jamaica (JAM1-001 a 003); Suriname (SUR1-001, 002).
+URGENTE (errado no ar): Guatemala com 37 vices errados (GUA1-001, 002); Costa Rica (CRC1-001 a 004); El Salvador (SLV1-001, pela D-43; SLV1-002); EUA (USA1-001, 002); México (MEX1-001); Canadá (CAN1-001, 002); Trinidad e Tobago (TRI1-001 a 005); Curaçao (CUW1-001, 002); Jamaica (JAM1-001 a 003); Suriname (SUR1-001, 002).
+
+Decisões que já valiam (docs/revisao/decisoes-guilherme.md, "Respostas do Guilherme (04/12/2026)"):
+- D-31: A. Edição sem campeão não tem vice nem pódio, só a nota (MEX1-001, CUW1-002 e os outros da D-31).
+- D-30: A. Edições de 2026 terminadas entram já, com a fonte que tiver o ano inteiro; no Haiti (Clôture 2025/26, HAI1-003), só com uma 2ª fonte.
+- D-29 a: regra nova de identidade (vale para todas as coletas): mudança de cidade do mesmo clube = mesmo clube, com a cidade de cada época na observação; compra de vaga ou de franquia que cria time novo, e refundação = outro clube; troca só de nome ou de sociedade na mesma cidade = mesmo clube; fusão = continuação quando o clube resultante assume a história de um dos dois, senão clube novo. O item 2.2 do docs/coleta/plano-de-coleta.md ainda diz que toda mudança de cidade gera outro clube; vale a D-29 a.
+Decisões respondidas em 09/12 ("Respostas do Guilherme (09/12/2026)"), ids liberados:
+- D-43: A. El Salvador, Clausura 2020: sem campeão (como o Clausura 2023), com nota, e sem vice (SLV1-001).
+- D-41: B. Trinidad e Tobago 1982 e 1983: Defence Force (liga da federação), ASL Sports na observação. Muda a decisão de 02/12, pela prova nova da RSSSF (TRI1-008).
+- D-29 d: A. Atlante e Necaxa: um clube só cada, com a cidade de cada época (MEX1-011).
+- D-29 g: A. Hércules de 2025 (vaga do Once Deportivo) separado do campeão de 1927-1930; o escudo de 1904 sai do clube de 2025 (SLV1-009).
+- D-32 a: B. México, torneios curtos: ordem por fase alcançada em todos, como a D-02 (MEX1-006).
+- D-33: A. Artilheiro da MLS só da fase regular, a Chuteira de Ouro oficial (USA1-010).
+- D-42: A. Haiti 1996: Aigle Noir, como está, com a divergência na observação (HAI1-004).
+- D-65: Toronto Metros-Croatia e Toronto Blizzard juntos (USA1-012); ASL com os nomes de época "New York Giants (1923)" e "New York Nationals" (USA1-013); Honduras: Progreso = Honduras Progreso (HON1-004).
+Nenhum id seu espera decisão agora. No plano, a tabela "Numeração das decisões" traduz os ids do revisor (D-CCA-x, D-CCC-0x...) para estes números.
 
 O resto pode esperar: siga o plano de cima para baixo. Ao terminar cada bloco, rode as varreduras e escreva os ids corrigidos no seu arquivo de pedidos em docs/coleta/.
 ```
