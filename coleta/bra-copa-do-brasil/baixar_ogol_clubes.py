@@ -33,5 +33,9 @@ if __name__ == "__main__":
         saida[id_ogol] = ficha
         if i % 25 == 0:
             print(i, len(ids), ficha, flush=True)
-    (PASTA / "clubes.json").write_text(json.dumps(saida, ensure_ascii=False, indent=1), encoding="utf-8")
+    # fichas dadas à mão, de clubes que o ogol não tem (com "observacao", ex.: "ec-operario-mt"): ficam
+    arq = PASTA / "clubes.json"
+    antes = json.loads(arq.read_text(encoding="utf-8")) if arq.exists() else {}
+    saida.update({k: v for k, v in antes.items() if k not in saida and v.get("observacao")})
+    arq.write_text(json.dumps(saida, ensure_ascii=False, indent=1), encoding="utf-8")
     print(len(saida), "clubes;", sum(1 for f in saida.values() if not f["uf"]), "sem UF")

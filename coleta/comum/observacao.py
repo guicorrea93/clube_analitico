@@ -90,7 +90,16 @@ def limpar_gols_texto(texto: str) -> str:
     t = (texto or "").strip()
     if re.match(r"^\[[a-z*]\]", t):   # só a nota, sem autores
         return ""
-    m = re.search(r"\s(?:\[[a-z*]\]|\(\*\)|- [A-Z])", t)
+    # data no lugar dos autores ("[Sep 19]", "[Feb 04 and 11]"): o resto é a nota de outra coluna da página (C 2001, Copa 1998)
+    # (só os meses: "[Tom 40]" é o autor do gol, Copa 2018)
+    if re.match(r"^\[(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d{1,2}(?: and \d{1,2})?\]", t):
+        return ""
+    t = t.replace("(own goal)", "(contra)")
+    t = re.sub(r"\s+GRUPO [A-Z]\d+\b.*$", "", t)   # título do grupo seguinte colado no último jogo (D 2015)
+    # rodapé numerado ("[3] Played in Belém-PA.", D 2011), coluna de nota colada depois de muitos espaços (C 2003) e
+    # colchete com frase em inglês ("[Paraná and América-RN qualified ...]", "[Aparecidense was expelled ...]") (QC-007)
+    m = (re.search(r"\s(?:\[[a-z*]\]|\[\d+\]|\(\*\)|- [A-Z])|\s{6,}", t)
+         or re.search(r"\s*\[[^\]]*\b(?:qualified|were|was|result stood|expelled)\b", t))
     if m:
         t = t[:m.start()].strip()
         if t.startswith("[") and t.count("[") > t.count("]"):

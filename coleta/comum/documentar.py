@@ -34,7 +34,8 @@ COMPETICOES = ["bra-serie-c", "bra-serie-d", "bra-copa-do-brasil", "bra-sp-1", "
 PENDENCIAS: dict[str, list[str]] = {
     "bra-serie-c": [
         "Revisão de 03/12, feita em 09/12: RC4-012 (o Operário de Várzea Grande do Módulo Branco de 1987 é o CEOV, "
-        "MANUAL_BOLA). Ficam: RC4-011 (Mixto 0x0 Sobradinho em 25/10/1987, fora de ordem no Bola: observação no jogo até "
+        "MANUAL_BOLA); QC-007 (textos de gols); 1999: os dois jogos da 2ª fase de 07/11 que a página diz anulados "
+        "(Anapolina 2-0 São Raimundo, Brasil 0-1 Serra) saem (JOGOS_FORA). Ficam: RC4-011 (Mixto 0x0 Sobradinho em 25/10/1987, fora de ordem no Bola: observação no jogo até "
         "uma 2ª fonte), QC-012 (16 placares, só com 4ª fonte), SC-016 (3 jogos de 1992 e 1994, D-13: o jornal) e CL-028 "
         "(pacote certo; o banco sai na recarga do agente 1).",
         "Achados da revisão SC-001 a SC-023 e CL-002/CL-004/CL-005/CL-012: tratados (docs/coleta/pedidos.md, partes 2 e 4, "
@@ -48,6 +49,12 @@ PENDENCIAS: dict[str, list[str]] = {
         "Cartões: só jogo a jogo, pela ficha do ogol (prioridade baixa).",
     ],
     "bra-copa-do-brasil": [
+        "2026 incluída em 09/12/2026 (final em 06/12, Grêmio 1-2 Palmeiras): a página da RSSSF (atualizada em 14/07) vai até "
+        "a 5ª fase; oitavas, quartas, semifinais e final só do ogol (155 jogos, 126 clubes); campeão conferido com a "
+        "Wikipédia pt (a lista da RSSSF, cbrcamp.htm, ainda não tem 2026). Quando a RSSSF completar a página, baixar de novo "
+        "(baixar_rsssf.py 2026 --de-novo) e reimportar.",
+        "Revisão de 03/12: RC4-001 feito no bloco \"Errado no ar\"; QC-007 (notas em inglês nos textos de gols de C, D e "
+        "Copa: observacao.limpar_gols_texto) feito em 09/12; CB-005 (1990 e 1991) espera o jornal (D-13).",
         "Achados da revisão CB-001 a CB-015: tratados (docs/coleta/pedidos.md, partes 1 e 4). Plano da revisão (24/11): "
         "QC-005, QC-004 (datas_corrigidas.csv), CB-007 e QC-008 (D-14 C), CL-028 (Alegrense). A revisão ainda não reconferiu.",
         "Jogo preliminar de 1999: entrou Náutico 0-1 Santa Cruz em 28/01/1999, pelo Futebol Nacional (D-14 C); a Wikipédia "

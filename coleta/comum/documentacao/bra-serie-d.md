@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 18, de 2009 a 2026.
-- **Jogos:** 6032; **gols:** 14536; **gols com autor:** 11227 (77%); **cartões:** 0.
+- **Jogos:** 6032; **gols:** 14536; **gols com autor:** 11255 (77%); **cartões:** 0.
 - **Clubes:** 333; **artilheiros:** 18 temporadas com artilheiro (23 linhas, com empates).
 - **Classificação final:** 18 temporadas; **rodada a rodada:** 0 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1541 linhas.
@@ -32,7 +32,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|
 | 2000s | 158 | 100% | 100% | 72% | 0% | 0% | 0% | 91% | 0.0 |
-| 2010s | 2188 | 100% | 99% | 57% | 0% | 0% | 0% | 88% | 0.0 |
+| 2010s | 2188 | 100% | 99% | 57% | 0% | 0% | 0% | 89% | 0.0 |
 | 2020s | 3686 | 100% | 100% | 51% | 0% | 0% | 0% | 70% | 0.0 |
 
 **Fonte de cada jogo:** RSSSF Brasil: 4929; ogol: 1103.

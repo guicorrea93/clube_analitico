@@ -265,42 +265,42 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0177,América-SP,Cris,87,,normal,RSSSF
 1999-0179,Rio Branco-PR,Pachequinho,59,,normal,RSSSF
 1999-0179,Figueirense,Alexandre Rosa,10,,normal,RSSSF
-1999-0215,Fluminense,Roni,,,normal,RSSSF
-1999-0215,Fluminense,Yan,,,normal,RSSSF
-1999-0215,Náutico,Célio Jacaré,,,normal,RSSSF
-1999-0216,Serra,Agnaldo,11,,normal,RSSSF
-1999-0216,Serra,Joélson,20,,normal,RSSSF
-1999-0216,Serra,Índio,59,,normal,RSSSF
-1999-0216,Serra,Sharlei,69,,normal,RSSSF
-1999-0216,São Raimundo,Luís Cláudio,42,,normal,RSSSF
-1999-0216,São Raimundo,Marcelo Araxá,77,,normal,RSSSF
-1999-0216,São Raimundo,Jeremias,93,,normal,RSSSF
-1999-0218,Náutico,Célio Jacaré,,,normal,RSSSF
-1999-0218,Náutico,Alex Carioca,,,normal,RSSSF
-1999-0218,Náutico,Luís Carlos Oliveira,,,normal,RSSSF
-1999-0218,Náutico,Silvério,,,contra,RSSSF
-1999-0218,Serra,Agnaldo,,,normal,RSSSF
+1999-0213,Fluminense,Roni,,,normal,RSSSF
+1999-0213,Fluminense,Yan,,,normal,RSSSF
+1999-0213,Náutico,Célio Jacaré,,,normal,RSSSF
+1999-0214,Serra,Agnaldo,11,,normal,RSSSF
+1999-0214,Serra,Joélson,20,,normal,RSSSF
+1999-0214,Serra,Índio,59,,normal,RSSSF
+1999-0214,Serra,Sharlei,69,,normal,RSSSF
+1999-0214,São Raimundo,Luís Cláudio,42,,normal,RSSSF
+1999-0214,São Raimundo,Marcelo Araxá,77,,normal,RSSSF
+1999-0214,São Raimundo,Jeremias,93,,normal,RSSSF
+1999-0216,Náutico,Célio Jacaré,,,normal,RSSSF
+1999-0216,Náutico,Alex Carioca,,,normal,RSSSF
+1999-0216,Náutico,Luís Carlos Oliveira,,,normal,RSSSF
+1999-0216,Náutico,Silvério,,,contra,RSSSF
+1999-0216,Serra,Agnaldo,,,normal,RSSSF
+1999-0217,São Raimundo,Niltinho,,,normal,RSSSF
+1999-0217,São Raimundo,Niltinho,,,normal,RSSSF
+1999-0217,Náutico,Alex Carioca,,,normal,RSSSF
+1999-0218,Fluminense,Yan,42,,normal,RSSSF
+1999-0218,Serra,Joelson,31,,normal,RSSSF
+1999-0218,Serra,Agnaldo,66,,normal,RSSSF
+1999-0219,Náutico,Marquinhos,,,normal,RSSSF
+1999-0219,São Raimundo,Neto,,,normal,RSSSF
 1999-0219,São Raimundo,Niltinho,,,normal,RSSSF
-1999-0219,São Raimundo,Niltinho,,,normal,RSSSF
-1999-0219,Náutico,Alex Carioca,,,normal,RSSSF
-1999-0220,Fluminense,Yan,42,,normal,RSSSF
-1999-0220,Serra,Joelson,31,,normal,RSSSF
-1999-0220,Serra,Agnaldo,66,,normal,RSSSF
-1999-0221,Náutico,Marquinhos,,,normal,RSSSF
-1999-0221,São Raimundo,Neto,,,normal,RSSSF
-1999-0221,São Raimundo,Niltinho,,,normal,RSSSF
-1999-0222,Serra,Indio,17,,normal,RSSSF
-1999-0222,Serra,Betinho,62,,normal,RSSSF
-1999-0222,Fluminense,Émerson,31,,normal,RSSSF
-1999-0222,Fluminense,Marco Brito,42,,normal,RSSSF
-1999-0223,Náutico,Joelson,,,normal,RSSSF
-1999-0224,Fluminense,Roger Flores,,,normal,RSSSF
-1999-0224,Fluminense,Magno Alves,,,normal,RSSSF
-1999-0225,Náutico,Rogério Mendonça,,,normal,RSSSF
-1999-0225,Fluminense,Roger Flores,,,normal,RSSSF
-1999-0225,Fluminense,Roger Flores,,,normal,RSSSF
-1999-0226,São Raimundo,Neto,26,,normal,RSSSF
-1999-0226,São Raimundo,Guará,62,,normal,RSSSF
+1999-0220,Serra,Indio,17,,normal,RSSSF
+1999-0220,Serra,Betinho,62,,normal,RSSSF
+1999-0220,Fluminense,Émerson,31,,normal,RSSSF
+1999-0220,Fluminense,Marco Brito,42,,normal,RSSSF
+1999-0221,Náutico,Joelson,,,normal,RSSSF
+1999-0222,Fluminense,Roger Flores,,,normal,RSSSF
+1999-0222,Fluminense,Magno Alves,,,normal,RSSSF
+1999-0223,Náutico,Rogério Mendonça,,,normal,RSSSF
+1999-0223,Fluminense,Roger Flores,,,normal,RSSSF
+1999-0223,Fluminense,Roger Flores,,,normal,RSSSF
+1999-0224,São Raimundo,Neto,26,,normal,RSSSF
+1999-0224,São Raimundo,Guará,62,,normal,RSSSF
 2002-0112,Tocantins-MA,Marquinho,,,normal,RSSSF
 2002-0112,Tocantins-MA,Guma,,,normal,RSSSF
 2002-0112,Imperatriz,Adailson,,,normal,RSSSF
@@ -426,7 +426,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0108,Americano-RJ,Wéderson,,,normal,RSSSF
 2003-0108,Americano-RJ,Laerte,,,normal,RSSSF
 2003-0116,Olaria,Bil,,,normal,RSSSF
-2003-0116,Olaria,Carlos Eduardo,,,normal,RSSSF
+2003-0116,Olaria,Carlos Eduardo,,,contra,RSSSF
 2003-0117,Cabofriense,Gil Bala,,,normal,RSSSF
 2003-0117,Cabofriense,Everton,,,normal,RSSSF
 2003-0117,Cabofriense,Guto,,,normal,RSSSF

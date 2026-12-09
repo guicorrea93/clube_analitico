@@ -4,11 +4,11 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 1. O que temos
 
-- **Edições:** 37, de 1989 a 2025.
-- **Jogos:** 4010; **gols:** 10639; **gols com autor:** 5764 (54%); **cartões:** 0.
-- **Clubes:** 399; **artilheiros:** 37 temporadas com artilheiro (62 linhas, com empates).
-- **Classificação final:** 37 temporadas; **rodada a rodada:** 0 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 122 linhas.
+- **Edições:** 38, de 1989 a 2026.
+- **Jogos:** 4165; **gols:** 10969; **gols com autor:** 6006 (55%); **cartões:** 0.
+- **Clubes:** 416; **artilheiros:** 38 temporadas com artilheiro (63 linhas, com empates).
+- **Classificação final:** 38 temporadas; **rodada a rodada:** 0 temporadas.
+- **Tabelas publicadas guardadas para conferência:** 154 linhas.
 - **No banco (`db/futebol.db`):** sim (37 edições, 4010 jogos).
 - **Observação da competição:** Copa nacional disputada desde 1989. A Taça Brasil (1959-1968) já está no banco como parte da Série A.
 
@@ -20,7 +20,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 61 tabelas fecham com os jogos e 0 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 77 tabelas fecham com os jogos e 0 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: nenhuma.
 - Temporadas sem tabela para conferir: 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2020, 2021, 2022, 2023, 2024.
 - Temporadas com menos jogos do que o ogol: 1989 (61 de 62), 1995 (69 de 70), 1996 (70 de 78), 1997 (78 de 86), 1998 (75 de 82), 1999 (117 de 126), 2000 (129 de 136), 2001 (117 de 126), 2002 (117 de 126), 2003 (117 de 126), 2004 (114 de 126), 2005 (117 de 126), 2006 (113 de 126), 2007 (115 de 126), 2008 (110 de 126), 2009 (115 de 126), 2010 (116 de 126), 2011 (111 de 126), 2012 (112 de 126), 2013 (158 de 172), 2014 (159 de 172), 2015 (158 de 172), 2016 (162 de 170).
@@ -35,9 +35,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 719 | 100% | 53% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1164 | 100% | 53% | 0% | 0% | 0% | 0% | 47% | 0.0 |
 | 2010s | 1336 | 100% | 100% | 0% | 0% | 0% | 0% | 73% | 0.0 |
-| 2020s | 730 | 100% | 100% | 0% | 72% | 72% | 0% | 98% | 0.0 |
+| 2020s | 885 | 100% | 100% | 0% | 59% | 59% | 0% | 94% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 3907; ogol: 102; Futebol Nacional: 1.
+**Fonte de cada jogo:** RSSSF Brasil: 4033; ogol: 131; Futebol Nacional: 1.
 
 ## 5. Formato ao longo do tempo
 
@@ -55,21 +55,22 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2016: 86 clubes
 - 2017 a 2020: 91 clubes
 - 2021 a 2025: 92 clubes
+- 2026: 126 clubes
 
 **Pontos por vitória:**
 
 - 1989 a 1994: 2
-- 1995 a 2025: 3
+- 1995 a 2026: 3
 
 **Nome oficial:**
 
-- 1989 a 2025: Copa do Brasil
+- 1989 a 2026: Copa do Brasil
 
 **Formato de cada edição** (fases na ordem; grupos; mata-mata):
 
-- 1989 a 2025: mata-mata
+- 1989 a 2026: mata-mata
 
-**Fases que aparecem** (número de temporadas): Primeira fase (37); Oitavas de final (37); Quartas de final (37); Semifinal (37); Final (37); Segunda fase (30); Terceira fase (14); Fase preliminar (5); Quarta fase (4).
+**Fases que aparecem** (número de temporadas): Primeira fase (38); Oitavas de final (38); Quartas de final (38); Semifinal (38); Final (38); Segunda fase (31); Terceira fase (15); Fase preliminar (5); Quarta fase (5); Quinta fase (1).
 
 **Observações das edições:**
 
@@ -82,8 +83,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Cruzeiro: 6
 - Grêmio: 5
 - Flamengo: 5
+- Palmeiras: 5
 - Corinthians: 4
-- Palmeiras: 4
 - Atlético-MG: 2
 - Criciúma: 1
 - Internacional: 1
@@ -220,6 +221,8 @@ Registradas nos módulos de `coleta/bra-copa-do-brasil/`; cada uma também apare
 
 ## 9. Pendências e próximos passos
 
+- 2026 incluída em 09/12/2026 (final em 06/12, Grêmio 1-2 Palmeiras): a página da RSSSF (atualizada em 14/07) vai até a 5ª fase; oitavas, quartas, semifinais e final só do ogol (155 jogos, 126 clubes); campeão conferido com a Wikipédia pt (a lista da RSSSF, cbrcamp.htm, ainda não tem 2026). Quando a RSSSF completar a página, baixar de novo (baixar_rsssf.py 2026 --de-novo) e reimportar.
+- Revisão de 03/12: RC4-001 feito no bloco "Errado no ar"; QC-007 (notas em inglês nos textos de gols de C, D e Copa: observacao.limpar_gols_texto) feito em 09/12; CB-005 (1990 e 1991) espera o jornal (D-13).
 - Achados da revisão CB-001 a CB-015: tratados (docs/coleta/pedidos.md, partes 1 e 4). Plano da revisão (24/11): QC-005, QC-004 (datas_corrigidas.csv), CB-007 e QC-008 (D-14 C), CL-028 (Alegrense). A revisão ainda não reconferiu.
 - Jogo preliminar de 1999: entrou Náutico 0-1 Santa Cruz em 28/01/1999, pelo Futebol Nacional (D-14 C); a Wikipédia pt dá o mando ao contrário (Santa Cruz 1-0). Conferir no Diario de Pernambuco de 29/01/1999 só se o Guilherme pedir.
 - CB-005 (D-13): 1990 (volta Santa Cruz x América-RN) e 1991 (Vitória x Remo) ficam como estão até um jornal da época.

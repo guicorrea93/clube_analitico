@@ -45,7 +45,7 @@ Guaratinguetá em 2016 e Luverdense em 2019, que não jogaram a D).
 | 1996 | RSSSF + ogol | 59 | 227 (227) | 598 | 0 | 15 / 1 | Vila Nova-GO | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF + ogol | 64 | 260 (259) | 634 | 0 | 17 / 2 | Sampaio Corrêa | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF + ogol | 65 | 388 (387) | 1035 | 0 | 15 / 0 | Avaí | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF + ogol | 36 | 226 (224) | 618 | 174 | 5 / 2 | Fluminense | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF + ogol | 36 | 224 (224) | 615 | 174 | 5 / 2 | Fluminense | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2000 |  | 53 | 398 (0) | 1092 | 0 | 16 / 0 | J.Malucelli | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 65 | 412 (412) | 1124 | 0 | 15 / 0 | Paulista | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 61 | 244 (244) | 595 | 28 | 16 / 1 | Brasiliense | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
@@ -231,10 +231,10 @@ Guaratinguetá em 2016 e Luverdense em 2019, que não jogaram a D).
 - tabela publicada x jogos — Primeira fase / Grupo C: Fluminense-BA tabela [10, 1, 1, 8, 8, 25] jogos [10, 1, 1, 8, 7, 25] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / Grupo D: Villa Nova-MG tabela [10, 5, 3, 2, 13, 10] jogos [10, 5, 3, 2, 13, 7] — placar diverge entre RSSSF e ogol em Villa Nova-MG x Anapolina (1-0 x None-None) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Primeira fase / Grupo D: Anapolina tabela [10, 4, 2, 4, 11, 9] jogos [10, 4, 2, 4, 8, 9] — placar diverge entre RSSSF e ogol em Villa Nova-MG x Anapolina (1-0 x None-None) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- jogo da página que fica de fora (1): Anapolina 2-0 São Raimundo — jogo da 2ª fase anulado (jogadores irregulares na 1ª fase)
+- jogo da página que fica de fora (1): Brasil 0-1 Serra (SE) — jogo da 2ª fase anulado (jogadores irregulares na 1ª fase)
 - placar diferente no ogol — Ji-Paraná x Ypiranga-AP (1999-09-09): RSSSF 1-2, ogol 1-1; fica o da RSSSF
 - jogo só no ogol, incluído em First Phase / Grupo A: Ji-Paraná 0-2 São Raimundo (1999-10-03)
-- só na RSSSF (não achado no ogol): Anapolina 2-0 São Raimundo (1999-11-07)
-- só na RSSSF (não achado no ogol): Brasil de Pelotas 0-1 Serra (1999-11-07)
 
 ### 2000
 

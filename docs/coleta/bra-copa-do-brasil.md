@@ -60,6 +60,7 @@ até 10 dias de diferença), vale o ogol: a RSSSF escreve o confronto do ponto d
 | 2023 | RSSSF + ogol | 92 | 122 (122) | 304 | 291 | 0 / 0 | São Paulo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2024 | RSSSF + ogol | 92 | 122 (122) | 267 | 252 | 0 / 0 | Flamengo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2025 | RSSSF + ogol | 92 | 122 (122) | 290 | 286 | 31 / 0 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2026 | RSSSF + ogol | 126 | 155 (155) | 330 | 242 | 16 / 0 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 
 ## Conferência e correções, ano a ano
 
@@ -457,6 +458,41 @@ até 10 dias de diferença), vale o ogol: a RSSSF escreve o confronto do ponto d
 
 - 60 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
 - fases pela chave do mata-mata (Primeira fase 40 / Segunda fase 20 / Terceira fase 16 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: Final → Oitavas de final (16)
+
+### 2026
+
+- 55 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
+- jogo só no ogol, incluído em Fifth Stage / Grupo 10: Vasco 0-0 Fluminense (2026-08-01)
+- jogo só no ogol, incluído em Oitavas de final: Atlético-MG 0-0 Juventude (2026-08-01)
+- jogo só no ogol, incluído em Fifth Stage / Grupo 10: Santos 0-0 Remo (2026-08-02)
+- jogo só no ogol, incluído em Fifth Stage / Grupo 10: Palmeiras 3-0 Fortaleza (2026-08-02)
+- jogo só no ogol, incluído em Oitavas de final: Mirassol 1-1 Grêmio (2026-08-02)
+- jogo só no ogol, incluído em Oitavas de final: Chapecoense 0-0 Cruzeiro (2026-08-02)
+- jogo só no ogol, incluído em Fifth Stage / Grupo 10: Internacional 2-0 Corinthians (2026-08-02)
+- jogo só no ogol, incluído em Fifth Stage / Grupo 9: Athletico-PR 2-0 Vitória (2026-08-04)
+- jogo só no ogol, incluído em Oitavas de final: Juventude 0-1 Atlético-MG (2026-08-04)
+- jogo só no ogol, incluído em Fifth Stage / Grupo 10: Remo 0-1 Santos (2026-08-05)
+- jogo só no ogol, incluído em Oitavas de final: Cruzeiro 2-0 Chapecoense (2026-08-05)
+- jogo só no ogol, incluído em Oitavas de final: Grêmio 1-0 Mirassol (2026-08-05)
+- jogo só no ogol, incluído em Fifth Stage / Grupo 10: Fluminense 1-3 Vasco (2026-08-06)
+- jogo só no ogol, incluído em Fifth Stage / Grupo 10: Fortaleza 3-2 Palmeiras (2026-08-06)
+- jogo só no ogol, incluído em Fifth Stage / Grupo 10: Corinthians 2-1 Internacional (2026-08-07)
+- jogo só no ogol, incluído em Fifth Stage / Grupo 9: Vitória 4-0 Athletico-PR (2026-08-07)
+- jogo só no ogol, incluído em Fifth Stage / Grupo 9: Cruzeiro 1-1 Atlético-MG (2026-08-26)
+- jogo só no ogol, incluído em Quartas de final: Vasco 1-0 Vitória (2026-08-27)
+- jogo só no ogol, incluído em Fifth Stage / Grupo 10: Palmeiras 3-0 Santos (2026-08-27)
+- jogo só no ogol, incluído em Quartas de final: Internacional 0-0 Grêmio (2026-08-28)
+- jogo só no ogol, incluído em Fifth Stage / Grupo 9: Atlético-MG 2-1 Cruzeiro (2026-09-02)
+- jogo só no ogol, incluído em Quartas de final: Vitória 0-2 Vasco (2026-09-03)
+- jogo só no ogol, incluído em Fifth Stage / Grupo 10: Santos 0-0 Palmeiras (2026-09-03)
+- jogo só no ogol, incluído em Quartas de final: Grêmio 3-1 Internacional (2026-09-04)
+- jogo só no ogol, incluído em Fifth Stage / Grupo 10: Palmeiras 1-0 Vasco (2026-11-01)
+- jogo só no ogol, incluído em Fifth Stage / Grupo 9: Grêmio 2-0 Atlético-MG (2026-11-01)
+- jogo só no ogol, incluído em Fifth Stage / Grupo 9: Atlético-MG 1-1 Grêmio (2026-11-07)
+- jogo só no ogol, incluído em Fifth Stage / Grupo 10: Vasco 2-1 Palmeiras (2026-11-08)
+- jogo só no ogol, incluído em Final: Grêmio 1-2 Palmeiras (2026-12-06)
+- 1 disputas de pênaltis tiradas do placar do ogol ou da nota da página (revisão CB-008)
+- fases pela chave do mata-mata (Primeira fase 14 / Segunda fase 44 / Terceira fase 24 / Quarta fase 12 / Quinta fase 16 / Oitavas de final 8 / Quartas de final 4 / Semifinal 2 / Final 1 confrontos); mudaram: Fifth Stage → Quinta fase (32); Fifth Stage → Oitavas de final (10); Fifth Stage → Quartas de final (4); Fifth Stage → Semifinal (4)
 
 ## Identidade dos clubes
 

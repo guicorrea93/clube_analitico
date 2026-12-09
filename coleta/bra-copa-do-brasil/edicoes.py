@@ -2,7 +2,7 @@
 
 A Copa do Brasil existe desde 1989 (a Taça Brasil, de 1959 a 1968, já está no banco como Série A).
 Lista de edições e campeões: RSSSF Brasil (cbrcamp.htm) e Wikipédia em português ("Copa do Brasil de Futebol"):
-37 edições, de 1989 a 2025.
+38 edições, de 1989 a 2026 (2026 terminou em dezembro; incluída em 09/12/2026).
 """
 from __future__ import annotations
 
@@ -14,7 +14,7 @@ PASTA_DADOS = RAIZ / "data" / "coleta" / SLUG
 PACOTE = PASTA_DADOS / "pacote"
 RELATORIO = RAIZ / "docs" / "coleta" / f"{SLUG}.md"
 
-ANOS = list(range(1989, 2026))
+ANOS = list(range(1989, 2027))
 
 NOME_OFICIAL: dict[int, str] = {}
 NOME_PADRAO = "Copa do Brasil"

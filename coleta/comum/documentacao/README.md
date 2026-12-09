@@ -6,9 +6,9 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 | Competição | Temporadas | Jogos | Gols c/ autor | Cartões | Clubes | Tabelas ok / div. | No banco | Pendências | Ficha |
 |---|---|---|---|---|---|---|---|---|---|
-| Campeonato Brasileiro Série C | 39 (1981–2026) | 8705 | 6051 | 0 | 379 | 417 / 31 | não | 3 | [bra-serie-c](bra-serie-c.md) |
-| Campeonato Brasileiro Série D | 18 (2009–2026) | 6032 | 11227 | 0 | 333 | 429 / 6 | não | 2 | [bra-serie-d](bra-serie-d.md) |
-| Copa do Brasil | 37 (1989–2025) | 4010 | 5764 | 0 | 399 | 61 / 0 | sim (37 edições, 4010 jogos) | 4 | [bra-copa-do-brasil](bra-copa-do-brasil.md) |
+| Campeonato Brasileiro Série C | 39 (1981–2026) | 8703 | 6051 | 0 | 379 | 417 / 31 | não | 3 | [bra-serie-c](bra-serie-c.md) |
+| Campeonato Brasileiro Série D | 18 (2009–2026) | 6032 | 11255 | 0 | 333 | 429 / 6 | não | 2 | [bra-serie-d](bra-serie-d.md) |
+| Copa do Brasil | 38 (1989–2026) | 4165 | 6006 | 0 | 416 | 77 / 0 | sim (37 edições, 4010 jogos) | 6 | [bra-copa-do-brasil](bra-copa-do-brasil.md) |
 | Campeonato Paulista | 135 (1902–2026) | 21849 | 6405 | 0 | 112 | 222 / 120 | não | 4 | [bra-sp-1](bra-sp-1.md) |
 | Campeonato Paulista Série A2 | 80 (1947–2026) | 9214 | 4526 | 0 | 184 | 135 / 30 | não | 5 | [bra-sp-2](bra-sp-2.md) |
 | Campeonato Carioca | 129 (1906–2026) | 14054 | 3383 | 0 | 84 | 229 / 119 | sim (129 edições, 14125 jogos) | 3 | [bra-rj-1](bra-rj-1.md) |
@@ -29,11 +29,13 @@ Fora das fichas: `bra-serie-a-artilheiros` (artilheiros oficiais da Série A, 19
 
 ## Pendências de todas as competições
 
-- **bra-serie-c:** Revisão de 03/12, feita em 09/12: RC4-012 (o Operário de Várzea Grande do Módulo Branco de 1987 é o CEOV, MANUAL_BOLA). Ficam: RC4-011 (Mixto 0x0 Sobradinho em 25/10/1987, fora de ordem no Bola: observação no jogo até uma 2ª fonte), QC-012 (16 placares, só com 4ª fonte), SC-016 (3 jogos de 1992 e 1994, D-13: o jornal) e CL-028 (pacote certo; o banco sai na recarga do agente 1).
+- **bra-serie-c:** Revisão de 03/12, feita em 09/12: RC4-012 (o Operário de Várzea Grande do Módulo Branco de 1987 é o CEOV, MANUAL_BOLA); QC-007 (textos de gols); 1999: os dois jogos da 2ª fase de 07/11 que a página diz anulados (Anapolina 2-0 São Raimundo, Brasil 0-1 Serra) saem (JOGOS_FORA). Ficam: RC4-011 (Mixto 0x0 Sobradinho em 25/10/1987, fora de ordem no Bola: observação no jogo até uma 2ª fonte), QC-012 (16 placares, só com 4ª fonte), SC-016 (3 jogos de 1992 e 1994, D-13: o jornal) e CL-028 (pacote certo; o banco sai na recarga do agente 1).
 - **bra-serie-c:** Achados da revisão SC-001 a SC-023 e CL-002/CL-004/CL-005/CL-012: tratados (docs/coleta/pedidos.md, partes 2 e 4, edições de 2026 e identidade). A revisão ainda não reconferiu (docs/revisao/achados.csv segue com 'aberto').
 - **bra-serie-c:** Autores dos gols antes de 2012 e cartões: só jogo a jogo, pela ficha do ogol (~8 mil pedidos, ~3 h). Prioridade baixa (cartões, mais baixa ainda), decisão do Guilherme (20/11/2026).
 - **bra-serie-d:** Achados da revisão SD-001 a SD-021: tratados (docs/coleta/pedidos.md, parte 3, parte 4 e edições de 2026). A revisão ainda não reconferiu.
 - **bra-serie-d:** Cartões: só jogo a jogo, pela ficha do ogol (prioridade baixa).
+- **bra-copa-do-brasil:** 2026 incluída em 09/12/2026 (final em 06/12, Grêmio 1-2 Palmeiras): a página da RSSSF (atualizada em 14/07) vai até a 5ª fase; oitavas, quartas, semifinais e final só do ogol (155 jogos, 126 clubes); campeão conferido com a Wikipédia pt (a lista da RSSSF, cbrcamp.htm, ainda não tem 2026). Quando a RSSSF completar a página, baixar de novo (baixar_rsssf.py 2026 --de-novo) e reimportar.
+- **bra-copa-do-brasil:** Revisão de 03/12: RC4-001 feito no bloco "Errado no ar"; QC-007 (notas em inglês nos textos de gols de C, D e Copa: observacao.limpar_gols_texto) feito em 09/12; CB-005 (1990 e 1991) espera o jornal (D-13).
 - **bra-copa-do-brasil:** Achados da revisão CB-001 a CB-015: tratados (docs/coleta/pedidos.md, partes 1 e 4). Plano da revisão (24/11): QC-005, QC-004 (datas_corrigidas.csv), CB-007 e QC-008 (D-14 C), CL-028 (Alegrense). A revisão ainda não reconferiu.
 - **bra-copa-do-brasil:** Jogo preliminar de 1999: entrou Náutico 0-1 Santa Cruz em 28/01/1999, pelo Futebol Nacional (D-14 C); a Wikipédia pt dá o mando ao contrário (Santa Cruz 1-0). Conferir no Diario de Pernambuco de 29/01/1999 só se o Guilherme pedir.
 - **bra-copa-do-brasil:** CB-005 (D-13): 1990 (volta Santa Cruz x América-RN) e 1991 (Vitória x Remo) ficam como estão até um jornal da época.

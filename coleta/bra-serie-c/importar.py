@@ -202,6 +202,11 @@ JOGOS_FORA: dict[tuple, str] = {
     (2008, "Inter/SM", "Engenheiro Beltrão", 3, 2, "FIRST STAGE:"): "jogo repetido na página (o grupo 15 fica com 7 jogos por clube; "
                                                                      "a tabela fecha com o 3-0 de 17/08) (revisão SC-010)",
     (2008, "Toledo CW", "Marcílio Dias", 1, 1, "FIRST STAGE:"): "o mesmo jogo da 2ª fase (24/08), repetido na 1ª (revisão SC-010)",
+    # 1999: "Originally the following matches were scheduled and actually played for the 2nd phase, but annulled after the
+    # ruling of ineligible players in the matches of Anapolina and Volta Redonda in the 1st phase"; os confrontos que valeram
+    # (21 a 27/11, Brasil x São Raimundo e Villa Nova x Serra) estão na página (achado ao rever o QC-007, 09/12/2026)
+    (1999, "Anapolina", "São Raimundo", 2, 0, "Second Phase"): "jogo da 2ª fase anulado (jogadores irregulares na 1ª fase)",
+    (1999, "Brasil", "Serra (SE)", 0, 1, "Second Phase"): "jogo da 2ª fase anulado (jogadores irregulares na 1ª fase)",
 }
 # placar corrigido na página da RSSSF (ogol e Wikipédia dizem o mesmo): (ano, mandante, visitante, data da página) ->
 # (mandante, visitante, gols, gols, resultado especial, motivo)

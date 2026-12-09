@@ -21,7 +21,8 @@
   "cidade": "Betim",
   "competicoes": [
    "bra-serie-d",
-   "bra-mg-1"
+   "bra-mg-1",
+   "bra-copa-do-brasil"
   ]
  },
  "102013": {
@@ -37,7 +38,8 @@
   "uf": "ES",
   "cidade": "Vitória",
   "competicoes": [
-   "bra-serie-d"
+   "bra-serie-d",
+   "bra-copa-do-brasil"
   ]
  },
  "102079": {
@@ -601,7 +603,8 @@
   "cidade": "Indaiatuba",
   "competicoes": [
    "bra-sp-2",
-   "bra-sp-1"
+   "bra-sp-1",
+   "bra-copa-do-brasil"
   ]
  },
  "15431": {
@@ -690,7 +693,8 @@
   "uf": "PB",
   "cidade": "Serra Branca",
   "competicoes": [
-   "bra-serie-d"
+   "bra-serie-d",
+   "bra-copa-do-brasil"
   ]
  },
  "15648": {
@@ -1532,7 +1536,8 @@
   "cidade": "Fortaleza",
   "competicoes": [
    "bra-serie-d",
-   "bra-ce-1"
+   "bra-ce-1",
+   "bra-copa-do-brasil"
   ]
  },
  "23003": {
@@ -1674,7 +1679,8 @@
   "uf": "RO",
   "cidade": "Rolim de Moura",
   "competicoes": [
-   "bra-serie-d"
+   "bra-serie-d",
+   "bra-copa-do-brasil"
   ]
  },
  "238106": {
@@ -1880,7 +1886,8 @@
   "cidade": "Bonito",
   "competicoes": [
    "bra-serie-d",
-   "bra-pe-1"
+   "bra-pe-1",
+   "bra-copa-do-brasil"
   ]
  },
  "242602": {
@@ -2396,7 +2403,8 @@
   "cidade": "Rio do Sul",
   "competicoes": [
    "bra-serie-d",
-   "bra-sc-1"
+   "bra-sc-1",
+   "bra-copa-do-brasil"
   ]
  },
  "270888": {
@@ -2413,7 +2421,8 @@
   "cidade": "Primavera do Leste",
   "competicoes": [
    "bra-serie-d",
-   "bra-mt-1"
+   "bra-mt-1",
+   "bra-copa-do-brasil"
   ]
  },
  "271280": {
@@ -2502,7 +2511,8 @@
   "uf": "RN",
   "cidade": "Tibau do Sul",
   "competicoes": [
-   "bra-serie-d"
+   "bra-serie-d",
+   "bra-copa-do-brasil"
   ]
  },
  "275483": {
@@ -2857,7 +2867,8 @@
   "uf": "RR",
   "cidade": "Boa Vista",
   "competicoes": [
-   "bra-serie-d"
+   "bra-serie-d",
+   "bra-copa-do-brasil"
   ]
  },
  "3108": {
@@ -3629,7 +3640,8 @@
   "cidade": "Porto Seguro",
   "competicoes": [
    "bra-serie-d",
-   "bra-ba-1"
+   "bra-ba-1",
+   "bra-copa-do-brasil"
   ]
  },
  "3214": {
@@ -4980,7 +4992,8 @@
   "cidade": "Penedo",
   "competicoes": [
    "bra-serie-d",
-   "bra-al-1"
+   "bra-al-1",
+   "bra-copa-do-brasil"
   ]
  },
  "3393": {
@@ -6082,6 +6095,14 @@
    "bra-am-1"
   ]
  },
+ "36598": {
+  "clube": "FC Pantanal",
+  "uf": "MS",
+  "cidade": "Campo Grande",
+  "competicoes": [
+   "bra-copa-do-brasil"
+  ]
+ },
  "36602": {
   "clube": "Estrela-RS",
   "uf": "RS",
@@ -6251,7 +6272,8 @@
   "cidade": "Saquarema",
   "competicoes": [
    "bra-serie-d",
-   "bra-rj-1"
+   "bra-rj-1",
+   "bra-copa-do-brasil"
   ]
  },
  "39622": {
@@ -7657,7 +7679,8 @@
   "competicoes": [
    "bra-sp-1",
    "bra-serie-d",
-   "bra-sp-2"
+   "bra-sp-2",
+   "bra-copa-do-brasil"
   ]
  },
  "86201": {
@@ -7834,7 +7857,8 @@
   "competicoes": [
    "bra-serie-d",
    "bra-serie-c",
-   "bra-sc-1"
+   "bra-sc-1",
+   "bra-copa-do-brasil"
   ]
  },
  "92896": {

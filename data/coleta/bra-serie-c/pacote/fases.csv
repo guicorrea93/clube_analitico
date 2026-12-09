@@ -52,7 +52,7 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 1998,4,Quartas de final,mata_mata,,ida_volta,
 1998,5,Fase final,liga,,pontos_corridos,
 1999,1,Primeira fase,grupos,6,pontos_corridos,
-1999,2,Segunda fase,liga,,pontos_corridos,
+1999,2,Segunda fase,mata_mata,,ida_volta,
 1999,3,Quartas de final,mata_mata,,melhor_de_3,
 1999,4,Fase final,liga,,pontos_corridos,
 2000,1,Primeira fase,grupos,8,pontos_corridos,

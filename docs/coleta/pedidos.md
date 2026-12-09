@@ -1929,3 +1929,31 @@ Para o agente 1 e o agente de revisão. Plano `docs/revisao/plano-coleta-brasil.
 8. **Conferência:** as 18 coletas reimportadas e com o teste de carga OK (o `observacao.py` é comum; só a A2 e a Série C
    mudaram). **Pedido ao agente 1:** recarregar a A2 e a Série C. **Próximo:** Copa do Brasil e todas as coletas
    (RC4-001, CB-005, QC-007); D-60 e D-63 no fim; o Potiguar depois.
+
+## Copa do Brasil 2026 e o resto do plano (Copa e todas as coletas) — 09/12/2026
+
+Para o agente 1 e o agente de revisão.
+
+1. **Copa do Brasil 2026 incluída** (pedido do Guilherme: terminou em 06/12/2026): `edicoes.ANOS` até 2026,
+   `baixar_ogol.EDICOES[2026] = 212381`. A página da RSSSF (`cbr2026.htm`, atualizada em 14/07) vai até a 5ª fase (126
+   jogos); oitavas, quartas, semifinais e final vêm do ogol: 155 jogos, 126 clubes. Final em jogo único: Grêmio 1-2
+   Palmeiras (06/12); campeão Palmeiras, vice Grêmio (a Wikipédia pt confirma; a lista da RSSSF ainda não tem 2026).
+   Artilheiro: Renê (Vitória), 6 (infobox da pt). 16 tabelas conferidas, 0 divergentes. Clubes novos no pacote da Copa
+   (só 2026): Barra-SC, FC Pantanal, Guaporé (RO), Laguna (RN), Monte Roraima, Porto Vitória, Primavera-SP (Indaiatuba),
+   Santa Catarina (Rio do Sul), Serra Branca-PB, Velo Clube, e os que o banco já tem (Betim Futebol, Maguary-PE,
+   Penedense, Porto-BA, Primavera AC, Sampaio Corrêa-RJ, Tirol). Quando a RSSSF completar a página: baixar de novo e
+   reimportar.
+2. **`baixar_ogol_clubes.py` da Copa** passou a manter as fichas dadas à mão (com "observacao"): ao rodar, ele tinha
+   apagado a do "EC Operário-MT" (1998), que voltou.
+3. **RC4-001:** já feito no bloco "Errado no ar" (3bf3d866); a volta da 1ª fase de 2001 está em 21/03.
+4. **QC-007:** `observacao.limpar_gols_texto` (C, D e Copa): data no lugar dos autores ("[Sep 19]", "[Feb 04 and
+   11]"), rodapé numerado ("[3] Played in ..."), coluna de nota colada depois de muitos espaços, colchete com frase em
+   inglês, "(own goal)" -> "(contra)", título "GRUPO B4" colado. Série D: 28 gols com autor a mais (10 jogos de 2011,
+   2013, 2015 e 2023, cujo texto agora é lido).
+5. **Achado novo (Série C 1999):** os dois jogos da 2ª fase de 07/11 que a página diz anulados ("annulled after the
+   ruling of ineligible players") estavam no pacote: Anapolina 2-0 São Raimundo e Brasil 0-1 Serra saem (`JOGOS_FORA`);
+   os confrontos que valeram (21 a 27/11) ficam. Série C: 8.703 jogos.
+6. **Fica:** CB-005 (1990 e 1991, D-13: o jornal).
+7. **Conferência:** Copa 38 edições, 4.165 jogos; Séries C e D reimportadas; teste de carga OK. **Pedido ao agente 1:**
+   recarregar a Copa (2026 nova), a Série C e a Série D.
+8. **Próximo:** D-60 e D-63 (fim do plano); depois o Potiguar.

@@ -26,11 +26,11 @@ posição no grupo dela e a campanha toda. A ordem geral da RSSSF, quando existe
 |---|---|---|---|---|---|---|---|---|
 | 2009 | RSSSF + ogol | 39 | 158 (158) | 421 | 383 | 19 / 2 | São Raimundo-PA | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 40 | 164 (164) | 433 | 397 | 9 / 2 | Guarany | RSSSF (classificação geral publicada) |
-| 2011 | RSSSF + ogol | 40 | 190 (190) | 493 | 471 | 10 / 0 | Tupi | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2011 | RSSSF + ogol | 40 | 190 (190) | 493 | 483 | 10 / 0 | Tupi | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 40 | 190 (190) | 483 | 0 | 9 / 0 | Sampaio Corrêa | RSSSF (classificação geral publicada) |
-| 2013 | RSSSF + ogol | 40 | 190 (190) | 475 | 458 | 17 / 0 | Botafogo-PB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 40 | 190 (190) | 475 | 469 | 17 / 0 | Botafogo-PB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 41 | 200 (200) | 515 | 506 | 23 / 0 | Tombense | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2015 | RSSSF + ogol | 40 | 190 (190) | 427 | 419 | 23 / 0 | Botafogo-SP | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2015 | RSSSF + ogol | 40 | 190 (190) | 427 | 423 | 23 / 0 | Botafogo-SP | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 68 | 266 (266) | 669 | 650 | 48 / 0 | Volta Redonda | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol | 68 | 266 (266) | 631 | 617 | 48 / 0 | Operário-PR | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol | 68 | 266 (266) | 677 | 677 | 48 / 0 | Ferroviário-CE | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
@@ -38,7 +38,7 @@ posição no grupo dela e a campanha toda. A ordem geral da RSSSF, quando existe
 | 2020 | RSSSF + ogol | 68 | 518 (518) | 1389 | 1247 | 11 / 1 | Mirassol | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 68 | 518 (518) | 1259 | 271 | 0 / 0 | Aparecidense | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2022 | RSSSF + ogol | 64 | 510 (510) | 1154 | 1131 | 39 / 0 | América-RN | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2023 | RSSSF + ogol | 64 | 510 (510) | 1191 | 1117 | 0 / 0 | Ferroviário-CE | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2023 | RSSSF + ogol | 64 | 510 (510) | 1191 | 1118 | 0 / 0 | Ferroviário-CE | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2024 | RSSSF + ogol | 64 | 510 (510) | 1143 | 1130 | 38 / 1 | Retrô FC | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2025 | RSSSF + ogol | 64 | 510 (510) | 1148 | 1134 | 39 / 0 | Barra-SC | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2026 | ogol | 96 | 610 (610) | 1389 | 0 | 0 / 0 | Uberlândia | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |

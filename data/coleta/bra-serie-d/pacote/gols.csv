@@ -890,6 +890,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0038,Trem,Leandro Bispo,54,,normal,RSSSF
 2011-0039,Sampaio Corrêa,Eloir,27,,normal,RSSSF
 2011-0039,São Raimundo-PA,Belo,85,,normal,RSSSF
+2011-0040,Independente Tucuruí,Gian,88,,normal,RSSSF
 2011-0041,Guarani de Juazeiro,Zé Augusto,7,,normal,RSSSF
 2011-0041,Guarani de Juazeiro,Tardelli,55,,normal,RSSSF
 2011-0041,Guarani de Juazeiro,Cristóvão,78,,normal,RSSSF
@@ -926,6 +927,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0058,Santa Cruz-RN,Didi Potiguar,54,,normal,RSSSF
 2011-0058,Santa Cruz-RN,Didi Potiguar,90,2,normal,RSSSF
 2011-0059,Santa Cruz-RN,Maurício Pantera,4,,normal,RSSSF
+2011-0060,Santa Cruz,André Oliveira,1,,normal,RSSSF
+2011-0060,Santa Cruz,Weslley,52,,normal,RSSSF
+2011-0060,Alecrim,Diego,21,,normal,RSSSF
 2011-0061,Treze,Cléo,4,,normal,RSSSF
 2011-0061,Treze,Celico,9,,normal,RSSSF
 2011-0062,Bahia de Feira,Elanardo,55,,normal,RSSSF
@@ -1121,6 +1125,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0139,Operário-PR,Cícero,24,,normal,RSSSF
 2011-0139,Operário-PR,Cícero,26,,normal,RSSSF
 2011-0139,Operário-PR,Cícero,55,,normal,RSSSF
+2011-0140,Oeste,Serginho,7,,normal,RSSSF
+2011-0140,Oeste,Serginho,62,,normal,RSSSF
+2011-0140,Oeste,Marcinho,68,,normal,RSSSF
+2011-0140,CENE,Rafael,75,,normal,RSSSF
 2011-0141,Juventude,Zulu,2,,normal,RSSSF
 2011-0141,Juventude,Rafael Pereira,23,,normal,RSSSF
 2011-0141,Juventude,Cristiano,39,,normal,RSSSF
@@ -1247,6 +1255,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0187,Tupi,Marcel,25,,normal,RSSSF
 2011-0187,Tupi,Augusto,43,,normal,RSSSF
 2011-0187,Tupi,Marquinhos,73,,normal,RSSSF
+2011-0188,Tupi,Vitinho,13,,normal,RSSSF
+2011-0188,Tupi,Vitinho,31,,normal,RSSSF
+2011-0188,Tupi,Ademílson,45,,normal,RSSSF
+2011-0188,Oeste,Thiago Azulão,74,,normal,RSSSF
 2011-0189,Tupi,Ademílson,42,,normal,RSSSF
 2011-0190,Tupi,Allan,78,,normal,RSSSF
 2011-0190,Tupi,Henrique,81,,normal,RSSSF
@@ -1660,6 +1672,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0165,Botafogo-PB,Esteban,52,,normal,RSSSF
 2013-0166,Londrina,Leandro,1,,normal,RSSSF
 2013-0168,Plácido de Castro,Renato,63,,normal,RSSSF
+2013-0169,Tupi,Ademilson,46,,normal,RSSSF
+2013-0169,Tupi,Renatinho,52,,contra,RSSSF
+2013-0169,Aparecidense,Geovane,34,,normal,RSSSF
+2013-0169,Aparecidense,Guto,49,,normal,RSSSF
 2013-0170,Juventude,Rafael,22,,normal,RSSSF
 2013-0170,Juventude,Zulu,87,,normal,RSSSF
 2013-0170,Juventude,Zulu,90,1,normal,RSSSF
@@ -1668,6 +1684,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0171,Botafogo-PB,Dóda,31,,normal,RSSSF
 2013-0171,Botafogo-PB,Esteban,83,,normal,RSSSF
 2013-0171,Central,Esteban,65,,contra,RSSSF
+2013-0172,Metropolitano,Diego Torres,53,,normal,RSSSF
+2013-0172,Metropolitano,Alessandro,69,,normal,RSSSF
+2013-0172,Santo André,Juninho,80,,normal,RSSSF
 2013-0173,Nacional-AM,Rafael Morisco,23,,normal,RSSSF
 2013-0173,Nacional-AM,Leonardo,65,,normal,RSSSF
 2013-0173,Salgueiro,Kanu,14,,normal,RSSSF
@@ -1685,6 +1704,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0179,Botafogo-PB,Warley,50,,normal,RSSSF
 2013-0179,Botafogo-PB,Warley,77,,normal,RSSSF
 2013-0179,Tiradentes-CE,Indio,16,,normal,RSSSF
+2013-0181,Salgueiro,Gato,40,,contra,RSSSF
+2013-0181,Salgueiro,Fabricio,60,,normal,RSSSF
+2013-0181,Salgueiro,Vitor Caico,72,,normal,RSSSF
+2013-0181,Plácido de Castro,Neto,77,,normal,RSSSF
 2013-0182,Botafogo-PB,Lenilson,40,,normal,RSSSF
 2013-0183,Mixto,Kal,39,,normal,RSSSF
 2013-0183,Tupi,Silvio,86,,normal,RSSSF
@@ -2598,7 +2621,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0170,Remo,Kiros,20,,normal,RSSSF
 2015-0170,Remo,Eduardo Ramos,34,,normal,RSSSF
 2015-0170,Remo,Kiros,45,2,normal,RSSSF
+2015-0171,Caldense,Douglas Bessa,3,,contra,RSSSF
 2015-0172,Coruripe,Naoh,66,,normal,RSSSF
+2015-0173,Central,Luiz,28,,contra,RSSSF
+2015-0173,Lajeadense,Ramon,14,,normal,RSSSF
+2015-0173,Lajeadense,Michel,90,,normal,RSSSF
 2015-0174,Ypiranga-RS,Joao Paulo,32,,normal,RSSSF
 2015-0174,Ypiranga-RS,Miranda,45,1,normal,RSSSF
 2015-0174,Ypiranga-RS,Joao Paulo,72,,normal,RSSSF
@@ -8948,6 +8975,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0500,Caxias,Eron,42,,normal,RSSSF
 2023-0500,Portuguesa-RJ,Marcelo Toscano,15,,normal,RSSSF
 2023-0501,Caxias,Eron,88,,normal,RSSSF
+2023-0502,Bahia de Feira,Jemmes,18,,contra,RSSSF
 2023-0503,Sousa,Luis Henrique,45,2,normal,RSSSF
 2023-0503,Ferroviária-SP,Antonio Xavier,4,,normal,RSSSF
 2023-0504,Ferroviário-CE,EDSON,90,5,contra,RSSSF

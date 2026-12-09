@@ -2162,6 +2162,19 @@
    "Pelotas"
   ]
  },
+ "3391": {
+  "id": "3391",
+  "nome_completo": "Sport Club Penedense",
+  "cidade": "Penedo",
+  "uf": "AL",
+  "estado": "Alagoas",
+  "pais": null,
+  "fundacao": "1909-01-03",
+  "titulo": "Penedense - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Penedense"
+  ]
+ },
  "3393": {
   "id": "3393",
   "nome_completo": "Petrolina Social Futebol Clube",
@@ -3061,6 +3074,19 @@
    "Boavista-RJ"
   ]
  },
+ "8564": {
+  "id": "8564",
+  "nome_completo": "Associação Esportiva Velo Clube Rioclarense",
+  "cidade": "Rio Claro",
+  "uf": "SP",
+  "estado": "São Paulo",
+  "pais": null,
+  "fundacao": "1910-08-28",
+  "titulo": "Velo Clube - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Velo Clube"
+  ]
+ },
  "8920": {
   "id": "8920",
   "nome_completo": "Paysandu Sport Club",
@@ -3451,6 +3477,19 @@
    "Rondonópolis"
   ]
  },
+ "15430": {
+  "id": "15430",
+  "nome_completo": "Esporte Clube Primavera",
+  "cidade": "Indaiatuba",
+  "uf": "SP",
+  "estado": "São Paulo",
+  "pais": null,
+  "fundacao": "1927-01-27",
+  "titulo": "Primavera - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Primavera"
+  ]
+ },
  "15431": {
   "id": "15431",
   "nome_completo": "Araguaia Atlético Clube",
@@ -3553,6 +3592,19 @@
   "titulo": "Misto - Brasil - Jogos, Classificações, Elenco e Estatísticas",
   "nomes_ogol": [
    "Misto"
+  ]
+ },
+ "15642": {
+  "id": "15642",
+  "nome_completo": "Serra Branca Esporte Clube",
+  "cidade": "Serra Branca",
+  "uf": "PB",
+  "estado": "Paraíba",
+  "pais": null,
+  "fundacao": "2005-07-07",
+  "titulo": "Serra Branca-PB - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Serra Branca-PB"
   ]
  },
  "15648": {
@@ -4075,6 +4127,19 @@
    "Maracanã"
   ]
  },
+ "26607": {
+  "id": "26607",
+  "nome_completo": "Santa Catarina Clube",
+  "cidade": "Rio do Sul",
+  "uf": "SC",
+  "estado": "Santa Catarina",
+  "pais": null,
+  "fundacao": "1998-12-11",
+  "titulo": "Santa Catarina - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Santa Catarina"
+  ]
+ },
  "27647": {
   "id": "27647",
   "nome_completo": "Arapongas Esporte Clube",
@@ -4179,6 +4244,19 @@
    "Capital CF"
   ]
  },
+ "36598": {
+  "id": "36598",
+  "nome_completo": "Futebol Clube Pantanal SAF",
+  "cidade": "Campo Grande",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": null,
+  "fundacao": "2004-01-03",
+  "titulo": "FC Pantanal - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "FC Pantanal"
+  ]
+ },
  "36613": {
   "id": "36613",
   "nome_completo": "Clube Esportivo Operário Várzea-Grandense",
@@ -4242,6 +4320,19 @@
   "titulo": "River Plate-SE - Brasil - Jogos, Classificações, Elenco e Estatísticas",
   "nomes_ogol": [
    "River Plate-SE"
+  ]
+ },
+ "39453": {
+  "id": "39453",
+  "nome_completo": "Sampaio Corrêa Futebol e Esporte",
+  "cidade": "Saquarema",
+  "uf": "RJ",
+  "estado": "Rio de Janeiro",
+  "pais": null,
+  "fundacao": "2006-02-20",
+  "titulo": "Sampaio Corrêa-RJ - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Sampaio Corrêa-RJ"
   ]
  },
  "40074": {
@@ -4579,6 +4670,7 @@
   "fundacao": "2012-05-21",
   "titulo": "Capital FC - Brasil - Jogos, Classificações, Elenco e Estatísticas",
   "nomes_ogol": [
+   "Capital FC",
    "Capital Fc"
   ]
  },
@@ -4621,6 +4713,19 @@
    "Afogados da Ingazeira"
   ]
  },
+ "92879": {
+  "id": "92879",
+  "nome_completo": "Barra Futebol Clube",
+  "cidade": "Balneário Camboriú",
+  "uf": "SC",
+  "estado": "Santa Catarina",
+  "pais": null,
+  "fundacao": "2013-03-14",
+  "titulo": "Barra-SC - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Barra-SC"
+  ]
+ },
  "94626": {
   "id": "94626",
   "nome_completo": "Rondoniense Social Clube",
@@ -4632,6 +4737,32 @@
   "titulo": "Rondoniense - Brasil - Jogos, Classificações, Elenco e Estatísticas",
   "nomes_ogol": [
    "Rondoniense"
+  ]
+ },
+ "101733": {
+  "id": "101733",
+  "nome_completo": "Betim Futebol",
+  "cidade": "Betim",
+  "uf": "MG",
+  "estado": "Minas Gerais",
+  "pais": null,
+  "fundacao": "2008-11-27",
+  "titulo": "Betim Futebol - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Betim Futebol"
+  ]
+ },
+ "102019": {
+  "id": "102019",
+  "nome_completo": "Porto Vitória Futebol Clube",
+  "cidade": "Vitória",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": null,
+  "fundacao": "2014-10-16",
+  "titulo": "Porto Vitória - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Porto Vitória"
   ]
  },
  "102079": {
@@ -4738,6 +4869,19 @@
    "Vilhenense"
   ]
  },
+ "228854": {
+  "id": "228854",
+  "nome_completo": "Centro de Formação de Atletas do Tirol",
+  "cidade": "Fortaleza",
+  "uf": "CE",
+  "estado": "Ceará",
+  "pais": null,
+  "fundacao": "2006-09-08",
+  "titulo": "Tirol - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Tirol"
+  ]
+ },
  "233398": {
   "id": "233398",
   "nome_completo": "Athletic Club",
@@ -4763,6 +4907,19 @@
   "nomes_ogol": [
    "Gazin Porto Velho EC",
    "Porto Velho Esporte Clube"
+  ]
+ },
+ "237494": {
+  "id": "237494",
+  "nome_completo": "Guaporé Futebol Clube",
+  "cidade": "Rolim De Moura",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": null,
+  "fundacao": "2014-04-21",
+  "titulo": "Guaporé - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Guaporé"
   ]
  },
  "238974": {
@@ -4802,6 +4959,19 @@
   "titulo": "Retrô FC - Brasil - Jogos, Classificações, Elenco e Estatísticas",
   "nomes_ogol": [
    "Retrô FC"
+  ]
+ },
+ "242601": {
+  "id": "242601",
+  "nome_completo": "Associação Atlética Maguary",
+  "cidade": "Bonito",
+  "uf": "PE",
+  "estado": "Pernambuco",
+  "pais": null,
+  "fundacao": "1971-05-01",
+  "titulo": "Maguary-PE - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Maguary-PE"
   ]
  },
  "244128": {
@@ -4908,6 +5078,32 @@
    "Tuntum"
   ]
  },
+ "271099": {
+  "id": "271099",
+  "nome_completo": "Primavera Atlético Clube",
+  "cidade": "Primavera do Leste",
+  "uf": "MT",
+  "estado": "Mato Grosso",
+  "pais": null,
+  "fundacao": "2022-00-00",
+  "titulo": "Primavera AC - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Primavera AC"
+  ]
+ },
+ "274175": {
+  "id": "274175",
+  "nome_completo": "Clube Laguna SAF",
+  "cidade": "Tibau do Sul",
+  "uf": "RN",
+  "estado": "Rio Grande do Norte",
+  "pais": null,
+  "fundacao": "2022-04-02",
+  "titulo": "Laguna - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Laguna"
+  ]
+ },
  "276477": {
   "id": "276477",
   "nome_completo": "União Atlético Clube",
@@ -4920,6 +5116,32 @@
   "nomes_ogol": [
    "União Atlética Araguainense",
    "União Atlético"
+  ]
+ },
+ "310788": {
+  "id": "310788",
+  "nome_completo": "Monte Roraima Futebol Clube",
+  "cidade": "Boa Vista",
+  "uf": "RR",
+  "estado": "Roraima",
+  "pais": null,
+  "fundacao": "2023-03-22",
+  "titulo": "Monte Roraima - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Monte Roraima"
+  ]
+ },
+ "321363": {
+  "id": "321363",
+  "nome_completo": "Porto Sport Club",
+  "cidade": "Porto Seguro",
+  "uf": "BA",
+  "estado": "Bahia",
+  "pais": null,
+  "fundacao": "2024-02-02",
+  "titulo": "Porto-BA - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Porto-BA"
   ]
  },
  "america-mineiro": {
