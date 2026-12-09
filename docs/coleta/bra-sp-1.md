@@ -500,20 +500,18 @@ como na RSSSF.
 
 ### 1929 LAF
 
-- tabela publicada x jogos — Fase única / -: Paulistano-SP tabela [19, 14, 2, 3, 53, 15] jogos [19, 14, 2, 3, 52, 15] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase única / -: Ponte Preta tabela [20, 12, 2, 6, 55, 36] jogos [20, 12, 3, 5, 55, 36] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: SC Internacional-SP tabela [18, 9, 5, 4, 34, 23] jogos [19, 9, 5, 5, 34, 24] — a tabela conta 18 jogos e as fontes trazem 19
-- tabela publicada x jogos — Fase única / -: Independência-SP tabela [20, 8, 5, 7, 42, 37] jogos [20, 7, 6, 7, 42, 37] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Portuguesa Santista tabela [21, 7, 4, 10, 37, 40] jogos [21, 8, 4, 9, 38, 40] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: AA São Bento tabela [19, 5, 6, 8, 20, 32] jogos [19, 4, 6, 9, 20, 33] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: AA das Palmeiras tabela [17, 5, 1, 11, 28, 50] jogos [17, 4, 2, 11, 28, 49] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Paulista tabela [20, 5, 1, 14, 29, 58] jogos [21, 6, 2, 13, 30, 58] — a tabela conta 20 jogos e as fontes trazem 21
+- tabela publicada x jogos — Fase única / -: Paulista tabela [20, 5, 1, 14, 29, 58] jogos [21, 6, 1, 14, 30, 58] — a tabela conta 20 jogos e as fontes trazem 21
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): AA Palmeiras
 - AA Palmeiras — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (AA das Palmeiras)
 - ano errado numa das datas — AA das Palmeiras 0-2 SC Internacional-SP: RSSSF 1929-06-09, ogol 1959-06-09; fica a da RSSSF
 - jogo só no ogol, incluído em Fase única: AA das Palmeiras 0-0 Ponte Preta (1929-09-15)
 - jogo só no ogol, incluído em Fase única: Independência-SP 0-0 Paulista (1929-09-22)
 - jogo só no ogol, incluído em Fase única: AA São Bento 0-1 Portuguesa Santista (1929-11-15)
+- placar corrigido — AA das Palmeiras 1-2 -> 1-3 Paulistano-SP (1929-08-04): FN; a tabela da própria página só fecha com 1-3 (Paulistano 53 gols pró) (SP-018)
+- AA das Palmeiras sem placar Ponte Preta — pontos para o AA das Palmeiras (W.O. ("0 x WO" na página; FN: o Ponte Preta entregou os pontos) (SP-018))
+- Independência-SP sem placar Paulista — pontos para o Independência-SP (W.O. ("0 x WO" na página; FN: o Paulista entregou os pontos) (SP-018))
+- AA São Bento sem placar Portuguesa Santista — pontos para o AA São Bento (W.O. ("0 x WO" na página; FN: o Portuguesa Santista entregou os pontos) (SP-018))
 - jogo que faltava: AA das Palmeiras 3-2 Atlético Santista (1929-04-28, Fase única) — FN (SP-018)
 
 ### 1930
@@ -528,6 +526,8 @@ como na RSSSF.
 - tabela publicada x jogos — Fase única / -: Germânia tabela [26, 5, 1, 20, 44, 79] jogos [26, 6, 1, 19, 44, 76] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - EC Sírio 5-1 Ypiranga-SP — pontos para o Ypiranga-SP (FN)
 - Palmeiras 1-0 Corinthians — pontos para o Corinthians (os jogadores do Palestra saíram de campo depois da anulação de um gol (FN; SP-013))
+- data corrigida — Juventus-SP 2-1 Germânia: 1930-06-15 -> 1930-06-22: o Germânia jogava outro jogo em 1930-06-15; data do Futebol Nacional (SP-021)
+- data corrigida — Portuguesa 2-1 Guarani: 1930-06-15 -> 1930-06-22: o Portuguesa jogava outro jogo em 1930-06-15; data do Futebol Nacional (SP-021)
 
 ### 1931
 
@@ -665,6 +665,7 @@ como na RSSSF.
 - tabela publicada x jogos — Fase única / -: Juventus-SP tabela [20, 5, 2, 13, 34, 45] jogos [20, 6, 2, 12, 34, 45] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase única / -: Comercial Paulistano tabela [20, 4, 3, 13, 32, 60] jogos [20, 3, 3, 14, 31, 60] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase única / -: Portuguesa Santista tabela [20, 2, 3, 15, 23, 69] jogos [20, 2, 3, 15, 23, 67] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- data corrigida — Ypiranga-SP 2-1 Juventus-SP: 1945-04-15 -> 1945-04-21: o Ypiranga e o Juventus jogava outro jogo em 1945-04-15; data do Futebol Nacional (SP-021)
 
 ### 1946
 
@@ -719,6 +720,7 @@ como na RSSSF.
 - só na RSSSF (não achado no ogol): Jabaquara 2-0 XV de Jaú (1952-02-10)
 - só na RSSSF (não achado no ogol): XV de Jaú 1-0 Jabaquara (1952-02-17)
 - campeão pela lista oficial, Corinthians; o 1º pela soma dos jogos da última fase é XV de Jaú (desempate, jogo extra ou pontos tirados fora de campo)
+- fora da classificação (só jogou contra a A1 a repescagem/rebaixamento): XV de Jaú (RC4-014)
 
 ### 1952
 
@@ -759,6 +761,7 @@ como na RSSSF.
 - placar corrigido pelo ogol — São Paulo x Juventus-SP (1956-11-22): RSSSF 3-2, ogol 3-1; fica o do ogol, que fecha com a tabela publicada
 - jogo só no ogol, incluído em Torneio de Classificação / Série Branca (Torneio de Rebaixamento): Ferroviária-SP 2-0 Jabaquara (1956-10-28)
 - jogo só no ogol, incluído em Classificação Final / Série Azul: Portuguesa 2-2 Corinthians (1956-11-21)
+- data corrigida — XV de Jaú 4-0 Noroeste: 1956-07-24 -> 1956-07-22: o XV de Jaú jogava outro jogo em 1956-07-24; data do Futebol Nacional (SP-021)
 
 ### 1957
 
@@ -1151,7 +1154,7 @@ como na RSSSF.
 
 ### 1963
 
-- sem ocorrências
+- data corrigida — Botafogo-SP 1-3 Ferroviária-SP: 1963-08-11 -> 1963-08-15: o Ferroviária jogava outro jogo em 1963-08-11; data do Futebol Nacional (SP-021)
 
 ### 1964
 
@@ -1453,6 +1456,7 @@ como na RSSSF.
 - tabela publicada x jogos — 2º Turno / -: Juventus-SP tabela [13, 4, 5, 4, 13, 13] jogos [13, 3, 7, 3, 13, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / -: Corinthians tabela [13, 5, 3, 5, 9, 14] jogos [13, 5, 2, 6, 9, 14] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / -: São Bento tabela [13, 2, 4, 7, 8, 21] jogos [13, 3, 2, 8, 9, 22] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- data corrigida — São Paulo 1-0 São Bento: 1974-09-28 -> 1974-08-28: o São Bento jogava outro jogo em 1974-09-28; data do Futebol Nacional (SP-021)
 
 ### 1975
 
@@ -1523,6 +1527,7 @@ como na RSSSF.
 - 2 jogos da fase "Semifinal" passam para "1º Turno - Semifinal" (FASE_ANO/FASE_JOGO)
 - 2 jogos da fase "Semifinal" passam para "2º Turno - Semifinal" (FASE_ANO/FASE_JOGO)
 - vencedor da final pelos jogos (São Paulo) diferente do campeão oficial (Santos); fica o oficial
+- fora da classificação (só jogou contra a A1 a repescagem/rebaixamento): Velo Clube (RC4-014)
 
 ### 1979
 
@@ -1541,6 +1546,8 @@ como na RSSSF.
 - só na RSSSF (não achado no ogol): Marília 2-0 Santo André (1979-12-05)
 - só na RSSSF (não achado no ogol): Santo André 2-1 Marília (1979-12-08)
 - só na RSSSF (não achado no ogol): Marília 4-1 Santo André (1979-12-12)
+- data corrigida — Ponte Preta 2-1 Guarani: 1979-11-22 -> 1980-01-27: o Ponte Preta jogava outro jogo em 1979-11-22; data do Futebol Nacional (SP-021)
+- fora da classificação (só jogou contra a A1 a repescagem/rebaixamento): Santo André (RC4-014)
 
 ### 1980
 
@@ -1561,6 +1568,7 @@ como na RSSSF.
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de São Paulo x Ponte Preta na 2º Turno - FINAL sempre na mesma ordem) — ogol Ponte Preta 1-2 São Paulo (1980-11-09)
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de São Paulo x Santos na 2º Turno - FINAL sempre na mesma ordem) — ogol Santos 0-1 São Paulo (1980-11-16)
 - placar diferente no ogol — Inter de Limeira x São Paulo (1980-11-05): RSSSF 1-2, ogol 1-3; fica o da RSSSF
+- fora da classificação (só jogou contra a A1 a repescagem/rebaixamento): Catanduvense (RC4-014)
 
 ### 1981
 
@@ -1828,6 +1836,7 @@ como na RSSSF.
 - 2 jogos da fase "Fase única" passam para "Repescagem" (FASE_ANO/FASE_JOGO)
 - campeão pela lista oficial, Ituano; o 1º pela soma dos jogos da última fase é Francana (desempate, jogo extra ou pontos tirados fora de campo)
 - Portuguesa Santista tem a marca de rebaixado na RSSSF, mas jogou a 1ª divisão em 2003: não caiu (SP-015)
+- fora da classificação (só jogou contra a A1 a repescagem/rebaixamento): Francana (RC4-014)
 
 ### 2003
 
@@ -1839,6 +1848,7 @@ como na RSSSF.
 - só na RSSSF (não achado no ogol): Atlético Sorocaba 2-1 Botafogo-SP (2003-04-02)
 - só na RSSSF (não achado no ogol): Botafogo-SP 0-0 Atlético Sorocaba (2003-04-05)
 - 36 jogos da fase "Final" passam para "Torneio de rebaixamento" (FASE_ANO/FASE_JOGO)
+- fora da classificação (só jogou contra a A1 a repescagem/rebaixamento): Atlético Sorocaba (RC4-014)
 
 ### 2004
 

@@ -54,9 +54,16 @@ PENDENCIAS: dict[str, list[str]] = {
     "bra-sp-1": [
         "Plano da revisão (docs/revisao/plano-coleta-brasil.md) concluído em 24/11, em 5 commits (ERRADO NO AR, jogos, FPF e "
         "2026, pacote.py, pódio); detalhes em docs/coleta/pedidos.md.",
-        "Ficam como estão, com o motivo: 3º lugar de 1917 e 1954 (o FN confirma o pacote; a Wikipédia diverge), 1927 LAF, "
-        "1928 LAF e 1930 (3º dividido na RSSSF), 1959 (empate sem regra da época); 44 casos de clube com dois jogos no "
-        "mesmo dia de 1906 a 1983 (conferir com o Futebol Nacional); artilheiro de 1927 APEA, 1928 LAF e 1936 LPF.",
+        "Revisão de 03/12, feita em 09/12: RC4-014 (clube da A2 só da repescagem fora da classificação), RC4-009 (fases de "
+        "nível 0 na ordem da data), SP-003 (3º dividido na RSSSF em 1927 LAF, 1928 LAF e 1930: vale a ordem da página, "
+        "EMPATE_PELA_TABELA), SP-018 (1929 LAF: três \"0 x WO\" e um placar pelo FN), SP-021 (7 datas pelo FN), SP-024 "
+        "(artilheiros de 1927 APEA, 1928 LAF e 1936 LPF pelo FN).",
+        "Ficam como estão, com o motivo: 3º lugar de 1917 (a RSSSF dá o Corinthians, como o pacote; a pt, o Santos), 1954 "
+        "(Santos 34 x São Paulo 33; só a pt dá o São Paulo) e 1959 (empate sem tabela publicada); 1971 pelo saldo (a "
+        "Portuguesa, +12, é 4ª; a ordem da pt, Santos 4º, só sai com menos derrotas, sem o regulamento); 1929 LAF: o "
+        "Paulista 1-0 SC Internacional (14/07) está na página e não na tabela dela, e o Independência tem 2 pontos a mais na "
+        "tabela; 1929 LAF artilheiro: a sptops.htm dá Friedenreich 29, o FN dá 29 em 1928 LAF e 16 (Friedenreich e Nabor) "
+        "em 1929; 36 casos de clube com dois jogos no mesmo dia em que o FN tem o mesmo dia (sem 2ª fonte).",
         "Autores dos gols e cartões nos anos sem RSSSF com autores: jogo a jogo, pela ficha do ogol (prioridade baixa).",
     ],
     "bra-sp-2": [

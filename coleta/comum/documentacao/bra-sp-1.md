@@ -6,7 +6,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 - **Edições:** 135, de 1902 a 2026.
 - **Jogos:** 21849; **gols:** 64382; **gols com autor:** 6405 (10%); **cartões:** 0.
-- **Clubes:** 112; **artilheiros:** 132 temporadas com artilheiro (157 linhas, com empates).
+- **Clubes:** 112; **artilheiros:** 135 temporadas com artilheiro (160 linhas, com empates).
 - **Classificação final:** 135 temporadas; **rodada a rodada:** 22 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2801 linhas.
 - **No banco (`db/futebol.db`):** não.
@@ -86,7 +86,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1937: 10 clubes
 - 1938 a 1948: 11 clubes
 - 1949 a 1950: 12 clubes
-- 1951 a 1952: 16 clubes
+- 1951: 15 clubes
+- 1952: 16 clubes
 - 1953: 15 clubes
 - 1954 a 1955: 14 clubes
 - 1956: 18 clubes
@@ -101,8 +102,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1975: 19 clubes
 - 1976: 18 clubes
 - 1977: 19 clubes
-- 1978 a 1980: 21 clubes
-- 1981 a 1988: 20 clubes
+- 1978 a 1988: 20 clubes
 - 1989: 22 clubes
 - 1990: 24 clubes
 - 1991 a 1992: 28 clubes
@@ -112,9 +112,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1996 a 1999: 16 clubes
 - 2000: 17 clubes
 - 2001: 16 clubes
-- 2002: 13 clubes
-- 2003: 22 clubes
-- 2004: 21 clubes
+- 2002: 12 clubes
+- 2003 a 2004: 21 clubes
 - 2005 a 2016: 20 clubes
 - 2017 a 2026: 16 clubes
 
@@ -155,18 +154,18 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1902 a 1904: pontos corridos + mata-mata
 - 1905 a 1950: pontos corridos
-- 1951: mata-mata + pontos corridos
+- 1951: pontos corridos + mata-mata
 - 1952 a 1965: pontos corridos
-- 1966: mata-mata + pontos corridos
+- 1966: pontos corridos + mata-mata
 - 1967 a 1968: pontos corridos
 - 1969: pontos corridos + 2 grupos + pontos corridos
 - 1970 a 1972: pontos corridos
 - 1973 a 1975: pontos corridos + mata-mata
 - 1976: 3 grupos + pontos corridos
 - 1977: pontos corridos + mata-mata + pontos corridos + mata-mata + 2 grupos + mata-mata
-- 1978: mata-mata + 4 grupos + mata-mata + 2 grupos + mata-mata
-- 1979: mata-mata + pontos corridos + 2 grupos + mata-mata
-- 1980: mata-mata + pontos corridos
+- 1978: 4 grupos + mata-mata + 2 grupos + mata-mata
+- 1979: pontos corridos + 2 grupos + mata-mata
+- 1980: pontos corridos + mata-mata
 - 1981: 2 grupos + mata-mata + 2 grupos + 3 grupos + pontos corridos + 2 grupos + mata-mata
 - 1982: pontos corridos
 - 1983: pontos corridos + 4 grupos + 2 grupos + mata-mata
@@ -174,18 +173,17 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1985 a 1987: pontos corridos + mata-mata
 - 1988: pontos corridos + 2 grupos + mata-mata
 - 1989: pontos corridos + 2 grupos + 4 grupos + mata-mata
-- 1990: 2 grupos + pontos corridos + 2 grupos + mata-mata
+- 1990: pontos corridos + 2 grupos + mata-mata
 - 1991: 2 grupos + mata-mata
 - 1992 a 1993: pontos corridos + 2 grupos + mata-mata
 - 1994: pontos corridos
 - 1995: pontos corridos + 2 grupos + mata-mata
 - 1996: pontos corridos
 - 1997: 2 grupos + pontos corridos
-- 1998 a 1999: pontos corridos + 2 grupos + mata-mata
+- 1998 a 1999: 2 grupos + pontos corridos + mata-mata
 - 2000: 2 grupos + 4 grupos + 2 grupos + mata-mata
-- 2001: pontos corridos + mata-mata
-- 2002: mata-mata + pontos corridos
-- 2003: pontos corridos + 3 grupos + mata-mata
+- 2001 a 2002: pontos corridos + mata-mata
+- 2003: 3 grupos + mata-mata + pontos corridos + mata-mata
 - 2004: 2 grupos + mata-mata
 - 2005 a 2006: pontos corridos
 - 2007 a 2023: pontos corridos + mata-mata
@@ -496,7 +494,8 @@ Registradas nos módulos de `coleta/bra-sp-1/`; cada uma também aparece no rela
 ## 9. Pendências e próximos passos
 
 - Plano da revisão (docs/revisao/plano-coleta-brasil.md) concluído em 24/11, em 5 commits (ERRADO NO AR, jogos, FPF e 2026, pacote.py, pódio); detalhes em docs/coleta/pedidos.md.
-- Ficam como estão, com o motivo: 3º lugar de 1917 e 1954 (o FN confirma o pacote; a Wikipédia diverge), 1927 LAF, 1928 LAF e 1930 (3º dividido na RSSSF), 1959 (empate sem regra da época); 44 casos de clube com dois jogos no mesmo dia de 1906 a 1983 (conferir com o Futebol Nacional); artilheiro de 1927 APEA, 1928 LAF e 1936 LPF.
+- Revisão de 03/12, feita em 09/12: RC4-014 (clube da A2 só da repescagem fora da classificação), RC4-009 (fases de nível 0 na ordem da data), SP-003 (3º dividido na RSSSF em 1927 LAF, 1928 LAF e 1930: vale a ordem da página, EMPATE_PELA_TABELA), SP-018 (1929 LAF: três "0 x WO" e um placar pelo FN), SP-021 (7 datas pelo FN), SP-024 (artilheiros de 1927 APEA, 1928 LAF e 1936 LPF pelo FN).
+- Ficam como estão, com o motivo: 3º lugar de 1917 (a RSSSF dá o Corinthians, como o pacote; a pt, o Santos), 1954 (Santos 34 x São Paulo 33; só a pt dá o São Paulo) e 1959 (empate sem tabela publicada); 1971 pelo saldo (a Portuguesa, +12, é 4ª; a ordem da pt, Santos 4º, só sai com menos derrotas, sem o regulamento); 1929 LAF: o Paulista 1-0 SC Internacional (14/07) está na página e não na tabela dela, e o Independência tem 2 pontos a mais na tabela; 1929 LAF artilheiro: a sptops.htm dá Friedenreich 29, o FN dá 29 em 1928 LAF e 16 (Friedenreich e Nabor) em 1929; 36 casos de clube com dois jogos no mesmo dia em que o FN tem o mesmo dia (sem 2ª fonte).
 - Autores dos gols e cartões nos anos sem RSSSF com autores: jogo a jogo, pela ficha do ogol (prioridade baixa).
 
 ## 10. Arquivos e comandos

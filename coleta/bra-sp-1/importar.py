@@ -217,6 +217,12 @@ PONTOS_FORA_DE_CAMPO: dict[tuple[str, str, str, str], tuple[str, str]] = {
     ("1984", "1984-09-09", "Palmeiras", "São Paulo"): ("São Paulo", "doping de jogador do Palmeiras (FN)"),
     ("1986", "1986-03-19", "Palmeiras", "Santo André"): ("Palmeiras", "FN"),
     ("1990", "1990-08-05", "Botafogo-SP", "Corinthians"): ("Corinthians", "W.O. 0-2 dado ao Corinthians (FN)"),
+    # 1929 LAF: "X 0 x WO Y" na página (o leitor lia como placar): Y entregou os pontos (FN; com eles as campanhas fecham com
+    # a tabela da própria página; SP-018)
+    **{("1929 LAF", d, m, v): (m, f"W.O. (\"0 x WO\" na página; FN: o {o} entregou os pontos) (SP-018)") for d, m, v, o in (
+        ("1929-09-15", "AA das Palmeiras", "Ponte Preta", "Ponte Preta"),
+        ("1929-09-22", "Independência-SP", "Paulista", "Paulista"),
+        ("1929-11-15", "AA São Bento", "Portuguesa Santista", "Portuguesa Santista"))},
 }
 # jogos que faltam, com os pontos dados fora de campo (sem placar): (temporada, data, mandante, visitante, vencedor, motivo)
 JOGOS_EXTRA_WO: list[tuple[str, str, str, str, str, str]] = [
@@ -254,6 +260,18 @@ JOGO_CORRIGIDO: dict[tuple[str, str, str, str], tuple[dict, str]] = {
     ("1981", "1981-06-18", "XV de Jaú", "São Paulo"): ({"placar": (1, 1)}, "FN e ogol (QS-012)"),
     ("1995", "1995-03-20", "Santos", "Ponte Preta"): ({"placar": (4, 1)}, "FN e ogol (QS-012)"),
     ("1999", "1999-01-31", "Rio Branco-SP", "São José-SP"): ({"placar": (2, 1)}, "FN e ogol (QS-012)"),
+    # clube com 2 jogos no mesmo dia: o Futebol Nacional dá o outro jogo nesse dia e este noutro, com o mesmo placar (SP-021)
+    **{(t, d, m, v): ({"data": nova}, f"o {c} jogava outro jogo em {d}; data do Futebol Nacional (SP-021)")
+       for t, d, m, v, nova, c in (
+           ("1930", "1930-06-15", "Juventus-SP", "Germânia", "1930-06-22", "Germânia"),
+           ("1930", "1930-06-15", "Portuguesa", "Guarani", "1930-06-22", "Portuguesa"),
+           ("1945", "1945-04-15", "Ypiranga-SP", "Juventus-SP", "1945-04-21", "Ypiranga e o Juventus"),
+           ("1956", "1956-07-24", "XV de Jaú", "Noroeste", "1956-07-22", "XV de Jaú"),
+           ("1963", "1963-08-11", "Botafogo-SP", "Ferroviária-SP", "1963-08-15", "Ferroviária"),
+           ("1974", "1974-09-28", "São Paulo", "São Bento", "1974-08-28", "São Bento"),
+           ("1979", "1979-11-22", "Ponte Preta", "Guarani", "1980-01-27", "Ponte Preta"))},
+    ("1929 LAF", "1929-08-04", "AA das Palmeiras", "Paulistano-SP"):
+        ({"placar": (1, 3)}, "FN; a tabela da própria página só fecha com 1-3 (Paulistano 53 gols pró) (SP-018)"),
     ("2014", "2014-02-26", "XV de Piracicaba", "São Paulo"):
         ({"placar": (1, 3)}, "FN, ogol e FPF (jogo 103); os 3 autores do São Paulo já estão na página (QS-012)"),
     # 1998: o 2-4 do torneio do descenso (22/03) casou com o jogo de 11/02 do ogol (2-1 da 1ª fase, que na página vem sem
@@ -324,7 +342,8 @@ def correcoes_revisao(ano, partidas: list[Partida], log: list[str]) -> list[Part
         if chave(p) in PONTOS_FORA_DE_CAMPO:
             usados.add(chave(p))
             venc, motivo = PONTOS_FORA_DE_CAMPO[chave(p)]
-            campo = f"{p.gm}-{p.gv}" if p.gm is not None else "sem placar"
+            # "0 x WO" da página (1929 LAF) não é placar de campo: o leitor o lia como placar
+            campo = f"{p.gm}-{p.gv}" if p.gm is not None and "0 x WO" not in motivo else "sem placar"
             p.especial = "wo-m" if venc == nome(p.mandante) else "wo-v"
             p.obs = "; ".join(x for x in (p.obs, f"pontos dados ao {venc} fora de campo ({motivo}); placar de campo {campo}") if x)
             p.gm = p.gv = None
@@ -1001,13 +1020,20 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         ff = [p for p in partidas if p.fase == "Fase final"]
         cff = campanha(ff) if ff and len({p.grupo for p in ff}) == 1 else {}
     saldo_antes = str(ano) in CRITERIO_SALDO
+    # empate em pontos com a posição dividida na tabela publicada: vale a ordem em que a página lista (SP-003)
+    na_tabela = {}
+    if str(ano) in EMPATE_PELA_TABELA:
+        for tb, linhas, _ in tabs:
+            for i, c in enumerate(linhas):
+                na_tabela.setdefault(c, i)
     def pts(c):
         x = camp[c]
         return pv * x[1] + x[2] + ajustes.get(c, 0)
     def chave(c):
         x, y = camp[c], cff.get(c, [0] * 6)
         desempate = (-(x[4] - x[5]), -x[1]) if saldo_antes else (-x[1], -(x[4] - x[5]))
-        return (c != campeao, c != vice, -alcance[c], -(pv * y[1] + y[2]), -pts(c), *desempate, -x[4], nome(c))
+        return (c != campeao, c != vice, -alcance[c], -(pv * y[1] + y[2]), -pts(c), na_tabela.get(c, 999), *desempate, -x[4],
+                nome(c))
     # classificação geral publicada pela RSSSF (todos os clubes da edição)
     geral = [(tb, linhas) for tb, linhas, _ in tabs if len(linhas) >= len(camp) and len(tb.linhas) >= len(camp)]
     fonte = "calculada (fase alcançada, pontos, vitórias, saldo, gols pró)"
@@ -1042,6 +1068,14 @@ FASE_DECISIVA: dict[str, tuple[str, str]] = {
 }
 # desempate por saldo de gols antes das vitórias (regulamento da época; achado SP-017)
 CRITERIO_SALDO: set[str] = {"1971"}
+# empate em pontos que a RSSSF publica como posição dividida ("3" para os dois): a ordem da lista da página desempata
+# (a mesma da Wikipédia pt). 1917 fica pelo cálculo (a RSSSF põe o Corinthians em 3º, a pt o Santos); 1954 e 1959 sem
+# tabela publicada (só a pt dá o São Paulo em 3º) (SP-003)
+EMPATE_PELA_TABELA: dict[str, str] = {
+    "1927 LAF": "3º dividido entre Paulista e AA São Bento (11 pontos); a página lista o Paulista primeiro",
+    "1928 LAF": "3º dividido entre Jabaquara (Hespanha) e Ponte Preta (30 pontos); a página lista o Jabaquara primeiro",
+    "1930": "3º dividido entre Palmeiras (Palestra Itália) e Santos (40 pontos); a página lista o Palmeiras primeiro",
+}
 # a tabela geral publicada pela RSSSF não manda na ordem (D-02 A: eliminados na mesma fase pelos pontos da campanha toda):
 # temporada -> motivo
 SEM_TABELA_GERAL: dict[str, str] = {

@@ -85,7 +85,7 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
     a2 = participantes_a2()
     a1: dict[int, set[str]] = defaultdict(set)
     for ano, e in edicoes.items():
-        a1[int(str(ano)[:4])] |= {nome(x) for p in e["partidas"] for x in (p.mandante, p.visitante) if p.fase != "Repescagem"}
+        a1[int(str(ano)[:4])] |= {nome(x) for x in {y for p in e["partidas"] for y in (p.mandante, p.visitante)} - da_a2(e["partidas"])}
     for ano, e in edicoes.items():
         ps = e["partidas"]
         e["rebaixados"] = rebaixados(ano, e, a1, a2, log)
@@ -99,7 +99,13 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
         por_fase = defaultdict(list)
         for p in ps:
             por_fase[p.fase].append(p)
-        fases = sorted(por_fase, key=lambda f: (ORDEM.get(f, 0) if f != "Fase única" else 1, min(p.data or "9999" for p in por_fase[f])))
+        inicio = {f: min(p.data or "9999" for p in por_fase[f]) for f in por_fase}
+        fases = sorted((f for f in por_fase if ORDEM.get(f) != 0), key=lambda f: (ORDEM.get(f, 0) if f != "Fase única" else 1, inicio[f]))
+        # repescagem, torneio do rebaixamento e desempate (nível 0 no ORDEM, que vale para o pódio) entram na ordem da data,
+        # depois da última fase que começou antes (RC4-009)
+        for f in sorted((f for f in por_fase if ORDEM.get(f) == 0), key=lambda f: inicio[f]):
+            antes = [i for i, g in enumerate(fases) if inicio[g] <= inicio[f]]
+            fases.insert(antes[-1] + 1 if antes else 0, f)
         desenho = []
         for i, f in enumerate(fases, 1):
             tipo, ng, serie = tipo_fase(por_fase[f])
@@ -128,8 +134,20 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
         caidos = e["rebaixados"]
         ib = infobox(ano)
         subiram: set = set()   # 1ª divisão: acesso é de quem vem da A2 (fica para o pacote bra-sp-2)
+        # clube da A2 que só jogou a repescagem ou o torneio do rebaixamento contra a A1 não é participante da edição
+        # (1951 XV de Jaú, 1978 Velo Clube, 1979 Santo André, 1980 Catanduvense, 2002 Francana, 2003 Atlético Sorocaba;
+        # RC4-014): os jogos ficam, a linha da classificação e a conta de clubes não
+        so_contra_a2 = da_a2(ps)
+        fim = {f["clube"] for f in final[len(final) - len(so_contra_a2):]} if so_contra_a2 else set()
+        if fim != so_contra_a2:   # as posições dos outros não mudam: esses clubes têm de estar no fim da tabela
+            raise ValueError(f"{ano}: clube só da repescagem fora do fim da classificação: {[nome(c) for c in so_contra_a2]}")
+        if so_contra_a2:
+            log.append(f"{ano}: fora da classificação (só jogou contra a A1 a repescagem/rebaixamento): "
+                       f"{', '.join(nome(c) for c in so_contra_a2)} (RC4-014)")
         for f in final:
             c = f["clube"]
+            if c in so_contra_a2:
+                continue
             sit = "campeao" if c == campeao else "acesso" if nome(c) in subiram else "rebaixado" if c in caidos else ""
             if f["pos"] == 2 and sit == "" and len(final) > 1 and campeao:
                 sit = "vice"
@@ -166,7 +184,7 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
                     if n == topo:
                         linhas_art.append([str(ano), jog, nome(c), n, "contagem dos gols com autor"])
         # edição
-        num_clubes = len({x for p in ps for x in (p.mandante, p.visitante)})
+        num_clubes = len({x for p in ps for x in (p.mandante, p.visitante)} - so_contra_a2)
         vice = next((nome(f["clube"]) for f in final if f["pos"] == 2), "") if campeao else ""
         if str(ano) in CAMPEOES_DIVIDIDOS:   # título dividido: o vice é o da decisão D-07, não o outro campeão
             vice = CAMPEOES_DIVIDIDOS[str(ano)][1]
@@ -380,6 +398,12 @@ def participantes_a2() -> dict[int, set[str]]:
     return saida
 
 
+def da_a2(ps: list) -> set:
+    """Clubes que na edição só jogaram a repescagem ou o torneio do rebaixamento (os da A2 contra a A1)."""
+    ids = {x for p in ps for x in (p.mandante, p.visitante)}
+    return {c for c in ids if all(p.fase in ("Repescagem", "Torneio de rebaixamento") for p in ps if c in (p.mandante, p.visitante))}
+
+
 def rebaixados(ano, e: dict, a1: dict[int, set[str]], a2: dict[int, set[str]], log: list[str]) -> set[str]:
     """Rebaixados da temporada (achado SP-015): as marcas "Relegated" das tabelas da RSSSF, menos quem jogou a 1ª divisão
     no ano seguinte (1994, 1998, 1999, 2002), mais quem jogou a A2 no ano seguinte e não a 1ª (2014-2025, anos antigos sem
@@ -388,8 +412,7 @@ def rebaixados(ano, e: dict, a1: dict[int, set[str]], a2: dict[int, set[str]], l
     rebaixamento contra a A2 é da A2 e não cai (1979 Santo André, 1980 Catanduvense, 2002 Francana)."""
     t, y = str(ano), int(str(ano)[:4])
     ids = {x for p in e["partidas"] for x in (p.mandante, p.visitante)}
-    da_a2 = {c for c in ids if all(p.fase in ("Repescagem", "Torneio de rebaixamento")
-                                   for p in e["partidas"] if c in (p.mandante, p.visitante))}
+    so_a2 = da_a2(e["partidas"])
     if t in REBAIXADOS_MANUAL:
         nomes, fonte = REBAIXADOS_MANUAL[t]
         saida = {c for c in ids if nome(c) in nomes}
@@ -405,7 +428,7 @@ def rebaixados(ano, e: dict, a1: dict[int, set[str]], a2: dict[int, set[str]], l
     if y + 1 in a2:
         saida |= {c for c in ids if nome(c) in a2[y + 1] and nome(c) not in seguinte and (t, nome(c)) not in NAO_REBAIXADO}
     saida |= {c for c in ids if (t, nome(c)) in REBAIXADO_EXTRA}
-    return saida - da_a2
+    return saida - so_a2
 
 
 def rebaixados_rsssf(e: dict) -> set[str]:
@@ -460,6 +483,11 @@ NOME_ARTILHEIRO_FPF = {"Roger": "Róger Guedes", "Lopez": "Flaco López"}
 # artilheiro em que a FPF e o Futebol Nacional batem entre si contra a sptops.htm: temporada -> (lista, fonte)
 ARTILHEIRO_CORRIGIDO: dict[str, tuple[list[tuple[str, str, int]], str]] = {
     "2021": ([("Bruno Mezenga", "Ferroviária-SP", 9)], "FPF e Futebol Nacional: 9 gols (a sptops.htm dá 10; achado SP-024)"),
+    # anos de duas ligas em que a sptops.htm só traz a outra liga: o Futebol Nacional (a Wikipédia pt junta as duas ligas
+    # numa linha só e não serve; decisão QS-011) (SP-024)
+    "1927 APEA": ([("Araken Patuska", "Santos", 36)], "Futebol Nacional (a sptops.htm só traz a LAF em 1927; SP-024)"),
+    "1928 LAF": ([("Friedenreich", "Paulistano-SP", 29)], "Futebol Nacional (a sptops.htm só traz a APEA em 1928; SP-024)"),
+    "1936 LPF": ([("Teleco", "Corinthians", 28)], "Futebol Nacional (a sptops.htm só traz a APEA em 1936; SP-024)"),
 }
 
 

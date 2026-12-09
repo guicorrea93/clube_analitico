@@ -1875,3 +1875,32 @@ Para o agente 1 e o agente de revisão. Plano `docs/revisao/plano-coleta-brasil.
    "Juventus-SC" (os jogos vão para "Juventus Jaraguá", "Juventus de Rio do Sul" e "Juventus (Porto União)").
 6. **Conferência:** as 18 coletas reimportadas e com o teste de carga OK; Catarinense 102 edições e 8.737 jogos.
 7. **Próximo:** Paulista, A2 e Série C do plano; D-60 e D-63 no fim; o Potiguar depois.
+
+## Paulista (`bra-sp-1`) — revisão de 03/12 — 09/12/2026
+
+Para o agente 1 e o agente de revisão. Plano `docs/revisao/plano-coleta-brasil.md`, seção "Paulista".
+
+1. **RC4-014:** clube da A2 que na edição só jogou a repescagem ou o torneio do rebaixamento contra a A1 sai da
+   classificação final e do `num_clubes` (os jogos ficam): 1951 XV de Jaú, 1978 Velo Clube, 1979 Santo André, 1980
+   Catanduvense, 2002 Francana, 2003 Atlético Sorocaba (`pacote.da_a2`; vale também para o conjunto de clubes da 1ª
+   divisão usado nos rebaixados). Com isso o A2-009 sai do site na recarga (o pacote da A2 já não tem os quatro acessos).
+2. **RC4-009:** repescagem, torneio do rebaixamento e desempate (nível 0 no `ORDEM`, que segue valendo para o pódio)
+   entram em `fases.csv` na ordem da data (1924, 1990, 1998, 2002...).
+3. **SP-003:** 3º lugar dividido na tabela publicada da RSSSF: vale a ordem em que a página lista (`EMPATE_PELA_TABELA`):
+   1927 LAF Paulista, 1928 LAF Jabaquara, 1930 Palmeiras (= Wikipédia pt). Ficam: 1917 (a RSSSF dá o Corinthians, como o
+   pacote), 1954 (Santos 34 x São Paulo 33; só a pt dá o São Paulo) e 1959 (sem tabela publicada).
+4. **SP-018:** 1929 LAF: três "X 0 x WO Y" da página que o leitor lia como placar viram W.O. para X (FN: Y entregou os
+   pontos): AA das Palmeiras x Ponte Preta, Independência x Paulista, AA São Bento x Portuguesa Santista; AA das Palmeiras
+   1-3 Paulistano (FN; a tabela da página só fecha assim). 9 de 12 clubes fecham com a tabela; ficam o Paulista 1-0 SC
+   Internacional de 14/07 (na página, fora da tabela dela) e 2 pontos a mais do Independência na tabela.
+5. **SP-017:** 1984 e 2008 já estavam certos; 1971 fica pelo saldo (`CRITERIO_SALDO`): Corinthians 3º, Portuguesa 4º
+   (+12), Santos 5º (+6); a ordem da pt (Santos 4º) só sai com "menos derrotas", sem o regulamento.
+6. **SP-021:** 7 datas pelo FN onde o clube tinha 2 jogos no mesmo dia e o FN dá o outro dia com o mesmo placar (1930
+   Juventus x Germânia e Portuguesa x Guarani, 1945 Ypiranga x Juventus, 1956 XV de Jaú x Noroeste, 1963 Botafogo x
+   Ferroviária, 1974 São Paulo x São Bento, 1979 Ponte Preta x Guarani = semifinal em 27/01/1980); de 44 para 36 casos;
+   nos 36 o FN tem o mesmo dia (sem 2ª fonte).
+7. **SP-024:** artilheiros de 1927 APEA (Araken, 36), 1928 LAF (Friedenreich, 29) e 1936 LPF (Teleco, 28) pelo FN (a
+   sptops.htm só traz a outra liga desses anos; a pt junta as ligas). Aberto: 1929 LAF (sptops: Friedenreich 29; FN: 29
+   em 1928 e 16 em 1929, Friedenreich e Nabor).
+8. **Conferência:** Paulista 135 edições, 21.849 jogos; A2 rodada de novo, sem mudança; teste de carga OK. **Pedido ao
+   agente 1:** recarregar o Paulista. **Próximo:** A2 (A2-018, A2-024, RC4-013) e Série C.

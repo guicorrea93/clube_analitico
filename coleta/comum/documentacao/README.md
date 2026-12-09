@@ -9,7 +9,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Brasileiro Série C | 39 (1981–2026) | 8705 | 6051 | 0 | 379 | 417 / 31 | não | 2 | [bra-serie-c](bra-serie-c.md) |
 | Campeonato Brasileiro Série D | 18 (2009–2026) | 6032 | 11227 | 0 | 333 | 429 / 6 | não | 2 | [bra-serie-d](bra-serie-d.md) |
 | Copa do Brasil | 37 (1989–2025) | 4010 | 5764 | 0 | 399 | 61 / 0 | sim (37 edições, 4010 jogos) | 4 | [bra-copa-do-brasil](bra-copa-do-brasil.md) |
-| Campeonato Paulista | 135 (1902–2026) | 21849 | 6405 | 0 | 112 | 222 / 120 | não | 3 | [bra-sp-1](bra-sp-1.md) |
+| Campeonato Paulista | 135 (1902–2026) | 21849 | 6405 | 0 | 112 | 222 / 120 | não | 4 | [bra-sp-1](bra-sp-1.md) |
 | Campeonato Paulista Série A2 | 80 (1947–2026) | 9214 | 4526 | 0 | 184 | 133 / 32 | não | 4 | [bra-sp-2](bra-sp-2.md) |
 | Campeonato Carioca | 129 (1906–2026) | 14054 | 3383 | 0 | 84 | 229 / 119 | sim (129 edições, 14125 jogos) | 3 | [bra-rj-1](bra-rj-1.md) |
 | Campeonato Mineiro | 113 (1915–2026) | 11516 | 24318 | 0 | 96 | 281 / 200 | sim (113 edições, 11518 jogos) | 4 | [bra-mg-1](bra-mg-1.md) |
@@ -38,7 +38,8 @@ Fora das fichas: `bra-serie-a-artilheiros` (artilheiros oficiais da Série A, 19
 - **bra-copa-do-brasil:** CB-005 (D-13): 1990 (volta Santa Cruz x América-RN) e 1991 (Vitória x Remo) ficam como estão até um jornal da época.
 - **bra-copa-do-brasil:** Autores dos gols antes de 2013 e cartões: jogo a jogo, pela ficha do ogol (prioridade baixa).
 - **bra-sp-1:** Plano da revisão (docs/revisao/plano-coleta-brasil.md) concluído em 24/11, em 5 commits (ERRADO NO AR, jogos, FPF e 2026, pacote.py, pódio); detalhes em docs/coleta/pedidos.md.
-- **bra-sp-1:** Ficam como estão, com o motivo: 3º lugar de 1917 e 1954 (o FN confirma o pacote; a Wikipédia diverge), 1927 LAF, 1928 LAF e 1930 (3º dividido na RSSSF), 1959 (empate sem regra da época); 44 casos de clube com dois jogos no mesmo dia de 1906 a 1983 (conferir com o Futebol Nacional); artilheiro de 1927 APEA, 1928 LAF e 1936 LPF.
+- **bra-sp-1:** Revisão de 03/12, feita em 09/12: RC4-014 (clube da A2 só da repescagem fora da classificação), RC4-009 (fases de nível 0 na ordem da data), SP-003 (3º dividido na RSSSF em 1927 LAF, 1928 LAF e 1930: vale a ordem da página, EMPATE_PELA_TABELA), SP-018 (1929 LAF: três "0 x WO" e um placar pelo FN), SP-021 (7 datas pelo FN), SP-024 (artilheiros de 1927 APEA, 1928 LAF e 1936 LPF pelo FN).
+- **bra-sp-1:** Ficam como estão, com o motivo: 3º lugar de 1917 (a RSSSF dá o Corinthians, como o pacote; a pt, o Santos), 1954 (Santos 34 x São Paulo 33; só a pt dá o São Paulo) e 1959 (empate sem tabela publicada); 1971 pelo saldo (a Portuguesa, +12, é 4ª; a ordem da pt, Santos 4º, só sai com menos derrotas, sem o regulamento); 1929 LAF: o Paulista 1-0 SC Internacional (14/07) está na página e não na tabela dela, e o Independência tem 2 pontos a mais na tabela; 1929 LAF artilheiro: a sptops.htm dá Friedenreich 29, o FN dá 29 em 1928 LAF e 16 (Friedenreich e Nabor) em 1929; 36 casos de clube com dois jogos no mesmo dia em que o FN tem o mesmo dia (sem 2ª fonte).
 - **bra-sp-1:** Autores dos gols e cartões nos anos sem RSSSF com autores: jogo a jogo, pela ficha do ogol (prioridade baixa).
 - **bra-sp-2:** Plano da revisão concluído em 24/11 (ERRADO NO AR, A2-001 e as partes A, B e C); detalhes em docs/coleta/pedidos.md.
 - **bra-sp-2:** 1967-1984: só os jogos que a Wikipédia traz (finais e fases finais); os jogos dos campeões nas páginas da RSSSF de 1968, 1969, 1971, 1976, 1980 e 1984 ainda não entraram. Clubes novos a conferir pela revisão: Vasco da Gama (1969) e Americana (1976), os dois de Americana; Presidente Prudente FC (1974).
