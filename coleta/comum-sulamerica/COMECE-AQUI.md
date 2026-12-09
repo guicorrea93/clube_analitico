@@ -146,12 +146,14 @@ correção de cada um está no `docs/revisao/achados.csv`, depois de "SUGESTÃO:
   fase nova zera a rodada (mata-mata sem rodada herdada). par-1: `_estadio` com uma grafia por estádio (`_ESTADIO_IGUAL`).
   per-1: `PONTOS_ES` (pontos da es por clube, 2022) e `ranking_liga` devolve os números da linha (pontos de 1912). uru-1:
   CORRIGE aceita "data". Próximo: as copas.
-- **09/12: Copas, feito, sem commit.** Ids no fim de `pedidos-sulamerica.md`. Novos no `copa_rsssf.py`: pênaltis da
+- **09/12: Copas, no GitHub (06a9971b).** Ids no fim de `pedidos-sulamerica.md`. Novos no `copa_rsssf.py`: pênaltis da
   nota ("4-5pen") nas colunas, vencedor nos pênaltis sem placar na observação, `ordem_fases` na edição, classificação pelas
   tabelas publicadas (somadas) nas edições sem jogos. Correções de placar pelas `trocas` da edição, com a fonte na
   observação (`_CORRIGE_RSSSF` na col-copa e na arg-copa; `_PEN_WIKI` na chi-copa). Abertos: datas da Wikipédia nas
   edições modernas da chi-copa e da ven-copa (páginas por baixar). Com isso o plano da revisão de 03/12 está feito, fora
   os que pedem 3ª fonte, os que esperam 2026 (arg-2, col-2) e os do agente 1.
+- **09/12: datas da Wikipédia nas copas, feito, sem commit.** `datas_wiki_copas.py` (novo) e o campo `datas_wiki` da
+  edição: 174 datas na ven-copa e 47 na chi-copa, só em jogos sem data (mesmo mandante, visitante e placar).
 
 **Vale acima de tudo: `docs/coleta/plano-de-coleta.md` (Guilherme, 25/11).** Fases: 1) 1ªs divisões; 2) copas
 nacionais; 3) 2ªs divisões; 4) o resto (3ª divisão e abaixo, supercopa e copa da liga, regionais). Sempre na ordem do

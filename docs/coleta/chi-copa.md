@@ -88,6 +88,8 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/chi-c
 
 **ESPN:** jogos ligados a um jogo da ESPN (mesmos clubes, mando e placar; data até 1 dia), de onde vêm hora, estádio, cidade e público; 252 jogos sem data na RSSSF ou na Wikipédia ganharam a da ESPN; 33 datas e 27 mandos trocados pelos da ESPN (o estádio confirma; nota na observação). Por edição: 2014/15: 124 de 125; 2015: 125 de 125; 2016: 54 de 56; 2017: 58 de 61; 2018: 93 de 94; 2019/20: 73 de 75; 2021: 68 de 73; 2022: 84 de 91; 2023: 87 de 88; 2024: 106 de 119; 2025: 125 de 125.
 
+**Datas da Wikipédia em espanhol:** 47 jogos que a RSSSF e a ESPN deixam sem data ganharam a da página da edição na Wikipédia (mesmo mandante, visitante e placar; nota na observação).
+
 **Placar diferente da ESPN (4 jogos; mesmos clubes, data até 1 dia; decidir com a Wikipédia em espanhol como 3ª fonte):**
 
 - 2016 2016-07-08 Deportes Copiapó 3-0 Cobresal (chile2017:541); ESPN Deportes Copiapó 0-1 Cobresal (457393)

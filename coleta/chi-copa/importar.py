@@ -334,6 +334,11 @@ CAMPEOES_WIKI = {
     "2015": "Universidad de Chile", "2016": "Colo Colo", "2017": "Santiago Wanderers", "2018": "Palestino", "2019/20": "Colo Colo",
     "2021": "Colo Colo", "2022": "Magallanes", "2023": "Colo Colo", "2024": "Universidad de Chile", "2025": "Huachipato"}
 
+# CHICOPA-002 / VENCOPA-001 (09/12/2026): datas da Wikipédia em espanhol para os jogos que a RSSSF e a ESPN deixam sem data
+for _ed in EDICOES:
+    if _ed.ano_inicio >= 2009:
+        _ed.datas_wiki = f"Copa Chile {_ed.temporada.replace('/', '-')}"
+
 COPA = Copa(slug=SLUG, competicao=COMPETICAO, edicoes=EDICOES, fases=FASES, linhas=linhas, clube=clube, clubes=CLUBES,
             autores=autores, campeoes_wiki=CAMPEOES_WIKI, fonte_pagina="https://www.rsssf.org/tablesc/{pagina}.html",
             fases_pontos=[GRU, GR2, FFIN],

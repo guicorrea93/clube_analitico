@@ -1838,3 +1838,17 @@ têm fases novas e 4 jogos a menos em 1988.
 
 **Para o agente 1:** recarregar chi-copa, ven-copa, col-copa, ecu-copa, par-copa, arg-copa e uru-copa; clubes novos "UCV Aragua",
 "UA Aragua" e "3 de Febrero de Asunción"; "Depor FC" sai (vira Atlético FC de Cali) e "Liga de Cuenca" vira LDU de Cuenca.
+
+## Datas da Wikipédia nas copas (CHICOPA-002, VENCOPA-001) — 09/12/2026
+
+- `datas_wiki_copas.py` (novo, comum): baixa a página da edição na Wikipédia es (e os anexos ligados a ela, "Anexo:...
+  2009") e lê os jogos com data ({{Partido}} e tabelas); a data só entra num jogo da RSSSF sem data, com o mesmo mandante,
+  visitante e placar (um só jogo assim na página), com a nota "data pela Wikipédia em espanhol". Campo `datas_wiki` da
+  edição (Copa Venezuela de 2007 em diante; Copa Chile de 2009 em diante).
+- ven-copa: 174 datas (2008-2018). chi-copa: 47 (2012/13, 2013/14, 2018). Nenhum jogo, placar ou mando mudou.
+- O que segue sem data não está na Wikipédia: fases iniciais que ela não traz (Copa Venezuela 2007, 2015, 2019 e 2024;
+  Copa Chile 2009, 2010, 2022 e 2024) e as edições antigas (1958-1983), sem data em nenhuma fonte.
+- 38 páginas novas em `data/coleta/ven-copa/wikipedia/` e `data/coleta/chi-copa/wikipedia/`.
+
+**Para o agente 1:** recarregar ven-copa e chi-copa.
+

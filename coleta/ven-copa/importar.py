@@ -214,6 +214,11 @@ COMPETICAO = {
 
 CAMPEOES_WIKI = {t: c for t, (c, _) in CAMPEOES.items()}
 
+# CHICOPA-002 / VENCOPA-001 (09/12/2026): datas da Wikipédia em espanhol para os jogos que a RSSSF e a ESPN deixam sem data
+for _ed in EDICOES:
+    if _ed.ano_inicio >= 2007:
+        _ed.datas_wiki = f"Copa Venezuela {_ed.temporada.replace('/', '-')}"
+
 COPA = Copa(slug=SLUG, competicao=COMPETICAO, edicoes=EDICOES, fases=FASES, linhas=linhas, clube=clube, clubes=CLUBES,
             autores=autores, campeoes_wiki=CAMPEOES_WIKI, fonte_pagina="https://www.rsssf.org/tablesv/{pagina}.html",
             fases_pontos=[GRU, GR2, FFIN], ignorar=[r"\bxxx\b"])   # linhas das tabelas de confrontos (lidas à parte)

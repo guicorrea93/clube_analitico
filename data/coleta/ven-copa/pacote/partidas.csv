@@ -605,8 +605,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0058,2008,Semifinal,,,2008-11-12,,Atlético El Vigía,Deportivo Anzoátegui,1,3,,,,,,,RSSSF,rsssf:venez09:1134,,
 2008-0059,2008,Semifinal,,,,,Unión Atlético San Antonio,Estudiantes de Mérida,1,2,,,,,,,RSSSF,rsssf:venez09:1130,,
 2008-0060,2008,Semifinal,,,,,Deportivo Anzoátegui,Atlético El Vigía,3,0,,,,,,,RSSSF,rsssf:venez09:1134,,1st leg in Mérida
-2008-0061,2008,Final,,,,,Deportivo Anzoátegui,Estudiantes de Mérida,2,1,,,,,,,RSSSF,rsssf:venez09:1140,,
-2008-0062,2008,Final,,,,,Estudiantes de Mérida,Deportivo Anzoátegui,0,1,,,,,,,RSSSF,rsssf:venez09:1140,,
+2008-0061,2008,Final,,,2008-12-03,,Deportivo Anzoátegui,Estudiantes de Mérida,2,1,,,,,,,RSSSF,rsssf:venez09:1140,,data pela Wikipédia em espanhol
+2008-0062,2008,Final,,,2008-12-11,,Estudiantes de Mérida,Deportivo Anzoátegui,0,1,,,,,,,RSSSF,rsssf:venez09:1140,,data pela Wikipédia em espanhol
 2009-0001,2009,Primeira fase,,,2009-09-02,,Fundación Cesarger,Unión Atlético Piar,2,3,,,,,,,RSSSF,rsssf:venez2010:671,,
 2009-0002,2009,Primeira fase,,,2009-09-02,,UA Aragua,Universidad Central,3,2,,,,,,,RSSSF,rsssf:venez2010:672,,in San Mateo
 2009-0003,2009,Primeira fase,,,2009-09-02,,La Victoria FC,Tucanes de Amazonas,0,0,4,2,,,,,RSSSF,rsssf:venez2010:673,,
@@ -657,17 +657,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0048,2009,Quartas de final,,,2009-10-07,,Trujillanos,Carabobo FC,2,1,,,,,,,RSSSF,rsssf:venez2010:725,,
 2009-0049,2009,Quartas de final,,,2009-10-07,,Deportivo Italia,Caracas FC,1,5,,,,,,,RSSSF,rsssf:venez2010:727,,
 2009-0050,2009,Quartas de final,,,2009-10-07,,Zamora FC,Deportivo Táchira,2,1,,,,,,,RSSSF,rsssf:venez2010:729,,
-2009-0051,2009,Quartas de final,,,2009-10-28,,Deportivo Anzoátegui,Monagas SC,2,3,,,,,,,RSSSF,rsssf:venez2010:731,,
-2009-0052,2009,Quartas de final,,,,,Carabobo FC,Trujillanos,1,1,,,,,,,RSSSF,rsssf:venez2010:725,,
-2009-0053,2009,Quartas de final,,,,,Caracas FC,Deportivo Italia,1,0,,,,,,,RSSSF,rsssf:venez2010:727,,
-2009-0054,2009,Quartas de final,,,,,Deportivo Táchira,Zamora FC,2,0,,,,,,,RSSSF,rsssf:venez2010:729,,
-2009-0055,2009,Quartas de final,,,,,Monagas SC,Deportivo Anzoátegui,1,1,,,,,,,RSSSF,rsssf:venez2010:731,,
-2009-0056,2009,Semifinal,,,,,Trujillanos,Deportivo Táchira,2,1,,,,,,,RSSSF,rsssf:venez2010:734,,
-2009-0057,2009,Semifinal,,,,,Deportivo Táchira,Trujillanos,1,1,,,,,,,RSSSF,rsssf:venez2010:734,,
-2009-0058,2009,Semifinal,,,,,Monagas SC,Caracas FC,1,2,,,,,,,RSSSF,rsssf:venez2010:735,,
-2009-0059,2009,Semifinal,,,,,Caracas FC,Monagas SC,3,0,,,,,,,RSSSF,rsssf:venez2010:735,,2nd leg in Barquisimeto
-2009-0060,2009,Final,,,,,Trujillanos,Caracas FC,0,1,,,,,,,RSSSF,rsssf:venez2010:738,,
-2009-0061,2009,Final,,,,,Caracas FC,Trujillanos,3,0,,,,,,,RSSSF,rsssf:venez2010:738,,
+2009-0051,2009,Quartas de final,,,2009-10-11,,Carabobo FC,Trujillanos,1,1,,,,,,,RSSSF,rsssf:venez2010:725,,data pela Wikipédia em espanhol
+2009-0052,2009,Quartas de final,,,2009-10-11,,Deportivo Táchira,Zamora FC,2,0,,,,,,,RSSSF,rsssf:venez2010:729,,data pela Wikipédia em espanhol
+2009-0053,2009,Quartas de final,,,2009-10-12,,Caracas FC,Deportivo Italia,1,0,,,,,,,RSSSF,rsssf:venez2010:727,,data pela Wikipédia em espanhol
+2009-0054,2009,Quartas de final,,,2009-10-28,,Deportivo Anzoátegui,Monagas SC,2,3,,,,,,,RSSSF,rsssf:venez2010:731,,
+2009-0055,2009,Quartas de final,,,2009-11-04,,Monagas SC,Deportivo Anzoátegui,1,1,,,,,,,RSSSF,rsssf:venez2010:731,,data pela Wikipédia em espanhol
+2009-0056,2009,Semifinal,,,2009-11-11,,Trujillanos,Deportivo Táchira,2,1,,,,,,,RSSSF,rsssf:venez2010:734,,data pela Wikipédia em espanhol
+2009-0057,2009,Semifinal,,,2009-11-11,,Monagas SC,Caracas FC,1,2,,,,,,,RSSSF,rsssf:venez2010:735,,data pela Wikipédia em espanhol
+2009-0058,2009,Semifinal,,,2009-11-18,,Deportivo Táchira,Trujillanos,1,1,,,,,,,RSSSF,rsssf:venez2010:734,,data pela Wikipédia em espanhol
+2009-0059,2009,Semifinal,,,2009-11-18,,Caracas FC,Monagas SC,3,0,,,,,,,RSSSF,rsssf:venez2010:735,,2nd leg in Barquisimeto; data pela Wikipédia em espanhol
+2009-0060,2009,Final,,,2008-04-02,,Trujillanos,Caracas FC,0,1,,,,,,,RSSSF,rsssf:venez2010:738,,data pela Wikipédia em espanhol
+2009-0061,2009,Final,,,2008-04-16,,Caracas FC,Trujillanos,3,0,,,,,,,RSSSF,rsssf:venez2010:738,,data pela Wikipédia em espanhol
 2010-0001,2010,Primeira fase,,,2010-08-26,,Deportivo Madeirense,Fundación Cesarger,2,4,,,,,,,RSSSF,rsssf:venez2011:581,,
 2010-0002,2010,Primeira fase,,,2010-08-26,,Academia Emeritense,Real Bolívar,,,,,awd,,,,RSSSF,rsssf:venez2011:582,,awarded to Real Bolivar
 2010-0003,2010,Primeira fase,,,2010-09-25,,Unión Atlético Falcón,Unión Atlético Maracaibo,0,0,2,4,,,,,RSSSF,rsssf:venez2011:566,,
@@ -758,35 +758,35 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0026,2011,Primeira fase,,,,,Yaracuyanos,Carabobo FC,1,2,,,,,,,RSSSF,rsssf:venez2012:98,,
 2011-0027,2011,Primeira fase,,,,,Deportivo Lara,Portuguesa FC,1,2,,,,,,,RSSSF,rsssf:venez2012:99,,
 2011-0028,2011,Primeira fase,,,,,Deportivo Anzoátegui,Fundación Cesarger,4,1,,,,,,,RSSSF,rsssf:venez2012:100,,
-2011-0029,2011,Oitavas de final,,,,,Deportivo Anzoátegui,Caracas FC,2,1,,,,,,,RSSSF,rsssf:venez2012:103,,
-2011-0030,2011,Oitavas de final,,,,,Caracas FC,Deportivo Anzoátegui,3,1,,,,,,,RSSSF,rsssf:venez2012:103,,
-2011-0031,2011,Oitavas de final,,,,,Tucanes de Amazonas,Angostura FC,2,1,,,,,,,RSSSF,rsssf:venez2012:104,,
-2011-0032,2011,Oitavas de final,,,,,Angostura FC,Tucanes de Amazonas,0,0,,,,,,,RSSSF,rsssf:venez2012:104,,
-2011-0033,2011,Oitavas de final,,,,,Deportivo Italia,Aragua FC,1,1,,,,,,,RSSSF,rsssf:venez2012:105,,
-2011-0034,2011,Oitavas de final,,,,,Aragua FC,Deportivo Italia,1,0,,,,,,,RSSSF,rsssf:venez2012:105,,
-2011-0035,2011,Oitavas de final,,,,,Mineros de Guayana,Real Esppor,2,1,,,,,,,RSSSF,rsssf:venez2012:106,,
-2011-0036,2011,Oitavas de final,,,,,Real Esppor,Mineros de Guayana,3,2,,,,,,,RSSSF,rsssf:venez2012:106,,
-2011-0037,2011,Oitavas de final,,,,,Llaneros de Guanare,Trujillanos,1,1,,,,,,,RSSSF,rsssf:venez2012:107,,
-2011-0038,2011,Oitavas de final,,,,,Trujillanos,Llaneros de Guanare,1,0,,,,,,,RSSSF,rsssf:venez2012:107,,
-2011-0039,2011,Oitavas de final,,,,,Deportivo Lara,Zamora FC,3,2,,,,,,,RSSSF,rsssf:venez2012:108,,
-2011-0040,2011,Oitavas de final,,,,,Zamora FC,Deportivo Lara,2,1,,,,,,,RSSSF,rsssf:venez2012:108,,
-2011-0041,2011,Oitavas de final,,,,,Carabobo FC,Lotería del Táchira,2,0,,,,,,,RSSSF,rsssf:venez2012:109,,
-2011-0042,2011,Oitavas de final,,,,,Lotería del Táchira,Carabobo FC,2,3,,,,,,,RSSSF,rsssf:venez2012:109,,
-2011-0043,2011,Oitavas de final,,,,,Deportivo Táchira,Atlético El Vigía,1,0,,,,,,,RSSSF,rsssf:venez2012:110,,
-2011-0044,2011,Oitavas de final,,,,,Atlético El Vigía,Deportivo Táchira,1,0,3,1,,,,,RSSSF,rsssf:venez2012:110,,
-2011-0045,2011,Quartas de final,,,,,Carabobo FC,Atlético El Vigía,1,0,,,,,,,RSSSF,rsssf:venez2012:113,,
-2011-0046,2011,Quartas de final,,,,,Atlético El Vigía,Carabobo FC,4,0,,,,,,,RSSSF,rsssf:venez2012:113,,
-2011-0047,2011,Quartas de final,,,,,Aragua FC,Mineros de Guayana,0,1,,,,,,,RSSSF,rsssf:venez2012:114,,
-2011-0048,2011,Quartas de final,,,,,Mineros de Guayana,Aragua FC,3,1,,,,,,,RSSSF,rsssf:venez2012:114,,
-2011-0049,2011,Quartas de final,,,,,Tucanes de Amazonas,Caracas FC,1,2,,,,,,,RSSSF,rsssf:venez2012:115,,
-2011-0050,2011,Quartas de final,,,,,Caracas FC,Tucanes de Amazonas,1,0,,,,,,,RSSSF,rsssf:venez2012:115,,
-2011-0051,2011,Quartas de final,,,,,Zamora FC,Trujillanos,1,3,,,,,,,RSSSF,rsssf:venez2012:116,,
-2011-0052,2011,Quartas de final,,,,,Trujillanos,Zamora FC,2,1,,,,,,,RSSSF,rsssf:venez2012:116,,
-2011-0053,2011,Semifinal,,,,,Trujillanos,Atlético El Vigía,1,0,,,,,,,RSSSF,rsssf:venez2012:119,,
-2011-0054,2011,Semifinal,,,,,Atlético El Vigía,Trujillanos,0,3,,,,,,,RSSSF,rsssf:venez2012:119,,
-2011-0055,2011,Semifinal,,,,,Caracas FC,Mineros de Guayana,1,2,,,,,,,RSSSF,rsssf:venez2012:120,,
-2011-0056,2011,Semifinal,,,,,Mineros de Guayana,Caracas FC,1,1,,,,,,,RSSSF,rsssf:venez2012:120,,
-2011-0057,2011,Final,,,,,Trujillanos,Mineros de Guayana,1,2,,,,,,,RSSSF,rsssf:venez2012:123,,
+2011-0029,2011,Oitavas de final,,,2011-10-05,,Deportivo Anzoátegui,Caracas FC,2,1,,,,,,,RSSSF,rsssf:venez2012:103,,data pela Wikipédia em espanhol
+2011-0030,2011,Oitavas de final,,,2011-10-05,,Tucanes de Amazonas,Angostura FC,2,1,,,,,,,RSSSF,rsssf:venez2012:104,,data pela Wikipédia em espanhol
+2011-0031,2011,Oitavas de final,,,2011-10-05,,Deportivo Italia,Aragua FC,1,1,,,,,,,RSSSF,rsssf:venez2012:105,,data pela Wikipédia em espanhol
+2011-0032,2011,Oitavas de final,,,2011-10-05,,Mineros de Guayana,Real Esppor,2,1,,,,,,,RSSSF,rsssf:venez2012:106,,data pela Wikipédia em espanhol
+2011-0033,2011,Oitavas de final,,,2011-10-05,,Llaneros de Guanare,Trujillanos,1,1,,,,,,,RSSSF,rsssf:venez2012:107,,data pela Wikipédia em espanhol
+2011-0034,2011,Oitavas de final,,,2011-10-05,,Deportivo Lara,Zamora FC,3,2,,,,,,,RSSSF,rsssf:venez2012:108,,data pela Wikipédia em espanhol
+2011-0035,2011,Oitavas de final,,,2011-10-05,,Carabobo FC,Lotería del Táchira,2,0,,,,,,,RSSSF,rsssf:venez2012:109,,data pela Wikipédia em espanhol
+2011-0036,2011,Oitavas de final,,,2011-10-05,,Deportivo Táchira,Atlético El Vigía,1,0,,,,,,,RSSSF,rsssf:venez2012:110,,data pela Wikipédia em espanhol
+2011-0037,2011,Oitavas de final,,,2011-10-08,,Lotería del Táchira,Carabobo FC,2,3,,,,,,,RSSSF,rsssf:venez2012:109,,data pela Wikipédia em espanhol
+2011-0038,2011,Oitavas de final,,,2011-10-09,,Caracas FC,Deportivo Anzoátegui,3,1,,,,,,,RSSSF,rsssf:venez2012:103,,data pela Wikipédia em espanhol
+2011-0039,2011,Oitavas de final,,,2011-10-09,,Angostura FC,Tucanes de Amazonas,0,0,,,,,,,RSSSF,rsssf:venez2012:104,,data pela Wikipédia em espanhol
+2011-0040,2011,Oitavas de final,,,2011-10-09,,Aragua FC,Deportivo Italia,1,0,,,,,,,RSSSF,rsssf:venez2012:105,,data pela Wikipédia em espanhol
+2011-0041,2011,Oitavas de final,,,2011-10-09,,Real Esppor,Mineros de Guayana,3,2,,,,,,,RSSSF,rsssf:venez2012:106,,data pela Wikipédia em espanhol
+2011-0042,2011,Oitavas de final,,,2011-10-09,,Trujillanos,Llaneros de Guanare,1,0,,,,,,,RSSSF,rsssf:venez2012:107,,data pela Wikipédia em espanhol
+2011-0043,2011,Oitavas de final,,,2011-10-09,,Zamora FC,Deportivo Lara,2,1,,,,,,,RSSSF,rsssf:venez2012:108,,data pela Wikipédia em espanhol
+2011-0044,2011,Oitavas de final,,,2011-10-09,,Atlético El Vigía,Deportivo Táchira,1,0,3,1,,,,,RSSSF,rsssf:venez2012:110,,data pela Wikipédia em espanhol
+2011-0045,2011,Quartas de final,,,2011-10-26,,Carabobo FC,Atlético El Vigía,1,0,,,,,,,RSSSF,rsssf:venez2012:113,,data pela Wikipédia em espanhol
+2011-0046,2011,Quartas de final,,,2011-10-26,,Aragua FC,Mineros de Guayana,0,1,,,,,,,RSSSF,rsssf:venez2012:114,,data pela Wikipédia em espanhol
+2011-0047,2011,Quartas de final,,,2011-10-26,,Tucanes de Amazonas,Caracas FC,1,2,,,,,,,RSSSF,rsssf:venez2012:115,,data pela Wikipédia em espanhol
+2011-0048,2011,Quartas de final,,,2011-10-26,,Zamora FC,Trujillanos,1,3,,,,,,,RSSSF,rsssf:venez2012:116,,data pela Wikipédia em espanhol
+2011-0049,2011,Quartas de final,,,2011-11-02,,Atlético El Vigía,Carabobo FC,4,0,,,,,,,RSSSF,rsssf:venez2012:113,,data pela Wikipédia em espanhol
+2011-0050,2011,Quartas de final,,,2011-11-02,,Mineros de Guayana,Aragua FC,3,1,,,,,,,RSSSF,rsssf:venez2012:114,,data pela Wikipédia em espanhol
+2011-0051,2011,Quartas de final,,,2011-11-02,,Caracas FC,Tucanes de Amazonas,1,0,,,,,,,RSSSF,rsssf:venez2012:115,,data pela Wikipédia em espanhol
+2011-0052,2011,Quartas de final,,,2011-11-02,,Trujillanos,Zamora FC,2,1,,,,,,,RSSSF,rsssf:venez2012:116,,data pela Wikipédia em espanhol
+2011-0053,2011,Semifinal,,,2011-11-09,,Trujillanos,Atlético El Vigía,1,0,,,,,,,RSSSF,rsssf:venez2012:119,,data pela Wikipédia em espanhol
+2011-0054,2011,Semifinal,,,2011-11-09,,Caracas FC,Mineros de Guayana,1,2,,,,,,,RSSSF,rsssf:venez2012:120,,data pela Wikipédia em espanhol
+2011-0055,2011,Semifinal,,,2011-11-13,,Atlético El Vigía,Trujillanos,0,3,,,,,,,RSSSF,rsssf:venez2012:119,,data pela Wikipédia em espanhol
+2011-0056,2011,Semifinal,,,2011-11-13,,Mineros de Guayana,Caracas FC,1,1,,,,,,,RSSSF,rsssf:venez2012:120,,data pela Wikipédia em espanhol
+2011-0057,2011,Final,,,2011-11-30,,Trujillanos,Mineros de Guayana,1,2,,,,,,,RSSSF,rsssf:venez2012:123,,data pela Wikipédia em espanhol
 2011-0058,2011,Final,,,,,Mineros de Guayana,Trujillanos,0,1,,,,,,,RSSSF,rsssf:venez2012:123,,
 2012-0001,2012,Primeira fase,,,2012-08-29,,Arroceros de Calabozo,Atlético Venezuela,1,3,,,,,,,RSSSF,rsssf:venez2013:598,,
 2012-0002,2012,Primeira fase,,,2012-08-29,,Estrella Roja,Deportivo Anzoátegui,3,1,,,,,,,RSSSF,rsssf:venez2013:599,,
@@ -816,36 +816,36 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-0026,2012,Primeira fase,,,,,Zulia FC,Trujillanos,0,1,,,,,,,RSSSF,rsssf:venez2013:609,,
 2012-0027,2012,Primeira fase,,,,,Yaracuyanos,Carabobo FC,1,0,,,,,,,RSSSF,rsssf:venez2013:610,,
 2012-0028,2012,Primeira fase,,,,,Estudiantes de Mérida,Ureña SC,0,0,4,2,,,,,RSSSF,rsssf:venez2013:611,,
-2012-0029,2012,Oitavas de final,,,,,SC Guaraní (Venezuela),Atlético El Vigía,0,1,,,,,,,RSSSF,rsssf:venez2013:614,,
-2012-0030,2012,Oitavas de final,,,,,Atlético El Vigía,SC Guaraní (Venezuela),1,2,,,,,,,RSSSF,rsssf:venez2013:614,,
-2012-0031,2012,Oitavas de final,,,,,Mineros de Guayana,Caracas FC,0,0,,,,,,,RSSSF,rsssf:venez2013:615,,
-2012-0032,2012,Oitavas de final,,,,,Caracas FC,Mineros de Guayana,0,0,4,3,,,,,RSSSF,rsssf:venez2013:615,,
-2012-0033,2012,Oitavas de final,,,,,Deportivo Italia,Atlético Venezuela,1,2,,,,,,,RSSSF,rsssf:venez2013:616,,
-2012-0034,2012,Oitavas de final,,,,,Atlético Venezuela,Deportivo Italia,2,0,,,,,,,RSSSF,rsssf:venez2013:616,,
-2012-0035,2012,Oitavas de final,,,,,Aragua FC,Deportivo Anzoátegui,2,2,,,,,,,RSSSF,rsssf:venez2013:617,,
-2012-0036,2012,Oitavas de final,,,,,Deportivo Anzoátegui,Aragua FC,2,2,,,,,,,RSSSF,rsssf:venez2013:617,,vencedor nos pênaltis: Anzoátegui; a fonte não dá o placar
-2012-0037,2012,Oitavas de final,,,,,Angostura FC,Real Esppor,1,3,,,,,,,RSSSF,rsssf:venez2013:618,,
-2012-0038,2012,Oitavas de final,,,,,Real Esppor,Angostura FC,6,0,,,,,,,RSSSF,rsssf:venez2013:618,,
-2012-0039,2012,Oitavas de final,,,,,Deportivo Lara,Estudiantes de Mérida,1,2,,,,,,,RSSSF,rsssf:venez2013:619,,
-2012-0040,2012,Oitavas de final,,,,,Estudiantes de Mérida,Deportivo Lara,5,2,,,,,,,RSSSF,rsssf:venez2013:619,,
-2012-0041,2012,Oitavas de final,,,,,Yaracuyanos,Zamora FC,1,1,,,,,,,RSSSF,rsssf:venez2013:620,,
-2012-0042,2012,Oitavas de final,,,,,Zamora FC,Yaracuyanos,3,1,,,,,,,RSSSF,rsssf:venez2013:620,,
-2012-0043,2012,Oitavas de final,,,,,Trujillanos,Deportivo Táchira,0,0,,,,,,,RSSSF,rsssf:venez2013:621,,
-2012-0044,2012,Oitavas de final,,,,,Deportivo Táchira,Trujillanos,1,1,,,,,,,RSSSF,rsssf:venez2013:621,,
-2012-0045,2012,Quartas de final,,,,,SC Guaraní (Venezuela),Estudiantes de Mérida,0,1,,,,,,,RSSSF,rsssf:venez2013:624,,
-2012-0046,2012,Quartas de final,,,,,Estudiantes de Mérida,SC Guaraní (Venezuela),4,2,,,,,,,RSSSF,rsssf:venez2013:624,,
-2012-0047,2012,Quartas de final,,,,,Trujillanos,Zamora FC,1,2,,,,,,,RSSSF,rsssf:venez2013:625,,
-2012-0048,2012,Quartas de final,,,,,Zamora FC,Trujillanos,2,1,,,,,,,RSSSF,rsssf:venez2013:625,,
-2012-0049,2012,Quartas de final,,,,,Caracas FC,Real Esppor,0,1,,,,,,,RSSSF,rsssf:venez2013:626,,
-2012-0050,2012,Quartas de final,,,,,Real Esppor,Caracas FC,0,1,4,3,,,,,RSSSF,rsssf:venez2013:626,,
-2012-0051,2012,Quartas de final,,,,,Deportivo Anzoátegui,Atlético Venezuela,3,1,,,,,,,RSSSF,rsssf:venez2013:627,,
-2012-0052,2012,Quartas de final,,,,,Atlético Venezuela,Deportivo Anzoátegui,1,0,,,,,,,RSSSF,rsssf:venez2013:627,,
-2012-0053,2012,Semifinal,,,,,Zamora FC,Estudiantes de Mérida,2,3,,,,,,,RSSSF,rsssf:venez2013:630,,
-2012-0054,2012,Semifinal,,,,,Estudiantes de Mérida,Zamora FC,1,0,,,,,,,RSSSF,rsssf:venez2013:630,,
-2012-0055,2012,Semifinal,,,,,Real Esppor,Deportivo Anzoátegui,0,0,,,,,,,RSSSF,rsssf:venez2013:631,,
-2012-0056,2012,Semifinal,,,,,Deportivo Anzoátegui,Real Esppor,3,1,,,,,,,RSSSF,rsssf:venez2013:631,,
-2012-0057,2012,Final,,,,,Deportivo Anzoátegui,Estudiantes de Mérida,1,1,,,,,,,RSSSF,rsssf:venez2013:634,,
-2012-0058,2012,Final,,,,,Estudiantes de Mérida,Deportivo Anzoátegui,0,1,,,,,,,RSSSF,rsssf:venez2013:634,,
+2012-0029,2012,Oitavas de final,,,2012-09-26,,Mineros de Guayana,Caracas FC,0,0,,,,,,,RSSSF,rsssf:venez2013:615,,data pela Wikipédia em espanhol
+2012-0030,2012,Oitavas de final,,,2012-09-26,,Deportivo Italia,Atlético Venezuela,1,2,,,,,,,RSSSF,rsssf:venez2013:616,,data pela Wikipédia em espanhol
+2012-0031,2012,Oitavas de final,,,2012-09-26,,Aragua FC,Deportivo Anzoátegui,2,2,,,,,,,RSSSF,rsssf:venez2013:617,,data pela Wikipédia em espanhol
+2012-0032,2012,Oitavas de final,,,2012-09-26,,Angostura FC,Real Esppor,1,3,,,,,,,RSSSF,rsssf:venez2013:618,,data pela Wikipédia em espanhol
+2012-0033,2012,Oitavas de final,,,2012-09-26,,Deportivo Lara,Estudiantes de Mérida,1,2,,,,,,,RSSSF,rsssf:venez2013:619,,data pela Wikipédia em espanhol
+2012-0034,2012,Oitavas de final,,,2012-09-26,,Yaracuyanos,Zamora FC,1,1,,,,,,,RSSSF,rsssf:venez2013:620,,data pela Wikipédia em espanhol
+2012-0035,2012,Oitavas de final,,,2012-09-26,,Trujillanos,Deportivo Táchira,0,0,,,,,,,RSSSF,rsssf:venez2013:621,,data pela Wikipédia em espanhol
+2012-0036,2012,Oitavas de final,,,2012-10-03,,Caracas FC,Mineros de Guayana,0,0,4,3,,,,,RSSSF,rsssf:venez2013:615,,data pela Wikipédia em espanhol
+2012-0037,2012,Oitavas de final,,,2012-10-03,,Deportivo Anzoátegui,Aragua FC,2,2,,,,,,,RSSSF,rsssf:venez2013:617,,data pela Wikipédia em espanhol; vencedor nos pênaltis: Anzoátegui; a fonte não dá o placar
+2012-0038,2012,Oitavas de final,,,2012-10-03,,Estudiantes de Mérida,Deportivo Lara,5,2,,,,,,,RSSSF,rsssf:venez2013:619,,data pela Wikipédia em espanhol
+2012-0039,2012,Oitavas de final,,,2012-10-03,,Zamora FC,Yaracuyanos,3,1,,,,,,,RSSSF,rsssf:venez2013:620,,data pela Wikipédia em espanhol
+2012-0040,2012,Oitavas de final,,,2012-10-03,,Deportivo Táchira,Trujillanos,1,1,,,,,,,RSSSF,rsssf:venez2013:621,,data pela Wikipédia em espanhol
+2012-0041,2012,Oitavas de final,,,2012-10-10,,Atlético Venezuela,Deportivo Italia,2,0,,,,,,,RSSSF,rsssf:venez2013:616,,data pela Wikipédia em espanhol
+2012-0042,2012,Oitavas de final,,,2012-10-11,,Real Esppor,Angostura FC,6,0,,,,,,,RSSSF,rsssf:venez2013:618,,data pela Wikipédia em espanhol
+2012-0043,2012,Oitavas de final,,,,,SC Guaraní (Venezuela),Atlético El Vigía,0,1,,,,,,,RSSSF,rsssf:venez2013:614,,
+2012-0044,2012,Oitavas de final,,,,,Atlético El Vigía,SC Guaraní (Venezuela),1,2,,,,,,,RSSSF,rsssf:venez2013:614,,
+2012-0045,2012,Quartas de final,,,2012-10-17,,Trujillanos,Zamora FC,1,2,,,,,,,RSSSF,rsssf:venez2013:625,,data pela Wikipédia em espanhol
+2012-0046,2012,Quartas de final,,,2012-10-17,,Caracas FC,Real Esppor,0,1,,,,,,,RSSSF,rsssf:venez2013:626,,data pela Wikipédia em espanhol
+2012-0047,2012,Quartas de final,,,2012-10-17,,Deportivo Anzoátegui,Atlético Venezuela,3,1,,,,,,,RSSSF,rsssf:venez2013:627,,data pela Wikipédia em espanhol
+2012-0048,2012,Quartas de final,,,2012-10-24,,Zamora FC,Trujillanos,2,1,,,,,,,RSSSF,rsssf:venez2013:625,,data pela Wikipédia em espanhol
+2012-0049,2012,Quartas de final,,,2012-10-24,,Real Esppor,Caracas FC,0,1,4,3,,,,,RSSSF,rsssf:venez2013:626,,data pela Wikipédia em espanhol
+2012-0050,2012,Quartas de final,,,2012-10-25,,Atlético Venezuela,Deportivo Anzoátegui,1,0,,,,,,,RSSSF,rsssf:venez2013:627,,data pela Wikipédia em espanhol
+2012-0051,2012,Quartas de final,,,,,SC Guaraní (Venezuela),Estudiantes de Mérida,0,1,,,,,,,RSSSF,rsssf:venez2013:624,,
+2012-0052,2012,Quartas de final,,,,,Estudiantes de Mérida,SC Guaraní (Venezuela),4,2,,,,,,,RSSSF,rsssf:venez2013:624,,
+2012-0053,2012,Semifinal,,,2012-10-31,,Zamora FC,Estudiantes de Mérida,2,3,,,,,,,RSSSF,rsssf:venez2013:630,,data pela Wikipédia em espanhol
+2012-0054,2012,Semifinal,,,2012-10-31,,Real Esppor,Deportivo Anzoátegui,0,0,,,,,,,RSSSF,rsssf:venez2013:631,,data pela Wikipédia em espanhol
+2012-0055,2012,Semifinal,,,2012-11-07,,Estudiantes de Mérida,Zamora FC,1,0,,,,,,,RSSSF,rsssf:venez2013:630,,data pela Wikipédia em espanhol
+2012-0056,2012,Semifinal,,,2012-11-14,,Deportivo Anzoátegui,Real Esppor,3,1,,,,,,,RSSSF,rsssf:venez2013:631,,data pela Wikipédia em espanhol
+2012-0057,2012,Final,,,2012-11-21,,Deportivo Anzoátegui,Estudiantes de Mérida,1,1,,,,,,,RSSSF,rsssf:venez2013:634,,data pela Wikipédia em espanhol
+2012-0058,2012,Final,,,2012-11-28,,Estudiantes de Mérida,Deportivo Anzoátegui,0,1,,,,,,,RSSSF,rsssf:venez2013:634,,data pela Wikipédia em espanhol
 2013-0001,2013,Primeira fase,,,2013-08-14,,Universidad Central,Arroceros de Calabozo,0,0,,,,,,,RSSSF,rsssf:venez2014:582,,
 2013-0002,2013,Primeira fase,,,2013-08-14,,Angostura FC,Estudiantes de Caroní,0,1,,,,,,,RSSSF,rsssf:venez2014:583,,
 2013-0003,2013,Primeira fase,,,2013-08-14,,Unión Atlético Falcón,Universidad de Los Andes,1,0,,,,,,,RSSSF,rsssf:venez2014:585,,
@@ -882,34 +882,34 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0034,2013,Segunda fase,,,,,Llaneros de Guanare,Policía de Lara,4,2,,,,,,,RSSSF,rsssf:venez2014:602,,
 2013-0035,2013,Segunda fase,,,,,Zulia FC,Yaracuyanos,0,1,,,,,,,RSSSF,rsssf:venez2014:603,,
 2013-0036,2013,Segunda fase,,,,,Estudiantes de Mérida,Carabobo FC,5,0,,,,,,,RSSSF,rsssf:venez2014:604,,
-2013-0037,2013,Oitavas de final,,,,,Mineros de Guayana,Deportivo Anzoátegui,2,0,,,,,,,RSSSF,rsssf:venez2014:607,,
-2013-0038,2013,Oitavas de final,,,,,Deportivo Anzoátegui,Mineros de Guayana,2,0,5,3,,,,,RSSSF,rsssf:venez2014:607,,
-2013-0039,2013,Oitavas de final,,,,,Caracas FC,Atlético Venezuela,2,0,,,,,,,RSSSF,rsssf:venez2014:608,,
-2013-0040,2013,Oitavas de final,,,,,Atlético Venezuela,Caracas FC,1,1,,,,,,,RSSSF,rsssf:venez2014:608,,
-2013-0041,2013,Oitavas de final,,,,,Guatire FC,Deportivo Italia,0,3,,,,,,,RSSSF,rsssf:venez2014:609,,
-2013-0042,2013,Oitavas de final,,,,,Deportivo Italia,Guatire FC,2,2,,,,,,,RSSSF,rsssf:venez2014:609,,
-2013-0043,2013,Oitavas de final,,,,,Aragua FC,Deportivo La Guaira,1,0,,,,,,,RSSSF,rsssf:venez2014:610,,
-2013-0044,2013,Oitavas de final,,,,,Deportivo La Guaira,Aragua FC,1,1,,,,,,,RSSSF,rsssf:venez2014:610,,
-2013-0045,2013,Oitavas de final,,,,,Policía de Lara,Zamora FC,0,3,,,,,,,RSSSF,rsssf:venez2014:611,,
-2013-0046,2013,Oitavas de final,,,,,Zamora FC,Policía de Lara,6,4,,,,,,,RSSSF,rsssf:venez2014:611,,
-2013-0047,2013,Oitavas de final,,,,,Atlético El Vigía,Deportivo Táchira,1,1,,,,,,,RSSSF,rsssf:venez2014:612,,
-2013-0048,2013,Oitavas de final,,,,,Deportivo Táchira,Atlético El Vigía,2,0,,,,,,,RSSSF,rsssf:venez2014:612,,
-2013-0049,2013,Oitavas de final,,,,,Portuguesa FC,Yaracuyanos,2,3,,,,,,,RSSSF,rsssf:venez2014:613,,
-2013-0050,2013,Oitavas de final,,,,,Yaracuyanos,Portuguesa FC,2,1,,,,,,,RSSSF,rsssf:venez2014:613,,
-2013-0051,2013,Oitavas de final,,,,,Trujillanos,Estudiantes de Mérida,1,1,,,,,,,RSSSF,rsssf:venez2014:614,,
-2013-0052,2013,Oitavas de final,,,,,Estudiantes de Mérida,Trujillanos,1,2,,,,,,,RSSSF,rsssf:venez2014:614,,
-2013-0053,2013,Quartas de final,,,,,Caracas FC,Deportivo Italia,1,0,,,,,,,RSSSF,rsssf:venez2014:617,,
-2013-0054,2013,Quartas de final,,,,,Deportivo Italia,Caracas FC,2,3,,,,,,,RSSSF,rsssf:venez2014:617,,
-2013-0055,2013,Quartas de final,,,,,Deportivo Anzoátegui,Aragua FC,1,1,,,,,,,RSSSF,rsssf:venez2014:618,,
-2013-0056,2013,Quartas de final,,,,,Aragua FC,Deportivo Anzoátegui,3,1,,,,,,,RSSSF,rsssf:venez2014:618,,
-2013-0057,2013,Quartas de final,,,,,Zamora FC,Trujillanos,2,0,,,,,,,RSSSF,rsssf:venez2014:619,,
-2013-0058,2013,Quartas de final,,,,,Trujillanos,Zamora FC,1,0,,,,,,,RSSSF,rsssf:venez2014:619,,
-2013-0059,2013,Quartas de final,,,,,Deportivo Táchira,Yaracuyanos,0,2,,,,,,,RSSSF,rsssf:venez2014:620,,
-2013-0060,2013,Quartas de final,,,,,Yaracuyanos,Deportivo Táchira,0,2,2,4,,,,,RSSSF,rsssf:venez2014:620,,
-2013-0061,2013,Semifinal,,,,,Aragua FC,Caracas FC,0,1,,,,,,,RSSSF,rsssf:venez2014:623,,
-2013-0062,2013,Semifinal,,,,,Caracas FC,Aragua FC,2,1,,,,,,,RSSSF,rsssf:venez2014:623,,
-2013-0063,2013,Semifinal,,,,,Deportivo Táchira,Zamora FC,1,0,,,,,,,RSSSF,rsssf:venez2014:624,,
-2013-0064,2013,Semifinal,,,,,Zamora FC,Deportivo Táchira,0,2,,,,,,,RSSSF,rsssf:venez2014:624,,
+2013-0037,2013,Oitavas de final,,,2013-09-18,,Mineros de Guayana,Deportivo Anzoátegui,2,0,,,,,,,RSSSF,rsssf:venez2014:607,,data pela Wikipédia em espanhol
+2013-0038,2013,Oitavas de final,,,2013-09-18,,Caracas FC,Atlético Venezuela,2,0,,,,,,,RSSSF,rsssf:venez2014:608,,data pela Wikipédia em espanhol
+2013-0039,2013,Oitavas de final,,,2013-09-18,,Guatire FC,Deportivo Italia,0,3,,,,,,,RSSSF,rsssf:venez2014:609,,data pela Wikipédia em espanhol
+2013-0040,2013,Oitavas de final,,,2013-09-18,,Aragua FC,Deportivo La Guaira,1,0,,,,,,,RSSSF,rsssf:venez2014:610,,data pela Wikipédia em espanhol
+2013-0041,2013,Oitavas de final,,,2013-09-18,,Policía de Lara,Zamora FC,0,3,,,,,,,RSSSF,rsssf:venez2014:611,,data pela Wikipédia em espanhol
+2013-0042,2013,Oitavas de final,,,2013-09-18,,Atlético El Vigía,Deportivo Táchira,1,1,,,,,,,RSSSF,rsssf:venez2014:612,,data pela Wikipédia em espanhol
+2013-0043,2013,Oitavas de final,,,2013-09-18,,Portuguesa FC,Yaracuyanos,2,3,,,,,,,RSSSF,rsssf:venez2014:613,,data pela Wikipédia em espanhol
+2013-0044,2013,Oitavas de final,,,2013-09-18,,Trujillanos,Estudiantes de Mérida,1,1,,,,,,,RSSSF,rsssf:venez2014:614,,data pela Wikipédia em espanhol
+2013-0045,2013,Oitavas de final,,,2013-10-01,,Zamora FC,Policía de Lara,6,4,,,,,,,RSSSF,rsssf:venez2014:611,,data pela Wikipédia em espanhol
+2013-0046,2013,Oitavas de final,,,2013-10-02,,Deportivo Anzoátegui,Mineros de Guayana,2,0,5,3,,,,,RSSSF,rsssf:venez2014:607,,data pela Wikipédia em espanhol
+2013-0047,2013,Oitavas de final,,,2013-10-02,,Atlético Venezuela,Caracas FC,1,1,,,,,,,RSSSF,rsssf:venez2014:608,,data pela Wikipédia em espanhol
+2013-0048,2013,Oitavas de final,,,2013-10-02,,Deportivo Italia,Guatire FC,2,2,,,,,,,RSSSF,rsssf:venez2014:609,,data pela Wikipédia em espanhol
+2013-0049,2013,Oitavas de final,,,2013-10-02,,Deportivo Táchira,Atlético El Vigía,2,0,,,,,,,RSSSF,rsssf:venez2014:612,,data pela Wikipédia em espanhol
+2013-0050,2013,Oitavas de final,,,2013-10-02,,Yaracuyanos,Portuguesa FC,2,1,,,,,,,RSSSF,rsssf:venez2014:613,,data pela Wikipédia em espanhol
+2013-0051,2013,Oitavas de final,,,2013-10-02,,Estudiantes de Mérida,Trujillanos,1,2,,,,,,,RSSSF,rsssf:venez2014:614,,data pela Wikipédia em espanhol
+2013-0052,2013,Oitavas de final,,,2013-10-03,,Deportivo La Guaira,Aragua FC,1,1,,,,,,,RSSSF,rsssf:venez2014:610,,data pela Wikipédia em espanhol
+2013-0053,2013,Quartas de final,,,2013-10-13,,Caracas FC,Deportivo Italia,1,0,,,,,,,RSSSF,rsssf:venez2014:617,,data pela Wikipédia em espanhol
+2013-0054,2013,Quartas de final,,,2013-10-13,,Deportivo Anzoátegui,Aragua FC,1,1,,,,,,,RSSSF,rsssf:venez2014:618,,data pela Wikipédia em espanhol
+2013-0055,2013,Quartas de final,,,2013-10-13,,Zamora FC,Trujillanos,2,0,,,,,,,RSSSF,rsssf:venez2014:619,,data pela Wikipédia em espanhol
+2013-0056,2013,Quartas de final,,,2013-10-13,,Deportivo Táchira,Yaracuyanos,0,2,,,,,,,RSSSF,rsssf:venez2014:620,,data pela Wikipédia em espanhol
+2013-0057,2013,Quartas de final,,,2013-10-23,,Deportivo Italia,Caracas FC,2,3,,,,,,,RSSSF,rsssf:venez2014:617,,data pela Wikipédia em espanhol
+2013-0058,2013,Quartas de final,,,2013-10-23,,Aragua FC,Deportivo Anzoátegui,3,1,,,,,,,RSSSF,rsssf:venez2014:618,,data pela Wikipédia em espanhol
+2013-0059,2013,Quartas de final,,,2013-10-23,,Trujillanos,Zamora FC,1,0,,,,,,,RSSSF,rsssf:venez2014:619,,data pela Wikipédia em espanhol
+2013-0060,2013,Quartas de final,,,2013-10-23,,Yaracuyanos,Deportivo Táchira,0,2,2,4,,,,,RSSSF,rsssf:venez2014:620,,data pela Wikipédia em espanhol
+2013-0061,2013,Semifinal,,,2013-10-30,,Aragua FC,Caracas FC,0,1,,,,,,,RSSSF,rsssf:venez2014:623,,data pela Wikipédia em espanhol
+2013-0062,2013,Semifinal,,,2013-10-30,,Deportivo Táchira,Zamora FC,1,0,,,,,,,RSSSF,rsssf:venez2014:624,,data pela Wikipédia em espanhol
+2013-0063,2013,Semifinal,,,2013-11-06,,Caracas FC,Aragua FC,2,1,,,,,,,RSSSF,rsssf:venez2014:623,,data pela Wikipédia em espanhol
+2013-0064,2013,Semifinal,,,2013-11-06,,Zamora FC,Deportivo Táchira,0,2,,,,,,,RSSSF,rsssf:venez2014:624,,data pela Wikipédia em espanhol
 2013-0065,2013,Final,,,,,Deportivo Táchira,Caracas FC,2,1,,,,,,,RSSSF,rsssf:venez2014:627,,
 2013-0066,2013,Final,,,,,Caracas FC,Deportivo Táchira,2,0,,,,,,,RSSSF,rsssf:venez2014:627,,
 2014-0001,2014,Fase preliminar,,,,,Margarita FC,Diamantes de Guayana,2,1,,,,,,,RSSSF,rsssf:venez2015:623,,
@@ -947,34 +947,34 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0033,2014,Primeira fase,,,,,Carabobo FC,Yaracuyanos,2,0,,,,,,,RSSSF,rsssf:venez2015:642,,
 2014-0034,2014,Primeira fase,,,,,Deportivo Lara,Policía de Lara,2,2,,,,,,,RSSSF,rsssf:venez2015:643,,
 2014-0035,2014,Primeira fase,,,,,Deportivo Táchira,Ureña SC,3,1,,,,,,,RSSSF,rsssf:venez2015:644,,
-2014-0036,2014,Oitavas de final,,,,,Monagas SC,Margarita FC,1,1,,,,,,,RSSSF,rsssf:venez2015:647,,
-2014-0037,2014,Oitavas de final,,,,,Margarita FC,Monagas SC,0,1,,,,,,,RSSSF,rsssf:venez2015:647,,
-2014-0038,2014,Oitavas de final,,,,,Metropolitanos,Atlético Venezuela,0,1,,,,,,,RSSSF,rsssf:venez2015:648,,
-2014-0039,2014,Oitavas de final,,,,,Atlético Venezuela,Metropolitanos,1,2,,,,,,,RSSSF,rsssf:venez2015:648,,
-2014-0040,2014,Oitavas de final,,,,,Mineros de Guayana,Deportivo La Guaira,2,1,,,,,,,RSSSF,rsssf:venez2015:649,,
-2014-0041,2014,Oitavas de final,,,,,Deportivo La Guaira,Mineros de Guayana,2,0,,,,,,,RSSSF,rsssf:venez2015:649,,
-2014-0042,2014,Oitavas de final,,,,,Deportivo Táchira,Zamora FC,1,1,,,,,,,RSSSF,rsssf:venez2015:650,,
-2014-0043,2014,Oitavas de final,,,,,Zamora FC,Deportivo Táchira,1,2,,,,,,,RSSSF,rsssf:venez2015:650,,
-2014-0044,2014,Oitavas de final,,,,,Policía de Lara,Zulia FC,0,1,,,,,,,RSSSF,rsssf:venez2015:651,,
-2014-0045,2014,Oitavas de final,,,,,Zulia FC,Policía de Lara,1,1,,,,,,,RSSSF,rsssf:venez2015:651,,
-2014-0046,2014,Oitavas de final,,,,,Carabobo FC,Aragua FC,1,0,,,,,,,RSSSF,rsssf:venez2015:652,,
-2014-0047,2014,Oitavas de final,,,,,Aragua FC,Carabobo FC,1,1,,,,,,,RSSSF,rsssf:venez2015:652,,
-2014-0048,2014,Oitavas de final,,,,,Trujillanos,Estudiantes de Mérida,2,0,,,,,,,RSSSF,rsssf:venez2015:653,,
-2014-0049,2014,Oitavas de final,,,,,Estudiantes de Mérida,Trujillanos,1,1,,,,,,,RSSSF,rsssf:venez2015:653,,
-2014-0050,2014,Oitavas de final,,,,,Arroceros de Calabozo,Caracas FC,2,2,,,,,,,RSSSF,rsssf:venez2015:654,,
-2014-0051,2014,Oitavas de final,,,,,Caracas FC,Arroceros de Calabozo,2,3,,,,,,,RSSSF,rsssf:venez2015:654,,
-2014-0052,2014,Quartas de final,,,,,Zulia FC,Trujillanos,4,4,,,,,,,RSSSF,rsssf:venez2015:657,,
-2014-0053,2014,Quartas de final,,,,,Trujillanos,Zulia FC,4,0,,,,,,,RSSSF,rsssf:venez2015:657,,
-2014-0054,2014,Quartas de final,,,,,Monagas SC,Deportivo La Guaira,2,4,,,,,,,RSSSF,rsssf:venez2015:658,,
-2014-0055,2014,Quartas de final,,,,,Deportivo La Guaira,Monagas SC,3,0,,,,,,,RSSSF,rsssf:venez2015:658,,
-2014-0056,2014,Quartas de final,,,,,Arroceros de Calabozo,Metropolitanos,3,1,,,,,,,RSSSF,rsssf:venez2015:659,,
-2014-0057,2014,Quartas de final,,,,,Metropolitanos,Arroceros de Calabozo,2,1,,,,,,,RSSSF,rsssf:venez2015:659,,
-2014-0058,2014,Quartas de final,,,,,Deportivo Táchira,Carabobo FC,0,2,,,,,,,RSSSF,rsssf:venez2015:660,,
-2014-0059,2014,Quartas de final,,,,,Carabobo FC,Deportivo Táchira,0,0,,,,,,,RSSSF,rsssf:venez2015:660,,
-2014-0060,2014,Semifinal,,,,,Arroceros de Calabozo,Deportivo La Guaira,1,2,,,,,,,RSSSF,rsssf:venez2015:663,,
-2014-0061,2014,Semifinal,,,,,Deportivo La Guaira,Arroceros de Calabozo,1,0,,,,,,,RSSSF,rsssf:venez2015:663,,
-2014-0062,2014,Semifinal,,,,,Trujillanos,Carabobo FC,0,0,,,,,,,RSSSF,rsssf:venez2015:664,,
-2014-0063,2014,Semifinal,,,,,Carabobo FC,Trujillanos,1,1,,,,,,,RSSSF,rsssf:venez2015:664,,
+2014-0036,2014,Oitavas de final,,,2014-09-17,,Monagas SC,Margarita FC,1,1,,,,,,,RSSSF,rsssf:venez2015:647,,data pela Wikipédia em espanhol
+2014-0037,2014,Oitavas de final,,,2014-09-17,,Metropolitanos,Atlético Venezuela,0,1,,,,,,,RSSSF,rsssf:venez2015:648,,data pela Wikipédia em espanhol
+2014-0038,2014,Oitavas de final,,,2014-09-17,,Mineros de Guayana,Deportivo La Guaira,2,1,,,,,,,RSSSF,rsssf:venez2015:649,,data pela Wikipédia em espanhol
+2014-0039,2014,Oitavas de final,,,2014-09-17,,Deportivo Táchira,Zamora FC,1,1,,,,,,,RSSSF,rsssf:venez2015:650,,data pela Wikipédia em espanhol
+2014-0040,2014,Oitavas de final,,,2014-09-17,,Policía de Lara,Zulia FC,0,1,,,,,,,RSSSF,rsssf:venez2015:651,,data pela Wikipédia em espanhol
+2014-0041,2014,Oitavas de final,,,2014-09-17,,Carabobo FC,Aragua FC,1,0,,,,,,,RSSSF,rsssf:venez2015:652,,data pela Wikipédia em espanhol
+2014-0042,2014,Oitavas de final,,,2014-09-17,,Trujillanos,Estudiantes de Mérida,2,0,,,,,,,RSSSF,rsssf:venez2015:653,,data pela Wikipédia em espanhol
+2014-0043,2014,Oitavas de final,,,2014-10-01,,Margarita FC,Monagas SC,0,1,,,,,,,RSSSF,rsssf:venez2015:647,,data pela Wikipédia em espanhol
+2014-0044,2014,Oitavas de final,,,2014-10-01,,Atlético Venezuela,Metropolitanos,1,2,,,,,,,RSSSF,rsssf:venez2015:648,,data pela Wikipédia em espanhol
+2014-0045,2014,Oitavas de final,,,2014-10-01,,Deportivo La Guaira,Mineros de Guayana,2,0,,,,,,,RSSSF,rsssf:venez2015:649,,data pela Wikipédia em espanhol
+2014-0046,2014,Oitavas de final,,,2014-10-01,,Zamora FC,Deportivo Táchira,1,2,,,,,,,RSSSF,rsssf:venez2015:650,,data pela Wikipédia em espanhol
+2014-0047,2014,Oitavas de final,,,2014-10-01,,Zulia FC,Policía de Lara,1,1,,,,,,,RSSSF,rsssf:venez2015:651,,data pela Wikipédia em espanhol
+2014-0048,2014,Oitavas de final,,,2014-10-01,,Aragua FC,Carabobo FC,1,1,,,,,,,RSSSF,rsssf:venez2015:652,,data pela Wikipédia em espanhol
+2014-0049,2014,Oitavas de final,,,2014-10-01,,Estudiantes de Mérida,Trujillanos,1,1,,,,,,,RSSSF,rsssf:venez2015:653,,data pela Wikipédia em espanhol
+2014-0050,2014,Oitavas de final,,,2014-10-01,,Arroceros de Calabozo,Caracas FC,2,2,,,,,,,RSSSF,rsssf:venez2015:654,,data pela Wikipédia em espanhol
+2014-0051,2014,Oitavas de final,,,2014-10-08,,Caracas FC,Arroceros de Calabozo,2,3,,,,,,,RSSSF,rsssf:venez2015:654,,data pela Wikipédia em espanhol
+2014-0052,2014,Quartas de final,,,2014-10-12,,Zulia FC,Trujillanos,4,4,,,,,,,RSSSF,rsssf:venez2015:657,,data pela Wikipédia em espanhol
+2014-0053,2014,Quartas de final,,,2014-10-12,,Monagas SC,Deportivo La Guaira,2,4,,,,,,,RSSSF,rsssf:venez2015:658,,data pela Wikipédia em espanhol
+2014-0054,2014,Quartas de final,,,2014-10-12,,Arroceros de Calabozo,Metropolitanos,3,1,,,,,,,RSSSF,rsssf:venez2015:659,,data pela Wikipédia em espanhol
+2014-0055,2014,Quartas de final,,,2014-10-12,,Deportivo Táchira,Carabobo FC,0,2,,,,,,,RSSSF,rsssf:venez2015:660,,data pela Wikipédia em espanhol
+2014-0056,2014,Quartas de final,,,2014-10-22,,Trujillanos,Zulia FC,4,0,,,,,,,RSSSF,rsssf:venez2015:657,,data pela Wikipédia em espanhol
+2014-0057,2014,Quartas de final,,,2014-10-22,,Deportivo La Guaira,Monagas SC,3,0,,,,,,,RSSSF,rsssf:venez2015:658,,data pela Wikipédia em espanhol
+2014-0058,2014,Quartas de final,,,2014-10-22,,Metropolitanos,Arroceros de Calabozo,2,1,,,,,,,RSSSF,rsssf:venez2015:659,,data pela Wikipédia em espanhol
+2014-0059,2014,Quartas de final,,,2014-10-22,,Carabobo FC,Deportivo Táchira,0,0,,,,,,,RSSSF,rsssf:venez2015:660,,data pela Wikipédia em espanhol
+2014-0060,2014,Semifinal,,,2014-11-05,,Arroceros de Calabozo,Deportivo La Guaira,1,2,,,,,,,RSSSF,rsssf:venez2015:663,,data pela Wikipédia em espanhol
+2014-0061,2014,Semifinal,,,2014-11-05,,Trujillanos,Carabobo FC,0,0,,,,,,,RSSSF,rsssf:venez2015:664,,data pela Wikipédia em espanhol
+2014-0062,2014,Semifinal,,,2014-11-16,,Deportivo La Guaira,Arroceros de Calabozo,1,0,,,,,,,RSSSF,rsssf:venez2015:663,,data pela Wikipédia em espanhol
+2014-0063,2014,Semifinal,,,2014-11-16,,Carabobo FC,Trujillanos,1,1,,,,,,,RSSSF,rsssf:venez2015:664,,data pela Wikipédia em espanhol
 2014-0064,2014,Final,,,,,Deportivo La Guaira,Trujillanos,1,1,,,,,,,RSSSF,rsssf:venez2015:667,,
 2014-0065,2014,Final,,,,,Trujillanos,Deportivo La Guaira,1,1,3,4,,,,,RSSSF,rsssf:venez2015:667,,
 2015-0001,2015,Primeira fase,,,2015-07-08,,Angostura FC,Petroleros de Anzoátegui,1,2,,,,,,,RSSSF,rsssf:venez2016:1172,,
@@ -1103,26 +1103,26 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0052,2016,Terceira fase,,,2016-08-10,,Yaracuyanos,Zulia FC,2,1,,,,,,,RSSSF,rsssf:venez2016:1308,,
 2016-0053,2016,Terceira fase,,,2016-08-10,,Deportivo Lara,Atlético El Vigía,1,1,,,,,,,RSSSF,rsssf:venez2016:1309,,
 2016-0054,2016,Terceira fase,,,2016-08-10,,Deportivo JBL Zulia,Deportivo Táchira,1,3,,,,,,,RSSSF,rsssf:venez2016:1310,,
-2016-0055,2016,Terceira fase,,,,,Universidad Central,Estudiantes de Caracas SC,2,3,,,,,,,RSSSF,rsssf:venez2016:1302,,
-2016-0056,2016,Terceira fase,,,,,Tucanes de Amazonas,Aragua FC,1,0,,,,,,,RSSSF,rsssf:venez2016:1303,,
-2016-0057,2016,Terceira fase,,,,,Mineros de Guayana,Atlético Venezuela,0,0,,,,,,,RSSSF,rsssf:venez2016:1304,,
-2016-0058,2016,Terceira fase,,,,,Deportivo Anzoátegui,Monagas SC,1,0,,,,,,,RSSSF,rsssf:venez2016:1305,,
-2016-0059,2016,Terceira fase,,,,,Zamora FC,Portuguesa FC,0,0,,,,,,,RSSSF,rsssf:venez2016:1307,,
-2016-0060,2016,Terceira fase,,,,,Zulia FC,Yaracuyanos,5,0,,,,,,,RSSSF,rsssf:venez2016:1308,,
-2016-0061,2016,Terceira fase,,,,,Atlético El Vigía,Deportivo Lara,1,2,,,,,,,RSSSF,rsssf:venez2016:1309,,
-2016-0062,2016,Terceira fase,,,,,Deportivo Táchira,Deportivo JBL Zulia,1,0,,,,,,,RSSSF,rsssf:venez2016:1310,,
-2016-0063,2016,Quartas de final,,,,,Tucanes de Amazonas,Deportivo Anzoátegui,1,0,,,,,,,RSSSF,rsssf:venez2016:1314,,
-2016-0064,2016,Quartas de final,,,,,Deportivo Anzoátegui,Tucanes de Amazonas,2,1,,,,,,,RSSSF,rsssf:venez2016:1314,,
-2016-0065,2016,Quartas de final,,,,,Atlético Venezuela,Estudiantes de Caracas SC,0,1,,,,,,,RSSSF,rsssf:venez2016:1315,,
-2016-0066,2016,Quartas de final,,,,,Estudiantes de Caracas SC,Atlético Venezuela,0,0,,,,,,,RSSSF,rsssf:venez2016:1315,,
-2016-0067,2016,Quartas de final,,,,,Deportivo Lara,Zamora FC,0,0,,,,,,,RSSSF,rsssf:venez2016:1317,,
-2016-0068,2016,Quartas de final,,,,,Zamora FC,Deportivo Lara,1,2,,,,,,,RSSSF,rsssf:venez2016:1317,,
-2016-0069,2016,Quartas de final,,,,,Zulia FC,Deportivo Táchira,1,0,,,,,,,RSSSF,rsssf:venez2016:1318,,
-2016-0070,2016,Quartas de final,,,,,Deportivo Táchira,Zulia FC,3,2,,,,,,,RSSSF,rsssf:venez2016:1318,,
-2016-0071,2016,Semifinal,,,,,Tucanes de Amazonas,Estudiantes de Caracas SC,1,0,,,,,,,RSSSF,rsssf:venez2016:1322,,
-2016-0072,2016,Semifinal,,,,,Estudiantes de Caracas SC,Tucanes de Amazonas,1,0,4,2,,,,,RSSSF,rsssf:venez2016:1322,,
-2016-0073,2016,Semifinal,,,,,Zulia FC,Deportivo Lara,0,0,,,,,,,RSSSF,rsssf:venez2016:1324,,
-2016-0074,2016,Semifinal,,,,,Deportivo Lara,Zulia FC,2,2,,,,,,,RSSSF,rsssf:venez2016:1324,,
+2016-0055,2016,Terceira fase,,,2016-08-24,,Universidad Central,Estudiantes de Caracas SC,2,3,,,,,,,RSSSF,rsssf:venez2016:1302,,data pela Wikipédia em espanhol
+2016-0056,2016,Terceira fase,,,2016-08-24,,Tucanes de Amazonas,Aragua FC,1,0,,,,,,,RSSSF,rsssf:venez2016:1303,,data pela Wikipédia em espanhol
+2016-0057,2016,Terceira fase,,,2016-08-24,,Mineros de Guayana,Atlético Venezuela,0,0,,,,,,,RSSSF,rsssf:venez2016:1304,,data pela Wikipédia em espanhol
+2016-0058,2016,Terceira fase,,,2016-08-24,,Zulia FC,Yaracuyanos,5,0,,,,,,,RSSSF,rsssf:venez2016:1308,,data pela Wikipédia em espanhol
+2016-0059,2016,Terceira fase,,,2016-08-24,,Atlético El Vigía,Deportivo Lara,1,2,,,,,,,RSSSF,rsssf:venez2016:1309,,data pela Wikipédia em espanhol
+2016-0060,2016,Terceira fase,,,2016-08-24,,Deportivo Táchira,Deportivo JBL Zulia,1,0,,,,,,,RSSSF,rsssf:venez2016:1310,,data pela Wikipédia em espanhol
+2016-0061,2016,Terceira fase,,,2016-08-31,,Deportivo Anzoátegui,Monagas SC,1,0,,,,,,,RSSSF,rsssf:venez2016:1305,,data pela Wikipédia em espanhol
+2016-0062,2016,Terceira fase,,,2016-08-31,,Zamora FC,Portuguesa FC,0,0,,,,,,,RSSSF,rsssf:venez2016:1307,,data pela Wikipédia em espanhol
+2016-0063,2016,Quartas de final,,,2016-09-04,,Tucanes de Amazonas,Deportivo Anzoátegui,1,0,,,,,,,RSSSF,rsssf:venez2016:1314,,data pela Wikipédia em espanhol
+2016-0064,2016,Quartas de final,,,2016-09-04,,Atlético Venezuela,Estudiantes de Caracas SC,0,1,,,,,,,RSSSF,rsssf:venez2016:1315,,data pela Wikipédia em espanhol
+2016-0065,2016,Quartas de final,,,2016-09-04,,Deportivo Lara,Zamora FC,0,0,,,,,,,RSSSF,rsssf:venez2016:1317,,data pela Wikipédia em espanhol
+2016-0066,2016,Quartas de final,,,2016-09-04,,Zulia FC,Deportivo Táchira,1,0,,,,,,,RSSSF,rsssf:venez2016:1318,,data pela Wikipédia em espanhol
+2016-0067,2016,Quartas de final,,,2016-09-07,,Deportivo Anzoátegui,Tucanes de Amazonas,2,1,,,,,,,RSSSF,rsssf:venez2016:1314,,data pela Wikipédia em espanhol
+2016-0068,2016,Quartas de final,,,2016-09-07,,Estudiantes de Caracas SC,Atlético Venezuela,0,0,,,,,,,RSSSF,rsssf:venez2016:1315,,data pela Wikipédia em espanhol
+2016-0069,2016,Quartas de final,,,2016-09-07,,Zamora FC,Deportivo Lara,1,2,,,,,,,RSSSF,rsssf:venez2016:1317,,data pela Wikipédia em espanhol
+2016-0070,2016,Quartas de final,,,2016-09-07,,Deportivo Táchira,Zulia FC,3,2,,,,,,,RSSSF,rsssf:venez2016:1318,,data pela Wikipédia em espanhol
+2016-0071,2016,Semifinal,,,2016-09-21,,Tucanes de Amazonas,Estudiantes de Caracas SC,1,0,,,,,,,RSSSF,rsssf:venez2016:1322,,data pela Wikipédia em espanhol
+2016-0072,2016,Semifinal,,,2016-09-21,,Zulia FC,Deportivo Lara,0,0,,,,,,,RSSSF,rsssf:venez2016:1324,,data pela Wikipédia em espanhol
+2016-0073,2016,Semifinal,,,2016-10-05,,Estudiantes de Caracas SC,Tucanes de Amazonas,1,0,4,2,,,,,RSSSF,rsssf:venez2016:1322,,data pela Wikipédia em espanhol
+2016-0074,2016,Semifinal,,,2016-10-05,,Deportivo Lara,Zulia FC,2,2,,,,,,,RSSSF,rsssf:venez2016:1324,,data pela Wikipédia em espanhol
 2016-0075,2016,Final,,,2016-10-12,,Estudiantes de Caracas SC,Zulia FC,0,0,,,,,,,RSSSF,rsssf:venez2016:1329,,
 2016-0076,2016,Final,,,2016-10-19,,Zulia FC,Estudiantes de Caracas SC,2,0,,,,,,,RSSSF,rsssf:venez2016:1332,,
 2017-0001,2017,Segunda fase,,,,,Deportivo Nueva Esparta,Margarita FC,1,2,,,,,,,RSSSF,rsssf:venez2017:739,,
@@ -1185,52 +1185,52 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0058,2017,Terceira fase,,,,,Deportivo Lara,Atlético Guanare,5,0,,,,,,,RSSSF,rsssf:venez2017:769,,
 2017-0059,2017,Terceira fase,,,,,Atlético Socopó,Zamora FC,1,1,,,,,,,RSSSF,rsssf:venez2017:770,,
 2017-0060,2017,Terceira fase,,,,,Zamora FC,Atlético Socopó,1,0,,,,,,,RSSSF,rsssf:venez2017:770,,
-2017-0061,2017,Oitavas de final,,,,,Zulia FC,Trujillanos,2,1,,,,,,,RSSSF,rsssf:venez2017:773,,
-2017-0062,2017,Oitavas de final,,,,,Trujillanos,Zulia FC,0,2,,,,,,,RSSSF,rsssf:venez2017:773,,
-2017-0063,2017,Oitavas de final,,,,,Estudiantes de Mérida,Ureña SC,1,1,,,,,,,RSSSF,rsssf:venez2017:774,,
-2017-0064,2017,Oitavas de final,,,,,Ureña SC,Estudiantes de Mérida,3,1,,,,,,,RSSSF,rsssf:venez2017:774,,
-2017-0065,2017,Oitavas de final,,,,,Carabobo FC,Deportivo Lara,1,0,,,,,,,RSSSF,rsssf:venez2017:775,,
-2017-0066,2017,Oitavas de final,,,,,Deportivo Lara,Carabobo FC,1,0,3,4,,,,,RSSSF,rsssf:venez2017:775,,
-2017-0067,2017,Oitavas de final,,,,,Llaneros de Guanare,Zamora FC,1,3,,,,,,,RSSSF,rsssf:venez2017:776,,
-2017-0068,2017,Oitavas de final,,,,,Zamora FC,Llaneros de Guanare,2,1,,,,,,,RSSSF,rsssf:venez2017:776,,
-2017-0069,2017,Oitavas de final,,,,,Margarita FC,Monagas SC,0,0,,,,,,,RSSSF,rsssf:venez2017:777,,
-2017-0070,2017,Oitavas de final,,,,,Monagas SC,Margarita FC,2,3,,,,,,,RSSSF,rsssf:venez2017:777,,
-2017-0071,2017,Oitavas de final,,,,,Mineros de Guayana,Caracas FC,1,2,,,,,,,RSSSF,rsssf:venez2017:778,,
-2017-0072,2017,Oitavas de final,,,,,Caracas FC,Mineros de Guayana,2,3,,,,,,,RSSSF,rsssf:venez2017:778,,
-2017-0073,2017,Oitavas de final,,,,,Atlético Venezuela,Estudiantes de Caracas SC,2,2,,,,,,,RSSSF,rsssf:venez2017:779,,
-2017-0074,2017,Oitavas de final,,,,,Estudiantes de Caracas SC,Atlético Venezuela,0,0,,,,,,,RSSSF,rsssf:venez2017:779,,
-2017-0075,2017,Oitavas de final,,,,,Deportivo La Guaira,Aragua FC,1,0,,,,,,,RSSSF,rsssf:venez2017:780,,
-2017-0076,2017,Oitavas de final,,,,,Aragua FC,Deportivo La Guaira,1,0,5,3,,,,,RSSSF,rsssf:venez2017:780,,
-2017-0077,2017,Quartas de final,,,,,Zulia FC,Ureña SC,1,1,,,,,,,RSSSF,rsssf:venez2017:783,,
-2017-0078,2017,Quartas de final,,,,,Ureña SC,Zulia FC,2,0,,,,,,,RSSSF,rsssf:venez2017:783,,
-2017-0079,2017,Quartas de final,,,,,Carabobo FC,Zamora FC,1,2,,,,,,,RSSSF,rsssf:venez2017:784,,
-2017-0080,2017,Quartas de final,,,,,Zamora FC,Carabobo FC,2,1,,,,,,,RSSSF,rsssf:venez2017:784,,
-2017-0081,2017,Quartas de final,,,,,Mineros de Guayana,Margarita FC,4,1,,,,,,,RSSSF,rsssf:venez2017:785,,
-2017-0082,2017,Quartas de final,,,,,Margarita FC,Mineros de Guayana,0,1,,,,,,,RSSSF,rsssf:venez2017:785,,
-2017-0083,2017,Quartas de final,,,,,Aragua FC,Estudiantes de Caracas SC,2,2,,,,,,,RSSSF,rsssf:venez2017:786,,
-2017-0084,2017,Quartas de final,,,,,Estudiantes de Caracas SC,Aragua FC,1,1,,,,,,,RSSSF,rsssf:venez2017:786,,
-2017-0085,2017,Semifinal,,,,,Ureña SC,Zamora FC,1,1,,,,,,,RSSSF,rsssf:venez2017:789,,
-2017-0086,2017,Semifinal,,,,,Zamora FC,Ureña SC,1,0,,,,,,,RSSSF,rsssf:venez2017:789,,
-2017-0087,2017,Semifinal,,,,,Mineros de Guayana,Estudiantes de Caracas SC,2,0,,,,,,,RSSSF,rsssf:venez2017:790,,
-2017-0088,2017,Semifinal,,,,,Estudiantes de Caracas SC,Mineros de Guayana,0,2,,,,,,,RSSSF,rsssf:venez2017:790,,
+2017-0061,2017,Oitavas de final,,,2015-09-06,,Atlético Venezuela,Estudiantes de Caracas SC,2,2,,,,,,,RSSSF,rsssf:venez2017:779,,data pela Wikipédia em espanhol
+2017-0062,2017,Oitavas de final,,,2017-09-06,,Zulia FC,Trujillanos,2,1,,,,,,,RSSSF,rsssf:venez2017:773,,data pela Wikipédia em espanhol
+2017-0063,2017,Oitavas de final,,,2017-09-06,,Estudiantes de Mérida,Ureña SC,1,1,,,,,,,RSSSF,rsssf:venez2017:774,,data pela Wikipédia em espanhol
+2017-0064,2017,Oitavas de final,,,2017-09-06,,Carabobo FC,Deportivo Lara,1,0,,,,,,,RSSSF,rsssf:venez2017:775,,data pela Wikipédia em espanhol
+2017-0065,2017,Oitavas de final,,,2017-09-06,,Llaneros de Guanare,Zamora FC,1,3,,,,,,,RSSSF,rsssf:venez2017:776,,data pela Wikipédia em espanhol
+2017-0066,2017,Oitavas de final,,,2017-09-06,,Margarita FC,Monagas SC,0,0,,,,,,,RSSSF,rsssf:venez2017:777,,data pela Wikipédia em espanhol
+2017-0067,2017,Oitavas de final,,,2017-09-06,,Mineros de Guayana,Caracas FC,1,2,,,,,,,RSSSF,rsssf:venez2017:778,,data pela Wikipédia em espanhol
+2017-0068,2017,Oitavas de final,,,2017-09-06,,Deportivo La Guaira,Aragua FC,1,0,,,,,,,RSSSF,rsssf:venez2017:780,,data pela Wikipédia em espanhol
+2017-0069,2017,Oitavas de final,,,2017-09-13,,Trujillanos,Zulia FC,0,2,,,,,,,RSSSF,rsssf:venez2017:773,,data pela Wikipédia em espanhol
+2017-0070,2017,Oitavas de final,,,2017-09-13,,Ureña SC,Estudiantes de Mérida,3,1,,,,,,,RSSSF,rsssf:venez2017:774,,data pela Wikipédia em espanhol
+2017-0071,2017,Oitavas de final,,,2017-09-13,,Deportivo Lara,Carabobo FC,1,0,3,4,,,,,RSSSF,rsssf:venez2017:775,,data pela Wikipédia em espanhol
+2017-0072,2017,Oitavas de final,,,2017-09-13,,Zamora FC,Llaneros de Guanare,2,1,,,,,,,RSSSF,rsssf:venez2017:776,,data pela Wikipédia em espanhol
+2017-0073,2017,Oitavas de final,,,2017-09-13,,Monagas SC,Margarita FC,2,3,,,,,,,RSSSF,rsssf:venez2017:777,,data pela Wikipédia em espanhol
+2017-0074,2017,Oitavas de final,,,2017-09-13,,Caracas FC,Mineros de Guayana,2,3,,,,,,,RSSSF,rsssf:venez2017:778,,data pela Wikipédia em espanhol
+2017-0075,2017,Oitavas de final,,,2017-09-13,,Estudiantes de Caracas SC,Atlético Venezuela,0,0,,,,,,,RSSSF,rsssf:venez2017:779,,data pela Wikipédia em espanhol
+2017-0076,2017,Oitavas de final,,,2017-09-13,,Aragua FC,Deportivo La Guaira,1,0,5,3,,,,,RSSSF,rsssf:venez2017:780,,data pela Wikipédia em espanhol
+2017-0077,2017,Quartas de final,,,2017-09-27,,Zulia FC,Ureña SC,1,1,,,,,,,RSSSF,rsssf:venez2017:783,,data pela Wikipédia em espanhol
+2017-0078,2017,Quartas de final,,,2017-09-27,,Carabobo FC,Zamora FC,1,2,,,,,,,RSSSF,rsssf:venez2017:784,,data pela Wikipédia em espanhol
+2017-0079,2017,Quartas de final,,,2017-09-27,,Mineros de Guayana,Margarita FC,4,1,,,,,,,RSSSF,rsssf:venez2017:785,,data pela Wikipédia em espanhol
+2017-0080,2017,Quartas de final,,,2017-09-27,,Aragua FC,Estudiantes de Caracas SC,2,2,,,,,,,RSSSF,rsssf:venez2017:786,,data pela Wikipédia em espanhol
+2017-0081,2017,Quartas de final,,,2017-10-11,,Ureña SC,Zulia FC,2,0,,,,,,,RSSSF,rsssf:venez2017:783,,data pela Wikipédia em espanhol
+2017-0082,2017,Quartas de final,,,2017-10-11,,Zamora FC,Carabobo FC,2,1,,,,,,,RSSSF,rsssf:venez2017:784,,data pela Wikipédia em espanhol
+2017-0083,2017,Quartas de final,,,2017-10-11,,Margarita FC,Mineros de Guayana,0,1,,,,,,,RSSSF,rsssf:venez2017:785,,data pela Wikipédia em espanhol
+2017-0084,2017,Quartas de final,,,2017-10-11,,Estudiantes de Caracas SC,Aragua FC,1,1,,,,,,,RSSSF,rsssf:venez2017:786,,data pela Wikipédia em espanhol
+2017-0085,2017,Semifinal,,,2017-10-25,,Ureña SC,Zamora FC,1,1,,,,,,,RSSSF,rsssf:venez2017:789,,data pela Wikipédia em espanhol
+2017-0086,2017,Semifinal,,,2017-10-25,,Mineros de Guayana,Estudiantes de Caracas SC,2,0,,,,,,,RSSSF,rsssf:venez2017:790,,data pela Wikipédia em espanhol
+2017-0087,2017,Semifinal,,,2017-11-01,,Zamora FC,Ureña SC,1,0,,,,,,,RSSSF,rsssf:venez2017:789,,data pela Wikipédia em espanhol
+2017-0088,2017,Semifinal,,,2017-11-01,,Estudiantes de Caracas SC,Mineros de Guayana,0,2,,,,,,,RSSSF,rsssf:venez2017:790,,data pela Wikipédia em espanhol
 2017-0089,2017,Final,,,2017-11-08,,Zamora FC,Mineros de Guayana,1,1,,,,,,,RSSSF,rsssf:venez2017:795,,
 2017-0090,2017,Final,,,2017-11-29,,Mineros de Guayana,Zamora FC,4,3,,,,,,,RSSSF,rsssf:venez2017:798,,
-2018-0001,2018,Dezesseis-avos de final,,,,,Angostura FC,Mineros de Guayana,2,1,,,,,,,RSSSF,rsssf:venez2018:776,,
-2018-0002,2018,Dezesseis-avos de final,,,,,LALA FC,Monagas SC,1,1,,,,,,,RSSSF,rsssf:venez2018:777,,
-2018-0003,2018,Dezesseis-avos de final,,,,,Margarita FC,Deportivo Anzoátegui,0,1,,,,,,,RSSSF,rsssf:venez2018:778,,
-2018-0004,2018,Dezesseis-avos de final,,,,,Atlético Furrial,Deportivo La Guaira,1,3,,,,,,,RSSSF,rsssf:venez2018:779,,
-2018-0005,2018,Dezesseis-avos de final,,,,,Deportivo Italia,Caracas FC,1,4,,,,,,,RSSSF,rsssf:venez2018:780,,
-2018-0006,2018,Dezesseis-avos de final,,,,,Academia Puerto Cabello,Metropolitanos,0,1,,,,,,,RSSSF,rsssf:venez2018:781,,
-2018-0007,2018,Dezesseis-avos de final,,,,,Libertador FC,Aragua FC,0,3,,,,,,,RSSSF,rsssf:venez2018:782,,
-2018-0008,2018,Dezesseis-avos de final,,,,,Estudiantes de Caracas SC,Atlético Venezuela,1,3,,,,,,,RSSSF,rsssf:venez2018:783,,
-2018-0009,2018,Dezesseis-avos de final,,,,,Deportivo JBL Zulia,Trujillanos,1,0,,,,,,,RSSSF,rsssf:venez2018:785,,
-2018-0010,2018,Dezesseis-avos de final,,,,,Yaracuy FC,Deportivo Lara,3,1,,,,,,,RSSSF,rsssf:venez2018:786,,
-2018-0011,2018,Dezesseis-avos de final,,,,,Titanes FC,Zulia FC,1,2,,,,,,,RSSSF,rsssf:venez2018:787,,
-2018-0012,2018,Dezesseis-avos de final,,,,,Yaracuyanos,Carabobo FC,1,0,,,,,,,RSSSF,rsssf:venez2018:788,,
-2018-0013,2018,Dezesseis-avos de final,,,,,Universidad de Los Andes,Zamora FC,1,1,,,,,,,RSSSF,rsssf:venez2018:789,,
-2018-0014,2018,Dezesseis-avos de final,,,,,Llaneros de Guanare,Portuguesa FC,1,2,,,,,,,RSSSF,rsssf:venez2018:790,,
-2018-0015,2018,Dezesseis-avos de final,,,,,Real Frontera,Deportivo Táchira,0,1,,,,,,,RSSSF,rsssf:venez2018:791,,
-2018-0016,2018,Dezesseis-avos de final,,,,,Ureña SC,Estudiantes de Mérida,2,0,,,,,,,RSSSF,rsssf:venez2018:792,,
+2018-0001,2018,Dezesseis-avos de final,,,2018-07-18,,Academia Puerto Cabello,Metropolitanos,0,1,,,,,,,RSSSF,rsssf:venez2018:781,,data pela Wikipédia em espanhol
+2018-0002,2018,Dezesseis-avos de final,,,2018-07-18,,Titanes FC,Zulia FC,1,2,,,,,,,RSSSF,rsssf:venez2018:787,,data pela Wikipédia em espanhol
+2018-0003,2018,Dezesseis-avos de final,,,2018-07-18,,Ureña SC,Estudiantes de Mérida,2,0,,,,,,,RSSSF,rsssf:venez2018:792,,data pela Wikipédia em espanhol
+2018-0004,2018,Dezesseis-avos de final,,,,,Angostura FC,Mineros de Guayana,2,1,,,,,,,RSSSF,rsssf:venez2018:776,,
+2018-0005,2018,Dezesseis-avos de final,,,,,LALA FC,Monagas SC,1,1,,,,,,,RSSSF,rsssf:venez2018:777,,
+2018-0006,2018,Dezesseis-avos de final,,,,,Margarita FC,Deportivo Anzoátegui,0,1,,,,,,,RSSSF,rsssf:venez2018:778,,
+2018-0007,2018,Dezesseis-avos de final,,,,,Atlético Furrial,Deportivo La Guaira,1,3,,,,,,,RSSSF,rsssf:venez2018:779,,
+2018-0008,2018,Dezesseis-avos de final,,,,,Deportivo Italia,Caracas FC,1,4,,,,,,,RSSSF,rsssf:venez2018:780,,
+2018-0009,2018,Dezesseis-avos de final,,,,,Libertador FC,Aragua FC,0,3,,,,,,,RSSSF,rsssf:venez2018:782,,
+2018-0010,2018,Dezesseis-avos de final,,,,,Estudiantes de Caracas SC,Atlético Venezuela,1,3,,,,,,,RSSSF,rsssf:venez2018:783,,
+2018-0011,2018,Dezesseis-avos de final,,,,,Deportivo JBL Zulia,Trujillanos,1,0,,,,,,,RSSSF,rsssf:venez2018:785,,
+2018-0012,2018,Dezesseis-avos de final,,,,,Yaracuy FC,Deportivo Lara,3,1,,,,,,,RSSSF,rsssf:venez2018:786,,
+2018-0013,2018,Dezesseis-avos de final,,,,,Yaracuyanos,Carabobo FC,1,0,,,,,,,RSSSF,rsssf:venez2018:788,,
+2018-0014,2018,Dezesseis-avos de final,,,,,Universidad de Los Andes,Zamora FC,1,1,,,,,,,RSSSF,rsssf:venez2018:789,,
+2018-0015,2018,Dezesseis-avos de final,,,,,Llaneros de Guanare,Portuguesa FC,1,2,,,,,,,RSSSF,rsssf:venez2018:790,,
+2018-0016,2018,Dezesseis-avos de final,,,,,Real Frontera,Deportivo Táchira,0,1,,,,,,,RSSSF,rsssf:venez2018:791,,
 2018-0017,2018,Dezesseis-avos de final,,,,,Mineros de Guayana,Angostura FC,0,3,,,wo,,,,RSSSF,rsssf:venez2018:796,,"W.O. (nota da fonte: awarded 0-3; originally 5-0, Mineros fielded ineligible players)"
 2018-0018,2018,Dezesseis-avos de final,,,,,Monagas SC,LALA FC,5,1,,,,,,,RSSSF,rsssf:venez2018:797,,
 2018-0019,2018,Dezesseis-avos de final,,,,,Deportivo Anzoátegui,Margarita FC,3,1,,,,,,,RSSSF,rsssf:venez2018:798,,

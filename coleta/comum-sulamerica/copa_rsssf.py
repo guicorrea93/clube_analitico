@@ -62,6 +62,8 @@ class EdicaoCopa:
     campeao_tabela: bool = False         # a última fase é de pontos (quadrangular final, Copa Chile 1982): campeão e vice
     # pela classificação, sem tornar as outras fases de pontos (o que `pontos` faz)
     anos_leitura: tuple[int, int] | None = None   # (ano_ini, ano_fim) para datar os jogos, quando diferem da edição
+    datas_wiki: str = ""                 # título da página da Wikipédia es da edição: data dos jogos que a RSSSF e a ESPN
+    # deixam sem data, pelo mesmo mandante, visitante e placar (datas_wiki_copas; CHICOPA-002, VENCOPA-001)
     ordem_fases: list = field(default_factory=list)   # fases desta edição na ordem em que foram jogadas, quando diferem da
     # ordem de importância da copa (Copa Chile 2012/13: a 1ª fase, em junho, antes da fase de grupos; CHICOPA-005)
     # (Copa Argentina 2019/20: começa em fev/2020 e vira para 2021 pelo "Dec -> Jan"; com ano_fim 2021 o fev iria para 2021)
@@ -320,6 +322,7 @@ def importar(copa: Copa, relatorio: Path) -> None:
     casados_espn: list[str] = []
     placar_dif: list[str] = []   # mesmos clubes e data na ESPN, outro placar (ARGCOPA-003)
     datas_espn = datas_corrigidas = mandos_corrigidos = 0
+    datas_wiki_n = [0]   # jogos sem data que ganharam a da Wikipédia em espanhol (datas_wiki da edição)
     rel = [f"# {copa.competicao['nome']} ({copa.slug})", "",
            "Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/" + copa.slug + "/importar.py).", "",
            "| Temporada | Jogos | Fases | Campeão | Vice | Wikipédia | Gols com autor |", "|---|---|---|---|---|---|---|"]
@@ -369,6 +372,19 @@ def importar(copa: Copa, relatorio: Path) -> None:
                     j.setdefault("obs_espn", []).append("mando pela ESPN (a fonte dá o jogo invertido)")
                     j["trocado"] = True
                     mandos_corrigidos += 1
+        if ed.datas_wiki and any(not j["x"].data for j in jogos):
+            import datas_wiki_copas
+            a0_, a1_ = ed.anos_leitura or (ed.ano_inicio, ed.ano_fim)
+            mapa_w: dict[tuple, set[str]] = {}
+            for (cm, cv, gm_, gv_), d_ in datas_wiki_copas.datas(copa.slug, ed.temporada.replace("/", "-"), ed.datas_wiki,
+                                                                (a0_, a1_)).items():
+                mapa_w.setdefault((copa.clube(cm, ed.ano_inicio), copa.clube(cv, ed.ano_inicio), gm_, gv_), set()).add(d_)
+            for j in jogos:
+                ds_ = mapa_w.get((j["m"], j["v"], j["gm"], j["gv"]), set())
+                if not j["x"].data and len(ds_) == 1:
+                    j["x"].data = next(iter(ds_))
+                    j.setdefault("obs_espn", []).append("data pela Wikipédia em espanhol")
+                    datas_wiki_n[0] += 1
         fase_tab = {t.fase or padrao for t in tabs}
         fases_pontos: set[str] = set()   # a rodada só vale nelas (no mata-mata, o "Round 3" herdado não é rodada)
         # fases dos jogos e das tabelas (a 1ª fase de 2022 da Copa Paraguay só tem as tabelas das zonas)
@@ -572,6 +588,9 @@ def importar(copa: Copa, relatorio: Path) -> None:
                 + (f"; {datas_corrigidas} datas e {mandos_corrigidos} mandos trocados pelos da ESPN (o estádio confirma; "
                    "nota na observação)" if copa.espn_corrige else "") + ". "
                 "Por edição: " + "; ".join(casados_espn) + "."]
+    if datas_wiki_n[0]:
+        rel += ["", f"**Datas da Wikipédia em espanhol:** {datas_wiki_n[0]} jogos que a RSSSF e a ESPN deixam sem data ganharam a "
+                "da página da edição na Wikipédia (mesmo mandante, visitante e placar; nota na observação)."]
     if placar_dif:
         rel += ["", f"**Placar diferente da ESPN ({len(placar_dif)} jogos; mesmos clubes, data até 1 dia; decidir com a "
                 "Wikipédia em espanhol como 3ª fonte):**", ""] + [f"- {x}" for x in placar_dif]

@@ -2900,22 +2900,22 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-13-0010,2012/13,Primeira fase,,,2012-06-23,,Deportes Valdivia,Lota Schwager,0,2,,,,,,,RSSSF,rsssf:chile2013:391,,
 2012-13-0011,2012/13,Primeira fase,,,2012-06-23,,Provincial Osorno,Deportes Puerto Montt,1,0,,,,,,,RSSSF,rsssf:chile2013:393,,
 2012-13-0012,2012/13,Primeira fase,,,2012-06-24,,Deportes Melipilla,Santiago Morning,0,4,,,,,,,RSSSF,rsssf:chile2013:395,,
-2012-13-0013,2012/13,Primeira fase,,,2012-06-27,,Iberia,Naval de Talcahuano,2,1,,,,,,,RSSSF,rsssf:chile2013:397,,
-2012-13-0014,2012/13,Primeira fase,,,2012-06-28,,San Antonio Unido,Everton de Viña del Mar,4,1,,,,,,,RSSSF,rsssf:chile2013:399,,
-2012-13-0015,2012/13,Primeira fase,,,,,Coquimbo Unido,Deportes Copiapó,3,2,,,,,,,RSSSF,rsssf:chile2013:381,,
-2012-13-0016,2012/13,Primeira fase,,,,,San Luis de Quillota,Trasandino,0,1,,,,,,,RSSSF,rsssf:chile2013:382,,
-2012-13-0017,2012/13,Primeira fase,,,,,Magallanes,Deportes Quilicura,4,0,,,,,,,RSSSF,rsssf:chile2013:383,,
-2012-13-0018,2012/13,Primeira fase,,,,,Ñublense,Deportes Linares,3,1,,,,,,,RSSSF,rsssf:chile2013:384,,
-2012-13-0019,2012/13,Primeira fase,,,,,Deportes Concepción,Fernández Vial,4,0,,,,,,,RSSSF,rsssf:chile2013:385,,
-2012-13-0020,2012/13,Primeira fase,,,,,Unión Temuco,Deportes Temuco,1,0,9,8,,,,,RSSSF,rsssf:chile2013:386,,
-2012-13-0021,2012/13,Primeira fase,,,,,San Marcos de Arica,Provincial Talagante,4,5,3,1,,,,,RSSSF,rsssf:chile2013:388,,
-2012-13-0022,2012/13,Primeira fase,,,,,Deportes Barnechea,Enfoque,3,2,,,,,,,RSSSF,rsssf:chile2013:389,,2nd leg in La Pintana Stadium
-2012-13-0023,2012/13,Primeira fase,,,,,Curicó Unido,Colchagua,0,0,,,,,,,RSSSF,rsssf:chile2013:390,,
-2012-13-0024,2012/13,Primeira fase,,,,,Lota Schwager,Deportes Valdivia,1,2,,,,,,,RSSSF,rsssf:chile2013:391,,
-2012-13-0025,2012/13,Primeira fase,,,,,Deportes Puerto Montt,Provincial Osorno,3,1,,,,,,,RSSSF,rsssf:chile2013:393,,
-2012-13-0026,2012/13,Primeira fase,,,,,Santiago Morning,Deportes Melipilla,3,3,,,,,,,RSSSF,rsssf:chile2013:395,,
-2012-13-0027,2012/13,Primeira fase,,,,,Naval de Talcahuano,Iberia,1,3,,,,,,,RSSSF,rsssf:chile2013:397,,2nd leg at Huachipato
-2012-13-0028,2012/13,Primeira fase,,,,,Everton de Viña del Mar,San Antonio Unido,2,0,,,,,,,RSSSF,rsssf:chile2013:399,,
+2012-13-0013,2012/13,Primeira fase,,,2012-06-26,,Coquimbo Unido,Deportes Copiapó,3,2,,,,,,,RSSSF,rsssf:chile2013:381,,data pela Wikipédia em espanhol
+2012-13-0014,2012/13,Primeira fase,,,2012-06-26,,San Luis de Quillota,Trasandino,0,1,,,,,,,RSSSF,rsssf:chile2013:382,,data pela Wikipédia em espanhol
+2012-13-0015,2012/13,Primeira fase,,,2012-06-26,,Magallanes,Deportes Quilicura,4,0,,,,,,,RSSSF,rsssf:chile2013:383,,data pela Wikipédia em espanhol
+2012-13-0016,2012/13,Primeira fase,,,2012-06-26,,Ñublense,Deportes Linares,3,1,,,,,,,RSSSF,rsssf:chile2013:384,,data pela Wikipédia em espanhol
+2012-13-0017,2012/13,Primeira fase,,,2012-06-26,,Deportes Concepción,Fernández Vial,4,0,,,,,,,RSSSF,rsssf:chile2013:385,,data pela Wikipédia em espanhol
+2012-13-0018,2012/13,Primeira fase,,,2012-06-26,,Unión Temuco,Deportes Temuco,1,0,9,8,,,,,RSSSF,rsssf:chile2013:386,,data pela Wikipédia em espanhol
+2012-13-0019,2012/13,Primeira fase,,,2012-06-27,,Curicó Unido,Colchagua,0,0,,,,,,,RSSSF,rsssf:chile2013:390,,data pela Wikipédia em espanhol
+2012-13-0020,2012/13,Primeira fase,,,2012-06-27,,Lota Schwager,Deportes Valdivia,1,2,,,,,,,RSSSF,rsssf:chile2013:391,,data pela Wikipédia em espanhol
+2012-13-0021,2012/13,Primeira fase,,,2012-06-27,,Santiago Morning,Deportes Melipilla,3,3,,,,,,,RSSSF,rsssf:chile2013:395,,data pela Wikipédia em espanhol
+2012-13-0022,2012/13,Primeira fase,,,2012-06-27,,Iberia,Naval de Talcahuano,2,1,,,,,,,RSSSF,rsssf:chile2013:397,,
+2012-13-0023,2012/13,Primeira fase,,,2012-06-28,,San Marcos de Arica,Provincial Talagante,4,5,3,1,,,,,RSSSF,rsssf:chile2013:388,,data pela Wikipédia em espanhol
+2012-13-0024,2012/13,Primeira fase,,,2012-06-28,,San Antonio Unido,Everton de Viña del Mar,4,1,,,,,,,RSSSF,rsssf:chile2013:399,,
+2012-13-0025,2012/13,Primeira fase,,,2012-07-04,,Naval de Talcahuano,Iberia,1,3,,,,,,,RSSSF,rsssf:chile2013:397,,2nd leg at Huachipato; data pela Wikipédia em espanhol
+2012-13-0026,2012/13,Primeira fase,,,2012-07-05,,Everton de Viña del Mar,San Antonio Unido,2,0,,,,,,,RSSSF,rsssf:chile2013:399,,data pela Wikipédia em espanhol
+2012-13-0027,2012/13,Primeira fase,,,2012-07-11,,Deportes Puerto Montt,Provincial Osorno,3,1,,,,,,,RSSSF,rsssf:chile2013:393,,data pela Wikipédia em espanhol
+2012-13-0028,2012/13,Primeira fase,,,,,Deportes Barnechea,Enfoque,3,2,,,,,,,RSSSF,rsssf:chile2013:389,,2nd leg in La Pintana Stadium
 2012-13-0029,2012/13,Fase de grupos,1,,2012-08-08,,Deportes Puerto Montt,Unión Temuco,1,1,,,,,,,RSSSF,rsssf:chile2013:414,,
 2012-13-0030,2012/13,Fase de grupos,2,,2012-08-08,,Lota Schwager,Deportes Concepción,1,2,,,,,,,RSSSF,rsssf:chile2013:451,,
 2012-13-0031,2012/13,Fase de grupos,2,,2012-08-08,,Ñublense,Huachipato,0,2,,,,,,,RSSSF,rsssf:chile2013:452,,
@@ -3015,27 +3015,27 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-13-0125,2012/13,Oitavas de final,,,2012-10-31,,Coquimbo Unido,Palestino,5,3,,,,,,,RSSSF,rsssf:chile2013:711,,
 2012-13-0126,2012/13,Oitavas de final,,,2012-11-01,,Huachipato,Unión Temuco,0,0,,,,,,,RSSSF,rsssf:chile2013:713,,
 2012-13-0127,2012/13,Oitavas de final,,,2012-11-06,,Trasandino,Unión Española,2,2,,,,,,,RSSSF,rsssf:chile2013:715,,
-2012-13-0128,2012/13,Oitavas de final,,,2012-11-07,,Lota Schwager,Rangers de Talca,1,0,,,,,,,RSSSF,rsssf:chile2013:717,,
-2012-13-0129,2012/13,Oitavas de final,,,2012-11-07,,San Marcos de Arica,Cobreloa,1,1,,,,,,,RSSSF,rsssf:chile2013:719,,
-2012-13-0130,2012/13,Oitavas de final,,,2012-11-07,,Colo Colo,O'Higgins,3,1,,,,,,,RSSSF,rsssf:chile2013:721,,
-2012-13-0131,2012/13,Oitavas de final,,,2012-11-14,,Universidad Católica,Santiago Morning,2,1,,,,,,,RSSSF,rsssf:chile2013:723,,
-2012-13-0132,2012/13,Oitavas de final,,,2012-11-29,,Universidad de Chile,Universidad de Concepción,3,0,,,,,,,RSSSF,rsssf:chile2013:725,,
-2012-13-0133,2012/13,Oitavas de final,,,,,Palestino,Coquimbo Unido,1,1,,,,,,,RSSSF,rsssf:chile2013:711,,
-2012-13-0134,2012/13,Oitavas de final,,,,,Unión Temuco,Huachipato,4,1,,,,,,,RSSSF,rsssf:chile2013:713,,
-2012-13-0135,2012/13,Oitavas de final,,,,,Unión Española,Trasandino,3,0,,,,,,,RSSSF,rsssf:chile2013:715,,
-2012-13-0136,2012/13,Oitavas de final,,,,,Rangers de Talca,Lota Schwager,3,0,,,,,,,RSSSF,rsssf:chile2013:717,,
-2012-13-0137,2012/13,Oitavas de final,,,,,Cobreloa,San Marcos de Arica,2,1,,,,,,,RSSSF,rsssf:chile2013:719,,
-2012-13-0138,2012/13,Oitavas de final,,,,,O'Higgins,Colo Colo,5,1,,,,,,,RSSSF,rsssf:chile2013:721,,
-2012-13-0139,2012/13,Oitavas de final,,,,,Santiago Morning,Universidad Católica,1,1,,,,,,,RSSSF,rsssf:chile2013:723,,2nd leg at Universidad Católica
-2012-13-0140,2012/13,Oitavas de final,,,,,Universidad de Concepción,Universidad de Chile,1,3,,,,,,,RSSSF,rsssf:chile2013:725,,
+2012-13-0128,2012/13,Oitavas de final,,,2012-11-07,,Unión Temuco,Huachipato,4,1,,,,,,,RSSSF,rsssf:chile2013:713,,data pela Wikipédia em espanhol
+2012-13-0129,2012/13,Oitavas de final,,,2012-11-07,,Lota Schwager,Rangers de Talca,1,0,,,,,,,RSSSF,rsssf:chile2013:717,,
+2012-13-0130,2012/13,Oitavas de final,,,2012-11-07,,San Marcos de Arica,Cobreloa,1,1,,,,,,,RSSSF,rsssf:chile2013:719,,
+2012-13-0131,2012/13,Oitavas de final,,,2012-11-07,,Colo Colo,O'Higgins,3,1,,,,,,,RSSSF,rsssf:chile2013:721,,
+2012-13-0132,2012/13,Oitavas de final,,,2012-11-11,,Rangers de Talca,Lota Schwager,3,0,,,,,,,RSSSF,rsssf:chile2013:717,,data pela Wikipédia em espanhol
+2012-13-0133,2012/13,Oitavas de final,,,2012-11-14,,Cobreloa,San Marcos de Arica,2,1,,,,,,,RSSSF,rsssf:chile2013:719,,data pela Wikipédia em espanhol
+2012-13-0134,2012/13,Oitavas de final,,,2012-11-14,,Universidad Católica,Santiago Morning,2,1,,,,,,,RSSSF,rsssf:chile2013:723,,
+2012-13-0135,2012/13,Oitavas de final,,,2012-11-15,,Unión Española,Trasandino,3,0,,,,,,,RSSSF,rsssf:chile2013:715,,data pela Wikipédia em espanhol
+2012-13-0136,2012/13,Oitavas de final,,,2012-11-17,,O'Higgins,Colo Colo,5,1,,,,,,,RSSSF,rsssf:chile2013:721,,data pela Wikipédia em espanhol
+2012-13-0137,2012/13,Oitavas de final,,,2012-11-17,,Santiago Morning,Universidad Católica,1,1,,,,,,,RSSSF,rsssf:chile2013:723,,2nd leg at Universidad Católica; data pela Wikipédia em espanhol
+2012-13-0138,2012/13,Oitavas de final,,,2012-11-29,,Universidad de Chile,Universidad de Concepción,3,0,,,,,,,RSSSF,rsssf:chile2013:725,,
+2012-13-0139,2012/13,Oitavas de final,,,2012-12-02,,Universidad de Concepción,Universidad de Chile,1,3,,,,,,,RSSSF,rsssf:chile2013:725,,data pela Wikipédia em espanhol
+2012-13-0140,2012/13,Oitavas de final,,,,,Palestino,Coquimbo Unido,1,1,,,,,,,RSSSF,rsssf:chile2013:711,,
 2012-13-0141,2012/13,Quartas de final,,,2013-01-19,,Unión Española,Rangers de Talca,3,0,,,,,,,RSSSF,rsssf:chile2013:729,,
 2012-13-0142,2012/13,Quartas de final,,,2013-01-20,,Cobreloa,O'Higgins,2,1,,,,,,,RSSSF,rsssf:chile2013:731,,
-2012-13-0143,2012/13,Quartas de final,,,2013-01-22,,Unión Temuco,Universidad de Chile,0,3,,,,,,,RSSSF,rsssf:chile2013:733,,
-2012-13-0144,2012/13,Quartas de final,,,2013-01-24,,Coquimbo Unido,Universidad Católica,2,4,,,,,,,RSSSF,rsssf:chile2013:735,,
-2012-13-0145,2012/13,Quartas de final,,,,,Rangers de Talca,Unión Española,2,2,,,,,,,RSSSF,rsssf:chile2013:729,,
-2012-13-0146,2012/13,Quartas de final,,,,,O'Higgins,Cobreloa,2,2,,,,,,,RSSSF,rsssf:chile2013:731,,
-2012-13-0147,2012/13,Quartas de final,,,,,Universidad de Chile,Unión Temuco,2,0,,,,,,,RSSSF,rsssf:chile2013:733,,2nd leg at Unión Española
-2012-13-0148,2012/13,Quartas de final,,,,,Universidad Católica,Coquimbo Unido,7,1,,,,,,,RSSSF,rsssf:chile2013:735,,
+2012-13-0143,2012/13,Quartas de final,,,2013-01-22,,Rangers de Talca,Unión Española,2,2,,,,,,,RSSSF,rsssf:chile2013:729,,data pela Wikipédia em espanhol
+2012-13-0144,2012/13,Quartas de final,,,2013-01-22,,Unión Temuco,Universidad de Chile,0,3,,,,,,,RSSSF,rsssf:chile2013:733,,
+2012-13-0145,2012/13,Quartas de final,,,2013-01-24,,O'Higgins,Cobreloa,2,2,,,,,,,RSSSF,rsssf:chile2013:731,,data pela Wikipédia em espanhol
+2012-13-0146,2012/13,Quartas de final,,,2013-01-24,,Coquimbo Unido,Universidad Católica,2,4,,,,,,,RSSSF,rsssf:chile2013:735,,
+2012-13-0147,2012/13,Quartas de final,,,2013-01-29,,Universidad de Chile,Unión Temuco,2,0,,,,,,,RSSSF,rsssf:chile2013:733,,2nd leg at Unión Española; data pela Wikipédia em espanhol
+2012-13-0148,2012/13,Quartas de final,,,2013-01-30,,Universidad Católica,Coquimbo Unido,7,1,,,,,,,RSSSF,rsssf:chile2013:735,,data pela Wikipédia em espanhol
 2012-13-0149,2012/13,Semifinal,,,2013-03-27,,Unión Española,Universidad de Chile,0,0,,,,,,,RSSSF,rsssf:chile2013:740,,
 2012-13-0150,2012/13,Semifinal,,,2013-03-27,,Cobreloa,Universidad Católica,3,3,,,,,,,RSSSF,rsssf:chile2013:741,,in Iquique
 2012-13-0151,2012/13,Semifinal,,,2013-04-10,,Universidad Católica,Cobreloa,3,1,,,,,,,RSSSF,rsssf:chile2013:745,,
@@ -3137,34 +3137,34 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0094,2013/14,Fase de grupos,3,,2013-07-25,,Curicó Unido,Audax Italiano,1,0,,,,,,,Wikipédia (es),wikipedia:es_2013-14:679,,
 2013-14-0095,2013/14,Fase de grupos,5,,2013-07-25,,Colo Colo,Santiago Morning,1,0,,,,,,,Wikipédia (es),wikipedia:es_2013-14:919,,
 2013-14-0096,2013/14,Fase de grupos,4,,2013-08-15,,Universidad Católica,Palestino,0,0,,,,,,,Wikipédia (es),wikipedia:es_2013-14:799,,
-2013-14-0097,2013/14,Oitavas de final,,,,,Deportes Concepción,Huachipato,0,0,,,,,,,RSSSF,rsssf:chile2014:665,,
-2013-14-0098,2013/14,Oitavas de final,,,,,Huachipato,Deportes Concepción,1,1,4,3,,,,,RSSSF,rsssf:chile2014:665,,
-2013-14-0099,2013/14,Oitavas de final,,,,,Deportes Temuco,Universidad de Concepción,0,0,,,,,,,RSSSF,rsssf:chile2014:666,,
-2013-14-0100,2013/14,Oitavas de final,,,,,Universidad de Concepción,Deportes Temuco,0,0,3,5,,,,,RSSSF,rsssf:chile2014:666,,
-2013-14-0101,2013/14,Oitavas de final,,,,,Curicó Unido,Universidad Católica,1,1,,,,,,,RSSSF,rsssf:chile2014:667,,
-2013-14-0102,2013/14,Oitavas de final,,,,,Universidad Católica,Curicó Unido,2,0,,,,,,,RSSSF,rsssf:chile2014:667,,
-2013-14-0103,2013/14,Oitavas de final,,,,,O'Higgins,Palestino,5,0,,,,,,,RSSSF,rsssf:chile2014:668,,
-2013-14-0104,2013/14,Oitavas de final,,,,,Palestino,O'Higgins,0,1,,,,,,,RSSSF,rsssf:chile2014:668,,
-2013-14-0105,2013/14,Oitavas de final,,,,,Unión San Felipe,Everton de Viña del Mar,1,0,,,,,,,RSSSF,rsssf:chile2014:669,,
-2013-14-0106,2013/14,Oitavas de final,,,,,Everton de Viña del Mar,Unión San Felipe,1,0,4,5,,,,,RSSSF,rsssf:chile2014:669,,
-2013-14-0107,2013/14,Oitavas de final,,,,,San Luis de Quillota,Colo Colo,4,3,,,,,,,RSSSF,rsssf:chile2014:670,,
-2013-14-0108,2013/14,Oitavas de final,,,,,Colo Colo,San Luis de Quillota,0,2,,,,,,,RSSSF,rsssf:chile2014:670,,
-2013-14-0109,2013/14,Oitavas de final,,,,,Coquimbo Unido,Deportes Iquique,0,2,,,,,,,RSSSF,rsssf:chile2014:671,,
-2013-14-0110,2013/14,Oitavas de final,,,,,Deportes Iquique,Coquimbo Unido,3,2,,,,,,,RSSSF,rsssf:chile2014:671,,
-2013-14-0111,2013/14,Oitavas de final,,,,,Cobresal,Cobreloa,0,0,,,,,,,RSSSF,rsssf:chile2014:672,,
-2013-14-0112,2013/14,Oitavas de final,,,,,Cobreloa,Cobresal,2,2,1,3,,,,,RSSSF,rsssf:chile2014:672,,
-2013-14-0113,2013/14,Quartas de final,,,,,Huachipato,Deportes Temuco,4,0,,,,,,,RSSSF,rsssf:chile2014:675,,
-2013-14-0114,2013/14,Quartas de final,,,,,Deportes Temuco,Huachipato,0,2,,,,,,,RSSSF,rsssf:chile2014:675,,
-2013-14-0115,2013/14,Quartas de final,,,,,Universidad Católica,O'Higgins,1,2,,,,,,,RSSSF,rsssf:chile2014:676,,
-2013-14-0116,2013/14,Quartas de final,,,,,O'Higgins,Universidad Católica,1,2,4,5,,,,,RSSSF,rsssf:chile2014:676,,
-2013-14-0117,2013/14,Quartas de final,,,,,Unión San Felipe,San Luis de Quillota,1,1,,,,,,,RSSSF,rsssf:chile2014:677,,
-2013-14-0118,2013/14,Quartas de final,,,,,San Luis de Quillota,Unión San Felipe,2,3,,,,,,,RSSSF,rsssf:chile2014:677,,
-2013-14-0119,2013/14,Quartas de final,,,,,Deportes Iquique,Cobresal,1,0,,,,,,,RSSSF,rsssf:chile2014:678,,
-2013-14-0120,2013/14,Quartas de final,,,,,Cobresal,Deportes Iquique,0,1,,,,,,,RSSSF,rsssf:chile2014:678,,
-2013-14-0121,2013/14,Semifinal,,,,,Huachipato,Universidad Católica,1,0,,,,,,,RSSSF,rsssf:chile2014:681,,
-2013-14-0122,2013/14,Semifinal,,,,,Universidad Católica,Huachipato,1,2,,,,,,,RSSSF,rsssf:chile2014:681,,
-2013-14-0123,2013/14,Semifinal,,,,,Unión San Felipe,Deportes Iquique,0,2,,,,,,,RSSSF,rsssf:chile2014:682,,
-2013-14-0124,2013/14,Semifinal,,,,,Deportes Iquique,Unión San Felipe,1,0,,,,,,,RSSSF,rsssf:chile2014:682,,
+2013-14-0097,2013/14,Oitavas de final,,,2013-09-07,,O'Higgins,Palestino,5,0,,,,,,,RSSSF,rsssf:chile2014:668,,data pela Wikipédia em espanhol
+2013-14-0098,2013/14,Oitavas de final,,,2013-09-08,,Deportes Concepción,Huachipato,0,0,,,,,,,RSSSF,rsssf:chile2014:665,,data pela Wikipédia em espanhol
+2013-14-0099,2013/14,Oitavas de final,,,2013-09-08,,Deportes Temuco,Universidad de Concepción,0,0,,,,,,,RSSSF,rsssf:chile2014:666,,data pela Wikipédia em espanhol
+2013-14-0100,2013/14,Oitavas de final,,,2013-09-08,,Curicó Unido,Universidad Católica,1,1,,,,,,,RSSSF,rsssf:chile2014:667,,data pela Wikipédia em espanhol
+2013-14-0101,2013/14,Oitavas de final,,,2013-09-08,,Unión San Felipe,Everton de Viña del Mar,1,0,,,,,,,RSSSF,rsssf:chile2014:669,,data pela Wikipédia em espanhol
+2013-14-0102,2013/14,Oitavas de final,,,2013-09-08,,San Luis de Quillota,Colo Colo,4,3,,,,,,,RSSSF,rsssf:chile2014:670,,data pela Wikipédia em espanhol
+2013-14-0103,2013/14,Oitavas de final,,,2013-09-08,,Coquimbo Unido,Deportes Iquique,0,2,,,,,,,RSSSF,rsssf:chile2014:671,,data pela Wikipédia em espanhol
+2013-14-0104,2013/14,Oitavas de final,,,2013-09-08,,Cobresal,Cobreloa,0,0,,,,,,,RSSSF,rsssf:chile2014:672,,data pela Wikipédia em espanhol
+2013-14-0105,2013/14,Oitavas de final,,,2013-10-12,,Universidad de Concepción,Deportes Temuco,0,0,3,5,,,,,RSSSF,rsssf:chile2014:666,,data pela Wikipédia em espanhol
+2013-14-0106,2013/14,Oitavas de final,,,2013-10-13,,Huachipato,Deportes Concepción,1,1,4,3,,,,,RSSSF,rsssf:chile2014:665,,data pela Wikipédia em espanhol
+2013-14-0107,2013/14,Oitavas de final,,,2013-10-13,,Universidad Católica,Curicó Unido,2,0,,,,,,,RSSSF,rsssf:chile2014:667,,data pela Wikipédia em espanhol
+2013-14-0108,2013/14,Oitavas de final,,,2013-10-13,,Everton de Viña del Mar,Unión San Felipe,1,0,4,5,,,,,RSSSF,rsssf:chile2014:669,,data pela Wikipédia em espanhol
+2013-14-0109,2013/14,Oitavas de final,,,2013-10-13,,Colo Colo,San Luis de Quillota,0,2,,,,,,,RSSSF,rsssf:chile2014:670,,data pela Wikipédia em espanhol
+2013-14-0110,2013/14,Oitavas de final,,,2013-10-13,,Deportes Iquique,Coquimbo Unido,3,2,,,,,,,RSSSF,rsssf:chile2014:671,,data pela Wikipédia em espanhol
+2013-14-0111,2013/14,Oitavas de final,,,2013-10-13,,Cobreloa,Cobresal,2,2,1,3,,,,,RSSSF,rsssf:chile2014:672,,data pela Wikipédia em espanhol
+2013-14-0112,2013/14,Oitavas de final,,,,,Palestino,O'Higgins,0,1,,,,,,,RSSSF,rsssf:chile2014:668,,
+2013-14-0113,2013/14,Quartas de final,,,2013-11-13,,Unión San Felipe,San Luis de Quillota,1,1,,,,,,,RSSSF,rsssf:chile2014:677,,data pela Wikipédia em espanhol
+2013-14-0114,2013/14,Quartas de final,,,2013-11-13,,Cobresal,Deportes Iquique,0,1,,,,,,,RSSSF,rsssf:chile2014:678,,data pela Wikipédia em espanhol
+2013-14-0115,2013/14,Quartas de final,,,2013-11-16,,Deportes Iquique,Cobresal,1,0,,,,,,,RSSSF,rsssf:chile2014:678,,data pela Wikipédia em espanhol
+2013-14-0116,2013/14,Quartas de final,,,2013-11-20,,San Luis de Quillota,Unión San Felipe,2,3,,,,,,,RSSSF,rsssf:chile2014:677,,data pela Wikipédia em espanhol
+2013-14-0117,2013/14,Quartas de final,,,,,Huachipato,Deportes Temuco,4,0,,,,,,,RSSSF,rsssf:chile2014:675,,
+2013-14-0118,2013/14,Quartas de final,,,,,Deportes Temuco,Huachipato,0,2,,,,,,,RSSSF,rsssf:chile2014:675,,
+2013-14-0119,2013/14,Quartas de final,,,,,Universidad Católica,O'Higgins,1,2,,,,,,,RSSSF,rsssf:chile2014:676,,
+2013-14-0120,2013/14,Quartas de final,,,,,O'Higgins,Universidad Católica,1,2,4,5,,,,,RSSSF,rsssf:chile2014:676,,
+2013-14-0121,2013/14,Semifinal,,,2014-01-28,,Huachipato,Universidad Católica,1,0,,,,,,,RSSSF,rsssf:chile2014:681,,data pela Wikipédia em espanhol
+2013-14-0122,2013/14,Semifinal,,,2014-02-05,,Universidad Católica,Huachipato,1,2,,,,,,,RSSSF,rsssf:chile2014:681,,data pela Wikipédia em espanhol
+2013-14-0123,2013/14,Semifinal,,,2014-02-06,,Deportes Iquique,Unión San Felipe,1,0,,,,,,,RSSSF,rsssf:chile2014:682,,data pela Wikipédia em espanhol
+2013-14-0124,2013/14,Semifinal,,,,,Unión San Felipe,Deportes Iquique,0,2,,,,,,,RSSSF,rsssf:chile2014:682,,
 2013-14-0125,2013/14,Final,,,2014-04-16,,Huachipato,Deportes Iquique,1,3,,,,,,,RSSSF,rsssf:chile2014:685,,
 2014-15-0001,2014/15,Fase de grupos,1,,2014-05-15,19:00,Audax Italiano,Universidad de Chile,1,1,,,,Estadio Municipal de La Florida,Santiago,,Wikipédia (es),wikipedia:es_2014-15:409 espn:392728,,
 2014-15-0002,2014/15,Fase de grupos,2,,2014-05-17,15:30,Deportes Copiapó,Cobresal,3,1,,,,Estadio Luis Valenzuela Hermosilla,Coquimbo,,Wikipédia (es),wikipedia:es_2014-15:517 espn:392725,,
@@ -3540,31 +3540,31 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0005,2018,Primeira fase,,,2018-04-25,18:00,Deportes Limache,Deportes Copiapó,2,2,,,,Estadio Lucio Fariña Fernández,Quillota,,RSSSF,rsssf:chile2018:500 espn:510093,,
 2018-0006,2018,Primeira fase,,,2018-04-28,18:00,Deportes Vallenar,San Marcos de Arica,0,2,,,,Estadio Municipal Nelson Rojas,Vallenar,,RSSSF,rsssf:chile2018:487 espn:510102,,
 2018-0007,2018,Primeira fase,,,2018-04-28,18:00,Iberia,Rangers de Talca,1,3,,,,Estadio Municipal de Los Ángeles,Los Ángeles,,RSSSF,rsssf:chile2018:489 espn:510100,,
-2018-0008,2018,Primeira fase,,,2018-04-28,16:00,Provincial Ovalle,Cobreloa,1,4,,,,Estadio Diaguita,Ovalle,,RSSSF,rsssf:chile2018:501 espn:510091,,
-2018-0009,2018,Primeira fase,,,2018-04-28,17:00,Malleco Unido,Deportes Puerto Montt,1,3,,,,Estadio Municipal Alberto Larraguibel,Angol,,RSSSF,rsssf:chile2018:502 espn:510099,,
-2018-0010,2018,Primeira fase,,,2018-04-29,15:30,Fernández Vial,Ñublense,0,2,,,,Estadio Municipal Alcaldesa Ester Roa Rebolledo,Concepción,,RSSSF,rsssf:chile2018:488 espn:510105,,
-2018-0011,2018,Primeira fase,,,2018-04-29,15:30,General Velásquez,Deportes Melipilla,0,0,,,,Municipal Augusto Rodríguez,,,RSSSF,rsssf:chile2018:493 espn:510098,,
-2018-0012,2018,Primeira fase,,,2018-04-29,14:30,Colchagua,Unión San Felipe,0,1,,,,Jorge Silva Valenzuela,San Fernando,,RSSSF,rsssf:chile2018:495 espn:510101,,
-2018-0013,2018,Primeira fase,,,2018-04-30,17:00,Deportes Recoleta,Coquimbo Unido,0,4,,,,Estadio Lucio Fariña Fernández,Quillota,,RSSSF,rsssf:chile2018:498 espn:510094,,
-2018-0014,2018,Primeira fase,,,2018-05-02,18:00,Deportes Valdivia,Deportes Linares,2,0,,,,Estadio Parque Municipal,Valdivia,,RSSSF,rsssf:chile2018:490 espn:510076,,
-2018-0015,2018,Primeira fase,,,2018-05-02,18:00,Deportes Santa Cruz,Deportes Barnechea,0,1,,,,Municipal Joaquín Muñoz García,Santa Cruz,,RSSSF,rsssf:chile2018:494 espn:510090,,
-2018-0016,2018,Primeira fase,,,2018-05-02,,Deportes Copiapó,Deportes Limache,1,1,3,0,,Estadio Luis Valenzuela Hermosilla,Coquimbo,,RSSSF,rsssf:chile2018:500 espn:510075,,
-2018-0017,2018,Primeira fase,,,2018-05-03,19:00,Cobreloa,Provincial Ovalle,3,0,,,,Estadio Zorros del Desierto,Calama,,RSSSF,rsssf:chile2018:501 espn:510087,,
-2018-0018,2018,Primeira fase,,,2018-05-05,16:30,Rangers de Talca,Iberia,1,2,,,,Estadio Fiscal,Talca,,RSSSF,rsssf:chile2018:489 espn:510082,,
-2018-0019,2018,Primeira fase,,,2018-05-05,15:30,Deportes Melipilla,General Velásquez,1,2,,,,Estadio Municipal Roberto Bravo Santibáñez,Melipilla,,RSSSF,rsssf:chile2018:493 espn:510081,,
-2018-0020,2018,Primeira fase,,,2018-05-05,14:30,Unión San Felipe,Colchagua,1,2,3,4,,Estadio Municipal de San Felipe,San Felipe,,RSSSF,rsssf:chile2018:495 espn:510074,,
-2018-0021,2018,Primeira fase,,,2018-05-05,16:00,Santiago Wanderers,Municipal Santiago,5,0,,,,Estadio Elías Figueroa Brander,Valparaiso,,RSSSF,rsssf:chile2018:497 espn:510086,,
-2018-0022,2018,Primeira fase,,,2018-05-05,17:00,Deportes Puerto Montt,Malleco Unido,3,1,,,,Estadio Municipal de Chinquihue,Puerto Montt,,RSSSF,rsssf:chile2018:502 espn:510085,,
-2018-0023,2018,Primeira fase,,,2018-05-06,16:00,San Marcos de Arica,Deportes Vallenar,1,1,,,,Estadio Carlos Dittborn,Arica,,RSSSF,rsssf:chile2018:487 espn:510079,,
-2018-0024,2018,Primeira fase,,,2018-05-06,14:30,Ñublense,Fernández Vial,2,0,,,,Estadio Municipal Nelson Oyarzún Arenas,Chillán,,RSSSF,rsssf:chile2018:488 espn:510080,,
-2018-0025,2018,Primeira fase,,,2018-05-06,15:00,Independiente de Cauquenes,Santiago Morning,1,1,,,,Miguel Alarcón Osores,Cauquene,,RSSSF,rsssf:chile2018:491 espn:510103,,
-2018-0026,2018,Primeira fase,,,2018-05-06,11:00,Magallanes,Tomás Greig,3,1,,,,Estadio Municipal Luis Navarro Avilés,San Bernardo,,RSSSF,rsssf:chile2018:492 espn:510089,,
-2018-0027,2018,Primeira fase,,,2018-05-06,11:00,Deportes Barnechea,Deportes Santa Cruz,4,0,,,,Municipal de Puente Alto,Santiago,,RSSSF,rsssf:chile2018:494 espn:510078,,
-2018-0028,2018,Primeira fase,,,2018-05-06,16:00,Coquimbo Unido,Deportes Recoleta,2,1,,,,Francisco Sánchez Rumoroso,Coquimbo,,RSSSF,rsssf:chile2018:498 espn:510077,,
-2018-0029,2018,Primeira fase,,,2018-05-06,14:30,Cobresal,San Antonio Unido,4,0,,,,Estadio El Cobre,El Salvador,,RSSSF,rsssf:chile2018:499 espn:510088,,
-2018-0030,2018,Primeira fase,,,2018-05-16,15:00,Santiago Morning,Independiente de Cauquenes,3,3,1,3,,Estadio Municipal de La Pintana,Santiago,,RSSSF,rsssf:chile2018:491 espn:510083,,
-2018-0031,2018,Primeira fase,,,2018-05-16,,Deportes La Serena,Lautaro de Buin,3,0,,,,Estadio La Portada,Estadio La Portada,,RSSSF,rsssf:chile2018:496 espn:510084,,
-2018-0032,2018,Primeira fase,,,,,San Antonio Unido,Cobresal,2,0,,,,,,,RSSSF,rsssf:chile2018:499,,
+2018-0008,2018,Primeira fase,,,2018-04-28,,San Antonio Unido,Cobresal,2,0,,,,,,,RSSSF,rsssf:chile2018:499,,data pela Wikipédia em espanhol
+2018-0009,2018,Primeira fase,,,2018-04-28,16:00,Provincial Ovalle,Cobreloa,1,4,,,,Estadio Diaguita,Ovalle,,RSSSF,rsssf:chile2018:501 espn:510091,,
+2018-0010,2018,Primeira fase,,,2018-04-28,17:00,Malleco Unido,Deportes Puerto Montt,1,3,,,,Estadio Municipal Alberto Larraguibel,Angol,,RSSSF,rsssf:chile2018:502 espn:510099,,
+2018-0011,2018,Primeira fase,,,2018-04-29,15:30,Fernández Vial,Ñublense,0,2,,,,Estadio Municipal Alcaldesa Ester Roa Rebolledo,Concepción,,RSSSF,rsssf:chile2018:488 espn:510105,,
+2018-0012,2018,Primeira fase,,,2018-04-29,15:30,General Velásquez,Deportes Melipilla,0,0,,,,Municipal Augusto Rodríguez,,,RSSSF,rsssf:chile2018:493 espn:510098,,
+2018-0013,2018,Primeira fase,,,2018-04-29,14:30,Colchagua,Unión San Felipe,0,1,,,,Jorge Silva Valenzuela,San Fernando,,RSSSF,rsssf:chile2018:495 espn:510101,,
+2018-0014,2018,Primeira fase,,,2018-04-30,17:00,Deportes Recoleta,Coquimbo Unido,0,4,,,,Estadio Lucio Fariña Fernández,Quillota,,RSSSF,rsssf:chile2018:498 espn:510094,,
+2018-0015,2018,Primeira fase,,,2018-05-02,18:00,Deportes Valdivia,Deportes Linares,2,0,,,,Estadio Parque Municipal,Valdivia,,RSSSF,rsssf:chile2018:490 espn:510076,,
+2018-0016,2018,Primeira fase,,,2018-05-02,18:00,Deportes Santa Cruz,Deportes Barnechea,0,1,,,,Municipal Joaquín Muñoz García,Santa Cruz,,RSSSF,rsssf:chile2018:494 espn:510090,,
+2018-0017,2018,Primeira fase,,,2018-05-02,,Deportes Copiapó,Deportes Limache,1,1,3,0,,Estadio Luis Valenzuela Hermosilla,Coquimbo,,RSSSF,rsssf:chile2018:500 espn:510075,,
+2018-0018,2018,Primeira fase,,,2018-05-03,19:00,Cobreloa,Provincial Ovalle,3,0,,,,Estadio Zorros del Desierto,Calama,,RSSSF,rsssf:chile2018:501 espn:510087,,
+2018-0019,2018,Primeira fase,,,2018-05-05,16:30,Rangers de Talca,Iberia,1,2,,,,Estadio Fiscal,Talca,,RSSSF,rsssf:chile2018:489 espn:510082,,
+2018-0020,2018,Primeira fase,,,2018-05-05,15:30,Deportes Melipilla,General Velásquez,1,2,,,,Estadio Municipal Roberto Bravo Santibáñez,Melipilla,,RSSSF,rsssf:chile2018:493 espn:510081,,
+2018-0021,2018,Primeira fase,,,2018-05-05,14:30,Unión San Felipe,Colchagua,1,2,3,4,,Estadio Municipal de San Felipe,San Felipe,,RSSSF,rsssf:chile2018:495 espn:510074,,
+2018-0022,2018,Primeira fase,,,2018-05-05,16:00,Santiago Wanderers,Municipal Santiago,5,0,,,,Estadio Elías Figueroa Brander,Valparaiso,,RSSSF,rsssf:chile2018:497 espn:510086,,
+2018-0023,2018,Primeira fase,,,2018-05-05,17:00,Deportes Puerto Montt,Malleco Unido,3,1,,,,Estadio Municipal de Chinquihue,Puerto Montt,,RSSSF,rsssf:chile2018:502 espn:510085,,
+2018-0024,2018,Primeira fase,,,2018-05-06,16:00,San Marcos de Arica,Deportes Vallenar,1,1,,,,Estadio Carlos Dittborn,Arica,,RSSSF,rsssf:chile2018:487 espn:510079,,
+2018-0025,2018,Primeira fase,,,2018-05-06,14:30,Ñublense,Fernández Vial,2,0,,,,Estadio Municipal Nelson Oyarzún Arenas,Chillán,,RSSSF,rsssf:chile2018:488 espn:510080,,
+2018-0026,2018,Primeira fase,,,2018-05-06,15:00,Independiente de Cauquenes,Santiago Morning,1,1,,,,Miguel Alarcón Osores,Cauquene,,RSSSF,rsssf:chile2018:491 espn:510103,,
+2018-0027,2018,Primeira fase,,,2018-05-06,11:00,Magallanes,Tomás Greig,3,1,,,,Estadio Municipal Luis Navarro Avilés,San Bernardo,,RSSSF,rsssf:chile2018:492 espn:510089,,
+2018-0028,2018,Primeira fase,,,2018-05-06,11:00,Deportes Barnechea,Deportes Santa Cruz,4,0,,,,Municipal de Puente Alto,Santiago,,RSSSF,rsssf:chile2018:494 espn:510078,,
+2018-0029,2018,Primeira fase,,,2018-05-06,16:00,Coquimbo Unido,Deportes Recoleta,2,1,,,,Francisco Sánchez Rumoroso,Coquimbo,,RSSSF,rsssf:chile2018:498 espn:510077,,
+2018-0030,2018,Primeira fase,,,2018-05-06,14:30,Cobresal,San Antonio Unido,4,0,,,,Estadio El Cobre,El Salvador,,RSSSF,rsssf:chile2018:499 espn:510088,,
+2018-0031,2018,Primeira fase,,,2018-05-16,15:00,Santiago Morning,Independiente de Cauquenes,3,3,1,3,,Estadio Municipal de La Pintana,Santiago,,RSSSF,rsssf:chile2018:491 espn:510083,,
+2018-0032,2018,Primeira fase,,,2018-05-16,,Deportes La Serena,Lautaro de Buin,3,0,,,,Estadio La Portada,Estadio La Portada,,RSSSF,rsssf:chile2018:496 espn:510084,,
 2018-0033,2018,Segunda fase,,,2018-06-09,,Deportes Copiapó,Deportes Antofagasta,2,0,,,,Estadio Luis Valenzuela Hermosilla,Coquimbo,,RSSSF,rsssf:chile2018:506 espn:510995,,
 2018-0034,2018,Segunda fase,,,2018-06-09,18:00,Deportes Puerto Montt,Universidad de Concepción,1,0,,,,Estadio Municipal de Chinquihue,Puerto Montt,,RSSSF,rsssf:chile2018:509 espn:511002,,
 2018-0035,2018,Segunda fase,,,2018-06-09,12:30,Santiago Wanderers,Palestino,0,2,,,,Estadio Elías Figueroa Brander,Valparaiso,,RSSSF,rsssf:chile2018:514 espn:511003,,
