@@ -156,7 +156,16 @@ PARADA CURTA antes do qat-1, só para os leitores da RSSSF (bloco "Antes da pró
 
 URGENTE (errado no ar): Emirados, campeão fora da tabela em 1982/83, 1985/86 e 1989/90 (UAE1-001 a 003).
 
-O resto pode esperar. Decisões que tocam você: D-29 (Paykan), D-30 (Coreia 2026) e D-53 (Japão 2026). Ao terminar cada bloco, rode as varreduras e escreva os ids corrigidos no seu arquivo de pedidos em docs/coleta/.
+Decisões respondidas em 04/12 (docs/revisao/decisoes-guilherme.md, "Respostas do Guilherme (04/12/2026)"):
+- D-30: A. Edições de 2026 terminadas entram já, com a fonte que tiver o ano inteiro (site da liga, ESPN, transfermarkt, Wikipédia); confira com a RSSSF quando ela fechar (KOR1-002: K League 2026, FC Seoul).
+- D-29 a: regra nova de identidade (vale para todas as coletas): mudança de cidade do mesmo clube = mesmo clube, com a cidade de cada época na observação; compra de vaga ou de franquia que cria time novo, e refundação = outro clube; troca só de nome ou de sociedade na mesma cidade = mesmo clube; fusão = continuação quando o clube resultante assume a história de um dos dois, senão clube novo. O item 2.2 do docs/coleta/plano-de-coleta.md ainda diz que toda mudança de cidade gera outro clube; vale a D-29 a.
+- D-37: o agente 1 informa que o pódio da uae-1 já mostra só o campeão oficial (b8b5f551); os UAE1-001 a 003 continuam seus (completar as tabelas, para o 1º da tabela ser o campeão).
+Decisões respondidas em 09/12 (mesmo arquivo, "Respostas do Guilherme (09/12/2026)"):
+- D-29 b: A. Paykan (Teerã, Qazvin 2008-2012 e Qods desde 2013) é um clube só, com as cidades na observação (IRN1-008).
+- D-53: B. Japão 2026: o torneio especial do 1º semestre entra com aviso, sem contar título, até a J.League dizer se conta (JPN1-003).
+Nenhum id seu espera decisão agora. No plano, D-ASI-01 = D-29, D-ASI-02 = D-53, D-ASI-03 = D-30.
+
+O resto pode esperar: siga o plano de cima para baixo. Ao terminar cada bloco, rode as varreduras e escreva os ids corrigidos no seu arquivo de pedidos em docs/coleta/.
 ```
 
 ---

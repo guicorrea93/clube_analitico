@@ -73,8 +73,16 @@ Aceitas também as recomendações das decisões da coleta Europa:
   "overbygninger"; d) FC Neuchâtel à parte do Xamax; e) SG Planitz no FSV Zwickau; f) só o Motor Dessau junto ao
   Dessau 05; g) Chemie Leipzig como está, com nota.
 
-Continuam esperando resposta: D-28, D-29 b, d, e e g, D-32 a e c, D-33, D-34, D-38, D-39, D-41 a D-46, D-53, D-57 b, D-60,
-D-61, D-63, D-65 a a c e D-66.
+## Respostas do Guilherme (09/12/2026)
+
+Aceitas as recomendações das decisões da coleta Ásia:
+- **D-29 b:** A. Paykan (Teerã, Qazvin 2008-2012 e Qods desde 2013) é um clube só, com as cidades na observação (regra
+  da D-29 a).
+- **D-53:** B. Japão 2026: o torneio especial do 1º semestre ("J1 百年構想リーグ") entra com aviso, sem contar título,
+  até a J.League dizer se conta.
+
+Continuam esperando resposta: D-28, D-29 d, e e g, D-32 a e c, D-33, D-34, D-38, D-39, D-41 a D-46, D-57 b, D-60, D-61,
+D-63, D-65 a a c e D-66.
 
 ## ERRADO NO AR (03/12/2026)
 
@@ -328,7 +336,7 @@ D-55 a (Bolívia 1968) e D-66 d (Lae FC, decidido em 24/11).
 | D-26 | Argentino 2ª | 1970: Morón ou Ferro campeão? | A: Ferro, vice Almirante Brown (**respondida 04/12: A**) |
 | D-27 | Gaúcho | 1918: os 3 honoríficos contam título? | B: edição não oficial, sem título (**respondida 04/12: B**) |
 | D-28 | Sudanês | 2026: Al-Hilal até o CAS decidir? | A: manter o Al-Hilal |
-| D-29 | Várias | Mudança de cidade, compra de vaga, fusão: mesmo clube? | Regra nova + casos (ver partes) (**respondida 04/12: a, c, f, h e i: recomendação**) |
+| D-29 | Várias | Mudança de cidade, compra de vaga, fusão: mesmo clube? | Regra nova + casos (ver partes) (**respondida 04/12: a, b, c, f, h e i: recomendação**) |
 | D-30 | Várias | Edições de 2026 já terminadas | A: entram já (D-01) (**respondida 04/12: A**) |
 | D-31 | Várias | Edição sem campeão mostra vice? | A: não; só a nota (**respondida 04/12: A**) |
 | D-32 | México, Grécia, Samoa | Ordem final x tabela de uma fase | seguir a D-02 (**respondida 04/12: só a b: A**) |
@@ -352,7 +360,7 @@ D-55 a (Bolívia 1968) e D-66 d (Lae FC, decidido em 24/11).
 | D-50 | Argentino 2ª | 1899-1900: Banfield Athletic = Banfield? | A: o mesmo (**respondida 04/12: A**) |
 | D-51 | Argentino 2ª | 1906: reservas do Estudiantes? | A: como está (**respondida 04/12: A**) |
 | D-52 | Copa Chile | 1983: qual torneio? | Polla Gol (vice O'Higgins) (**respondida 04/12: A**) |
-| D-53 | Japonês | Torneio especial de 2026 | B: com aviso, sem título |
+| D-53 | Japonês | Torneio especial de 2026 | B: com aviso, sem título (**respondida 09/12: B**) |
 | D-54 | Boliviano | 1977-1999: vice = finalista ou "subcampeón"? | A: finalista (**respondida 04/12: A**) |
 | D-55 | Boliviano | Vices de 1968 e 1963 | a: Litoral; b: Municipal (**respondida 04/12: a A, b B**) |
 | D-56 | Estaduais | 5 vices em dúvida (CE, GO, PA, AL) | ver partes (**respondida 04/12: recomendação em todas**) |

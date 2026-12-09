@@ -66,8 +66,8 @@ decisoes_ de cada revisor). Os recados às coletas ficam em `docs/coleta/pedidos
 - Decisões D-01 a D-25 respondidas pelo Guilherme em 22/11 (ver `decisoes-guilherme.md`, "Respostas do Guilherme").
   Em 04/12 o Guilherme aceitou as recomendações do agente 1 (D-31, D-35, D-36, D-37), da coleta Brasil (D-27, D-56,
   D-58, D-59), da coleta América do Sul (D-26, D-29 f, D-30, D-47 a D-52, D-54, D-55, D-57 a e c, D-65 d) e da coleta
-  Europa (D-29 a, c, h, i, D-32 b, D-40, D-62, D-64; a D-29 a é a regra nova de identidade para todas). A lista do
-  que falta está no fim de "Respostas do Guilherme (04/12/2026)".
+  Europa (D-29 a, c, h, i, D-32 b, D-40, D-62, D-64; a D-29 a é a regra nova de identidade para todas). Em 09/12, as
+  da coleta Ásia (D-29 b, D-53). A lista do que falta está no fim de "Respostas do Guilherme (09/12/2026)".
 - Na 4ª rodada, subagentes que abrem sub-revisores próprios podem entregar antes de os filhos terminarem: confira com
   `ListAgents` antes de disparar outra cópia (aconteceu com o RC4).
 
