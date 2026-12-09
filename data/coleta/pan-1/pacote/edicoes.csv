@@ -12,7 +12,7 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1996/97,1996,1997,ANAPROF 1996/97,12,3,jogos incompletos; pontos corridos + mata-mata,Tauro,Euro Kickers,RSSSF,jogos incompletos: a página não tem as rodadas 5 a 7 da primeira fase (100 dos 132 jogos)
 1997/98,1997,1998,ANAPROF 1997/98,12,3,pontos corridos + mata-mata,Tauro,Árabe Unido,RSSSF,
 1998/99,1998,1999,ANAPROF 1998/99,10,3,pontos corridos + mata-mata,Árabe Unido,Tauro,RSSSF,
-1999/00,1999,2000,ANAPROF 1999/00,8,3,sem jogos (só a tabela final),Tauro,Plaza Amador,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
+1999/00,1999,2000,ANAPROF 1999/00,10,3,sem jogos (só a tabela final),Tauro,Plaza Amador,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
 2000/01,2000,2001,ANAPROF 2000/01,10,3,pontos corridos + mata-mata,Panamá Viejo,Tauro,RSSSF,
 2001 Apertura,2001,2001,ANAPROF Apertura 2001,0,3,sem jogos (só a tabela final),Árabe Unido,San Francisco,,sem página da RSSSF: só o campeão e o vice
 2001 Clausura,2001,2001,ANAPROF Clausura 2001,0,3,sem jogos (só a tabela final),Árabe Unido,Plaza Amador,,sem página da RSSSF: só o campeão e o vice
@@ -35,8 +35,8 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 2010 Clausura,2010,2010,LPF Clausura 2010,10,3,pontos corridos + mata-mata,Árabe Unido,San Francisco,RSSSF,
 2010 Apertura,2010,2010,LPF Apertura 2010,10,3,sem jogos (só a tabela final),Tauro,San Francisco,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
 2011 Clausura,2011,2011,LPF Clausura 2011,10,3,sem jogos (só a tabela final),San Francisco,CD Universitario,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
-2011 Apertura,2011,2011,LPF Apertura 2011,9,3,sem jogos (só a tabela final),CD Universitario,Plaza Amador,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
-2012 Clausura,2012,2012,LPF Clausura 2012,9,3,sem jogos (só a tabela final),Tauro,Chepo,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
+2011 Apertura,2011,2011,LPF Apertura 2011,10,3,sem jogos (só a tabela final),CD Universitario,Plaza Amador,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
+2012 Clausura,2012,2012,LPF Clausura 2012,10,3,sem jogos (só a tabela final),Tauro,Chepo,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
 2012 Apertura,2012,2012,LPF Apertura 2012,10,3,pontos corridos + mata-mata,Árabe Unido,Chepo,RSSSF,
 2013 Clausura,2013,2013,LPF Clausura 2013,10,3,pontos corridos + mata-mata,Sporting San Miguelito,San Francisco,RSSSF,
 2013 Apertura,2013,2013,LPF Apertura 2013,10,3,pontos corridos + mata-mata,Tauro,San Francisco,RSSSF,

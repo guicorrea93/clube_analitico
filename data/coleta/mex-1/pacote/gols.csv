@@ -270,8 +270,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1921-22-liga-mexicana-0008,Germania FV,Kurt Friederich,,,normal,RSSSF
 1921-22-liga-mexicana-0011,Germania FV,Horacio Ortiz 1t,,,normal,RSSSF
 1921-22-liga-mexicana-0011,Germania FV,Walter Mues 2t pen,,,normal,RSSSF
-1921-22-liga-mexicana-0015,Asturias,Francisco José Bernot 30 1t,,,normal,RSSSF
-1921-22-liga-mexicana-0015,Asturias,Alberto Caso 15 2t,,,normal,RSSSF
 1922-23-0001,América do México,José “Camote” Izquierdo 2t,,,normal,RSSSF
 1922-23-0001,América do México,Carlos Garcés 2t,,,normal,RSSSF
 1922-23-0004,Germania FV,Hauer,,,normal,RSSSF
@@ -55268,11 +55266,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-clausura-0166,Pachuca,Christian Giménez,62,,normal,ESPN
 2007-clausura-0167,América do México,Salvador Cabañas,62,,normal,ESPN
 2007-clausura-0169,América do México,Ismael Rodríguez,77,,normal,ESPN
-2007-clausura-0170,América do México,Cuauhtemoc Blanco,82,,penalti,RSSSF
-2007-clausura-0170,Pachuca,Juan Carlos Cacho,53,,normal,RSSSF
-2007-clausura-0170,Pachuca,Juan Carlos Cacho,75,,normal,RSSSF
-2007-clausura-0171,Pachuca,Juan Carlos Cacho,82,,normal,RSSSF
-2007-clausura-0171,América do México,Cuauhtemoc Blanco,68,,normal,RSSSF
+2007-clausura-0170,Pachuca,Juan Cacho,54,,normal,ESPN
+2007-clausura-0170,Pachuca,Juan Cacho,75,,normal,ESPN
+2007-clausura-0170,América do México,Cuauhtemoc Blanco,82,,penalti,ESPN
+2007-clausura-0171,América do México,Cuauhtemoc Blanco,69,,normal,ESPN
+2007-clausura-0171,Pachuca,Juan Cacho,83,,normal,ESPN
 2007-apertura-0001,Pachuca,Andres Chitiva,33,,normal,ESPN
 2007-apertura-0001,Pachuca,Rafael Márquez,39,,normal,ESPN
 2007-apertura-0001,Pachuca,Damián Álvarez,64,,penalti,ESPN
@@ -58432,14 +58430,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-apertura-0164,América do México,Enrique Esqueda,85,,normal,ESPN
 2010-apertura-0165,Monterrey,Humberto Suazo,88,,normal,ESPN
 2010-apertura-0165,Monterrey,Neri Cardozo,90,,normal,ESPN
-2010-apertura-0166,Santos Laguna,Jorge Iván Estrada,23,,normal,RSSSF
-2010-apertura-0166,Santos Laguna,Carlos Darwin Quintero,41,,normal,RSSSF
-2010-apertura-0166,Santos Laguna,Duilio Davino,85,,contra,RSSSF
-2010-apertura-0166,Monterrey,Humberto Andrés Suazo,37,,normal,RSSSF
-2010-apertura-0166,Monterrey,Neri Raúl Cardozo,54,,normal,RSSSF
-2010-apertura-0167,Monterrey,Humberto Andrés Suazo,28,,normal,RSSSF
-2010-apertura-0167,Monterrey,Humberto Andrés Suazo,86,,normal,RSSSF
-2010-apertura-0167,Monterrey,José María Basanta,71,,normal,RSSSF
+2010-apertura-0166,Santos Laguna,Jorge Estrada,22,,normal,ESPN
+2010-apertura-0166,Monterrey,Humberto Suazo,37,,normal,ESPN
+2010-apertura-0166,Santos Laguna,Darwin Quintero,41,,normal,ESPN
+2010-apertura-0166,Monterrey,Neri Cardozo,54,,normal,ESPN
+2010-apertura-0166,Santos Laguna,Duilio Davino,85,,contra,ESPN
+2010-apertura-0167,Monterrey,Humberto Suazo,28,,normal,ESPN
+2010-apertura-0167,Monterrey,José Basanta,71,,normal,ESPN
+2010-apertura-0167,Monterrey,Humberto Suazo,85,,normal,ESPN
 2011-clausura-0001,Jaguares de Chiapas,Damián Manso,47,,normal,ESPN
 2011-clausura-0002,Cruz Azul,Emanuel Villa,6,,normal,ESPN
 2011-clausura-0002,Cruz Azul,Christian Giménez,14,,normal,ESPN
@@ -61014,12 +61012,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-apertura-0165,León,Mauro Boselli,56,,normal,ESPN
 2013-apertura-0165,León,Carlos Peña,89,,normal,ESPN
 2013-apertura-0165,Santos Laguna,Juan Rodríguez,90,4,penalti,ESPN
-2013-apertura-0166,León,Carlos Alberto Peña,10,,normal,RSSSF
-2013-apertura-0166,León,Mauro Boselli,76,,normal,RSSSF
-2013-apertura-0167,América do México,Juan Ignacio González,42,,contra,RSSSF
-2013-apertura-0167,León,Mauro Boselli,12,,normal,RSSSF
-2013-apertura-0167,León,Juan Ignacio González,51,,normal,RSSSF
-2013-apertura-0167,León,Edwin Hernández,72,,normal,RSSSF
+2013-apertura-0166,León,Carlos Peña,11,,normal,ESPN
+2013-apertura-0166,León,Mauro Boselli,76,,normal,ESPN
+2013-apertura-0167,León,Mauro Boselli,13,,normal,ESPN
+2013-apertura-0167,América do México,Juan González,42,,contra,ESPN
+2013-apertura-0167,León,Juan González,52,,normal,ESPN
+2013-apertura-0167,León,Edwin Hernández,73,,normal,ESPN
 2014-clausura-0001,Querétaro,Miguel Martínez,15,,normal,ESPN
 2014-clausura-0002,Guadalajara,Omar Bravo,3,,normal,ESPN
 2014-clausura-0002,Santos Laguna,Israel Castro,50,,contra,ESPN
@@ -61823,10 +61821,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-apertura-0163,América do México,Luis Mendoza,33,,normal,ESPN
 2014-apertura-0163,América do México,Efraín Velarde,36,,contra,ESPN
 2014-apertura-0163,América do México,Luis Mendoza,83,,normal,ESPN
-2014-apertura-0166,Tigres,Joffre Guerrón,63,,normal,RSSSF
-2014-apertura-0167,América do México,Michael Arroyo,36,,normal,RSSSF
-2014-apertura-0167,América do México,Pablo César Aguilar,61,,normal,RSSSF
-2014-apertura-0167,América do México,Oribe Peralta,77,,normal,RSSSF
+2014-apertura-0166,Tigres,Joffre Guerrón,64,,normal,ESPN
+2014-apertura-0167,América do México,Michael Arroyo,36,,normal,ESPN
+2014-apertura-0167,América do México,Pablo Aguilar,61,,normal,ESPN
+2014-apertura-0167,América do México,Oribe Peralta,78,,normal,ESPN
 2015-clausura-0001,Santos Laguna,Diego González,3,,normal,ESPN
 2015-clausura-0001,Veracruz,Leitón Jiménez,56,,normal,ESPN
 2015-clausura-0001,Veracruz,Leitón Jiménez,74,,normal,ESPN
@@ -62256,14 +62254,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-clausura-0164,Santos Laguna,Nestor Calderón,68,,normal,ESPN
 2015-clausura-0165,Querétaro,Ángel Sepúlveda,13,,normal,ESPN
 2015-clausura-0165,Querétaro,Jonathan Bornstein,50,,normal,ESPN
-2015-clausura-0166,Santos Laguna,Javier Orozco,4,,normal,RSSSF
-2015-clausura-0166,Santos Laguna,Javier Orozco,26,,normal,RSSSF
-2015-clausura-0166,Santos Laguna,Javier Orozco,32,,normal,RSSSF
-2015-clausura-0166,Santos Laguna,Javier Orozco,62,,normal,RSSSF
-2015-clausura-0166,Santos Laguna,Diego Hernán González,79,,normal,RSSSF
-2015-clausura-0167,Querétaro,Mario Osuna,9,,penalti,RSSSF
-2015-clausura-0167,Querétaro,Yasser Corona,20,,normal,RSSSF
-2015-clausura-0167,Querétaro,Ángel Baltasar Sepúlveda,38,,normal,RSSSF
+2015-clausura-0166,Santos Laguna,Javier Orozco,5,,normal,ESPN
+2015-clausura-0166,Santos Laguna,Javier Orozco,26,,normal,ESPN
+2015-clausura-0166,Santos Laguna,Javier Orozco,33,,normal,ESPN
+2015-clausura-0166,Santos Laguna,Javier Orozco,63,,normal,ESPN
+2015-clausura-0166,Santos Laguna,Diego González,80,,normal,ESPN
+2015-clausura-0167,Querétaro,Mario Osuna,10,,penalti,ESPN
+2015-clausura-0167,Querétaro,Yasser Corona,21,,normal,ESPN
+2015-clausura-0167,Querétaro,Ángel Sepúlveda,38,,normal,ESPN
 2015-apertura-0001,Veracruz,Juan Albín,62,,normal,ESPN
 2015-apertura-0001,Veracruz,Julio Furch,69,,normal,ESPN
 2015-apertura-0002,Morelia,Jefferson Cuero,35,,normal,ESPN
@@ -62753,9 +62751,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-apertura-0164,América do México,Andrés Andrade,87,,normal,ESPN
 2015-apertura-0165,Tigres,Javier Aquino,69,,normal,ESPN
 2015-apertura-0165,Tigres,Damián Álvarez,83,,normal,ESPN
-2015-apertura-0166,Tigres,André-Pierre Gignac,14,,penalti,RSSSF
-2015-apertura-0166,Tigres,Javier Aquino,28,,normal,RSSSF
-2015-apertura-0166,Tigres,Rafael Sobis,59,,normal,RSSSF
+2015-apertura-0166,Tigres,André-Pierre Gignac,15,,penalti,ESPN
+2015-apertura-0166,Tigres,Javier Aquino,29,,normal,ESPN
+2015-apertura-0166,Tigres,Rafael Sóbis,60,,normal,ESPN
 2015-apertura-0167,Pumas,Eduardo Herrera,44,,normal,RSSSF
 2015-apertura-0167,Pumas,Matías Britos,54,,normal,RSSSF
 2015-apertura-0167,Pumas,Silvio Torales,87,,normal,RSSSF
@@ -63693,8 +63691,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-apertura-0164,Tigres,Lucas Zelarayán,78,,normal,ESPN
 2016-apertura-0165,América do México,William,75,,normal,ESPN
 2016-apertura-0165,América do México,Oribe Peralta,84,,normal,ESPN
-2016-apertura-0166,América do México,Bruno Valdez,67,,normal,RSSSF
-2016-apertura-0166,Tigres,André-Pierre Gignac,44,,normal,RSSSF
+2016-apertura-0166,Tigres,André-Pierre Gignac,45,,normal,ESPN
+2016-apertura-0166,América do México,Bruno Valdez,68,,normal,ESPN
 2016-apertura-0167,Tigres,Jesús Alberto Dueñas,119,,normal,RSSSF
 2016-apertura-0167,América do México,Edson Álvarez,94,,normal,RSSSF
 2017-clausura-0001,Veracruz,Leobardo López,51,,normal,ESPN
@@ -64101,13 +64099,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-clausura-0164,Toluca,Fernando Uribe,48,,normal,ESPN
 2017-clausura-0165,Tigres,Javier Aquino,64,,normal,ESPN
 2017-clausura-0165,Tigres,Jürgen Damm,90,2,normal,ESPN
-2017-clausura-0166,Tigres,André-Pierre Gignac,84,,normal,RSSSF
-2017-clausura-0166,Tigres,André-Pierre Gignac,87,,normal,RSSSF
-2017-clausura-0166,Guadalajara,Alan Pulido,22,,normal,RSSSF
-2017-clausura-0166,Guadalajara,Rodolfo Pizarro,42,,normal,RSSSF
-2017-clausura-0167,Guadalajara,Alan Pulido,16,,normal,RSSSF
-2017-clausura-0167,Guadalajara,José Juan Vázquez,70,,normal,RSSSF
-2017-clausura-0167,Tigres,Ismael Sosa,88,,normal,RSSSF
+2017-clausura-0166,Guadalajara,Alan Pulido,23,,normal,ESPN
+2017-clausura-0166,Guadalajara,Rodolfo Pizarro,42,,normal,ESPN
+2017-clausura-0166,Tigres,André-Pierre Gignac,85,,normal,ESPN
+2017-clausura-0166,Tigres,André-Pierre Gignac,88,,normal,ESPN
+2017-clausura-0167,Guadalajara,Alan Pulido,17,,normal,ESPN
+2017-clausura-0167,Guadalajara,José Vázquez,70,,normal,ESPN
+2017-clausura-0167,Tigres,Ismael Sosa,88,,normal,ESPN
 2017-apertura-0002,Cruz Azul,Édgar Méndez,21,,normal,ESPN
 2017-apertura-0002,Cruz Azul,Édgar Méndez,83,,normal,ESPN
 2017-apertura-0003,Querétaro,Camilo Sanvezzo,87,,penalti,ESPN
@@ -64957,11 +64955,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-clausura-0165,América do México,Bruno Valdez,23,,normal,ESPN
 2018-clausura-0165,Santos Laguna,Jonathan Rodríguez,41,,normal,ESPN
 2018-clausura-0165,Santos Laguna,Jesús Isijara,85,,normal,ESPN
-2018-clausura-0166,Santos Laguna,Jorge Djaniny Tabares,70,,normal,RSSSF
-2018-clausura-0166,Santos Laguna,Julio César Furch,88,,normal,RSSSF
-2018-clausura-0166,Toluca,Luis Enrique Quiñones,52,,normal,RSSSF
-2018-clausura-0167,Toluca,Gabriel Hauche,81,,normal,RSSSF
-2018-clausura-0167,Santos Laguna,Julio César Furch,9,,normal,RSSSF
+2018-clausura-0166,Toluca,Luis Quiñones,53,,normal,ESPN
+2018-clausura-0166,Santos Laguna,Djaniny,71,,normal,ESPN
+2018-clausura-0166,Santos Laguna,Julio Furch,89,,normal,ESPN
+2018-clausura-0167,Santos Laguna,Julio Furch,10,,normal,ESPN
+2018-clausura-0167,Toluca,Gabriel Hauche,82,,normal,ESPN
 2018-apertura-0001,Pumas,Felipe Mora,37,,normal,ESPN
 2018-apertura-0001,Pumas,Pablo Barrera,45,1,penalti,ESPN
 2018-apertura-0003,Cruz Azul,Andrés Rentería,81,,normal,ESPN
@@ -66395,9 +66393,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-apertura-0182,Monterrey,Rogelio Funes Mori,90,5,normal,ESPN
 2019-apertura-0183,América do México,Renato Ibarra,37,,normal,ESPN
 2019-apertura-0183,América do México,Federico Viñas,44,,normal,ESPN
-2019-apertura-0184,Monterrey,Stefan Medina,45,,normal,RSSSF
-2019-apertura-0184,Monterrey,Rogelio Funes Mori,93,,normal,RSSSF
-2019-apertura-0184,América do México,Carlos Alberto Rodríguez,43,,contra,RSSSF
+2019-apertura-0184,América do México,Carlos Rodríguez,45,,contra,ESPN
+2019-apertura-0184,Monterrey,Stefan Medina,45,1,normal,ESPN
+2019-apertura-0184,Monterrey,Rogelio Funes Mori,90,3,normal,ESPN
 2019-apertura-0185,América do México,Federico Viñas,5,,normal,RSSSF
 2019-apertura-0185,América do México,Richard Sánchez,41,,normal,RSSSF
 2019-apertura-0185,Monterrey,Rogelio Funes Mori,75,,normal,RSSSF
@@ -69705,19 +69703,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-apertura-0153,FC Juárez,Aitor Garcia,18,,normal,ESPN
 2023-apertura-0153,León,Borja Sánchez,38,,normal,ESPN
 2023-apertura-0153,León,Federico Viñas,44,,normal,ESPN
-2023-apertura-0154,Atlético de San Luis,William Tesillo,3,,contra,RSSSF
-2023-apertura-0154,Atlético de San Luis,Jürgen Damm,25,,normal,RSSSF
-2023-apertura-0154,Atlético de San Luis,Sebastien Salles-lamonge,73,,normal,RSSSF
-2023-apertura-0154,León,José Alfonso Alvarado,10,,normal,RSSSF
-2023-apertura-0154,León,Federico Viñas,77,,normal,RSSSF
-2023-apertura-0155,Santos Laguna,Juan Brunetta,6,,normal,RSSSF
-2023-apertura-0155,Santos Laguna,Juan Brunetta,69,,normal,RSSSF
-2023-apertura-0155,Mazatlán,Sergio Flores,46,,normal,RSSSF
-2023-apertura-0156,León,Adonis Frías,21,,normal,RSSSF
-2023-apertura-0156,León,Fidel Ambriz,41,,normal,RSSSF
-2023-apertura-0156,León,Federico Viñas,47,,normal,RSSSF
-2023-apertura-0156,Santos Laguna,Alan Cervantes,71,,normal,RSSSF
-2023-apertura-0156,Santos Laguna,Harold Preciado,82,,normal,RSSSF
+2023-apertura-0154,Atlético de San Luis,William Tesillo,3,,contra,ESPN
+2023-apertura-0154,León,José Alvarado,10,,normal,ESPN
+2023-apertura-0154,Atlético de San Luis,Jürgen Damm,26,,normal,ESPN
+2023-apertura-0154,Atlético de San Luis,Sébastien Salles-Lamonge,74,,normal,ESPN
+2023-apertura-0154,León,Federico Viñas,78,,normal,ESPN
+2023-apertura-0155,Santos Laguna,Juan Brunetta,7,,normal,ESPN
+2023-apertura-0155,Mazatlán,Sergio Flores,47,,normal,ESPN
+2023-apertura-0155,Santos Laguna,Juan Brunetta,70,,normal,ESPN
+2023-apertura-0156,León,Adonis Frias,21,,normal,ESPN
+2023-apertura-0156,León,Fidel Ambríz,43,,normal,ESPN
+2023-apertura-0156,León,Federico Viñas,48,,normal,ESPN
+2023-apertura-0156,Santos Laguna,Alan Cervantes,72,,normal,ESPN
+2023-apertura-0156,Santos Laguna,Harold Preciado,83,,normal,ESPN
 2023-apertura-0157,León,Paul Saracho,2,,normal,ESPN
 2023-apertura-0157,América do México,Henry Martín,6,,normal,ESPN
 2023-apertura-0157,León,Nico López,39,,normal,ESPN
@@ -70646,12 +70644,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-apertura-0154,Tijuana,José Zúñiga,52,,normal,RSSSF
 2024-apertura-0154,América do México,Brian Rodríguez,50,,normal,RSSSF
 2024-apertura-0154,América do México,Cristian Borja,90,,normal,RSSSF
-2024-apertura-0155,Guadalajara,Víctor Guzmán,58,,penalti,RSSSF
-2024-apertura-0155,Atlas,Uros Durdevic,84,,normal,RSSSF
-2024-apertura-0155,Atlas,Aldo Rocha 90+14pen,,,normal,RSSSF
-2024-apertura-0156,Tijuana,José Zúñiga,3,,normal,RSSSF
-2024-apertura-0156,Tijuana,José Zúñiga,19,,normal,RSSSF
-2024-apertura-0156,Tijuana,Kevin Castañeda,83,,normal,RSSSF
+2024-apertura-0155,Guadalajara,Víctor Guzmán,59,,penalti,ESPN
+2024-apertura-0155,Atlas,José Castillo,85,,contra,ESPN
+2024-apertura-0155,Atlas,Aldo Rocha,90,14,penalti,ESPN
+2024-apertura-0156,Tijuana,Raúl Zúñiga,4,,normal,ESPN
+2024-apertura-0156,Tijuana,Raúl Zúñiga,20,,normal,ESPN
+2024-apertura-0156,Tijuana,Kevin Castañeda,84,,normal,ESPN
 2024-apertura-0157,América do México,Rodrigo Aguirre,67,,normal,ESPN
 2024-apertura-0157,América do México,Rodrigo Aguirre,82,,normal,ESPN
 2024-apertura-0158,Tijuana,Raúl Zúñiga,10,,normal,ESPN
@@ -71137,8 +71135,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-clausura-0154,Pachuca,Salomón Rondón,87,,normal,ESPN
 2025-clausura-0155,FC Juárez,Madson De Souza,19,,normal,RSSSF
 2025-clausura-0155,Pumas,Guillermo Martínez,15,,normal,RSSSF
-2025-clausura-0156,Monterrey,Germán Berterame,57,,normal,RSSSF
-2025-clausura-0156,Monterrey,Nelson Deossa,88,,normal,RSSSF
+2025-clausura-0156,Monterrey,Germán Berterame,58,,normal,ESPN
+2025-clausura-0156,Monterrey,Nelson Deossa,89,,normal,ESPN
 2025-clausura-0157,Toluca,Víctor Guzmán,16,,contra,ESPN
 2025-clausura-0157,Monterrey,Nelson Deossa,44,,normal,ESPN
 2025-clausura-0157,Monterrey,Sergio Canales,50,,normal,ESPN
@@ -71642,6 +71640,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-apertura-0152,Pumas,Álvaro Angulo,80,,penalti,ESPN
 2025-apertura-0152,Pumas,Alan Medina,85,,normal,ESPN
 2025-apertura-0153,Santos Laguna,Bruno Amione,56,,normal,ESPN
+2025-apertura-0154,FC Juárez,Óscar Estupiñán,12,,normal,ESPN
+2025-apertura-0154,Tijuana,Mourad El Ghezouani,31,,normal,ESPN
+2025-apertura-0154,Tijuana,Gilberto Mora,59,,penalti,ESPN
+2025-apertura-0154,Tijuana,Ezequiel Bullaude,90,1,normal,ESPN
+2025-apertura-0155,Pachuca,Enner Valencia,33,,normal,ESPN
+2025-apertura-0155,Pachuca,Kenedy,40,,normal,ESPN
+2025-apertura-0155,Pachuca,Kenedy,55,,normal,ESPN
+2025-apertura-0155,Pumas,Pedro Vite,65,,normal,ESPN
+2025-apertura-0156,FC Juárez,Madson,15,,normal,ESPN
+2025-apertura-0156,FC Juárez,José Luis Rodríguez,38,,normal,ESPN
+2025-apertura-0156,Pachuca,Jhonder Cádiz,45,1,normal,ESPN
 2025-apertura-0157,FC Juárez,Jesús Murillo,3,,normal,ESPN
 2025-apertura-0157,Toluca,Antonio Briseño,56,,normal,ESPN
 2025-apertura-0157,Toluca,Paulinho,65,,normal,ESPN
@@ -71673,6 +71682,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-apertura-0167,Monterrey,Roberto de la Rosa,75,,normal,ESPN
 2025-apertura-0168,Tigres,Juan Brunetta,27,,normal,ESPN
 2025-apertura-0168,Cruz Azul,Juanjo Purata,90,5,contra,ESPN
+2025-apertura-0169,Tigres,Ángel Correa,46,,normal,ESPN
 2026-clausura-0001,FC Juárez,Francisco Nevarez,23,,normal,ESPN
 2026-clausura-0001,Mazatlán,Facundo Almada,35,,normal,ESPN
 2026-clausura-0001,FC Juárez,Denzell García,45,2,normal,ESPN

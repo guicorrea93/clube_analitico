@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 101, de 1942/43 a 2026 Clausura; 48 sem jogos.
-- **Jogos:** 6836 (6833 com placar); **gols:** 17562; **gols com autor:** 2991 (17%); **cartões:** 0.
-- **Clubes:** 73; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
-- **Classificação final:** 101 edições; **tabelas publicadas guardadas para conferência:** 1383 linhas.
-- **No banco:** sim; **último commit do pacote:** 85c4da52.
+- **Jogos:** 6836 (6833 com placar); **gols:** 17562; **gols com autor:** 3004 (17%); **cartões:** 0.
+- **Clubes:** 72; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
+- **Classificação final:** 101 edições; **tabelas publicadas guardadas para conferência:** 1386 linhas.
+- **No banco:** ainda não; **último commit do pacote:** 85c4da52.
 - **Observação da competição:** Liga Nacional da Guatemala de 1942/43 ao Clausura 2026, uma edição por título, como a contagem oficial e a lista da RSSSF: um campeão por temporada até 1998/99, Apertura e Clausura de 1999/00 em diante (2001: Reordenamiento; Clausura 2020 sem campeão). Até 1995/96 só as tabelas. A Liga Capitalina (1919-1941) fica fora.
 
 ## 2. Edições, fontes e regras
@@ -56,10 +56,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 8 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 10 | 691 | 91% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 20 | 2227 | 100% | 31% | 100% | 23% | 3% | 0% | 24% | 0.0 |
-| 2010s | 20 | 2289 | 100% | 93% | 100% | 69% | 32% | 0% | 27% | 0.0 |
-| 2020s | 13 | 1629 | 100% | 99% | 100% | 99% | 99% | 0% | 0% | 0.0 |
+| 1990s | 10 | 691 | 90% | 0% | 97% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 20 | 2227 | 100% | 31% | 90% | 23% | 3% | 0% | 24% | 0.0 |
+| 2010s | 20 | 2289 | 100% | 93% | 92% | 69% | 32% | 0% | 27% | 0.0 |
+| 2020s | 13 | 1629 | 100% | 99% | 90% | 99% | 99% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.
 
@@ -87,11 +87,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1978: 19 clubes
 - 1979/80 a 1987: 12 clubes
 - 1988/89: 13 clubes
-- 1989/90 a 1993/94: 12 clubes
-- 1994/95: 11 clubes
-- 1995/96: 12 clubes
-- 1996/97: 13 clubes
-- 1997/98: 12 clubes
+- 1989/90 a 1997/98: 12 clubes
 - 1998/99: 15 clubes
 - 1999 Apertura a 2001 Reordenamiento: 12 clubes
 - 2002 Clausura a 2009 Clausura: 10 clubes
@@ -165,7 +161,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Formato** (fases na ordem, do edicoes.csv):
 
 - 1942/43 a 1995/96: sem jogos (só a tabela final)
-- 1996/97 a 2010 Clausura: pontos corridos + mata-mata
+- 1996/97 a 1997/98: pontos corridos + mata-mata
+- 1998/99: pontos corridos + desempate + pontos corridos + mata-mata
+- 1999 Apertura a 2010 Clausura: pontos corridos + mata-mata
 - 2010 Apertura a 2012 Clausura: sem jogos (só a tabela final)
 - 2012 Apertura a 2019 Apertura: pontos corridos + mata-mata
 - 2020 Clausura: pontos corridos
@@ -175,7 +173,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1996/97: Primeira fase (liga); Fase final (liga); Final (mata_mata, ida_volta)
 - 1997/98: Primeira fase (liga); Final (mata_mata, ida_volta)
-- 1998/99: Primeira fase (liga); Grupo do rebaixamento (liga); Fase final (liga); Semifinal (mata_mata, jogo_unico)
+- 1998/99: Primeira fase (liga); Desempate do rebaixamento (mata_mata, ida_volta); Fase final (liga); Semifinal (mata_mata, jogo_unico)
 - 1999 Apertura: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2000 Clausura: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2000 Apertura: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
@@ -313,7 +311,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1952/53 | Tipografía Nacional | Comunicaciones |
 | 1954/55 | Municipal | Comunicaciones |
 | 1956 | Comunicaciones | USAC |
-| 1957/58 | Comunicaciones | Aurora de Guatemala |
+| 1957/58 | Comunicaciones | Municipal |
 | 1959/60 | Comunicaciones | Municipal |
 | 1961/62 | Xelajú MC | Comunicaciones |
 | 1963/64 | Municipal | Xelajú MC |
@@ -322,40 +320,40 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1966 | Aurora de Guatemala | Xelajú MC |
 | 1967/68 | Aurora de Guatemala | Municipal |
 | 1968/69 | Comunicaciones | Aurora de Guatemala |
-| 1969/70 | Municipal | Comunicaciones |
+| 1969/70 | Municipal | Aurora de Guatemala |
 | 1970/71 | Comunicaciones | Aurora de Guatemala |
 | 1971 | Comunicaciones | Aurora de Guatemala |
 | 1972 | Comunicaciones | Municipal |
 | 1973 | Municipal | Aurora de Guatemala |
 | 1974 | Municipal | Aurora de Guatemala |
-| 1975 | Aurora de Guatemala | Municipal |
+| 1975 | Aurora de Guatemala | Comunicaciones |
 | 1976 | Municipal | Comunicaciones |
-| 1977 | Comunicaciones | Xelajú MC |
+| 1977 | Comunicaciones | Municipal |
 | 1978 | Aurora de Guatemala | Comunicaciones |
-| 1979/80 | Comunicaciones | Juventud Retalteca |
-| 1980 | Xelajú MC | Galcasa |
-| 1981 | Comunicaciones | Cobán Imperial |
+| 1979/80 | Comunicaciones | Cobán Imperial |
+| 1980 | Xelajú MC | Juventud Retalteca |
+| 1981 | Comunicaciones | Xelajú MC |
 | 1982 | Comunicaciones | Suchitepéquez |
 | 1983 | Suchitepéquez | Comunicaciones |
 | 1984 | Aurora de Guatemala | Suchitepéquez |
-| 1985/86 | Comunicaciones | Aurora de Guatemala |
+| 1985/86 | Comunicaciones | Juventud Retalteca |
 | 1986 | Aurora de Guatemala | Galcasa |
 | 1987 | Municipal | Aurora de Guatemala |
 | 1988/89 | Municipal | Aurora de Guatemala |
-| 1989/90 | Municipal | Galcasa |
-| 1990/91 | Comunicaciones | Juventud Retalteca |
+| 1989/90 | Municipal | Suchitepéquez |
+| 1990/91 | Comunicaciones | Municipal |
 | 1991/92 | Municipal | Comunicaciones |
-| 1992/93 | Aurora de Guatemala | Suchitepéquez |
-| 1993/94 | Municipal | Sacachispas |
-| 1994/95 | Comunicaciones | Municipal |
+| 1992/93 | Aurora de Guatemala | Comunicaciones |
+| 1993/94 | Municipal | Escuintla |
+| 1994/95 | Comunicaciones | Aurora de Guatemala |
 | 1995/96 | Xelajú MC | Comunicaciones |
 | 1996/97 | Comunicaciones | Aurora de Guatemala |
 | 1997/98 | Comunicaciones | Cobán Imperial |
-| 1998/99 | Comunicaciones | Aurora de Guatemala |
+| 1998/99 | Comunicaciones | Municipal |
 | 1999 Apertura | Comunicaciones | Municipal |
 | 2000 Clausura | Municipal | Comunicaciones |
 | 2000 Apertura | Municipal | Comunicaciones |
-| 2001 Clausura | Comunicaciones | Municipal |
+| 2001 Clausura | Comunicaciones | Antigua GFC |
 | 2001 Reordenamiento | Municipal | Cobán Imperial |
 | 2002 Clausura | Municipal | Comunicaciones |
 | 2002 Apertura | Comunicaciones | Municipal |
@@ -367,53 +365,54 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2005 Apertura | Municipal | Comunicaciones |
 | 2006 Clausura | Municipal | Marquense |
 | 2006 Apertura | Municipal | Comunicaciones |
-| 2007 Clausura | Xelajú MC | Municipal |
-| 2007 Apertura | Jalapa | Municipal |
+| 2007 Clausura | Xelajú MC | Marquense |
+| 2007 Apertura | Jalapa | Suchitepéquez |
 | 2008 Clausura | Municipal | Comunicaciones |
 | 2008 Apertura | Comunicaciones | Municipal |
 | 2009 Clausura | Jalapa | Municipal |
-| 2009 Apertura | Municipal | Xelajú MC |
-| 2010 Clausura | Municipal | Comunicaciones |
+| 2009 Apertura | Municipal | Comunicaciones |
+| 2010 Clausura | Municipal | Xelajú MC |
 | 2010 Apertura | Comunicaciones | Municipal |
 | 2011 Clausura | Comunicaciones | Municipal |
 | 2011 Apertura | Municipal | Suchitepéquez |
 | 2012 Clausura | Xelajú MC | Comunicaciones |
 | 2012 Apertura | Comunicaciones | Municipal |
 | 2013 Clausura | Comunicaciones | Heredia |
-| 2013 Apertura | Comunicaciones | Municipal |
-| 2014 Clausura | Comunicaciones | Heredia |
-| 2014 Apertura | Comunicaciones | Marquense |
+| 2013 Apertura | Comunicaciones | Heredia |
+| 2014 Clausura | Comunicaciones | Municipal |
+| 2014 Apertura | Comunicaciones | Municipal |
 | 2015 Clausura | Comunicaciones | Municipal |
-| 2015 Apertura | Antigua GFC | Xelajú MC |
-| 2016 Clausura | Suchitepéquez | Municipal |
+| 2015 Apertura | Antigua GFC | Guastatoya |
+| 2016 Clausura | Suchitepéquez | Comunicaciones |
 | 2016 Apertura | Antigua GFC | Municipal |
-| 2017 Clausura | Municipal | Petapa |
-| 2017 Apertura | Antigua GFC | Petapa |
-| 2018 Clausura | Guastatoya | Sanarate |
-| 2018 Apertura | Guastatoya | Xelajú MC |
-| 2019 Clausura | Antigua GFC | Cobán Imperial |
-| 2019 Apertura | Municipal | Cobán Imperial |
+| 2017 Clausura | Municipal | Guastatoya |
+| 2017 Apertura | Antigua GFC | Municipal |
+| 2018 Clausura | Guastatoya | Xelajú MC |
+| 2018 Apertura | Guastatoya | Comunicaciones |
+| 2019 Clausura | Antigua GFC | Malacateco |
+| 2019 Apertura | Municipal | Antigua GFC |
 | 2020 Clausura | — | — |
 | 2020 Apertura | Guastatoya | Municipal |
 | 2021 Clausura | Santa Lucía Cotzumalguapa | Comunicaciones |
-| 2021 Apertura | Malacateco | Antigua GFC |
+| 2021 Apertura | Malacateco | Comunicaciones |
 | 2022 Clausura | Comunicaciones | Municipal |
 | 2022 Apertura | Cobán Imperial | Antigua GFC |
-| 2023 Clausura | Xelajú MC | Comunicaciones |
-| 2023 Apertura | Comunicaciones | Achuapa |
-| 2024 Clausura | Municipal | Antigua GFC |
-| 2024 Apertura | Xelajú MC | Municipal |
+| 2023 Clausura | Xelajú MC | Antigua GFC |
+| 2023 Apertura | Comunicaciones | Guastatoya |
+| 2024 Clausura | Municipal | Mixco |
+| 2024 Apertura | Xelajú MC | Cobán Imperial |
 | 2025 Clausura | Antigua GFC | Municipal |
 | 2025 Apertura | Antigua GFC | Municipal |
 | 2026 Clausura | Municipal | Xelajú MC |
 
-**Rebaixados marcados na classificação:** 42 em 25 edições (só onde a tabela publicada marca a queda); quem mais caiu: Escuintla (5), Antigua GFC (4), IRCA (2), USAC (2), Zacapa (2).
+**Rebaixados marcados na classificação:** 61 em 46 edições (só onde a tabela publicada marca a queda); quem mais caiu: Antigua GFC (4), Petapa (4), Mictlán (3), IRCA (2), Amatitlán (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
 - 1992/93: Galcasa -1
 - 1992/93: Amatitlán +1
 - 1994/95: Suchitepéquez +8
+- 1994/95: Chiquimulilla -4
 
 ## 7. Correções e decisões (com o motivo)
 
@@ -458,6 +457,18 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Apertura 2010 a Clausura 2012 só com as tabelas (a página da RSSSF não tem a fase regular).
 - A lista de campeões não traz o vice: o vice é o 2º da classificação (conferir com outra fonte).
 - 1998/99: parte dos jogos do grupo do rebaixamento só com o resultado (sem placar).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/gua-1.md`):
+
+- GUA1-001 (alta) A vice (torneios curtos) — 23 edições de 2001 Clausura a 2024 Apertura: Wikipédia es (Torneos cortos, coluna Subcampeón) e os próprios jogos da fase 'Final' do pacote; vice certo: 2001 Clausura (Antigua GFC), 2007 Clausura (Marquense), 2007 Apertura (Suchitepéquez), 2009 Apertura (Comunicaci
+- GUA1-002 (alta) A vice (temporadas longas com fase final) — 1957/58; 1969/70; 1975; 1977; 1979/80; 1980; 1981; 1985/86; 1989/90; 1990/91; 1992/93; 1993/94; 1994/95; 1998/99: Wikipédia es (subcampeón): 1957-58 Municipal, 1969-70 Aurora, 1975 Comunicaciones, 1977-78 Municipal, 1979-80 Cobán Imperial, 1980 Juventud Retalteca, 1981 Xelajú MC, 1985 Juventud Retalteca, 1989-90 Suchitepéquez, 1990-
+- GUA1-003 (media) C repescagem contra a 2ª divisão (aviso do painel) — 1998/99: RSSSF guat99 'Relegation Playoffs' (Achuapa, Chimaltenango e Jalapa estão na tabela da 2ª divisão da mesma página). Plano 2.2: promoção contra outra divisão fica fora da tabela. Aviso do painel = ERRO DO PACOTE. | SUGEST
+- GUA1-004 (media) E mesmo clube em dois cadastros (aviso do painel) — 1996/97: RSSSF guat97: a tabela da 1ª fase tem 'Azucareros 22 7 9 6 25-19 30' e não tem Fundazúcar; os outros jogos do clube são 'Azucareros'. Aviso do painel = ERRO DO PACOTE. | SUGESTÃO: 'Fundazucar' -> 'Azucareros' (1996/97); 
+- GUA1-005 (media) C datas do mata-mata — 52 edições: Mesma causa do HON1-001 (título com data: 'First Leg [Dec 14]'). | SUGESTÃO: idem HON1-001; mexer em: coleta/comum-concacaf/rsssf_concacaf.py ler()
+- GUA1-006 (baixa) C nome de fase — 1997/98: RSSSF guat98 (Hexagonal) | SUGESTÃO: 'Fase final' (liga); mexer em: coleta/gua-1/ler_rsssf.py FASES
+- GUA1-007 (alta) B rebaixados — 1999 Apertura a 2026 Clausura: RSSSF guat2019 'Tabla Anual 2018/19 ... 11.Chiantla Relegated, 12.Petapa Relegated' (idem nas outras páginas do ano). | SUGESTÃO: marcar 'rebaixado' no Clausura pelos 'Relegated' da Tabla Anual; mexer em: coleta/gua-1/im
+- GUA1-008 (baixa) D nomes dos autores — 2006 Apertura; 2008; 2009 Clausura; 2024 Clausura: gols.csv | SUGESTÃO: ler a página com a codificação certa (Fernández, Tránsito Montepeque) e tirar a nota; mexer em: coleta/gua-1/autores.py / ler_rsssf.linhas()
+- GUA1-009 (baixa) A número de clubes — 1961/62; 1965/66; 1969/70; 1970/71; 1971; 1978; 1988/89; 1996/97; 1998/99: RSSSF guat70 (Repechaje com Cobán e Retalteca, da 2ª) | SUGESTÃO: num_clubes = clubes da 1ª divisão; mexer em: coleta/gua-1/importar.py (num_clubes)
 
 ## 10. Arquivos e comandos
 

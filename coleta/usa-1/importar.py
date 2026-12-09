@@ -27,6 +27,7 @@ from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
 from ler_rsssf import campeoes  # noqa: E402
+import classificacao_comum  # noqa: E402
 from rsssf_concacaf import chave  # noqa: E402
 
 # ordem das fases (quanto maior, mais longe o clube chegou); os torneios do ano (Apertura, Intermedio, Clausura) e as finais
@@ -114,7 +115,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                 juntas.append(tb)
                 vistos |= cs
         ls_ = [r for tb in juntas for r in tb["linhas"]]
-        ls_.sort(key=lambda r: (-(r["pts"] or 0), -((r["gp"] or 0) - (r["gc"] or 0)), -(r["gp"] or 0)))
+        if len(juntas) > 1:   # tabela só (ASL): a ordem publicada, por aproveitamento (USA1-001)
+            ls_.sort(key=lambda r: (-(r["pts"] or 0), -((r["gp"] or 0) - (r["gc"] or 0)), -(r["gp"] or 0)))
         # clube que só aparece no outro turno (ASL: saiu ou entrou no meio do ano) entra depois, com a campanha desse turno
         for tb in ts:
             for r in tb["linhas"]:
@@ -129,7 +131,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         for k, r in enumerate(pub["linhas"], 1):
             ajuste = (None if None in (r["v"], r["e"], r["d"], r["pts"]) or e.pontos_fora
                       else r["pts"] - pontos(r["v"], r["e"], r["d"]))
-            linhas.append({"clube": r["clube"], "j": r["j"], "v": r["v"], "e": r["e"], "d": r["d"], "gp": r["gp"], "gc": r["gc"],
+            linhas.append({"clube": r["clube"], "pos_pagina": r.get("pos"), "j": r["j"], "v": r["v"], "e": r["e"], "d": r["d"], "gp": r["gp"], "gc": r["gc"],
                            "pts": r["pts"], "ajuste": ajuste, "obs": r.get("obs", ""),
                            "fonte": f"RSSSF ({pub['fonte']}{', tabela parcial' if parcial else ''})"})
         # a ordem publicada vale; empates sem número herdam a posição de cima
@@ -164,17 +166,24 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         v = next(r for r in linhas if r["clube"] == vice)
         linhas.remove(v)
         linhas.insert(1, v)
+    # clube da fase de liga fora da tabela escolhida (revisão de 03/12, SUR1-003)
+    classificacao_comum.completar(linhas, clubes, calc, p["tabelas"], p["jogos"], pontos, bool(e.sem_jogos or e.incompleta))
+    if not (e.sem_jogos or e.incompleta):   # D-02 (revisão de 03/12): fase alcançada; números de todos os jogos
+        linhas = classificacao_comum.d02(linhas, nivel, calc, campeao, vice, p["tabelas"], pontos, p["jogos"])
+    classificacao_comum.rebaixados_do_ano(linhas, p["tabelas"], e, EDICOES, clube)
     for k, r in enumerate(linhas, 1):
         r["pos"] = k
+    if e.sem_jogos or e.incompleta:   # só a tabela da página: a posição publicada, com os buracos dela (SUR1-001)
+        classificacao_comum.posicao_da_pagina(linhas)
     return linhas
 
 
 def situacao(r: dict, campeao: str | None, k: int) -> str:
     if r["clube"] == campeao:
         return "campeao"
-    if k == 2:
+    if k == 2 and campeao:   # edição sem campeão não tem vice (D-31; MEX1-001, CUW1-002)
         return "vice"
-    if re.search(r"relegat|descend|rebaix", r.get("obs", ""), re.I):
+    if classificacao_comum.REBAIXADO.search(r.get("obs") or ""):   # não quem só foi à repescagem (item 7, revisão de 03/12)
         return "rebaixado"
     return ""
 
@@ -379,7 +388,7 @@ def gravar(eds: list[dict]) -> None:
                         L["artilheiros"].append([e.temporada, jog, c, ng, "contagem dos gols com autor"])
         # edição
         final = d["final"]
-        vice = final[1]["clube"] if len(final) > 1 and d["campeao"] else ""   # edição sem campeão (2022 Clausura): sem vice
+        vice = next((r["clube"] for r in final if r["pos"] == 2), "") if d["campeao"] else ""   # edição sem campeão (2022 Clausura): sem vice
         L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, len(d["clubes"]), e.pontos_vitoria,
                              ("sem jogos (só a tabela final)" if e.sem_jogos else
                               ("jogos incompletos; " if e.incompleta else "") + formato(ordem_f, L["fases"], e.temporada)),

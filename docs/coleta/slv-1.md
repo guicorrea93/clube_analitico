@@ -48,7 +48,7 @@ Gerado por `python coleta/slv-1/importar.py`. Pacote em `data/coleta/slv-1/pacot
 | 1973 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Juventud Olímpica | RSSSF (elsalhist) |
 | 1974/75 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Platense de Zacatecoluca | RSSSF (elsalhist) |
 | 1975/76 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Águila | RSSSF (elsalhist) |
-| 1976/77 | 8 | 0 (0) | 0 | 0 | 0 / 0 | Águila | RSSSF (elsalhist) |
+| 1976/77 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Águila | RSSSF (elsalhist) |
 | 1977/78 | 12 | 0 (0) | 0 | 0 | 0 / 0 | FAS | RSSSF (elsalhist) |
 | 1978/79 | 13 | 0 (0) | 0 | 0 | 0 / 0 | FAS | RSSSF (elsalhist) |
 | 1979/80 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Santiagueño | RSSSF (elsalhist) |
@@ -68,63 +68,63 @@ Gerado por `python coleta/slv-1/importar.py`. Pacote em `data/coleta/slv-1/pacot
 | 1993/94 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Alianza de El Salvador | RSSSF (elsal94) |
 | 1994/95 | 10 | 0 (0) | 0 | 0 | 0 / 0 | FAS | RSSSF (elsal95) |
 | 1995/96 | 10 | 0 (0) | 0 | 0 | 0 / 0 | FAS | RSSSF (elsal96) |
-| 1996/97 | 10 | 193 (193) | 602 | 0 | 1 / 0 | Alianza de El Salvador | RSSSF (elsal97) |
-| 1997/98 | 10 | 132 (132) | 360 | 0 | 3 / 0 | Luis Ángel Firpo | RSSSF (elsal98) |
-| 1998/99 | 10 | 95 (95) | 245 | 3 | 1 / 0 | Luis Ángel Firpo | RSSSF (elsal99) |
-| 1999 Apertura | 10 | 95 (95) | 216 | 6 | 1 / 0 | Águila | RSSSF (elsal00) |
-| 2000 Clausura | 10 | 95 (95) | 249 | 12 | 1 / 0 | Luis Ángel Firpo | RSSSF (elsal00) |
-| 2000 Apertura | 10 | 96 (95) | 306 | 5 | 1 / 0 | Águila | RSSSF (elsal01) |
-| 2001 Clausura | 10 | 94 (94) | 257 | 0 | 1 / 0 | Águila | RSSSF (elsal01) |
-| 2001 Apertura | 10 | 95 (95) | 302 | 3 | 1 / 0 | Alianza de El Salvador | RSSSF (elsal02) |
-| 2002 Clausura | 10 | 96 (96) | 285 | 4 | 0 / 1 | FAS | RSSSF (elsal02) |
-| 2002 Apertura | 10 | 96 (96) | 252 | 4 | 1 / 0 | FAS | RSSSF (elsal03) |
-| 2003 Clausura | 10 | 95 (95) | 258 | 7 | 1 / 0 | San Salvador FC | RSSSF (elsal03) |
-| 2003 Apertura | 10 | 96 (96) | 257 | 7 | 1 / 0 | FAS | RSSSF (elsal04) |
-| 2004 Clausura | 10 | 95 (95) | 257 | 0 | 1 / 0 | Alianza de El Salvador | RSSSF (elsal04) |
-| 2004 Apertura | 10 | 96 (96) | 239 | 14 | 1 / 0 | FAS | RSSSF (elsal05) |
-| 2005 Clausura | 10 | 95 (95) | 259 | 15 | 1 / 0 | FAS | RSSSF (elsal05) |
-| 2005 Apertura | 10 | 95 (95) | 241 | 59 | 1 / 0 | Vista Hermosa | RSSSF (elsal06) |
-| 2006 Clausura | 10 | 95 (95) | 257 | 205 | 1 / 0 | Águila | RSSSF (elsal06) |
-| 2006 Apertura | 10 | 96 (96) | 254 | 189 | 1 / 0 | Once Municipal | RSSSF (elsal07) |
-| 2007 Clausura | 10 | 95 (95) | 245 | 1 | 1 / 0 | Isidro Metapán | RSSSF (elsal07) |
-| 2007 Apertura | 10 | 96 (96) | 252 | 185 | 1 / 0 | Luis Ángel Firpo | RSSSF (elsal08) |
-| 2008 Clausura | 10 | 95 (95) | 243 | 89 | 1 / 0 | Luis Ángel Firpo | RSSSF (elsal08) |
-| 2008 Apertura | 10 | 95 (95) | 261 | 198 | 1 / 0 | Isidro Metapán | RSSSF (elsal09) |
+| 1996/97 | 10 | 193 (193) | 602 | 0 | 1 / 0 | Alianza de El Salvador | RSSSF (elsal97 + jogos da fase final) |
+| 1997/98 | 10 | 132 (132) | 360 | 0 | 3 / 0 | Luis Ángel Firpo | RSSSF (elsal98 + jogos da fase final) |
+| 1998/99 | 10 | 95 (95) | 245 | 3 | 1 / 0 | Luis Ángel Firpo | RSSSF (elsal99 + jogos da fase final) |
+| 1999 Apertura | 10 | 95 (95) | 216 | 6 | 1 / 0 | Águila | RSSSF (elsal00 + jogos da fase final) |
+| 2000 Clausura | 10 | 95 (95) | 249 | 12 | 1 / 0 | Luis Ángel Firpo | RSSSF (elsal00 + jogos da fase final) |
+| 2000 Apertura | 10 | 96 (95) | 306 | 5 | 1 / 0 | Águila | RSSSF (elsal01 + jogos da fase final) |
+| 2001 Clausura | 10 | 94 (94) | 257 | 0 | 1 / 0 | Águila | RSSSF (elsal01 + jogos da fase final) |
+| 2001 Apertura | 10 | 95 (95) | 302 | 3 | 1 / 0 | Alianza de El Salvador | RSSSF (elsal02 + jogos da fase final) |
+| 2002 Clausura | 10 | 96 (96) | 285 | 4 | 0 / 1 | FAS | RSSSF (elsal02 + jogos da fase final) |
+| 2002 Apertura | 10 | 96 (96) | 252 | 4 | 1 / 0 | FAS | RSSSF (elsal03 + jogos da fase final) |
+| 2003 Clausura | 10 | 95 (95) | 258 | 7 | 1 / 0 | San Salvador FC | RSSSF (elsal03 + jogos da fase final) |
+| 2003 Apertura | 10 | 96 (96) | 257 | 7 | 1 / 0 | FAS | RSSSF (elsal04 + jogos da fase final) |
+| 2004 Clausura | 10 | 95 (95) | 257 | 0 | 1 / 0 | Alianza de El Salvador | RSSSF (elsal04 + jogos da fase final) |
+| 2004 Apertura | 10 | 96 (96) | 239 | 14 | 1 / 0 | FAS | RSSSF (elsal05 + jogos da fase final) |
+| 2005 Clausura | 10 | 95 (95) | 259 | 15 | 1 / 0 | FAS | RSSSF (elsal05 + jogos da fase final) |
+| 2005 Apertura | 10 | 95 (95) | 241 | 59 | 1 / 0 | Vista Hermosa | RSSSF (elsal06 + jogos da fase final) |
+| 2006 Clausura | 10 | 95 (95) | 257 | 205 | 1 / 0 | Águila | RSSSF (elsal06 + jogos da fase final) |
+| 2006 Apertura | 10 | 96 (96) | 254 | 189 | 1 / 0 | Once Municipal | RSSSF (elsal07 + jogos da fase final) |
+| 2007 Clausura | 10 | 95 (95) | 245 | 1 | 1 / 0 | Isidro Metapán | RSSSF (elsal07 + jogos da fase final) |
+| 2007 Apertura | 10 | 96 (96) | 252 | 185 | 1 / 0 | Luis Ángel Firpo | RSSSF (elsal08 + jogos da fase final) |
+| 2008 Clausura | 10 | 95 (95) | 243 | 89 | 1 / 0 | Luis Ángel Firpo | RSSSF (elsal08 + jogos da fase final) |
+| 2008 Apertura | 10 | 95 (95) | 261 | 198 | 1 / 0 | Isidro Metapán | RSSSF (elsal09 + jogos da fase final) |
 | 2009 Clausura | 10 | 95 (95) | 220 | 168 | 0 / 0 | Isidro Metapán | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2009 Apertura | 10 | 97 (96) | 232 | 215 | 1 / 0 | FAS | RSSSF (elsal2010) |
-| 2010 Clausura | 10 | 95 (95) | 226 | 165 | 1 / 0 | Isidro Metapán | RSSSF (elsal2010) |
+| 2009 Apertura | 10 | 97 (96) | 232 | 215 | 1 / 0 | FAS | RSSSF (elsal2010 + jogos da fase final) |
+| 2010 Clausura | 10 | 95 (95) | 226 | 165 | 1 / 0 | Isidro Metapán | RSSSF (elsal2010 + jogos da fase final) |
 | 2010 Apertura | 10 | 0 (0) | 0 | 0 | 0 / 0 | Isidro Metapán | RSSSF (elsal2011) |
 | 2011 Clausura | 10 | 0 (0) | 0 | 0 | 0 / 0 | Alianza de El Salvador | RSSSF (elsal2011) |
 | 2011 Apertura | 10 | 0 (0) | 0 | 0 | 0 / 0 | Isidro Metapán | RSSSF (elsal2012) |
 | 2012 Clausura | 10 | 0 (0) | 0 | 0 | 0 / 0 | Águila | RSSSF (elsal2012) |
-| 2012 Apertura | 10 | 95 (95) | 282 | 2 | 1 / 0 | Isidro Metapán | RSSSF (elsal2013) |
-| 2013 Clausura | 10 | 96 (96) | 233 | 5 | 1 / 0 | Luis Ángel Firpo | RSSSF (elsal2013) |
-| 2013 Apertura | 10 | 96 (96) | 245 | 10 | 1 / 0 | Isidro Metapán | RSSSF (elsal2014) |
-| 2014 Clausura | 10 | 96 (96) | 251 | 120 | 1 / 0 | Isidro Metapán | RSSSF (elsal2014) |
-| 2014 Apertura | 10 | 96 (95) | 191 | 0 | 1 / 0 | Isidro Metapán | RSSSF (elsal2015) |
-| 2015 Clausura | 10 | 96 (96) | 234 | 17 | 1 / 0 | Santa Tecla FC | RSSSF (elsal2015) |
-| 2015 Apertura | 12 | 145 (145) | 361 | 245 | 1 / 0 | Alianza de El Salvador | RSSSF (elsal2016) |
-| 2016 Clausura | 12 | 145 (145) | 352 | 203 | 1 / 0 | Dragón | RSSSF (elsal2016) |
-| 2016 Apertura | 12 | 145 (145) | 385 | 220 | 1 / 0 | Santa Tecla FC | RSSSF (elsal2017) |
-| 2017 Clausura | 12 | 145 (145) | 362 | 172 | 1 / 0 | Santa Tecla FC | RSSSF (elsal2017) |
-| 2017 Apertura | 12 | 145 (145) | 390 | 240 | 1 / 0 | Alianza de El Salvador | RSSSF (elsal2018) |
-| 2018 Clausura | 12 | 145 (145) | 357 | 0 | 1 / 0 | Alianza de El Salvador | RSSSF (elsal2018) |
-| 2018 Apertura | 12 | 145 (145) | 359 | 0 | 1 / 0 | Santa Tecla FC | RSSSF (elsal2019) |
-| 2019 Clausura | 12 | 145 (145) | 326 | 0 | 1 / 0 | Águila | RSSSF (elsal2019) |
-| 2019 Apertura | 12 | 141 (141) | 372 | 0 | 1 / 0 | Alianza de El Salvador | RSSSF (elsal2020) |
-| 2020 Clausura | 12 | 66 (66) | 132 | 0 | 1 / 0 | Once Deportivo de El Salvador | RSSSF (elsal2020) |
-| 2020 Apertura | 12 | 110 (110) | 272 | 0 | 5 / 0 | Alianza de El Salvador | RSSSF (elsal2021) |
-| 2021 Clausura | 12 | 109 (109) | 271 | 0 | 5 / 0 | FAS | RSSSF (elsal2021) |
-| 2021 Apertura | 12 | 145 (145) | 380 | 0 | 1 / 0 | Alianza de El Salvador | RSSSF (elsal2022) |
-| 2022 Clausura | 12 | 145 (145) | 334 | 0 | 1 / 0 | Alianza de El Salvador | RSSSF (elsal2022) |
-| 2022 Apertura | 12 | 73 (73) | 180 | 0 | 2 / 0 | FAS | RSSSF (elsal2023) |
+| 2012 Apertura | 10 | 95 (95) | 282 | 5 | 1 / 0 | Isidro Metapán | RSSSF (elsal2013 + jogos da fase final) |
+| 2013 Clausura | 10 | 96 (96) | 233 | 5 | 1 / 0 | Luis Ángel Firpo | RSSSF (elsal2013 + jogos da fase final) |
+| 2013 Apertura | 10 | 96 (96) | 245 | 10 | 1 / 0 | Isidro Metapán | RSSSF (elsal2014 + jogos da fase final) |
+| 2014 Clausura | 10 | 96 (96) | 251 | 120 | 1 / 0 | Isidro Metapán | RSSSF (elsal2014 + jogos da fase final) |
+| 2014 Apertura | 10 | 96 (95) | 191 | 0 | 1 / 0 | Isidro Metapán | RSSSF (elsal2015 + jogos da fase final) |
+| 2015 Clausura | 10 | 96 (96) | 234 | 17 | 1 / 0 | Santa Tecla FC | RSSSF (elsal2015 + jogos da fase final) |
+| 2015 Apertura | 12 | 145 (145) | 361 | 245 | 1 / 0 | Alianza de El Salvador | RSSSF (elsal2016 + jogos da fase final) |
+| 2016 Clausura | 12 | 145 (145) | 352 | 203 | 1 / 0 | Dragón | RSSSF (elsal2016 + jogos da fase final) |
+| 2016 Apertura | 12 | 145 (145) | 385 | 220 | 1 / 0 | Santa Tecla FC | RSSSF (elsal2017 + jogos da fase final) |
+| 2017 Clausura | 12 | 145 (145) | 362 | 172 | 1 / 0 | Santa Tecla FC | RSSSF (elsal2017 + jogos da fase final) |
+| 2017 Apertura | 12 | 145 (145) | 390 | 240 | 1 / 0 | Alianza de El Salvador | RSSSF (elsal2018 + jogos da fase final) |
+| 2018 Clausura | 12 | 145 (145) | 357 | 0 | 1 / 0 | Alianza de El Salvador | RSSSF (elsal2018 + jogos da fase final) |
+| 2018 Apertura | 12 | 145 (145) | 359 | 0 | 1 / 0 | Santa Tecla FC | RSSSF (elsal2019 + jogos da fase final) |
+| 2019 Clausura | 12 | 145 (145) | 326 | 0 | 1 / 0 | Águila | RSSSF (elsal2019 + jogos da fase final) |
+| 2019 Apertura | 12 | 141 (141) | 372 | 0 | 1 / 0 | Alianza de El Salvador | RSSSF (elsal2020 + jogos da fase final) |
+| 2020 Clausura | 12 | 66 (66) | 132 | 0 | 1 / 0 | None | RSSSF (elsal2020) |
+| 2020 Apertura | 12 | 110 (110) | 272 | 0 | 5 / 0 | Alianza de El Salvador | RSSSF (elsal2021 + jogos da fase final) |
+| 2021 Clausura | 12 | 109 (109) | 271 | 0 | 5 / 0 | FAS | RSSSF (elsal2021 + jogos da fase final) |
+| 2021 Apertura | 12 | 145 (145) | 380 | 0 | 1 / 0 | Alianza de El Salvador | RSSSF (elsal2022 + jogos da fase final) |
+| 2022 Clausura | 12 | 145 (145) | 334 | 0 | 1 / 0 | Alianza de El Salvador | RSSSF (elsal2022 + jogos da fase final) |
+| 2022 Apertura | 12 | 73 (73) | 180 | 0 | 2 / 0 | FAS | RSSSF (elsal2023 + jogos da fase final) |
 | 2023 Clausura | 12 | 140 (140) | 324 | 0 | 1 / 0 | None | RSSSF (elsal2023) |
-| 2023 Apertura | 12 | 146 (145) | 388 | 0 | 1 / 0 | Águila | RSSSF (elsal2024) |
-| 2024 Clausura | 12 | 145 (145) | 364 | 0 | 1 / 0 | Alianza de El Salvador | RSSSF (elsal2024) |
-| 2024 Apertura | 11 | 123 (123) | 286 | 0 | 1 / 0 | Once Deportivo de El Salvador | RSSSF (elsal2025) |
-| 2025 Clausura | 11 | 123 (123) | 265 | 0 | 1 / 0 | Alianza de El Salvador | RSSSF (elsal2025) |
-| 2025 Apertura | 12 | 146 (145) | 396 | 0 | 1 / 0 | Luis Ángel Firpo | RSSSF (elsal2026) |
-| 2026 Clausura | 12 | 146 (146) | 374 | 0 | 1 / 0 | FAS | RSSSF (elsal2026) |
+| 2023 Apertura | 12 | 146 (145) | 388 | 0 | 1 / 0 | Águila | RSSSF (elsal2024 + jogos da fase final) |
+| 2024 Clausura | 12 | 145 (145) | 364 | 0 | 1 / 0 | Alianza de El Salvador | RSSSF (elsal2024 + jogos da fase final) |
+| 2024 Apertura | 11 | 123 (123) | 286 | 0 | 1 / 0 | Once Deportivo de El Salvador | RSSSF (elsal2025 + jogos da fase final) |
+| 2025 Clausura | 11 | 123 (123) | 265 | 0 | 1 / 0 | Alianza de El Salvador | RSSSF (elsal2025 + jogos da fase final) |
+| 2025 Apertura | 12 | 146 (145) | 396 | 0 | 1 / 0 | Luis Ángel Firpo | RSSSF (elsal2026 + jogos da fase final) |
+| 2026 Clausura | 12 | 146 (146) | 374 | 0 | 1 / 0 | FAS | RSSSF (elsal2026 + jogos da fase final) |
 
 ## Conferência e correções, edição a edição
 
@@ -420,7 +420,7 @@ Gerado por `python coleta/slv-1/importar.py`. Pacote em `data/coleta/slv-1/pacot
 
 ### 2007 Clausura
 
-- ESPN: 73 jogos casados
+- ESPN: 75 jogos casados
 
 ### 2007 Apertura
 
@@ -446,7 +446,7 @@ Gerado por `python coleta/slv-1/importar.py`. Pacote em `data/coleta/slv-1/pacot
 
 ### 2010 Clausura
 
-- ESPN: 79 jogos casados
+- ESPN: 80 jogos casados
 
 ### 2010 Apertura
 
@@ -466,7 +466,7 @@ Gerado por `python coleta/slv-1/importar.py`. Pacote em `data/coleta/slv-1/pacot
 
 ### 2012 Apertura
 
-- ESPN: 77 jogos casados
+- ESPN: 79 jogos casados
 
 ### 2013 Clausura
 
@@ -514,7 +514,7 @@ Gerado por `python coleta/slv-1/importar.py`. Pacote em `data/coleta/slv-1/pacot
 
 ### 2018 Clausura
 
-- ESPN: 143 jogos casados
+- ESPN: 144 jogos casados
 
 ### 2018 Apertura
 
@@ -584,7 +584,7 @@ Gerado por `python coleta/slv-1/importar.py`. Pacote em `data/coleta/slv-1/pacot
 
 ### 2025 Apertura
 
-- ESPN: 136 jogos casados
+- ESPN: 145 jogos casados
 - abandonado/suspenso, sem valer — Cacahuatique Inter FA (2025-09-28): abandoned at 0-0 at half-time due to heavy rain
 
 ### 2026 Clausura

@@ -33,7 +33,7 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1973,1973,1973,Primera División de El Salvador 1973,10,2,sem jogos (só a tabela final),Juventud Olímpica,Alianza de El Salvador,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
 1974/75,1974,1975,Primera División de El Salvador 1974/75,10,2,sem jogos (só a tabela final),Platense de Zacatecoluca,Negocios Internacionales,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
 1975/76,1975,1976,Primera División de El Salvador 1975/76,12,2,sem jogos (só a tabela final),Águila,Alianza de El Salvador,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
-1976/77,1976,1977,Primera División de El Salvador 1976/77,8,2,sem jogos (só a tabela final),Águila,Once Municipal,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
+1976/77,1976,1977,Primera División de El Salvador 1976/77,12,2,sem jogos (só a tabela final),Águila,Once Municipal,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
 1977/78,1977,1978,Primera División de El Salvador 1977/78,12,2,sem jogos (só a tabela final),FAS,Once Municipal,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
 1978/79,1978,1979,Primera División de El Salvador 1978/79,13,2,sem jogos (só a tabela final),FAS,Alianza de El Salvador,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
 1979/80,1979,1980,Primera División de El Salvador 1979/80,12,2,sem jogos (só a tabela final),Santiagueño,Águila,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
@@ -44,7 +44,7 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1984,1984,1984,Primera División de El Salvador 1984,10,2,sem jogos (só a tabela final),FAS,Águila,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
 1985,1985,1985,Primera División de El Salvador 1985,10,2,sem jogos (só a tabela final),Atlético Marte,Alianza de El Salvador,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
 1986/87,1986,1987,Primera División de El Salvador 1986/87,12,2,sem jogos (só a tabela final),Alianza de El Salvador,Águila,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
-1987/88,1987,1988,Primera División de El Salvador 1987/88,10,2,sem jogos (só a tabela final),Águila,Luis Ángel Firpo,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
+1987/88,1987,1988,Primera División de El Salvador 1987/88,10,2,sem jogos (só a tabela final),Águila,FAS,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
 1988/89,1988,1989,Primera División de El Salvador 1988/89,10,2,sem jogos (só a tabela final),Luis Ángel Firpo,Cojutepeque,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
 1989/90,1989,1990,Primera División de El Salvador 1989/90,10,2,sem jogos (só a tabela final),Alianza de El Salvador,Luis Ángel Firpo,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
 1990/91,1990,1991,Primera División de El Salvador 1990/91,10,2,sem jogos (só a tabela final),Luis Ángel Firpo,Águila,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
@@ -97,7 +97,7 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 2018 Apertura,2018,2018,Primera División de El Salvador Apertura 2018,12,3,pontos corridos + mata-mata,Santa Tecla FC,Alianza de El Salvador,RSSSF; ESPN,
 2019 Clausura,2019,2019,Primera División de El Salvador Clausura 2019,12,3,pontos corridos + mata-mata,Águila,Alianza de El Salvador,RSSSF; ESPN,
 2019 Apertura,2019,2019,Primera División de El Salvador Apertura 2019,12,3,pontos corridos + mata-mata,Alianza de El Salvador,FAS,RSSSF; ESPN,
-2020 Clausura,2020,2020,Primera División de El Salvador Clausura 2020,12,3,pontos corridos,Once Deportivo de El Salvador,El Vencedor,RSSSF; ESPN,
+2020 Clausura,2020,2020,Primera División de El Salvador Clausura 2020,12,3,pontos corridos,,,RSSSF; ESPN,"torneio cancelado pela pandemia (COVID-19); a FESFUT chegou a dar o título ao Once Deportivo e depois o retirou (El Gráfico, 29/04/2020): sem título, como o Clausura 2023 (decisão D-43); a classificação é a do momento da parada"
 2020 Apertura,2020,2020,Primera División de El Salvador Apertura 2020,12,3,3 grupos + pontos corridos + mata-mata,Alianza de El Salvador,Águila,RSSSF; ESPN,
 2021 Clausura,2021,2021,Primera División de El Salvador Clausura 2021,12,3,3 grupos + pontos corridos + mata-mata,FAS,Alianza de El Salvador,RSSSF; ESPN,
 2021 Apertura,2021,2021,Primera División de El Salvador Apertura 2021,12,3,pontos corridos + mata-mata,Alianza de El Salvador,Platense de Zacatecoluca,RSSSF; ESPN,

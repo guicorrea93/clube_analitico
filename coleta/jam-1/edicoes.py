@@ -25,7 +25,7 @@ PASTA_DADOS = RAIZ / "data" / "coleta" / SLUG
 PACOTE = PASTA_DADOS / "pacote"
 RELATORIO = RAIZ / "docs" / "coleta" / f"{SLUG}.md"
 
-FIM_PADRAO = (r"^(Jackie Bell|FA Cup|Jamaica Cups?\b|Cup Tournaments|Cup Competitions|Jamaica Football Federation Cup|"
+FIM_PADRAO = (r"^\"?(Jackie Bell|FA Cup|Jamaica Cups?\b|Cup Tournaments|Cup Competitions|Jamaica Football Federation Cup|"
               r"National Federation Cup|\"?(Jamaica )?National Building Society|JNBS|Second Level|National A League|"
               r"Super Leagues|Kingston \(KSAFA\)|KSAFA Major|Parish Cups?|Promotion Playoffs?|NPL Promotion Playoff|JFF Playoff|"
               r"Popeyes Challenge Cup|Presidents? Cup|Kingston & St Andrew|Tier Two|Tier II$|Second Tier|list of champions|About this document)")
@@ -224,3 +224,9 @@ for _t, _c, _v in lista():
         continue
     _i, _f = _trecho(_pg)
     EDICOES.append(_da_pagina(_t, _a0, _a1, _pg, _i, _f, _nome, sem_campeao=_sc))
+
+
+# 1997/98 (JAM1-003): a página só tem parte dos resultados ("Table [only points totals of top-4 confirmed]", só os pontos):
+# a classificação é a tabela publicada, com o campeão, o vice e os semifinalistas no topo (D-02)
+next(x for x in EDICOES if x.temporada == "1997/98").incompleta = (
+    "a página só tem parte dos resultados da fase de liga; a tabela publicada só traz os pontos")

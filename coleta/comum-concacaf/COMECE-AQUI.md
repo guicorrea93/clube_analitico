@@ -43,20 +43,21 @@ a partir dos pacotes, do código e dos relatórios). Rode depois de toda importa
 
 | Competição | Edições | Jogos | Clubes | Commit do pacote | No banco |
 |---|---|---|---|---|---|
-| `mex-1` Mexicano | 158 (1902/03–2026 Clausura) | 26.606 | 92 | cb0355f (no GitHub) | sim |
-| `usa-1` Norte-Americano | 63 (ASL 1921/22–1932/33, 1967, NASL 1968–1984, MLS 1996–2025) | 8.708 | 134 (13 do Canadá) | 5bace06 (no GitHub) | sim |
-| `crc-1` Costarriquenho | 123 (1921–2026 Clausura) | 7.065 | 65 | 17766bf (no GitHub) | sim |
-| `hon-1` Hondurenho | 89 (1965/66–2026 Clausura) | 5.391 | 55 | 6e59e93 (no GitHub) | sim |
-| `gua-1` Guatemalteco | 101 (1942/43–2026 Clausura) | 6.836 | 73 | 7fd2f61 (no GitHub) | sim |
-| `slv-1` Salvadorenho | 111 (1926–2026 Clausura) | 6.026 | 71 | f343c14f (no GitHub) | sim |
-| `pan-1` Panamenho | 66 (1988–2026 Clausura, com 2 da LINFUNA) | 4.520 | 33 | 83c08786 (no GitHub) | sim |
+| `mex-1` Mexicano | 158 (1902/03–2026 Clausura) | 26.598 | 92 | cb0355f (no GitHub) | sim |
+| `usa-1` Norte-Americano | 63 (ASL 1921/22–1932/33, 1967, NASL 1968–1984, MLS 1996–2025) | 8.708 | 135 (13 do Canadá) | 5bace06 (no GitHub) | sim |
+| `crc-1` Costarriquenho | 123 (1921–2026 Clausura) | 7.063 | 56 | 17766bf (no GitHub) | sim |
+| `hon-1` Hondurenho | 89 (1965/66–2026 Clausura) | 5.389 | 55 | 6e59e93 (no GitHub) | sim |
+| `gua-1` Guatemalteco | 101 (1942/43–2026 Clausura) | 6.836 | 72 | 7fd2f61 (no GitHub) | sim |
+| `slv-1` Salvadorenho | 111 (1926–2026 Clausura) | 6.026 | 72 | f343c14f (no GitHub) | sim |
+| `pan-1` Panamenho | 66 (1988–2026 Clausura, com 2 da LINFUNA) | 4.519 | 34 | 83c08786 (no GitHub) | sim |
 | `can-1` Canadense | 15 (CPSL 1983, CSL 1987–1992, CPL 2019–2026) | 922 | 28 | 164164dc (no GitHub) | sim |
-| `jam-1` Jamaicano | 52 (1973/74–2025/26) | 5.460 | 60 | ce2affd5 (no GitHub) | não |
+| `jam-1` Jamaicano | 52 (1973/74–2025/26) | 5.450 | 55 | ce2affd5 (no GitHub) | não |
 | `cuw-1` Curaçao | 96 (1921–2025/26) | 2.906 | 50 | ba98149c (no GitHub) | não |
-| `hai-1` Haitiano | 69 (Coupe Vincent 1932/33–1971, Championnat National 1987/88–2025/26) | 4.241 | 53 | aa0d5c7c (no GitHub) | não |
-| `tri-1` Trinidad e Tobago | 113 (Port of Spain FL 1908–1973, National League 1974–2025/26) | 2.578 | 54 | 7c84c702 (no GitHub) | não |
-| `sur-1` Surinamês | 89 (1923/24–2025/26) | 4.876 | 103 | sem commit (espera o ok) | não |
+| `hai-1` Haitiano | 70 (Coupe Vincent 1932/33–1971, Championnat National 1987/88–2025/26) | 4.241 | 53 | aa0d5c7c (no GitHub) | não |
+| `tri-1` Trinidad e Tobago | 113 (Port of Spain FL 1908–1973, National League 1974–2025/26) | 2.577 | 53 | 7c84c702 (no GitHub) | não |
+| `sur-1` Surinamês | 89 (1923/24–2025/26) | 4.874 | 103 | bad78986 (no GitHub) | não |
 
+Números depois das correções da revisão de 03/12 (09/12, sem commit; o commit de cada linha é o do pacote original).
 Gols, cartões, conferência e cobertura: `documentacao/README.md` e uma ficha por competição.
 
 ## 3. De onde continuar
@@ -87,8 +88,8 @@ A ordem não muda depois, mesmo que o ranking mude.
 | 10 | Guatemala (97) | `gua-1` | pronto, no banco |
 | 11 | El Salvador (101) | `slv-1` | pronto, no banco |
 | 12 | Trinidad e Tobago (104) | `tri-1` | pronto, no GitHub (falta o agente 1 carregar) |
-| 13 | Suriname (128) | `sur-1` | pronto em 02/12 (espera o ok do commit) |
-| 14 | Nicarágua (132) | `nca-1` | **próxima** (escopo antes) |
+| 13 | Suriname (128) | `sur-1` | pronto, no GitHub (falta o agente 1 carregar) |
+| 14 | Nicarágua (132) | `nca-1` | **próxima**, PARADA até a revisão de 03/12 (escopo enviado em 02/12, sem resposta) |
 | 15 | República Dominicana (136) | `dom-1` | |
 | 16 | Guiana (140) | `guy-1` | |
 | 17 | São Cristóvão e Névis (154) | `skn-1` | |
@@ -126,10 +127,17 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    **Curaçao (`cuw-1`):** no GitHub (ba98149c); falta o agente 1 carregar no banco.
    **Haiti (`hai-1`):** no GitHub (aa0d5c7c); falta o agente 1 carregar no banco.
    **Trinidad e Tobago (`tri-1`):** no GitHub (7c84c702); falta o agente 1 carregar no banco.
-   **Suriname (`sur-1`):** pronto em 02/12 (teste de carga OK); espera o ok do commit e do push.
-   **Próxima: Nicarágua (`nca-1`)**, com o escopo antes. Depois, pelo ranking: Rep. Dominicana, Guiana, São Cristóvão...
+   **Suriname (`sur-1`):** no GitHub (bad78986); falta o agente 1 carregar no banco.
+   **Próxima: Nicarágua (`nca-1`)**, PARADA (o Guilherme mandou fazer antes a revisão de 03/12, item 7). Escopo enviado
+   em 02/12, sem resposta: A) a lista inteira da RSSSF (1933 a Clausura 2026, 94 edições; Apertura 2026 depois da final),
+   B) só de 1985, C) só de 1999/00. Depois, pelo ranking: Rep. Dominicana, Guiana, São Cristóvão...
 5. **MLS 2026:** entra na `usa-1` depois da final (18/12/2026).
 6. Ficar de olho em `docs/coleta/pedidos-concacaf.md`: respostas do agente 1 e pedidos da revisão.
+7. **Revisão de 03/12 (pedido do Guilherme, 09/12):** plano `docs/revisao/plano-coleta-concacaf.md` (117 ids; a correção
+   de cada id no `docs/revisao/achados.csv`, depois de "SUGESTÃO:"). Ordem: "Antes da próxima coleta", "Errado no ar",
+   depois cada liga de cima para baixo. Feitos em 09/12 os dois primeiros blocos (lista dos ids no fim de
+   `docs/coleta/pedidos-concacaf.md`); falta o bloco de cada liga (Trinidad, Curaçao, Jamaica, Suriname, Haiti, Costa Rica,
+   Guatemala, El Salvador, Honduras, Panamá, México, EUA, Canadá), o que sobrou de cada id.
 
 ## 4. Código comum (`coleta/comum-concacaf/`)
 
@@ -141,6 +149,9 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
 | `ogol.py`, `wikipedia.py` | calendário do ogol; wikitexto pela API |
 | `documentar.py` | gera `documentacao/` |
 | `testar_carga.py` | `python coleta/comum-concacaf/testar_carga.py <slug> <scratchpad>`; deve terminar com `<slug>: N edições, N jogos, N clubes novos -> OK` |
+| `classificacao_comum.py` | passos comuns da classificação final, chamados no fim do `classificacao()` de cada `importar.py` (revisão de 03/12): `d02` (ordem pela D-02: campeão, vice, fase alcançada; tabela de uma parte da edição dá lugar à soma dos jogos; vencedor da disputa do 3º lugar), `completar` (clube da fase de liga fora da tabela escolhida), `tabela_so_pontos` ("Final Table" só com pontos), `posicao_da_pagina` (edição só com a tabela: a posição publicada), `rebaixados_do_ano` ("Relegated" da tabela acumulada e do resto da página; repescagem não é queda) |
+| `conferir_pacote.py` | `python coleta/comum-concacaf/conferir_pacote.py <slug>`: clube que jogou a fase de liga e não está na classificação (para a importação: código 1) e linha de tabela da página não lida; roda também no fim do `testar_carga.py` |
+| `baixar_ogol.py`, `nomes_ogol.py` | calendários do ogol de todas as temporadas (só para os escudos, em `data/cache/ogol-<slug>/`; não em `data/coleta/<slug>/ogol/`, que o `outras_fontes.py` usaria como 2ª fonte dos jogos) e os nomes do ogol no `clubes.csv` (`ogol:<nome>:<anos>`) |
 
 Cache: ESPN em `data/cache/espn-concacaf/`, ogol em `data/cache/ogol-<slug>/calendario_<ano_inicio>_<id>_p<página>.html`
 (o agente 1 tira os escudos de lá).
@@ -159,6 +170,25 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
 `\r` sozinho (antigas, do Mac), que antes viravam uma linha só.
 
 ## 5. Armadilhas da região (já sabidas antes da coleta)
+
+**Achadas na revisão de 03/12 (corrigidas em 09/12 no código comum; valem para toda liga nova):**
+- **Data no título do mata-mata** ("First Leg [Dec 14]", "Final [Nov 21, BMO Field]", "Moved Matches [Jun 16]",
+  "[Oct 25, Stadion Ergilio Hato]") e **no fim da linha do jogo** ("Olimpia 2-2 Independiente [Aug 27]"): o leitor lê; ao
+  entrar no mata-mata, a rodada e a data da liga não passam adiante.
+- **Ano da data:** pela posição no ano em relação ao início da temporada (`inicio_da_temporada`: a data que deixa a página em
+  ordem com menos voltas), não pela sequência das linhas (jogo adiado de janeiro listado no meio de dezembro virava o ano duas
+  vezes). Edição de um ano só que termina no ano seguinte (Apertura 1997 de Honduras, agosto a abril) passa a virada certa.
+- **Dia da semana e mês só como palavra inteira:** "Monterrey" e "Marathon" não são "Mon" nem "Mar".
+- **Linha de tabela:** posição sem ponto (" 9 Guadalupe"), nome com número ("Vancouver 86ers", "York 9 FC", "Sporting 89",
+  "1976 FC Phoenix", "Indep. Nacional 1906", "Vibe CT 105 W Connection"), cidade com "?" ou vírgula ("(Kingston?)",
+  "(Kintjan, Willemstad)") e soma errada da própria página (fica com aviso). As cópias de `tabelas_texto` usam
+  `rsssf_concacaf.nome_e_numeros()`; a regra de nomes da liga precisa reconhecer o nome com o número.
+- **Repescagem não é rebaixamento:** "Relegation Playoff" na tabela não marca rebaixado; quem cai sai de "Relegated" (na
+  tabela, na tabela acumulada do ano ou numa linha "Relegated: A, B", inclusive depois do fim do trecho do Clausura).
+- **Fim do trecho:** títulos entre aspas ("\"Jackie Bell...\""), com o país na frente ("Costa Rica 1995/96 Segunda
+  Division") e com a letra holandesa "ĳ" ("Wedstrĳd van het Jaar"); conferir o padrão com o texto exato da página.
+- **Listas do revisor:** algumas propostas de data estavam erradas (ano além da temporada); conferir na página antes de
+  aplicar.
 
 - **Apertura e Clausura** (México desde 1996, quase toda a América Central): uma edição por torneio que deu título
   ("2023 Apertura", "2024 Clausura"). A Liguilla e as finais são fases. O Clausura 2020 (pandemia) entra sem campeão.

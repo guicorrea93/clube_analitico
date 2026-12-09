@@ -7,8 +7,8 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Edições:** 96, de 1921 a 2025/26; 60 sem jogos.
 - **Jogos:** 2906 (2871 com placar); **gols:** 8246; **gols com autor:** 974 (12%); **cartões:** 0.
 - **Clubes:** 50; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 93 edições; **tabelas publicadas guardadas para conferência:** 635 linhas.
-- **No banco:** sim; **último commit do pacote:** ba98149c.
+- **Classificação final:** 93 edições; **tabelas publicadas guardadas para conferência:** 682 linhas.
+- **No banco:** ainda não; **último commit do pacote:** ba98149c.
 - **Observação da competição:** Campeonato da federação de Curaçao (C.V.B., hoje F.F.K.) de 1921 a 2025/26, uma edição por temporada, como a lista da RSSSF (92 títulos); semiprofissional desde 1974 (Sekshon Pagá, depois Promé Divishon). Os torneios não terminados (1923/24, 1939, 1946, 2023/24) entram sem campeão. A Kopa Antiano (Antilhas Holandesas, 1960-2010) fica fora.
 
 ## 2. Edições, fontes e regras
@@ -42,10 +42,10 @@ dos jogos.
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 22.
+- **Edições em que todas as tabelas fecham com os jogos:** 21.
 - **Edições com alguma tabela divergente** (6; motivo no relatório, na edição): 1966/67, 1969/70, 2003/04, 2004/05, 2006/07, 2009/10.
-- **Edições sem tabela para conferir** (68): 1921, 1921/22, 1923/24, 1924/25, 1925/26, 1926/27, 1928, 1929, 1930, 1931, 1932, 1934/35, 1935/36, 1936/37, 1937/38, 1938, 1939, 1940, 1940-42, 1942/43, 1943/44, 1944-46, 1946, 1947, 1948/49, 1949/50, 1950/51, 1951/52, 1952/53, 1953/54, 1955/56, 1956, 1958/59, 1959/60, 1960/61, 1961/62, 1962/63, 1964/65, 1967/68, 1968/69, 1971/72, 1973, 1974/75, 1976, 1976/77, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990/91, 1991, 1992, 1993, 1994, 1995/96, 1996, 1997, 1998/99, 2000, 2012.
-- **Edições com menos jogos que o esperado:** 1963/64 (59 de 57), 1965/66 (57 de 56), 1966/67 (57 de 56), 1969/70 (69 de 68), 2001/02 (113 de 203), 2002/03 (111 de 201), 2005/06 (92 de 182), 2006/07 (110 de 199), 2007/08 (97 de 187), 2009 (154 de 153).
+- **Edições sem tabela para conferir** (69): 1921, 1921/22, 1923/24, 1924/25, 1925/26, 1926/27, 1928, 1929, 1930, 1931, 1932, 1934/35, 1935/36, 1936/37, 1937/38, 1938, 1939, 1940, 1940-42, 1942/43, 1943/44, 1944-46, 1946, 1947, 1948/49, 1949/50, 1950/51, 1951/52, 1952/53, 1953/54, 1955/56, 1956, 1958/59, 1959/60, 1960/61, 1961/62, 1962/63, 1964/65, 1967/68, 1968/69, 1971/72, 1973, 1974/75, 1976, 1976/77, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990/91, 1991, 1992, 1993, 1994, 1995/96, 1996, 1997, 1998/99, 2000, 2012, 2023/24.
+- **Edições com menos jogos que o esperado:** 1963/64 (59 de 57), 1965/66 (57 de 56), 1966/67 (57 de 56), 1969/70 (69 de 68), 2001/02 (113 de 203), 2002/03 (111 de 201), 2005/06 (92 de 182), 2006/07 (110 de 199), 2007/08 (97 de 187), 2009 (154 de 153), 2009/10 (132 de 131).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -53,17 +53,17 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1920s | 9 | 54 | 70% | 0% | 0% | 0% | 0% | 0% | 2% | 0.0 |
+| 1920s | 9 | 54 | 72% | 0% | 0% | 0% | 0% | 0% | 2% | 0.0 |
 | 1930s | 10 | 108 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 9 | 0 | — | — | — | — | — | — | — | — |
 | 1950s | 8 | 0 | — | — | — | — | — | — | — | — |
 | 1960s | 10 | 242 | 100% | 0% | 27% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 7 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 6 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 9 | 8 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 1071 | 99% | 0% | 100% | 0% | 0% | 0% | 24% | 0.0 |
-| 2010s | 10 | 1010 | 100% | 0% | 100% | 0% | 0% | 0% | 1% | 0.0 |
-| 2020s | 4 | 407 | 100% | 0% | 100% | 0% | 0% | 0% | 22% | 0.0 |
+| 1990s | 9 | 8 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 1071 | 99% | 0% | 99% | 0% | 0% | 0% | 24% | 0.0 |
+| 2010s | 10 | 1010 | 100% | 0% | 99% | 0% | 0% | 0% | 1% | 0.0 |
+| 2020s | 4 | 407 | 100% | 0% | 99% | 0% | 0% | 0% | 22% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.
 
@@ -102,7 +102,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2009: 12 clubes
 - 2009/10: 11 clubes
 - 2010/11: 10 clubes
-- 2012: 8 clubes
+- 2012: 9 clubes
 - 2013 a 2025/26: 10 clubes
 
 **Pontos por vitória:**
@@ -182,8 +182,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
 - RSSSF: 49 edições
-- lista de campeões da RSSSF: 41 edições
-- calculada: 3 edições
+- lista de campeões da RSSSF: 40 edições
+- calculada: 4 edições
 
 **Observações das edições:**
 
@@ -389,7 +389,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2023/24 | — | — |
 | 2025/26 | Inter Willemstad | Scherpenheuvel |
 
-**Rebaixados marcados na classificação:** 44 em 34 edições (só onde a tabela publicada marca a queda); quem mais caiu: Vesta (5), Sithoc (4), Jong Holland (4), Jong Colombia (4), Centro Dominguito (3).
+**Rebaixados marcados na classificação:** 24 em 24 edições (só onde a tabela publicada marca a queda); quem mais caiu: Vesta (3), Centro Dominguito (3), Centro Deportivo Mahuma (2), Sithoc (2), Jong Colombia (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -477,6 +477,14 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - A Kopa Antiano (Antilhas Holandesas, 1960-2010) fora do cuw-1: torneio regional, fase 4.
 - A ESPN não cobre a liga de Curaçao.
 
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/cuw-1.md`):
+
+- CUW1-001 (alta) B classificação (clube perdido) — 2009/10; 2010/11; 2013; 2014; 2015; 2016; 2017; 2018/19; 2019/20; 2021; 2022; 2025/26: RSSSF curacao2013, linha 27: " 7.SV SUBT (Kintjan, Willemstad) 18 4 8 6 15-17 20"; curacao2026: "10.SV SUBT (Kintjan, Willemstad) 18 1 2 15 16-61 5 Relegated"; nedant2010: " 8.SUBT (Kintjan, Willemstad) 20 5 5 10 22-43 2
+- CUW1-002 (alta) A/B classificação de edição abandonada — 2023/24: RSSSF curacao2024, linhas 18-29, "Table at abandonment": 1.Jong Colombia 14 j 29, 2.Scherpenheuvel 28, 3.Centro Dominguito 27, 4.Inter Willemstad 26, 5.Jong Holland 23, 6.Victory Boys 18, 7.SUBT 16, 8.Undeba 15, 9.Saliña
+- CUW1-003 (media) C datas (ano errado) — 2003/04 (59 jogos); 2006/07 (90); 2010/11 (102): RSSSF curacao2011, nedant07 e nedant04 (datas sem ano; uma temporada por ano) | SUGESTÃO: lista revisao/CCC/datas_ano_errado.csv; fonte: https://www.rsssf.org/tablesc/curacao2011.html; mexer em: coleta/comum-concacaf/rss
+- CUW1-004 (media) C data da final (herdada) — 2015; 2017; 2025/26 (provável também 2002/03, 2004/05, 2010/11): RSSSF curacao2015 linha 362 "[Oct 25, Stadion Ergilio Hato, Willemstad]"; curacao2017 linha 355 "[Sep 17, Stadion dr. Antoine Maduro, ...]"; curacao2026 "[May 31, Stadion Ergilio Hato]" (data com estádio no colchete não 
+- CUW1-005 (media) B classificação incompleta (fonte com J e pontos) — 1980 (e 1993, 1994): RSSSF nedant80, linhas 38-48: tabela da fase regular com J e pontos dos 8 (Jong Holland 32, S.U.B.T. 27, Undeba 23, Sithoc 22, Victory Boys 19, Jong Colombia 18, Scherpenheuvel 17, Centro Dominguito 10, rebaixado) | SUGE
+
 ## 10. Arquivos e comandos
 
 Código em `coleta/cuw-1/`:
@@ -495,7 +503,7 @@ Código em `coleta/cuw-1/`:
 | `outras_fontes.py` | Casa os jogos da RSSSF com a ESPN (o ogol entra em 2025 e 2026). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 
-- Fontes baixadas: `data/coleta/cuw-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`.
+- Fontes baixadas: `data/coleta/cuw-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`, do ogol em `data/cache/ogol-cuw-1/`.
 - Pacote: `data/coleta/cuw-1/pacote/`; relatório: `docs/coleta/cuw-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

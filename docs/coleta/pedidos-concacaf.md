@@ -479,3 +479,91 @@ Para o agente 1 (banco e painel) e para o agente de revisão.
    (liga parada no meio), 2006/07 e 1932 (gols diferentes da tabela) e as identidades dos clubes de sigla (S.N.L., P.V.V.,
    M.V.V., HOB, WBC).
 8. **Próxima competição:** Nicarágua (`nca-1`), com o escopo antes.
+
+## Revisão de 03/12 — blocos "Antes da próxima coleta" e "Errado no ar" — 09/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão. Plano: `docs/revisao/plano-coleta-concacaf.md`.
+
+1. **O que foi feito:** os dois primeiros blocos do plano, nas 13 ligas reimportadas (mex, usa, can, crc, hon, gua, slv, pan,
+   jam, cuw, hai, tri, sur). O leitor comum (`rsssf_concacaf.py`) ganhou: data no título e no fim da linha do jogo, rodada e
+   data zeradas no mata-mata, ano da data pela temporada, tabela com nome com número, posição sem ponto e soma errada.
+   Também há código comum novo:
+   - `classificacao_comum.py`: D-02, edição completada, tabela só com pontos, posição da página, rebaixados;
+   - `conferir_pacote.py`: clube da fase de liga fora da classificação;
+   - `baixar_ogol.py` e `nomes_ogol.py`: escudos.
+
+   Varreduras do revisor numa cópia do banco com as 13 ligas (antes = pacotes do git): **2.707 → 860 achados**:
+   - clube com 2 jogos no mesmo dia: 1.792 → 161;
+   - semifinalista fora do top 4: 125 → 16;
+   - jogou e não está na classificação: 98 → 46;
+   - jogo repetido: 95 → 23.
+
+   "Pódio x final" e "classificação x final" subiram (12 → 28 e 12 → 27). É efeito da própria varredura, não erro de dado: a
+   disputa do 3º lugar agora tem a data certa (o mesmo dia da final) e o desempate do rebaixamento vem depois da final.
+   `conferir_pacote.py`: 0 clube fora da classificação nas 13 ligas.
+2. **Commit:** o deste registro.
+3. **Teste de carga (13 ligas):** OK em todas:
+
+   | Liga | Edições | Jogos | Clubes |
+   |---|---|---|---|
+   | mex-1 | 158 | 26.598 | 92 |
+   | usa-1 | 63 | 8.708 | 135 |
+   | can-1 | 15 | 922 | 28 |
+   | crc-1 | 123 | 7.063 | 56 |
+   | hon-1 | 89 | 5.389 | 55 |
+   | gua-1 | 101 | 6.836 | 72 |
+   | slv-1 | 111 | 6.026 | 72 |
+   | pan-1 | 66 | 4.519 | 34 |
+   | jam-1 | 52 | 5.450 | 55 |
+   | cuw-1 | 96 | 2.906 | 50 |
+   | hai-1 | 70 | 4.241 | 53 |
+   | tri-1 | 113 | 2.577 | 53 |
+   | sur-1 | 89 | 4.874 | 103 |
+4. **Pedidos ao banco e ao painel:**
+   - recarregar as 13 ligas (jam, cuw, hai, tri e sur ainda não estavam no banco);
+   - rodar `baixar_escudos.py --ogol`. Os calendários do ogol de can, jam, hai, pan, sur, tri e cuw estão em
+     `data/cache/ogol-<slug>/` (fora do git), e os `clubes.csv` agora têm os nomes do ogol (CL4-035);
+   - clubes novos: Fuerte Aguilares (SLV, 1976/77), Colón C-3 (PAN, 2011/12) e Harrison Field Club (USA, ASL 1921/22-1922/23);
+   - edição nova: Haiti 2025/26 Clôture (Violette campeão, Baltimore vice, sem jogos; HAI1-003);
+   - o El Salvador 2020 Clausura fica sem campeão (D-43);
+   - o painel não deve pintar pódio em edição sem campeão (parte de painel do CUW1-002 e do RC4-018).
+5. **Ids corrigidos:**
+   - **Bloco "Antes":**
+     - item 1: HON1-001, CRC1-008, GUA1-005, SLV1-005, PAN1-004, USA1-005, USA1-006, MEX1-005, CAN1-005, JAM1-007,
+       HAI1-002, CUW1-004;
+     - item 2: JAM1-006, CUW1-003, HAI1-001, TRI1-009, SUR1-004, CRC1-007;
+     - item 3: CAN1-001, CAN1-002, CRC1-006, SLV1-003, PAN1-001, TRI1-001, TRI1-005, CUW1-001, JAM1-001, SUR1-002;
+     - item 5: MEX1-001, CUW1-002;
+     - item 6: CRC1-001, CRC1-002, GUA1-001, GUA1-002, SLV1-004, TRI1-002, TRI1-003, TRI1-007, JAM1-002, JAM1-003, CUW1-005,
+       SUR1-003 e MEX1-006 (D-32 a);
+     - item 7: CRC1-012, GUA1-007, SLV1-006, PAN1-005;
+     - item 8: HON1-002, PAN1-002, MEX1-003, JAM1-005, TRI1-006, CRC1-003, CRC1-005, SUR1-006;
+     - item 9: CL4-035.
+   - **"Errado no ar" e outros:** USA1-001, USA1-002, CRC1-004, SLV1-001 (D-43), SLV1-002, TRI1-004, SUR1-001, HAI1-003,
+     CAN1-003, GUA1-003 e GUA1-004.
+   - **Em parte:**
+     - CRC1-009: a ESPN casou de novo sozinha onde a data ficou certa;
+     - HON1-003: 21 dos 32 anos da lista da Wikipédia já saem da página; o resto fica para o bloco de Honduras;
+     - USA1-003: só o Fall River 1923/24 = 44; os outros ajustes ficam para o bloco dos EUA;
+     - PAN1-003: o dia que não existe (2023-04-31) fica sem data; falta pôr 2023-03-31.
+6. **Onde segui outra coisa que a sugestão do revisor:**
+   - **Datas propostas:** algumas propostas de `revisao/CCC/datas_ano_errado.csv` estão erradas, e o leitor segue a página.
+     Exemplos:
+     - Haiti 2025/26 Ouverture: o revisor propõe nov/2026; a temporada é nov/2025 a fev/2026;
+     - Suriname 2018/19: a página começa em nov/2018;
+     - Curaçao 2010/11, 2003/04 e 2006/07: a proposta põe datas depois do fim da temporada;
+     - Trinidad 2003: o jogo de jan/2004 seria em 2005;
+     - Jamaica, mata-mata de 2018/19, 2023/24 e 2025/26: o dia certo vem do título ("Semifinal [May 5]"), não só o ano.
+   - **SUR1-006:** a final de 1977/78 fica em 22 e 29/03/1978, não 1979. A temporada termina em 1978, e o "Wedstrijd van
+     het Jaar 1978" abre a seguinte.
+   - **SUR1-001:** 1966 fica sem vice (Robinhood 6º, como a página). O Leo Victor da Wikipédia en ainda não tem 2ª fonte.
+   - **JAM1-003:** o "Constant 3-0 Waterside" sai, com o motivo; falta confirmar no Gleaner.
+7. **O que falta (próximos passos, na ordem do plano):**
+   - o bloco de cada liga: os ids de média e baixa que sobraram;
+   - quem perde a repescagem do rebaixamento: "Relegation Playoff" não marca mais rebaixado, e o perdedor só fica marcado
+     quando a página diz "Relegated";
+   - México 1968/69: um jogo de rebaixamento rotulado "Desempate do título" (MEX1-004);
+   - Suriname 1962: uma fase "Final" Leo Victor x N.A.K.S. com o Transvaal campeão;
+   - Suriname 1961: o De Ster com -1 ponto na tabela final (o leitor não lê ponto negativo).
+8. **Próxima competição:** a Nicarágua (`nca-1`) segue parada até o Guilherme mandar. O escopo foi enviado em 02/12, sem
+   resposta.

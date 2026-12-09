@@ -251,8 +251,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0073,1999,Primeira fase,,13,1999-06-12,,San Jose Earthquakes,Tampa Bay Mutiny,1,1,,,,,,,RSSSF,rsssf:usa99:161,,1-0 so
 1999-0074,1999,Primeira fase,,13,1999-06-13,,New England Revolution,Miami Fusion,3,3,,,,,,,RSSSF,rsssf:usa99:163,,3-1 so
 1999-0075,1999,Primeira fase,,13,1999-06-13,,Columbus Crew,DC United,1,2,,,,,,,RSSSF,rsssf:usa99:164,,
-1999-0076,1999,Primeira fase,,13,1999-06-13,,Columbus Crew,New England Revolution,1,1,,,,,,,RSSSF,rsssf:usa99:167,,2-1 so
-1999-0077,1999,Primeira fase,,13,1999-06-13,,FC Dallas,DC United,3,0,,,,,,,RSSSF,rsssf:usa99:168,,
+1999-0076,1999,Primeira fase,,13,1999-06-16,,Columbus Crew,New England Revolution,1,1,,,,,,,RSSSF,rsssf:usa99:167,,2-1 so
+1999-0077,1999,Primeira fase,,13,1999-06-16,,FC Dallas,DC United,3,0,,,,,,,RSSSF,rsssf:usa99:168,,
 1999-0078,1999,Primeira fase,,14,1999-06-19,,Tampa Bay Mutiny,New England Revolution,2,3,,,,,,,RSSSF,rsssf:usa99:172,,
 1999-0079,1999,Primeira fase,,14,1999-06-19,,DC United,Los Angeles Galaxy,1,2,,,,,,,RSSSF,rsssf:usa99:173,,
 1999-0080,1999,Primeira fase,,14,1999-06-19,,Chicago Fire,San Jose Earthquakes,2,0,,,,,,,RSSSF,rsssf:usa99:174,,
@@ -264,8 +264,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0086,1999,Primeira fase,,15,1999-06-26,,FC Dallas,New England Revolution,2,0,,,,,,,RSSSF,rsssf:usa99:184,,
 1999-0087,1999,Primeira fase,,15,1999-06-26,,Colorado Rapids,Chicago Fire,2,0,,,,,,,RSSSF,rsssf:usa99:185,,
 1999-0088,1999,Primeira fase,,15,1999-06-27,,Tampa Bay Mutiny,Los Angeles Galaxy,2,4,,,,,,,RSSSF,rsssf:usa99:187,,
-1999-0089,1999,Primeira fase,,15,1999-06-27,,New York Red Bulls,Tampa Bay Mutiny,1,1,,,,,,,RSSSF,rsssf:usa99:190,,3-2 so
-1999-0090,1999,Primeira fase,,15,1999-06-27,,Columbus Crew,San Jose Earthquakes,3,3,,,,,,,RSSSF,rsssf:usa99:191,,2-1 so
+1999-0089,1999,Primeira fase,,15,1999-06-30,,New York Red Bulls,Tampa Bay Mutiny,1,1,,,,,,,RSSSF,rsssf:usa99:190,,3-2 so
+1999-0090,1999,Primeira fase,,15,1999-06-30,,Columbus Crew,San Jose Earthquakes,3,3,,,,,,,RSSSF,rsssf:usa99:191,,2-1 so
 1999-0091,1999,Primeira fase,,16,1999-07-02,,Chicago Fire,FC Dallas,1,1,,,,,,,RSSSF,rsssf:usa99:195,,4-3 so
 1999-0092,1999,Primeira fase,,16,1999-07-03,,Tampa Bay Mutiny,Sporting Kansas City,1,1,,,,,,,RSSSF,rsssf:usa99:197,,2-3 so
 1999-0093,1999,Primeira fase,,16,1999-07-04,,New England Revolution,New York Red Bulls,3,2,,,,,,,RSSSF,rsssf:usa99:199,,
@@ -273,8 +273,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0095,1999,Primeira fase,,16,1999-07-04,,FC Dallas,Chicago Fire,1,2,,,,,,,RSSSF,rsssf:usa99:201,,
 1999-0096,1999,Primeira fase,,16,1999-07-04,,Colorado Rapids,Columbus Crew,0,3,,,,,,,RSSSF,rsssf:usa99:202,,
 1999-0097,1999,Primeira fase,,16,1999-07-04,,Los Angeles Galaxy,Miami Fusion,1,2,,,,,,,RSSSF,rsssf:usa99:203,,
-1999-0098,1999,Primeira fase,,16,1999-07-04,,Columbus Crew,DC United,1,1,,,,,,,RSSSF,rsssf:usa99:206,,0-2 so
-1999-0099,1999,Primeira fase,,16,1999-07-04,,Sporting Kansas City,Colorado Rapids,1,2,,,,,,,RSSSF,rsssf:usa99:207,,
+1999-0098,1999,Primeira fase,,16,1999-07-07,,Columbus Crew,DC United,1,1,,,,,,,RSSSF,rsssf:usa99:206,,0-2 so
+1999-0099,1999,Primeira fase,,16,1999-07-07,,Sporting Kansas City,Colorado Rapids,1,2,,,,,,,RSSSF,rsssf:usa99:207,,
 1999-0100,1999,Primeira fase,,17,1999-07-08,,Tampa Bay Mutiny,San Jose Earthquakes,2,1,,,,,,,RSSSF,rsssf:usa99:211,,
 1999-0101,1999,Primeira fase,,17,1999-07-10,,DC United,Colorado Rapids,1,2,,,,,,,RSSSF,rsssf:usa99:213,,
 1999-0102,1999,Primeira fase,,17,1999-07-10,,Miami Fusion,Columbus Crew,2,0,,,,,,,RSSSF,rsssf:usa99:214,,
@@ -327,14 +327,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0149,1999,Primeira fase,,26,1999-08-28,,Colorado Rapids,DC United,0,1,,,,,,,RSSSF,rsssf:usa99:305,,
 1999-0150,1999,Primeira fase,,26,1999-08-28,,San Jose Earthquakes,New York Red Bulls,1,1,,,,,,,RSSSF,rsssf:usa99:306,,4-3 so
 1999-0151,1999,Primeira fase,,26,1999-08-29,,Sporting Kansas City,Miami Fusion,2,0,,,,,,,RSSSF,rsssf:usa99:308,,
-1999-0152,1999,Primeira fase,,26,1999-08-29,,Los Angeles Galaxy,San Jose Earthquakes,3,1,,,,,,,RSSSF,rsssf:usa99:311,,
+1999-0152,1999,Primeira fase,,26,1999-09-01,,Los Angeles Galaxy,San Jose Earthquakes,3,1,,,,,,,RSSSF,rsssf:usa99:311,,
 1999-0153,1999,Primeira fase,,27,1999-09-04,,New England Revolution,Tampa Bay Mutiny,1,5,,,,,,,RSSSF,rsssf:usa99:315,,
 1999-0154,1999,Primeira fase,,27,1999-09-04,,DC United,FC Dallas,4,1,,,,,,,RSSSF,rsssf:usa99:316,,
 1999-0155,1999,Primeira fase,,27,1999-09-04,,Miami Fusion,Los Angeles Galaxy,1,2,,,,,,,RSSSF,rsssf:usa99:317,,
 1999-0156,1999,Primeira fase,,27,1999-09-04,,Columbus Crew,Colorado Rapids,2,1,,,,,,,RSSSF,rsssf:usa99:318,,
 1999-0157,1999,Primeira fase,,27,1999-09-04,,San Jose Earthquakes,Sporting Kansas City,2,0,,,,,,,RSSSF,rsssf:usa99:319,,
 1999-0158,1999,Primeira fase,,27,1999-09-05,,New York Red Bulls,Chicago Fire,1,2,,,,,,,RSSSF,rsssf:usa99:321,,
-1999-0159,1999,Primeira fase,,27,1999-09-05,,New England Revolution,Sporting Kansas City,3,2,,,,,,,RSSSF,rsssf:usa99:324,,
+1999-0159,1999,Primeira fase,,27,1999-09-07,,New England Revolution,Sporting Kansas City,3,2,,,,,,,RSSSF,rsssf:usa99:324,,
 1999-0160,1999,Primeira fase,,28,1999-09-10,,Colorado Rapids,Sporting Kansas City,0,0,,,,,,,RSSSF,rsssf:usa99:328,,3-2 so
 1999-0161,1999,Primeira fase,,28,1999-09-10,,Tampa Bay Mutiny,DC United,1,2,,,,,,,RSSSF,rsssf:usa99:329,,
 1999-0162,1999,Primeira fase,,28,1999-09-11,,Miami Fusion,New England Revolution,1,1,,,,,,,RSSSF,rsssf:usa99:331,,3-2 so
@@ -376,14 +376,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0198,1999,Semifinal de conferência,,32,1999-10-24,,Miami Fusion,DC United,0,0,,,,,,,RSSSF,rsssf:usa99:436,,2-3 so
 1999-0199,1999,Semifinal de conferência,,32,1999-10-22,,Colorado Rapids,Los Angeles Galaxy,0,2,,,,,,,RSSSF,rsssf:usa99:440,,
 1999-0200,1999,Semifinal de conferência,,32,1999-10-23,,Chicago Fire,FC Dallas,4,0,,,,,,,RSSSF,rsssf:usa99:442,,
-1999-0201,1999,Semifinal de conferência,,32,1999-10-23,,FC Dallas,Chicago Fire,3,2,,,,,,,RSSSF,rsssf:usa99:445,,
-1999-0202,1999,Final de conferência,,32,1999-10-23,,DC United,Columbus Crew,2,1,,,,,,,RSSSF,rsssf:usa99:453,,
-1999-0203,1999,Final de conferência,,32,1999-10-23,,Columbus Crew,DC United,5,1,,,,,,,RSSSF,rsssf:usa99:456,,
-1999-0204,1999,Final de conferência,,32,1999-10-23,,DC United,Columbus Crew,4,0,,,,,,,RSSSF,rsssf:usa99:459,,
-1999-0205,1999,Final de conferência,,32,1999-10-23,,Los Angeles Galaxy,FC Dallas,2,1,,,,,,,RSSSF,rsssf:usa99:464,,
-1999-0206,1999,Final de conferência,,32,1999-10-23,,FC Dallas,Los Angeles Galaxy,2,2,,,,,,,RSSSF,rsssf:usa99:467,,4-3 so
-1999-0207,1999,Final de conferência,,32,1999-10-23,,Los Angeles Galaxy,FC Dallas,3,1,,,,,,,RSSSF,rsssf:usa99:470,,
-1999-0208,1999,Final,,32,1999-10-23,,DC United,Los Angeles Galaxy,2,0,,,,,,,RSSSF,rsssf:usa99:474,,
+1999-0201,1999,Semifinal de conferência,,32,1999-10-27,,FC Dallas,Chicago Fire,3,2,,,,,,,RSSSF,rsssf:usa99:445,,
+1999-0202,1999,Final de conferência,,32,1999-10-31,,DC United,Columbus Crew,2,1,,,,,,,RSSSF,rsssf:usa99:453,,
+1999-0203,1999,Final de conferência,,32,1999-11-07,,Columbus Crew,DC United,5,1,,,,,,,RSSSF,rsssf:usa99:456,,
+1999-0204,1999,Final de conferência,,32,1999-11-13,,DC United,Columbus Crew,4,0,,,,,,,RSSSF,rsssf:usa99:459,,
+1999-0205,1999,Final de conferência,,32,1999-10-31,,Los Angeles Galaxy,FC Dallas,2,1,,,,,,,RSSSF,rsssf:usa99:464,,
+1999-0206,1999,Final de conferência,,32,1999-11-07,,FC Dallas,Los Angeles Galaxy,2,2,,,,,,,RSSSF,rsssf:usa99:467,,4-3 so
+1999-0207,1999,Final de conferência,,32,1999-11-11,,Los Angeles Galaxy,FC Dallas,3,1,,,,,,,RSSSF,rsssf:usa99:470,,
+1999-0208,1999,Final,,,1999-11-21,,DC United,Los Angeles Galaxy,2,0,,,,,,,RSSSF,rsssf:usa99:474,,
 2000-0001,2000,Primeira fase,,1,2000-03-18,,FC Dallas,Chicago Fire,4,2,,,,,,,RSSSF,rsssf:usa00:37,,
 2000-0002,2000,Primeira fase,,1,2000-03-18,,Tampa Bay Mutiny,Columbus Crew,5,1,,,,,,,RSSSF,rsssf:usa00:39,,
 2000-0003,2000,Primeira fase,,1,2000-03-18,,Miami Fusion,New England Revolution,1,1,,,,,,,RSSSF,rsssf:usa00:41,,asdet
@@ -412,29 +412,29 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0026,2000,Primeira fase,,5,2000-04-15,,Chicago Fire,Miami Fusion,1,0,,,,,,,RSSSF,rsssf:usa00:97,,
 2000-0027,2000,Primeira fase,,5,2000-04-15,,Sporting Kansas City,San Jose Earthquakes,2,0,,,,,,,RSSSF,rsssf:usa00:99,,
 2000-0028,2000,Primeira fase,,5,2000-04-15,,Los Angeles Galaxy,FC Dallas,2,1,,,,,,,RSSSF,rsssf:usa00:101,,
-2000-0029,2000,Primeira fase,,5,2000-04-15,,New York Red Bulls,Sporting Kansas City,1,2,,,,,,,RSSSF,rsssf:usa00:105,,
+2000-0029,2000,Primeira fase,,5,2000-04-19,,New York Red Bulls,Sporting Kansas City,1,2,,,,,,,RSSSF,rsssf:usa00:105,,
 2000-0030,2000,Primeira fase,,6,2000-04-22,,New England Revolution,Chicago Fire,1,1,,,,,,,RSSSF,rsssf:usa00:109,,asdet
 2000-0031,2000,Primeira fase,,6,2000-04-22,,DC United,New York Red Bulls,2,3,,,,,,,RSSSF,rsssf:usa00:111,,asdet
 2000-0032,2000,Primeira fase,,6,2000-04-22,,Columbus Crew,Colorado Rapids,2,3,,,,,,,RSSSF,rsssf:usa00:113,,
 2000-0033,2000,Primeira fase,,6,2000-04-22,,Sporting Kansas City,Tampa Bay Mutiny,1,0,,,,,,,RSSSF,rsssf:usa00:115,,
 2000-0034,2000,Primeira fase,,6,2000-04-22,,Los Angeles Galaxy,Miami Fusion,2,0,,,,,,,RSSSF,rsssf:usa00:117,,
 2000-0035,2000,Primeira fase,,6,2000-04-22,,San Jose Earthquakes,FC Dallas,5,0,,,,,,,RSSSF,rsssf:usa00:119,,
-2000-0036,2000,Primeira fase,,6,2000-04-22,,Tampa Bay Mutiny,San Jose Earthquakes,4,0,,,,,,,RSSSF,rsssf:usa00:123,,
+2000-0036,2000,Primeira fase,,6,2000-04-26,,Tampa Bay Mutiny,San Jose Earthquakes,4,0,,,,,,,RSSSF,rsssf:usa00:123,,
 2000-0037,2000,Primeira fase,,7,2000-04-28,,Chicago Fire,Tampa Bay Mutiny,5,1,,,,,,,RSSSF,rsssf:usa00:128,,
 2000-0038,2000,Primeira fase,,7,2000-04-29,,New York Red Bulls,Los Angeles Galaxy,0,1,,,,,,,RSSSF,rsssf:usa00:131,,
 2000-0039,2000,Primeira fase,,7,2000-04-29,,New England Revolution,Miami Fusion,1,1,,,,,,,RSSSF,rsssf:usa00:133,,asdet
 2000-0040,2000,Primeira fase,,7,2000-04-29,,FC Dallas,Columbus Crew,2,1,,,,,,,RSSSF,rsssf:usa00:135,,
 2000-0041,2000,Primeira fase,,7,2000-04-29,,Colorado Rapids,Sporting Kansas City,0,5,,,,,,,RSSSF,rsssf:usa00:137,,
 2000-0042,2000,Primeira fase,,7,2000-04-29,,San Jose Earthquakes,DC United,2,2,,,,,,,RSSSF,rsssf:usa00:139,,asdet
-2000-0043,2000,Primeira fase,,7,2000-04-29,,Chicago Fire,Colorado Rapids,1,2,,,,,,,RSSSF,rsssf:usa00:143,,
-2000-0044,2000,Primeira fase,,7,2000-04-29,,DC United,Columbus Crew,1,2,,,,,,,RSSSF,rsssf:usa00:145,,
+2000-0043,2000,Primeira fase,,7,2000-05-03,,Chicago Fire,Colorado Rapids,1,2,,,,,,,RSSSF,rsssf:usa00:143,,
+2000-0044,2000,Primeira fase,,7,2000-05-03,,DC United,Columbus Crew,1,2,,,,,,,RSSSF,rsssf:usa00:145,,
 2000-0045,2000,Primeira fase,,8,2000-05-06,,Tampa Bay Mutiny,FC Dallas,3,1,,,,,,,RSSSF,rsssf:usa00:149,,
 2000-0046,2000,Primeira fase,,8,2000-05-06,,Miami Fusion,Chicago Fire,0,3,,,,,,,RSSSF,rsssf:usa00:151,,
 2000-0047,2000,Primeira fase,,8,2000-05-06,,Columbus Crew,New York Red Bulls,0,2,,,,,,,RSSSF,rsssf:usa00:153,,
 2000-0048,2000,Primeira fase,,8,2000-05-06,,New England Revolution,San Jose Earthquakes,2,1,,,,,,,RSSSF,rsssf:usa00:155,,
 2000-0049,2000,Primeira fase,,8,2000-05-06,,Colorado Rapids,DC United,2,5,,,,,,,RSSSF,rsssf:usa00:157,,
 2000-0050,2000,Primeira fase,,8,2000-05-06,,Los Angeles Galaxy,Sporting Kansas City,0,0,,,,,,,RSSSF,rsssf:usa00:160,,asdet
-2000-0051,2000,Primeira fase,,8,2000-05-06,,Miami Fusion,DC United,1,0,,,,,,,RSSSF,rsssf:usa00:163,,asdet
+2000-0051,2000,Primeira fase,,8,2000-05-10,,Miami Fusion,DC United,1,0,,,,,,,RSSSF,rsssf:usa00:163,,asdet
 2000-0052,2000,Primeira fase,,9,2000-05-13,,Chicago Fire,San Jose Earthquakes,4,1,,,,,,,RSSSF,rsssf:usa00:166,,
 2000-0053,2000,Primeira fase,,9,2000-05-13,,Tampa Bay Mutiny,Columbus Crew,3,1,,,,,,,RSSSF,rsssf:usa00:167,,
 2000-0054,2000,Primeira fase,,9,2000-05-13,,DC United,New England Revolution,1,3,,,,,,,RSSSF,rsssf:usa00:168,,
@@ -450,8 +450,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0064,2000,Primeira fase,,11,2000-05-20,,Sporting Kansas City,San Jose Earthquakes,2,0,,,,,,,RSSSF,rsssf:usa00:182,,
 2000-0065,2000,Primeira fase,,11,2000-05-20,,Chicago Fire,New England Revolution,0,1,,,,,,,RSSSF,rsssf:usa00:183,,
 2000-0066,2000,Primeira fase,,11,2000-05-20,,Los Angeles Galaxy,DC United,2,1,,,,,,,RSSSF,rsssf:usa00:184,,
-2000-0067,2000,Primeira fase,,11,2000-05-20,,New England Revolution,Los Angeles Galaxy,2,1,,,,,,,RSSSF,rsssf:usa00:187,,
-2000-0068,2000,Primeira fase,,11,2000-05-20,,Chicago Fire,FC Dallas,4,3,,,,,,,RSSSF,rsssf:usa00:188,,
+2000-0067,2000,Primeira fase,,11,2000-05-24,,New England Revolution,Los Angeles Galaxy,2,1,,,,,,,RSSSF,rsssf:usa00:187,,
+2000-0068,2000,Primeira fase,,11,2000-05-24,,Chicago Fire,FC Dallas,4,3,,,,,,,RSSSF,rsssf:usa00:188,,
 2000-0069,2000,Primeira fase,,12,2000-05-27,,Tampa Bay Mutiny,Sporting Kansas City,1,2,,,,,,,RSSSF,rsssf:usa00:192,,
 2000-0070,2000,Primeira fase,,12,2000-05-27,,New York Red Bulls,Chicago Fire,4,1,,,,,,,RSSSF,rsssf:usa00:193,,
 2000-0071,2000,Primeira fase,,12,2000-05-27,,DC United,FC Dallas,3,2,,,,,,,RSSSF,rsssf:usa00:194,,
@@ -464,8 +464,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0078,2000,Primeira fase,,13,2000-06-03,,FC Dallas,Tampa Bay Mutiny,2,3,,,,,,,RSSSF,rsssf:usa00:205,,
 2000-0079,2000,Primeira fase,,13,2000-06-03,,Los Angeles Galaxy,New York Red Bulls,0,2,,,,,,,RSSSF,rsssf:usa00:206,,
 2000-0080,2000,Primeira fase,,13,2000-06-04,,Chicago Fire,Sporting Kansas City,3,2,,,,,,,RSSSF,rsssf:usa00:208,,
-2000-0081,2000,Primeira fase,,13,2000-06-04,,FC Dallas,Columbus Crew,3,2,,,,,,,RSSSF,rsssf:usa00:211,,
-2000-0082,2000,Primeira fase,,13,2000-06-04,,Chicago Fire,Miami Fusion,2,1,,,,,,,RSSSF,rsssf:usa00:212,,
+2000-0081,2000,Primeira fase,,13,2000-06-07,,FC Dallas,Columbus Crew,3,2,,,,,,,RSSSF,rsssf:usa00:211,,
+2000-0082,2000,Primeira fase,,13,2000-06-07,,Chicago Fire,Miami Fusion,2,1,,,,,,,RSSSF,rsssf:usa00:212,,
 2000-0083,2000,Primeira fase,,14,2000-06-09,,New York Red Bulls,Tampa Bay Mutiny,0,3,,,,,,,RSSSF,rsssf:usa00:216,,
 2000-0084,2000,Primeira fase,,14,2000-06-10,,Columbus Crew,FC Dallas,1,1,,,,,,,RSSSF,rsssf:usa00:218,,asdet
 2000-0085,2000,Primeira fase,,14,2000-06-10,,New England Revolution,San Jose Earthquakes,3,0,,,,,,,RSSSF,rsssf:usa00:219,,
@@ -508,16 +508,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0122,2000,Primeira fase,,21,2000-07-08,,Chicago Fire,Columbus Crew,3,1,,,,,,,RSSSF,rsssf:usa00:272,,
 2000-0123,2000,Primeira fase,,21,2000-07-08,,Sporting Kansas City,New York Red Bulls,0,1,,,,,,,RSSSF,rsssf:usa00:273,,
 2000-0124,2000,Primeira fase,,21,2000-07-08,,Colorado Rapids,San Jose Earthquakes,0,1,,,,,,,RSSSF,rsssf:usa00:274,,
-2000-0125,2000,Primeira fase,,21,2000-07-08,,DC United,Tampa Bay Mutiny,2,2,,,,,,,RSSSF,rsssf:usa00:277,,asdet
-2000-0126,2000,Primeira fase,,21,2000-07-08,,Columbus Crew,New England Revolution,4,1,,,,,,,RSSSF,rsssf:usa00:278,,
+2000-0125,2000,Primeira fase,,21,2000-07-12,,DC United,Tampa Bay Mutiny,2,2,,,,,,,RSSSF,rsssf:usa00:277,,asdet
+2000-0126,2000,Primeira fase,,21,2000-07-12,,Columbus Crew,New England Revolution,4,1,,,,,,,RSSSF,rsssf:usa00:278,,
 2000-0127,2000,Primeira fase,,22,2000-07-15,,New England Revolution,New York Red Bulls,0,2,,,,,,,RSSSF,rsssf:usa00:281,,
 2000-0128,2000,Primeira fase,,22,2000-07-15,,Columbus Crew,Sporting Kansas City,2,0,,,,,,,RSSSF,rsssf:usa00:282,,
 2000-0129,2000,Primeira fase,,22,2000-07-15,,Miami Fusion,FC Dallas,0,3,,,,,,,RSSSF,rsssf:usa00:283,,
 2000-0130,2000,Primeira fase,,22,2000-07-15,,Chicago Fire,Tampa Bay Mutiny,0,0,,,,,,,RSSSF,rsssf:usa00:284,,asdet
 2000-0131,2000,Primeira fase,,22,2000-07-15,,San Jose Earthquakes,Colorado Rapids,1,2,,,,,,,RSSSF,rsssf:usa00:285,,
 2000-0132,2000,Primeira fase,,22,2000-07-15,,Los Angeles Galaxy,DC United,1,2,,,,,,,RSSSF,rsssf:usa00:286,,
-2000-0133,2000,Primeira fase,,22,2000-07-15,,Sporting Kansas City,New England Revolution,0,1,,,,,,,RSSSF,rsssf:usa00:289,,
-2000-0134,2000,Primeira fase,,22,2000-07-15,,FC Dallas,Miami Fusion,1,1,,,,,,,RSSSF,rsssf:usa00:290,,asdet
+2000-0133,2000,Primeira fase,,22,2000-07-19,,Sporting Kansas City,New England Revolution,0,1,,,,,,,RSSSF,rsssf:usa00:289,,
+2000-0134,2000,Primeira fase,,22,2000-07-19,,FC Dallas,Miami Fusion,1,1,,,,,,,RSSSF,rsssf:usa00:290,,asdet
 2000-0135,2000,Primeira fase,,23,2000-07-21,,Colorado Rapids,Chicago Fire,1,1,,,,,,,RSSSF,rsssf:usa00:294,,asdet
 2000-0136,2000,Primeira fase,,23,2000-07-22,,San Jose Earthquakes,New England Revolution,1,2,,,,,,,RSSSF,rsssf:usa00:296,,
 2000-0137,2000,Primeira fase,,23,2000-07-22,,New York Red Bulls,Miami Fusion,4,2,,,,,,,RSSSF,rsssf:usa00:297,,
@@ -549,7 +549,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0163,2000,Primeira fase,,28,2000-08-19,,New England Revolution,Tampa Bay Mutiny,2,1,,,,,,,RSSSF,rsssf:usa00:337,,
 2000-0164,2000,Primeira fase,,28,2000-08-19,,DC United,San Jose Earthquakes,0,1,,,,,,,RSSSF,rsssf:usa00:338,,
 2000-0165,2000,Primeira fase,,28,2000-08-20,,New York Red Bulls,Colorado Rapids,5,3,,,,,,,RSSSF,rsssf:usa00:340,,
-2000-0166,2000,Primeira fase,,28,2000-08-20,,New York Red Bulls,Sporting Kansas City,0,0,,,,,,,RSSSF,rsssf:usa00:343,,asdet
+2000-0166,2000,Primeira fase,,28,2000-08-23,,New York Red Bulls,Sporting Kansas City,0,0,,,,,,,RSSSF,rsssf:usa00:343,,asdet
 2000-0167,2000,Primeira fase,,29,2000-08-26,,New England Revolution,Columbus Crew,2,1,,,,,,,RSSSF,rsssf:usa00:346,,
 2000-0168,2000,Primeira fase,,29,2000-08-26,,Tampa Bay Mutiny,Chicago Fire,3,3,,,,,,,RSSSF,rsssf:usa00:347,,asdet
 2000-0169,2000,Primeira fase,,29,2000-08-26,,DC United,Miami Fusion,2,1,,,,,,,RSSSF,rsssf:usa00:348,,asdet
@@ -576,24 +576,24 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0190,2000,Primeira fase,,32,2000-09-09,,Tampa Bay Mutiny,Sporting Kansas City,2,2,,,,,,,RSSSF,rsssf:usa00:384,,asdet
 2000-0191,2000,Primeira fase,,32,2000-09-09,,Columbus Crew,Chicago Fire,2,3,,,,,,,RSSSF,rsssf:usa00:385,,
 2000-0192,2000,Primeira fase,,32,2000-09-09,,FC Dallas,San Jose Earthquakes,2,1,,,,,,,RSSSF,rsssf:usa00:386,,
-2000-0193,2000,Quartas de final,,32,2000-09-14,,Tampa Bay Mutiny,Los Angeles Galaxy,0,1,,,,,,,RSSSF,rsssf:usa00:416,,
-2000-0194,2000,Quartas de final,,32,2000-09-15,,New York Red Bulls,FC Dallas,2,1,,,,,,,RSSSF,rsssf:usa00:418,,asdet
-2000-0195,2000,Quartas de final,,32,2000-09-15,,Chicago Fire,New England Revolution,2,1,,,,,,,RSSSF,rsssf:usa00:419,,
-2000-0196,2000,Quartas de final,,32,2000-09-16,,Sporting Kansas City,Colorado Rapids,1,0,,,,,,,RSSSF,rsssf:usa00:421,,
-2000-0197,2000,Quartas de final,,32,2000-09-19,,New England Revolution,Chicago Fire,2,1,,,,,,,RSSSF,rsssf:usa00:425,,
-2000-0198,2000,Quartas de final,,32,2000-09-20,,FC Dallas,New York Red Bulls,1,2,,,,,,,RSSSF,rsssf:usa00:427,,
-2000-0199,2000,Quartas de final,,32,2000-09-20,,Colorado Rapids,Sporting Kansas City,0,0,,,,,,,RSSSF,rsssf:usa00:428,,asdet
-2000-0200,2000,Quartas de final,,32,2000-09-20,,Los Angeles Galaxy,Tampa Bay Mutiny,5,2,,,,,,,RSSSF,rsssf:usa00:429,,
-2000-0201,2000,Quartas de final,,32,2000-09-22,,Chicago Fire,New England Revolution,6,0,,,,,,,RSSSF,rsssf:usa00:433,,
-2000-0202,2000,Quartas de final,,32,2000-09-24,,Sporting Kansas City,Colorado Rapids,3,2,,,,,,,RSSSF,rsssf:usa00:435,,
-2000-0203,2000,Semifinal de conferência,,32,2000-09-26,,Chicago Fire,New York Red Bulls,3,0,,,,,,,RSSSF,rsssf:usa00:441,,
-2000-0204,2000,Semifinal de conferência,,32,2000-09-29,,Sporting Kansas City,Los Angeles Galaxy,0,0,,,,,,,RSSSF,rsssf:usa00:443,,asdet
-2000-0205,2000,Semifinal de conferência,,32,2000-09-30,,New York Red Bulls,Chicago Fire,2,0,,,,,,,RSSSF,rsssf:usa00:447,,
-2000-0206,2000,Semifinal de conferência,,32,2000-10-03,,Los Angeles Galaxy,Sporting Kansas City,2,1,,,,,,,RSSSF,rsssf:usa00:449,,asdet
-2000-0207,2000,Semifinal de conferência,,32,2000-10-03,,Chicago Fire,New York Red Bulls,3,2,,,,,,,RSSSF,rsssf:usa00:452,,
-2000-0208,2000,Semifinal de conferência,,32,2000-10-03,,Sporting Kansas City,Los Angeles Galaxy,1,0,,,,,,,RSSSF,rsssf:usa00:453,,
-2000-0209,2000,Semifinal de conferência,,32,2000-10-03,,Sporting Kansas City,Los Angeles Galaxy,1,0,,,,,,,RSSSF,rsssf:usa00:455,,
-2000-0210,2000,Final,,32,2000-10-03,,Sporting Kansas City,Chicago Fire,1,0,,,,,,,RSSSF,rsssf:usa00:459,,
+2000-0193,2000,Quartas de final,,,2000-09-14,,Tampa Bay Mutiny,Los Angeles Galaxy,0,1,,,,,,,RSSSF,rsssf:usa00:416,,
+2000-0194,2000,Quartas de final,,,2000-09-15,,New York Red Bulls,FC Dallas,2,1,,,,,,,RSSSF,rsssf:usa00:418,,asdet
+2000-0195,2000,Quartas de final,,,2000-09-15,,Chicago Fire,New England Revolution,2,1,,,,,,,RSSSF,rsssf:usa00:419,,
+2000-0196,2000,Quartas de final,,,2000-09-16,,Sporting Kansas City,Colorado Rapids,1,0,,,,,,,RSSSF,rsssf:usa00:421,,
+2000-0197,2000,Quartas de final,,,2000-09-19,,New England Revolution,Chicago Fire,2,1,,,,,,,RSSSF,rsssf:usa00:425,,
+2000-0198,2000,Quartas de final,,,2000-09-20,,FC Dallas,New York Red Bulls,1,2,,,,,,,RSSSF,rsssf:usa00:427,,
+2000-0199,2000,Quartas de final,,,2000-09-20,,Colorado Rapids,Sporting Kansas City,0,0,,,,,,,RSSSF,rsssf:usa00:428,,asdet
+2000-0200,2000,Quartas de final,,,2000-09-20,,Los Angeles Galaxy,Tampa Bay Mutiny,5,2,,,,,,,RSSSF,rsssf:usa00:429,,
+2000-0201,2000,Quartas de final,,,2000-09-22,,Chicago Fire,New England Revolution,6,0,,,,,,,RSSSF,rsssf:usa00:433,,
+2000-0202,2000,Quartas de final,,,2000-09-24,,Sporting Kansas City,Colorado Rapids,3,2,,,,,,,RSSSF,rsssf:usa00:435,,
+2000-0203,2000,Semifinal de conferência,,,2000-09-26,,Chicago Fire,New York Red Bulls,3,0,,,,,,,RSSSF,rsssf:usa00:441,,
+2000-0204,2000,Semifinal de conferência,,,2000-09-29,,Sporting Kansas City,Los Angeles Galaxy,0,0,,,,,,,RSSSF,rsssf:usa00:443,,asdet
+2000-0205,2000,Semifinal de conferência,,,2000-09-30,,New York Red Bulls,Chicago Fire,2,0,,,,,,,RSSSF,rsssf:usa00:447,,
+2000-0206,2000,Semifinal de conferência,,,2000-10-03,,Los Angeles Galaxy,Sporting Kansas City,2,1,,,,,,,RSSSF,rsssf:usa00:449,,asdet
+2000-0207,2000,Semifinal de conferência,,,2000-10-06,,Chicago Fire,New York Red Bulls,3,2,,,,,,,RSSSF,rsssf:usa00:452,,
+2000-0208,2000,Semifinal de conferência,,,2000-10-06,,Sporting Kansas City,Los Angeles Galaxy,1,0,,,,,,,RSSSF,rsssf:usa00:453,,
+2000-0209,2000,Semifinal de conferência,,,2000-10-06,,Sporting Kansas City,Los Angeles Galaxy,1,0,,,,,,,RSSSF,rsssf:usa00:455,,
+2000-0210,2000,Final,,,2000-10-15,,Sporting Kansas City,Chicago Fire,1,0,,,,,,,RSSSF,rsssf:usa00:459,,
 2001-0001,2001,Primeira fase,,1,2001-04-07,,Columbus Crew,Chicago Fire,1,1,,,,,,,RSSSF,rsssf:usa01:35,,
 2001-0002,2001,Primeira fase,,1,2001-04-07,,FC Dallas,Tampa Bay Mutiny,2,4,,,,,,,RSSSF,rsssf:usa01:36,,
 2001-0003,2001,Primeira fase,,1,2001-04-07,,DC United,Sporting Kansas City,3,2,,,,,,,RSSSF,rsssf:usa01:37,,
@@ -606,7 +606,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0010,2001,Primeira fase,,2,2001-04-14,,New England Revolution,Miami Fusion,0,1,,,,,,,RSSSF,rsssf:usa01:46,,
 2001-0011,2001,Primeira fase,,2,2001-04-14,,San Jose Earthquakes,FC Dallas,0,1,,,,,,,RSSSF,rsssf:usa01:47,,
 2001-0012,2001,Primeira fase,,2,2001-04-14,,Tampa Bay Mutiny,Columbus Crew,1,2,,,,,,,RSSSF,rsssf:usa01:48,,
-2001-0013,2001,Primeira fase,,2,2001-04-14,,Sporting Kansas City,Miami Fusion,2,1,,,,,,,RSSSF,rsssf:usa01:51,,
+2001-0013,2001,Primeira fase,,2,2001-04-18,,Sporting Kansas City,Miami Fusion,2,1,,,,,,,RSSSF,rsssf:usa01:51,,
 2001-0014,2001,Primeira fase,,3,2001-04-21,,Columbus Crew,Sporting Kansas City,0,3,,,,,,,RSSSF,rsssf:usa01:54,,
 2001-0015,2001,Primeira fase,,3,2001-04-21,,FC Dallas,Chicago Fire,3,2,,,,,,,RSSSF,rsssf:usa01:55,,
 2001-0016,2001,Primeira fase,,3,2001-04-21,,DC United,New England Revolution,2,1,,,,,,,RSSSF,rsssf:usa01:56,,
@@ -618,30 +618,30 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0022,2001,Primeira fase,,4,2001-04-28,,Miami Fusion,New England Revolution,1,0,,,,,,,RSSSF,rsssf:usa01:64,,
 2001-0023,2001,Primeira fase,,4,2001-04-28,,New York Red Bulls,FC Dallas,3,2,,,,,,,RSSSF,rsssf:usa01:65,,
 2001-0024,2001,Primeira fase,,4,2001-04-28,,Tampa Bay Mutiny,Chicago Fire,0,1,,,,,,,RSSSF,rsssf:usa01:66,,
-2001-0025,2001,Primeira fase,,4,2001-04-28,,New York Red Bulls,Sporting Kansas City,4,1,,,,,,,RSSSF,rsssf:usa01:69,,
+2001-0025,2001,Primeira fase,,4,2001-05-02,,New York Red Bulls,Sporting Kansas City,4,1,,,,,,,RSSSF,rsssf:usa01:69,,
 2001-0026,2001,Primeira fase,,5,2001-05-05,,Chicago Fire,Tampa Bay Mutiny,2,0,,,,,,,RSSSF,rsssf:usa01:72,,
 2001-0027,2001,Primeira fase,,5,2001-05-05,,Columbus Crew,Miami Fusion,0,0,,,,,,,RSSSF,rsssf:usa01:73,,
 2001-0028,2001,Primeira fase,,5,2001-05-05,,FC Dallas,Colorado Rapids,0,1,,,,,,,RSSSF,rsssf:usa01:74,,
 2001-0029,2001,Primeira fase,,5,2001-05-05,,Los Angeles Galaxy,Sporting Kansas City,2,1,,,,,,,RSSSF,rsssf:usa01:75,,
 2001-0030,2001,Primeira fase,,5,2001-05-05,,New York Red Bulls,DC United,3,2,,,,,,,RSSSF,rsssf:usa01:76,,
 2001-0031,2001,Primeira fase,,5,2001-05-05,,San Jose Earthquakes,New England Revolution,3,2,,,,,,,RSSSF,rsssf:usa01:77,,
-2001-0032,2001,Primeira fase,,5,2001-05-05,,DC United,New England Revolution,5,0,,,,,,,RSSSF,rsssf:usa01:80,,
-2001-0033,2001,Primeira fase,,5,2001-05-05,,Tampa Bay Mutiny,Los Angeles Galaxy,4,4,,,,,,,RSSSF,rsssf:usa01:81,,
+2001-0032,2001,Primeira fase,,5,2001-05-09,,DC United,New England Revolution,5,0,,,,,,,RSSSF,rsssf:usa01:80,,
+2001-0033,2001,Primeira fase,,5,2001-05-09,,Tampa Bay Mutiny,Los Angeles Galaxy,4,4,,,,,,,RSSSF,rsssf:usa01:81,,
 2001-0034,2001,Primeira fase,,6,2001-05-12,,Colorado Rapids,Tampa Bay Mutiny,2,1,,,,,,,RSSSF,rsssf:usa01:84,,
 2001-0035,2001,Primeira fase,,6,2001-05-12,,FC Dallas,Columbus Crew,4,0,,,,,,,RSSSF,rsssf:usa01:85,,
 2001-0036,2001,Primeira fase,,6,2001-05-12,,DC United,San Jose Earthquakes,2,3,,,,,,,RSSSF,rsssf:usa01:86,,
 2001-0037,2001,Primeira fase,,6,2001-05-12,,New England Revolution,Chicago Fire,2,1,,,,,,,RSSSF,rsssf:usa01:87,,
 2001-0038,2001,Primeira fase,,6,2001-05-12,,New York Red Bulls,Los Angeles Galaxy,2,0,,,,,,,RSSSF,rsssf:usa01:88,,
-2001-0039,2001,Primeira fase,,6,2001-05-12,,New England Revolution,Columbus Crew,2,1,,,,,,,RSSSF,rsssf:usa01:91,,
-2001-0040,2001,Primeira fase,,6,2001-05-12,,New York Red Bulls,Colorado Rapids,1,0,,,,,,,RSSSF,rsssf:usa01:92,,
+2001-0039,2001,Primeira fase,,6,2001-05-16,,New England Revolution,Columbus Crew,2,1,,,,,,,RSSSF,rsssf:usa01:91,,
+2001-0040,2001,Primeira fase,,6,2001-05-16,,New York Red Bulls,Colorado Rapids,1,0,,,,,,,RSSSF,rsssf:usa01:92,,
 2001-0041,2001,Primeira fase,,7,2001-05-19,,Chicago Fire,Sporting Kansas City,2,0,,,,,,,RSSSF,rsssf:usa01:95,,
 2001-0042,2001,Primeira fase,,7,2001-05-19,,Colorado Rapids,New England Revolution,0,1,,,,,,,RSSSF,rsssf:usa01:96,,
 2001-0043,2001,Primeira fase,,7,2001-05-19,,Columbus Crew,DC United,2,1,,,,,,,RSSSF,rsssf:usa01:97,,
 2001-0044,2001,Primeira fase,,7,2001-05-19,,Los Angeles Galaxy,FC Dallas,0,0,,,,,,,RSSSF,rsssf:usa01:98,,
 2001-0045,2001,Primeira fase,,7,2001-05-19,,Miami Fusion,Tampa Bay Mutiny,3,1,,,,,,,RSSSF,rsssf:usa01:99,,
 2001-0046,2001,Primeira fase,,7,2001-05-19,,San Jose Earthquakes,New York Red Bulls,2,0,,,,,,,RSSSF,rsssf:usa01:100,,
-2001-0047,2001,Primeira fase,,7,2001-05-19,,Colorado Rapids,Miami Fusion,0,1,,,,,,,RSSSF,rsssf:usa01:103,,
-2001-0048,2001,Primeira fase,,7,2001-05-19,,FC Dallas,San Jose Earthquakes,0,2,,,,,,,RSSSF,rsssf:usa01:104,,
+2001-0047,2001,Primeira fase,,7,2001-05-23,,Colorado Rapids,Miami Fusion,0,1,,,,,,,RSSSF,rsssf:usa01:103,,
+2001-0048,2001,Primeira fase,,7,2001-05-23,,FC Dallas,San Jose Earthquakes,0,2,,,,,,,RSSSF,rsssf:usa01:104,,
 2001-0049,2001,Primeira fase,,8,2001-05-24,,Sporting Kansas City,New York Red Bulls,1,0,,,,,,,RSSSF,rsssf:usa01:108,,
 2001-0050,2001,Primeira fase,,8,2001-05-26,,Chicago Fire,San Jose Earthquakes,1,1,,,,,,,RSSSF,rsssf:usa01:110,,
 2001-0051,2001,Primeira fase,,8,2001-05-26,,Columbus Crew,Colorado Rapids,3,3,,,,,,,RSSSF,rsssf:usa01:111,,
@@ -656,20 +656,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0060,2001,Primeira fase,,10,2001-06-02,,DC United,Chicago Fire,1,2,,,,,,,RSSSF,rsssf:usa01:125,,
 2001-0061,2001,Primeira fase,,10,2001-06-02,,Tampa Bay Mutiny,Sporting Kansas City,1,2,,,,,,,RSSSF,rsssf:usa01:126,,
 2001-0062,2001,Primeira fase,,10,2001-06-03,,New England Revolution,New York Red Bulls,1,1,,,,,,,RSSSF,rsssf:usa01:128,,
-2001-0063,2001,Primeira fase,,10,2001-06-03,,Tampa Bay Mutiny,FC Dallas,0,1,,,,,,,RSSSF,rsssf:usa01:131,,
+2001-0063,2001,Primeira fase,,10,2001-06-06,,Tampa Bay Mutiny,FC Dallas,0,1,,,,,,,RSSSF,rsssf:usa01:131,,
 2001-0064,2001,Primeira fase,,11,2001-06-09,,Chicago Fire,Columbus Crew,1,0,,,,,,,RSSSF,rsssf:usa01:134,,
 2001-0065,2001,Primeira fase,,11,2001-06-09,,FC Dallas,DC United,3,0,,,,,,,RSSSF,rsssf:usa01:135,,
 2001-0066,2001,Primeira fase,,11,2001-06-09,,Miami Fusion,Sporting Kansas City,5,1,,,,,,,RSSSF,rsssf:usa01:136,,
 2001-0067,2001,Primeira fase,,11,2001-06-09,,New England Revolution,Tampa Bay Mutiny,3,0,,,,,,,RSSSF,rsssf:usa01:137,,
 2001-0068,2001,Primeira fase,,11,2001-06-09,,San Jose Earthquakes,Los Angeles Galaxy,3,1,,,,,,,RSSSF,rsssf:usa01:138,,
-2001-0069,2001,Primeira fase,,11,2001-06-09,,DC United,New York Red Bulls,2,1,,,,,,,RSSSF,rsssf:usa01:141,,
-2001-0070,2001,Primeira fase,,11,2001-06-09,,Los Angeles Galaxy,Sporting Kansas City,4,0,,,,,,,RSSSF,rsssf:usa01:142,,
+2001-0069,2001,Primeira fase,,11,2001-06-13,,DC United,New York Red Bulls,2,1,,,,,,,RSSSF,rsssf:usa01:141,,
+2001-0070,2001,Primeira fase,,11,2001-06-13,,Los Angeles Galaxy,Sporting Kansas City,4,0,,,,,,,RSSSF,rsssf:usa01:142,,
 2001-0071,2001,Primeira fase,,12,2001-06-16,,Colorado Rapids,FC Dallas,3,6,,,,,,,RSSSF,rsssf:usa01:145,,
 2001-0072,2001,Primeira fase,,12,2001-06-16,,Columbus Crew,Tampa Bay Mutiny,6,1,,,,,,,RSSSF,rsssf:usa01:146,,
 2001-0073,2001,Primeira fase,,12,2001-06-16,,Sporting Kansas City,DC United,0,3,,,,,,,RSSSF,rsssf:usa01:147,,
 2001-0074,2001,Primeira fase,,12,2001-06-16,,Miami Fusion,Los Angeles Galaxy,3,3,,,,,,,RSSSF,rsssf:usa01:148,,
 2001-0075,2001,Primeira fase,,12,2001-06-16,,New York Red Bulls,San Jose Earthquakes,0,0,,,,,,,RSSSF,rsssf:usa01:149,,
-2001-0076,2001,Primeira fase,,12,2001-06-16,,New England Revolution,Colorado Rapids,3,3,,,,,,,RSSSF,rsssf:usa01:152,,
+2001-0076,2001,Primeira fase,,12,2001-06-20,,New England Revolution,Colorado Rapids,3,3,,,,,,,RSSSF,rsssf:usa01:152,,
 2001-0077,2001,Primeira fase,,13,2001-06-23,,Chicago Fire,New England Revolution,1,1,,,,,,,RSSSF,rsssf:usa01:155,,
 2001-0078,2001,Primeira fase,,13,2001-06-23,,FC Dallas,Columbus Crew,1,2,,,,,,,RSSSF,rsssf:usa01:156,,
 2001-0079,2001,Primeira fase,,13,2001-06-23,,Los Angeles Galaxy,New York Red Bulls,2,0,,,,,,,RSSSF,rsssf:usa01:157,,
@@ -716,7 +716,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0120,2001,Primeira fase,,20,2001-08-04,,New England Revolution,FC Dallas,5,1,,,,,,,RSSSF,rsssf:usa01:218,,
 2001-0121,2001,Primeira fase,,20,2001-08-04,,New York Red Bulls,Miami Fusion,2,1,,,,,,,RSSSF,rsssf:usa01:219,,
 2001-0122,2001,Primeira fase,,20,2001-08-04,,Tampa Bay Mutiny,San Jose Earthquakes,2,0,,,,,,,RSSSF,rsssf:usa01:220,,
-2001-0123,2001,Primeira fase,,20,2001-08-04,,New England Revolution,San Jose Earthquakes,1,5,,,,,,,RSSSF,rsssf:usa01:223,,
+2001-0123,2001,Primeira fase,,20,2001-08-08,,New England Revolution,San Jose Earthquakes,1,5,,,,,,,RSSSF,rsssf:usa01:223,,
 2001-0124,2001,Primeira fase,,21,2001-08-11,,Chicago Fire,Tampa Bay Mutiny,3,1,,,,,,,RSSSF,rsssf:usa01:227,,
 2001-0125,2001,Primeira fase,,21,2001-08-11,,FC Dallas,New York Red Bulls,3,0,,,,,,,RSSSF,rsssf:usa01:228,,
 2001-0126,2001,Primeira fase,,21,2001-08-11,,Los Angeles Galaxy,DC United,1,0,,,,,,,RSSSF,rsssf:usa01:229,,
@@ -739,8 +739,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0143,2001,Primeira fase,,24,2001-08-25,,Miami Fusion,New York Red Bulls,2,3,,,,,,,RSSSF,rsssf:usa01:256,,
 2001-0144,2001,Primeira fase,,24,2001-08-25,,FC Dallas,Sporting Kansas City,3,0,,,,,,,RSSSF,rsssf:usa01:257,,
 2001-0145,2001,Primeira fase,,24,2001-08-26,,Tampa Bay Mutiny,New England Revolution,0,0,,,,,,,RSSSF,rsssf:usa01:259,,
-2001-0146,2001,Primeira fase,,24,2001-08-26,,Tampa Bay Mutiny,FC Dallas,2,3,,,,,,,RSSSF,rsssf:usa01:262,,
-2001-0147,2001,Primeira fase,,24,2001-08-26,,Chicago Fire,Columbus Crew,2,1,,,,,,,RSSSF,rsssf:usa01:263,,
+2001-0146,2001,Primeira fase,,24,2001-08-29,,Tampa Bay Mutiny,FC Dallas,2,3,,,,,,,RSSSF,rsssf:usa01:262,,
+2001-0147,2001,Primeira fase,,24,2001-08-29,,Chicago Fire,Columbus Crew,2,1,,,,,,,RSSSF,rsssf:usa01:263,,
 2001-0148,2001,Primeira fase,,25,2001-09-01,,Los Angeles Galaxy,Colorado Rapids,3,2,,,,,,,RSSSF,rsssf:usa01:266,,
 2001-0149,2001,Primeira fase,,25,2001-09-01,,San Jose Earthquakes,Sporting Kansas City,3,0,,,,,,,RSSSF,rsssf:usa01:267,,
 2001-0150,2001,Primeira fase,,25,2001-09-01,,DC United,Tampa Bay Mutiny,5,1,,,,,,,RSSSF,rsssf:usa01:268,,
@@ -762,24 +762,24 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0166,2001,Primeira fase,,28,2001-09-15,,FC Dallas,Chicago Fire,,,,,n/p,,,,RSSSF,rsssf:usa01:294,,
 2001-0167,2001,Primeira fase,,28,2001-09-16,,Sporting Kansas City,Colorado Rapids,,,,,n/p,,,,RSSSF,rsssf:usa01:296,,
 2001-0168,2001,Primeira fase,,28,2001-09-16,,San Jose Earthquakes,Los Angeles Galaxy,,,,,n/p,,,,RSSSF,rsssf:usa01:297,,
-2001-0169,2001,Quartas de final,,28,2001-09-20,,Chicago Fire,FC Dallas,2,0,,,,,,,RSSSF,rsssf:usa01:325,,
-2001-0170,2001,Quartas de final,,28,2001-09-22,,Miami Fusion,Sporting Kansas City,2,0,,,,,,,RSSSF,rsssf:usa01:327,,
-2001-0171,2001,Quartas de final,,28,2001-09-22,,Columbus Crew,San Jose Earthquakes,1,3,,,,,,,RSSSF,rsssf:usa01:328,,
-2001-0172,2001,Quartas de final,,28,2001-09-23,,Los Angeles Galaxy,New York Red Bulls,1,1,,,,,,,RSSSF,rsssf:usa01:330,,
-2001-0173,2001,Quartas de final,,28,2001-09-23,,FC Dallas,Chicago Fire,1,1,,,,,,,RSSSF,rsssf:usa01:334,,
-2001-0174,2001,Quartas de final,,28,2001-09-26,,San Jose Earthquakes,Columbus Crew,3,0,,,,,,,RSSSF,rsssf:usa01:336,,
-2001-0175,2001,Quartas de final,,28,2001-09-26,,New York Red Bulls,Los Angeles Galaxy,4,1,,,,,,,RSSSF,rsssf:usa01:337,,
-2001-0176,2001,Quartas de final,,28,2001-09-26,,Sporting Kansas City,Miami Fusion,3,0,,,,,,,RSSSF,rsssf:usa01:338,,
-2001-0177,2001,Quartas de final,,28,2001-09-26,,Los Angeles Galaxy,New York Red Bulls,3,2,,,,,,,RSSSF,rsssf:usa01:341,,
-2001-0178,2001,Quartas de final,,28,2001-09-26,,Miami Fusion,Sporting Kansas City,2,1,,,,,,,RSSSF,rsssf:usa01:342,,
-2001-0179,2001,Quartas de final,,28,2001-09-26,,Chicago Fire,FC Dallas,2,0,,,,,,,RSSSF,rsssf:usa01:343,,
-2001-0180,2001,Semifinal de conferência,,28,2001-09-26,,Miami Fusion,San Jose Earthquakes,1,0,,,,,,,RSSSF,rsssf:usa01:348,,
-2001-0181,2001,Semifinal de conferência,,28,2001-09-26,,Chicago Fire,Los Angeles Galaxy,1,1,,,,,,,RSSSF,rsssf:usa01:349,,
-2001-0182,2001,Semifinal de conferência,,28,2001-10-13,,Los Angeles Galaxy,Chicago Fire,1,0,,,,,,,RSSSF,rsssf:usa01:353,,
-2001-0183,2001,Semifinal de conferência,,28,2001-10-14,,San Jose Earthquakes,Miami Fusion,4,0,,,,,,,RSSSF,rsssf:usa01:355,,
-2001-0184,2001,Semifinal de conferência,,28,2001-10-14,,Miami Fusion,San Jose Earthquakes,0,1,,,,,,,RSSSF,rsssf:usa01:358,,
-2001-0185,2001,Semifinal de conferência,,28,2001-10-14,,Chicago Fire,Los Angeles Galaxy,1,2,,,,,,,RSSSF,rsssf:usa01:359,,
-2001-0186,2001,Semifinal de conferência,,28,2001-10-14,,Los Angeles Galaxy,San Jose Earthquakes,1,2,,,,,,,RSSSF,rsssf:usa01:362,,aet
+2001-0169,2001,Quartas de final,,,2001-09-20,,Chicago Fire,FC Dallas,2,0,,,,,,,RSSSF,rsssf:usa01:325,,
+2001-0170,2001,Quartas de final,,,2001-09-22,,Miami Fusion,Sporting Kansas City,2,0,,,,,,,RSSSF,rsssf:usa01:327,,
+2001-0171,2001,Quartas de final,,,2001-09-22,,Columbus Crew,San Jose Earthquakes,1,3,,,,,,,RSSSF,rsssf:usa01:328,,
+2001-0172,2001,Quartas de final,,,2001-09-23,,Los Angeles Galaxy,New York Red Bulls,1,1,,,,,,,RSSSF,rsssf:usa01:330,,
+2001-0173,2001,Quartas de final,,,2001-09-23,,FC Dallas,Chicago Fire,1,1,,,,,,,RSSSF,rsssf:usa01:334,,
+2001-0174,2001,Quartas de final,,,2001-09-26,,San Jose Earthquakes,Columbus Crew,3,0,,,,,,,RSSSF,rsssf:usa01:336,,
+2001-0175,2001,Quartas de final,,,2001-09-26,,New York Red Bulls,Los Angeles Galaxy,4,1,,,,,,,RSSSF,rsssf:usa01:337,,
+2001-0176,2001,Quartas de final,,,2001-09-26,,Sporting Kansas City,Miami Fusion,3,0,,,,,,,RSSSF,rsssf:usa01:338,,
+2001-0177,2001,Quartas de final,,,2001-09-29,,Los Angeles Galaxy,New York Red Bulls,3,2,,,,,,,RSSSF,rsssf:usa01:341,,
+2001-0178,2001,Quartas de final,,,2001-09-29,,Miami Fusion,Sporting Kansas City,2,1,,,,,,,RSSSF,rsssf:usa01:342,,
+2001-0179,2001,Quartas de final,,,2001-09-29,,Chicago Fire,FC Dallas,2,0,,,,,,,RSSSF,rsssf:usa01:343,,
+2001-0180,2001,Semifinal de conferência,,,2001-10-10,,Miami Fusion,San Jose Earthquakes,1,0,,,,,,,RSSSF,rsssf:usa01:348,,
+2001-0181,2001,Semifinal de conferência,,,2001-10-10,,Chicago Fire,Los Angeles Galaxy,1,1,,,,,,,RSSSF,rsssf:usa01:349,,
+2001-0182,2001,Semifinal de conferência,,,2001-10-13,,Los Angeles Galaxy,Chicago Fire,1,0,,,,,,,RSSSF,rsssf:usa01:353,,
+2001-0183,2001,Semifinal de conferência,,,2001-10-14,,San Jose Earthquakes,Miami Fusion,4,0,,,,,,,RSSSF,rsssf:usa01:355,,
+2001-0184,2001,Semifinal de conferência,,,2001-10-17,,Miami Fusion,San Jose Earthquakes,0,1,,,,,,,RSSSF,rsssf:usa01:358,,
+2001-0185,2001,Semifinal de conferência,,,2001-10-17,,Chicago Fire,Los Angeles Galaxy,1,2,,,,,,,RSSSF,rsssf:usa01:359,,
+2001-0186,2001,Semifinal de conferência,,,2001-10-21,,Los Angeles Galaxy,San Jose Earthquakes,1,2,,,,,,,RSSSF,rsssf:usa01:362,,aet
 2002-0001,2002,Primeira fase,,1,2002-03-23,,Columbus Crew,Chicago Fire,0,2,,,,,,,RSSSF,rsssf:usa02:50,,
 2002-0002,2002,Primeira fase,,1,2002-03-23,19:30,New York Red Bulls,New England Revolution,3,1,,,,,,,RSSSF,rsssf:usa02:51 espn:45740,,
 2002-0003,2002,Primeira fase,,1,2002-03-23,,Sporting Kansas City,Colorado Rapids,1,1,,,,,,,RSSSF,rsssf:usa02:52,,aet
@@ -820,7 +820,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0038,2002,Primeira fase,,8,2002-05-18,19:30,Columbus Crew,San Jose Earthquakes,2,0,,,,,,,RSSSF,rsssf:usa02:109 espn:47729,,
 2002-0039,2002,Primeira fase,,8,2002-05-18,20:00,Sporting Kansas City,Los Angeles Galaxy,2,1,,,,,,,RSSSF,rsssf:usa02:110 espn:47730,,
 2002-0040,2002,Primeira fase,,8,2002-05-19,,New England Revolution,Chicago Fire,1,3,,,,,,,RSSSF,rsssf:usa02:112,,
-2002-0041,2002,Primeira fase,,8,2002-05-19,21:00,Colorado Rapids,New England Revolution,5,2,,,,,,,RSSSF,rsssf:usa02:115 espn:47732,,
+2002-0041,2002,Primeira fase,,8,2002-05-22,21:00,Colorado Rapids,New England Revolution,5,2,,,,,,,RSSSF,rsssf:usa02:115 espn:47732,,
 2002-0042,2002,Primeira fase,,9,2002-05-25,19:30,New England Revolution,Los Angeles Galaxy,3,2,,,,,,,RSSSF,rsssf:usa02:119 espn:47735,,
 2002-0043,2002,Primeira fase,,9,2002-05-25,,New York Red Bulls,Sporting Kansas City,1,1,,,,,,,RSSSF,rsssf:usa02:120,,aet
 2002-0044,2002,Primeira fase,,9,2002-05-25,,Columbus Crew,FC Dallas,1,1,,,,,,,RSSSF,rsssf:usa02:121,,aet
@@ -833,19 +833,19 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0051,2002,Primeira fase,,11,2002-06-08,16:00,Los Angeles Galaxy,Chicago Fire,1,0,,,,,,,RSSSF,rsssf:usa02:135 espn:47741,,
 2002-0052,2002,Primeira fase,,11,2002-06-08,19:30,DC United,New England Revolution,3,2,,,,,,,RSSSF,rsssf:usa02:136 espn:47742,,
 2002-0053,2002,Primeira fase,,11,2002-06-08,20:30,FC Dallas,Colorado Rapids,4,1,,,,,,,RSSSF,rsssf:usa02:137 espn:47743,,
-2002-0054,2002,Primeira fase,,11,2002-06-08,,New England Revolution,Columbus Crew,1,2,,,,,,,RSSSF,rsssf:usa02:140,,aet
+2002-0054,2002,Primeira fase,,11,2002-06-12,,New England Revolution,Columbus Crew,1,2,,,,,,,RSSSF,rsssf:usa02:140,,aet
 2002-0055,2002,Primeira fase,,12,2002-06-15,16:00,New York Red Bulls,Los Angeles Galaxy,5,0,,,,,,,RSSSF,rsssf:usa02:143 espn:47746,,
 2002-0056,2002,Primeira fase,,12,2002-06-15,19:30,Columbus Crew,San Jose Earthquakes,2,1,,,,,,,RSSSF,rsssf:usa02:144 espn:47747,,
 2002-0057,2002,Primeira fase,,12,2002-06-15,20:00,Sporting Kansas City,DC United,2,0,,,,,,,RSSSF,rsssf:usa02:145 espn:47748,,
 2002-0058,2002,Primeira fase,,12,2002-06-15,20:30,Chicago Fire,FC Dallas,1,3,,,,,,,RSSSF,rsssf:usa02:146 espn:47749,,
 2002-0059,2002,Primeira fase,,12,2002-06-15,21:00,Colorado Rapids,New England Revolution,1,2,,,,,,,RSSSF,rsssf:usa02:147 espn:47750,,
-2002-0060,2002,Primeira fase,,12,2002-06-15,19:30,DC United,Colorado Rapids,2,0,,,,,,,RSSSF,rsssf:usa02:150 espn:47752,,
-2002-0061,2002,Primeira fase,,12,2002-06-15,,Columbus Crew,Sporting Kansas City,1,1,,,,,,,RSSSF,rsssf:usa02:151,,aet
+2002-0060,2002,Primeira fase,,12,2002-06-19,19:30,DC United,Colorado Rapids,2,0,,,,,,,RSSSF,rsssf:usa02:150 espn:47752,,
+2002-0061,2002,Primeira fase,,12,2002-06-19,,Columbus Crew,Sporting Kansas City,1,1,,,,,,,RSSSF,rsssf:usa02:151,,aet
 2002-0062,2002,Primeira fase,,13,2002-06-22,22:00,San Jose Earthquakes,Colorado Rapids,4,0,,,,,,,RSSSF,rsssf:usa02:154 espn:47756,,
 2002-0063,2002,Primeira fase,,13,2002-06-22,22:00,Los Angeles Galaxy,FC Dallas,3,0,,,,,,,RSSSF,rsssf:usa02:155 espn:47755,,
 2002-0064,2002,Primeira fase,,13,2002-06-22,,Chicago Fire,New York Red Bulls,0,1,,,,,,,RSSSF,rsssf:usa02:156,,
 2002-0065,2002,Primeira fase,,13,2002-06-22,20:00,Sporting Kansas City,New England Revolution,3,2,,,,,,,RSSSF,rsssf:usa02:157 espn:47754,,
-2002-0066,2002,Primeira fase,,13,2002-06-22,19:30,New York Red Bulls,Colorado Rapids,0,1,,,,,,,RSSSF,rsssf:usa02:160 espn:47757,,
+2002-0066,2002,Primeira fase,,13,2002-06-26,19:30,New York Red Bulls,Colorado Rapids,0,1,,,,,,,RSSSF,rsssf:usa02:160 espn:47757,,
 2002-0067,2002,Primeira fase,,14,2002-06-29,22:00,San Jose Earthquakes,Sporting Kansas City,2,1,,,,,,,RSSSF,rsssf:usa02:163 espn:47761,,
 2002-0068,2002,Primeira fase,,14,2002-06-29,,New England Revolution,New York Red Bulls,0,2,,,,,,,RSSSF,rsssf:usa02:164,,
 2002-0069,2002,Primeira fase,,14,2002-06-29,19:30,DC United,Los Angeles Galaxy,1,0,,,,,,,RSSSF,rsssf:usa02:165 espn:47758,,aet
@@ -886,20 +886,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0104,2002,Primeira fase,,22,2002-08-10,16:00,FC Dallas,Chicago Fire,3,1,,,,,,,RSSSF,rsssf:usa02:218 espn:47795,,
 2002-0105,2002,Primeira fase,,22,2002-08-10,,DC United,Sporting Kansas City,0,0,,,,,,,RSSSF,rsssf:usa02:219,,aet
 2002-0106,2002,Primeira fase,,22,2002-08-10,21:00,Colorado Rapids,Columbus Crew,2,1,,,,,,,RSSSF,rsssf:usa02:220 espn:47797,,
-2002-0107,2002,Primeira fase,,22,2002-08-10,19:30,Columbus Crew,Los Angeles Galaxy,3,2,,,,,,,RSSSF,rsssf:usa02:223 espn:47799,,
-2002-0108,2002,Primeira fase,,22,2002-08-10,20:30,Chicago Fire,Sporting Kansas City,5,1,,,,,,,RSSSF,rsssf:usa02:224 espn:47800,,
+2002-0107,2002,Primeira fase,,22,2002-08-14,19:30,Columbus Crew,Los Angeles Galaxy,3,2,,,,,,,RSSSF,rsssf:usa02:223 espn:47799,,
+2002-0108,2002,Primeira fase,,22,2002-08-14,20:30,Chicago Fire,Sporting Kansas City,5,1,,,,,,,RSSSF,rsssf:usa02:224 espn:47800,,
 2002-0109,2002,Primeira fase,,23,2002-08-17,22:00,Los Angeles Galaxy,Colorado Rapids,4,0,,,,,,,RSSSF,rsssf:usa02:228 espn:47804,,
 2002-0110,2002,Primeira fase,,23,2002-08-17,,San Jose Earthquakes,DC United,2,2,,,,,,,RSSSF,rsssf:usa02:229,,aet
 2002-0111,2002,Primeira fase,,23,2002-08-17,,New York Red Bulls,FC Dallas,1,3,,,,,,,RSSSF,rsssf:usa02:230,,
 2002-0112,2002,Primeira fase,,23,2002-08-18,,New England Revolution,Chicago Fire,0,2,,,,,,,RSSSF,rsssf:usa02:232,,
 2002-0113,2002,Primeira fase,,23,2002-08-18,,Sporting Kansas City,Columbus Crew,0,4,,,,,,,RSSSF,rsssf:usa02:233,,
-2002-0114,2002,Primeira fase,,23,2002-08-18,22:00,Los Angeles Galaxy,Sporting Kansas City,2,1,,,,,,,RSSSF,rsssf:usa02:236 espn:47806,,
-2002-0115,2002,Primeira fase,,23,2002-08-18,22:00,San Jose Earthquakes,FC Dallas,3,1,,,,,,,RSSSF,rsssf:usa02:237 espn:47807,,
+2002-0114,2002,Primeira fase,,23,2002-08-21,22:00,Los Angeles Galaxy,Sporting Kansas City,2,1,,,,,,,RSSSF,rsssf:usa02:236 espn:47806,,
+2002-0115,2002,Primeira fase,,23,2002-08-21,22:00,San Jose Earthquakes,FC Dallas,3,1,,,,,,,RSSSF,rsssf:usa02:237 espn:47807,,
 2002-0116,2002,Primeira fase,,24,2002-08-24,16:00,Colorado Rapids,San Jose Earthquakes,3,0,,,,,,,RSSSF,rsssf:usa02:241 espn:47808,,
 2002-0117,2002,Primeira fase,,24,2002-08-24,20:30,FC Dallas,Los Angeles Galaxy,1,0,,,,,,,RSSSF,rsssf:usa02:242 espn:47810,,aet
 2002-0118,2002,Primeira fase,,24,2002-08-24,20:30,Chicago Fire,New England Revolution,1,2,,,,,,,RSSSF,rsssf:usa02:243 espn:47809,,
 2002-0119,2002,Primeira fase,,24,2002-08-25,16:00,New York Red Bulls,DC United,1,0,,,,,,,RSSSF,rsssf:usa02:245 espn:47811,,
-2002-0120,2002,Primeira fase,,24,2002-08-25,19:30,New England Revolution,Colorado Rapids,3,1,,,,,,,RSSSF,rsssf:usa02:248 espn:47812,,
+2002-0120,2002,Primeira fase,,24,2002-08-28,19:30,New England Revolution,Colorado Rapids,3,1,,,,,,,RSSSF,rsssf:usa02:248 espn:47812,,
 2002-0121,2002,Primeira fase,,25,2002-08-31,22:00,Los Angeles Galaxy,New York Red Bulls,3,0,,,,,,,RSSSF,rsssf:usa02:252 espn:47816,,
 2002-0122,2002,Primeira fase,,25,2002-08-31,,Columbus Crew,New England Revolution,0,0,,,,,,,RSSSF,rsssf:usa02:253,,aet
 2002-0123,2002,Primeira fase,,25,2002-08-31,19:30,DC United,San Jose Earthquakes,4,2,,,,,,,RSSSF,rsssf:usa02:254 espn:47814,,
@@ -909,7 +909,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0127,2002,Primeira fase,,26,2002-09-07,22:00,San Jose Earthquakes,Columbus Crew,4,3,,,,,,,RSSSF,rsssf:usa02:263 espn:47821,,aet
 2002-0128,2002,Primeira fase,,26,2002-09-07,19:30,New England Revolution,DC United,3,0,,,,,,,RSSSF,rsssf:usa02:264 espn:47819,,
 2002-0129,2002,Primeira fase,,26,2002-09-07,,Chicago Fire,Los Angeles Galaxy,1,2,,,,,,,RSSSF,rsssf:usa02:265,,
-2002-0130,2002,Primeira fase,,26,2002-09-07,,New York Red Bulls,DC United,0,1,,,,,,,RSSSF,rsssf:usa02:268,,
+2002-0130,2002,Primeira fase,,26,2002-09-12,,New York Red Bulls,DC United,0,1,,,,,,,RSSSF,rsssf:usa02:268,,
 2002-0131,2002,Primeira fase,,27,2002-09-14,23:00,Los Angeles Galaxy,San Jose Earthquakes,1,0,,,,,,,RSSSF,rsssf:usa02:271 espn:47826,,
 2002-0132,2002,Primeira fase,,27,2002-09-14,19:30,Columbus Crew,Chicago Fire,2,0,,,,,,,RSSSF,rsssf:usa02:272 espn:47823,,
 2002-0133,2002,Primeira fase,,27,2002-09-14,19:30,DC United,New York Red Bulls,2,1,,,,,,,RSSSF,rsssf:usa02:273 espn:47822,,
@@ -920,23 +920,23 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0138,2002,Primeira fase,,28,2002-09-21,,San Jose Earthquakes,Los Angeles Galaxy,0,1,,,,,,,RSSSF,rsssf:usa02:283,,
 2002-0139,2002,Primeira fase,,28,2002-09-21,19:30,New England Revolution,New York Red Bulls,3,0,,,,,,,RSSSF,rsssf:usa02:284 espn:47828,,
 2002-0140,2002,Primeira fase,,28,2002-09-22,16:00,Chicago Fire,Columbus Crew,2,1,,,,,,,RSSSF,rsssf:usa02:286 espn:47831,,
-2002-0141,2002,Quartas de final,,28,2002-09-25,20:30,FC Dallas,Colorado Rapids,4,2,,,,,,,RSSSF,rsssf:usa02:329 espn:66702,,
-2002-0142,2002,Quartas de final,,28,2002-09-25,22:00,San Jose Earthquakes,Columbus Crew,1,2,,,,,,,RSSSF,rsssf:usa02:330 espn:66703,,
-2002-0143,2002,Quartas de final,,28,2002-09-25,19:30,Los Angeles Galaxy,Sporting Kansas City,3,2,,,,,,,RSSSF,rsssf:usa02:331 espn:66704,,asdet
-2002-0144,2002,Quartas de final,,28,2002-09-26,19:30,New England Revolution,Chicago Fire,2,0,,,,,,,RSSSF,rsssf:usa02:333 espn:66705,,
-2002-0145,2002,Quartas de final,,28,2002-09-28,19:30,Columbus Crew,San Jose Earthquakes,2,1,,,,,,,RSSSF,rsssf:usa02:337 espn:66706,,
-2002-0146,2002,Quartas de final,,28,2002-09-28,20:00,Sporting Kansas City,Los Angeles Galaxy,4,1,,,,,,,RSSSF,rsssf:usa02:338 espn:66707,,
-2002-0147,2002,Quartas de final,,28,2002-09-28,21:00,Colorado Rapids,FC Dallas,1,0,,,,,,,RSSSF,rsssf:usa02:339 espn:66708,,
-2002-0148,2002,Quartas de final,,28,2002-09-29,19:00,Chicago Fire,New England Revolution,2,1,,,,,,,RSSSF,rsssf:usa02:341 espn:66709,,
-2002-0149,2002,Quartas de final,,28,2002-09-29,03:00,New England Revolution,Chicago Fire,2,0,,,,,,,RSSSF,rsssf:usa02:344 espn:68342,,
-2002-0150,2002,Quartas de final,,28,2002-09-29,03:00,FC Dallas,Colorado Rapids,2,1,,,,,,,RSSSF,rsssf:usa02:345 espn:68343,,asdet
-2002-0151,2002,Quartas de final,,28,2002-09-29,03:00,Los Angeles Galaxy,Sporting Kansas City,5,2,,,,,,,RSSSF,rsssf:usa02:346 espn:68344,,
-2002-0152,2002,Semifinal de conferência,,28,2002-10-05,22:00,Los Angeles Galaxy,Colorado Rapids,4,0,,,,,,,RSSSF,rsssf:usa02:352 espn:68564,,
-2002-0153,2002,Semifinal de conferência,,28,2002-10-06,16:00,New England Revolution,Columbus Crew,0,0,,,,,,,RSSSF,rsssf:usa02:354 espn:68565,,
-2002-0154,2002,Semifinal de conferência,,28,2002-10-06,19:30,Columbus Crew,New England Revolution,0,1,,,,,,,RSSSF,rsssf:usa02:357 espn:68566,,
-2002-0155,2002,Semifinal de conferência,,28,2002-10-06,21:00,Colorado Rapids,Los Angeles Galaxy,0,1,,,,,,,RSSSF,rsssf:usa02:358 espn:68567,,
-2002-0156,2002,Semifinal de conferência,,28,2002-10-06,16:00,New England Revolution,Columbus Crew,2,2,,,,,,,RSSSF,rsssf:usa02:361 espn:68812,,
-2002-0157,2002,Final de conferência,,28,2002-10-06,,New England Revolution,Los Angeles Galaxy,0,1,,,,,,,RSSSF,rsssf:usa02:365,,asdet
+2002-0141,2002,Quartas de final,,,2002-09-25,20:30,FC Dallas,Colorado Rapids,4,2,,,,,,,RSSSF,rsssf:usa02:329 espn:66702,,
+2002-0142,2002,Quartas de final,,,2002-09-25,22:00,San Jose Earthquakes,Columbus Crew,1,2,,,,,,,RSSSF,rsssf:usa02:330 espn:66703,,
+2002-0143,2002,Quartas de final,,,2002-09-25,19:30,Los Angeles Galaxy,Sporting Kansas City,3,2,,,,,,,RSSSF,rsssf:usa02:331 espn:66704,,asdet
+2002-0144,2002,Quartas de final,,,2002-09-26,19:30,New England Revolution,Chicago Fire,2,0,,,,,,,RSSSF,rsssf:usa02:333 espn:66705,,
+2002-0145,2002,Quartas de final,,,2002-09-28,19:30,Columbus Crew,San Jose Earthquakes,2,1,,,,,,,RSSSF,rsssf:usa02:337 espn:66706,,
+2002-0146,2002,Quartas de final,,,2002-09-28,20:00,Sporting Kansas City,Los Angeles Galaxy,4,1,,,,,,,RSSSF,rsssf:usa02:338 espn:66707,,
+2002-0147,2002,Quartas de final,,,2002-09-28,21:00,Colorado Rapids,FC Dallas,1,0,,,,,,,RSSSF,rsssf:usa02:339 espn:66708,,
+2002-0148,2002,Quartas de final,,,2002-09-29,19:00,Chicago Fire,New England Revolution,2,1,,,,,,,RSSSF,rsssf:usa02:341 espn:66709,,
+2002-0149,2002,Quartas de final,,,2002-10-02,03:00,New England Revolution,Chicago Fire,2,0,,,,,,,RSSSF,rsssf:usa02:344 espn:68342,,
+2002-0150,2002,Quartas de final,,,2002-10-02,03:00,FC Dallas,Colorado Rapids,2,1,,,,,,,RSSSF,rsssf:usa02:345 espn:68343,,asdet
+2002-0151,2002,Quartas de final,,,2002-10-02,03:00,Los Angeles Galaxy,Sporting Kansas City,5,2,,,,,,,RSSSF,rsssf:usa02:346 espn:68344,,
+2002-0152,2002,Semifinal de conferência,,,2002-10-05,22:00,Los Angeles Galaxy,Colorado Rapids,4,0,,,,,,,RSSSF,rsssf:usa02:352 espn:68564,,
+2002-0153,2002,Semifinal de conferência,,,2002-10-06,16:00,New England Revolution,Columbus Crew,0,0,,,,,,,RSSSF,rsssf:usa02:354 espn:68565,,
+2002-0154,2002,Semifinal de conferência,,,2002-10-09,19:30,Columbus Crew,New England Revolution,0,1,,,,,,,RSSSF,rsssf:usa02:357 espn:68566,,
+2002-0155,2002,Semifinal de conferência,,,2002-10-09,21:00,Colorado Rapids,Los Angeles Galaxy,0,1,,,,,,,RSSSF,rsssf:usa02:358 espn:68567,,
+2002-0156,2002,Semifinal de conferência,,,2002-10-12,16:00,New England Revolution,Columbus Crew,2,2,,,,,,,RSSSF,rsssf:usa02:361 espn:68812,,
+2002-0157,2002,Final de conferência,,,2002-10-20,13:30,New England Revolution,Los Angeles Galaxy,0,1,,,,,,,RSSSF,rsssf:usa02:365 espn:69458,,asdet
 2003-0001,2003,Primeira fase,,,2003-04-05,16:00,Columbus Crew,Los Angeles Galaxy,1,1,,,,,,,RSSSF,rsssf:usa03:33 espn:95708,,aet
 2003-0002,2003,Primeira fase,,,2003-04-12,21:00,Colorado Rapids,San Jose Earthquakes,1,2,,,,,,,RSSSF,rsssf:usa03:37 espn:95712,,
 2003-0003,2003,Primeira fase,,,2003-04-12,16:00,FC Dallas,Los Angeles Galaxy,1,1,,,,,,,RSSSF,rsssf:usa03:39 espn:95709,,
@@ -1095,9 +1095,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0156,2003,Semifinal de conferência,,,2003-11-09,16:00,New England Revolution,New York Red Bulls,1,1,,,,Gillette Stadium,Foxborough,,RSSSF,rsssf:usa03:474 espn:130760,,
 2003-0157,2003,Semifinal de conferência,,,2003-11-09,12:00,Chicago Fire,DC United,2,0,,,,Cardinal Stadium,Chicago,,RSSSF,rsssf:usa03:475 espn:130759,,
 2003-0158,2003,Semifinal de conferência,,,2003-11-09,18:00,San Jose Earthquakes,Los Angeles Galaxy,5,2,,,,Spartan Stadium,San Jose,,RSSSF,rsssf:usa03:476 espn:130761,,aet
-2003-0159,2003,Final de conferência,,,2003-11-09,19:30,Chicago Fire,New England Revolution,1,0,,,,Soldier Field,"Chicago, Illinois",,RSSSF,rsssf:usa03:479 espn:131171,,aet
-2003-0160,2003,Final de conferência,,,2003-11-09,19:00,San Jose Earthquakes,Sporting Kansas City,3,2,,,,Spartan Stadium,San Jose,,RSSSF,rsssf:usa03:482 espn:131172,,aet
-2003-0161,2003,Final,,,2003-11-09,,Chicago Fire,San Jose Earthquakes,2,4,,,,,,,RSSSF,rsssf:usa03:485,,
+2003-0159,2003,Final de conferência,,,2003-11-14,19:30,Chicago Fire,New England Revolution,1,0,,,,Soldier Field,"Chicago, Illinois",,RSSSF,rsssf:usa03:479 espn:131171,,aet
+2003-0160,2003,Final de conferência,,,2003-11-15,19:00,San Jose Earthquakes,Sporting Kansas City,3,2,,,,Spartan Stadium,San Jose,,RSSSF,rsssf:usa03:482 espn:131172,,aet
+2003-0161,2003,Final,,,2003-11-23,12:30,Chicago Fire,San Jose Earthquakes,2,4,,,,Dignity Health Sports Park,"Carson, California",,RSSSF,rsssf:usa03:485 espn:131427,,
 2004-0001,2004,Primeira fase,,,2004-04-03,16:00,DC United,San Jose Earthquakes,2,1,,,,RFK Stadium,"Washington, District of Columbia",,ESPN,espn:143898 espn:143898,,
 2004-0002,2004,Primeira fase,,,2004-04-03,19:00,Los Angeles Galaxy,New England Revolution,3,2,,,,Dignity Health Sports Park,"Carson, California",,ESPN,espn:143902 espn:143902,,
 2004-0003,2004,Primeira fase,,,2004-04-03,19:30,Columbus Crew,New York Red Bulls,1,3,,,,Historic Crew Stadium,"Columbus, Ohio",,ESPN,espn:143899 espn:143899,,
@@ -1459,7 +1459,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0200,2005,Semifinal de conferência,,,2005-10-30,16:30,DC United,Chicago Fire,0,4,,,,RFK Stadium,"Washington, District of Columbia",,RSSSF,rsssf:usa05:611 espn:190191,,
 2005-0201,2005,Final de conferência,,,2005-11-05,19:00,Colorado Rapids,Los Angeles Galaxy,0,2,,,,Empower Field at Mile High,"Denver, Colorado",,RSSSF,rsssf:usa05:616 espn:190270,,
 2005-0202,2005,Final de conferência,,,2005-11-06,15:00,New England Revolution,Chicago Fire,1,0,,,,Gillette Stadium,Foxborough,,RSSSF,rsssf:usa05:619 espn:190271,,
-2005-0203,2005,Final,,,2005-11-06,14:30,New England Revolution,Los Angeles Galaxy,0,1,,,,Pizza Hut Park,,,RSSSF,rsssf:usa05:623 espn:190418,,aet
+2005-0203,2005,Final,,,2005-11-13,14:30,New England Revolution,Los Angeles Galaxy,0,1,,,,Pizza Hut Park,,,RSSSF,rsssf:usa05:623 espn:190418,,aet
 2006-0001,2006,Primeira fase,,,2006-04-01,15:00,FC Dallas,Chicago Fire,3,2,,,,Pizza Hut Park,,,RSSSF,rsssf:usa06:40 espn:195741,,
 2006-0002,2006,Primeira fase,,,2006-04-01,19:30,Sporting Kansas City,Columbus Crew,3,1,,,,Arrowhead Stadium,"Kansas City, Missouri",,RSSSF,rsssf:usa06:41 espn:195742,,
 2006-0003,2006,Primeira fase,,,2006-04-01,20:00,Los Angeles Galaxy,New England Revolution,0,1,,,,Dignity Health Sports Park,"Carson, California",,RSSSF,rsssf:usa06:42 espn:195743,,
@@ -1660,9 +1660,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0198,2006,Semifinal de conferência,,,2006-10-22,13:00,Chivas USA,Houston Dynamo,2,1,,,,Dignity Health Sports Park,"Carson, California",,RSSSF,rsssf:usa06:376 espn:207061,,
 2006-0199,2006,Semifinal de conferência,,,2006-10-28,19:30,FC Dallas,Colorado Rapids,2,3,4,5,,Pizza Hut Park,,,RSSSF,rsssf:usa06:380 espn:207063,,"aet, 4-5 pen"
 2006-0200,2006,Semifinal de conferência,,,2006-10-29,15:00,Houston Dynamo,Chivas USA,2,0,,,,Robertson Stadium,Houston,,RSSSF,rsssf:usa06:382 espn:207064,,
-2006-0201,2006,Final de conferência,,,2006-10-29,16:00,DC United,New England Revolution,0,1,,,,RFK Stadium,"Washington, District of Columbia",,RSSSF,rsssf:usa06:385 espn:210699,,
-2006-0202,2006,Final de conferência,,,2006-10-29,17:00,Houston Dynamo,Colorado Rapids,3,1,,,,Robertson Stadium,Houston,,RSSSF,rsssf:usa06:386 espn:210700,,
-2006-0203,2006,Final,,,2006-10-29,,New England Revolution,Houston Dynamo,1,1,3,4,,,,,RSSSF,rsssf:usa06:389,,"aet, 3-4 pen"
+2006-0201,2006,Final de conferência,,,2006-11-05,16:00,DC United,New England Revolution,0,1,,,,RFK Stadium,"Washington, District of Columbia",,RSSSF,rsssf:usa06:385 espn:210699,,
+2006-0202,2006,Final de conferência,,,2006-11-05,17:00,Houston Dynamo,Colorado Rapids,3,1,,,,Robertson Stadium,Houston,,RSSSF,rsssf:usa06:386 espn:210700,,
+2006-0203,2006,Final,,,2006-11-12,14:30,New England Revolution,Houston Dynamo,1,1,3,4,,Pizza Hut Park,,,RSSSF,rsssf:usa06:389 espn:210889,,"aet, 3-4 pen"
 2007-0001,2007,Primeira fase,,,2007-04-07,13:30,Colorado Rapids,DC United,2,1,,,,Dick's Sporting Goods Park,"Commerce City, Colorado",,RSSSF,rsssf:usa07:44 espn:215212,,
 2007-0002,2007,Primeira fase,,,2007-04-07,16:00,Real Salt Lake,FC Dallas,2,2,,,,Rice-Eccles Stadium,Salt Lake City,,RSSSF,rsssf:usa07:45 espn:215213,,
 2007-0003,2007,Primeira fase,,,2007-04-07,19:00,Columbus Crew,New York Red Bulls,0,0,,,,Historic Crew Stadium,"Columbus, Ohio",,RSSSF,rsssf:usa07:46 espn:215214,,
@@ -1862,13 +1862,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0197,2007,Semifinal de conferência,,,2007-10-27,19:30,New York Red Bulls,New England Revolution,0,0,,,,Giants Stadium,East Rutherford,,RSSSF,rsssf:usa07:429 espn:231046,,
 2007-0198,2007,Semifinal de conferência,,,2007-11-01,19:30,DC United,Chicago Fire,2,2,,,,RFK Stadium,"Washington, District of Columbia",,RSSSF,rsssf:usa07:433 espn:231049,,
 2007-0199,2007,Semifinal de conferência,,,2007-11-03,19:30,New England Revolution,New York Red Bulls,1,0,,,,Gillette Stadium,Foxborough,,RSSSF,rsssf:usa07:435 espn:231051,,
-2007-0200,2007,Semifinal de conferência,,,2007-11-03,19:00,FC Dallas,Houston Dynamo,1,0,,,,Pizza Hut Park,,,RSSSF,rsssf:usa07:440 espn:231048,,
-2007-0201,2007,Semifinal de conferência,,,2007-11-03,19:00,Sporting Kansas City,Chivas USA,1,0,,,,Arrowhead Stadium,"Kansas City, Missouri",,RSSSF,rsssf:usa07:441 espn:231047,,
+2007-0200,2007,Semifinal de conferência,,,2007-10-27,19:00,FC Dallas,Houston Dynamo,1,0,,,,Pizza Hut Park,,,RSSSF,rsssf:usa07:440 espn:231048,,
+2007-0201,2007,Semifinal de conferência,,,2007-10-27,19:00,Sporting Kansas City,Chivas USA,1,0,,,,Arrowhead Stadium,"Kansas City, Missouri",,RSSSF,rsssf:usa07:441 espn:231047,,
 2007-0202,2007,Semifinal de conferência,,,2007-11-02,19:30,Houston Dynamo,FC Dallas,4,1,,,,Robertson Stadium,Houston,,RSSSF,rsssf:usa07:445 espn:231050,,aet
 2007-0203,2007,Semifinal de conferência,,,2007-11-03,19:30,Chivas USA,Sporting Kansas City,0,0,,,,Dignity Health Sports Park,"Carson, California",,RSSSF,rsssf:usa07:447 espn:231052,,
-2007-0204,2007,Final de conferência,,,2007-11-03,19:30,New England Revolution,Chicago Fire,1,0,,,,Gillette Stadium,Foxborough,,RSSSF,rsssf:usa07:452 espn:231503,,
-2007-0205,2007,Final de conferência,,,2007-11-03,19:30,Houston Dynamo,Sporting Kansas City,2,0,,,,Robertson Stadium,Houston,,RSSSF,rsssf:usa07:455 espn:231504,,
-2007-0206,2007,Final,,,2007-11-03,,New England Revolution,Houston Dynamo,1,2,,,,,,,RSSSF,rsssf:usa07:458,,
+2007-0204,2007,Final de conferência,,,2007-11-08,19:30,New England Revolution,Chicago Fire,1,0,,,,Gillette Stadium,Foxborough,,RSSSF,rsssf:usa07:452 espn:231503,,
+2007-0205,2007,Final de conferência,,,2007-11-10,19:30,Houston Dynamo,Sporting Kansas City,2,0,,,,Robertson Stadium,Houston,,RSSSF,rsssf:usa07:455 espn:231504,,
+2007-0206,2007,Final,,,2007-11-18,12:00,New England Revolution,Houston Dynamo,1,2,,,,RFK Stadium,"Washington, District of Columbia",,RSSSF,rsssf:usa07:458 espn:231621,,
 2008-0001,2008,Primeira fase,,,2008-03-29,21:30,Colorado Rapids,Los Angeles Galaxy,4,0,,,,Dick's Sporting Goods Park,"Commerce City, Colorado",18943,RSSSF,rsssf:usa08:46 espn:237754,,
 2008-0002,2008,Primeira fase,,,2008-03-29,16:00,Columbus Crew,Toronto FC,2,0,,,,Historic Crew Stadium,"Columbus, Ohio",13843,RSSSF,rsssf:usa08:48 espn:237750,,
 2008-0003,2008,Primeira fase,,,2008-03-29,19:00,Sporting Kansas City,DC United,2,0,,,,Community America Ballpark,,10385,RSSSF,rsssf:usa08:50 espn:237753,,
@@ -2090,7 +2090,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0219,2008,Quartas de final,,,2008-11-09,15:00,Houston Dynamo,New York Red Bulls,0,3,,,,Robertson Stadium,Houston,30053,RSSSF,rsssf:usa08:473 espn:258360,,
 2008-0220,2008,Semifinal de conferência,,,2008-11-13,19:30,Columbus Crew,Chicago Fire,2,1,,,,Historic Crew Stadium,"Columbus, Ohio",14688,RSSSF,rsssf:usa08:477 espn:258556,,
 2008-0221,2008,Semifinal de conferência,,,2008-11-15,21:30,Real Salt Lake,New York Red Bulls,0,1,,,,Rice-Eccles Stadium,Salt Lake City,20008,RSSSF,rsssf:usa08:479 espn:258555,,
-2008-0222,2008,Final,,,2008-11-15,,Columbus Crew,New York Red Bulls,3,1,,,,,,,RSSSF,rsssf:usa08:482,,
+2008-0222,2008,Final,,,2008-11-23,,Columbus Crew,New York Red Bulls,3,1,,,,,,,RSSSF,rsssf:usa08:482,,
 2009-0001,2009,Primeira fase,,,2009-03-19,21:00,Seattle Sounders,New York Red Bulls,3,0,,,,Qwest Field,Seattle,32523,RSSSF,rsssf:usa09:41 espn:260857,,
 2009-0002,2009,Primeira fase,,,2009-03-21,20:00,Houston Dynamo,Columbus Crew,1,1,,,,Robertson Stadium,Houston,16053,RSSSF,rsssf:usa09:43 espn:260858,,
 2009-0003,2009,Primeira fase,,,2009-03-21,20:30,FC Dallas,Chicago Fire,1,3,,,,Pizza Hut Park,,15905,RSSSF,rsssf:usa09:44 espn:260859,,
@@ -2318,15 +2318,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0225,2009,Primeira fase,,,2009-10-25,18:00,Columbus Crew,New England Revolution,0,1,,,,Historic Crew Stadium,"Columbus, Ohio",16797,RSSSF,rsssf:usa09:398 espn:262074,,
 2009-0226,2009,Semifinal de conferência,,,2009-10-29,22:00,Seattle Sounders,Houston Dynamo,0,0,,,,,,35807,RSSSF,rsssf:usa09:429 espn:284750,,
 2009-0227,2009,Semifinal de conferência,,,2009-11-01,17:00,Chivas USA,Los Angeles Galaxy,2,2,,,,,,25218,RSSSF,rsssf:usa09:431 espn:284746,,
-2009-0228,2009,Semifinal de conferência,,,2009-11-01,15:00,Houston Dynamo,Seattle Sounders,1,0,,,,Robertson Stadium,Houston,27465,RSSSF,rsssf:usa09:434 espn:284744,,aet
-2009-0229,2009,Semifinal de conferência,,,2009-11-01,19:30,Los Angeles Galaxy,Chivas USA,1,0,,,,Dignity Health Sports Park,"Carson, California",27000,RSSSF,rsssf:usa09:435 espn:284907,,
+2009-0228,2009,Semifinal de conferência,,,2009-11-08,15:00,Houston Dynamo,Seattle Sounders,1,0,,,,Robertson Stadium,Houston,27465,RSSSF,rsssf:usa09:434 espn:284744,,aet
+2009-0229,2009,Semifinal de conferência,,,2009-11-08,19:30,Los Angeles Galaxy,Chivas USA,1,0,,,,Dignity Health Sports Park,"Carson, California",27000,RSSSF,rsssf:usa09:435 espn:284907,,
 2009-0230,2009,Semifinal de conferência,,,2009-10-31,18:00,Real Salt Lake,Columbus Crew,1,0,,,,,,11499,RSSSF,rsssf:usa09:444 espn:284747,,
 2009-0231,2009,Semifinal de conferência,,,2009-11-01,14:00,New England Revolution,Chicago Fire,2,1,,,,Gillette Stadium,,7416,RSSSF,rsssf:usa09:446 espn:284772,,
 2009-0232,2009,Semifinal de conferência,,,2009-11-05,20:00,Columbus Crew,Real Salt Lake,2,3,,,,Historic Crew Stadium,"Columbus, Ohio",10109,RSSSF,rsssf:usa09:450 espn:284748,,
 2009-0233,2009,Semifinal de conferência,,,2009-11-07,20:30,Chicago Fire,New England Revolution,2,0,,,,SeatGeek Stadium,"Bridgeview, Illinois",21528,RSSSF,rsssf:usa09:452 espn:284749,,
-2009-0234,2009,Final de conferência,,,2009-11-07,23:25,Los Angeles Galaxy,Houston Dynamo,2,0,,,,Dignity Health Sports Park,"Carson, California",,RSSSF,rsssf:usa09:455 espn:284963,,aet
-2009-0235,2009,Final de conferência,,,2009-11-07,20:00,Chicago Fire,Real Salt Lake,0,0,4,5,,SeatGeek Stadium,"Bridgeview, Illinois",21723,RSSSF,rsssf:usa09:458 espn:284964,,"aet, 4-5 pen"
-2009-0236,2009,Final,,,2009-11-07,,Los Angeles Galaxy,Real Salt Lake,1,1,4,5,,,,,RSSSF,rsssf:usa09:461,,"aet, 4-5 pen"
+2009-0234,2009,Final de conferência,,,2009-11-13,23:25,Los Angeles Galaxy,Houston Dynamo,2,0,,,,Dignity Health Sports Park,"Carson, California",,RSSSF,rsssf:usa09:455 espn:284963,,aet
+2009-0235,2009,Final de conferência,,,2009-11-14,20:00,Chicago Fire,Real Salt Lake,0,0,4,5,,SeatGeek Stadium,"Bridgeview, Illinois",21723,RSSSF,rsssf:usa09:458 espn:284964,,"aet, 4-5 pen"
+2009-0236,2009,Final,,,2009-11-22,,Los Angeles Galaxy,Real Salt Lake,1,1,4,5,,,,,RSSSF,rsssf:usa09:461,,"aet, 4-5 pen"
 2010-0001,2010,Primeira fase,,,2010-03-25,22:00,Seattle Sounders,Philadelphia Union,2,0,,,,Qwest Field,Seattle,36300,RSSSF,rsssf:usa2010:72 espn:289675,,
 2010-0002,2010,Primeira fase,,,2010-03-26,22:30,Chivas USA,Colorado Rapids,0,1,,,,StubHub Center,,,RSSSF,rsssf:usa2010:75 espn:289676,,
 2010-0003,2010,Primeira fase,,,2010-03-27,16:00,Columbus Crew,Toronto FC,2,0,,,,Historic Crew Stadium,"Columbus, Ohio",,RSSSF,rsssf:usa2010:78 espn:289677,,
@@ -2577,7 +2577,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0248,2010,Semifinal de conferência,,,2010-11-07,21:00,Los Angeles Galaxy,Seattle Sounders,2,1,,,,StubHub Center,,,RSSSF,rsssf:usa2010:506 espn:309402,,
 2010-0249,2010,Final de conferência,,,2010-11-13,21:30,Colorado Rapids,San Jose Earthquakes,1,0,,,,Dick's Sporting Goods Park,"Commerce City, Colorado",,RSSSF,rsssf:usa2010:516 espn:309709,,
 2010-0250,2010,Final de conferência,,,2010-11-14,21:00,Los Angeles Galaxy,FC Dallas,0,3,,,,StubHub Center,,,RSSSF,rsssf:usa2010:519 espn:309708,,
-2010-0251,2010,Final de conferência,,,2010-11-14,20:30,Colorado Rapids,FC Dallas,2,1,,,,BMO Field,Toronto,,RSSSF,rsssf:usa2010:523 espn:309816,,aet
+2010-0251,2010,Final de conferência,,,2010-11-21,20:30,Colorado Rapids,FC Dallas,2,1,,,,BMO Field,Toronto,,RSSSF,rsssf:usa2010:523 espn:309816,,aet
 2011-0001,2011,Primeira fase,,,2011-03-15,21:30,Seattle Sounders,Los Angeles Galaxy,0,1,,,,Qwest Field,Seattle,,ESPN,espn:312218 espn:312218,,
 2011-0002,2011,Primeira fase,,,2011-03-19,18:30,Vancouver Whitecaps,Toronto FC,4,2,,,,Empire Field,,,ESPN,espn:312219 espn:312219,,
 2011-0003,2011,Primeira fase,,,2011-03-19,19:30,DC United,Columbus Crew,3,1,,,,R.F.K. Stadium,Washington,,ESPN,espn:312220 espn:312220,,
@@ -2886,8 +2886,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0306,2011,Primeira fase,,,2011-10-23,19:00,Houston Dynamo,Los Angeles Galaxy,3,1,,,,Robertson Stadium,Houston,,ESPN,espn:314389 espn:314389,,
 2011-0307,2011,Repescagem,,,2011-10-26,21:00,FC Dallas,New York Red Bulls,0,2,,,,Pizza Hut Park,,,RSSSF,rsssf:usa2011:62 espn:314390,,
 2011-0308,2011,Repescagem,,,2011-10-27,22:00,Colorado Rapids,Columbus Crew,1,0,,,,Dick's Sporting Goods Park,"Commerce City, Colorado",,RSSSF,rsssf:usa2011:64 espn:333377,,
-2011-0309,2011,Semifinal de conferência,,,2011-10-27,17:00,Philadelphia Union,Houston Dynamo,1,2,,,,Subaru Park,"Chester, Pennsylvania",,RSSSF,rsssf:usa2011:72 espn:333428,,
-2011-0310,2011,Semifinal de conferência,,,2011-10-27,19:00,Colorado Rapids,Sporting Kansas City,0,2,,,,Dick's Sporting Goods Park,"Commerce City, Colorado",,RSSSF,rsssf:usa2011:73 espn:314392,,
+2011-0309,2011,Semifinal de conferência,,,2011-10-30,17:00,Philadelphia Union,Houston Dynamo,1,2,,,,Subaru Park,"Chester, Pennsylvania",,RSSSF,rsssf:usa2011:72 espn:333428,,
+2011-0310,2011,Semifinal de conferência,,,2011-10-30,19:00,Colorado Rapids,Sporting Kansas City,0,2,,,,Dick's Sporting Goods Park,"Commerce City, Colorado",,RSSSF,rsssf:usa2011:73 espn:314392,,
 2011-0311,2011,Semifinal de conferência,,,2011-11-02,20:00,Sporting Kansas City,Colorado Rapids,2,0,,,,Children's Mercy Park,"Kansas City, Kansas",,RSSSF,rsssf:usa2011:77 espn:314391,,
 2011-0312,2011,Semifinal de conferência,,,2011-11-03,20:30,Houston Dynamo,Philadelphia Union,1,0,,,,Robertson Stadium,Houston,,RSSSF,rsssf:usa2011:79 espn:314394,,
 2011-0313,2011,Semifinal de conferência,,,2011-10-29,22:00,Real Salt Lake,Seattle Sounders,3,0,,,,America First Field,"Sandy, Utah",,RSSSF,rsssf:usa2011:92 espn:333429,,
@@ -2896,7 +2896,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0316,2011,Semifinal de conferência,,,2011-11-03,23:00,Los Angeles Galaxy,New York Red Bulls,2,1,,,,StubHub Center,,,RSSSF,rsssf:usa2011:100 espn:314393,,
 2011-0317,2011,Final de conferência,,,2011-11-06,17:30,Sporting Kansas City,Houston Dynamo,0,2,,,,Children's Mercy Park,"Kansas City, Kansas",,RSSSF,rsssf:usa2011:84 espn:314395,,
 2011-0318,2011,Final de conferência,,,2011-11-06,21:00,Los Angeles Galaxy,Real Salt Lake,3,1,,,,StubHub Center,,,RSSSF,rsssf:usa2011:105 espn:314396,,
-2011-0319,2011,Final,,,2011-11-06,,Los Angeles Galaxy,Houston Dynamo,1,0,,,,,,,RSSSF,rsssf:usa2011:113,,
+2011-0319,2011,Final,,,2011-11-20,21:00,Los Angeles Galaxy,Houston Dynamo,1,0,,,,StubHub Center,,,RSSSF,rsssf:usa2011:113 espn:314397,,
 2012-0001,2012,Primeira fase,,,2012-03-10,18:00,Colorado Rapids,Columbus Crew,2,0,,,,Dick's Sporting Goods Park,"Commerce City, Colorado",14746,ESPN,espn:336076 espn:336076,,
 2012-0002,2012,Primeira fase,,,2012-03-10,18:00,Vancouver Whitecaps,CF Montréal,2,0,,,,BC Place,Vancouver,21000,ESPN,espn:336077 espn:336077,,
 2012-0003,2012,Primeira fase,,,2012-03-10,19:30,DC United,Sporting Kansas City,0,1,,,,RFK Stadium,"Washington, District of Columbia",16314,ESPN,espn:336078 espn:336078,,
@@ -3230,11 +3230,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-0331,2012,Semifinal de conferência,,,2012-11-04,21:00,Los Angeles Galaxy,San Jose Earthquakes,0,1,,,,Dignity Health Sports Park,"Carson, California",27000,RSSSF,rsssf:usa2012:101 espn:357340,,
 2012-0332,2012,Semifinal de conferência,,,2012-11-07,23:00,San Jose Earthquakes,Los Angeles Galaxy,1,3,,,,Buck Shaw Stadium,California,10744,RSSSF,rsssf:usa2012:105 espn:357341,,
 2012-0333,2012,Semifinal de conferência,,,2012-11-08,22:00,Real Salt Lake,Seattle Sounders,0,1,,,,America First Field,"Sandy, Utah",19657,RSSSF,rsssf:usa2012:107 espn:357240,,
-2012-0334,2012,Final de conferência,,,2012-11-08,16:00,Houston Dynamo,DC United,3,1,,,,Shell Energy Stadium,"Houston, Texas",22101,RSSSF,rsssf:usa2012:88 espn:357575,,
-2012-0335,2012,Final de conferência,,,2012-11-08,16:00,DC United,Houston Dynamo,1,1,,,,RFK Stadium,"Washington, District of Columbia",20015,RSSSF,rsssf:usa2012:91 espn:357573,,
-2012-0336,2012,Final de conferência,,,2012-11-08,21:00,Los Angeles Galaxy,Seattle Sounders,3,0,,,,Dignity Health Sports Park,"Carson, California",27000,RSSSF,rsssf:usa2012:112 espn:357574,,
-2012-0337,2012,Final de conferência,,,2012-11-08,21:00,Seattle Sounders,Los Angeles Galaxy,2,1,,,,Lumen Field,"Seattle, Washington",44575,RSSSF,rsssf:usa2012:115 espn:357572,,
-2012-0338,2012,Final,,,2012-11-08,,Los Angeles Galaxy,Houston Dynamo,3,1,,,,,,,RSSSF,rsssf:usa2012:123,,
+2012-0334,2012,Final de conferência,,,2012-11-11,16:00,Houston Dynamo,DC United,3,1,,,,Shell Energy Stadium,"Houston, Texas",22101,RSSSF,rsssf:usa2012:88 espn:357575,,
+2012-0335,2012,Final de conferência,,,2012-11-18,16:00,DC United,Houston Dynamo,1,1,,,,RFK Stadium,"Washington, District of Columbia",20015,RSSSF,rsssf:usa2012:91 espn:357573,,
+2012-0336,2012,Final de conferência,,,2012-11-11,21:00,Los Angeles Galaxy,Seattle Sounders,3,0,,,,Dignity Health Sports Park,"Carson, California",27000,RSSSF,rsssf:usa2012:112 espn:357574,,
+2012-0337,2012,Final de conferência,,,2012-11-18,21:00,Seattle Sounders,Los Angeles Galaxy,2,1,,,,Lumen Field,"Seattle, Washington",44575,RSSSF,rsssf:usa2012:115 espn:357572,,
+2012-0338,2012,Final,,,2012-12-01,16:55,Los Angeles Galaxy,Houston Dynamo,3,1,,,,Dignity Health Sports Park,"Carson, California",30510,RSSSF,rsssf:usa2012:123 espn:357747,,
 2013-0001,2013,Primeira fase,,,2013-03-02,16:00,Philadelphia Union,Sporting Kansas City,1,3,,,,Subaru Park,"Chester, Pennsylvania",18160,RSSSF,rsssf:usa2013:54 espn:359748,,
 2013-0002,2013,Primeira fase,,,2013-03-02,18:30,Vancouver Whitecaps,Toronto FC,1,0,,,,BC Place,Vancouver,21000,RSSSF,rsssf:usa2013:55 espn:359747,,
 2013-0003,2013,Primeira fase,,,2013-03-02,20:00,Houston Dynamo,DC United,2,0,,,,Shell Energy Stadium,"Houston, Texas",20019,RSSSF,rsssf:usa2013:56 espn:359746,,
@@ -3566,12 +3566,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0329,2013,Semifinal de conferência,,,2013-11-06,21:00,Sporting Kansas City,New England Revolution,3,1,,,,Children's Mercy Park,"Kansas City, Kansas",19031,RSSSF,rsssf:usa2013:566 espn:382531,,aet
 2013-0330,2013,Semifinal de conferência,,,2013-11-02,22:00,Seattle Sounders,Portland Timbers,1,2,,,,Lumen Field,"Seattle, Washington",38507,RSSSF,rsssf:usa2013:580 espn:382571,,
 2013-0331,2013,Semifinal de conferência,,,2013-11-03,21:00,Los Angeles Galaxy,Real Salt Lake,1,0,,,,Dignity Health Sports Park,"Carson, California",27000,RSSSF,rsssf:usa2013:582 espn:382431,,
-2013-0332,2013,Semifinal de conferência,,,2013-11-03,21:00,Real Salt Lake,Los Angeles Galaxy,2,0,,,,America First Field,"Sandy, Utah",19042,RSSSF,rsssf:usa2013:585 espn:382532,,
-2013-0333,2013,Semifinal de conferência,,,2013-11-03,23:00,Portland Timbers,Seattle Sounders,3,2,,,,Providence Park,"Portland, Oregon",20674,RSSSF,rsssf:usa2013:586 espn:382570,,
-2013-0334,2013,Final de conferência,,,2013-11-06,14:30,Houston Dynamo,Sporting Kansas City,0,0,,,,Shell Energy Stadium,"Houston, Texas",22107,RSSSF,rsssf:usa2013:571 espn:382672,,
-2013-0335,2013,Final de conferência,,,2013-11-06,,Sporting Kansas City,Houston Dynamo,2,1,,,,,,,RSSSF,rsssf:usa2013:574,,
-2013-0336,2013,Final de conferência,,,2013-11-03,21:00,Real Salt Lake,Portland Timbers,4,2,,,,America First Field,"Sandy, Utah",17333,RSSSF,rsssf:usa2013:591 espn:382714,,
-2013-0337,2013,Final de conferência,,,2013-11-03,,Portland Timbers,Real Salt Lake,0,1,,,,,,,RSSSF,rsssf:usa2013:594,,
+2013-0332,2013,Semifinal de conferência,,,2013-11-07,21:00,Real Salt Lake,Los Angeles Galaxy,2,0,,,,America First Field,"Sandy, Utah",19042,RSSSF,rsssf:usa2013:585 espn:382532,,
+2013-0333,2013,Semifinal de conferência,,,2013-11-07,23:00,Portland Timbers,Seattle Sounders,3,2,,,,Providence Park,"Portland, Oregon",20674,RSSSF,rsssf:usa2013:586 espn:382570,,
+2013-0334,2013,Final de conferência,,,2013-11-09,14:30,Houston Dynamo,Sporting Kansas City,0,0,,,,Shell Energy Stadium,"Houston, Texas",22107,RSSSF,rsssf:usa2013:571 espn:382672,,
+2013-0335,2013,Final de conferência,,,2013-11-23,19:30,Sporting Kansas City,Houston Dynamo,2,1,,,,Children's Mercy Park,"Kansas City, Kansas",21650,RSSSF,rsssf:usa2013:574 espn:382671,,
+2013-0336,2013,Final de conferência,,,2013-11-10,21:00,Real Salt Lake,Portland Timbers,4,2,,,,America First Field,"Sandy, Utah",17333,RSSSF,rsssf:usa2013:591 espn:382714,,
+2013-0337,2013,Final de conferência,,,2013-11-24,21:00,Portland Timbers,Real Salt Lake,0,1,,,,Providence Park,"Portland, Oregon",20674,RSSSF,rsssf:usa2013:594 espn:382713,,
 2013-0338,2013,Final,,,2013-12-07,16:00,Sporting Kansas City,Real Salt Lake,1,1,7,6,,Children's Mercy Park,"Kansas City, Kansas",21650,RSSSF,rsssf:usa2013:599 espn:383041,,"aet, 7-6 pen"
 2014-0001,2014,Primeira fase,,,2014-03-08,15:00,Seattle Sounders,Sporting Kansas City,1,0,,,,Lumen Field,"Seattle, Washington",39240,RSSSF,rsssf:usa2014:54 espn:384841,,
 2014-0002,2014,Primeira fase,,,2014-03-08,19:00,DC United,Columbus Crew,0,3,,,,RFK Stadium,"Washington, District of Columbia",13840,RSSSF,rsssf:usa2014:55 espn:384840,,
@@ -3906,10 +3906,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0331,2014,Semifinal de conferência,,,2014-11-02,21:00,FC Dallas,Seattle Sounders,1,1,,,,Toyota Stadium,Toyota Stadium,16112,RSSSF,rsssf:usa2014:607 espn:408974,,
 2014-0332,2014,Semifinal de conferência,,,2014-11-09,19:30,Los Angeles Galaxy,Real Salt Lake,5,0,,,,Dignity Health Sports Park,"Carson, California",27000,RSSSF,rsssf:usa2014:611 espn:408617,,
 2014-0333,2014,Semifinal de conferência,,,2014-11-10,22:30,Seattle Sounders,FC Dallas,0,0,,,,Lumen Field,"Seattle, Washington",38912,RSSSF,rsssf:usa2014:613 espn:408973,,
-2014-0334,2014,Final de conferência,,,2014-11-09,,New York Red Bulls,New England Revolution,1,2,,,,,,,RSSSF,rsssf:usa2014:596,,
-2014-0335,2014,Final de conferência,,,2014-11-09,,New England Revolution,New York Red Bulls,2,2,,,,,,,RSSSF,rsssf:usa2014:599,,
-2014-0336,2014,Final de conferência,,,2014-11-10,,Los Angeles Galaxy,Seattle Sounders,1,0,,,,,,,RSSSF,rsssf:usa2014:618,,
-2014-0337,2014,Final de conferência,,,2014-11-10,,Seattle Sounders,Los Angeles Galaxy,2,1,,,,,,,RSSSF,rsssf:usa2014:621,,
+2014-0334,2014,Final de conferência,,,2014-11-23,13:30,New York Red Bulls,New England Revolution,1,2,,,,Red Bull Arena,Leipzig,25000,RSSSF,rsssf:usa2014:596 espn:409277,,
+2014-0335,2014,Final de conferência,,,2014-11-29,15:00,New England Revolution,New York Red Bulls,2,2,,,,Gillette Stadium,"Foxborough, Massachusetts",32698,RSSSF,rsssf:usa2014:599 espn:409276,,
+2014-0336,2014,Final de conferência,,,2014-11-23,17:00,Los Angeles Galaxy,Seattle Sounders,1,0,,,,Dignity Health Sports Park,"Carson, California",27000,RSSSF,rsssf:usa2014:618 espn:409354,,
+2014-0337,2014,Final de conferência,,,2014-11-30,21:00,Seattle Sounders,Los Angeles Galaxy,2,1,,,,Lumen Field,"Seattle, Washington",46758,RSSSF,rsssf:usa2014:621 espn:409353,,
 2014-0338,2014,Final,,,2014-12-07,15:00,Los Angeles Galaxy,New England Revolution,2,1,,,,Dignity Health Sports Park,"Carson, California",27000,RSSSF,rsssf:usa2014:626 espn:409927,,aet
 2015-0001,2015,Primeira fase,,,2015-03-06,22:00,Los Angeles Galaxy,Chicago Fire,2,0,,,,Dignity Health Sports Park,"Carson, California",27000,RSSSF,rsssf:usa2015:57 espn:410877,,
 2015-0002,2015,Primeira fase,,,2015-03-07,15:00,DC United,CF Montréal,1,0,,,,RFK Stadium,"Washington, District of Columbia",11549,RSSSF,rsssf:usa2015:59 espn:410873,,
@@ -4255,19 +4255,19 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0342,2015,Quartas de final,,,2015-10-28,22:00,Seattle Sounders,Los Angeles Galaxy,3,2,,,,Lumen Field,"Seattle, Washington",39537,RSSSF,rsssf:usa2015:596 espn:436947,,
 2015-0343,2015,Quartas de final,,,2015-10-29,19:00,CF Montréal,Toronto FC,3,0,,,,Stade Saputo,Montreal,18069,RSSSF,rsssf:usa2015:598 espn:436949,,
 2015-0344,2015,Quartas de final,,,2015-10-29,22:00,Portland Timbers,Sporting Kansas City,2,2,7,6,,Providence Park,"Portland, Oregon",21144,RSSSF,rsssf:usa2015:599 espn:436948,,"aet, 7-6 pen"
-2015-0345,2015,Semifinal de conferência,,,2015-10-29,15:00,DC United,New York Red Bulls,0,1,,,,RFK Stadium,"Washington, District of Columbia",19525,RSSSF,rsssf:usa2015:604 espn:437324,,
-2015-0346,2015,Semifinal de conferência,,,2015-10-29,17:00,Portland Timbers,Vancouver Whitecaps,0,0,,,,Providence Park,"Portland, Oregon",21144,RSSSF,rsssf:usa2015:605 espn:437325,,
-2015-0347,2015,Semifinal de conferência,,,2015-10-29,19:00,CF Montréal,Columbus Crew,2,1,,,,Stade Saputo,Montreal,17655,RSSSF,rsssf:usa2015:606 espn:437322,,
-2015-0348,2015,Semifinal de conferência,,,2015-10-29,21:30,Seattle Sounders,FC Dallas,2,1,,,,Lumen Field,"Seattle, Washington",39599,RSSSF,rsssf:usa2015:607 espn:437323,,
-2015-0349,2015,Semifinal de conferência,,,2015-10-29,15:00,New York Red Bulls,DC United,1,0,,,,Sports Illustrated Stadium,"Harrison, New Jersey",25219,RSSSF,rsssf:usa2015:610 espn:437318,,
-2015-0350,2015,Semifinal de conferência,,,2015-10-29,17:00,Columbus Crew,CF Montréal,3,1,,,,Historic Crew Stadium,"Columbus, Ohio",19026,RSSSF,rsssf:usa2015:611 espn:437319,,aet
-2015-0351,2015,Semifinal de conferência,,,2015-10-29,19:30,FC Dallas,Seattle Sounders,2,1,4,2,,Toyota Stadium,Toyota Stadium,17287,RSSSF,rsssf:usa2015:612 espn:437321,,"aet, 4-2 pen"
-2015-0352,2015,Semifinal de conferência,,,2015-10-29,22:00,Vancouver Whitecaps,Portland Timbers,0,2,,,,BC Place,Vancouver,27837,RSSSF,rsssf:usa2015:613 espn:437320,,
-2015-0353,2015,Final de conferência,,,2015-10-29,,Columbus Crew,New York Red Bulls,2,0,,,,,,,RSSSF,rsssf:usa2015:618,,
-2015-0354,2015,Final de conferência,,,2015-10-29,,Portland Timbers,FC Dallas,3,1,,,,,,,RSSSF,rsssf:usa2015:619,,
-2015-0355,2015,Final de conferência,,,2015-10-29,,FC Dallas,Portland Timbers,2,2,,,,,,,RSSSF,rsssf:usa2015:622,,
-2015-0356,2015,Final de conferência,,,2015-10-29,,New York Red Bulls,Columbus Crew,1,0,,,,,,,RSSSF,rsssf:usa2015:623,,
-2015-0357,2015,Final,,,2015-10-29,,Columbus Crew,Portland Timbers,1,2,,,,,,,RSSSF,rsssf:usa2015:626,,
+2015-0345,2015,Semifinal de conferência,,,2015-11-01,15:00,DC United,New York Red Bulls,0,1,,,,RFK Stadium,"Washington, District of Columbia",19525,RSSSF,rsssf:usa2015:604 espn:437324,,
+2015-0346,2015,Semifinal de conferência,,,2015-11-01,17:00,Portland Timbers,Vancouver Whitecaps,0,0,,,,Providence Park,"Portland, Oregon",21144,RSSSF,rsssf:usa2015:605 espn:437325,,
+2015-0347,2015,Semifinal de conferência,,,2015-11-01,19:00,CF Montréal,Columbus Crew,2,1,,,,Stade Saputo,Montreal,17655,RSSSF,rsssf:usa2015:606 espn:437322,,
+2015-0348,2015,Semifinal de conferência,,,2015-11-01,21:30,Seattle Sounders,FC Dallas,2,1,,,,Lumen Field,"Seattle, Washington",39599,RSSSF,rsssf:usa2015:607 espn:437323,,
+2015-0349,2015,Semifinal de conferência,,,2015-11-08,15:00,New York Red Bulls,DC United,1,0,,,,Sports Illustrated Stadium,"Harrison, New Jersey",25219,RSSSF,rsssf:usa2015:610 espn:437318,,
+2015-0350,2015,Semifinal de conferência,,,2015-11-08,17:00,Columbus Crew,CF Montréal,3,1,,,,Historic Crew Stadium,"Columbus, Ohio",19026,RSSSF,rsssf:usa2015:611 espn:437319,,aet
+2015-0351,2015,Semifinal de conferência,,,2015-11-08,19:30,FC Dallas,Seattle Sounders,2,1,4,2,,Toyota Stadium,Toyota Stadium,17287,RSSSF,rsssf:usa2015:612 espn:437321,,"aet, 4-2 pen"
+2015-0352,2015,Semifinal de conferência,,,2015-11-08,22:00,Vancouver Whitecaps,Portland Timbers,0,2,,,,BC Place,Vancouver,27837,RSSSF,rsssf:usa2015:613 espn:437320,,
+2015-0353,2015,Final de conferência,,,2015-11-22,17:00,Columbus Crew,New York Red Bulls,2,0,,,,Historic Crew Stadium,"Columbus, Ohio",21617,RSSSF,rsssf:usa2015:618 espn:437599,,
+2015-0354,2015,Final de conferência,,,2015-11-22,19:30,Portland Timbers,FC Dallas,3,1,,,,Providence Park,"Portland, Oregon",21144,RSSSF,rsssf:usa2015:619 espn:437598,,
+2015-0355,2015,Final de conferência,,,2015-11-29,17:00,FC Dallas,Portland Timbers,2,2,,,,Toyota Stadium,Toyota Stadium,20966,RSSSF,rsssf:usa2015:622 espn:437596,,
+2015-0356,2015,Final de conferência,,,2015-11-29,19:30,New York Red Bulls,Columbus Crew,1,0,,,,Red Bull Arena,Leipzig,25219,RSSSF,rsssf:usa2015:623 espn:437597,,
+2015-0357,2015,Final,,,2015-12-06,16:00,Columbus Crew,Portland Timbers,1,2,,,,Historic Crew Stadium,"Columbus, Ohio",21747,RSSSF,rsssf:usa2015:626 espn:438347,,
 2016-0001,2016,Primeira fase,,,2016-03-06,13:30,New York Red Bulls,Toronto FC,0,2,,,,Sports Illustrated Stadium,"Harrison, New Jersey",21303,RSSSF,rsssf:usa2016:55 espn:440952,,
 2016-0002,2016,Primeira fase,,,2016-03-06,14:00,Chicago Fire,New York City FC,3,4,,,,SeatGeek Stadium,"Bridgeview, Illinois",17768,RSSSF,rsssf:usa2016:56 espn:440950,,
 2016-0003,2016,Primeira fase,,,2016-03-06,14:00,Orlando City,Real Salt Lake,2,2,,,,Camping World Stadium,"Orlando, Florida",60147,RSSSF,rsssf:usa2016:57 espn:440951,,
@@ -4612,19 +4612,19 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0342,2016,Quartas de final,,,2016-10-26,22:30,Los Angeles Galaxy,Real Salt Lake,3,1,,,,Dignity Health Sports Park,"Carson, California",18124,RSSSF,rsssf:usa2016:573 espn:467909,,
 2016-0343,2016,Quartas de final,,,2016-10-27,19:30,DC United,CF Montréal,2,4,,,,RFK Stadium,"Washington, District of Columbia",12773,RSSSF,rsssf:usa2016:575 espn:467910,,
 2016-0344,2016,Quartas de final,,,2016-10-27,22:00,Seattle Sounders,Sporting Kansas City,1,0,,,,Lumen Field,"Seattle, Washington",36151,RSSSF,rsssf:usa2016:576 espn:467911,,
-2016-0345,2016,Semifinal de conferência,,,2016-10-27,19:00,Toronto FC,New York City FC,2,0,,,,BMO Field,Toronto,28220,RSSSF,rsssf:usa2016:581 espn:468044,,
-2016-0346,2016,Semifinal de conferência,,,2016-10-27,15:00,CF Montréal,New York Red Bulls,1,0,,,,Stade Saputo,Montreal,15027,RSSSF,rsssf:usa2016:582 espn:468045,,
-2016-0347,2016,Semifinal de conferência,,,2016-10-27,17:00,Los Angeles Galaxy,Colorado Rapids,1,0,,,,Dignity Health Sports Park,"Carson, California",24487,RSSSF,rsssf:usa2016:583 espn:468042,,
-2016-0348,2016,Semifinal de conferência,,,2016-10-27,21:30,Seattle Sounders,FC Dallas,3,0,,,,Lumen Field,"Seattle, Washington",37073,RSSSF,rsssf:usa2016:584 espn:468043,,
-2016-0349,2016,Semifinal de conferência,,,2016-10-27,18:30,New York City FC,Toronto FC,0,5,,,,Yankee Stadium,New York City,28355,RSSSF,rsssf:usa2016:587 espn:468039,,
-2016-0350,2016,Semifinal de conferência,,,2016-10-27,16:00,New York Red Bulls,CF Montréal,1,2,,,,Sports Illustrated Stadium,"Harrison, New Jersey",24314,RSSSF,rsssf:usa2016:588 espn:468041,,
-2016-0351,2016,Semifinal de conferência,,,2016-10-27,14:00,Colorado Rapids,Los Angeles Galaxy,1,0,3,1,,Dick's Sporting Goods Park,"Commerce City, Colorado",17782,RSSSF,rsssf:usa2016:589 espn:468040,,"aet, 3-1 pen"
-2016-0352,2016,Semifinal de conferência,,,2016-10-27,21:00,FC Dallas,Seattle Sounders,2,1,,,,Toyota Stadium,Toyota Stadium,14878,RSSSF,rsssf:usa2016:590 espn:468038,,
-2016-0353,2016,Final de conferência,,,2016-10-27,,Seattle Sounders,Colorado Rapids,2,1,,,,,,,RSSSF,rsssf:usa2016:595,,
-2016-0354,2016,Final de conferência,,,2016-10-27,,CF Montréal,Toronto FC,3,2,,,,,,,RSSSF,rsssf:usa2016:596,,
+2016-0345,2016,Semifinal de conferência,,,2016-10-30,19:00,Toronto FC,New York City FC,2,0,,,,BMO Field,Toronto,28220,RSSSF,rsssf:usa2016:581 espn:468044,,
+2016-0346,2016,Semifinal de conferência,,,2016-10-30,15:00,CF Montréal,New York Red Bulls,1,0,,,,Stade Saputo,Montreal,15027,RSSSF,rsssf:usa2016:582 espn:468045,,
+2016-0347,2016,Semifinal de conferência,,,2016-10-30,17:00,Los Angeles Galaxy,Colorado Rapids,1,0,,,,Dignity Health Sports Park,"Carson, California",24487,RSSSF,rsssf:usa2016:583 espn:468042,,
+2016-0348,2016,Semifinal de conferência,,,2016-10-30,21:30,Seattle Sounders,FC Dallas,3,0,,,,Lumen Field,"Seattle, Washington",37073,RSSSF,rsssf:usa2016:584 espn:468043,,
+2016-0349,2016,Semifinal de conferência,,,2016-11-06,18:30,New York City FC,Toronto FC,0,5,,,,Yankee Stadium,New York City,28355,RSSSF,rsssf:usa2016:587 espn:468039,,
+2016-0350,2016,Semifinal de conferência,,,2016-11-06,16:00,New York Red Bulls,CF Montréal,1,2,,,,Sports Illustrated Stadium,"Harrison, New Jersey",24314,RSSSF,rsssf:usa2016:588 espn:468041,,
+2016-0351,2016,Semifinal de conferência,,,2016-11-06,14:00,Colorado Rapids,Los Angeles Galaxy,1,0,3,1,,Dick's Sporting Goods Park,"Commerce City, Colorado",17782,RSSSF,rsssf:usa2016:589 espn:468040,,"aet, 3-1 pen"
+2016-0352,2016,Semifinal de conferência,,,2016-11-06,21:00,FC Dallas,Seattle Sounders,2,1,,,,Toyota Stadium,Toyota Stadium,14878,RSSSF,rsssf:usa2016:590 espn:468038,,
+2016-0353,2016,Final de conferência,,,2016-11-22,22:35,Seattle Sounders,Colorado Rapids,2,1,,,,Lumen Field,"Seattle, Washington",42774,RSSSF,rsssf:usa2016:595 espn:468196,,
+2016-0354,2016,Final de conferência,,,2016-11-22,20:00,CF Montréal,Toronto FC,3,2,,,,Stade Olympique (Montreal),Montreal,61004,RSSSF,rsssf:usa2016:596 espn:468197,,
 2016-0355,2016,Final de conferência,,,2016-11-27,16:00,Colorado Rapids,Seattle Sounders,0,1,,,,Dick's Sporting Goods Park,"Commerce City, Colorado",17695,RSSSF,rsssf:usa2016:600 espn:468195,,
 2016-0356,2016,Final de conferência,,,2016-11-30,19:00,Toronto FC,CF Montréal,5,2,,,,BMO Field,Toronto,36000,RSSSF,rsssf:usa2016:602 espn:468194,,aet
-2016-0357,2016,Final,,,2016-11-30,20:00,Toronto FC,Seattle Sounders,0,0,4,5,,BMO Field,Toronto,36045,RSSSF,rsssf:usa2016:605 espn:468711,,"aet, 4-5 pen"
+2016-0357,2016,Final,,,2016-12-10,20:00,Toronto FC,Seattle Sounders,0,0,4,5,,BMO Field,Toronto,36045,RSSSF,rsssf:usa2016:605 espn:468711,,"aet, 4-5 pen"
 2017-0001,2017,Primeira fase,,,2017-03-03,21:30,Portland Timbers,Minnesota United,5,1,,,,Providence Park,"Portland, Oregon",21144,RSSSF,rsssf:usa2017:59 espn:470301,,
 2017-0002,2017,Primeira fase,,,2017-03-04,14:00,Columbus Crew,Chicago Fire,1,1,,,,Historic Crew Stadium,"Columbus, Ohio",15023,RSSSF,rsssf:usa2017:61 espn:470300,,
 2017-0003,2017,Primeira fase,,,2017-03-04,16:00,Los Angeles Galaxy,FC Dallas,1,2,,,,Dignity Health Sports Park,"Carson, California",23554,RSSSF,rsssf:usa2017:62 espn:470299,,
@@ -5011,11 +5011,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0384,2017,Semifinal de conferência,,,2017-11-05,15:00,Toronto FC,New York Red Bulls,0,1,,,,BMO Field,Toronto,29974,RSSSF,rsssf:usa2017:634 espn:498044,,
 2017-0385,2017,Semifinal de conferência,,,2017-11-05,17:00,New York City FC,Columbus Crew,2,0,,,,Yankee Stadium,New York City,23246,RSSSF,rsssf:usa2017:635 espn:498045,,
 2017-0386,2017,Semifinal de conferência,,,2017-11-05,19:30,Portland Timbers,Houston Dynamo,1,2,,,,Providence Park,"Portland, Oregon",21144,RSSSF,rsssf:usa2017:636 espn:498046,,
-2017-0387,2017,Final de conferência,,,2017-11-05,,Columbus Crew,Toronto FC,0,0,,,,,,,RSSSF,rsssf:usa2017:641,,
-2017-0388,2017,Final de conferência,,,2017-11-05,,Houston Dynamo,Seattle Sounders,0,2,,,,,,,RSSSF,rsssf:usa2017:642,,
+2017-0387,2017,Final de conferência,,,2017-11-21,20:00,Columbus Crew,Toronto FC,0,0,,,,Historic Crew Stadium,"Columbus, Ohio",21289,RSSSF,rsssf:usa2017:641 espn:498325,,
+2017-0388,2017,Final de conferência,,,2017-11-21,21:30,Houston Dynamo,Seattle Sounders,0,2,,,,Shell Energy Stadium,"Houston, Texas",22661,RSSSF,rsssf:usa2017:642 espn:498324,,
 2017-0389,2017,Final de conferência,,,2017-11-29,19:30,Toronto FC,Columbus Crew,1,0,,,,BMO Field,Toronto,30392,RSSSF,rsssf:usa2017:646 espn:498323,,
 2017-0390,2017,Final de conferência,,,2017-11-30,22:30,Seattle Sounders,Houston Dynamo,3,0,,,,Lumen Field,"Seattle, Washington",45298,RSSSF,rsssf:usa2017:648 espn:498322,,
-2017-0391,2017,Final,,,2017-11-30,16:00,Toronto FC,Seattle Sounders,2,0,,,,BMO Field,Toronto,30584,RSSSF,rsssf:usa2017:652 espn:498370,,
+2017-0391,2017,Final,,,2017-12-09,16:00,Toronto FC,Seattle Sounders,2,0,,,,BMO Field,Toronto,30584,RSSSF,rsssf:usa2017:652 espn:498370,,
 2018-0001,2018,Primeira fase,,,2018-03-03,13:00,Toronto FC,Columbus Crew,0,2,,,,BMO Field,Toronto,26633,RSSSF,rsssf:usa2018:60 espn:502745,,
 2018-0002,2018,Primeira fase,,,2018-03-03,15:30,Houston Dynamo,Atlanta United,4,0,,,,Shell Energy Stadium,"Houston, Texas",20377,RSSSF,rsssf:usa2018:61 espn:502744,,
 2018-0003,2018,Primeira fase,,,2018-03-03,19:00,Philadelphia Union,New England Revolution,2,0,,,,Subaru Park,"Chester, Pennsylvania",16452,RSSSF,rsssf:usa2018:62 espn:502746,,
@@ -5411,19 +5411,19 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0393,2018,Quartas de final,,,2018-10-31,21:30,FC Dallas,Portland Timbers,1,2,,,,Toyota Stadium,Toyota Stadium,10297,RSSSF,rsssf:usa2018:639 espn:528091,,
 2018-0394,2018,Quartas de final,,,2018-11-01,20:00,DC United,Columbus Crew,2,2,2,3,,Audi Field,"Washington, District of Columbia",20600,RSSSF,rsssf:usa2018:641 espn:528090,,"aet, 2-3 pen"
 2018-0395,2018,Quartas de final,,,2018-11-01,23:00,Los Angeles FC,Real Salt Lake,2,3,,,,BMO Stadium,"Los Angeles, California",22000,RSSSF,rsssf:usa2018:642 espn:528089,,
-2018-0396,2018,Semifinal de conferência,,,2018-11-01,15:00,Columbus Crew,New York Red Bulls,1,0,,,,Historic Crew Stadium,"Columbus, Ohio",12892,RSSSF,rsssf:usa2018:647 espn:528154,,
-2018-0397,2018,Semifinal de conferência,,,2018-11-01,17:30,Portland Timbers,Seattle Sounders,2,1,,,,Providence Park,"Portland, Oregon",21144,RSSSF,rsssf:usa2018:648 espn:528155,,
-2018-0398,2018,Semifinal de conferência,,,2018-11-01,19:30,New York City FC,Atlanta United,0,1,,,,Yankee Stadium,New York City,19198,RSSSF,rsssf:usa2018:649 espn:528153,,
-2018-0399,2018,Semifinal de conferência,,,2018-11-01,22:00,Real Salt Lake,Sporting Kansas City,1,1,,,,America First Field,"Sandy, Utah",14045,RSSSF,rsssf:usa2018:650 espn:528156,,
+2018-0396,2018,Semifinal de conferência,,,2018-11-04,15:00,Columbus Crew,New York Red Bulls,1,0,,,,Historic Crew Stadium,"Columbus, Ohio",12892,RSSSF,rsssf:usa2018:647 espn:528154,,
+2018-0397,2018,Semifinal de conferência,,,2018-11-04,17:30,Portland Timbers,Seattle Sounders,2,1,,,,Providence Park,"Portland, Oregon",21144,RSSSF,rsssf:usa2018:648 espn:528155,,
+2018-0398,2018,Semifinal de conferência,,,2018-11-04,19:30,New York City FC,Atlanta United,0,1,,,,Yankee Stadium,New York City,19198,RSSSF,rsssf:usa2018:649 espn:528153,,
+2018-0399,2018,Semifinal de conferência,,,2018-11-04,22:00,Real Salt Lake,Sporting Kansas City,1,1,,,,America First Field,"Sandy, Utah",14045,RSSSF,rsssf:usa2018:650 espn:528156,,
 2018-0400,2018,Semifinal de conferência,,,2018-11-08,22:30,Seattle Sounders,Portland Timbers,3,2,2,4,,Lumen Field,"Seattle, Washington",39542,RSSSF,rsssf:usa2018:654 espn:528152,,"aet, 2-4 pen"
 2018-0401,2018,Semifinal de conferência,,,2018-11-11,17:30,Atlanta United,New York City FC,3,1,,,,Mercedes-Benz Stadium,"Atlanta, Georgia",70526,RSSSF,rsssf:usa2018:656 espn:528149,,
 2018-0402,2018,Semifinal de conferência,,,2018-11-11,19:30,New York Red Bulls,Columbus Crew,3,0,,,,Sports Illustrated Stadium,"Harrison, New Jersey",22789,RSSSF,rsssf:usa2018:657 espn:528150,,
 2018-0403,2018,Semifinal de conferência,,,2018-11-11,15:00,Sporting Kansas City,Real Salt Lake,4,2,,,,Children's Mercy Park,"Kansas City, Kansas",19918,RSSSF,rsssf:usa2018:658 espn:528151,,
-2018-0404,2018,Final de conferência,,,2018-11-11,,Atlanta United,New York Red Bulls,3,0,,,,,,,RSSSF,rsssf:usa2018:663,,
-2018-0405,2018,Final de conferência,,,2018-11-11,,Portland Timbers,Sporting Kansas City,0,0,,,,,,,RSSSF,rsssf:usa2018:664,,
-2018-0406,2018,Final de conferência,,,2018-11-11,,New York Red Bulls,Atlanta United,1,0,,,,,,,RSSSF,rsssf:usa2018:667,,
-2018-0407,2018,Final de conferência,,,2018-11-11,,Sporting Kansas City,Portland Timbers,2,3,,,,,,,RSSSF,rsssf:usa2018:668,,
-2018-0408,2018,Final,,,2018-11-11,,Atlanta United,Portland Timbers,2,0,,,,,,,RSSSF,rsssf:usa2018:671,,
+2018-0404,2018,Final de conferência,,,2018-11-25,17:00,Atlanta United,New York Red Bulls,3,0,,,,Mercedes-Benz Stadium,"Atlanta, Georgia",70016,RSSSF,rsssf:usa2018:663 espn:528394,,
+2018-0405,2018,Final de conferência,,,2018-11-25,19:30,Portland Timbers,Sporting Kansas City,0,0,,,,Providence Park,"Portland, Oregon",21144,RSSSF,rsssf:usa2018:664 espn:528393,,
+2018-0406,2018,Final de conferência,,,2018-11-29,19:30,New York Red Bulls,Atlanta United,1,0,,,,Sports Illustrated Stadium,"Harrison, New Jersey",22137,RSSSF,rsssf:usa2018:667 espn:528392,,
+2018-0407,2018,Final de conferência,,,2018-11-29,21:30,Sporting Kansas City,Portland Timbers,2,3,,,,Children's Mercy Park,"Kansas City, Kansas",20091,RSSSF,rsssf:usa2018:668 espn:528391,,
+2018-0408,2018,Final,,,2018-12-08,20:00,Atlanta United,Portland Timbers,2,0,,,,Mercedes-Benz Stadium,"Atlanta, Georgia",73019,RSSSF,rsssf:usa2018:671 espn:528801,,
 2019-0001,2019,Primeira fase,,,2019-03-02,13:00,Philadelphia Union,Toronto FC,1,3,,,,Subaru Park,"Chester, Pennsylvania",16498,RSSSF,rsssf:usa2019:61 espn:532605,,
 2019-0002,2019,Primeira fase,,,2019-03-02,14:30,Orlando City,New York City FC,2,2,,,,Inter&Co Stadium,"Orlando, Florida",25527,RSSSF,rsssf:usa2019:62 espn:532604,,
 2019-0003,2019,Primeira fase,,,2019-03-02,16:30,Columbus Crew,New York Red Bulls,1,1,,,,Historic Crew Stadium,"Columbus, Ohio",17931,RSSSF,rsssf:usa2019:63 espn:532603,,
@@ -5842,9 +5842,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0416,2019,Semifinal de conferência,,,2019-10-24,20:00,Atlanta United,Philadelphia Union,2,0,,,,Mercedes-Benz Stadium,"Atlanta, Georgia",41507,RSSSF,rsssf:usa2019:674 espn:558277,,
 2019-0417,2019,Semifinal de conferência,,,2019-10-23,22:00,Seattle Sounders,Real Salt Lake,2,0,,,,Lumen Field,"Seattle, Washington",37722,RSSSF,rsssf:usa2019:678 espn:558278,,
 2019-0418,2019,Semifinal de conferência,,,2019-10-24,22:30,Los Angeles FC,Los Angeles Galaxy,5,3,,,,BMO Stadium,"Los Angeles, California",22902,RSSSF,rsssf:usa2019:680 espn:557512,,
-2019-0419,2019,Final de conferência,,,2019-10-24,22:00,Los Angeles FC,Seattle Sounders,1,3,,,,BMO Stadium,"Los Angeles, California",22099,RSSSF,rsssf:usa2019:685 espn:558276,,
-2019-0420,2019,Final de conferência,,,2019-10-24,20:00,Atlanta United,Toronto FC,1,2,,,,Mercedes-Benz Stadium,"Atlanta, Georgia",44055,RSSSF,rsssf:usa2019:687 espn:558275,,
-2019-0421,2019,Final,,,2019-10-24,,Seattle Sounders,Toronto FC,3,1,,,,,,,RSSSF,rsssf:usa2019:690,,
+2019-0419,2019,Final de conferência,,,2019-10-29,22:00,Los Angeles FC,Seattle Sounders,1,3,,,,BMO Stadium,"Los Angeles, California",22099,RSSSF,rsssf:usa2019:685 espn:558276,,
+2019-0420,2019,Final de conferência,,,2019-10-30,20:00,Atlanta United,Toronto FC,1,2,,,,Mercedes-Benz Stadium,"Atlanta, Georgia",44055,RSSSF,rsssf:usa2019:687 espn:558275,,
+2019-0421,2019,Final,,,2019-11-10,15:00,Seattle Sounders,Toronto FC,3,1,,,,Lumen Field,"Seattle, Washington",69274,RSSSF,rsssf:usa2019:690 espn:557509,,
 2020-0001,2020,Primeira fase,,1,2020-02-29,13:00,DC United,Colorado Rapids,1,2,,,,Audi Field,"Washington, District of Columbia",16932,RSSSF,rsssf:usa2020:72 espn:560551,,
 2020-0002,2020,Primeira fase,,1,2020-02-29,15:00,CF Montréal,New England Revolution,2,1,,,,Stade Olympique (Montreal),Montreal,21006,RSSSF,rsssf:usa2020:73 espn:560550,,
 2020-0003,2020,Primeira fase,,1,2020-02-29,15:30,Houston Dynamo,Los Angeles Galaxy,1,1,,,,Shell Energy Stadium,"Houston, Texas",22039,RSSSF,rsssf:usa2020:74 espn:560549,,
@@ -6137,8 +6137,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0290,2020,Primeira fase,,2,2020-11-08,18:30,Vancouver Whitecaps,Los Angeles Galaxy,3,0,,,,Providence Park,"Portland, Oregon",,RSSSF,rsssf:usa2020:496 espn:585609,,
 2020-0291,2020,Primeira fase,,2,2020-11-08,18:30,Los Angeles FC,Portland Timbers,1,1,,,,BMO Stadium,"Los Angeles, California",,RSSSF,rsssf:usa2020:497 espn:585612,,
 2020-0292,2020,Primeira fase,,2,2020-11-08,18:30,Houston Dynamo,Colorado Rapids,1,2,,,,Shell Energy Stadium,"Houston, Texas",2327,RSSSF,rsssf:usa2020:498 espn:585608,,
-2020-0293,2020,Playoffs,,2,2020-11-08,,New England Revolution,CF Montréal,2,1,,,,,,,RSSSF,rsssf:usa2020:565,,
-2020-0294,2020,Playoffs,,2,2020-11-08,,Nashville SC,Inter Miami,3,0,,,,,,,RSSSF,rsssf:usa2020:566,,
+2020-0293,2020,Playoffs,,2,2020-11-20,18:30,New England Revolution,CF Montréal,2,1,,,,Gillette Stadium,"Foxborough, Massachusetts",,RSSSF,rsssf:usa2020:565 espn:588159,,
+2020-0294,2020,Playoffs,,2,2020-11-20,21:00,Nashville SC,Inter Miami,3,0,,,,"Nissan Stadium, Nashville","Nashville, Tennessee",3240,RSSSF,rsssf:usa2020:566 espn:588158,,
 2020-0295,2020,Primeira fase dos playoffs,,2,2020-11-22,16:00,Sporting Kansas City,San Jose Earthquakes,3,3,3,0,,Children's Mercy Park,"Kansas City, Kansas",,RSSSF,rsssf:usa2020:571 espn:588156,,"aet, 3-0 pen"
 2020-0296,2020,Primeira fase dos playoffs,,2,2020-11-22,19:30,Minnesota United,Colorado Rapids,3,0,,,,Allianz Field,"Saint Paul, Minnesota",,RSSSF,rsssf:usa2020:572 espn:588167,,
 2020-0297,2020,Primeira fase dos playoffs,,2,2020-11-22,22:00,Portland Timbers,FC Dallas,1,1,7,8,,Providence Park,"Portland, Oregon",,RSSSF,rsssf:usa2020:573 espn:588168,,"aet, 7-8 pen"
@@ -6147,13 +6147,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0300,2020,Primeira fase dos playoffs,,2,2020-11-21,15:00,Columbus Crew,New York Red Bulls,3,2,,,,Historic Crew Stadium,"Columbus, Ohio",,RSSSF,rsssf:usa2020:579 espn:588166,,
 2020-0301,2020,Primeira fase dos playoffs,,2,2020-11-24,18:00,Toronto FC,Nashville SC,0,1,,,,Pratt & Whitney Stadium at Rentschler Field,"East Hartford, Connecticut",,RSSSF,rsssf:usa2020:581 espn:588155,,aet
 2020-0302,2020,Primeira fase dos playoffs,,2,2020-11-24,20:00,Philadelphia Union,New England Revolution,0,2,,,,Subaru Park,"Chester, Pennsylvania",,RSSSF,rsssf:usa2020:582 espn:588169,,
-2020-0303,2020,Quartas de final,,2,2020-11-24,15:00,Orlando City,New England Revolution,1,3,,,,Inter&Co Stadium,"Orlando, Florida",,RSSSF,rsssf:usa2020:586 espn:588154,,
-2020-0304,2020,Quartas de final,,2,2020-11-24,20:00,Columbus Crew,Nashville SC,2,0,,,,Historic Crew Stadium,"Columbus, Ohio",,RSSSF,rsssf:usa2020:587 espn:588171,,aet
-2020-0305,2020,Quartas de final,,2,2020-12-01,21:30,Seattle Sounders,FC Dallas,1,0,,,,Lumen Field,"Seattle, Washington",,RSSSF,rsssf:usa2020:590 espn:588153,,
-2020-0306,2020,Quartas de final,,2,2020-12-03,20:30,Sporting Kansas City,Minnesota United,0,3,,,,Children's Mercy Park,"Kansas City, Kansas",,RSSSF,rsssf:usa2020:592 espn:588152,,
-2020-0307,2020,Semifinal de conferência,,2,2020-12-03,15:00,Columbus Crew,New England Revolution,1,0,,,,Historic Crew Stadium,"Columbus, Ohio",,RSSSF,rsssf:usa2020:596 espn:588151,,
-2020-0308,2020,Semifinal de conferência,,2,2020-12-03,21:30,Seattle Sounders,Minnesota United,3,2,,,,Lumen Field,"Seattle, Washington",,RSSSF,rsssf:usa2020:598 espn:588172,,
-2020-0309,2020,Final,,2,2020-12-03,20:30,Columbus Crew,Seattle Sounders,3,0,,,,Historic Crew Stadium,"Columbus, Ohio",1500,RSSSF,rsssf:usa2020:601 espn:588150,,
+2020-0303,2020,Quartas de final,,,2020-11-29,15:00,Orlando City,New England Revolution,1,3,,,,Inter&Co Stadium,"Orlando, Florida",,RSSSF,rsssf:usa2020:586 espn:588154,,
+2020-0304,2020,Quartas de final,,,2020-11-29,20:00,Columbus Crew,Nashville SC,2,0,,,,Historic Crew Stadium,"Columbus, Ohio",,RSSSF,rsssf:usa2020:587 espn:588171,,aet
+2020-0305,2020,Quartas de final,,,2020-12-01,21:30,Seattle Sounders,FC Dallas,1,0,,,,Lumen Field,"Seattle, Washington",,RSSSF,rsssf:usa2020:590 espn:588153,,
+2020-0306,2020,Quartas de final,,,2020-12-03,20:30,Sporting Kansas City,Minnesota United,0,3,,,,Children's Mercy Park,"Kansas City, Kansas",,RSSSF,rsssf:usa2020:592 espn:588152,,
+2020-0307,2020,Semifinal de conferência,,,2020-12-06,15:00,Columbus Crew,New England Revolution,1,0,,,,Historic Crew Stadium,"Columbus, Ohio",,RSSSF,rsssf:usa2020:596 espn:588151,,
+2020-0308,2020,Semifinal de conferência,,,2020-12-07,21:30,Seattle Sounders,Minnesota United,3,2,,,,Lumen Field,"Seattle, Washington",,RSSSF,rsssf:usa2020:598 espn:588172,,
+2020-0309,2020,Final,,,2020-12-12,20:30,Columbus Crew,Seattle Sounders,3,0,,,,Historic Crew Stadium,"Columbus, Ohio",1500,RSSSF,rsssf:usa2020:601 espn:588150,,
 2021-0001,2021,Primeira fase,,1,2021-04-16,20:00,Houston Dynamo,San Jose Earthquakes,2,1,,,,Shell Energy Stadium,"Houston, Texas",6376,RSSSF,rsssf:usa2021:64 espn:596676,,
 2021-0002,2021,Primeira fase,,1,2021-04-16,21:30,Seattle Sounders,Minnesota United,4,0,,,,Lumen Field,"Seattle, Washington",7042,RSSSF,rsssf:usa2021:65 espn:596675,,
 2021-0003,2021,Primeira fase,,1,2021-04-17,14:00,CF Montréal,Toronto FC,4,2,,,,Chase Stadium,"Fort Lauderdale, Florida",,RSSSF,rsssf:usa2021:67 espn:596673,,
@@ -6354,7 +6354,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0198,2021,Primeira fase,,16,2021-07-26,19:30,Inter Miami,Philadelphia Union,1,1,,,,Chase Stadium,"Fort Lauderdale, Florida",14057,RSSSF,rsssf:usa2021:345 espn:597883,,
 2021-0199,2021,Primeira fase,,16,2021-07-26,20:00,DC United,New York Red Bulls,1,0,,,,Audi Field,"Washington, District of Columbia",15912,RSSSF,rsssf:usa2021:346 espn:597886,,
 2021-0200,2021,Primeira fase,,16,2021-07-26,21:00,Seattle Sounders,Sporting Kansas City,1,3,,,,Lumen Field,"Seattle, Washington",32790,RSSSF,rsssf:usa2021:347 espn:597887,,
-2021-0201,2021,Primeira fase,,16,2021-07-26,22:30,Los Angeles FC,Minnesota United,2,2,,,,BMO Stadium,"Los Angeles, California",22003,RSSSF,rsssf:usa2021:351 espn:597889,,
+2021-0201,2021,Primeira fase,,16,2021-07-28,22:30,Los Angeles FC,Minnesota United,2,2,,,,BMO Stadium,"Los Angeles, California",22003,RSSSF,rsssf:usa2021:351 espn:597889,,
 2021-0202,2021,Primeira fase,,17,2021-07-30,19:30,New York City FC,Columbus Crew,4,1,,,,Yankee Stadium,New York City,,RSSSF,rsssf:usa2021:355 espn:597890,,
 2021-0203,2021,Primeira fase,,17,2021-07-30,20:00,Orlando City,Atlanta United,3,2,,,,Inter&Co Stadium,"Orlando, Florida",18910,RSSSF,rsssf:usa2021:356 espn:597891,,
 2021-0204,2021,Primeira fase,,17,2021-07-30,22:00,Los Angeles Galaxy,Portland Timbers,4,1,,,,Dignity Health Sports Park,"Carson, California",15644,RSSSF,rsssf:usa2021:357 espn:597892,,
@@ -6491,8 +6491,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0335,2021,Primeira fase,,27,2021-09-19,16:00,Philadelphia Union,Orlando City,3,1,,,,Subaru Park,"Chester, Pennsylvania",15032,RSSSF,rsssf:usa2021:541 espn:598024,,
 2021-0336,2021,Primeira fase,,27,2021-09-19,19:30,Portland Timbers,Los Angeles FC,2,1,,,,Providence Park,"Portland, Oregon",21311,RSSSF,rsssf:usa2021:542 espn:598025,,
 2021-0337,2021,Primeira fase,,27,2021-09-19,21:00,Colorado Rapids,Vancouver Whitecaps,1,1,,,,Dick's Sporting Goods Park,"Commerce City, Colorado",8454,RSSSF,rsssf:usa2021:543 espn:598026,,
-2021-0338,2021,Primeira fase,,27,2021-09-19,19:30,Inter Miami,Nashville SC,1,5,,,,Chase Stadium,"Fort Lauderdale, Florida",13033,RSSSF,rsssf:usa2021:547 espn:598027,,
-2021-0339,2021,Primeira fase,,27,2021-09-19,20:00,Chicago Fire,New England Revolution,2,3,,,,Soldier Field,"Chicago, Illinois",7052,RSSSF,rsssf:usa2021:548 espn:598125,,
+2021-0338,2021,Primeira fase,,27,2021-09-22,19:30,Inter Miami,Nashville SC,1,5,,,,Chase Stadium,"Fort Lauderdale, Florida",13033,RSSSF,rsssf:usa2021:547 espn:598027,,
+2021-0339,2021,Primeira fase,,27,2021-09-22,20:00,Chicago Fire,New England Revolution,2,3,,,,Soldier Field,"Chicago, Illinois",7052,RSSSF,rsssf:usa2021:548 espn:598125,,
 2021-0340,2021,Primeira fase,,28,2021-09-25,15:30,Philadelphia Union,Atlanta United,1,0,,,,Subaru Park,"Chester, Pennsylvania",,RSSSF,rsssf:usa2021:552 espn:598028,,
 2021-0341,2021,Primeira fase,,28,2021-09-25,19:00,New England Revolution,Orlando City,2,1,,,,Gillette Stadium,"Foxborough, Massachusetts",23506,RSSSF,rsssf:usa2021:553 espn:598029,,
 2021-0342,2021,Primeira fase,,28,2021-09-25,19:30,Columbus Crew,CF Montréal,2,1,,,,ScottsMiracle-Gro Field,"Columbus, Ohio",19423,RSSSF,rsssf:usa2021:554 espn:598030,,
@@ -6596,10 +6596,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0440,2021,Primeira fase,,35,2021-10-31,19:30,Philadelphia Union,FC Cincinnati,2,0,,,,Subaru Park,"Chester, Pennsylvania",13488,RSSSF,rsssf:usa2021:692 espn:598120,,
 2021-0441,2021,Primeira fase,,35,2021-11-01,22:00,Seattle Sounders,Los Angeles Galaxy,1,1,,,,Lumen Field,"Seattle, Washington",32781,RSSSF,rsssf:usa2021:694 espn:598128,,
 2021-0442,2021,Primeira fase,,35,2021-11-02,22:30,Los Angeles FC,Vancouver Whitecaps,1,1,,,,BMO Stadium,"Los Angeles, California",22221,RSSSF,rsssf:usa2021:696 espn:598129,,
-2021-0443,2021,Primeira fase,,35,2021-11-02,19:30,CF Montréal,Houston Dynamo,2,0,,,,Stade Saputo,Montreal,,RSSSF,rsssf:usa2021:702 espn:598131,,
-2021-0444,2021,Primeira fase,,35,2021-11-02,19:30,New York Red Bulls,Atlanta United,0,0,,,,Sports Illustrated Stadium,"Harrison, New Jersey",15934,RSSSF,rsssf:usa2021:703 espn:598130,,
-2021-0445,2021,Primeira fase,,35,2021-11-02,21:00,Austin FC,Sporting Kansas City,3,1,,,,Q2 Stadium,"Austin, Texas",20738,RSSSF,rsssf:usa2021:704 espn:598132,,
-2021-0446,2021,Primeira fase,,35,2021-11-02,22:30,Real Salt Lake,Portland Timbers,1,3,,,,America First Field,"Sandy, Utah",18405,RSSSF,rsssf:usa2021:705 espn:598133,,
+2021-0443,2021,Primeira fase,,35,2021-11-03,19:30,CF Montréal,Houston Dynamo,2,0,,,,Stade Saputo,Montreal,,RSSSF,rsssf:usa2021:702 espn:598131,,
+2021-0444,2021,Primeira fase,,35,2021-11-03,19:30,New York Red Bulls,Atlanta United,0,0,,,,Sports Illustrated Stadium,"Harrison, New Jersey",15934,RSSSF,rsssf:usa2021:703 espn:598130,,
+2021-0445,2021,Primeira fase,,35,2021-11-03,21:00,Austin FC,Sporting Kansas City,3,1,,,,Q2 Stadium,"Austin, Texas",20738,RSSSF,rsssf:usa2021:704 espn:598132,,
+2021-0446,2021,Primeira fase,,35,2021-11-03,22:30,Real Salt Lake,Portland Timbers,1,3,,,,America First Field,"Sandy, Utah",18405,RSSSF,rsssf:usa2021:705 espn:598133,,
 2021-0447,2021,Primeira fase,,36,2021-11-07,15:30,CF Montréal,Orlando City,0,2,,,,Stade Saputo,Montreal,,RSSSF,rsssf:usa2021:708 espn:598134,,
 2021-0448,2021,Primeira fase,,36,2021-11-07,15:30,Columbus Crew,Chicago Fire,2,0,,,,ScottsMiracle-Gro Field,"Columbus, Ohio",19351,RSSSF,rsssf:usa2021:709 espn:598140,,
 2021-0449,2021,Primeira fase,,36,2021-11-07,15:30,FC Cincinnati,Atlanta United,1,2,,,,TQL Stadium,"Cincinnati, Ohio",23663,RSSSF,rsssf:usa2021:710 espn:598135,,
@@ -6613,19 +6613,19 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0457,2021,Primeira fase,,36,2021-11-07,18:00,San Jose Earthquakes,FC Dallas,1,1,,,,PayPal Park,"San Jose, California",,RSSSF,rsssf:usa2021:718 espn:598141,,
 2021-0458,2021,Primeira fase,,36,2021-11-07,18:00,Sporting Kansas City,Real Salt Lake,0,1,,,,Children's Mercy Park,"Kansas City, Kansas",19022,RSSSF,rsssf:usa2021:719 espn:598145,,
 2021-0459,2021,Primeira fase,,36,2021-11-07,18:00,Vancouver Whitecaps,Seattle Sounders,1,1,,,,BC Place,Vancouver,,RSSSF,rsssf:usa2021:720 espn:598144,,
-2021-0460,2021,Quartas de final,,36,2021-11-20,14:30,Philadelphia Union,New York Red Bulls,1,0,,,,Subaru Park,"Chester, Pennsylvania",18623,RSSSF,rsssf:usa2021:767 espn:621677,,aet
-2021-0461,2021,Quartas de final,,36,2021-11-21,15:00,New York City FC,Atlanta United,2,0,,,,Yankee Stadium,New York City,25267,RSSSF,rsssf:usa2021:769 espn:621675,,
-2021-0462,2021,Quartas de final,,36,2021-11-23,20:00,Nashville SC,Orlando City,3,1,,,,"Nissan Stadium, Nashville","Nashville, Tennessee",26043,RSSSF,rsssf:usa2021:771 espn:621673,,
-2021-0463,2021,Quartas de final,,36,2021-11-20,17:00,Sporting Kansas City,Vancouver Whitecaps,3,1,,,,Children's Mercy Park,"Kansas City, Kansas",19817,RSSSF,rsssf:usa2021:776 espn:621676,,
-2021-0464,2021,Quartas de final,,36,2021-11-21,17:30,Portland Timbers,Minnesota United,3,1,,,,Providence Park,"Portland, Oregon",22533,RSSSF,rsssf:usa2021:778 espn:621674,,
-2021-0465,2021,Quartas de final,,36,2021-11-23,22:30,Seattle Sounders,Real Salt Lake,0,0,5,6,,Lumen Field,"Seattle, Washington",34012,RSSSF,rsssf:usa2021:780 espn:621672,,"aet, 5-6 pen"
-2021-0466,2021,Semifinal de conferência,,36,2021-11-28,17:30,Philadelphia Union,Nashville SC,1,1,2,0,,Subaru Park,"Chester, Pennsylvania",19076,RSSSF,rsssf:usa2021:787 espn:621977,,"aet, 2-0 pen"
-2021-0467,2021,Semifinal de conferência,,36,2021-11-30,19:30,New England Revolution,New York City FC,2,2,3,5,,Gillette Stadium,"Foxborough, Massachusetts",25509,RSSSF,rsssf:usa2021:789 espn:621670,,"aet, 3-5 pen"
-2021-0468,2021,Semifinal de conferência,,36,2021-11-25,16:30,Colorado Rapids,Portland Timbers,0,1,,,,Dick's Sporting Goods Park,"Commerce City, Colorado",17438,RSSSF,rsssf:usa2021:793 espn:621671,,
-2021-0469,2021,Semifinal de conferência,,36,2021-11-28,15:00,Sporting Kansas City,Real Salt Lake,1,2,,,,Children's Mercy Park,"Kansas City, Kansas",21650,RSSSF,rsssf:usa2021:795 espn:621978,,
-2021-0470,2021,Final de conferência,,36,2021-11-28,15:00,Philadelphia Union,New York City FC,1,2,,,,Subaru Park,"Chester, Pennsylvania",19487,RSSSF,rsssf:usa2021:800 espn:622133,,
-2021-0471,2021,Final de conferência,,36,2021-11-28,18:30,Portland Timbers,Real Salt Lake,2,0,,,,Providence Park,"Portland, Oregon",,RSSSF,rsssf:usa2021:803 espn:622134,,
-2021-0472,2021,Final,,36,2021-11-28,,Portland Timbers,New York City FC,1,1,2,4,,,,,RSSSF,rsssf:usa2021:806,,"aet, 2-4 pen"
+2021-0460,2021,Quartas de final,,,2021-11-20,14:30,Philadelphia Union,New York Red Bulls,1,0,,,,Subaru Park,"Chester, Pennsylvania",18623,RSSSF,rsssf:usa2021:767 espn:621677,,aet
+2021-0461,2021,Quartas de final,,,2021-11-21,15:00,New York City FC,Atlanta United,2,0,,,,Yankee Stadium,New York City,25267,RSSSF,rsssf:usa2021:769 espn:621675,,
+2021-0462,2021,Quartas de final,,,2021-11-23,20:00,Nashville SC,Orlando City,3,1,,,,"Nissan Stadium, Nashville","Nashville, Tennessee",26043,RSSSF,rsssf:usa2021:771 espn:621673,,
+2021-0463,2021,Quartas de final,,,2021-11-20,17:00,Sporting Kansas City,Vancouver Whitecaps,3,1,,,,Children's Mercy Park,"Kansas City, Kansas",19817,RSSSF,rsssf:usa2021:776 espn:621676,,
+2021-0464,2021,Quartas de final,,,2021-11-21,17:30,Portland Timbers,Minnesota United,3,1,,,,Providence Park,"Portland, Oregon",22533,RSSSF,rsssf:usa2021:778 espn:621674,,
+2021-0465,2021,Quartas de final,,,2021-11-23,22:30,Seattle Sounders,Real Salt Lake,0,0,5,6,,Lumen Field,"Seattle, Washington",34012,RSSSF,rsssf:usa2021:780 espn:621672,,"aet, 5-6 pen"
+2021-0466,2021,Semifinal de conferência,,,2021-11-28,17:30,Philadelphia Union,Nashville SC,1,1,2,0,,Subaru Park,"Chester, Pennsylvania",19076,RSSSF,rsssf:usa2021:787 espn:621977,,"aet, 2-0 pen"
+2021-0467,2021,Semifinal de conferência,,,2021-11-30,19:30,New England Revolution,New York City FC,2,2,3,5,,Gillette Stadium,"Foxborough, Massachusetts",25509,RSSSF,rsssf:usa2021:789 espn:621670,,"aet, 3-5 pen"
+2021-0468,2021,Semifinal de conferência,,,2021-11-25,16:30,Colorado Rapids,Portland Timbers,0,1,,,,Dick's Sporting Goods Park,"Commerce City, Colorado",17438,RSSSF,rsssf:usa2021:793 espn:621671,,
+2021-0469,2021,Semifinal de conferência,,,2021-11-28,15:00,Sporting Kansas City,Real Salt Lake,1,2,,,,Children's Mercy Park,"Kansas City, Kansas",21650,RSSSF,rsssf:usa2021:795 espn:621978,,
+2021-0470,2021,Final de conferência,,,2021-12-05,15:00,Philadelphia Union,New York City FC,1,2,,,,Subaru Park,"Chester, Pennsylvania",19487,RSSSF,rsssf:usa2021:800 espn:622133,,
+2021-0471,2021,Final de conferência,,,2021-12-04,18:30,Portland Timbers,Real Salt Lake,2,0,,,,Providence Park,"Portland, Oregon",,RSSSF,rsssf:usa2021:803 espn:622134,,
+2021-0472,2021,Final,,,2021-12-11,15:00,Portland Timbers,New York City FC,1,1,2,4,,Providence Park,"Portland, Oregon",25218,RSSSF,rsssf:usa2021:806 espn:622709,,"aet, 2-4 pen"
 2022-0001,2022,Primeira fase,,,2022-02-26,13:00,Philadelphia Union,Minnesota United,1,1,,,,Subaru Park,"Chester, Pennsylvania",17487,RSSSF,rsssf:usa2022:66 espn:622068,,
 2022-0002,2022,Primeira fase,,,2022-02-26,15:30,Columbus Crew,Vancouver Whitecaps,4,0,,,,ScottsMiracle-Gro Field,"Columbus, Ohio",18939,RSSSF,rsssf:usa2022:67 espn:622067,,
 2022-0003,2022,Primeira fase,,,2022-02-26,15:30,Los Angeles FC,Colorado Rapids,3,0,,,,BMO Stadium,"Los Angeles, California",22010,RSSSF,rsssf:usa2022:68 espn:622066,,
@@ -7113,9 +7113,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0485,2022,Semifinal de conferência,,,2022-10-23,13:00,CF Montréal,New York City FC,1,3,,,,Stade Saputo,Montreal,19619,RSSSF,rsssf:usa2022:739 espn:654711,,
 2022-0486,2022,Semifinal de conferência,,,2022-10-20,22:00,Los Angeles FC,Los Angeles Galaxy,3,2,,,,BMO Stadium,"Los Angeles, California",22305,RSSSF,rsssf:usa2022:743 espn:654693,,
 2022-0487,2022,Semifinal de conferência,,,2022-10-23,20:00,Austin FC,FC Dallas,2,1,,,,Q2 Stadium,"Austin, Texas",20738,RSSSF,rsssf:usa2022:745 espn:654712,,
-2022-0488,2022,Final de conferência,,,2022-10-23,20:00,Philadelphia Union,New York City FC,3,1,,,,Subaru Park,"Chester, Pennsylvania",19770,RSSSF,rsssf:usa2022:750 espn:655662,,
-2022-0489,2022,Final de conferência,,,2022-10-23,15:00,Los Angeles FC,Austin FC,3,0,,,,BMO Stadium,"Los Angeles, California",22175,RSSSF,rsssf:usa2022:753 espn:655661,,
-2022-0490,2022,Final,,,2022-10-23,,Los Angeles FC,Philadelphia Union,3,3,3,0,,,,,RSSSF,rsssf:usa2022:756,,"aet, 3-0 pen"
+2022-0488,2022,Final de conferência,,,2022-10-30,20:00,Philadelphia Union,New York City FC,3,1,,,,Subaru Park,"Chester, Pennsylvania",19770,RSSSF,rsssf:usa2022:750 espn:655662,,
+2022-0489,2022,Final de conferência,,,2022-10-30,15:00,Los Angeles FC,Austin FC,3,0,,,,BMO Stadium,"Los Angeles, California",22175,RSSSF,rsssf:usa2022:753 espn:655661,,
+2022-0490,2022,Final,,,2022-11-05,16:00,Los Angeles FC,Philadelphia Union,3,3,3,0,,BMO Stadium,"Los Angeles, California",22384,RSSSF,rsssf:usa2022:756 espn:655997,,"aet, 3-0 pen"
 2023-0001,2023,Primeira fase,,,2023-02-25,16:30,Nashville SC,New York City FC,2,0,,,,GEODIS Park,"Nashville, Tennessee",28051,RSSSF,rsssf:usa2023:67 espn:659576,,
 2023-0002,2023,Primeira fase,,,2023-02-25,19:30,Atlanta United,San Jose Earthquakes,2,1,,,,Mercedes-Benz Stadium,"Atlanta, Georgia",67538,RSSSF,rsssf:usa2023:68 espn:659582,,
 2023-0003,2023,Primeira fase,,,2023-02-25,19:30,Charlotte FC,New England Revolution,0,1,,,,Bank of America Stadium,"Charlotte, North Carolina",69345,RSSSF,rsssf:usa2023:69 espn:659581,,
@@ -7611,8 +7611,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0493,2023,Primeira fase,,,2023-10-21,21:00,Sporting Kansas City,Minnesota United,3,1,,,,Children's Mercy Park,"Kansas City, Kansas",20479,RSSSF,rsssf:usa2023:665 espn:660059,,
 2023-0494,2023,Primeira fase,,,2023-10-21,21:00,St. Louis City SC,Seattle Sounders,0,2,,,,Energizer Park,"St. Louis, Missouri",22423,RSSSF,rsssf:usa2023:666 espn:660062,,
 2023-0495,2023,Primeira fase,,,2023-10-21,21:00,Vancouver Whitecaps,Los Angeles FC,1,1,,,,BC Place,Vancouver,25146,RSSSF,rsssf:usa2023:667 espn:660067,,
-2023-0496,2023,Repescagem,,,2023-10-21,19:30,New York Red Bulls,Charlotte FC,5,2,,,,Sports Illustrated Stadium,"Harrison, New Jersey",16074,RSSSF,rsssf:usa2023:714 espn:689566,,
-2023-0497,2023,Repescagem,,,2023-10-21,21:30,Sporting Kansas City,San Jose Earthquakes,0,0,4,2,,Children's Mercy Park,"Kansas City, Kansas",17437,RSSSF,rsssf:usa2023:716 espn:689567,,4-2 pen
+2023-0496,2023,Repescagem,,,2023-10-25,19:30,New York Red Bulls,Charlotte FC,5,2,,,,Sports Illustrated Stadium,"Harrison, New Jersey",16074,RSSSF,rsssf:usa2023:714 espn:689566,,
+2023-0497,2023,Repescagem,,,2023-10-25,21:30,Sporting Kansas City,San Jose Earthquakes,0,0,4,2,,Children's Mercy Park,"Kansas City, Kansas",17437,RSSSF,rsssf:usa2023:716 espn:689567,,4-2 pen
 2023-0498,2023,Quartas de final,,,2023-10-28,17:00,Philadelphia Union,New England Revolution,3,1,,,,Subaru Park,"Chester, Pennsylvania",18623,RSSSF,rsssf:usa2023:722 espn:689598,,
 2023-0499,2023,Quartas de final,,,2023-10-29,20:00,FC Cincinnati,New York Red Bulls,3,0,,,,TQL Stadium,"Cincinnati, Ohio",24022,RSSSF,rsssf:usa2023:724 espn:689589,,
 2023-0500,2023,Quartas de final,,,2023-10-30,19:00,Orlando City,Nashville SC,1,0,,,,Inter&Co Stadium,"Orlando, Florida",19744,RSSSF,rsssf:usa2023:726 espn:689592,,
@@ -7637,13 +7637,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0519,2023,Quartas de final,,,2023-11-10,22:00,Seattle Sounders,FC Dallas,1,0,,,,Lumen Field,"Seattle, Washington",33048,RSSSF,rsssf:usa2023:771 espn:689606,,
 2023-0520,2023,Quartas de final,,,2023-11-11,18:00,Houston Dynamo,Real Salt Lake,1,1,4,3,,Shell Energy Stadium,"Houston, Texas",16374,RSSSF,rsssf:usa2023:773 espn:689612,,4-3 pen
 2023-0521,2023,Quartas de final,,,2023-11-11,,St. Louis City SC,Sporting Kansas City,,,,,n/p,,,,RSSSF,rsssf:usa2023:774,,
-2023-0522,2023,Semifinal de conferência,,,2023-11-11,,Orlando City,Columbus Crew,0,2,,,,,,,RSSSF,rsssf:usa2023:779,,aet
-2023-0523,2023,Semifinal de conferência,,,2023-11-11,,FC Cincinnati,Philadelphia Union,1,0,,,,,,,RSSSF,rsssf:usa2023:780,,
-2023-0524,2023,Semifinal de conferência,,,2023-11-11,,Houston Dynamo,Sporting Kansas City,1,0,,,,,,,RSSSF,rsssf:usa2023:782,,
-2023-0525,2023,Semifinal de conferência,,,2023-11-11,,Seattle Sounders,Los Angeles FC,0,1,,,,,,,RSSSF,rsssf:usa2023:783,,
-2023-0526,2023,Final de conferência,,,2023-11-11,,FC Cincinnati,Columbus Crew,2,3,,,,,,,RSSSF,rsssf:usa2023:787,,aet
-2023-0527,2023,Final de conferência,,,2023-11-11,,Los Angeles FC,Houston Dynamo,2,0,,,,,,,RSSSF,rsssf:usa2023:789,,
-2023-0528,2023,Final,,,2023-11-11,,Columbus Crew,Los Angeles FC,2,1,,,,,,,RSSSF,rsssf:usa2023:792,,
+2023-0522,2023,Semifinal de conferência,,,2023-11-25,17:30,Orlando City,Columbus Crew,0,2,,,,Inter&Co Stadium,"Orlando, Florida",25527,RSSSF,rsssf:usa2023:779 espn:690126,,aet
+2023-0523,2023,Semifinal de conferência,,,2023-11-25,20:00,FC Cincinnati,Philadelphia Union,1,0,,,,TQL Stadium,"Cincinnati, Ohio",25513,RSSSF,rsssf:usa2023:780 espn:690127,,
+2023-0524,2023,Semifinal de conferência,,,2023-11-26,19:00,Houston Dynamo,Sporting Kansas City,1,0,,,,Shell Energy Stadium,"Houston, Texas",20319,RSSSF,rsssf:usa2023:782 espn:690128,,
+2023-0525,2023,Semifinal de conferência,,,2023-11-26,21:30,Seattle Sounders,Los Angeles FC,0,1,,,,Lumen Field,"Seattle, Washington",33649,RSSSF,rsssf:usa2023:783 espn:690129,,
+2023-0526,2023,Final de conferência,,,2023-12-02,18:00,FC Cincinnati,Columbus Crew,2,3,,,,TQL Stadium,"Cincinnati, Ohio",25513,RSSSF,rsssf:usa2023:787 espn:690343,,aet
+2023-0527,2023,Final de conferência,,,2023-12-02,21:30,Los Angeles FC,Houston Dynamo,2,0,,,,BMO Stadium,"Los Angeles, California",22221,RSSSF,rsssf:usa2023:789 espn:690411,,
+2023-0528,2023,Final,,,2023-12-09,16:00,Columbus Crew,Los Angeles FC,2,1,,,,ScottsMiracle-Gro Field,"Columbus, Ohio",20802,RSSSF,rsssf:usa2023:792 espn:690611,,
 2024-0001,2024,Primeira fase,,,2024-02-21,20:00,Inter Miami,Real Salt Lake,2,0,,,,Chase Stadium,"Fort Lauderdale, Florida",21137,RSSSF,rsssf:usa2024:64 espn:692604,,
 2024-0002,2024,Primeira fase,,,2024-02-24,14:00,Columbus Crew,Atlanta United,1,0,,,,ScottsMiracle-Gro Field,"Columbus, Ohio",20406,RSSSF,rsssf:usa2024:67 espn:692605,,
 2024-0003,2024,Primeira fase,,,2024-02-24,16:30,Los Angeles FC,Seattle Sounders,2,1,,,,BMO Stadium,"Los Angeles, California",22214,RSSSF,rsssf:usa2024:68 espn:692606,,
@@ -8138,8 +8138,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0492,2024,Primeira fase,,,2024-10-19,21:00,Minnesota United,St. Louis City SC,4,1,,,,Allianz Field,"Saint Paul, Minnesota",19881,RSSSF,rsssf:usa2024:654 espn:693091,,
 2024-0493,2024,Primeira fase,,,2024-10-19,21:00,Real Salt Lake,Vancouver Whitecaps,2,1,,,,America First Field,"Sandy, Utah",20359,RSSSF,rsssf:usa2024:655 espn:693090,,
 2024-0494,2024,Primeira fase,,,2024-10-19,21:00,Seattle Sounders,Portland Timbers,1,1,,,,Lumen Field,"Seattle, Washington",36341,RSSSF,rsssf:usa2024:656 espn:693096,,
-2024-0495,2024,Repescagem,,,2024-10-19,19:30,CF Montréal,Atlanta United,2,2,4,5,,Stade Saputo,Montreal,16566,RSSSF,rsssf:usa2024:702 espn:722597,,4-5 pen
-2024-0496,2024,Repescagem,,,2024-10-19,22:30,Vancouver Whitecaps,Portland Timbers,5,0,,,,Providence Park,"Portland, Oregon",19143,RSSSF,rsssf:usa2024:704 espn:722598,,
+2024-0495,2024,Repescagem,,,2024-10-22,19:30,CF Montréal,Atlanta United,2,2,4,5,,Stade Saputo,Montreal,16566,RSSSF,rsssf:usa2024:702 espn:722597,,4-5 pen
+2024-0496,2024,Repescagem,,,2024-10-23,22:30,Vancouver Whitecaps,Portland Timbers,5,0,,,,Providence Park,"Portland, Oregon",19143,RSSSF,rsssf:usa2024:704 espn:722598,,
 2024-0497,2024,Quartas de final,,,2024-10-25,20:30,Inter Miami,Atlanta United,2,1,,,,Chase Stadium,"Fort Lauderdale, Florida",20673,RSSSF,rsssf:usa2024:710 espn:722573,,
 2024-0498,2024,Quartas de final,,,2024-10-27,19:30,Orlando City,Charlotte FC,2,0,,,,Inter&Co Stadium,"Orlando, Florida",17787,RSSSF,rsssf:usa2024:712 espn:722582,,
 2024-0499,2024,Quartas de final,,,2024-10-28,18:45,FC Cincinnati,New York City FC,1,0,,,,TQL Stadium,"Cincinnati, Ohio",21413,RSSSF,rsssf:usa2024:714 espn:722579,,
@@ -8148,9 +8148,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0502,2024,Quartas de final,,,2024-11-02,17:00,New York City FC,FC Cincinnati,3,1,,,,Citi Field,"New York, New York",19585,RSSSF,rsssf:usa2024:722 espn:722580,,
 2024-0503,2024,Quartas de final,,,2024-11-02,19:00,Atlanta United,Inter Miami,2,1,,,,Mercedes-Benz Stadium,"Atlanta, Georgia",68455,RSSSF,rsssf:usa2024:723 espn:722574,,
 2024-0504,2024,Quartas de final,,,2024-11-03,16:30,New York Red Bulls,Columbus Crew,2,2,5,4,,Sports Illustrated Stadium,"Harrison, New Jersey",20936,RSSSF,rsssf:usa2024:725 espn:722577,,5-4 pen
-2024-0505,2024,Quartas de final,,,2024-11-03,16:00,FC Cincinnati,New York City FC,0,0,5,6,,TQL Stadium,"Cincinnati, Ohio",22487,RSSSF,rsssf:usa2024:728 espn:722581,,5-6 pen
-2024-0506,2024,Quartas de final,,,2024-11-03,18:00,Orlando City,Charlotte FC,1,1,4,1,,Inter&Co Stadium,"Orlando, Florida",20021,RSSSF,rsssf:usa2024:729 espn:722584,,4-1 pen
-2024-0507,2024,Quartas de final,,,2024-11-03,20:00,Inter Miami,Atlanta United,2,3,,,,Chase Stadium,"Fort Lauderdale, Florida",20813,RSSSF,rsssf:usa2024:730 espn:722575,,
+2024-0505,2024,Quartas de final,,,2024-11-09,16:00,FC Cincinnati,New York City FC,0,0,5,6,,TQL Stadium,"Cincinnati, Ohio",22487,RSSSF,rsssf:usa2024:728 espn:722581,,5-6 pen
+2024-0506,2024,Quartas de final,,,2024-11-09,18:00,Orlando City,Charlotte FC,1,1,4,1,,Inter&Co Stadium,"Orlando, Florida",20021,RSSSF,rsssf:usa2024:729 espn:722584,,4-1 pen
+2024-0507,2024,Quartas de final,,,2024-11-09,20:00,Inter Miami,Atlanta United,2,3,,,,Chase Stadium,"Fort Lauderdale, Florida",20813,RSSSF,rsssf:usa2024:730 espn:722575,,
 2024-0508,2024,Quartas de final,,,2024-10-26,23:00,Los Angeles Galaxy,Colorado Rapids,5,0,,,,Dignity Health Sports Park,"Carson, California",24537,RSSSF,rsssf:usa2024:736 espn:722585,,
 2024-0509,2024,Quartas de final,,,2024-10-27,21:45,Los Angeles FC,Vancouver Whitecaps,2,1,,,,BMO Stadium,"Los Angeles, California",22298,RSSSF,rsssf:usa2024:738 espn:722588,,
 2024-0510,2024,Quartas de final,,,2024-10-28,20:50,Seattle Sounders,Houston Dynamo,0,0,5,4,,Lumen Field,"Seattle, Washington",30026,RSSSF,rsssf:usa2024:740 espn:722594,,5-4 pen
@@ -8159,14 +8159,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0513,2024,Quartas de final,,,2024-11-02,21:00,Minnesota United,Real Salt Lake,1,1,3,1,,Allianz Field,"Saint Paul, Minnesota",19912,RSSSF,rsssf:usa2024:748 espn:722592,,3-1 pen
 2024-0514,2024,Quartas de final,,,2024-11-03,18:30,Houston Dynamo,Seattle Sounders,1,1,6,7,,Shell Energy Stadium,"Houston, Texas",18859,RSSSF,rsssf:usa2024:750 espn:722595,,6-7 pen
 2024-0515,2024,Quartas de final,,,2024-11-03,20:45,Vancouver Whitecaps,Los Angeles FC,3,0,,,,BC Place,Vancouver,20695,RSSSF,rsssf:usa2024:751 espn:722589,,
-2024-0516,2024,Quartas de final,,,2024-11-03,22:30,Los Angeles FC,Vancouver Whitecaps,1,0,,,,BMO Stadium,"Los Angeles, California",22220,RSSSF,rsssf:usa2024:754 espn:722590,,
+2024-0516,2024,Quartas de final,,,2024-11-08,22:30,Los Angeles FC,Vancouver Whitecaps,1,0,,,,BMO Stadium,"Los Angeles, California",22220,RSSSF,rsssf:usa2024:754 espn:722590,,
 2024-0517,2024,Semifinal de conferência,,,2024-11-23,17:30,New York City FC,New York Red Bulls,0,2,,,,Citi Field,"New York, New York",24891,RSSSF,rsssf:usa2024:760 espn:723376,,
 2024-0518,2024,Semifinal de conferência,,,2024-11-24,15:30,Orlando City,Atlanta United,1,0,,,,Inter&Co Stadium,"Orlando, Florida",25046,RSSSF,rsssf:usa2024:762 espn:723378,,
 2024-0519,2024,Semifinal de conferência,,,2024-11-23,22:30,Los Angeles FC,Seattle Sounders,1,2,,,,BMO Stadium,"Los Angeles, California",22301,RSSSF,rsssf:usa2024:765 espn:723377,,aet
 2024-0520,2024,Semifinal de conferência,,,2024-11-24,18:15,Los Angeles Galaxy,Minnesota United,6,2,,,,Dignity Health Sports Park,"Carson, California",26192,RSSSF,rsssf:usa2024:767 espn:723379,,
-2024-0521,2024,Final de conferência,,,2024-11-24,19:30,Orlando City,New York Red Bulls,0,1,,,,Inter&Co Stadium,"Orlando, Florida",25046,RSSSF,rsssf:usa2024:771 espn:723756,,
-2024-0522,2024,Final de conferência,,,2024-11-24,22:00,Los Angeles Galaxy,Seattle Sounders,1,0,,,,Dignity Health Sports Park,"Carson, California",26327,RSSSF,rsssf:usa2024:773 espn:723757,,
-2024-0523,2024,Final,,,2024-11-24,,Los Angeles Galaxy,New York Red Bulls,2,1,,,,,,,RSSSF,rsssf:usa2024:776,,
+2024-0521,2024,Final de conferência,,,2024-11-30,19:30,Orlando City,New York Red Bulls,0,1,,,,Inter&Co Stadium,"Orlando, Florida",25046,RSSSF,rsssf:usa2024:771 espn:723756,,
+2024-0522,2024,Final de conferência,,,2024-11-30,22:00,Los Angeles Galaxy,Seattle Sounders,1,0,,,,Dignity Health Sports Park,"Carson, California",26327,RSSSF,rsssf:usa2024:773 espn:723757,,
+2024-0523,2024,Final,,,2024-12-07,16:00,Los Angeles Galaxy,New York Red Bulls,2,1,,,,Dignity Health Sports Park,"Carson, California",26812,RSSSF,rsssf:usa2024:776 espn:723938,,
 2025-0001,2025,Primeira fase,,,2025-02-22,16:45,Los Angeles FC,Minnesota United,1,0,,,,BMO Stadium,"Los Angeles, California",22310,ESPN,espn:726800 espn:726800,,
 2025-0002,2025,Primeira fase,,,2025-02-22,19:30,Atlanta United,CF Montréal,3,2,,,,Mercedes-Benz Stadium,"Atlanta, Georgia",65520,ESPN,espn:726804 espn:726804,,
 2025-0003,2025,Primeira fase,,,2025-02-22,19:30,Columbus Crew,Chicago Fire,4,2,,,,ScottsMiracle-Gro Field,"Columbus, Ohio",20210,ESPN,espn:726803 espn:726803,,
@@ -8700,10 +8700,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-0531,2025,Quartas de final,,,2025-11-03,22:45,Seattle Sounders,Minnesota United,4,2,,,,Lumen Field,"Seattle, Washington",30085,RSSSF,rsssf:usa2025:118 espn:760089,,
 2025-0532,2025,Quartas de final,,,2025-11-08,16:00,Minnesota United,Seattle Sounders,3,3,7,6,,Allianz Field,"Saint Paul, Minnesota",18645,RSSSF,rsssf:usa2025:122 espn:760090,,7-6 pen
 2025-0533,2025,Quartas de final,,,2025-11-09,21:00,San Diego FC,Portland Timbers,4,0,,,,Snapdragon Stadium,"San Diego, California",32500,RSSSF,rsssf:usa2025:124 espn:760072,,
-2025-0534,2025,Semifinal de conferência,,,2025-11-09,,FC Cincinnati,Inter Miami,0,4,,,,,,,RSSSF,rsssf:usa2025:129,,
-2025-0535,2025,Semifinal de conferência,,,2025-11-09,,Philadelphia Union,New York City FC,0,1,,,,,,,RSSSF,rsssf:usa2025:130,,
+2025-0534,2025,Semifinal de conferência,,,2025-11-23,17:00,FC Cincinnati,Inter Miami,0,4,,,,TQL Stadium,"Cincinnati, Ohio",25513,RSSSF,rsssf:usa2025:129 espn:760862,,
+2025-0535,2025,Semifinal de conferência,,,2025-11-23,19:45,Philadelphia Union,New York City FC,0,1,,,,Subaru Park,"Chester, Pennsylvania",19210,RSSSF,rsssf:usa2025:130 espn:760834,,
 2025-0536,2025,Semifinal de conferência,,,2025-11-22,21:30,Vancouver Whitecaps,Los Angeles FC,2,2,4,3,,BC Place,Vancouver,53957,RSSSF,rsssf:usa2025:133 espn:760833,,4-3 pen
 2025-0537,2025,Semifinal de conferência,,,2025-11-24,22:00,San Diego FC,Minnesota United,1,0,,,,Snapdragon Stadium,"San Diego, California",32502,RSSSF,rsssf:usa2025:135 espn:760863,,
-2025-0538,2025,Final de conferência,,,2025-11-24,18:00,Inter Miami,New York City FC,5,1,,,,Chase Stadium,"Fort Lauderdale, Florida",19136,RSSSF,rsssf:usa2025:139 espn:761971,,
-2025-0539,2025,Final de conferência,,,2025-11-24,21:00,San Diego FC,Vancouver Whitecaps,1,3,,,,Snapdragon Stadium,"San Diego, California",32502,RSSSF,rsssf:usa2025:141 espn:762050,,
-2025-0540,2025,Final,,,2025-11-24,,Inter Miami,Vancouver Whitecaps,3,1,,,,,,,RSSSF,rsssf:usa2025:144,,
+2025-0538,2025,Final de conferência,,,2025-11-29,18:00,Inter Miami,New York City FC,5,1,,,,Chase Stadium,"Fort Lauderdale, Florida",19136,RSSSF,rsssf:usa2025:139 espn:761971,,
+2025-0539,2025,Final de conferência,,,2025-11-29,21:00,San Diego FC,Vancouver Whitecaps,1,3,,,,Snapdragon Stadium,"San Diego, California",32502,RSSSF,rsssf:usa2025:141 espn:762050,,
+2025-0540,2025,Final,,,2025-12-06,14:30,Inter Miami,Vancouver Whitecaps,3,1,,,,Chase Stadium,"Fort Lauderdale, Florida",21550,RSSSF,rsssf:usa2025:144 espn:762182,,

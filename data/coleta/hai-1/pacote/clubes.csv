@@ -1,5 +1,5 @@
 clube,regiao,cidade,pais,nomes_fonte
-AS Capoise,Nord,Cap-Haïtien,HAI,rsssf:AS Capoise:1997-2025|rsssf:ASC:2002|rsssf:Capoise:1988-2007
+AS Capoise,Nord,Cap-Haïtien,HAI,ogol:AS Capoise:2024-2025|rsssf:AS Capoise:1997-2025|rsssf:ASC:2002|rsssf:Capoise:1988-2007
 AS Carrefour,Ouest,Carrefour,HAI,rsssf:AS Carrefour:2004-2009|rsssf:ASCAR:2003|rsssf:Carrefour:2003-2010
 AS Grand-Goâve,Ouest,Grand-Goâve,HAI,rsssf:AS Grand-Goave:2004|rsssf:AS Grand-Goâve:2004|rsssf:ASGG:2007
 AS Mirebalais,Centre,Mirebalais,HAI,rsssf:AS Mirebalais:2004-2009|rsssf:Mirebalais:2005-2020
@@ -12,36 +12,36 @@ Aigle Noir,Ouest,Port-au-Prince,HAI,rsssf:Aigle Noir:1988-2016|rsssf:Aigle-Noir:
 Aigle Rouge,Artibonite,Gonaïves,HAI,wikipedia:Aigle Rouge:1987
 Ajax des Cayes,Sud,Les Cayes,HAI,rsssf:Ajax (Cayes):1992
 Amateur,Ouest,Port-au-Prince,HAI,rsssf:Amateur (Port-au-Prince):2001
-América des Cayes,Sud,Les Cayes,HAI,rsssf:América:2010-2025
+América des Cayes,Sud,Les Cayes,HAI,ogol:America des Cayes:2023-2025|rsssf:América:2010-2025
 Arcahaie,Ouest,Arcahaie,HAI,rsssf:Arcahaie:2018-2020
-Baltimore,Artibonite,Saint-Marc,HAI,rsssf:Baltimore:1992-2025|rsssf:Baltimore SC:2009
+Baltimore,Artibonite,Saint-Marc,HAI,ogol:Baltimore SC:2023-2025|rsssf:Baltimore:1992-2025|rsssf:Baltimore SC:2009
 Bélier,Nord,Cap-Haïtien,HAI,rsssf:Bélier:1992|rsssf:Bélier (Cap-Haïtien):1992
 Carioca,Ouest,Port-au-Prince,HAI,rsssf:Carioca:2002-2003
-Cavaly,Ouest,Léogâne,HAI,rsssf:Cavaly:1990-2025
-Cosmopolites,Ouest,Delmas,HAI,rsssf:Cosmopolites:2018-2025
-Don Bosco,Ouest,Pétion-Ville,HAI,rsssf:Don Bosco:1993-2025|rsssf:Don Bosco FC:2009
+Cavaly,Ouest,Léogâne,HAI,ogol:Cavaly:2023-2025|rsssf:Cavaly:1990-2025
+Cosmopolites,Ouest,Delmas,HAI,ogol:Cosmopolites SC:2025|rsssf:Cosmopolites:2018-2025
+Don Bosco,Ouest,Pétion-Ville,HAI,ogol:Don Bosco FC:2024-2025|rsssf:Don Bosco:1993-2025|rsssf:Don Bosco FC:2009
 Dynamite,Artibonite,Saint-Marc,HAI,rsssf:Dynamite:2005-2010|rsssf:Dynamite AC:2009
 Eclair,Artibonite,Gonaïves,HAI,rsssf:Eclair:2010-2017|rsssf:Éclair:1988-1992
 Etoile Haïtienne,Ouest,Port-au-Prince,HAI,wikipedia:Etoile Haïtienne:1937
 Excelsior Club,Ouest,Port-au-Prince,HAI,rsssf:Excelsior:2002
-FICA,Nord,Cap-Haïtien,HAI,rsssf:FICA:1988-2025
+FICA,Nord,Cap-Haïtien,HAI,ogol:FICA:2024-2025|rsssf:FICA:1988-2025
 Hatüey Bacardi Club,Ouest,Port-au-Prince,HAI,wikipedia:Hatüey Bacardi Club:1947-1949
 Inter de Grand-Goâve,Ouest,Grand-Goâve,HAI,rsssf:Inter GG:2015-2016
 JS Capoise,Nord,Cap-Haïtien,HAI,rsssf:JS Capoise:2008-2009|rsssf:JSC:1992
 Juvens,Grand'Anse,Jérémie,HAI,rsssf:Juvens:1988|rsssf:Juvens (Jérémie):1988
-Juventus des Cayes,Sud,Les Cayes,HAI,rsssf:Juventus:2016-2025
-Ouanaminthe,Nord-Est,Ouanaminthe,HAI,rsssf:Ouanaminthe:2015-2025
+Juventus des Cayes,Sud,Les Cayes,HAI,ogol:Juventus Des Cayes:2024-2025|rsssf:Juventus:2016-2025
+Ouanaminthe,Nord-Est,Ouanaminthe,HAI,ogol:Ouanaminthe FC:2023-2025|rsssf:Ouanaminthe:2015-2025
 Petit-Goâve,Ouest,Petit-Goâve,HAI,rsssf:Petit-Goâve:2013-2018
 Police Nationale d'Haïti,Ouest,Port-au-Prince,HAI,rsssf:PNH:2015
 Racine,Artibonite,Gros-Morne,HAI,rsssf:Racine GM:2014-2015
-Racing Club Haïtien,Ouest,Port-au-Prince,HAI,rsssf:Racing CH:1992-2025|rsssf:Racing Club Haitien:2009|rsssf:Racing Club Haïtien:2009
-Racing des Gonaïves,Artibonite,Gonaïves,HAI,rsssf:Racing G:1992-2025|rsssf:Racing des Gonaïves:2009|rsssf:Racing des Gônaïves:2009
-Real Hope,Nord,Cap-Haïtien,HAI,rsssf:Real Hope:2016-2025
+Racing Club Haïtien,Ouest,Port-au-Prince,HAI,ogol:Racing Haitien:2009-2025|rsssf:Racing CH:1992-2025|rsssf:Racing Club Haitien:2009|rsssf:Racing Club Haïtien:2009
+Racing des Gonaïves,Artibonite,Gonaïves,HAI,ogol:Racing des Gonaives:2025|rsssf:Racing G:1992-2025|rsssf:Racing des Gonaïves:2009|rsssf:Racing des Gônaïves:2009
+Real Hope,Nord,Cap-Haïtien,HAI,ogol:Real Hope:2023-2025|rsssf:Real Hope:2016-2025
 Riviera,Sud,Les Cayes,HAI,rsssf:Riviera:1988|rsssf:Riviera (Cayes):1988
 Roulado,Ouest,La Gonâve,HAI,rsssf:Roulado:2002-2016|rsssf:Roulado FC:1992
-Tempête,Artibonite,Saint-Marc,HAI,rsssf:Tempete:2003|rsssf:Tempête:1988-2025|rsssf:Tempête (St.-Marc):1992|rsssf:Tempête FC:1993-2009
+Tempête,Artibonite,Saint-Marc,HAI,ogol:Tempête FC:2009-2025|rsssf:Tempete:2003|rsssf:Tempête:1988-2025|rsssf:Tempête (St.-Marc):1992|rsssf:Tempête FC:1993-2009
 Topez,Ouest,Port-au-Prince,HAI,rsssf:Topez FC (Port-au-Prince):2000
-Triomphe,Artibonite,Liancourt,HAI,rsssf:Triomphe:2002-2025
+Triomphe,Artibonite,Liancourt,HAI,ogol:Triomphe De Liancourt:2024|rsssf:Triomphe:2002-2025
 US Frères,Ouest,Pétion-Ville,HAI,rsssf:Frères:2005|rsssf:US Frères:2005
 US Lajeune,Nord,Pignon,HAI,rsssf:Lajeune:2015
 US Rivartibonitienne,Artibonite,Saint-Marc,HAI,rsssf:USR:2020-2024
@@ -50,5 +50,5 @@ Union des Sociétés Artibonitiennes,Artibonite,Gonaïves,HAI,wikipedia:Union de
 Valencia de Léogâne,Ouest,Léogâne,HAI,rsssf:Valencia:1988-2018
 Vertières,Nord,Cap-Haïtien,HAI,rsssf:Vertières:1992|rsssf:Vertières (Cap-Haïtien):1992
 Victory,Ouest,Port-au-Prince,HAI,rsssf:Victory:2003-2014|rsssf:Victory SC:2009
-Violette,Ouest,Port-au-Prince,HAI,rsssf:Violette:1988-2025|rsssf:Violette AC:2009
+Violette,Ouest,Port-au-Prince,HAI,ogol:Violette AC:2024-2025|rsssf:Violette:1988-2025|rsssf:Violette AC:2009
 Zénith,Nord,Cap-Haïtien,HAI,rsssf:Zenith:2003|rsssf:Zénith:2002-2008

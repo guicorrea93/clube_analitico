@@ -1,5 +1,5 @@
 temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,campeao,vice,fontes,observacao
-1908,1908,1908,Port of Spain Football League 1908,6,2,sem jogos (só a tabela final),Clydesdale,Local Forces,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
+1908,1908,1908,Port of Spain Football League 1908,6,2,sem jogos (só a tabela final),Clydesdale,Casuals,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
 1909,1909,1909,Port of Spain Football League 1909,7,2,sem jogos (só a tabela final),Casuals,Shamrock,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
 1910,1910,1910,Port of Spain Football League 1910,8,2,sem jogos (só a tabela final),Shamrock,Casuals,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
 1911,1911,1911,Port of Spain Football League 1911,4,2,sem jogos (só a tabela final),Shamrock,Casuals,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
@@ -86,17 +86,17 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1995,1995,1995,National League 1995,0,3,sem jogos (só a tabela final),Defence Force,,,sem página da RSSSF: só o campeão da lista
 1996,1996,1996,Semi-Professional League 1996,0,3,sem jogos (só a tabela final),Defence Force,,,sem página da RSSSF: só o campeão da lista
 1997,1997,1997,Semi-Professional League 1997,0,3,sem jogos (só a tabela final),Defence Force,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
-1998,1998,1998,Semi-Professional League 1998,12,3,jogos incompletos; pontos corridos,Joe Public,,RSSSF,"jogos incompletos: a página não tem as rodadas 12, 14, 20 e 21; a tabela só traz a ordem dos clubes"
-1999,1999,1999,Professional League 1999,8,3,pontos corridos,Defence Force,San Juan Jabloteh,RSSSF,
+1998,1998,1998,Semi-Professional League 1998,12,3,jogos incompletos; pontos corridos,Joe Public,Caledonia AIA,RSSSF,"jogos incompletos: a página não tem as rodadas 12, 14, 20 e 21; a tabela só traz a ordem dos clubes"
+1999,1999,1999,Professional League 1999,8,3,jogos incompletos; pontos corridos,Defence Force,Joe Public,RSSSF,jogos incompletos: a página só tem os jogos até o meio da temporada; a tabela final só traz jogos e pontos
 2000,2000,2000,Professional League 2000,8,3,sem jogos (só a tabela final),W Connection,Defence Force,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
-2001,2001,2001,Professional League 2001,7,3,sem jogos (só a tabela final),W Connection,Joe Public,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
+2001,2001,2001,Professional League 2001,8,3,sem jogos (só a tabela final),W Connection,Joe Public,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
 2002,2002,2002,Professional League 2002,8,3,pontos corridos,San Juan Jabloteh,W Connection,RSSSF,
 2003,2003,2003,Professional League 2003,10,3,pontos corridos,San Juan Jabloteh,W Connection,RSSSF,
-2004,2004,2004,Professional League 2004,8,3,pontos corridos,North East Stars,San Juan Jabloteh,RSSSF,
+2004,2004,2004,Professional League 2004,8,3,pontos corridos,North East Stars,W Connection,RSSSF,
 2005,2005,2005,Professional League 2005,7,3,pontos corridos,W Connection,San Juan Jabloteh,RSSSF,
-2006,2006,2006,Professional League 2006,10,3,pontos corridos,Joe Public,San Juan Jabloteh,RSSSF,
-2007,2007,2007,Professional League 2007,10,3,pontos corridos,San Juan Jabloteh,Caledonia AIA,RSSSF,
-2008,2008,2008,Professional League 2008,10,3,pontos corridos,San Juan Jabloteh,Caledonia AIA,RSSSF,
+2006,2006,2006,Professional League 2006,10,3,pontos corridos,Joe Public,W Connection,RSSSF,
+2007,2007,2007,Professional League 2007,10,3,pontos corridos,San Juan Jabloteh,Joe Public,RSSSF,
+2008,2008,2008,Professional League 2008,10,3,pontos corridos,San Juan Jabloteh,W Connection,RSSSF,
 2009,2009,2009,Professional League 2009,11,3,pontos corridos,Joe Public,San Juan Jabloteh,RSSSF,
 2010/11,2010,2011,Professional League 2010/11,11,3,pontos corridos,Defence Force,Caledonia AIA,RSSSF,
 2011/12,2011,2012,Professional League 2011/12,8,3,sem jogos (só a tabela final),W Connection,T&TEC,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
@@ -108,7 +108,7 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 2017,2017,2017,Professional League 2017,10,3,pontos corridos,North East Stars,W Connection,RSSSF,
 2018,2018,2018,Professional League 2018,10,3,pontos corridos,W Connection,Central FC,RSSSF,
 2019/20,2019,2020,Professional League 2019/20,11,3,pontos corridos,Defence Force,La Horquetta Rangers,RSSSF,
-2023,2023,2023,Professional League 2023,14,3,pontos corridos + mata-mata,Defence Force,AC Port of Spain,RSSSF,
+2023,2023,2023,Professional League 2023,12,3,pontos corridos,Defence Force,AC Port of Spain,RSSSF,
 2023/24,2023,2024,Professional League 2023/24,11,3,pontos corridos,AC Port of Spain,Police FC,RSSSF,
 2024/25,2024,2025,Professional League 2024/25,12,3,pontos corridos,Defence Force,Central FC,RSSSF,
 2025/26,2025,2026,Professional League 2025/26,12,3,pontos corridos,Defence Force,Club Sando,RSSSF,

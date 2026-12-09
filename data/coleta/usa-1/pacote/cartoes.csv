@@ -283,6 +283,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0160,San Jose Earthquakes,Troy Dayak,73,,amarelo,ESPN
 2003-0160,Sporting Kansas City,Kerry Zavagnin,100,,amarelo,ESPN
 2003-0160,San Jose Earthquakes,Rodrigo Faria,112,,amarelo,ESPN
+2003-0161,San Jose Earthquakes,Craig Waibel,15,,amarelo,ESPN
+2003-0161,San Jose Earthquakes,Eddie Robinson,54,,amarelo,ESPN
 2004-0001,San Jose Earthquakes,Eddie Robinson,21,,amarelo,ESPN
 2004-0001,San Jose Earthquakes,Dwayne De Rosario,23,,amarelo,ESPN
 2004-0001,San Jose Earthquakes,Craig Waibel,76,,vermelho,ESPN
@@ -2435,6 +2437,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0201,New England Revolution,Andy Dorman,2,,amarelo,ESPN
 2006-0202,Colorado Rapids,Clint Mathis,17,,amarelo,ESPN
 2006-0202,Houston Dynamo,Ricardo Clark,17,,amarelo,ESPN
+2006-0203,New England Revolution,Joe Franchino,16,,amarelo,ESPN
+2006-0203,Houston Dynamo,Brad Davis,23,,amarelo,ESPN
+2006-0203,Houston Dynamo,Ryan Cochrane,99,,amarelo,ESPN
+2006-0203,Houston Dynamo,Craig Waibel,103,,amarelo,ESPN
 2007-0001,Colorado Rapids,Kyle Beckerman,9,,amarelo,ESPN
 2007-0001,DC United,Ben Olsen,10,,amarelo,ESPN
 2007-0001,DC United,Jaime Moreno,34,,amarelo,ESPN
@@ -3702,6 +3708,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0205,Sporting Kansas City,Nick Garcia,55,,amarelo,ESPN
 2007-0205,Sporting Kansas City,Carlos Marinelli,58,,amarelo,ESPN
 2007-0205,Sporting Kansas City,Davy Arnaud,90,3,amarelo,ESPN
+2007-0206,Houston Dynamo,Wade Barrett,57,,amarelo,ESPN
+2007-0206,New England Revolution,Khano Smith,65,,amarelo,ESPN
 2008-0001,Los Angeles Galaxy,Alan Gordon,50,,amarelo,ESPN
 2008-0001,Los Angeles Galaxy,Greg Vanney,73,,amarelo,ESPN
 2008-0001,Los Angeles Galaxy,Abel Xavier,89,,vermelho,ESPN
@@ -7378,6 +7386,11 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0318,Los Angeles Galaxy,Juninho,56,,amarelo,ESPN
 2011-0318,Real Salt Lake,Javier Morales,70,,amarelo,ESPN
 2011-0318,Los Angeles Galaxy,Sean Franklin,90,,amarelo,ESPN
+2011-0319,Houston Dynamo,Bobby Boswell,13,,amarelo,ESPN
+2011-0319,Los Angeles Galaxy,Adam Cristman,41,,amarelo,ESPN
+2011-0319,Houston Dynamo,André Hainault,74,,amarelo,ESPN
+2011-0319,Los Angeles Galaxy,David Beckham,82,,amarelo,ESPN
+2011-0319,Los Angeles Galaxy,Landon Donovan,90,,amarelo,ESPN
 2012-0001,Columbus Crew,Milovan Mirosevic,40,,amarelo,ESPN
 2012-0001,Columbus Crew,Olman Vargas,72,,amarelo,ESPN
 2012-0001,Columbus Crew,Emilio Rentería,80,,amarelo,ESPN
@@ -8452,6 +8465,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0337,Seattle Sounders,Eddie Johnson,68,,amarelo,ESPN
 2012-0337,Seattle Sounders,Osvaldo Alonso,74,,amarelo,ESPN
 2012-0337,Seattle Sounders,Osvaldo Alonso,90,5,vermelho,ESPN
+2012-0338,Houston Dynamo,Bobby Boswell,64,,amarelo,ESPN
+2012-0338,Los Angeles Galaxy,Landon Donovan,90,2,amarelo,ESPN
+2012-0338,Houston Dynamo,Tally Hall,90,3,amarelo,ESPN
 2013-0001,Sporting Kansas City,Aurélien Collin,25,,amarelo,ESPN
 2013-0001,Sporting Kansas City,Bobby Convey,56,,amarelo,ESPN
 2013-0001,Philadelphia Union,Raymon Gaddis,89,,amarelo,ESPN
@@ -9578,7 +9594,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0333,Seattle Sounders,Marc Burch,40,,amarelo,ESPN
 2013-0333,Seattle Sounders,Clint Dempsey,49,,amarelo,ESPN
 2013-0333,Portland Timbers,Diego Chará,53,,amarelo,ESPN
+2013-0335,Houston Dynamo,Boniek García,37,,amarelo,ESPN
+2013-0335,Houston Dynamo,Eric Brunner,85,,amarelo,ESPN
 2013-0336,Portland Timbers,José Valencia,90,,amarelo,ESPN
+2013-0337,Real Salt Lake,Lovel Palmer,7,,amarelo,ESPN
+2013-0337,Real Salt Lake,Chris Schuler,55,,amarelo,ESPN
+2013-0337,Portland Timbers,Pa-Modou Kah,85,,amarelo,ESPN
 2013-0338,Real Salt Lake,Chris Wingert,24,,amarelo,ESPN
 2013-0338,Sporting Kansas City,Aurélien Collin,35,,amarelo,ESPN
 2013-0338,Real Salt Lake,Álvaro Saborío,44,,amarelo,ESPN
@@ -10753,6 +10774,25 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0332,Los Angeles Galaxy,Landon Donovan,81,,amarelo,ESPN
 2014-0332,Real Salt Lake,Tony Beltran,86,,amarelo,ESPN
 2014-0333,FC Dallas,Moises Hernandez,14,,amarelo,ESPN
+2014-0334,New England Revolution,Anthony Soares,23,,amarelo,ESPN
+2014-0334,New England Revolution,Jermaine Jones,26,,amarelo,ESPN
+2014-0334,New York Red Bulls,Thierry Henry,37,,amarelo,ESPN
+2014-0334,New York Red Bulls,Ibrahim Sekagya,43,,amarelo,ESPN
+2014-0334,New York Red Bulls,Richard Eckersley,54,,amarelo,ESPN
+2014-0334,New York Red Bulls,Bradley Wright-Phillips,60,,amarelo,ESPN
+2014-0334,New York Red Bulls,Eric Alexander,63,,amarelo,ESPN
+2014-0334,New England Revolution,Scott Caldwell,67,,amarelo,ESPN
+2014-0334,New York Red Bulls,Tim Cahill,77,,amarelo,ESPN
+2014-0334,New England Revolution,Lee Nguyen,83,,amarelo,ESPN
+2014-0335,New York Red Bulls,Dax McCarty,60,,amarelo,ESPN
+2014-0335,New York Red Bulls,Ambroise Oyongo,90,2,amarelo,ESPN
+2014-0335,New York Red Bulls,Lloyd Sam,90,3,amarelo,ESPN
+2014-0336,Seattle Sounders,DeAndre Yedlin,3,,amarelo,ESPN
+2014-0336,Los Angeles Galaxy,A.J. DeLaGarza,8,,amarelo,ESPN
+2014-0336,Los Angeles Galaxy,Stefan Ishizaki,35,,amarelo,ESPN
+2014-0336,Seattle Sounders,Zach Scott,37,,amarelo,ESPN
+2014-0337,Los Angeles Galaxy,Marcelo Sarvas,35,,amarelo,ESPN
+2014-0337,Los Angeles Galaxy,Jaime Penedo,90,2,amarelo,ESPN
 2014-0338,Los Angeles Galaxy,Landon Donovan,45,1,amarelo,ESPN
 2014-0338,New England Revolution,Andrew Farrell,62,,amarelo,ESPN
 2014-0338,Los Angeles Galaxy,Robbie Rogers,82,,amarelo,ESPN
@@ -12139,6 +12179,19 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0352,Portland Timbers,Diego Valeri,62,,amarelo,ESPN
 2015-0352,Vancouver Whitecaps,Steven Beitashour,72,,amarelo,ESPN
 2015-0352,Vancouver Whitecaps,Robert Earnshaw,89,,amarelo,ESPN
+2015-0353,Columbus Crew,Tyson Wahl,46,,amarelo,ESPN
+2015-0354,Portland Timbers,Jorge Villafaña,38,,amarelo,ESPN
+2015-0354,Portland Timbers,Diego Chará,78,,amarelo,ESPN
+2015-0354,FC Dallas,Kellyn Acosta,86,,amarelo,ESPN
+2015-0355,Portland Timbers,Diego Chará,72,,amarelo,ESPN
+2015-0355,FC Dallas,Kellyn Acosta,80,,amarelo,ESPN
+2015-0356,New York Red Bulls,Felipe,28,,amarelo,ESPN
+2015-0356,Columbus Crew,Gaston Sauro,67,,amarelo,ESPN
+2015-0356,New York Red Bulls,Sal Zizzo,85,,amarelo,ESPN
+2015-0357,Columbus Crew,Harrison Afful,34,,amarelo,ESPN
+2015-0357,Portland Timbers,Alvas Powell,65,,amarelo,ESPN
+2015-0357,Portland Timbers,Diego Valeri,90,3,amarelo,ESPN
+2015-0357,Portland Timbers,Dairon Asprilla,90,3,amarelo,ESPN
 2016-0001,Toronto FC,Daniel Lovitz,38,,amarelo,ESPN
 2016-0001,New York Red Bulls,Ronald Zubar,47,,amarelo,ESPN
 2016-0001,Toronto FC,Sebastian Giovinco,88,,amarelo,ESPN
@@ -13402,6 +13455,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0352,Seattle Sounders,Cristian Roldan,27,,amarelo,ESPN
 2016-0352,FC Dallas,Atiba Harris,27,,amarelo,ESPN
 2016-0352,Seattle Sounders,Stefan Frei,67,,amarelo,ESPN
+2016-0353,Colorado Rapids,Marc Burch,34,,amarelo,ESPN
+2016-0353,Colorado Rapids,Kevin Doyle,58,,amarelo,ESPN
+2016-0353,Colorado Rapids,Sam Cronin,67,,amarelo,ESPN
 2016-0355,Seattle Sounders,Román Torres,14,,amarelo,ESPN
 2016-0355,Colorado Rapids,Marc Burch,68,,amarelo,ESPN
 2016-0356,CF Montréal,Laurent Ciman,8,,amarelo,ESPN
@@ -14871,6 +14927,16 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0386,Portland Timbers,David Guzmán,85,,amarelo,ESPN
 2017-0386,Houston Dynamo,Boniek García,90,4,amarelo,ESPN
 2017-0386,Portland Timbers,Sebastián Blanco,90,5,amarelo,ESPN
+2017-0387,Columbus Crew,Artur,33,,amarelo,ESPN
+2017-0387,Columbus Crew,Pedro Santos,52,,amarelo,ESPN
+2017-0387,Columbus Crew,Jonathan Mensah,54,,amarelo,ESPN
+2017-0387,Toronto FC,Jonathan Osorio,68,,amarelo,ESPN
+2017-0387,Toronto FC,Raheem Edwards,85,,amarelo,ESPN
+2017-0388,Houston Dynamo,Jalil Anibaba,28,,vermelho,ESPN
+2017-0388,Houston Dynamo,Alberth Elis,29,,amarelo,ESPN
+2017-0388,Houston Dynamo,Tomás Martínez,44,,amarelo,ESPN
+2017-0388,Seattle Sounders,Nouhou Tolo,64,,amarelo,ESPN
+2017-0388,Seattle Sounders,Román Torres,88,,amarelo,ESPN
 2017-0389,Toronto FC,Michael Bradley,78,,amarelo,ESPN
 2017-0389,Columbus Crew,Jonathan Mensah,86,,amarelo,ESPN
 2017-0390,Houston Dynamo,Eric Alexander,29,,amarelo,ESPN
@@ -16360,6 +16426,20 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0403,Sporting Kansas City,Diego Rubio,63,,amarelo,ESPN
 2018-0403,Real Salt Lake,Kyle Beckerman,64,,amarelo,ESPN
 2018-0403,Sporting Kansas City,Roger Espinoza,82,,amarelo,ESPN
+2018-0404,Atlanta United,Leandro González Pírez,62,,amarelo,ESPN
+2018-0405,Portland Timbers,David Guzmán,36,,amarelo,ESPN
+2018-0405,Sporting Kansas City,Seth Sinovic,45,1,amarelo,ESPN
+2018-0405,Sporting Kansas City,Matt Besler,66,,amarelo,ESPN
+2018-0405,Sporting Kansas City,Dániel Sallói,89,,amarelo,ESPN
+2018-0406,New York Red Bulls,Tim Parker,64,,amarelo,ESPN
+2018-0407,Portland Timbers,Zarek Valentin,17,,amarelo,ESPN
+2018-0407,Portland Timbers,David Guzmán,45,5,amarelo,ESPN
+2018-0407,Sporting Kansas City,Diego Rubio,47,,amarelo,ESPN
+2018-0407,Portland Timbers,Diego Chará,77,,amarelo,ESPN
+2018-0407,Portland Timbers,Jorge Villafaña,90,6,amarelo,ESPN
+2018-0407,Portland Timbers,Dairon Asprilla,90,7,amarelo,ESPN
+2018-0408,Portland Timbers,Diego Chará,80,,amarelo,ESPN
+2018-0408,Atlanta United,Chris McCann,90,4,amarelo,ESPN
 2019-0001,Philadelphia Union,Fafà Picault,30,,amarelo,ESPN
 2019-0001,Toronto FC,Michael Bradley,54,,amarelo,ESPN
 2019-0001,Philadelphia Union,Sergio Santos,81,,amarelo,ESPN
@@ -17988,6 +18068,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0420,Toronto FC,Michael Bradley,9,,amarelo,ESPN
 2019-0420,Toronto FC,Jonathan Osorio,61,,amarelo,ESPN
 2019-0420,Toronto FC,Nick DeLeon,70,,amarelo,ESPN
+2019-0421,Toronto FC,Alejandro Pozuelo,72,,amarelo,ESPN
+2019-0421,Seattle Sounders,Raúl Ruidíaz,90,1,amarelo,ESPN
 2020-0001,Colorado Rapids,Andre Shinyashiki,58,,amarelo,ESPN
 2020-0001,DC United,Júnior Moreno,64,,amarelo,ESPN
 2020-0001,DC United,Joseph Mora,76,,amarelo,ESPN
@@ -19117,6 +19199,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0292,Houston Dynamo,Darwin Cerén,56,,amarelo,ESPN
 2020-0292,Houston Dynamo,Víctor Cabrera,59,,amarelo,ESPN
 2020-0292,Colorado Rapids,Lalas Abubakar,90,,amarelo,ESPN
+2020-0293,New England Revolution,Gustavo Bou,6,,amarelo,ESPN
+2020-0293,New England Revolution,Thomas McNamara,20,,amarelo,ESPN
+2020-0293,CF Montréal,Jorge Luis Corrales,43,,amarelo,ESPN
+2020-0294,Inter Miami,Dylan Nealis,5,,amarelo,ESPN
+2020-0294,Nashville SC,Alistair Johnston,30,,amarelo,ESPN
+2020-0294,Inter Miami,Wil Trapp,32,,amarelo,ESPN
 2020-0295,San Jose Earthquakes,Nick Lima,28,,amarelo,ESPN
 2020-0295,Sporting Kansas City,Winston Reid,39,,amarelo,ESPN
 2020-0295,San Jose Earthquakes,Marcos López,56,,amarelo,ESPN
@@ -21021,6 +21109,11 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2021-0471,Portland Timbers,Santiago Moreno,61,,amarelo,ESPN
 2021-0471,Real Salt Lake,Aaron Herrera,79,,vermelho,ESPN
 2021-0471,Real Salt Lake,Pablo Ruiz,90,3,amarelo,ESPN
+2021-0472,Portland Timbers,José Van Rankin,59,,amarelo,ESPN
+2021-0472,New York City FC,Santiago Rodríguez,80,,amarelo,ESPN
+2021-0472,New York City FC,Sean Johnson,88,,amarelo,ESPN
+2021-0472,Portland Timbers,Diego Chará,90,,amarelo,ESPN
+2021-0472,New York City FC,Jesús Medina,90,1,amarelo,ESPN
 2022-0001,Philadelphia Union,Jakob Glesnes,41,,amarelo,ESPN
 2022-0001,Philadelphia Union,José Andrés Martínez,51,,amarelo,ESPN
 2022-0001,Minnesota United,Michael Boxall,74,,amarelo,ESPN
@@ -23228,6 +23321,11 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2022-0489,Austin FC,Emiliano Rigoni,34,,amarelo,ESPN
 2022-0489,Los Angeles FC,Carlos Vela,54,,amarelo,ESPN
 2022-0489,Austin FC,Maximiliano Urruti,90,,amarelo,ESPN
+2022-0490,Philadelphia Union,Jack Elliott,14,,amarelo,ESPN
+2022-0490,Los Angeles FC,José Cifuentes,65,,amarelo,ESPN
+2022-0490,Los Angeles FC,Sebastien Ibeagha,87,,amarelo,ESPN
+2022-0490,Philadelphia Union,Julián Carranza,90,1,amarelo,ESPN
+2022-0490,Los Angeles FC,Maxime Crépeau,116,,vermelho,ESPN
 2023-0001,New York City FC,Braian Cufré,28,,amarelo,ESPN
 2023-0001,Nashville SC,Jacob Shaffelburg,58,,amarelo,ESPN
 2023-0001,New York City FC,Talles Magno,62,,amarelo,ESPN
@@ -25485,6 +25583,43 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0520,Real Salt Lake,Jefferson Savarino,46,,amarelo,ESPN
 2023-0520,Real Salt Lake,Cristian Arango,66,,amarelo,ESPN
 2023-0520,Real Salt Lake,Brayan Vera,72,,amarelo,ESPN
+2023-0522,Orlando City,Rodrigo Schlegel,16,,amarelo,ESPN
+2023-0522,Columbus Crew,Rudy Camacho,27,,amarelo,ESPN
+2023-0522,Columbus Crew,Malte Amundsen,45,1,amarelo,ESPN
+2023-0522,Orlando City,Wilder Cartagena,55,,amarelo,ESPN
+2023-0522,Orlando City,César Araujo,71,,amarelo,ESPN
+2023-0522,Orlando City,Rodrigo Schlegel,77,,vermelho,ESPN
+2023-0522,Orlando City,Robin Jansson,94,,amarelo,ESPN
+2023-0522,Orlando City,Dagur Thórhallsson,104,,amarelo,ESPN
+2023-0522,Columbus Crew,Christian Ramírez,117,,amarelo,ESPN
+2023-0522,Columbus Crew,Cucho Hernández,119,,amarelo,ESPN
+2023-0523,Philadelphia Union,Damion Lowe,11,,amarelo,ESPN
+2023-0523,FC Cincinnati,Raymon Gaddis,30,,amarelo,ESPN
+2023-0523,Philadelphia Union,Julián Carranza,51,,amarelo,ESPN
+2023-0523,FC Cincinnati,Aaron-Salem Boupendza,76,,amarelo,ESPN
+2023-0524,Houston Dynamo,Adalberto Carrasquilla,68,,amarelo,ESPN
+2023-0524,Sporting Kansas City,Tim Leibold,78,,amarelo,ESPN
+2023-0525,Seattle Sounders,Nouhou Tolo,20,,amarelo,ESPN
+2023-0525,Seattle Sounders,Joshua Atencio,40,,amarelo,ESPN
+2023-0525,Seattle Sounders,João Paulo,66,,amarelo,ESPN
+2023-0525,Los Angeles FC,Maxime Crépeau,84,,amarelo,ESPN
+2023-0525,Los Angeles FC,Diego Palacios,86,,amarelo,ESPN
+2023-0525,Los Angeles FC,Giorgio Chiellini,90,,amarelo,ESPN
+2023-0526,Columbus Crew,Steven Moreira,45,2,amarelo,ESPN
+2023-0526,FC Cincinnati,Luciano Acosta,73,,amarelo,ESPN
+2023-0526,FC Cincinnati,Dominique Badji,82,,amarelo,ESPN
+2023-0526,FC Cincinnati,Brandon Vázquez,99,,amarelo,ESPN
+2023-0526,FC Cincinnati,Yerson Mosquera,117,,amarelo,ESPN
+2023-0526,Columbus Crew,Julian Gressel,120,1,amarelo,ESPN
+2023-0527,Houston Dynamo,Franco Escobar,45,3,amarelo,ESPN
+2023-0527,Houston Dynamo,Héctor Herrera,71,,amarelo,ESPN
+2023-0528,Los Angeles FC,Carlos Vela,49,,amarelo,ESPN
+2023-0528,Los Angeles FC,Timothy Tillman,53,,amarelo,ESPN
+2023-0528,Columbus Crew,Malte Amundsen,61,,amarelo,ESPN
+2023-0528,Los Angeles FC,Ilie Sánchez,67,,amarelo,ESPN
+2023-0528,Los Angeles FC,Diego Palacios,85,,amarelo,ESPN
+2023-0528,Columbus Crew,Diego Rossi,90,,amarelo,ESPN
+2023-0528,Columbus Crew,Aidan Morris,90,3,amarelo,ESPN
 2024-0001,Real Salt Lake,Pablo Ruiz,15,,amarelo,ESPN
 2024-0001,Inter Miami,Diego Gómez,68,,amarelo,ESPN
 2024-0002,Atlanta United,Giorgos Giakoumakis,21,,amarelo,ESPN
@@ -27723,6 +27858,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2024-0522,Seattle Sounders,Cristian Roldan,61,,amarelo,ESPN
 2024-0522,Seattle Sounders,Nouhou Tolo,74,,amarelo,ESPN
 2024-0522,Seattle Sounders,Jackson Ragen,90,6,amarelo,ESPN
+2024-0523,New York Red Bulls,Noah Eile,35,,amarelo,ESPN
+2024-0523,Los Angeles Galaxy,Mark Delgado,38,,amarelo,ESPN
+2024-0523,New York Red Bulls,Cameron Harper,71,,amarelo,ESPN
 2025-0001,Minnesota United,Michael Boxall,39,,amarelo,ESPN
 2025-0001,Minnesota United,Hassani Dotson,74,,amarelo,ESPN
 2025-0002,CF Montréal,Kwadwo Opoku,34,,amarelo,ESPN
@@ -30029,6 +30167,11 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2025-0533,San Diego FC,Luca Bombino,75,,amarelo,ESPN
 2025-0533,Portland Timbers,Juan Mosquera,80,,vermelho,ESPN
 2025-0533,Portland Timbers,Kamal Miller,86,,amarelo,ESPN
+2025-0535,New York City FC,Hannes Wolf,31,,amarelo,ESPN
+2025-0535,Philadelphia Union,Tai Baribo,33,,amarelo,ESPN
+2025-0535,New York City FC,Maxi Morález,35,,amarelo,ESPN
+2025-0535,New York City FC,Matt Freese,77,,amarelo,ESPN
+2025-0535,New York City FC,Raul Gustavo,85,,amarelo,ESPN
 2025-0536,Vancouver Whitecaps,Thomas Müller,44,,amarelo,ESPN
 2025-0536,Los Angeles FC,Mark Delgado,52,,amarelo,ESPN
 2025-0536,Vancouver Whitecaps,Tristan Blackmon,64,,amarelo,ESPN
@@ -30060,3 +30203,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2025-0539,San Diego FC,Manu Duah,67,,amarelo,ESPN
 2025-0539,San Diego FC,Hirving Lozano,75,,amarelo,ESPN
 2025-0539,San Diego FC,Pablo Sisniega,79,,vermelho,ESPN
+2025-0540,Inter Miami,Baltasar Rodríguez,13,,amarelo,ESPN
+2025-0540,Vancouver Whitecaps,Brian White,17,,amarelo,ESPN
+2025-0540,Vancouver Whitecaps,Édier Ocampo,45,,amarelo,ESPN
+2025-0540,Inter Miami,Maximiliano Falcón,48,,amarelo,ESPN
+2025-0540,Vancouver Whitecaps,Tristan Blackmon,66,,amarelo,ESPN
+2025-0540,Vancouver Whitecaps,Andrés Cubas,74,,amarelo,ESPN
+2025-0540,Inter Miami,Rodrigo De Paul,86,,amarelo,ESPN
+2025-0540,Vancouver Whitecaps,Mathías Laborda,86,,amarelo,ESPN
+2025-0540,Vancouver Whitecaps,Sebastian Berhalter,90,4,amarelo,ESPN
+2025-0540,Inter Miami,Rocco Ríos Novo,90,8,amarelo,ESPN

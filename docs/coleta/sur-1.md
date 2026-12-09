@@ -44,7 +44,7 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 | 1960 | 7 | 15 (15) | 57 | 0 | 0 / 0 | None | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1961 | 9 | 58 (58) | 223 | 0 | 0 / 0 | Leo Victor | RSSSF (suri61) |
 | 1962 | 8 | 56 (56) | 181 | 0 | 0 / 0 | Transvaal de Paramaribo | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1963/64 | 9 | 73 (73) | 293 | 1 | 1 / 0 | Leo Victor | RSSSF (suri63) |
+| 1963/64 | 9 | 73 (73) | 293 | 1 | 1 / 0 | Leo Victor | RSSSF (suri63 + jogos da fase final) |
 | 1964 | 9 | 23 (23) | 101 | 0 | 0 / 0 | Robinhood | RSSSF (suri64) |
 | 1965 | 9 | 16 (16) | 68 | 0 | 0 / 0 | Transvaal de Paramaribo | lista de campeões (RSSSF e Wikipédia) |
 | 1966 | 9 | 17 (17) | 67 | 0 | 0 / 0 | Transvaal de Paramaribo | lista de campeões (RSSSF e Wikipédia) |
@@ -56,8 +56,8 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 | 1973/74 | 12 | 33 (33) | 123 | 0 | 0 / 0 | Transvaal de Paramaribo | RSSSF (suri73) |
 | 1974 | 10 | 87 (87) | 271 | 1 | 0 / 0 | Transvaal de Paramaribo | RSSSF (suri74) |
 | 1975/76 | 10 | 68 (68) | 229 | 0 | 0 / 0 | Robinhood | RSSSF (suri75) |
-| 1976/77 | 10 | 25 (25) | 88 | 0 | 0 / 0 | Robinhood | RSSSF (suri76) |
-| 1977/78 | 10 | 28 (28) | 84 | 1 | 0 / 0 | Voorwaarts | RSSSF (suri77) |
+| 1976/77 | 10 | 24 (24) | 87 | 0 | 0 / 0 | Robinhood | RSSSF (suri76) |
+| 1977/78 | 10 | 27 (27) | 81 | 1 | 0 / 0 | Voorwaarts | RSSSF (suri77) |
 | 1978 | 10 | 25 (25) | 88 | 0 | 0 / 0 | Leo Victor | RSSSF (suri78) |
 | 1979/80 | 10 | 19 (19) | 77 | 0 | 0 / 0 | Robinhood | RSSSF (suri79) |
 | 1980/81 | 10 | 20 (20) | 54 | 0 | 0 / 0 | Robinhood | RSSSF (suri80) |
@@ -94,15 +94,15 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 | 2013/14 | 10 | 92 (91) | 323 | 0 | 1 / 0 | Inter Moengotapoe | RSSSF (suri2014) |
 | 2014/15 | 10 | 91 (90) | 321 | 0 | 1 / 0 | Inter Moengotapoe | RSSSF (suri2015) |
 | 2015/16 | 10 | 90 (89) | 305 | 0 | 1 / 0 | Inter Moengotapoe | RSSSF (suri2016) |
-| 2016/17 | 12 | 133 (133) | 446 | 0 | 1 / 0 | Inter Moengotapoe | RSSSF (suri2017) |
+| 2016/17 | 12 | 133 (133) | 446 | 0 | 1 / 0 | Inter Moengotapoe | RSSSF (suri2017 + jogos da fase final) |
 | 2017/18 | 13 | 160 (157) | 559 | 2 | 1 / 0 | Robinhood | RSSSF (suri2018) |
 | 2018/19 | 16 | 242 (239) | 887 | 0 | 1 / 0 | Inter Moengotapoe | RSSSF (suri2019) |
 | 2019/20 | 14 | 78 (78) | 273 | 0 | 0 / 0 | None | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 2022 | 12 | 132 (132) | 550 | 434 | 1 / 0 | Robinhood | RSSSF (suri2022) |
 | 2023 | 13 | 156 (156) | 600 | 0 | 1 / 0 | Robinhood | RSSSF (suri2023) |
-| 2024 | 10 | 95 (95) | 308 | 2 | 1 / 0 | Robinhood | RSSSF (suri2024) |
-| 2025 | 10 | 101 (100) | 307 | 0 | 1 / 0 | Inter Moengotapoe | RSSSF (suri2025) |
-| 2025/26 | 9 | 118 (118) | 378 | 0 | 1 / 0 | Broki | RSSSF (suri2026) |
+| 2024 | 10 | 95 (95) | 308 | 2 | 1 / 0 | Robinhood | RSSSF (suri2024 + jogos da fase final) |
+| 2025 | 10 | 101 (100) | 307 | 0 | 1 / 0 | Inter Moengotapoe | RSSSF (suri2025 + jogos da fase final) |
+| 2025/26 | 9 | 118 (118) | 378 | 0 | 0 / 1 | Broki | RSSSF (suri2026 + jogos da fase final) |
 
 ## Conferência e correções, edição a edição
 
@@ -113,7 +113,7 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 - anulado — Olympia 7-0 Imperator (1923-09-09): annulled
 - anulado — Excelsior de Paramaribo 1-0 Imperator (1923-09-23): annulled
 - anulado — U.D.I. 5-1 Imperator (1923-10-07): annulled
-- abandonado/suspenso, sem valer — Blauw-Wit Ajax de Paramaribo (1924-08-17): abandoned after 20 due to bad weather
+- abandonado/suspenso, sem valer — Blauw-Wit Ajax de Paramaribo (1923-08-17): abandoned after 20 due to bad weather
 
 ### 1925
 
@@ -125,7 +125,7 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 - o empate Blauw-Wit x M.V.V. de 7 de novembro não tem placar na página ("drw"): fica fora; a tabela o conta
 - tabela publicada x jogos — suri26:22: M.V.V. de Paramaribo tabela [3, 0, 3, 0, 2, 2] jogos [2, 0, 2, 0, 2, 2] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — suri26:22: Blauw-Wit tabela [3, 0, 2, 1, 1, 5] jogos [2, 0, 1, 1, 1, 5] — faltam 1 jogo(s) do clube na página
-- anulado — Ajax de Paramaribo 2-0 Excelsior de Paramaribo (s/d): annulled
+- anulado — Ajax de Paramaribo 2-0 Excelsior de Paramaribo (1926-07-18): annulled
 - anulado — M.V.V. de Paramaribo 1-0 Transvaal de Paramaribo (1926-08-01): annulled
 - anulado — Excelsior de Paramaribo 0-2 M.V.V. de Paramaribo (1926-08-15): annulled
 - anulado — Voorwaarts 3-2 Transvaal de Paramaribo (1926-08-22): annulled
@@ -211,7 +211,7 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 
 ### 1950/51
 
-- corrigido — Transvaal de Paramaribo x None (1952-06-15): jogo de homenagem ("Erewedstrijd") do Transvaal contra a seleção da S.V.B. ("S.V.B. XI"): não é da liga
+- corrigido — Transvaal de Paramaribo x None (1951-06-24): jogo de homenagem ("Erewedstrijd") do Transvaal contra a seleção da S.V.B. ("S.V.B. XI"): não é da liga
 
 ### 1952
 
@@ -223,8 +223,8 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 
 ### 1954/55
 
-- vitória do mandante sem placar conhecido — Voorwaarts Transvaal de Paramaribo (1955-03-07)
-- vitória do mandante sem placar conhecido — M.V.V. de Paramaribo Billiton (1955-04-25)
+- vitória do mandante sem placar conhecido — Voorwaarts Transvaal de Paramaribo (1954-03-07)
+- vitória do mandante sem placar conhecido — M.V.V. de Paramaribo Billiton (1954-04-25)
 
 ### 1955
 
@@ -232,13 +232,13 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 
 ### 1955/56
 
-- anulado — Robinhood 3-2 Voorwaarts (1956-06-05): annulled after protest Voorwaarts, but replay
-- anulado — Voorwaarts 18-0 Bintang Merah (1956-06-26): annulled; Ursie Samsey scored 8 goals
-- anulado — M.V.V. de Paramaribo 9-1 Bintang Merah (1956-07-10): annulled
-- não jogado — Bintang Merah Transvaal de Paramaribo (1956-07-24): Bintang Merah dns
-- não jogado — M.V.V. de Paramaribo N.A.K.S. (1956-07-24)
-- não jogado — Leo Victor Bintang Merah (1956-08-07): Bintang Merah dns
-- não jogado — Bintang Merah Transvaal de Paramaribo (1956-08-21): Bintang Merah dns
+- anulado — Robinhood 3-2 Voorwaarts (1955-06-05): annulled after protest Voorwaarts, but replay
+- anulado — Voorwaarts 18-0 Bintang Merah (1955-06-26): annulled; Ursie Samsey scored 8 goals
+- anulado — M.V.V. de Paramaribo 9-1 Bintang Merah (1955-07-10): annulled
+- não jogado — Bintang Merah Transvaal de Paramaribo (1955-07-24): Bintang Merah dns
+- não jogado — M.V.V. de Paramaribo N.A.K.S. (1955-07-24)
+- não jogado — Leo Victor Bintang Merah (1955-08-07): Bintang Merah dns
+- não jogado — Bintang Merah Transvaal de Paramaribo (1955-08-21): Bintang Merah dns
 
 ### 1956
 
@@ -252,7 +252,7 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 
 - corrigido — Voorwaarts x Robinhood (1958-05-04): amistoso: a liga começou com dois amistosos entre os campeões e vices da 1ª e da 2ª divisão de 1957/58 (Voorwaarts x Robinhood)
 - corrigido — Coronie Boys x Rio Boys (1958-05-04): amistoso de abertura entre clubes da 2ª divisão (Coronie Boys x Rio Boys)
-- não jogado — Transvaal de Paramaribo Robinhood (1958-09-24)
+- não jogado — Transvaal de Paramaribo Robinhood (1958-10-03)
 
 ### 1959
 
@@ -303,7 +303,7 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 
 ### 1969
 
-- vitória do mandante sem placar conhecido — Sonny Boys Funmakers (1969-09-14)
+- vitória do mandante sem placar conhecido — Sonny Boys Funmakers (1969-09-28)
 
 ### 1970
 
@@ -336,9 +336,9 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 
 ### 1975/76
 
-- vitória do mandante sem placar conhecido — Jai Hind Santos de Nickerie (1976-03-22)
-- vitória do mandante sem placar conhecido — Voorwaarts Fortuna (1976-05-23)
-- vitória do mandante sem placar conhecido — Jai Hind Tuna (1976-06-15)
+- vitória do mandante sem placar conhecido — Jai Hind Santos de Nickerie (1975-03-22)
+- vitória do mandante sem placar conhecido — Voorwaarts Fortuna (1975-05-23)
+- vitória do mandante sem placar conhecido — Jai Hind Tuna (1975-06-15)
 
 ### 1976/77
 
@@ -346,7 +346,7 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 
 ### 1977/78
 
-- vitória do mandante sem placar conhecido — Transvaal de Paramaribo Voorwaarts (1979-02-01)
+- vitória do mandante sem placar conhecido — Transvaal de Paramaribo Voorwaarts (1978-02-01)
 
 ### 1978
 
@@ -378,8 +378,8 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 
 ### 1985/86
 
-- corrigido — Robinhood x None (1986-10-30): a página não sabe quem foi o adversário do Robinhood ("Santos or S.N.L.")
-- corrigido — Robinhood x None (1986-11-13): a página não sabe quem foi o adversário do Robinhood ("S.N.L. or Santos")
+- corrigido — Robinhood x None (1985-10-30): a página não sabe quem foi o adversário do Robinhood ("Santos or S.N.L.")
+- corrigido — Robinhood x None (1985-11-13): a página não sabe quem foi o adversário do Robinhood ("S.N.L. or Santos")
 
 ### 1986
 
@@ -527,14 +527,14 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 
 ### 2018/19
 
-- não jogado — Santos de Nickerie ACoconut (2020-08-17): ACoconut dns
-- não jogado — Notch ACoconut (2020-06-22): not played due to colour clash outfits
-- não jogado — Transvaal de Paramaribo Botopasi (2020-08-03): Botopasi dns
+- não jogado — Santos de Nickerie ACoconut (2019-08-17): ACoconut dns
+- não jogado — Notch ACoconut (2019-06-22): not played due to colour clash outfits
+- não jogado — Transvaal de Paramaribo Botopasi (2019-08-03): Botopasi dns
 
 ### 2019/20
 
 - abandonado/suspenso, sem valer — ACoconut Leo Victor (2019-12-08): abandoned at 1-2 at half-time due to absence
-- abandonado/suspenso, sem valer — Broki ACoconut (2021-03-07): abandoned at 2-0 in 70
+- abandonado/suspenso, sem valer — Broki ACoconut (2020-03-07): abandoned at 2-0 in 70
 
 ### 2022
 
@@ -555,6 +555,7 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 
 ### 2025/26
 
+- tabela publicada x jogos — suri2026:28: Transvaal de Paramaribo tabela [24, 8, 5, 10, 31, 32] jogos [24, 8, 6, 10, 31, 32] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela suri2026:128 fora da conferência: tabela de um período (o campeonato de 2025/26 teve três, de nove rodadas cada); a classificação é a soma, na tabela final
 - tabela suri2026:226 fora da conferência: tabela de um período (o campeonato de 2025/26 teve três, de nove rodadas cada); a classificação é a soma, na tabela final
 - tabela suri2026:332 fora da conferência: tabela de um período (o campeonato de 2025/26 teve três, de nove rodadas cada); a classificação é a soma, na tabela final

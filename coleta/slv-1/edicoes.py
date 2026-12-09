@@ -254,6 +254,12 @@ def _corta(temporada: str, de: str, ate: str, motivo: str) -> None:
     e.obs = "; ".join(x for x in (e.obs, motivo) if x)
 
 
+# D-43 (resposta do Guilherme, 09/12/2026; SLV1-001): o Clausura 2020 fica sem campeão, como o Clausura 2023. A RSSSF
+# ainda dá o título ao Once Deportivo, mas a FESFUT o retirou (El Gráfico, 29/04/2020; Wikipédia en e es: torneio cancelado)
+for _x in EDICOES:
+    if _x.temporada == "2020 Clausura":
+        _x.sem_campeao = ("torneio cancelado pela pandemia (COVID-19); a FESFUT chegou a dar o título ao Once Deportivo e depois o retirou (El Gráfico, 29/04/2020): sem título, como o Clausura 2023 (decisão D-43); a classificação é a do momento da parada")
+
 _corta("1996/97", r"Repechaje \[best of 3\]:", r"First six teams qualified for second stage \(knock out\)\.",
        "o repechaje Municipal Limeño x Real Independiente (vaga na 1ª divisão, contra clube da 2ª) fica fora")
 _corta("2022 Apertura", r"Original Round 1 \[annulled\]", r"Round 1",

@@ -194,10 +194,12 @@ for _a in range(1902, 1943):
     if _a == 1920 or _a == 1921:   # duas ligas
         _ls = _texto(_pg)
         _ln = _linha(_pg, r"Liga Nacional de Aficionados al Football Association \(unofficial\)")
+        # a Liga Mexicana acaba antes da Copa Tower, que vem depois da tabela final (MEX1-003)
+        _ct = _linha(_pg, r"Copa Tower.*")
         if _a == 1920:
-            _lm = [(_pg, _linha(_pg, r"Liga Mexicana de Aficionados al Football Association \(official\)"), _ln)]
+            _lm = [(_pg, _linha(_pg, r"Liga Mexicana de Aficionados al Football Association \(official\)"), min(_ct, _ln))]
         else:
-            _lm = [(_pg, 0, _ln)]
+            _lm = [(_pg, 0, min(_ct, _ln))]
         EDICOES.append(_e(f"{_t} Liga Mexicana", _a, _a + 1, _lm, f"Liga Mexicana de Aficionados de Futbol Asociación {_t}",
                           hist=f"{_hist} Liga Mexicana", incompleta=_INCOMPLETA_AMADOR[f"{_t} Liga Mexicana"],
                           obs="liga oficial; o RC España jogou a Liga Nacional, paralela (alguns historiadores dão a temporada como anulada)"))

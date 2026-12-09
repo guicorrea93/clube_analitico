@@ -980,6 +980,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-clausura-0100,Herediano,Marvin Angulo,39,,normal,ESPN
 2008-clausura-0100,Pérez Zeledón,Freddy Fernandez,57,,normal,ESPN
 2008-clausura-0100,Pérez Zeledón,Marcos Hernandez,71,,normal,ESPN
+2008-clausura-0103,Alajuelense,Winston Parks,0,,normal,ESPN
+2008-clausura-0103,Alajuelense,Winston Parks,11,,normal,ESPN
+2008-clausura-0103,Alajuelense,Harold McDonald Wallace,14,,normal,ESPN
+2008-clausura-0103,Alajuelense,Winston Parks,19,,normal,ESPN
+2008-clausura-0103,Pérez Zeledón,Diego Pais,26,,normal,ESPN
+2008-clausura-0103,Alajuelense,Winston Parks,27,,normal,ESPN
+2008-clausura-0103,Pérez Zeledón,Keilor Montero,53,,normal,ESPN
+2008-clausura-0103,Pérez Zeledón,Diego Pais,65,,normal,ESPN
 2008-apertura-0002,Saprissa,Ever Alfaro,28,,normal,ESPN
 2008-apertura-0002,Saprissa,Alonso Calderon Solis,50,,normal,ESPN
 2008-apertura-0002,Saprissa,Armando Rodriguez Alonso,83,,normal,ESPN
@@ -1456,6 +1464,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-apertura-0094,Universidad de Costa Rica,Ever Alfaro,52,,normal,ESPN
 2009-apertura-0094,Universidad de Costa Rica,Ever Alfaro,69,,normal,ESPN
 2009-apertura-0094,Universidad de Costa Rica,José González,84,,normal,ESPN
+2009-apertura-0096,Puntarenas FC,Mario Morera Viquez,9,,normal,ESPN
+2009-apertura-0096,Herediano,Andy Herron,18,,normal,ESPN
+2009-apertura-0096,Herediano,Jose Carlos Cancela,32,,normal,ESPN
 2009-apertura-0098,Puntarenas FC,Jose Macotelo,29,,normal,ESPN
 2009-apertura-0098,Cartaginés,Porfirio Lopez,57,,contra,ESPN
 2009-apertura-0098,Puntarenas FC,Luis Eduardo Canas Lara,72,,normal,ESPN
@@ -1465,6 +1476,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-apertura-0102,Puntarenas FC,Dario Delgado,58,,normal,ESPN
 2009-apertura-0102,Puntarenas FC,Hanswell Ewers,85,,normal,ESPN
 2009-apertura-0102,Puntarenas FC,Luis Eduardo Canas Lara,90,,normal,ESPN
+2009-apertura-0104,Puntarenas FC,Jose Macotelo,36,,penalti,ESPN
+2009-apertura-0104,Herediano,Mauricio Solis,49,,normal,ESPN
+2009-apertura-0104,Herediano,Jose Carlos Cancela,82,,penalti,ESPN
 2010-clausura-0002,Alajuelense,Diego Estrada,82,,normal,ESPN
 2010-clausura-0005,Universidad de Costa Rica,Esteban Ramirez,59,,penalti,ESPN
 2010-clausura-0005,Universidad de Costa Rica,Diego Madrigal,90,,normal,ESPN
@@ -1611,6 +1625,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-clausura-0101,Alajuelense,Carlos Cordero,24,,normal,ESPN
 2010-clausura-0101,San Carlos,Kenny Cunningham,73,,normal,ESPN
 2010-clausura-0102,Saprissa,Alejandro Sequeira,20,,normal,ESPN
+2010-clausura-0103,San Carlos,Kenny Cunningham,32,,normal,ESPN
+2010-clausura-0103,Alajuelense,Marco Ureña,35,,normal,ESPN
+2010-clausura-0103,San Carlos,Juan Ramon Solis,41,,normal,ESPN
+2010-clausura-0105,San Carlos,Alvaro Cespedes,8,,normal,ESPN
+2010-clausura-0105,Saprissa,Josue Martinez,24,,normal,ESPN
+2010-clausura-0105,San Carlos,Alvaro Cespedes,66,,normal,ESPN
+2010-clausura-0105,Saprissa,Victor Flores Cordero,79,,normal,ESPN
+2010-clausura-0105,Saprissa,Jairo Arrieta,85,,normal,ESPN
+2010-clausura-0105,Saprissa,David Guzmán,90,,normal,ESPN
+2010-apertura-0002,San Carlos,Álvaro Sánchez,13,,normal,ESPN
+2010-apertura-0002,San Carlos,Álvaro Sánchez,87,,normal,ESPN
+2010-apertura-0003,Alajuelense,Barrios Leandrinho,5,,normal,ESPN
+2010-apertura-0003,Alajuelense,Barrios Leandrinho,23,,normal,ESPN
+2010-apertura-0003,Pérez Zeledón,Ever Alfaro,53,,normal,ESPN
+2010-apertura-0003,Pérez Zeledón,Daniel Acre,73,,normal,ESPN
 2010-apertura-0006,Herediano,Diego Madrigal,16,,normal,ESPN
 2010-apertura-0006,Herediano,Froylan Ledezma,31,,penalti,ESPN
 2010-apertura-0006,Herediano,Victor Rodriguez Nunez,36,,normal,ESPN
@@ -1628,6 +1657,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-apertura-0012,Alajuelense,Martires Leandro,42,,normal,ESPN
 2010-apertura-0012,Alajuelense,Pablo Gabas,56,,normal,ESPN
 2010-apertura-0012,Alajuelense,Cristian Oviedo,90,,normal,ESPN
+2010-apertura-0014,Alajuelense,Pablo Gabas,89,,normal,ESPN
+2010-apertura-0014,Herediano,Victor Rodriguez Nunez,45,,normal,ESPN
 2011-clausura-0001,Herediano,Victor Rodriguez Nunez,59,,normal,ESPN
 2011-clausura-0001,Herediano,Jorge Barbosa,66,,normal,ESPN
 2011-clausura-0002,San Carlos,Michael Mora,43,,normal,ESPN
@@ -1649,6 +1680,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-clausura-0007,Alajuelense,Allen Guevara,6,,normal,ESPN
 2011-clausura-0008,Santos de Guápiles,Daniel Colindres,25,,normal,ESPN
 2011-clausura-0008,Saprissa,Jose Mena,62,,normal,ESPN
+2011-clausura-0009,Alajuelense,Jonathan McDonald,21,,normal,ESPN
+2011-clausura-0009,Herediano,Victor Rodriguez Nunez,27,,normal,ESPN
+2011-clausura-0009,Herediano,Olman Vargas,32,,normal,ESPN
+2011-clausura-0009,Alajuelense,Martires Leandro,45,,normal,ESPN
+2011-clausura-0009,Herediano,Jose Carlos Cancela,62,,normal,ESPN
+2011-clausura-0009,Herediano,Jose Carlos Cancela,85,,penalti,ESPN
+2011-clausura-0010,Saprissa,Armando Alonso Rodriguez,51,,normal,ESPN
+2011-clausura-0010,San Carlos,Kenny Cunningham,75,,normal,ESPN
+2011-clausura-0010,Saprissa,Alejandro Sequeira,86,,normal,ESPN
 2011-clausura-0011,Alajuelense,Jonathan McDonald,26,,normal,ESPN
 2011-clausura-0011,Alajuelense,Pablo Gabas,49,,normal,ESPN
 2011-clausura-0011,Alajuelense,Allen Guevara,53,,normal,ESPN
@@ -1656,8 +1696,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-clausura-0012,San Carlos,Kenny Cunningham,4,,normal,ESPN
 2011-clausura-0012,San Carlos,Álvaro Sánchez,82,,normal,ESPN
 2011-clausura-0013,Alajuelense,José Salvatierra,80,,normal,ESPN
-2011-apertura-0005,Herediano,Jose Carlos Cancela,6,,normal,ESPN
-2011-apertura-0005,Alajuelense,Christopher Meneses,68,,normal,ESPN
+2011-clausura-0014,Alajuelense,Kevin Sancho,81,,normal,ESPN
+2012-clausura-0006,Santos de Guápiles,Cristian Lagos,35,,normal,ESPN
+2012-clausura-0006,Herediano,Jose Carlos Cancela,43,,normal,ESPN
+2012-clausura-0006,Herediano,Victor Rodriguez Nunez,90,,normal,ESPN
 2012-apertura-0019,Limón FC,Rodrigo De Souza,13,,normal,ESPN
 2012-apertura-0019,Cartaginés,Erick Ponce,59,,normal,ESPN
 2012-apertura-0019,Cartaginés,Jose Villalobos,84,,normal,ESPN
@@ -2212,6 +2254,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-clausura-0136,Saprissa,Luis Flores,84,,normal,ESPN
 2016-clausura-0136,Alajuelense,Diego Madrigal,90,7,penalti,ESPN
 2016-clausura-0137,Herediano,Oscar Granados,90,3,normal,ESPN
+2016-clausura-0138,Herediano,José Cubero,10,,normal,ESPN
+2016-clausura-0138,Herediano,Yendrick Ruiz,52,,normal,ESPN
 2016-apertura-0001,Herediano,Yendrick Ruiz,45,,normal,ESPN
 2016-apertura-0001,Pérez Zeledón,Keylor Soto,39,,normal,ESPN
 2016-apertura-0001,Herediano,Jonathan Hansen,45,2,normal,ESPN

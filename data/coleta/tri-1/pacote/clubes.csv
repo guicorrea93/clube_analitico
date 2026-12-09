@@ -1,55 +1,54 @@
 clube,regiao,cidade,pais,nomes_fonte
-1976 FC Phoenix,Tobago,Plymouth,TRI,rsssf:FC Phoenix 1976:2023-2025
-AC Port of Spain,Trinidad,Port of Spain,TRI,rsssf:AC Port of Spain:2019-2025
+1976 FC Phoenix,Tobago,Plymouth,TRI,ogol:1976 FC Phoenix:2023-2025|rsssf:FC Phoenix 1976:2023-2025
+AC Port of Spain,Trinidad,Port of Spain,TRI,ogol:AC Port Of Spain:2019-2025|rsssf:AC Port of Spain:2019-2025
 ASL Sports,Trinidad,Port of Spain,TRI,wikipedia:ASL Sports:1982-1983
 Arima Fire,Trinidad,Arima,TRI,rsssf:Arima Fire:2002-2004|rsssf:Fire Service:1998|rsssf:Fire Services:1998
-Caledonia AIA,Trinidad,Morvant,TRI,rsssf:AIA Caledonia:2002-2003|rsssf:Caledonia:1998|rsssf:Caledonia AIA:1998-2025|rsssf:Courts Caledonia:1998|rsssf:Morvant Caledonia:2015|rsssf:Morvant Caledonia United:2016-2023
+Caledonia AIA,Trinidad,Morvant,TRI,ogol:Morvant Caledonia United:2006-2025|rsssf:AIA Caledonia:2002-2003|rsssf:Caledonia:1998|rsssf:Caledonia AIA:1998-2025|rsssf:Courts Caledonia:1998|rsssf:Morvant Caledonia:2015|rsssf:Morvant Caledonia United:2016-2023
 Carib FC,Trinidad,Port of Spain,TRI,rsssf:Carib:1998|rsssf:Carib FC:1998
 Casuals,Trinidad,Port of Spain,TRI,rsssf:Casuals:1908-1948|wikipedia:Casuals:1912-1941
-Central FC,Trinidad,California,TRI,rsssf:Central:2012-2025|rsssf:Central FC:2019-2023
+Central FC,Trinidad,California,TRI,ogol:Central FC:2012-2025|rsssf:Central:2012-2025|rsssf:Central FC:2019-2023
 Central Falcons,Trinidad,Chaguanas,TRI,rsssf:Central Falcons:1998|rsssf:Falcons:1998
-Club Sando,Trinidad,San Fernando,TRI,rsssf:Club Sando:2015-2025
+Club Sando,Trinidad,San Fernando,TRI,ogol:Club Sando:2017-2025|rsssf:Club Sando:2015-2025
 Clydesdale,Trinidad,Port of Spain,TRI,rsssf:Clydesdale:1908-1911|wikipedia:Clydesdale:1914-1915
 Colts,Trinidad,Port of Spain,TRI,rsssf:Colts:1948|wikipedia:Colts:1942-1957
-Cunupia FC,Trinidad,Cunupia,TRI,rsssf:Cunupia FC:2019-2023
-Defence Force,Trinidad,Chaguaramas,TRI,rsssf:Defence:2002|rsssf:Defence Force:1998-2025
+Cunupia FC,Trinidad,Cunupia,TRI,ogol:Cunupia FC:2019-2025|rsssf:Cunupia FC:2019-2023
+Defence Force,Trinidad,Chaguaramas,TRI,ogol:Defence Force:2006-2025|rsssf:Defence:2002|rsssf:Defence Force:1998-2025
 Doc's Khelwalaas,Trinidad,Marabella,TRI,rsssf:Doc's Khelwalaas:1999
 Eagles FC,Trinidad,Couva,TRI,rsssf:Eagles:2024-2025|rsssf:Eagles FC:2023
 Everton de Port of Spain,Trinidad,Port of Spain,TRI,rsssf:Everton:1931|wikipedia:Everton de Port of Spain:1930-1932
-FC South End,Trinidad,Point Fortin,TRI,rsssf:FC South End:2010|rsssf:South End:2009
+FC South End,Trinidad,Point Fortin,TRI,ogol:South End:2009-2010|rsssf:FC South End:2010|rsssf:South End:2009
 Fleet Air Arm,Trinidad,Port of Spain,TRI,wikipedia:Fleet Air Arm:1943
 Futgof,Trinidad,Port of Spain,TRI,rsssf:Futgof:1999
-Joe Public,Trinidad,Arouca,TRI,rsssf:Joe Public:1998-2010
-La Horquetta Rangers,Trinidad,La Horquetta,TRI,rsssf:La Horquetta Rangers:2019-2025
+Joe Public,Trinidad,Arouca,TRI,ogol:Joe Public:2006-2010|rsssf:Joe Public:1998-2010
+La Horquetta Rangers,Trinidad,La Horquetta,TRI,ogol:La Horquetta Rangers:2017-2025|ogol:La Horquetta Sa:2019-2023|rsssf:La Horquetta Rangers:2019-2025
 Local Forces,Trinidad,Port of Spain,TRI,rsssf:Local Forces:1908-1911
-Ma Pau,Trinidad,Woodbrook,TRI,rsssf:Ma Pau:2008-2010|rsssf:Ma Pau Stars:2016
+Ma Pau,Trinidad,Woodbrook,TRI,ogol:Mapau:2008-2010|rsssf:Ma Pau:2008-2010|rsssf:Ma Pau Stars:2016
 Majestic,Trinidad,Port of Spain,TRI,rsssf:Majestic:1909-1910
 Malvern,Trinidad,Port of Spain,TRI,rsssf:Malvern:1948|wikipedia:Malvern:1949
 Maple,Trinidad,Port of Spain,TRI,rsssf:Maple:1931-1948|wikipedia:Maple:1927-1969
 Miscellaneous Police,Trinidad,Port of Spain,TRI,rsssf:Miscellaneous Police:2024-2025
 Nemesis de Port of Spain,Trinidad,Port of Spain,TRI,rsssf:Nemesis:1910
-North East Stars,Trinidad,Sangre Grande,TRI,rsssf:NE Stars:2003-2006|rsssf:North East Stars:2002-2018
+North East Stars,Trinidad,Sangre Grande,TRI,ogol:North East Stars FC:2006-2018|rsssf:NE Stars:2003-2006|rsssf:North East Stars:2002-2018
 Notre Dame,Trinidad,Port of Spain,TRI,rsssf:Notre Dame:1948|wikipedia:Notre Dame:1939-1956
 Paragon,Trinidad,Port of Spain,TRI,wikipedia:Paragon:1964
-Petit Valley/Diego Martin United,Trinidad,Diego Martin,TRI,rsssf:Petit Valley/Diego Martin United:2023
-Point Fortin Civic,Trinidad,Point Fortin,TRI,rsssf:PFCC:1998|rsssf:Point Fortin:2013-2015|rsssf:Point Fortin CC:1998-1999|rsssf:Point Fortin Civic:2016-2025|rsssf:Pt Fortin CC:1998
-Police FC,Trinidad,St. James,TRI,rsssf:Police:1999-2018|rsssf:Police FC:1999-2023
-Prison Service,Trinidad,Port of Spain,TRI,rsssf:Prison Service:2024-2025|rsssf:Prison Service FC:2023
+Point Fortin Civic,Trinidad,Point Fortin,TRI,ogol:Point Fortin Civic:2013-2025|rsssf:PFCC:1998|rsssf:Point Fortin:2013-2015|rsssf:Point Fortin CC:1998-1999|rsssf:Point Fortin Civic:2016-2025|rsssf:Pt Fortin CC:1998
+Police FC,Trinidad,St. James,TRI,ogol:Police FC:2007-2025|rsssf:Police:1999-2018|rsssf:Police FC:1999-2023
+Prison Service,Trinidad,Port of Spain,TRI,ogol:Prisons Services FC:2023-2025|rsssf:Prison Service:2024-2025|rsssf:Prison Service FC:2023
 Queen's Park de Port of Spain,Trinidad,Port of Spain,TRI,rsssf:Queen's Park:1998
 Queen's Royal College,Trinidad,Port of Spain,TRI,rsssf:Queen's Royal College:1908-1948|wikipedia:Queen's Royal College:1933
 Royal Sussex,Trinidad,Port of Spain,TRI,wikipedia:Royal Sussex:1920
-San Juan Jabloteh,Trinidad,San Juan,TRI,rsssf:Jabloteh:2002-2006|rsssf:S Juan Jabloteh:1999|rsssf:SJ Jabloteh:1999|rsssf:San Juan Jab:1999|rsssf:San Juan Jabl:1999|rsssf:San Juan Jabloteh:1998-2025
+San Juan Jabloteh,Trinidad,San Juan,TRI,ogol:San Juan Jabloteh:2006-2025|rsssf:Jabloteh:2002-2006|rsssf:S Juan Jabloteh:1999|rsssf:SJ Jabloteh:1999|rsssf:San Juan Jab:1999|rsssf:San Juan Jabl:1999|rsssf:San Juan Jabloteh:1998-2025
 Shamrock,Trinidad,Port of Spain,TRI,rsssf:Shamrock:1908-1948|wikipedia:Shamrock:1922-1959
 South West Drillers,Trinidad,Palo Seco,TRI,rsssf:Drillers:2004|rsssf:SW Drillers:2004
 South West Institute of Football,Trinidad,San Fernando,TRI,rsssf:SWIF:2003
 Sporting Club,Trinidad,Port of Spain,TRI,rsssf:Sporting Club:1931-1948|wikipedia:Sporting Club:1926-1955
 St. Ann's Rangers,Trinidad,Port of Spain,TRI,rsssf:Rangers:1998|rsssf:St Anns Rangers:2008-2010|rsssf:St. Ann's Rangers:2012-2018|rsssf:Superstar Rangers:1998-2007
 St. Mary's,Trinidad,Port of Spain,TRI,rsssf:St. Mary's:1908-1948
-Starworld Strikers,Trinidad,San Fernando,TRI,rsssf:South Starworld Strikers:2002|rsssf:Strikers:2002-2006
+Starworld Strikers,Trinidad,San Fernando,TRI,ogol:South Starworld Strikers:2006|rsssf:South Starworld Strikers:2002|rsssf:Strikers:2002-2006
 Strollers,Trinidad,Port of Spain,TRI,rsssf:Strollers:1931
-T&TEC,Trinidad,Port of Spain,TRI,rsssf:T&TEC:2012
-Tobago United,Tobago,Scarborough,TRI,rsssf:Tobago U:2003-2007|rsssf:Tobago United:2004-2010
+T&TEC,Trinidad,Port of Spain,TRI,ogol:T&TEC SC:2011-2012|rsssf:T&TEC:2012
+Tobago United,Tobago,Scarborough,TRI,ogol:Tobago United FC:2006-2010|rsssf:Tobago U:2003-2007|rsssf:Tobago United:2004-2010
 Trintoc,Trinidad,Port of Spain,TRI,wikipedia:Trintoc:1986-1988
-United Petrotrin,Trinidad,Palo Seco,TRI,rsssf:United Petrotin:2005|rsssf:United Petrotrin:1998-2009|rsssf:Utd Petrotrin:1998
+United Petrotrin,Trinidad,Palo Seco,TRI,ogol:United Petrotrin:2006-2009|rsssf:United Petrotin:2005|rsssf:United Petrotrin:1998-2009|rsssf:Utd Petrotrin:1998
 Uprising Youths,Trinidad,Port of Spain,TRI,rsssf:Uprising Youths:1998
-W Connection,Trinidad,Point Lisas,TRI,rsssf:W Connection:1999-2023
+W Connection,Trinidad,Point Lisas,TRI,ogol:W Connection:2006-2023|rsssf:W Connection:1999-2023

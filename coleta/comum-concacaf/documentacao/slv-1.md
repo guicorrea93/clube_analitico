@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 111, de 1926 a 2026 Clausura; 52 sem jogos.
-- **Jogos:** 6026 (6015 com placar); **gols:** 15505; **gols com autor:** 2788 (18%); **cartões:** 0.
-- **Clubes:** 71; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 111 edições; **tabelas publicadas guardadas para conferência:** 1203 linhas.
-- **No banco:** sim; **último commit do pacote:** 85c4da52.
+- **Jogos:** 6026 (6015 com placar); **gols:** 15505; **gols com autor:** 2791 (18%); **cartões:** 0.
+- **Clubes:** 72; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Classificação final:** 111 edições; **tabelas publicadas guardadas para conferência:** 1209 linhas.
+- **No banco:** ainda não; **último commit do pacote:** 85c4da52.
 - **Observação da competição:** Primera División de El Salvador de 1926 ao Clausura 2026, uma edição por título, como a lista da RSSSF (110 títulos): de 1926 a 1946 o campeonato nacional entre os campeões das zonas (final ou quadrangular); um campeão por temporada de 1948/49 a 1998/99; Apertura e Clausura de 1999/00 em diante (Clausura 2023 sem campeão). Até 1995/96 só as tabelas e as finais. Ficam fora 1924-25 (não oficiais), os títulos só da Zona Central (1931-36, 1939-41, 1944-45) e a Copa Pilsener 1998/99.
 
 ## 2. Edições, fontes e regras
@@ -60,10 +60,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 9 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 10 | 515 | 98% | 0% | 97% | 0% | 0% | 0% | 1% | 0.0 |
-| 2000s | 20 | 1908 | 91% | 28% | 100% | 20% | 0% | 0% | 27% | 0.0 |
-| 2010s | 20 | 1971 | 100% | 96% | 100% | 79% | 46% | 0% | 28% | 0.0 |
-| 2020s | 13 | 1617 | 100% | 97% | 100% | 97% | 90% | 0% | 0% | 0.0 |
+| 1990s | 10 | 515 | 99% | 0% | 95% | 0% | 0% | 0% | 1% | 0.0 |
+| 2000s | 20 | 1908 | 91% | 28% | 95% | 20% | 0% | 0% | 27% | 0.0 |
+| 2010s | 20 | 1971 | 100% | 96% | 92% | 79% | 46% | 0% | 28% | 0.0 |
+| 2020s | 13 | 1617 | 100% | 98% | 91% | 98% | 91% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.
 
@@ -81,9 +81,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1956/57: 9 clubes
 - 1957/58: 11 clubes
 - 1959 a 1974/75: 10 clubes
-- 1975/76: 12 clubes
-- 1976/77: 8 clubes
-- 1977/78: 12 clubes
+- 1975/76 a 1977/78: 12 clubes
 - 1978/79: 13 clubes
 - 1979/80: 12 clubes
 - 1980/81: 11 clubes
@@ -318,6 +316,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2011 Clausura: só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
 - 2011 Apertura: só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
 - 2012 Clausura: só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
+- 2020 Clausura: torneio cancelado pela pandemia (COVID-19); a FESFUT chegou a dar o título ao Once Deportivo e depois o retirou (El Gráfico, 29/04/2020): sem título, como o Clausura 2023 (decisão D-43); a classificação é a do momento da parada
 - 2022 Apertura: as duas rodadas de julho foram anuladas (campeonato parado pela investigação contra a federação e recomeçado em setembro): ficam fora, com a tabela do momento da parada
 - 2023 Clausura: torneio cancelado nas quartas de final depois da tragédia no estádio Cuscatlán (20/05/2023), sem título; a classificação é a da fase regular
 
@@ -338,14 +337,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Quequeisque: 2
 - Once Municipal: 2
 - Juventud Olímpica: 2
-- Once Deportivo de El Salvador: 2
 - Chinameca: 1
 - Libertad de El Salvador: 1
 - Platense de Zacatecoluca: 1
 - Santiagueño: 1
 - San Salvador FC: 1
 - Vista Hermosa: 1
-- Sem campeão: 2023 Clausura
+- Once Deportivo de El Salvador: 1
+- Sem campeão: 2020 Clausura, 2023 Clausura
 
 **Campeão e vice de cada edição:**
 
@@ -396,7 +395,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1984 | FAS | Águila |
 | 1985 | Atlético Marte | Alianza de El Salvador |
 | 1986/87 | Alianza de El Salvador | Águila |
-| 1987/88 | Águila | Luis Ángel Firpo |
+| 1987/88 | Águila | FAS |
 | 1988/89 | Luis Ángel Firpo | Cojutepeque |
 | 1989/90 | Alianza de El Salvador | Luis Ángel Firpo |
 | 1990/91 | Luis Ángel Firpo | Águila |
@@ -449,7 +448,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2018 Apertura | Santa Tecla FC | Alianza de El Salvador |
 | 2019 Clausura | Águila | Alianza de El Salvador |
 | 2019 Apertura | Alianza de El Salvador | FAS |
-| 2020 Clausura | Once Deportivo de El Salvador | El Vencedor |
+| 2020 Clausura | — | — |
 | 2020 Apertura | Alianza de El Salvador | Águila |
 | 2021 Clausura | FAS | Alianza de El Salvador |
 | 2021 Apertura | Alianza de El Salvador | Platense de Zacatecoluca |
@@ -463,7 +462,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 Apertura | Luis Ángel Firpo | Alianza de El Salvador |
 | 2026 Clausura | FAS | Águila |
 
-**Rebaixados marcados na classificação:** 43 em 33 edições (só onde a tabela publicada marca a queda); quem mais caiu: Luis Ángel Firpo (4), Universidad de El Salvador (3), Dragón (3), Leones de El Salvador (2), Independiente de San Vicente (2).
+**Rebaixados marcados na classificação:** 57 em 51 edições (só onde a tabela publicada marca a queda); quem mais caiu: Luis Ángel Firpo (5), Universidad de El Salvador (4), Dragón (4), Once Municipal (4), Independiente de San Vicente (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -553,6 +552,19 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - 2002 Clausura: um gol de diferença entre os jogos e a tabela do Atlético Balboa (explicado no relatório).
 - Títulos só da Zona Central (1931-36, 1939-41, 1944-45) fora do slv-1 (decisão de 24/11); a tradição às vezes os conta como nacionais.
 - 2020/21 (pandemia, duas fases de grupos): a classificação junta os dois grupos da segunda fase (10 jogos por clube).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/slv-1.md`):
+
+- SLV1-001 (alta) A campeão — 2020 Clausura: Wikipédia en (List of Salvadoran football champions): 'Season Cancelled due to the COVID-19 pandemic; Once Deportivo were originally given the championship ... but the title was later retracted' (El Gráfico, 29/04/2020: 
+- SLV1-002 (alta) A vice — 1987/88: RSSSF elsalhist 1987/88 'Second Stage Final Table: 1.CD Águila 8, 2.CD FAS 6, 3.Luis Ángel Firpo 5, 4.Acajutla 5'; Wikipédia es e en: subcampeón FAS (a lista elsalchamp diz 'not determined'). | SUGESTÃO: vice FAS; mexer 
+- SLV1-003 (media) B clube fora da tabela (aviso do painel) — 2006 Apertura; 2007 Clausura: RSSSF elsal07: '10.Indep. Nacional 1906 18 4 3 11 13-32 15' e na tabela anual '10.Indep. Nacional 1906 36 8 8 20 29-59 32 Relegated': o número no nome ('1906') faz o leitor de tabelas descartar a linha. Aviso do painel =
+- SLV1-004 (media) B classificação de uma fase só — 2020 Apertura; 2021 Clausura: RSSSF elsal2021: 'First Group Stage' (3 grupos, 6 jogos), 'Second Group Stage' (2 grupos, 10 jogos), 'Playoff Stage'. | SUGESTÃO: classificação calculada com todos os jogos do torneio, por fase alcançada; mexer em: colet
+- SLV1-005 (media) C datas do mata-mata — 49 edições: Mesma causa do HON1-001. | SUGESTÃO: idem HON1-001; mexer em: coleta/comum-concacaf/rsssf_concacaf.py ler()
+- SLV1-006 (alta) B rebaixados — 1999 Apertura a 2026 Clausura: RSSSF elsal2019 'Tabla Anual 2018/19 ... 12.Luis Ángel Firpo 44 ... 31 Relegated'; elsal07 '10.Indep. Nacional 1906 ... Relegated'. | SUGESTÃO: marcar 'rebaixado' no Clausura pelos 'Relegated' da Tabla Anual; mexer em: c
+- SLV1-007 (baixa) D nomes dos autores (aparecem na Artilharia) — 1998/99; 2002 Apertura; 2006 Apertura; 2007 Apertura; 2008 Apertura: gols.csv; RSSSF elsal99 | SUGESTÃO: tirar estádio/notas do texto dos autores e ler com a codificação certa (Velásquez); mexer em: coleta/slv-1/autores.py / CONSERTA_TEXTO
+- SLV1-008 (baixa) F nome de grupo — 2022 Apertura: varredura (revisao/CCB/varredura_saida.txt) | SUGESTÃO: grupo 'A'/'B'; mexer em: coleta/slv-1/ler_rsssf.py (grupo)
+- SLV1-009 (baixa) E identidade (vaga comprada) — 1927; 1928; 1929/30; 2025 Apertura; 2026 Clausura: coleta/slv-1/clubes_slv.py: 'o Hércules de 2025 é tratado como o histórico Hércules renascido'; plano de coleta 2.2 (25/11, depois desta coleta): 'A mudança de cidade, a compra de vaga e a refundação geram outro clube'. 
+- SLV1-010 (baixa) E homônimo (sem acento/espaço) — 1942; 1943 e outras: revisao/CCB/homonimos.py (data/coleta/bra-rs-1/pacote/clubes.csv) | SUGESTÃO: 'Ferrocarril de Santa Ana'; mexer em: coleta/slv-1/clubes_slv.py
 
 ## 10. Arquivos e comandos
 

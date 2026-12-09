@@ -29,7 +29,7 @@ PASTA_DADOS = RAIZ / "data" / "coleta" / SLUG
 PACOTE = PASTA_DADOS / "pacote"
 RELATORIO = RAIZ / "docs" / "coleta" / f"{SLUG}.md"
 
-FIM_PADRAO = (r"^(Superfinal|Gran Final|Relegation Table|Aggregate (Final )?Table|Promotion/Relegation|"
+FIM_PADRAO = (r"^(UNCAF|Superfinal|Gran Final|Relegation Table|Aggregate (Final )?Table|Promotion/Relegation|"
               r"Second Level|Second Division|Primera Divisi[oó]n A|Primera A|All Star Game|Liga Nacional del Ascenso|Copa Rommel|"
               r"X[IVX]* Copa Rommel|Liga Ind[ií]gena|Copa Navidad|Liga Distritorial|Third Level|list of champions|"
               r"About this document)")

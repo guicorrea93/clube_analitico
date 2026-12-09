@@ -4,11 +4,11 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 
 ## 1. O que temos
 
-- **Edições:** 69, de 1932/33 a 2025/26 Ouverture; 28 sem jogos.
+- **Edições:** 70, de 1932/33 a 2025/26 Clôture; 29 sem jogos.
 - **Jogos:** 4241 (4181 com placar); **gols:** 7494; **gols com autor:** 995 (13%); **cartões:** 0.
 - **Clubes:** 53; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 69 edições; **tabelas publicadas guardadas para conferência:** 669 linhas.
-- **No banco:** sim; **último commit do pacote:** aa0d5c7c.
+- **Classificação final:** 70 edições; **tabelas publicadas guardadas para conferência:** 669 linhas.
+- **No banco:** ainda não; **último commit do pacote:** aa0d5c7c.
 - **Observação da competição:** Coupe Vincent (1932/33 a 1971, o campeonato nacional entre os campeões regionais) e Championnat National (1987/88 a 2025/26, com os torneios de cada ano como edições à parte), como a lista da RSSSF. Ficam fora o Championnat de Port-au-Prince (liga da capital), o Trophée des Champions e o Super Huit.
 
 ## 2. Edições, fontes e regras
@@ -32,7 +32,7 @@ Fontes: as páginas de temporada da RSSSF (haitiAA.html, haitiAAAA.html); o trec
 (página, título do começo, título do fim; sem fim: o fim padrão). As edições sem página ficam com o campeão e o vice.
 ```
 
-**Edições:** 69, uma por título, como a seção "Championnat National" da lista de campeões da RSSSF (`haitichamp.html`). Escopo decidido em 02/12/2026: a Coupe Vincent (1932/33 a 1971, 18 títulos), o campeonato nacional entre os campeões regionais, como os campeonatos nacionais entre campeões de zona de El Salvador; e o Championnat National de 1987/88 a 2025/26, com os torneios de cada ano (Ouverture, Clôture ou Fermeture, o terceiro turno de 2005/06, o Championnat Spécial de 2024 e 2025) como edições à parte; os torneios abandonados (2019 Clôture, 2020 Ouverture, 2020/21 Clôture) sem campeão. Ficam fora o Championnat de Port-au-Prince (1912-1989, liga da capital), o Trophée des Champions e o Super Huit.
+**Edições:** 70, uma por título, como a seção "Championnat National" da lista de campeões da RSSSF (`haitichamp.html`). Escopo decidido em 02/12/2026: a Coupe Vincent (1932/33 a 1971, 18 títulos), o campeonato nacional entre os campeões regionais, como os campeonatos nacionais entre campeões de zona de El Salvador; e o Championnat National de 1987/88 a 2025/26, com os torneios de cada ano (Ouverture, Clôture ou Fermeture, o terceiro turno de 2005/06, o Championnat Spécial de 2024 e 2025) como edições à parte; os torneios abandonados (2019 Clôture, 2020 Ouverture, 2020/21 Clôture) sem campeão. Ficam fora o Championnat de Port-au-Prince (1912-1989, liga da capital), o Trophée des Champions e o Super Huit.
 
 **Fontes:** RSSSF (`data/coleta/hai-1/rsssf/`); o trecho de cada torneio em `coleta/hai-1/edicoes.py` (TORNEIOS). A ESPN não cobre a liga do Haiti.
 
@@ -44,7 +44,7 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 
 - **Edições em que todas as tabelas fecham com os jogos:** 31.
 - **Edições com alguma tabela divergente** (3; motivo no relatório, na edição): 2003 Ouverture, 2003 Clôture, 2005/06 Fermeture.
-- **Edições sem tabela para conferir** (35): 1932/33, 1937, 1937/38, 1939, 1941, 1942, 1944, 1945, 1947, 1949, 1950, 1951/52, 1954, 1955/56, 1960, 1962, 1970, 1971, 1987/88, 1988/89, 1990, 1992/93, 1993/94, 1994/95, 1996, 1997, 1998, 1999, 2000, 2001, 2011 Ouverture, 2011 Clôture, 2012, 2019 Clôture, 2020 Ouverture.
+- **Edições sem tabela para conferir** (36): 1932/33, 1937, 1937/38, 1939, 1941, 1942, 1944, 1945, 1947, 1949, 1950, 1951/52, 1954, 1955/56, 1960, 1962, 1970, 1971, 1987/88, 1988/89, 1990, 1992/93, 1993/94, 1994/95, 1996, 1997, 1998, 1999, 2000, 2001, 2011 Ouverture, 2011 Clôture, 2012, 2019 Clôture, 2020 Ouverture, 2025/26 Clôture.
 - **Edições com menos jogos que o esperado:** 2002 Ouverture (113 de 112), 2002 Clôture (122 de 120), 2003 Ouverture (125 de 122), 2004/05 Fermeture (122 de 120), 2005/06 Troisième phase (122 de 120), 2007 Ouverture (121 de 120), 2008 Ouverture (93 de 91), 2009 Ouverture (121 de 120), 2009 Clôture (122 de 120), 2010/11 Ouverture (121 de 120), 2013 (195 de 192), 2015 Ouverture (198 de 196), 2016 Clôture (160 de 159), 2017 Ouverture (132 de 130), 2017 Clôture (131 de 130), 2018 Ouverture (131 de 130), 2018 Clôture (135 de 131), 2020/21 Clôture (74 de 73).
 
 ## 4. Cobertura de cada campo, por década
@@ -59,10 +59,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 2 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 2 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 2 | 18 | 100% | 0% | 0% | 0% | 0% | 0% | 3% | 0.0 |
-| 1990s | 8 | 36 | 75% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 17 | 1751 | 99% | 0% | 100% | 0% | 0% | 0% | 24% | 0.0 |
-| 2010s | 18 | 1966 | 100% | 0% | 100% | 0% | 0% | 0% | 7% | 0.0 |
-| 2020s | 6 | 470 | 98% | 0% | 90% | 0% | 0% | 0% | 1% | 0.0 |
+| 1990s | 8 | 36 | 72% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 17 | 1751 | 100% | 0% | 100% | 0% | 0% | 0% | 24% | 0.0 |
+| 2010s | 18 | 1966 | 100% | 0% | 96% | 0% | 0% | 0% | 7% | 0.0 |
+| 2020s | 7 | 470 | 100% | 0% | 87% | 0% | 0% | 0% | 1% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.
 
@@ -92,11 +92,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2024 Spécial: 15 clubes
 - 2025 Spécial: 13 clubes
 - 2025/26 Ouverture: 14 clubes
+- 2025/26 Clôture: 0 clubes
 
 **Pontos por vitória:**
 
 - 1932/33 a 1994/95: 2
-- 1996 a 2025/26 Ouverture: 3
+- 1996 a 2025/26 Clôture: 3
 
 **Nome oficial:**
 
@@ -138,6 +139,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2020/21 Clôture: Championnat National <ano> Clôture
 - 2024 Spécial a 2025 Spécial: Championnat National <ano> Spécial
 - 2025/26 Ouverture: Championnat National <ano> Ouverture
+- 2025/26 Clôture: Championnat National <ano> Clôture
 
 **Formato** (fases na ordem, do edicoes.csv):
 
@@ -163,6 +165,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2024 Spécial: pontos corridos + mata-mata
 - 2025 Spécial: 4 grupos + pontos corridos + mata-mata
 - 2025/26 Ouverture: pontos corridos + mata-mata
+- 2025/26 Clôture: sem jogos (só a tabela final)
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -190,6 +193,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - RSSSF: 40 edições
 - lista de campeões da RSSSF: 27 edições
 - calculada: 2 edições
+- Wikipédia en e HaitiLibre: 1 edições
 
 **Observações das edições:**
 
@@ -229,13 +233,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2019 Clôture: torneio abandonado, sem campeão; a classificação é a tabela do momento
 - 2020 Ouverture: torneio abandonado, sem campeão; a classificação é a tabela do momento
 - 2020/21 Clôture: torneio abandonado, sem campeão; a classificação é a tabela do momento
+- 2025/26 Clôture: a RSSSF ainda não tem o torneio: campeão e vice por Wikipédia en (Ligue Haïtienne, Previous winners: 2025–26 C Violette AC) e HaitiLibre (11/05/2026: Violette campeão da série de encerramento contra o Baltimore)
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
 **Títulos:**
 
+- Violette: 7
 - FICA: 7
-- Violette: 6
 - Racing Club Haïtien: 6
 - Victory: 6
 - Tempête: 5
@@ -332,14 +337,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024 Spécial | Real Hope | Ouanaminthe |
 | 2025 Spécial | Juventus des Cayes | AS Capoise |
 | 2025/26 Ouverture | Violette | Baltimore |
+| 2025/26 Clôture | Violette | Baltimore |
 
-**Rebaixados marcados na classificação:** 18 em 5 edições (só onde a tabela publicada marca a queda); quem mais caiu: Cavaly (2), Victory (2), Don Bosco (2), Eclair (1), Triomphe (1).
+**Rebaixados marcados na classificação:** 38 em 14 edições (só onde a tabela publicada marca a queda); quem mais caiu: Valencia de Léogâne (4), Eclair (3), AS Grand-Goâve (3), Dynamite (3), Roulado (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
 - 2008 Ouverture: Aigle Noir +1
-- 2013: América des Cayes -3
 - 2013: Victory -5
+- 2013: América des Cayes -3
 - 2015 Ouverture: Racing Club Haïtien -5
 - 2015 Ouverture: AS Capoise -5
 - 2015 Ouverture: FICA -5
@@ -378,8 +384,8 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 ## 8. O que não deu para coletar
 
-- **Edições sem jogos (28) e com jogos incompletos (5):** a Coupe Vincent (só o campeão), os anos sem página e os que a página só tem as tabelas; até 1997 a página traz só parte dos jogos.
-- **Edições sem jogos** (28): 1932/33, 1937, 1937/38, 1939, 1941, 1942, 1944, 1945, 1947, 1949, 1950, 1951/52, 1954, 1955/56, 1960, 1962, 1970, 1971, 1987/88, 1994/95, 1996, 1998, 1999, 2000, 2001, 2011 Ouverture, 2011 Clôture, 2012.
+- **Edições sem jogos (29) e com jogos incompletos (5):** a Coupe Vincent (só o campeão), os anos sem página e os que a página só tem as tabelas; até 1997 a página traz só parte dos jogos.
+- **Edições sem jogos** (29): 1932/33, 1937, 1937/38, 1939, 1941, 1942, 1944, 1945, 1947, 1949, 1950, 1951/52, 1954, 1955/56, 1960, 1962, 1970, 1971, 1987/88, 1994/95, 1996, 1998, 1999, 2000, 2001, 2011 Ouverture, 2011 Clôture, 2012, 2025/26 Clôture.
 - **Décadas com menos da metade dos gols com autor:** 1980s, 1990s, 2000s, 2010s, 2020s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
@@ -390,6 +396,14 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - 1987/88 a 1997 só com o campeão ou com parte dos jogos (1992/93: só os do grupo do FICA); 1999 a 2001, 2011 e 2012 só com as tabelas. Fonte que resolveria: Le Nouvelliste da época ou a FHF.
 - O Championnat de Port-au-Prince (1912-1989) fora do hai-1: liga da capital (regional), fase 4.
 - A ESPN não cobre a liga do Haiti.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/hai-1.md`):
+
+- HAI1-001 (media) C datas (ano errado) — 2005/06 Ouverture (56 jogos); 2005/06 Troisième phase (122); 2025/26 Ouverture (54, com datas em 2027): RSSSF haiti06, linhas 524-528: "Deuxième Phase (Third Phase) ... two seasons are compressed into one season of three phases ... 2007 championship to start in January"; haiti2026 (datas sem ano) | SUGESTÃO: lista revisao/
+- HAI1-002 (media) C datas do mata-mata (herdadas) — 2015 Clôture; 2017 Ouverture; 2018 Clôture: RSSSF haiti2017, linhas 249-262: "Quarterfinals / First Legs [Jun 7]", "Semifinals / First Legs [Jun 14]" | SUGESTÃO: datas do título da perna; lista em revisao/CCC/datas_mata_mata_herdadas.csv; fonte: https://www.rsssf.
+- HAI1-003 (alta) A edição faltando (a confirmar) — 2025/26 Clôture: Wikipédia en "Ligue Haïtienne", "Previous winners": "2025–26 C Violette AC" (Violette com 9 títulos, o último "2025–26 C"); a página da RSSSF guardada (haiti2026, atualizada em 17/02/2026) e a lista haitichamp não têm o 
+- HAI1-004 (baixa) A campeão (fontes divergem) — decisão — 1996: RSSSF haitichamp, nota [*2]: "according to other sources Racing FC (Gonaïves) won the 1996 title by beating Tempête in the final but this appears incorrect"; Wikipédia en "Ligue Haïtienne" e fr "Championnat d'Haïti de fo
+- HAI1-005 (baixa) E identidade (cidade) — 2013; 2014: RSSSF haiti2013 e haiti2014: "Victory SC (Jacmel)"; as páginas de 2008 a 2012 e a lista de campeões: "Victory SC (Port-au-Prince)". Pela regra do plano, mudança de cidade = outro clube | SUGESTÃO: confirmar (FHF, imprens
 
 ## 10. Arquivos e comandos
 
@@ -409,7 +423,7 @@ Código em `coleta/hai-1/`:
 | `outras_fontes.py` | Casa os jogos da RSSSF com a ESPN (o ogol entra em 2025 e 2026). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 
-- Fontes baixadas: `data/coleta/hai-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`.
+- Fontes baixadas: `data/coleta/hai-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`, do ogol em `data/cache/ogol-hai-1/`.
 - Pacote: `data/coleta/hai-1/pacote/`; relatório: `docs/coleta/hai-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

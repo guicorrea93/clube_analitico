@@ -1,0 +1,78 @@
+"""Baixa os calendários do ogol de todas as temporadas de uma liga (revisão de 03/12/2026, item 9 de "Antes da próxima
+coleta"; CL4-035): os escudos dos clubes saem deles (o agente 1 roda baixar_escudos.py --ogol).
+
+- Tudo fica em data/cache/ogol-<slug>/: o menu de temporadas (edicoes.json, da página de uma edição da liga,
+  EDICAO_ATUAL abaixo), as páginas de calendário calendario_<ano_inicio>_<id>_p<n>.html (o formato que o
+  baixar_escudos.py procura) e o calendário lido de cada temporada (<id>.json). Não vai para data/coleta/<slug>/ogol/:
+  lá o outras_fontes.py da liga usaria o ogol como 2ª fonte dos jogos, o que muda o pacote (aqui é só para os escudos).
+- Temporada em andamento (2026/27) fica de fora. Rodar de novo não baixa o que já tem.
+
+Uso (da raiz do clube_analitico): python coleta/comum-concacaf/baixar_ogol.py <slug> [<slug> ...]
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+sys.path.insert(0, str(AQUI))
+from baixar import pegar  # noqa: E402
+from ogol import BASE, calendario  # noqa: E402
+
+RAIZ = AQUI.parent.parent
+
+# página de uma edição de cada liga no ogol (achada pela página do país, /pais/<país>, em 09/12/2026)
+EDICAO_ATUAL = {
+    "jam-1": "/edicao/jamaica-premier-league-2026-27/224527",
+    "hai-1": "/edicao/ligue-haitienne-2026-27/228114",
+    "pan-1": "/edicao/liga-panama-apertura-2026-27/220930",
+    "sur-1": "/edicao/suriname-major-league-2026-27/226175",
+    "tri-1": "/edicao/liga-trinidad-e-tobago-2026-27/229494",
+    "cuw-1": "/edicao/liga-curacau-2026-2027/227512",
+    "can-1": "/edicao/canadian-premier-league-2026/213365",
+}
+ULTIMO = 2026   # ano em que termina a última temporada terminada (2025/26; a CPL de 2026)
+
+
+def temporadas(slug: str) -> list[tuple[int, str, int]]:
+    """[(id, nome no menu, ano de início)] do menu de temporadas, só as terminadas."""
+    pasta = RAIZ / "data" / "cache" / f"ogol-{slug}"
+    pasta.mkdir(parents=True, exist_ok=True)
+    t = pegar(BASE + EDICAO_ATUAL[slug], pasta / "edicao_atual.html", espera=2.5).decode("utf-8", "ignore")
+    ops: list[tuple[str, str]] = []
+    for sel in re.findall(r"<select\b.*?</select>", t, flags=re.S):
+        o = re.findall(r'<option value="(\d+)"[^>]*>\s*([^<]+?)\s*</option>', sel)
+        if len(o) > len(ops):
+            ops = o
+    saida = []
+    for i, nome in ops:
+        anos = [int(a) for a in re.findall(r"\d{4}", nome)]
+        if not anos:   # opção do menu sem ano (Curaçao)
+            continue
+        fim = anos[0] + 1 if re.search(r"\d{4}/\d{2}\b", nome) else anos[-1]
+        if fim <= ULTIMO:
+            saida.append((int(i), nome, anos[0]))
+    (pasta / "edicoes.json").write_text(json.dumps([{"id": i, "nome": n, "ano_inicio": a} for i, n, a in saida],
+                                                   ensure_ascii=False, indent=0), encoding="utf-8")
+    return saida
+
+
+def main() -> None:
+    sys.stdout.reconfigure(encoding="utf-8")
+    for slug in sys.argv[1:]:
+        pasta = cache = RAIZ / "data" / "cache" / f"ogol-{slug}"
+        cache.mkdir(parents=True, exist_ok=True)
+        lista = temporadas(slug)
+        print(f"{slug}: {len(lista)} temporadas no menu", flush=True)
+        for i, nome, ano in lista:
+            if (pasta / f"{i}.json").exists():
+                continue
+            js = calendario(i, cache, f"calendario_{ano}")
+            (pasta / f"{i}.json").write_text(json.dumps(js, ensure_ascii=False, indent=0), encoding="utf-8")
+            print(f"   {slug} {nome} ({i}): {len(js)} jogos", flush=True)
+
+
+if __name__ == "__main__":
+    main()

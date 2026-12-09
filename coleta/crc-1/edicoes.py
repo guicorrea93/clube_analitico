@@ -27,7 +27,7 @@ PASTA_DADOS = RAIZ / "data" / "coleta" / SLUG
 PACOTE = PASTA_DADOS / "pacote"
 RELATORIO = RAIZ / "docs" / "coleta" / f"{SLUG}.md"
 
-FIM_PADRAO = (r"^(Second Level|Segunda Divisi|Copa |Torneo de Copa|Copa Unafut|Supercopa|Aggregate Table|Tabla Acumulada|"
+FIM_PADRAO = (r"^(Second Level|Third Level|Costa Rica \d{4}(/\d{2})? Segunda|Segunda Divisi|Copa |Torneo de Copa|Copa Unafut|Supercopa|Aggregate Table|Tabla Acumulada|"
               r"NB: full names|list of champions|all-time table|About this document|\d{4}\.$|\d{4}/\d{2}\.$)")
 
 

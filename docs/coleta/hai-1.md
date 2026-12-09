@@ -2,9 +2,9 @@
 
 Gerado por `python coleta/hai-1/importar.py`. Pacote em `data/coleta/hai-1/pacote/`.
 
-**Edições:** 69, uma por título, como a seção "Championnat National" da lista de campeões da RSSSF (`haitichamp.html`). Escopo decidido em 02/12/2026: a Coupe Vincent (1932/33 a 1971, 18 títulos), o campeonato nacional entre os campeões regionais, como os campeonatos nacionais entre campeões de zona de El Salvador; e o Championnat National de 1987/88 a 2025/26, com os torneios de cada ano (Ouverture, Clôture ou Fermeture, o terceiro turno de 2005/06, o Championnat Spécial de 2024 e 2025) como edições à parte; os torneios abandonados (2019 Clôture, 2020 Ouverture, 2020/21 Clôture) sem campeão. Ficam fora o Championnat de Port-au-Prince (1912-1989, liga da capital), o Trophée des Champions e o Super Huit.
+**Edições:** 70, uma por título, como a seção "Championnat National" da lista de campeões da RSSSF (`haitichamp.html`). Escopo decidido em 02/12/2026: a Coupe Vincent (1932/33 a 1971, 18 títulos), o campeonato nacional entre os campeões regionais, como os campeonatos nacionais entre campeões de zona de El Salvador; e o Championnat National de 1987/88 a 2025/26, com os torneios de cada ano (Ouverture, Clôture ou Fermeture, o terceiro turno de 2005/06, o Championnat Spécial de 2024 e 2025) como edições à parte; os torneios abandonados (2019 Clôture, 2020 Ouverture, 2020/21 Clôture) sem campeão. Ficam fora o Championnat de Port-au-Prince (1912-1989, liga da capital), o Trophée des Champions e o Super Huit.
 
-**Edições sem jogos (28) e com jogos incompletos (5):** a Coupe Vincent (só o campeão), os anos sem página e os que a página só tem as tabelas; até 1997 a página traz só parte dos jogos.
+**Edições sem jogos (29) e com jogos incompletos (5):** a Coupe Vincent (só o campeão), os anos sem página e os que a página só tem as tabelas; até 1997 a página traz só parte dos jogos.
 
 **Fontes:** RSSSF (`data/coleta/hai-1/rsssf/`); o trecho de cada torneio em `coleta/hai-1/edicoes.py` (TORNEIOS). A ESPN não cobre a liga do Haiti.
 
@@ -46,7 +46,7 @@ Gerado por `python coleta/hai-1/importar.py`. Pacote em `data/coleta/hai-1/pacot
 | 2001 | 16 | 0 (0) | 0 | 0 | 0 / 0 | FICA | RSSSF (haiti01) |
 | 2002 Ouverture | 16 | 113 (112) | 195 | 1 | 1 / 0 | Roulado | RSSSF (haiti02) |
 | 2002 Clôture | 16 | 122 (120) | 261 | 1 | 1 / 0 | Racing Club Haïtien | RSSSF (haiti02) |
-| 2003 Ouverture | 16 | 125 (122) | 203 | 2 | 0 / 1 | Don Bosco | RSSSF (haiti03) |
+| 2003 Ouverture | 16 | 125 (122) | 203 | 2 | 0 / 1 | Don Bosco | RSSSF (haiti03 + jogos da fase final) |
 | 2003 Clôture | 16 | 119 (119) | 206 | 0 | 0 / 1 | Roulado | RSSSF (haiti03) |
 | 2004/05 Ouverture | 16 | 120 (120) | 210 | 0 | 1 / 0 | AS Mirebalais | RSSSF (haiti05) |
 | 2004/05 Fermeture | 16 | 122 (120) | 253 | 0 | 1 / 0 | Baltimore | RSSSF (haiti05) |
@@ -64,25 +64,26 @@ Gerado por `python coleta/hai-1/importar.py`. Pacote em `data/coleta/hai-1/pacot
 | 2011 Ouverture | 15 | 0 (0) | 0 | 0 | 0 / 0 | Baltimore | RSSSF (haiti2011) |
 | 2011 Clôture | 15 | 0 (0) | 0 | 0 | 0 / 0 | Tempête | RSSSF (haiti2011) |
 | 2012 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Valencia de Léogâne | RSSSF (haiti2012) |
-| 2013 | 12 | 195 (192) | 323 | 0 | 3 / 0 | AS Mirebalais | RSSSF (haiti2013) |
+| 2013 | 12 | 195 (192) | 323 | 0 | 3 / 0 | AS Mirebalais | RSSSF (haiti2013 + jogos da fase final) |
 | 2014 Ouverture | 16 | 64 (64) | 108 | 0 | 1 / 0 | América des Cayes | RSSSF (haiti2014) |
 | 2014 Clôture | 11 | 55 (55) | 115 | 0 | 1 / 0 | Don Bosco | RSSSF (haiti2014) |
-| 2015 Ouverture | 20 | 198 (196) | 377 | 2 | 1 / 0 | Don Bosco | RSSSF (haiti2015) |
-| 2015 Clôture | 20 | 196 (196) | 377 | 2 | 1 / 0 | FICA | RSSSF (haiti2015) |
-| 2016 Ouverture | 18 | 159 (159) | 254 | 0 | 1 / 0 | Racing des Gonaïves | RSSSF (haiti2016) |
-| 2016 Clôture | 18 | 160 (159) | 269 | 0 | 1 / 0 | FICA | RSSSF (haiti2016) |
-| 2017 Ouverture | 16 | 132 (130) | 225 | 0 | 1 / 0 | Real Hope | RSSSF (haiti2017) |
-| 2017 Clôture | 16 | 131 (130) | 226 | 0 | 1 / 0 | AS Capoise | RSSSF (haiti2017) |
-| 2018 Ouverture | 16 | 131 (130) | 230 | 1 | 1 / 0 | AS Capoise | RSSSF (haiti2018) |
-| 2018 Clôture | 16 | 135 (131) | 230 | 3 | 1 / 0 | Don Bosco | RSSSF (haiti2018) |
-| 2019 Ouverture | 16 | 131 (131) | 226 | 0 | 1 / 0 | Arcahaie | RSSSF (haiti2019) |
+| 2015 Ouverture | 20 | 198 (196) | 377 | 2 | 1 / 0 | Don Bosco | RSSSF (haiti2015 + jogos da fase final) |
+| 2015 Clôture | 20 | 196 (196) | 377 | 2 | 1 / 0 | FICA | RSSSF (haiti2015 + jogos da fase final) |
+| 2016 Ouverture | 18 | 159 (159) | 254 | 0 | 1 / 0 | Racing des Gonaïves | RSSSF (haiti2016 + jogos da fase final) |
+| 2016 Clôture | 18 | 160 (159) | 269 | 0 | 1 / 0 | FICA | RSSSF (haiti2016 + jogos da fase final) |
+| 2017 Ouverture | 16 | 132 (130) | 225 | 0 | 1 / 0 | Real Hope | RSSSF (haiti2017 + jogos da fase final) |
+| 2017 Clôture | 16 | 131 (130) | 226 | 0 | 1 / 0 | AS Capoise | RSSSF (haiti2017 + jogos da fase final) |
+| 2018 Ouverture | 16 | 131 (130) | 230 | 1 | 1 / 0 | AS Capoise | RSSSF (haiti2018 + jogos da fase final) |
+| 2018 Clôture | 16 | 135 (131) | 230 | 3 | 1 / 0 | Don Bosco | RSSSF (haiti2018 + jogos da fase final) |
+| 2019 Ouverture | 16 | 131 (131) | 226 | 0 | 1 / 0 | Arcahaie | RSSSF (haiti2019 + jogos da fase final) |
 | 2019 Clôture | 16 | 38 (38) | 65 | 0 | 0 / 0 | None | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 2020 Ouverture | 18 | 36 (36) | 53 | 0 | 0 / 0 | None | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2020/21 Ouverture | 18 | 164 (164) | 300 | 0 | 1 / 0 | Violette | RSSSF (haiti2021) |
+| 2020/21 Ouverture | 18 | 164 (164) | 300 | 0 | 1 / 0 | Violette | RSSSF (haiti2021 + jogos da fase final) |
 | 2020/21 Clôture | 18 | 74 (73) | 129 | 1 | 1 / 0 | None | RSSSF (haiti2021) |
-| 2024 Spécial | 15 | 65 (65) | 100 | 0 | 5 / 0 | Real Hope | RSSSF (haiti2024) |
-| 2025 Spécial | 13 | 62 (62) | 108 | 4 | 6 / 0 | Juventus des Cayes | RSSSF (haiti2025) |
-| 2025/26 Ouverture | 14 | 69 (69) | 126 | 0 | 4 / 0 | Violette | RSSSF (haiti2026) |
+| 2024 Spécial | 15 | 65 (65) | 100 | 0 | 5 / 0 | Real Hope | RSSSF (haiti2024 + jogos da fase final) |
+| 2025 Spécial | 13 | 62 (62) | 108 | 4 | 6 / 0 | Juventus des Cayes | RSSSF (haiti2025 + jogos da fase final) |
+| 2025/26 Ouverture | 14 | 69 (69) | 126 | 0 | 4 / 0 | Violette | RSSSF (haiti2026 + jogos da fase final) |
+| 2025/26 Clôture | 0 | 0 (0) | 0 | 0 | 0 / 0 | Violette | Wikipédia en e HaitiLibre (campeão e vice) |
 
 ## Conferência e correções, edição a edição
 
@@ -282,11 +283,11 @@ Gerado por `python coleta/hai-1/importar.py`. Pacote em `data/coleta/hai-1/pacot
 
 ### 2005/06 Troisième phase
 
-- abandonado/suspenso, sem valer — Victory AS Capoise (2005-08-18): abandoned at 0-0 due to rain
-- abandonado/suspenso, sem valer — US Frères Aigle Noir (2005-11-02): abandoned at 1-0
-- decidido fora de campo — US Frères Cavaly (2005-11-15): awarded 0-3, not played
-- decidido fora de campo — Racing des Gonaïves US Frères (2005-11-19): apparently awarded 3-0; reported 2-1
-- decidido fora de campo — US Frères Racing Club Haïtien (2005-11-26): apparently awarded 0-3
+- abandonado/suspenso, sem valer — Victory AS Capoise (2006-08-18): abandoned at 0-0 due to rain
+- abandonado/suspenso, sem valer — US Frères Aigle Noir (2006-11-02): abandoned at 1-0
+- decidido fora de campo — US Frères Cavaly (2006-11-15): awarded 0-3, not played
+- decidido fora de campo — Racing des Gonaïves US Frères (2006-11-19): apparently awarded 3-0; reported 2-1
+- decidido fora de campo — US Frères Racing Club Haïtien (2006-11-26): apparently awarded 0-3
 
 ### 2007 Ouverture
 
@@ -433,7 +434,7 @@ Gerado por `python coleta/hai-1/importar.py`. Pacote em `data/coleta/hai-1/pacot
 - decidido fora de campo — AS Capoise Tempête (2018-11-16): awarded 0-3; abandoned at 0-0 in second half
 - não jogado — Valencia de Léogâne Racing des Gonaïves (2018-12-02): Racing refused to play, claiming their players
 - decidido fora de campo — Valencia de Léogâne Racing des Gonaïves (2018-12-11): awarded 0-3; refixtured at Port-au-Prince, Valencia dns
-- abandonado/suspenso, sem valer — Arcahaie 0-0 Don Bosco (2018-12-11): aet, 5-5 pen; abandoned due to darkness
+- abandonado/suspenso, sem valer — Arcahaie 0-0 Don Bosco (2018-12-23): aet, 5-5 pen; abandoned due to darkness
 
 ### 2019 Ouverture
 
@@ -453,7 +454,7 @@ Gerado por `python coleta/hai-1/importar.py`. Pacote em `data/coleta/hai-1/pacot
 ### 2020/21 Ouverture
 
 - decidido fora de campo — Juventus des Cayes Ouanaminthe (2020-10-04): awarded 3-0; not played due to colour clash
-- abandonado/suspenso, sem valer — Arcahaie Violette (s/d): abandoned at 1-1 in 28' due to crowd trouble;
+- abandonado/suspenso, sem valer — Arcahaie Violette (2021-01-10): abandoned at 1-1 in 28' due to crowd trouble;
 
 ### 2020/21 Clôture
 
@@ -481,4 +482,8 @@ Gerado por `python coleta/hai-1/importar.py`. Pacote em `data/coleta/hai-1/pacot
 ### 2025/26 Ouverture
 
 - sem ocorrências
+
+### 2025/26 Clôture
+
+- a RSSSF ainda não tem o torneio: campeão e vice por Wikipédia en (Ligue Haïtienne, Previous winners: 2025–26 C Violette AC) e HaitiLibre (11/05/2026: Violette campeão da série de encerramento contra o Baltimore)
 

@@ -27,7 +27,7 @@ PASTA_DADOS = RAIZ / "data" / "coleta" / SLUG
 PACOTE = PASTA_DADOS / "pacote"
 RELATORIO = RAIZ / "docs" / "coleta" / f"{SLUG}.md"
 
-FIM_PADRAO = (r"^(Tweede [Kk]lasse|Reserve Eerste Klasse|Eerste [Kk]lasse( \d{4}(/\d{2})?)?$|Derde [Kk]lasse|Second Level|"
+FIM_PADRAO = (r"^(Wedstr(ij|ĳ)d van het Jaar|Tweede [Kk]lasse|Reserve Eerste Klasse|Eerste [Kk]lasse( \d{4}(/\d{2})?)?$|Derde [Kk]lasse|Second Level|"
               r"Cup Tournaments|Suriname SVB Cup|SVB Cup|SVB Bekercompetitie|Bekercompetitie|Emancipatiebeker|Surinam Cup|"
               r"Presidents? Cup|Moengo League|Promotion/Relegation|Promotion Playoff|SVB Tweede Divisie|S\.V\.B\. - Tweede Klas|"
               r"S\.V\.B\. Tweede Klasse|Barefeet League|\S*beker( \d{4})?$|Middenweekcompetitie|S\.V\.B\. Kampioenschap|"

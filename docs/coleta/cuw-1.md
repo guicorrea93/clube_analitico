@@ -26,7 +26,7 @@ Gerado por `python coleta/cuw-1/importar.py`. Pacote em `data/coleta/cuw-1/pacot
 | 1930 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Asiento | lista de campeões da RSSSF (campeão e vice) |
 | 1931 | 8 | 0 (0) | 0 | 0 | 0 / 0 | Volharding de Willemstad | RSSSF (nedant31) |
 | 1932 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Jong Holland | RSSSF (nedant32) |
-| 1933 | 10 | 39 (39) | 107 | 0 | 1 / 0 | Transvaal | RSSSF (nedant33) |
+| 1933 | 10 | 39 (39) | 107 | 0 | 1 / 0 | Transvaal | RSSSF (nedant33 + jogos da fase final) |
 | 1934/35 | 9 | 0 (0) | 0 | 0 | 0 / 0 | Asiento | RSSSF (nedant34) |
 | 1935/36 | 9 | 0 (0) | 0 | 0 | 0 / 0 | Jong Holland | RSSSF (nedant35) |
 | 1936/37 | 8 | 0 (0) | 0 | 0 | 0 / 0 | R.C.C. | RSSSF (nedant36) |
@@ -67,7 +67,7 @@ Gerado por `python coleta/cuw-1/importar.py`. Pacote em `data/coleta/cuw-1/pacot
 | 1976/77 | 8 | 0 (0) | 0 | 0 | 0 / 0 | S.U.B.T. | RSSSF (nedant77) |
 | 1978 | 8 | 0 (0) | 0 | 0 | 0 / 0 | Jong Holland | RSSSF (nedant78) |
 | 1979 | 8 | 0 (0) | 0 | 0 | 0 / 0 | S.U.B.T. | RSSSF (nedant79) |
-| 1980 | 4 | 6 (6) | 14 | 0 | 0 / 0 | S.U.B.T. | lista de campeões da RSSSF (campeão e vice) |
+| 1980 | 4 | 6 (6) | 14 | 0 | 0 / 0 | S.U.B.T. | RSSSF (nedant80, tabela parcial) |
 | 1981 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Jong Holland | lista de campeões da RSSSF (campeão e vice) |
 | 1982 | 8 | 0 (0) | 0 | 0 | 0 / 0 | S.U.B.T. | RSSSF (nedant82) |
 | 1983 | 8 | 0 (0) | 0 | 0 | 0 / 0 | S.U.B.T. | RSSSF (nedant83) |
@@ -87,29 +87,29 @@ Gerado por `python coleta/cuw-1/importar.py`. Pacote em `data/coleta/cuw-1/pacot
 | 1997 | 4 | 5 (5) | 14 | 0 | 0 / 0 | Undeba | RSSSF (nedant97) |
 | 1998/99 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Jong Holland | RSSSF (nedant99) |
 | 2000 | 10 | 60 (60) | 137 | 4 | 0 / 0 | Jong Colombia | RSSSF (nedant00) |
-| 2001/02 | 10 | 113 (203) | 255 | 2 | 3 / 0 | Centro Barber | RSSSF (nedant02) |
-| 2002/03 | 10 | 111 (201) | 260 | 0 | 3 / 0 | Centro Barber | RSSSF (nedant03) |
-| 2003/04 | 10 | 94 (94) | 240 | 2 | 0 / 2 | Centro Barber | RSSSF (nedant04) |
-| 2004/05 | 10 | 108 (108) | 275 | 38 | 1 / 2 | Centro Barber | RSSSF (nedant05) |
+| 2001/02 | 10 | 113 (203) | 255 | 2 | 3 / 0 | Centro Barber | RSSSF (nedant02 + jogos da fase final) |
+| 2002/03 | 10 | 111 (201) | 260 | 0 | 3 / 0 | Centro Barber | RSSSF (nedant03 + jogos da fase final) |
+| 2003/04 | 10 | 94 (94) | 240 | 2 | 0 / 2 | Centro Barber | RSSSF (nedant04 + jogos da fase final) |
+| 2004/05 | 10 | 108 (108) | 275 | 38 | 1 / 2 | Centro Barber | RSSSF (nedant05 + jogos da fase final) |
 | 2005/06 | 10 | 92 (182) | 207 | 0 | 1 / 0 | Undeba | RSSSF (nedant06) |
-| 2006/07 | 10 | 110 (199) | 315 | 2 | 2 / 1 | Centro Barber | RSSSF (nedant07) |
-| 2007/08 | 10 | 97 (187) | 268 | 129 | 2 / 0 | Undeba | RSSSF (nedant08) |
-| 2009 | 12 | 154 (153) | 412 | 323 | 3 / 0 | Hubentut Fortuna | RSSSF (nedant09) |
-| 2009/10 | 11 | 132 (132) | 407 | 166 | 3 / 1 | Hubentut Fortuna | RSSSF (nedant2010) |
-| 2010/11 | 10 | 113 (113) | 305 | 16 | 4 / 0 | Hubentut Fortuna | RSSSF (curacao2011) |
-| 2012 | 8 | 0 (0) | 0 | 0 | 0 / 0 | Centro Dominguito | RSSSF (curacao2012) |
-| 2013 | 10 | 112 (112) | 310 | 5 | 3 / 0 | Centro Dominguito | RSSSF (curacao2013) |
-| 2014 | 10 | 112 (112) | 340 | 1 | 3 / 0 | Centro Barber | RSSSF (curacao2014) |
-| 2015 | 10 | 113 (113) | 370 | 0 | 3 / 0 | Centro Dominguito | RSSSF (curacao2015) |
-| 2016 | 10 | 112 (112) | 388 | 3 | 4 / 0 | Centro Dominguito | RSSSF (curacao2016) |
-| 2017 | 10 | 112 (112) | 330 | 0 | 3 / 0 | Centro Dominguito | RSSSF (curacao2017) |
-| 2017/18 | 10 | 112 (112) | 286 | 1 | 3 / 0 | Jong Holland | RSSSF (curacao2018) |
-| 2018/19 | 10 | 112 (112) | 308 | 0 | 4 / 0 | Vesta | RSSSF (curacao2019) |
-| 2019/20 | 10 | 112 (112) | 353 | 1 | 4 / 0 | Scherpenheuvel | RSSSF (curacao2020) |
-| 2021 | 10 | 112 (112) | 320 | 1 | 4 / 0 | Jong Holland | RSSSF (curacao2021) |
-| 2022 | 10 | 112 (112) | 294 | 277 | 3 / 0 | Jong Holland | RSSSF (curacao2022) |
-| 2023/24 | 10 | 71 (71) | 235 | 0 | 1 / 0 | None | RSSSF (curacao2024) |
-| 2025/26 | 10 | 112 (112) | 394 | 1 | 3 / 0 | Inter Willemstad | RSSSF (curacao2026) |
+| 2006/07 | 10 | 110 (199) | 315 | 2 | 2 / 1 | Centro Barber | RSSSF (nedant07 + jogos da fase final) |
+| 2007/08 | 10 | 97 (187) | 268 | 129 | 2 / 0 | Undeba | RSSSF (nedant08 + jogos da fase final) |
+| 2009 | 12 | 154 (153) | 412 | 323 | 3 / 0 | Hubentut Fortuna | RSSSF (nedant09 + jogos da fase final) |
+| 2009/10 | 11 | 132 (131) | 407 | 166 | 2 / 1 | Hubentut Fortuna | RSSSF (nedant2010 + jogos da fase final) |
+| 2010/11 | 10 | 113 (113) | 305 | 16 | 3 / 0 | Hubentut Fortuna | RSSSF (curacao2011 + jogos da fase final) |
+| 2012 | 9 | 0 (0) | 0 | 0 | 0 / 0 | Centro Dominguito | RSSSF (curacao2012) |
+| 2013 | 10 | 112 (112) | 310 | 5 | 3 / 0 | Centro Dominguito | RSSSF (curacao2013 + jogos da fase final) |
+| 2014 | 10 | 112 (112) | 340 | 1 | 3 / 0 | Centro Barber | RSSSF (curacao2014 + jogos da fase final) |
+| 2015 | 10 | 113 (113) | 370 | 0 | 3 / 0 | Centro Dominguito | RSSSF (curacao2015 + jogos da fase final) |
+| 2016 | 10 | 112 (112) | 388 | 3 | 3 / 0 | Centro Dominguito | RSSSF (curacao2016 + jogos da fase final) |
+| 2017 | 10 | 112 (112) | 330 | 0 | 3 / 0 | Centro Dominguito | RSSSF (curacao2017 + jogos da fase final) |
+| 2017/18 | 10 | 112 (112) | 286 | 1 | 3 / 0 | Jong Holland | RSSSF (curacao2018 + jogos da fase final) |
+| 2018/19 | 10 | 112 (112) | 308 | 0 | 3 / 0 | Vesta | RSSSF (curacao2019 + jogos da fase final) |
+| 2019/20 | 10 | 112 (112) | 353 | 1 | 3 / 0 | Scherpenheuvel | RSSSF (curacao2020 + jogos da fase final) |
+| 2021 | 10 | 112 (112) | 320 | 1 | 3 / 0 | Jong Holland | RSSSF (curacao2021 + jogos da fase final) |
+| 2022 | 10 | 112 (112) | 294 | 277 | 3 / 0 | Jong Holland | RSSSF (curacao2022 + jogos da fase final) |
+| 2023/24 | 10 | 71 (71) | 235 | 0 | 0 / 0 | None | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 2025/26 | 10 | 112 (112) | 394 | 1 | 3 / 0 | Inter Willemstad | RSSSF (curacao2026 + jogos da fase final) |
 
 ## Conferência e correções, edição a edição
 
@@ -137,7 +137,7 @@ Gerado por `python coleta/cuw-1/importar.py`. Pacote em `data/coleta/cuw-1/pacot
 
 ### 1925/26
 
-- anulado — Sparta 1-1 Volharding de Willemstad (s/d): annulled
+- anulado — Sparta 1-1 Volharding de Willemstad (1925-08-23): annulled
 - anulado — Paramaribo 0-0 Sparta (1925-09-13): annulled
 - anulado — Jong Holland 0-0 Volharding de Willemstad (1925-09-27): annulled
 - anulado — Sparta 2-1 Jong Holland (1925-10-11): annulled
@@ -290,7 +290,7 @@ Gerado por `python coleta/cuw-1/importar.py`. Pacote em `data/coleta/cuw-1/pacot
 ### 1963/64
 
 - abandonado/suspenso, sem valer — Veendam de Willemstad Jong Colombia (1963-11-18): abandoned at 2-1 in 61'; to be replayed
-- não jogado — Veendam de Willemstad Jong Colombia (1964-07-07): replay Nov 18, 1963; match was postponed on Jul 7; jogo repetido (o primeiro foi suspenso)
+- não jogado — Veendam de Willemstad Jong Colombia (1963-07-07): replay Nov 18, 1963; match was postponed on Jul 7; jogo repetido (o primeiro foi suspenso)
 
 ### 1964/65
 
@@ -450,7 +450,7 @@ Gerado por `python coleta/cuw-1/importar.py`. Pacote em `data/coleta/cuw-1/pacot
 - tabela publicada x jogos — nedant04:57: Centro Dominguito tabela [17, 3, 4, 10, 11, 24] jogos [16, 3, 4, 9, 11, 24] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — nedant04:314: Victory Boys tabela [3, 2, 1, 0, 4, 1] jogos [2, 2, 0, 0, 4, 1] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — nedant04:314: Sithoc tabela [3, 0, 2, 1, 1, 2] jogos [2, 0, 1, 1, 1, 2] — faltam 1 jogo(s) do clube na página
-- não jogado — Sithoc Undeba (2005-12-14): referee dns
+- não jogado — Sithoc Undeba (2003-12-14): referee dns
 
 ### 2004/05
 
@@ -475,8 +475,8 @@ Gerado por `python coleta/cuw-1/importar.py`. Pacote em `data/coleta/cuw-1/pacot
 - tabela publicada x jogos — nedant07:50: Undeba tabela [18, 9, 3, 6, 34, 21] jogos [17, 9, 2, 6, 34, 21] — a outra tabela publicada (nedant07) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — nedant07:50: Sithoc tabela [18, 8, 5, 5, 27, 21] jogos [17, 8, 4, 5, 27, 21] — a outra tabela publicada (nedant07) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — nedant07:50: Jong Holland tabela [17, 2, 5, 10, 11, 34] jogos [16, 2, 4, 10, 11, 34] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — nedant07:50: Centro Dominguito tabela [18, 3, 4, 11, 20, 35] jogos [17, 3, 3, 11, 20, 35] — a diferença vem de Centro Dominguito x Sithoc (2007-12-08), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- abandonado/suspenso, sem valer — Centro Dominguito 0-0 Sithoc (2007-12-08): abandoned at 0-0 in 80' after Dominguito Dec 9]                                    walked off; first awarded to Sithoc but
+- tabela publicada x jogos — nedant07:50: Centro Dominguito tabela [18, 3, 4, 11, 20, 35] jogos [17, 3, 3, 11, 20, 35] — a diferença vem de Centro Dominguito x Sithoc (2006-12-08), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- abandonado/suspenso, sem valer — Centro Dominguito 0-0 Sithoc (2006-12-08): abandoned at 0-0 in 80' after Dominguito Dec 9]                                    walked off; first awarded to Sithoc but
 
 ### 2007/08
 
@@ -514,7 +514,6 @@ Gerado por `python coleta/cuw-1/importar.py`. Pacote em `data/coleta/cuw-1/pacot
 ### 2015
 
 - a repescagem contra clube da 2ª divisão fica fora
-- tabela curacao2015:141 fora da conferência: parte de baixo da tabela de meia temporada ("Halfway Table"), separada da de cima pela linha divisória: parcial
 - abandonado/suspenso, sem valer — Centro Dominguito Victory Boys (2015-09-26): abandoned at 1-1 in first half after
 
 ### 2016
@@ -524,7 +523,6 @@ Gerado por `python coleta/cuw-1/importar.py`. Pacote em `data/coleta/cuw-1/pacot
 
 ### 2017
 
-- tabela curacao2017:150 fora da conferência: parte de baixo da tabela de meia temporada ("Halfway Table"), separada da de cima pela linha divisória: parcial
 - decidido fora de campo — Centro Barber Inter Willemstad (2017-05-05): awarded 0-3, originally 3-2
 - decidido fora de campo — Undeba Centro Barber (2017-06-11): awarded 3-0, originally 0-2
 
@@ -544,13 +542,12 @@ Gerado por `python coleta/cuw-1/importar.py`. Pacote em `data/coleta/cuw-1/pacot
 
 ### 2021
 
-- tabela curacao2021:143 fora da conferência: parte de baixo da tabela de meia temporada ("Halfway Table"), separada da de cima pela linha divisória: parcial
 - decidido fora de campo — Undeba Inter Willemstad (2021-07-17): awarded 0-3; originally 4-1, Undeba used
 - decidido fora de campo — Inter Willemstad S.U.B.T. (2021-11-19): awarded 0-3; originally 6-0; Inter
 
 ### 2022
 
-- tabela curacao2022:191 fora da conferência: parte de baixo da tabela de meia temporada ("Halfway Table"), separada da de cima pela linha divisória: parcial
+- sem ocorrências
 
 ### 2023/24
 

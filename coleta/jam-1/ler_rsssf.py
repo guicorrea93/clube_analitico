@@ -322,7 +322,7 @@ def tabelas_texto(pagina: str, ini: int, fim: int) -> list[rsssf_concacaf.Tabela
         corpo = re.sub(r"^\s*\d{1,2}\s*\.\s*", "", s).strip()
         corpo = re.split(r"\s\.\d{3}\b|\s\d\.\d{2}\b", corpo)[0]          # aproveitamento e público
         corpo = re.sub(r"(\d{1,3})\s*-\s*(\d{1,3})", r"\1 \2", corpo)   # "57-35"
-        m = re.match(r"^([A-Za-zÀ-ÿ&'’./()\- ]*?[A-Za-zÀ-ÿ.)])\s*((?:\d{1,3}\s*){4,12})(.*)$", corpo)
+        m = rsssf_concacaf.nome_e_numeros(corpo, cols, s)   # nome com número, posição sem ponto, soma errada (revisão de 03/12)
         if not m or re.match(r"^(Round|Bye|Playoff|CHAMPION|Semi|Final|Div|Conf|Soccer Bowl)", st, re.I):
             if not re.match(r"^[-=_\s]+$", st):
                 tab = None
@@ -339,13 +339,14 @@ def tabelas_texto(pagina: str, ini: int, fim: int) -> list[rsssf_concacaf.Tabela
             continue
         r = dict(zip(cs, nums))
         e_ = r.get("e", 0) + r.get("ws", 0) + r.get("ls", 0)
-        if r["v"] + e_ + r["d"] != r["j"]:
+        if r["v"] + e_ + r["d"] != r["j"] and not m.soma_aceita:
             continue
         nome = re.sub(r"\s+", " ", m.group(1)).strip(" .")
         if re.match(r"^(no|team|pos|gp|g)$", nome, re.I) or len(nome) < 2:
             continue
         mc = re.search(r"\[([^\]]+)\]", m.group(3) or "")
-        linha = {"pos": None, "nome": nome, "cidade": mc.group(1) if mc else None, "j": r["j"], "v": r["v"], "e": e_, "d": r["d"],
+        linha = {"pos": int(mp_.group(1)) if (mp_ := re.match(r"^\s*(\d{1,3})\s*[.)]", s)) else None,   # posição da página (SUR1-001)
+                 "nome": nome, "cidade": mc.group(1) if mc else None, "j": r["j"], "v": r["v"], "e": e_, "d": r["d"],
                  "gp": r.get("gp"), "gc": r.get("gc"), "pts": r.get("pts"), "obs": (m.group(3) or "").strip()}
         if re.search(r"head-to-head", grupo, re.I):   # confronto entre os canadenses (2020): não é classificação
             continue

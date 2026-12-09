@@ -27,7 +27,7 @@ PASTA_DADOS = RAIZ / "data" / "coleta" / SLUG
 PACOTE = PASTA_DADOS / "pacote"
 RELATORIO = RAIZ / "docs" / "coleta" / f"{SLUG}.md"
 
-FIM_PADRAO = (r"^(Second Level|Segunda Divisi|Liga de Ascenso|Copa |Supercopa|Aggregate Table|Tabla Acumulada|"
+FIM_PADRAO = (r"^(Second Level|Segunda Divisi|Liga de Ascenso|Copa |Super ?[Cc]opa|Aggregate Table|Tabla Acumulada|"
               r"Relegation Table|NB: full names|list of champions|About this document)")
 
 
@@ -146,7 +146,7 @@ for _a in (1995, 1996):
 
 # ---------------------------------------------------------------------------------------------------- Apertura e Clausura
 
-_FIM2 = r"^(Aggregate Table|Tabla Acumulada|Relegation Table|Second Level|Segunda Divisi|Liga de Ascenso|Copa |About this document)"
+_FIM2 = r"^(Super ?[Cc]opa|Aggregate Table|Tabla Acumulada|Relegation Table|Second Level|Segunda Divisi|Liga de Ascenso|Copa |About this document)"
 
 
 def _dois(pagina: str, a0: int):

@@ -1,6 +1,6 @@
 clube,regiao,cidade,pais,nomes_fonte
 A.D.O.,Paramaribo,Paramaribo,SUR,rsssf:A.D.O:1933
-ACoconut,Paramaribo,Paramaribo,SUR,rsssf:ACoconut:2018-2019
+ACoconut,Paramaribo,Paramaribo,SUR,ogol:SV Acoconut:2018|rsssf:ACoconut:2018-2019
 Adjoema,Paramaribo,Paramaribo,SUR,rsssf:Adjoema:2001
 Ajax de Paramaribo,Paramaribo,Paramaribo,SUR,rsssf:Ajax:1923-1930
 Amarjoti,Paramaribo,Paramaribo,SUR,rsssf:Amarjoti:1973
@@ -8,15 +8,15 @@ Arsenal de Paramaribo,Paramaribo,Paramaribo,SUR,rsssf:Arsenal:1947
 Atlas de Paramaribo,Paramaribo,Paramaribo,SUR,rsssf:Atlas:1947
 Barcelona de Paramaribo,Paramaribo,Paramaribo,SUR,rsssf:Barcelona:1966
 Billiton,Marowijne,Moengo,SUR,rsssf:Billiton S.C:1953-1955
-Bintang Lahir,Commewijne,Meerzorg,SUR,rsssf:Bintang Lahir:2019-2022
+Bintang Lahir,Commewijne,Meerzorg,SUR,ogol:Bintang Lair:2022|rsssf:Bintang Lahir:2019-2022
 Bintang Merah,Paramaribo,Paramaribo,SUR,rsssf:Bintang Merah:1955
 Blauw-Wit,Paramaribo,Paramaribo,SUR,rsssf:Blauw-Wit:1923-1928
 Blauw-Wit-Excelsior,Paramaribo,Paramaribo,SUR,rsssf:BW-Excelsior:1930
 Boma Star,Paramaribo,Paramaribo,SUR,rsssf:Boma Star:2005-2014
-Boskamp,Saramacca,Boskamp,SUR,rsssf:Boskamp:2001-2013
-Botopasi,Sipaliwini,Botopasi,SUR,rsssf:Botopasi:2014-2018
+Boskamp,Saramacca,Boskamp,SUR,ogol:SV Boskamp:2008-2011|rsssf:Boskamp:2001-2013
+Botopasi,Sipaliwini,Botopasi,SUR,ogol:Botopasie:2017-2018|rsssf:Botopasi:2014-2018
 Boxel,Paramaribo,Paramaribo,SUR,rsssf:Boxel:1982-1995
-Broki,Paramaribo,Paramaribo,SUR,rsssf:Broki:2018-2025
+Broki,Paramaribo,Paramaribo,SUR,ogol:SV Broki:2018-2025|rsssf:Broki:2018-2025
 Cicerone,Paramaribo,Paramaribo,SUR,rsssf:Cicerone:1932-1937
 Corona Boys,Paramaribo,Paramaribo,SUR,rsssf:Corona Boys:1992-1997
 Coronie Boys,Coronie,Totness,SUR,rsssf:Coronie Boys:1959-1977|rsssf:Cotonie Boys:1961
@@ -27,10 +27,10 @@ De Rest,Paramaribo,Paramaribo,SUR,rsssf:De Rest:1990-1999
 De Roode Duivels,Paramaribo,Paramaribo,SUR,rsssf:D.R.D:1934-1935
 De Ster,Paramaribo,Paramaribo,SUR,rsssf:De Ster:1961
 El Deportivo,Paramaribo,Paramaribo,SUR,rsssf:El Deportivo:1934-1936
-Excelsior de Meerzorg,Commewijne,Meerzorg,SUR,rsssf:Excelsior:2008-2015
+Excelsior de Meerzorg,Commewijne,Meerzorg,SUR,ogol:Excelsior Meerzorg:2008-2011|rsssf:Excelsior:2008-2015
 Excelsior de Paramaribo,Paramaribo,Paramaribo,SUR,rsssf:Excelsior:1923-1929
-FCS Nacional,Paramaribo,Paramaribo,SUR,rsssf:FCS Nacional:2003-2007|rsssf:FCS-Nacional:2006|rsssf:FSC Nacional:2003|rsssf:Nacional:2001-2009
-Flora,Paramaribo,Paramaribo,SUR,rsssf:Flora:2023-2025
+FCS Nacional,Paramaribo,Paramaribo,SUR,ogol:FCS Nacional:2008-2009|rsssf:FCS Nacional:2003-2007|rsssf:FCS-Nacional:2006|rsssf:FSC Nacional:2003|rsssf:Nacional:2001-2009
+Flora,Paramaribo,Paramaribo,SUR,ogol:SV Flora:2023-2025|rsssf:Flora:2023-2025
 Fortuna,Paramaribo,Paramaribo,SUR,rsssf:Fortuna:1975-1980
 Funmakers,Paramaribo,Paramaribo,SUR,rsssf:Funmakers:1969-1973
 Go Ahead de Paramaribo,Paramaribo,Paramaribo,SUR,rsssf:Go Ahead:1928-1937
@@ -42,29 +42,29 @@ Hollandia de Paramaribo,Paramaribo,Paramaribo,SUR,rsssf:Hollandia:1947-1950
 Imperator,Paramaribo,Paramaribo,SUR,rsssf:Imperator:1923
 Indramaju,Paramaribo,Paramaribo,SUR,rsssf:Indramaju:1974-1979
 Inter Kaja,Paramaribo,Paramaribo,SUR,rsssf:Inter Kaja:2001
-Inter Moengotapoe,Marowijne,Moengo,SUR,rsssf:Inter Moengoetapoe:2004|rsssf:Inter Moengot:2023|rsssf:Inter Moengotapoe:1995-2025
-Inter Wanica,Wanica,Lelydorp,SUR,rsssf:Inter Wanica:2019-2025
-Jai Hanuman,Paramaribo,Paramaribo,SUR,rsssf:Jai Hanuman:2006-2009
+Inter Moengotapoe,Marowijne,Moengo,SUR,ogol:Inter Moengotapoe:2008-2025|rsssf:Inter Moengoetapoe:2004|rsssf:Inter Moengot:2023|rsssf:Inter Moengotapoe:1995-2025
+Inter Wanica,Wanica,Lelydorp,SUR,ogol:Inter Wanica:2022-2025|rsssf:Inter Wanica:2019-2025
+Jai Hanuman,Paramaribo,Paramaribo,SUR,ogol:SV Jai Hanuman:2009|rsssf:Jai Hanuman:2006-2009
 Jai Hind,Nickerie,Nieuw Nickerie,SUR,rsssf:Jai Hind:1971-2001|rsssf:Jai Hind Nickerie:2002|rsssf:Jai Hind Ninety-Two:1997-2001
 Jong Ajax,Paramaribo,Paramaribo,SUR,rsssf:Jong Ajax:1935-1936
 Jong Rambaan,Paramaribo,Paramaribo,SUR,rsssf:Jong Rambaan:2016
 K.L.M.,Paramaribo,Paramaribo,SUR,rsssf:K.L.M:1947
-Kamal Dewaker,Paramaribo,Livorno,SUR,rsssf:Kamal Dewaker:1987-2001|rsssf:Kamel Dewaker:2002
+Kamal Dewaker,Paramaribo,Livorno,SUR,ogol:Kamal Dewaker:2010-2011|rsssf:Kamal Dewaker:1987-2001|rsssf:Kamel Dewaker:2002
 Klaas Tiger,Paramaribo,Paramaribo,SUR,rsssf:Klaas Tiger:1999
 Lavoco,Paramaribo,Paramaribo,SUR,rsssf:Lavoco:2001
-Leo Victor,Paramaribo,Paramaribo,SUR,rsssf:Leo Victor:1955-2025
+Leo Victor,Paramaribo,Paramaribo,SUR,ogol:SV Leo Victor:2008-2025|rsssf:Leo Victor:1955-2025
 M.V.V. de Paramaribo,Paramaribo,Paramaribo,SUR,rsssf:M.V.V:1926-1983|rsssf:MVV:1967
 Mariniers,Paramaribo,Paramaribo,SUR,rsssf:Mariniers:1952
 Mata Hari,Paramaribo,Paramaribo,SUR,rsssf:Mata Hari:1947
 N.A.K.S.,Paramaribo,Paramaribo,SUR,rsssf:N.A.K.S:1947-1967
 Nautico,Paramaribo,Paramaribo,SUR,rsssf:Nautico:1963-1966
-Nishan 42,Commewijne,Meerzorg,SUR,rsssf:Nishan Forty-Two:2015-2018
-Notch,Marowijne,Moengo,SUR,rsssf:Notch:2012-2025
+Nishan 42,Commewijne,Meerzorg,SUR,ogol:Nishaan 42:2017-2018|rsssf:Nishan Forty-Two:2015-2018
+Notch,Marowijne,Moengo,SUR,ogol:SV Notch:2011-2025|rsssf:Notch:2012-2025
 Olympia,Paramaribo,Paramaribo,SUR,rsssf:Olympia:1923
 Orkaan,Paramaribo,Paramaribo,SUR,rsssf:Orkaan:1947|rsssf:Orkaan J.C:1965-1969
-P.V.V.,Paramaribo,Paramaribo,SUR,rsssf:P.V.V:1932-1988|rsssf:PVV:2016-2025
+P.V.V.,Paramaribo,Paramaribo,SUR,ogol:PVV:2017-2025|rsssf:P.V.V:1932-1988|rsssf:PVV:2016-2025
 Paloeloe,Paramaribo,Paramaribo,SUR,rsssf:Paloeloe:1975-1989
-Papatam,Marowijne,Albina,SUR,rsssf:Papatam:2017-2018
+Papatam,Marowijne,Albina,SUR,ogol:Papatam:2017-2018|rsssf:Papatam:2017-2018
 Paraguay,Paramaribo,Paramaribo,SUR,rsssf:Paraguay:1981-1983
 Paramount,Paramaribo,Paramaribo,SUR,rsssf:Paramount:1934-1978
 Paranam,Para,Paranam,SUR,rsssf:Paranam:1947
@@ -75,30 +75,30 @@ Real Moengotapoe,Marowijne,Moengo,SUR,rsssf:Real Moengotapoe:1986
 Remo de Nickerie,Nickerie,Nieuw Nickerie,SUR,rsssf:Remo:1937-1991
 Ricanaumoffo,Marowijne,Moengo,SUR,rsssf:Ricanaumoffo:1999-2001|rsssf:Ricanaumofo:2001-2004
 Road,Paramaribo,Paramaribo,SUR,rsssf:Road:1989-1998
-Robinhood,Paramaribo,Paramaribo,SUR,rsssf:Robin Hood:2002-2006|rsssf:Robin hood:2006|rsssf:Robinhood:1947-2025
+Robinhood,Paramaribo,Paramaribo,SUR,ogol:SV Robinhood:2008-2025|rsssf:Robin Hood:2002-2006|rsssf:Robin hood:2006|rsssf:Robinhood:1947-2025
 Royal'95,Paramaribo,Paramaribo,SUR,rsssf:Royal Ninety-Five:1999-2007
-S.N.L.,Paramaribo,Paramaribo,SUR,rsssf:S.N.L:1984-1992|rsssf:SNL:1995-2023
+S.N.L.,Paramaribo,Paramaribo,SUR,ogol:Surinaams Leger:2017-2023|rsssf:S.N.L:1984-1992|rsssf:SNL:1995-2023
 SV Moengotapoe,Marowijne,Moengo,SUR,rsssf:SV Moengotapoe:1999-2001
-Santos de Nickerie,Nickerie,Nieuw Nickerie,SUR,rsssf:Santos:1975-2023
+Santos de Nickerie,Nickerie,Nieuw Nickerie,SUR,ogol:SV Santos:2018-2023|rsssf:Santos:1975-2023
 Shanti Del,Paramaribo,Paramaribo,SUR,rsssf:Shanti Del:1974-1975
-Slee Junior,Paramaribo,Paramaribo,SUR,rsssf:Slee Junior:2023
+Slee Junior,Paramaribo,Paramaribo,SUR,ogol:Slee Junior:2023|rsssf:Slee Junior:2023
 Sonny Boys,Paramaribo,Paramaribo,SUR,rsssf:Sonny Boys:1953-1970
 Spes Patriae,Paramaribo,Paramaribo,SUR,rsssf:Spes Patriae:1947-1952
 Stormvogels de Paramaribo,Paramaribo,Paramaribo,SUR,rsssf:Stormvogels:1934
-Super Red Eagles,Paramaribo,Paramaribo,SUR,rsssf:Super Red Eagles:2001-2008
+Super Red Eagles,Paramaribo,Paramaribo,SUR,ogol:Super Red Eagles:2008|rsssf:Super Red Eagles:2001-2008
 Swift,Paramaribo,Paramaribo,SUR,rsssf:Swift:1934
-Takdier Boys,Paramaribo,Paramaribo,SUR,rsssf:Takdier Boys:1979-2015
-The Brothers,Coronie,Totness,SUR,rsssf:The Brothers:2009
-Transvaal de Paramaribo,Paramaribo,Paramaribo,SUR,rsssf:Transvaal:1925-2025
+Takdier Boys,Paramaribo,Paramaribo,SUR,ogol:SCVS Takdier Boys:2008|rsssf:Takdier Boys:1979-2015
+The Brothers,Coronie,Totness,SUR,ogol:The Brothers:2009-2010|rsssf:The Brothers:2009
+Transvaal de Paramaribo,Paramaribo,Paramaribo,SUR,ogol:SV Transvaal:2008-2025|rsssf:Transvaal:1925-2025
 Tuna,Paramaribo,Paramaribo,SUR,rsssf:Tuna:1971-1992
 U.D.I.,Paramaribo,Paramaribo,SUR,rsssf:U.D.I:1923
 Uruguay,Paramaribo,Paramaribo,SUR,rsssf:Uruguay:1962-1964
 Velocitas de Paramaribo,Paramaribo,Paramaribo,SUR,rsssf:Velocitas:1928-1933
 Vios,Paramaribo,Paramaribo,SUR,rsssf:Vios:1937
-Voorwaarts,Paramaribo,Paramaribo,SUR,rsssf:Voorwaarts:1923-2025
+Voorwaarts,Paramaribo,Paramaribo,SUR,ogol:SV Voorwaarts:2008-2025|rsssf:Voorwaarts:1923-2025
 W.I.K.,Paramaribo,Paramaribo,SUR,rsssf:W.I.K:1947
-Walking Bout Company,Paramaribo,Paramaribo,SUR,rsssf:WBC:2002-2018|rsssf:Walking Bout Company:2003
-West United,Paramaribo,Paramaribo,SUR,rsssf:West United:2017-2019
+Walking Bout Company,Paramaribo,Paramaribo,SUR,ogol:WBC:2008-2018|rsssf:WBC:2002-2018|rsssf:Walking Bout Company:2003
+West United,Paramaribo,Paramaribo,SUR,ogol:West United:2017-2018|rsssf:West United:2017-2019
 Xerxes de Paramaribo,Paramaribo,Paramaribo,SUR,rsssf:Xerxes:1952-1953
 Young Rhythm,Paramaribo,Paramaribo,SUR,rsssf:Young Rhyhtm:2001|rsssf:Young Rhythm:2001-2004
 Zwaluw,Paramaribo,Paramaribo,SUR,rsssf:Zwaluw:1923

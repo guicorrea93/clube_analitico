@@ -7,8 +7,8 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Edições:** 15, de 1983 a 2026; 0 sem jogos.
 - **Jogos:** 922 (922 com placar); **gols:** 2525; **gols com autor:** 3 (0%); **cartões:** 0.
 - **Clubes:** 28; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 15 edições; **tabelas publicadas guardadas para conferência:** 104 linhas.
-- **No banco:** sim; **último commit do pacote:** 164164dc.
+- **Classificação final:** 15 edições; **tabelas publicadas guardadas para conferência:** 111 linhas.
+- **No banco:** ainda não; **último commit do pacote:** 164164dc.
 - **Observação da competição:** As três ligas profissionais nacionais do Canadá, como a lista da RSSSF: Canadian Professional Soccer League (1983), Canadian Soccer League (1987-1992) e Canadian Premier League (2019-2026). Ficam fora a National Soccer League e as que a seguiram (regionais, de Toronto) e os clubes canadenses da MLS (no usa-1).
 
 ## 2. Edições, fontes e regras
@@ -45,7 +45,7 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 7.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
 - **Edições sem tabela para conferir** (8): 1983, 1987, 1988, 1989, 1990, 1991, 1992, 2026.
-- **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições com menos jogos que o esperado:** 2019 (100 de 198).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -56,7 +56,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1980s | 4 | 56 | 66% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 3 | 31 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 1 | 100 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 7 | 735 | 99% | 0% | 67% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 7 | 735 | 100% | 0% | 66% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.
 
@@ -111,8 +111,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- RSSSF: 10 edições
-- lista de campeões: 4 edições
+- RSSSF: 14 edições
 - calculada: 1 edições
 
 **Observações das edições:**
@@ -166,6 +165,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1987: Edmonton Brickmen -1
 - 1987: Toronto Blizzard (CSL) +2
+- 1988: Toronto Blizzard (CSL) +2
+- 1990: Vancouver Whitecaps +3
 - 1990: Winnipeg Fury -3
 - 1990: Edmonton Brickmen -8
 - 1992: London Lasers -3
@@ -211,6 +212,16 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Quase sem autores de gol: as páginas da CPL trazem só a lista de artilheiros da temporada, não os autores por jogo.
 - CPL 2026 só do ogol: conferir com a página da RSSSF quando ela sair.
 - Fora do can-1 (decisão de 25/11): a National Soccer League (1922-1997) e as ligas que a seguiram (1998-2025), regionais (Toronto); podem entrar na fase 4.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/can-1.md`):
+
+- CAN1-001 (alta) B classificação (Vancouver 86ers fora da tabela) — 1987-1992: RSSSF csl e Wikipédia en de cada temporada: 1987 9-3-8 37-27 21 (2º do Oeste); 1988 21-6-1 84-30 48; 1989 18-6-2 65-33 42; 1990 17-6-3 69-26 40; 1992 11-3-6 42-28 36. A linha 'Vancouver 86ers' é descartada pelo leitor de
+- CAN1-002 (alta) B classificação (York9 fora da tabela) — 2019; 2020: Wikipédia en '2019 Canadian Premier League season' (tabela geral): York9 9-7-12 39-37 34 pts, 3º; 2020 (1ª fase): York9 2-4-1 8-7 10, 5º. A linha 'York 9 FC' é descartada (número no nome). | SUGESTÃO: ler 'York 9 FC' (In
+- CAN1-003 (media) B classificação (Toronto Blizzard 1988) — 1988: RSSSF csl 1988 'Toronto Blizzard 28 7 13 7' (soma 27, erro da página: a linha é descartada); Wikipédia en '1988 Canadian Soccer League season': 8-13-7, 44-31, 29 pts, 2º do Leste. | SUGESTÃO: 28 8 13 7 44-31 29 em CORREC
+- CAN1-004 (media) B pontos (punições inventadas) — 1987; 1990: Wikipédia en (temporadas 1987 e 1990 do CSL): 1987 Edmonton 7-6-7 20 pts, Toronto 6-8-6 20; 1990 Winnipeg 7-8-11 22, Edmonton 6-6-14 18 (empates e derrotas trocados na RSSSF). As punições de 1992 (London e Toronto -3) sã
+- CAN1-005 (media) C datas dos playoffs da CPL — 2019; 2022; 2023; 2024: RSSSF can2023: 'Qualifing Round [Oct 11]', 'Semifinal [Oct 21]', 'Final [Oct 28, Hamilton]'. | SUGESTÃO: a mesma correção do USA1-005 (data no título da fase); fonte: https://www.rsssf.org/tablesc/can2023.html ; mexer em
+- CAN1-006 (baixa) D artilheiros — 1983-2026: A Wikipédia en de cada temporada da CPL (2019-2026) e o canpl.ca têm a artilharia. | SUGESTÃO: importar só o artilheiro da CPL (lista), com a fonte; fonte: https://en.wikipedia.org/wiki/2019_Canadian_Premier_League_seaso
+- CAN1-007 (baixa) C datas (ogol) e playoffs sem data — 2025; 2026: Transfermarkt CPL 2026 (saison_id 2025): 112 de 112 placares iguais; 69 datas iguais, 39 com 1 dia (fuso), 4 com 2 dias. | SUGESTÃO: conferir as 4 no canpl.ca e pôr as datas dos playoffs de 2025 (títulos da RSSSF can2025
 
 ## 10. Arquivos e comandos
 

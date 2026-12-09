@@ -1,0 +1,237 @@
+"""Passos comuns da classificação final das ligas da CONCACAF (revisão de 03/12/2026, item 6 de "Antes da próxima coleta").
+
+d02(): ordem da classificação final pela decisão D-02 (opção A, 22/11/2026), quando o título sai de mata-mata, liguilla ou
+fase final e os clubes chegaram a fases diferentes:
+- campeão; vice (o da lista de campeões, se houver; senão o finalista: o clube que foi mais longe depois do campeão);
+- depois, por fase alcançada (nivel de cada importar.py);
+- dentro da mesma fase: quem não passou da fase de liga fica na ordem da tabela da liga (a publicada, com punições);
+  numa fase final em liga (quadrangular, hexagonal), a ordem da tabela dessa fase; eliminados no mata-mata, pelos pontos
+  da campanha toda, saldo e gols pró;
+- números = soma de todos os jogos da edição (a tabela da fase de liga não tem os jogos do mata-mata); o ajuste de pontos
+  publicado (punição, bônus) continua.
+Edição em que todos os clubes ficaram na mesma fase (liga sem fase final): nada muda.
+"""
+from __future__ import annotations
+
+import re
+
+# rebaixado de fato ("Relegated", "descends"), não quem só foi à repescagem ("Relegation Playoff") (item 7; HON1-003)
+REBAIXADO = re.compile(r"\brelegated\b|\bdescend|rebaix", re.I)
+
+
+# título da parte da 2ª divisão na página: o rebaixamento da 1ª acaba aí
+_SEGUNDA = re.compile(r"^(second|segunda|2nd|tier 2|primera b|liga (nacional )?de ascenso|ascenso|eerste klasse|"
+                      r"division 1\b|d2\b|lower level|third|tercera)", re.I)
+
+
+def rebaixados_do_ano(linhas: list[dict], tabelas: list[dict], e=None, edicoes=None, clube=None) -> None:
+    """Marca "Relegated" na observação de quem caiu, pelo item 7 de "Antes da próxima coleta" (HON1-003, CRC1-012,
+    GUA1-007, SLV1-006, PAN1-005):
+    - a tabela acumulada do ano lida no trecho (Aggregate Table, Tabla Anual: mais jogos que a edição);
+    - na última edição de cada página, o resto da página depois do trecho (a tabela acumulada e a repescagem do
+      rebaixamento ficam depois do Clausura), até o título da 2ª divisão: linhas de tabela com "Relegated" e
+      linhas "Relegated: A, B"; e as linhas "Relegated: ..." do próprio trecho.
+    Só marca clube que está na classificação da edição."""
+    caidos = {x.get("clube") for tb in tabelas if tb.get("acumulada") for x in tb["linhas"]
+              if x.get("clube") and REBAIXADO.search(x.get("obs") or "")}
+    if e is not None and edicoes and clube and e.trechos:
+        import ler_rsssf
+        import rsssf_concacaf
+        pag, ini, fim = e.trechos[-1]
+        ls = ler_rsssf.linhas(pag)
+        if fim is None:
+            fim = ler_rsssf.fim_padrao(ls, ini) if hasattr(ler_rsssf, "fim_padrao") else len(ls)
+        nomes: set[str] = set()
+
+        def relegated(l: str) -> None:
+            m = re.match(r"^\s*Relegated\s*(?:\([^)]*\))?\s*:\s*(.+?)\s*\.?\s*$", l, re.I)
+            if m:
+                nomes.update(n for n in re.split(r",\s*|\s+and\s+|\s*;\s*", re.sub(r"\[[^\]]*\]|\([^)]*\)", "", m.group(1))) if n.strip())
+
+        for l in ls[ini:fim]:
+            relegated(l)
+        ultima = not any(t[0] == pag and (t[1] or 0) > (ini or 0) for x in edicoes for t in x.trechos)
+        if ultima:
+            for l in ls[fim:]:
+                s = l.strip()
+                if s and not re.search(r"\d", s) and _SEGUNDA.match(s):
+                    break
+                r = rsssf_concacaf.linha_tabela(l)
+                if r and REBAIXADO.search(r["obs"] or ""):
+                    nomes.add(r["nome"])
+                relegated(l)
+        for n in nomes:
+            c = clube(n.strip(" ."), e.ano_inicio)
+            if c:
+                caidos.add(c)
+    for r in linhas:
+        if r["clube"] in caidos and not REBAIXADO.search(r.get("obs") or ""):
+            r["obs"] = ((r.get("obs") or "") + " Relegated (tabela acumulada do ano)").strip()
+
+
+_TITULO_TABELA = re.compile(r"^(Final |Top Final |Reported |Aggregate )?Table\b.*:?\s*$", re.I)
+# nome: palavras separadas por um espaço só (as colunas vêm separadas por vários)
+_LINHA_PONTOS = re.compile(r"^\s*(?P<pos>\d{1,2}|-)\s*\.\s*(?P<nome>[A-Za-zÀ-ÿ'’&.()\-?]+(?: [A-Za-zÀ-ÿ'’&.()\-?]+)*)"
+                           r"(?:\s+(?P<j>\d{1,3}))?(?:\s+(?P<pts>\d{1,3}))?(?:\s+(?P<obs>[^\d\s].*))?\s*$")
+
+
+def tabela_so_pontos(ls, ini: int, fim: int, clube, ano: int, fonte: str) -> list[dict]:
+    """Tabela final só com pontos (e às vezes os jogos), ou só com a ordem, logo abaixo de um título "Final Table" /
+    "Table [only points totals of top-4 confirmed]": "1.Defence Force  28   64", "1.Arnett Gardens (Kingston)  54",
+    " 5.Defence Force" (TRI1-003, TRI1-007, JAM1-003, CUW1-005). Devolve as linhas no formato da classificação (V, E, D e
+    gols vazios), a maior das tabelas do trecho (4 linhas ou mais), ou [] se não há."""
+    melhor: list[dict] = []
+    for i in range(ini, min(fim, len(ls))):
+        if not _TITULO_TABELA.match(ls[i].strip()):
+            continue
+        rows, k = [], i + 1
+        while k < min(fim, len(ls)) and not ls[k].strip():
+            k += 1
+        while k < min(fim, len(ls)):
+            s = ls[k].rstrip()
+            if re.match(r"^\s*[-=_ ]+$", s) and s.strip():
+                k += 1
+                continue
+            m = _LINHA_PONTOS.match(s)
+            if not m or not s.strip():
+                break
+            j, pts = m.group("j"), m.group("pts")
+            if j and not pts:   # um número só: são os pontos
+                j, pts = None, j
+            c = clube(re.sub(r"\s*\([^)]*\)?\s*$", "", m.group("nome")).strip(), ano)
+            rows.append({"clube": c, "pos": int(m.group("pos")) if m.group("pos") != "-" else None, "nome": m.group("nome"),
+                         "j": int(j) if j else None, "v": None, "e": None, "d": None, "gp": None, "gc": None,
+                         "pts": int(pts) if pts else None, "obs": (m.group("obs") or "").strip(), "fonte_linha": k})
+            k += 1
+        if len(rows) >= 4 and all(r["clube"] for r in rows) and len(rows) > len(melhor):
+            melhor = rows
+    for r in melhor:
+        r["fonte"] = fonte
+    return melhor
+
+
+_FASES_FORA_DA_LIGA = ("Desempate", "Repescagem", "Final", "Semifinal", "Quartas de final", "Oitavas de final", "Disputa do")
+
+
+def completar(linhas: list[dict], clubes: list[str], calc: dict, tabelas: list[dict], jogos: list[dict], pontos,
+              parcial: bool) -> None:
+    """Clube que jogou a fase de liga e ficou fora da classificação (a tabela escolhida tem só os de cima: "Top Final
+    Table" do Suriname, SUR1-003) entra depois dos que estão nela: com todos os jogos na edição, pela soma deles (pontos,
+    saldo, gols pró); com parte dos jogos, só pela maior tabela da página que o tenha, na ordem dela (a soma de poucos jogos
+    conhecidos não é campanha). Quem só jogou repescagem ou mata-mata (clube da 2ª divisão) não entra."""
+    if not linhas:
+        return
+    na_liga = {c for j in jogos if not str(j.get("fase") or "").startswith(_FASES_FORA_DA_LIGA) for c in (j.get("m"), j.get("v")) if c}
+    dentro = {r["clube"] for r in linhas}
+    faltam = [c for c in clubes if c not in dentro and c in na_liga]
+    if not faltam:
+        return
+    novas = []
+    if parcial and len(dentro) >= 3:   # só o campeão (e o vice) da lista: uma tabela do meio do ano não completa nada
+        # só a tabela que tem também todos os que já estão na classificação (a versão completa da mesma tabela; uma tabela
+        # de outra fase ou de outra divisão não serve)
+        cheias = [tb for tb in tabelas if not tb.get("acumulada") and dentro <= {x.get("clube") for x in tb["linhas"]}]
+        for tb in sorted(cheias, key=lambda tb: -len(tb["linhas"]))[:1]:
+            for x in tb["linhas"]:
+                if x.get("clube") in faltam:
+                    novas.append({"clube": x["clube"], "pos_pagina": None, "j": x.get("j"), "v": x.get("v"), "e": x.get("e"),
+                                  "d": x.get("d"), "gp": x.get("gp"), "gc": x.get("gc"), "pts": x.get("pts"), "ajuste": None,
+                                  "obs": x.get("obs") or "", "fonte": f"RSSSF ({tb.get('fonte', '')}, tabela de outro momento)"})
+                    faltam.remove(x["clube"])
+    resto = []
+    for c in ([] if parcial else faltam):   # com parte dos jogos, a soma deles não é campanha: só entra quem está numa tabela
+        x = calc.get(c, [0] * 6)
+        if not x[0]:   # sem jogo que conte (anulado, não disputado)
+            continue
+        resto.append({"clube": c, "pos_pagina": None, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5],
+                      "pts": pontos(x[1], x[2], x[3]), "ajuste": 0, "obs": "",
+                      "fonte": "calculada (soma dos jogos: o clube não está na tabela publicada)"})
+    resto.sort(key=lambda r: (-r["pts"], -(r["gp"] - r["gc"]), -r["gp"], r["clube"]))
+    linhas.extend(novas + resto)
+
+
+def posicao_da_pagina(linhas: list[dict]) -> None:
+    """Edição só com a tabela da página (ou com parte dos jogos): a posição é a publicada, com os buracos dela ("1.Transvaal
+    Champions / . / 6.Robinhood": o Robinhood é 6º, não vice; SUR1-001). Vale quando toda linha tem a posição da página
+    (o campeão da lista, sem linha na tabela, fica em 1º) e ela só cresce; senão fica a numeração seguida."""
+    pos = [r.get("pos_pagina") for r in linhas]
+    if not linhas or not any(pos):
+        return
+    if pos[0] is None:
+        pos[0] = 1
+    if None in pos or any(b <= a for a, b in zip(pos, pos[1:])) or pos == list(range(1, len(pos) + 1)):
+        return
+    for r, p in zip(linhas, pos):
+        r["pos"] = p
+
+
+def _vencedor(j: dict) -> str | None:
+    """Vencedor de um jogo de pacote ({"m", "v", "gm", "gv", "j": Jogo com pen_m/pen_v})."""
+    gm, gv = j.get("gm"), j.get("gv")
+    if gm is None or gv is None:
+        return None
+    if gm == gv and j.get("j") is not None and j["j"].pen_m is not None and j["j"].pen_v is not None:
+        gm, gv = j["j"].pen_m, j["j"].pen_v
+    return j["m"] if gm > gv else j["v"] if gv > gm else None
+
+
+def d02(linhas: list[dict], nivel: dict, calc: dict, campeao: str | None, vice: str | None, tabelas: list[dict],
+        pontos, jogos: list[dict] | None = None) -> list[dict]:
+    """linhas: a classificação montada pela liga (ordem da tabela publicada ou calculada); nivel: fase alcançada por clube;
+    calc: clube -> [J, V, E, D, GP, GC] de todos os jogos; tabelas: p["tabelas"] da liga ({"t": Tabela, "linhas": [...]});
+    jogos: p["jogos"], para a disputa do 3º lugar (o vencedor fica em 3º, JAM1-002)."""
+    terceiro = {_vencedor(j) for j in (jogos or []) if j.get("fase") == "Disputa do 3º lugar"} - {None}
+    if not linhas or not campeao:
+        return linhas
+    niv = {r["clube"]: nivel.get(r["clube"], 0) for r in linhas}
+    # ninguém foi mais longe que o campeão (jogo de rebaixamento rotulado como desempate do título não sobe o clube)
+    teto = niv.get(campeao, max(niv.values()))
+    niv = {c: min(n, teto) for c, n in niv.items()}
+    # tabela publicada de uma parte da edição (um torneio de 22 jogos numa temporada de 44, CRC1-001): a maioria dos clubes
+    # jogou mais do que ela mostra; aí a ordem da fase de liga sai da soma de todos os jogos, não da tabela
+    parcial = sum(1 for r in linhas if r.get("j") is not None and (calc.get(r["clube"]) or [0])[0] > r["j"]) * 2 > len(linhas)
+    if len(set(niv.values())) <= 1 and not parcial:
+        return linhas
+    base = min(niv.values())
+    ordem0 = {r["clube"]: k for k, r in enumerate(linhas)}
+    # números de todos os jogos para quem jogou mais do que a tabela mostra (os jogos do mata-mata)
+    for r in linhas:
+        x = calc.get(r["clube"])
+        if x and r.get("j") is not None and x[0] > r["j"]:
+            aj = r.get("ajuste") or 0
+            r.update(j=x[0], v=x[1], e=x[2], d=x[3], gp=x[4], gc=x[5], pts=pontos(x[1], x[2], x[3]) + aj)
+            if "jogos da fase final" not in r["fonte"]:
+                r["fonte"] = r["fonte"].rstrip(")") + " + jogos da fase final)" if r["fonte"].endswith(")") else r["fonte"] + " + jogos da fase final"
+    # ordem dentro de uma fase final em liga: a tabela dessa fase que tem todos os clubes do grupo
+    por_nivel: dict[int, set] = {}
+    for c, n in niv.items():
+        por_nivel.setdefault(n, set()).add(c)
+    ordem_fase: dict[str, int] = {}
+    for n, grupo in por_nivel.items():
+        if n == base or len(grupo) < 2:
+            continue
+        cands = [tb for tb in tabelas if getattr(tb.get("t"), "fase", "") and
+                 grupo <= {x.get("clube") for x in tb["linhas"]} and len(tb["linhas"]) <= len(grupo) + 2]
+        if cands:
+            tb = max(cands, key=lambda tb: sum(x.get("j") or 0 for x in tb["linhas"]))
+            for k, x in enumerate(tb["linhas"]):
+                if x.get("clube") in grupo:
+                    ordem_fase[x["clube"]] = k
+
+    def chave(r):
+        c = r["clube"]
+        n = niv[c]
+        if n == base and not parcial:
+            dentro = (ordem0[c],)
+        elif c in ordem_fase:
+            dentro = (ordem_fase[c],)
+        else:
+            dentro = (-(r.get("pts") or 0), -((r.get("gp") or 0) - (r.get("gc") or 0)), -(r.get("gp") or 0), ordem0[c])
+        return (-n, c not in terceiro) + dentro
+
+    novas = sorted(linhas, key=chave)
+    topo = [r for r in novas if r["clube"] == campeao]
+    if not vice or not any(r["clube"] == vice for r in novas) or vice == campeao:
+        vice = next((r["clube"] for r in novas if r["clube"] != campeao), None)
+    topo += [r for r in novas if r["clube"] == vice]
+    return topo + [r for r in novas if r["clube"] not in (campeao, vice)]

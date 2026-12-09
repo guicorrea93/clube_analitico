@@ -25,7 +25,7 @@ PASTA_DADOS = RAIZ / "data" / "coleta" / SLUG
 PACOTE = PASTA_DADOS / "pacote"
 RELATORIO = RAIZ / "docs" / "coleta" / f"{SLUG}.md"
 
-FIM_PADRAO = (r"^(Second Class|FA Trophy|TTFA Trophy|FA Cup|Trinidad FA Cup|League Cup|\"Big Four\"|\"Champions of Champions|"
+FIM_PADRAO = (r"^(Tier 2|Tier Two|Second Class|FA Trophy|TTFA Trophy|FA Cup|Trinidad FA Cup|League Cup|\"Big Four\"|\"Champions of Champions|"
               r"Tobago( Football League| Premier| League| FA| Heritage|$)|Trinidad and Tobago Cup Tournaments|Cup Tournaments|National Cup Tournaments|National Super League|"
               r"Super League \(2nd|Regional Tournaments|Ascension|President's Cup|First Citizen|Pro Bowl|Inaugural Pro Bowl|"
               r"Thanks to|With thanks|Source|list of champions|About this document)")
@@ -212,3 +212,7 @@ for _t, _c, _v in lista():
 # 1998: a página não tem as rodadas 12, 14, 20 e 21 e a tabela só traz a ordem (e os pontos dos quatro primeiros)
 _e98 = next(x for x in EDICOES if x.temporada == "1998")
 _e98.incompleta = "a página não tem as rodadas 12, 14, 20 e 21; a tabela só traz a ordem dos clubes"
+# 1999 (TRI1-003): a página só tem os jogos até o meio da temporada (41 de 112) e a "Table" desse momento; a "Final Table"
+# (28 jogos) só traz jogos e pontos: é ela a classificação
+_e99 = next(x for x in EDICOES if x.temporada == "1999")
+_e99.incompleta = "a página só tem os jogos até o meio da temporada; a tabela final só traz jogos e pontos"

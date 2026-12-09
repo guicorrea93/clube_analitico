@@ -46,7 +46,7 @@ CLUBES: dict[str, tuple[str, str, str]] = {k: (c, d, "TRI") for k, (c, d) in _N.
 
 REGRAS: list[tuple[str, str, int, int]] = [
     (r"defence( force)?|regiment", "Defence Force", 1960, 2100),
-    (r"(williams|w) connection", "W Connection", 1995, 2100),
+    (r"(vibe ct 105 ?)?(williams|w) ?connection( f ?c)?( couva)?", "W Connection", 1995, 2100),
     (r"(cl financial |clico )?(san juan|s juan|sj) jab(l(oteh)?)?( r ?c)?|jabloteh", "San Juan Jabloteh", 1995, 2100),
     (r"joe public", "Joe Public", 1995, 2100), (r"central( fc)?", "Central FC", 2010, 2100),
     (r"police( fc)?", "Police FC", 1975, 2100),

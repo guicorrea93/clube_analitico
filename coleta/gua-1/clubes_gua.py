@@ -79,7 +79,8 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"tiquisate", "Tiquisate", 1970, 1985), (r"caminos", "Caminos", 1970, 1985), (r"pensamiento", "Pensamiento", 1975, 1985),
     (r"finanzas", "Finanzas", 1975, 1990), (r"chiquimula", "Chiquimula", 1975, 1985), (r"del monte", "Del Monte", 1985, 1995),
     (r"bandegua", "Bandegua", 1985, 1995), (r"chiquimulilla", "Chiquimulilla", 1985, 1995), (r"azucareros", "Azucareros", 1990, 2000),
-    (r"fundazucar", "Fundazúcar", 1990, 2000), (r"chimaltenango", "Chimaltenango", 1990, 2000), (r"utatlan", "Utatlán", 1945, 1960),
+    # GUA1-004: em 1996/97 a página escreve "Fundazucar" num jogo do Azucareros (a tabela só tem o Azucareros)
+    (r"fundazucar", "Azucareros", 1996, 1996), (r"fundazucar", "Fundazúcar", 1990, 2000), (r"chimaltenango", "Chimaltenango", 1990, 2000), (r"utatlan", "Utatlán", 1945, 1960),
 ]
 _LIXO = re.compile(r"\[\[|\]\]")
 

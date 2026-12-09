@@ -1,0 +1,96 @@
+"""Nomes do ogol dos clubes de um pacote, para o clubes.csv (revisão de 03/12/2026, item 9 de "Antes da próxima coleta";
+CL4-035): o baixar_escudos.py --ogol do agente 1 liga o nome do ogol ao clube por "ogol:<nome>:<anos>" em nomes_fonte e
+tira o escudo do calendário guardado em data/cache/ogol-<slug>/ (baixar_ogol.py).
+
+O nome é o que o calendário põe na imagem do clube (o mesmo que o baixar_escudos.py lê); o ano é o do arquivo
+(calendario_<ano>_...). Só entram clubes que já estão no pacote, pela regra de nomes da liga (clube(nome, ano)).
+
+Uso como biblioteca, no importar.py, antes de gravar o clubes.csv:
+    nomes_ogol.acrescentar(SLUG, clube, usados, nomes_fonte)
+Uso avulso (nomes do ogol que a regra da liga não reconhece): python coleta/comum-concacaf/nomes_ogol.py <slug>
+"""
+from __future__ import annotations
+
+import re
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent.parent
+_IMG = re.compile(r'<img alt="([^"]+)" title="[^"]*" src="/img_icon/\d+x\d+/(logos/equipas/[^"]+)"')
+
+
+def nomes_por_ano(slug: str) -> dict[str, set[int]]:
+    """nome no ogol -> anos (do arquivo de calendário) em que aparece."""
+    saida: dict[str, set[int]] = defaultdict(set)
+    pasta = RAIZ / "data" / "cache" / f"ogol-{slug}"
+    if not pasta.exists():
+        return saida
+    for f in pasta.glob("calendario_*.html"):
+        ano = int(f.name.split("_")[1])
+        for nome, _ in _IMG.findall(f.read_text(encoding="utf-8", errors="replace")):
+            saida[nome.strip()].add(ano)
+    return saida
+
+
+# nome do ogol -> nome que a regra da liga reconhece (grafias que as variantes abaixo não resolvem; conferidos em 09/12/2026)
+APELIDOS = {
+    "pan-1": {"San Miguelito": "Sporting SM", "CA Independiente": "C.A.I"},
+    "sur-1": {"Nishaan 42": "Nishan Forty-Two", "Surinaams Leger": "SNL", "Bintang Lair": "Bintang Lahir",
+              "Botopasie": "Botopasi", "Excelsior Meerzorg": "Excelsior"},
+    "tri-1": {"Mapau": "Ma Pau", "Prisons Services FC": "Prison Service", "La Horquetta Sa": "La Horquetta Rangers"},
+}
+
+
+def _variantes(slug: str, nome: str) -> list[str]:
+    """O nome do ogol e as formas sem o prefixo ("SV Broki", "SCVS Takdier Boys"), sem o sufixo ("... FC") e sem a cidade
+    ("Triomphe De Liancourt")."""
+    vs = [APELIDOS.get(slug, {}).get(nome, nome), nome]
+    sem = re.sub(r"^(SV|SCVS|RKSV|CSD|CA|AS|FC|CD|SC)\s+", "", nome)
+    sem = re.sub(r"\s+(FC|SC|AC|Sa|FA)$", "", sem)
+    vs += [sem, re.sub(r"\s+[Dd]e\s+\S.*$", "", sem)]
+    return list(dict.fromkeys(vs))
+
+
+def acrescentar(slug: str, clube, usados: set[str], nomes_fonte: dict) -> list[str]:
+    """Acrescenta "ogol:<nome>" com os anos em nomes_fonte[clube]; devolve os nomes do ogol que não viraram clube do pacote."""
+    fora = []
+    for nome, anos in sorted(nomes_por_ano(slug).items()):
+        achou = False
+        for ano in sorted(anos):
+            c = None
+            for v in _variantes(slug, nome):
+                try:
+                    c = clube(v, ano)
+                except Exception:
+                    c = None
+                if c and c in usados:
+                    break
+            if c and c in usados:
+                nomes_fonte[c][f"ogol:{nome}"].append(ano)
+                achou = True
+        if not achou:
+            fora.append(nome)
+    return fora
+
+
+def main() -> None:
+    sys.stdout.reconfigure(encoding="utf-8")
+    slug = sys.argv[1]
+    sys.path[:0] = [str(RAIZ / "coleta" / slug), str(Path(__file__).resolve().parent)]
+    import csv
+    import importlib
+    mod = next(m for m in (f"clubes_{slug[:3]}",) if (RAIZ / "coleta" / slug / f"{m}.py").exists())
+    clube = importlib.import_module(mod).clube
+    usados = {r["clube"] for r in csv.DictReader(open(RAIZ / "data" / "coleta" / slug / "pacote" / "clubes.csv", encoding="utf-8"))}
+    nf: dict = defaultdict(lambda: defaultdict(list))
+    fora = acrescentar(slug, clube, usados, nf)
+    print(f"{slug}: {len(nf)} clubes do pacote com nome no ogol (de {len(usados)}); {len(fora)} nomes do ogol sem clube")
+    for c in sorted(nf):
+        print(f"   {c}: {', '.join(sorted(nf[c]))}")
+    for n in fora:
+        print(f"   SEM CLUBE  {n}  {sorted(nomes_por_ano(slug)[n])}")
+
+
+if __name__ == "__main__":
+    main()

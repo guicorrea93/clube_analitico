@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 66, de 1988 a 2026 Clausura; 15 sem jogos.
-- **Jogos:** 4520 (4512 com placar); **gols:** 10941; **gols com autor:** 1668 (15%); **cartões:** 0.
-- **Clubes:** 33; **artilheiros:** 5 edições com artilheiro (5 linhas, com empates).
-- **Classificação final:** 66 edições; **tabelas publicadas guardadas para conferência:** 577 linhas.
-- **No banco:** sim; **último commit do pacote:** 85c4da52.
+- **Jogos:** 4519 (4511 com placar); **gols:** 10940; **gols com autor:** 1667 (15%); **cartões:** 0.
+- **Clubes:** 34; **artilheiros:** 5 edições com artilheiro (5 linhas, com empates).
+- **Classificação final:** 66 edições; **tabelas publicadas guardadas para conferência:** 589 linhas.
+- **No banco:** ainda não; **último commit do pacote:** 85c4da52.
 - **Observação da competição:** ANAPROF (1988-2009) e Liga Panameña de Fútbol (2009 em diante) até o Clausura 2026, uma edição por título, como a lista da RSSSF: um campeão por temporada até 2000/01, Apertura e Clausura de 2001 em diante (dois Aperturas em 2009; Apertura 2020 sem campeão), mais as duas edições da LINFUNA (1994/95 e 1995/96, a liga paralela do racha). A final entre os campeões do Apertura e do Clausura (2002-2006) fica fora. Antes de 1988 fica fora.
 
 ## 2. Edições, fontes e regras
@@ -47,7 +47,7 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 44.
 - **Edições com alguma tabela divergente** (3; motivo no relatório, na edição): 1997/98, 2004 Apertura, 2008 Apertura.
 - **Edições sem tabela para conferir** (19): 1988, 1989, 1990, 1991, 1992, 1993, 1994/95, 1994/95 LINFUNA, 1995/96, 1995/96 LINFUNA, 1996/97, 1999/00, 2001 Apertura, 2001 Clausura, 2010 Apertura, 2011 Clausura, 2011 Apertura, 2012 Clausura, 2020 Apertura.
-- **Edições com menos jogos que o esperado:** 2004 Clausura (96 de 95), 2007 Apertura (97 de 95), 2007 Clausura (96 de 95), 2008 Clausura (96 de 95), 2015 Apertura (96 de 95).
+- **Edições com menos jogos que o esperado:** 2000/01 (112 de 111), 2004 Clausura (96 de 95), 2007 Apertura (97 de 95), 2007 Clausura (96 de 95), 2008 Clausura (96 de 95), 2015 Apertura (96 de 95).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -56,10 +56,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1980s | 2 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 12 | 308 | 53% | 0% | 99% | 0% | 0% | 0% | 22% | 0.0 |
-| 2000s | 19 | 1460 | 84% | 0% | 100% | 0% | 0% | 0% | 37% | 0.0 |
-| 2010s | 20 | 1527 | 100% | 0% | 100% | 0% | 0% | 0% | 1% | 0.0 |
-| 2020s | 13 | 1225 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 12 | 307 | 60% | 0% | 92% | 0% | 0% | 0% | 22% | 0.0 |
+| 2000s | 19 | 1460 | 84% | 0% | 94% | 0% | 0% | 0% | 37% | 0.0 |
+| 2010s | 20 | 1527 | 100% | 0% | 94% | 0% | 0% | 0% | 1% | 0.0 |
+| 2020s | 13 | 1225 | 100% | 0% | 95% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.
 
@@ -72,16 +72,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1995/96: 0 clubes
 - 1995/96 LINFUNA: 2 clubes
 - 1996/97 a 1997/98: 12 clubes
-- 1998/99: 10 clubes
-- 1999/00: 8 clubes
-- 2000/01: 10 clubes
+- 1998/99 a 2000/01: 10 clubes
 - 2001 Apertura a 2001 Clausura: 0 clubes
 - 2002 Apertura a 2003 Clausura: 8 clubes
 - 2004 Apertura a 2005 Apertura: 10 clubes
 - 2005 Clausura: 9 clubes
-- 2006 Apertura a 2011 Clausura: 10 clubes
-- 2011 Apertura a 2012 Clausura: 9 clubes
-- 2012 Apertura a 2020 Clausura: 10 clubes
+- 2006 Apertura a 2020 Clausura: 10 clubes
 - 2021 Apertura a 2026 Clausura: 12 clubes
 
 **Pontos por vitória:**
@@ -329,7 +325,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 Clausura | Plaza Amador | Alianza de Panamá |
 | 2026 Clausura | Plaza Amador | Alianza de Panamá |
 
-**Rebaixados marcados na classificação:** 2 em 2 edições (só onde a tabela publicada marca a queda); quem mais caiu: Atlético Municipal Colón (1), Euro Kickers (1).
+**Rebaixados marcados na classificação:** 14 em 13 edições (só onde a tabela publicada marca a queda); quem mais caiu: Atlético Chiriquí (3), Atlético Veragüense (2), Ejecutivo Jr (1), Projusa (1), Atlético Municipal Colón (1).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -388,6 +384,17 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Antes de 1988 fora (ligas da capital e de Colón; campeões nacionais de 1952 a 1987 desconhecidos).
 - Divergências de um jogo ou um gol da própria página em 1997/98, 2004 Apertura e 2008 Apertura (explicadas no relatório).
 
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/pan-1.md`):
+
+- PAN1-001 (media) B clube fora da tabela (aviso do painel) — 1997/98; 1998/99; 2000/01; 2005 Apertura; 2005 Clausura; 2006 Apertura; 2006 Clausura: RSSSF panama98 ' 4.Sporting 89 14 4 5 5 14-18 17'; panama05 ' 8.Sporting '89 18 4 5 9 13-21 17': o número no nome faz o leitor de tabelas descartar a linha. Aviso do painel = ERRO DO PACOTE. | SUGESTÃO: idem SLV1-003 (no
+- PAN1-002 (media) C jogo de outra competição — 1998/99: RSSSF panama99: 'Championship Final [Feb 7] Arabe Unido 3-0 Tauro'; 'UNCAF Cup Qualifying Match [Dec 1998] Arabe Unido 1-0 S Francisco'. | SUGESTÃO: tirar o jogo da UNCAF; final em 1999-02-07; mexer em: coleta/pan-1/edic
+- PAN1-003 (baixa) C data impossível — 2023 Apertura: RSSSF panama2023 'Round 12 [Apr 31]' (erro da página: a rodada 11 é de 24-26/03 e o jogo seguinte de 01/04). | SUGESTÃO: 2023-03-31; mexer em: coleta/pan-1/explicacoes.py CORRIGE (e fixa_data() recusar dia inexistente)
+- PAN1-004 (media) C datas do mata-mata — 45 edições: Mesma causa do HON1-001. | SUGESTÃO: idem HON1-001; mexer em: coleta/comum-concacaf/rsssf_concacaf.py ler()
+- PAN1-005 (alta) B rebaixados — 1988 a 2026 Clausura: RSSSF panama2019 'Aggregate Table ... 10.Santa Gema FC 36 ... 22 Relegated' (idem nas outras páginas do ano). | SUGESTÃO: marcar 'rebaixado' pela tabela acumulada; mexer em: coleta/pan-1/importar.py situacao()
+- PAN1-006 (baixa) D nomes dos autores (aparecem na Artilharia) — 1996/97; 2006 Clausura a 2009 Apertura: gols.csv | SUGESTÃO: tirar placar parcial, minuto e notas do nome; mexer em: coleta/pan-1/autores.py
+- PAN1-007 (baixa) D artilheiro de uma final só — 1994/95 LINFUNA; 1995/96 LINFUNA: RSSSF panamachamp (LINFUNA: só a final 1-0) | SUGESTÃO: sem artilheiro nessas edições; mexer em: coleta/pan-1/importar.py (artilheiros só com a edição completa)
+- PAN1-008 (baixa) C mando de campo — 2014 Apertura; 2017 Clausura; 2024 Apertura: transfermarkt PN1A/PN1C (gesamtspielplan) x RSSSF; só duas fontes, conferir numa terceira (ogol) antes de trocar | SUGESTÃO: conferir no ogol e, se confirmar, trocar o mando em CORRIGE; mexer em: coleta/pan-1/explicacoes
+
 ## 10. Arquivos e comandos
 
 Código em `coleta/pan-1/`:
@@ -405,7 +412,7 @@ Código em `coleta/pan-1/`:
 | `outras_fontes.py` | Casa os jogos da RSSSF com a ESPN (o ogol não é usado no Panamá). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 
-- Fontes baixadas: `data/coleta/pan-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`.
+- Fontes baixadas: `data/coleta/pan-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`, do ogol em `data/cache/ogol-pan-1/`.
 - Pacote: `data/coleta/pan-1/pacote/`; relatório: `docs/coleta/pan-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

@@ -16,18 +16,18 @@ Gerado por `python coleta/can-1/importar.py`. Pacote em `data/coleta/can-1/pacot
 |---|---|---|---|---|---|---|---|
 | 1983 | 6 | 37 (37) | 121 | 0 | 0 / 0 | Edmonton Eagles | RSSSF (cpsl) |
 | 1987 | 8 | 5 (5) | 17 | 0 | 0 / 0 | Calgary Kickers | RSSSF (csl) |
-| 1988 | 9 | 5 (5) | 16 | 0 | 0 / 0 | Vancouver Whitecaps | lista de campeões (RSSSF e Wikipédia) |
-| 1989 | 10 | 9 (9) | 29 | 0 | 0 / 0 | Vancouver Whitecaps | lista de campeões (RSSSF e Wikipédia) |
-| 1990 | 11 | 14 (14) | 45 | 0 | 0 / 0 | Vancouver Whitecaps | lista de campeões (RSSSF e Wikipédia) |
-| 1991 | 8 | 11 (11) | 37 | 0 | 0 / 0 | Vancouver Whitecaps | lista de campeões (RSSSF e Wikipédia) |
+| 1988 | 9 | 5 (5) | 16 | 0 | 0 / 0 | Vancouver Whitecaps | RSSSF (csl) |
+| 1989 | 10 | 9 (9) | 29 | 0 | 0 / 0 | Vancouver Whitecaps | RSSSF (csl) |
+| 1990 | 11 | 14 (14) | 45 | 0 | 0 / 0 | Vancouver Whitecaps | RSSSF (csl) |
+| 1991 | 8 | 11 (11) | 37 | 0 | 0 / 0 | Vancouver Whitecaps | RSSSF (csl) |
 | 1992 | 6 | 6 (6) | 10 | 0 | 0 / 0 | Winnipeg Fury | RSSSF (csl) |
-| 2019 | 7 | 100 (100) | 250 | 0 | 4 / 0 | Forge FC | RSSSF (can2019) |
-| 2020 | 8 | 35 (35) | 92 | 0 | 2 / 0 | Forge FC | RSSSF (can2020) |
-| 2021 | 8 | 115 (115) | 293 | 0 | 1 / 0 | Pacific FC | RSSSF (can2021) |
-| 2022 | 8 | 117 (117) | 291 | 0 | 1 / 0 | Forge FC | RSSSF (can2022) |
-| 2023 | 8 | 117 (117) | 303 | 3 | 1 / 0 | Forge FC | RSSSF (can2023) |
-| 2024 | 8 | 117 (117) | 296 | 0 | 1 / 0 | Cavalry FC | RSSSF (can2024) |
-| 2025 | 8 | 117 (117) | 352 | 0 | 1 / 0 | Atlético Ottawa | RSSSF (can2025) |
+| 2019 | 7 | 100 (198) | 250 | 0 | 1 / 0 | Forge FC | RSSSF (can2019 + jogos da fase final) |
+| 2020 | 8 | 35 (35) | 92 | 0 | 2 / 0 | Forge FC | RSSSF (can2020 + jogos da fase final) |
+| 2021 | 8 | 115 (115) | 293 | 0 | 1 / 0 | Pacific FC | RSSSF (can2021 + jogos da fase final) |
+| 2022 | 8 | 117 (117) | 291 | 0 | 1 / 0 | Forge FC | RSSSF (can2022 + jogos da fase final) |
+| 2023 | 8 | 117 (117) | 303 | 3 | 1 / 0 | Forge FC | RSSSF (can2023 + jogos da fase final) |
+| 2024 | 8 | 117 (117) | 296 | 0 | 1 / 0 | Cavalry FC | RSSSF (can2024 + jogos da fase final) |
+| 2025 | 8 | 117 (117) | 352 | 0 | 1 / 0 | Atlético Ottawa | RSSSF (can2025 + jogos da fase final) |
 | 2026 | 8 | 117 (117) | 373 | 0 | 0 / 0 | Cavalry FC | calculada (fase alcançada, pontos, saldo, gols pró) |
 
 ## Conferência e correções, edição a edição

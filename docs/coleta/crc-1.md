@@ -89,56 +89,56 @@ Gerado por `python coleta/crc-1/importar.py`. Pacote em `data/coleta/crc-1/pacot
 | 1992/93 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Herediano | lista de campeões da Wikipédia em inglês (campeão e vice) |
 | 1993/94 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Saprissa | lista de campeões da Wikipédia em inglês (campeão e vice) |
 | 1994/95 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Saprissa | RSSSF (cos95) |
-| 1995/96 | 28 | 0 (0) | 0 | 0 | 0 / 0 | Alajuelense | RSSSF (cos96) |
+| 1995/96 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Alajuelense | RSSSF (cos96) |
 | 1996/97 | 12 | 224 (224) | 562 | 8 | 0 / 0 | Alajuelense | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1997/98 | 12 | 222 (318) | 592 | 4 | 3 / 0 | Saprissa | RSSSF (cos98) |
-| 1998/99 | 14 | 266 (266) | 779 | 0 | 0 / 1 | Saprissa | RSSSF (cos99) |
-| 1999/00 | 12 | 264 (264) | 791 | 0 | 2 / 0 | Alajuelense | RSSSF (cos00) |
-| 2000/01 | 12 | 230 (230) | 640 | 4 | 5 / 1 | Alajuelense | RSSSF (cos01) |
-| 2001/02 | 12 | 267 (266) | 792 | 8 | 2 / 0 | Alajuelense | RSSSF (cos02) |
-| 2002/03 | 12 | 264 (264) | 759 | 0 | 1 / 1 | Alajuelense | RSSSF (cos03) |
-| 2003/04 | 12 | 265 (266) | 702 | 7 | 1 / 1 | Saprissa | RSSSF (cos04) |
+| 1997/98 | 12 | 222 (318) | 592 | 4 | 3 / 0 | Saprissa | RSSSF (cos98 + jogos da fase final) |
+| 1998/99 | 12 | 264 (264) | 775 | 0 | 0 / 1 | Saprissa | RSSSF (cos99) |
+| 1999/00 | 12 | 264 (264) | 791 | 0 | 2 / 0 | Alajuelense | RSSSF (cos00 + jogos da fase final) |
+| 2000/01 | 12 | 230 (230) | 640 | 4 | 3 / 3 | Alajuelense | RSSSF (cos01 + jogos da fase final) |
+| 2001/02 | 12 | 267 (266) | 792 | 8 | 2 / 0 | Alajuelense | RSSSF (cos02 + jogos da fase final) |
+| 2002/03 | 12 | 264 (264) | 759 | 0 | 1 / 1 | Alajuelense | RSSSF (cos03 + jogos da fase final) |
+| 2003/04 | 12 | 265 (266) | 702 | 7 | 1 / 1 | Saprissa | RSSSF (cos04 + jogos da fase final) |
 | 2004/05 | 12 | 204 (204) | 561 | 20 | 4 / 0 | Alajuelense | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 2005/06 | 12 | 204 (204) | 492 | 490 | 4 / 0 | Saprissa | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 2006/07 | 12 | 220 (220) | 540 | 160 | 4 / 0 | Saprissa | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2007 Apertura | 12 | 106 (106) | 278 | 163 | 2 / 0 | Saprissa | RSSSF (cos08) |
-| 2008 Clausura | 12 | 106 (106) | 258 | 117 | 2 / 0 | Saprissa | RSSSF (cos08) |
-| 2008 Apertura | 12 | 106 (106) | 308 | 193 | 2 / 0 | Saprissa | RSSSF (cos09) |
-| 2009 Clausura | 12 | 107 (107) | 240 | 144 | 2 / 0 | Municipal Liberia | RSSSF (cos09) |
-| 2009 Apertura | 12 | 106 (106) | 249 | 148 | 2 / 0 | Brujas de Escazú | RSSSF (cos2010) |
-| 2010 Clausura | 12 | 106 (106) | 231 | 146 | 2 / 0 | Saprissa | RSSSF (cos2010) |
-| 2010 Apertura | 12 | 14 (14) | 38 | 17 | 0 / 0 | Alajuelense | RSSSF (cos2011) |
-| 2011 Clausura | 12 | 14 (14) | 38 | 28 | 0 / 0 | Alajuelense | RSSSF (cos2011) |
-| 2011 Apertura | 11 | 6 (6) | 13 | 2 | 0 / 0 | Alajuelense | RSSSF (cos2012) |
-| 2012 Clausura | 11 | 6 (6) | 15 | 0 | 0 / 0 | Herediano | RSSSF (cos2012) |
-| 2012 Apertura | 12 | 138 (138) | 367 | 4 | 1 / 0 | Alajuelense | RSSSF (cos2013) |
-| 2013 Clausura | 12 | 138 (138) | 380 | 1 | 1 / 0 | Herediano | RSSSF (cos2013) |
-| 2013 Apertura | 12 | 138 (138) | 364 | 37 | 1 / 0 | Alajuelense | RSSSF (cos2014) |
-| 2014 Clausura | 12 | 138 (138) | 374 | 6 | 1 / 0 | Saprissa | RSSSF (cos2014) |
-| 2014 Apertura | 12 | 138 (138) | 367 | 7 | 1 / 0 | Saprissa | RSSSF (cos2015) |
-| 2015 Clausura | 12 | 138 (138) | 374 | 0 | 1 / 0 | Herediano | RSSSF (cos2015) |
-| 2015 Apertura | 12 | 138 (138) | 376 | 309 | 1 / 0 | Saprissa | RSSSF (cos2016) |
-| 2016 Clausura | 12 | 138 (138) | 333 | 190 | 1 / 0 | Herediano | RSSSF (cos2016) |
-| 2016 Apertura | 12 | 144 (144) | 398 | 249 | 2 / 0 | Saprissa | RSSSF (cos2017) |
-| 2017 Clausura | 12 | 146 (146) | 389 | 208 | 2 / 0 | Herediano | RSSSF (cos2017) |
-| 2017 Apertura | 12 | 146 (146) | 426 | 281 | 2 / 0 | Pérez Zeledón | RSSSF (cos2018) |
-| 2018 Clausura | 12 | 146 (146) | 390 | 0 | 2 / 0 | Saprissa | RSSSF (cos2018) |
-| 2018 Apertura | 12 | 140 (140) | 413 | 0 | 1 / 0 | Herediano | RSSSF (cos2019) |
-| 2019 Clausura | 12 | 138 (138) | 385 | 0 | 1 / 0 | San Carlos | RSSSF (cos2019) |
-| 2019 Apertura | 12 | 140 (140) | 405 | 0 | 1 / 0 | Herediano | RSSSF (cos2020) |
-| 2020 Clausura | 12 | 138 (137) | 408 | 0 | 1 / 0 | Saprissa | RSSSF (cos2020) |
-| 2020 Apertura | 12 | 104 (104) | 275 | 0 | 2 / 0 | Alajuelense | RSSSF (cos2021) |
-| 2021 Clausura | 12 | 140 (140) | 361 | 0 | 1 / 0 | Saprissa | RSSSF (cos2021) |
-| 2021 Apertura | 12 | 140 (140) | 377 | 0 | 1 / 0 | Herediano | RSSSF (cos2022) |
-| 2022 Clausura | 12 | 140 (140) | 376 | 0 | 1 / 0 | Cartaginés | RSSSF (cos2022) |
-| 2022 Apertura | 12 | 104 (104) | 292 | 0 | 2 / 0 | Saprissa | RSSSF (cos2023) |
-| 2023 Clausura | 12 | 140 (140) | 400 | 0 | 1 / 0 | Saprissa | RSSSF (cos2023) |
-| 2023 Apertura | 12 | 138 (138) | 383 | 0 | 1 / 0 | Saprissa | RSSSF (cos2024) |
-| 2024 Clausura | 12 | 138 (138) | 353 | 0 | 1 / 0 | Saprissa | RSSSF (cos2024) |
-| 2024 Apertura | 12 | 140 (140) | 378 | 0 | 1 / 0 | Herediano | RSSSF (cos2025) |
-| 2025 Clausura | 12 | 140 (140) | 312 | 0 | 1 / 0 | Herediano | RSSSF (cos2025) |
-| 2025 Apertura | 10 | 96 (96) | 235 | 0 | 2 / 0 | Alajuelense | RSSSF (cos2026) |
-| 2026 Clausura | 10 | 96 (96) | 239 | 0 | 1 / 0 | Herediano | RSSSF (cos2026) |
+| 2007 Apertura | 12 | 106 (106) | 278 | 163 | 2 / 0 | Saprissa | RSSSF (cos08 + jogos da fase final) |
+| 2008 Clausura | 12 | 106 (106) | 258 | 125 | 2 / 0 | Saprissa | RSSSF (cos08 + jogos da fase final) |
+| 2008 Apertura | 12 | 106 (106) | 308 | 193 | 2 / 0 | Saprissa | RSSSF (cos09 + jogos da fase final) |
+| 2009 Clausura | 12 | 107 (107) | 240 | 144 | 2 / 0 | Municipal Liberia | RSSSF (cos09 + jogos da fase final) |
+| 2009 Apertura | 12 | 106 (106) | 249 | 154 | 2 / 0 | Brujas de Escazú | RSSSF (cos2010 + jogos da fase final) |
+| 2010 Clausura | 12 | 106 (106) | 231 | 155 | 2 / 0 | Saprissa | RSSSF (cos2010 + jogos da fase final) |
+| 2010 Apertura | 12 | 14 (14) | 38 | 25 | 0 / 0 | Alajuelense | RSSSF (cos2011) |
+| 2011 Clausura | 12 | 14 (14) | 38 | 38 | 0 / 0 | Alajuelense | RSSSF (cos2011) |
+| 2011 Apertura | 11 | 6 (6) | 13 | 0 | 0 / 0 | Alajuelense | RSSSF (cos2012) |
+| 2012 Clausura | 11 | 6 (6) | 15 | 3 | 0 / 0 | Herediano | RSSSF (cos2012) |
+| 2012 Apertura | 12 | 138 (138) | 367 | 4 | 1 / 0 | Alajuelense | RSSSF (cos2013 + jogos da fase final) |
+| 2013 Clausura | 12 | 138 (138) | 380 | 1 | 1 / 0 | Herediano | RSSSF (cos2013 + jogos da fase final) |
+| 2013 Apertura | 12 | 138 (138) | 364 | 37 | 1 / 0 | Alajuelense | RSSSF (cos2014 + jogos da fase final) |
+| 2014 Clausura | 12 | 138 (138) | 374 | 6 | 1 / 0 | Saprissa | RSSSF (cos2014 + jogos da fase final) |
+| 2014 Apertura | 12 | 138 (138) | 367 | 7 | 1 / 0 | Saprissa | RSSSF (cos2015 + jogos da fase final) |
+| 2015 Clausura | 12 | 138 (138) | 374 | 0 | 1 / 0 | Herediano | RSSSF (cos2015 + jogos da fase final) |
+| 2015 Apertura | 12 | 138 (138) | 376 | 309 | 1 / 0 | Saprissa | RSSSF (cos2016 + jogos da fase final) |
+| 2016 Clausura | 12 | 138 (138) | 333 | 192 | 1 / 0 | Herediano | RSSSF (cos2016 + jogos da fase final) |
+| 2016 Apertura | 12 | 144 (144) | 398 | 249 | 2 / 0 | Saprissa | RSSSF (cos2017 + jogos da fase final) |
+| 2017 Clausura | 12 | 146 (146) | 389 | 208 | 2 / 0 | Herediano | RSSSF (cos2017 + jogos da fase final) |
+| 2017 Apertura | 12 | 146 (146) | 426 | 281 | 2 / 0 | Pérez Zeledón | RSSSF (cos2018 + jogos da fase final) |
+| 2018 Clausura | 12 | 146 (146) | 390 | 0 | 2 / 0 | Saprissa | RSSSF (cos2018 + jogos da fase final) |
+| 2018 Apertura | 12 | 140 (140) | 413 | 0 | 1 / 0 | Herediano | RSSSF (cos2019 + jogos da fase final) |
+| 2019 Clausura | 12 | 138 (138) | 385 | 0 | 1 / 0 | San Carlos | RSSSF (cos2019 + jogos da fase final) |
+| 2019 Apertura | 12 | 140 (140) | 405 | 0 | 1 / 0 | Herediano | RSSSF (cos2020 + jogos da fase final) |
+| 2020 Clausura | 12 | 138 (137) | 408 | 0 | 1 / 0 | Saprissa | RSSSF (cos2020 + jogos da fase final) |
+| 2020 Apertura | 12 | 104 (104) | 275 | 0 | 2 / 0 | Alajuelense | RSSSF (cos2021 + jogos da fase final) |
+| 2021 Clausura | 12 | 140 (140) | 361 | 0 | 1 / 0 | Saprissa | RSSSF (cos2021 + jogos da fase final) |
+| 2021 Apertura | 12 | 140 (140) | 377 | 0 | 1 / 0 | Herediano | RSSSF (cos2022 + jogos da fase final) |
+| 2022 Clausura | 12 | 140 (140) | 376 | 0 | 1 / 0 | Cartaginés | RSSSF (cos2022 + jogos da fase final) |
+| 2022 Apertura | 12 | 104 (104) | 292 | 0 | 2 / 0 | Saprissa | RSSSF (cos2023 + jogos da fase final) |
+| 2023 Clausura | 12 | 140 (140) | 400 | 0 | 1 / 0 | Saprissa | RSSSF (cos2023 + jogos da fase final) |
+| 2023 Apertura | 12 | 138 (138) | 383 | 0 | 1 / 0 | Saprissa | RSSSF (cos2024 + jogos da fase final) |
+| 2024 Clausura | 12 | 138 (138) | 353 | 0 | 1 / 0 | Saprissa | RSSSF (cos2024 + jogos da fase final) |
+| 2024 Apertura | 12 | 140 (140) | 378 | 0 | 1 / 0 | Herediano | RSSSF (cos2025 + jogos da fase final) |
+| 2025 Clausura | 12 | 140 (140) | 312 | 0 | 1 / 0 | Herediano | RSSSF (cos2025 + jogos da fase final) |
+| 2025 Apertura | 10 | 96 (96) | 235 | 0 | 1 / 0 | Alajuelense | RSSSF (cos2026 + jogos da fase final) |
+| 2026 Clausura | 10 | 96 (96) | 239 | 0 | 1 / 0 | Herediano | RSSSF (cos2026 + jogos da fase final) |
 
 ## Conferência e correções, edição a edição
 
@@ -460,6 +460,8 @@ Gerado por `python coleta/crc-1/importar.py`. Pacote em `data/coleta/crc-1/pacot
 
 - tabela publicada x jogos — cos01:19: Osa tabela [22, 4, 9, 9, 24, 36] jogos [22, 3, 9, 10, 19, 37] — a outra tabela publicada (cos01) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — cos01:19: Limonense tabela [22, 5, 3, 14, 30, 35] jogos [22, 6, 3, 13, 31, 30] — a outra tabela publicada (cos01) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — cos01:263: Pérez Zeledón tabela [10, 3, 3, 5, 18, 19] jogos [10, 3, 3, 4, 18, 19] — a outra tabela publicada (cos01) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — cos01:272: Limonense tabela [10, 3, 1, 5, 11, 19] jogos [10, 3, 2, 5, 11, 19] — a outra tabela publicada (cos01) fecha com os jogos: o erro é desta tabela
 - decidido fora de campo — Osa 5-1 Limonense (2000-09-10): temporarily awarded 0-2 due to Osa fielding Evance
 
 ### 2001/02
@@ -503,7 +505,7 @@ Gerado por `python coleta/crc-1/importar.py`. Pacote em `data/coleta/crc-1/pacot
 
 ### 2008 Clausura
 
-- ESPN: 51 jogos casados
+- ESPN: 55 jogos casados
 
 ### 2008 Apertura
 
@@ -516,21 +518,21 @@ Gerado por `python coleta/crc-1/importar.py`. Pacote em `data/coleta/crc-1/pacot
 
 ### 2009 Apertura
 
-- ESPN: 66 jogos casados
+- ESPN: 68 jogos casados
 
 ### 2010 Clausura
 
-- ESPN: 71 jogos casados
+- ESPN: 75 jogos casados
 
 ### 2010 Apertura
 
-- ESPN: 10 jogos casados
-- decidido fora de campo — Santos de Guápiles Barrio México (s/d): awarded 3-0
+- ESPN: 12 jogos casados
+- decidido fora de campo — Santos de Guápiles Barrio México (2010-11-13): awarded 3-0
 - decidido fora de campo — Barrio México Santos de Guápiles (2010-11-20): awarded 0-3
 
 ### 2011 Clausura
 
-- ESPN: 11 jogos casados
+- ESPN: 14 jogos casados
 
 ### 2011 Apertura
 
@@ -538,31 +540,31 @@ Gerado por `python coleta/crc-1/importar.py`. Pacote em `data/coleta/crc-1/pacot
 
 ### 2012 Clausura
 
-- ESPN: 5 jogos casados
+- ESPN: 6 jogos casados
 
 ### 2012 Apertura
 
-- ESPN: 135 jogos casados
+- ESPN: 137 jogos casados
 
 ### 2013 Clausura
 
-- ESPN: 137 jogos casados
+- ESPN: 138 jogos casados
 
 ### 2013 Apertura
 
-- ESPN: 135 jogos casados
+- ESPN: 136 jogos casados
 
 ### 2014 Clausura
 
-- ESPN: 136 jogos casados
+- ESPN: 138 jogos casados
 
 ### 2014 Apertura
 
-- ESPN: 137 jogos casados
+- ESPN: 138 jogos casados
 
 ### 2015 Clausura
 
-- ESPN: 135 jogos casados
+- ESPN: 136 jogos casados
 - decidido fora de campo — Limón FC Carmelita (2015-01-18): awarded 0-3
 
 ### 2015 Apertura
@@ -571,7 +573,7 @@ Gerado por `python coleta/crc-1/importar.py`. Pacote em `data/coleta/crc-1/pacot
 
 ### 2016 Clausura
 
-- ESPN: 135 jogos casados
+- ESPN: 136 jogos casados
 - decidido fora de campo — Pérez Zeledón Santos de Guápiles (2016-01-16): awarded 3-0; Santos suspended for debts
 - decidido fora de campo — Santos de Guápiles Saprissa (2016-01-24): awarded 0-3; Santos suspended for debts
 - decidido fora de campo — Cartaginés Santos de Guápiles (2016-01-27): awarded 3-0; Santos suspended for debts
@@ -590,11 +592,11 @@ Gerado por `python coleta/crc-1/importar.py`. Pacote em `data/coleta/crc-1/pacot
 
 ### 2018 Clausura
 
-- ESPN: 145 jogos casados
+- ESPN: 146 jogos casados
 
 ### 2018 Apertura
 
-- ESPN: 136 jogos casados
+- ESPN: 140 jogos casados
 
 ### 2019 Clausura
 
@@ -602,11 +604,11 @@ Gerado por `python coleta/crc-1/importar.py`. Pacote em `data/coleta/crc-1/pacot
 
 ### 2019 Apertura
 
-- ESPN: 136 jogos casados
+- ESPN: 140 jogos casados
 
 ### 2020 Clausura
 
-- ESPN: 135 jogos casados
+- ESPN: 137 jogos casados
 - decidido fora de campo — Guadalupe Grecia (2020-02-08): awarded 3-0; Grecia suspended because of licensing problems
 - decidido fora de campo — Grecia Limón FC (2020-02-12): awarded 0-3; Grecia suspended because of licensing problems
 - decidido fora de campo — Grecia Saprissa (2020-02-15): awarded 0-3; Grecia suspended because of licensing problems
@@ -623,20 +625,20 @@ Gerado por `python coleta/crc-1/importar.py`. Pacote em `data/coleta/crc-1/pacot
 
 ### 2021 Apertura
 
-- ESPN: 137 jogos casados
+- ESPN: 140 jogos casados
 
 ### 2022 Clausura
 
-- ESPN: 134 jogos casados
+- ESPN: 140 jogos casados
 - decidido fora de campo — San Carlos Alajuelense (2022-03-06): awarded 0-3, originally 1-1
 
 ### 2022 Apertura
 
-- ESPN: 100 jogos casados
+- ESPN: 104 jogos casados
 
 ### 2023 Clausura
 
-- ESPN: 136 jogos casados
+- ESPN: 140 jogos casados
 
 ### 2023 Apertura
 
@@ -648,12 +650,12 @@ Gerado por `python coleta/crc-1/importar.py`. Pacote em `data/coleta/crc-1/pacot
 
 ### 2024 Apertura
 
-- ESPN: 138 jogos casados
+- ESPN: 140 jogos casados
 - decidido fora de campo — Guanacasteca San Carlos (2024-07-19): awarded 0-3; not played as Guanacasteca
 
 ### 2025 Clausura
 
-- ESPN: 134 jogos casados
+- ESPN: 138 jogos casados
 - decidido fora de campo — Cartaginés Guanacasteca (2025-04-20): awarded 3-0
 - decidido fora de campo — Guanacasteca Sporting de San José (2025-04-26): awarded 0-3
 - decidido fora de campo — Saprissa Guanacasteca (2025-05-04): awarded 3-0

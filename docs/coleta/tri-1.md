@@ -4,7 +4,7 @@ Gerado por `python coleta/tri-1/importar.py`. Pacote em `data/coleta/tri-1/pacot
 
 **Edições:** 113, uma por título, como a contagem de títulos da RSSSF (`trinchamp.html`, 112). Escopo decidido em 02/12/2026: a Port of Spain Football League (1908-1973), a liga da capital antes da liga nacional, que a RSSSF soma na contagem de Trinidad e Tobago (o Defence Force chega a 29 títulos com ela); a National League (1974-1995), a Semi-Professional League (1996-1998) e a Professional League / TT Premier League (1999-2025/26); em 1982 e 1983 o campeão da liga profissional rival (ASL Sports), como a lista; 1971 (não terminado) sem campeão. Ficam fora a Tobago League (regional), a Second League e as ligas locais.
 
-**Edições sem jogos (90) e com jogos incompletos (1):** quase toda a Port of Spain Football League e a National League (a RSSSF só tem o campeão, ou a tabela em 1908-1911, 1931 e 1948). A lista não traz o vice: o vice é o 2º da classificação.
+**Edições sem jogos (90) e com jogos incompletos (2):** quase toda a Port of Spain Football League e a National League (a RSSSF só tem o campeão, ou a tabela em 1908-1911, 1931 e 1948). A lista não traz o vice: o vice é o 2º da classificação.
 
 **Fontes:** RSSSF (`data/coleta/tri-1/rsssf/`). A ESPN não cobre a liga.
 
@@ -101,19 +101,19 @@ Gerado por `python coleta/tri-1/importar.py`. Pacote em `data/coleta/tri-1/pacot
 | 1995 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF (campeão e vice) |
 | 1996 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF (campeão e vice) |
 | 1997 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF (campeão e vice) |
-| 1998 | 12 | 90 (90) | 318 | 0 | 0 / 0 | Joe Public | lista de campeões da RSSSF (campeão e vice) |
-| 1999 | 8 | 41 (41) | 143 | 0 | 0 / 1 | Defence Force | RSSSF (trin99) |
+| 1998 | 12 | 90 (90) | 318 | 0 | 0 / 0 | Joe Public | RSSSF (trin98, tabela parcial) |
+| 1999 | 8 | 41 (41) | 143 | 0 | 0 / 0 | Defence Force | RSSSF (trin99, tabela parcial) |
 | 2000 | 8 | 0 (0) | 0 | 0 | 0 / 0 | W Connection | RSSSF (trin00) |
-| 2001 | 7 | 0 (0) | 0 | 0 | 0 / 0 | W Connection | lista de campeões (RSSSF e Wikipédia) |
+| 2001 | 8 | 0 (0) | 0 | 0 | 0 / 0 | W Connection | RSSSF (trin01) |
 | 2002 | 8 | 112 (112) | 378 | 0 | 1 / 0 | San Juan Jabloteh | RSSSF (trin02) |
 | 2003 | 10 | 176 (180) | 593 | 3 | 0 / 1 | San Juan Jabloteh | RSSSF (trin03) |
-| 2004 | 8 | 99 (99) | 398 | 0 | 3 / 0 | North East Stars | RSSSF (trin04) |
+| 2004 | 8 | 99 (99) | 398 | 0 | 2 / 0 | North East Stars | RSSSF (trin04 + jogos da fase final) |
 | 2005 | 7 | 78 (93) | 258 | 0 | 3 / 0 | W Connection | RSSSF (trin05) |
-| 2006 | 10 | 150 (150) | 422 | 0 | 5 / 1 | Joe Public | RSSSF (trin06) |
-| 2007 | 10 | 151 (151) | 432 | 264 | 5 / 0 | San Juan Jabloteh | RSSSF (trin07) |
-| 2008 | 10 | 150 (150) | 454 | 0 | 1 / 2 | San Juan Jabloteh | RSSSF (trin08) |
-| 2009 | 11 | 125 (125) | 371 | 0 | 5 / 0 | Joe Public | RSSSF (trin09) |
-| 2010/11 | 11 | 100 (100) | 255 | 0 | 2 / 0 | Defence Force | RSSSF (trin2010) |
+| 2006 | 10 | 150 (150) | 422 | 0 | 2 / 1 | Joe Public | RSSSF (trin06 + jogos da fase final) |
+| 2007 | 10 | 151 (150) | 432 | 264 | 2 / 0 | San Juan Jabloteh | RSSSF (trin07 + jogos da fase final) |
+| 2008 | 10 | 150 (150) | 454 | 0 | 0 / 2 | San Juan Jabloteh | RSSSF (trin08 + jogos da fase final) |
+| 2009 | 11 | 125 (125) | 371 | 0 | 2 / 0 | Joe Public | RSSSF (trin09 + jogos da fase final) |
+| 2010/11 | 11 | 100 (100) | 255 | 0 | 1 / 0 | Defence Force | RSSSF (trin2010) |
 | 2011/12 | 8 | 0 (0) | 0 | 0 | 0 / 0 | W Connection | RSSSF (trin2012) |
 | 2012/13 | 8 | 84 (84) | 273 | 0 | 1 / 0 | Defence Force | RSSSF (trin2013) |
 | 2013/14 | 9 | 108 (108) | 318 | 0 | 1 / 0 | W Connection | RSSSF (trin2014) |
@@ -123,7 +123,7 @@ Gerado por `python coleta/tri-1/importar.py`. Pacote em `data/coleta/tri-1/pacot
 | 2017 | 10 | 90 (90) | 263 | 0 | 1 / 0 | North East Stars | RSSSF (trin2017a) |
 | 2018 | 10 | 90 (90) | 318 | 0 | 1 / 0 | W Connection | RSSSF (trin2018) |
 | 2019/20 | 11 | 94 (94) | 284 | 0 | 1 / 0 | Defence Force | RSSSF (trin2020) |
-| 2023 | 14 | 133 (133) | 433 | 0 | 1 / 0 | Defence Force | RSSSF (trin2023) |
+| 2023 | 12 | 132 (132) | 430 | 0 | 1 / 0 | Defence Force | RSSSF (trin2023) |
 | 2023/24 | 11 | 110 (110) | 358 | 0 | 1 / 0 | AC Port of Spain | RSSSF (trin2024) |
 | 2024/25 | 12 | 132 (132) | 490 | 0 | 1 / 0 | Defence Force | RSSSF (trin2025) |
 | 2025/26 | 12 | 132 (132) | 443 | 0 | 1 / 0 | Defence Force | RSSSF (trin2026) |
@@ -485,10 +485,6 @@ Gerado por `python coleta/tri-1/importar.py`. Pacote em `data/coleta/tri-1/pacot
 ### 1999
 
 - a página traz jogos só com o resultado ("bt", "drw") ou sem resultado ("-"); ficam fora, e a tabela publicada os conta: clubes com um ou dois jogos a menos
-- tabela publicada x jogos — trin99:104: Defence Force tabela [11, 8, 0, 3, 25, 4] jogos [10, 8, 0, 2, 25, 4] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — trin99:104: San Juan Jabloteh tabela [12, 6, 3, 3, 20, 15] jogos [11, 6, 2, 3, 20, 15] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — trin99:104: Point Fortin Civic tabela [11, 3, 1, 7, 12, 33] jogos [10, 3, 0, 7, 12, 33] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — trin99:104: Police FC tabela [11, 2, 2, 7, 12, 27] jogos [10, 1, 2, 7, 13, 27] — faltam 1 jogo(s) do clube na página
 
 ### 2000
 
@@ -516,7 +512,7 @@ Gerado por `python coleta/tri-1/importar.py`. Pacote em `data/coleta/tri-1/pacot
 - decidido fora de campo — Tobago United Defence Force (2003-06-29): awarded 0-3 by default
 - decidido fora de campo — Arima Fire 2-2 Defence Force (2003-08-03): awarded 3-0?
 - decidido fora de campo — Tobago United 0-3 Caledonia AIA (2003-07-27): awarded?; 1-4,0-1?
-- abandonado/suspenso, sem valer — South West Institute of Football Tobago United (2004-11-30): abandoned at 2-2
+- abandonado/suspenso, sem valer — South West Institute of Football Tobago United (2003-11-30): abandoned at 2-2
 
 ### 2004
 
@@ -529,10 +525,11 @@ Gerado por `python coleta/tri-1/importar.py`. Pacote em `data/coleta/tri-1/pacot
 ### 2006
 
 - San Juan Jabloteh, Caledonia AIA, St. Ann's Rangers e Starworld Strikers: um placar da página difere da tabela (a página avisa que três clubes têm o saldo de outro site)
-- tabela publicada x jogos — trin06:20: San Juan Jabloteh tabela [27, 14, 8, 5, 49, 22] jogos [27, 14, 8, 5, 48, 21] — a outra tabela publicada (trin06) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — trin06:20: Caledonia AIA tabela [27, 14, 4, 9, 44, 35] jogos [27, 14, 4, 9, 45, 36] — a outra tabela publicada (trin06) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — trin06:20: St. Ann's Rangers tabela [27, 10, 7, 10, 35, 42] jogos [27, 11, 6, 10, 36, 42] — a outra tabela publicada (trin06) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — trin06:20: Starworld Strikers tabela [27, 5, 4, 18, 27, 55] jogos [27, 5, 3, 19, 26, 55] — a outra tabela publicada (trin06) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — trin06:18: Joe Public tabela [27, 17, 8, 2, 51, 14] jogos [27, 17, 8, 2, 52, 15] — a outra tabela publicada (trin06) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — trin06:18: San Juan Jabloteh tabela [27, 14, 8, 5, 49, 22] jogos [27, 14, 8, 5, 48, 21] — a outra tabela publicada (trin06) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — trin06:18: Caledonia AIA tabela [27, 14, 4, 9, 44, 35] jogos [27, 14, 4, 9, 45, 36] — a outra tabela publicada (trin06) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — trin06:18: St. Ann's Rangers tabela [27, 10, 7, 10, 35, 42] jogos [27, 11, 6, 10, 36, 42] — a outra tabela publicada (trin06) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — trin06:18: Starworld Strikers tabela [27, 5, 4, 18, 27, 55] jogos [27, 5, 3, 19, 26, 55] — a outra tabela publicada (trin06) fecha com os jogos: o erro é desta tabela
 - decidido fora de campo — Tobago United St. Ann's Rangers (2006-08-12): awarded 0-3, Tobago U. failed to
 
 ### 2007
@@ -542,9 +539,9 @@ Gerado por `python coleta/tri-1/importar.py`. Pacote em `data/coleta/tri-1/pacot
 ### 2008
 
 - Caledonia AIA e St. Ann's Rangers: um resultado invertido entre os jogos da página e a tabela
-- tabela publicada x jogos — trin08:22: Caledonia AIA tabela [27, 12, 5, 10, 42, 38] jogos [27, 13, 5, 9, 43, 37] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — trin08:22: St. Ann's Rangers tabela [27, 9, 7, 11, 50, 52] jogos [27, 8, 7, 12, 49, 53] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — trin08:335: Caledonia AIA tabela [32, 13, 7, 12, 48, 45] jogos [32, 14, 7, 11, 49, 44] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — trin08:21: Caledonia AIA tabela [27, 12, 5, 10, 42, 38] jogos [27, 13, 5, 9, 43, 37] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — trin08:21: St. Ann's Rangers tabela [27, 9, 7, 11, 50, 52] jogos [27, 8, 7, 12, 49, 53] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — trin08:333: Caledonia AIA tabela [32, 13, 7, 12, 48, 45] jogos [32, 14, 7, 11, 49, 44] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 
 ### 2009
 
@@ -552,16 +549,16 @@ Gerado por `python coleta/tri-1/importar.py`. Pacote em `data/coleta/tri-1/pacot
 
 ### 2010/11
 
-- anulado — FC South End 2-0 Tobago United (2011-05-01): annulled
-- anulado — Tobago United 1-4 Joe Public (2011-05-15): annulled
-- anulado — Tobago United 2-2 North East Stars (2011-05-22): annulled
-- anulado — Ma Pau 3-1 Tobago United (2011-05-29): annulled
-- anulado — Tobago United 3-1 Police FC (2011-06-05): annulled
-- anulado — Tobago United 3-0 St. Ann's Rangers (2011-06-12): annulled
-- anulado — Tobago United 0-4 San Juan Jabloteh (2011-06-19): annulled
-- anulado — Tobago United 0-2 W Connection (2011-06-26): annulled
-- anulado — Tobago United 0-3 Defence Force (2011-07-03): annulled
-- anulado — Caledonia AIA 3-0 Tobago United (2011-07-12): annulled
+- anulado — FC South End 2-0 Tobago United (2010-05-01): annulled
+- anulado — Tobago United 1-4 Joe Public (2010-05-15): annulled
+- anulado — Tobago United 2-2 North East Stars (2010-05-22): annulled
+- anulado — Ma Pau 3-1 Tobago United (2010-05-29): annulled
+- anulado — Tobago United 3-1 Police FC (2010-06-05): annulled
+- anulado — Tobago United 3-0 St. Ann's Rangers (2010-06-12): annulled
+- anulado — Tobago United 0-4 San Juan Jabloteh (2010-06-19): annulled
+- anulado — Tobago United 0-2 W Connection (2010-06-26): annulled
+- anulado — Tobago United 0-3 Defence Force (2010-07-03): annulled
+- anulado — Caledonia AIA 3-0 Tobago United (2010-07-12): annulled
 
 ### 2011/12
 
@@ -614,8 +611,8 @@ Gerado por `python coleta/tri-1/importar.py`. Pacote em `data/coleta/tri-1/pacot
 
 ### 2025/26
 
-- decidido fora de campo — Point Fortin Civic Club Sando (2026-12-26): awarded 0-3
-- decidido fora de campo — Eagles FC Caledonia AIA (2027-01-09): awarded 0-3, Eagles forfeited
-- decidido fora de campo — 1976 FC Phoenix Central FC (2027-03-15): awarded 3-0, Central forfeited
-- decidido fora de campo — Miscellaneous Police 1976 FC Phoenix (2027-04-06): awarded 0-0; match not played; clubs agreed
+- decidido fora de campo — Point Fortin Civic Club Sando (2025-12-26): awarded 0-3
+- decidido fora de campo — Eagles FC Caledonia AIA (2026-01-09): awarded 0-3, Eagles forfeited
+- decidido fora de campo — 1976 FC Phoenix Central FC (2026-03-15): awarded 3-0, Central forfeited
+- decidido fora de campo — Miscellaneous Police 1976 FC Phoenix (2026-04-06): awarded 0-0; match not played; clubs agreed
 

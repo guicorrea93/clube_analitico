@@ -7,7 +7,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1996-97-0149,Olimpia de Tegucigalpa,Dolmo Flores,10,,normal,RSSSF
 1996-97-0149,Olimpia de Tegucigalpa,Velasquez,25,,normal,RSSSF
 1996-97-0149,Olimpia de Tegucigalpa,Velasquez,62,,normal,RSSSF
-1996-97-0150,Olimpia de Tegucigalpa,Alex Pineda,5,,normal,RSSSF
 1997-apertura-0099,Real Maya,Nelson Rosales,40,,normal,RSSSF
 1997-apertura-0099,Real Maya,David Cárcamo,65,,normal,RSSSF
 1997-apertura-0099,Platense de Puerto Cortés,José Luis Piota,25,,normal,RSSSF
@@ -16,7 +15,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1997-apertura-0121,Motagua,Francisco Ramirez,21,,normal,RSSSF
 1997-apertura-0121,Motagua,Oscar Lagos,55,,normal,RSSSF
 1997-apertura-0121,Motagua,Amado Guevera,89,,normal,RSSSF
-1998-clausura-0123,Motagua,Juan Coello,19,,normal,RSSSF
 1999-0089,Olimpia de Tegucigalpa,Rudy Williams,75,,normal,RSSSF
 1999-0089,Real España,David Cárcamo,36,,normal,RSSSF
 1999-0102,Olimpia de Tegucigalpa,Denilson Costa,,,normal,RSSSF
@@ -596,8 +594,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-apertura-0093,Marathón,Emil Martinez,74,,normal,ESPN
 2007-apertura-0094,Motagua,Luis Rodas,43,,normal,ESPN
 2007-apertura-0094,Motagua,Amado Guevara,75,,normal,ESPN
-2007-apertura-0096,Marathón,Michael Brown,1,,normal,RSSSF
-2007-apertura-0096,Marathón,Eric Scott,78,,normal,RSSSF
+2007-apertura-0096,Marathón,Michel Brown,1,,normal,ESPN
+2007-apertura-0096,Marathón,Erick Bernard Scott,78,,normal,ESPN
 2008-clausura-0031,Vida,Nicolas Cardoza,27,,normal,ESPN
 2008-clausura-0031,Victoria,Abidan Solis,35,,normal,ESPN
 2008-clausura-0031,Victoria,Mauricio Weber,70,,normal,ESPN
@@ -731,6 +729,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-clausura-0094,Olimpia de Tegucigalpa,Luis Turcios,19,,normal,ESPN
 2008-clausura-0094,Motagua,Jocimar Nascimento,37,,normal,ESPN
 2008-clausura-0094,Olimpia de Tegucigalpa,Ramiro Brushi,44,,normal,ESPN
+2008-clausura-0095,Olimpia de Tegucigalpa,Danilo Turcios,33,,normal,ESPN
+2008-clausura-0095,Marathón,Andy Furtado,68,,normal,ESPN
+2008-clausura-0096,Olimpia de Tegucigalpa,Wilmer Velasquez,59,,penalti,ESPN
 2008-apertura-0001,Motagua,Ruben Rivera,25,,normal,ESPN
 2008-apertura-0001,Motagua,Oscar Torlacof,31,,normal,ESPN
 2008-apertura-0001,Motagua,Oscar Torlacof,46,,normal,ESPN
@@ -1345,6 +1346,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-apertura-0091,Real España,Maximo Lucas,31,,contra,ESPN
 2009-apertura-0091,Marathón,Guillermo Ramirez,48,,normal,ESPN
 2009-apertura-0092,Motagua,Sergio Diduch,41,,penalti,ESPN
+2009-apertura-0095,Olimpia de Tegucigalpa,Jaime Rosales,70,,normal,ESPN
+2009-apertura-0096,Marathón,Guillermo Ramirez,7,,normal,ESPN
+2009-apertura-0096,Marathón,Jerry Palacios,64,,normal,ESPN
 2010-clausura-0001,Vida,Jerry Bengtson,9,,normal,ESPN
 2010-clausura-0002,Victoria,Mauricio Copete,89,,normal,ESPN
 2010-clausura-0003,Platense de Puerto Cortés,Bany Lozano,41,,normal,ESPN
@@ -2062,6 +2066,22 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-clausura-0093,Motagua,Érick Andino,82,,normal,ESPN
 2016-clausura-0094,Real España,Claudio Cardozo,6,,penalti,ESPN
 2016-clausura-0094,Real España,Bryan Acosta,9,,normal,ESPN
+2016-clausura-0096,Real España,Claudio Cardozo,2,,normal,ESPN
+2016-clausura-0096,Real Sociedad de Tocoa,Jose Tobias,23,,penalti,ESPN
+2016-clausura-0096,Real Sociedad de Tocoa,Jose Tobias,56,,normal,ESPN
+2016-clausura-0096,Real España,Bryan Acosta,90,3,normal,ESPN
+2016-clausura-0097,Olimpia de Tegucigalpa,Carlos Costly,34,,normal,ESPN
+2016-clausura-0097,Olimpia de Tegucigalpa,Rommel Quioto,43,,normal,ESPN
+2016-clausura-0098,Real Sociedad de Tocoa,Henry Martín,3,,normal,ESPN
+2016-clausura-0098,Real Sociedad de Tocoa,Henry Martín,38,,normal,ESPN
+2016-clausura-0098,Real Sociedad de Tocoa,Marco Vega,65,,normal,ESPN
+2016-clausura-0099,Olimpia de Tegucigalpa,Alejandro de Groot Lopez,35,,normal,ESPN
+2016-clausura-0099,Olimpia de Tegucigalpa,Carlos Costly,67,,normal,ESPN
+2016-clausura-0099,Real Sociedad de Tocoa,Jerry Palacios,86,,penalti,ESPN
+2016-clausura-0100,Real Sociedad de Tocoa,Marco Vega,53,,normal,ESPN
+2016-clausura-0100,Olimpia de Tegucigalpa,Óscar Salas,70,,normal,ESPN
+2016-clausura-0100,Olimpia de Tegucigalpa,Carlos Solorzano,74,,contra,ESPN
+2016-clausura-0100,Olimpia de Tegucigalpa,Carlos Costly,90,2,normal,ESPN
 2016-apertura-0002,Platense de Puerto Cortés,Maylor Nunez,45,,normal,ESPN
 2016-apertura-0002,Platense de Puerto Cortés,Robi Norales,22,,normal,ESPN
 2016-apertura-0002,Marathón,Diego Reyes,26,,normal,ESPN

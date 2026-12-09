@@ -19,3 +19,10 @@ EXPLICACOES: dict[str, list[str]] = {
     "2002 Clausura": ["Atlético Balboa: os jogos da página somam 25 gols sofridos, a tabela publicada diz 24 (um placar da "
                       "página ou a tabela tem um gol a mais; fica como a página)"],
 }
+
+
+# Vice por outra fonte, onde a lista de campeões da RSSSF não tem ou erra (revisão de 03/12/2026): temporada -> (vice, fonte)
+VICES_OUTRAS_FONTES: dict[str, tuple[str, str]] = {
+    # SLV1-002: a lista diz "not determined"; a 2ª fase (Águila 8, FAS 6, Firpo 5) e as Wikipédias es e en dão o FAS
+    "1987/88": ("FAS", "RSSSF elsalhist (Second Stage Final Table) e Wikipédia es/en"),
+}

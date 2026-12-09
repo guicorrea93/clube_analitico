@@ -138,6 +138,14 @@ def _da_pagina(t, a0, a1, pagina, ini=0, fim=None, nome="", **kw) -> Edicao:
 _TAG = {"Ou": "Ouverture", "Cl": "Clôture", "Fe": "Fermeture", "Tr": "Troisième phase", "Sp": "Spécial"}
 
 
+# títulos que a lista da RSSSF ainda não tem, confirmados em duas fontes (D-30, resposta de 04/12/2026; HAI1-003):
+# temporada -> (campeão, vice, competição, fontes)
+TITULOS_OUTRAS_FONTES = {
+    "2025/26 Clôture": ("Violette AC", "Baltimore SC", "Championnat National",
+                        "Wikipédia en (Ligue Haïtienne, Previous winners: 2025–26 C Violette AC) e HaitiLibre (11/05/2026: Violette campeão da série de encerramento contra o Baltimore)"),
+}
+
+
 @lru_cache(maxsize=None)
 def lista() -> tuple[tuple[str, str, str, str], ...]:
     """haitichamp.html, seções "Coupe Vincent" e "Championnat National": (temporada, campeão, vice, competição). Torneio
@@ -173,6 +181,8 @@ def lista() -> tuple[tuple[str, str, str, str], ...]:
         camp, vice = (mm.group(1), mm.group(2)) if mm else (corpo, "")
         tira = lambda x: re.sub(r"\s*\[[^\]]*\]", "", x).strip()
         saida.append((t_, tira(camp), tira(vice), secao))
+    vistas = {x[0] for x in saida}
+    saida += [(t_, c, v, comp) for t_, (c, v, comp, _) in TITULOS_OUTRAS_FONTES.items() if t_ not in vistas]
     return tuple(saida)
 
 
@@ -237,7 +247,9 @@ for _t, _c, _v, _comp in lista():
     _sc = "torneio abandonado, sem campeão; a classificação é a tabela do momento" if not _c else ""
     if _t not in TORNEIOS or not (PASTA_DADOS / "rsssf" / f"{TORNEIOS[_t][0]}.html").exists():
         EDICOES.append(_e(_t, _a0, _a1, [], _nome, sem_campeao=_sc,
-                          obs="sem página da RSSSF: só o campeão e o vice da lista" if _comp != "Coupe Vincent" else
+                          obs=f"a RSSSF ainda não tem o torneio: campeão e vice por {TITULOS_OUTRAS_FONTES[_t][3]}"
+                              if _t in TITULOS_OUTRAS_FONTES else
+                              "sem página da RSSSF: só o campeão e o vice da lista" if _comp != "Coupe Vincent" else
                               "Coupe Vincent (campeonato nacional entre os campeões regionais): a RSSSF só tem o campeão"))
         continue
     _pg, _i, _f = _trecho(*TORNEIOS[_t])

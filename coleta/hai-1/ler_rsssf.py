@@ -27,6 +27,9 @@ PASTA = PASTA_DADOS / "rsssf"
 # fases reconhecidas pelo título (a primeira que casa vale); vale para todas as edições
 # fim de título de fase: a linha inteira (a nota que quebra a linha não vale)
 _FIM = r"\s*:?\s*(\[[^\]]*\])?$"
+# Edições cujas datas não estão no começo da temporada: o terceiro turno de 2005/06 foi jogado todo em 2006 (HAI1-001)
+_ANOS_DAS_DATAS = {"2005/06 Troisième phase": (2006, 2006)}
+
 FASES = [
     # Haiti: fases dos torneios ("Ouverture Regular Stage", "Clôture Playoff", "Regular Phase"); "Phase des Groups" fica de fora:
     # aparece de novo dentro da "Championship Playoff" (2024, 2025) e não pode voltar à fase regular
@@ -332,7 +335,7 @@ def tabelas_texto(pagina: str, ini: int, fim: int) -> list[rsssf_concacaf.Tabela
         corpo = re.sub(r"^\s*\d{1,2}\s*\.\s*", "", s).strip()
         corpo = re.split(r"\s\.\d{3}\b|\s\d\.\d{2}\b", corpo)[0]          # aproveitamento e público
         corpo = re.sub(r"(\d{1,3})\s*-\s*(\d{1,3})", r"\1 \2", corpo)   # "57-35"
-        m = re.match(r"^([A-Za-zÀ-ÿ&'’./()\- ]*?[A-Za-zÀ-ÿ.)])\s*((?:\d{1,3}\s*){4,12})(.*)$", corpo)
+        m = rsssf_concacaf.nome_e_numeros(corpo, cols, s)   # nome com número, posição sem ponto, soma errada (revisão de 03/12)
         if not m or re.match(r"^(Round|Bye|Playoff|CHAMPION|Semi|Final|Div|Conf|Soccer Bowl)", st, re.I):
             if not re.match(r"^[-=_\s]+$", st):
                 tab = None
@@ -349,13 +352,14 @@ def tabelas_texto(pagina: str, ini: int, fim: int) -> list[rsssf_concacaf.Tabela
             continue
         r = dict(zip(cs, nums))
         e_ = r.get("e", 0) + r.get("ws", 0) + r.get("ls", 0)
-        if r["v"] + e_ + r["d"] != r["j"]:
+        if r["v"] + e_ + r["d"] != r["j"] and not m.soma_aceita:
             continue
         nome = re.sub(r"\s+", " ", m.group(1)).strip(" .")
         if re.match(r"^(no|team|pos|gp|g)$", nome, re.I) or len(nome) < 2:
             continue
         mc = re.search(r"\[([^\]]+)\]", m.group(3) or "")
-        linha = {"pos": None, "nome": nome, "cidade": mc.group(1) if mc else None, "j": r["j"], "v": r["v"], "e": e_, "d": r["d"],
+        linha = {"pos": int(mp_.group(1)) if (mp_ := re.match(r"^\s*(\d{1,3})\s*[.)]", s)) else None,   # posição da página (SUR1-001)
+                 "nome": nome, "cidade": mc.group(1) if mc else None, "j": r["j"], "v": r["v"], "e": e_, "d": r["d"],
                  "gp": r.get("gp"), "gc": r.get("gc"), "pts": r.get("pts"), "obs": (m.group(3) or "").strip()}
         if re.search(r"head-to-head", grupo, re.I):   # confronto entre os canadenses (2020): não é classificação
             continue
@@ -387,7 +391,8 @@ def ler(e: Edicao) -> tuple[list[rsssf_concacaf.Jogo], list[rsssf_concacaf.Tabel
                 voltas[i] = (m.group(6), m.group(1), int(m.group(5)), int(m.group(4)))
             else:
                 trecho.append(l)
-        j, t = rsssf_concacaf.ler(trecho, e.ano_inicio, e.ano_fim, fases=e.fases + FASES)
+        a0, a1 = _ANOS_DAS_DATAS.get(e.temporada, (e.ano_inicio, e.ano_fim))
+        j, t = rsssf_concacaf.ler(trecho, a0, a1, fases=e.fases + FASES)
         if pagina == "csl":   # os playoffs só pelo leitor próprio (o comum lia errado as linhas com pênaltis)
             po = playoffs_csl(ls, ini, fim)
             j = [x for x in j if x.linha not in {y.linha for y in po}] + po

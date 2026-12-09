@@ -1169,12 +1169,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0160,Sporting Kansas City,Chris Klein,72,,normal,ESPN
 2003-0160,San Jose Earthquakes,Brian Mullan,83,,normal,ESPN
 2003-0160,San Jose Earthquakes,Landon Donovan,117,,normal,ESPN
-2003-0161,Chicago Fire,DaMarcus Beasley,49,,normal,RSSSF
-2003-0161,Chicago Fire,Chris Roner,54,,contra,RSSSF
-2003-0161,San Jose Earthquakes,Ronnie Ekelund,5,,normal,RSSSF
-2003-0161,San Jose Earthquakes,Landon Donovan,38,,normal,RSSSF
-2003-0161,San Jose Earthquakes,Landon Donovan,71,,normal,RSSSF
-2003-0161,San Jose Earthquakes,Richard Mulrooney,50,,normal,RSSSF
+2003-0161,San Jose Earthquakes,Ronnie Ekelund,5,,normal,ESPN
+2003-0161,San Jose Earthquakes,Landon Donovan,38,,normal,ESPN
+2003-0161,Chicago Fire,DaMarcus Beasley,49,,normal,ESPN
+2003-0161,San Jose Earthquakes,Richard Mulrooney,50,,normal,ESPN
+2003-0161,Chicago Fire,Chris Roner,54,,contra,ESPN
+2003-0161,San Jose Earthquakes,Landon Donovan,71,,normal,ESPN
 2004-0001,DC United,Jaime Moreno,12,,normal,ESPN
 2004-0001,San Jose Earthquakes,Ronnie Ekelund,19,,penalti,ESPN
 2004-0001,DC United,Alecko Eskandarian,39,,normal,ESPN
@@ -3090,9 +3090,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0204,New England Revolution,Taylor Twellman,38,,normal,ESPN
 2007-0205,Houston Dynamo,Nate Jaqua,35,,normal,ESPN
 2007-0205,Houston Dynamo,Dwayne De Rosario,81,,normal,ESPN
-2007-0206,New England Revolution,Taylor Twellman,20,,normal,RSSSF
-2007-0206,Houston Dynamo,Joseph Ngwenya,61,,normal,RSSSF
-2007-0206,Houston Dynamo,Dwayne DeRosario,74,,normal,RSSSF
+2007-0206,New England Revolution,Taylor Twellman,20,,normal,ESPN
+2007-0206,Houston Dynamo,Joseph Ngwenya,61,,normal,ESPN
+2007-0206,Houston Dynamo,Dwayne De Rosario,74,,normal,ESPN
 2008-0001,Colorado Rapids,Terry Cooke,10,,normal,ESPN
 2008-0001,Colorado Rapids,Christian Gomez,58,,penalti,ESPN
 2008-0001,Colorado Rapids,Omar Cummings,66,,normal,ESPN
@@ -5725,6 +5725,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0318,Real Salt Lake,Álvaro Saborío,25,,normal,ESPN
 2011-0318,Los Angeles Galaxy,Mike Magee,58,,normal,ESPN
 2011-0318,Los Angeles Galaxy,Robbie Keane,68,,normal,ESPN
+2011-0319,Los Angeles Galaxy,Landon Donovan,72,,normal,ESPN
 2012-0001,Colorado Rapids,Drew Moor,44,,normal,ESPN
 2012-0001,Colorado Rapids,Quincy Amarikwa,89,,normal,ESPN
 2012-0002,Vancouver Whitecaps,Sébastien Le Toux,4,,normal,ESPN
@@ -6598,6 +6599,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0337,Seattle Sounders,Eddie Johnson,12,,normal,ESPN
 2012-0337,Seattle Sounders,Zach Scott,57,,normal,ESPN
 2012-0337,Los Angeles Galaxy,Robbie Keane,68,,penalti,ESPN
+2012-0338,Houston Dynamo,Calen Carr,44,,normal,ESPN
+2012-0338,Los Angeles Galaxy,Omar González,60,,normal,ESPN
+2012-0338,Los Angeles Galaxy,Landon Donovan,65,,penalti,ESPN
+2012-0338,Los Angeles Galaxy,Robbie Keane,90,4,penalti,ESPN
 2013-0001,Philadelphia Union,Sébastien Le Toux,17,,normal,ESPN
 2013-0001,Sporting Kansas City,Graham Zusi,41,,normal,ESPN
 2013-0001,Sporting Kansas City,Oriol Rosell,66,,normal,ESPN
@@ -7473,12 +7478,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0333,Portland Timbers,Mamadou Danso,47,,normal,ESPN
 2013-0333,Seattle Sounders,DeAndre Yedlin,74,,normal,ESPN
 2013-0333,Seattle Sounders,Eddie Johnson,76,,normal,ESPN
+2013-0335,Houston Dynamo,Boniek García,3,,normal,ESPN
+2013-0335,Sporting Kansas City,C.J. Sapong,14,,normal,ESPN
+2013-0335,Sporting Kansas City,Dom Dwyer,63,,normal,ESPN
 2013-0336,Portland Timbers,Will Johnson,14,,normal,ESPN
 2013-0336,Real Salt Lake,Chris Schuler,35,,normal,ESPN
 2013-0336,Real Salt Lake,Robbie Findley,41,,normal,ESPN
 2013-0336,Real Salt Lake,Devon Sandoval,48,,normal,ESPN
 2013-0336,Real Salt Lake,Javier Morales,82,,normal,ESPN
 2013-0336,Portland Timbers,Frédéric Piquionne,90,4,normal,ESPN
+2013-0337,Real Salt Lake,Robbie Findley,29,,normal,ESPN
 2014-0001,Seattle Sounders,Chad Barrett,90,4,normal,ESPN
 2014-0002,Columbus Crew,Jairo Arrieta,18,,normal,ESPN
 2014-0002,Columbus Crew,Federico Higuaín,27,,penalti,ESPN
@@ -8425,6 +8434,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0332,Los Angeles Galaxy,Landon Donovan,54,,normal,ESPN
 2014-0332,Los Angeles Galaxy,Marcelo Sarvas,63,,normal,ESPN
 2014-0332,Los Angeles Galaxy,Landon Donovan,72,,normal,ESPN
+2014-0334,New England Revolution,Teal Bunbury,17,,normal,ESPN
+2014-0334,New York Red Bulls,Bradley Wright-Phillips,27,,normal,ESPN
+2014-0334,New England Revolution,Jermaine Jones,85,,normal,ESPN
+2014-0335,New York Red Bulls,Tim Cahill,26,,normal,ESPN
+2014-0335,New England Revolution,Charlie Davies,41,,normal,ESPN
+2014-0335,New York Red Bulls,Péguy Luyindula,52,,normal,ESPN
+2014-0335,New England Revolution,Charlie Davies,70,,normal,ESPN
+2014-0336,Los Angeles Galaxy,Marcelo Sarvas,52,,normal,ESPN
+2014-0337,Seattle Sounders,Brad Evans,26,,normal,ESPN
+2014-0337,Seattle Sounders,Clint Dempsey,32,,normal,ESPN
+2014-0337,Los Angeles Galaxy,Juninho,54,,normal,ESPN
 2014-0338,Los Angeles Galaxy,Gyasi Zardes,52,,normal,ESPN
 2014-0338,New England Revolution,Chris Tierney,79,,normal,ESPN
 2014-0338,Los Angeles Galaxy,Robbie Keane,111,,normal,ESPN
@@ -9385,6 +9405,20 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0350,Columbus Crew,Kei Kamara,111,,normal,ESPN
 2015-0352,Portland Timbers,Fanendo Adi,31,,normal,ESPN
 2015-0352,Portland Timbers,Diego Chará,90,4,normal,ESPN
+2015-0353,Columbus Crew,Justin Meram,1,,normal,ESPN
+2015-0353,Columbus Crew,Kei Kamara,85,,normal,ESPN
+2015-0354,Portland Timbers,Liam Ridgewell,23,,normal,ESPN
+2015-0354,Portland Timbers,Dairon Asprilla,53,,normal,ESPN
+2015-0354,FC Dallas,David Texeira,62,,normal,ESPN
+2015-0354,Portland Timbers,Nat Borchers,90,1,normal,ESPN
+2015-0355,Portland Timbers,Fanendo Adi,54,,normal,ESPN
+2015-0355,FC Dallas,Ryan Hollingshead,68,,normal,ESPN
+2015-0355,FC Dallas,Blas Pérez,73,,normal,ESPN
+2015-0355,Portland Timbers,Lucas Melano,90,5,normal,ESPN
+2015-0356,New York Red Bulls,Anatole Abang,90,3,normal,ESPN
+2015-0357,Portland Timbers,Diego Valeri,1,,normal,ESPN
+2015-0357,Portland Timbers,Rodney Wallace,7,,normal,ESPN
+2015-0357,Columbus Crew,Kei Kamara,18,,normal,ESPN
 2016-0001,Toronto FC,Sebastian Giovinco,82,,penalti,ESPN
 2016-0001,Toronto FC,Mark Delgado,90,1,normal,ESPN
 2016-0002,New York City FC,Thomas McNamara,10,,normal,ESPN
@@ -10374,6 +10408,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0352,FC Dallas,Tesho Akindele,25,,normal,ESPN
 2016-0352,Seattle Sounders,Nicolás Lodeiro,54,,normal,ESPN
 2016-0352,FC Dallas,Maximiliano Urruti,56,,normal,ESPN
+2016-0353,Colorado Rapids,Kevin Doyle,13,,normal,ESPN
+2016-0353,Seattle Sounders,Jordan Morris,19,,normal,ESPN
+2016-0353,Seattle Sounders,Nicolás Lodeiro,61,,penalti,ESPN
+2016-0354,CF Montréal,Dominic Oduro,10,,normal,ESPN
+2016-0354,CF Montréal,Matteo Mancosu,12,,normal,ESPN
+2016-0354,CF Montréal,Ambroise Oyongo,53,,normal,ESPN
+2016-0354,Toronto FC,Jozy Altidore,68,,normal,ESPN
+2016-0354,Toronto FC,Michael Bradley,73,,normal,ESPN
 2016-0355,Seattle Sounders,Jordan Morris,56,,normal,ESPN
 2016-0356,CF Montréal,Dominic Oduro,24,,normal,ESPN
 2016-0356,Toronto FC,Armando Cooper,37,,normal,ESPN
@@ -11518,6 +11560,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0386,Portland Timbers,Dairon Asprilla,39,,normal,ESPN
 2017-0386,Houston Dynamo,Dylan Remick,43,,normal,ESPN
 2017-0386,Houston Dynamo,Mauro Manotas,77,,normal,ESPN
+2017-0388,Seattle Sounders,Gustav Svensson,11,,normal,ESPN
+2017-0388,Seattle Sounders,Will Bruin,42,,normal,ESPN
 2017-0389,Toronto FC,Jozy Altidore,60,,normal,ESPN
 2017-0390,Seattle Sounders,Víctor Rodríguez,22,,normal,ESPN
 2017-0390,Seattle Sounders,Clint Dempsey,57,,normal,ESPN
@@ -12803,8 +12847,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0403,Sporting Kansas City,Ilie Sánchez,67,,penalti,ESPN
 2018-0403,Real Salt Lake,Damir Kreilach,72,,normal,ESPN
 2018-0403,Sporting Kansas City,Dániel Sallói,90,7,normal,ESPN
-2018-0408,Atlanta United,Josef Martínez,39,,normal,RSSSF
-2018-0408,Atlanta United,Franco Escobar,54,,normal,RSSSF
+2018-0404,Atlanta United,Josef Martínez,32,,normal,ESPN
+2018-0404,Atlanta United,Franco Escobar,71,,normal,ESPN
+2018-0404,Atlanta United,Héctor Villalba,90,5,normal,ESPN
+2018-0406,New York Red Bulls,Tim Parker,90,4,normal,ESPN
+2018-0407,Sporting Kansas City,Dániel Sallói,20,,normal,ESPN
+2018-0407,Portland Timbers,Sebastián Blanco,52,,normal,ESPN
+2018-0407,Portland Timbers,Diego Valeri,61,,normal,ESPN
+2018-0407,Sporting Kansas City,Gerso,81,,normal,ESPN
+2018-0407,Portland Timbers,Diego Valeri,90,9,normal,ESPN
+2018-0408,Atlanta United,Josef Martínez,39,,normal,ESPN
+2018-0408,Atlanta United,Franco Escobar,54,,normal,ESPN
 2019-0001,Toronto FC,Michael Bradley,45,3,normal,ESPN
 2019-0001,Toronto FC,Michael Bradley,62,,normal,ESPN
 2019-0001,Philadelphia Union,Marco Fabián,73,,penalti,ESPN
@@ -14095,6 +14148,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0420,Atlanta United,Julian Gressel,4,,normal,ESPN
 2019-0420,Toronto FC,Nicolas Benezet,14,,normal,ESPN
 2019-0420,Toronto FC,Nick DeLeon,78,,normal,ESPN
+2019-0421,Seattle Sounders,Kelvin Leerdam,57,,normal,ESPN
+2019-0421,Seattle Sounders,Víctor Rodríguez,76,,normal,ESPN
+2019-0421,Seattle Sounders,Raúl Ruidíaz,90,,normal,ESPN
+2019-0421,Toronto FC,Jozy Altidore,90,3,normal,ESPN
 2020-0001,DC United,Russell Canouse,60,,normal,ESPN
 2020-0001,Colorado Rapids,Kei Kamara,67,,normal,ESPN
 2020-0001,Colorado Rapids,Jonathan Lewis,90,2,normal,ESPN
@@ -14929,6 +14986,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0292,Colorado Rapids,Younes Namli,61,,normal,ESPN
 2020-0292,Houston Dynamo,Mauro Manotas,69,,normal,ESPN
 2020-0292,Colorado Rapids,Diego Rubio,90,3,normal,ESPN
+2020-0293,New England Revolution,Carles Gil,38,,normal,ESPN
+2020-0293,CF Montréal,Romell Quioto,61,,normal,ESPN
+2020-0293,New England Revolution,Gustavo Bou,90,5,normal,ESPN
+2020-0294,Nashville SC,Randall Leal,14,,normal,ESPN
+2020-0294,Nashville SC,Hany Mukhtar,24,,penalti,ESPN
+2020-0294,Nashville SC,Dax McCarty,57,,normal,ESPN
 2020-0296,Minnesota United,Kevin Molino,22,,normal,ESPN
 2020-0296,Minnesota United,Robin Lod,54,,normal,ESPN
 2020-0296,Minnesota United,Kevin Molino,79,,normal,ESPN
@@ -19122,6 +19185,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0515,St. Louis City SC,Célio Pompeu,86,,normal,ESPN
 2023-0516,Los Angeles FC,Denis Bouanga,24,,penalti,ESPN
 2023-0519,Seattle Sounders,Albert Rusnák,36,,normal,ESPN
+2023-0522,Columbus Crew,Christian Ramírez,93,,normal,ESPN
+2023-0522,Columbus Crew,Cucho Hernández,118,,normal,ESPN
+2023-0523,FC Cincinnati,Yerson Mosquera,90,4,normal,ESPN
+2023-0524,Houston Dynamo,Franco Escobar,39,,normal,ESPN
+2023-0525,Los Angeles FC,Denis Bouanga,30,,normal,ESPN
+2023-0526,FC Cincinnati,Brandon Vázquez,14,,normal,ESPN
+2023-0526,FC Cincinnati,Luciano Acosta,45,3,normal,ESPN
+2023-0526,Columbus Crew,Alvas Powell,75,,contra,ESPN
+2023-0526,Columbus Crew,Diego Rossi,86,,normal,ESPN
+2023-0526,Columbus Crew,Christian Ramírez,115,,normal,ESPN
+2023-0527,Los Angeles FC,Ryan Hollingshead,44,,normal,ESPN
+2023-0527,Los Angeles FC,Franco Escobar,80,,contra,ESPN
+2023-0528,Columbus Crew,Cucho Hernández,33,,penalti,ESPN
+2023-0528,Columbus Crew,Yaw Yeboah,37,,normal,ESPN
+2023-0528,Los Angeles FC,Denis Bouanga,74,,normal,ESPN
 2024-0001,Inter Miami,Robert Taylor,39,,normal,ESPN
 2024-0001,Inter Miami,Diego Gómez,83,,normal,ESPN
 2024-0002,Columbus Crew,Cucho Hernández,27,,normal,ESPN
@@ -20726,6 +20804,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0520,Los Angeles Galaxy,Dejan Joveljic,89,,normal,ESPN
 2024-0521,New York Red Bulls,Andrés Reyes,47,,normal,ESPN
 2024-0522,Los Angeles Galaxy,Dejan Joveljic,85,,normal,ESPN
+2024-0523,Los Angeles Galaxy,Joseph Paintsil,9,,normal,ESPN
+2024-0523,Los Angeles Galaxy,Dejan Joveljic,13,,normal,ESPN
+2024-0523,New York Red Bulls,Sean Nealis,28,,normal,ESPN
 2025-0001,Los Angeles FC,Jeremy Ebobisse,78,,normal,ESPN
 2025-0002,Atlanta United,Emmanuel Latte Lath,41,,normal,ESPN
 2025-0002,CF Montréal,Nathan Saliba,47,,normal,ESPN
@@ -22315,6 +22396,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0533,San Diego FC,Amahl Pellegrino,17,,normal,ESPN
 2025-0533,San Diego FC,Amahl Pellegrino,53,,normal,ESPN
 2025-0533,San Diego FC,Anders Dreyer,79,,normal,ESPN
+2025-0534,Inter Miami,Lionel Messi,19,,normal,ESPN
+2025-0534,Inter Miami,Mateo Silvetti,57,,normal,ESPN
+2025-0534,Inter Miami,Tadeo Allende,62,,normal,ESPN
+2025-0534,Inter Miami,Tadeo Allende,74,,normal,ESPN
+2025-0535,New York City FC,Maxi Morález,27,,normal,ESPN
 2025-0537,San Diego FC,Anders Dreyer,72,,normal,ESPN
 2025-0538,Inter Miami,Tadeo Allende,14,,normal,ESPN
 2025-0538,Inter Miami,Tadeo Allende,23,,normal,ESPN
@@ -22326,3 +22412,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0539,Vancouver Whitecaps,Pablo Sisniega,11,,contra,ESPN
 2025-0539,Vancouver Whitecaps,Brian White,45,2,normal,ESPN
 2025-0539,San Diego FC,Hirving Lozano,60,,normal,ESPN
+2025-0540,Inter Miami,Édier Ocampo,8,,contra,ESPN
+2025-0540,Vancouver Whitecaps,Ali Ahmed,60,,normal,ESPN
+2025-0540,Inter Miami,Rodrigo De Paul,71,,normal,ESPN
+2025-0540,Inter Miami,Tadeo Allende,90,6,normal,ESPN

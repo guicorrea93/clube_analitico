@@ -18,17 +18,17 @@ Gerado por `python coleta/usa-1/importar.py`. Pacote em `data/coleta/usa-1/pacot
 
 | Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|
-| 1921/22 | 7 | 0 (0) | 0 | 0 | 0 / 0 | Bethlehem Steel | RSSSF (asli) |
-| 1922/23 | 7 | 0 (0) | 0 | 0 | 0 / 0 | J&P Coats | RSSSF (asli) |
+| 1921/22 | 8 | 0 (0) | 0 | 0 | 0 / 0 | Bethlehem Steel | RSSSF (asli) |
+| 1922/23 | 8 | 0 (0) | 0 | 0 | 0 / 0 | J&P Coats | RSSSF (asli) |
 | 1923/24 | 8 | 0 (0) | 0 | 0 | 0 / 0 | Fall River Marksmen | RSSSF (asli) |
 | 1924/25 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Fall River Marksmen | RSSSF (asli) |
-| 1925/26 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Fall River Marksmen | RSSSF (asli) |
-| 1926/27 | 11 | 0 (0) | 0 | 0 | 0 / 0 | Bethlehem Steel | RSSSF (asli) |
+| 1925/26 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Fall River Marksmen | RSSSF (asli) |
+| 1926/27 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Bethlehem Steel | RSSSF (asli) |
 | 1927/28 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Boston Wonder Workers | RSSSF (asli) |
 | 1928/29 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Fall River Marksmen | RSSSF (asli) |
 | 1929 | 9 | 0 (0) | 0 | 0 | 0 / 0 | Fall River Marksmen | RSSSF (asli) |
-| 1929/30 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Fall River Marksmen | RSSSF (asli) |
-| 1930 | 8 | 0 (0) | 0 | 0 | 0 / 0 | Fall River Marksmen | RSSSF (asli) |
+| 1929/30 | 11 | 0 (0) | 0 | 0 | 0 / 0 | Fall River Marksmen | RSSSF (asli) |
+| 1930 | 9 | 0 (0) | 0 | 0 | 0 / 0 | Fall River Marksmen | RSSSF (asli) |
 | 1931 | 10 | 0 (0) | 0 | 0 | 0 / 0 | New York Giants | RSSSF (asli) |
 | 1932 | 7 | 0 (0) | 0 | 0 | 0 / 0 | New Bedford Whalers | RSSSF (asli) |
 | 1932/33 | 11 | 0 (0) | 0 | 0 | 0 / 0 | Fall River FC | RSSSF (asli) |
@@ -51,36 +51,36 @@ Gerado por `python coleta/usa-1/importar.py`. Pacote em `data/coleta/usa-1/pacot
 | 1982 | 14 | 0 (0) | 0 | 0 | 0 / 0 | New York Cosmos | RSSSF (nasl) |
 | 1983 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Tulsa Roughnecks | RSSSF (nasl) |
 | 1984 | 9 | 0 (0) | 0 | 0 | 0 / 0 | Chicago Sting | RSSSF (nasl) |
-| 1996 | 10 | 177 (177) | 592 | 570 | 2 / 0 | DC United | RSSSF (usa96) |
+| 1996 | 10 | 177 (177) | 592 | 570 | 2 / 0 | DC United | RSSSF (usa96 + jogos da fase final) |
 | 1997 | 10 | 0 (0) | 0 | 0 | 0 / 0 | DC United | RSSSF (usa97) |
 | 1998 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Chicago Fire | RSSSF (usa98) |
 | 1999 | 12 | 208 (208) | 598 | 2 | 0 / 0 | DC United | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2000 | 12 | 210 (210) | 660 | 147 | 3 / 0 | Sporting Kansas City | RSSSF (usa00) |
-| 2001 | 12 | 186 (186) | 567 | 0 | 3 / 0 | San Jose Earthquakes | RSSSF (usa01) |
+| 2000 | 12 | 210 (210) | 660 | 147 | 3 / 0 | Sporting Kansas City | RSSSF (usa00 + jogos da fase final) |
+| 2001 | 12 | 186 (186) | 567 | 0 | 3 / 0 | San Jose Earthquakes | RSSSF (usa01 + jogos da fase final) |
 | 2002 | 10 | 157 (157) | 472 | 0 | 0 / 0 | Los Angeles Galaxy | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2003 | 10 | 161 (161) | 466 | 457 | 2 / 0 | San Jose Earthquakes | RSSSF (usa03) |
-| 2004 | 10 | 159 (159) | 413 | 405 | 1 / 1 | DC United | RSSSF (usa04) |
-| 2005 | 12 | 203 (203) | 574 | 574 | 2 / 0 | Los Angeles Galaxy | RSSSF (usa05) |
-| 2006 | 12 | 203 (203) | 530 | 439 | 2 / 0 | Houston Dynamo | RSSSF (usa06) |
-| 2007 | 13 | 206 (206) | 537 | 500 | 2 / 0 | Houston Dynamo | RSSSF (usa07) |
-| 2008 | 14 | 222 (222) | 616 | 609 | 2 / 0 | Columbus Crew | RSSSF (usa08) |
-| 2009 | 15 | 236 (236) | 592 | 590 | 2 / 0 | Real Salt Lake | RSSSF (usa09) |
-| 2010 | 16 | 251 (251) | 616 | 616 | 2 / 0 | Colorado Rapids | RSSSF (usa2010) |
-| 2011 | 18 | 319 (319) | 818 | 817 | 2 / 0 | Los Angeles Galaxy | RSSSF (usa2011) |
-| 2012 | 19 | 338 (338) | 888 | 873 | 2 / 0 | Los Angeles Galaxy | RSSSF (usa2012) |
-| 2013 | 19 | 338 (338) | 887 | 881 | 2 / 0 | Sporting Kansas City | RSSSF (usa2013) |
-| 2014 | 19 | 338 (338) | 966 | 949 | 2 / 0 | Los Angeles Galaxy | RSSSF (usa2014) |
-| 2015 | 20 | 357 (357) | 983 | 957 | 2 / 0 | Portland Timbers | RSSSF (usa2015) |
-| 2016 | 20 | 357 (357) | 1006 | 997 | 2 / 0 | Seattle Sounders | RSSSF (usa2016) |
-| 2017 | 22 | 391 (391) | 1144 | 1142 | 2 / 0 | Toronto FC | RSSSF (usa2017) |
-| 2018 | 23 | 408 (408) | 1299 | 1281 | 2 / 0 | Atlanta United | RSSSF (usa2018) |
-| 2019 | 24 | 421 (421) | 1294 | 1290 | 2 / 0 | Seattle Sounders | RSSSF (usa2019) |
-| 2020 | 26 | 309 (309) | 885 | 868 | 2 / 0 | Columbus Crew | RSSSF (usa2020) |
-| 2021 | 27 | 472 (472) | 1313 | 1305 | 2 / 0 | New York City FC | RSSSF (usa2021) |
-| 2022 | 28 | 490 (490) | 1450 | 1438 | 2 / 0 | Los Angeles FC | RSSSF (usa2022) |
-| 2023 | 29 | 528 (528) | 1437 | 1416 | 2 / 0 | Columbus Crew | RSSSF (usa2023) |
-| 2024 | 29 | 523 (523) | 1626 | 1604 | 2 / 0 | Los Angeles Galaxy | RSSSF (usa2024) |
-| 2025 | 30 | 540 (540) | 1629 | 1600 | 2 / 0 | Inter Miami | RSSSF (usa2025) |
+| 2003 | 10 | 161 (161) | 466 | 457 | 2 / 0 | San Jose Earthquakes | RSSSF (usa03 + jogos da fase final) |
+| 2004 | 10 | 159 (159) | 413 | 405 | 1 / 1 | DC United | RSSSF (usa04 + jogos da fase final) |
+| 2005 | 12 | 203 (203) | 574 | 574 | 2 / 0 | Los Angeles Galaxy | RSSSF (usa05 + jogos da fase final) |
+| 2006 | 12 | 203 (203) | 530 | 439 | 2 / 0 | Houston Dynamo | RSSSF (usa06 + jogos da fase final) |
+| 2007 | 13 | 206 (206) | 537 | 500 | 2 / 0 | Houston Dynamo | RSSSF (usa07 + jogos da fase final) |
+| 2008 | 14 | 222 (222) | 616 | 609 | 2 / 0 | Columbus Crew | RSSSF (usa08 + jogos da fase final) |
+| 2009 | 15 | 236 (236) | 592 | 590 | 2 / 0 | Real Salt Lake | RSSSF (usa09 + jogos da fase final) |
+| 2010 | 16 | 251 (251) | 616 | 616 | 2 / 0 | Colorado Rapids | RSSSF (usa2010 + jogos da fase final) |
+| 2011 | 18 | 319 (319) | 818 | 818 | 2 / 0 | Los Angeles Galaxy | RSSSF (usa2011 + jogos da fase final) |
+| 2012 | 19 | 338 (338) | 888 | 877 | 2 / 0 | Los Angeles Galaxy | RSSSF (usa2012 + jogos da fase final) |
+| 2013 | 19 | 338 (338) | 887 | 885 | 2 / 0 | Sporting Kansas City | RSSSF (usa2013 + jogos da fase final) |
+| 2014 | 19 | 338 (338) | 966 | 960 | 2 / 0 | Los Angeles Galaxy | RSSSF (usa2014 + jogos da fase final) |
+| 2015 | 20 | 357 (357) | 983 | 971 | 2 / 0 | Portland Timbers | RSSSF (usa2015 + jogos da fase final) |
+| 2016 | 20 | 357 (357) | 1006 | 1005 | 2 / 0 | Seattle Sounders | RSSSF (usa2016 + jogos da fase final) |
+| 2017 | 22 | 391 (391) | 1144 | 1144 | 2 / 0 | Toronto FC | RSSSF (usa2017 + jogos da fase final) |
+| 2018 | 23 | 408 (408) | 1299 | 1290 | 2 / 0 | Atlanta United | RSSSF (usa2018 + jogos da fase final) |
+| 2019 | 24 | 421 (421) | 1294 | 1294 | 2 / 0 | Seattle Sounders | RSSSF (usa2019 + jogos da fase final) |
+| 2020 | 26 | 309 (309) | 885 | 874 | 2 / 0 | Columbus Crew | RSSSF (usa2020 + jogos da fase final) |
+| 2021 | 27 | 472 (472) | 1313 | 1305 | 2 / 0 | New York City FC | RSSSF (usa2021 + jogos da fase final) |
+| 2022 | 28 | 490 (490) | 1450 | 1438 | 2 / 0 | Los Angeles FC | RSSSF (usa2022 + jogos da fase final) |
+| 2023 | 29 | 528 (528) | 1437 | 1431 | 2 / 0 | Columbus Crew | RSSSF (usa2023 + jogos da fase final) |
+| 2024 | 29 | 523 (523) | 1626 | 1607 | 2 / 0 | Los Angeles Galaxy | RSSSF (usa2024 + jogos da fase final) |
+| 2025 | 30 | 540 (540) | 1629 | 1609 | 2 / 0 | Inter Miami | RSSSF (usa2025 + jogos da fase final) |
 
 ## Conferência e correções, edição a edição
 
@@ -252,11 +252,11 @@ Gerado por `python coleta/usa-1/importar.py`. Pacote em `data/coleta/usa-1/pacot
 
 ### 2002
 
-- ESPN: 108 jogos casados
+- ESPN: 109 jogos casados
 
 ### 2003
 
-- ESPN: 159 jogos casados
+- ESPN: 160 jogos casados
 
 ### 2004
 
@@ -273,11 +273,11 @@ Gerado por `python coleta/usa-1/importar.py`. Pacote em `data/coleta/usa-1/pacot
 
 ### 2006
 
-- ESPN: 202 jogos casados
+- ESPN: 203 jogos casados
 
 ### 2007
 
-- ESPN: 204 jogos casados
+- ESPN: 205 jogos casados
 
 ### 2008
 
@@ -295,62 +295,62 @@ Gerado por `python coleta/usa-1/importar.py`. Pacote em `data/coleta/usa-1/pacot
 ### 2011
 
 - fase regular da ESPN (a página da RSSSF só tem as tabelas)
-- ESPN: 318 jogos casados
+- ESPN: 319 jogos casados
 - linha lida como jogo e descartada (clube não reconhecido): espn:326602 «MLS All-Stars x Manchester United»
 
 ### 2012
 
 - fase regular da ESPN (a página da RSSSF só tem as tabelas)
-- ESPN: 337 jogos casados
+- ESPN: 338 jogos casados
 - linha lida como jogo e descartada (clube não reconhecido): espn:349922 «MLS All-Stars x Chelsea»
 
 ### 2013
 
-- ESPN: 336 jogos casados
+- ESPN: 338 jogos casados
 
 ### 2014
 
-- ESPN: 334 jogos casados
+- ESPN: 338 jogos casados
 
 ### 2015
 
-- ESPN: 352 jogos casados
+- ESPN: 357 jogos casados
 
 ### 2016
 
-- ESPN: 355 jogos casados
+- ESPN: 357 jogos casados
 
 ### 2017
 
-- ESPN: 389 jogos casados
+- ESPN: 391 jogos casados
 
 ### 2018
 
-- ESPN: 403 jogos casados
+- ESPN: 408 jogos casados
 
 ### 2019
 
-- ESPN: 420 jogos casados
+- ESPN: 421 jogos casados
 
 ### 2020
 
 - a temporada parou em março (pandemia) e voltou com o torneio MLS is Back (Flórida, julho e agosto), cuja fase de grupos contou para a fase regular; o mata-mata do torneio não é da liga e fica fora; a classificação foi por pontos por jogo, e 7 jogos do Oeste não foram disputados
-- ESPN: 307 jogos casados
+- ESPN: 309 jogos casados
 - tabela usa2020:107 fora da conferência: tabela de quando a liga parou pela pandemia (março de 2020, duas rodadas)
 - tabela usa2020:124 fora da conferência: tabela de quando a liga parou pela pandemia (março de 2020, duas rodadas)
 
 ### 2021
 
-- ESPN: 471 jogos casados
+- ESPN: 472 jogos casados
 
 ### 2022
 
-- ESPN: 488 jogos casados
+- ESPN: 489 jogos casados
 - abandonado/suspenso, sem valer — Charlotte FC Columbus Crew (2022-07-30): abandoned at 0-0 in 16' due to
 
 ### 2023
 
-- ESPN: 514 jogos casados
+- ESPN: 521 jogos casados
 - abandonado/suspenso, sem valer — FC Dallas St. Louis City SC (2023-05-06): abandoned at 0-0 in 50' due to lightning
 - abandonado/suspenso, sem valer — Colorado Rapids Portland Timbers (2023-07-04): abandoned at 0-0 at half-time due to
 - não jogado — FC Cincinnati New York Red Bulls (2023-11-11)
@@ -361,12 +361,12 @@ Gerado por `python coleta/usa-1/importar.py`. Pacote em `data/coleta/usa-1/pacot
 
 ### 2024
 
-- ESPN: 521 jogos casados
+- ESPN: 522 jogos casados
 - abandonado/suspenso, sem valer — Philadelphia Union Seattle Sounders (2024-03-09): abandoned at 0-0 in 6' due to
 
 ### 2025
 
 - fase regular da ESPN (a página da RSSSF só tem as tabelas)
-- ESPN: 537 jogos casados
+- ESPN: 540 jogos casados
 - linha lida como jogo e descartada (clube não reconhecido): espn:735090 «MLS All-Stars x Liga MX All-Stars»
 

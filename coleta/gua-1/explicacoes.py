@@ -18,3 +18,23 @@ TABELAS_FORA: dict[tuple[str, str], str] = {
                                "rebaixamento só com o resultado (\"home win\", \"draw\"), sem placar",
 }
 EXPLICACOES: dict[str, list[str]] = {}
+
+
+# Vice por outra fonte, onde a lista de campeões da RSSSF não tem ou erra (revisão de 03/12/2026): temporada -> (vice, fonte).
+# GUA1-002: o vice saía como o 2º da fase regular; o certo é o da fase final (RSSSF onde a página a tem; Wikipédia es nos outros)
+VICES_OUTRAS_FONTES: dict[str, tuple[str, str]] = {
+    "1957/58": ("Municipal", "RSSSF guat58 (Second Place Playoff: Municipal 2-1 Aurora) e Wikipédia es"),
+    "1969/70": ("Aurora", "RSSSF guat70 (Hexagonal Final: 2.Aurora) e Wikipédia es"),
+    "1975": ("Comunicaciones", "RSSSF guat75 (Triangular Final: 2.Comunicaciones) e Wikipédia es"),
+    "1977": ("Municipal", "Wikipédia es (subcampeón 1977-78)"),
+    "1979/80": ("Cobán Imperial", "Wikipédia es"),
+    "1980": ("Juventud Retalteca", "Wikipédia es"),
+    "1981": ("Xelajú MC", "Wikipédia es"),
+    "1985/86": ("Juventud Retalteca", "Wikipédia es (subcampeón 1985)"),
+    "1989/90": ("Suchitepéquez", "Wikipédia es"),
+    "1990/91": ("Municipal", "Wikipédia es"),
+    "1992/93": ("Comunicaciones", "Wikipédia es"),
+    "1993/94": ("Escuintla", "RSSSF guat94 (Championship Playoff: Municipal x Escuintla) e Wikipédia es"),
+    "1994/95": ("Aurora", "Wikipédia es"),
+    "1998/99": ("Municipal", "RSSSF guat99 (Title Playoff: 2.Municipal) e Wikipédia es"),
+}

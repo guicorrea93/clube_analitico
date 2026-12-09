@@ -4,7 +4,7 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 
 **Edições:** 52, uma por temporada, como a lista de campeões da RSSSF (`jamchamp.html`, 50 títulos de 1973/74 a 2025/26). Escopo decidido em 02/12/2026: a National League, hoje Jamaica Premier League; 1978/79 e 2019/20 (abandonadas) entram sem campeão; 1981/82 e 2020/21 (sem campeonato) não têm edição; o All-Island Football Championship (1933/34 e 1951/52, duas finais avulsas) fica fora.
 
-**Edições sem jogos (18) e só com a final (6):** até 1996/97 as páginas da RSSSF misturam a liga de Kingston (KSAFA) e trazem da National League no máximo a final; entram só as finais (1973/74, 1974/75, 1976/77, 1983/84, 1984/85 e 1996/97) e os outros anos só com o campeão e o vice. A página `jam83` traz a temporada que as fontes atuais chamam de 1983/84 (nota da lista de campeões). 2011/12 só com a tabela.
+**Edições sem jogos (18) e só com a final (7):** até 1996/97 as páginas da RSSSF misturam a liga de Kingston (KSAFA) e trazem da National League no máximo a final; entram só as finais (1973/74, 1974/75, 1976/77, 1983/84, 1984/85 e 1996/97) e os outros anos só com o campeão e o vice. A página `jam83` traz a temporada que as fontes atuais chamam de 1983/84 (nota da lista de campeões). 2011/12 só com a tabela.
 
 **Formatos:** de 1999/00 a 2004/05 a liga em fases com tabela somada e pontos de bônus das finais de turno ("End of Round Final", que ficam numa fase própria, fora da tabela); de 2007/08 a 2012/13, depois de 33 rodadas, grupo do título e grupo do rebaixamento com mais cinco rodadas.
 
@@ -39,35 +39,35 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 | 1994/95 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Reno | lista de campeões da RSSSF (campeão e vice) |
 | 1995/96 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Violet Kickers | lista de campeões da RSSSF (campeão e vice) |
 | 1996/97 | 4 | 6 (6) | 25 | 0 | 0 / 0 | Montego Bay United | lista de campeões da RSSSF (campeão e vice) |
-| 1997/98 | 15 | 156 (156) | 414 | 0 | 0 / 0 | Waterhouse | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1998/99 | 12 | 130 (130) | 358 | 0 | 0 / 2 | Tivoli Gardens | RSSSF (jam99) |
-| 1999/00 | 10 | 130 (167) | 307 | 10 | 2 / 1 | Harbour View | RSSSF (jam00) |
-| 2000/01 | 15 | 155 (155) | 342 | 0 | 1 / 2 | Arnett Gardens | RSSSF (jam01) |
-| 2001/02 | 10 | 149 (198) | 345 | 2 | 3 / 0 | Arnett Gardens | RSSSF (jam02) |
-| 2002/03 | 12 | 195 (252) | 484 | 2 | 0 / 3 | Portmore United | RSSSF (jam03) |
-| 2003/04 | 12 | 200 (260) | 486 | 375 | 0 / 3 | Tivoli Gardens | RSSSF (jam04) |
-| 2004/05 | 12 | 206 (404) | 554 | 502 | 0 / 1 | Portmore United | RSSSF (jam05) |
+| 1997/98 | 14 | 155 (155) | 411 | 0 | 0 / 0 | Waterhouse | RSSSF (jam98, tabela parcial) |
+| 1998/99 | 12 | 130 (134) | 358 | 0 | 0 / 1 | Tivoli Gardens | RSSSF (jam99 + jogos da fase final) |
+| 1999/00 | 10 | 130 (167) | 307 | 10 | 2 / 1 | Harbour View | RSSSF (jam00 + jogos da fase final) |
+| 2000/01 | 10 | 146 (286) | 309 | 0 | 1 / 2 | Arnett Gardens | RSSSF (jam01 + jogos da fase final) |
+| 2001/02 | 10 | 149 (198) | 345 | 2 | 3 / 0 | Arnett Gardens | RSSSF (jam02 + jogos da fase final) |
+| 2002/03 | 12 | 195 (252) | 484 | 2 | 0 / 3 | Portmore United | RSSSF (jam03 + jogos da fase final) |
+| 2003/04 | 12 | 200 (260) | 486 | 375 | 0 / 3 | Tivoli Gardens | RSSSF (jam04 + jogos da fase final) |
+| 2004/05 | 12 | 206 (404) | 554 | 502 | 0 / 1 | Portmore United | RSSSF (jam05 + jogos da fase final) |
 | 2005/06 | 12 | 200 (200) | 530 | 211 | 1 / 0 | Waterhouse | RSSSF (jam06) |
-| 2006/07 | 12 | 200 (200) | 501 | 472 | 1 / 0 | Harbour View | RSSSF (jam07) |
-| 2007/08 | 12 | 230 (230) | 514 | 502 | 3 / 0 | Portmore United | RSSSF (jam08) |
-| 2008/09 | 12 | 233 (231) | 515 | 0 | 1 / 2 | Tivoli Gardens | RSSSF (jam09) |
-| 2009/10 | 12 | 231 (231) | 446 | 368 | 2 / 1 | Harbour View | RSSSF (jam2010) |
-| 2010/11 | 12 | 230 (232) | 467 | 0 | 0 / 3 | Tivoli Gardens | RSSSF (jam2011) |
+| 2006/07 | 12 | 200 (200) | 501 | 476 | 1 / 0 | Harbour View | RSSSF (jam07) |
+| 2007/08 | 12 | 230 (230) | 514 | 502 | 3 / 0 | Portmore United | RSSSF (jam08 + jogos da fase final) |
+| 2008/09 | 12 | 233 (231) | 515 | 0 | 1 / 2 | Tivoli Gardens | RSSSF (jam09 + jogos da fase final) |
+| 2009/10 | 12 | 231 (231) | 446 | 368 | 2 / 1 | Harbour View | RSSSF (jam2010 + jogos da fase final) |
+| 2010/11 | 12 | 230 (232) | 467 | 0 | 0 / 3 | Tivoli Gardens | RSSSF (jam2011 + jogos da fase final) |
 | 2011/12 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Portmore United | RSSSF (jam2012) |
-| 2012/13 | 12 | 230 (230) | 505 | 0 | 3 / 0 | Harbour View | RSSSF (jam2013) |
-| 2013/14 | 12 | 203 (203) | 428 | 7 | 1 / 0 | Montego Bay United | RSSSF (jam2014) |
-| 2014/15 | 12 | 205 (203) | 511 | 2 | 1 / 0 | Arnett Gardens | RSSSF (jam2015) |
-| 2015/16 | 12 | 204 (203) | 472 | 0 | 1 / 0 | Montego Bay United | RSSSF (jam2016) |
-| 2016/17 | 12 | 212 (207) | 455 | 3 | 1 / 0 | Arnett Gardens | RSSSF (jam2017) |
-| 2017/18 | 12 | 207 (207) | 452 | 0 | 1 / 0 | Portmore United | RSSSF (jam2018) |
-| 2018/19 | 12 | 208 (208) | 452 | 1 | 1 / 0 | Portmore United | RSSSF (jam2019) |
+| 2012/13 | 12 | 230 (230) | 505 | 0 | 3 / 0 | Harbour View | RSSSF (jam2013 + jogos da fase final) |
+| 2013/14 | 12 | 203 (203) | 428 | 7 | 1 / 0 | Montego Bay United | RSSSF (jam2014 + jogos da fase final) |
+| 2014/15 | 12 | 205 (203) | 511 | 2 | 1 / 0 | Arnett Gardens | RSSSF (jam2015 + jogos da fase final) |
+| 2015/16 | 12 | 204 (203) | 472 | 0 | 1 / 0 | Montego Bay United | RSSSF (jam2016 + jogos da fase final) |
+| 2016/17 | 12 | 212 (207) | 455 | 3 | 1 / 0 | Arnett Gardens | RSSSF (jam2017 + jogos da fase final) |
+| 2017/18 | 12 | 207 (207) | 452 | 0 | 1 / 0 | Portmore United | RSSSF (jam2018 + jogos da fase final) |
+| 2018/19 | 12 | 208 (208) | 452 | 1 | 1 / 0 | Portmore United | RSSSF (jam2019 + jogos da fase final) |
 | 2019/20 | 12 | 173 (173) | 419 | 0 | 0 / 0 | None | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2021 | 11 | 65 (65) | 149 | 0 | 1 / 0 | Cavalier | RSSSF (jam2021) |
-| 2022 | 12 | 142 (142) | 344 | 0 | 1 / 0 | Harbour View | RSSSF (jam2022) |
-| 2022/23 | 14 | 192 (192) | 473 | 0 | 0 / 1 | Mount Pleasant | RSSSF (jam2023) |
-| 2023/24 | 14 | 192 (192) | 503 | 0 | 1 / 0 | Cavalier | RSSSF (jam2024) |
-| 2024/25 | 14 | 283 (283) | 723 | 0 | 1 / 0 | Cavalier | RSSSF (jam2025) |
-| 2025/26 | 14 | 284 (283) | 749 | 0 | 1 / 0 | Portmore United | RSSSF (jam2026) |
+| 2021 | 11 | 65 (65) | 149 | 0 | 1 / 0 | Cavalier | RSSSF (jam2021 + jogos da fase final) |
+| 2022 | 12 | 142 (142) | 344 | 0 | 1 / 0 | Harbour View | RSSSF (jam2022 + jogos da fase final) |
+| 2022/23 | 14 | 192 (192) | 473 | 0 | 0 / 1 | Mount Pleasant | RSSSF (jam2023 + jogos da fase final) |
+| 2023/24 | 14 | 192 (192) | 503 | 0 | 1 / 0 | Cavalier | RSSSF (jam2024 + jogos da fase final) |
+| 2024/25 | 14 | 283 (283) | 723 | 0 | 1 / 0 | Cavalier | RSSSF (jam2025 + jogos da fase final) |
+| 2025/26 | 14 | 284 (283) | 749 | 0 | 1 / 0 | Portmore United | RSSSF (jam2026 + jogos da fase final) |
 
 ## Conferência e correções, edição a edição
 
@@ -165,6 +165,7 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 
 ### 1997/98
 
+- corrigido — Constant Spring x Waterside de Kingston (1998-04-04): "Constant 3-0 Waterside": o Waterside não é da liga (a tabela publicada tem 14 clubes, sem ele); provável erro da página, a conferir no Gleaner
 - decidido fora de campo — Tivoli Gardens Brazil (1997-12-21): Brazil dns, awarded 2-0
 - abandonado/suspenso, sem valer — Arnett Gardens Waterhouse (1997-12-21): abandoned at 0-2 in 55'
 - decidido fora de campo — Black Stars Harbour View (1998-03-04): abandoned at 1-2, awarded 0-2
@@ -177,10 +178,11 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 - tabela publicada x jogos — jam99:17: Waterhouse tabela [22, 13, 7, 2, 35, 17] jogos [21, 12, 7, 2, 35, 17] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — jam99:17: Tivoli Gardens tabela [22, 13, 6, 3, 44, 20] jogos [21, 13, 5, 3, 44, 20] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — jam99:17: Harbour View tabela [22, 11, 5, 6, 33, 23] jogos [20, 10, 4, 6, 33, 23] — faltam 2 jogo(s) do clube na página
-- tabela publicada x jogos — jam99:17: Wadadah tabela [21, 10, 4, 7, 36, 27] jogos [20, 10, 4, 6, 36, 27] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — jam99:17: Jamaica Defence Force tabela [22, 8, 4, 10, 37, 35] jogos [21, 8, 4, 9, 37, 35] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — jam99:25: White Horses tabela [21, 3, 2, 16, 11, 46] jogos [20, 3, 2, 15, 11, 46] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — jam99:25: Legend tabela [21, 1, 3, 17, 12, 57] jogos [20, 1, 3, 16, 12, 57] — faltam 1 jogo(s) do clube na página
+- tabela publicada x jogos — jam99:17: Wadadah tabela [21, 10, 4, 7, 36, 27] jogos [20, 10, 4, 6, 36, 27] — a diferença vem de White Horses x Wadadah (1998-11-04), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — jam99:17: Jamaica Defence Force tabela [22, 8, 4, 10, 37, 35] jogos [21, 8, 4, 9, 37, 35] — a diferença vem de White Horses x Jamaica Defence Force (1998-12-06), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — jam99:17: Olympic Gardens tabela [22, 8, 4, 10, 25, 33] jogos [19, 5, 4, 10, 25, 33] — a diferença vem de Olympic Gardens x Jamaica Defence Force (1999-02-14), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — jam99:17: White Horses tabela [21, 3, 2, 16, 11, 46] jogos [20, 3, 2, 15, 11, 46] — a diferença vem de White Horses x Wadadah (1998-11-04), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — jam99:17: Legend tabela [21, 1, 3, 17, 12, 57] jogos [20, 1, 3, 16, 12, 57] — faltam 1 jogo(s) do clube na página
 - W.O./pontos para o visitante — White Horses Wadadah (1998-11-04): originally 1-0 but awarded to Wadadah due
 - W.O./pontos para o visitante — White Horses Hazard United (1998-11-25): won by White Horses but awarded to Hazard
 - W.O./pontos para o visitante — White Horses Jamaica Defence Force (1998-12-06): originally 4-1 but awarded to JDF due to
@@ -268,7 +270,7 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 
 ### 2007/08
 
-- decidido fora de campo — Reno Montego Bay United (2009-04-30): awarded 3-0, Seba dns, bus broke down
+- decidido fora de campo — Reno Montego Bay United (2008-04-30): awarded 3-0, Seba dns, bus broke down
 
 ### 2008/09
 
@@ -339,7 +341,7 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 
 ### 2018/19
 
-- decidido fora de campo — Reno Humble Lion (2020-03-20): awarded 0-3, Reno dns
+- decidido fora de campo — Reno Humble Lion (2019-03-20): awarded 0-3, Reno dns
 
 ### 2019/20
 
@@ -363,7 +365,7 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 
 ### 2023/24
 
-- decidido fora de campo — Montego Bay United Humble Lion (2025-02-18): awarded 3-0, originally 1-2;
+- decidido fora de campo — Montego Bay United Humble Lion (2024-02-18): awarded 3-0, originally 1-2;
 
 ### 2024/25
 
@@ -371,5 +373,5 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 
 ### 2025/26
 
-- abandonado/suspenso, sem valer — Treasure Beach Tivoli Gardens (2027-04-05): abandoned at 2-1 at half-time due
+- abandonado/suspenso, sem valer — Treasure Beach Tivoli Gardens (2026-04-05): abandoned at 2-1 at half-time due
 

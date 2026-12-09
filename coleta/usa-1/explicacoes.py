@@ -9,7 +9,12 @@
 from __future__ import annotations
 
 EXTRAS: dict[str, list[dict]] = {}
-CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {}
+CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
+    # USA1-001: 25 V e 7 E dão 57 pontos (o .648 da página confere); o "55" é erro de digitação (Wikipédia en: 57, 2º lugar)
+    ("asli", 169): ("  90  59   55  .648", "  90  59   57  .648", "Boston 1926/27: 57 pontos (25V 7E), não 55"),
+    # USA1-003: 19 V e 6 E dão 44 pontos; o "14" é erro de digitação (Wikipédia en: Fall River 44)
+    ("asli", 97): ("  59  19   14", "  59  19   44", "Fall River 1923/24: 44 pontos (19V 6E), não 14"),
+}
 CORRIGE: dict[tuple[str, str], dict] = {}
 TABELAS_FORA: dict[tuple[str, str], str] = {
     ("2020", "usa2020:107"): "tabela de quando a liga parou pela pandemia (março de 2020, duas rodadas)",

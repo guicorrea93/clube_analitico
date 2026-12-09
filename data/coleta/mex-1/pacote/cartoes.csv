@@ -2837,6 +2837,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-clausura-0205,Monterrey,Guillermo Franco,59,,amarelo,ESPN
 2003-clausura-0205,Monterrey,Walter Erviti,73,,amarelo,ESPN
 2003-clausura-0205,Monterrey,Ismael Rodríguez,79,,amarelo,ESPN
+2003-clausura-0206,Morelia,Jorge Almirón,13,,amarelo,ESPN
+2003-clausura-0206,Morelia,Mario Ruiz,27,,amarelo,ESPN
+2003-clausura-0206,Monterrey,Alexsandro Fernandes,31,,amarelo,ESPN
+2003-clausura-0206,Monterrey,Ricardo Martínez,40,,amarelo,ESPN
+2003-clausura-0206,Morelia,Reinaldo Navia,69,,amarelo,ESPN
+2003-clausura-0206,Morelia,Carlos H. González,74,,amarelo,ESPN
 2003-apertura-0001,Atlante,José González,21,,amarelo,ESPN
 2003-apertura-0001,Atlante,Diego Ramirez,26,,amarelo,ESPN
 2003-apertura-0001,Toluca,Israel López,35,,amarelo,ESPN
@@ -11305,6 +11311,19 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-clausura-0169,América do México,Germán Villa,50,,amarelo,ESPN
 2007-clausura-0169,Guadalajara,Omar Bravo,60,,amarelo,ESPN
 2007-clausura-0169,Guadalajara,Maza,63,,amarelo,ESPN
+2007-clausura-0170,América do México,José Castro,25,,amarelo,ESPN
+2007-clausura-0170,Pachuca,Fernando Salazar,33,,amarelo,ESPN
+2007-clausura-0170,Pachuca,Fausto Pinto,43,,amarelo,ESPN
+2007-clausura-0170,América do México,Santiago Fernández,45,,amarelo,ESPN
+2007-clausura-0170,América do México,Cuauhtemoc Blanco,70,,amarelo,ESPN
+2007-clausura-0170,América do México,Germán Villa,81,,amarelo,ESPN
+2007-clausura-0170,Pachuca,Juan Cacho,82,,amarelo,ESPN
+2007-clausura-0170,Pachuca,Gabriel Caballero,84,,amarelo,ESPN
+2007-clausura-0170,América do México,Óscar Rojas,85,,amarelo,ESPN
+2007-clausura-0170,Pachuca,Christian Giménez,90,,amarelo,ESPN
+2007-clausura-0171,América do México,Ricardo Rojas,5,,amarelo,ESPN
+2007-clausura-0171,Pachuca,Fausto Pinto,25,,amarelo,ESPN
+2007-clausura-0171,América do México,Germán Villa,48,,amarelo,ESPN
 2007-apertura-0001,Pachuca,Damián Álvarez,31,,amarelo,ESPN
 2007-apertura-0001,Tecos,José Corona,63,,amarelo,ESPN
 2007-apertura-0001,Tecos,Hugo Droguett,70,,amarelo,ESPN
@@ -16845,6 +16864,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-clausura-0166,Toluca,Héctor Raúl Mancilla,41,,amarelo,ESPN
 2010-clausura-0166,Toluca,Édgar Dueñas,55,,amarelo,ESPN
 2010-clausura-0166,Toluca,Manuel Alejandro De la Torre,90,,vermelho,ESPN
+2010-clausura-0167,Santos Laguna,Felipe Baloy,8,,amarelo,ESPN
+2010-clausura-0167,Toluca,Sinha,34,,amarelo,ESPN
+2010-clausura-0167,Toluca,Héctor Raúl Mancilla,35,,amarelo,ESPN
+2010-clausura-0167,Santos Laguna,Oribe Peralta,48,,amarelo,ESPN
+2010-clausura-0167,Santos Laguna,Carlos Morales,50,,amarelo,ESPN
+2010-clausura-0167,Santos Laguna,Juan Pablo Rodríguez,59,,amarelo,ESPN
+2010-clausura-0167,Toluca,Édgar Dueñas,60,,amarelo,ESPN
 2010-apertura-0001,Tecos,Flavio Medina,45,,amarelo,ESPN
 2010-apertura-0001,Tecos,Oswaldo Alanís Pantoja,57,,amarelo,ESPN
 2010-apertura-0002,Jaguares de Chiapas,Omar Flores,31,,amarelo,ESPN
@@ -17803,6 +17829,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-apertura-0165,Monterrey,Walter Ayoví,18,,amarelo,ESPN
 2010-apertura-0165,Pumas,Darío Verón,34,,amarelo,ESPN
 2010-apertura-0165,Monterrey,Osvaldo Martínez,59,,amarelo,ESPN
+2010-apertura-0166,Monterrey,Jesús Zavala,27,,amarelo,ESPN
+2010-apertura-0166,Monterrey,Hiram Mier,52,,amarelo,ESPN
+2010-apertura-0166,Monterrey,Sergio Pérez Moya,75,,amarelo,ESPN
+2010-apertura-0167,Santos Laguna,Carlos Morales,36,,amarelo,ESPN
+2010-apertura-0167,Monterrey,José Basanta,39,,amarelo,ESPN
+2010-apertura-0167,Santos Laguna,Francisco Torres,40,,amarelo,ESPN
+2010-apertura-0167,Monterrey,Aldo De Nigris,84,,amarelo,ESPN
 2011-clausura-0001,Necaxa,Ulises Mendivil,55,,amarelo,ESPN
 2011-clausura-0001,Jaguares de Chiapas,Ismael Fuentes,73,,amarelo,ESPN
 2011-clausura-0001,Jaguares de Chiapas,Antonio Salazar,83,,amarelo,ESPN
@@ -22922,6 +22955,14 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-apertura-0165,León,William Yarbrough,60,,amarelo,ESPN
 2013-apertura-0165,Santos Laguna,Juan Rodríguez,67,,amarelo,ESPN
 2013-apertura-0165,León,Matías Britos,82,,amarelo,ESPN
+2013-apertura-0166,América do México,Rubens Sambueza,40,,amarelo,ESPN
+2013-apertura-0166,América do México,Maza,79,,amarelo,ESPN
+2013-apertura-0166,América do México,Aquivaldo Mosquera,90,2,amarelo,ESPN
+2013-apertura-0167,América do México,Rubens Sambueza,24,,amarelo,ESPN
+2013-apertura-0167,América do México,Aquivaldo Mosquera,24,,amarelo,ESPN
+2013-apertura-0167,León,William Yarbrough,51,,amarelo,ESPN
+2013-apertura-0167,América do México,Maza,54,,vermelho,ESPN
+2013-apertura-0167,León,Franco Arizala,68,,amarelo,ESPN
 2014-clausura-0001,Morelia,Jefferson Montero,45,1,amarelo,ESPN
 2014-clausura-0001,Querétaro,George Corral,63,,amarelo,ESPN
 2014-clausura-0001,Morelia,Christian Valdez,76,,amarelo,ESPN
@@ -24629,6 +24670,26 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-apertura-0165,Monterrey,Efraín Velarde,19,,amarelo,ESPN
 2014-apertura-0165,América do México,Moisés Muñoz,29,,amarelo,ESPN
 2014-apertura-0165,América do México,Oribe Peralta,30,,amarelo,ESPN
+2014-apertura-0166,América do México,Oribe Peralta,28,,amarelo,ESPN
+2014-apertura-0166,América do México,Osvaldo Martínez,33,,amarelo,ESPN
+2014-apertura-0166,América do México,Jesús Molina,40,,amarelo,ESPN
+2014-apertura-0166,Tigres,Jesús Dueñas,40,,amarelo,ESPN
+2014-apertura-0166,Tigres,Joffre Guerrón,54,,amarelo,ESPN
+2014-apertura-0166,América do México,Pablo Aguilar,68,,amarelo,ESPN
+2014-apertura-0166,América do México,José Daniel Guerrero,77,,amarelo,ESPN
+2014-apertura-0166,América do México,Paolo Goltz,90,1,amarelo,ESPN
+2014-apertura-0166,América do México,Rubens Sambueza,90,2,amarelo,ESPN
+2014-apertura-0167,Tigres,Jorge Torres,4,,amarelo,ESPN
+2014-apertura-0167,América do México,Rubens Sambueza,12,,amarelo,ESPN
+2014-apertura-0167,Tigres,Jesús Dueñas,27,,amarelo,ESPN
+2014-apertura-0167,Tigres,Nahuel Guzmán,35,,amarelo,ESPN
+2014-apertura-0167,América do México,Paolo Goltz,45,2,amarelo,ESPN
+2014-apertura-0167,Tigres,José Rivas,61,,amarelo,ESPN
+2014-apertura-0167,Tigres,Hernán Burbano,64,,vermelho,ESPN
+2014-apertura-0167,Tigres,Damián Álvarez,67,,vermelho,ESPN
+2014-apertura-0167,Tigres,Nahuel Guzmán,72,,vermelho,ESPN
+2014-apertura-0167,Tigres,Emanuel Villa,78,,amarelo,ESPN
+2014-apertura-0167,América do México,Luis Mendoza,79,,vermelho,ESPN
 2015-clausura-0001,Veracruz,Leobardo López,75,,amarelo,ESPN
 2015-clausura-0001,Veracruz,Glory Williams,86,,amarelo,ESPN
 2015-clausura-0002,Morelia,Daniel Arreola,51,,amarelo,ESPN
@@ -25407,6 +25468,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-clausura-0165,Querétaro,Miguel Martínez,25,,amarelo,ESPN
 2015-clausura-0165,Pachuca,Ariel Nahuelpán,65,,amarelo,ESPN
 2015-clausura-0165,Querétaro,Marco Jiménez,76,,amarelo,ESPN
+2015-clausura-0166,Querétaro,Mario Osuna,38,,amarelo,ESPN
+2015-clausura-0166,Querétaro,Yasser Corona,87,,amarelo,ESPN
+2015-clausura-0167,Querétaro,Ronaldinho,67,,amarelo,ESPN
+2015-clausura-0167,Santos Laguna,Rodolfo Salinas,90,3,amarelo,ESPN
 2015-apertura-0001,Veracruz,Leobardo López,18,,amarelo,ESPN
 2015-apertura-0001,Veracruz,Jesús Paganoni,50,,amarelo,ESPN
 2015-apertura-0001,Guadalajara,Edwin Hernández,66,,amarelo,ESPN
@@ -26230,6 +26295,22 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-apertura-0165,Tigres,Guido Pizarro,67,,amarelo,ESPN
 2015-apertura-0165,Toluca,Óscar Rojas,78,,amarelo,ESPN
 2015-apertura-0165,Toluca,Fernando Uribe,80,,amarelo,ESPN
+2015-apertura-0166,Pumas,Matías Britos,49,,amarelo,ESPN
+2015-apertura-0166,Pumas,Fidel Martínez,50,,amarelo,ESPN
+2015-apertura-0166,Pumas,Ismael Sosa,65,,amarelo,ESPN
+2015-apertura-0166,Pumas,Alejandro Castro,75,,amarelo,ESPN
+2015-apertura-0167,Pumas,Alejandro Castro,15,,amarelo,ESPN
+2015-apertura-0167,Tigres,Guido Pizarro,60,,amarelo,ESPN
+2015-apertura-0167,Pumas,Ismael Sosa,60,,amarelo,ESPN
+2015-apertura-0167,Tigres,Nahuel Guzmán,71,,amarelo,ESPN
+2015-apertura-0167,Tigres,André-Pierre Gignac,71,,amarelo,ESPN
+2015-apertura-0167,Pumas,Matías Britos,79,,amarelo,ESPN
+2015-apertura-0167,Tigres,Hugo Ayala,90,,amarelo,ESPN
+2015-apertura-0167,Pumas,Eduardo Herrera,90,,amarelo,ESPN
+2015-apertura-0167,Pumas,Eduardo Herrera,90,1,vermelho,ESPN
+2015-apertura-0167,Tigres,Israel Jiménez,111,,amarelo,ESPN
+2015-apertura-0167,Tigres,Hugo Ayala,116,,vermelho,ESPN
+2015-apertura-0167,Pumas,Gerardo Alcoba,120,,amarelo,ESPN
 2016-clausura-0001,Atlas,Rodrigo Salinas,16,,amarelo,ESPN
 2016-clausura-0001,Querétaro,Emanuel Villa,33,,amarelo,ESPN
 2016-clausura-0001,Atlas,Gonzalo Bergessio,76,,amarelo,ESPN
@@ -27883,6 +27964,27 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-apertura-0164,León,Guillermo Burdisso,84,,amarelo,ESPN
 2016-apertura-0164,Tigres,André-Pierre Gignac,90,,amarelo,ESPN
 2016-apertura-0164,León,Andrés Andrade,90,5,vermelho,ESPN
+2016-apertura-0166,Tigres,Hugo Ayala,9,,amarelo,ESPN
+2016-apertura-0166,América do México,José Daniel Guerrero,12,,amarelo,ESPN
+2016-apertura-0166,Tigres,Jesús Dueñas,26,,amarelo,ESPN
+2016-apertura-0166,América do México,Rubens Sambueza,38,,amarelo,ESPN
+2016-apertura-0166,Tigres,Jorge Estrada,82,,amarelo,ESPN
+2016-apertura-0166,América do México,Oribe Peralta,83,,amarelo,ESPN
+2016-apertura-0167,Tigres,Guido Pizarro,22,,amarelo,ESPN
+2016-apertura-0167,América do México,Bruno Valdez,35,,amarelo,ESPN
+2016-apertura-0167,América do México,Rubens Sambueza,52,,amarelo,ESPN
+2016-apertura-0167,América do México,Michael Arroyo,60,,amarelo,ESPN
+2016-apertura-0167,Tigres,Jorge Torres,69,,amarelo,ESPN
+2016-apertura-0167,Tigres,Jorge Torres,90,,vermelho,ESPN
+2016-apertura-0167,América do México,Pablo Aguilar,91,,amarelo,ESPN
+2016-apertura-0167,Tigres,Hugo Ayala,101,,amarelo,ESPN
+2016-apertura-0167,América do México,Rubens Sambueza,102,,vermelho,ESPN
+2016-apertura-0167,América do México,Darwin Quintero,105,,amarelo,ESPN
+2016-apertura-0167,Tigres,André-Pierre Gignac,105,1,amarelo,ESPN
+2016-apertura-0167,América do México,Ventura Alvarado,105,4,vermelho,ESPN
+2016-apertura-0167,Tigres,José Rivas,105,4,vermelho,ESPN
+2016-apertura-0167,América do México,Paolo Goltz,105,4,vermelho,ESPN
+2016-apertura-0167,América do México,Miguel Samudio,118,,amarelo,ESPN
 2017-clausura-0001,Veracruz,Kristian Álvarez,30,,amarelo,ESPN
 2017-clausura-0001,Querétaro,Jaime Valencia,41,,amarelo,ESPN
 2017-clausura-0001,Querétaro,Neri Cardozo,42,,amarelo,ESPN
@@ -28645,6 +28747,16 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-clausura-0165,Tijuana,Guido Rodríguez,50,,vermelho,ESPN
 2017-clausura-0165,Tigres,Hugo Ayala,71,,amarelo,ESPN
 2017-clausura-0165,Tijuana,Joe Corona,86,,amarelo,ESPN
+2017-clausura-0166,Guadalajara,Rodolfo Cota,79,,amarelo,ESPN
+2017-clausura-0166,Guadalajara,Miguel Ponce,84,,amarelo,ESPN
+2017-clausura-0166,Tigres,Jesús Dueñas,90,4,amarelo,ESPN
+2017-clausura-0167,Tigres,Javier Aquino,14,,amarelo,ESPN
+2017-clausura-0167,Tigres,André-Pierre Gignac,73,,amarelo,ESPN
+2017-clausura-0167,Tigres,Damián Álvarez,83,,amarelo,ESPN
+2017-clausura-0167,Tigres,Nahuel Guzmán,86,,amarelo,ESPN
+2017-clausura-0167,Guadalajara,Alan Pulido,86,,amarelo,ESPN
+2017-clausura-0167,Guadalajara,José Vázquez,90,,amarelo,ESPN
+2017-clausura-0167,Tigres,Ismael Sosa,90,1,amarelo,ESPN
 2017-apertura-0001,Monterrey,Jonathan Gonzalez,29,,amarelo,ESPN
 2017-apertura-0001,Morelia,Gabriel Achilier,30,,amarelo,ESPN
 2017-apertura-0001,Monterrey,Rogelio Funes Mori,85,,amarelo,ESPN
@@ -30297,6 +30409,18 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-clausura-0165,América do México,Henry Martín,71,,amarelo,ESPN
 2018-clausura-0165,América do México,Agustín Marchesín,81,,amarelo,ESPN
 2018-clausura-0165,Santos Laguna,Brian Lozano,88,,amarelo,ESPN
+2018-clausura-0166,Toluca,Luis Quiñones,68,,amarelo,ESPN
+2018-clausura-0166,Santos Laguna,Jesús Angulo,68,,amarelo,ESPN
+2018-clausura-0166,Toluca,Santiago Garcia,90,3,amarelo,ESPN
+2018-clausura-0166,Santos Laguna,Edwin Cetre,90,3,amarelo,ESPN
+2018-clausura-0167,Toluca,Fernando Uribe,34,,amarelo,ESPN
+2018-clausura-0167,Santos Laguna,Osvaldo Martínez,42,,amarelo,ESPN
+2018-clausura-0167,Santos Laguna,Jonathan Rodríguez,73,,amarelo,ESPN
+2018-clausura-0167,Toluca,Luis Quiñones,74,,amarelo,ESPN
+2018-clausura-0167,Santos Laguna,Jesús Angulo,77,,amarelo,ESPN
+2018-clausura-0167,Toluca,Rubens Sambueza,84,,amarelo,ESPN
+2018-clausura-0167,Santos Laguna,Jonathan Orozco,85,,amarelo,ESPN
+2018-clausura-0167,Toluca,Gabriel Hauche,90,5,amarelo,ESPN
 2018-apertura-0002,Querétaro,George Corral,30,,amarelo,ESPN
 2018-apertura-0002,Querétaro,Camilo Sanvezzo,48,,amarelo,ESPN
 2018-apertura-0002,Atlas,Ismael Govea,52,,amarelo,ESPN
@@ -32626,6 +32750,18 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-apertura-0183,América do México,Bruno Valdez,54,,amarelo,ESPN
 2019-apertura-0183,América do México,Guido Rodríguez,83,,amarelo,ESPN
 2019-apertura-0183,Morelia,Fernando Aristeguieta,90,,amarelo,ESPN
+2019-apertura-0184,América do México,Sebastián Córdova,53,,vermelho,ESPN
+2019-apertura-0184,Monterrey,Dorlan Pabón,65,,amarelo,ESPN
+2019-apertura-0184,América do México,Guido Rodríguez,90,2,amarelo,ESPN
+2019-apertura-0184,América do México,Jorge Sánchez,90,5,amarelo,ESPN
+2019-apertura-0184,América do México,Nicolas Benedetti,90,6,amarelo,ESPN
+2019-apertura-0184,Monterrey,Vincent Janssen,90,6,amarelo,ESPN
+2019-apertura-0185,América do México,Guido Rodríguez,20,,amarelo,ESPN
+2019-apertura-0185,Monterrey,Rodolfo Pizarro,30,,amarelo,ESPN
+2019-apertura-0185,América do México,Nicolas Benedetti,56,,amarelo,ESPN
+2019-apertura-0185,Monterrey,Stefan Medina,80,,amarelo,ESPN
+2019-apertura-0185,Monterrey,Leonel Vangioni,90,,amarelo,ESPN
+2019-apertura-0185,América do México,Federico Viñas,97,,amarelo,ESPN
 2020-clausura-0001,Toluca,Aníbal Chalá,24,,amarelo,ESPN
 2020-clausura-0001,Morelia,Aldo Rocha,33,,amarelo,ESPN
 2020-clausura-0001,Morelia,Luis Mendoza,45,4,amarelo,ESPN
@@ -38621,6 +38757,20 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-apertura-0153,León,Federico Viñas,90,3,amarelo,ESPN
 2023-apertura-0153,FC Juárez,Alfredo Talavera,90,5,vermelho,ESPN
 2023-apertura-0153,FC Juárez,Luis Rodríguez,90,5,amarelo,ESPN
+2023-apertura-0154,Atlético de San Luis,Ricardo Chávez,43,,amarelo,ESPN
+2023-apertura-0154,León,Adonis Frias,86,,amarelo,ESPN
+2023-apertura-0154,Atlético de San Luis,Ángel Zaldívar,86,,amarelo,ESPN
+2023-apertura-0154,León,Nico López,88,,amarelo,ESPN
+2023-apertura-0154,León,Osvaldo Rodríguez,90,8,amarelo,ESPN
+2023-apertura-0155,Mazatlán,Luis Olivas,27,,amarelo,ESPN
+2023-apertura-0155,Mazatlán,Jefferson Intriago,28,,amarelo,ESPN
+2023-apertura-0155,Mazatlán,Francisco Venegas,30,,amarelo,ESPN
+2023-apertura-0155,Santos Laguna,Harold Preciado,59,,amarelo,ESPN
+2023-apertura-0155,Santos Laguna,Ronaldo Prieto,75,,amarelo,ESPN
+2023-apertura-0155,Santos Laguna,Ismael Govea,90,5,amarelo,ESPN
+2023-apertura-0156,León,Fidel Ambríz,44,,amarelo,ESPN
+2023-apertura-0156,León,Fidel Ambríz,53,,vermelho,ESPN
+2023-apertura-0156,León,Rodolfo Cota,90,2,amarelo,ESPN
 2023-apertura-0157,América do México,Igor Lichnovsky,21,,amarelo,ESPN
 2023-apertura-0157,León,Ángel Mena,22,,amarelo,ESPN
 2023-apertura-0157,León,Nico López,32,,amarelo,ESPN
@@ -40144,6 +40294,22 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2024-apertura-0153,Puebla,Brayan Angulo,77,,amarelo,ESPN
 2024-apertura-0153,Puebla,Pablo González,90,,amarelo,ESPN
 2024-apertura-0153,Puebla,Miguel Jiménez,90,4,amarelo,ESPN
+2024-apertura-0154,Tijuana,Rafael Fernández,12,,amarelo,ESPN
+2024-apertura-0154,América do México,Alejandro Zendejas,17,,amarelo,ESPN
+2024-apertura-0154,Tijuana,Kevin Balanta,66,,amarelo,ESPN
+2024-apertura-0154,Tijuana,Nicolás Diaz,74,,vermelho,ESPN
+2024-apertura-0154,Tijuana,Jesús Gómez,90,2,amarelo,ESPN
+2024-apertura-0155,Atlas,Adrián Mora,12,,amarelo,ESPN
+2024-apertura-0155,Atlas,Dória,58,,amarelo,ESPN
+2024-apertura-0155,Atlas,Luis Reyes,76,,amarelo,ESPN
+2024-apertura-0155,Guadalajara,Antonio Briseño,81,,amarelo,ESPN
+2024-apertura-0155,Guadalajara,Ricardo Marín,90,6,amarelo,ESPN
+2024-apertura-0155,Guadalajara,Antonio Briseño,90,11,vermelho,ESPN
+2024-apertura-0155,Guadalajara,Javier Hernández,90,12,vermelho,ESPN
+2024-apertura-0155,Atlas,Aldo Rocha,90,15,amarelo,ESPN
+2024-apertura-0155,Atlas,Luis Reyes,90,15,vermelho,ESPN
+2024-apertura-0156,Tijuana,Kevin Castañeda,56,,amarelo,ESPN
+2024-apertura-0156,Atlas,Aldo Rocha,65,,amarelo,ESPN
 2024-apertura-0157,Toluca,Isaías Violante,21,,amarelo,ESPN
 2024-apertura-0158,Cruz Azul,Jorge Sánchez,34,,vermelho,ESPN
 2024-apertura-0159,Tigres,Joaquim,85,,amarelo,ESPN
@@ -40920,6 +41086,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2025-clausura-0155,Pumas,Álex Padilla,86,,amarelo,ESPN
 2025-clausura-0155,FC Juárez,José García,90,6,vermelho,ESPN
 2025-clausura-0155,FC Juárez,Dieter Villalpando,102,,vermelho,ESPN
+2025-clausura-0156,Monterrey,Jorge Rodríguez,37,,amarelo,ESPN
+2025-clausura-0156,Monterrey,Luis Reyes,41,,amarelo,ESPN
+2025-clausura-0156,Pumas,Jorge Ruvalcaba,69,,amarelo,ESPN
+2025-clausura-0156,Pumas,Jorge Ruvalcaba,75,,vermelho,ESPN
+2025-clausura-0156,Pumas,Rogelio Funes Mori,90,1,amarelo,ESPN
+2025-clausura-0156,Monterrey,Gerardo Arteaga,90,1,amarelo,ESPN
+2025-clausura-0156,Pumas,Nathan Silva,90,3,amarelo,ESPN
 2025-clausura-0157,Monterrey,Nelson Deossa,55,,amarelo,ESPN
 2025-clausura-0157,Toluca,Marcel Ruiz,55,,amarelo,ESPN
 2025-clausura-0157,Monterrey,Iker Fimbres,76,,amarelo,ESPN
@@ -41771,17 +41944,24 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2025-apertura-0153,Santos Laguna,José Abella,17,,amarelo,ESPN
 2025-apertura-0153,Pachuca,Jorge Berlanga,73,,amarelo,ESPN
 2025-apertura-0153,Santos Laguna,Ramiro Sordo,90,3,amarelo,ESPN
-2025-apertura-0154,Tijuana,Jesús Gómez,62,,amarelo,ESPN
-2025-apertura-0154,Tijuana,Ramiro Árciga,86,,amarelo,ESPN
-2025-apertura-0154,FC Juárez,Saminu Abdullahi,90,5,amarelo,ESPN
-2025-apertura-0155,Pachuca,John Kennedy,27,,amarelo,ESPN
-2025-apertura-0155,Pachuca,Jorge Berlanga,77,,amarelo,ESPN
-2025-apertura-0156,Pachuca,Eduardo Bauermann,31,,amarelo,ESPN
-2025-apertura-0156,Pachuca,Santiago Homenchenko,47,,amarelo,ESPN
-2025-apertura-0156,Pachuca,Oussama Idrissi,51,,amarelo,ESPN
-2025-apertura-0156,FC Juárez,Madson,51,,amarelo,ESPN
-2025-apertura-0156,Pachuca,Bryan González,70,,vermelho,ESPN
-2025-apertura-0156,FC Juárez,Jesús Murillo,87,,amarelo,ESPN
+2025-apertura-0154,FC Juárez,Óscar Estupiñán,2,,amarelo,ESPN
+2025-apertura-0154,Tijuana,Mourad El Ghezouani,9,,amarelo,ESPN
+2025-apertura-0154,FC Juárez,Homer Martínez,45,2,amarelo,ESPN
+2025-apertura-0154,Tijuana,Iván Tona,52,,amarelo,ESPN
+2025-apertura-0154,FC Juárez,Alejandro Mayorga,54,,vermelho,ESPN
+2025-apertura-0154,FC Juárez,Guilherme Castilho,67,,amarelo,ESPN
+2025-apertura-0154,FC Juárez,Denzell García,74,,amarelo,ESPN
+2025-apertura-0154,FC Juárez,Jairo Torres,87,,amarelo,ESPN
+2025-apertura-0154,FC Juárez,Eder López,90,8,amarelo,ESPN
+2025-apertura-0155,Pumas,Pablo Alfonso Monroy,45,2,amarelo,ESPN
+2025-apertura-0155,Pumas,Santiago Trigos,90,,amarelo,ESPN
+2025-apertura-0156,FC Juárez,Madson,32,,amarelo,ESPN
+2025-apertura-0156,FC Juárez,Homer Martínez,34,,amarelo,ESPN
+2025-apertura-0156,Pachuca,Brian García,68,,vermelho,ESPN
+2025-apertura-0156,FC Juárez,Óscar Estupiñán,68,,amarelo,ESPN
+2025-apertura-0156,Pachuca,Carlos Moreno,90,5,amarelo,ESPN
+2025-apertura-0156,Pachuca,Víctor Guzmán,90,6,vermelho,ESPN
+2025-apertura-0156,FC Juárez,Jairo Torres,90,7,vermelho,ESPN
 2025-apertura-0157,FC Juárez,Homer Martínez,17,,amarelo,ESPN
 2025-apertura-0157,FC Juárez,Diego Ochoa,28,,amarelo,ESPN
 2025-apertura-0157,Toluca,Diego Zaragoza,35,,amarelo,ESPN
@@ -41842,6 +42022,18 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2025-apertura-0166,Toluca,Jesús Gallardo,89,,amarelo,ESPN
 2025-apertura-0167,Toluca,Franco Romero,89,,amarelo,ESPN
 2025-apertura-0168,Cruz Azul,Rodolfo Rotondi,60,,amarelo,ESPN
+2025-apertura-0169,Tigres,Jesús Angulo,17,,amarelo,ESPN
+2025-apertura-0169,Toluca,Jesús Gallardo,23,,amarelo,ESPN
+2025-apertura-0169,Tigres,Jesús Garza,63,,amarelo,ESPN
+2025-apertura-0169,Toluca,Robert Morales,90,2,vermelho,ESPN
+2025-apertura-0169,Toluca,Federico Pereira,90,2,amarelo,ESPN
+2025-apertura-0170,Toluca,Federico Pereira,12,,amarelo,ESPN
+2025-apertura-0170,Toluca,Santiago Simón,45,3,amarelo,ESPN
+2025-apertura-0170,Tigres,Ángel Correa,64,,amarelo,ESPN
+2025-apertura-0170,Toluca,Paulinho,69,,amarelo,ESPN
+2025-apertura-0170,Tigres,Juan Brunetta,78,,amarelo,ESPN
+2025-apertura-0170,Tigres,Fernando Gorriarán,96,,amarelo,ESPN
+2025-apertura-0170,Toluca,Diego Zaragoza,117,,amarelo,ESPN
 2026-clausura-0001,Mazatlán,Édgar Yoel Bárcenas,30,,amarelo,ESPN
 2026-clausura-0002,Puebla,Edgar Guerra,60,,amarelo,ESPN
 2026-clausura-0002,Atlas,Eduardo Aguirre,60,,amarelo,ESPN

@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 158, de 1902/03 a 2026 Clausura; 2 sem jogos.
-- **Jogos:** 26606 (26540 com placar); **gols:** 76536; **gols com autor:** 72132 (94%); **cartões:** 42633.
+- **Jogos:** 26598 (26535 com placar); **gols:** 76525; **gols com autor:** 72142 (94%); **cartões:** 42825.
 - **Clubes:** 92; **artilheiros:** 152 edições com artilheiro (185 linhas, com empates).
 - **Classificação final:** 158 edições; **tabelas publicadas guardadas para conferência:** 3340 linhas.
-- **No banco:** sim; **último commit do pacote:** 85c4da52.
+- **No banco:** ainda não; **último commit do pacote:** 85c4da52.
 - **Observação da competição:** 1ª divisão mexicana de 1902/03 ao Clausura 2026, uma edição por título: era amadora (Primera Fuerza e Liga Mayor do Distrito Federal, 1902/03-1942/43; 1920/21 e 1921/22 com duas ligas), profissional (1943/44-1995/96, com os torneios curtos México 70, Prode 85 e México 86), Invierno e Verano (1996-2002) e Apertura e Clausura (2002 em diante). O Clausura 2020 (pandemia) e a temporada 1930/31 (cancelada) não têm campeão.
 
 ## 2. Edições, fontes e regras
@@ -65,17 +65,17 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1900s | 8 | 115 | 100% | 0% | 57% | 0% | 0% | 0% | 26% | 0.0 |
 | 1910s | 10 | 190 | 100% | 0% | 83% | 0% | 0% | 0% | 44% | 0.0 |
-| 1920s | 12 | 458 | 100% | 0% | 100% | 0% | 0% | 0% | 28% | 0.0 |
+| 1920s | 12 | 450 | 100% | 0% | 100% | 0% | 0% | 0% | 28% | 0.0 |
 | 1930s | 10 | 342 | 100% | 0% | 100% | 0% | 0% | 0% | 42% | 0.0 |
 | 1940s | 10 | 1470 | 100% | 0% | 100% | 0% | 0% | 0% | 95% | 0.0 |
 | 1950s | 10 | 1545 | 100% | 0% | 100% | 0% | 0% | 0% | 97% | 0.0 |
 | 1960s | 10 | 2179 | 100% | 0% | 100% | 0% | 0% | 0% | 97% | 0.0 |
-| 1970s | 11 | 3893 | 100% | 0% | 100% | 0% | 0% | 0% | 92% | 0.0 |
-| 1980s | 11 | 3908 | 100% | 0% | 100% | 0% | 0% | 0% | 98% | 0.0 |
-| 1990s | 13 | 3454 | 100% | 0% | 100% | 0% | 0% | 0% | 98% | 0.0 |
-| 2000s | 20 | 3561 | 100% | 79% | 100% | 79% | 36% | 5% | 100% | 4.5 |
-| 2010s | 20 | 3358 | 100% | 99% | 100% | 95% | 89% | 40% | 100% | 5.0 |
-| 2020s | 13 | 2133 | 100% | 100% | 84% | 97% | 97% | 76% | 100% | 4.7 |
+| 1970s | 11 | 3893 | 100% | 0% | 98% | 0% | 0% | 0% | 92% | 0.0 |
+| 1980s | 11 | 3908 | 100% | 0% | 97% | 0% | 0% | 0% | 98% | 0.0 |
+| 1990s | 13 | 3454 | 100% | 0% | 95% | 0% | 0% | 0% | 98% | 0.0 |
+| 2000s | 20 | 3561 | 100% | 79% | 92% | 79% | 36% | 5% | 100% | 4.5 |
+| 2010s | 20 | 3358 | 100% | 100% | 92% | 95% | 90% | 40% | 100% | 5.0 |
+| 2020s | 13 | 2133 | 100% | 100% | 78% | 98% | 97% | 77% | 100% | 4.7 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.
 
@@ -226,9 +226,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1915/16: jogos incompletos; pontos corridos
 - 1916/17: sem jogos (só a tabela final)
 - 1917/18 a 1919/20: pontos corridos
-- 1920/21 Liga Mexicana: jogos incompletos; pontos corridos + mata-mata
-- 1920/21 Liga Nacional: jogos incompletos; pontos corridos
-- 1921/22 Liga Mexicana: jogos incompletos; pontos corridos + mata-mata + desempate + mata-mata
+- 1920/21 Liga Mexicana a 1921/22 Liga Mexicana: jogos incompletos; pontos corridos
 - 1921/22 Liga Nacional: jogos incompletos; pontos corridos + desempate
 - 1922/23: pontos corridos
 - 1923/24: pontos corridos + desempate
@@ -274,8 +272,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
-- 1920/21 Liga Mexicana: Primeira fase (liga); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 1921/22 Liga Mexicana: Primeira fase (liga); Semifinal (mata_mata, jogo_unico); Desempate do título (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 1921/22 Liga Nacional: Primeira fase (liga); Desempate do título (mata_mata, jogo_unico)
 - 1923/24: Primeira fase (liga); Desempate do título (mata_mata, jogo_unico)
 - 1925/26: Primeira fase (liga); Desempate do título (mata_mata, ida_volta)
@@ -598,7 +594,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 Apertura | Toluca | Tigres |
 | 2026 Clausura | Cruz Azul | Pumas |
 
-**Rebaixados marcados na classificação:** 13 em 12 edições (só onde a tabela publicada marca a queda); quem mais caiu: San Sebastián de León (1), Veracruz (1), La Piedad (1), Atlas (1), Cuautla (1).
+**Rebaixados marcados na classificação:** 34 em 33 edições (só onde a tabela publicada marca a queda); quem mais caiu: Veracruz (4), Zacatepec (3), Atlas (2), Zamora (2), Tampico (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -702,6 +698,19 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - 1995/96: falta o Guadalajara x Pumas do 1º turno (não está na página); pela tabela, o Guadalajara venceu por 3-0.
 - Estádio só de 2002 em diante (ESPN) e nos jogos com "at X": as linhas de estádio das páginas da RSSSF ("Estadio Jalisco, Guadalajara", acima do jogo) ainda não são lidas.
 - Divergências de um gol ou de um resultado entre a página e a tabela dela em cerca de 30 edições: ficam como erro da página (o relatório diz qual clube e qual tabela).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/mex-1.md`):
+
+- MEX1-001 (alta) A vice inexistente (edições sem campeão) — 1930/31; 2020 Clausura: Wikipédia es (Primera División de México, 'Historial de temporadas'): 1930-31 'Suspendido', Clausura 2020 'Torneo finalizado debido a la pandemia', sem campeão nem subcampeão; RSSSF mexhist 'No championship awarded'. Cau
+- MEX1-002 (media) B pontos (leitura da tabela) — 1910/11; 1912/13; 1924/25; 1937/38; 1961/62; 2020 Clausura: RSSSF: mex62 'Guadalajara 26 20 1 5 58 17 41 3.41'; mex25 'América 12 10 2 0 21 4 5.25 22' (média antes dos pontos); mex38 'Marte 10 5 0 5 26 33 -7 10' (saldo antes dos pontos); mexhist Clausura 2020 'Pachuca 10 4 2 4 11
+- MEX1-003 (media) C jogos de outra competição (Copa Tower) — 1920/21 Liga Mexicana; 1921/22 Liga Mexicana: RSSSF mex21 e mex22: esses jogos estão sob 'Copa Tower 1921 (official cup)' e 'Copa Tower 1921-22 (Cup Tournament)', depois da tabela final da liga. | SUGESTÃO: cortar o trecho da Liga Mexicana no título 'Copa Tower' (sa
+- MEX1-004 (media) B/C playoff do rebaixamento dentro da tabela — 1932/33; 1968/69; 1970/71-1984/85 (14 edições): Plano de coleta 2.2 (jogos extras de rebaixamento ficam numa fase que começa por 'Desempate'); RSSSF mex72/mex73 ('Relegation playoffs'). | SUGESTÃO: renomear para 'Desempate do rebaixamento' e corrigir a fase dos 3 jogo
+- MEX1-005 (media) C datas das fases finais (liguilla) — 2002 Apertura a 2026 Clausura (96 jogos; lista em revisao/CCA/mex-1_fases_finais_datas.txt); provável também antes de 2002: A RSSSF põe a data no título ('First Leg [Dec 14]', 'Second Leg [Dec 17]'); ESPN: 96 de 465 jogos de fase final de 2002 em diante com data diferente (52 de finais): 2024 Clausura final em 23/05 e 26/05; 2003 Apertura em 
+- MEX1-006 (baixa) B critério da classificação — 2002 Apertura-2011 Clausura x 2011 Apertura-2026: docs/coleta/mex-1.md (coluna Classificação). | SUGESTÃO: um critério só para todos os torneios curtos (como na usa-1: tabela da fase regular com campeão e vice em cima), dito na observação; mexer em: coleta/mex-1/importa
+- MEX1-007 (baixa) D nomes de artilheiros — 2024 Apertura; 2025 Clausura; 2025 Apertura: Wikipédia en '2024–25 Liga MX season' (Top goalscorers: Paulinho, Toluca; Uroš Đurđević). | SUGESTÃO: 'Paulinho' nas três edições; fonte: https://en.wikipedia.org/wiki/2024%E2%80%9325_Liga_MX_season ; mexer em: coleta/me
+- MEX1-008 (baixa) D autores dos gols (texto da fonte no nome) — 1909/10; 1913/14; 1914/15; 1922/23; 1928/29; 1976/77: RSSSF (anotações entre parênteses depois do nome). | SUGESTÃO: limpar o parêntese ('(1p' = 1º tempo) do nome; mexer em: coleta/mex-1/autores.py
+- MEX1-010 (baixa) C mando e data (era amadora) — 1902/03: Wikipédia es 'Liga Mexicana de Football Amateur Association 1902-03' (com The Mexican Herald, Hemeroteca da UNAM): Reforma 5-0 México CC; Pachuca 0-1 Orizaba; British x Pachuca em 08/12/1902. | SUGESTÃO: conferir as 3 li
+- MEX1-011 (baixa) E cidade/região de clube que mudou de cidade — 2007 Apertura; 2003-2026: Wikipédia es 'Atlante Fútbol Club' (Cancún 2007-2020) e 'Club Necaxa' (Aguascalientes desde 2003). A identidade (mesmo clube) é a de todas as fontes; o plano diz 'mudança de cidade gera outro clube' (D-CCA-2). | SUGESTÃO
 
 ## 10. Arquivos e comandos
 

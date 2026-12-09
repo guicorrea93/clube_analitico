@@ -56,65 +56,65 @@ Gerado por `python coleta/gua-1/importar.py`. Pacote em `data/coleta/gua-1/pacot
 | 1991/92 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Municipal | RSSSF (guat92) |
 | 1992/93 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Aurora de Guatemala | RSSSF (guat93) |
 | 1993/94 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Municipal | RSSSF (guat94) |
-| 1994/95 | 11 | 0 (0) | 0 | 0 | 0 / 0 | Comunicaciones | RSSSF (guat95) |
+| 1994/95 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Comunicaciones | RSSSF (guat95) |
 | 1995/96 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Xelajú MC | RSSSF (guat96) |
-| 1996/97 | 13 | 164 (164) | 419 | 2 | 1 / 1 | Comunicaciones | RSSSF (guat97) |
-| 1997/98 | 12 | 162 (162) | 417 | 0 | 2 / 0 | Comunicaciones | RSSSF (guat98) |
-| 1998/99 | 15 | 220 (220) | 598 | 0 | 2 / 0 | Comunicaciones | RSSSF (guat99) |
-| 1999 Apertura | 12 | 145 (146) | 402 | 0 | 0 / 1 | Comunicaciones | RSSSF (guat00) |
-| 2000 Clausura | 12 | 146 (146) | 417 | 0 | 1 / 0 | Municipal | RSSSF (guat00) |
-| 2000 Apertura | 12 | 146 (146) | 414 | 0 | 0 / 1 | Municipal | RSSSF (guat01) |
-| 2001 Clausura | 12 | 147 (146) | 431 | 9 | 1 / 0 | Comunicaciones | RSSSF (guat01) |
-| 2001 Reordenamiento | 12 | 146 (146) | 420 | 0 | 1 / 0 | Municipal | RSSSF (guat02) |
-| 2002 Clausura | 10 | 100 (100) | 327 | 5 | 1 / 0 | Municipal | RSSSF (guat02) |
-| 2002 Apertura | 10 | 100 (100) | 269 | 5 | 1 / 0 | Comunicaciones | RSSSF (guat03) |
-| 2003 Clausura | 10 | 100 (100) | 269 | 5 | 1 / 0 | Comunicaciones | RSSSF (guat03) |
-| 2003 Apertura | 10 | 100 (100) | 291 | 0 | 1 / 0 | Municipal | RSSSF (guat04) |
-| 2004 Clausura | 10 | 100 (100) | 335 | 9 | 1 / 0 | Cobán Imperial | RSSSF (guat04) |
-| 2004 Apertura | 10 | 100 (100) | 319 | 11 | 1 / 0 | Municipal | RSSSF (guat05) |
-| 2005 Clausura | 10 | 100 (100) | 264 | 7 | 1 / 0 | Municipal | RSSSF (guat05) |
-| 2005 Apertura | 10 | 100 (100) | 274 | 0 | 1 / 0 | Municipal | RSSSF (guat06) |
-| 2006 Clausura | 10 | 100 (100) | 255 | 0 | 1 / 0 | Municipal | RSSSF (guat06) |
-| 2006 Apertura | 10 | 100 (100) | 275 | 234 | 1 / 0 | Municipal | RSSSF (guat07) |
-| 2007 Clausura | 10 | 100 (100) | 287 | 0 | 1 / 0 | Xelajú MC | RSSSF (guat07) |
-| 2007 Apertura | 10 | 100 (100) | 263 | 204 | 1 / 0 | Jalapa | RSSSF (guat08) |
-| 2008 Clausura | 10 | 100 (100) | 243 | 172 | 1 / 0 | Municipal | RSSSF (guat08) |
-| 2008 Apertura | 10 | 100 (100) | 261 | 247 | 1 / 0 | Comunicaciones | RSSSF (guat09) |
-| 2009 Clausura | 10 | 100 (100) | 239 | 228 | 0 / 0 | Jalapa | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2009 Apertura | 12 | 142 (142) | 358 | 329 | 1 / 0 | Municipal | RSSSF (guat2010) |
-| 2010 Clausura | 12 | 142 (142) | 350 | 241 | 1 / 0 | Municipal | RSSSF (guat2010) |
+| 1996/97 | 12 | 164 (164) | 419 | 2 | 1 / 1 | Comunicaciones | RSSSF (guat97 + jogos da fase final) |
+| 1997/98 | 12 | 162 (162) | 417 | 0 | 2 / 0 | Comunicaciones | RSSSF (guat98 + jogos da fase final) |
+| 1998/99 | 15 | 220 (220) | 598 | 0 | 2 / 0 | Comunicaciones | RSSSF (guat99 + jogos da fase final) |
+| 1999 Apertura | 12 | 145 (146) | 402 | 0 | 0 / 1 | Comunicaciones | RSSSF (guat00 + jogos da fase final) |
+| 2000 Clausura | 12 | 146 (146) | 417 | 0 | 1 / 0 | Municipal | RSSSF (guat00 + jogos da fase final) |
+| 2000 Apertura | 12 | 146 (146) | 414 | 0 | 0 / 1 | Municipal | RSSSF (guat01 + jogos da fase final) |
+| 2001 Clausura | 12 | 147 (146) | 431 | 9 | 1 / 0 | Comunicaciones | RSSSF (guat01 + jogos da fase final) |
+| 2001 Reordenamiento | 12 | 146 (146) | 420 | 0 | 1 / 0 | Municipal | RSSSF (guat02 + jogos da fase final) |
+| 2002 Clausura | 10 | 100 (100) | 327 | 5 | 1 / 0 | Municipal | RSSSF (guat02 + jogos da fase final) |
+| 2002 Apertura | 10 | 100 (100) | 269 | 5 | 1 / 0 | Comunicaciones | RSSSF (guat03 + jogos da fase final) |
+| 2003 Clausura | 10 | 100 (100) | 269 | 5 | 1 / 0 | Comunicaciones | RSSSF (guat03 + jogos da fase final) |
+| 2003 Apertura | 10 | 100 (100) | 291 | 0 | 1 / 0 | Municipal | RSSSF (guat04 + jogos da fase final) |
+| 2004 Clausura | 10 | 100 (100) | 335 | 9 | 1 / 0 | Cobán Imperial | RSSSF (guat04 + jogos da fase final) |
+| 2004 Apertura | 10 | 100 (100) | 319 | 11 | 1 / 0 | Municipal | RSSSF (guat05 + jogos da fase final) |
+| 2005 Clausura | 10 | 100 (100) | 264 | 7 | 1 / 0 | Municipal | RSSSF (guat05 + jogos da fase final) |
+| 2005 Apertura | 10 | 100 (100) | 274 | 0 | 1 / 0 | Municipal | RSSSF (guat06 + jogos da fase final) |
+| 2006 Clausura | 10 | 100 (100) | 255 | 0 | 1 / 0 | Municipal | RSSSF (guat06 + jogos da fase final) |
+| 2006 Apertura | 10 | 100 (100) | 275 | 234 | 1 / 0 | Municipal | RSSSF (guat07 + jogos da fase final) |
+| 2007 Clausura | 10 | 100 (100) | 287 | 0 | 1 / 0 | Xelajú MC | RSSSF (guat07 + jogos da fase final) |
+| 2007 Apertura | 10 | 100 (100) | 263 | 204 | 1 / 0 | Jalapa | RSSSF (guat08 + jogos da fase final) |
+| 2008 Clausura | 10 | 100 (100) | 243 | 172 | 1 / 0 | Municipal | RSSSF (guat08 + jogos da fase final) |
+| 2008 Apertura | 10 | 100 (100) | 261 | 247 | 1 / 0 | Comunicaciones | RSSSF (guat09 + jogos da fase final) |
+| 2009 Clausura | 10 | 100 (100) | 239 | 233 | 0 / 0 | Jalapa | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 2009 Apertura | 12 | 142 (142) | 358 | 329 | 1 / 0 | Municipal | RSSSF (guat2010 + jogos da fase final) |
+| 2010 Clausura | 12 | 142 (142) | 350 | 249 | 1 / 0 | Municipal | RSSSF (guat2010 + jogos da fase final) |
 | 2010 Apertura | 12 | 0 (0) | 0 | 0 | 0 / 0 | Comunicaciones | RSSSF (guat2011) |
 | 2011 Clausura | 12 | 0 (0) | 0 | 0 | 0 / 0 | Comunicaciones | RSSSF (guat2011) |
 | 2011 Apertura | 12 | 0 (0) | 0 | 0 | 0 / 0 | Municipal | RSSSF (guat2012) |
 | 2012 Clausura | 12 | 0 (0) | 0 | 0 | 0 / 0 | Xelajú MC | RSSSF (guat2012) |
-| 2012 Apertura | 12 | 146 (146) | 420 | 0 | 1 / 0 | Comunicaciones | RSSSF (guat2013) |
-| 2013 Clausura | 12 | 146 (146) | 370 | 1 | 1 / 0 | Comunicaciones | RSSSF (guat2013) |
-| 2013 Apertura | 12 | 146 (146) | 370 | 45 | 1 / 0 | Comunicaciones | RSSSF (guat2014) |
-| 2014 Clausura | 12 | 146 (146) | 384 | 1 | 1 / 0 | Comunicaciones | RSSSF (guat2014) |
-| 2014 Apertura | 12 | 142 (142) | 345 | 0 | 1 / 0 | Comunicaciones | RSSSF (guat2015) |
-| 2015 Clausura | 12 | 143 (142) | 340 | 6 | 1 / 0 | Comunicaciones | RSSSF (guat2015) |
-| 2015 Apertura | 12 | 142 (142) | 351 | 298 | 1 / 0 | Antigua GFC | RSSSF (guat2016) |
-| 2016 Clausura | 12 | 142 (142) | 364 | 268 | 1 / 0 | Suchitepéquez | RSSSF (guat2016) |
-| 2016 Apertura | 12 | 142 (142) | 332 | 224 | 1 / 0 | Antigua GFC | RSSSF (guat2017) |
-| 2017 Clausura | 12 | 142 (142) | 271 | 160 | 1 / 0 | Municipal | RSSSF (guat2017) |
-| 2017 Apertura | 12 | 142 (142) | 340 | 268 | 1 / 0 | Antigua GFC | RSSSF (guat2018) |
-| 2018 Clausura | 12 | 142 (142) | 353 | 0 | 1 / 0 | Guastatoya | RSSSF (guat2018) |
-| 2018 Apertura | 12 | 142 (142) | 339 | 0 | 1 / 0 | Guastatoya | RSSSF (guat2019) |
-| 2019 Clausura | 12 | 142 (142) | 336 | 0 | 1 / 0 | Antigua GFC | RSSSF (guat2019) |
-| 2019 Apertura | 12 | 142 (142) | 345 | 0 | 1 / 0 | Municipal | RSSSF (guat2020) |
+| 2012 Apertura | 12 | 146 (146) | 420 | 0 | 1 / 0 | Comunicaciones | RSSSF (guat2013 + jogos da fase final) |
+| 2013 Clausura | 12 | 146 (146) | 370 | 1 | 1 / 0 | Comunicaciones | RSSSF (guat2013 + jogos da fase final) |
+| 2013 Apertura | 12 | 146 (146) | 370 | 45 | 1 / 0 | Comunicaciones | RSSSF (guat2014 + jogos da fase final) |
+| 2014 Clausura | 12 | 146 (146) | 384 | 1 | 1 / 0 | Comunicaciones | RSSSF (guat2014 + jogos da fase final) |
+| 2014 Apertura | 12 | 142 (142) | 345 | 0 | 1 / 0 | Comunicaciones | RSSSF (guat2015 + jogos da fase final) |
+| 2015 Clausura | 12 | 143 (142) | 340 | 6 | 1 / 0 | Comunicaciones | RSSSF (guat2015 + jogos da fase final) |
+| 2015 Apertura | 12 | 142 (142) | 351 | 298 | 1 / 0 | Antigua GFC | RSSSF (guat2016 + jogos da fase final) |
+| 2016 Clausura | 12 | 142 (142) | 364 | 268 | 1 / 0 | Suchitepéquez | RSSSF (guat2016 + jogos da fase final) |
+| 2016 Apertura | 12 | 142 (142) | 332 | 224 | 1 / 0 | Antigua GFC | RSSSF (guat2017 + jogos da fase final) |
+| 2017 Clausura | 12 | 142 (142) | 271 | 160 | 1 / 0 | Municipal | RSSSF (guat2017 + jogos da fase final) |
+| 2017 Apertura | 12 | 142 (142) | 340 | 268 | 1 / 0 | Antigua GFC | RSSSF (guat2018 + jogos da fase final) |
+| 2018 Clausura | 12 | 142 (142) | 353 | 0 | 1 / 0 | Guastatoya | RSSSF (guat2018 + jogos da fase final) |
+| 2018 Apertura | 12 | 142 (142) | 339 | 0 | 1 / 0 | Guastatoya | RSSSF (guat2019 + jogos da fase final) |
+| 2019 Clausura | 12 | 142 (142) | 336 | 0 | 1 / 0 | Antigua GFC | RSSSF (guat2019 + jogos da fase final) |
+| 2019 Apertura | 12 | 142 (142) | 345 | 0 | 1 / 0 | Municipal | RSSSF (guat2020 + jogos da fase final) |
 | 2020 Clausura | 12 | 78 (78) | 176 | 0 | 0 / 0 | None | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2020 Apertura | 12 | 110 (110) | 276 | 0 | 2 / 0 | Guastatoya | RSSSF (guat2021) |
-| 2021 Clausura | 12 | 111 (111) | 260 | 11 | 2 / 0 | Santa Lucía Cotzumalguapa | RSSSF (guat2021) |
-| 2021 Apertura | 12 | 146 (146) | 318 | 0 | 1 / 0 | Malacateco | RSSSF (guat2022) |
-| 2022 Clausura | 12 | 146 (146) | 357 | 0 | 1 / 0 | Comunicaciones | RSSSF (guat2022) |
-| 2022 Apertura | 12 | 146 (146) | 359 | 0 | 1 / 0 | Cobán Imperial | RSSSF (guat2023) |
-| 2023 Clausura | 12 | 146 (146) | 360 | 0 | 1 / 0 | Xelajú MC | RSSSF (guat2023) |
-| 2023 Apertura | 12 | 110 (110) | 280 | 0 | 1 / 0 | Comunicaciones | RSSSF (guat2024) |
-| 2024 Clausura | 12 | 110 (110) | 262 | 1 | 1 / 0 | Municipal | RSSSF (guat2024) |
-| 2024 Apertura | 12 | 110 (110) | 254 | 0 | 1 / 0 | Xelajú MC | RSSSF (guat2025) |
-| 2025 Clausura | 11 | 124 (124) | 297 | 0 | 1 / 0 | Antigua GFC | RSSSF (guat2025) |
-| 2025 Apertura | 12 | 146 (146) | 351 | 0 | 1 / 0 | Antigua GFC | RSSSF (guat2026) |
-| 2026 Clausura | 12 | 146 (146) | 355 | 0 | 1 / 0 | Municipal | RSSSF (guat2026) |
+| 2020 Apertura | 12 | 110 (110) | 276 | 0 | 2 / 0 | Guastatoya | RSSSF (guat2021 + jogos da fase final) |
+| 2021 Clausura | 12 | 111 (111) | 260 | 11 | 2 / 0 | Santa Lucía Cotzumalguapa | RSSSF (guat2021 + jogos da fase final) |
+| 2021 Apertura | 12 | 146 (146) | 318 | 0 | 1 / 0 | Malacateco | RSSSF (guat2022 + jogos da fase final) |
+| 2022 Clausura | 12 | 146 (146) | 357 | 0 | 1 / 0 | Comunicaciones | RSSSF (guat2022 + jogos da fase final) |
+| 2022 Apertura | 12 | 146 (146) | 359 | 0 | 1 / 0 | Cobán Imperial | RSSSF (guat2023 + jogos da fase final) |
+| 2023 Clausura | 12 | 146 (146) | 360 | 0 | 1 / 0 | Xelajú MC | RSSSF (guat2023 + jogos da fase final) |
+| 2023 Apertura | 12 | 110 (110) | 280 | 0 | 1 / 0 | Comunicaciones | RSSSF (guat2024 + jogos da fase final) |
+| 2024 Clausura | 12 | 110 (110) | 262 | 1 | 1 / 0 | Municipal | RSSSF (guat2024 + jogos da fase final) |
+| 2024 Apertura | 12 | 110 (110) | 254 | 0 | 1 / 0 | Xelajú MC | RSSSF (guat2025 + jogos da fase final) |
+| 2025 Clausura | 11 | 124 (124) | 297 | 0 | 1 / 0 | Antigua GFC | RSSSF (guat2025 + jogos da fase final) |
+| 2025 Apertura | 12 | 146 (146) | 351 | 0 | 1 / 0 | Antigua GFC | RSSSF (guat2026 + jogos da fase final) |
+| 2026 Clausura | 12 | 146 (146) | 355 | 0 | 1 / 0 | Municipal | RSSSF (guat2026 + jogos da fase final) |
 
 ## Conferência e correções, edição a edição
 
@@ -296,7 +296,6 @@ Gerado por `python coleta/gua-1/importar.py`. Pacote em `data/coleta/gua-1/pacot
 
 ### 1996/97
 
-- tabela publicada x jogos — guat97:16: Azucareros tabela [22, 7, 9, 6, 25, 19] jogos [21, 7, 8, 6, 24, 18] — a outra tabela publicada (guat97) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — guat97:16: Sacachispas tabela [22, 4, 7, 11, 13, 30] jogos [22, 4, 7, 11, 14, 31] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 
 ### 1997/98
@@ -389,11 +388,11 @@ Gerado por `python coleta/gua-1/importar.py`. Pacote em `data/coleta/gua-1/pacot
 
 ### 2008 Apertura
 
-- ESPN: 98 jogos casados
+- ESPN: 99 jogos casados
 
 ### 2009 Clausura
 
-- ESPN: 98 jogos casados
+- ESPN: 100 jogos casados
 - decidido fora de campo — Zacapa Comunicaciones (2009-05-17): awarded 0-3; abandoned at 1-2
 
 ### 2009 Apertura
@@ -402,7 +401,7 @@ Gerado por `python coleta/gua-1/importar.py`. Pacote em `data/coleta/gua-1/pacot
 
 ### 2010 Clausura
 
-- ESPN: 106 jogos casados
+- ESPN: 108 jogos casados
 
 ### 2010 Apertura
 
@@ -426,7 +425,7 @@ Gerado por `python coleta/gua-1/importar.py`. Pacote em `data/coleta/gua-1/pacot
 
 ### 2013 Clausura
 
-- ESPN: 135 jogos casados
+- ESPN: 136 jogos casados
 
 ### 2013 Apertura
 
@@ -518,16 +517,16 @@ Gerado por `python coleta/gua-1/importar.py`. Pacote em `data/coleta/gua-1/pacot
 
 ### 2023 Apertura
 
-- ESPN: 109 jogos casados
+- ESPN: 110 jogos casados
 
 ### 2024 Clausura
 
-- ESPN: 109 jogos casados
+- ESPN: 110 jogos casados
 - decidido fora de campo — Municipal Mixco (2024-02-03): awarded 0-3; originally 0-0,
 
 ### 2024 Apertura
 
-- ESPN: 109 jogos casados
+- ESPN: 110 jogos casados
 - decidido fora de campo — Xinabajul Cobán Imperial (2024-08-04): awarded 0-3, Xinabajul forfeited
 
 ### 2025 Clausura
@@ -542,5 +541,5 @@ Gerado por `python coleta/gua-1/importar.py`. Pacote em `data/coleta/gua-1/pacot
 
 ### 2026 Clausura
 
-- ESPN: 143 jogos casados
+- ESPN: 144 jogos casados
 

@@ -5,9 +5,9 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 113, de 1908 a 2025/26; 90 sem jogos.
-- **Jogos:** 2578 (2565 com placar); **gols:** 8306; **gols com autor:** 267 (3%); **cartões:** 0.
-- **Clubes:** 54; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 112 edições; **tabelas publicadas guardadas para conferência:** 327 linhas.
+- **Jogos:** 2577 (2564 com placar); **gols:** 8303; **gols com autor:** 267 (3%); **cartões:** 0.
+- **Clubes:** 53; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Classificação final:** 112 edições; **tabelas publicadas guardadas para conferência:** 335 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 7c84c702.
 - **Observação da competição:** Port of Spain Football League (1908-1973), National League (1974-1995), Semi-Professional League (1996-1998) e Professional League / TT Premier League (1999-2025/26), como a contagem de títulos da RSSSF (112). Ficam fora a Tobago League, a Second League e as ligas locais.
 
@@ -41,9 +41,9 @@ antes do primeiro jogo: os de cima são o índice). O trecho vai até as copas, 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
 - **Edições em que todas as tabelas fecham com os jogos:** 18.
-- **Edições com alguma tabela divergente** (4; motivo no relatório, na edição): 1999, 2003, 2006, 2008.
-- **Edições sem tabela para conferir** (91): 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 2000, 2001, 2011/12.
-- **Edições com menos jogos que o esperado:** 2003 (176 de 180), 2005 (78 de 93).
+- **Edições com alguma tabela divergente** (3; motivo no relatório, na edição): 2003, 2006, 2008.
+- **Edições sem tabela para conferir** (92): 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2011/12.
+- **Edições com menos jogos que o esperado:** 2003 (176 de 180), 2005 (78 de 93), 2007 (151 de 150).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -60,10 +60,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 10 | 131 | 93% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 1041 | 99% | 0% | 100% | 0% | 0% | 0% | 8% | 0.0 |
+| 1990s | 10 | 131 | 95% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 1041 | 100% | 0% | 100% | 0% | 0% | 0% | 8% | 0.0 |
 | 2010s | 10 | 899 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 4 | 507 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 4 | 506 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.
 
@@ -81,9 +81,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1948: 9 clubes
 - 1949 a 1997: 0 clubes
 - 1998: 12 clubes
-- 1999 a 2000: 8 clubes
-- 2001: 7 clubes
-- 2002: 8 clubes
+- 1999 a 2002: 8 clubes
 - 2003: 10 clubes
 - 2004: 8 clubes
 - 2005: 7 clubes
@@ -93,7 +91,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2013/14 a 2014/15: 9 clubes
 - 2015/16 a 2018: 10 clubes
 - 2019/20: 11 clubes
-- 2023: 14 clubes
+- 2023: 12 clubes
 - 2023/24: 11 clubes
 - 2024/25 a 2025/26: 12 clubes
 
@@ -112,14 +110,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Formato** (fases na ordem, do edicoes.csv):
 
 - 1908 a 1997: sem jogos (só a tabela final)
-- 1998: jogos incompletos; pontos corridos
-- 1999: pontos corridos
+- 1998 a 1999: jogos incompletos; pontos corridos
 - 2000 a 2001: sem jogos (só a tabela final)
 - 2002 a 2010/11: pontos corridos
 - 2011/12: sem jogos (só a tabela final)
-- 2012/13 a 2019/20: pontos corridos
-- 2023: pontos corridos + mata-mata
-- 2023/24 a 2025/26: pontos corridos
+- 2012/13 a 2025/26: pontos corridos
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -129,13 +124,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2007: Primeira fase (liga); Segunda fase (liga)
 - 2008: Primeira fase (liga); Segunda fase (liga)
 - 2009: Primeira fase (liga); Segunda fase (liga)
-- 2023: Primeira fase (liga); Final (mata_mata, jogo_unico)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- lista de campeões da RSSSF: 81 edições
-- RSSSF: 30 edições
-- lista de campeões: 1 edições
+- lista de campeões da RSSSF: 80 edições
+- RSSSF: 32 edições
 
 **Observações das edições:**
 
@@ -227,6 +220,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1996: sem página da RSSSF: só o campeão da lista
 - 1997: a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
 - 1998: jogos incompletos: a página não tem as rodadas 12, 14, 20 e 21; a tabela só traz a ordem dos clubes
+- 1999: jogos incompletos: a página só tem os jogos até o meio da temporada; a tabela final só traz jogos e pontos
 - 2000: só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
 - 2001: só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
 - 2011/12: só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
@@ -265,7 +259,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Edição | Campeão | Vice |
 |---|---|---|
-| 1908 | Clydesdale | Local Forces |
+| 1908 | Clydesdale | Casuals |
 | 1909 | Casuals | Shamrock |
 | 1910 | Shamrock | Casuals |
 | 1911 | Shamrock | Casuals |
@@ -352,17 +346,17 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1995 | Defence Force | — |
 | 1996 | Defence Force | — |
 | 1997 | Defence Force | — |
-| 1998 | Joe Public | — |
-| 1999 | Defence Force | San Juan Jabloteh |
+| 1998 | Joe Public | Caledonia AIA |
+| 1999 | Defence Force | Joe Public |
 | 2000 | W Connection | Defence Force |
 | 2001 | W Connection | Joe Public |
 | 2002 | San Juan Jabloteh | W Connection |
 | 2003 | San Juan Jabloteh | W Connection |
-| 2004 | North East Stars | San Juan Jabloteh |
+| 2004 | North East Stars | W Connection |
 | 2005 | W Connection | San Juan Jabloteh |
-| 2006 | Joe Public | San Juan Jabloteh |
-| 2007 | San Juan Jabloteh | Caledonia AIA |
-| 2008 | San Juan Jabloteh | Caledonia AIA |
+| 2006 | Joe Public | W Connection |
+| 2007 | San Juan Jabloteh | Joe Public |
+| 2008 | San Juan Jabloteh | W Connection |
 | 2009 | Joe Public | San Juan Jabloteh |
 | 2010/11 | Defence Force | Caledonia AIA |
 | 2011/12 | W Connection | T&TEC |
@@ -379,11 +373,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Defence Force | Central FC |
 | 2025/26 | Defence Force | Club Sando |
 
-**Rebaixados marcados na classificação:** 3 em 2 edições (só onde a tabela publicada marca a queda); quem mais caiu: South West Drillers (1), Tobago United (1), Caledonia AIA (1).
+**Rebaixados marcados na classificação:** 3 em 2 edições (só onde a tabela publicada marca a queda); quem mais caiu: Futgof (1), Point Fortin Civic (1), Caledonia AIA (1).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
-- 1908: Local Forces +10
 - 1948: Malvern +2
 - 1948: St. Mary's -1
 - 2002: San Juan Jabloteh +1
@@ -392,9 +385,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/tri-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 1)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 2)
 
 - **trin98 · 150:** «Rounds 20-21 missing» → «Rounds 20 and 21 missing»: aviso de rodadas que faltam; o leitor lia "Rounds 20-21 missing" como jogo
+- **trin1908 · 23:** «19- ?   9» → «9»: gols contra do Local Forces desconhecidos (NB da página): a linha fica sem os gols
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`, 5)
 
@@ -428,7 +422,7 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 ## 8. O que não deu para coletar
 
-- **Edições sem jogos (90) e com jogos incompletos (1):** quase toda a Port of Spain Football League e a National League (a RSSSF só tem o campeão, ou a tabela em 1908-1911, 1931 e 1948). A lista não traz o vice: o vice é o 2º da classificação.
+- **Edições sem jogos (90) e com jogos incompletos (2):** quase toda a Port of Spain Football League e a National League (a RSSSF só tem o campeão, ou a tabela em 1908-1911, 1931 e 1948). A lista não traz o vice: o vice é o 2º da classificação.
 - **Edições sem jogos** (90): 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 2000, 2001, 2011/12.
 - **Décadas com menos da metade dos gols com autor:** 1990s, 2000s, 2010s, 2020s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1990s, 2000s, 2010s, 2020s.
@@ -440,6 +434,20 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - A lista de campeões não traz o vice: o vice é o 2º da classificação (e falta nas edições só com o campeão).
 - North East Stars e AC Port of Spain separados (regra do plano: mudança de cidade); a RSSSF os soma.
 - A ESPN não cobre a liga.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tri-1.md`):
+
+- TRI1-001 (alta) A/B vice e classificação (clube perdido) — 1999; 2004; 2006; 2007; 2008; 2009; 2010/11: RSSSF trin04 linha 219 " 2.Vibe CT 105 W Connection (Couva) 26 15 6 5 67-26 51"; trin06 linha 17 " 2.Vibe CT 105 W Connection 27 16 6 5 51-20 54"; trin08 linha 19 " 1.Vibe CT 105 W Connection 27 19 4 4 53-18 61"; Wikipéd
+- TRI1-002 (alta) B classificação (tabela agregada) — 2004; 2006; 2007; 2008; 2009: RSSSF trin07, linhas 354-363, "Big Six / Final Table": San Juan Jabloteh 62 (campeão), Joe Public 57, W Connection 55, Caledonia AIA 55...; trin06 linha 303 e trin09 linha 277 "Aggregate Final Table"; trin04 linha 217; W
+- TRI1-003 (alta) A/B vice e classificação (tabela parcial) — 1999: RSSSF trin99, linhas 10-22 e 112-116, "Final Table": Defence Force 28 j 64, Joe Public 55, Williams Connection 55, San Juan Jabloteh 53, Doc's Khelwalaas 41, Police 23, Futgof 18, Point Fortin CC 13 (excluído); a "Table:
+- TRI1-004 (alta) A/B vice e punição inventada — 1908: RSSSF trin1908: " 1.Clydesdale 11 9 1 1 23- 4 19 / 2.Casuals 11 8 1 2 39- 8 17 / 3.Local Forces 10 4 1 5 19- ? 9" (gols contra desconhecidos; o leitor tomou 19 por pontos) e "[*] includes championship play-off between Cl
+- TRI1-005 (alta) B classificação (clube perdido) — 2023/24; 2024/25; 2025/26: RSSSF trin2024 linha 23: " 6.1976 FC Phoenix 20 8 3 9 33-37 27 [P]"; rsssf_concacaf.linha_tabela devolve None para nome que começa por número | SUGESTÃO: o clube nas três edições; fonte: https://www.rsssf.org/tablest/tri
+- TRI1-006 (media) C jogo da 2ª divisão na 1ª — 2023: RSSSF trin2023, linhas 266-272: seção "Tier 2": "Final / 1976 FC Phoenix 2-1 Petit Valley/Diego Martin United / NB: 1976 FC Phoenix promoted" | SUGESTÃO: tirar o jogo (fim do trecho no título "Tier 2"); fonte: https://ww
+- TRI1-007 (media) A/B classificação e vice (a fonte tem a tabela) — 1998: RSSSF trin98, linhas 11-24, "Final Table": 1.Joe Public 51, 2.Caledonia AIA 45, 3.Queen's Park 44, 4.San Juan Jabloteh 36, depois a ordem do 5º ao 12º (Defence Force, Uprising Youths, United Petrotrin, Point Fortin, Supe
+- TRI1-008 (alta) A campeão (liga rival x liga da federação) — decisão — 1982; 1983: RSSSF trin82: "TTFA National League 1982" (participantes, entre eles Defence Force) e, à parte, "Trinidad and Tobago Premier Soccer League (TTPSL) 1982 / NB: rival league / ASL Sports [champions]"; trinchamp nota [*3] "c
+- TRI1-009 (media) C datas (ano errado) — 2003 (24 jogos); 2010/11 (100); 2012/13 (61); 2015/16 (110); 2025/26 (96, com datas em 2027): Wikipédia en "2010–11 TT Pro League": "season began on 23 April 2010 and ended on 1 February 2011"; RSSSF trin03: "Round 26 [Oct 29] [Dec 3] [Jan 25] / Round 27 [Nov 2]" | SUGESTÃO: lista revisao/CCC/datas_ano_errado.csv
+- TRI1-010 (baixa) A vices antigos (fonte nova) — 1908 a 1998 (81 edições sem vice): Wikipédia en "List of Trinidad and Tobago football champions" traz vice e 3º de quase todos os anos (ex.: 1913 Clydesdale, 1946 Sporting Club, 1965 Shamrock, 1997 Joe Public; "Unknown" em 1912 e 1919-1930) | SUGESTÃO: pr
+- TRI1-011 (baixa) A nome da época — 2023 a 2025/26: Wikipédia en "TT Premier Football League": a liga é a TT Premier Football League (TTPFL) desde 2023 | SUGESTÃO: nome_oficial "TT Premier Football League 2023" etc.; mexer em: coleta/tri-1/edicoes.py (nome por época)
 
 ## 10. Arquivos e comandos
 
@@ -459,7 +467,7 @@ Código em `coleta/tri-1/`:
 | `outras_fontes.py` | Casa os jogos da RSSSF com a ESPN (o ogol entra em 2025 e 2026). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 
-- Fontes baixadas: `data/coleta/tri-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`.
+- Fontes baixadas: `data/coleta/tri-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`, do ogol em `data/cache/ogol-tri-1/`.
 - Pacote: `data/coleta/tri-1/pacote/`; relatório: `docs/coleta/tri-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

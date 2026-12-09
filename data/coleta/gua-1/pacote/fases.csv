@@ -5,7 +5,7 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 1997/98,1,Primeira fase,liga,,pontos_corridos,
 1997/98,2,Final,mata_mata,,ida_volta,
 1998/99,1,Primeira fase,liga,,pontos_corridos,
-1998/99,2,Grupo do rebaixamento,liga,,pontos_corridos,
+1998/99,2,Desempate do rebaixamento,mata_mata,,ida_volta,
 1998/99,3,Fase final,liga,,pontos_corridos,
 1998/99,4,Semifinal,mata_mata,,jogo_unico,
 1999 Apertura,1,Primeira fase,liga,,pontos_corridos,

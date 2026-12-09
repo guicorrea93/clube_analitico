@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 89, de 1965/66 a 2026 Clausura; 35 sem jogos.
-- **Jogos:** 5391 (5385 com placar); **gols:** 13983; **gols com autor:** 2564 (18%); **cartões:** 0.
+- **Jogos:** 5389 (5383 com placar); **gols:** 13981; **gols com autor:** 2584 (18%); **cartões:** 0.
 - **Clubes:** 55; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 89 edições; **tabelas publicadas guardadas para conferência:** 992 linhas.
-- **No banco:** sim; **último commit do pacote:** 85c4da52.
+- **No banco:** ainda não; **último commit do pacote:** 85c4da52.
 - **Observação da competição:** Liga Nacional de Honduras de 1965/66 ao Clausura 2026, uma edição por título, como a lista de campeões da RSSSF: um campeão por temporada até 1996/97 (1972/73 abandonada, sem campeão), Apertura e Clausura de 1997/98 em diante (1999, torneio único; Clausura 2020 sem campeão). Até 1995/96 só as tabelas. A Liga Amateur de 1947-1964 fica fora (não é reconhecida pela liga).
 
 ## 2. Edições, fontes e regras
@@ -56,10 +56,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 5 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 11 | 599 | 99% | 0% | 99% | 0% | 0% | 0% | 1% | 0.0 |
-| 2000s | 20 | 1918 | 99% | 31% | 99% | 24% | 1% | 0% | 28% | 0.0 |
-| 2010s | 20 | 1596 | 100% | 93% | 100% | 74% | 31% | 0% | 28% | 0.0 |
-| 2020s | 13 | 1278 | 100% | 98% | 100% | 97% | 97% | 0% | 0% | 0.0 |
+| 1990s | 11 | 597 | 99% | 0% | 90% | 0% | 0% | 0% | 1% | 0.0 |
+| 2000s | 20 | 1918 | 99% | 31% | 92% | 25% | 1% | 0% | 28% | 0.0 |
+| 2010s | 20 | 1596 | 100% | 95% | 91% | 75% | 32% | 0% | 29% | 0.0 |
+| 2020s | 13 | 1278 | 100% | 99% | 92% | 99% | 99% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.
 
@@ -360,7 +360,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 Apertura | Olimpia de Tegucigalpa | Marathón |
 | 2026 Clausura | Motagua | Marathón |
 
-**Rebaixados marcados na classificação:** 29 em 26 edições (só onde a tabela publicada marca a queda); quem mais caiu: Universidad (3), Troya (2), Atlético Español de Honduras (2), Atlético Indio (2), Sula (2).
+**Rebaixados marcados na classificação:** 45 em 43 edições (só onde a tabela publicada marca a queda); quem mais caiu: Victoria (3), Universidad (3), Troya (2), Atlético Indio (2), Federal (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -420,6 +420,15 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Apertura 2010 a Clausura 2012 só com as tabelas (a página da RSSSF não tem a fase regular).
 - Erros de um resultado na própria página em 1997 Apertura, 2002 Apertura, 2002 Clausura, 2005 Apertura e 2007 Clausura: explicados no relatório.
 - Liga Amateur de Honduras (1947-1964) fora do hon-1 (decisão de 24/11); se o Guilherme quiser, entra como competição própria.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/hon-1.md`):
+
+- HON1-001 (media) C datas do mata-mata — 52 edições, 1996/97 a 2026 Clausura (lista: python -I revisao/CCB/mesmo_dia.py hon-1): RSSSF hond98: 'First Legs [Oct 3,4]', 'Second Legs [Oct 11]', 'First Leg [Oct 18]', 'Second Leg [Oct 25]'; hond97: 'First Leg [Jun 22]', 'Second Leg [Jun 29]'. O leitor comum trata 'First Leg [Oct 18]' (título com a data
+- HON1-002 (media) C jogo de outra competição — 1996/97; 1998 Clausura: RSSSF hond97 'Super Copa 1997 [Aug 15, San Pedro Sula] Platense 0-1 Olimpia'; hond98 'Super Copa 1997-98 [Jan 21, 1999, Tegucigalpa] Motagua 1-0 Platense'. | SUGESTÃO: tirar os 2 jogos (supercopa, fora da liga); mexer em
+- HON1-003 (alta) B rebaixados — 1982; 1989/90; 1995/96; 1997 Apertura a 2026 Clausura; 1967/68; 1985: Wikipédia es (Historial, coluna Descendido): Atlético Independiente 1982-83, Curacao 1989-90, Broncos 1995, Palestino Ap.1997, Atlético Independiente Cl.1998, Real Maya 1999, Federal 2000, Broncos 2001, Deportes Savio 20
+- HON1-004 (media) E mesmo clube em dois cadastros — 1969/70: RSSSF hondhist, 1968/69: 'NB: Honduras changed name to Progreso for 1969/70'; Wikipédia es: descendido 1969-70 'Honduras'. Mesma cidade, troca de nome = mesmo clube (plano 2.2). | SUGESTÃO (decisão do Guilherme): juntar 
+- HON1-005 (baixa) B pontos por vitória — 1974: RSSSF hondhist 1974: 'NB: 3 points per win'; empates decididos nos pênaltis (1 ponto ao vencedor e 0 ao perdedor nas rodadas 1-9; 2 e 1 nas rodadas 10-36). | SUGESTÃO: pontos_vitoria 3, pontos_empate 0 e os pontos dos pê
+- HON1-006 (baixa) D nomes dos autores — 2001 Apertura; 2006 Clausura; 2006 Apertura: gols.csv; RSSSF hond02/hond06 | SUGESTÃO: limpar minuto/acréscimo/'pen' do nome e ler a página com a codificação certa (Hernández); mexer em: coleta/hon-1/autores.py e ler_rsssf.linhas() (CONSERTA_TEXTO)
 
 ## 10. Arquivos e comandos
 

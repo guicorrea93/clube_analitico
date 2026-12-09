@@ -41,8 +41,8 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1973/74,33,33,0,0,123,0,campeão Transvaal de Paramaribo (RSSSF: Transvaal; Wikipédia: -)
 1974,87,87,0,0,271,1,campeão Transvaal de Paramaribo (RSSSF: Transvaal; Wikipédia: -)
 1975/76,68,68,0,0,229,0,campeão Robinhood (RSSSF: Robinhood; Wikipédia: -)
-1976/77,25,25,0,0,88,0,campeão Robinhood (RSSSF: Robinhood; Wikipédia: -)
-1977/78,28,28,0,0,84,1,campeão Voorwaarts (RSSSF: Voorwaarts; Wikipédia: -)
+1976/77,24,24,0,0,87,0,campeão Robinhood (RSSSF: Robinhood; Wikipédia: -)
+1977/78,27,27,0,0,81,1,campeão Voorwaarts (RSSSF: Voorwaarts; Wikipédia: -)
 1978,25,25,0,0,88,0,campeão Leo Victor (RSSSF: Leo Victor; Wikipédia: -)
 1979/80,19,19,0,0,77,0,campeão Robinhood (RSSSF: Robinhood; Wikipédia: -)
 1980/81,20,20,0,0,54,0,campeão Robinhood (RSSSF: Robinhood; Wikipédia: -)
@@ -87,4 +87,4 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 2023,156,156,1,0,600,0,campeão Robinhood (RSSSF: Robinhood; Wikipédia: -)
 2024,95,95,1,0,308,2,campeão Robinhood (RSSSF: Robinhood; Wikipédia: -)
 2025,101,100,1,0,307,0,campeão Inter Moengotapoe (RSSSF: Inter Moengotapoe; Wikipédia: -)
-2025/26,118,118,1,0,378,0,campeão Broki (RSSSF: Broki; Wikipédia: -)
+2025/26,118,118,0,1,378,0,campeão Broki (RSSSF: Broki; Wikipédia: -); divergências explicadas no relatório

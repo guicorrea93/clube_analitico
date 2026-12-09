@@ -12,6 +12,9 @@ EXTRAS: dict[str, list[dict]] = {}
 CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     ("trin98", 150): ("Rounds 20-21 missing", "Rounds 20 and 21 missing",
                       "aviso de rodadas que faltam; o leitor lia \"Rounds 20-21 missing\" como jogo"),
+    # TRI1-004: a página não tem os gols contra do Local Forces ("19- ?"); o leitor tomava o 19 (gols pró) por pontos e o
+    # Local Forces ia a vice com 19. A linha fica sem os gols (J V E D e os 9 pontos), como as tabelas só com pontos
+    ("trin1908", 23): ("19- ?   9", "9", "gols contra do Local Forces desconhecidos (NB da página): a linha fica sem os gols"),
 }
 CORRIGE: dict[tuple[str, str], dict] = {}
 TABELAS_FORA: dict[tuple[str, str], str] = {}

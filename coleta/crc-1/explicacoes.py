@@ -22,3 +22,11 @@ EXPLICACOES: dict[str, list[str]] = {
     "2003/04": ["falta um Pérez Zeledón x Carmelita no Apertura (a página só tem o jogo de ida, 3-0); pela tabela, a volta foi "
                 "empate 1-1"],
 }
+
+
+# Vice por outra fonte, onde a lista de campeões da RSSSF não tem ou erra (revisão de 03/12/2026): temporada -> (vice, fonte)
+VICES_OUTRAS_FONTES: dict[str, tuple[str, str]] = {
+    # CRC1-004: a lista diz "La Libertad (Orión?)"; a tabela final de cos32 tem o Orión em 2º (18 pts) e a Wikipédia es
+    # dá o Orión como subcampeão
+    "1932": ("Orión", "RSSSF cos32 (tabela final) e Wikipédia es"),
+}

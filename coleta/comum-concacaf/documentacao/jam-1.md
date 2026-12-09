@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 52, de 1973/74 a 2025/26; 18 sem jogos.
-- **Jogos:** 5460 (5439 com placar); **gols:** 12941; **gols com autor:** 2457 (19%); **cartões:** 0.
-- **Clubes:** 60; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
-- **Classificação final:** 51 edições; **tabelas publicadas guardadas para conferência:** 450 linhas.
-- **No banco:** sim; **último commit do pacote:** ce2affd5.
+- **Jogos:** 5450 (5429 com placar); **gols:** 12905; **gols com autor:** 2461 (19%); **cartões:** 0.
+- **Clubes:** 55; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
+- **Classificação final:** 51 edições; **tabelas publicadas guardadas para conferência:** 451 linhas.
+- **No banco:** ainda não; **último commit do pacote:** ce2affd5.
 - **Observação da competição:** National League (hoje Jamaica Premier League) de 1973/74 a 2025/26, uma edição por temporada, como a lista da RSSSF (50 títulos; 1978/79 e 2019/20 abandonadas, sem campeão). Até 1996/97 só as finais (quando a página tem) ou só o campeão e o vice. O All-Island Championship (1933/34 e 1951/52) fica fora.
 
 ## 2. Edições, fontes e regras
@@ -43,7 +43,7 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 16.
 - **Edições com alguma tabela divergente** (10; motivo no relatório, na edição): 1998/99, 1999/00, 2000/01, 2002/03, 2003/04, 2004/05, 2008/09, 2009/10, 2010/11, 2022/23.
 - **Edições sem tabela para conferir** (26): 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 2011/12, 2019/20.
-- **Edições com menos jogos que o esperado:** 1999/00 (130 de 167), 2001/02 (149 de 198), 2002/03 (195 de 252), 2003/04 (200 de 260), 2004/05 (206 de 404), 2008/09 (233 de 231), 2010/11 (230 de 232), 2014/15 (205 de 203), 2015/16 (204 de 203), 2016/17 (212 de 207), 2025/26 (284 de 283).
+- **Edições com menos jogos que o esperado:** 1998/99 (130 de 134), 1999/00 (130 de 167), 2000/01 (146 de 286), 2001/02 (149 de 198), 2002/03 (195 de 252), 2003/04 (200 de 260), 2004/05 (206 de 404), 2008/09 (233 de 231), 2010/11 (230 de 232), 2014/15 (205 de 203), 2015/16 (204 de 203), 2016/17 (212 de 207), 2025/26 (284 de 283).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -51,12 +51,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1970s | 7 | 3 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 9 | 6 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 422 | 89% | 0% | 95% | 0% | 0% | 0% | 1% | 0.0 |
-| 2000s | 10 | 1999 | 99% | 0% | 100% | 1% | 0% | 0% | 52% | 0.0 |
-| 2010s | 10 | 1872 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 6 | 1158 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 7 | 3 | 33% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 9 | 6 | 33% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 421 | 93% | 0% | 91% | 0% | 0% | 0% | 1% | 0.0 |
+| 2000s | 10 | 1990 | 100% | 0% | 98% | 1% | 0% | 0% | 52% | 0.0 |
+| 2010s | 10 | 1872 | 100% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 6 | 1158 | 100% | 0% | 95% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.
 
@@ -72,11 +72,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1984/85: 2 clubes
 - 1985/86 a 1995/96: 0 clubes
 - 1996/97: 4 clubes
-- 1997/98: 15 clubes
+- 1997/98: 14 clubes
 - 1998/99: 12 clubes
-- 1999/00: 10 clubes
-- 2000/01: 15 clubes
-- 2001/02: 10 clubes
+- 1999/00 a 2001/02: 10 clubes
 - 2002/03 a 2019/20: 12 clubes
 - 2021: 11 clubes
 - 2022: 12 clubes
@@ -101,8 +99,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1977/78 a 1982/83: sem jogos (só a tabela final)
 - 1983/84 a 1984/85: jogos incompletos; mata-mata
 - 1985/86 a 1995/96: sem jogos (só a tabela final)
-- 1996/97: jogos incompletos; mata-mata
-- 1997/98: mata-mata
+- 1996/97 a 1997/98: jogos incompletos; mata-mata
 - 1998/99 a 1999/00: pontos corridos + mata-mata
 - 2000/01 a 2004/05: pontos corridos + mata-mata + pontos corridos + mata-mata
 - 2005/06 a 2006/07: pontos corridos + mata-mata
@@ -121,7 +118,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1997/98: Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 1998/99: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 1999/00: Primeira fase (liga); Segunda fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2000/01: Primeira fase (liga); Final de turno (mata_mata, jogo_unico); Terceira fase (liga); Segunda fase (liga); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2000/01: Primeira fase (liga); Final de turno (mata_mata, jogo_unico); Terceira fase (liga); Segunda fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2001/02: Primeira fase (liga); Final de turno (mata_mata, jogo_unico); Terceira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2002/03: Primeira fase (liga); Final de turno (mata_mata, jogo_unico); Terceira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2003/04: Primeira fase (liga); Final de turno (mata_mata, jogo_unico); Terceira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
@@ -148,9 +145,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- RSSSF: 27 edições
+- RSSSF: 28 edições
 - lista de campeões da RSSSF: 22 edições
-- calculada: 2 edições
+- calculada: 1 edições
 
 **Observações das edições:**
 
@@ -177,6 +174,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1994/95: sem a fase de liga na página da RSSSF: só o campeão e o vice da lista
 - 1995/96: sem a fase de liga na página da RSSSF: só o campeão e o vice da lista
 - 1996/97: jogos incompletos: só a final (e as semifinais, quando há) da National League: a página não tem a fase anterior
+- 1997/98: jogos incompletos: a página só tem parte dos resultados da fase de liga; a tabela publicada só traz os pontos
 - 2011/12: só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
 - 2019/20: temporada abandonada, sem título (pandemia de covid-19); a classificação é a tabela do momento
 
@@ -258,7 +256,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Cavalier | Mount Pleasant |
 | 2025/26 | Portmore United | Cavalier |
 
-**Rebaixados marcados na classificação:** 54 em 19 edições (só onde a tabela publicada marca a queda); quem mais caiu: Reno (5), Montego Bay United (5), Sporting Central Academy (4), Arnett Gardens (3), Humble Lion (3).
+**Rebaixados marcados na classificação:** 42 em 21 edições (só onde a tabela publicada marca a queda); quem mais caiu: Montego Bay United (4), Constant Spring (2), Reno (2), Wadadah (2), Rivoli United (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -292,6 +290,10 @@ Registradas em `coleta/jam-1/explicacoes.py`; cada uma também aparece no relat�
 ### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 1)
 
 - **jam01 · 308:** «bt      Seba U.         [inferred (awarded 0-0 win?)]» → «awd     Seba U.         [awarded to Hazard U. (inferred)]»: "bt" (venceu) sem placar, com a nota da RSSSF de que a vitória foi dada fora de campo (inferida): vira jogo decidido a favor do Hazard United; o leitor lia a nota como clube
+
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 1)
+
+- **1997/98 · jam98:258:** [descartado] "Constant 3-0 Waterside": o Waterside não é da liga (a tabela publicada tem 14 clubes, sem ele); provável erro da página, a conferir no Gleaner
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`, 11)
 
@@ -331,7 +333,7 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 ## 8. O que não deu para coletar
 
-- **Edições sem jogos (18) e só com a final (6):** até 1996/97 as páginas da RSSSF misturam a liga de Kingston (KSAFA) e trazem da National League no máximo a final; entram só as finais (1973/74, 1974/75, 1976/77, 1983/84, 1984/85 e 1996/97) e os outros anos só com o campeão e o vice. A página `jam83` traz a temporada que as fontes atuais chamam de 1983/84 (nota da lista de campeões). 2011/12 só com a tabela.
+- **Edições sem jogos (18) e só com a final (7):** até 1996/97 as páginas da RSSSF misturam a liga de Kingston (KSAFA) e trazem da National League no máximo a final; entram só as finais (1973/74, 1974/75, 1976/77, 1983/84, 1984/85 e 1996/97) e os outros anos só com o campeão e o vice. A página `jam83` traz a temporada que as fontes atuais chamam de 1983/84 (nota da lista de campeões). 2011/12 só com a tabela.
 - **Edições sem jogos** (18): 1975/76, 1977/78, 1978/79, 1979/80, 1980/81, 1982/83, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 2011/12.
 - **Décadas com menos da metade dos gols com autor:** 1970s, 1980s, 1990s, 2010s, 2020s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
@@ -343,6 +345,19 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - 1998/99 a 2002/03: jogos só com o resultado (sem placar) na página, fora dos jogos; 2011/12 só com a tabela.
 - Hazard United de May Pen separado do Portmore United (regra do plano); a RSSSF conta os 8 títulos juntos.
 - A ESPN não cobre a liga; o ogol tem a liga (`/competicao/liga-jamaicana`) e pode completar hora e data num passo futuro.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/jam-1.md`):
+
+- JAM1-001 (alta) B classificação (clube perdido) — 1998/99: RSSSF jam99, linha 22: " 7.Olympic Gardens (Kingston?) 22 8 4 10 25-33 28" (12 clubes); a "?" dentro dos parênteses derruba a linha | SUGESTÃO: Olympic Gardens 7º (22 j, 8-4-10, 25-33, 28 pts), Constant Spring 8º ... Leg
+- JAM1-002 (alta) A/B pódio (3º e 4º lugar) — 2009/10; 2012/13; 2018/19; 2021; 2022; 2023/24 (e semifinalista abaixo do 4º em 1999/00 e 2017/18): Wikipédia en "Jamaica Premier League", tabela "Finalists by Season" (3º/4º): 2009/10 Waterhouse/St. George's; 2012/13 Portmore/Arnett; 2018/19 Cavalier 1-0 Mount Pleasant; 2021 Tivoli 1-1 (4-3 pen) Mount Pleasant; 2022 C
+- JAM1-003 (alta) B classificação (calculada com resultados parciais) — 1997/98: RSSSF jam98, linhas 13-30, "Table [only points totals of top-4 confirmed]": Arnett 54, Waterhouse 51, Tivoli 49, Seba United 44, Constant Spring 42, Harbour View 39, Wadadah 36, Hazard 35, Legend 34, Olympic Gardens 30, 
+- JAM1-004 (media) C fases e jogos repetidos — 1997/98: RSSSF jam98: "Championship Playoff" no alto (linhas 32-41) e repetido no fim (285-294); "Available results" = liga; linha 156 "Mid-season Final [not league match]"; datas "[Apr 15 ...; Apr 22 ...]" e "[Apr 25 ...; May 3 
+- JAM1-005 (media) C jogos de outra competição — 2000/01: RSSSF jam01, linhas 449-478: "\"Jackie Bell Knockout Competition\" 2000/01 [cup tournament for the Kingston and St. Andrew district]", logo depois de "Arnett Gardens (Kingston) Champions 2000/01" | SUGESTÃO: cortar o tre
+- JAM1-006 (media) C datas (ano errado) — 2007/08 (150 jogos); 2018/19 (100); 2023/24 (143); 2025/26 (231, 223 deles com data em 2027): RSSSF jam2026, linhas 142-163: "Round 10 [Dec 7] [Dec 8] [Jan 1] / Round 11 [Dec 10] ..." (o leitor faz dezembro->janeiro duas vezes); Wikipédia en "2025–26 Jamaica Premier League": temporada de set/2025 a mai/2026 | SUG
+- JAM1-007 (media) C datas do mata-mata (herdadas) — 1998/99; 2001/02 a 2004/05; 2015/16; 2018/19; 2021; 2022; 2022/23; 2023/24; 2025/26: RSSSF jam2022, linhas 300-326: "First Legs [Jun 20]", "Second Legs [Jun 23]", "Third Place Match [Jul 3]", "Final [Jul 3]"; Wikipédia en "2015–16 National Premier League": final em 01/05/2016 | SUGESTÃO: data do título d
+- JAM1-008 (baixa) C fase fora da tabela sem "Desempate" — 2000/01 a 2012/13: Plano de coleta, seção 2.2: "os jogos extras ... que não contam na tabela ficam numa fase cujo nome começa por \"Desempate\"" | SUGESTÃO: renomear para "Desempate - final de turno" (ou o agente 1 aceitar uma lista de fas
+- JAM1-009 (baixa) C cobertura (fonte nova) — 2011/12: ogol tem o calendário da National Premier League 2011/2012 (edição 52890; página 2 baixada, com jogos desde 02/11/2011) | SUGESTÃO: completar os jogos pelo ogol (em lote, página a página; o ogol às vezes devolve a página
+- JAM1-011 (baixa) F ordem das fases — 2000/01; 2004/05: data/coleta/jam-1/pacote/fases.csv: "2000/01,3,Terceira fase" e "2000/01,4,Segunda fase" (o mesmo em 2004/05); pelas datas, a Segunda fase (2000-11-29 a 2001-01-07) vem antes da Terceira (2001-01-31 a 2001-04-25) | SUGES
 
 ## 10. Arquivos e comandos
 
@@ -362,7 +377,7 @@ Código em `coleta/jam-1/`:
 | `outras_fontes.py` | Casa os jogos da RSSSF com a ESPN (o ogol entra em 2025 e 2026). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 
-- Fontes baixadas: `data/coleta/jam-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`.
+- Fontes baixadas: `data/coleta/jam-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`, do ogol em `data/cache/ogol-jam-1/`.
 - Pacote: `data/coleta/jam-1/pacote/`; relatório: `docs/coleta/jam-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

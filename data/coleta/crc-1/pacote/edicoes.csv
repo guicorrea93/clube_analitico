@@ -10,7 +10,7 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1929,1929,1929,Primera División de Costa Rica 1929,4,2,sem jogos (só a tabela final),La Libertad,Alajuelense,RSSSF,"só a tabela: a página da RSSSF não tem os jogos (os da final, quando há, ficam de fora)"
 1930,1930,1930,Primera División de Costa Rica 1930,6,2,sem jogos (só a tabela final),Herediano,Gimnástica Española,RSSSF,"só a tabela: a página da RSSSF não tem os jogos (os da final, quando há, ficam de fora)"
 1931,1931,1931,Primera División de Costa Rica 1931,5,2,sem jogos (só a tabela final),Herediano,Orión,RSSSF,"só a tabela: a página da RSSSF não tem os jogos (os da final, quando há, ficam de fora)"
-1932,1932,1932,Primera División de Costa Rica 1932,8,2,sem jogos (só a tabela final),Herediano,La Libertad,RSSSF,"só a tabela: a página da RSSSF não tem os jogos (os da final, quando há, ficam de fora)"
+1932,1932,1932,Primera División de Costa Rica 1932,8,2,sem jogos (só a tabela final),Herediano,Orión,RSSSF,"só a tabela: a página da RSSSF não tem os jogos (os da final, quando há, ficam de fora)"
 1933,1933,1933,Primera División de Costa Rica 1933,8,2,sem jogos (só a tabela final),Herediano,Gimnástica Española,RSSSF,"só a tabela: a página da RSSSF não tem os jogos (os da final, quando há, ficam de fora)"
 1934,1934,1934,Primera División de Costa Rica 1934,8,2,sem jogos (só a tabela final),La Libertad,Alajuela Junior,RSSSF,"só a tabela: a página da RSSSF não tem os jogos (os da final, quando há, ficam de fora)"
 1935,1935,1935,Primera División de Costa Rica 1935,7,2,sem jogos (só a tabela final),Herediano,Alajuela Junior,RSSSF,"só a tabela: a página da RSSSF não tem os jogos (os da final, quando há, ficam de fora)"
@@ -72,10 +72,10 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1992/93,1992,1993,Primera División de Costa Rica 1992/93,0,2,sem jogos (só a tabela final),Herediano,Cartaginés,RSSSF,"só a tabela: a página da RSSSF não tem os jogos (os da final, quando há, ficam de fora)"
 1993/94,1993,1994,Primera División de Costa Rica 1993/94,0,2,sem jogos (só a tabela final),Saprissa,Alajuelense,,sem página da RSSSF: só o campeão e o vice da lista
 1994/95,1994,1995,Primera División de Costa Rica 1994/95,12,2,sem jogos (só a tabela final),Saprissa,Alajuelense,RSSSF,"só a tabela: a página da RSSSF não tem os jogos (os da final, quando há, ficam de fora)"
-1995/96,1995,1996,Primera División de Costa Rica 1995/96,28,3,sem jogos (só a tabela final),Alajuelense,Cartaginés,RSSSF,"só a tabela: a página da RSSSF não tem os jogos (os da final, quando há, ficam de fora)"
+1995/96,1995,1996,Primera División de Costa Rica 1995/96,12,3,sem jogos (só a tabela final),Alajuelense,Cartaginés,RSSSF,"só a tabela: a página da RSSSF não tem os jogos (os da final, quando há, ficam de fora)"
 1996/97,1996,1997,Primera División de Costa Rica 1996/97,12,3,pontos corridos + mata-mata,Alajuelense,Saprissa,RSSSF,
 1997/98,1997,1998,Primera División de Costa Rica 1997/98,12,3,pontos corridos + mata-mata,Saprissa,Alajuelense,RSSSF,
-1998/99,1998,1999,Primera División de Costa Rica 1998/99,14,3,pontos corridos,Saprissa,Alajuelense,RSSSF,
+1998/99,1998,1999,Primera División de Costa Rica 1998/99,12,3,pontos corridos,Saprissa,Alajuelense,RSSSF,
 1999/00,1999,2000,Primera División de Costa Rica 1999/00,12,3,pontos corridos,Alajuelense,Saprissa,RSSSF,
 2000/01,2000,2001,Primera División de Costa Rica 2000/01,12,3,pontos corridos + mata-mata,Alajuelense,Herediano,RSSSF,
 2001/02,2001,2002,Primera División de Costa Rica 2001/02,12,3,pontos corridos + mata-mata,Alajuelense,Santos de Guápiles,RSSSF,

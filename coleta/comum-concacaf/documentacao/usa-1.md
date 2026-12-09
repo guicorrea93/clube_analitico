@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 63, de 1921/22 a 2025; 35 sem jogos.
-- **Jogos:** 8708 (8688 com placar); **gols:** 24858; **gols com autor:** 22327 (90%); **cartões:** 30061.
-- **Clubes:** 134; **artilheiros:** 22 edições com artilheiro (28 linhas, com empates).
-- **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 940 linhas.
-- **No banco:** sim; **último commit do pacote:** 85c4da52.
+- **Jogos:** 8708 (8688 com placar); **gols:** 24858; **gols com autor:** 22417 (90%); **cartões:** 30214.
+- **Clubes:** 135; **artilheiros:** 22 edições com artilheiro (28 linhas, com empates).
+- **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 949 linhas.
+- **No banco:** ainda não; **último commit do pacote:** 85c4da52.
 - **Observação da competição:** 1ª divisão dos EUA, uma edição por título, como a lista "Division I" da RSSSF: ASL I (1921/22-1932/33, só tabelas), as duas ligas de 1967 (United Soccer Association e NPSL), NASL (1968-1984, só tabelas) e MLS (1996-2025; campeão = MLS Cup). Sem 1ª divisão de 1985 a 1995. Clubes do Canadá com país CAN.
 
 ## 2. Edições, fontes e regras
@@ -60,9 +60,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 5 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 4 | 385 | 100% | 0% | 54% | 0% | 0% | 0% | 48% | 0.0 |
-| 2000s | 10 | 1943 | 100% | 77% | 28% | 65% | 53% | 23% | 69% | 2.8 |
-| 2010s | 10 | 3518 | 100% | 99% | 0% | 99% | 96% | 83% | 99% | 3.6 |
-| 2020s | 6 | 2862 | 100% | 99% | 27% | 99% | 99% | 88% | 99% | 4.2 |
+| 2000s | 10 | 1943 | 100% | 77% | 26% | 65% | 53% | 23% | 69% | 2.8 |
+| 2010s | 10 | 3518 | 100% | 100% | 0% | 100% | 96% | 84% | 100% | 3.6 |
+| 2020s | 6 | 2862 | 100% | 100% | 27% | 100% | 100% | 88% | 99% | 4.2 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.
 
@@ -70,15 +70,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Número de clubes:**
 
-- 1921/22 a 1922/23: 7 clubes
-- 1923/24: 8 clubes
-- 1924/25: 12 clubes
-- 1925/26: 10 clubes
-- 1926/27: 11 clubes
-- 1927/28 a 1928/29: 12 clubes
+- 1921/22 a 1923/24: 8 clubes
+- 1924/25 a 1928/29: 12 clubes
 - 1929: 9 clubes
-- 1929/30: 10 clubes
-- 1930: 8 clubes
+- 1929/30: 11 clubes
+- 1930: 9 clubes
 - 1931: 10 clubes
 - 1932: 7 clubes
 - 1932/33: 11 clubes
@@ -271,7 +267,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1923/24 | Fall River Marksmen | Bethlehem Steel |
 | 1924/25 | Fall River Marksmen | Bethlehem Steel |
 | 1925/26 | Fall River Marksmen | New Bedford Whalers |
-| 1926/27 | Bethlehem Steel | Fall River Marksmen |
+| 1926/27 | Bethlehem Steel | Boston Wonder Workers |
 | 1927/28 | Boston Wonder Workers | New Bedford Whalers |
 | 1928/29 | Fall River Marksmen | Brooklyn Wanderers |
 | 1929 | Fall River Marksmen | Providence Gold Bugs |
@@ -334,19 +330,24 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
-- 1923/24: Fall River Marksmen -30
 - 1924/25: Philadelphia Field Club -2
 - 1925/26: Newark Skeeters -1
-- 1926/27: Boston Wonder Workers -2
 - 1928/29: Newark Skeeters -1
 - 1930: New York Giants +2
+- 1930: J&P Coats +18
 - 1932: Boston Wonder Workers -1
+- 1932/33: New York Americans -1
 - 1932/33: Queens Bohemians -2
 - 2001: Colorado Rapids -2
 
 ## 7. Correções e decisões (com o motivo)
 
 Registradas em `coleta/usa-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
+
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 2)
+
+- **asli · 169:** «90  59   55  .648» → «90  59   57  .648»: Boston 1926/27: 57 pontos (25V 7E), não 55
+- **asli · 97:** «59  19   14» → «59  19   44»: Fall River 1923/24: 44 pontos (19V 6E), não 14
 
 ### Tabelas da página que não são da edição (`TABELAS_FORA`, 2)
 
@@ -403,6 +404,24 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - 2004: falta um DC United x New York Red Bulls (a ESPN não tem; a RSSSF só tem as tabelas).
 - Temporada 2026 da MLS: entra depois da final (18/12/2026).
 - Identidades a conferir pela revisão: Philadelphia Field Club de 1921/22 = Bethlehem Steel; os dois New York Giants da ASL (New York Soccer Club e New York Giants); os clubes da NASL separados dos da MLS com o mesmo nome.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/usa-1.md`):
+
+- USA1-001 (alta) A vice / B classificação — 1926/27: RSSSF asli 1926/27 ordena por aproveitamento: Boston 25-7-12 .648 em 2º, Fall River .636 em 3º (os '55' da página são erro de digitação: 25V 7E = 57, como o .648). Wikipédia en '1926–27 American Soccer League': 2º Boston
+- USA1-002 (alta) B classificação (clubes faltando, ASL) — 1921/22; 1922/23; 1925/26; 1926/27; 1928/29; 1929/30; 1930; 1932/33: As linhas existem na RSSSF asli e na Wikipédia en de cada temporada (ex.: 1921/22 Harrison 24 8 7 8 45-44 23; 1928/29 Providence 24 13 5 11 53-44 31; 1932/33 NY Americans 11 6 3 3 14). Causa: ler_rsssf.tabelas_texto desc
+- USA1-003 (media) B pontos (punições inventadas) — 1921/22; 1923/24; 1924/25; 1925/26; 1928/29; 1930; 1932; 1932/33; 2001: RSSSF asli 1923/24 traz '14' por erro (19V 6E = 44); Wikipédia en '1923–24 American Soccer League': Fall River 44 pts. A Wikipédia de 1921/22 tira o Celtic FC da tabela oficial ('removed from the official league standing
+- USA1-004 (media) C mando de campo — 1996: A página usa96 da RSSSF escreve o VISITANTE primeiro (a estreia, San Jose Clash 1-0 DC United, foi no Spartan Stadium, público 31.683, que a página põe ao lado). Transfermarkt: 160 de 160 jogos com o mando ao contrário d
+- USA1-005 (media) C datas das fases finais (playoffs) — 1996-2025 (115 jogos com par na ESPN de 2002 a 2025; lista em revisao/CCA/usa-1_fases_finais_datas.txt): A RSSSF põe a data no título da fase ('Western Conference [Oct 29]', 'MLS Cup [Nov 10, CenturyLink Field, Seattle]'); o leitor só lê data em linha que é só data. ESPN: 115 de 369 jogos de fase final (2002-2025) com data 
+- USA1-006 (media) C datas (jogos remarcados) — 1999; 2000; 2001; 2002: As páginas da RSSSF trazem 'Moved Match [Apr 18]' / 'Moved Matches [Jun 16]'; esse título não é lido como data. O transfermarkt confirma as datas dos títulos. | SUGESTÃO: tratar 'Moved Match(es) [data]' como linha de dat
+- USA1-007 (media) C fase da final (MLS Cup) — 2001; 2002; 2010: RSSSF: 'MLS Cup Final [Oct 21, Columbus, Ohio]' (2001), 'Final [Oct 20, Foxboro, Mass]' (2002), 'Final [Nov 21, BMO Field, Toronto]' (2010). Em ler_rsssf.FASES o padrão da final de conferência aceita 'Final' sozinho e o 
+- USA1-008 (media) B classificação (1999 e 2002) — 1999; 2002: RSSSF usa99: DC United 32 17 6/3 6 65-43 57 (V, vitórias/derrotas no shootout, D), LA Galaxy 54; usa02 'Overall Table': LA Galaxy 28 13/3 3 6/3 44-33 51. O leitor de tabelas não lê os formatos 'W SOW/SOL L' e 'W/ETW D L/
+- USA1-009 (media) C jogos faltando — 2004: Transfermarkt (MetroStars 0:1 D.C. United, 01/10/2004 no fuso do site) e Wikipédia en '2004 Major League Soccer season' (Conference finals: 6/11/2004, RFK Stadium, New England 3–3 D.C. United, pênaltis 3–4). | SUGESTÃO: 
+- USA1-010 (media) D artilheiros — 1996; 2003; 2004; 2010; 2011; 2014-2023; 2025 (e faltam 1997-2002, 2006, 2007): Chuteira de Ouro (artilharia da fase regular), Wikipédia en 'MLS Golden Boot': 1996 Roy Lassiter 27; 2010 Wondolowski 18; 2011 De Rosario 16 (por três clubes); 2014 BWP 27; 2015 Giovinco 22; 2018 Martínez 31; 2019 Vela 3
+- USA1-011 (media) D autores dos gols — 1996: RSSSF usa96 escreve 'Lassiter (Pittman) 25' (autor, assistentes entre parênteses, minuto). | SUGESTÃO: tirar o parêntese de assistência do nome (o primeiro nome é o autor); fonte: https://www.rsssf.org/tablesu/usa96.html
+- USA1-012 (media) E mesmo clube com dois cadastros (NASL) — 1971-1984: Wikipédia en 'Toronto Blizzard (1971–1984)': uma franquia só, fundada em 1971, apelidos Metros, Metros-Croatia e Blizzard, sempre em Toronto (vendida e renomeada em 1979). Pela regra da própria coleta (renomeação na mesm
+- USA1-013 (baixa) E nomes de época e identidades da ASL — 1923/24-1932/33: RSSSF asli (1930: 'the New York Giants became the New York Soccer Club. The New York Nationals were renamed the New York Giants') e Wikipédia en (lista de clubes da ASL: 'Fall River F.C. (1922–1931)' e 'Fall River F.C. (
+- USA1-014 (baixa) B números (NASL) — 1968: Wikipédia en '1968 North American Soccer League season': 48-65; a soma de gols pró e contra da liga no pacote não fecha (941 x 891). | SUGESTÃO: 48-65; fonte: https://en.wikipedia.org/wiki/1968_North_American_Soccer_Leag
+- USA1-016 (baixa) C nomes de fase — 1996; 2020: RSSSF usa96 (Quarterfinals, Semifinals, MLS CUP '96) e usa2020 (Play-In Round). | SUGESTÃO: 'Quartas de final', 'Semifinal de conferência' e 'Final' em 1996; 'Repescagem' no play-in de 2020; fonte: https://www.rsssf.org/
 
 ## 10. Arquivos e comandos
 

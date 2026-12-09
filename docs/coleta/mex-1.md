@@ -36,12 +36,12 @@ Gerado por `python coleta/mex-1/importar.py`. Pacote em `data/coleta/mex-1/pacot
 | 1917/18 | 7 | 33 (33) | 43 | 23 | 1 / 0 | Pachuca | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1918/19 | 8 | 40 (40) | 84 | 22 | 0 / 1 | Real Club España | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1919/20 | 8 | 22 (22) | 46 | 2 | 1 / 0 | Pachuca | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1920/21 Liga Mexicana | 5 | 19 (19) | 24 | 6 | 0 / 0 | Asturias | RSSSF (mexhist) |
+| 1920/21 Liga Mexicana | 5 | 15 (15) | 20 | 6 | 0 / 0 | Asturias | RSSSF (mexhist) |
 | 1920/21 Liga Nacional | 5 | 18 (18) | 27 | 14 | 0 / 0 | Real Club España | RSSSF (mexhist) |
-| 1921/22 Liga Mexicana | 4 | 15 (15) | 13 | 5 | 0 / 0 | Germania FV | RSSSF (mexhist) |
+| 1921/22 Liga Mexicana | 4 | 11 (11) | 6 | 3 | 0 / 0 | Germania FV | RSSSF (mexhist) |
 | 1921/22 Liga Nacional | 3 | 2 (2) | 4 | 0 | 0 / 0 | Real Club España | lista de campeões da Wikipédia em inglês (campeão e vice) |
 | 1922/23 | 8 | 56 (56) | 135 | 60 | 1 / 0 | Asturias | RSSSF (mex23) |
-| 1923/24 | 9 | 73 (73) | 155 | 60 | 1 / 0 | Real Club España | RSSSF (mex24) |
+| 1923/24 | 9 | 73 (73) | 155 | 60 | 1 / 0 | Real Club España | RSSSF (mex24 + jogos da fase final) |
 | 1924/25 | 7 | 37 (37) | 93 | 25 | 0 / 0 | América do México | RSSSF (mex25) |
 | 1925/26 | 7 | 47 (46) | 157 | 19 | 0 / 1 | América do México | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1926/27 | 7 | 42 (42) | 151 | 46 | 2 / 0 | América do México | RSSSF (mex27) |
@@ -49,7 +49,7 @@ Gerado por `python coleta/mex-1/importar.py`. Pacote em `data/coleta/mex-1/pacot
 | 1928/29 | 9 | 37 (36) | 211 | 83 | 1 / 0 | Marte | RSSSF (mex29) |
 | 1929/30 | 8 | 57 (56) | 226 | 79 | 1 / 0 | Real Club España | RSSSF (mex30) |
 | 1930/31 | 8 | 8 (8) | 36 | 7 | 1 / 0 | None | RSSSF (mexhist) |
-| 1931/32 | 8 | 59 (59) | 321 | 3 | 2 / 0 | Atlante | RSSSF (mex32) |
+| 1931/32 | 8 | 59 (59) | 321 | 3 | 2 / 0 | Atlante | RSSSF (mex32 + jogos da fase final) |
 | 1932/33 | 10 | 42 (42) | 227 | 31 | 3 / 0 | Necaxa | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1933/34 | 6 | 32 (33) | 175 | 75 | 2 / 2 | Real Club España | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1934/35 | 6 | 45 (45) | 250 | 6 | 2 / 0 | Necaxa | RSSSF (mexhist) |
@@ -59,13 +59,13 @@ Gerado por `python coleta/mex-1/importar.py`. Pacote em `data/coleta/mex-1/pacot
 | 1938/39 | 7 | 42 (42) | 226 | 211 | 1 / 0 | Asturias | RSSSF (mex39) |
 | 1939/40 | 6 | 44 (44) | 199 | 161 | 1 / 0 | Real Club España | RSSSF (mex40) |
 | 1940/41 | 8 | 56 (56) | 248 | 178 | 0 / 1 | Atlante | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1941/42 | 8 | 57 (57) | 293 | 262 | 2 / 0 | Real Club España | RSSSF (mexhist) |
+| 1941/42 | 8 | 57 (57) | 293 | 262 | 2 / 0 | Real Club España | RSSSF (mexhist + jogos da fase final) |
 | 1942/43 | 8 | 56 (56) | 278 | 221 | 1 / 0 | Marte | RSSSF (mex43) |
-| 1943/44 | 10 | 91 (91) | 454 | 423 | 2 / 0 | Asturias | RSSSF (mex44) |
+| 1943/44 | 10 | 91 (91) | 454 | 423 | 2 / 0 | Asturias | RSSSF (mex44 + jogos da fase final) |
 | 1944/45 | 13 | 156 (156) | 713 | 700 | 2 / 0 | Real Club España | RSSSF (mex45) |
 | 1945/46 | 16 | 240 (240) | 1182 | 1160 | 1 / 1 | Veracruz | RSSSF (mex46) |
 | 1946/47 | 15 | 210 (210) | 905 | 875 | 1 / 0 | Atlante | RSSSF (mex47) |
-| 1947/48 | 15 | 212 (212) | 922 | 877 | 1 / 0 | León | RSSSF (mex48) |
+| 1947/48 | 15 | 212 (212) | 922 | 877 | 1 / 0 | León | RSSSF (mex48 + jogos da fase final) |
 | 1948/49 | 15 | 210 (210) | 809 | 782 | 1 / 0 | León | RSSSF (mex49) |
 | 1949/50 | 14 | 182 (182) | 734 | 726 | 1 / 0 | Veracruz | RSSSF (mex50) |
 | 1950/51 | 12 | 132 (132) | 450 | 448 | 2 / 0 | Atlas | RSSSF (mexhist) |
@@ -146,36 +146,36 @@ Gerado por `python coleta/mex-1/importar.py`. Pacote em `data/coleta/mex-1/pacot
 | 2010 Clausura | 18 | 167 (167) | 456 | 456 | 7 / 0 | Toluca | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 2010 Apertura | 18 | 167 (167) | 425 | 425 | 6 / 0 | Monterrey | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 2011 Clausura | 18 | 167 (167) | 435 | 435 | 6 / 0 | Pumas | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2011 Apertura | 18 | 167 (167) | 464 | 464 | 3 / 0 | Tigres | RSSSF (mex2012) |
-| 2012 Clausura | 18 | 167 (167) | 416 | 416 | 2 / 0 | Santos Laguna | RSSSF (mex2012) |
-| 2012 Apertura | 18 | 167 (167) | 415 | 415 | 2 / 0 | Tijuana | RSSSF (mex2013) |
-| 2013 Clausura | 18 | 167 (167) | 410 | 410 | 2 / 0 | América do México | RSSSF (mex2013) |
-| 2013 Apertura | 18 | 167 (167) | 440 | 440 | 2 / 0 | León | RSSSF (mex2014) |
-| 2014 Clausura | 18 | 167 (167) | 423 | 423 | 2 / 0 | León | RSSSF (mex2014) |
-| 2014 Apertura | 18 | 167 (167) | 384 | 384 | 2 / 0 | América do México | RSSSF (mex2015) |
-| 2015 Clausura | 18 | 167 (167) | 437 | 437 | 2 / 0 | Santos Laguna | RSSSF (mex2015) |
-| 2015 Apertura | 18 | 167 (167) | 497 | 497 | 2 / 0 | Tigres | RSSSF (mex2016) |
-| 2016 Clausura | 18 | 167 (167) | 470 | 470 | 2 / 0 | Pachuca | RSSSF (mex2016) |
-| 2016 Apertura | 18 | 167 (167) | 466 | 466 | 2 / 0 | Tigres | RSSSF (mex2017) |
-| 2017 Clausura | 18 | 167 (167) | 411 | 411 | 2 / 0 | Guadalajara | RSSSF (mex2017) |
-| 2017 Apertura | 18 | 167 (167) | 420 | 420 | 3 / 0 | Tigres | RSSSF (mex2018) |
-| 2018 Clausura | 18 | 167 (167) | 434 | 434 | 2 / 0 | Santos Laguna | RSSSF (mex2018) |
-| 2018 Apertura | 18 | 167 (167) | 446 | 446 | 2 / 0 | América do México | RSSSF (mex2019) |
-| 2019 Clausura | 18 | 167 (167) | 449 | 449 | 2 / 0 | Tigres | RSSSF (mex2019) |
-| 2019 Apertura | 19 | 185 (185) | 544 | 544 | 2 / 0 | Monterrey | RSSSF (mex2020) |
+| 2011 Apertura | 18 | 167 (167) | 464 | 464 | 3 / 0 | Tigres | RSSSF (mex2012 + jogos da fase final) |
+| 2012 Clausura | 18 | 167 (167) | 416 | 416 | 2 / 0 | Santos Laguna | RSSSF (mex2012 + jogos da fase final) |
+| 2012 Apertura | 18 | 167 (167) | 415 | 415 | 2 / 0 | Tijuana | RSSSF (mex2013 + jogos da fase final) |
+| 2013 Clausura | 18 | 167 (167) | 410 | 410 | 2 / 0 | América do México | RSSSF (mex2013 + jogos da fase final) |
+| 2013 Apertura | 18 | 167 (167) | 440 | 440 | 2 / 0 | León | RSSSF (mex2014 + jogos da fase final) |
+| 2014 Clausura | 18 | 167 (167) | 423 | 423 | 2 / 0 | León | RSSSF (mex2014 + jogos da fase final) |
+| 2014 Apertura | 18 | 167 (167) | 384 | 384 | 2 / 0 | América do México | RSSSF (mex2015 + jogos da fase final) |
+| 2015 Clausura | 18 | 167 (167) | 437 | 437 | 2 / 0 | Santos Laguna | RSSSF (mex2015 + jogos da fase final) |
+| 2015 Apertura | 18 | 167 (167) | 497 | 497 | 2 / 0 | Tigres | RSSSF (mex2016 + jogos da fase final) |
+| 2016 Clausura | 18 | 167 (167) | 470 | 470 | 2 / 0 | Pachuca | RSSSF (mex2016 + jogos da fase final) |
+| 2016 Apertura | 18 | 167 (167) | 466 | 466 | 2 / 0 | Tigres | RSSSF (mex2017 + jogos da fase final) |
+| 2017 Clausura | 18 | 167 (167) | 411 | 411 | 2 / 0 | Guadalajara | RSSSF (mex2017 + jogos da fase final) |
+| 2017 Apertura | 18 | 167 (167) | 420 | 420 | 3 / 0 | Tigres | RSSSF (mex2018 + jogos da fase final) |
+| 2018 Clausura | 18 | 167 (167) | 434 | 434 | 2 / 0 | Santos Laguna | RSSSF (mex2018 + jogos da fase final) |
+| 2018 Apertura | 18 | 167 (167) | 446 | 446 | 2 / 0 | América do México | RSSSF (mex2019 + jogos da fase final) |
+| 2019 Clausura | 18 | 167 (167) | 449 | 449 | 2 / 0 | Tigres | RSSSF (mex2019 + jogos da fase final) |
+| 2019 Apertura | 19 | 185 (185) | 544 | 544 | 2 / 0 | Monterrey | RSSSF (mex2020 + jogos da fase final) |
 | 2020 Clausura | 18 | 90 (90) | 260 | 260 | 1 / 0 | None | RSSSF (mexhist) |
-| 2020 Apertura | 18 | 171 (171) | 431 | 431 | 2 / 0 | León | RSSSF (mex2021) |
-| 2021 Clausura | 18 | 171 (171) | 410 | 407 | 2 / 0 | Cruz Azul | RSSSF (mex2021) |
-| 2021 Apertura | 18 | 171 (171) | 375 | 375 | 2 / 0 | Atlas | RSSSF (mex2022) |
-| 2022 Clausura | 18 | 171 (171) | 440 | 435 | 2 / 0 | Atlas | RSSSF (mex2022) |
-| 2022 Apertura | 18 | 171 (171) | 481 | 481 | 2 / 0 | Pachuca | RSSSF (mex2023) |
-| 2023 Clausura | 18 | 171 (171) | 479 | 479 | 2 / 0 | Tigres | RSSSF (mex2023) |
-| 2023 Apertura | 18 | 170 (170) | 484 | 484 | 2 / 0 | América do México | RSSSF (mex2024) |
-| 2024 Clausura | 18 | 170 (170) | 486 | 486 | 2 / 0 | América do México | RSSSF (mex2024) |
-| 2024 Apertura | 18 | 170 (170) | 456 | 456 | 2 / 0 | América do México | RSSSF (mex2025) |
-| 2025 Clausura | 18 | 170 (170) | 477 | 477 | 2 / 0 | Toluca | RSSSF (mex2025) |
-| 2025 Apertura | 18 | 170 (170) | 521 | 501 | 1 / 0 | Toluca | RSSSF (mex2026) |
-| 2026 Clausura | 18 | 167 (167) | 458 | 458 | 1 / 0 | Cruz Azul | RSSSF (mex2026) |
+| 2020 Apertura | 18 | 171 (171) | 431 | 431 | 2 / 0 | León | RSSSF (mex2021 + jogos da fase final) |
+| 2021 Clausura | 18 | 171 (171) | 410 | 407 | 2 / 0 | Cruz Azul | RSSSF (mex2021 + jogos da fase final) |
+| 2021 Apertura | 18 | 171 (171) | 375 | 375 | 2 / 0 | Atlas | RSSSF (mex2022 + jogos da fase final) |
+| 2022 Clausura | 18 | 171 (171) | 440 | 435 | 2 / 0 | Atlas | RSSSF (mex2022 + jogos da fase final) |
+| 2022 Apertura | 18 | 171 (171) | 481 | 481 | 2 / 0 | Pachuca | RSSSF (mex2023 + jogos da fase final) |
+| 2023 Clausura | 18 | 171 (171) | 479 | 479 | 2 / 0 | Tigres | RSSSF (mex2023 + jogos da fase final) |
+| 2023 Apertura | 18 | 170 (170) | 484 | 484 | 2 / 0 | América do México | RSSSF (mex2024 + jogos da fase final) |
+| 2024 Clausura | 18 | 170 (170) | 486 | 486 | 2 / 0 | América do México | RSSSF (mex2024 + jogos da fase final) |
+| 2024 Apertura | 18 | 170 (170) | 456 | 456 | 2 / 0 | América do México | RSSSF (mex2025 + jogos da fase final) |
+| 2025 Clausura | 18 | 170 (170) | 477 | 477 | 2 / 0 | Toluca | RSSSF (mex2025 + jogos da fase final) |
+| 2025 Apertura | 18 | 170 (170) | 521 | 513 | 1 / 0 | Toluca | RSSSF (mex2026 + jogos da fase final) |
+| 2026 Clausura | 18 | 167 (167) | 458 | 458 | 1 / 0 | Cruz Azul | RSSSF (mex2026 + jogos da fase final) |
 
 ## Conferência e correções, edição a edição
 
@@ -309,8 +309,6 @@ Gerado por `python coleta/mex-1/importar.py`. Pacote em `data/coleta/mex-1/pacot
 - W.O./pontos para o visitante — Germania FV Asturias (1921-02-06)
 - W.O./pontos para o visitante — Morelos Deportivo Internacional (1921-02-20)
 - W.O./pontos para o mandante — Morelos Germania FV (1921-03-06)
-- W.O./pontos para o visitante — Morelos Club México (1921-04-03)
-- W.O./pontos para o visitante — Asturias Deportivo Internacional (1921-04-10)
 
 ### 1920/21 Liga Nacional
 
@@ -329,7 +327,6 @@ Gerado por `python coleta/mex-1/importar.py`. Pacote em `data/coleta/mex-1/pacot
 - W.O./pontos para o visitante — Tranvías Asturias (1922-01-29)
 - W.O./pontos para o mandante — Germania FV Tranvías (1922-02-19)
 - W.O./pontos para o mandante — Asturias Club México (1922-02-26)
-- W.O./pontos para o mandante — Asturias Tranvías (1922-03-26)
 
 ### 1921/22 Liga Nacional
 
@@ -741,7 +738,7 @@ Gerado por `python coleta/mex-1/importar.py`. Pacote em `data/coleta/mex-1/pacot
 
 ### 2003 Clausura
 
-- ESPN: 205 jogos casados
+- ESPN: 206 jogos casados
 
 ### 2003 Apertura
 
@@ -780,8 +777,8 @@ Gerado por `python coleta/mex-1/importar.py`. Pacote em `data/coleta/mex-1/pacot
 
 ### 2007 Clausura
 
-- ESPN: 168 jogos casados
-- decidido fora de campo — Pachuca Cruz Azul (2007-05-13): Cruz Azul suspended for one match for
+- ESPN: 170 jogos casados
+- decidido fora de campo — Pachuca Cruz Azul (2007-05-20): Cruz Azul suspended for one match for
 
 ### 2007 Apertura
 
@@ -805,11 +802,11 @@ Gerado por `python coleta/mex-1/importar.py`. Pacote em `data/coleta/mex-1/pacot
 
 ### 2010 Clausura
 
-- ESPN: 166 jogos casados
+- ESPN: 167 jogos casados
 
 ### 2010 Apertura
 
-- ESPN: 165 jogos casados
+- ESPN: 167 jogos casados
 
 ### 2011 Clausura
 
@@ -833,7 +830,7 @@ Gerado por `python coleta/mex-1/importar.py`. Pacote em `data/coleta/mex-1/pacot
 
 ### 2013 Apertura
 
-- ESPN: 165 jogos casados
+- ESPN: 167 jogos casados
 
 ### 2014 Clausura
 
@@ -841,15 +838,15 @@ Gerado por `python coleta/mex-1/importar.py`. Pacote em `data/coleta/mex-1/pacot
 
 ### 2014 Apertura
 
-- ESPN: 165 jogos casados
+- ESPN: 167 jogos casados
 
 ### 2015 Clausura
 
-- ESPN: 165 jogos casados
+- ESPN: 167 jogos casados
 
 ### 2015 Apertura
 
-- ESPN: 165 jogos casados
+- ESPN: 167 jogos casados
 
 ### 2016 Clausura
 
@@ -857,11 +854,11 @@ Gerado por `python coleta/mex-1/importar.py`. Pacote em `data/coleta/mex-1/pacot
 
 ### 2016 Apertura
 
-- ESPN: 165 jogos casados
+- ESPN: 167 jogos casados
 
 ### 2017 Clausura
 
-- ESPN: 165 jogos casados
+- ESPN: 167 jogos casados
 
 ### 2017 Apertura
 
@@ -870,7 +867,7 @@ Gerado por `python coleta/mex-1/importar.py`. Pacote em `data/coleta/mex-1/pacot
 
 ### 2018 Clausura
 
-- ESPN: 165 jogos casados
+- ESPN: 167 jogos casados
 
 ### 2018 Apertura
 
@@ -882,7 +879,7 @@ Gerado por `python coleta/mex-1/importar.py`. Pacote em `data/coleta/mex-1/pacot
 
 ### 2019 Apertura
 
-- ESPN: 183 jogos casados
+- ESPN: 185 jogos casados
 
 ### 2020 Clausura
 
@@ -917,7 +914,7 @@ Gerado por `python coleta/mex-1/importar.py`. Pacote em `data/coleta/mex-1/pacot
 
 ### 2023 Apertura
 
-- ESPN: 167 jogos casados
+- ESPN: 170 jogos casados
 
 ### 2024 Clausura
 
@@ -925,15 +922,15 @@ Gerado por `python coleta/mex-1/importar.py`. Pacote em `data/coleta/mex-1/pacot
 
 ### 2024 Apertura
 
-- ESPN: 167 jogos casados
+- ESPN: 170 jogos casados
 
 ### 2025 Clausura
 
-- ESPN: 169 jogos casados
+- ESPN: 170 jogos casados
 
 ### 2025 Apertura
 
-- ESPN: 168 jogos casados
+- ESPN: 170 jogos casados
 
 ### 2026 Clausura
 
