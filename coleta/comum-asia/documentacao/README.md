@@ -8,7 +8,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Campeonato Japonês | 60 (1965–2025) | 0 | 12190 | 27554 | 31272 | 40 | 57 / 3 | não | 71d50064 | 2 | [jpn-1](jpn-1.md) |
 | Campeonato Sul-Coreano | 43 (1983–2025) | 0 | 7163 | 17984 | 24627 | 25 | 37 / 6 | não | e04507f1 | 2 | [kor-1](kor-1.md) |
-| Campeonato Saudita | 69 (1957/58–2025/26) | 12 | 5968 | 7355 | 4801 | 43 | 37 / 6 | não | 7dd2abb3 | 7 | [ksa-1](ksa-1.md) |
+| Campeonato Saudita | 69 (1957/58–2025/26) | 12 | 5968 | 7355 | 4801 | 43 | 37 / 6 | não | 5a88e4fb | 7 | [ksa-1](ksa-1.md) |
 | Campeonato dos Emirados Árabes Unidos | 53 (1973/74–2025/26) | 21 | 4581 | 3158 | 0 | 23 | 30 / 1 | não | acad6911 | 6 | [uae-1](uae-1.md) |
 | Campeonato Iraniano | 44 (1970/71–2025/26) | 11 | 6754 | 2287 | 0 | 108 | 24 / 4 | não | 7dd2abb3 | 8 | [irn-1](irn-1.md) |
 
@@ -37,9 +37,9 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **uae-1:** Autores dos gols só onde a RSSSF tem (1997/98-2005/06); sem cartões, estádio e público (a ESPN não tem a liga). Fonte que resolveria: o site da UAE Pro League (uaeproleague.ae) ou o FBref.
 - **uae-1:** Diferenças de 1 gol entre os jogos e a tabela da RSSSF em 1998/99 e 2010/11; placares do ogol que não batem com a RSSSF em 2008/09 e 2009/10 (a tabela fecha com o ogol): listados em cada edição.
 - **irn-1:** 1973/74-1997/98 (17 temporadas) sem os jogos da fase de liga: a RSSSF só tem a tabela (1978/79 sem os gols; 1994/95 com 2 linhas sem vitórias, empates e derrotas) e o ogol só tem jogos de 2005/06 em diante. Nos anos de grupos e mata-mata (1970/71, 1971/72, 1989/90, 1992/93, 1994/95) só os jogos do mata-mata; a semifinal Pas Tehran x Tractor de 1992/93 sem placares. Fonte que resolveria: o arquivo da federação iraniana ou os jornais da época (Keyhan Varzeshi).
-- **irn-1:** 2010/11 e 2011/12: a RSSSF não tem os jogos, e os do ogol deixam 4 e 2 clubes com 1 gol de diferença na tabela; 1998/99: a tabela oficial não fecha com os resultados (a própria RSSSF avisa). 2025/26: o Esteghlal x Malavan (1-1 no ogol) parece ter sido dado por 3-0 (a tabela na parada só fecha assim), sem fonte.
+- **irn-1:** 2010/11 e 2011/12: a RSSSF não tem os jogos; com as correções do transfermarkt e da Wikipédia en, sobram 2 clubes com 1 gol de diferença em cada temporada (2010/11: Zob Ahan e Naft Tehran, cujos jogos batem nas 3 fontes); 2010/11 Rah Ahan x Shahrdari Tabriz com mando e placar diferentes nas 3 fontes. 1998/99: a tabela oficial não fecha com os resultados (a própria RSSSF avisa).
 - **irn-1:** Autores dos gols só onde a RSSSF tem (1999/00 a 2005/06, completos em 2001/02, 2004/05 e 2005/06; 2002/03 com 11%); 2006/07 em diante sem autores nem cartões; público só em 1999/00 e 2000/01. Fonte que resolveria: o site da liga (iranleague.ir), o Varzesh3 ou o FBref.
-- **irn-1:** Identidade a confirmar com o Guilherme: o Paykan de 2008-2012 (Qazvin) e o de Qods (2013 em diante) ficam um clube só com o de Tehran (mesmo nome e dono; a regra pede outro clube na mudança de cidade); Foolad ≠ Jonoob Ahvaz e Damash Gilan ≠ Esteghlal Rasht pela vaga (os artigos da Wikipédia divergem entre si).
+- **irn-1:** Identidade: Foolad ≠ Jonoob Ahvaz e Damash Gilan ≠ Esteghlal Rasht pela vaga (os artigos da Wikipédia divergem entre si). Nomes sem a forma completa: "Sha. Sari" (abreviação da RSSSF, 1989/90) e "Pas Hamedan (anos 1970)" (sem o ano de fundação); fonte que resolveria: a Wikipédia fa da Qods League de 1989/90 e a história da PAS.
 
 ## Próximas competições
 

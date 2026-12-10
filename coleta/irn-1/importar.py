@@ -30,8 +30,8 @@ import fontes as F  # noqa: E402
 sys.path.insert(0, str(AQUI.parent / "comum-asia"))
 import transfermarkt as TM  # noqa: E402
 from campeoes_wiki import lista  # noqa: E402
-from clubes_irn import CLUBES, clube  # noqa: E402
-from explicacoes import AWD, TABELA_RSSSF  # noqa: E402
+from clubes_irn import CIDADE_POR_ANO, CLUBES, clube  # noqa: E402
+from explicacoes import AWD, JOGO_CORRIGE, TABELA_RSSSF  # noqa: E402
 
 RAIZ = AQUI.parent.parent
 DADOS = RAIZ / "data" / "coleta" / "irn-1"
@@ -158,10 +158,24 @@ def edicao(of: dict) -> dict:
             d = AWD.get((fim, o["mandante"], o["visitante"]))
             if d and o["resultado"] == "DA":
                 liga.append(F._novo(o["mandante"], o["visitante"], d["gm"], d["gv"], o["data"], "ogol", f"ogol:{o['id']}",
-                                    rodada=o.get("rodada"), awd=True, obs_fonte=d["motivo"]))
+                                    rodada=o.get("rodada"), awd=True, obs=[d["motivo"]]))
         if fim == 2026:
             n_adi = sum(1 for o in F.ogol_sem_placar(fim) if o["resultado"] == "ADI")
             r["obs"].append(f"{n_adi} jogos marcados para depois da parada (adiados no ogol) não foram jogados")
+    # correções com prova (explicacoes.py): jogo do ogol com placar, mando ou data errados e jogo decidido fora de campo
+    # que o ogol dá com o placar de campo
+    for j in liga:
+        if j["fonte"] != "ogol":
+            continue
+        c = JOGO_CORRIGE.get((fim, j["data"], j["mandante"], j["visitante"]))
+        if c:
+            muda = {k: v for k, v in c.items() if k in ("mandante", "visitante", "gm", "gv", "data")}
+            j.update(muda, corrigido=bool(muda))
+            j["obs"].append(("corrigido: " if muda else "divergência: ") + c["motivo"])
+        d = AWD.get((fim, j["mandante"], j["visitante"]))
+        if d and not j["awd"]:
+            j.update(gm=d["gm"], gv=d["gv"], awd=True, campo=d.get("campo"), corrigido=True)
+            j["obs"].append(d["motivo"])
     # jogo decidido fora de campo na RSSSF ("awd"): vale o placar dado, também sobre o ogol
     for x in (x for x in rj if x["awd"]):
         alvo = next((j for j in liga if (j["mandante"], j["visitante"]) == (x["mandante"], x["visitante"])
@@ -184,7 +198,7 @@ def edicao(of: dict) -> dict:
             trocou = False
             for j in liga:
                 x = idx.get((j["mandante"], j["visitante"]))
-                if x and j["fonte"] == "ogol" and not j.get("awd") and (x["gm"], x["gv"]) != (j["gm"], j["gv"]):
+                if x and j["fonte"] == "ogol" and not j.get("awd") and not j.get("corrigido") and (x["gm"], x["gv"]) != (j["gm"], j["gv"]):
                     antes = (j["gm"], j["gv"])
                     j["gm"], j["gv"] = x["gm"], x["gv"]
                     novo = erros()
@@ -295,6 +309,43 @@ def vencedor(jogos: list[dict], a: str, b: str) -> str | None:
     return None
 
 
+def regionais(fim: int, tabs: list, liga: list, na_final: set, obs_linha: dict) -> list[dict]:
+    """1970/71 e 1971/72: os clubes da fase regional que não chegaram à fase final, pela fase alcançada (revisão de
+    03/12/2026, IRN1-006): classificado que não jogou a fase final, vice da região, 3º e 4º da região (pelo jogo do 3º
+    lugar), eliminados nos grupos (pela posição e pelos pontos). Os números são os da fase de grupos regional."""
+    linha, regiao_de = {}, {}
+    for t in tabs:
+        fase, grupo = fase_da_tabela(fim, t)
+        if fase == "Fase regional":
+            for x in t:
+                linha.setdefault(x["clube"], x)
+                regiao_de.setdefault(x["clube"], grupo.split(" - ")[0])
+    jogos = {f: [j for j in liga if j["fase"] == f"Fase regional - {f}"] for f in ("Final", "Disputa do 3º lugar", "Semifinais")}
+    nivel = {}
+    for f, venc_nivel, perd_nivel in (("Final", None, 1), ("Disputa do 3º lugar", 2, 3), ("Semifinais", None, 3)):
+        for a, b in dict.fromkeys(tuple(sorted((j["mandante"], j["visitante"]))) for j in jogos[f]):
+            v = vencedor([j for j in jogos[f] if {j["mandante"], j["visitante"]} == {a, b}], a, b)
+            if v:
+                for c, n in ((v, venc_nivel), (b if v == a else a, perd_nivel)):
+                    if n is not None and c not in nivel:
+                        nivel[c] = n
+    rotulo = {0: "classificado na fase regional, mas não jogou a fase final", 1: "vice da região", 2: "3º da região",
+              3: "4º da região", 4: "eliminado nos grupos"}
+    fora = []
+    for c, x in linha.items():
+        if c in na_final:
+            continue
+        n = 0 if re.search(r"(?i)qualified", x.get("obs") or "") else nivel.get(c, 4)
+        obs_linha[c] = f"fase regional, {regiao_de[c]}: {rotulo[n]}; números da fase de grupos regional"
+        fora.append((n, x["pos"], -(x["pontos"] or 0), -((x["gp"] or 0) - (x["gc"] or 0)), -(x["gp"] or 0), x))
+    return [x for *_, x in sorted(fora, key=lambda k: k[:5])]
+
+
+def cidade_da_epoca(c: str, fim: int) -> str:
+    """Cidade do clube que mudou de cidade, na temporada (clubes_irn.CIDADE_POR_ANO; regra D-29 a)."""
+    return next((f"jogava em {cid}" for a, b, cid in CIDADE_POR_ANO.get(c, []) if a <= fim <= b), "")
+
+
 def classificacao(fim: int, of: dict, tabs: list, ordem_final: list, liga: list, pv: int | None, r: dict) -> tuple[list, list]:
     camp, vice = of["campeao"], of["vice"]
     pub = []
@@ -330,12 +381,14 @@ def classificacao(fim: int, of: dict, tabs: list, ordem_final: list, liga: list,
                             "4º lugar" if i == 3 and ordem_final else "semifinalista")
         r["obs"].append("classificação: campeão, vice e semifinalistas pelo mata-mata, os demais pela posição no grupo e "
                         "pelos pontos; os números são os da fase de grupos" +
-                        ("; só os 8 da fase final (os da fase regional estão nas tabelas publicadas)" if fim == 1971 else ""))
+                        ("; abaixo dos 8 da fase final, os da fase regional pela fase alcançada" if fim == 1971 else ""))
     elif fim == 1972:
         ordem = next(t for t in tabs if fase_da_tabela(fim, t)[0] == "Fase final")
-        r["obs"].append("classificação: a fase final (os da fase regional estão nas tabelas publicadas)")
+        r["obs"].append("classificação: a fase final; abaixo dos 8, os da fase regional pela fase alcançada")
     else:
         ordem = tabs[0]
+    if fim in (1971, 1972):
+        ordem = list(ordem) + regionais(fim, tabs, liga, {x["clube"] for x in ordem}, obs_linha)
     if camp:
         ordem = sorted(ordem, key=lambda x: (x["clube"] != camp, x["clube"] != vice))
     clf = []
@@ -349,7 +402,7 @@ def classificacao(fim: int, of: dict, tabs: list, ordem_final: list, liga: list,
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
                     "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"], "ajuste_pontos": ajuste,
                     "situacao": sit, "fonte": "RSSSF" + (" (com o campeão e o vice oficiais em cima)" if camp else ""),
-                    "observacao": obs_linha.get(x["clube"], "")})
+                    "observacao": "; ".join(o for o in (obs_linha.get(x["clube"], ""), cidade_da_epoca(x["clube"], fim)) if o)})
     return clf, pub
 
 

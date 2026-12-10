@@ -303,3 +303,35 @@ jogos com a classificação (esperado), Al-Nassr e Al-Najma com 2 jogos em 27/10
 RSSSF dá os dois na mesma data, sem 2ª fonte) e Al-Hilal 5º como semifinalista em 1981/82 (dois grupos de 10: foi 2º do grupo B e 5º na soma; já existia).
 
 **Ao agente 1:** recarregar `ksa-1`.
+
+## Correções da revisão de 03/12 — bloco Irã (`irn-1`) — 09/12/2026
+
+Plano: `docs/revisao/plano-coleta-asia.md`. Prova de cada um em `coleta/irn-1/explicacoes.py` (`AWD`, `JOGO_CORRIGE` novo).
+
+- **IRN1-006:** 1970/71 e 1971/72: abaixo dos 8 da fase final, os clubes da fase regional pela fase alcançada
+  (classificado que não jogou a fase final, vice, 3º e 4º da região, eliminados nos grupos), com os números da fase de
+  grupos regional e a fase na observação. 1970/71: 24 clubes (o Paykan (1967) em 9º: a RSSSF diz que o Persepolis
+  entrou no lugar dele, sem saber por quê); 1971/72: 27.
+- **IRN1-003:** 2025/26 Esteghlal 3-0 Malavan e Chadormalou 0-3 Gol Gohar, os dois `awd`, com o placar de campo
+  (transfermarkt "uncontested" e Wikipédia en). O Esteghlal e o Malavan fecham com a tabela da RSSSF na parada; o
+  Chadormalou e o Gol Gohar diferem porque a RSSSF ainda conta o 5-1 de campo (explicado no relatório).
+- **IRN1-004:** 2006/07 Fajr Sepasi 0-3 Pas Tehran `awd` (abandonado com 0-2 no 2º tempo).
+- **IRN1-005:** 2018/19 Sanat Naft 2-1 Tractor em 20/10/2018 (o ogol dava Tractor 1-2 em 27/10); 2010/11 Shahrdari
+  Tabriz 2-4 Paykan e o mando de 3 pares nos dois turnos (Zob Ahan x Malavan, Sanat Naft x Naft Tehran, Malavan x
+  Foolad), confirmados no transfermarkt e na 3ª fonte (tabela de resultados da Wikipédia en). **Achado novo:** Steel Azin
+  3-1 Saba Qom (04/03/2011), também com o mando trocado no ogol. O 4º par (Rah Ahan x Shahrdari Tabriz) fica como no
+  ogol, com a divergência na observação: as 3 fontes discordam. Em 2010/11 sobram Zob Ahan e Naft Tehran com 1 gol de
+  diferença da tabela da RSSSF (os jogos dos dois batem nas 3 fontes).
+- **IRN1-008:** Paykan um clube só (D-29 b), com "jogava em Tehran/Qazvin/Qods" na observação da classificação de cada
+  temporada (o `clubes.csv` não tem coluna de observação); cidade atual Qods.
+- **IRN1-007 (em parte):** "IrSotter" -> "Irsotter Noshahr". **Pendentes:** "Sha. Sari" (sem fonte para o nome
+  completo; a Wikipédia en só repete a abreviação) e "Pas Hamedan (anos 1970)" (sem o ano de fundação). Ficam na lista
+  de pendências da ficha.
+
+Comparado com o pacote de antes: mesmos 6.754 jogos (9 com placar, mando ou data corrigidos; 3 `awd` novos, 2 com placar novo; 26 do Irsotter, só o
+nome) e gols; classificação 687 -> 722 linhas (os clubes regionais). Teste de carga OK (`irn-1: 44 edições, 6754 jogos, 108 clubes novos`).
+Varreduras: saiu o "jogou e não está na classificação" de 1970/71 e 1971/72; os clubes que só jogaram os grupos
+regionais aparecem em "na classificação sem jogar" (o pacote tem só a tabela desses grupos, como nas temporadas sem
+jogos); os 7 "clube com 2 jogos no mesmo dia" já existiam.
+
+**Ao agente 1:** recarregar `irn-1` (clube renomeado: "IrSotter" -> "Irsotter Noshahr"; cidade do Paykan: Qods).

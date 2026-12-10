@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 ## 1. O que temos
 
 - **Edições:** 44, de 1970/71 a 2025/26; 11 sem jogos.
-- **Jogos:** 6754 (6753 com placar); **gols:** 14958; **gols com autor:** 2287 (15%); **cartões:** 0.
+- **Jogos:** 6754 (6753 com placar); **gols:** 14957; **gols com autor:** 2287 (15%); **cartões:** 0.
 - **Clubes:** 108; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 44 edições; **tabelas publicadas guardadas para conferência:** 737 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 7dd2abb3.
@@ -124,8 +124,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Observações das edições:**
 
-- 1970/71: Local League: fase regional em 4 regiões (Kerman, Rezaeieh, Rasht e Isfahan; nas duas últimas, 2 grupos e mata-mata) e fase final em Tehran com os 2 primeiros de cada região (2 grupos de 4, semifinais e final); o Persepolis entrou na fase final no lugar do Paykan (1967), que se desfez. Semifinal Taj x Persepolis abandonada em 1-1 aos 80' (o Persepolis saiu de campo): 3-0 para o Taj; o Persepolis não jogou a disputa do 3º lugar (W.O. para o Taj Abadan). Pênaltis: a RSSSF dá 4-3 (semifinal Arya x Giv) e 3-2 (final da região C), a Wikipédia 5-4 e 4-3; ficam os da RSSSF; classificação: campeão, vice e semifinalistas pelo mata-mata, os demais pela posição no grupo e pelos pontos; os números são os da fase de grupos; só os 8 da fase final (os da fase regional estão nas tabelas publicadas)
-- 1971/72: Local League: fase regional em 4 regiões, cada uma com 2 grupos, semifinais, 3º lugar e final; os 2 finalistas de cada região foram à fase final de 8 em turno e returno (só a tabela); classificação: a fase final (os da fase regional estão nas tabelas publicadas)
+- 1970/71: Local League: fase regional em 4 regiões (Kerman, Rezaeieh, Rasht e Isfahan; nas duas últimas, 2 grupos e mata-mata) e fase final em Tehran com os 2 primeiros de cada região (2 grupos de 4, semifinais e final); o Persepolis entrou na fase final no lugar do Paykan (1967), que se desfez. Semifinal Taj x Persepolis abandonada em 1-1 aos 80' (o Persepolis saiu de campo): 3-0 para o Taj; o Persepolis não jogou a disputa do 3º lugar (W.O. para o Taj Abadan). Pênaltis: a RSSSF dá 4-3 (semifinal Arya x Giv) e 3-2 (final da região C), a Wikipédia 5-4 e 4-3; ficam os da RSSSF; classificação: campeão, vice e semifinalistas pelo mata-mata, os demais pela posição no grupo e pelos pontos; os números são os da fase de grupos; abaixo dos 8 da fase final, os da fase regional pela fase alcançada; Paykan (1967): +1 ponto(s) na tabela da RSSSF (punição ou bônus)
+- 1971/72: Local League: fase regional em 4 regiões, cada uma com 2 grupos, semifinais, 3º lugar e final; os 2 finalistas de cada região foram à fase final de 8 em turno e returno (só a tabela); classificação: a fase final; abaixo dos 8, os da fase regional pela fase alcançada
 - 1973/74: Navard Ahvaz: +2 ponto(s) na tabela da RSSSF (punição ou bônus)
 - 1975/76: Persepolis: -2 ponto(s) na tabela da RSSSF (punição ou bônus)
 - 1978/79: temporada não concluída (sem campeão); temporada abandonada pela revolução (lista oficial: não concluída); tabela na parada, sem os gols, e sem campeão
@@ -139,7 +139,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2007/08: 207 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite); Persepolis: -6 ponto(s) na tabela da RSSSF (punição ou bônus); Sepahan: -3 ponto(s) na tabela da RSSSF (punição ou bônus)
 - 2008/09: Pas Hamedan x Mes Kerman: placar da RSSSF (o ogol dá 0-0); Esteghlal Ahvaz x Foolad: placar da RSSSF (o ogol dá 1-1); Damash Gilan x Aboomoslem: placar da RSSSF (o ogol dá 0-0); Mes Kerman x Damash Gilan: placar da RSSSF (o ogol dá 0-0); Esteghlal Ahvaz x Mes Kerman: placar da RSSSF (o ogol dá 2-0); 74 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
 - 2009/10: Steel Azin x Esteghlal Ahvaz: placar da RSSSF (o ogol dá 1-1); 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
-- 2010/11: Sem os jogos na RSSSF (só a tabela), os jogos do ogol deixam 4 clubes com 1 gol de diferença (Zob Ahan, Shahrdari Tabriz, Naft Tehran e Paykan): dois placares do ogol devem ter 1 gol trocado; sem outra fonte, ficam os do ogol.; 7 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
+- 2010/11: Sem os jogos na RSSSF (só a tabela). Com o Shahrdari Tabriz 2-4 Paykan do transfermarkt (IRN1-005), sobram Zob Ahan (1 gol sofrido a mais) e Naft Tehran (1 gol marcado a mais); os dois jogos entre eles (2-0 e 1-2) e os demais jogos dos dois batem no ogol, no transfermarkt e na Wikipédia en: a diferença deve ser da tabela da RSSSF.; 7 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
 - 2011/12: Sem os jogos na RSSSF (só a tabela), os jogos do ogol deixam Damash Gilan e Persepolis com 1 gol de diferença (um placar entre os dois, ou com um terceiro, deve ter 1 gol trocado); sem outra fonte, ficam os do ogol.
 - 2012/13: 13 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
 - 2013/14: Mes Kerman x Rah Ahan: placar da RSSSF (o ogol dá 2-1); 31 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite); Persepolis: -1 ponto(s) na tabela da RSSSF (punição ou bônus); Esteghlal: -1 ponto(s) na tabela da RSSSF (punição ou bônus); Tractor: -1 ponto(s) na tabela da RSSSF (punição ou bônus); Malavan: -1 ponto(s) na tabela da RSSSF (punição ou bônus); Damash Gilan: -1 ponto(s) na tabela da RSSSF (punição ou bônus)
@@ -151,7 +151,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2020/21: 2 jogo(s) sem placar no ogol entraram pela RSSSF; 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
 - 2021/22: 2 jogo(s) sem placar no ogol entraram pela RSSSF; Persepolis x Mes Rafsanjan: placar da RSSSF (o ogol dá 2-1); 3 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
 - 2022/23: 2 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
-- 2025/26: temporada não concluída (sem campeão); temporada abandonada pela guerra de 2026 (ataques americanos e israelenses; lista oficial: não concluída); jogos e tabela até a parada, sem campeão; Na tabela da RSSSF na parada, Esteghlal (29-16, 11 vitórias e 8 empates) e Malavan (13-21, 7 empates e 7 derrotas) fecham só se o Esteghlal x Malavan de 10/12/2025 (1-1 no ogol) tiver sido dado por 3-0 ao Esteghlal, como o Tractor x Malavan; nenhuma fonte acessível diz isso, e fica o 1-1 do ogol.; 22 jogos marcados para depois da parada (adiados no ogol) não foram jogados; 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
+- 2025/26: temporada não concluída (sem campeão); temporada abandonada pela guerra de 2026 (ataques americanos e israelenses; lista oficial: não concluída); jogos e tabela até a parada, sem campeão; A tabela da RSSSF na parada conta o Chadormalou 5-1 Gol Gohar de campo (20/02/2026); o jogo foi dado por 0-3 ao Gol Gohar (transfermarkt e Wikipédia en, IRN1-003), e por isso os dois diferem da tabela. O Esteghlal x Malavan dado por 3-0 fecha com ela.; 22 jogos marcados para depois da parada (adiados no ogol) não foram jogados; 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
@@ -220,6 +220,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
+- 1970/71: Paykan (1967) +1
 - 1973/74: Navard Ahvaz +2
 - 1975/76: Persepolis -2
 - 1992/93: Vahdat Sari +1
@@ -247,13 +248,30 @@ Registradas em `coleta/irn-1/explicacoes.py`; cada uma também aparece no relat�
 ### Linhas da tabela da RSSSF que não fecham com os jogos (e a prova) (`TABELA_RSSSF`, 4)
 
 - **1999:** A RSSSF publica a tabela oficial e avisa que ela não fecha com os resultados ("* indicates discrepancy with results"): Persepolis, Pas Tehran, Aboomoslem, Tractor, Zob Ahan e Malavan diferem por 1 a 3 gols. Fica a oficial na classificação; os jogos são os da página.
-- **2011:** Sem os jogos na RSSSF (só a tabela), os jogos do ogol deixam 4 clubes com 1 gol de diferença (Zob Ahan, Shahrdari Tabriz, Naft Tehran e Paykan): dois placares do ogol devem ter 1 gol trocado; sem outra fonte, ficam os do ogol.
+- **2011:** Sem os jogos na RSSSF (só a tabela). Com o Shahrdari Tabriz 2-4 Paykan do transfermarkt (IRN1-005), sobram Zob Ahan (1 gol sofrido a mais) e Naft Tehran (1 gol marcado a mais); os dois jogos entre eles (2-0 e 1-2) e os demais jogos dos dois batem no ogol, no transfermarkt e na Wikipédia en: a diferença deve ser da tabela da RSSSF.
 - **2012:** Sem os jogos na RSSSF (só a tabela), os jogos do ogol deixam Damash Gilan e Persepolis com 1 gol de diferença (um placar entre os dois, ou com um terceiro, deve ter 1 gol trocado); sem outra fonte, ficam os do ogol.
-- **2026:** Na tabela da RSSSF na parada, Esteghlal (29-16, 11 vitórias e 8 empates) e Malavan (13-21, 7 empates e 7 derrotas) fecham só se o Esteghlal x Malavan de 10/12/2025 (1-1 no ogol) tiver sido dado por 3-0 ao Esteghlal, como o Tractor x Malavan; nenhuma fonte acessível diz isso, e fica o 1-1 do ogol.
+- **2026:** A tabela da RSSSF na parada conta o Chadormalou 5-1 Gol Gohar de campo (20/02/2026); o jogo foi dado por 0-3 ao Gol Gohar (transfermarkt e Wikipédia en, IRN1-003), e por isso os dois diferem da tabela. O Esteghlal x Malavan dado por 3-0 fecha com ela.
 
-### Jogos decididos fora de campo (placar oficial; o de campo no gols_texto) (`AWD`, 1)
+### Jogos decididos fora de campo (placar oficial; o de campo no gols_texto) (`AWD`, 4)
 
 - **2026 · Tractor · Malavan:** [gm = 3, gv = 0] jogo de 30/12/2025 (rodada 7) marcado "DA" no calendário do ogol; a página do jogo diz "Malavan FC: Derrota administrativa (3-0)"; a tabela da RSSSF na parada conta o jogo (Tractor 22 jogos, 30-12)
+- **2026 · Esteghlal · Malavan:** [gm = 3, gv = 0, campo = (1, 1)] o transfermarkt (ficha do jogo 4688217) dá "Esteghlal FC - Malavan 3:0 (uncontested)" e a tabela de resultados da Wikipédia en (2025–26 Persian Gulf Pro League) dá 3-0; com ele a tabela da RSSSF na parada fecha (IRN1-003)
+- **2026 · Chadormalou · Gol Gohar:** [gm = 0, gv = 3, campo = (5, 1)] o transfermarkt (ficha do jogo 4817029) dá "Chadormalu SC - Gol Gohar 0:3 (uncontested)" e a tabela de resultados da Wikipédia en (2025–26 Persian Gulf Pro League) dá 0-3; a tabela da RSSSF na parada ainda conta o 5-1 (IRN1-003)
+- **2007 · Fajr Sepasi · Pas Tehran:** [gm = 0, gv = 3, campo = (0, 2)] abandonado com 0-2 no 2º tempo e dado por 0-3 ao Pas Tehran (RSSSF iran07: "Fajr-Sepasi abd Paas [abandoned at 0-2 in second half]", "0-3 Paas [apparently awarded]") (IRN1-004)
+
+### Jogos do ogol com placar, mando ou data corrigidos, ou com divergência (com a prova) (`JOGO_CORRIGE`, 11)
+
+- **2019 · 2018-10-27 · Tractor · Sanat Naft:** [mandante = Sanat Naft, visitante = Tractor, gm = 2, gv = 1, data = 2018-10-20] o ogol dá Tractor 1-2 Sanat Naft em 27/10/2018 (o Tractor mandante nos dois turnos); a RSSSF e o transfermarkt dão Sanat Naft 2-1 Tractor em 20/10/2018 (IRN1-005)
+- **2011 · 2010-08-28 · Shahrdari Tabriz · Paykan:** [gm = 2, gv = 4] o ogol dá 2-3; o transfermarkt e a tabela de resultados da Wikipédia en (2010–11 Persian Gulf Cup) dão 2-4, e com ele o Shahrdari Tabriz e o Paykan fecham com a tabela da RSSSF (IRN1-005)
+- **2011 · 2010-10-15 · Malavan · Zob Ahan:** [mandante = Zob Ahan, visitante = Malavan, gm = 3, gv = 0] o ogol dá Malavan x Zob Ahan com o mando trocado (o par tem o mesmo mandante nos dois turnos); o transfermarkt e a tabela de resultados da Wikipédia en (2010–11 Persian Gulf Cup) dão Zob Ahan 3-0 Malavan (IRN1-005)
+- **2011 · 2011-04-01 · Zob Ahan · Malavan:** [mandante = Malavan, visitante = Zob Ahan, gm = 1, gv = 0] o ogol dá Zob Ahan x Malavan com o mando trocado (o par tem o mesmo mandante nos dois turnos); o transfermarkt e a tabela de resultados da Wikipédia en (2010–11 Persian Gulf Cup) dão Malavan 1-0 Zob Ahan (IRN1-005)
+- **2011 · 2010-10-24 · Naft Tehran · Sanat Naft:** [mandante = Sanat Naft, visitante = Naft Tehran, gm = 1, gv = 0] o ogol dá Naft Tehran x Sanat Naft com o mando trocado (o par tem o mesmo mandante nos dois turnos); o transfermarkt e a tabela de resultados da Wikipédia en (2010–11 Persian Gulf Cup) dão Sanat Naft 1-0 Naft Tehran (IRN1-005)
+- **2011 · 2011-04-08 · Sanat Naft · Naft Tehran:** [mandante = Naft Tehran, visitante = Sanat Naft, gm = 5, gv = 1] o ogol dá Sanat Naft x Naft Tehran com o mando trocado (o par tem o mesmo mandante nos dois turnos); o transfermarkt e a tabela de resultados da Wikipédia en (2010–11 Persian Gulf Cup) dão Naft Tehran 5-1 Sanat Naft (IRN1-005)
+- **2011 · 2010-11-04 · Foolad · Malavan:** [mandante = Malavan, visitante = Foolad, gm = 1, gv = 0] o ogol dá Foolad x Malavan com o mando trocado (o par tem o mesmo mandante nos dois turnos); o transfermarkt e a tabela de resultados da Wikipédia en (2010–11 Persian Gulf Cup) dão Malavan 1-0 Foolad (IRN1-005)
+- **2011 · 2011-04-22 · Malavan · Foolad:** [mandante = Foolad, visitante = Malavan, gm = 1, gv = 0] o ogol dá Malavan x Foolad com o mando trocado (o par tem o mesmo mandante nos dois turnos); o transfermarkt e a tabela de resultados da Wikipédia en (2010–11 Persian Gulf Cup) dão Foolad 1-0 Malavan (IRN1-005)
+- **2011 · 2011-03-04 · Saba Qom · Steel Azin:** [mandante = Steel Azin, visitante = Saba Qom, gm = 3, gv = 1] o ogol dá Saba Qom x Steel Azin com o mando trocado (o par tem o mesmo mandante nos dois turnos); o transfermarkt e a tabela de resultados da Wikipédia en (2010–11 Persian Gulf Cup) dão Steel Azin 3-1 Saba Qom (IRN1-005)
+- **2011 · 2010-10-14 · Rah Ahan · Shahrdari Tabriz:** as fontes discordam neste par: o ogol dá Rah Ahan 3-1 Shahrdari Tabriz (14/10/2010) e Shahrdari Tabriz 1-0 Rah Ahan (31/03/2011); o transfermarkt, os mesmos placares com o mando trocado; a tabela de resultados da Wikipédia en (2010–11 Persian Gulf Cup), Shahrdari Tabriz 1-0 Rah Ahan e Rah Ahan 0-1 Shahrdari Tabriz. Ficam os do ogol (a tabela da RSSSF fecha com os placares dele) (IRN1-005)
+- **2011 · 2011-03-31 · Shahrdari Tabriz · Rah Ahan:** as fontes discordam neste par: o ogol dá Rah Ahan 3-1 Shahrdari Tabriz (14/10/2010) e Shahrdari Tabriz 1-0 Rah Ahan (31/03/2011); o transfermarkt, os mesmos placares com o mando trocado; a tabela de resultados da Wikipédia en (2010–11 Persian Gulf Cup), Shahrdari Tabriz 1-0 Rah Ahan e Rah Ahan 0-1 Shahrdari Tabriz. Ficam os do ogol (a tabela da RSSSF fecha com os placares dele) (IRN1-005)
 
 ### Jogos do ogol corrigidos (com a prova) (`OGOL_CORRIGE`, 2)
 
@@ -278,7 +296,8 @@ pelos artigos dos clubes na Wikipédia em inglês (data/coleta/irn-1/wikipedia/c
 - Paykan (1967) ≠ Paykan: o de 1967 jogou a Local League de 1970/71 e foi desfeito em 1970 (os jogadores foram para o
   Persepolis, que entrou no lugar dele na fase final); o atual voltou em 2000 comprando as cotas do Bahman. O Paykan
   atual passou 2008-2012 em Qazvin e joga em Qods (Grande Tehran) desde 2013, com o mesmo nome e dono (Iran Khodro):
-  fica um clube só (a confirmar com o Guilherme, porque a regra pede outro clube na mudança de cidade);
+  um clube só, com a cidade de cada época na observação da classificação (decisão do Guilherme de 09/12/2026, D-29 b,
+  pela regra nova D-29 a: mudança de cidade do mesmo clube = mesmo clube; CIDADE_POR_ANO);
 - Saba Battery (Tehran) até 2007/08 e Saba Qom de 2008/09 em diante (mudou para Qom em 2008 e trocou de nome);
 - Esteghlal Rasht = Taj Rasht (1960) = Abouzar Rasht (1975): troca de nome em Rasht; vendeu a vaga ao Pegah em 2002 e foi
   desfeito: o Pegah Gilan (2002) é outro clube, e o Damash Gilan é o Pegah com outro nome (2008);
@@ -312,9 +331,9 @@ sem regra é erro (de propósito).
 ## 9. Pendências e próximos passos
 
 - 1973/74-1997/98 (17 temporadas) sem os jogos da fase de liga: a RSSSF só tem a tabela (1978/79 sem os gols; 1994/95 com 2 linhas sem vitórias, empates e derrotas) e o ogol só tem jogos de 2005/06 em diante. Nos anos de grupos e mata-mata (1970/71, 1971/72, 1989/90, 1992/93, 1994/95) só os jogos do mata-mata; a semifinal Pas Tehran x Tractor de 1992/93 sem placares. Fonte que resolveria: o arquivo da federação iraniana ou os jornais da época (Keyhan Varzeshi).
-- 2010/11 e 2011/12: a RSSSF não tem os jogos, e os do ogol deixam 4 e 2 clubes com 1 gol de diferença na tabela; 1998/99: a tabela oficial não fecha com os resultados (a própria RSSSF avisa). 2025/26: o Esteghlal x Malavan (1-1 no ogol) parece ter sido dado por 3-0 (a tabela na parada só fecha assim), sem fonte.
+- 2010/11 e 2011/12: a RSSSF não tem os jogos; com as correções do transfermarkt e da Wikipédia en, sobram 2 clubes com 1 gol de diferença em cada temporada (2010/11: Zob Ahan e Naft Tehran, cujos jogos batem nas 3 fontes); 2010/11 Rah Ahan x Shahrdari Tabriz com mando e placar diferentes nas 3 fontes. 1998/99: a tabela oficial não fecha com os resultados (a própria RSSSF avisa).
 - Autores dos gols só onde a RSSSF tem (1999/00 a 2005/06, completos em 2001/02, 2004/05 e 2005/06; 2002/03 com 11%); 2006/07 em diante sem autores nem cartões; público só em 1999/00 e 2000/01. Fonte que resolveria: o site da liga (iranleague.ir), o Varzesh3 ou o FBref.
-- Identidade a confirmar com o Guilherme: o Paykan de 2008-2012 (Qazvin) e o de Qods (2013 em diante) ficam um clube só com o de Tehran (mesmo nome e dono; a regra pede outro clube na mudança de cidade); Foolad ≠ Jonoob Ahvaz e Damash Gilan ≠ Esteghlal Rasht pela vaga (os artigos da Wikipédia divergem entre si).
+- Identidade: Foolad ≠ Jonoob Ahvaz e Damash Gilan ≠ Esteghlal Rasht pela vaga (os artigos da Wikipédia divergem entre si). Nomes sem a forma completa: "Sha. Sari" (abreviação da RSSSF, 1989/90) e "Pas Hamedan (anos 1970)" (sem o ano de fundação); fonte que resolveria: a Wikipédia fa da Qods League de 1989/90 e a história da PAS.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/irn-1.md`):
 

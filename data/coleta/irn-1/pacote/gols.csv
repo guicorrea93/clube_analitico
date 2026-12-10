@@ -14,7 +14,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0125,Sepahan,Davud Dehghani,23,,normal,RSSSF
 2000-0126,Sanat Naft,Mohannad-Mehdi Al-Naddavi,17,,normal,RSSSF
 2000-0126,Sanat Naft,Hamidreza Khedmatkari,38,,normal,RSSSF
-2000-0126,IrSotter,Bahman Tahmasebi,68,,normal,RSSSF
+2000-0126,Irsotter Noshahr,Bahman Tahmasebi,68,,normal,RSSSF
 2000-0127,Zob Ahan,Reza Sahebi [pen],6,,normal,RSSSF
 2000-0127,Zob Ahan,Saeed Ramezani,33,,normal,RSSSF
 2000-0127,Bahman,Alimirza Ostovari [pen],85,,normal,RSSSF
@@ -39,7 +39,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0139,Zob Ahan,Reza Sahebi,86,,normal,RSSSF
 2000-0140,Persepolis,Mehdi Hashemi-Nasab,,,normal,RSSSF
 2000-0140,Aboomoslem,Hadi Abdollahzadeh,90,,normal,RSSSF
-2000-0141,IrSotter,Omidreza Ramezani,71,,normal,RSSSF
+2000-0141,Irsotter Noshahr,Omidreza Ramezani,71,,normal,RSSSF
 2000-0141,Esteghlal,Arastoo Mohammadi,74,,normal,RSSSF
 2000-0143,Persepolis,Edmond Bezik,36,,normal,RSSSF
 2000-0143,Persepolis,Edmond Bezik,47,,normal,RSSSF
@@ -114,7 +114,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0173,Saipa,Farhad Koochakzadeh,3,,normal,RSSSF
 2000-0173,Saipa,Yadollah Akbari,66,,normal,RSSSF
 2000-0173,Saipa,Mohsen Rasouli,87,,normal,RSSSF
-2000-0173,IrSotter,Amir Mahmoudi,44,,normal,RSSSF
+2000-0173,Irsotter Noshahr,Amir Mahmoudi,44,,normal,RSSSF
 2000-0174,Sanat Naft,Omid Sharifi-Nasab,34,,normal,RSSSF
 2000-0174,Sanat Naft,Mohannad-Mehdi Al-Nadavi,80,,normal,RSSSF
 2000-0174,Sanat Naft,Mohannad-Mehdi Al-Nadavi,85,,penalti,RSSSF
@@ -131,7 +131,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0180,Sepahan,Amin Mousavi,3,,normal,RSSSF
 2000-0180,Sepahan,Amin Mousavi,36,,normal,RSSSF
 2000-0180,Sepahan,Amin Mousavi,48,,normal,RSSSF
-2000-0180,IrSotter,Bahram Sama'ei,50,,normal,RSSSF
+2000-0180,Irsotter Noshahr,Bahram Sama'ei,50,,normal,RSSSF
 2000-0181,Sanat Naft,Mohannad-Mehdi Al-Nadavi,6,,normal,RSSSF
 2000-0181,Saipa,Mojtaba Taghavi,70,,normal,RSSSF
 2000-0182,Zob Ahan,Majid Nowroozi,81,,normal,RSSSF

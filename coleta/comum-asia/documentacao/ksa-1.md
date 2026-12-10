@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 5968 (5968 com placar); **gols:** 17194; **gols com autor:** 7355 (43%); **cartões:** 4801.
 - **Clubes:** 43; **artilheiros:** 15 edições com artilheiro (15 linhas, com empates).
 - **Classificação final:** 66 edições; **tabelas publicadas guardadas para conferência:** 670 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 7dd2abb3.
+- **No banco:** ainda não; **último commit do pacote:** 5a88e4fb.
 - **Observação da competição:** His Majesty's League (1957/58-1973/74, mata-mata), Liga de Classificação (1974/75), Premier League (1975/76-2006/07) e Pro League (2007/08 em diante), como o relatório oficial da federação (2025)
 
 ## 2. Edições, fontes e regras

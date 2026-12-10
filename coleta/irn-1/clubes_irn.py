@@ -11,7 +11,8 @@ pelos artigos dos clubes na Wikipédia em inglês (data/coleta/irn-1/wikipedia/c
 - Paykan (1967) ≠ Paykan: o de 1967 jogou a Local League de 1970/71 e foi desfeito em 1970 (os jogadores foram para o
   Persepolis, que entrou no lugar dele na fase final); o atual voltou em 2000 comprando as cotas do Bahman. O Paykan
   atual passou 2008-2012 em Qazvin e joga em Qods (Grande Tehran) desde 2013, com o mesmo nome e dono (Iran Khodro):
-  fica um clube só (a confirmar com o Guilherme, porque a regra pede outro clube na mudança de cidade);
+  um clube só, com a cidade de cada época na observação da classificação (decisão do Guilherme de 09/12/2026, D-29 b,
+  pela regra nova D-29 a: mudança de cidade do mesmo clube = mesmo clube; CIDADE_POR_ANO);
 - Saba Battery (Tehran) até 2007/08 e Saba Qom de 2008/09 em diante (mudou para Qom em 2008 e trocou de nome);
 - Esteghlal Rasht = Taj Rasht (1960) = Abouzar Rasht (1975): troca de nome em Rasht; vendeu a vaga ao Pegah em 2002 e foi
   desfeito: o Pegah Gilan (2002) é outro clube, e o Damash Gilan é o Pegah com outro nome (2008);
@@ -42,7 +43,7 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Esteghlal": ("Tehran", "Tehran"),
     "Persepolis": ("Tehran", "Tehran"),
     "Pas Tehran": ("Tehran", "Tehran"),
-    "Paykan": ("Tehran", "Tehran"),
+    "Paykan": ("Qods", "Tehran"),   # Tehran até 2008 e em 2012/13, Qazvin 2008-2012, Qods desde 2013 (CIDADE_POR_ANO)
     "Paykan (1967)": ("Tehran", "Tehran"),
     "Saipa": ("Tehran", "Tehran"),
     "Saba Battery": ("Tehran", "Tehran"),
@@ -109,7 +110,7 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Vahdat Sari": ("Sari", "Mazandaran"),
     "Sha. Sari": ("Sari", "Mazandaran"),
     "Shamoushak": ("Noshahr", "Mazandaran"),
-    "IrSotter": ("Noshahr", "Mazandaran"),
+    "Irsotter Noshahr": ("Noshahr", "Mazandaran"),
     "Taj Noshahr": ("Noshahr", "Mazandaran"),
     "Taj Gonbad": ("Gonbad-e Kavus", "Golestan"),
     # Khorasan
@@ -207,7 +208,7 @@ REGRAS: list[tuple[str, str]] = [
     (r"^(shahid )?ghandi( yazd)?$", "Shahid Ghandi"),
     (r"^shirin ?faraz( kermanshah)?$", "Shirin Faraz"),
     (r"^(shamoushak|shemooshak|shemoshak|shemushack)( noshahr| nawshahr)?$", "Shamoushak"),
-    (r"^irsotter( noshahr)?$", "IrSotter"),
+    (r"^irsotter( noshahr)?$", "Irsotter Noshahr"),
     (r"^shahrdari( tabriz)?$", "Shahrdari Tabriz"),
     (r"^gostaresh( foolad)?( tabriz)?$", "Gostaresh Foolad"),
     (r"^(padideh|shahr khodrou?)( mashhad)?$", "Shahr Khodro"),
@@ -265,6 +266,12 @@ REGRAS: list[tuple[str, str]] = [
     (r"^pas bandar abbas$", "Pas Bandar Abbas"),
     (r"^sam lahijan$", "Sam Lahijan"),
 ]
+
+# cidade de cada época do clube que mudou de cidade (regra D-29 a): clube -> [(1º ano, último ano, cidade)], anos = ano
+# em que a temporada termina; vai na observação da classificação
+CIDADE_POR_ANO: dict[str, list[tuple[int, int, str]]] = {
+    "Paykan": [(2001, 2008, "Tehran"), (2009, 2012, "Qazvin"), (2013, 2013, "Tehran"), (2014, 9999, "Qods")],
+}
 
 # grafia -> (nome até o ano, nome depois); ano = ano em que a temporada termina
 POR_ANO: dict[str, tuple[int, str, str]] = {

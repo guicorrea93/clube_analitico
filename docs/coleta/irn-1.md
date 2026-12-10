@@ -75,7 +75,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 | 2007/08 | 18 | 306 | 721 | 0 | ogol | Persepolis | Sepahan |
 | 2008/09 | 18 | 306 | 781 | 0 | ogol | Esteghlal | Zob Ahan |
 | 2009/10 | 18 | 306 | 782 | 0 | ogol | Sepahan | Zob Ahan |
-| 2010/11 | 18 | 306 | 741 | 0 | ogol | Sepahan | Esteghlal |
+| 2010/11 | 18 | 306 | 742 | 0 | ogol | Sepahan | Esteghlal |
 | 2011/12 | 18 | 306 | 720 | 0 | ogol | Sepahan | Tractor |
 | 2012/13 | 18 | 306 | 686 | 0 | ogol | Esteghlal | Tractor |
 | 2013/14 | 16 | 240 | 493 | 0 | ogol | Foolad | Persepolis |
@@ -90,7 +90,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 | 2022/23 | 16 | 240 | 480 | 0 | ogol | Persepolis | Sepahan |
 | 2023/24 | 16 | 240 | 523 | 0 | ogol | Persepolis | Esteghlal |
 | 2024/25 | 16 | 240 | 475 | 0 | ogol | Tractor | Sepahan |
-| 2025/26 | 16 | 178 | 322 | 0 | ogol | — | — |
+| 2025/26 | 16 | 178 | 320 | 0 | ogol | — | — |
 
 ## Conferência e observações, edição a edição
 
@@ -99,14 +99,15 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - Formato: fase regional (4 regiões) e fase final (2 grupos de 4, semifinais e final).
 - Jogos: RSSSF.
 - Local League: fase regional em 4 regiões (Kerman, Rezaeieh, Rasht e Isfahan; nas duas últimas, 2 grupos e mata-mata) e fase final em Tehran com os 2 primeiros de cada região (2 grupos de 4, semifinais e final); o Persepolis entrou na fase final no lugar do Paykan (1967), que se desfez. Semifinal Taj x Persepolis abandonada em 1-1 aos 80' (o Persepolis saiu de campo): 3-0 para o Taj; o Persepolis não jogou a disputa do 3º lugar (W.O. para o Taj Abadan). Pênaltis: a RSSSF dá 4-3 (semifinal Arya x Giv) e 3-2 (final da região C), a Wikipédia 5-4 e 4-3; ficam os da RSSSF.
-- classificação: campeão, vice e semifinalistas pelo mata-mata, os demais pela posição no grupo e pelos pontos; os números são os da fase de grupos; só os 8 da fase final (os da fase regional estão nas tabelas publicadas).
+- classificação: campeão, vice e semifinalistas pelo mata-mata, os demais pela posição no grupo e pelos pontos; os números são os da fase de grupos; abaixo dos 8 da fase final, os da fase regional pela fase alcançada.
+- Paykan (1967): +1 ponto(s) na tabela da RSSSF (punição ou bônus).
 
 ### 1971/72
 
 - Formato: fase regional (4 regiões com grupos e mata-mata) e fase final de 8 em pontos corridos.
 - Jogos: RSSSF.
 - Local League: fase regional em 4 regiões, cada uma com 2 grupos, semifinais, 3º lugar e final; os 2 finalistas de cada região foram à fase final de 8 em turno e returno (só a tabela).
-- classificação: a fase final (os da fase regional estão nas tabelas publicadas).
+- classificação: a fase final; abaixo dos 8, os da fase regional pela fase alcançada.
 
 ### 1973/74
 
@@ -245,7 +246,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - Jogos: ogol.
 - 69 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
 - Pas Tehran: -1 ponto(s) na tabela da RSSSF (punição ou bônus).
-- RSSSF: 240 placares iguais, 0 diferentes.
+- RSSSF: 239 placares iguais, 0 diferentes.
 
 ### 2007/08
 
@@ -280,9 +281,9 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 
 - Formato: pontos corridos, 18 clubes.
 - Jogos: ogol.
-- Sem os jogos na RSSSF (só a tabela), os jogos do ogol deixam 4 clubes com 1 gol de diferença (Zob Ahan, Shahrdari Tabriz, Naft Tehran e Paykan): dois placares do ogol devem ter 1 gol trocado; sem outra fonte, ficam os do ogol..
+- Sem os jogos na RSSSF (só a tabela). Com o Shahrdari Tabriz 2-4 Paykan do transfermarkt (IRN1-005), sobram Zob Ahan (1 gol sofrido a mais) e Naft Tehran (1 gol marcado a mais); os dois jogos entre eles (2-0 e 1-2) e os demais jogos dos dois batem no ogol, no transfermarkt e na Wikipédia en: a diferença deve ser da tabela da RSSSF..
 - 7 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
-- Diferenças: tabela, Zob Ahan: RSSSF {'jogos': 34, 'vitorias': 18, 'empates': 9, 'derrotas': 7, 'gols_pro': 49, 'gols_contra': 30}, jogos {'jogos': 34, 'vitorias': 18, 'empates': 9, 'derrotas': 7, 'gols_pro': 49, 'gols_contra': 31}; tabela, Shahrdari Tabriz: RSSSF {'jogos': 34, 'vitorias': 8, 'empates': 13, 'derrotas': 13, 'gols_pro': 45, 'gols_contra': 53}, jogos {'jogos': 34, 'vitorias': 8, 'empates': 13, 'derrotas': 13, 'gols_pro': 45, 'gols_contra': 52}; tabela, Naft Tehran: RSSSF {'jogos': 34, 'vitorias': 7, 'empates': 15, 'derrotas': 12, 'gols_pro': 37, 'gols_contra': 44}, jogos {'jogos': 34, 'vitorias': 7, 'empates': 15, 'derrotas': 12, 'gols_pro': 38, 'gols_contra': 44}; tabela, Paykan: RSSSF {'jogos': 34, 'vitorias': 9, 'empates': 6, 'derrotas': 19, 'gols_pro': 38, 'gols_contra': 60}, jogos {'jogos': 34, 'vitorias': 9, 'empates': 6, 'derrotas': 19, 'gols_pro': 37, 'gols_contra': 60}.
+- Diferenças: tabela, Zob Ahan: RSSSF {'jogos': 34, 'vitorias': 18, 'empates': 9, 'derrotas': 7, 'gols_pro': 49, 'gols_contra': 30}, jogos {'jogos': 34, 'vitorias': 18, 'empates': 9, 'derrotas': 7, 'gols_pro': 49, 'gols_contra': 31}; tabela, Naft Tehran: RSSSF {'jogos': 34, 'vitorias': 7, 'empates': 15, 'derrotas': 12, 'gols_pro': 37, 'gols_contra': 44}, jogos {'jogos': 34, 'vitorias': 7, 'empates': 15, 'derrotas': 12, 'gols_pro': 38, 'gols_contra': 44}.
 
 ### 2011/12
 
@@ -345,8 +346,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - Jogos: ogol.
 - Machine Sazi x Persepolis: placar da RSSSF (o ogol dá 0-3).
 - Esteghlal Khuzestan: -6 ponto(s) na tabela da RSSSF (punição ou bônus).
-- RSSSF: 238 placares iguais, 1 diferentes.
-- Diferenças: 2018-10-27 Tractor 1-2 Sanat Naft (RSSSF 1-0).
+- RSSSF: 239 placares iguais, 0 diferentes.
 
 ### 2019/20
 
@@ -396,7 +396,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - Formato: pontos corridos, 16 clubes (jogos até a parada).
 - Jogos: ogol.
 - temporada abandonada pela guerra de 2026 (ataques americanos e israelenses; lista oficial: não concluída); jogos e tabela até a parada, sem campeão.
-- Na tabela da RSSSF na parada, Esteghlal (29-16, 11 vitórias e 8 empates) e Malavan (13-21, 7 empates e 7 derrotas) fecham só se o Esteghlal x Malavan de 10/12/2025 (1-1 no ogol) tiver sido dado por 3-0 ao Esteghlal, como o Tractor x Malavan; nenhuma fonte acessível diz isso, e fica o 1-1 do ogol..
+- A tabela da RSSSF na parada conta o Chadormalou 5-1 Gol Gohar de campo (20/02/2026); o jogo foi dado por 0-3 ao Gol Gohar (transfermarkt e Wikipédia en, IRN1-003), e por isso os dois diferem da tabela. O Esteghlal x Malavan dado por 3-0 fecha com ela..
 - 22 jogos marcados para depois da parada (adiados no ogol) não foram jogados.
 - 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
-- Diferenças: tabela na parada, Esteghlal: RSSSF 22 jogos 29-16, jogos do ogol 22 jogos 27-17; tabela na parada, Malavan: RSSSF 22 jogos 13-21, jogos do ogol 22 jogos 14-19.
+- Diferenças: tabela na parada, Gol Gohar: RSSSF 23 jogos 24-24, jogos do ogol 23 jogos 26-19; tabela na parada, Chadormalou: RSSSF 22 jogos 27-19, jogos do ogol 22 jogos 22-21.

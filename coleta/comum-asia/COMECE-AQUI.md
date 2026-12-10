@@ -125,7 +125,10 @@ posição publicada). Os slugs dos países novos são propostas (códigos FIFA);
    `docs/coleta/pedidos-asia.md`. Fontes: RSSSF em `tablesu/` (`uaechamp.html`, `uaeNN.html`), ogol "liga-emiradense"
    (código 496; as edições vêm da página "temporada-a-temporada", sem seletor), Wikipédia.
 3. **Irã (`irn-1`): pronto**, no GitHub (8703b7f1, 02/12), teste de carga OK (44 edições, 6.754 jogos, 108 clubes).
-   Aberto: o Guilherme ainda não confirmou o Paykan de Qazvin/Qods como um clube só. Recado no fim de `docs/coleta/pedidos-asia.md`. Fontes: RSSSF em `tablesi/`
+   Paykan de Qazvin/Qods = Paykan de Tehran (D-29 b, 09/12), com a cidade de cada época na observação da classificação
+   (`CIDADE_POR_ANO` no `clubes_irn.py`; o clubes.csv não tem observação). Revisão de 03/12 no `explicacoes.py`: `AWD`
+   também sobre jogo com placar de campo no ogol, `JOGO_CORRIGE` (placar, mando, data); 1970/71 e 1971/72 com os clubes
+   da fase regional abaixo dos 8 (`regionais()` no `importar.py`). Recado no fim de `docs/coleta/pedidos-asia.md`. Fontes: RSSSF em `tablesi/`
    (`iranchamp.html` e uma página por temporada; nos anos 1990 o nome não segue o ano: `iran91` = 1991/92 ... `iran94` =
    1994/95, ver `ARQUIVO` no `ler_rsssf.py`; 1970/71 em `iran70`), ogol "liga-iraniana" (código 501), Wikipédia (lista de
    campeões, 1970/71, 1989/90 e os artigos dos clubes em `data/coleta/irn-1/wikipedia/clubes/`). A ESPN não tem a liga.
