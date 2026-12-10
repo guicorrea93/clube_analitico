@@ -31,7 +31,7 @@ from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
 from explicacoes import EXPLICACOES  # noqa: E402
 from ler_rsssf import campeoes, parcial  # noqa: E402
-from rsssf_africa import chave  # noqa: E402
+from rsssf_africa import chave, reposiciona_pelos_pontos  # noqa: E402
 
 # ordem das fases (quanto maior, mais longe o clube chegou)
 NIVEL_FASE = {"": 0, "Grupo do rebaixamento": 0, "Desempate do rebaixamento": 0, "Desempate do 2º lugar": 1,
@@ -44,6 +44,12 @@ TOPS: dict[str, list] = {}
 # posição no grupo e pelos pontos. 1ª fase em grupos + fase final: a fase final dá as primeiras posições
 TABELAS_CLASS: dict[str, list[str]] = {
     "1986/87": ["maro87:26"],   # fase final (os 4 primeiros de cada grupo); os outros vêm pela posição no grupo
+}
+# ordem final que a tabela da página erra: o topo, na ordem certa (os outros clubes vêm depois, na ordem da tabela).
+# 2000/01: a página põe o IZ Khémisset (35 pontos) em 8º e o FAR Rabat (37) em 9º; a Wikipédia fr 2000-01 dá FAR 8º (MAR1-007)
+ORDEM_FINAL: dict[str, list[str]] = {
+    "2000/01": ["Raja Casablanca", "FUS Rabat", "MAS Fès", "RS Settat", "OC Khouribga", "Kawkab Marrakech", "Wydad Casablanca",
+                "FAR Rabat", "IZ Khémisset"],
 }
 
 
@@ -172,10 +178,13 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                 "fonte": fonte}
 
     for tb in partes:
+        da, pub = [], []
         for r in tb["linhas"]:
             if r["clube"] and r["clube"] not in vistos:
                 vistos.add(r["clube"])
-                linhas.append(da_tabela(r, tb))
+                da.append(da_tabela(r, tb))
+                pub.append(r["pts"])
+        linhas.extend(reposiciona_pelos_pontos(da, pub))   # linha com os números dos jogos: posição dos pontos
     # clubes que faltam: das outras tabelas (grupos), pela posição no grupo e pelos pontos
     resto = []
     for tb in tabs:
@@ -196,6 +205,11 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     # (só quando a final decide o título: a "final" do grupo do rebaixamento não sobe ninguém)
     finalistas = [c for c in clubes if nivel[c] >= 6]
     finalistas = finalistas if campeao in finalistas else []
+    if e.temporada in ORDEM_FINAL:
+        ordem = ORDEM_FINAL[e.temporada]
+        assert set(ordem) <= {r["clube"] for r in linhas}, e.temporada
+        linhas.sort(key=lambda r: ordem.index(r["clube"]) if r["clube"] in ordem else len(ordem))
+        log.append(f"{e.temporada}: ordem final corrigida (ORDEM_FINAL)")
     for c in sorted(finalistas, key=lambda c: c != campeao):
         r = next((r for r in linhas if r["clube"] == c), None)
         if r:

@@ -26,8 +26,8 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 | 1971/72 | 16 | 240 (240) | 596 | 0 | 0 / 1 | MC Alger | pontos corridos |
 | 1972/73 | 16 | 240 (240) | 607 | 0 | 0 / 1 | JS Kabylie | pontos corridos |
 | 1973/74 | 16 | 240 (240) | 597 | 0 | 0 / 1 | JS Kabylie | pontos corridos |
-| 1974/75 | 16 | 232 (240) | 556 | 0 | 0 / 1 | MC Alger | pontos corridos |
-| 1975/76 | 16 | 232 (240) | 677 | 0 | 0 / 1 | MC Alger | pontos corridos |
+| 1974/75 | 16 | 240 (240) | 586 | 0 | 0 / 1 | MC Alger | pontos corridos (aviso: 8 jogos da Wikipédia fr, que a página da RSSSF não tem) |
+| 1975/76 | 16 | 240 (240) | 693 | 0 | 0 / 1 | MC Alger | pontos corridos (aviso: 8 jogos da Wikipédia fr, que a página da RSSSF não tem) |
 | 1976/77 | 15 | 180 (180) | 511 | 0 | 0 / 1 | JS Kabylie | pontos corridos |
 | 1977/78 | 14 | 182 (182) | 456 | 0 | 0 / 1 | MC Alger | pontos corridos |
 | 1978/79 | 14 | 182 (182) | 380 | 0 | 0 / 1 | MC Alger | pontos corridos |
@@ -167,6 +167,22 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 - tabela publicada x jogos — alg66:28: USM Sétif tabela [30, 6, 6, 18, 29, 59] jogos [30, 6, 6, 18, 25, 54] — a Wikipédia traz [30, 7, 6, 17, 26, 53]
 - tabela publicada x jogos — alg66:28: ES Mostaganem tabela [30, 6, 6, 18, 25, 55] jogos [30, 6, 6, 18, 29, 59] — a Wikipédia traz [30, 6, 6, 18, 29, 61]
 - provável jogo da diferença: MO Constantine 0-2 SCM Oran (1966-03-13, alg66:229); com 0-1 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
+- corrigido — SCM Oran x MO Constantine (None): rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- corrigido — ASM Oran x MC Saïda (None): rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- corrigido — ES Sétif x ES Mostaganem (None): rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- corrigido — JSM Skikda x MC Oran (None): rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- corrigido — CR Belouizdad x USM Sétif (None): rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- corrigido — MSP Batna x USM Blida (None): rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- corrigido — RC Kouba x NA Hussein Dey (None): rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- corrigido — Hamra Annaba x ES Guelma (None): rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- corrigido — USM Blida x ASM Oran (None): rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- corrigido — MC Saïda x RC Kouba (None): rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- corrigido — ES Mostaganem x Hamra Annaba (None): rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- corrigido — ES Guelma x SCM Oran (None): rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- corrigido — MC Oran x ES Sétif (None): rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- corrigido — NA Hussein Dey x JSM Skikda (None): rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- corrigido — USM Sétif x MSP Batna (None): rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- corrigido — MO Constantine x CR Belouizdad (None): rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
 
 ### 1966/67
 
@@ -287,23 +303,29 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 ### 1974/75
 
 - a lista de jogos da página não fecha com a tabela final da mesma página em alguns clubes (placar ou resultado trocado, jogo repetido ou faltando); o ogol (desde 1985/86) repete os placares da RSSSF e a tabela da Wikipédia quase sempre confirma a da RSSSF: nenhum placar foi mudado, a classificação é a tabela publicada e o relatório aponta o jogo provável
-- a rodada 4 da página é cópia da rodada 3: os oito jogos verdadeiros da rodada 4 faltam
-- tabela publicada x jogos — alg75:25: MC Alger tabela [30, 16, 10, 4, 49, 22] jogos [29, 15, 10, 4, 44, 21] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg75:25: RC Kouba tabela [30, 15, 11, 4, 51, 23] jogos [29, 15, 10, 4, 51, 22] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg75:25: MC Oran tabela [30, 14, 9, 7, 53, 42] jogos [29, 14, 9, 6, 51, 37] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg75:25: NA Hussein Dey tabela [30, 12, 10, 8, 42, 29] jogos [29, 11, 9, 9, 39, 29] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg75:25: CR Belouizdad tabela [30, 9, 15, 6, 41, 27] jogos [29, 8, 15, 6, 34, 25] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg75:25: USM Alger tabela [30, 13, 7, 10, 48, 36] jogos [29, 12, 7, 10, 42, 32] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg75:25: JS Kabylie tabela [30, 11, 10, 9, 39, 27] jogos [29, 11, 10, 8, 38, 25] — a Wikipédia traz [29, 10, 10, 9, 39, 27]
-- tabela publicada x jogos — alg75:25: ES Sétif tabela [30, 8, 13, 9, 27, 23] jogos [29, 8, 13, 8, 27, 22] — a Wikipédia traz [30, 8, 13, 9, 29, 24]
-- tabela publicada x jogos — alg75:25: MO Constantine tabela [30, 11, 6, 13, 38, 36] jogos [29, 9, 7, 13, 34, 36] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg75:25: Hamra Annaba tabela [30, 8, 12, 10, 39, 40] jogos [29, 9, 13, 7, 39, 34] — a Wikipédia traz [30, 8, 13, 9, 39, 40]
-- tabela publicada x jogos — alg75:25: WA Boufarik tabela [30, 8, 11, 11, 27, 37] jogos [29, 7, 11, 11, 26, 37] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg75:25: USM Khenchela tabela [30, 11, 5, 14, 24, 40] jogos [29, 10, 6, 13, 23, 39] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg75:25: USM Bel-Abbès tabela [30, 8, 11, 11, 29, 54] jogos [29, 8, 11, 10, 28, 50] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg75:25: MC Saïda tabela [30, 8, 8, 14, 32, 44] jogos [29, 7, 8, 14, 25, 41] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg75:25: USM Sétif tabela [30, 6, 8, 16, 37, 63] jogos [29, 6, 7, 16, 34, 55] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg75:25: USM Blida tabela [30, 7, 4, 19, 20, 53] jogos [29, 7, 4, 18, 21, 51] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- a rodada 4 da página é cópia da rodada 3: os oito jogos que faltam são os da Wikipédia fr (que cita o El-Moudjahid), sem data, pela decisão D-61 do Guilherme (09/12/2026)
+- jogo acrescentado à mão — JS Kabylie 0-1 WA Boufarik: jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 3ª rodada, 22/09/1974
+- jogo acrescentado à mão — MC Oran 2-2 USM Alger: jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 3ª rodada, 22/09/1974
+- jogo acrescentado à mão — CR Belouizdad 8-2 USM Sétif: jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 3ª rodada, 22/09/1974
+- jogo acrescentado à mão — NA Hussein Dey 3-1 Hamra Annaba: jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 3ª rodada, 22/09/1974
+- jogo acrescentado à mão — ES Sétif 0-1 MO Constantine: jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 3ª rodada, 22/09/1974
+- jogo acrescentado à mão — MC Saïda 2-0 USM Blida: jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 3ª rodada, 22/09/1974
+- jogo acrescentado à mão — USM Khenchela 1-1 RC Kouba: jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 3ª rodada, 22/09/1974
+- jogo acrescentado à mão — MC Alger 5-1 USM Bel-Abbès: jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 3ª rodada, 22/09/1974
+- tabela publicada x jogos — alg75:25: RC Kouba tabela [30, 15, 11, 4, 51, 23] jogos [30, 15, 11, 4, 52, 23] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — alg75:25: MC Oran tabela [30, 14, 9, 7, 53, 42] jogos [30, 14, 10, 6, 53, 39] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — alg75:25: NA Hussein Dey tabela [30, 12, 10, 8, 42, 29] jogos [30, 12, 9, 9, 42, 30] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — alg75:25: CR Belouizdad tabela [30, 9, 15, 6, 41, 27] jogos [30, 9, 15, 6, 42, 27] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — alg75:25: USM Alger tabela [30, 13, 7, 10, 48, 36] jogos [30, 12, 8, 10, 44, 34] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — alg75:25: JS Kabylie tabela [30, 11, 10, 9, 39, 27] jogos [30, 11, 10, 9, 38, 26] — a Wikipédia traz [29, 10, 10, 9, 39, 27]
+- tabela publicada x jogos — alg75:25: MO Constantine tabela [30, 11, 6, 13, 38, 36] jogos [30, 10, 7, 13, 35, 36] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — alg75:25: Hamra Annaba tabela [30, 8, 12, 10, 39, 40] jogos [30, 9, 13, 8, 40, 37] — a Wikipédia traz [30, 8, 13, 9, 39, 40]
+- tabela publicada x jogos — alg75:25: USM Khenchela tabela [30, 11, 5, 14, 24, 40] jogos [30, 10, 7, 13, 24, 40] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — alg75:25: USM Bel-Abbès tabela [30, 8, 11, 11, 29, 54] jogos [30, 8, 11, 11, 29, 55] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — alg75:25: MC Saïda tabela [30, 8, 8, 14, 32, 44] jogos [30, 8, 8, 14, 27, 41] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — alg75:25: USM Sétif tabela [30, 6, 8, 16, 37, 63] jogos [30, 6, 7, 17, 36, 63] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — alg75:25: USM Blida tabela [30, 7, 4, 19, 20, 53] jogos [30, 7, 4, 19, 21, 53] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- provável jogo da diferença: MC Oran 0-0 MO Constantine (1974-10-17, alg75:110); com 0-3 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
 - corrigido — USM Alger x JS Kabylie (1974-09-29): a rodada 4 da página é cópia da rodada 3 (mesmos jogos e placares): os jogos verdadeiros da rodada 4 não são conhecidos
 - corrigido — USM Sétif x MC Oran (1974-09-29): a rodada 4 da página é cópia da rodada 3 (mesmos jogos e placares): os jogos verdadeiros da rodada 4 não são conhecidos
 - corrigido — Hamra Annaba x CR Belouizdad (1974-09-29): a rodada 4 da página é cópia da rodada 3 (mesmos jogos e placares): os jogos verdadeiros da rodada 4 não são conhecidos
@@ -316,23 +338,30 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 ### 1975/76
 
 - a lista de jogos da página não fecha com a tabela final da mesma página em alguns clubes (placar ou resultado trocado, jogo repetido ou faltando); o ogol (desde 1985/86) repete os placares da RSSSF e a tabela da Wikipédia quase sempre confirma a da RSSSF: nenhum placar foi mudado, a classificação é a tabela publicada e o relatório aponta o jogo provável
-- a rodada 18 da página é cópia da rodada 17: os oito jogos verdadeiros da rodada 18 faltam
-- tabela publicada x jogos — alg76:26: MC Alger tabela [30, 18, 7, 5, 63, 32] jogos [29, 18, 7, 4, 63, 32] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg76:26: NA Hussein Dey tabela [30, 18, 6, 6, 43, 20] jogos [29, 17, 7, 5, 43, 19] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg76:26: JS Kabylie tabela [30, 16, 7, 7, 42, 23] jogos [29, 14, 8, 7, 38, 26] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg76:26: USM Alger tabela [30, 14, 8, 8, 52, 29] jogos [29, 11, 8, 10, 47, 31] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg76:26: RC Kouba tabela [30, 15, 6, 9, 46, 28] jogos [29, 12, 6, 11, 42, 34] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg76:26: ES Sétif tabela [30, 12, 11, 7, 55, 35] jogos [29, 11, 11, 7, 54, 35] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg76:26: USM El Harrach tabela [30, 12, 9, 9, 39, 42] jogos [29, 13, 10, 6, 42, 38] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg76:26: CA Batna tabela [30, 13, 6, 11, 43, 42] jogos [29, 13, 5, 11, 42, 42] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg76:26: MC Oran tabela [30, 12, 7, 11, 56, 51] jogos [29, 12, 7, 10, 56, 50] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg76:26: MO Constantine tabela [30, 12, 7, 11, 45, 47] jogos [29, 12, 7, 10, 48, 47] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg76:26: CR Belouizdad tabela [30, 9, 11, 10, 43, 44] jogos [29, 9, 12, 8, 44, 40] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg76:26: WA Boufarik tabela [30, 10, 7, 13, 36, 43] jogos [29, 10, 7, 12, 36, 40] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg76:26: Hamra Annaba tabela [30, 9, 6, 15, 33, 49] jogos [29, 9, 6, 14, 32, 48] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg76:26: USM Khenchela tabela [30, 4, 9, 17, 28, 53] jogos [29, 5, 6, 18, 27, 52] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg76:26: USM Bel-Abbès tabela [30, 4, 6, 20, 29, 64] jogos [29, 4, 6, 19, 29, 62] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg76:26: ASM Oran tabela [30, 3, 5, 22, 35, 86] jogos [29, 3, 5, 21, 34, 81] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- a rodada 18 da página é cópia da rodada 17: os oito jogos que faltam são os da Wikipédia fr (que cita o El-Moudjahid), sem data, pela decisão D-61 do Guilherme (09/12/2026)
+- jogo acrescentado à mão — ES Sétif 1-0 MC Alger: jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 17ª rodada, 08/02/1976
+- jogo acrescentado à mão — Hamra Annaba 1-1 CA Batna: jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 17ª rodada, 08/02/1976
+- jogo acrescentado à mão — JS Kabylie 4-0 ASM Oran: jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 17ª rodada, 08/02/1976
+- jogo acrescentado à mão — CR Belouizdad 0-3 RC Kouba: jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 17ª rodada, 08/02/1976
+- jogo acrescentado à mão — USM El Harrach 0-1 NA Hussein Dey: jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 17ª rodada, 08/02/1976
+- jogo acrescentado à mão — MC Oran 0-0 USM Bel-Abbès: jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 17ª rodada, 08/02/1976
+- jogo acrescentado à mão — USM Khenchela 1-1 MO Constantine: jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 17ª rodada, 08/02/1976
+- jogo acrescentado à mão — USM Alger 2-1 WA Boufarik: jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 17ª rodada, 08/02/1976
+- tabela publicada x jogos — alg76:26: MC Alger tabela [30, 18, 7, 5, 63, 32] jogos [30, 18, 7, 5, 63, 33] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — alg76:26: NA Hussein Dey tabela [30, 18, 6, 6, 43, 20] jogos [30, 18, 7, 5, 44, 19] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — alg76:26: JS Kabylie tabela [30, 16, 7, 7, 42, 23] jogos [30, 15, 8, 7, 42, 26] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — alg76:26: USM Alger tabela [30, 14, 8, 8, 52, 29] jogos [30, 12, 8, 10, 49, 32] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — alg76:26: RC Kouba tabela [30, 15, 6, 9, 46, 28] jogos [30, 13, 6, 11, 45, 34] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — alg76:26: USM El Harrach tabela [30, 12, 9, 9, 39, 42] jogos [30, 13, 10, 7, 42, 39] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — alg76:26: CA Batna tabela [30, 13, 6, 11, 43, 42] jogos [30, 13, 6, 11, 43, 43] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — alg76:26: MC Oran tabela [30, 12, 7, 11, 56, 51] jogos [30, 12, 8, 10, 56, 50] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — alg76:26: MO Constantine tabela [30, 12, 7, 11, 45, 47] jogos [30, 12, 8, 10, 49, 48] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — alg76:26: CR Belouizdad tabela [30, 9, 11, 10, 43, 44] jogos [30, 9, 12, 9, 44, 43] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — alg76:26: WA Boufarik tabela [30, 10, 7, 13, 36, 43] jogos [30, 10, 7, 13, 37, 42] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — alg76:26: Hamra Annaba tabela [30, 9, 6, 15, 33, 49] jogos [30, 9, 7, 14, 33, 49] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — alg76:26: USM Khenchela tabela [30, 4, 9, 17, 28, 53] jogos [30, 5, 7, 18, 28, 53] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — alg76:26: USM Bel-Abbès tabela [30, 4, 6, 20, 29, 64] jogos [30, 4, 7, 19, 29, 62] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — alg76:26: ASM Oran tabela [30, 3, 5, 22, 35, 86] jogos [30, 3, 5, 22, 34, 85] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - corrigido — CA Batna x ES Sétif (1976-02-22): a rodada 18 da página é cópia da rodada 17 (mesmos jogos e placares): os jogos verdadeiros da rodada 18 não são conhecidos
 - corrigido — ASM Oran x Hamra Annaba (1976-02-22): a rodada 18 da página é cópia da rodada 17 (mesmos jogos e placares): os jogos verdadeiros da rodada 18 não são conhecidos
 - corrigido — RC Kouba x JS Kabylie (1976-02-22): a rodada 18 da página é cópia da rodada 17 (mesmos jogos e placares): os jogos verdadeiros da rodada 18 não são conhecidos
@@ -730,7 +759,7 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 - a lista de jogos da página não fecha com a tabela final da mesma página em alguns clubes (placar ou resultado trocado, jogo repetido ou faltando); o ogol (desde 1985/86) repete os placares da RSSSF e a tabela da Wikipédia quase sempre confirma a da RSSSF: nenhum placar foi mudado, a classificação é a tabela publicada e o relatório aponta o jogo provável
 - ninguém caiu: os desempates de rebaixamento não valeram, porque a 1ª divisão de 1998/99 passou a dois grupos de 14
 - ninguém caiu: a 1ª divisão de 1998/99 passou a dois grupos de 14 (os desempates de rebaixamento não valeram)
-- ogol: 115 jogos casados (edição 27421 do ogol, 115 jogos)
+- ogol: 110 jogos casados (edição 27421 do ogol, 115 jogos)
 - tabela publicada x jogos — alg98:32: CS Constantine tabela [14, 7, 4, 3, 16, 11] jogos [13, 7, 4, 2, 16, 8] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — alg98:32: MC Oran tabela [14, 5, 3, 6, 20, 19] jogos [14, 5, 3, 6, 17, 20] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — alg98:32: CA Batna tabela [14, 4, 6, 4, 14, 14] jogos [14, 4, 6, 4, 13, 11] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
@@ -749,7 +778,7 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 ### 1998/99
 
 - a lista de jogos da página não fecha com a tabela final da mesma página em alguns clubes (placar ou resultado trocado, jogo repetido ou faltando); o ogol (desde 1985/86) repete os placares da RSSSF e a tabela da Wikipédia quase sempre confirma a da RSSSF: nenhum placar foi mudado, a classificação é a tabela publicada e o relatório aponta o jogo provável
-- ogol: 358 jogos casados (edição 27420 do ogol, 365 jogos)
+- ogol: 354 jogos casados (edição 27420 do ogol, 365 jogos)
 - tabela publicada x jogos — alg99:28: JS Kabylie tabela [26, 16, 4, 6, 49, 17] jogos [26, 16, 4, 6, 49, 16] — a tabela da Wikipédia fecha com os jogos: erro de digitação da tabela da RSSSF (a classificação usa os números dos jogos)
 - tabela publicada x jogos — alg99:47: CR Belouizdad tabela [26, 16, 5, 5, 44, 22] jogos [26, 16, 5, 5, 44, 20] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — alg99:47: WA Tlemcen tabela [25, 14, 5, 6, 37, 17] jogos [24, 13, 5, 6, 34, 18] — a Wikipédia traz [26, 15, 5, 6, 40, 17]
@@ -757,7 +786,7 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 - tabela publicada x jogos — alg99:47: JSM Tiaret tabela [26, 6, 11, 9, 22, 18] jogos [26, 6, 11, 9, 22, 27] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — alg99:47: RC Kouba tabela [26, 7, 7, 12, 16, 25] jogos [26, 7, 7, 12, 17, 25] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — alg99:47: WA Boufarik tabela [25, 3, 7, 15, 16, 46] jogos [24, 3, 7, 14, 16, 43] — a Wikipédia traz [26, 3, 7, 16, 16, 49]
-- provável jogo da diferença: MC Oran 2-1 CR Belouizdad (1998-12-03, alg99:387); com 4-1 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
+- provável jogo da diferença: MC Oran 2-1 CR Belouizdad (1998-12-04, alg99:387); com 4-1 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
 - provável jogo da diferença: CR Belouizdad 3-0 MC Oran (1999-04-22, alg99:798); com 3-2 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
 - decidido fora de campo — WA Boufarik WA Tlemcen (1998-12-17): abandoned at 0-0 in 81' due to attacks by some WA Boufarik players
 - decidido fora de campo — CA Batna ES Sétif (1999-02-01): postponed Feb 1 due to bad weather, apparently later awarded 3-0

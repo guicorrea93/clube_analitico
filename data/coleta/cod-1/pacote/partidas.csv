@@ -111,11 +111,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0020,1998,Final,,,,,TP Mazembe,Gexkol,2,0,,,,,,,RSSSF,rsssf:zaire98:59,,
 1998-0021,1998,Final,,,,,TP Mazembe,Bongo Sport,1,0,,,,,,,RSSSF,rsssf:zaire98:60,,
 1998-0022,1998,Final,,,,,TP Mazembe,SM Sanga Balende,1,0,,,,,,,RSSSF,rsssf:zaire98:61,,
-1999-0001,1999,Fase única,,,,,TP Mazembe,FC Saint-Eloi Lupopo,3,0,,,,,,,RSSSF,rsssf:zaire99:16,,Sep 26
-1999-0002,1999,Fase única,,,,,SM Sanga Balende,TP Mazembe,1,1,,,,,,,RSSSF,rsssf:zaire99:18,,Oct 22
-1999-0003,1999,Fase única,,,,,AS Vita Club,AS Dragons,2,0,,,,,,,RSSSF,rsssf:zaire99:27,,Oct 6
-1999-0004,1999,Fase única,,,,,AS Dragons,DC Motema Pembe,0,1,,,,,,,RSSSF,rsssf:zaire99:28,,Oct 8
-1999-0005,1999,Fase única,,,1999-10-10,,AS Dragons,AS Vita Club,2,2,,,,,,,RSSSF,rsssf:zaire99:30,,Oct 13
+1999-0001,1999,Fase única,,,1999-09-26,,TP Mazembe,FC Saint-Eloi Lupopo,3,0,,,,,,,RSSSF,rsssf:zaire99:16,,
+1999-0002,1999,Fase única,,,1999-10-22,,SM Sanga Balende,TP Mazembe,1,1,,,,,,,RSSSF,rsssf:zaire99:18,,
+1999-0003,1999,Fase única,,,1999-10-06,,AS Vita Club,AS Dragons,2,0,,,,,,,RSSSF,rsssf:zaire99:27,,
+1999-0004,1999,Fase única,,,1999-10-08,,AS Dragons,DC Motema Pembe,0,1,,,,,,,RSSSF,rsssf:zaire99:28,,
+1999-0005,1999,Fase única,,,1999-10-13,,AS Dragons,AS Vita Club,2,2,,,,,,,RSSSF,rsssf:zaire99:30,,
 2000-0001,2000,Primeira fase,A,,2000-06-27,,AS Veti Club,DC Motema Pembe,0,2,,,awd,,,,RSSSF,rsssf:zaire00:119,,"decidido fora de campo; awarded 0-2, originally 1-0"
 2000-0002,2000,Primeira fase,A,,,,DC Motema Pembe,AS Veti Club,2,0,,,awd,,,,RSSSF,rsssf:zaire00:125,,decidido fora de campo; awarded 2-0
 2000-0003,2000,Primeira fase,A,,2000-08-06,,TP Mazembe,Racing Club de Kinshasa (2000),2,0,,,awd,,,,RSSSF,rsssf:zaire00:127,,"decidido fora de campo; awarded 2-0, Raci withdrew"

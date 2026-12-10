@@ -10,7 +10,10 @@ Regras do guia internacional (docs/agentes-internacionais-COMECE-AQUI.md, seçã
     1956); Olympique Tunis = US Musulmane Olympique ("changed name", 1957);
   - Patrie Football Club Bizertin = Patrie et Football Club Bizertin; Club Sportif Cheminots = CS Cheminots; Avenir
     Sportif de Gabès = AS Gabès; FC Jérissa = Football Club Djerissa; FC Bizerte (1907) = Stade maritime de Bizerte;
-  - Stade Africain Menzel Bourguiba = SA Menzel Bourguiba (fica separado da USM Bourguiba).
+  - Stade Africain Menzel Bourguiba = SA Menzel Bourguiba (fica separado da USM Bourguiba);
+  - Avenir Musulman (tabelas de 1959/60 a 1962/63) = AS Marsa: a Wikipédia fr do clube dá "Avenir musulman" entre os
+    nomes anteriores e as campanhas de 1960/61 a 1962/63 (5º, 7º e 3º); a tabela de resultados da fr de 1962/63 liga o
+    "ASM" ao AS Marsa (decisão D-29 a: mudança de nome é o mesmo clube).
 - nomes curtos dos anos 1990 ("Sahel", "Stade", "Transports", "Esperance") resolvem pelo clube da 1ª divisão do ano.
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale. O ano é o
@@ -33,7 +36,7 @@ BIZ = ("Bizerte", "Bizerte")
 # nome de exibição -> (cidade, província)
 CLUBES: dict[str, tuple[str, str]] = {
     "Espérance de Tunis": TUN, "Club Africain": TUN, "Stade Tunisien": ("Le Bardo", "Túnis"), "Club Tunisien": TUN,
-    "US Tunisienne": TUN, "Avenir Musulman": TUN, "Stade Populaire": TUN, "US Musulmane Olympique": TUN, "CO Transports": TUN,
+    "US Tunisienne": TUN, "Stade Populaire": TUN, "US Musulmane Olympique": TUN, "CO Transports": TUN,
     "CS Cheminots": TUN, "AS Marsa": ("La Marsa", "Túnis"), "EOG Kram": ("Le Kram", "Túnis"), "Racing Club de Tunis": TUN,
     "Sporting Club de Tunis": TUN, "Stade Gaulois": TUN, "Avant-Garde de Tunis": TUN, "Italia de Tunis": TUN,
     "Savoia de La Goulette": ("La Goulette", "Túnis"), "Lycée Carnot": TUN, "Collège Alaoui": TUN,
@@ -74,12 +77,12 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"(us|union sportive) monastir(ienne)?|monastir$", "US Monastir", 1923, 2100),
     (r"(cs|club sportif( de)?) ham+a[mn]+[ -]?lif|ham+a[mn]+ lif$", "CS Hammam-Lif", 1944, 2100),
     (r"(js|jeunesse sportive)( de)? kairouan(aise)?|^js$|kairouan$", "JS Kairouan", 1942, 2100),
-    (r"(o|ol|olympique)( de)? b[e]ja|beja$", "Olympique Béja", 1929, 2100),
+    (r"(o|ol|olympique|olimpique)( de)? b[e]ja|beja$", "Olympique Béja", 1929, 2100),
     (r"(o|olympique)( du)? kef|kef$", "Olympique du Kef", 1950, 2100),
     (r"(as|avenir( sportif)?)( de)?( la)? marsa|marsa$", "AS Marsa", 1939, 2100),
     (r"(es|esperance( sportive)?)( de)? zarzis|zarzis$", "ES Zarzis", 1934, 2100),
-    (r"(sfax )?railways? sports?( sfax)?|sfax rs", "Sfax Railways Sports", 1920, 2100),
-    (r"(co|club olympique)( des)? transports|transports$", "CO Transports", 1950, 2100),
+    (r"(sfax )?railways? sports?( sfax)?|sfax rs|sr sports", "Sfax Railways Sports", 1920, 2100),
+    (r"(co|club olympique)( des)? transports?|transports$", "CO Transports", 1950, 2100),
     (r"(cs|club sportif) cheminots", "CS Cheminots", 1950, 2100),
     (r"(as|avenir sportif)( de)? gabes", "AS Gabès", 1950, 2100),
     (r"stade gabesien", "Stade Gabésien", 1950, 2100),
@@ -125,7 +128,7 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"(us|union sportive) tunisienne|ust$|us tunis$", "US Tunisienne", 1920, 1990),
     (r"olympique (de )?tunis|union sportive musulmane olympique", "US Musulmane Olympique", 1920, 1990),
     (r"club tunisien", "Club Tunisien", 1920, 1990),
-    (r"avenir musulman", "Avenir Musulman", 1920, 1990),
+    (r"avenir musulman", "AS Marsa", 1920, 1990),   # nome anterior do AS Marsa (D-29 a)
     (r"stade populaire", "Stade Populaire", 1920, 1990),
     (r"patrie (et )?(football club|fc) bizertin", "Patrie FC Bizertin", 1920, 1990),
     (r"jeunesse sportive methouienne|js metouia", "JS Methouienne", 1920, 1990),

@@ -27,9 +27,9 @@ import wiki_tabelas  # noqa: E402
 from clubes_alg import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
-from explicacoes import EXPLICACOES  # noqa: E402
+from explicacoes import EXPLICACOES, EXTRAS  # noqa: E402
 from ler_rsssf import campeoes, parcial  # noqa: E402
-from rsssf_africa import chave  # noqa: E402
+from rsssf_africa import chave, reposiciona_pelos_pontos  # noqa: E402
 
 # ordem das fases (quanto maior, mais longe o clube chegou)
 NIVEL_FASE = {"": 0, "Grupo do rebaixamento": 0, "Desempate do rebaixamento": 0, "Desempate do 2º lugar": 1,
@@ -166,10 +166,13 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                 "fonte": fonte}
 
     for tb in partes:
+        da, pub = [], []
         for r in tb["linhas"]:
             if r["clube"] and r["clube"] not in vistos:
                 vistos.add(r["clube"])
-                linhas.append(da_tabela(r, tb))
+                da.append(da_tabela(r, tb))
+                pub.append(r["pts"])
+        linhas.extend(reposiciona_pelos_pontos(da, pub))   # linha com os números dos jogos: posição dos pontos
     # clubes que faltam: das outras tabelas (grupos), pela posição no grupo e pelos pontos
     resto = []
     for tb in tabs:
@@ -371,7 +374,7 @@ def gravar(eds: list[dict]) -> None:
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, None, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, None, None,
-                                  "ogol" if base == "ogol" else "RSSSF", fonte_id,
+                                  "ogol" if base == "ogol" else (ex.get("fonte", "RSSSF") if ex else "RSSSF"), fonte_id,
                                   "" if sep or not texto_autores or not autores.eh_autores(texto_autores) else texto_autores,
                                   "; ".join(o for o in obs if o)])
         # classificação final
@@ -418,6 +421,10 @@ def gravar(eds: list[dict]) -> None:
                         if e.parcial else "sem jogos (só o campeão)" if not e.ano_inicio >= 1962 else "sem jogos (só o campeão e o vice)")
         else:
             formato_ = e.incompleta or formato(ordem_f, L["fases"], e.temporada)
+        fontes_extra = sorted({x["fonte"] for x in EXTRAS.get(e.temporada, []) if x.get("fonte")})
+        if fontes_extra:   # jogos de outra fonte (D-61: 1974/75 e 1975/76, da Wikipédia fr): aviso no formato
+            n_ex = len(EXTRAS[e.temporada])
+            formato_ += f" (aviso: {n_ex} jogos da {', '.join(fontes_extra)}, que a página da RSSSF não tem)"
         d["formato"] = formato_
         pv, pe, pd = e.pontos
         sistema = f"pontos {pv}-{pe}-{pd} (vitória, empate, derrota)" if pd or pe != 1 else ""
@@ -427,7 +434,7 @@ def gravar(eds: list[dict]) -> None:
                              *(e.pontos[1:] if e.pontos[1:] != (1, 0) else ("", "")),
                              formato_, d["campeao"] or "", vice,
                              "; ".join((["RSSSF"] if e.trechos or e.tabelas else []) + (["ogol"] if e.ogol is not None or og["ligado"] else [])
-                                       + (["Wikipédia"] if d["wiki"] else [])), obs_ed])
+                                       + (["Wikipédia"] if d["wiki"] else []) + fontes_extra), obs_ed])
         n_tab = 0 if (e.sem_jogos or e.incompleta) else len(vistas)
         n_div = len({x[0] for x in d["difs"]})
         L["conferencia"].append([e.temporada, n, esperados(d), n_tab - n_div, n_div, gols_ed, autor_ed,

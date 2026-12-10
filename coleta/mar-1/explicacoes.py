@@ -40,4 +40,11 @@ for _t in ("1956/57", "1957/58", "1958/59", "1959/60", "1960/61", "1961/62", "19
     EXPLICACOES.setdefault(_t, []).append(_MATRIZ_DIF)
 
 # divergências de campeão com a lista da Wikipédia (2ª fonte, NGA1-003): fica a RSSSF
+EXPLICACOES.setdefault("1942/43", []).append("A Wikipédia (en e fr) dá o título à US Marocaine; fica a RSSSF (temporada "
+                                             "abandonada, sem campeão), pela decisão D-46 do Guilherme (09/12/2026).")
+EXPLICACOES.setdefault("2000/01", []).append("A tabela da página põe o IZ Khémisset (35 pontos) em 8º e o FAR Rabat (37) em "
+                                             "9º; fica a ordem dos pontos, como a Wikipédia fr 2000-01 (MAR1-007).")
+for _t in ("1915/16", "1916/17", "1922/23"):
+    EXPLICACOES.setdefault(_t, []).append("O Racing Club Marocain é o Racing Casablanca (fundado em 1915 com esse nome), pela "
+                                          "decisão D-66 a do Guilherme (09/12/2026).")
 EXPLICACOES.setdefault('1919/20', []).append('A Wikipédia dá o USD Meknès; fica a RSSSF (US Marocaine), pela decisão D-46 do Guilherme (09/12/2026).')

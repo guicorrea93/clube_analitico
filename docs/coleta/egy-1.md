@@ -71,7 +71,7 @@ Gerado por `python coleta/egy-1/importar.py`. Pacote em `data/coleta/egy-1/pacot
 | 2007/08 | 16 | 240 (240) | 577 | 0 | 1 / 0 | Al-Ahly | pontos corridos |
 | 2008/09 | 16 | 241 (241) | 585 | 1 | 1 / 0 | Al-Ahly | pontos corridos + desempate |
 | 2009/10 | 16 | 240 (240) | 531 | 0 | 1 / 0 | Al-Ahly | pontos corridos |
-| 2010/11 | 16 | 240 (240) | 569 | 0 | 0 / 1 | Al-Ahly | pontos corridos |
+| 2010/11 | 16 | 240 (240) | 571 | 0 | 1 / 0 | Al-Ahly | pontos corridos |
 | 2011/12 | 19 | 144 (144) | 350 | 0 | 1 / 0 | — | temporada não terminada |
 | 2012/13 | 18 | 136 (136) | 293 | 0 | 2 / 0 | — | temporada não terminada |
 | 2013/14 | 22 | 227 (227) | 469 | 0 | 3 / 0 | Al-Ahly | 2 grupos + desempate + fase final |
@@ -344,8 +344,7 @@ Gerado por `python coleta/egy-1/importar.py`. Pacote em `data/coleta/egy-1/pacot
 
 ### 1997/98
 
-- ogol: 207 jogos casados (edição 37345 do ogol, 240 jogos)
-- data diferente no ogol — Al-Ahly x Ghazl El-Suez: RSSSF 1998-03-20, ogol 1998-03-16; fica a da RSSSF
+- ogol: 212 jogos casados (edição 37345 do ogol, 240 jogos)
 - data diferente no ogol — Zamalek x Al-Mokawloon Al-Arab: RSSSF 1998-04-24, ogol 1998-04-28; fica a da RSSSF
 - placar diferente no ogol — El-Minya x Al-Mokawloon Al-Arab (1998-05-15): RSSSF 1-1, ogol 2-1; fica o da RSSSF
 - placar diferente no ogol — Aswan x Ismaily (1998-06-09): RSSSF 3-1, ogol 3-0; fica o da RSSSF
@@ -433,17 +432,14 @@ Gerado por `python coleta/egy-1/importar.py`. Pacote em `data/coleta/egy-1/pacot
 
 - a RSSSF só traz a tabela final: os jogos vêm do calendário do ogol
 - ogol: base dos jogos (240 jogos)
-- tabela publicada x jogos — egy2011:24: ENPPI tabela [30, 13, 8, 9, 37, 30] jogos [30, 14, 7, 9, 37, 29] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — egy2011:24: Al-Masry tabela [30, 10, 13, 7, 28, 22] jogos [30, 10, 13, 7, 28, 21] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — egy2011:24: El-Gaish tabela [30, 8, 12, 10, 25, 31] jogos [30, 8, 12, 10, 25, 30] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — egy2011:24: Wadi Degla tabela [30, 9, 6, 15, 39, 49] jogos [30, 9, 6, 15, 39, 50] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — egy2011:24: Smouha tabela [30, 6, 10, 14, 33, 45] jogos [30, 6, 9, 15, 32, 45] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — egy2011:24: Al-Mokawloon Al-Arab tabela [30, 5, 9, 16, 27, 46] jogos [30, 5, 9, 16, 26, 46] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- provável jogo da diferença: ENPPI 1-0 Smouha (2011-05-03, ogol:1277675); com 1-1 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
-- provável jogo da diferença: ENPPI 2-1 Al-Mokawloon Al-Arab (2010-09-14, ogol:1277565); com 2-2 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
-- provável jogo da diferença: Al-Masry 1-3 Smouha (2010-11-25, ogol:1277620); com 1-4 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
-- provável jogo da diferença: El-Gaish 0-1 Smouha (2011-06-24, ogol:1277731); com 0-2 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
-- provável jogo da diferença: El-Gaish 2-0 Al-Mokawloon Al-Arab (2010-11-25, ogol:1277621); com 2-1 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
+- corrigido — Haras El-Hodoud x Wadi Degla (2010-11-04): a Wikipédia en (matriz de resultados) e o transfermarkt dão 1-0; o ogol dá Wadi Degla 0-1 Haras El-Hodoud (mando trocado)
+- corrigido — El-Gaish x Al-Mokawloon Al-Arab (2010-11-25): a Wikipédia en (matriz de resultados) e o transfermarkt dão 2-1; o ogol dá 2-0
+- corrigido — Wadi Degla x Misr Lel Makkasa (2011-04-19): a Wikipédia en (matriz de resultados) e o transfermarkt dão 1-1; o ogol dá Wadi Degla 1-1 Al-Mokawloon Al-Arab
+- corrigido — El-Entag El-Harby x Al-Mokawloon Al-Arab (2011-04-20): a Wikipédia en (matriz de resultados) e o transfermarkt dão 1-1; o ogol dá El-Entag El-Harby 1-1 Misr Lel Makkasa
+- corrigido — ENPPI x Smouha (2011-05-03): a Wikipédia en (matriz de resultados) e o transfermarkt dão 1-1; o ogol dá 1-0
+- corrigido — Al-Ittihad de Alexandria x Al-Masry (2011-05-03): a Wikipédia en (matriz de resultados) e o transfermarkt dão 3-1; o ogol dá 2-1
+- corrigido — Al-Ittihad de Alexandria x Wadi Degla (2011-06-15): a Wikipédia en (matriz de resultados) e o transfermarkt dão 0-2; o ogol dá 1-2
+- corrigido — Wadi Degla x Haras El-Hodoud (2011-06-21): a Wikipédia en (matriz de resultados) e o transfermarkt dão 0-5; o ogol dá Haras El-Hodoud 5-0 Wadi Degla (mando trocado)
 
 ### 2011/12
 

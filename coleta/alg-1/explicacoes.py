@@ -9,7 +9,28 @@
 """
 from __future__ import annotations
 
-EXTRAS: dict[str, list[dict]] = {}
+# 1974/75 e 1975/76: a página da RSSSF repete uma rodada (cópia da anterior) e os oito jogos verdadeiros faltam; entram os
+# da Wikipédia fr ("Détail des matchs", que cita o El-Moudjahid de 15/06/1991), decisão D-61 do Guilherme (09/12/2026),
+# ALG1-003. Sem data: a fr dá esses jogos uma rodada antes da que a RSSSF numera (a "rodada 3" da RSSSF de 1974/75 é a 4ª
+# da fr, de 29/09), e a data da fr punha os clubes jogando duas vezes no mesmo dia; a rodada e a data da fr ficam na
+# observação.
+_FR = {"1974/75": ("Championnat d'Algérie de football 1974-1975", 4, "a fr dá a 3ª rodada, 22/09/1974"),
+       "1975/76": ("Championnat d'Algérie de football 1975-1976", 18, "a fr dá a 17ª rodada, 08/02/1976")}
+_JOGOS_FR = {
+    "1974/75": [("JS Kabylie", 0, 1, "WA Boufarik"), ("MC Oran", 2, 2, "USM Alger"), ("CR Belouizdad", 8, 2, "USM Sétif"),
+                ("NA Hussein Dey", 3, 1, "Hamra Annaba"), ("ES Sétif", 0, 1, "MO Constantine"), ("MC Saïda", 2, 0, "USM Blida"),
+                ("USM Khenchela", 1, 1, "RC Kouba"), ("MC Alger", 5, 1, "USM Bel-Abbès")],
+    "1975/76": [("ES Sétif", 1, 0, "MC Alger"), ("Hamra Annaba", 1, 1, "CA Batna"), ("JS Kabylie", 4, 0, "ASM Oran"),
+                ("CR Belouizdad", 0, 3, "RC Kouba"), ("USM El Harrach", 0, 1, "NA Hussein Dey"), ("MC Oran", 0, 0, "USM Bel-Abbès"),
+                ("USM Khenchela", 1, 1, "MO Constantine"), ("USM Alger", 2, 1, "WA Boufarik")],
+}
+EXTRAS: dict[str, list[dict]] = {
+    _t: [{"mandante": m, "visitante": v, "gm": gm, "gv": gv, "rodada": _FR[_t][1], "data": None, "base": "wikipedia-fr",
+          "fonte": "Wikipédia fr", "fonte_id": f"wikipedia-fr:{_FR[_t][0]}",
+          "obs": f"jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no "
+                 f"lugar); {_FR[_t][2]}"} for m, gm, gv, v in _jogos]
+    for _t, _jogos in _JOGOS_FR.items()
+}
 CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     ("alg99", 65): ("Teams 7-11", "Teams 7 to 11", "nota sobre a temporada seguinte; \"7-11\" era lido como placar"),
     ("alg99", 909): ("Teams 7-11", "Teams 7 to 11", "nota sobre a temporada seguinte; \"7-11\" era lido como placar"),
@@ -27,7 +48,12 @@ _C1975 = ("a rodada 4 da página é cópia da rodada 3 (mesmos jogos e placares)
           "conhecidos")
 _C1976 = ("a rodada 18 da página é cópia da rodada 17 (mesmos jogos e placares): os jogos verdadeiros da rodada 18 não são "
           "conhecidos")
+# 1965/66: a página dá "[Oct 3]" às rodadas 3, 4 e 5 (os clubes com três jogos no dia); a 3ª fica com a data (a 2ª é de
+# 26/09 e a 6ª de 24/10) e a 4ª e a 5ª ficam sem data (ALG1-005; o ogol não tem a temporada)
+_D1966 = {"data": None, "nota": "a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)",
+          "motivo": "rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data"}
 CORRIGE: dict[tuple[str, str], dict] = {
+    **{("1965/66", f"alg66:{n}"): dict(_D1966) for n in (*range(79, 87), *range(89, 97))},
     **{("1972/73", k): v for k, v in _copia("alg73", range(151, 159), _C1973).items()},
     **{("1974/75", k): v for k, v in _copia("alg75", range(79, 87), _C1975).items()},
     **{("1975/76", k): v for k, v in _copia("alg76", range(220, 228), _C1976).items()},
@@ -52,8 +78,10 @@ EXPLICACOES: dict[str, list[str]] = {
                 "sem números; os jogos de acesso à 1ª divisão do ano seguinte ficam de fora; dois jogos com siglas que não "
                 "deu para identificar (\"R.S.O\" e \"C.S.S\", da Liga de Orã) ficam de fora"],
     "1972/73": [_LISTA, "a rodada 10 aparece duas vezes na página: a cópia foi descartada"],
-    "1974/75": [_LISTA, "a rodada 4 da página é cópia da rodada 3: os oito jogos verdadeiros da rodada 4 faltam"],
-    "1975/76": [_LISTA, "a rodada 18 da página é cópia da rodada 17: os oito jogos verdadeiros da rodada 18 faltam"],
+    "1974/75": [_LISTA, "a rodada 4 da página é cópia da rodada 3: os oito jogos que faltam são os da Wikipédia fr (que cita o "
+                        "El-Moudjahid), sem data, pela decisão D-61 do Guilherme (09/12/2026)"],
+    "1975/76": [_LISTA, "a rodada 18 da página é cópia da rodada 17: os oito jogos que faltam são os da Wikipédia fr (que cita o "
+                        "El-Moudjahid), sem data, pela decisão D-61 do Guilherme (09/12/2026)"],
     "1996/97": [_LISTA, "\"US Constantine\" (rodadas 15 e 22) é o US Chaouia (erro de digitação da página)"],
     "1997/98": [_LISTA, "ninguém caiu: os desempates de rebaixamento não valeram, porque a 1ª divisão de 1998/99 passou a "
                 "dois grupos de 14"],

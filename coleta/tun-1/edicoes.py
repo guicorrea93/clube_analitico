@@ -14,6 +14,10 @@ Fontes dos jogos por edição:
 - hist: a tabela final vem da lista de tabelas finais da RSSSF (tunhist.html, 1955/56 a 2002/03), seção da temporada.
 - matriz: tabela de confrontos da página da temporada (lida por ler_rsssf.matriz()).
 - ogol: o calendário do ogol é a base nos anos em que a RSSSF só tem a tabela.
+- conhecidos: os "Known results" da página da temporada (data, mandante, visitante, gols em colunas fixas), quando a
+  RSSSF só tem parte dos jogos (1986/87).
+- fr_matriz: a tabela de resultados ("Foot résultat") do artigo da temporada na Wikipédia fr, só onde o artigo cita a
+  fonte (decisão D-61 do Guilherme, 09/12/2026): 1962/63 (kawarji.com).
 Pontos: 3-2-1 (vitória, empate, derrota) até 1985/86, 4-2-1 de 1986/87 a 1991/92, 2-1-0 de 1992/93 a 1994/95 e 3-1-0
 desde 1995/96, como as tabelas da RSSSF contam.
 """
@@ -52,6 +56,8 @@ class Edicao:
     espn: tuple[str, str] | None = None                           # (não usado: a ESPN não tem a liga tunisiana)
     tabelas: list[tuple[str, int, int | None]] = field(default_factory=list)
     matriz: str | None = None
+    conhecidos: str = ""                                          # página com os "Known results" (tun87)
+    fr_matriz: str = ""                                           # arquivo da Wikipédia fr com a tabela de resultados
     parcial: tuple[str, int, int] | None = None
     cancelada: str = ""
     incompleta: str = ""
@@ -73,7 +79,7 @@ class Edicao:
 
     @property
     def sem_jogos(self) -> bool:
-        return not self.trechos and self.ogol is None and self.matriz is None
+        return not self.trechos and self.ogol is None and self.matriz is None and not self.conhecidos and not self.fr_matriz
 
 
 def _e(temporada, ini, fim, trechos, nome, campeao="", obs="", **kw):
@@ -149,6 +155,16 @@ for _a in range(1955, 2026):
         _x.obs = "a RSSSF só traz as tabelas: os jogos vêm do calendário do ogol"
     else:
         _x.trechos = [(pagina(_a + 1), 0, None)]
+
+# TUN1-002 (revisão de 03/12): 1962/63, tabela de resultados da Wikipédia fr, que cita o kawarji.com (D-61); 1986/87, os
+# resultados conhecidos da página da RSSSF (rodadas 13 a 26). As outras temporadas só com a tabela final ficam assim: a fr de
+# 1981/82 a 1985/86 cita páginas da RSSSF que não existem (tun82, tun84, tun85, tun86 dão 404) e a de 1955/56 e 1956/57 não
+# cita fonte para os jogos: ficam só com a tabela final, pela leitura estrita da D-61 (combinado com o Guilherme, 10/12)
+_POR["1962/63"].fr_matriz = "fr_1962-63"
+_POR["1962/63"].obs = "jogos da Wikipédia fr (tabela de resultados, que cita o kawarji.com), sem data e sem rodada"
+_POR["1986/87"].conhecidos = "tun87"
+_POR["1986/87"].incompleta = "jogos incompletos (a RSSSF só tem os resultados das rodadas 13 a 26)"
+_POR["1986/87"].obs = "a RSSSF traz a tabela final e os resultados das rodadas 13 a 26"
 
 # nomes que dependem do ano
 _POR["1949/50"].nomes = {"ES": "Espérance de Tunis"}   # "Known Results": o Étoile é "ES Sahel"; "ES" é o Espérance

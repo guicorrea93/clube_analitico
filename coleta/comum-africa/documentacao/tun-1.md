@@ -4,11 +4,11 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 
 ## 1. O que temos
 
-- **Edições:** 109, de 1907 a 2025/26; 56 sem jogos.
-- **Jogos:** 8092 (8079 com placar); **gols:** 17062; **gols com autor:** 780 (5%); **cartões:** 0.
-- **Clubes:** 74; **artilheiros:** 71 edições com artilheiro (82 linhas, com empates).
+- **Edições:** 109, de 1907 a 2025/26; 54 sem jogos.
+- **Jogos:** 8322 (8309 com placar); **gols:** 17617; **gols com autor:** 780 (4%); **cartões:** 0.
+- **Clubes:** 73; **artilheiros:** 71 edições com artilheiro (82 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 1118 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 786998de.
+- **No banco:** ainda não; **último commit do pacote:** af7cf25f.
 - **Observação da competição:** 1ª divisão tunisiana (hoje Ligue Professionnelle 1) de 1907 a 2025/26, com a era colonial (campeonato da USFSA até 1920/21 e da Liga da Tunísia de 1921/22 a 1954/55), que a contagem oficial inclui. Sem as temporadas sem competição; 1951/52 (abandonado) entra sem campeão. Pontos 3-2-1 até 1985/86, 4-2-1 de 1986/87 a 1991/92, 2-1-0 de 1992/93 a 1994/95 e 3-1-0 desde 1995/96.
 
 ## 2. Edições, fontes e regras
@@ -32,6 +32,10 @@ Fontes dos jogos por edição:
 - hist: a tabela final vem da lista de tabelas finais da RSSSF (tunhist.html, 1955/56 a 2002/03), seção da temporada.
 - matriz: tabela de confrontos da página da temporada (lida por ler_rsssf.matriz()).
 - ogol: o calendário do ogol é a base nos anos em que a RSSSF só tem a tabela.
+- conhecidos: os "Known results" da página da temporada (data, mandante, visitante, gols em colunas fixas), quando a
+  RSSSF só tem parte dos jogos (1986/87).
+- fr_matriz: a tabela de resultados ("Foot résultat") do artigo da temporada na Wikipédia fr, só onde o artigo cita a
+  fonte (decisão D-61 do Guilherme, 09/12/2026): 1962/63 (kawarji.com).
 Pontos: 3-2-1 (vitória, empate, derrota) até 1985/86, 4-2-1 de 1986/87 a 1991/92, 2-1-0 de 1992/93 a 1994/95 e 3-1-0
 desde 1995/96, como as tabelas da RSSSF contam.
 ```
@@ -49,8 +53,8 @@ desde 1995/96, como as tabelas da RSSSF contam.
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
 - **Edições em que todas as tabelas fecham com os jogos:** 34.
-- **Edições com alguma tabela divergente** (10; motivo no relatório, na edição): 1968/69, 1977/78, 1980/81, 1982/83, 1987/88, 1988/89, 1989/90, 1990/91, 1993/94, 1994/95.
-- **Edições sem tabela para conferir** (65): 1907, 1908/09, 1910/11, 1911/12, 1912/13, 1913/14, 1919/20, 1920/21, 1921/22, 1922/23, 1923/24, 1924/25, 1925/26, 1926/27, 1927/28, 1928/29, 1929/30, 1930/31, 1931/32, 1932/33, 1933/34, 1934/35, 1935/36, 1936/37, 1937/38, 1938/39, 1941/42, 1944/45, 1945/46, 1946/47, 1947/48, 1948/49, 1949/50, 1950/51, 1951/52, 1952/53, 1953/54, 1954/55, 1955/56, 1956/57, 1957/58, 1958/59, 1959/60, 1960/61, 1961/62, 1962/63, 1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1969/70, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1978/79, 1979/80, 1981/82, 1983/84, 1984/85, 1985/86, 1986/87.
+- **Edições com alguma tabela divergente** (11; motivo no relatório, na edição): 1962/63, 1968/69, 1977/78, 1980/81, 1982/83, 1987/88, 1988/89, 1989/90, 1990/91, 1993/94, 1994/95.
+- **Edições sem tabela para conferir** (64): 1907, 1908/09, 1910/11, 1911/12, 1912/13, 1913/14, 1919/20, 1920/21, 1921/22, 1922/23, 1923/24, 1924/25, 1925/26, 1926/27, 1927/28, 1928/29, 1929/30, 1930/31, 1931/32, 1932/33, 1933/34, 1934/35, 1935/36, 1936/37, 1937/38, 1938/39, 1941/42, 1944/45, 1945/46, 1946/47, 1947/48, 1948/49, 1949/50, 1950/51, 1951/52, 1952/53, 1953/54, 1954/55, 1955/56, 1956/57, 1957/58, 1958/59, 1959/60, 1960/61, 1961/62, 1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1969/70, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1978/79, 1979/80, 1981/82, 1983/84, 1984/85, 1985/86, 1986/87.
 - **Edições com menos jogos que o esperado:** 1989/90 (181 de 182).
 
 ## 4. Cobertura de cada campo, por década
@@ -65,9 +69,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1930s | 9 | 5 | 80% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 7 | 4 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 10 | 5 | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 1960s | 10 | 182 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 10 | 314 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 338 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 10 | 909 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 10 | 1007 | 10% | 0% | 10% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 1812 | 35% | 0% | 40% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 1625 | 100% | 0% | 100% | 0% | 0% | 0% | 11% | 0.0 |
 | 2010s | 10 | 2016 | 100% | 0% | 100% | 0% | 0% | 0% | 9% | 0.0 |
@@ -144,7 +148,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1951/52: temporada não terminada
 - 1952/53: jogos incompletos (cinco grupos regionais sem jogos; só o mata-mata final)
 - 1953/54 a 1954/55: sem jogos (só o campeão)
-- 1955/56 a 1967/68: sem jogos (só a tabela final)
+- 1955/56 a 1961/62: sem jogos (só a tabela final)
+- 1962/63: pontos corridos (aviso: jogos da Wikipédia fr, sem data; a RSSSF só tem a tabela final)
+- 1963/64 a 1967/68: sem jogos (só a tabela final)
 - 1968/69: pontos corridos
 - 1969/70: sem jogos (só a tabela final)
 - 1970/71: pontos corridos
@@ -154,7 +160,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1980/81: pontos corridos
 - 1981/82: sem jogos (só a tabela final)
 - 1982/83: pontos corridos
-- 1983/84 a 1986/87: sem jogos (só a tabela final)
+- 1983/84 a 1985/86: sem jogos (só a tabela final)
+- 1986/87: jogos incompletos (a RSSSF só tem os resultados das rodadas 13 a 26)
 - 1987/88 a 1997/98: pontos corridos
 - 1998/99: 2 grupos + grupos do título e do rebaixamento
 - 1999/00 a 2011/12: pontos corridos
@@ -181,8 +188,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
 - RSSSF: 72 edições
-- lista de campeões da RSSSF: 30 edições
+- lista de campeões da RSSSF: 29 edições
 - calculada com os jogos que a página traz: 7 edições
+- calculada: 1 edições
 
 **Observações das edições:**
 
@@ -223,7 +231,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1959/60: a RSSSF traz só a tabela final (lista de tabelas finais); pontos 3-2-1 (vitória, empate, derrota)
 - 1960/61: a RSSSF traz só a tabela final (lista de tabelas finais); pontos 3-2-1 (vitória, empate, derrota)
 - 1961/62: a RSSSF traz só a tabela final (lista de tabelas finais); pontos 3-2-1 (vitória, empate, derrota)
-- 1962/63: a RSSSF traz só a tabela final (lista de tabelas finais); pontos 3-2-1 (vitória, empate, derrota)
+- 1962/63: jogos da Wikipédia fr (tabela de resultados, que cita o kawarji.com), sem data e sem rodada; pontos 3-2-1 (vitória, empate, derrota)
 - 1963/64: a RSSSF traz só a tabela final (lista de tabelas finais); pontos 3-2-1 (vitória, empate, derrota)
 - 1964/65: a RSSSF traz só a tabela final (lista de tabelas finais); pontos 3-2-1 (vitória, empate, derrota)
 - 1965/66: a RSSSF traz só a tabela final (lista de tabelas finais); pontos 3-2-1 (vitória, empate, derrota)
@@ -247,7 +255,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1983/84: a RSSSF traz só a tabela final (lista de tabelas finais); pontos 3-2-1 (vitória, empate, derrota)
 - 1984/85: a RSSSF traz só a tabela final (lista de tabelas finais); pontos 3-2-1 (vitória, empate, derrota)
 - 1985/86: a RSSSF traz só a tabela final (lista de tabelas finais); pontos 3-2-1 (vitória, empate, derrota)
-- 1986/87: a RSSSF traz só a tabela final (lista de tabelas finais); pontos 4-2-1 (vitória, empate, derrota)
+- 1986/87: a RSSSF traz a tabela final e os resultados das rodadas 13 a 26; pontos 4-2-1 (vitória, empate, derrota)
 - 1987/88: pontos 4-2-1 (vitória, empate, derrota)
 - 1988/89: pontos 4-2-1 (vitória, empate, derrota)
 - 1989/90: pontos 4-2-1 (vitória, empate, derrota)
@@ -506,7 +514,10 @@ Regras do guia internacional (docs/agentes-internacionais-COMECE-AQUI.md, seçã
     1956); Olympique Tunis = US Musulmane Olympique ("changed name", 1957);
   - Patrie Football Club Bizertin = Patrie et Football Club Bizertin; Club Sportif Cheminots = CS Cheminots; Avenir
     Sportif de Gabès = AS Gabès; FC Jérissa = Football Club Djerissa; FC Bizerte (1907) = Stade maritime de Bizerte;
-  - Stade Africain Menzel Bourguiba = SA Menzel Bourguiba (fica separado da USM Bourguiba).
+  - Stade Africain Menzel Bourguiba = SA Menzel Bourguiba (fica separado da USM Bourguiba);
+  - Avenir Musulman (tabelas de 1959/60 a 1962/63) = AS Marsa: a Wikipédia fr do clube dá "Avenir musulman" entre os
+    nomes anteriores e as campanhas de 1960/61 a 1962/63 (5º, 7º e 3º); a tabela de resultados da fr de 1962/63 liga o
+    "ASM" ao AS Marsa (decisão D-29 a: mudança de nome é o mesmo clube).
 - nomes curtos dos anos 1990 ("Sahel", "Stade", "Transports", "Esperance") resolvem pelo clube da 1ª divisão do ano.
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale. O ano é o
@@ -516,7 +527,7 @@ ano_inicio da temporada.
 ## 8. O que não deu para coletar
 
 - **Fora do pacote:** a Copa da Tunísia e as outras copas, a 2ª divisão e os jogos de promoção.
-- **Edições sem jogos** (56): 1911/12, 1912/13, 1919/20, 1920/21, 1921/22, 1922/23, 1923/24, 1924/25, 1925/26, 1926/27, 1927/28, 1928/29, 1929/30, 1930/31, 1932/33, 1934/35, 1935/36, 1936/37, 1937/38, 1941/42, 1944/45, 1945/46, 1946/47, 1947/48, 1948/49, 1950/51, 1951/52, 1953/54, 1954/55, 1955/56, 1956/57, 1957/58, 1958/59, 1959/60, 1960/61, 1961/62, 1962/63, 1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1969/70, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1978/79, 1979/80, 1981/82, 1983/84, 1984/85, 1985/86, 1986/87.
+- **Edições sem jogos** (54): 1911/12, 1912/13, 1919/20, 1920/21, 1921/22, 1922/23, 1923/24, 1924/25, 1925/26, 1926/27, 1927/28, 1928/29, 1929/30, 1930/31, 1932/33, 1934/35, 1935/36, 1936/37, 1937/38, 1941/42, 1944/45, 1945/46, 1946/47, 1947/48, 1948/49, 1950/51, 1951/52, 1953/54, 1954/55, 1955/56, 1956/57, 1957/58, 1958/59, 1959/60, 1960/61, 1961/62, 1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1969/70, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1978/79, 1979/80, 1981/82, 1983/84, 1984/85, 1985/86.
 - **Décadas com menos da metade dos gols com autor:** 1900s, 1910s, 1930s, 1940s, 1950s, 1960s, 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1900s, 1910s, 1930s, 1940s, 1950s, 1960s, 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
@@ -524,7 +535,8 @@ ano_inicio da temporada.
 ## 9. Pendências e próximos passos
 
 - Era colonial (1907 a 1954/55): só 9 anos têm jogos na RSSSF, e só a final ou o mata-mata (1949/50: os resultados conhecidos); os outros, só o campeão. 1951/52 (abandonado) tem só a tabela do abandono. Fonte que resolveria: os jornais da época (La Dépêche tunisienne, Le Petit Matin) na Gallica (BnF).
-- 1955/56 a 1995/96: só a tabela final (lista de tabelas finais da RSSSF), fora os anos da tabela de confrontos (1968/69, 1970/71, 1977/78, 1980/81, 1982/83 e 1987/88 a 1995/96), que não têm data nem rodada. O ogol só tem jogos de 2005/06 em diante.
+- 1955/56 a 1995/96: só a tabela final (lista de tabelas finais da RSSSF), fora os anos da tabela de confrontos (1968/69, 1970/71, 1977/78, 1980/81, 1982/83 e 1987/88 a 1995/96), que não têm data nem rodada, 1962/63 (tabela de resultados da Wikipédia fr, que cita o kawarji.com; D-61) e 1986/87 (resultados das rodadas 13 a 26 da RSSSF). O ogol só tem jogos de 2005/06 em diante.
+- Wikipédia fr com a tabela de resultados e sem fonte que se confira (ficam só com a tabela final, pela leitura estrita da D-61, 10/12): 1981/82, 1983/84, 1984/85 e 1985/86 citam páginas da RSSSF que não existem (tun82, tun84, tun85, tun86 dão 404); 1955/56 e 1956/57 não citam fonte; 1986/87 cita a tun87, que só tem as rodadas 13 a 26.
 - Tabelas de confrontos que não fecham com a tabela final da página: um par de jogos em 1968/69, 1977/78, 1980/81, 1982/83, 1987/88 a 1990/91 e 1993/94; 1994/95 em 13 dos 14 clubes. Sem terceira fonte; nenhum placar mudado (jogo provável no relatório).
 - Autores dos gols quase só em 2004/05 e 2010/11 (a RSSSF da Tunísia quase não traz) e nenhum cartão. Fonte que resolveria: o ogol jogo a jogo (2005/06 em diante).
 - Identidade a conferir: Railway Sports de Sfax (colonial) = Sfax Railways Sports; US Ferryville = USM Bourguiba; Olympique Tunis = US Musulmane Olympique; "ES" de 1949/50 lido como Espérance de Tunis.

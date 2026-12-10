@@ -31,7 +31,7 @@ from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
 from explicacoes import EXPLICACOES  # noqa: E402
 from ler_rsssf import campeoes, parcial  # noqa: E402
-from rsssf_africa import chave  # noqa: E402
+from rsssf_africa import chave, reposiciona_pelos_pontos  # noqa: E402
 
 # ordem das fases (quanto maior, mais longe o clube chegou)
 NIVEL_FASE = {"": 0, "Grupo do rebaixamento": 0, "Desempate do rebaixamento": 0, "Desempate do 2º lugar": 1,
@@ -179,10 +179,13 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                 "fonte": fonte}
 
     for tb in partes:
+        da, pub = [], []
         for r in tb["linhas"]:
             if r["clube"] and r["clube"] not in vistos:
                 vistos.add(r["clube"])
-                linhas.append(da_tabela(r, tb))
+                da.append(da_tabela(r, tb))
+                pub.append(r["pts"])
+        linhas.extend(reposiciona_pelos_pontos(da, pub))   # linha com os números dos jogos: posição dos pontos
     # clubes que faltam: das outras tabelas (grupos), pela posição no grupo e pelos pontos
     resto = []
     for tb in tabs:
@@ -374,8 +377,9 @@ def gravar(eds: list[dict]) -> None:
             loc_clube = clube(local, e.ano_inicio) if local else None
             estadio = f"Estádio do {loc_clube}" if loc_clube else local
             rodada, data = (x.rodada, x.data) if x else (ex.get("rodada"), ex.get("data"))
-            base = ("ogol" if x.texto.startswith("ogol:") else "rsssf") if x else ex.get("base", "rsssf")
-            fonte_id = (x.texto if base == "ogol" else f"rsssf:{x.texto}") if x else ex["fonte_id"]
+            base = ("ogol" if x.texto.startswith("ogol:") else "wikipedia-fr" if x.texto.startswith("frwiki:") else "rsssf") if x \
+                else ex.get("base", "rsssf")
+            fonte_id = (x.texto if base in ("ogol", "wikipedia-fr") else f"rsssf:{x.texto}") if x else ex["fonte_id"]
             go = og["ligado"].get(idx[id(j)])
             if go and base != "ogol":
                 fonte_id += f" ogol:{go['id']}"
@@ -384,7 +388,7 @@ def gravar(eds: list[dict]) -> None:
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, None, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, None, None,
-                                  "ogol" if base == "ogol" else "RSSSF", fonte_id,
+                                  {"ogol": "ogol", "wikipedia-fr": "Wikipédia fr"}.get(base, "RSSSF"), fonte_id,
                                   "" if sep or not texto_autores or not autores.eh_autores(texto_autores) else texto_autores,
                                   "; ".join(o for o in obs if o)])
         # classificação final
@@ -431,6 +435,8 @@ def gravar(eds: list[dict]) -> None:
                         if e.parcial else "sem jogos (só o campeão)" if not e.ano_inicio >= 1955 else "sem jogos (só o campeão e o vice)")
         else:
             formato_ = e.incompleta or formato(ordem_f, L["fases"], e.temporada)
+        if e.fr_matriz:   # D-61: jogos da Wikipédia fr (onde o artigo cita a fonte), com aviso
+            formato_ += " (aviso: jogos da Wikipédia fr, sem data; a RSSSF só tem a tabela final)"
         d["formato"] = formato_
         pv, pe, pd = e.pontos
         sistema = f"pontos {pv}-{pe}-{pd} (vitória, empate, derrota)" if pd or pe != 1 else ""
@@ -439,8 +445,8 @@ def gravar(eds: list[dict]) -> None:
                              # empate e derrota só quando não são 1 e 0 (vazias valem 1 e 0)
                              *(e.pontos[1:] if e.pontos[1:] != (1, 0) else ("", "")),
                              formato_, d["campeao"] or "", vice,
-                             "; ".join((["RSSSF"] if e.trechos or e.tabelas else []) + (["ogol"] if e.ogol is not None or og["ligado"] else [])
-                                       + (["Wikipédia"] if d["wiki"] else [])), obs_ed])
+                             "; ".join((["RSSSF"] if e.trechos or e.tabelas or e.conhecidos else []) + (["ogol"] if e.ogol is not None or og["ligado"] else [])
+                                       + (["Wikipédia"] if d["wiki"] else []) + (["Wikipédia fr"] if e.fr_matriz else [])), obs_ed])
         n_tab = 0 if (e.sem_jogos or e.incompleta) else len(vistas)
         n_div = len({x[0] for x in d["difs"]})
         L["conferencia"].append([e.temporada, n, esperados(d), n_tab - n_div, n_div, gols_ed, autor_ed,

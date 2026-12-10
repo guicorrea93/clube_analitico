@@ -198,9 +198,16 @@ Gerado por `python coleta/ang-1/importar.py`. Pacote em `data/coleta/ang-1/pacot
 
 ### 2000
 
-- ogol: 169 jogos casados (edição 142695 do ogol, 169 jogos)
+- ogol: 155 jogos casados (edição 142695 do ogol, 169 jogos)
 - tabela publicada x jogos — ango00:14: Sagrada Esperança tabela [26, 9, 6, 11, 21, 30] jogos [26, 9, 7, 10, 21, 30] — a Wikipédia traz [25, 9, 6, 10, 21, 30]
 - tabela publicada x jogos — ango00:14: Sporting do Bié tabela [26, 5, 3, 18, 20, 50] jogos [26, 5, 4, 17, 20, 50] — a Wikipédia traz [25, 5, 3, 17, 20, 50]
+- data diferente no ogol — Sagrada Esperança x 1º de Agosto: RSSSF 2000-03-25, ogol 2000-03-18; fica a da RSSSF
+- data diferente no ogol — 1º de Agosto x Interclube: RSSSF 2000-04-09, ogol 2000-04-01; fica a da RSSSF
+- data diferente no ogol — Petro de Luanda x Petro do Huambo: RSSSF 2000-04-08, ogol 2000-04-01; fica a da RSSSF
+- data diferente no ogol — Bravos do Maqui x ASA de Luanda: RSSSF 2000-05-25, ogol 2000-05-20; fica a da RSSSF
+- data diferente no ogol — Interclube x Petro de Luanda: RSSSF 2000-05-24, ogol 2000-05-20; fica a da RSSSF
+- data diferente no ogol — FC Cabinda x 1º de Agosto: RSSSF 2000-05-31, ogol 2000-05-27; fica a da RSSSF
+- data diferente no ogol — Atlético do Namibe x Interclube: RSSSF 2000-09-02, ogol 2000-08-27; fica a da RSSSF
 - decidido fora de campo — Sporting do Bié Sagrada Esperança (2000-05-28): awarded 0-0 loss against both
 - decidido fora de campo — Petro do Huambo ARA da Gabela (2000-08-27): Sep 13; awarded 3-0, ARA dns
 

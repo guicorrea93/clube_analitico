@@ -37,7 +37,31 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
                     "em 1993/94), como os jogos do ogol e a tabela da Wikipédia em inglês (a fr diz 2-14-10, que dá 18 "
                     "pontos) (EGY1-003)"),
 }
+# 2010/11 (só o ogol tem os jogos): oito jogos em que a Wikipédia en (matriz de resultados) e o transfermarkt concordam
+# entre si e não com o ogol (EGY1-008, revisão de 03/12); o placar do ogol fica na observação
+_W2011 = "a Wikipédia en (matriz de resultados) e o transfermarkt dão {}; o ogol dá {}"
+
+
+def _c2011(ogol: str, certo: str, m: str | None = None, v: str | None = None) -> dict:
+    gm, gv = (int(x) for x in certo.split("-"))
+    c = {"gm": gm, "gv": gv, "nota": _W2011.format(f"{m + ' ' if m else ''}{certo}{' ' + v if v else ''}", ogol),
+         "motivo": _W2011.format(certo, ogol)}
+    if m:
+        c.update({"m": m, "v": v})
+    return c
+
+
 CORRIGE: dict[tuple[str, str], dict] = {
+    ("2010/11", "ogol:1277607"): _c2011("Wadi Degla 0-1 Haras El-Hodoud (mando trocado)", "1-0", "Haras El-Hodoud", "Wadi Degla"),
+    ("2010/11", "ogol:1277727"): _c2011("Haras El-Hodoud 5-0 Wadi Degla (mando trocado)", "0-5", "Wadi Degla", "Haras El-Hodoud"),
+    ("2010/11", "ogol:1277621"): _c2011("2-0", "2-1"),
+    ("2010/11", "ogol:1277678"): _c2011("2-1", "3-1"),
+    ("2010/11", "ogol:1277675"): _c2011("1-0", "1-1"),
+    ("2010/11", "ogol:1277699"): _c2011("1-2", "0-2"),
+    # rodada 17: o ogol troca os visitantes dos dois jogos (Wadi Degla x Al-Mokawloon e El-Entag x Misr Lel Makkasa, que já
+    # tinham sido jogados no 1º turno)
+    ("2010/11", "ogol:1277662"): _c2011("Wadi Degla 1-1 Al-Mokawloon Al-Arab", "1-1", "Wadi Degla", "Misr Lel Makkasa"),
+    ("2010/11", "ogol:1277660"): _c2011("El-Entag El-Harby 1-1 Misr Lel Makkasa", "1-1", "El-Entag El-Harby", "Al-Mokawloon Al-Arab"),
     ("1948/49", "egy49:43"): {"data": None, "motivo": "desempate do 2º lugar sem data na página (a data lida era a da "
                                                       "rodada de cima)"},
     ("2023/24", "egy2024:479"): {"descartar": True, "motivo": "Pyramids x Smouha (28/6/2025) foi interrompido aos 50' com 1-1 "

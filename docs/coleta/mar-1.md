@@ -129,10 +129,12 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 
 ### 1915/16
 
+- O Racing Club Marocain é o Racing Casablanca (fundado em 1915 com esse nome), pela decisão D-66 a do Guilherme (09/12/2026).
 - a RSSSF traz só a ordem final (sem jogos nem pontos)
 
 ### 1916/17
 
+- O Racing Club Marocain é o Racing Casablanca (fundado em 1915 com esse nome), pela decisão D-66 a do Guilherme (09/12/2026).
 - jogos incompletos (só os resultados conhecidos e a final)
 - W.O./pontos para o mandante — US Marocaine Rabat FC (1917-04-25): bt
 
@@ -160,8 +162,9 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 
 ### 1922/23
 
+- O Racing Club Marocain é o Racing Casablanca (fundado em 1915 com esse nome), pela decisão D-66 a do Guilherme (09/12/2026).
 - jogos incompletos (ligas regionais sem jogos; só as semifinais e a final)
-- W.O./pontos para o mandante — Racing Club Marocain AS Marrakech (1923-03-11): bt
+- W.O./pontos para o mandante — Racing Casablanca AS Marrakech (1923-03-11): bt
 - W.O./pontos para o mandante — Olympique Marocain Meknès Sports (1923-03-11): bt
 
 ### 1923/24
@@ -262,6 +265,7 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 
 ### 1942/43
 
+- A Wikipédia (en e fr) dá o título à US Marocaine; fica a RSSSF (temporada abandonada, sem campeão), pela decisão D-46 do Guilherme (09/12/2026).
 - temporada não terminada: abandonada em novembro de 1942, com o desembarque aliado no Marrocos; no lugar dela houve a Coupe de la Guerre (a US Marocaine ganhou), que não conta como título
 
 ### 1943/44
@@ -605,6 +609,8 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 
 ### 2000/01
 
+- A tabela da página põe o IZ Khémisset (35 pontos) em 8º e o FAR Rabat (37) em 9º; fica a ordem dos pontos, como a Wikipédia fr 2000-01 (MAR1-007).
+- 2000/01: ordem final corrigida (ORDEM_FINAL)
 - decidido fora de campo — Wydad Casablanca Raja Casablanca (2001-04-08): awarded 0-1 to Raja; originally 3-0
 
 ### 2001/02

@@ -88,7 +88,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0087,1998,Fase única,,10,1998-03-21,,Sharks,Udoji United,1,0,,,,,,,RSSSF,rsssf:nig98:164,,
 1998-0088,1998,Fase única,,11,1998-03-28,,Katsina United,Enyimba,1,0,,,,,,,RSSSF,rsssf:nig98:171,,
 1998-0089,1998,Fase única,,11,1998-03-28,,NITEL Vasco,Jasper United,1,1,,,,,,,RSSSF,rsssf:nig98:172,,
-1998-0090,1998,Fase única,,12,1998-04-04,,Jasper United,Heartland,2,1,,,,,,,RSSSF,rsssf:nig98:177,,Apr 8
+1998-0090,1998,Fase única,,12,1998-04-08,,Jasper United,Heartland,2,1,,,,,,,RSSSF,rsssf:nig98:177,,
 1998-0091,1998,Fase única,,12,1998-04-04,,Bendel Insurance,Enugu Rangers,2,2,,,,,,,RSSSF,rsssf:nig98:178,,
 1998-0092,1998,Fase única,,12,1998-04-04,,Kano Pillars,Shooting Stars,1,1,,,,,,,RSSSF,rsssf:nig98:179,,
 1998-0093,1998,Fase única,,12,1998-04-04,,Plateau United,Bendel Insurance,2,1,,,,,,,RSSSF,rsssf:nig98:181,,
@@ -289,7 +289,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0173,1999,Primeira fase,,29,1999-07-17,,Kwara United,Wikki Tourists,3,0,,,,,,,RSSSF,rsssf:nig99:411,,inferred
 1999-0174,1999,Primeira fase,,29,1999-07-17,,Heartland,Plateau United,3,2,,,,,,,RSSSF,rsssf:nig99:413,,
 1999-0175,1999,Primeira fase,,29,1999-07-17,,Julius Berger,Bendel Insurance,3,2,,,,,,,RSSSF,rsssf:nig99:415,,
-1999-0176,1999,Primeira fase,,30,1999-07-24,,Kano Pillars,Heartland,1,0,,,,,,,RSSSF,rsssf:nig99:419,,Aug 4
+1999-0176,1999,Primeira fase,,30,1999-08-04,,Kano Pillars,Heartland,1,0,,,,,,,RSSSF,rsssf:nig99:419,,
 1999-0177,1999,Primeira fase,,30,1999-07-24,,Bendel Insurance,Shooting Stars,2,2,,,,,,,RSSSF,rsssf:nig99:420,,
 1999-0178,1999,Primeira fase,,30,1999-07-24,,Plateau United,Katsina United,3,0,,,awd,,,,RSSSF,rsssf:nig99:421,,decidido fora de campo; awarded 3-0
 1999-0179,1999,Primeira fase,,31,1999-07-31,,Julius Berger,Shooting Stars,1,0,,,,,,,RSSSF,rsssf:nig99:431,,
@@ -440,14 +440,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0138,2000,Primeira fase,,20,2000-04-15,,Sharks,Ifeanyi Ubah,2,0,,,,,,,RSSSF,rsssf:nig00:250,,
 2000-0139,2000,Primeira fase,,20,2000-04-15,,Kwara Stars,Bendel Insurance,3,2,,,,,,,RSSSF,rsssf:nig00:251,,
 2000-0140,2000,Primeira fase,,21,2000-04-18,,Jigawa Golden Stars,Heartland,2,0,,,,,,,RSSSF,rsssf:nig00:256,,
-2000-0141,2000,Primeira fase,,21,2000-04-18,,Julius Berger,Gombe United,3,1,,,,,,,RSSSF,rsssf:nig00:258,,May 24
+2000-0141,2000,Primeira fase,,21,2000-05-24,,Julius Berger,Gombe United,3,1,,,,,,,RSSSF,rsssf:nig00:258,,
 2000-0142,2000,Primeira fase,,21,2000-04-18,,Enyimba,Plateau United,1,0,,,,,,,RSSSF,rsssf:nig00:259,,
 2000-0143,2000,Primeira fase,,21,2000-04-18,,Enugu Rangers,Katsina United,2,0,,,,,,,RSSSF,rsssf:nig00:260,,
 2000-0144,2000,Primeira fase,,21,2000-04-18,,Bendel Insurance,Wikki Tourists,3,1,,,,,,,RSSSF,rsssf:nig00:261,,
 2000-0145,2000,Primeira fase,,22,2000-04-22,,Plateau United,Bendel Insurance,2,1,,,,,,,RSSSF,rsssf:nig00:266,,
-2000-0146,2000,Primeira fase,,22,2000-05-24,,Sharks,Julius Berger,2,0,,,,,,,RSSSF,rsssf:nig00:268,,
-2000-0147,2000,Primeira fase,,22,2000-05-24,,Heartland,Lobi Stars,2,0,,,,,,,RSSSF,rsssf:nig00:269,,inferred
-2000-0148,2000,Primeira fase,,22,2000-05-24,,Ifeanyi Ubah,Kwara United,2,0,,,,,,,RSSSF,rsssf:nig00:273,,
+2000-0146,2000,Primeira fase,,22,2000-04-22,,Sharks,Julius Berger,2,0,,,,,,,RSSSF,rsssf:nig00:268,,
+2000-0147,2000,Primeira fase,,22,2000-04-22,,Heartland,Lobi Stars,2,0,,,,,,,RSSSF,rsssf:nig00:269,,inferred
+2000-0148,2000,Primeira fase,,22,2000-04-22,,Ifeanyi Ubah,Kwara United,2,0,,,,,,,RSSSF,rsssf:nig00:273,,
 2000-0149,2000,Primeira fase,,23,2000-04-29,,Julius Berger,Ifeanyi Ubah,0,0,,,,,,,RSSSF,rsssf:nig00:277,,also reported as 1-0
 2000-0150,2000,Primeira fase,,23,2000-04-29,,Jigawa Golden Stars,Sharks,3,0,,,,,,,RSSSF,rsssf:nig00:278,,
 2000-0151,2000,Primeira fase,,23,2000-04-29,,Enugu Rangers,Heartland,1,0,,,,,,,RSSSF,rsssf:nig00:279,,
@@ -469,13 +469,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0167,2000,Primeira fase,,26,2000-05-13,,Ifeanyi Ubah,Enugu Rangers,1,0,,,,,,,RSSSF,rsssf:nig00:315,,
 2000-0168,2000,Primeira fase,,26,2000-05-13,,Sharks,Enyimba,1,0,,,,,,,RSSSF,rsssf:nig00:316,,replay June 14
 2000-0169,2000,Primeira fase,,27,2000-05-17,,Enugu Rangers,Kwara United,1,0,,,,,,,RSSSF,rsssf:nig00:322,,
-2000-0170,2000,Primeira fase,,27,2000-05-17,,Kwara Stars,Heartland,2,3,,,,,,,RSSSF,rsssf:nig00:325,,June 25
+2000-0170,2000,Primeira fase,,27,2000-06-25,,Kwara Stars,Heartland,2,3,,,,,,,RSSSF,rsssf:nig00:325,,
 2000-0171,2000,Primeira fase,,27,2000-05-17,,Bendel Insurance,Sharks,2,0,,,,,,,RSSSF,rsssf:nig00:326,,
 2000-0172,2000,Primeira fase,,28,2000-05-20,,Julius Berger,Enugu Rangers,2,1,,,,,,,RSSSF,rsssf:nig00:332,,
 2000-0173,2000,Primeira fase,,28,2000-05-20,,Ifeanyi Ubah,Bendel Insurance,2,0,,,,,,,RSSSF,rsssf:nig00:333,,
 2000-0174,2000,Primeira fase,,28,2000-05-20,,Heartland,Wikki Tourists,1,0,,,,,,,RSSSF,rsssf:nig00:334,,
 2000-0175,2000,Primeira fase,,28,2000-05-20,,Jasper United,Plateau United,1,0,,,,,,,RSSSF,rsssf:nig00:336,,
-2000-0176,2000,Primeira fase,,28,2000-05-20,,Kwara United,Enyimba,1,2,,,,,,,RSSSF,rsssf:nig00:337,,May 24
+2000-0176,2000,Primeira fase,,28,2000-05-24,,Kwara United,Enyimba,1,2,,,,,,,RSSSF,rsssf:nig00:337,,
 2000-0177,2000,Primeira fase,,28,2000-05-20,,Sharks,Udoji United,1,0,,,,,,,RSSSF,rsssf:nig00:338,,
 2000-0178,2000,Primeira fase,,28,2000-05-20,,Jigawa Golden Stars,Lobi Stars,1,0,,,,,,,RSSSF,rsssf:nig00:339,,
 2000-0179,2000,Primeira fase,,29,2000-05-27,,Plateau United,Heartland,2,0,,,,,,,RSSSF,rsssf:nig00:343,,
@@ -484,13 +484,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0182,2000,Primeira fase,,29,2000-05-27,,Udoji United,Ifeanyi Ubah,2,1,,,,,,,RSSSF,rsssf:nig00:347,,
 2000-0183,2000,Primeira fase,,29,2000-05-27,,Kwara Stars,Sharks,4,2,,,,,,,RSSSF,rsssf:nig00:348,,
 2000-0184,2000,Primeira fase,,30,2000-05-31,,Kwara United,Udoji United,1,2,,,,,,,RSSSF,rsssf:nig00:355,,
-2000-0185,2000,Primeira fase,,30,2000-05-31,,Jigawa Golden Stars,Enyimba,3,0,,,,,,,RSSSF,rsssf:nig00:360,,June 28
+2000-0185,2000,Primeira fase,,30,2000-06-28,,Jigawa Golden Stars,Enyimba,3,0,,,,,,,RSSSF,rsssf:nig00:360,,
 2000-0186,2000,Primeira fase,,31,2000-06-03,,Kwara Stars,Kwara United,1,0,,,,,,,RSSSF,rsssf:nig00:366,,
 2000-0187,2000,Primeira fase,,32,2000-06-14,,Ifeanyi Ubah,Plateau United,0,3,,,awd,,,,RSSSF,rsssf:nig00:378,,decidido fora de campo; awarded 0-3; originally 0-0 on June 7; Ejide Austin
 2000-0188,2000,Primeira fase,,32,2000-06-14,,Kwara United,Wikki Tourists,0,1,,,,,,,RSSSF,rsssf:nig00:380,,
 2000-0189,2000,Primeira fase,,32,2000-06-14,,Lobi Stars,Bendel Insurance,3,0,,,,,,,RSSSF,rsssf:nig00:382,,
 2000-0190,2000,Primeira fase,,32,2000-06-14,,Enugu Rangers,Enyimba,2,2,,,,,,,RSSSF,rsssf:nig00:383,,
-2000-0191,2000,Primeira fase,,33,2000-06-28,,Kwara Stars,Jigawa Golden Stars,2,0,,,,,,,RSSSF,rsssf:nig00:387,,June 13
+2000-0191,2000,Primeira fase,,33,2000-06-13,,Kwara Stars,Jigawa Golden Stars,2,0,,,,,,,RSSSF,rsssf:nig00:387,,
 2000-0192,2000,Primeira fase,,33,2000-06-28,,Wikki Tourists,Julius Berger,0,0,,,,,,,RSSSF,rsssf:nig00:388,,
 2000-0193,2000,Primeira fase,,33,2000-06-28,,Bendel Insurance,Enugu Rangers,2,0,,,,,,,RSSSF,rsssf:nig00:390,,
 2000-0194,2000,Primeira fase,,33,2000-06-28,,Katsina United,Ifeanyi Ubah,1,0,,,,,,,RSSSF,rsssf:nig00:391,,

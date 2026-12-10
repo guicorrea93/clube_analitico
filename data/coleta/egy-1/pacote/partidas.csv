@@ -4514,7 +4514,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0028,1997/98,Primeira fase,,4,1997-10-10,,Ghazl El-Mahalla,Dina Farms,5,2,,,,,,,RSSSF,rsssf:egy98:71 ogol:11797673,,
 1997-98-0029,1997/98,Primeira fase,,4,1997-10-10,,Al-Ittihad de Alexandria,El-Minya,1,1,,,,,,,RSSSF,rsssf:egy98:72 ogol:11797674,,
 1997-98-0030,1997/98,Primeira fase,,4,1997-10-10,,Al-Mokawloon Al-Arab,Baladiyat El-Mahalla,0,0,,,,,,,RSSSF,rsssf:egy98:73 ogol:11797675,,
-1997-98-0031,1997/98,Primeira fase,,4,1997-10-10,,Ismaily,El-Mansoura,3,3,,,,,,,RSSSF,rsssf:egy98:74,,Nov 5
+1997-98-0031,1997/98,Primeira fase,,4,1997-11-05,,Ismaily,El-Mansoura,3,3,,,,,,,RSSSF,rsssf:egy98:74 ogol:11797676,,
 1997-98-0032,1997/98,Primeira fase,,4,1997-10-10,,Suez,Zamalek,0,1,,,,,,,RSSSF,rsssf:egy98:75,,played later
 1997-98-0033,1997/98,Primeira fase,,5,1997-10-17,,El-Qanah,Al-Ahly,1,0,,,,,,,RSSSF,rsssf:egy98:78 ogol:11797678,,
 1997-98-0034,1997/98,Primeira fase,,5,1997-10-17,,Al-Ittihad de Alexandria,Ismaily,2,2,,,,,,,RSSSF,rsssf:egy98:79 ogol:11797679,,
@@ -4530,7 +4530,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0044,1997/98,Primeira fase,,6,1997-10-22,,El-Shams,Dina Farms,2,1,,,,,,,RSSSF,rsssf:egy98:91 ogol:11797689,,
 1997-98-0045,1997/98,Primeira fase,,6,1997-10-22,,Ghazl El-Suez,El-Qanah,0,0,,,,,,,RSSSF,rsssf:egy98:92 ogol:11797690,,
 1997-98-0046,1997/98,Primeira fase,,6,1997-10-22,,Baladiyat El-Mahalla,Al-Ahly,0,0,,,,,,,RSSSF,rsssf:egy98:93 ogol:11797691,,
-1997-98-0047,1997/98,Primeira fase,,6,1997-10-22,,Al-Mokawloon Al-Arab,El-Mansoura,1,0,,,,,,,RSSSF,rsssf:egy98:94,,Nov 14
+1997-98-0047,1997/98,Primeira fase,,6,1997-11-14,,Al-Mokawloon Al-Arab,El-Mansoura,1,0,,,,,,,RSSSF,rsssf:egy98:94 ogol:11797692,,
 1997-98-0048,1997/98,Primeira fase,,6,1997-10-22,,Zamalek,Ismaily,0,0,,,,,,,RSSSF,rsssf:egy98:95,,played later
 1997-98-0049,1997/98,Primeira fase,,7,1997-11-02,,Zamalek,Ghazl El-Mahalla,0,0,,,,,,,RSSSF,rsssf:egy98:98 ogol:11797700,,
 1997-98-0050,1997/98,Primeira fase,,7,1997-11-02,,Al-Ittihad de Alexandria,Al-Mokawloon Al-Arab,1,1,,,,,,,RSSSF,rsssf:egy98:99 ogol:11797694,,
@@ -4620,14 +4620,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0134,1997/98,Primeira fase,,17,1998-03-13,,Al-Mokawloon Al-Arab,Aswan,1,0,,,,,,,RSSSF,rsssf:egy98:203,,
 1997-98-0135,1997/98,Primeira fase,,17,1998-03-13,,Dina Farms,El-Minya,3,1,,,,,,,RSSSF,rsssf:egy98:204 ogol:11797780,,
 1997-98-0136,1997/98,Primeira fase,,17,1998-03-13,,El-Mansoura,Suez,1,0,,,,,,,RSSSF,rsssf:egy98:205 ogol:11797778,,
-1997-98-0137,1997/98,Primeira fase,,18,1998-03-20,,Al-Ahly,Ghazl El-Suez,1,0,,,,,,,RSSSF,rsssf:egy98:208 ogol:11797781,,Mar 16
+1997-98-0137,1997/98,Primeira fase,,18,1998-03-16,,Al-Ahly,Ghazl El-Suez,1,0,,,,,,,RSSSF,rsssf:egy98:208 ogol:11797781,,
 1997-98-0138,1997/98,Primeira fase,,18,1998-03-20,,El-Shams,Aswan,2,1,,,,,,,RSSSF,rsssf:egy98:209 ogol:11797783,,
 1997-98-0139,1997/98,Primeira fase,,18,1998-03-20,,El-Mansoura,El-Minya,2,1,,,,,,,RSSSF,rsssf:egy98:210,,
 1997-98-0140,1997/98,Primeira fase,,18,1998-03-20,,Suez,Al-Ittihad de Alexandria,1,0,,,,,,,RSSSF,rsssf:egy98:211 ogol:11797786,,
 1997-98-0141,1997/98,Primeira fase,,18,1998-03-20,,Al-Mokawloon Al-Arab,El-Qanah,1,1,,,,,,,RSSSF,rsssf:egy98:212 ogol:11797782,,
 1997-98-0142,1997/98,Primeira fase,,18,1998-03-20,,Ghazl El-Mahalla,Baladiyat El-Mahalla,1,0,,,,,,,RSSSF,rsssf:egy98:213 ogol:11797784,,
 1997-98-0143,1997/98,Primeira fase,,18,1998-03-20,,Dina Farms,Ismaily,3,0,,,,,,,RSSSF,rsssf:egy98:214,,played later
-1997-98-0144,1997/98,Primeira fase,,18,1998-03-20,,Zamalek,Al-Masry,0,0,,,,,,,RSSSF,rsssf:egy98:215,,Mar 30
+1997-98-0144,1997/98,Primeira fase,,18,1998-03-30,,Zamalek,Al-Masry,0,0,,,,,,,RSSSF,rsssf:egy98:215,,
 1997-98-0145,1997/98,Primeira fase,,19,1998-03-27,,Zamalek,Suez,2,0,,,,,,,RSSSF,rsssf:egy98:218 ogol:11797789,,
 1997-98-0146,1997/98,Primeira fase,,19,1998-03-27,,El-Mansoura,Ismaily,1,0,,,,,,,RSSSF,rsssf:egy98:219 ogol:11797790,,
 1997-98-0147,1997/98,Primeira fase,,19,1998-03-27,,Al-Masry,Ghazl El-Suez,1,0,,,,,,,RSSSF,rsssf:egy98:220,,
@@ -4641,9 +4641,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0155,1997/98,Primeira fase,,20,1998-04-03,,Al-Mokawloon Al-Arab,Dina Farms,1,0,,,,,,,RSSSF,rsssf:egy98:230 ogol:11797797,,
 1997-98-0156,1997/98,Primeira fase,,20,1998-04-03,,Al-Masry,Suez,1,2,,,,,,,RSSSF,rsssf:egy98:231 ogol:11797798,,
 1997-98-0157,1997/98,Primeira fase,,20,1998-04-03,,Ghazl El-Mahalla,El-Mansoura,1,1,,,,,,,RSSSF,rsssf:egy98:232 ogol:11797801,,
-1997-98-0158,1997/98,Primeira fase,,20,1998-04-03,,Zamalek,El-Minya,2,0,,,,,,,RSSSF,rsssf:egy98:233,,Apr 15
-1997-98-0159,1997/98,Primeira fase,,20,1998-04-03,,Ismaily,Al-Ittihad de Alexandria,0,0,,,,,,,RSSSF,rsssf:egy98:234,,Apr 15
-1997-98-0160,1997/98,Primeira fase,,20,1998-04-03,,Al-Ahly,El-Qanah,3,1,,,,,,,RSSSF,rsssf:egy98:235,,Apr 15
+1997-98-0158,1997/98,Primeira fase,,20,1998-04-15,,Zamalek,El-Minya,2,0,,,,,,,RSSSF,rsssf:egy98:233 ogol:11797802,,
+1997-98-0159,1997/98,Primeira fase,,20,1998-04-15,,Ismaily,Al-Ittihad de Alexandria,0,0,,,,,,,RSSSF,rsssf:egy98:234 ogol:11797803,,
+1997-98-0160,1997/98,Primeira fase,,20,1998-04-15,,Al-Ahly,El-Qanah,3,1,,,,,,,RSSSF,rsssf:egy98:235 ogol:11797804,,
 1997-98-0161,1997/98,Primeira fase,,21,1998-04-10,,Aswan,Al-Masry,2,2,,,,,,,RSSSF,rsssf:egy98:238 ogol:11797807,,
 1997-98-0162,1997/98,Primeira fase,,21,1998-04-10,,El-Qanah,Ghazl El-Suez,1,0,,,,,,,RSSSF,rsssf:egy98:239 ogol:11797809,,corrected from 0-0
 1997-98-0163,1997/98,Primeira fase,,21,1998-04-10,,Dina Farms,El-Shams,1,1,,,,,,,RSSSF,rsssf:egy98:240 ogol:11797811,,
@@ -7212,7 +7212,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0065,2010/11,Fase única,,9,2010-10-30,,Petrojet,Al-Ahly,0,1,,,,,,,ogol,ogol:1277601,,
 2010-11-0066,2010/11,Fase única,,10,2010-11-04,,Misr Lel Makkasa,Al-Mokawloon Al-Arab,2,0,,,,,,,ogol,ogol:1277603,,
 2010-11-0067,2010/11,Fase única,,10,2010-11-04,,El-Gouna,El-Entag El-Harby,1,0,,,,,,,ogol,ogol:1277605,,
-2010-11-0068,2010/11,Fase única,,10,2010-11-04,,Wadi Degla,Haras El-Hodoud,0,1,,,,,,,ogol,ogol:1277607,,
+2010-11-0068,2010/11,Fase única,,10,2010-11-04,,Haras El-Hodoud,Wadi Degla,1,0,,,,,,,ogol,ogol:1277607,,a Wikipédia en (matriz de resultados) e o transfermarkt dão Haras El-Hodoud 1-0 Wadi Degla; o ogol dá Wadi Degla 0-1 Haras El-Hodoud (mando trocado)
 2010-11-0069,2010/11,Fase única,,10,2010-11-04,,Al-Masry,Ismaily,2,0,,,,,,,ogol,ogol:1277608,,
 2010-11-0070,2010/11,Fase única,,10,2010-11-04,,Al-Ahly,ENPPI,3,2,,,,,,,ogol,ogol:1277609,,
 2010-11-0071,2010/11,Fase única,,10,2010-11-04,,El-Gaish,Zamalek,2,2,,,,,,,ogol,ogol:1277610,,
@@ -7231,7 +7231,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0084,2010/11,Fase única,,11,2010-11-21,,Zamalek,Al-Masry,1,0,,,,,,,ogol,ogol:1277618,,
 2010-11-0085,2010/11,Fase única,,12,2010-11-25,,Wadi Degla,ENPPI,2,3,,,,,,,ogol,ogol:1277619,,
 2010-11-0086,2010/11,Fase única,,12,2010-11-25,,Al-Masry,Smouha,1,3,,,,,,,ogol,ogol:1277620,,
-2010-11-0087,2010/11,Fase única,,12,2010-11-25,,El-Gaish,Al-Mokawloon Al-Arab,2,0,,,,,,,ogol,ogol:1277621,,
+2010-11-0087,2010/11,Fase única,,12,2010-11-25,,El-Gaish,Al-Mokawloon Al-Arab,2,1,,,,,,,ogol,ogol:1277621,,a Wikipédia en (matriz de resultados) e o transfermarkt dão 2-1; o ogol dá 2-0
 2010-11-0088,2010/11,Fase única,,12,2010-11-25,,Ittihad El-Shorta,Misr Lel Makkasa,3,0,,,,,,,ogol,ogol:1277622,,
 2010-11-0089,2010/11,Fase única,,12,2010-11-25,,El-Entag El-Harby,Petrojet,3,2,,,,,,,ogol,ogol:1277623,,
 2010-11-0090,2010/11,Fase única,,12,2010-11-25,,El-Gouna,Haras El-Hodoud,2,0,,,,,,,ogol,ogol:1277624,,
@@ -7275,11 +7275,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0128,2010/11,Fase única,,16,2011-04-14,,Zamalek,Haras El-Hodoud,2,1,,,,,,,ogol,ogol:1277658,,
 2010-11-0129,2010/11,Fase única,,17,2011-04-17,,Al-Ahly,El-Gaish,1,0,,,,,,,ogol,ogol:1277665,,
 2010-11-0130,2010/11,Fase única,,17,2011-04-19,,Al-Masry,El-Gouna,1,1,,,,,,,ogol,ogol:1277661,,
-2010-11-0131,2010/11,Fase única,,17,2011-04-19,,Wadi Degla,Al-Mokawloon Al-Arab,1,1,,,,,,,ogol,ogol:1277662,,
+2010-11-0131,2010/11,Fase única,,17,2011-04-19,,Wadi Degla,Misr Lel Makkasa,1,1,,,,,,,ogol,ogol:1277662,,a Wikipédia en (matriz de resultados) e o transfermarkt dão Wadi Degla 1-1 Misr Lel Makkasa; o ogol dá Wadi Degla 1-1 Al-Mokawloon Al-Arab
 2010-11-0132,2010/11,Fase única,,17,2011-04-19,,Haras El-Hodoud,Smouha,1,0,,,,,,,ogol,ogol:1277663,,
 2010-11-0133,2010/11,Fase única,,17,2011-04-19,,ENPPI,Ismaily,0,0,,,,,,,ogol,ogol:1277664,,
 2010-11-0134,2010/11,Fase única,,17,2011-04-20,,Al-Ittihad de Alexandria,Ittihad El-Shorta,0,0,,,,,,,ogol,ogol:1277659,,
-2010-11-0135,2010/11,Fase única,,17,2011-04-20,,El-Entag El-Harby,Misr Lel Makkasa,1,1,,,,,,,ogol,ogol:1277660,,
+2010-11-0135,2010/11,Fase única,,17,2011-04-20,,El-Entag El-Harby,Al-Mokawloon Al-Arab,1,1,,,,,,,ogol,ogol:1277660,,a Wikipédia en (matriz de resultados) e o transfermarkt dão El-Entag El-Harby 1-1 Al-Mokawloon Al-Arab; o ogol dá El-Entag El-Harby 1-1 Misr Lel Makkasa
 2010-11-0136,2010/11,Fase única,,17,2011-04-20,,Petrojet,Zamalek,1,2,,,,,,,ogol,ogol:1277666,,
 2010-11-0137,2010/11,Fase única,,18,2011-04-25,,El-Gaish,Al-Ittihad de Alexandria,3,1,,,,,,,ogol,ogol:1277667,,
 2010-11-0138,2010/11,Fase única,,18,2011-04-25,,El-Gouna,Ismaily,2,3,,,,,,,ogol,ogol:1277672,,
@@ -7294,8 +7294,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0147,2010/11,Fase única,,19,2011-05-02,,Petrojet,Al-Mokawloon Al-Arab,1,3,,,,,,,ogol,ogol:1277679,,
 2010-11-0148,2010/11,Fase única,,19,2011-05-02,,Haras El-Hodoud,Misr Lel Makkasa,0,1,,,,,,,ogol,ogol:1277680,,
 2010-11-0149,2010/11,Fase única,,19,2011-05-02,,Ismaily,Zamalek,0,0,,,,,,,ogol,ogol:1277682,,
-2010-11-0150,2010/11,Fase única,,19,2011-05-03,,ENPPI,Smouha,1,0,,,,,,,ogol,ogol:1277675,,
-2010-11-0151,2010/11,Fase única,,19,2011-05-03,,Al-Ittihad de Alexandria,Al-Masry,2,1,,,,,,,ogol,ogol:1277678,,
+2010-11-0150,2010/11,Fase única,,19,2011-05-03,,ENPPI,Smouha,1,1,,,,,,,ogol,ogol:1277675,,a Wikipédia en (matriz de resultados) e o transfermarkt dão 1-1; o ogol dá 1-0
+2010-11-0151,2010/11,Fase única,,19,2011-05-03,,Al-Ittihad de Alexandria,Al-Masry,3,1,,,,,,,ogol,ogol:1277678,,a Wikipédia en (matriz de resultados) e o transfermarkt dão 3-1; o ogol dá 2-1
 2010-11-0152,2010/11,Fase única,,19,2011-05-03,,Al-Ahly,El-Gouna,1,0,,,,,,,ogol,ogol:1277681,,
 2010-11-0153,2010/11,Fase única,,20,2011-05-09,,El-Gaish,El-Entag El-Harby,0,0,,,,,,,ogol,ogol:1277683,,
 2010-11-0154,2010/11,Fase única,,20,2011-05-09,,Al-Masry,Wadi Degla,2,0,,,,,,,ogol,ogol:1277684,,
@@ -7336,13 +7336,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0189,2010/11,Fase única,,24,2011-06-10,,Al-Ittihad de Alexandria,Haras El-Hodoud,2,1,,,,,,,ogol,ogol:1277720,,
 2010-11-0190,2010/11,Fase única,,24,2011-06-10,,Al-Ahly,Petrojet,2,0,,,,,,,ogol,ogol:1277721,,
 2010-11-0191,2010/11,Fase única,,21,2011-06-15,,Petrojet,Ittihad El-Shorta,0,0,,,,,,,ogol,ogol:1277694,,
-2010-11-0192,2010/11,Fase única,,22,2011-06-15,,Al-Ittihad de Alexandria,Wadi Degla,1,2,,,,,,,ogol,ogol:1277699,,
+2010-11-0192,2010/11,Fase única,,22,2011-06-15,,Al-Ittihad de Alexandria,Wadi Degla,0,2,,,,,,,ogol,ogol:1277699,,a Wikipédia en (matriz de resultados) e o transfermarkt dão 0-2; o ogol dá 1-2
 2010-11-0193,2010/11,Fase única,,25,2011-06-20,,Al-Mokawloon Al-Arab,Misr Lel Makkasa,0,2,,,,,,,ogol,ogol:1277723,,
 2010-11-0194,2010/11,Fase única,,25,2011-06-20,,Smouha,Ittihad El-Shorta,1,1,,,,,,,ogol,ogol:1277724,,
 2010-11-0195,2010/11,Fase única,,25,2011-06-20,,El-Entag El-Harby,El-Gouna,1,0,,,,,,,ogol,ogol:1277725,,
 2010-11-0196,2010/11,Fase única,,25,2011-06-20,,Petrojet,Al-Ittihad de Alexandria,1,1,,,,,,,ogol,ogol:1277726,,
 2010-11-0197,2010/11,Fase única,,25,2011-06-20,,Zamalek,El-Gaish,0,0,,,,,,,ogol,ogol:1277730,,
-2010-11-0198,2010/11,Fase única,,25,2011-06-21,,Haras El-Hodoud,Wadi Degla,5,0,,,,,,,ogol,ogol:1277727,,
+2010-11-0198,2010/11,Fase única,,25,2011-06-21,,Wadi Degla,Haras El-Hodoud,0,5,,,,,,,ogol,ogol:1277727,,a Wikipédia en (matriz de resultados) e o transfermarkt dão Wadi Degla 0-5 Haras El-Hodoud; o ogol dá Haras El-Hodoud 5-0 Wadi Degla (mando trocado)
 2010-11-0199,2010/11,Fase única,,25,2011-06-21,,Ismaily,Al-Masry,0,0,,,,,,,ogol,ogol:1277728,,
 2010-11-0200,2010/11,Fase única,,25,2011-06-21,,ENPPI,Al-Ahly,1,2,,,,,,,ogol,ogol:1277729,,
 2010-11-0201,2010/11,Fase única,,26,2011-06-24,,El-Gaish,Smouha,0,1,,,,,,,ogol,ogol:1277731,,

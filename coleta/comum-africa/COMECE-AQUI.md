@@ -168,8 +168,9 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
 12. `mli-1`: pacote pronto (02/12; teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push
     com o ok do Guilherme.
 13. **Coleta parada (09/12):** plano da revisão de 03/12 (`docs/revisao/plano-coleta-africa.md`). Blocos "Antes da
-    próxima coleta" e "Errado no ar" feitos em 09/12 (registro no fim de `docs/coleta/pedidos-africa.md`); falta seguir
-    as ligas de cima para baixo no plano. Depois, `civ-1` (Costa do Marfim): escopo proposto em 09/12 (1960 a 2025/26, 67
+    próxima coleta" e "Errado no ar" feitos em 09/12; liga a liga, Marrocos, Argélia, Egito e Tunísia feitos em 09/12
+    (registro de cada bloco no fim de `docs/coleta/pedidos-africa.md`); falta seguir de cima para baixo (África do Sul,
+    Camarões, RD Congo, Angola, Sudão, Mali, Tanzânia; Gana já está feito). Depois, `civ-1` (Costa do Marfim): escopo proposto em 09/12 (1960 a 2025/26, 67
     edições, RSSSF = Wikipédia), sem resposta do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
@@ -223,6 +224,17 @@ tem jogos, ogol onde ela só tem a tabela"). Módulos:
   avisa no log. Ordem pela regra da federação (média, confronto direto) vai em `ORDEM_FINAL`.
 - **Nome com número na tabela** ("Factory 36"): o `linhas()` troca por extenso antes do leitor (a linha não era lida).
 - **Edição sem campeão** (D-31): sem vice e sem pódio, só a nota.
+- **Linha da tabela com os números dos jogos** (erro de digitação da tabela, a Wikipédia confirma os jogos): se os pontos
+  mudam, a linha vai para a posição dos pontos, depois das empatadas (`rsssf_africa.reposiciona_pelos_pontos`, no
+  `classificacao()` das 13 ligas). Ordem que a página erra sem isso: `ORDEM_FINAL` (Marrocos 2000/01).
+- **Data que não existe** ("[Nov 31]", 29/02 fora de ano bissexto): fica sem data, com o motivo na observação; o ogol
+  preenche quando tem o jogo (no fim do `acerta_anos`).
+- **Nota do jogo que é só uma data** ("Sporting Salé 2-3 Raja Casablanca [Apr 12]", jogo refeito ou adiado): é a data
+  do jogo (no `ler()`). Um jogo sem placar com data ("Jasper United  -  Rangers  [May 24]") não é rótulo: a data não passa
+  para os jogos de baixo.
+- **Jogos de outra fonte** (D-61, Wikipédia fr só onde o artigo cita a fonte): em `EXTRAS` com `"fonte"`, `"base"` e
+  `"fonte_id"` (Argélia 1974/75 e 1975/76), ou pela tabela de resultados da fr (`Edicao.fr_matriz`, Tunísia 1962/63); a
+  coluna `fonte` do jogo diz a fonte, a edição ganha a fonte na lista e um aviso no formato.
 
 **Pontos por empate e por derrota** (recado do agente 1, 24/11): o `edicoes.csv` tem `pontos_empate` e `pontos_derrota`
 logo depois de `pontos_vitoria`; preencha só quando não são 1 e 0 (`Edicao.pontos` dá os três; o `importar.py` deixa

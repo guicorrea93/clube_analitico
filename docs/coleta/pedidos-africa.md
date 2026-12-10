@@ -645,3 +645,84 @@ tem 1 jogo a menos: o playoff da 2ª divisão de 1998 saiu).
   10/07, como está no pacote. Não é erro.
 
 **Próximo:** as ligas, de cima para baixo no plano (Marrocos, Argélia, Egito, ...).
+
+## Correções da revisão de 03/12 — Marrocos, Argélia, Egito e Tunísia — 09/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão. Plano: `docs/revisao/plano-coleta-africa.md`.
+
+**Pedido ao banco:** recarregar as 13 ligas (`egy-1`, `mar-1`, `tun-1`, `alg-1`, `rsa-1`, `nga-1`, `gha-1`, `cmr-1`,
+`tan-1`, `ang-1`, `cod-1`, `sdn-1`, `mli-1`): três regras novas do código comum mexem em datas e classificações de várias
+ligas. Teste de carga das 13 juntas numa cópia do banco: todas "-> OK". Jogos a mais: Argélia +16 (1974/75 e 1975/76),
+Tunísia +230 (1962/63 e 1986/87).
+
+**Ids corrigidos:**
+- Marrocos:
+  - MAR1-007: 2000/01 com FAR Rabat 8º e IZ Khémisset 9º (`ORDEM_FINAL`).
+  - MAR1-006: o desempate de 1946/47 já estava em 1947-05-25, pela regra do rótulo com data do bloco anterior.
+  - MAR1-004 (D-46): fica a RSSSF (1919/20 US Marocaine; 1942/43 abandonado), com a divergência da Wikipédia explicada
+    nas duas edições.
+  - MAR1-005 (D-66 a): Racing Club Marocain = Racing Casablanca (1915/16, 1916/17, 1922/23; vice de 1922/23).
+- Argélia:
+  - ALG1-004: a linha trocada pelos números dos jogos vai para a posição dos pontos. É regra comum
+    (`rsssf_africa.reposiciona_pelos_pontos`, nas 13 ligas).
+    - Argélia 1967/68: Hamra Annaba 7º.
+    - Argélia 1981/82: USM Alger 12º, empatada em 58 com a ASM Oran. A fr põe a USM em 11º; o critério de desempate da
+      época não é certo, e ela fica depois das empatadas.
+    - Tunísia 1990/91: CS Hammam-Lif 7º.
+    - Camarões 2001: Unisport du Haut-Nkam 7º; Stade Bandjoun, 11º.
+  - ALG1-005:
+    - Data que não existe fica sem data, com o motivo na observação; o ogol preenche quando tem o jogo. É regra comum.
+    - Argélia 1963/64: 7 jogos de "Nov 31" ficam sem data.
+    - Argélia 2010/11: ES Sétif x MC Alger fica em 2010-12-31, a data do ogol.
+    - Marrocos 1937/38: 4 jogos de 29/02/1938.
+    - Argélia 1965/66: rodadas 4 e 5 sem data. A página repete o 3/10 da rodada 3; o ogol não tem a temporada.
+  - ALG1-003 (D-61): os 16 jogos da Wikipédia fr (1974/75 e 1975/76), que cita o El-Moudjahid de 15/06/1991.
+    - Entram sem data, na rodada que a página tem vaga.
+    - A rodada e a data da fr ficam na observação. A data da fr punha os clubes jogando duas vezes no mesmo dia, porque a
+      "rodada 3" da RSSSF é a 4ª da fr.
+    - A coluna `fonte` dos 16 é "Wikipédia fr"; a edição tem aviso no formato.
+- Egito:
+  - EGY1-005: os 6 co-artilheiros (1948/49, 1976/77, 1993/94, 1994/95, 2008/09 e 2010/11). O leitor da lista da
+    Wikipédia agora pega a linha de baixo do rowspan.
+  - EGY1-008: dos 13 placares diferentes do transfermarkt, 5 são do par errado. Nas temporadas da RSSSF, o mesmo mando
+    aparece duas vezes e os dois placares estão no pacote.
+    - Em 2010/11 (só o ogol), a Wikipédia en (matriz de resultados) concorda com o transfermarkt e não com o ogol em 8
+      jogos: Haras El-Hodoud x Wadi Degla, nos dois turnos, com o mando trocado; El-Gaish x Al-Mokawloon; Al-Ittihad x
+      Al-Masry; ENPPI x Smouha; Al-Ittihad x Wadi Degla; e os visitantes trocados de dois jogos da rodada 17.
+    - Esses 8 foram corrigidos, com o placar do ogol na observação.
+    - 2010/11 agora fecha com a tabela, e a matriz inteira (238 jogos) é igual à Wikipédia.
+- Tunísia:
+  - TUN1-003: Tunísia 2007/08 já estava certa (bloco anterior).
+    - Regra comum nova: nota que é só uma data ("Sporting Salé 2-3 Raja Casablanca [Apr 12]") é a data do jogo. Marrocos
+      1999/00 fica com o jogo refeito em 2000-04-12.
+    - A mesma regra deu a data certa a cerca de 330 jogos adiados das 13 ligas (páginas dos anos 1990, com a data de cada
+      jogo entre colchetes).
+    - Argélia 2004/05: o jogo refeito já estava em 2005-05-12, pelo cabeçalho "[May 12, replay]" (regra do bloco anterior).
+  - TUN1-002 (D-61, a fr só onde cita fonte):
+    - 1962/63: os 132 jogos da tabela de resultados da fr, que cita o kawarji.com. Sem data, com aviso no formato.
+      - 4 clubes não fecham com a tabela final; o relatório indica o jogo provável.
+      - O Avenir Musulman da tabela é o AS Marsa: a fr do clube dá "Avenir musulman" como nome anterior, então é a regra
+        D-29 a (só mudou de nome). Junta as tabelas de 1959/60 a 1962/63.
+    - 1986/87: os 98 resultados das rodadas 13 a 26 que a própria página da RSSSF traz (tun87, "Known results"), com data.
+    - Ficam só com a tabela final, pela leitura estrita da D-61 (combinado com o Guilherme em 10/12): as outras
+      temporadas em que a fr tem a tabela de resultados, mas a fonte não se confere.
+      - De 1981/82 a 1985/86, a fr cita páginas da RSSSF que não existem: tun82, tun84, tun85 e tun86 dão 404.
+      - 1955/56 e 1956/57 não citam fonte para os jogos.
+      - De 1986/87, a fr cita a tun87, que só tem as rodadas 13 a 26.
+- Nigéria 2000 (achado nas varreduras): a linha de jogo sem placar com data ("Jasper United  -  Rangers  [May 24]") era
+  lida como rótulo, e a data passava para os jogos de baixo. Três jogos voltaram à data da rodada.
+
+**Varreduras** (cópia do banco com as 13 ligas):
+- `revisao/tela/varredura.py`: 756 -> 735 achados.
+  - "Clube com 2 jogos no mesmo dia": 321 -> 303.
+  - "Jogo repetido": 8 -> 7.
+- `revisao/tela/datas_repetidas.py`: 66 -> 65 edições.
+  - Saíram a Argélia 1965/66 e o Marrocos 1999/00.
+  - Entrou a Argélia 1978/79, pela própria página: o MC Alger x NA Hussein Dey adiado tem "[Feb 2]", e o MC Alger joga a
+    rodada 18 no mesmo 2 de fevereiro. Sem 3ª fonte, fica como a página dá.
+- `revisao/AFA/datas_fora.py`: as mesmas 4 temporadas que acabaram mesmo depois de agosto (Argélia 1991/92 e 1992/93;
+  Tunísia 2011/12 e 2021/22).
+- `revisao/AFC/datas_antes_r1.py`: só a RD Congo 2005/06 (COD1-003, bloco da RD Congo).
+
+**Próximo:** África do Sul (RSA1-007, 006, 005, 002/003/004), depois Camarões, RD Congo, Angola, Sudão, Mali e
+Tanzânia.

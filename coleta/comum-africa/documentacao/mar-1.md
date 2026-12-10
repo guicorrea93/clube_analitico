@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 
 - **Edições:** 110, de 1915/16 a 2025/26; 41 sem jogos.
 - **Jogos:** 11736 (11702 com placar); **gols:** 25105; **gols com autor:** 13 (0%); **cartões:** 0.
-- **Clubes:** 100; **artilheiros:** 69 edições com artilheiro (77 linhas, com empates).
+- **Clubes:** 99; **artilheiros:** 69 edições com artilheiro (77 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 1161 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 786998de.
+- **No banco:** ainda não; **último commit do pacote:** af7cf25f.
 - **Observação da competição:** 1ª divisão marroquina (hoje Botola Pro) de 1915/16 a 2025/26, com a era colonial (campeonato da USFSA e, desde 1922/23, da Liga do Marrocos), que a federação marroquina conta no palmarès. Sem 1955/56 (sem competição) e sem a "Ligue libre" (1946-1956, liga paralela dos clubes marroquinos); 1942/43 (abandonado) entra sem campeão. Pontos 3-2-1 (vitória, empate, derrota) até 1994/95.
 
 ## 2. Edições, fontes e regras
@@ -64,7 +64,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1910s | 5 | 9 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1920s | 10 | 17 | 94% | 0% | 71% | 0% | 0% | 0% | 0% | 0.0 |
-| 1930s | 10 | 431 | 100% | 0% | 94% | 0% | 0% | 0% | 0% | 0.0 |
+| 1930s | 10 | 431 | 99% | 0% | 94% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 10 | 536 | 97% | 0% | 84% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 9 | 803 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 10 | 1638 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
@@ -329,7 +329,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1919/20 | US Marocaine | — |
 | 1920/21 | Olympique Marocain | — |
 | 1921/22 | USD Meknès | — |
-| 1922/23 | Olympique Marocain | Racing Club Marocain |
+| 1922/23 | Olympique Marocain | Racing Casablanca |
 | 1923/24 | Olympique Marocain | — |
 | 1924/25 | US Fès | Olympique Marocain |
 | 1925/26 | US Fès | — |
@@ -471,7 +471,7 @@ Registradas em `coleta/mar-1/explicacoes.py`; cada uma também aparece no relat�
 
 - **maro95 · 20:** «Credit Agricole Rabat30» → «Credit Agricole Rabat 30»: nome grudado no número: a linha não era lida e a tabela se partia em duas
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 17)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 22)
 
 - **1933/34:** dois jogos da página não têm placar ("drw", empate sem placar conhecido: Racing Casablanca x SA Marrakech na 6ª rodada e ASPTT Casablanca x Roches Noires na 12ª) e ficam de fora, como no ven-1; por isso esses quatro clubes têm um jogo e um empate a menos que a tabela
 - **1954/55:** a tabela é a publicada na época, que a própria RSSSF diz estar "cheia de absurdos" (as linhas não fecham com o sistema 3-2-1); entra como está, só como classificação
@@ -489,6 +489,11 @@ Registradas em `coleta/mar-1/explicacoes.py`; cada uma também aparece no relat�
 - **1967/68:** a tabela de confrontos e a tabela final da página não concordam em alguns resultados (vitórias, empates e derrotas diferentes com os mesmos gols, o que indica pontos dados fora de campo ou erro de digitação numa das duas); não há terceira fonte para esses anos (os artigos da Wikipédia são só esboços). Os jogos são os da tabela de confrontos; a classificação é a tabela publicada
 - **1980/81:** a tabela de confrontos e a tabela final da página não concordam em alguns resultados (vitórias, empates e derrotas diferentes com os mesmos gols, o que indica pontos dados fora de campo ou erro de digitação numa das duas); não há terceira fonte para esses anos (os artigos da Wikipédia são só esboços). Os jogos são os da tabela de confrontos; a classificação é a tabela publicada
 - **1989/90:** a tabela de confrontos e a tabela final da página não concordam em alguns resultados (vitórias, empates e derrotas diferentes com os mesmos gols, o que indica pontos dados fora de campo ou erro de digitação numa das duas); não há terceira fonte para esses anos (os artigos da Wikipédia são só esboços). Os jogos são os da tabela de confrontos; a classificação é a tabela publicada
+- **1942/43:** A Wikipédia (en e fr) dá o título à US Marocaine; fica a RSSSF (temporada abandonada, sem campeão), pela decisão D-46 do Guilherme (09/12/2026).
+- **2000/01:** A tabela da página põe o IZ Khémisset (35 pontos) em 8º e o FAR Rabat (37) em 9º; fica a ordem dos pontos, como a Wikipédia fr 2000-01 (MAR1-007).
+- **1915/16:** O Racing Club Marocain é o Racing Casablanca (fundado em 1915 com esse nome), pela decisão D-66 a do Guilherme (09/12/2026).
+- **1916/17:** O Racing Club Marocain é o Racing Casablanca (fundado em 1915 com esse nome), pela decisão D-66 a do Guilherme (09/12/2026).
+- **1922/23:** O Racing Club Marocain é o Racing Casablanca (fundado em 1915 com esse nome), pela decisão D-66 a do Guilherme (09/12/2026).
 - **1919/20:** A Wikipédia dá o USD Meknès; fica a RSSSF (US Marocaine), pela decisão D-46 do Guilherme (09/12/2026).
 
 ### Identidade dos clubes
@@ -503,13 +508,15 @@ Regras do guia internacional (docs/agentes-internacionais-COMECE-AQUI.md, seçã
 - o mesmo clube com outro nome é um só, com o nome atual; os nomes antigos ficam no nomes_fonte:
   - Racing Casablanca (era colonial), Racing Athletic Club (RAC) e ADM Casablanca (Association des Douanes Marocaines,
     1968-1972) são um clube só, como a RSSSF conta os títulos ("3 Racing (ADM) Casablanca");
+  - o Racing Club Marocain (1915-1923) é o mesmo Racing Casablanca: a Wikipédia fr do Racing AC diz "fondé en 1915 sous
+    le nom de Racing Club Marocain" (decisão D-66 a do Guilherme, 09/12/2026; os dois nomes nunca aparecem na mesma
+    temporada);
   - US Safi (colonial) = Union Sportive de Safi (1957/58); AS Tanger-Fès (colonial) = Association Sportive de Tanger-Fès
     (1957/58); Stade Marocain (Rabat) é o mesmo antes e depois de 1956;
   - AS Salé = SA Salé = Sporting Salé (as três grafias nunca aparecem juntas);
   - Tihad Athletic Sport = TAS Casablanca = Tihad Sportif;
 - clubes diferentes com nome parecido ficam separados: o Olympique Casablanca da era colonial (ligas de 1939 a 1945) e o
-  Olympique de Casablanca (OC, campeão de 1993/94, fundido ao Raja em 1995); o Racing Club Marocain (1915-1922) e o Racing
-  Casablanca; a Union Athlétique de Kénitra (1915-1931) e o KAC Kénitra; o US Safi e o Olympic Safi.
+  Olympique de Casablanca (OC, campeão de 1993/94, fundido ao Raja em 1995); a Union Athlétique de Kénitra (1915-1931) e o KAC Kénitra; o US Safi e o Olympic Safi.
 - siglas e nomes curtos dos anos 1990 ("Fes", "Raja", "KAC", "Marrakesh") resolvem pelo clube da 1ª divisão do ano: "KAC"
   sozinho é o Kénitra e "KACM" o Kawkab de Marrakech.
 

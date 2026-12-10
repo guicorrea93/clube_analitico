@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 64, de 1962/63 a 2025/26; 0 sem jogos.
-- **Jogos:** 15210 (15196 com placar); **gols:** 33855; **gols com autor:** 3802 (11%); **cartões:** 0.
+- **Jogos:** 15226 (15212 com placar); **gols:** 33901; **gols com autor:** 3802 (11%); **cartões:** 0.
 - **Clubes:** 81; **artilheiros:** 58 edições com artilheiro (65 linhas, com empates).
 - **Classificação final:** 64 edições; **tabelas publicadas guardadas para conferência:** 1033 linhas.
-- **No banco:** sim; **último commit do pacote:** b09bbaa5.
+- **No banco:** sim; **último commit do pacote:** af7cf25f.
 - **Observação da competição:** 1ª divisão argelina (hoje Ligue Professionnelle 1) desde a independência, de 1962/63 a 2025/26. 1962/63 e 1963/64: ligas regionais e fase final. 2019/20 parado pela Covid-19, com o campeão declarado pela federação. Pontos 3-2-1 (vitória, empate, derrota) até 1985/86, 2-1-0 de 1986/87 a 1994/95 e 3-1-0 desde 1995/96.
 
 ## 2. Edições, fontes e regras
@@ -48,7 +48,7 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 22.
 - **Edições com alguma tabela divergente** (39; motivo no relatório, na edição): 1964/65, 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 1998/99, 2000/01, 2001/02, 2009/10, 2020/21.
 - **Edições sem tabela para conferir** (3): 1962/63, 1963/64, 2019/20.
-- **Edições com menos jogos que o esperado:** 1974/75 (232 de 240), 1975/76 (232 de 240), 1979/80 (240 de 246), 1982/83 (239 de 240), 1985/86 (379 de 380), 1988/89 (238 de 240), 1990/91 (239 de 240).
+- **Edições com menos jogos que o esperado:** 1979/80 (240 de 246), 1982/83 (239 de 240), 1985/86 (379 de 380), 1988/89 (238 de 240), 1990/91 (239 de 240).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -56,8 +56,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1960s | 8 | 1482 | 99% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 10 | 2100 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 8 | 1482 | 98% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 10 | 2116 | 99% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 2858 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 2292 | 100% | 0% | 100% | 0% | 0% | 0% | 20% | 0.0 |
 | 2000s | 10 | 2499 | 100% | 0% | 100% | 0% | 0% | 0% | 53% | 0.0 |
@@ -112,7 +112,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1962/63: jogos incompletos (só a 2ª fase das ligas regionais e a fase final)
 - 1963/64: jogos incompletos (resultados conhecidos das ligas regionais e a fase final)
-- 1964/65 a 1996/97: pontos corridos
+- 1964/65 a 1973/74: pontos corridos
+- 1974/75 a 1975/76: pontos corridos (aviso: 8 jogos da Wikipédia fr, que a página da RSSSF não tem)
+- 1976/77 a 1996/97: pontos corridos
 - 1997/98: 2 grupos + desempate + jogos de classificação + mata-mata
 - 1998/99: 2 grupos + mata-mata
 - 1999/00 a 2018/19: pontos corridos
@@ -301,8 +303,24 @@ Registradas em `coleta/alg-1/explicacoes.py`; cada uma também aparece no relat�
 - **alg99 · 909:** «Teams 7-11» → «Teams 7 to 11»: nota sobre a temporada seguinte; "7-11" era lido como placar
 - **alg03 · 345:** «temporarily awarded 0-3» → «temporarily given to RC Kouba»: o 0-3 foi revogado depois ("later revoked"): vale o 1-0 de campo, como a tabela conta
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 28)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 44)
 
+- **1965/66 · alg66:79:** [data = None, nota = a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)] rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- **1965/66 · alg66:80:** [data = None, nota = a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)] rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- **1965/66 · alg66:81:** [data = None, nota = a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)] rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- **1965/66 · alg66:82:** [data = None, nota = a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)] rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- **1965/66 · alg66:83:** [data = None, nota = a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)] rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- **1965/66 · alg66:84:** [data = None, nota = a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)] rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- **1965/66 · alg66:85:** [data = None, nota = a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)] rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- **1965/66 · alg66:86:** [data = None, nota = a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)] rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- **1965/66 · alg66:89:** [data = None, nota = a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)] rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- **1965/66 · alg66:90:** [data = None, nota = a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)] rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- **1965/66 · alg66:91:** [data = None, nota = a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)] rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- **1965/66 · alg66:92:** [data = None, nota = a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)] rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- **1965/66 · alg66:93:** [data = None, nota = a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)] rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- **1965/66 · alg66:94:** [data = None, nota = a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)] rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- **1965/66 · alg66:95:** [data = None, nota = a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)] rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
+- **1965/66 · alg66:96:** [data = None, nota = a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)] rodadas 3, 4 e 5 com a mesma data (03/10/1965) na página: a 4ª e a 5ª ficam sem data
 - **1972/73 · alg73:151:** [descartado] a página repete os oito jogos da rodada 10 logo abaixo (cópia): fica a primeira lista
 - **1972/73 · alg73:152:** [descartado] a página repete os oito jogos da rodada 10 logo abaixo (cópia): fica a primeira lista
 - **1972/73 · alg73:153:** [descartado] a página repete os oito jogos da rodada 10 logo abaixo (cópia): fica a primeira lista
@@ -332,6 +350,25 @@ Registradas em `coleta/alg-1/explicacoes.py`; cada uma também aparece no relat�
 - **2025/26 · alg2026:93:** [gm = 0, gv = 1] Olympique Akbou 0-1 MC Alger (ogol; as tabelas da RSSSF e da Wikipédia só fecham assim); a lista da RSSSF dá 1-0
 - **2025/26 · alg2026:310:** [gm = 2, gv = 0] CS Constantine 2-0 ES Sétif (ogol; as tabelas da RSSSF e da Wikipédia só fecham assim); a lista da RSSSF dá 1-0
 
+### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 16)
+
+- **1974/75:** JS Kabylie 0-1 WA Boufarik (, wikipedia-fr:Championnat d'Algérie de football 1974-1975) jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 3ª rodada, 22/09/1974
+- **1974/75:** MC Oran 2-2 USM Alger (, wikipedia-fr:Championnat d'Algérie de football 1974-1975) jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 3ª rodada, 22/09/1974
+- **1974/75:** CR Belouizdad 8-2 USM Sétif (, wikipedia-fr:Championnat d'Algérie de football 1974-1975) jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 3ª rodada, 22/09/1974
+- **1974/75:** NA Hussein Dey 3-1 Hamra Annaba (, wikipedia-fr:Championnat d'Algérie de football 1974-1975) jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 3ª rodada, 22/09/1974
+- **1974/75:** ES Sétif 0-1 MO Constantine (, wikipedia-fr:Championnat d'Algérie de football 1974-1975) jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 3ª rodada, 22/09/1974
+- **1974/75:** MC Saïda 2-0 USM Blida (, wikipedia-fr:Championnat d'Algérie de football 1974-1975) jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 3ª rodada, 22/09/1974
+- **1974/75:** USM Khenchela 1-1 RC Kouba (, wikipedia-fr:Championnat d'Algérie de football 1974-1975) jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 3ª rodada, 22/09/1974
+- **1974/75:** MC Alger 5-1 USM Bel-Abbès (, wikipedia-fr:Championnat d'Algérie de football 1974-1975) jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 3ª rodada, 22/09/1974
+- **1975/76:** ES Sétif 1-0 MC Alger (, wikipedia-fr:Championnat d'Algérie de football 1975-1976) jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 17ª rodada, 08/02/1976
+- **1975/76:** Hamra Annaba 1-1 CA Batna (, wikipedia-fr:Championnat d'Algérie de football 1975-1976) jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 17ª rodada, 08/02/1976
+- **1975/76:** JS Kabylie 4-0 ASM Oran (, wikipedia-fr:Championnat d'Algérie de football 1975-1976) jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 17ª rodada, 08/02/1976
+- **1975/76:** CR Belouizdad 0-3 RC Kouba (, wikipedia-fr:Championnat d'Algérie de football 1975-1976) jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 17ª rodada, 08/02/1976
+- **1975/76:** USM El Harrach 0-1 NA Hussein Dey (, wikipedia-fr:Championnat d'Algérie de football 1975-1976) jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 17ª rodada, 08/02/1976
+- **1975/76:** MC Oran 0-0 USM Bel-Abbès (, wikipedia-fr:Championnat d'Algérie de football 1975-1976) jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 17ª rodada, 08/02/1976
+- **1975/76:** USM Khenchela 1-1 MO Constantine (, wikipedia-fr:Championnat d'Algérie de football 1975-1976) jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 17ª rodada, 08/02/1976
+- **1975/76:** USM Alger 2-1 WA Boufarik (, wikipedia-fr:Championnat d'Algérie de football 1975-1976) jogo da Wikipédia fr, que cita o El-Moudjahid de 15/06/1991 (a página da RSSSF repete a rodada anterior no lugar); a fr dá a 17ª rodada, 08/02/1976
+
 ### Divergências entre fontes já explicadas (`EXPLICACOES`, 49)
 
 - **1964/65:** a lista de jogos da página não fecha com a tabela final da mesma página em alguns clubes (placar ou resultado trocado, jogo repetido ou faltando); o ogol (desde 1985/86) repete os placares da RSSSF e a tabela da Wikipédia quase sempre confirma a da RSSSF: nenhum placar foi mudado, a classificação é a tabela publicada e o relatório aponta o jogo provável
@@ -346,9 +383,9 @@ Registradas em `coleta/alg-1/explicacoes.py`; cada uma também aparece no relat�
 - **1972/73:** a rodada 10 aparece duas vezes na página: a cópia foi descartada
 - **1973/74:** a lista de jogos da página não fecha com a tabela final da mesma página em alguns clubes (placar ou resultado trocado, jogo repetido ou faltando); o ogol (desde 1985/86) repete os placares da RSSSF e a tabela da Wikipédia quase sempre confirma a da RSSSF: nenhum placar foi mudado, a classificação é a tabela publicada e o relatório aponta o jogo provável
 - **1974/75:** a lista de jogos da página não fecha com a tabela final da mesma página em alguns clubes (placar ou resultado trocado, jogo repetido ou faltando); o ogol (desde 1985/86) repete os placares da RSSSF e a tabela da Wikipédia quase sempre confirma a da RSSSF: nenhum placar foi mudado, a classificação é a tabela publicada e o relatório aponta o jogo provável
-- **1974/75:** a rodada 4 da página é cópia da rodada 3: os oito jogos verdadeiros da rodada 4 faltam
+- **1974/75:** a rodada 4 da página é cópia da rodada 3: os oito jogos que faltam são os da Wikipédia fr (que cita o El-Moudjahid), sem data, pela decisão D-61 do Guilherme (09/12/2026)
 - **1975/76:** a lista de jogos da página não fecha com a tabela final da mesma página em alguns clubes (placar ou resultado trocado, jogo repetido ou faltando); o ogol (desde 1985/86) repete os placares da RSSSF e a tabela da Wikipédia quase sempre confirma a da RSSSF: nenhum placar foi mudado, a classificação é a tabela publicada e o relatório aponta o jogo provável
-- **1975/76:** a rodada 18 da página é cópia da rodada 17: os oito jogos verdadeiros da rodada 18 faltam
+- **1975/76:** a rodada 18 da página é cópia da rodada 17: os oito jogos que faltam são os da Wikipédia fr (que cita o El-Moudjahid), sem data, pela decisão D-61 do Guilherme (09/12/2026)
 - **1976/77:** a lista de jogos da página não fecha com a tabela final da mesma página em alguns clubes (placar ou resultado trocado, jogo repetido ou faltando); o ogol (desde 1985/86) repete os placares da RSSSF e a tabela da Wikipédia quase sempre confirma a da RSSSF: nenhum placar foi mudado, a classificação é a tabela publicada e o relatório aponta o jogo provável
 - **1977/78:** a lista de jogos da página não fecha com a tabela final da mesma página em alguns clubes (placar ou resultado trocado, jogo repetido ou faltando); o ogol (desde 1985/86) repete os placares da RSSSF e a tabela da Wikipédia quase sempre confirma a da RSSSF: nenhum placar foi mudado, a classificação é a tabela publicada e o relatório aponta o jogo provável
 - **1978/79:** a lista de jogos da página não fecha com a tabela final da mesma página em alguns clubes (placar ou resultado trocado, jogo repetido ou faltando); o ogol (desde 1985/86) repete os placares da RSSSF e a tabela da Wikipédia quase sempre confirma a da RSSSF: nenhum placar foi mudado, a classificação é a tabela publicada e o relatório aponta o jogo provável

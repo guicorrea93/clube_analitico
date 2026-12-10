@@ -152,6 +152,10 @@ def ler(e: Edicao) -> tuple[list[rsssf_africa.Jogo], list[rsssf_africa.Tabela]]:
             tabelas.append(t)
     if e.matriz:
         jogos += matriz(e.matriz, tabelas)
+    if e.conhecidos:
+        jogos += conhecidos(e.conhecidos)
+    if e.fr_matriz:
+        jogos += matriz_fr(e.fr_matriz)
     # ano das datas pela janela da temporada, com a edição inteira (a fase final não define o começo)
     _acerta_anos([x for x in jogos if not x.texto.startswith("ogol")], e)
     return jogos, tabelas
@@ -280,6 +284,47 @@ def matriz_nomes(pagina: str) -> list[rsssf_africa.Jogo]:
             if col != k:
                 jogos.append(rsssf_africa.Jogo(linha=i * 100 + col, mandante=nomes[k], visitante=nomes[col], gm=int(m.group(1)),
                                                gv=int(m.group(2)), texto=f"{pagina}:{i}:{col}"))
+    return jogos
+
+
+def conhecidos(pagina: str) -> list[rsssf_africa.Jogo]:
+    """"Known results" (tun87): "Round 13:" e uma linha por jogo, em colunas fixas: "03/01/87 AS Marsa        CO Transport
+    0       1" (data, mandante até a coluna 25, visitante, gols). O mandante e o visitante às vezes só têm um espaço entre
+    eles ("Etoile du Sahel CO Transport"), por isso as colunas fixas."""
+    ls = linhas(pagina)
+    ini = next((i for i, l in enumerate(ls) if l.strip().lower().startswith("known results")), None)
+    if ini is None:
+        return []
+    jogos, rodada = [], None
+    for i in range(ini + 1, len(ls)):
+        l = ls[i]
+        if (mr := re.match(r"\s*Round (\d+):", l)):
+            rodada = int(mr.group(1))
+            continue
+        if re.match(r"\s*Cup\b", l):
+            break
+        m = re.match(r"(\d\d)/(\d\d)/(\d\d) (.{16})(.+?)\s+(\d+)\s+(\d+)\s*$", l)
+        if m:
+            data = f"19{m.group(3)}-{m.group(2)}-{m.group(1)}"
+            jogos.append(rsssf_africa.Jogo(linha=i, mandante=m.group(4).strip(), visitante=m.group(5).strip(), gm=int(m.group(6)),
+                                           gv=int(m.group(7)), rodada=rodada, data=data, texto=f"{pagina}:{i}"))
+    return jogos
+
+
+def matriz_fr(arquivo: str) -> list[rsssf_africa.Jogo]:
+    """Tabela de resultados do artigo da temporada na Wikipédia fr ("{{Foot résultat |[[Clube]]|XXX|2-1|...}}"): mandante
+    na linha, visitante na coluna, as colunas na ordem das linhas. Sem data e sem rodada. texto "frwiki:<arquivo>:<linha>:<col>"."""
+    t = (PASTA_DADOS / "wikipedia" / f"{arquivo}.txt").read_text(encoding="utf-8")
+    nomes, celulas = [], []
+    for m in re.finditer(r"\{\{Foot résultat \|\[\[([^\]|]+)(?:\|([^\]]+))?\]\]((?:\|[^|}]*)+)\}\}", t):
+        nomes.append((m.group(2) or m.group(1)).strip())
+        celulas.append([c.strip() for c in m.group(3).split("|")[1:]])
+    jogos = []
+    for k, cs in enumerate(celulas):
+        for col, c in enumerate(cs[:len(nomes)]):
+            if col != k and (mp := re.fullmatch(r"(\d{1,2})\s*[-–]\s*(\d{1,2})", c)):
+                jogos.append(rsssf_africa.Jogo(linha=k * 100 + col, mandante=nomes[k], visitante=nomes[col], gm=int(mp.group(1)),
+                                               gv=int(mp.group(2)), texto=f"frwiki:{arquivo}:{k}:{col}"))
     return jogos
 
 

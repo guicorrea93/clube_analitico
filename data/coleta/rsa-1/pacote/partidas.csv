@@ -1145,9 +1145,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0041,1998/99,Fase única,,5,1998-08-21,,Seven Stars,Free State Stars,0,0,,,,,,,RSSSF,rsssf:zaf99:85,,
 1998-99-0042,1998/99,Fase única,,5,1998-08-21,,SuperSport United,Orlando Pirates,0,1,,,,,,,RSSSF,rsssf:zaf99:86,,
 1998-99-0043,1998/99,Fase única,,5,1998-08-21,,Wits University,Dynamos (África do Sul),2,0,,,,,,,RSSSF,rsssf:zaf99:87,,
-1998-99-0044,1998/99,Fase única,,5,1998-08-21,,AmaZulu,Moroka Swallows,0,1,,,,,,,RSSSF,rsssf:zaf99:88,,Sep 2
-1998-99-0045,1998/99,Fase única,,5,1998-08-21,,Bloemfontein Celtic,Manning Rangers,0,0,,,,,,,RSSSF,rsssf:zaf99:89,,Sep 9
-1998-99-0046,1998/99,Fase única,,6,1998-09-04,,Manning Rangers,Wits University,3,0,,,,,,,RSSSF,rsssf:zaf99:92,,Sep 1
+1998-99-0044,1998/99,Fase única,,5,1998-09-02,,AmaZulu,Moroka Swallows,0,1,,,,,,,RSSSF,rsssf:zaf99:88,,
+1998-99-0045,1998/99,Fase única,,5,1998-09-09,,Bloemfontein Celtic,Manning Rangers,0,0,,,,,,,RSSSF,rsssf:zaf99:89,,
+1998-99-0046,1998/99,Fase única,,6,1998-09-01,,Manning Rangers,Wits University,3,0,,,,,,,RSSSF,rsssf:zaf99:92,,
 1998-99-0047,1998/99,Fase única,,6,1998-09-04,,Bush Bucks,Jomo Cosmos,0,0,,,,,,,RSSSF,rsssf:zaf99:93,,
 1998-99-0048,1998/99,Fase única,,6,1998-09-04,,Dynamos (África do Sul),AmaZulu,2,1,,,,,,,RSSSF,rsssf:zaf99:94,,
 1998-99-0049,1998/99,Fase única,,6,1998-09-04,,Hellenic,Bloemfontein Celtic,0,2,,,,,,,RSSSF,rsssf:zaf99:95,,
@@ -1164,7 +1164,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0060,1998/99,Fase única,,7,1998-09-18,,Kaizer Chiefs,Bush Bucks,3,1,,,,,,,RSSSF,rsssf:zaf99:108,,
 1998-99-0061,1998/99,Fase única,,7,1998-09-18,,Free State Stars,Vaal Professionals,1,0,,,,,,,RSSSF,rsssf:zaf99:109,,
 1998-99-0062,1998/99,Fase única,,7,1998-09-18,,Santos (África do Sul),Orlando Pirates,1,0,,,,,,,RSSSF,rsssf:zaf99:110,,
-1998-99-0063,1998/99,Fase única,,7,1998-09-18,,Manning Rangers,Dynamos (África do Sul),2,0,,,,,,,RSSSF,rsssf:zaf99:111,,Sep 30
+1998-99-0063,1998/99,Fase única,,7,1998-09-30,,Manning Rangers,Dynamos (África do Sul),2,0,,,,,,,RSSSF,rsssf:zaf99:111,,
 1998-99-0064,1998/99,Fase única,,8,1998-09-23,,Mamelodi Sundowns,Wits University,3,0,,,,,,,RSSSF,rsssf:zaf99:114,,
 1998-99-0065,1998/99,Fase única,,8,1998-09-23,,AmaZulu,SuperSport United,2,2,,,,,,,RSSSF,rsssf:zaf99:115,,
 1998-99-0066,1998/99,Fase única,,8,1998-09-23,,Bush Bucks,Bloemfontein Celtic,0,0,,,,,,,RSSSF,rsssf:zaf99:116,,
@@ -1173,8 +1173,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0069,1998/99,Fase única,,8,1998-09-23,,Orlando Pirates,Jomo Cosmos,0,1,,,,,,,RSSSF,rsssf:zaf99:119,,
 1998-99-0070,1998/99,Fase única,,8,1998-09-23,,Seven Stars,Kaizer Chiefs,1,2,,,,,,,RSSSF,rsssf:zaf99:120,,
 1998-99-0071,1998/99,Fase única,,8,1998-09-23,,Vaal Professionals,Santos (África do Sul),1,1,,,,,,,RSSSF,rsssf:zaf99:121,,
-1998-99-0072,1998/99,Fase única,,8,1998-09-23,,Hellenic,Manning Rangers,1,1,,,,,,,RSSSF,rsssf:zaf99:122,,Oct 13
-1998-99-0073,1998/99,Fase única,,9,1998-10-09,,Manning Rangers,Mamelodi Sundowns,0,1,,,,,,,RSSSF,rsssf:zaf99:125,,Oct 6
+1998-99-0072,1998/99,Fase única,,8,1998-10-13,,Hellenic,Manning Rangers,1,1,,,,,,,RSSSF,rsssf:zaf99:122,,
+1998-99-0073,1998/99,Fase única,,9,1998-10-06,,Manning Rangers,Mamelodi Sundowns,0,1,,,,,,,RSSSF,rsssf:zaf99:125,,
 1998-99-0074,1998/99,Fase única,,9,1998-10-09,,Hellenic,Dynamos (África do Sul),1,0,,,,,,,RSSSF,rsssf:zaf99:126,,
 1998-99-0075,1998/99,Fase única,,9,1998-10-09,,Kaizer Chiefs,Orlando Pirates,0,0,,,,,,,RSSSF,rsssf:zaf99:127,,
 1998-99-0076,1998/99,Fase única,,9,1998-10-09,,Santos (África do Sul),Moroka Swallows,1,1,,,,,,,RSSSF,rsssf:zaf99:128,,
@@ -1190,9 +1190,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0086,1998/99,Fase única,,10,1998-10-24,,AmaZulu,Santos (África do Sul),4,2,,,,,,,RSSSF,rsssf:zaf99:140,,replayed Nov 4]
 1998-99-0087,1998/99,Fase única,,10,1998-10-24,,Vaal Professionals,Kaizer Chiefs,3,3,,,,,,,RSSSF,rsssf:zaf99:141,,
 1998-99-0088,1998/99,Fase única,,10,1998-10-24,,Cape Town Spurs,Free State Stars,1,1,,,,,,,RSSSF,rsssf:zaf99:142,,
-1998-99-0089,1998/99,Fase única,,10,1998-10-24,,Dynamos (África do Sul),SuperSport United,1,1,,,,,,,RSSSF,rsssf:zaf99:143,,Nov 18
-1998-99-0090,1998/99,Fase única,,10,1998-10-24,,Bush Bucks,Manning Rangers,1,2,,,,,,,RSSSF,rsssf:zaf99:144,,Nov 18
-1998-99-0091,1998/99,Fase única,,11,1998-11-06,,Orlando Pirates,Manning Rangers,3,0,,,,,,,RSSSF,rsssf:zaf99:147,,Feb 3
+1998-99-0089,1998/99,Fase única,,10,1998-11-18,,Dynamos (África do Sul),SuperSport United,1,1,,,,,,,RSSSF,rsssf:zaf99:143,,
+1998-99-0090,1998/99,Fase única,,10,1998-11-18,,Bush Bucks,Manning Rangers,1,2,,,,,,,RSSSF,rsssf:zaf99:144,,
+1998-99-0091,1998/99,Fase única,,11,1999-02-03,,Orlando Pirates,Manning Rangers,3,0,,,,,,,RSSSF,rsssf:zaf99:147,,
 1998-99-0092,1998/99,Fase única,,11,1998-11-06,,SuperSport United,Santos (África do Sul),2,1,,,,,,,RSSSF,rsssf:zaf99:148,,
 1998-99-0093,1998/99,Fase única,,11,1998-11-06,,Moroka Swallows,Bloemfontein Celtic,0,0,,,,,,,RSSSF,rsssf:zaf99:149,,
 1998-99-0094,1998/99,Fase única,,11,1998-11-06,,Dynamos (África do Sul),Free State Stars,0,4,,,,,,,RSSSF,rsssf:zaf99:150,,
@@ -1207,9 +1207,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0103,1998/99,Fase única,,12,1998-11-13,,Bloemfontein Celtic,AmaZulu,1,0,,,,,,,RSSSF,rsssf:zaf99:161,,
 1998-99-0104,1998/99,Fase única,,12,1998-11-13,,Bush Bucks,Dynamos (África do Sul),5,1,,,,,,,RSSSF,rsssf:zaf99:162,,
 1998-99-0105,1998/99,Fase única,,12,1998-11-13,,Manning Rangers,Vaal Professionals,5,4,,,,,,,RSSSF,rsssf:zaf99:163,,
-1998-99-0106,1998/99,Fase única,,12,1998-11-13,,Kaizer Chiefs,Cape Town Spurs,5,1,,,,,,,RSSSF,rsssf:zaf99:164,,Feb 10
-1998-99-0107,1998/99,Fase única,,12,1998-11-13,,Hellenic,Orlando Pirates,1,1,,,,,,,RSSSF,rsssf:zaf99:165,,Nov 18
-1998-99-0108,1998/99,Fase única,,12,1998-11-13,,Mamelodi Sundowns,Seven Stars,6,2,,,,,,,RSSSF,rsssf:zaf99:166,,Feb 10
+1998-99-0106,1998/99,Fase única,,12,1999-02-10,,Kaizer Chiefs,Cape Town Spurs,5,1,,,,,,,RSSSF,rsssf:zaf99:164,,
+1998-99-0107,1998/99,Fase única,,12,1998-11-18,,Hellenic,Orlando Pirates,1,1,,,,,,,RSSSF,rsssf:zaf99:165,,
+1998-99-0108,1998/99,Fase única,,12,1999-02-10,,Mamelodi Sundowns,Seven Stars,6,2,,,,,,,RSSSF,rsssf:zaf99:166,,
 1998-99-0109,1998/99,Fase única,,13,1998-11-21,,Orlando Pirates,Mamelodi Sundowns,1,2,,,,,,,RSSSF,rsssf:zaf99:169,,
 1998-99-0110,1998/99,Fase única,,13,1998-11-21,,Dynamos (África do Sul),Santos (África do Sul),0,2,,,,,,,RSSSF,rsssf:zaf99:170,,
 1998-99-0111,1998/99,Fase única,,13,1998-11-21,,Vaal Professionals,Hellenic,1,3,,,,,,,RSSSF,rsssf:zaf99:171,,
@@ -1226,8 +1226,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0122,1998/99,Fase única,,14,1998-11-27,,Bloemfontein Celtic,SuperSport United,1,1,,,,,,,RSSSF,rsssf:zaf99:184,,
 1998-99-0123,1998/99,Fase única,,14,1998-11-27,,Bush Bucks,Orlando Pirates,1,2,,,,,,,RSSSF,rsssf:zaf99:185,,
 1998-99-0124,1998/99,Fase única,,14,1998-11-27,,Seven Stars,Dynamos (África do Sul),1,0,,,,,,,RSSSF,rsssf:zaf99:186,,
-1998-99-0125,1998/99,Fase única,,14,1998-11-27,,Kaizer Chiefs,Free State Stars,2,1,,,,,,,RSSSF,rsssf:zaf99:187,,Feb 3
-1998-99-0126,1998/99,Fase única,,14,1998-11-27,,Mamelodi Sundowns,Vaal Professionals,7,1,,,,,,,RSSSF,rsssf:zaf99:188,,Feb 3
+1998-99-0125,1998/99,Fase única,,14,1999-02-03,,Kaizer Chiefs,Free State Stars,2,1,,,,,,,RSSSF,rsssf:zaf99:187,,
+1998-99-0126,1998/99,Fase única,,14,1999-02-03,,Mamelodi Sundowns,Vaal Professionals,7,1,,,,,,,RSSSF,rsssf:zaf99:188,,
 1998-99-0127,1998/99,Fase única,,15,1998-12-04,,SuperSport United,Wits University,2,1,,,,,,,RSSSF,rsssf:zaf99:191,,
 1998-99-0128,1998/99,Fase única,,15,1998-12-04,,Vaal Professionals,Bush Bucks,1,3,,,,,,,RSSSF,rsssf:zaf99:192,,
 1998-99-0129,1998/99,Fase única,,15,1998-12-04,,Moroka Swallows,Mamelodi Sundowns,0,1,,,,,,,RSSSF,rsssf:zaf99:193,,
@@ -1255,14 +1255,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0151,1998/99,Fase única,,17,1998-12-12,,Kaizer Chiefs,Moroka Swallows,1,0,,,,,,,RSSSF,rsssf:zaf99:219,,
 1998-99-0152,1998/99,Fase única,,17,1998-12-12,,Jomo Cosmos,AmaZulu,3,1,,,,,,,RSSSF,rsssf:zaf99:220,,
 1998-99-0153,1998/99,Fase única,,17,1998-12-12,,Free State Stars,SuperSport United,3,2,,,,,,,RSSSF,rsssf:zaf99:221,,
-1998-99-0154,1998/99,Fase única,,18,1998-12-16,,Hellenic,Santos (África do Sul),1,1,,,,,,,RSSSF,rsssf:zaf99:224,,Oct 30
-1998-99-0155,1998/99,Fase única,,18,1998-12-16,,Manning Rangers,Jomo Cosmos,2,1,,,,,,,RSSSF,rsssf:zaf99:225,,Oct 30
-1998-99-0156,1998/99,Fase única,,18,1998-12-16,,Vaal Professionals,Moroka Swallows,1,0,,,,,,,RSSSF,rsssf:zaf99:226,,Nov 1
-1998-99-0157,1998/99,Fase única,,18,1998-12-16,,Bush Bucks,SuperSport United,2,0,,,,,,,RSSSF,rsssf:zaf99:227,,Nov 1
-1998-99-0158,1998/99,Fase única,,18,1998-12-16,,Dynamos (África do Sul),Bloemfontein Celtic,2,1,,,,,,,RSSSF,rsssf:zaf99:228,,Nov 11
-1998-99-0159,1998/99,Fase única,,18,1998-12-16,,Orlando Pirates,AmaZulu,3,1,,,,,,,RSSSF,rsssf:zaf99:229,,Jan 27
-1998-99-0160,1998/99,Fase única,,18,1998-12-16,,Wits University,Kaizer Chiefs,0,2,,,,,,,RSSSF,rsssf:zaf99:230,,Jan 27
-1998-99-0161,1998/99,Fase única,,18,1998-12-16,,Mamelodi Sundowns,Free State Stars,2,0,,,,,,,RSSSF,rsssf:zaf99:231,,Jan 27
+1998-99-0154,1998/99,Fase única,,18,1998-10-30,,Hellenic,Santos (África do Sul),1,1,,,,,,,RSSSF,rsssf:zaf99:224,,
+1998-99-0155,1998/99,Fase única,,18,1998-10-30,,Manning Rangers,Jomo Cosmos,2,1,,,,,,,RSSSF,rsssf:zaf99:225,,
+1998-99-0156,1998/99,Fase única,,18,1998-11-01,,Vaal Professionals,Moroka Swallows,1,0,,,,,,,RSSSF,rsssf:zaf99:226,,
+1998-99-0157,1998/99,Fase única,,18,1998-11-01,,Bush Bucks,SuperSport United,2,0,,,,,,,RSSSF,rsssf:zaf99:227,,
+1998-99-0158,1998/99,Fase única,,18,1998-11-11,,Dynamos (África do Sul),Bloemfontein Celtic,2,1,,,,,,,RSSSF,rsssf:zaf99:228,,
+1998-99-0159,1998/99,Fase única,,18,1999-01-27,,Orlando Pirates,AmaZulu,3,1,,,,,,,RSSSF,rsssf:zaf99:229,,
+1998-99-0160,1998/99,Fase única,,18,1999-01-27,,Wits University,Kaizer Chiefs,0,2,,,,,,,RSSSF,rsssf:zaf99:230,,
+1998-99-0161,1998/99,Fase única,,18,1999-01-27,,Mamelodi Sundowns,Free State Stars,2,0,,,,,,,RSSSF,rsssf:zaf99:231,,
 1998-99-0162,1998/99,Fase única,,18,1998-12-16,,Seven Stars,Cape Town Spurs,3,2,,,,,,,RSSSF,rsssf:zaf99:232,,
 1998-99-0163,1998/99,Fase única,,19,1998-12-18,,SuperSport United,Mamelodi Sundowns,0,0,,,,,,,RSSSF,rsssf:zaf99:235,,
 1998-99-0164,1998/99,Fase única,,19,1998-12-18,,Cape Town Spurs,Bush Bucks,2,1,,,,,,,RSSSF,rsssf:zaf99:236,,
@@ -1273,7 +1273,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0169,1998/99,Fase única,,19,1998-12-18,,AmaZulu,Seven Stars,0,2,,,,,,,RSSSF,rsssf:zaf99:241,,
 1998-99-0170,1998/99,Fase única,,19,1998-12-18,,Free State Stars,Hellenic,0,0,,,,,,,RSSSF,rsssf:zaf99:242,,
 1998-99-0171,1998/99,Fase única,,19,1998-12-18,,Jomo Cosmos,Wits University,2,0,,,,,,,RSSSF,rsssf:zaf99:243,,
-1998-99-0172,1998/99,Fase única,,20,1999-01-09,,Cape Town Spurs,Dynamos (África do Sul),0,1,,,,,,,RSSSF,rsssf:zaf99:246,,Jan 7
+1998-99-0172,1998/99,Fase única,,20,1999-01-07,,Cape Town Spurs,Dynamos (África do Sul),0,1,,,,,,,RSSSF,rsssf:zaf99:246,,
 1998-99-0173,1998/99,Fase única,,20,1999-01-09,,Kaizer Chiefs,Seven Stars,2,0,,,,,,,RSSSF,rsssf:zaf99:247,,
 1998-99-0174,1998/99,Fase única,,20,1999-01-09,,Wits University,Mamelodi Sundowns,1,2,,,,,,,RSSSF,rsssf:zaf99:248,,
 1998-99-0175,1998/99,Fase única,,20,1999-01-09,,SuperSport United,AmaZulu,2,0,,,,,,,RSSSF,rsssf:zaf99:249,,
@@ -1323,12 +1323,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0219,1998/99,Fase única,,25,1999-02-19,,Wits University,Seven Stars,0,1,,,,,,,RSSSF,rsssf:zaf99:303,,
 1998-99-0220,1998/99,Fase única,,25,1999-02-19,,Free State Stars,Cape Town Spurs,1,2,,,,,,,RSSSF,rsssf:zaf99:304,,
 1998-99-0221,1998/99,Fase única,,25,1999-02-19,,Jomo Cosmos,Moroka Swallows,0,1,,,,,,,RSSSF,rsssf:zaf99:305,,
-1998-99-0222,1998/99,Fase única,,25,1999-02-19,,Santos (África do Sul),AmaZulu,1,1,,,,,,,RSSSF,rsssf:zaf99:306,,Feb 24
-1998-99-0223,1998/99,Fase única,,25,1999-02-19,,Kaizer Chiefs,Vaal Professionals,3,1,,,,,,,RSSSF,rsssf:zaf99:307,,Mar 10
+1998-99-0222,1998/99,Fase única,,25,1999-02-24,,Santos (África do Sul),AmaZulu,1,1,,,,,,,RSSSF,rsssf:zaf99:306,,
+1998-99-0223,1998/99,Fase única,,25,1999-03-10,,Kaizer Chiefs,Vaal Professionals,3,1,,,,,,,RSSSF,rsssf:zaf99:307,,
 1998-99-0224,1998/99,Fase única,,25,1999-02-19,,Hellenic,Mamelodi Sundowns,0,2,,,,,,,RSSSF,rsssf:zaf99:308,,played later
-1998-99-0225,1998/99,Fase única,,25,1999-02-19,,Bloemfontein Celtic,Orlando Pirates,0,2,,,,,,,RSSSF,rsssf:zaf99:309,,Apr 4
-1998-99-0226,1998/99,Fase única,,26,1999-03-12,,Orlando Pirates,Wits University,0,0,,,,,,,RSSSF,rsssf:zaf99:312,,Mar 3
-1998-99-0227,1998/99,Fase única,,26,1999-03-12,,Dynamos (África do Sul),Mamelodi Sundowns,0,1,,,,,,,RSSSF,rsssf:zaf99:313,,Mar 3
+1998-99-0225,1998/99,Fase única,,25,1999-04-04,,Bloemfontein Celtic,Orlando Pirates,0,2,,,,,,,RSSSF,rsssf:zaf99:309,,
+1998-99-0226,1998/99,Fase única,,26,1999-03-03,,Orlando Pirates,Wits University,0,0,,,,,,,RSSSF,rsssf:zaf99:312,,
+1998-99-0227,1998/99,Fase única,,26,1999-03-03,,Dynamos (África do Sul),Mamelodi Sundowns,0,1,,,,,,,RSSSF,rsssf:zaf99:313,,
 1998-99-0228,1998/99,Fase única,,26,1999-03-12,,SuperSport United,Free State Stars,0,0,,,,,,,RSSSF,rsssf:zaf99:314,,
 1998-99-0229,1998/99,Fase única,,26,1999-03-12,,Cape Town Spurs,Santos (África do Sul),2,2,,,,,,,RSSSF,rsssf:zaf99:315,,
 1998-99-0230,1998/99,Fase única,,26,1999-03-12,,Vaal Professionals,Bloemfontein Celtic,0,1,,,,,,,RSSSF,rsssf:zaf99:316,,
@@ -1345,7 +1345,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0241,1998/99,Fase única,,27,1999-03-24,,Jomo Cosmos,Cape Town Spurs,2,2,,,,,,,RSSSF,rsssf:zaf99:329,,
 1998-99-0242,1998/99,Fase única,,27,1999-03-24,,Free State Stars,Dynamos (África do Sul),0,0,,,,,,,RSSSF,rsssf:zaf99:330,,
 1998-99-0243,1998/99,Fase única,,27,1999-03-24,,Manning Rangers,Orlando Pirates,0,3,,,,,,,RSSSF,rsssf:zaf99:331,,?; played later
-1998-99-0244,1998/99,Fase única,,28,1999-03-27,,Orlando Pirates,Hellenic,1,1,,,,,,,RSSSF,rsssf:zaf99:334,,Mar 10
+1998-99-0244,1998/99,Fase única,,28,1999-03-10,,Orlando Pirates,Hellenic,1,1,,,,,,,RSSSF,rsssf:zaf99:334,,
 1998-99-0245,1998/99,Fase única,,28,1999-03-27,,SuperSport United,Jomo Cosmos,0,0,,,,,,,RSSSF,rsssf:zaf99:335,,
 1998-99-0246,1998/99,Fase única,,28,1999-03-27,,Wits University,Moroka Swallows,1,1,,,,,,,RSSSF,rsssf:zaf99:336,,
 1998-99-0247,1998/99,Fase única,,28,1999-03-27,,Vaal Professionals,Manning Rangers,2,1,,,,,,,RSSSF,rsssf:zaf99:337,,
@@ -1353,7 +1353,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0249,1998/99,Fase única,,28,1999-03-27,,Free State Stars,Santos (África do Sul),1,1,,,,,,,RSSSF,rsssf:zaf99:339,,
 1998-99-0250,1998/99,Fase única,,28,1999-03-27,,AmaZulu,Bloemfontein Celtic,1,0,,,,,,,RSSSF,rsssf:zaf99:340,,
 1998-99-0251,1998/99,Fase única,,28,1999-03-27,,Cape Town Spurs,Kaizer Chiefs,4,5,,,,,,,RSSSF,rsssf:zaf99:341,,
-1998-99-0252,1998/99,Fase única,,28,1999-03-27,,Seven Stars,Mamelodi Sundowns,2,2,,,,,,,RSSSF,rsssf:zaf99:342,,Apr 3
+1998-99-0252,1998/99,Fase única,,28,1999-04-03,,Seven Stars,Mamelodi Sundowns,2,2,,,,,,,RSSSF,rsssf:zaf99:342,,
 1998-99-0253,1998/99,Fase única,,29,1999-04-09,,SuperSport United,Seven Stars,1,2,,,,,,,RSSSF,rsssf:zaf99:345,,
 1998-99-0254,1998/99,Fase única,,29,1999-04-09,,AmaZulu,Vaal Professionals,1,1,,,,,,,RSSSF,rsssf:zaf99:346,,
 1998-99-0255,1998/99,Fase única,,29,1999-04-09,,Moroka Swallows,Dynamos (África do Sul),2,0,,,,,,,RSSSF,rsssf:zaf99:347,,
@@ -1379,8 +1379,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0275,1998/99,Fase única,,31,1999-04-30,,Cape Town Spurs,Wits University,1,0,,,,,,,RSSSF,rsssf:zaf99:371,,
 1998-99-0276,1998/99,Fase única,,31,1999-04-30,,Santos (África do Sul),Jomo Cosmos,0,0,,,,,,,RSSSF,rsssf:zaf99:372,,
 1998-99-0277,1998/99,Fase única,,31,1999-04-30,,SuperSport United,Bloemfontein Celtic,2,0,,,,,,,RSSSF,rsssf:zaf99:373,,
-1998-99-0278,1998/99,Fase única,,31,1999-04-30,,Orlando Pirates,Bush Bucks,3,0,,,,,,,RSSSF,rsssf:zaf99:374,,May 5
-1998-99-0279,1998/99,Fase única,,31,1999-04-30,,Vaal Professionals,Mamelodi Sundowns,0,3,,,,,,,RSSSF,rsssf:zaf99:375,,May 30
+1998-99-0278,1998/99,Fase única,,31,1999-05-05,,Orlando Pirates,Bush Bucks,3,0,,,,,,,RSSSF,rsssf:zaf99:374,,
+1998-99-0279,1998/99,Fase única,,31,1999-05-30,,Vaal Professionals,Mamelodi Sundowns,0,3,,,,,,,RSSSF,rsssf:zaf99:375,,
 1998-99-0280,1998/99,Fase única,,32,1999-05-07,,Wits University,SuperSport United,1,1,,,,,,,RSSSF,rsssf:zaf99:378,,
 1998-99-0281,1998/99,Fase única,,32,1999-05-07,,Manning Rangers,Cape Town Spurs,1,0,,,,,,,RSSSF,rsssf:zaf99:379,,
 1998-99-0282,1998/99,Fase única,,32,1999-05-07,,Hellenic,AmaZulu,1,1,,,,,,,RSSSF,rsssf:zaf99:380,,
@@ -1388,8 +1388,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0284,1998/99,Fase única,,32,1999-05-07,,Bush Bucks,Vaal Professionals,1,0,,,,,,,RSSSF,rsssf:zaf99:382,,
 1998-99-0285,1998/99,Fase única,,32,1999-05-07,,Bloemfontein Celtic,Free State Stars,2,1,,,,,,,RSSSF,rsssf:zaf99:383,,
 1998-99-0286,1998/99,Fase única,,32,1999-05-07,,Seven Stars,Orlando Pirates,2,0,,,,,,,RSSSF,rsssf:zaf99:384,,
-1998-99-0287,1998/99,Fase única,,32,1999-05-07,,Kaizer Chiefs,Santos (África do Sul),2,1,,,,,,,RSSSF,rsssf:zaf99:385,,May 19
-1998-99-0288,1998/99,Fase única,,32,1999-05-07,,Mamelodi Sundowns,Moroka Swallows,1,0,,,,,,,RSSSF,rsssf:zaf99:386,,May 26
+1998-99-0287,1998/99,Fase única,,32,1999-05-19,,Kaizer Chiefs,Santos (África do Sul),2,1,,,,,,,RSSSF,rsssf:zaf99:385,,
+1998-99-0288,1998/99,Fase única,,32,1999-05-26,,Mamelodi Sundowns,Moroka Swallows,1,0,,,,,,,RSSSF,rsssf:zaf99:386,,
 1998-99-0289,1998/99,Fase única,,33,1999-05-14,,Cape Town Spurs,Hellenic,1,1,,,,,,,RSSSF,rsssf:zaf99:389,,
 1998-99-0290,1998/99,Fase única,,33,1999-05-14,,SuperSport United,Manning Rangers,1,1,,,,,,,RSSSF,rsssf:zaf99:390,,
 1998-99-0291,1998/99,Fase única,,33,1999-05-14,,Moroka Swallows,Bush Bucks,2,1,,,,,,,RSSSF,rsssf:zaf99:391,,
@@ -1397,17 +1397,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0293,1998/99,Fase única,,33,1999-05-14,,Santos (África do Sul),Bloemfontein Celtic,0,0,,,,,,,RSSSF,rsssf:zaf99:393,,
 1998-99-0294,1998/99,Fase única,,33,1999-05-14,,Vaal Professionals,Seven Stars,0,1,,,,,,,RSSSF,rsssf:zaf99:394,,
 1998-99-0295,1998/99,Fase única,,33,1999-05-14,,Free State Stars,Wits University,2,2,,,,,,,RSSSF,rsssf:zaf99:395,,
-1998-99-0296,1998/99,Fase única,,33,1999-05-14,,AmaZulu,Mamelodi Sundowns,1,3,,,,,,,RSSSF,rsssf:zaf99:396,,May 19
-1998-99-0297,1998/99,Fase única,,33,1999-05-14,,Orlando Pirates,Dynamos (África do Sul),3,0,,,,,,,RSSSF,rsssf:zaf99:397,,May 19
+1998-99-0296,1998/99,Fase única,,33,1999-05-19,,AmaZulu,Mamelodi Sundowns,1,3,,,,,,,RSSSF,rsssf:zaf99:396,,
+1998-99-0297,1998/99,Fase única,,33,1999-05-19,,Orlando Pirates,Dynamos (África do Sul),3,0,,,,,,,RSSSF,rsssf:zaf99:397,,
 1998-99-0298,1998/99,Fase única,,34,1999-05-21,,Manning Rangers,Free State Stars,7,2,,,,,,,RSSSF,rsssf:zaf99:400,,
 1998-99-0299,1998/99,Fase única,,34,1999-05-21,,Hellenic,SuperSport United,1,1,,,,,,,RSSSF,rsssf:zaf99:401,,
 1998-99-0300,1998/99,Fase única,,34,1999-05-21,,Orlando Pirates,Vaal Professionals,2,1,,,,,,,RSSSF,rsssf:zaf99:402,,
 1998-99-0301,1998/99,Fase única,,34,1999-05-21,,Bush Bucks,AmaZulu,4,2,,,,,,,RSSSF,rsssf:zaf99:403,,
 1998-99-0302,1998/99,Fase única,,34,1999-05-21,,Bloemfontein Celtic,Jomo Cosmos,0,1,,,,,,,RSSSF,rsssf:zaf99:404,,
 1998-99-0303,1998/99,Fase única,,34,1999-05-21,,Seven Stars,Moroka Swallows,3,1,,,,,,,RSSSF,rsssf:zaf99:405,,
-1998-99-0304,1998/99,Fase única,,34,1999-05-21,,Mamelodi Sundowns,Cape Town Spurs,2,0,,,,,,,RSSSF,rsssf:zaf99:406,,Jun 9
-1998-99-0305,1998/99,Fase única,,34,1999-05-21,,Kaizer Chiefs,Dynamos (África do Sul),5,1,,,,,,,RSSSF,rsssf:zaf99:407,,Jun 9
-1998-99-0306,1998/99,Fase única,,34,1999-05-21,,Wits University,Santos (África do Sul),2,0,,,,,,,RSSSF,rsssf:zaf99:408,,Jun 9
+1998-99-0304,1998/99,Fase única,,34,1999-06-09,,Mamelodi Sundowns,Cape Town Spurs,2,0,,,,,,,RSSSF,rsssf:zaf99:406,,
+1998-99-0305,1998/99,Fase única,,34,1999-06-09,,Kaizer Chiefs,Dynamos (África do Sul),5,1,,,,,,,RSSSF,rsssf:zaf99:407,,
+1998-99-0306,1998/99,Fase única,,34,1999-06-09,,Wits University,Santos (África do Sul),2,0,,,,,,,RSSSF,rsssf:zaf99:408,,
 1999-00-0001,1999/00,Fase única,,1,1999-07-30,,Manning Rangers,Hellenic,1,0,,,,,,,RSSSF,rsssf:zaf00:38,,
 1999-00-0002,1999/00,Fase única,,1,1999-07-30,,Santos (África do Sul),Bloemfontein Celtic,2,1,,,,,,,RSSSF,rsssf:zaf00:39,,
 1999-00-0003,1999/00,Fase única,,1,1999-07-31,,Kaizer Chiefs,AmaZulu,4,1,,,,,,,RSSSF,rsssf:zaf00:41,,

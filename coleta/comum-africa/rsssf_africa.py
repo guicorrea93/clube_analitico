@@ -185,7 +185,8 @@ def rotulo_com_data(l: str) -> tuple[str, tuple[int, int, int | None]] | None:
     [Apr 4]", "Third Place Match [Sep 3, ...]"): (rótulo, data); None se não é isso (jogo, nota)."""
     m = _ROTULO_DATA.match(l.strip())
     if not m or re.match(r"(NB|Note|N\.B\.)\b", m.group("rot")) or re.search(r"\d\s*-\s*\d|\b(awd|w/o|n/p|bt|lt)\b", m.group("rot")) \
-            or not _DATA_NO_COMECO.match(m.group("dentro")):
+            or re.search(r"\S\s{2,}-\s+\S|\S\s+-\s{2,}\S", m.group("rot")) \
+            or not _DATA_NO_COMECO.match(m.group("dentro")):   # (jogo sem placar, "Jasper United   -  Rangers  [May 24]")
         return None
     md = achar_data(m.group("dentro"))
     return (m.group("rot").strip(), md) if md else None
@@ -417,6 +418,11 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         j = _jogo(l)
         if j:
             d = fixa_data(j["data"]) if j["data"] else data
+            # nota que é só uma data ("[Apr 12]" depois do placar: o jogo refeito, o adiado) é a data do jogo; o ano sai do
+            # acerta_anos, com a edição inteira (TUN1-003)
+            if not j["data"] and j["nota"] and _linha_de_data(j["nota"]) and _DATA_NO_COMECO.match(j["nota"]) and \
+                    (md := achar_data(j["nota"])):
+                d, j["nota"] = f"{md[2] or ano:04d}-{md[0]:02d}-{md[1]:02d}", ""
             ult_jogo = Jogo(i, j["a"], j["b"], j["gm"], j["gv"], rodada, d, secao, fase, grupo, j["especial"], j["nota"], j["local"],
                             pen_m=j["pen_m"], pen_v=j["pen_v"], prorrogacao=j["prorrogacao"], texto=s)
             jogos.append(ult_jogo)
@@ -464,6 +470,26 @@ def acerta_anos(jogos: list[Jogo], ano_inicio: int, ano_fim: int, inicio: tuple[
     datados = [x for x in jogos if x.data]
     if not datados:
         return
+    try:
+        _acerta_anos(datados, ano_inicio, ano_fim, inicio, folga)
+    finally:
+        _sem_data_impossivel(datados)
+
+
+def _sem_data_impossivel(jogos: list[Jogo]) -> None:
+    """Data que não existe na página ("[Nov 31]", 29/02 fora de ano bissexto) fica sem data, com o motivo na nota: o dia
+    certo não dá para saber (o ogol preenche quando tem o jogo). ALG1-005, revisão de 03/12."""
+    for x in jogos:
+        try:
+            date.fromisoformat(x.data)
+        except ValueError:
+            aviso = f"a página da RSSSF dá a data {x.data[8:10]}/{x.data[5:7]}/{x.data[:4]}, que não existe"
+            if x.nota not in ("bt", "lt"):   # "bt"/"lt" é marca do leitor (só quem venceu), não texto
+                x.nota = f"{x.nota}; {aviso}" if x.nota else aviso
+            x.data = None
+
+
+def _acerta_anos(datados: list[Jogo], ano_inicio: int, ano_fim: int, inicio: tuple[int, int] | None, folga: int) -> None:
     if ano_inicio == ano_fim:
         for x in datados:
             x.data = f"{ano_inicio:04d}{x.data[4:]}"
@@ -581,3 +607,13 @@ def oficial(j: Jogo) -> None:
         if j.gm is None:
             j.gm, j.gv = int(m.group(1)), int(m.group(2))
         j.gm_of, j.gv_of = int(m.group(1)), int(m.group(2))
+
+
+def reposiciona_pelos_pontos(linhas: list[dict], publicados: list[int]) -> list[dict]:
+    """Linhas de uma tabela publicada, na ordem da página, e os pontos de cada uma na página. A linha que ficou com outros
+    pontos (trocada pelos números dos jogos, erro de digitação da tabela) vai para a posição dos pontos, depois das
+    empatadas; as outras ficam na ordem da página (ALG1-004, revisão de 03/12)."""
+    fica = [r for r, p in zip(linhas, publicados) if r["pts"] == p]
+    for r in [r for r, p in zip(linhas, publicados) if r["pts"] != p]:
+        fica.insert(next((i for i, x in enumerate(fica) if x["pts"] < r["pts"]), len(fica)), r)
+    return fica

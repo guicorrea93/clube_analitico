@@ -6,19 +6,19 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 | Competição | Edições | Sem jogos | Jogos | Gols c/ autor | Cartões | Clubes | Edições ok / div. | No banco | Commit | Achados abertos | Ficha |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Campeonato Egípcio | 73 (1948/49–2025/26) | 13 | 11574 | 3068 | 0 | 74 | 42 / 12 | não | 06635c89 | 6 | [egy-1](egy-1.md) |
-| Campeonato Marroquino | 110 (1915/16–2025/26) | 41 | 11736 | 13 | 0 | 100 | 35 / 20 | não | 786998de | 7 | [mar-1](mar-1.md) |
-| Campeonato Tunisiano | 109 (1907–2025/26) | 56 | 8092 | 780 | 0 | 74 | 34 / 10 | não | 786998de | 2 | [tun-1](tun-1.md) |
-| Campeonato Argelino | 64 (1962/63–2025/26) | 0 | 15210 | 3802 | 0 | 81 | 22 / 39 | sim | b09bbaa5 | 4 | [alg-1](alg-1.md) |
-| Campeonato Sul-Africano | 55 (1971–2025/26) | 22 | 8108 | 4696 | 0 | 89 | 28 / 1 | não | b7555945 | 7 | [rsa-1](rsa-1.md) |
-| Campeonato Nigeriano | 55 (1972–2025/26) | 26 | 8905 | 73 | 0 | 82 | 13 / 8 | não | bc5287a6 | 4 | [nga-1](nga-1.md) |
-| Campeonato Ganês | 65 (1958–2025/26) | 39 | 6069 | 292 | 0 | 137 | 20 / 4 | não | cd02564c | 1 | [gha-1](gha-1.md) |
-| Campeonato Camaronês | 66 (1961–2026) | 37 | 6804 | 1136 | 0 | 85 | 22 / 3 | não | e7f2bfa8 | 3 | [cmr-1](cmr-1.md) |
-| Campeonato Tanzaniano | 62 (1965–2025/26) | 32 | 5929 | 1282 | 0 | 82 | 21 / 1 | não | a22036fc | 3 | [tan-1](tan-1.md) |
-| Campeonato Angolano | 48 (1979–2025/26) | 17 | 6488 | 424 | 0 | 93 | 27 / 3 | sim | ce3dedc8 | 9 | [ang-1](ang-1.md) |
-| Campeonato da RD Congo | 63 (1964–2025/26) | 21 | 4451 | 630 | 0 | 126 | 19 / 10 | não | ce3dedc8 | 7 | [cod-1](cod-1.md) |
-| Campeonato Sudanês | 61 (1962–2026) | 35 | 4497 | 21 | 0 | 53 | 24 / 0 | não | c5fe5c56 | 6 | [sdn-1](sdn-1.md) |
-| Campeonato Maliano | 56 (1966–2025/26) | 32 | 4554 | 440 | 0 | 52 | 19 / 2 | não | 372a5ace | 3 | [mli-1](mli-1.md) |
+| Campeonato Egípcio | 73 (1948/49–2025/26) | 13 | 11574 | 3068 | 0 | 74 | 43 / 11 | não | af7cf25f | 6 | [egy-1](egy-1.md) |
+| Campeonato Marroquino | 110 (1915/16–2025/26) | 41 | 11736 | 13 | 0 | 99 | 35 / 20 | não | af7cf25f | 7 | [mar-1](mar-1.md) |
+| Campeonato Tunisiano | 109 (1907–2025/26) | 54 | 8322 | 780 | 0 | 73 | 34 / 11 | não | af7cf25f | 2 | [tun-1](tun-1.md) |
+| Campeonato Argelino | 64 (1962/63–2025/26) | 0 | 15226 | 3802 | 0 | 81 | 22 / 39 | sim | af7cf25f | 4 | [alg-1](alg-1.md) |
+| Campeonato Sul-Africano | 55 (1971–2025/26) | 22 | 8108 | 4696 | 0 | 89 | 28 / 1 | não | af7cf25f | 7 | [rsa-1](rsa-1.md) |
+| Campeonato Nigeriano | 55 (1972–2025/26) | 26 | 8905 | 73 | 0 | 82 | 13 / 8 | não | af7cf25f | 4 | [nga-1](nga-1.md) |
+| Campeonato Ganês | 65 (1958–2025/26) | 39 | 6069 | 292 | 0 | 137 | 20 / 4 | não | af7cf25f | 1 | [gha-1](gha-1.md) |
+| Campeonato Camaronês | 66 (1961–2026) | 37 | 6804 | 1136 | 0 | 85 | 22 / 3 | não | af7cf25f | 3 | [cmr-1](cmr-1.md) |
+| Campeonato Tanzaniano | 62 (1965–2025/26) | 32 | 5929 | 1282 | 0 | 82 | 21 / 1 | não | af7cf25f | 3 | [tan-1](tan-1.md) |
+| Campeonato Angolano | 48 (1979–2025/26) | 17 | 6488 | 424 | 0 | 93 | 27 / 3 | sim | af7cf25f | 9 | [ang-1](ang-1.md) |
+| Campeonato da RD Congo | 63 (1964–2025/26) | 21 | 4451 | 630 | 0 | 126 | 19 / 10 | não | af7cf25f | 7 | [cod-1](cod-1.md) |
+| Campeonato Sudanês | 61 (1962–2026) | 35 | 4497 | 21 | 0 | 53 | 24 / 0 | não | af7cf25f | 6 | [sdn-1](sdn-1.md) |
+| Campeonato Maliano | 56 (1966–2025/26) | 32 | 4554 | 440 | 0 | 52 | 19 / 2 | não | af7cf25f | 3 | [mli-1](mli-1.md) |
 
 ## Pendências de todas as competições
 
@@ -34,7 +34,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **mar-1:** Identidade a conferir: Racing Casablanca (colonial) = Racing AC = ADM Casablanca (como a RSSSF conta); AS Salé = SA Salé = Sporting Salé; JS Massira = Forces Auxiliaires (a página de 1994/95 diz que o clube mudou para El Ayoun); "ASM" (1957/58) sem nome completo; "US Casablanca" = USA Casablanca.
 - **mar-1:** 1946/47: campeão USA Casablanca (página da temporada e Wikipédia); a lista de campeões da RSSSF põe a US Marocaine (erro da lista; avisar a RSSSF?).
 - **tun-1:** Era colonial (1907 a 1954/55): só 9 anos têm jogos na RSSSF, e só a final ou o mata-mata (1949/50: os resultados conhecidos); os outros, só o campeão. 1951/52 (abandonado) tem só a tabela do abandono. Fonte que resolveria: os jornais da época (La Dépêche tunisienne, Le Petit Matin) na Gallica (BnF).
-- **tun-1:** 1955/56 a 1995/96: só a tabela final (lista de tabelas finais da RSSSF), fora os anos da tabela de confrontos (1968/69, 1970/71, 1977/78, 1980/81, 1982/83 e 1987/88 a 1995/96), que não têm data nem rodada. O ogol só tem jogos de 2005/06 em diante.
+- **tun-1:** 1955/56 a 1995/96: só a tabela final (lista de tabelas finais da RSSSF), fora os anos da tabela de confrontos (1968/69, 1970/71, 1977/78, 1980/81, 1982/83 e 1987/88 a 1995/96), que não têm data nem rodada, 1962/63 (tabela de resultados da Wikipédia fr, que cita o kawarji.com; D-61) e 1986/87 (resultados das rodadas 13 a 26 da RSSSF). O ogol só tem jogos de 2005/06 em diante.
+- **tun-1:** Wikipédia fr com a tabela de resultados e sem fonte que se confira (ficam só com a tabela final, pela leitura estrita da D-61, 10/12): 1981/82, 1983/84, 1984/85 e 1985/86 citam páginas da RSSSF que não existem (tun82, tun84, tun85, tun86 dão 404); 1955/56 e 1956/57 não citam fonte; 1986/87 cita a tun87, que só tem as rodadas 13 a 26.
 - **tun-1:** Tabelas de confrontos que não fecham com a tabela final da página: um par de jogos em 1968/69, 1977/78, 1980/81, 1982/83, 1987/88 a 1990/91 e 1993/94; 1994/95 em 13 dos 14 clubes. Sem terceira fonte; nenhum placar mudado (jogo provável no relatório).
 - **tun-1:** Autores dos gols quase só em 2004/05 e 2010/11 (a RSSSF da Tunísia quase não traz) e nenhum cartão. Fonte que resolveria: o ogol jogo a jogo (2005/06 em diante).
 - **tun-1:** Identidade a conferir: Railway Sports de Sfax (colonial) = Sfax Railways Sports; US Ferryville = USM Bourguiba; Olympique Tunis = US Musulmane Olympique; "ES" de 1949/50 lido como Espérance de Tunis.

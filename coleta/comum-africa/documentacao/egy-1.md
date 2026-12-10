@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 73, de 1948/49 a 2025/26; 13 sem jogos.
-- **Jogos:** 11574 (11573 com placar); **gols:** 24475; **gols com autor:** 3068 (13%); **cartões:** 0.
-- **Clubes:** 74; **artilheiros:** 58 edições com artilheiro (58 linhas, com empates).
+- **Jogos:** 11574 (11573 com placar); **gols:** 24477; **gols com autor:** 3068 (13%); **cartões:** 0.
+- **Clubes:** 74; **artilheiros:** 58 edições com artilheiro (64 linhas, com empates).
 - **Classificação final:** 70 edições; **tabelas publicadas guardadas para conferência:** 1083 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 06635c89.
+- **No banco:** ainda não; **último commit do pacote:** af7cf25f.
 - **Observação da competição:** 1ª divisão egípcia (Egyptian Premier League) de 1948/49, a primeira liga nacional, a 2025/26. Sem as temporadas não disputadas (1951/52 e 1967/68 a 1970/71); as não terminadas (1954/55, 1971/72, 1973/74, 1989/90, 2011/12 e 2012/13) entram sem campeão. Sem a Copa do Egito, a Liga do Cairo e o campeonato da U.I.S.S.E. (1913-1914), que a federação não reconhece.
 
 ## 2. Edições, fontes e regras
@@ -52,8 +52,8 @@ ficam de fora, como os "Known Results" do par-1) e o ogol não tem jogos: a edi�
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 42.
-- **Edições com alguma tabela divergente** (12; motivo no relatório, na edição): 1964/65, 1965/66, 1966/67, 1974/75, 1977/78, 1979/80, 1980/81, 1991/92, 1992/93, 1994/95, 1996/97, 2010/11.
+- **Edições em que todas as tabelas fecham com os jogos:** 43.
+- **Edições com alguma tabela divergente** (11; motivo no relatório, na edição): 1964/65, 1965/66, 1966/67, 1974/75, 1977/78, 1979/80, 1980/81, 1991/92, 1992/93, 1994/95, 1996/97.
 - **Edições sem tabela para conferir** (19): 1948/49, 1949/50, 1950/51, 1952/53, 1953/54, 1954/55, 1955/56, 1956/57, 1957/58, 1958/59, 1959/60, 1960/61, 1961/62, 1962/63, 1963/64, 1971/72, 1973/74, 1975/76, 1989/90.
 - **Edições com menos jogos que o esperado:** 1992/93 (181 de 182).
 
@@ -325,8 +325,16 @@ Registradas em `coleta/egy-1/explicacoes.py`; cada uma também aparece no relat�
 
 - **egy94 · 27:** «13.Marrekh       26  2 14  9» → «13.Marrekh       26  3 14  9»: a linha soma 25 jogos e não era lida; com 3 vitórias fecha os 26 jogos e os 20 pontos (2 por vitória em 1993/94), como os jogos do ogol e a tabela da Wikipédia em inglês (a fr diz 2-14-10, que dá 18 pontos) (EGY1-003)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 8)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 16)
 
+- **2010/11 · ogol:1277607:** [gm = 1, gv = 0, nota = a Wikipédia en (matriz de resultados) e o transfermarkt dão Haras El-Hodoud 1-0 Wadi Degla; o ogol dá Wadi Degla 0-1 Haras El-Hodoud (mando trocado), m = Haras El-Hodoud, v = Wadi Degla] a Wikipédia en (matriz de resultados) e o transfermarkt dão 1-0; o ogol dá Wadi Degla 0-1 Haras El-Hodoud (mando trocado)
+- **2010/11 · ogol:1277727:** [gm = 0, gv = 5, nota = a Wikipédia en (matriz de resultados) e o transfermarkt dão Wadi Degla 0-5 Haras El-Hodoud; o ogol dá Haras El-Hodoud 5-0 Wadi Degla (mando trocado), m = Wadi Degla, v = Haras El-Hodoud] a Wikipédia en (matriz de resultados) e o transfermarkt dão 0-5; o ogol dá Haras El-Hodoud 5-0 Wadi Degla (mando trocado)
+- **2010/11 · ogol:1277621:** [gm = 2, gv = 1, nota = a Wikipédia en (matriz de resultados) e o transfermarkt dão 2-1; o ogol dá 2-0] a Wikipédia en (matriz de resultados) e o transfermarkt dão 2-1; o ogol dá 2-0
+- **2010/11 · ogol:1277678:** [gm = 3, gv = 1, nota = a Wikipédia en (matriz de resultados) e o transfermarkt dão 3-1; o ogol dá 2-1] a Wikipédia en (matriz de resultados) e o transfermarkt dão 3-1; o ogol dá 2-1
+- **2010/11 · ogol:1277675:** [gm = 1, gv = 1, nota = a Wikipédia en (matriz de resultados) e o transfermarkt dão 1-1; o ogol dá 1-0] a Wikipédia en (matriz de resultados) e o transfermarkt dão 1-1; o ogol dá 1-0
+- **2010/11 · ogol:1277699:** [gm = 0, gv = 2, nota = a Wikipédia en (matriz de resultados) e o transfermarkt dão 0-2; o ogol dá 1-2] a Wikipédia en (matriz de resultados) e o transfermarkt dão 0-2; o ogol dá 1-2
+- **2010/11 · ogol:1277662:** [gm = 1, gv = 1, nota = a Wikipédia en (matriz de resultados) e o transfermarkt dão Wadi Degla 1-1 Misr Lel Makkasa; o ogol dá Wadi Degla 1-1 Al-Mokawloon Al-Arab, m = Wadi Degla, v = Misr Lel Makkasa] a Wikipédia en (matriz de resultados) e o transfermarkt dão 1-1; o ogol dá Wadi Degla 1-1 Al-Mokawloon Al-Arab
+- **2010/11 · ogol:1277660:** [gm = 1, gv = 1, nota = a Wikipédia en (matriz de resultados) e o transfermarkt dão El-Entag El-Harby 1-1 Al-Mokawloon Al-Arab; o ogol dá El-Entag El-Harby 1-1 Misr Lel Makkasa, m = El-Entag El-Harby, v = Al-Mokawloon Al-Arab] a Wikipédia en (matriz de resultados) e o transfermarkt dão 1-1; o ogol dá El-Entag El-Harby 1-1 Misr Lel Makkasa
 - **1948/49 · egy49:43:** [data = None] desempate do 2º lugar sem data na página (a data lida era a da rodada de cima)
 - **2023/24 · egy2024:479:** [descartado] Pyramids x Smouha (28/6/2025) foi interrompido aos 50' com 1-1 (incêndio no estádio) e completado em 2/7: fica só a linha da continuação, com o placar final
 - **2023/24 · egy2024:485:** [nota = interrompido aos 50' com 1-1 em 28/6/2025 (incêndio no estádio); os 40 minutos que faltavam foram jogados em 2/7/2025] a página escreve o jogo em duas linhas (interrupção e continuação)

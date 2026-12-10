@@ -3,7 +3,7 @@ Al-Ahly,Cairo,Cairo,EGY,ogol:Al-Ahly:1964-2025|rsssf:Ahli:2006|rsssf:Ahly:1957-2
 Al-Ittihad de Alexandria,Alexandria,Alexandria,EGY,ogol:Ittihad Alexandria:1964-2025|rsssf:Al Ittihad:1991-1992|rsssf:Al Ittihad (Alexandria):1994-1995|rsssf:Al-Ittihad:1990-2000|rsssf:Al-Ittihad (Alexandria):2016-2025|rsssf:Itt Alex:1997|rsssf:Ittihad:1948-2024|rsssf:Ittihad (Alexandria):1999-2015|rsssf:Ittihad Alexandria:1997
 Al-Ittihad de Suez,Suez,Suez,EGY,ogol:Suez Club:1965|rsssf:Ittihad Suez:1955-1965
 Al-Masry,Port Said,Port Said,EGY,ogol:Al-Masry:1964-2025|rsssf:Al Masri:1991-1995|rsssf:Al Masry:1997-1998|rsssf:Al Masry (Port Said):2000-2002|rsssf:Al-Masry (Port Said):1999-2025|rsssf:Masry:1948-2024
-Al-Mokawloon Al-Arab,Cairo,Cairo,EGY,ogol:El Mokawloon:1978-2025|rsssf:Al Mokaoulun:1991-1995|rsssf:Al-Mokaoulun:1990|rsssf:Mokawleen:2005-2007|rsssf:Mokawloon:1978-2023|rsssf:Mokawloon al-Arab (Cairo):1999-2025
+Al-Mokawloon Al-Arab,Cairo,Cairo,EGY,ogol:El Mokawloon:1978-2025|ogol:Misr Lel Makkasa:2010|rsssf:Al Mokaoulun:1991-1995|rsssf:Al-Mokaoulun:1990|rsssf:Mokawleen:2005-2007|rsssf:Mokawloon:1978-2023|rsssf:Mokawloon al-Arab (Cairo):1999-2025
 Al-Nasr Lel Taadin,,,EGY,rsssf:Al-Nasr Taadeen:2016|rsssf:Nasr Taadeen:2016
 Al-Nasr do Cairo,Cairo,Cairo,EGY,ogol:Al Nasr SC:2014-2017|rsssf:Al-Nasr (Cairo):2014-2017|rsssf:Nasr:2014-2017
 Al-Raja,Matruh,Marsa Matruh,EGY,ogol:Al-Raja:2013-2017|rsssf:Razjah:2013-2017
@@ -42,13 +42,13 @@ Ghazl El-Mahalla,Gharbia,El-Mahalla El-Kubra,EGY,ogol:Ghazl Mehalla:1964-2025|rs
 Ghazl El-Suez,Suez,Suez,EGY,ogol:Ghazl Suez:1997-2001|rsssf:G Suez:2001|rsssf:Ghazl Al-Suez:2001|rsssf:Ghazl Suez:1997
 Goldy,Faiyum,Faiyum,EGY,rsssf:Goldy:2001-2002|rsssf:Goldy (Fayoom):2001-2002|rsssf:Ma'aden:1999-2000|rsssf:Ma'aden (Fayoom):1999-2000
 Gomhoriat Shebin,Menofia,Shebin El-Kom,EGY,ogol:Gomhoreyat Shebin:1989-1996|rsssf:Gomhuriat Shebin:1990-1992|rsssf:Shebeen:1993|rsssf:Shebin:1996|rsssf:Shebin Al Kom:1994-1995
-Haras El-Hodoud,Alexandria,Alexandria,EGY,ogol:Haras El-Hodood:1964-2025|rsssf:H Hodoud:2002-2006|rsssf:Haras Al-Hodoud (Alexandria):2002|rsssf:Haras Hodoud:2007-2024|rsssf:Haras al-Hodoud (Alexandria):2003-2025|rsssf:Sawahel:1963-1964
+Haras El-Hodoud,Alexandria,Alexandria,EGY,ogol:Haras El-Hodood:1964-2025|ogol:Wadi Degla:2010|rsssf:H Hodoud:2002-2006|rsssf:Haras Al-Hodoud (Alexandria):2002|rsssf:Haras Hodoud:2007-2024|rsssf:Haras al-Hodoud (Alexandria):2003-2025|rsssf:Sawahel:1963-1964
 Ismaily,Ismailia,Ismailia,EGY,ogol:Ismaily:1964-2025|rsssf:Al Ismaili:1991-1995|rsssf:Ismaili:2000|rsssf:Ismaily:1948-2024|rsssf:Ismaily (Ismailiya):1999-2025
 Ittihad El-Shorta,Cairo,Cairo,EGY,ogol:El-Shorta:2008-2015|rsssf:Al-Shourta:1975|rsssf:Ittihad Al-Shorta:2008-2015|rsssf:Shorta:2008-2015
 Kafr El-Sheikh,Kafr El-Sheikh,Kafr El-Sheikh,EGY,ogol:Kafr El-Shaikh:1976|rsssf:Kafr El-Shaikh:1975-1976
 Kahraba Ismailia,Ismailia,Ismailia,EGY,ogol:Kahrabaa Ismailia:2025|rsssf:Kahraba Ismailia:2025
 Maleyat Kafr El-Zayat,Gharbia,Kafr El-Zayat,EGY,rsssf:Maleyat Kafr El-Zayat:1957-1963
-Misr Lel Makkasa,Faiyum,Faiyum,EGY,ogol:Misr Lel Makkasa:2010-2021|rsssf:Misr Al-Maqasah:2010-2016|rsssf:Misr Maqasah:2012-2021|rsssf:Misr al-Maqasah:2017-2021
+Misr Lel Makkasa,Faiyum,Faiyum,EGY,ogol:El Mokawloon:2010|ogol:Misr Lel Makkasa:2010-2021|rsssf:Misr Al-Maqasah:2010-2016|rsssf:Misr Maqasah:2012-2021|rsssf:Misr al-Maqasah:2017-2021
 Modern Sport,Cairo,Cairo,EGY,ogol:Future FC:2021-2023|ogol:Modern Sport:2024-2025|rsssf:Future:2021-2022|rsssf:Future SC (Cairo):2021-2022|rsssf:Modern Future:2023|rsssf:Modern Sport:2023-2024|rsssf:Modern Sport FC (Cairo):2023-2025
 Naseeg Helwan,Cairo,Cairo,EGY,ogol:Naseeg Helwan:1987|rsssf:Helwan Textiles:1987
 National Bank of Egypt,Cairo,Cairo,EGY,ogol:Bank Al Ahly:2020-2025|rsssf:National Bank:2020-2025
@@ -69,7 +69,7 @@ Telecom Egypt,Cairo,Cairo,EGY,ogol:Telecom Egypt SC:2007-2008|rsssf:Itesalat:200
 Telephonat Beni Suef,Beni Suef,Beni Suef,EGY,ogol:Bani Ebeid:2011|ogol:Tele Beni Sueff:2012-2013|rsssf:Telefonad BS:2012-2013|rsssf:Telefonad Beni Suef:2011-2013
 Teram,Alexandria,Alexandria,EGY,rsssf:Teram:1948-1963
 Tersana,Gizé,Gizé,EGY,ogol:Tersana:1964-2008|rsssf:Al Tersana:2000|rsssf:Al Tersana (Cairo):2002|rsssf:Al-Tersana (Cairo):2001-2008|rsssf:Arsenal:1991|rsssf:Tersana:1948-2008
-Wadi Degla,Cairo,Cairo,EGY,ogol:Wadi Degla:2010-2025|rsssf:Wadi Degla:2010-2025
+Wadi Degla,Cairo,Cairo,EGY,ogol:Haras El-Hodood:2010|ogol:Wadi Degla:2010-2025|rsssf:Wadi Degla:2010-2025
 Younan,Alexandria,Alexandria,EGY,rsssf:Younan:1948|rsssf:Younan (Alexandria):1948-1949
 ZED,Cairo,Cairo,EGY,ogol:FC Masr:2019|ogol:ZED FC:2023-2025|rsssf:FC Masr (Cairo):2019|rsssf:Masr:2019|rsssf:ZED:2023-2024|rsssf:ZED FC:2023-2025
 Zamalek,Gizé,Gizé,EGY,ogol:Zamalek SC:1964-2025|rsssf:Farouk:1948|rsssf:Farouk Club:1948-1950|rsssf:Zamalek:1952-2024|rsssf:Zamalek (Cairo):1999-2025

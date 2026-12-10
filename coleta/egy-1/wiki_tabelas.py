@@ -103,16 +103,27 @@ def artilheiros() -> dict[str, list[tuple[str, str, int]]]:
     """Artigo da liga, tabela de artilheiros: temporada -> [(jogador, clube como na Wikipédia, gols)]."""
     t = arquivo("liga").read_text(encoding="utf-8")
     saida: dict[str, list] = {}
+    resto = 0           # linhas de continuação do rowspan (co-artilheiro: só jogador e clube; temporada e gols da de cima)
+    cima: tuple[str, int] | None = None
     for r in t.split("\n|-"):
         if "flagicon" not in r:
             continue
         cel = [c for c in re.split(r"\n\||\|\|", r) if c.strip()]
+        if resto and cima and len(cel) == 2:
+            resto -= 1
+            jog, clu = _limpa(cel[0]), _limpa(cel[1])
+            if jog:
+                saida.setdefault(cima[0], []).append((jog, clu, cima[1]))
+            continue
+        resto = 0
         if len(cel) < 4 or not (temp := _temporada(cel[0])) or "Egyptian Premier League" not in cel[0]:
             continue
         jog, clu = _limpa(cel[1]), _limpa(cel[2])
         gols = re.search(r"(\d+)\s*$", _limpa(cel[3]))
         if jog and gols:
             saida.setdefault(temp, []).append((jog, clu, int(gols.group(1))))
+            if (m := re.search(r'rowspan="?(\d+)', cel[0])) and "rowspan" in cel[3]:
+                resto, cima = int(m.group(1)) - 1, (temp, int(gols.group(1)))
     return saida
 
 

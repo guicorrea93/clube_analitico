@@ -5,13 +5,15 @@ Regras do guia internacional (docs/agentes-internacionais-COMECE-AQUI.md, seçã
 - o mesmo clube com outro nome é um só, com o nome atual; os nomes antigos ficam no nomes_fonte:
   - Racing Casablanca (era colonial), Racing Athletic Club (RAC) e ADM Casablanca (Association des Douanes Marocaines,
     1968-1972) são um clube só, como a RSSSF conta os títulos ("3 Racing (ADM) Casablanca");
+  - o Racing Club Marocain (1915-1923) é o mesmo Racing Casablanca: a Wikipédia fr do Racing AC diz "fondé en 1915 sous
+    le nom de Racing Club Marocain" (decisão D-66 a do Guilherme, 09/12/2026; os dois nomes nunca aparecem na mesma
+    temporada);
   - US Safi (colonial) = Union Sportive de Safi (1957/58); AS Tanger-Fès (colonial) = Association Sportive de Tanger-Fès
     (1957/58); Stade Marocain (Rabat) é o mesmo antes e depois de 1956;
   - AS Salé = SA Salé = Sporting Salé (as três grafias nunca aparecem juntas);
   - Tihad Athletic Sport = TAS Casablanca = Tihad Sportif;
 - clubes diferentes com nome parecido ficam separados: o Olympique Casablanca da era colonial (ligas de 1939 a 1945) e o
-  Olympique de Casablanca (OC, campeão de 1993/94, fundido ao Raja em 1995); o Racing Club Marocain (1915-1922) e o Racing
-  Casablanca; a Union Athlétique de Kénitra (1915-1931) e o KAC Kénitra; o US Safi e o Olympic Safi.
+  Olympique de Casablanca (OC, campeão de 1993/94, fundido ao Raja em 1995); a Union Athlétique de Kénitra (1915-1931) e o KAC Kénitra; o US Safi e o Olympic Safi.
 - siglas e nomes curtos dos anos 1990 ("Fes", "Raja", "KAC", "Marrakesh") resolvem pelo clube da 1ª divisão do ano: "KAC"
   sozinho é o Kénitra e "KACM" o Kawkab de Marrakech.
 
@@ -39,7 +41,7 @@ KEN = ("Kénitra", "Rabat-Salé-Kénitra")
 CLUBES: dict[str, tuple[str, str]] = {
     # Casablanca
     "Wydad Casablanca": CAS, "Raja Casablanca": CAS, "Racing Casablanca": CAS, "US Marocaine": CAS, "USA Casablanca": CAS,
-    "CA Marocain": CAS, "Racing Club Marocain": CAS, "Club Sportif Colonial": CAS, "ASPTT Casablanca": CAS, "Roches Noires": CAS,
+    "CA Marocain": CAS, "Club Sportif Colonial": CAS, "ASPTT Casablanca": CAS, "Roches Noires": CAS,
     "Ideal Casablanca": CAS, "AS Casablanca": CAS, "Olympique Casablanca": CAS, "Racing Universitaire": CAS,
     "Moghreb Casablanca": CAS, "Cheminots Casablanca": CAS, "TAS Casablanca": CAS, "EJS Casablanca": CAS, "Quartier Industriel": CAS,
     "ASCOM": CAS, "ASM": ("", ""), "Olympique de Casablanca": CAS, "CLAS Casablanca": CAS, "Rachad Bernoussi": CAS, "IS Casablanca": CAS,
@@ -118,7 +120,7 @@ REGRAS: list[tuple[str, str, int, int]] = [
      "JS Massira", 1975, 2100),
     (r"(izk|iz khemisset|ittihad (zemmouri )?(de )?khemisset|i khemisset|khemisset$|izk khemisset|cmk khemisset)", "IZ Khémisset", 1940, 2100),
     (r"(ejs|ejsc|esjc|etoile jeunesse|etoile casablanca|etoile de casablanca)", "EJS Casablanca", 1940, 2100),
-    (r"(adm|association des douanes|racing athletic|rac|racing ac|racing casablanca|racing$)", "Racing Casablanca", 1917, 2100),
+    (r"(adm|association des douanes|racing athletic|rac|racing ac|racing casablanca|racing$)", "Racing Casablanca", 1915, 2100),
     (r"(cr al hoceima|chabab rif|al hoceima)", "Chabab Rif Hoceima", 1950, 2100),
     (r"(chabab )?kasba?h? tadla", "Chabab Kasba Tadla", 1950, 2100),
     (r"ca khenifra|chabab atlas", "CA Khénifra", 1950, 2100),
@@ -158,7 +160,7 @@ REGRAS: list[tuple[str, str, int, int]] = [
     # mata-mata como "USA Casablanca"; em 1935/36 a tabela diz "US Casablanca" e os jogos "USA Casablanca"
     (r"(usa casablanca|us athletique|usa$|us casablanca)", "USA Casablanca", 1915, 1960),
     (r"(ca marocain|club athletique marocain|ca casablanca)", "CA Marocain", 1915, 1930),
-    (r"(rc marocain|rc maroquin|racing club marocain|racing cm)", "Racing Club Marocain", 1915, 1925),
+    (r"(rc marocain|rc maroquin|racing club marocain|racing cm)", "Racing Casablanca", 1915, 1925),   # D-66 a
     (r"club sportif colonial", "Club Sportif Colonial", 1915, 1930),
     # (o título de 1923/24, "Olympique Marocaine (Casablanca)" na lista da RSSSF, entra na conta dos 6 do Olympique Marocain)
     (r"olympique marocaine?( rabat| casablanca)?$", "Olympique Marocain", 1915, 1960),

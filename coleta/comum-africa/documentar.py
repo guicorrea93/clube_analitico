@@ -70,8 +70,12 @@ PENDENCIAS: dict[str, list[str]] = {
         "conhecidos); os outros, só o campeão. 1951/52 (abandonado) tem só a tabela do abandono. Fonte que resolveria: os "
         "jornais da época (La Dépêche tunisienne, Le Petit Matin) na Gallica (BnF).",
         "1955/56 a 1995/96: só a tabela final (lista de tabelas finais da RSSSF), fora os anos da tabela de confrontos "
-        "(1968/69, 1970/71, 1977/78, 1980/81, 1982/83 e 1987/88 a 1995/96), que não têm data nem rodada. O ogol só tem jogos "
-        "de 2005/06 em diante.",
+        "(1968/69, 1970/71, 1977/78, 1980/81, 1982/83 e 1987/88 a 1995/96), que não têm data nem rodada, 1962/63 (tabela de "
+        "resultados da Wikipédia fr, que cita o kawarji.com; D-61) e 1986/87 (resultados das rodadas 13 a 26 da RSSSF). O "
+        "ogol só tem jogos de 2005/06 em diante.",
+        "Wikipédia fr com a tabela de resultados e sem fonte que se confira (ficam só com a tabela final, pela leitura estrita da D-61, 10/12): 1981/82, 1983/84, "
+        "1984/85 e 1985/86 citam páginas da RSSSF que não existem (tun82, tun84, tun85, tun86 dão 404); 1955/56 e 1956/57 "
+        "não citam fonte; 1986/87 cita a tun87, que só tem as rodadas 13 a 26.",
         "Tabelas de confrontos que não fecham com a tabela final da página: um par de jogos em 1968/69, 1977/78, 1980/81, "
         "1982/83, 1987/88 a 1990/91 e 1993/94; 1994/95 em 13 dos 14 clubes. Sem terceira fonte; nenhum placar mudado (jogo "
         "provável no relatório).",

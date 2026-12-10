@@ -59,7 +59,7 @@ Gerado por `python coleta/tun-1/importar.py`. Pacote em `data/coleta/tun-1/pacot
 | 1959/60 | 13 | 0 (0) | 0 | 0 | 0 / 0 | Espérance de Tunis | sem jogos (só a tabela final) |
 | 1960/61 | 11 | 0 (0) | 0 | 0 | 0 / 0 | Stade Tunisien | sem jogos (só a tabela final) |
 | 1961/62 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Stade Tunisien | sem jogos (só a tabela final) |
-| 1962/63 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Étoile du Sahel | sem jogos (só a tabela final) |
+| 1962/63 | 12 | 132 (132) | 360 | 0 | 0 / 1 | Étoile du Sahel | pontos corridos (aviso: jogos da Wikipédia fr, sem data; a RSSSF só tem a tabela final) |
 | 1963/64 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Club Africain | sem jogos (só a tabela final) |
 | 1964/65 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Stade Tunisien | sem jogos (só a tabela final) |
 | 1965/66 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Étoile du Sahel | sem jogos (só a tabela final) |
@@ -83,7 +83,7 @@ Gerado por `python coleta/tun-1/importar.py`. Pacote em `data/coleta/tun-1/pacot
 | 1983/84 | 14 | 0 (0) | 0 | 0 | 0 / 0 | CA Bizertin | sem jogos (só a tabela final) |
 | 1984/85 | 14 | 0 (0) | 0 | 0 | 0 / 0 | Espérance de Tunis | sem jogos (só a tabela final) |
 | 1985/86 | 14 | 0 (0) | 0 | 0 | 0 / 0 | Étoile du Sahel | sem jogos (só a tabela final) |
-| 1986/87 | 14 | 0 (0) | 0 | 0 | 0 / 0 | Étoile du Sahel | sem jogos (só a tabela final) |
+| 1986/87 | 14 | 98 (98) | 195 | 0 | 0 / 0 | Étoile du Sahel | jogos incompletos (a RSSSF só tem os resultados das rodadas 13 a 26) |
 | 1987/88 | 14 | 182 (182) | 358 | 0 | 0 / 1 | Espérance de Tunis | pontos corridos |
 | 1988/89 | 14 | 182 (182) | 391 | 0 | 0 / 1 | Espérance de Tunis | pontos corridos |
 | 1989/90 | 14 | 181 (182) | 371 | 0 | 0 / 1 | Club Africain | pontos corridos |
@@ -312,7 +312,12 @@ Gerado por `python coleta/tun-1/importar.py`. Pacote em `data/coleta/tun-1/pacot
 
 ### 1962/63
 
-- a RSSSF traz só a tabela final (lista de tabelas finais)
+- jogos da Wikipédia fr (tabela de resultados, que cita o kawarji.com), sem data e sem rodada
+- tabela publicada x jogos — tunhist:188: Stade Tunisien tabela [22, 12, 3, 7, 33, 21] jogos [22, 11, 4, 7, 32, 21] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — tunhist:188: CS Sfaxien tabela [22, 8, 9, 5, 30, 25] jogos [22, 8, 9, 5, 29, 24] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — tunhist:188: US Monastir tabela [22, 5, 10, 7, 28, 34] jogos [22, 5, 9, 8, 28, 36] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — tunhist:188: Stade Gabésien tabela [22, 2, 3, 17, 19, 51] jogos [22, 2, 4, 16, 19, 50] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- provável jogo da diferença: Stade Gabésien 1-1 Stade Tunisien (None, frwiki:fr_1962-63:11:1); com 1-2 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
 
 ### 1963/64
 
@@ -431,7 +436,8 @@ Gerado por `python coleta/tun-1/importar.py`. Pacote em `data/coleta/tun-1/pacot
 
 ### 1986/87
 
-- a RSSSF traz só a tabela final (lista de tabelas finais)
+- jogos incompletos (a RSSSF só tem os resultados das rodadas 13 a 26)
+- a RSSSF traz a tabela final e os resultados das rodadas 13 a 26
 
 ### 1987/88
 

@@ -30,7 +30,7 @@ from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
 from explicacoes import EXPLICACOES  # noqa: E402
 from ler_rsssf import campeoes, parcial  # noqa: E402
-from rsssf_africa import chave  # noqa: E402
+from rsssf_africa import chave, reposiciona_pelos_pontos  # noqa: E402
 
 # ordem das fases (quanto maior, mais longe o clube chegou)
 NIVEL_FASE = {"": 0, "Eliminatórias": 1, "Grupo do rebaixamento": 0, "Desempate do rebaixamento": 0, "Desempate do 2º lugar": 1,
@@ -162,10 +162,13 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                 "fonte": fonte}
 
     for tb in partes:
+        da, pub = [], []
         for r in tb["linhas"]:
             if r["clube"] and r["clube"] not in vistos:
                 vistos.add(r["clube"])
-                linhas.append(da_tabela(r, tb))
+                da.append(da_tabela(r, tb))
+                pub.append(r["pts"])
+        linhas.extend(reposiciona_pelos_pontos(da, pub))   # linha com os números dos jogos: posição dos pontos
     # clubes que faltam: das outras tabelas (grupos), pela posição no grupo e pelos pontos
     fim = [por_id[k] for k in TABELAS_FIM.get(e.temporada, []) if k in por_id]
     do_fim = {r["clube"] for tb in fim for r in tb["linhas"]}
