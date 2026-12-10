@@ -85,7 +85,7 @@ def _edicao(t: str) -> Edicao:
     a1 = a0 + 1 if "/" in t else a0
     pg = _PAG.get(t, "")
     return Edicao(t, a0, a1, [(pg, 0, None)] if pg else [], "Sudan Premier League" if a0 >= 1992 else
-                  "Championnat du Soudan (Shield)")
+                  "Campeonato Sudanês (Shield)")   # (SDN1-006: em português, não em francês)
 
 
 EDICOES: list[Edicao] = [_edicao(t) for t in _LISTA]

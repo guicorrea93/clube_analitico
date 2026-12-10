@@ -131,17 +131,18 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1966 a 1968: mata-mata + fase final
 - 1969 a 1970: temporada não terminada
 - 1971 a 1972/73: mata-mata
-- 1973: sem jogos (só o campeão)
+- 1973: sem jogos (só o campeão e o vice)
 - 1974: mata-mata
-- 1975 a 1983: sem jogos (só o campeão)
+- 1975 a 1983: sem jogos (só o campeão e o vice)
 - 1984: mata-mata
-- 1985 a 1987: sem jogos (só o campeão)
+- 1985 a 1987: sem jogos (só o campeão e o vice)
 - 1988: mata-mata
-- 1989: sem jogos (só o campeão)
+- 1989: sem jogos (só o campeão e o vice)
 - 1990: sem jogos (só a classificação incompleta)
-- 1991 a 1993: sem jogos (só o campeão)
+- 1991: sem jogos (só o campeão)
+- 1992 a 1993: sem jogos (só o campeão e o vice)
 - 1994: mata-mata
-- 1995 a 1996: sem jogos (só o campeão)
+- 1995 a 1996: sem jogos (só o campeão e o vice)
 - 1997: mata-mata
 - 1998: mata-mata + fase final
 - 1999: jogos incompletos (parte da qualificação e o playoff final)

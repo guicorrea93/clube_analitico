@@ -23,30 +23,30 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 | 1970 | 4 | 3 (3) | 5 | 2 | 0 / 0 | — | temporada não terminada |
 | 1971 | 2 | 2 (2) | 6 | 2 | 0 / 0 | AS Vita Club | mata-mata |
 | 1972/73 | 2 | 2 (2) | 8 | 0 | 0 / 0 | AS Vita Club | mata-mata |
-| 1973 | 2 | 0 (0) | 0 | 0 | 0 / 0 | AS Vita Club | sem jogos (só o campeão) |
+| 1973 | 2 | 0 (0) | 0 | 0 | 0 / 0 | AS Vita Club | sem jogos (só o campeão e o vice) |
 | 1974 | 4 | 6 (6) | 10 | 0 | 0 / 0 | DC Motema Pembe | mata-mata |
-| 1975 | 2 | 0 (0) | 0 | 0 | 0 / 0 | AS Vita Club | sem jogos (só o campeão) |
-| 1976 | 2 | 0 (0) | 0 | 0 | 0 / 0 | TP Mazembe | sem jogos (só o campeão) |
-| 1977 | 2 | 0 (0) | 0 | 0 | 0 / 0 | AS Vita Club | sem jogos (só o campeão) |
-| 1978 | 2 | 0 (0) | 0 | 0 | 0 / 0 | DC Motema Pembe | sem jogos (só o campeão) |
-| 1979 | 2 | 0 (0) | 0 | 0 | 0 / 0 | AS Dragons | sem jogos (só o campeão) |
-| 1980 | 2 | 0 (0) | 0 | 0 | 0 / 0 | AS Vita Club | sem jogos (só o campeão) |
-| 1981 | 2 | 0 (0) | 0 | 0 | 0 / 0 | FC Saint-Eloi Lupopo | sem jogos (só o campeão) |
-| 1982 | 2 | 0 (0) | 0 | 0 | 0 / 0 | AS Dragons | sem jogos (só o campeão) |
-| 1983 | 2 | 0 (0) | 0 | 0 | 0 / 0 | SM Sanga Balende | sem jogos (só o campeão) |
+| 1975 | 2 | 0 (0) | 0 | 0 | 0 / 0 | AS Vita Club | sem jogos (só o campeão e o vice) |
+| 1976 | 2 | 0 (0) | 0 | 0 | 0 / 0 | TP Mazembe | sem jogos (só o campeão e o vice) |
+| 1977 | 2 | 0 (0) | 0 | 0 | 0 / 0 | AS Vita Club | sem jogos (só o campeão e o vice) |
+| 1978 | 2 | 0 (0) | 0 | 0 | 0 / 0 | DC Motema Pembe | sem jogos (só o campeão e o vice) |
+| 1979 | 2 | 0 (0) | 0 | 0 | 0 / 0 | AS Dragons | sem jogos (só o campeão e o vice) |
+| 1980 | 2 | 0 (0) | 0 | 0 | 0 / 0 | AS Vita Club | sem jogos (só o campeão e o vice) |
+| 1981 | 2 | 0 (0) | 0 | 0 | 0 / 0 | FC Saint-Eloi Lupopo | sem jogos (só o campeão e o vice) |
+| 1982 | 2 | 0 (0) | 0 | 0 | 0 / 0 | AS Dragons | sem jogos (só o campeão e o vice) |
+| 1983 | 2 | 0 (0) | 0 | 0 | 0 / 0 | SM Sanga Balende | sem jogos (só o campeão e o vice) |
 | 1984 | 8 | 13 (13) | 38 | 0 | 0 / 0 | AS Dragons | mata-mata |
-| 1985 | 2 | 0 (0) | 0 | 0 | 0 / 0 | US Tshinkunku | sem jogos (só o campeão) |
-| 1986 | 2 | 0 (0) | 0 | 0 | 0 / 0 | FC Saint-Eloi Lupopo | sem jogos (só o campeão) |
-| 1987 | 2 | 0 (0) | 0 | 0 | 0 / 0 | DC Motema Pembe | sem jogos (só o campeão) |
+| 1985 | 2 | 0 (0) | 0 | 0 | 0 / 0 | US Tshinkunku | sem jogos (só o campeão e o vice) |
+| 1986 | 2 | 0 (0) | 0 | 0 | 0 / 0 | FC Saint-Eloi Lupopo | sem jogos (só o campeão e o vice) |
+| 1987 | 2 | 0 (0) | 0 | 0 | 0 / 0 | DC Motema Pembe | sem jogos (só o campeão e o vice) |
 | 1988 | 2 | 1 (1) | 1 | 1 | 0 / 0 | AS Vita Club | mata-mata |
-| 1989 | 2 | 0 (0) | 0 | 0 | 0 / 0 | DC Motema Pembe | sem jogos (só o campeão) |
+| 1989 | 2 | 0 (0) | 0 | 0 | 0 / 0 | DC Motema Pembe | sem jogos (só o campeão e o vice) |
 | 1990 | 16 | 0 (0) | 0 | 0 | 0 / 0 | FC Saint-Eloi Lupopo | sem jogos (só a classificação incompleta) |
 | 1991 | 1 | 0 (0) | 0 | 0 | 0 / 0 | SCOM Mikishi | sem jogos (só o campeão) |
-| 1992 | 2 | 0 (0) | 0 | 0 | 0 / 0 | US Bilombe | sem jogos (só o campeão) |
-| 1993 | 2 | 0 (0) | 0 | 0 | 0 / 0 | AS Vita Club | sem jogos (só o campeão) |
+| 1992 | 2 | 0 (0) | 0 | 0 | 0 / 0 | US Bilombe | sem jogos (só o campeão e o vice) |
+| 1993 | 2 | 0 (0) | 0 | 0 | 0 / 0 | AS Vita Club | sem jogos (só o campeão e o vice) |
 | 1994 | 4 | 6 (6) | 21 | 0 | 0 / 0 | AS Vita Club | mata-mata |
-| 1995 | 2 | 0 (0) | 0 | 0 | 0 / 0 | AS Bantous | sem jogos (só o campeão) |
-| 1996 | 2 | 0 (0) | 0 | 0 | 0 / 0 | DC Motema Pembe | sem jogos (só o campeão) |
+| 1995 | 2 | 0 (0) | 0 | 0 | 0 / 0 | AS Bantous | sem jogos (só o campeão e o vice) |
+| 1996 | 2 | 0 (0) | 0 | 0 | 0 / 0 | DC Motema Pembe | sem jogos (só o campeão e o vice) |
 | 1997 | 4 | 6 (6) | 10 | 0 | 0 / 0 | AS Vita Club | mata-mata |
 | 1998 | 15 | 22 (22) | 53 | 0 | 1 / 0 | DC Motema Pembe | mata-mata + fase final |
 | 1999 | 6 | 5 (5) | 12 | 0 | 0 / 0 | DC Motema Pembe | jogos incompletos (parte da qualificação e o playoff final) |

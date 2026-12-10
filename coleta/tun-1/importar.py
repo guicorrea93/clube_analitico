@@ -446,7 +446,7 @@ def gravar(eds: list[dict]) -> None:
             formato_ = "temporada não terminada" + (f" ({e.incompleta})" if e.incompleta else "")
         elif e.sem_jogos:
             formato_ = ("sem jogos (só a tabela final)" if e.tabelas or e.hist else "sem jogos (só a classificação incompleta)"
-                        if e.parcial else "sem jogos (só o campeão)" if not e.ano_inicio >= 1955 else "sem jogos (só o campeão e o vice)")
+                        if e.parcial else "sem jogos (só o campeão)" if not vice else "sem jogos (só o campeão e o vice)")
         else:
             formato_ = e.incompleta or formato(ordem_f, L["fases"], e.temporada)
         if e.fr_matriz:   # D-61: jogos da Wikipédia fr (onde o artigo cita a fonte), com aviso

@@ -203,7 +203,8 @@ PENDENCIAS: dict[str, list[str]] = {
     "sdn-1": [
         "2026: título decidido fora de campo. A RSSSF dá o Al-Merreikh (clássico de 10/06 dado 2-0 em 13/07); o comitê de "
         "recursos anulou isso em novembro de 2026 e o pacote dá o Al-Hilal de Omdurman, com o 0-1 de campo. O Al-Merreikh "
-        "recorreu ao CAS: quando sair a decisão, conferir e, se mudar, tirar a correção (explicacoes.py).",
+        "recorreu ao CAS: quando sair a decisão, conferir e, se mudar, tirar a correção (explicacoes.py). Conferido em "
+        "10/12/2026: sem decisão do CAS (decisão D-28: fica o Al-Hilal; conferir de tempos em tempos).",
         "1962 a 1998 (a era do \"Shield\", o playoff dos campeões provinciais, e os primeiros anos da liga): só o campeão "
         "e o vice da RSSSF, mais os primeiros colocados de 1992 a 1994 e de 1998; 2001 só com a tabela; 2002 e 2003 com "
         "jogos incompletos. Fonte que resolveria: jornais de Cartum (Al-Ayam, Al-Sahafa) ou o arquivo da federação.",

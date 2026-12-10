@@ -23,7 +23,10 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     ("soedchamp", 108): ("2026   Al-Merreikh (Omdurman)                  Al-Hilal (Omdurman)",
                          "2026   Al-Hilal (Omdurman)                     Al-Merreikh (Omdurman)", _CAS_2026),
 }
+_N2009 = ("{} {}; fica a RSSSF, que fecha com a tabela da página (SDN1-005)")
 CORRIGE: dict[tuple[str, str], dict] = {
+    ("2009", "soed09:286"): {"nota": _N2009.format("a Wikipédia en (matriz de resultados de 2009) e o ogol dão", "1-0"), "motivo": "placar diferente na Wikipédia e no ogol (nota)"},
+    ("2009", "soed09:98"): {"nota": _N2009.format("a Wikipédia en (matriz de resultados de 2009) dá", "3-0"), "motivo": "placar diferente na Wikipédia (nota)"},
     ("2022/23", "soed2023:484"): {"descartar": True, "motivo": "nota (\"Rounds ... not played\") lida como jogo"},
     ("2026", "soed2026:534"): {"gm": 0, "gv": 1, "oficial": None,
                                "nota": "dado 2-0 ao Al-Merreikh em 13/07 (o Al-Hilal escalou 8 estrangeiros; o limite é 5); "
@@ -37,7 +40,8 @@ ANULA_CLUBE: dict[str, tuple[str, str] | list[tuple[str, str]]] = {}
 TABELAS_FORA: dict[tuple[str, str], str] = {}
 EXPLICACOES: dict[str, list[str]] = {
     **{t: ["A lista de campeões da Wikipédia em inglês (\"Championship history\", sem vice) começa em 1965 e diverge da RSSSF nos anos 1960 e 1970 (um ano deslocada em 1967 a 1969; 1971, 1975 e 1978 cancelados; 1973 do Al-Hilal). Fica a RSSSF, que dá o campeão e o vice de cada ano (escopo aprovado)."] for t in ("1967", "1968", "1969", "1971", "1973", "1975", "1978")},
-    "1988": ["A Wikipédia dá o Al-Mawrada campeão; a RSSSF dá o Al-Hilal de Omdurman, com o Al-Merreikh vice. Fica a RSSSF."],
+    "1988": ["As Wikipédias en, fr e ar dão o Al-Mawrada campeão; a RSSSF dá o Al-Hilal de Omdurman, com o Al-Merreikh "
+             "vice. Fica a RSSSF (decisão D-44 do Guilherme, 09/12/2026), com esta nota."],
     "2018/19": ["Os jogos da fase final e do grupo do rebaixamento anteriores a 20/06 foram anulados (\"all matches played "
                 "prior to Jun 20 were annulled\") e ficam fora do pacote."],
     "2025": ["Três clubes empataram com 14 pontos na fase final; a ordem é a do confronto direto (RSSSF). O ogol não tem o "

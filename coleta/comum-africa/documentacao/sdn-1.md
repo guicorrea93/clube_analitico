@@ -6,10 +6,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 
 - **Edições:** 61, de 1962 a 2026; 35 sem jogos.
 - **Jogos:** 4497 (4490 com placar); **gols:** 10162; **gols com autor:** 21 (0%); **cartões:** 0.
-- **Clubes:** 53; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Clubes:** 54; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 61 edições; **tabelas publicadas guardadas para conferência:** 461 linhas.
 - **No banco:** ainda não; **último commit do pacote:** c473fc96.
-- **Observação da competição:** Campeonato nacional do Sudão de 1962 a 2026, como a lista de campeões da RSSSF: o playoff entre os campeões provinciais (o "Shield") até o início dos anos 1990 e a liga nacional depois. Dois campeonatos em 1974; 2022/23 abandonado, sem campeão; sem a "Super league" de 2024 (não oficial). Pontos 3-1-0 em todas as tabelas (desde 1994).
+- **Observação da competição:** Aviso: a contagem de títulos usada no Sudão (as Wikipédias en, fr e ar e a imprensa) difere da lista da RSSSF nos anos 1960 e 1970 e em 1988; aqui vale a RSSSF, a única com o vice de cada ano (decisão D-44). Campeonato nacional do Sudão de 1962 a 2026, como a lista de campeões da RSSSF: o playoff entre os campeões provinciais (o "Shield") até o início dos anos 1990 e a liga nacional depois. Dois campeonatos em 1974; 2022/23 abandonado, sem campeão; sem a "Super league" de 2024 (não oficial). Pontos 3-1-0 em todas as tabelas (desde 1994).
 
 ## 2. Edições, fontes e regras
 
@@ -74,8 +74,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Número de clubes:**
 
 - 1962: 1 clubes
-- 1964: 2 clubes
-- 1965 a 1966: 1 clubes
+- 1964 a 1965: 2 clubes
+- 1966: 1 clubes
 - 1967 a 1969: 2 clubes
 - 1970: 1 clubes
 - 1971 a 1972: 2 clubes
@@ -110,14 +110,27 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Nome oficial:**
 
-- 1962 a 1991: Championnat du Soudan (Shield)
+- 1962 a 1991: Campeonato Sudanês (Shield)
 - 1992 a 2026: Sudan Premier League
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1962 a 1991: sem jogos (só o campeão)
+- 1962: sem jogos (só o campeão)
+- 1964 a 1965: sem jogos (só o campeão e o vice)
+- 1966: sem jogos (só o campeão)
+- 1967 a 1969: sem jogos (só o campeão e o vice)
+- 1970: sem jogos (só o campeão)
+- 1971 a 1972: sem jogos (só o campeão e o vice)
+- 1973 a 1974 (1): sem jogos (só o campeão)
+- 1974 (2): sem jogos (só o campeão e o vice)
+- 1975: sem jogos (só o campeão)
+- 1977: sem jogos (só o campeão e o vice)
+- 1978: sem jogos (só o campeão)
+- 1981 a 1988: sem jogos (só o campeão e o vice)
+- 1989: sem jogos (só o campeão)
+- 1990 a 1991: sem jogos (só o campeão e o vice)
 - 1992 a 1994: sem jogos (só a classificação incompleta)
-- 1995 a 1997: sem jogos (só o campeão)
+- 1995 a 1997: sem jogos (só o campeão e o vice)
 - 1998: sem jogos (só a classificação incompleta)
 - 1999: 2 grupos + fase final
 - 2000: pontos corridos
@@ -206,7 +219,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|
 | 1962 | Al-Hilal de Omdurman | — |
 | 1964 | Al-Hilal de Omdurman | Al-Merreikh |
-| 1965 | Al-Hilal de Omdurman | — |
+| 1965 | Al-Hilal de Omdurman | Al-Shati de Atbara |
 | 1966 | Al-Hilal de Omdurman | — |
 | 1967 | Al-Hilal de Omdurman | Al-Merreikh |
 | 1968 | Al-Mawrada | Al-Hilal de Omdurman |
@@ -285,8 +298,10 @@ Registradas em `coleta/sdn-1/explicacoes.py`; cada uma também aparece no relat�
 - **soed2026 · 540:** «2.Al-Hilal (Omdurman)             7   6  0  1  15- 3  18» → «2.Al-Merreikh (Omdurman)          7   6  0  1  21- 4  18»: decisão de novembro do comitê de recursos: vale o 0-1 de campo no clássico de 10/06; título do Al-Hilal
 - **soedchamp · 108:** «2026   Al-Merreikh (Omdurman)                  Al-Hilal (Omdurman)» → «2026   Al-Hilal (Omdurman)                     Al-Merreikh (Omdurman)»: decisão de novembro do comitê de recursos: vale o 0-1 de campo no clássico de 10/06; título do Al-Hilal
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 2)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 4)
 
+- **2009 · soed09:286:** [nota = a Wikipédia en (matriz de resultados de 2009) e o ogol dão 1-0; fica a RSSSF, que fecha com a tabela da página (SDN1-005)] placar diferente na Wikipédia e no ogol (nota)
+- **2009 · soed09:98:** [nota = a Wikipédia en (matriz de resultados de 2009) dá 3-0; fica a RSSSF, que fecha com a tabela da página (SDN1-005)] placar diferente na Wikipédia (nota)
 - **2022/23 · soed2023:484:** [descartado] nota ("Rounds ... not played") lida como jogo
 - **2026 · soed2026:534:** [gm = 0, gv = 1, oficial = None, nota = dado 2-0 ao Al-Merreikh em 13/07 (o Al-Hilal escalou 8 estrangeiros; o limite é 5); em novembro o comitê de recursos da federação anulou a decisão e o 0-1 de campo voltou a valer; o Al-Merreikh recorreu ao CAS] a RSSSF parou na decisão de julho (2-0, título do Al-Merreikh); ogol, Wikipédia e as notícias de novembro (goal.com, panafricafootball.com) dão o 1-0 de campo e o título ao Al-Hilal; o recurso ao CAS segue pendente
 
@@ -299,7 +314,7 @@ Registradas em `coleta/sdn-1/explicacoes.py`; cada uma também aparece no relat�
 - **1973:** A lista de campeões da Wikipédia em inglês ("Championship history", sem vice) começa em 1965 e diverge da RSSSF nos anos 1960 e 1970 (um ano deslocada em 1967 a 1969; 1971, 1975 e 1978 cancelados; 1973 do Al-Hilal). Fica a RSSSF, que dá o campeão e o vice de cada ano (escopo aprovado).
 - **1975:** A lista de campeões da Wikipédia em inglês ("Championship history", sem vice) começa em 1965 e diverge da RSSSF nos anos 1960 e 1970 (um ano deslocada em 1967 a 1969; 1971, 1975 e 1978 cancelados; 1973 do Al-Hilal). Fica a RSSSF, que dá o campeão e o vice de cada ano (escopo aprovado).
 - **1978:** A lista de campeões da Wikipédia em inglês ("Championship history", sem vice) começa em 1965 e diverge da RSSSF nos anos 1960 e 1970 (um ano deslocada em 1967 a 1969; 1971, 1975 e 1978 cancelados; 1973 do Al-Hilal). Fica a RSSSF, que dá o campeão e o vice de cada ano (escopo aprovado).
-- **1988:** A Wikipédia dá o Al-Mawrada campeão; a RSSSF dá o Al-Hilal de Omdurman, com o Al-Merreikh vice. Fica a RSSSF.
+- **1988:** As Wikipédias en, fr e ar dão o Al-Mawrada campeão; a RSSSF dá o Al-Hilal de Omdurman, com o Al-Merreikh vice. Fica a RSSSF (decisão D-44 do Guilherme, 09/12/2026), com esta nota.
 - **2018/19:** Os jogos da fase final e do grupo do rebaixamento anteriores a 20/06 foram anulados ("all matches played prior to Jun 20 were annulled") e ficam fora do pacote.
 - **2025:** Três clubes empataram com 14 pontos na fase final; a ordem é a do confronto direto (RSSSF). O ogol não tem o Al-Merreikh de El Obeid x Al-Merreikh dado 0-3 (jogador irregular) e põe o Al-Ahli de Wad Medani em 2º: o vice fica com a RSSSF, a única fonte que dá a ordem.
 - **2026:** O clássico de 10/06 (Al-Merreikh 0-1 Al-Hilal) foi dado 2-0 ao Al-Merreikh em 13/07 (o Al-Hilal escalou 8 estrangeiros; o limite é 5), e a RSSSF dá o título ao Al-Merreikh. Em novembro de 2026 o comitê de recursos da federação anulou essa decisão: vale o 0-1 de campo, e o Al-Hilal é o campeão, como no ogol, na Wikipédia e nas notícias (goal.com, panafricafootball.com). O Al-Merreikh recorreu ao CAS; se o CAS mudar, a correção sai (explicacoes.py).
@@ -337,7 +352,7 @@ ano_inicio da temporada.
 
 ## 9. Pendências e próximos passos
 
-- 2026: título decidido fora de campo. A RSSSF dá o Al-Merreikh (clássico de 10/06 dado 2-0 em 13/07); o comitê de recursos anulou isso em novembro de 2026 e o pacote dá o Al-Hilal de Omdurman, com o 0-1 de campo. O Al-Merreikh recorreu ao CAS: quando sair a decisão, conferir e, se mudar, tirar a correção (explicacoes.py).
+- 2026: título decidido fora de campo. A RSSSF dá o Al-Merreikh (clássico de 10/06 dado 2-0 em 13/07); o comitê de recursos anulou isso em novembro de 2026 e o pacote dá o Al-Hilal de Omdurman, com o 0-1 de campo. O Al-Merreikh recorreu ao CAS: quando sair a decisão, conferir e, se mudar, tirar a correção (explicacoes.py). Conferido em 10/12/2026: sem decisão do CAS (decisão D-28: fica o Al-Hilal; conferir de tempos em tempos).
 - 1962 a 1998 (a era do "Shield", o playoff dos campeões provinciais, e os primeiros anos da liga): só o campeão e o vice da RSSSF, mais os primeiros colocados de 1992 a 1994 e de 1998; 2001 só com a tabela; 2002 e 2003 com jogos incompletos. Fonte que resolveria: jornais de Cartum (Al-Ayam, Al-Sahafa) ou o arquivo da federação.
 - A lista de campeões da Wikipédia diverge da RSSSF nos anos 1960 e 1970 (um ano deslocada em 1967 a 1969; 1971, 1975 e 1978 cancelados; 1973) e em 1988 (Al-Mawrada); o vice de 1962 a 2006 e o de 2025 só têm a RSSSF.
 - Autores dos gols só em 21 gols de 2009; artilheiros e cartões, nenhum. O ogol só tem jogos de 2008 a 2010, 2017 e 2018 em diante.

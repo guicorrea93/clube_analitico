@@ -15,38 +15,38 @@ Gerado por `python coleta/sdn-1/importar.py`. Pacote em `data/coleta/sdn-1/pacot
 | Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Formato |
 |---|---|---|---|---|---|---|---|
 | 1962 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão) |
-| 1964 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão) |
-| 1965 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão) |
+| 1964 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão e o vice) |
+| 1965 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão e o vice) |
 | 1966 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão) |
-| 1967 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão) |
-| 1968 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Mawrada | sem jogos (só o campeão) |
-| 1969 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Burri | sem jogos (só o campeão) |
+| 1967 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão e o vice) |
+| 1968 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Mawrada | sem jogos (só o campeão e o vice) |
+| 1969 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Burri | sem jogos (só o campeão e o vice) |
 | 1970 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Al-Merreikh | sem jogos (só o campeão) |
-| 1971 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Merreikh | sem jogos (só o campeão) |
-| 1972 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Merreikh | sem jogos (só o campeão) |
+| 1971 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Merreikh | sem jogos (só o campeão e o vice) |
+| 1972 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Merreikh | sem jogos (só o campeão e o vice) |
 | 1973 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Al-Merreikh | sem jogos (só o campeão) |
 | 1974 (1) | 1 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão) |
-| 1974 (2) | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Merreikh | sem jogos (só o campeão) |
+| 1974 (2) | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Merreikh | sem jogos (só o campeão e o vice) |
 | 1975 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Al-Merreikh | sem jogos (só o campeão) |
-| 1977 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Merreikh | sem jogos (só o campeão) |
+| 1977 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Merreikh | sem jogos (só o campeão e o vice) |
 | 1978 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Al-Merreikh | sem jogos (só o campeão) |
-| 1981 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão) |
-| 1982 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Merreikh | sem jogos (só o campeão) |
-| 1983 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão) |
-| 1984 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão) |
-| 1985 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Merreikh | sem jogos (só o campeão) |
-| 1986 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão) |
-| 1987 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão) |
-| 1988 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão) |
+| 1981 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão e o vice) |
+| 1982 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Merreikh | sem jogos (só o campeão e o vice) |
+| 1983 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão e o vice) |
+| 1984 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão e o vice) |
+| 1985 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Merreikh | sem jogos (só o campeão e o vice) |
+| 1986 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão e o vice) |
+| 1987 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão e o vice) |
+| 1988 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão e o vice) |
 | 1989 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão) |
-| 1990 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Merreikh | sem jogos (só o campeão) |
-| 1991 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão) |
+| 1990 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Merreikh | sem jogos (só o campeão e o vice) |
+| 1991 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão e o vice) |
 | 1992 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Port Sudan | sem jogos (só a classificação incompleta) |
 | 1993 | 3 | 0 (0) | 0 | 0 | 0 / 0 | Al-Merreikh | sem jogos (só a classificação incompleta) |
 | 1994 | 3 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só a classificação incompleta) |
-| 1995 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão) |
-| 1996 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão) |
-| 1997 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Merreikh | sem jogos (só o campeão) |
+| 1995 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão e o vice) |
+| 1996 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só o campeão e o vice) |
+| 1997 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Al-Merreikh | sem jogos (só o campeão e o vice) |
 | 1998 | 3 | 0 (0) | 0 | 0 | 0 / 0 | Al-Hilal de Omdurman | sem jogos (só a classificação incompleta) |
 | 1999 | 14 | 90 (90) | 197 | 0 | 3 / 0 | Al-Hilal de Omdurman | 2 grupos + fase final |
 | 2000 | 14 | 109 (109) | 239 | 0 | 1 / 0 | Al-Merreikh | pontos corridos |
@@ -89,7 +89,6 @@ Gerado por `python coleta/sdn-1/importar.py`. Pacote em `data/coleta/sdn-1/pacot
 ### 1965
 
 - a RSSSF só traz o campeão (e o vice, quando a lista o dá)
-- clube da lista de campeões da RSSSF não reconhecido: Al-Shati (Atbara)
 
 ### 1966
 
@@ -184,7 +183,7 @@ Gerado por `python coleta/sdn-1/importar.py`. Pacote em `data/coleta/sdn-1/pacot
 
 ### 1988
 
-- A Wikipédia dá o Al-Mawrada campeão; a RSSSF dá o Al-Hilal de Omdurman, com o Al-Merreikh vice. Fica a RSSSF.
+- As Wikipédias en, fr e ar dão o Al-Mawrada campeão; a RSSSF dá o Al-Hilal de Omdurman, com o Al-Merreikh vice. Fica a RSSSF (decisão D-44 do Guilherme, 09/12/2026), com esta nota.
 - a RSSSF só traz o campeão (e o vice, quando a lista o dá)
 - campeão diferente na Wikipédia: Al-Mawrada (RSSSF: Al-Hilal de Omdurman)
 
@@ -273,6 +272,8 @@ Gerado por `python coleta/sdn-1/importar.py`. Pacote em `data/coleta/sdn-1/pacot
 ### 2009
 
 - ogol: 156 jogos casados (edição 5694 do ogol, 156 jogos)
+- corrigido — Al-Hilal de Kaduqli x Hay Al-Arab (2009-03-14): placar diferente na Wikipédia (nota)
+- corrigido — Al-Ahli de Wad Medani x Hay Al-Arab (2009-08-19): placar diferente na Wikipédia e no ogol (nota)
 - data diferente no ogol — Al-Nil de Hasahisa x Al-Ittihad de Wad Medani: RSSSF 2009-04-18, ogol 2009-04-09; fica a da RSSSF
 - data diferente no ogol — Al-Hilal de Kaduqli x Al-Ahli de Wad Medani: RSSSF 2009-04-09, ogol 2009-04-18; fica a da RSSSF
 - placar diferente no ogol — Al-Ahli de Wad Medani x Hay Al-Arab (2009-08-19): RSSSF 1-1, ogol 1-0; fica o da RSSSF

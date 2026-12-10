@@ -169,8 +169,8 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     com o ok do Guilherme.
 13. **Coleta parada (09/12):** plano da revisão de 03/12 (`docs/revisao/plano-coleta-africa.md`). Blocos "Antes da
     próxima coleta" e "Errado no ar" feitos em 09/12; liga a liga, Marrocos, Argélia, Egito e Tunísia feitos em 09/12
-    e África do Sul, Camarões, RD Congo e Angola em 10/12 (registro de cada bloco no fim de
-    `docs/coleta/pedidos-africa.md`); falta seguir de cima para baixo (Sudão, Mali, Tanzânia; Gana já está feito). Depois, `civ-1` (Costa do Marfim): escopo proposto em 09/12 (1960 a 2025/26, 67
+    e África do Sul, Camarões, RD Congo, Angola e Sudão em 10/12 (registro de cada bloco no fim de
+    `docs/coleta/pedidos-africa.md`); falta seguir de cima para baixo (Mali, Tanzânia; Gana já está feito). Depois, `civ-1` (Costa do Marfim): escopo proposto em 09/12 (1960 a 2025/26, 67
     edições, RSSSF = Wikipédia), sem resposta do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 

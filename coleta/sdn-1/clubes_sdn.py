@@ -72,6 +72,7 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("Al-Rabta de Kosti", r"(al )?rabta( kosti)?$", ("Kosti", "Nilo Branco"), 1900, 2100),
     ("Al-Saham", r"(al )?saham( ad damir)?$", ("Ad-Damir", "Nilo"), 1900, 2100),
     ("Al-Shimali de Atbara", r"(al )?shimali( atbara)?$", ATB, 1900, 2100),
+    ("Al-Shati de Atbara", r"(al )?shati( atbara)?$", ATB, 1900, 2100),   # vice de 1965 (soedchamp; SDN1-002)
     ("Al-Shorta Al-Qadarif", r"(al )?shorta( al)? qadarif( kassala)?$", ("Al-Qadarif", "Al-Qadarif"), 1900, 2100),
     ("Al-Taqadom", r"(al )?taqadom( port sudan)?$", PS, 1900, 2100),
     ("Al-Zamala", r"(al )?zamala( umm rawaba)?$", ("Umm Ruwaba", "Cordofão do Norte"), 1900, 2100),

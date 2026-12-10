@@ -295,7 +295,9 @@ def gravar(eds: list[dict]) -> None:
         "slug": SLUG, "nome": "Campeonato Sudanês", "nome_curto": "Sudanês", "tipo": "liga", "nivel": 1,
         "pais": "SDN", "pais_nome": "Sudão", "regiao": None, "confederacao": "CAF", "rotulo_painel": "Sudanês",
         "menu_painel": "Sudão · 1ª divisão", "do_painel": "do Campeonato Sudanês", "o_painel": "o Campeonato Sudanês",
-        "observacao": "Campeonato nacional do Sudão de 1962 a 2026, como a lista de campeões da RSSSF: o playoff entre "
+        "observacao": "Aviso: a contagem de títulos usada no Sudão (as Wikipédias en, fr e ar e a imprensa) difere da lista "
+                      "da RSSSF nos anos 1960 e 1970 e em 1988; aqui vale a RSSSF, a única com o vice de cada ano (decisão "
+                      "D-44). Campeonato nacional do Sudão de 1962 a 2026, como a lista de campeões da RSSSF: o playoff entre "
                       "os campeões provinciais (o \"Shield\") até o início dos anos 1990 e a liga nacional depois. Dois "
                       "campeonatos em 1974; 2022/23 abandonado, sem campeão; sem a \"Super league\" de 2024 (não "
                       "oficial). Pontos 3-1-0 em todas as tabelas (desde 1994)."},
@@ -441,7 +443,7 @@ def gravar(eds: list[dict]) -> None:
             formato_ = "temporada não terminada" + (f" ({e.incompleta})" if e.incompleta else "")
         elif e.sem_jogos:
             formato_ = ("sem jogos (só a tabela final)" if e.tabelas or e.hist else "sem jogos (só a classificação incompleta)"
-                        if e.parcial else "sem jogos (só o campeão)" if True else "sem jogos (só o campeão e o vice)")
+                        if e.parcial else "sem jogos (só o campeão)" if not vice else "sem jogos (só o campeão e o vice)")
         else:
             formato_ = e.incompleta or formato(ordem_f, L["fases"], e.temporada)
         d["formato"] = formato_

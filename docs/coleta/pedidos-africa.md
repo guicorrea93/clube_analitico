@@ -889,3 +889,30 @@ e Mambroa do Huambo, que agora são o ASA de Luanda, o Sporting de Luanda e o Be
 65 edições, os mesmos números; só mudaram os nomes dos clubes juntados.
 
 **Próximo:** Sudão (SDN1-002, 005, 006 e o aviso da D-44), depois Mali e Tanzânia.
+
+## Correções da revisão de 03/12 — Sudão — 10/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão. Plano: `docs/revisao/plano-coleta-africa.md`.
+
+**Pedido ao banco:** recarregar `sdn-1` e `cod-1` (só o texto do formato mudou na RD Congo). Teste de carga das 13 ligas
+juntas numa cópia do banco: todas "-> OK".
+
+**Ids corrigidos:**
+- SDN1-002: vice de 1965, o Al-Shati de Atbara (clube novo, da lista de campeões da RSSSF).
+- SDN1-005: 2009, Al-Ahli de Wad Medani 1-1 Hay Al-Arab e Al-Hilal de Kaduqli 3-2 Hay Al-Arab ficam com o placar da
+  RSSSF, que fecha com a tabela da página. A observação diz que a Wikipédia en (e o ogol, no primeiro) dá 1-0 e 3-0.
+- SDN1-006: nome das edições até 1991, "Campeonato Sudanês (Shield)", não mais em francês.
+- SDN1-003 (D-44): fica a lista da RSSSF.
+  - A observação da competição abre com o aviso: a contagem de títulos usada no Sudão (as Wikipédias en, fr e ar e a
+    imprensa) difere nos anos 1960 e 1970 e em 1988.
+  - 1988 tem a nota: as três Wikipédias dão o Al-Mawrada.
+- SDN1-001 (D-28): 2026 fica com o Al-Hilal de Omdurman. Conferido em 10/12/2026: o Al-Merreikh anunciou o recurso ao
+  CAS, mas não há decisão publicada. A pendência da liga diz para conferir de tempos em tempos.
+- Achado no caminho (todas as ligas): a edição sem jogos com campeão e vice dizia "sem jogos (só o campeão)". Agora diz
+  "sem jogos (só o campeão e o vice)" quando a edição tem vice: 22 edições do Sudão e 18 da RD Congo. Nas outras ligas
+  não mudou nada.
+
+**Varreduras** (cópia do banco com as 13 ligas): `revisao/tela/varredura.py` 727 e `revisao/tela/datas_repetidas.py`
+65 edições, os mesmos números (o vice novo de 1965 entra em "na classificação sem jogar", como o campeão).
+
+**Próximo:** Mali (MLI1-004, MLI1-003 pela D-45), depois Tanzânia.
