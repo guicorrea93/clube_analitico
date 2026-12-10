@@ -3,10 +3,10 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1909,1909,1909,Port of Spain Football League 1909,7,2,sem jogos (só a tabela final),Casuals,Shamrock,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
 1910,1910,1910,Port of Spain Football League 1910,8,2,sem jogos (só a tabela final),Shamrock,Casuals,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
 1911,1911,1911,Port of Spain Football League 1911,4,2,sem jogos (só a tabela final),Shamrock,Casuals,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
-1912,1912,1912,Port of Spain Football League 1912,0,2,sem jogos (só a tabela final),Casuals,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
-1913,1913,1913,Port of Spain Football League 1913,0,2,sem jogos (só a tabela final),Casuals,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
-1914,1914,1914,Port of Spain Football League 1914,0,2,sem jogos (só a tabela final),Clydesdale,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
-1915,1915,1915,Port of Spain Football League 1915,0,2,sem jogos (só a tabela final),Clydesdale,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
+1912,1912,1912,Port of Spain Football League 1912,0,2,sem jogos (só a tabela final),Casuals,Local Forces,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
+1913,1913,1913,Port of Spain Football League 1913,0,2,sem jogos (só a tabela final),Casuals,Clydesdale,Wikipédia en,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
+1914,1914,1914,Port of Spain Football League 1914,0,2,sem jogos (só a tabela final),Clydesdale,Shamrock,Wikipédia en,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
+1915,1915,1915,Port of Spain Football League 1915,0,2,sem jogos (só a tabela final),Clydesdale,Shamrock,Wikipédia en,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
 1919,1919,1919,Port of Spain Football League 1919,0,2,sem jogos (só a tabela final),Queen's Park de Port of Spain,,,sem página da RSSSF: só o campeão da lista
 1920,1920,1920,Port of Spain Football League 1920,0,2,sem jogos (só a tabela final),Royal Sussex,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
 1921,1921,1921,Port of Spain Football League 1921,0,2,sem jogos (só a tabela final),Casuals,,,sem página da RSSSF: só o campeão da lista
@@ -26,66 +26,66 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1935,1935,1935,Port of Spain Football League 1935,0,2,sem jogos (só a tabela final),Casuals,,,sem página da RSSSF: só o campeão da lista
 1936,1936,1936,Port of Spain Football League 1936,0,2,sem jogos (só a tabela final),Sporting Club,,,sem página da RSSSF: só o campeão da lista
 1937,1937,1937,Port of Spain Football League 1937,0,2,sem jogos (só a tabela final),Sporting Club,,,sem página da RSSSF: só o campeão da lista
-1938,1938,1938,Port of Spain Football League 1938,0,2,sem jogos (só a tabela final),Casuals,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
+1938,1938,1938,Port of Spain Football League 1938,0,2,sem jogos (só a tabela final),Casuals,Sporting Club,Wikipédia en,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
 1939,1939,1939,Port of Spain Football League 1939,0,2,sem jogos (só a tabela final),Notre Dame,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
-1940,1940,1940,Port of Spain Football League 1940,0,2,sem jogos (só a tabela final),Casuals,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
+1940,1940,1940,Port of Spain Football League 1940,0,2,sem jogos (só a tabela final),Casuals,Belmont Battalion,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
 1941,1941,1941,Port of Spain Football League 1941,0,2,sem jogos (só a tabela final),Casuals,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
 1942,1942,1942,Port of Spain Football League 1942,0,2,sem jogos (só a tabela final),Colts,,,sem página da RSSSF: só o campeão da lista
 1943,1943,1943,Port of Spain Football League 1943,0,2,sem jogos (só a tabela final),Fleet Air Arm,,,sem página da RSSSF: só o campeão da lista
 1944,1944,1944,Port of Spain Football League 1944,0,2,sem jogos (só a tabela final),Shamrock,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
 1945,1945,1945,Port of Spain Football League 1945,0,2,sem jogos (só a tabela final),Colts,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
-1946,1946,1946,Port of Spain Football League 1946,0,2,sem jogos (só a tabela final),Notre Dame,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
-1947,1947,1947,Port of Spain Football League 1947,0,2,sem jogos (só a tabela final),Colts,,,sem página da RSSSF: só o campeão da lista
+1946,1946,1946,Port of Spain Football League 1946,0,2,sem jogos (só a tabela final),Notre Dame,Sporting Club,Wikipédia en,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
+1947,1947,1947,Port of Spain Football League 1947,0,2,sem jogos (só a tabela final),Colts,Malvern,Wikipédia en,sem página da RSSSF: só o campeão da lista
 1948,1948,1948,Port of Spain Football League 1948,9,2,sem jogos (só a tabela final),Malvern,Notre Dame,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
-1949,1949,1949,Port of Spain Football League 1949,0,2,sem jogos (só a tabela final),Malvern,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
-1950,1950,1950,Port of Spain Football League 1950,0,2,sem jogos (só a tabela final),Maple,,,sem página da RSSSF: só o campeão da lista
-1951,1951,1951,Port of Spain Football League 1951,0,2,sem jogos (só a tabela final),Maple,,,sem página da RSSSF: só o campeão da lista
-1952,1952,1952,Port of Spain Football League 1952,0,2,sem jogos (só a tabela final),Maple,,,sem página da RSSSF: só o campeão da lista
-1953,1953,1953,Port of Spain Football League 1953,0,2,sem jogos (só a tabela final),Maple,,,sem página da RSSSF: só o campeão da lista
-1954,1954,1954,Port of Spain Football League 1954,0,2,sem jogos (só a tabela final),Sporting Club,,,sem página da RSSSF: só o campeão da lista
-1955,1955,1955,Port of Spain Football League 1955,0,2,sem jogos (só a tabela final),Sporting Club,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
-1956,1956,1956,Port of Spain Football League 1956,0,2,sem jogos (só a tabela final),Notre Dame,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
-1957,1957,1957,Port of Spain Football League 1957,0,2,sem jogos (só a tabela final),Colts,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
-1958,1958,1958,Port of Spain Football League 1958,0,2,sem jogos (só a tabela final),Shamrock,,,sem página da RSSSF: só o campeão da lista
-1959,1959,1959,Port of Spain Football League 1959,0,2,sem jogos (só a tabela final),Shamrock,,,sem página da RSSSF: só o campeão da lista
-1960,1960,1960,Port of Spain Football League 1960,0,2,sem jogos (só a tabela final),Maple,,,sem página da RSSSF: só o campeão da lista
-1961,1961,1961,Port of Spain Football League 1961,0,2,sem jogos (só a tabela final),Maple,,,sem página da RSSSF: só o campeão da lista
-1962,1962,1962,Port of Spain Football League 1962,0,2,sem jogos (só a tabela final),Maple,,,sem página da RSSSF: só o campeão da lista
-1963,1963,1963,Port of Spain Football League 1963,0,2,sem jogos (só a tabela final),Maple,,,sem página da RSSSF: só o campeão da lista
-1964,1964,1964,Port of Spain Football League 1964,0,2,sem jogos (só a tabela final),Paragon,,,sem página da RSSSF: só o campeão da lista
-1965,1965,1965,Port of Spain Football League 1965,0,2,sem jogos (só a tabela final),Defence Force,,,sem página da RSSSF: só o campeão da lista
-1966,1966,1966,Port of Spain Football League 1966,0,2,sem jogos (só a tabela final),Defence Force,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
-1967,1967,1967,Port of Spain Football League 1967,0,2,sem jogos (só a tabela final),Maple,,,sem página da RSSSF: só o campeão da lista
-1968,1968,1968,Port of Spain Football League 1968,0,2,sem jogos (só a tabela final),Maple,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
-1969,1969,1969,Port of Spain Football League 1969,0,2,sem jogos (só a tabela final),Maple,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
-1970,1970,1970,Port of Spain Football League 1970,0,2,sem jogos (só a tabela final),Defence Force,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
+1949,1949,1949,Port of Spain Football League 1949,0,2,sem jogos (só a tabela final),Malvern,Maple,Wikipédia en,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
+1950,1950,1950,Port of Spain Football League 1950,0,2,sem jogos (só a tabela final),Maple,Malvern,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1951,1951,1951,Port of Spain Football League 1951,0,2,sem jogos (só a tabela final),Maple,Notre Dame,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1952,1952,1952,Port of Spain Football League 1952,0,2,sem jogos (só a tabela final),Maple,Malvern,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1953,1953,1953,Port of Spain Football League 1953,0,2,sem jogos (só a tabela final),Maple,Sporting Club,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1954,1954,1954,Port of Spain Football League 1954,0,2,sem jogos (só a tabela final),Sporting Club,Maple,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1955,1955,1955,Port of Spain Football League 1955,0,2,sem jogos (só a tabela final),Sporting Club,Malvern,Wikipédia en,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
+1956,1956,1956,Port of Spain Football League 1956,0,2,sem jogos (só a tabela final),Notre Dame,Providence,Wikipédia en,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
+1957,1957,1957,Port of Spain Football League 1957,0,2,sem jogos (só a tabela final),Colts,Maple,Wikipédia en,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
+1958,1958,1958,Port of Spain Football League 1958,0,2,sem jogos (só a tabela final),Shamrock,Malvern,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1959,1959,1959,Port of Spain Football League 1959,0,2,sem jogos (só a tabela final),Shamrock,Malvern,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1960,1960,1960,Port of Spain Football League 1960,0,2,sem jogos (só a tabela final),Maple,Malvern,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1961,1961,1961,Port of Spain Football League 1961,0,2,sem jogos (só a tabela final),Maple,Malvern,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1962,1962,1962,Port of Spain Football League 1962,0,2,sem jogos (só a tabela final),Maple,Shamrock,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1963,1963,1963,Port of Spain Football League 1963,0,2,sem jogos (só a tabela final),Maple,Defence Force,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1964,1964,1964,Port of Spain Football League 1964,0,2,sem jogos (só a tabela final),Paragon,Maple,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1965,1965,1965,Port of Spain Football League 1965,0,2,sem jogos (só a tabela final),Defence Force,Shamrock,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1966,1966,1966,Port of Spain Football League 1966,0,2,sem jogos (só a tabela final),Defence Force,Maple,Wikipédia en,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
+1967,1967,1967,Port of Spain Football League 1967,0,2,sem jogos (só a tabela final),Maple,Defence Force,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1968,1968,1968,Port of Spain Football League 1968,0,2,sem jogos (só a tabela final),Maple,Paragon,Wikipédia en,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
+1969,1969,1969,Port of Spain Football League 1969,0,2,sem jogos (só a tabela final),Maple,Malvern,Wikipédia en,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
+1970,1970,1970,Port of Spain Football League 1970,0,2,sem jogos (só a tabela final),Defence Force,Police FC,Wikipédia en,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
 1971,1971,1971,Port of Spain Football League 1971,0,2,sem jogos (só a tabela final),,,,"sem página da RSSSF: só o campeão da lista; temporada não terminada, sem campeão"
-1972,1972,1972,Port of Spain Football League 1972,0,2,sem jogos (só a tabela final),Defence Force,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
-1973,1973,1973,Port of Spain Football League 1973,0,2,sem jogos (só a tabela final),Defence Force,,,sem página da RSSSF: só o campeão da lista
-1974,1974,1974,National League 1974,0,2,sem jogos (só a tabela final),Defence Force,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
-1975,1975,1975,National League 1975,0,2,sem jogos (só a tabela final),Defence Force,,,sem página da RSSSF: só o campeão da lista
-1976,1976,1976,National League 1976,0,2,sem jogos (só a tabela final),Defence Force,,,sem página da RSSSF: só o campeão da lista
-1977,1977,1977,National League 1977,0,2,sem jogos (só a tabela final),Defence Force,,,sem página da RSSSF: só o campeão da lista
-1978,1978,1978,National League 1978,0,2,sem jogos (só a tabela final),Defence Force,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
-1979,1979,1979,National League 1979,0,2,sem jogos (só a tabela final),Police FC,,,sem página da RSSSF: só o campeão da lista
-1980,1980,1980,National League 1980,0,2,sem jogos (só a tabela final),Defence Force,,,sem página da RSSSF: só o campeão da lista
-1981,1981,1981,National League 1981,0,2,sem jogos (só a tabela final),Defence Force,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
-1982,1982,1982,National League 1982,0,2,sem jogos (só a tabela final),ASL Sports,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
-1983,1983,1983,National League 1983,0,2,sem jogos (só a tabela final),ASL Sports,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
+1972,1972,1972,Port of Spain Football League 1972,0,2,sem jogos (só a tabela final),Defence Force,Malvern,Wikipédia en,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
+1973,1973,1973,Port of Spain Football League 1973,0,2,sem jogos (só a tabela final),Defence Force,Maple,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1974,1974,1974,National League 1974,0,2,sem jogos (só a tabela final),Defence Force,Maple,Wikipédia en,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
+1975,1975,1975,National League 1975,0,2,sem jogos (só a tabela final),Defence Force,Malvern,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1976,1976,1976,National League 1976,0,2,sem jogos (só a tabela final),Defence Force,CCI Falcons,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1977,1977,1977,National League 1977,0,2,sem jogos (só a tabela final),Defence Force,Malvern,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1978,1978,1978,National League 1978,0,2,sem jogos (só a tabela final),Defence Force,Tesoro Palo Seco,Wikipédia en,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
+1979,1979,1979,National League 1979,0,2,sem jogos (só a tabela final),Police FC,Defence Force,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1980,1980,1980,National League 1980,0,2,sem jogos (só a tabela final),Defence Force,ASL Sports,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1981,1981,1981,National League 1981,0,2,sem jogos (só a tabela final),Defence Force,Tesoro Palo Seco,Wikipédia en,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
+1982,1982,1982,National League 1982,0,2,sem jogos (só a tabela final),Defence Force,Forest Reserve Estate Police,Wikipédia en,"a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista; campeão da National League (liga da federação; D-41); a lista da RSSSF dá o ASL Sports, campeão da TTPSL, a liga profissional rival"
+1983,1983,1983,National League 1983,0,2,sem jogos (só a tabela final),Defence Force,Forest Reserve Estate Police,Wikipédia en,"a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista; campeão da National League (liga da federação; D-41); a lista da RSSSF dá o ASL Sports, campeão da TTPSL, a liga profissional rival"
 1984,1984,1984,National League 1984,0,2,sem jogos (só a tabela final),Defence Force,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
-1985,1985,1985,National League 1985,0,2,sem jogos (só a tabela final),Defence Force,,,sem página da RSSSF: só o campeão da lista
-1986,1986,1986,National League 1986,0,2,sem jogos (só a tabela final),Trintoc,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
-1987,1987,1987,National League 1987,0,2,sem jogos (só a tabela final),Defence Force,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
-1988,1988,1988,National League 1988,0,2,sem jogos (só a tabela final),Trintoc,,,sem página da RSSSF: só o campeão da lista
-1989,1989,1989,National League 1989,0,2,sem jogos (só a tabela final),Defence Force,,,sem página da RSSSF: só o campeão da lista
-1990,1990,1990,National League 1990,0,2,sem jogos (só a tabela final),Defence Force,,,sem página da RSSSF: só o campeão da lista
-1991,1991,1991,National League 1991,0,2,sem jogos (só a tabela final),Police FC,,,sem página da RSSSF: só o campeão da lista
-1992,1992,1992,National League 1992,0,2,sem jogos (só a tabela final),Defence Force,,,sem página da RSSSF: só o campeão da lista
-1993,1993,1993,National League 1993,0,2,sem jogos (só a tabela final),Defence Force,,,sem página da RSSSF: só o campeão da lista
-1994,1994,1994,National League 1994,0,2,sem jogos (só a tabela final),Police FC,,,sem página da RSSSF: só o campeão da lista
-1995,1995,1995,National League 1995,0,3,sem jogos (só a tabela final),Defence Force,,,sem página da RSSSF: só o campeão da lista
+1985,1985,1985,National League 1985,0,2,sem jogos (só a tabela final),Defence Force,Trintoc,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1986,1986,1986,National League 1986,0,2,sem jogos (só a tabela final),Trintoc,Defence Force,Wikipédia en,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
+1987,1987,1987,National League 1987,0,2,sem jogos (só a tabela final),Defence Force,La Brea Angels,Wikipédia en,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
+1988,1988,1988,National League 1988,0,2,sem jogos (só a tabela final),Trintoc,Defence Force,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1989,1989,1989,National League 1989,0,2,sem jogos (só a tabela final),Defence Force,Trintoc,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1990,1990,1990,National League 1990,0,2,sem jogos (só a tabela final),Defence Force,Police FC,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1991,1991,1991,National League 1991,0,2,sem jogos (só a tabela final),Police FC,Defence Force,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1992,1992,1992,National League 1992,0,2,sem jogos (só a tabela final),Defence Force,ECM Motown,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1993,1993,1993,National League 1993,0,2,sem jogos (só a tabela final),Defence Force,United Petrotrin,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1994,1994,1994,National League 1994,0,2,sem jogos (só a tabela final),Police FC,Defence Force,Wikipédia en,sem página da RSSSF: só o campeão da lista
+1995,1995,1995,National League 1995,0,3,sem jogos (só a tabela final),Defence Force,Police FC,Wikipédia en,sem página da RSSSF: só o campeão da lista
 1996,1996,1996,Semi-Professional League 1996,0,3,sem jogos (só a tabela final),Defence Force,,,sem página da RSSSF: só o campeão da lista
-1997,1997,1997,Semi-Professional League 1997,0,3,sem jogos (só a tabela final),Defence Force,,,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
+1997,1997,1997,Semi-Professional League 1997,0,3,sem jogos (só a tabela final),Defence Force,Joe Public,Wikipédia en,a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
 1998,1998,1998,Semi-Professional League 1998,12,3,jogos incompletos; pontos corridos,Joe Public,Caledonia AIA,RSSSF,"jogos incompletos: a página não tem as rodadas 12, 14, 20 e 21; a tabela só traz a ordem dos clubes"
 1999,1999,1999,Professional League 1999,8,3,jogos incompletos; pontos corridos,Defence Force,Joe Public,RSSSF,jogos incompletos: a página só tem os jogos até o meio da temporada; a tabela final só traz jogos e pontos
 2000,2000,2000,Professional League 2000,8,3,sem jogos (só a tabela final),W Connection,Defence Force,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
@@ -108,7 +108,7 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 2017,2017,2017,Professional League 2017,10,3,pontos corridos,North East Stars,W Connection,RSSSF,
 2018,2018,2018,Professional League 2018,10,3,pontos corridos,W Connection,Central FC,RSSSF,
 2019/20,2019,2020,Professional League 2019/20,11,3,pontos corridos,Defence Force,La Horquetta Rangers,RSSSF,
-2023,2023,2023,Professional League 2023,12,3,pontos corridos,Defence Force,AC Port of Spain,RSSSF,
-2023/24,2023,2024,Professional League 2023/24,11,3,pontos corridos,AC Port of Spain,Police FC,RSSSF,
-2024/25,2024,2025,Professional League 2024/25,12,3,pontos corridos,Defence Force,Central FC,RSSSF,
-2025/26,2025,2026,Professional League 2025/26,12,3,pontos corridos,Defence Force,Club Sando,RSSSF,
+2023,2023,2023,TT Premier Football League 2023,12,3,pontos corridos,Defence Force,AC Port of Spain,RSSSF,
+2023/24,2023,2024,TT Premier Football League 2023/24,11,3,pontos corridos,AC Port of Spain,Police FC,RSSSF,
+2024/25,2024,2025,TT Premier Football League 2024/25,12,3,pontos corridos,Defence Force,Central FC,RSSSF,
+2025/26,2025,2026,TT Premier Football League 2025/26,12,3,pontos corridos,Defence Force,Club Sando,RSSSF,

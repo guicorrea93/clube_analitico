@@ -567,3 +567,32 @@ Para o agente 1 (banco e painel) e para o agente de revisão. Plano: `docs/revis
    - Suriname 1961: o De Ster com -1 ponto na tabela final (o leitor não lê ponto negativo).
 8. **Próxima competição:** a Nicarágua (`nca-1`) segue parada até o Guilherme mandar. O escopo foi enviado em 02/12, sem
    resposta.
+
+## Revisão de 03/12 — bloco de Trinidad e Tobago (`tri-1`) — 09/12/2026
+
+1. **O que foi feito:** os 3 ids de Trinidad que sobraram depois dos dois primeiros blocos (os outros 8 do bloco já
+   estavam feitos: TRI1-001 a 007 e 009).
+2. **Commit:** o deste registro.
+3. **Teste de carga:** `tri-1` 113 edições, 2.577 jogos, OK; conferência: 0 clubes fora da classificação. Varreduras do
+   revisor nas 13 ligas: 860 achados, os mesmos de antes do bloco.
+4. **Pedidos ao banco e ao painel:** recarregar `tri-1` (campeão de 1982 e 1983 mudou; 54 vices novos; 7 clubes novos:
+   Belmont Battalion, Providence, CCI Falcons, Tesoro Palo Seco, Forest Reserve Estate Police, La Brea Angels, ECM Motown).
+5. **Ids corrigidos:**
+   - **TRI1-008 (D-41 B):** 1982 e 1983 com o Defence Force, campeão da National League; o ASL Sports (TTPSL, liga rival)
+     na observação; vice Forest Reserve Estate Police nos dois anos (Wikipédia en).
+   - **TRI1-010:** vices de 1912 a 1997 pela lista da Wikipédia en (texto guardado em
+     `data/coleta/tri-1/wiki/lista_campeoes.wikitext`), conferida com as páginas `trinAAAA` da RSSSF; onde a Wikipédia diz
+     "Unknown", o 2º da página da RSSSF (1912 Local Forces, 1940 Belmont Battalion). A fonte de cada vice fica na
+     classificação (`explicacoes.VICES_OUTRAS_FONTES`). Edições sem vice: de 81 para 27.
+   - **TRI1-011:** "TT Premier Football League" de 2023 em diante.
+6. **Onde segui outra coisa que a sugestão do revisor:**
+   - **1984 fica sem vice:** as fontes não fecham. A página da RSSSF (trin84) põe ASL Sports 1º e Defence Force 2º, a
+     lista da RSSSF dá o título ao Defence Force e a Wikipédia põe o ECM Motown em 2º. O campeão segue a lista.
+   - **Ficam sem vice** 1919-1937 (menos 1931, que tem tabela), 1939, 1941-1945 e 1996: "Unknown" na Wikipédia e sem o 2º
+     na RSSSF; 1971 não terminou.
+   - **Clubes:** Tesoro Palo Seco separado do United Petrotrin, Forest Reserve Estate Police separado do Police FC e CCI
+     Falcons separado do Central Falcons (nenhuma fonte diz que são o mesmo). Regiment (vice de 1963 e 1967) = Defence
+     Force, como a regra de 02/12; Malvern United = Malvern; Maple Club = Maple.
+7. **O que falta:** o bloco de cada liga, na ordem do plano: Jamaica, Haiti, Costa Rica, Guatemala, El Salvador,
+   Honduras, Panamá, México, EUA, Canadá (Curaçao e Suriname sem id aberto; o CL4-006 do Suriname é baixo, no fim).
+8. **Próxima competição:** a Nicarágua (`nca-1`) segue parada até o Guilherme mandar.

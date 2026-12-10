@@ -135,9 +135,10 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
 6. Ficar de olho em `docs/coleta/pedidos-concacaf.md`: respostas do agente 1 e pedidos da revisão.
 7. **Revisão de 03/12 (pedido do Guilherme, 09/12):** plano `docs/revisao/plano-coleta-concacaf.md` (117 ids; a correção
    de cada id no `docs/revisao/achados.csv`, depois de "SUGESTÃO:"). Ordem: "Antes da próxima coleta", "Errado no ar",
-   depois cada liga de cima para baixo. Feitos em 09/12 os dois primeiros blocos (lista dos ids no fim de
-   `docs/coleta/pedidos-concacaf.md`); falta o bloco de cada liga (Trinidad, Curaçao, Jamaica, Suriname, Haiti, Costa Rica,
-   Guatemala, El Salvador, Honduras, Panamá, México, EUA, Canadá), o que sobrou de cada id.
+   depois cada liga de cima para baixo. Feitos em 09/12 os dois primeiros blocos (no GitHub, 95bc8581) e o bloco de
+   Trinidad (TRI1-008, TRI1-010, TRI1-011); lista dos ids no fim de `docs/coleta/pedidos-concacaf.md`. Falta o bloco de
+   cada liga (Curaçao e Suriname já não têm id aberto; Jamaica, Haiti, Costa Rica, Guatemala, El Salvador, Honduras,
+   Panamá, México, EUA, Canadá), o que sobrou de cada id.
 
 ## 4. Código comum (`coleta/comum-concacaf/`)
 
@@ -388,8 +389,10 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   1932/33). Nos títulos que outras fontes dão a mais (Robinhood 28, Transvaal 20), segue a RSSSF (conferiu nos jornais).
 - **Trinidad e Tobago (02/12, ok do Guilherme: "sim"):** a contagem de títulos da RSSSF (112): a Port of Spain Football
   League (1908-1973, liga da capital que a RSSSF soma, ao contrário do Haiti e da Guatemala, onde ela lista à parte), a National
-  League (1974-1995), a Semi-Professional League (1996-1998) e a Professional League (1999-2025/26); ASL Sports (liga rival)
-  em 1982 e 1983. Ficam fora a Tobago League, a Second League e as ligas locais. North East Stars e AC Port of Spain separados
+  League (1974-1995), a Semi-Professional League (1996-1998), a Professional League (1999-2019/20) e a TT Premier Football
+  League (desde 2023, TRI1-011). 1982 e 1983: **mudado em 09/12 (D-41 B)** para o Defence Force, campeão da National League
+  (liga da federação); o ASL Sports (TTPSL, liga rival, como a lista da RSSSF) fica na observação. Vices de 1912 a 1997
+  pela lista da Wikipédia en, conferida com as páginas da RSSSF (TRI1-010). Ficam fora a Tobago League, a Second League e as ligas locais. North East Stars e AC Port of Spain separados
   (regra do plano), Regiment = Defence Force.
 - **Haiti (02/12, ok do Guilherme: "sim"):** a Coupe Vincent (1932/33-1971, campeonato nacional entre campeões regionais,
   como El Salvador 1926-1946) e o Championnat National de 1987/88 a 2025/26, com os torneios de cada ano como edições à parte

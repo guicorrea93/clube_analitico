@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 2906 (2871 com placar); **gols:** 8246; **gols com autor:** 974 (12%); **cartões:** 0.
 - **Clubes:** 50; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 93 edições; **tabelas publicadas guardadas para conferência:** 682 linhas.
-- **No banco:** ainda não; **último commit do pacote:** ba98149c.
+- **No banco:** ainda não; **último commit do pacote:** 95bc8581.
 - **Observação da competição:** Campeonato da federação de Curaçao (C.V.B., hoje F.F.K.) de 1921 a 2025/26, uma edição por temporada, como a lista da RSSSF (92 títulos); semiprofissional desde 1974 (Sekshon Pagá, depois Promé Divishon). Os torneios não terminados (1923/24, 1939, 1946, 2023/24) entram sem campeão. A Kopa Antiano (Antilhas Holandesas, 1960-2010) fica fora.
 
 ## 2. Edições, fontes e regras

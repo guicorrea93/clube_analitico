@@ -18,89 +18,89 @@ Gerado por `python coleta/tri-1/importar.py`. Pacote em `data/coleta/tri-1/pacot
 | 1909 | 7 | 0 (0) | 0 | 0 | 0 / 0 | Casuals | RSSSF (trin1909) |
 | 1910 | 8 | 0 (0) | 0 | 0 | 0 / 0 | Shamrock | RSSSF (trin1910) |
 | 1911 | 4 | 0 (0) | 0 | 0 | 0 / 0 | Shamrock | RSSSF (trin1911) |
-| 1912 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Casuals | lista de campeões da RSSSF (campeão e vice) |
-| 1913 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Casuals | lista de campeões da RSSSF (campeão e vice) |
-| 1914 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Clydesdale | lista de campeões da RSSSF (campeão e vice) |
-| 1915 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Clydesdale | lista de campeões da RSSSF (campeão e vice) |
-| 1919 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Queen's Park de Port of Spain | lista de campeões da RSSSF (campeão e vice) |
-| 1920 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Royal Sussex | lista de campeões da RSSSF (campeão e vice) |
-| 1921 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Casuals | lista de campeões da RSSSF (campeão e vice) |
-| 1922 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Shamrock | lista de campeões da RSSSF (campeão e vice) |
-| 1923 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Shamrock | lista de campeões da RSSSF (campeão e vice) |
-| 1924 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Shamrock | lista de campeões da RSSSF (campeão e vice) |
-| 1925 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Shamrock | lista de campeões da RSSSF (campeão e vice) |
-| 1926 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Sporting Club | lista de campeões da RSSSF (campeão e vice) |
-| 1927 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maple | lista de campeões da RSSSF (campeão e vice) |
-| 1928 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maple | lista de campeões da RSSSF (campeão e vice) |
-| 1929 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Casuals | lista de campeões da RSSSF (campeão e vice) |
-| 1930 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Everton de Port of Spain | lista de campeões da RSSSF (campeão e vice) |
+| 1912 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Casuals | lista de campeões da RSSSF |
+| 1913 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Casuals | lista de campeões da RSSSF |
+| 1914 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Clydesdale | lista de campeões da RSSSF |
+| 1915 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Clydesdale | lista de campeões da RSSSF |
+| 1919 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Queen's Park de Port of Spain | lista de campeões da RSSSF |
+| 1920 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Royal Sussex | lista de campeões da RSSSF |
+| 1921 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Casuals | lista de campeões da RSSSF |
+| 1922 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Shamrock | lista de campeões da RSSSF |
+| 1923 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Shamrock | lista de campeões da RSSSF |
+| 1924 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Shamrock | lista de campeões da RSSSF |
+| 1925 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Shamrock | lista de campeões da RSSSF |
+| 1926 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Sporting Club | lista de campeões da RSSSF |
+| 1927 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maple | lista de campeões da RSSSF |
+| 1928 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maple | lista de campeões da RSSSF |
+| 1929 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Casuals | lista de campeões da RSSSF |
+| 1930 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Everton de Port of Spain | lista de campeões da RSSSF |
 | 1931 | 8 | 0 (0) | 0 | 0 | 0 / 0 | Everton de Port of Spain | RSSSF (trin31) |
-| 1932 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Everton de Port of Spain | lista de campeões da RSSSF (campeão e vice) |
-| 1933 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Queen's Royal College | lista de campeões da RSSSF (campeão e vice) |
-| 1934 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Casuals | lista de campeões da RSSSF (campeão e vice) |
-| 1935 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Casuals | lista de campeões da RSSSF (campeão e vice) |
-| 1936 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Sporting Club | lista de campeões da RSSSF (campeão e vice) |
-| 1937 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Sporting Club | lista de campeões da RSSSF (campeão e vice) |
-| 1938 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Casuals | lista de campeões da RSSSF (campeão e vice) |
-| 1939 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Notre Dame | lista de campeões da RSSSF (campeão e vice) |
-| 1940 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Casuals | lista de campeões da RSSSF (campeão e vice) |
-| 1941 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Casuals | lista de campeões da RSSSF (campeão e vice) |
-| 1942 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Colts | lista de campeões da RSSSF (campeão e vice) |
-| 1943 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Fleet Air Arm | lista de campeões da RSSSF (campeão e vice) |
-| 1944 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Shamrock | lista de campeões da RSSSF (campeão e vice) |
-| 1945 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Colts | lista de campeões da RSSSF (campeão e vice) |
-| 1946 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Notre Dame | lista de campeões da RSSSF (campeão e vice) |
-| 1947 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Colts | lista de campeões da RSSSF (campeão e vice) |
+| 1932 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Everton de Port of Spain | lista de campeões da RSSSF |
+| 1933 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Queen's Royal College | lista de campeões da RSSSF |
+| 1934 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Casuals | lista de campeões da RSSSF |
+| 1935 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Casuals | lista de campeões da RSSSF |
+| 1936 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Sporting Club | lista de campeões da RSSSF |
+| 1937 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Sporting Club | lista de campeões da RSSSF |
+| 1938 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Casuals | lista de campeões da RSSSF |
+| 1939 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Notre Dame | lista de campeões da RSSSF |
+| 1940 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Casuals | lista de campeões da RSSSF |
+| 1941 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Casuals | lista de campeões da RSSSF |
+| 1942 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Colts | lista de campeões da RSSSF |
+| 1943 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Fleet Air Arm | lista de campeões da RSSSF |
+| 1944 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Shamrock | lista de campeões da RSSSF |
+| 1945 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Colts | lista de campeões da RSSSF |
+| 1946 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Notre Dame | lista de campeões da RSSSF |
+| 1947 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Colts | lista de campeões da RSSSF |
 | 1948 | 9 | 0 (0) | 0 | 0 | 0 / 0 | Malvern | RSSSF (trin48) |
-| 1949 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Malvern | lista de campeões da RSSSF (campeão e vice) |
-| 1950 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maple | lista de campeões da RSSSF (campeão e vice) |
-| 1951 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maple | lista de campeões da RSSSF (campeão e vice) |
-| 1952 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maple | lista de campeões da RSSSF (campeão e vice) |
-| 1953 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maple | lista de campeões da RSSSF (campeão e vice) |
-| 1954 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Sporting Club | lista de campeões da RSSSF (campeão e vice) |
-| 1955 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Sporting Club | lista de campeões da RSSSF (campeão e vice) |
-| 1956 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Notre Dame | lista de campeões da RSSSF (campeão e vice) |
-| 1957 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Colts | lista de campeões da RSSSF (campeão e vice) |
-| 1958 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Shamrock | lista de campeões da RSSSF (campeão e vice) |
-| 1959 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Shamrock | lista de campeões da RSSSF (campeão e vice) |
-| 1960 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maple | lista de campeões da RSSSF (campeão e vice) |
-| 1961 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maple | lista de campeões da RSSSF (campeão e vice) |
-| 1962 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maple | lista de campeões da RSSSF (campeão e vice) |
-| 1963 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maple | lista de campeões da RSSSF (campeão e vice) |
-| 1964 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Paragon | lista de campeões da RSSSF (campeão e vice) |
-| 1965 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF (campeão e vice) |
-| 1966 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF (campeão e vice) |
-| 1967 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maple | lista de campeões da RSSSF (campeão e vice) |
-| 1968 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maple | lista de campeões da RSSSF (campeão e vice) |
-| 1969 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maple | lista de campeões da RSSSF (campeão e vice) |
-| 1970 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF (campeão e vice) |
+| 1949 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Malvern | lista de campeões da RSSSF |
+| 1950 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maple | lista de campeões da RSSSF |
+| 1951 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maple | lista de campeões da RSSSF |
+| 1952 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maple | lista de campeões da RSSSF |
+| 1953 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maple | lista de campeões da RSSSF |
+| 1954 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Sporting Club | lista de campeões da RSSSF |
+| 1955 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Sporting Club | lista de campeões da RSSSF |
+| 1956 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Notre Dame | lista de campeões da RSSSF |
+| 1957 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Colts | lista de campeões da RSSSF |
+| 1958 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Shamrock | lista de campeões da RSSSF |
+| 1959 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Shamrock | lista de campeões da RSSSF |
+| 1960 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maple | lista de campeões da RSSSF |
+| 1961 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maple | lista de campeões da RSSSF |
+| 1962 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maple | lista de campeões da RSSSF |
+| 1963 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maple | lista de campeões da RSSSF |
+| 1964 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Paragon | lista de campeões da RSSSF |
+| 1965 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF |
+| 1966 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF |
+| 1967 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maple | lista de campeões da RSSSF |
+| 1968 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maple | lista de campeões da RSSSF |
+| 1969 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maple | lista de campeões da RSSSF |
+| 1970 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF |
 | 1971 | 0 | 0 (0) | 0 | 0 | 0 / 0 | None | - |
-| 1972 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF (campeão e vice) |
-| 1973 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF (campeão e vice) |
-| 1974 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF (campeão e vice) |
-| 1975 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF (campeão e vice) |
-| 1976 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF (campeão e vice) |
-| 1977 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF (campeão e vice) |
-| 1978 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF (campeão e vice) |
-| 1979 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Police FC | lista de campeões da RSSSF (campeão e vice) |
-| 1980 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF (campeão e vice) |
-| 1981 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF (campeão e vice) |
-| 1982 | 0 | 0 (0) | 0 | 0 | 0 / 0 | ASL Sports | lista de campeões da RSSSF (campeão e vice) |
-| 1983 | 0 | 0 (0) | 0 | 0 | 0 / 0 | ASL Sports | lista de campeões da RSSSF (campeão e vice) |
-| 1984 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF (campeão e vice) |
-| 1985 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF (campeão e vice) |
-| 1986 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Trintoc | lista de campeões da RSSSF (campeão e vice) |
-| 1987 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF (campeão e vice) |
-| 1988 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Trintoc | lista de campeões da RSSSF (campeão e vice) |
-| 1989 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF (campeão e vice) |
-| 1990 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF (campeão e vice) |
-| 1991 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Police FC | lista de campeões da RSSSF (campeão e vice) |
-| 1992 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF (campeão e vice) |
-| 1993 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF (campeão e vice) |
-| 1994 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Police FC | lista de campeões da RSSSF (campeão e vice) |
-| 1995 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF (campeão e vice) |
-| 1996 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF (campeão e vice) |
-| 1997 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF (campeão e vice) |
+| 1972 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF |
+| 1973 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF |
+| 1974 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF |
+| 1975 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF |
+| 1976 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF |
+| 1977 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF |
+| 1978 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF |
+| 1979 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Police FC | lista de campeões da RSSSF |
+| 1980 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF |
+| 1981 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF |
+| 1982 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | Wikipédia en, lista de campeões (National League); a lista da RSSSF dá o ASL Sports, campeão da TTPSL, a liga profissional rival (D-41) |
+| 1983 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | Wikipédia en, lista de campeões (National League); a lista da RSSSF dá o ASL Sports, campeão da TTPSL, a liga profissional rival (D-41) |
+| 1984 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF |
+| 1985 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF |
+| 1986 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Trintoc | lista de campeões da RSSSF |
+| 1987 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF |
+| 1988 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Trintoc | lista de campeões da RSSSF |
+| 1989 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF |
+| 1990 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF |
+| 1991 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Police FC | lista de campeões da RSSSF |
+| 1992 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF |
+| 1993 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF |
+| 1994 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Police FC | lista de campeões da RSSSF |
+| 1995 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF |
+| 1996 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF |
+| 1997 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defence Force | lista de campeões da RSSSF |
 | 1998 | 12 | 90 (90) | 318 | 0 | 0 / 0 | Joe Public | RSSSF (trin98, tabela parcial) |
 | 1999 | 8 | 41 (41) | 143 | 0 | 0 / 0 | Defence Force | RSSSF (trin99, tabela parcial) |
 | 2000 | 8 | 0 (0) | 0 | 0 | 0 / 0 | W Connection | RSSSF (trin00) |
@@ -416,11 +416,11 @@ Gerado por `python coleta/tri-1/importar.py`. Pacote em `data/coleta/tri-1/pacot
 
 ### 1982
 
-- a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
+- a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista; campeão da National League (liga da federação; D-41); a lista da RSSSF dá o ASL Sports, campeão da TTPSL, a liga profissional rival
 
 ### 1983
 
-- a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
+- a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista; campeão da National League (liga da federação; D-41); a lista da RSSSF dá o ASL Sports, campeão da TTPSL, a liga profissional rival
 
 ### 1984
 

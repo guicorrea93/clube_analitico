@@ -6,19 +6,19 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 | Competição | Edições | Sem jogos | Jogos | Gols c/ autor | Cartões | Clubes | Edições ok / div. | No banco | Commit | Achados abertos | Ficha |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Campeonato Mexicano | 158 (1902/03–2026 Clausura) | 2 | 26598 | 72142 | 42825 | 92 | 116 / 33 | não | 85c4da52 | 10 | [mex-1](mex-1.md) |
-| Campeonato Norte-Americano | 63 (1921/22–2025) | 35 | 8708 | 22417 | 30214 | 135 | 25 / 1 | não | 85c4da52 | 15 | [usa-1](usa-1.md) |
-| Campeonato Costarriquenho | 123 (1921–2026 Clausura) | 74 | 7063 | 2995 | 0 | 56 | 40 / 4 | não | 85c4da52 | 14 | [crc-1](crc-1.md) |
-| Campeonato Hondurenho | 89 (1965/66–2026 Clausura) | 35 | 5389 | 2584 | 0 | 55 | 47 / 5 | não | 85c4da52 | 6 | [hon-1](hon-1.md) |
-| Campeonato Guatemalteco | 101 (1942/43–2026 Clausura) | 48 | 6836 | 3004 | 0 | 72 | 48 / 3 | não | 85c4da52 | 9 | [gua-1](gua-1.md) |
-| Campeonato Salvadorenho | 111 (1926–2026 Clausura) | 52 | 6026 | 2791 | 0 | 72 | 51 / 1 | não | 85c4da52 | 10 | [slv-1](slv-1.md) |
-| Campeonato Panamenho | 66 (1988–2026 Clausura) | 15 | 4519 | 1667 | 0 | 34 | 44 / 3 | não | 85c4da52 | 8 | [pan-1](pan-1.md) |
-| Campeonato Canadense | 15 (1983–2026) | 0 | 922 | 3 | 0 | 28 | 7 / 0 | não | 164164dc | 7 | [can-1](can-1.md) |
-| Campeonato Jamaicano | 52 (1973/74–2025/26) | 18 | 5450 | 2461 | 0 | 55 | 16 / 10 | não | ce2affd5 | 10 | [jam-1](jam-1.md) |
-| Campeonato de Curaçao | 96 (1921–2025/26) | 60 | 2906 | 974 | 0 | 50 | 21 / 6 | não | ba98149c | 5 | [cuw-1](cuw-1.md) |
-| Campeonato Haitiano | 70 (1932/33–2025/26 Clôture) | 29 | 4241 | 995 | 0 | 53 | 31 / 3 | não | aa0d5c7c | 5 | [hai-1](hai-1.md) |
-| Campeonato de Trinidad e Tobago | 113 (1908–2025/26) | 90 | 2577 | 267 | 0 | 53 | 18 / 3 | não | 7c84c702 | 11 | [tri-1](tri-1.md) |
-| Campeonato Surinamês | 89 (1923/24–2025/26) | 8 | 4874 | 1477 | 0 | 103 | 27 / 4 | não | bad78986 | 6 | [sur-1](sur-1.md) |
+| Campeonato Mexicano | 158 (1902/03–2026 Clausura) | 2 | 26598 | 72142 | 42825 | 92 | 116 / 33 | não | 95bc8581 | 10 | [mex-1](mex-1.md) |
+| Campeonato Norte-Americano | 63 (1921/22–2025) | 35 | 8708 | 22417 | 30214 | 135 | 25 / 1 | não | 95bc8581 | 15 | [usa-1](usa-1.md) |
+| Campeonato Costarriquenho | 123 (1921–2026 Clausura) | 74 | 7063 | 2995 | 0 | 56 | 40 / 4 | não | 95bc8581 | 14 | [crc-1](crc-1.md) |
+| Campeonato Hondurenho | 89 (1965/66–2026 Clausura) | 35 | 5389 | 2584 | 0 | 55 | 47 / 5 | não | 95bc8581 | 6 | [hon-1](hon-1.md) |
+| Campeonato Guatemalteco | 101 (1942/43–2026 Clausura) | 48 | 6836 | 3004 | 0 | 72 | 48 / 3 | não | 95bc8581 | 9 | [gua-1](gua-1.md) |
+| Campeonato Salvadorenho | 111 (1926–2026 Clausura) | 52 | 6026 | 2791 | 0 | 72 | 51 / 1 | não | 95bc8581 | 10 | [slv-1](slv-1.md) |
+| Campeonato Panamenho | 66 (1988–2026 Clausura) | 15 | 4519 | 1667 | 0 | 34 | 44 / 3 | não | 95bc8581 | 8 | [pan-1](pan-1.md) |
+| Campeonato Canadense | 15 (1983–2026) | 0 | 922 | 3 | 0 | 28 | 7 / 0 | não | 95bc8581 | 7 | [can-1](can-1.md) |
+| Campeonato Jamaicano | 52 (1973/74–2025/26) | 18 | 5450 | 2461 | 0 | 55 | 16 / 10 | não | 95bc8581 | 10 | [jam-1](jam-1.md) |
+| Campeonato de Curaçao | 96 (1921–2025/26) | 60 | 2906 | 974 | 0 | 50 | 21 / 6 | não | 95bc8581 | 5 | [cuw-1](cuw-1.md) |
+| Campeonato Haitiano | 70 (1932/33–2025/26 Clôture) | 29 | 4241 | 995 | 0 | 53 | 31 / 3 | não | 95bc8581 | 5 | [hai-1](hai-1.md) |
+| Campeonato de Trinidad e Tobago | 113 (1908–2025/26) | 90 | 2577 | 267 | 0 | 60 | 18 / 3 | não | 95bc8581 | 11 | [tri-1](tri-1.md) |
+| Campeonato Surinamês | 89 (1923/24–2025/26) | 8 | 4874 | 1477 | 0 | 103 | 27 / 4 | não | 95bc8581 | 6 | [sur-1](sur-1.md) |
 
 ## Pendências de todas as competições
 

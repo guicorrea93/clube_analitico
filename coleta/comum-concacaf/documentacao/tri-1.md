@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 
 - **Edições:** 113, de 1908 a 2025/26; 90 sem jogos.
 - **Jogos:** 2577 (2564 com placar); **gols:** 8303; **gols com autor:** 267 (3%); **cartões:** 0.
-- **Clubes:** 53; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Clubes:** 60; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 112 edições; **tabelas publicadas guardadas para conferência:** 335 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 7c84c702.
+- **No banco:** ainda não; **último commit do pacote:** 95bc8581.
 - **Observação da competição:** Port of Spain Football League (1908-1973), National League (1974-1995), Semi-Professional League (1996-1998) e Professional League / TT Premier League (1999-2025/26), como a contagem de títulos da RSSSF (112). Ficam fora a Tobago League, a Second League e as ligas locais.
 
 ## 2. Edições, fontes e regras
@@ -21,8 +21,10 @@ Titles": 112). Escopo decidido em 02/12/2026 (ok do Guilherme):
 
 - Port of Spain Football League (1908 a 1973): a liga da capital antes da liga nacional, que a RSSSF soma na contagem de
   títulos de Trinidad e Tobago (o Defence Force chega a 29 com ela);
-- National League (1974 a 1995), Semi-Professional League (1996 a 1998) e Professional League / TT Premier League (1999 a
-  2025/26); 1982 e 1983: o campeão da liga profissional rival (ASL Sports), como a lista; 1971 (não terminado) sem campeão;
+- National League (1974 a 1995), Semi-Professional League (1996 a 1998), Professional League (1999 a 2019/20) e TT Premier
+  Football League (desde 2023, TRI1-011); 1971 (não terminado) sem campeão;
+- 1982 e 1983: o campeão da National League, a liga da federação (Defence Force; D-41 B, 09/12/2026), e não o ASL Sports da
+  TTPSL rival que a lista da RSSSF põe: o ASL Sports fica na observação (o campeão vem de explicacoes.CAMPEOES_OUTRAS_FONTES);
 - ficam fora a Tobago League (regional), a Second League e as ligas locais (Eddie Hart, Fyzabad, Mayaro).
 
 Fontes: a página de temporada da RSSSF (casada pelo título "Trinidad and Tobago <temporada>"; a de 2003 se chama 2003/04).
@@ -105,7 +107,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1908 a 1973: Port of Spain Football League <ano>
 - 1974 a 1995: National League <ano>
 - 1996 a 1998: Semi-Professional League <ano>
-- 1999 a 2025/26: Professional League <ano>
+- 1999 a 2019/20: Professional League <ano>
+- 2023 a 2025/26: TT Premier Football League <ano>
 
 **Formato** (fases na ordem, do edicoes.csv):
 
@@ -127,8 +130,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- lista de campeões da RSSSF: 80 edições
+- lista de campeões da RSSSF: 78 edições
 - RSSSF: 32 edições
+- Wikipédia en, lista de campeões: 2 edições
 
 **Observações das edições:**
 
@@ -203,8 +207,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1979: sem página da RSSSF: só o campeão da lista
 - 1980: sem página da RSSSF: só o campeão da lista
 - 1981: a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
-- 1982: a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
-- 1983: a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
+- 1982: a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista; campeão da National League (liga da federação; D-41); a lista da RSSSF dá o ASL Sports, campeão da TTPSL, a liga profissional rival
+- 1983: a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista; campeão da National League (liga da federação; D-41); a lista da RSSSF dá o ASL Sports, campeão da TTPSL, a liga profissional rival
 - 1984: a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
 - 1985: sem página da RSSSF: só o campeão da lista
 - 1986: a página da RSSSF não tem a tabela nem os jogos da liga: só o campeão da lista
@@ -229,7 +233,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Títulos:**
 
-- Defence Force: 29
+- Defence Force: 31
 - Maple: 13
 - Casuals: 10
 - Shamrock: 9
@@ -244,7 +248,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Joe Public: 3
 - Central FC: 3
 - Malvern: 2
-- ASL Sports: 2
 - Trintoc: 2
 - North East Stars: 2
 - Queen's Park de Port of Spain: 1
@@ -263,10 +266,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1909 | Casuals | Shamrock |
 | 1910 | Shamrock | Casuals |
 | 1911 | Shamrock | Casuals |
-| 1912 | Casuals | — |
-| 1913 | Casuals | — |
-| 1914 | Clydesdale | — |
-| 1915 | Clydesdale | — |
+| 1912 | Casuals | Local Forces |
+| 1913 | Casuals | Clydesdale |
+| 1914 | Clydesdale | Shamrock |
+| 1915 | Clydesdale | Shamrock |
 | 1919 | Queen's Park de Port of Spain | — |
 | 1920 | Royal Sussex | — |
 | 1921 | Casuals | — |
@@ -286,66 +289,66 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1935 | Casuals | — |
 | 1936 | Sporting Club | — |
 | 1937 | Sporting Club | — |
-| 1938 | Casuals | — |
+| 1938 | Casuals | Sporting Club |
 | 1939 | Notre Dame | — |
-| 1940 | Casuals | — |
+| 1940 | Casuals | Belmont Battalion |
 | 1941 | Casuals | — |
 | 1942 | Colts | — |
 | 1943 | Fleet Air Arm | — |
 | 1944 | Shamrock | — |
 | 1945 | Colts | — |
-| 1946 | Notre Dame | — |
-| 1947 | Colts | — |
+| 1946 | Notre Dame | Sporting Club |
+| 1947 | Colts | Malvern |
 | 1948 | Malvern | Notre Dame |
-| 1949 | Malvern | — |
-| 1950 | Maple | — |
-| 1951 | Maple | — |
-| 1952 | Maple | — |
-| 1953 | Maple | — |
-| 1954 | Sporting Club | — |
-| 1955 | Sporting Club | — |
-| 1956 | Notre Dame | — |
-| 1957 | Colts | — |
-| 1958 | Shamrock | — |
-| 1959 | Shamrock | — |
-| 1960 | Maple | — |
-| 1961 | Maple | — |
-| 1962 | Maple | — |
-| 1963 | Maple | — |
-| 1964 | Paragon | — |
-| 1965 | Defence Force | — |
-| 1966 | Defence Force | — |
-| 1967 | Maple | — |
-| 1968 | Maple | — |
-| 1969 | Maple | — |
-| 1970 | Defence Force | — |
+| 1949 | Malvern | Maple |
+| 1950 | Maple | Malvern |
+| 1951 | Maple | Notre Dame |
+| 1952 | Maple | Malvern |
+| 1953 | Maple | Sporting Club |
+| 1954 | Sporting Club | Maple |
+| 1955 | Sporting Club | Malvern |
+| 1956 | Notre Dame | Providence |
+| 1957 | Colts | Maple |
+| 1958 | Shamrock | Malvern |
+| 1959 | Shamrock | Malvern |
+| 1960 | Maple | Malvern |
+| 1961 | Maple | Malvern |
+| 1962 | Maple | Shamrock |
+| 1963 | Maple | Defence Force |
+| 1964 | Paragon | Maple |
+| 1965 | Defence Force | Shamrock |
+| 1966 | Defence Force | Maple |
+| 1967 | Maple | Defence Force |
+| 1968 | Maple | Paragon |
+| 1969 | Maple | Malvern |
+| 1970 | Defence Force | Police FC |
 | 1971 | — | — |
-| 1972 | Defence Force | — |
-| 1973 | Defence Force | — |
-| 1974 | Defence Force | — |
-| 1975 | Defence Force | — |
-| 1976 | Defence Force | — |
-| 1977 | Defence Force | — |
-| 1978 | Defence Force | — |
-| 1979 | Police FC | — |
-| 1980 | Defence Force | — |
-| 1981 | Defence Force | — |
-| 1982 | ASL Sports | — |
-| 1983 | ASL Sports | — |
+| 1972 | Defence Force | Malvern |
+| 1973 | Defence Force | Maple |
+| 1974 | Defence Force | Maple |
+| 1975 | Defence Force | Malvern |
+| 1976 | Defence Force | CCI Falcons |
+| 1977 | Defence Force | Malvern |
+| 1978 | Defence Force | Tesoro Palo Seco |
+| 1979 | Police FC | Defence Force |
+| 1980 | Defence Force | ASL Sports |
+| 1981 | Defence Force | Tesoro Palo Seco |
+| 1982 | Defence Force | Forest Reserve Estate Police |
+| 1983 | Defence Force | Forest Reserve Estate Police |
 | 1984 | Defence Force | — |
-| 1985 | Defence Force | — |
-| 1986 | Trintoc | — |
-| 1987 | Defence Force | — |
-| 1988 | Trintoc | — |
-| 1989 | Defence Force | — |
-| 1990 | Defence Force | — |
-| 1991 | Police FC | — |
-| 1992 | Defence Force | — |
-| 1993 | Defence Force | — |
-| 1994 | Police FC | — |
-| 1995 | Defence Force | — |
+| 1985 | Defence Force | Trintoc |
+| 1986 | Trintoc | Defence Force |
+| 1987 | Defence Force | La Brea Angels |
+| 1988 | Trintoc | Defence Force |
+| 1989 | Defence Force | Trintoc |
+| 1990 | Defence Force | Police FC |
+| 1991 | Police FC | Defence Force |
+| 1992 | Defence Force | ECM Motown |
+| 1993 | Defence Force | United Petrotrin |
+| 1994 | Police FC | Defence Force |
+| 1995 | Defence Force | Police FC |
 | 1996 | Defence Force | — |
-| 1997 | Defence Force | — |
+| 1997 | Defence Force | Joe Public |
 | 1998 | Joe Public | Caledonia AIA |
 | 1999 | Defence Force | Joe Public |
 | 2000 | W Connection | Defence Force |
@@ -414,7 +417,10 @@ Regras (docs/coleta/plano-de-coleta.md, seção 2.2), decididas em 02/12/2026:
   SW Drillers; FC South End / South End; Ma Pau;
 - clubes diferentes, pela regra do plano (mudança de cidade = outro clube): North East Stars (Sangre Grande) e AC Port of
   Spain (o mesmo clube mudado para Port of Spain; a RSSSF soma os dois: divergência no relatório); Police FC e Miscellaneous
-  Police; Trintoc e United Petrotrin; Local Forces (1908-1911) e Defence Force;
+  Police; Trintoc e United Petrotrin; Local Forces (1908-1911) e Defence Force; Tesoro Palo Seco (1978, 1981) e United
+  Petrotrin; Forest Reserve Estate Police (1982, 1983) e Police FC; CCI Falcons (1976) e Central Falcons;
+- vices só da lista da Wikipédia ou das páginas da RSSSF (TRI1-010, 09/12/2026): Belmont Battalion ("Belmot" na página),
+  Providence, CCI Falcons, Tesoro Palo Seco ("Tesero" na Wikipédia), Forest Reserve Estate Police, La Brea Angels, ECM Motown;
 - nome que já existe no banco ou em outro pacote: a cidade (conferido com o banco, os pacotes e o teste de carga).
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale.

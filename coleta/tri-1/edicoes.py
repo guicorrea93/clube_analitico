@@ -3,8 +3,10 @@ Titles": 112). Escopo decidido em 02/12/2026 (ok do Guilherme):
 
 - Port of Spain Football League (1908 a 1973): a liga da capital antes da liga nacional, que a RSSSF soma na contagem de
   títulos de Trinidad e Tobago (o Defence Force chega a 29 com ela);
-- National League (1974 a 1995), Semi-Professional League (1996 a 1998) e Professional League / TT Premier League (1999 a
-  2025/26); 1982 e 1983: o campeão da liga profissional rival (ASL Sports), como a lista; 1971 (não terminado) sem campeão;
+- National League (1974 a 1995), Semi-Professional League (1996 a 1998), Professional League (1999 a 2019/20) e TT Premier
+  Football League (desde 2023, TRI1-011); 1971 (não terminado) sem campeão;
+- 1982 e 1983: o campeão da National League, a liga da federação (Defence Force; D-41 B, 09/12/2026), e não o ASL Sports da
+  TTPSL rival que a lista da RSSSF põe: o ASL Sports fica na observação (o campeão vem de explicacoes.CAMPEOES_OUTRAS_FONTES);
 - ficam fora a Tobago League (regional), a Second League e as ligas locais (Eddie Hart, Fyzabad, Mayaro).
 
 Fontes: a página de temporada da RSSSF (casada pelo título "Trinidad and Tobago <temporada>"; a de 2003 se chama 2003/04).
@@ -194,7 +196,7 @@ for _t, _c, _v in lista():
     _a0 = int(_t[:4])
     _a1 = _a0 + 1 if "/" in _t else _a0
     _comp = ("Port of Spain Football League" if _a0 <= 1973 else "National League" if _a0 <= 1995 else
-             "Semi-Professional League" if _a0 <= 1998 else "Professional League")
+             "Semi-Professional League" if _a0 <= 1998 else "Professional League" if _a0 < 2023 else "TT Premier Football League")
     _nome = f"{_comp} {_t}"
     _sc = "temporada não terminada, sem campeão" if not _c else ""
     _pg = paginas_por_titulo().get(PAGINA_DE.get(_t, f"Trinidad and Tobago {_t}"))
@@ -209,6 +211,11 @@ for _t, _c, _v in lista():
     EDICOES.append(_ed)
 
 
+# 1982 e 1983 (TRI1-008, D-41 B): campeão da National League; o da liga rival na observação
+for _t in ("1982", "1983"):
+    _x = next(x for x in EDICOES if x.temporada == _t)
+    _x.obs = "; ".join(o for o in (_x.obs, "campeão da National League (liga da federação; D-41); a lista da RSSSF dá o ASL "
+                                           "Sports, campeão da TTPSL, a liga profissional rival") if o)
 # 1998: a página não tem as rodadas 12, 14, 20 e 21 e a tabela só traz a ordem (e os pontos dos quatro primeiros)
 _e98 = next(x for x in EDICOES if x.temporada == "1998")
 _e98.incompleta = "a página não tem as rodadas 12, 14, 20 e 21; a tabela só traz a ordem dos clubes"
