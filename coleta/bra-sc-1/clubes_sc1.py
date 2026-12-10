@@ -43,6 +43,8 @@ MANUAL_NOVO: dict[str, tuple[str, str]] = {
                                   "do banco fica com o Grêmio Novorizontino, fundado em 2010 (decisão do Guilherme, 20/11/2026)"),
     "20122": ("Linhares EC", "dois clubes de Linhares-ES: o EC (anos 1990) e o FC (anos 2000); o sufixo já distingue"),
     "9783": ("Linhares FC", "dois clubes de Linhares-ES: o EC (anos 1990) e o FC (anos 2000); o sufixo já distingue"),
+    "rs-sc1-torino": ("Torino-SC", "Torino de 1964 (Futebol Nacional, D-60): o carregador não aceita o mesmo nome do Torino FC "
+                                   "da Itália (aviso 9 do agente 1, 10/12/2026)"),
 }
 # grafias do mesmo clube (chave -> chave), como em serie_b/clubes.py
 ALIAS = {

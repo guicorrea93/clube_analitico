@@ -2023,3 +2023,5 @@ Para o agente 1 e o agente de revisão. O Guilherme aceitou as recomendações d
 7. **Conferência:** os 5 estaduais e o Mato-Grossense reimportados. Teste de carga OK; as varreduras não acham nada
    além do item 6. **Pedido ao agente 1:** recarregar bra-pe-1, bra-ba-1, bra-sc-1, bra-go-1, bra-ce-1 e bra-mt-1.
 8. **Plano da revisão de 03/12 da coleta Brasil concluído.** Próximo: o Potiguar (`bra-rn-1`), só com o ok do Guilherme.
+
+**Ajuste de 10/12/2026 (aviso 9 do agente 1):** o clube "Torino" de SC (1964, Futebol Nacional) passou a se chamar "Torino-SC" (`MANUAL_NOVO` em `coleta/bra-sc-1/clubes_sc1.py` e no cadastro comum), porque o carregador não aceita o mesmo nome do Torino FC da Itália. Teste de carga do `bra-sc-1` OK. Falta o agente 1 recarregar o `bra-sc-1` e a `ita-1`.
