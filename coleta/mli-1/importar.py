@@ -36,6 +36,8 @@ from rsssf_africa import chave, reposiciona_pelos_pontos  # noqa: E402
 NIVEL_FASE = {"": 0, "Eliminatórias": 1, "Grupo do rebaixamento": 0, "Desempate do rebaixamento": 0, "Desempate do 2º lugar": 1,
               "Desempate do 6º lugar": 0, "Desempate do 9º lugar": 0, "Fase final": 2, "Mata-mata final": 3,
               "Quartas de final": 4, "Semifinal": 5, "Jogos de classificação": 0, "Jogos de classificação": 0, "Jogos de classificação": 0, "Final": 6, "Desempate do título": 6}
+# título que não vem da lista da RSSSF: a fonte (1993/94, decisão D-45; MLI1-003)
+FONTE_TITULO = {"1993/94": "FIFA (FIFA+: o título de 2024/25 é o 24º do Stade Malien) e Wikipédias en e fr (decisão D-45)"}
 WIKI: dict[str, str] = {}
 TOPS: dict[str, list] = {}
 
@@ -405,7 +407,8 @@ def gravar(eds: list[dict]) -> None:
                                              r["pts"], r["ajuste"],
                                              SITUACAO_FIXA.get(e.temporada, {}).get(r["clube"],
                                                  situacao(r, d["campeao"], r["pos"], bool(e.cancelada))),
-                                             r["fonte"], r.get("anulado") or ("punição/bônus de pontos (tabela publicada)" if r["ajuste"] else "")])
+                                             FONTE_TITULO.get(e.temporada, r["fonte"]) if r["pos"] == 1 else r["fonte"],
+                                             r.get("anulado") or ("punição/bônus de pontos (tabela publicada)" if r["ajuste"] else "")])
         # tabelas publicadas (as da página da RSSSF)
         vistas = set()
         for tb in p["tabelas"]:
@@ -422,9 +425,9 @@ def gravar(eds: list[dict]) -> None:
         # artilheiros: lista da Wikipédia; sem ela, a contagem dos gols com autor (quando quase todos os gols têm autor)
         tops = TOPS.get(e.temporada)
         if tops:
-            for jog, ctxt, ng in tops:
+            for jog, ctxt, ng, *fonte in tops:
                 L["artilheiros"].append([e.temporada, jog, clube(ctxt, e.ano_inicio) or clube(re.sub(r"^(El|Al)[- ]", "", ctxt), e.ano_inicio)
-                                         or ctxt, ng, "Wikipédia (en)"])
+                                         or ctxt, ng, fonte[0] if fonte else "Wikipédia (en)"])
         elif gols_ed and autor_ed >= 0.95 * gols_ed:
             cont = Counter((r[2], r[1]) for r in L["gols"] if r[0].startswith(eid + "-") and r[5] != "contra")
             if cont:

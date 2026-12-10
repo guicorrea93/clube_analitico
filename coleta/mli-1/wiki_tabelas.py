@@ -119,9 +119,25 @@ def campeoes() -> dict[str, tuple[str, str]]:
                             TEMPORADA_WIKI)
 
 
-def artilheiros() -> dict[str, list[tuple[str, str, int]]]:
-    """Sem lista de artilheiros da Wikipédia no Mali: o artilheiro sai da contagem dos gols com autor."""
-    return {}
+# artilheiros dos "Topscorer" das páginas da RSSSF, no fim da liga (logo depois da última rodada): temporada -> [(jogador,
+# clube como a página escreve, gols)]; empatados, os dois. Não há lista de artilheiros na Wikipédia. MLI1-004
+ARTILHEIROS_RSSSF: dict[str, list[tuple[str, str, int]]] = {
+    "1998/99": [("Soumaïla Touré", "USFAS", 12)],                                              # mali99
+    "2000/01": [("Mamadou Kanté", "Stade", 23)],                                               # mali01
+    "2002": [("Soungalo Diakité", "Stade", 25)],                                               # mali02
+    "2002/03": [("Ousmane Coulibaly", "Nianan", 13)],                                          # mali03
+    "2004": [("Mintou Doucouré", "CSK", 14)],                                                  # mali04
+    "2005": [("Jacques Koffi N'Guessan", "AS Réal", 18)],                                      # mali05
+    "2007": [("Bakary Coulibaly (Bako)", "Stade Malien (Bamako)", 16)],                        # mali07
+    "2008/09": [("Ousmane Ben Goïta", "USFAS", 13), ("Mamadou Coulibaly", "Stade Malien Sikasso", 13)],   # mali09
+    "2021/22": [("Moussa Koné", "US Bougouba", 20)],                                           # mali2022
+}
+
+
+def artilheiros() -> dict[str, list[tuple[str, str, int, str]]]:
+    """Artilheiros da RSSSF (ARTILHEIROS_RSSSF): temporada -> [(jogador, clube, gols, fonte)]; nas outras temporadas, a
+    contagem dos gols com autor."""
+    return {t: [(j, c, g, "RSSSF (página da temporada)") for j, c, g in v] for t, v in ARTILHEIROS_RSSSF.items()}
 
 
 if __name__ == "__main__":

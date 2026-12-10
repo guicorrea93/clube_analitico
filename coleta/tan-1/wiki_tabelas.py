@@ -119,9 +119,26 @@ def campeoes() -> dict[str, tuple[str, str]]:
                             TEMPORADA_WIKI)
 
 
-def artilheiros() -> dict[str, list[tuple[str, str, int]]]:
-    """Sem lista de artilheiros da Wikipédia na Tanzânia: o artilheiro sai da contagem dos gols com autor."""
-    return {}
+# artilheiros (TAN1-003): temporada -> [(jogador, clube, gols, fonte)], só onde a fonte se confere:
+# - RSSSF, onde a página dá a temporada inteira (tanz05 e tanz09); as de 2002 e 2003 são só da fase final, a de 2004 é
+#   de outubro (parcial) e a de 2007/08 não dá os gols;
+# - Wikipédia fr ("Meilleurs buteurs", fr_liga.txt) onde a linha cita fonte (BeSoccer, wasomiajira: 2020/21 a 2023/24)
+#   ou a RSSSF confirma (2008/09). As outras linhas da fr ficam de fora: 2005 dá o Abdallah Juma (25), que a RSSSF dá como
+#   artilheiro só do Super Eight de 2003; o artilheiro de 2005 na RSSSF é o Semmy Kessy (15).
+_RSSSF, _FR = "RSSSF (página da temporada)", "Wikipédia fr (lista de artilheiros, com a fonte citada)"
+ARTILHEIROS = {
+    "2005": [("Semmy Kessy", "Bandari", 15, _RSSSF)],
+    "2008/09": [("Boniface Ambani", "Young Africans", 18, _RSSSF + "; a Wikipédia fr dá o mesmo")],
+    "2020/21": [("John Bocco", "Simba", 16, _FR)],
+    "2021/22": [("George Mpole", "Geita Gold", 17, _FR), ("Fiston Mayele", "Young Africans", 17, _FR)],
+    "2022/23": [("Fiston Mayele", "Young Africans", 17, _FR), ("Saidi Ntibazonkiza", "Simba", 17, _FR)],
+    "2023/24": [("Stéphane Aziz Ki", "Young Africans", 21, _FR)],
+}
+
+
+def artilheiros() -> dict[str, list[tuple[str, str, int, str]]]:
+    """Artilheiros de ARTILHEIROS; nas outras temporadas, a contagem dos gols com autor."""
+    return ARTILHEIROS
 
 
 if __name__ == "__main__":

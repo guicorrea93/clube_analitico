@@ -74,7 +74,7 @@ class Edicao:
 
 _LISTA = ([str(a) for a in range(1966, 1977)] + ["1979", "1980"]
           + [f"{a}/{(a + 1) % 100:02d}" for a in range(1980, 1993)]
-          + ["1994/95", "1995/96", "1996/97", "1997/98", "1998/99", "1999/00", "2000/01", "2002", "2002/03", "2004", "2005",
+          + ["1993/94", "1994/95", "1995/96", "1996/97", "1997/98", "1998/99", "1999/00", "2000/01", "2002", "2002/03", "2004", "2005",
              "2005/06", "2007"]
           + [f"{a}/{(a + 1) % 100:02d}" for a in range(2007, 2015)]
           + ["2016", "2017", "2019/20", "2021", "2021/22", "2022/23", "2023/24", "2024/25", "2025/26"])
@@ -115,6 +115,14 @@ for _t, _p in _PARCIAL.items():
 # 1990/91 e 2017: sem campeão
 _POR["1990/91"].cancelada = "anulado (golpe de Estado de março de 1991), sem campeão"
 _POR["2017"].cancelada = "abandonado, sem campeão"
+# 1993/94: a RSSSF diz "not disputed (due to African Nations Cup 1994)", mas a FIFA (FIFA+, "The path of Stade Malien to
+# the Ligue 1 Pro Orange 2024/25 title") chama o título de 2024/25 de 24º do Stade Malien, empatado com o Djoliba, o que só
+# fecha com 1993/94; as Wikipédias en e fr também contam 1993/94 para o Stade Malien. Decisão D-45 B do Guilherme
+# (09/12/2026): o título entra, edição só com o campeão (MLI1-003). 1990/91 continua sem campeão.
+_POR["1993/94"].campeao_rsssf = "Stade Malien"
+_POR["1993/94"].obs = ("só o campeão: a lista da RSSSF dá a temporada como não disputada (Copa Africana de 1994); o título "
+                       "do Stade Malien vem da contagem da FIFA (o de 2024/25 é o 24º do clube) e das Wikipédias en e fr "
+                       "(decisão D-45 do Guilherme)")
 
 # ---------------------------------------------------------------------------------------------------- sistema de pontos
 # 1980/81: "3-2-1 points system"; até 1990/91 a vitória vale 2 (as tabelas de 1988/89 e 1991/92 contam assim); depois, 3

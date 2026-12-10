@@ -2,7 +2,7 @@
 
 Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacote/`.
 
-**Edições:** 56, de 1966 a 2025/26, como a lista de campeões da RSSSF (`malichamp.html`): de 1966 a 1980, o campeonato entre os clubes de Bamako; desde 1980/81, o Championnat National (Ligue 1 desde 2021/22). 1977, 1978, 1993/94 e 2018 sem campeonato; 1990/91 (anulado pelo golpe de Estado) e 2017 (abandonado) sem campeão. Pesquisa de 02/12/2026, aprovada pelo Guilherme.
+**Edições:** 57, de 1966 a 2025/26, como a lista de campeões da RSSSF (`malichamp.html`): de 1966 a 1980, o campeonato entre os clubes de Bamako; desde 1980/81, o Championnat National (Ligue 1 desde 2021/22). 1977, 1978, 1993/94 e 2018 sem campeonato; 1990/91 (anulado pelo golpe de Estado) e 2017 (abandonado) sem campeão. Pesquisa de 02/12/2026, aprovada pelo Guilherme.
 
 **Fora do pacote:** a era colonial (o "Soudan" dos anos 1950), 1960 e 1964 (só numa fonte), 2026/27 (em andamento), a copa, a supercopa e as divisões de baixo.
 
@@ -40,6 +40,7 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 | 1990/91 | 0 | 0 (0) | 0 | 0 | 0 / 0 | — | temporada não terminada |
 | 1991/92 | 4 | 0 (0) | 0 | 0 | 0 / 0 | Djoliba AC | sem jogos (só a classificação incompleta) |
 | 1992/93 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Stade Malien | sem jogos (só o campeão) |
+| 1993/94 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Stade Malien | sem jogos (só o campeão) |
 | 1994/95 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Stade Malien | sem jogos (só o campeão) |
 | 1995/96 | 5 | 0 (0) | 0 | 0 | 0 / 0 | Djoliba AC | sem jogos (só a classificação incompleta) |
 | 1996/97 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Djoliba AC | sem jogos (só o campeão) |
@@ -177,6 +178,10 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 ### 1992/93
 
 - a RSSSF só traz o campeão
+
+### 1993/94
+
+- só o campeão: a lista da RSSSF dá a temporada como não disputada (Copa Africana de 1994); o título do Stade Malien vem da contagem da FIFA (o de 2024/25 é o 24º do clube) e das Wikipédias en e fr (decisão D-45 do Guilherme)
 
 ### 1994/95
 

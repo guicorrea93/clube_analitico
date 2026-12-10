@@ -167,10 +167,10 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
 11. `sdn-1`: commit c5fe5c56, no GitHub (02/12). O título de 2026 depende do CAS (pendência no `documentar.py`).
 12. `mli-1`: pacote pronto (02/12; teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push
     com o ok do Guilherme.
-13. **Coleta parada (09/12):** plano da revisão de 03/12 (`docs/revisao/plano-coleta-africa.md`). Blocos "Antes da
-    próxima coleta" e "Errado no ar" feitos em 09/12; liga a liga, Marrocos, Argélia, Egito e Tunísia feitos em 09/12
-    e África do Sul, Camarões, RD Congo, Angola e Sudão em 10/12 (registro de cada bloco no fim de
-    `docs/coleta/pedidos-africa.md`); falta seguir de cima para baixo (Mali, Tanzânia; Gana já está feito). Depois, `civ-1` (Costa do Marfim): escopo proposto em 09/12 (1960 a 2025/26, 67
+13. **Plano da revisão de 03/12 concluído (10/12)** (`docs/revisao/plano-coleta-africa.md`): blocos "Antes da
+    próxima coleta" e "Errado no ar" em 09/12; liga a liga, Marrocos, Argélia, Egito e Tunísia em 09/12 e África do Sul,
+    Camarões, RD Congo, Angola, Sudão, Mali e Tanzânia em 10/12 (registro de cada bloco no fim de
+    `docs/coleta/pedidos-africa.md`). Sudão 2026: conferir de tempos em tempos se o CAS decidiu (D-28). Depois, `civ-1` (Costa do Marfim): escopo proposto em 09/12 (1960 a 2025/26, 67
     edições, RSSSF = Wikipédia), sem resposta do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 

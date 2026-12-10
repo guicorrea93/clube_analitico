@@ -641,9 +641,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0149,2001,Primeira fase,B,,2001-05-05,,Tukuyu Stars,Coastal Union,0,0,,,,,,,RSSSF,rsssf:tanz01:318,,
 2001-0150,2001,Primeira fase,B,,2001-05-05,,Bandari,Milambo,,,,,awd,,,,RSSSF,rsssf:tanz01:319,,"Milambo dns, awd 2-0"
 2001-0151,2001,Primeira fase,A,,2001-05-07,,Reli Morogoro,Kagera Stars,,,,,n/p,,,,RSSSF,rsssf:tanz01:323,May ?,"decidido fora de campo; jogo anulado; Kagera dns, awarded 2-0 - annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados"
-2001-0152,2001,Primeira fase,A,,2001-05-07,,Arusha FC,KJ44 Karume Rangers,,,,,abd,,,,RSSSF,rsssf:tanz01:326,,abandonado ou suspenso; não vale na tabela
-2001-0153,2001,Primeira fase,A,,2001-05-09,,Bandari,Mtibwa Sugar,1,3,,,,,,,RSSSF,rsssf:tanz01:328,,
-2001-0154,2001,Primeira fase,A,,2001-05-10,,KJ44 Karume Rangers,Coastal Union,0,0,,,,,,,RSSSF,rsssf:tanz01:330,inferred,
+2001-0152,2001,Primeira fase,B,,2001-05-07,,Arusha FC,KJ44 Karume Rangers,,,,,abd,,,,RSSSF,rsssf:tanz01:326,,abandonado ou suspenso; não vale na tabela
+2001-0153,2001,Primeira fase,B,,2001-05-09,,Bandari,Mtibwa Sugar,1,3,,,,,,,RSSSF,rsssf:tanz01:328,,
+2001-0154,2001,Primeira fase,B,,2001-05-10,,KJ44 Karume Rangers,Coastal Union,0,0,,,,,,,RSSSF,rsssf:tanz01:330,inferred,
 2001-0155,2001,Primeira fase,A,,2001-05-10,,Reli Morogoro,Pamba,0,0,,,,,,,RSSSF,rsssf:tanz01:334,,
 2001-0156,2001,Primeira fase,A,,2001-05-10,,Moro United,Kahama United,2,1,,,,,,,RSSSF,rsssf:tanz01:335,,or vs CDA
 2001-0157,2001,Primeira fase,A,,2001-05-10,,Singida United,CDA Dodoma,2,1,,,,,,,RSSSF,rsssf:tanz01:336,,or vs KJ82 Rangers
@@ -654,24 +654,24 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0162,2001,Primeira fase,A,,2001-05-16,,Moro United,Singida United,1,1,,,,,,,RSSSF,rsssf:tanz01:345,,
 2001-0163,2001,Primeira fase,A,,2001-05-16,,Tanzania Prisons,KJ977 Meru Warriors,0,0,,,,,,,RSSSF,rsssf:tanz01:346,,
 2001-0164,2001,Primeira fase,B,,2001-05-16,,Mtibwa Sugar,Nazareth,2,0,,,,,,,RSSSF,rsssf:tanz01:348,,
-2001-0165,2001,Primeira fase,A,,2001-05-17,,Coastal Union,Maji Maji,2,1,,,,,,,RSSSF,rsssf:tanz01:353,,
-2001-0166,2001,Primeira fase,A,,2001-05-17,,Tukuyu Stars,Milambo,4,2,,,,,,,RSSSF,rsssf:tanz01:354,,"inferred; 1-3?, 3-2?"
-2001-0167,2001,Primeira fase,A,,2001-05-17,,Bandari,KJ44 Karume Rangers,4,1,,,,,,,RSSSF,rsssf:tanz01:355,,
-2001-0168,2001,Primeira fase,A,,2001-05-17,,Simba,Arusha FC,5,0,,,,,,,RSSSF,rsssf:tanz01:356,,
-2001-0169,2001,Primeira fase,A,,2001-05-17,,Mtibwa Sugar,Nazareth,,,,,abd,,,,RSSSF,rsssf:tanz01:357,,abandonado ou suspenso; não vale na tabela; abd at 0-0 in 58' due to rain
-2001-0170,2001,Primeira fase,A,,2001-05-17,,Mji Mpwapwa,Toto Africans,2,1,,,,,,,RSSSF,rsssf:tanz01:358,,inferred
-2001-0171,2001,Primeira fase,A,,2001-05-04,,Mtibwa Sugar,Nazareth,3,1,,,,,,,RSSSF,rsssf:tanz01:360,,
+2001-0165,2001,Primeira fase,B,,2001-05-17,,Coastal Union,Maji Maji,2,1,,,,,,,RSSSF,rsssf:tanz01:353,,
+2001-0166,2001,Primeira fase,B,,2001-05-17,,Tukuyu Stars,Milambo,4,2,,,,,,,RSSSF,rsssf:tanz01:354,,"inferred; 1-3?, 3-2?"
+2001-0167,2001,Primeira fase,B,,2001-05-17,,Bandari,KJ44 Karume Rangers,4,1,,,,,,,RSSSF,rsssf:tanz01:355,,
+2001-0168,2001,Primeira fase,B,,2001-05-17,,Simba,Arusha FC,5,0,,,,,,,RSSSF,rsssf:tanz01:356,,
+2001-0169,2001,Primeira fase,B,,2001-05-17,,Mtibwa Sugar,Nazareth,,,,,abd,,,,RSSSF,rsssf:tanz01:357,,abandonado ou suspenso; não vale na tabela; abd at 0-0 in 58' due to rain
+2001-0170,2001,Primeira fase,B,,2001-05-17,,Mji Mpwapwa,Toto Africans,2,1,,,,,,,RSSSF,rsssf:tanz01:358,,inferred
+2001-0171,2001,Primeira fase,B,,2001-05-04,,Mtibwa Sugar,Nazareth,3,1,,,,,,,RSSSF,rsssf:tanz01:360,,
 2001-0172,2001,Primeira fase,B,,2001-05-18,,Maji Maji,Mtibwa Sugar,0,0,,,,,,,RSSSF,rsssf:tanz01:364,,
 2001-0173,2001,Primeira fase,A,,2001-05-20,,KJ977 Meru Warriors,Moro United,1,1,,,,,,,RSSSF,rsssf:tanz01:367,,
 2001-0174,2001,Primeira fase,A,,2001-05-20,,Lipuli,CDA Dodoma,1,0,,,,,,,RSSSF,rsssf:tanz01:368,,
-2001-0175,2001,Primeira fase,A,,2001-05-27,,Milambo,Arusha FC,2,4,,,,,,,RSSSF,rsssf:tanz01:371,,also reported 1-4; Toto African claim
+2001-0175,2001,Primeira fase,B,,2001-05-27,,Milambo,Arusha FC,2,4,,,,,,,RSSSF,rsssf:tanz01:371,,also reported 1-4; Toto African claim
 2001-0176,2001,Primeira fase,A,,2001-05-30,,Kahama United,Young Africans,2,2,,,,,,,RSSSF,rsssf:tanz01:374,,
 2001-0177,2001,Primeira fase,A,,2001-05-30,,Moro United,Reli Morogoro,0,0,,,,,,,RSSSF,rsssf:tanz01:375,,
 2001-0178,2001,Primeira fase,A,,2001-05-30,,Pamba,Kariakoo,0,0,,,,,,,RSSSF,rsssf:tanz01:376,,
-2001-0179,2001,Primeira fase,A,,2001-06-03,,Simba,Coastal Union,2,2,,,,,,,RSSSF,rsssf:tanz01:379,,
-2001-0180,2001,Primeira fase,A,,2001-06-03,,Toto Africans,KJ44 Karume Rangers,3,0,,,,,,,RSSSF,rsssf:tanz01:380,,
+2001-0179,2001,Primeira fase,B,,2001-06-03,,Simba,Coastal Union,2,2,,,,,,,RSSSF,rsssf:tanz01:379,,
+2001-0180,2001,Primeira fase,B,,2001-06-03,,Toto Africans,KJ44 Karume Rangers,3,0,,,,,,,RSSSF,rsssf:tanz01:380,,
 2001-0181,2001,Primeira fase,A,,2001-06-05,,Young Africans,CDA Dodoma,1,0,,,,,,,RSSSF,rsssf:tanz01:383,,
-2001-0182,2001,Primeira fase,A,,2001-06-07,,Simba,Mji Mpwapwa,2,1,,,,,,,RSSSF,rsssf:tanz01:386,,
+2001-0182,2001,Primeira fase,B,,2001-06-07,,Simba,Mji Mpwapwa,2,1,,,,,,,RSSSF,rsssf:tanz01:386,,
 2001-0183,2001,Primeira fase,A,,2001-06-09,,Young Africans,Singida United,6,1,,,,,,,RSSSF,rsssf:tanz01:389,,
 2001-0184,2001,Primeira fase,A,,2001-06-13,,Tanzania Prisons,Singida United,2,0,,,awd,,,,RSSSF,rsssf:tanz01:396,,decidido fora de campo; Singida dns; awarded 2-0
 2001-0185,2001,Primeira fase,B,,2001-06-11,,Mtibwa Sugar,KJ44 Karume Rangers,2,0,,,,,,,RSSSF,rsssf:tanz01:402,,
@@ -694,17 +694,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0202,2001,Primeira fase,B,,2001-06-30,,KJ44 Karume Rangers,Simba,1,2,,,,,,,RSSSF,rsssf:tanz01:454,,
 2001-0203,2001,Primeira fase,B,,2001-07-01,,Bandari,Tukuyu Stars,3,1,,,,,,,RSSSF,rsssf:tanz01:458,,
 2001-0204,2001,Primeira fase,B,,2001-07-01,,Arusha FC,Mtibwa Sugar,2,0,,,awd,,,,RSSSF,rsssf:tanz01:459,,"decidido fora de campo; awarded 2-0, Mtibwa dns"
-2001-0205,2001,Primeira fase,B,,2001-07-03,,Reli Morogoro,Young Africans,0,3,,,,,,,RSSSF,rsssf:tanz01:461,,
+2001-0205,2001,Primeira fase,A,,2001-07-03,,Reli Morogoro,Young Africans,0,3,,,,,,,RSSSF,rsssf:tanz01:461,,
 2001-0206,2001,Primeira fase,B,,2001-07-04,,Coastal Union,Mtibwa Sugar,2,0,,,awd,,,,RSSSF,rsssf:tanz01:463,,"decidido fora de campo; awarded 2-0, Mtibwa dns"
 2001-0207,2001,Primeira fase,B,,2001-07-04,,Maji Maji,Milambo,2,1,,,,,,,RSSSF,rsssf:tanz01:464,,
-2001-0208,2001,Primeira fase,B,,2001-07-04,,CDA Dodoma,Kahama United,1,1,,,,,,,RSSSF,rsssf:tanz01:465,,
+2001-0208,2001,Primeira fase,A,,2001-07-04,,CDA Dodoma,Kahama United,1,1,,,,,,,RSSSF,rsssf:tanz01:465,,
 2001-0209,2001,Primeira fase,B,,2001-07-04,,KJ44 Karume Rangers,Arusha FC,0,0,,,,,,,RSSSF,rsssf:tanz01:466,,
-2001-0210,2001,Primeira fase,B,,2001-07-04,,Singida United,Lipuli,2,0,,,awd,,,,RSSSF,rsssf:tanz01:467,Jul ?,"decidido fora de campo; awarded 2-0, Lipuli dns"
-2001-0211,2001,Primeira fase,B,,2001-07-04,,Moro United,Tanzania Prisons,1,1,,,,,,,RSSSF,rsssf:tanz01:470,,
+2001-0210,2001,Primeira fase,A,,2001-07-04,,Singida United,Lipuli,2,0,,,awd,,,,RSSSF,rsssf:tanz01:467,Jul ?,"decidido fora de campo; awarded 2-0, Lipuli dns"
+2001-0211,2001,Primeira fase,A,,2001-07-04,,Moro United,Tanzania Prisons,1,1,,,,,,,RSSSF,rsssf:tanz01:470,,
 2001-0212,2001,Primeira fase,B,,2001-07-04,,Arusha FC,Coastal Union,0,2,,,awd,,,,RSSSF,rsssf:tanz01:471,,"decidido fora de campo; awarded 0-2, originally 2-1"
-2001-0213,2001,Primeira fase,B,,2001-07-14,,Moro United,Young Africans,0,1,,,,,,,RSSSF,rsssf:tanz01:473,,
-2001-0214,2001,Primeira fase,B,,2001-07-17,,Tanzania Prisons,CDA Dodoma,2,0,,,awd,,,,RSSSF,rsssf:tanz01:475,,"decidido fora de campo; awarded 2-0, CDA dns"
-2001-0215,2001,Primeira fase,B,,2001-07-21,,Young Africans,Pamba,2,0,,,,,,,RSSSF,rsssf:tanz01:477,,
+2001-0213,2001,Primeira fase,A,,2001-07-14,,Moro United,Young Africans,0,1,,,,,,,RSSSF,rsssf:tanz01:473,,
+2001-0214,2001,Primeira fase,A,,2001-07-17,,Tanzania Prisons,CDA Dodoma,2,0,,,awd,,,,RSSSF,rsssf:tanz01:475,,"decidido fora de campo; awarded 2-0, CDA dns"
+2001-0215,2001,Primeira fase,A,,2001-07-21,,Young Africans,Pamba,2,0,,,,,,,RSSSF,rsssf:tanz01:477,,
 2001-0216,2001,Primeira fase,B,,2001-07-22,,Arusha FC,Simba,0,0,,,,,,,RSSSF,rsssf:tanz01:479,,
 2001-0217,2001,Primeira fase,B,,2001-07-22,,Toto Africans,Coastal Union,0,1,,,,,,,RSSSF,rsssf:tanz01:480,,
 2001-0218,2001,Fase final,,1,2001-08-04,,Tanzania Prisons,Simba,0,0,,,,,,,RSSSF,rsssf:tanz01:567,,
@@ -1039,75 +1039,75 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0126,2003,Fase final,,,2003-11-26,,Simba,Arusha FC,2,0,,,,,,,RSSSF,rsssf:tanz03:414,,
 2003-0127,2003,Fase final,,,2003-11-26,,Twiga Sports,Mtibwa Sugar,3,2,,,,,,,RSSSF,rsssf:tanz03:415,,
 2004-0001,2004,Fase única,A,1,2004-04-17,,Young Africans,Tanzania Prisons,1,1,,,,,,,RSSSF,rsssf:tanz04:71,,in Mwanza
-2004-0002,2004,Fase única,,1,2004-04-17,,Reli Kigoma,Vijana,,,,,n/p,,,,RSSSF,rsssf:tanz04:73,,jogo anulado (0-1); annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
+2004-0002,2004,Fase única,A,1,2004-04-17,,Reli Kigoma,Vijana,,,,,n/p,,,,RSSSF,rsssf:tanz04:73,,jogo anulado (0-1); annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
 2004-0003,2004,Fase única,A,1,2004-04-17,,Polisi Dodoma,Transit Camp,1,0,,,,,,,RSSSF,rsssf:tanz04:74,,
 2004-0004,2004,Fase única,A,1,2004-04-17,,Bandari,Arusha FC,1,0,,,,,,,RSSSF,rsssf:tanz04:76,,
 2004-0005,2004,Fase única,A,1,2004-04-17,,Maji Maji,KJ44 Karume Rangers,0,0,,,,,,,RSSSF,rsssf:tanz04:78,,
-2004-0006,2004,Fase única,,1,2004-04-17,,Twiga Sports,Kariakoo,,,,,n/p,,,,RSSSF,rsssf:tanz04:79,Edibily Lunyamila,jogo anulado (1-0); annulled; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
+2004-0006,2004,Fase única,B,1,2004-04-17,,Twiga Sports,Kariakoo,,,,,n/p,,,,RSSSF,rsssf:tanz04:79,Edibily Lunyamila,jogo anulado (1-0); annulled; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
 2004-0007,2004,Fase única,B,1,2004-04-17,,Mtibwa Sugar,Tukuyu Stars,2,0,,,,,,,RSSSF,rsssf:tanz04:81,,
 2004-0008,2004,Fase única,B,1,2004-04-18,,Simba,Kahama United,3,0,,,,,,,RSSSF,rsssf:tanz04:83,,in Shinyanga
 2004-0009,2004,Fase única,B,1,2004-04-18,,JKT Tanzania,Mji Mpwapwa,0,1,,,,,,,RSSSF,rsssf:tanz04:85,,
-2004-0010,2004,Fase única,,1,2004-04-19,,Pallsons,Moro United,,,,,n/p,,,,RSSSF,rsssf:tanz04:87,,jogo anulado (1-2); in Shinyanga; annulled; o Pallsons desistiu em 3/6; a campanha foi anulada
+2004-0010,2004,Fase única,B,1,2004-04-19,,Pallsons,Moro United,,,,,n/p,,,,RSSSF,rsssf:tanz04:87,,jogo anulado (1-2); in Shinyanga; annulled; o Pallsons desistiu em 3/6; a campanha foi anulada
 2004-0011,2004,Fase única,A,2,2004-04-21,,Young Africans,Polisi Dodoma,5,1,,,,,,,RSSSF,rsssf:tanz04:91,,in Mwanza
-2004-0012,2004,Fase única,,2,2004-04-21,,Reli Kigoma,Tanzania Prisons,,,,,n/p,,,,RSSSF,rsssf:tanz04:94,"Shaaban Mtupa 42, Ngecha Shamte 63",jogo anulado (0-2); annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
+2004-0012,2004,Fase única,A,2,2004-04-21,,Reli Kigoma,Tanzania Prisons,,,,,n/p,,,,RSSSF,rsssf:tanz04:94,"Shaaban Mtupa 42, Ngecha Shamte 63",jogo anulado (0-2); annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
 2004-0013,2004,Fase única,A,2,2004-04-21,,Bandari,KJ44 Karume Rangers,1,0,,,,,,,RSSSF,rsssf:tanz04:96,,
 2004-0014,2004,Fase única,A,2,2004-04-21,,Maji Maji,Arusha FC,2,0,,,,,,,RSSSF,rsssf:tanz04:97,,
-2004-0015,2004,Fase única,,2,2004-04-21,,Simba,Pallsons,,,,,n/p,,,,RSSSF,rsssf:tanz04:99,"Said Sued 20pen, Athumani Machuppa 24, Ulimboka Mwakingwe 60, Yahya Akilimali 76, Primus Kasonso 80; Bakari Omari 0-1",jogo anulado (5-1); in Shinyanga; annulled; o Pallsons desistiu em 3/6; a campanha foi anulada
+2004-0015,2004,Fase única,B,2,2004-04-21,,Simba,Pallsons,,,,,n/p,,,,RSSSF,rsssf:tanz04:99,"Said Sued 20pen, Athumani Machuppa 24, Ulimboka Mwakingwe 60, Yahya Akilimali 76, Primus Kasonso 80; Bakari Omari 0-1",jogo anulado (5-1); in Shinyanga; annulled; o Pallsons desistiu em 3/6; a campanha foi anulada
 2004-0016,2004,Fase única,B,2,2004-04-21,,Kahama United,Moro United,0,0,,,,,,,RSSSF,rsssf:tanz04:102,,
 2004-0017,2004,Fase única,B,2,2004-04-21,,Twiga Sports,JKT Tanzania,0,0,,,,,,,RSSSF,rsssf:tanz04:103,,in Tanga
 2004-0018,2004,Fase única,B,2,2004-04-21,,Mtibwa Sugar,Mji Mpwapwa,1,0,,,,,,,RSSSF,rsssf:tanz04:104,,
-2004-0019,2004,Fase única,,2,2004-04-21,,Kariakoo,Tukuyu Stars,,,,,n/p,,,,RSSSF,rsssf:tanz04:105,,jogo anulado (1-0); annulled; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
+2004-0019,2004,Fase única,B,2,2004-04-21,,Kariakoo,Tukuyu Stars,,,,,n/p,,,,RSSSF,rsssf:tanz04:105,,jogo anulado (1-0); annulled; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
 2004-0020,2004,Fase única,A,2,2004-04-22,,Transit Camp,Vijana,1,0,,,,,,,RSSSF,rsssf:tanz04:107,,in Kigoma
 2004-0021,2004,Fase única,B,3,2004-04-24,,Twiga Sports,Kahama United,2,1,,,,,,,RSSSF,rsssf:tanz04:111,,
 2004-0022,2004,Fase única,A,3,2004-04-25,,Young Africans,Vijana,2,0,,,,,,,RSSSF,rsssf:tanz04:113,,
 2004-0023,2004,Fase única,A,3,2004-04-25,,Maji Maji,Bandari,0,0,,,,,,,RSSSF,rsssf:tanz04:115,,
 2004-0024,2004,Fase única,A,3,2004-04-25,,Transit Camp,Tanzania Prisons,0,1,,,,,,,RSSSF,rsssf:tanz04:116,,in Kigoma
 2004-0025,2004,Fase única,A,3,2004-04-25,,Arusha FC,KJ44 Karume Rangers,2,0,,,,,,,RSSSF,rsssf:tanz04:118,,
-2004-0026,2004,Fase única,,3,2004-04-25,,Reli Kigoma,Polisi Dodoma,,,,,n/p,,,,RSSSF,rsssf:tanz04:120,,jogo anulado (1-2); annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
-2004-0027,2004,Fase única,,3,2004-04-25,,Pallsons,JKT Tanzania,,,,,n/p,,,,RSSSF,rsssf:tanz04:121,Happymark Marcel 19; Grayson Haule 54,jogo anulado (1-1); annulled; o Pallsons desistiu em 3/6; a campanha foi anulada
-2004-0028,2004,Fase única,,3,2004-04-25,,Kariakoo,Mji Mpwapwa,,,,,n/p,,,,RSSSF,rsssf:tanz04:123,,jogo anulado (0-0); annulled; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
+2004-0026,2004,Fase única,A,3,2004-04-25,,Reli Kigoma,Polisi Dodoma,,,,,n/p,,,,RSSSF,rsssf:tanz04:120,,jogo anulado (1-2); annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
+2004-0027,2004,Fase única,B,3,2004-04-25,,Pallsons,JKT Tanzania,,,,,n/p,,,,RSSSF,rsssf:tanz04:121,Happymark Marcel 19; Grayson Haule 54,jogo anulado (1-1); annulled; o Pallsons desistiu em 3/6; a campanha foi anulada
+2004-0028,2004,Fase única,B,3,2004-04-25,,Kariakoo,Mji Mpwapwa,,,,,n/p,,,,RSSSF,rsssf:tanz04:123,,jogo anulado (0-0); annulled; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
 2004-0029,2004,Fase única,B,3,2004-04-26,,Moro United,Tukuyu Stars,3,0,,,,,,,RSSSF,rsssf:tanz04:125,,
 2004-0030,2004,Fase única,B,3,2004-05-30,,Simba,Mtibwa Sugar,2,0,,,,,,,RSSSF,rsssf:tanz04:128,,
 2004-0031,2004,Fase única,A,4,2004-04-28,,Arusha FC,Young Africans,3,4,,,,,,,RSSSF,rsssf:tanz04:133,,
-2004-0032,2004,Fase única,,4,2004-04-28,,Transit Camp,Reli Kigoma,,,,,n/p,,,,RSSSF,rsssf:tanz04:136,"Ibrahim Nyandindi 10, Lucas Simon 81; Nusura Malanga 52",jogo anulado (2-1); in Kigoma; annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
+2004-0032,2004,Fase única,A,4,2004-04-28,,Transit Camp,Reli Kigoma,,,,,n/p,,,,RSSSF,rsssf:tanz04:136,"Ibrahim Nyandindi 10, Lucas Simon 81; Nusura Malanga 52",jogo anulado (2-1); in Kigoma; annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
 2004-0033,2004,Fase única,A,4,2004-04-28,,Vijana,Bandari,0,0,,,,,,,RSSSF,rsssf:tanz04:138,,in Tanga
 2004-0034,2004,Fase única,A,4,2004-04-28,,Polisi Dodoma,Maji Maji,0,0,,,,,,,RSSSF,rsssf:tanz04:139,,
-2004-0035,2004,Fase única,,4,2004-04-28,,Mji Mpwapwa,Pallsons,,,,,n/p,,,,RSSSF,rsssf:tanz04:140,"Sunday Frank 70, George Masi 71, Kassim Idoa 86; Robert Damian 60, Bakari Mbondei 68",jogo anulado (3-2); annulled; o Pallsons desistiu em 3/6; a campanha foi anulada
+2004-0035,2004,Fase única,B,4,2004-04-28,,Mji Mpwapwa,Pallsons,,,,,n/p,,,,RSSSF,rsssf:tanz04:140,"Sunday Frank 70, George Masi 71, Kassim Idoa 86; Robert Damian 60, Bakari Mbondei 68",jogo anulado (3-2); annulled; o Pallsons desistiu em 3/6; a campanha foi anulada
 2004-0036,2004,Fase única,B,4,2004-04-28,,Moro United,Twiga Sports,0,1,,,,,,,RSSSF,rsssf:tanz04:143,,
 2004-0037,2004,Fase única,A,4,2004-04-29,,Tanzania Prisons,KJ44 Karume Rangers,1,0,,,,,,,RSSSF,rsssf:tanz04:146,,
-2004-0038,2004,Fase única,,4,2004-04-29,,Mtibwa Sugar,Kariakoo,,,,,n/p,,,,RSSSF,rsssf:tanz04:148,"Mussa Hassan “Mgosi” 30, Godfrey Mhando 56, 88",jogo anulado (3-0); annulled; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
+2004-0038,2004,Fase única,B,4,2004-04-29,,Mtibwa Sugar,Kariakoo,,,,,n/p,,,,RSSSF,rsssf:tanz04:148,"Mussa Hassan “Mgosi” 30, Godfrey Mhando 56, 88",jogo anulado (3-0); annulled; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
 2004-0039,2004,Fase única,B,4,2004-04-29,,Tukuyu Stars,Kahama United,2,1,,,,,,,RSSSF,rsssf:tanz04:150,,
 2004-0040,2004,Fase única,B,4,2004-05-13,,JKT Tanzania,Simba,1,1,,,,,,,RSSSF,rsssf:tanz04:152,,
 2004-0041,2004,Fase única,A,5,2004-05-01,,KJ44 Karume Rangers,Young Africans,0,2,,,,,,,RSSSF,rsssf:tanz04:156,,
-2004-0042,2004,Fase única,,5,2004-05-01,,Moro United,Kariakoo,,,,,n/p,,,,RSSSF,rsssf:tanz04:158,"Azizi Hunter 39, Tito Andrew 49",jogo anulado (2-0); annulled; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
-2004-0043,2004,Fase única,,5,2004-05-01,,Twiga Sports,Pallsons,,,,,n/p,,,,RSSSF,rsssf:tanz04:160,,jogo anulado (2-1); in Tanga; annulled; o Pallsons desistiu em 3/6; a campanha foi anulada
+2004-0042,2004,Fase única,B,5,2004-05-01,,Moro United,Kariakoo,,,,,n/p,,,,RSSSF,rsssf:tanz04:158,"Azizi Hunter 39, Tito Andrew 49",jogo anulado (2-0); annulled; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
+2004-0043,2004,Fase única,B,5,2004-05-01,,Twiga Sports,Pallsons,,,,,n/p,,,,RSSSF,rsssf:tanz04:160,,jogo anulado (2-1); in Tanga; annulled; o Pallsons desistiu em 3/6; a campanha foi anulada
 2004-0044,2004,Fase única,B,5,2004-05-01,,Mji Mpwapwa,Kahama United,0,0,,,,,,,RSSSF,rsssf:tanz04:161,,
 2004-0045,2004,Fase única,B,5,2004-05-01,,Mtibwa Sugar,JKT Tanzania,1,1,,,,,,,RSSSF,rsssf:tanz04:163,,
 2004-0046,2004,Fase única,A,5,2004-05-01,,Vijana,Maji Maji,2,0,,,,,,,RSSSF,rsssf:tanz04:165,,
 2004-0047,2004,Fase única,A,5,2004-05-02,,Tanzania Prisons,Polisi Dodoma,1,0,,,,,,,RSSSF,rsssf:tanz04:167,,
-2004-0048,2004,Fase única,,5,2004-05-05,,Arusha FC,Reli Kigoma,,,,,n/p,,,,RSSSF,rsssf:tanz04:170,date unknown; inferred,jogo anulado (2-0); inferred; 2-1?; annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
+2004-0048,2004,Fase única,A,5,2004-05-05,,Arusha FC,Reli Kigoma,,,,,n/p,,,,RSSSF,rsssf:tanz04:170,date unknown; inferred,jogo anulado (2-0); inferred; 2-1?; annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
 2004-0049,2004,Fase única,A,5,2004-05-05,,Bandari,Transit Camp,0,2,,,,,,,RSSSF,rsssf:tanz04:172,,
 2004-0050,2004,Fase única,B,5,2004-05-22,,Tukuyu Stars,Simba,0,1,,,,,,,RSSSF,rsssf:tanz04:174,,
 2004-0051,2004,Fase única,B,6,2004-05-05,,Tukuyu Stars,Twiga Sports,0,0,,,,,,,RSSSF,rsssf:tanz04:179,,
-2004-0052,2004,Fase única,,6,2004-05-05,,Kahama United,Pallsons,,,,,n/p,,,,RSSSF,rsssf:tanz04:180,,jogo anulado (0-1); annulled; o Pallsons desistiu em 3/6; a campanha foi anulada
+2004-0052,2004,Fase única,B,6,2004-05-05,,Kahama United,Pallsons,,,,,n/p,,,,RSSSF,rsssf:tanz04:180,,jogo anulado (0-1); annulled; o Pallsons desistiu em 3/6; a campanha foi anulada
 2004-0053,2004,Fase única,B,6,2004-05-05,,Mtibwa Sugar,Moro United,2,1,,,,,,,RSSSF,rsssf:tanz04:181,,
 2004-0054,2004,Fase única,A,6,2004-05-08,,Maji Maji,Transit Camp,1,1,,,,,,,RSSSF,rsssf:tanz04:184,,
 2004-0055,2004,Fase única,A,6,2004-05-08,,Polisi Dodoma,Vijana,1,1,,,,,,,RSSSF,rsssf:tanz04:185,,inferred
 2004-0056,2004,Fase única,A,6,2004-05-08,,Arusha FC,Tanzania Prisons,0,1,,,,,,,RSSSF,rsssf:tanz04:186,,
-2004-0057,2004,Fase única,,6,2004-05-08,,KJ44 Karume Rangers,Reli Kigoma,,,,,n/p,,,,RSSSF,rsssf:tanz04:188,,jogo anulado (3-0); inferred; 3-1?; annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
+2004-0057,2004,Fase única,A,6,2004-05-08,,KJ44 Karume Rangers,Reli Kigoma,,,,,n/p,,,,RSSSF,rsssf:tanz04:188,,jogo anulado (3-0); inferred; 3-1?; annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
 2004-0058,2004,Fase única,A,6,2004-05-09,,Bandari,Young Africans,1,1,,,,,,,RSSSF,rsssf:tanz04:190,,
 2004-0059,2004,Fase única,B,6,2004-05-18,,Mji Mpwapwa,Simba,1,2,,,,,,,RSSSF,rsssf:tanz04:193,,
-2004-0060,2004,Fase única,,6,2004-05-23,,JKT Tanzania,Kariakoo,,,,,n/p,,,,RSSSF,rsssf:tanz04:196,"Jemedari Said 22, David Ngangaga 69",jogo anulado (2-0); annulled; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
+2004-0060,2004,Fase única,B,6,2004-05-23,,JKT Tanzania,Kariakoo,,,,,n/p,,,,RSSSF,rsssf:tanz04:196,"Jemedari Said 22, David Ngangaga 69",jogo anulado (2-0); annulled; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
 2004-0061,2004,Fase única,A,7,2004-05-06,,Maji Maji,Young Africans,1,1,,,,,,,RSSSF,rsssf:tanz04:201,,
 2004-0062,2004,Fase única,B,7,2004-05-08,,Mji Mpwapwa,Twiga Sports,2,0,,,,,,,RSSSF,rsssf:tanz04:204,,2-1?
 2004-0063,2004,Fase única,B,7,2004-05-08,,JKT Tanzania,Moro United,1,2,,,,,,,RSSSF,rsssf:tanz04:205,,inferred
-2004-0064,2004,Fase única,,7,2004-05-09,,Tukuyu Stars,Pallsons,,,,,n/p,,,,RSSSF,rsssf:tanz04:207,"Kevin Mponzi, Ezekiel Saambili, Emmanuel Mwakamwaga; Akida Mrisho",jogo anulado (3-1); annulled; o Pallsons desistiu em 3/6; a campanha foi anulada
+2004-0064,2004,Fase única,B,7,2004-05-09,,Tukuyu Stars,Pallsons,,,,,n/p,,,,RSSSF,rsssf:tanz04:207,"Kevin Mponzi, Ezekiel Saambili, Emmanuel Mwakamwaga; Akida Mrisho",jogo anulado (3-1); annulled; o Pallsons desistiu em 3/6; a campanha foi anulada
 2004-0065,2004,Fase única,A,7,2004-05-12,,Polisi Dodoma,Arusha FC,2,0,,,,,,,RSSSF,rsssf:tanz04:211,date unknown; inferred,1-0?
-2004-0066,2004,Fase única,,7,2004-05-12,,Bandari,Reli Kigoma,,,,,n/p,,,,RSSSF,rsssf:tanz04:213,,jogo anulado (2-0); 2-1?; annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
+2004-0066,2004,Fase única,A,7,2004-05-12,,Bandari,Reli Kigoma,,,,,n/p,,,,RSSSF,rsssf:tanz04:213,,jogo anulado (2-0); 2-1?; annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
 2004-0067,2004,Fase única,A,7,2004-05-12,,Vijana,Tanzania Prisons,0,0,,,,,,,RSSSF,rsssf:tanz04:214,,
 2004-0068,2004,Fase única,A,7,2004-05-12,,KJ44 Karume Rangers,Transit Camp,1,0,,,,,,,RSSSF,rsssf:tanz04:215,,
 2004-0069,2004,Fase única,B,7,2004-05-26,,Kahama United,Mtibwa Sugar,1,0,,,,,,,RSSSF,rsssf:tanz04:217,,
-2004-0070,2004,Fase única,,7,2004-06-06,,Kariakoo,Simba,,,,,n/p,,,,RSSSF,rsssf:tanz04:219,Haruna Moshi,jogo anulado (0-1); annulled; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
+2004-0070,2004,Fase única,B,7,2004-06-06,,Kariakoo,Simba,,,,,n/p,,,,RSSSF,rsssf:tanz04:219,Haruna Moshi,jogo anulado (0-1); annulled; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
 2004-0071,2004,Fase única,A,8,2004-05-15,,KJ44 Karume Rangers,Polisi Dodoma,0,2,,,,,,,RSSSF,rsssf:tanz04:224,,
 2004-0072,2004,Fase única,A,8,2004-05-15,,Vijana,Arusha FC,1,1,,,,,,,RSSSF,rsssf:tanz04:226,,inferred
 2004-0073,2004,Fase única,B,8,2004-05-15,,Mji Mpwapwa,Tukuyu Stars,2,2,,,,,,,RSSSF,rsssf:tanz04:227,,inferred
@@ -1115,47 +1115,47 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0075,2004,Fase única,A,8,2004-05-16,,Young Africans,Transit Camp,1,0,,,,,,,RSSSF,rsssf:tanz04:231,,in Mwanza
 2004-0076,2004,Fase única,A,8,2004-05-16,,Tanzania Prisons,Bandari,1,0,,,,,,,RSSSF,rsssf:tanz04:233,,
 2004-0077,2004,Fase única,B,8,2004-05-16,,Twiga Sports,Mtibwa Sugar,0,0,,,,,,,RSSSF,rsssf:tanz04:235,,
-2004-0078,2004,Fase única,,8,2004-05-18,,Reli Kigoma,Maji Maji,,,,,n/p,,,,RSSSF,rsssf:tanz04:237,,jogo anulado (2-0); annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
+2004-0078,2004,Fase única,A,8,2004-05-18,,Reli Kigoma,Maji Maji,,,,,n/p,,,,RSSSF,rsssf:tanz04:237,,jogo anulado (2-0); annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
 2004-0079,2004,Fase única,,8,2004-05-19,,Pallsons,Kariakoo,,,,,n/p,,,,RSSSF,rsssf:tanz04:239,,jogo anulado; neither team showed; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada; o Pallsons desistiu em 3/6; a campanha foi anulada
 2004-0080,2004,Fase única,B,8,2004-05-30,,Kahama United,JKT Tanzania,0,0,,,,,,,RSSSF,rsssf:tanz04:241,,
 2004-0081,2004,Fase única,B,9,2004-05-12,,Moro United,Mji Mpwapwa,2,0,,,,,,,RSSSF,rsssf:tanz04:245,,
-2004-0082,2004,Fase única,,9,2004-05-15,,Kahama United,Kariakoo,,,,,n/p,,,,RSSSF,rsssf:tanz04:248,,"decidido fora de campo; jogo anulado; awarded 2-0, Kariakoo dns; annulled; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada"
+2004-0082,2004,Fase única,B,9,2004-05-15,,Kahama United,Kariakoo,,,,,n/p,,,,RSSSF,rsssf:tanz04:248,,"decidido fora de campo; jogo anulado; awarded 2-0, Kariakoo dns; annulled; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada"
 2004-0083,2004,Fase única,B,9,2004-05-18,,JKT Tanzania,Tukuyu Stars,1,1,,,,,,,RSSSF,rsssf:tanz04:250,,
 2004-0084,2004,Fase única,A,9,2004-05-22,,Polisi Dodoma,Bandari,3,0,,,,,,,RSSSF,rsssf:tanz04:253,,
 2004-0085,2004,Fase única,A,9,2004-05-22,,KJ44 Karume Rangers,Vijana,0,2,,,,,,,RSSSF,rsssf:tanz04:254,,
 2004-0086,2004,Fase única,A,9,2004-05-22,,Transit Camp,Arusha FC,1,0,,,,,,,RSSSF,rsssf:tanz04:255,,in Kigoma
-2004-0087,2004,Fase única,,9,2004-05-22,,Pallsons,Mtibwa Sugar,,,,,n/p,,,,RSSSF,rsssf:tanz04:256,,"decidido fora de campo; jogo anulado; awarded 0-2, Pallsons dns; annulled; o Pallsons desistiu em 3/6; a campanha foi anulada"
-2004-0088,2004,Fase única,,9,2004-05-23,,Reli Kigoma,Young Africans,,,,,n/p,,,,RSSSF,rsssf:tanz04:258,"Patrick Katalay 34, Omary Changa 89",jogo anulado (0-2); annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
+2004-0087,2004,Fase única,B,9,2004-05-22,,Pallsons,Mtibwa Sugar,,,,,n/p,,,,RSSSF,rsssf:tanz04:256,,"decidido fora de campo; jogo anulado; awarded 0-2, Pallsons dns; annulled; o Pallsons desistiu em 3/6; a campanha foi anulada"
+2004-0088,2004,Fase única,A,9,2004-05-23,,Reli Kigoma,Young Africans,,,,,n/p,,,,RSSSF,rsssf:tanz04:258,"Patrick Katalay 34, Omary Changa 89",jogo anulado (0-2); annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
 2004-0089,2004,Fase única,A,9,2004-05-23,,Tanzania Prisons,Maji Maji,2,1,,,,,,,RSSSF,rsssf:tanz04:260,,
 2004-0090,2004,Fase única,B,9,2004-05-27,,Simba,Twiga Sports,1,0,,,,,,,RSSSF,rsssf:tanz04:263,,in Shinyanga
 2004-0091,2004,Fase única,A,10,2004-05-26,,Vijana,Polisi Dodoma,0,0,,,,,,,RSSSF,rsssf:tanz04:270,,in Tanga
 2004-0092,2004,Fase única,A,10,2004-05-26,,KJ44 Karume Rangers,Maji Maji,0,0,,,,,,,RSSSF,rsssf:tanz04:271,,
-2004-0093,2004,Fase única,,10,2004-05-26,,Reli Kigoma,Arusha FC,,,,,n/p,,,,RSSSF,rsssf:tanz04:272,"John Paul 14, Nusura Malanga 57; Sunday Mushi 89",jogo anulado (2-1); annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
+2004-0093,2004,Fase única,A,10,2004-05-26,,Reli Kigoma,Arusha FC,,,,,n/p,,,,RSSSF,rsssf:tanz04:272,"John Paul 14, Nusura Malanga 57; Sunday Mushi 89",jogo anulado (2-1); annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
 2004-0094,2004,Fase única,A,10,2004-05-27,,Transit Camp,Young Africans,0,1,,,,,,,RSSSF,rsssf:tanz04:275,,in Kigoma
 2004-0095,2004,Fase única,A,10,2004-05-28,,Bandari,Tanzania Prisons,0,0,,,,,,,RSSSF,rsssf:tanz04:278,,
 2004-0096,2004,Fase única,B,10,2004-06-05,,Twiga Sports,Mji Mpwapwa,2,1,,,,,,,RSSSF,rsssf:tanz04:280,,in Tanga
 2004-0097,2004,Fase única,B,10,2004-06-05,,Moro United,JKT Tanzania,1,0,,,,,,,RSSSF,rsssf:tanz04:282,,
-2004-0098,2004,Fase única,,10,2004-06-05,,Pallsons,Kahama United,,,,,n/p,,,,RSSSF,rsssf:tanz04:284,,jogo anulado; in Shinyanga; o Pallsons desistiu em 3/6; a campanha foi anulada
+2004-0098,2004,Fase única,B,10,2004-06-05,,Pallsons,Kahama United,,,,,n/p,,,,RSSSF,rsssf:tanz04:284,,jogo anulado; in Shinyanga; o Pallsons desistiu em 3/6; a campanha foi anulada
 2004-0099,2004,Fase única,B,10,2004-06-12,,Mtibwa Sugar,Simba,0,1,,,,,,,RSSSF,rsssf:tanz04:287,,
 2004-0100,2004,Fase única,A,11,2004-05-30,,Maji Maji,Vijana,1,0,,,,,,,RSSSF,rsssf:tanz04:291,Stephen Mapunda 75]              protest Vijana players; result stood?!,abandoned in 80' at 1-0 due to
-2004-0101,2004,Fase única,,11,2004-05-31,,Reli Kigoma,KJ44 Karume Rangers,,,,,n/p,,,,RSSSF,rsssf:tanz04:294,Hamad Kalombo 40,jogo anulado (1-0); annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
+2004-0101,2004,Fase única,A,11,2004-05-31,,Reli Kigoma,KJ44 Karume Rangers,,,,,n/p,,,,RSSSF,rsssf:tanz04:294,Hamad Kalombo 40,jogo anulado (1-0); annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
 2004-0102,2004,Fase única,A,11,2004-05-31,,Young Africans,Arusha FC,0,1,,,,,,,RSSSF,rsssf:tanz04:296,,in Mwanza
 2004-0103,2004,Fase única,A,11,2004-06-02,,Polisi Dodoma,Tanzania Prisons,1,0,,,,,,,RSSSF,rsssf:tanz04:299,,
 2004-0104,2004,Fase única,A,11,2004-06-02,,Transit Camp,Bandari,1,3,,,,,,,RSSSF,rsssf:tanz04:300,,in Kigoma] [inferred; played later?
 2004-0105,2004,Fase única,B,11,2004-06-12,,JKT Tanzania,Kahama United,1,1,,,,,,,RSSSF,rsssf:tanz04:302,,inferred
-2004-0106,2004,Fase única,,11,2004-06-13,,Moro United,Pallsons,,,,,n/p,,,,RSSSF,rsssf:tanz04:304,,jogo anulado; o Pallsons desistiu em 3/6; a campanha foi anulada
-2004-0107,2004,Fase única,,11,2004-06-16,,Mji Mpwapwa,Kariakoo,,,,,n/p,,,,RSSSF,rsssf:tanz04:306,,jogo anulado; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
+2004-0106,2004,Fase única,B,11,2004-06-13,,Moro United,Pallsons,,,,,n/p,,,,RSSSF,rsssf:tanz04:304,,jogo anulado; o Pallsons desistiu em 3/6; a campanha foi anulada
+2004-0107,2004,Fase única,B,11,2004-06-16,,Mji Mpwapwa,Kariakoo,,,,,n/p,,,,RSSSF,rsssf:tanz04:306,,jogo anulado; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
 2004-0108,2004,Fase única,B,11,2004-06-16,,Tukuyu Stars,Mtibwa Sugar,0,0,,,,,,,RSSSF,rsssf:tanz04:307,,
 2004-0109,2004,Fase única,B,11,2004-07-18,,Twiga Sports,Simba,1,2,,,,,,,RSSSF,rsssf:tanz04:309,"?; Mashaka Ayub 15, Boniface Pawasa 88pen",in Tanga
 2004-0110,2004,Fase única,A,12,2004-06-05,,Transit Camp,KJ44 Karume Rangers,1,0,,,,,,,RSSSF,rsssf:tanz04:314,,in Kigoma
 2004-0111,2004,Fase única,A,12,2004-06-05,,Young Africans,Maji Maji,1,1,,,,,,,RSSSF,rsssf:tanz04:316,,in Mwanza
 2004-0112,2004,Fase única,A,12,2004-06-05,,Tanzania Prisons,Vijana,3,0,,,,,,,RSSSF,rsssf:tanz04:317,,
 2004-0113,2004,Fase única,A,12,2004-06-06,,Polisi Dodoma,Arusha FC,1,3,,,,,,,RSSSF,rsssf:tanz04:319,,inferred
-2004-0114,2004,Fase única,,12,2004-06-06,,Reli Kigoma,Bandari,,,,,n/p,,,,RSSSF,rsssf:tanz04:320,,jogo anulado; Reli dns; o Reli foi desclassificado em 5/7; a campanha foi anulada
+2004-0114,2004,Fase única,A,12,2004-06-06,,Reli Kigoma,Bandari,,,,,n/p,,,,RSSSF,rsssf:tanz04:320,,jogo anulado; Reli dns; o Reli foi desclassificado em 5/7; a campanha foi anulada
 2004-0115,2004,Fase única,B,12,2004-06-16,,Moro United,Kahama United,1,1,,,,,,,RSSSF,rsssf:tanz04:322,,
-2004-0116,2004,Fase única,,12,2004-06-19,,Mtibwa Sugar,Pallsons,,,,,n/p,,,,RSSSF,rsssf:tanz04:325,,jogo anulado; o Pallsons desistiu em 3/6; a campanha foi anulada
+2004-0116,2004,Fase única,B,12,2004-06-19,,Mtibwa Sugar,Pallsons,,,,,n/p,,,,RSSSF,rsssf:tanz04:325,,jogo anulado; o Pallsons desistiu em 3/6; a campanha foi anulada
 2004-0117,2004,Fase única,B,12,2004-06-20,,Tukuyu Stars,Mji Mpwapwa,0,0,,,,,,,RSSSF,rsssf:tanz04:327,,
-2004-0118,2004,Fase única,,12,2004-06-20,,Simba,Kariakoo,,,,,n/p,,,,RSSSF,rsssf:tanz04:328,,jogo anulado; in Shinyanga; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
+2004-0118,2004,Fase única,B,12,2004-06-20,,Simba,Kariakoo,,,,,n/p,,,,RSSSF,rsssf:tanz04:328,,jogo anulado; in Shinyanga; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
 2004-0119,2004,Fase única,B,12,2004-06-23,,JKT Tanzania,Twiga Sports,1,0,,,,,,,RSSSF,rsssf:tanz04:330,,
 2004-0120,2004,Fase única,A,13,,,Transit Camp,Maji Maji,1,0,,,,,,,RSSSF,rsssf:tanz04:334,,
 2004-0121,2004,Fase única,A,13,,,Young Africans,Bandari,3,0,,,,,,,RSSSF,rsssf:tanz04:335,,
@@ -1165,23 +1165,23 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0125,2004,Fase única,B,13,2004-06-27,,Mtibwa Sugar,Twiga Sports,3,0,,,,,,,RSSSF,rsssf:tanz04:341,,
 2004-0126,2004,Fase única,B,13,2004-06-27,,Mji Mpwapwa,JKT Tanzania,0,0,,,,,,,RSSSF,rsssf:tanz04:343,,
 2004-0127,2004,Fase única,B,13,2004-06-27,,Kahama United,Tukuyu Stars,3,0,,,,,,,RSSSF,rsssf:tanz04:344,,inferred
-2004-0128,2004,Fase única,,13,2004-06-30,,Tanzania Prisons,Reli Kigoma,,,,,n/p,,,,RSSSF,rsssf:tanz04:346,,jogo anulado; o Reli foi desclassificado em 5/7; a campanha foi anulada
+2004-0128,2004,Fase única,A,13,2004-06-30,,Tanzania Prisons,Reli Kigoma,,,,,n/p,,,,RSSSF,rsssf:tanz04:346,,jogo anulado; o Reli foi desclassificado em 5/7; a campanha foi anulada
 2004-0129,2004,Fase única,A,14,2004-06-20,,Vijana,Young Africans,0,0,,,,,,,RSSSF,rsssf:tanz04:351,,in Tanga
 2004-0130,2004,Fase única,A,14,2004-06-20,,KJ44 Karume Rangers,Arusha FC,3,1,,,,,,,RSSSF,rsssf:tanz04:352,"Daniel Mluanda, Charles Lukelo (13, 68, 70); David Mwanjombe 23",
 2004-0131,2004,Fase única,A,14,2004-06-21,,Tanzania Prisons,Transit Camp,1,0,,,,,,,RSSSF,rsssf:tanz04:355,,
-2004-0132,2004,Fase única,,14,2004-06-24,,Polisi Dodoma,Reli Kigoma,,,,,n/p,,,,RSSSF,rsssf:tanz04:358,"Julius Mjalubi 12, 26, Said George 61; Hussein Swedi",jogo anulado (3-1); annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
+2004-0132,2004,Fase única,A,14,2004-06-24,,Polisi Dodoma,Reli Kigoma,,,,,n/p,,,,RSSSF,rsssf:tanz04:358,"Julius Mjalubi 12, 26, Said George 61; Hussein Swedi",jogo anulado (3-1); annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
 2004-0133,2004,Fase única,B,14,2004-06-30,,Simba,JKT Tanzania,0,1,,,,,,,RSSSF,rsssf:tanz04:361,,in Dar es Salaam
 2004-0134,2004,Fase única,B,14,2004-06-30,,Mji Mpwapwa,Moro United,1,0,,,,,,,RSSSF,rsssf:tanz04:363,,inferred
 2004-0135,2004,Fase única,A,14,2004-06-30,,Bandari,Maji Maji,1,1,,,,,,,RSSSF,rsssf:tanz04:364,,inferred
 2004-0136,2004,Fase única,A,,2004-06-24,,Tanzania Prisons,Arusha FC,1,0,,,,,,,RSSSF,rsssf:tanz04:367,,
 2004-0137,2004,Fase única,A,,,,Vijana,KJ44 Karume Rangers,1,1,,,,,,,RSSSF,rsssf:tanz04:372,,inferred
 2004-0138,2004,Fase única,A,,2004-06-27,,Arusha FC,Transit Camp,2,1,,,,,,,RSSSF,rsssf:tanz04:374,,
-2004-0139,2004,Fase única,,,2004-06-27,,Maji Maji,Reli Kigoma,,,,,n/p,,,,RSSSF,rsssf:tanz04:376,,jogo anulado; Reli dns; o Reli foi desclassificado em 5/7; a campanha foi anulada
+2004-0139,2004,Fase única,A,,2004-06-27,,Maji Maji,Reli Kigoma,,,,,n/p,,,,RSSSF,rsssf:tanz04:376,,jogo anulado; Reli dns; o Reli foi desclassificado em 5/7; a campanha foi anulada
 2004-0140,2004,Fase única,A,,2004-07-03,,Tanzania Prisons,Young Africans,2,1,,,,,,,RSSSF,rsssf:tanz04:378,,inferred
 2004-0141,2004,Fase única,B,,2004-07-04,,Simba,Tukuyu Stars,3,1,,,,,,,RSSSF,rsssf:tanz04:380,,in Dar es Salaam
-2004-0142,2004,Fase única,,,2004-07-04,,Kariakoo,Twiga Sports,,,,,n/p,,,,RSSSF,rsssf:tanz04:383,,jogo anulado; Kariakoo dns; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
+2004-0142,2004,Fase única,B,,2004-07-04,,Kariakoo,Twiga Sports,,,,,n/p,,,,RSSSF,rsssf:tanz04:383,,jogo anulado; Kariakoo dns; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
 2004-0143,2004,Fase única,A,,2004-07-21,,Bandari,Polisi Dodoma,2,3,,,,,,,RSSSF,rsssf:tanz04:385,,inferred
-2004-0144,2004,Fase única,,,2004-07-03,,Vijana,Reli Kigoma,,,,,n/p,,,,RSSSF,rsssf:tanz04:388,,jogo anulado; Reli dns; in Tanga; o Reli foi desclassificado em 5/7; a campanha foi anulada
+2004-0144,2004,Fase única,A,,2004-07-03,,Vijana,Reli Kigoma,,,,,n/p,,,,RSSSF,rsssf:tanz04:388,,jogo anulado; Reli dns; in Tanga; o Reli foi desclassificado em 5/7; a campanha foi anulada
 2004-0145,2004,Fase única,B,,2004-07-04,,JKT Tanzania,Mtibwa Sugar,1,0,,,,,,,RSSSF,rsssf:tanz04:390,,
 2004-0146,2004,Fase única,A,,2004-07-03,,Maji Maji,Polisi Dodoma,1,0,,,,,,,RSSSF,rsssf:tanz04:392,dates?,
 2004-0147,2004,Fase única,A,,2004-07-03,,Transit Camp,Polisi Dodoma,2,3,,,,,,,RSSSF,rsssf:tanz04:395,,inferred; Jul 26?

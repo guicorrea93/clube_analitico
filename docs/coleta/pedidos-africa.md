@@ -916,3 +916,48 @@ juntas numa cópia do banco: todas "-> OK".
 65 edições, os mesmos números (o vice novo de 1965 entra em "na classificação sem jogar", como o campeão).
 
 **Próximo:** Mali (MLI1-004, MLI1-003 pela D-45), depois Tanzânia.
+
+## Correções da revisão de 03/12 — Mali e Tanzânia (fim do plano) — 10/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão. Plano: `docs/revisao/plano-coleta-africa.md`.
+
+**Pedido ao banco:** recarregar `mli-1` e `tan-1`. Teste de carga das 13 ligas juntas numa cópia do banco: todas "-> OK"
+(o Mali passa a 57 edições).
+
+**Ids corrigidos:**
+- MLI1-003 (D-45 B): 1993/94 entra como edição só com o campeão, o Stade Malien. A fonte do título fica na classificação
+  e na observação da edição.
+  - A RSSSF dá a temporada como não disputada (Copa Africana de 1994).
+  - A página da FIFA (FIFA+, "The path of Stade Malien to the Ligue 1 Pro Orange 2024/25 title") chama o título de
+    2024/25 de 24º do Stade Malien, empatado com o Djoliba. A página dá 503 para leitura direta; o texto foi conferido
+    pelo índice da busca. A Wikipédia en também lista "2024–25 Stade Malien (24)".
+  - Com 1993/94, o pacote conta 24 títulos do Stade Malien até 2024/25, como a FIFA.
+  - 1990/91 continua sem campeão.
+- MLI1-004: artilheiros das 9 temporadas em que a página da RSSSF traz o "Topscorer", logo depois da última rodada da
+  liga: 1998/99, 2000/01, 2002, 2002/03, 2004, 2005, 2007, 2008/09 (dois empatados) e 2021/22.
+- TAN1-002 (2001): o grupo de cada jogo sai das tabelas, porque a página troca o rótulo "Group A"/"Group B" em 21 jogos.
+  - O clube fora das tabelas fica no grupo dos adversários. É o Kagera Stars, excluído, com os jogos anulados.
+  - Pela mesma regra, os 38 jogos anulados dos três clubes excluídos de 2004 também ganharam o grupo.
+  - Divergências com as tabelas: 0.
+  - As rodadas paradas de 2001 já tinham saído no bloco da África do Sul (regra da rodada parada).
+- TAN1-003: artilheiros onde a fonte se confere:
+  - da RSSSF, 2005 (Semmy Kessy, 15) e 2008/09 (Boniface Ambani, 18, que a fr confirma);
+  - da Wikipédia fr, onde a linha cita fonte (BeSoccer, wasomiajira): 2020/21 a 2023/24.
+  - As outras linhas da fr ficam de fora. A fr de 2005 dá o Abdallah Juma (25), que a RSSSF dá como artilheiro só do
+    Super Eight de 2003.
+  - As listas da RSSSF de 2002 e 2003 são só da fase final, a de 2004 é parcial e a de 2007/08 não dá os gols.
+
+**Varreduras** (cópia do banco com as 13 ligas):
+- `revisao/tela/varredura.py`: 727 -> 728. O achado novo é a edição de 1993/94 do Mali em "na classificação sem jogar",
+  como as outras edições só com o campeão.
+- `revisao/tela/datas_repetidas.py`: 65 edições.
+- `revisao/AFA/datas_fora.py`: as mesmas 4 temporadas.
+- `revisao/AFC/datas_antes_r1.py`: nenhum caso.
+
+**Plano da revisão de 03/12 concluído nas 13 ligas.**
+- O que fica:
+  - Sudão 2026: o CAS ainda não decidiu (D-28; conferir de tempos em tempos).
+  - MLI1-001 é do painel (agente 1).
+  - Os falsos positivos das varreduras explicados em cada bloco.
+- Varredura de coerência ao longo do plano: 945 -> 728 achados.
+- Próximo da coleta: `civ-1` (Costa do Marfim). O escopo foi proposto em 09/12 e ainda espera o ok do Guilherme.

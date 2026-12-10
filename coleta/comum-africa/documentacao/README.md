@@ -16,9 +16,9 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Camaronês | 66 (1961–2026) | 37 | 6804 | 1136 | 0 | 86 | 22 / 3 | não | b062091f | 3 | [cmr-1](cmr-1.md) |
 | Campeonato Tanzaniano | 62 (1965–2025/26) | 32 | 5929 | 1282 | 0 | 82 | 21 / 1 | não | fa64f1cd | 3 | [tan-1](tan-1.md) |
 | Campeonato Angolano | 48 (1979–2025/26) | 17 | 6488 | 424 | 0 | 88 | 27 / 3 | sim | 7dab8aae | 9 | [ang-1](ang-1.md) |
-| Campeonato da RD Congo | 63 (1964–2025/26) | 21 | 4450 | 628 | 0 | 126 | 20 / 10 | não | 4b0bc33c | 7 | [cod-1](cod-1.md) |
-| Campeonato Sudanês | 61 (1962–2026) | 35 | 4497 | 21 | 0 | 54 | 24 / 0 | não | c473fc96 | 6 | [sdn-1](sdn-1.md) |
-| Campeonato Maliano | 56 (1966–2025/26) | 32 | 4554 | 440 | 0 | 52 | 19 / 2 | não | fa64f1cd | 3 | [mli-1](mli-1.md) |
+| Campeonato da RD Congo | 63 (1964–2025/26) | 21 | 4450 | 628 | 0 | 126 | 20 / 10 | não | 06674630 | 7 | [cod-1](cod-1.md) |
+| Campeonato Sudanês | 61 (1962–2026) | 35 | 4497 | 21 | 0 | 54 | 24 / 0 | não | 06674630 | 6 | [sdn-1](sdn-1.md) |
+| Campeonato Maliano | 57 (1966–2025/26) | 33 | 4554 | 440 | 0 | 52 | 19 / 2 | não | fa64f1cd | 3 | [mli-1](mli-1.md) |
 
 ## Pendências de todas as competições
 
@@ -70,7 +70,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **tan-1:** 1965 a 1998: só o campeão (1966 a 1982 e 1990 a 1995), só os primeiros colocados (1965, 1983, 1995/96) ou só a tabela (1985 a 1987, 1989, 1996/97, 1998); 1988 e 2000 a 2006: parte dos jogos. Fonte que resolveria: jornais tanzanianos (Daily News, Mwananchi) ou o arquivo da TFF.
 - **tan-1:** 2011/12: os jogos vêm do ogol (a RSSSF só tem a tabela); um gol de diferença em 4 clubes, sem terceira fonte.
 - **tan-1:** Rebaixamento: 2000 (cancelado), 2001, 2002, 2004 e 2007 marcados à mão pelas notas da página; 2004 "seem to have been" (a página não tem certeza); 2006 sem informação.
-- **tan-1:** Autores dos gols só em parte (2004 a 2010/11 e alguns anos depois de 2020); artilheiros e cartões, nenhum. Fonte que resolveria: o ogol jogo a jogo (2007/08 em diante).
+- **tan-1:** Autores dos gols só em parte (2004 a 2010/11 e alguns anos depois de 2020); cartões, nenhum. Fonte que resolveria: o ogol jogo a jogo (2007/08 em diante). Artilheiros só de 2005, 2008/09 e 2020/21 a 2023/24 (RSSSF, ou a Wikipédia fr onde a linha cita fonte); as outras linhas da fr não se conferem. 2001: o grupo de cada jogo sai das tabelas (a página troca o rótulo em 21 jogos; TAN1-002).
 - **tan-1:** Identidade a conferir: Moro United = Kajumulo = Sigara (a RSSSF registra as trocas de nome, mas o clube parece ter mudado de cidade); JKT Tanzania = JKT Ruvu; Kahama United = KJ82 Rangers; Pamba = Pamba Jiji; Singida Fountain Gate = Singida Big Stars; o Singida Black Stars ficou separado do Ihefu.
 - **ang-1:** 1981 a 1997: só a tabela final (a RSSSF não tem os jogos); 1998: parte dos jogos. O ogol só tem jogos de 1999 em diante. Fonte que resolveria: o Jornal de Angola ou o arquivo da FAF.
 - **ang-1:** 1980 e 2000: um placar diferente da tabela em dois clubes; a Wikipédia não fecha com nenhum dos dois (o provável jogo está no relatório).
@@ -89,9 +89,9 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **sdn-1:** Identidade a conferir: Hay Al-Arab "(Omdurman)" nas tabelas de 2008 a 2011 (tratado como o de Port Sudan); Al-Nil de Hasahisa = Al-Nil de Wad Medani; Al-Khartoum = Khartoum-3; "Ahli" sozinho em 2006 = Al-Ahli de Atbara.
 - **mli-1:** 1966 a 1997/98: só o campeão da RSSSF (a lista não dá o vice); de 1980/81 a 1997/98, em seis anos, a ordem dos primeiros colocados. Os poucos jogos soltos dessas páginas ficaram de fora. Fonte que resolveria: jornais de Bamako (L'Essor) ou o arquivo da FEMAFOOT.
 - **mli-1:** 1998/99 a 2000/01: jogos incompletos (resultados sem placar, "bt"/"lt"/"drw", e rodadas que faltam); a classificação é a tabela da página. 2010/11 e 2011/12: só a tabela final.
-- **mli-1:** Lista de campeões: a Wikipédia dá o AS Réal em 1990/91 e o Stade Malien em 1993/94 (a RSSSF: anulado e sem liga); fica a RSSSF. O título do AS Réal em 1980 é "não confirmado" na RSSSF.
+- **mli-1:** Lista de campeões: 1993/94 entra só com o campeão, o Stade Malien (a RSSSF dá a temporada como não disputada; a FIFA conta o título de 2024/25 como o 24º do clube, e as Wikipédias en e fr contam 1993/94; decisão D-45). 1990/91 fica sem campeão (anulado pelo golpe de Estado), embora a Wikipédia dê o AS Réal. O título do AS Réal em 1980 é "não confirmado" na RSSSF.
 - **mli-1:** 2009/10: a tabela conta 2 gols sofridos por clube nas derrotas dadas aos dois da rodada 14 (o pacote não tem esses gols) e um Police x ASKO sem placar. 2023/24: um placar (AFE x Black Stars) que só a tabela indica.
-- **mli-1:** Autores dos gols só em parte de 2007/08 a 2009/10; artilheiros e cartões, nenhum. O ogol só tem jogos das temporadas mais recentes (conferência).
+- **mli-1:** Autores dos gols só em parte de 2007/08 a 2009/10; cartões, nenhum. O ogol só tem jogos das temporadas mais recentes (conferência). Artilheiros só onde a página da RSSSF traz (9 temporadas, de 1998/99 a 2021/22).
 
 ## Próximas competições
 

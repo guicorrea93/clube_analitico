@@ -6,7 +6,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 
 - **Edições:** 62, de 1965 a 2025/26; 32 sem jogos.
 - **Jogos:** 5929 (5816 com placar); **gols:** 12330; **gols com autor:** 1282 (10%); **cartões:** 0.
-- **Clubes:** 82; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Clubes:** 82; **artilheiros:** 6 edições com artilheiro (8 linhas, com empates).
 - **Classificação final:** 62 edições; **tabelas publicadas guardadas para conferência:** 592 linhas.
 - **No banco:** ainda não; **último commit do pacote:** fa64f1cd.
 - **Observação da competição:** 1ª divisão tanzaniana: a liga do continente (hoje Ligi Kuu Tanzania Bara) de 1965 a 2025/26, com o campeão do continente em todos os anos (a lista que a federação e os clubes contam); sem a Union League de 1982 a 2003 (com Zanzibar) e sem a liga de Dar es Salaam (1921 a 1964). Pontos 2-1-0 (vitória, empate, derrota) até 1995 e 3-1-0 desde 1995/96.
@@ -367,7 +367,7 @@ ano_inicio da temporada.
 - 1965 a 1998: só o campeão (1966 a 1982 e 1990 a 1995), só os primeiros colocados (1965, 1983, 1995/96) ou só a tabela (1985 a 1987, 1989, 1996/97, 1998); 1988 e 2000 a 2006: parte dos jogos. Fonte que resolveria: jornais tanzanianos (Daily News, Mwananchi) ou o arquivo da TFF.
 - 2011/12: os jogos vêm do ogol (a RSSSF só tem a tabela); um gol de diferença em 4 clubes, sem terceira fonte.
 - Rebaixamento: 2000 (cancelado), 2001, 2002, 2004 e 2007 marcados à mão pelas notas da página; 2004 "seem to have been" (a página não tem certeza); 2006 sem informação.
-- Autores dos gols só em parte (2004 a 2010/11 e alguns anos depois de 2020); artilheiros e cartões, nenhum. Fonte que resolveria: o ogol jogo a jogo (2007/08 em diante).
+- Autores dos gols só em parte (2004 a 2010/11 e alguns anos depois de 2020); cartões, nenhum. Fonte que resolveria: o ogol jogo a jogo (2007/08 em diante). Artilheiros só de 2005, 2008/09 e 2020/21 a 2023/24 (RSSSF, ou a Wikipédia fr onde a linha cita fonte); as outras linhas da fr não se conferem. 2001: o grupo de cada jogo sai das tabelas (a página troca o rótulo em 21 jogos; TAN1-002).
 - Identidade a conferir: Moro United = Kajumulo = Sigara (a RSSSF registra as trocas de nome, mas o clube parece ter mudado de cidade); JKT Tanzania = JKT Ruvu; Kahama United = KJ82 Rangers; Pamba = Pamba Jiji; Singida Fountain Gate = Singida Big Stars; o Singida Black Stars ficou separado do Ihefu.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tan-1.md`):

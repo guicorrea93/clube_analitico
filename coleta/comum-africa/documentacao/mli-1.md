@@ -4,10 +4,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 
 ## 1. O que temos
 
-- **Edições:** 56, de 1966 a 2025/26; 32 sem jogos.
+- **Edições:** 57, de 1966 a 2025/26; 33 sem jogos.
 - **Jogos:** 4554 (4412 com placar); **gols:** 9569; **gols com autor:** 440 (5%); **cartões:** 0.
-- **Clubes:** 52; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 55 edições; **tabelas publicadas guardadas para conferência:** 387 linhas.
+- **Clubes:** 52; **artilheiros:** 9 edições com artilheiro (10 linhas, com empates).
+- **Classificação final:** 56 edições; **tabelas publicadas guardadas para conferência:** 387 linhas.
 - **No banco:** ainda não; **último commit do pacote:** fa64f1cd.
 - **Observação da competição:** Campeonato nacional do Mali de 1966 a 2025/26, como a lista de campeões da RSSSF: de 1966 a 1980 entre os clubes de Bamako; desde 1980/81, o Championnat National (Ligue 1 desde 2021/22). 1990/91 (golpe de Estado) e 2017 (abandonado) sem campeão; 1977, 1978, 1993/94 e 2018 sem campeonato.
 
@@ -36,7 +36,7 @@ Fontes dos jogos por edição:
 Pontos: como as tabelas da RSSSF contam (Edicao.pontos).
 ```
 
-**Edições:** 56, de 1966 a 2025/26, como a lista de campeões da RSSSF (`malichamp.html`): de 1966 a 1980, o campeonato entre os clubes de Bamako; desde 1980/81, o Championnat National (Ligue 1 desde 2021/22). 1977, 1978, 1993/94 e 2018 sem campeonato; 1990/91 (anulado pelo golpe de Estado) e 2017 (abandonado) sem campeão. Pesquisa de 02/12/2026, aprovada pelo Guilherme.
+**Edições:** 57, de 1966 a 2025/26, como a lista de campeões da RSSSF (`malichamp.html`): de 1966 a 1980, o campeonato entre os clubes de Bamako; desde 1980/81, o Championnat National (Ligue 1 desde 2021/22). 1977, 1978, 1993/94 e 2018 sem campeonato; 1990/91 (anulado pelo golpe de Estado) e 2017 (abandonado) sem campeão. Pesquisa de 02/12/2026, aprovada pelo Guilherme.
 
 **Fontes:** RSSSF (lista de campeões, sem o vice; páginas por ano: os primeiros colocados de alguns anos de 1980/81 a 1997/98, os jogos de 1998/99 em diante); ogol (conferência, rodada e data); Wikipédia em inglês (tabela das temporadas que têm artigo). A ESPN não tem a liga.
 
@@ -50,7 +50,7 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 
 - **Edições em que todas as tabelas fecham com os jogos:** 19.
 - **Edições com alguma tabela divergente** (2; motivo no relatório, na edição): 2009/10, 2023/24.
-- **Edições sem tabela para conferir** (35): 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1979, 1980, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1994/95, 1995/96, 1996/97, 1997/98, 1998/99, 1999/00, 2000/01, 2010/11, 2011/12.
+- **Edições sem tabela para conferir** (36): 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1979, 1980, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 1998/99, 1999/00, 2000/01, 2010/11, 2011/12.
 - **Edições com menos jogos que o esperado:** 2009/10 (181 de 182).
 
 ## 4. Cobertura de cada campo, por década
@@ -62,7 +62,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 4 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 8 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 11 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 9 | 151 | 85% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 151 | 85% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 1757 | 100% | 0% | 100% | 0% | 0% | 0% | 11% | 0.0 |
 | 2010s | 8 | 1298 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 1348 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
@@ -146,6 +146,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - RSSSF: 32 edições
 - lista de campeões da RSSSF: 23 edições
+- FIFA: 1 edições
 
 **Observações das edições:**
 
@@ -175,6 +176,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1990/91: anulado (golpe de Estado de março de 1991), sem campeão; a RSSSF só traz o campeão
 - 1991/92: a RSSSF só traz os primeiros colocados
 - 1992/93: a RSSSF só traz o campeão
+- 1993/94: só o campeão: a lista da RSSSF dá a temporada como não disputada (Copa Africana de 1994); o título do Stade Malien vem da contagem da FIFA (o de 2024/25 é o 24º do clube) e das Wikipédias en e fr (decisão D-45 do Guilherme)
 - 1994/95: a RSSSF só traz o campeão
 - 1995/96: a RSSSF só traz os primeiros colocados
 - 1996/97: a RSSSF só traz o campeão
@@ -188,7 +190,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Títulos:**
 
 - Djoliba AC: 25
-- Stade Malien: 23
+- Stade Malien: 24
 - AS Réal: 6
 - Sem campeão: 1990/91, 2017
 
@@ -222,6 +224,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990/91 | — | — |
 | 1991/92 | Djoliba AC | Stade Malien |
 | 1992/93 | Stade Malien | — |
+| 1993/94 | Stade Malien | — |
 | 1994/95 | Stade Malien | — |
 | 1995/96 | Djoliba AC | AS Réal |
 | 1996/97 | Djoliba AC | — |
@@ -313,7 +316,7 @@ ano_inicio da temporada.
 ## 8. O que não deu para coletar
 
 - **Fora do pacote:** a era colonial (o "Soudan" dos anos 1950), 1960 e 1964 (só numa fonte), 2026/27 (em andamento), a copa, a supercopa e as divisões de baixo.
-- **Edições sem jogos** (32): 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1979, 1980, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1994/95, 1995/96, 1996/97, 1997/98, 2010/11, 2011/12.
+- **Edições sem jogos** (33): 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1979, 1980, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 2010/11, 2011/12.
 - **Décadas com menos da metade dos gols com autor:** 1990s, 2000s, 2010s, 2020s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
@@ -322,9 +325,9 @@ ano_inicio da temporada.
 
 - 1966 a 1997/98: só o campeão da RSSSF (a lista não dá o vice); de 1980/81 a 1997/98, em seis anos, a ordem dos primeiros colocados. Os poucos jogos soltos dessas páginas ficaram de fora. Fonte que resolveria: jornais de Bamako (L'Essor) ou o arquivo da FEMAFOOT.
 - 1998/99 a 2000/01: jogos incompletos (resultados sem placar, "bt"/"lt"/"drw", e rodadas que faltam); a classificação é a tabela da página. 2010/11 e 2011/12: só a tabela final.
-- Lista de campeões: a Wikipédia dá o AS Réal em 1990/91 e o Stade Malien em 1993/94 (a RSSSF: anulado e sem liga); fica a RSSSF. O título do AS Réal em 1980 é "não confirmado" na RSSSF.
+- Lista de campeões: 1993/94 entra só com o campeão, o Stade Malien (a RSSSF dá a temporada como não disputada; a FIFA conta o título de 2024/25 como o 24º do clube, e as Wikipédias en e fr contam 1993/94; decisão D-45). 1990/91 fica sem campeão (anulado pelo golpe de Estado), embora a Wikipédia dê o AS Réal. O título do AS Réal em 1980 é "não confirmado" na RSSSF.
 - 2009/10: a tabela conta 2 gols sofridos por clube nas derrotas dadas aos dois da rodada 14 (o pacote não tem esses gols) e um Police x ASKO sem placar. 2023/24: um placar (AFE x Black Stars) que só a tabela indica.
-- Autores dos gols só em parte de 2007/08 a 2009/10; artilheiros e cartões, nenhum. O ogol só tem jogos das temporadas mais recentes (conferência).
+- Autores dos gols só em parte de 2007/08 a 2009/10; cartões, nenhum. O ogol só tem jogos das temporadas mais recentes (conferência). Artilheiros só onde a página da RSSSF traz (9 temporadas, de 1998/99 a 2021/22).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/mli-1.md`):
 

@@ -190,7 +190,7 @@ def _trecho(pagina: str, ini: int, fim: int | None) -> tuple[list[str], int, int
 
 # edições em que as rodadas da 1ª fase misturam os dois grupos sem dizer qual é qual (o título "Group B" da tabela
 # contaminava os jogos seguintes)
-GRUPO_PELA_TABELA: set[str] = {"2002", "2003", "2004"}
+GRUPO_PELA_TABELA: set[str] = {"2001", "2002", "2003", "2004"}   # 2001: a página troca o rótulo do grupo em 21 jogos (TAN1-002)
 
 
 def ler(e: Edicao) -> tuple[list[rsssf_africa.Jogo], list[rsssf_africa.Tabela]]:

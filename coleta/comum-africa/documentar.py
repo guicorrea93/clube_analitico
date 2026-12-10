@@ -164,8 +164,9 @@ PENDENCIAS: dict[str, list[str]] = {
         "2011/12: os jogos vêm do ogol (a RSSSF só tem a tabela); um gol de diferença em 4 clubes, sem terceira fonte.",
         "Rebaixamento: 2000 (cancelado), 2001, 2002, 2004 e 2007 marcados à mão pelas notas da página; 2004 \"seem to "
         "have been\" (a página não tem certeza); 2006 sem informação.",
-        "Autores dos gols só em parte (2004 a 2010/11 e alguns anos depois de 2020); artilheiros e cartões, nenhum. "
-        "Fonte que resolveria: o ogol jogo a jogo (2007/08 em diante).",
+        "Autores dos gols só em parte (2004 a 2010/11 e alguns anos depois de 2020); cartões, nenhum. Fonte que resolveria: o ogol jogo a jogo (2007/08 em diante). Artilheiros só de 2005, "
+        "2008/09 e 2020/21 a 2023/24 (RSSSF, ou a Wikipédia fr onde a linha cita fonte); as outras linhas da fr não "
+        "se conferem. 2001: o grupo de cada jogo sai das tabelas (a página troca o rótulo em 21 jogos; TAN1-002).",
         "Identidade a conferir: Moro United = Kajumulo = Sigara (a RSSSF registra as trocas de nome, mas o clube parece "
         "ter mudado de cidade); JKT Tanzania = JKT Ruvu; Kahama United = KJ82 Rangers; Pamba = Pamba Jiji; Singida "
         "Fountain Gate = Singida Big Stars; o Singida Black Stars ficou separado do Ihefu.",
@@ -221,12 +222,13 @@ PENDENCIAS: dict[str, list[str]] = {
         "Bamako (L'Essor) ou o arquivo da FEMAFOOT.",
         "1998/99 a 2000/01: jogos incompletos (resultados sem placar, \"bt\"/\"lt\"/\"drw\", e rodadas que faltam); a "
         "classificação é a tabela da página. 2010/11 e 2011/12: só a tabela final.",
-        "Lista de campeões: a Wikipédia dá o AS Réal em 1990/91 e o Stade Malien em 1993/94 (a RSSSF: anulado e sem liga); "
-        "fica a RSSSF. O título do AS Réal em 1980 é \"não confirmado\" na RSSSF.",
+        "Lista de campeões: 1993/94 entra só com o campeão, o Stade Malien (a RSSSF dá a temporada como não disputada; a FIFA "
+        "conta o título de 2024/25 como o 24º do clube, e as Wikipédias en e fr contam 1993/94; decisão D-45). "
+        "1990/91 fica sem campeão (anulado pelo golpe de Estado), embora a Wikipédia dê o AS Réal. O título do AS Réal em 1980 é \"não confirmado\" na RSSSF.",
         "2009/10: a tabela conta 2 gols sofridos por clube nas derrotas dadas aos dois da rodada 14 (o pacote não tem esses "
         "gols) e um Police x ASKO sem placar. 2023/24: um placar (AFE x Black Stars) que só a tabela indica.",
-        "Autores dos gols só em parte de 2007/08 a 2009/10; artilheiros e cartões, nenhum. O ogol só tem jogos das "
-        "temporadas mais recentes (conferência).",
+        "Autores dos gols só em parte de 2007/08 a 2009/10; cartões, nenhum. O ogol só tem jogos das temporadas mais recentes (conferência). Artilheiros só onde a "
+        "página da RSSSF traz (9 temporadas, de 1998/99 a 2021/22).",
     ],
 }
 

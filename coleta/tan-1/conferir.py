@@ -151,6 +151,9 @@ def preparar(e: Edicao) -> dict:
                 gv_ = next((g for g, cs in zonas.items() if jg["v"] in cs), None)
                 if gm_ and gv_:
                     jg["grupo"] = gm_ if gm_ == gv_ else "Interzonal"
+                elif gm_ or gv_:
+                    # clube fora das tabelas (excluído, com os jogos anulados: Kagera Stars em 2001): o grupo do adversário
+                    jg["grupo"] = gm_ or gv_
     # edição sem jogos ou com só parte deles: as tabelas da página são a classificação, sem conferência com a soma
     if e.sem_jogos or e.incompleta:
         for tb in tabelas:

@@ -432,9 +432,9 @@ def gravar(eds: list[dict]) -> None:
         # artilheiros: lista da Wikipédia; sem ela, a contagem dos gols com autor (quando quase todos os gols têm autor)
         tops = TOPS.get(e.temporada)
         if tops:
-            for jog, ctxt, ng in tops:
+            for jog, ctxt, ng, *fonte in tops:
                 L["artilheiros"].append([e.temporada, jog, clube(ctxt, e.ano_inicio) or clube(re.sub(r"^(El|Al)[- ]", "", ctxt), e.ano_inicio)
-                                         or ctxt, ng, "Wikipédia (en)"])
+                                         or ctxt, ng, fonte[0] if fonte else "Wikipédia (en)"])
         elif gols_ed and autor_ed >= 0.95 * gols_ed:
             cont = Counter((r[2], r[1]) for r in L["gols"] if r[0].startswith(eid + "-") and r[5] != "contra")
             if cont:
